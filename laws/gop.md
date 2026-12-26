@@ -1,5 +1,4 @@
-# Gebührenordnung für Psychologische Psychotherapeuten und
-Kinder- und Jugendlichenpsychotherapeuten
+# Gebührenordnung für Psychologische Psychotherapeuten und Kinder- und Jugendlichenpsychotherapeuten
 
 **Abkürzung:** GOP
 **Ausfertigungsdatum:** 2000-06-08

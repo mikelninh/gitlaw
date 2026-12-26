@@ -2,7 +2,8 @@
 
 **Abkürzung:** HeilMWerbG
 **Ausfertigungsdatum:** 1965-07-11
-**Stand:** Neugefasst durch Bek. v. 19.10.1994 I 3068;
+**Stand:** zuletzt geändert durch Art. 5 G v. 26.6.2026 I Nr. 195
+**Hinweis:** Neugefasst durch Bek. v. 19.10.1994 I 3068;
 
 ---
 
@@ -14,7 +15,13 @@
 
 1a. Medizinprodukte im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S. 18) geändert worden ist, in der jeweils geltenden Fassung und im Sinne von Artikel 2 Nummer 2 der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167) in der jeweils geltenden Fassung,
 
-2. andere Mittel, Verfahren, Behandlungen und Gegenstände, soweit sich die Werbeaussage bezieht a)auf die Erkennung, Beseitigung oder Linderung von Krankheiten, Leiden, Körperschäden oder krankhaften Beschwerden beim Menschen,b)auf Schwangerschaftsabbrüche,c)auf operative plastisch-chirurgische Eingriffe zur Veränderung des menschlichen Körpers ohne medizinische Notwendigkeit, auf die Erkennung, Beseitigung oder Linderung von Krankheiten, Leiden, Körperschäden oder krankhaften Beschwerden beim Menschen, auf Schwangerschaftsabbrüche, auf operative plastisch-chirurgische Eingriffe zur Veränderung des menschlichen Körpers ohne medizinische Notwendigkeit,
+2. andere Mittel, Verfahren, Behandlungen und Gegenstände, soweit sich die Werbeaussage bezieht
+
+a) auf die Erkennung, Beseitigung oder Linderung von Krankheiten, Leiden, Körperschäden oder krankhaften Beschwerden beim Menschen,
+
+b) auf Schwangerschaftsabbrüche,
+
+c) auf operative plastisch-chirurgische Eingriffe zur Veränderung des menschlichen Körpers ohne medizinische Notwendigkeit,
 
 3. Verfahren und Behandlungen, soweit sich die Werbeaussage auf die Erkennung, Beseitigung oder Linderung von Krankheiten, Leiden, Körperschäden oder krankhaften Beschwerden beim Tier bezieht.
 
@@ -44,9 +51,21 @@ Unzulässig ist eine irreführende Werbung. Eine Irreführung liegt insbesondere
 
 1. wenn Arzneimitteln, Verfahren, Behandlungen, Gegenständen oder anderen Mitteln eine therapeutische Wirksamkeit oder Wirkungen beigelegt werden, die sie nicht haben,
 
-2. wenn fälschlich der Eindruck erweckt wird, daßa)ein Erfolg mit Sicherheit erwartet werden kann,b)bei bestimmungsgemäßem oder längerem Gebrauch keine schädlichen Wirkungen eintreten,c)die Werbung nicht zu Zwecken des Wettbewerbs veranstaltet wird, ein Erfolg mit Sicherheit erwartet werden kann, bei bestimmungsgemäßem oder längerem Gebrauch keine schädlichen Wirkungen eintreten, die Werbung nicht zu Zwecken des Wettbewerbs veranstaltet wird,
+2. wenn fälschlich der Eindruck erweckt wird, daß
 
-3. wenn unwahre oder zur Täuschung geeignete Angabena)über die Zusammensetzung oder Beschaffenheit von Arzneimitteln, Gegenständen oder anderen Mitteln oder über die Art und Weise der Verfahren oder Behandlungen oderb)über die Person, Vorbildung, Befähigung oder Erfolge des Herstellers, Erfinders oder der für sie tätigen oder tätig gewesenen Personen über die Zusammensetzung oder Beschaffenheit von Arzneimitteln, Gegenständen oder anderen Mitteln oder über die Art und Weise der Verfahren oder Behandlungen oder über die Person, Vorbildung, Befähigung oder Erfolge des Herstellers, Erfinders oder der für sie tätigen oder tätig gewesenen Personen gemacht werden.
+a) ein Erfolg mit Sicherheit erwartet werden kann,
+
+b) bei bestimmungsgemäßem oder längerem Gebrauch keine schädlichen Wirkungen eintreten,
+
+c) die Werbung nicht zu Zwecken des Wettbewerbs veranstaltet wird,
+
+3. wenn unwahre oder zur Täuschung geeignete Angaben
+
+a) über die Zusammensetzung oder Beschaffenheit von Arzneimitteln, Gegenständen oder anderen Mitteln oder über die Art und Weise der Verfahren oder Behandlungen oder
+
+b) über die Person, Vorbildung, Befähigung oder Erfolge des Herstellers, Erfinders oder der für sie tätigen oder tätig gewesenen Personen
+
+gemacht werden.
 
 ### § 3a
 
@@ -71,6 +90,8 @@ Unzulässig ist eine Werbung für Arzneimittel, die der Pflicht zur Zulassung un
 7. Warnhinweise, soweit sie für die Kennzeichnung der Behältnisse und äußeren Umhüllungen vorgeschrieben sind,
 
 7a. bei Arzneimitteln, die der Verschreibungspflicht nach § 48 des Arzneimittelgesetzes unterliegen, den Hinweis "Verschreibungspflichtig".
+
+Eine Werbung für traditionelle pflanzliche Arzneimittel, die nach dem Arzneimittelgesetz registriert sind, muss folgenden Hinweis enthalten: "Traditionelles pflanzliches Arzneimittel zur Anwendung bei ... (spezifiziertes Anwendungsgebiet/spezifizierte Anwendungsgebiete) ausschließlich auf Grund langjähriger Anwendung".
 
 (1a) Bei Arzneimitteln, die nur einen Wirkstoff enthalten, muß der Angabe nach Absatz 1 Nr. 2 die Bezeichnung dieses Bestandteils mit dem Hinweis: "Wirkstoff:" folgen; dies gilt nicht, wenn in der Angabe nach Absatz 1 Nr. 2 die Bezeichnung des Wirkstoffs enthalten ist.
 
@@ -110,13 +131,21 @@ Unzulässig ist eine Werbung, wenn
 
 1. es sich bei den Zuwendungen oder Werbegaben um Gegenstände von geringem Wert, die durch eine dauerhafte und deutlich sichtbare Bezeichnung des Werbenden oder des beworbenen Produktes oder beider gekennzeichnet sind, oder um geringwertige Kleinigkeiten handelt; Zuwendungen oder Werbegaben sind für Arzneimittel unzulässig, soweit sie entgegen den Preisvorschriften gewährt werden, die auf Grund des Arzneimittelgesetzes oder des Fünften Buches Sozialgesetzbuch gelten;
 
-2. die Zuwendungen oder Werbegaben ina)einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag oderb)einer bestimmten oder auf bestimmte Art zu berechnenden Menge gleicher Ware gewährt werden; einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag oder einer bestimmten oder auf bestimmte Art zu berechnenden Menge gleicher Ware gewährt werden; Zuwendungen oder Werbegaben nach Buchstabe a sind für Arzneimittel unzulässig, soweit sie entgegen den Preisvorschriften gewährt werden, die aufgrund des Arzneimittelgesetzes oder des Fünften Buches Sozialgesetzbuch gelten; Buchstabe b gilt nicht für Arzneimittel, deren Abgabe den Apotheken vorbehalten ist;
+2. die Zuwendungen oder Werbegaben in
+
+a) einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag oder
+
+b) einer bestimmten oder auf bestimmte Art zu berechnenden Menge gleicher Ware gewährt werden;
+
+Zuwendungen oder Werbegaben nach Buchstabe a sind für Arzneimittel unzulässig, soweit sie entgegen den Preisvorschriften gewährt werden, die aufgrund des Arzneimittelgesetzes oder des Fünften Buches Sozialgesetzbuch gelten; Buchstabe b gilt nicht für Arzneimittel, deren Abgabe den Apotheken vorbehalten ist;
 
 3. die Zuwendungen oder Werbegaben nur in handelsüblichem Zubehör zur Ware oder in handelsüblichen Nebenleistungen bestehen; als handelsüblich gilt insbesondere eine im Hinblick auf den Wert der Ware oder Leistung angemessene teilweise oder vollständige Erstattung oder Übernahme von Fahrtkosten für Verkehrsmittel des öffentlichen Personennahverkehrs, die im Zusammenhang mit dem Besuch des Geschäftslokals oder des Orts der Erbringung der Leistung aufgewendet werden darf;
 
 4. die Zuwendungen oder Werbegaben in der Erteilung von Auskünften oder Ratschlägen bestehen oder
 
 5. es sich um unentgeltlich an Verbraucherinnen und Verbraucher abzugebende Zeitschriften handelt, die nach ihrer Aufmachung und Ausgestaltung der Kundenwerbung und den Interessen der verteilenden Person dienen, durch einen entsprechenden Aufdruck auf der Titelseite diesen Zweck erkennbar machen und in ihren Herstellungskosten geringwertig sind (Kundenzeitschriften).
+
+Werbegaben für Angehörige der Heilberufe sind unbeschadet des Satzes 1 nur dann zulässig, wenn sie zur Verwendung in der ärztlichen oder pharmazeutischen Praxis bestimmt sind. § 47 Abs. 3 des Arzneimittelgesetzes bleibt unberührt.
 
 (2) Absatz 1 gilt nicht für Zuwendungen im Rahmen ausschließlich berufsbezogener wissenschaftlicher Veranstaltungen, sofern diese einen vertretbaren Rahmen nicht überschreiten, insbesondere in bezug auf den wissenschaftlichen Zweck der Veranstaltung von untergeordneter Bedeutung sind und sich nicht auf andere als im Gesundheitswesen tätige Personen erstrecken.
 
@@ -170,6 +199,12 @@ Unzulässig ist eine Werbung für die Erkennung oder Behandlung von Krankheiten,
 
 15. durch die nicht verlangte Abgabe von Mustern oder Proben von anderen Mitteln oder Gegenständen oder durch Gutscheine dafür.
 
+Für Medizinprodukte gilt Satz 1 Nr. 7 bis 9, 11 und 12 entsprechend. Ferner darf für die in § 1 Absatz 1 Nummer 2 Buchstabe c genannten operativen plastisch-chirurgischen Eingriffe nicht wie folgt geworben werden:
+
+1. mit der Wirkung einer solchen Behandlung durch vergleichende Darstellung des Körperzustandes oder des Aussehens vor und nach dem Eingriff oder
+
+2. mit Werbemaßnahmen, die sich ausschließlich oder überwiegend an Kinder und Jugendliche richten.
+
 (2) Außerhalb der Fachkreise darf für Arzneimittel nicht mit Angaben geworben werden, die nahe legen, dass die Wirkung des Arzneimittels einem anderen Arzneimittel oder einer anderen Behandlung entspricht oder überlegen ist.
 
 ### § 12
@@ -180,11 +215,17 @@ Unzulässig ist eine Werbung für die Erkennung oder Behandlung von Krankheiten,
 
 2. die Werbung für Medizinprodukte nicht auf die Erkennung, Verhütung, Beseitigung oder Linderung der in Abschnitt A Nummer 1, 3 und 4 der Anlage aufgeführten Krankheiten oder Leiden beim Menschen beziehen.
 
-(2) Die Werbung für andere Mittel, Verfahren, Behandlungen oder Gegenstände außerhalb der Fachkreise darf sich nicht auf die Erkennung, Beseitigung oder Linderung der in der Anlage aufgeführten Krankheiten oder Leiden beziehen. Satz 1 gilt nicht für die Werbung für Verfahren oder Behandlungen
+Satz 1 Nummer 2 gilt nicht für die Werbung für In-vitro-Diagnostika für die Eigenanwendung, die für den Nachweis der in Abschnitt A Nummer 1 der Anlage aufgeführten Krankheiten oder Leiden beim Menschen bestimmt sind.
 
-1. zur Durchführung von Schwangerschaftsabbrüchen durch Ärztinnen und Ärzte,
+(2) Die Werbung für andere Mittel, Verfahren, Behandlungen oder Gegenstände außerhalb der Fachkreise darf sich nicht auf die Erkrankung, Beseitigung oder Linderung der in der Anlage aufgeführten Krankheiten oder Leiden beziehen. Satz 1 gilt nicht für die Werbung für
 
-2. in Heilbädern, Kurorten und Kuranstalten.
+1. Verfahren oder Behandlungen zur Durchführung von Schwangerschaftsabbrüchen durch Ärztinnen und Ärzte,
+
+2. Verfahren oder Behandlungen in Heilbädern, Kurorten und Kuranstalten,
+
+3. die Durchführung von Testungen nach § 24 Absatz 1 Satz 2 des Infektionsschutzgesetzes und
+
+4. die Durchführung von Testungen aufgrund einer nach § 24 Absatz 2 Satz 1 Nummer 1 des Infektionsschutzgesetzes erlassenen Rechtsverordnung.
 
 ### § 13
 
@@ -236,7 +277,9 @@ Das Gesetz gegen den unlauteren Wettbewerb bleibt unberührt.
 
 (weggefallen)
 
-### Anlage — (zu § 12)
+### Anlage — (zu § 12) Krankheiten und Leiden, auf die sich die Werbung gemäß § 12 nicht beziehen darf
+
+Fundstelle des Originaltextes: BGBl. I 2005, 2599
 
 A. Krankheiten und Leiden beim Menschen
 

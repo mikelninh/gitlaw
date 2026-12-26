@@ -22,6 +22,8 @@ Zielunternehmen im Sinne dieser Verordnung ist
 
 5. das Unternehmen mit Sitz im Inland, dessen Haupttätigkeit der Erwerb und das Halten direkter oder indirekter Beteiligungen an Erst- oder Rückversicherungsunternehmen oder Pensionsfonds ist,
 
+an dem eine bedeutende Beteiligung im Sinne des § 1 Absatz 9 des Kreditwesengesetzes oder des § 7 Nummer 3 des Versicherungsaufsichtsgesetzes erworben, eine bestehende bedeutende Beteiligung verändert oder eine bedeutende Beteiligung aufgegeben werden soll oder eine bedeutende Beteiligung unabsichtlich erworben, verändert oder aufgegeben wurde.
+
 ### § 2 — Anzeigenexemplare, Einreichungsweg und Übersetzungen
 
 (1) Ist das Zielunternehmen ein Kreditinstitut oder Finanzdienstleistungsinstitut, sind die Anzeigen nach § 2c Absatz 1, 1b Satz 10 und Absatz 3 des Kreditwesengesetzes und die Anzeigen und Mitteilungen nach den §§ 7, 18 und 19 jeweils in einfacher Ausfertigung der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) und der für das betroffene Kreditinstitut oder Finanzdienstleistungsinstitut zuständigen Hauptverwaltung der Deutschen Bundesbank einzureichen. Dies gilt für nachgeforderte Unterlagen und Erklärungen entsprechend.
@@ -48,6 +50,8 @@ Anzeigepflichtige ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschä
 
 4. Anschrift des ersten Wohnsitzes
 
+zu benennen.
+
 (2) Die nach dieser Verordnung und nach § 2c Absatz 1 Satz 2 letzter Halbsatz des Kreditwesengesetzes und § 17 Absatz 1 Satz 1 Nummer 1 zweiter Teilsatz des Versicherungsaufsichtsgesetzes vom Anzeigepflichtigen anzugebenden juristischen Personen, Personenhandelsgesellschaften und Gesellschaften anderer Rechtsform sowie Zweckvermögen sind mit
 
 1. Firma,
@@ -61,6 +65,8 @@ Anzeigepflichtige ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschä
 5. Anschrift des Hauptsitzes der Geschäftsleitung und
 
 6. den Ordnungsmerkmalen der gewerberechtlichen Registereintragung, sofern eine Eintragung besteht,
+
+zu benennen.
 
 > (+++ §§ 4, 5 u. 16: Zur Anwendung vgl. § 14 Abs. 5 Satz 3 AnzV 2016 +++)
 
@@ -84,11 +90,15 @@ Anzeigepflichtige ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschä
 
 3. des unabsichtlichen Erwerbs oder der unabsichtlichen Erhöhung einer bedeutenden Beteiligung nach § 2c Absatz 1 Satz 7 des Kreditwesengesetzes oder § 17 Absatz 1 Satz 2 Nummer 1 des Versicherungsaufsichtsgesetzes
 
+ist das Formular „Erwerb-Erhöhung“ nach Anlage 1 zu verwenden. Für jeden Anzeigepflichtigen ist ein gesondertes Formular zu verwenden.
+
 (2) Bei komplexen Beteiligungsstrukturen sind der Anzeige zusätzlich beizufügen:
 
 1. das Formular „Komplexe Beteiligungsstrukturen“ nach Anlage 2 sowie
 
 2. ein Schaubild der Beteiligungsstruktur vor und nach dem Erwerb oder der Erhöhung der bedeutenden Beteiligung unter Angabe der jeweils gehaltenen Kapitalanteile und Stimmrechtsanteile in Prozent.
+
+Komplexe Beteiligungsstrukturen liegen insbesondere vor bei Beteiligungen, die gleichzeitig direkt und indirekt über ein oder mehrere Unternehmen, über mehrere Beteiligungsketten, im Zusammenwirken mit anderen, bei Treuhandverhältnissen oder in anderen Fällen der Zurechnung von Stimmrechtsanteilen nach § 1 Absatz 9 Satz 2 und 3 des Kreditwesengesetzes oder § 7 Nummer 3 zweiter und dritter Teilsatz des Versicherungsaufsichtsgesetzes, jeweils in Verbindung mit § 34 Absatz 1 Satz 1 Nummer 2 bis 8 und Absatz 2 des Wertpapierhandelsgesetzes gehalten werden.
 
 (3) Die Anzeigen sind vollständig im Sinne des § 2c Absatz 1 Satz 9 in Verbindung mit Absatz 1a Satz 1 des Kreditwesengesetzes und des § 17 Absatz 3 in Verbindung mit Absatz 4 Satz 1 des Versicherungsaufsichtsgesetzes, wenn das Formular nach Absatz 1 Satz 1 vollständig ausgefüllt ist und alle erforderlichen Anlagen beigefügt sind. Können nicht alle erforderlichen Anlagen beigefügt werden, sind die Gründe hierfür anzugeben und die fehlenden Anlagen unverzüglich nachzureichen. Erst mit deren Eingang gelten die Anzeigen als vollständig.
 
@@ -108,7 +118,11 @@ Anzeigepflichtige ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschä
 
 Den Anzeigen sind folgende Unterlagen und Erklärungen beizufügen:
 
-1. ein geeigneter aktueller Nachweis über die Identität oder die Existenz des Anzeigepflichtigen; geeignete Nachweise sind insbesondere: a)bei natürlichen Personen eine amtlich oder öffentlich beglaubigte Kopie eines gültigen Ausweises, der ein Lichtbild enthält und mit dem die Pass- und Ausweispflicht im Inland erfüllt wird,b)bei sonstigen Anzeigepflichtigen amtlich oder öffentlich beglaubigte Kopien der Gründungsdokumente oder gleichwertig beweiskräftiger Dokumente und, wenn nach dem Recht des Herkunftsstaates eine Eintragungspflicht in einem Register oder Verzeichnis besteht oder eine Eintragung freiwillig vorgenommen wurde, ein amtlich oder öffentlich beglaubigter, aktueller Auszug aus dem Handels-, Vereins-, Genossenschafts-, Partnerschafts- oder Stiftungsregister oder einem vergleichbaren öffentlichen Register oder Verzeichnis, bei natürlichen Personen eine amtlich oder öffentlich beglaubigte Kopie eines gültigen Ausweises, der ein Lichtbild enthält und mit dem die Pass- und Ausweispflicht im Inland erfüllt wird, bei sonstigen Anzeigepflichtigen amtlich oder öffentlich beglaubigte Kopien der Gründungsdokumente oder gleichwertig beweiskräftiger Dokumente und, wenn nach dem Recht des Herkunftsstaates eine Eintragungspflicht in einem Register oder Verzeichnis besteht oder eine Eintragung freiwillig vorgenommen wurde, ein amtlich oder öffentlich beglaubigter, aktueller Auszug aus dem Handels-, Vereins-, Genossenschafts-, Partnerschafts- oder Stiftungsregister oder einem vergleichbaren öffentlichen Register oder Verzeichnis,
+1. ein geeigneter aktueller Nachweis über die Identität oder die Existenz des Anzeigepflichtigen; geeignete Nachweise sind insbesondere:
+
+a) bei natürlichen Personen eine amtlich oder öffentlich beglaubigte Kopie eines gültigen Ausweises, der ein Lichtbild enthält und mit dem die Pass- und Ausweispflicht im Inland erfüllt wird,
+
+b) bei sonstigen Anzeigepflichtigen amtlich oder öffentlich beglaubigte Kopien der Gründungsdokumente oder gleichwertig beweiskräftiger Dokumente und, wenn nach dem Recht des Herkunftsstaates eine Eintragungspflicht in einem Register oder Verzeichnis besteht oder eine Eintragung freiwillig vorgenommen wurde, ein amtlich oder öffentlich beglaubigter, aktueller Auszug aus dem Handels-, Vereins-, Genossenschafts-, Partnerschafts- oder Stiftungsregister oder einem vergleichbaren öffentlichen Register oder Verzeichnis,
 
 2. sofern der Anzeigepflichtige keine natürliche Person ist, eine amtlich oder öffentlich beglaubigte Kopie der aktuellen Satzung, des aktuellen Gesellschaftsvertrages oder einer gleichwertigen Vereinbarung,
 
@@ -214,13 +228,41 @@ Den Anzeigen sind folgende Unterlagen und Erklärungen beizufügen:
 
 9. Weiterbildungsmaßnahmen und
 
-10. die Berufserfahrung, die in chronologischer Reihenfolge darzustellen ist und mit dem derzeit ausgeübten Beruf beginnen soll, wobei jeweils anzugeben sind: a)der Name und der Sitz des Unternehmens, für das die Person tätig ist oder war,b)die Art und die Dauer der Tätigkeit einschließlich Nebentätigkeiten, mit Ausnahme ehrenamtlicher Tätigkeiten,c)die Vertretungsmacht dieser Person,d)ihre internen Entscheidungskompetenzen unde)die ihr unterstellten Geschäftsbereiche. der Name und der Sitz des Unternehmens, für das die Person tätig ist oder war, die Art und die Dauer der Tätigkeit einschließlich Nebentätigkeiten, mit Ausnahme ehrenamtlicher Tätigkeiten, die Vertretungsmacht dieser Person, ihre internen Entscheidungskompetenzen und die ihr unterstellten Geschäftsbereiche.
+10. die Berufserfahrung, die in chronologischer Reihenfolge darzustellen ist und mit dem derzeit ausgeübten Beruf beginnen soll, wobei jeweils anzugeben sind:
+
+a) der Name und der Sitz des Unternehmens, für das die Person tätig ist oder war,
+
+b) die Art und die Dauer der Tätigkeit einschließlich Nebentätigkeiten, mit Ausnahme ehrenamtlicher Tätigkeiten,
+
+c) die Vertretungsmacht dieser Person,
+
+d) ihre internen Entscheidungskompetenzen und
+
+e) die ihr unterstellten Geschäftsbereiche.
+
+Alle Zeitangaben müssen monatsgenau erfolgen. Die Angaben müssen lückenlos, vollständig und wahr sein. Dem Lebenslauf von Personen nach § 8 Nummer 7 sind, sofern vorhanden, Arbeitszeugnisse über unselbständige Tätigkeiten, die in den letzten drei Jahren vor Abgabe der Anzeige ausgeübt wurden, beizufügen.
 
 ### § 11 — Beteiligungsverhältnisse und Konzernzugehörigkeit sowie sonstige Einflussmöglichkeiten
 
 (1) Die Anzeigen müssen folgende Angaben zu den aktivischen und passivischen Beteiligungsverhältnissen, zur Konzernzugehörigkeit und sonstigen Einflussmöglichkeiten des Anzeigepflichtigen enthalten:
 
-1. sofern der Anzeigepflichtige einem Konzern angehört: a)eine aussagekräftige Darstellung der Konzernstruktur mit einem Schaubild unter Angabe jedes Konzernunternehmens sowie der jeweils gehaltenen Kapitalanteile und Stimmrechtsanteile in Prozent,b)eine aussagekräftige Darstellung der Geschäftstätigkeit des Konzerns,c)eine Aufstellung der aufsichtspflichtigen Konzernunternehmen, die in der Finanzbranche im Sinne des § 1 Absatz 19 des Kreditwesengesetzes oder des § 2 Absatz 3 des Finanzkonglomerate-Aufsichtsgesetzes erlaubnispflichtige Geschäfte nach Maßgabe der Branchenvorschriften des § 1 Absatz 18 des Kreditwesengesetzes oder des § 2 Absatz 2 des Finanzkonglomerate-Aufsichtsgesetzes betreiben, unter Angabe der betreffenden Branchenvorschrift sowie der Bezeichnung und der Anschrift der zuständigen Aufsichtsbehörde; Entsprechendes gilt für Konzernunternehmen mit Hauptniederlassung außerhalb eines Mitgliedstaates, die nach den für sie maßgeblichen Vorschriften aufsichtspflichtig sind,d)Angaben über die Geschäftsbeziehungen zu den zur Finanzbranche gehörenden Konzernunternehmen und zu den Konzernunternehmen, die nicht zur Finanzbranche gehören, unde)sofern der Anzeigepflichtige eine natürliche Person ist, zusätzlich, aa)bei welchen Konzernunternehmen und bei welchen weiteren Unternehmen er die Geschäfte führt undbb)über welche weiteren Unternehmen er Kontrolle hat, oderf)sofern der Anzeigepflichtige keine natürliche Person ist, zusätzlich eine Liste der nicht konzernangehörigen Personen und Unternehmen, die den in Nummer 3 genannten Kriterien entsprechen; bestehende Stimmrechtsvereinbarungen sind zu erläutern; eine aussagekräftige Darstellung der Konzernstruktur mit einem Schaubild unter Angabe jedes Konzernunternehmens sowie der jeweils gehaltenen Kapitalanteile und Stimmrechtsanteile in Prozent, eine aussagekräftige Darstellung der Geschäftstätigkeit des Konzerns, eine Aufstellung der aufsichtspflichtigen Konzernunternehmen, die in der Finanzbranche im Sinne des § 1 Absatz 19 des Kreditwesengesetzes oder des § 2 Absatz 3 des Finanzkonglomerate-Aufsichtsgesetzes erlaubnispflichtige Geschäfte nach Maßgabe der Branchenvorschriften des § 1 Absatz 18 des Kreditwesengesetzes oder des § 2 Absatz 2 des Finanzkonglomerate-Aufsichtsgesetzes betreiben, unter Angabe der betreffenden Branchenvorschrift sowie der Bezeichnung und der Anschrift der zuständigen Aufsichtsbehörde; Entsprechendes gilt für Konzernunternehmen mit Hauptniederlassung außerhalb eines Mitgliedstaates, die nach den für sie maßgeblichen Vorschriften aufsichtspflichtig sind, Angaben über die Geschäftsbeziehungen zu den zur Finanzbranche gehörenden Konzernunternehmen und zu den Konzernunternehmen, die nicht zur Finanzbranche gehören, und sofern der Anzeigepflichtige eine natürliche Person ist, zusätzlich, aa)bei welchen Konzernunternehmen und bei welchen weiteren Unternehmen er die Geschäfte führt undbb)über welche weiteren Unternehmen er Kontrolle hat, oder bei welchen Konzernunternehmen und bei welchen weiteren Unternehmen er die Geschäfte führt und über welche weiteren Unternehmen er Kontrolle hat, oder sofern der Anzeigepflichtige keine natürliche Person ist, zusätzlich eine Liste der nicht konzernangehörigen Personen und Unternehmen, die den in Nummer 3 genannten Kriterien entsprechen; bestehende Stimmrechtsvereinbarungen sind zu erläutern;
+1. sofern der Anzeigepflichtige einem Konzern angehört:
+
+a) eine aussagekräftige Darstellung der Konzernstruktur mit einem Schaubild unter Angabe jedes Konzernunternehmens sowie der jeweils gehaltenen Kapitalanteile und Stimmrechtsanteile in Prozent,
+
+b) eine aussagekräftige Darstellung der Geschäftstätigkeit des Konzerns,
+
+c) eine Aufstellung der aufsichtspflichtigen Konzernunternehmen, die in der Finanzbranche im Sinne des § 1 Absatz 19 des Kreditwesengesetzes oder des § 2 Absatz 3 des Finanzkonglomerate-Aufsichtsgesetzes erlaubnispflichtige Geschäfte nach Maßgabe der Branchenvorschriften des § 1 Absatz 18 des Kreditwesengesetzes oder des § 2 Absatz 2 des Finanzkonglomerate-Aufsichtsgesetzes betreiben, unter Angabe der betreffenden Branchenvorschrift sowie der Bezeichnung und der Anschrift der zuständigen Aufsichtsbehörde; Entsprechendes gilt für Konzernunternehmen mit Hauptniederlassung außerhalb eines Mitgliedstaates, die nach den für sie maßgeblichen Vorschriften aufsichtspflichtig sind,
+
+d) Angaben über die Geschäftsbeziehungen zu den zur Finanzbranche gehörenden Konzernunternehmen und zu den Konzernunternehmen, die nicht zur Finanzbranche gehören, und
+
+e) sofern der Anzeigepflichtige eine natürliche Person ist, zusätzlich,
+
+aa) bei welchen Konzernunternehmen und bei welchen weiteren Unternehmen er die Geschäfte führt und
+
+bb) über welche weiteren Unternehmen er Kontrolle hat, oder
+
+f) sofern der Anzeigepflichtige keine natürliche Person ist, zusätzlich eine Liste der nicht konzernangehörigen Personen und Unternehmen, die den in Nummer 3 genannten Kriterien entsprechen; bestehende Stimmrechtsvereinbarungen sind zu erläutern;
 
 2. sofern der Anzeigepflichtige eine natürliche Person ist und keinem Konzern angehört, eine Liste der Unternehmen, deren Geschäfte er führt oder über die er Kontrolle hat; es ist jeweils auch anzugeben, ob der Anzeigepflichtige die Geschäfte des angegebenen Unternehmens führt oder über dieses Kontrolle hat;
 
@@ -316,6 +358,26 @@ Den Anzeigen sind eine aussagekräftige, lückenlose Darstellung und geeignete, 
 
 5. allgemeine Vorgaben und Festlegungen für die Einbeziehung und Integration des Zielunternehmens in die Konzern- und in die Gruppenstruktur des Erwerbers; dies beinhaltet eine Beschreibung der wesentlichen angestrebten Wechselwirkungen mit anderen Unternehmen des Konzerns und der Gruppe sowie eine Beschreibung der Grundsätze und Verfahren zur Führung und Steuerung der Unternehmensbeziehungen innerhalb des Konzerns und der Gruppe.
 
+Die Angaben zur geplanten Entwicklung der Vermögens-, Finanz- und Ertragslage umfassen die Planbilanzen sowie Plangewinn- und Planverlustrechnungen für die nächsten drei Geschäftsjahre nach dem Erwerb oder der Erhöhung der bedeutenden Beteiligung sowohl für das Zielunternehmen als auch für den Konzern sowie Aussagen zur Bereitschaft und zur Fähigkeit, dem Zielunternehmen künftig weiteres Kapital zur Verfügung zu stellen, sofern dies notwendig wird. Darüber hinaus sind insbesondere für die nächsten drei Geschäftsjahre nach dem Erwerb oder der Erhöhung der bedeutenden Beteiligung sowohl für das Zielunternehmen als auch für den Konzern anzugeben:
+
+1. die prognostizierten aufsichtsrechtlichen Kapitalanforderungen und Solvabilitätskennziffern oder -quoten,
+
+2. die Höhe der voraussichtlichen Risikopositionen,
+
+3. ein Ausblick auf geplante gruppeninterne Geschäfte.
+
+Die Angaben zu den Auswirkungen auf die Unternehmens- und Organisationsstruktur des Zielunternehmens haben insbesondere zu umfassen:
+
+1. die Auswirkungen auf die Zusammensetzung und Aufgabenbereiche der Unternehmensorgane und der von ihnen eingesetzten Ausschüsse,
+
+2. die Änderungen der Rechnungslegungsmethode und wesentlichen Änderungen der Leitungs-, Steuerungs- und Kontrollprozesse; dies beinhaltet auch Angaben zu wesentlichen Änderungen hinsichtlich der Internen Revision, Geldwäscheprävention und der Compliance-Funktion und zu einem Wechsel bei den für Schlüsselfunktionen verantwortlichen Personen,
+
+3. die wesentlichen Änderungen der eingesetzten IT-Systeme und IT-Sicherheitssysteme und
+
+4. die Auswirkungen auf die Grundsätze für die Auslagerung von Unternehmensaktivitäten und -prozessen auf andere Unternehmen oder Personen.
+
+Ist das Zielunternehmen ein Lebensversicherungsunternehmen oder ein Pensionsfonds, so sind die Angaben nach den Sätzen 5 und 6 für die nächsten 15 Geschäftsjahre zu machen. Die Bundesanstalt oder die zuständige Landesaufsichtsbehörde kann im Einzelfall einen kürzeren Zeitraum zulassen.
+
 (2) Wenn durch den Erwerb oder die Erhöhung der bedeutenden Beteiligung an dem Zielunternehmen Kapital- oder Stimmrechtsanteile im Umfang von mindestens 20 Prozent vom Anzeigepflichtigen gehalten werden oder von diesem auf das Zielunternehmen ein maßgeblicher Einfluss ausgeübt werden kann und der Anzeigepflichtige nach dem Erwerb oder der Erhöhung keine Kontrolle über das Zielunternehmen hat, sind der Anzeige Unterlagen beizufügen, die folgende Informationen beinhalten:
 
 1. aussagekräftige Angaben zur geplanten strategischen Entwicklung nach Absatz 1 Satz 3 und 4 und
@@ -337,6 +399,8 @@ Den Anzeigen sind eine aussagekräftige, lückenlose Darstellung und geeignete, 
 (2) Ist der Anzeigepflichtige der Bund, die Deutsche Bundesbank, ein rechtlich unselbständiges Sondervermögen des Bundes oder eines Landes, ein Land, eine Gemeinde oder ein Gemeindeverband, so müssen die Unterlagen und Erklärungen nach den §§ 8 bis 15 nicht beigefügt werden.
 
 (3) Ist der Anzeigepflichtige ein zugelassenes Kreditinstitut, Finanzdienstleistungsinstitut, Wertpapierinstitut, E-Geld-Institut, Zahlungsinstitut im Sinne des § 1 Absatz 1 Satz 1 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes, Versicherungsunternehmen oder ein zugelassener Pensionsfonds, jeweils mit Sitz im Inland, oder eine Kapitalverwaltungsgesellschaft, die eine Erlaubnis nach den §§ 20 und 21 oder den §§ 20 und 22 des Kapitalanlagegesetzbuchs hat, so müssen die Unterlagen und Erklärungen nach § 8 Nummer 1 bis 5 und den §§ 9 bis 11, 12 und 13 sowie die Darstellung und die Nachweise über das Vorhandensein und die Herkunft der Eigen- und Fremdmittel nach § 14 nicht beigefügt werden.
+
+(4) Ist der Anzeigepflichtige eine Finanzholding-Gesellschaft oder eine gemischte Finanzholding-Gesellschaft nach § 1 Absatz 35 des Kreditwesengesetzes in Verbindung mit Artikel 4 Absatz 1 Nummer 20 oder 21 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1; L 208 vom 2.8.2013, S. 68; L 321 vom 30.11.2013, S. 6; L 193 vom 21.7.2015, S. 166; L 20 vom 25.1.2017, S. 3), die zuletzt durch die Delegierte Verordnung (EU) 2022/676 (ABl. L 123 vom 26.4.2022, S. 1) geändert worden ist, und liegen der Bundesanstalt die Unterlagen und Erklärungen nach § 16 Absatz 2 der Anzeigenverordnung vor, so müssen die Unterlagen und Erklärungen nach den §§ 9 und 10 nicht beigefügt werden.
 
 (5) Ist der Anzeigepflichtige eine Versicherungs-Holdinggesellschaft nach § 7 Nummer 31 des Versicherungsaufsichtsgesetzes, eine gemischte Finanzholding-Gesellschaft nach § 7 Nummer 10 des Versicherungsaufsichtsgesetzes oder ein Unternehmen nach § 293 Absatz 4 des Versicherungsaufsichtsgesetzes und liegen der Bundesanstalt oder der zuständigen Landesaufsichtsbehörde die Unterlagen und Erklärungen nach § 47 Nummer 1 in Verbindung mit § 293 Absatz 1 und 4 des Versicherungsaufsichtsgesetzes vor, so müssen die Unterlagen und Erklärungen nach den §§ 9 und 10 nicht beigefügt werden.
 
@@ -362,6 +426,8 @@ Den Anzeigen sind eine aussagekräftige, lückenlose Darstellung und geeignete, 
 
 3. kann die Bundesanstalt auf die Einreichung von Unterlagen und Erklärungen ganz oder teilweise verzichten, wenn das Zielunternehmen sich in Abwicklung befindet.
 
+Die Bundesanstalt unterrichtet den Anzeigepflichtigen schriftlich oder elektronisch darüber, ob sie auf die Einreichung nach Satz 1 Nummer 3 verzichtet.
+
 (13) Für die Absätze 2 bis 10, den Absatz 12 sowie den Absatz 12a gilt Absatz 1 Satz 3 entsprechend.
 
 > (+++ §§ 4, 5 u. 16: Zur Anwendung vgl. § 14 Abs. 5 Satz 3 AnzV 2016 +++)
@@ -377,6 +443,8 @@ Den Anzeigen sind eine aussagekräftige, lückenlose Darstellung und geeignete, 
 2. der beabsichtigten Aufgabe einer bedeutenden Beteiligung nach § 2c Absatz 3 Satz 1 des Kreditwesengesetzes oder § 17 Absatz 1 Satz 1 Nummer 3 des Versicherungsaufsichtsgesetzes sowie
 
 3. der unabsichtlichen Aufgabe oder der unabsichtlichen Verringerung einer bedeutenden Beteiligung nach § 2c Absatz 3 Satz 2 des Kreditwesengesetzes oder § 17 Absatz 1 Satz 2 Nummer 2 des Versicherungsaufsichtsgesetzes
+
+ist das Formular „Aufgabe-Verringerung“ nach Anlage 7 zu verwenden. Auf die Anzeigen über die absichtliche oder unabsichtliche Verringerung einer bedeutenden Beteiligung ist § 6 Absatz 2 Satz 1 Nummer 1 entsprechend anzuwenden.
 
 (2) Der Anzeigepflichtige hat in einer Anlage zu dem Formular nach Absatz 1 Satz 1 zu erklären, auf wen er die Kapital- oder Stimmrechtsanteile übertragen wird oder übertragen hat. Ist ihm diese Angabe nicht möglich, hat er dies in der Anlage zu begründen.
 
@@ -410,18 +478,34 @@ Ist der Inhaber einer bedeutenden Beteiligung kein Kreditinstitut, Finanzdienstl
 
 3. die Kontrolle über ein in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassenes CRR-Kreditinstitut, E-Geld-Institut, Zahlungsinstitut im Sinne des § 1 Absatz 1 Satz 1 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes, Wertpapierinstitut, Erstversicherungsunternehmen oder Rückversicherungsunternehmen erlangt.
 
+Das CRR-Kreditinstitut, E-Geld-Institut, Wertpapierinstitut, Erstversicherungsunternehmen oder Rückversicherungsunternehmen nach Satz 1 Nummer 2 und 3 ist auch mit der Identitätsnummer, unter der es bei der zuständigen Aufsichtsbehörde geführt wird, anzugeben.
+
 ### § 20 — (weggefallen)
 
 ### Anlage 1 — (zu § 6 Absatz 1 Satz 1)
 
+(Fundstelle: BGBl. 2025 I Nr. 277, S. 6 – 21)
+
 ### Anlage 2 — (zu § 6 Absatz 2 Satz 1 Nummer 1)
+
+(Fundstelle: BGBl. I 2022, 2671 – 2675)
 
 ### Anlage 3 — (zu § 9 Absatz 1 Satz 1)
 
+(Fundstelle: BGBl. 2025 I Nr. 277, S. 22 – 28)
+
 ### Anlage 4 — (zu § 9 Absatz 4 Satz 1)
+
+(Fundstelle: BGBl. I 2022, 2683 – 2689)
 
 ### Anlage 5 — (zu § 9 Absatz 5)
 
+(Fundstelle: BGBl. 2025 I Nr. 277, S. 29 – 33)
+
 ### Anlage 6 — (zu § 9 Absatz 5)
 
+(Fundstelle: BGBl. 2025 I Nr. 277, S. 34 – 49)
+
 ### Anlage 7 — (zu § 17 Absatz 1)
+
+(Fundstelle: BGBl. 2025 I Nr. 277, S. 50 – 61)

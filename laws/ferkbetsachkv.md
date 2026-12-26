@@ -13,6 +13,8 @@ Auf Grund
 
 – des Artikels 2 des Gesetzes zu dem Europäischen Übereinkommen vom 10. März 1976 zum Schutz von Tieren in landwirtschaftlichen Tierhaltungen vom 25. Januar 1978 (BGBl. 1978 II S. 113), der zuletzt durch Artikel 597 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist,
 
+verordnet das Bundesministerium für Ernährung und Landwirtschaft:
+
 ### § 1 — Anwendungsbereich
 
 Diese Verordnung regelt die Durchführung der Betäubung von unter acht Tage alten männlichen Schweinen (Ferkel) zum Zweck der Kastration durch andere sachkundige Personen als Tierärzte oder Tierärztinnen einschließlich der Anforderungen an die Sachkunde dieser Personen sowie an das Verfahren der Kastration unter der Betäubung.
@@ -41,6 +43,8 @@ Das zum Erreichen der Betäubung durch Isofluran angewendete Tierarzneimittel mu
 
 3. mit geeigneten Instrumenten
 
+zu erfolgen, insbesondere darf die Kastration nicht durch Herausreißen der Hoden durchgeführt werden.
+
 (5) Im Anschluss an die Kastration trifft die sachkundige Person geeignete Maßnahmen zur Nachsorge.
 
 ### § 5 — Orte und Narkosegeräte
@@ -68,6 +72,8 @@ Das zum Erreichen der Betäubung durch Isofluran angewendete Tierarzneimittel mu
 1. an einem Lehrgang, der die theoretischen Grundlagen der Durchführung der Betäubung von Ferkeln zum Zweck der Kastration vermittelt und
 
 2. an einer anschließenden Praxisphase zur Übung der praktischen Durchführung der Betäubung von Ferkeln zum Zweck der Kastration unter ständiger Aufsicht und Anleitung eines Tierarztes oder einer Tierärztin
+
+erworben.
 
 (2) Der Sachkundenachweis wird durch die zuständige Behörde auf Antrag erteilt, sofern folgende Voraussetzungen erfüllt sind:
 
@@ -101,9 +107,29 @@ Das zum Erreichen der Betäubung durch Isofluran angewendete Tierarzneimittel mu
 
 1. umfasst mindestens zwölf Stunden,
 
-2. vermittelt die theoretischen Grundlagen auf den Gebieten: a)einschlägige tierschutzrechtliche und arzneimittelrechtliche Vorschriften,b)Anatomie der männlichen Geschlechtsorgane beim Ferkel sowie von der normalen anatomischen Beschaffenheit abweichende Verhältnisse, die das Hinzuziehen eines Tierarztes oder einer Tierärztin erfordern,c)Physiologie des Herz-Kreislauf-Systems und klinische Parameter zur Feststellung der Narkosefähigkeit,d)Grundlagen der Schmerzausschaltung, Kennzeichen der erfolgten Schmerzausschaltung, Schmerzäußerungen, Narkoseüberwachung insbesondere hinsichtlich der Narkosetiefe beim Ferkel sowie Wirkungsweise von Schmerzmitteln und Isofluran,e)Durchführung der Ferkelkastration unter Isoflurannarkose unter Berücksichtigung von Voruntersuchung und Vorbehandlung, Maßnahmen zur Stressminderung und Nachsorge,f)Erkennung und Behandlung von Narkosezwischenfällen,g)ordnungsgemäßer Umgang mit und Entsorgung von Tierarzneimitteln nach den §§ 3 und 4 Absatz 1 sowie deren Lagerung, Dosierung, bestimmungsgemäße Anwendung und mögliche Nebenwirkungen,h)Hygienemanagement und Desinfektion,i)Aufbau, Bedienung, Lagerung, Reinigung und Wartung von Narkosegeräten, einschlägige tierschutzrechtliche und arzneimittelrechtliche Vorschriften, Anatomie der männlichen Geschlechtsorgane beim Ferkel sowie von der normalen anatomischen Beschaffenheit abweichende Verhältnisse, die das Hinzuziehen eines Tierarztes oder einer Tierärztin erfordern, Physiologie des Herz-Kreislauf-Systems und klinische Parameter zur Feststellung der Narkosefähigkeit, Grundlagen der Schmerzausschaltung, Kennzeichen der erfolgten Schmerzausschaltung, Schmerzäußerungen, Narkoseüberwachung insbesondere hinsichtlich der Narkosetiefe beim Ferkel sowie Wirkungsweise von Schmerzmitteln und Isofluran, Durchführung der Ferkelkastration unter Isoflurannarkose unter Berücksichtigung von Voruntersuchung und Vorbehandlung, Maßnahmen zur Stressminderung und Nachsorge, Erkennung und Behandlung von Narkosezwischenfällen, ordnungsgemäßer Umgang mit und Entsorgung von Tierarzneimitteln nach den §§ 3 und 4 Absatz 1 sowie deren Lagerung, Dosierung, bestimmungsgemäße Anwendung und mögliche Nebenwirkungen, Hygienemanagement und Desinfektion, Aufbau, Bedienung, Lagerung, Reinigung und Wartung von Narkosegeräten,
+2. vermittelt die theoretischen Grundlagen auf den Gebieten:
+
+a) einschlägige tierschutzrechtliche und arzneimittelrechtliche Vorschriften,
+
+b) Anatomie der männlichen Geschlechtsorgane beim Ferkel sowie von der normalen anatomischen Beschaffenheit abweichende Verhältnisse, die das Hinzuziehen eines Tierarztes oder einer Tierärztin erfordern,
+
+c) Physiologie des Herz-Kreislauf-Systems und klinische Parameter zur Feststellung der Narkosefähigkeit,
+
+d) Grundlagen der Schmerzausschaltung, Kennzeichen der erfolgten Schmerzausschaltung, Schmerzäußerungen, Narkoseüberwachung insbesondere hinsichtlich der Narkosetiefe beim Ferkel sowie Wirkungsweise von Schmerzmitteln und Isofluran,
+
+e) Durchführung der Ferkelkastration unter Isoflurannarkose unter Berücksichtigung von Voruntersuchung und Vorbehandlung, Maßnahmen zur Stressminderung und Nachsorge,
+
+f) Erkennung und Behandlung von Narkosezwischenfällen,
+
+g) ordnungsgemäßer Umgang mit und Entsorgung von Tierarzneimitteln nach den §§ 3 und 4 Absatz 1 sowie deren Lagerung, Dosierung, bestimmungsgemäße Anwendung und mögliche Nebenwirkungen,
+
+h) Hygienemanagement und Desinfektion,
+
+i) Aufbau, Bedienung, Lagerung, Reinigung und Wartung von Narkosegeräten,
 
 3. beinhaltet eine Demonstration der ordnungsgemäßen Durchführung der Ferkelkastration unter Isoflurannarkose unter Berücksichtigung eines schonenden Umgangs mit dem Ferkel, der Voruntersuchung und Vorbehandlung gemäß § 4 Absatz 1, des Umgangs mit und der Dosierung von Tierarzneimitteln im Sinne des § 3, der Narkoseüberwachung und Nachsorge.
+
+Im Anschluss an den Lehrgang ist eine Prüfung abzulegen, die die Inhalte nach Satz 1 Nummer 2 umfasst. Die Prüfung wird vor einem Prüfungsausschuss abgelegt. Der Prüfungsausschuss besteht aus einem Tierarzt oder einer Tierärztin und mindestens einem weiteren geeigneten Mitglied; er wird von der zuständigen Behörde bestellt. Mindestens ein Mitglied des Prüfungsausschusses darf nicht in einer persönlichen oder wirtschaftlichen Beziehung zum Prüfling stehen. Die Prüfung ist schriftlich und mündlich durchzuführen. Über den Verlauf und das Ergebnis der mündlichen Prüfung ist ein Protokoll zu erstellen. Der Prüfling erhält einen Nachweis über eine erfolgreich abgelegte Prüfung.
 
 (3) Die Praxisphase beginnt frühestens nach der erfolgreich abgelegten Prüfung der theoretischen Kenntnisse und muss unter der ständigen Aufsicht und Anleitung eines Tierarztes oder einer Tierärztin entweder auf dem Betrieb eines Landwirts oder einer Landwirtin oder in einer Einrichtung nach Absatz 1 erfolgen. Die Praxisphase schließt mit einer Prüfung ab, in der praktische Fähigkeiten auf den Gebieten
 
@@ -116,6 +142,8 @@ Das zum Erreichen der Betäubung durch Isofluran angewendete Tierarzneimittel mu
 4. Narkoseüberwachung und Beurteilung der Narkosetiefe beim Ferkel und
 
 5. Hygiene und Desinfektion
+
+nachgewiesen werden müssen. Zulassungsvoraussetzung für die Prüfung ist der Nachweis über die erfolgreich abgelegte Prüfung der theoretischen Kenntnisse und eine Bescheinigung des anleitenden Tierarztes oder der anleitenden Tierärztin über die absolvierte Praxisphase. Die Prüfung wird von einem Tierarzt oder einer Tierärztin abgenommen, der oder die von der zuständigen Behörde bestellt wird und nicht in einer persönlichen oder wirtschaftlichen Beziehung zum Prüfling stehen darf. Der Prüfling erhält einen Nachweis über eine erfolgreich abgelegte Prüfung.
 
 (4) Die Überprüfung der praktischen Fähigkeiten nach § 6 Absatz 5 Satz 1 besteht aus einer Demonstration der praktischen Fähigkeiten durch die sachkundige Person unter Aufsicht eines Tierarztes oder einer Tierärztin. Die praktischen Fähigkeiten gelten als erfolgreich demonstriert, wenn die sachkundige Person die Durchführung der Betäubung bei der Ferkelkastration ordnungsgemäß gezeigt hat. Die sachkundige Person erhält einen Nachweis über die Teilnahme an einer Überprüfung der praktischen Fähigkeiten.
 

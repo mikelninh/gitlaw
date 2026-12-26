@@ -1,5 +1,4 @@
-# Verordnung zur Freistellung von Versicherungsunternehmen von der Aufsicht
-nach dem Versicherungsaufsichtsgesetz
+# Verordnung zur Freistellung von Versicherungsunternehmen von der Aufsicht nach dem Versicherungsaufsichtsgesetz
 
 **Abkürzung:** VAFreistV 1994
 **Ausfertigungsdatum:** 1994-10-12

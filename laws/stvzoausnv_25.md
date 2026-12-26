@@ -1,5 +1,4 @@
-# Fünfundzwanzigste Verordnung über Ausnahmen von den Vorschriften der
-Straßenverkehrs-Zulassungs-Ordnung
+# Fünfundzwanzigste Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung
 
 **Abkürzung:** StVZOAusnV 25
 **Ausfertigungsdatum:** 1976-07-01
@@ -17,13 +16,13 @@ Auf Grund des § 6 Abs. 1 Nr. 3 sowie des Absatzes 3 des Straßenverkehrsgesetze
 
 (2) Dies gilt nur, wenn
 
-1.
+1. der Hersteller der Vorrichtung dem Halter unter Berücksichtigung des § 3 dieser Verordnung bescheinigt, daß nach dem Gutachten eines amtlich anerkannten Sachverständigen für den Kraftfahrzeugverkehr die Vorrichtung und ihre Eignung für Fahrzeuge des vom Halter verwendeten Typs den Vorschriften der StVZO entspricht,
 
-2.
+2. die Anbringung vom Hersteller der Vorrichtung oder in einer von diesem ermächtigten Werkstatt vorgenommen wird,
 
-3.
+3. die Werkstatt in der Bescheinigung nach Nummer 1 den Namen des Fahrzeughalters und die Fahrgestellnummer des Fahrzeugs einträgt sowie die Bescheinigung dem Halter aushändigt und
 
-4.
+4. der Halter die Bescheinigung zuständigen Personen auf Verlangen zur Prüfung aushändigt oder die Anbringung der Vorrichtung in den Fahrzeugpapieren vermerkt ist.
 
 ### § 2
 

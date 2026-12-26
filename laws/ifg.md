@@ -26,11 +26,29 @@ Im Sinne dieses Gesetzes ist
 
 Der Anspruch auf Informationszugang besteht nicht,
 
-1. wenn das Bekanntwerden der Information nachteilige Auswirkungen haben kann aufa)internationale Beziehungen, b)militärische und sonstige sicherheitsempfindliche Belange der Bundeswehr, c)Belange der inneren oder äußeren Sicherheit, d)Kontroll- oder Aufsichtsaufgaben der Finanz-, Wettbewerbs- und Regulierungsbehörden, e)Angelegenheiten der externen Finanzkontrolle, f)Maßnahmen zum Schutz vor unerlaubtem Außenwirtschaftsverkehr, g)die Durchführung eines laufenden Gerichtsverfahrens, den Anspruch einer Person auf ein faires Verfahren oder die Durchführung strafrechtlicher, ordnungswidrigkeitsrechtlicher oder disziplinarischer Ermittlungen, internationale Beziehungen, militärische und sonstige sicherheitsempfindliche Belange der Bundeswehr, Belange der inneren oder äußeren Sicherheit, Kontroll- oder Aufsichtsaufgaben der Finanz-, Wettbewerbs- und Regulierungsbehörden, Angelegenheiten der externen Finanzkontrolle, Maßnahmen zum Schutz vor unerlaubtem Außenwirtschaftsverkehr, die Durchführung eines laufenden Gerichtsverfahrens, den Anspruch einer Person auf ein faires Verfahren oder die Durchführung strafrechtlicher, ordnungswidrigkeitsrechtlicher oder disziplinarischer Ermittlungen,
+1. wenn das Bekanntwerden der Information nachteilige Auswirkungen haben kann auf
+
+a) internationale Beziehungen,
+
+b) militärische und sonstige sicherheitsempfindliche Belange der Bundeswehr,
+
+c) Belange der inneren oder äußeren Sicherheit,
+
+d) Kontroll- oder Aufsichtsaufgaben der Finanz-, Wettbewerbs- und Regulierungsbehörden,
+
+e) Angelegenheiten der externen Finanzkontrolle,
+
+f) Maßnahmen zum Schutz vor unerlaubtem Außenwirtschaftsverkehr,
+
+g) die Durchführung eines laufenden Gerichtsverfahrens, den Anspruch einer Person auf ein faires Verfahren oder die Durchführung strafrechtlicher, ordnungswidrigkeitsrechtlicher oder disziplinarischer Ermittlungen,
 
 2. wenn das Bekanntwerden der Information die öffentliche Sicherheit gefährden kann,
 
-3. wenn und solangea)die notwendige Vertraulichkeit internationaler Verhandlungen oder b)die Beratungen von Behörden beeinträchtigt werden, die notwendige Vertraulichkeit internationaler Verhandlungen oder die Beratungen von Behörden beeinträchtigt werden,
+3. wenn und solange
+
+a) die notwendige Vertraulichkeit internationaler Verhandlungen oder
+
+b) die Beratungen von Behörden beeinträchtigt werden,
 
 4. wenn die Information einer durch Rechtsvorschrift oder durch die Allgemeine Verwaltungsvorschrift zum materiellen und organisatorischen Schutz von Verschlusssachen geregelten Geheimhaltungs- oder Vertraulichkeitspflicht oder einem Berufs- oder besonderen Amtsgeheimnis unterliegt,
 
@@ -58,8 +76,7 @@ Der Anspruch auf Informationszugang besteht nicht,
 
 (4) Name, Titel, akademischer Grad, Berufs- und Funktionsbezeichnung, Büroanschrift und -telekommunikationsnummer von Bearbeitern sind vom Informationszugang nicht ausgeschlossen, soweit sie Ausdruck und Folge der amtlichen Tätigkeit sind und kein Ausnahmetatbestand erfüllt ist.
 
-### § 6 — Schutz des geistigen Eigentums und von Betriebs- oder
-Geschäftsgeheimnissen
+### § 6 — Schutz des geistigen Eigentums und von Betriebs- oder Geschäftsgeheimnissen
 
 Der Anspruch auf Informationszugang besteht nicht, soweit der Schutz geistigen Eigentums entgegensteht. Zugang zu Betriebs- oder Geschäftsgeheimnissen darf nur gewährt werden, soweit der Betroffene eingewilligt hat.
 

@@ -6,8 +6,7 @@
 
 ---
 
-## Abschnitt 1: Sonderung von Grundstücken und
-dinglichen Nutzungsrechten
+## Abschnitt 1: Sonderung von Grundstücken und dinglichen Nutzungsrechten
 
 ### § 1 — Anwendungsbereich
 
@@ -153,8 +152,7 @@ Soweit ein Sonderungsverfahren nach diesem Gesetz anhängig und nicht ausgesetzt
 
 Die Kosten des Verwaltungsverfahrens tragen, soweit nichts Besonderes bestimmt ist, die Eigentümer der in den Sonderungsplan aufgenommenen Grundstücke im Verhältnis der Größe der Grundstücke. In den Fällen des § 3 tragen Eigentümer und Nutzer die auf das Grundstück entfallenden Kosten zu gleichen Teilen. Die Behörde kann eine abweichende Verteilung der Kosten nach billigem Ermessen namentlich dann anordnen, wenn die Rechtsverfolgung ganz oder teilweise mutwillig erscheint. Die Berichtigung des Grundbuchs ist kostenfrei. Im übrigen gilt § 108 Abs. 1 und 2 des Flurbereinigungsgesetzes sinngemäß.
 
-## Abschnitt 4: Rechtsschutz, Verhältnis zu anderen
-Verfahren
+## Abschnitt 4: Rechtsschutz, Verhältnis zu anderen Verfahren
 
 ### § 18 — Antrag auf gerichtliche Entscheidung
 

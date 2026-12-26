@@ -49,6 +49,8 @@ Diese Verordnung regelt die örtliche Zuständigkeit für die Durchführung des 
 
 16. Hamburg bei Wohnsitz oder gewöhnlichem Aufenthalt der Geschädigten in den Staaten Irland, Vereinigtes Königreich, Malta oder im übrigen Ausland.
 
+Die Zugehörigkeit eines Staates zu Afrika, Asien, Australien-Ozeanien, Nordamerika oder Südamerika ergibt sich aus der Anlage zu dieser Verordnung.
+
 (2) Verlegt die geschädigte Person ihren Wohnsitz oder gewöhnlichen Aufenthalt in einen anderen ausländischen Staat, so ist die Zuständigkeit nach Absatz 1 neu zu bestimmen.
 
 ### § 3 — Örtliche Zuständigkeit bei Antragstellung durch Angehörige, Hinterbliebene, Nahestehende und weitere Berechtigte
@@ -76,6 +78,10 @@ Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 Der Bundesrat hat zugestimmt.
 
 ### Anlage I — (zu § 2 Absatz 1 Satz 2)
+
+(Fundstelle: BGBl. 2023 I Nr. 303, S. 4 - 7)
+
+Afrika umfasst folgende Staaten:
 
 Ägypten
 
@@ -185,6 +191,8 @@ Uganda
 
 Zentralafrikanische Republik
 
+Asien umfasst folgende Staaten:
+
 Afghanistan
 
 Armenien
@@ -279,6 +287,8 @@ Vietnam
 
 Zypern
 
+Australien-Ozeanien umfasst folgende Staaten:
+
 Australien
 
 Fidschi
@@ -306,6 +316,8 @@ Tonga
 Tuvalu
 
 Vanuatu
+
+Nordamerika umfasst folgende Staaten:
 
 Antigua und Barbuda
 
@@ -350,6 +362,8 @@ Saint Lucia
 St. Vincent und die Grenadinen
 
 Vereinigte Staaten von Amerika
+
+Südamerika umfasst folgende Staaten:
 
 Argentinien
 

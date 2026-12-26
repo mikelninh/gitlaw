@@ -2,7 +2,7 @@
 
 **Abkürzung:** RDGEG
 **Ausfertigungsdatum:** 2007-12-12
-**Stand:** Zuletzt geändert durch Art. 6 G v. 10.3.2023 I Nr. 64
+**Stand:** Zuletzt geändert durch Art. 4 G v. 20.5.2026 I Nr. 152
 
 ---
 
@@ -26,17 +26,17 @@ Abweichend von § 1 Absatz 1 können Personen mit einer Erlaubnis zur Besorgung 
 
 (1) Kammerrechtsbeistände stehen in den nachfolgenden Vorschriften einem Rechtsanwalt gleich:
 
-1. § 79 Absatz 1 Satz 2 und Absatz 2 Satz 1, § 88 Absatz 2, § 121 Absatz 2 bis 4, § 122 Absatz 1, den §§ 126, 130d und 133 Absatz 2, den §§ 135, 157 und 169 Absatz 2, den §§ 174, 195 und 317 Absatz 5 Satz 2, § 348 Absatz 1 Satz 2 Nummer 2 Buchstabe d, § 397 Absatz 2 und § 702 Absatz 2 Satz 2 der Zivilprozessordnung,
+1. § 79 Absatz 1 Satz 2 und Absatz 2 Satz 1, § 88 Absatz 2, § 121 Absatz 2 bis 4, § 122 Absatz 1, den §§ 126, 130d und 133 Absatz 2, den §§ 135, 157 und 169 Absatz 2, den §§ 174, 195 und 317 Absatz 5 Satz 2, § 348 Absatz 1 Satz 2 Nummer 2 Buchstabe d, § 397 Absatz 2, § 702 Absatz 2 Satz 2 und den §§ 752a und 753a der Zivilprozessordnung,
 
-2. § 10 Absatz 2 Satz 1, § 11 Satz 4, § 13 Absatz 4, den §§ 14b und 78 Absatz 2 bis 4 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+2. § 10 Absatz 2 Satz 1, § 11 Satz 4, § 13 Absatz 4, den §§ 14b, 78 Absatz 2 bis 4 und § 95 Absatz 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
 
-3. § 11 Absatz 2 Satz 1 und § 46g des Arbeitsgerichtsgesetzes,
+3. § 11 Absatz 2 Satz 1 sowie den §§ 46g und 62 Absatz 3 des Arbeitsgerichtsgesetzes,
 
-4. den §§ 65d und 73 Absatz 2 Satz 1 und Absatz 6 Satz 5 des Sozialgerichtsgesetzes, wenn nicht die Erlaubnis das Sozial- und Sozialversicherungsrecht ausschließt,
+4. den §§ 65d, 73 Absatz 2 Satz 1 und Absatz 6 Satz 5 und § 198 Absatz 4 des Sozialgerichtsgesetzes, wenn nicht die Erlaubnis das Sozial- und Sozialversicherungsrecht ausschließt,
 
-5. den §§ 55d und 67 Absatz 2 Satz 1 und Absatz 6 Satz 4 der Verwaltungsgerichtsordnung,
+5. den §§ 55d, 67 Absatz 2 Satz 1 und Absatz 6 Satz 4 und § 167 Absatz 3 der Verwaltungsgerichtsordnung,
 
-6. den §§ 52d und 62 Absatz 2 Satz 1 und Absatz 6 Satz 4 der Finanzgerichtsordnung, wenn die Erlaubnis die geschäftsmäßige Hilfeleistung in Steuersachen umfasst.
+6. den §§ 52d, 62 Absatz 2 Satz 1 und Absatz 6 Satz 4 und § 151 Absatz 5 der Finanzgerichtsordnung, wenn die Erlaubnis die geschäftsmäßige Hilfeleistung in Steuersachen umfasst.
 
 (2) Registrierte Erlaubnisinhaber stehen im Sinn von § 79 Abs. 2 Satz 1 der Zivilprozessordnung, § 10 Abs. 2 Satz 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, § 11 Abs. 2 Satz 1 des Arbeitsgerichtsgesetzes, § 73 Abs. 2 Satz 1 des Sozialgerichtsgesetzes, § 67 Abs. 2 Satz 1 der Verwaltungsgerichtsordnung und § 62 Abs. 2 Satz 1 der Finanzgerichtsordnung einem Rechtsanwalt gleich, soweit ihnen die gerichtliche Vertretung oder das Auftreten in der Verhandlung
 
@@ -49,6 +49,8 @@ Abweichend von § 1 Absatz 1 können Personen mit einer Erlaubnis zur Besorgung 
 4. nach § 67 der Verwaltungsgerichtsordnung in der bis zum 30. Juni 2008 geltenden Fassung oder
 
 5. nach § 13 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit in der bis zum 30. Juni 2008 geltenden Fassung
+
+gestattet war. In den Fällen des Satzes 1 Nummer 1 bis 3 ist der Umfang der Befugnis zu registrieren und im Rechtsdienstleistungsregister bekanntzumachen.
 
 (3) Das Gericht weist registrierte Erlaubnisinhaber, soweit sie nicht nach Maßgabe des Absatzes 2 zur gerichtlichen Vertretung oder zum Auftreten in der Verhandlung befugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann registrierten Erlaubnisinhabern durch unanfechtbaren Beschluss die weitere Vertretung oder das weitere Auftreten in der Verhandlung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.§ 335 Abs. 1 Nr. 5 der Zivilprozessordnung gilt entsprechend.
 
@@ -91,6 +93,8 @@ Die Berufsbezeichnung „Rechtsbeistand“ oder eine ihr zum Verwechseln ähnlic
 1. in denen am 31. Dezember 2024 Prüfungen noch nicht abgeschlossen waren und
 
 2. bei denen in dem in Satz 3 genannten Zeitraum der Fall des Absatzes 2 Satz 1 eingetreten ist.
+
+Die Sätze 1 bis 3 gelten nicht für Akten, die Absatz 2 Satz 1 unterfallen.
 
 (2) Die Zuständigkeit für die Aufbewahrung von Akten, bei denen die Fristen nach § 7 der Rechtsdienstleistungsverordnung vor dem 1. Januar 2025 begonnen haben, bestimmt sich nach § 19 des Rechtsdienstleistungsgesetzes in der bis zum 31. Dezember 2024 geltenden Fassung. Die Zuständigkeit für vor dem 1. Januar 2025 wegen Zuwiderhandlungen nach § 20 Absatz 1 oder 2 des Rechtsdienstleistungsgesetzes eingeleitete Bußgeldverfahren verbleibt auch nach dem 31. Dezember 2024 bei den an diesem Tag für diese Verfahren sachlich zuständigen Verwaltungsbehörden.
 

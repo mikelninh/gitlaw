@@ -3,6 +3,7 @@
 **Abkürzung:** KlaCbMstrV 2020
 **Ausfertigungsdatum:** 2019-12-17
 **Stand:** Geändert durch Art. 2 Abs. 90 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-131 v. 23.7.1997 I 1912 (KlaCbMstrV)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Klavier- und Cembalobauer-Handwerk hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf die Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Klavier- und Cembalobauer-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Klavier- und Cembalobauer-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -30,9 +53,33 @@ In den Teilen I und II der Meisterprüfung im Klavier- und Cembalobauer-Handwerk
 
 6. Maßnahmen zur Beseitigung von Fehlern und Schäden sowie zur Veränderung und Verbesserung des Klangs, der Spielart und Optik erarbeiten und begründen,
 
-7. Leistungen erbringen, insbesondere a)Messungen durchführen sowie Klang, Spielart und Optik beurteilen,b)Skizzen, Konstruktionszeichnungen, auch rechnergestützt, erstellen, bewerten und korrigieren sowie Berechnungen durchführen,c)Klang, Spielart und Optik unter Berücksichtigung der Kundenwünsche, des Verwendungszwecks und der Instrumenteneigenschaften verändern,d)Bauteile und Verbindungen reparieren, herstellen und austauschen sowiee)besaitete Tasteninstrumente vorstimmen, regulieren, stimmen und intonieren, Messungen durchführen sowie Klang, Spielart und Optik beurteilen, Skizzen, Konstruktionszeichnungen, auch rechnergestützt, erstellen, bewerten und korrigieren sowie Berechnungen durchführen, Klang, Spielart und Optik unter Berücksichtigung der Kundenwünsche, des Verwendungszwecks und der Instrumenteneigenschaften verändern, Bauteile und Verbindungen reparieren, herstellen und austauschen sowie besaitete Tasteninstrumente vorstimmen, regulieren, stimmen und intonieren,
+7. Leistungen erbringen, insbesondere
 
-8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Eigenschaften von Materialien, Bauweisen und Herstellungstechniken besaiteter Tasteninstrumente,b)die musiktheoretischen sowie physikalischen Erkenntnisse zur Klangerzeugung und -gestaltung,c)die historischen Materialien, Baustile und Bauweisen,d)die berufsbezogenen Rechtsvorschriften und technischen Normen,e)die allgemein anerkannten Regeln der Technik,f)das einzusetzende Personal sowie die Materialien, Maschinen, Werkzeuge undg)die Möglichkeiten zum Einsatz von Auszubildenden, die Eigenschaften von Materialien, Bauweisen und Herstellungstechniken besaiteter Tasteninstrumente, die musiktheoretischen sowie physikalischen Erkenntnisse zur Klangerzeugung und -gestaltung, die historischen Materialien, Baustile und Bauweisen, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, Maschinen, Werkzeuge und die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Messungen durchführen sowie Klang, Spielart und Optik beurteilen,
+
+b) Skizzen, Konstruktionszeichnungen, auch rechnergestützt, erstellen, bewerten und korrigieren sowie Berechnungen durchführen,
+
+c) Klang, Spielart und Optik unter Berücksichtigung der Kundenwünsche, des Verwendungszwecks und der Instrumenteneigenschaften verändern,
+
+d) Bauteile und Verbindungen reparieren, herstellen und austauschen sowie
+
+e) besaitete Tasteninstrumente vorstimmen, regulieren, stimmen und intonieren,
+
+8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Eigenschaften von Materialien, Bauweisen und Herstellungstechniken besaiteter Tasteninstrumente,
+
+b) die musiktheoretischen sowie physikalischen Erkenntnisse zur Klangerzeugung und -gestaltung,
+
+c) die historischen Materialien, Baustile und Bauweisen,
+
+d) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+e) die allgemein anerkannten Regeln der Technik,
+
+f) das einzusetzende Personal sowie die Materialien, Maschinen, Werkzeuge und
+
+g) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 9. Unteraufträge, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, vergeben und deren Ausführung kontrollieren,
 
@@ -138,11 +185,45 @@ In den Teilen I und II der Meisterprüfung im Klavier- und Cembalobauer-Handwerk
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Klavier- und Cembalobauer-Betriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,b)Verfahren zur Analyse der Eigenschaften von besaiteten Tasteninstrumenten und deren Umgebungsbedingungen erläutern und bewerten und fehlerhafte Vorleistungen erkennen,c)Vorgehensweise zur Durchführung von Messungen mit analogen und digitalen Messgeräten beschreiben und Messergebnisse beurteilen,d)Schäden und Fehler an besaiteten Tasteninstrumenten erkennen sowie mögliche Ursachen identifizieren,e)historische Bauweisen und Baustile erläutern und Instrumente Epochen zuordnen sowief)Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung, Verfahren zur Analyse der Eigenschaften von besaiteten Tasteninstrumenten und deren Umgebungsbedingungen erläutern und bewerten und fehlerhafte Vorleistungen erkennen, Vorgehensweise zur Durchführung von Messungen mit analogen und digitalen Messgeräten beschreiben und Messergebnisse beurteilen, Schäden und Fehler an besaiteten Tasteninstrumenten erkennen sowie mögliche Ursachen identifizieren, historische Bauweisen und Baustile erläutern und Instrumente Epochen zuordnen sowie Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Werkzeugen, Maschinen und Personal, auch unter Berücksichtigung akustischer Eigenschaften von Materialien, Umgebungsbedingungen und Einsatzzweck eines Instruments und einzusetzender Verfahren, entwickeln, erläutern und begründen,b)Sicherheits-, Gesundheits-, Haftungs- und Umweltrisiken bewerten und Konsequenzen ableiten,c)Skizzen und Konstruktionen für Bauteile von besaiteten Tasteninstrumenten, insbesondere für Korpusse, akustische Anlagen und Spielwerke unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren und zur Bauteildimensionierung Berechnungen unter Berücksichtigung von akustischen Eigenschaften durchführen,d)Einsatzmöglichkeiten von elektrischen und elektronischen Zusatzeinrichtungen erläutern und bewerten,e)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten undf)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, klangliche Gesichtspunkte und bauartbedingte Eigenschaften erläutern und abwägen sowie dafür eine Lösung auswählen und die Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Werkzeugen, Maschinen und Personal, auch unter Berücksichtigung akustischer Eigenschaften von Materialien, Umgebungsbedingungen und Einsatzzweck eines Instruments und einzusetzender Verfahren, entwickeln, erläutern und begründen, Sicherheits-, Gesundheits-, Haftungs- und Umweltrisiken bewerten und Konsequenzen ableiten, Skizzen und Konstruktionen für Bauteile von besaiteten Tasteninstrumenten, insbesondere für Korpusse, akustische Anlagen und Spielwerke unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren und zur Bauteildimensionierung Berechnungen unter Berücksichtigung von akustischen Eigenschaften durchführen, Einsatzmöglichkeiten von elektrischen und elektronischen Zusatzeinrichtungen erläutern und bewerten, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, klangliche Gesichtspunkte und bauartbedingte Eigenschaften erläutern und abwägen sowie dafür eine Lösung auswählen und die Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen mit Kunden vereinbaren, hierzu zählen insbesondere a)Personal-, Material- und Maschinenaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Maschinenaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Verfahren zur Analyse der Eigenschaften von besaiteten Tasteninstrumenten und deren Umgebungsbedingungen erläutern und bewerten und fehlerhafte Vorleistungen erkennen,
+
+c) Vorgehensweise zur Durchführung von Messungen mit analogen und digitalen Messgeräten beschreiben und Messergebnisse beurteilen,
+
+d) Schäden und Fehler an besaiteten Tasteninstrumenten erkennen sowie mögliche Ursachen identifizieren,
+
+e) historische Bauweisen und Baustile erläutern und Instrumente Epochen zuordnen sowie
+
+f) Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Werkzeugen, Maschinen und Personal, auch unter Berücksichtigung akustischer Eigenschaften von Materialien, Umgebungsbedingungen und Einsatzzweck eines Instruments und einzusetzender Verfahren, entwickeln, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits-, Haftungs- und Umweltrisiken bewerten und Konsequenzen ableiten,
+
+c) Skizzen und Konstruktionen für Bauteile von besaiteten Tasteninstrumenten, insbesondere für Korpusse, akustische Anlagen und Spielwerke unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren und zur Bauteildimensionierung Berechnungen unter Berücksichtigung von akustischen Eigenschaften durchführen,
+
+d) Einsatzmöglichkeiten von elektrischen und elektronischen Zusatzeinrichtungen erläutern und bewerten,
+
+e) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten und
+
+f) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, klangliche Gesichtspunkte und bauartbedingte Eigenschaften erläutern und abwägen sowie dafür eine Lösung auswählen und die Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen mit Kunden vereinbaren, hierzu zählen insbesondere
+
+a) Personal-, Material- und Maschinenaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Klavier- und Cembalobauer-Betriebs erbringen, kontrollieren und übergeben“
 
@@ -150,11 +231,51 @@ In den Teilen I und II der Meisterprüfung im Klavier- und Cembalobauer-Handwerk
 
 (2) Das Handlungsfeld „Leistungen eines Klavier- und Cembalobauer-Betriebs erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Leistungserbringung vorbereiten, hierzu zählen insbesondere a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen und dabei unter Berücksichtigung einzusetzender Instandhaltungs- und Herstellungsverfahren den Einsatz von Personal, Material, Werkzeugen und Maschinen planen,b)mögliche Störungen, auch in der Zusammenarbeit mit anderen Betrieben und Zulieferern, in Planungen einbeziehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)Handhabungshinweise und Produktinformationen für mechanische, elektrische und elektronische Bauteile leistungsbezogen auswerten und erläutern,d)Arbeitspläne, Konstruktions- und Fertigungszeichnungen, Montageanweisungen erarbeiten, bewerten und korrigieren sowiee)vorbereitende Messungen durchführen, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen und dabei unter Berücksichtigung einzusetzender Instandhaltungs- und Herstellungsverfahren den Einsatz von Personal, Material, Werkzeugen und Maschinen planen, mögliche Störungen, auch in der Zusammenarbeit mit anderen Betrieben und Zulieferern, in Planungen einbeziehen und Auswirkungen bewerten sowie Lösungen entwickeln, Handhabungshinweise und Produktinformationen für mechanische, elektrische und elektronische Bauteile leistungsbezogen auswerten und erläutern, Arbeitspläne, Konstruktions- und Fertigungszeichnungen, Montageanweisungen erarbeiten, bewerten und korrigieren sowie vorbereitende Messungen durchführen,
+1. die Leistungserbringung vorbereiten, hierzu zählen insbesondere
 
-2. die Leistungen erbringen, hierzu zählen insbesondere a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,c)Fehler und Mängel in der Leistungserbringung erläutern sowie Maßnahmen zur Beseitigung ableiten,d)Vorgehensweise zur Instandhaltung und Herstellung von Bauteilen, insbesondere durch Sägen, Bohren, Stemmen, Fräsen und Biegen auswählen, Auswahl begründen und Ergebnisse bewerten,e)Vorgehensweise zur Oberflächenbehandlung von Bauteilen, insbesondere Furnieren, Schleifen und Polieren beschreiben und auswählen, Auswahl begründen und Ergebnisse bewerten,f)Vorgehensweise zur Herstellung von Verbindungen, insbesondere durch Schrauben, Stiften, Dübeln, Leimen und Kleben, mit ihren Auswirkungen auf das Klangverhalten beschreiben, auswählen, Auswahl begründen und Ergebnisse bewerten sowieg)Stimm-, Regulierungs- und Intonationsverfahren in Abhängigkeit von Materialeigenschaften, Bauweisen und Nutzungsgrad beschreiben, auswählen, Auswahl begründen und Ergebnisse bewerten, sowie berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten, Fehler und Mängel in der Leistungserbringung erläutern sowie Maßnahmen zur Beseitigung ableiten, Vorgehensweise zur Instandhaltung und Herstellung von Bauteilen, insbesondere durch Sägen, Bohren, Stemmen, Fräsen und Biegen auswählen, Auswahl begründen und Ergebnisse bewerten, Vorgehensweise zur Oberflächenbehandlung von Bauteilen, insbesondere Furnieren, Schleifen und Polieren beschreiben und auswählen, Auswahl begründen und Ergebnisse bewerten, Vorgehensweise zur Herstellung von Verbindungen, insbesondere durch Schrauben, Stiften, Dübeln, Leimen und Kleben, mit ihren Auswirkungen auf das Klangverhalten beschreiben, auswählen, Auswahl begründen und Ergebnisse bewerten sowie Stimm-, Regulierungs- und Intonationsverfahren in Abhängigkeit von Materialeigenschaften, Bauweisen und Nutzungsgrad beschreiben, auswählen, Auswahl begründen und Ergebnisse bewerten, sowie
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen und dabei unter Berücksichtigung einzusetzender Instandhaltungs- und Herstellungsverfahren den Einsatz von Personal, Material, Werkzeugen und Maschinen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Lösungen für Reklamationen und Kundeneinwände unter Berücksichtigung rechtlicher Aspekte erarbeiten und erläutern sowieh)Serviceleistungen erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Lösungen für Reklamationen und Kundeneinwände unter Berücksichtigung rechtlicher Aspekte erarbeiten und erläutern sowie Serviceleistungen erläutern und bewerten.
+b) mögliche Störungen, auch in der Zusammenarbeit mit anderen Betrieben und Zulieferern, in Planungen einbeziehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) Handhabungshinweise und Produktinformationen für mechanische, elektrische und elektronische Bauteile leistungsbezogen auswerten und erläutern,
+
+d) Arbeitspläne, Konstruktions- und Fertigungszeichnungen, Montageanweisungen erarbeiten, bewerten und korrigieren sowie
+
+e) vorbereitende Messungen durchführen,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,
+
+c) Fehler und Mängel in der Leistungserbringung erläutern sowie Maßnahmen zur Beseitigung ableiten,
+
+d) Vorgehensweise zur Instandhaltung und Herstellung von Bauteilen, insbesondere durch Sägen, Bohren, Stemmen, Fräsen und Biegen auswählen, Auswahl begründen und Ergebnisse bewerten,
+
+e) Vorgehensweise zur Oberflächenbehandlung von Bauteilen, insbesondere Furnieren, Schleifen und Polieren beschreiben und auswählen, Auswahl begründen und Ergebnisse bewerten,
+
+f) Vorgehensweise zur Herstellung von Verbindungen, insbesondere durch Schrauben, Stiften, Dübeln, Leimen und Kleben, mit ihren Auswirkungen auf das Klangverhalten beschreiben, auswählen, Auswahl begründen und Ergebnisse bewerten sowie
+
+g) Stimm-, Regulierungs- und Intonationsverfahren in Abhängigkeit von Materialeigenschaften, Bauweisen und Nutzungsgrad beschreiben, auswählen, Auswahl begründen und Ergebnisse bewerten, sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Lösungen für Reklamationen und Kundeneinwände unter Berücksichtigung rechtlicher Aspekte erarbeiten und erläutern sowie
+
+h) Serviceleistungen erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Klavier- und Cembalobauer-Betrieb führen und organisieren“
 
@@ -162,15 +283,65 @@ In den Teilen I und II der Meisterprüfung im Klavier- und Cembalobauer-Handwerk
 
 (2) Das Handlungsfeld „Einen Klavier- und Cembalobauer-Betrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten,e)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen undf)Angebote für standardisierbare Leistungen zur Wartung und Pflege besaiteter Tasteninstrumenten erstellen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten, Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen und Angebote für standardisierbare Leistungen zur Wartung und Pflege besaiteter Tasteninstrumenten erstellen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Klavier- und Cembalobauer-Handwerk, planen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Klavier- und Cembalobauer-Handwerk, planen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung der Werkstatt, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz planen und begründen,d)Instandhaltung von Werkzeugen und Maschinen planen sowiee)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen und Maschinen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung der Werkstatt, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz planen und begründen, Instandhaltung von Werkzeugen und Maschinen planen sowie Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen und Maschinen.
+d) Maßnahmen zur Effizienzsteigerung ableiten,
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen und
+
+f) Angebote für standardisierbare Leistungen zur Wartung und Pflege besaiteter Tasteninstrumenten erstellen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Klavier- und Cembalobauer-Handwerk, planen sowie
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung der Werkstatt, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz planen und begründen,
+
+d) Instandhaltung von Werkzeugen und Maschinen planen sowie
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen und Maschinen.
 
 ### § 12 — Gewichtung; Bestehen der Prüfung in Teil II
 

@@ -3,6 +3,7 @@
 **Abkürzung:** BrexitÜG
 **Ausfertigungsdatum:** 2019-03-27
 **Stand:** Geändert durch Art. 9 G v. 21.12.2019 I 2875
+**Hinweis:** G in Kraft gem. Art. 4 Abs. 1 iVm Bek. v. 25.2.2020 I 316 mWv 1.2.2020
 
 ---
 

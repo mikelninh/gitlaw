@@ -12,3 +12,5 @@ Auf Grund des § 850c Absatz 2a Satz 2 der Zivilprozessordnung, der durch Artike
 Die unpfändbaren Beträge nach § 850c Absatz 1 und 2 Satz 2 der Zivilprozessordnung bleiben für den Zeitraum vom 1. Juli 2009 bis zum 30. Juni 2011 unverändert.
 
 ### Schlussformel
+
+Die Bundesministerin der Justiz

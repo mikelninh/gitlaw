@@ -1,6 +1,4 @@
-# Gesetz über Altschuldenhilfen für Kommunale Wohnungsunternehmen,
-Wohnungsgenossenschaften und private Vermieter in dem in Artikel 3 des
-Einigungsvertrages genannten Gebiet
+# Gesetz über Altschuldenhilfen für Kommunale Wohnungsunternehmen, Wohnungsgenossenschaften und private Vermieter in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
 
 **Abkürzung:** AltSchG
 **Ausfertigungsdatum:** 1993-06-23
@@ -26,6 +24,8 @@ Den in diesem Gesetz bezeichneten Wohnungsunternehmen und privaten Vermietern mi
 
 4. private Vermieter von Wohnraum, die die Verfügungsbefugnis über die Wohnung haben. Für Wohnungsbestände im Eigentum der Treuhandanstalt und ihrer Unternehmen sowie der Nachfolgeunternehmen der früheren landwirtschaftlichen Produktionsgenossenschaften einschließlich der ab 1. Juli 1990 bereits veräußerten Wohnungen werden Altschuldenhilfen (§§ 4 und 7) nicht gewährt.
 
+Die Antragberechtigten müssen die Altverbindlichkeiten gegenüber der kreditgebenden Bank spätestens bis zur Gewährung der Teilentlastung nach § 4 oder der Zinshilfe nach § 7 schriftlich anerkennen und hierüber einen rechtswirksamen Kreditvertrag abgeschlossen haben. Die in Satz 1 Nr. 1 bis 3 bezeichneten Antragberechtigten sind Wohnungsunternehmen im Sinne dieses Gesetzes.
+
 (2) Soweit ein Antragsteller Leistungen nach diesem Gesetz in Anspruch genommen hat, ist eine Rückforderung des Schuldanerkenntnisses entsprechend den Vorschriften des Bürgerlichen Gesetzbuches über die Herausgabe einer ungerechtfertigten Bereicherung ausgeschlossen.
 
 ### § 3 — Altverbindlichkeiten
@@ -35,6 +35,8 @@ Den in diesem Gesetz bezeichneten Wohnungsunternehmen und privaten Vermietern mi
 1. bis zum 30. Juni 1990 auf Grund von Rechtsvorschriften der Deutschen Demokratischen Republik für Wohnzwecke im Rahmen des volkseigenen und genossenschaftlichen Wohnungsbaus sowie zur Schaffung und Erhaltung oder Verbesserung von privatem Wohnraum in dem in Artikel 3 des Einigungsvertrages genannten Gebiet gewährt worden sind oder
 
 2. von Wohnungsunternehmen zur Finanzierung der vor dem 3. Oktober 1990 begonnenen Mietwohnungsbauvorhaben nach dem 30. Juni 1990 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet aufgenommen worden sind.
+
+Als Altverbindlichkeiten gelten auch die von den Förderinstituten der Länder nach den Vorschriften des Zweiten Wohnungsbaugesetzes bewilligten Baudarlehen, soweit diese zur Ablösung von Krediten für die in Satz 1 Nr. 2 bezeichneten Mietwohnungsbauvorhaben eingesetzt worden sind.
 
 (2) Zu den Altverbindlichkeiten gehören auch die den Wohnungsunternehmen bis zum 31. Dezember 1993 gestundeten Zinsen und Bürgschaftsgebühren.
 
@@ -58,6 +60,8 @@ Den in diesem Gesetz bezeichneten Wohnungsunternehmen und privaten Vermietern mi
 
 3. das Wohnungsunternehmen muß sich, sofern es nicht bereits kraft Gesetzes einer jährlichen Prüfung seiner Geschäftstätigkeit und seiner wirtschaftlichen Verhältnisse unterliegt, einer derartigen Prüfung unterwerfen.
 
+Zur Erfüllung der in Satz 1 enthaltenen Verpflichtungen hat das Wohnungsunternehmen seinem Antrag auf Teilentlastung insbesondere den letzten Jahresabschluß einschließlich Prüfungsbericht, einen Investitionsplan, eine Finanzvorschau sowie ein Privatisierungs- und Unternehmenskonzept, aus denen die beabsichtigten Privatisierungs-, Modernisierungs- und Instandsetzungsmaßnahmen ersichtlich sind, beizufügen. Die Antragberechtigung nach § 2 Abs. 1 Satz 1 Nr. 2 ist zu begründen.
+
 (6) Soweit dem Wohnungsunternehmen einer Ausgleichsforderung nach den §§ 24, 26 Abs. 3 des D-Markbilanzgesetzes zusteht, ist der Teilentlastungsbetrag auf die Ausgleichsforderung anzurechnen. § 36 Abs. 4 Satz 2 des D-Markbilanzgesetzes ist insoweit nicht anzuwenden.
 
 (7) Das Wohnungsunternehmen hat jährlich über den Stand seines Investitionsprogramms und die Ergebnisse der Privatisierung zu berichten. Ergibt sich aus dem Bericht eine wesentliche Abweichung vom Investitionsplan oder dem Privatisierungskonzept, kann der Bescheid über die Gewährung der Teilentlastung ganz oder teilweise aufgehoben und die entsprechende Erstattung des Teilentlastungsbetrages einschließlich vom Erblastentilgungsfonds gezahlter Zinsen an diesen angeordnet werden, es sei denn, daß das Wohnungsunternehmen dies nicht zu vertreten hat. Die befreiende Wirkung der Schuldübernahme durch den Erblastentilgungsfonds nach § 4 Abs. 1 Satz 1 bleibt auch bei Aufhebung des Bescheides unberührt. Ist auf Grund der Teilentlastung der Betrag der übernommenen Schuld auf Ausgleichsforderungen nach den §§ 24, 26 Abs. 3 des D-Markbilanzgesetzes angerechnet worden (§ 4 Abs. 6), erhöhen sich im Falle der Rückerstattung die Ausgleichsforderungen um den Betrag, der erforderlich ist, eine ansonsten eintretende bilanzielle Überschuldung zu vermeiden, jedoch höchstens bis zum Betrag der ursprünglichen Ausgleichsforderung.
@@ -66,8 +70,7 @@ Den in diesem Gesetz bezeichneten Wohnungsunternehmen und privaten Vermietern mi
 
 (9) Privaten Vermietern kann eine Teilentlastung unter den Voraussetzungen des Absatzes 1 gewährt werden, wenn die Belastung mit Altverbindlichkeiten nach dem 30. Juni 1995 zu einer erheblichen Beeinträchtigung der Wirtschaftlichkeit des Hausbesitzes führen würde.
 
-### § 5 — Privatisierungs- und Veräußerungspflicht, Abführung
-von Erlösen
+### § 5 — Privatisierungs- und Veräußerungspflicht, Abführung von Erlösen
 
 (1) Das Wohnungsunternehmen hat mindestens 15 vom Hundert seines zahlenmäßigen Wohnungsbestandes mit mindestens 15 vom Hundert seiner Wohnfläche nach dem Stand vom 1. Januar 1993 bis 31. Dezember 1999 zu privatisieren oder im Falle der Wohnungsgenossenschaften zu veräußern; dabei sind die Mieter zur Bildung individuellen Wohneigentums vorrangig zu berücksichtigen. Der Veräußerung steht es gleich, wenn nach dem 31. Dezember 1996 Erbbaurechte oder Wohnungserbbaurechte nach § 30 des Wohnungseigentumsgesetzes mit einer Dauer von mindestens 75 Jahren begründet und übertragen werden. Privatisierungen und Veräußerungen ab dem 3. Oktober 1990 sind anzurechnen. Bei der Bestimmung des nach Satz 1 zu privatisierenden oder zu veräußernden Wohnungsbestandes werden Wohnungen, die nach dem Vermögensgesetz rückgegeben worden sind oder rückübertragen werden, nicht berücksichtigt.
 
@@ -83,6 +86,18 @@ von Erlösen
 
 5. vom 1. Januar 1999 bis zum 31. Dezember 1999 in Höhe von 50 vom Hundert.
 
+Veräußerungserlös im Sinne von Satz 1 ist im Fall der Erbbaurechtsbestellung der vom Erbbauberechtigten zu entrichtende Preis für das Gebäude oder den Teil eines Gebäudes zuzüglich des Barwertes des vereinbarten Erbbauzinses. Maßgebend für die Einhaltung der Frist ist der Zeitpunkt, zu dem der Eigentumsumschreibungsantrag beim Grundbuchamt gestellt worden ist, wenn es auf Grund des gestellten Antrages zur Eigentumsumschreibung kommt. Hat das Unternehmen das Fehlen der Voraussetzungen für die Antragstellung auf Eigentumsumschreibung nicht zu vertreten, so gilt als maßgeblicher Zeitpunkt für die Einhaltung der Frist für Kauf- oder Erbbaurechtsbestellungsverträge, die nach dem 31. Dezember 1996 abgeschlossen worden sind, auch der Zeitpunkt des Vertragsabschlusses, wenn
+
+1. Gegenstand des Vertrages ein Grundstück oder die bei Vertragsabschluß nach Lage, Größe und Form bestimmte Teilfläche eines Grundstücks ist,
+
+a) das nach § 28 der Grundbuchordnung bezeichnet werden kann,
+
+b) auf das sich ein noch nicht bestandskräftiger Sonderungs- oder Zuordnungsbescheid bezieht, wenn dieser Bescheid bestandskräftig wird, oder
+
+c) auf das sich ein Sonderungs- oder Zuordnungsplanenentwurf bezieht, der die Voraussetzungen des § 1 Abs. 2 oder des § 12 in Verbindung mit § 1 Abs. 2 der Sonderungsplanverordnung erfüllt, wenn dieser Planentwurf Gegenstand eines bestandskräftigen Sonderungs- oder Zuordnungsbescheides wird,
+
+2. es auf der Grundlage des geschlossenen Vertrages zur Eigentumsumschreibung oder zum Erwerb des Erbbaurechts durch den Erwerber, bei Wohnungs- und Teilerbbaurechten auch zum Vollzug der Teilungserklärung kommt.
+
 (2a) Die Verpflichtung nach Absatz 1 kann auf Antrag des Wohnungsunternehmens bis zum 31. Dezember 2003 teilweise oder vollständig durch ersatzweise Zahlungen an den Erblastentilgungsfonds abgelöst werden. Die Höhe dieser Zahlungen bestimmt sich nach der vom Wohnungsunternehmen zur Erfüllung der Verpflichtung nach Absatz 1 unter Berücksichtigung sämtlicher bisheriger Privatisierungen noch zu veräußernden Quadratmeter Wohnfläche multipliziert mit dem Betrag von 200 Deutsche Mark.
 
 (3) Erfüllt das Wohnungsunternehmen die sich aus den Absätzen 1 und 2 ergebenden Verpflichtungen nicht fristgerecht und löst es seine Verpflichtung nicht gemäß Absatz 2a ab, ist der Bescheid über die Gewährung der Teilentlastung ganz oder teilweise aufzuheben und der Teilentlastungsbetrag einschließlich vom Erblastentilgungsfonds gezahlter Zinsen insoweit vom Wohnungsunternehmen dem Erblastentilgungsfonds zu erstatten, es sei denn, dass das Wohnungsunternehmen dies nicht zu vertreten hat oder die Privatisierungs- oder Veräußerungspflicht noch bis zum 31. Dezember 2003 erfüllt und aus den Veräußerungen Erlösanteile in Höhe von 50 vom Hundert für das Jahr 2000 und danach 55 vom Hundert an den Erblastentilgungsfonds abführt. § 4 Abs. 7 Satz 3 und 4 und Abs. 8 sind entsprechend anzuwenden.
@@ -93,8 +108,7 @@ von Erlösen
 
 Erhöhungen des Betriebsvermögens, die durch eine Teilentlastung im Sinne des § 4 oder durch eine zusätzliche Entlastung im Sinne des § 6a entstehen, sind von der Einkommensteuer, Körperschaftsteuer und Gewerbesteuer befreit. Minderungen des Betriebsvermögens, die durch Aufhebung der Teilentlastung nach § 4 Abs. 4 oder 7 oder nach § 5 Abs. 3 oder durch die Pflicht zur Abführung von Erlösen nach § 5 Abs. 2 entstehen, bleiben bei der Einkommensteuer, Körperschaftsteuer und Gewerbesteuer außer Ansatz.
 
-### § 6a — Ermächtigung zum Erlass von Vorschriften über zusätzliche
-Entlastung (Härtefallregelung)
+### § 6a — Ermächtigung zum Erlass von Vorschriften über zusätzliche Entlastung (Härtefallregelung)
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung die näheren Voraussetzungen für eine zusätzliche Entlastung von Altverbindlichkeiten und hierauf beruhender Verbindlichkeiten für Wohnungsunternehmen nach § 2 Abs. 1 Nr. 1 und 3 festzulegen, die infolge erheblichen dauerhaften Leerstandes in ihrer wirtschaftlichen Existenz gefährdet sind und Altschuldenhilfe nach § 4 oder § 7 erhalten haben. Die Entlastung berechnet sich nach dem Umfang der Wohnraumverminderung, der im Rahmen eines tragfähigen Sanierungskonzeptes für das Unternehmen erreicht wird. Voraussetzung für die Gewährung ist, dass sich das Land an dem Sanierungskonzept in mindestens der Höhe der Entlastung durch den Bund beteiligt.
 
@@ -143,6 +157,8 @@ Wenn und soweit die Durchführung dieses Gesetzes es erfordert, sind Wohnungsunt
 3. die entsprechende Anwendung der §§ 2 bis 7, 12, 18, 19 bis 21, 24 bis 27 und 29 des Wohnungsbindungsgesetzes,
 
 4. eine zulässige Überschreitung der in § 25 Abs. 1 des Zweiten Wohnungsbaugesetzes bestimmten Einkommensgrenzen um bis zu 60 vom Hundert; für die Ermittlung des Gesamteinkommens sind die §§ 25 bis 25d des Zweitens Wohnungsbaugesetzes anzuwenden, jedoch erhöhen sich die Freibeträge nach § 25d Abs. 1 des Zweiten Wohnungsbaugesetzes um 60 vom Hundert.
+
+Den Belegungsbindungen unterliegen nicht die nach § 5 privatisierten oder veräußerten und die nach dem Vermögensgesetz rückgegebenen oder rückübertragenen Wohnungen.
 
 ### § 13 — Überleitungsvorschrift zum Wohnraumförderungsgesetz
 

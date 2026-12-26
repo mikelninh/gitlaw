@@ -25,9 +25,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (3) Die Absätze 1 und 2 gelten nicht im Land Berlin.
 
-### Art 9 — Änderung der Dienstgradbezeichnung früherer Berufssoldaten,
-die als Hauptfeldwebel in den Ruhestand getreten sind oder
-entlassen wurden
+### Art 9 — Änderung der Dienstgradbezeichnung früherer Berufssoldaten, die als Hauptfeldwebel in den Ruhestand getreten sind oder entlassen wurden
 
 (1) Ein früherer Berufssoldat, der vor dem 1. Januar 1983 mit dem Dienstgrad Hauptfeldwebel/Hauptbootsmann in den Ruhestand getreten ist oder in den Ruhestand versetzt worden ist, darf abweichend von § 44 Abs. 7 des Soldatengesetzes den Dienstgrad
 
@@ -40,6 +38,8 @@ b) Oberstabsfeldwebel/Oberstabsbootsmann mit dem Zusatz "außer Dienst (a.D.)" f
 a) Stabsfeldwebel/Stabsbootsmann mit dem Zusatz "außer Dienst (a.D.)" führen, wenn er zuletzt Dienstbezüge aus der Besoldungsgruppe A 9 erhalten hat, oder
 
 b) Oberstabsfeldwebel/Oberstabsbootsmann mit dem Zusatz "außer Dienst (a.D.)" führen, wenn er zuletzt Dienstbezüge aus der Besoldungsgruppe A 9 mit Amtszulage erhalten hat.
+
+Die Erlaubnis ist zurückzunehmen, wenn der frühere Berufssoldat sich ihrer als nicht würdig erweist.
 
 (3) Die Absätze 1 und 2 gelten nicht im Land Berlin.
 

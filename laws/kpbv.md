@@ -3,6 +3,7 @@
 **Abkürzung:** KPBV
 **Ausfertigungsdatum:** 2017-07-12
 **Stand:** Zuletzt geändert durch Art. 2 V v. 16.9.2025 I Nr. 215
+**Hinweis:** Die §§ 5 bis 12 sind gem. Art. 13 Abs. 2 u. 3 G v. 12.7.2017 I 2333 iVm Bek. v. 7.10.2021 I 4648 mWv 31.1.2022 in Kraft getreten.
 
 ---
 
@@ -25,8 +26,6 @@ Auf Grund des § 41b Absatz 1 des Arzneimittelgesetzes, der durch Artikel 1 Numm
 4. die Festlegung der Gebühren- und Rahmensätze für die Stellungnahmen und Bewertungsberichte der zuständigen Ethik-Kommission.
 
 (2) Die zuständige Bundesoberbehörde und die zuständige Ethik-Kommission arbeiten bei der Wahrnehmung der Aufgaben nach der Verordnung (EU) Nr. 536/2014 zusammen. Sie wirken gemeinsam auf ein effektives Verwaltungsverfahren hin. Insbesondere stellt die zuständige Bundesoberbehörde sicher, dass die zuständige Ethik-Kommission mit dem Eingang eines Antrags im EU-Portal nach Artikel 80 der Verordnung (EU) Nr. 536/2014, bei dem die Bundesrepublik Deutschland berichterstattender oder betroffener Mitgliedstaat der Europäischen Union ist, unverzüglich, spätestens jedoch am folgenden Werktag, nach Maßgabe der Geschäftsverteilungspläne gemäß § 41b Absatz 2 des Arzneimittelgesetzes oder nach § 41c Absatz 3 des Arzneimittelgesetzes festgestellt und zeitgleich hierüber sowie über den Antragseingang unterrichtet wird sowie zugleich Zugriff auf die für die Wahrnehmung ihrer Aufgaben notwendigen Angaben und Unterlagen erhält. Satz 3 gilt für den Eingang von ergänzenden Antragsunterlagen oder antragsbezogenen Informationen des Sponsors, den Eingang einer Entscheidung, eines Bewertungsberichts oder einer sonstigen antragsbezogenen Mitteilung des berichterstattenden Mitgliedstaats der Europäischen Union im EU-Portal nach Artikel 80 der Verordnung (EU) Nr. 536/2014 entsprechend.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.9.2025 I Nr. 215 +++)
 
 ## Abschnitt 2: Registrierungsverfahren
 
@@ -54,7 +53,7 @@ Der Antrag auf Registrierung als Ethik-Kommission zur Teilnahme an dem Verfahren
 
 2. die als Anlage 2 beigefügte jährliche Erklärung zu finanziellen Interessen nach Artikel 9 der Verordnung (EU) Nr. 536/2014.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.9.2025 I Nr. 215 +++)
+Alle entsprechenden Daten sind in der Geschäftsstelle der Ethik-Kommission vertraulich zu behandeln.
 
 ## Abschnitt 3: Geschäftsverteilungsplan
 
@@ -102,8 +101,6 @@ Der Antrag auf Registrierung als Ethik-Kommission zur Teilnahme an dem Verfahren
 
 (8) Ist die Bundesrepublik Deutschland berichterstattender Mitgliedstaat der Europäischen Union, ist die zuständige Ethik-Kommission von der zuständigen Bundesoberbehörde auch in die Phase der weiteren Konsolidierung im Sinne von Artikel 6 Absatz 8 Unterabsatz 4 der Verordnung (EU) Nr. 536/2014 einzubeziehen. Die zuständige Ethik-Kommission übermittelt ihre Stellungnahme nach § 40 Absatz 4 Satz 3 des Arzneimittelgesetzes im Rahmen dieser weiteren Konsolidierung innerhalb von vier Tagen nach Abschluss der koordinierten Überprüfung im Sinne von Artikel 6 Absatz 8 Unterabsatz 4 der Verordnung (EU) Nr. 536/2014 an die zuständige Bundesoberbehörde.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.9.2025 I Nr. 215 +++)
-
 ### § 7 — Prüfung der nach Artikel 7 der Verordnung (EU) Nr. 536/2014 in Teil II des Bewertungsberichts zu behandelnden Aspekte
 
 (1) Die zuständige Ethik-Kommission kann den Sponsor nach Artikel 7 Absatz 2 Unterabsatz 2, Absatz 3 Unterabsatz 5 der Verordnung (EU) Nr. 536/2014 um zusätzliche Informationen zu den in Teil II des Bewertungsberichts zu behandelnden Aspekten ersuchen.
@@ -121,8 +118,6 @@ Der Antrag auf Registrierung als Ethik-Kommission zur Teilnahme an dem Verfahren
 (3) Wünscht der Sponsor eine genehmigte klinische Prüfung nach Artikel 14 der Verordnung (EU) Nr. 536/2014 auf die Bundesrepublik Deutschland auszuweiten, kann die zuständige Ethik-Kommission den Sponsor nach Artikel 14 Absatz 7 Satz 2, Absatz 8 Unterabsatz 5 der Verordnung (EU) Nr. 536/2014 um zusätzliche Informationen zu den in Teil II des Bewertungsberichts zu behandelnden Aspekten ersuchen.
 
 (4) Die zuständige Ethik-Kommission übermittelt der zuständigen Bundesoberbehörde für die Erstellung der Entscheidung nach Artikel 14 Absatz 3 der Verordnung (EU) Nr. 536/2014 elektronisch ein klares Votum im Sinne einer Zustimmung, einer Zustimmung mit Auflagen im Sinne des Artikels 14 Absatz 3 Unterabsatz 2 der Verordnung (EU) Nr. 536/2014 oder einer Ablehnung der Vertretbarkeit der Durchführung der klinischen Prüfung zu den in Teil II des Bewertungsberichts zu behandelnden Aspekten sowie eine entsprechende Begründung.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.9.2025 I Nr. 215 +++)
 
 ### § 9 — Wesentliche Änderung einer klinischen Prüfung
 
@@ -150,8 +145,6 @@ Der Antrag auf Registrierung als Ethik-Kommission zur Teilnahme an dem Verfahren
 
 (12) Die zuständige Ethik-Kommission kann den Sponsor nach Artikel 20 Absatz 6 Unterabsatz 1 und 6 sowie Artikel 22 Absatz 2 und 3 Unterabsatz 5 der Verordnung (EU) Nr. 536/2014 um zusätzliche Informationen zu den in Teil II des Bewertungsberichts zu behandelnden Aspekten ersuchen. Im Fall eines Ersuchens nach Artikel 20 Absatz 6 Unterabsatz 1 und 6 der Verordnung (EU) Nr. 536/2014 übermittelt die zuständige Ethik-Kommission ihr in Absatz 11 genanntes Votum innerhalb von 65 Tagen ab dem Tag der Validierung im Sinne des Artikels 20 Absatz 4 der Verordnung (EU) Nr. 536/2014 an die zuständige Bundesoberbehörde.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 16.9.2025 I Nr. 215 +++)
-
 ### § 10 — Bewertungsverfahren nach Artikel 44 der Verordnung (EU) Nr. 536/2014
 
 Die zuständige Ethik-Kommission übermittelt ihre Bewertung nach § 40c Absatz 2 des Arzneimittelgesetzes an die zuständige Bundesoberbehörde.
@@ -174,6 +167,8 @@ Die zuständige Bundesoberbehörde informiert die zuständige Ethik-Kommission �
 
 2. die Bestandskraft des Gebührenbescheides über die Gesamtgebühr eingetreten ist.
 
+Entscheidend ist jeweils das spätere Ereignis.
+
 ## Abschnitt 6: Schlussbestimmungen
 
 ### § 13 — Inkrafttreten
@@ -188,8 +183,157 @@ Die zuständige Bundesoberbehörde informiert die zuständige Ethik-Kommission �
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 3)
+### Anlage 1 — (zu § 3) Antragsbezogene Erklärung zu persönlichen und finanziellen Interessen (§ 41a Absatz 3 Nummer 7 des Arzneimittelgesetzes)
 
-### Anlage 2 — (zu § 3)
+(Fundstelle: BGBl. I 2017, 2339)
 
-### Anlage 3 — (zu § 12)
+| 1. | Angaben zu persönlichen Verhältnissen |  |
+| --- | --- | --- |
+|  | Anrede |  |
+|  | (Titel) Vorname Nachname |  |
+|  | Adresse |  |
+|  | Kontaktdaten (Telefon, E-Mail) |  |
+|  | Aktuelle(s) Beschäftigung(sverhältnis(se)) (ggf. Name des Unternehmens, Tätigkeit) |  |
+|  | Mitglied der Ethik-Kommission ☐ | externer Sachverständiger ☐ |
+| 2. | Angaben zur klinischen Prüfung |  |
+|  | Name des Sponsors |  |
+|  | Titel der klinischen Prüfung |  |
+|  | EU-Prüfungsnummer |  |
+
+| 3. | Angaben zu persönlichen und finanziellen Interessen |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | 1. | Sind Sie an der vorliegenden klinischen Prüfung beteiligt oder werden Sie an dieser beteiligt sein? |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |
+|  | 2. | Haben Sie durch die klinische Prüfung einen finanziellen oder persönlichen Nutzen? |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |
+|  | 3. | Liegt ein Interessenkonflikt in Bezug auf die zu bewertende klinische Prüfung, den Sponsor, die beteiligten pharmazeutischen Unternehmen, die Prüfstelle, die an der klinischen Prüfung beteiligten Prüfer, die Personen, die die klinische Prüfung finanzieren, oder eine andere Person, die an der Durchführung der klinischen Prüfung beteiligt ist, vor? |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |
+|  |  | Sind Sie frei von jeder anderen unzulässigen Beeinflussung? |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |
+
+| Alle oben angegebenen Daten werden in der Geschäftsstelle der Ethik-Kommission vertraulich behandelt. |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Ich erkläre hiermit nach bestem Wissen und Gewissen, dass die Angaben wahrheitsgemäß sind. |  |  |  |  |
+| Datum |  |  | Name |  |
+
+Davon unberührt bleiben gesetzliche Ansprüche auf die Herausgabe von Informationen.
+
+### Anlage 2 — (zu § 3) Jährliche Erklärung zu finanziellen Interessen (Artikel 9 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 536/2014)
+
+(Fundstelle: BGBl. I 2017, 2340 - 2342)
+
+| 1. | Angaben zu persönlichen Verhältnissen |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Anrede |  |  |  |
+|  | (Titel) Vorname Nachname |  |  |  |
+|  | Adresse |  |  |  |
+|  | Kontaktdaten (Telefon, E-Mail) |  |  |  |
+|  | Aktuelle(s) Beschäftigung(sverhältnis(se)) (ggf. Name des Unternehmens, Tätigkeit) |  |  |  |
+|  | Mitglied der Ethik-Kommission ☐ | externer Sachverständiger ☐ |  |  |
+|  | Haben sich Änderungen gegenüber Ihrer Erklärung zu Ihren finanziellen Interessen aus dem vorangegangenen Kalenderjahr ergeben? |  |  |  |
+|  | Ja | ☐ | Nein | ☐ |
+|  | Falls „Ja“ oder im Fall der erstmaligen Abgabe der Erklärung oder im Fall der fehlenden Abgabe der Erklärung im vorangegangenen Kalenderjahr, beantworten Sie bitte die Fragen 2 Buchstabe a bis f. |  |  |  |
+
+| 2. | Angaben zu beruflichen und finanziellen Verhältnissen |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | a) | Beschäftigungsverhältnisse |  |  |  |  |  |
+|  |  | Sind Sie gegenwärtig oder waren Sie innerhalb der vergangenen drei Kalenderjahre, abgesehen von dem/den unter 1. genannten Beschäftigungsverhältnis/sen, in einer Organisation im Gesundheitswesen (pharmazeutisches Unternehmen, Universität, Interessenverband, Auftragsforschungsinstitut, Hersteller, Forschungseinrichtung) beschäftigt? |  |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |  |
+|  |  | Falls „Ja“, ergänzen Sie bitte die nachfolgenden Angaben: |  |  |  |  |  |
+|  |  | Name der Organisation | Zeitraum (Monat/Jahr) | Funktion |  |  |  |
+|  | b) | Beratungsverhältnisse |  |  |  |  |  |
+|  |  | Sind Sie gegenwärtig oder waren Sie innerhalb der vergangenen drei Kalenderjahre in einer Organisation im Gesundheitswesen oder für eine Organisation im Gesundheitswesen beratend tätig? |  |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |  |
+|  |  | Falls „Ja“, ergänzen Sie bitte die nachfolgenden Angaben: |  |  |  |  |  |
+|  |  | Name der Organisation | Zeitraum (Monat/Jahr) | Funktion |  |  |  |
+|  | c) | Drittmittel oder sonstige Unterstützung |  |  |  |  |  |
+|  |  | Erhalten Sie derzeit oder erhielten Sie innerhalb der vergangenen drei Kalenderjahre direkt oder indirekt finanzielle, personelle oder sonstige Unterstützung für Forschungsaktivitäten oder für andere wissenschaftliche Tätigkeiten wie z. B. Gutachten oder Patentanmeldungen? |  |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |  |
+|  |  | Falls „Ja“, ergänzen Sie bitte die nachfolgenden Angaben: |  |  |  |  |  |
+|  |  | Name des Unterstützers | Art und Zweck der Unterstützung | Zeitraum (Monat/Jahr) |  |  |  |
+|  | d) | Beteiligungen |  |  |  |  |  |
+|  |  | Halten Sie eine finanzielle Beteiligung (z. B. Aktien) an einer Organisation im Gesundheitswesen (Investmentfonds ausgenommen)? |  |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |  |
+|  |  | Falls „Ja“, ergänzen Sie bitte die nachfolgenden Angaben: |  |  |  |  |  |
+|  |  | Name der Organisation |  |  |  |  |  |
+|  | e) | Patente |  |  |  |  |  |
+|  |  | Halten Sie ein Patent für ein Arzneimittel/einen Wirkstoff? |  |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |  |
+|  |  | Falls „Ja“, ergänzen Sie bitte die nachfolgenden Angaben: |  |  |  |  |  |
+|  |  | Name des pharmazeutischen Unternehmens/des Herstellers | Name des Arzneimittels/Wirkstoffs |  |  |  |  |
+|  | f) | Prüfer |  |  |  |  |  |
+|  |  | Sind oder waren Sie innerhalb der vergangenen drei Kalenderjahre Prüfer bei einer klinischen Prüfung? |  |  |  |  |  |
+|  |  | Ja | ☐ |  | Nein | ☐ |  |
+
+|  |  | Falls „Ja“, ergänzen Sie bitte die nachfolgenden Angaben: |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  |  | Name des Sponsors | Zeitraum (Monat/Jahr) | Produktname | Therapeutische Indikation |  |
+
+| 3. | Datenschutz |  |
+| --- | --- | --- |
+|  | Alle oben angegebenen Daten werden in der Geschäftsstelle der Ethik-Kommission vertraulich behandelt. |  |
+|  | Ich erkläre hiermit nach bestem Wissen und Gewissen, dass die Angaben wahrheitsgemäß sind und außer den oben angegebenen Interessen und ___________________________________________ (ggf. hier weitere Angaben einfügen) keine weiteren Tatsachen vorliegen, die geeignet sind, die Auswirkungen auf die Unparteilichkeit haben könnten. |  |
+|  | Ich verpflichte mich, jede Änderung der vorstehenden Angaben unverzüglich gegenüber der Geschäftsstelle der Ethik-Kommission anzuzeigen. |  |
+
+| Datum |  |  | Name |  |
+| --- | --- | --- | --- | --- |
+
+Beschäftigung meint jede Form einer Tätigkeit in Teil- oder Vollzeit, bezahlt oder unbezahlt in einer Organisation im Gesundheitswesen.
+
+Pharmazeutisches Unternehmen ist jede natürliche oder juristische Person oder Personengesellschaft, die Arzneimittel erforscht, entwickelt, herstellt, in Verkehr bringt oder vertreibt. Dies schließt Unternehmen ein, auf die durch Vertrag Tätigkeiten im Zusammenhang mit der Erforschung, Entwicklung, Herstellung, dem Inverkehrbringen und der Bereitstellung von Arzneimitteln übertragen werden.
+
+Beratungsverhältnis meint jede beratende Tätigkeit ungeachtet ihrer vertraglichen Grundlage und ihrer Vergütung.
+
+Davon unberührt bleiben gesetzliche Ansprüche auf die Herausgabe von Informationen.
+
+### Anlage 3 — (zu § 12) Verzeichnis über die Höhe der Gebühren der Ethik-Kommissionen
+
+(Fundstelle: Fundstelle: BGBl. 2024 I Nr. 324, S. 27 – 28)
+
+| Nummer | Gebührenpflichtige Leistung | Gebühr in Euro |
+| --- | --- | --- |
+| 1 | Bewertung von Teil I |  |
+| 1.1 | Mononationale klinische Prüfung oder multinationale klinische Prüfung mit der Bundesrepublik Deutschland als betroffenem Mitgliedstaat der Europäischen Union | 2 700 |
+| 1.1.1 | Prüfpläne mit integriertem Studienprotokoll für jede zusätzliche Teilstudie | 2 000 |
+| 1.2 | Multinationale klinische Prüfung mit der Bundesrepublik Deutschland als berichterstattendem Mitgliedstaat der Europäischen Union | 3 650 |
+| 1.2.1 | Prüfpläne mit integrierten Studienprotokollen für jede zusätzliche Teilstudie | 2 500 |
+| 1.3 | Erneute Bewertung bei späterer Hinzuziehung eines betroffenen Mitgliedstaats der Europäischen Union bei einer klinischen Prüfung mit der Bundesrepublik Deutschland als berichterstattendem Mitgliedstaat der Europäischen Union | 1 800 |
+| 1.4 | Erneute Bewertung bei späterer Hinzuziehung eines zusätzlichen betroffenen Mitgliedstaats der Europäischen Union bei einer klinischen Prüfung mit der Bundesrepublik Deutschland als betroffenem Mitgliedstaat der Europäischen Union | 1 600 |
+| 1.5 | Erhöhung der jeweiligen Gebühr nach den Nummern 1.1 bis 1.4 bei Arzneimitteln für neuartige Therapien | jeweils auf das 1,3-fache der Gebühr |
+| 2 | Bewertung von Teil II und Erstellung des Bewertungsberichts |  |
+| 2.1 | Bewertung von Teil II und Erstellung des Bewertungsberichts bei gleichzeitiger Einreichung mit Teil I ohne Prüfer und Prüfstellen | 2 700 |
+| 2.1.1 | Bewertung von Teil II und Erstellung des Bewertungsberichts bei getrennter Einreichung von Teil I ohne Prüfer und Prüfstellen | 3 800 |
+| 2.2 | Einmalige Bewertung der grundsätzlichen Anforderungen an die Eignung der an der klinischen Prüfung mitwirkenden Personen | 400 |
+| 2.2.1 | Bewertung des einzelnen Prüfers | 65 |
+| 2.2.2 | Je Nachforderung zur Bewertung des einzelnen Prüfers | 55 |
+| 2.3 | Einmalige Bewertung der grundsätzlichen Anforderungen an die Eignung der Prüfstelle | 400 |
+| 2.3.1 | Bewertung der einzelnen Prüfstelle | 150 |
+| 2.3.2 | Je Nachforderung zur Bewertung der einzelnen Prüfstelle | 55 |
+| 3 | Bewertung einer wesentlichen Änderung |  |
+| 3.1 | Wesentliche Änderung zu Teil I |  |
+| 3.1.1 | Mononationale klinische Prüfung oder multinationale klinische Prüfung mit der Bundesrepublik Deutschland als betroffenem Mitgliedstaat der Europäischen Union | 1 500 |
+| 3.1.2 | Multinationale klinische Prüfung mit der Bundesrepublik Deutschland als berichterstattendem Mitgliedstaat der Europäischen Union | 2 000 |
+| 3.2 | Wesentliche Änderung zu Teil II |  |
+| 3.2.1 | Hinzufügung oder Änderung einer Prüfstelle | 150 |
+| 3.2.2 | Änderung des Hauptprüfers einer Prüfstelle | 65 |
+| 3.2.3 | Sonstige inhaltliche substantielle Änderung | 1 150 |
+| 4 | Prüfung einer nicht genehmigungspflichtigen Änderung zu Teil II durch | nach Zeitaufwand anhand der folgenden Stundensätze: |
+|  | a) Verwaltungsmitarbeiter | zu a) 76 |
+|  | b) Wissenschaftlicher Mitarbeiter | zu b) 96 |
+|  | c) Hochschullehrer | zu c) 126 |
+| 5 | Beteiligung eines externen Sachverständigen für die Bewertung nach Artikel 6 Absatz 7 oder Artikel 18 Absatz 5 der Verordnung (EU) Nr. 536/2014 | 500 |
+| 6 | Bewertung Jahresbericht | 1 250 |
+| 7 | Wissenschaftliche Beratung vor Antragstellung durch | nach Zeitaufwand anhand der folgenden Stundensätze: |
+|  | a) Verwaltungsmitarbeiter | zu a) 76 |
+|  | b) Wissenschaftliche Mitarbeiter | zu b) 96 |
+|  | c) Hochschullehrer | zu c) 126 |
+| 8 | Stellungnahme zu Korrekturmaßnahmen durch | nach Zeitaufwand anhand der folgenden Stundensätze: |
+|  | a) Verwaltungsmitarbeiter | zu a) 76 |
+|  | b) Wissenschaftliche Mitarbeiter | zu b) 96 |
+|  | c) Hochschullehrer | zu c) 126 |
+| 9 | Ermäßigung der jeweils vorgesehenen Gebühr, wenn ein Antrag zurückgenommen wird oder als hinfällig nach der Verordnung (EU) Nr. 536/2014 gilt |  |
+| 9.1 | bis zum Abschluss der Validierung | um 50 Prozent |
+| 9.2 | nach Abschluss der Validierung bis zum Abschluss der Bewertung | um 25 Prozent |
+| 10 | Bewertung eines im EU-Portal nach Artikel 80 der Verordnung (EU) Nr. 536/2014 als „Transitional trial“ gekennzeichneten Antrags auf Genehmigung einer klinischen Prüfung nach der Verordnung (EU) Nr. 536/2014 |  |
+| 10.1 | durch eine Ethik-Kommission, die nicht für die zustimmende Bewertung der klinischen Prüfung nach § 42 Absatz 1 Satz 1 und 2 des Arzneimittelgesetzes in der bis zum 26. Januar 2022 geltenden Fassung zuständig war | 50 Prozent der nach Nummer 1 oder Nummer 2 jeweils vorgesehenen Gebühr |
+| 10.2 | durch die Ethik-Kommission, die bereits für die zustimmende Bewertung der klinischen Prüfung nach § 42 Absatz 1 Satz 1 und 2 des Arzneimittelgesetzes in der bis zum 26. Januar 2022 geltenden Fassung zuständig war | 30 Prozent der nach Nummer 1 oder Nummer 2 jeweils vorgesehenen Gebühr |

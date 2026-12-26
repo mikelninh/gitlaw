@@ -1,5 +1,4 @@
-# Verordnung über die kraftfahrzeugsteuerliche Behandlung von
-schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr
+# Verordnung über die kraftfahrzeugsteuerliche Behandlung von schweizerischen Straßenfahrzeugen im grenzüberschreitenden Verkehr
 
 **Abkürzung:** KraftStCHEV
 **Ausfertigungsdatum:** 1985-03-27

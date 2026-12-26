@@ -27,11 +27,13 @@ Anlagen im Sinne des § 1 sind bei ihrer Errichtung mit Abluftreinigungsanlagen 
 
 ### § 4 — Emissionswert
 
-(1) Anlagen im Sinne des § 1 sind so zu betreiben, daß die Massenkonzentration an Staub und Spänen in der Abluft, bezogen auf den Normzustand
+(1) Anlagen im Sinne des § 1 sind so zu betreiben, daß die Massenkonzentration an Staub und Spänen in der Abluft, bezogen auf den Normzustand (0 Grad C; 1013 Millibar),
 
 1. einen Wert von 50 Milligramm je Kubikmeter Abluft nicht überschreitet, wenn in der Abluft Schleifstaub oder ein Gemisch mit Schleifstaub enthalten ist oder
 
 2. einen aus dem folgenden Diagramm sich ergebenden Wert nicht überschreitet, wenn in der Abluft kein Schleifstaub, sondern anderer Staub oder Späne enthalten sind.
+
+(Inhalt: nicht darstellbare Abbildung, Fundstelle: BGBl. I 1975, 3133)
 
 (2) Anlagen nach Absatz 1 Nr. 1, die nach dem 1. Januar 1977 errichtet werden, sind abweichend von Absatz 1 so zu betreiben, daß die Massenkonzentration an Staub und Spänen in der Abluft, bezogen auf den Normzustand, einen Wert von 20 Milligramm je Kubikmeter Abluft nicht überschreitet.
 

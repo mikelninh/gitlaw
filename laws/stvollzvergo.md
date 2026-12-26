@@ -14,7 +14,23 @@ Auf Grund des § 48 des Gesetzes über den Vollzug der Freiheitsstrafe und der f
 
 (1) Der Grundlohn des Arbeitsentgelts (§ 43 Abs. 2 des Strafvollzugsgesetzes) wird nach folgenden Vergütungsstufen festgesetzt:
 
-(2) Der Grundlohn beträgt in der der Eckvergütung nach § 43 Abs. 2 Satz 2 des Strafvollzugsgesetzes.
+| Vergütungsstufe I | = | Arbeiten einfacher Art, die keine Vorkenntnisse und nur eine kurze Einweisungszeit erfordern und die nur geringe Anforderungen an die körperliche oder geistige Leistungsfähigkeit oder an die Geschicklichkeit stellen. |
+| --- | --- | --- |
+| Vergütungsstufe II | = | Arbeiten der Stufe I, die eine Einarbeitungszeit erfordern. |
+| Vergütungsstufe III | = | Arbeiten, die eine Anlernzeit erfordern und durchschnittliche Anforderungen an die Leistungsfähigkeit und die Geschicklichkeit stellen. |
+| Vergütungsstufe IV | = | Arbeiten, die die Kenntnisse und Fähigkeiten eines Facharbeiters erfordern oder gleichwertige Kenntnisse und Fähigkeiten voraussetzen. |
+| Vergütungsstufe V | = | Arbeiten, die über die Anforderungen der Stufe IV hinaus ein besonderes Maß an Können, Einsatz und Verantwortung erfordern. |
+
+(2) Der Grundlohn beträgt in der
+
+| Vergütungsstufe I | 75 vom Hundert, |
+| --- | --- |
+| Vergütungsstufe II | 88 vom Hundert, |
+| Vergütungsstufe III | 100 vom Hundert, |
+| Vergütungsstufe IV | 112 vom Hundert, |
+| Vergütungsstufe V | 125 vom Hundert |
+
+der Eckvergütung nach § 43 Abs. 2 Satz 2 des Strafvollzugsgesetzes.
 
 (3) Der Grundlohn nach Absatz 2 kann unterschritten werden, wenn die Arbeitsleistung den Anforderungen der jeweiligen Vergütungsstufe nicht genügt. Während einer Einarbeitungs- oder Anlernzeit darf der Grundlohn um höchstens 20 vom Hundert verringert werden. § 43 Abs. 3 Satz 2 des Strafvollzugsgesetzes bleibt unberührt.
 
@@ -22,17 +38,17 @@ Auf Grund des § 48 des Gesetzes über den Vollzug der Freiheitsstrafe und der f
 
 (1) Zum Grundlohn können Zulagen gewährt werden
 
-1.
+1. für Arbeiten unter arbeitserschwerenden Umgebungseinflüssen, die das übliche Maß erheblich übersteigen, bis zu fünf vom Hundert des Grundlohnes,
 
-2.
+2. für Arbeiten zu ungünstigen Zeiten bis zu fünf vom Hundert des Grundlohnes,
 
-3.
+3. für Zeiten, die über die festgesetzte Arbeitszeit hinausgehen, bis zu 25 vom Hundert des Grundlohnes.
 
 (2) Eine Leistungszulage kann im Zeitlohn bis zu 30 vom Hundert, im Leistungslohn bis zu 15 vom Hundert des Grundlohnes gewährt werden, wenn die individuelle Arbeitsleistung dies rechtfertigt. Bei der Bemessung der Leistungszulage können berücksichtigt werden:
 
-1.
+1. Im Zeitlohn die Arbeitsmenge, die Arbeitsgüte, der Umgang mit Betriebsmitteln und Arbeitsmaterialien, die Leistungsbereitschaft und keine oder nur geringe Fehlzeiten,
 
-2.
+2. im Leistungslohn die Arbeitsgüte sowie der Umgang mit Betriebsmitteln und Arbeitsmaterialien.
 
 ### § 3 — Arbeitsentgelt für arbeitstherapeutische Beschäftigung
 

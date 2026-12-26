@@ -2,7 +2,7 @@
 
 **Abkürzung:** NatKautschOrgVorRV 1989
 **Ausfertigungsdatum:** 1989-01-24
-**Stand:** V in Kraft gem. Bek. v. 16.3.1993 II 742 mWv 30.10.1992
+**Hinweis:** V in Kraft gem. Bek. v. 16.3.1993 II 742 mWv 30.10.1992
 
 ---
 

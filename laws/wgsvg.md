@@ -1,5 +1,4 @@
-# Gesetz zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts
-in der Sozialversicherung
+# Gesetz zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts in der Sozialversicherung
 
 **Abkürzung:** WGSVG
 **Ausfertigungsdatum:** 1970-12-22
@@ -19,7 +18,13 @@ in der Sozialversicherung
 
 2. Verfolgungsgründe diejenigen des § 1 des Bundesentschädigungsgesetzes,
 
-3. pflichtversicherte Verfolgte diejenigen Versicherten, deren rentenversicherungspflichtige Beschäftigung oder Tätigkeit aus Verfolgungsgründen unterbrochen oder beendet worden ist oder für die bis zum Beginn der Verfolgunga)eine Anrechnungszeit wegen Krankheit, Schwangerschaft oder Mutterschutz oder wegen Arbeitslosigkeit, b)eine Ersatzzeit (§ 250 Sechstes Buch Sozialgesetzbuch), die eine rentenversicherungspflichtige Beschäftigung oder Tätigkeit unterbrochen oder beendet hat, eine Anrechnungszeit wegen Krankheit, Schwangerschaft oder Mutterschutz oder wegen Arbeitslosigkeit, eine Ersatzzeit (§ 250 Sechstes Buch Sozialgesetzbuch), die eine rentenversicherungspflichtige Beschäftigung oder Tätigkeit unterbrochen oder beendet hat,
+3. pflichtversicherte Verfolgte diejenigen Versicherten, deren rentenversicherungspflichtige Beschäftigung oder Tätigkeit aus Verfolgungsgründen unterbrochen oder beendet worden ist oder für die bis zum Beginn der Verfolgung
+
+a) eine Anrechnungszeit wegen Krankheit, Schwangerschaft oder Mutterschutz oder wegen Arbeitslosigkeit,
+
+b) eine Ersatzzeit (§ 250 Sechstes Buch Sozialgesetzbuch), die eine rentenversicherungspflichtige Beschäftigung oder Tätigkeit unterbrochen oder beendet hat,
+
+vorliegt.
 
 ### § 2 — Amtshilfe
 
@@ -33,8 +38,7 @@ in der Sozialversicherung
 
 ## II.: Gesetzliche Unfallversicherung
 
-### § 4 — Jahresarbeitsverdienst bei verfolgungsbedingtem Wechsel
-der Tätigkeit
+### § 4 — Jahresarbeitsverdienst bei verfolgungsbedingtem Wechsel der Tätigkeit
 
 (1) Hat der Verfolgte wegen der Verfolgung seine Tätigkeit gewechselt und während der neuen Tätigkeit einen Arbeitsunfall erlitten, so ist auf Antrag des Berechtigten der Berechnung der von dem Jahresarbeitsverdienst abhängigen Geldleistungen das Arbeitseinkommen zugrunde zu legen, das der Verfolgte im letzten Jahr vor dem Wechsel der Tätigkeit erzielt hat, wenn dies für den Berechtigten günstiger ist.
 
@@ -78,12 +82,25 @@ Elternteile, die zur freiwilligen Versicherung berechtigt sind und denen eine Ki
 
 Folgende nachgezahlte Beiträge stehen Pflichtbeiträgen für Zeiten einer versicherten Beschäftigung oder selbständigen Tätigkeit gleich:
 
-1. Beiträge von verfolgten Versicherten, die dazu infolge Beitragserstattung wegen Heirat berechtigt sind, soweit siea)für die Zeit vom 1. Januar 1933 bis zum 31. Dezember 1946, b)für Pflichtbeitragszeiten vor der Beitragserstattung, c)aufgrund des Artikels X des Zweiten Gesetzes zur Änderung des Bundesentschädigungsgesetzes vom 14. September 1965 (BGBl. I S. 1315) für die Zeit vom 1. Januar 1933 bis zum 31. Dezember 1946, für Pflichtbeitragszeiten vor der Beitragserstattung, aufgrund des Artikels X des Zweiten Gesetzes zur Änderung des Bundesentschädigungsgesetzes vom 14. September 1965 (BGBl. I S. 1315) nachgezahlt sind;
+1. Beiträge von verfolgten Versicherten, die dazu infolge Beitragserstattung wegen Heirat berechtigt sind, soweit sie
 
-2. Beiträge von Versicherten, die dazu als pflichtversicherte Verfolgte aufgrund eines bis zum 31. Dezember 1975 gestellten Antrages berechtigt waren, soweit siea)für Zeiten vor dem 1. Januar 1947, b)für Zeiten eines Auslandsaufenthalts, der sich an einen als Verfolgungszeit anerkannten Auslandsaufenthalt anschließt, für Zeiten vor dem 1. Januar 1947, für Zeiten eines Auslandsaufenthalts, der sich an einen als Verfolgungszeit anerkannten Auslandsaufenthalt anschließt, nachgezahlt sind.
+a) für die Zeit vom 1. Januar 1933 bis zum 31. Dezember 1946,
 
-### § 12 — Gleichstellung von Zeiten einer Beschäftigung oder Tätigkeit
-mit Pflichtbeitragszeiten
+b) für Pflichtbeitragszeiten vor der Beitragserstattung,
+
+c) aufgrund des Artikels X des Zweiten Gesetzes zur Änderung des Bundesentschädigungsgesetzes vom 14. September 1965 (BGBl. I S. 1315)
+
+nachgezahlt sind;
+
+2. Beiträge von Versicherten, die dazu als pflichtversicherte Verfolgte aufgrund eines bis zum 31. Dezember 1975 gestellten Antrages berechtigt waren, soweit sie
+
+a) für Zeiten vor dem 1. Januar 1947,
+
+b) für Zeiten eines Auslandsaufenthalts, der sich an einen als Verfolgungszeit anerkannten Auslandsaufenthalt anschließt,
+
+nachgezahlt sind.
+
+### § 12 — Gleichstellung von Zeiten einer Beschäftigung oder Tätigkeit mit Pflichtbeitragszeiten
 
 Als Pflichtbeitragszeiten gelten Zeiten, in denen ein Verfolgter eine rentenversicherungspflichtige Beschäftigung oder Tätigkeit ausgeübt hat, für die aus Verfolgungsgründen Beiträge nicht gezahlt sind.
 
@@ -110,6 +127,8 @@ Verfolgungszeiten werden bei der Ermittlung der Entgeltpunkte für einen pflicht
 1. bei Arbeitnehmern die zuletzt vor der Verfolgungszeit ausgeübte rentenversicherungspflichtige Beschäftigung maßgebend,
 
 2. bei Selbständigen der Durchschnittswert aus den Pflichtbeiträgen für die letzten sechs Kalendermonate der selbständigen Tätigkeit vor Beginn der Verfolgungszeit.
+
+Hätte der Verfolgte ohne die Verfolgung eine Beschäftigung oder Tätigkeit ausgeübt, die in eine höhere Leistungsgruppe als nach Satz 3 einzuordnen wäre, ist die höhere Leistungsgruppe zugrunde zu legen.
 
 ### § 16 — Gleichstellung von Verfolgungszeiten für den Leistungszuschlag
 

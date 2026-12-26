@@ -2,7 +2,8 @@
 
 **Abkürzung:** GFDV
 **Ausfertigungsdatum:** 1971-11-03
-**Stand:** V ist nach Maßgabe d. Art. 29 G v. 22.12.1983 I 1532; 1984 I 261 mWv 1.1.1984 außer Kraft getreten, ausgenommen sind die Bestimmungen über die Rückzahlung von Darlehen
+**Stand:** zuletzt geändert durch Art. 1 V v. 3.4.1981 I 342
+**Hinweis:** V ist nach Maßgabe d. Art. 29 G v. 22.12.1983 I 1532; 1984 I 261 mWv 1.1.1984 außer Kraft getreten, ausgenommen sind die Bestimmungen über die Rückzahlung von Darlehen; Neugefasst durch Bek. v. 22.1.1976 I 211;
 
 ---
 
@@ -21,6 +22,8 @@ Der Stipendiat erhält auf Antrag zu dem Grundstipendium einen Familienzuschlag 
 2. der Stipendiat als Alleinstehender mindestens ein Kind zu versorgen hat, oder
 
 3. sein Ehegatte nicht erwerbstätig ist und nicht deshalb Leistungen aus öffentlichen Kassen erhält.
+
+Erhalten beide Ehegatten Stipendien nach dem Gesetz oder erhält der Ehegatte des Stipendiaten ein Stipendium nach Vorschriften, deren Zielsetzung der des Gesetzes entspricht, so wird der Familienzuschlag nicht gewährt.
 
 ### § 3 — Zuschläge für Sachkosten und Reisekosten im Inland
 
@@ -42,6 +45,18 @@ Der Stipendiat erhält auf Antrag zu dem Grundstipendium einen Familienzuschlag 
 
 (3) Die Aufenthaltsorte werden Zonen zugeteilt. Maßgebend ist die auf Grund des § 25 des Bundesbesoldungsgesetzes vorgenommene Zuteilung der ausländischen Dienstorte. Ist der Aufenthaltsort des Stipendiaten hiernach nicht zugeteilt, so wird die Zone zugrunde gelegt, die für den Ort des Aufenthaltslandes vorgesehen ist, der der niedrigsten Zone zugeteilt ist.
 
+(4) Auslandszulagen können bis zur Höhe der folgenden Tagessätze gewährt werden:
+
+| Zone | 1. bis 14. Reisetag | 15. bis 30. Reisetag | ab 31. Reisetag |
+| --- | --- | --- | --- |
+| Beträge in Deutscher Mark |  |  |  |
+| I | 24 | 18 | 8 |
+| II | 30 | 22,50 | 12 |
+| III | 40 | 30 | 15 |
+| IV | 50 | 37,50 | 18 |
+| V-VII | 60 | 45 | 20 |
+| VIII-X | 60 | 45 | 22 |
+
 (5) Vom einunddreißigsten Reisetag an können zum Ausgleich von Kaufkraftunterschieden das Grundstipendium und die Auslandszulage um den Vomhundertsatz erhöht werden, um den die Bezüge von Angehörigen des auswärtigen Dienstes bei Auslandsaufenthalten erhöht werden (Kaufkraftausgleich).
 
 (6) Die Zonenzuteilung der Aufenthaltsorte und der Kaufkraftausgleich richten sich nach den Festsetzungen, die am 1. Januar des jeweiligen Jahres gelten. Spätere Änderungen können nur berücksichtigt werden, wenn sie zu einer Erhöhung oder Verminderung des Grundstipendiums sowie der Auslandszulage und des Kaufkraftausgleichs um insgesamt mehr als 20 vom Hundert führen würden.
@@ -49,6 +64,14 @@ Der Stipendiat erhält auf Antrag zu dem Grundstipendium einen Familienzuschlag 
 ### § 5 — Einkommen des Stipendiaten und seines Ehegatten
 
 (1) Das Einkommen des Stipendiaten wird auf das Stipendium angerechnet. Das Einkommen seines Ehegatten wird zu zwei Dritteln des Betrages angerechnet, um den es 12.000 Deutsche Mark im Jahr übersteigt.
+
+(2) Ist der Stipendiat oder sein Ehegatte nicht zur Einkommensteuer zu veranlagen, so errechnet sich das Einkommen im Sinne des Absatzes 1 in der Weise, daß vom Jahresarbeitslohn (§ 38a des Einkommensteuergesetzes 1975) zur Abgeltung von Werbungskosten (§ 9 des Einkommensteuergesetzes 1975), Sonderausgaben (§§ 10 und 10b des Einkommensteuergesetzes 1975), außergewöhnlichen Belastungen (§§ 33, 33a und 33b des Einkommensteuergesetzes 1975), des Weihnachtsfreibetrages (§ 19 Abs. 3 des Einkommensteuergesetzes 1975), des Arbeitnehmerfreibetrages (§ 19 Abs. 4 des Einkommensteuergesetzes 1975) und des Altersentlastungsbetrages (§ 24a des Einkommensteuergesetzes 1975) die nachstehenden Beträge abgezogen werden, soweit nicht höhere Aufwendungen nachgewiesen werden:
+
+| 1. | bei alleinstehenden Stipendiaten ein Betrag von | 3.600 DM, |
+| --- | --- | --- |
+| 2. | bei Ehegatten, bei denen nur ein Ehegatte Einkommen bezieht, ein Betrag von | 6.000 DM, |
+| 3. | bei Ehegatten, die beide Einkommen beziehen, ein Betrag von | 7.200 DM, |
+|  | der in der Weise auf beide Ehegatten zu verteilen ist, daß dies zu der für den Stipendiaten günstigsten Stipendienberechnung führt. |  |
 
 (3) Ist der Stipendiat oder sein Ehegatte zur Einkommensteuer zu veranlagen, so gilt als Einkommen der Gesamtbetrag der Einkünfte im Sinne des Einkommensteuergesetzes nach Abzug der Sonderausgaben und der außergewöhnlichen Belastungen, soweit sie die zumutbare Belastung übersteigen.
 
@@ -98,8 +121,7 @@ Der Stipendiat erhält auf Antrag zu dem Grundstipendium einen Familienzuschlag 
 
 (2) Unterbricht der Stipendiat sein wissenschaftliches Vorhaben oder kann er es nicht fortsetzen, so unterrichtet er das Vergabegremium unverzüglich. Das Stipendium kann bis zu sechs Wochen fortgezahlt werden, wenn die Unterbrechung durch Krankheit oder einen anderen, von ihm nicht zu vertretenden, wichtigen Grund erforderlich geworden ist. Danach kann die Zahlung eines Teilbetrages des Stipendiums für einen Zeitraum von längstens sechs Monaten bewilligt werden, wenn dies zur Vermeidung einer unbilligen Härte notwendig ist. Das Stipendium kann um den Zeitraum, in dem der Stipendiat aus einem der in Satz 2 genannten Gründe an der Fortsetzung der Arbeit verhindert war, verlängert werden.
 
-## 2. Abschnitt: Vergabe der Stipendien und Verteilung
-der Förderungsmittel
+## 2. Abschnitt: Vergabe der Stipendien und Verteilung der Förderungsmittel
 
 ### § 11 — Vergabe der Stipendien
 
@@ -155,6 +177,8 @@ Die Entscheidung nach § 7b des Gesetzes trifft die für die Vergabe zuständige
 
 2. die im vorausgehenden Kalenderjahr getroffenen Änderungen über in zurückliegenden Kalenderjahren als Darlehen gewährte Stipendien
 
+auf einheitlichen Datenblättern zur Verfügung.
+
 (2) Die Hochschulen teilen nach Ablauf eines jeden Kalenderjahres bis zum 31. März dem Stipendiaten die Höhe des in dem Kalenderjahr als Darlehen gewährten Stipendiums mit. Endet die Gewährung des Stipendiums vor Ablauf eines Kalenderjahres, ist der Bescheid unverzüglich zu erteilen.
 
 (3) Die Hochschulen übersenden in der Regel innerhalb von zwei Jahren nach Beendigung der Gewährung des Stipendiums die für den Darlehenseinzug erforderlichen Akten dem Bundesverwaltungsamt.
@@ -168,6 +192,8 @@ Das Bundesverwaltungsamt erteilt dem Stipendiaten einen Bescheid, in dem die Hö
 Die Rückzahlungsrate ist am Ende eines jeden Monats für den Lastschrifteinzug bereitzustellen oder auf das vom Bundesverwaltungsamt bestimmte Konto zu überweisen.
 
 ### § 20 — Freistellung von der Rückzahlungsverpflichtung
+
+(1) Die Entscheidung über die Freistellung von der Verpflichtung zur Rückzahlung des Darlehens nach § 7a Abs. 4 oder Abs. 5 des Gesetzes trifft das Bundesverwaltungsamt. Sie erfolgt nur auf schriftlichen Antrag. Sie ergeht in der Regel für die Dauer von zwölf Monaten.
 
 (2) Eine Freistellung erfolgt frühestens für den Monat, in dem der Antrag beim Bundesverwaltungsamt eingegangen ist.
 
@@ -186,6 +212,8 @@ Die Rückzahlungsrate ist am Ende eines jeden Monats für den Lastschrifteinzug 
 2. Aufwendungen für die Geltendmachung der Darlehensforderung.
 
 ### § 22 — Veränderungen von Ansprüchen
+
+Stirbt der Stipendiat, bevor das Stipendium zurückgezahlt ist, wird gegenüber den Erben kein Rückzahlungsanspruch geltend gemacht. Im übrigen richtet sich die Befugnis zum Abschluß von Vergleichen und zur Stundung, Niederschlagung und zum Erlaß von Ansprüchen nach den §§ 58 und 59 der Bundeshaushaltsordnung vom 19. August 1969 (Bundesgesetzbl. I S. 1284), geändert durch Gesetz vom 23. Dezember 1971 (Bundesgesetzbl. I S. 2133).
 
 ### § 23 — Mitteilungspflichten
 

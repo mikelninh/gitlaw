@@ -1,5 +1,4 @@
-# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des
-Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek
+# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des Beamtenrechts auf den Generaldirektor der Deutschen Bibliothek
 
 **Abkürzung:** BeamtZustÜAnO
 **Ausfertigungsdatum:** 1987-01-28
@@ -23,3 +22,5 @@ Der Vorsitzende des Verwaltungsrats kann sich im Einzelfall die Ausübung seiner
 Die Anordnung tritt am Tage nach der Veröffentlichung in Kraft.
 
 ### Schlußformel
+
+Der Vorsitzende des Verwaltungsrats der Deutschen Bibliothek

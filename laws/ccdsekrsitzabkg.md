@@ -1,8 +1,4 @@
-# Gesetz zu dem Abkommen vom 18. August 1998 zwischen
-der Regierung der Bundesrepublik Deutschland, den Vereinten
-Nationen und dem Sekretariat des Übereinkommens der
-Vereinten Nationen zur Bekämpfung der Wüstenbildung über
-den Sitz des Ständigen Sekretariats des Übereinkommens
+# Gesetz zu dem Abkommen vom 18. August 1998 zwischen der Regierung der Bundesrepublik Deutschland, den Vereinten Nationen und dem Sekretariat des Übereinkommens der Vereinten Nationen zur Bekämpfung der Wüstenbildung über den Sitz des Ständigen Sekretariats des Übereinkommens
 
 **Abkürzung:** CCDSekrSitzAbkG
 **Ausfertigungsdatum:** 1999-03-24

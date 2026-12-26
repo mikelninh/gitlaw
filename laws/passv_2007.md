@@ -2,7 +2,7 @@
 
 **Abkürzung:** PassV 2007
 **Ausfertigungsdatum:** 2007-10-19
-**Stand:** Zuletzt geändert Art. 2 V v. 29.10.2025 I Nr. 260
+**Stand:** Zuletzt geändert Art. 10 G v. 8.12.2026 I Nr. 372
 
 ---
 
@@ -48,6 +48,8 @@ Nach dem Stand der Technik sind zu erfüllen die technischen und organisatorisch
 
 4. das sichere Verfahren der Übermittlung von Lichtbildern von einem Dienstleister an die Passbehörde.
 
+Die Einhaltung des Standes der Technik wird vermutet, wenn die Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik eingehalten worden sind. Die Übersicht über die Technischen Richtlinien wird vom Bundesamt für Sicherheit in der Informationstechnik im Bundesanzeiger veröffentlicht. Die jeweils geltende Fassung der Technischen Richtlinien wird vom Bundesamt für Sicherheit in der Informationstechnik im Bundesanzeiger durch Verweis auf die Internetseite des Bundesamtes für Sicherheit in der Informationstechnik bekannt gemacht.
+
 ### § 3 — Zertifizierung von Systemkomponenten
 
 (1) Aus Anlage 1 ergeben sich die Systemkomponenten
@@ -63,6 +65,8 @@ Nach dem Stand der Technik sind zu erfüllen die technischen und organisatorisch
 5. der Dienstleister, die Lichtbildaufnahmegeräte im Sinne des § 4 Absatz 2 Nummer 2 verwenden,
 
 6. der Anwendungsbestandteile zur Verschlüsselung und Übertragung der Lichtbilder an die Cloud durch den Dienstleister, für die eine Zertifizierung verpflichtend ist.
+
+Die Art und die Einzelheiten der Zertifizierung sind den Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik zu entnehmen.
 
 (2) Für die Zertifizierung gilt § 9 des BSI-Gesetzes sowie die BSI-Zertifizierungs- und -Anerkennungsverordnung.
 
@@ -180,9 +184,7 @@ Der Passhersteller erstellt eine Qualitätsstatistik. Sie enthält anonymisierte
 
 (2) Zur Änderung des Wohnortes kann ein Änderungsaufkleber nach dem in der Anlage 2b abgedruckten Muster verwendet werden.
 
-(3) Hat der Passinhaber eine elektronische Anmeldung nach § 23a des Bundesmeldegesetzes durchgeführt, wird ein Aufkleber nach Anlage 2c mit dem neuen Wohnort durch die Passbehörde auf dem Postweg an die Zuzugsanschrift der antragstellenden Person versendet. Der Passinhaber hat den Aufkleber unverzüglich nach Erhalt auf dem Pass auf dem für den Wohnort vorgesehenen Feld anzubringen.
-
-(4) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach dem in der Anlage 2d abgedruckten Muster verwendet werden.
+(3) Zur Eintragung amtlicher Vermerke kann ein Änderungsaufkleber nach dem in der Anlage 2c abgedruckten Muster verwendet werden.
 
 ### § 14 — Muster des vorläufigen Reisepasses; Änderung von Daten
 
@@ -282,6 +284,8 @@ Die Gültigkeitsdauer
 
 2. eines Ausweises, der ausschließlich zur Einreise in die Bundesrepublik Deutschland berechtigt (§ 19 Absatz 1 Nummer 8),
 
+ist nach der Dauer der beabsichtigten Reise zu bemessen. Ein Ausweis nach Nummer 1 darf nicht länger als drei Monate, ein Ausweis nach Nummer 2 nicht länger als einen Monat gültig sein.
+
 ### § 23 — Andere Regelungen für einen Passersatz
 
 Die in anderen Rechtsvorschriften oder in zwischenstaatlichen Vereinbarungen festgelegten Muster amtlicher Ausweise als Passersatz sowie die dort getroffenen Regelungen über Lichtbilder und Gültigkeitsdauer bleiben von dieser Rechtsverordnung unberührt.
@@ -320,6 +324,22 @@ Die in anderen Rechtsvorschriften oder in zwischenstaatlichen Vereinbarungen fes
 
 ### § 27 — Gebühren
 
+(1) An Gebühren sind zu erheben
+
+| 1. | für die Ausstellung |  |  |
+| --- | --- | --- | --- |
+|  | a) | eines Reisepasses nach Anlage 2 an Personen, die das 24. Lebensjahr vollendet haben, | 70 Euro, |
+|  | b) | eines Reisepasses nach Anlage 2 an Personen, die das 24. Lebensjahr noch nicht vollendet haben, | 37,50 Euro, |
+|  | c) | eines Reisepasses mit 48 Seiten nach Anlage 2a zusätzlich zu der in Nummer 1a und 1b bestimmten Gebühr | 22 Euro, |
+|  | d) | eines Reisepasses nach Nummer 1a bis 1c im Expressverfahren zusätzlich zu den dort bestimmten Gebühren | 32 Euro, |
+|  | e) | eines vorläufigen Reisepasses | 26 Euro, |
+|  | f) | eines Ausweises für Binnenschiffer und deren Familienangehörige für die Flussschifffahrt auf der Donau (§ 19 Absatz 1 Nummer 2) | 16 Euro, |
+|  | g) | eines Ausweises, der von den Behörden und Dienststellen ausgestellt wird, die für die polizeiliche Kontrolle des grenzüberschreitenden Verkehrs zuständig sind (§ 19 Absatz 1 Nummer 7) | 32 Euro, |
+|  | h) | eines Ausweises, der ausschließlich zur Einreise in die Bundesrepublik Deutschland berechtigt (§ 7 Absatz 1 Nummer 8) | 8 Euro, |
+| 2. | für die Änderung eines Reisepasses oder vorläufigen Reisepasses und für die Verlängerung oder Änderung eines anderen unter Nummer 1 genannten Ausweises | 6 Euro, |  |
+| 3. | für die Zustellung nach § 17 Absatz 2 | 15 Euro, |  |
+| 4. | für ein Lichtbild, das durch die Passbehörde gefertigt wurde, zusätzlich zu den jeweils in Nummer 1 Buchstabe a bis f und h genannten Gebühren | 6 Euro. |  |
+
 (2) Die Gebühr ist zu verdoppeln
 
 1. für eine der in Absatz 1 Nummer 1 Buchstabe e bis h und Nummer 2 genannten Amtshandlungen, wenn sie auf Veranlassung des Antragstellers außerhalb der behördlichen Dienstzeit vorgenommen werden;
@@ -346,37 +366,740 @@ Die Gebühr kann ermäßigt oder von ihrer Erhebung kann abgesehen werden, wenn 
 
 Kinderreisepässe, die maschinenlesbar und mit einem digitalen Lichtbild versehen sind und vor Inkrafttreten dieser Verordnung ausgestellt wurden, behalten für den jeweiligen Gültigkeitszeitraum ihre Geltung und sind Pässe im Sinne des § 1 des Passgesetzes.
 
-### Anlage 1 — (zu § 2 Absatz 1)
+### Anlage 1 — (zu § 2 Absatz 1) Übersicht über die zu zertifizierenden Systemkomponenten
+
+(Fundstelle: BGBl. I 2010, S. 1456; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Nr. | Bezeichnung der Systemkomponente | Verpflichtung/Option |
+| --- | --- | --- |
+| 1 | Chip auf der Passkartendatenseite | Verpflichtung für den Passhersteller |
+| 2 | Hardware zur Erfassung und Echtheitsbewertung von Fingerabdrücken | Verpflichtung für die Anbieter dieser Geräte |
+| Verpflichtung für den Passhersteller |  |  |
+| Verpflichtung für die Passbehörden |  |  |
+| 3 | Software zur Erfassung, Echtheitsbewertung und Qualitätssicherung des Lichtbilds und der Fingerabdrücke | Verpflichtung für den Passhersteller |
+| Verpflichtung für die Passbehörden |  |  |
+| Verpflichtung für die Anbieter dieser Software |  |  |
+| 4 | Erfassungsstation zur Fertigung des Lichtbildes | Verpflichtung für die Passbehörden, die das Lichtbild gemäß § 9 selbst fertigen oder für Dienstleister, die Lichtbildaufnahmegeräte im Sinne des § 4 Absatz 2 Nummer 2 verwenden. |
+| Verpflichtung für die Anbieter dieser Geräte |  |  |
+| 5 | Modul für die Datenübermittlung von der Passbehörde an den Passhersteller | Verpflichtung für den Passhersteller |
+| Verpflichtung für die Passbehörden |  |  |
+| 6 | Modul zur Sicherung der Authentizität und Vertraulichkeit der Antragsdaten | Verpflichtung für den Passhersteller |
+| Verpflichtung für die Passbehörden |  |  |
+| 7 | Hard- und Software zum Betrieb der Cloud | Verpflichtung für den Cloudanbieter |
+| 8 | Software zur Verschlüsselung und Übertragung der Lichtbilder von Dienstleistern an die Cloud | Verpflichtung für die Softwarehersteller. |
 
 ### Anlage 2b — Muster des Aufklebers zur Änderung des Wohnortes
 
+(Fundstelle: BGBl. I 2021, 3684; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 2 — Passmuster Reisepass (32 Seiten)
+
+(Fundstelle: BGBl. 2024 I Nr. 125; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Reisepass (32 Seiten) | Einband |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Vorsatz und Passkartentitelseite |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Passkartendatenseite und Buchseite 1 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+Die Seiten 1 bis 32 sowie der hintere Einband werden am unteren Rand mit der Seriennummer perforiert.
+
+| Reisepass (32 Seiten) | Buchseiten 2 und 3 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 4 und 5 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 6 und 7 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 8 und 9 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 10 und 11 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 12 und 13 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 14 und 15 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 16 und 17 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 18 und 19 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 20 und 21 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 22 und 23 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 24 und 25 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 26 und 27 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 28 und 29 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseiten 30 und 31 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (32 Seiten) | Buchseite 32 und Vorsatz des hinteren Einbandes |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 2a — Passmuster Reisepass (48 Seiten)
 
-### Anlage 2c — Muster des Aufklebers zur Änderung des Wohnortes nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes
+(Fundstelle: BGBl. 2024 I Nr. 125; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 2d — Muster des Aufklebers zur Eintragung amtlicher Vermerke
+| Reisepass (48 Seiten) | Einband |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Vorsatz und Passkartentitelseite |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Passkartendatenseite und Buchseite 1 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+Die Seiten 1 bis 48 sowie der hintere Einband werden am unteren Rand mit der Seriennummer perforiert.
+
+| Reisepass (48 Seiten) | Buchseiten 2 und 3 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 4 und 5 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 6 und 7 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 8 und 9 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 10 und 11 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 12 und 13 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 14 und 15 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 16 und 17 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 18 und 19 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 20 und 21 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 22 und 23 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 24 und 25 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 26 und 27 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 28 und 29 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 30 und 31 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 32 und 33 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 34 und 35 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 36 und 37 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 38 und 39 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 40 und 41 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 42 und 43 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 44 und 45 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseiten 46 und 47 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Reisepass (48 Seiten) | Buchseite 48 und Vorsatz des hinteren Einbandes |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 2c — Muster des Aufklebers zur Eintragung amtlicher Vermerke
+
+(Fundstelle: BGBl. I 2021, 3685; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 3
 
+(Fundstelle: BGBl. I 2007, 2413 - 2420; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Vorläufiger Reisepass | Decke |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Reisepass | Vorsatz und Buchseite 1 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Reisepass | Buchseiten 2 und 3 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+| Die Seiten 1 bis 16 und die hintere Passdecke werden am unteren Rand mit der Dokumentennummer versehen |  |
+
+| Vorläufiger Reisepass | Buchseiten 4 und 5 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Reisepass | Buchseiten 6 und 7 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Reisepass | Buchseiten 8 und 9 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+| Seiten 8 bis 15 gleichlautend |  |
+
+| Vorläufiger Reisepass | Buchseite 16 und Vorsatz |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Reisepass | Aufkleber Personaldaten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
 ### Anlage 4 — Passmuster Dienstpass
+
+(Fundstelle: BGBl. 2024 I Nr. 125; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Dienstpass | Einband |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Vorsatz und Passkartentitelseite |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Passkartendatenseite und Buchseite 1 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+Die Seiten 1 bis 48 sowie der hintere Einband werden am unteren Rand mit der Seriennummer perforiert.
+
+| Dienstpass | Buchseiten 2 und 3 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 4 und 5 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 6 und 7 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 8 und 9 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 10 und 11 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 12 und 13 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 14 und 15 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 16 und 17 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 18 und 19 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 20 und 21 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 22 und 23 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 24 und 25 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 26 und 27 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 28 und 29 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 30 und 31 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 32 und 33 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 34 und 35 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 36 und 37 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 38 und 39 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 40 und 41 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 42 und 43 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 44 und 45 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseiten 46 und 47 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Dienstpass | Buchseite 48 und Vorsatz des hinteren Einbandes |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 5 — Passmuster Diplomatenpass
 
+(Fundstelle: BGBl. 2024 I Nr. 125; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Diplomatenpass | Einband |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Vorsatz und Passkartentitelseite |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Passkartendatenseite und Buchseite 1 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+Die Seiten 1 bis 48 sowie der hintere Einband werden am unteren Rand mit der Seriennummer perforiert.
+
+| Diplomatenpass | Buchseiten 2 und 3 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 4 und 5 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 6 und 7 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 8 und 9 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 10 und 11 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 12 und 13 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 14 und 15 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 16 und 17 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 18 und 19 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 20 und 21 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 22 und 23 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 24 und 25 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 26 und 27 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 28 und 29 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 30 und 31 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 32 und 33 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 34 und 35 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 36 und 37 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 38 und 39 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 40 und 41 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 42 und 43 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 44 und 45 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseiten 46 und 47 |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
+| Diplomatenpass | Buchseite 48 und Vorsatz des hinteren Einbandes |
+| --- | --- |
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 6
+
+(Fundstelle: BGBl. I 2007, 2437 - 2444 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Vorläufiger Dienstpass | Decke |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Dienstpass | Vorsatz und Buchseite 1 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Dienstpass | Buchseiten 2 und 3 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+| Die Seiten 1 bis 16 und die hintere Passdecke werden am unteren Rand mit der Dokumentennummer versehen. |  |
+
+| Vorläufiger Dienstpass | Buchseiten 4 und 5 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Dienstpass | Buchseiten 6 und 7 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Dienstpass | Buchseiten 8 und 9 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+| Seiten 8 bis 15 gleichlautend |  |
+
+| Vorläufiger Dienstpass | Buchseite 16 und Vorsatz |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Dienstpass | Aufkleber Personaldaten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
 
 ### Anlage 7
 
+(Fundstelle: BGBl. I 2007, 2445 - 2452 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Vorläufiger Diplomatenpass | Decke |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Diplomatenpass | Vorsatz und Buchseite 1 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Diplomatenpass | Buchseiten 2 und 3 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+| Die Seiten 1 bis 16 und die hintere Passdecke werden am unteren Rand mit der Dokumentennummer versehen. |  |
+
+| Vorläufiger Diplomatenpass | Buchseiten 4 und 5 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Diplomatenpass | Buchseiten 6 und 7 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Diplomatenpass | Buchseiten 8 und 9 |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+| Seiten 8 bis 15 gleichlautend |  |
+
+| Vorläufiger Diplomatenpass | Buchseite 16 und Vorsatz |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Vorläufiger Diplomatenpass | Aufkleber Personaldaten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
 ### Anlage 7a — Muster des Aufklebers zur Änderung des Dienstortes oder der Dienstbezeichnung
 
-### Anlage 8 — (zu § 16 Absatz 2)
+(Fundstelle: BGBl. I 2021, 3685)
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 8 — (zu § 16 Absatz 2) Anforderungen an das Lichtbild für den Pass im Sinne des § 1 Absatz 2 des Passgesetzes
+
+(Fundstelle: BGBl. 2025 I Nr. 260, S. 7 – 10; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| [Abbildung: siehe amtliche Fassung] | Das Foto zeigt das Gesicht von der Kinnspitze bis zum oberen Kopfende. Beide Gesichtshälften sind deutlich erkennbar. Das Gesicht nimmt 70 bis 80 % der Höhe des Fotos ein. |  |  |  |
+| --- | --- | --- | --- | --- |
+| [Abbildung: siehe amtliche Fassung] | Ausleuchtung Das Gesicht ist an allen Stellen gleichmäßig ausgeleuchtet und reflektiert nicht. Rote Augen sind zu vermeiden. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Schlagschatten | Zu dunkel | Reflexion im Gesicht |  |  |
+| [Abbildung: siehe amtliche Fassung] | Kopfposition Der Kopf ist mittig im Foto positioniert und gerade. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Kopfneigung zur Seite | Nach unten oder oben | Nicht zentriert |  |  |
+| [Abbildung: siehe amtliche Fassung] | Schärfe und Kontrast Das Gesicht ist in allen Bereichen scharf abgebildet und kontrastreich. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Schärfe unzureichend | Mangelnder Kontrast (zu dunkel) | Mangelnder Kontrast (zu hell) |  |  |
+| [Abbildung: siehe amtliche Fassung] | Hintergrund Der schattenfreie Hintergrund ist einfarbig und bildet zum Gesicht sowie zu den Haaren einen deutlichen Kontrast. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Hintergrund mit Muster | Hintergrund ohne Kontrast | Hintergrund mit Schatten |  |  |
+| [Abbildung: siehe amtliche Fassung] | Fotoqualität Die Farben und insbesondere der Hautton werden auf dem Foto realitätsgetreu wiedergegeben. Digitale Fotos liegen in Farbe vor. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Mit Retuschen/Filter | Weichzeichen | Zu geringe Auflösung |  |  |
+| [Abbildung: siehe amtliche Fassung] | Gesichtsausdruck Der Gesichtsausdruck ist neutral. Der Blick ist geradeaus in die Kamera gerichtet und der Mund geschlossen. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Lachen, Mund offen | Augen zu, zusammengekniffen | Grimasse |  |  |
+| [Abbildung: siehe amtliche Fassung] | Sichtbarkeit der Augen Die Augen sind klar und deutlich erkennbar. Sie sind nicht verdeckt. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Brillenrahmen verdeckt Augen | Haare verdecken die Augen, Rote-Augen-Effekt | Brillengläser zu dunkel, Spiegelung |  |  |
+| [Abbildung: siehe amtliche Fassung] | Kopfbedeckung Kopfbedeckungen sind nur aus religiösen Gründen zulässig. In diesen Fällen gilt: Das Gesicht ist von der unteren Kinnkante bis zur Stirn sichtbar. Schatten auf dem Gesicht sind nicht erkennbar. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Mütze | Burka | Gesicht nicht ausreichend sichtbar |  |  |
+| [Abbildung: siehe amtliche Fassung] | Kinder Das Gesicht nimmt 50 bis 80 % der Höhe des Fotos ein. Bis zum vollendeten 10. Lebensjahr sind im Übrigen kleinere Abweichungen zulässig. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Kopfbedeckung | Gegenstand im Bild | Grimasse |  |  |
+| [Abbildung: siehe amtliche Fassung] | (Klein-)Kinder und Babys Es handelt sich um eine Frontalaufnahme. Bis zum vollendeten 6. Lebensjahr sind auf dem Foto weitere Ausnahmen in der Kopfposition, im Gesichtsausdruck und bei der Sichtbarkeit der Augen zulässig. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Kopf zu groß | Zweite Person, Gegenstand im Hintergrund | Keine Frontalaufnahme |  |  |
 
 ### Anlage 9
 
+( Fundstelle: BGBl. I 2007, 2456 - 2457 )
+
+| Reiseausweis als Passersatz | Außenseiten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Reiseausweis als Passersatz | Innenseiten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
 ### Anlage 10
 
+( Fundstelle: BGBl. I 2007, 2458 - 2459 )
+
+| Reiseausweis als Passersatz zur Einreise in die Bundesrepublik Deutschland | Außenseiten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
+| Reiseausweis als Passersatz zur Einreise in die Bundesrepublik Deutschland | Innenseiten |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] |  |
+
 ### Anlage 11 — Formale Anforderungen an die Einträge in Pässe im Sinne des § 1 Absatz 2 des Passgesetzes
+
+(Fundstelle: BGBl. I 2017, 221 - 225; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Vorbemerkung:
 
 1. Für den Reisepass sowie für den Dienst- und Diplomatenpass gelten die in der nachstehenden Tabelle 1 beschriebenen Anforderungen an die Einträge. Die in der nachstehenden Tabelle 2 beschriebenen Anforderungen an die Einträge gelten für den vorläufigen Reisepass und für den vorläufigen Dienst- und Diplomatenpass. Für den Aufkleber zur Änderung des Wohnortes gelten die in der Tabelle 3 beschriebenen Anforderungen an Einträge, für den Aufkleber zur Eintragung amtlicher Vermerke die in der Tabelle 4 beschriebenen Anforderungen. Die in der Tabelle 5 beschriebenen Anforderungen an Einträge gelten für den Aufkleber zur Änderung des Dienstortes und der Dienstbezeichnung.
 
@@ -388,16 +1111,141 @@ Kinderreisepässe, die maschinenlesbar und mit einem digitalen Lichtbild versehe
 
 5. In den Datenfeldern „Name“ (Familienname und Geburtsname) sowie „Vornamen“ sind alle Namensbestandteile komplett darzustellen, soweit dies technisch entsprechend den Vorgaben der nachstehenden Tabellen umsetzbar ist.
 
-6. Grundsätzlich sind alle Einträge in der Schriftgröße 1 gemäß den Vorgaben der nachstehenden Tabellen vorzunehmen: a)Für den Reisepass sowie den Dienst- und Diplomatenpass gilt:Wird in einem Datenfeld die zur Verfügung stehende Zeichenzahl in der Schriftgröße 1 überschritten, sind sämtliche Zeichen des entsprechenden Datenfeldes in Schriftgröße 2 einzutragen. Sollte auch unter Ausnutzung der Schriftgröße 2 die nach Maßgabe der nachstehenden Tabelle 1 maximal zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (z. B. Vornamen) entsprechend gekürzt vorzunehmen.b)Für den vorläufigen Reisepass sowie den vorläufigen Dienst- und Diplomatenpass gilt:Grundsätzlich sind alle Einträge in der Schriftgröße 1 im Fettsatz gemäß den Vorgaben der nachstehenden Tabelle 2 vorzunehmen. Einträge im Datenfeld „Name“ sind gemäß den Vorgaben der nachstehenden Tabelle 2 in den Schriftgrößen 1 und 2 im Fettsatz zulässig. Einträge in den sonstigen Datenfeldern sind nur in der Schriftgröße 1 zulässig. Sollte unter Ausnutzung dieser Schriftgrößen die zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) entsprechend gekürzt vorzunehmen.Unterschiedliche Schriftgrößen innerhalb eines Datenfeldes sind unzulässig. Bei der Personalisierung der Aufkleber zur Änderung der Dienstort- und Dienstbezeichnung sowie des Wohnortes und zur Eintragung amtlicher Vermerke sind die Eintragungen in der Schriftgröße 1 im Fettsatz vorzunehmen. Für den Reisepass sowie den Dienst- und Diplomatenpass gilt: Wird in einem Datenfeld die zur Verfügung stehende Zeichenzahl in der Schriftgröße 1 überschritten, sind sämtliche Zeichen des entsprechenden Datenfeldes in Schriftgröße 2 einzutragen. Sollte auch unter Ausnutzung der Schriftgröße 2 die nach Maßgabe der nachstehenden Tabelle 1 maximal zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (z. B. Vornamen) entsprechend gekürzt vorzunehmen. Für den vorläufigen Reisepass sowie den vorläufigen Dienst- und Diplomatenpass gilt: Grundsätzlich sind alle Einträge in der Schriftgröße 1 im Fettsatz gemäß den Vorgaben der nachstehenden Tabelle 2 vorzunehmen. Einträge im Datenfeld „Name“ sind gemäß den Vorgaben der nachstehenden Tabelle 2 in den Schriftgrößen 1 und 2 im Fettsatz zulässig. Einträge in den sonstigen Datenfeldern sind nur in der Schriftgröße 1 zulässig. Sollte unter Ausnutzung dieser Schriftgrößen die zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) entsprechend gekürzt vorzunehmen.
+6. Grundsätzlich sind alle Einträge in der Schriftgröße 1 gemäß den Vorgaben der nachstehenden Tabellen vorzunehmen:
 
-7. Sofern neben dem Familiennamen auch ein Geburtsname vorhanden ist, gilt für den Reisepass sowie den Dienst- und Diplomatenpass: Der Geburtsname ist in das Feld „Geburtsname“ einzutragen. Für den vorläufigen Reisepass sowie den vorläufigen Dienst- und Diplomatenpass gilt: Der Geburtsname ist im Feld „Name“ in einer eigenen Zeile einzutragen. Ihm ist die Zeichenfolge „GEB.“ unter Hinzufügung eines Leerzeichens voranzustellen.
+a) Für den Reisepass sowie den Dienst- und Diplomatenpass gilt:
+
+Wird in einem Datenfeld die zur Verfügung stehende Zeichenzahl in der Schriftgröße 1 überschritten, sind sämtliche Zeichen des entsprechenden Datenfeldes in Schriftgröße 2 einzutragen. Sollte auch unter Ausnutzung der Schriftgröße 2 die nach Maßgabe der nachstehenden Tabelle 1 maximal zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (z. B. Vornamen) entsprechend gekürzt vorzunehmen.
+
+b) Für den vorläufigen Reisepass sowie den vorläufigen Dienst- und Diplomatenpass gilt:
+
+Grundsätzlich sind alle Einträge in der Schriftgröße 1 im Fettsatz gemäß den Vorgaben der nachstehenden Tabelle 2 vorzunehmen. Einträge im Datenfeld „Name“ sind gemäß den Vorgaben der nachstehenden Tabelle 2 in den Schriftgrößen 1 und 2 im Fettsatz zulässig. Einträge in den sonstigen Datenfeldern sind nur in der Schriftgröße 1 zulässig. Sollte unter Ausnutzung dieser Schriftgrößen die zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) entsprechend gekürzt vorzunehmen.
+
+Unterschiedliche Schriftgrößen innerhalb eines Datenfeldes sind unzulässig. Bei der Personalisierung der Aufkleber zur Änderung der Dienstort- und Dienstbezeichnung sowie des Wohnortes und zur Eintragung amtlicher Vermerke sind die Eintragungen in der Schriftgröße 1 im Fettsatz vorzunehmen.
+
+7. Sofern neben dem Familiennamen auch ein Geburtsname vorhanden ist, gilt für den Reisepass sowie den Dienst- und Diplomatenpass:
+
+Der Geburtsname ist in das Feld „Geburtsname“ einzutragen.
+
+Für den vorläufigen Reisepass sowie den vorläufigen Dienst- und Diplomatenpass gilt:
+
+Der Geburtsname ist im Feld „Name“ in einer eigenen Zeile einzutragen. Ihm ist die Zeichenfolge „GEB.“ unter Hinzufügung eines Leerzeichens voranzustellen.
 
 8. Soweit ein oder mehrere Doktorgrade vorhanden sind, wird dieser bzw. werden diese im Reise-, Dienst- und Diplomatenpass in dem Datenfeld „Doktorgrad“, im vorläufigen Reise-, Diplomaten- und Dienstpass in dem Datenfeld „Name“ eingetragen. Die Anzahl der für den Namenseintrag vorgesehenen Zeichen verringert sich um die für die Eintragung des Doktorgrades bzw. der Doktorgrade benötigte Zeichenzahl, sofern diese Eintragung im Datenfeld „Name“ vorgenommen wird.
 
-9. Die alphanumerische Seriennummer des Reisepasses, Dienstpasses und Diplomatenpasses wird ausschließlich aus den Buchstaben C, F, G, H, J, K, L, M, N, P, R, T, V, W, X, Y, Z und den Ziffern 1, 2, 3, 4, 5, 6, 7, 8, 9 gebildet. Beim vorläufigen Reisepass, vorläufigen Dienstpass und vorläufigen Diplomatenpass besteht die Seriennummer aus einem Serienbuchstaben und sieben Ziffern.
+9. Die alphanumerische Seriennummer des Reisepasses, Dienstpasses und Diplomatenpasses wird ausschließlich aus den Buchstaben C, F, G, H, J, K, L, M, N, P, R, T, V, W, X, Y, Z und den Ziffern 1, 2, 3, 4, 5, 6, 7, 8, 9 gebildet.
+
+Beim vorläufigen Reisepass, vorläufigen Dienstpass und vorläufigen Diplomatenpass besteht die Seriennummer aus einem Serienbuchstaben und sieben Ziffern.
 
 10. Das Lichtbild, das von der antragstellenden Person in den Abmaßen 35 x 45 mm vorzulegen ist, ist bei der Personalisierung im vorläufigen Reisepass, im Dienstpass sowie im Diplomatenpass in den Abmessungen 32 x 41 mm verkleinert darzustellen.
 
 11. Die Schriftgröße ist am Großbuchstaben E auszurichten.
 
-12. Die Eintragung zur Staatsangehörigkeit im Reisepass und vorläufigen Reisepass lautet „DEUTSCH“. Für Dienstpass und Diplomatenpass sowie für vorläufigen Dienstpass und vorläufigen Diplomatenpass gilt: Ist die Staatsbürgerschaft deutsch, lautet der Eintrag „DEUTSCH“. In allen anderen Fällen ist die Eintragung in Form des 3-Letter-Codes gemäß ICAO Doc 9303 (3 Zeichen) vorzunehmen.
+12. Die Eintragung zur Staatsangehörigkeit im Reisepass und vorläufigen Reisepass lautet „DEUTSCH“.
+
+Für Dienstpass und Diplomatenpass sowie für vorläufigen Dienstpass und vorläufigen Diplomatenpass gilt:
+
+Ist die Staatsbürgerschaft deutsch, lautet der Eintrag „DEUTSCH“. In allen anderen Fällen ist die Eintragung in Form des 3-Letter-Codes gemäß ICAO Doc 9303 (3 Zeichen) vorzunehmen.
+
+Tabelle 1: Reisepass, Dienst- und Diplomatenpass
+
+| Datenfelder | Anzahl der zur Verfügung stehenden Zeichen |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Feld Nr. | Feldbezeichnung | Schriftgröße 1 Schriftfont des Passherstellers Schriftgröße 2,0 mm | Schriftgröße 2 Schriftfont des Passherstellers Schriftgröße 1,3 mm |  |  |
+| ohne | Typ | 2 Zeichen pro Zeile; 1 Zeile (insgesamt 2 Zeichen) | Nicht zulässig |  |  |
+| ohne | Kode | 1 Zeichen pro Zeile; 1 Zeile (insgesamt 1 Zeichen) | Nicht zulässig |  |  |
+| ohne | Pass-Nr. | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) | Nicht zulässig |  |  |
+| 1 | [a] | Name | 40 Zeichen pro Zeile; 2 Zeilen (insgesamt 80 Zeichen) | 62 Zeichen pro Zeile, 3 Zeilen (insgesamt 186 Zeichen) |  |
+| [a] | Name | [a] | 40 Zeichen pro Zeile; 1 Zeile | [a] | 62 Zeichen pro Zeile, 2 Zeilen |
+|  | [b] | 40 Zeichen pro Zeile; 1 Zeile | [b] | 62 Zeichen pro Zeile, 1 Zeile |  |
+| [b] | Geburtsname |  |  |  |  |
+|  | (insgesamt 80 Zeichen) | ODER |  |  |  |
+|  |  | [a] | 62 Zeichen pro Zeile, 1 Zeile |  |  |
+|  |  | [b] | 62 Zeichen pro Zeile, 2 Zeilen |  |  |
+|  |  | (insgesamt 186 Zeichen) |  |  |  |
+| 2 | Vornamen | 40 Zeichen pro Zeile; 2 Zeilen (insgesamt 80 Zeichen) | 62 Zeichen pro Zeile, 3 Zeilen (insgesamt 186 Zeichen) |  |  |
+| 3 | Geburtstag | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |  |  |
+| 4 | Geschlecht | 1 Zeichen pro Zeile, 1 Zeile (insgesamt 1 Zeichen) | Nicht zulässig |  |  |
+| 5 | Staatsangehörigkeit | 7 Zeichen pro Zeile, 1 Zeile (insgesamt 7 Zeichen) | Nicht zulässig |  |  |
+| 6 | Geburtsort | 40 Zeichen pro Zeile; 1 Zeile (insgesamt 40 Zeichen) | 62 Zeichen pro Zeile, 2 Zeilen (insgesamt 124 Zeichen) |  |  |
+| 7 | Ausstellungsdatum | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |  |  |
+| 8 | Gültig bis | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |  |  |
+| 9 | Behörde | 28 Zeichen pro Zeile; 2 Zeilen (insgesamt 56 Zeichen) | 35 Zeichen pro Zeile; 3 Zeilen (insgesamt 105 Zeichen) |  |  |
+| 11 | Wohnort (Seite 1) | 35 Zeichen pro Zeile; 3 Zeilen (insgesamt 105 Zeichen) | Nicht zulässig |  |  |
+| 12 | Größe (Seite 1) | 3 Zeichen pro Zeile; 1 Zeile (insgesamt 3 Zeichen) | Nicht zulässig |  |  |
+| 13 | Augenfarbe (Seite 1) | 35 Zeichen pro Zeile; 1 Zeile (insgesamt 35 Zeichen) | Nicht zulässig |  |  |
+| 14 | [a] Doktorgrad (Seite 1) | [a] 31 Zeichen pro Zeile; 1 Zeile | [a] Nicht zulässig |  |  |
+| [b] Ordens- oder Künstlername (Seite 1) | [b] 31 Zeichen pro Zeile; 1 Zeile (insgesamt 62 Zeichen) | [b] Nicht zulässig |  |  |  |
+| 11 | Dienstort und Dienstbezeichnung (Seite 1) | 35 Zeichen pro Zeile; 9 Zeilen (insgesamt 315 Zeichen) | Nicht zulässig |  |  |
+| ohne | Passaktennummer (Seite 1) | 35 Zeichen pro Zeile; 1 Zeile (insgesamt 35 Zeichen) | Nicht zulässig |  |  |
+| ohne | Behörde bzw. Ausstellungsort (Seite 2) | 35 Zeichen pro Zeile; 3 Zeilen (insgesamt 105 Zeichen) | Nicht zulässig |  |  |
+| ohne | Datum (Seite 2) | 18 Zeichen pro Zeile; 1 Zeile (insgesamt 18 Zeichen) | Nicht zulässig |  |  |
+
+Tabelle 2: Vorläufiger Reisepass, vorläufiger Dienst- und Diplomatenpass
+
+| Datenfelder | Anzahl der zur Verfügung stehenden Zeichen |  |  |
+| --- | --- | --- | --- |
+| Feld Nr. | Feldbezeichnung | Schriftgröße 1 UnicodeDoc, Fettdruck Schriftgröße 2,4 mm | Schriftgröße 2 UnicodeDoc, Fettdruck Schriftgröße 2,0 mm |
+| ohne | Typ | 2 Zeichen pro Zeile; 1 Zeile (insgesamt 2 Zeichen) | Nicht zulässig |
+| ohne | Kode | 1 Zeichen pro Zeile; 1 Zeile (insgesamt 1 Zeichen) | Nicht zulässig |
+| ohne | Pass-Nr. | 9 Zeichen pro Zeile, 1 Zeile | Nicht zulässig |
+| 1 | Name | 36 Zeichen pro Zeile; 2 Zeilen (insgesamt 72 Zeichen) | 44 Zeichen pro Zeile; 3 Zeilen (insgesamt 132 Zeichen) |
+| 2 | Vornamen | 36 Zeichen pro Zeile; 1 Zeile (insgesamt 36 Zeichen) | Nicht zulässig |
+| 3 | Staatsangehörigkeit | 7 Zeichen pro Zeile, 1 Zeile (insgesamt 7 Zeichen) | Nicht zulässig |
+| 4 | Geburtstag | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |
+| 5 | Geschlecht | 1 Zeichen pro Zeile, 1 Zeile (insgesamt 1 Zeichen) | Nicht zulässig |
+| 6 | Geburtsort | 23 Zeichen pro Zeile, 1 Zeile (insgesamt 23 Zeichen) | Nicht zulässig |
+| 7 | Ausstellungsdatum | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |
+| 8 | Gültig bis | 10 Zeichen pro Zeile, 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |
+| 9 | Ausstellende Behörde | 23 Zeichen pro Zeile, 2 Zeilen (insgesamt 46 Zeichen) | Nicht zulässig |
+| 11 | Wohnort | 24 Zeichen pro Zeile, 2 Zeilen (insgesamt 48 Zeichen) | Nicht zulässig |
+| 12 | Größe | 6 Zeichen pro Zeile, 1 Zeile (insgesamt 6 Zeichen) | Nicht zulässig |
+| 13 | Augenfarbe | 24 Zeichen pro Zeile, 1 Zeile (insgesamt 24 Zeichen) | Nicht zulässig |
+| 14 | Ordens- oder Künstlername | 24 Zeichen pro Zeile, 1 Zeile (insgesamt 24 Zeichen) | Nicht zulässig |
+| ohne | Ausstellende Behörde | 24 Zeichen pro Zeile, 2 Zeilen (insgesamt 48 Zeichen) | Nicht zulässig |
+| ohne | Ausgestellt (Ort) | 25 Zeichen pro Zeile, 1 Zeile (insgesamt 25 Zeichen) | Nicht zulässig |
+| ohne | Datum | 10 Zeichen pro Zeile, 1 Zeile (insgesamt 10 Zeichen) | Nicht zulässig |
+
+Tabelle 3: Aufkleber für Änderungen des Wohnortes
+
+| Datenfelder des Aufklebers für Änderungen des Wohnortes | Anzahl der zur Verfügung stehenden Zeichen |
+| --- | --- |
+| Schriftgröße 1 UnicodeDoc, Fettdruck Schriftgröße 2,4 mm |  |
+| Wohnort | 3 Zeilen à 23 Zeichen (insgesamt 69 Zeichen) |
+| Seriennummer | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) |
+
+Tabelle 4: Aufkleber für Änderungen des Wohnortes nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes
+
+| Datenfelder des Aufklebers für Änderungen des Wohnortes nach elektronischer Anmeldung | Anzahl der zur Verfügung stehenden Zeichen |
+| --- | --- |
+| Schriftgröße 1 UnicodeDoc, Fettdruck Schriftgröße 2,4 mm |  |
+| Wohnort | 3 Zeilen à 20 Zeichen (insgesamt 60 Zeichen) |
+| Seriennummer | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) |
+
+Tabelle 5: Aufkleber für Eintragungen amtlicher Vermerke
+
+| Datenfelder des Aufklebers für Eintragungen amtlicher Vermerke | Anzahl der zur Verfügung stehenden Zeichen |
+| --- | --- |
+| Schriftgröße 1 UnicodeDoc, Fettdruck Schriftgröße 2,4 mm |  |
+| Amtliche Vermerke | 18 Zeilen à 26 Zeichen und 5 Zeilen à 22 Zeichen (insgesamt 578 Zeichen) |
+| Seriennummer | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) |
+
+Tabelle 6: Aufkleber für Änderungen des Dienstortes und der Dienstbezeichnung bei amtlichen Pässen
+
+| Datenfelder des Aufklebers für Änderungen des Dienstortes und der Dienstbezeichnung | Anzahl der zur Verfügung stehenden Zeichen |
+| --- | --- |
+| Schriftgröße 1 UnicodeDoc, Fettdruck Schriftgröße 2,4 mm |  |
+| Dienstort/Dienstbezeichnung | 16 Zeilen à 26 Zeichen und 4 Zeilen à 22 Zeichen (insgesamt 504 Zeichen) |
+| Seriennummer | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) |
+
+Fall: Es gibt keinen Geburtsnamen.
+
+Fall: Es gibt einen Geburtsnamen.
+
+Gilt nur für amtliche Pässe.
+
+Gilt nur für amtliche Pässe.
+
+Beim Diplomaten- und Dienstpass ist nur eine Zeile vorgesehen.
+
+Größenangabe im Format „123 CM“.

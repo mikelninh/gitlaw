@@ -2,7 +2,7 @@
 
 **Abkürzung:** RSGAbsEntgV
 **Ausfertigungsdatum:** 2021-11-23
-**Stand:** Die V tritt gem. § 4 mWv 1.11.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 4 mWv 1.11.2027 außer Kraft
 
 ---
 
@@ -14,6 +14,8 @@ Auf Grund des § 23 Absatz 1 Nummer 3 und Absatz 2 Nummer 4 des Reisesicherungsf
 
 (1) Das vom Reisesicherungsfonds nach § 22 Absatz 4 des Reisesicherungsfondsgesetzes zu zahlende Entgelt richtet sich nach der Umsatzstärke und Unternehmensgröße der von ihm abgesicherten Reiseanbieter sowie nach dem Umfang, in dem der Reisesicherungsfonds die staatliche Absicherung nach § 22 Absatz 1 des Reisesicherungsfondsgesetzes in Anspruch nehmen kann. Das Entgelt ist nach folgender Formel zu berechnen:
 
+Entgelt = Absicherungsbetrag x Kreditrisikomarge.
+
 (2) Der Absicherungsbetrag errechnet sich aus der Differenz zwischen
 
 1. der Gesamtabdeckung von 750 Millionen Euro nach § 22 Absatz 1 Satz 3 Nummer 2 des Reisesicherungsfondsgesetzes und
@@ -21,6 +23,10 @@ Auf Grund des § 23 Absatz 1 Nummer 3 und Absatz 2 Nummer 4 des Reisesicherungsf
 2. dem am letzten Tag des vorangegangenen Erhebungszeitraums (Absatz 5 Satz 1 und 2) vorhandenen Fondsvermögen zuzüglich eines Pauschalbetrags in Höhe von 150 Millionen Euro, mit dem für die Berechnung des Entgelts die im Insolvenzfall vorrangig zu verwertenden Sicherheiten abgegolten werden.
 
 (3) Die Kreditrisikomarge ist nach folgender Formel zu berechnen und das in Prozent dargestellte Ergebnis kaufmännisch auf zwei Dezimalstellen zu runden:
+
+Kreditrisikomarge = UaK1 x GwK1 + UaK2 x GwK2.
+
+In dieser Formel bedeutet:
 
 UaK1: Anteil an der Summe des Umsatzes (§ 1 Nummer 2 des Reisesicherungsfondsgesetzes) aller vom Reisesicherungsfonds abgesicherten Reiseanbieter, der auf Unternehmen der Kategorie 1 nach Absatz 4 Satz 1 entfällt.
 

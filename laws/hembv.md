@@ -23,6 +23,8 @@ Die externe Meldestelle des Bundes untersteht der Rechtsaufsicht des Bundesminis
 
 3. ein Meldeweg für telefonische Meldungen.
 
+Die Meldewege nach Satz 2 Nummer 1 bis 3 dienen auch der Kontaktaufnahme für Meldungen, die im Rahmen einer Zusammenkunft erstattet werden sollen.
+
 (2) Das Bundesamt für Justiz kann sich bei der Ausgestaltung, der Einrichtung und dem Betrieb der Meldekanäle geeigneter externer Dienstleister bedienen.
 
 (3) Informationen zu den Meldekanälen werden auf der Internetseite der externen Meldestelle des Bundes veröffentlicht.

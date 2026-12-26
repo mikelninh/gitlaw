@@ -3,6 +3,7 @@
 **Abkürzung:** AwSV
 **Ausfertigungsdatum:** 2017-04-18
 **Stand:** Geändert durch Art. 256 V v. 19.6.2020 I 1328
+**Hinweis:** §§ 57 bis 60 treten gem. § 73 Satz 1 dieser V am 22.4.2017 in Kraft; Ersetzt V 753-13-1 v. 31.3.2010 I 377 (WasgefStAnlV)
 
 ---
 
@@ -74,6 +75,8 @@ Auf Grund des § 23 Absatz 1 Nummer 5 bis 8, 10 und 11 und Absatz 2 in Verbindun
 
 2. Rohrleitungsanlagen nach § 62 Absatz 1 Satz 2 des Wasserhaushaltsgesetzes.
 
+Als ortsfest oder ortsfest benutzt gelten Einheiten, wenn sie länger als ein halbes Jahr an einem Ort zu einem bestimmten betrieblichen Zweck betrieben werden; Anlagen können aus mehreren Anlagenteilen bestehen.
+
 (10) „Fass- und Gebindelager“ sind Lageranlagen für ortsbewegliche Behälter und Verpackungen, deren Einzelvolumen 1,25 Kubikmeter nicht überschreitet.
 
 (11) „Heizölverbraucheranlagen“ sind Lageranlagen und im Bereich der gewerblichen Wirtschaft und öffentlicher Einrichtungen auch Verwendungsanlagen,
@@ -83,6 +86,8 @@ Auf Grund des § 23 Absatz 1 Nummer 5 bis 8, 10 und 11 und Absatz 2 in Verbindun
 2. deren Jahresverbrauch an Heizöl leicht (Heizöl EL) nach DIN 51603-1, Ausgabe August 2008, die bei der Beuth Verlag GmbH, Berlin, zu beziehen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt ist, an anderen leichten Heizölen mit gleichwertiger Qualität, an flüssigen Triglyceriden oder an flüssigen Fettsäuremethylestern 100 Kubikmeter nicht übersteigt und
 
 3. deren Behälter jährlich höchstens viermal befüllt werden.
+
+Notstromanlagen stehen Heizölverbraucheranlagen gleich.
 
 (12) „Eigenverbrauchstankstellen“ sind Lager- und Abfüllanlagen,
 
@@ -119,6 +124,8 @@ Auf Grund des § 23 Absatz 1 Nummer 5 bis 8, 10 und 11 und Absatz 2 in Verbindun
 1. die vollständig oder teilweise im Erdreich eingebettet sind oder
 
 2. die nicht vollständig einsehbar in Bauteilen, die unmittelbar mit dem Erdreich in Berührung stehen, eingebettet sind.
+
+Alle anderen Anlagen sind oberirdisch; oberirdisch sind insbesondere auch Anlagen, deren Rückhalteeinrichtungen teilweise im Erdreich eingebettet sind, sowie Behälter, die mit ihren flachen Böden vollflächig oder mit Stützkonstruktionen auf dem Untergrund aufgestellt sind.
 
 (16) „Rückhalteeinrichtungen“ sind Anlagenteile zur Rückhaltung von wassergefährdenden Stoffen, die aus undicht gewordenen Anlagenteilen, die bestimmungsgemäß wassergefährdende Stoffe umschließen, austreten; dazu zählen insbesondere Auffangräume, Auffangwannen, Auffangtassen, Auffangvorrichtungen, Rohrleitungen, Schutzrohre, Behälter oder Flächen, in oder auf denen Stoffe zurückgehalten oder in oder auf denen Stoffe abgeleitet werden.
 
@@ -160,6 +167,8 @@ Auf Grund des § 23 Absatz 1 Nummer 5 bis 8, 10 und 11 und Absatz 2 in Verbindun
 
 3. Heilquellenschutzgebiete nach § 53 Absatz 4 des Wasserhaushaltsgesetzes.
 
+Ist die weitere Zone eines Schutzgebietes unterteilt, so gilt als Schutzgebiet nur deren innerer Bereich; sind Zonen zum Schutz gegen qualitative und quantitative Beeinträchtigungen unterschiedlich abgegrenzt, gelten die Abgrenzungen zum Schutz gegen qualitative Beeinträchtigungen.
+
 (33) „Sachverständige“ sind von nach § 52 anerkannten Sachverständigenorganisationen bestellte Personen, die berechtigt sind, Anlagen zu prüfen und zu begutachten.
 
 ## Abschnitt 1: Grundsätze
@@ -168,11 +177,22 @@ Auf Grund des § 23 Absatz 1 Nummer 5 bis 8, 10 und 11 und Absatz 2 in Verbindun
 
 (1) Nach Maßgabe der Bestimmungen dieses Kapitels werden Stoffe und Gemische, mit denen in Anlagen umgegangen wird, entsprechend ihrer Gefährlichkeit als nicht wassergefährdend oder in eine der folgenden Wassergefährdungsklassen eingestuft:
 
-Wassergefährdungs-klasse 1: schwach wassergefährdend,
+Wassergefährdungs- klasse 1:
 
-Wassergefährdungs-klasse 2: deutlich wassergefährdend,
+|  | schwach wassergefährdend, |
+| --- | --- |
 
-Wassergefährdungs-klasse 3: stark wassergefährdend.
+Wassergefährdungs- klasse 2:
+
+|  | deutlich wassergefährdend, |
+| --- | --- |
+
+Wassergefährdungs- klasse 3:
+
+|  | stark wassergefährdend. |
+| --- | --- |
+
+Die Absätze 2 bis 4 bleiben unberührt.
 
 (2) Folgende Stoffe und Gemische gelten als allgemein wassergefährdend und werden nicht in Wassergefährdungsklassen eingestuft:
 
@@ -191,6 +211,8 @@ Wassergefährdungs-klasse 3: stark wassergefährdend.
 7. aufschwimmende flüssige Stoffe, die nach Anlage 1 Nummer 3.2 vom Umweltbundesamt im Bundesanzeiger veröffentlicht worden sind, und Gemische, die nur aus derartigen Stoffen bestehen, sowie
 
 8. feste Gemische, vorbehaltlich einer abweichenden Einstufung gemäß § 10.
+
+Abweichend von Satz 1 Nummer 8 ist ein festes Gemisch nicht wassergefährdend, wenn das Gemisch oder die darin enthaltenen Stoffe vom Umweltbundesamt nach § 6 Absatz 4 oder § 66 als nicht wassergefährdend im Bundesanzeiger veröffentlicht wurden. Als nicht wassergefährdend gelten auch feste Gemische, bei denen insbesondere auf Grund ihrer Herkunft oder ihrer Zusammensetzung eine nachteilige Veränderung der Gewässereigenschaften nicht zu besorgen ist.
 
 (3) Als nicht wassergefährdend gelten:
 
@@ -243,6 +265,10 @@ Wassergefährdungs-klasse 3: stark wassergefährdend.
 (3) Das Umweltbundesamt gibt die Entscheidung nach Absatz 1 Satz 1 dem Betreiber in schriftlicher Form bekannt; Absatz 4 bleibt hiervon unberührt.
 
 (4) Das Umweltbundesamt gibt die Entscheidungen nach Absatz 1 Satz 1 und Absatz 2 im Bundesanzeiger öffentlich bekannt. Es stellt zudem im Internet eine Suchfunktion bereit, mit der die bestehenden Einstufungen wassergefährdender Stoffe und Stoffgruppen ermittelt werden können.
+
+> (+++ § 6 Abs. 3: zur Anwendung vgl. § 7 Abs. 1 +++)
+> 
+> (+++ § 6 Abs. 4: zur Anwendung vgl. § 7 Abs. 1 u. § 11 +++)
 
 ### § 7 — Änderung bestehender Einstufungen; Mitteilungspflicht
 
@@ -322,7 +348,15 @@ Das Umweltbundesamt kann Gemische nach Maßgabe von Anlage 1 als nicht wassergef
 
 2. Anlagen zum Lagern und Behandeln von Bioabfällen im Rahmen der Eigenkompostierung im privaten Bereich;
 
-3. Anlagen zum Lagern von festen gewerblichen Abfällen und festen gewerblichen Abfällen, denen wassergefährdende Stoffe anhaften, wenn a)das Volumen des Lagerbehälters 1,25 Kubikmeter nicht übersteigt,b)der Lagerbehälter dicht ist,c)die Fläche, auf der der Lagerbehälter aufgestellt ist, so ausgeführt ist, dass bei Betriebsstörungen wassergefährdende Stoffe nicht in ein Gewässer gelangen können, undd)ein für Betriebsstörungen geeignetes Bindemittel vorgehalten wird; das Volumen des Lagerbehälters 1,25 Kubikmeter nicht übersteigt, der Lagerbehälter dicht ist, die Fläche, auf der der Lagerbehälter aufgestellt ist, so ausgeführt ist, dass bei Betriebsstörungen wassergefährdende Stoffe nicht in ein Gewässer gelangen können, und ein für Betriebsstörungen geeignetes Bindemittel vorgehalten wird;
+3. Anlagen zum Lagern von festen gewerblichen Abfällen und festen gewerblichen Abfällen, denen wassergefährdende Stoffe anhaften, wenn
+
+a) das Volumen des Lagerbehälters 1,25 Kubikmeter nicht übersteigt,
+
+b) der Lagerbehälter dicht ist,
+
+c) die Fläche, auf der der Lagerbehälter aufgestellt ist, so ausgeführt ist, dass bei Betriebsstörungen wassergefährdende Stoffe nicht in ein Gewässer gelangen können, und
+
+d) ein für Betriebsstörungen geeignetes Bindemittel vorgehalten wird;
 
 4. Anlagen zum Lagern von festen Gemischen, die auf der Baustelle unmittelbar durch die Bautätigkeit entstehen.
 
@@ -366,6 +400,8 @@ Das Umweltbundesamt kann Gemische nach Maßgabe von Anlage 1 als nicht wassergef
 
 3. über die Anforderungen, die in einer Eignungsfeststellung oder in einer die Eignungsfeststellung ersetzenden sonstigen Regelung festgelegt sind.
 
+Unter den Voraussetzungen nach Satz 1 kann die zuständige Behörde auch die Errichtung einer Anlage untersagen.
+
 (2) Die zuständige Behörde kann dem Betreiber Maßnahmen zur Beobachtung der Gewässer und des Bodens auferlegen, soweit dies zur frühzeitigen Erkennung von Verunreinigungen erforderlich ist, die von seiner Anlage ausgehen können.
 
 (3) Die zuständige Behörde kann im Einzelfall Ausnahmen von den Anforderungen dieses Kapitels zulassen, wenn die Anforderungen des § 62 Absatz 1 des Wasserhaushaltsgesetzes dennoch erfüllt werden.
@@ -404,6 +440,12 @@ Das Umweltbundesamt kann Gemische nach Maßgabe von Anlage 1 als nicht wassergef
 
 3. bei Anlagen zum Umschlagen wassergefährdender Stoffe muss das Rückhaltevolumen dem Volumen entsprechen, das aus dem größten Behälter, der größten Verpackung oder der größten Umschlagseinheit, in dem oder in der sich wassergefährdende Stoffe befinden und für den oder für die die Anlage ausgelegt ist, freigesetzt werden kann.
 
+Auf ein Rückhaltevolumen kann bei oberirdischen Anlagen zum Umgang mit wassergefährdenden Stoffen der Wassergefährdungsklasse 1 mit einem Volumen bis 1 000 Liter verzichtet werden, sofern sich diese auf einer Fläche befinden, die
+
+1. den betriebstechnischen Anforderungen genügt, und eine Leckerkennung durch infrastrukturelle Maßnahmen gewährleistet ist, oder
+
+2. flüssigkeitsundurchlässig ausgebildet ist.
+
 (4) Bei Anlagen zum Lagern, Herstellen, Behandeln oder Verwenden wassergefährdender Stoffe der Gefährdungsstufe D nach § 39 Absatz 1 muss die Rückhalteeinrichtung abweichend von Absatz 3 Satz 1 Nummer 1 so ausgelegt sein, dass das Volumen flüssiger wassergefährdender Stoffe, das aus der größten abgesperrten Betriebseinheit bei Betriebsstörungen freigesetzt werden kann, ohne dass Gegenmaßnahmen getroffen werden, vollständig zurückgehalten werden kann.
 
 (5) Einwandige Behälter, Rohrleitungen und sonstige Anlagenteile müssen von Wänden, Böden und sonstigen Bauteilen sowie untereinander einen solchen Abstand haben, dass die Erkennung von Leckagen und die Zustandskontrolle, insbesondere auch der Rückhalteeinrichtungen, jederzeit möglich sind.
@@ -424,6 +466,8 @@ Das Umweltbundesamt kann Gemische nach Maßgabe von Anlage 1 als nicht wassergef
 
 2. die Einleitung des verunreinigten Niederschlagswassers den wasserrechtlichen Anforderungen und örtlichen Einleitungsbedingungen entspricht.
 
+Bei Transformatoren und Schaltanlagen im Bereich der Elektrizitätswirtschaft, bei denen ein Zutritt von Niederschlagswasser unvermeidlich ist, kann dieses abweichend von Absatz 1 und § 18 Absatz 2 in einen Abwasserkanal oder in ein Gewässer eingeleitet werden, wenn die bei einer Betriebsstörung freigesetzten wassergefährdenden Stoffe zurückgehalten werden.
+
 (3) Bei Eigenverbrauchstankstellen gelten die Absätze 1 und 2 und § 18 Absatz 3 nicht, wenn durch Maßnahmen technischer oder organisatorischer Art sichergestellt ist, dass ein gleichwertiges Sicherheitsniveau erreicht wird.
 
 (4) Das Niederschlagswasser von Flächen, auf denen Kühlaggregate von Kälteanlagen mit Ethylen- oder Propylenglycol im Freien aufgestellt werden, ist in einen Schmutz- oder Mischwasserkanal einzuleiten. Wasserrechtliche Anforderungen an die Einleitung sowie örtliche Einleitungsbedingungen bleiben unberührt.
@@ -435,6 +479,8 @@ Das Umweltbundesamt kann Gemische nach Maßgabe von Anlage 1 als nicht wassergef
 1. der Zutritt von Niederschlagswasser unvermeidlich ist und
 
 2. eine Kontrolle des Ablaufs vor dessen Öffnung nur mit unverhältnismäßigem Aufwand möglich wäre,
+
+entscheidet die zuständige Behörde über die Art der Rückhaltung wassergefährdender Stoffe und die Beseitigung des Niederschlagswassers.
 
 (7) Nicht überdachte Rückhalteeinrichtungen müssen zusätzlich zum Rückhaltevolumen für wassergefährdende Stoffe nach § 18 Absatz 3 ein Rückhaltevolumen für Niederschlagswasser haben.
 
@@ -453,6 +499,8 @@ Anlagen müssen so geplant, errichtet und betrieben werden, dass die bei Brander
 2. als Saugleitung ausgeführt sein, in der die Flüssigkeitssäule bei Undichtheiten abreißt, in den Lagerbehälter zurückfließt und eine Heberwirkung ausgeschlossen ist, oder
 
 3. mit einem Schutzrohr versehen oder in einem Kanal verlegt sein; austretende wassergefährdende Stoffe müssen in einer flüssigkeitsundurchlässigen Kontrolleinrichtung sichtbar werden; derartige Rohrleitungen dürfen keine Flüssigkeiten mit einem Flammpunkt bis zu einer Temperatur von 55 Grad Celsius führen.
+
+Kann insbesondere aus Gründen der Betriebssicherheit keine der Anforderungen nach Satz 2 erfüllt werden, ist durch Maßnahmen technischer oder organisatorischer Art sicherzustellen, dass ein gleichwertiges Sicherheitsniveau erreicht wird.
 
 (3) Auf Rohrleitungen von Sprinkleranlagen und von Heizungs- und Kühlanlagen, die in Gebäuden mit einem Gemisch aus Wasser und Glycol betrieben werden, sind die Absätze 1 und 2 Satz 2 nicht anzuwenden.
 
@@ -504,7 +552,11 @@ Soweit dieser Abschnitt für bestimmte Anlagen besondere Anforderungen an die R�
 
 (1) Anlagen zum Lagern, Abfüllen, Herstellen, Behandeln oder Verwenden fester wassergefährdender Stoffe bedürfen keiner Rückhaltung, wenn
 
-1. sich diese Stoffe a)in dicht verschlossenen Behältern oder Verpackungen befinden, die gegen Beschädigung und vor Witterungseinflüssen geschützt und gegen die Stoffe beständig sind, oderb)in geschlossenen oder vor Witterungseinflüssen geschützten Räumen befinden, die eine Verwehung verhindern, und in dicht verschlossenen Behältern oder Verpackungen befinden, die gegen Beschädigung und vor Witterungseinflüssen geschützt und gegen die Stoffe beständig sind, oder in geschlossenen oder vor Witterungseinflüssen geschützten Räumen befinden, die eine Verwehung verhindern, und
+1. sich diese Stoffe
+
+a) in dicht verschlossenen Behältern oder Verpackungen befinden, die gegen Beschädigung und vor Witterungseinflüssen geschützt und gegen die Stoffe beständig sind, oder
+
+b) in geschlossenen oder vor Witterungseinflüssen geschützten Räumen befinden, die eine Verwehung verhindern, und
 
 2. die Bodenfläche den betriebstechnischen Anforderungen genügt.
 
@@ -562,6 +614,14 @@ Bei Anlagen zum Lagern oder Abfüllen fester Stoffe, denen flüssige wassergefä
 
 2. gegen die Flüssigkeiten beständig und gegen Beschädigung, im Freien auch gegen Witterungseinflüsse, geschützt sind.
 
+(2) Fass- und Gebindelager müssen über eine Rückhalteeinrichtung mit einem Rückhaltevolumen verfügen, das sich abweichend von § 18 Absatz 3 Satz 1 Nummer 1 wie folgt bestimmt:
+
+| Maßgebendes Volumen (Vges) der Anlage in Kubikmetern | Rückhaltevolumen |
+| --- | --- |
+| ≤ 100 | 10 % von Vges, wenigstens jedoch der Rauminhalt des größten Behältnisses |
+| > 100 ≤ 1 000 | 3 % von Vges, wenigstens jedoch 10 Kubikmeter |
+| > 1 000 | 2 % von Vges, wenigstens jedoch 30 Kubikmeter |
+
 (3) Bei Fass- und Gebindelagern für ortsbewegliche Behälter und Verpackungen mit einem Einzelvolumen von bis zu 0,02 Kubikmetern oder für restentleerte Behälter und Verpackungen ist abweichend von Absatz 2 eine flüssigkeitsundurchlässige Fläche ohne definiertes Rückhaltevolumen ausreichend, sofern ausgetretene wassergefährdende Stoffe schnell aufgenommen werden können und die Schadenbeseitigung mit einfachen betrieblichen Mitteln gefahrlos möglich ist.
 
 ### § 32 — Besondere Anforderungen an Abfüllflächen von Heizölverbraucheranlagen
@@ -590,13 +650,23 @@ Abfüllflächen als Teile von Anlagen zum Verwenden flüssiger wassergefährdend
 
 2. sie durch selbsttätige Überwachungs- und Sicherheitseinrichtungen so gesichert sind, dass im Fall einer Leckage des Wärmeträgerkreislaufs die Umwälzpumpe sofort abgeschaltet und ein Alarm ausgelöst wird, und
 
-3. als Wärmeträgermedium nur die folgenden Stoffe oder Gemische verwendet werden: a)nicht wassergefährdende Stoffe oderb)Gemische der Wassergefährdungsklasse 1, deren Hauptbestandteile Ethylen- oder Propylenglycol sind. nicht wassergefährdende Stoffe oder Gemische der Wassergefährdungsklasse 1, deren Hauptbestandteile Ethylen- oder Propylenglycol sind.
+3. als Wärmeträgermedium nur die folgenden Stoffe oder Gemische verwendet werden:
+
+a) nicht wassergefährdende Stoffe oder
+
+b) Gemische der Wassergefährdungsklasse 1, deren Hauptbestandteile Ethylen- oder Propylenglycol sind.
+
+Sind die Anforderungen nach Satz 1 erfüllt, finden § 18 Absatz 1 bis 3 und § 21 Absatz 2 Satz 2 keine Anwendung.
 
 (3) Solarkollektoren und Kälteanlagen im Freien mit flüssigen wassergefährdenden Stoffen bedürfen keiner Rückhaltung, wenn
 
 1. sie durch selbsttätige Überwachungs- und Sicherheitseinrichtungen so gesichert sind, dass im Fall einer Leckage die Umwälzpumpe sofort abgeschaltet und ein Alarm ausgelöst wird,
 
-2. sie als Wärmeträgermedien nur die folgenden Stoffe oder Gemische verwenden: a)nicht wassergefährdende Stoffe oderb)Gemische der Wassergefährdungsklasse 1, deren Hauptbestandteile Ethylen- oder Propylenglycol sind, und nicht wassergefährdende Stoffe oder Gemische der Wassergefährdungsklasse 1, deren Hauptbestandteile Ethylen- oder Propylenglycol sind, und
+2. sie als Wärmeträgermedien nur die folgenden Stoffe oder Gemische verwenden:
+
+a) nicht wassergefährdende Stoffe oder
+
+b) Gemische der Wassergefährdungsklasse 1, deren Hauptbestandteile Ethylen- oder Propylenglycol sind, und
 
 3. Kühlaggregate auf einer befestigten Fläche aufgestellt sind.
 
@@ -636,11 +706,25 @@ Bei unterirdischen Massekabelanlagen sind Einrichtungen zur Rückhaltung von Kab
 
 ### § 39 — Gefährdungsstufen von Anlagen
 
+(1) Betreiber haben Anlagen nach Maßgabe der nachstehenden Tabelle einer Gefährdungsstufe zuzuordnen. Bei flüssigen Stoffen ist das für die jeweilige Anlage maßgebende Volumen zugrunde zu legen, bei gasförmigen und festen Stoffen die für die jeweilige Anlage maßgebende Masse.
+
+| Ermittlung der Gefährdungsstufen | Wassergefährdungsklasse (WGK) |  |  |
+| --- | --- | --- | --- |
+| Volumen in Kubikmetern (m³) oder Masse in Tonnen (t) | 1 | 2 | 3 |
+| ≤ 0,22 m³ oder 0,2 t | Stufe A | Stufe A | Stufe A |
+| > 0,22 m³ oder 0,2 t ≤ 1 | Stufe A | Stufe A | Stufe B |
+| > 1 ≤ 10 | Stufe A | Stufe B | Stufe C |
+| > 10 ≤ 100 | Stufe A | Stufe C | Stufe D |
+| > 100 ≤ 1 000 | Stufe B | Stufe D | Stufe D |
+| > 1 000 | Stufe C | Stufe D | Stufe D |
+
 (2) Soweit in den Absätzen 3 bis 8 nichts anderes geregelt ist,
 
 1. ist das maßgebende Volumen das Nennvolumen der Anlage einschließlich aller Anlagenteile oder nach sicherheitstechnischer Umrüstung das Volumen, das im Betrieb maximal genutzt werden kann und das auf nicht zu entfernende Art auf der Anlage angegeben ist, und
 
 2. ist die maßgebende Masse die Masse wassergefährdender Stoffe, mit der in der Anlage einschließlich aller Anlagenteile umgegangen werden kann.
+
+Betrieblich genutzte Absperreinrichtungen innerhalb einer Anlage bleiben außer Betracht.
 
 (3) Bei Lageranlagen ergibt sich das maßgebende Volumen aus dem betriebstechnisch nutzbaren Rauminhalt aller zur Anlage gehörenden Behälter. Das maßgebende Volumen eines Fass- und Gebindelagers ergibt sich aus der Summe der Rauminhalte aller Behältnisse und Verpackungen, für die die Lageranlage ausgelegt ist.
 
@@ -672,6 +756,8 @@ Bei unterirdischen Massekabelanlagen sind Einrichtungen zur Rückhaltung von Kab
 
 2. sonstigen Anlagen, die Gegenstand eines Zulassungsverfahrens nach anderen Rechtsvorschriften sind, sofern im Zulassungsverfahren auch die Erfüllung der Anforderungen dieser Verordnung sichergestellt wird.
 
+Nicht anzeigepflichtig sind in den Fällen des Satzes 1 Nummer 2 auch zulassungsbedürftige wesentliche Änderungen der Anlage.
+
 (4) Nach einem Wechsel des Betreibers einer nach § 46 Absatz 2 oder Absatz 3 prüfpflichtigen Anlage hat der neue Betreiber diesen Wechsel der zuständigen Behörde unverzüglich schriftlich anzuzeigen. Satz 1 gilt nicht für Betreiber von Heizölverbraucheranlagen.
 
 > (+++ § 40: Zur Anwendung vgl. § 2 BG-V +++)
@@ -692,7 +778,19 @@ Bei unterirdischen Massekabelanlagen sind Einrichtungen zur Rückhaltung von Kab
 
 (2) Eine Eignungsfeststellung ist für Anlagen der Gefährdungsstufen B und C sowie für nach § 46 Absatz 2 oder Absatz 3 prüfpflichtige Anlagen mit allgemein wassergefährdenden Stoffen nicht erforderlich, wenn
 
-1. für alle Teile einer Anlage einschließlich ihrer technischen Schutzvorkehrungen einer der folgenden Nachweise vorliegt: a)ein CE-Kennzeichen, das zulässige Klassen und Leistungsstufen nach § 63 Absatz 3 Satz 1 Nummer 1 des Wasserhaushaltsgesetzes aufweist,b)Zulassungen oder Nachweise nach § 63 Absatz 3 Satz 1 Nummer 2 und Satz 2 des Wasserhaushaltsgesetzes oderc)bei Behältern und Verpackungen die Zulassungen nach gefahrgutrechtlichen Vorschriften ein CE-Kennzeichen, das zulässige Klassen und Leistungsstufen nach § 63 Absatz 3 Satz 1 Nummer 1 des Wasserhaushaltsgesetzes aufweist, Zulassungen oder Nachweise nach § 63 Absatz 3 Satz 1 Nummer 2 und Satz 2 des Wasserhaushaltsgesetzes oder bei Behältern und Verpackungen die Zulassungen nach gefahrgutrechtlichen Vorschriften
+1. für alle Teile einer Anlage einschließlich ihrer technischen Schutzvorkehrungen einer der folgenden Nachweise vorliegt:
+
+a) ein CE-Kennzeichen, das zulässige Klassen und Leistungsstufen nach § 63 Absatz 3 Satz 1 Nummer 1 des Wasserhaushaltsgesetzes aufweist,
+
+b) Zulassungen oder Nachweise nach § 63 Absatz 3 Satz 1 Nummer 2 und Satz 2 des Wasserhaushaltsgesetzes oder
+
+c) bei Behältern und Verpackungen die Zulassungen nach gefahrgutrechtlichen Vorschriften
+
+und
+
+2. durch das Gutachten eines Sachverständigen bestätigt wird, dass die Anlage insgesamt die Gewässerschutzanforderungen erfüllt.
+
+Die Anlage darf wie geplant errichtet und betrieben werden, wenn die zuständige Behörde innerhalb einer Frist von sechs Wochen nach Vorlage der in Satz 1 Nummer 1 genannten Nachweise und des Gutachtens nach Satz 1 Nummer 2 weder die Errichtung oder den Betrieb untersagt noch Anforderungen an die Errichtung oder den Betrieb festgesetzt hat. Anforderungen nach anderen Rechtsbereichen bleiben unberührt.
 
 (3) Bei Anlagen der Gefährdungsstufe D kann die zuständige Behörde von einer Eignungsfeststellung absehen, wenn die Anforderungen nach Absatz 2 Satz 1 erfüllt sind.
 
@@ -733,6 +831,8 @@ Dem Antrag auf Erteilung einer Eignungsfeststellung sind die zum Nachweis der Ei
 4. Anlagen zum Umgang mit aufschwimmenden flüssigen Stoffen mit einem Volumen bis zu 100 Kubikmetern und
 
 5. Anlagen mit festen Gemischen bis zu 1 000 Tonnen.
+
+Stattdessen ist bei Anlagen nach Satz 1 Nummer 3 das Merkblatt zu Betriebs- und Verhaltensvorschriften beim Betrieb von Heizölverbraucheranlagen nach Anlage 3 und bei Anlagen nach Satz 1 Nummer 1, 2, 4 und 5 das Merkblatt zu Betriebs- und Verhaltensvorschriften beim Umgang mit wassergefährdenden Stoffen nach Anlage 4 an gut sichtbarer Stelle in der Nähe der Anlage dauerhaft anzubringen. Auf das Anbringen des Merkblattes nach Anlage 4 kann verzichtet werden, wenn die dort vorgegebenen Informationen auf andere Weise in der Nähe der Anlage gut sichtbar dokumentiert sind. Bei Anlagen zum Verwenden wassergefährdender Stoffe der Gefährdungsstufe A, die im Freien außerhalb von Ortschaften betrieben werden, ist die gut sichtbare Anbringung einer Telefonnummer ausreichend, unter der bei Betriebsstörungen eine Alarmierung erfolgen kann.
 
 ### § 45 — Fachbetriebspflicht; Ausnahmen
 
@@ -814,6 +914,8 @@ Dem Antrag auf Erteilung einer Eignungsfeststellung sind die zum Nachweis der Ei
 
 14. zu einer erfolgreichen Beseitigung festgestellter Mängel bei Nachprüfungen nach § 46 Absatz 5.
 
+Die Angaben nach Satz 3 Nummer 1, 2, 3, 9, 11 und 13 sind auf der ersten Seite des Prüfberichts in optisch deutlich hervorgehobener Form darzustellen.
+
 (4) Stuft der Sachverständige eine Heizölverbraucheranlage nach Abschluss ihrer Prüfung in die Klasse „ohne Mangel“ oder „mit geringfügigem Mangel“ nach Absatz 2 ein, hat er auf der Anlage an gut sichtbarer Stelle eine Plakette anzubringen, aus der das Datum der Prüfung und das Datum der nächsten Prüfung ersichtlich sind.
 
 (5) Bei der Prüfung einer Heizölverbraucheranlage hat der Sachverständige dem Betreiber das Merkblatt nach Anlage 3 auszuhändigen, sofern an der Anlage ein solches Merkblatt nicht bereits aushängt.
@@ -840,11 +942,15 @@ Dem Antrag auf Erteilung einer Eignungsfeststellung sind die zum Nachweis der Ei
 
 4. Anlagen mit Erdwärmesonden.
 
+Anlagen in der weiteren Zone von Schutzgebieten dürfen nicht so geändert werden, dass sie durch diese Änderung zu Anlagen nach Satz 1 werden. Satz 1 Nummer 2 gilt nicht, soweit die Überschreitung des Volumens zur Erfüllung der Anforderungen gemäß § 12 der Düngeverordnung an die Kapazität des Gärrestelagers erforderlich ist oder in den Biogasanlagen ausschließlich mit den tierischen Ausscheidungen aus einer eigenen in der weiteren Schutzzone bestehenden Tierhaltung umgegangen wird.
+
 (3) Unbeschadet des Absatzes 2 dürfen in der weiteren Zone von Schutzgebieten nur Lageranlagen und Anlagen zum Herstellen, Behandeln und Verwenden wassergefährdender Stoffe errichtet und betrieben werden, die
 
 1. mit einer Rückhalteeinrichtung ausgerüstet sind, die abweichend von § 18 Absatz 3 das gesamte in der Anlage vorhandene Volumen wassergefährdender Stoffe aufnehmen kann, oder
 
 2. doppelwandig ausgeführt und mit einem Leckanzeigesystem ausgerüstet sind.
+
+Abweichend von Satz 1 gelten für die in Abschnitt 3 bestimmten Anlagen nur die dort geregelten Anforderungen; dies gilt nicht für die in §§ 31 und 38 genannten Anlagen sowie die in § 34 genannten Anlagen zum Verwenden wassergefährdender Stoffe im Bereich der Energieversorgung.
 
 (4) Die zuständige Behörde kann eine Befreiung von den Anforderungen nach den Absätzen 1 und 2 erteilen, wenn
 
@@ -874,7 +980,11 @@ Der Abstand von JGS-Anlagen und Biogasanlagen, in denen ausschließlich Gärsubs
 
 (1) Sachverständigenorganisationen bedürfen der Anerkennung durch die zuständige Behörde. Anerkannte Sachverständigenorganisationen sind berechtigt,
 
-1. Sachverständige zu bestellen, die a)Anlagenprüfungen nach § 46 Absatz 2 bis 5 und Anlage 7 Nummer 6.4 und 6.7 Satz 3 durchführen undb)Gutachten nach § 41 Absatz 2 Satz 1 Nummer 2, auch in Verbindung mit Absatz 3, oder nach § 42 Satz 2 erstellen, sowie Anlagenprüfungen nach § 46 Absatz 2 bis 5 und Anlage 7 Nummer 6.4 und 6.7 Satz 3 durchführen und Gutachten nach § 41 Absatz 2 Satz 1 Nummer 2, auch in Verbindung mit Absatz 3, oder nach § 42 Satz 2 erstellen, sowie
+1. Sachverständige zu bestellen, die
+
+a) Anlagenprüfungen nach § 46 Absatz 2 bis 5 und Anlage 7 Nummer 6.4 und 6.7 Satz 3 durchführen und
+
+b) Gutachten nach § 41 Absatz 2 Satz 1 Nummer 2, auch in Verbindung mit Absatz 3, oder nach § 42 Satz 2 erstellen, sowie
 
 2. Fachbetriebe nach § 62 Absatz 1 zu zertifizieren und zu überwachen, sofern sich die Anerkennung auch darauf erstreckt.
 
@@ -896,6 +1006,8 @@ Der Abstand von JGS-Anlagen und Biogasanlagen, in denen ausschließlich Gärsubs
 
 7. erklärt, dass sie die Länder, in denen die Sachverständigen Prüfungen vornehmen, von jeder Haftung für die Tätigkeit ihrer Sachverständigen freistellt.
 
+Das Qualitätssicherungssystem nach Satz 1 Nummer 5 hat sicherzustellen, dass geeignete Organisationsstrukturen vorhanden sind, die ordnungsgemäße Anlagenprüfungen nach § 46 gewährleisten. Es muss insbesondere Vorgaben zu Kontrollen der Prüfberichte und der Prüfmittel, zur Durchführung von Einzelgesprächen mit den Sachverständigen sowie zu Kontrollen der Prüftätigkeit der Sachverständigen an Referenzanlagen enthalten. Soll sich die Anerkennung auch auf die Zertifizierung und Überwachung von Fachbetrieben nach § 62 Absatz 1 erstrecken, gilt für die Sachverständigenorganisation zusätzlich zu den in Satz 1 genannten Voraussetzungen § 57 Absatz 3 Satz 1 Nummer 3 und 4 entsprechend. In diesem Fall hat das Qualitätssicherungssystem nach Satz 1 Nummer 5 ungeachtet des Satzes 2 auch sicherzustellen, dass geeignete Organisationsstrukturen vorhanden sind, nach denen die Fachprüfer überwacht werden und die die ordnungsgemäße Überprüfung der Fachbetriebe gewährleisten.
+
 (4) Bei der Prüfung des Antrages auf Anerkennung stehen Nachweise einzelner Voraussetzungen aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum inländischen Nachweisen gleich, wenn aus ihnen hervorgeht, dass die Organisation die betreffenden Anforderungen nach Absatz 3 oder die auf Grund ihrer Zielsetzung im Wesentlichen vergleichbaren Anforderungen des Ausstellungsstaats erfüllt. Absatz 2 Satz 2 und 3 gilt entsprechend.
 
 (5) Die Anerkennung kann mit einem Vorbehalt des Widerrufs, einer Befristung, mit Bedingungen, Auflagen und dem Vorbehalt von Auflagen versehen werden. Die Anerkennung gilt im gesamten Bundesgebiet.
@@ -903,6 +1015,10 @@ Der Abstand von JGS-Anlagen und Biogasanlagen, in denen ausschließlich Gärsubs
 (6) Über einen Antrag auf Anerkennung ist innerhalb einer Frist von vier Monaten zu entscheiden; § 42a Absatz 2 Satz 2 bis 4 des Verwaltungsverfahrensgesetzes ist anzuwenden. Das Anerkennungsverfahren kann über eine einheitliche Stelle abgewickelt werden.
 
 (7) Als Sachverständigenorganisation können auch Gruppen anerkannt werden, die in selbständigen organisatorischen Einheiten eines Unternehmens zusammengefasst und hinsichtlich ihrer Prüftätigkeit nicht weisungsgebunden sind. Absatz 3 bleibt unberührt.
+
+> (+++ § 52 Abs. 2 Satz 2 u. 3: zur Anwendung vgl. §§ 42 u. 64 +++)
+> 
+> (+++ § 52 Abs. 4: zur Anwendung vgl. § 57 Abs. 4 +++)
 
 ### § 53 — Bestellung von Sachverständigen
 
@@ -919,6 +1035,8 @@ Der Abstand von JGS-Anlagen und Biogasanlagen, in denen ausschließlich Gärsubs
 5. über die erforderlichen Kenntnisse der maßgeblichen Vorschriften des Wasser-, Bau-, Betriebssicherheits-, Immissionsschutz- und Abfallrechts und der technischen Regeln verfügen und
 
 6. von keiner anderen im Bundesgebiet tätigen Sachverständigenorganisation bestellt sind.
+
+Die Bestellung kann auf bestimmte Tätigkeitsbereiche beschränkt werden. Die Erfüllung der Anforderungen nach Satz 1 ist von der Sachverständigenorganisation vor der Bestellung in einer Bestellungsakte zu dokumentieren.
 
 (2) Die nach Absatz 1 Satz 1 Nummer 1 erforderliche Zuverlässigkeit ist in der Regel nicht gegeben, wenn der Sachverständige zu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe rechtskräftig verurteilt worden ist wegen Verletzung von Vorschriften
 
@@ -941,6 +1059,8 @@ Der Abstand von JGS-Anlagen und Biogasanlagen, in denen ausschließlich Gärsubs
 3. des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder
 
 4. des Betäubungsmittel-, Waffen- oder Sprengstoffrechts.
+
+Die Zuverlässigkeit ist auch nicht bei Personen gegeben, die die Fähigkeit, öffentliche Ämter zu bekleiden, gemäß § 45 des Strafgesetzbuches nicht mehr besitzen.
 
 (4) Die erforderliche Zuverlässigkeit ist in der Regel auch dann nicht gegeben, wenn der Sachverständige
 
@@ -984,11 +1104,19 @@ Der Abstand von JGS-Anlagen und Biogasanlagen, in denen ausschließlich Gärsubs
 
 3. die Anerkennung der Sachverständigenorganisation, von der der Sachverständige bestellt wurde, nach Absatz 1 widerrufen wird oder nach Absatz 2 Satz 1 erlischt.
 
+Der Sachverständige hat in den Fällen des Satzes 1 das Bestellungsschreiben nach § 53 Absatz 7 zurückzugeben.
+
 ### § 55 — Pflichten der Sachverständigenorganisationen
 
 Die Sachverständigenorganisation ist verpflichtet,
 
-1. die Bestellung eines Sachverständigen aufzuheben, wenn a)die Bestellung durch arglistige Täuschung, Drohung oder Bestechung erwirkt worden ist,b)der Sachverständige wiederholt Anlagenprüfungen fehlerhaft durchgeführt hat, wiederholt grob fahrlässig oder vorsätzlich gegen Pflichten nach § 56 verstoßen hat oder die in § 53 aufgeführten Anforderungen an Sachverständige nicht mehr erfüllt oderc)die zuständige Behörde die Aufhebung der Bestellung anordnet, die Bestellung durch arglistige Täuschung, Drohung oder Bestechung erwirkt worden ist, der Sachverständige wiederholt Anlagenprüfungen fehlerhaft durchgeführt hat, wiederholt grob fahrlässig oder vorsätzlich gegen Pflichten nach § 56 verstoßen hat oder die in § 53 aufgeführten Anforderungen an Sachverständige nicht mehr erfüllt oder die zuständige Behörde die Aufhebung der Bestellung anordnet,
+1. die Bestellung eines Sachverständigen aufzuheben, wenn
+
+a) die Bestellung durch arglistige Täuschung, Drohung oder Bestechung erwirkt worden ist,
+
+b) der Sachverständige wiederholt Anlagenprüfungen fehlerhaft durchgeführt hat, wiederholt grob fahrlässig oder vorsätzlich gegen Pflichten nach § 56 verstoßen hat oder die in § 53 aufgeführten Anforderungen an Sachverständige nicht mehr erfüllt oder
+
+c) die zuständige Behörde die Aufhebung der Bestellung anordnet,
 
 2. die Bestellung der Sachverständigen, ihre Tätigkeitsbereiche, die Änderung ihrer Tätigkeitsbereiche sowie das Erlöschen der Bestellung der Sachverständigen der zuständigen Behörde innerhalb von vier Wochen anzuzeigen,
 
@@ -998,7 +1126,13 @@ Die Sachverständigenorganisation ist verpflichtet,
 
 5. an einem jährlichen Erfahrungsaustausch der technischen Leitungen aller Sachverständigenorganisationen teilzunehmen,
 
-6. jeweils bis zum 31. März eines Jahres für das vergangene Kalenderjahr der zuständigen Behörde zur Erfüllung ihrer aufsichtlichen Aufgaben folgende Angaben zu übermitteln: a)Änderungen ihrer Organisationsstruktur und ihrer Prüfgrundsätze,b)eine Übersicht der von jedem Sachverständigen durchgeführten Prüfungen sowiec)die Erkenntnisse, die bei Prüfungen sowie bei der Feststellung von Abweichungen nach § 68 Absatz 3 gewonnen wurden, Änderungen ihrer Organisationsstruktur und ihrer Prüfgrundsätze, eine Übersicht der von jedem Sachverständigen durchgeführten Prüfungen sowie die Erkenntnisse, die bei Prüfungen sowie bei der Feststellung von Abweichungen nach § 68 Absatz 3 gewonnen wurden,
+6. jeweils bis zum 31. März eines Jahres für das vergangene Kalenderjahr der zuständigen Behörde zur Erfüllung ihrer aufsichtlichen Aufgaben folgende Angaben zu übermitteln:
+
+a) Änderungen ihrer Organisationsstruktur und ihrer Prüfgrundsätze,
+
+b) eine Übersicht der von jedem Sachverständigen durchgeführten Prüfungen sowie
+
+c) die Erkenntnisse, die bei Prüfungen sowie bei der Feststellung von Abweichungen nach § 68 Absatz 3 gewonnen wurden,
 
 7. der zuständigen Behörde unverzüglich einen Wechsel der vertretungsberechtigten Person mitzuteilen,
 
@@ -1032,11 +1166,17 @@ Die Sachverständigenorganisation ist verpflichtet,
 
 5. ein betriebliches Qualitätssicherungssystem nachweist.
 
+Das Qualitätssicherungssystem nach Satz 1 Nummer 5 hat sicherzustellen, dass geeignete Organisationsstrukturen vorhanden sind, nach denen die Fachprüfer überwacht werden und die die ordnungsgemäße Überprüfung der Fachbetriebe gewährleisten.
+
 (4) Für Nachweise einzelner Anerkennungsvoraussetzungen aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum gilt § 52 Absatz 4 entsprechend.
 
 (5) Die Anerkennung kann auf bestimmte Fachgebiete beschränkt werden. Sie kann mit einem Vorbehalt des Widerrufs, einer Befristung, mit Bedingungen, Auflagen und dem Vorbehalt von Auflagen versehen werden. Die Anerkennung gilt im gesamten Bundesgebiet.
 
 (6) Über einen Antrag auf Anerkennung ist innerhalb einer Frist von vier Monaten zu entscheiden; § 42a Absatz 2 Satz 2 bis 4 des Verwaltungsverfahrensgesetzes ist anzuwenden. Das Anerkennungsverfahren kann über eine einheitliche Stelle abgewickelt werden.
+
+> (+++ § 57: Inkraft gem. § 73 Satz 1 mWv 22.4.2017 +++)
+> 
+> (+++ § 57 Abs. 3 Satz 1 Nr. 3 u. 4: zur Anwendung vgl. § 52 Abs. 3 +++)
 
 ### § 58 — Bestellung von Fachprüfern
 
@@ -1051,6 +1191,8 @@ Die Sachverständigenorganisation ist verpflichtet,
 4. über die erforderlichen Kenntnisse der maßgeblichen Vorschriften des Wasser-, Bau-, Betriebssicherheits-, Immissionsschutz- und Abfallrechts und der technischen Regeln verfügen und
 
 5. von keiner anderen im Bundesgebiet tätigen Güte- und Überwachungsgemeinschaft bestellt sind.
+
+Für die Zuverlässigkeit nach Satz 1 Nummer 1 gilt § 53 Absatz 2 bis 4 entsprechend. Die nach Satz 1 Nummer 3 erforderliche Fachkunde liegt vor, wenn der zu bestellende Fachprüfer ein ingenieur- oder naturwissenschaftliches Studium in einer für die ausgeübte Tätigkeit einschlägigen Fachrichtung erfolgreich abgeschlossen hat oder über eine als gleichwertig anerkannte Berufsausbildung verfügt. Die Erfahrungen nach Satz 1 Nummer 3 erfordern eine mindestens fünfjährige berufliche Tätigkeit auf dem Gebiet der Planung, der Errichtung, der Instandsetzung, des Betriebs oder der Prüfung von Anlagen zum Umgang mit wassergefährdenden Stoffen. Die Güte- und Überwachungsgemeinschaft hat sich mittels einer Prüfung vor der Bestellung davon zu überzeugen, dass der zu bestellende Fachprüfer den Anforderungen nach Satz 1 Nummer 3 genügt. Das Ergebnis dieser Prüfung ist zu dokumentieren. Die Erfüllung der Anforderungen nach Satz 1 ist von der Güte- und Überwachungsgemeinschaft vor der Bestellung in einer Bestellungsakte zu dokumentieren.
 
 (2) Von den Anforderungen an die Fachkunde und die Erfahrung nach Absatz 1 Satz 3 und 4 darf nach Zustimmung der zuständigen Behörde abgewichen werden. Dies gilt nicht für die technische Leitung.
 
@@ -1084,13 +1226,21 @@ Die Sachverständigenorganisation ist verpflichtet,
 
 3. die Anerkennung der Güte- und Überwachungsgemeinschaft, von der der Fachprüfer bestellt wurde, nach Absatz 1 widerrufen wird oder nach Absatz 2 Satz 1 erlischt.
 
+Der Fachprüfer hat in den Fällen des Satzes 1 das Bestellungsschreiben nach § 58 Absatz 3 zurückzugeben.
+
 > (+++ § 59: Inkraft gem. § 73 Satz 1 mWv 22.4.2017 +++)
 
 ### § 60 — Pflichten von Güte- und Überwachungsgemeinschaften und Fachprüfern
 
 (1) Die Güte- und Überwachungsgemeinschaft ist verpflichtet,
 
-1. die Bestellung eines Fachprüfers aufzuheben, wenn a)die Bestellung durch arglistige Täuschung, Drohung oder Bestechung erwirkt worden ist,b)der Fachprüfer wiederholt grob fahrlässig oder vorsätzlich gegen Pflichten nach Absatz 2 verstoßen hat oder die in § 58 Absatz 1 aufgeführten Anforderungen an Fachprüfer nicht mehr erfüllt oderc)die zuständige Behörde die Aufhebung der Bestellung anordnet, die Bestellung durch arglistige Täuschung, Drohung oder Bestechung erwirkt worden ist, der Fachprüfer wiederholt grob fahrlässig oder vorsätzlich gegen Pflichten nach Absatz 2 verstoßen hat oder die in § 58 Absatz 1 aufgeführten Anforderungen an Fachprüfer nicht mehr erfüllt oder die zuständige Behörde die Aufhebung der Bestellung anordnet,
+1. die Bestellung eines Fachprüfers aufzuheben, wenn
+
+a) die Bestellung durch arglistige Täuschung, Drohung oder Bestechung erwirkt worden ist,
+
+b) der Fachprüfer wiederholt grob fahrlässig oder vorsätzlich gegen Pflichten nach Absatz 2 verstoßen hat oder die in § 58 Absatz 1 aufgeführten Anforderungen an Fachprüfer nicht mehr erfüllt oder
+
+c) die zuständige Behörde die Aufhebung der Bestellung anordnet,
 
 2. die Bestellung der Fachprüfer, ihre Tätigkeitsbereiche, die Änderung ihrer Tätigkeitsbereiche sowie das Erlöschen der Bestellung der Fachprüfer der zuständigen Behörde innerhalb von vier Wochen anzuzeigen,
 
@@ -1122,6 +1272,8 @@ Die Sachverständigenorganisation ist verpflichtet,
 
 3. der zuständigen Behörde die bei den Kontrollen der Fachbetriebe gewonnenen Erkenntnisse jeweils bis zum 31. März eines Jahres für das vergangene Kalenderjahr zu übermitteln.
 
+Zu den Kontrollen nach Satz 1 Nummer 1 gehören insbesondere Kontrollen der Ergebnisse und der Qualität von praktischen, vom Fachbetrieb ausgeführten Tätigkeiten, Kontrollen der Teilnahme an Schulungen oder Fortbildungsveranstaltungen nach Absatz 2 sowie Kontrollen der Geräte und Ausrüstungsteile nach § 62 Absatz 2 Satz 1 Nummer 1.
+
 (2) Sachverständigenorganisationen und Güte- und Überwachungsgemeinschaften müssen für ihr Tätigkeitsgebiet Schulungen anbieten, mit denen der betrieblich verantwortlichen Person und dem eingesetzten Personal der Fachbetriebe die erforderlichen Kenntnisse, insbesondere auf den in § 62 Absatz 2 Satz 2 genannten Gebieten, vermittelt werden.
 
 (3) Sachverständigenorganisationen und Güte- und Überwachungsgemeinschaften müssen Fachbetriebe, die für Dritte tätig werden, unverzüglich nach der Zertifizierung in geeigneter Weise im Internet bekannt machen; die Angaben sind aktuell zu halten. Bei der Bekanntmachung nach Satz 1 sind die Fachbereiche und Tätigkeiten anzugeben, in denen der Fachbetrieb von der Sachverständigenorganisation oder der Güte- und Überwachungsgemeinschaft überwacht wird.
@@ -1142,11 +1294,27 @@ Die Sachverständigenorganisation ist verpflichtet,
 
 1. über die Geräte und Ausrüstungsteile verfügt, durch die die Erfüllung der Anforderungen nach § 62 Absatz 1 und 2 des Wasserhaushaltsgesetzes und dieser Verordnung gewährleistet wird,
 
-2. eine betrieblich verantwortliche Person bestellt hat mit a)erfolgreich abgeschlossener Meisterprüfung in einem einschlägigen Handwerk, mit erfolgreichem Abschluss eines ingenieurwissenschaftlichen Studiums in einer für die ausgeübte Tätigkeit einschlägigen Fachrichtung oder mit einer geeigneten gleichwertigen Ausbildung,b)mindestens zweijähriger Praxis in dem Tätigkeitsgebiet des Fachbetriebs undc)ausreichenden Kenntnissen in den in Satz 2 genannten Bereichen, die in einer Prüfung nachgewiesen wurden, erfolgreich abgeschlossener Meisterprüfung in einem einschlägigen Handwerk, mit erfolgreichem Abschluss eines ingenieurwissenschaftlichen Studiums in einer für die ausgeübte Tätigkeit einschlägigen Fachrichtung oder mit einer geeigneten gleichwertigen Ausbildung, mindestens zweijähriger Praxis in dem Tätigkeitsgebiet des Fachbetriebs und ausreichenden Kenntnissen in den in Satz 2 genannten Bereichen, die in einer Prüfung nachgewiesen wurden,
+2. eine betrieblich verantwortliche Person bestellt hat mit
+
+a) erfolgreich abgeschlossener Meisterprüfung in einem einschlägigen Handwerk, mit erfolgreichem Abschluss eines ingenieurwissenschaftlichen Studiums in einer für die ausgeübte Tätigkeit einschlägigen Fachrichtung oder mit einer geeigneten gleichwertigen Ausbildung,
+
+b) mindestens zweijähriger Praxis in dem Tätigkeitsgebiet des Fachbetriebs und
+
+c) ausreichenden Kenntnissen in den in Satz 2 genannten Bereichen, die in einer Prüfung nachgewiesen wurden,
 
 3. nur Personal einsetzt, das über die erforderlichen Fähigkeiten für die vorgesehenen Tätigkeiten verfügt, beispielsweise auch an Schulungen von Herstellern zu einzusetzenden Produkten teilgenommen hat, und
 
 4. Arbeitsbedingungen schafft, die eine ordnungsgemäße Ausführung der Tätigkeiten gewährleisten.
+
+Die Kenntnisse nach Satz 1 Nummer 2 Buchstabe c müssen Folgendes umfassen:
+
+1. Aufbau und Funktionsweise der Anlagen sowie deren Gefährdungspotenzial,
+
+2. Eigenschaften der Stoffe, mit denen in den Anlagen umgegangen wird, insbesondere hinsichtlich ihrer Wassergefährdung,
+
+3. maßgebliche Vorschriften des Wasser-, Bau-, Betriebssicherheits-, Immissionsschutz- und Abfallrechts und
+
+4. Anforderungen an das Verarbeiten von bestimmten Bauprodukten und Anlagenteilen.
 
 (3) Die Sachverständigenorganisation oder die Güte- und Überwachungsgemeinschaft stellt nach abgeschlossener Zertifizierung eine Urkunde über die Zertifizierung aus. Die Urkunde muss folgende Angaben enthalten:
 
@@ -1262,6 +1430,8 @@ Führt die Änderung der Einstufung eines wassergefährdenden Stoffes zur Erhöh
 
 2. die übrigen Vorschriften dieser Verordnung, soweit sie Anforderungen beinhalten, die den Anforderungen entsprechen, die nach den jeweiligen landesrechtlichen Vorschriften am 31. Juli 2017 zu beachten waren; Anforderungen in behördlichen Zulassungen gelten als Anforderungen nach landesrechtlichen Vorschriften.
 
+Informationen nach § 43 Absatz 1 Satz 1 und 2, deren Beschaffung nicht oder nur mit unverhältnismäßigem Aufwand möglich ist, müssen in der Anlagendokumentation nicht enthalten sein.
+
 (2) Bei bestehenden Anlagen, die einer wiederkehrenden Prüfpflicht nach § 46 Absatz 2 bis 4 unterliegen, hat der Sachverständige zu prüfen, inwieweit die Anlage die Anforderungen nach Absatz 1 Satz 1 Nummer 2 nicht erfüllt.
 
 (3) Für bestehende Anlagen, die einer wiederkehrenden Prüfpflicht nach § 46 Absatz 2 bis 4 unterliegen, hat der Sachverständige bei der ersten Prüfung nach diesen Vorschriften festzustellen, inwieweit für die Anlage Anforderungen dieser Verordnung bestehen, die über die Anforderungen hinausgehen, die nach den jeweiligen landesrechtlichen Vorschriften am 31. Juli 2017 zu beachten waren, mit Ausnahme der in Absatz 1 Satz 1 Nummer 1 genannten Vorschriften. Die Feststellung nach Satz 1 ist der zuständigen Behörde zusammen mit dem Prüfbericht nach § 47 Absatz 3 vorzulegen.
@@ -1274,6 +1444,8 @@ Führt die Änderung der Einstufung eines wassergefährdenden Stoffes zur Erhöh
 
 3. mit denen eine Gleichwertigkeit zu den in Absatz 3 Satz 1 bezeichneten Anforderungen erreicht wird.
 
+In den Fällen des Satzes 1 Nummer 2 und 3 sind die Anforderungen des § 62 Absatz 1 des Wasserhaushaltsgesetzes zu beachten.
+
 (5) Auf Grund von nach Absatz 3 Satz 1 festgestellten Abweichungen können die Stilllegung oder die Beseitigung einer Anlage oder Anpassungsmaßnahmen, die einer Neuerrichtung der Anlage gleichkommen oder die den Zweck der Anlage verändern, nicht verlangt werden.
 
 (6) Werden bei einer Prüfung nach § 46 Absatz 2 bis 4 von bestehenden Anlagen erhebliche oder gefährliche Mängel am Behälter oder an der Rückhalteeinrichtung festgestellt, sind bei der Beseitigung dieser Mängel die Anforderungen dieser Verordnung einzuhalten.
@@ -1285,6 +1457,14 @@ Führt die Änderung der Einstufung eines wassergefährdenden Stoffes zur Erhöh
 (9) Gleisflächen von bestehenden Umschlaganlagen müssen abweichend von § 28 Absatz 1 Satz 1 und § 29 Absatz 1 Satz 2 nicht flüssigkeitsundurchlässig nachgerüstet werden.
 
 (10) Bestehende Biogasanlagen mit Gärsubstraten ausschließlich landwirtschaftlicher Herkunft sind bis zum 1. August 2022 mit einer Umwallung nach § 37 Absatz 3 zu versehen. Mit Zustimmung der zuständigen Behörde kann darauf verzichtet werden, wenn eine Umwallung, insbesondere aus räumlichen Gründen, nicht zu verwirklichen ist. Weitere Anpassungsmaßnahmen sind nach Maßgabe von Absatz 4 auf Anordnung der zuständigen Behörde erst nach dem 1. August 2022 zu verwirklichen.
+
+> (+++ § 68 Abs. 5: zur Anwendung vgl. § 69 Abs. 2 +++)
+> 
+> (+++ § 68 Abs. 7: zur Anwendung vgl. § 69 Abs. 2 +++)
+> 
+> (+++ § 68 Abs. 7: zur Anwendung vgl. Anlage 7 Ziff. 7 Nr. 7.4 +++)
+> 
+> (+++ § 68 Abs. 8: zur Anwendung vgl. § 69 Abs. 2 +++)
 
 ### § 69 — Bestehende nicht wiederkehrend prüfpflichtige Anlagen
 
@@ -1328,23 +1508,79 @@ Die §§ 57 bis 60 treten am Tag nach der Verkündung in Kraft. Im Übrigen trit
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 4 Absatz 1, § 8 Absatz 1 und § 10 Absatz 2)
+### Anlage 1 — (zu § 4 Absatz 1, § 8 Absatz 1 und § 10 Absatz 2) Einstufung von Stoffen und Gemischen als nicht wassergefährdend und in Wassergefährdungsklassen (WGK); Bestimmung aufschwimmender flüssiger Stoffe als allgemein wassergefährdend
+
+(Fundstelle: BGBl. I 2017, 933 - 940)
 
 1 Grundsätze
 
 1.1 Die in dieser Anlage verwendeten Fachbegriffe, insbesondere zu toxischen Eigenschaften und zu Auswirkungen von Stoffen und Gemischen auf die Umwelt, werden im Sinne der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1; L 16 vom 20.1.2011, S. 1), die zuletzt durch die Verordnung (EU) 2015/1221 (ABl. L 197 vom 25.7.2015, S. 10) geändert worden ist, in der jeweils geltenden Fassung und der Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe (ABl. L 196 vom 16.8.1967, S. 1), die zuletzt durch die Verordnung (EU) Nr. 944/2013 (ABl. L 261 vom 3.10.2013, S. 5) geändert worden ist, verwendet.
 
-1.2 Krebserzeugende Stoffe sind alle Stoffe, die einzustufen sind a)nach Anhang VI Tabelle 3.1 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1A oder Kategorie 1B (H350: „Kann Krebs verursachen“),b)nach Anhang VI Tabelle 3.2 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1 oder Kategorie 2 (R45: „Kann Krebs erzeugen“) oderc)nach Anhang I der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1A oder Kategorie 1B (H350: „Kann Krebs verursachen“).Krebserzeugend sind auch die Stoffe, die in einer Bekanntmachung des Bundesministeriums für Arbeit und Soziales nach § 20 Absatz 4 der Gefahrstoffverordnung vom 26. November 2010 (BGBl. I S. 1643, 1644), die zuletzt durch Artikel 2 der Verordnung vom 3. Februar 2015 (BGBl. I S. 49) geändert worden ist, als krebserzeugend bezeichnet werden. Stoffe, die nur auf inhalativem Weg krebserzeugend wirken, gelten bei der Bestimmung der Wassergefährdungsklasse nicht als krebserzeugend. nach Anhang VI Tabelle 3.1 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1A oder Kategorie 1B (H350: „Kann Krebs verursachen“), nach Anhang VI Tabelle 3.2 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1 oder Kategorie 2 (R45: „Kann Krebs erzeugen“) oder nach Anhang I der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1A oder Kategorie 1B (H350: „Kann Krebs verursachen“).
+1.2 Krebserzeugende Stoffe sind alle Stoffe, die einzustufen sind
 
-1.3 Aufschwimmende flüssige Stoffe sind alle flüssigen Stoffe, die unter Normalbedingungen folgende physikalische Eigenschaften aufweisen: a)eine Dichte von kleiner oder gleich 1 000 kg/m3,b)einen Dampfdruck von kleiner oder gleich 0,3 kPa undc)eine Wasserlöslichkeit von kleiner oder gleich 1 g/l. eine Dichte von kleiner oder gleich 1 000 kg/m3, einen Dampfdruck von kleiner oder gleich 0,3 kPa und eine Wasserlöslichkeit von kleiner oder gleich 1 g/l.
+a) nach Anhang VI Tabelle 3.1 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1A oder Kategorie 1B (H350: „Kann Krebs verursachen“),
+
+b) nach Anhang VI Tabelle 3.2 der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1 oder Kategorie 2 (R45: „Kann Krebs erzeugen“) oder
+
+c) nach Anhang I der Verordnung (EG) Nr. 1272/2008 als karzinogene Stoffe der Kategorie 1A oder Kategorie 1B (H350: „Kann Krebs verursachen“).
+
+Krebserzeugend sind auch die Stoffe, die in einer Bekanntmachung des Bundesministeriums für Arbeit und Soziales nach § 20 Absatz 4 der Gefahrstoffverordnung vom 26. November 2010 (BGBl. I S. 1643, 1644), die zuletzt durch Artikel 2 der Verordnung vom 3. Februar 2015 (BGBl. I S. 49) geändert worden ist, als krebserzeugend bezeichnet werden. Stoffe, die nur auf inhalativem Weg krebserzeugend wirken, gelten bei der Bestimmung der Wassergefährdungsklasse nicht als krebserzeugend.
+
+1.3 Aufschwimmende flüssige Stoffe sind alle flüssigen Stoffe, die unter Normalbedingungen folgende physikalische Eigenschaften aufweisen:
+
+a) eine Dichte von kleiner oder gleich 1 000 kg/m³,
+
+b) einen Dampfdruck von kleiner oder gleich 0,3 kPa und
+
+c) eine Wasserlöslichkeit von kleiner oder gleich 1 g/l.
 
 1.4 Wird nach Artikel 10 Absatz 2 der Verordnung (EG) Nr. 1272/2008 in Verbindung mit Anhang I Teil 4 Abschnitt 4.1.3.5.5.5 der Verordnung (EG) Nr. 1272/2008 für Stoffe wegen ihrer hohen aquatischen Toxizität ein Multiplikationsfaktor (M-Faktor) festgelegt, wird dieser bei der Ermittlung des prozentualen Gehaltes eines Stoffes in Gemischen berücksichtigt.
 
 2 Einstufung von Stoffen und Gemischen als nicht wassergefährdend
 
-2.1 Stoffe Stoffe sind nicht wassergefährdend, wenn sie alle im Folgenden genannten Anforderungen erfüllen: a)Die Summe nach Nummer 4.4 ist Null.b)Ein flüssiger Stoff weist eine Wasserlöslichkeit von kleiner als 10 mg/l auf.c)Ein fester Stoff weist eine Wasserlöslichkeit von kleiner als 100 mg/l auf.d)Es ist keine Prüfung bekannt, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) unterhalb der Löslichkeitsgrenze liegt. Es müssen valide Prüfungen an zwei der vorgenannten Organismen durchgeführt worden sein.e)Ein flüssiger organischer Stoff ist leicht biologisch abbaubar.f)Ein fester organischer Stoff ist entweder leicht biologisch abbaubar oder weist kein erhöhtes Bioakkumulationspotenzial auf.g)Durch leichte biologische oder abiotische Abbaubarkeit entsteht kein wassergefährdender Stoff.h)Der Stoff ist kein aufschwimmender flüssiger Stoff nach Nummer 1.3. Die Summe nach Nummer 4.4 ist Null. Ein flüssiger Stoff weist eine Wasserlöslichkeit von kleiner als 10 mg/l auf. Ein fester Stoff weist eine Wasserlöslichkeit von kleiner als 100 mg/l auf. Es ist keine Prüfung bekannt, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) unterhalb der Löslichkeitsgrenze liegt. Es müssen valide Prüfungen an zwei der vorgenannten Organismen durchgeführt worden sein. Ein flüssiger organischer Stoff ist leicht biologisch abbaubar. Ein fester organischer Stoff ist entweder leicht biologisch abbaubar oder weist kein erhöhtes Bioakkumulationspotenzial auf. Durch leichte biologische oder abiotische Abbaubarkeit entsteht kein wassergefährdender Stoff. Der Stoff ist kein aufschwimmender flüssiger Stoff nach Nummer 1.3.
+2.1 Stoffe
 
-2.2 Gemische Gemische sind nicht wassergefährdend, wenn sie alle im Folgenden genannten Anforderungen erfüllen: a)Der Gehalt an Stoffen der WGK 1 ist geringer als 3 Prozent Massenanteil.b)Der Gehalt an Stoffen der WGK 2 ist geringer als 0,2 Prozent Massenanteil.c)Der Gehalt an Stoffen der WGK 3 ist geringer als 0,2 Prozent Massenanteil.d)Der Gehalt an nicht identifizierten Stoffen ist geringer als 0,2 Prozent Massenanteil.e)Dem Gemisch wurden keine krebserzeugenden Stoffe nach Nummer 1.2 gezielt zugesetzt.f)Dem Gemisch wurden keine Stoffe der WGK 3 gezielt zugesetzt.g)Dem Gemisch wurden keine Stoffe gezielt zugesetzt, deren wassergefährdende Eigenschaften nicht bekannt sind.h)Dem Gemisch wurden keine Dispergatoren oder Emulgatoren gezielt zugesetzt.i)Das Gemisch schwimmt in oberirdischen Gewässern nicht auf.Muss bei einem Stoff der WGK 2 oder WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b und c verwendet. Der Gehalt an Stoffen der WGK 1 ist geringer als 3 Prozent Massenanteil. Der Gehalt an Stoffen der WGK 2 ist geringer als 0,2 Prozent Massenanteil. Der Gehalt an Stoffen der WGK 3 ist geringer als 0,2 Prozent Massenanteil. Der Gehalt an nicht identifizierten Stoffen ist geringer als 0,2 Prozent Massenanteil. Dem Gemisch wurden keine krebserzeugenden Stoffe nach Nummer 1.2 gezielt zugesetzt. Dem Gemisch wurden keine Stoffe der WGK 3 gezielt zugesetzt. Dem Gemisch wurden keine Stoffe gezielt zugesetzt, deren wassergefährdende Eigenschaften nicht bekannt sind. Dem Gemisch wurden keine Dispergatoren oder Emulgatoren gezielt zugesetzt. Das Gemisch schwimmt in oberirdischen Gewässern nicht auf.
+Stoffe sind nicht wassergefährdend, wenn sie alle im Folgenden genannten Anforderungen erfüllen:
+
+a) Die Summe nach Nummer 4.4 ist Null.
+
+b) Ein flüssiger Stoff weist eine Wasserlöslichkeit von kleiner als 10 mg/l auf.
+
+c) Ein fester Stoff weist eine Wasserlöslichkeit von kleiner als 100 mg/l auf.
+
+d) Es ist keine Prüfung bekannt, nach der die akute Toxizität an einer Fischart (96 h LC₅₀) oder einer Wasserflohart (48 h EC₅₀) oder die Hemmung des Algenwachstums (72 h IC₅₀) unterhalb der Löslichkeitsgrenze liegt. Es müssen valide Prüfungen an zwei der vorgenannten Organismen durchgeführt worden sein.
+
+e) Ein flüssiger organischer Stoff ist leicht biologisch abbaubar.
+
+f) Ein fester organischer Stoff ist entweder leicht biologisch abbaubar oder weist kein erhöhtes Bioakkumulationspotenzial auf.
+
+g) Durch leichte biologische oder abiotische Abbaubarkeit entsteht kein wassergefährdender Stoff.
+
+h) Der Stoff ist kein aufschwimmender flüssiger Stoff nach Nummer 1.3.
+
+2.2 Gemische
+
+Gemische sind nicht wassergefährdend, wenn sie alle im Folgenden genannten Anforderungen erfüllen:
+
+a) Der Gehalt an Stoffen der WGK 1 ist geringer als 3 Prozent Massenanteil.
+
+b) Der Gehalt an Stoffen der WGK 2 ist geringer als 0,2 Prozent Massenanteil.
+
+c) Der Gehalt an Stoffen der WGK 3 ist geringer als 0,2 Prozent Massenanteil.
+
+d) Der Gehalt an nicht identifizierten Stoffen ist geringer als 0,2 Prozent Massenanteil.
+
+e) Dem Gemisch wurden keine krebserzeugenden Stoffe nach Nummer 1.2 gezielt zugesetzt.
+
+f) Dem Gemisch wurden keine Stoffe der WGK 3 gezielt zugesetzt.
+
+g) Dem Gemisch wurden keine Stoffe gezielt zugesetzt, deren wassergefährdende Eigenschaften nicht bekannt sind.
+
+h) Dem Gemisch wurden keine Dispergatoren oder Emulgatoren gezielt zugesetzt.
+
+i) Das Gemisch schwimmt in oberirdischen Gewässern nicht auf.
+
+Muss bei einem Stoff der WGK 2 oder WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b und c verwendet.
 
 3 Bestimmung aufschwimmender flüssiger Stoffe und Gemische als allgemein wassergefährdend
 
@@ -1356,19 +1592,161 @@ Der Bundesrat hat zugestimmt.
 
 4 Einstufung von Stoffen in Wassergefährdungsklassen
 
-4.1 Methodische Vorgaben Grundlage für die Einstufung sind wissenschaftliche Prüfungen an dem jeweiligen Stoff gemäß den Vorgaben der Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl. L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) Nr. 900/2014 (ABl. L 247 vom 21.8.2014, S. 1) geändert worden ist, in der jeweils geltenden Fassung. Wurden aus diesen wissenschaftlichen Prüfungen für den jeweiligen Stoff a)R-Sätze gemäß den Anhängen I und VI der Richtlinie 67/548/EWG oderb)Gefahrenhinweise nach den Anhängen I, II und VI der Verordnung (EG) Nr. 1272/2008in der jeweils geltenden Fassung abgeleitet, werden den R-Sätzen bzw. Gefahrenhinweisen Bewertungspunkte nach Maßgabe von Nummer 4.2 zugeordnet. R-Sätze gemäß den Anhängen I und VI der Richtlinie 67/548/EWG oder Gefahrenhinweise nach den Anhängen I, II und VI der Verordnung (EG) Nr. 1272/2008 Wurden wissenschaftliche Prüfungen zur akuten oralen oder dermalen Toxizität oder zu Auswirkungen auf die Umwelt für den jeweiligen Stoff nicht durchgeführt, werden dem Stoff Vorsorgepunkte nach Maßgabe von Nummer 4.3 zugeordnet. Aus der Summe der Bewertungs- und Vorsorgepunkte für den jeweiligen Stoff wird die Wassergefährdungsklasse nach Maßgabe von Nummer 4.4 ermittelt.
+4.1 Methodische Vorgaben
 
-4.2 R-Sätze, Gefahrenhinweise und Bewertungspunkte Den R-Sätzen oder Gefahrenhinweisen im Sinne von Nummer 4.1 Satz 2 werden folgende Bewertungspunkte zugeordnet: R-SatzBezeichnungen der besonderen GefahrenVorrangigkeit anderer R-SätzeBewertungs- punkteR21gesundheitsschädlich bei Berührung mit der Hautwird nicht zusätzlich zu R25, R23/25, R28 oder R26/28 berücksichtigt1R22gesundheitsschädlich beim Verschluckenwird nicht zusätzlich zu R24, R23/24, R27 oder R26/27 berücksichtigt1R24giftig bei Berührung mit der Hautwird nicht zusätzlich zu R28 oder R26/28 berücksichtigt3R25giftig beim Verschluckenwird nicht zusätzlich zu R27 oder R26/27 berücksichtigt3R27sehr giftig bei Berührung mit der Haut4R28sehr giftig beim Verschlucken4R29entwickelt bei Berührung mit Wasser giftige Gase2R33Gefahr kumulativer Wirkungen2R40Verdacht auf krebserzeugende Wirkungwird nicht zusätzlich zu R68 berücksichtigt2R45kann Krebs erzeugen9R46kann vererbbare Schäden verursachenwird nicht zusätzlich zu R45 berücksichtigt9R50sehr giftig für Wasserorganismen6R52schädlich für Wasserorganismen3R53kann in Gewässern längerfristig schädliche Wirkungen haben3R60kann die Fortpflanzungsfähigkeit beeinträchtigen4R61kann das Kind im Mutterleib schädigenwird nicht zusätzlich zu R60 berücksichtigt4R62kann möglicherweise die Fortpflanzungsfähigkeit beeinträchtigenwird nicht zusätzlich zu R61 berücksichtigt2R63kann das Kind im Mutterleib möglicherweise schädigenwird nicht zusätzlich zu R60 und R62 berücksichtigt2R65gesundheitsschädlich: kann beim Verschlucken Lungenschäden verursachenwird nicht zusätzlich zu R21 und R22 berücksichtigt1R68irreversibler Schaden möglichwird nicht zusätzlich zu R40 berücksichtigt2R15/29reagiert mit Wasser unter Bildung giftiger und hochentzündlicher Gase2R20/21gesundheitsschädlich beim Einatmen und bei Berührung mit der Hautwird nicht zusätzlich zu R25 oder R28 berücksichtigt1R20/22gesundheitsschädlich beim Einatmen und Verschluckenwird nicht zusätzlich zu R24 oder R27 berücksichtigt1R20/21/22gesundheitsschädlich beim Einatmen, Verschlucken und Berührung mit der Haut1R21/22gesundheitsschädlich bei Berührung mit der Haut und beim Verschlucken1R23/24giftig beim Einatmen und bei Berührung mit der Hautwird nicht zusätzlich zu R28 berücksichtigt3R23/25giftig beim Einatmen und Verschluckenwird nicht zusätzlich zu R27 berücksichtigt3R23/24/25giftig beim Einatmen, Verschlucken und Berührung mit der Haut3R24/25giftig bei Berührung mit der Haut und beim Verschlucken3R26/27sehr giftig beim Einatmen und bei Berührung mit der Haut4R26/28sehr giftig beim Einatmen und Verschlucken4R26/27/28sehr giftig beim Einatmen, Verschlucken und Berührung mit der Haut4R27/28sehr giftig bei Berührung mit der Haut und beim Verschlucken4R39/24giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut4R39/25giftig: ernste Gefahr irreversiblen Schadens durch Verschlucken4R39/23/24giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und bei Berührung mit der Haut4R39/23/25giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und durch Verschlucken4R39/24/25giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut und durch Verschlucken4R39/23/24/25giftig: ernste Gefahr irreversiblen Schadens durch Einatmen, Berührung mit der Haut und durch Verschlucken4R39/27sehr giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut4R39/28sehr giftig: ernste Gefahr irreversiblen Schadens durch Verschlucken4R39/26/27sehr giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und bei Berührung mit der Haut4R39/26/28sehr giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und durch Verschlucken4R39/27/28sehr giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut und durch Verschlucken4R39/26/27/28sehr giftig: ernste Gefahr irreversiblen Schadens durch Einatmen, Berührung mit der Haut und durch Verschlucken4R48/21gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut2R48/22gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Verschlucken2R48/20/21gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Berührung mit der Haut2R48/20/22gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Verschlucken2R48/21/22gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut und durch Verschlucken2R48/20/21/22gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen, Berührung mit der Haut und durch Verschlucken2R48/24giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut4R48/25giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Verschlucken4R48/23/24giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Berührung mit der Haut4R48/23/25giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Verschlucken4R48/24/25giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut und durch Verschlucken4R48/23/24/25giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen, Berührung mit der Haut und durch Verschlucken4R50/53sehr giftig für Wasserorganismen, kann in Gewässern längerfristig schädliche Wirkungen haben8R51/53giftig für Wasserorganismen, kann in Gewässern längerfristig schädliche Wirkungen haben6R52/53schädlich für Wasserorganismen, kann in Gewässern längerfristig schädliche Wirkungen haben4R68/21gesundheitsschädlich: Möglichkeit irreversiblen Schadens bei Berührung mit der Haut2R68/22gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Verschlucken2R68/20/21gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Einatmen und bei Berührung mit der Haut2R68/20/22gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Einatmen und durch Verschlucken2R68/21/22gesundheitsschädlich: Möglichkeit irreversiblen Schadens bei Berührung mit der Haut und durch Verschlucken2R68/20/21/22gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Einatmen, Berührung mit der Haut und durch Verschlucken2Gefahren- hinweisBezeichnung der GefahrenhinweiseVorrangigkeit anderer GefahrenhinweiseBewertungs- punkteEUH029entwickelt bei Berührung mit Wasser giftige Gase2H300Lebensgefahr bei Verschlucken4H301giftig bei Verschluckenwird nicht zusätzlich zu H310 berücksichtigt3H302gesundheitsschädlich bei Ver- schluckenwird nicht zusätzlich zu H311 oder H310 berücksichtigt1H304kann bei Verschlucken und Eindringen in die Atemwege tödlich seinwird nicht zusätzlich zu H312 und H302 berücksichtigt1H310Lebensgefahr bei Hautkontaktwird nicht zusätzlich zu H300 berücksichtigt4H311giftig bei Hautkontaktwird nicht zusätzlich zu H301 oder H300 berücksichtigt3H312gesundheitsschädlich bei Hautkontaktwird nicht zusätzlich zu H302, H301 oder H300 berücksichtigt1H340kann genetische Defekte verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)wird nicht zusätzlich zu H350 berücksichtigt9H341kann vermutlich genetische Defekte verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)wird nicht zusätzlich zu H351 berücksichtigt2H350kann Krebs verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)9H351kann vermutlich Krebs verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)wird nicht zusätzlich zu H341 berücksichtigt2H360Dkann das Kind im Mutterleib schädigenwird nicht zusätzlich zu H360F berücksichtigt4H360Fkann die Fruchtbarkeit beeinträchtigen4H361dkann vermutlich das Kind im Mutterleib schädigenwird nicht zusätzlich zu H360F und H361f berücksichtigt2H361fkann vermutlich die Fruchtbarkeit beeinträchtigenwird nicht zusätzlich zu H360D berücksichtigt2H370schädigt die Organe (oder alle betroffenen Organe nennen, sofern bekannt) (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)4H371kann die Organe schädigen (oder alle betroffenen Organe nennen, sofern bekannt) (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)2H372schädigt die Organe (alle betroffenen Organe nennen) bei längerer oder wiederholter Exposition (Expositionsweg angeben, wenn schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)4H373kann die Organe schädigen (alle betroffenen Organe nennen) bei längerer oder wiederholter Exposition (Expositionsweg angeben, wenn schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht)2H400sehr giftig für Wasserorganismenwird nicht zusätzlich zu H410 berücksichtigt6H410sehr giftig für Wasserorganismen mit langfristiger Wirkung8H411giftig für Wasserorganismen mit langfristiger Wirkung6H412schädlich für Wasserorganismen mit langfristiger Wirkung4H413kann für Wasserorganismen schädlich sein, mit langfristiger Wirkung3
+Grundlage für die Einstufung sind wissenschaftliche Prüfungen an dem jeweiligen Stoff gemäß den Vorgaben der Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung von Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl. L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) Nr. 900/2014 (ABl. L 247 vom 21.8.2014, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
+
+Wurden aus diesen wissenschaftlichen Prüfungen für den jeweiligen Stoff
+
+a) R-Sätze gemäß den Anhängen I und VI der Richtlinie 67/548/EWG oder
+
+b) Gefahrenhinweise nach den Anhängen I, II und VI der Verordnung (EG) Nr. 1272/2008
+
+in der jeweils geltenden Fassung abgeleitet, werden den R-Sätzen bzw. Gefahrenhinweisen Bewertungspunkte nach Maßgabe von Nummer 4.2 zugeordnet.
+
+Wurden wissenschaftliche Prüfungen zur akuten oralen oder dermalen Toxizität oder zu Auswirkungen auf die Umwelt für den jeweiligen Stoff nicht durchgeführt, werden dem Stoff Vorsorgepunkte nach Maßgabe von Nummer 4.3 zugeordnet.
+
+Aus der Summe der Bewertungs- und Vorsorgepunkte für den jeweiligen Stoff wird die Wassergefährdungsklasse nach Maßgabe von Nummer 4.4 ermittelt.
+
+4.2 R-Sätze, Gefahrenhinweise und Bewertungspunkte
+
+Den R-Sätzen oder Gefahrenhinweisen im Sinne von Nummer 4.1 Satz 2 werden folgende Bewertungspunkte zugeordnet:
+
+| R-Satz | Bezeichnungen der besonderen Gefahren | Vorrangigkeit anderer R-Sätze | Bewertungs- punkte |
+| --- | --- | --- | --- |
+| R21 | gesundheitsschädlich bei Berührung mit der Haut | wird nicht zusätzlich zu R25, R23/25, R28 oder R26/28 berücksichtigt | 1 |
+| R22 | gesundheitsschädlich beim Verschlucken | wird nicht zusätzlich zu R24, R23/24, R27 oder R26/27 berücksichtigt | 1 |
+| R24 | giftig bei Berührung mit der Haut | wird nicht zusätzlich zu R28 oder R26/28 berücksichtigt | 3 |
+| R25 | giftig beim Verschlucken | wird nicht zusätzlich zu R27 oder R26/27 berücksichtigt | 3 |
+| R27 | sehr giftig bei Berührung mit der Haut |  | 4 |
+| R28 | sehr giftig beim Verschlucken |  | 4 |
+| R29 | entwickelt bei Berührung mit Wasser giftige Gase |  | 2 |
+| R33 | Gefahr kumulativer Wirkungen |  | 2 |
+| R40 | Verdacht auf krebserzeugende Wirkung | wird nicht zusätzlich zu R68 berücksichtigt | 2 |
+| R45 | kann Krebs erzeugen |  | 9 |
+| R46 | kann vererbbare Schäden verursachen | wird nicht zusätzlich zu R45 berücksichtigt | 9 |
+| R50 | sehr giftig für Wasserorganismen |  | 6 |
+| R52 | schädlich für Wasserorganismen |  | 3 |
+| R53 | kann in Gewässern längerfristig schädliche Wirkungen haben |  | 3 |
+| R60 | kann die Fortpflanzungsfähigkeit beeinträchtigen |  | 4 |
+| R61 | kann das Kind im Mutterleib schädigen | wird nicht zusätzlich zu R60 berücksichtigt | 4 |
+| R62 | kann möglicherweise die Fortpflanzungsfähigkeit beeinträchtigen | wird nicht zusätzlich zu R61 berücksichtigt | 2 |
+| R63 | kann das Kind im Mutterleib möglicherweise schädigen | wird nicht zusätzlich zu R60 und R62 berücksichtigt | 2 |
+| R65 | gesundheitsschädlich: kann beim Verschlucken Lungenschäden verursachen | wird nicht zusätzlich zu R21 und R22 berücksichtigt | 1 |
+| R68 | irreversibler Schaden möglich | wird nicht zusätzlich zu R40 berücksichtigt | 2 |
+| R15/29 | reagiert mit Wasser unter Bildung giftiger und hochentzündlicher Gase |  | 2 |
+| R20/21 | gesundheitsschädlich beim Einatmen und bei Berührung mit der Haut | wird nicht zusätzlich zu R25 oder R28 berücksichtigt | 1 |
+| R20/22 | gesundheitsschädlich beim Einatmen und Verschlucken | wird nicht zusätzlich zu R24 oder R27 berücksichtigt | 1 |
+| R20/21/22 | gesundheitsschädlich beim Einatmen, Verschlucken und Berührung mit der Haut |  | 1 |
+| R21/22 | gesundheitsschädlich bei Berührung mit der Haut und beim Verschlucken |  | 1 |
+| R23/24 | giftig beim Einatmen und bei Berührung mit der Haut | wird nicht zusätzlich zu R28 berücksichtigt | 3 |
+| R23/25 | giftig beim Einatmen und Verschlucken | wird nicht zusätzlich zu R27 berücksichtigt | 3 |
+| R23/24/25 | giftig beim Einatmen, Verschlucken und Berührung mit der Haut |  | 3 |
+| R24/25 | giftig bei Berührung mit der Haut und beim Verschlucken |  | 3 |
+| R26/27 | sehr giftig beim Einatmen und bei Berührung mit der Haut |  | 4 |
+| R26/28 | sehr giftig beim Einatmen und Verschlucken |  | 4 |
+| R26/27/28 | sehr giftig beim Einatmen, Verschlucken und Berührung mit der Haut |  | 4 |
+| R27/28 | sehr giftig bei Berührung mit der Haut und beim Verschlucken |  | 4 |
+| R39/24 | giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut |  | 4 |
+| R39/25 | giftig: ernste Gefahr irreversiblen Schadens durch Verschlucken |  | 4 |
+| R39/23/24 | giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und bei Berührung mit der Haut |  | 4 |
+| R39/23/25 | giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und durch Verschlucken |  | 4 |
+| R39/24/25 | giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut und durch Verschlucken |  | 4 |
+| R39/23/24/25 | giftig: ernste Gefahr irreversiblen Schadens durch Einatmen, Berührung mit der Haut und durch Verschlucken |  | 4 |
+| R39/27 | sehr giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut |  | 4 |
+| R39/28 | sehr giftig: ernste Gefahr irreversiblen Schadens durch Verschlucken |  | 4 |
+| R39/26/27 | sehr giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und bei Berührung mit der Haut |  | 4 |
+| R39/26/28 | sehr giftig: ernste Gefahr irreversiblen Schadens durch Einatmen und durch Verschlucken |  | 4 |
+| R39/27/28 | sehr giftig: ernste Gefahr irreversiblen Schadens bei Berührung mit der Haut und durch Verschlucken |  | 4 |
+| R39/26/27/28 | sehr giftig: ernste Gefahr irreversiblen Schadens durch Einatmen, Berührung mit der Haut und durch Verschlucken |  | 4 |
+| R48/21 | gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut |  | 2 |
+| R48/22 | gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Verschlucken |  | 2 |
+| R48/20/21 | gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Berührung mit der Haut |  | 2 |
+| R48/20/22 | gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Verschlucken |  | 2 |
+| R48/21/22 | gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut und durch Verschlucken |  | 2 |
+| R48/20/21/22 | gesundheitsschädlich: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen, Berührung mit der Haut und durch Verschlucken |  | 2 |
+| R48/24 | giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut |  | 4 |
+| R48/25 | giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Verschlucken |  | 4 |
+| R48/23/24 | giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Berührung mit der Haut |  | 4 |
+| R48/23/25 | giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen und durch Verschlucken |  | 4 |
+| R48/24/25 | giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Berührung mit der Haut und durch Verschlucken |  | 4 |
+| R48/23/24/25 | giftig: Gefahr ernster Gesundheitsschäden bei längerer Exposition durch Einatmen, Berührung mit der Haut und durch Verschlucken |  | 4 |
+| R50/53 | sehr giftig für Wasserorganismen, kann in Gewässern längerfristig schädliche Wirkungen haben |  | 8 |
+| R51/53 | giftig für Wasserorganismen, kann in Gewässern längerfristig schädliche Wirkungen haben |  | 6 |
+| R52/53 | schädlich für Wasserorganismen, kann in Gewässern längerfristig schädliche Wirkungen haben |  | 4 |
+| R68/21 | gesundheitsschädlich: Möglichkeit irreversiblen Schadens bei Berührung mit der Haut |  | 2 |
+| R68/22 | gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Verschlucken |  | 2 |
+| R68/20/21 | gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Einatmen und bei Berührung mit der Haut |  | 2 |
+| R68/20/22 | gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Einatmen und durch Verschlucken |  | 2 |
+| R68/21/22 | gesundheitsschädlich: Möglichkeit irreversiblen Schadens bei Berührung mit der Haut und durch Verschlucken |  | 2 |
+| R68/20/21/22 | gesundheitsschädlich: Möglichkeit irreversiblen Schadens durch Einatmen, Berührung mit der Haut und durch Verschlucken |  | 2 |
+
+| Gefahren- hinweis | Bezeichnung der Gefahrenhinweise | Vorrangigkeit anderer Gefahrenhinweise | Bewertungs- punkte |
+| --- | --- | --- | --- |
+| EUH029 | entwickelt bei Berührung mit Wasser giftige Gase |  | 2 |
+| H300 | Lebensgefahr bei Verschlucken |  | 4 |
+| H301 | giftig bei Verschlucken | wird nicht zusätzlich zu H310 berücksichtigt | 3 |
+| H302 | gesundheitsschädlich bei Ver- schlucken | wird nicht zusätzlich zu H311 oder H310 berücksichtigt | 1 |
+| H304 | kann bei Verschlucken und Eindringen in die Atemwege tödlich sein | wird nicht zusätzlich zu H312 und H302 berücksichtigt | 1 |
+| H310 | Lebensgefahr bei Hautkontakt | wird nicht zusätzlich zu H300 berücksichtigt | 4 |
+| H311 | giftig bei Hautkontakt | wird nicht zusätzlich zu H301 oder H300 berücksichtigt | 3 |
+| H312 | gesundheitsschädlich bei Hautkontakt | wird nicht zusätzlich zu H302, H301 oder H300 berücksichtigt | 1 |
+| H340 | kann genetische Defekte verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) | wird nicht zusätzlich zu H350 berücksichtigt | 9 |
+| H341 | kann vermutlich genetische Defekte verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) | wird nicht zusätzlich zu H351 berücksichtigt | 2 |
+| H350 | kann Krebs verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) |  | 9 |
+| H351 | kann vermutlich Krebs verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) | wird nicht zusätzlich zu H341 berücksichtigt | 2 |
+| H360D | kann das Kind im Mutterleib schädigen | wird nicht zusätzlich zu H360F berücksichtigt | 4 |
+| H360F | kann die Fruchtbarkeit beeinträchtigen |  | 4 |
+| H361d | kann vermutlich das Kind im Mutterleib schädigen | wird nicht zusätzlich zu H360F und H361f berücksichtigt | 2 |
+| H361f | kann vermutlich die Fruchtbarkeit beeinträchtigen | wird nicht zusätzlich zu H360D berücksichtigt | 2 |
+| H370 | schädigt die Organe (oder alle betroffenen Organe nennen, sofern bekannt) (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) |  | 4 |
+| H371 | kann die Organe schädigen (oder alle betroffenen Organe nennen, sofern bekannt) (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) |  | 2 |
+| H372 | schädigt die Organe (alle betroffenen Organe nennen) bei längerer oder wiederholter Exposition (Expositionsweg angeben, wenn schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) |  | 4 |
+| H373 | kann die Organe schädigen (alle betroffenen Organe nennen) bei längerer oder wiederholter Exposition (Expositionsweg angeben, wenn schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht) |  | 2 |
+| H400 | sehr giftig für Wasserorganismen | wird nicht zusätzlich zu H410 berücksichtigt | 6 |
+| H410 | sehr giftig für Wasserorganismen mit langfristiger Wirkung |  | 8 |
+| H411 | giftig für Wasserorganismen mit langfristiger Wirkung |  | 6 |
+| H412 | schädlich für Wasserorganismen mit langfristiger Wirkung |  | 4 |
+| H413 | kann für Wasserorganismen schädlich sein, mit langfristiger Wirkung |  | 3 |
 
 4.3 Vorsorgepunkte
 
 4.3.1 Sind zu einem Stoff keine Informationen im Sinne von Nummer 4.1 Satz 1 und 2 zur akuten oralen und dermalen Toxizität vorhanden, werden dem Stoff 4 Vorsorgepunkte zugewiesen.
 
-4.3.2 Sind zu einem Stoff keine Informationen im Sinne von Nummer 4.1 Satz 1 und 2 zu Auswirkungen auf die Umwelt vorhanden, werden dem Stoff 8 Vorsorgepunkte zugewiesen. Die Anzahl der Vorsorgepunkte wird um 2 vermindert, wenn die leichte biologische Abbaubarkeit nachgewiesen und ein Bioakkumulationspotenzial ausgeschlossen wurde.
+4.3.2 Sind zu einem Stoff keine Informationen im Sinne von Nummer 4.1 Satz 1 und 2 zu Auswirkungen auf die Umwelt vorhanden, werden dem Stoff 8 Vorsorgepunkte zugewiesen.
 
-4.3.3 Wurden einem Stoff keine R-Sätze oder Gefahrenhinweise zu Auswirkungen auf die Umwelt im Sinne von Nummer 4.1 Satz 2 zugeordnet und sind Prüfungen im Sinne von Nummer 4.1 Satz 1 zu Auswirkungen auf die Umwelt für den Stoff bekannt, werden die folgenden Vorsorgepunkte zugewiesen: a)8 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) nicht mehr als 1 mg/l beträgt und aa)kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oderbb)kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist,b)6 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) mehr als 1 mg/l und nicht mehr als 10 mg/l beträgt und aa)kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oderbb)kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist,c)4 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) mehr als 10 mg/l und nicht mehr als 100 mg/l beträgt und kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist,d)2 Vorsorgepunkte, wenn nur Prüfungen bekannt sind, nach denen die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) mehr als 100 mg/l beträgt und aa)kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist sowiebb)kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist. 8 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) nicht mehr als 1 mg/l beträgt und aa)kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oderbb)kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist, kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oder kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist, 6 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) mehr als 1 mg/l und nicht mehr als 10 mg/l beträgt und aa)kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oderbb)kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist, kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oder kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist, 4 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) mehr als 10 mg/l und nicht mehr als 100 mg/l beträgt und kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist, 2 Vorsorgepunkte, wenn nur Prüfungen bekannt sind, nach denen die akute Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder die Hemmung des Algenwachstums (72 h IC50) mehr als 100 mg/l beträgt und aa)kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist sowiebb)kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist. kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist sowie kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist.
+Die Anzahl der Vorsorgepunkte wird um 2 vermindert, wenn die leichte biologische Abbaubarkeit nachgewiesen und ein Bioakkumulationspotenzial ausgeschlossen wurde.
 
-4.4 Ermittlung der Wassergefährdungsklasse Aus den nach den Nummern 4.2 und 4.3 ermittelten Bewertungs- und Vorsorgepunkten für den jeweiligen Stoff wird die Summe gebildet. Entsprechend dieser Summe wird eine der folgenden Wassergefährdungsklassen zugeordnet: Die Summe beträgt 0 bis 4:WGK 1Die Summe beträgt 5 bis 8:WGK 2Die Summe beträgt mehr als 8:WGK 3
+4.3.3 Wurden einem Stoff keine R-Sätze oder Gefahrenhinweise zu Auswirkungen auf die Umwelt im Sinne von Nummer 4.1 Satz 2 zugeordnet und sind Prüfungen im Sinne von Nummer 4.1 Satz 1 zu Auswirkungen auf die Umwelt für den Stoff bekannt, werden die folgenden Vorsorgepunkte zugewiesen:
+
+a) 8 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC₅₀) oder einer Wasserflohart (48 h EC₅₀) oder die Hemmung des Algenwachstums (72 h IC₅₀) nicht mehr als 1 mg/l beträgt und
+
+aa) kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oder
+
+bb) kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist,
+
+b) 6 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC₅₀) oder einer Wasserflohart (48 h EC₅₀) oder die Hemmung des Algenwachstums (72 h IC₅₀) mehr als 1 mg/l und nicht mehr als 10 mg/l beträgt und
+
+aa) kein Nachweis der leichten biologischen Abbaubarkeit vorhanden ist oder
+
+bb) kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist,
+
+c) 4 Vorsorgepunkte, wenn eine Prüfung bekannt ist, nach der die akute Toxizität an einer Fischart (96 h LC₅₀) oder einer Wasserflohart (48 h EC₅₀) oder die Hemmung des Algenwachstums (72 h IC₅₀) mehr als 10 mg/l und nicht mehr als 100 mg/l beträgt und kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist,
+
+d) 2 Vorsorgepunkte, wenn nur Prüfungen bekannt sind, nach denen die akute Toxizität an einer Fischart (96 h LC₅₀) oder einer Wasserflohart (48 h EC₅₀) oder die Hemmung des Algenwachstums (72 h IC₅₀) mehr als 100 mg/l beträgt und
+
+aa) kein Nachweis der biologischen Abbaubarkeit in Gewässern vorhanden ist sowie
+
+bb) kein Nachweis zum Ausschluss eines Bioakkumulationspotenzials vorhanden ist.
+
+4.4 Ermittlung der Wassergefährdungsklasse
+
+Aus den nach den Nummern 4.2 und 4.3 ermittelten Bewertungs- und Vorsorgepunkten für den jeweiligen Stoff wird die Summe gebildet. Entsprechend dieser Summe wird eine der folgenden Wassergefährdungsklassen zugeordnet:
+
+| Die Summe beträgt 0 bis 4: | WGK 1 |
+| --- | --- |
+| Die Summe beträgt 5 bis 8: | WGK 2 |
+| Die Summe beträgt mehr als 8: | WGK 3 |
 
 5 Einstufung von Gemischen in Wassergefährdungsklassen
 
@@ -1380,31 +1758,105 @@ Der Bundesrat hat zugestimmt.
 
 5.1.3 Krebserzeugende Stoffe nach Nummer 1.2 sind ab einem Massenanteil von 0,1 Prozent, bezogen auf den Einzelstoff, zu berücksichtigen. Sind für die Einstufung des Gemisches als krebserzeugend (R45 bzw. H350) nach Anhang VI der Verordnung (EG) Nr. 1272/2008 und Anhang II der Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen (ABl. L 200 vom 30.7.1999, S. 1; L 6 vom 10.1.2002, S. 71), die zuletzt durch die Verordnung (EG) Nr. 1272/2008 (ABl. L 353 vom 31.2.2008, S. 1) geändert worden ist, oder nach den Anhängen I und II der Verordnung (EG) Nr. 1272/2008 andere Massenanteile maßgebend, gelten diese. Bei der Ableitung der WGK 1 sind zugesetzte krebserzeugende Stoffe immer zu berücksichtigen.
 
-5.1.4 Nicht krebserzeugende Stoffe mit einem Massenanteil von weniger als 0,2 Prozent, bezogen auf den Einzelstoff, werden nicht berücksichtigt. Muss bei einem Stoff der WGK 2 oder WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils verwendet.
+5.1.4 Nicht krebserzeugende Stoffe mit einem Massenanteil von weniger als 0,2 Prozent, bezogen auf den Einzelstoff, werden nicht berücksichtigt.
 
-5.1.5 Liegen wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten oralen oder dermalen Toxizität oder zur aquatischen Toxizität für das Gemisch vor, kann die Wassergefährdungsklasse abweichend von den Nummern 5.1.1, 5.1.2 und 5.1.4 aus diesen Prüfergebnissen bestimmt werden. Den Prüfergebnissen werden Bewertungspunkte nach Maßgabe von Nummer 5.3 zugeordnet. Wurden bestimmte wissenschaftliche Prüfungen zur akuten oralen oder dermalen Toxizität oder zu Auswirkungen auf die Umwelt für das jeweilige Gemisch nicht durchgeführt, werden dem Gemisch Vorsorgepunkte nach Maßgabe von Nummer 5.3 zugeordnet. Aus der Summe der Bewertungs- und Vorsorgepunkte für das jeweilige Gemisch wird die Wassergefährdungsklasse ermittelt. Führen beide Methoden zu unterschiedlichen Wassergefährdungsklassen, so ist die aus den am Gemisch bestimmten Prüfdaten ermittelte Wassergefährdungsklasse maßgeblich.
+Muss bei einem Stoff der WGK 2 oder WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils verwendet.
 
-5.1.6 Wurde zu einem Gemisch die Wassergefährdungsklasse anhand der Prüfdaten ermittelt, kann auf eine erneute Prüfung des Gemisches verzichtet werden, wenn nur ein Stoff ausgetauscht worden ist und a)der neue Stoff bereits eingestuft und in die gleiche oder eine niedrigere Wassergefährdungsklasse wie der ausgetauschte Stoff eingestuft ist oder der neue Stoff als nicht wassergefährdend eingestuft ist undb)keine Eigenschaften des neuen Stoffes bekannt sind, die zu einer Erhöhung des wassergefährdenden Potenzials des Gemisches führen können. der neue Stoff bereits eingestuft und in die gleiche oder eine niedrigere Wassergefährdungsklasse wie der ausgetauschte Stoff eingestuft ist oder der neue Stoff als nicht wassergefährdend eingestuft ist und keine Eigenschaften des neuen Stoffes bekannt sind, die zu einer Erhöhung des wassergefährdenden Potenzials des Gemisches führen können.
+5.1.5 Liegen wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten oralen oder dermalen Toxizität oder zur aquatischen Toxizität für das Gemisch vor, kann die Wassergefährdungsklasse abweichend von den Nummern 5.1.1, 5.1.2 und 5.1.4 aus diesen Prüfergebnissen bestimmt werden. Den Prüfergebnissen werden Bewertungspunkte nach Maßgabe von Nummer 5.3 zugeordnet. Wurden bestimmte wissenschaftliche Prüfungen zur akuten oralen oder dermalen Toxizität oder zu Auswirkungen auf die Umwelt für das jeweilige Gemisch nicht durchgeführt, werden dem Gemisch Vorsorgepunkte nach Maßgabe von Nummer 5.3 zugeordnet.
+
+Aus der Summe der Bewertungs- und Vorsorgepunkte für das jeweilige Gemisch wird die Wassergefährdungsklasse ermittelt.
+
+Führen beide Methoden zu unterschiedlichen Wassergefährdungsklassen, so ist die aus den am Gemisch bestimmten Prüfdaten ermittelte Wassergefährdungsklasse maßgeblich.
+
+5.1.6 Wurde zu einem Gemisch die Wassergefährdungsklasse anhand der Prüfdaten ermittelt, kann auf eine erneute Prüfung des Gemisches verzichtet werden, wenn nur ein Stoff ausgetauscht worden ist und
+
+a) der neue Stoff bereits eingestuft und in die gleiche oder eine niedrigere Wassergefährdungsklasse wie der ausgetauschte Stoff eingestuft ist oder der neue Stoff als nicht wassergefährdend eingestuft ist und
+
+b) keine Eigenschaften des neuen Stoffes bekannt sind, die zu einer Erhöhung des wassergefährdenden Potenzials des Gemisches führen können.
 
 5.2 Rechnerische Ableitung der Wassergefährdungsklasse aus den Wassergefährdungsklassen der enthaltenen Stoffe
 
-5.2.1 Ableitung der Wassergefährdungsklasse 3 Das Gemisch wird in die WGK 3 eingestuft, wenn eine der folgenden Voraussetzungen erfüllt ist: a)Das Gemisch enthält krebserzeugende Stoffe der WGK 3.b)Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 3 beträgt 3 Prozent oder mehr.Muss bei einem Stoff der WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b verwendet. Das Gemisch enthält krebserzeugende Stoffe der WGK 3. Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 3 beträgt 3 Prozent oder mehr.
+5.2.1 Ableitung der Wassergefährdungsklasse 3
 
-5.2.2 Ableitung der Wassergefährdungsklasse 2 Trifft keine der unter Nummer 5.2.1 genannten Voraussetzungen zu, wird das Gemisch in die WGK 2 eingestuft, wenn eine der folgenden Voraussetzungen erfüllt ist: a)Das Gemisch enthält krebserzeugende Stoffe der WGK 2.b)Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 2 beträgt 5 Prozent oder mehr.c)Das Gemisch enthält Stoffe der WGK 3, die nichtkrebserzeugend sind, mit einem Massenanteil von 0,2 Prozent oder mehr, bezogen auf den Einzelstoff.d)Die Summe der Massenanteile aller im Gemisch enthaltenen nichtkrebserzeugenden Stoffe der WGK 3 beträgt weniger als 3 Prozent.Muss bei einem Stoff der WGK 2 oder WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b bis d verwendet. Das Gemisch enthält krebserzeugende Stoffe der WGK 2. Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 2 beträgt 5 Prozent oder mehr. Das Gemisch enthält Stoffe der WGK 3, die nichtkrebserzeugend sind, mit einem Massenanteil von 0,2 Prozent oder mehr, bezogen auf den Einzelstoff. Die Summe der Massenanteile aller im Gemisch enthaltenen nichtkrebserzeugenden Stoffe der WGK 3 beträgt weniger als 3 Prozent.
+Das Gemisch wird in die WGK 3 eingestuft, wenn eine der folgenden Voraussetzungen erfüllt ist:
 
-5.2.3 Ableitung der Wassergefährdungsklasse 1 Trifft keine der unter den Nummern 5.2.1 und 5.2.2 genannten Voraussetzungen zu, wird das Gemisch in die WGK 1 eingestuft, wenn eine der folgenden Voraussetzungen erfüllt ist: a)Das Gemisch enthält zugesetzte krebserzeugende Stoffe unterhalb der in Nummer 5.1.3 genannten Berücksichtigungsgrenze.b)Das Gemisch enthält nichtkrebserzeugende Stoffe der WGK 2 mit einem Massenanteil von 0,2 Prozent oder mehr, bezogen auf den Einzelstoff.c)Die Summe der Massenanteile aller im Gemisch enthaltenen nichtkrebserzeugenden Stoffe der WGK 2 beträgt weniger als 5 Prozent.d)Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 1 beträgt 3 Prozent oder mehr.e)Das Gemisch erfüllt nicht alle der unter Nummer 2.2 genannten Voraussetzungen für eine Einstufung als nicht wassergefährdend.Muss bei einem Stoff der WGK 2 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b und c verwendet. Das Gemisch enthält zugesetzte krebserzeugende Stoffe unterhalb der in Nummer 5.1.3 genannten Berücksichtigungsgrenze. Das Gemisch enthält nichtkrebserzeugende Stoffe der WGK 2 mit einem Massenanteil von 0,2 Prozent oder mehr, bezogen auf den Einzelstoff. Die Summe der Massenanteile aller im Gemisch enthaltenen nichtkrebserzeugenden Stoffe der WGK 2 beträgt weniger als 5 Prozent. Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 1 beträgt 3 Prozent oder mehr. Das Gemisch erfüllt nicht alle der unter Nummer 2.2 genannten Voraussetzungen für eine Einstufung als nicht wassergefährdend.
+a) Das Gemisch enthält krebserzeugende Stoffe der WGK 3.
+
+b) Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 3 beträgt 3 Prozent oder mehr.
+
+Muss bei einem Stoff der WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b verwendet.
+
+5.2.2 Ableitung der Wassergefährdungsklasse 2
+
+Trifft keine der unter Nummer 5.2.1 genannten Voraussetzungen zu, wird das Gemisch in die WGK 2 eingestuft, wenn eine der folgenden Voraussetzungen erfüllt ist:
+
+a) Das Gemisch enthält krebserzeugende Stoffe der WGK 2.
+
+b) Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 2 beträgt 5 Prozent oder mehr.
+
+c) Das Gemisch enthält Stoffe der WGK 3, die nichtkrebserzeugend sind, mit einem Massenanteil von 0,2 Prozent oder mehr, bezogen auf den Einzelstoff.
+
+d) Die Summe der Massenanteile aller im Gemisch enthaltenen nichtkrebserzeugenden Stoffe der WGK 3 beträgt weniger als 3 Prozent.
+
+Muss bei einem Stoff der WGK 2 oder WGK 3 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b bis d verwendet.
+
+5.2.3 Ableitung der Wassergefährdungsklasse 1
+
+Trifft keine der unter den Nummern 5.2.1 und 5.2.2 genannten Voraussetzungen zu, wird das Gemisch in die WGK 1 eingestuft, wenn eine der folgenden Voraussetzungen erfüllt ist:
+
+a) Das Gemisch enthält zugesetzte krebserzeugende Stoffe unterhalb der in Nummer 5.1.3 genannten Berücksichtigungsgrenze.
+
+b) Das Gemisch enthält nichtkrebserzeugende Stoffe der WGK 2 mit einem Massenanteil von 0,2 Prozent oder mehr, bezogen auf den Einzelstoff.
+
+c) Die Summe der Massenanteile aller im Gemisch enthaltenen nichtkrebserzeugenden Stoffe der WGK 2 beträgt weniger als 5 Prozent.
+
+d) Die Summe der Massenanteile aller im Gemisch enthaltenen Stoffe der WGK 1 beträgt 3 Prozent oder mehr.
+
+e) Das Gemisch erfüllt nicht alle der unter Nummer 2.2 genannten Voraussetzungen für eine Einstufung als nicht wassergefährdend.
+
+Muss bei einem Stoff der WGK 2 wegen seiner hohen aquatischen Toxizität ein M-Faktor nach Nummer 1.4 berücksichtigt werden, wird der prozentuale Gehalt dieses Stoffes mit diesem Faktor multipliziert. Das sich daraus ergebende Produkt wird zur Ermittlung des Massenanteils im Sinne von Satz 1 Buchstabe b und c verwendet.
 
 5.3 Ableitung der Wassergefährdungsklasse aus am Gemisch gewonnenen Prüfergebnissen
 
-5.3.1 Berücksichtigung der am Gemisch bestimmten akuten oralen oder dermalen Toxizität Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten oralen oder dermalen Toxizität bekannt, ist festzustellen, ob das Gemisch nach Anhang II der Richtlinie 1999/45/EG oder Anhang I und II der Verordnung (EG) Nr. 1272/2008 einzustufen ist. Satz 1 gilt entsprechend, wenn diese wissenschaftlichen Prüfungen für alle enthaltenen Stoffe, nicht jedoch für das Gemisch bekannt sind. Werden aus den Prüfergebnissen nach Anhang II der Richtlinie 1999/45/EG oder den Anhängen I und II der Verordnung (EG) Nr. 1272/2008 R-Sätze oder Gefahrenhinweise zur akuten oralen oder dermalen Toxizität abgeleitet, werden diesen die in Nummer 4.2 genannten Bewertungspunkte zugeordnet. Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten oralen oder dermalen Toxizität weder für das Gemisch noch für alle enthaltenen Stoffe bekannt, werden dem Gemisch 4 Vorsorgepunkte zugewiesen.
+5.3.1 Berücksichtigung der am Gemisch bestimmten akuten oralen oder dermalen Toxizität
 
-5.3.2 Berücksichtigung der am Gemisch gewonnenen Prüfergebnisse zu Auswirkungen auf die Umwelt Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten Toxizität an einer Fischart (96 h LC50) oder einer Wasserflohart (48 h EC50) oder zur Hemmung des Algenwachstums (72 h IC50) für mindestens zwei der vorgenannten Organismen bekannt, werden die folgenden Bewertungspunkte zugeordnet: a)8 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus 1 mg/l oder weniger beträgt,b)6 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 1 und bis zu 10 mg/l beträgt,c)4 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 10 und bis zu 100 mg/l beträgt,d)2 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 100 mg/l beträgt oder oberhalb der in Wasser erreichbaren Konzentration liegt.Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten Toxizität an einer Fischart, zur akuten Toxizität an einer Wasserflohart und zur Hemmung des Algenwachstums nicht bekannt oder nur für einen dieser Organismen bestimmt, werden dem Gemisch 8 Vorsorgepunkte zugewiesen. 8 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus 1 mg/l oder weniger beträgt, 6 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 1 und bis zu 10 mg/l beträgt, 4 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 10 und bis zu 100 mg/l beträgt, 2 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 100 mg/l beträgt oder oberhalb der in Wasser erreichbaren Konzentration liegt. Ist bekannt, dass einer der vorgenannten Organismen besonders empfindlich auf einen im Gemisch enthaltenen Stoff reagiert, so muss die Prüfung am Gemisch auch mit diesem Organismus durchgeführt worden sein. Ist für alle Stoffe eines Gemisches jeweils die leichte biologische Abbaubarkeit nachgewiesen und ein Bioakkumulationspotenzial ausgeschlossen, werden die für die Auswirkungen auf die Umwelt ermittelten Bewertungspunkte oder Vorsorgepunkte um 2 vermindert.
+Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten oralen oder dermalen Toxizität bekannt, ist festzustellen, ob das Gemisch nach Anhang II der Richtlinie 1999/45/EG oder Anhang I und II der Verordnung (EG) Nr. 1272/2008 einzustufen ist.
 
-5.3.3 Berücksichtigung anderer am Gemisch gewonnener Prüfergebnisse Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 bekannt, aus denen für das Gemisch nach den Anhängen II und III der Richtlinie 1999/45/EG oder nach den Anhängen I und II der Verordnung (EG) Nr. 1272/2008 ein in Nummer 4.2 genannter R-Satz oder Gefahrenhinweis abgeleitet wird (ausgenommen R21 bis R28, R50 bis R53 und R65, jeweils einzeln oder in Kombination, oder H300, H301, H302, H304, H310, H311, H312, H400 und H410 bis H413, jeweils einzeln oder in Kombination), werden die dort aufgeführten Bewertungspunkte zugeordnet.
+Satz 1 gilt entsprechend, wenn diese wissenschaftlichen Prüfungen für alle enthaltenen Stoffe, nicht jedoch für das Gemisch bekannt sind. Werden aus den Prüfergebnissen nach Anhang II der Richtlinie 1999/45/EG oder den Anhängen I und II der Verordnung (EG) Nr. 1272/2008 R-Sätze oder Gefahrenhinweise zur akuten oralen oder dermalen Toxizität abgeleitet, werden diesen die in Nummer 4.2 genannten Bewertungspunkte zugeordnet.
 
-5.3.4 Ermittlung der Wassergefährdungsklasse Aus den nach den Nummern 5.3.1 bis 5.3.3 ermittelten Bewertungs- und Vorsorgepunkten für das jeweilige Gemisch wird die Summe gebildet. Entsprechend dieser Summe wird dem Gemisch in entsprechender Anwendung von Nummer 4.4 eine Wassergefährdungsklasse zugeordnet.
+Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten oralen oder dermalen Toxizität weder für das Gemisch noch für alle enthaltenen Stoffe bekannt, werden dem Gemisch 4 Vorsorgepunkte zugewiesen.
 
-### Anlage 2 — (zu § 4 Absatz 3, § 8 Absatz 3 und § 10 Absatz 3)
+5.3.2 Berücksichtigung der am Gemisch gewonnenen Prüfergebnisse zu Auswirkungen auf die Umwelt
+
+Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten Toxizität an einer Fischart (96 h LC₅₀) oder einer Wasserflohart (48 h EC₅₀) oder zur Hemmung des Algenwachstums (72 h IC₅₀) für mindestens zwei der vorgenannten Organismen bekannt, werden die folgenden Bewertungspunkte zugeordnet:
+
+a) 8 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus 1 mg/l oder weniger beträgt,
+
+b) 6 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 1 und bis zu 10 mg/l beträgt,
+
+c) 4 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 10 und bis zu 100 mg/l beträgt,
+
+d) 2 Bewertungspunkte, wenn die Toxizität beim empfindlichsten Organismus mehr als 100 mg/l beträgt oder oberhalb der in Wasser erreichbaren Konzentration liegt.
+
+Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 zur akuten Toxizität an einer Fischart, zur akuten Toxizität an einer Wasserflohart und zur Hemmung des Algenwachstums nicht bekannt oder nur für einen dieser Organismen bestimmt, werden dem Gemisch 8 Vorsorgepunkte zugewiesen.
+
+Ist bekannt, dass einer der vorgenannten Organismen besonders empfindlich auf einen im Gemisch enthaltenen Stoff reagiert, so muss die Prüfung am Gemisch auch mit diesem Organismus durchgeführt worden sein.
+
+Ist für alle Stoffe eines Gemisches jeweils die leichte biologische Abbaubarkeit nachgewiesen und ein Bioakkumulationspotenzial ausgeschlossen, werden die für die Auswirkungen auf die Umwelt ermittelten Bewertungspunkte oder Vorsorgepunkte um 2 vermindert.
+
+5.3.3 Berücksichtigung anderer am Gemisch gewonnener Prüfergebnisse
+
+Sind wissenschaftliche Prüfungen im Sinne von Nummer 4.1 Satz 1 bekannt, aus denen für das Gemisch nach den Anhängen II und III der Richtlinie 1999/45/EG oder nach den Anhängen I und II der Verordnung (EG) Nr. 1272/2008 ein in Nummer 4.2 genannter R-Satz oder Gefahrenhinweis abgeleitet wird (ausgenommen R21 bis R28, R50 bis R53 und R65, jeweils einzeln oder in Kombination, oder H300, H301, H302, H304, H310, H311, H312, H400 und H410 bis H413, jeweils einzeln oder in Kombination), werden die dort aufgeführten Bewertungspunkte zugeordnet.
+
+5.3.4 Ermittlung der Wassergefährdungsklasse
+
+Aus den nach den Nummern 5.3.1 bis 5.3.3 ermittelten Bewertungs- und Vorsorgepunkten für das jeweilige Gemisch wird die Summe gebildet. Entsprechend dieser Summe wird dem Gemisch in entsprechender Anwendung von Nummer 4.4 eine Wassergefährdungsklasse zugeordnet.
+
+Stoffen, die nur auf inhalativem Expositionsweg wirken, werden keine Bewertungspunkte zugeordnet.
+
+### Anlage 2 — (zu § 4 Absatz 3, § 8 Absatz 3 und § 10 Absatz 3) Dokumentation der Selbsteinstufung von Stoffen und Gemischen
+
+(Fundstelle: BGBl. I 2017, 943 - 948)
 
 1 Dokumentationsformblatt für Stoffe
 
@@ -1412,25 +1864,181 @@ Der Bundesrat hat zugestimmt.
 
 1.2 Angaben für die Selbsteinstufung von Stoffen
 
-1.2.1 Für die Selbsteinstufung eines Stoffes müssen folgende Angaben dokumentiert werden: a)Name und Anschrift des Betreibers, Datum der Erstellung der Dokumentation,b)chemisch eindeutige Stoffbezeichnung,c)EG-Nummer sowie – soweit vorhanden – CAS-Nummer und Index-Nummer nach Anhang VI der Verordnung (EG) Nr. 1272/2008,d)Gefahrenhinweise oder R-Sätze nach Anlage 1 Nummer 4.1 Satz 2,e)Multiplikationsfaktoren nach Anlage 1 Nummer 1.4,f)Konzentrationsgrenzwerte nach Anhang VI der Verordnung (EG) Nr. 1272/2008,g)zugeordnete Bewertungspunkte nach Anlage 1 Nummer 4.2,h)zugeordnete Vorsorgepunkte nach Anlage 1 Nummer 4.3,i)Summe nach Anlage 1 Nummer 4.4 undj)Vorschlag für die Einstufung als nicht wassergefährdend oder in eine Wassergefährdungsklasse. Name und Anschrift des Betreibers, Datum der Erstellung der Dokumentation, chemisch eindeutige Stoffbezeichnung, EG-Nummer sowie – soweit vorhanden – CAS-Nummer und Index-Nummer nach Anhang VI der Verordnung (EG) Nr. 1272/2008, Gefahrenhinweise oder R-Sätze nach Anlage 1 Nummer 4.1 Satz 2, Multiplikationsfaktoren nach Anlage 1 Nummer 1.4, Konzentrationsgrenzwerte nach Anhang VI der Verordnung (EG) Nr. 1272/2008, zugeordnete Bewertungspunkte nach Anlage 1 Nummer 4.2, zugeordnete Vorsorgepunkte nach Anlage 1 Nummer 4.3, Summe nach Anlage 1 Nummer 4.4 und Vorschlag für die Einstufung als nicht wassergefährdend oder in eine Wassergefährdungsklasse.
+1.2.1 Für die Selbsteinstufung eines Stoffes müssen folgende Angaben dokumentiert werden:
 
-1.2.2 Zusätzlich zu den unter Nummer 1.2.1 genannten Angaben sollen zu einem Stoff folgende Angaben dokumentiert werden, soweit sie vorhanden und dem Betreiber zugänglich sind: a)Aggregatzustand, Dampfdruck, relative Dichte,b)Wasserlöslichkeit, Verteilungsverhalten (log POW oder BCF),c)akute orale und dermale Toxizität,d)Toxizität gegenüber zwei aquatischen Arten aus zwei verschiedenen Ebenen der Nahrungskette unde)biologische Abbaubarkeit.Sofern ein Stoff als nicht wassergefährdend eingestuft werden soll, ist der Betreiber verpflichtet, die Angaben nach Satz 1 vollständig zu dokumentieren. Aggregatzustand, Dampfdruck, relative Dichte, Wasserlöslichkeit, Verteilungsverhalten (log POW oder BCF), akute orale und dermale Toxizität, Toxizität gegenüber zwei aquatischen Arten aus zwei verschiedenen Ebenen der Nahrungskette und biologische Abbaubarkeit.
+a) Name und Anschrift des Betreibers, Datum der Erstellung der Dokumentation,
 
-1.2.3 Für die Einstufung von Polymeren müssen darüber hinaus folgende Angaben dokumentiert werden: a)die mittlere Molmasse und der Molekulargewichtsbereich, für den die Einstufung Gültigkeit haben soll,b)der Restmonomerengehalt, wenn dieser oberhalb eines Massenanteils von 0,2 Prozent liegt,c)der Gehalt und die Identität von Additiven und Verunreinigungen, wenn ihr Gehalt oberhalb eines Massenanteils von 0,2 Prozent liegt, undd)der Gehalt und die Identität von krebserzeugenden Stoffen nach Anlage 1 Nummer 1.2, wenn ihr Gehalt oberhalb eines Massenanteils von 0,1 Prozent liegt.Abweichend von Nummer 1.2.1 ist eine Dokumentation von Polymeren auch dann vollständig, wenn keine EG-Nummer und keine CAS-Nummer vorliegen. die mittlere Molmasse und der Molekulargewichtsbereich, für den die Einstufung Gültigkeit haben soll, der Restmonomerengehalt, wenn dieser oberhalb eines Massenanteils von 0,2 Prozent liegt, der Gehalt und die Identität von Additiven und Verunreinigungen, wenn ihr Gehalt oberhalb eines Massenanteils von 0,2 Prozent liegt, und der Gehalt und die Identität von krebserzeugenden Stoffen nach Anlage 1 Nummer 1.2, wenn ihr Gehalt oberhalb eines Massenanteils von 0,1 Prozent liegt.
+b) chemisch eindeutige Stoffbezeichnung,
 
-2 Dokumentationsformblatt für Gemische Für die Dokumentation der Selbsteinstufung von flüssigen oder gasförmigen Gemischen nach § 8 Absatz 3 und im Fall der Selbsteinstufung von festen Gemischen in Wassergefährdungsklassen nach § 10 Absatz 3 Satz 1 ist das Dokumentationsformblatt 2 zu verwenden.
+c) EG-Nummer sowie – soweit vorhanden – CAS-Nummer und Index-Nummer nach Anhang VI der Verordnung (EG) Nr. 1272/2008,
 
-3 Dokumentationsformblatt für feste Gemische, die als nicht wassergefährdend eingestuft werden Für die Dokumentation der Selbsteinstufung von festen Gemischen als nicht wassergefährdend nach § 10 Absatz 3 Satz 1 ist das Dokumentationsformblatt 3 zu verwenden.
+d) Gefahrenhinweise oder R-Sätze nach Anlage 1 Nummer 4.1 Satz 2,
 
-### Anlage 3 — (zu § 44 Absatz 4 Satz 2)
+e) Multiplikationsfaktoren nach Anlage 1 Nummer 1.4,
 
-### Anlage 4 — (zu § 44 Absatz 4 Satz 2 und 3)
+f) Konzentrationsgrenzwerte nach Anhang VI der Verordnung (EG) Nr. 1272/2008,
 
-### Anlage 5 — (zu § 46 Absatz 2)
+g) zugeordnete Bewertungspunkte nach Anlage 1 Nummer 4.2,
 
-### Anlage 6 — (zu § 46 Absatz 3)
+h) zugeordnete Vorsorgepunkte nach Anlage 1 Nummer 4.3,
 
-### Anlage 7 — (zu § 13 Absatz 3, § 52 Absatz 1 Satz 2 Nummer 1 Buchstabe a)
+i) Summe nach Anlage 1 Nummer 4.4 und
+
+j) Vorschlag für die Einstufung als nicht wassergefährdend oder in eine Wassergefährdungsklasse.
+
+1.2.2 Zusätzlich zu den unter Nummer 1.2.1 genannten Angaben sollen zu einem Stoff folgende Angaben dokumentiert werden, soweit sie vorhanden und dem Betreiber zugänglich sind:
+
+a) Aggregatzustand, Dampfdruck, relative Dichte,
+
+b) Wasserlöslichkeit, Verteilungsverhalten (log POW oder BCF),
+
+c) akute orale und dermale Toxizität,
+
+d) Toxizität gegenüber zwei aquatischen Arten aus zwei verschiedenen Ebenen der Nahrungskette und
+
+e) biologische Abbaubarkeit.
+
+Sofern ein Stoff als nicht wassergefährdend eingestuft werden soll, ist der Betreiber verpflichtet, die Angaben nach Satz 1 vollständig zu dokumentieren.
+
+1.2.3 Für die Einstufung von Polymeren müssen darüber hinaus folgende Angaben dokumentiert werden:
+
+a) die mittlere Molmasse und der Molekulargewichtsbereich, für den die Einstufung Gültigkeit haben soll,
+
+b) der Restmonomerengehalt, wenn dieser oberhalb eines Massenanteils von 0,2 Prozent liegt,
+
+c) der Gehalt und die Identität von Additiven und Verunreinigungen, wenn ihr Gehalt oberhalb eines Massenanteils von 0,2 Prozent liegt, und
+
+d) der Gehalt und die Identität von krebserzeugenden Stoffen nach Anlage 1 Nummer 1.2, wenn ihr Gehalt oberhalb eines Massenanteils von 0,1 Prozent liegt.
+
+Abweichend von Nummer 1.2.1 ist eine Dokumentation von Polymeren auch dann vollständig, wenn keine EG-Nummer und keine CAS-Nummer vorliegen.
+
+2 Dokumentationsformblatt für Gemische
+
+Für die Dokumentation der Selbsteinstufung von flüssigen oder gasförmigen Gemischen nach § 8 Absatz 3 und im Fall der Selbsteinstufung von festen Gemischen in Wassergefährdungsklassen nach § 10 Absatz 3 Satz 1 ist das Dokumentationsformblatt 2 zu verwenden.
+
+3 Dokumentationsformblatt für feste Gemische, die als nicht wassergefährdend eingestuft werden
+
+Für die Dokumentation der Selbsteinstufung von festen Gemischen als nicht wassergefährdend nach § 10 Absatz 3 Satz 1 ist das Dokumentationsformblatt 3 zu verwenden.
+
+### Anlage 3 — (zu § 44 Absatz 4 Satz 2) Merkblatt zu Betriebs- und Verhaltensvorschriften beim Betrieb von Heizölverbraucheranlagen
+
+(Fundstelle: BGBl. I 2017, 949)
+
+Bitte gut sichtbar in der Nähe der Anlage aushängen!
+
+Wer eine Heizölverbraucheranlage betreibt, ist für ihren ordnungsgemäßen Betrieb verantwortlich. Der Betreiber hat sich nach § 46 Absatz 1 AwSV regelmäßig insbesondere davon zu überzeugen, dass die Anlage keine Mängel aufweist, die dazu führen können, dass Heizöl freigesetzt wird.
+
+| Besondere örtliche Lage: | O | Wasserschutzgebiet, Schutzzone: . . . . . . . . . . |
+| --- | --- | --- |
+| O | Heilquellenschutzgebiet . . . . . . . . . . |  |
+| O | Überschwemmungsgebiet . . . . . . . . . . |  |
+| Sachverständigen-Prüfpflicht: (§ 46 Absatz 2 und 3 AwSV) | O | bei Inbetriebnahme |
+| Datum der Inbetriebnahmeprüfung: . . . . . . . . . . |  |  |
+| O | regelmäßig wiederkehrend alle 2,5/5 Jahre |  |
+| nächste Prüfung: . . . . . . . . . . |  |  |
+| nächste Prüfung: . . . . . . . . . . |  |  |
+| nächste Prüfung: . . . . . . . . . . |  |  |
+| Fachbetriebspflicht: (§ 45 AwSV) | O | die Anlage ist nicht fachbetriebspflichtig |
+| O | die Anlage ist fachbetriebspflichtig |  |
+
+Besteht die Gefahr, dass Heizöl austreten kann, oder ist dieses bereits geschehen, sind unverzüglich Maßnahmen zur Schadenbegrenzung zu ergreifen (§ 24 Absatz 1 AwSV).
+
+Das Austreten einer nicht nur unerheblichen Menge Heizöl ist unverzüglich einer der folgenden Behörden zu melden, wenn die Stoffe in den Untergrund, in die Kanalisation oder in ein oberirdisches Gewässer gelangt sind oder gelangen können (§ 24 Absatz 2 AwSV):
+
+| Feuerwehr |  | Telefon: 112 |
+| --- | --- | --- |
+| Polizeidienststelle |  | Telefon: 110 |
+| örtlich zuständige Behörde: |  | Telefon: . . . . . . . . . . |
+|  |  | Adresse: . . . . . . . . . . |
+
+### Anlage 4 — (zu § 44 Absatz 4 Satz 2 und 3) Merkblatt zu Betriebs- und Verhaltensvorschriften beim Umgang mit wassergefährdenden Stoffen
+
+(Fundstelle: BGBl. I 2017, 950)
+
+Bitte gut sichtbar in der Nähe der Anlage aushängen!
+
+Wer eine Anlage betreibt, ist für ihren ordnungsgemäßen Betrieb verantwortlich. Der Betreiber hat sich nach § 46 Absatz 1 AwSV regelmäßig insbesondere davon zu überzeugen, dass die Anlage keine Mängel aufweist, die dazu führen können, dass wassergefährdende Stoffe freigesetzt werden.
+
+| Anlagenbezeichnung: | . . . . . . . . . . |  |
+| --- | --- | --- |
+| Füllgut (wassergefährdender Stoff): | . . . . . . . . . . WGK: . . . . . . . . . . |  |
+| Besondere örtliche Lage: | O | Wasserschutzgebiet, Schutzzone: . . . . . . . . . . |
+| O | Heilquellenschutzgebiet, Schutzzone: . . . . . . . . . . |  |
+| O | Überschwemmungsgebiet . . . . . . . . . . |  |
+| Fachbetriebspflicht: (§ 45 AwSV) | O | die Anlage ist nicht fachbetriebspflichtig |
+| O | die Anlage ist fachbetriebspflichtig |  |
+
+Besteht die Gefahr, dass wassergefährdende Stoffe austreten können, oder ist dieses bereits geschehen, sind unverzüglich Maßnahmen zur Schadenbegrenzung zu ergreifen (§ 24 Absatz 1 AwSV).
+
+Das Austreten einer nicht nur unerheblichen Menge eines wassergefährdenden Stoffes ist unverzüglich einer der folgenden Behörden zu melden, wenn die Stoffe in den Untergrund, in die Kanalisation oder in ein oberirdisches Gewässer gelangt sind oder gelangen können (§ 24 Absatz 2 AwSV):
+
+| Feuerwehr |  | Telefon: 112 |
+| --- | --- | --- |
+| Polizeidienststelle |  | Telefon: 110 |
+| örtlich zuständige Behörde: |  | Telefon: . . . . . . . . . . |
+|  | Adresse: . . . . . . . . . . |  |
+| Betriebliche/-r Ansprechpartner/-in: |  | Telefon: . . . . . . . . . . |
+|  | Herr/Frau: . . . . . . . . . . |  |
+
+### Anlage 5 — (zu § 46 Absatz 2) Prüfzeitpunkte und -intervalle für Anlagen außerhalb von Schutzgebieten und festgesetzten oder vorläufig gesicherten Überschwemmungsgebieten
+
+(Fundstelle: BGBl. I 2017, 951)
+
+|  | Anlagen, | Prüfzeitpunkte und -intervalle |  |  |
+| --- | --- | --- | --- | --- |
+|  | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 |
+| Zeile 1 |  | vor Inbetriebnahme oder nach einer wesentlichen Änderung | wiederkehrende Prüfung, | bei Stilllegung einer Anlage |
+| Zeile 2 | unterirdische Anlagen mit flüssigen oder gasförmigen wassergefährdenden Stoffen | A, B, C und D | A, B, C und D alle 5 Jahre | A, B, C und D |
+| Zeile 3 | oberirdische Anlagen mit flüssigen oder gasförmigen wassergefährdenden Stoffen, einschließlich Heizölverbraucheranlagen | B, C und D | C und D alle 5 Jahre | C und D |
+| Zeile 4 | Anlagen mit festen wassergefährdenden Stoffen | über 1 000 t | unterirdische Anlagen und Anlagen im Freien über 1 000 t alle 5 Jahre | unterirdische Anlagen und Anlagen im Freien über 1 000 t |
+| Zeile 5 | Anlagen zum Um- schlagen wassergefährdender Stoffe im intermodalen Verkehr | über 100 t umgeschlagener Stoffe pro Arbeitstag | Anlagen über 100 t umgeschlagener Stoffe pro Arbeitstag alle 5 Jahre | Anlagen über 100 t umgeschlagener Stoffe pro Arbeitstag |
+| Zeile 6 | Anlagen mit auf- schwimmenden flüssigen Stoffen | über 100 m³ | über 1 000 m³ alle 5 Jahre | über 1 000 m³ |
+| Zeile 7 | Biogasanlagen, in denen ausschließlich Gärsubstrate nach § 2 Absatz 8 eingesetzt werden | über 100 m³ | über 1 000 m³ alle 5 Jahre | über 1 000 m³ |
+| Zeile 8 | Abfüll- und Umschlag anlagen sowie Anlagen zum Laden und Löschen von Schiffen | B, C und D | B alle 10 Jahre; C und D alle 5 Jahre | B, C und D |
+
+Die in der Tabelle verwendeten Buchstaben A, B, C und D beziehen sich auf die Gefährdungsstufen nach § 39 Absatz 1 der zu prüfenden Anlagen.
+
+Die in der Tabelle enthaltenen Angaben zum Volumen und zur Masse beziehen sich auf das maßgebende Volumen oder die maßgebende Masse wassergefährdender Stoffe (§ 39), mit denen in der Anlage umgegangen wird.
+
+Zur Inbetriebnahmeprüfung sowie zur Prüfung nach einer wesentlichen Änderung von Abfüll- oder Umschlaganlagen gehört eine Nachprüfung der Abfüll- oder Umschlagflächen nach einjähriger Betriebszeit. Die Nachprüfung verschiebt das Abschlussdatum der Prüfung vor Inbetriebnahme nicht.
+
+Die Fristen für die wiederkehrenden Prüfungen beginnen mit dem Abschluss der Prüfung vor Inbetriebnahme oder nach einer wesentlichen Änderung nach Spalte 2.
+
+Zur Wahrung der Fristen der wiederkehrenden Prüfungen ist es ausreichend, die Prüfungen bis zum Ende des Fälligkeitsmonats durchzuführen.
+
+Maßgebendes Volumen einer Biogasanlage im Sinne von § 39 Absatz 9.
+
+### Anlage 6 — (zu § 46 Absatz 3) Prüfzeitpunkte und -intervalle für Anlagen in Schutzgebieten und festgesetzten oder vorläufig gesicherten Überschwemmungsgebieten
+
+(Fundstelle: BGBl. I 2017, 952)
+
+|  | Anlagen, | Prüfzeitpunkte und -intervalle |  |  |
+| --- | --- | --- | --- | --- |
+|  | Spalte 1 | Spalte 2 | Spalte 3 | Spalte 4 |
+| Zeile 1 |  | vor Inbetriebnahme oder nach einer wesentlichen Änderung | wiederkehrende Prüfung, | bei Stilllegung einer Anlage |
+| Zeile 2 | unterirdische Anlagen mit flüssigen oder gasförmigen wassergefährdenden Stoffen | A, B, C und D | A, B, C und D alle 30 Monate | A, B, C und D |
+| Zeile 3 | oberirdische Anlagen mit flüssigen oder gasförmigen wassergefährdenden Stoffen, einschließlich oberirdischer Heizölverbraucher- anlagen | B, C und D | B, C und D alle 5 Jahre | B, C und D |
+| Zeile 4 | Anlagen mit festen wassergefährdenden Stoffen | über 1 000 t | unterirdische Anlagen und Anlagen im Freien über 1 000 t alle 5 Jahre | unterirdische Anlagen und Anlagen im Freien über 1 000 t |
+| Zeile 5 | Anlagen zum Um- schlagen wassergefährdender Stoffe im intermodalen Verkehr | über 100 t umgeschlagener Stoffe pro Arbeitstag | über 100 t umge- schlagener Stoffe pro Arbeitstag alle 5 Jahre | über 100 t umge- schlagener Stoffe pro Arbeitstag |
+| Zeile 6 | Anlagen mit auf- schwimmenden flüssigen Stoffen | über 100 m³ | über 1 000 m³ alle 5 Jahre | über 1 000 m³ |
+| Zeile 7 | Biogasanlagen, in denen ausschließlich Gärsubstrate nach § 2 Absatz 8 eingesetzt werden | über 100 m³ | über 1 000 m³ alle 5 Jahre | über 1 000 m³ |
+| Zeile 8 | Abfüll- und Umschlag anlagen sowie Anlagen zum Laden und Löschen von Schiffen | B, C und D | B, C und D alle 5 Jahre | B, C und D |
+
+Die in der Tabelle verwendeten Buchstaben A, B, C und D beziehen sich auf die Gefährdungsstufen nach § 39 Absatz 1 der zu prüfenden Anlagen.
+
+Die in der Tabelle enthaltenen Angaben zum Volumen und zur Masse beziehen sich auf das maßgebende Volumen oder die maßgebende Masse wassergefährdender Stoffe (§ 39), mit denen in der Anlage umgegangen wird.
+
+Zur Inbetriebnahmeprüfung sowie zur Prüfung nach einer wesentlichen Änderung von Abfüll- oder Umschlaganlagen gehört eine Nachprüfung der Abfüll- oder Umschlagflächen nach einjähriger Betriebszeit. Die Nachprüfung verschiebt das Abschlussdatum der Prüfung vor Inbetriebnahme nicht.
+
+Die Fristen für die wiederkehrenden Prüfungen beginnen mit dem Abschluss der Prüfung vor Inbetriebnahme oder nach einer wesentlichen Änderung nach Spalte 2.
+
+Zur Wahrung der Fristen der wiederkehrenden Prüfungen ist es ausreichend, die Prüfungen bis zum Ende des Fälligkeitsmonats durchzuführen.
+
+Maßgebendes Volumen einer Biogasanlage im Sinne von § 39 Absatz 9.
+
+### Anlage 7 — (zu § 13 Absatz 3, § 52 Absatz 1 Satz 2 Nummer 1 Buchstabe a) Anforderungen an Jauche-, Gülle- und Silagesickersaftanlagen (JGS-Anlagen)
+
+(Fundstelle: BGBl. I 2017, 953 - 955)
 
 1 Begriffsbestimmungen
 
@@ -1442,7 +2050,15 @@ Der Bundesrat hat zugestimmt.
 
 2.1 Es dürfen für die Anlagen nur Bauprodukte, Bauarten oder Bausätze verwendet werden, für die die bauaufsichtlichen Verwendbarkeitsnachweise unter Berücksichtigung wasserrechtlicher Anforderungen vorliegen.
 
-2.2 Anlagen müssen so geplant und errichtet werden, beschaffen sein und betrieben werden, dass a)allgemein wassergefährdende Stoffe nach § 3 Absatz 2 Satz 1 Nummer 1 bis 5 nicht austreten können,b)Undichtheiten aller Anlagenteile, die mit Stoffen nach Buchstabe a in Berührung stehen, schnell und zuverlässig erkennbar sind,c)austretende allgemein wassergefährdende Stoffe nach § 3 Absatz 2 Satz 1 Nummer 1 bis 5 schnell und zuverlässig erkannt werden undd)bei einer Betriebsstörung anfallende Gemische, die ausgetretene wassergefährdende Stoffe enthalten können, ordnungsgemäß und schadlos verwertet oder beseitigt werden. allgemein wassergefährdende Stoffe nach § 3 Absatz 2 Satz 1 Nummer 1 bis 5 nicht austreten können, Undichtheiten aller Anlagenteile, die mit Stoffen nach Buchstabe a in Berührung stehen, schnell und zuverlässig erkennbar sind, austretende allgemein wassergefährdende Stoffe nach § 3 Absatz 2 Satz 1 Nummer 1 bis 5 schnell und zuverlässig erkannt werden und bei einer Betriebsstörung anfallende Gemische, die ausgetretene wassergefährdende Stoffe enthalten können, ordnungsgemäß und schadlos verwertet oder beseitigt werden.
+2.2 Anlagen müssen so geplant und errichtet werden, beschaffen sein und betrieben werden, dass
+
+a) allgemein wassergefährdende Stoffe nach § 3 Absatz 2 Satz 1 Nummer 1 bis 5 nicht austreten können,
+
+b) Undichtheiten aller Anlagenteile, die mit Stoffen nach Buchstabe a in Berührung stehen, schnell und zuverlässig erkennbar sind,
+
+c) austretende allgemein wassergefährdende Stoffe nach § 3 Absatz 2 Satz 1 Nummer 1 bis 5 schnell und zuverlässig erkannt werden und
+
+d) bei einer Betriebsstörung anfallende Gemische, die ausgetretene wassergefährdende Stoffe enthalten können, ordnungsgemäß und schadlos verwertet oder beseitigt werden.
 
 2.3 JGS-Anlagen müssen flüssigkeitsundurchlässig, standsicher und gegen die zu erwartenden mechanischen, thermischen und chemischen Einflüsse widerstandsfähig sein.
 
@@ -1464,7 +2080,11 @@ Der Bundesrat hat zugestimmt.
 
 5 Abfülleinrichtungen
 
-5.1 Wer eine JGS-Anlage befüllt oder entleert, hat a)diesen Vorgang zu überwachen und sich vor Beginn der Arbeiten von dem ordnungsgemäßen Zustand der dafür erforderlichen Sicherheitseinrichtungen zu überzeugen undb)die zulässigen Belastungsgrenzen der Anlage und der Sicherheitseinrichtungen beim Befüllen und beim Entleeren einzuhalten. diesen Vorgang zu überwachen und sich vor Beginn der Arbeiten von dem ordnungsgemäßen Zustand der dafür erforderlichen Sicherheitseinrichtungen zu überzeugen und die zulässigen Belastungsgrenzen der Anlage und der Sicherheitseinrichtungen beim Befüllen und beim Entleeren einzuhalten.
+5.1 Wer eine JGS-Anlage befüllt oder entleert, hat
+
+a) diesen Vorgang zu überwachen und sich vor Beginn der Arbeiten von dem ordnungsgemäßen Zustand der dafür erforderlichen Sicherheitseinrichtungen zu überzeugen und
+
+b) die zulässigen Belastungsgrenzen der Anlage und der Sicherheitseinrichtungen beim Befüllen und beim Entleeren einzuhalten.
 
 5.2 Es ist sicherzustellen, dass das beim Abfüllen durch allgemein wassergefährdende Stoffe verunreinigte Niederschlagswasser vollständig aufgefangen und ordnungsgemäß als Abwasser beseitigt oder als Abfall verwertet wird, soweit keine Verwendung entsprechend der guten fachlichen Praxis der Düngung möglich ist.
 
@@ -1478,17 +2098,67 @@ Der Bundesrat hat zugestimmt.
 
 6.4 Betreiber haben nach Nummer 6.1 anzeigepflichtige Anlagen einschließlich der Rohrleitungen vor Inbetriebnahme und auf Anordnung der zuständigen Behörde durch einen Sachverständigen auf ihre Dichtheit und Funktionsfähigkeit prüfen zu lassen. Betreiber haben Erdbecken alle fünf Jahre, in Wasserschutzgebieten alle 30 Monate, durch einen Sachverständigen prüfen zu lassen.
 
-6.5 Der Sachverständige hat der zuständigen Behörde über das Ergebnis jeder von ihm durchgeführten Prüfung nach Nummer 6.4 innerhalb von vier Wochen nach Durchführung der Prüfung einen Prüfbericht vorzulegen. Er hat die Anlage auf Grund des Ergebnisses der Prüfungen in eine der folgenden Klassen einzustufen: a)ohne Mangel,b)mit geringfügigem Mangel,c)mit erheblichem Mangel oderd)mit gefährlichem Mangel.Über gefährliche Mängel hat der Sachverständige die zuständige Behörde unverzüglich zu unterrichten. ohne Mangel, mit geringfügigem Mangel, mit erheblichem Mangel oder mit gefährlichem Mangel.
+6.5 Der Sachverständige hat der zuständigen Behörde über das Ergebnis jeder von ihm durchgeführten Prüfung nach Nummer 6.4 innerhalb von vier Wochen nach Durchführung der Prüfung einen Prüfbericht vorzulegen. Er hat die Anlage auf Grund des Ergebnisses der Prüfungen in eine der folgenden Klassen einzustufen:
 
-6.6 Der Prüfbericht nach Nummer 6.5 muss Angaben zu Folgendem enthalten: a)zum Betreiber,b)zum Standort,c)zur Anlagenidentifikation,d)zur Anlagenzuordnung,e)zu behördlichen Zulassungen,f)zum Sachverständigen und zu der Sachverständigenorganisation, die ihn bestellt hat,g)zu Art und Umfang der Prüfung,h)dazu, ob die Prüfung der gesamten Anlage abgeschlossen ist oder welche Anlagenteile noch nicht geprüft wurden,i)zu Art und Umfang der festgestellten Mängel,j)zu Datum und Ergebnis der Prüfung undk)zu erforderlichen Maßnahmen und zu einem Vorschlag für eine angemessene Frist für ihre Umsetzung. zum Betreiber, zum Standort, zur Anlagenidentifikation, zur Anlagenzuordnung, zu behördlichen Zulassungen, zum Sachverständigen und zu der Sachverständigenorganisation, die ihn bestellt hat, zu Art und Umfang der Prüfung, dazu, ob die Prüfung der gesamten Anlage abgeschlossen ist oder welche Anlagenteile noch nicht geprüft wurden, zu Art und Umfang der festgestellten Mängel, zu Datum und Ergebnis der Prüfung und zu erforderlichen Maßnahmen und zu einem Vorschlag für eine angemessene Frist für ihre Umsetzung.
+a) ohne Mangel,
+
+b) mit geringfügigem Mangel,
+
+c) mit erheblichem Mangel oder
+
+d) mit gefährlichem Mangel.
+
+Über gefährliche Mängel hat der Sachverständige die zuständige Behörde unverzüglich zu unterrichten.
+
+6.6 Der Prüfbericht nach Nummer 6.5 muss Angaben zu Folgendem enthalten:
+
+a) zum Betreiber,
+
+b) zum Standort,
+
+c) zur Anlagenidentifikation,
+
+d) zur Anlagenzuordnung,
+
+e) zu behördlichen Zulassungen,
+
+f) zum Sachverständigen und zu der Sachverständigenorganisation, die ihn bestellt hat,
+
+g) zu Art und Umfang der Prüfung,
+
+h) dazu, ob die Prüfung der gesamten Anlage abgeschlossen ist oder welche Anlagenteile noch nicht geprüft wurden,
+
+i) zu Art und Umfang der festgestellten Mängel,
+
+j) zu Datum und Ergebnis der Prüfung und
+
+k) zu erforderlichen Maßnahmen und zu einem Vorschlag für eine angemessene Frist für ihre Umsetzung.
 
 6.7 Der Betreiber hat die bei Prüfungen nach Nummer 6.4 festgestellten geringfügigen Mängel innerhalb von sechs Monaten nach Feststellung und, soweit nach Nummer 2.4 erforderlich, durch einen Fachbetrieb nach § 62 zu beseitigen. Erhebliche und gefährliche Mängel hat der Betreiber unverzüglich zu beseitigen. Die Beseitigung erheblicher Mängel bedarf der Nachprüfung durch einen Sachverständigen. Stellt der Sachverständige einen gefährlichen Mangel fest, hat der Betreiber die Anlage unverzüglich außer Betrieb zu nehmen und, soweit dies nach Feststellung des Sachverständigen erforderlich ist, zu entleeren. Die Anlage darf erst wieder in Betrieb genommen werden, wenn der zuständigen Behörde eine Bestätigung des Sachverständigen über die erfolgreiche Beseitigung der festgestellten Mängel vorliegt.
 
 7 Bestehende Anlagen
 
-7.1 Für JGS-Anlagen, die am 1. August 2017 bereits errichtet sind (bestehende Anlagen), gelten ab diesem Datum a)§ 24 Absatz 1 und 2 sowie die Nummern 5.1 und 6.1 bis 6.3,b)die Nummern 6.4 bis 6.7 mit der Maßgabe, dass die zuständige Behörde die Prüfung der dort genannten Anlagen und Erdbecken durch einen Sachverständigen nur dann anordnen kann, wenn der Verdacht erheblicher oder gefährlicher Mängel vorliegt undc)die Nummern 1 bis 4 und 5.2, soweit sie Anforderungen beinhalten, die den Anforderungen entsprechen, die nach den jeweiligen landesrechtlichen Vorschriften am 31. Juli 2017 zu beachten waren.Im Übrigen gelten für bestehende Anlagen, die vor dem 1. August 2017 bereits nach den jeweils geltenden landesrechtlichen Vorschriften prüfpflichtig waren, diese Prüfpflichten auch weiterhin. § 24 Absatz 1 und 2 sowie die Nummern 5.1 und 6.1 bis 6.3, die Nummern 6.4 bis 6.7 mit der Maßgabe, dass die zuständige Behörde die Prüfung der dort genannten Anlagen und Erdbecken durch einen Sachverständigen nur dann anordnen kann, wenn der Verdacht erheblicher oder gefährlicher Mängel vorliegt und die Nummern 1 bis 4 und 5.2, soweit sie Anforderungen beinhalten, die den Anforderungen entsprechen, die nach den jeweiligen landesrechtlichen Vorschriften am 31. Juli 2017 zu beachten waren.
+7.1 Für JGS-Anlagen, die am 1. August 2017 bereits errichtet sind (bestehende Anlagen), gelten ab diesem Datum
 
-7.2 Bei bestehenden Anlagen mit einem Volumen von mehr als 1 500 Kubikmetern, die den Anforderungen nach den Nummern 2 bis 4 und 5.2 nicht entsprechen, kann die zuständige Behörde technische oder organisatorische Anpassungsmaßnahmen anordnen, a)mit denen diese Abweichungen behoben werden,b)die für diese Abweichungen in technischen Regeln für bestehende Anlagen vorgesehen sind oderc)mit denen eine Gleichwertigkeit zu den in den Nummern 2 bis 4 und 5.2 bezeichneten Anforderungen erreicht wird.In den Fällen des Satzes 1 Buchstabe b und c sind die Anforderungen des § 62 Absatz 1 des Wasserhaushaltsgesetzes zu beachten. mit denen diese Abweichungen behoben werden, die für diese Abweichungen in technischen Regeln für bestehende Anlagen vorgesehen sind oder mit denen eine Gleichwertigkeit zu den in den Nummern 2 bis 4 und 5.2 bezeichneten Anforderungen erreicht wird. Davon unberührt bleibt für alle bestehenden Anlagen die Anordnungsbefugnis nach § 100 Absatz 1 Satz 2 des Wasserhaushaltsgesetzes.
+a) § 24 Absatz 1 und 2 sowie die Nummern 5.1 und 6.1 bis 6.3,
+
+b) die Nummern 6.4 bis 6.7 mit der Maßgabe, dass die zuständige Behörde die Prüfung der dort genannten Anlagen und Erdbecken durch einen Sachverständigen nur dann anordnen kann, wenn der Verdacht erheblicher oder gefährlicher Mängel vorliegt und
+
+c) die Nummern 1 bis 4 und 5.2, soweit sie Anforderungen beinhalten, die den Anforderungen entsprechen, die nach den jeweiligen landesrechtlichen Vorschriften am 31. Juli 2017 zu beachten waren.
+
+Im Übrigen gelten für bestehende Anlagen, die vor dem 1. August 2017 bereits nach den jeweils geltenden landesrechtlichen Vorschriften prüfpflichtig waren, diese Prüfpflichten auch weiterhin.
+
+7.2 Bei bestehenden Anlagen mit einem Volumen von mehr als 1 500 Kubikmetern, die den Anforderungen nach den Nummern 2 bis 4 und 5.2 nicht entsprechen, kann die zuständige Behörde technische oder organisatorische Anpassungsmaßnahmen anordnen,
+
+a) mit denen diese Abweichungen behoben werden,
+
+b) die für diese Abweichungen in technischen Regeln für bestehende Anlagen vorgesehen sind oder
+
+c) mit denen eine Gleichwertigkeit zu den in den Nummern 2 bis 4 und 5.2 bezeichneten Anforderungen erreicht wird.
+
+In den Fällen des Satzes 1 Buchstabe b und c sind die Anforderungen des § 62 Absatz 1 des Wasserhaushaltsgesetzes zu beachten.
+
+Davon unberührt bleibt für alle bestehenden Anlagen die Anordnungsbefugnis nach § 100 Absatz 1 Satz 2 des Wasserhaushaltsgesetzes.
 
 7.3 Bei bestehenden Anlagen mit einem Volumen von mehr als 1 500 Kubikmetern, bei denen eine Nachrüstung mit einem Leckageerkennungssystem aus technischen Gründen nicht möglich oder nur mit unverhältnismäßigem Aufwand zu erreichen ist, ist die Dichtheit der Anlage durch geeignete technische und organisatorische Maßnahmen nachzuweisen.
 
@@ -1500,8 +2170,16 @@ Der Bundesrat hat zugestimmt.
 
 8.1 Im Fassungsbereich und in der engeren Zone von Schutzgebieten dürfen keine JGS-Anlagen errichtet und betrieben werden. In der weiteren Zone von Schutzgebieten dürfen einwandige JGS-Lageranlagen für flüssige allgemein wassergefährdende Stoffe nur mit einem Leckageerkennungssystem errichtet und betrieben werden.
 
-8.2 In festgesetzten und vorläufig gesicherten Überschwemmungsgebieten dürfen JGS-Anlagen nur errichtet und betrieben werden, wenn a)sie nicht aufschwimmen oder anderweitig durch Hochwasser beschädigt werden können undb)wassergefährdende Stoffe durch Hochwasser nicht abgeschwemmt werden, nicht freigesetzt werden und nicht auf eine andere Weise in ein Gewässer gelangen können. sie nicht aufschwimmen oder anderweitig durch Hochwasser beschädigt werden können und wassergefährdende Stoffe durch Hochwasser nicht abgeschwemmt werden, nicht freigesetzt werden und nicht auf eine andere Weise in ein Gewässer gelangen können.
+8.2 In festgesetzten und vorläufig gesicherten Überschwemmungsgebieten dürfen JGS-Anlagen nur errichtet und betrieben werden, wenn
 
-8.3 Die zuständige Behörde kann eine Befreiung von den Anforderungen nach den Nummern 8.1 und 8.2 erteilen, wenn a)das Wohl der Allgemeinheit dies erfordert oder das Verbot zu einer unzumutbaren Härte führen würde undb)wenn der Schutzzweck des Schutzgebietes nicht beeinträchtigt wird. das Wohl der Allgemeinheit dies erfordert oder das Verbot zu einer unzumutbaren Härte führen würde und wenn der Schutzzweck des Schutzgebietes nicht beeinträchtigt wird.
+a) sie nicht aufschwimmen oder anderweitig durch Hochwasser beschädigt werden können und
+
+b) wassergefährdende Stoffe durch Hochwasser nicht abgeschwemmt werden, nicht freigesetzt werden und nicht auf eine andere Weise in ein Gewässer gelangen können.
+
+8.3 Die zuständige Behörde kann eine Befreiung von den Anforderungen nach den Nummern 8.1 und 8.2 erteilen, wenn
+
+a) das Wohl der Allgemeinheit dies erfordert oder das Verbot zu einer unzumutbaren Härte führen würde und
+
+b) wenn der Schutzzweck des Schutzgebietes nicht beeinträchtigt wird.
 
 8.4 Weiter gehende Vorschriften in landesrechtlichen Verordnungen zur Festsetzung von Schutzgebieten bleiben unberührt.

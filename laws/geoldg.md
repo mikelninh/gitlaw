@@ -2,7 +2,7 @@
 
 **Abkürzung:** GeolDG
 **Ausfertigungsdatum:** 2020-06-19
-**Stand:** Ersetzt G 750-1 v. 4.12.1934 I 1223 (LagerstG) und V 750-1-1 v. 14.12.1934 I 1261 (LagerstGDV)
+**Hinweis:** Ersetzt G 750-1 v. 4.12.1934 I 1223 (LagerstG) und V 750-1-1 v. 14.12.1934 I 1261 (LagerstGDV)
 
 ---
 
@@ -36,7 +36,15 @@ Dieses Gesetz regelt die staatliche geologische Landesaufnahme, die Übermittlun
 
 3. die Übermittlung der bei geologischen Untersuchungen gewonnenen geologischen Daten an die zuständige Behörde,
 
-4. die Sicherung geologischer Daten, die a)auf Grund der Nummern 1 bis 3 von der zuständigen Behörde gewonnen oder dieser übermittelt werden,b)bis zum 30. Juni 2020 auf Grund des Lagerstättengesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 750-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 22 des Gesetzes vom 10. November 2001 (BGBl. I S. 2992) geändert worden ist, oder auf Grund anderer Rechtsvorschriften von der zuständigen Behörde gewonnen oder dieser übermittelt worden sind,c)auf Grund des Beitritts der Deutschen Demokratischen Republik zur Bundesrepublik Deutschland am 3. Oktober 1990 von der zuständigen Behörde übernommen worden sind oderd)inhaberlos nach § 25 Absatz 1 sind, auf Grund der Nummern 1 bis 3 von der zuständigen Behörde gewonnen oder dieser übermittelt werden, bis zum 30. Juni 2020 auf Grund des Lagerstättengesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 750-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 22 des Gesetzes vom 10. November 2001 (BGBl. I S. 2992) geändert worden ist, oder auf Grund anderer Rechtsvorschriften von der zuständigen Behörde gewonnen oder dieser übermittelt worden sind, auf Grund des Beitritts der Deutschen Demokratischen Republik zur Bundesrepublik Deutschland am 3. Oktober 1990 von der zuständigen Behörde übernommen worden sind oder inhaberlos nach § 25 Absatz 1 sind,
+4. die Sicherung geologischer Daten, die
+
+a) auf Grund der Nummern 1 bis 3 von der zuständigen Behörde gewonnen oder dieser übermittelt werden,
+
+b) bis zum 30. Juni 2020 auf Grund des Lagerstättengesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 750-1, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 22 des Gesetzes vom 10. November 2001 (BGBl. I S. 2992) geändert worden ist, oder auf Grund anderer Rechtsvorschriften von der zuständigen Behörde gewonnen oder dieser übermittelt worden sind,
+
+c) auf Grund des Beitritts der Deutschen Demokratischen Republik zur Bundesrepublik Deutschland am 3. Oktober 1990 von der zuständigen Behörde übernommen worden sind oder
+
+d) inhaberlos nach § 25 Absatz 1 sind,
 
 5. die öffentliche Bereitstellung gesicherter geologischer Daten nach Nummer 4,
 
@@ -81,6 +89,8 @@ Dieses Gesetz regelt die staatliche geologische Landesaufnahme, die Übermittlun
 3. auf Grund des Beitritts der Deutschen Demokratischen Republik zur Bundesrepublik Deutschland am 3. Oktober 1990 von der zuständigen Behörde übernommen worden sind oder
 
 4. inhaberlos nach § 25 Absatz 1 sind.
+
+Nichtstaatliche geologische Daten sind geologische Daten, die nicht von Satz 1 erfasst sind. Sofern eine natürliche oder juristische Person eine Aufgabe nach Satz 1 Nummer 2 im Wettbewerb mit privaten Anbietern am Markt erfüllt, sind für die öffentliche Bereitstellung der geologischen Daten, die von dieser Person gewonnen worden sind, die Regelungen für nichtstaatliche Daten anzuwenden. Im Übrigen bleiben die Vorschriften dieses Gesetzes unberührt.
 
 (5) Datensicherung im Sinne dieses Gesetzes ist die Erfassung, Bearbeitung, Systematisierung, Digitalisierung und Archivierung geologischer Daten zum Zweck des dauerhaften Erhalts und der dauerhaften Verfügbarkeit, Lesbarkeit und Verständlichkeit dieser Daten.
 
@@ -128,6 +138,8 @@ Auf die Ausführung dieses Gesetzes und der auf Grund des § 38 Absatz 1 erlasse
 
 2. der Grundstückseigentümer schriftlich oder elektronisch bestätigt hat, dass die Wiederherstellung für ihn nicht von Interesse ist.
 
+Die zuständige Behörde stellt abweichend von Satz 1 einen anderen Zustand her, soweit überwiegende öffentliche Interessen dies erfordern.
+
 (2) Der Eigentümer oder der sonstige Nutzungsberechtigte eines durch die Untersuchung unmittelbar oder mittelbar beeinträchtigten Grundstücks haben Anspruch auf einen angemessenen Ausgleich der Vermögensnachteile, die durch eine geologische Untersuchung nach § 6 Absatz 1 oder Absatz 2 entstanden sind, wenn
 
 1. der Vermögensnachteil durch die Wiederherstellung des Ausgangszustands oder durch eine davon abweichende Wiederherstellung nicht oder nicht ausreichend ausgeglichen worden ist,
@@ -135,6 +147,8 @@ Auf die Ausführung dieses Gesetzes und der auf Grund des § 38 Absatz 1 erlasse
 2. die Wiederherstellung des Ausgangszustands ganz oder teilweise unmöglich oder unzumutbar ist oder
 
 3. der Ausgangszustand wegen überwiegender öffentlicher Interessen nicht wiederhergestellt worden ist.
+
+Der Ausgleich wird in Geld gewährt. Auf die Verjährung sind die Vorschriften des Bürgerlichen Gesetzbuchs anzuwenden. Der Ausgleichsanspruch unterliegt der regelmäßigen Verjährung nach § 195 des Bürgerlichen Gesetzbuchs. Der Ausgleichsanspruch besteht nicht, wenn der Grundstückseigentümer schriftlich oder elektronisch bestätigt hat, dass die Wiederherstellung für ihn nicht von Interesse ist. Weitergehende Ersatzansprüche bleiben unberührt.
 
 (3) Der Grundstückseigentümer und der sonstige Nutzungsberechtigte haften gegenüber Dritten nicht für Schäden oder sonstige Nachteile, die durch geologische Untersuchungen nach § 6 Absatz 1 oder Absatz 2 entstanden sind.
 
@@ -156,21 +170,41 @@ Spätestens zwei Wochen vor Beginn einer geologischen Untersuchung haben die nac
 
 6. bei Neubearbeitungen öffentlich bereitgestellter Fachdaten und Bewertungsdaten: die Nachweisdaten, aus denen die Fachdaten und Bewertungsdaten, die in die geologische Untersuchung einbezogen werden, abgelesen werden können.
 
+Die Anzeige- und Übermittlungspflicht nach den Sätzen 1 und 2 wird auch durch die Übermittlung einer Anzeige oder eines Antrags an die zuständige Behörde erfüllt, wenn die Anzeige oder der Antrag auf Grund anderer Gesetze erstellt worden ist und soweit die Angaben nach Satz 2 darin enthalten sind. Die für ein Vorhaben geplanten geologischen Untersuchungen und die hierfür erforderlichen Daten können im Rahmen einer Anzeige oder eines Antrags angezeigt und übermittelt werden. Für die Anzeige- und Übermittlungspflicht während des laufenden Betriebs ist § 15 Absatz 2 entsprechend anzuwenden.
+
 ### § 9 — Übermittlung von Fachdaten geologischer Untersuchungen an die zuständige Behörde
 
 (1) Spätestens drei Monate nach dem Abschluss der geologischen Untersuchung haben die nach § 14 Satz 1 Nummer 1, 2 und 3 verpflichteten Personen die folgenden Fachdaten, sofern sie bei der geologischen Untersuchung gewonnen wurden und unbeschadet der für die Untersuchung einschlägigen Vorschriften anderer Gesetze, unaufgefordert an die zuständige Behörde zu übermitteln:
 
-1. bei flächenhaft durchgeführten geologischen Untersuchungen mittels Messungen: a)die Darstellung des Untersuchungsgebiets, die endgültige Lage der Mess- und Probenahmepunkte, die tatsächlich vorgenommenen Messungen und die verwendeten Messmethoden,b)die Messdaten sowiec)die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Messdaten einschließlich der Dokumentation der angewandten Aufbereitungsschritte, die Darstellung des Untersuchungsgebiets, die endgültige Lage der Mess- und Probenahmepunkte, die tatsächlich vorgenommenen Messungen und die verwendeten Messmethoden, die Messdaten sowie die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Messdaten einschließlich der Dokumentation der angewandten Aufbereitungsschritte,
+1. bei flächenhaft durchgeführten geologischen Untersuchungen mittels Messungen:
+
+a) die Darstellung des Untersuchungsgebiets, die endgültige Lage der Mess- und Probenahmepunkte, die tatsächlich vorgenommenen Messungen und die verwendeten Messmethoden,
+
+b) die Messdaten sowie
+
+c) die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Messdaten einschließlich der Dokumentation der angewandten Aufbereitungsschritte,
 
 2. die Beschreibungen von Aufschlüssen, Schürfen und Bergbauhalden, zum Beispiel in Form von lithologischen und gegebenenfalls stratigraphischen Profilen,
 
-3. bei geologischen Untersuchungen mittels Bohrung: a)eine Darstellung und Beschreibung der Lage und des Verlaufs der Bohrung, die Angaben zum Bohrkern oder zu Bohrproben sowie das Schichtenverzeichnis der Bohrung,b)die Methoden und Ergebnisse der durchgeführten Bohrlochmessungen oder ähnlicher Verfahren sowie die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Bohrlochmessungen einschließlich der Dokumentation der angewandten Aufbereitungsschritte,c)eine Beschreibung aller Probenahmen nach Lage und Art der Probe und der jeweiligen Probenmenge sowie den Aufbewahrungsort und die beabsichtigte Aufbewahrungsdauer der Proben,d)die Ergebnisse von Pumpversuchen und anderen hydraulischen Tests,e)die Angaben zum Bohrverfahren, zur gesamten Bohrtechnik sowie zum Ausbau und zur Verfüllung des Bohrloches, eine Darstellung und Beschreibung der Lage und des Verlaufs der Bohrung, die Angaben zum Bohrkern oder zu Bohrproben sowie das Schichtenverzeichnis der Bohrung, die Methoden und Ergebnisse der durchgeführten Bohrlochmessungen oder ähnlicher Verfahren sowie die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Bohrlochmessungen einschließlich der Dokumentation der angewandten Aufbereitungsschritte, eine Beschreibung aller Probenahmen nach Lage und Art der Probe und der jeweiligen Probenmenge sowie den Aufbewahrungsort und die beabsichtigte Aufbewahrungsdauer der Proben, die Ergebnisse von Pumpversuchen und anderen hydraulischen Tests, die Angaben zum Bohrverfahren, zur gesamten Bohrtechnik sowie zum Ausbau und zur Verfüllung des Bohrloches,
+3. bei geologischen Untersuchungen mittels Bohrung:
+
+a) eine Darstellung und Beschreibung der Lage und des Verlaufs der Bohrung, die Angaben zum Bohrkern oder zu Bohrproben sowie das Schichtenverzeichnis der Bohrung,
+
+b) die Methoden und Ergebnisse der durchgeführten Bohrlochmessungen oder ähnlicher Verfahren sowie die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Bohrlochmessungen einschließlich der Dokumentation der angewandten Aufbereitungsschritte,
+
+c) eine Beschreibung aller Probenahmen nach Lage und Art der Probe und der jeweiligen Probenmenge sowie den Aufbewahrungsort und die beabsichtigte Aufbewahrungsdauer der Proben,
+
+d) die Ergebnisse von Pumpversuchen und anderen hydraulischen Tests,
+
+e) die Angaben zum Bohrverfahren, zur gesamten Bohrtechnik sowie zum Ausbau und zur Verfüllung des Bohrloches,
 
 4. die Art, die Menge, die Koordinaten und die Teufenangaben des aus der geologischen Untersuchung hervorgegangenen Probenmaterials,
 
 5. die Ergebnisse aller Test- und Laboranalysen der aus der geologischen Untersuchung stammenden Materialien wie Gesteins-, Flüssigkeits- und Gasproben mit Ausnahme derjenigen Ergebnisse von Test- und Laboranalysen, die über die Qualität und Menge des Bodenschatzes, auf den die Untersuchung gerichtet ist, Aufschluss geben,
 
 6. bei Neubearbeitungen öffentlich bereitgestellter geologischer Daten: die mit am Markt verfügbaren technischen Mitteln in vergleichbare und bewertungsfähige Daten aufbereiteten Daten.
+
+Bohrkerne sowie Bohr-, Gesteins- und Bodenproben sind von den in § 14 Satz 1 Nummer 1 und 2 verpflichteten Personen mit der Lage, der Teufe und dem Zeitpunkt ihrer Entnahme zu kennzeichnen. Auf Verlangen der zuständigen Behörde ist ihr Zugang zu vorhandenen Bohrkernen sowie Bohr-, Gesteins- und Bodenproben entsprechend § 6 Absatz 3 zu gewähren und ist ihr im Einvernehmen mit einer nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Person ein geringfügiger Anteil vorhandener Bohrkerne und Bohr-, Gesteins- und Bodenproben zu übergeben.
 
 (2) Die zuständige Behörde kann festlegen, dass die nach Absatz 1 Satz 1 zu übermittelnden Daten im Rahmen einer schriftlichen Dokumentation der geologischen Untersuchung zu übermitteln sind. Satz 1 ist nicht für kleine und mittlere Unternehmen anzuwenden.
 
@@ -188,6 +222,8 @@ Spätestens zwei Wochen vor Beginn einer geologischen Untersuchung haben die nac
 
 4. die Daten zu sonstigen Nutzungspotenzialen des Untersuchungsgebiets.
 
+Spätestens sechs Monate nach dem Abschluss der geologischen Untersuchung haben die nach § 14 Satz 1 Nummer 1, 2 und 3 verpflichteten Behörden und Personen nach § 3 Absatz 4 Satz 1 Nummer 2 die Bewertungsdaten nach Satz 1 an die zuständige Behörde zu übermitteln.
+
 (3) Die zuständige Behörde kann festlegen, in welchen Fällen ein bewertender Abschlussbericht nach Absatz 2 Satz 1 Nummer 1 verpflichtend zu erstellen ist. Satz 1 ist nicht für kleine und mittlere Unternehmen anzuwenden.
 
 ### § 11 — Einschränkung von Anzeige- und Übermittlungspflichten; Vorhaltung geologischer Daten bei übermittlungsverpflichteten Personen; Verlängerung von Übermittlungsfristen
@@ -199,6 +235,8 @@ Spätestens zwei Wochen vor Beginn einer geologischen Untersuchung haben die nac
 1. die Vorhaltung bei einer nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Person sachlich begründet ist und
 
 2. sich die nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichtete Person schriftlich oder elektronisch dazu bereit erklärt hat, die Daten vorzuhalten und der zuständigen Behörde den im Rahmen der üblichen Betriebs- und Geschäftszeiten jederzeitigen und, soweit möglich, elektronischen Zugang zu den vorgehaltenen Daten zu gewähren.
+
+Solange die zuständige Behörde auf die Übermittlung verzichtet und die schriftliche oder elektronische Erklärung der nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Person gültig ist, ruht die Übermittlungspflicht für die Daten nach § 9 Absatz 1 Satz 1 und § 10 Absatz 1.
 
 (3) Die zuständige Behörde befreit eine nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichtete Behörde oder Person nach § 3 Absatz 4 Satz 1 Nummer 2 von den Übermittlungspflichten nach den §§ 9 und 10, wenn diese Behörde oder Person die geologischen Daten nach den §§ 18 bis 32 sowie 34 und 35 Absatz 1 öffentlich bereitstellt. Die zuständige Behörde weist nach § 22 Nummer 3 in den von ihr zu pflegenden Geodatendiensten auf die öffentliche Bereitstellung durch die von den Übermittlungspflichten nach den §§ 9 und 10 befreite Behörde oder Person nach § 3 Absatz 4 Satz 1 Nummer 2 hin.
 
@@ -214,7 +252,17 @@ Die nach § 14 Satz 1 verpflichteten Personen haben der zuständigen Behörde s�
 
 1. sämtliche Bohrkerne sowie Bohr-, Gesteins- und Bodenproben sowie
 
-2. solche geologische Daten, a)die der zuständigen Behörde nach § 3 des Lagerstättengesetzes hätten übermittelt werden müssen,b)die der zuständigen Behörde nach § 8 Satz 2, § 9 Absatz 1 Satz 1 und § 10 Absatz 1 hätten übermittelt werden müssen,c)die auf Grund einer Erklärung nach § 11 Absatz 2 bei einer nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Person verblieben sind oderd)die auf Grund einer Befreiung nach § 11 Absatz 3 bei der nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Behörde oder Person nach § 3 Absatz 4 Satz 1 Nummer 2 verblieben sind. die der zuständigen Behörde nach § 3 des Lagerstättengesetzes hätten übermittelt werden müssen, die der zuständigen Behörde nach § 8 Satz 2, § 9 Absatz 1 Satz 1 und § 10 Absatz 1 hätten übermittelt werden müssen, die auf Grund einer Erklärung nach § 11 Absatz 2 bei einer nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Person verblieben sind oder die auf Grund einer Befreiung nach § 11 Absatz 3 bei der nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Behörde oder Person nach § 3 Absatz 4 Satz 1 Nummer 2 verblieben sind.
+2. solche geologische Daten,
+
+a) die der zuständigen Behörde nach § 3 des Lagerstättengesetzes hätten übermittelt werden müssen,
+
+b) die der zuständigen Behörde nach § 8 Satz 2, § 9 Absatz 1 Satz 1 und § 10 Absatz 1 hätten übermittelt werden müssen,
+
+c) die auf Grund einer Erklärung nach § 11 Absatz 2 bei einer nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Person verblieben sind oder
+
+d) die auf Grund einer Befreiung nach § 11 Absatz 3 bei der nach § 14 Satz 1 Nummer 1, 2 oder Nummer 3 verpflichteten Behörde oder Person nach § 3 Absatz 4 Satz 1 Nummer 2 verblieben sind.
+
+Vor der Verbringung von Bohrkernen sowie Bohr-, Gesteins- und Bodenproben an einen Ort außerhalb des Geltungsbereichs dieses Gesetzes sind diese Bohrkerne sowie Bohr-, Gesteins- und Bodenproben der zuständigen Behörde nach Satz 1 anzubieten. Die zuständige Behörde entscheidet spätestens zwei Monate nach dem Angebot nach Satz 1 oder Satz 2, ob die Proben oder geologischen Daten an sie zu übermitteln sind. Proben oder geologische Daten zu potenziellen Wirtsgesteinen gemäß Standortauswahlgesetz, die nach Mitteilung durch den Vorhabenträger nach dem Standortauswahlgesetz für das Standortauswahlverfahren benötigt werden können, müssen von der zuständigen Behörde übernommen werden. Die Kosten für die Übermittlung der Proben oder geologischen Daten trägt die zuständige Behörde.
 
 ## Abschnitt 2: Anzeige- und übermittlungsverpflichtete Personen, Frist und Form für die Übermittlung
 
@@ -229,6 +277,8 @@ Zur Anzeige geologischer Untersuchungen nach § 8 Satz 1, zur Übermittlung der 
 3. der Rechtsnachfolger einer nach Nummer 1 oder Nummer 2 verpflichteten Person oder
 
 4. im Fall einer nachträglichen Übermittlung von nichtstaatlichen geologischen Fachdaten gemäß § 12: wer zum Zeitpunkt der Übermittlungsforderung Inhaber der geologischen Daten ist.
+
+Die Anzeige oder Übermittlung der Daten durch einen Mitverpflichteten befreit die übrigen Verpflichteten von der Anzeigepflicht oder der Übermittlungspflicht. Der Rechtsnachfolger einer nach Satz 1 Nummer 1 und 2 anzeige- und übermittlungspflichtigen Person haftet nicht für die Verstöße gegen dieses Gesetz durch den Rechtsvorgänger.
 
 ### § 15 — Abschluss einer geologischen Untersuchung; Beginn der Übermittlungsfrist; Einhaltung der Anzeige- und Übermittlungsfristen
 
@@ -380,6 +430,8 @@ Die zuständige Behörde hat sicherzustellen, dass geologische Daten nicht oder 
 
 4. die Durchführung eines laufenden Gerichtsverfahrens, den Anspruch einer Person auf ein faires Verfahren oder die Durchführung strafrechtlicher, ordnungswidrigkeitenrechtlicher oder disziplinarrechtlicher Ermittlungen.
 
+Geologische Daten dürfen entgegen Satz 1 öffentlich bereitgestellt werden, wenn das öffentliche Interesse an der öffentlichen Bereitstellung die nachteiligen Auswirkungen überwiegt. Die Entscheidung, ob und inwieweit die öffentliche Bereitstellung der geologischen Daten nachteilige Auswirkungen gemäß Satz 1 hat oder ob nach Satz 2 das öffentliche Interesse an der Bereitstellung überwiegt, trifft die zuständige Behörde im Benehmen mit derjenigen Behörde oder Person nach § 3 Absatz 4 Satz 1 Nummer 2, deren Aufgabenbereich durch die geologischen Daten nach den Sätzen 1 und 2 betroffen ist.
+
 ### § 32 — Schutz sonstiger Belange bei verbundenen Daten
 
 (1) Abgesehen von den nach diesem Gesetz oder auf Grund dieses Gesetzes öffentlich bereitzustellenden geologischen Daten dürfen die folgenden mit diesen verbundenen weiteren Daten nicht öffentlich bereitgestellt werden:
@@ -391,6 +443,8 @@ Die zuständige Behörde hat sicherzustellen, dass geologische Daten nicht oder 
 3. Daten, soweit der Schutz geistigen Eigentums entgegensteht, sowie
 
 4. Informationen, die dem Steuergeheimnis oder dem Statistikgeheimnis unterliegen.
+
+Die Daten werden entgegen Satz 1 öffentlich bereitgestellt, wenn das öffentliche Interesse an der öffentlichen Bereitstellung überwiegt. Die Entscheidung, welche Daten als verbundene Daten gemäß Satz 1 nicht bereitgestellt werden oder ob nach Satz 2 das öffentliche Interesse an der Bereitstellung der verbundenen Daten überwiegt, trifft die zuständige Behörde.
 
 (2) Bei Vorliegen eines öffentlichen Interesses an der öffentlichen Bereitstellung ist der Schutz von Eigennamen der mit der geologischen Untersuchung beauftragten Personen bei geologischen Daten in analoger Form in der Regel nachrangig, wenn die Unkenntlichmachung des Namens für die mit der Untersuchung beauftragten Personen wegen Zeitablaufs voraussichtlich nicht mehr von Interesse ist.
 
@@ -424,6 +478,8 @@ Die zuständige Behörde hat sicherzustellen, dass geologische Daten nicht oder 
 
 2. nachgeforderte nichtstaatliche Fachdaten nach § 12 entgegen § 28 öffentlich bereitgestellt werden.
 
+Für Verfahren nach den §§ 14 bis 20 des Standortauswahlgesetzes ist in der Regel davon auszugehen, dass die Gründe des Allgemeinwohls für die öffentliche Bereitstellung überwiegen. Bei der Abwägung berücksichtigt die Behörde oder Person nach § 35 Absatz 1 die Erkenntnisse aus der Anhörung nach § 34 Absatz 3.
+
 (2) Die für die Erfüllung einer öffentlichen Aufgabe des Bundes oder der Länder, insbesondere zu einem der in § 1 genannten Zwecke, zuständige Behörde oder Person nach § 33 Absatz 1 kann entscheiden, dass nichtstaatliche Bewertungsdaten nach § 10 entgegen § 28 oder entgegen § 29 Absatz 3 in Verbindung mit § 28 öffentlich bereitgestellt werden, wenn die öffentliche Bereitstellung für die Aufgabenerfüllung erforderlich ist und
 
 1. der Bergbaubetrieb oder das Vorhaben zur Gewinnung von Bodenschätzen oder zur Nutzung des geologischen Untergrunds, das auf Grund anderer Vorschriften genehmigt oder angezeigt worden ist, tatsächlich eingestellt worden ist und das öffentliche Interesse an der öffentlichen Bereitstellung gegenüber dem privatrechtlichen Interesse an der Geheimhaltung überwiegt,
@@ -431,6 +487,8 @@ Die zuständige Behörde hat sicherzustellen, dass geologische Daten nicht oder 
 2. nach dem Ablauf von 15 Jahren nach der Übermittlung von Bewertungsdaten kein Bergbaubetrieb auf Grund des Bundesberggesetzes oder kein anderweitiges Vorhaben zur Gewinnung von Bodenschätzen oder zur Nutzung des geologischen Untergrunds errichtet und betrieben wurde und das öffentliche Interesse an der Bereitstellung gegenüber dem privatrechtlichen Interesse an der Geheimhaltung überwiegt oder
 
 3. die Gründe des Allgemeinwohls für die öffentliche Bereitstellung aus anderen Gründen gegenüber dem privatrechtlichen Interesse an der Geheimhaltung wesentlich überwiegen.
+
+Für Verfahren nach den §§ 14 bis 20 des Standortauswahlgesetzes ist in der Regel davon auszugehen, dass die Gründe des Allgemeinwohls für die öffentliche Bereitstellung wesentlich überwiegen. Nach Ablauf von 30 Jahren nach deren Übermittlung werden nichtstaatliche Bewertungsdaten öffentlich bereitgestellt, wenn sie für das Standortauswahlverfahren benötigt werden und entscheidungserheblich sind und ein Bergbaubetrieb auf Grund des Bundesberggesetzes oder ein anderweitiges Vorhaben zur Gewinnung von Bodenschätzen oder zur Nutzung des geologischen Untergrunds zum Zeitpunkt der öffentlichen Bereitstellung nicht im Antragsverfahren ist, keine Genehmigung hat, nicht betrieben wird oder eingestellt worden ist und keine überwiegenden Investitionsinteressen entgegenstehen. Bei der Abwägung nach Satz 1 und 2 sowie der Entscheidung über die Erforderlichkeit nichtstaatlicher Bewertungsdaten für das Standortauswahlverfahren nach Satz 3 berücksichtigt die Behörde oder Person nach § 35 Absatz 1 die Erkenntnisse aus der Anhörung nach § 34 Absatz 3.
 
 (3) Vor der Entscheidung über die öffentliche Bereitstellung nach den Absätzen 1, 2 oder § 35 Absatz 1 sind die betroffenen, nach § 14 Satz 1 verpflichteten Personen anzuhören. Die Entscheidung nach den Absätzen 1 und 2 oder § 35 Absatz 1 ist der Person nach § 14 Satz 1, die angehört wurde, sechs Wochen vor der öffentlichen Bereitstellung zuzustellen. Dabei ist die Erforderlichkeit der öffentlichen Bereitstellung für die Aufgabenerfüllung schriftlich oder elektronisch darzulegen. Die nach § 37 zuständige Behörde ist über die öffentliche Bereitstellung nach den Absätzen 1 und 2 oder § 35 Absatz 1 zu informieren; sie unterstützt die Behörde oder Person nach § 33 Absatz 1 bei der Ermittlung der nach Satz 1 anzuhörenden Personen, soweit ihr diese bekannt sind.
 
@@ -463,6 +521,8 @@ Die zuständige Behörde kann im Einzelfall Anordnungen treffen, die zur Durchf�
 1. § 13 Absatz 1 des Umweltinformationsgesetzes in der jeweils geltenden Fassung oder
 
 2. Bestimmungen der Länder, die inhaltsgleich zu Nummer 1 sind,
+
+entsprechend anzuwenden.
 
 (3) Die für den Vollzug dieses Gesetzes im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels zuständige Behörde ist die Bundesanstalt für Geowissenschaften und Rohstoffe.
 

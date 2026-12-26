@@ -12,6 +12,78 @@ Auf Grund des § 6 Abs. 4, § 7 Abs. 2, § 15 Abs. 7 Satz 2, § 22 Abs. 2, § 25
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |  |
+| --- | --- | --- |
+|  | Nachweis der Sachkunde |  |
+| § 1 | Umfang der Sachkunde |  |
+| § 2 | Prüfung |  |
+| § 3 | Anderweitiger Nachweis der Sachkunde |  |
+| Abschnitt 2 |  |  |
+|  | Nachweis der persönlichen Eignung |  |
+| § 4 | Gutachten über die persönliche Eignung |  |
+| Abschnitt 3 |  |  |
+|  | Schießsportordnungen; Ausschluss von Schusswaffen; Fachbeirat |  |
+| § 5 | Schießsportordnungen |  |
+| § 6 | Vom Schießsport ausgeschlossene Schusswaffen |  |
+| § 7 | Unzulässige Schießübungen im Schießsport |  |
+| § 8 | Beirat für schießsportliche Fragen |  |
+| Abschnitt 4 |  |  |
+|  | Benutzung von Schießstätten |  |
+| § 9 | Zulässige Schießübungen auf Schießstätten |  |
+| § 10 | Aufsichtspersonen; Obhut über das Schießen durch Kinder und Jugendliche |  |
+| § 11 | Aufsicht |  |
+| § 12 | (weggefallen) |  |
+| Abschnitt 5 |  |  |
+|  | Aufbewahrung von Waffen und Munition |  |
+| § 13 | Aufbewahrung von Waffen oder Munition |  |
+| § 14 | Aufbewahrung von Waffen oder Munition in Schützenhäusern, auf Schießstätten oder im gewerblichen Bereich |  |
+| Abschnitt 6 |  |  |
+|  | Vorschriften für das Waffengewerbe |  |
+|  | Unterabschnitt 1 |  |
+|  |  | Fachkunde |
+| § 15 | Umfang der Fachkunde |  |
+| § 16 | Prüfung |  |
+|  | Unterabschnitt 2 |  |
+|  |  | Ersatzdokumentation |
+| § 17 | Grundsätze für das Führen der Ersatzdokumentation |  |
+| § 17a | Vorlage und Aufbewahrung der Ersatzdokumentation |  |
+| § 18 | Führung der Ersatzdokumentation in gebundener Form |  |
+| § 19 | Führung der Ersatzdokumentation in Karteiform |  |
+| § 20 | Führung der Ersatzdokumentation in elektronischer Form |  |
+|  | Unterabschnitt 3 |  |
+|  |  | Kennzeichnung von Waffen |
+| § 21 | Kennzeichnung von Schusswaffen |  |
+| Abschnitt 7 |  |  |
+|  | Ausbildung in der Verteidigung mit Schusswaffen |  |
+| § 22 | Lehrgänge und Schießübungen |  |
+| § 23 | Zulassung zum Lehrgang |  |
+| § 24 | Verzeichnisse |  |
+| § 25 | Untersagung von Lehrgängen oder Lehrgangsteilen; Abberufung von Aufsichtspersonen oder Ausbildern |  |
+| Abschnitt 7a |  |  |
+|  | Bestimmungen in Bezug auf unbrauchbar gemachte Schusswaffen |  |
+| § 25a | Besondere Bestimmungen in Bezug auf den Umgang mit unbrauchbar gemachten Schusswaffen |  |
+| § 25b | Vernichtung unbrauchbar gemachter Schusswaffen |  |
+| § 25c | Erwerb und Besitz von unbrauchbar gemachten Schusswaffen, die nicht den Vorgaben der Verordnung (EU) 2015/2403 entsprechen |  |
+| Abschnitt 8 |  |  |
+|  | Vorschriften mit Bezug zur Europäischen Union und zu Drittstaaten |  |
+|  | Unterabschnitt 1 |  |
+|  |  | Anwendung des Gesetzes auf Bürger der Europäischen Union |
+| § 26 | Allgemeine Bestimmungen |  |
+| § 27 | Besondere Bestimmungen zur Fachkunde |  |
+|  | Unterabschnitt 2 |  |
+|  |  | Erwerb von Waffen und Munition in anderen Mitgliedstaaten; Verbringen und Mitnahme |
+| § 28 | Erlaubnisse für den Erwerb von Waffen und Munition in einem anderen Mitgliedstaat |  |
+| § 29 | Erlaubnisse zum Verbringen von Waffen und Munition |  |
+| § 30 | Erlaubnisse für die Mitnahme von Waffen und Munition nach, durch oder aus Deutschland |  |
+| § 31 | Anzeigen |  |
+| § 32 | Mitteilungen der Behörden |  |
+| § 33 | Europäischer Feuerwaffenpass |  |
+| Abschnitt 9 |  |  |
+|  | Ordnungswidrigkeiten und Schlussvorschriften |  |
+| § 34 | Ordnungswidrigkeiten |  |
+| § 35 | (weggefallen) |  |
+| § 36 | Inkrafttreten, Außerkrafttreten |  |
+
 ## Abschnitt 1: Nachweis der Sachkunde
 
 ### § 1 — Umfang der Sachkunde
@@ -44,9 +116,23 @@ Auf Grund des § 6 Abs. 4, § 7 Abs. 2, § 15 Abs. 7 Satz 2, § 22 Abs. 2, § 25
 
 (1) Die Sachkunde gilt insbesondere als nachgewiesen, wenn der Antragsteller
 
-1. a)die Jägerprüfung oder eine ihr gleichgestellte Prüfung bestanden hat oder durch eine Bescheinigung eines Ausbildungsleiters für das Schießwesen nachweist, dass er die erforderlichen Kenntnisse durch Teilnahme an einem Lehrgang für die Ablegung der Jägerprüfung erworben hat,b)die Gesellenprüfung für das Büchsenmacherhandwerk bestanden hat oder die Jägerprüfung oder eine ihr gleichgestellte Prüfung bestanden hat oder durch eine Bescheinigung eines Ausbildungsleiters für das Schießwesen nachweist, dass er die erforderlichen Kenntnisse durch Teilnahme an einem Lehrgang für die Ablegung der Jägerprüfung erworben hat, die Gesellenprüfung für das Büchsenmacherhandwerk bestanden hat oder
+1. a) die Jägerprüfung oder eine ihr gleichgestellte Prüfung bestanden hat oder durch eine Bescheinigung eines Ausbildungsleiters für das Schießwesen nachweist, dass er die erforderlichen Kenntnisse durch Teilnahme an einem Lehrgang für die Ablegung der Jägerprüfung erworben hat,
 
-2. a)seine Fachkunde nach § 22 Abs. 1 Satz 1 des Waffengesetzes nachgewiesen hat,b)mindestens drei Jahre als Vollzeitkraft im Handel mit Schusswaffen und Munition tätig gewesen ist oderc)die nach § 7 des Waffengesetzes nachzuweisenden Kenntnisse auf Grund einer anderweitigen, insbesondere behördlichen oder staatlich anerkannten Ausbildung oder als Sportschütze eines anerkannten Schießsportverbandes erworben und durch eine Bescheinigung der Behörde, des Ausbildungsträgers oder Schießsportverbandes nachgewiesen hat, seine Fachkunde nach § 22 Abs. 1 Satz 1 des Waffengesetzes nachgewiesen hat, mindestens drei Jahre als Vollzeitkraft im Handel mit Schusswaffen und Munition tätig gewesen ist oder die nach § 7 des Waffengesetzes nachzuweisenden Kenntnisse auf Grund einer anderweitigen, insbesondere behördlichen oder staatlich anerkannten Ausbildung oder als Sportschütze eines anerkannten Schießsportverbandes erworben und durch eine Bescheinigung der Behörde, des Ausbildungsträgers oder Schießsportverbandes nachgewiesen hat,
+b) die Gesellenprüfung für das Büchsenmacherhandwerk bestanden hat oder
+
+2. a) seine Fachkunde nach § 22 Abs. 1 Satz 1 des Waffengesetzes nachgewiesen hat,
+
+b) mindestens drei Jahre als Vollzeitkraft im Handel mit Schusswaffen und Munition tätig gewesen ist oder
+
+c) die nach § 7 des Waffengesetzes nachzuweisenden Kenntnisse auf Grund einer anderweitigen, insbesondere behördlichen oder staatlich anerkannten Ausbildung oder als Sportschütze eines anerkannten Schießsportverbandes erworben und durch eine Bescheinigung der Behörde, des Ausbildungsträgers oder Schießsportverbandes nachgewiesen hat,
+
+sofern die Tätigkeit nach Nummer 2 Buchstabe b oder Ausbildung nach Nummer 2 Buchstabe c ihrer Art nach geeignet war, die für den Umgang mit der beantragten Waffe oder Munition erforderliche Sachkunde zu vermitteln. Ausbildungen im Sinne der Nummer 2 Buchstabe c können auch durchgeführt werden im Rahmen von
+
+1. Ausbildungen, die mit einer zum Führen eines Luft- oder Wasserfahrzeuges berechtigenden staatlichen Prüfung abschließen,
+
+2. staatlich anerkannten Berufsausbildungen der Luft- und Seefahrt.
+
+Der Nachweis der waffenrechtlichen Sachkunde wird durch eine von der Prüfungskommission erteilte Bescheinigung oder einen Eintrag im Prüfungszeugnis oder der Fahrerlaubnis geführt.
 
 (2) Die staatliche Anerkennung von Lehrgängen zur Vermittlung der Sachkunde im Umgang mit Waffen und Munition erfolgt durch die zuständige Behörde; sie gilt für den gesamten Geltungsbereich des Waffengesetzes. Eine Anerkennung des waffenrechtlichen Teils einer zum Führen eines Luft- oder Wasserfahrzeuges berechtigenden staatlichen Prüfung soll erfolgen, wenn die theoretische Ausbildung auf der Grundlage anerkannter Grundsätze, insbesondere eines zwischen Bund, Ländern und Verbänden abgestimmten Fragenkatalogs, stattfindet und die praktische Unterweisung im Umgang mit Seenotsignalmitteln durch sachkundige Personen erfolgt.
 
@@ -74,9 +160,19 @@ Auf Grund des § 6 Abs. 4, § 7 Abs. 2, § 15 Abs. 7 Satz 2, § 22 Abs. 2, § 25
 
 (1) Derjenige,
 
-1. dem gegenüber die zuständige Behörde die Vorlage eines amts- oder fachärztlichen oder fachpsychologischen Gutachtens angeordnet hat, weil begründete Zweifel an von ihm beigebrachten Bescheinigungen oder durch Tatsachen begründete Bedenken bestehen, dass era)geschäftsunfähig oder in seiner Geschäftsfähigkeit beschränkt ist,b)abhängig von Alkohol oder anderen berauschenden Mitteln, psychisch krank oder debil ist, c)auf Grund in seiner Person liegender Umstände mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren kann oder dass die konkrete Gefahr einer Fremd- oder Selbstgefährdung besteht, oder geschäftsunfähig oder in seiner Geschäftsfähigkeit beschränkt ist, b) abhängig von Alkohol oder anderen berauschenden Mitteln, psychisch krank oder debil ist, auf Grund in seiner Person liegender Umstände mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren kann oder dass die konkrete Gefahr einer Fremd- oder Selbstgefährdung besteht, oder
+1. dem gegenüber die zuständige Behörde die Vorlage eines amts- oder fachärztlichen oder fachpsychologischen Gutachtens angeordnet hat, weil begründete Zweifel an von ihm beigebrachten Bescheinigungen oder durch Tatsachen begründete Bedenken bestehen, dass er
+
+a) geschäftsunfähig oder in seiner Geschäftsfähigkeit beschränkt ist,
+
+b)
+
+abhängig von Alkohol oder anderen berauschenden Mitteln, psychisch krank oder debil ist,
+
+c) auf Grund in seiner Person liegender Umstände mit Waffen oder Munition nicht vorsichtig oder sachgemäß umgehen oder diese Gegenstände nicht sorgfältig verwahren kann oder dass die konkrete Gefahr einer Fremd- oder Selbstgefährdung besteht, oder
 
 2. der zur Vorlage eines Gutachtens über die geistige Eignung verpflichtet ist, weil er noch nicht das 25. Lebensjahr vollendet hat und eine erlaubnispflichtige Schusswaffe, ausgenommen Schusswaffen der in § 14 Abs. 1 Satz 2 des Waffengesetzes genannten Art, erwerben und besitzen will,
+
+hat auf eigene Kosten mit der Begutachtung einen sachkundigen Gutachter zu beauftragen.
 
 (2) Die Begutachtung in den Fällen des Absatzes 1 soll von Gutachtern folgender Fachrichtungen durchgeführt werden:
 
@@ -90,6 +186,8 @@ Auf Grund des § 6 Abs. 4, § 7 Abs. 2, § 15 Abs. 7 Satz 2, § 22 Abs. 2, § 25
 
 5. Fachpsychologen der Fachrichtungen Rechtspsychologie, Verkehrspsychologie oder klinische Psychologie.
 
+Das Vorliegen der Sachkunde auf dem betreffenden Gebiet beurteilt sich nach berufsständischen Regeln.
+
 (3) In den Fällen des Absatzes 1 Nr. 1 teilt die Behörde dem Betroffenen unter Darlegung der Gründe für die Zweifel oder der die Bedenken begründenden Tatsachen hinsichtlich seiner persönlichen Eignung mit, dass er sich innerhalb einer von ihr festgelegten Frist auf seine Kosten der Untersuchung zu unterziehen und ein Gutachten beizubringen hat. Der Betroffene hat die Behörde darüber zu unterrichten, wen er mit der Untersuchung beauftragt hat. Die Behörde übersendet zur Durchführung der Untersuchung auf Verlangen des Gutachters bei Vorliegen der Einwilligung des Betroffenen die zur Begutachtung erforderlichen ihr vorliegenden Unterlagen. Der Gutachter ist verpflichtet, sich mit der Erstattung des Gutachtens von den Unterlagen zu entlasten, indem er sie der Behörde übergibt oder vernichtet.
 
 (4) Zwischen dem Gutachter und dem Betroffenen darf in den letzten fünf Jahren kein Behandlungsverhältnis bestanden haben. Der Gutachter hat in dem Gutachten zu versichern, dass der Betroffene in dem vorgenannten Zeitraum nicht in einem derartigen Behandlungsverhältnis stand oder jetzt steht. Die Sätze 1 und 2 schließen eine Konsultation des in den genannten Zeiträumen behandelnden Haus- oder Facharztes durch den Gutachter nicht aus.
@@ -100,8 +198,7 @@ Auf Grund des § 6 Abs. 4, § 7 Abs. 2, § 15 Abs. 7 Satz 2, § 22 Abs. 2, § 25
 
 (7) Dienstwaffenträger können an Stelle des in § 6 Abs. 3 des Waffengesetzes genannten Zeugnisses eine Bescheinigung ihrer Dienstbehörde vorlegen, dass eine Begutachtung ihrer geistigen Eignung durch einen sachkundigen Gutachter bereits stattgefunden hat und dass sie uneingeschränkt zum Umgang mit Dienstwaffen berechtigt sind.
 
-## Abschnitt 3: Schießsportordnungen; Ausschluss von
-Schusswaffen; Fachbeirat
+## Abschnitt 3: Schießsportordnungen; Ausschluss von Schusswaffen; Fachbeirat
 
 ### § 5 — Schießsportordnungen
 
@@ -131,7 +228,13 @@ Schusswaffen; Fachbeirat
 
 1. Kurzwaffen mit einer Lauflänge von weniger als 7,62 Zentimeter (drei Zoll) Länge;
 
-2. halbautomatische Schusswaffen, die ihrer äußeren Form nach den Anschein einer vollautomatischen Kriegswaffe hervorrufen, die Kriegswaffe im Sinne des Gesetzes über die Kontrolle von Kriegswaffen ist, wenna)die Lauflänge weniger als 40 Zentimeter beträgt,b)das Magazin sich hinter der Abzugseinheit befindet (so genannte Bul-Pup-Waffen) oderc)die Hülsenlänge der verwendeten Munition bei Langwaffen weniger als 40 Millimeter beträgt; die Lauflänge weniger als 40 Zentimeter beträgt, das Magazin sich hinter der Abzugseinheit befindet (so genannte Bul-Pup-Waffen) oder die Hülsenlänge der verwendeten Munition bei Langwaffen weniger als 40 Millimeter beträgt;
+2. halbautomatische Schusswaffen, die ihrer äußeren Form nach den Anschein einer vollautomatischen Kriegswaffe hervorrufen, die Kriegswaffe im Sinne des Gesetzes über die Kontrolle von Kriegswaffen ist, wenn
+
+a) die Lauflänge weniger als 40 Zentimeter beträgt,
+
+b) das Magazin sich hinter der Abzugseinheit befindet (so genannte Bul-Pup-Waffen) oder
+
+c) die Hülsenlänge der verwendeten Munition bei Langwaffen weniger als 40 Millimeter beträgt;
 
 3. halbautomatische Langwaffen mit einem Magazin, das eine Kapazität von mehr als zehn Patronen hat.
 
@@ -151,13 +254,19 @@ Schusswaffen; Fachbeirat
 
 3. das Schießen im deutlich erkennbaren Laufen erfolgt,
 
-4. das schnelle Reagieren auf plötzlich und überraschend auftauchende, sich bewegende Ziele gefordert wird,a)ausgenommen das Schießen auf Wurf- und auf laufende Scheiben,b)es sei denn, das Schießen erfolgt entsprechend einer vom Bundesverwaltungsamt genehmigten Sportordnung, ausgenommen das Schießen auf Wurf- und auf laufende Scheiben, es sei denn, das Schießen erfolgt entsprechend einer vom Bundesverwaltungsamt genehmigten Sportordnung,
+4. das schnelle Reagieren auf plötzlich und überraschend auftauchende, sich bewegende Ziele gefordert wird,
+
+a) ausgenommen das Schießen auf Wurf- und auf laufende Scheiben,
+
+b) es sei denn, das Schießen erfolgt entsprechend einer vom Bundesverwaltungsamt genehmigten Sportordnung,
 
 5. das Überkreuzziehen von mehr als einer Waffe (Cross Draw) gefordert wird,
 
 6. Schüsse ohne genaues Anvisieren des Ziels (Deutschüsse) abgegeben werden, ausgenommen das Schießen auf Wurfscheiben, oder
 
 7. der Ablauf der Schießübung dem Schützen vor ihrer Absolvierung nicht auf Grund zuvor festgelegter Regeln bekannt ist.
+
+Die Veranstaltung der in Satz 1 genannten Schießübungen und die Teilnahme als Sportschütze an diesen sind verboten.
 
 (2) Das Verbot von Schießübungen des kampfmäßigen Schießens (§ 15a Absatz 1 Satz 2 des Waffengesetzes) und mit verbotenen oder vom Schießsport ausgeschlossenen Schusswaffen oder Teilen von Schusswaffen (§ 6), soweit nicht eine Ausnahme nach § 6 Abs. 3 erteilt ist, bleibt unberührt.
 
@@ -197,9 +306,19 @@ Schusswaffen; Fachbeirat
 
 1. die Person, die zu schießen beabsichtigt, die Berechtigung zum Erwerb und Besitz von Schusswaffen nachweisen kann und das Schießen mit Schusswaffen dieser Art innerhalb des der Berechtigung zugrunde liegenden Bedürfnisses erfolgt,
 
-2. geschossen wirda)auf der Grundlage einer genehmigten Schießsportordnung, b)im Rahmen von Lehrgängen oder Schießübungen in der Verteidigung mit Schusswaffen (§ 22), c)zur Erlangung der Sachkunde (§ 1 Abs. 1 Nr. 3) oder d)in der jagdlichen Ausbildung, oder auf der Grundlage einer genehmigten Schießsportordnung, im Rahmen von Lehrgängen oder Schießübungen in der Verteidigung mit Schusswaffen (§ 22), zur Erlangung der Sachkunde (§ 1 Abs. 1 Nr. 3) oder in der jagdlichen Ausbildung, oder
+2. geschossen wird
+
+a) auf der Grundlage einer genehmigten Schießsportordnung,
+
+b) im Rahmen von Lehrgängen oder Schießübungen in der Verteidigung mit Schusswaffen (§ 22),
+
+c) zur Erlangung der Sachkunde (§ 1 Abs. 1 Nr. 3) oder
+
+d) in der jagdlichen Ausbildung, oder
 
 3. es sich nicht um Schusswaffen und Munition nach § 6 Abs. 1 handelt.
+
+In den Fällen des Satzes 1 Nr. 1, Nr. 2 Buchstabe c und Nr. 3 gilt § 7 Abs. 1 und 3 entsprechend; beim Schießen nach Satz 1 Nr. 2 Buchstabe a bleibt § 7 unberührt. Der Betreiber der Schießstätte hat die Einhaltung der Voraussetzungen nach den Sätzen 1 und 2 zu überwachen.
 
 (2) Die zuständige Behörde kann dem Betreiber einer Schießstätte oder im Einzelfall dem Benutzer Ausnahmen von den Beschränkungen des Absatzes 1 gestatten, soweit Belange der öffentlichen Sicherheit und Ordnung nicht entgegenstehen.
 
@@ -251,17 +370,41 @@ Schusswaffen; Fachbeirat
 
 2. zum Nachweis dessen über eine Zertifizierung durch eine akkreditierte Stelle gemäß Absatz 10 verfügt.
 
+Der in Satz 1 Nummer 1 genannten Norm gleichgestellt sind Normen eines anderen Mitgliedstaates des Übereinkommens über den Europäischen Wirtschaftsraum, die das gleiche Schutzniveau aufweisen. Die zuständige Behörde kann eine andere gleichwertige Aufbewahrung der Waffen und Munition zulassen. Vergleichbar gesicherte Räume sind als gleichwertig anzusehen. Alternative Sicherungseinrichtungen, die keine Behältnisse oder Räume sind, sind zulässig, sofern sie
+
+1. ein den jeweiligen Anforderungen mindestens gleichwertiges Schutzniveau aufweisen und
+
+2. zum Nachweis dessen über eine Zertifizierung durch eine akkreditierte Stelle gemäß Absatz 10 verfügen.
+
 (2) Wer Waffen oder Munition besitzt, hat diese ungeladen und unter Beachtung der folgenden Sicherheitsvorkehrungen und zahlenmäßigen Beschränkungen aufzubewahren:
 
 1. mindestens in einem verschlossenen Behältnis: Waffen oder Munition, deren Erwerb von der Erlaubnispflicht freigestellt ist;
 
 2. mindestens in einem Stahlblechbehältnis ohne Klassifizierung mit Schwenkriegelschloss oder einer gleichwertigen Verschlussvorrichtung oder in einem gleichwertigen Behältnis: Munition, deren Erwerb nicht von der Erlaubnispflicht freigestellt ist;
 
-3. in einem Sicherheitsbehältnis, das mindestens der Norm DIN/EN 1143-1 Widerstandsgrad 0 (Stand Mai 1997, Oktober 2002, Februar 2006, Januar 2010, Juli 2012 oder Juli 2019 ) entspricht und bei dem das Gewicht des Behältnisses 200 Kilogramm unterschreitet: a)eine unbegrenzte Anzahl von Langwaffen und insgesamt bis zu fünf nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.2.3 und 1.2.5 des Waffengesetzes verbotene Waffen und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, undb)zusätzlich eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.2.4 bis 1.2.4.2 und 1.3 bis 1.4.4 des Waffengesetzes verbotener Waffen sowiec)zusätzlich Munition; eine unbegrenzte Anzahl von Langwaffen und insgesamt bis zu fünf nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.2.3 und 1.2.5 des Waffengesetzes verbotene Waffen und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, und zusätzlich eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.2.4 bis 1.2.4.2 und 1.3 bis 1.4.4 des Waffengesetzes verbotener Waffen sowie zusätzlich Munition;
+3. in einem Sicherheitsbehältnis, das mindestens der Norm DIN/EN 1143-1 Widerstandsgrad 0 (Stand Mai 1997, Oktober 2002, Februar 2006, Januar 2010, Juli 2012 oder Juli 2019 ) entspricht und bei dem das Gewicht des Behältnisses 200 Kilogramm unterschreitet:
 
-4. in einem Sicherheitsbehältnis, das mindestens der Norm DIN/EN 1143-1 Widerstandsgrad 0 (Stand Mai 1997, Oktober 2002, Februar 2006, Januar 2010, Juli 2012 oder Juli 2019 ) entspricht und bei dem das Gewicht des Behältnisses mindestens 200 Kilogramm beträgt: a)eine unbegrenzte Anzahl von Langwaffen und bis zu zehn nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.2.3 und 1.2.5 des Waffengesetzes verbotene Waffen und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, undb)zusätzlich eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.2.4 bis 1.2.4.2 und 1.3 bis 1.4.4 des Waffengesetzes verbotener Waffen sowiec)zusätzlich Munition; eine unbegrenzte Anzahl von Langwaffen und bis zu zehn nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.2.3 und 1.2.5 des Waffengesetzes verbotene Waffen und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, und zusätzlich eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.2.4 bis 1.2.4.2 und 1.3 bis 1.4.4 des Waffengesetzes verbotener Waffen sowie zusätzlich Munition;
+a) eine unbegrenzte Anzahl von Langwaffen und insgesamt bis zu fünf nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.2.3 und 1.2.5 des Waffengesetzes verbotene Waffen und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, und
 
-5. in einem Sicherheitsbehältnis, das mindestens der Norm DIN/EN 1143-1 Widerstandsgrad I (Stand Mai 1997, Oktober 2002, Februar 2006, Januar 2010, Juli 2012 oder Juli 2019 ) entspricht: a)eine unbegrenzte Anzahl von Lang- und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf,b)eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.4.4 des Waffengesetzes verbotener Waffen sowiec)Munition. eine unbegrenzte Anzahl von Lang- und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.4.4 des Waffengesetzes verbotener Waffen sowie Munition.
+b) zusätzlich eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.2.4 bis 1.2.4.2 und 1.3 bis 1.4.4 des Waffengesetzes verbotener Waffen sowie
+
+c) zusätzlich Munition;
+
+4. in einem Sicherheitsbehältnis, das mindestens der Norm DIN/EN 1143-1 Widerstandsgrad 0 (Stand Mai 1997, Oktober 2002, Februar 2006, Januar 2010, Juli 2012 oder Juli 2019 ) entspricht und bei dem das Gewicht des Behältnisses mindestens 200 Kilogramm beträgt:
+
+a) eine unbegrenzte Anzahl von Langwaffen und bis zu zehn nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.2.3 und 1.2.5 des Waffengesetzes verbotene Waffen und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf, und
+
+b) zusätzlich eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.2.4 bis 1.2.4.2 und 1.3 bis 1.4.4 des Waffengesetzes verbotener Waffen sowie
+
+c) zusätzlich Munition;
+
+5. in einem Sicherheitsbehältnis, das mindestens der Norm DIN/EN 1143-1 Widerstandsgrad I (Stand Mai 1997, Oktober 2002, Februar 2006, Januar 2010, Juli 2012 oder Juli 2019 ) entspricht:
+
+a) eine unbegrenzte Anzahl von Lang- und Kurzwaffen (Anlage 1 Abschnitt 1 Unterabschnitt 1 Nummer 2.5 des Waffengesetzes), für deren Erwerb und Besitz es ihrer Art nach einer Erlaubnis bedarf,
+
+b) eine unbegrenzte Anzahl nach Anlage 2 Abschnitt 1 Nummer 1.1 bis 1.4.4 des Waffengesetzes verbotener Waffen sowie
+
+c) Munition.
 
 (3) Bei der Bestimmung der Zahl der Waffen, die nach Absatz 2 in einem Sicherheitsbehältnis aufbewahrt werden dürfen, bleiben außer Betracht:
 
@@ -270,6 +413,8 @@ Schusswaffen; Fachbeirat
 2. Vorrichtungen nach Anlage 2 Abschnitt 1 Nummer 1.2.4.1 des Waffengesetzes, die das Ziel beleuchten oder markieren, und
 
 3. Nachtsichtgeräte, -vorsätze und -aufsätze sowie Nachtzielgeräte nach Anlage 2 Abschnitt 1 Nummer 1.2.4.2 des Waffengesetzes.
+
+Satz 1 Nummer 1 gilt nur, sofern die zusammen aufbewahrten wesentlichen Teile nicht zu einer schussfähigen Waffe zusammengefügt werden können.
 
 (4) In einem nicht dauernd bewohnten Gebäude dürfen nur bis zu drei Langwaffen, zu deren Erwerb und Besitz es einer Erlaubnis bedarf, aufbewahrt werden. Die Aufbewahrung darf nur in einem mindestens der Norm DIN/EN 1143-1 Widerstandsgrad I entsprechenden Sicherheitsbehältnis erfolgen. Die zuständige Behörde kann Abweichungen in Bezug auf die Art oder Anzahl der aufbewahrten Waffen oder das Sicherheitsbehältnis auf Antrag zulassen.
 
@@ -288,6 +433,20 @@ Schusswaffen; Fachbeirat
 1. Konformitätsbewertungen auf dem Gebiet der Zertifizierung von Erzeugnissen des Geldschrank- und Tresorbaus einschließlich Schlössern zum Schutz gegen Einbruchdiebstahl vornehmen und
 
 2. hierfür über eine Akkreditierung einer nationalen Akkreditierungsstelle nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) in der jeweils geltenden Fassung verfügen.
+
+Als nationale Akkreditierungsstellen gelten
+
+1. Stellen, die nach § 8 des Akkreditierungsstellengesetzes vom 31. Juli 2009 (BGBl. I S. 2625), das zuletzt durch Artikel 4 Absatz 79 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung beliehen oder errichtet sind, und
+
+2. jede andere von einem Mitgliedstaat oder einem Staat des Europäischen Wirtschaftsraums nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 765/2008 als nationale Akkreditierungsstelle benannte Stelle.
+
+Zu beziehen bei der Beuth-Verlag GmbH, Berlin, und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Zu beziehen bei der Beuth-Verlag GmbH, Berlin, und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Zu beziehen bei der Beuth-Verlag GmbH, Berlin, und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Zu beziehen bei der Beuth-Verlag GmbH, Berlin, und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 > (+++ § 13: Zur Nichtanwendung vgl. § 2 Nr. 2 Buchst. b WaffGBundFreistV +++)
 
@@ -377,9 +536,33 @@ Die Angaben zu den Nummern 1 bis 6 sind auf den linken Seiten, die Angaben zu de
 
 (2) Die Ersatzdokumentation in Karteiform hat folgende Angaben zu enthalten:
 
-1. bei der Eintragung des Eingangs: a)laufende Nummer der Eintragung,b)Datum des Eingangs,c)Stückzahl,d)Herstellungsnummern sowiee)Name und Anschrift des Überlassers, laufende Nummer der Eintragung, Datum des Eingangs, Stückzahl, Herstellungsnummern sowie Name und Anschrift des Überlassers,
+1. bei der Eintragung des Eingangs:
 
-2. bei der Eintragung von Abgängen: a)laufende Nummer der Eintragung,b)Datum des Abgangs oder der Kenntnis des Verlustes,c)Stückzahl,d)Herstellungsnummern,e)Name und Anschrift des Empfängers oder Art des Verlustes,f)die Bezeichnung der Erwerbsberechtigung unter Angabe der ausstellenden Behörde und des Ausstellungsdatums,g)sofern die Schusswaffe einem Erwerber nach § 34 Absatz 5 Satz 1 des Waffengesetzes überlassen oder an ihn versandt wird, Bezeichnung und Datum der Bestätigung der Anzeige durch das Bundesverwaltungsamt. laufende Nummer der Eintragung, Datum des Abgangs oder der Kenntnis des Verlustes, Stückzahl, Herstellungsnummern, Name und Anschrift des Empfängers oder Art des Verlustes, die Bezeichnung der Erwerbsberechtigung unter Angabe der ausstellenden Behörde und des Ausstellungsdatums, sofern die Schusswaffe einem Erwerber nach § 34 Absatz 5 Satz 1 des Waffengesetzes überlassen oder an ihn versandt wird, Bezeichnung und Datum der Bestätigung der Anzeige durch das Bundesverwaltungsamt.
+a) laufende Nummer der Eintragung,
+
+b) Datum des Eingangs,
+
+c) Stückzahl,
+
+d) Herstellungsnummern sowie
+
+e) Name und Anschrift des Überlassers,
+
+2. bei der Eintragung von Abgängen:
+
+a) laufende Nummer der Eintragung,
+
+b) Datum des Abgangs oder der Kenntnis des Verlustes,
+
+c) Stückzahl,
+
+d) Herstellungsnummern,
+
+e) Name und Anschrift des Empfängers oder Art des Verlustes,
+
+f) die Bezeichnung der Erwerbsberechtigung unter Angabe der ausstellenden Behörde und des Ausstellungsdatums,
+
+g) sofern die Schusswaffe einem Erwerber nach § 34 Absatz 5 Satz 1 des Waffengesetzes überlassen oder an ihn versandt wird, Bezeichnung und Datum der Bestätigung der Anzeige durch das Bundesverwaltungsamt.
 
 ### § 20 — Führung der Ersatzdokumentation in elektronischer Form
 
@@ -419,8 +602,7 @@ Bei Schusswaffen, deren Bauart nach § 8 des Beschussgesetzes zugelassen ist, si
 
 (8) Besteht das gemäß den Absätzen 1 bis 7 zu kennzeichnende Gehäuse einer Schusswaffe aus Kunststoff, kann die Kennzeichnung gemäß den Absätzen 1 bis 7 auf einer Metallplatte angebracht werden, die fest mit dem Material des Gehäuses verbunden ist, sodass bei ihrer Entfernung ein Teil des Gehäuses zerstört würde.
 
-## Abschnitt 7: Ausbildung in der Verteidigung mit
-Schusswaffen
+## Abschnitt 7: Ausbildung in der Verteidigung mit Schusswaffen
 
 ### § 22 — Lehrgänge und Schießübungen
 
@@ -441,6 +623,8 @@ Schusswaffen
 1. die auf Grund eines Waffenscheins oder einer Bescheinigung nach § 55 Abs. 2 des Waffengesetzes zum Führen einer Schusswaffe berechtigt sind oder
 
 2. denen ein in § 55 Abs. 1 des Waffengesetzes bezeichneter Dienstherr die dienstlichen Gründe zum Führen einer Schusswaffe bescheinigt hat oder denen von der zuständigen Behörde eine Bescheinigung nach Absatz 2 erteilt worden ist.
+
+Die verantwortliche Aufsichtsperson hat sich vor der Aufnahme des Schießbetriebs vom Vorliegen der in Satz 1 genannten Erfordernisse zu überzeugen.
 
 (2) Die zuständige Behörde kann Inhabern einer für Kurzwaffen ausgestellten Waffenbesitzkarte und Inhabern eines Jagdscheins, die im Sinne des § 19 des Waffengesetzes persönlich gefährdet sind, die Teilnahme an Lehrgängen oder Schießübungen der in § 22 genannten Art gestatten.
 
@@ -464,8 +648,7 @@ Schusswaffen
 
 > (+++ §§ 22 bis 25: Zur Nichtanwendung vgl. § 2 Nr. 2 Buchst. c WaffGBundFreistV +++)
 
-### § 25 — Untersagung von Lehrgängen oder Lehrgangsteilen; Abberufung von
-Aufsichtspersonen oder Ausbildern
+### § 25 — Untersagung von Lehrgängen oder Lehrgangsteilen; Abberufung von Aufsichtspersonen oder Ausbildern
 
 (1) Die zuständige Behörde kann Veranstaltungen im Sinne des § 22 untersagen, wenn Tatsachen die Annahme rechtfertigen, dass der Veranstalter, die verantwortliche Aufsichtsperson oder ein Ausbilder die erforderliche Zuverlässigkeit, persönliche Eignung oder Sachkunde nicht oder nicht mehr besitzt. Ergeben sich bei einer verantwortlichen Aufsichtsperson oder einem Ausbilder Anhaltspunkte für die begründete Annahme des Vorliegens von Tatsachen nach Satz 1, so hat die zuständige Behörde vom Veranstalter die Abberufung dieser Person zu verlangen.
 
@@ -517,8 +700,7 @@ besteht die Berechtigung zum Besitz fort, es sei denn, die Schusswaffen werden i
 
 (4) § 39b Absatz 3 des Waffengesetzes gilt für die unter Absatz 1 Satz 1 genannten Schusswaffen entsprechend.
 
-## Unterabschnitt 1: Anwendung des Gesetzes auf Bürger
-der Europäischen Union
+## Unterabschnitt 1: Anwendung des Gesetzes auf Bürger der Europäischen Union
 
 ### § 26 — Allgemeine Bestimmungen
 
@@ -568,11 +750,17 @@ der Europäischen Union
 
 Eine Erlaubnis nach § 11 Abs. 2 des Waffengesetzes wird als Zustimmung durch einen Erlaubnisschein der zuständigen Behörde erteilt. Für die Erteilung hat der Antragsteller folgende Angaben zu machen:
 
-1. über seine Person: Vor- und Familienname, Geburtsdatum und -ort, Anschriften sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises;
+1. über seine Person:
 
-2. über die Waffe: bei Schusswaffen Anzahl, Art, Kaliber und Kategorie nach Anlage 1 Abschnitt 3 zum Waffengesetz und gegebenenfalls CIP-Beschusszeichen; bei sonstigen Waffen Anzahl und Art der Waffen;
+Vor- und Familienname, Geburtsdatum und -ort, Anschriften sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises;
 
-3. über die Munition: Anzahl, Art, Kaliber und gegebenenfalls CIP-Prüfzeichen.
+2. über die Waffe:
+
+bei Schusswaffen Anzahl, Art, Kaliber und Kategorie nach Anlage 1 Abschnitt 3 zum Waffengesetz und gegebenenfalls CIP-Beschusszeichen; bei sonstigen Waffen Anzahl und Art der Waffen;
+
+3. über die Munition:
+
+Anzahl, Art, Kaliber und gegebenenfalls CIP-Prüfzeichen.
 
 ### § 29 — Erlaubnisse zum Verbringen von Waffen und Munition
 
@@ -580,19 +768,61 @@ Eine Erlaubnis nach § 11 Abs. 2 des Waffengesetzes wird als Zustimmung durch ei
 
 (2) Für die Erteilung einer Erlaubnis nach § 29 Absatz 1 und 2 des Waffengesetzes hat der Antragsteller folgende Angaben zu machen:
 
-1. über den Versender- und den Empfängermitgliedstaat: jeweils die Bezeichnung des Mitgliedstaates;
+1. über den Versender- und den Empfängermitgliedstaat:
 
-2. über die Person des Überlassers und des Erwerbers oder desjenigen, der die Waffen oder Munition ohne Besitzwechsel in einen anderen Mitgliedstaat verbringt: a)Vor- und Familienname,b)Geburtsdatum und -ort,c)Anschrift,d)bei Unternehmen auch Telefon- oder Telefaxnummer unde)die Angabe, ob es sich um einen Waffenhändler oder um eine Privatperson handelt; Vor- und Familienname, Geburtsdatum und -ort, Anschrift, bei Unternehmen auch Telefon- oder Telefaxnummer und die Angabe, ob es sich um einen Waffenhändler oder um eine Privatperson handelt;
+jeweils die Bezeichnung des Mitgliedstaates;
 
-3. über die Waffen: Anzahl und Art der Waffen;
+2. über die Person des Überlassers und des Erwerbers oder desjenigen, der die Waffen oder Munition ohne Besitzwechsel in einen anderen Mitgliedstaat verbringt:
 
-4. über Schusswaffen zusätzlich zu den Angaben nach Nummer 3 die folgenden weiteren Angaben: a)Kategorie nach der Anlage 1 Abschnitt 3 des Waffengesetzes,b)Name, Firma oder eingetragenes Markenzeichen des Herstellers,c)Modellbezeichnung,d)Kaliber,e)Herstellungsnummer undf)sofern vorhanden, CIP-Beschusszeichen; Kategorie nach der Anlage 1 Abschnitt 3 des Waffengesetzes, Name, Firma oder eingetragenes Markenzeichen des Herstellers, Modellbezeichnung, Kaliber, Herstellungsnummer und sofern vorhanden, CIP-Beschusszeichen;
+a) Vor- und Familienname,
 
-5. über die Munition: a)Anzahl und Art der Munition,b)Firma oder eingetragenes Markenzeichen des Herstellers, Kaliber undc)sofern vorhanden, CIP-Munitionsprüfzeichen; Anzahl und Art der Munition, Firma oder eingetragenes Markenzeichen des Herstellers, Kaliber und sofern vorhanden, CIP-Munitionsprüfzeichen;
+b) Geburtsdatum und -ort,
 
-6. über die Lieferanschrift: Anschrift, an die die Waffen oder die Munition versandt oder transportiert werden;
+c) Anschrift,
 
-7. über die Art und Weise der Verbringung im Fall des Verbringens aus dem Geltungsbereich des Waffengesetzes in einen anderen Mitgliedstaat: a)das Beförderungsmittel,b)den Tag der Absendung,c)den voraussichtlichen Ankunftstag undd)die Durchgangsländer. das Beförderungsmittel, den Tag der Absendung, den voraussichtlichen Ankunftstag und die Durchgangsländer.
+d) bei Unternehmen auch Telefon- oder Telefaxnummer und
+
+e) die Angabe, ob es sich um einen Waffenhändler oder um eine Privatperson handelt;
+
+3. über die Waffen:
+
+Anzahl und Art der Waffen;
+
+4. über Schusswaffen zusätzlich zu den Angaben nach Nummer 3 die folgenden weiteren Angaben:
+
+a) Kategorie nach der Anlage 1 Abschnitt 3 des Waffengesetzes,
+
+b) Name, Firma oder eingetragenes Markenzeichen des Herstellers,
+
+c) Modellbezeichnung,
+
+d) Kaliber,
+
+e) Herstellungsnummer und
+
+f) sofern vorhanden, CIP-Beschusszeichen;
+
+5. über die Munition:
+
+a) Anzahl und Art der Munition,
+
+b) Firma oder eingetragenes Markenzeichen des Herstellers, Kaliber und
+
+c) sofern vorhanden, CIP-Munitionsprüfzeichen;
+
+6. über die Lieferanschrift:
+
+Anschrift, an die die Waffen oder die Munition versandt oder transportiert werden;
+
+7. über die Art und Weise der Verbringung im Fall des Verbringens aus dem Geltungsbereich des Waffengesetzes in einen anderen Mitgliedstaat:
+
+a) das Beförderungsmittel,
+
+b) den Tag der Absendung,
+
+c) den voraussichtlichen Ankunftstag und
+
+d) die Durchgangsländer.
 
 Wird eine Erlaubnis zum Verbringen in oder durch den Geltungsbereich des Waffengesetzes zwischen gewerbsmäßigen Waffenherstellern oder Waffenhändlern beantragt, kann auf die Angabe des Kalibers und der Herstellungsnummer verzichtet werden, wenn besondere Gründe hierfür glaubhaft gemacht werden. Im Fall des Satzes 2 müssen die genannten Angaben den nach § 33 Absatz 3 des Waffengesetzes zuständigen Überwachungsbehörden beim Verbringen mitgeteilt werden, wenn das Verbringen aus einem Drittstaat erfolgt.
 
@@ -602,13 +832,23 @@ Wird eine Erlaubnis zum Verbringen in oder durch den Geltungsbereich des Waffeng
 
 (1) Eine Erlaubnis nach § 32 Absatz 1 Satz 1 oder Absatz 1a Satz 1 des Waffengesetzes wird durch einen Erlaubnisschein der zuständigen Behörde erteilt. Für die Erteilung der Erlaubnis nach Satz 1 hat der Antragsteller folgende Angaben zu machen:
 
-1. über seine Person: Vor- und Familienname, Geburtsdatum und -ort, Wohnort und Anschrift, bei Firmen auch Telefon- oder Telefaxnummer, sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises;
+1. über seine Person:
 
-2. über die Waffen: bei Schusswaffen Anzahl und Art der Waffen, Kategorie nach der Anlage 1 Abschnitt 3 zum Waffengesetz, Firma oder eingetragenes Markenzeichen des Herstellers, Modellbezeichnung, Kaliber, Herstellungsnummer und gegebenenfalls CIP-Beschusszeichen; bei sonstigen Waffen Anzahl und Art der Waffen;
+Vor- und Familienname, Geburtsdatum und -ort, Wohnort und Anschrift, bei Firmen auch Telefon- oder Telefaxnummer, sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises;
 
-3. über die Munition: Anzahl und Art der Munition, Kategorie nach der Richtlinie 93/15/EWG des Rates vom 5. April 1993 zur Harmonisierung der Bestimmungen über das Inverkehrbringen und die Kontrolle von Explosivstoffen für zivile Zwecke (ABl. EG Nr. L 121 S. 20), Firma oder eingetragenes Markenzeichen des Herstellers, Kaliber und gegebenenfalls CIP-Munitionsprüfzeichen;
+2. über die Waffen:
 
-4. über den Grund der Mitnahme: genaue Angabe des Ortes, zu dem die Waffen oder die Munition mitgenommen werden sollen, und der Zweck der Mitnahme.
+bei Schusswaffen Anzahl und Art der Waffen, Kategorie nach der Anlage 1 Abschnitt 3 zum Waffengesetz, Firma oder eingetragenes Markenzeichen des Herstellers, Modellbezeichnung, Kaliber, Herstellungsnummer und gegebenenfalls CIP-Beschusszeichen; bei sonstigen Waffen Anzahl und Art der Waffen;
+
+3. über die Munition:
+
+Anzahl und Art der Munition, Kategorie nach der Richtlinie 93/15/EWG des Rates vom 5. April 1993 zur Harmonisierung der Bestimmungen über das Inverkehrbringen und die Kontrolle von Explosivstoffen für zivile Zwecke (ABl. EG Nr. L 121 S. 20), Firma oder eingetragenes Markenzeichen des Herstellers, Kaliber und gegebenenfalls CIP-Munitionsprüfzeichen;
+
+4. über den Grund der Mitnahme:
+
+genaue Angabe des Ortes, zu dem die Waffen oder die Munition mitgenommen werden sollen, und der Zweck der Mitnahme.
+
+Der Erlaubnisschein für die Mitnahme von Waffen oder Munition aus einem Drittstaat muss alle in Satz 2 genannten Angaben enthalten.
 
 (2) Bei der Erteilung einer Erlaubnis nach § 32 Abs. 1 Satz 1 des Waffengesetzes kann die Sachkunde auch als nachgewiesen angesehen werden, wenn eine ausreichende Kenntnis der geforderten Inhalte durch einen Beleg des Staates, in dem die Person ihren gewöhnlichen Aufenthalt hat, glaubhaft gemacht wird.
 
@@ -620,19 +860,73 @@ Wird eine Erlaubnis zum Verbringen in oder durch den Geltungsbereich des Waffeng
 
 (1) Eine Anzeige nach § 30 Satz 3 des Waffengesetzes an das Bundesverwaltungsamt muss folgende Angaben enthalten:
 
-1. über die Beförderung: a)die Bezeichnung des Versender- und des Empfängermitgliedstaates,b)die Bezeichnung der Durchgangsländer,c)die Beförderungsart undd)den Beförderer; die Bezeichnung des Versender- und des Empfängermitgliedstaates, die Bezeichnung der Durchgangsländer, die Beförderungsart und den Beförderer;
+1. über die Beförderung:
 
-2. zu dem Versender, dem Erklärungspflichtigen und dem Empfänger jeweils: a)den Namen oder bei Unternehmen, sofern vorhanden, die Firma,b)Anschrift undc)Telefon- oder Telefaxnummer; den Namen oder bei Unternehmen, sofern vorhanden, die Firma, Anschrift und Telefon- oder Telefaxnummer;
+a) die Bezeichnung des Versender- und des Empfängermitgliedstaates,
 
-3. zu der Erlaubnis nach § 30 des Waffengesetzes: a)Ausstellungsdatum,b)Ausstellungsnummer,c)ausstellende Behörde,d)Geltungsdauer; Ausstellungsdatum, Ausstellungsnummer, ausstellende Behörde, Geltungsdauer;
+b) die Bezeichnung der Durchgangsländer,
 
-4. zu der Erlaubnis oder der Freistellung von der Erlaubnis des anderen Mitgliedstaates: a)Ausstellungsdatum,b)ausstellende Behörde,c)Geltungsdauer,d)Angaben zu den von der Erlaubnis umfassten Waffen; Ausstellungsdatum, ausstellende Behörde, Geltungsdauer, Angaben zu den von der Erlaubnis umfassten Waffen;
+c) die Beförderungsart und
 
-5. über die Waffen: Anzahl und Art der Waffen;
+d) den Beförderer;
 
-6. über Schusswaffen zusätzlich zu den Angaben nach Nummer 5 die folgenden weiteren Angaben: a)die Kategorie nach Anlage 1 Abschnitt 3 des Waffengesetzes,b)den Namen, die Firma oder das eingetragene Markenzeichen des Herstellers,c)die Modellbezeichnung,d)das Kaliber,e)die Herstellungsnummer undf)das CIP-Beschusszeichen, sofern vorhanden; die Kategorie nach Anlage 1 Abschnitt 3 des Waffengesetzes, den Namen, die Firma oder das eingetragene Markenzeichen des Herstellers, die Modellbezeichnung, das Kaliber, die Herstellungsnummer und das CIP-Beschusszeichen, sofern vorhanden;
+2. zu dem Versender, dem Erklärungspflichtigen und dem Empfänger jeweils:
 
-7. zu der Munition: a)Art und Anzahl,b)Name, Firma, oder eingetragenes Markenzeichen des Herstellers,c)Kaliber,d)CIP-Munitionsprüfzeichen, falls vorhanden,e)Anschrift, an die die Waffen oder die Munition versandt oder transportiert werden. Art und Anzahl, Name, Firma, oder eingetragenes Markenzeichen des Herstellers, Kaliber, CIP-Munitionsprüfzeichen, falls vorhanden, Anschrift, an die die Waffen oder die Munition versandt oder transportiert werden.
+a) den Namen oder bei Unternehmen, sofern vorhanden, die Firma,
+
+b) Anschrift und
+
+c) Telefon- oder Telefaxnummer;
+
+3. zu der Erlaubnis nach § 30 des Waffengesetzes:
+
+a) Ausstellungsdatum,
+
+b) Ausstellungsnummer,
+
+c) ausstellende Behörde,
+
+d) Geltungsdauer;
+
+4. zu der Erlaubnis oder der Freistellung von der Erlaubnis des anderen Mitgliedstaates:
+
+a) Ausstellungsdatum,
+
+b) ausstellende Behörde,
+
+c) Geltungsdauer,
+
+d) Angaben zu den von der Erlaubnis umfassten Waffen;
+
+5. über die Waffen:
+
+Anzahl und Art der Waffen;
+
+6. über Schusswaffen zusätzlich zu den Angaben nach Nummer 5 die folgenden weiteren Angaben:
+
+a) die Kategorie nach Anlage 1 Abschnitt 3 des Waffengesetzes,
+
+b) den Namen, die Firma oder das eingetragene Markenzeichen des Herstellers,
+
+c) die Modellbezeichnung,
+
+d) das Kaliber,
+
+e) die Herstellungsnummer und
+
+f) das CIP-Beschusszeichen, sofern vorhanden;
+
+7. zu der Munition:
+
+a) Art und Anzahl,
+
+b) Name, Firma, oder eingetragenes Markenzeichen des Herstellers,
+
+c) Kaliber,
+
+d) CIP-Munitionsprüfzeichen, falls vorhanden,
+
+e) Anschrift, an die die Waffen oder die Munition versandt oder transportiert werden.
 
 Im Fall des Satzes 1 Nummer 4 ist der Anzeige eine Ablichtung der Erlaubnis oder Freistellung beizufügen.
 
@@ -642,19 +936,33 @@ Im Fall des Satzes 1 Nummer 4 ist der Anzeige eine Ablichtung der Erlaubnis oder
 
 (4) Eine Anzeige nach § 34 Abs. 4, erster Halbsatz des Waffengesetzes an das Bundesverwaltungsamt ist mit dem hierfür vorgesehenen amtlichen Vordruck zu erstatten und muss folgende Angaben enthalten:
 
-1. über die Person des Überlassers: Vor- und Familiennamen oder Firma, Wohnort oder Firmenanschrift, bei Firmen auch Telefon- oder Telefaxnummer, Datum der Überlassung;
+1. über die Person des Überlassers:
 
-2. über die Person des Erwerbers: Vor- und Familiennamen, Geburtsdatum und -ort, Anschriften in Mitgliedstaaten sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises;
+Vor- und Familiennamen oder Firma, Wohnort oder Firmenanschrift, bei Firmen auch Telefon- oder Telefaxnummer, Datum der Überlassung;
 
-3. über die Waffen oder die Munition: die Angaben nach § 29 Abs. 2 Satz 1 Nr. 2 und 3.
+2. über die Person des Erwerbers:
+
+Vor- und Familiennamen, Geburtsdatum und -ort, Anschriften in Mitgliedstaaten sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises;
+
+3. über die Waffen oder die Munition:
+
+die Angaben nach § 29 Abs. 2 Satz 1 Nr. 2 und 3.
 
 (5) Eine Anzeige nach § 34 Abs. 5 Satz 1 des Waffengesetzes an das Bundesverwaltungsamt ist mit dem hierfür vorgesehenen amtlichen Vordruck in zweifacher Ausfertigung zu erstatten und muss folgende Angaben enthalten:
 
-1. über die Person des Erwerbers oder denjenigen, der eine Schusswaffe zum dortigen Verbleib in einen anderen Mitgliedstaat verbringt: Vor- und Familiennamen, Geburtsdatum und -ort, Wohnort und Anschrift, Beruf sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises, ferner Nummer, Ausstellungsdatum und ausstellende Behörde der Waffenerwerbsberechtigung;
+1. über die Person des Erwerbers oder denjenigen, der eine Schusswaffe zum dortigen Verbleib in einen anderen Mitgliedstaat verbringt:
 
-2. über die Schusswaffe: Art der Waffe, Name, Firma oder eingetragene Marke des Herstellers, Modellbezeichnung, Kaliber und Herstellungsnummer;
+Vor- und Familiennamen, Geburtsdatum und -ort, Wohnort und Anschrift, Beruf sowie Nummer, Ausstellungsdatum und ausstellende Behörde des Passes oder des Personalausweises, ferner Nummer, Ausstellungsdatum und ausstellende Behörde der Waffenerwerbsberechtigung;
 
-3. über den Versender: Name und Anschrift des auf dem Versandstück angegebenen Versenders.
+2. über die Schusswaffe:
+
+Art der Waffe, Name, Firma oder eingetragene Marke des Herstellers, Modellbezeichnung, Kaliber und Herstellungsnummer;
+
+3. über den Versender:
+
+Name und Anschrift des auf dem Versandstück angegebenen Versenders.
+
+Beim Erwerb durch gewerbliche Unternehmen sind die Angaben nach Satz 1 Nr. 1 über den Inhaber des Unternehmens, bei juristischen Personen über eine zur Vertretung des Unternehmens befugte Person mitzuteilen und deren Pass oder Personalausweis vorzulegen. Bei laufenden Geschäftsbeziehungen entfällt die wiederholte Vorlage des Passes oder des Personalausweises, es sei denn, dass der Inhaber des Unternehmens gewechselt hat oder bei juristischen Personen zur Vertretung des Unternehmens eine andere Person bestellt worden ist. Wird die Schusswaffe oder die Munition einer Person überlassen, die sie außerhalb des Geltungsbereichs des Waffengesetzes, insbesondere im Versandwege erwerben will, so ist die Angabe der Erwerbsberechtigung nach Satz 1 Nr. 1 nicht erforderlich, ferner genügt an Stelle des Passes oder des Personalausweises eine amtliche Beglaubigung dieser Urkunden. Das Bundesverwaltungsamt bestätigt dem Anzeigenden den Eingang auf dem Doppel der Anzeige.
 
 ### § 32 — Mitteilungen der Behörden
 
@@ -666,7 +974,13 @@ Im Fall des Satzes 1 Nummer 4 ist der Anzeige eine Ablichtung der Erlaubnis oder
 
 2. übermittelt dem anderen Mitgliedstaat die Angaben nach § 31 Absatz 4;
 
-3. übermittelt an die zuständige Behörde a)die von anderen Mitgliedstaaten in den Fällen des § 29 Absatz 1 und 2 des Waffengesetzes erhaltenen Angaben,b)die von anderen Mitgliedstaaten erhaltenen Angaben über die Erteilung von Erlaubnissen zum Verbringen von Schusswaffen oder Munition in das Hoheitsgebiet des anderen Mitgliedstaates aus dem Geltungsbereich des Waffengesetzes, es sei denn, es besteht für diese Verbringung eine Erlaubnis nach § 30 des Waffengesetzes, undc)die von anderen Mitgliedstaaten erhaltenen Angaben über das Überlassen von Waffen nach Anlage 1 Abschnitt 3 Nummer 1 bis 3 (Kategorien A 1.2 bis C) des Waffengesetzes oder von Munition an Personen und den Besitz von solchen Waffen oder Munition durch Personen, die jeweils ihren gewöhnlichen Aufenthalt im Geltungsbereich des Waffengesetzes haben; die von anderen Mitgliedstaaten in den Fällen des § 29 Absatz 1 und 2 des Waffengesetzes erhaltenen Angaben, die von anderen Mitgliedstaaten erhaltenen Angaben über die Erteilung von Erlaubnissen zum Verbringen von Schusswaffen oder Munition in das Hoheitsgebiet des anderen Mitgliedstaates aus dem Geltungsbereich des Waffengesetzes, es sei denn, es besteht für diese Verbringung eine Erlaubnis nach § 30 des Waffengesetzes, und die von anderen Mitgliedstaaten erhaltenen Angaben über das Überlassen von Waffen nach Anlage 1 Abschnitt 3 Nummer 1 bis 3 (Kategorien A 1.2 bis C) des Waffengesetzes oder von Munition an Personen und den Besitz von solchen Waffen oder Munition durch Personen, die jeweils ihren gewöhnlichen Aufenthalt im Geltungsbereich des Waffengesetzes haben;
+3. übermittelt an die zuständige Behörde
+
+a) die von anderen Mitgliedstaaten in den Fällen des § 29 Absatz 1 und 2 des Waffengesetzes erhaltenen Angaben,
+
+b) die von anderen Mitgliedstaaten erhaltenen Angaben über die Erteilung von Erlaubnissen zum Verbringen von Schusswaffen oder Munition in das Hoheitsgebiet des anderen Mitgliedstaates aus dem Geltungsbereich des Waffengesetzes, es sei denn, es besteht für diese Verbringung eine Erlaubnis nach § 30 des Waffengesetzes, und
+
+c) die von anderen Mitgliedstaaten erhaltenen Angaben über das Überlassen von Waffen nach Anlage 1 Abschnitt 3 Nummer 1 bis 3 (Kategorien A 1.2 bis C) des Waffengesetzes oder von Munition an Personen und den Besitz von solchen Waffen oder Munition durch Personen, die jeweils ihren gewöhnlichen Aufenthalt im Geltungsbereich des Waffengesetzes haben;
 
 4. übermittelt die von anderen Vertragsstaaten des Übereinkommens vom 28. Juni 1978 über die Kontrolle des Erwerbs und Besitzes von Schusswaffen durch Einzelpersonen (BGBl. 1980 II S. 953) erhaltenen Mitteilungen über das Verbringen oder das Überlassen der in § 34 Absatz 5 Satz 1 des Waffengesetzes genannten Schusswaffen erhaltenen Angaben an die zuständige Behörde;
 
@@ -748,8 +1062,34 @@ Diese Verordnung tritt am 1. Dezember 2003 in Kraft. Gleichzeitig treten die Ers
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 15 Abs. 2 Nr. 2)
+### Anlage — (zu § 15 Abs. 2 Nr. 2) Waffen- und Munitionsarten
 
-1. Schusswaffen und ihnen gleichstehende Geräte 1.1Büchsen und Flinten einschließlich Flobertwaffen und Zimmerstutzen1.2Pistolen und Revolver zum Verschießen von Patronenmunition; Schalldämpfer1.3Schreckschuss-, Reizstoff- und Signalwaffen gemäß Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 2.7 bis 2.9 des Waffengesetzes1.4Signalwaffen mit einem Patronen- oder Kartuschenlager von mehr als 12,5 mm Durchmesser1.5Druckluft-, Federdruck- und Druckgaswaffen1.6Schusswaffen, die vor dem 1. Januar 1871 hergestellt worden sind1.7Schusswaffen und ihnen gleichstehende Geräte, die nicht unter 1.1 bis 1.5 fallen. Büchsen und Flinten einschließlich Flobertwaffen und Zimmerstutzen Pistolen und Revolver zum Verschießen von Patronenmunition; Schalldämpfer Schreckschuss-, Reizstoff- und Signalwaffen gemäß Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 2.7 bis 2.9 des Waffengesetzes Signalwaffen mit einem Patronen- oder Kartuschenlager von mehr als 12,5 mm Durchmesser Druckluft-, Federdruck- und Druckgaswaffen Schusswaffen, die vor dem 1. Januar 1871 hergestellt worden sind Schusswaffen und ihnen gleichstehende Geräte, die nicht unter 1.1 bis 1.5 fallen.
+( Fundstelle: BGBl. I 2008, 438 - 439 )
 
-2. Munition 2.1Munition zum Verschießen aus Büchsen und Flinten (1.1)2.2Munition zum Verschießen aus Pistolen und Revolvern (1.2)2.3Munition zum Verschießen aus Schreckschuss-, Reizstoff- und Signalwaffen (1.3)2.4Munition zum Verschießen aus Signalwaffen mit einem Kartuschenlager von mehr als 12,5 mm Durchmesser (1.4)2.5Munition zum Verschießen aus Schusswaffen, die vor dem 1. Januar 1871 hergestellt worden sind, und aus sonstigen ihnen gleichstehenden Geräten (1.6 und 1.7). Munition zum Verschießen aus Büchsen und Flinten (1.1) Munition zum Verschießen aus Pistolen und Revolvern (1.2) Munition zum Verschießen aus Schreckschuss-, Reizstoff- und Signalwaffen (1.3) Munition zum Verschießen aus Signalwaffen mit einem Kartuschenlager von mehr als 12,5 mm Durchmesser (1.4) Munition zum Verschießen aus Schusswaffen, die vor dem 1. Januar 1871 hergestellt worden sind, und aus sonstigen ihnen gleichstehenden Geräten (1.6 und 1.7).
+1. Schusswaffen und ihnen gleichstehende Geräte
+
+1.1 Büchsen und Flinten einschließlich Flobertwaffen und Zimmerstutzen
+
+1.2 Pistolen und Revolver zum Verschießen von Patronenmunition; Schalldämpfer
+
+1.3 Schreckschuss-, Reizstoff- und Signalwaffen gemäß Anlage 1 Abschnitt 1 Unterabschnitt 1 Nr. 2.7 bis 2.9 des Waffengesetzes
+
+1.4 Signalwaffen mit einem Patronen- oder Kartuschenlager von mehr als 12,5 mm Durchmesser
+
+1.5 Druckluft-, Federdruck- und Druckgaswaffen
+
+1.6 Schusswaffen, die vor dem 1. Januar 1871 hergestellt worden sind
+
+1.7 Schusswaffen und ihnen gleichstehende Geräte, die nicht unter 1.1 bis 1.5 fallen.
+
+2. Munition
+
+2.1 Munition zum Verschießen aus Büchsen und Flinten (1.1)
+
+2.2 Munition zum Verschießen aus Pistolen und Revolvern (1.2)
+
+2.3 Munition zum Verschießen aus Schreckschuss-, Reizstoff- und Signalwaffen (1.3)
+
+2.4 Munition zum Verschießen aus Signalwaffen mit einem Kartuschenlager von mehr als 12,5 mm Durchmesser (1.4)
+
+2.5 Munition zum Verschießen aus Schusswaffen, die vor dem 1. Januar 1871 hergestellt worden sind, und aus sonstigen ihnen gleichstehenden Geräten (1.6 und 1.7).

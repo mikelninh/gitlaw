@@ -3,6 +3,7 @@
 **Abkürzung:** CWÜAG
 **Ausfertigungsdatum:** 1994-08-02
 **Stand:** Zuletzt geändert durch Art. 1 G v. 27.2.2024 I Nr. 71
+**Hinweis:** G tritt gem. § 21 Abs. 1 Satz 2 iVm Abschn. I Bek. v. 4.11.1996 II 2618 mWv 29.4.1997 in Kraft.; §§ 1 bis 7, 12, 15 Abs. 1 Nr. 1 Buchst. b u. Nr. 3, Abs. 2 u. 3, § 16 Abs. 1 Nr. 1, Abs. 5 u. 6 u. §§ 19 u. 20 sind gem. § 21 Abs. 1 Satz 1 iVm Abschn. I Bek. v. 4.11.1996 II 2618 mWv 16.11.1996 in Kraft getreten.
 
 ---
 
@@ -16,7 +17,21 @@ Im Sinne dieses Gesetzes bedeuten:
 
 1. Übereinkommen: das Übereinkommen vom 13. Januar 1993 über das Verbot der Entwicklung, Herstellung, Lagerung und des Einsatzes chemischer Waffen und über die Vernichtung solcher Waffen einschließlich der gemäß Artikel 2 des Gesetzes zum Chemiewaffenübereinkommen durch Rechtsverordnung in Kraft gesetzten Modifikationen;
 
-2. erlaubte Zwecke:a)die in Artikel II Nummer 9 Buchstabe a bis c des Übereinkommens genannten Zwecke,b)die Aufrechterhaltung der öffentlichen Ordnung, einschließlich der innerstaatlichen Bekämpfung von Unruhen im Sinne von Artikel II Nummer 9 Buchstabe d des Übereinkommens, aa)durch die Polizeien des Bundes und der Länder,bb)durch die Bundeswehr bei der Anwendung von Maßnahmen nach dem Gesetz über die Anwendung unmittelbaren Zwanges und die Ausübung besonderer Befugnisse durch Soldaten der Bundeswehr und verbündeter Streitkräfte sowie zivile Wachpersonen odercc)durch die Bundeswehr bei Einsätzen im Ausland, jedoch unter Ausschluss des Einsatzes als Mittel der Kriegsführungsowie die Ausbildung zu einem solchen Einsatz undc)die Erfüllung internationaler Verpflichtungen zur Abrüstung oder Rüstungskontrolle; die in Artikel II Nummer 9 Buchstabe a bis c des Übereinkommens genannten Zwecke, die Aufrechterhaltung der öffentlichen Ordnung, einschließlich der innerstaatlichen Bekämpfung von Unruhen im Sinne von Artikel II Nummer 9 Buchstabe d des Übereinkommens, aa)durch die Polizeien des Bundes und der Länder,bb)durch die Bundeswehr bei der Anwendung von Maßnahmen nach dem Gesetz über die Anwendung unmittelbaren Zwanges und die Ausübung besonderer Befugnisse durch Soldaten der Bundeswehr und verbündeter Streitkräfte sowie zivile Wachpersonen odercc)durch die Bundeswehr bei Einsätzen im Ausland, jedoch unter Ausschluss des Einsatzes als Mittel der Kriegsführungsowie die Ausbildung zu einem solchen Einsatz und durch die Polizeien des Bundes und der Länder, durch die Bundeswehr bei der Anwendung von Maßnahmen nach dem Gesetz über die Anwendung unmittelbaren Zwanges und die Ausübung besonderer Befugnisse durch Soldaten der Bundeswehr und verbündeter Streitkräfte sowie zivile Wachpersonen oder durch die Bundeswehr bei Einsätzen im Ausland, jedoch unter Ausschluss des Einsatzes als Mittel der Kriegsführung die Erfüllung internationaler Verpflichtungen zur Abrüstung oder Rüstungskontrolle;
+2. erlaubte Zwecke:
+
+a) die in Artikel II Nummer 9 Buchstabe a bis c des Übereinkommens genannten Zwecke,
+
+b) die Aufrechterhaltung der öffentlichen Ordnung, einschließlich der innerstaatlichen Bekämpfung von Unruhen im Sinne von Artikel II Nummer 9 Buchstabe d des Übereinkommens,
+
+aa) durch die Polizeien des Bundes und der Länder,
+
+bb) durch die Bundeswehr bei der Anwendung von Maßnahmen nach dem Gesetz über die Anwendung unmittelbaren Zwanges und die Ausübung besonderer Befugnisse durch Soldaten der Bundeswehr und verbündeter Streitkräfte sowie zivile Wachpersonen oder
+
+cc) durch die Bundeswehr bei Einsätzen im Ausland, jedoch unter Ausschluss des Einsatzes als Mittel der Kriegsführung
+
+sowie die Ausbildung zu einem solchen Einsatz und
+
+c) die Erfüllung internationaler Verpflichtungen zur Abrüstung oder Rüstungskontrolle;
 
 3. Organisation: die nach Artikel VIII des Übereinkommens errichtete Organisation für das Verbot chemischer Waffen;
 
@@ -56,11 +71,21 @@ Im Sinne dieses Gesetzes bedeuten:
 
 (1) Die Bundesregierung regelt durch Rechtsverordnung ohne Zustimmung des Bundesrates die Beschränkungen, die zur Erfüllung der Verpflichtungen aus dem Übereinkommen erforderlich sind. Sie kann
 
-1. a)die Einfuhr, Ausfuhr und Durchfuhr von im einzelnen zu bezeichnenden Chemikalien, soweit der Verkehr mit Nichtvertragsstaaten betroffen ist,b)die Wiederausfuhr solcher Chemikalien in einen dritten Vertragsstaat,c)die Errichtung von Einrichtungen, die zur Produktion solcher Chemikalien bestimmt sind, undd)die Produktion, Verarbeitung, Veräußerung, den Verbrauch, Erwerb, das Überlassen solcher Chemikalien, das Handeltreiben damit und die sonstige Ausübung der tatsächlichen Gewalt über sie, soweit diese Handlungen von Deutschen in Nichtvertragsstaaten vorgenommen werden, die Einfuhr, Ausfuhr und Durchfuhr von im einzelnen zu bezeichnenden Chemikalien, soweit der Verkehr mit Nichtvertragsstaaten betroffen ist, die Wiederausfuhr solcher Chemikalien in einen dritten Vertragsstaat, die Errichtung von Einrichtungen, die zur Produktion solcher Chemikalien bestimmt sind, und die Produktion, Verarbeitung, Veräußerung, den Verbrauch, Erwerb, das Überlassen solcher Chemikalien, das Handeltreiben damit und die sonstige Ausübung der tatsächlichen Gewalt über sie, soweit diese Handlungen von Deutschen in Nichtvertragsstaaten vorgenommen werden, verbieten,
+1. a) die Einfuhr, Ausfuhr und Durchfuhr von im einzelnen zu bezeichnenden Chemikalien, soweit der Verkehr mit Nichtvertragsstaaten betroffen ist,
+
+b) die Wiederausfuhr solcher Chemikalien in einen dritten Vertragsstaat,
+
+c) die Errichtung von Einrichtungen, die zur Produktion solcher Chemikalien bestimmt sind, und
+
+d) die Produktion, Verarbeitung, Veräußerung, den Verbrauch, Erwerb, das Überlassen solcher Chemikalien, das Handeltreiben damit und die sonstige Ausübung der tatsächlichen Gewalt über sie, soweit diese Handlungen von Deutschen in Nichtvertragsstaaten vorgenommen werden,
+
+verbieten,
 
 2. den Betrieb von in Nummer 1 Buchstabe c genannten Einrichtungen sowie die Produktion von im einzelnen zu bezeichnenden Chemikalien von einer Genehmigung abhängig machen, soweit die Errichtung oder Produktion nicht verboten worden ist, und
 
 3. darüber hinaus die Einfuhr, Ausfuhr, Durchfuhr, Verarbeitung, Veräußerung, den Verbrauch, Erwerb und das Überlassen von im einzelnen zu bezeichnenden Chemikalien, das Handeltreiben damit, die sonstige Ausübung der tatsächlichen Gewalt über sie und die wesentliche Änderung genehmigter Einrichtungen von einer Genehmigung abhängig machen.
+
+Die Verbote nach Satz 2 Nummer 1 Buchstabe a bis c können auch Handlungen Deutscher im Ausland erfassen. Beschränkungen, die sich aus anderen Vorschriften ergeben, bleiben unberührt.
 
 (2) Die Genehmigung, die Ablehnung eines Antrags auf Erteilung einer Genehmigung, die Rücknahme und der Widerruf einer Genehmigung bedürfen der Schriftform.
 
@@ -82,11 +107,23 @@ Die Bundesregierung regelt durch Rechtsverordnung ohne Zustimmung des Bundesrate
 
 2. eine Chemikalie des Anhangs über Chemikalien Buchstabe B zu dem Übereinkommen handelt.
 
+Bestimmte Tatsachen im Sinne des Satzes 1 sind
+
+1. das äußere Erscheinungsbild der Sache,
+
+2. die auf der Sache angebrachten Gefahrensymbole, Gefahrenhinweise, Inhaltsangaben oder sonstigen Kennzeichnungen und Beschriftungen, und
+
+3. die Umstände, unter denen die Sache aufgefunden wurde.
+
 (2) Absatz 1 gilt nicht für das Auffinden von
 
 1. im Einzelhandel erhältlichen Waren und
 
-2. Chemikalien nach Absatz 1 Satz 1 Nummer 2, die in einer Einrichtung, auf die sich die Sicherungspflichten nach § 4 beziehen, aufgefunden werden und a)die im üblichen Betriebsablauf der Einrichtung vorgesehen sind oderb)die im Zusammenhang mit Inventurkorrekturen beim Erfassen von Lagerbeständen festgestellt werden. die im üblichen Betriebsablauf der Einrichtung vorgesehen sind oder die im Zusammenhang mit Inventurkorrekturen beim Erfassen von Lagerbeständen festgestellt werden.
+2. Chemikalien nach Absatz 1 Satz 1 Nummer 2, die in einer Einrichtung, auf die sich die Sicherungspflichten nach § 4 beziehen, aufgefunden werden und
+
+a) die im üblichen Betriebsablauf der Einrichtung vorgesehen sind oder
+
+b) die im Zusammenhang mit Inventurkorrekturen beim Erfassen von Lagerbeständen festgestellt werden.
 
 (3) Werden in einer Einrichtung, auf die sich die Sicherungspflichten nach § 4 beziehen, Chemikalien im Sinne des Absatzes 1 Satz 1 Nummer 2 aufgefunden, hat dies abweichend von Absatz 1 Satz 1 nur der nach § 4 Verpflichtete zu melden. Satz 1 gilt nur, soweit der nach § 4 Verpflichtete auf Grund bestimmter Tatsachen den Verdacht hat oder hätte haben müssen, dass die Chemikalien zur Verwendung für nicht erlaubte Zwecke bestimmt sein könnten.
 
@@ -97,6 +134,8 @@ Die Bundesregierung regelt durch Rechtsverordnung ohne Zustimmung des Bundesrate
 1. das Zentrum für Verifikationsaufgaben der Bundeswehr über eine Meldung nach Absatz 1, wenn es sich bei der aufgefundenen Sache dem äußeren Anschein nach um eine chemische Waffe im Sinne des Übereinkommens oder eine in Liste 1 des Anhangs über Chemikalien Buchstabe B zu dem Übereinkommen aufgeführte Chemikalie aus militärischen Beständen oder unbekannter Herkunft handelt, oder
 
 2. das Bundesamt für Wirtschaft und Ausfuhrkontrolle über eine Meldung nach Absatz 1, soweit zivile Einrichtungen betroffen sind, oder nach den Absätzen 3 oder 4, wenn es sich bei der aufgefundenen Sache um eine im Anhang über Chemikalien Buchstabe B zu dem Übereinkommen aufgeführte Chemikalie aus zivilen Beständen handelt.
+
+Die in Satz 2 genannten Behörden haben sich jeweils unverzüglich über die von ihnen entgegengenommene Mitteilung zu unterrichten.
 
 (6) Chemische Waffen im Sinne des Übereinkommens, die der Meldepflicht nach Absatz 1 unterliegen, dürfen erst nach Freigabe des Zentrums für Verifikationsaufgaben der Bundeswehr vernichtet werden. Eine Freigabe nach Satz 1 darf erst erteilt werden, wenn das Auswärtige Amt im Benehmen mit dem Bundesministerium der Verteidigung darüber befunden hat, ob und wie die Organisation im Hinblick auf den Verifikationsanhang zu dem Übereinkommen einzubeziehen ist. Im Falle eines strafrechtlichen Ermittlungsverfahrens ist zusätzlich vor der Vernichtung die Freigabe der zuständigen Staatsanwaltschaft einzuholen. Eine chemische Waffe darf ohne vorherige Freigabe nach den Sätzen 1 und 3 nur vernichtet werden, soweit dies zur Abwehr einer unmittelbaren Gefahr erforderlich ist. Im Falle des Satzes 4 sind die Gründe für die sofortige Vernichtung sowie der Ort und die Zeit der Vernichtung schriftlich zu dokumentieren.
 
@@ -124,9 +163,21 @@ Wer eine Tätigkeit ausübt, die nach einer auf Grund der §§ 2 und 3 erlassene
 
 (2) Das Auswärtige Amt und das Bundesamt für Wirtschaft und Ausfuhrkontrolle dürfen
 
-1. die bei der Erfüllung ihrer Aufgaben nach diesem Gesetz und den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen bekanntgewordenen Daten, einschließlich personenbezogener Daten, übermitteln, soweit dies zur Erfüllung der Verpflichtungen aus dem Übereinkommen erforderlich ist, an a)die Organisation,b)die nationalen Behörden nach Artikel VII Absatz 4 des Übereinkommens, aa)wenn das Einverständnis der Meldepflichtigen nach einer auf Grund von § 3 oder § 6a Absatz 2 erlassenen Rechtsverordnung vorliegt oderbb)ohne Einverständnis der Meldepflichtigen, wenn dies in einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung vorgesehen ist. die Organisation, die nationalen Behörden nach Artikel VII Absatz 4 des Übereinkommens, aa)wenn das Einverständnis der Meldepflichtigen nach einer auf Grund von § 3 oder § 6a Absatz 2 erlassenen Rechtsverordnung vorliegt oderbb)ohne Einverständnis der Meldepflichtigen, wenn dies in einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung vorgesehen ist. wenn das Einverständnis der Meldepflichtigen nach einer auf Grund von § 3 oder § 6a Absatz 2 erlassenen Rechtsverordnung vorliegt oder ohne Einverständnis der Meldepflichtigen, wenn dies in einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung vorgesehen ist.
+1. die bei der Erfüllung ihrer Aufgaben nach diesem Gesetz und den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen bekanntgewordenen Daten, einschließlich personenbezogener Daten, übermitteln, soweit dies zur Erfüllung der Verpflichtungen aus dem Übereinkommen erforderlich ist, an
 
-2. die von der Organisation mitgeteilten Daten, einschließlich personenbezogener Daten, an andere Behörden übermitteln, soweit dies erforderlich ist,a)um diesen im Rahmen ihrer Zuständigkeit die Bewertung der Einhaltung des Übereinkommens durch die Vertragsstaaten zu ermöglichen oderb)zur Verfolgung von Straftaten nach diesem Gesetz, dem Außenwirtschaftsgesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder von Straftaten von erheblicher Bedeutung. um diesen im Rahmen ihrer Zuständigkeit die Bewertung der Einhaltung des Übereinkommens durch die Vertragsstaaten zu ermöglichen oder zur Verfolgung von Straftaten nach diesem Gesetz, dem Außenwirtschaftsgesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder von Straftaten von erheblicher Bedeutung.
+a) die Organisation,
+
+b) die nationalen Behörden nach Artikel VII Absatz 4 des Übereinkommens,
+
+aa) wenn das Einverständnis der Meldepflichtigen nach einer auf Grund von § 3 oder § 6a Absatz 2 erlassenen Rechtsverordnung vorliegt oder
+
+bb) ohne Einverständnis der Meldepflichtigen, wenn dies in einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung vorgesehen ist.
+
+2. die von der Organisation mitgeteilten Daten, einschließlich personenbezogener Daten, an andere Behörden übermitteln, soweit dies erforderlich ist,
+
+a) um diesen im Rahmen ihrer Zuständigkeit die Bewertung der Einhaltung des Übereinkommens durch die Vertragsstaaten zu ermöglichen oder
+
+b) zur Verfolgung von Straftaten nach diesem Gesetz, dem Außenwirtschaftsgesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder von Straftaten von erheblicher Bedeutung.
 
 (3) Die Begleitgruppe im Sinne des § 9 oder § 9a ist befugt, Daten, einschließlich personenbezogener Daten, über alle Ausfahrbewegungen von der Inspektionsstätte zu erheben und zu speichern, soweit dies zur Durchführung von Inspektionen nach Artikel IX des Übereinkommens und von Untersuchungen nach Artikel X des Übereinkommens erforderlich ist. Dies schließt Videoaufzeichnungen ein. Die Behörde, die die Begleitgruppe bei der Inspektion oder Untersuchung stellt, ist befugt, diese Daten zu speichern und der Inspektionsgruppe zu übermitteln.
 
@@ -142,11 +193,15 @@ Wer eine Tätigkeit ausübt, die nach einer auf Grund der §§ 2 und 3 erlassene
 
 2. der von Deutschland gemeldeten eingeführten oder ausgeführten Menge dieser Chemikalie
 
+(Transferdiskrepanz) mitzuwirken.
+
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
 1. zu bestimmen, für welche Chemikalien Transferdiskrepanzen aufzuklären sind,
 
 2. das Verfahren zur Aufklärung von Transferdiskrepanzen zu regeln.
+
+In Rechtsverordnungen nach Satz 1 Nummer 2 können insbesondere Meldepflichten, Aufzeichnungspflichten, Pflichten zur Aufbewahrung und Vorlage geschäftlicher Unterlagen sowie Auskunftspflichten geregelt werden.
 
 ### § 6b — Aufzeichnungspflichten
 
@@ -155,6 +210,8 @@ Wer eine Tätigkeit ausübt, die nach einer auf Grund der §§ 2 und 3 erlassene
 1. einer Meldepflicht nach einer auf Grund des § 3 erlassenen Rechtsverordnung unterliegt oder
 
 2. Kenntnis davon hat, einer Meldepflicht nach einer auf Grund des § 3 erlassenen Rechtsverordnung im laufenden Jahr zu unterliegen,
+
+ist verpflichtet, nach Maßgabe der Absätze 2 bis 4 und einer Rechtsverordnung auf Grund des Absatzes 5 Aufzeichnungen anzufertigen.
 
 (2) Die Pflicht nach Absatz 1 beginnt, wenn erstmals eine der dort genannten Voraussetzungen erfüllt ist. Die Aufzeichnungen sind unverzüglich nach dem Zeitpunkt anzufertigen, in dem die aufzuzeichnenden Daten entstanden sind.
 
@@ -175,6 +232,8 @@ Wer eine Tätigkeit ausübt, die nach einer auf Grund der §§ 2 und 3 erlassene
 1. um die Einhaltung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen zu überwachen oder
 
 2. zur Durchführung von Inspektionen oder Untersuchungen nach dem Übereinkommen, um die Einhaltung der Vorschriften der Teile VI bis IX des Verifikationsanhangs zu dem Übereinkommen zu überprüfen.
+
+Soweit es zu diesen Zwecken erforderlich ist, kann das Bundesamt für Wirtschaft und Ausfuhrkontrolle verlangen, dass geschäftlichen Unterlagen vorgelegt werden, und Prüfungen bei den Auskunftspflichtigen vornehmen. Zur Vornahme der Prüfungen dürfen Bedienstete des Bundesamts für Wirtschaft und Ausfuhrkontrolle die Geschäftsräume und Betriebsanlagen der Auskunftspflichtigen während der üblichen Betriebs- und Geschäftszeiten betreten. Der Auskunftspflichtige hat die Prüfungen und das Betreten zu dulden.
 
 (3) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle kann von dem Auskunftspflichtigen, der zu Meldungen nach Teil VI oder VII des Verifikationsanhangs zu dem Übereinkommen verpflichtet ist, die Vorlage der Mengenübersichten nach § 6b Absatz 4 für das jeweils letzte abgelaufene Kalenderjahr verlangen.
 
@@ -238,6 +297,22 @@ Wer eine Tätigkeit ausübt, die nach einer auf Grund der §§ 2 und 3 erlassene
 
 4. die die Inspektionsstätte verlassenden Fahrzeuge zu überwachen und zu inspizieren.
 
+Wird der Einsatz chemischer Waffen oder von Unruhebekämpfungsmitteln als Mittel der Kriegsführung behauptet, ist die Inspektionsgruppe ferner befugt,
+
+1. Personen, die durch den behaupteten Einsatz betroffen sein können, auch ohne ihre Einwilligung nach Anordnung des Leiters der Begleitgruppe zu untersuchen, um festzustellen, ob sich Spuren eines Einsatzes chemischer Waffen an ihrem Körper befinden, sowie diese Personen und Augenzeugen des behaupteten Einsatzes zu befragen,
+
+2. medizinisches Personal und andere Personen zu befragen, die die durch den behaupteten Einsatz betroffenen Personen behandelt haben oder sonst mit ihnen in Berührung gekommen sind,
+
+3. Krankenblätter einzusehen und
+
+4. bei der Autopsie von Leichen zugegen zu sein,
+
+soweit dies zur Aufklärung des Sachverhalts erforderlich ist. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird in den Fällen des Satzes 1 Nr. 1 und 2 eingeschränkt. Die richterliche Anordnung nach Satz 1 Nr. 2 ergeht durch das Landgericht, in dessen Bezirk die Durchsuchung erfolgen soll. Für das Verfahren gelten die Vorschriften des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend. Im Falle des Satzes 1 Nummer 4 dürfen durch die Inspektionsgruppe
+
+1. private Fahrzeuge nur bei Gefahr im Verzug nach Anordnung des Leiters der Begleitgruppe inspiziert werden, wenn Tatsachen die Annahme rechtfertigen, dass die Durchsuchung zur Auffindung von Beweismitteln für einen Verstoß gegen Artikel I, V oder VI des Übereinkommens führen wird,
+
+2. zur Überwachung der Ausfahrbewegungen Daten, einschließlich personenbezogener Daten, verarbeitet werden.
+
 (3) Eine Person, die nach Absatz 1 Nummer 3 oder Absatz 2 Satz 2 Nummer 1 oder 2 Fragen zu beantworten hat, kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Sie ist über das Recht zur Verweigerung der Auskunft zu belehren.
 
 (4) Der Beobachter hat das Recht, die Inspektionsgruppe während der Inspektion zu begleiten, soweit es der Leiter der Begleitgruppe gestattet.
@@ -282,6 +357,8 @@ Wer eine Tätigkeit ausübt, die nach einer auf Grund der §§ 2 und 3 erlassene
 
 17. dem Bundesamt für Wirtschaft und Ausfuhrkontrolle die für die Aushandlung, den Abschluss und die Einhaltung von Vereinbarungen über Einrichtungen erforderlichen Auskünfte zu erteilen.
 
+Im Falle des Satzes 2 Nummer 12 ist der Verpflichtete befugt, Daten, einschließlich personenbezogener Daten, zu erheben und zu speichern und der Begleitgruppe zu übermitteln.
+
 (2) Ein Verpflichteter nach § 8 Absatz 1 oder 2 kann die Mitwirkung insoweit verweigern, als er hierdurch sich selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Der Auskunftspflichtige ist über das Recht zur Verweigerung einer Auskunft zu belehren.
 
 ### § 12 — Durchführung von Inspektionen
@@ -320,11 +397,19 @@ Werden die Inspektionsziele nach den Teilen VI bis IX des Verifikationsanhangs z
 
 2. zu dulden, dass die Organisation nach Teil II Nummer 64 des Verifikationsanhangs zu dem Übereinkommen Klarstellungsbesuche zum nachträglichen Erreichen der Inspektionsziele durchführt.
 
+Im Falle des Satzes 1 Nummer 1 kann die für die Inspektion zuständige Behörde vor Ort überprüfen, ob mit den vom Verpflichteten ergriffenen Maßnahmen die Inspektionsziele nachträglich erreicht werden können. Im Falle des Satzes 1 Nummer 2 gelten die Regelungen zu Inspektionen entsprechend.
+
 ### § 15 — Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnunga)nach § 2 Absatz 3 Nummer 2 oderb)nach § 3 nach § 2 Absatz 3 Nummer 2 oder nach § 3 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+1. einer Rechtsverordnung
+
+a) nach § 2 Absatz 3 Nummer 2 oder
+
+b) nach § 3
+
+zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. unrichtige oder unvollständige Angaben tatsächlicher Art macht oder benutzt, um für sich oder einen anderen eine Genehmigung zu erschleichen, die nach einer zur Durchführung dieses Gesetzes erlassenen Rechtsverordnung erforderlich ist,
 
@@ -352,6 +437,8 @@ Werden die Inspektionsziele nach den Teilen VI bis IX des Verifikationsanhangs z
 
 2. einer Rechtsverordnung nach § 2 Absatz 1 Satz 2 Nummer 2 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Strafvorschrift verweist,
 
+wenn die Tat nicht nach § 20 des Gesetzes über die Kontrolle von Kriegswaffen mit Strafe bedroht ist.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer einer Rechtsverordnung nach § 2 Absatz 1 Satz 2 Nummer 3 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Strafvorschrift verweist, wenn die Tat nicht nach § 20 des Gesetzes über die Kontrolle von Kriegswaffen mit Strafe bedroht ist.
 
 (3) In besonders schweren Fällen des Absatzes 1 ist die Strafe Freiheitsstrafe nicht unter zwei Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter
@@ -376,6 +463,8 @@ Werden die Inspektionsziele nach den Teilen VI bis IX des Verifikationsanhangs z
 
 3. eine in Nummer 1 bezeichnete Handlung fördert,
 
+wenn die Tat nicht nach § 20 des Gesetzes über die Kontrolle von Kriegswaffen mit Strafe bedroht ist.
+
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
 
 (3) Handelt der Täter in den Fällen des Absatzes 1 leichtfertig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
@@ -391,6 +480,8 @@ Werden die Inspektionsziele nach den Teilen VI bis IX des Verifikationsanhangs z
 1. Gegenstände, auf die sich die Ordnungswidrigkeit oder die Straftat bezieht, und
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden.
 
 (2) § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
 

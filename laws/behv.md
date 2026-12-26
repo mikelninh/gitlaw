@@ -2,7 +2,7 @@
 
 **Abkürzung:** BEHV
 **Ausfertigungsdatum:** 2020-12-17
-**Stand:** Geändert durch Art. 1 V v. 21.6.2023 I Nr. 163
+**Stand:** Zuletzt geändert durch Art. 2 G v. 30.11.2026 I Nr. 359
 
 ---
 
@@ -24,17 +24,29 @@ Auf Grund des § 10 Absatz 3 des Brennstoffemissionshandelsgesetzes vom 12. Deze
 
 Für diese Verordnung gelten neben den Begriffsbestimmungen des Brennstoffemissionshandelsgesetzes und der BEHG-Carbon-Leakage-Verordnung vom 21. Juli 2021 (BGBl. I S. 3129) in der jeweils geltenden Fassung die folgenden Begriffsbestimmungen:
 
-1. Arbeitstag: ein Tag des Jahres von Montag bis Freitag, sofern kein Feiertag im nationalen Emissionshandelsregister eingetragen ist;
+1. Arbeitstag:
 
-2. Kontoangaben: alle Angaben, die zur Eröffnung eines Kontos erforderlich sind, einschließlich aller Angaben über die zugewiesenen kontobevollmächtigten Personen;
+ein Tag des Jahres von Montag bis Freitag, sofern kein Feiertag im nationalen Emissionshandelsregister eingetragen ist;
 
-3. Kontobevollmächtigte Person: eine natürliche geschäftsfähige Person, die im Namen eines Kontoinhabers für dessen Konto Vorgänge und Transaktionen veranlassen und bestätigen darf;
+2. Kontoangaben:
 
-4. Kontoinhaber: eine natürliche oder juristische Person oder Personengesellschaft, die über ein Konto im nationalen Emissionshandelsregister verfügt;
+alle Angaben, die zur Eröffnung eines Kontos erforderlich sind, einschließlich aller Angaben über die zugewiesenen kontobevollmächtigten Personen;
 
-5. Transaktion: die Übertragung, Abgabe oder Löschung eines Emissionszertifikats;
+3. Kontobevollmächtigte Person:
 
-6. Vorgang: jede Maßnahme im Zusammenhang mit einem Konto, die keine Transaktion ist;
+eine natürliche geschäftsfähige Person, die im Namen eines Kontoinhabers für dessen Konto Vorgänge und Transaktionen veranlassen und bestätigen darf;
+
+4. Kontoinhaber:
+
+eine natürliche oder juristische Person oder Personengesellschaft, die über ein Konto im nationalen Emissionshandelsregister verfügt;
+
+5. Transaktion:
+
+die Übertragung, Abgabe oder Löschung eines Emissionszertifikats;
+
+6. Vorgang:
+
+jede Maßnahme im Zusammenhang mit einem Konto, die keine Transaktion ist;
 
 7. zuständige Behörde: die zuständige Behörde gemäß § 13 Absatz 1 des Brennstoffemissionshandelsgesetzes.
 
@@ -50,9 +62,11 @@ Für diese Verordnung gelten neben den Begriffsbestimmungen des Brennstoffemissi
 
 1. für die Jahre 2021 bis 2025 zu einem Festpreis verkauft,
 
-2. für das Jahr 2026 innerhalb eines Preiskorridors versteigert und hinsichtlich der Überschussmenge und der Nachkaufmenge jeweils zu einem Festpreis verkauft und
+2. für die Jahre 2026 und 2027 innerhalb eines Preiskorridors versteigert und hinsichtlich der Überschussmenge und der Nachkaufmenge jeweils zu einem Festpreis verkauft und
 
-3. für die Jahre ab 2027 zu einem marktbasierten Preis verkauft.
+3. für die Jahre ab 2028 zu einem marktbasierten Preis verkauft.
+
+Versteigerungen gemäß Unterabschnitt 3 werden am geregelten Markt der beauftragten Stelle durchgeführt. Sonstige Veräußerungen können außerhalb eines geregelten Marktes durchgeführt werden.
 
 ### § 4 — Voraussetzungen für die Beauftragung der beauftragten Stelle
 
@@ -92,6 +106,8 @@ Die beauftragte Stelle ist verpflichtet, ab dem Beginn des Veräußerungsverfahr
 
 3. Anzahl der veräußerten Emissionszertifikate.
 
+Erwerber im Sinne von Satz 1 ist sowohl derjenige, der für sich selbst Emissionszertifikate erwirbt, als auch der Dritte im Sinne des § 5 Absatz 2.
+
 (3) Die beauftragte Stelle ist verpflichtet, alle Prozesse des Veräußerungsverfahrens einschließlich der Zulassung der Teilnehmer kontinuierlich zu beobachten. Sofern es Anzeichen für die Begehung von Betrug oder sonstigen Vermögensdelikten gibt, ergreift die beauftragte Stelle geeignete Gegenmaßnahmen. Sie übermittelt der zuständigen Stelle in diesen Fällen unverzüglich die erforderlichen Angaben. Die zuständige Stelle prüft auf Basis dieser Übermittlung die Anordnung weiterer Gegenmaßnahmen und ordnet gegenüber der beauftragten Stelle die Ergreifung an, wenn sie dies für erforderlich erachtet. Weitergehende aufsichtsrechtliche Bestimmungen bleiben unberührt.
 
 (4) Die zuständige Stelle und die beauftragte Stelle sind befugt, personenbezogene Daten gemäß § 5 Absatz 3, § 9, § 10 Absatz 1 und § 15 zu erheben, zu speichern, zu verwenden und sich gegenseitig zu übermitteln, soweit dies erforderlich ist für
@@ -108,7 +124,7 @@ Die beauftragte Stelle ist verpflichtet, ab dem Beginn des Veräußerungsverfahr
 
 (2) Die beauftragte Stelle ist berechtigt, für die Durchführung der Veräußerung ein einheitliches Entgelt pro veräußertem Emissionszertifikat von den zugelassenen Teilnehmern zu verlangen. Die Höhe dieses Entgelts soll vergleichbar sein mit den Entgelten, die im Sekundärhandel mit Emissionszertifikaten oder in den Versteigerungen nach § 10 des Treibhausgas-Emissionshandelsgesetzes erhoben werden. Die beauftragte Stelle hat vor dem Beginn des Veräußerungsverfahrens die Höhe des Entgeltes auf ihrer Internetseite zu veröffentlichen.
 
-(3) Für den Verkauf von Emissionszertifikaten zu einem marktbasierten Preis für die Jahre ab 2027 gemäß § 16 kann die beauftragte Stelle von Absatz 2 abweichende Entgelte verlangen, um der reduzierten Gesamtveräußerungsmenge Rechnung zu tragen.
+(3) Für den Verkauf von Emissionszertifikaten zu einem marktbasierten Preis für die Jahre ab 2028 gemäß § 16 kann die beauftragte Stelle von Absatz 2 abweichende Entgelte verlangen, um der reduzierten Gesamtveräußerungsmenge Rechnung zu tragen.
 
 ## Unterabschnitt 2: Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre 2021 bis 2025 zum Festpreis
 
@@ -126,19 +142,23 @@ Abweichend von § 5 lässt die beauftragte Stelle Zulassungsberechtigte für den
 
 5. den Nachweis einer Eintragung, sofern der Zulassungsberechtigte eine juristische Person oder Personengesellschaft ist, die nicht in einem deutschen Handelsregister registriert ist.
 
+Weitere Angaben und Nachweise kann die beauftragte Stelle im Rahmen der Zulassung nur verlangen, sofern sie die Erforderlichkeit dieser zusätzlichen Angaben oder Nachweise gegenüber der zuständigen Stelle nachgewiesen und die zuständige Stelle der Erhebung dieser Angaben oder der Vorlage der Nachweise zugestimmt hat.
+
 ### § 10 — Bestimmung der Nachkaufmenge, Mindestkaufmenge
 
 (1) Für die Anwendung von § 10 Absatz 2 Satz 3 des Brennstoffemissionshandelsgesetzes gilt die Menge an Emissionszertifikaten als in einem der Kalenderjahre 2021 bis 2025 erworben, die ein Verantwortlicher am Ende dieses Kalenderjahres auf seinem Compliance-Konto hält, sofern es sich dabei um Emissionszertifikate handelt, die zur Erfüllung der Abgabeverpflichtung für dieses Kalenderjahr gültig sind.
 
 (2) Die Mindestmenge für den Erwerb von Emissionszertifikaten bei der beauftragten Stelle beträgt ein Emissionszertifikat.
 
-## Unterabschnitt 3: Besondere Vorschriften für die Veräußerung von Emissionszertifikaten für das Jahr 2026
+## Unterabschnitt 3: Besondere Vorschriften für die Veräußerung von Emissionszertifikaten für die Jahre 2026 und 2027
 
 ### § 11 — Versteigerungsmenge, Versteigerungstermine
 
 (1) Die Gesamtversteigerungsmenge für das Jahr 2026 ergibt sich aus der in § 44 Absatz 2 für das Jahr 2026 vorgesehenen jährlichen Emissionsmenge zuzüglich der gemäß § 45 für das Jahr 2026 veröffentlichten jährlichen Erhöhungsmenge und abzüglich des zusätzlichen Bedarfs nach § 5 Absatz 1 des Brennstoffemissionshandelsgesetzes in der Einführungsphase. Der zusätzliche Bedarf nach Satz 1 ergibt sich aus der Summe aus den für die Jahre 2021 bis 2024 nach § 46 Absatz 3 veröffentlichten Mengen der bereinigten Zusatzbedarfe und einem für das Jahr 2025 anzusetzenden Zusatzbedarf im Umfang von 39 Millionen Emissionszertifikaten. Die zuständige Stelle veröffentlicht die Gesamtversteigerungsmenge nach Satz 1 bis zum 30. April 2026 auf ihrer Internetseite.
 
-(2) Sinkt die nach einem Versteigerungstermin verbleibende Gesamtversteigerungsmenge unter das Dreifache der pro Versteigerungstermin vorgesehenen Menge, finden nach diesem Versteigerungstermin nur noch zwei weitere Versteigerungstermine im Jahr 2026 statt. In dem letzten Versteigerungstermin im Jahr 2026 wird die gesamte noch verbleibende Versteigerungsmenge angeboten. Für die in Satz 1 genannten zwei weiteren Versteigerungstermine findet § 12 Absatz 4 Satz 1 bis 3 keine Anwendung. Sofern etwaig wegfallende Versteigerungstermine bereits im Versteigerungskalender angekündigt worden sind, gilt für die Information über die Aufhebung dieser Termine eine verkürzte Ankündigungsfrist von einer Woche.
+(1a) Die Gesamtversteigerungsmenge für das Jahr 2027 ergibt sich aus der in § 44 Absatz 2 für das Jahr 2027 vorgesehenen jährlichen Emissionsmenge zuzüglich der gemäß § 45 für das Jahr 2027 veröffentlichten jährlichen Erhöhungsmenge. Die zuständige Stelle veröffentlicht die Gesamtversteigerungsmenge nach Satz 1 bis zum 31. Dezember 2026 auf ihrer Internetseite.
+
+(2) Sinkt in einem der Kalenderjahre 2026 oder 2027 die nach einem Versteigerungstermin verbleibende Gesamtversteigerungsmenge für das jeweilige Kalenderjahr unter das Dreifache der pro Versteigerungstermin vorgesehenen Menge, finden nach diesem Versteigerungstermin nur noch zwei weitere Versteigerungstermine in dem jeweiligen Kalenderjahr statt. In dem letzten Versteigerungstermin des jeweiligen Kalenderjahres wird die gesamte noch verbleibende Versteigerungsmenge angeboten. Für die in Satz 1 genannten zwei weiteren Versteigerungstermine findet § 12 Absatz 4 Satz 1 bis 3 keine Anwendung. Sofern etwaig wegfallende Versteigerungstermine bereits im Versteigerungskalender angekündigt worden sind, gilt für die Information über die Aufhebung dieser Termine eine verkürzte Ankündigungsfrist von einer Woche.
 
 (3) Ein Versteigerungstermin wird annulliert, wenn
 
@@ -146,17 +166,27 @@ Abweichend von § 5 lässt die beauftragte Stelle Zulassungsberechtigte für den
 
 2. die Annullierung als Maßnahme nach § 7 Absatz 3 angeordnet wird.
 
+Sofern das Handelssystem zu einem der vorgesehenen Versteigerungstermine wegen einer technischen Störung nicht zur Verfügung steht, findet der vorgesehene Versteigerungstermin nicht statt. In den Fällen der Sätze 1 und 2 wird die für den annullierten Versteigerungstermin vorgesehene Versteigerungsmenge nicht von der verbleibenden Gesamtversteigerungsmenge für das jeweilige Kalenderjahr abgezogen. Soweit erforderlich, wird der nach Satz 1 oder 2 entfallene Versteigerungstermin unverzüglich nachgeholt. Für die Ankündigung dieses Nachholtermins gilt eine verkürzte Ankündigungsfrist von mindestens einer Woche.
+
 ### § 12 — Versteigerungsverfahren
 
 (1) Die Mindestgebotsmenge beträgt ein Emissionszertifikat. In einem Versteigerungstermin darf die Summe der einzelnen Gebote eines einzelnen Bieters je Auslieferungskonto nicht höher sein als 50 Prozent der für diesen Versteigerungstermin vorgesehenen Versteigerungsmenge. Für das Versteigerungsverfahren sind nur Gebote zugelassen, bei denen der gebotene Preis je Emissionszertifikat (Gebotspreis) mindestens 55 Euro und maximal 65 Euro beträgt.
+
+(1a) Für die Versteigerungen im Kalenderjahr 2027 gelten abweichend von Absatz 1 Satz 2 die folgenden Vorgaben für die Gebotsabgabe:
+
+1. zulässig sind nur Gebote zur Auslieferung auf ein Compliance-Konto nach § 19 Absatz 1 Nummer 2 und
+
+2. die Summe der einzelnen Gebote je Compliance-Konto in einem Versteigerungstermin darf nicht höher sein als 20 Prozent der für diesen Versteigerungstermin vorgesehenen Versteigerungsmenge.
 
 (2) Das Versteigerungsverfahren erfolgt nach dem Einheitspreisverfahren mit einer Bieterrunde pro Versteigerung. Jeder Bieter kann jeweils nur die eigenen abgegebenen Gebote einsehen.
 
 (3) Zu dem von der die Versteigerung durchführenden Stelle festgesetzten Zeitpunkt werden die abgegebenen Gebote nach der Höhe des Gebotspreises gereiht. Die in den Geboten dargelegten Gebotsmengen werden aufsummiert, beginnend bei dem höchsten Gebotspreis. Der Preis des Gebotes, bei dem die aufsummierten Gebotsmengen die angebotene Menge an Emissionszertifikaten erreichen oder überschreiten, ist der Zuschlagspreis. Alle Gebote, die in die Summenbildung eingegangen sind und deren Gebotspreis höher ist als der Zuschlagspreis, werden entsprechend der Höhe des Zuschlagspreises zugeteilt. Sofern die Summe der Gebote zum Zuschlagspreis höher ist als die verbleibende Versteigerungsmenge, wird jedes dieser Gebote im Verhältnis der verbleibenden Versteigerungsmenge zur Gesamtgebotsmenge zum Zuschlagspreis zugeteilt.
 
-(4) Liegt der Zuschlagspreis in einem Versteigerungstermin bei 65 Euro und überschreitet die Gesamtgebotsmenge zum Zuschlagspreis die Versteigerungsmenge, erhalten alle Bieter, die zum Zuschlagspreis geboten haben, abweichend von Absatz 3 die von ihnen gebotene Menge, sofern die Gesamtgebotsmenge zum Zuschlagspreis nicht höher liegt als das Doppelte der vorgesehenen Versteigerungsmenge in diesem Versteigerungstermin. Sofern die Gesamtgebotsmenge zum Zuschlagspreis das Doppelte der vorgesehenen Versteigerungsmenge überschreitet, wird jedes Gebot im Verhältnis der doppelten vorgesehenen Versteigerungsmenge zur Gesamtgebotsmenge zum Zuschlagspreis zugeteilt. Die nach den Sätzen 1 und 2 über die vorgesehene Versteigerungsmenge hinaus zugeteilten Emissionszertifikate werden von der verbleibenden Gesamtversteigerungsmenge für das Jahr 2026 abgezogen und die Anzahl der verbleibenden Versteigerungstermine wird abweichend von § 6 Satz 1 entsprechend reduziert. Sofern die wegfallenden Versteigerungstermine bereits im Versteigerungskalender angekündigt worden sind, gilt für die Information über die Aufhebung dieser Termine eine verkürzte Ankündigungsfrist von einer Woche.
+(4) Liegt der Zuschlagspreis in einem Versteigerungstermin bei 65 Euro und überschreitet die Gesamtgebotsmenge zum Zuschlagspreis die Versteigerungsmenge, erhalten alle Bieter, die zum Zuschlagspreis geboten haben, abweichend von Absatz 3 die von ihnen gebotene Menge, sofern die Gesamtgebotsmenge zum Zuschlagspreis nicht höher liegt als das Doppelte der vorgesehenen Versteigerungsmenge in diesem Versteigerungstermin. Sofern die Gesamtgebotsmenge zum Zuschlagspreis das Doppelte der vorgesehenen Versteigerungsmenge überschreitet, wird jedes Gebot im Verhältnis der doppelten vorgesehenen Versteigerungsmenge zur Gesamtgebotsmenge zum Zuschlagspreis zugeteilt. Die nach den Sätzen 1 und 2 über die vorgesehene Versteigerungsmenge hinaus zugeteilten Emissionszertifikate werden von der verbleibenden Gesamtversteigerungsmenge für das jeweilige Kalenderjahr abgezogen und die Anzahl der verbleibenden Versteigerungstermine wird abweichend von § 6 Satz 1 entsprechend reduziert. Sofern die wegfallenden Versteigerungstermine bereits im Versteigerungskalender angekündigt worden sind, gilt für die Information über die Aufhebung dieser Termine eine verkürzte Ankündigungsfrist von einer Woche.
 
 (5) Beträgt die gesamte noch verbleibende Versteigerungsmenge vor einem Versteigerungstermin weniger als ein Drittel der Gesamtversteigerungsmenge, findet Absatz 4 Satz 1 und 2 für diesen Versteigerungstermin keine Anwendung.
+
+> (+++ § 12 Abs. 4: Zur Nichtanwendung vgl. § 11 Abs. 2 +++) Unterabschn. 2 bis 4 (§§ 9 bis 17): Früherer Unterabschn. 2 (Überschrift vor § 5) aufgeh. durch Art. 1 Nr. 6 V v. 11.9.2025 I Nr. 209 mWv 16.9.2025, Unterabschn. 2 bis 4 (§§ 9 bis 17) eingef. durch Art. 1 Nr. 11 V v. 11.9.2025 I Nr. 209 mWv 16.9.2025
 
 ### § 13 — Berichtspflichten und Überwachung durch die beauftragte Stelle
 
@@ -166,39 +196,53 @@ Abweichend von § 5 lässt die beauftragte Stelle Zulassungsberechtigte für den
 
 2. die Verteilung der Gebote sowie
 
-3. Kennziffern der Versteigerung, insbesondere über a)die Gesamtzahl der Bieter,b)die Zahl der erfolgreichen Bieter,c)das Verhältnis der gesamten Gebotsmenge zur Versteigerungsmenge,d)die Spanne der Gebotspreise sowiee)die nach dem Versteigerungstermin noch verbleibende Gesamtversteigerungsmenge für das Jahr 2026. die Gesamtzahl der Bieter, die Zahl der erfolgreichen Bieter, das Verhältnis der gesamten Gebotsmenge zur Versteigerungsmenge, die Spanne der Gebotspreise sowie die nach dem Versteigerungstermin noch verbleibende Gesamtversteigerungsmenge für das Jahr 2026.
+3. Kennziffern der Versteigerung, insbesondere über
 
-(2) Im Rahmen der Beobachtungspflicht nach § 7 Absatz 3 Satz 1 hat die beauftragte Stelle insbesondere darauf zu achten, ob es bei den Versteigerungsterminen Anzeichen für ein Bieterverhalten gibt, das auf eine Verzerrung des Zuschlagspreises gerichtet ist. Bei Feststellung entsprechender Anzeichen ergreift die beauftragte Stelle geeignete Gegenmaßnahmen. Sie informiert die börsenrechtlich zuständige Aufsichtsbehörde sowie die zuständige Stelle unverzüglich über die ergriffenen Maßnahmen. Im Fall einer Information nach Satz 3 oder § 7 Absatz 3 Satz 3 kann die zuständige Stelle die Gesamtgebotsmenge je Bieter über § 12 Absatz 1 Satz 2 hinaus beschränken oder sonstige bei Versteigerungen von Berechtigungen übliche Gegenmaßnahmen festlegen. Die beauftragte Stelle stellt sicher, dass die Maßnahmen börsenüblich bekannt gemacht werden.
+a) die Gesamtzahl der Bieter,
+
+b) die Zahl der erfolgreichen Bieter,
+
+c) das Verhältnis der gesamten Gebotsmenge zur Versteigerungsmenge,
+
+d) die Spanne der Gebotspreise sowie
+
+e) die nach dem Versteigerungstermin noch verbleibende Gesamtversteigerungsmenge für das jeweilige Kalenderjahr.
+
+Die beauftragte Stelle stellt sicher, dass der Zuschlagspreis zeitnah und börsenüblich bekannt gemacht wird.
+
+(2) Im Rahmen der Beobachtungspflicht nach § 7 Absatz 3 Satz 1 hat die beauftragte Stelle insbesondere darauf zu achten, ob es bei den Versteigerungsterminen Anzeichen für ein Bieterverhalten gibt, das auf eine Verzerrung des Zuschlagspreises gerichtet ist. Bei Feststellung entsprechender Anzeichen ergreift die beauftragte Stelle geeignete Gegenmaßnahmen. Sie informiert die börsenrechtlich zuständige Aufsichtsbehörde sowie die zuständige Stelle unverzüglich über die ergriffenen Maßnahmen. Im Fall einer Information nach Satz 3 oder § 7 Absatz 3 Satz 3 kann die zuständige Stelle die Gesamtgebotsmenge je Bieter über § 12 Absatz 1 Satz 2 oder Absatz 1a hinaus beschränken oder sonstige bei Versteigerungen von Berechtigungen übliche Gegenmaßnahmen festlegen. Die beauftragte Stelle stellt sicher, dass die Maßnahmen börsenüblich bekannt gemacht werden.
 
 ### § 14 — Verkauf der Überschussmenge
 
-Nach vollständiger Versteigerung der Gesamtversteigerungsmenge nach § 11 Absatz 1 verkauft die beauftragte Stelle im Jahr 2026 Emissionszertifikate zu einem Überschussmengenpreis von 68 Euro pro Emissionszertifikat. Für die Durchführung dieses Verkaufs gelten die Regelungen nach den §§ 9 und 10 entsprechend.
+Nach vollständiger Versteigerung der jeweiligen Gesamtversteigerungsmenge nach § 11 verkauft die beauftragte Stelle Emissionszertifikate
+
+1. im Jahr 2026 zu einem Überschussmengenpreis von 68 Euro pro Emissionszertifikat und
+
+2. im Jahr 2027 zu einem Überschussmengenpreis von 71 Euro pro Emissionszertifikat.
+
+Für die Durchführung dieses Verkaufs gelten die Regelungen nach den §§ 9 und 10 entsprechend.
 
 ### § 15 — Verkauf der Nachkaufmenge
 
-Im Jahr 2027 verkauft die beauftragte Stelle bis zum 31. August weitere Emissionszertifikate für das Jahr 2026 zu einem Nachkaufmengenpreis von 70 Euro pro Emissionszertifikat. Verantwortliche können bis zu 10 Prozent der im Jahr 2026 erworbenen Emissionszertifikate in dem in Satz 1 genannten Zeitraum zur Erfüllung der Abgabepflicht nach § 8 des Brennstoffemissionshandelsgesetzes für das Jahr 2026 erwerben. Für die Durchführung des Verkaufs nach Satz 1 gelten die Regelungen nach den §§ 9 und 10 entsprechend.
+Die beauftragte Stelle verkauft
 
-## Unterabschnitt 4: Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre ab dem Jahr 2027
+1. bis zum 31. August 2027 weitere Emissionszertifikate für das Jahr 2026 zu einem Nachkaufmengenpreis von 70 Euro pro Emissionszertifikat und
 
-### § 16 — Fortführung des nationalen Brennstoffemissionshandels für die Jahre ab dem Jahr 2027
+2. bis zum 31. August 2028 weitere Emissionszertifikate für das Jahr 2027 zu einem Nachkaufmengenpreis von 73 Euro pro Emissionszertifikat.
 
-(1) Für die Jahre ab 2027 ist die Veräußerung nicht auf die nach § 44 Absatz 2a festgelegte Emissionsmenge beschränkt. Für den Fall der Überschreitung der Emissionsmenge gilt § 5 Absatz 1 des Brennstoffemissionshandelsgesetzes entsprechend.
+Verantwortliche können bis zu 10 Prozent der in dem jeweils vorangegangenen Kalenderjahr erworbenen Emissionszertifikate in dem in Satz 1 genannten Zeitraum zur Erfüllung der Abgabepflicht nach § 8 des Brennstoffemissionshandelsgesetzes für das jeweils vorangegangene Kalenderjahr erwerben. Für die Durchführung des Verkaufs nach Satz 1 gelten die Regelungen nach den §§ 9 und 10 entsprechend.
 
-(2) Für Brennstoffemissionen in den Jahren ab 2027 findet § 10 Absatz 1 Satz 2 des Brennstoffemissionshandelsgesetzes keine Anwendung. Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes einem der Kalenderjahre ab 2027 zugeordnet sind, werden in dem betreffenden Kalenderjahr zu einem marktbasierten Preis verkauft. Im Jahr 2027 beginnt der Verkauf von Emissionszertifikaten ab dem dritten Quartal. Für die Durchführung dieses Verkaufs gelten die Regelungen nach den §§ 9 und 10 entsprechend. Abweichend von § 6 Satz 1 ist die beauftragte Stelle verpflichtet, ab dem Beginn des Verkaufsverfahrens mindestens einen Termin pro Monat zum Verkauf der Emissionszertifikate anzubieten. Satz 5 gilt nicht im Fall von Anordnungen der zuständigen Stelle zur Gewährleistung eines geordneten Verkaufsbetriebs.
+## Unterabschnitt 4: Besondere Vorschriften für den Verkauf von Emissionszertifikaten für die Jahre ab dem Jahr 2028
 
-(3) Der marktbasierte Preis nach Absatz 2 Satz 2 entspricht dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal. Die zuständige Stelle veröffentlicht auf ihrer Internetseite die Höhe des marktbasierten Preises für jedes Quartal mit einem Vorlauf von mindestens zwei Monaten vor Beginn des jeweiligen Quartals.
+### § 16 — Fortführung des nationalen Brennstoffemissionshandels für die Jahre ab dem Jahr 2028
 
-(4) Im Fall der Verschiebung nach § 17 beginnt der Verkauf von Emissionszertifikaten, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2028 zugeordnet sind, ab dem dritten Quartal des Jahres 2028. Für den Verkauf von Emissionszertifikaten nach Satz 1 findet Absatz 3 Satz 1 entsprechende Anwendung.
+(1) Für die Jahre ab 2028 ist die Veräußerung nicht auf die nach § 44 Absatz 2 festgelegte Emissionsmenge beschränkt. Für den Fall der Überschreitung der Emissionsmenge gilt § 5 Absatz 1 des Brennstoffemissionshandelsgesetzes entsprechend.
 
-### § 17 — Sonderregelung bei Verschiebung des Beginns des EU-Brennstoffemissionshandels
+(2) Für Brennstoffemissionen in den Jahren ab 2028 findet § 10 Absatz 1 Satz 2 des Brennstoffemissionshandelsgesetzes keine Anwendung. Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes einem der Kalenderjahre ab 2028 zugeordnet sind, werden in dem betreffenden Kalenderjahr zu einem marktbasierten Preis verkauft. Für die Durchführung dieses Verkaufs gelten die Regelungen nach den §§ 9 und 10 entsprechend. Abweichend von § 6 Satz 1 ist die beauftragte Stelle verpflichtet, ab dem Beginn des Verkaufsverfahrens mindestens einen Termin pro Monat zum Verkauf der Emissionszertifikate anzubieten. Satz 5 gilt nicht im Fall von Anordnungen der zuständigen Stelle zur Gewährleistung eines geordneten Verkaufsbetriebs.
 
-(1) Im Fall der Verschiebung des Beginns des EU-Brennstoffemissionshandels nach Artikel 30k Absatz 2 der Richtlinie 2003/87/EG wird das Brennstoffemissionshandelsgesetz in seinem am 31. Dezember 2026 geltenden Anwendungsbereich für Brennstoffemissionen des Jahres 2027 fortgeführt. § 16 Absatz 1 und 2 Satz 1 gilt für diesen Fall entsprechend.
+(3) Der marktbasierte Preis nach Absatz 2 Satz 2 entspricht dem mengengewichteten Durchschnittspreis der Versteigerungen von Emissionszertifikaten nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal. Im Jahr 2028 beginnt der Verkauf von Emissionszertifikaten ab dem dritten Quartal. Die zuständige Stelle veröffentlicht auf ihrer Internetseite die Höhe des marktbasierten Preises für jedes Quartal mit einem Vorlauf von mindestens zwei Monaten vor Beginn des jeweiligen Quartals.
 
-(2) Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2027 zugeordnet sind, werden ab dem dritten Quartal 2027 zu einem marktbasierten Preis verkauft. Dieser marktbasierte Preis entspricht dem mengengewichteten Durchschnittspreis der Versteigerungen von Berechtigungen nach § 10 Absatz 1 des Treibhausgas-Emissionshandelsgesetzes in dem jeweils vorletzten vorangegangenen Quartal.
-
-(3) Die zuständige Stelle veröffentlicht die Höhe des marktbasierten Preises nach Absatz 2 Satz 2 für jedes Quartal mit einem Vorlauf von mindestens zwei Monaten vor Beginn des jeweiligen Quartals. Für die Durchführung des Verkaufs nach Absatz 2 Satz 1 gelten die Regelungen nach den §§ 9 und 10 entsprechend.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 11.9.2025 I Nr. 209 +++)
+### § 17 — (weggefallen)
 
 ## Unterabschnitt 1: Allgemeine Bestimmungen
 
@@ -245,6 +289,8 @@ Im Jahr 2027 verkauft die beauftragte Stelle bis zum 31. August weitere Emission
 1. für die Eröffnung eines Compliance-Kontos die Angaben gemäß Anlage 2 und Anlage 4 Nummer 1 Buchstabe a oder, wenn der Antragsteller eine natürliche Person ist, Anlage 4 Nummer 2. Sofern es zur Feststellung der Identität und Legitimität des Antragstellers zusätzlich erforderlich ist, fordert die zuständige Behörde für die Eröffnung eines Compliance-Kontos vom Antragsteller zusätzlich die Übermittlung von Angaben gemäß Anlage 4 Nummer 1 Buchstabe b und c. Der für den Kontoinhaber angegebene Name für ein Compliance-Konto muss mit dem Namen der natürlichen Person, juristischen Person oder Personengesellschaft übereinstimmen, die nach dem Energiesteuergesetz steuerpflichtig ist;
 
 2. für die Eröffnung eines Veräußerungs- oder Handelskontos die Angaben gemäß Anlage 2 und Anlage 3 Nummer 1 Buchstabe a bis d oder, wenn der Antragsteller eine natürliche Person ist, Anlage 3 Nummer 2. Sofern es zur Feststellung der Identität und Legitimität des Antragstellers zusätzlich erforderlich ist, fordert die zuständige Behörde für die Eröffnung eines Veräußerungs- oder Handelskontos zusätzlich die Übermittlung von Angaben gemäß Anlage 3 Nummer 1 Buchstabe e bis h.
+
+Enthält ein Antrag auf Kontoeröffnung nicht die vollständigen Angaben, ist der Antragsteller verpflichtet, diese innerhalb einer von der zuständigen Behörde festzusetzenden Frist zu übermitteln. Sofern ein Antragsteller gemäß den Artikeln 15 bis 18 der Verordnung (EU) Nr. 389/2013 der Kommission vom 2. Mai 2013 zur Festlegung eines Unionsregisters gemäß der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates und den Entscheidungen Nr. 280/2004/EG und Nr. 406/2009/EG des Europäischen Parlaments und des Rates sowie zur Aufhebung der Verordnungen (EU) Nr. 920/2010 und (EU) Nr. 1193/2011 der Kommission (ABl. L 122 vom 3.5.2013, S. 1; L 119 vom 9.5.2017, S. 22), die zuletzt durch die Delegierte Verordnung (EU) 2019/1122 (ABl. L 177 vom 2.7.2019, S. 3) geändert worden ist, gemäß den Artikeln 13 bis 16 der Delegierten Verordnung (EU) 2019/1122 der Kommission vom 12. März 2019 zur Ergänzung der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates im Hinblick auf die Funktionsweise des Unionsregisters (ABl. L 177 vom 2.7.2019, S. 3), die durch die Delegierte Verordnung (EU) 2019/1124 (ABl. L 177 vom 2.7.2019, S. 66) geändert worden ist, oder gemäß § 26 der Upstream-Emissionsminderungs-Verordnung vom 22. Januar 2018 (BGBl. I S. 169), die durch Artikel 104 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, bereits ein Konto bei der zuständigen Behörde eröffnet hat und die dafür übermittelten Angaben im Zeitpunkt der Antragstellung nach Satz 1 vollständig und richtig sind, ist abweichend von Satz 2 die Übermittlung von Angaben gemäß Anlage 3 und Anlage 4 durch den Antragsteller an die zuständige Behörde nicht erforderlich.
 
 (2) Die zuständige Behörde kann einen Antrag auf Kontoeröffnung ablehnen, wenn
 
@@ -324,6 +370,8 @@ Im Jahr 2027 verkauft die beauftragte Stelle bis zum 31. August weitere Emission
 
 3. der Verantwortliche für jedes Jahr, in dem eine Emissionshandelspflicht bestand, gemäß § 37 eine Anzahl an Emissionszertifikaten abgegeben hat, die größer oder gleich seinen zu berichtenden Brennstoffemissionen war.
 
+Die Voraussetzungen gemäß Satz 1 Nummer 2 und 3 gelten nicht, wenn der Verantwortliche sie dauerhaft nicht mehr erfüllen kann.
+
 (4) Wurden in einem Handelskonto innerhalb von zwei Jahren keine Transaktionen verbucht, schließt die zuständige Behörde das Handelskonto, nachdem sie dem Kontoinhaber mitgeteilt hat, dass das Handelskonto innerhalb von 40 Arbeitstagen geschlossen wird und bei der zuständigen Behörde innerhalb dieser Frist kein Widerspruch zu dieser Entscheidung eingegangen ist.
 
 (5) Sind auf einem Konto, das von der zuständigen Behörde geschlossen werden soll, Emissionszertifikate verbucht, fordert die zuständige Behörde den Kontoinhaber auf, die Emissionszertifikate auf ein anderes Konto zu übertragen. Hat der Kontoinhaber dieser Aufforderung der zuständigen Behörde innerhalb von 40 Arbeitstagen nicht Folge geleistet, so hat die zuständige Behörde die Emissionszertifikate auf ein Nationalkonto zu übertragen und dort für den Eigentümer oder wirtschaftlich Berechtigten zu verwahren. Anschließend schließt die zuständige Behörde das Konto.
@@ -386,9 +434,9 @@ Im Jahr 2027 verkauft die beauftragte Stelle bis zum 31. August weitere Emission
 
 (3) Die zuständige Behörde überträgt erzeugte Emissionszertifikate zum Zwecke der späteren Übertragung nach § 30 von dem Nationalkonto auf das Veräußerungskonto. Im Fall der Beauftragung einer beauftragten Stelle überträgt die zuständige Behörde die erzeugten Emissionszertifikate von dem Nationalkonto auf das Veräußerungskonto der beauftragten Stelle.
 
-### § 29 — Einschränkung der Gültigkeit von dem Kalenderjahr 2026 zugeordneten Emissionszertifikaten
+### § 29 — Einschränkung der Gültigkeit von den Kalenderjahren 2026 und 2027 zugeordneten Emissionszertifikaten
 
-Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2026 zugeordnet sind, sind abweichend von § 9 Absatz 1 Satz 1 und 2 des Brennstoffemissionshandelsgesetzes nur für das Kalenderjahr 2026 für die Abdeckung der Brennstoffemissionen dieses Kalenderjahres oder der Vorjahre gültig.
+Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2026 zugeordnet sind, sind abweichend von § 9 Absatz 1 Satz 1 und 2 des Brennstoffemissionshandelsgesetzes nur für das Kalenderjahr 2026 für die Abdeckung der Brennstoffemissionen dieses Kalenderjahres oder der Vorjahre gültig. Emissionszertifikate, die gemäß § 9 Absatz 1 Satz 1 des Brennstoffemissionshandelsgesetzes dem Kalenderjahr 2027 zugeordnet sind, sind abweichend von § 9 Absatz 1 Satz 1 und 2 des Brennstoffemissionshandelsgesetzes nur für das Kalenderjahr 2027 für die Abdeckung der Brennstoffemissionen dieses Kalenderjahres oder der Vorjahre gültig.
 
 ### § 30 — Übertragung von veräußerten Emissionszertifikaten
 
@@ -406,6 +454,8 @@ Die zuständige Behörde oder im Fall der Beauftragung einer beauftragten Stelle
 
 2. die ab 12.00 Uhr eines Arbeitstages veranlasst wurde, ab 12.00 Uhr des zweiten darauffolgenden Arbeitstages ausgeführt wird.
 
+Ausgenommen von den Sätzen 1 und 2 sind Übertragungen gemäß § 30.
+
 (4) Kontobevollmächtigte Personen können eine Empfängerkontenliste anlegen. Der Kontoinhaber eines Compliance-Kontos oder eines Handelskontos kann festlegen, dass Übertragungen von diesem Konto nur auf Konten möglich sind, die auf der Empfängerkontenliste stehen. Falls der Kontoinhaber eine Festlegung nach Satz 2 trifft, werden Änderungen der Empfängerkontenliste ab 12.00 Uhr am dritten Arbeitstag nach der Veranlassung durchgeführt.
 
 (5) Bei der Übertragung von Emissionszertifikaten von Compliance-Konten oder von Handelskonten mit Ausnahme von Handelskonten, deren Kontoinhaber Clearinghäuser gemäß Artikel 2 Absatz 1 der Verordnung (EU) 648/2012 sind, speichert die kontobevollmächtigte Person des übertragenden Kontos folgende zusätzliche Informationen in dem Konto, soweit dies für die Registerführung erforderlich ist und es sich bei den Informationen nicht um personenbezogene Daten handelt:
@@ -417,6 +467,8 @@ Die zuständige Behörde oder im Fall der Beauftragung einer beauftragten Stelle
 3. die Zahlungsart im Fall der Bar-Zahlung oder der Zahlung ohne Nutzung von Bankkonten und
 
 4. den Preis je Emissionszertifikat in Euro.
+
+Die Informationen nach Satz 1 sind für den Kontoinhaber und die kontobevollmächtigten Personen der an der Übertragung nach Satz 1 beteiligten Konten in dem jeweiligen Konto einsehbar.
 
 ### § 32 — Annullierung abgeschlossener Transaktionen
 
@@ -576,15 +628,28 @@ Vorgänge und Transaktionen gelten als abgeschlossen, wenn sämtliche Prüfungen
 
 3. für die Brennstoffe nach Anlage 1 des Brennstoffemissionshandelsgesetzes 74,49 Prozent.
 
+(2) Für die Jahre 2021 bis 2030 werden folgende jährliche Emissionsmengen nach § 4 Absatz 1 des Brennstoffemissionshandelsgesetzes festgelegt:
+
+| Jahr | Jährliche Emissionsmenge (in Tonnen CO₂) |
+| --- | --- |
+| 2021 | 301 037 178 |
+| 2022 | 291 116 621 |
+| 2023 | 280 149 525 |
+| 2024 | 275 998 949 |
+| 2025 | 260 092 203 |
+| 2026 | 252 366 567 |
+| 2027 | 234 418 353 |
+| 2028 | 216 470 033 |
+| 2029 | 198 521 712 |
+| 2030 | 180 573 392 |
+
 (3) Die Bundesregierung wird die in Absatz 2 festgelegten jährlichen Emissionsmengen
 
-1. anhand der in Tonnen CO2-Äquivalent ausgedrückten jährlichen Emissionszuweisungen überprüfen, die die Europäische Kommission für jeden Mitgliedstaat für die Jahre 2021 bis 2030 in Durchführungsrechtsakten gemäß der EU-Klimaschutzverordnung zur Umsetzung des erhöhten Klimaziels der Europäischen Union für das Jahr 2030 festlegt, und
+1. anhand der in Tonnen CO₂-Äquivalent ausgedrückten jährlichen Emissionszuweisungen überprüfen, die die Europäische Kommission für jeden Mitgliedstaat für die Jahre 2021 bis 2030 in Durchführungsrechtsakten gemäß der EU-Klimaschutzverordnung zur Umsetzung des erhöhten Klimaziels der Europäischen Union für das Jahr 2030 festlegt, und
 
-2. unverzüglich nach Inkrafttreten des jeweiligen Durchführungsrechtsaktes im Lichte der durch die Europäische Kommission festgelegten jährlichen Emissionszuweisungen anpassen.
+2. unverzüglich nach Inkrafttreten des jeweiligen Durchführungsrechtsaktes im Lichte der durch die Europäische Kommission festgelegten jährlichen Emissionszuweisungen die dementsprechend angepassten jährlichen Emissionsmengen im Bundesanzeiger bekannt machen.
 
-(4) Die in Absatz 2 für die Jahre 2027 bis 2030 festgelegten jährlichen Emissionsmengen werden unter Berücksichtigung von Anpassungen nach Absatz 3 anteilig reduziert um die ab dem Jahr 2027 nicht mehr vom Anwendungsbereich des Brennstoffemissionshandelsgesetzes erfassten Emissionsmengen. Die zuständige Behörde gibt die nach Satz 1 reduzierten jährlichen Emissionsmengen für die Jahre 2027 bis 2030 bis zum 30. Juni 2026 sowie eine etwaige Anpassung der jährlichen Emissionsmenge für das Jahr 2026 nach Absatz 3 unverzüglich im Bundesanzeiger bekannt. Im Fall der Verschiebung des Beginns des EU-Brennstoffemissionshandels nach Artikel 30k Absatz 2 der Richtlinie 2003/87/EG finden die Sätze 1 und 2 für die in Absatz 2 für das Jahr 2027 festgelegte jährliche Emissionsmenge keine Anwendung.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte V v. 11.9.2025 I Nr. 209 +++)
+(4) Die in Absatz 2 für die Jahre 2028 bis 2030 festgelegten jährlichen Emissionsmengen werden unter Berücksichtigung von Anpassungen nach Absatz 3 anteilig reduziert um die ab dem Jahr 2028 nicht mehr vom Anwendungsbereich des Brennstoffemissionshandelsgesetzes erfassten Emissionsmengen. Die zuständige Behörde gibt die nach Satz 1 reduzierten jährlichen Emissionsmengen für die Jahre 2028 bis 2030 bis zum 30. Juni 2027 sowie eine etwaige Anpassung der jährlichen Emissionsmenge für die Jahre 2026 und 2027 nach Absatz 3 unverzüglich im Bundesanzeiger bekannt.
 
 ### § 45 — Bestimmung der jährlichen Erhöhungsmenge
 
@@ -610,7 +675,7 @@ Vorgänge und Transaktionen gelten als abgeschlossen, wenn sämtliche Prüfungen
 
 ### § 46 — Bereinigter Zusatzbedarf
 
-(1) Für die Kalenderjahre 2021 bis 2026 bestimmt die zuständige Behörde jeweils den bereinigten Zusatzbedarf an Emissionszertifikaten. Zur Bestimmung des bereinigten Zusatzbedarfs für ein Kalenderjahr wird von der Menge an Brennstoffemissionen, für die Emissionszertifikate nach § 8 des Brennstoffemissionshandelsgesetzes für das betreffende Kalenderjahr abgegeben worden sind (Abgabemenge), Folgendes abgezogen:
+(1) Für die Kalenderjahre 2021 bis 2027 bestimmt die zuständige Behörde jeweils den bereinigten Zusatzbedarf an Emissionszertifikaten. Zur Bestimmung des bereinigten Zusatzbedarfs für ein Kalenderjahr wird von der Menge an Brennstoffemissionen, für die Emissionszertifikate nach § 8 des Brennstoffemissionshandelsgesetzes für das betreffende Kalenderjahr abgegeben worden sind (Abgabemenge), Folgendes abgezogen:
 
 1. die Menge an Brennstoffemissionen, für die ein Anspruch auf Kompensationszahlung nach § 11 Absatz 2 des Brennstoffemissionshandelsgesetzes für das entsprechende Kalenderjahr besteht, und
 
@@ -626,7 +691,7 @@ Vorgänge und Transaktionen gelten als abgeschlossen, wenn sämtliche Prüfungen
 
 1. für das Kalenderjahr 2021 bis zum Ablauf des 31. März 2024 und
 
-2. für die Kalenderjahre 2022 bis 2026 bis zum Ablauf des 31. März des zweiten auf das betreffende Kalenderjahr folgenden Kalenderjahres.
+2. für die Kalenderjahre 2022 bis 2027 bis zum Ablauf des 31. März des zweiten auf das betreffende Kalenderjahr folgenden Kalenderjahres.
 
 ## Abschnitt 5: Schlussbestimmungen
 
@@ -634,9 +699,22 @@ Vorgänge und Transaktionen gelten als abgeschlossen, wenn sämtliche Prüfungen
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 19 Absatz 2)
+### Anlage 1 — (zu § 19 Absatz 2) Kontoarten
 
-### Anlage 2 — (zu § 21 Absatz 1)
+(Fundstelle: BGBl. I 2020, 3037; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Name der Kontoart | Eröffnung auf Antrag von | Kontoinhaber | Für Kontoart vorgesehene Vorgänge und Transaktionen | Angaben zur Eröffnung der Kontoart |
+| --- | --- | --- | --- | --- |
+| Abgabekonto | Eröffnung ohne Antrag durch die zuständige Behörde | Zuständige Behörde | Alle Vorgänge und Transaktionen gemäß den §§ 31, 32 und 37 | entfällt |
+| Compliance-Konto | Verantwortlicher | Verantwortlicher | Alle Vorgänge und Transaktionen gemäß den §§ 20 bis 27, 31 bis 37 | Die Angaben gemäß den Anlagen 2, 4 und 5 |
+| Handelskonto | Natürliche oder juristische Person oder Personengesellschaft | Natürliche oder juristische Personen sowie Personengesellschaften | Alle Vorgänge und Transaktionen gemäß den §§ 20 bis 27, 31 bis 35 | Die Angaben gemäß den Anlagen 2, 3 und 5 |
+| Löschungskonto | Eröffnung ohne Antrag durch die zuständige Behörde | Zuständige Behörde | Alle Vorgänge und Transaktionen gemäß den §§ 31 bis 34 | entfällt |
+| Nationalkonto | Eröffnung ohne Antrag durch die zuständige Behörde | Zuständige Behörde | Alle Vorgänge und Transaktionen gemäß den §§ 20, 22, 24 bis 34 mit Ausnahme von § 29 | entfällt |
+| Veräußerungskonto | Für den Verkauf zuständige Stelle | Für den Verkauf zuständige Stelle | Alle Vorgänge und Transaktionen gemäß den §§ 20 bis 27, 30 bis 32, 34 und 35 | Die Angaben gemäß den Anlagen 2, 3 und 5 |
+
+### Anlage 2 — (zu § 21 Absatz 1) Mit dem Antrag auf Kontoeröffnung zu übermittelnde Angaben
+
+(Fundstelle: BGBl. I 2020, 3038; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Name, bei natürlichen Personen zudem Vorname, Adressdaten und weitere Kontaktinformationen wie Telefonnummer und E-Mail-Adresse des Antragstellers,
 
@@ -656,23 +734,65 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 9. Angaben über Maßnahmen zur Geldwäscheprävention im Unternehmen des Antragstellers.
 
-### Anlage 3 — (zu § 21 Absatz 1)
+### Anlage 3 — (zu § 21 Absatz 1) Für die Eröffnung eines Veräußerungs- oder Handelskontos zu übermittelnde Angaben
+
+(Fundstelle: BGBl. I 2020, 3039; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Zusätzlich zu den Angaben gemäß Anlage 2 sind folgende weitere Angaben und Dokumente erforderlich:
 
-1. Wenn die Kontoeröffnung von einer juristischen Person oder Personengesellschaft beantragt wird: a)Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist,b)Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,c)Name, Vorname und Geburtsdatum des wirtschaftlich Berechtigten der juristischen Person oder Personengesellschaft im Sinne von Artikel 3 Nummer 6 der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73), die zuletzt durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist, einschließlich der Art und des Umfangs des wirtschaftlichen Interesses oder der vom wirtschaftlich Berechtigten ausgeübten Kontrolle,d)Liste der Geschäftsführer,e)Kopie des Jahresberichts oder der letzten geprüften Bilanz oder, sofern keine geprüfte Bilanz vorliegt, der Bilanz mit Stempel der Steuerbehörde oder Bestätigung des Wirtschaftsprüfers,f)Dokumente zum Nachweis der Eintragung des Geschäftssitzes des Kontoinhabers, sofern dies aus den gemäß Buchstabe a vorgelegten Dokumenten nicht klar hervorgeht,g)Führungszeugnis der vertretungsberechtigten natürlichen Person, die für den Antragsteller die Kontoeröffnung beantragt, undh)Führungszeugnis des wirtschaftlich Berechtigten oder des Geschäftsführers des Antragstellers. Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist, Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist, Name, Vorname und Geburtsdatum des wirtschaftlich Berechtigten der juristischen Person oder Personengesellschaft im Sinne von Artikel 3 Nummer 6 der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73), die zuletzt durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist, einschließlich der Art und des Umfangs des wirtschaftlichen Interesses oder der vom wirtschaftlich Berechtigten ausgeübten Kontrolle, Liste der Geschäftsführer, Kopie des Jahresberichts oder der letzten geprüften Bilanz oder, sofern keine geprüfte Bilanz vorliegt, der Bilanz mit Stempel der Steuerbehörde oder Bestätigung des Wirtschaftsprüfers, Dokumente zum Nachweis der Eintragung des Geschäftssitzes des Kontoinhabers, sofern dies aus den gemäß Buchstabe a vorgelegten Dokumenten nicht klar hervorgeht, Führungszeugnis der vertretungsberechtigten natürlichen Person, die für den Antragsteller die Kontoeröffnung beantragt, und Führungszeugnis des wirtschaftlich Berechtigten oder des Geschäftsführers des Antragstellers.
+1. Wenn die Kontoeröffnung von einer juristischen Person oder Personengesellschaft beantragt wird:
 
-2. Wenn die Kontoeröffnung von einer natürlichen Person beantragt wird: a)Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,b)Führungszeugnis der natürlichen Person,c)Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass undd)Erklärung der lokalen Behörden, die den ständigen Wohnsitz des Antragstellers bestätigt, sofern der ständige Wohnsitz nicht aus den Angaben gemäß Buchstabe c ersichtlich ist. Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist, Führungszeugnis der natürlichen Person, Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass und Erklärung der lokalen Behörden, die den ständigen Wohnsitz des Antragstellers bestätigt, sofern der ständige Wohnsitz nicht aus den Angaben gemäß Buchstabe c ersichtlich ist.
+a) Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist,
 
-### Anlage 4 — (zu § 21 Absatz 1)
+b) Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,
+
+c) Name, Vorname und Geburtsdatum des wirtschaftlich Berechtigten der juristischen Person oder Personengesellschaft im Sinne von Artikel 3 Nummer 6 der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73), die zuletzt durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist, einschließlich der Art und des Umfangs des wirtschaftlichen Interesses oder der vom wirtschaftlich Berechtigten ausgeübten Kontrolle,
+
+d) Liste der Geschäftsführer,
+
+e) Kopie des Jahresberichts oder der letzten geprüften Bilanz oder, sofern keine geprüfte Bilanz vorliegt, der Bilanz mit Stempel der Steuerbehörde oder Bestätigung des Wirtschaftsprüfers,
+
+f) Dokumente zum Nachweis der Eintragung des Geschäftssitzes des Kontoinhabers, sofern dies aus den gemäß Buchstabe a vorgelegten Dokumenten nicht klar hervorgeht,
+
+g) Führungszeugnis der vertretungsberechtigten natürlichen Person, die für den Antragsteller die Kontoeröffnung beantragt, und
+
+h) Führungszeugnis des wirtschaftlich Berechtigten oder des Geschäftsführers des Antragstellers.
+
+2. Wenn die Kontoeröffnung von einer natürlichen Person beantragt wird:
+
+a) Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,
+
+b) Führungszeugnis der natürlichen Person,
+
+c) Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass und
+
+d) Erklärung der lokalen Behörden, die den ständigen Wohnsitz des Antragstellers bestätigt, sofern der ständige Wohnsitz nicht aus den Angaben gemäß Buchstabe c ersichtlich ist.
+
+### Anlage 4 — (zu § 21 Absatz 1) Für die Eröffnung eines Compliance-Kontos zu übermittelnde Angaben
+
+(Fundstelle: BGBl. I 2020, 3040; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Zusätzlich zu den Angaben gemäß Anlage 2 sind folgende weitere Angaben und Dokumente erforderlich:
 
-1. Wenn die Kontoeröffnung von einer juristischen Person oder Personengesellschaft beantragt wird: a)Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist,b)Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,c)Name, Vorname, Geburtsdatum, Geburtsort, Geburtsland und Anschrift des wirtschaftlich Berechtigten der juristischen Person oder Personengesellschaft im Sinne von Artikel 3 Nummer 6 der Richtlinie (EU) 2015/849 einschließlich der Art und des Umfangs des wirtschaftlichen Interesses oder der vom wirtschaftlich Berechtigten ausgeübten Kontrolle. Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist, Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist, Name, Vorname, Geburtsdatum, Geburtsort, Geburtsland und Anschrift des wirtschaftlich Berechtigten der juristischen Person oder Personengesellschaft im Sinne von Artikel 3 Nummer 6 der Richtlinie (EU) 2015/849 einschließlich der Art und des Umfangs des wirtschaftlichen Interesses oder der vom wirtschaftlich Berechtigten ausgeübten Kontrolle.
+1. Wenn die Kontoeröffnung von einer juristischen Person oder Personengesellschaft beantragt wird:
 
-2. Wenn die Kontoeröffnung von einer natürlichen Person beantragt wird: a)Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,b)Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass undc)Erklärung der lokalen Behörden, die den ständigen Wohnsitz des Antragstellers bestätigt, sofern der Hauptwohnsitz nicht aus den Angaben gemäß Buchstabe b ersichtlich ist. Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist, Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass und Erklärung der lokalen Behörden, die den ständigen Wohnsitz des Antragstellers bestätigt, sofern der Hauptwohnsitz nicht aus den Angaben gemäß Buchstabe b ersichtlich ist.
+a) Eintragungsnachweis der juristischen Person oder Personengesellschaft, sofern der Antragsteller nicht in einem deutschen Handelsregister registriert ist,
 
-### Anlage 5 — (zu § 25 Absatz 2)
+b) Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,
+
+c) Name, Vorname, Geburtsdatum, Geburtsort, Geburtsland und Anschrift des wirtschaftlich Berechtigten der juristischen Person oder Personengesellschaft im Sinne von Artikel 3 Nummer 6 der Richtlinie (EU) 2015/849 einschließlich der Art und des Umfangs des wirtschaftlichen Interesses oder der vom wirtschaftlich Berechtigten ausgeübten Kontrolle.
+
+2. Wenn die Kontoeröffnung von einer natürlichen Person beantragt wird:
+
+a) Nachweis, dass der Antragsteller in einem Mitgliedstaat des Europäischen Wirtschaftsraums Inhaber eines offenen Bankkontos ist,
+
+b) Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass und
+
+c) Erklärung der lokalen Behörden, die den ständigen Wohnsitz des Antragstellers bestätigt, sofern der Hauptwohnsitz nicht aus den Angaben gemäß Buchstabe b ersichtlich ist.
+
+### Anlage 5 — (zu § 25 Absatz 2) Von dem Kontoinhaber zu übermittelnde Angaben zu kontobevollmächtigten Personen
+
+(Fundstelle: BGBl. I 2020, 3041; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Name, Vorname, Adressdaten und weitere Kontaktinformationen wie Telefonnummer und E-Mail-Adresse der kontobevollmächtigten Person,
 
@@ -682,6 +802,10 @@ Zusätzlich zu den Angaben gemäß Anlage 2 sind folgende weitere Angaben und Do
 
 4. Erklärung des Kontoinhabers, aus der hervorgeht, dass der Kontoinhaber eine bestimmte Person zur kontobevollmächtigten Person bestimmen will,
 
-5. eines der folgenden Dokumente zum Nachweis der Identität und des ständigen Wohnsitzes der bestimmten kontobevollmächtigen Person: a)Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass,b)Erklärung der lokalen Behörden, die den ständigen Wohnsitz der kontobevollmächtigten Person bestätigt, sofern der ständige Wohnsitz nicht aus den Angaben gemäß Buchstabe a ersichtlich ist, Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass, Erklärung der lokalen Behörden, die den ständigen Wohnsitz der kontobevollmächtigten Person bestätigt, sofern der ständige Wohnsitz nicht aus den Angaben gemäß Buchstabe a ersichtlich ist,
+5. eines der folgenden Dokumente zum Nachweis der Identität und des ständigen Wohnsitzes der bestimmten kontobevollmächtigen Person:
+
+a) Personalausweis, ausgestellt von einem Staat, der Mitglied des Europäischen Wirtschaftsraums oder der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, oder Reisepass,
+
+b) Erklärung der lokalen Behörden, die den ständigen Wohnsitz der kontobevollmächtigten Person bestätigt, sofern der ständige Wohnsitz nicht aus den Angaben gemäß Buchstabe a ersichtlich ist,
 
 6. Führungszeugnis der bestimmten kontobevollmächtigten Person.

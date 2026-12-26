@@ -1,6 +1,4 @@
-# Verordnung über die Voraussetzungen für die Stillegung von Flächen bei
-Bezug einer Rente aus der Alterssicherung der Landwirte oder einer
-Produktionsaufgaberente
+# Verordnung über die Voraussetzungen für die Stillegung von Flächen bei Bezug einer Rente aus der Alterssicherung der Landwirte oder einer Produktionsaufgaberente
 
 **Abkürzung:** FSV
 **Ausfertigungsdatum:** 1994-11-25
@@ -15,8 +13,9 @@ Auf Grund
 
 - des § 2 Abs. 4 des Gesetzes zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit vom 21. Februar 1989 (BGBl. I S. 233), zuletzt geändert durch Artikel 12 des Gesetzes vom 29. Juli 1994 (BGBl. I S. 1890),
 
-### § 1 — Stillegung bei Bezug einer Rente aus der Alterssicherung der
-Landwirte
+verordnet das Bundesministerium für Arbeit und Sozialordnung im Einvernehmen mit dem Bundesministerium für Ernährung, Landwirtschaft und Forsten:
+
+### § 1 — Stillegung bei Bezug einer Rente aus der Alterssicherung der Landwirte
 
 (1) Eine landwirtschaftlich genutzte Fläche ist nur stillgelegt, wenn jede landwirtschaftliche Nutzung und jeglicher Anbau von Kulturpflanzen nicht nur vorübergehend eingestellt wird (nachhaltiges Brachlegen).
 
@@ -25,6 +24,8 @@ Landwirte
 1. die landwirtschaftliche Nutzung ruht, indem die Fläche insbesondere nicht zur Gewinnung pflanzlicher oder tierischer Erzeugnisse genutzt wird und
 
 2. bei der Verwendung für Zwecke des Naturschutzes und der Landschaftspflege neben den Verpflichtungen nach § 3 Abs. 2 die besonderen Verpflichtungen erfüllt werden, die den Zielen des Naturschutzes und der Landschaftspflege dienen und die gegenüber der nach Landesrecht hierfür zuständigen Behörde übernommen worden sind.
+
+Werden auf der stillgelegten Fläche Tätigkeiten verrichtet, die auf öffentlich-rechtlichen Pflichten, insbesondere nach Rechtsvorschriften der Europäischen Gemeinschaft, nach § 3 oder nach Landesrecht, beruhen, gilt dies nicht als landwirtschaftliche Nutzung.
 
 (3) Eine landwirtschaftlich genutzte Fläche gilt auch als stillgelegt, wenn
 
@@ -46,6 +47,8 @@ Ein Leistungsempfänger nach dem Gesetz zur Förderung der Einstellung der landw
 
 2. durch erstmalige Aufforstung für den gesamten in § 2 Abs. 3 des Gesetzes zur Förderung der Einstellung der landwirtschaftlichen Erwerbstätigkeit genannten Zeitraum
 
+stillegen.
+
 ### § 3 — Pflichten bei Flächenstillegung
 
 (1) Legt der Empfänger einer Rente aus der Alterssicherung der Landwirte oder einer Produktionsaufgaberente eine Fläche nach § 1 Abs. 1 still, ist er verpflichtet,
@@ -61,6 +64,12 @@ Ein Leistungsempfänger nach dem Gesetz zur Förderung der Einstellung der landw
 5. den Aufwuchs der Flächen dort zu belassen und
 
 6. auf der Fläche keine Meliorationsmaßnahmen vorzunehmen.
+
+Soweit Grünland brachgelegt wird, gilt Satz 1 Nr. 2 bis 6; Satz 1 Nr. 5 gilt nur dann nicht, wenn
+
+1. der Schnitt und die Entfernung des Aufwuchses aus Gründen des Natur- oder Gewässerschutzes nach Abstimmung mit der nach Landesrecht für Natur- oder Gewässerschutz zuständigen Stelle notwendig ist und
+
+2. bei einem Bezieher einer Produktionsaufgaberente ein Verkaufserlös die entstandenen Aufwendungen nicht mehr als geringfügig überschreitet.
 
 (2) Bei Nutzung der Flächen zu nichtlandwirtschaftlichen Zwecken, insbesondere einer Verwendung zu Zwecken des Naturschutzes und der Landschaftspflege, ist Absatz 1 entsprechend anzuwenden.
 

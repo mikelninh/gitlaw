@@ -16,37 +16,47 @@ Auf Grund des § 53 Absatz 3 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (2) Durch die Prüfung ist festzustellen, ob der Prüfling die auf einen beruflichen Aufstieg abzielende erweiterte berufliche Handlungsfähigkeit besitzt, in Unternehmen der Tierwirtschaft oder der Landwirtschaft mit Tierhaltung unterschiedlicher Strukturen folgende Aufgaben eines Tierwirtschaftsmeisters oder einer Tierwirtschaftsmeisterin wirtschaftlich und nachhaltig wahrzunehmen, diese Unternehmen eigenverantwortlich zu führen und Leitungsaufgaben auszuüben sowie auf sich verändernde Anforderungen und Rahmenbedingungen in den folgenden Bereichen zu reagieren:
 
-1.
+1. Tierhaltung, Tierproduktion und Verfahrenstechnik:
 
-2.
+Planen, Kalkulieren und Organisieren der Tierhaltung, der Tierproduktion, der Gewinnung tierischer Produkte, des Technikeinsatzes sowie der Öffentlichkeitsarbeit unter Beachtung der Betriebs- und Marktverhältnisse; Entwickeln und Umsetzen von betrieblichen Qualitäts- und Quantitätsvorgaben; Entscheiden über Art, Umfang, Zielsetzung und Zeitpunkt betrieblicher Maßnahmen und Abläufe; Kontrollieren und Bewerten der Arbeiten unter Beachtung der Anforderungen des Marktes, der Qualitätssicherung und der Belange des Tier-, Umwelt- und Verbraucherschutzes; Vermarkten von betrieblichen Erzeugnissen und Dienstleistungen; Vorbereiten und Durchführen der erforderlichen Maßnahmen des Arbeits- und Gesundheitsschutzes in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
 
-3.
+2. Betriebs- und Unternehmensführung:
+
+Entwickeln von Zielen, Konzepten und Maßnahmen für die Tierhaltung, die Tierproduktion und die Gewinnung tierischer Produkte sowie für das Vermarkten von betrieblichen Erzeugnissen und Dienstleistungen unter Beachtung der Betriebsverhältnisse und der Anforderungen des Marktes; Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit; kaufmännische Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen, beim Arbeits-, Material- und Maschineneinsatz sowie bei der Vermarktung von betrieblichen Erzeugnissen und Dienstleistungen; ökonomische Kontrolle der Betriebszweige und des Gesamtbetriebes; Planen, Kalkulieren und Beurteilen von Investitionen; Zusammenarbeiten mit anderen Betrieben; Nutzen der Möglichkeiten von Information und Beratung;
+
+3. Berufsausbildung und Mitarbeiterführung:
+
+Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
 
 (3) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss Tierwirtschaftsmeister oder Tierwirtschaftsmeisterin mit Angabe der nach § 2 gewählten Fachrichtung.
 
 ### § 2 — Fachrichtung
 
-Der Prüfling kann zwischen den Fachrichtungen wählen.
+Der Prüfling kann zwischen den Fachrichtungen
 
-1.
+1. Rinderhaltung,
 
-2.
+2. Schweinehaltung,
 
-3.
+3. Geflügelhaltung,
 
-4.
+4. Schäferei oder
 
-5.
+5. Imkerei
+
+wählen.
 
 ### § 3 — Zulassungsvoraussetzungen
 
-(1) Zur Meisterprüfung ist zuzulassen, wer nachweist.
+(1) Zur Meisterprüfung ist zuzulassen, wer
 
-1.
+1. eine mit Erfolg abgelegte Abschlussprüfung in dem anerkannten Ausbildungsberuf Tierwirt oder Tierwirtin und danach eine mindestens zweijährige Berufspraxis oder
 
-2.
+2. eine mit Erfolg abgelegte Abschlussprüfung in einem anderen anerkannten landwirtschaftlichen Ausbildungsberuf und danach eine mindestens dreijährige Berufspraxis oder
 
-3.
+3. eine mindestens fünfjährige Berufspraxis
+
+nachweist.
 
 (2) Die Berufspraxis nach Absatz 1 muss in Unternehmen der Tierwirtschaft, der Landwirtschaft mit Tierhaltung oder vergleichbaren Unternehmen nachgewiesen werden.
 
@@ -56,11 +66,11 @@ Der Prüfling kann zwischen den Fachrichtungen wählen.
 
 (1) Die Meisterprüfung umfasst die Prüfungsteile
 
-1.
+1. Tierhaltung, Tierproduktion und Verfahrenstechnik,
 
-2.
+2. Betriebs- und Unternehmensführung,
 
-3.
+3. Berufsausbildung und Mitarbeiterführung.
 
 (2) Die Meisterprüfung ist nach Maßgabe der §§ 5 bis 7 durchzuführen.
 
@@ -70,27 +80,27 @@ Der Prüfling kann zwischen den Fachrichtungen wählen.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1.
+1. Planen der Haltung, Fütterung und Zucht von Tieren, der Gewinnung tierischer Erzeugnisse entsprechend den Standortverhältnissen unter Berücksichtigung der Erfordernisse einer nachhaltigen Tierproduktion sowie der betrieblichen und regionalen Erzeugungs- und Vermarktungsstrukturen,
 
-2.
+2. Auswählen und Festlegen der Produktionsverfahren,
 
-3.
+3. Organisieren der Arbeit sowie des Arbeitskräfte- und Technikeinsatzes unter Anwendung von Maßnahmen des Tierschutzes und der Qualitätssicherung,
 
-4.
+4. Sicherstellen von Tierhygiene, Tiergesundheit und Seuchenprophylaxe,
 
-5.
+5. Sicherstellen des Arbeits- und Gesundheitsschutzes,
 
-6.
+6. Kontrollieren und Bewerten von Arbeitsergebnissen,
 
-7.
+7. Entwickeln von Qualitätsstandards; Durchführen der Betriebskontrolle und von Maßnahmen zur Qualitätssicherung,
 
-8.
+8. Vermarkten von betrieblichen Erzeugnissen und Dienstleistungen,
 
-9.
+9. Kontrollieren, Beurteilen und Optimieren von betrieblichen Abläufen und Produktionsverfahren,
 
-10.
+10. Berücksichtigen der Wechselbeziehungen zwischen Betrieb, Tierbestand und Umwelt; Anwenden umweltschonender Maßnahmen bei Beschaffung, Produktion, Vermarktung, Verwertung und Entsorgung,
 
-11.
+11. Berücksichtigen der rechtlichen Bestimmungen für Produktion, Tier-, Umwelt- und Verbraucherschutz sowie Vermarktung.
 
 (3) Die Prüfung besteht aus einem Arbeitsprojekt nach Absatz 4 und aus einer schriftlichen Prüfung nach Absatz 5.
 
@@ -104,25 +114,25 @@ Der Prüfling kann zwischen den Fachrichtungen wählen.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1.
+1. Einordnen und Beurteilen der Rahmenbedingungen und Struktur von Tierwirtschaftsbetrieben,
 
-2.
+2. Kontrollieren und Bewerten von Produktion, Produktionsverfahren und Dienstleistungen,
 
-3.
+3. Erfassen, Analysieren und Bewerten von Betriebsergebnissen,
 
-4.
+4. Durchführen von Rentabilitätsanalysen,
 
-5.
+5. Bewerten der Betriebs- und Arbeitsorganisation,
 
-6.
+6. Beobachten und Bewerten von Märkten,
 
-7.
+7. Beurteilen und Durchführen von Maßnahmen der Öffentlichkeitsarbeit,
 
-8.
+8. Planen der Betriebsentwicklung, insbesondere Investition, Finanzierung und Liquidität,
 
-9.
+9. Anwenden berufsbezogener Rechtsvorschriften, insbesondere Tierschutzrecht, Tierseuchenrecht, Umweltrecht, Lebensmittelrecht, Vertrags- und Haftungsrecht, Arbeits- und Sozialrecht,
 
-10.
+10. Anwenden der steuerlichen Buchführung unter Beachtung von Steuerarten und -verfahren.
 
 (3) Die Prüfung besteht aus einer Betriebsbeurteilung nach Absatz 4 und einer schriftlichen Prüfung nach Absatz 5.
 
@@ -136,107 +146,107 @@ Der Prüfling kann zwischen den Fachrichtungen wählen.
 
 (2) Der Nachweis der Qualifikation nach Absatz 1 ist in folgenden Handlungsfeldern zu führen:
 
-1.
+1. Ausbildungsvoraussetzungen prüfen und Ausbildung planen,
 
-2.
+2. Ausbildung vorbereiten und Auszubildende einstellen,
 
-3.
+3. Ausbildung durchführen,
 
-4.
+4. Ausbildung abschließen,
 
-5.
+5. Personalbedarf ermitteln, Mitarbeiter auswählen, einstellen und Aufgaben auf diese übertragen sowie
 
-6.
+6. Mitarbeiter anleiten, führen, fördern und motivieren sowie deren berufliche Weiterbildung unterstützen.
 
 (3) Das Handlungsfeld nach Absatz 2 Nummer 1 umfasst die Kompetenzen:
 
-1.
+1. die Vorteile und den Nutzen betrieblicher Ausbildung darstellen und begründen zu können,
 
-2.
+2. Planungen hinsichtlich des betrieblichen Ausbildungsbedarfs auf der Grundlage der rechtlichen, tarifvertraglichen und betrieblichen Rahmenbedingungen durchzuführen und Entscheidungen zu treffen,
 
-3.
+3. die Strukturen des Berufsbildungssystems und seine Schnittstellen darzustellen,
 
-4.
+4. Ausbildungsberufe für den Betrieb auszuwählen und dies zu begründen,
 
-5.
+5. die Eignung des Betriebs für die Ausbildung in dem angestrebten Ausbildungsberuf zu prüfen sowie zu prüfen, ob und inwieweit Ausbildungsinhalte durch Maßnahmen außerhalb der Ausbildungsstätte, insbesondere durch Ausbildung im Verbund sowie durch überbetriebliche und außerbetriebliche Ausbildung, vermittelt werden müssen,
 
-6.
+6. die Möglichkeiten des Einsatzes von auf die Berufsausbildung vorbereitenden Maßnahmen einzuschätzen sowie
 
-7.
+7. die Aufgaben der an der Ausbildung Mitwirkenden unter Berücksichtigung ihrer Funktionen und Qualifikationen im Betrieb abzustimmen.
 
 (4) Das Handlungsfeld nach Absatz 2 Nummer 2 umfasst die Kompetenzen:
 
-1.
+1. auf der Grundlage einer Ausbildungsordnung einen betrieblichen Ausbildungsplan zu erstellen, der sich insbesondere an berufstypischen Arbeits- und Geschäftsprozessen orientiert,
 
-2.
+2. die Möglichkeiten der Mitwirkung und Mitbestimmung der betrieblichen Interessenvertretungen in der Berufsbildung zu berücksichtigen,
 
-3.
+3. den Kooperationsbedarf zu ermitteln und sich inhaltlich sowie organisatorisch mit den Kooperationspartnern, insbesondere der Berufsschule, abzustimmen,
 
-4.
+4. Kriterien und Verfahren zur Auswahl von Auszubildenden, auch unter Berücksichtigung ihrer Verschiedenartigkeit, anzuwenden,
 
-5.
+5. den Berufsausbildungsvertrag vorzubereiten und die Eintragung des Vertrags bei der zuständigen Stelle zu veranlassen sowie
 
-6.
+6. die Möglichkeiten zu prüfen, ob Teile der Berufsausbildung im Ausland durchgeführt werden können.
 
 (5) Das Handlungsfeld nach Absatz 2 Nummer 3 umfasst die Kompetenzen:
 
-1.
+1. lernförderliche Bedingungen und eine motivierende Lernkultur zu schaffen, Rückmeldungen zu geben und zu empfangen,
 
-2.
+2. die Probezeit zu organisieren, zu gestalten und zu bewerten,
 
-3.
+3. aus dem betrieblichen Ausbildungsplan und den berufstypischen Arbeits- und Geschäftsprozessen betriebliche Lern- und Arbeitsaufgaben zu entwickeln und zu gestalten,
 
-4.
+4. Ausbildungsmethoden und -medien zielgruppengerecht auszuwählen und situationsspezifisch einzusetzen,
 
-5.
+5. Auszubildende bei Lernschwierigkeiten durch individuelle Gestaltung der Ausbildung und Lernberatung zu unterstützen, bei Bedarf ausbildungsunterstützende Hilfen einzusetzen und die Möglichkeit zur Verlängerung der Ausbildungszeit zu prüfen,
 
-6.
+6. Auszubildenden zusätzliche Ausbildungsangebote, insbesondere in Form von Zusatzqualifikationen, zu machen und die Möglichkeit der Verkürzung der Ausbildungsdauer und die der vorzeitigen Zulassung zur Abschlussprüfung zu prüfen,
 
-7.
+7. die soziale und persönliche Entwicklung von Auszubildenden zu fördern, Probleme und Konflikte rechtzeitig zu erkennen sowie auf Lösungen hinzuwirken,
 
-8.
+8. Leistungen festzustellen und zu bewerten, Leistungsbeurteilungen Dritter und Prüfungsergebnisse auszuwerten, Beurteilungsgespräche zu führen, Rückschlüsse für den weiteren Ausbildungsverlauf zu ziehen sowie
 
-9.
+9. interkulturelle Kompetenzen zu fördern.
 
 (6) Das Handlungsfeld nach Absatz 2 Nummer 4 umfasst die Kompetenzen:
 
-1.
+1. Auszubildende auf die Abschlussprüfung unter Berücksichtigung der Prüfungstermine vorzubereiten und die Ausbildung zu einem erfolgreichen Abschluss zu führen,
 
-2.
+2. für die Anmeldung der Auszubildenden zu Prüfungen bei der zuständigen Stelle zu sorgen und diese auf durchführungsrelevante Besonderheiten hinzuweisen,
 
-3.
+3. an der Erstellung eines schriftlichen Zeugnisses auf der Grundlage von Leistungsbeurteilungen mitzuwirken sowie
 
-4.
+4. Auszubildende über betriebliche Entwicklungswege und berufliche Weiterbildungsmöglichkeiten zu informieren und zu beraten.
 
 (7) Das Handlungsfeld nach Absatz 2 Nummer 5 umfasst die Kompetenzen:
 
-1.
+1. rechtliche Grundlagen des Arbeits-, Tarif- und Sozialrechts im Betrieb umzusetzen,
 
-2.
+2. Konzepte der Personalplanung anzuwenden,
 
-3.
+3. Mitarbeiter auszuwählen, einzustellen und einzuarbeiten,
 
-4.
+4. Leistungsfähigkeit, Qualifikation und Eignung von Mitarbeitern zu beurteilen und Aufgaben auf diese entsprechend der Beurteilung zu übertragen,
 
-5.
+5. zur Krankheitsprävention anzuleiten und Maßnahmen organisieren sowie
 
-6.
+6. Beendigung von Arbeitsverhältnissen durchzuführen.
 
 (8) Das Handlungsfeld nach Absatz 2 Nummer 6 umfasst die Kompetenzen:
 
-1.
+1. Mitarbeiter anzuleiten, Leistungen und Verhalten gegebenenfalls unter Hinzuziehung von Leistungsbeurteilungen Dritter festzustellen und zu bewerten,
 
-2.
+2. Mitarbeiter- und Beurteilungsgespräche zu führen und Entwicklungsmöglichkeiten aufzeigen,
 
-3.
+3. Mitarbeiter zu motivieren und zu fördern,
 
-4.
+4. Mitarbeiter zu qualifizieren und bei der Weiterbildung zu unterstützen,
 
-5.
+5. soziale Zusammenhänge und Konflikte zu erkennen,
 
-6.
+6. Maßnahmen zur Konfliktbewältigung anzuwenden, Teamarbeit zu organisieren und zu unterstützen sowie
 
-7.
+7. Führungsstile zu kennen und das eigene Führungsverhalten kritisch zu reflektieren.
 
 (9) Die Prüfung gliedert sich in die Abschnitte Berufsausbildung und Mitarbeiterführung. Der Abschnitt Berufsausbildung besteht aus einem praktischen Teil nach Absatz 10 und einem schriftlichen Teil nach Absatz 11. Der Abschnitt Mitarbeiterführung besteht aus einer Fallstudie nach Absatz 12.
 

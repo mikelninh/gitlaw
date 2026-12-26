@@ -1,10 +1,4 @@
-# Anordnung zur Übertragung von Zuständigkeiten für den
-Erlass von Widerspruchsbescheiden und die Vertretung des
-Dienstherrn bei Klagen von Beschäftigten des Bundesministeriums
-für Bildung und Forschung und des Bundesinstituts für
-Berufsbildung in Angelegenheiten nach dem Bundesumzugskostengesetz
-einschließlich der hierzu ergangenen Trennungsgeldverordnung in
-Verbindung mit dem Dienstrechtlichen Begleitgesetz
+# Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen von Beschäftigten des Bundesministeriums für Bildung und Forschung und des Bundesinstituts für Berufsbildung in Angelegenheiten nach dem Bundesumzugskostengesetz einschließlich der hierzu ergangenen Trennungsgeldverordnung in Verbindung mit dem Dienstrechtlichen Begleitgesetz
 
 **Abkürzung:** BMinBF/BIBBWidAnO
 **Ausfertigungsdatum:** 2000-09-28

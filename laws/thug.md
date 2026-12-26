@@ -10,9 +10,9 @@
 
 (1) Steht auf Grund einer rechtskräftigen Entscheidung fest, dass eine wegen einer Straftat der in § 66 Absatz 3 Satz 1 des Strafgesetzbuches genannten Art verurteilte Person deshalb nicht länger in der Sicherungsverwahrung untergebracht werden kann, weil ein Verbot rückwirkender Verschärfungen im Recht der Sicherungsverwahrung zu berücksichtigen ist, kann das zuständige Gericht die Unterbringung dieser Person in einer geeigneten geschlossenen Einrichtung anordnen, wenn
 
-1.
+1. sie an einer psychischen Störung leidet und eine Gesamtwürdigung ihrer Persönlichkeit, ihres Vorlebens und ihrer Lebensverhältnisse ergibt, dass sie infolge ihrer psychischen Störung mit hoher Wahrscheinlichkeit das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder die sexuelle Selbstbestimmung einer anderen Person erheblich beeinträchtigen wird, und
 
-2.
+2. die Unterbringung aus den in Nummer 1 genannten Gründen zum Schutz der Allgemeinheit erforderlich ist.
 
 (2) Absatz 1 ist unabhängig davon anzuwenden, ob die verurteilte Person sich noch im Vollzug der Sicherungsverwahrung befindet oder bereits entlassen wurde.
 
@@ -22,11 +22,11 @@
 
 (1) Für die Therapieunterbringung nach § 1 sind nur solche geschlossenen Einrichtungen geeignet, die
 
-1.
+1. wegen ihrer medizinisch-therapeutischen Ausrichtung eine angemessene Behandlung der im Einzelfall vorliegenden psychischen Störung auf der Grundlage eines individuell zu erstellenden Behandlungsplans und mit dem Ziel einer möglichst kurzen Unterbringungsdauer gewährleisten können,
 
-2.
+2. unter Berücksichtigung therapeutischer Gesichtspunkte und der Sicherheitsinteressen der Allgemeinheit eine die Untergebrachten so wenig wie möglich belastende Unterbringung zulassen und
 
-3.
+3. räumlich und organisatorisch von Einrichtungen des Strafvollzuges getrennt sind.
 
 (2) Einrichtungen im Sinne des § 66c Absatz 1 des Strafgesetzbuches sind ebenfalls für die Therapieunterbringung geeignet, wenn sie die Voraussetzungen des Absatzes 1 Nummer 1 und 2 erfüllen.
 
@@ -58,9 +58,9 @@ Für das gerichtliche Verfahren gelten die Vorschriften des Allgemeinen Teils un
 
 (3) Auf ihren Antrag sind als Beteiligte hinzuzuziehen:
 
-1.
+1. die zuständige untere Verwaltungsbehörde und der Leiter der Einrichtung, in der sich der Betroffene zur Vollstreckung der Sicherungsverwahrung befindet, sofern sie nicht Antragsteller sind, sowie
 
-2.
+2. die Führungsaufsichtsstelle des Betroffenen.
 
 > § 6 Abs. 3 Nr. 1 idF d. G v. 5.12.2012 I 2425: Sachsen - Abweichung durch § 2 Sächsisches Therapieunterbringungsausführungsgesetz (SächsThUGAG) v. 10.4.2013 SächsGVBl. S. 234 mWv 9.5.2013 (vgl. BGBl. I 2013, 1479)
 
@@ -124,11 +124,13 @@ Das Gericht hebt die Anordnung einer Unterbringung nach § 1 von Amts wegen auf,
 
 ### § 14 — Einstweilige Anordnung
 
-(1) Das Gericht kann im Hauptsacheverfahren durch einstweilige Anordnung für die Dauer von drei Monaten eine vorläufige Unterbringung anordnen, wenn Eine Anhörung des Betroffenen im Wege der Rechtshilfe ist zulässig.
+(1) Das Gericht kann im Hauptsacheverfahren durch einstweilige Anordnung für die Dauer von drei Monaten eine vorläufige Unterbringung anordnen, wenn
 
-1.
+1. Gründe für die Annahme bestehen, dass die Voraussetzungen für die Anordnung einer Therapieunterbringung nach § 1 gegeben sind und ein dringendes Bedürfnis für ein sofortiges Tätigwerden besteht, und
 
-2.
+2. der Betroffene persönlich und ein ihm beigeordneter Rechtsanwalt angehört worden sind.
+
+Eine Anhörung des Betroffenen im Wege der Rechtshilfe ist zulässig.
 
 (2) Abweichend von § 10 Absatz 1 kann die Entscheidung über die einstweilige Anordnung bereits vor Rechtskraft der in § 1 Absatz 1 vorausgesetzten Entscheidung ergehen. Das Gericht kann anordnen, dass der Beschluss mit Rechtskraft der in § 1 Absatz 1 vorausgesetzten Entscheidung wirksam wird.
 

@@ -3,6 +3,7 @@
 **Abkürzung:** BImSchV 5 1993
 **Ausfertigungsdatum:** 1993-07-30
 **Stand:** Zuletzt geändert durch Art. 4 V v. 28.4.2015 I 670
+**Hinweis:** Änderung durch Art. 2 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -46,8 +47,7 @@ Die zuständige Behörde kann einem Betreiber oder mehreren Betreibern von Anlag
 
 Die zuständige Behörde hat auf Antrag den Betreiber einer Anlage im Sinne des § 1 von der Verpflichtung zur Bestellung eines Immissionsschutz- oder Störfallbeauftragten zu befreien, wenn die Bestellung im Einzelfall aus den in § 53 Abs. 1 Satz 1 und § 58a Abs. 1 Satz 1 des Bundes-Immissionsschutzgesetzes genannten Gesichtspunkten nicht erforderlich ist.
 
-## Abschnitt 2: Fachkunde und Zuverlässigkeit von
-Beauftragten
+## Abschnitt 2: Fachkunde und Zuverlässigkeit von Beauftragten
 
 ### § 7 — Anforderungen an die Fachkunde
 
@@ -71,7 +71,7 @@ Die Fachkunde im Sinne des § 55 Abs. 2 Satz 1 und des § 58c Abs. 1 des Bundes-
 
 ### § 9 — Anforderungen an die Fortbildung
 
-(1) Der Betreiber hat dafür Sorge zu tragen, daß der Beauftragte regelmäßig, mindestens alle zwei Jahre, an Fortbildungsmaßnahmen teilnimmt. Zur Fortbildung ist auch die Teilnahme an Lehrgängen im Sinne des § 7 Nr. 2 erforderlich.
+(1) Der Betreiber hat dafür Sorge zu tragen, daß der Beauftragte regelmäßig, mindestens alle drei Jahre, an Fortbildungsmaßnahmen teilnimmt. Zur Fortbildung ist auch die Teilnahme an Lehrgängen im Sinne des § 7 Nr. 2 erforderlich.
 
 (2) Fortbildungsmaßnahmen nach Absatz 1 erstrecken sich auf die in Anhang II zu dieser Verordnung genannten Sachbereiche. Auf Verlangen der zuständigen Behörde ist die Teilnahme des Beauftragten an im Betrieb durchgeführten Fortbildungsmaßnahmen oder an Lehrgängen nachzuweisen.
 
@@ -81,9 +81,31 @@ Die Fachkunde im Sinne des § 55 Abs. 2 Satz 1 und des § 58c Abs. 1 des Bundes-
 
 (2) Die erforderliche Zuverlässigkeit ist in der Regel nicht gegeben, wenn der Immissionsschutzbeauftragte oder der Störfallbeauftragte
 
-1. wegen Verletzung der Vorschriften a)des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt,b)des Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Strahlenschutzrechts,c)des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,d)des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts odere)des Betäubungsmittel-, Waffen- oder Sprengstoffrechtszu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe rechtskräftig verurteilt worden ist, des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt, des Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Strahlenschutzrechts, des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts, des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+1. wegen Verletzung der Vorschriften
 
-2. wegen Verletzung der Vorschriften a)des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Bodenschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,b)des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,c)des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oderd)des Betäubungsmittel-, Waffen- oder Sprengstoffrechtsinnerhalb der letzten fünf Jahre mit einer Geldbuße in Höhe von mehr als fünfhundert Euro belegt worden ist, des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Bodenschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts, des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts, des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+a) des Strafrechts über gemeingefährliche Delikte oder Delikte gegen die Umwelt,
+
+b) des Natur- und Landschaftsschutz-, Chemikalien-, Gentechnik- oder Strahlenschutzrechts,
+
+c) des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,
+
+d) des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder
+
+e) des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+
+zu einer Freiheitsstrafe, Jugendstrafe oder Geldstrafe rechtskräftig verurteilt worden ist,
+
+2. wegen Verletzung der Vorschriften
+
+a) des Immissionsschutz-, Abfall-, Wasser-, Natur- und Landschaftsschutz-, Bodenschutz-, Chemikalien-, Gentechnik- oder Atom- und Strahlenschutzrechts,
+
+b) des Lebensmittel-, Arzneimittel-, Pflanzenschutz- oder Infektionsschutzrechts,
+
+c) des Gewerbe-, Produktsicherheits- oder Arbeitsschutzrechts oder
+
+d) des Betäubungsmittel-, Waffen- oder Sprengstoffrechts
+
+innerhalb der letzten fünf Jahre mit einer Geldbuße in Höhe von mehr als fünfhundert Euro belegt worden ist,
 
 3. wiederholt und grob pflichtwidrig gegen Vorschriften nach Nummer 2 verstoßen hat oder
 
@@ -109,103 +131,113 @@ Der Bundesrat hat zugestimmt.
 
 ### Anhang I — (zu § 1 Absatz 1)
 
-Für genehmigungsbedürftige Anlagen, die in den folgenden Nummern des Anhangs 1 der Verordnung über genehmigungsbedürftige Anlagen vom 2. Mai 2013 (BGBl. I S. 973) aufgeführt sind, ist ein Immissionsschutzbeauftragter zu bestellen:
+Für genehmigungsbedürftige Anlagen, die in den folgenden Nummern des Anhangs 1 zur Verordnung über genehmigungsbedürftige Anlagen vom 19. November 2026 (BGBl. 2026 I Nr. 352, S. 2) aufgeführt sind, ist ein Immissionsschutzbeauftragter zu bestellen:
 
-1. Anlagen nach Nr. 1.1 mit einer Feuerungswärmeleistung bei a)festen oder flüssigen Brennstoffen von 150 Megawatt oder mehr oderb)gasförmigen Brennstoffen von 250 Megawatt oder mehr; festen oder flüssigen Brennstoffen von 150 Megawatt oder mehr oder gasförmigen Brennstoffen von 250 Megawatt oder mehr;
+1. Anlagen nach Nummer 1.1 mit einer Feuerungswärmeleistung bei
 
-2. Anlagen nach Nr. 1.2.4 mit einer Feuerungswärmeleistung von 10 Megawatt oder mehr;
+a) festen oder flüssigen Brennstoffen von 150 Megawatt oder mehr oder
 
-3. Anlagen nach Nr. 1.10;
+b) gasförmigen Brennstoffen von 250 Megawatt oder mehr;
 
-4. Anlagen nach Nr. 1.11;
+2. Anlagen nach Nummer 1.2.4 mit einer Feuerungswärmeleistung von 10 Megawatt oder mehr;
 
-5. Anlagen nach Nr. 1.12;
+3. Anlagen nach Nummer 1.10;
 
-6. Anlagen nach Nr. 1.14.1;
+4. Anlagen nach Nummer 1.11;
 
-7. Anlagen nach Nr. 1.14.2;
+5. Anlagen nach Nummer 1.12;
 
-8. Anlagen nach Nr. 2.3;
+6. Anlagen nach Nummer 1.14.1;
 
-9. Anlagen nach Nr. 2.5 und Nr. 2.6;
+7. Anlagen nach Nummer 1.14.2;
 
-10. Anlagen nach Nr. 2.8;
+8. Anlagen nach Nummer 2.3;
 
-11. Anlagen nach Nr. 3.1;
+9. Anlagen nach Nummer 2.5 und Nummer 2.6;
 
-12. Anlagen nach Nr. 3.2.2.1;
+10. Anlagen nach Nummer 2.8;
 
-13. Anlagen nach Nr. 3.3;
+11. Anlagen nach Nummer 3.1;
 
-14. Anlagen nach Nr. 3.4 mit einer Schmelzkapazität von a)10 Tonnen Zink oder Zinklegierungen oder mehr je Tag,b)5 Tonnen Leichtmetall oder mehr je Tag oderc)10 Tonnen Schwermetall oder mehr je Tag; 10 Tonnen Zink oder Zinklegierungen oder mehr je Tag, 5 Tonnen Leichtmetall oder mehr je Tag oder 10 Tonnen Schwermetall oder mehr je Tag;
+12. Anlagen nach Nummer 3.2.2.1;
 
-15. Anlagen nach Nr. 3.7;
+13. Anlagen nach Nummer 3.3;
 
-16. Anlagen nach Nr. 3.8;
+14. Anlagen nach Nummer 3.4 mit einer Schmelzkapazität von
 
-17. Anlagen nach Nr. 3.9.1.1, ausgenommen Anlagen zum kontinuierlichen Verzinken nach dem Sendzimirverfahren, mit einer Verarbeitungskapazität von 10 Tonnen oder mehr Rohgut je Stunde;
+a) 10 Tonnen Zink oder Zinklegierungen oder mehr je Tag,
 
-18. Anlagen nach Nr. 3.9.2 mit einem Durchsatz von 50 Kilogramm oder mehr je Stunde;
+b) 5 Tonnen Leichtmetall oder mehr je Tag oder
 
-19. Anlagen nach Nr. 3.18;
+c) 10 Tonnen Schwermetall oder mehr je Tag;
 
-20. Anlagen nach Nr. 3.21 mit einer Produktionskapazität von 1 500 Stück oder mehr Starterbatterien oder Industriebatteriezellen je Tag;
+15. Anlagen nach Nummer 3.7;
 
-21. Anlagen nach Nr. 4.1;
+16. Anlagen nach Nummer 3.8;
 
-22. Anlagen nach Nr. 4.2;
+17. Anlagen nach Nummer 3.9.1.1, ausgenommen Anlagen zum kontinuierlichen Verzinken nach dem Sendzimirverfahren, mit einer Verarbeitungskapazität von 10 Tonnen oder mehr Rohgut je Stunde;
 
-23. Anlagen nach Nr. 4.4;
+18. Anlagen nach Nummer 3.9.2 mit einem Durchsatz von 50 Kilogramm oder mehr je Stunde;
 
-24. Anlagen nach Nr. 4.5;
+19. Anlagen nach Nummer 3.14;
 
-25. Anlagen nach Nr. 4.6;
+20. Anlagen nach Nummer 3.18;
 
-26. Anlagen nach Nr. 4.7;
+21. Anlagen nach Nummer 3.21 mit einer Produktionskapazität von 1 500 Stück oder mehr Starterbatterien oder Industriebatteriezellen je Tag;
 
-27. Anlagen nach Nr. 5.1.1.1, in denen organische Lösungsmittel nach Nr. 5.1.2.1 eingesetzt werden, mit einem Verbrauch an solchen organischen Lösungsmitteln von 500 Kilogramm oder mehr je Stunde;
+22. Anlagen nach Nummer 3.26;
 
-28. Anlagen nach Nr. 5.1.1.1, soweit nicht von Nr. 27 erfasst, mit einem Verbrauch an organischen Lösungsmitteln von 250 Kilogramm oder mehr je Stunde;
+23. Anlagen nach Nummer 4.1;
 
-29. Anlagen nach Nr. 5.2.1;
+24. Anlagen nach Nummer 4.2;
 
-30. Anlagen nach Nr. 6.1;
+25. Anlagen nach Nummer 4.4;
 
-31. Anlagen nach Nr. 6.3;
+26. Anlagen nach Nummer 4.5;
 
-32. Anlagen nach Nr. 7.3.2;
+27. Anlagen nach Nummer 5.1.1.1, in denen organische Lösungsmittel nach Nummer 5.1.2.1 eingesetzt werden, mit einem Verbrauch an solchen organischen Lösungsmitteln von 500 Kilogramm oder mehr je Stunde;
 
-33. Anlagen nach Nr. 7.8;
+28. Anlagen nach Nummer 5.1.1.1, soweit nicht von Nummer 27 erfasst, mit einem Verbrauch an organischen Lösungsmitteln von 250 Kilogramm oder mehr je Stunde;
 
-34. Anlagen nach Nr. 7.9;
+29. Anlagen nach Nummer 5.2 mit einem Harzverbrauch von 25 Kilogramm oder mehr je Stunde;
 
-35. Anlagen nach Nr. 7.12;
+30. Anlagen nach Nummer 6.1;
 
-36. Anlagen nach Nr. 7.16;
+31. Anlagen nach Nummer 6.3;
 
-37. Anlagen nach Nr. 8.1;
+32. Anlagen nach Nummer 7.2 zum Schmelzen von tierischen Fetten, zur Herstellung von Gelatine, zur Herstellung von Futter- oder Düngemitteln, oder technischen Fetten aus den Schlachtnebenprodukten Knochen, Tierhaare, Federn, Hörner, Klauen oder Blut oder zur Herstellung von Fischmehl oder Fischöl;
 
-38. Anlagen nach Nr. 8.3.1;
+33. Anlagen nach Nummer 7.4.2;
 
-39. Anlagen nach Nr. 8.4;
+34. Anlagen nach Nummer 7.8;
 
-40. Anlagen nach Nr. 8.5.1;
+35. Anlagen nach Nummer 7.9;
 
-41. Anlagen nach Nr. 8.7;
+36. Anlagen nach Nummer 7.12;
 
-42. Anlagen nach Nr. 8.8;
+37. Anlagen nach Nummer 7.16;
 
-43. Anlagen nach Nr. 8.9.1;
+38. Anlagen nach Nummer 8.1, soweit die chemische Behandlung oder die Behandlung von verunreinigtem Boden durch biologische Verfahren, Entgasen, Strippen oder Waschen betroffen sind;
 
-44. Anlagen nach Nr. 8.12.1;
+39. Anlagen nach Nummer 8.2, mit Ausnahme der Anlagen nach Nummer 8.2.3;
 
-45. Anlagen nach Nr. 8.14, soweit gefährliche Abfälle gelagert werden;
+40. Anlagen nach Nummer 8.3, soweit die chemische Behandlung, die Behandlung von metallischen Abfällen in Schredderanlagen oder die Behandlung von verunreinigtem Boden durch biologische Verfahren, Entgasen, Strippen oder Waschen, betroffen sind;
 
-46. Anlagen nach Nr. 8.15 mit einer Kapazität von 100 Tonnen oder mehr Abfällen je Tag.
+41. Anlagen nach Nummer 8.3.2, soweit Anlagen, in denen Stoffe aus in Haushaltungen anfallenden oder aus hausmüllähnlichen Abfällen durch Sortieren für den Wirtschaftskreislauf zurückgewonnen werden, betroffen sind;
+
+42. Anlagen nach Nummer 8.3.3, soweit Anlagen zur Erzeugung von Kompost aus organischen Abfällen mit einer Durchsatzkapazität an Einsatzstoffen von 75 Tonnen oder mehr je Tag betroffen sind;
+
+43. Anlagen nach Nummer 8.5.1;
+
+44. Anlagen nach Nummer 8.7, soweit gefährliche Abfälle gelagert werden;
+
+45. Anlagen nach Nummer 8.8 mit einer Kapazität von 100 Tonnen oder mehr Abfällen je Tag.
 
 ### Anhang II
 
-A. Fachkunde von Immissionsschutzbeauftragten
+Fundstelle des Originaltextes: BGBl. I 1993, 1439
+
+A. Fachkunde von Immissionsschutzbeauftragten Die Kenntnisse müssen sich auf folgende Bereiche erstrecken:
 
 1. Anlagen- und Verfahrenstechnik unter Berücksichtigung des Standes der Technik;
 
@@ -223,7 +255,9 @@ A. Fachkunde von Immissionsschutzbeauftragten
 
 8. Vorschriften des Umweltrechts insbesondere des Immissionsschutzrechts.
 
-B. Fachkunde von Störfallbeauftragten
+Während der praktischen Tätigkeit soll die Fähigkeit vermittelt werden, Stellungnahmen zu Investitionsentscheidungen und der Einführung neuer Verfahren und Erzeugnisse abzugeben und die Betriebsangehörigen über Belange des Immissionsschutzes zu informieren.
+
+B. Fachkunde von Störfallbeauftragten Die Kenntnisse müssen sich auf folgende Bereiche erstrecken:
 
 1. Anlagen- und Verfahrenstechnik unter Berücksichtigung des Standes der Sicherheitstechnik;
 
@@ -244,3 +278,5 @@ B. Fachkunde von Störfallbeauftragten
 9. Vorschriften des Umweltrechts, insbesondere des Immissionsschutzrechts, des Rechts der technischen Sicherheit und des technischen Arbeitsschutzes, des Gefahrstoffrechts sowie des Katastrophenschutzrechts;
 
 10. Information der Öffentlichkeit nach § 11 der Störfall-Verordnung.
+
+Während der praktischen Tätigkeit soll auch die Fähigkeit vermittelt werden, Stellungnahmen zu Investitionsentscheidungen und zur Planung von Betriebsanlagen sowie der Einführung von Arbeitsverfahren und Arbeitsstoffen abzugeben.

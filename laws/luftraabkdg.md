@@ -18,4 +18,6 @@ Die Reichsregierung hat zur Durchführung des Ersten Abkommens zur Vereinheitlic
 
 ### § 2
 
+(1) An Stelle der in Artikel 22 des Abkommens in französischer Währung festgesetzten Höchstbeträge treten die entsprechenden Beträge in deutscher Reichswährung.
+
 (2) Der Bundesminister der Justiz wird ermächtigt, durch eine Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, den Umrechnungssatz für französische Franken entsprechend dem amtlich festgestellten Goldpreis in deutsche Mark vorzuschreiben.

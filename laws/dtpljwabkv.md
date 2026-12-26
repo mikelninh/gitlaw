@@ -1,10 +1,8 @@
-# Verordnung zu dem Abkommen vom 17. Juni 1991 zwischen der Regierung der
-Bundesrepublik Deutschland und der Regierung der Republik Polen über das
-Deutsch-Polnische Jugendwerk
+# Verordnung zu dem Abkommen vom 17. Juni 1991 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Republik Polen über das Deutsch-Polnische Jugendwerk
 
 **Abkürzung:** DtPlJWAbkV
 **Ausfertigungsdatum:** 1992-08-26
-**Stand:** In Kraft gem. Bek. v. 20.4.1993 II 848 mWv 21.9.1992
+**Hinweis:** In Kraft gem. Bek. v. 20.4.1993 II 848 mWv 21.9.1992
 
 ---
 

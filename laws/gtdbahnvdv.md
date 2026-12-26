@@ -3,6 +3,7 @@
 **Abkürzung:** GtDBahnVDV
 **Ausfertigungsdatum:** 2014-09-12
 **Stand:** Zuletzt geändert durch Art. 66 G v. 20.8.2021 I 3932
+**Hinweis:** Ersetzt V 2030-7-23-1 v. 21.11.2002 I 4438 (LAP-gtDBahnwesenV)
 
 ---
 
@@ -36,6 +37,8 @@ Auf Grund des § 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes vom
 
 5. Technik des Eisenbahnbetriebes und Sicherheitsmanagement.
 
+Der Schwerpunkt ergibt sich aus dem absolvierten Bachelorstudium oder dem gleichwertigen Studium.
+
 (3) Die Anwärterinnen und Anwärter sind zum Selbststudium verpflichtet.
 
 ### § 3 — Einstellungsbehörde, Auswahlverfahren
@@ -51,6 +54,8 @@ Auf Grund des § 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes vom
 2. einer Beamtin oder einem Beamten des gehobenen technischen Dienstes – Fachrichtung Bahnwesen – sowie
 
 3. einer Beamtin oder einem Beamten des höheren oder gehobenen nichttechnischen Verwaltungsdienstes.
+
+Als Mitglieder können auch vergleichbare Tarifbeschäftigte bestellt werden, sofern sie über entsprechende Kenntnisse verfügen. Frauen und Männer werden in einem ausgewogenen Verhältnis berücksichtigt. Das Eisenbahn-Bundesamt bestellt die Mitglieder der Auswahlkommission und eine ausreichende Zahl von Ersatzmitgliedern für die Dauer von vier Jahren. Wiederbestellung ist zulässig.
 
 (4) Die Mitglieder der Auswahlkommission sind in dieser Funktion unabhängig und nicht weisungsgebunden. Die Auswahlkommission entscheidet mit Stimmenmehrheit. Stimmenthaltung ist nicht zulässig.
 
@@ -69,6 +74,28 @@ Auf Grund des § 26 Absatz 1 Nummer 2 und Absatz 2 des Bundesbeamtengesetzes vom
 Erholungsurlaub wird in Absprache mit der Ausbildungsleiterin oder dem Ausbildungsleiter gewährt.
 
 ### § 6 — Bewertung der Leistungen
+
+(1) Die Leistungen der Anwärterinnen und Anwärter werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
 
 (2) Durchschnittsrangpunktzahlen und die Rangpunktzahl der Laufbahnprüfung (§ 21 Absatz 1) werden auf zwei Nachkommastellen ohne Auf- oder Abrundung berechnet.
 
@@ -152,6 +179,8 @@ Das Eisenbahn-Bundesamt richtet ein Prüfungsamt ein, das die Laufbahnprüfung o
 
 2. zwei weiteren Beamtinnen oder Beamten des höheren oder gehobenen Dienstes.
 
+Die Prüfungskommission kann um bis zu drei Mitglieder erweitert werden, wenn dieselbe Prüfungskommission Anwärterinnen und Anwärter mit verschiedenen Ausbildungsschwerpunkten prüft. Mindestens ein Mitglied der Prüfungskommission soll dem nichttechnischen Verwaltungsdienst angehören, die übrigen Mitglieder dem technischen Verwaltungsdienst. Als Mitglieder einer Prüfungskommission können auch vergleichbare Tarifbeschäftigte bestellt werden, sofern sie über entsprechende Kenntnisse verfügen. Die Spitzenorganisationen der Gewerkschaften und die Berufsverbände des öffentlichen Dienstes können geeignete Personen vorschlagen. Frauen und Männer werden in einem ausgewogenen Verhältnis berücksichtigt. Das Prüfungsamt bestellt die Mitglieder und eine ausreichende Zahl von Ersatzmitgliedern für die Dauer von höchstens vier Jahren. Wiederbestellung ist zulässig.
+
 (3) Die Prüfungskommission wählt aus ihrer Mitte eine Vertreterin oder einen Vertreter der oder des Vorsitzenden.
 
 (4) Die Mitglieder der Prüfungskommission sind bei ihrer Prüfungstätigkeit unabhängig und nicht weisungsgebunden.
@@ -168,7 +197,17 @@ Das Eisenbahn-Bundesamt richtet ein Prüfungsamt ein, das die Laufbahnprüfung o
 
 2. Grundlagen der Eisenbahntechnik und des Eisenbahnbetriebes,
 
-3. einem schwerpunktbezogenen Fach, nämlich a)im Schwerpunkt Bauingenieurwesen: Technik, Bau, Betrieb und Instandhaltung von Eisenbahnanlagen,b)im Schwerpunkt Maschinentechnik: Technik, Planung und Entwicklung von Eisenbahnfahrzeugen und maschinentechnischen Anlagen,c)im Schwerpunkt Sicherungs-, Telekommunikations- und Elektrotechnik: Technik, Planung und Gestaltung von Sicherungs- und elektrotechnischen Anlagen,d)im Schwerpunkt Arbeits- und Umweltschutz sowie Gefahrgutkontrolle: Grundlagen des technischen Arbeits- und Umweltschutzes sowie der Gefahrgutkontrolle,e)im Schwerpunkt Technik des Eisenbahnbetriebes und Sicherheitsmanagement: Technik der Durchführung des Fahrbetriebes und Sicherheitsmanagement der Eisenbahn. im Schwerpunkt Bauingenieurwesen: Technik, Bau, Betrieb und Instandhaltung von Eisenbahnanlagen, im Schwerpunkt Maschinentechnik: Technik, Planung und Entwicklung von Eisenbahnfahrzeugen und maschinentechnischen Anlagen, im Schwerpunkt Sicherungs-, Telekommunikations- und Elektrotechnik: Technik, Planung und Gestaltung von Sicherungs- und elektrotechnischen Anlagen, im Schwerpunkt Arbeits- und Umweltschutz sowie Gefahrgutkontrolle: Grundlagen des technischen Arbeits- und Umweltschutzes sowie der Gefahrgutkontrolle, im Schwerpunkt Technik des Eisenbahnbetriebes und Sicherheitsmanagement: Technik der Durchführung des Fahrbetriebes und Sicherheitsmanagement der Eisenbahn.
+3. einem schwerpunktbezogenen Fach, nämlich
+
+a) im Schwerpunkt Bauingenieurwesen: Technik, Bau, Betrieb und Instandhaltung von Eisenbahnanlagen,
+
+b) im Schwerpunkt Maschinentechnik: Technik, Planung und Entwicklung von Eisenbahnfahrzeugen und maschinentechnischen Anlagen,
+
+c) im Schwerpunkt Sicherungs-, Telekommunikations- und Elektrotechnik: Technik, Planung und Gestaltung von Sicherungs- und elektrotechnischen Anlagen,
+
+d) im Schwerpunkt Arbeits- und Umweltschutz sowie Gefahrgutkontrolle: Grundlagen des technischen Arbeits- und Umweltschutzes sowie der Gefahrgutkontrolle,
+
+e) im Schwerpunkt Technik des Eisenbahnbetriebes und Sicherheitsmanagement: Technik der Durchführung des Fahrbetriebes und Sicherheitsmanagement der Eisenbahn.
 
 (2) Die Prüfungsaufgaben bestimmt das Prüfungsamt. Sie sind bis zum Beginn der jeweiligen Klausur geheim zu halten.
 
@@ -230,11 +269,22 @@ Das Eisenbahn-Bundesamt richtet ein Prüfungsamt ein, das die Laufbahnprüfung o
 
 (1) Im Anschluss an die mündliche Abschlussprüfung errechnet die Prüfungskommission die Rangpunktzahl der Laufbahnprüfung und setzt die Abschlussnote fest. Die Rangpunktzahl der Laufbahnprüfung wird aus der Ausbildungsrangpunktzahl sowie der in der schriftlichen und in der mündlichen Abschlussprüfung jeweils erreichten Durchschnittsrangpunktzahl errechnet; dabei sind die Ausbildungsrangpunktzahl und die Durchschnittsrangpunktzahlen wie folgt zu gewichten:
 
-1. die Ausbildungsrangpunktzahlmit 20 Prozent,
+1.
 
-2. die Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfungmit 54 Prozent und
+| die Ausbildungsrangpunktzahl | mit 20 Prozent, |
+| --- | --- |
 
-3. die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfungmit 26 Prozent.
+2.
+
+| die Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung | mit 54 Prozent |
+| --- | --- |
+
+und
+
+3.
+
+| die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung | mit 26 Prozent. |
+| --- | --- |
 
 (2) Die Laufbahnprüfung ist bestanden, wenn die Rangpunktzahl der Laufbahnprüfung mindestens 5 beträgt. Ist die Laufbahnprüfung bestanden, wird die erreichte Rangpunktzahl kaufmännisch auf eine ganze Zahl gerundet.
 
@@ -263,6 +313,8 @@ Das Eisenbahn-Bundesamt richtet ein Prüfungsamt ein, das die Laufbahnprüfung o
 3. das Protokoll über die mündliche Abschlussprüfung und
 
 4. eine Ausfertigung des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung und der Bescheinigung über die erbrachten Leistungen.
+
+Die Prüfungsakte wird nach dem Tag der mündlichen Abschlussprüfung mindestens fünf und höchstens zehn Jahre aufbewahrt.
 
 (2) Nach Bekanntgabe des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung ist der Anwärterin oder dem Anwärter auf Antrag Einsicht in ihre oder seine Prüfungsakte zu gewähren. Die Einsichtnahme ist in der Akte zu vermerken.
 

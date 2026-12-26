@@ -2,7 +2,8 @@
 
 **Abkürzung:** BDGBMinGAnO
 **Ausfertigungsdatum:** 2002-04-29
-**Stand:** AnO aufgeh. durch Abschn. V Nr. 2 AnO v. 28.2.2006 I 525 mWv 16.3.2006, soweit darin Regelungen für Beamtinnen und Beamte des Bundessozialgerichts und des Bundesversicherungsamtes getroffen werden.
+**Stand:** Geändert durch Abschn. I AnO v. 24.2.2003 I 305
+**Hinweis:** AnO aufgeh. durch Abschn. V Nr. 2 AnO v. 28.2.2006 I 525 mWv 16.3.2006, soweit darin Regelungen für Beamtinnen und Beamte des Bundessozialgerichts und des Bundesversicherungsamtes getroffen werden.
 
 ---
 

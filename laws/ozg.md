@@ -2,7 +2,7 @@
 
 **Abkürzung:** OZG
 **Ausfertigungsdatum:** 2017-08-14
-**Stand:** Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 245
+**Stand:** Zuletzt geändert durch Art. 2 G v. 8.12.2026 I Nr. 372
 
 ---
 
@@ -25,6 +25,8 @@
 (3) Bund und Länder sind verpflichtet, ihre Verwaltungsportale miteinander zu einem Portalverbund zu verknüpfen, sodass Nutzer über alle Verwaltungsportale von Bund und Ländern einen medienbruch- und barrierefreien Zugang zu elektronischen Verwaltungsleistungen dieser Verwaltungsträger erhalten. Die Länder sind verpflichtet, die technischen und organisatorischen Voraussetzungen für die Anbindung der Gemeinden und Gemeindeverbände sowie der sonstigen der Aufsicht des Landes unterstehenden juristischen Personen des öffentlichen Rechts an den Portalverbund sicherzustellen.
 
 (4) Der Bund stellt im Verwaltungsportal des Bundes für die Suche nach elektronischen Verwaltungsleistungen im Portalverbund einen Suchdienst bereit. Auf Grundlage einer Verwaltungsvereinbarung mit dem Bundesministerium des Innern und für Heimat können Länder diesen Suchdienst auch für ihre Verwaltungsportale mitnutzen.
+
+(5) Bund und Länder verknüpfen ihre Verwaltungsportale nach § 72a Absatz 2 VwVfG bis spätestens zum 31. Dezember 2027 zu einem gemeinsamen Verwaltungsportal. Die IT-Komponenten für das Verwaltungsportal des Bundes inklusive der dazugehörigen Datenplattform legt das Bundesministerium für Verkehr im Einvernehmen mit dem Bundesministerium für Digitalisierung und Staatsmodernisierung fest. Die IT-Komponenten für das Verwaltungsportal der Länder inklusive der dazugehörigen Datenplattform legt das Bundesministerium für Digitalisierung und Staatsmodernisierung im Einvernehmen mit dem IT-Planungsrat durch Rechtsverordnung mit Zustimmung des Bundesrates fest.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -54,7 +56,15 @@
 
 ### § 3 — Nutzerkonten, Identifizierung und Authentifizierung; Verordnungsermächtigung
 
-(1) Die Identifizierung und Authentifizierung der Nutzer im Sinne des § 2 Absatz 4 Nummer 1 für die Inanspruchnahme elektronischer Verwaltungsleistungen im Portalverbund erfolgt, soweit nicht durch Bundesgesetz etwas anderes bestimmt ist, über ein zentrales Bürgerkonto, das der Bund bereitstellt. Die Verwendung des Bürgerkontos ist für die Nutzer freiwillig. Das Bundesministerium des Innern und für Heimat wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu bestimmen, welche öffentliche Stelle des Bundes das Bürgerkonto bereitstellt.
+(1) Die Identifizierung und Authentifizierung der Nutzer im Sinne des § 2 Absatz 4 Nummer 1 für die Inanspruchnahme elektronischer Verwaltungsleistungen im Portalverbund erfolgt, soweit nicht durch Bundesgesetz etwas anderes bestimmt ist, über
+
+1. ein zentrales Bürgerkonto, das der Bund bereitstellt,
+
+2. einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes oder ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mindestens mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 anerkannt worden ist, oder
+
+3. eine Europäische Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014.
+
+Die Identifizierung und Authentifizierung der Nutzer über das zentrale Bürgerkonto gemäß Satz 1 Nummer 1 werden stets gewährleistet. Die Verwendung des Bürgerkontos ist für die Nutzer freiwillig. Das Bundesministerium des Innern wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu bestimmen, welche öffentliche Stelle des Bundes das Bürgerkonto bereitstellt.
 
 (2) Das Bundesministerium des Innern und für Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zu bestimmen, welche staatlichen Stellen ein einheitliches Organisationskonto im Portalverbund bereitstellen.
 
@@ -62,11 +72,37 @@
 
 (4) Der Nachweis der Identität des Nutzers erfolgt
 
-1. im Bürgerkonto a)für elektronische Verwaltungsleistungen, für die höchstens das Vertrauensniveau „substantiell“ erforderlich ist, durch ein sicheres Verfahren nach § 87a Absatz 6 der Abgabenordnung oder durch ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) mindestens mit dem Sicherheitsniveau „substantiell“ im Sinne des Artikels 8 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist,b)für elektronische Verwaltungsleistungen, für die das Vertrauensniveau „hoch“ erforderlich ist, durch einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes oder durch ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) 910/2014 anerkannt worden ist, und für elektronische Verwaltungsleistungen, für die höchstens das Vertrauensniveau „substantiell“ erforderlich ist, durch ein sicheres Verfahren nach § 87a Absatz 6 der Abgabenordnung oder durch ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73) mindestens mit dem Sicherheitsniveau „substantiell“ im Sinne des Artikels 8 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist, für elektronische Verwaltungsleistungen, für die das Vertrauensniveau „hoch“ erforderlich ist, durch einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes oder durch ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) 910/2014 anerkannt worden ist, und
+1. im Bürgerkonto
 
-2. im einheitlichen Organisationskonto durch ein sicheres Verfahren nach § 87a Absatz 6 der Abgabenordnung oder durch ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mindestens mit dem Sicherheitsniveau „substantiell“ im Sinne des Artikels 8 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist.
+a) für elektronische Verwaltungsleistungen, für die höchstens das Vertrauensniveau „substantiell“ erforderlich ist, durch
 
-(5) Über den Nachweis der Identität nach Absatz 4 hinausgehende Anforderungen an die Identifizierung einer Person, die zur Durchführung eines Verwaltungsverfahrens erforderlich sind, bleiben unberührt.
+aa) ein sicheres Verfahren nach § 87a Absatz 6 der Abgabenordnung,
+
+bb) eine Europäische Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 oder
+
+cc) ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mindestens mit dem Sicherheitsniveau „substantiell“ im Sinne des Artikels 8 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist,
+
+b) für elektronische Verwaltungsleistungen, für die das Vertrauensniveau „hoch“ erforderlich ist, durch
+
+aa) einen elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes,
+
+bb) eine Europäische Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 oder
+
+cc) ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mit dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 anerkannt worden ist, und
+
+2. im einheitlichen Organisationskonto
+
+a) für elektronische Verwaltungsleistungen, für die höchstens das Vertrauensniveau „substantiell“ erforderlich ist, durch
+
+aa) ein sicheres Verfahren nach § 87a Absatz 6 der Abgabenordnung,
+
+bb) eine Europäische Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 oder
+
+cc) ein anderes elektronisches Identifizierungsmittel, welches nach Artikel 6 der Verordnung (EU) Nr. 910/2014 mindestens mit dem Sicherheitsniveau „substantiell“ im Sinne des Artikels 8 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 910/2014 anerkannt worden ist,
+
+b) für elektronische Verwaltungsleistungen, für die das Vertrauensniveau „hoch“ erforderlich ist, durch eine Europäische Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014.
+
+(5) Über den Nachweis der Identität nach den Absätzen 1 und 4 hinausgehende Anforderungen an die Identifizierung einer Person, die zur Durchführung eines Verwaltungsverfahrens erforderlich sind, bleiben unberührt.
 
 ### § 3a — Beratungsangebot im Portalverbund
 
@@ -75,6 +111,8 @@
 (2) Die beteiligten Stellen dürfen die von der betroffenen Person übermittelten, zur Aufgabenerfüllung nach Absatz 1 erforderlichen personenbezogenen Daten verarbeiten. Soweit hierzu die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35) erforderlich ist, dürfen die beteiligten Stellen sie auf Veranlassung des Nutzers verarbeiten. § 22 Absatz 2 des Bundesdatenschutzgesetzes gilt entsprechend.
 
 ### § 4 — Elektronische Abwicklung von Verwaltungsverfahren; Verordnungsermächtigung
+
+(1) Für die elektronische Abwicklung von Verwaltungsverfahren, die der Durchführung unmittelbar geltender Rechtsakte der Europäischen Union, für die dem Bund die Gesetzgebungskompetenz zusteht, oder der Ausführung von Bundesgesetzen dienen, wird die Bundesregierung ermächtigt, im Benehmen mit dem IT-Planungsrat durch Rechtsverordnung ohne Zustimmung des Bundesrates die Verwendung bestimmter IT-Komponenten nach § 2 Absatz 6 verbindlich vorzugeben. In der Rechtsverordnung kann auch die Verwendung von IT-Komponenten geregelt werden, die das jeweils zuständige Bundesministerium bereitstellt. Die Länder können von den in der Rechtsverordnung getroffenen Regelungen durch Landesrecht abweichen, soweit sie für den Betrieb im Portalverbund geeignete IT-Komponenten bereitstellen.
 
 (2) Die Länder sind verpflichtet, die technischen und organisatorischen Voraussetzungen für den Einsatz der nach Absatz 1 vorgegebenen Verfahren sicherzustellen.
 
@@ -96,6 +134,8 @@ Für die im Portalverbund und für die zur Anbindung an den Portalverbund genutz
 
 3. Interoperabilitätsstandards einschließlich der Prozessmodelle, Datenformate, Transportprotokolle, Schnittstellenbeschreibungen zur Anbindung von Onlineverfahren und Fachverfahren sowie die für die Anbindung von Basisdiensten erforderlichen Schnittstellen
 
+fest.
+
 (2) Für die Abwicklung von Verwaltungsverfahren, die der Durchführung unmittelbar geltender Rechtsakte der Europäischen Union, für die dem Bund die Gesetzgebungskompetenz zusteht, oder der Ausführung von Bundesgesetzen dienen, legt das für den jeweiligen Rechtsakt oder das jeweilige Bundesgesetz zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium des Innern und für Heimat und dem IT-Planungsrat durch Rechtsverordnung ohne Zustimmung des Bundesrates die Vorgaben im Sinne des Absatzes 1 fest.
 
 (3) Die Einhaltung der durch die Rechtsverordnung nach den Absätzen 1 und 2 festgelegten Vorgaben ist für alle Stellen verbindlich, deren Verwaltungsleistungen über den Portalverbund angeboten werden. Von den durch die Rechtsverordnung nach den Absätzen 1 und 2 getroffenen Regelungen kann durch Landesrecht nicht abgewichen werden. § 4 Absatz 2 gilt entsprechend.
@@ -105,6 +145,8 @@ Für die im Portalverbund und für die zur Anbindung an den Portalverbund genutz
 1. mit dessen Einvernehmen einem Land oder
 
 2. einer anderen öffentlich-rechtlich getragenen Einrichtung
+
+übertragen.
 
 ### § 7 — Nutzerfreundlichkeit und Barrierefreiheit
 
@@ -124,6 +166,8 @@ Für die im Portalverbund und für die zur Anbindung an den Portalverbund genutz
 
 4. die Postfachreferenz des Nutzerkontos.
 
+Bei späterer Nutzung des Nutzerkontos mit dem elektronischen Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes sind grundsätzlich das dienste- und kartenspezifische Kennzeichen und die Anschrift zu übermitteln, bei elektronischen Identifizierungsmitteln nach Satz 1 Nummer 2 und 3 nur die jeweilige eindeutige Kennung.
+
 (2) Zur Feststellung der Identität des Nutzers eines Organisationskontos und zur Feststellung der Vertretungs- oder Handlungsbefugnis einer für die Organisation handelnden natürlichen oder juristischen Person dürfen, soweit dies erforderlich ist, folgende Daten verarbeitet werden:
 
 1. Unternehmensbasisdaten nach § 3 des Unternehmensbasisdatenregistergesetzes,
@@ -139,6 +183,8 @@ Für die im Portalverbund und für die zur Anbindung an den Portalverbund genutz
 6. Daten zur Vertretungs- oder Handlungsbefugnis sowie Daten nach Absatz 1 der für eine Organisation handelnden natürlichen Personen und
 
 7. Daten der Mitglieder des Vertretungsorgans oder der gesetzlichen Vertreter.
+
+Ist ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person, so können deren Daten nach diesem Absatz verwendet werden.
 
 (3) Zur Feststellung der Identität eines Nutzers darf die Finanzbehörde, die im Auftrag der obersten Finanzbehörden des Bundes und der Länder das sichere Verfahren nach § 87a Absatz 6 der Abgabenordnung betreibt,
 
@@ -224,6 +270,8 @@ Für die im Portalverbund und für die zur Anbindung an den Portalverbund genutz
 
 5. Tag der Geburt.
 
+Der Nutzer legt fest, in welchem Umfang das Datenschutzcockpit Protokolldaten einschließlich der übermittelten Inhaltsdaten sowie die Bestandsdaten der Register nach Absatz 2 erheben und anzeigen darf. Auf diese Daten hat nur der Nutzer Zugriff. Der Nutzer muss sein Konto im Datenschutzcockpit jederzeit selbst löschen können. Das Konto im Datenschutzcockpit wird automatisiert gelöscht, wenn es drei Jahre nicht verwendet wurde.
+
 (5) Das Datenschutzcockpit wird von einer öffentlichen Stelle errichtet und betrieben, die durch Rechtsverordnung des Bundesministeriums des Innern und für Heimat im Benehmen mit dem IT-Planungsrat mit Zustimmung des Bundesrates bestimmt wird. Das Nähere zu den technischen Verfahren, den technischen Formaten der Datensätze und den Übertragungswegen legt das Bundesministerium des Innern und für Heimat im Benehmen mit dem IT-Planungsrat mit Zustimmung des Bundesrates durch Rechtsverordnung fest.
 
 ### § 11 — Monitoring und Evaluierung; Ermittlung der Erfüllungsaufwände
@@ -233,6 +281,8 @@ Die für die Verwaltungsdigitalisierung zuständigen Ministerien der Länder und
 1. führen unter Einbeziehung des IT-Planungsrates beginnend mit dem 24. Juli 2024 fortlaufend ein Monitoring zu der Umsetzung der Vorschriften dieses Gesetzes durch und beauftragen eine fachunabhängige wissenschaftliche Einrichtung, dieses Gesetz alle drei Jahre, erstmals nach Ablauf von drei Jahren nach dem 24. Juli 2024, zu evaluieren und
 
 2. ermitteln im Rahmen der Evaluierung nach Nummer 1 auf der Basis einer Erhebung des IT-Planungsrates zum 1. Januar 2026, zum 1. Januar 2028 und zum 1. Januar 2030 die sich aus diesem Gesetz, dem Gesetz über die Verbindung der informationstechnischen Netze des Bundes und der Länder – Gesetz zur Ausführung von Artikel 91c Absatz 4 des Grundgesetzes – und dem E-Government-Gesetz ergebenden Erfüllungsaufwände, soweit die Vorschriften auch für die Länder gelten. Dies gilt auch für die auf Basis der in diesen Gesetzen enthaltenen Rechtsverordnungsermächtigungen zu erlassenden Rechtsverordnungen mit zukünftiger Wirkung.
+
+Die Evaluationsberichte werden elektronisch veröffentlicht.
 
 ### § 12 — Übergangsregelungen zu § 3; Verordnungsermächtigungen
 
@@ -251,3 +301,17 @@ Die für die Verwaltungsdigitalisierung zuständigen Ministerien der Länder und
 3. der Verordnung (EU) 2021/2116 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 über die Finanzierung, Verwaltung und Überwachung der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EU) Nr. 1306/2013 (ABl. L 435 vom 6.12.2021, S. 187), die zuletzt durch die Delegierte Verordnung (EU) 2022/1408 der Kommission vom 16. Juni 2022 (ABl. L 216 vom 19.8.2022, S. 1) geändert worden ist, dienen.
 
 (5) Wird der Nachweis der Identität nach § 3 Absatz 4 Nummer 1 Buchstabe b erbracht, so kann die spätere Authentisierung des Nutzers auch durch Authentisierungsmittel nach § 10 Absatz 3a des Personalausweisgesetzes erfolgen.
+
+### § 13 — Experimentierklausel für den Probebetrieb der Europäischen Brieftasche für die Digitale Identität
+
+(1) Diese Vorschrift dient der Erprobung von Abweichungen von § 2 Absatz 5 und 7 sowie den §§ 3, 7, 8, 8a und 9 dieses Gesetzes im Interesse einer Bereitstellung der Europäischen Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014.
+
+(2) Für einen Probebetrieb der Europäischen Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 kann das Bundesministerium für Digitales und Staatsmodernisierung Abweichungen nach Absatz 1 zulassen. Abweichungen sind nur zuzulassen im Einklang mit den unmittelbar geltenden Anforderungen des Unionsrechts; dies gilt auch für die erstmalige Einrichtung einer Europäischen Brieftasche für die Digitale Identität im Hinblick auf die nach Artikel 5a Absatz 11 der Verordnung (EU) Nr. 910/2014 vorausgesetzte Sicherheitsstufe „hoch“. Vor einer Entscheidung über die Zulassung von Abweichungen nimmt das Bundesministerium für Digitales und Staatsmodernisierung eine Risikoabwägung vor. Die Entscheidung über die Zulassung von Abweichungen wird mit ihrer Bekanntgabe im Bundesanzeiger wirksam.
+
+(3) Abweichungen sind angemessen zu befristen, jedoch nicht länger als für die Dauer von zwei Jahren. Bei der Festlegung der Dauer der Befristung ist das Interesse, aussagekräftige Erkenntnisse aus der jeweiligen Erprobung der Abweichung zu gewinnen, zu berücksichtigen.
+
+(4) Im Rahmen des Probebetriebs können, sowohl vollständig unabhängig von der Europäischen Brieftasche für die Digitale Identität nach Artikel 3 Nummer 42 der Verordnung (EU) Nr. 910/2014 als auch im Zusammenwirken mit dieser, neben der Europäischen Brieftasche für die Digitale Identität weitere den jeweils erforderlichen Vertrauensniveaus entsprechende Authentifizierungs- und Identifizierungsmittel getestet werden, insbesondere für die unmittelbare Inanspruchnahme von elektronischen Verwaltungsleistungen und zur Einrichtung der Europäischen Brieftasche für die Digitale Identität.
+
+(5) Die Teilnahme von Nutzern an dem Probebetrieb ist freiwillig. Vor ihrer Teilnahme müssen die Nutzer auf die wesentlichen Rahmenbedingungen und etwaige Risiken des Probebetriebs durch den Anbieter der Europäischen Brieftasche für die Digitale Identität gemäß der Vorgabe des Bundesministeriums für Digitales und Staatsmodernisierung hingewiesen werden.
+
+(6) Abweichungen sollen nach Ablauf ihrer jeweiligen Befristung anhand wissenschaftlicher Methoden im Auftrag des Bundesministeriums für Digitales und Staatsmodernisierung evaluiert werden. Die Evaluierung soll innerhalb von zwei Jahren erfolgen.

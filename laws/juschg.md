@@ -2,7 +2,8 @@
 
 **Abkürzung:** JuSchG
 **Ausfertigungsdatum:** 2002-07-23
-**Stand:** Zuletzt geändert durch Art. 12 G v. 6.5.2024 I Nr. 149
+**Stand:** Zuletzt geändert durch Art. 4 G v. 6.10.2026 I Nr. 589
+**Hinweis:** Das G tritt gem. § 30 Abs. 1 Satz 1 an dem Tag in Kraft, an dem der Staatsvertrag der Länder über den Schutz der Menschenwürde und den Jugendschutz in Rundfunk und Telemedien in Kraft tritt*. In Kraft gem. Bek. v. 1.4.2003 I 476 mWv 1.4.2003
 
 ---
 
@@ -86,6 +87,8 @@ Hält sich ein Kind oder eine jugendliche Person an einem Ort auf, an dem ihm od
 
 2. der erziehungsberechtigten Person im Sinne des § 7 Abs. 1 Nr. 6 des Achten Buches Sozialgesetzbuch zuzuführen oder, wenn keine erziehungsberechtigte Person erreichbar ist, in die Obhut des Jugendamtes zu bringen.
 
+In schwierigen Fällen hat die zuständige Behörde oder Stelle das Jugendamt über den jugendgefährdenden Ort zu unterrichten.
+
 ### § 9 — Alkoholische Getränke
 
 (1) In Gaststätten, Verkaufsstellen oder sonst in der Öffentlichkeit dürfen
@@ -94,6 +97,8 @@ Hält sich ein Kind oder eine jugendliche Person an einem Ort auf, an dem ihm od
 
 2. andere alkoholische Getränke oder Lebensmittel, die andere alkoholische Getränke in nicht nur geringfügiger Menge enthalten, an Kinder und Jugendliche
 
+weder abgegeben noch darf ihnen der Verzehr gestattet werden.
+
 (2) Absatz 1 Nummer 1 gilt nicht, wenn Jugendliche von einer personensorgeberechtigten Person begleitet werden.
 
 (3) In der Öffentlichkeit dürfen alkoholische Getränke nicht in Automaten angeboten werden. Dies gilt nicht, wenn ein Automat
@@ -101,6 +106,8 @@ Hält sich ein Kind oder eine jugendliche Person an einem Ort auf, an dem ihm od
 1. an einem für Kinder und Jugendliche unzugänglichen Ort aufgestellt ist oder
 
 2. in einem gewerblich genutzten Raum aufgestellt und durch technische Vorrichtungen oder durch ständige Aufsicht sichergestellt ist, dass Kinder und Jugendliche alkoholische Getränke nicht entnehmen können.
+
+§ 20 Nr. 1 des Gaststättengesetzes bleibt unberührt.
 
 (4) Alkoholhaltige Süßgetränke im Sinne des § 1 Abs. 2 und 3 des Alkopopsteuergesetzes dürfen gewerbsmäßig nur mit dem Hinweis "Abgabe an Personen unter 18 Jahren verboten, § 9 Jugendschutzgesetz" in den Verkehr gebracht werden. Dieser Hinweis ist auf der Fertigpackung in der gleichen Schriftart und in der gleichen Größe und Farbe wie die Marken- oder Phantasienamen oder, soweit nicht vorhanden, wie die Verkehrsbezeichnung zu halten und bei Flaschen auf dem Frontetikett anzubringen.
 
@@ -176,6 +183,8 @@ Zum Schutz im Bereich der Medien gehören
 
 2. Ausnahmen für die Anbringung auf dem Bildträger oder der Hülle genehmigen.
 
+Anbieter von digitalen Diensten, die Filme und Spielprogramme verbreiten, müssen auf eine vorhandene Kennzeichnung in ihrem Angebot deutlich hinweisen.
+
 (3) Bildträger, die nicht oder mit "Keine Jugendfreigabe" nach § 14 Abs. 2 von der obersten Landesbehörde oder einer Organisation der freiwilligen Selbstkontrolle im Rahmen des Verfahrens nach § 14 Abs. 6 oder nach § 14 Abs. 7 vom Anbieter gekennzeichnet sind, dürfen
 
 1. einem Kind oder einer jugendlichen Person nicht angeboten, überlassen oder sonst zugänglich gemacht werden,
@@ -190,6 +199,8 @@ Zum Schutz im Bereich der Medien gehören
 
 3. in deren unbeaufsichtigten Zugängen, Vorräumen oder Fluren
 
+nur aufgestellt werden, wenn ausschließlich nach § 14 Abs. 2 Nr. 1 bis 4 gekennzeichnete Bildträger angeboten werden und durch technische Vorkehrungen gesichert ist, dass sie von Kindern und Jugendlichen, für deren Altersgruppe ihre Programme nicht nach § 14 Abs. 2 Nr. 1 bis 4 freigegeben sind, nicht bedient werden können.
+
 (5) Bildträger, die Auszüge von Filme und Spielprogrammen enthalten, dürfen abweichend von den Absätzen 1 und 3 im Verbund mit periodischen Druckschriften nur vertrieben werden, wenn sie mit einem Hinweis des Anbieters versehen sind, der deutlich macht, dass eine Organisation der freiwilligen Selbstkontrolle festgestellt hat, dass diese Auszüge keine Jugendbeeinträchtigungen enthalten. Der Hinweis ist sowohl auf der periodischen Druckschrift als auch auf dem Bildträger vor dem Vertrieb mit einem deutlich sichtbaren Zeichen anzubringen. Absatz 2 Satz 1 bis 3 gilt entsprechend. Die Berechtigung nach Satz 1 kann die oberste Landesbehörde für einzelne Anbieter ausschließen.
 
 ### § 13 — Bildschirmspielgeräte
@@ -203,6 +214,8 @@ Zum Schutz im Bereich der Medien gehören
 2. außerhalb von gewerblich oder in sonstiger Weise beruflich oder geschäftlich genutzten Räumen oder
 
 3. in deren unbeaufsichtigten Zugängen, Vorräumen oder Fluren
+
+nur aufgestellt werden, wenn ihre Programme für Kinder ab sechs Jahren freigegeben und gekennzeichnet oder nach § 14 Abs. 7 mit "Infoprogramm" oder "Lehrprogramm" gekennzeichnet sind.
 
 (3) Auf das Anbringen der Kennzeichnungen auf Bildschirmspielgeräten findet § 12 Abs. 2 Satz 1 bis 3 entsprechende Anwendung.
 
@@ -254,9 +267,17 @@ Zum Schutz im Bereich der Medien gehören
 
 3. wenn keine Kennzeichnung im Sinne der Nummer 1 oder 2 gegeben ist, durch ein von den obersten Landesbehörden anerkanntes automatisiertes Bewertungssystem einer im Rahmen einer Vereinbarung nach § 14 Absatz 6 tätigen Einrichtung der freiwilligen Selbstkontrolle
 
+vorgenommen wurde. Die §§ 10b und 14 Absatz 2a gelten entsprechend.
+
 (2) Der Diensteanbieter ist von der Pflicht nach Absatz 1 Satz 2 befreit, wenn die Film- oder Spielplattform im Inland nachweislich weniger als eine Million Nutzerinnen und Nutzer hat. Die Pflicht besteht zudem bei Filmen und Spielprogrammen nicht, bei denen sichergestellt ist, dass sie ausschließlich Erwachsenen zugänglich gemacht werden.
 
 (3) Die Vorschrift findet auch auf Diensteanbieter Anwendung, deren Sitzland nicht Deutschland ist. Die §§ 2 und 3 des Digitale-Dienste-Gesetzes bleiben unberührt.
+
+### § 14b — Experimentierklausel für die Nutzung von automatisierten Bewertungssystemen
+
+(1) Mit Genehmigung der Bundeszentrale für Kinder- und Jugendmedienschutz kann eine Einrichtung der freiwilligen Selbstkontrolle in dem gemeinsamen Verfahren für die Freigabe und Kennzeichnung der Filme sowie Spielprogramme mit den obersten Landesbehörden nach § 14 Absatz 6, ein automatisiertes Bewertungssystem nach § 14a Absatz 1 Satz 2 Nummer 3 zum Zwecke der Erprobung einsetzen.
+
+(2) Genehmigungen, die nach Absatz 1 erteilt werden, sind angemessen zu befristen, jedoch nicht länger als für die Dauer von zwei Jahren. Die Dauer der Erprobung ist im Einzelfall so festzusetzen, dass der Erprobungszweck erfüllt und ausreichend regulatorische Erkenntnisse gesammelt werden können. Die Genehmigung kann einmalig um maximal weitere zwei Jahre verlängert werden, wenn die Voraussetzungen der Erteilung der Genehmigung weiter fortbesteht und der bisherige Verlauf der Erprobung einer Verlängerung nicht entgegensteht.
 
 ### § 15 — Jugendgefährdende Medien
 
@@ -370,6 +391,8 @@ Die Bundeszentrale richtet einen Beirat ein, der sie bei der Erfüllung der Aufg
 
 3. weiteren von dem Bundesministerium für Familie, Senioren, Frauen und Jugend zu ernennenden Beisitzerinnen oder Beisitzern.
 
+Die oder der Vorsitzende wird vom Bundesministerium für Familie, Senioren, Frauen und Jugend ernannt. Die Behördenleitung schlägt hierfür eine bei der Bundeszentrale beschäftigte Person vor, die die Befähigung zum Richteramt nach dem Deutschen Richtergesetz besitzt. Die Behördenleitung kann den Vorsitz auch selbst ausüben. Für die Vorsitzende oder den Vorsitzenden und die Beisitzerinnen oder Beisitzer ist mindestens je eine Stellvertreterin oder ein Stellvertreter zu ernennen. Die jeweilige Landesregierung kann ihr Ernennungsrecht nach Satz 1 Nummer 2 auf eine oberste Landesbehörde übertragen.
+
 (2) Die von dem Bundesministerium für Familie, Senioren, Frauen und Jugend zu ernennenden Beisitzerinnen und Beisitzer sind den Kreisen
 
 1. der Kunst,
@@ -388,6 +411,8 @@ Die Bundeszentrale richtet einen Beirat ein, der sie bei der Erfüllung der Aufg
 
 8. der Kirchen, der jüdischen Kultusgemeinden und anderer Religionsgemeinschaften, die Körperschaften des öffentlichen Rechts sind,
 
+auf Vorschlag der genannten Gruppen zu entnehmen. Dem Buchhandel und der Verlegerschaft sowie dem Anbieter von Bildträgern und von digitalen Diensten stehen diejenigen Kreise gleich, die eine vergleichbare Tätigkeit bei der Auswertung und beim Vertrieb der Medien unabhängig von der Art der Aufzeichnung und der Wiedergabe ausüben.
+
 (3) Die oder der Vorsitzende und die Beisitzerinnen oder Beisitzer werden auf die Dauer von drei Jahren bestimmt. Sie können von der Stelle, die sie bestimmt hat, vorzeitig abberufen werden, wenn sie der Verpflichtung zur Mitarbeit in der Prüfstelle für jugendgefährdende Medien nicht nachkommen.
 
 (4) Die Mitglieder der Prüfstelle für jugendgefährdende Medien sind bei ihren Entscheidungen an Weisungen nicht gebunden.
@@ -400,21 +425,97 @@ Die Bundeszentrale richtet einen Beirat ein, der sie bei der Erfüllung der Aufg
 
 (1) Das Vorschlagsrecht nach § 19 Abs. 2 wird innerhalb der nachfolgenden Kreise durch folgende Organisationen für je eine Beisitzerin oder einen Beisitzer und eine Stellvertreterin oder einen Stellvertreter ausgeübt:
 
-1. für die Kreise der Kunst durch Deutscher Kulturrat, Bund Deutscher Kunsterzieher e. V., Künstlergilde e. V., Bund Deutscher Grafik-Designer,
+1. für die Kreise der Kunst durch
 
-2. für die Kreise der Literatur durch Verband deutscher Schriftsteller, Freier Deutscher Autorenverband, Deutscher Autorenverband e. V., PEN-Zentrum,
+Deutscher Kulturrat,
 
-3. für die Kreise des Buchhandels und der Verlegerschaft durch Börsenverein des Deutschen Buchhandels e. V., Verband Deutscher Bahnhofsbuchhändler, Bundesverband Deutscher Buch-, Zeitungs- und Zeitschriftengrossisten e. V., Bundesverband Deutscher Zeitungsverleger e. V., Verband Deutscher Zeitschriftenverleger e. V., Börsenverein des Deutschen Buchhandels e. V. - Verlegerausschuss, Arbeitsgemeinschaft der Zeitschriftenverlage (AGZV) im Börsenverein des Deutschen Buchhandels,
+Bund Deutscher Kunsterzieher e. V.,
 
-4. für die Kreise der Anbieter von Bildträgern und von digitalen Diensten durch Bundesverband Video, Verband der Unterhaltungssoftware Deutschland e. V., Spitzenorganisation der Filmwirtschaft e. V., Bundesverband Informationswirtschaft, Telekommunikation und neue Medien e. V., Deutscher Multimedia Verband e. V., Electronic Commerce Organisation e. V., Verband der Deutschen Automatenindustrie e. V., IVD Interessengemeinschaft der Videothekare Deutschlands e. V.,
+Künstlergilde e. V.,
 
-5. für die Kreise der Träger der freien Jugendhilfe durch Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege, Deutscher Bundesjugendring, Deutsche Sportjugend, Bundesarbeitsgemeinschaft Kinder- und Jugendschutz (BAJ) e. V.,
+Bund Deutscher Grafik-Designer,
 
-6. für die Kreise der Träger der öffentlichen Jugendhilfe durch Deutscher Landkreistag, Deutscher Städtetag, Deutscher Städte- und Gemeindebund,
+2. für die Kreise der Literatur durch
 
-7. für die Kreise der Lehrerschaft durch Gewerkschaft Erziehung u. Wissenschaft im Deutschen Gewerkschaftsbund, Deutscher Lehrerverband, Verband Bildung und Erziehung, Verein Katholischer deutscher Lehrerinnen und
+Verband deutscher Schriftsteller,
 
-8. für die Kreise der in § 19 Abs. 2 Nr. 8 genannten Körperschaften des öffentlichen Rechts durch Bevollmächtigter des Rates der EKD am Sitz der Bundesrepublik Deutschland, Kommissariat der deutschen Bischöfe - Katholisches Büro in Berlin, Zentralrat der Juden in Deutschland.
+Freier Deutscher Autorenverband,
+
+Deutscher Autorenverband e. V.,
+
+PEN-Zentrum,
+
+3. für die Kreise des Buchhandels und der Verlegerschaft durch
+
+Börsenverein des Deutschen Buchhandels e. V.,
+
+Verband Deutscher Bahnhofsbuchhändler,
+
+Bundesverband Deutscher Buch-, Zeitungs- und Zeitschriftengrossisten e. V.,
+
+Bundesverband Deutscher Zeitungsverleger e. V.,
+
+Verband Deutscher Zeitschriftenverleger e. V.,
+
+Börsenverein des Deutschen Buchhandels e. V. - Verlegerausschuss,
+
+Arbeitsgemeinschaft der Zeitschriftenverlage (AGZV) im Börsenverein des Deutschen Buchhandels,
+
+4. für die Kreise der Anbieter von Bildträgern und von digitalen Diensten durch
+
+Bundesverband Video,
+
+Verband der Unterhaltungssoftware Deutschland e. V.,
+
+Spitzenorganisation der Filmwirtschaft e. V.,
+
+Bundesverband Informationswirtschaft, Telekommunikation und neue Medien e. V.,
+
+Deutscher Multimedia Verband e. V.,
+
+Electronic Commerce Organisation e. V.,
+
+Verband der Deutschen Automatenindustrie e. V.,
+
+IVD Interessengemeinschaft der Videothekare Deutschlands e. V.,
+
+5. für die Kreise der Träger der freien Jugendhilfe durch
+
+Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege,
+
+Deutscher Bundesjugendring,
+
+Deutsche Sportjugend,
+
+Bundesarbeitsgemeinschaft Kinder- und Jugendschutz (BAJ) e. V.,
+
+6. für die Kreise der Träger der öffentlichen Jugendhilfe durch
+
+Deutscher Landkreistag,
+
+Deutscher Städtetag,
+
+Deutscher Städte- und Gemeindebund,
+
+7. für die Kreise der Lehrerschaft durch
+
+Gewerkschaft Erziehung u. Wissenschaft im Deutschen Gewerkschaftsbund,
+
+Deutscher Lehrerverband,
+
+Verband Bildung und Erziehung,
+
+Verein Katholischer deutscher Lehrerinnen und
+
+8. für die Kreise der in § 19 Abs. 2 Nr. 8 genannten Körperschaften des öffentlichen Rechts durch
+
+Bevollmächtigter des Rates der EKD am Sitz der Bundesrepublik Deutschland,
+
+Kommissariat der deutschen Bischöfe - Katholisches Büro in Berlin,
+
+Zentralrat der Juden in Deutschland.
+
+Für jede Organisation, die ihr Vorschlagsrecht ausübt, ist eine Beisitzerin oder ein Beisitzer und eine stellvertretende Beisitzerin oder ein stellvertretender Beisitzer zu ernennen. Reicht eine der in Satz 1 genannten Organisationen mehrere Vorschläge ein, wählt das Bundesministerium für Familie, Senioren, Frauen und Jugend eine Beisitzerin oder einen Beisitzer aus.
 
 (2) Für die in § 19 Abs. 2 genannten Gruppen können Beisitzerinnen oder Beisitzer und stellvertretende Beisitzerinnen und Beisitzer auch durch namentlich nicht bestimmte Organisationen vorgeschlagen werden. Das Bundesministerium für Familie, Senioren, Frauen und Jugend fordert im Januar jedes Jahres im Bundesanzeiger dazu auf, innerhalb von sechs Wochen derartige Vorschläge einzureichen. Aus den fristgerecht eingegangenen Vorschlägen hat es je Gruppe je eine zusätzliche Beisitzerin oder einen zusätzlichen Beisitzer und eine stellvertretende Beisitzerin oder einen stellvertretenden Beisitzer zu ernennen. Vorschläge von Organisationen, die kein eigenes verbandliches Gewicht besitzen oder eine dauerhafte Tätigkeit nicht erwarten lassen, sind nicht zu berücksichtigen. Zwischen den Vorschlägen mehrerer Interessenten entscheidet das Los, sofern diese sich nicht auf einen Vorschlag einigen; Absatz 1 Satz 3 gilt entsprechend. Sofern es unter Berücksichtigung der Geschäftsbelastung der Prüfstelle für jugendgefährdende Medien erforderlich erscheint und sofern die Vorschläge der innerhalb einer Gruppe namentlich bestimmten Organisationen zahlenmäßig nicht ausreichen, kann das Bundesministerium für Familie, Senioren, Frauen und Jugend auch mehrere Beisitzerinnen oder Beisitzer und stellvertretende Beisitzerinnen oder Beisitzer ernennen; Satz 5 gilt entsprechend.
 
@@ -466,6 +567,18 @@ Die Bundeszentrale richtet einen Beirat ein, der sie bei der Erfüllung der Aufg
 
 3. der antragstellenden Behörde
 
+zuzustellen. Sie hat die sich aus der Entscheidung ergebenden Verbreitungs- und Werbebeschränkungen im Einzelnen aufzuführen. Die Begründung ist beizufügen oder innerhalb einer Woche durch Zustellung nachzureichen. Die begründete Entscheidung ist zu übermitteln:
+
+1. dem Bundesministerium für Familie, Senioren, Frauen und Jugend,
+
+2. den obersten Landesjugendbehörden,
+
+3. der zentralen Aufsichtsstelle der Länder für den Jugendmedienschutz,
+
+4. den anerkannten Einrichtungen der freiwilligen Selbstkontrolle, den aus Mitteln der Europäischen Union, des Bundes, der Länder oder der Landesmedienanstalten geförderten Internet-Beschwerdestellen und
+
+5. der das Verfahren anregenden Behörde oder Einrichtung oder dem das Verfahren nach Absatz 4 anregenden Träger.
+
 (9) Die Prüfstelle für jugendgefährdende Medien soll mit der zentralen Aufsichtsstelle der Länder für den Jugendmedienschutz zusammenarbeiten und einen regelmäßigen Informationsaustausch pflegen.
 
 (10) (weggefallen)
@@ -481,6 +594,8 @@ Periodisch erscheinende Medien können auf die Dauer von drei bis zwölf Monaten
 1. das Medium offensichtlich geeignet ist, die Entwicklung von Kindern oder Jugendlichen oder ihre Erziehung zu einer eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeit zu gefährden oder
 
 2. bei einem digitalen Dienst auf Antrag oder nach einer Stellungnahme der zentralen Aufsichtsstelle der Länder für den Jugendmedienschutz entschieden wird.
+
+Im vereinfachten Verfahren treffen die oder der Vorsitzende und zwei weitere Mitglieder der Prüfstelle für jugendgefährdende Medien, von denen ein Mitglied einer der in § 19 Absatz 2 Nummer 1 bis 4 genannten Gruppen angehören muss, die Entscheidung. Die Entscheidung kann im vereinfachten Verfahren nur einstimmig getroffen werden. Kommt eine einstimmige Entscheidung nicht zustande, entscheidet die Prüfstelle für jugendgefährdende Medien in voller Besetzung (§ 19 Absatz 5).
 
 (2) Eine Aufnahme in die Liste nach § 22 ist im vereinfachten Verfahren nicht möglich.
 
@@ -522,7 +637,15 @@ Periodisch erscheinende Medien können auf die Dauer von drei bis zwölf Monaten
 
 5. die Bereitstellung technischer Mittel zur Steuerung und Begleitung der Nutzung der Angebote durch personensorgeberechtigte Personen;
 
-6. die Einrichtung von Voreinstellungen, die Nutzungsrisiken für Kinder und Jugendliche unter Berücksichtigung ihres Alters begrenzen, indem insbesondere ohne ausdrückliche anderslautende Einwilligung a)Nutzerprofile weder durch Suchdienste aufgefunden werden können noch für nicht angemeldete Personen einsehbar sind,b)Standort- und Kontaktdaten und die Kommunikation mit anderen Nutzerinnen und Nutzern nicht veröffentlicht werden,c)die Kommunikation mit anderen Nutzerinnen und Nutzern auf einen von den Nutzerinnen und Nutzern vorab selbst gewählten Kreis eingeschränkt ist undd)die Nutzung anonym oder unter Pseudonym erfolgt. Nutzerprofile weder durch Suchdienste aufgefunden werden können noch für nicht angemeldete Personen einsehbar sind, Standort- und Kontaktdaten und die Kommunikation mit anderen Nutzerinnen und Nutzern nicht veröffentlicht werden, die Kommunikation mit anderen Nutzerinnen und Nutzern auf einen von den Nutzerinnen und Nutzern vorab selbst gewählten Kreis eingeschränkt ist und die Nutzung anonym oder unter Pseudonym erfolgt.
+6. die Einrichtung von Voreinstellungen, die Nutzungsrisiken für Kinder und Jugendliche unter Berücksichtigung ihres Alters begrenzen, indem insbesondere ohne ausdrückliche anderslautende Einwilligung
+
+a) Nutzerprofile weder durch Suchdienste aufgefunden werden können noch für nicht angemeldete Personen einsehbar sind,
+
+b) Standort- und Kontaktdaten und die Kommunikation mit anderen Nutzerinnen und Nutzern nicht veröffentlicht werden,
+
+c) die Kommunikation mit anderen Nutzerinnen und Nutzern auf einen von den Nutzerinnen und Nutzern vorab selbst gewählten Kreis eingeschränkt ist und
+
+d) die Nutzung anonym oder unter Pseudonym erfolgt.
 
 (3) § 24b Absatz 3 gilt entsprechend für die Durchsetzung des Artikels 14 Absatz 3 der Verordnung (EU) 2022/2065.
 
@@ -581,6 +704,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 1. des Absatzes 1 Nr. 1 oder
 
 2. des Absatzes 1 Nr. 3, 4 oder 5
+
+fahrlässig begangen, so ist die Strafe Freiheitsstrafe bis zu sechs Monaten oder Geldstrafe bis zu hundertachtzig Tagessätzen.
 
 (4) Absatz 1 Nummer 1 und 2 und Absatz 3 Nummer 1 sind nicht anzuwenden, wenn eine personensorgeberechtigte Person oder eine Person, die im Einverständnis mit einer personensorgeberechtigten Person handelt, das Medium einem Kind oder einer jugendlichen Person anbietet, überlässt, zugänglich macht oder vorführt. Dies gilt nicht, wenn die personensorgeberechtigte Person durch das Erteilen des Einverständnisses, das Anbieten, Überlassen, Zugänglichmachen oder Vorführen ihre Erziehungspflicht gröblich verletzt.
 

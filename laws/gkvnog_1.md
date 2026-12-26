@@ -1,5 +1,4 @@
-# Erstes Gesetz zur Neuordnung von Selbstverwaltung und
-Eigenverantwortung in der gesetzlichen Krankenversicherung
+# Erstes Gesetz zur Neuordnung von Selbstverwaltung und Eigenverantwortung in der gesetzlichen Krankenversicherung
 
 **Abkürzung:** GKVNOG 1
 **Ausfertigungsdatum:** 1997-06-23

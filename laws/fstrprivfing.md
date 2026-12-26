@@ -1,9 +1,9 @@
-# Gesetz über den Bau und die Finanzierung von Bundesfernstraßen durch
-Private
+# Gesetz über den Bau und die Finanzierung von Bundesfernstraßen durch Private
 
 **Abkürzung:** FStrPrivFinG
 **Ausfertigungsdatum:** 1994-08-30
-**Stand:** Neugefasst durch Bek. v. 6.1.2006 I 49;
+**Stand:** Zuletzt geändert durch Art. 142 G v. 20.11.2019 I 1626
+**Hinweis:** Neugefasst durch Bek. v. 6.1.2006 I 49;; Mittelbare Änderung durch Art. 8 Nr. 2 G v. 29.11.2018 I 2237 berücksichtigt
 
 ---
 
@@ -43,6 +43,8 @@ Private
 
 2. mehrstreifigen Bundesstraßen mit getrennten Fahrbahnen für den Richtungsverkehr mit Kraftfahrzeugen.
 
+Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung im Einvernehmen mit den betroffenen Landesregierungen und ohne Zustimmung des Bundesrates die Strecken festzulegen, die nach Maßgabe dieses Gesetzes und der hierzu ergangenen Rechtsverordnungen gebaut, erhalten, betrieben und finanziert werden sollen.
+
 (2) Die Mautgebühren richten sich nach den Kosten für Bau, Erhaltung, Betrieb und weiteren Ausbau der jeweiligen Strecke. In diesem Rahmen müssen sie zumindest unter Berücksichtigung von Wegstrecke und der Fahrzeugart in einem angemessenen Verhältnis zu dem durchschnittlichen Vorteil der Benutzung stehen. Die Höhe der Mautgebühren kann auch von der Häufigkeit und dem Zeitpunkt der Benutzung abhängig gemacht werden.
 
 (3) Berücksichtigungsfähige Kosten sind die bei wirtschaftlicher Betriebsführung nach betriebswirtschaftlichen Grundsätzen ansatzfähigen Kosten. Diese setzen sich zusammen aus den Grundkosten und den kalkulatorischen Kosten. Grundkosten sind die Kosten für den Betrieb, die Instandhaltung und die Instandsetzung der Strecke sowie Steuern, Gebühren, Beiträge und Abgaben, mit Ausnahme der Einkommen- und Körperschaftsteuer einschließlich der darauf entfallenden Zuschläge nach den jeweils geltenden gesetzlichen Vorschriften. Zu den Grundkosten gehören insbesondere die Kosten für Roh-, Hilfs- und Betriebsstoffe, Entgelte für in Anspruch genommene Fremdleistungen, Personalkosten sowie Fremdkapitalzinsen. Zu den kalkulatorischen Kosten zählen Abschreibungen sowie kalkulatorische Wagnisse und Zinsen. Der Berechnung von Abschreibungen sind die Anschaffungs- oder Herstellungskosten zugrunde zu legen. Der Abschreibungsbetrag ist auf die betriebsgewöhnliche Nutzungsdauer der jeweiligen Anlage oder jeweiligen Teile der Anlage zu verteilen, höchstens jedoch auf den Zeitraum der Konzessionslaufzeit. Die Anschaffungs- und Herstellungskosten sind vor der Berechnung der Abschreibung um eine darauf entfallende etwaige Anschubfinanzierung und um darauf entfallende etwaige sonstige öffentliche Fördermittel zu vermindern. Sonderabschreibungen und steuerlich veranlasste erhöhte Absetzungen bleiben außer Betracht. Kalkulatorische Zinsen sind Kosten, die für die Bereitstellung des von dem Privaten eingesetzten Eigenkapitals angesetzt werden.
@@ -63,11 +65,15 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, 
 
 2. der Fall des § 2 Absatz 2 Satz 4 eingetreten ist.
 
+Sie können diese Ermächtigung durch Rechtsverordnung auf die oberste Landesstraßenbaubehörde übertragen. Der Private erwirbt mit Auftragserteilung einen Anspruch auf Erlass der Rechtsverordnung nach Satz 1. Solange die ansatzfähigen Kosten noch nicht abschließend feststehen, erfolgt die Festsetzung der Mautgebühren in der Rechtsverordnung nach Satz 1 auf der Basis der nach der Angebotskalkulation des Privaten ansatzfähigen Kosten, die um die bereits nachgewiesenen Kosten aktualisiert wurden; der Nachweis erfolgt durch prüfbare Aufstellung der Kosten, die eine rasche und sichere Beurteilung ermöglichen muss.
+
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates für die in einer Rechtsverordnung nach § 3 Absatz 1 Satz 2 jeweils festgelegte Strecke im Zuge einer Bundesfernstraße, für die dem Bund die Verwaltung der Bundesfernstraße zusteht, die Höhe der Mautgebühr unter Beachtung des § 3 Absatz 2 bis 5 und der Rechtsverordnung nach § 4 zu bestimmen, soweit
 
 1. der Private im Falle des § 2 Absatz 2 Satz 2 und 3 erklärt oder im Falle des § 2 Absatz 3 beantragt hat, die Mautgebühr als Gebühr zu erheben oder
 
 2. der Fall des § 2 Absatz 2 Satz 4 eingetreten ist.
+
+Es kann diese Ermächtigung durch Rechtsverordnung auf das Fernstraßen-Bundesamt übertragen. Absatz 1 Satz 3 und 4 gilt entsprechend.
 
 (3) Der Private kann im Falle des Absatzes 1 jederzeit bei der Landesregierung und im Falle des Absatzes 2 jederzeit beim Bundesministerium für Verkehr und digitale Infrastruktur beantragen, die Bestimmung der Höhe der Mautgebühr durch Rechtsverordnung nach Absatz 1 Satz 1 oder Absatz 2 Satz 1 zu ändern. Der Private hat einen Anspruch auf Erlass der Rechtsverordnung, soweit sich die der geltenden Bestimmung der Höhe der Mautgebühr zu Grunde liegenden Tatsachen wesentlich geändert haben. Im Falle einer Rechtsverordnung nach Absatz 1 Satz 2 ist der Antrag an die oberste Landesstraßenbaubehörde zu richten.
 
@@ -80,6 +86,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, 
 1. die Strecke in einer Rechtsverordnung nach § 3 Abs. 1 Satz 2 festgelegt ist und
 
 2. bei der Berechnung der Mautgebühr die Maßstäbe nach § 3 Abs. 2 bis 5 und der Rechtsverordnung nach § 4 eingehalten sind.
+
+§ 5 Abs. 1 Satz 4 gilt entsprechend.
 
 (3) Der Private kann für die in einer Rechtsverordnung nach § 3 Absatz 1 Satz 2 jeweils festgelegte Strecke im Zuge einer Bundesstraße, soweit nicht dem Bund die Verwaltung der Bundesstraße zusteht, jederzeit bei der obersten Landesstraßenbaubehörde und für die in einer Rechtsverordnung nach § 3 Absatz 1 Satz 2 jeweils festgelegte Strecke im Zuge einer Bundesfernstraße, für die dem Bund die Verwaltung der Bundesfernstraße zusteht, beim Fernstraßen-Bundesamt beantragen, eine neue Mautgebühr zu genehmigen. Der Private hat einen Anspruch auf die Genehmigung, soweit sich die der genehmigten Mautgebühr zu Grunde liegenden Tatsachen wesentlich geändert haben.
 
@@ -101,6 +109,8 @@ Schuldner der Mautgebühr (Schuldner) ist, wer
 
 3. Halter des Fahrzeuges ist.
 
+Mehrere Schuldner haften als Gesamtschuldner.
+
 ### § 9 — Entrichtung der Mautgebühr
 
 (1) Der Schuldner hat die Mautgebühr in der sich aus der Rechtsverordnung nach § 5 Abs. 1 Satz 1 oder der Genehmigung nach § 6 Abs. 1 jeweils ergebenden Höhe spätestens bei Beginn der mautgebührenpflichtigen Benutzung der Strecke oder im Falle einer Stundung zu dem festgesetzten Zeitpunkt an den Privaten zu entrichten.
@@ -109,11 +119,33 @@ Schuldner der Mautgebühr (Schuldner) ist, wer
 
 (3) Wird die Mautgebühr im Einzugsverfahren oder im automatisierten Verfahren entrichtet, darf der Private Daten nur verarbeiten, soweit dies erforderlich ist, um mautgebührenpflichtige Benutzungen zu ermöglichen (Berechnungsdaten), abzurechnen (Abrechnungsdaten) und zu kontrollieren (Kontrolldaten). Es sind
 
-1. Berechnungsdaten:a)das Kennzeichen des Fahrzeugs,b)die für die Mautgebührenhöhe maßgeblichen Merkmale des Fahrzeugs oder der Fahrzeugkombination,c)die Höhe der zu entrichtenden Mautgebühr; das Kennzeichen des Fahrzeugs, die für die Mautgebührenhöhe maßgeblichen Merkmale des Fahrzeugs oder der Fahrzeugkombination, die Höhe der zu entrichtenden Mautgebühr;
+1. Berechnungsdaten:
 
-2. Abrechnungsdaten:a)Ort und Zeit der mautgebührenpflichtigen Benutzung der Strecke,b)Zeitpunkt und Höhe der entrichteten oder noch zu entrichtenden Mautgebühr,c)sonstige Daten, die für die Abwicklung der durch Rechtsverordnung nach Absatz 6 zugelassenen Zahlungs- und Abrechnungsverfahren erforderlich sind; Ort und Zeit der mautgebührenpflichtigen Benutzung der Strecke, Zeitpunkt und Höhe der entrichteten oder noch zu entrichtenden Mautgebühr, sonstige Daten, die für die Abwicklung der durch Rechtsverordnung nach Absatz 6 zugelassenen Zahlungs- und Abrechnungsverfahren erforderlich sind;
+a) das Kennzeichen des Fahrzeugs,
 
-3. Kontrolldaten:a)das Kennzeichen und das Bild des Fahrzeugs,b)die für die Mautgebührenhöhe maßgeblichen Merkmale des Fahrzeugs oder der Fahrzeugkombination,c)die Höhe der entrichteten und der zu entrichtenden Mautgebühr,d)Ort und Zeit der mautgebührenpflichtigen Benutzung der Strecke,e)der Name der Person, die die Strecke benutzt. das Kennzeichen und das Bild des Fahrzeugs, die für die Mautgebührenhöhe maßgeblichen Merkmale des Fahrzeugs oder der Fahrzeugkombination, die Höhe der entrichteten und der zu entrichtenden Mautgebühr, Ort und Zeit der mautgebührenpflichtigen Benutzung der Strecke, der Name der Person, die die Strecke benutzt.
+b) die für die Mautgebührenhöhe maßgeblichen Merkmale des Fahrzeugs oder der Fahrzeugkombination,
+
+c) die Höhe der zu entrichtenden Mautgebühr;
+
+2. Abrechnungsdaten:
+
+a) Ort und Zeit der mautgebührenpflichtigen Benutzung der Strecke,
+
+b) Zeitpunkt und Höhe der entrichteten oder noch zu entrichtenden Mautgebühr,
+
+c) sonstige Daten, die für die Abwicklung der durch Rechtsverordnung nach Absatz 6 zugelassenen Zahlungs- und Abrechnungsverfahren erforderlich sind;
+
+3. Kontrolldaten:
+
+a) das Kennzeichen und das Bild des Fahrzeugs,
+
+b) die für die Mautgebührenhöhe maßgeblichen Merkmale des Fahrzeugs oder der Fahrzeugkombination,
+
+c) die Höhe der entrichteten und der zu entrichtenden Mautgebühr,
+
+d) Ort und Zeit der mautgebührenpflichtigen Benutzung der Strecke,
+
+e) der Name der Person, die die Strecke benutzt.
 
 (4) Der Schuldner hat bei der Mautgebührenerhebung nach Maßgabe des § 10 mitzuwirken. Er hat die technischen Einrichtungen zur Mautgebührenerhebung ordnungsgemäß zu benutzen und die für die Mautgebührenerhebung maßgeblichen Tatsachen anzugeben.
 
@@ -139,6 +171,8 @@ Schuldner der Mautgebühr (Schuldner) ist, wer
 
 4. Bilder und Daten, die im Rahmen der Kontrolle erhoben und gespeichert wurden, unmittelbar nach dem Kontrollvorgang zu löschen, wenn das Kraftfahrzeug nicht der Mautgebührenpflicht unterliegt.
 
+Ist die Mautgebühr als Gebühr erhoben worden und sind gegen den Gebührenbescheid fristgerecht Rechtsmittel eingelegt worden, sind die Daten spätestens einen Monat nach Beendigung des Verfahrens zu löschen. Ist die Mautgebühr nicht nach § 9 entrichtet worden, hat der Private die Kontroll- und Verfahrensdaten spätestens einen Monat nach rechts- oder bestandskräftigem Abschluss des Verwaltungsverfahrens, des verwaltungsgerichtlichen Verfahrens, des Gerichtsverfahrens für die Beitreibung des Entgeltes oder des Ordnungswidrigkeiten- oder Strafverfahrens zu löschen.
+
 (2) Ist die Erteilung einer Quittung vereinbart worden, sind die zu quittierenden Daten nach Erteilung der Quittung unverzüglich zu löschen.
 
 (3) Die nach diesem Gesetz gespeicherten Daten darf der Private in anonymisierter Form zur Erstellung von Geschäftsstatistiken speichern, verändern und verwenden.
@@ -160,6 +194,8 @@ Schuldner der Mautgebühr (Schuldner) ist, wer
 1. eine auf Grund des § 5 Abs. 1 erlassene Rechtsverordnung über die Höhe der Gebühr in Kraft tritt oder
 
 2. eine nach § 6 Abs. 1 erteilte Genehmigung über die Höhe des Entgelts wirksam wird,
+
+nicht mehr anzuwenden. Die zuständige oberste Landesstraßenbaubehörde hat den nach Satz 1 maßgeblichen Tag im Bundesanzeiger bekannt zu machen.
 
 (3) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates eine auf Grund des § 3a Abs. 2 in Verbindung mit § 3 Abs. 2 bis 5 in der jeweils bis zum 7. September 2005 geltenden Fassung erlassene Rechtsverordnung, die nach Absatz 2 Satz 1 nicht mehr anzuwenden ist, aufzuheben.
 

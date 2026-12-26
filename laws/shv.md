@@ -38,7 +38,13 @@ Auf Grund des § 31 Absatz 8 und des § 93 Absatz 3 Nummer 2 des Soldatengesetze
 
 Im Sinne dieser Verordnung ist oder sind
 
-1. Angehörige a)die Ehegattin oder der Ehegatte,b)die Lebenspartnerin oder der Lebenspartner,c)in gerader Linie verwandte oder verschwägerte Personen, die Ehegattin oder der Ehegatte, die Lebenspartnerin oder der Lebenspartner, in gerader Linie verwandte oder verschwägerte Personen,
+1. Angehörige
+
+a) die Ehegattin oder der Ehegatte,
+
+b) die Lebenspartnerin oder der Lebenspartner,
+
+c) in gerader Linie verwandte oder verschwägerte Personen,
 
 2. Dauereinsatzaufgaben Einsatzaufgaben, die die Streitkräfte aufgrund nationaler oder internationaler Verpflichtungen ständig zu erfüllen haben,
 
@@ -48,9 +54,25 @@ Im Sinne dieser Verordnung ist oder sind
 
 5. Familien- und Haushaltshilfe eine Betreuungs- oder Pflegekraft, die nicht zu den nahen Bezugspersonen der Soldatin oder des Soldaten zählt,
 
-6. Kinder a)leibliche Kinder,b)Adoptivkinder,c)Kinder in Adoptionspflege oder Vollzeitpflege,d)Kinder der Ehegattin des Soldaten oder des Ehegatten der Soldatin,e)Kinder der Lebenspartnerin der Soldatin oder des Lebenspartners des Soldaten, leibliche Kinder, Adoptivkinder, Kinder in Adoptionspflege oder Vollzeitpflege, Kinder der Ehegattin des Soldaten oder des Ehegatten der Soldatin, Kinder der Lebenspartnerin der Soldatin oder des Lebenspartners des Soldaten,
+6. Kinder
 
-7. nahe Bezugspersonen der Soldatin oder des Soldaten a)deren oder dessen Angehörige oderb)Personen, die zwar keine Angehörigen sind, zu denen aber ein Vertrauensverhältnis besteht,wenn sie in der Lage sind, die Betreuungs- oder Pflegeaufgaben zu übernehmen; Personen, die das Sorgerecht für das zu betreuende Kind haben, sind in der Regel nahe Bezugspersonen der Soldatin oder des Soldaten. deren oder dessen Angehörige oder Personen, die zwar keine Angehörigen sind, zu denen aber ein Vertrauensverhältnis besteht,
+a) leibliche Kinder,
+
+b) Adoptivkinder,
+
+c) Kinder in Adoptionspflege oder Vollzeitpflege,
+
+d) Kinder der Ehegattin des Soldaten oder des Ehegatten der Soldatin,
+
+e) Kinder der Lebenspartnerin der Soldatin oder des Lebenspartners des Soldaten,
+
+7. nahe Bezugspersonen der Soldatin oder des Soldaten
+
+a) deren oder dessen Angehörige oder
+
+b) Personen, die zwar keine Angehörigen sind, zu denen aber ein Vertrauensverhältnis besteht,
+
+wenn sie in der Lage sind, die Betreuungs- oder Pflegeaufgaben zu übernehmen; Personen, die das Sorgerecht für das zu betreuende Kind haben, sind in der Regel nahe Bezugspersonen der Soldatin oder des Soldaten.
 
 ### § 3 — Antragstellung
 
@@ -67,6 +89,8 @@ Im Sinne dieser Verordnung ist oder sind
 1. Betreuungs- oder Pflegebedarf besteht und
 
 2. dieser nur durch den Einsatz einer Familien- und Haushaltshilfe sichergestellt werden kann.
+
+Hat das Kind das zwölfte Lebensjahr vollendet, ist ausführlich zu begründen, weshalb die Betreuung nicht ohne den Einsatz einer Familien- und Haushaltshilfe sichergestellt werden kann.
 
 (2) Der Antrag hat ferner zu enthalten:
 

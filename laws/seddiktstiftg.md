@@ -1,5 +1,4 @@
-# Gesetz über die Errichtung einer Stiftung
-zur Aufarbeitung der SED-Diktatur
+# Gesetz über die Errichtung einer Stiftung zur Aufarbeitung der SED-Diktatur
 
 **Abkürzung:** SEDDiktStiftG
 **Ausfertigungsdatum:** 1998-06-05
@@ -60,6 +59,8 @@ Organe der Stiftung sind
 1. der Stiftungsrat,
 
 2. der Vorstand.
+
+Zur Beratung bei der Erfüllung ihrer Aufgaben kann die Stiftung Fachbeiräte berufen.
 
 ### § 6 — Stiftungsrat
 

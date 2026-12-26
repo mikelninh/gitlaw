@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10
-Deutschen Mark (Gedenkmünze Kaiser Friedrich I. Barbarossa)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (Gedenkmünze Kaiser Friedrich I. Barbarossa)
 
 **Abkürzung:** Münz10DMBek 1990
 **Ausfertigungsdatum:** 1990-04-24
@@ -16,16 +15,30 @@ Deutschen Mark (Gedenkmünze Kaiser Friedrich I. Barbarossa)
 
 (4) Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden glatten Randstab umgeben.
 
-(5) Die Bildseite zeigt Kaiser Friedrich I. Barbarossa nach einer zeitgenössischen Darstellung.
+(5) Die Bildseite zeigt Kaiser Friedrich I. Barbarossa nach einer zeitgenössischen Darstellung. Die Umschrift lautet:
+
+". KAISER FRIEDRICH I. BARBAROSSA .
+
+* 1122 + 1190".
 
 (6) Die Wertseite trägt einen Adler, die Jahreszahl 1990, das Münzzeichen "F" der Staatlichen Münze Stuttgart und die Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND
+
+10 DEUTSCHE MARK".
 
 (7) Die Jahreszahl 1990 ist Teil der Umschrift. Das Münzzeichen "F" befindet sich im Feld zwischen dem linken Fang des Adlers und dem Wort "DEUTSCHE".
 
 (8) Der glatte Münzrand enthält in vertiefter Prägung die Inschrift:
+
+"HONOR IMPERII".
 
 (9) Zwischen Ende und Anfang der Randschrift sind drei stilisierte Stauferadler eingeprägt.
 
 (10) Der Entwurf der Münze stammt von Eugen Ruhl, Pforzheim.
 
 ### (XXXX) — Abbildung der Münze
+
+(Fundstelle: BGBl. I 1990, 860)
+
+[Abbildung: siehe amtliche Fassung]

@@ -7,21 +7,23 @@
 
 ### § 1 — Anspruchsberechtigung, Höhe der Energiepreispauschale, Auszahlung
 
-(1) Empfängerinnen und Empfänger von Versorgungsbezügen, die sich nach dem Beamtenversorgungsgesetz, nach Teil 1 und 2 des Soldatenversorgungsgesetzes oder nach dem Gesetz zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen bestimmen und die der Bund oder eine der Aufsicht des Bundes unterstehende Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts oder eine Einrichtung nach § 61 des Gesetzes zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen in der Fassung der Bekanntmachung vom 13. Oktober 1965 (BGBl. I S. 1685) zu tragen hat, wird eine einmalige Energiepreispauschale gewährt, wenn Sofern die in Satz 1 Nummer 1 und 2 genannten Voraussetzungen erfüllt sind, haben Ansprüche auf die Auszahlung einer einmaligen Energiepreispauschale auch Empfängerinnen und Empfänger von
+(1) Empfängerinnen und Empfänger von Versorgungsbezügen, die sich nach dem Beamtenversorgungsgesetz, nach Teil 1 und 2 des Soldatenversorgungsgesetzes oder nach dem Gesetz zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen bestimmen und die der Bund oder eine der Aufsicht des Bundes unterstehende Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts oder eine Einrichtung nach § 61 des Gesetzes zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen in der Fassung der Bekanntmachung vom 13. Oktober 1965 (BGBl. I S. 1685) zu tragen hat, wird eine einmalige Energiepreispauschale gewährt, wenn
 
-1.
+1. sie am 1. Dezember 2022
 
-a)
+a) einen Anspruch auf diese Versorgungsbezüge haben und
 
-b)
+b) ihren Wohnsitz im Inland hatten sowie
 
-2.
+2. kein Ausschlusstatbestand nach § 2 vorliegt.
 
-1.
+Sofern die in Satz 1 Nummer 1 und 2 genannten Voraussetzungen erfüllt sind, haben Ansprüche auf die Auszahlung einer einmaligen Energiepreispauschale auch Empfängerinnen und Empfänger von
 
-2.
+1. Leistungen nach dem Bundesversorgungsteilungsgesetz, sofern daneben keine anderen Einkünfte im Sinne der §§ 54 und 55 des Beamtenversorgungsgesetzes oder der §§ 55 und 55a des Soldatenversorgungsgesetzes erzielt werden,
 
-3.
+2. Leistungen nach dem Altersgeldgesetz,
+
+3. Berufsschadensausgleich nach § 80 des Soldatenversorgungsgesetzes in Verbindung mit § 30 des Bundesversorgungsgesetzes oder von Schadensausgleich nach § 80 des Soldatenversorgungsgesetzes in Verbindung mit § 40a des Bundesversorgungsgesetzes.
 
 (2) Die einmalige Energiepreispauschale beträgt 300 Euro.
 
@@ -35,9 +37,9 @@ b)
 
 (2) Eine Energiepreispauschale nach § 1 steht nicht zu, wenn eine Empfängerin oder ein Empfänger nach § 1 Absatz 1
 
-1.
+1. eine Rente im Sinne des § 55 Absatz 1 Satz 2 Nummer 1 oder Nummer 1a des Beamtenversorgungsgesetzes oder des § 55a Absatz 1 Satz 2 Nummer 1 des Soldatenversorgungsgesetzes bezieht oder
 
-2.
+2. nach § 54 des Beamtenversorgungsgesetzes oder § 55 des Soldatenversorgungsgesetzes auf die Bezüge im Sinne des § 1 Absatz 1 anzurechnende Versorgungsbezüge von einem anderen als den in § 1 Absatz 1 bezeichneten Trägern bezieht.
 
 (3) Der die Energiepreispauschale auszahlende Träger nach § 1 Absatz 3 Satz 1 prüft vor der Zahlung ausschließlich aufgrund der ihm rechtzeitig bekannt gewordenen Tatsachen das Vorliegen von Ausschlusstatbeständen. Für den Fall, dass erst nachträglich Tatsachen bekannt werden, nach denen die Empfängerinnen und Empfänger einer Energiepreispauschale nach diesem Gesetz aufgrund einer der in Absatz 1 oder 2 genannten Ausschlussgründe nicht anspruchsberechtigt waren, steht die Zahlung der Energiepreispauschale unter dem Vorbehalt der Rückforderung. Die Rückforderung zuviel gezahlter oder zu Unrecht geleisteter Zahlungen von Energiepreispauschalen erfolgt durch Verwaltungsakt.
 

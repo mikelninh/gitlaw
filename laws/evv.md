@@ -42,6 +42,8 @@ Auf Grund des § 109 des Vierzehnten Buches Sozialgesetzbuch – Soziale Entsch�
 
 4. 10 Prozent der Regelbedarfsstufe 1 bei Geschädigten mit einem Grad der Schädigungsfolgen von 30 bis 40 sowie bei Hinterbliebenen.
 
+Liegen die Voraussetzungen für mehrere Absetzbeträge nach Satz 1 vor, wird nur der höchste Absetzbetrag berücksichtigt.
+
 (3) Der Absetzbetrag für Erwerbstätige nach Absatz 1 Nummer 2 beträgt 50 Prozent der Regelbedarfsstufe 1. Er ist vom Nettoerwerbseinkommen abzusetzen. Von dem Nettoerwerbseinkommen, das diesen Absetzbetrag übersteigt, sind zusätzlich Beträge abzusetzen in Höhe von
 
 1. 25 Prozent bei Geschädigten mit Anspruch auf Leistungen bei Pflegebedürftigkeit nach Kapitel 7 des Vierzehnten Buches Sozialgesetzbuch bei einem Pflegegrad 2 bis 5, wobei zusammen mit dem Absetzungsbetrag nach Satz 1 das 1,75-Fache der Regelbedarfsstufe 1 nicht überschritten werden darf,
@@ -49,6 +51,8 @@ Auf Grund des § 109 des Vierzehnten Buches Sozialgesetzbuch – Soziale Entsch�
 2. 20 Prozent bei Geschädigten mit einem Grad der Schädigungsfolgen von 50 bis 100, wobei zusammen mit dem Absetzungsbetrag nach Satz 1 das 1,5-Fache der Regelbedarfsstufe 1 nicht überschritten werden darf, oder
 
 3. 10 Prozent bei Geschädigten mit einem Grad der Schädigungsfolgen von 30 bis 40 sowie bei Hinterbliebenen, wobei zusammen mit dem Absetzungsbetrag nach Satz 1 das 1,25-Fache der Regelbedarfsstufe 1 nicht überschritten werden darf.
+
+Liegen die Voraussetzungen für mehrere Absetzbeträge nach Satz 3 vor, wird nur der höchste Absetzbetrag berücksichtigt.
 
 (4) Bei einem Aufenthalt in einer stationären oder teilstationären Einrichtung sind Absetzbeträge nach den Absätzen 2 und 3 nur in besonders begründeten Fällen anzuerkennen.
 
@@ -64,7 +68,11 @@ Auf Grund des § 109 des Vierzehnten Buches Sozialgesetzbuch – Soziale Entsch�
 
 1. um das 25-Fache der Regelbedarfsstufe 1 für den nicht getrennt lebenden Ehepartner oder Partner einer eheähnlichen Gemeinschaft und
 
-2. um das 2-Fache der Regelbedarfsstufe 1 für jede weitere Person, die überwiegend unterhalten wird a)vom Berechtigten allein oderb)vom Berechtigten zusammen mit dem nicht getrennt lebenden Ehepartner oder Partner einer eheähnlichen Gemeinschaft. vom Berechtigten allein oder vom Berechtigten zusammen mit dem nicht getrennt lebenden Ehepartner oder Partner einer eheähnlichen Gemeinschaft.
+2. um das 2-Fache der Regelbedarfsstufe 1 für jede weitere Person, die überwiegend unterhalten wird
+
+a) vom Berechtigten allein oder
+
+b) vom Berechtigten zusammen mit dem nicht getrennt lebenden Ehepartner oder Partner einer eheähnlichen Gemeinschaft.
 
 (3) Für den Einsatz oder die Verwertung des Vermögens der Eltern oder eines Elternteils minderjähriger unverheirateter Berechtigter im Sinne des § 108 Absatz 3 des Vierzehnten Buches Sozialgesetzbuch gelten Absatz 1 und 2 entsprechend. Abweichend von Satz 1 gilt:
 

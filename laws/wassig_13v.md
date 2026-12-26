@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung der Ermächtigung zum Erlaß von
-Rechtsverordnungen nach § 13 des Wassersicherstellungsgesetzes
+# Verordnung zur Übertragung der Ermächtigung zum Erlaß von Rechtsverordnungen nach § 13 des Wassersicherstellungsgesetzes
 
 **Abkürzung:** WasSiG§13V
 **Ausfertigungsdatum:** 1986-05-07

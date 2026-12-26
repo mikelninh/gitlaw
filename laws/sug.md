@@ -2,7 +2,8 @@
 
 **Abkürzung:** SUG
 **Ausfertigungsdatum:** 2002-06-16
-**Stand:** Neugefasst durch Bek. v. 1.3.2012 I 390;
+**Stand:** Zuletzt geändert durch Art. 71 G v. 23.10.2024 I Nr. 323
+**Hinweis:** Neugefasst durch Bek. v. 1.3.2012 I 390;
 
 ---
 
@@ -14,71 +15,81 @@
 
 (2) Dieses Gesetz gilt für die gesamte Seefahrt. Sie umfasst bei Seeschiffen auch Verkehrsvorgänge von, nach und in den an den Seeschifffahrtsstraßen des Bundes gelegenen Häfen.
 
-(3) Unbeschadet der Verpflichtungen aus Artikel 94 Absatz 7 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798) gilt dieses Gesetz nicht für Seeunfälle mit ausschließlicher Beteiligung vonIm Übrigen wird für die Sicherheitsuntersuchung von Seeunfällen, an denen ein militärisches Schiff beteiligt ist und durch die überwiegend militärische Belange berührt werden, zwischen dem Bundesministerium für Verkehr und digitale Infrastruktur und dem Bundesministerium der Verteidigung eine geeignete Regelung getroffen.
+(3) Unbeschadet der Verpflichtungen aus Artikel 94 Absatz 7 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798) gilt dieses Gesetz nicht für Seeunfälle mit ausschließlicher Beteiligung von
 
-1.
+1. Kriegsschiffen, Truppentransportschiffen oder sonstigen, dem Bund oder den Ländern gehörenden oder von diesen betriebenen Schiffen, die im Staatsdienst stehen und ausschließlich anderen Zwecken als Handelszwecken dienen,
 
-2.
+2. Schiffen ohne Maschinenantrieb, Holzschiffen einfacher Bauart sowie nicht für gewerbliche Zwecke eingesetzten Sportbooten oder Sportfahrzeugen, sofern sie nicht über eine vorgeschriebene Besatzung verfügen und mehr als zwölf Fahrgäste befördern,
 
-3.
+3. Fischereifahrzeugen mit einer Länge von weniger als 15 Metern,
 
-4.
+4. fest installierten Offshore-Bohreinheiten.
 
-(4) Abweichend von Absatz 3 ist Abschnitt 3 auf Seeunfälle in deutschen Hoheitsgewässern und in der deutschen ausschließlichen Wirtschaftszone mit ausschließlicher Beteiligung der in Absatz 3 Satz 1 Nummer 2 oder 3 genannten Schiffe und Fahrzeuge anzuwenden, sofern im Zusammenhang mit dem Betrieb des Schiffes oder Fahrzeuges ein Seeunfall im Sinne des § 1a Nummer 1 eingetreten ist undEine Sicherheitsuntersuchung im Sinne des Satzes 1 unterbleibt, soweit sie nicht durchführbar ist oder Anhaltspunkte dafür gegeben sind, dass die Untersuchung nicht durchführbar sein könnte.
+Im Übrigen wird für die Sicherheitsuntersuchung von Seeunfällen, an denen ein militärisches Schiff beteiligt ist und durch die überwiegend militärische Belange berührt werden, zwischen dem Bundesministerium für Verkehr und digitale Infrastruktur und dem Bundesministerium der Verteidigung eine geeignete Regelung getroffen.
 
-1.
+(4) Abweichend von Absatz 3 ist Abschnitt 3 auf Seeunfälle in deutschen Hoheitsgewässern und in der deutschen ausschließlichen Wirtschaftszone mit ausschließlicher Beteiligung der in Absatz 3 Satz 1 Nummer 2 oder 3 genannten Schiffe und Fahrzeuge anzuwenden, sofern im Zusammenhang mit dem Betrieb des Schiffes oder Fahrzeuges ein Seeunfall im Sinne des § 1a Nummer 1 eingetreten ist und
 
-2.
+1. Erkenntnisse zu erwarten sind, die voraussichtlich zu einer Erhöhung der Sicherheit im Seeverkehr, insbesondere durch Verbesserung geltender Vorschriften oder Einrichtungen für die Seefahrt, beitragen können, oder
+
+2. ein Staat mit begründetem Interesse eine Sicherheitsuntersuchung im Sinne des Abschnitts 3 beantragt.
+
+Eine Sicherheitsuntersuchung im Sinne des Satzes 1 unterbleibt, soweit sie nicht durchführbar ist oder Anhaltspunkte dafür gegeben sind, dass die Untersuchung nicht durchführbar sein könnte.
 
 ### § 1a — Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes sind
 
-1.
+1. Seeunfall
 
-a)
+a) jedes Ereignis, das wenigstens eine der nachstehenden Folgen hat:
 
-aa)
+aa) den Tod oder die schwere Verletzung eines Menschen, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes,
 
-bb)
+bb) das Verschwinden eines Menschen von Bord eines Schiffes, verursacht durch oder im Zusammenhang mit dem Betrieb eines Schiffes,
 
-cc)
+cc) den Verlust, vermutlichen Verlust oder die Aufgabe eines Schiffes,
 
-dd)
+dd) einen Sachschaden an einem Schiff,
 
-ee)
+ee) das Aufgrundlaufen oder den Schiffbruch eines Schiffes oder die Beteiligung eines Schiffes an einer Kollision,
 
-ff)
+ff) einen durch oder im Zusammenhang mit dem Betrieb eines Schiffes verursachten Sachschaden,
 
-gg)
+gg) einen Umweltschaden als Folge einer durch oder im Zusammenhang mit dem Betrieb eines oder mehrerer Schiffe verursachten Beschädigung eines oder mehrerer Schiffe;
 
-b)
+b) jedes durch oder im Zusammenhang mit dem Betrieb eines Schiffes verursachte Ereignis, durch das ein Schiff oder ein Mensch in Gefahr gerät oder als dessen Folge ein schwerer Schaden an einem Schiff, einem meerestechnischen Bauwerk oder der Umwelt verursacht werden könnte;
 
-2.
+2. sehr schwerer Seeunfall
 
-3.
+ein Seeunfall, der einem Schiff zustößt und bei dem es zu einem Totalverlust des Schiffes, zum Tod eines Menschen oder zu einer erheblichen Verschmutzung kommt;
 
-a)
+3. schwerer Seeunfall
 
-b)
+ein Seeunfall, der nicht als „sehr schwerer Seeunfall“ einzuordnen ist und bei dem es insbesondere zu einem Brand, einer Explosion, einem Zusammenstoß, einer Grundberührung, einem Kontakt mit einem festen Körper, einem durch schweres Wetter verursachten Schaden, einem Eisschaden, einem Riss oder einem vermuteten sonstigen Schaden in der Außenhaut mit einer oder mehreren der nachstehenden Schadensfolgen kommt:
 
-c)
+a) Ausfall der Hauptmaschinen; erhebliche Beschädigung der Unterkunftsräume; schwere Beschädigung der schiffbaulichen Verbände, insbesondere ein Leck im Unterwasserbereich der Außenhaut, wodurch das Schiff fahruntüchtig wird,
 
-4.
+b) Verschmutzung, unabhängig von der Menge freigesetzter Schadstoffe, oder
 
-a)
+c) eine Havarie, die ein Abschleppen oder eine Hilfeleistung von Land aus erforderlich macht;
 
-b)
+4. Staat mit begründetem Interesse
 
-c)
+ein Staat,
 
-d)
+a) der Flaggenstaat eines Schiffes ist, das Gegenstand einer Untersuchung ist,
 
-e)
+b) in dessen inneren Gewässern oder Küstenmeer sich ein Seeunfall zugetragen hat,
 
-f)
+c) der geltend machen kann, dass ein Seeunfall einen schweren Schaden an der Umwelt dieses Staates oder in den Gebieten, über die dieser Staat nach den anerkannten Grundsätzen des Völkerrechts seine Hoheitsgewalt auszuüben berechtigt ist, verursacht hat oder zu verursachen droht,
 
-g)
+d) der geltend machen kann, dass die Folgen eines Seeunfalls einen schweren Schaden in diesem Staat selbst oder an künstlichen Inseln, Einrichtungen oder Bauwerken, über die dieser Staat nach den anerkannten Grundsätzen des Völkerrechts seine Hoheitsgewalt auszuüben berechtigt ist, verursacht hat oder zu verursachen droht,
+
+e) der geltend machen kann, dass infolge eines Seeunfalls einer oder mehrere seiner Staatsangehörigen das Leben verloren oder schwere Verletzungen erlitten haben,
+
+f) der über wichtige Informationen verfügt, die für die Sicherheitsuntersuchung von Nutzen sein können, oder
+
+g) der aus einem anderen Grund ein Interesse geltend machen kann, das von dem bei der Sicherheitsuntersuchung federführenden Staat als bedeutend angesehen wird.
 
 ### § 2 — Seefahrtbezogene internationale Untersuchungsregelungen
 
@@ -88,6 +99,8 @@ Seefahrtbezogene internationale Untersuchungsregelungen im Sinne dieses Gesetzes
 
 Im Rahmen ihrer Zuständigkeiten nach diesem Gesetz haben die darin genannten Behörden des Bundes jeweils die Überprüfungs-, Gestaltungs- und Eingriffsbefugnisse, -aufgaben und -pflichten, die die in Buchstabe B der Anlage genannten Einzelregelungen den Mitgliedstaaten zur Verwaltung oder ihren Verwaltungsbehörden für einen Fall vorbehalten oder zuweisen.
 
+Diese Bestimmung dient der Umsetzung der in den Buchstaben B der Anlage genannten gemeinschaftsrechtlichen Vorschriften.
+
 ## Abschnitt 2: Untersuchungen bei der Sicherheitsvorsorge durch verantwortliche Personen
 
 ### § 4 — Sachlicher Geltungsbereich des Abschnitts 2
@@ -96,17 +109,21 @@ Dieser Abschnitt gilt für Untersuchungen durch Ermittlung und Auswertung der Ur
 
 ### § 5 — Organisatorische Maßnahmen für Untersuchungen
 
-Der Eigentümer eines Schiffes unter der Bundesflagge hat dafür zu sorgen, dass§ 9 des Schiffssicherheitsgesetzes gilt in Bezug auf den Eigentümer entsprechend.
+Der Eigentümer eines Schiffes unter der Bundesflagge hat dafür zu sorgen, dass
 
-1.
+1. in seinem Unternehmen die dieses Schiff betreffenden Seeunfälle im Sinne von § 4 Personen gemeldet werden, die in dem Unternehmen für die Sicherheit des Schiffsbetriebs beauftragt sind,
 
-2.
+2. der jeweilige Schiffsführer des Schiffes unmissverständlich angewiesen wird, für
 
-a)
+a) die Sicherung sämtlicher Daten von Seekarten, Schiffstagebüchern, elektronischen und magnetischen Aufzeichnungen sowie Videobändern, einschließlich der Daten des Schiffsdatenschreibers und sonstiger elektronischer Geräte über den Zeitraum vor, während und nach einem Seeunfall sowie den Schutz dieser Geräte vor Störungen,
 
-b)
+b) die Verhinderung des Überschreibens oder sonstiger Veränderungen der in Buchstabe a bezeichneten Daten und
 
-c)
+c) die unverzügliche Einholung und Sicherung aller Beweise für Sicherheitsuntersuchungen
+
+Sorge zu tragen.
+
+§ 9 des Schiffssicherheitsgesetzes gilt in Bezug auf den Eigentümer entsprechend.
 
 ### § 6 — Anpassung betrieblicher Sicherheitskonzepte
 
@@ -126,19 +143,21 @@ Die beim Betrieb eines Schiffes nach dem Schiffssicherheitsgesetz für die Siche
 
 (1) Dieser Abschnitt gilt für die amtliche Untersuchung von Seeunfällen zur Sicherheitskultur des internationalen und nationalen Seesicherheitssystems sowie für die Verarbeitung personenbezogener Daten, die in diesem Zusammenhang anfallen.
 
-(2) Die amtliche Untersuchung nach diesem Abschnitt dient ausschließlich folgenden Zwecken:Sie dient weder der Ermittlung von Tatsachen zum Zwecke der Zurechnung von Fehlern, um Nachteile für Einzelne herbeizuführen, noch dient sie der Feststellung von Verschulden, Haftung oder Ansprüchen. Jedoch sollte sie nicht deshalb von der uneingeschränkten Darstellung der Ursachen absehen, weil aus den Untersuchungsergebnissen Rückschlüsse auf ein schuldhaftes Verhalten oder auf eine haftungsrechtliche Verantwortlichkeit gezogen werden könnten.
+(2) Die amtliche Untersuchung nach diesem Abschnitt dient ausschließlich folgenden Zwecken:
 
-1.
+1. Ermittlung
 
-a)
+a) der Umstände der Seeunfälle,
 
-b)
+b) der unmittelbaren und mittelbaren Ursachen, durch die es zu dem Seeunfall gekommen ist, und
 
-c)
+c) der Faktoren, die den Seeunfall begünstigt haben – einschließlich von Schwachstellen des Seesicherheitssystems –,
 
-2.
+2. Herausgabe von Untersuchungsberichten und insbesondere Sicherheitsempfehlungen zur Verhütung künftiger Seeunfälle sowie
 
-3.
+3. im Interesse erhöhter Sicherheit Stärkung der maritimen Zusammenarbeit und Sicherheitspartnerschaft der für die Sicherheit Verantwortlichen.
+
+Sie dient weder der Ermittlung von Tatsachen zum Zwecke der Zurechnung von Fehlern, um Nachteile für Einzelne herbeizuführen, noch dient sie der Feststellung von Verschulden, Haftung oder Ansprüchen. Jedoch sollte sie nicht deshalb von der uneingeschränkten Darstellung der Ursachen absehen, weil aus den Untersuchungsergebnissen Rückschlüsse auf ein schuldhaftes Verhalten oder auf eine haftungsrechtliche Verantwortlichkeit gezogen werden könnten.
 
 ### § 10 — Internationale Untersuchungsregelungen im Sinne des Abschnitts 3
 
@@ -150,11 +169,11 @@ Die Anwendung der seefahrtbezogenen internationalen Untersuchungsregelungen nach
 
 (2) Im Falle eines sehr schweren Seeunfalls wird eine Sicherheitsuntersuchung durchgeführt, wenn
 
-1.
+1. ein Schiff unter deutscher Flagge beteiligt ist, unabhängig vom Ort des Seeunfalls,
 
-2.
+2. der Seeunfall in deutschen Hoheitsgewässern oder in der deutschen ausschließlichen Wirtschaftszone stattgefunden hat, unabhängig von der Flagge, die ein am Seeunfall beteiligtes Schiff führt, oder
 
-3.
+3. nach Maßgabe des § 17 ein begründetes Interesse der Bundesrepublik Deutschland gegeben ist, unabhängig vom Ort des Seeunfalls oder von der Flagge, die ein am Seeunfall beteiligtes Schiff führt.
 
 (3) Im Falle eines schweren Seeunfalls im Anwendungsbereich der Richtlinie 2009/18/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Festlegung der Grundsätze für die Untersuchung von Unfällen im Seeverkehr und zur Änderung der Richtlinie 1999/35/EG des Rates und der Richtlinie 2002/59/EG des Europäischen Parlaments und des Rates (ABl. L 131 vom 28.5.2009, S. 114) ist zunächst eine vorläufige Beurteilung vorzunehmen, um zu entscheiden, ob eine Sicherheitsuntersuchung durchgeführt wird. Wird danach auf eine Sicherheitsuntersuchung verzichtet, sind die Gründe für diese Entscheidung in die von der Europäischen Kommission nach der Richtlinie 2009/18/EG eingerichtete europäische elektronische Datenbank „Europäisches Informationsforum für Unfälle auf See“ zu melden und zu speichern. Hinsichtlich des Formats und des Inhalts der Meldung gilt Anhang II der Richtlinie 2009/18/EG. Bei der Entscheidung über die Durchführung einer Sicherheitsuntersuchung nach Satz 1 sind die Schwere des Seeunfalls, die Art des beteiligten Schiffes oder der Ladung und die Möglichkeit, dass die Ergebnisse der Sicherheitsuntersuchung zur Verhütung von künftigen Seeunfällen führen können, zu berücksichtigen.
 
@@ -194,21 +213,23 @@ Die Anwendung der seefahrtbezogenen internationalen Untersuchungsregelungen nach
 
 Ereignet sich ein Seeunfall im Sinne des Artikels 94 Absatz 7 oder des Artikels 221 Absatz 2 des Seerechtsübereinkommens (BGBl. 1994 II S. 1798) im deutschen Hoheitsgebiet oder ist außerhalb desselben ein Schiff unter der Bundesflagge an einem solchen Seeunfall beteiligt, so unterrichtet die Bundesstelle unverzüglich
 
-1.
+1. die in Betracht kommenden Flaggenstaaten,
 
-2.
+2. den oder die anderen Staaten mit einem begründeten Interesse an einer Seeunfalluntersuchung sowie
 
-3.
+3. nach Maßgabe des IMO-Codes für die Untersuchung von Unfällen und Vorkommnissen auf See (Verkehrsblatt 2000 S. 128, Anlagenband B 8124 S. 21) die Internationale Seeschifffahrts-Organisation.
 
 ### § 15 — (weggefallen)
 
 ### § 16 — Benennung des für die Sicherheitsuntersuchung federführenden Staates
 
-(1) Hat die Bundesstelle wegen eines Seeunfalls ein Untersuchungsverfahren eingeleitet, an dem auch ein anderer Staat ein begründetes Interesse hat, so werden auf Ersuchen dieses Staates im gegenseitigen Einvernehmen benanntEine von der Bundesstelle eingeleitete Sicherheitsuntersuchung kann fortgeführt werden, auch wenn das Verfahren nach Satz 1 noch nicht abgeschlossen ist.
+(1) Hat die Bundesstelle wegen eines Seeunfalls ein Untersuchungsverfahren eingeleitet, an dem auch ein anderer Staat ein begründetes Interesse hat, so werden auf Ersuchen dieses Staates im gegenseitigen Einvernehmen benannt
 
-1.
+1. der für die Untersuchung federführende Staat und
 
-2.
+2. bei Benennung Deutschlands als federführender Staat die Teilnehmer im Sinne des § 24 Absatz 1.
+
+Eine von der Bundesstelle eingeleitete Sicherheitsuntersuchung kann fortgeführt werden, auch wenn das Verfahren nach Satz 1 noch nicht abgeschlossen ist.
 
 (2) Ist Deutschland federführender Staat, so sorgt die Bundesstelle dafür, dass eine gemeinsame Untersuchungsstrategie ausgearbeitet und die mit der Leitung der Untersuchung sowie der dazugehörigen Koordinierung beauftragte Person oder Stelle benannt wird.
 
@@ -226,17 +247,19 @@ Ereignet sich ein Seeunfall im Sinne des Artikels 94 Absatz 7 oder des Artikels 
 
 ### § 18 — Hilfeleistungen im Rahmen der Zusammenarbeit
 
-(1) Die Bundesstelle kann bei Bedarf die zuständigen Stellen anderer Staaten darum ersuchen, ihrzur Verfügung zu stellen.
+(1) Die Bundesstelle kann bei Bedarf die zuständigen Stellen anderer Staaten darum ersuchen, ihr
 
-1.
+1. Anlagen, Einrichtungen und Geräte für
 
-a)
+a) die technische Untersuchung von Wracks oder Wrackteilen, Bordausrüstungen und anderen für die Sicherheitsuntersuchung wichtigen Gegenständen,
 
-b)
+b) die Auswertung der Aufzeichnungen der Datenschreiber,
 
-c)
+c) die elektronische Speicherung und Auswertung von Unfalldaten,
 
-2.
+2. Fachkräfte für bestimmte Aufgaben anlässlich der Sicherheitsuntersuchung eines Seeunfalls von besonderer Bedeutung und Schwere
+
+zur Verfügung zu stellen.
 
 (2) Die Bundesstelle kann anderen Staaten auf deren Ersuchen die in Absatz 1 bezeichnete Hilfe gewähren. Sie wird auf der Grundlage der Gegenseitigkeit kostenlos gewährt. Bittet die Bundesstelle einen Staat, der nicht an der Sicherheitsuntersuchung beteiligt ist, um Unterstützung, übernimmt sie die Erstattung der diesem anfallenden Kosten.
 
@@ -268,31 +291,31 @@ c)
 
 (1) Der Untersuchungsführer sowie die Untersuchungsfachkräfte und die Beauftragten für Seeunfalluntersuchung, jeweils nach Weisung des Untersuchungsführers, sind zur Erfüllung des Untersuchungsauftrags nach § 9 Absatz 2 im Benehmen mit der örtlich zuständigen Strafverfolgungsbehörde befugt, alle erforderlichen Anordnungen und Maßnahmen zu ergreifen. Hierzu gehören insbesondere
 
-1.
+1. der ungehinderte Zugang zum Ort des Seeunfalls sowie zu dem Schiff, Wrack einschließlich Ladung, Ausrüstung und Trümmern sowie das Betreten von Grundstücken; Grundstücke in diesem Sinne sind auch die zum Betrieb von Schiffen oder zur Herstellung von Anlagen, Instrumenten und Geräten für den Schiffsbetrieb dienenden Betriebs- und Geschäftsräume im deutschen Hoheitsgebiet,
 
-2.
+2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung der Zugang zu den Unterkünften und das Betreten der Unterkünfte an Bord eines Schiffes; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt,
 
-3.
+3. die sofortige Spurenaufnahme sowie die Entnahme von Wrackteilen, Trümmern, Bauteilen oder Stoffen sowie Bestandteilen der Ladung zu Untersuchungs- oder Auswertungszwecken,
 
-4.
+4. das Anfordern der Untersuchung oder die Untersuchung der unter Nummer 3 genannten Gegenstände und der freie Zugang zu den Ergebnissen solcher Untersuchungen,
 
-5.
+5. der freie Zugang zu allen Informationen und Aufzeichnungen einschließlich der Daten des Schiffsdatenschreibers (VDR-Daten), die sich auf ein Schiff, eine Fahrt, eine Ladung, eine Mannschaft oder eine sonstige Person, einen Gegenstand, einen Zustand oder einen Umstand beziehen, sowie deren Erhebung durch Ansichnahme und Verarbeitung,
 
-6.
+6. die Vervielfältigung, insbesondere durch Ablichtung von Unterlagen, Aufzeichnungen, Zeugnissen oder sonstigen Bescheinigungen (Unterlagen) eines Schiffes sowie Unterlagen, die sich an Bord eines Schiffes befinden und einen Bezug zum Seeunfall haben,
 
-7.
+7. der freie Zugang zu den Ergebnissen von Untersuchungen der Körper von Opfern und zu Tests, die mit Proben aus Körpern von Opfern durchgeführt werden,
 
-8.
+8. das Anfordern von und der freie Zugang zu den Ergebnissen von Untersuchungen der am Betrieb des Schiffes beteiligten Personen oder anderer Personen, bei denen der Verdacht der Einflussnahme auf den Betrieb des Schiffes besteht, oder zu Tests an den ihnen entnommenen Proben,
 
-9.
+9. das Verarbeiten von Informationen durch ungehinderte Einsichtnahme in die sachbezogenen schriftlichen und elektronischen Unterlagen des Eigentümers, des Betreibers oder des Herstellers des Schiffes und seiner Teile sowie der für die zivile Seefahrt und den Hafenbetrieb zuständigen Behörden des Bundes und der Klassifikationsgesellschaften sowie die Anfertigung entsprechender Vervielfältigungen,
 
-10.
+10. das Ersuchen um den Beistand der zuständigen Behörden der jeweiligen beteiligten Staaten, einschließlich der Besichtiger des Flaggenstaates und des Hafenstaates, der Bediensteten der Küstenwache, des für die Überwachung des Schiffsverkehrs zuständigen Personals der Verkehrszentralen, der Such- und Rettungsdiensteinheiten, der Lotsen und des sonstigen Hafen- oder Seeschifffahrtspersonals, soweit dies zur Erfüllung des Untersuchungszwecks nach § 9 Absatz 2 erforderlich ist.
 
 (2) Der Direktor der Bundesstelle und die Untersuchungsführer sind im Benehmen mit der zuständigen Strafverfolgungsbehörde befugt, eine Autopsie der sterblichen Überreste von Besatzungsmitgliedern und anderen Personen an Bord des Schiffes zu verlangen, wenn
 
-1.
+1. der begründete Verdacht besteht, dass eine gesundheitliche Störung Ursache des Seeunfalls ist, oder
 
-2.
+2. dies im Hinblick auf den Schutz der Personen an Bord oder am Betrieb des Schiffes beteiligter Personen vor tödlichen Verletzungen erforderlich ist. Die Leichenöffnung und die Ausgrabung einer beerdigten Leiche werden vom Richter beim Amtsgericht angeordnet. Der Untersuchungsführer ist zu der Anordnung befugt, wenn der Untersuchungserfolg durch Verzögerung gefährdet würde. § 87 Absatz 1 bis 3 und 4 Satz 2 der Strafprozessordnung gilt entsprechend.
 
 (3) Die Sicherstellung von als Nachweismittel geeigneten Spuren und Gegenständen hat in enger Zusammenarbeit mit der zuständigen Strafverfolgungsbehörde zu erfolgen. Dies gilt insbesondere für solche Nachweismittel, die für einen erfolgreichen Ausgang der Sicherheitsuntersuchung sofort gesichert und ausgewertet werden müssen, wie die Identifizierung und Untersuchung der Opfer und die Aufzeichnungsanlagen.
 
@@ -308,41 +331,41 @@ c)
 
 (3) Der Unfallort, die Unfallspuren, sämtliche Wrackteile und Trümmerstücke des Schiffes sowie sonstiger Inhalt des Schiffes und der Ladung dürfen ohne Zustimmung der Bundesstelle nicht berührt oder verändert werden. Gestattet sind lediglich
 
-1.
+1. Löschmaßnahmen, möglichst ohne die Lage der in Satz 1 genannten Gegenstände zu verändern,
 
-2.
+2. Maßnahmen zur Abwehr einer unmittelbar drohenden Gefahr,
 
-3.
+3. die Bergung von und Erste-Hilfe-Maßnahmen an Verletzten möglichst unter gleichzeitiger schriftlicher und bildlicher Dokumentierung ihrer Lage am Unfallort oder im Verhältnis zum Unfallort.
 
 ### § 24 — Teilnehmer am Untersuchungsverfahren
 
 (1) Am Untersuchungsverfahren nimmt bei begründetem Interesse und auf ihr Verlangen je ein bevollmächtigter Vertreter anderer Staaten teil (Teilnehmer), und zwar insbesondere
 
-1.
+1. des Flaggenstaates,
 
-2.
+2. des Küstenstaates und
 
-3.
+3. des Staates des Sitzes des Betreibers des Schiffes.
 
 (2) Die Teilnehmer sind berechtigt, Berater hinzuzuziehen, die unter der Aufsicht des Untersuchungsführers an der Sicherheitsuntersuchung in einem Umfang teilnehmen dürfen, der es den Teilnehmern ermöglicht, ihre für die Erfüllung des Untersuchungszwecks nach § 9 Absatz 2 erforderliche Mitwirkung so wirkungsvoll wie möglich zu gestalten.
 
 (3) Die Teilnahme an der Sicherheitsuntersuchung erstreckt sich unter der Aufsicht des Untersuchungsführers auf alle Bereiche der Sicherheitsuntersuchung, insbesondere auf
 
-1.
+1. die Besichtigung des Unfallortes,
 
-2.
+2. die Untersuchung des Schiffes oder seines Wracks,
 
-3.
+3. die Einsicht in die Ergebnisse der Zeugenbefragungen mit der Möglichkeit, Befragungen zu weiteren Sachbereichen vorzuschlagen,
 
-4.
+4. den schnellstmöglichen Zugang zu allen wesentlichen Nachweismitteln,
 
-5.
+5. den Erhalt von Ablichtungen aller sachdienlichen Dokumente,
 
-6.
+6. die Teilnahme an den Auswertungen vorgeschriebener Aufzeichnungen,
 
-7.
+7. die Teilnahme an weiterführenden Untersuchungen einschließlich der Beratungen über die Ergebnisse, Ursachen und Sicherheitsempfehlungen,
 
-8.
+8. Anregungen zum Untersuchungsumfang.
 
 (4) Der Untersuchungsführer kann Sachverständige und Helfer als Verwaltungshelfer hinzuziehen. Der Umfang ihrer Mitwirkung wird nach Maßgabe des Absatzes 2 vom Untersuchungsführer bestimmt. Bei Seeunfällen in deutschen Hoheitsgewässern prüft die Bundesstelle, ob genauere Erkenntnisse dadurch gewonnen werden können, dass sie Sachverständige mit besonderen Kenntnissen des jeweiligen Schifffahrtsreviers beauftragt oder im Sinne des Satzes 1 hinzuzieht.
 
@@ -356,23 +379,25 @@ c)
 
 ### § 25 — Besorgnis der Befangenheit
 
-Liegt ein Grund vor, der geeignet ist, Misstrauen gegen die unparteiische Ausübung der Tätigkeit einer an der Sicherheitsuntersuchung beteiligten Person zu rechtfertigen, oder wird von einem Betroffenen das Vorliegen eines solchen Grundes behauptet (Besorgnis der Befangenheit), so hat die betreffende PersonBereits vorgenommene Untersuchungshandlungen bleiben wirksam. Betrifft die Besorgnis der Befangenheit den Direktor der Bundesstelle oder seinen Vertreter, so trifft das Bundesministerium für Verkehr und digitale Infrastruktur die erforderlichen Anordnungen.
+Liegt ein Grund vor, der geeignet ist, Misstrauen gegen die unparteiische Ausübung der Tätigkeit einer an der Sicherheitsuntersuchung beteiligten Person zu rechtfertigen, oder wird von einem Betroffenen das Vorliegen eines solchen Grundes behauptet (Besorgnis der Befangenheit), so hat die betreffende Person
 
-1.
+1. den Direktor der Bundesstelle oder im Falle seiner Verhinderung seinen Vertreter davon in Kenntnis zu setzen,
 
-2.
+2. sich der weiteren Beteiligung am Verfahren zunächst zu enthalten und
 
-3.
+3. die Anordnungen des Direktors der Bundesstelle oder im Falle seiner Verhinderung seines Vertreters zu befolgen.
+
+Bereits vorgenommene Untersuchungshandlungen bleiben wirksam. Betrifft die Besorgnis der Befangenheit den Direktor der Bundesstelle oder seinen Vertreter, so trifft das Bundesministerium für Verkehr und digitale Infrastruktur die erforderlichen Anordnungen.
 
 ### § 26 — Nachweismittel
 
 (1) Der Untersuchungsführer und die Untersuchungsfachkräfte bedienen sich aller für die Erfüllung des Untersuchungsauftrags nach § 9 Absatz 2 erforderlichen, zur Verfügung stehenden Mittel zum Nachweis der Unfallursachen (Nachweismittel). Sie dürfen nach Maßgabe des Satzes 1 insbesondere
 
-1.
+1. Auskünfte einholen,
 
-2.
+2. Zeugen, Sachverständige und andere für die Ermittlungen wichtige Personen befragen und schriftliche Äußerungen von ihnen einholen; Zeugen dürfen dabei auch unter Ausschluss von Personen, deren Interessen als für die Sicherheitsuntersuchung hinderlich gelten könnten, befragt werden,
 
-3.
+3. Urkunden, Akten und sonstige Unterlagen beiziehen und einsehen, soweit nicht besondere Verwendungsbeschränkungen entgegenstehen.
 
 (2) Bevollmächtigte Vertreter nach § 24 Absatz 1 und ihre Berater sowie Sachverständige und Helfer sind verpflichtet, der Bundesstelle ihnen bekannte, für die Erfüllung des Untersuchungsauftrags nach § 9 Absatz 2 erforderliche Tatsachen und Nachweismittel unaufgefordert mitzuteilen.
 
@@ -386,39 +411,43 @@ Liegt ein Grund vor, der geeignet ist, Misstrauen gegen die unparteiische Ausüb
 
 (1) Zu jeder Sicherheitsuntersuchung wird ein Untersuchungsbericht der Bundesstelle in einer der Art und Schwere des Seeunfalls angemessenen Form verfasst. Dieser Untersuchungsbericht verweist auf den ausschließlichen Untersuchungszweck nach § 9 Absatz 2.
 
-(2) Der Untersuchungsbericht gibt Auskunft überDer Untersuchungsbericht ist unter Wahrung der Anonymität der an dem Seeunfall beteiligten natürlichen Personen zu erstellen. Der Untersuchungsbericht enthält nach Möglichkeit Sicherheitsempfehlungen nach § 29; sie sind im Untersuchungsbericht zu wiederholen, wenn sie wegen Gefahr im Verzug oder im öffentlichen Interesse bereits zu einem früheren Zeitpunkt herausgegeben worden sind. Für Untersuchungsberichte über Seeunfälle, die in den Anwendungsbereich der Richtlinie 2009/18/EG fallen, gilt hinsichtlich des Formats und des Inhalts Anhang I der Richtlinie 2009/18/EG.
+(2) Der Untersuchungsbericht gibt Auskunft über
 
-1.
+1. die Einzelheiten des Hergangs des Seeunfalls,
 
-2.
+2. die beteiligten Schiffe,
 
-3.
+3. die äußeren Umstände,
 
-4.
+4. die Ergebnisse der Untersuchungshandlungen und Gutachten,
 
-5.
+5. Beeinträchtigungen der Sicherheitsuntersuchungen und ihre Gründe,
 
-6.
+6. die Auswertung aller Ergebnisse und
 
-7.
+7. die Feststellung der Ursachen oder der wahrscheinlichen Ursachen des Seeunfalls.
 
-(3) Die Bundesstelle erstellt zunächst einen Entwurf des Untersuchungsberichts. Gelegenheit, sich zu den für die Ursachenfeststellung maßgeblichen Tatsachen und Schlussfolgerungen zu äußern (Anhörung), gibt sie je nach Lage des FallesBei Seeunfällen mit tödlichem Ausgang sind auch der Ehegatte oder Lebenspartner, ein volljähriger Abkömmling sowie die Eltern des Toten anhörungsberechtigt. Die Sätze 2 und 3 sind auch anzuwenden, wenn das Unfallopfer nach einem Seeunfall im Sinne des § 1 des Verschollenheitsgesetzes als verschollen gilt oder nach § 5 des Verschollenheitsgesetzes für tot erklärt worden ist. Der Entwurf des Untersuchungsberichts ist den in den Sätzen 2 und 3, auch in Verbindung mit Satz 4, genannten Personen oder Stellen zum Zweck der Anhörung zu übersenden.
+Der Untersuchungsbericht ist unter Wahrung der Anonymität der an dem Seeunfall beteiligten natürlichen Personen zu erstellen. Der Untersuchungsbericht enthält nach Möglichkeit Sicherheitsempfehlungen nach § 29; sie sind im Untersuchungsbericht zu wiederholen, wenn sie wegen Gefahr im Verzug oder im öffentlichen Interesse bereits zu einem früheren Zeitpunkt herausgegeben worden sind. Für Untersuchungsberichte über Seeunfälle, die in den Anwendungsbereich der Richtlinie 2009/18/EG fallen, gilt hinsichtlich des Formats und des Inhalts Anhang I der Richtlinie 2009/18/EG.
 
-1.
+(3) Die Bundesstelle erstellt zunächst einen Entwurf des Untersuchungsberichts. Gelegenheit, sich zu den für die Ursachenfeststellung maßgeblichen Tatsachen und Schlussfolgerungen zu äußern (Anhörung), gibt sie je nach Lage des Falles
 
-2.
+1. dem Betreiber des Schiffes,
 
-3.
+2. dem Hersteller des Schiffes und seiner Teile,
 
-4.
+3. dem Kapitän und den Besatzungsmitgliedern, deren unmittelbare Verantwortungsbereiche betroffen sind,
 
-5.
+4. den Aufsichtsbehörden der für die maritimen Verkehrssicherungsdienste zuständigen Stellen,
 
-6.
+5. den in § 7 genannten Klassifikationsgesellschaften,
 
-7.
+6. den Adressaten von Sicherheitsempfehlungen nach § 29,
 
-8.
+7. dem Deutschen Wetterdienst sowie
+
+8. den bevollmächtigten Vertretern nach § 24 Absatz 1.
+
+Bei Seeunfällen mit tödlichem Ausgang sind auch der Ehegatte oder Lebenspartner, ein volljähriger Abkömmling sowie die Eltern des Toten anhörungsberechtigt. Die Sätze 2 und 3 sind auch anzuwenden, wenn das Unfallopfer nach einem Seeunfall im Sinne des § 1 des Verschollenheitsgesetzes als verschollen gilt oder nach § 5 des Verschollenheitsgesetzes für tot erklärt worden ist. Der Entwurf des Untersuchungsberichts ist den in den Sätzen 2 und 3, auch in Verbindung mit Satz 4, genannten Personen oder Stellen zum Zweck der Anhörung zu übersenden.
 
 (4) Begründete wesentliche Stellungnahmen, die innerhalb von 30 Tagen nach Versendung des Entwurfs des Untersuchungsberichts eingehen, sind in dem endgültigen Untersuchungsbericht zu berücksichtigen. Abweichende Stellungnahmen von bevollmächtigten Vertretern nach § 24 Absatz 1, die innerhalb der in Satz 1 genannten Frist eingehen, werden ihm als Anhang beigefügt, wenn sie im Untersuchungsbericht nicht berücksichtigt worden sind.
 
@@ -428,13 +457,15 @@ Liegt ein Grund vor, der geeignet ist, Misstrauen gegen die unparteiische Ausüb
 
 (1) Die Bundesstelle veröffentlicht den endgültigen Untersuchungsbericht spätestens zwölf Monate nach dem Seeunfall. Ist es im Falle eines sehr schweren Seeunfalls oder eines schweren Seeunfalls, der unter den Anwendungsbereich der Richtlinie 2009/18/EG fällt, der Bundesstelle nicht möglich, den endgültigen Untersuchungsbericht innerhalb der in Satz 1 genannten Frist zu verfassen, veröffentlicht die Bundesstelle innerhalb dieser Frist einen Untersuchungszwischenbericht.
 
-(2) Die Bundesstelle übersendet je eine Ausfertigung des endgültigen Untersuchungsberichts anZeitgleich erfolgt die Veröffentlichung des Untersuchungsberichts durch Bekanntgabe der Bezugsquelle im Verkehrsblatt des Bundesministeriums für Verkehr und digitale Infrastruktur und die Bereitstellung auf der Internetseite der Bundesstelle.
+(2) Die Bundesstelle übersendet je eine Ausfertigung des endgültigen Untersuchungsberichts an
 
-1.
+1. die in § 27 Absatz 3 Satz 2 und 3, auch in Verbindung mit Satz 4, genannten Personen oder Stellen,
 
-2.
+2. die Internationale Seeschifffahrts-Organisation, es sei denn, der IMO-Code für die Sicherheitsuntersuchung von Seeunfällen und Vorkommnissen auf See sieht eine solche Versendung nicht vor, und
 
-3.
+3. die Europäische Kommission, soweit dies nach der Richtlinie 2009/18/EG vorgesehen ist.
+
+Zeitgleich erfolgt die Veröffentlichung des Untersuchungsberichts durch Bekanntgabe der Bezugsquelle im Verkehrsblatt des Bundesministeriums für Verkehr und digitale Infrastruktur und die Bereitstellung auf der Internetseite der Bundesstelle.
 
 (3) Die Bundesstelle übersendet je eine Ausfertigung des Untersuchungszwischenberichts nach Absatz 1 Satz 2 an die in Absatz 2 Satz 1 Nummer 1 und 3 genannten Personen und Stellen; eine Veröffentlichung nach Absatz 2 Satz 2 erfolgt, wenn mit der Veröffentlichung eine Verbesserung der Sicherheit auf See verbunden sein kann, insbesondere soweit Sicherheitsempfehlungen nach § 29 Absatz 2 Satz 1 herausgegeben worden sind.
 
@@ -482,23 +513,25 @@ Werden innerhalb von zehn Jahren nach Fertigstellung des Untersuchungsberichts w
 
 (1) Die Bundesstelle, die Untersuchungsbefugten nach den §§ 22 und 32 sowie die Teilnehmer nach § 24 Absatz 1 dürfen im Rahmen ihrer Befugnisse nach den §§ 22 und 26 personenbezogene Daten aller an dem Seeunfall beteiligten oder von einem Seeunfall betroffenen Personen sowie von Zeugen und anderen Personen, die im Rahmen der Sicherheitsuntersuchung über den Seeunfall Aussagen machen, verarbeiten, soweit dies für die Erfüllung des Untersuchungsauftrags nach § 9 Absatz 2 erforderlich ist. Ebenso stellen sie die beteiligten Schiffe mit identifizierenden Schiffs- und Betreiberdaten sowie die relevanten Daten der an Bord befindlichen Passagiere und Ladung fest.
 
-(2) Personenbezogene Daten im Sinne des Absatzes 1 sindIm Falle der an Bord befindlichen Passagiere werden nur die Daten nach Satz 1 Nummer 1 bis 3 erhoben.
+(2) Personenbezogene Daten im Sinne des Absatzes 1 sind
 
-1.
+1. Name und Vorname,
 
-2.
+2. Anschrift und Telekommunikationsinformationen,
 
-3.
+3. Stellung an Bord des Schiffes oder in dem das Schiff betreibenden Unternehmen,
 
-4.
+4. die nachgewiesenen Befähigungen,
 
-5.
+5. Beruf und beruflicher Werdegang,
 
-6.
+6. Seediensttauglichkeit,
 
-7.
+7. Angaben zum aktuellen Gesundheitszustand und Vorerkrankungen, soweit hierin ein Bezug zum Seeunfall gesehen werden kann.
 
-(3) Die nach Absatz 1 oder weiteren Vorschriften dieses Gesetzes erhobenen und gespeicherten personenbezogenen Daten, insbesondere vertrauliche Erklärungen, sind durch technisch-organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung gegen unbefugte Nutzung und dabei insbesondere gegen unbefugte Einsichtnahme besonders zu schützen.
+Im Falle der an Bord befindlichen Passagiere werden nur die Daten nach Satz 1 Nummer 1 bis 3 erhoben.
+
+(3) Die nach Absatz 1 oder weiteren Vorschriften dieses Gesetzes erhobenen und gespeicherten personenbezogenen Daten, insbesondere vertrauliche Erklärungen, sind durch technisch-organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung gegen unbefugte Nutzung und dabei insbesondere gegen unbefugte Einsichtnahme besonders zu schützen.
 
 (4) (weggefallen)
 
@@ -506,11 +539,11 @@ Werden innerhalb von zehn Jahren nach Fertigstellung des Untersuchungsberichts w
 
 (1) Die Bundesstelle darf vorbehaltlich des § 35 die nachstehenden Informationen und Daten zu keinem anderen Zweck als dem einer Sicherheitsuntersuchung im Sinne dieses Abschnitts freigeben:
 
-1.
+1. sämtliche Zeugenaussagen und sonstige Erklärungen, Berichte und Aufzeichnungen (Aufzeichnungen), die von der Bundesstelle oder in ihrem Auftrag im Verlauf der Sicherheitsuntersuchung erfasst oder niedergeschrieben worden sind,
 
-2.
+2. Informationen, die die Identität von Personen preisgeben, die im Rahmen der Sicherheitsuntersuchung ausgesagt haben, oder
 
-3.
+3. Informationen besonders empfindlicher und privater Natur, einschließlich gesundheitsbezogene Informationen über Personen, die von dem Seeunfall betroffen sind.
 
 (2) Die Aufzeichnungen werden in den Untersuchungsbericht oder in seine Anhänge nur in zusammengefasster und anonymisierter Form und nur dann aufgenommen, wenn sie von Belang für die Analyse des untersuchten Seeunfalls sind.
 
@@ -522,11 +555,11 @@ Werden innerhalb von zehn Jahren nach Fertigstellung des Untersuchungsberichts w
 
 (1) Eine Übermittlung der in § 34 Absatz 1 bezeichneten Informationen und Daten an öffentliche Stellen ist zulässig, soweit im öffentlichen Interesse die Übermittlung für
 
-1.
+1. die Sicherheit im Seeverkehr,
 
-2.
+2. die Erteilung oder die Entziehung von Erlaubnissen und Genehmigungen im Zusammenhang mit dem Betrieb des Schiffes,
 
-3.
+3. die Durchführung eines Strafverfahrens und die Verfolgung von Ordnungswidrigkeiten im Zusammenhang mit dem Seeunfall erforderlich ist. Ferner ist eine Übermittlung der in § 34 Absatz 1 bezeichneten Informationen und Daten an die zuständigen Polizeibehörden zum Zweck der Information von Angehörigen der vom Seeunfall betroffenen Personen zulässig, soweit dies zur Wahrung berechtigter Interessen dieser Personen erforderlich ist.
 
 (2) Im Falle einer nach Absatz 1 zulässigen Übermittlung sind personenbezogene Daten in den Aufzeichnungen zu anonymisieren, es sei denn, dies wäre mit dem Zweck der Übermittlung unvereinbar. Teile von Aufzeichnungen, die im Sinne des § 34 Absatz 2 belanglos und nicht im Untersuchungsbericht enthalten sind, werden – ausgenommen im Falle des Absatzes 1 Satz 1 Nummer 3 – nicht übermittelt.
 
@@ -552,13 +585,13 @@ Werden innerhalb von zehn Jahren nach Fertigstellung des Untersuchungsberichts w
 
 (3) Die Statistik erfasst insbesondere
 
-1.
+1. die beteiligten Schiffe nach Flaggenstaat, Schiffstyp, Herstellerwerft, Art der Beschädigung des Schiffes, Art der Drittschäden und Umweltschäden, bei der Beförderung gefährlicher Güter die Art des Gefahrguts, soweit relevant,
 
-2.
+2. die Zahl der Personen an Bord des Schiffes,
 
-3.
+3. die Zahl der verunglückten Personen an Bord und die Unfallfolgen, insbesondere tödliche, schwere, andere Verletzungen,
 
-4.
+4. Unfallort, Datum, Hergang und Umstände des Unfalls, insbesondere Betriebsphase, Art des Seeunfalls, sowie ermittelte Unfallursachen.
 
 (4) Die Bundesstelle wertet deutsche und ausländische Statistiken über Seeunfälle aus.
 
@@ -574,19 +607,21 @@ Die Bundesstelle wirkt beim Such- und Rettungsdienst mit, indem sie hierfür erf
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. einer Rechtsverordnung nach § 22 Absatz 4 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-1a.
+1a. entgegen § 23 Absatz 3 Satz 1 den Unfallort, eine Unfallspur, ein Wrackteil oder Trümmerstück des Schiffes oder sonstigen Inhalt des Schiffes oder der Ladung berührt oder verändert,
 
-2.
+2. sich ohne Zustimmung nach § 24 Absatz 6 Satz 1 zum Stand der Untersuchung oder zu einzelnen Ergebnissen öffentlich äußert oder
 
-3.
+3. entgegen § 26 Absatz 3 Satz 1 nicht wahrheitsgemäß aussagt.
 
-(2) Die Ordnungswidrigkeit kanngeahndet werden.
+(2) Die Ordnungswidrigkeit kann
 
-1.
+1. im Falle des Absatzes 1 Nummer 1 mit einer Geldbuße bis zu fünfundzwanzigtausend Euro und
 
-2.
+2. in den übrigen Fällen mit einer Geldbuße
+
+geahndet werden.
 
 (3) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die Generaldirektion Wasserstraßen und Schifffahrt.
 
@@ -596,15 +631,15 @@ Die Bundesstelle wirkt beim Such- und Rettungsdienst mit, indem sie hierfür erf
 
 Dieses Gesetz berührt nicht die über die Vereinbarungen über die Ausübung der schifffahrtspolizeilichen Vollzugsaufgaben erlassenen Gesetze der Länder
 
-1.
+1. Bremen vom 12. April 1955 (Gesetzblatt der Freien Hansestadt Bremen S. 59) und vom 28. Juni 1983 (Bremer Gesetzblatt S. 405),
 
-2.
+2. Hamburg vom 5. Mai 1956 (Hamburgisches Gesetz- und Verordnungsblatt S. 83) und vom 16. Dezember 1982 (Hamburgisches Gesetz- und Verordnungsblatt S. 387),
 
-3.
+3. Mecklenburg-Vorpommern vom 12. November 1992 (Gesetz- und Verordnungsblatt für Mecklenburg-Vorpommern S. 660),
 
-4.
+4. Niedersachsen vom 23. Dezember 1955 (Niedersächsisches Gesetz- und Verordnungsblatt S. 293) und vom 2. Juni 1982 (Niedersächsisches Gesetz- und Verordnungsblatt S. 153),
 
-5.
+5. Schleswig-Holstein vom 15. Juli 1955 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 137) und vom 10. Dezember 1984 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 247).
 
 ### § 41 — Einschränkung von Grundrechten
 
@@ -620,30 +655,34 @@ Seeamtsuntersuchungen, die vor dem 1. Januar 2025 eingeleitet worden sind, sind 
 
 ### Anlage — (zu den §§ 2, 3, 10, 20 Absatz 4)
 
-A.
+(Fundstelle: BGBl. I 2012, 408; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-1.
+Internationale seefahrtbezogene Untersuchungsregelungen
 
-2.
+A. Allgemein anerkannte völkerrechtliche Vorschriften über Verpflichtungen zur Durchführung von Untersuchungen von Seeunfällen und zur internationalen Zusammenarbeit
 
-3.
+1. Artikel 94 Absatz 7 – auch in Verbindung mit Artikel 58 Absatz 2 – sowie Artikel 194 Absatz 1 und 3 Buchstabe b des Seerechtsübereinkommens der Vereinten Nationen (SRÜ) (BGBl. 1994 II S. 1798)
 
-4.
+2. Artikel 2 Buchstabe g des Übereinkommens Nr. 147 der Internationalen Arbeits-Organisation (ILO) über Mindestnormen auf Handelsschiffen (BGBl. 1980 II S. 606)
 
-5.
+3. Kapitel XI-1, Regel 6 des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS), angenommen durch Entschließung MSC 257(84) der Internationalen Seeschifffahrt-Organisation (IMO) am 16. Mai 2008 (BGBl. 2010 II S. 457 (458 f.)), in Verbindung mit Teil I und II des Codes über internationale Normen und empfohlene Verfahrensweisen für die Sicherheitsuntersuchung eines Seeunfalls oder eines Vorkommnisses auf See (Unfall-Untersuchungs-Code) (MSC.255(84)), angenommen am 16. Mai 2008 (VkBl. 2010 S. 632)
 
-6.
+4. Kapitel I Teil C der Anlage zum Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS) (BGBl. 1979 II S. 141; Bekanntmachung der Neufassung in der amtlichen deutschen Übersetzung: BGBl. 1998 II S. 2579)
 
-B.
+5. Artikel 23 des Internationalen Freibord-Übereinkommens von 1966 (BGBl. 1969 II S. 249)
 
-1.
+6. Artikel 6 und 12 des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe (MARPOL) (BGBl. 1982 II S. 2; Bekanntmachung der Neufassung in der amtlichen deutschen Übersetzung: BGBl. 1996 II S. 399)
 
-2.
+B. Richtlinien- und Verordnungsbestimmungen der Europäischen Gemeinschaft über die Untersuchung von Seeunfällen
 
-C.
+1. Artikel 5 in Verbindung mit Artikel 1 bis 3 der Richtlinie 1999/35/EG des Rates vom 29. April 1999 über ein System verbindlicher Überprüfungen im Hinblick auf den sicheren Betrieb von Ro-Ro-Fahrgastschiffen und Fahrgast-Hochgeschwindigkeitsfahrzeugen im Linienverkehr (ABl. L 138 vom 1.6.1999, S. 1)
 
-1.
+2. Richtlinie 2009/18/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Festlegung der Grundsätze für die Sicherheitsuntersuchung von Unfällen im Seeverkehr und zur Änderung der Richtlinie 1999/35/EG des Rates und der Richtlinie 2002/59/EG des Europäischen Parlaments und des Rates (ABl. L 131 vom 28.5.2009, S. 114)
 
-2.
+C. Internationale Richtlinien und Standards, die bestimmten, in Abschnitt A und B genannten Regeln und Normen zugrunde gelegt werden müssen
 
-–
+1. Code für die Untersuchung von Unfällen und Vorkommnissen auf See der Internationalen Seeschifffahrts-Organisation (IMO), Entschließung A.849(20) vom 27. November 1997, geändert durch Entschließung A.884(21) vom 25. November 1999 (VkBl. 2000 S. 128, Anlagenband B 8124 S. 21)
+
+2. Entschließung A.987(24) der Internationalen Seeschifffahrts-Organisation (IMO), angenommen am 1. Dezember 2005 (Leitlinien über die faire Behandlung von Seeleuten bei einem Seeunfall (VkBl. 2010 S. 506))
+
+– Leitlinien über die faire Behandlung von Seeleuten bei einem Seeunfall (IMO-Rundschreiben Nr. 2711 vom 26. Juni 2006 (VkBl. 2010 S. 506))

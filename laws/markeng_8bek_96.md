@@ -23,21 +23,52 @@ Auf Grund des § 8 Abs. 2 Nr. 8 desselben Gesetzes wird bekanntgemacht, daß die
 
 3. Emblem und Abkürzung der Asia-Pacific Economic Cooperation (Anlage 5)
 
+von der Eintragung als Marke ausgeschlossen sind.
+
 ### III.
 
 Diese Bekanntmachung ergeht im Anschluß an die Bekanntmachung vom 21. November 1995 (BGBl. I S. 1587).
 
 ### Schlußformel
 
-### Anlage 1 — Prüf- und Gewährzeichen der Republik Moldau für
-Gegenstände aus Edelmetall
+Bundesministerium der Justiz
 
-### Anlage 2 — Prüf- und Gewährzeichen der Republik Korea
-"Koreanisches Welt-Klasse-Produkt"
+### Anlage 1 — Prüf- und Gewährzeichen der Republik Moldau für Gegenstände aus Edelmetall
 
-### Anlage 3 — Neues Kennzeichen Nr. 1 der Europäischen Freihandelsassoziation
-eingeführt ab 1. Januar 1995
+Fundstelle: BGBl. I 1996, 748)
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 2 — Prüf- und Gewährzeichen der Republik Korea "Koreanisches Welt-Klasse-Produkt"
+
+Fundstelle: BGBl. I 1996, 749)
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 3 — Neues Kennzeichen Nr. 1 der Europäischen Freihandelsassoziation eingeführt ab 1. Januar 1995
+
+Fundstelle: BGBl. I 1996, 750)
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 4
 
+Bezeichnung:
+
+Übereinkommen über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen
+
+Convention on International Trade in Endangered Species of Wild Fauna and Flora
+
+Convention sur le commerce international des especes de faune et de flore sauvages menacees d`extinction
+
+Abkürzung: C.I.T.E.S.
+
+(Inhalt: nicht darstellbares CITES-Kennzeichen,
+
+Fundstelle: BGBl. I 1996, 751)
+
 ### Anlage 5 — Asia-Pacific Economic Cooperation
+
+Fundstelle: BGBl. I 1996, 752)
+
+[Abbildung: siehe amtliche Fassung]

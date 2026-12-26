@@ -2,7 +2,7 @@
 
 **Abkürzung:** IntFamRVG
 **Ausfertigungsdatum:** 2005-01-26
-**Stand:** Neugefasst durch Bek. v. 15.1.2024 I Nr. 19
+**Hinweis:** Neugefasst durch Bek. v. 15.1.2024 I Nr. 19
 
 ---
 
@@ -41,6 +41,8 @@ Im Sinne dieses Gesetzes sind „Titel“ Entscheidungen, Vereinbarungen und öf
 3. Artikel 6 des Haager Kindesentführungsübereinkommens,
 
 4. Artikel 2 des Europäischen Sorgerechtsübereinkommens
+
+ist das Bundesamt für Justiz. Dieses ist auch nationale Behörde nach Artikel 15 Satz 2 des Europäischen Adoptionsübereinkommens.
 
 (2) Die Verfahren der Zentralen Behörde und der nationalen Behörde gelten als Justizverwaltungsverfahren.
 
@@ -110,6 +112,8 @@ Das Familiengericht, in dessen Zuständigkeitsbereich sich die Person, gegen die
 
 4. Verfahren nach dem Europäischen Sorgerechtsübereinkommen.
 
+Besteht für Verfahren nach Satz 1 keine Zuständigkeit nach dieser Vorschrift, so ist dasjenige Familiengericht örtlich ausschließlich zuständig, in dessen Zuständigkeitsbereich zum Zeitpunkt der Einleitung des Verfahrens das Interesse an der Feststellung hervortritt oder das Bedürfnis der Fürsorge bekannt wird. Besteht für Verfahren nach Satz 1 keine Zuständigkeit nach Satz 1 oder Satz 2, ist das im Bezirk des Kammergerichts zur Entscheidung berufene Gericht örtlich ausschließlich zuständig.
+
 ### § 11 — Örtliche Zuständigkeit nach dem Haager Kindesentführungsübereinkommen
 
 Örtlich zuständig für Verfahren nach dem Haager Kindesentführungsübereinkommen ist das Familiengericht, in dessen Zuständigkeitsbereich
@@ -158,6 +162,8 @@ Das Familiengericht, in dessen Zuständigkeitsbereich sich die Person, gegen die
 
 5. die Zuständigkeit auf Ersuchen eines ausländischen Gerichts oder auf Antrag der Parteien nach Artikel 9 des Haager Kinderschutzübereinkommens oder auf Ersuchen eines ausländischen Gerichts nach Artikel 13 Absatz 2 der Verordnung (EU) 2019/1111 an das ausländische Gericht abzugeben,
 
+ist mit der sofortigen Beschwerde in entsprechender Anwendung der §§ 567 bis 572 der Zivilprozessordnung anfechtbar. Die Rechtsbeschwerde ist ausgeschlossen. Die in Satz 1 genannten Beschlüsse werden erst mit ihrer Rechtskraft wirksam. Hierauf ist in dem Beschluss hinzuweisen.
+
 (5) Im Übrigen sind Beschlüsse nach den Artikeln 8 und 9 des Haager Kinderschutzübereinkommens und nach den Artikeln 12 und 13 der Verordnung (EU) 2019/1111 unanfechtbar.
 
 (6) Parteien im Sinne dieser Vorschrift sowie der Artikel 8 und 9 des Haager Kinderschutzübereinkommens und des Artikels 12 der Verordnung (EU) 2019/1111 sind die in § 7 Absatz 1 und 2 Nummer 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit genannten Beteiligten. Die Vorschriften über die Hinzuziehung weiterer Beteiligter bleiben unberührt.
@@ -189,6 +195,8 @@ Das Gericht kann auf Antrag oder von Amts wegen einstweilige Anordnungen treffen
 1. in einem Mitgliedstaat der Europäischen Union oder
 
 2. in einem anderen Vertragsstaat eines auszuführenden Übereinkommens
+
+hierzu befugten Person bestätigt worden ist.
 
 ### § 17 — Zustellungsbevollmächtigter
 
@@ -231,6 +239,8 @@ Die Vollstreckbarerklärung eines Titels aus einem anderen Vertragsstaat des Eur
 Der Beschluss nach § 20 wird erst mit Rechtskraft wirksam. Hierauf ist in dem Beschluss hinzuweisen.
 
 ### § 23 — Vollstreckungsklausel
+
+(1) Auf Grund eines wirksamen Beschlusses nach § 20 Absatz 1 erteilt der Urkundsbeamte der Geschäftsstelle die Vollstreckungsklausel in folgender Form: „Vollstreckungsklausel nach § 23 des Internationalen Familienrechtsverfahrensgesetzes vom 26. Januar 2005 (BGBl. I S. 162). Gemäß dem Beschluss des ... (Bezeichnung des Gerichts und des Beschlusses) ist die Zwangsvollstreckung aus ... (Bezeichnung des Titels) zugunsten ... (Bezeichnung der berechtigten Person) gegen ... (Bezeichnung der verpflichteten Person) zulässig. Die zu vollstreckende Verpflichtung lautet: ... (Angabe der aus dem ausländischen Titel der verpflichteten Person obliegenden Verpflichtung in deutscher Sprache; aus dem Beschluss nach § 20 Absatz 1 zu übernehmen). “
 
 (2) Wird die Zwangsvollstreckung nur für einen oder mehrere der durch den ausländischen Titel zuerkannten oder in einem anderen ausländischen Titel niedergelegten Ansprüche oder nur für einen Teil des Gegenstands der Verpflichtung zugelassen, so ist die Vollstreckungsklausel als „Teil-Vollstreckungsklausel nach § 23 des Internationalen Familienrechtsverfahrensgesetzes vom 26. Januar 2005 (BGBl. I S. 162)“ zu bezeichnen.
 
@@ -340,6 +350,8 @@ Auf das Verfahren über einen gesonderten Feststellungsantrag nach Artikel 24 de
 
 2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
 
+entstanden sind.
+
 (2) Die Klage nach § 767 der Zivilprozessordnung ist bei dem Gericht zu erheben, das über den Antrag auf Erteilung der Vollstreckungsklausel entschieden hat.
 
 ## Abschnitt 6: Verfahren nach dem Haager Kindesentführungsübereinkommen
@@ -381,6 +393,8 @@ Kommt im Einzelfall die Rückgabe des Kindes nach dem Haager Kindesentführungs�
 2. das Kind seinen letzten gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes hatte,
 
 3. das Bedürfnis der Fürsorge bekannt wird.
+
+§ 12 gilt entsprechend.
 
 (2) Der Antrag ist zu begründen; die für die Widerrechtlichkeit geltend gemachten Gründe sind glaubhaft zu machen.
 
@@ -432,6 +446,8 @@ Abweichend von Artikel 26 Absatz 2 des Haager Kindesentführungsübereinkommens 
 
 2. die antragstellende Person die Verspätung genügend entschuldigt.
 
+Der Entschuldigungsgrund nach Satz 1 Nummer 2 ist auf Verlangen des Gerichts glaubhaft zu machen.
+
 ### § 44c — Entscheidung über die Versagung der Vollstreckung und Bekanntmachung der Entscheidung
 
 (1) Über den Antrag auf Versagung der Vollstreckung nach Artikel 59 der Verordnung (EU) 2019/1111 entscheidet das Gericht durch Beschluss. Der Beschluss ist zu begründen. Er kann ohne mündliche Verhandlung ergehen.
@@ -451,6 +467,8 @@ Abweichend von Artikel 26 Absatz 2 des Haager Kindesentführungsübereinkommens 
 4. einem Elternteil, der nicht am Verfahren beteiligt war, sowie
 
 5. dem Jugendamt.
+
+Eine Begründung soll dem Kind nicht mitgeteilt werden, wenn Nachteile für dessen Entwicklung, Erziehung oder Gesundheit zu befürchten sind.
 
 (5) In einem Verfahren, das die Versagung der Vollstreckung einer Unterbringung zum Gegenstand hat, ist der Beschluss auch dem Leiter der Einrichtung oder der Pflegefamilie bekannt zu machen, in der das Kind untergebracht werden soll.
 
@@ -490,11 +508,15 @@ Abweichend von Artikel 26 Absatz 2 des Haager Kindesentführungsübereinkommens 
 
 2. die Vollstreckung nach Artikel 56 Absatz 1, 2 oder 4 der Verordnung (EU) 2019/1111 ausgesetzt worden ist.
 
+In den Fällen des Satzes 1 Nummer 1 sind die bereits getroffenen Vollstreckungsmaßregeln aufzuheben. In den Fällen des Satzes 1 Nummer 2 bleiben die bereits getroffenen Vollstreckungsmaßregeln einstweilen bestehen, sofern nicht durch die Entscheidung über die Aussetzung der Vollstreckung auch die Aufhebung der bisherigen Vollstreckungsmaßregeln angeordnet ist.
+
 (2) Die Zwangsvollstreckung ist entsprechend § 775 Nummer 1 und 2 und § 776 der Zivilprozessordnung einzustellen oder zu beschränken, wenn Folgendes vorgelegt wird:
 
 1. im Fall einer nach Artikel 47 der Verordnung (EU) 2019/1111 bescheinigten Entscheidung eine Bescheinigung über die Aussetzung oder Einschränkung der Vollstreckbarkeit nach Artikel 49 Absatz 1 der Verordnung (EU) 2019/1111,
 
 2. im Fall eines nicht in Nummer 1 genannten Titels eine Entscheidung des Mitgliedstaates, in dem der Titel geschaffen wurde, über die Nichtvollstreckbarkeit oder über die Beschränkung der Vollstreckbarkeit.
+
+Im Fall des Satzes 1 Nummer 2 ist auf Verlangen des Vollstreckungsorgans eine Übersetzung der Entscheidung in die deutsche Sprache vorzulegen. Die Übersetzung ist von einer in einem der Mitgliedstaaten der Europäischen Union hierzu befugten Person zu erstellen.
 
 ### § 44h — Schadensersatz wegen ungerechtfertigter Vollstreckung aus Titeln über die Erstattung von Verfahrenskosten
 
@@ -557,6 +579,8 @@ Zuständig für die Erteilung der Zustimmung zu einer Unterbringung eines Kindes
 1. die in § 46 Absatz 1 Nummer 1 bis 3 bezeichneten Voraussetzungen vorliegen und
 
 2. kein Hindernis für die Anerkennung der beabsichtigten Unterbringung erkennbar ist.
+
+§ 46 Absatz 2 und 3 gilt entsprechend.
 
 (2) Örtlich zuständig ist das Familiengericht, in dessen Bezirk das Oberlandesgericht, in dessen Bezirk das Kind untergebracht werden soll, seinen Sitz hat. § 12 Absatz 2 und 3 gilt entsprechend.
 

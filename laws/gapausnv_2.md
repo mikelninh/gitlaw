@@ -31,6 +31,8 @@ Zur Erfüllung der Verpflichtung nach § 11 des GAP-Konditionalitäten-Gesetzes 
 
 2. für den Anbau von Zwischenfrüchten
 
+genutzt werden. In allen Fällen des Satzes 1 dürfen Pflanzenschutzmittel nicht angewendet werden. In den Fällen des Satzes 1 Nummer 2 muss der nach guter fachlicher Praxis etablierte Bestand bis mindestens 31. Dezember des Antragsjahres auf der Fläche vorhanden sein.
+
 ### § 3 — Berücksichtigung bei Öko-Regelungen
 
 Flächen, die von einem Betriebsinhaber zur Erfüllung der in § 2 Satz 1 Nummer 1 genannten Verpflichtung herangezogen werden und die Voraussetzungen hierfür erfüllen, sind für das Antragsjahr 2024 nicht nach Anlage 5 Nummer 2.1 der GAP-Direktzahlungen-Verordnung begünstigungsfähig für die Öko-Regelung nach § 20 Absatz 1 Nummer 2 des GAP-Direktzahlungen-Gesetzes. Für diese Flächen gelten für die Anwendung von Anlage 5 Nummer 2 der GAP-Direktzahlungen-Verordnung für das Antragsjahr 2024 die Bestimmungen für brachliegendes Ackerland.

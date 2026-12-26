@@ -10,9 +10,7 @@
 
 Auf Grund des § 14a Abs. 6 und des § 14b Abs. 5 des Arbeitsplatzschutzgesetzes in der Fassung der Bekanntmachung vom 14. April 1980 (BGBl. I S. 425) verordnet die Bundesregierung mit Zustimmung des Bundesrates:
 
-## Erster Abschnitt: Bestimmung der Einrichtungen
-der betrieblichen und überbetrieblichen Alters- und
-Hinterbliebenenversorgung außerhalb des öffentlichen Dienstes
+## Erster Abschnitt: Bestimmung der Einrichtungen der betrieblichen und überbetrieblichen Alters- und Hinterbliebenenversorgung außerhalb des öffentlichen Dienstes
 
 ### § 1
 
@@ -24,9 +22,7 @@ Als betriebliche oder überbetriebliche Alters- und Hinterbliebenenversorgung im
 
 3. die Versicherung in öffentlich-rechtlichen Versicherungs- oder Versorgungseinrichtungen einer Berufsgruppe.
 
-## Zweiter Abschnitt: Erstattungsverfahren für
-Arbeitgeber des öffentlichen Dienstes und außerhalb des
-öffentlichen Dienstes sowie für Wehrpflichtige
+## Zweiter Abschnitt: Erstattungsverfahren für Arbeitgeber des öffentlichen Dienstes und außerhalb des öffentlichen Dienstes sowie für Wehrpflichtige
 
 ### § 2 — Für die Erstattung zuständige Stellen
 

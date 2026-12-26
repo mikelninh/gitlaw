@@ -3,6 +3,7 @@
 **Abkürzung:** eIDKG
 **Ausfertigungsdatum:** 2019-06-21
 **Stand:** Zuletzt geändert durch Art. 6 G v. 23.10.2024 I Nr. 322
+**Hinweis:** Mittelbare Änderung gem. Art. 2 G v. 23.10.2024 I Nr. 322 ist berücksichtigt
 
 ---
 
@@ -58,6 +59,8 @@
 
 3. den Sperrlistenbetreiber
 
+und macht deren Namen im Bundesanzeiger bekannt.
+
 ### § 4 — Kartenmuster; Seriennummer; Chip
 
 (1) Die eID-Karte wird nach einem einheitlichen Muster ausgestellt.
@@ -90,6 +93,8 @@
 
 9. letzter Tag der Gültigkeitsdauer.
 
+Zur Einrichtung eines elektronischen Identitätsnachweises nach § 8a Absatz 1 Satz 1 dürfen auf einem elektronischen Speicher- und Verarbeitungsmedium in einem mobilen Endgerät die Daten nach Satz 1 gespeichert werden.
+
 (5) Die gespeicherten Daten sind gegen unbefugtes Verändern, Löschen und Auslesen zu sichern.
 
 ### § 5 — Gültigkeitsdauer
@@ -107,6 +112,8 @@
 1. in Deutschland die von den Ländern bestimmten Behörden,
 
 2. im Ausland das Auswärtige Amt mit den von ihm bestimmten Auslandsvertretungen
+
+(eID-Karte-Behörden).
 
 (2) Für die Einziehung und Sicherstellung der eID-Karte sind neben den eID-Karte-Behörden auch die zur Identitätsfeststellung berechtigten Behörden (§ 2 Absatz 2 des Personalausweisgesetzes) zuständig.
 
@@ -138,6 +145,8 @@
 
 2. mindestens 13 Jahre alt ist.
 
+Jugendliche, die mindestens 13 Jahre alt sind, dürfen Verfahrenshandlungen nach diesem Gesetz vornehmen.
+
 (2) In dem Antrag sind alle Tatsachen anzugeben, die zur Feststellung der antragstellenden Person notwendig sind. Die Angaben zu dem Doktorgrad und zu den Ordens- und Künstlernamen sind freigestellt. Die antragstellende Person hat die erforderlichen Nachweise zu erbringen und sich unter Vorlage eines anerkannten und gültigen ausländischen Passes oder Personalausweises vor der ausgebenden Stelle persönlich zu identifizieren.
 
 (3) Bestehen Zweifel über die Identität der antragstellenden Person, so ist die Ausstellung einer eID-Karte abzulehnen.
@@ -165,6 +174,8 @@
 3. der Ungültigkeit einer nicht im Besitz der Behörde befindlichen eID-Karte nach § 21.
 
 (2) Der Karteninhaber kann durch Mitteilung des Sperrkennworts an den Sperrlistenbetreiber eine sofortige Sperrung des elektronischen Identitätsnachweises veranlassen. Davon unberührt bleibt die Pflicht, den Verlust oder das Abhandenkommen der eID-Karte nach § 20 Absatz 1 Nummer 3 der eID-Karte-Behörde anzuzeigen.
+
+(3) Der Sperrlistenbetreiber stellt den eID-Karte-Behörden für die Fälle nach Absatz 1 und den Karteninhabern für die Fälle nach Absatz 2 einen Sperrdienst über jederzeit öffentlich erreichbare Kommunikationsverbindungen zur Verfügung. § 10 Absatz 4 des Personalausweisgesetzes gilt entsprechend.
 
 (4) Teilt nach erfolgter Sperrung nach Absatz 1 der Karteninhaber das Wiederauffinden seiner eID-Karte unter den Voraussetzungen des § 8 Absatz 2 Satz 3 mit oder bittet er nach einer Sperrung nach Absatz 2 unter den Voraussetzungen des § 8 Absatz 2 Satz 3 um Entsperrung, so ersucht die eID-Karte-Behörde den Sperrlistenbetreiber um Löschung des Sperreintrags zu dieser eID-Karte.
 
@@ -197,6 +208,8 @@ Für die Form und das Verfahren der Datenerfassung, -prüfung und -übermittlung
 1. aus dem Chip der eID-Karte oder
 
 2. aus einem elektronischen Speicher- und Verarbeitungsmedium in einem mobilen Endgerät.
+
+Für die Einzelheiten der Datenübermittlung gilt § 18 Absatz 2 Satz 2, Absatz 3, 4 und 5 des Personalausweisgesetzes entsprechend.
 
 (4) eID-Karte-Behörden dürfen im Rahmen der Änderung der Anschrift auf dem elektronischen Speicher- und Verarbeitungsmedium nach einer elektronischen Anmeldung gemäß § 23a des Bundesmeldegesetzes einen elektronischen Identitätsnachweis durchführen und hierzu ein hoheitliches Berechtigungszertifikat verwenden.
 
@@ -372,13 +385,23 @@ Das Bundesministerium des Innern und für Heimat wird ermächtigt, im Benehmen m
 
 8a. die Einzelheiten zur Einrichtung und zur Nutzung des elektronischen Identitätsnachweises mit einem mobilen Endgerät, sowie zu den technischen Anforderungen an mobile Endgeräte nach § 2 Absatz 11 zu regeln,
 
-9. die Einzelheiten a)der Geheimnummer, einschließlich des Verfahrens des Neusetzens der Geheimnummer durch den Kartenhersteller nach elektronisch gestelltem Antrag,b)der Sperrung und Entsperrung sowiec)der Speicherung und Löschung der Sperrmerkmale und des Sperrkennworts festzulegen, der Geheimnummer, einschließlich des Verfahrens des Neusetzens der Geheimnummer durch den Kartenhersteller nach elektronisch gestelltem Antrag, der Sperrung und Entsperrung sowie der Speicherung und Löschung der Sperrmerkmale und des Sperrkennworts
+9. die Einzelheiten
+
+a) der Geheimnummer, einschließlich des Verfahrens des Neusetzens der Geheimnummer durch den Kartenhersteller nach elektronisch gestelltem Antrag,
+
+b) der Sperrung und Entsperrung sowie
+
+c) der Speicherung und Löschung der Sperrmerkmale und des Sperrkennworts
+
+festzulegen,
 
 10. die sicherheitstechnischen Rahmenbedingungen festzulegen, die vorliegen müssen, damit öffentliche und private Stellen ein Benutzerkonto nach § 14 in Verbindung mit § 19 Absatz 5 des Personalausweisgesetzes anlegen und betreiben dürfen,
 
 11. die Einzelheiten der Vergabe der Berechtigungen und der Berechtigungszertifikate festzulegen,
 
 12. die Einzelheiten zur Durchführung von automatisierten Mitteilungen oder automatisierten Abrufen nach § 19a sowie zur Form und zum Inhalt der zu übermittelnden Daten festzulegen.
+
+In einer Rechtsverordnung nach Satz 1 Nummer 8a sind Regelungen zu Maßnahmen gegen eine missbräuchliche Verwendung bei der Einrichtung eines elektronischen Identitätsnachweises mit einem mobilen Endgerät vorzusehen.
 
 ### § 26 — Übergangsvorschrift
 

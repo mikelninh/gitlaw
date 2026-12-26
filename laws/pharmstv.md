@@ -2,7 +2,8 @@
 
 **Abkürzung:** PharmStV
 **Ausfertigungsdatum:** 1977-08-03
-**Stand:** Neugefasst durch Bek. v. 8.7.2009 I 1768;
+**Stand:** geändert durch Art. 1 V v. 2.1.2023 I Nr. 3
+**Hinweis:** Neugefasst durch Bek. v. 8.7.2009 I 1768;
 
 ---
 
@@ -40,6 +41,8 @@ Nach § 58 Abs. 1 Nr. 18, Abs. 4 bis 6 des Lebensmittel- und Futtermittelgesetzb
 
 4. entgegen § 3 Abs. 2 dort genannte Stoffe in den Verkehr bringt.
 
+Wer eine in Satz 1 bezeichnete Handlung fahrlässig begeht, ist nach § 58 Abs. 6 des Lebensmittel- und Futtermittelgesetzbuches strafbar.
+
 ### § 6
 
 Unberührt bleiben futtermittelrechtliche Vorschriften, nach denen Stoffe als Futtermittel oder als Zusatzstoffe zu Futtermitteln in den Verkehr gebracht oder verwendet werden dürfen.
@@ -54,12 +57,39 @@ Unberührt bleiben futtermittelrechtliche Vorschriften, nach denen Stoffe als Fu
 
 ### Anlage 1 — (zu den §§ 1, 3 und 4)
 
-*) Amtlicher Hinweis: Stoff im Sinne des § 41 Abs. 3 Satz 1 Nr. 2 LFGB.
+(Fundstelle des Originaltextes: BGBl. I 2005, 732; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Lfd. Nr. | Stoffe (allein oder als Bestandteil von Zubereitungen) | Tiere | Anwendungsgebiete, für die die Anwendung ausgeschlossen ist |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 1 | Stoffe mit antimikrobieller Wirkung wie Antibiotika und Sulfonamide sowie sonstige Stoffe mit konservierender oder antioxydierender Wirkung | alle Tiere, die der Lebensmittelgewinnung dienen | Beeinflussung der Haltbarkeit der von ihnen gewonnenen Lebensmittel |
+| 2 | Papain und andere Stoffe mit proteolytischer Wirkung (Zartmacher) | alle Tiere, die der Lebensmittelgewinnung dienen | Beeinflussung der Beschaffenheit der von ihnen gewonnenen Lebensmittel |
+| 3 *) | Thyreostatika | alle Tiere, die der Lebensmittelgewinnung dienen | alle Anwendungsgebiete |
+| 4 *) | Stilbene, Stilbenderivate, ihre Salze und Ester | alle Tiere, die der Lebensmittelgewinnung dienen | alle Anwendungsgebiete |
+| 5 *) | 17β-Östradiol oder seine esterartigen Derivate | alle Tiere, die der Lebensmittelgewinnung dienen | alle Anwendungsgebiete |
+| *) Amtlicher Hinweis: Stoff im Sinne des § 41 Abs. 3 Satz 1 Nr. 2 LFGB. |  |  |  |
 
 ### Anlage 2 — (zu den §§ 2 und 3)
 
-*) Amtlicher Hinweis: Stoff im Sinne des § 41 Abs. 3 Satz 1 Nr. 2 LFGB.
+(Fundstelle des Originaltextes: BGBl. I 2005, 732; bzgl. der einzelnen Änderungen vgl. Fußnoten)
+
+| Lfd. Nr. | Stoffe (allein oder als Bestandteil von Zubereitungen) | Tiere | Anwendungsgebiete, für die die Anwendung möglich ist | Bedingungen |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 |
+| 1 *) | (weggefallen) |  |  |  |
+| 2 *) | Beta-Agonisten mit anaboler Wirkung | Rinder | Induktion der Tokolyse | Verabreichung nur als Injektion durch einen Tierarzt |
+| 3 *) | Beta-Agonisten mit anaboler Wirkung | Equiden | Induktion der Tokolyse; Behandlung von Atemstörungen; Hufrollenerkrankung; Hufrehe | im Falle der Induktion der Tokolyse Verabreichung nur durch einen Tierarzt |
+| *) Amtlicher Hinweis: Stoff im Sinne des § 41 Abs. 3 Satz 1 Nr. 2 LFGB. |  |  |  |  |
 
 ### Anlage 3 — (zu den §§ 2 und 3 Abs. 1)
 
-*) Amtlicher Hinweis: Stoff im Sinne des § 41 Abs. 3 Satz 1 Nr. 2 LFGB.
+(Fundstelle des Originaltextes: BGBl. I 2005, 733; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Lfd. Nr. | Stoffe (allein oder als Bestandteil von Zubereitungen) | Tiere | Anwendungsgebiete, für die die Anwendung möglich ist | Bedingungen |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 |
+| 1 *) | Stoffe mit östrogener Wirkung (ausgenommen 17-ß-Östradiol und seine esterartigen Derivate) und Stoffe mit androgener oder gestagener Wirkung (einschließlich Stoffe der lfd. Nrn. 2 und 4) | alle Tiere, die der Lebensmittelgewinnung dienen, außer Masttiere | Brunstsynchronisation; Vorbereitung von Spender- oder Empfängertieren für Embryotransfer | Verabreichung an eindeutig identifizierte Nutztiere |
+| 2 *) | Testosteron, Progesteron oder Derivate dieser Stoffe, die nach der Resorption an der Verabreichungsstelle leicht wieder in die Ausgangsverbindung zurückgeführt werden | alle Tiere, die der Lebensmittelgewinnung dienen, außer Masttiere | Fruchtbarkeitsstörung bei Einzeltieren; Abbruch einer unerwünschten Trächtigkeit | nur als Injektion oder im Falle der Behandlung von Funktionsstörungen der Eierstöcke auch als Vaginalspiralen; Verabreichung nur durch einen Tierarzt an eindeutig identifizierte Nutztiere |
+| 3 *) | Stoffe mit androgener Wirkung | Fische (außer Masttiere) | sexuelle Inversion während der ersten drei Lebensmonate |  |
+| 4 *) | Allyltrenbolon (Altrenogest) | Equiden (außer Masttiere) | Fruchtbarkeitsstörungen bei Einzeltieren | nur orale Anwendung |
+| *) Amtlicher Hinweis: Stoff im Sinne des § 41 Abs. 3 Satz 1 Nr. 2 LFGB. |  |  |  |  |

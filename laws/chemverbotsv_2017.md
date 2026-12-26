@@ -2,7 +2,8 @@
 
 **Abkürzung:** ChemVerbotsV 2017
 **Ausfertigungsdatum:** 2017-01-20
-**Stand:** Zuletzt geändert durch Art. 2 V v. 13.2.2024 I Nr. 43
+**Stand:** Zuletzt geändert durch Art. 2 V v. 21.4.2026 I Nr. 108
+**Hinweis:** Ersetzt V 8053-6-20 v. 14.10.1993 I 1720 (ChemVerbotsV)
 
 ---
 
@@ -22,7 +23,11 @@ Im Sinne dieser Verordnung ist
 
 1. Abgabe: die Übergabe oder der Versand an den Erwerber oder die Empfangsperson,
 
-2. gewerbsmäßige Abgabe: eine Abgabe, die a)im Rahmen einer wirtschaftlichen Unternehmung erfolgt oderb)mit der Absicht zur Gewinnerzielung im Rahmen einer nicht nur im Einzelfall durchgeführten Tätigkeit erfolgt, im Rahmen einer wirtschaftlichen Unternehmung erfolgt oder mit der Absicht zur Gewinnerzielung im Rahmen einer nicht nur im Einzelfall durchgeführten Tätigkeit erfolgt,
+2. gewerbsmäßige Abgabe: eine Abgabe, die
+
+a) im Rahmen einer wirtschaftlichen Unternehmung erfolgt oder
+
+b) mit der Absicht zur Gewinnerzielung im Rahmen einer nicht nur im Einzelfall durchgeführten Tätigkeit erfolgt,
 
 3. abgebende Person: eine natürliche Person, die eine Abgabe durchführt,
 
@@ -33,6 +38,8 @@ Im Sinne dieser Verordnung ist
 ## Abschnitt 2: Verbote und Beschränkungen
 
 ### § 3 — Verbote und Beschränkungen des Inverkehrbringens
+
+(1) Beschränkungen des Inverkehrbringens bestimmter Stoffe, Gemische und Erzeugnisse ergeben sich insbesondere aus Artikel 67 in Verbindung mit Anhang XVII der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Chemikalienagentur, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission (ABl. L 396 vom 30.12.2006, S. 1, L 136 vom 29.5.2007, S. 3, L 141 vom 31.5.2008, S. 22, L 36 vom 5.2.2009, S. 84) in ihrer jeweils geltenden Fassung.
 
 (2) Darüber hinaus ist das Inverkehrbringen von Stoffen und Gemischen, die in Anlage 1 Spalte 1 bezeichnet sind, sowie von Stoffen, Gemischen und Erzeugnissen, die diese freisetzen können oder enthalten, in dem in Anlage 1 Spalte 2 genannten Umfang nach Maßgabe der in Anlage 1 Spalte 3 aufgeführten Ausnahmen verboten.
 
@@ -50,11 +57,9 @@ Im Sinne dieser Verordnung ist
 
 (1) Die Beschränkungen nach Artikel 67 in Verbindung mit Anhang XVII Eintrag 6 der Verordnung (EG) Nr. 1907/2006 gelten nicht für das Inverkehrbringen
 
-1. chrysotilhaltiger Diaphragmen einschließlich der zu ihrer Herstellung benötigten chrysotilhaltigen Rohstoffe zum Zweck einer nach § 17 Absatz 1 der Gefahrstoffverordnung zulässigen Verwendung in bestehenden Anlagen zur Chloralkalielektrolyse,
+1. von Verkehrsmitteln, die vor dem 31. Dezember 1994 hergestellt worden sind und die aufgrund ihres Originalherstellungsprozesses die in Anhang XVII Eintrag 6 Spalte 1 der Verordnung (EG) Nr. 1907/2006 bezeichneten Asbestfasern enthalten, und
 
-2. von Verkehrsmitteln, die vor dem 31. Dezember 1994 hergestellt worden sind und die aufgrund ihres Originalherstellungsprozesses die in Anhang XVII Eintrag 6 Spalte 1 der Verordnung (EG) Nr. 1907/2006 bezeichneten Asbestfasern enthalten, und
-
-3. von kulturhistorischen Gegenständen, die vor dem 31. Dezember 1994 hergestellt worden sind, für Sammlungs- oder Ausstellungszwecke.
+2. von kulturhistorischen Gegenständen, die vor dem 31. Dezember 1994 hergestellt worden sind, für Sammlungs- oder Ausstellungszwecke.
 
 (2) Das Verbot des Inverkehrbringens nach Artikel 67 in Verbindung mit Anhang XVII Eintrag 16 und 17 der Verordnung (EG) Nr. 1907/2006 gilt nicht für die dort genannten Bleiverbindungen in oder für Farben, die zur Erhaltung oder originalgetreuen Wiederherstellung von Kunstwerken und historischen Bestandteilen oder von Einrichtungen denkmalgeschützter Gebäude bestimmt sind, wenn die Verwendung von Ersatzstoffen nicht möglich ist.
 
@@ -78,7 +83,11 @@ Im Sinne dieser Verordnung ist
 
 4. Heizöl gemäß § 10 der Verordnung über die Beschaffenheit und die Auszeichnung der Qualitäten von Kraft- und Brennstoffen in der jeweils geltenden Fassung,
 
-5. folgenden Stoffen und Gemischen, soweit sie nach der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1, L 16 vom 20.1.2011, S. 1, L 94 vom 10.4.2015, S. 9) in ihrer jeweils geltenden Fassung mit den Gefahrenpiktogrammen GHS02 (Flamme) oder GHS03 (Flamme über einem Kreis) zu kennzeichnen sind und ausschließlich aus diesem Grund der Anlage 2 unterfallen: a)Gase der Klasse 2 nach Anlage A Unterabschnitt 2.2.2.1 des Europäischen Übereinkommens vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) in der Fassung der Bekanntmachung vom 17. April 2015 (BGBl. 2015 II S. 504),b)Klebstoffe, Härter, Mehrkomponentenkleber oder Mehrkomponenten-Reparaturspachtel, Gase der Klasse 2 nach Anlage A Unterabschnitt 2.2.2.1 des Europäischen Übereinkommens vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) in der Fassung der Bekanntmachung vom 17. April 2015 (BGBl. 2015 II S. 504), Klebstoffe, Härter, Mehrkomponentenkleber oder Mehrkomponenten-Reparaturspachtel,
+5. folgenden Stoffen und Gemischen, soweit sie nach der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1, L 16 vom 20.1.2011, S. 1, L 94 vom 10.4.2015, S. 9) in ihrer jeweils geltenden Fassung mit den Gefahrenpiktogrammen GHS02 (Flamme) oder GHS03 (Flamme über einem Kreis) zu kennzeichnen sind und ausschließlich aus diesem Grund der Anlage 2 unterfallen:
+
+a) Gase der Klasse 2 nach Anlage A Unterabschnitt 2.2.2.1 des Europäischen Übereinkommens vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) in der Fassung der Bekanntmachung vom 17. April 2015 (BGBl. 2015 II S. 504),
+
+b) Klebstoffe, Härter, Mehrkomponentenkleber oder Mehrkomponenten-Reparaturspachtel,
 
 6. Mineralien für Sammlerzwecke,
 
@@ -138,11 +147,19 @@ Im Sinne dieser Verordnung ist
 
 3. von einer Person, die die Anforderungen nach § 6 Absatz 2 erfüllt, über die wesentlichen Eigenschaften der abzugebenden Stoffe und Gemische, über die mit ihrer Verwendung verbundenen Gefahren und über die einschlägigen Vorschriften belehrt worden ist.
 
+Die Belehrung muss jährlich wiederholt werden und ist jeweils schriftlich zu bestätigen.
+
 (3) Die Abgabe darf nur durchgeführt werden, wenn
 
 1. der abgebenden Person bekannt ist oder sie sich vom Erwerber hat bestätigen oder durch Vorlage entsprechender Unterlagen nachweisen lassen, dass dieser die Stoffe oder Gemische in erlaubter Weise verwenden oder weiterveräußern will und die rechtlichen Voraussetzungen hierfür erfüllt, und keine Anhaltspunkte für eine unerlaubte Verwendung oder Weiterveräußerung vorliegen,
 
-2. die abgebende Person den Erwerber unterrichtet hat über a)die mit dem Verwenden des Stoffes oder des Gemisches verbundenen Gefahren,b)die notwendigen Vorsichtsmaßnahmen beim bestimmungsgemäßen Gebrauch und für den Fall des unvorhergesehenen Verschüttens oder Freisetzens sowiec)die ordnungsgemäße Entsorgung und die mit dem Verwenden des Stoffes oder des Gemisches verbundenen Gefahren, die notwendigen Vorsichtsmaßnahmen beim bestimmungsgemäßen Gebrauch und für den Fall des unvorhergesehenen Verschüttens oder Freisetzens sowie die ordnungsgemäße Entsorgung und
+2. die abgebende Person den Erwerber unterrichtet hat über
+
+a) die mit dem Verwenden des Stoffes oder des Gemisches verbundenen Gefahren,
+
+b) die notwendigen Vorsichtsmaßnahmen beim bestimmungsgemäßen Gebrauch und für den Fall des unvorhergesehenen Verschüttens oder Freisetzens sowie
+
+c) die ordnungsgemäße Entsorgung und
 
 3. im Fall der Abgabe an eine natürliche Person diese mindestens 18 Jahre alt ist.
 
@@ -158,7 +175,21 @@ Im Sinne dieser Verordnung ist
 
 1. die Identität des Erwerbers, im Falle der Entgegennahme durch eine Empfangsperson die Identität der Empfangsperson und das Vorhandensein der Auftragsbestätigung, aus der der Verwendungszweck und die Identität des Erwerbers hervorgehen, festzustellen,
 
-2. in dem Abgabebuch für jede Abgabe zu dokumentieren: a)die Art und Menge der abgegebenen Stoffe oder Gemische,b)das Datum der Abgabe,c)den Verwendungszweck,d)den Namen der abgebenden Person,e)den Namen und die Anschrift des Erwerbers,f)im Fall der Entgegennahme durch eine Empfangsperson zusätzlich den Namen und die Anschrift der Empfangsperson undg)im Fall der Abgabe an öffentliche Forschungs-, Untersuchungs- oder Lehranstalten zusätzlich die Angabe, ob die Abgabe zu Forschungs-, Analyse- oder Lehrzwecken erfolgt, und die Art und Menge der abgegebenen Stoffe oder Gemische, das Datum der Abgabe, den Verwendungszweck, den Namen der abgebenden Person, den Namen und die Anschrift des Erwerbers, im Fall der Entgegennahme durch eine Empfangsperson zusätzlich den Namen und die Anschrift der Empfangsperson und im Fall der Abgabe an öffentliche Forschungs-, Untersuchungs- oder Lehranstalten zusätzlich die Angabe, ob die Abgabe zu Forschungs-, Analyse- oder Lehrzwecken erfolgt, und
+2. in dem Abgabebuch für jede Abgabe zu dokumentieren:
+
+a) die Art und Menge der abgegebenen Stoffe oder Gemische,
+
+b) das Datum der Abgabe,
+
+c) den Verwendungszweck,
+
+d) den Namen der abgebenden Person,
+
+e) den Namen und die Anschrift des Erwerbers,
+
+f) im Fall der Entgegennahme durch eine Empfangsperson zusätzlich den Namen und die Anschrift der Empfangsperson und
+
+g) im Fall der Abgabe an öffentliche Forschungs-, Untersuchungs- oder Lehranstalten zusätzlich die Angabe, ob die Abgabe zu Forschungs-, Analyse- oder Lehrzwecken erfolgt, und
 
 3. dafür zu sorgen, dass der Erwerber oder die Empfangsperson den Empfang des Stoffes oder Gemisches im Abgabebuch oder auf einem gesonderten Empfangsschein durch Unterschrift oder durch eine handschriftliche elektronische Unterschrift bestätigt.
 
@@ -254,20 +285,28 @@ Im Sinne dieser Verordnung ist
 
 (4) § 11 Absatz 1 Nummer 2 ist erst ab dem 1. Juni 2019 anzuwenden.
 
-### Anlage 1 — (zu § 3)
+### Anlage 1 — (zu § 3) Inverkehrbringensverbote
 
-1. a)2,3,7,8-Tetrachlor- dibenzo-p-dioxinb)1,2,3,7,8-Pentachlor- dibenzo-p-dioxinc)2,3,7,8-Tetrachlor- dibenzofurand)2,3,4,7,8-Pentachlor- dibenzofuran 2,3,7,8-Tetrachlor- dibenzo-p-dioxin 1,2,3,7,8-Pentachlor- dibenzo-p-dioxin 2,3,7,8-Tetrachlor- dibenzofuran 2,3,4,7,8-Pentachlor- dibenzofuran
+(Fundstelle: BGBl. I 2017, 99 - 101)
 
-2. a)1,2,3,4,7,8-Hexachlor- dibenzo-p-dioxinb)1,2,3,7,8,9-Hexachlor- dibenzo-p-dioxinc)1,2,3,6,7,8-Hexachlor- dibenzo-p-dioxind)1,2,3,7,8-Pentachlor- dibenzofurane)1,2,3,4,7,8-Hexachlor- dibenzofuranf)1,2,3,7,8,9-Hexachlor- dibenzofurang)1,2,3,6,7,8-Hexachlor- dibenzofuranh)2,3,4,6,7,8-Hexachlor- dibenzofuran 1,2,3,4,7,8-Hexachlor- dibenzo-p-dioxin 1,2,3,7,8,9-Hexachlor- dibenzo-p-dioxin 1,2,3,6,7,8-Hexachlor- dibenzo-p-dioxin 1,2,3,7,8-Pentachlor- dibenzofuran 1,2,3,4,7,8-Hexachlor- dibenzofuran 1,2,3,7,8,9-Hexachlor- dibenzofuran 1,2,3,6,7,8-Hexachlor- dibenzofuran 2,3,4,6,7,8-Hexachlor- dibenzofuran
+| Spalte 1 | Spalte 2 | Spalte 3 |
+| --- | --- | --- |
+| Stoffe/Gemische | Verbote | Ausnahmen |
+| Eintrag 1 |  |  |
+| Dioxine und Furane 1. a) 2,3,7,8-Tetrachlor- dibenzo-p-dioxin b) 1,2,3,7,8-Pentachlor- dibenzo-p-dioxin c) 2,3,7,8-Tetrachlor- dibenzofuran d) 2,3,4,7,8-Pentachlor- dibenzofuran 2. a) 1,2,3,4,7,8-Hexachlor- dibenzo-p-dioxin b) 1,2,3,7,8,9-Hexachlor- dibenzo-p-dioxin c) 1,2,3,6,7,8-Hexachlor- dibenzo-p-dioxin d) 1,2,3,7,8-Pentachlor- dibenzofuran e) 1,2,3,4,7,8-Hexachlor- dibenzofuran f) 1,2,3,7,8,9-Hexachlor- dibenzofuran g) 1,2,3,6,7,8-Hexachlor- dibenzofuran h) 2,3,4,6,7,8-Hexachlor- dibenzofuran 3. a) 1,2,3,4,6,7,8-Hepta- chlordibenzo-p-dioxin b) 1,2,3,4,6,7,8,9-Octa- chlordibenzo-p-dioxin c) 1,2,3,4,6,7,8-Hepta- chlordibenzofuran d) 1,2,3,4,7,8,9-Hepta- chlordibenzofuran e) 1,2,3,4,6,7,8,9-Octa- chlordibenzofuran 4. a) 2,3,7,8-Tetrabrom- dibenzo-p-dioxin b) 1,2,3,7,8-Penta- bromdibenzo-p-dioxin c) 2,3,7,8-Tetrabrom- dibenzofuran d) 2,3,4,7,8-Penta- bromdibenzofuran 5. a) 1,2,3,4,7,8-Hexa- bromdibenzo-p-dioxin b) 1,2,3,7,8,9-Hexa- bromdibenzo-p-dioxin c) 1,2,3,6,7,8-Hexa- bromdibenzo-p-dioxin d) 1,2,3,7,8-Penta- bromdibenzofuran | Stoffe, Gemische und Erzeugnisse dürfen nicht in den Verkehr gebracht werden, wenn die Summe der Gehalte 1. der in Spalte 1 Nummer 1 genannten chemischen Verbindungen den Wert von 1 µg/kg, 2. der in Spalte 1 Nummer 1 und 2 genannten chemischen Verbindungen den Wert von 5 µg/kg, 3. der in Spalte 1 Nummer 1, 2 und 3 genannten chemischen Verbindungen den Wert von 100 µg/kg, 4. der in Spalte 1 Nummer 4 genannten chemischen Verbindungen den Wert von 1 µg/kg oder 5. der in Spalte 1 Nummer 4 und 5 genannten chemischen Verbindungen den Wert von 5 µg/kg überschreitet. Die in Satz 1 Nummer 2, 3 und 5 genannten Grenzwerte gelten nur dann als eingehalten, wenn auch der in den jeweils vorhergehenden Nummern festgesetzte Grenzwert für die dort genannten Kongenerengruppen nicht überschritten wird. | Das Verbot nach Spalte 2 gilt nicht für 1. die in § 2 Absatz 1 Nummer 4 und 5 des Chemikaliengesetzes genannten Stoffe, Gemische und Erzeugnisse, 2. nach § 12 des Pflanzenschutz- gesetzes zulassungsbedürftige Pflanzenschutzmittel, 3. Stoffe oder Gemische, die zur Gewinnung von Nichteisenmetallen oder deren anorganischen Verbindungen durch Einsatz in nach dem Bundes-Immissionsschutzgesetz genehmigungsbedürftigen Anlagen in den Verkehr gebracht werden, und für Stoffe, die dazu bestimmt sind, durch einen chemischen Prozess umgewandelt zu werden (Zwischenprodukte), 4. zu verwertende Abfälle, die zur Erfüllung der Pflichten nach § 5 Absatz 1 Nummer 3 des Bundes-Immissionsschutzgesetzes in den Verkehr gebracht werden, 5. das Inverkehrbringen zum Zweck der Rückgabe aufgrund einer Verordnung nach § 25 Absatz 1 Nummer 1 bis 3 des Kreislaufwirtschaftsgesetzes oder aufgrund einer freiwilligen Rücknahmeverpflichtung nach § 26 des Kreislaufwirtschaftsgesetzes sowie 6. Stoffe, Gemische und Erzeug- nisse, die vor dem 16. Juli 1994 hergestellt worden sind, sofern sie die Grenzwerte des bis zu diesem Zeitpunkt geltenden früheren Rechts nicht überschreiten. |
+| Eintrag 2 |  |  |
+| Biopersistente Fasern: Künstliche Mineralfasern, die aus ungerichteten glasigen (Silikat-) Fasern mit einem Massengehalt von über 18 % an Oxiden von Natrium, Kalium, Calcium, Magnesium und Barium bestehen | Stoffe nach Spalte 1 sowie Gemische und Erzeugnisse, die diese Stoffe mit einem Massengehalt von insgesamt mehr als 0,1 % enthalten, dürfen nicht zu Zwecken der Wärme- und Schalldämmung, für den Brandschutz sowie für technische Dämmung im Hochbau in den Verkehr gebracht werden. | Das Verbot nach Spalte 2 gilt nicht 1. für künstliche Mineralfasern, wenn a) ein geeigneter Intraperitoneal- test keine Anzeichen von übermäßiger Karzinogenität ergeben hat, oder b) die Halbwertzeit nach intra- trachealer Instillation von 2 Milligramm einer Fasersuspension für Fasern mit einer Länge von mehr als 5 Mikrometer, einem Durchmesser von weniger als 3 Mikrometer und einem Länge-zu-Durchmesser- Verhältnis von größer als 3 zu 1 (WHO-Fasern) höchstens 40 Tage beträgt, sowie 2. für Glasfasern, die für Hoch- temperaturanwendungen bestimmt sind, die a) eine Klassifikationstemperatur von 1 000 Grad Celsius bis zu 1 200 Grad Celsius erfordern und eine Halbwertzeit nach intratrachealer Instillation von höchstens 65 Tagen besitzen oder b) eine Klassifikationstemperatur von über 1 200 Grad Celsius erfordern und eine Halbwertzeit nach intratrachealer Instillation von höchstens 100 Tagen besitzen. |
 
-3. a)1,2,3,4,6,7,8-Hepta-chlordibenzo-p-dioxinb)1,2,3,4,6,7,8,9-Octa-chlordibenzo-p-dioxinc)1,2,3,4,6,7,8-Hepta-chlordibenzofurand)1,2,3,4,7,8,9-Hepta-chlordibenzofurane)1,2,3,4,6,7,8,9-Octa-chlordibenzofuran 1,2,3,4,6,7,8-Hepta-chlordibenzo-p-dioxin 1,2,3,4,6,7,8,9-Octa-chlordibenzo-p-dioxin 1,2,3,4,6,7,8-Hepta-chlordibenzofuran 1,2,3,4,7,8,9-Hepta-chlordibenzofuran 1,2,3,4,6,7,8,9-Octa-chlordibenzofuran
+### Anlage 2 — (zu §§ 5 bis 11) Anforderungen in Bezug auf die Abgabe
 
-4. a)2,3,7,8-Tetrabrom- dibenzo-p-dioxinb)1,2,3,7,8-Penta-bromdibenzo-p-dioxinc)2,3,7,8-Tetrabrom- dibenzofurand)2,3,4,7,8-Penta-bromdibenzofuran 2,3,7,8-Tetrabrom- dibenzo-p-dioxin 1,2,3,7,8-Penta-bromdibenzo-p-dioxin 2,3,7,8-Tetrabrom- dibenzofuran 2,3,4,7,8-Penta-bromdibenzofuran
+(Fundstelle: BGBl. I 2017, 104 — 105)
 
-5. a)1,2,3,4,7,8-Hexa-bromdibenzo-p-dioxinb)1,2,3,7,8,9-Hexa-bromdibenzo-p-dioxinc)1,2,3,6,7,8-Hexa-bromdibenzo-p-dioxind)1,2,3,7,8-Penta-bromdibenzofuran 1,2,3,4,7,8-Hexa-bromdibenzo-p-dioxin 1,2,3,7,8,9-Hexa-bromdibenzo-p-dioxin 1,2,3,6,7,8-Hexa-bromdibenzo-p-dioxin 1,2,3,7,8-Penta-bromdibenzofuran
+| Spalte 1 | Spalte 2 | Spalte 3 |
+| --- | --- | --- |
+| Stoffe und Gemische | Anforderungen | Erleichterte Anforderungen bei Abgabe an Wiederverkäufer, berufsmäßige Verwender und öffentliche Forschungs-, Untersuchungs- und Lehranstalten |
+| Eintrag 1 |  |  |
+| Stoffe und Gemische, die nach der Verordnung (EG) Nr. 1272/2008 zu kennzeichnen sind mit 1. dem Gefahrenpiktogramm GHS06 (Totenkopf mit gekreuzten Knochen) oder 2. dem Gefahrenpiktogramm GHS08 (Gesundheitsgefahr) und dem Signalwort Gefahr, und einem der Gefahrenhinweise H340, H350, H350i, H360, H360F, H360D, H360FD, H360Fd, H360Df, H370 oder H372. | 1. Erlaubnispflicht nach § 6 Absatz 1 Satz 1 2. Grundanforderungen zur Durch- führung der Abgabe nach § 8 Absatz 1, 3 und 4 3. Identitätsfeststellung und Dokumentation nach § 9 Absatz 1 bis 3 4. Ausschluss des Versandweges nach § 10 | 1. Anzeigepflicht nach § 7 Absatz 1 Satz 1 2. Grundanforderungen zur Durch- führung der Abgabe nach § 8 Absatz 2 bis 4 3. Identitätsfeststellung und Dokumentation nach § 9 Absatz 2 Nummer 1 und Absatz 4 |
+| Eintrag 2 |  |  |
+| Nicht von Eintrag 1 erfasste Stoffe und Gemische, die 1. nach der Verordnung (EG) Nr. 1272/2008 zu kennzeichnen sind mit a) dem Gefahrenpiktogramm GHS03 (Flamme über einem Kreis) oder b) dem Gefahrenpiktogramm GHS02 (Flamme) und einem der folgenden Gefahrenhinweise: i) H224 („Flüssigkeit und Dampf extrem entzündbar“), ii) H241 („Erwärmung kann Brand oder Explosion verursachen“) oder iii) H242 („Erwärmung kann Brand verursachen“) oder 2. bei bestimmungsgemäßer Verwendung Phosphorwasserstoff entwickeln. | Grundanforderungen zur Durchführung der Abgabe nach § 8 Absatz 1, 3 und 4 | Grundanforderungen zur Durchführung der Abgabe nach § 8 Absatz 2 bis 4 |
 
-### Anlage 2 — (zu §§ 5 bis 11)
-
-1. dem Gefahrenpiktogramm GHS06 (Totenkopf mit gekreuzten Knochen) oder
-
-2. dem Gefahrenpiktogramm GHS08 (Gesundheitsgefahr) und dem Signalwort Gefahr, und einem der Gefahrenhinweise H340, H350, H350i, H360, H360F, H360D, H360FD, H360Fd, H360Df, H370 oder H372.
+Text der H-Sätze gemäß Anhang III Teil 1 der Verordnung (EG) Nr. 1272/2008: H340 „Kann genetische Defekte verursachen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht).“, H350 „Kann Krebs erzeugen (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht).“, H350i „Kann bei Einatmen Krebs erzeugen.“, H360 „Kann die Fruchtbarkeit beeinträchtigen oder das Kind im Mutterleib schädigen (konkrete Wirkung angeben, sofern bekannt) (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht).“, H360F „Kann die Fruchtbarkeit beeinträchtigen.“, H360D „Kann das Kind im Mutterleib schädigen.“, H360FD „Kann die Fruchtbarkeit beeinträchtigen. Kann das Kind im Mutterleib schädigen.“, H360Fd „Kann die Fruchtbarkeit beeinträchtigen. Kann vermutlich das Kind im Mutterleib schädigen.“, H360Df „Kann das Kind im Mutterleib schädigen. Kann vermutlich die Fruchtbarkeit beeinträchtigen.“, H370 „Schädigt die Organe (oder alle betroffenen Organe nennen, sofern bekannt) (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht).“, H372 „Schädigt die Organe (oder alle betroffenen Organe nennen, sofern bekannt) bei längerer oder wiederholter Exposition (Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht).

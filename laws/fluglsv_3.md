@@ -39,33 +39,59 @@ Die Entschädigung für fluglärmbedingte Beeinträchtigungen des Außenwohnbere
 
 2. bei militärischen Flugplätzen im Sinne des § 2 Absatz 2 Satz 2 Nummer 3 des genannten Gesetzes den Bereich der Tag-Schutzzone 1, in dem der fluglärmbedingte äquivalente Dauerschallpegel für den Tag (LAeq Tag) einen Wert von 68 Dezibel (A) überschreitet.
 
+Das Isophonen-Band 2 umfasst jeweils den restlichen Bereich der Tag-Schutzzone 1.
+
 (3) Die Isophonen-Bänder 1 und 2 werden nach § 4 der Verordnung über die Datenerfassung und das Berechnungsverfahren für die Festsetzung von Lärmschutzbereichen ermittelt und in Listen und Karten gemäß § 4 Absatz 4 der genannten Verordnung dargestellt. Grundstücke, die in zwei Isophonen-Bändern liegen, werden dem Isophonen-Band 1 zugeordnet.
 
 ### § 5 — Entschädigungspauschalen bei Wohnungen
 
 (1) Bei einem Einfamilienhaus mit Außenwohnbereich beträgt die Höhe der Entschädigung pauschal:
 
-1. für ein im Isophonen-Band 1 gelegenes Grundstück:5 000 Euro,
+1.
 
-2. für ein im Isophonen-Band 2 gelegenes Grundstück:3 700 Euro.
+| für ein im Isophonen-Band 1 gelegenes Grundstück: | 5 000 Euro, |
+| --- | --- |
+
+2.
+
+| für ein im Isophonen-Band 2 gelegenes Grundstück: | 3 700 Euro. |
+| --- | --- |
 
 (2) Bei einem Zweifamilienhaus mit Außenwohnbereich beträgt die Höhe der Entschädigung pauschal:
 
-1. für ein im Isophonen-Band 1 gelegenes Grundstück:6 000 Euro,
+1.
 
-2. für ein im Isophonen-Band 2 gelegenes Grundstück:4 440 Euro.
+| für ein im Isophonen-Band 1 gelegenes Grundstück: | 6 000 Euro, |
+| --- | --- |
+
+2.
+
+| für ein im Isophonen-Band 2 gelegenes Grundstück: | 4 440 Euro. |
+| --- | --- |
 
 (3) Bei einem Mehrfamilienhaus mit Außenwohnbereich erhöht sich die Entschädigung pauschal gegenüber Absatz 2 mit jeder weiteren abgeschlossenen Wohnung
 
-1. für ein im Isophonen-Band 1 gelegenes Grundstück um:2 000 Euro,
+1.
 
-2. für ein im Isophonen-Band 2 gelegenes Grundstück um:1 480 Euro.
+| für ein im Isophonen-Band 1 gelegenes Grundstück um: | 2 000 Euro, |
+| --- | --- |
+
+2.
+
+| für ein im Isophonen-Band 2 gelegenes Grundstück um: | 1 480 Euro. |
+| --- | --- |
 
 (4) Bei einer Eigentumswohnung mit Außenwohnbereich beträgt die Höhe der Entschädigung pauschal:
 
-1. für ein im Isophonen-Band 1 gelegenes Grundstück:3 000 Euro,
+1.
 
-2. für ein im Isophonen-Band 2 gelegenes Grundstück:2 220 Euro.
+| für ein im Isophonen-Band 1 gelegenes Grundstück: | 3 000 Euro, |
+| --- | --- |
+
+2.
+
+| für ein im Isophonen-Band 2 gelegenes Grundstück: | 2 220 Euro. |
+| --- | --- |
 
 ### § 6 — Erhöhte Entschädigung aufgrund des Verkehrswertes
 
@@ -79,9 +105,21 @@ Die Entschädigung für fluglärmbedingte Beeinträchtigungen des Außenwohnbere
 
 Die Entschädigung nach den §§ 5 und 6 wird um die Hälfte gemindert, sofern Grundstücke
 
-1. in Industriegebieten im Sinne des § 9 der Baunutzungsverordnung oder in folgenden Sondergebieten im Sinne des § 11 Absatz 2 der Baunutzungsverordnung a)Ladengebiete,b)Gebiete für Einkaufszentren und großflächige Handelsbetriebe,c)Gebiete für Messen, Ausstellungen und Kongresse,d)Hafengebietegelegen sind und der fluglärmbedingte äquivalente Dauerschallpegel für den Tag (LAeq Tag) den Wert von 70 Dezibel (A) nicht erreicht, Ladengebiete, Gebiete für Einkaufszentren und großflächige Handelsbetriebe, Gebiete für Messen, Ausstellungen und Kongresse, Hafengebiete
+1. in Industriegebieten im Sinne des § 9 der Baunutzungsverordnung oder in folgenden Sondergebieten im Sinne des § 11 Absatz 2 der Baunutzungsverordnung
+
+a) Ladengebiete,
+
+b) Gebiete für Einkaufszentren und großflächige Handelsbetriebe,
+
+c) Gebiete für Messen, Ausstellungen und Kongresse,
+
+d) Hafengebiete
+
+gelegen sind und der fluglärmbedingte äquivalente Dauerschallpegel für den Tag (LAeq Tag) den Wert von 70 Dezibel (A) nicht erreicht,
 
 2. in Gewerbegebieten im Sinne des § 8 der Baunutzungsverordnung gelegen sind und der fluglärmbedingte äquivalente Dauerschallpegel für den Tag (LAeq Tag) den Wert von 65 Dezibel (A) nicht erreicht.
+
+Die Art der in Satz 1 bezeichneten Gebiete ergibt sich aus den Festlegungen in den Bebauungsplänen. Gebiete, für die keine Festsetzungen bestehen, sind entsprechend ihrer Schutzbedürftigkeit zu beurteilen.
 
 ### § 8 — Entschädigung in besonderen Fällen
 

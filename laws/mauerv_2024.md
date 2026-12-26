@@ -2,7 +2,7 @@
 
 **Abkürzung:** MauerV 2024
 **Ausfertigungsdatum:** 2024-01-16
-**Stand:** Ersetzt V 105-27-1 v. 2.8.2001 I 2128 (MauerV)
+**Hinweis:** Ersetzt V 105-27-1 v. 2.8.2001 I 2128 (MauerV)
 
 ---
 
@@ -26,6 +26,8 @@ Auf Grund des § 6 des Mauergrundstücksgesetzes, der durch Artikel 2 Nummer 2 d
 
 5. für Ansprüche von Berechtigten nach § 3 Absatz 1 Satz 5 des Mauergrundstücksgesetzes.
 
+Hinsichtlich der Zahlungsmodalitäten nach § 3 des Mauergrundstücksgesetzes ist im Einzelnen weiterhin nach den Richtlinien des Bundesministeriums der Finanzen vom 31. Juli 1996 (BAnz. S. 9205) zu verfahren.
+
 ### § 2 — Zweckbestimmung und Verteilung der verbleibenden Mittel
 
 (1) Die nach Abzug der Ausgaben nach § 1 Absatz 2 Satz 2 verbleibenden Mittel werden über den Bundeshaushalt für Projekte bereitgestellt, die wirtschaftlichen, sozialen und kulturellen Zwecken in dem in Artikel 3 des Einigungsvertrages genannten Gebiet (Beitrittsgebiet) dienen. Die Mittel dürfen nicht für die Erfüllung von rechtlichen Verpflichtungen eingesetzt werden.
@@ -34,17 +36,35 @@ Auf Grund des § 6 des Mauergrundstücksgesetzes, der durch Artikel 2 Nummer 2 d
 
 (3) Für die Verteilung der Mittel auf einzelne Projekte gilt, sofern kein länderübergreifendes Projekt festgelegt wird, der nachfolgende Schlüssel:
 
-a) Land Berlin8,11 Prozent;
+a)
 
-b) Land Brandenburg16,10 Prozent;
+| Land Berlin | 8,11 Prozent; |
+| --- | --- |
 
-c) Land Mecklenburg-Vorpommern11,98 Prozent;
+b)
 
-d) Freistaat Sachsen29,63 Prozent;
+| Land Brandenburg | 16,10 Prozent; |
+| --- | --- |
 
-e) Land Sachsen-Anhalt17,88 Prozent;
+c)
 
-f) Freistaat Thüringen16,30 Prozent.
+| Land Mecklenburg-Vorpommern | 11,98 Prozent; |
+| --- | --- |
+
+d)
+
+| Freistaat Sachsen | 29,63 Prozent; |
+| --- | --- |
+
+e)
+
+| Land Sachsen-Anhalt | 17,88 Prozent; |
+| --- | --- |
+
+f)
+
+| Freistaat Thüringen | 16,30 Prozent. |
+| --- | --- |
 
 (4) Das Bundesministerium der Finanzen unterbreitet dem Haushaltsausschuss des Deutschen Bundestages seinen Vorschlag über die Verteilung der Mittel, sobald ein Betrag von mindestens 1,5 Millionen Euro erreicht ist, mindestens jedoch alle vier Jahre. In Ausnahmefällen kann das Bundesministerium der Finanzen von diesen Vorgaben abweichen.
 

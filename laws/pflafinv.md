@@ -34,6 +34,8 @@ Auf Grund des § 55 Absatz 1 und des § 56 Absatz 3 des Pflegeberufegesetzes vom
 
 (9) Art der Ausbildung bezeichnet die Unterscheidung nach beruflicher und hochschulischer Pflegeausbildung nach dem Pflegeberufegesetz einschließlich der Angabe, inwieweit diese jeweils eine zusätzliche Ausbildung nach § 14 Absatz 1 bis 6 des Pflegeberufegesetzes umfasst, sowie die Unterscheidung nach einer Qualifikation nach § 14 Absatz 7 des Pflegeberufegesetzes oder nach dem Pflegefachassistenzgesetz.
 
+(10) Ausbildungskosten im Sinne dieser Verordnung sind die Kosten der beruflichen Pflegeausbildung nach § 27 des Pflegeberufegesetzes, die Kosten des praktischen Teils der hochschulischen Pflegeausbildung nach § 39a des Pflegeberufegesetzes und die Kosten der Ausbildung nach § 24 Satz 1 des Pflegefachassistenzgesetzes in Verbindung mit § 27 Absatz 1 des Pflegeberufegesetzes einschließlich der Kosten des Vorbereitungskurses nach § 11 Absatz 2 des Pflegefachassistenzgesetzes und der Abschlussprüfung, auch im Fall des § 11 Absatz 3 des Pflegefachassistenzgesetzes, soweit im Folgenden nicht etwas anderes bestimmt ist.
+
 (11) Ausbildungsvergütung im Sinne dieser Verordnung bezeichnet die Ausbildungsvergütung nach § 19 des Pflegeberufegesetzes, nach § 38b Absatz 1 Satz 2 des Pflegeberufegesetzes in Verbindung mit § 19 des Pflegeberufegesetzes, nach § 66b des Pflegeberufegesetzes oder nach § 17 des Pflegefachassistenzgesetzes, soweit im Folgenden nicht etwas anderes bestimmt ist. In den Fällen des § 25 des Pflegeberufegesetzes und des § 23 des Pflegefachassistenzgesetzes wird der Teil der gezahlten Vergütung als angemessene Ausbildungsvergütung berücksichtigt, der einer angemessenen Ausbildungsvergütung der Höhe nach entspricht.
 
 (12) Ausbildungsverhältnis im Sinne dieser Verordnung ist das durch den Ausbildungsvertrag begründete Verhältnis zwischen einer oder einem Auszubildenden und dem Träger der praktischen Ausbildung.
@@ -79,6 +81,8 @@ Die Befugnis der Länder, für staatliche Pflegeschulen die Rechtsträgerschaft 
 3. bei einer Finanzierung über Pauschalbudgets die Angaben, die im Falle von § 4 Absatz 2 Satz 2 zur Festsetzung der Pauschalen nach den vereinbarten Differenzierungskriterien maßgeblich sind,
 
 4. bei einer Finanzierung über Individualbudgets die Höhe des vereinbarten oder von der Schiedsstelle festgesetzten Individualbudgets.
+
+Die Angaben nach Satz 1 Nummer 2 und 3 sind zu begründen.
 
 (2) Die Träger der praktischen Ausbildung nach § 8 Absatz 2 des Pflegeberufegesetzes haben jeweils mit den Angaben nach Absatz 1 zugleich die Angaben zur Berechnung der Mehrkosten der Ausbildungsvergütung nach § 27 Absatz 2 des Pflegeberufegesetzes mitzuteilen.
 
@@ -222,7 +226,25 @@ Die Befugnis der Länder, für staatliche Pflegeschulen die Rechtsträgerschaft 
 
 (2) Bei den Erhebungen nach § 21 Absatz 2 Nummer 2 werden Angaben zu folgenden Erhebungsmerkmalen erfasst:
 
-1. für jede in der Pflegeausbildung befindliche Person: a)das Geschlecht,b)das Geburtsjahr,c)das Datum des Beginns der Ausbildung,d)der Ausbildungsumfang nach Voll- oder Teilzeit,e)die Tatsache des Erhalts von Fördermitteln nach den §§ 81 oder 82 des Dritten Buches Sozialgesetzbuch,f)die Bezeichnung des Trägers der praktischen Ausbildung, der besuchten Pflegeschule oder der besuchten Hochschule samt Studiengang,g)die Art der Pflegeausbildung,h)die Staatsangehörigkeit,i)die Vorbildung (schulisch und beruflich), das Geschlecht, das Geburtsjahr, das Datum des Beginns der Ausbildung, der Ausbildungsumfang nach Voll- oder Teilzeit, die Tatsache des Erhalts von Fördermitteln nach den §§ 81 oder 82 des Dritten Buches Sozialgesetzbuch, die Bezeichnung des Trägers der praktischen Ausbildung, der besuchten Pflegeschule oder der besuchten Hochschule samt Studiengang, die Art der Pflegeausbildung, die Staatsangehörigkeit, die Vorbildung (schulisch und beruflich),
+1. für jede in der Pflegeausbildung befindliche Person:
+
+a) das Geschlecht,
+
+b) das Geburtsjahr,
+
+c) das Datum des Beginns der Ausbildung,
+
+d) der Ausbildungsumfang nach Voll- oder Teilzeit,
+
+e) die Tatsache des Erhalts von Fördermitteln nach den §§ 81 oder 82 des Dritten Buches Sozialgesetzbuch,
+
+f) die Bezeichnung des Trägers der praktischen Ausbildung, der besuchten Pflegeschule oder der besuchten Hochschule samt Studiengang,
+
+g) die Art der Pflegeausbildung,
+
+h) die Staatsangehörigkeit,
+
+i) die Vorbildung (schulisch und beruflich),
 
 2. für Personen, die die Ausbildung während des Berichtsjahres beendet haben, zusätzlich Angaben zu Datum und Grund der Beendigung der Ausbildung einschließlich Art des Abschlusses (kein Abschluss, Abschluss nach § 1 des Pflegeberufegesetzes, Abschluss nach § 58 Absatz 1 des Pflegeberufegesetzes, Abschluss nach § 58 Absatz 2 des Pflegeberufegesetzes, Abschluss nach § 39 Absatz 1 des Pflegeberufegesetzes, jeweils einschließlich der Angabe, inwieweit der Abschluss eine zusätzliche Ausbildung nach § 14 Absatz 1 bis 6 des Pflegeberufegesetzes umfasst, sowie Abschluss mit einer Qualifikation nach § 14 Absatz 7 des Pflegeberufegesetzes und Abschluss mit einer Qualifikation nach § 66e des Pflegeberufegesetzes oder Abschluss nach § 1 des Pflegefachassistenzgesetzes).
 
@@ -276,6 +298,103 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 3 Absatz 1, § 4 Absatz 1)
+### Anlage 1 — (zu § 3 Absatz 1, § 4 Absatz 1) Kosten der Träger der praktischen Ausbildung und der Pflegeschulen ohne Berücksichtigung der Ausbildungsvergütung
 
-### Anlage 2 — (zu § 5 Absatz 1 Nummer 1)
+(Fundstelle: BGBl. I 2018, 1628 - 1630; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Aufstellung über die im Rahmen der Vereinbarung von Ausbildungsbudgets zu finanzierenden Tatbestände der Pflegeausbildung
+
+| Lfd. Nr. | Kostenarten (zu finanzierende Tatbestände) | Kostenartengruppen |
+| --- | --- | --- |
+| A. | Kosten der Pflegeschule |  |
+| 1. | Kosten des haupt- und nebenberuflichen Lehrpersonals einschließlich Kosten der Praxisbegleitung | Theoretischer und praktischer Unterricht |
+| 1.1 | Schulleitung (insbesondere administrative und organisatorische Aufgaben, auch soweit Aufgaben des Lehrpersonals) |  |
+| 1.2 | Hauptamtliches Lehrpersonal |  |
+| 1.3 | Nebenberufliches Lehrpersonal |  |
+| 2. | Fahrtkostenerstattung des haupt- und nebenberuflichen Lehrpersonals während der Praxisbegleitung |  |
+| 3. | Sachaufwandskosten | Sachaufwand |
+| 3.1 | Lehr- und Arbeitsmaterialien |  |
+| 3.2 | Lernmittel für Auszubildende, Ausbildungsteilnehmerinnen und Ausbildungsteilnehmer und Lehrpersonal (z. B. Fachbücher und Fachzeitschriften) |  |
+| 3.3 | Reisekosten und Gebühren z. B. für Studienfahrten, Seminare, Arbeitstagungen, Fort- und Weiterbildungsmaßnahmen |  |
+| 3.4 | Büro- und Schulbedarf |  |
+| 3.5 | Porto- und Kommunikationskosten (z. B. Telefon und Onlinedienste) |  |
+| 3.6 | Rundfunk- und Fernsehgebühren |  |
+| 3.7 | Anwendungssoftware |  |
+| 3.8 | Honorare und Reisekosten für Prüfungen und Klausuren |  |
+| 3.9 | Raum- und Geschäftsausstattung (Gebrauchsgüter und Verbrauchsgüter einschließlich Anlagegüter mit Anschaffungs- oder Herstellungskosten bis zur Höchstgrenze gemäß § 6 Absatz 2 des Einkommensteuergesetzes) |  |
+| 3.10 | Kosten der Qualitätssicherung, Evaluation, Zertifizierung |  |
+| 3.11 | Personalbeschaffungskosten |  |
+| 3.12 | Beratungs-, Abschluss- und Prüfungskosten |  |
+| 3.13 | Sonstige Sachaufwandskosten |  |
+| 4. | Sonstiger Personalaufwand sowie Personalaufwand der zentralen Verwaltung und sonstiger zentraler Dienste | Gemeinkosten (ggf. anteilig) |
+| 4.1 | Sonstige direkt gebuchte Personalkosten (z. B. Sekretariat) |  |
+| 4.2 | Allgemeine Verwaltung (z. B. Personalabteilung, Wirtschaftsabteilung u. ä.) |  |
+| 4.3 | Sonstige zentrale Dienste (z. B. Technischer Dienst, Werkstätten, Hausmeister, Reinigungsdienst u. ä.) |  |
+| 5. | Betriebskosten des Schulgebäudes |  |
+| 5.1 | Betriebskosten der Gebäude(-teile) und Räume, die von der Pflegeschule genutzt werden, ggf. anteilige Zurechnung (Unterrichtsräume, Demonstrationsräume, Gruppenarbeitsräume, Büros, Laboratorien, Medienräume, Besprechungsräume, Bibliothek, Sanitärräume, Archiv u. ä.) wie |  |
+|  | Wasser, Abwasser, Energie, Brennstoffe |  |
+|  | Wirtschaftsbedarf (z. B. Gebäudereinigung) |  |
+|  | Steuern, Abgaben (z. B. Müllentsorgung), Versicherungen |  |
+|  | Instandhaltung/Unterhalt der Außenanlagen |  |
+|  | Gebrauchsgüter |  |
+|  | Mietnebenkosten für Ausbildungsräume |  |
+| 6. | Sonstige Gemeinkosten |  |
+| B. | Kosten des Trägers der praktischen Ausbildung |  |
+| 1. | Kosten der Praxisanleitung | Praktische Ausbildung |
+| 1.1 | Praktische Anleitung durch Praxisanleiterinnen und Praxisanleiter einschließlich Reisekosten |  |
+| 1.2 | Kosten der Organisation nach den §§ 8 und 38a des Pflegeberufegesetzes sowie nach § 7 des Pflegefachassistenzgesetzes einschließlich Reisekosten |  |
+| 1.3 | Arbeitsausfallkosten für die Teilnahme an Weiterbildungs- und Qualifizierungsmaßnahmen zur Praxisanleiterin oder zum Praxisanleiter |  |
+| 1.4 | Kosten der Qualifikation von Praxisanleiterinnen und Praxisanleitern, einschließlich der erforderlichen Fortbildungskosten |  |
+| 1.5 | Kosten der Auszubildenden während der Praxiseinsätze mit Ausnahme der Ausbildungsvergütung (z. B. Fahrtkostenerstattung) |  |
+| 2. | Sachaufwandskosten | Sachaufwand |
+| 2.1 | Lehr- und Arbeitsmaterialien |  |
+| 2.2 | Lernmittel für Auszubildende, Ausbildungsteilnehmerinnen und Ausbildungsteilnehmer und Lehrpersonal (z. B. Fachbücher und Fachzeitschriften) |  |
+| 2.3 | Reisekosten und Gebühren z. B. für Studienfahrten, Seminare, Arbeitstagungen, Fort- und Weiterbildungsmaßnahmen |  |
+| 2.4 | Bürobedarf |  |
+| 2.5 | Porto- und Kommunikationskosten (z. B. Telefon und Onlinedienste) |  |
+| 2.6 | Rundfunk- und Fernsehgebühren |  |
+| 2.7 | Anwendungssoftware |  |
+| 2.8 | Honorare und Reisekosten für Prüfungen und Klausuren |  |
+| 2.9 | Raum- und Geschäftsausstattung (Gebrauchsgüter und Verbrauchsgüter einschließlich Anlagegüter mit Anschaffungs- oder Herstellungskosten bis zur Höchstgrenze gemäß § 6 Absatz 2 des Einkommensteuergesetzes) |  |
+| 2.10 | Kosten der Qualitätssicherung, Evaluation, Zertifizierung |  |
+| 2.11 | Personalbeschaffungskosten |  |
+| 2.12 | Beratungs-, Abschluss- und Prüfungskosten |  |
+| 2.13 | Sonstige Sachaufwandskosten |  |
+| 3. | Sonstiger Personalaufwand sowie Personalaufwand der zentralen Verwaltung und sonstiger zentraler Dienste | Gemeinkosten (ggf. anteilig) |
+| 3.1 | Sonstige direkt gebuchte Personalkosten (z. B. Sekretariat) |  |
+| 3.2 | Allgemeine Verwaltung (z. B. Personalabteilung, Wirtschaftsabteilung u. ä.) |  |
+| 3.3 | Sonstige zentrale Dienste (z. B. Technischer Dienst, Werkstätten, Hausmeister, Reinigungsdienst u. ä.) |  |
+| 4. | Betriebskosten der Gebäude |  |
+| 4.1 | Betriebskosten der Gebäude(-teile) und Räume, die von der Ausbildungsstätte für die praktische Ausbildung genutzt werden, ggf. anteilige Zurechnung (Unterrichtsräume, Demonstrationsräume, Gruppenarbeitsräume, Büros, Laboratorien, Medienräume, Besprechungsräume, Bibliothek, Sanitärräume, Archiv u. ä.) wie |  |
+|  | Wasser, Abwasser, Energie, Brennstoffe |  |
+|  | Wirtschaftsbedarf (z. B. Gebäudereinigung) |  |
+|  | Steuern, Abgaben (z. B. Müllentsorgung), Versicherungen |  |
+|  | Instandhaltung/Unterhalt der Außenanlagen |  |
+|  | Gebrauchsgüter |  |
+|  | Mietnebenkosten für Ausbildungsräume |  |
+| 5. | Sonstige Gemeinkosten |  |
+
+Die Kosten von weiteren aufgrund von Kooperationsverträgen an der praktischen Ausbildung beteiligten Einrichtungen sind miteinzubeziehen.
+
+### Anlage 2 — (zu § 5 Absatz 1 Nummer 1) Erforderliche Angaben zur Festsetzung der Ausbildungsbudgets
+
+(Fundstelle: BGBl. I 2018, 1631; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+I. Träger der praktischen Ausbildung:
+
+| 1. | Name und Anschrift des Trägers der Einrichtung und die Bankverbindung, sowie Name und Anschrift des Trägers der praktischen Ausbildung sowie Angabe einer vertretungsberechtigten Person, |
+| --- | --- |
+| 2. | Art der Einrichtung, |
+| 3. | in der Ausbildung befindliche Personen (Name, Geburtsdatum, Geschlecht), einschließlich des Datums des Ausbildungsbeginns, des Datums des Ausbildungsendes und des Ausbildungsumfangs (Vollzeit oder Umfang der Teilzeit) sowie der besuchten Pflegeschule mit Adresse oder Hochschule mit Adresse samt Studiengang, |
+| 4. | die jeweilige Art der Ausbildung, in der sich die Personen befinden, |
+| 5. | für Träger der praktischen Ausbildung nach § 8 Absatz 2 des Pflegeberufegesetzes die Mehrkosten der Ausbildungsvergütung nach § 27 des Pflegeberufegesetzes je Auszubildender oder Auszubildendem, aufgeschlüsselt nach Monaten, |
+| 6. | Zeitpunkt des Abschlusses der Ausbildung einschließlich der Art (kein Abschluss, Abschluss nach § 1 des Pflegeberufegesetzes, Abschluss nach § 58 Absatz 1 des Pflegeberufegesetzes, Abschluss nach § 58 Absatz 2 des Pflegeberufegesetzes, Abschluss nach § 39 Absatz 1 des Pflegeberufegesetzes, jeweils einschließlich der Angabe, inwieweit der Abschluss eine zusätzliche Ausbildung nach § 14 Absatz 1 bis 6 des Pflegeberufegesetzes umfasst, sowie Abschluss mit einer Qualifikation nach § 14 Absatz 7 des Pflegeberufegesetzes und Abschluss mit einer Qualifikation nach § 66e des Pflegeberufegesetzes oder Abschluss nach § 1 des Pflegefachassistenzgesetzes) und |
+| 7. | die für den Finanzierungszeitraum vertraglich vorgesehene Ausbildungsvergütung je Person, differenziert nach Art der Ausbildung, und den jeweiligen Arbeitgeberbruttobetrag. |
+
+II. Pflegeschulen:
+
+| 1. | Name und Anschrift des Trägers der Pflegeschule und die Bankverbindung, sowie Name und Anschrift der Pflegeschule sowie Angabe einer vertretungsberechtigten Person, |
+| --- | --- |
+| 2. | in der Ausbildung befindliche Personen (Name, Geburtsdatum, Geschlecht), einschließlich des Ausbildungsbeginns und des Ausbildungsendes und des Umfangs (Vollzeit oder Umfang der Teilzeit), einschließlich des Trägers der praktischen Ausbildung mit Adresse, |
+| 3. | die jeweilige Art der Ausbildung, in der sich die Personen befinden, |
+| 4. | anderweitig erhaltene Leistungen zur Finanzierung der Ausbildung, beispielsweise Fördermittel nach dem Dritten Kapitel des Dritten Buches Sozialgesetzbuch. |

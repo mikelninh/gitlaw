@@ -3,6 +3,7 @@
 **Abkürzung:** AFIVO
 **Ausfertigungsdatum:** 2008-12-10
 **Stand:** Zuletzt geändert durch Art. 1 V v. 4.4.2024 I Nr. 116
+**Hinweis:** Die V tritt nach ihrem § 6 Abs. 2 mit Ablauf des 12.6.2009 außer Kraft, sofern nicht mit Zustimmung des Bundesrates etwas anderes verordnet wird; § 6 Abs. 2 aufgeh. durch Art. 1 Nr. 2 V v. 2.6.2009 eBAnz AT 59 V1, dadurch ist die Geltung der V über den 12.6.2009 hinaus verlängert worden
 
 ---
 
@@ -64,9 +65,13 @@ Diese Verordnung gilt für Veröffentlichungen nach dem Agrar- und Fischereifond
 
 3. die veröffentlichten Informationen während ihrer Veröffentlichung im Internet unversehrt, vollständig und aktuell bleiben.
 
+Die Bundesanstalt hat das Sicherheitskonzept nach Maßgabe der Bedingungen der DIN EN ISO/IEC 27001:2017-06, Zertifizierung auf der Basis von IT-Grundschutz, regelmäßig daraufhin zu überprüfen oder überprüfen zu lassen, ob es noch dem Stand der Technik entspricht oder an die technische Entwicklung anzupassen ist. Die Frist des Satzes 2 beginnt mit dem Abschluss der Erstzertifizierung nach Satz 1 Nr. 1.
+
 (2) Die Bundesanstalt hat durch organisatorische und technische Vorkehrungen sicherzustellen, dass sie von auftretenden Fehlfunktionen unverzüglich Kenntnis erlangt, und diese unverzüglich zu beheben.
 
 (3) Kommt es während einer Datenübermittlung zu Störungen oder Unterbrechungen, hat die Bundesanstalt dies der übermittelnden Stelle unverzüglich anzuzeigen. In diesem Fall verlangt die Bundesanstalt eine erneute Übermittlung.
+
+DIN EN-Normen, auf die in dieser Verordnung verwiesen wird, sind im Beuth Verlag GmbH, Berlin, erschienen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
 
 ### § 7 — Übergangsvorschrift
 

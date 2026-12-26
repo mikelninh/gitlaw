@@ -1,5 +1,4 @@
-# Gesetz über die Sicherstellung von Leistungen auf dem Gebiet der
-Wasserwirtschaft für Zwecke der Verteidigung
+# Gesetz über die Sicherstellung von Leistungen auf dem Gebiet der Wasserwirtschaft für Zwecke der Verteidigung
 
 **Abkürzung:** WasSiG
 **Ausfertigungsdatum:** 1965-08-24
@@ -27,6 +26,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 6. die Entwässerung von besiedelten Gebieten mit künstlicher Vorflut im unentbehrlichen Umfang
 
+im Verteidigungsfall sicherstellen zu können, sind auf dem Gebiet der Wasserwirtschaft nach den Vorschriften dieses Gesetzes und nach den auf Grund dieses Gesetzes erlassenen Rechtsvorschriften die für Zwecke der Verteidigung erforderlichen Maßnahmen zu treffen.
+
 (2) Rechtsverordnungen und Maßnahmen nach diesem Gesetz und Maßnahmen nach den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen müssen sich im Rahmen der verfügbaren Haushaltsmittel halten. Sie sind im übrigen auf das unerläßliche Maß zu beschränken und inhaltlich so zu gestalten, daß in die wirtschaftliche Betätigungsfreiheit sowie in die Rechte oder Befugnisse der Beteiligten so wenig wie möglich eingegriffen wird.
 
 (3) Die Vorschriften des Gesetzes über bauliche Maßnahmen zum Schutz der Zivilbevölkerung (Schutzbaugesetz) vom 9. September 1965 (Bundesgesetzbl. I S. 1232) bleiben unberührt.
@@ -50,6 +51,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 6. die Inhaber von Betrieben und Anstalten, die Trink- oder Betriebswasser verbrauchen, zum Bau von Brunnen für den Eigenbedarf auf den zum Betrieb oder zur Anstalt gehörenden Grundstücken,
 
 7. die Gemeinden in ihrem Gebiet zum Bau von Brunnen und Quellfassungen, wenn nicht der Inhaber einer Wasserversorgungsanlage nach Nummer 2 verpflichtet werden kann,
+
+soweit dies als Vorsorge für den Verteidigungsfall neben den vorhandenen Anlagen und Einrichtungen und neben den unabhängig von Verteidigungszwecken zu treffenden Maßnahmen erforderlich ist.
 
 (2) Ist im Fall des Absatzes 1 Nr. 1 bis 3 und 5 der Inhaber der Anlage keine Gebietskörperschaft, kein Gemeindeverband, kein Zweckverband und kein Wasser- und Bodenverband und ist dem Inhaber die Erfüllung der Verpflichtung nicht zuzumuten, so ist an seiner Stelle die Gemeinde zu den Maßnahmen im Sinne des Absatzes 1 zu verpflichten. Der Inhaber der Anlage kann verpflichtet werden, die Maßnahmen zu dulden.
 
@@ -157,6 +160,8 @@ Die auf Grund des Verpflichtungsbescheides gebauten Anlagen dürfen nur mit Zust
 
 3. die Benutzung der Gewässer
 
+im Verteidigungsfall. Die Bundesregierung kann diese Befugnis durch Rechtsverordnung ohne Zustimmung des Bundesrates auf den Bundesminister des Innern, für Bau und Heimat übertragen.
+
 (2) Die Bundesregierung und der Bundesminister des Innern, für Bau und Heimat können die ihnen nach Absatz 1 zustehende Befugnis zum Erlaß von Rechtsverordnungen durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Landesregierungen, auch mit der Ermächtigung zur Weiterübertragung der Befugnis, übertragen.
 
 (3) Die Rechtsverordnungen sind aufzuheben, soweit ihre Geltung für die Zwecke des § 1 nicht mehr erforderlich ist. Rechtsverordnungen der Bundesregierung oder des Bundesministers des Innern, für Bau und Heimat sind ferner aufzuheben, wenn der Bundestag und der Bundesrat dies verlangen.
@@ -219,6 +224,8 @@ Der Bund, die Länder, die Gemeinden und Gemeindeverbände haben die personellen
 
 ### § 22 — Zustellungen
 
+Für die Zustellungen durch die Verwaltungsbehörde gelten die Vorschriften des Verwaltungszustellungsgesetzes mit folgender Maßgabe: In dringenden Fällen kann, soweit eine Zustellung gemäß den §§ 3 bis 5 des Verwaltungszustellungsgesetzes nicht möglich ist, die Zustellung auch durch schriftliche oder fernschriftliche, mündliche oder fernmündliche Mitteilungen oder - auch wenn die Voraussetzungen für eine öffentliche Zustellung nach § 10 des Verwaltungszustellungsgesetzes nicht vorliegen - durch öffentliche Bekanntmachung in der Presse, im Rundfunk oder in einer sonstigen ortsüblichen und geeigneten Weise erfolgen. In diesen Fällen gilt die Zustellung mit dem auf die Bekanntgabe folgenden Tage als bewirkt.
+
 ### § 23
 
 -
@@ -245,8 +252,7 @@ Der Bund trägt die Kosten, die den Ländern, Gemeinden und Gemeindeverbänden d
 
 -
 
-### § 28 — Zuwiderhandlung gegen Sicherstellungsmaßnahmen
-im Verteidigungsfall
+### § 28 — Zuwiderhandlung gegen Sicherstellungsmaßnahmen im Verteidigungsfall
 
 Wer vorsätzlich oder fahrlässig gegen eine Vorschrift einer auf Grund des § 13 erlassenen Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene vollziehbare Verfügung verstößt, begeht eine Zuwiderhandlung im Sinne des Wirtschaftsstrafgesetzes 1954, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Vorschrift verweist.
 
@@ -279,6 +285,8 @@ Die Vorschriften dieses Gesetzes gelten nicht
 2. für Anlagen, die Zwecken der Bundeswasserstraßen dienen, und
 
 3. für Anlagen des Bundes, die hoheitlichen Zwecken dienen und nicht unter die Nummern 1 und 2 fallen.
+
+Anlagen, die unter die Nummern 1 bis 3 fallen, sind in die Planung nach § 4 einzubeziehen. Bei diesen Anlagen treffen die jeweils zuständigen obersten Bundesbehörden oder die von ihnen bestimmten Behörden im Einvernehmen mit dem Bundesminister des Innern, für Bau und Heimat an Stelle der nach diesem Gesetz zuständigen Behörden die erforderlichen Maßnahmen.
 
 ### § 34
 

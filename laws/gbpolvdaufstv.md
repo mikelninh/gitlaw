@@ -38,6 +38,8 @@ Diese Verordnung regelt die Auswahl, die Ausbildung und das Prüfungsgespräch f
 
 2. zwei Beamtinnen oder Beamten des gehobenen Polizeivollzugsdienstes in der Bundespolizei, denen laufbahnrechtlich ein Amt der Besoldungsgruppe A 13 (gehobener Dienst) verliehen werden kann und die über eine mehrjährige Erfahrung als Mitglied in einer Auswahlkommission verfügen.
 
+Die Mitglieder der Auswahlkommission werden vom Bundespolizeipräsidium auf Vorschlag der Bundespolizeiakademie für vier Jahre bestellt. Wiederbestellung ist zulässig.
+
 (5) Die Mitglieder der Auswahlkommission sind in dieser Funktion unabhängig und nicht weisungsgebunden.
 
 (6) Die Auswahlkommission ist beschlussfähig, wenn alle Mitglieder anwesend sind. Die Auswahlkommission entscheidet mit Stimmenmehrheit. Eine Stimmenthaltung ist nicht zulässig.
@@ -110,6 +112,8 @@ Für die Organisation und Durchführung des Prüfungsgespräches ist das Prüfun
 
 2. zwei Beamtinnen oder Beamten des gehobenen Dienstes, denen laufbahnrechtlich ein Amt der Besoldungsgruppe A 13 (gehobener Dienst) verliehen werden kann und die mindestens ein Amt der Besoldungsgruppe A 11 innehaben.
 
+Mindestens ein Mitglied der Prüfungskommission soll Lehrende oder Lehrender an der Bundespolizeiakademie sein. Mindestens zwei Mitglieder sollen dem Polizeivollzugsdienst in der Bundespolizei angehören. Mitglieder der Prüfungskommission können auch vergleichbare Angestellte sein.
+
 (3) Die Mitglieder der Prüfungskommission sind in dieser Funktion unabhängig und nicht weisungsgebunden.
 
 (4) Die Prüfungskommission ist beschlussfähig, wenn alle Mitglieder anwesend sind. Sie entscheidet mit Stimmenmehrheit. Eine Stimmenthaltung ist nicht zulässig.
@@ -127,6 +131,29 @@ Für die Organisation und Durchführung des Prüfungsgespräches ist das Prüfun
 (5) Das Prüfungsgespräch ist nicht öffentlich. Je eine Vertreterin oder ein Vertreter des Bundesministeriums des Innern, für Bau und Heimat und des Bundespolizeipräsidiums, die Leiterin oder der Leiter der Bundespolizeiakademie sowie Angehörige des Prüfungsamtes können an ihm teilnehmen. Anderen Personen kann das Prüfungsamt die Anwesenheit beim Prüfungsgespräch allgemein oder im Einzelfall gestatten. Diese anderen Personen dürfen während des Prüfungsgespräches keinerlei Aufzeichnungen machen. Bei den Beratungen der Prüfungskommission dürfen nur deren Mitglieder, Angehörige des Prüfungsamtes sowie die Protokollführerin oder der Protokollführer anwesend sein.
 
 ### § 11 — Bewertung
+
+(1) Die Leistungen im Prüfungsgespräch werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rang- punkte | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 0,00 bis 12,49 | 0 |  |  |
+
+Bei der Bewertung werden neben der fachlichen Leistung auch die Klarheit der Darstellung und die Ausdrucksfähigkeit angemessen berücksichtigt.
 
 (2) Die oder der Vorsitzende der Prüfungskommission teilt den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die erreichten Rangpunkte nach Abschluss des Prüfungsgespräches mit und erläutert das Prüfungsergebnis mündlich.
 

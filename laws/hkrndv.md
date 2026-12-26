@@ -22,31 +22,71 @@
 
 Im Sinne dieser Verordnung ist
 
-1. Biomasse ein Energieträger nach § 3 Nummer 21 Buchstabe e des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 1 des Gesetzes vom 21. Juni 2018 (BGBl. I S. 862) geändert worden ist;
+1. Biomasse
 
-2. Dienstleister eine natürliche Person, eine juristische Person des privaten oder öffentlichen Rechts oder eine rechtsfähige Personengesellschaft, die von einem Kontoinhaber bevollmächtigt ist, für ihn Handlungen im Zusammenhang mit der Nutzung des Herkunftsnachweisregisters oder des Regionalnachweisregisters gegenüber der Registerverwaltung vorzunehmen;
+ein Energieträger nach § 3 Nummer 21 Buchstabe e des Erneuerbare-Energien-Gesetzes vom 21. Juli 2014 (BGBl. I S. 1066), das zuletzt durch Artikel 1 des Gesetzes vom 21. Juni 2018 (BGBl. I S. 862) geändert worden ist;
 
-3. Grenzkraftwerk eine Anlage, die auf der deutschen Staatsgrenze steht und bei der sich auf beiden Seiten der Staatsgrenze Einrichtungen befinden, die für die Stromerzeugung in dieser Anlage notwendig sind, wobei die Grenze der deutschen ausschließlichen Wirtschaftszone mit der ausschließlichen Wirtschaftszone eines anderen Staates als deutsche Staatsgrenze gilt;
+2. Dienstleister
 
-4. Konto eine dem Kontoinhaber durch die Registerverwaltung zugeordnete Einrichtung innerhalb des Herkunftsnachweisregisters oder des Regionalnachweisregisters, in der die Ausstellung, die Übertragung, die Anerkennung und die Entwertung von Herkunftsnachweisen oder die Ausstellung, die Übertragung und die Entwertung von Regionalnachweisen erfolgt;
+eine natürliche Person, eine juristische Person des privaten oder öffentlichen Rechts oder eine rechtsfähige Personengesellschaft, die von einem Kontoinhaber bevollmächtigt ist, für ihn Handlungen im Zusammenhang mit der Nutzung des Herkunftsnachweisregisters oder des Regionalnachweisregisters gegenüber der Registerverwaltung vorzunehmen;
+
+3. Grenzkraftwerk
+
+eine Anlage, die auf der deutschen Staatsgrenze steht und bei der sich auf beiden Seiten der Staatsgrenze Einrichtungen befinden, die für die Stromerzeugung in dieser Anlage notwendig sind, wobei die Grenze der deutschen ausschließlichen Wirtschaftszone mit der ausschließlichen Wirtschaftszone eines anderen Staates als deutsche Staatsgrenze gilt;
+
+4. Konto
+
+eine dem Kontoinhaber durch die Registerverwaltung zugeordnete Einrichtung innerhalb des Herkunftsnachweisregisters oder des Regionalnachweisregisters, in der die Ausstellung, die Übertragung, die Anerkennung und die Entwertung von Herkunftsnachweisen oder die Ausstellung, die Übertragung und die Entwertung von Regionalnachweisen erfolgt;
 
 5. Kontoinhaber ein Händler, Anlagenbetreiber oder Stromlieferant, für den die Registerverwaltung ein Konto im Herkunftsnachweisregister oder im Regionalnachweisregister eröffnet hat;
 
-6. Nutzer eine natürliche Person, die von einem Kontoinhaber oder einem Dienstleister bevollmächtigt ist, im Herkunftsnachweisregister oder im Regionalnachweisregister für den Vollmachtgeber Handlungen gegenüber der Registerverwaltung vorzunehmen;
+6. Nutzer
 
-7. Postfach eine dem Registerteilnehmer und dem Betreiber eines Elektrizitätsversorgungsnetzes zugeordnete Einrichtung innerhalb des Herkunftsnachweisregisters oder des Regionalnachweisregisters, die von der Registerverwaltung für den Empfang von elektronischen Dokumenten und Nachrichten sowie für die Bekanntgabe von Entscheidungen bereitgestellt wird;
+eine natürliche Person, die von einem Kontoinhaber oder einem Dienstleister bevollmächtigt ist, im Herkunftsnachweisregister oder im Regionalnachweisregister für den Vollmachtgeber Handlungen gegenüber der Registerverwaltung vorzunehmen;
 
-8. Registerteilnehmer a)im Herkunftsnachweisregister: ein Kontoinhaber, ein registrierter Dienstleister, ein Umweltgutachter und eine Umweltgutachterorganisation, oderb)im Regionalnachweisregister: ein Kontoinhaber und ein registrierter Dienstleister; im Herkunftsnachweisregister: ein Kontoinhaber, ein registrierter Dienstleister, ein Umweltgutachter und eine Umweltgutachterorganisation, oder im Regionalnachweisregister: ein Kontoinhaber und ein registrierter Dienstleister;
+7. Postfach
 
-9. Registerverwaltung das Umweltbundesamt als zuständige Stelle nach § 79 Absatz 4 und nach § 79a Absatz 4 des Erneuerbare-Energien-Gesetzes;
+eine dem Registerteilnehmer und dem Betreiber eines Elektrizitätsversorgungsnetzes zugeordnete Einrichtung innerhalb des Herkunftsnachweisregisters oder des Regionalnachweisregisters, die von der Registerverwaltung für den Empfang von elektronischen Dokumenten und Nachrichten sowie für die Bekanntgabe von Entscheidungen bereitgestellt wird;
 
-10. Speicher eine Anlage im Sinne des § 3 Nummer 1 zweiter Halbsatz des Erneuerbare-Energien-Gesetzes;
+8. Registerteilnehmer
 
-11. Umweltgutachter oder Umweltgutachterorganisation a)ein Umweltgutachter oder eine Umweltgutachterorganisation im Sinne des § 2 Absatz 2 oder Absatz 3 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 13 des Gesetzes vom 27. Juni 2017 (BGBl. I S. 1966) geändert worden ist, in der jeweils geltenden Fassung, sofern der Umweltgutachter oder die Umweltorganisation über Folgendes verfügt: aa)eine Zulassung für den Bereich Elektrizitätserzeugung aus erneuerbaren Energien entsprechend dem Zulassungsbereich 35.11.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung in der Fassung der Bekanntmachung vom 12. September 2002 (BGBl. I S. 3654), die zuletzt durch Artikel 65 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist,bb)eine Zulassung für den Bereich Elektrizitätserzeugung aus Wasserkraft entsprechend dem Zulassungsbereich 35.11.7 nach dem Anhang zur UAG-Zulassungsverfahrensverordnungcc)eine Zulassung für den Bereich Sammlung, Behandlung und Beseitigung von Abfällen; Rückgewinnung entsprechend dem Zulassungsbereich 38 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, oderdd)eine Zulassung für den Bereich Wärmeversorgung entsprechend dem Zulassungsbereich 35.30.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, sowieb)ein Umweltgutachter oder eine Umweltgutachterorganisation, der oder die aa)in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum über eine Zulassung für die in Buchstabe a genannten Bereiche verfügt undbb)nach Maßgabe des § 18 Absatz 1 und 2 des Umweltauditgesetzes im Bundesgebiet tätig werden darf; ein Umweltgutachter oder eine Umweltgutachterorganisation im Sinne des § 2 Absatz 2 oder Absatz 3 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 13 des Gesetzes vom 27. Juni 2017 (BGBl. I S. 1966) geändert worden ist, in der jeweils geltenden Fassung, sofern der Umweltgutachter oder die Umweltorganisation über Folgendes verfügt: aa)eine Zulassung für den Bereich Elektrizitätserzeugung aus erneuerbaren Energien entsprechend dem Zulassungsbereich 35.11.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung in der Fassung der Bekanntmachung vom 12. September 2002 (BGBl. I S. 3654), die zuletzt durch Artikel 65 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist,bb)eine Zulassung für den Bereich Elektrizitätserzeugung aus Wasserkraft entsprechend dem Zulassungsbereich 35.11.7 nach dem Anhang zur UAG-Zulassungsverfahrensverordnungcc)eine Zulassung für den Bereich Sammlung, Behandlung und Beseitigung von Abfällen; Rückgewinnung entsprechend dem Zulassungsbereich 38 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, oderdd)eine Zulassung für den Bereich Wärmeversorgung entsprechend dem Zulassungsbereich 35.30.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, sowie eine Zulassung für den Bereich Elektrizitätserzeugung aus erneuerbaren Energien entsprechend dem Zulassungsbereich 35.11.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung in der Fassung der Bekanntmachung vom 12. September 2002 (BGBl. I S. 3654), die zuletzt durch Artikel 65 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist, eine Zulassung für den Bereich Elektrizitätserzeugung aus Wasserkraft entsprechend dem Zulassungsbereich 35.11.7 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung eine Zulassung für den Bereich Sammlung, Behandlung und Beseitigung von Abfällen; Rückgewinnung entsprechend dem Zulassungsbereich 38 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, oder eine Zulassung für den Bereich Wärmeversorgung entsprechend dem Zulassungsbereich 35.30.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, sowie ein Umweltgutachter oder eine Umweltgutachterorganisation, der oder die aa)in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum über eine Zulassung für die in Buchstabe a genannten Bereiche verfügt undbb)nach Maßgabe des § 18 Absatz 1 und 2 des Umweltauditgesetzes im Bundesgebiet tätig werden darf; in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum über eine Zulassung für die in Buchstabe a genannten Bereiche verfügt und nach Maßgabe des § 18 Absatz 1 und 2 des Umweltauditgesetzes im Bundesgebiet tätig werden darf;
+a) im Herkunftsnachweisregister: ein Kontoinhaber, ein registrierter Dienstleister, ein Umweltgutachter und eine Umweltgutachterorganisation, oder
 
-12. Verwendungsgebiet das Postleitzahlengebiet oder das Gemeindegebiet, wenn dieses mehrere Postleitzahlengebiete umfasst, am Ort der Belieferung des Letztverbrauchers mit Strom;
+b) im Regionalnachweisregister: ein Kontoinhaber und ein registrierter Dienstleister;
 
-13. Verwendungsregion das Verwendungsgebiet sowie alle Postleitzahlengebiete, die sich ganz oder teilweise im Umkreis von 50 Kilometern um das Verwendungsgebiet befinden.
+9. Registerverwaltung
+
+das Umweltbundesamt als zuständige Stelle nach § 79 Absatz 4 und nach § 79a Absatz 4 des Erneuerbare-Energien-Gesetzes;
+
+10. Speicher
+
+eine Anlage im Sinne des § 3 Nummer 1 zweiter Halbsatz des Erneuerbare-Energien-Gesetzes;
+
+11. Umweltgutachter oder Umweltgutachterorganisation
+
+a) ein Umweltgutachter oder eine Umweltgutachterorganisation im Sinne des § 2 Absatz 2 oder Absatz 3 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 13 des Gesetzes vom 27. Juni 2017 (BGBl. I S. 1966) geändert worden ist, in der jeweils geltenden Fassung, sofern der Umweltgutachter oder die Umweltorganisation über Folgendes verfügt:
+
+aa) eine Zulassung für den Bereich Elektrizitätserzeugung aus erneuerbaren Energien entsprechend dem Zulassungsbereich 35.11.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung in der Fassung der Bekanntmachung vom 12. September 2002 (BGBl. I S. 3654), die zuletzt durch Artikel 65 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist,
+
+bb) eine Zulassung für den Bereich Elektrizitätserzeugung aus Wasserkraft entsprechend dem Zulassungsbereich 35.11.7 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung
+
+cc) eine Zulassung für den Bereich Sammlung, Behandlung und Beseitigung von Abfällen; Rückgewinnung entsprechend dem Zulassungsbereich 38 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, oder
+
+dd) eine Zulassung für den Bereich Wärmeversorgung entsprechend dem Zulassungsbereich 35.30.6 nach dem Anhang zur UAG-Zulassungsverfahrensverordnung, sowie
+
+b) ein Umweltgutachter oder eine Umweltgutachterorganisation, der oder die
+
+aa) in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum über eine Zulassung für die in Buchstabe a genannten Bereiche verfügt und
+
+bb) nach Maßgabe des § 18 Absatz 1 und 2 des Umweltauditgesetzes im Bundesgebiet tätig werden darf;
+
+12. Verwendungsgebiet
+
+das Postleitzahlengebiet oder das Gemeindegebiet, wenn dieses mehrere Postleitzahlengebiete umfasst, am Ort der Belieferung des Letztverbrauchers mit Strom;
+
+13. Verwendungsregion
+
+das Verwendungsgebiet sowie alle Postleitzahlengebiete, die sich ganz oder teilweise im Umkreis von 50 Kilometern um das Verwendungsgebiet befinden.
 
 ### § 3 — Kommunikation mit der Registerverwaltung
 
@@ -96,11 +136,15 @@ Im Sinne dieser Verordnung ist
 
 5. die von der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (Bundesnetzagentur) vergebene Betriebsnummer und die vom Bundesverband der Energie- und Wasserwirtschaft e. V. vergebene Marktpartneridentifikationsnummer, falls die Registrierung als Stromlieferant erfolgen soll.
 
+Wird der Antragsteller nach Absatz 3 vertreten, so sind der Registerverwaltung zusätzlich der Vor- und der Nachname, die Adresse sowie die Telefonnummer und die E-Mail-Adresse des Vertreters zu übermitteln. Mit der Antragstellung erhält der Antragsteller, im Fall einer nach Absatz 3 zulässigen Vertretung der Vertreter, von der Registerverwaltung einen Benutzernamen und ein Passwort (Zugangsdaten) für das Konto.
+
 (5) Der Antragsteller hat seine Identität durch ein von der Registerverwaltung in den Nutzungsbedingungen nach § 52 Satz 1 bestimmtes Verfahren nachzuweisen. Bei der Eröffnung weiterer Konten durch denselben Antragsteller ist ein erneuter Nachweis der Identität nicht erforderlich. Ein Identitätsnachweis ist auch nicht erforderlich, wenn die Identität des Antragstellers oder seines Vertreters bereits bei der Eröffnung eines Kontos im Regionalnachweisregister nachgewiesen wurde. Wird der Antragsteller bei der Antragstellung vertreten, so hat anstelle des Antragstellers der Vertreter den Nachweis seiner Identität nach Maßgabe der Sätze 1 bis 3 entsprechend zu führen und zusätzlich seine Vertretungsmacht für den Antrag auf Kontoeröffnung und für die Kontoführung durch geeignete Dokumente nachzuweisen. Im Fall des Absatzes 3 Satz 3 ist ein Identitätsnachweis des Dienstleisters nicht erforderlich; die Pflicht des Dienstleisters zum Identitätsnachweis im Rahmen der Dienstleisterregistrierung nach § 8 Absatz 5 bleibt unberührt. Die Registerverwaltung ist berechtigt, in den Nutzungsbedingungen nach § 52 Satz 1 festzulegen, dass bestimmte Nutzungen des Herkunftsnachweisregisters der Authentifizierung bedürfen und welche zusätzlichen Angaben dafür erforderlich sind.
 
 (6) Die Registerverwaltung eröffnet für den Antragsteller das Konto, wenn sie festgestellt hat, dass der Antragsteller zur Antragstellung berechtigt ist und die erforderlichen Daten und Angaben nach Absatz 4 und die erforderlichen Nachweise nach Absatz 5 vollständig übermittelt wurden, und erklärt ihn zum Hauptnutzer. Wurde der Antragsteller bei der Antragstellung vertreten, so erklärt die Registerverwaltung die natürliche Person, die den Antrag für den Antragsteller gestellt hat, mit der Kontoeröffnung zum Hauptnutzer.
 
 (7) Die Registerverwaltung lehnt den Antrag auf Eröffnung eines Kontos ab, wenn der Antragsteller nicht zur Antragstellung berechtigt ist, die erforderlichen Daten und Angaben nach Absatz 4 oder die erforderlichen Nachweise nach Absatz 5 nicht vollständig übermittelt wurden oder der Antragsteller oder sein Vertreter von der Teilnahme am Register nach § 51 ausgeschlossen ist. Die Registerverwaltung soll den Antrag ablehnen, wenn die Voraussetzungen für eine Sperrung des Kontos nach § 49 oder für eine Schließung des Kontos nach § 50 vorliegen.
+
+> (+++ § 6: Zur Anwendung vgl. § 7 Abs. 2 Satz 1 +++) (+++ § 6 Abs. 3 bis 7: Zur Anwendung vgl. § 8 Abs. 5 Satz 3 Halbsatz 1 +++) (+++ § 6 Abs. 5: Zur Anwendung vgl. § 10 Abs. 3 Satz 4 +++)
 
 ### § 7 — Kontoeröffnung im Regionalnachweisregister
 
@@ -121,6 +165,8 @@ Im Sinne dieser Verordnung ist
 2. eine juristische Person des privaten oder öffentlichen Rechts oder
 
 3. eine rechtsfähige Personengesellschaft.
+
+Umweltgutachter oder Umweltgutachterorganisationen, die nach dieser Verordnung tätig sind, dürfen nicht als Dienstleister beauftragt und bevollmächtigt werden.
 
 (3) Ein bevollmächtigter Dienstleister kann grundsätzlich alle Handlungen im Zusammenhang mit der Nutzung des Herkunftsnachweisregisters oder des Regionalnachweisregisters, zu denen der Kontoinhaber berechtigt und verpflichtet ist, vornehmen, es sei denn, dem stehen berechtigte Interessen der Registerverwaltung entgegen.
 
@@ -164,6 +210,8 @@ Im Sinne dieser Verordnung ist
 
 4. die E-Mail-Adresse.
 
+Bei Umweltgutachterorganisationen sind darüber hinaus der Name und die Adresse der Umweltgutachterorganisation zu übermitteln. Die Registerverwaltung ist berechtigt, in den Nutzungsbedingungen nach § 52 Satz 1 festzulegen, dass Nutzungen des Herkunftsnachweisregisters durch den Umweltgutachter oder durch die Umweltgutachterorganisation der Authentifizierung bedürfen.
+
 (3) Der Umweltgutachter oder die Umweltgutachterorganisation hat der Registerverwaltung einen Identitätsnachweis und einen Nachweis der Zulassung als Umweltgutachter oder Umweltgutachterorganisation vorzulegen. Als Zulassungsnachweis ist der Registerverwaltung eine Kopie des Zulassungsbescheids oder der Zulassungsbescheide zu übermitteln. Für die Erbringung des Zulassungsnachweises bestimmt die Registerverwaltung ein geeignetes Verfahren. Für den Identitätsnachweis ist § 6 Absatz 5 entsprechend anzuwenden.
 
 (4) Der Umweltgutachter oder die Umweltgutachterorganisation hat der Registerverwaltung den Verlust von einem oder mehreren Zulassungsbereichen nach § 2 Nummer 11 Buchstabe a unverzüglich mitzuteilen.
@@ -200,11 +248,19 @@ Im Sinne dieser Verordnung ist
 
 7. noch keine zwölf Kalendermonate seit dem Ende des Erzeugungszeitraums nach § 17 Absatz 1 Satz 1 vergangen sind,
 
-8. bei einer Biomasseanlage, die eine installierte Leistung von mehr als 100 Kilowatt aufweist und die a)nach der für die Errichtung und den Betrieb der Anlage erforderlichen Genehmigung ausschließlich Biomasse einsetzen darf oderb)nach der für die Errichtung und den Betrieb der Anlage erforderlichen Genehmigung neben Biomasse auch sonstige Energieträger einsetzen darf oder fossile Energieträger für die Anfahr-, die Zünd- oder die Stützfeuerung einsetzt, nach der für die Errichtung und den Betrieb der Anlage erforderlichen Genehmigung ausschließlich Biomasse einsetzen darf oder nach der für die Errichtung und den Betrieb der Anlage erforderlichen Genehmigung neben Biomasse auch sonstige Energieträger einsetzen darf oder fossile Energieträger für die Anfahr-, die Zünd- oder die Stützfeuerung einsetzt, ein Umweltgutachter oder eine Umweltgutachterorganisation vor der Ausstellung bestätigt hat, dass die im Register eingetragene Strommenge der Strommenge nach Nummer 3 entspricht und für diese Strommenge unter Beachtung des § 42 Absatz 1 die Voraussetzungen nach Nummer 2 erfüllt sind; im Fall der nicht fristgerechten Erfüllung der Pflichten nach § 42 Absatz 1 Satz 1 oder nach § 42 Absatz 3 Satz 2 gelten diese Strommengen nicht als aus erneuerbaren Energien produzierte Strommengen,
+8. bei einer Biomasseanlage, die eine installierte Leistung von mehr als 100 Kilowatt aufweist und die
+
+a) nach der für die Errichtung und den Betrieb der Anlage erforderlichen Genehmigung ausschließlich Biomasse einsetzen darf oder
+
+b) nach der für die Errichtung und den Betrieb der Anlage erforderlichen Genehmigung neben Biomasse auch sonstige Energieträger einsetzen darf oder fossile Energieträger für die Anfahr-, die Zünd- oder die Stützfeuerung einsetzt,
+
+ein Umweltgutachter oder eine Umweltgutachterorganisation vor der Ausstellung bestätigt hat, dass die im Register eingetragene Strommenge der Strommenge nach Nummer 3 entspricht und für diese Strommenge unter Beachtung des § 42 Absatz 1 die Voraussetzungen nach Nummer 2 erfüllt sind; im Fall der nicht fristgerechten Erfüllung der Pflichten nach § 42 Absatz 1 Satz 1 oder nach § 42 Absatz 3 Satz 2 gelten diese Strommengen nicht als aus erneuerbaren Energien produzierte Strommengen,
 
 9. bei einer Anlage mit einer installierten Leistung von mehr als 250 Kilowatt und wenn die Strommenge nicht vom Betreiber des Elektrizitätsversorgungsnetzes mitgeteilt wurde, ein Umweltgutachter oder eine Umweltgutachterorganisation vor der Ausstellung bestätigt hat, dass die im Register eingetragene Strommenge der Strommenge nach Nummer 3 entspricht, es sei denn, es handelt sich um Anlagen nach Nummer 8, §§ 13 oder 14, und
 
 10. durch die Ausstellung des Herkunftsnachweises die Sicherheit, die Richtigkeit oder die Zuverlässigkeit des Herkunftsnachweisregisters nicht gefährdet wird.
+
+Eine Gefährdung im Sinne des Satzes 1 Nummer 10 ist in der Regel gegeben, wenn in der Person des Antragstellers ein Grund für die Kontosperrung nach § 49 oder für den Ausschluss von der Teilnahme am Herkunftsnachweisregister nach § 51 vorliegt.
 
 (1a) Auf Antrag des Anlagenbetreibers enthält der Herkunftsnachweis zusätzlich die Angabe, dass der Strom in einer hocheffizienten KWK-Anlage erzeugt wurde. Bei Anlagen mit einer installierten Leistung von mehr als 100 Kilowatt muss hierfür ein Umweltgutachter oder eine Umweltgutachterorganisation vor der Ausstellung die Erzeugung des Stroms in hocheffizienten KWK-Anlagen sowie die folgenden Angaben bestätigt haben:
 
@@ -218,15 +274,17 @@ Im Sinne dieser Verordnung ist
 
 5. die Gesamtprimärenergieeinsparung,
 
-6. die erzeugten CO2-Emissionen,
+6. die erzeugten CO₂-Emissionen,
 
-7. die absoluten CO2-Emissionseinsparungen,
+7. die absoluten CO₂-Emissionseinsparungen,
 
 8. die Nutzwärme aus Kraftwärmekopplung,
 
 9. den elektrischen Wirkungsgrad und
 
 10. den thermischen Wirkungsgrad.
+
+Die Registerverwaltung kann für die Nachweisführung nach Satz 2 in den Nutzungsbedingungen nach § 52 Satz 1 vereinfachte Vorgaben treffen. Im Fall der nicht fristgerechten Erfüllung der Pflichten nach § 42a Absatz 1 gelten diese Strommengen nicht als in hocheffizienter Kraft-Wärme-Kopplung produzierte Strommengen.
 
 (2) (weggefallen)
 
@@ -246,7 +304,13 @@ Im Sinne dieser Verordnung ist
 
 1. der in das Netz eingespeisten Strommenge und
 
-2. dem Quotienten aus a)der in den Speicher aus der jeweiligen einspeisenden Anlage eingespeisten Strommenge undb)der Summe der Strommengen aller in den Speicher einspeisenden Anlagen. der in den Speicher aus der jeweiligen einspeisenden Anlage eingespeisten Strommenge und der Summe der Strommengen aller in den Speicher einspeisenden Anlagen.
+2. dem Quotienten aus
+
+a) der in den Speicher aus der jeweiligen einspeisenden Anlage eingespeisten Strommenge und
+
+b) der Summe der Strommengen aller in den Speicher einspeisenden Anlagen.
+
+§ 41 Absatz 3 bis 6 ist entsprechend anzuwenden.
 
 > (+++ § 12 Abs. 1 Satz 2 u. Abs. 5: Zur Anwendung vgl. § 18 Abs. 2 +++)
 
@@ -294,11 +358,15 @@ Im Sinne dieser Verordnung ist
 
 3. die Bezeichnung der Anlage.
 
+Herkunftsnachweise mit der zusätzlichen Angabe, dass der Strom in hocheffizienten KWK-Anlagen erzeugt worden ist, enthalten zusätzlich die Angaben nach § 9 Absatz 2 der Erneuerbare-Energien-Verordnung.
+
 (2) Auf Antrag des Anlagenbetreibers kann der Herkunftsnachweis zusätzlich Angaben zu der Art und Weise der Stromerzeugung in der Anlage enthalten (Qualitätsmerkmale). Die Qualitätsmerkmale werden in den Herkunftsnachweis nur aufgenommen, wenn ihre Richtigkeit durch einen Umweltgutachter oder eine Umweltgutachterorganisation bestätigt worden ist. Die Bestätigung nach Satz 2 erfolgt
 
 1. bei dem Antrag auf Ausstellung des Herkunftsnachweises oder
 
 2. bei der Registrierung der Anlage, soweit es sich um anlagenspezifische Angaben handelt, die bereits bei der Anlagenregistrierung feststehen.
+
+Wird der Herkunftsnachweis ins Ausland übertragen, werden die Qualitätsmerkmale gelöscht.
 
 (3) Die Registerverwaltung ist berechtigt, zusätzliche oder einschränkende Vorgaben zum Inhalt der Angaben nach Absatz 2 zu machen. Die Registerverwaltung beschreibt einzelne Qualitätsmerkmale nach Absatz 2 und die Voraussetzungen für deren Bestätigung in den Nutzungsbedingungen nach § 52 Satz 1. Die Aufnahme eines Qualitätsmerkmals kann mit einer Nebenbestimmung versehen werden; dies ist auch nachträglich zulässig, wenn es erforderlich ist, um die Richtigkeit des Registers sicherzustellen.
 
@@ -312,11 +380,15 @@ Im Sinne dieser Verordnung ist
 
 2. das Ende der Stromerzeugung der letzte Tag desselben Kalendermonats.
 
+Liegt die in diesem Zeitraum erzeugte Strommenge aus erneuerbaren Energien unter 1 Megawattstunde, so ist das Ende der Stromerzeugung der letzte Tag des Kalendermonats, in dem die Erzeugung von 1 Megawattstunde Strom abgeschlossen wurde.
+
 (3) Für Anlagen, die nicht von Absatz 2 erfasst werden, ist
 
 1. der Beginn der Stromerzeugung der erste Tag nach der vorletzten Ablesung der Stromerzeugungsdaten und
 
 2. das Ende der Stromerzeugung der Tag der letzten Ablesung der Stromerzeugungsdaten.
+
+Liegt die in diesem Zeitraum erzeugte Strommenge aus erneuerbaren Energien unter 1 Megawattstunde, so ist das Ende der Stromerzeugung der Tag der Ablesung, vor dem die Erzeugung von 1 Megawattstunde Strom abgeschlossen wurde.
 
 (4) Für die Ausstellung eines Herkunftsnachweises werden nur Strommengen berücksichtigt, bei denen der Beginn und das Ende ihrer Erzeugung nicht wesentlich weiter als zwölf Monate auseinanderliegen.
 
@@ -382,7 +454,11 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 
 1. bei natürlichen Personen: den Vor- und den Nachnamen; bei juristischen Personen: den Namen und den Sitz,
 
-2. den Standort der Anlage: a)die geografischen Koordinaten in einem von der Registerverwaltung in den Nutzungsbedingungen nach § 52 Satz 1 zu bestimmenden Format undb)die Adresse; bei Anlagen, die nicht über eine eigene Adresse verfügen, ist die nächstgelegene Adresse anzugeben; bei Windenergieanlagen auf See nach § 3 Nummer 7 des Windenergie-auf-See-Gesetzes sowie Anlagen im Küstenmeer entfällt die Angabe der Adresse, die geografischen Koordinaten in einem von der Registerverwaltung in den Nutzungsbedingungen nach § 52 Satz 1 zu bestimmenden Format und die Adresse; bei Anlagen, die nicht über eine eigene Adresse verfügen, ist die nächstgelegene Adresse anzugeben; bei Windenergieanlagen auf See nach § 3 Nummer 7 des Windenergie-auf-See-Gesetzes sowie Anlagen im Küstenmeer entfällt die Angabe der Adresse,
+2. den Standort der Anlage:
+
+a) die geografischen Koordinaten in einem von der Registerverwaltung in den Nutzungsbedingungen nach § 52 Satz 1 zu bestimmenden Format und
+
+b) die Adresse; bei Anlagen, die nicht über eine eigene Adresse verfügen, ist die nächstgelegene Adresse anzugeben; bei Windenergieanlagen auf See nach § 3 Nummer 7 des Windenergie-auf-See-Gesetzes sowie Anlagen im Küstenmeer entfällt die Angabe der Adresse,
 
 3. den Namen und die Adresse des Netzbetreibers, in dessen Netz die Anlage einspeist; soweit Strom aus der Anlage in ein Netz eingespeist wird, das kein Netz für die allgemeine Versorgung ist, und soweit dieser Strom von Letztverbrauchern verbraucht wird, die an dieses Netz angeschlossen sind, sind der Name und die Adresse dieses Netzbetreibers anzugeben, es sei denn, dem Netzbetreiber liegen die Daten nach § 41 Absatz 1 und 2 vor,
 
@@ -425,6 +501,8 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 2. die prozentuale Aufteilung der produzierten Strommengen auf die Staaten, in denen sich das Grenzkraftwerk befindet, und
 
 3. den völkerrechtlichen Vertrag, der der Aufteilung der Strommenge zugrunde liegt, oder die Konzession, die auf dem völkerrechtlichen Vertrag beruht.
+
+Bei Grenzkraftwerken ist das gesamte Grenzkraftwerk zu registrieren. Bei Grenzkraftwerken, für die kein völkerrechtlicher Vertrag und keine auf einem völkerrechtlichen Vertrag beruhende Konzession vorliegen, hat der Anlagenbetreiber ausschließlich für die Stromerzeugungseinrichtung, die auf deutschem Staatsgebiet liegt, einen Antrag auf Registrierung zu stellen.
 
 (3) Eine Anlage, die Strommengen in Elektrizitätsversorgungsnetze unterschiedlicher Betreiber einspeist, ist für jeden dieser Betreiber gesondert nach Absatz 1 zu registrieren.
 
@@ -492,9 +570,15 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 
 (3) Für die erneute Anlagenregistrierung hat der Anlagenbetreiber zu prüfen, ob die folgenden im jeweiligen Register gespeicherten Daten zu seiner Anlage weiterhin aktuell sind:
 
-1. bei im Herkunftsnachweisregister registrierten a)Anlagen die in § 21 Absatz 1 Satz 2 genannten Daten,b)Grenzkraftwerken die in § 21 Absatz 2 Satz 1 genannten Daten, Anlagen die in § 21 Absatz 1 Satz 2 genannten Daten, Grenzkraftwerken die in § 21 Absatz 2 Satz 1 genannten Daten,
+1. bei im Herkunftsnachweisregister registrierten
+
+a) Anlagen die in § 21 Absatz 1 Satz 2 genannten Daten,
+
+b) Grenzkraftwerken die in § 21 Absatz 2 Satz 1 genannten Daten,
 
 2. bei im Regionalnachweisregister registrierten Anlagen die in § 23 Absatz 1 genannten Daten.
+
+Sind die im jeweiligen Register gespeicherten Daten weiterhin aktuell, so hat der Anlagenbetreiber diese gegenüber der Registerverwaltung zu bestätigen, andernfalls zu aktualisieren.
 
 (4) Wird die erneute Registrierung der Anlage nicht innerhalb von drei Monaten nach Ablauf der Gültigkeitsdauer der ursprünglichen Anlagenregistrierung beantragt, so kann eine neue Registrierung im Herkunftsnachweisregister nur nach § 21, im Regionalnachweisregister nur nach § 23 erfolgen.
 
@@ -524,6 +608,8 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 
 4. der Schweiz.
 
+Die Registerverwaltung kann die Übertragung ablehnen, wenn für die Übertragung keine elektronische und automatisierte Schnittstelle angeboten wird, mit der die Registerverwaltung verbunden ist.
+
 (3) Der Antrag auf Übertragung eines Herkunftsnachweises wird abgelehnt, wenn dem abgebenden Kontoinhaber beim Erwerb des zu übertragenden Herkunftsnachweises bekannt war, dass die für die Ausstellung erforderliche Strommenge aus erneuerbaren Energien nicht erzeugt worden ist.
 
 > (+++ § 28 Abs. 1: Zur Anwendung vgl. § 29 Abs. 6 +++)
@@ -538,6 +624,8 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 
 3. soweit durch die Übertragung die Sicherheit, die Richtigkeit oder die Zuverlässigkeit des Regionalnachweisregisters nicht gefährdet werden.
 
+Die Übertragung mehrerer Regionalnachweise, die Gegenstand des Antrags nach Satz 1 sind, erfolgt in einem Vorgang.
+
 (2) Eine Gefährdung im Sinne des Absatzes 1 Satz 1 Nummer 3 liegt in der Regel vor, wenn ein zu übertragender Regionalnachweis auf der Grundlage falscher Angaben nach § 18 Absatz 1 oder nach § 23 Absatz 1 oder Absatz 2 oder auf der Grundlage falscher Strommengendaten nach § 41 Absatz 2, 4 und 5 ausgestellt wurde.
 
 (3) Die Registerverwaltung bucht sämtliche in einem Vorgang übertragenen Regionalnachweise auf das Konto des abgebenden Kontoinhabers zurück, sofern
@@ -545,6 +633,8 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 1. der empfangende Kontoinhaber die Rückbuchung innerhalb von einem Monat nach der Übertragung beantragt und
 
 2. alle Regionalnachweise aus dem Übertragungsvorgang noch auf dem Konto des empfangenden Kontoinhabers vorhanden sind.
+
+Der Verfall von übertragenen Regionalnachweisen auf dem Konto des empfangenden Kontoinhabers beeinträchtigt die Rückbuchbarkeit der übrigen Regionalnachweise nicht.
 
 (4) Es ist verboten, die Übertragung eines Regionalnachweises zu beantragen, wenn der erforderliche Stromliefervertrag nach Absatz 1 Satz 1 nicht besteht.
 
@@ -582,11 +672,17 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 
 2. bei einer Lieferung über zwei Bilanzkreise zusätzlich der Bilanzkreis, aus dem der Stromlieferant seine Letztverbraucher beliefert.
 
+Der Anlagenbetreiber ist verpflichtet, die Strommenge, die den Herkunftsnachweisen zugrunde liegt, in den Bilanzkreis nach Satz 3 Nummer 1 zu liefern. Der Stromlieferant ist verpflichtet, den Strom nach Satz 4 an seine Letztverbraucher zu liefern. Im Fall einer Lieferung über zwei Bilanzkreise ist der Stromlieferant dazu verpflichtet, den Strom nach Satz 4 in den Bilanzkreis nach Satz 3 Nummer 2 aufzunehmen. Die Registerverwaltung ist berechtigt, nachträglich die Lieferung der Strommenge in den Bilanzkreis nach Satz 3 Nummer 1 und 2 zu prüfen.
+
 (3) Der Stromlieferant hat bei dem Antrag abweichend von Absatz 2 Satz 3 Nummer 1 anzugeben, dass die erzeugte Strommenge zur Versorgung des Fahrbetriebs von Schienenbahnen in ein außerhalb der Regelverantwortung eines Übertragungsnetzbetreibers liegendes Stromnetz für den Betrieb von Schienenbahnen (Bahnstromnetz) eingespeist wurde, wenn die dem Herkunftsnachweis zugrunde liegende Strommenge
 
 1. in einer Anlage erzeugt wurde, die an ein Bahnstromnetz angeschlossen ist, und
 
-2. von dem Anlagenbetreiber a)an einen Stromlieferanten unter ausschließlicher Nutzung des Bahnstromnetzes und von diesem Stromlieferanten an einen Betreiber einer Schienenbahn geliefert wurde oderb)direkt unter ausschließlicher Nutzung des Bahnstromnetzes an einen Betreiber einer Schienenbahn geliefert wurde. an einen Stromlieferanten unter ausschließlicher Nutzung des Bahnstromnetzes und von diesem Stromlieferanten an einen Betreiber einer Schienenbahn geliefert wurde oder direkt unter ausschließlicher Nutzung des Bahnstromnetzes an einen Betreiber einer Schienenbahn geliefert wurde.
+2. von dem Anlagenbetreiber
+
+a) an einen Stromlieferanten unter ausschließlicher Nutzung des Bahnstromnetzes und von diesem Stromlieferanten an einen Betreiber einer Schienenbahn geliefert wurde oder
+
+b) direkt unter ausschließlicher Nutzung des Bahnstromnetzes an einen Betreiber einer Schienenbahn geliefert wurde.
 
 (4) In den Fällen der Absätze 2 und 3 wird der Herkunftsnachweis nur entwertet, wenn die jeweils erforderlichen Angaben und Voraussetzungen durch einen Umweltgutachter oder eine Umweltgutachterorganisation bestätigt worden sind.
 
@@ -602,7 +698,15 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 
 3. die gelieferte Strommenge, für die Regionalnachweise verwendet werden, auf ganze Kilowattstunden aufzurunden ist und
 
-4. im Entwertungsantrag anzugeben sind a)das Verwendungsgebiet, in dem die Regionalnachweise verwendet werden sollen,b)die in dieses Verwendungsgebiet gelieferten Stromprodukte, für die die Regionalnachweise verwendet werden sollen,c)die Menge des Stroms, die je Stromprodukt nach Buchstabe b in das jeweilige Verwendungsgebiet geliefert und von den Stromkunden verbraucht wurde, undd)die Angabe, ob für den das Stromprodukt nach Buchstabe b verbrauchenden Stromkunden an der Abnahmestelle in dem Verwendungsgebiet die Pflicht zur Zahlung der EEG-Umlage nach den §§ 28 bis 42 des Energiefinanzierungsgesetzes begrenzt ist, und, sollte dies der Fall sein, die Höhe des Anteils „Erneuerbare Energien, finanziert aus der EEG-Umlage“ in Prozent. das Verwendungsgebiet, in dem die Regionalnachweise verwendet werden sollen, die in dieses Verwendungsgebiet gelieferten Stromprodukte, für die die Regionalnachweise verwendet werden sollen, die Menge des Stroms, die je Stromprodukt nach Buchstabe b in das jeweilige Verwendungsgebiet geliefert und von den Stromkunden verbraucht wurde, und die Angabe, ob für den das Stromprodukt nach Buchstabe b verbrauchenden Stromkunden an der Abnahmestelle in dem Verwendungsgebiet die Pflicht zur Zahlung der EEG-Umlage nach den §§ 28 bis 42 des Energiefinanzierungsgesetzes begrenzt ist, und, sollte dies der Fall sein, die Höhe des Anteils „Erneuerbare Energien, finanziert aus der EEG-Umlage“ in Prozent.
+4. im Entwertungsantrag anzugeben sind
+
+a) das Verwendungsgebiet, in dem die Regionalnachweise verwendet werden sollen,
+
+b) die in dieses Verwendungsgebiet gelieferten Stromprodukte, für die die Regionalnachweise verwendet werden sollen,
+
+c) die Menge des Stroms, die je Stromprodukt nach Buchstabe b in das jeweilige Verwendungsgebiet geliefert und von den Stromkunden verbraucht wurde, und
+
+d) die Angabe, ob für den das Stromprodukt nach Buchstabe b verbrauchenden Stromkunden an der Abnahmestelle in dem Verwendungsgebiet die Pflicht zur Zahlung der EEG-Umlage nach den §§ 28 bis 42 des Energiefinanzierungsgesetzes begrenzt ist, und, sollte dies der Fall sein, die Höhe des Anteils „Erneuerbare Energien, finanziert aus der EEG-Umlage“ in Prozent.
 
 (2) Stromlieferanten, die nach § 42 Absatz 5 Satz 2 des Energiewirtschaftsgesetzes Angaben zur regionalen Herkunft machen, müssen diese in der Stromkennzeichnung in grafischer Form, klar, verständlich und deutlich erkennbar abgesetzt von den übrigen Angaben zur Stromkennzeichnung ausweisen. Die Registerverwaltung ist berechtigt, die konkrete Gestaltung, insbesondere die textliche und grafische Darstellung, durch Allgemeinverfügung zu regeln. Die Allgemeinverfügung wird im Bundesanzeiger bekannt gemacht. Die Bekanntmachung wird zusätzlich auf der Internetseite der Registerverwaltung veröffentlicht.
 
@@ -615,6 +719,8 @@ Für die Festlegung des Erzeugungszeitraums bei Regionalnachweisen ist § 17 Abs
 2. diesem eine entsprechende Erzeugung einer Strommenge aus erneuerbaren Energien nicht zugrunde lag oder
 
 3. dieser einen besonders schwerwiegenden und offensichtlichen Fehler enthält.
+
+Hätte ein Herkunftsnachweis nach Satz 1 Nummer 2 oder Nummer 3 gelöscht werden müssen und ist dieser Herkunftsnachweis nicht mehr auf dem Konto des Anlagenbetreibers vorhanden, so kann durch die Registerverwaltung von Amts wegen ein anderer Herkunftsnachweis auf diesem Konto gelöscht werden.
 
 (2) Eine Verwendung gelöschter Herkunftsnachweise ist untersagt.
 
@@ -720,11 +826,15 @@ Die Registerteilnehmer, die Hauptnutzer, die Nutzer und die Betreiber von Elektr
 
 9. die Angabe des Wandlers und des Wandlerfaktors, soweit vorhanden.
 
+Die Registerverwaltung ist berechtigt, in den Nutzungsbedingungen nach § 52 Satz 1 weitere für den Betrieb des Herkunftsnachweisregisters oder Regionalnachweisregisters zu übermittelnde Daten zu bestimmen. Der Netzbetreiber hat der Registerverwaltung bei Änderungen der Daten nach Satz 1 oder Satz 2 die geänderten Daten unverzüglich zu übermitteln.
+
 (2) Der Netzbetreiber, an dessen Netz eine im Herkunftsnachweisregister registrierte Anlage angeschlossen ist, hat der Registerverwaltung auf deren Anforderung die von der registrierten Anlage netto in das Netz eingespeisten Strommengen, für die keine Zahlung nach § 19 Absatz 1 des Erneuerbare-Energien-Gesetzes beansprucht worden ist, zu übermitteln. Dabei hat er
 
 1. für Anlagen, die mit technischen Einrichtungen ausgestattet sind, mit denen der Netzbetreiber jederzeit die jeweilige Ist-Einspeisung abrufen kann, die Strommengen mindestens einmal monatlich bis zum achten Werktag eines Kalendermonats für den vorangegangenen Kalendermonat in viertelstündlicher Auflösung zu übermitteln, und
 
 2. für andere Anlagen die Strommengen mindestens einmal jährlich zum 28. Tag des auf die Ablesung folgenden Kalendermonats zu übermitteln.
+
+Der Netzbetreiber, an dessen Netz eine im Regionalnachweisregister registrierte Anlage angeschlossen ist, hat der Registerverwaltung die von der registrierten Anlage netto in das Netz eingespeisten Strommengen, für die ein Anspruch auf die Marktprämie nach dem Erneuerbare-Energien-Gesetz besteht, nach Satz 2 Nummer 1 zu übermitteln. Die Registerverwaltung ist befugt, weitere für den Betrieb des Herkunftsnachweisregisters oder Regionalnachweisregisters erforderliche Daten in den Nutzungsbedingungen nach § 52 Satz 1 zu bestimmen.
 
 (3) Soweit Strom aus einer im Herkunftsnachweisregister registrierten Anlage in ein nicht unter § 3 Nummer 35 des Erneuerbare-Energien-Gesetzes fallendes Elektrizitätsversorgungsnetz eingespeist und von Letztverbrauchern in diesem Elektrizitätsversorgungsnetz verbraucht wird, ist der Netzbetreiber, an dessen Netz dieses Elektrizitätsversorgungsnetz angeschlossen ist, zur Übermittlung der Daten nach den Absätzen 1 und 2 verpflichtet, wenn ihm diese Daten vorliegen; im Übrigen ist der Betreiber des Elektrizitätsversorgungsnetzes, in das eingespeist und in dem der Strom von Letztverbrauchern verbraucht wurde, zur Übermittlung verpflichtet. Soweit Strom aus einer im Herkunftsnachweisregister registrierten Anlage ohne Durchleitung durch ein Netz in unmittelbarer räumlicher Nähe zur Anlage von einem Dritten verbraucht wird, ist der Betreiber dieser Anlage verpflichtet, die Daten des direktverbrauchten Stroms nach den Absätzen 1 und 2 entsprechend Absatz 4 Satz 1 und 3 zu übermitteln, sofern diese Daten dem Netzbetreiber, an dessen Netz die Anlage angeschlossen ist, nicht vorliegen.
 
@@ -782,9 +892,25 @@ Die Registerteilnehmer, die Hauptnutzer, die Nutzer und die Betreiber von Elektr
 
 (1) Die Registerverwaltung kann im Herkunftsnachweisregister gespeicherte Daten, einschließlich der personenbezogenen Daten, an folgende Behörden und Stellen übermitteln:
 
-1. soweit dies im Einzelfall für die Aufgabenerfüllung der folgenden Behörden jeweils erforderlich ist, an: a)das Bundesministerium für Wirtschaft und Klimaschutz,b)die Bundesnetzagentur oderc)die Bundesanstalt für Landwirtschaft und Ernährung; das Bundesministerium für Wirtschaft und Klimaschutz, die Bundesnetzagentur oder die Bundesanstalt für Landwirtschaft und Ernährung;
+1. soweit dies im Einzelfall für die Aufgabenerfüllung der folgenden Behörden jeweils erforderlich ist, an:
 
-2. soweit dies im Einzelfall zur Erfüllung der in § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes genannten Aufgabe und zur Erfüllung der Berichtspflichten der Bundesrepublik Deutschland jeweils erforderlich ist, an: a)registerführende Behörden oder andere für die Registerführung zuständige Stellen von anderen Mitgliedstaaten der Europäischen Union im Sinne der Richtlinie (EU) 2018/2001,b)registerführende Behörden oder andere für die Registerführung zuständige Stellen anderer Vertragsparteien des Vertrags zur Gründung der Energiegemeinschaft (ABl. L 198 vom 20.7.2006, S. 18) in der jeweils geltenden Fassung,c)registerführende Behörden oder andere für die Registerführung zuständige Stellen von Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz, die mit den registerführenden Behörden oder anderen für die Registerführung zuständigen Stellen im Sinne des Buchstaben a vergleichbar sind,d)Organe und Einrichtungen der Europäischen Union odere)die Association of Issuing Bodies. registerführende Behörden oder andere für die Registerführung zuständige Stellen von anderen Mitgliedstaaten der Europäischen Union im Sinne der Richtlinie (EU) 2018/2001, registerführende Behörden oder andere für die Registerführung zuständige Stellen anderer Vertragsparteien des Vertrags zur Gründung der Energiegemeinschaft (ABl. L 198 vom 20.7.2006, S. 18) in der jeweils geltenden Fassung, registerführende Behörden oder andere für die Registerführung zuständige Stellen von Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz, die mit den registerführenden Behörden oder anderen für die Registerführung zuständigen Stellen im Sinne des Buchstaben a vergleichbar sind, Organe und Einrichtungen der Europäischen Union oder die Association of Issuing Bodies.
+a) das Bundesministerium für Wirtschaft und Klimaschutz,
+
+b) die Bundesnetzagentur oder
+
+c) die Bundesanstalt für Landwirtschaft und Ernährung;
+
+2. soweit dies im Einzelfall zur Erfüllung der in § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes genannten Aufgabe und zur Erfüllung der Berichtspflichten der Bundesrepublik Deutschland jeweils erforderlich ist, an:
+
+a) registerführende Behörden oder andere für die Registerführung zuständige Stellen von anderen Mitgliedstaaten der Europäischen Union im Sinne der Richtlinie (EU) 2018/2001,
+
+b) registerführende Behörden oder andere für die Registerführung zuständige Stellen anderer Vertragsparteien des Vertrags zur Gründung der Energiegemeinschaft (ABl. L 198 vom 20.7.2006, S. 18) in der jeweils geltenden Fassung,
+
+c) registerführende Behörden oder andere für die Registerführung zuständige Stellen von Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz, die mit den registerführenden Behörden oder anderen für die Registerführung zuständigen Stellen im Sinne des Buchstaben a vergleichbar sind,
+
+d) Organe und Einrichtungen der Europäischen Union oder
+
+e) die Association of Issuing Bodies.
 
 (2) Auf die im Regionalnachweisregister gespeicherten Daten ist Absatz 1 Nummer 1 Buchstabe a und b entsprechend anzuwenden. Daneben kann die Registerverwaltung im Regionalnachweisregister gespeicherte Daten über die ausgestellten Regionalnachweise, einschließlich der personenbezogenen Daten, an denjenigen Netzbetreiber übermitteln, der für die Auszahlung der Marktprämie nach dem Erneuerbare-Energien-Gesetz zuständig ist.
 
@@ -822,7 +948,13 @@ Im Herkunftsnachweisregister oder im Regionalnachweisregister gespeicherte Daten
 
 (2) Die Registerverwaltung soll ein Konto sperren, wenn
 
-1. der begründete Verdacht besteht, dass die Sicherheit, die Richtigkeit oder die Zuverlässigkeit des Herkunftsnachweisregisters oder Regionalnachweisregisters gefährdet wird; dies ist in der Regel der Fall, wenn der begründete Verdacht besteht, dass mindestens einer der folgenden Anträge unter Angabe falscher Daten gestellt worden ist oder gestellt werden könnte: a)ein Antrag auf Ausstellung von Herkunftsnachweisen oder Regionalnachweisen auf das Konto,b)ein Antrag auf Übertragung von Herkunftsnachweisen oder Regionalnachweisen von dem Konto oder auf das Konto oderc)ein Antrag auf Entwertung von Herkunftsnachweisen oder Regionalnachweisen von dem Konto, ein Antrag auf Ausstellung von Herkunftsnachweisen oder Regionalnachweisen auf das Konto, ein Antrag auf Übertragung von Herkunftsnachweisen oder Regionalnachweisen von dem Konto oder auf das Konto oder ein Antrag auf Entwertung von Herkunftsnachweisen oder Regionalnachweisen von dem Konto,
+1. der begründete Verdacht besteht, dass die Sicherheit, die Richtigkeit oder die Zuverlässigkeit des Herkunftsnachweisregisters oder Regionalnachweisregisters gefährdet wird; dies ist in der Regel der Fall, wenn der begründete Verdacht besteht, dass mindestens einer der folgenden Anträge unter Angabe falscher Daten gestellt worden ist oder gestellt werden könnte:
+
+a) ein Antrag auf Ausstellung von Herkunftsnachweisen oder Regionalnachweisen auf das Konto,
+
+b) ein Antrag auf Übertragung von Herkunftsnachweisen oder Regionalnachweisen von dem Konto oder auf das Konto oder
+
+c) ein Antrag auf Entwertung von Herkunftsnachweisen oder Regionalnachweisen von dem Konto,
 
 2. der Kontoinhaber Gebühren oder Auslagen in nicht nur unerheblicher Höhe nicht gezahlt hat,
 
@@ -832,9 +964,17 @@ Im Herkunftsnachweisregister oder im Regionalnachweisregister gespeicherte Daten
 
 (3) Die Registerverwaltung unterrichtet den Kontoinhaber über die Sperrung. Die Sperrung des Kontos hat zur Folge, dass
 
-1. keine Herkunftsnachweise oder Regionalnachweise a)auf das Konto ausgestellt werden können,b)von dem Konto oder auf das Konto übertragen werden können undc)entwertet werden können sowie auf das Konto ausgestellt werden können, von dem Konto oder auf das Konto übertragen werden können und entwertet werden können sowie
+1. keine Herkunftsnachweise oder Regionalnachweise
+
+a) auf das Konto ausgestellt werden können,
+
+b) von dem Konto oder auf das Konto übertragen werden können und
+
+c) entwertet werden können sowie
 
 2. keine Datenänderungen möglich sind.
+
+Ein Zugriff auf das Postfach ist während der Sperrung des Kontos weiterhin möglich. Die Bestimmungen zur Löschung und zum Verfall von Herkunftsnachweisen und Regionalnachweisen bleiben unberührt.
 
 (4) Die Sperrung des Kontos ist aufzuheben, wenn der Grund für die Sperrung nicht mehr besteht. Die Registerverwaltung unterrichtet den Kontoinhaber über die Entsperrung.
 
@@ -869,6 +1009,8 @@ Im Herkunftsnachweisregister oder im Regionalnachweisregister gespeicherte Daten
 2. sich unbefugt Zugriff auf Konten oder andere Vorgänge im Herkunftsnachweisregister oder Regionalnachweisregister verschafft haben oder dies versucht haben oder
 
 3. vorsätzlich oder fahrlässig unbefugten Dritten den Zugriff auf das Konto ermöglicht haben.
+
+Auf Hauptnutzer und Nutzer sind die Sätze 1 und 2 entsprechend anzuwenden.
 
 (3) Der Ausschluss von der Teilnahme am Herkunftsnachweisregister oder am Regionalnachweisregister erfolgt, indem der Zugang des ausgeschlossenen Registerteilnehmers oder des ausgeschlossenen Hauptnutzers oder Nutzers zu dem Konto durch die Registerverwaltung geschlossen wird. Wird ein Kontoinhaber von der Teilnahme ausgeschlossen, wird zusätzlich auch sein Konto geschlossen; § 50 Absatz 3 Satz 2 und 3 ist entsprechend anzuwenden.
 

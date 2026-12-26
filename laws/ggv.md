@@ -12,14 +12,21 @@ Diese Verordnung regelt
 
 1. die Anlegung und Führung von Gebäudegrundbuchblättern für Gebäudeeigentum nach Artikel 231 § 5 und Artikel 233 §§ 2b, 4 und 8 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche,
 
-2. die Eintragunga)eines Nutzungsrechts, b)eines Gebäudeeigentums ohne Nutzungsrecht und c)eines Vermerks zur Sicherung der Ansprüche aus der Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß Artikel 233 § 2a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche eines Nutzungsrechts, eines Gebäudeeigentums ohne Nutzungsrecht und eines Vermerks zur Sicherung der Ansprüche aus der Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß Artikel 233 § 2a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche in das Grundbuchblatt des betroffenen Grundstücks.
+2. die Eintragung
+
+a) eines Nutzungsrechts,
+
+b) eines Gebäudeeigentums ohne Nutzungsrecht und
+
+c) eines Vermerks zur Sicherung der Ansprüche aus der Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß Artikel 233 § 2a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche
+
+in das Grundbuchblatt des betroffenen Grundstücks.
 
 ### § 2 — Grundsatz für vorhandene Grundbuchblätter
 
 Die Führung von vorhandenen Gebäudegrundbuchblättern richtet sich nach den in § 150 Abs. 1 Nr. 4 Satz 1 und 2 der Grundbuchordnung bezeichneten Vorschriften. Diese Grundbuchblätter können auch gemäß § 3 fortgeführt, umgeschrieben oder neu gefaßt werden.
 
-### § 3 — Gestaltung und Führung neu anzulegender
-Gebäudegrundbuchblätter
+### § 3 — Gestaltung und Führung neu anzulegender Gebäudegrundbuchblätter
 
 (1) Für die Gestaltung und Führung von neu anzulegenden Gebäudegrundbuchblättern gelten die Vorschriften über die Anlegung und Führung eines Erbbaugrundbuches, soweit im Folgenden nichts Abweichendes bestimmt ist.
 
@@ -35,14 +42,15 @@ Gebäudegrundbuchblätter
 
 3. Veränderungen der unter den Nummern 1 und 2 genannten Vermerke, vorbehaltlich der Bestimmungen des Satzes 5.
 
+Bei der Eintragung des Inhalts des Nutzungsrechts sollen dessen Grundlage und Beschränkungen angegeben werden. Bezieht sich das Nutzungsrecht auf die Gesamtfläche mehrerer Grundstücke oder Flurstücke, gilt Satz 2 Nr. 1 für jedes der betroffenen Grundstücke oder Flurstücke. Die Spalte 6 ist zur Eintragung von sonstigen Veränderungen der in den Spalten 1 bis 3 eingetragenen Vermerke bestimmt. In der Spalte 8 ist die ganze oder teilweise Löschung des Gebäudeeigentums zu vermerken. Bei Eintragungen in den Spalten 6 und 8 ist in den Spalten 5 und 7 die laufende Nummer anzugeben, unter der die betroffene Eintragung in der Spalte 1 vermerkt ist.
+
 (5) Verliert ein früherer Vermerk durch die Eintragung einer Veränderung nach ihrem aus dem Grundbuch ersichtlichen Inhalt ganz oder teilweise seine Bedeutung, so ist er insoweit rot zu unterstreichen.
 
 (6) Bei dinglichen Nutzungsrechten zur Errichtung eines Eigenheims sowie für Freizeit- und Erholungzwecke sind mehrere Gebäude unter einer laufenden Nummer im Bestandsverzeichnis zu buchen, es sei denn, daß die Teilung des Gebäudeeigentums gleichzeitig beantragt wird. Im übrigen sind mehrere Gebäude jeweils unter einer besonderen laufenden Nummer im Bestandsverzeichnis oder in besonderen Blättern zu buchen, es sei denn, daß die Vereinigung gleichzeitig beantragt wird. Bei der Einzelbuchung mehrerer Gebäude gemäß Satz 2 können die in Absatz 4 Satz 2 bezeichneten Angaben zusammengefaßt werden, soweit die Übersichtlichkeit nicht leidet.
 
 (7) Für die Anlegung eines Grundbuchblattes für nutzungsrechtsloses Gebäudeeigentum gemäß Artikel 233 §§ 2b und 8 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche gelten die vorstehenden Absätze sinngemäß mit der Maßgabe, daß an die Stelle des Nutzungsrechts das Eigentum am Gebäude tritt. An die Stelle des Vermerks "Gebäudeeigentum auf Grund eines dinglichen Nutzungsrechts auf ..." tritt der Vermerk "Gebäudeeigentum gemäß Artikel 233 § 2b EGBGB auf ..." oder "Gebäudeeigentum gemäß Artikel 233 § 8 EGBGB auf...".
 
-### § 4 — Nachweis des Gebäudeeigentums oder des Rechts
-zum Besitz gemäß Artikel 233 § 2a EGBGB
+### § 4 — Nachweis des Gebäudeeigentums oder des Rechts zum Besitz gemäß Artikel 233 § 2a EGBGB
 
 (1) Zum Nachweis des Bestehens des Gebäudeeigentums gemäß Artikel 233 § 4 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche und des Eigentums daran genügt die Nutzungsurkunde, die über das diesem Gebäudeeigentum zugrundeliegende Nutzungsrecht ausgestellt ist und die Genehmigung zur Errichtung des Gebäudes auf dem zu belastenden Grundstück oder ein Kaufvertrag über das auf dem belasteten Grundstück errichtete Gebäude. Anstelle der Genehmigung oder des Kaufvertrages kann auch eine Bescheinigung der Gemeinde vorgelegt werden, wonach das Gebäude besteht. Eine Entziehung des Gebäudeeigentums oder des Nutzungsrechts ist nur zu berücksichtigen, wenn sie offenkundig, aktenkundig oder auf andere Weise dem Grundbuchamt bekannt ist.
 
@@ -52,7 +60,9 @@ zum Besitz gemäß Artikel 233 § 2a EGBGB
 
 1. die Vorlage des Vertrages, der die Gestattung zur Errichtung von Bauwerken enthalten muß, und
 
-2. a)die Zustimmung nach § 5 der Verordnung über die Sicherung des Volkseigentums bei Baumaßnahmen von Betrieben auf vertraglich genutzten nichtvolkseigenen Grundstücken vom 7. April 1983 (GBl. I Nr. 12 S. 129) oder b)ein Prüfbescheid der staatlichen Bauaufsicht nach § 7 Abs. 5 und § 11 der Verordnung der Deutschen Demokratischen Republik über die staatliche Bauaufsicht vom 30. Juli 1981 (GBl. I Nr. 26 S. 313), der sich auf den Zustand des Gebäudes während oder nach der Bauausführung bezieht; der Nachweis der Bauausführung durch andere öffentliche Urkunden ist zulässig. die Zustimmung nach § 5 der Verordnung über die Sicherung des Volkseigentums bei Baumaßnahmen von Betrieben auf vertraglich genutzten nichtvolkseigenen Grundstücken vom 7. April 1983 (GBl. I Nr. 12 S. 129) oder ein Prüfbescheid der staatlichen Bauaufsicht nach § 7 Abs. 5 und § 11 der Verordnung der Deutschen Demokratischen Republik über die staatliche Bauaufsicht vom 30. Juli 1981 (GBl. I Nr. 26 S. 313), der sich auf den Zustand des Gebäudes während oder nach der Bauausführung bezieht; der Nachweis der Bauausführung durch andere öffentliche Urkunden ist zulässig.
+2. a) die Zustimmung nach § 5 der Verordnung über die Sicherung des Volkseigentums bei Baumaßnahmen von Betrieben auf vertraglich genutzten nichtvolkseigenen Grundstücken vom 7. April 1983 (GBl. I Nr. 12 S. 129) oder
+
+b) ein Prüfbescheid der staatlichen Bauaufsicht nach § 7 Abs. 5 und § 11 der Verordnung der Deutschen Demokratischen Republik über die staatliche Bauaufsicht vom 30. Juli 1981 (GBl. I Nr. 26 S. 313), der sich auf den Zustand des Gebäudes während oder nach der Bauausführung bezieht; der Nachweis der Bauausführung durch andere öffentliche Urkunden ist zulässig.
 
 (4) Zum Nachweis der Ansprüche aus der Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß Artikel 233 § 2a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genügt:
 
@@ -78,26 +88,21 @@ zum Besitz gemäß Artikel 233 § 2a EGBGB
 
 (3) Bezieht sich das Nutzungsrecht auf mehrere Grundstücke oder Flurstücke, ist § 48 der Grundbuchordnung anzuwenden.
 
-### § 6 — Eintragung des Gebäudeeigentums gemäß Artikel 233 §§ 2b
-und 8 EGBGB
+### § 6 — Eintragung des Gebäudeeigentums gemäß Artikel 233 §§ 2b und 8 EGBGB
 
 Vor Anlegung des Gebäudegrundbuchblattes ist das Gebäudeeigentum von Amts wegen in der zweiten Abteilung des Grundbuchblattes für das von dem Gebäudeeigentum betroffenen Grundstück einzutragen. Für die Eintragung gelten die Vorschriften des § 5 Abs. 2 und 3 sinngemäß mit der Maßgabe, daß an die Stelle des Nutzungsrechts das Eigentum am Gebäude tritt. An die Stelle des Vermerks "Dingliches Nutzungsrecht ..." tritt der Vermerk "Gebäudeeigentum gemäß Artikel 233 § 2b EGBGB ..." oder "Gebäudeeigentum gemäß Artikel 233 § 8 EGBGB ...". § 5 Abs 1 gilt entsprechend.
 
-### § 7 — Vermerk zur Sicherung der Ansprüche aus der
-Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß
-Artikel 233 § 2a EGBGB
+### § 7 — Vermerk zur Sicherung der Ansprüche aus der Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß Artikel 233 § 2a EGBGB
 
 (1) Die Eintragung eines Vermerks zur Sicherung der Ansprüche aus der Sachenrechtsbereinigung aus dem Recht zum Besitz gemäß Artikel 233 § 2a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche erfolgt in der zweiten Abteilung und richtet sich nach Absatz 2.
 
 (2) In der Spalte 1 ist die laufende Nummer der Eintragung, in der Spalte 2 die laufende Nummer, unter der das betroffene Grundstück in dem Bestandsverzeichnis eingetragen ist, anzugeben. In der Spalte 3 ist einzutragen "Recht zum Besitz gemäß Artikel 233 § 2a EGBGB ..." unter Angabe des Besitzberechtigten, des Umfangs und Inhalts des Rechts, soweit dies aus den der Eintragung zugrundeliegenden Unterlagen hervorgeht, sowie der Grundlage der Eintragung (§ 4 Abs. 4). § 44 Abs. 2 der Grundbuchordnung gilt sinngemäß. § 9 Abs. 1 und 2 gilt sinngemäß mit der Maßgabe, daß an die Stelle der grundbuchmäßigen Bezeichnung des oder der betroffenen Grundstücke die laufende Nummer tritt, unter der diese im Bestandsverzeichnis eingetragen sind. Die Spalte 5 ist zur Eintragung von Veränderungen der in den Spalten 1 bis 3 eingetragenen Vermerke bestimmt, und zwar einschließlich der Beschränkungen in der Person des Besitzberechtigten in der Verfügung über das in den Spalten 1 bis 3 eingetragene Recht, auch wenn die Beschränkung nicht erst nachträglich eintritt. In der Spalte 7 erfolgt die Löschung der in den Spalten 3 und 5 eingetragenen Vermerke. Bei Eintragungen in den Spalten 5 und 7 ist in den Spalten 4 und 6 die laufende Nummer anzugeben, unter der die betroffene Eintragung in der Spalte 1 vermerkt ist.
 
-### § 8 — Nutzungsrecht, Gebäudeeigentum oder Recht zum Besitz
-für mehrere Berechtigte
+### § 8 — Nutzungsrecht, Gebäudeeigentum oder Recht zum Besitz für mehrere Berechtigte
 
 Soll ein dingliches Nutzungsrecht oder ein Gebäudeeigentum als Eigentum von Ehegatten eingetragen werden (§ 47 GBO), kann der für die Eintragung in das Grundbuch erforderliche Nachweis, daß eine Erklärung nach Artikel 234 § 4 Abs. 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche nicht abgegeben wurde, auch durch übereinstimmende Erklärung beider Ehegatten, bei dem Ableben eines von ihnen durch Versicherung des Überlebenden und bei dem Ableben beider durch Versicherung der Erben erbracht werden. Die Erklärung, die Versicherung und der Antrag bedürfen nicht der Form des § 29 der Grundbuchordnung. Für die bereits ohne Beachtung der Vorschrift des § 47 der Grundbuchordnung eingetragenen Rechte nach Satz 1 gilt Artikel 234 § 4a Abs. 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche entsprechend mit der Maßgabe, daß die Eintragung des maßgeblichen Verhältnisses nur auf Antrag eines Antragsberechtigten erfolgen soll.
 
-### § 9 — Nutzungsrecht oder Gebäudeeigentum auf bestimmten
-Grundstücksteilen
+### § 9 — Nutzungsrecht oder Gebäudeeigentum auf bestimmten Grundstücksteilen
 
 (1) Bezieht sich das Gebäudeeigentum nur auf eine Teilfläche des oder der belasteten oder betroffenen Grundstücke oder Flurstücke, so sind dem in § 3 Abs. 4 Satz 2 Nr. 1 oder § 6 Abs. 1 Satz 3 vorgesehenen Vermerk die Bezeichnung "... einer Teilfläche von ...", die Größe der Teilfläche sowie die grundbuchmäßige Bezeichnung des oder der belasteten oder betroffenen Grundstücke oder Flurstücke anzufügen. Soweit vorhanden, soll die Bezeichnung der Teilfläche aus dem Bestandsblatt des Grundbuchblattes für das Grundstück übernommen werden.
 
@@ -105,9 +110,7 @@ Grundstücksteilen
 
 (3) Für die Eintragung des Nutzungsrechts oder des Gebäudeeigentums im Grundbuch des oder der belasteten oder betroffenen Grundstücke gelten die Absätze 1 und 2 sinngemäß mit der Maßgabe, daß statt der grundbuchmäßigen Bezeichnung des oder der Grundstücke die laufende Nummer anzugeben ist, unter der das oder die Grundstücke im Bestandsverzeichnis eingetragen sind.
 
-### § 10 — Nutzungsrecht, Gebäudeeigentum oder Recht zum
-Besitz auf nicht bestimmten Grundstücken oder
-Grundstücksteilen
+### § 10 — Nutzungsrecht, Gebäudeeigentum oder Recht zum Besitz auf nicht bestimmten Grundstücken oder Grundstücksteilen
 
 (1) Besteht ein dingliches Nutzungsrecht, ein Gebäudeeigentum oder ein Recht zum Besitz an einem oder mehreren nicht grundbuchmäßig bestimmten Grundstücken oder an Teilen hiervon, so fordert das Grundbuchamt den Inhaber des Rechts auf, den räumlichen Umfang seines Rechts auf den betroffenen Grundstücken durch Vorlage eines Auszugs aus dem beschreibenden Teil des amtlichen Verzeichnisses oder einer anderen Beschreibung nachzuweisen, die nach den gesetzlichen Vorschriften das Liegenschaftskataster als amtliches Verzeichnis der Grundstücke ersetzt.
 
@@ -135,6 +138,8 @@ Grundstücksteilen
 
 3. sich eine Nutzungsbescheinigung nach Nummer 2 bereits bei der Grundakte befindet.
 
+Die Nutzungsbescheinigung wird von der Gemeinde, in deren Gebiet das Grundstück belegen ist, erteilt, wenn das Gebäude vom 20. Juli 1993 bis zum 1. Oktober 1994 von dem Antragsteller selbst, seinem Rechtsvorgänger oder auf Grund eines Vertrages mit einem von beiden durch einen Mieter oder Pächter genutzt wird. In den Fällen des Satzes 1 Nr. 2 und 3 wird der Widerspruch nach Absatz 1 auf Antrag des Grundstückseigentümers eingetragen, wenn dieser Antrag bis zum Ablauf des 31. Dezember 1996 bei dem Grundbuchamt eingegangen ist. Der Widerspruch wird in diesem Fall nach Ablauf von 3 Monaten gegenstandslos, es sei denn, daß vorher ein notarielles Vermittlungsverfahren eingeleitet oder eine Klage auf Grund des Sachenrechtsbereinigungsgesetzes oder eine Klage auf Aufhebung des Nutzungsrechts erhoben und dies bis zu dem genannten Zeitpunkt dem Grundbuchamt in der Form des § 29 der Grundbuchordnung nachgewiesen wird. Absatz 4 gilt entsprechend.
+
 ### § 12 — Aufhebung des Gebäudeeigentums
 
 (1) Die Aufhebung eines Nutzungsrechts oder Gebäudeeigentums nach Artikel 233 § 4 Abs. 5 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche oder nach § 16 Abs. 3 des Vermögensgesetzes ist in der zweiten Abteilung des Grundbuchs des oder der belasteten oder betroffenen Grundstücke oder Flurstücke einzutragen, wenn das Recht dort eingetragen ist; ein vorhandenes Gebäudegrundbuchblatt ist zu schließen.
@@ -147,8 +152,7 @@ Grundstücksteilen
 
 Auf die Bekanntmachungen bei Eintragungen im Grundbuch des mit einem dinglichen Nutzungsrecht belasteten oder von einem Gebäudeeigentum betroffenen Grundstücks oder Flurstücks sowie bei Eintragungen im Gebäudegrundbuchblatt ist § 17 des Erbbaurechtsgesetzes sinngemäß anzuwenden. Bei Eintragungen im Gebäudegrundbuchblatt sind Bekanntmachungen gegenüber dem Eigentümer des belasteten oder betroffenen Grundstücks jedoch nur dann vorzunehmen, wenn das Recht dort eingetragen ist oder gleichzeitig eingetragen wird und der Eigentümer bekannt ist.
 
-### § 14 — Begriffsbestimmungen, Teilung von Grundstück und von
-Gebäudeeigentum
+### § 14 — Begriffsbestimmungen, Teilung von Grundstück und von Gebäudeeigentum
 
 (1) Nutzer im Sinne dieser Verordnung ist, wer ein Grundstück im Umfang der Grundfläche eines darauf stehenden Gebäudes einschließlich seiner Funktionsflächen, bei einem Nutzungsrecht einschließlich der von dem Nutzungsrecht erfaßten Flächen unmittelbar oder mittelbar besitzt, weil er das Eigentum an dem Gebäude erworben, das Gebäude errichtet oder gekauft hat.
 
@@ -160,13 +164,15 @@ Gebäudeeigentum
 
 ### § 15 — Überleitungsvorschrift
 
-(1)
+(1) Es werden aufgehoben:
 
 1. § 4 Abs. 3 des Gesetzes über die Verleihung von Nutzungsrechten an volkseigenen Grundstücken vom 4. Dezember 1970 (GBl. I Nr. 24 S. 372),
 
 2. § 10 Abs. 1 der Verordnung über die Sicherung des Volkseigentums bei Baumaßnahmen von Betrieben auf vertraglich genutzten nichtvolkseigenen Grundstücken vom 7. April 1983 (GBl. I Nr. 12 S. 129),
 
 3. Nummer 9 Abs. 3 Buchstabe a, Nummer 12 Abs. 2 Buchstabe a, Nummer 18 Abs. 2, Nummer 40 und Nummer 75 Abs. 3 sowie Anlage 16 der Anweisung Nr. 4/87 des Ministers des Innern und Chefs der Deutschen Volkspolizei über Grundbuch und Grundbuchverfahren unter Colidobedingungen - Colido-Grundbuchanweisung - vom 27. Oktober 1987.
+
+Nach diesen Vorschriften eingetragene Vermerke über die Anlegung eines Gebäudegrundbuchblattes sind bei der nächsten anstehenden Eintragung in das Grundbuchblatt für das Grundstück oder für das Gebäudeeigentum an die Vorschriften des § 5 Abs. 2 und 3, § 6, § 9 Abs. 3 und § 12 anzupassen.
 
 (2) § 4 Abs. 1 gilt nicht für Gebäudegrundbuchblätter, die vor dem Inkrafttreten dieser Verordnung angelegt worden sind oder für die der Antrag auf Anlegung vor diesem Zeitpunkt bei dem Grundbuchamt eingegangen ist.
 

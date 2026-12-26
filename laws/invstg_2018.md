@@ -2,7 +2,8 @@
 
 **Abkürzung:** InvStG 2018
 **Ausfertigungsdatum:** 2016-07-19
-**Stand:** Zuletzt geändert durch Art. 28 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 4 G v. 8.12.2026 I Nr. 371
+**Hinweis:** Ersetzt G 610-6-15 v. 15.12.2003 I 2676, 2724 (InvStG)
 
 ---
 
@@ -34,6 +35,8 @@
 
 5. REIT-Aktiengesellschaften nach § 1 Absatz 1 des REIT-Gesetzes und andere REIT-Körperschaften, -Personenvereinigungen oder -Vermögensmassen nach § 19 Absatz 5 des REIT-Gesetzes.
 
+Sondervermögen und vergleichbare ausländische Rechtsformen gelten nicht als Personengesellschaft im Sinne des Satzes 1 Nummer 2. Investmentvermögen in der Rechtsform einer Personengesellschaft sind auch dann keine Investmentfonds, wenn sie nach § 1a des Körperschaftsteuergesetzes zur Körperschaftsbesteuerung optiert haben.
+
 (4) Haftungs- und vermögensrechtlich voneinander getrennte Teile eines Investmentfonds gelten für die Zwecke dieses Gesetzes als eigenständige Investmentfonds.
 
 > (+++ § 1: Zur Anwendung vgl. § 57 +++)
@@ -58,11 +61,29 @@
 
 1. zum amtlichen Handel an einer Börse zugelassene oder auf einem organisierten Markt notierte Anteile an einer Kapitalgesellschaft,
 
-2. Anteile an einer Kapitalgesellschaft, die keine Immobilien-Gesellschaft ist und die a)in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ansässig ist und dort der Ertragsbesteuerung für Kapitalgesellschaften unterliegt und nicht von ihr befreit ist, oderb)in einem Drittstaat ansässig ist und dort einer Ertragsbesteuerung für Kapitalgesellschaften in Höhe von mindestens 15 Prozent unterliegt und nicht von ihr befreit ist, in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ansässig ist und dort der Ertragsbesteuerung für Kapitalgesellschaften unterliegt und nicht von ihr befreit ist, oder in einem Drittstaat ansässig ist und dort einer Ertragsbesteuerung für Kapitalgesellschaften in Höhe von mindestens 15 Prozent unterliegt und nicht von ihr befreit ist,
+2. Anteile an einer Kapitalgesellschaft, die keine Immobilien-Gesellschaft ist und die
+
+a) in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ansässig ist und dort der Ertragsbesteuerung für Kapitalgesellschaften unterliegt und nicht von ihr befreit ist, oder
+
+b) in einem Drittstaat ansässig ist und dort einer Ertragsbesteuerung für Kapitalgesellschaften in Höhe von mindestens 15 Prozent unterliegt und nicht von ihr befreit ist,
 
 3. Investmentanteile an Aktienfonds in Höhe von 51 Prozent des Wertes des Investmentanteils oder
 
 4. Investmentanteile an Mischfonds in Höhe von 25 Prozent des Wertes des Investmentanteils.
+
+Sieht ein Aktienfonds in seinen Anlagebedingungen einen höheren Prozentsatz als 51 Prozent seines Aktivvermögens für die fortlaufende Mindestanlage in Kapitalbeteiligungen vor, gilt abweichend von Satz 1 Nummer 3 der Investmentanteil im Umfang dieses höheren Prozentsatzes als Kapitalbeteiligung. Sieht ein Mischfonds in seinen Anlagebedingungen einen höheren Prozentsatz als 25 Prozent seines Aktivvermögens für die fortlaufende Mindestanlage in Kapitalbeteiligungen vor, gilt abweichend von Satz 1 Nummer 4 der Investmentanteil im Umfang dieses höheren Prozentsatzes als Kapitalbeteiligung. Im Übrigen gelten Investmentanteile nicht als Kapitalbeteiligungen. Auch nicht als Kapitalbeteiligungen gelten
+
+1. Anteile an Personengesellschaften, auch wenn die Personengesellschaften Anteile an Kapitalgesellschaften halten oder wenn die Personengesellschaften nach § 1a des Körperschaftsteuergesetzes zur Körperschaftsbesteuerung optiert haben,
+
+2. Anteile an Kapitalgesellschaften, die nach Absatz 9 Satz 6 als Immobilien gelten,
+
+3. Anteile an Kapitalgesellschaften, die von der Ertragsbesteuerung befreit sind, soweit sie Ausschüttungen vornehmen, es sei denn, die Ausschüttungen unterliegen einer Besteuerung von mindestens 15 Prozent und der Investmentfonds ist nicht davon befreit und
+
+4. Anteile an Kapitalgesellschaften,
+
+a) deren Einnahmen unmittelbar oder mittelbar zu mehr als 10 Prozent aus Beteiligungen an Kapitalgesellschaften stammen, die nicht die Voraussetzungen des Satzes 1 Nummer 2 erfüllen oder
+
+b) die unmittelbar oder mittelbar Beteiligungen an Kapitalgesellschaften halten, die nicht die Voraussetzungen des Satzes 1 Nummer 2 erfüllen, wenn der gemeine Wert derartiger Beteiligungen mehr als 10 Prozent des gemeinen Werts der Kapitalgesellschaften beträgt.
 
 (9) Immobilienfonds sind Investmentfonds, die gemäß den Anlagebedingungen fortlaufend mehr als 50 Prozent ihres Aktivvermögens in Immobilien und Immobilien-Gesellschaften anlegen (Immobilienfondsquote). Auslands-Immobilienfonds sind Investmentfonds, die gemäß den Anlagebedingungen fortlaufend mehr als 50 Prozent ihres Aktivvermögens in ausländische Immobilien und Auslands-Immobiliengesellschaften anlegen (Auslands-Immobilienfondsquote). Auslands-Immobiliengesellschaften sind Immobilien-Gesellschaften, die ausschließlich in ausländische Immobilien investieren. Investmentanteile an Immobilienfonds oder an Auslands-Immobilienfonds gelten in Höhe von 51 Prozent des Wertes des Investmentanteils als Immobilien. Sieht ein Immobilienfonds oder ein Auslands-Immobilienfonds in seinen Anlagebedingungen einen höheren Prozentsatz als 51 Prozent seines Aktivvermögens für die fortlaufende Mindestanlage in Immobilien vor, gilt der Investmentanteil im Umfang dieses höheren Prozentsatzes als Immobilie. Anteile an Körperschaften, Personenvereinigungen oder Vermögensmassen, bei denen nach gesetzlichen Bestimmungen oder nach deren Anlagebedingungen das Bruttovermögen zu mindestens 65 Prozent aus unbeweglichem Vermögen besteht, gelten in Höhe von 65 Prozent des Wertes der Anteile als Immobilien, wenn die Körperschaften, Personenvereinigungen oder Vermögensmassen einer Ertragsbesteuerung in Höhe von mindestens 15 Prozent unterliegen und nicht von ihr befreit sind oder wenn deren Ausschüttungen einer Besteuerung von mindestens 15 Prozent unterliegen und der Investmentfonds nicht davon befreit ist. Absatz 6 Satz 4 ist entsprechend anzuwenden.
 
@@ -128,6 +149,8 @@
 
 3. der Besteuerungsgrundlagen der Anleger.
 
+Die §§ 194 bis 203 der Abgabenordnung sind entsprechend anzuwenden.
+
 ### § 5a — Übertragung von Wirtschaftsgütern in einen Investmentfonds
 
 Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlegers in das Vermögen eines Investmentfonds übertragen, so ist bei der Übertragung der Teilwert anzusetzen. Die Übertragung von einem oder mehreren Wirtschaftsgütern aus dem Privatvermögen eines Anlegers in das Vermögen eines Investmentfonds gilt als Veräußerung zum gemeinen Wert. Die Sätze 1 und 2 sind unabhängig davon anzuwenden, ob bei der Übertragung der Wirtschaftsgüter neue Investmentanteile ausgegeben werden.
@@ -148,6 +171,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 3. Einkünfte nach den Nummern 1 und 2, die über eine Personengesellschaft erzielt werden.
 
+Die Regelungen zum Steuerabzug nach § 32 Absatz 3 des Körperschaftsteuergesetzes sind entsprechend anzuwenden.
+
 (4) Inländische Immobilienerträge sind
 
 1. Einkünfte aus der Vermietung und Verpachtung von im Inland belegenen Grundstücken oder grundstücksgleichen Rechten,
@@ -160,13 +185,21 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 5. Einkünfte nach den Nummern 1 bis 4, die über eine Personengesellschaft erzielt werden.
 
+Zur Ermittlung des Gewinns nach Satz 1 Nummer 2 ist § 23 Absatz 3 Satz 1 bis 4 des Einkommensteuergesetzes entsprechend anzuwenden. Wertveränderungen, die vor dem 1. Januar 2018 eingetreten sind, sind steuerfrei, sofern der Zeitraum zwischen der Anschaffung und der Veräußerung mehr als zehn Jahre beträgt.
+
 (5) Sonstige inländische Einkünfte sind
 
 1. Einkünfte nach § 49 Absatz 1 des Einkommensteuergesetzes mit Ausnahme der Einkünfte nach § 49 Absatz 1 Nummer 2 des Einkommensteuergesetzes, soweit sie nicht von den Absätzen 3 oder 4 erfasst werden,
 
 2. Einkünfte nach § 49 Absatz 1 Nummer 2 des Einkommensteuergesetzes mit Ausnahme der Einkünfte nach § 49 Absatz 1 Nummer 2 Buchstabe e des Einkommensteuergesetzes, soweit der Investmentfonds seine Vermögensgegenstände aktiv unternehmerisch bewirtschaftet, und
 
-3. bei inländischen Investmentfonds in der Rechtsform einer Investmentaktiengesellschaft auch Einkünfte, welche die Investmentaktiengesellschaft oder eines ihrer Teilgesellschaftsvermögen erzielt aus a)der Verwaltung ihres Vermögens oderb)der Nutzung ihres Investmentbetriebsvermögens nach § 112 Absatz 2 Satz 1 des Kapitalanlagegesetzbuchs. der Verwaltung ihres Vermögens oder der Nutzung ihres Investmentbetriebsvermögens nach § 112 Absatz 2 Satz 1 des Kapitalanlagegesetzbuchs.
+3. bei inländischen Investmentfonds in der Rechtsform einer Investmentaktiengesellschaft auch Einkünfte, welche die Investmentaktiengesellschaft oder eines ihrer Teilgesellschaftsvermögen erzielt aus
+
+a) der Verwaltung ihres Vermögens oder
+
+b) der Nutzung ihres Investmentbetriebsvermögens nach § 112 Absatz 2 Satz 1 des Kapitalanlagegesetzbuchs.
+
+Soweit in den Einkünften nach Satz 1 Nummer 2 inländische Beteiligungseinnahmen und inländische Immobilienerträge enthalten sind, unterliegen diese der Besteuerung als sonstige inländische Einkünfte. Bei der Beteiligung an einer Mitunternehmerschaft liegt vorbehaltlich des Absatzes 5a Satz 1 Nummer 3 stets eine aktive unternehmerische Bewirtschaftung vor.
 
 (5a) Keine aktive unternehmerische Bewirtschaftung liegt vor, soweit ein Investmentfonds
 
@@ -176,6 +209,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 3. Beteiligungen an gewerblich infizierten oder gewerblich geprägten Personengesellschaften im Sinne des § 15 Absatz 3 des Einkommensteuergesetzes unmittelbar hält und der Investmentfonds oder die zuständige Finanzbehörde nachweist, dass die Einkünfte aus vermögensverwaltenden Tätigkeiten der Personengesellschaften stammen.
 
+Wird in den Fällen des Satzes 1 Nummer 3 der Nachweis geführt, dass die Einkünfte aus einer vermögensverwaltenden Tätigkeit stammen, liegen sonstige inländische Einkünfte nach Absatz 5 Satz 1 Nummer 1 vor, soweit die Einkünfte der Personengesellschaft ohne Berücksichtigung des § 15 Absatz 3 des Einkommensteuergesetzes solche im Sinne des § 49 Absatz 1 des Einkommensteuergesetzes mit Ausnahme des § 49 Absatz 1 Nummer 2 des Einkommensteuergesetzes wären und nicht von den Absätzen 3 oder 4 erfasst werden.
+
 (6) § 8b des Körperschaftsteuergesetzes ist nicht anzuwenden.
 
 (6a) Die Anschaffung oder Veräußerung einer unmittelbaren oder mittelbaren Beteiligung an einer Personengesellschaft gilt als Anschaffung oder Veräußerung der anteiligen Wirtschaftsgüter.
@@ -183,6 +218,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 (7) Die Einkünfte sind als Überschuss der Einnahmen über die Werbungskosten, die in einem wirtschaftlichen Zusammenhang zu den Einnahmen stehen, zu ermitteln. § 4 Absatz 5 bis 7 des Einkommensteuergesetzes gilt bei der Ermittlung der Einkünfte nach Satz 1 entsprechend. Bei Einkünften, die einem Steuerabzug unterliegen, sind der Ansatz der Werbungskosten sowie eine Verrechnung mit negativen Einkünften ausgeschlossen. Weicht das Geschäftsjahr des Investmentfonds vom Kalenderjahr ab, gelten die Einkünfte des Investmentfonds als in dem Kalenderjahr bezogen, in dem sein Geschäftsjahr endet. Satz 3 ist nicht anzuwenden auf sonstige inländische Einkünfte nach Absatz 5 Satz 1 Nummer 2 und 3.
 
 (8) Nicht ausgeglichene negative Einkünfte sind in den folgenden Veranlagungszeiträumen abzuziehen. § 10d Absatz 4 des Einkommensteuergesetzes ist sinngemäß anzuwenden.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 6: Zur Anwendung vgl. § 29 Abs. 1 u. § 57 +++)
 
 ### § 7 — Erhebung der Kapitalertragsteuer gegenüber Investmentfonds
 
@@ -195,6 +232,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 (4) Die Erteilung der Statusbescheinigung erfolgt auf Antrag, der nach amtlich vorgeschriebenem Muster zu stellen ist. Die Gültigkeit der Statusbescheinigung darf bei erstmaliger Erteilung höchstens drei Jahre betragen; danach kann die Gültigkeit bis zu fünf Jahre betragen. In der Statusbescheinigung ist anzugeben, ob der Investmentfonds unbeschränkt oder beschränkt körperschaftsteuerpflichtig ist. Die Statusbescheinigung kann rückwirkend für einen Zeitraum von sechs Monaten vor der Antragstellung erteilt werden. Die zuständige Finanzbehörde kann die Statusbescheinigung jederzeit zurückfordern. Fordert die zuständige Finanzbehörde die Statusbescheinigung zurück oder erkennt der Investmentfonds, dass die Voraussetzungen für ihre Erteilung weggefallen sind, so ist die Statusbescheinigung unverzüglich zurückzugeben.
 
 (5) Wenn ein unbeschränkt körperschaftsteuerpflichtiger Investmentfonds innerhalb von 18 Monaten nach Zufluss eines Kapitalertrags eine Statusbescheinigung vorlegt, so hat der Entrichtungspflichtige dem Investmentfonds die Kapitalertragsteuer zu erstatten, die den nach Absatz 1 vorzunehmenden Steuerabzug übersteigt. Das Gleiche gilt, soweit der Investmentfonds innerhalb von 18 Monaten nach Zufluss eines Kapitalertrags nachweist, dass die Voraussetzungen für eine Steuerbefreiung nach den §§ 8 bis 10 vorliegen. Eine zuvor erteilte Steuerbescheinigung ist unverzüglich im Original zurückzugeben. Die Erstattung darf erst nach Rückgabe einer bereits erteilten Steuerbescheinigung erfolgen.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 7: Zur Anwendung vgl. § 29 Abs. 1 u. § 57 +++) (+++ § 7 Abs. 4: Zur Anwendung vgl. § 9 Abs. 2 +++)
 
 ### § 8 — Steuerbefreiung aufgrund steuerbegünstigter Anleger
 
@@ -210,6 +249,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 2. von der Körperschaftsteuer befreite inländische Körperschaften, Personenvereinigungen oder Vermögensmassen, soweit sie nicht unter Nummer 1 fallen, oder vergleichbare ausländische Körperschaften, Personenvereinigungen oder Vermögensmassen mit Sitz und Geschäftsleitung in einem Amts- und Beitreibungshilfe leistenden ausländischen Staat.
 
+Satz 1 ist auch auf sonstige inländische Einkünfte anzuwenden, die bei Vereinnahmung keinem Steuerabzug unterliegen; ausgenommen sind sonstige inländische Einkünfte nach § 6 Absatz 5 Satz 1 Nummer 2 und 3.
+
 (3) Bei Einkünften, die einem Steuerabzug unterliegen, richtet sich der Umfang der Steuerbefreiung nach dem Anteil, den die steuerbegünstigten Anleger am Gesamtbestand der Investmentanteile eines Investmentfonds zum jeweiligen Zeitpunkt des Zuflusses der Einnahmen halten. Bei zu veranlagenden Einkünften richtet sich der Umfang der Steuerbefreiung nach dem Anteil des durchschnittlichen Investmentanteilbesitzes von steuerbegünstigten Anlegern am durchschnittlichen Gesamtbestand der Investmentanteile während des Geschäftsjahres des Investmentfonds.
 
 (4) Die Steuerbefreiung bei inländischen Beteiligungseinnahmen setzt voraus, dass der Investmentfonds die Voraussetzungen für eine Anrechenbarkeit von Kapitalertragsteuer nach § 36a des Einkommensteuergesetzes erfüllt. Die Steuerbefreiung nach Absatz 1 Nummer 1 oder Absatz 2 setzt voraus, dass
@@ -219,6 +260,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 2. keine Verpflichtung zur Übertragung der Anteile auf eine andere Person besteht und
 
 3. kein Nießbrauch an den Investmenterträgen eingeräumt wurde und keine sonstige Verpflichtung besteht, die Investmenterträge ganz oder teilweise, unmittelbar oder mittelbar anderen Personen zu vergüten.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 8: Zur Anwendung vgl. § 57 +++)
 
 ### § 9 — Nachweis der Steuerbefreiung
 
@@ -254,6 +297,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 (6) Wenn der Anleger die Voraussetzungen des § 8 Absatz 4 Satz 2 Nummer 3 nicht erfüllt, hat der Anleger die auf seine Investmentanteile entfallenden inländischen Beteiligungseinnahmen, inländischen Immobilienerträge und sonstigen inländischen Einkünfte sowie die Investmenterträge nach § 16 Absatz 1 zu versteuern. § 36a Absatz 4 des Einkommensteuergesetzes ist entsprechend anzuwenden.
 
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 10: Zur Anwendung vgl. § 57 +++)
+
 ### § 11 — Erstattung von Kapitalertragsteuer an Investmentfonds durch die Finanzbehörden
 
 (1) Das Betriebsstättenfinanzamt des Entrichtungspflichtigen erstattet auf Antrag des Investmentfonds die einbehaltene Kapitalertragsteuer, wenn
@@ -264,7 +309,11 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 3. in den Fällen der §§ 8 und 10 nicht vom Steuerabzug Abstand genommen wurde
 
+und eine Statusbescheinigung, eine Steuerbescheinigung und eine Erklärung des Entrichtungspflichtigen vorgelegt werden, aus der hervorgeht, dass eine Erstattung weder vorgenommen wurde noch vorgenommen wird. Die Erstattung nach Satz 1 Nummer 3 setzt zusätzlich voraus, dass die Bescheinigungen und die Mitteilungen nach den §§ 8 bis 10 beigefügt werden. Bei beschränkt körperschaftsteuerpflichtigen Investmentfonds tritt das Bundeszentralamt für Steuern an die Stelle des Betriebsstättenfinanzamtes des Entrichtungspflichtigen. Eine Steuerbescheinigung gilt als vorgelegt, soweit bei beschränkt körperschaftsteuerpflichtigen Investmentfonds Angaben nach § 45a Absatz 2a des Einkommensteuergesetzes übermittelt wurden.
+
 (2) Der Antrag auf Erstattung der Kapitalertragsteuer ist innerhalb von zwei Jahren nach Ablauf des Geschäftsjahres des Investmentfonds für das Geschäftsjahr nach amtlich vorgeschriebenem Muster zu stellen. Beträgt der Zeitraum zwischen dem Zugang eines Antrags auf Erteilung einer Statusbescheinigung als Investmentfonds oder eines Antrags auf Erteilung einer Bescheinigung nach § 9 Absatz 1 und der Bestandskraft der Entscheidung über diesen Antrag mehr als sechs Monate, so verlängert sich die Antragsfrist entsprechend. Im Übrigen kann die Antragsfrist nicht verlängert werden. Eine Erstattung ist ausgeschlossen, wenn die Unterlagen nach Absatz 1 Satz 1 oder 2 nicht innerhalb der Antragsfrist eingereicht werden.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 11: Zur Anwendung vgl. § 57 +++)
 
 ### § 12 — Leistungspflicht gegenüber steuerbegünstigten Anlegern
 
@@ -316,9 +365,21 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 2. er seine Vermögensgegenstände nicht in wesentlichem Umfang aktiv unternehmerisch bewirtschaftet.
 
+Satz 1 Nummer 2 ist nicht anzuwenden auf Beteiligungen an
+
+1. Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist,
+
+2. Immobilien-Gesellschaften nach § 1 Absatz 19 Nummer 22 des Kapitalanlagegesetzbuchs,
+
+3. Infrastruktur-Projektgesellschaften nach § 1 Absatz 19 Nummer 23a des Kapitalanlagegesetzbuchs und
+
+4. ÖPP-Projektgesellschaften nach § 1 Absatz 19 Nummer 28 des Kapitalanlagegesetzbuchs.
+
 (3) Die Voraussetzungen des Absatzes 2 gelten als erfüllt, wenn die Einnahmen aus einer aktiven unternehmerischen Bewirtschaftung ohne die Einnahmen aus Beteiligungen nach Absatz 2 Satz 2 in einem Geschäftsjahr weniger als 5 Prozent der gesamten Einnahmen des Investmentfonds betragen.
 
 (4) Die aktive unternehmerische Tätigkeit eines gewerbesteuerpflichtigen Investmentfonds bildet einen wirtschaftlichen Geschäftsbetrieb. Der Gewinn des wirtschaftlichen Geschäftsbetriebs ist als Überschuss der Betriebseinnahmen über die Betriebsausgaben zu ermitteln. Der so ermittelte Gewinn ist der Gewinn nach § 7 Satz 1 des Gewerbesteuergesetzes zur Ermittlung des Gewerbeertrags.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 15: Zur Anwendung vgl. § 57 +++)
 
 ## Abschnitt 2: Besteuerung des Anlegers eines Investmentfonds
 
@@ -348,6 +409,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 2. die Ausschüttung zu mehr als 50 Prozent auf nicht steuerbefreiten Einkünften des Investmentfonds beruht.
 
+Satz 1 ist auch dann anzuwenden, wenn nach dem Abkommen die Besteuerung der Ausschüttung in diesem Staat 0 Prozent nicht übersteigen darf. Von einer allgemeinen Ertragsbesteuerung ist auszugehen, wenn der Anleger nachweist, dass der Investmentfonds einer Ertragsbesteuerung in Höhe von mindestens 10 Prozent unterliegt und nicht von ihr befreit ist.
+
 > (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++)
 
 ### § 17 — Erträge bei Abwicklung eines Investmentfonds
@@ -357,6 +420,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 (2) Als Beginn der Abwicklung eines inländischen Investmentfonds gilt der Zeitpunkt, zu dem das Recht der Kapitalverwaltungsgesellschaft zur Verwaltung des Investmentfonds erlischt. Als Beginn der Abwicklung eines ausländischen Investmentfonds gilt der Zeitpunkt, zu dem das Recht der Verwaltungsstelle zur Verwaltung des Investmentfonds erlischt, es sei denn, der gesetzliche Vertreter des ausländischen Investmentfonds weist einen davon abweichenden Beginn der Abwicklung nach.
 
 (3) Die Anschaffungskosten eines Investmentanteils sind um die Ausschüttungen, die nach Absatz 1 nicht zu den Erträgen gehören, zu mindern.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 17: Zur Anwendung vgl. § 57 +++)
 
 ### § 18 — Vorabpauschale
 
@@ -384,6 +449,18 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 3. vorbehaltlich der Nummern 1 und 2, der Ausschluss oder die Beschränkung des Besteuerungsrechts der Bundesrepublik Deutschland hinsichtlich des Gewinns aus der Veräußerung der Investmentanteile.
 
+Satz 1 ist nur anzuwenden, wenn
+
+1. die Summe der nach Absatz 1, § 22 und § 56 ermittelten steuerpflichtigen Gewinne insgesamt positiv ist und
+
+2. der Anleger
+
+a) innerhalb der letzten fünf Jahre vor der Veräußerung im Sinne des Satzes 1 unmittelbar oder mittelbar mindestens 1 Prozent der ausgegebenen Investmentanteile gehalten hat oder
+
+b) im Zeitpunkt der Veräußerung im Sinne des Satzes 1 unmittelbar oder mittelbar Investmentanteile an dem Investmentfonds hält, deren Anschaffungskosten mindestens 500 000 Euro betragen.
+
+§ 6 Absatz 1 Satz 2 und 3 sowie Absatz 2 bis 5 des Außensteuergesetzes und § 17 Absatz 1 Satz 4 sowie Absatz 2 Satz 3 bis 5 des Einkommensteuergesetzes sind entsprechend anzuwenden. Bei der entsprechenden Anwendung des § 6 Absatz 3 Satz 1 Nummer 2 und Absatz 4 Satz 5 Nummer 5 des Außensteuergesetzes treten die Ausschüttungen nach § 16 Absatz 1 Nummer 1 an die Stelle der Gewinnausschüttungen und die steuerfreien Kapitalrückzahlungen nach § 17 Absatz 1 an die Stelle der Einlagenrückgewähr. Im Fall des Satzes 1 ist keine Kapitalertragsteuer zu erheben.
+
 > (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++)
 
 ### § 20 — Teilfreistellung
@@ -393,6 +470,8 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 1. wenn der Anleger ein Lebens- oder Krankenversicherungsunternehmen ist und der Investmentanteil den Kapitalanlagen zuzurechnen ist oder
 
 2. wenn der Anleger ein Institut oder Unternehmen nach § 3 Nummer 40 Satz 3 des Einkommensteuergesetzes oder nach § 8b Absatz 7 des Körperschaftsteuergesetzes ist und der Investmentanteil dem Handelsbestand im Sinne des § 340e Absatz 3 des Handelsgesetzbuchs zuzuordnen oder zum Zeitpunkt des Zugangs zum Betriebsvermögen als Umlaufvermögen auszuweisen ist.
+
+Satz 4 Nummer 1 gilt entsprechend, wenn der Anleger ein Pensionsfonds ist.
 
 (2) Bei Mischfonds ist die Hälfte der für Aktienfonds geltenden Aktienteilfreistellung anzusetzen.
 
@@ -406,9 +485,13 @@ Werden ein oder mehrere Wirtschaftsgüter aus dem Betriebsvermögen eines Anlege
 
 (5) Bei der Ermittlung des Gewerbeertrags nach § 7 des Gewerbesteuergesetzes sind die Freistellungen nach den Absätzen 1 bis 3 nur zur Hälfte zu berücksichtigen.
 
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 20: Zur Anwendung vgl. § 43 Abs. 3 +++) (+++ § 20: Zur Anwendung vgl. § 48 Abs. 6 +++) (+++ § 20: Zur Anwendung vgl. § 56 Abs. 1 +++) (+++ § 20: Zur Anwendung vgl. § 57 +++) (+++ § 20: Zur Anwendung vgl. § 15 KStG 1977 +++)
+
 ### § 21 — Anteilige Abzüge aufgrund einer Teilfreistellung
 
 Betriebsvermögensminderungen, Betriebsausgaben, Veräußerungskosten oder Werbungskosten, die mit den Erträgen aus Aktien-, Misch- oder Immobilienfonds in wirtschaftlichem Zusammenhang stehen, dürfen unabhängig davon, in welchem Veranlagungszeitraum die Betriebsvermögensmehrungen oder Einnahmen anfallen, bei der Ermittlung der Einkünfte in dem prozentualen Umfang nicht abgezogen werden, wie auf die Erträge eine Teilfreistellung anzuwenden ist. Entsprechendes gilt, wenn bei der Ermittlung der Einkünfte der Wert des Betriebsvermögens oder des Anteils am Betriebsvermögen oder die Anschaffungs- oder Herstellungskosten oder der an deren Stelle tretende Wert mindernd zu berücksichtigen sind. Für die Anwendung der Sätze 1 und 2 ist die Absicht zur Erzielung von Betriebsvermögensmehrungen oder von Erträgen aus Aktien-, Misch- oder Immobilienfonds ausreichend.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 21: Zur Anwendung vgl. § 44 +++) (+++ § 21: Zur Anwendung vgl. § 15 KStG 1977 +++)
 
 ### § 22 — Änderung des anwendbaren Teilfreistellungssatzes
 
@@ -420,7 +503,11 @@ Betriebsvermögensminderungen, Betriebsausgaben, Veräußerungskosten oder Werbu
 
 2. in den Fällen des Absatzes 1 Satz 2 der letzte festgesetzte Rücknahmepreis des Veranlagungszeitraums anzusetzen, in dem das Vorliegen der Voraussetzungen für eine Teilfreistellung oder für einen anderen Teilfreistellungssatz nachgewiesen wurde.
 
+Wird kein Rücknahmepreis festgesetzt, so tritt der Börsen- oder Marktpreis an die Stelle des Rücknahmepreises. Ändert sich der anwendbare Teilfreistellungssatz durch die Einlage eines Investmentanteils in ein Betriebsvermögen, ist der nach den Sätzen 1 und 2 anzusetzende Wert als Einlagewert im Sinne von § 6 Absatz 1 Nummer 5 Satz 1 zweiter Halbsatz Buchstabe c des Einkommensteuergesetzes anzusetzen. Der nach den Sätzen 1 bis 3 anzusetzende Wert gilt als Anschaffungskosten im Sinne von § 6 Absatz 1 Nummer 2 Satz 1 des Einkommensteuergesetzes. Soweit der nach den Sätzen 1 bis 3 anzusetzende Wert höher ist als der Wert vor der fiktiven Veräußerung, sind Wertminderungen im Sinne von § 6 Absatz 1 Nummer 2 Satz 2 des Einkommensteuergesetzes erst zum Zeitpunkt der tatsächlichen Veräußerung des Investmentanteils zu berücksichtigen. Wertaufholungen im Sinne des § 6 Absatz 1 Nummer 2 Satz 3 in Verbindung mit Nummer 1 Satz 4 des Einkommensteuergesetzes sind erst zum Zeitpunkt der tatsächlichen Veräußerung zu berücksichtigen, soweit auf die vorherigen Wertminderungen Satz 5 angewendet wurde und soweit der Wert vor der fiktiven Veräußerung überschritten wird.
+
 (3) Der Gewinn aus der fiktiven Veräußerung nach Absatz 1 gilt in dem Zeitpunkt als zugeflossen, in dem der Investmentanteil tatsächlich veräußert wird oder nach § 19 Absatz 2 oder 3 als veräußert gilt. Der Gewinn aus der fiktiven Veräußerung nach Absatz 1 unterliegt dem gesonderten Steuertarif für Einkünfte aus Kapitalvermögen nach § 32d des Einkommensteuergesetzes, wenn im Zeitpunkt der fiktiven Veräußerung die Voraussetzungen für eine Besteuerung nach § 20 Absatz 1 Nummer 3 des Einkommensteuergesetzes vorlagen und keine abweichende Zuordnung zu anderen Einkunftsarten nach § 20 Absatz 8 Satz 1 des Einkommensteuergesetzes vorzunehmen war.
+
+> (+++ Kapitel 2 (§§ 6 bis 24): Zur Anwendung vgl. § 25 +++) (+++ § 22: Zur Anwendung vgl. § 57 +++)
 
 ## Abschnitt 3: Verschmelzung von Investmentfonds
 
@@ -431,6 +518,8 @@ Betriebsvermögensminderungen, Betriebsausgaben, Veräußerungskosten oder Werbu
 1. der übertragende Investmentfonds die zu übertragenden Vermögensgegenstände und Verbindlichkeiten, die Teil des Nettoinventars sind, mit den Anschaffungskosten abzüglich der Absetzungen für Abnutzung oder Substanzverringerung (fortgeführte Anschaffungskosten) zu seinem Geschäftsjahresende (Übertragungsstichtag) anzusetzen und
 
 2. der übernehmende Investmentfonds die übernommenen Vermögensgegenstände und Verbindlichkeiten mit den fortgeführten Anschaffungskosten zu Beginn des dem Übertragungsstichtag folgenden Tages anzusetzen.
+
+Ein nach § 189 Absatz 2 Satz 1 des Kapitalanlagegesetzbuchs bestimmter Übertragungsstichtag gilt als Geschäftsjahresende des übertragenden Investmentfonds.
 
 (2) Der übernehmende Investmentfonds tritt in die steuerliche Rechtsstellung des übertragenden Investmentfonds ein.
 
@@ -464,17 +553,67 @@ Ein Spezial-Investmentfonds ist ein Investmentfonds, der in der Anlagepraxis nic
 
 3. Das Vermögen wird nach dem Grundsatz der Risikomischung angelegt. Eine Risikomischung liegt regelmäßig vor, wenn das Vermögen in mehr als drei Vermögensgegenstände mit unterschiedlichen Anlagerisiken angelegt ist. Der Grundsatz der Risikomischung gilt als gewahrt, wenn der Investmentfonds in nicht nur unerheblichem Umfang Anteile an einem oder mehreren anderen Investmentfonds hält und diese anderen Investmentfonds unmittelbar oder mittelbar nach dem Grundsatz der Risikomischung angelegt sind.
 
-4. Das Vermögen wird zu mindestens 90 Prozent des Wertes des Investmentfonds in die folgenden Vermögensgegenstände angelegt: a)Wertpapiere im Sinne des § 193 des Kapitalanlagegesetzbuchs und sonstige Anlageinstrumente im Sinne des § 198 des Kapitalanlagegesetzbuchs,b)Geldmarktinstrumente,c)Derivate,d)Bankguthaben,e)Grundstücke, grundstücksgleiche Rechte und vergleichbare Rechte nach dem Recht anderer Staaten,f)Beteiligungen an Immobilien-Gesellschaften nach § 1 Absatz 19 Nummer 22 des Kapitalanlagegesetzbuchs,g)Betriebsvorrichtungen und andere Gegenstände nach § 231 Absatz 3 des Kapitalanlagegesetzbuchs,h)Investmentanteile an inländischen oder ausländischen Investmentfonds sowie Anteile an inländischen oder ausländischen Investmentvermögen nach § 1 Absatz 1 des Kapitalanlagegesetzbuchs, die keine Investmentfonds sind,i)Spezial-Investmentanteile,j)Beteiligungen an ÖPP-Projektgesellschaften nach § 1 Absatz 19 Nummer 28 des Kapitalanlagegesetzbuchs, an Infrastruktur-Projektgesellschaften nach § 1 Absatz 19 Nummer 23a des Kapitalanlagegesetzbuchs und an Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist, wenn der Verkehrswert dieser Beteiligung ermittelt werden kann,k)Edelmetalle,l)unverbriefte Darlehensforderungen,m)Beteiligungen an Kapitalgesellschaften, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann,n)Kryptowerte im Sinne von § 1 Absatz 11 Satz 4 des Kreditwesengesetzes, wenn deren Verkehrswert ermittelt werden kann und es sich nicht um Wertpapiere im Sinne des § 193 des Kapitalanlagegesetzbuchs handelt. Wertpapiere im Sinne des § 193 des Kapitalanlagegesetzbuchs und sonstige Anlageinstrumente im Sinne des § 198 des Kapitalanlagegesetzbuchs, Geldmarktinstrumente, Derivate, Bankguthaben, Grundstücke, grundstücksgleiche Rechte und vergleichbare Rechte nach dem Recht anderer Staaten, Beteiligungen an Immobilien-Gesellschaften nach § 1 Absatz 19 Nummer 22 des Kapitalanlagegesetzbuchs, Betriebsvorrichtungen und andere Gegenstände nach § 231 Absatz 3 des Kapitalanlagegesetzbuchs, Investmentanteile an inländischen oder ausländischen Investmentfonds sowie Anteile an inländischen oder ausländischen Investmentvermögen nach § 1 Absatz 1 des Kapitalanlagegesetzbuchs, die keine Investmentfonds sind, Spezial-Investmentanteile, Beteiligungen an ÖPP-Projektgesellschaften nach § 1 Absatz 19 Nummer 28 des Kapitalanlagegesetzbuchs, an Infrastruktur-Projektgesellschaften nach § 1 Absatz 19 Nummer 23a des Kapitalanlagegesetzbuchs und an Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist, wenn der Verkehrswert dieser Beteiligung ermittelt werden kann, Edelmetalle, unverbriefte Darlehensforderungen, Beteiligungen an Kapitalgesellschaften, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann, Kryptowerte im Sinne von § 1 Absatz 11 Satz 4 des Kreditwesengesetzes, wenn deren Verkehrswert ermittelt werden kann und es sich nicht um Wertpapiere im Sinne des § 193 des Kapitalanlagegesetzbuchs handelt.
+4. Das Vermögen wird zu mindestens 90 Prozent des Wertes des Investmentfonds in die folgenden Vermögensgegenstände angelegt:
+
+a) Wertpapiere im Sinne des § 193 des Kapitalanlagegesetzbuchs und sonstige Anlageinstrumente im Sinne des § 198 des Kapitalanlagegesetzbuchs,
+
+b) Geldmarktinstrumente,
+
+c) Derivate,
+
+d) Bankguthaben,
+
+e) Grundstücke, grundstücksgleiche Rechte und vergleichbare Rechte nach dem Recht anderer Staaten,
+
+f) Beteiligungen an Immobilien-Gesellschaften nach § 1 Absatz 19 Nummer 22 des Kapitalanlagegesetzbuchs,
+
+g) Betriebsvorrichtungen und andere Gegenstände nach § 231 Absatz 3 des Kapitalanlagegesetzbuchs,
+
+h) Investmentanteile an inländischen oder ausländischen Investmentfonds sowie Anteile an inländischen oder ausländischen Investmentvermögen nach § 1 Absatz 1 des Kapitalanlagegesetzbuchs, die keine Investmentfonds sind,
+
+i) Spezial-Investmentanteile,
+
+j) Beteiligungen an ÖPP-Projektgesellschaften nach § 1 Absatz 19 Nummer 28 des Kapitalanlagegesetzbuchs, an Infrastruktur-Projektgesellschaften nach § 1 Absatz 19 Nummer 23a des Kapitalanlagegesetzbuchs und an Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist, wenn der Verkehrswert dieser Beteiligung ermittelt werden kann,
+
+k) Edelmetalle,
+
+l) unverbriefte Darlehensforderungen,
+
+m) Beteiligungen an Kapitalgesellschaften, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann,
+
+n) Kryptowerte im Sinne von § 1 Absatz 11 Satz 4 des Kreditwesengesetzes, wenn deren Verkehrswert ermittelt werden kann und es sich nicht um Wertpapiere im Sinne des § 193 des Kapitalanlagegesetzbuchs handelt.
 
 5. Höchstens 20 Prozent des Wertes des Investmentfonds werden in Beteiligungen an Kapitalgesellschaften investiert, die weder zum Handel an einer Börse zugelassen noch in einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind. Investmentfonds, die nach ihren Anlagebedingungen das bei ihnen angelegte Geld in Immobilien, Immobilien-Gesellschaften oder in Infrastruktur-Projektgesellschaften anlegen, dürfen bis zu 100 Prozent ihres Wertes in Beteiligungen an Kapitalgesellschaften investieren, die die Voraussetzungen von Immobilien-Gesellschaften oder Infrastruktur-Projektgesellschaften erfüllen. Innerhalb der Grenzen des Satzes 1 dürfen auch Unternehmensbeteiligungen gehalten werden, die vor dem 28. November 2013 erworben wurden. Höchstens 20 Prozent des Wertes des Investmentfonds werden in Kryptowerte im Sinne von Nummer 4 Buchstabe n investiert.
 
-6. Die Höhe der unmittelbaren Beteiligung oder der mittelbaren Beteiligung über eine Personengesellschaft an einer Kapitalgesellschaft liegt unter 10 Prozent des Kapitals der Kapitalgesellschaft. Dies gilt nicht für Beteiligungen eines Investmentfonds an a)Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist,b)Immobilien-Gesellschaften,c)Infrastruktur-Projektgesellschaften undd)ÖPP-Projektgesellschaften. Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist, Immobilien-Gesellschaften, Infrastruktur-Projektgesellschaften und ÖPP-Projektgesellschaften.
+6. Die Höhe der unmittelbaren Beteiligung oder der mittelbaren Beteiligung über eine Personengesellschaft an einer Kapitalgesellschaft liegt unter 10 Prozent des Kapitals der Kapitalgesellschaft. Dies gilt nicht für Beteiligungen eines Investmentfonds an
+
+a) Gesellschaften, deren Unternehmensgegenstand auf die Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs gerichtet ist,
+
+b) Immobilien-Gesellschaften,
+
+c) Infrastruktur-Projektgesellschaften und
+
+d) ÖPP-Projektgesellschaften.
 
 7. Ein Kredit darf nur kurzfristig und nur bis zu einer Höhe von 30 Prozent des Wertes des Investmentfonds aufgenommen werden. Investmentfonds, die nach den Anlagebedingungen das bei ihnen eingelegte Geld in Immobilien anlegen, dürfen kurzfristige Kredite bis zu einer Höhe von 30 Prozent des Wertes des Investmentfonds und im Übrigen Kredite bis zu einer Höhe von 60 Prozent des Verkehrswertes der unmittelbar oder mittelbar gehaltenen Immobilien aufnehmen.
 
-7a. Die Einnahmen aus einer aktiven unternehmerischen Bewirtschaftung im Sinne des § 15 Absatz 2 Satz 1 Nummer 2 betragen in einem Geschäftsjahr weniger als 5 Prozent der gesamten Einnahmen des Investmentfonds. Unberücksichtigt für die Zwecke des Satzes 1 bleiben Einnahmen aus a)der Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs sowie aus der Bewirtschaftung von Ladestationen für Elektromobilität, die jeweils im Zusammenhang mit der Vermietung und Verpachtung von Immobilien stehen,b)Beteiligungen an Gesellschaften im Sinne des § 15 Absatz 2 Satz 2 undc)Investmentanteilen und Anteilen nach Nummer 4 Buchstabe h. der Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs sowie aus der Bewirtschaftung von Ladestationen für Elektromobilität, die jeweils im Zusammenhang mit der Vermietung und Verpachtung von Immobilien stehen, Beteiligungen an Gesellschaften im Sinne des § 15 Absatz 2 Satz 2 und Investmentanteilen und Anteilen nach Nummer 4 Buchstabe h.
+7a. Die Einnahmen aus einer aktiven unternehmerischen Bewirtschaftung im Sinne des § 15 Absatz 2 Satz 1 Nummer 2 betragen in einem Geschäftsjahr weniger als 5 Prozent der gesamten Einnahmen des Investmentfonds. Unberücksichtigt für die Zwecke des Satzes 1 bleiben Einnahmen aus
 
-8. An dem Investmentfonds dürfen sich unmittelbar und mittelbar über Personengesellschaften insgesamt nicht mehr als 100 Anleger beteiligen. Natürliche Personen dürfen nur beteiligt sein, wenn a)die natürlichen Personen ihre Spezial-Investmentanteile im Betriebsvermögen halten,b)die Beteiligung natürlicher Personen aufgrund aufsichtsrechtlicher Regelungen erforderlich ist oderc)die mittelbare Beteiligung von natürlichen Personen an einem Spezial-Investmentfonds vor dem 9. Juni 2016 erworben wurde.Der Bestandsschutz nach Satz 2 Buchstabe c ist bei Beteiligungen, die ab dem 24. Februar 2016 erworben wurden, bis zum 1. Januar 2020 und bei Beteiligungen, die vor dem 24. Februar 2016 erworben wurden, bis zum 1. Januar 2030 anzuwenden. Der Bestandsschutz nach Satz 2 Buchstabe c ist auch auf die Gesamtrechtsnachfolger von natürlichen Personen anzuwenden. die natürlichen Personen ihre Spezial-Investmentanteile im Betriebsvermögen halten, die Beteiligung natürlicher Personen aufgrund aufsichtsrechtlicher Regelungen erforderlich ist oder die mittelbare Beteiligung von natürlichen Personen an einem Spezial-Investmentfonds vor dem 9. Juni 2016 erworben wurde. Der Bestandsschutz nach Satz 2 Buchstabe c ist bei Beteiligungen, die ab dem 24. Februar 2016 erworben wurden, bis zum 1. Januar 2020 und bei Beteiligungen, die vor dem 24. Februar 2016 erworben wurden, bis zum 1. Januar 2030 anzuwenden. Der Bestandsschutz nach Satz 2 Buchstabe c ist auch auf die Gesamtrechtsnachfolger von natürlichen Personen anzuwenden.
+a) der Bewirtschaftung von erneuerbaren Energien nach § 1 Absatz 19 Nummer 6a des Kapitalanlagegesetzbuchs sowie aus der Bewirtschaftung von Ladestationen für Elektromobilität, die jeweils im Zusammenhang mit der Vermietung und Verpachtung von Immobilien stehen,
+
+b) Beteiligungen an Gesellschaften im Sinne des § 15 Absatz 2 Satz 2 und
+
+c) Investmentanteilen und Anteilen nach Nummer 4 Buchstabe h.
+
+8. An dem Investmentfonds dürfen sich unmittelbar und mittelbar über Personengesellschaften insgesamt nicht mehr als 100 Anleger beteiligen. Natürliche Personen dürfen nur beteiligt sein, wenn
+
+a) die natürlichen Personen ihre Spezial-Investmentanteile im Betriebsvermögen halten,
+
+b) die Beteiligung natürlicher Personen aufgrund aufsichtsrechtlicher Regelungen erforderlich ist oder
+
+c) die mittelbare Beteiligung von natürlichen Personen an einem Spezial-Investmentfonds vor dem 9. Juni 2016 erworben wurde.
+
+Der Bestandsschutz nach Satz 2 Buchstabe c ist bei Beteiligungen, die ab dem 24. Februar 2016 erworben wurden, bis zum 1. Januar 2020 und bei Beteiligungen, die vor dem 24. Februar 2016 erworben wurden, bis zum 1. Januar 2030 anzuwenden. Der Bestandsschutz nach Satz 2 Buchstabe c ist auch auf die Gesamtrechtsnachfolger von natürlichen Personen anzuwenden.
 
 9. Der Spezial-Investmentfonds hat ein Sonderkündigungsrecht, wenn die zulässige Anlegerzahl überschritten wird oder Personen beteiligt sind, die nicht die Voraussetzungen der Nummer 8 Satz 2 erfüllen.
 
@@ -506,6 +645,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 (3) Bei einer Überschreitung der zulässigen Beteiligungshöhe nach § 26 Nummer 6 sind auf den Spezial-Investmentfonds keine Besteuerungsregelungen anzuwenden, die eine über dieser Grenze liegende Beteiligungshöhe voraussetzen. Dies gilt auch, wenn in Abkommen zur Vermeidung der Doppelbesteuerung Abweichendes geregelt ist.
 
+(4) Die Körperschaftsteuer des Spezial-Investmentfonds ermäßigt sich nicht um die vom Spezial-Investmentfonds gezahlte Gewerbesteuer nach § 29 Absatz 1 in Verbindung mit § 15. Die vom Spezial-Investmentfonds gezahlte Gewerbesteuer ist nicht als Werbungskosten abziehbar.
+
 > (+++ § 29: Zur Anwendung vgl. § 57 Abs. 7 +++)
 
 ### § 30 — Inländische Beteiligungseinnahmen und sonstige inländische Einkünfte mit Steuerabzug
@@ -522,11 +663,21 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 1. ein Lebens- oder Krankenversicherungsunternehmen ist und der Spezial-Investmentanteil den Kapitalanlagen zuzurechnen ist oder
 
-2. ein Institut oder Unternehmen nach § 3 Nummer 40 Satz 3 des Einkommensteuergesetzes oder § 8b Absatz 7 des Körperschaftsteuergesetzes ist und der Spezial-Investmentfonds in wesentlichem Umfang Anteile hält, die a)dem Handelsbestand im Sinne des § 340e Absatz 3 des Handelsgesetzbuchs zuzuordnen wären oderb)zum Zeitpunkt des Zugangs zum Betriebsvermögen als Umlaufvermögen auszuweisen wären,wenn sie von dem Institut oder Unternehmen unmittelbar erworben worden wären. dem Handelsbestand im Sinne des § 340e Absatz 3 des Handelsgesetzbuchs zuzuordnen wären oder zum Zeitpunkt des Zugangs zum Betriebsvermögen als Umlaufvermögen auszuweisen wären,
+2. ein Institut oder Unternehmen nach § 3 Nummer 40 Satz 3 des Einkommensteuergesetzes oder § 8b Absatz 7 des Körperschaftsteuergesetzes ist und der Spezial-Investmentfonds in wesentlichem Umfang Anteile hält, die
+
+a) dem Handelsbestand im Sinne des § 340e Absatz 3 des Handelsgesetzbuchs zuzuordnen wären oder
+
+b) zum Zeitpunkt des Zugangs zum Betriebsvermögen als Umlaufvermögen auszuweisen wären,
+
+wenn sie von dem Institut oder Unternehmen unmittelbar erworben worden wären.
+
+Satz 1 Nummer 1 gilt entsprechend, wenn der Anleger ein Pensionsfonds ist.
 
 (4) Ist der Anleger des Spezial-Investmentfonds ein Dach-Spezial-Investmentfonds, so sind die Absätze 1 bis 3 entsprechend auf den Dach-Spezial-Investmentfonds und dessen Anleger anzuwenden. Dies gilt nicht, soweit der Dach-Spezial-Investmentfonds Spezial-Investmentanteile an einem anderen Dach-Spezial-Investmentfonds hält.
 
 (5) Die Absätze 1 bis 4 gelten entsprechend für sonstige inländische Einkünfte eines Spezial-Investmentfonds, die bei Vereinnahmung durch den Spezial-Investmentfonds einem Steuerabzug unterliegen. Dies gilt nicht für sonstige inländische Einkünfte nach § 6 Absatz 5 Satz 1 Nummer 2 und 3.
+
+> (+++ § 30 Abs. 2: Zur Anwendung vgl. § 15 KStG 1977 +++) (+++ § 30: Zur Anwendung vgl. § 57 +++)
 
 ### § 31 — Steuerabzug und Steueranrechnung bei Ausübung der Transparenzoption
 
@@ -542,6 +693,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 5. Anteile der einzelnen Anleger an der Kapitalertragsteuer.
 
+Zurechnungszeitpunkt ist der Tag, an dem die jeweiligen Kapitalerträge dem Spezial-Investmentfonds zugerechnet werden; dies ist bei Kapitalerträgen nach § 43 Absatz 1 Satz 1 Nummer 1 und 1a des Einkommensteuergesetzes der Tag des Gewinnverteilungsbeschlusses.
+
 (2) Wird vom Steuerabzug Abstand genommen oder wird die Steuer erstattet, so hat der Spezial-Investmentfonds die Beträge an diejenigen Anleger auszuzahlen, bei denen die Voraussetzungen für eine Abstandnahme oder Erstattung vorliegen.
 
 (3) Die auf Kapitalerträge im Sinne des § 43 Absatz 1 Satz 1 Nummer 1a oder des § 36a Absatz 1 Satz 4 des Einkommensteuergesetzes bei Ausübung der Transparenzoption erhobene Kapitalertragsteuer wird auf die Einkommen- oder Körperschaftsteuer des Anlegers angerechnet, wenn
@@ -549,6 +702,24 @@ Inländische Spezial-Investmentfonds können gebildet werden
 1. der Spezial-Investmentfonds die Voraussetzungen für eine Anrechenbarkeit nach § 36a Absatz 1 bis 3 des Einkommensteuergesetzes erfüllt und
 
 2. der Anleger innerhalb eines Zeitraums von 45 Tagen vor und 45 Tagen nach dem Zurechnungszeitpunkt mindestens 45 Tage ununterbrochen wirtschaftlicher Eigentümer der Spezial-Investmentanteile ist (Mindesthaltedauer), der Anleger während der Mindesthaltedauer unter Berücksichtigung von gegenläufigen Ansprüchen und von Ansprüchen nahestehender Personen ununterbrochen das volle Risiko eines sinkenden Wertes der Spezial-Investmentanteile trägt und nicht verpflichtet ist, den ihm nach § 30 Absatz 1 unmittelbar zugerechneten Kapitalertrag ganz oder überwiegend, unmittelbar oder mittelbar anderen Personen zu vergüten.
+
+Fehlen die Voraussetzungen des Satzes 1, so sind drei Fünftel der Kapitalertragsteuer nicht anzurechnen. Die Sätze 1 und 2 sind nicht anzuwenden, wenn
+
+1. die Kapitalerträge des Anlegers im Sinne des § 43 Absatz 1 Satz 1 Nummer 1a und des § 36a Absatz 1 Satz 4 des Einkommensteuergesetzes im Veranlagungszeitraum nicht mehr als 20 000 Euro betragen oder
+
+2. der Spezial-Investmentfonds im Zurechnungszeitpunkt seit mindestens einem Jahr ununterbrochen wirtschaftlicher Eigentümer der Aktien oder Genussscheine ist und der Anleger im Zurechnungszeitpunkt seit mindestens einem Jahr ununterbrochen wirtschaftlicher Eigentümer der Spezial-Investmentanteile ist.
+
+Ein Spezial-Investmentfonds und der an ihm beteiligte Anleger gelten unabhängig von dem Beteiligungsumfang als einander nahestehende Personen im Sinne des Satzes 1 und des § 36a Absatz 3 des Einkommensteuergesetzes. Wurde für einen Anleger kein Steuerabzug vorgenommen oder ein Steuerabzug erstattet und liegen die Voraussetzungen des Satzes 1 nicht vor, ist der Anleger verpflichtet,
+
+1. dies gegenüber seinem zuständigen Finanzamt anzuzeigen,
+
+2. Kapitalertragsteuer in Höhe von 15 Prozent der Kapitalerträge im Sinne des § 43 Absatz 1 Satz 1 Nummer 1a und des § 36a Absatz 1 Satz 4 des Einkommensteuergesetzes nach amtlich vorgeschriebenen Vordruck auf elektronischem Weg anzumelden und
+
+3. die angemeldete Steuer zu entrichten.
+
+Die Anzeige, Anmeldung und Entrichtung hat bei Steuerpflichtigen, die ihren Gewinn durch Bestandsvergleich ermitteln, nach Ablauf des Wirtschaftsjahres, bei Investmentfonds nach Ablauf des Geschäftsjahres und bei anderen Steuerpflichtigen nach Ablauf des Kalenderjahres bis zum Zehnten des folgenden Monats zu erfolgen. § 42 der Abgabenordnung bleibt unberührt.
+
+> (+++ § 31 Abs. 1, 2: Zur Anwendung vgl. § 33 Abs. 2 Satz 5 +++) (+++ § 31: Zur Anwendung vgl. § 57 +++)
 
 ### § 32 — Haftung bei ausgeübter Transparenzoption
 
@@ -572,6 +743,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 3. sonstigen Anlegern Spezial-Investmenterträge
 
+als zugeflossen.
+
 § 31 Absatz 1 und 2 sowie § 32 sind entsprechend anzuwenden. Dach-Spezial-Investmentfonds, bei denen nach Satz 4 Nummer 1 oder 2 inländische Immobilienerträge zugerechnet werden, können insoweit keine Immobilien-Transparenzoption ausüben. Gegenüber dem Dach-Spezial-Investmentfonds ist in den Fällen des Satzes 4 Nummer 1 oder 2 ein Steuerabzug ohne Berücksichtigung des § 7 Absatz 1 Satz 3 vorzunehmen.
 
 (3) Die ausgeschütteten oder ausschüttungsgleichen inländischen Immobilienerträge gelten bei beschränkt steuerpflichtigen Anlegern als unmittelbar bezogene Einkünfte nach § 49 Absatz 1 Nummer 2 Buchstabe f, Nummer 6 oder Nummer 8 des Einkommensteuergesetzes. Satz 1 und Absatz 2 Satz 4 Nummer 1 gelten auch für die Anwendung der Regelungen in Abkommen zur Vermeidung der Doppelbesteuerung. Der Abzug der Kapitalertragsteuer durch den Spezial-Investmentfonds auf die in den ausgeschütteten oder ausschüttungsgleichen Erträgen enthaltenen inländischen Immobilienerträge hat bei beschränkt steuerpflichtigen Anlegern, abweichend von § 50 Absatz 2 Satz 1 des Einkommensteuergesetzes, keine abgeltende Wirkung.
@@ -584,7 +757,7 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 ### § 34 — Spezial-Investmenterträge
 
-(1) Erträge aus Spezial-Investmentfonds (Spezial-
+(1) Erträge aus Spezial-Investmentfonds (Spezial-Investmenterträge) sind
 
 1. ausgeschüttete Erträge nach § 35,
 
@@ -626,6 +799,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 3. sonstige Erträge mit Ausnahme der steuerfrei thesaurierbaren sonstigen Erträge.
 
+Keine ausschüttungsgleichen Erträge sind die inländischen Beteiligungseinnahmen und die sonstigen inländischen Einkünfte mit Steuerabzug, wenn die Transparenzoption nach § 30 wahrgenommen wurde.
+
 (2) Steuerfrei thesaurierbare Kapitalerträge sind
 
 1. Erträge aus Stillhalterprämien nach § 20 Absatz 1 Nummer 11 des Einkommensteuergesetzes,
@@ -641,6 +816,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 (5) Die steuerfrei thesaurierbaren Kapitalerträge gelten mit Ablauf des 15. Geschäftsjahres nach dem Geschäftsjahr der Vereinnahmung als ausschüttungsgleiche Erträge und zu diesem Zeitpunkt als zugeflossen, soweit sie die Verluste der Vorjahre übersteigen und nicht bis zum Ende des 15. Geschäftsjahres oder in den vorherigen Geschäftsjahren ausgeschüttet wurden.
 
 (6) Wird nicht spätestens vier Monate nach Ablauf des Geschäftsjahres des Spezial-Investmentfonds eine Ausschüttung der Erträge des abgelaufenen Geschäftsjahres vorgenommen, so gelten diese Erträge als nicht zur Ausschüttung verwendet.
+
+> (+++ § 36: Zur Anwendung vgl. § 57 +++) (+++ § 36 Abs. 4 Satz 1: Zur Anwendung vgl. § 35 Abs. 7 +++)
 
 ### § 37 — Ermittlung der Einkünfte
 
@@ -666,6 +843,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 3. Mieten.
 
+Die angewachsenen Ansprüche sind mit der Emissionsrendite anzusetzen, sofern diese leicht und eindeutig ermittelbar ist. Anderenfalls ist der Unterschiedsbetrag zwischen dem Marktwert zum Ende des Geschäftsjahres und dem Marktwert zu Beginn des Geschäftsjahres oder im Falle des Erwerbs innerhalb des Geschäftsjahres der Unterschiedsbetrag zwischen dem Marktwert zum Ende des Geschäftsjahres und den Anschaffungskosten als Zins (Marktrendite) anzusetzen. Die abgegrenzten Zinsen, angewachsenen Ansprüche und Mieten gelten als zugeflossen.
+
 (4) Periodengerecht abgegrenzte Werbungskosten gelten als abgeflossen, soweit der tatsächliche Abfluss im folgenden Geschäftsjahr erfolgt.
 
 (5) Gewinnanteile des Spezial-Investmentfonds an einer Personengesellschaft gehören zu den Erträgen des Geschäftsjahres, in dem das Wirtschaftsjahr der Personengesellschaft endet.
@@ -681,6 +860,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 (1) Werbungskosten des Spezial-Investmentfonds, die in einem unmittelbaren wirtschaftlichen Zusammenhang mit Einnahmen stehen, sind Direktkosten. Zu den Direktkosten gehören auch Absetzungen für Abnutzung oder Substanzverringerung bis zur Höhe der nach § 7 des Einkommensteuergesetzes zulässigen Beträge. Die übrigen Werbungskosten des Spezial-Investmentfonds sind Allgemeinkosten.
 
 (2) Direktkosten, die in einem unmittelbaren wirtschaftlichen Zusammenhang mit Einnahmen nach § 20 Absatz 1 Nummer 1 oder Absatz 2 Satz 1 Nummer 1 des Einkommensteuergesetzes stehen, sind ausschließlich den Einnahmen nach § 20 Absatz 2 Satz 1 Nummer 1 des Einkommensteuergesetzes zuzuordnen. Liegen keine Einnahmen nach § 20 Absatz 2 Satz 1 Nummer 1 des Einkommensteuergesetzes vor oder sind die Einnahmen niedriger als die Werbungskosten, so hat der Spezial-Investmentfonds Verlustvorträge zu bilden.
+
+(3) Verluste aus Finanzderivaten sind als Direktkosten bei den Einnahmen nach § 20 Absatz 2 Satz 1 Nummer 1 des Einkommensteuergesetzes abzuziehen, wenn der Spezial-Investmentfonds im Rahmen einer konzeptionellen Gestaltung Verluste aus Finanzderivaten und in gleicher oder ähnlicher Höhe Einnahmen nach § 20 Absatz 2 Satz 1 Nummer 1 des Einkommensteuergesetzes herbeigeführt hat.
 
 (4) Die nach der Zuordnung nach den Absätzen 2 und 3 verbleibenden Direktkosten sind von den jeweiligen Einnahmen abzuziehen.
 
@@ -718,6 +899,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 (5) Sind in den ausgeschütteten oder ausschüttungsgleichen Erträgen inländische Immobilienerträge oder sonstige inländische Einkünfte enthalten, die auf Ebene des Spezial-Investmentfonds der Körperschaftsteuer unterlegen haben, so sind 20 Prozent dieser ausgeschütteten oder ausschüttungsgleichen Erträge steuerfrei. Absatz 4 Satz 2 ist entsprechend anzuwenden.
 
+> (+++ § 42: Zur Anwendung vgl. § 57 +++) (+++ § 42: Zur Anwendung vgl. § 15 KStG 1977 +++) (+++ § 42 Abs. 1 bis 3: Zur Anwendung vgl. § 48 Abs. 2 +++)
+
 ### § 43 — Steuerbefreiung aufgrund von Abkommen zur Vermeidung der Doppelbesteuerung und der Teilfreistellung
 
 (1) Die ausgeschütteten und ausschüttungsgleichen Erträge sind bei der Veranlagung des Anlegers insoweit von der Bemessungsgrundlage der deutschen Steuer auszunehmen, als sie aus einem ausländischen Staat stammende Einkünfte enthalten, für die die Bundesrepublik Deutschland aufgrund eines Abkommens zur Vermeidung der Doppelbesteuerung auf die Ausübung des Besteuerungsrechts verzichtet hat. Die Steuerfreistellung nach Satz 1 ist ausgeschlossen, wenn die jeweiligen Einkünfte des Spezial-Investmentfonds in dem ausländischen Staat, aus dem sie stammen, keiner tatsächlichen Besteuerung unterlegen haben. Die Sätze 1 und 2 sind nicht auf Erträge nach § 20 Absatz 1 Nummer 1 und 3 des Einkommensteuergesetzes anzuwenden. Satz 3 ist nicht auf Erträge nach § 20 Absatz 1 Nummer 1 des Einkommensteuergesetzes aus einer Gesellschaft im Sinne des § 26 Nummer 6 Satz 2 anzuwenden, soweit
@@ -730,9 +913,13 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 (3) Auf ausgeschüttete oder ausschüttungsgleiche Erträge, die aus Ausschüttungen von Investmentfonds, Vorabpauschalen oder Gewinnen aus der Veräußerung von Investmentanteilen stammen, ist die Teilfreistellung nach § 20 entsprechend anzuwenden.
 
+> (+++ § 43: Zur Anwendung vgl. § 57 +++) (+++ § 43 Abs. 1: Zur Anwendung vgl. § 48 Abs. 2 +++) (+++ § 43 Abs. 1: Zur Anwendung vgl. § 48 Abs. 5 +++) (+++ § 43 Abs. 3: Zur Anwendung vgl. § 48 Abs. 2 +++) (+++ § 43 Abs. 3: Zur Anwendung vgl. § 15 KStG 1977 +++)
+
 ### § 44 — Anteilige Abzüge aufgrund einer Steuerbefreiung
 
 § 21 ist entsprechend auf Betriebsvermögensminderungen, Betriebsausgaben, Veräußerungskosten oder Werbungskosten anzuwenden, die mit Erträgen in wirtschaftlichem Zusammenhang stehen, die ganz oder teilweise von der Besteuerung freizustellen sind.
+
+> (+++ § 44: Zur Anwendung vgl. § 49 Abs. 1 +++) (+++ § 44: Zur Anwendung vgl. § 15 KStG 1977 +++)
 
 ### § 45 — Gewerbesteuer bei Spezial-Investmenterträgen
 
@@ -776,6 +963,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 3. nach einem Abkommen zur Vermeidung der Doppelbesteuerung auf die Einkommensteuer oder Körperschaftsteuer,
 
+so ist bei unbeschränkt steuerpflichtigen Anlegern die festgesetzte und gezahlte und um einen entstandenen Ermäßigungsanspruch gekürzte ausländische Steuer auf den Teil der Einkommensteuer oder Körperschaftsteuer anzurechnen, der auf diese ausländischen, um die anteilige ausländische Steuer erhöhten Einkünfte entfällt. Wird von auf ausländische Spezial-Investmentanteile ausgeschütteten oder ausschüttungsgleichen Erträgen in dem Staat, in dem der ausländische Spezial-Investmentfonds ansässig ist, eine Abzugsteuer erhoben, so gilt für deren Anrechnung Satz 1 entsprechend.
+
 (2) Zur Ermittlung des Teils der Einkommensteuer oder Körperschaftsteuer, der auf die ausländischen, um die anteilige ausländische Steuer erhöhten Einkünfte nach Absatz 1 entfällt, ist
 
 1. bei einkommensteuerpflichtigen Anlegern der durchschnittliche Steuersatz, der sich bei der Veranlagung des zu versteuernden Einkommens, einschließlich der ausländischen Einkünfte, nach den §§ 32a, 32b, 34, 34a und 34b des Einkommensteuergesetzes ergibt, auf die ausländischen Einkünfte anzuwenden,
@@ -804,6 +993,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 4. Anleger-Aktiengewinne eines Dach-Spezial-Investmentfonds aus dem Besitz eines Spezial-Investmentanteils an einem Ziel-Spezial-Investmentfonds, die bei der Bewertung des Dach-Spezial-Investmentfonds ermittelt werden.
 
+Satz 1 gilt nur für Bestandteile, die nicht bereits von Absatz 5 erfasst werden.
+
 (4) Gewinne aus der Veräußerung sowie Wertveränderungen von Anteilen an Körperschaften, Personenvereinigungen und Vermögensmassen sind nicht in den Fonds-Aktiengewinn einzubeziehen, wenn die Körperschaft, Personenvereinigung oder Vermögensmasse
 
 1. keiner Ertragsbesteuerung unterliegt,
@@ -811,6 +1002,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 2. von der Ertragsbesteuerung persönlich befreit ist oder
 
 3. sachlich insoweit von der Ertragsbesteuerung befreit ist, wie sie eine Ausschüttung vornimmt.
+
+Verluste aus Finanzderivaten mindern den Fonds-Aktiengewinn, wenn der Spezial-Investmentfonds im Rahmen einer konzeptionellen Gestaltung Verluste aus Finanzderivaten und in gleicher oder ähnlicher Höhe Wertveränderungen nach Absatz 3 Nummer 2 herbeigeführt hat.
 
 (5) Der Fonds-Abkommensgewinn ist der Teil des Wertes eines Spezial-Investmentanteils, der auf folgende Erträge, die nicht ausgeschüttet wurden und nicht als ausgeschüttet gelten, sowie auf folgende Wertveränderungen entfällt:
 
@@ -842,6 +1035,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 3. der Anleger-Teilfreistellungsgewinn von der Besteuerung freizustellen und § 44 anzuwenden.
 
+Satz 1 ist bei bilanziellem Ansatz der Spezial-Investmentanteile mit einem niedrigeren Teilwert nach § 6 Absatz 1 Nummer 2 Satz 2 des Einkommensteuergesetzes und bei einer Teilwertzuschreibung nach § 6 Absatz 1 Nummer 2 Satz 3 des Einkommensteuergesetzes auf die Anschaffungskosten der Spezial-Investmentanteile entsprechend anzuwenden. Für die Anwendung des § 3 Nummer 40 des Einkommensteuergesetzes und des § 8b des Körperschaftsteuergesetzes gilt § 30 Absatz 3 entsprechend.
+
 (2) Der Anleger-Aktiengewinn pro Spezial-Investmentanteil ist, vorbehaltlich einer Berichtigung nach Satz 4 oder 5, der Unterschiedsbetrag zwischen dem Fonds-Aktiengewinn zu dem Zeitpunkt, zu dem der Spezial-Investmentanteil veräußert wird oder zu dem ein Gewinn aus dem Spezial-Investmentanteil in sonstiger Weise realisiert wird oder zu dem er zu bewerten ist, und dem Fonds-Aktiengewinn bei der Anschaffung des Spezial-Investmentanteils. Satz 1 gilt entsprechend für die Ermittlung des Anleger-Abkommensgewinns und des Anleger-Teilfreistellungsgewinns. Bei bilanziellem Ansatz der Spezial-Investmentanteile mit einem niedrigeren Teilwert nach § 6 Absatz 1 Nummer 2 Satz 2 des Einkommensteuergesetzes sind die nach Satz 1 oder 2 ermittelten Unterschiedsbeträge, vorbehaltlich einer Berichtigung nach Satz 4 oder 5, auf die Auswirkung auf den Bilanzansatz begrenzt. Die nach den Sätzen 1 bis 3 ermittelten Unterschiedsbeträge sind jeweils um den zum Schluss des vorangegangenen Wirtschaftsjahres angesetzten Anleger-Aktiengewinn, Anleger-Abkommensgewinn oder Anleger-Teilfreistellungsgewinn zu berichtigen. Die Berichtigungen nach Satz 4 sind bei einer bilanziellen Teilwertzuschreibung nach § 6 Absatz 1 Nummer 2 Satz 3 des Einkommensteuergesetzes auf die Anschaffungskosten der Spezial-Investmentanteile entsprechend anzuwenden. Der nach den Sätzen 1 bis 5 ermittelte Anleger-Aktiengewinn, Anleger-Abkommensgewinn oder Anleger-Teilfreistellungsgewinn kann positiv oder negativ sein.
 
 (3) Für die Ermittlung des Gewinns aus der Veräußerung von Spezial-Investmentanteilen, die nicht zu einem Betriebsvermögen gehören, gilt § 20 Absatz 4 des Einkommensteuergesetzes entsprechend. Der Gewinn aus der Veräußerung von Spezial-Investmentanteilen ist
@@ -849,6 +1044,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 1. um die während der Besitzzeit bereits besteuerten ausschüttungsgleichen Erträge zu mindern sowie
 
 2. um die auf diese Erträge gezahlten inländischen und ausländischen Steuern, vermindert um die erstattete inländische und ausländische Steuer des Geschäftsjahres oder früherer Geschäftsjahre, zu erhöhen.
+
+Ausschüttungsgleiche Erträge, die in einem späteren Geschäftsjahr innerhalb der Besitzzeit ausgeschüttet wurden, sind dem Veräußerungserlös hinzuzurechnen. Des Weiteren ist der Gewinn aus der Veräußerung um die während der Besitzzeit des Anlegers zugeflossenen Substanzbeträge und Absetzungsbeträge zu erhöhen. Zurechnungsbeträge und Immobilien-Zurechnungsbeträge, die nicht an den Anleger ausgeschüttet wurden, mindern den Gewinn aus der Veräußerung.
 
 (4) § 15b des Einkommensteuergesetzes ist auf Verluste aus der Veräußerung von Spezial-Investmentanteilen sowie auf Verluste durch Ansatz des niedrigeren Teilwertes bei Spezial-Investmentanteilen entsprechend anzuwenden.
 
@@ -859,6 +1056,10 @@ Inländische Spezial-Investmentfonds können gebildet werden
 2. die unentgeltliche Übertragung auf eine nicht unbeschränkt steuerpflichtige Person sowie,
 
 3. vorbehaltlich der Nummern 1 und 2, der Ausschluss oder die Beschränkung des Besteuerungsrechts der Bundesrepublik Deutschland hinsichtlich des Gewinns aus der Veräußerung der Spezial-Investmentanteile.
+
+Satz 1 ist nur anzuwenden, wenn die Summe der nach Absatz 1 bis 3 und § 56 ermittelten steuerpflichtigen Gewinne insgesamt positiv ist. § 6 Absatz 1 Satz 2 und 3 sowie Absatz 2 bis 5 des Außensteuergesetzes und § 17 Absatz 1 Satz 4 sowie Absatz 2 Satz 3 bis 5 des Einkommensteuergesetzes sind entsprechend anzuwenden. Bei der entsprechenden Anwendung des § 6 Absatz 3 Satz 1 Nummer 2 und Absatz 4 Satz 5 Nummer 5 des Außensteuergesetzes treten die ausgeschütteten und ausschüttungsgleichen Erträge an die Stelle der Gewinnausschüttungen und die Substanzbeträge nach § 35 Absatz 5 an die Stelle der Einlagenrückgewähr. § 6 Absatz 3 Satz 1 des Außensteuergesetzes ist mit der Maßgabe anzuwenden, dass anstatt des Entfalls des Steueranspruchs aufgrund einer nur vorübergehenden Abwesenheit die nach den §§ 49 und 56 ermittelten Gewinne zu dem Zeitpunkt zu berücksichtigen ist, zu dem der Spezial-Investmentanteil tatsächlich veräußert wird oder nach § 52 Absatz 2 Satz 1 als veräußert gilt. Der Spezial-Investmentanteil gilt in den Fällen des Satzes 5 mit Beginn des auf die Veräußerung nach Satz 1 folgenden Tages zum gemeinen Wert als angeschafft. Im Fall des Satzes 1 ist keine Kapitalertragsteuer zu erheben. Der Anleger hat den Spezial-Investmentfonds unverzüglich über die Veräußerung nach Satz 1 und 5 zu informieren.
+
+> (+++ § 49: Zur Anwendung vgl. § 57 +++) (+++ § 49 Abs. 1: Zur Anwendung vgl. § 15 KStG 1977 +++)
 
 ### § 50 — Kapitalertragsteuer
 
@@ -913,6 +1114,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 (2) Die Anteile an dem Spezial-Investmentfonds gelten zu dem Zeitpunkt als veräußert, zu dem die Voraussetzungen nach § 26 entfallen. Als Veräußerungserlös ist der Rücknahmepreis am Ende des Geschäftsjahres oder Rumpfgeschäftsjahres anzusetzen. Wird kein Rücknahmepreis festgesetzt, so tritt der Börsen- oder Marktpreis an die Stelle des Rücknahmepreises.
 
 (3) Zu dem Zeitpunkt, zu dem die Voraussetzungen des § 26 entfallen, gelten unter den Voraussetzungen des Absatzes 1 zugleich die Investmentanteile an dem Investmentfonds als angeschafft. Als Anschaffungskosten der Investmentanteile ist der nach Absatz 2 Satz 2 oder 3 anwendbare Wert anzusetzen.
+
+> (+++ § 52: Zur Anwendung vgl. § 53 Abs. 3 +++) (+++ § 52: Zur Anwendung vgl. § 57 +++)
 
 ## Kapitel 4: Altersvorsorgevermögenfonds
 
@@ -980,6 +1183,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 2. die Erträge nach § 7 Absatz 1 Satz 1 Nummer 3 und 4 des Investmentsteuergesetzes in der bis zum 31. Dezember 2017 geltenden Fassung.
 
+Die inländische Stelle hat dem Steuerpflichtigen auf Antrag die Angaben nach Satz 1 Nummer 1 mitzuteilen. Überträgt der Anleger die Alt-Anteile auf ein anderes Depot, so hat die abgebende inländische Stelle der übernehmenden inländischen Stelle die Angaben nach Satz 1 mitzuteilen.
+
 (5) Der Gewinn nach Absatz 3 Satz 1 ist gesondert festzustellen, wenn die Alt-Anteile zum Betriebsvermögen des Anlegers gehören. Für die Zwecke des Satzes 1 gilt eine Mitunternehmerschaft als Anleger. Bei einer Gesamthand, die keine Mitunternehmerschaft ist, gelten für die Zwecke des Satzes 1 deren Beteiligte als Anleger. Der Anleger hat eine Erklärung zur gesonderten Feststellung des Gewinns nach Absatz 3 Satz 1 frühestens nach dem 31. Dezember 2019 und spätestens bis zum 31. Dezember 2022 nach amtlich vorgeschriebenem Datensatz durch Datenfernübertragung zu übermitteln. Der Anleger hat in der Feststellungserklärung den Gewinn nach Absatz 3 Satz 1 selbst zu ermitteln. Die Feststellungserklärung steht einer gesonderten Feststellung unter dem Vorbehalt der Nachprüfung gleich; eine berichtigte Feststellungserklärung gilt als Antrag auf Änderung. Die für Steueranmeldungen geltenden Vorschriften der Abgabenordnung gelten entsprechend. Auf Antrag kann die Finanzbehörde zur Vermeidung unbilliger Härten auf eine elektronische Übermittlung verzichten; in diesem Fall ist die Erklärung zur gesonderten Feststellung nach amtlich vorgeschriebenem Vordruck abzugeben und vom Anleger eigenhändig zu unterschreiben. Zuständig für die gesonderte Feststellung des Gewinns nach Absatz 3 Satz 1 ist das Finanzamt, das für die Besteuerung des Anlegers nach dem Einkommen zuständig ist. In den Fällen des § 180 Absatz 1 Satz 1 Nummer 2 der Abgabenordnung ist für die gesonderte Feststellung des Gewinns nach Absatz 3 Satz 1 das Finanzamt zuständig, das für die gesonderte Feststellung nach § 18 der Abgabenordnung zuständig ist. Für Alt-Anteile, die vor dem 1. Januar 2023 und vor der Abgabe der Feststellungserklärung veräußert wurden, ist keine Erklärung abzugeben und keine Feststellung vorzunehmen. § 180 Absatz 3 Satz 1 Nummer 2 sowie Satz 2 und 3 der Abgabenordnung ist entsprechend anzuwenden.
 
 (6) Bei Alt-Anteilen, die vor dem 1. Januar 2009 erworben wurden und seit der Anschaffung nicht im Betriebsvermögen gehalten wurden (bestandsgeschützte Alt-Anteile), sind
@@ -987,6 +1192,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 1. Wertveränderungen, die zwischen dem Anschaffungszeitpunkt und dem 31. Dezember 2017 eingetreten sind, steuerfrei und
 
 2. Wertveränderungen, die ab dem 1. Januar 2018 eingetreten sind, steuerpflichtig, soweit der Gewinn aus der Veräußerung von bestandsgeschützten Alt-Anteilen 100 000 Euro übersteigt.
+
+Der am Schluss des Veranlagungszeitraums verbleibende Freibetrag nach Satz 1 Nummer 2 ist bis zu seinem vollständigen Verbrauch jährlich gesondert festzustellen. Verbleibender Freibetrag ist im Jahr der erstmaligen Inanspruchnahme der Betrag von 100 000 Euro vermindert um den bei der Ermittlung der Einkünfte berücksichtigten Freibetrag nach Satz 1 Nummer 2; verbleibender Freibetrag ist in den Folgejahren der zum Schluss des vorangegangenen Veranlagungszeitraums festgestellte verbleibende Freibetrag vermindert um den bei der Ermittlung der Einkünfte berücksichtigten Freibetrag nach Satz 1 Nummer 2. Zuständig für die gesonderte Feststellung des verbleibenden Freibetrags ist das Finanzamt, das für die Besteuerung des Anlegers nach dem Einkommen zuständig ist. § 10d Absatz 4 Satz 4 bis 6 des Einkommensteuergesetzes ist entsprechend anzuwenden. Anteile im Sinne des § 21 Absatz 2a und 2b des Investmentsteuergesetzes in der bis zum 31. Dezember 2017 geltenden Fassung sind keine bestandsgeschützten Alt-Anteile im Sinne der Sätze 1 bis 5.
 
 (7) Ordentliche Alterträge gelten mit Ablauf des Geschäftsjahres, in dem sie vereinnahmt wurden, als den Anlegern zugeflossene ausschüttungsgleiche Erträge, wenn sie nicht ausgeschüttet werden und den Anlegern vor dem 1. Januar 2018 zufließen. Soweit ein Anleger einen Anteil an einem Spezial-Investmentfonds von dem Tag, an dem das Geschäftsjahr des Spezial-Investmentfonds nach dem 30. Juni 2017 geendet hat, bis zum 2. Januar 2018 ununterbrochen hält, gelten die darauf entfallenden ausschüttungsgleichen Erträge nach Satz 1, die in einem nach dem 30. Juni 2017 endenden Geschäftsjahr vereinnahmt wurden, als am 1. Januar 2018 zugeflossen. Die ausschüttungsgleichen Erträge nach den Sätzen 1 und 2 unterliegen der Besteuerung nach dem Investmentsteuergesetz in der am 31. Dezember 2017 geltenden Fassung und nach dem Einkommensteuergesetz in der am 26. Juli 2016 geltenden Fassung. Die ausschüttungsgleichen Erträge nach Satz 2 können als ausschüttungsgleiche Erträge der Vorjahre im Sinne des § 35 Absatz 5 ausgeschüttet werden. Ordentliche Alterträge sind Erträge der in § 1 Absatz 3 Satz 3 Nummer 1 und 2 sowie Satz 4 des Investmentsteuergesetzes in der am 31. Dezember 2017 geltenden Fassung bezeichneten Art, die der Investmentfonds oder der Spezial-Investmentfonds vor dem 1. Januar 2018 vereinnahmt.
 
@@ -1028,6 +1235,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 14. § 56 Absatz 3a und 6 Satz 4
 
+in der Fassung des Artikels 17 des Gesetzes vom 12. Dezember 2019 (BGBl. I S. 2451). Bis einschließlich 31. Dezember 2019 gewährte Stundungen nach § 52 Absatz 2 Satz 4 in der am 17. Dezember 2019 geltenden Fassung bleiben unberührt.
+
 (2) Ab dem 1. Januar 2021 anzuwenden sind:
 
 1. § 1 Absatz 2 Satz 2,
@@ -1044,6 +1253,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 7. § 56 Absatz 6 Satz 3 bis 6
 
+in der Fassung des Artikels 10 des Gesetzes vom 21. Dezember 2020 (BGBl. I S. 3096).
+
 (3) § 7 Absatz 4 Satz 3 und Absatz 5 Satz 1 sowie § 11 Absatz 1 Satz 3 und 4 in der Fassung des Artikels 3 des Gesetzes vom 2. Juni 2021 (BGBl. I S. 1259) sind ab dem 1. Juli 2021 anzuwenden. Bei Vorlage einer Statusbescheinigung, die nicht die Angaben nach § 7 Absatz 4 Satz 3 in der Fassung des Artikels 3 des Gesetzes vom 2. Juni 2021 (BGBl. I S. 1259) enthält, ist ab dem 1. Juli 2021 eine Erstattung nach § 7 Absatz 5 ausgeschlossen.
 
 (4) § 26 Nummer 4 Buchstabe j, Nummer 5 Satz 2 und Nummer 7 Satz 2 in der Fassung des Artikels 5 des Gesetzes vom 3. Juni 2021 (BGBl. I S. 1498) ist ab dem 2. August 2021 anzuwenden.
@@ -1058,6 +1269,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 
 3. § 20 Absatz 3a Satz 2
 
+in der Fassung des Artikels 4 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2050).
+
 (7) Ab dem 1. Januar 2023 anzuwenden sind:
 
 1. § 26,
@@ -1069,6 +1282,8 @@ Inländische Spezial-Investmentfonds können gebildet werden
 4. § 42 Absatz 5 Satz 1,
 
 5. § 45 Absatz 3
+
+in der Fassung des Artikels 14 des Gesetzes vom 16. Dezember 2022 (BGBl. I S. 2294).
 
 (8) § 4 Absatz 2 Nummer 1a und § 26 Nummer 7a in der Fassung des Artikels 25 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) sind nach dem 27. März 2024 anzuwenden. § 6 Absatz 5 Satz 1 Nummer 1 in der Fassung des Artikels 25 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) ist erstmals auf Gewinne aus der Veräußerung von Anteilen im Sinne des § 49 Absatz 1 Nummer 2 Buchstabe e Doppelbuchstabe cc des Einkommensteuergesetzes anzuwenden, bei denen die Veräußerung nach dem 27. März 2024 erfolgt und nur soweit den Gewinnen nach dem 27. März 2024 eingetretene Wertveränderungen zugrunde liegen. § 43 Absatz 1 in der Fassung des Artikels 25 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) ist erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2024 beginnen. § 2 Absatz 9a in der Fassung des Artikels 25 des Gesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 108) ist ab dem 1. Januar 2025 anzuwenden.
 

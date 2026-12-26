@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im fachtheoretischen
-Teil der Meisterprüfung für das Seiler-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Seiler-Handwerk
 
 **Abkürzung:** SeilMstrV
 **Ausfertigungsdatum:** 1997-05-28
@@ -78,11 +76,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 25. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -148,18 +144,35 @@ Prüfung (Teil I)
 
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
-(Teil II)
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Durchmesser- und Gewichtsberechnungen von Schnüren, Leinen und Seilen, b)Durchmesser-, Gewichts- und Schlaglängenberechnungen von Drahtseilen, c)Festigkeitsberechnungen von Seilen aus Faser und Draht; Durchmesser- und Gewichtsberechnungen von Schnüren, Leinen und Seilen, Durchmesser-, Gewichts- und Schlaglängenberechnungen von Drahtseilen, Festigkeitsberechnungen von Seilen aus Faser und Draht;
+1. Technische Mathematik:
 
-2. Fachtechnologie:a)berufsbezogene Werkzeuge, Geräte und Maschinen, insbesondere Spinn-, Schlag- und Antriebsmaschinen sowie Reckvorrichtungen, b)Arbeitsverfahren, c)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, d)berufsbezogene Normen, Lauflängenbezeichnungen, Brandschutz sowie berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes; berufsbezogene Werkzeuge, Geräte und Maschinen, insbesondere Spinn-, Schlag- und Antriebsmaschinen sowie Reckvorrichtungen, Arbeitsverfahren, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, berufsbezogene Normen, Lauflängenbezeichnungen, Brandschutz sowie berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes;
+a) Durchmesser- und Gewichtsberechnungen von Schnüren, Leinen und Seilen,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Roh-, Werks- und Hilfsstoffe;
+b) Durchmesser-, Gewichts- und Schlaglängenberechnungen von Drahtseilen,
 
-4. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+c) Festigkeitsberechnungen von Seilen aus Faser und Draht;
+
+2. Fachtechnologie:
+
+a) berufsbezogene Werkzeuge, Geräte und Maschinen, insbesondere Spinn-, Schlag- und Antriebsmaschinen sowie Reckvorrichtungen,
+
+b) Arbeitsverfahren,
+
+c) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+d) berufsbezogene Normen, Lauflängenbezeichnungen, Brandschutz sowie berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Roh-, Werks- und Hilfsstoffe;
+
+4. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

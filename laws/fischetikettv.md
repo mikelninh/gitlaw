@@ -44,6 +44,8 @@ Bei der Angabe der Fanggerätekategorie nach Artikel 35 Absatz 1 Buchstabe c der
 
 4. das Johann Heinrich von Thünen-Institut, Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei,
 
+anzuhören.
+
 (4) Wer Fischereierzeugnisse oder Aquakulturerzeugnisse in den Verkehr bringt, innergemeinschaftlich verbringt, einführt oder ausführt (Marktbeteiligter), kann bei der Bundesanstalt schriftlich beantragen, eine Handelsbezeichnung in das Verzeichnis aufzunehmen, zu ändern oder eine vorläufige Handelsbezeichnung festzulegen. In dem Antrag sind anzugeben
 
 1. Name und Anschrift des Antragstellers,
@@ -51,6 +53,8 @@ Bei der Angabe der Fanggerätekategorie nach Artikel 35 Absatz 1 Buchstabe c der
 2. ein Formulierungsvorschlag für die beantragte Handelsbezeichnung und
 
 3. eine Begründung für den Vorschlag nach Nummer 2.
+
+Die Bundesanstalt kann innerhalb von drei Wochen nach Eingang des Antrages über die im Antrag gemachten Angaben hinaus vom Antragsteller weitere Angaben fordern, soweit dies zur Entscheidung über den Antrag erforderlich ist.
 
 (5) Die Bundesanstalt entscheidet binnen sechs Wochen nach Eingang eines vollständigen Antrages über die vorläufige Festlegung einer Handelsbezeichnung für Fischarten, die nicht im Verzeichnis aufgeführt sind. Soweit die Bundesanstalt nach Absatz 4 Satz 3 weitere Angaben verlangt, beginnt die Frist des Satzes 1 erst mit Eingang der ergänzenden Angaben. Die Bundesanstalt veröffentlicht die vorläufige Festlegung einer Handelsbezeichnung im Bundesanzeiger.
 

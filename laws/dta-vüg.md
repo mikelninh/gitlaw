@@ -1,5 +1,4 @@
-# Gesetz zur Übertragung des Vermögens der Deutschen
-Ausgleichsbank auf die Kreditanstalt für Wiederaufbau
+# Gesetz zur Übertragung des Vermögens der Deutschen Ausgleichsbank auf die Kreditanstalt für Wiederaufbau
 
 **Abkürzung:** DtA-VÜG
 **Ausfertigungsdatum:** 2003-08-15
@@ -24,8 +23,7 @@ Die Haftung des Bundes für die von der Deutschen Ausgleichsbank aufgenommenen D
 
 soweit sie von der Bank ausdrücklich gewährleistet werden, besteht fort.
 
-### § 4 — Neuregelung der Rechtsverhältnisse der Beschäftigten der Deutschen
-Ausgleichsbank
+### § 4 — Neuregelung der Rechtsverhältnisse der Beschäftigten der Deutschen Ausgleichsbank
 
 (1) Der Übergang der Arbeitsverhältnisse der Beschäftigten der Deutschen Ausgleichsbank erfolgt in entsprechender Anwendung von § 613a Abs. 1 und 4 des Bürgerlichen Gesetzbuchs, soweit nachfolgend nichts anderes bestimmt ist.
 
@@ -35,8 +33,7 @@ Ausgleichsbank
 
 (4) Als Beschäftigungszeiten im Rahmen des Manteltarifvertrages für das private Bankgewerbe und die öffentlichen Banken und als Zeiten der Betriebszugehörigkeit bei der Kreditanstalt für Wiederaufbau werden die Zeiten angerechnet, die die Beschäftigten bei der Deutschen Ausgleichsbank verbracht haben.
 
-### § 5 — Neuregelung der betrieblichen Altersversorgung für die Beschäftigten
-der Deutschen Ausgleichsbank
+### § 5 — Neuregelung der betrieblichen Altersversorgung für die Beschäftigten der Deutschen Ausgleichsbank
 
 (1) Beschäftigte, deren Pflichtversicherung bei der Versorgungsanstalt des Bundes und der Länder infolge der Beendigung der Beteiligung der Deutschen Ausgleichsbank endet, erwerben für die Zeit ab Beendigung der Pflichtversicherung Versorgungsanwartschaften nach Maßgabe der für Diensteintritte ab 1. April 2000 geltenden Versorgungsordnung der Kreditanstalt für Wiederaufbau, jedoch ungeachtet der Aufnahmevoraussetzungen dieser Versorgungsordnung. Für die Erfüllung der Wartezeit gilt die Zeit seit dem letzten Eintritt in ein Beschäftigungsverhältnis mit der Deutschen Ausgleichsbank.
 

@@ -1,7 +1,4 @@
-# Verordnung zur Übertragung der Zuständigkeiten der Oberfinanzpräsidenten
-der Oberfinanzdirektionen in den neuen Ländern nach dem
-Vermögenszuordnungsgesetz auf das Bundesamt zur Regelung offener
-Vermögensfragen
+# Verordnung zur Übertragung der Zuständigkeiten der Oberfinanzpräsidenten der Oberfinanzdirektionen in den neuen Ländern nach dem Vermögenszuordnungsgesetz auf das Bundesamt zur Regelung offener Vermögensfragen
 
 **Abkürzung:** VZOZÜV
 **Ausfertigungsdatum:** 2003-12-10

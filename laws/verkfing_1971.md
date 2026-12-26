@@ -1,5 +1,4 @@
-# Gesetz über die weitere Finanzierung von Maßnahmen zur Verbesserung der
-Verkehrsverhältnisse der Gemeinden und des Bundesfernstraßenbaus
+# Gesetz über die weitere Finanzierung von Maßnahmen zur Verbesserung der Verkehrsverhältnisse der Gemeinden und des Bundesfernstraßenbaus
 
 **Abkürzung:** VerkFinG 1971
 **Ausfertigungsdatum:** 1972-02-28
@@ -19,30 +18,35 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### § 3 — (weggefallen)
 
-### § 1 — Entlastung des öffentlichen Personennahverkehrs mit
-Kraftfahrzeugen von Mineralölsteuer
+### § 1 — Entlastung des öffentlichen Personennahverkehrs mit Kraftfahrzeugen von Mineralölsteuer
 
-(1) Den Inhabern von Verkehrsbetrieben wird eine Betriebsbeihilfe gewährt für versteuertes Gasöl sowie für versteuertes Flüssiggas und versteuertes Erdgas, das bis zum 30. Juni 1983 verbraucht worden ist. Anträge auf Auszahlung von Betriebsbeihilfen können jeweils nach Ablauf eines Kalenderhalbjahrs für das zurückliegende Halbjahr (Abrechnungszeitraum) gestellt werden.
+(1) Den Inhabern von Verkehrsbetrieben wird eine Betriebsbeihilfe gewährt für versteuertes Gasöl sowie für versteuertes Flüssiggas und versteuertes Erdgas, das
 
-a)
+a) im öffentlichen Personennahverkehr mit Kraftfahrzeugen im genehmigten Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes vom 21. März 1961 (Bundesgesetzbl. I S. 241), zuletzt geändert durch das Erste Gesetz zur Reform des Strafrechts vom 25. Juni 1969 (Bundesgesetzbl. I S. 645), oder
 
-b)
+b) bei Beförderungen von Schülern nach § 1 Nr. 4 Buchstabe d und von Personen nach § 1 Nr. 4 Buchstabe g der Freistellungs-Verordnung vom 30. August 1962 (Bundesgesetzbl. I S. 601), geändert durch Verordnung vom 16. Juni 1967 (Bundesgesetzbl. I S. 602),
 
-(2) Die Mittel für die Betriebsbeihilfen werden für jedes Haushaltsjahr in den Bundeshaushaltsplan eingestellt. Die Bemessungsgrundlage für die Haushaltsmittel ist der Verbrauch der begünstigten Verbrauchergruppen an Gasöl, Flüssiggas und Erdgas für die begünstigten Zwecke im vorangegangenen Kalenderjahr. Dabei werden für je 100 Kilogramm des Verbrauchs in den Fällen des Absatzes 1 angesetzt.
+bis zum 30. Juni 1983 verbraucht worden ist. Anträge auf Auszahlung von Betriebsbeihilfen können jeweils nach Ablauf eines Kalenderhalbjahrs für das zurückliegende Halbjahr (Abrechnungszeitraum) gestellt werden.
 
-1.
+(2) Die Mittel für die Betriebsbeihilfen werden für jedes Haushaltsjahr in den Bundeshaushaltsplan eingestellt. Die Bemessungsgrundlage für die Haushaltsmittel ist der Verbrauch der begünstigten Verbrauchergruppen an Gasöl, Flüssiggas und Erdgas für die begünstigten Zwecke im vorangegangenen Kalenderjahr. Dabei werden für je 100 Kilogramm des Verbrauchs in den Fällen des Absatzes 1
 
-2.
+1. für Gasöl bis zum 30. Juni 1981 49,65 Deutsche Mark, bis zum 30. Juni 1982 33,10 Deutsche Mark und bis zum 30. Juni 1983 16,55 Deutsche Mark,
+
+2. für Flüssiggas und Erdgas bis zum 30. Juni 1981 61,25 Deutsche Mark, bis zum 30. Juni 1982 40,80 Deutsche Mark und bis zum 30. Juni 1983 20,40 Deutsche Mark
+
+angesetzt.
 
 (3) Öffentlicher Personennahverkehr im Sinne des Absatzes 1 ist die Beförderung von Personen im Verkehr mit Kraftfahrzeugen auf Linien, auf denen die Mehrzahl der Beförderungen eine Strecke von 50 Kilometern nicht übersteigt.
 
-(4) Die Bundesregierung bestimmt durch Rechtsverordnung das Nähere über Die Gewährung der Betriebsbeihilfen kann davon abhängig gemacht werden, daß diese einen Betrag bis zu 500 Deutsche Mark für den Abrechnungszeitraum übersteigen.
+(4) Die Bundesregierung bestimmt durch Rechtsverordnung das Nähere über
 
-1.
+1. die Abgrenzung der Betriebe im Sinne des Absatzes 1,
 
-2.
+2. die Verteilung der Mittel und die Berechnung der Beihilfen sowie
 
-3.
+3. das Verfahren. Dabei kann sie den Antragstellern auferlegen, die Anträge längstens ein Jahr nach Entstehung des Anspruchs zu stellen, ausreichende Nachweise zu führen und die Nachprüfung der betrieblichen Unterlagen im Betrieb zu gestatten. Die Bundesregierung kann anordnen, daß Betriebsbeihilfen zu versagen sind, wenn der Antragsteller die ihm nach dem vorstehenden Satz auferlegten Pflichten nicht erfüllt.
+
+Die Gewährung der Betriebsbeihilfen kann davon abhängig gemacht werden, daß diese einen Betrag bis zu 500 Deutsche Mark für den Abrechnungszeitraum übersteigen.
 
 (5) Zu Unrecht in Anspruch genommene Betriebsbeihilfen sind zurückzuzahlen und von der Gewährung an mit vier vom Hundert über dem Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs zu verzinsen. Werden Betriebsbeihilfen vorsätzlich oder leichtfertig zu Unrecht beantragt, so entsteht für das auf die Antragstellung folgende Jahr kein Anspruch auf Betriebsbeihilfe.
 
@@ -52,21 +56,24 @@ b)
 
 (2) Für Flüssiggas und Erdgas, das vor dem Inkrafttreten dieses Gesetzes von einem Beihilfeberechtigten bezogen wurde und für das ein Verbilligungsbetrag nach Inkrafttreten dieses Gesetzes zu zahlen ist, entspricht der Verbilligungssatz der Mineralölsteuer für Flüssiggas und Erdgas vor dem Inkrafttreten dieses Gesetzes. Dies gilt nicht für Flüssiggas und Erdgas, das nach Artikel 1 § 2 Abs. 2 des Gesetzes zur Änderung des Mineralölsteuergesetzes 1964 und des Gesetzes über das Branntweinmonopol vom 26. Juni 1973 nachversteuert wurde.
 
-## Art 3: Zweckbindung des Mehraufkommens der
-Mineralölsteuer
+## Art 3: Zweckbindung des Mehraufkommens der Mineralölsteuer
 
 
-Das Mehraufkommen an Mineralölsteuer, das sich infolge der Änderung des § 2 Abs. 1 des Mineralölsteuergesetzes durch Artikel 1 § 1 dieses Gesetzes ergibt, ist in Höhe von einem Viertel zusätzlich zu den Mitteln nach Artikel 1 des Straßenbaufinanzierungsgesetzes in der Fassung des Gesetzes über die Umstellung der Abgaben auf Mineralöl vom 20. Dezember 1963 (Bundesgesetzbl. I S. 995) für Zwecke des Straßenwesens zu verwenden. Das Mehraufkommen ist im übrigen, soweit es - mit Ausnahme der Betriebsbeihilfen für Fahrzeuge der Deutschen Bundesbahn und der Deutschen Bundespost - bei Verbrauch je 100 Kilogramm Gasöl der Betriebsbeihilfen für schienengebundene Fahrzeuge des öffentlichen Personennahverkehrs übersteigt, zusätzlich zu den nach § 10 Abs. 1 des Gemeindeverkehrsfinanzierungsgesetzes in der Fassung der Bekanntmachung vom 13. März 1972 (BGBl. I S. 501), zuletzt geändert durch Artikel 35 des Haushaltsstrukturgesetzes vom 18. Dezember 1975 (BGBl. I S. 3091), bereitgestellten Mittel nach den Bestimmungen des Gemeindefinanzierungsgesetzes zu verwenden.
+Das Mehraufkommen an Mineralölsteuer, das sich infolge der Änderung des § 2 Abs. 1 des Mineralölsteuergesetzes durch Artikel 1 § 1 dieses Gesetzes ergibt, ist in Höhe von einem Viertel zusätzlich zu den Mitteln nach Artikel 1 des Straßenbaufinanzierungsgesetzes in der Fassung des Gesetzes über die Umstellung der Abgaben auf Mineralöl vom 20. Dezember 1963 (Bundesgesetzbl. I S. 995) für Zwecke des Straßenwesens zu verwenden. Das Mehraufkommen ist im übrigen, soweit es - mit Ausnahme der Betriebsbeihilfen für Fahrzeuge der Deutschen Bundesbahn und der Deutschen Bundespost - bei Verbrauch
 
-1.
+1. bis zum 30. Juni 1981 einen Anteil von 43,65 Deutsche Mark je 100 Kilogramm Gasöl und 61,25 Deutsche Mark je 100 Kilogramm Flüssiggas oder Erdgas,
 
-2.
+2. bis zum 30. Juni 1982 einen Anteil von 33,10 Deutsche Mark je 100 Kilogramm Gasöl und 40,80 Deutsche Mark je 100 Kilogramm Flüssiggas oder Erdgas,
 
-3.
+3. bis zum 30. Juni 1983 einen Anteil von 16,55 Deutsche Mark je 100 Kilogramm Gasöl und 20,40 Deutsche Mark je 100 Kilogramm Flüssiggas oder Erdgas
 
-4.
+der nach Artikel 2 § 1 Abs. 1 zu leistenden Betriebsbeihilfen sowie
 
-5.
+4. bis zum 31. Dezember 1982 einen Anteil von 20,90 Deutsche Mark und
+
+5. bis zum 31. Dezember 1983 einen Anteil von 16,55 Deutsche Mark
+
+je 100 Kilogramm Gasöl der Betriebsbeihilfen für schienengebundene Fahrzeuge des öffentlichen Personennahverkehrs übersteigt, zusätzlich zu den nach § 10 Abs. 1 des Gemeindeverkehrsfinanzierungsgesetzes in der Fassung der Bekanntmachung vom 13. März 1972 (BGBl. I S. 501), zuletzt geändert durch Artikel 35 des Haushaltsstrukturgesetzes vom 18. Dezember 1975 (BGBl. I S. 3091), bereitgestellten Mittel nach den Bestimmungen des Gemeindefinanzierungsgesetzes zu verwenden.
 
 ### § 1
 

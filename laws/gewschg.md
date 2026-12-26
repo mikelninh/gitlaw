@@ -2,7 +2,7 @@
 
 **Abkürzung:** GewSchG
 **Ausfertigungsdatum:** 2001-12-11
-**Stand:** Zuletzt geändert durch Art. 2 G v. 10.8.2021 I 3513
+**Stand:** Zuletzt geändert durch Art. 1 G v. 2.7.2026 I Nr. 198
 
 ---
 
@@ -20,13 +20,35 @@
 
 5. Zusammentreffen mit der verletzten Person herbeizuführen,
 
+soweit dies nicht zur Wahrnehmung berechtigter Interessen erforderlich ist.
+
 (2) Absatz 1 gilt entsprechend, wenn
 
 1. eine Person einer anderen mit einer Verletzung des Lebens, des Körpers, der Gesundheit, der Freiheit oder der sexuellen Selbstbestimmung widerrechtlich gedroht hat oder
 
-2. eine Person widerrechtlich und vorsätzlicha)in die Wohnung einer anderen Person oder deren befriedetes Besitztum eindringt oderb)eine andere Person dadurch unzumutbar belästigt, dass sie ihr gegen den ausdrücklich erklärten Willen wiederholt nachstellt oder sie unter Verwendung von Fernkommunikationsmitteln verfolgt. in die Wohnung einer anderen Person oder deren befriedetes Besitztum eindringt oder eine andere Person dadurch unzumutbar belästigt, dass sie ihr gegen den ausdrücklich erklärten Willen wiederholt nachstellt oder sie unter Verwendung von Fernkommunikationsmitteln verfolgt.
+2. eine Person widerrechtlich und vorsätzlich
+
+a) in die Wohnung einer anderen Person oder deren befriedetes Besitztum eindringt oder
+
+b) eine andere Person dadurch unzumutbar belästigt, dass sie ihr gegen den ausdrücklich erklärten Willen wiederholt nachstellt oder sie unter Verwendung von Fernkommunikationsmitteln verfolgt.
+
+Im Falle des Satzes 1 Nr. 2 Buchstabe b liegt eine unzumutbare Belästigung nicht vor, wenn die Handlung der Wahrnehmung berechtigter Interessen dient.
 
 (3) In den Fällen des Absatzes 1 Satz 1 oder des Absatzes 2 kann das Gericht die Maßnahmen nach Absatz 1 auch dann anordnen, wenn eine Person die Tat in einem die freie Willensbestimmung ausschließenden Zustand krankhafter Störung der Geistestätigkeit begangen hat, in den sie sich durch geistige Getränke oder ähnliche Mittel vorübergehend versetzt hat.
+
+### § 1a — (zukünftig in Kraft)
+
+> (+++ § 1a: Eingef. durch Art. 1 Nr. 2 G v. 2.7.2026 I Nr. 198; tritt gem. Art. 10 Abs. 2 G v. 2.7.2026 I Nr. 198 mWv 1.7.2027 in Kraft +++)
+
+### § 1b — Aufgaben der Koordinierungsstelle; Verordnungsermächtigung
+
+(1) Im Fall einer Anordnung nach § 1a führen eine oder mehrere nach dem Recht des Landes, in dem das entscheidende Gericht seinen Sitz hat, zuständige Stellen (Koordinierungsstellen) die Anordnung nach § 1a durch. Die Koordinierungsstelle koordiniert die Durchführung der Anordnung mit dem Gericht, den beteiligten Stellen und den Beteiligten und überwacht die Einhaltung der Anordnung durch den Täter. Die Aufgaben der Koordinierungsstelle können ganz oder teilweise auch auf andere Stellen übertragen werden.
+
+(2) Die Koordinierungsstelle weist die geschützte Person mit einem Vorlauf von mindestens drei Wochen auf den bevorstehenden Ablauf der Fristen nach § 1a Absatz 4 Satz 1 und 2 hin.
+
+(3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die für die Wahrnehmung der Aufgaben nach Absatz 1 zuständigen Stellen zu bestimmen.
+
+> (++ § 1b: Eingef. durch Art. 1 Nr. 2 G v. 2.7.2026 I Nr. 198 mWv 1.7.2027 (Kursivdruck), soweit § 1b Abs. 3 eingef. wird, mWv 10.7.2026 +++)
 
 ### § 2 — Überlassung einer gemeinsam genutzten Wohnung
 
@@ -61,3 +83,5 @@ Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer ei
 1. Anordnung nach § 1 Absatz 1 Satz 1 oder 3, jeweils auch in Verbindung mit Absatz 2 Satz 1, zuwiderhandelt oder
 
 2. Verpflichtung aus einem Vergleich zuwiderhandelt, soweit der Vergleich nach § 214a Satz 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit in Verbindung mit § 1 Absatz 1 Satz 1 oder 3 dieses Gesetzes, jeweils auch in Verbindung mit § 1 Absatz 2 Satz 1 dieses Gesetzes, bestätigt worden ist.
+
+Die Strafbarkeit nach anderen Vorschriften bleibt unberührt.

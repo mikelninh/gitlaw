@@ -13,23 +13,47 @@ Dieses Gesetz regelt das Verfahren für Meldungen, die im Falle eines Hafenbesuc
 
 Im Sinne dieses Gesetzes ist
 
-1. elektronische Abgabe die Übertragung einer zu meldenden Information durch die Eingabe in ein Erfassungsmodul des Zentralen Meldeportals oder durch Datenfernübertragung in einem Format, das die direkte Verarbeitung der Daten im Zentralen Meldeportal erlaubt;
+1. elektronische Abgabe
 
-2. Meldung eine Information, die für behördliche oder statistische Zwecke nach Maßgabe a)bundesrechtlicher Vorschriften oderb)unmittelbar geltender Vorschriften der Europäischen Union, die einen Sachbereich betreffen, für den der Bund eine Befugnis zur Gesetzgebung hat oder in Anspruch nehmen kann, bundesrechtlicher Vorschriften oder unmittelbar geltender Vorschriften der Europäischen Union, die einen Sachbereich betreffen, für den der Bund eine Befugnis zur Gesetzgebung hat oder in Anspruch nehmen kann, (Meldevorschriften) über das Zentrale Meldeportal mitgeteilt wird;
+die Übertragung einer zu meldenden Information durch die Eingabe in ein Erfassungsmodul des Zentralen Meldeportals oder durch Datenfernübertragung in einem Format, das die direkte Verarbeitung der Daten im Zentralen Meldeportal erlaubt;
 
-3. Schiff jedes seegehende Fahrzeug;
+2. Meldung
 
-4. Zentrales Meldeportal des Bundes das von der zuständigen Behörde zur Entgegennahme und Weiterleitung von elektronisch abgegebenen Meldungen in der Seeschifffahrt eingerichtete und betriebene technische System (Meldeportal);
+eine Information, die für behördliche oder statistische Zwecke nach Maßgabe
 
-5. Hafenbesuch der Anlauf und das Verlassen eines Hafens durch ein Schiff sowie der Aufenthalt eines Schiffes in einem Hafen;
+a) bundesrechtlicher Vorschriften oder
 
-6. Empfangende Stelle die Behörde, die den Inhalt einer Meldung nach Maßgabe einer Meldevorschrift zur weiteren Verwendung erhält;
+b) unmittelbar geltender Vorschriften der Europäischen Union, die einen Sachbereich betreffen, für den der Bund eine Befugnis zur Gesetzgebung hat oder in Anspruch nehmen kann,
 
-7. Anlaufreferenznummer die durch das Zentrale Meldeportal generierte eindeutige Nummer, die der Zuordnung einer Meldung zu einem Hafenbesuch oder einer Fahrt innerhalb der oder durch die Hoheitsgewässer der Bundesrepublik Deutschland dient;
+(Meldevorschriften) über das Zentrale Meldeportal mitgeteilt wird;
 
-8. Meldender diejenige natürliche oder juristische Person, die aufgrund einer Meldevorschrift die Meldung abgibt;
+3. Schiff
 
-9. Nachrichteneingang eine von der empfangenden Stelle eingerichtete und betriebene elektronische Eingangsstelle für Meldungen, die über das Zentrale Meldeportal eingehen.
+jedes seegehende Fahrzeug;
+
+4. Zentrales Meldeportal des Bundes
+
+das von der zuständigen Behörde zur Entgegennahme und Weiterleitung von elektronisch abgegebenen Meldungen in der Seeschifffahrt eingerichtete und betriebene technische System (Meldeportal);
+
+5. Hafenbesuch
+
+der Anlauf und das Verlassen eines Hafens durch ein Schiff sowie der Aufenthalt eines Schiffes in einem Hafen;
+
+6. Empfangende Stelle
+
+die Behörde, die den Inhalt einer Meldung nach Maßgabe einer Meldevorschrift zur weiteren Verwendung erhält;
+
+7. Anlaufreferenznummer
+
+die durch das Zentrale Meldeportal generierte eindeutige Nummer, die der Zuordnung einer Meldung zu einem Hafenbesuch oder einer Fahrt innerhalb der oder durch die Hoheitsgewässer der Bundesrepublik Deutschland dient;
+
+8. Meldender
+
+diejenige natürliche oder juristische Person, die aufgrund einer Meldevorschrift die Meldung abgibt;
+
+9. Nachrichteneingang
+
+eine von der empfangenden Stelle eingerichtete und betriebene elektronische Eingangsstelle für Meldungen, die über das Zentrale Meldeportal eingehen.
 
 ### § 3 — Zweck des Meldeportals
 
@@ -66,3 +90,5 @@ Die zuständigen Behörden der Länder können sich im Wege der Organleihe der z
 1. landesrechtlicher Vorschriften oder
 
 2. unmittelbar geltender Vorschriften der Europäischen Union, die einen Sachbereich betreffen, für den den Ländern die ausschließliche Befugnis zur Gesetzgebung zusteht,
+
+mitzuteilen sind.

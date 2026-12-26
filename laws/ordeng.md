@@ -10,8 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Abschnitt: Grundsätze für die Verleihung
-von Titeln, Orden und Ehrenzeichen
+## Erster Abschnitt: Grundsätze für die Verleihung von Titeln, Orden und Ehrenzeichen
 
 ### § 1 — Grundsatz
 
@@ -45,11 +44,15 @@ von Titeln, Orden und Ehrenzeichen
 
 3. auf Aberkennung der Fähigkeit, öffentliche Ämter zu bekleiden,
 
+und ergibt sich aus dem Strafurteil, daß der Verurteilte Inhaber von Titeln, Orden oder Ehrenzeichen ist, die nach dem 8. Mai 1945 verliehen worden sind, so teilt die Strafverfolgungs- oder Strafvollstreckungsbehörde die Verurteilung mit, sobald sie rechtskräftig ist.
+
 (3) Die Mitteilung ist zu richten
 
 1. bei Titeln, Orden oder Ehrenzeichen, die von einer Stelle innerhalb des Geltungsbereichs dieses Gesetzes verliehen worden sind, an den Verleihungsberechtigten,
 
 2. bei Titeln, Orden oder Ehrenzeichen, die von einem ausländischen Staatsoberhaupt, einer ausländischen Regierung oder einer anderen Stelle außerhalb des Geltungsbereichs dieses Gesetzes verliehen worden sind, an das Bundespräsidialamt.
+
+Die Mitteilung umfaßt den Urteilstenor sowie den verliehenen Titel oder die verliehene Auszeichnung. Der Empfänger der Mitteilung kann auch die Mitteilung der Urteilsgründe verlangen, soweit die Mitteilung des Urteilstenors für seine Entscheidung nicht ausreicht.
 
 ### § 5 — Genehmigung der Annahme
 
@@ -57,8 +60,7 @@ von Titeln, Orden und Ehrenzeichen
 
 (2) Das gleiche gilt für die Annahme von Titeln, Orden und Ehrenzeichen, die von anderen Stellen außerhalb des Geltungsbereichs dieses Gesetzes verliehen werden.
 
-## Zweiter Abschnitt: Besondere Vorschriften für früher
-verliehene Orden und Ehrenzeichen
+## Zweiter Abschnitt: Besondere Vorschriften für früher verliehene Orden und Ehrenzeichen
 
 ### § 6 — Früher verliehene Auszeichnungen
 
@@ -187,6 +189,12 @@ Bis zum Zeitpunkt des Wirksamwerdens des Beitritts bestehende Ansprüche aus ver
 ### § 17 — Aufhebung von Rechtsvorschriften
 
 Folgende Vorschriften werden als Bundesrecht aufgehoben:
+
+1. bis 10.
+
+11. das Gesetz Nr. 7 der Alliierten Hohen Kommission vom 21. September 1949 (Amtsblatt der Alliierten Hohen Kommission S. 11);
+
+12. Artikel 2 des bayerischen Gesetzes Nr. 17 über den Entzug der unter der nationalsozialistischen Herrschaft verliehenen Titel vom 20. Mai 1946 (Bayerisches Gesetz- und Verordnungsblatt S. 178).
 
 ### § 18 — Berlin-Klausel
 

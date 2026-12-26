@@ -55,6 +55,8 @@ Die oder der Polizeibeauftragte des Bundes hat die Aufgabe:
 
 2. im Falle ihrer Annahme, welche Erledigung die Angelegenheit gefunden hat.
 
+Über die Annahme einer Eingabe unterrichtet die oder der Polizeibeauftragte des Bundes die betroffene Polizeibehörde des Bundes nach pflichtgemäßem Ermessen. Über die Erledigung der Eingabe ist die betroffene Polizeibehörde des Bundes zu unterrichten. Sie oder er wahrt bei den Mitteilungen nach diesem Absatz die Persönlichkeitsrechte der betroffenen Beschäftigten der Polizeibehörden des Bundes und der eingebenden Person.
+
 ### § 4 — Aufklärung des Sachverhalts; Befugnisse
 
 (1) Die oder der Polizeibeauftragte des Bundes kann Bürgerinnen und Bürger, die eine Eingabe eingesendet haben, Betroffene von vorgebrachtem Fehlverhalten im Einzelfall oder Dritte anhören, die zur Aufklärung des Sachverhalts beitragen können.
@@ -147,6 +149,8 @@ Gerichte und Verwaltungsbehörden des Bundes und der Länder sind verpflichtet, 
 
 2. auf Antrag des Deutschen Bundestages, wenn mindestens zwei Drittel seiner Mitglieder die vorzeitige Entlassung beschließen.
 
+Die Entlassung erfolgt durch die Präsidentin oder den Präsidenten des Deutschen Bundestages. Die Entlassung wird mit der Aushändigung der Urkunde durch die Präsidentin oder den Präsidenten des Deutschen Bundestages wirksam.
+
 ### § 12 — Sitz, Haushalt
 
 (1) Die oder der Polizeibeauftragte des Bundes hat ihren oder seinen Sitz beim Deutschen Bundestag in Berlin.
@@ -164,6 +168,8 @@ Gerichte und Verwaltungsbehörden des Bundes und der Länder sind verpflichtet, 
 1. bei Verhinderung und
 
 2. nach Beendigung des Amtsverhältnisses der oder des Polizeibeauftragten des Bundes bis zum Beginn des Amtsverhältnisses einer Nachfolgerin oder eines Nachfolgers.
+
+§ 10 Absatz 1 Satz 3 gilt entsprechend.
 
 ### § 14 — Anspruch der oder des Polizeibeauftragten des Bundes auf Amtsbezüge, Versorgung und auf andere Leistungen
 

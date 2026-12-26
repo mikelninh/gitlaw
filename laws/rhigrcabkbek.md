@@ -1,5 +1,4 @@
-# Bekanntmachung über das deutsch-griechische Abkommen über die
-gegenseitige Rechtshilfe in Angelegenheiten des bürgerlichen und Handels-Rechts
+# Bekanntmachung über das deutsch-griechische Abkommen über die gegenseitige Rechtshilfe in Angelegenheiten des bürgerlichen und Handels-Rechts
 
 **Abkürzung:** RHiGRCAbkBek
 **Ausfertigungsdatum:** 1939-06-28
@@ -15,3 +14,5 @@ gegenseitige Rechtshilfe in Angelegenheiten des bürgerlichen und Handels-Rechts
 (3) Zur Ausführung des Abkommens ist die Verordnung vom 31. Mai 1939 zur Ausführung des deutsch-griechischen Abkommens über die gegenseitige Rechtshilfe in Angelegenheiten des bürgerlichen und Handels-Rechts (Reichsgesetzbl. II S. 847) erlassen worden.
 
 ### Schlußformel
+
+Der Reichsminister des Auswärtigen Der Reichsminister der Justiz

@@ -2,11 +2,41 @@
 
 **Abkürzung:** VwGO
 **Ausfertigungsdatum:** 1960-01-21
-**Stand:** Neugefasst durch Bek. v. 19.3.1991 I 686;
+**Stand:** zuletzt geändert durch Art. 13 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Neugefasst durch Bek. v. 19.3.1991 I 686;; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
 ### Inhaltsübersicht
+
+| TEIL I |  |  |  |
+| --- | --- | --- | --- |
+|  | Gerichtsverfassung |  |  |
+|  | 1. Abschnitt: | Gerichte | §§ 1 bis 14 |
+| 2. Abschnitt: | Richter | §§ 15 bis 18 |  |
+| 3. Abschnitt: | Ehrenamtliche Richter | §§ 19 bis 34 |  |
+| 4. Abschnitt: | Vertreter des öffentlichen Interesses | §§ 35 bis 37 |  |
+| 5. Abschnitt: | Gerichtsverwaltung | §§ 38 und 39 |  |
+| 6. Abschnitt: | Verwaltungsrechtsweg und Zuständigkeit | §§ 40 bis 53 |  |
+| TEIL II |  |  |  |
+|  | Verfahren |  |  |
+|  | 7. Abschnitt: | Allgemeine Verfahrensvorschriften | §§ 54 bis 67a |
+| 8. Abschnitt: | Besondere Vorschriften für Anfechtungs- und Verpflichtungsklagen | §§ 68 bis 80c |  |
+| 9. Abschnitt: | Verfahren im ersten Rechtszug | §§ 81 bis 106 |  |
+| 10. Abschnitt: | Urteile und andere Entscheidungen | §§ 107 bis 122 |  |
+| 11. Abschnitt: | Einstweilige Anordnung | § 123 |  |
+| TEIL III |  |  |  |
+|  | Rechtsmittel und Wiederaufnahme des Verfahrens |  |  |
+|  | 12. Abschnitt: | Berufung | §§ 124 bis 131 |
+| 13. Abschnitt: | Revision | §§ 132 bis 145 |  |
+| 14. Abschnitt: | Beschwerde, Erinnerung, Anhörungsrüge | §§ 146 bis 152a |  |
+| 15. Abschnitt: | Wiederaufnahme des Verfahrens | § 153 |  |
+| TEIL IV |  |  |  |
+|  | Kosten und Vollstreckung |  |  |
+|  | 16. Abschnitt: | Kosten | §§ 154 bis 166 |
+| 17. Abschnitt: | Vollstreckung | §§ 167 bis 172 |  |
+| TEIL V |  |  |  |
+|  | Schluß- und Übergangsbestimmungen | §§ 173 bis 195 |  |
 
 ## 1. Abschnitt: Gerichte
 
@@ -58,6 +88,8 @@ Für die Gerichte der Verwaltungsgerichtsbarkeit gelten die Vorschriften des Zwe
 
 2. die Rechtssache keine grundsätzliche Bedeutung hat.
 
+Ein Richter auf Probe darf im ersten Jahr nach seiner Ernennung nicht Einzelrichter sein.
+
 (2) Der Rechtsstreit darf dem Einzelrichter nicht übertragen werden, wenn bereits vor der Kammer mündlich verhandelt worden ist, es sei denn, daß inzwischen ein Vorbehalts-, Teil- oder Zwischenurteil ergangen ist.
 
 (3) Der Einzelrichter kann nach Anhörung der Beteiligten den Rechtsstreit auf die Kammer zurückübertragen, wenn sich aus einer wesentlichen Änderung der Prozeßlage ergibt, daß die Rechtssache grundsätzliche Bedeutung hat oder die Sache besondere Schwierigkeiten tatsächlicher oder rechtlicher Art aufweist. Eine erneute Übertragung auf den Einzelrichter ist ausgeschlossen.
@@ -80,6 +112,8 @@ Für die Gerichte der Verwaltungsgerichtsbarkeit gelten die Vorschriften des Zwe
 
 2. die Rechtssache keine grundsätzliche Bedeutung hat.
 
+§ 6 Absatz 2 bis 4 gilt entsprechend.
+
 ### § 10
 
 (1) Das Bundesverwaltungsgericht besteht aus dem Präsidenten und aus den Vorsitzenden Richtern und weiteren Richtern in erforderlicher Anzahl.
@@ -93,6 +127,8 @@ Für die Gerichte der Verwaltungsgerichtsbarkeit gelten die Vorschriften des Zwe
 1. die Sache keine besonderen Schwierigkeiten tatsächlicher oder rechtlicher Art aufweist und
 
 2. die Rechtssache keine grundsätzliche Bedeutung hat.
+
+§ 6 Absatz 2 bis 4 gilt entsprechend.
 
 ### § 11
 
@@ -400,9 +436,19 @@ Das Oberverwaltungsgericht entscheidet über das Rechtsmittel
 
 3b. die Errichtung, den Betrieb und die Änderung von Kraft-Wärme-Kopplungsanlagen im Sinne des Kraft-Wärme-Kopplungsgesetzes ab einer Feuerungswärmeleistung von 50 Megawatt,
 
-3c. die Errichtung, den Betrieb und die Änderung von a)Anlagen nach § 2 Nummer 1 des Geothermie-Beschleunigungsgesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 348, S. 2) in der jeweils geltenden Fassung einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes,b)Anlagen nach § 2 Nummer 3 des Geothermie-Beschleunigungsgesetzes mit einer thermischen Leistung von mindestens 500 Kilowatt einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes sowiec)Leitungen nach § 2 Nummer 5 des Geothermie-Beschleunigungsgesetzes einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes, Anlagen nach § 2 Nummer 1 des Geothermie-Beschleunigungsgesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 348, S. 2) in der jeweils geltenden Fassung einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes, Anlagen nach § 2 Nummer 3 des Geothermie-Beschleunigungsgesetzes mit einer thermischen Leistung von mindestens 500 Kilowatt einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes sowie Leitungen nach § 2 Nummer 5 des Geothermie-Beschleunigungsgesetzes einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes,
+3c. die Errichtung, den Betrieb und die Änderung von
 
-3d. die Errichtung, den Betrieb und die Änderung von a)Anlagen nach § 2 Absatz 1 Nummer 1 des Wasserstoffbeschleunigungsgesetzes vom 29. März 2026 (BGBl. 2026 I Nr. 84, S. 2), in der jeweils geltenden Fassung, mit einer elektrischen Nennleistung von mindestens 30 Megawatt und den dazugehörigen Leitungen nach § 2 Absatz 1 Nummer 13 und 14 des Wasserstoffbeschleunigungsgesetzes undb)Anlagen nach § 2 Absatz 1 Nummer 3 des Wasserstoffbeschleunigungsgesetzes, sofern diese eine Speicherkapazität von 25 Tonnen Wasserstoff oder mehr haben, und der dazugehörigen Leitungen nach § 2 Absatz 1 Nummer 13 und 14 des Wasserstoffbeschleunigungsgesetzes, Anlagen nach § 2 Absatz 1 Nummer 1 des Wasserstoffbeschleunigungsgesetzes vom 29. März 2026 (BGBl. 2026 I Nr. 84, S. 2), in der jeweils geltenden Fassung, mit einer elektrischen Nennleistung von mindestens 30 Megawatt und den dazugehörigen Leitungen nach § 2 Absatz 1 Nummer 13 und 14 des Wasserstoffbeschleunigungsgesetzes und Anlagen nach § 2 Absatz 1 Nummer 3 des Wasserstoffbeschleunigungsgesetzes, sofern diese eine Speicherkapazität von 25 Tonnen Wasserstoff oder mehr haben, und der dazugehörigen Leitungen nach § 2 Absatz 1 Nummer 13 und 14 des Wasserstoffbeschleunigungsgesetzes,
+a) Anlagen nach § 2 Nummer 1 des Geothermie-Beschleunigungsgesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 348, S. 2) in der jeweils geltenden Fassung einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes,
+
+b) Anlagen nach § 2 Nummer 3 des Geothermie-Beschleunigungsgesetzes mit einer thermischen Leistung von mindestens 500 Kilowatt einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes sowie
+
+c) Leitungen nach § 2 Nummer 5 des Geothermie-Beschleunigungsgesetzes einschließlich der Streitigkeiten nach § 10 Absatz 2 des Geothermie-Beschleunigungsgesetzes,
+
+3d. die Errichtung, den Betrieb und die Änderung von
+
+a) Anlagen nach § 2 Absatz 1 Nummer 1 des Wasserstoffbeschleunigungsgesetzes vom 29. März 2026 (BGBl. 2026 I Nr. 84, S. 2), in der jeweils geltenden Fassung, mit einer elektrischen Nennleistung von mindestens 30 Megawatt und den dazugehörigen Leitungen nach § 2 Absatz 1 Nummer 13 und 14 des Wasserstoffbeschleunigungsgesetzes und
+
+b) Anlagen nach § 2 Absatz 1 Nummer 3 des Wasserstoffbeschleunigungsgesetzes, sofern diese eine Speicherkapazität von 25 Tonnen Wasserstoff oder mehr haben, und der dazugehörigen Leitungen nach § 2 Absatz 1 Nummer 13 und 14 des Wasserstoffbeschleunigungsgesetzes,
 
 4. Planfeststellungsverfahren gemäß § 43 des Energiewirtschaftsgesetzes, soweit nicht die Zuständigkeit des Bundesverwaltungsgerichts nach § 50 Absatz 1 Nummer 6 begründet ist,
 
@@ -430,11 +476,23 @@ Das Oberverwaltungsgericht entscheidet über das Rechtsmittel
 
 13. Planfeststellungsverfahren nach dem Bundesberggesetz,
 
-14. Zulassungen von a)Rahmenbetriebsplänen,b)Hauptbetriebsplänen,c)Sonderbetriebsplänen undd)Abschlussbetriebsplänensowie Grundabtretungsbeschlüsse, jeweils im Zusammenhang mit der aufgrund des Kohleverstromungsbeendigungsgesetzes vorgesehenen Einstellung von Braunkohletagebauen, Rahmenbetriebsplänen, Hauptbetriebsplänen, Sonderbetriebsplänen und Abschlussbetriebsplänen
+14. Zulassungen von
+
+a) Rahmenbetriebsplänen,
+
+b) Hauptbetriebsplänen,
+
+c) Sonderbetriebsplänen und
+
+d) Abschlussbetriebsplänen
+
+sowie Grundabtretungsbeschlüsse, jeweils im Zusammenhang mit der aufgrund des Kohleverstromungsbeendigungsgesetzes vorgesehenen Einstellung von Braunkohletagebauen,
 
 15. Planfeststellungsverfahren nach § 65 Absatz 1 in Verbindung mit Anlage 1 Nummer 19.7 des Gesetzes über die Umweltverträglichkeitsprüfung für die Errichtung und den Betrieb oder die Änderung von Dampf- oder Warmwasserpipelines und
 
 16. Planfeststellungs- oder Plangenehmigungsverfahren sowie Genehmigungsverfahren nach dem Kohlendioxid-Speicherung-und-Transport-Gesetz.
+
+Satz 1 gilt auch für Streitigkeiten über Genehmigungen, die anstelle einer Planfeststellung erteilt werden, sowie für Streitigkeiten über sämtliche für das Vorhaben erforderlichen Genehmigungen und Erlaubnisse, auch soweit sie Nebeneinrichtungen betreffen, die mit ihm in einem räumlichen und betrieblichen Zusammenhang stehen. Die Länder können durch Gesetz vorschreiben, daß über Streitigkeiten, die Besitzeinweisungen in den Fällen des Satzes 1 betreffen, das Oberverwaltungsgericht im ersten Rechtszug entscheidet.
 
 (2) Das Oberverwaltungsgericht entscheidet im ersten Rechtszug ferner über Klagen gegen die von einer obersten Landesbehörde nach § 3 Abs. 2 Nr. 1 des Vereinsgesetzes ausgesprochenen Vereinsverbote und nach § 8 Abs. 2 Satz 1 des Vereinsgesetzes erlassenen Verfügungen.
 
@@ -488,7 +546,7 @@ Für die örtliche Zuständigkeit gilt folgendes:
 
 1. In Streitigkeiten, die sich auf unbewegliches Vermögen oder ein ortsgebundenes Recht oder Rechtsverhältnis beziehen, ist nur das Verwaltungsgericht örtlich zuständig, in dessen Bezirk das Vermögen oder der Ort liegt.
 
-2. Bei Anfechtungsklagen gegen den Verwaltungsakt einer Bundesbehörde oder einer bundesunmittelbaren Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts ist das Verwaltungsgericht örtlich zuständig, in dessen Bezirk die Bundesbehörde, die Körperschaft, Anstalt oder Stiftung ihren Sitz hat, vorbehaltlich der Nummern 1 und 4. Dies gilt auch bei Verpflichtungsklagen in den Fällen des Satzes 1. In Streitigkeiten nach dem Asylgesetz ist jedoch das Verwaltungsgericht örtlich zuständig, in dessen Bezirk der Ausländer nach dem Asylgesetz seinen Aufenthalt zu nehmen hat; ist eine örtliche Zuständigkeit danach nicht gegeben, bestimmt sie sich nach Nummer 3. Soweit ein Land, in dem der Ausländer seinen Aufenthalt zu nehmen hat, von der Möglichkeit nach § 83 Absatz 3 des Asylgesetzes Gebrauch gemacht hat, ist das Verwaltungsgericht örtlich zuständig, das nach dem Landesrecht für Streitigkeiten nach dem Asylgesetz betreffend den Herkunftsstaat des Ausländers zuständig ist. Für Klagen gegen den Bund auf Gebieten, die in die Zuständigkeit der diplomatischen und konsularischen Auslandsvertretungen der Bundesrepublik Deutschland fallen, auf dem Gebiet der Visumangelegenheiten auch, wenn diese in die Zuständigkeit des Bundesamts für Auswärtige Angelegenheiten fallen, ist das Verwaltungsgericht örtlich zuständig, in dessen Bezirk die Bundesregierung ihren Sitz hat.
+2. Bei Anfechtungsklagen gegen den Verwaltungsakt einer Bundesbehörde oder einer bundesunmittelbaren Körperschaft, Anstalt oder Stiftung des öffentlichen Rechts ist das Verwaltungsgericht örtlich zuständig, in dessen Bezirk die Bundesbehörde, die Körperschaft, Anstalt oder Stiftung ihren Sitz hat, vorbehaltlich der Nummern 1 und 4. Dies gilt auch bei Verpflichtungsklagen in den Fällen des Satzes 1. In Streitigkeiten nach dem Asylgesetz ist jedoch das Verwaltungsgericht örtlich zuständig, bei dem bereits ein Verfahren von Familienangehörigen im Sinne des § 26 Absatz 1 bis 3 des Asylgesetzes anhängig ist, es sei denn, die Streitigkeit bezieht sich auf ein Verfahren nach § 18a des Asylgesetzes und der Ausländer ist noch verpflichtet, sich an einem Standort gemäß § 18a Absatz 6 oder Absatz 6a des Asylgesetzes aufzuhalten; dies gilt unabhängig davon, ob die Familie bereits vor der Ankunft des Ausländers im Hoheitsgebiet der Mitgliedstaaten bestanden hat; im Übrigen ist das Verwaltungsgericht örtlich zuständig, in dessen Bezirk der Ausländer nach dem Asylgesetz seinen Aufenthalt zu nehmen hat; ist eine örtliche Zuständigkeit danach nicht gegeben, bestimmt sie sich nach Nummer 3. Soweit ein Land, in dem der Ausländer seinen Aufenthalt zu nehmen hat, von der Möglichkeit nach § 83 Absatz 3 des Asylgesetzes Gebrauch gemacht hat, ist das Verwaltungsgericht örtlich zuständig, das nach dem Landesrecht für Streitigkeiten nach dem Asylgesetz betreffend den Herkunftsstaat des Ausländers zuständig ist. Für Klagen gegen den Bund auf Gebieten, die in die Zuständigkeit der diplomatischen und konsularischen Auslandsvertretungen der Bundesrepublik Deutschland fallen, auf dem Gebiet der Visumangelegenheiten auch, wenn diese in die Zuständigkeit des Bundesamts für Auswärtige Angelegenheiten fallen, ist das Verwaltungsgericht örtlich zuständig, in dessen Bezirk die Bundesregierung ihren Sitz hat.
 
 3. Bei allen anderen Anfechtungsklagen vorbehaltlich der Nummern 1 und 4 ist das Verwaltungsgericht örtlich zuständig, in dessen Bezirk der Verwaltungsakt erlassen wurde. Ist er von einer Behörde, deren Zuständigkeit sich auf mehrere Verwaltungsgerichtsbezirke erstreckt, oder von einer gemeinsamen Behörde mehrerer oder aller Länder erlassen, so ist das Verwaltungsgericht zuständig, in dessen Bezirk der Beschwerte seinen Sitz oder Wohnsitz hat. Fehlt ein solcher innerhalb des Zuständigkeitsbereichs der Behörde, so bestimmt sich die Zuständigkeit nach Nummer 5. Bei Anfechtungsklagen gegen Verwaltungsakte einer von den Ländern mit der Vergabe von Studienplätzen beauftragten Behörde ist jedoch das Verwaltungsgericht örtlich zuständig, in dessen Bezirk die Behörde ihren Sitz hat. Dies gilt auch bei Verpflichtungsklagen in den Fällen der Sätze 1, 2 und 4.
 
@@ -547,6 +605,8 @@ Für die örtliche Zuständigkeit gilt folgendes:
 4. der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens genutzten Postfach- und Versanddienst eines Nutzerkontos im Sinne des § 2 Absatz 5 des Onlinezugangsgesetzes und der elektronischen Poststelle des Gerichts,
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
+
+Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 2 bis 4 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
 
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Gerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen. Die Vorschriften dieses Gesetzes über die Beifügung von Abschriften für die übrigen Beteiligten finden keine Anwendung.
 
@@ -706,6 +766,8 @@ Der Beigeladene kann innerhalb der Anträge eines Beteiligten selbständig Angri
 
 8. Patentanwälte in den in § 39 Absatz 1 Satz 1 des Agrargeoschutz-Durchführungsgesetzes genannten Angelegenheiten.
 
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter.
+
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 Nr. 1 und 2 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.
 
 (4) Vor dem Bundesverwaltungsgericht und dem Oberverwaltungsgericht müssen sich die Beteiligten, außer im Prozesskostenhilfeverfahren, durch Prozessbevollmächtigte vertreten lassen. Dies gilt auch für Prozesshandlungen, durch die ein Verfahren vor dem Bundesverwaltungsgericht oder einem Oberverwaltungsgericht eingeleitet wird. Als Bevollmächtigte sind nur die in Absatz 2 Satz 1 bezeichneten Personen zugelassen. Behörden und juristische Personen des öffentlichen Rechts einschließlich der von ihnen zur Erfüllung ihrer öffentlichen Aufgaben gebildeten Zusammenschlüsse können sich durch eigene Beschäftigte mit Befähigung zum Richteramt oder durch Beschäftigte mit Befähigung zum Richteramt anderer Behörden oder juristischer Personen des öffentlichen Rechts einschließlich der von ihnen zur Erfüllung ihrer öffentlichen Aufgaben gebildeten Zusammenschlüsse vertreten lassen. Vor dem Bundesverwaltungsgericht sind auch die in Absatz 2 Satz 2 Nr. 5 bezeichneten Organisationen einschließlich der von ihnen gebildeten juristischen Personen gemäß Absatz 2 Satz 2 Nr. 7 als Bevollmächtigte zugelassen, jedoch nur in Angelegenheiten, die Rechtsverhältnisse im Sinne des § 52 Nr. 4 betreffen, in Personalvertretungsangelegenheiten und in Angelegenheiten, die in einem Zusammenhang mit einem gegenwärtigen oder früheren Arbeitsverhältnis von Arbeitnehmern im Sinne des § 5 des Arbeitsgerichtsgesetzes stehen, einschließlich Prüfungsangelegenheiten. Die in Satz 5 genannten Bevollmächtigten müssen durch Personen mit der Befähigung zum Richteramt handeln. Vor dem Oberverwaltungsgericht sind auch die in Absatz 2 Satz 2 Nr. 3 bis 7 bezeichneten Personen und Organisationen als Bevollmächtigte zugelassen. Ein Beteiligter, der nach Maßgabe der Sätze 3, 5 und 7 zur Vertretung berechtigt ist, kann sich selbst vertreten.
@@ -761,6 +823,8 @@ Hält die Behörde den Widerspruch für begründet, so hilft sie ihm ab und ents
 2. wenn die nächsthöhere Behörde eine oberste Bundes- oder oberste Landesbehörde ist, die Behörde, die den Verwaltungsakt erlassen hat,
 
 3. in Selbstverwaltungsangelegenheiten die Selbstverwaltungsbehörde, soweit nicht durch Gesetz anderes bestimmt wird.
+
+Abweichend von Satz 2 Nr. 1 kann durch Gesetz bestimmt werden, dass die Behörde, die den Verwaltungsakt erlassen hat, auch für die Entscheidung über den Widerspruch zuständig ist.
 
 (2) Vorschriften, nach denen im Vorverfahren des Absatzes 1 Ausschüsse oder Beiräte an die Stelle einer Behörde treten, bleiben unberührt. Die Ausschüsse oder Beiräte können abweichend von Absatz 1 Nr. 1 auch bei der Behörde gebildet werden, die den Verwaltungsakt erlassen hat.
 
@@ -822,6 +886,8 @@ Ist über einen Widerspruch oder über einen Antrag auf Vornahme eines Verwaltun
 
 4. in den Fällen, in denen die sofortige Vollziehung im öffentlichen Interesse oder im überwiegenden Interesse eines Beteiligten von der Behörde, die den Verwaltungsakt erlassen oder über den Widerspruch zu entscheiden hat, besonders angeordnet wird.
 
+Die Länder können auch bestimmen, daß Rechtsbehelfe keine aufschiebende Wirkung haben, soweit sie sich gegen Maßnahmen richten, die in der Verwaltungsvollstreckung durch die Länder nach Bundesrecht getroffen werden.
+
 (3) In den Fällen des Absatzes 2 Satz 1 Nummer 4 ist das besondere Interesse an der sofortigen Vollziehung des Verwaltungsakts schriftlich zu begründen. Einer besonderen Begründung bedarf es nicht, wenn die Behörde bei Gefahr im Verzug, insbesondere bei drohenden Nachteilen für Leben, Gesundheit oder Eigentum vorsorglich eine als solche bezeichnete Notstandsmaßnahme im öffentlichen Interesse trifft.
 
 (4) Die Behörde, die den Verwaltungsakt erlassen oder über den Widerspruch zu entscheiden hat, kann in den Fällen des Absatzes 2 die Vollziehung aussetzen, soweit nicht bundesgesetzlich etwas anderes bestimmt ist. Bei der Anforderung von öffentlichen Abgaben und Kosten kann sie die Vollziehung auch gegen Sicherheit aussetzen. Die Aussetzung soll bei öffentlichen Abgaben und Kosten erfolgen, wenn ernstliche Zweifel an der Rechtmäßigkeit des angegriffenen Verwaltungsakts bestehen oder wenn die Vollziehung für den Abgaben- oder Kostenpflichtigen eine unbillige, nicht durch überwiegende öffentliche Interessen gebotene Härte zur Folge hätte.
@@ -867,6 +933,8 @@ Ist über einen Widerspruch oder über einen Antrag auf Vornahme eines Verwaltun
 1. eine Verletzung von Verfahrens- oder Formvorschriften oder
 
 2. ein Mangel bei der Abwägung im Rahmen der Planfeststellung oder der Plangenehmigung.
+
+Das Gericht soll eine Frist zur Behebung des Mangels setzen. Verstreicht die Frist, ohne dass der Mangel behoben worden ist, gilt § 80 Absatz 7 entsprechend. Satz 1 gilt grundsätzlich nicht für Verfahrensfehler gemäß § 4 Absatz 1 des Umwelt-Rechtsbehelfsgesetzes.
 
 (3) Entscheidet das Gericht im Rahmen einer Vollzugsfolgenabwägung, soll es die Anordnung oder Wiederherstellung der aufschiebenden Wirkung in der Regel auf diejenigen Maßnahmen des angefochtenen Verwaltungsaktes beschränken, bei denen dies erforderlich ist, um anderenfalls drohende irreversible Nachteile zu verhindern. Es kann die beschränkte Anordnung oder Wiederherstellung der aufschiebenden Wirkung von der Leistung einer Sicherheit durch den Begünstigten des angefochtenen Verwaltungsaktes abhängig machen.
 
@@ -990,11 +1058,15 @@ Der Vorsitzende verfügt die Zustellung der Klage an den Beklagten. Zugleich mit
 
 3. der Beteiligte über die Folgen einer Fristversäumung belehrt worden ist.
 
+Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 1 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Beteiligten zu ermitteln.
+
 (4) Abweichend von Absatz 3 hat das Gericht in Verfahren nach § 48 Absatz 1 Satz 1 Nummer 3 bis 15 und § 50 Absatz 1 Nummer 6 Erklärungen und Beweismittel, die erst nach Ablauf einer nach den Absätzen 1 und 2 gesetzten Frist vorgebracht werden, zurückzuweisen und ohne weitere Ermittlungen zu entscheiden, wenn der Beteiligte
 
 1. die Verspätung nicht genügend entschuldigt und
 
 2. über die Folgen einer Fristversäumung belehrt worden ist.
+
+Absatz 3 Satz 2 und 3 gilt entsprechend.
 
 ### § 87c
 
@@ -1003,6 +1075,8 @@ Der Vorsitzende verfügt die Zustellung der Klage an den Beklagten. Zugleich mit
 1. für Verfahren nach § 47 Absatz 1 Nummer 1, wenn sie Bauleitpläne mit Darstellungen oder Festsetzungen von Flächen für die in § 48 Absatz 1 Satz 1 Nummer 3, 3a, 3b oder 5 genannten Vorhaben zum Gegenstand haben und
 
 2. für Verfahren nach § 47 Absatz 1 Nummer 2, wenn sie Raumordnungspläne mit Festlegungen von Gebieten zur Nutzung von Windenergie zum Gegenstand haben.
+
+Besonders zu priorisieren sind Verfahren über Vorhaben, wenn ein Bundesgesetz feststellt, dass diese im überragenden öffentlichen Interesse liegen. Von Satz 1 ausgenommen sind in § 48 Absatz 1 Satz 1 Nummer 6 das Anlegen von Verkehrsflughäfen und von Verkehrslandeplätzen mit beschränktem Bauschutzbereich sowie in § 48 Absatz 1 Satz 1 Nummer 13 Planfeststellungsverfahren für Braunkohletagebaue.
 
 (2) In den in Absatz 1 genannten Verfahren soll der Vorsitzende oder der Berichterstatter in geeigneten Fällen die Beteiligten zu einem frühen ersten Termin zur Erörterung des Sach- und Streitstandes und zur gütlichen Beilegung des Rechtsstreits laden. Kommt es in diesem Termin nicht zu einer gütlichen Beilegung des Rechtsstreits, erörtert der Vorsitzende oder der Berichterstatter mit den Beteiligten den weiteren Ablauf des Verfahrens und die mögliche Terminierung der mündlichen Verhandlung.
 
@@ -1356,6 +1430,8 @@ Das Urteil des Verwaltungsgerichts darf nur soweit geändert werden, als eine Ä
 
 2. wenn das Verwaltungsgericht noch nicht in der Sache selbst entschieden hat
 
+und ein Beteiligter die Zurückverweisung beantragt.
+
 (3) Das Verwaltungsgericht ist an die rechtliche Beurteilung der Berufungsentscheidung gebunden.
 
 ### § 130a
@@ -1428,6 +1504,8 @@ Gegen das Urteil eines Verwaltungsgerichts (§ 49 Nr. 2) steht den Beteiligten d
 
 2. einer Vorschrift des Verwaltungsverfahrensgesetzes eines Landes, die ihrem Wortlaut nach mit dem Verwaltungsverfahrensgesetz des Bundes übereinstimmt,
 
+beruht.
+
 (2) Das Bundesverwaltungsgericht ist an die in dem angefochtenen Urteil getroffenen tatsächlichen Feststellungen gebunden, außer wenn in bezug auf diese Feststellungen zulässige und begründete Revisionsgründe vorgebracht sind.
 
 (3) Wird die Revision auf Verfahrensmängel gestützt und liegt nicht zugleich eine der Voraussetzungen des § 132 Abs. 2 Nr. 1 und 2 vor, so ist nur über die geltend gemachten Verfahrensmängel zu entscheiden. Im übrigen ist das Bundesverwaltungsgericht an die geltend gemachten Revisionsgründe nicht gebunden.
@@ -1487,6 +1565,8 @@ Das Bundesverwaltungsgericht prüft, ob die Revision statthaft und ob sie in der
 1. in der Sache selbst entscheiden,
 
 2. das angefochtene Urteil aufheben und die Sache zur anderweitigen Verhandlung und Entscheidung zurückverweisen.
+
+Das Bundesverwaltungsgericht verweist den Rechtsstreit zurück, wenn der im Revisionsverfahren nach § 142 Abs. 1 Satz 2 Beigeladene ein berechtigtes Interesse daran hat.
 
 (4) Ergeben die Entscheidungsgründe zwar eine Verletzung des bestehenden Rechts, stellt sich die Entscheidung selbst aber aus anderen Gründen als richtig dar, so ist die Revision zurückzuweisen.
 
@@ -1553,6 +1633,8 @@ Gegen die Entscheidungen des beauftragten oder ersuchten Richters oder des Urkun
 1. ein Rechtsmittel oder ein anderer Rechtsbehelf gegen die Entscheidung nicht gegeben ist und
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
+
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
 
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tag nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich oder zu Protokoll des Urkundsbeamten der Geschäftsstelle bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. § 67 Abs. 4 bleibt unberührt. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 
@@ -1636,7 +1718,17 @@ Wird der Rechtsstreit durch Vergleich erledigt und haben die Beteiligten keine B
 
 ### § 163
 
-(weggefallen)
+(1) Wird die Wertfestsetzung für die Gerichtsgebühren
+
+1. nach § 63 Absatz 3 des Gerichtskostengesetzes oder
+
+2. infolge einer Beschwerde gegen die Festsetzung des Streitwerts nach § 68 des Gerichtskostengesetzes
+
+geändert, so kann das Gericht seine getroffene Kostenentscheidung von Amts wegen ändern. Wird die Kostenentscheidung nach Satz 1 geändert, ist auch eine bereits erfolgte Kostenfestsetzung von Amts wegen zu ändern.
+
+(2) Für die Entscheidung nach Absatz 1 Satz 1 gilt § 118 Absatz 2 entsprechend. Vor der Entscheidung sind die Beteiligten zu hören. Die Änderung der Kostenentscheidung ist nur innerhalb von sechs Monaten zulässig, nachdem die Änderung der Wertfestsetzung Rechtskraft erlangt hat. Die Änderung der Kostenentscheidung hat keine Änderung der übrigen Teile des Urteils oder des Beschlusses zur Folge.
+
+(3) Entscheidungen nach Absatz 1 Satz 1 sind unanfechtbar. Auf Entscheidungen nach Absatz 1 Satz 2 ist § 165 anzuwenden.
 
 ### § 164
 
@@ -1673,6 +1765,8 @@ Die Beteiligten können die Festsetzung der zu erstattenden Kosten anfechten. §
 (1) Soweit sich aus diesem Gesetz nichts anderes ergibt, gilt für die Vollstreckung das Achte Buch der Zivilprozeßordnung entsprechend. Vollstreckungsgericht ist das Gericht des ersten Rechtszugs.
 
 (2) Urteile auf Anfechtungs- und Verpflichtungsklagen können nur wegen der Kosten für vorläufig vollstreckbar erklärt werden.
+
+(3) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 67 Absatz 2 Satz 1 genannten Rechtsanwälte und die in § 67 Absatz 2 Satz 2 Nummer 3 und 3a Genannten treten.
 
 ### § 168
 
@@ -1742,7 +1836,7 @@ Bei den Verwaltungsgerichten dürfen bis zum Ablauf des 31. Dezember 2025 abweic
 
 ### § 177
 
-Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 55a bis 55d in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 55a bis 55d in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 55a bis 55d in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 55a bis 55d in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 55a bis 55d in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 ### (XXXX) §§ 178 und 179
 

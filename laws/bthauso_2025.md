@@ -2,7 +2,7 @@
 
 **Abkürzung:** BTHausO 2025
 **Ausfertigungsdatum:** 2025-02-24
-**Stand:** Ersetzt Hausordnung 1101-1-5 v. 27.4.2023 I Nr. 122 (BTHausO 2023)
+**Hinweis:** Ersetzt Hausordnung 1101-1-5 v. 27.4.2023 I Nr. 122 (BTHausO 2023)
 
 ---
 
@@ -18,7 +18,13 @@ Die Gebäude des Deutschen Bundestages (sämtliche der Verwaltung des Deutschen 
 
 (1) Zutritt zu den nicht für die Öffentlichkeit zugänglichen Gebäuden des Deutschen Bundestages haben
 
-1. a)die Mitglieder des Deutschen Bundestages,b)die Mitglieder der Bundesregierung und des Bundesrates sowie deren Beauftragte,c)die Bevollmächtigten der Länder beim Bund als Mitglieder des Ständigen Beirates des Bundesrates,d)die oder der Wehrbeauftragte des Deutschen Bundestages, die Mitglieder des Deutschen Bundestages, die Mitglieder der Bundesregierung und des Bundesrates sowie deren Beauftragte, die Bevollmächtigten der Länder beim Bund als Mitglieder des Ständigen Beirates des Bundesrates, die oder der Wehrbeauftragte des Deutschen Bundestages,
+1. a) die Mitglieder des Deutschen Bundestages,
+
+b) die Mitglieder der Bundesregierung und des Bundesrates sowie deren Beauftragte,
+
+c) die Bevollmächtigten der Länder beim Bund als Mitglieder des Ständigen Beirates des Bundesrates,
+
+d) die oder der Wehrbeauftragte des Deutschen Bundestages,
 
 2. Inhaberinnen und Inhaber eines nach Absatz 2 vom Deutschen Bundestag ausgegebenen Bundestagsausweises,
 
@@ -26,11 +32,23 @@ Die Gebäude des Deutschen Bundestages (sämtliche der Verwaltung des Deutschen 
 
 (2) Einen personalisierten Bundestagsausweis erhalten
 
-1. auf Grund ihres Mitgliedsausweises a)die deutschen Mitglieder des Europäischen Parlaments,b)sachverständige Mitglieder der Enquete-Kommissionen, die deutschen Mitglieder des Europäischen Parlaments, sachverständige Mitglieder der Enquete-Kommissionen,
+1. auf Grund ihres Mitgliedsausweises
+
+a) die deutschen Mitglieder des Europäischen Parlaments,
+
+b) sachverständige Mitglieder der Enquete-Kommissionen,
 
 2. ehemalige Mitglieder des Deutschen Bundestages,
 
-3. auf Grund ihres Beschäftigungsverhältnisses a)die Bediensteten der Verwaltung des Deutschen Bundestages (auch in Form eines elektronischen Dienstausweises),b)die Mitarbeiterinnen und Mitarbeiter der Fraktionen,c)die mit einem Arbeitsvertrag beschäftigten Mitarbeiterinnen und Mitarbeiter der Mitglieder des Deutschen Bundestages,d)die in den Büros im Deutschen Bundestag beschäftigten Mitarbeiterinnen und Mitarbeiter der deutschen Mitglieder des Europäischen Parlaments, die Bediensteten der Verwaltung des Deutschen Bundestages (auch in Form eines elektronischen Dienstausweises), die Mitarbeiterinnen und Mitarbeiter der Fraktionen, die mit einem Arbeitsvertrag beschäftigten Mitarbeiterinnen und Mitarbeiter der Mitglieder des Deutschen Bundestages, die in den Büros im Deutschen Bundestag beschäftigten Mitarbeiterinnen und Mitarbeiter der deutschen Mitglieder des Europäischen Parlaments,
+3. auf Grund ihres Beschäftigungsverhältnisses
+
+a) die Bediensteten der Verwaltung des Deutschen Bundestages (auch in Form eines elektronischen Dienstausweises),
+
+b) die Mitarbeiterinnen und Mitarbeiter der Fraktionen,
+
+c) die mit einem Arbeitsvertrag beschäftigten Mitarbeiterinnen und Mitarbeiter der Mitglieder des Deutschen Bundestages,
+
+d) die in den Büros im Deutschen Bundestag beschäftigten Mitarbeiterinnen und Mitarbeiter der deutschen Mitglieder des Europäischen Parlaments,
 
 4. Praktikantinnen und Praktikanten der Verwaltung des Deutschen Bundestages, der Fraktionen oder der Mitglieder des Deutschen Bundestages,
 
@@ -44,9 +62,19 @@ Die Gebäude des Deutschen Bundestages (sämtliche der Verwaltung des Deutschen 
 
 (3) Einen personalisierten Bundestagsausweis können ferner erhalten
 
-1. Inhaberinnen und Inhaber eines a)Dienstausweises einer obersten Bundes- oder Landesbehörde,b)Protokollausweises (Kennzeichnung „D“) des Auswärtigen Amts,c)Dienstausweises des Sekretariats des Europäischen Parlaments oder der EU-Kommission,wenn das Erfordernis nicht nur gelegentlicher Besuche besteht, Dienstausweises einer obersten Bundes- oder Landesbehörde, Protokollausweises (Kennzeichnung „D“) des Auswärtigen Amts, Dienstausweises des Sekretariats des Europäischen Parlaments oder der EU-Kommission,
+1. Inhaberinnen und Inhaber eines
+
+a) Dienstausweises einer obersten Bundes- oder Landesbehörde,
+
+b) Protokollausweises (Kennzeichnung „D“) des Auswärtigen Amts,
+
+c) Dienstausweises des Sekretariats des Europäischen Parlaments oder der EU-Kommission,
+
+wenn das Erfordernis nicht nur gelegentlicher Besuche besteht,
 
 2. Mitarbeiterinnen und Mitarbeiter der Medien in Form eines Bundestagspresseausweises (Kurzzeit- oder Jahresakkreditierung durch das Referat Presse und Medien).
+
+Für gelegentliche Besuche wird jeweils an der Pforte ein Tagesausweis zum Zutritt am jeweiligen Tage ausgegeben.
 
 (4) Andere Personen können für einen nicht nur gelegentlich erforderlichen Zutritt aus berechtigtem Anlass einen personalisierten Bundestagsausweis mit einer Gültigkeitsdauer von regelmäßig maximal einem Jahr im Rahmen der geltenden Vorschriften erhalten. Für gelegentliche Besuche wird gegen Hinterlegung eines amtlichen Ausweises jeweils an der Pforte ein Tagesausweis zum Zutritt am jeweiligen Tage ausgegeben.
 
@@ -104,7 +132,13 @@ Die Gebäude des Deutschen Bundestages (sämtliche der Verwaltung des Deutschen 
 
 (1) Zutritt zum Plenarsaal des Deutschen Bundestages haben während der Sitzungen
 
-1. a)die Mitglieder des Bundestages,b)die Mitglieder der Bundesregierung, des Bundesrates sowie deren Beauftragte,c)die Bevollmächtigten der Länder beim Bund als Mitglieder des Ständigen Beirates des Bundesrates,d)die oder der Wehrbeauftragte des Deutschen Bundestages, die Mitglieder des Bundestages, die Mitglieder der Bundesregierung, des Bundesrates sowie deren Beauftragte, die Bevollmächtigten der Länder beim Bund als Mitglieder des Ständigen Beirates des Bundesrates, die oder der Wehrbeauftragte des Deutschen Bundestages,
+1. a) die Mitglieder des Bundestages,
+
+b) die Mitglieder der Bundesregierung, des Bundesrates sowie deren Beauftragte,
+
+c) die Bevollmächtigten der Länder beim Bund als Mitglieder des Ständigen Beirates des Bundesrates,
+
+d) die oder der Wehrbeauftragte des Deutschen Bundestages,
 
 2. die zum Dienst im Plenarsaal eingeteilten Beschäftigten der Verwaltung des Deutschen Bundestages,
 

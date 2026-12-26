@@ -28,11 +28,9 @@ Dem in Bonn am 18. Mai 1990 von der Bundesrepublik Deutschland unterzeichneten V
 
 ### (XXXX) §§ 1 bis 3 — (weggefallen)
 
-## Art 22: Sonderregelungen zu den
-Gemeinsamen Vorschriften für die Sozialversicherung
+## Art 22: Sonderregelungen zu den Gemeinsamen Vorschriften für die Sozialversicherung
 
-### § 1 — Befreiung von der Versicherungspflicht
-in besonderen Fällen
+### § 1 — Befreiung von der Versicherungspflicht in besonderen Fällen
 
 (1) Personen, die für begrenzte Zeit im Geltungsbereich dieses Gesetzes beschäftigt sind, werden auf ihren Antrag von der Versicherungs- und Beitragspflicht befreit, wenn sie nach den Rechtsvorschriften der Deutschen Demokratischen Republik versichert sind.
 
@@ -42,8 +40,7 @@ in besonderen Fällen
 
 (4) (weggefallen)
 
-### § 2 — Versicherungspflicht auf Antrag
-in besonderen Fällen
+### § 2 — Versicherungspflicht auf Antrag in besonderen Fällen
 
 (1) Beschäftigte, die ihren Wohnsitz oder gewöhnlichen Aufenthalt zuletzt im Geltungsbereich dieses Gesetzes hatten und für begrenzte Zeit im Gebiet der Deutschen Demokratischen Republik einschließlich Berlin (Ost) beschäftigt sind, werden in der Kranken-, Renten-, Unfallversicherung und Arbeitslosenversicherung auf Antrag versichert, wenn die Versicherungspflicht von einer Stelle beantragt wird, die ihren Sitz im Geltungsbereich dieses Gesetzes hat. Der Antrag hat auch die Einbeziehung in die Beitragspflicht nach dem Arbeitsförderungsgesetz zu umfassen. Bestand vor Aufnahme der Beschäftigung in der Deutschen Demokratischen Republik in der gesetzlichen Krankenversicherung eine freiwillige Versicherung, kann diese abweichend von § 3 Nr. 1 des Vierten Buches Sozialgesetzbuch während der Dauer der zeitlich begrenzten Beschäftigung in der Deutschen Demokratischen Republik fortgesetzt werden.
 
@@ -57,8 +54,7 @@ in besonderen Fällen
 
 Die Einzugsstelle hat die Betroffenen und die für die Entscheidung über die Versicherungspflicht in der Deutschen Demokratischen Republik zuständige Stelle über Beginn und Ende der Versicherungspflicht nach § 2 zu unterrichten.
 
-### § 4 — Entsprechende Anwendung des
-Sozialgesetzbuchs
+### § 4 — Entsprechende Anwendung des Sozialgesetzbuchs
 
 Das Erste und das Zehnte Buch Sozialgesetzbuch gelten entsprechend.
 
@@ -78,7 +74,7 @@ Die Versicherungsträger und ihre Verbände sind berechtigt, die Sozialversicher
 
 ### § 2 — Rentenrechtliche Zeiten im Bundesgebiet und in der Deutschen Demokratischen Republik
 
-(1) Für die Erfüllung von Anspruchs- und Anrechnungsvoraussetzungen sowie von Voraussetzungen bei der besonderen Bewertung von Zeiten werden die Zeiten nach § 1 und die rentenrechtlichen Zeiten nach Bundesrecht zusammengerechnet. Die rentenrechtlichen Zeiten, die bei einem Träger der gesetzlichen Rentenversicherung im Gebiet der Deutschen Demokratischen Republik einschließlich Berlin (Ost) zurückgelegt sind, werden hierbei in folgendem Umfang berücksichtigt:
+(1) Für die Erfüllung von Anspruchs- und Anrechnungsvoraussetzungen sowie von Voraussetzungen bei der besonderen Bewertung von Zeiten werden die Zeiten nach § 1 und die rentenrechtlichen Zeiten nach Bundesrecht zusammengerechnet. Die rentenrechtlichen Zeiten, die bei einem Träger der gesetzlichen Rentenversicherung im Gebiet der Deutschen Demokratischen Republik einschließlich Berlin (Ost) zurückgelegt sind, werden hierbei in folgendem Umfang berücksichtigt: Beitragszeiten stehen den nach Bundesrecht zurückgelegten Beitragszeiten gleich. Sind die Beiträge auf Grund einer abhängigen Beschäftigung oder einer selbständigen Tätigkeit entrichtet, so steht die ihnen zugrunde liegende Beschäftigung oder Tätigkeit einer rentenversicherungspflichtigen Beschäftigung oder Tätigkeit im Geltungsbereich dieses Gesetzes gleich. Zeiten einer Beschäftigung, die bei ihrer Zurücklegung nach dem zu dieser Zeit geltenden Recht als Beitragszeiten anrechnungsfähig waren und für die Beiträge nicht entrichtet worden sind, stehen den nach Bundesrecht zurückgelegten Beitragszeiten gleich, soweit für sie nach Bundesrecht Beiträge zu zahlen gewesen wären. Als Beitragszeiten gelten die Zeiten, in denen der Versicherte den gesetzlichen Grundwehrdienst geleistet hat. Als Beitragszeiten gelten nicht
 
 a) Zeiten, die ohne Beitragsleistung rückwirkend in ein System der gesetzlichen Rentenversicherung einbezogen worden sind, mit Ausnahme von Kindererziehungszeiten, wie sie im Geltungsbereich dieses Gesetzes zu berücksichtigen sind,
 
@@ -87,6 +83,8 @@ b) Zeiten, die außerhalb der Deutschen Demokratischen Republik einschließlich 
 c) Zeiten der freiwilligen Versicherung, wenn die Beiträge nach einer Bemessungsgrundlage entrichtet sind, die bei Beschäftigten nicht zur Versicherungspflicht geführt hätte, oder einer Beschäftigung mit einer regelmäßigen Arbeitszeit von weniger als 10 Stunden in der Woche oder
 
 d) Zeiten der Schul-, Fach- oder Hochschulausbildung.
+
+Für die Erfüllung der Voraussetzungen für Renten wegen verminderter Erwerbsfähigkeit sind in der Deutschen Demokratischen Republik einschließlich Berlin (Ost) verbrachte Zeiten, die in der Bundesrepublik Deutschland den Zeitraum von fünf Jahren vor Eintritt der Minderung der Erwerbsfähigkeit verlängern würden oder Anwartschaftserhaltungszeiten wären, zu berücksichtigen.
 
 (2) Die Rentenhöhe ist aus folgenden rentenrechtlichen Zeiten zu ermitteln:
 
@@ -104,7 +102,15 @@ f) Kindererziehungszeiten in den unter Buchstabe e genannten Gebieten,
 
 g) Zeiten in den Gebieten nach § 1 Abs. 2 Nr. 3 des Bundesvertriebenengesetzes, die nach dem Fremdrentenrecht weiterhin zu berücksichtigen sind sowie
 
-h) Zeiten, die in dem Verhältnis rentensteigernd berücksichtigt werden, in dem die Bundesgebiets-Beitragszeiten zur Summe der Bundesgebiets-Beitragszeiten und der Beitragszeiten in der Deutschen Demokratischen Republik einschließlich Berlin (Ost) stehen:aa)Ersatzzeiten,bb)Ausbildungsausfall- oder -anrechnungszeiten,cc)Zurechnungszeit. Ersatzzeiten, Ausbildungsausfall- oder -anrechnungszeiten, Zurechnungszeit.
+h) Zeiten, die in dem Verhältnis rentensteigernd berücksichtigt werden, in dem die Bundesgebiets-Beitragszeiten zur Summe der Bundesgebiets-Beitragszeiten und der Beitragszeiten in der Deutschen Demokratischen Republik einschließlich Berlin (Ost) stehen:
+
+aa) Ersatzzeiten,
+
+bb) Ausbildungsausfall- oder -anrechnungszeiten,
+
+cc) Zurechnungszeit.
+
+Satz 1 Buchstabe h gilt nur, wenn am 18. Mai 1990 ein gewöhnlicher Aufenthalt in der Deutschen Demokratischen Republik einschließlich Berlin (Ost) oder im Ausland vorlag und im Fall des Auslandsaufenthalts unmittelbar vor Beginn des Auslandsaufenthalts ein gewöhnlicher Aufenthalt in der Deutschen Demokratischen Republik einschließlich Berlin (Ost) vorhanden war.
 
 (3) Absatz 2 ist nur anzuwenden, soweit nach über- oder zwischenstaatlichem Recht nicht etwas anderes bestimmt ist.
 
@@ -139,6 +145,10 @@ Bei Personen, die am 18. Mai 1990 ihren gewöhnlichen Aufenthalt im Geltungsbere
 ### § 1 — Ausschluß der Anwendung des Fremdrentenrechts
 
 (1) Auf Arbeitsunfälle, die nach dem 18. Mai 1990 im Zuständigkeitsbereich eines Trägers der gesetzlichen Unfallversicherung im Gebiet der Deutschen Demokratischen Republik einschließlich Berlin (Ost) eingetreten sind, ist das Fremdrentenrecht nicht anzuwenden.
+
+(2) Auf Arbeitsunfälle, die bis zum 18. Mai 1990 im Zuständigkeitsbereich eines Trägers der gesetzlichen Unfallversicherung im Gebiet der Deutschen Demokratischen Republik einschließlich Berlin (Ost) eingetreten sind, ist das Fremdrentenrecht nicht anzuwenden, wenn am 18. Mai 1990 ein gewöhnlicher Aufenthalt außerhalb des Geltungsbereichs dieses Gesetzes vorgelegen hat. Satz 1 gilt nicht, wenn am 18. Mai 1990 ein gewöhnlicher Aufenthalt im Ausland vorlag und unmittelbar vor Beginn des Auslandsaufenthalts ein gewöhnlicher Aufenthalt im Geltungsbereich dieses Gesetzes vorhanden war; § 12 Abs. 1 Fremdrentenrecht bleibt unberührt.
+
+> Art. 24 § 1: Gilt nicht in dem in Art. 3 des Einigungsvertrages genannten Gebiet gem. Anl. I Kap. VIII Sachg. H Abschn. I Nr. 47 EinigVtr v. 31.8.1990 iVm Art. 1 G v. 23.9.1990 II 885, 1058 Art. 24 § 1 Abs. 2 Satz 2 (Kursivdruck "Fremdrentenrecht"): Müßte richtig lauten "Fremdrentengesetz"
 
 ### § 2 — Gefährdende Beschäftigungszeiten
 
@@ -193,8 +203,7 @@ Renten aus der Deutschen Demokratischen Republik einschließlich Berlin (Ost) ge
 
 Zuständige Stelle im Sinne der Anlage I Artikel 8 § 5 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik für den Erlaß von Vorschriften über die Bestätigung der Umstellungsrechnung sowie über das Verfahren der Zuteilung und des Erwerbs der Ausgleichsforderungen ist der Bundesminister der Finanzen. Dieser kann diese Befugnis durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, auf das Bundesaufsichtsamt für das Kreditwesen mit der Maßgabe übertragen, daß Rechtsverordnungen des Bundesaufsichtsamtes nur nach Anhörung der Deutschen Bundesbank ergehen. Das Bundesministerium der Justiz und für Verbraucherschutz ist die zuständige Stelle für den Erlaß von Vorschriften über die Aufstellung der Umstellungsrechnung und über deren Prüfung; diese Vorschriften sind im Einvernehmen mit dem Bundesminister der Finanzen und nach Anhörung der Deutschen Bundesbank zu erlassen.
 
-## Art 34: Verteilungsregelung über
-Schulden nach Beitritt
+## Art 34: Verteilungsregelung über Schulden nach Beitritt
 
 
 Nach dem Beitritt (Artikel 23 GG) wird die aufgelaufene Verschuldung des Republikhaushalts in dem Umfang an das Treuhandvermögen übertragen, soweit sie durch die zu erwartenden Erlöse aus der Verwertung des Treuhandvermögens getilgt werden kann. Die danach verbleibende Verschuldung wird je zur Hälfte auf den Bund und die Länder, die sich auf dem Gebiet der Deutschen Demokratischen Republik neu gebildet haben, aufgeteilt. Von den Ländern und Gemeinden aufgenommene Kredite verbleiben bei diesen. Die Regelung nach Satz 1 wird in einem Bundesgesetz mit Zustimmung des Bundesrates getroffen.
@@ -208,7 +217,19 @@ Nach dem Beitritt (Artikel 23 GG) wird die aufgelaufene Verschuldung des Republi
 
 2. die notwendige Zusammenarbeit der Polizeivollzugs- und der Zollbehörden beider Vertragsparteien in Einzelfällen,
 
-3. die Übermittlung folgender Fahndungsbestände:a)Ausschreibungen zur Festnahme wegen einer Straftat oder zur Strafvollstreckung auf Grund einer bestehenden oder beantragten richterlichen Entscheidung, b)Ausschreibungen zur Festnahme von Ausländern auf Grund rechtskräftiger ausländerrechtlicher Entscheidungen, c)Ausschreibungen von minderjährigen Vermißten oder sonstiger Personen, die im Interesse ihres eigenen Schutzes in Gewahrsam genommen werden sollen, d)Grenzfahndungsbestand, beschränkt auf Ausschreibungen zur Zurückweisung (Sichtvermerkssperrliste) zur ausschließlichen Verwendung durch die mit grenzpolizeilichen Aufgaben betrauten Stellen und die für die Erteilung von Sichtvermerken zuständigen Stellen, e)Bestand "Zollrechtliche Überwachung" zur ausschließlichen Verwendung durch die mit zollrechtlichen Aufgaben betrauten Grenzdienststellen, soweit er sich auf die Rauschgiftbekämpfung bezieht, f)Ausschreibungen zur Suche nach abhanden gekommenen Sachen, Ausschreibungen zur Festnahme wegen einer Straftat oder zur Strafvollstreckung auf Grund einer bestehenden oder beantragten richterlichen Entscheidung, Ausschreibungen zur Festnahme von Ausländern auf Grund rechtskräftiger ausländerrechtlicher Entscheidungen, Ausschreibungen von minderjährigen Vermißten oder sonstiger Personen, die im Interesse ihres eigenen Schutzes in Gewahrsam genommen werden sollen, Grenzfahndungsbestand, beschränkt auf Ausschreibungen zur Zurückweisung (Sichtvermerkssperrliste) zur ausschließlichen Verwendung durch die mit grenzpolizeilichen Aufgaben betrauten Stellen und die für die Erteilung von Sichtvermerken zuständigen Stellen, Bestand "Zollrechtliche Überwachung" zur ausschließlichen Verwendung durch die mit zollrechtlichen Aufgaben betrauten Grenzdienststellen, soweit er sich auf die Rauschgiftbekämpfung bezieht, Ausschreibungen zur Suche nach abhanden gekommenen Sachen,
+3. die Übermittlung folgender Fahndungsbestände:
+
+a) Ausschreibungen zur Festnahme wegen einer Straftat oder zur Strafvollstreckung auf Grund einer bestehenden oder beantragten richterlichen Entscheidung,
+
+b) Ausschreibungen zur Festnahme von Ausländern auf Grund rechtskräftiger ausländerrechtlicher Entscheidungen,
+
+c) Ausschreibungen von minderjährigen Vermißten oder sonstiger Personen, die im Interesse ihres eigenen Schutzes in Gewahrsam genommen werden sollen,
+
+d) Grenzfahndungsbestand, beschränkt auf Ausschreibungen zur Zurückweisung (Sichtvermerkssperrliste) zur ausschließlichen Verwendung durch die mit grenzpolizeilichen Aufgaben betrauten Stellen und die für die Erteilung von Sichtvermerken zuständigen Stellen,
+
+e) Bestand "Zollrechtliche Überwachung" zur ausschließlichen Verwendung durch die mit zollrechtlichen Aufgaben betrauten Grenzdienststellen, soweit er sich auf die Rauschgiftbekämpfung bezieht,
+
+f) Ausschreibungen zur Suche nach abhanden gekommenen Sachen,
 
 4. Einzelheiten des Verfahrens bei der Übermittlung der in Nummer 3 genannten personenbezogenen Daten einschließlich einer Abrufmöglichkeit der Deutschen Demokratischen Republik für den INPOL-Fahndungsbestand im automatisierten Verfahren, wobei Abrufe der Deutschen Demokratischen Republik aufzuzeichnen sind.
 

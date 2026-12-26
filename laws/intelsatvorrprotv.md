@@ -1,5 +1,4 @@
-# Verordnung zu dem Protokoll vom 19. Mai 1978 über Vorrechte, Befreiungen
-und Immunitäten der Internationalen Fernmeldesatellitenorganisation INTELSAT
+# Verordnung zu dem Protokoll vom 19. Mai 1978 über Vorrechte, Befreiungen und Immunitäten der Internationalen Fernmeldesatellitenorganisation INTELSAT
 
 **Abkürzung:** INTELSATVorRProtV
 **Ausfertigungsdatum:** 1980-06-06

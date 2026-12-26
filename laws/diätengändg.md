@@ -1,5 +1,4 @@
-# Gesetz zur Änderung des Gesetzes über die Entschädigung der Mitglieder
-des Bundestages
+# Gesetz zur Änderung des Gesetzes über die Entschädigung der Mitglieder des Bundestages
 
 **Abkürzung:** DiätenGÄndG
 **Ausfertigungsdatum:** 1972-06-22

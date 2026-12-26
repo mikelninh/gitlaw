@@ -3,6 +3,7 @@
 **Abkürzung:** Lkw-MautV 2018
 **Ausfertigungsdatum:** 2018-06-25
 **Stand:** Zuletzt geändert durch Art. 1 V v. 3.12.2025 I Nr. 306
+**Hinweis:** Ersetzt V 9290-13-2 v. 24.6.2003 I 1003 (LKW-MautV)
 
 ---
 
@@ -68,6 +69,8 @@ Die für die Mauterhebung maßgeblichen Tatsachen sind:
 
 2. die im Fahrzeuggerät oder in der mobilen Applikation des Mobilgerätes gespeicherte Anzahl der Achsen mit der Anzahl der Achsen des Fahrzeuges oder der Fahrzeugkombination übereinstimmt,
 
+mit dem oder der die mautpflichtige Straßenbenutzung durchgeführt werden soll. Im Falle einer Abweichung hat der Mautschuldner die gespeicherten Angaben zur Gewichtsklasse und der Anzahl der Achsen zu korrigieren. Der Mautschuldner hat dafür Sorge zu tragen, dass die Merkmale der Fahrzeugklassifizierung im Fahrzeuggerät oder in der mobilen Applikation des Mobilgerätes übereinstimmt.
+
 (4) Der Mautschuldner muss vor Beginn jeder mautpflichtigen Straßenbenutzung überprüfen, ob das Fahrzeuggerät betriebsbereit ist. Stellt er fest, dass dies nicht der Fall ist, hat er vor Beginn der mautpflichtigen Straßenbenutzung für dessen betriebsbereiten Zustand Sorge zu tragen. Kann die Betriebsbereitschaft des Fahrzeuggerätes vor Beginn der mautpflichtigen Straßenbenutzung nicht wiederhergestellt werden, so hat der Mautschuldner das manuelle Mauterhebungssystem zu benutzen.
 
 (5) Zeigt das Fahrzeuggerät während der Benutzung des mautpflichtigen Straßennetzes an, dass es nicht mehr betriebsbereit ist, muss der Mautschuldner unverzüglich das mautpflichtige Straßennetz verlassen, es sei denn, er kann vorher
@@ -125,6 +128,8 @@ Die für die Mauterhebung maßgeblichen Tatsachen sind:
 2. Tatsachen auf eine eingeschränkte oder fehlende Funktionsfähigkeit des Abgasreinigungssystems des Fahrzeugs schließen lassen oder
 
 3. erhebliche Anhaltspunkte bestehen, die der Vermutung des Absatzes 2 entgegenstehen.
+
+Der Nachweis kann durch ein Gutachten eines amtlich anerkannten Sachverständigen erbracht werden. Das Bundesamt für Logistik und Mobilität kann von dem Mautschuldner verlangen, dass dieser die für den Nachweis erforderlichen Unterlagen in deutscher Sprache vorlegt. Die Kosten der Übersetzung hat der Mautschuldner zu tragen.
 
 > (+++ § 7 Abs. 4: Zur Anwendung vgl. § 8 Abs. 3 +++)
 

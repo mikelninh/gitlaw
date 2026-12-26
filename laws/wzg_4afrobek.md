@@ -17,3 +17,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Bezeichnungen der Gemeinsamen Afrikanisch-Madagassischen Organisation
+
+(Fundstelle: BGBl. I 1969, 1736, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Inhalt: nicht darstellbare Bezeichnungen)

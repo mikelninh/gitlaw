@@ -30,6 +30,8 @@ Auf Grund des § 23b in Verbindung mit § 23a des Arbeitnehmer-Entsendegesetzes,
 
 7. eine Bestätigung des Deutschen Gewerkschaftsbundes, dass die für den Leistungszweck eingesetzten Beschäftigten nicht bessergestellt werden als vergleichbare Bundesbedienstete.
 
+(3) Die Umsatzsteuer, die nach § 15 des Umsatzsteuergesetzes als Vorsteuer abziehbar ist, darf nicht Teil der beantragten Leistung sein. Auf Verlangen des Bundesministeriums für Arbeit und Soziales sind die Angaben im Antrag insoweit durch geeignete Unterlagen zu belegen.
+
 > § 1 Abs. 3 S 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Umsatzsatzsteuergesetzes" durch das Wort "Umsatzsteuergesetzes" ersetzt
 
 ### § 2 — Leistungsgewährung
@@ -47,6 +49,8 @@ Auf Grund des § 23b in Verbindung mit § 23a des Arbeitnehmer-Entsendegesetzes,
 4. die Zustimmung zur Weiterleitung der Leistung an Dritte, sofern diese beantragt wurde und erteilt wird, und
 
 5. eine Rechtsbehelfsbelehrung.
+
+Der Leistungsbescheid kann Näheres zur Verwendung der Leistung regeln.
 
 (3) Änderungsanträge, die der Deutsche Gewerkschaftsbund stellt, nachdem der Leistungsbescheid bestandskräftig geworden ist, sind nur zulässig, wenn das Bundesministerium für Arbeit und Soziales der Antragstellung zustimmt. Die Zustimmung liegt im Ermessen des Bundesministeriums für Arbeit und Soziales. Die Entscheidung über die Zustimmung kann gleichzeitig mit der Entscheidung über den Änderungsantrag erfolgen. Die Entscheidung über einen Änderungsantrag soll bis spätestens acht Wochen nach Antragstellung erfolgen.
 
@@ -71,6 +75,8 @@ Auf Grund des § 23b in Verbindung mit § 23a des Arbeitnehmer-Entsendegesetzes,
 5. die Voraussetzungen, die beim Dritten erfüllt sein müssen, um die Leistung an ihn weiterleiten zu können, und
 
 6. eine Rücktrittsmöglichkeit vom Vertrag aus wichtigem Grund wie dem Wegfall der Voraussetzungen für den Vertragsabschluss.
+
+Die Weiterleitungsverträge sind dem Bundesministerium für Arbeit und Soziales spätestens am Tag vor dem Beginn des Leistungszeitraums vorzulegen. Andernfalls kann das Bundesministerium für Arbeit und Soziales die Ermächtigung zur Weiterleitung der Leistung an Dritte widerrufen.
 
 ### § 4 — Kontrolle der Mittelverwendung
 

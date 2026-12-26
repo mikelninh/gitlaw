@@ -2,7 +2,8 @@
 
 **Abkürzung:** ÖkoKennzG
 **Ausfertigungsdatum:** 2001-12-10
-**Stand:** Neugefasst durch Bek. v. 20.1.2009 I 78;
+**Stand:** zuletzt geändert durch Art. 2 G v. 17.8.2023 I Nr. 219
+**Hinweis:** Neugefasst durch Bek. v. 20.1.2009 I 78;
 
 ---
 
@@ -16,6 +17,8 @@
 
 2. ein Erzeugnis oder einen sonstigen Gegenstand mit einer dem Öko-Kennzeichen nachgemachten Kennzeichnung, die zur Irreführung über die Art der Erzeugung, die Zusammensetzung oder andere verkehrswesentliche Eigenschaften des gekennzeichneten Erzeugnisses oder Gegenstandes geeignet ist,
 
+in den Verkehr zu bringen.
+
 (3) Sonstige Vorschriften über die Kennzeichnung oder Etikettierung von Saatgut, Futtermitteln oder Lebensmitteln bleiben unberührt.
 
 ### § 2 — Ermächtigungen
@@ -27,6 +30,8 @@
 1. die Gestaltung des Öko-Kennzeichens,
 
 2. die Anzeige der Verwendung des Öko-Kennzeichens an die Bundesanstalt für Landwirtschaft und Ernährung
+
+zu regeln. In einer Rechtsverordnung nach Satz 1 Nr. 2 kann die Aufgabe der Bundesanstalt für Landwirtschaft und Ernährung einer sachkundigen, unabhängigen und zuverlässigen Person des Privatrechts übertragen werden.
 
 (3) Das Bundesministerium Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
@@ -57,5 +62,7 @@ Ist eine Straftat nach § 3 oder eine Ordnungswidrigkeit nach § 4 begangen word
 1. Gegenstände, auf die sich die Straftat oder Ordnungswidrigkeit bezieht, und
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden. § 74a des Strafgesetzbuchs und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
 
 ### § 6 — (Inkrafttreten)

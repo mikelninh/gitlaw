@@ -1,5 +1,4 @@
-# Verordnung über den Zeitpunkt der Beendigung der Aufbewahrungsfrist für 
-Unterlagen über die Wertpapierbereinigung
+# Verordnung über den Zeitpunkt der Beendigung der Aufbewahrungsfrist für Unterlagen über die Wertpapierbereinigung
 
 **Abkürzung:** WPapBerBeendV
 **Ausfertigungsdatum:** 2005-12-21

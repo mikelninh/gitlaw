@@ -8,6 +8,97 @@
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |
+| --- | --- |
+|  | Allgemeines |
+| § 1 | Anwendungsbereich und allgemeine Begriffsbestimmungen |
+| § 2 | Grundregeln |
+| § 3 | Allgemeine Anforderungen an den Bau der Betriebsanlagen und Fahrzeuge |
+| § 4 | Allgemeine Anforderungen an den Betrieb |
+| § 5 | Technische Aufsicht |
+| § 6 | Ausnahmen |
+| Zweiter Abschnitt |  |
+|  | Betriebsleitung |
+| § 7 | Unternehmer |
+| § 8 | Betriebsleiter |
+| § 9 | Bestätigung als Betriebsleiter |
+| Dritter Abschnitt |  |
+|  | Betriebsbedienstete |
+| § 10 | Allgemeine Anforderungen an Betriebsbedienstete |
+| § 11 | Besondere Anforderungen an Fahrbedienstete |
+| § 12 | Ausbildung und Prüfung der Fahrbediensteten |
+| § 13 | Verhalten während des Dienstes |
+| § 14 | Verhalten bei Krankheit |
+| Vierter Abschnitt |  |
+|  | Betriebsanlagen |
+| § 15 | Streckenführung |
+| § 16 | Bahnkörper |
+| § 17 | Oberbau |
+| § 18 | Umgrenzung des lichten Raumes |
+| § 19 | Sicherheitsräume |
+| § 20 | Bahnübergänge |
+| § 21 | Signalanlagen |
+| § 22 | Zugsicherungsanlagen |
+| § 23 | Nachrichtentechnische Anlagen |
+| § 24 | Energieversorgungsanlagen |
+| § 25 | Fahrleitungsanlagen |
+| § 26 | Rückleitungen |
+| § 27 | Beleuchtungsanlagen |
+| § 28 | Rohrleitungen |
+| § 29 | Brücken |
+| § 30 | Tunnel |
+| § 31 | Haltestellen |
+| § 32 | Aufzüge, Fahrtreppen und Fahrsteige |
+| Fünfter Abschnitt |  |
+|  | Fahrzeuge |
+| § 33 | Fahrzeuggestaltung |
+| § 34 | Fahrzeugmaße |
+| § 35 | Fahrwerke |
+| § 36 | Bremsen |
+| § 37 | Antrieb |
+| § 38 | Fahrsteuerung |
+| § 39 | Stromabnehmer und Schleifer |
+| § 40 | Signaleinrichtungen |
+| § 41 | Bahnräumer und Schienenräumer |
+| § 42 | Kupplungseinrichtungen |
+| § 43 | Türen für den Fahrgastwechsel |
+| § 44 | Fahrzeugführerplatz |
+| § 45 | Innenbeleuchtung, Heizung und Lüftung |
+| § 46 | Informationseinrichtungen |
+| § 47 | Beschriftungen und Sinnbilder |
+| § 48 | Ausrüstung für Notfälle |
+| Sechster Abschnitt |  |
+|  | Betrieb |
+| § 49 | Fahrordnung |
+| § 50 | Zulässige Geschwindigkeiten |
+| § 51 | Signale |
+| § 52 | Einsatz von Betriebsbediensteten |
+| § 53 | Besetzen der Züge mit Fahrbediensteten |
+| § 54 | Fahrbetrieb |
+| § 55 | Teilnahme am Straßenverkehr |
+| § 56 | Verhalten bei Mängeln an Zügen |
+| § 57 | Instandhaltung der Betriebsanlagen und Fahrzeuge |
+| § 58 | Benutzen und Betreten der Betriebsanlagen und Fahrzeuge |
+| § 59 | Betriebsgefährdende oder betriebsstörende Handlungen |
+| Siebenter Abschnitt |  |
+|  | Verfahrensvorschriften |
+| § 60 | Prüfung der Bauunterlagen für Betriebsanlagen |
+| § 61 | Aufsicht über den Bau von Betriebsanlagen und Fahrzeugen |
+| § 62 | Inbetriebnahmegenehmigung für Betriebsanlagen und Fahrzeuge |
+| Achter Abschnitt |  |
+|  | Ordnungswidrigkeiten, Schluß- und Übergangsvorschriften |
+| § 63 | Ordnungswidrigkeiten |
+| § 64 | Übergangsvorschrift |
+| § 65 | Inkrafttreten |
+| Anlage 1 |  |
+| Kennzeichnung und Sicherung von Bahnübergängen |  |
+| Anlage 2 |  |
+| Grenzwerte für Bremsungen |  |
+| Anlage 3 |  |
+| Sinnbild zur Kenntlichmachung von Sitzplätzen für behinderte und andere sitzplatzbedürftige Personen |  |
+| Anlage 4 |  |
+| Signale |  |
+
 ### Eingangsformel
 
 Auf Grund des § 57 des Personenbeförderungsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1, veröffentlichten bereinigten Fassung, der zuletzt durch § 70 Abs. 2 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) geändert worden ist, wird mit Zustimmung des Bundesrates verordnet:
@@ -22,11 +113,15 @@ Auf Grund des § 57 des Personenbeförderungsgesetzes in der im Bundesgesetzblat
 
 2. in der Türkei
 
+rechtmäßig hergestellt oder in Verkehr gebracht wurden. Das Gleiche gilt für Produkte, die in einem EFTA-Staat, der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, rechtmäßig hergestellt wurden. Die Sätze 3 und 4 gelten nicht für Produkte, die nicht einem Schutzniveau von Sicherheit, Ordnung oder Umweltschutz entsprechen, das durch die in Deutschland geltenden technischen Vorschriften gewährleistet ist, soweit diese technischen Vorschriften im Einklang mit der Verordnung (EG) Nr. 764/2008 des Europäischen Parlamentes und des Rates vom 9. Juli 2008 zur Festlegung von Verfahren im Zusammenhang mit der Anwendung bestimmter nationaler technischer Vorschriften für Produkte, die in einem anderen Mitgliedstaat rechtmäßig in den Verkehr gebracht worden sind, und zur Aufhebung der Entscheidung Nr. 3052/95/EG (ABl. L 218 vom 13.8.2008, S. 21) angewendet werden.
+
 (2) Straßenbahnen sind
 
 1. straßenabhängige Bahnen (§ 4 Abs. 1 PBefG),
 
 2. unabhängige Bahnen (§ 4 Abs. 2 PBefG).
+
+Unabhängige Bahnen sind durch ihre Bauart oder Lage auf der gesamten Streckenlänge vom Straßenverkehr oder anderen Verkehrssystemen getrennt.
 
 (3) Bau ist der Neubau oder die Änderung von Betriebsanlagen und Fahrzeugen.
 
@@ -71,6 +166,8 @@ Auf Grund des § 57 des Personenbeförderungsgesetzes in der im Bundesgesetzblat
 1. wenn die Betriebsanlagen, Fahrzeuge oder Teile davon hinsichtlich ihrer Beschaffenheit den für sie unmittelbar geltenden Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union und den für sie geltenden Rechtsvorschriften, mit denen Richtlinien der Europäischen Gemeinschaft oder der Europäischen Union in deutsches Recht umgesetzt sind, entsprechen, oder
 
 2. soweit solche Rechtsvorschriften nicht bestehen, wenn die Betriebsanlagen, Fahrzeuge oder Teile davon nach den Vorschriften dieser Verordnung, nach den von der Technischen Aufsichtsbehörde und von der Genehmigungsbehörde getroffenen Anordnungen sowie nach den allgemein anerkannten Regeln der Technik gebaut sind und betrieben werden.
+
+§ 1 Absatz 1 Satz 3 bis 5 bleiben unberührt.
 
 (2) Von den allgemein anerkannten Regeln der Technik kann abgewichen werden, wenn mindestens die gleiche Sicherheit gegenüber der Technischen Aufsichtsbehörde nachgewiesen wird.
 
@@ -122,6 +219,8 @@ Auf Grund des § 57 des Personenbeförderungsgesetzes in der im Bundesgesetzblat
 
 3. die Fahrdaten der in § 33 Absatz 13 genannten Geräte,
 
+und ist befugt, die in den Nummern 1 bis 3 genannten Daten zu erheben, zu speichern und zu verwenden, soweit dies erforderlich ist, um den Betrieb sicher führen zu können, den Zustand und die Instandhaltung der Anlagen und Fahrzeuge zu dokumentieren und die Ursachen gefährlicher Ereignisse aufklären zu können. Der Unternehmer ist außerdem befugt, der Technischen Aufsichtsbehörde aus den in Satz 1 genannten Daten die für deren Aufgabenerfüllung erforderlichen Auskünfte zu übermitteln. Soweit es sich um personenbezogene Daten handelt, sind diese nach spätestens 96 Stunden zu löschen, es sei denn, ihre Kenntnis ist für die Erfüllung des Zwecks der in Satz 1 genannten Speicherung weiterhin erforderlich.
+
 ### § 5 — Technische Aufsicht
 
 (1) Die Technische Aufsichtsbehörde nach § 54 Abs. 1 Satz 3 des Personenbeförderungsgesetzes überwacht die Einhaltung der Vorschriften dieser Verordnung. Sie führt in Erfüllung dieser Aufgabe insbesondere die erforderlichen Prüfungen durch und trifft die notwendigen Anordnungen. Entscheidungen anderer Behörden mit Ausnahme der nach Landesrecht zuständigen Straßenverkehrsbehörde, die die Sicherheit und Ordnung des Straßenbahnbetriebes betreffen können, dürfen nur im Einvernehmen mit der Technischen Aufsichtsbehörde getroffen werden; dies gilt nicht, soweit es sich um Behörden des Bundes handelt.
@@ -159,6 +258,8 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 1. keine die Betriebssicherheit einschränkenden Weisungen erhält und
 
 2. in Angelegenheiten, die die Sicherheit des Betriebes berühren, Weisungen gegenüber den Betriebsbediensteten und sonstigen im Betrieb Beschäftigten erteilen kann.
+
+Soll eine vom Betriebsleiter im Rahmen seiner Aufgaben nach § 8 vorgeschlagene Maßnahme nicht durchgeführt werden, so ist der Betriebsleiter vom Unternehmer umfassend und unverzüglich über die Gründe der Ablehnung in schriftlicher oder elektronischer Form zu unterrichten. Dem Betriebsleiter dürfen durch die Erfüllung der ihm in dieser Verordnung übertragenen Aufgaben im Unternehmen keine persönlichen Nachteile entstehen.
 
 (6) Bei Entscheidungen, die die Betriebsführung beeinflussen, ist der Betriebsleiter maßgebend zu beteiligen, insbesondere bei
 
@@ -214,6 +315,8 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 
 2. mindestens drei Jahre in Straßenbahnunternehmen in den für den Bau und Betrieb der Straßenbahn wesentlichen Fachbereichen als Ingenieur tätig gewesen ist.
 
+Die Tätigkeit bei Schienenbahnunternehmen auch während des Vorbereitungsdienstes vor der Großen Staatsprüfung kann ganz oder teilweise angerechnet werden.
+
 (3) Dem Antrag auf Bestätigung als Betriebsleiter sind beizufügen
 
 1. ein Lebenslauf mit Lichtbild,
@@ -253,6 +356,8 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 1. Auszubildende und Absolventen des staatlich anerkannten Ausbildungsberufs der „Fachkraft im Fahrbetrieb“, die das 18. Lebensjahr vollendet haben und die Schienenfahrerlaubnis und seit mindestens einem Jahr die straßenverkehrsrechtliche Fahrerlaubnis der Klasse B besitzen und
 
 2. Zugabfertiger und Fahrbedienstete, die Fahrzeuge ausschließlich in Abstellanlagen und Werkstätten bedienen.
+
+Im Fall des Satzes 2 Nummer 1 ist vor Erteilung der ersten Fahrerlaubnis die nach § 10 Absatz 1 Nummer 2 erforderliche geistige und körperliche Eignung durch ein Gutachten entsprechend § 10 Absatz 2 der Fahrerlaubnis-Verordnung nachzuweisen.
 
 (2) Fahrbedienstete dürfen nur eingesetzt werden, wenn die Tauglichkeit nach § 10 Abs. 2 festgestellt worden ist. Die Untersuchung ist durch den in § 10 Absatz 2 bezeichneten Arzt spätestens alle drei Jahre zu wiederholen.
 
@@ -384,6 +489,8 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 
 2. Überwachungssignale Bü 0 und Bü 1 nach Anlage 4 vor dem Bahnübergang oder eine in Zugsicherungsanlagen eingebundene Überwachung der Einrichtungen nach Nummer 1.
 
+Auf Streckenabschnitten mit Fahren auf Sicht dürfen anstelle der in Satz 1 bezeichneten Überwachungssignale auch Fahrsignale nach Anlage 4 unmittelbar vor dem Bahnübergang verwendet werden.
+
 ### § 21 — Signalanlagen
 
 (1) Signalanlagen müssen so gebaut sein, daß sie die für sie bestimmten Aufträge eindeutig erfassen, bestimmungsgemäß verarbeiten und durch Geber als Signale abgeben.
@@ -416,6 +523,8 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 
 3. die zulässigen Geschwindigkeiten bei den Aufträgen über die Fahrweise berücksichtigt sind.
 
+Als sicherungstechnisch erfaßbare Hindernisse gelten fahrende und stehende Züge, Gleisenden sowie Fahrwege, die nicht gegen Flanken- oder Gegenfahrten gesichert sind.
+
 (3) Zugsicherungsanlagen müssen zuverlässig und, soweit sie nicht ausschließlich dem Steuern des Fahrbetriebes dienen, signaltechnisch sicher sein.
 
 (4) Zugsicherungsanlagen müssen so beschaffen sein, daß Aufträge zum Steuern nur in Abhängigkeit vom Sichern des Fahrbetriebes wirksam werden.
@@ -446,7 +555,13 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 
 1. Hilfseinspeisungen, soweit es die betrieblichen Verhältnisse erfordern,
 
-2. Ersatzeinspeisungen aus einer netzunabhängigen Energiequelle füra)Sicherheitsbeleuchtungen nach § 27 Abs. 4, Kennleuchten für Notausgänge nach § 30 Abs. 6 und, soweit es die Betriebssicherheit erfordert, nachrichtentechnische Anlagen nach § 23; sie müssen deren Energiebedarf bei Ausfall der netzabhängigen Einspeisungen für eine ausreichende Zeitdauer decken können,b)Zugsicherungsanlagen nach § 22, soweit betrieblich erforderlich; sie müssen deren Energiebedarf bei Ausfall der netzabhängigen Einspeisungen während des Auslaufens des Fahrbetriebes decken können. Sicherheitsbeleuchtungen nach § 27 Abs. 4, Kennleuchten für Notausgänge nach § 30 Abs. 6 und, soweit es die Betriebssicherheit erfordert, nachrichtentechnische Anlagen nach § 23; sie müssen deren Energiebedarf bei Ausfall der netzabhängigen Einspeisungen für eine ausreichende Zeitdauer decken können, Zugsicherungsanlagen nach § 22, soweit betrieblich erforderlich; sie müssen deren Energiebedarf bei Ausfall der netzabhängigen Einspeisungen während des Auslaufens des Fahrbetriebes decken können.
+2. Ersatzeinspeisungen aus einer netzunabhängigen Energiequelle für
+
+a) Sicherheitsbeleuchtungen nach § 27 Abs. 4, Kennleuchten für Notausgänge nach § 30 Abs. 6 und, soweit es die Betriebssicherheit erfordert, nachrichtentechnische Anlagen nach § 23; sie müssen deren Energiebedarf bei Ausfall der netzabhängigen Einspeisungen für eine ausreichende Zeitdauer decken können,
+
+b) Zugsicherungsanlagen nach § 22, soweit betrieblich erforderlich; sie müssen deren Energiebedarf bei Ausfall der netzabhängigen Einspeisungen während des Auslaufens des Fahrbetriebes decken können.
+
+Die Einspeisungen müssen mit selbsttätigen Umschalteinrichtungen ausgestattet sein.
 
 (6) In Tunneln und in unterirdischen Haltestellen müssen in geeigneter Entfernung und Anzahl Steckdosen zur Speisung ortsveränderlicher elektrischer Betriebsmittel vorhanden sein.
 
@@ -481,6 +596,8 @@ Die Technische Aufsichtsbehörde kann von den Vorschriften dieser Verordnung in 
 1. in Bereichen von Betriebsanlagen, die für den Aufenthalt von Personen bestimmt sind, sowie in deren Zu- und Abgängen;
 
 2. in Tunneln und Unterführungen, wenn sie länger als 100 m oder nicht durchblickbar sind.
+
+Die Forderung nach Satz 1 kann auch durch die allgemeine Straßenbeleuchtung erfüllt werden.
 
 (2) Beleuchtungsanlagen müssen unter Berücksichtigung der betrieblichen Erfordernisse so beschaffen und angeordnet sein, daß
 
@@ -584,6 +701,8 @@ Metallene Rohrleitungen müssen vor Eintritt in Bahnbauwerke galvanisch aufgetre
 
 3. als Doppelhaltestelle gekennzeichnet sein, wenn an einem Bahnsteig zwei Züge hintereinander halten und abgefertigt werden können.
 
+Haltestellen sollen Bahnsteige besitzen sowie Wetterschutz- und Sitzmöglichkeiten bieten.
+
 (2) Zu- und Abgänge in Haltestellen müssen sicher und bequem sein.
 
 (3) Soweit es die betrieblichen Verhältnisse erfordern, müssen Haltestellen versehen sein mit
@@ -628,6 +747,8 @@ An den Zugängen und Abgängen von Aufzügen, Fahrtreppen oder Fahrsteigen müss
 
 2. je qm Stehplatzfläche eine Last von 5.000 N
 
+anzunehmen.
+
 (3) Die Baustoffe und die Konstruktion von Personenfahrzeugen müssen dem Stand der Technik im Brandschutz entsprechen. Insbesondere müssen
 
 1. die Baustoffe und Bauteile in Fahrgasträumen ausreichenden Widerstand gegen Entstehung und Ausbreitung von Bränden bieten,
@@ -669,6 +790,16 @@ An den Zugängen und Abgängen von Aufzügen, Fahrtreppen oder Fahrsteigen müss
 (2) Auf straßenbündigem Bahnkörper im Verkehrsraum öffentlicher Straßen darf der Lichtraumbedarf in Gleisbogen auf Grund der bogengeometrischen Ausragung der Fahrzeuge auf jeder Seite um höchstens 0,65 m größer sein als der Lichtraumbedarf in der Geraden.
 
 (3) Fahrzeuge straßenabhängiger Bahnen dürfen folgende Abmessungen nicht überschreiten
+
+| 1. | Breite im Höhenbereich |  |  |
+| --- | --- | --- | --- |
+|  | a) | bis 3,4 m über Schienenoberkante | 2,65 m, |
+|  | b) | oberhalb von 3,4 m über Schienenoberkante | 2,25 m; |
+
+über die Seitenwände hinausragende Fahrtrichtungsanzeiger, Meldeleuchten, Rückspiegel oder die gleichwertige technische Einrichtung im Sinne des § 44 Absatz 4, geöffnete Türen und ausgefahrene Trittstufen rechnen nicht zur Fahrzeugbreite.
+
+| 2. | Höhe über Schienenoberkante bis Oberkante des abgezogenen Stromabnehmers | 4,0 m. |
+| --- | --- | --- |
 
 (4) Die Höhen von Fahrzeugfußboden, Fahrzeugtrittstufen und Bahnsteigoberfläche müssen so aufeinander abgestimmt sein, daß die Fahrgäste bequem ein- und aussteigen können. Der Fahrzeugfußboden soll in seiner tiefsten Lage nicht tiefer als die Bahnsteigoberfläche liegen.
 
@@ -714,6 +845,8 @@ An den Zugängen und Abgängen von Aufzügen, Fahrtreppen oder Fahrsteigen müss
 
 2. bei straßenabhängigen Bahnen höchstens 30 km/h
 
+fahren. Dabei müssen mindestens die mittleren Bremsverzögerungen nach Anlage 2 Tabelle 1 erreicht werden.
+
 (8) Die Bremsen der Fahrzeuge, die im Zugverband betrieben werden, müssen so gesteuert sein, dass der Zug die für Fahrzeuge vorgeschriebenen Bremseigenschaften nach den Absätzen 2 bis 7 erreicht.
 
 (9) Bei unbeabsichtigter Zugtrennung müssen sich mindestens die nicht mit Fahrbediensteten besetzten Zugteile selbsttätig abbremsen; die Zugtrennung muß dem Fahrzeugführer oder einer besetzten Betriebsstelle erkennbar sein.
@@ -731,6 +864,8 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 2. beim Schleudern sowie Überbremsen,
 
 3. bei stoßartigen Änderungen der Fahrleitungsspannung
+
+zu beachten.
 
 ### § 38 — Fahrsteuerung
 
@@ -758,7 +893,13 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 
 (2) Bei Fahrzeugen straßenabhängiger Bahnen müssen vorhanden sein:
 
-1. Geber für das Zugsignal Z 1 (Spitzensignal), wobei die beiden unteren Leuchten des Zugsignals Z 1 als Scheinwerfer ausgeführt sein müssen, die a)den Gleisbereich ausreichend beleuchten können,b)sich gleichzeitig und gleichmäßig abblenden lassen,c)sich nicht unbeabsichtigt verstellen können, den Gleisbereich ausreichend beleuchten können, sich gleichzeitig und gleichmäßig abblenden lassen, sich nicht unbeabsichtigt verstellen können,
+1. Geber für das Zugsignal Z 1 (Spitzensignal), wobei die beiden unteren Leuchten des Zugsignals Z 1 als Scheinwerfer ausgeführt sein müssen, die
+
+a) den Gleisbereich ausreichend beleuchten können,
+
+b) sich gleichzeitig und gleichmäßig abblenden lassen,
+
+c) sich nicht unbeabsichtigt verstellen können,
 
 2. an der Rückseite, bei Zweirichtungsfahrzeugen an beiden Seiten, Geber für das Zugsignal Z 2 (Schlusssignal), das Zugsignal Z 3 (Bremssignal) und zwei rote Rückstrahler,
 
@@ -842,6 +983,8 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 
 4. im Fahrgastraum den Streckenplan oder den Linienverlauf und soweit erforderlich die Linienbezeichnung
 
+anzeigen. Die Anzeigen müssen auch bei Dunkelheit erkennbar sein.
+
 (2) Einrichtungen nach Absatz 1 Nr. 2 sind entbehrlich, wenn die entsprechenden Informationen in allen Haltestellen durch Zugzielanzeiger auf den Bahnsteigen gegeben werden.
 
 (3) Personenfahrzeuge müssen Einrichtungen haben
@@ -900,7 +1043,11 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 
 1. Züge unabhängiger Bahnen,
 
-2. Züge straßenabhängiger Bahnena)bei Streckenhöchstgeschwindigkeit über 70 km/h,b)in Tunneln. bei Streckenhöchstgeschwindigkeit über 70 km/h, in Tunneln.
+2. Züge straßenabhängiger Bahnen
+
+a) bei Streckenhöchstgeschwindigkeit über 70 km/h,
+
+b) in Tunneln.
 
 (3) Abweichend von Absatz 2 darf auf Sicht gefahren werden
 
@@ -918,6 +1065,8 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 
 2. bei Fahren auf Zugsicherung durch Zugsicherungsanlagen nach § 22.
 
+Bei vorübergehend eingleisigem Fahrbetrieb kann diese Forderung auch durch andere Maßnahmen erfüllt werden.
+
 ### § 50 — Zulässige Geschwindigkeiten
 
 (1) Die für das Streckennetz geltenden Streckenhöchstgeschwindigkeiten setzt die Technische Aufsichtsbehörde fest.
@@ -925,6 +1074,12 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 (2) Beschränkungen der Streckenhöchstgeschwindigkeit für einzelne Streckenabschnitte sind vom Betriebsleiter nach der Bauart der Fahrzeuge und nach den Streckenverhältnissen sowie aus besonderem Anlaß festzulegen. Über ständige Beschränkungen der Streckenhöchstgeschwindigkeit ist die Technische Aufsichtsbehörde zu unterrichten.
 
 (3) Auf straßenbündigem Bahnkörper darf die für den übrigen Straßenverkehr jeweils geltende Höchstgeschwindigkeit nicht überschritten werden.
+
+(4) Folgende Geschwindigkeiten dürfen nicht überschritten werden
+
+| 1. | bei Vorbeifahrt an Bahnsteigen ohne Halt | 40 km/h, |
+| --- | --- | --- |
+| 2. | beim Befahren von nicht verschlossenen Weichen gegen deren Spitze | 15 km/h. |
 
 ### § 51 — Signale
 
@@ -986,7 +1141,7 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 
 (1) Jeder Zug muß während der Fahrt mit einem streckenkundigen Fahrzeugführer besetzt sein.
 
-(2) Abweichend von Absatz 1 brauchen Züge unabhängiger Bahnen nicht mit Fahrzeugführern besetzt zu sein,
+(2) Abweichend von Absatz 1 brauchen Züge unabhängiger Bahnen nicht mit Fahrzeugführern besetzt zu sein, wenn
 
 1. Anlagen und Einrichtungen für selbsttätigen Fahrbetrieb vorhanden sind, die den Forderungen des § 22 entsprechen und nach § 52 Abs. 3 überwacht werden,
 
@@ -1043,6 +1198,22 @@ Fahrmotoren, Getriebe und sonstige Bauteile zur Kraftübertragung müssen unter 
 (1) Die Instandhaltung der Betriebsanlagen und Fahrzeuge umfaßt Wartung, Inspektionen und Instandsetzungen; sie muß sich mindestens auf die Teile erstrecken, deren Zustand die Betriebssicherheit beeinflussen kann.
 
 (2) Art und Umfang der Wartung und der Inspektionen haben sich nach Bauart und Belastung der Betriebsanlagen und der Fahrzeuge zu richten.
+
+(3) Inspektionen sind planmäßig wiederkehrend innerhalb folgender Fristen durchzuführen
+
+| 1. | Tunnel und Haltestellenbauwerke, sonstige Bahnbauwerke, ausgenommen Erdbauwerke | 10 Jahre, |
+| --- | --- | --- |
+| 2. | Energieversorgungsanlagen | 4 Jahre, |
+| 3. | Brücken | 6 Jahre, |
+| 4. | Fahrleitungsanlagen | 5 Jahre, |
+| 5. | Gleisanlagen | 5 Jahre, |
+| 6. | Zugsicherungsanlagen | 5 Jahre, |
+| 7. | Signalanlagen | 5 Jahre, |
+| 8. | die Betriebssicherheit wesentlich beeinflussende maschinentechnische Anlagen | 5 Jahre, |
+| 9. | Bahnübergänge | 2 Jahre, |
+| 10. | Aufzüge, Fahrtreppen und Fahrsteige | 1 Jahr, |
+| 11. | Fahrzeuge, nach Zurücklegung von 500.000 km, spätestens jedoch nach | 8 Jahren, |
+| 12. | brandschutztechnische Anlagen | 1 Jahr. |
 
 (4) Unbeschadet des Absatzes 3 sind Betriebsanlagen und Fahrzeuge auch nach Unfällen oder Zwischenfällen, bei denen Teile beschädigt worden sind, die die Betriebssicherheit beeinträchtigen können, einer Inspektion zu unterziehen.
 
@@ -1126,8 +1297,7 @@ Es ist verboten, Betriebsanlagen oder Fahrzeuge zu beschädigen, vorsätzlich zu
 
 (7) Ist die Feststellung hinsichtlich der Betriebssicherheit getroffen, dürfen Betriebsanlagen oder Fahrzeuge vor der Genehmigung der Inbetriebnahme vorläufig in Betrieb genommen werden, wenn die Technische Aufsichtsbehörde nichts anderes bestimmt hat.
 
-## Achter Abschnitt: Ordnungswidrigkeiten,
-Schluß- und Übergangsvorschriften
+## Achter Abschnitt: Ordnungswidrigkeiten, Schluß- und Übergangsvorschriften
 
 ### § 63 — Ordnungswidrigkeiten
 
@@ -1138,6 +1308,8 @@ Schluß- und Übergangsvorschriften
 2. entgegen § 60 Abs. 1, auch in Verbindung mit Absatz 10 Satz 1, mit dem Bau von Betriebsanlagen oder sonstigen Anlagen beginnt,
 
 3. entgegen § 62 Absatz 1 Satz 1 eine Betriebsanlage oder ein Fahrzeug in Betrieb nimmt.
+
+Nummer 2 gilt für den anderen Träger eines Vorhabens (§ 3 Abs. 3 des Personenbeförderungsgesetzes) entsprechend.
 
 (2) Ordnungswidrig im Sinne des § 61 Abs. 1 Nr. 4 des Personenbeförderungsgesetzes handelt auch, wer vorsätzlich oder fahrlässig
 
@@ -1161,36 +1333,269 @@ Werden in dieser Verordnung an den Bau von Betriebsanlagen oder Fahrzeugen ander
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 20 Absatz 5 Nummer 1)
+Der Bundesminister für Verkehr
 
-### Anlage 2 — (zu § 36)
+### Anlage 1 — (zu § 20 Absatz 5 Nummer 1) Kennzeichnung und Sicherung von Bahnübergängen
 
-= Mindestwert der mittleren Bremsverzögerung
+(Fundstelle: BGBl. I 1987, Nr 58, Anlageband S. 2)
 
-### Anlage 3 — (zu § 47 Abs. 2 Nr. 2)
+| [Abbildung: siehe amtliche Fassung] | Bild 1 Andreaskreuz Der Blitzpfeil in der Mitte des Andreaskreuzes zeigt an, daß die Strecke elektrische Fahrleitung hat |
+| --- | --- |
+| [Abbildung: siehe amtliche Fassung] | Bild 2 Lichtzeichen Bei beengten Verhältnissen darf das Andreaskreuz neben oder über dem Lichtzeichen angebracht sein |
+| [Abbildung: siehe amtliche Fassung] | Bild 3 Lichtzeichen mit Halbschranke Bei beengten Verhältnissen gelten die Angaben zu Bild 2 entsprechend. Die Halbschranke darf auch senkrecht gestreift sein. |
 
-### Anlage 4 — (zu den §§ 20, 21, 40, 51)
+### Anlage 2 — (zu § 36) Grenzwerte für Bremsungen
 
-1. Hauptsignale (Fahren auf Zugsicherung) BezeichnungSignalbildBedeutungErläuterungH 0Ein rotes LichtHaltH 1Ein grünes LichtFahrtSignale H 1 und H 2 können auch in Verbindung mit Geschwindigkeitssignalen G 2 gegeben werdenH 2Ein grünes über einem gelbem LichtFahrt mit Geschwindigkeitsbeschränkung
+(Fundstelle: BGBl. I 1987, Anlageband zu Nr. 58, S. 3)
 
-2. Vorankündigungssignale (Fahren auf Zugsicherung) BezeichnungSignalbildBedeutungErläuterungV 0Zwei gelbe Lichter nach rechts steigendAm folgenden Hauptsignal ist Halt zu erwartenV 1Zwei grüne Lichter nach rechts steigendAm folgenden Hauptsignal ist Fahrt zu erwartenV 2Ein grünes und ein gelbes Licht von links nach rechts stärker steigendAm folgenden Hauptsignal ist Fahrt mit Geschwindigkeitsbeschränkung zu erwartenBei beschränktem Raum können die Lichter senkrecht untereinander angeordnet sein, wenn keine Verwechslungen mit anderen Signalbildern zu befürchten sind.
+Die Grenzwerte a und s der Tabellen 1 und 2 gelten für leere Fahrzeuge auf geradem, ebenem und trockenem Gleis.
 
-3. Fahrsignale (Fahren auf Sicht) BezeichnungSignalbildBedeutungErläuterungF 0Ein weißer waagerechter LichtbalkenHaltF 1Ein weißer senkrechter LichtbalkenFahrt freigegeben nur geradeausF 2Ein weißer schräg nach rechts oben weisender LichtbalkenFahrt freigegeben nur nach rechtsF 3Ein weißer schräg nach links oben weisender LichtbalkenFahrt freigegeben nur nach linksF 4Ein weißer LichtpunktHalt zu erwartenF 5Ein weißes Lichtdreieck mit Spitze nach untenFahrt freigegeben unter Beachtung der Abbiegeregeln nach § 9 Straßenverkehrs-Ordnung
+| a in m/s (hoch) 2 | = Mindestwert der mittleren Bremsverzögerung |  |
+| --- | --- | --- |
+| s in m | = Höchstwert des Bremsweges zwischen Beginn der Bremsbetätigung und Stillstand |  |
+| v in km/h | = Ausgangsgeschwindigkeit bei Beginn der Bremsbetätigung |  |
+| a | v(hoch)2 |  |
+| = ----------------------------- |  |  |
+| 3,6 (hoch) 2 x 2 s |  |  |
+| Tabelle 1 |  |  |
+| Grenzwerte bei Ausfall einer Bremse (§ 36 Absatz 3 und 7) |  |  |
+| v km/h | a m/s (hoch) 2 | s m |
+| 20 | 0,77 | 20 |
+| 30 | 0,87 | 40 |
+| 40 | 0,95 | 65 |
+| 50 | 1,03 | 94 |
+| 60 | 1,06 | 131 |
+| 70 | 1,07 | 177 |
+| 80 | 1,07 | 230 |
+| 90 | 1,08 | 290 |
+| 100 | 1,09 | 355 |
+| Tabelle 2 |  |  |
+| Grenzwerte bei Gefahrbremsungen (§ 36 Absatz 6 Nummer 3) |  |  |
+| v km/h | a m/s (hoch) 2 | s m |
+| 20 | 1,71 | 9 |
+| 30 | 2,04 | 17 |
+| 40 | 2,29 | 27 |
+| 50 | 2,47 | 39 |
+| 60 | 2,57 | 54 |
+| 70 | 2,73 | 69 |
 
-4. Abfertigungssignale BezeichnungSignalbildBedeutungErläuterungA 1ein weiß- oder gelbleuchtendes TTüren schließenA 2 aEin kurzes akustisches oder ein optisches oder ein akustisches und ein optisches ZeichenAbfahrenA 2 bEin weiß- oder grünleuchtender Ring
+### Anlage 3 — (zu § 47 Abs. 2 Nr. 2) Sinnbild zur Kenntlichmachung von Sitzplätzen für behinderte und andere sitzplatzbedürftige Personen
 
-5. Zugsignale BezeichnungSignalbildBedeutungErläuterungZ 1An der Spitze eines Zuges drei weiße LichterSpitzensignalDie Stirnleuchte des Spitzensignals kann die Linienbezeichnung enthaltenZ 2Am Zugschluß zwei rote LichterSchlußsignalZ 3Am Zugschluss zwei rote LichterBremssignalZ 4Gelbe Blinklichter an einer der beiden LängsseitenFahrtrichtungssignalZ 5Gelbe Blinklichter gleichzeitig an beiden LängsseitenWarnblinksignalZeigt an, daß der Zug liegengeblieben ist
+(Fundstelle: BGBl. I 1987, Nr 58, Anlageband S. 4)
 
-6. Geschwindigkeitssignale BezeichnungSignalbildBedeutungErläuterungG 1 aEine dreieckige, auf der Spitze stehende gelbe Tafel mit weißem Rand und schwarzer KennzifferAnkündigung der GeschwindigkeitsbeschränkungGeschwindigkeitsbeschränkung ist jede Änderung der zulässigen Geschwindigkeit nach untenBei beschränktem Raum kann eine Dreieckspitze nach oben zeigenG 1 bEine gelbleuchtende KennzifferG 2 aEine rechteckige gelbe Tafel mit weißem Rand und schwarzer KennzifferBeginn der GeschwindigkeitsbeschränkungG 2 beine weißleuchtende KennzifferG 3Eine rechteckige weiße Tafel mit schwarzem EEnde der GeschwindigkeitsbeschränkungGeschwindigkeitsbeschränkung ist jede Änderung der zulässigen Geschwindigkeit nach untenG 4Eine rechteckige weiße Tafel mit schwarzem Rand und schwarzer KennzifferBeginn der GeschwindigkeitsbegrenzungZeigt Änderungen der zulässigen Geschwindigkeit nach oben an; kann auch anstelle von Signal G 3 verwendet werdenDie Kennziffern der Signale G 1, G 2 und G 4 bedeuten, daß der angegebene Wert in km/h als Geschwindigkeit zugelassen ist; werden einstellige Kennziffern verwendet, gilt deren zehnfacher Wert als zulässige Geschwindigkeit.
+| [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- |
+| Farbe des Sinnbildes und der Bildumrandung | schwarz |
+| Farbe des Untergrundes | weiß |
 
-7. Schutzsignale BezeichnungSignalbildBedeutungErläuterungSh 1Eine quadratische gelbe Tafel mit waagerechtem grünen StreifenZwangshaltKennzeichnet Stellen, an denen bei Fahren auf Sicht an jedem Fall anzuhalten istSh 2Eine rechteckige rote Tafel mit weißem RandSchutzhaltWeiterfahrt ist unzulässigSh 3 aMindestens 3 kurze akustische Zeichen schnell hintereinanderNothaltDer Zug ist auf kürzestem Weg anzuhaltenSh 3 bEine weiß-rot-weiße Fahne oder der Arm im Kreis bewegtSh 3 cEine Laterne, möglichst rot abgeblendet, oder ein leuchtender Gegenstand im Kreis bewegtSh 3 dEin rotes Blinklicht oder mehrere rote Lichter untereinanderSh 4Eine rechteckige weiße Tafel mit schwarzem LLäutenDen örtlichen Gegebenheiten entsprechend sind akustische Warnsignale zu gebenSh 5Ein mäßig langer Ton oder LäutezeichenAchtungSignal Sh 5 wird gegeben, um Personen zu warnenSh 6Ein rot-weißes Zeichen oder entsprechende Markierung im GleisbereichGrenzzeichenKennzeichnet die Grenze, bis zu der bei zusammenlaufenden Gleisen das Gleis besetzt werden darfSh 7Eine rechteckige schwarze Tafel mit weißem H oder eine rechteckige weiße Tafel mit schwarzem H oder entsprechende Markierung im GleisbereichHaltetafelKennzeichnet die Stelle, an der die Spitze des Zuges halten soll
+### Anlage 4 — (zu den §§ 20, 21, 40, 51) Signale
 
-8. Rangiersignale BezeichnungSignalbildBedeutungErläuterungR 1Ein mäßig langer Ton und senkrechte Bewegungen des Armes, bei Dunkelheit mit einer weißen LaterneWegfahrenRangierbewegung vom Signalgebenden wegR 2Zwei mäßig lange Töne und waagerechte langsame Bewegungen des Armes, bei Dunkelheit mit einer weißen LaterneHerkommenRangierbewegung zum Signalgebenden hinR 3Drei kurze Töne und kreisförmige Bewegungen des Armes, bei Dunkelheit mit einer weißen LaterneRangierhalt
+(Fundstelle des Originaltextes: Anlageband zu BGBl. I 1987, Nr. 58; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-9. Schaltsignale BezeichnungSignalbildBedeutungErläuterungSt 1Eine quadratische blaue Tafel mit einem weißen SSignalkontaktAm Signal St 1 ist ein Signalkontakt zu betätigenSt 2Eine quadratische blaue Tafel mit einem weißen WWeichenkontaktAm Signal St 2 ist die Weichensteuerung zu betätigenSt 3Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem zerlegten weißen UAusschaltenVom Signal St 3 an muß der Fahrstrom ausgeschaltet seinSt 4Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem geschlossenen weißen UEinschalten erlaubtVom Signal St 4 ab darf der Fahrstrom eingeschaltet werdenSt 5Eine quadratische, auf der Spitze stehende blaue Tafel mi schwarzem und weißem Rand und einem waagerechten weißen StreifenStromabnehmer abziehenVom Signal St 5 ab muß der Stromabnehmer abgezogen seinSt 6Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem senkrechten weißen StreifenStromabnehmer anlegenVom Signal St 6 ab darf der Stromabnehmer wieder angelegt seinSt 7Eine quadratische blaue Tafel mit einem weißen TStreckentrennerAm Signal St 7 ist der Fahrstrom kurz abzuschaltenSt 8Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem auf der Spitze stehenden quadratischen weißen Rahmen mit innenliegendem weißen QuadratHalt für Fahrzeuge mit angelegtem StromabnehmerFahrten über Signal St 8 hinaus sind für Fahrzeuge mit angelegtem Stromabnehmer unzulässig
+| Übersicht |  |  |
+| --- | --- | --- |
+| 1. | Hauptsignale | H |
+| 2. | Vorankündigungssignale | V |
+| 3. | Fahrsignale | F |
+| 4. | Abfertigungssignale | A |
+| 5. | Zugsignale | Z |
+| 6. | Geschwindigkeitssignale | G |
+| 7. | Schutzsignale | Sh |
+| 8. | Rangiersignale | R |
+| 9. | Schaltsignale | St |
+| 10. | Weichensignale | W |
+| 11. | Überwachungssignale für Bahnübergänge | Bü |
+| 12. | Sondersignale | So |
 
-10. Weichensignale BezeichnungSignalbildBedeutungErläuterungW 1Ein weiß leuchtender Winkel mit Spitze nach obenWeiche steht für Fahrt geradeaus mit höchstens 15 km/hKraftschlüssige Endlage der beweglichen Weichenteile (Weiche ohne Verschluß)W 2Ein weiß leuchtender Winkel mit Spitze nach rechtsWeiche steht für Fahrt nach rechts mit höchstens 15 km/hW 3Ein weiß leuchtender Winkel mit Spitze nach linksWeiche steht für Fahrt nach links mit höchstens 15 km/hW 11Ein weiß leuchtender Winkel mit Spitze nach oben und Basisbalken untenWeiche steht für Fahrt geradeaus mit zulässiger GeschwindigkeitDie beweglichen Teile der Weiche sind in der jeweiligen Endlage formschlüssig festgelegt (Weiche ist verschlossen)W 12Ein weiß leuchtender Winkel mit Spitze nach rechts und Basisbalken linksWeiche steht für Fahrt nach rechts mit zulässiger GeschwindigkeitW 13Ein weiß leuchtender Winkel mit Spitze nach links und Basisbalken rechtsWeiche steht für Fahrt nach links mit zulässiger GeschwindigkeitW 14Ein weißer Winkel mit Spitze nach unten und Basisbalken oben auf einer quadratischen schwarzen TafelWeiche darf nicht aufgefahren werden
+(Fundstelle: BGBl. I 1987, Nr 58, Anlageband S. 6 - 28)
 
-11. Überwachungssignale für Bahnübergänge BezeichnungSignalbildBedeutungErläuterungBü 0Ein schwarz-weiß schräg gestreiftes, rückstrahlendes MastschildHalt vor dem Bahnübergang; Weiterfahrt nur, wenn es die Verkehrslage erlaubtBü 0 zeigt an, daß die technische Sicherung des Bahnübergangs ausgefallen istBü 1Ein weißes Blinklicht über einem schwarz-weiß schräg gestreiften, rückstrahlenden MastschildDer Bahnübergang darf befahren werdenBü 1 zeigt an, daß die technische Sicherung des Bahnübergangs ordnungsgemäß arbeitetBü 2Eine rechteckige schwarze Tafel mit vier auf den Spitzen übereinander stehenden weißen RautenEin Überwachungssignal ist zu erwarten
+1. Hauptsignale (Fahren auf Zugsicherung)
 
-12. Sondersignale BezeichnungSignalbildBedeutungErläuterungSo 1Eine quadratische weiße Tafel mit zwei schwarzen Punkten untereinanderBeginn einer Strecke mit ZugsicherungÜbergang vom Fahren auf Sicht zum Fahren auf ZugsicherungSo 2Eine quadratische weiße Tafel mit zwei schwarzen Punkten untereinander und einem nach rechts steigenden roten DiagonalstreifenEnde einer Strecke mit ZugsicherungÜbergang vom Fahren auf Zugsicherung zum Fahren auf SichtSo 3Ein schwarz-weißer ErkennungsstreifenStandortkennzeichenGibt den Standort von Hauptsignalen anSo 4Ein gelb-weißes MastschildAuftragsschildGibt den Auftrag, am Signal H 0 unter Beachtung besonderer Anordnungen, die in einer Dienstanweisung festgelegt sind, vorbeizufahrenSo 5Eine quadratische gelbe Tafel mit grünem DiagonalkreuzBegegnungsverbot — Anfang —Bei Begegnungsverbot für bestimmte Fahrzeuge und Richtungen können Zusatzschilder verwendet werdenSo 6Eine quadratische gelbe Tafel mit grünem RandBegegnungsverbot — Ende —
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| H 0 | Ein rotes Licht | Halt |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| H 1 | Ein grünes Licht | Fahrt | Signale H 1 und H 2 können auch in Verbindung mit Geschwindigkeitssignalen G 2 gegeben werden |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| H 2 | Ein grünes über einem gelbem Licht | Fahrt mit Geschwindigkeitsbeschränkung |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+2. Vorankündigungssignale (Fahren auf Zugsicherung)
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| V 0 | Zwei gelbe Lichter nach rechts steigend | Am folgenden Hauptsignal ist Halt zu erwarten |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| V 1 | Zwei grüne Lichter nach rechts steigend | Am folgenden Hauptsignal ist Fahrt zu erwarten |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| V 2 | Ein grünes und ein gelbes Licht von links nach rechts stärker steigend | Am folgenden Hauptsignal ist Fahrt mit Geschwindigkeitsbeschränkung zu erwarten |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+Bei beschränktem Raum können die Lichter senkrecht untereinander angeordnet sein, wenn keine Verwechslungen mit anderen Signalbildern zu befürchten sind.
+
+3. Fahrsignale (Fahren auf Sicht)
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| F 0 | Ein weißer waagerechter Lichtbalken | Halt |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| F 1 | Ein weißer senkrechter Lichtbalken | Fahrt freigegeben nur geradeaus |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| F 2 | Ein weißer schräg nach rechts oben weisender Lichtbalken | Fahrt freigegeben nur nach rechts |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| F 3 | Ein weißer schräg nach links oben weisender Lichtbalken | Fahrt freigegeben nur nach links |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| F 4 | Ein weißer Lichtpunkt | Halt zu erwarten |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| F 5 | Ein weißes Lichtdreieck mit Spitze nach unten | Fahrt freigegeben unter Beachtung der Abbiegeregeln nach § 9 Straßenverkehrs-Ordnung |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+4. Abfertigungssignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| A 1 | ein weiß- oder gelbleuchtendes T | Türen schließen |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| A 2 a | Ein kurzes akustisches oder ein optisches oder ein akustisches und ein optisches Zeichen | Abfahren |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| A 2 b | Ein weiß- oder grünleuchtender Ring |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+5. Zugsignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| Z 1 | An der Spitze eines Zuges drei weiße Lichter | Spitzensignal | Die Stirnleuchte des Spitzensignals kann die Linienbezeichnung enthalten |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Z 2 | Am Zugschluß zwei rote Lichter | Schlußsignal |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Z 3 | Am Zugschluss zwei rote Lichter | Bremssignal |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Z 4 | Gelbe Blinklichter an einer der beiden Längsseiten | Fahrtrichtungssignal |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Z 5 | Gelbe Blinklichter gleichzeitig an beiden Längsseiten | Warnblinksignal | Zeigt an, daß der Zug liegengeblieben ist |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+6. Geschwindigkeitssignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| G 1 a | Eine dreieckige, auf der Spitze stehende gelbe Tafel mit weißem Rand und schwarzer Kennziffer | Ankündigung der Geschwindigkeitsbeschränkung | Geschwindigkeitsbeschränkung ist jede Änderung der zulässigen Geschwindigkeit nach unten |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+|  | Bei beschränktem Raum kann eine Dreieckspitze nach oben zeigen |  |  |
+| G 1 b | Eine gelbleuchtende Kennziffer |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| G 2 a | Eine rechteckige gelbe Tafel mit weißem Rand und schwarzer Kennziffer | Beginn der Geschwindigkeitsbeschränkung |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| G 2 b | eine weißleuchtende Kennziffer |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| G 3 | Eine rechteckige weiße Tafel mit schwarzem E | Ende der Geschwindigkeitsbeschränkung | Geschwindigkeitsbeschränkung ist jede Änderung der zulässigen Geschwindigkeit nach unten |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| G 4 | Eine rechteckige weiße Tafel mit schwarzem Rand und schwarzer Kennziffer | Beginn der Geschwindigkeitsbegrenzung | Zeigt Änderungen der zulässigen Geschwindigkeit nach oben an; kann auch anstelle von Signal G 3 verwendet werden |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+Die Kennziffern der Signale G 1, G 2 und G 4 bedeuten, daß der angegebene Wert in km/h als Geschwindigkeit zugelassen ist; werden einstellige Kennziffern verwendet, gilt deren zehnfacher Wert als zulässige Geschwindigkeit.
+
+7. Schutzsignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| Sh 1 | Eine quadratische gelbe Tafel mit waagerechtem grünen Streifen | Zwangshalt | Kennzeichnet Stellen, an denen bei Fahren auf Sicht an jedem Fall anzuhalten ist |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 2 | Eine rechteckige rote Tafel mit weißem Rand | Schutzhalt | Weiterfahrt ist unzulässig |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 3 a | Mindestens 3 kurze akustische Zeichen schnell hintereinander | Nothalt | Der Zug ist auf kürzestem Weg anzuhalten |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 3 b | Eine weiß-rot-weiße Fahne oder der Arm im Kreis bewegt |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 3 c | Eine Laterne, möglichst rot abgeblendet, oder ein leuchtender Gegenstand im Kreis bewegt |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 3 d | Ein rotes Blinklicht oder mehrere rote Lichter untereinander |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 4 | Eine rechteckige weiße Tafel mit schwarzem L | Läuten | Den örtlichen Gegebenheiten entsprechend sind akustische Warnsignale zu geben |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 5 | Ein mäßig langer Ton oder Läutezeichen | Achtung | Signal Sh 5 wird gegeben, um Personen zu warnen |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 6 | Ein rot-weißes Zeichen oder entsprechende Markierung im Gleisbereich | Grenzzeichen | Kennzeichnet die Grenze, bis zu der bei zusammenlaufenden Gleisen das Gleis besetzt werden darf |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Sh 7 | Eine rechteckige schwarze Tafel mit weißem H oder eine rechteckige weiße Tafel mit schwarzem H oder entsprechende Markierung im Gleisbereich | Haltetafel | Kennzeichnet die Stelle, an der die Spitze des Zuges halten soll |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+8. Rangiersignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| R 1 | Ein mäßig langer Ton und senkrechte Bewegungen des Armes, bei Dunkelheit mit einer weißen Laterne | Wegfahren | Rangierbewegung vom Signalgebenden weg |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| R 2 | Zwei mäßig lange Töne und waagerechte langsame Bewegungen des Armes, bei Dunkelheit mit einer weißen Laterne | Herkommen | Rangierbewegung zum Signalgebenden hin |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| R 3 | Drei kurze Töne und kreisförmige Bewegungen des Armes, bei Dunkelheit mit einer weißen Laterne | Rangierhalt |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+9. Schaltsignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| St 1 | Eine quadratische blaue Tafel mit einem weißen S | Signalkontakt | Am Signal St 1 ist ein Signalkontakt zu betätigen |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 2 | Eine quadratische blaue Tafel mit einem weißen W | Weichenkontakt | Am Signal St 2 ist die Weichensteuerung zu betätigen |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 3 | Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem zerlegten weißen U | Ausschalten | Vom Signal St 3 an muß der Fahrstrom ausgeschaltet sein |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 4 | Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem geschlossenen weißen U | Einschalten erlaubt | Vom Signal St 4 ab darf der Fahrstrom eingeschaltet werden |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 5 | Eine quadratische, auf der Spitze stehende blaue Tafel mi schwarzem und weißem Rand und einem waagerechten weißen Streifen | Stromabnehmer abziehen | Vom Signal St 5 ab muß der Stromabnehmer abgezogen sein |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 6 | Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem senkrechten weißen Streifen | Stromabnehmer anlegen | Vom Signal St 6 ab darf der Stromabnehmer wieder angelegt sein |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 7 | Eine quadratische blaue Tafel mit einem weißen T | Streckentrenner | Am Signal St 7 ist der Fahrstrom kurz abzuschalten |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| St 8 | Eine quadratische, auf der Spitze stehende blaue Tafel mit schwarzem und weißem Rand und einem auf der Spitze stehenden quadratischen weißen Rahmen mit innenliegendem weißen Quadrat | Halt für Fahrzeuge mit angelegtem Stromabnehmer | Fahrten über Signal St 8 hinaus sind für Fahrzeuge mit angelegtem Stromabnehmer unzulässig |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+10. Weichensignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| W 1 | Ein weiß leuchtender Winkel mit Spitze nach oben | Weiche steht für Fahrt geradeaus mit höchstens 15 km/h | Kraftschlüssige Endlage der beweglichen Weichenteile (Weiche ohne Verschluß) |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| W 2 | Ein weiß leuchtender Winkel mit Spitze nach rechts | Weiche steht für Fahrt nach rechts mit höchstens 15 km/h |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| W 3 | Ein weiß leuchtender Winkel mit Spitze nach links | Weiche steht für Fahrt nach links mit höchstens 15 km/h |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| W 11 | Ein weiß leuchtender Winkel mit Spitze nach oben und Basisbalken unten | Weiche steht für Fahrt geradeaus mit zulässiger Geschwindigkeit | Die beweglichen Teile der Weiche sind in der jeweiligen Endlage formschlüssig festgelegt (Weiche ist verschlossen) |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| W 12 | Ein weiß leuchtender Winkel mit Spitze nach rechts und Basisbalken links | Weiche steht für Fahrt nach rechts mit zulässiger Geschwindigkeit |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| W 13 | Ein weiß leuchtender Winkel mit Spitze nach links und Basisbalken rechts | Weiche steht für Fahrt nach links mit zulässiger Geschwindigkeit |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| W 14 | Ein weißer Winkel mit Spitze nach unten und Basisbalken oben auf einer quadratischen schwarzen Tafel | Weiche darf nicht aufgefahren werden |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+11. Überwachungssignale für Bahnübergänge
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| Bü 0 | Ein schwarz-weiß schräg gestreiftes, rückstrahlendes Mastschild | Halt vor dem Bahnübergang; Weiterfahrt nur, wenn es die Verkehrslage erlaubt | Bü 0 zeigt an, daß die technische Sicherung des Bahnübergangs ausgefallen ist |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Bü 1 | Ein weißes Blinklicht über einem schwarz-weiß schräg gestreiften, rückstrahlenden Mastschild | Der Bahnübergang darf befahren werden | Bü 1 zeigt an, daß die technische Sicherung des Bahnübergangs ordnungsgemäß arbeitet |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| Bü 2 | Eine rechteckige schwarze Tafel mit vier auf den Spitzen übereinander stehenden weißen Rauten | Ein Überwachungssignal ist zu erwarten |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+
+12. Sondersignale
+
+| Bezeichnung | Signalbild | Bedeutung | Erläuterung |
+| --- | --- | --- | --- |
+| So 1 | Eine quadratische weiße Tafel mit zwei schwarzen Punkten untereinander | Beginn einer Strecke mit Zugsicherung | Übergang vom Fahren auf Sicht zum Fahren auf Zugsicherung |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| So 2 | Eine quadratische weiße Tafel mit zwei schwarzen Punkten untereinander und einem nach rechts steigenden roten Diagonalstreifen | Ende einer Strecke mit Zugsicherung | Übergang vom Fahren auf Zugsicherung zum Fahren auf Sicht |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| So 3 | Ein schwarz-weißer Erkennungsstreifen | Standortkennzeichen | Gibt den Standort von Hauptsignalen an |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| So 4 | Ein gelb-weißes Mastschild | Auftragsschild | Gibt den Auftrag, am Signal H 0 unter Beachtung besonderer Anordnungen, die in einer Dienstanweisung festgelegt sind, vorbeizufahren |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| So 5 | Eine quadratische gelbe Tafel mit grünem Diagonalkreuz | Begegnungsverbot — Anfang — | Bei Begegnungsverbot für bestimmte Fahrzeuge und Richtungen können Zusatzschilder verwendet werden |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+| So 6 | Eine quadratische gelbe Tafel mit grünem Rand | Begegnungsverbot — Ende — |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |

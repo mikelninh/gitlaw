@@ -2,7 +2,7 @@
 
 **Abkürzung:** EuGHG
 **Ausfertigungsdatum:** 1998-08-06
-**Stand:** Dieses G ist gem. § 2 iVm Bek. v. 19.4.1999 I 728 am 1.5.1999 in Kraft getreten.
+**Hinweis:** Dieses G ist gem. § 2 iVm Bek. v. 19.4.1999 I 728 am 1.5.1999 in Kraft getreten.
 
 ---
 

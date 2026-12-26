@@ -2,7 +2,8 @@
 
 **Abkürzung:** GewAbfV 2017
 **Ausfertigungsdatum:** 2017-04-18
-**Stand:** Zuletzt geändert durch Art. 9 Abs. 3 G v. 30.9.2025 I Nr. 233
+**Stand:** Zuletzt geändert durch Art. 3 Abs. 4 G v. 13.7.2026 I Nr. 207
+**Hinweis:** § 4 Abs. 2 und § 6 Abs. 1 u. 3 bis 6 treten gem. § 15 Abs. 2 dieser V am 1.1.2019 in Kraft; Ersetzt V 2129-27-2-15 v. 19.6.2002 I 1938 (GewAbfV)
 
 ---
 
@@ -13,6 +14,8 @@ Auf Grund
 – des § 8 Absatz 2 Satz 1 Nummer 2 und des § 65 Absatz 2 des Kreislaufwirtschaftsgesetzes vom 24. Februar 2012 (BGBl. I S. 212) nach Anhörung der beteiligten Kreise und unter Wahrung der Rechte des Deutschen Bundestages und
 
 – des § 10 Absatz 1 Nummer 2 und 3 und Absatz 2 Nummer 1 bis 4 sowie des § 16 Satz 1 Nummer 2 des Kreislaufwirtschaftsgesetzes nach Anhörung der beteiligten Kreise
+
+verordnet die Bundesregierung:
 
 ### Inhaltsübersicht
 
@@ -32,7 +35,7 @@ Auf Grund
 
 2. Betreiber von Vorbehandlungs- und Aufbereitungsanlagen.
 
-(3) Auf Abfälle, die einer Verordnung auf Grund der §§ 24 und 25 des Kreislaufwirtschaftsgesetzes oder der §§ 23 und 24 des bis zum 1. Juni 2012 geltenden Kreislaufwirtschafts- und Abfallgesetzes oder dem Verpackungsgesetz unterliegen, findet diese Verordnung nur Anwendung, soweit Erzeuger und Besitzer solcher Abfälle diese nicht entsprechend den Regelungen der jeweiligen Verordnung oder des Verpackungsgesetzes zurückgeben.
+(3) Auf Abfälle, die einer Verordnung auf Grund der §§ 24 und 25 des Kreislaufwirtschaftsgesetzes oder der §§ 23 und 24 des bis zum 1. Juni 2012 geltenden Kreislaufwirtschafts- und Abfallgesetzes oder dem Verpackungsrecht-Durchführungsgesetz unterliegen, findet diese Verordnung nur Anwendung, soweit Erzeuger und Besitzer solcher Abfälle diese nicht entsprechend den Regelungen der jeweiligen Verordnung oder des Verpackungsrecht-Durchführungsgesetzes zurückgeben.
 
 (4) Diese Verordnung gilt nicht für Abfälle, die
 
@@ -44,27 +47,49 @@ Auf Grund
 
 (5) Die Vorgaben der Altholzverordnung vom 15. August 2002 (BGBl. I S. 3302), die zuletzt durch Artikel 6 der Verordnung vom 2. Dezember 2016 (BGBl. I S. 2770) geändert worden ist, in der jeweils geltenden Fassung bleiben unberührt.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 30.9.2025 I Nr. 233 +++)
-
 ### § 2 — Begriffsbestimmungen
 
 Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
 
-1. gewerbliche Siedlungsabfälle: a)Siedlungsabfälle aus anderen Herkunftsbereichen als privaten Haushaltungen, die aufgeführt sind in Kapitel 20 der Anlage der Abfallverzeichnis-Verordnung vom 10. Dezember 2001 (BGBl. I S. 3379), die zuletzt durch Artikel 2 der Verordnung vom 22. Dezember 2016 (BGBl. I S. 3103) geändert worden ist, in der jeweils geltenden Fassung, insbesondere aa)gewerbliche und industrielle Abfälle sowiebb)Abfälle aus privaten und öffentlichen Einrichtungen,die Abfällen aus privaten Haushaltungen auf Grund ihrer Beschaffenheit oder Zusammensetzung ähnlich sind, sowieb)weitere nicht in Kapitel 20 der Anlage der Abfallverzeichnis-Verordnung aufgeführte gewerbliche und industrielle Abfälle, die nach Art, Zusammensetzung, Schadstoffgehalt und Reaktionsverhalten Abfällen aus privaten Haushaltungen vergleichbar sind, Siedlungsabfälle aus anderen Herkunftsbereichen als privaten Haushaltungen, die aufgeführt sind in Kapitel 20 der Anlage der Abfallverzeichnis-Verordnung vom 10. Dezember 2001 (BGBl. I S. 3379), die zuletzt durch Artikel 2 der Verordnung vom 22. Dezember 2016 (BGBl. I S. 3103) geändert worden ist, in der jeweils geltenden Fassung, insbesondere aa)gewerbliche und industrielle Abfälle sowiebb)Abfälle aus privaten und öffentlichen Einrichtungen,die Abfällen aus privaten Haushaltungen auf Grund ihrer Beschaffenheit oder Zusammensetzung ähnlich sind, sowie gewerbliche und industrielle Abfälle sowie Abfälle aus privaten und öffentlichen Einrichtungen, weitere nicht in Kapitel 20 der Anlage der Abfallverzeichnis-Verordnung aufgeführte gewerbliche und industrielle Abfälle, die nach Art, Zusammensetzung, Schadstoffgehalt und Reaktionsverhalten Abfällen aus privaten Haushaltungen vergleichbar sind,
+1. gewerbliche Siedlungsabfälle:
 
-2. Abfälle aus privaten Haushaltungen: Abfälle, die in privaten Haushalten im Rahmen der privaten Lebensführung anfallen, insbesondere in Wohnungen und zugehörigen Grundstücks- oder Gebäudeteilen sowie in anderen vergleichbaren Anfallorten, wie Wohnheimen oder Einrichtungen des betreuten Wohnens,
+a) Siedlungsabfälle aus anderen Herkunftsbereichen als privaten Haushaltungen, die aufgeführt sind in Kapitel 20 der Anlage der Abfallverzeichnis-Verordnung vom 10. Dezember 2001 (BGBl. I S. 3379), die zuletzt durch Artikel 2 der Verordnung vom 22. Dezember 2016 (BGBl. I S. 3103) geändert worden ist, in der jeweils geltenden Fassung, insbesondere
 
-3. Bau- und Abbruchabfälle: bei Bau- und Abbrucharbeiten anfallende mineralische und weitere nicht mineralische Abfälle, die in Kapitel 17 der Anlage der Abfallverzeichnis-Verordnung aufgeführt sind, mit Ausnahme der Abfälle der Abfallgruppe 17 05 der Anlage der Abfallverzeichnis-Verordnung,
+aa) gewerbliche und industrielle Abfälle sowie
 
-4. Vorbehandlungsanlage: Anlage, einschließlich eines verfahrenstechnisch selbstständigen Anlagenteils einer Entsorgungsanlage, in der Abfälle vor der Verwertung vorbehandelt werden, insbesondere durch Sortierung, Zerkleinerung, Siebung, Sichtung, Verdichtung oder Pelletierung,
+bb) Abfälle aus privaten und öffentlichen Einrichtungen,
 
-5. Aufbereitungsanlage: stationäre oder mobile Anlage, in der aus mineralischen Bau- und Abbruchabfällen definierte Gesteinskörnungen hergestellt werden, insbesondere durch Sortierung, Zerkleinerung und Klassierung,
+die Abfällen aus privaten Haushaltungen auf Grund ihrer Beschaffenheit oder Zusammensetzung ähnlich sind, sowie
 
-6. Getrenntsammlungsquote: der Quotient der zur stofflichen Verwertung getrennt gesammelten Masse an gewerblichen Siedlungsabfällen und der Gesamtmasse der bei einem Erzeuger anfallenden gewerblichen Siedlungsabfälle multipliziert mit 100 Prozent,
+b) weitere nicht in Kapitel 20 der Anlage der Abfallverzeichnis-Verordnung aufgeführte gewerbliche und industrielle Abfälle, die nach Art, Zusammensetzung, Schadstoffgehalt und Reaktionsverhalten Abfällen aus privaten Haushaltungen vergleichbar sind,
 
-7. Sortierquote: der Quotient der durch die Sortierung von Gemischen nach § 4 Absatz 1 Satz 1 und § 9 Absatz 1 Satz 1 Nummer 1 sowie von gemischten Bau- und Abbruchabfällen nach § 9 Absatz 3 Satz 1 für eine Verwertung ausgebrachten Masse an Abfällen und der Gesamtmasse der einer Vorbehandlungsanlage zugeführten oben genannten Gemische multipliziert mit 100 Prozent; bei hintereinandergeschaltet betriebenen Anlagen ist die für die Verwertung ausgebrachte Masse an Abfällen die Summe der in allen Anlagen zur Verwertung aussortierten Massen an Abfällen und ist die Gesamtmasse der einer Vorbehandlungsanlage zugeführten Gemische die Masse der der ersten Vorbehandlungsanlage zugeführten Gemische,
+2. Abfälle aus privaten Haushaltungen:
 
-8. Recyclingquote: der Quotient der dem Recycling zugeführten Masse an Abfällen und der Gesamtmasse der durch die Sortierung für eine Verwertung ausgebrachten Abfälle multipliziert mit 100 Prozent; bei hintereinandergeschaltet betriebenen Anlagen ist die dem Recycling zugeführte Masse an Abfällen die Summe der aus allen Anlagen dem Recycling zugeführten Massen an Abfällen und ist die Gesamtmasse der durch die Sortierung für eine Verwertung ausgebrachten Abfälle die Summe der in allen Anlagen zur Verwertung aussortierten Massen an Abfällen.
+Abfälle, die in privaten Haushalten im Rahmen der privaten Lebensführung anfallen, insbesondere in Wohnungen und zugehörigen Grundstücks- oder Gebäudeteilen sowie in anderen vergleichbaren Anfallorten, wie Wohnheimen oder Einrichtungen des betreuten Wohnens,
+
+3. Bau- und Abbruchabfälle:
+
+bei Bau- und Abbrucharbeiten anfallende mineralische und weitere nicht mineralische Abfälle, die in Kapitel 17 der Anlage der Abfallverzeichnis-Verordnung aufgeführt sind, mit Ausnahme der Abfälle der Abfallgruppe 17 05 der Anlage der Abfallverzeichnis-Verordnung,
+
+4. Vorbehandlungsanlage:
+
+Anlage, einschließlich eines verfahrenstechnisch selbstständigen Anlagenteils einer Entsorgungsanlage, in der Abfälle vor der Verwertung vorbehandelt werden, insbesondere durch Sortierung, Zerkleinerung, Siebung, Sichtung, Verdichtung oder Pelletierung,
+
+5. Aufbereitungsanlage:
+
+stationäre oder mobile Anlage, in der aus mineralischen Bau- und Abbruchabfällen definierte Gesteinskörnungen hergestellt werden, insbesondere durch Sortierung, Zerkleinerung und Klassierung,
+
+6. Getrenntsammlungsquote:
+
+der Quotient der zur stofflichen Verwertung getrennt gesammelten Masse an gewerblichen Siedlungsabfällen und der Gesamtmasse der bei einem Erzeuger anfallenden gewerblichen Siedlungsabfälle multipliziert mit 100 Prozent,
+
+7. Sortierquote:
+
+der Quotient der durch die Sortierung von Gemischen nach § 4 Absatz 1 Satz 1 und § 9 Absatz 1 Satz 1 Nummer 1 sowie von gemischten Bau- und Abbruchabfällen nach § 9 Absatz 3 Satz 1 für eine Verwertung ausgebrachten Masse an Abfällen und der Gesamtmasse der einer Vorbehandlungsanlage zugeführten oben genannten Gemische multipliziert mit 100 Prozent; bei hintereinandergeschaltet betriebenen Anlagen ist die für die Verwertung ausgebrachte Masse an Abfällen die Summe der in allen Anlagen zur Verwertung aussortierten Massen an Abfällen und ist die Gesamtmasse der einer Vorbehandlungsanlage zugeführten Gemische die Masse der der ersten Vorbehandlungsanlage zugeführten Gemische,
+
+8. Recyclingquote:
+
+der Quotient der dem Recycling zugeführten Masse an Abfällen und der Gesamtmasse der durch die Sortierung für eine Verwertung ausgebrachten Abfälle multipliziert mit 100 Prozent; bei hintereinandergeschaltet betriebenen Anlagen ist die dem Recycling zugeführte Masse an Abfällen die Summe der aus allen Anlagen dem Recycling zugeführten Massen an Abfällen und ist die Gesamtmasse der durch die Sortierung für eine Verwertung ausgebrachten Abfälle die Summe der in allen Anlagen zur Verwertung aussortierten Massen an Abfällen.
 
 ## Abschnitt 2: Gewerbliche Siedlungsabfälle
 
@@ -88,6 +113,8 @@ Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
 
 8. weitere Abfallfraktionen, die in den in § 2 Nummer 1 Buchstabe b genannten Abfällen enthalten sind.
 
+Erzeuger und Besitzer von gewerblichen Siedlungsabfällen nach Satz 1 können eine weitergehende getrennte Sammlung innerhalb der in Satz 1 genannten Abfallfraktionen vornehmen. Das Vermischungsverbot für gefährliche Abfälle des § 9a des Kreislaufwirtschaftsgesetzes auch in Verbindung mit § 15 Absatz 3 Satz 2 des Kreislaufwirtschaftsgesetzes bleibt unberührt.
+
 (2) Die Pflichten nach Absatz 1 Satz 1 entfallen, soweit die getrennte Sammlung der jeweiligen Abfallfraktion technisch nicht möglich oder wirtschaftlich nicht zumutbar ist. Technisch nicht möglich ist die getrennte Sammlung insbesondere dann, wenn für eine Aufstellung der Abfallbehälter für die getrennte Sammlung nicht genug Platz zur Verfügung steht oder die Abfallbehälter an öffentlich zugänglichen Anfallstellen von einer Vielzahl von Erzeugern befüllt werden und die getrennte Sammlung aus diesem Grund durch den Besitzer nicht gewährleistet werden kann. Die getrennte Sammlung ist dann wirtschaftlich nicht zumutbar, wenn die Kosten für die getrennte Sammlung, insbesondere auf Grund einer sehr geringen Menge der jeweiligen Abfallfraktion, außer Verhältnis zu den Kosten für eine gemischte Sammlung und eine anschließende Vorbehandlung stehen.
 
 (3) Erzeuger und Besitzer haben die Erfüllung der Pflichten nach Absatz 1 Satz 1 oder, im Fall der Abweichung von diesen Pflichten, das Vorliegen der Voraussetzungen nach Absatz 2 zu dokumentieren. Die Dokumentation ist wie folgt vorzunehmen:
@@ -97,6 +124,8 @@ Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
 2. für die Zuführung der getrennt gesammelten Abfälle zur Verwertung durch eine Erklärung desjenigen, der die Abfälle übernimmt, wobei die Erklärung dessen Namen und Anschrift sowie die Masse, die Verwertungsart und den beabsichtigten Verbleib des Abfalls zu enthalten hat, und
 
 3. für das Abweichen von der Pflicht zur getrennten Sammlung durch eine Darlegung der technischen Unmöglichkeit oder der wirtschaftlichen Unzumutbarkeit.
+
+Die Dokumentation ist auf Verlangen der zuständigen Behörde vorzulegen; die Vorlage hat auf Verlangen der zuständigen Behörde elektronisch zu erfolgen.
 
 ### § 4 — Vorbehandlung von gewerblichen Siedlungsabfällen
 
@@ -160,6 +189,8 @@ Erzeuger und Besitzer von gewerblichen Siedlungsabfällen können diese gemeinsa
 
 4. den Zeitbedarf, der für die Umsetzung erforderlich ist.
 
+Bei hintereinandergeschaltet betriebenen Anlagen unterschiedlicher Betreiber nach Absatz 1 Satz 2 und 3 hat der Betreiber der ersten Anlage die Pflichten nach den Sätzen 1 bis 3 zu erfüllen. Hierzu teilen ihm die Betreiber der nachgeschalteten Anlagen monatlich die zur Verwertung ausgebrachten Massen an Abfällen mit. Der Betreiber der ersten Anlage teilt den Betreibern der nachgeschalteten Anlagen monatlich die von ihm ermittelte monatliche Sortierquote und jährlich die jährliche Sortierquote mit.
+
 (5) Betreiber von Vorbehandlungsanlagen haben spätestens ab dem 1. Januar 2019 eine Recyclingquote von mindestens 30 Masseprozent zu erfüllen. Die Bundesregierung überprüft bis zum 31. Dezember 2020 auf der Grundlage der abfallwirtschaftlichen Entwicklung und den bis dahin gesammelten Erfahrungen zur Vorbehandlung und zum Recycling, ob und inwieweit die Quote nach Satz 1 anzupassen ist.
 
 (6) Betreiber von Vorbehandlungsanlagen haben die Recyclingquote für jedes Kalenderjahr festzustellen, unverzüglich nach Feststellung zu dokumentieren und die Dokumentation bis zum 31. März des Folgejahres der zuständigen Behörde vorzulegen. Wird die Recyclingquote unterschritten, haben sie im Rahmen der Vorlage nach Satz 1 zudem die Ursachen hierfür der zuständigen Behörde mitzuteilen. Bei hintereinandergeschaltet betriebenen Anlagen unterschiedlicher Betreiber nach Absatz 1 Satz 2 und 3 hat der Betreiber der ersten Anlage die Pflichten nach den Sätzen 1 und 2 zu erfüllen. Hierzu teilen ihm die Betreiber der nachgeschalteten Anlagen jährlich bis zum 1. März des Folgejahres die dem Recycling zugeführten Massen an Abfällen mit. Der Betreiber der ersten Anlage teilt den Betreibern der nachgeschalteten Anlagen jährlich bis zum 31. März des Folgejahres die Recyclingquote mit.
@@ -202,6 +233,8 @@ Erzeuger und Besitzer von gewerblichen Siedlungsabfällen können diese gemeinsa
 
 10. Fliesen und Keramik (Abfallschlüssel 17 01 03).
 
+Erzeuger und Besitzer von Bau- und Abbruchabfällen können eine getrennte Sammlung weiterer Abfallfraktionen und eine weitergehende getrennte Sammlung innerhalb der in Satz 1 genannten Abfallfraktionen vornehmen. Das Vermischungsverbot für gefährliche Abfälle des § 9a des Kreislaufwirtschaftsgesetzes auch in Verbindung mit § 15 Absatz 3 Satz 2 des Kreislaufwirtschaftsgesetzes bleibt unberührt.
+
 (1a) Soweit beim Rückbau, bei der Sanierung oder bei der Reparatur technischer Bauwerke Stoffe nach § 2 Nummer 18 bis 29 und 32 der Ersatzbaustoffverordnung vom 9. Juli 2021 (BGBl. I S. 2598) als Abfälle anfallen, gilt für die Getrenntsammlung, die Vorbereitung zur Wiederverwendung und das Recycling dieser Abfälle ausschließlich § 24 der Ersatzbaustoffverordnung.
 
 (2) Die Pflichten nach Absatz 1 Satz 1 entfallen, soweit die getrennte Sammlung der jeweiligen Abfallfraktion technisch nicht möglich oder wirtschaftlich nicht zumutbar ist. Technisch nicht möglich ist die getrennte Sammlung insbesondere dann, wenn für eine Aufstellung der Abfallbehälter für die getrennte Sammlung nicht genug Platz zur Verfügung steht. Die getrennte Sammlung der in Absatz 1 Satz 1 Nummer 8, 9 und 10 genannten mineralischen Abfälle ist insbesondere auch dann technisch nicht möglich, wenn sie aus rückbaustatischen oder rückbautechnischen Gründen ausscheidet. Die getrennte Sammlung ist dann wirtschaftlich nicht zumutbar, wenn die Kosten für die getrennte Sammlung, insbesondere auf Grund einer hohen Verschmutzung oder einer sehr geringen Menge der jeweiligen Abfallfraktion, außer Verhältnis zu den Kosten für eine gemischte Sammlung und eine anschließende Vorbehandlung oder Aufbereitung stehen. Kosten, die durch nicht durchgeführte aber technisch mögliche und wirtschaftlich zumutbare Maßnahmen des selektiven Abbruchs und Rückbaus hätten vermieden werden können, sind bei der Prüfung der wirtschaftlichen Zumutbarkeit von den Kosten für die getrennte Sammlung abzuziehen.
@@ -214,6 +247,8 @@ Erzeuger und Besitzer von gewerblichen Siedlungsabfällen können diese gemeinsa
 
 3. für das Abweichen von der Pflicht zur getrennten Sammlung durch eine Darlegung der technischen Unmöglichkeit oder der wirtschaftlichen Unzumutbarkeit.
 
+Die Dokumentation ist auf Verlangen der zuständigen Behörde vorzulegen; die Vorlage hat auf Verlangen der zuständigen Behörde elektronisch zu erfolgen. Die Pflichten nach den Sätzen 1 bis 3 gelten nicht für Bau- und Abbruchmaßnahmen, bei denen das Volumen der insgesamt anfallenden Abfälle 10 Kubikmeter nicht überschreitet.
+
 ### § 9 — Vorbehandlung und Aufbereitung von bestimmten Bau- und Abbruchabfällen
 
 (1) Entfallen die Pflichten nach § 8 Absatz 1 unter den Voraussetzungen des § 8 Absatz 2 sind Erzeuger und Besitzer der nicht getrennt gehaltenen Abfälle verpflichtet,
@@ -221,6 +256,8 @@ Erzeuger und Besitzer von gewerblichen Siedlungsabfällen können diese gemeinsa
 1. Gemische, die überwiegend Kunststoffe, Metalle, einschließlich Legierungen, oder Holz enthalten, unverzüglich einer Vorbehandlungsanlage zuzuführen und
 
 2. Gemische, die überwiegend Beton, Ziegel, Fliesen oder Keramik enthalten, unverzüglich einer Aufbereitungsanlage zuzuführen.
+
+In den Gemischen nach Satz 1 dürfen Glas, Dämmmaterial, Bitumengemische und Baustoffe auf Gipsbasis nur enthalten sein, soweit sie die Vorbehandlung oder Aufbereitung nicht beeinträchtigen oder verhindern. In den Gemischen nach Satz 1 Nummer 1 dürfen zudem Beton, Ziegel, Fliesen und Keramik nur enthalten sein, soweit sie die Vorbehandlung nicht beeinträchtigen oder verhindern.
 
 (2) Erzeuger und Besitzer von Gemischen nach Absatz 1 Satz 1 Nummer 2 haben sich bei der erstmaligen Übergabe von dem Betreiber der Aufbereitungsanlage in Textform bestätigen zu lassen, dass in der Aufbereitungsanlage definierte Gesteinskörnungen hergestellt werden. Beauftragt ein Erzeuger oder Besitzer einen Beförderer mit der Anlieferung dieser Gemische, so ist dieser verpflichtet, die Bestätigung einzuholen. Der Beförderer teilt dem Erzeuger oder Besitzer unverzüglich nach dem Erhalt der Bestätigung mit, ob in der Anlage definierte Gesteinskörnungen hergestellt werden. Für Erzeuger und Besitzer von Gemischen nach Absatz 1 Satz 1 Nummer 1 gilt § 4 Absatz 2 entsprechend.
 
@@ -358,7 +395,9 @@ Abweichend von § 4 Absatz 3 Satz 3 ist für das Entfallen der Pflicht nach § 4
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 6 Absatz 1 Satz 1)
+### Anlage — (zu § 6 Absatz 1 Satz 1) Technische Mindestanforderungen für Vorbehandlungsanlagen
+
+(Fundstelle: BGBl. I 2017, 904)
 
 Vorbehandlungsanlagen für die Behandlung von Gemischen gemäß § 4 Absatz 1 Satz 1 und § 9 Absatz 1 Satz 1 Nummer 1 und gemischten Bau- und Abbruchabfällen nach § 9 Absatz 3 Satz 1 müssen über die folgenden Anlagenkomponenten verfügen sowie die in den Nummern 4 und 5 genannten Stoffausbringungen erfüllen:
 

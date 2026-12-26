@@ -1,9 +1,8 @@
-# Gesetz über die Zahlung des Arbeitsentgelts an Feiertagen und im
-Krankheitsfall
+# Gesetz über die Zahlung des Arbeitsentgelts an Feiertagen und im Krankheitsfall
 
 **Abkürzung:** EntgFG
 **Ausfertigungsdatum:** 1994-05-26
-**Stand:** Zuletzt geändert durch Art. 9 G v. 22.11.2019 I 1746
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 7 G v. 12.5.2026 I Nr. 143
 
 ---
 
@@ -35,9 +34,9 @@ Krankheitsfall
 
 ### § 3a — Anspruch auf Entgeltfortzahlung bei Spende von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen
 
-(1) Ist ein Arbeitnehmer durch Arbeitsunfähigkeit infolge der Spende von Organen oder Geweben, die nach den §§ 8 und 8a des Transplantationsgesetzes erfolgt, oder einer Blutspende zur Separation von Blutstammzellen oder anderen Blutbestandteilen im Sinne von § 9 des Transfusionsgesetzes an seiner Arbeitsleistung verhindert, hat er Anspruch auf Entgeltfortzahlung durch den Arbeitgeber für die Zeit der Arbeitsunfähigkeit bis zur Dauer von sechs Wochen. § 3 Absatz 1 Satz 2 gilt entsprechend.
+(1) Ist ein Arbeitnehmer durch Arbeitsunfähigkeit infolge der Spende von Organen oder Geweben, die nach den §§ 8 und 8b des Transplantationsgesetzes erfolgt, oder einer Blutspende zur Separation von Blutstammzellen oder anderen Blutbestandteilen im Sinne von § 9 des Transfusionsgesetzes an seiner Arbeitsleistung verhindert, hat er Anspruch auf Entgeltfortzahlung durch den Arbeitgeber für die Zeit der Arbeitsunfähigkeit bis zur Dauer von sechs Wochen. § 3 Absatz 1 Satz 2 gilt entsprechend.
 
-(2) Dem Arbeitgeber sind von der gesetzlichen Krankenkasse des Empfängers von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen das an den Arbeitnehmer nach Absatz 1 fortgezahlte Arbeitsentgelt sowie die hierauf entfallenden vom Arbeitgeber zu tragenden Beiträge zur Sozialversicherung und zur betrieblichen Alters- und Hinterbliebenenversorgung auf Antrag zu erstatten. Ist der Empfänger von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen gemäß § 193 Absatz 3 des Versicherungsvertragsgesetzes bei einem privaten Krankenversicherungsunternehmen versichert, erstattet dieses dem Arbeitgeber auf Antrag die Kosten nach Satz 1 in Höhe des tariflichen Erstattungssatzes. Ist der Empfänger von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen bei einem Beihilfeträger des Bundes beihilfeberechtigt oder berücksichtigungsfähiger Angehöriger, erstattet der zuständige Beihilfeträger dem Arbeitgeber auf Antrag die Kosten nach Satz 1 zum jeweiligen Bemessungssatz des Empfängers von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen; dies gilt entsprechend für sonstige öffentlich-rechtliche Träger von Kosten in Krankheitsfällen auf Bundesebene. Unterliegt der Empfänger von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen der Heilfürsorge im Bereich des Bundes oder der truppenärztlichen Versorgung, erstatten die zuständigen Träger auf Antrag die Kosten nach Satz 1. Mehrere Erstattungspflichtige haben die Kosten nach Satz 1 anteilig zu tragen. Der Arbeitnehmer hat dem Arbeitgeber unverzüglich die zur Geltendmachung des Erstattungsanspruches erforderlichen Angaben zu machen.
+(2) Dem Arbeitgeber sind von der gesetzlichen Krankenkasse des Empfängers von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen das an den Arbeitnehmer nach Absatz 1 fortgezahlte Arbeitsentgelt sowie die hierauf entfallenden vom Arbeitgeber zu tragenden Beiträge zur Sozialversicherung und zur betrieblichen Alters- und Hinterbliebenenversorgung auf Antrag zu erstatten. Im Rahmen von Überkreuzlebendnierenspenden und nicht gerichteten anonymen Nierenspenden ist die Krankenkasse des Spenders der Niere befugt, dem Arbeitgeber des Spenders der Niere die nach Satz 1 erstattungspflichtige Krankenkasse zu benennen. Ist der Empfänger von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen gemäß § 193 Absatz 3 des Versicherungsvertragsgesetzes bei einem privaten Krankenversicherungsunternehmen versichert, erstattet dieses dem Arbeitgeber auf Antrag die Kosten nach Satz 1 in Höhe des tariflichen Erstattungssatzes. Ist der Empfänger von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen bei einem Beihilfeträger des Bundes beihilfeberechtigt oder berücksichtigungsfähiger Angehöriger, erstattet der zuständige Beihilfeträger dem Arbeitgeber auf Antrag die Kosten nach Satz 1 zum jeweiligen Bemessungssatz des Empfängers von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen; dies gilt entsprechend für sonstige öffentlich-rechtliche Träger von Kosten in Krankheitsfällen auf Bundesebene. Unterliegt der Empfänger von Organen, Geweben oder Blut zur Separation von Blutstammzellen oder anderen Blutbestandteilen der Heilfürsorge im Bereich des Bundes oder der truppenärztlichen Versorgung, erstatten die zuständigen Träger auf Antrag die Kosten nach Satz 1. Mehrere Erstattungspflichtige haben die Kosten nach Satz 1 anteilig zu tragen. Der Arbeitnehmer hat dem Arbeitgeber unverzüglich die zur Geltendmachung des Erstattungsanspruches erforderlichen Angaben zu machen.
 
 ### § 4 — Höhe des fortzuzahlenden Arbeitsentgelts
 
@@ -101,14 +100,17 @@ a) eine Bescheinigung über die Bewilligung der Maßnahme durch einen Sozialleis
 
 b) eine ärztliche Bescheinigung über die Erforderlichkeit der Maßnahme im Sinne des Absatzes 1 Satz 2
 
-### § 10 — Wirtschaftliche Sicherung für den Krankheitsfall
-im Bereich der Heimarbeit
+unverzüglich vorzulegen.
+
+### § 10 — Wirtschaftliche Sicherung für den Krankheitsfall im Bereich der Heimarbeit
 
 (1) In Heimarbeit Beschäftigte (§ 1 Abs. 1 des Heimarbeitsgesetzes) und ihnen nach § 1 Abs. 2 Buchstabe a bis c des Heimarbeitsgesetzes Gleichgestellte haben gegen ihren Auftraggeber oder, falls sie von einem Zwischenmeister beschäftigt werden, gegen diesen Anspruch auf Zahlung eines Zuschlags zum Arbeitsentgelt. Der Zuschlag beträgt
 
 1. für Heimarbeiter, für Hausgewerbetreibende ohne fremde Hilfskräfte und die nach § 1 Abs. 2 Buchstabe a des Heimarbeitsgesetzes Gleichgestellten 3,4 vom Hundert,
 
 2. für Hausgewerbetreibende mit nicht mehr als zwei fremden Hilfskräften und die nach § 1 Abs. 2 Buchstabe b und c des Heimarbeitsgesetzes Gleichgestellten 6,4 vom Hundert
+
+des Arbeitsentgelts vor Abzug der Steuern, des Beitrags zur Bundesagentur für Arbeit und der Sozialversicherungsbeiträge ohne Unkostenzuschlag und ohne die für den Lohnausfall an gesetzlichen Feiertagen, den Urlaub und den Arbeitsausfall infolge Krankheit zu leistenden Zahlungen. Der Zuschlag für die unter Nummer 2 aufgeführten Personen dient zugleich zur Sicherung der Ansprüche der von ihnen Beschäftigten.
 
 (2) Zwischenmeister, die den in Heimarbeit Beschäftigten nach § 1 Abs. 2 Buchstabe d des Heimarbeitsgesetzes gleichgestellt sind, haben gegen ihren Auftraggeber Anspruch auf Vergütung der von ihnen nach Absatz 1 nachweislich zu zahlenden Zuschläge.
 

@@ -2,11 +2,158 @@
 
 **Abkürzung:** EnergieStG
 **Ausfertigungsdatum:** 2006-07-15
-**Stand:** Zuletzt geändert durch Art. 6 G v. 22.12.2025 I Nr. 341
+**Stand:** Zuletzt geändert durch Art. 11 G v. 25.9.2026 I Nr. 275
+**Hinweis:** § 66 ist gem. Art. 3 Abs. 2 G v. 15.7.2006 I 1534 am 20.7.2006 in Kraft getreten; § 3a ist gem. Art. 3 Abs. 4 Satz 1 G v. 15.7.2006 I 1534 iVm Bek. v. 7.4.2008 I 660 am 1.4.2008 in Kraft getreten; § 58 ist gem. Art. 3 Abs. 3 Satz 1 G v. 15.7.2006 I 1534 iVm Bek. v. 8.5.2008 I 838, diese ersetzt durch Bek. v. 12.6.2008 I 1007, nach Maßgabe der Bek. v. 12.6.2008 I 1007 am 1.8.2006 in Kraft getreten
 
 ---
 
 ### Inhaltsübersicht
+
+Kapitel 1
+
+Allgemeine Bestimmungen
+
+| § 1 | Steuergebiet, Energieerzeugnisse |
+| --- | --- |
+| § 1a | Sonstige Begriffsbestimmungen |
+| § 2 | Steuertarif |
+| § 3 | Begünstigte Anlagen, Ortsfestigkeit und Nutzungsgrad |
+| § 3a | Sonstige begünstigte Anlagen |
+| § 3b | Staatliche Beihilfen |
+
+Kapitel 2
+
+Bestimmungen für Energieerzeugnisse außer Kohle und Erdgas
+
+Abschnitt 1 Steueraussetzung
+
+| § 4 | Anwendungsbereich |
+| --- | --- |
+| § 5 | Steueraussetzungsverfahren |
+| § 6 | Herstellungsbetriebe für Energieerzeugnisse |
+| § 7 | Lager für Energieerzeugnisse |
+| § 8 | Entstehung der Steuer bei Entnahme in den steuerrechtlich freien Verkehr |
+| § 9 | Herstellung außerhalb eines Herstellungsbetriebes |
+| § 9a | Registrierte Empfänger |
+| § 9b | Registrierte Versender |
+| § 9c | Begünstigte |
+| § 9d | Beförderungen (Allgemeines) |
+| § 10 | Beförderungen im Steuergebiet |
+| § 11 | Beförderungen aus anderen und in andere Mitgliedstaaten |
+| § 12 | Weitergabe von Energieerzeugnissen durch Begünstigte |
+| § 13 | Ausfuhr |
+| § 14 | Unregelmäßigkeiten während der Beförderung |
+
+Abschnitt 2 Verbringen von Energieerzeugnissen des steuerrechtlich freien Verkehrs aus anderen, in andere oder über andere Mitgliedstaaten
+
+| § 15 | Lieferung zu gewerblichen Zwecken |
+| --- | --- |
+| § 15a | Zertifizierte Empfänger |
+| § 15b | Zertifizierte Versender |
+| § 15c | Beförderungen |
+| § 16 | Verbringen zu privaten Zwecken |
+| § 17 | Entnahme aus Hauptbehältern |
+| § 18 | Versandhandel |
+| § 18a | Unregelmäßigkeiten während der Beförderung im steuerrechtlich freien Verkehr |
+| § 18b | Steuerentstehung, Steuerschuldner |
+| § 18c | Steueranmeldung, Fälligkeit |
+
+Abschnitt 2a Einfuhr oder unrechtmäßiger Eingang von Energieerzeugnissen aus Drittländern oder Drittgebieten
+
+| § 19 | (weggefallen) |
+| --- | --- |
+| § 19a | (weggefallen) |
+| § 19b | Steuerentstehung, Steuerschuldner bei der Einfuhr |
+
+Abschnitt 3 Steuerrechtlich freier Verkehr in sonstigen Fällen
+
+| § 20 | Differenzversteuerung |
+| --- | --- |
+| § 21 | Entstehung der Steuer für gekennzeichnete Energieerzeugnisse |
+| § 22 | Entstehung der Steuer für Energieerzeugnisse im Sinn des § 4, Auffangtatbestand |
+| § 23 | Entstehung der Steuer für sonstige Energieerzeugnisse |
+
+Abschnitt 4 Steuerbefreiungen
+
+| § 24 | Begriffsbestimmungen, Erlaubnis |
+| --- | --- |
+| § 25 | Steuerbefreiung für Verwendungen zu anderen Zwecken |
+| § 26 | Steuerbefreiung für den Eigenverbrauch |
+| § 27 | Steuerbefreiung, Schiff- und Luftfahrt |
+| § 28 | Steuerbefreiung für gasförmige Energieerzeugnisse |
+| § 29 | (weggefallen) |
+| § 30 | Zweckwidrigkeit |
+
+Kapitel 3
+
+Bestimmungen für Kohle
+
+| § 31 | Begriffsbestimmungen, Anmeldung, Erlaubnis |
+| --- | --- |
+| § 32 | Entstehung der Steuer |
+| § 33 | Steueranmeldung, Fälligkeit |
+| § 34 | Verbringen in das Steuergebiet |
+| § 35 | Einfuhr |
+| § 36 | Steuerentstehung, Auffangtatbestand |
+| § 37 | Steuerbefreiung, Erlaubnis, Zweckwidrigkeit |
+
+Kapitel 4
+
+Bestimmungen für Erdgas
+
+| § 38 | Entstehung der Steuer |
+| --- | --- |
+| § 39 | Steueranmeldung, Fälligkeit |
+| § 40 | Nicht leitungsgebundenes Verbringen |
+| § 41 | Nicht leitungsgebundene Einfuhr |
+| § 42 | Differenzversteuerung |
+| § 43 | Steuerentstehung, Auffangtatbestand |
+| § 44 | Steuerbefreiung, Erlaubnis, Zweckwidrigkeit |
+| § 44a | Datenübermittlung |
+
+Kapitel 5
+
+Steuerentlastung
+
+| § 45 | Begriffsbestimmung |
+| --- | --- |
+| § 46 | Steuerentlastung beim Verbringen aus dem Steuergebiet |
+| § 47 | Steuerentlastung bei Aufnahme in Betriebe und bei steuerfreien Zwecken |
+| § 47a | Steuerentlastung für den Eigenverbrauch |
+| § 48 | Steuerentlastung bei Vermischungen von gekennzeichnetem mit anderem Gasöl |
+| § 49 | Steuerentlastung für zum Verheizen verwendete Energieerzeugnisse |
+| § 50 | (weggefallen) |
+| § 51 | Steuerentlastung für bestimmte Prozesse und Verfahren |
+| § 52 | Steuerentlastung für die Schiff- und Luftfahrt |
+| § 53 | Steuerentlastung für die Stromerzeugung |
+| § 53a | Steuerentlastung für die gekoppelte Erzeugung von Kraft und Wärme |
+| § 53b | (weggefallen) |
+| § 54 | Steuerentlastung für Unternehmen |
+| § 55 | (weggefallen) |
+| § 56 | Steuerentlastung für den Öffentlichen Personennahverkehr |
+| § 57 | Steuerentlastung für Betriebe der Land- und Forstwirtschaft |
+| § 58 | Steuerentlastung für ausländische Streitkräfte und Hauptquartiere (NATO) |
+| § 58a | Steuerentlastung im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik (GSVP) |
+| § 59 | Steuervergütung für Diplomatenbenzin und -dieselkraftstoff |
+| § 60 | Steuerentlastung bei Zahlungsausfall |
+
+Kapitel 6
+
+Schlussbestimmungen
+
+| § 61 | Steueraufsicht |
+| --- | --- |
+| § 62 | Steuerliche Betriebsleiter, Steuerhilfspersonen |
+| § 63 | Geschäftsstatistik |
+| § 64 | Bußgeldvorschriften |
+| § 65 | Sicherstellung |
+| § 66 | Ermächtigungen |
+| § 66a | (weggefallen) |
+| § 66b | (weggefallen) |
+| § 66c | Bußgeldvorschriften |
+| § 67 | Übergangsvorschriften |
+| § 68 | Zeitlich begrenzte Fassungen einzelner Gesetzesvorschriften |
+| Anlage | (weggefallen) |
 
 ## Kapitel 1: Allgemeine Bestimmungen
 
@@ -26,13 +173,23 @@
 
 5. Waren der Positionen 3403, 3811 und 3817 der Kombinierten Nomenklatur,
 
-6. Waren der Unterpositionen a)3824 99 86, 3824 99 93,b)3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse),c)3826 00 10 und 3826 00 90der Kombinierten Nomenklatur, die dazu bestimmt sind, als Kraft- oder Heizstoff verwendet zu werden. 3824 99 86, 3824 99 93, 3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3826 00 10 und 3826 00 90
+6. Waren der Unterpositionen
+
+a) 3824 99 86, 3824 99 93,
+
+b) 3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse),
+
+c) 3826 00 10 und 3826 00 90
+
+der Kombinierten Nomenklatur, die dazu bestimmt sind, als Kraft- oder Heizstoff verwendet zu werden.
 
 (3) Als Energieerzeugnisse im Sinne dieses Gesetzes gelten mit Ausnahme von Torf und Waren der Positionen 4401 und 4402 der Kombinierten Nomenklatur auch:
 
 1. andere als die in Absatz 2 genannten Waren, die zur Verwendung als Kraftstoff oder als Zusatz oder Verlängerungsmittel von Kraftstoffen bestimmt sind oder als solche zum Verkauf angeboten oder verwendet werden,
 
 2. andere als die in Absatz 2 genannten Waren, ganz oder teilweise aus Kohlenwasserstoffen, die zur Verwendung als Heizstoff bestimmt sind oder als solche zum Verkauf angeboten oder verwendet werden.
+
+Satz 1 gilt nicht für Waren, die sich in einem Steueraussetzungsverfahren nach den Vorschriften des Alkoholsteuergesetzes befinden.
 
 (4) bis (11) (weggefallen)
 
@@ -62,7 +219,21 @@ Im Sinn dieses Gesetzes ist oder sind:
 
 9. Ort der Einfuhr: der Ort, an dem die Energieerzeugnisse nach Artikel 201 des Unionszollkodex in den zollrechtlich freien Verkehr überführt werden; beim Eingang aus Gebieten des Artikels 4 Absatz 2 der Systemrichtlinie der Ort, an dem die Energieerzeugnisse in sinngemäßer Anwendung von Artikel 139 des Unionszollkodex zu gestellen sind;
 
-10. steuerrechtlich freier Verkehr: Verkehr, der Energieerzeugnisse erfasst, die a)sich in keinem der folgenden Verfahren befinden: aa)in dem Verfahren der Steueraussetzung (§ 5),bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex undb)nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegen; sich in keinem der folgenden Verfahren befinden: aa)in dem Verfahren der Steueraussetzung (§ 5),bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und in dem Verfahren der Steueraussetzung (§ 5), in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex, in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex, in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex, in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegen;
+10. steuerrechtlich freier Verkehr: Verkehr, der Energieerzeugnisse erfasst, die
+
+a) sich in keinem der folgenden Verfahren befinden:
+
+aa) in dem Verfahren der Steueraussetzung (§ 5),
+
+bb) in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,
+
+cc) in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,
+
+dd) in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,
+
+ee) in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und
+
+b) nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegen;
 
 11. Personen: natürliche und juristische Personen sowie Personenvereinigungen;
 
@@ -88,21 +259,93 @@ Im Sinn dieses Gesetzes ist oder sind:
 
 20. Kilogramm (kg): der Wägewert (Gewicht in Luft); das Gewicht der Umschließungen gehört nicht zum Gewicht der Energieerzeugnisse im Sinn dieses Gesetzes.
 
+DIN- und DIN-EN-Normen, auf die in diesem Gesetz verwiesen wird, sind im Beuth Verlag, Berlin, erschienen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
+
 ### § 2 — Steuertarif
 
 (1) Die Steuer beträgt
 
-a) mit einem Schwefelgehalt von mehr als 10 mg/kg
+| 1. | für 1 000 l Benzin der Unterpositionen 2710 12 41, 2710 12 45 und 2710 12 49 der Kombinierten Nomenklatur |  |
+| --- | --- | --- |
+|  | a) mit einem Schwefelgehalt von mehr als 10 mg/kg | 669,80 EUR, |
+|  | b) mit einem Schwefelgehalt von höchstens 10 mg/kg | 654,50 EUR, |
+| 2. | für 1 000 l Benzin der Unterpositionen 2710 12 31, 2710 12 51 und 2710 12 59 der Kombinierten Nomenklatur | 721,00 EUR, |
+| 3. | für 1 000 l mittelschwere Öle der Unterpositionen 2710 19 21 und 2710 19 25 der Kombinierten Nomenklatur | 654,50 EUR, |
+| 4. | für 1 000 l Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur |  |
+|  | a) mit einem Schwefelgehalt von mehr als 10 mg/kg | 485,70 EUR, |
+|  | b) mit einem Schwefelgehalt von höchstens 10 mg/kg | 470,40 EUR, |
+| 5. | für 1 000 kg Heizöle der Unterpositionen 2710 19 62 bis 2710 19 68 und der Unterpositionen 2710 20 31 bis 2710 20 39 der Kombinierten Nomenklatur | 130,00 EUR, |
+| 6. | für 1 000 l Schmieröle und andere Öle der Unterpositionen 2710 19 81 bis 2710 19 99 und 2710 20 90 der Kombinierten Nomenklatur | 485,70 EUR, |
+| 7. | für 1 MWh Erdgas und 1 MWh gasförmige Kohlenwasserstoffe | 31,80 EUR, |
+| 8. | für 1 000 kg Flüssiggase |  |
+|  | a) unvermischt mit anderen Energieerzeugnissen | 409,00 EUR, |
+|  | b) andere | 1 217,00 EUR, |
+| 9. | für 1 GJ Kohle | 0,33 EUR, |
+| 10. | für 1 GJ Petrolkoks der Position 2713 der Kombinierten Nomenklatur | 0,33 EUR. |
 
 (2) Abweichend von Absatz 1 beträgt die Steuer
 
-1. für 1 Megawattstunde Erdgas und 1 Megawattstunde gasförmige Kohlenwasserstoffe a)bis zum 31. Dezember 202313,90 EUR, b)vom 1. Januar 2024 biszum 31. Dezember 202418,38 EUR, c)vom 1. Januar 2025 biszum 31. Dezember 202522,85 EUR, d)vom 1. Januar 2026 biszum 31. Dezember 202627,33 EUR; bis zum 31. Dezember 202313,90 EUR, vom 1. Januar 2024 biszum 31. Dezember 202418,38 EUR, vom 1. Januar 2025 biszum 31. Dezember 202522,85 EUR, vom 1. Januar 2026 biszum 31. Dezember 202627,33 EUR;
+1. für 1 Megawattstunde Erdgas und 1 Megawattstunde gasförmige Kohlenwasserstoffe
 
-2. für 1 000 kg Flüssiggase unvermischt mit anderen Energieerzeugnissen a)bis zum 31. Dezember 2018180,32 EUR, b)vom 1. Januar 2019 bis zum 31. Dezember 2019226,06 EUR, c)vom 1. Januar 2020 bis zum 31. Dezember 2020271,79 EUR, d)vom 1. Januar 2021 bis zum 31. Dezember 2021317,53 EUR, e)vom 1. Januar 2022 bis zum 31. Dezember 2022363,94 EUR. bis zum 31. Dezember 2018180,32 EUR, vom 1. Januar 2019 bis zum 31. Dezember 2019226,06 EUR, vom 1. Januar 2020 bis zum 31. Dezember 2020271,79 EUR, vom 1. Januar 2021 bis zum 31. Dezember 2021317,53 EUR, vom 1. Januar 2022 bis zum 31. Dezember 2022363,94 EUR.
+a)
+
+| bis zum 31. Dezember 2023 | 13,90 EUR, |
+| --- | --- |
+
+b)
+
+| vom 1. Januar 2024 bis zum 31. Dezember 2024 | 18,38 EUR, |
+| --- | --- |
+
+c)
+
+| vom 1. Januar 2025 bis zum 31. Dezember 2025 | 22,85 EUR, |
+| --- | --- |
+
+d)
+
+| vom 1. Januar 2026 bis zum 31. Dezember 2026 | 27,33 EUR; |
+| --- | --- |
+
+2. für 1 000 kg Flüssiggase unvermischt mit anderen Energieerzeugnissen
+
+a)
+
+| bis zum 31. Dezember 2018 | 180,32 EUR, |
+| --- | --- |
+
+b)
+
+| vom 1. Januar 2019 bis zum 31. Dezember 2019 | 226,06 EUR, |
+| --- | --- |
+
+c)
+
+| vom 1. Januar 2020 bis zum 31. Dezember 2020 | 271,79 EUR, |
+| --- | --- |
+
+d)
+
+| vom 1. Januar 2021 bis zum 31. Dezember 2021 | 317,53 EUR, |
+| --- | --- |
+
+e)
+
+| vom 1. Januar 2022 bis zum 31. Dezember 2022 | 363,94 EUR. |
+| --- | --- |
 
 (3) Abweichend von den Absätzen 1 und 2 beträgt die Steuer
 
-a) mit einem Schwefelgehalt von mehr als 50 mg/kg
+| 1. | für 1 000 l ordnungsgemäß gekennzeichnete Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur |  |
+| --- | --- | --- |
+|  | a) mit einem Schwefelgehalt von mehr als 50 mg/kg | 76,35 EUR, |
+|  | b) mit einem Schwefelgehalt von höchstens 50 mg/kg | 61,35 EUR, |
+| 2. | für 1 000 kg Heizöle der Unterpositionen 2710 19 62 bis 2710 19 68 und der Unterpositionen 2710 20 31 bis 2710 20 39 der Kombinierten Nomenklatur | 25,00 EUR, |
+| 3. | für 1 000 l Schmieröle und andere Öle der Unterpositionen 2710 19 81 bis 2710 19 99 und 2710 20 90 der Kombinierten Nomenklatur | 61,35 EUR, |
+| 4. | für 1 MWh Erdgas und 1 MWh gasförmige Kohlenwasserstoffe | 5,50 EUR, |
+| 5. | für 1 000 kg Flüssiggase | 60,60 EUR, |
+
+wenn sie zum Verheizen oder zum Antrieb von Gasturbinen und Verbrennungsmotoren in begünstigten Anlagen nach den §§ 3 und 3a verwendet oder zu diesen Zwecken abgegeben werden. Nach Satz 1 versteuerte Energieerzeugnisse können auch aus dem Steuergebiet verbracht oder ausgeführt oder zu den in den §§ 25 bis 27 Absatz 1 und § 44 Absatz 2 genannten steuerfreien Zwecken abgegeben oder verwendet werden, soweit die Energieerzeugnisse von diesen Vorschriften erfasst werden; nach Satz 1 Nummer 4 versteuertes Erdgas kann darüber hinaus zu den in den §§ 25 und 26 genannten steuerfreien Zwecken abgegeben oder verwendet werden.
 
 (4) Andere als die in den Absätzen 1 bis 3 genannten Energieerzeugnisse unterliegen der gleichen Steuer wie die Energieerzeugnisse, denen sie nach ihrem Verwendungszweck und ihrer Beschaffenheit am nächsten stehen. Zunächst ist der Verwendungszweck als Kraftstoff oder als Heizstoff zu bestimmen. Kann das Energieerzeugnis für diese Verwendung als Kraftstoff oder als Heizstoff durch eines der in den Absätzen 1 bis 3 genannten Energieerzeugnisse ersetzt werden, unterliegt es der gleichen Steuer wie das genannte Energieerzeugnis bei gleicher Verwendung. Kann das Energieerzeugnis für die festgestellte Verwendung nicht durch eines der in den Absätzen 1 bis 3 genannten Energieerzeugnisse ersetzt werden, unterliegt es der gleichen Steuer, wie dasjenige der genannten Energieerzeugnisse, dem es nach seinem Verwendungszweck und seiner Beschaffenheit am nächsten steht. Werden Ölabfälle der Unterpositionen 2710 91 und 2710 99 der Kombinierten Nomenklatur oder andere vergleichbare Abfälle zu den in Absatz 3 genannten Zwecken verwendet oder abgegeben, sind abweichend von den Sätzen 1 bis 4 für den Vergleich mit der Beschaffenheit ausschließlich die in Absatz 1 Nummer 9 und 10 und Absatz 3 Satz 1 genannten Energieerzeugnisse heranzuziehen. Der Steuersatz nach Absatz 3 Satz 1 Nummer 1 kommt nur bei einer ordnungsgemäßen Kennzeichnung der Energieerzeugnisse zur Anwendung. Satz 6 gilt nicht für Biokraft- und Bioheizstoffe sowie Abfälle im Sinn des Satzes 5. Satz 7 gilt auch dann, wenn Pflanzenöl nicht die Voraussetzungen des § 1a Nummer 13a Satz 9 erfüllt.
 
@@ -114,6 +357,8 @@ a) mit einem Schwefelgehalt von mehr als 50 mg/kg
 
 (7) (weggefallen)
 
+> (+++ § 2: Zur Anwendung vom 1.6.2022 bis zum 31.8.2022 vgl. § 68 F 2022-05-24 +++) (+++ § 2: Zur Anwendung vom 1.5.2026 bis zum 30.6.2026 vgl. § 68 F 2026-04-24 +++)
+
 ### § 3 — Begünstigte Anlagen, Ortsfestigkeit und Nutzungsgrad
 
 (1) Begünstigte Anlagen sind ortsfeste Anlagen,
@@ -124,7 +369,11 @@ a) mit einem Schwefelgehalt von mehr als 50 mg/kg
 
 3. die ausschließlich dem leitungsgebundenen Gastransport oder der Gasspeicherung dienen.
 
+Bei Anlagen nach Satz 1 Nummer 1 ist es unerheblich, ob die bei der Stromerzeugung anfallende thermische Energie genutzt wird. Anlagen nach Satz 1 Nummer 2 sind solche, deren mechanische Energie ganz oder teilweise anderen Zwecken als der Stromerzeugung dient.
+
 (2) Ortsfest im Sinn dieses Gesetzes sind Anlagen, die während des Betriebs ausschließlich an ihrem geografischen Standort verbleiben und nicht auch dem Antrieb von Fahrzeugen dienen. Der geografische Standort im Sinn des Satzes 1 ist ein durch geografische Koordinaten bestimmter Punkt.
+
+(3) Jahresnutzungsgrad im Sinn dieses Gesetzes ist der Quotient aus der Summe der genutzten erzeugten mechanischen und thermischen Energie in einem Kalenderjahr und der Summe der zugeführten Energie aus Energieerzeugnissen und der Hilfsenergie in derselben Berichtszeitspanne. Für die Berechnung des Monatsnutzungsgrads gilt Satz 1 sinngemäß. Zur Berechnung der Nutzungsgrade ist die als Brennstoffwärme verwendete Energie aus Energieerzeugnissen heranzuziehen, die vor der Erzeugung mechanischer Energie zugeführt wird. Dabei ist auf den Heizwert (Hi) abzustellen.
 
 (4) Der Berechnung des Nutzungsgrads von Anlagen zur gekoppelten Erzeugung von Kraft und Wärme wird der Kraft-Wärme-Kopplungsprozess zugrunde gelegt, der alle Wärmekraftmaschinen einschließt, die an einem Standort in Kraft-Wärme-Kopplung (KWK) betrieben werden und miteinander verbunden sind. Zum Kraft-Wärme-Kopplungsprozess nach Satz 1 gehören insbesondere nicht:
 
@@ -139,6 +388,8 @@ a) mit einem Schwefelgehalt von mehr als 50 mg/kg
 5. Zusatzfeuerungen, soweit die damit erzeugte thermische Energie zwar in mechanische Energie umgewandelt wird, aber keine Nutzung der dabei anfallenden Restwärme stattfindet, und
 
 6. Hilfskessel, die die Dampfversorgung beim Ausfall einer Kraftmaschine (Motor oder Gasturbine) sicherstellen.
+
+Abluftbehandlungsanlagen im Sinn des Satzes 2 Nummer 3 sind insbesondere Rauchgasentschwefelungsanlagen, Rauchgasentstickungsanlagen sowie Kombinationen davon.
 
 (5) Wer Anlagen nach Absatz 1 Satz 1 Nummer 2 betreiben will, hat sie vor der erstmaligen Inbetriebnahme dem zuständigen Hauptzollamt anzumelden. Verwender von Energieerzeugnissen nach § 2 Absatz 3 Satz 1 ist diejenige Person, die die Energieerzeugnisse in der begünstigten Anlage einsetzt.
 
@@ -161,6 +412,8 @@ a) mit einem Schwefelgehalt von mehr als 50 mg/kg
 1. im Sinn des Artikels 1 Absatz 4 Buchstabe c, des Artikels 2 Nummer 18 der Allgemeinen Gruppenfreistellungsverordnung in der jeweils geltenden Fassung, soweit diese Anwendung findet, oder
 
 2. im Sinn der Leitlinien für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (2014/C 249/01) (ABl. C 249 vom 31.7.2014, S. 1 ff.) in der jeweils geltenden Fassung, soweit die Allgemeine Gruppenfreistellungsverordnung keine Anwendung findet.
+
+Im Falle einer Steuerbefreiung oder Inanspruchnahme einer Steuerermäßigung hat das betreffende Unternehmen dem zuständigen Hauptzollamt unverzüglich mitzuteilen, wenn es sich im Sinn des Satzes 1 in wirtschaftlichen Schwierigkeiten befindet. Im Falle eines Antrages auf Steuerentlastung ist bei Antragstellung zu versichern, dass kein Fall von Satz 1 vorliegt.
 
 (3) Staatliche Beihilfen im Sinne des Artikels 107 des Vertrags über die Arbeitsweise der Europäischen Union, die der Kommission anzuzeigen oder von ihr zu genehmigen sind, sind in diesem Gesetz die Begünstigungen nach den §§ 3, 3a und 28 Absatz 2 sowie nach den §§ 47a, 53a, 54, 56 und 57.
 
@@ -186,7 +439,15 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 
 8. Waren der Unterpositionen 3811 11 10, 3811 11 90, 3811 19 00 und 3811 90 00 der Kombinierten Nomenklatur,
 
-9. Waren der Unterpositionen a)3824 99 86, 3824 99 93,b)3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse),c)3826 00 10 und 3826 00 90der Kombinierten Nomenklatur, die dazu bestimmt sind, als Kraft- oder Heizstoff verwendet zu werden. 3824 99 86, 3824 99 93, 3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse), 3826 00 10 und 3826 00 90
+9. Waren der Unterpositionen
+
+a) 3824 99 86, 3824 99 93,
+
+b) 3824 99 92 und 3824 99 96 (jeweils ausgenommen zubereitete Rostschutzmittel, Amine als wirksame Bestandteile enthaltend, sowie zusammengesetzte anorganische Löse- und Verdünnungsmittel für Lacke und ähnliche Erzeugnisse),
+
+c) 3826 00 10 und 3826 00 90
+
+der Kombinierten Nomenklatur, die dazu bestimmt sind, als Kraft- oder Heizstoff verwendet zu werden.
 
 ### § 5 — Steueraussetzungsverfahren
 
@@ -212,11 +473,19 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 
 1. das Mischen von Energieerzeugnissen miteinander,
 
-2. das Mischen von Energieerzeugnissen mit anderen Stoffena)im Lager für Energieerzeugnisse,b)zum Kennzeichnen von Energieerzeugnissen, im Lager für Energieerzeugnisse, zum Kennzeichnen von Energieerzeugnissen,
+2. das Mischen von Energieerzeugnissen mit anderen Stoffen
+
+a) im Lager für Energieerzeugnisse,
+
+b) zum Kennzeichnen von Energieerzeugnissen,
 
 3. das Trocknen oder bloße mechanische Reinigen von Energieerzeugnissen vor der ersten Verwendung sowie die Entnahme von Energieerzeugnissen aus Waren der Abschnitte XVI und XVII der Kombinierten Nomenklatur,
 
-4. das Gewinnen von Energieerzeugnissena)in Vorrichtungen zur Reinigung oder Reinhaltung von Gewässern und in Wasseraufbereitungsanlagen,b)beim Reinigen von Putzstoffen, Arbeitskleidung oder Altpapier, in Vorrichtungen zur Reinigung oder Reinhaltung von Gewässern und in Wasseraufbereitungsanlagen, beim Reinigen von Putzstoffen, Arbeitskleidung oder Altpapier,
+4. das Gewinnen von Energieerzeugnissen
+
+a) in Vorrichtungen zur Reinigung oder Reinhaltung von Gewässern und in Wasseraufbereitungsanlagen,
+
+b) beim Reinigen von Putzstoffen, Arbeitskleidung oder Altpapier,
 
 5. das Gewinnen und Bearbeiten von Energieerzeugnissen durch Aufbereiten von Ölabfällen der Unterpositionen 2710 91 und 2710 99 der Kombinierten Nomenklatur und von anderen mit diesen vergleichbaren gebrauchten Energieerzeugnissen in den Betrieben, in denen sie angefallen sind,
 
@@ -248,6 +517,8 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 
 3. an ein anderes Steuerlager im Steuergebiet abgegeben werden sollen, ohne nach den §§ 10 bis 13 befördert zu werden,
 
+sofern die dafür eingesetzten Fahrzeuge oder Anhänger nicht über eine Zulassung zum Straßenverkehr nach § 3 Absatz 1 der Fahrzeug-Zulassungsverordnung verfügen und deshalb nicht auf öffentlichen Straßen eingesetzt werden dürfen. Dabei ist es unerheblich, ob die Fahrzeuge oder Anhänger über eine Möglichkeit der Lagerung verfügen. Fahrzeuge und Anhänger nach den Sätzen 1 und 2, die von einem Inhaber einer Erlaubnis nach den Absätzen 1 und 2 betrieben werden, gelten als Bestandteile des Lagers des Erlaubnisinhabers und sind in die Erlaubnis des Steuerlagers mit aufzunehmen.
+
 (7) Auf Antrag des Erdölbevorratungsverbandes nach § 2 Abs. 1 des Erdölbevorratungsgesetzes in der Fassung der Bekanntmachung vom 6. April 1998 (BGBl. I S. 679), zuletzt geändert durch Artikel 129 der Verordnung vom 25. November 2003 (BGBl. I S. 2304), in der jeweils geltenden Fassung ist zuzulassen, dass Energieerzeugnisse zur Erfüllung der Verbandszwecke unter Steueraussetzung gelagert werden.
 
 ### § 8 — Entstehung der Steuer bei Entnahme in den steuerrechtlich freien Verkehr
@@ -260,11 +531,19 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 
 2. vollständig oder teilweise unwiederbringlich verloren gegangen sind.
 
+Dies gilt auch für die Fälle, in denen eine vorherige Genehmigung zur Zerstörung erteilt wurde. Energieerzeugnisse gelten dann als vollständig zerstört oder vollständig oder teilweise unwiederbringlich verloren gegangen, wenn sie als Energieerzeugnisse nicht mehr genutzt werden können. Die vollständige Zerstörung sowie der unwiederbringliche Gesamt- oder Teilverlust der Energieerzeugnisse sind hinreichend nachzuweisen. Eine Überführung in den steuerrechtlich freien Verkehr findet nicht statt, wenn die Energieerzeugnisse auf Grund ihrer Beschaffenheit während des Verfahrens der Steueraussetzung teilweise verloren gegangen sind.
+
 (2) Steuerschuldner ist vorbehaltlich Satz 2
 
 1. der Steuerlagerinhaber,
 
-2. daneben im Fall einer unrechtmäßigen Entnahme a)die Person, die die Energieerzeugnisse in den steuerrechtlich freien Verkehr entnommen hat oder in deren Namen die Energieerzeugnisse entnommen worden sind,b)jede Person, die an der unrechtmäßigen Entnahme beteiligt war. die Person, die die Energieerzeugnisse in den steuerrechtlich freien Verkehr entnommen hat oder in deren Namen die Energieerzeugnisse entnommen worden sind, jede Person, die an der unrechtmäßigen Entnahme beteiligt war.
+2. daneben im Fall einer unrechtmäßigen Entnahme
+
+a) die Person, die die Energieerzeugnisse in den steuerrechtlich freien Verkehr entnommen hat oder in deren Namen die Energieerzeugnisse entnommen worden sind,
+
+b) jede Person, die an der unrechtmäßigen Entnahme beteiligt war.
+
+Der zugelassene Einlagerer (§ 7 Abs. 4 Satz 2) wird für die von ihm oder auf seine Veranlassung aus dem Steuerlager entfernten Energieerzeugnisse Steuerschuldner. Bestehen Zweifel an der Zuordnung der Entnahme, so ist der Steuerlagerinhaber Steuerschuldner. Werden Energieerzeugnisse zu steuerfreien Zwecken an einen Nichtberechtigten abgegeben, ist neben dem Inhaber des Steuerlagers auch der Nichtberechtigte Steuerschuldner. Mehrere Steuerschuldner sind Gesamtschuldner.
 
 (3) Der Steuerschuldner hat für Energieerzeugnisse, für die in einem Monat die Steuer entstanden ist, vorbehaltlich des Absatzes 4 bis zum 15. Tag des folgenden Monats eine Steuererklärung abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung).
 
@@ -282,7 +561,11 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 
 2. ordnungsgemäß ausgeführt worden sind.
 
+Die Unwirksamkeit des Steueraussetzungsverfahrens darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist von vier Monaten für die Vorlage des Nachweises an dem Tag, an dem das Hauptzollamt durch eine Steueraufsichtsmaßnahme oder Außenprüfung feststellt, dass das Steueraussetzungsverfahren nach § 5 Absatz 1 Nummer 2 unwirksam war. Die Steuer wird nur erlassen oder erstattet, soweit der Betrag 500 Euro je Antrag übersteigt.
+
 (8) Für die nach Absatz 1 entstehende Steuer ist im Voraus Sicherheit zu leisten, wenn Anzeichen für eine Gefährdung der Steuer erkennbar sind.
+
+> (+++ § 8: Zur Anwendung vgl. § 68 F 2026-04-24 +++)
 
 ### § 9 — Herstellung außerhalb eines Herstellungsbetriebes
 
@@ -299,6 +582,8 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 1. nicht nur gelegentlich oder
 
 2. im Einzelfall
+
+in ihren Betrieben im Steuergebiet zu gewerblichen Zwecken empfangen dürfen, wenn die Energieerzeugnisse aus einem Steuerlager in einem anderen Mitgliedstaat oder von einem Ort der Einfuhr in einem anderen Mitgliedstaat versandt wurden. Der Empfang durch Einrichtungen des öffentlichen Rechts steht dem Empfang zu gewerblichen Zwecken gleich.
 
 (2) Registrierte Empfänger bedürfen der Erlaubnis. Sie wird auf Antrag unter Widerrufsvorbehalt Personen erteilt, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und die − soweit nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet − ordnungsmäßig kaufmännische Bücher führen und rechtzeitig Jahresabschlüsse aufstellen. In den Fällen des Absatzes 1 Satz 1 Nummer 1 ist vor Erteilung der Erlaubnis Sicherheit für die voraussichtlich während zweier Monate entstehende Steuer zu leisten. In den Fällen des Absatzes 1 Satz 1 Nummer 2 ist vor Erteilung der Erlaubnis Sicherheit in Höhe der im Einzelfall entstehenden Steuer zu leisten sowie die Erlaubnis auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum zu beschränken. Die Voraussetzungen der Sätze 2, 3 und 4 erster Halbsatz gelten nicht für die Erlaubnis, die einer Einrichtung des öffentlichen Rechts erteilt wird.
 
@@ -382,9 +667,25 @@ Die folgenden Energieerzeugnisse unterliegen dem Steueraussetzungsverfahren (§ 
 
 (1) Energieerzeugnisse im Sinn des § 4 dürfen unter Steueraussetzung, auch über Drittländer oder Drittgebiete, befördert werden
 
-1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet a)in Steuerlager,b)in Betriebe von registrierten Empfängern,c)zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtliniein anderen Mitgliedstaaten; in Steuerlager, in Betriebe von registrierten Empfängern, zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtlinie
+1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet
 
-2. aus Steuerlagern in anderen Mitgliedstaaten oder von registrierten Versendern vom Ort der Einfuhr in anderen Mitgliedstaaten a)in Steuerlager,b)in Betriebe von registrierten Empfängern,c)zu Begünstigten (§ 9c)im Steuergebiet; in Steuerlager, in Betriebe von registrierten Empfängern, zu Begünstigten (§ 9c)
+a) in Steuerlager,
+
+b) in Betriebe von registrierten Empfängern,
+
+c) zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtlinie
+
+in anderen Mitgliedstaaten;
+
+2. aus Steuerlagern in anderen Mitgliedstaaten oder von registrierten Versendern vom Ort der Einfuhr in anderen Mitgliedstaaten
+
+a) in Steuerlager,
+
+b) in Betriebe von registrierten Empfängern,
+
+c) zu Begünstigten (§ 9c)
+
+im Steuergebiet;
 
 3. durch das Steuergebiet.
 
@@ -412,6 +713,8 @@ Die Steuer entsteht nach dem im Zeitpunkt der Steuerentstehung zutreffenden Steu
 
 2. in das externe Versandverfahren nach Artikel 226 des Unionszollkodex überführt werden, sofern dies vorgesehen ist nach Artikel 189 Absatz 4 der Delegierten Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 264 vom 30.9.2016, S. 44; L 192 vom 30.7.2018, S. 62), die zuletzt durch die Delegierte Verordnung (EU) 2020/877 (ABl. L 203 vom 26.6.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
 
+Satz 1 gilt auch, wenn die Energieerzeugnisse über Drittländer oder Drittgebiete befördert werden.
+
 (2) Werden Energieerzeugnisse über Gebiete anderer Mitgliedstaaten ausgeführt, hat der Steuerlagerinhaber als Versender oder der registrierte Versender für die Beförderung unter Steueraussetzung eine in allen Mitgliedstaaten gültige Sicherheit zu leisten. Das Hauptzollamt kann auf Antrag zulassen, dass die Sicherheit durch den Beförderer oder den Eigentümer der Energieerzeugnisse geleistet wird. Werden die Energieerzeugnisse auf dem Seeweg oder durch feste Rohrleitungen ausgeführt, kann der Steuerlagerinhaber oder der registrierte Versender von der Sicherheitsleistung befreit werden, wenn Steuerbelange nicht gefährdet erscheinen und die anderen betroffenen Mitgliedstaaten damit einverstanden sind. Werden Energieerzeugnisse nicht über Gebiete anderer Mitgliedstaaten befördert, hat der Steuerlagerinhaber oder der registrierte Versender Sicherheit zu leisten, wenn Steuerbelange gefährdet erscheinen.
 
 (3) Die Energieerzeugnisse sind unverzüglich vom Inhaber des abgebenden Steuerlagers, vom registrierten Versender oder vom Empfänger, falls dieser die Energieerzeugnisse bereits im Steuergebiet in Besitz genommen hat, aus dem Steuergebiet auszuführen.
@@ -434,6 +737,8 @@ Die Steuer entsteht nach dem im Zeitpunkt der Steuerentstehung zutreffenden Steu
 
 2. ordnungsgemäß ausgeführt worden sind.
 
+Die Steuer entsteht auch dann nicht, wenn die Energieerzeugnisse das Steuergebiet auf Grund unvorhersehbarer Umstände nur kurzzeitig verlassen haben und im Anschluss daran wieder an Personen im Sinne des Satzes 2 Nummer 1 im Steuergebiet abgegeben worden sind oder die Energieerzeugnisse an einen anderen Ort oder zu einer anderen berechtigten Person befördert worden sind als zu Beginn der Beförderung vorgesehen. Die Unregelmäßigkeit darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 2 beginnt die Frist von vier Monaten für die Vorlage des Nachweises an dem Tag, an dem das Hauptzollamt durch eine Steueraufsichtsmaßnahme oder Außenprüfung feststellt, dass eine Unregelmäßigkeit eingetreten ist. In Fällen vollständiger Zerstörung oder unwiederbringlichen Gesamt- oder Teilverlusts von Energieerzeugnissen gilt § 8 Absatz 1a entsprechend.
+
 (3) Wird während der Beförderung von Energieerzeugnissen unter Steueraussetzung aus einem Steuerlager in einem anderen Mitgliedstaat oder von einem Ort der Einfuhr in einem anderen Mitgliedstaat im Steuergebiet festgestellt, dass eine Unregelmäßigkeit eingetreten ist, die eine Überführung dieser Energieerzeugnisse in den steuerrechtlich freien Verkehr zur Folge hatte, und kann nicht ermittelt werden, wo die Unregelmäßigkeit eingetreten ist, so gilt sie als im Steuergebiet und zum Zeitpunkt der Feststellung eingetreten.
 
 (4) Sind Energieerzeugnisse unter Steueraussetzung aus dem Steuergebiet in einen anderen Mitgliedstaat befördert worden (§ 11 Absatz 1 Nummer 1, § 13 Absatz 1) und nicht an ihrem Bestimmungsort eingetroffen, ohne dass während der Beförderung eine Unregelmäßigkeit festgestellt worden ist, die eine Überführung dieser Energieerzeugnisse in den steuerrechtlich freien Verkehr zur Folge hatte, so gilt die Unregelmäßigkeit nach Absatz 1 als im Steuergebiet zum Zeitpunkt des Beginns der Beförderung eingetreten, es sei denn, der Versender führt innerhalb einer Frist von vier Monaten nach Beginn der Beförderung den hinreichenden Nachweis, dass die Energieerzeugnisse
@@ -441,6 +746,8 @@ Die Steuer entsteht nach dem im Zeitpunkt der Steuerentstehung zutreffenden Steu
 1. am Bestimmungsort eingetroffen sind und die Beförderung ordnungsgemäß beendet wurde oder
 
 2. auf Grund einer außerhalb des Steuergebiets eingetretenen Unregelmäßigkeit nicht am Bestimmungsort eingetroffen sind.
+
+Hatte die Person, die Sicherheit geleistet hat (§ 11 Absatz 2, § 13 Absatz 2), keine Kenntnis davon, dass die Energieerzeugnisse nicht an ihrem Bestimmungsort eingetroffen sind, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Hauptzollamt die Möglichkeit, den Nachweis nach Satz 1 zu führen.
 
 (5) Werden Energieerzeugnisse über das Gebiet eines anderen Mitgliedstaats in ein anderes Steuerlager im Steuergebiet oder zu einem Begünstigten (§ 9c) im Steuergebiet befördert, gelten die Absätze 2 bis 4 sinngemäß.
 
@@ -456,6 +763,8 @@ Die Steuer entsteht nach dem im Zeitpunkt der Steuerentstehung zutreffenden Steu
 
 5. jede Person, die an der Entnahme aus der Beförderung beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war.
 
+Mehrere Steuerschuldner sind Gesamtschuldner.
+
 (7) Der Steuerschuldner hat für die Energieerzeugnisse, für die die Steuer entstanden ist, unverzüglich eine Steuererklärung abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung). Die Steuer ist sofort fällig. Das Hauptzollamt kann auf Antrag eines Steuerschuldners nach Absatz 6 Nummer 1 bis 3 eine § 8 Absatz 3 bis 6 entsprechende Regelung treffen. § 6 Absatz 3 Satz 2 und 3 und § 8 Absatz 7 gelten sinngemäß.
 
 (8) Wird in den Fällen der Absätze 3 bis 5 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben worden ist, wird die im Steuergebiet entrichtete Steuer auf Antrag erstattet.
@@ -470,6 +779,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 2. an eine Privatperson geliefert werden, sofern die Beförderung nicht unter § 16 oder § 18 fällt.
 
+Bei Lieferungen zu gewerblichen Zwecken dürfen Energieerzeugnisse nur von einem zertifizierten Versender zu einem zertifizierten Empfänger befördert werden. Davon unbeschadet können zertifizierte Empfänger außerhalb des Steuergebiets in Empfang genommene Energieerzeugnisse in das Steuergebiet verbringen oder verbringen lassen.
+
 ### § 15a — Zertifizierte Empfänger
 
 (1) Zertifizierte Empfänger sind Personen, die Energieerzeugnisse im Sinn des § 4, die aus dem steuerrechtlich freien Verkehr eines anderen Mitgliedstaats zu gewerblichen Zwecken geliefert wurden, in ihrem Betrieb im Steuergebiet oder an einem anderen Ort im Steuergebiet
@@ -477,6 +788,12 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 1. nicht nur gelegentlich oder
 
 2. im Einzelfall
+
+empfangen dürfen. Satz 1 gilt auch für
+
+1. den Empfang von Energieerzeugnissen im Sinn des § 4 aus dem Steuergebiet, die über einen anderen Mitgliedstaat befördert wurden, oder
+
+2. den Empfang durch Einrichtungen des öffentlichen Rechts.
 
 (2) Wer Energieerzeugnisse im Sinn des § 4 als zertifizierter Empfänger empfangen will, bedarf der Erlaubnis. Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt,
 
@@ -512,11 +829,27 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 2. im Einzelfall
 
+liefern dürfen. Satz 1 gilt auch für
+
+1. Lieferungen über einen anderen Mitgliedstaat zu einem zertifizierten Empfänger im Steuergebiet oder
+
+2. Lieferung durch Einrichtungen des öffentlichen Rechts.
+
 (2) Wer Energieerzeugnisse im Sinn des § 4 nach Absatz 1 Satz 1 liefern will, bedarf der Erlaubnis. Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt,
 
 1. gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und
 
 2. die, soweit sie nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher führen und rechtzeitig Jahresabschlüsse aufstellen.
+
+In den Fällen des Absatzes 1 Satz 1 Nummer 2 ist die Erlaubnis zu beschränken auf
+
+1. eine bestimmte Menge,
+
+2. einen einzigen zertifizierten Empfänger und
+
+3. einen bestimmten Zeitraum.
+
+Die Sätze 2 und 3 gelten nicht für die Erteilung der Erlaubnis an eine Einrichtung des öffentlichen Rechts. Unbeschadet des Absatzes 1 Satz 1 kann eine Erlaubnis nach Absatz 1 Satz 1 Nummer 2 auch Privatpersonen erteilt werden.
 
 (3) Die Erlaubnis ist zu widerrufen, wenn eine der in Absatz 2 Satz 2 genannten Voraussetzungen nicht mehr erfüllt ist.
 
@@ -563,6 +896,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 1. aus dem Hauptbehälter oder dem Vorratsbehälter ohne technische Notwendigkeit entnommen oder nach der Entnahme abgegeben oder verwendet werden, soweit die Steuer nicht nach § 21 Abs. 1 entsteht,
 
 2. zur stationären Nutzung eines Wasserfahrzeugs als Wohn-, Hotelschiff oder zu ähnlichen Zwecken verwendet werden.
+
+Steuerschuldner ist, wer eine der genannten Handlungen vornimmt. Mehrere Steuerschuldner sind Gesamtschuldner.
 
 (2) Der Steuerschuldner hat für Energieerzeugnisse, für die die Steuer entstanden ist, unverzüglich eine Steuererklärung abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung). Die Steuer ist sofort fällig. Das Hauptzollamt kann auf Antrag im Einzelfall abweichende Fristen bestimmen; § 8 Abs. 7 gilt sinngemäß.
 
@@ -638,6 +973,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 5. des Absatzes 1 Nummer 5: wer die Energieerzeugnisse in Besitz hält oder verwendet.
 
+Mehrere Steuerschuldner sind Gesamtschuldner.
+
 ### § 18c — Steueranmeldung, Fälligkeit
 
 (1) Die Steuerschuldner nach § 18b Absatz 3 Satz 1 Nummer 1 und 2 haben für die Energieerzeugnisse unverzüglich eine Steuererklärung abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung). Die Steuer ist am 25. Tag des auf die Steuerentstehung folgenden Monats fällig.
@@ -670,6 +1007,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 2. jede andere Person, die an einem unrechtmäßigen Eingang beteiligt war.
 
+Mehrere Steuerschuldner sind Gesamtschuldner.
+
 (3) Die Zollvorschriften gelten sinngemäß für
 
 1. die Fälligkeit,
@@ -685,6 +1024,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 6. die Erstattung in anderen Fällen als nach den Artikeln 119 und 120 des Unionszollkodex und
 
 7. das Steuerverfahren.
+
+Abweichend von Satz 1 bleiben die §§ 163 und 227 der Abgabenordnung unberührt.
 
 (4) Für Energieerzeugnisse, die in der Truppenverwendung zweckwidrig verwendet werden, finden abweichend von den Absätzen 1 bis 3 die Vorschriften des Truppenzollgesetzes Anwendung.
 
@@ -731,6 +1072,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 3. mit Energieerzeugnissen im Sinne des § 4 außerhalb eines Steuerlagers gemischt werden, wenn das Gemisch ein Energieerzeugnis im Sinne des § 4 ist und als Kraft- oder Heizstoff oder als Zusatz oder Verlängerungsmittel von Kraft- oder Heizstoffen abgegeben oder verwendet wird, oder
 
 4. mit versteuertem Erdgas gemischt werden, wenn das Gemisch Erdgas ist und als Kraft- oder Heizstoff oder als Zusatz oder Verlängerungsmittel von Kraft- oder Heizstoffen abgegeben oder verwendet wird.
+
+Eine Abgabe im Steuergebiet als Kraft- oder Heizstoff im Sinne des Satzes 1 Nummer 1 liegt auch dann vor, wenn der Verbleib der Energieerzeugnisse nicht festgestellt werden kann. Kann im Falle einer Abgabe nicht festgestellt werden, ob die Energieerzeugnisse als Kraftstoff oder als Heizstoff verwendet werden sollen, gelten sie als Kraftstoff abgegeben. Abweichend von Satz 3 gilt eine Abgabe von Designerkraftstoffen im Steuergebiet als Abgabe als Kraftstoff. Eine erstmalige Abgabe als Heizstoff liegt bei Energieerzeugnissen nach § 1 Absatz 3 Satz 1 Nummer 2 dann nicht vor, wenn die Energieerzeugnisse zur Abfallentsorgung ausgesondert oder geliefert werden und nicht ausdrücklich eine Bestimmung als Heizstoff vorgenommen wird.
 
 (1a) Die Steuer nach Absatz 1 Satz 1 Nummer 1 entsteht nicht, wenn der Steuerschuldner innerhalb einer Frist von 14 Tagen nach der Abgabe nachweist, dass die Energieerzeugnisse aus dem Steuergebiet verbracht oder ausgeführt worden sind. Dies gilt nicht in den Fällen, in denen die Steuer nach Absatz 1 Satz 1 Nummer 1 auf Grund der Fiktion des Absatzes 1 Satz 2 entstanden ist.
 
@@ -782,6 +1125,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 2. zur Herstellung von in § 4 genannten Kraft- oder Heizstoffen.
 
+Eine steuerfreie Verwendung ist ausgeschlossen, wenn in der Verwendung eine Herstellung nach § 6 liegt. Satz 2 gilt nicht, wenn zur Herstellung eines Energieerzeugnisses im Sinn des § 4 Waren der Unterpositionen 2710 12 21, 2710 12 25, 2710 19 29 und mittelschwere Öle der Unterposition 2710 20 90 der Kombinierten Nomenklatur eingesetzt werden und diese im Sinn des § 4 Nr. 3 nicht unter Steueraussetzung befördert werden können.
+
 (2) Energieerzeugnisse dürfen steuerfrei verwendet werden als Probe zu Untersuchungszwecken.
 
 ### § 26 — Steuerbefreiung für den Eigenverbrauch
@@ -808,6 +1153,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 3. bei der Herstellung von Wasserfahrzeugen.
 
+Dies gilt für Energieerzeugnisse der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur nur, wenn sie ordnungsgemäß gekennzeichnet sind.
+
 (2) Flugbenzin der Unterposition 2710 12 31 der Kombinierten Nomenklatur, dessen Researchoktanzahl den Wert von 100 nicht unterschreitet, und Flugturbinenkraftstoff der Unterposition 2710 19 21 der Kombinierten Nomenklatur dürfen steuerfrei verwendet werden in Luftfahrzeugen
 
 1. für die Luftfahrt mit Ausnahme der privaten nichtgewerblichen Luftfahrt,
@@ -827,6 +1174,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 2. gasförmige Kohlenwasserstoffe, die aus dem biologisch abbaubaren Anteil von Abfällen gewonnen werden und bei der Lagerung von Abfällen oder bei der Abwasserreinigung anfallen, oder
 
 3. Energieerzeugnisse der Position 2705 der Kombinierten Nomenklatur,
+
+soweit der erzeugte Strom nicht nach § 9 Absatz 1 Nummer 4, 5 oder 6 des Stromsteuergesetzes von der Stromsteuer befreit ist.
 
 (2) Energieerzeugnisse der Position 2705 der Kombinierten Nomenklatur dürfen steuerfrei zum Verheizen verwendet werden.
 
@@ -868,6 +1217,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 
 3. selbst gewonnene oder bearbeitete Kohle im Steuergebiet verwendet wird, soweit die Steuer nicht nach Nummer 2 entsteht.
 
+Satz 1 Nr. 2 und 3 gilt nicht, wenn zugleich die Voraussetzungen des § 37 Abs. 1 und 2 vorliegen.
+
 (2) Steuerschuldner ist
 
 1. im Falle des Absatzes 1 Satz 1 Nr. 1 der Kohlelieferer, wenn dieser im Steuergebiet ansässig ist, andernfalls der Empfänger,
@@ -875,6 +1226,8 @@ Im Sinn dieses Abschnitts werden Energieerzeugnisse im Sinn des § 4 zu gewerbli
 2. im Falle des Absatzes 1 Satz 1 Nr. 2 der Inhaber der Erlaubnis,
 
 3. im Falle des Absatzes 1 Satz 1 Nr. 3 derjenige, der die Kohle verwendet.
+
+Wird Kohle zu steuerfreien Zwecken an einen Nichtberechtigten geliefert, ist im Falle der Nummer 1 neben dem Kohlelieferer auch der Nichtberechtigte Steuerschuldner.
 
 (3) Für die nach Absatz 1 entstehende Steuer ist im Voraus Sicherheit zu leisten, wenn Anzeichen für eine Gefährdung der Steuer erkennbar sind.
 
@@ -915,6 +1268,14 @@ Wird Kohle in das Steuergebiet eingeführt, gilt § 19b mit der Maßgabe sinngem
 4. als Heizstoff für Prozesse und Verfahren nach § 51,
 
 5. als Probe zu betrieblich erforderlichen Untersuchungen und Prüfungen oder zu Zwecken der Steuer- oder Gewerbeaufsicht.
+
+Satz 1 Nummer 2 gilt für die Verwendung anderer Energieerzeugnisse entsprechend, wenn sie
+
+1. innerhalb des Betriebs selbst hergestellt worden sind und
+
+2. zur Aufrechterhaltung des Kohlebetriebs verwendet werden; sie dürfen insbesondere nicht für den Antrieb von Fahrzeugen verwendet werden.
+
+Satz 1 Nummer 3 gilt nicht für Kohle, die in Stromerzeugungsanlagen verwendet wird, soweit der erzeugte Strom nach § 9 Absatz 1 Nummer 4, 5 oder 6 des Stromsteuergesetzes von der Stromsteuer befreit ist. Wenn im Falle von Satz 1 Nr. 3 die erzeugte mechanische Energie neben der Stromerzeugung auch anderen Zwecken dient, ist nur der auf die Stromerzeugung entfallende Anteil an Kohle von der Steuer befreit. Das Hauptzollamt kann auf Antrag in den Fällen des Satzes 1 Nr. 3 und 4 zulassen, dass Kohle aus betrieblichen Gründen auch zu anderen als den dort genannten Zwecken steuerfrei bezogen werden kann. Für diese Kohle entsteht die Steuer mit der Verwendung als Kraft- oder Heizstoff. Steuerschuldner ist der Inhaber der Erlaubnis. Für die Steueranmeldung und die Fälligkeit gilt § 33 Abs. 1 entsprechend.
 
 (3) Die Kohle darf nur zu den in der Erlaubnis genannten Zwecken verwendet werden. Die Steuer entsteht für Kohle, die entgegen der in der Erlaubnis genannten Zweckbestimmung verwendet wird oder deren Verbleib nicht festgestellt werden kann. Die Steuer entsteht nicht, wenn die Kohle untergegangen ist oder an Personen abgegeben worden ist, die zum Bezug unversteuerter Kohle gemäß § 31 Absatz 4 oder zur steuerfreien Verwendung von Kohle gemäß § 37 Absatz 1 berechtigt sind. Schwund steht dem Untergang gleich. Steuerschuldner ist der Erlaubnisinhaber. Der Steuerschuldner hat für Energieerzeugnisse, für die die Steuer entstanden ist, unverzüglich eine Steuererklärung abzugeben und darin die Steuer selbst zu berechnen (Steueranmeldung). Die Steuer ist sofort fällig.
 
@@ -1036,11 +1397,23 @@ Die Steuerentlastung im Sinne dieses Gesetzes umfasst den Erlass, die Erstattung
 
 5. nachweislich versteuerte Waren der Unterpositionen 2710 12 21, 2710 12 25, 2710 19 29 und mittelschwere Öle der Unterposition 2710 20 90 der Kombinierten Nomenklatur, wenn sie nicht als lose Ware befördert und zu gewerblichen Zwecken aus dem Steuergebiet verbracht oder ausgeführt worden sind.
 
+Abweichend von § 15c Absatz 1 muss bei der Beförderung der in Satz 1 Nummer 5 genannten Waren in andere Mitgliedstaaten ein vereinfachtes elektronisches Verwaltungsdokument nach Artikel 36 der Systemrichtlinie nicht mitgeführt werden. Satz 1 gilt nicht für Kraftstoffe in Hauptbehältern von Fahrzeugen, Spezialcontainern, Arbeitsmaschinen und -geräten sowie Kühl- und Klimaanlagen, für Kraftstoffe in Reservebehältern von Fahrzeugen und für Heizstoffe im Vorratsbehälter der Standheizung von Fahrzeugen.
+
 (2) Die Steuerentlastung wird im Fall des Absatzes 1 Satz 1 Nummer 1 nur gewährt, wenn der Entlastungsberechtigte
 
 1. im Fall des Versandhandels das Verfahren nach § 18 eingehalten hat und die Steuer für die Energieerzeugnisse in dem anderen Mitgliedstaat entrichtet worden ist oder
 
-2. in allen anderen Fällen a)eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument vorlegt oderb)im Einzelfall auf andere Weise nachweisen kann, dass in einem anderen Mitgliedstaat aa)die Energieerzeugnisse von der Steuer befreit sind,bb)die Energieerzeugnisse in ein Steuerlager aufgenommen wurden odercc)die Steuer entrichtet worden ist. eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument vorlegt oder im Einzelfall auf andere Weise nachweisen kann, dass in einem anderen Mitgliedstaat aa)die Energieerzeugnisse von der Steuer befreit sind,bb)die Energieerzeugnisse in ein Steuerlager aufgenommen wurden odercc)die Steuer entrichtet worden ist. die Energieerzeugnisse von der Steuer befreit sind, die Energieerzeugnisse in ein Steuerlager aufgenommen wurden oder die Steuer entrichtet worden ist.
+2. in allen anderen Fällen
+
+a) eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument vorlegt oder
+
+b) im Einzelfall auf andere Weise nachweisen kann, dass in einem anderen Mitgliedstaat
+
+aa) die Energieerzeugnisse von der Steuer befreit sind,
+
+bb) die Energieerzeugnisse in ein Steuerlager aufgenommen wurden oder
+
+cc) die Steuer entrichtet worden ist.
 
 (2a) Die Steuerentlastung wird im Fall des Absatzes 1 Satz 1 Nummer 1 auch gewährt, wenn die Energieerzeugnisse nicht am Bestimmungsort angekommen sind, die Steuer jedoch in einem anderen Mitgliedstaat auf Grund einer dort festgestellten Unregelmäßigkeit entrichtet worden ist.
 
@@ -1048,19 +1421,29 @@ Die Steuerentlastung im Sinne dieses Gesetzes umfasst den Erlass, die Erstattung
 
 (3) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse aus dem Steuergebiet verbracht oder ausgeführt hat.
 
+> (+++ § 46: Zur Anwendung vgl. § 68 F 2026-04-24 +++)
+
 ### § 47 — Steuerentlastung bei Aufnahme in Betriebe und bei steuerfreien Zwecken
 
 (1) Eine Steuerentlastung wird auf Antrag gewährt
 
 1. für nachweislich versteuerte, nicht gebrauchte Energieerzeugnisse im Sinn des § 4, die in ein Steuerlager aufgenommen worden sind,
 
-2. für den Kohlenwasserstoffanteil in gasförmigen Gemischen aus nachweislich versteuerten, nicht gebrauchten Energieerzeugnissen und anderen Stoffen, die bei der Lagerung oder Verladung von Energieerzeugnissen, beim Betanken von Kraftfahrzeugen oder bei der Entgasung von Transportmitteln aufgefangen worden sind, wenn a)die Gemische unter den Voraussetzungen des § 25 oder des § 26 zu den dort genannten Zwecken verwendet worden sind oderb)aus den Gemischen auf dem Betriebsgelände eines Steuerlagers Energieerzeugnisse im Sinn des § 4 hergestellt werden, die Gemische unter den Voraussetzungen des § 25 oder des § 26 zu den dort genannten Zwecken verwendet worden sind oder aus den Gemischen auf dem Betriebsgelände eines Steuerlagers Energieerzeugnisse im Sinn des § 4 hergestellt werden,
+2. für den Kohlenwasserstoffanteil in gasförmigen Gemischen aus nachweislich versteuerten, nicht gebrauchten Energieerzeugnissen und anderen Stoffen, die bei der Lagerung oder Verladung von Energieerzeugnissen, beim Betanken von Kraftfahrzeugen oder bei der Entgasung von Transportmitteln aufgefangen worden sind, wenn
+
+a) die Gemische unter den Voraussetzungen des § 25 oder des § 26 zu den dort genannten Zwecken verwendet worden sind oder
+
+b) aus den Gemischen auf dem Betriebsgelände eines Steuerlagers Energieerzeugnisse im Sinn des § 4 hergestellt werden,
 
 3. für nachweislich versteuerte Schweröle, Erdgase, Flüssiggase und gasförmige Kohlenwasserstoffe sowie ihnen nach § 2 Absatz 4 und 4a gleichgestellte Energieerzeugnisse, die zu den in § 25 genannten Zwecken verwendet worden sind,
 
 4. für nachweislich versteuerte, selbst hergestellte Energieerzeugnisse, die zu den in § 26 oder in § 44 Absatz 2 genannten Zwecken verwendet worden sind,
 
-5. für nachweislich versteuerte Kohle, diea)in einen Kohlebetrieb aufgenommen worden ist oderb)unter den Voraussetzungen des § 37 Absatz 2 Satz 1 Nummer 1 und 2 sowie Satz 2 zu den dort genannten Zwecken verwendet worden ist, in einen Kohlebetrieb aufgenommen worden ist oder unter den Voraussetzungen des § 37 Absatz 2 Satz 1 Nummer 1 und 2 sowie Satz 2 zu den dort genannten Zwecken verwendet worden ist,
+5. für nachweislich versteuerte Kohle, die
+
+a) in einen Kohlebetrieb aufgenommen worden ist oder
+
+b) unter den Voraussetzungen des § 37 Absatz 2 Satz 1 Nummer 1 und 2 sowie Satz 2 zu den dort genannten Zwecken verwendet worden ist,
 
 6. für nachweislich versteuertes Erdgas, das in ein Leitungsnetz für unversteuertes Erdgas eingespeist wird.
 
@@ -1074,32 +1457,55 @@ Die Steuerentlastung im Sinne dieses Gesetzes umfasst den Erlass, die Erstattung
 
 3. im Übrigen derjenige, der die Energieerzeugnisse verwendet hat.
 
+Der zugelassene Einlagerer ist im Falle der Nummer 1 nur entlastungsberechtigt, soweit der Inhaber des Steuerlagers gegenüber dem Hauptzollamt schriftlich seinen Verzicht auf den Steuerentlastungsanspruch erklärt.
+
+> (+++ § 47: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
+
 ### § 47a — Steuerentlastung für den Eigenverbrauch
 
 (1) Eine teilweise Entlastung wird auf Antrag für nachweislich versteuerte Energieerzeugnisse gewährt, die unter den Voraussetzungen der §§ 26, 37 Absatz 2 Satz 1 Nummer 2, Satz 2 oder § 44 Absatz 2 zu den dort genannten Zwecken verwendet worden sind.
 
 (2) Die Steuerentlastung für nach Absatz 1 verwendete Energieerzeugnisse beträgt
 
-1. für 1 000 Liter nach § 2 Absatz 1 Satz 1 Nummer 4versteuerte Energieerzeugnisse140,40 EUR,
+1.
 
-2. für 1 000 Liter nach § 2 Absatz 3 Satz 1 Nummer 1 oder Nummer 3 versteuerte Energieerzeugnisse40,35 EUR,
+| für 1 000 Liter nach § 2 Absatz 1 Satz 1 Nummer 4 versteuerte Energieerzeugnisse | 140,40 EUR, |
+| --- | --- |
 
-3. für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 2 versteuerte Energieerzeugnisse10,00 EUR,
+2.
 
-4. für 1 Megawattstunde nach § 2 Absatz 3 Satz 1 Nummer 4 versteuerte Energieerzeugnisse4,96 EUR,
+| für 1 000 Liter nach § 2 Absatz 3 Satz 1 Nummer 1 oder Nummer 3 versteuerte Energieerzeugnisse | 40,35 EUR, |
+| --- | --- |
 
-5. für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 5 versteuerte Energieerzeugnisse60,60 EUR,
+3.
 
-6. für 1 Gigajoule nach § 2 Absatz 1 Nummer 9, 10 oder Absatz 4a versteuerte Energieerzeugnisse0,16 EUR.
+| für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 2 versteuerte Energieerzeugnisse | 10,00 EUR, |
+| --- | --- |
+
+4.
+
+| für 1 Megawattstunde nach § 2 Absatz 3 Satz 1 Nummer 4 versteuerte Energieerzeugnisse | 4,96 EUR, |
+| --- | --- |
+
+5.
+
+| für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 5 versteuerte Energieerzeugnisse | 60,60 EUR, |
+| --- | --- |
+
+6.
+
+| für 1 Gigajoule nach § 2 Absatz 1 Nummer 9, 10 oder Absatz 4a versteuerte Energieerzeugnisse | 0,16 EUR. |
+| --- | --- |
+
+Eine weitere Steuerentlastung kann für diese Energieerzeugnisse nicht gewährt werden.
 
 (3) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse verwendet hat.
 
 (4) Die Steuerentlastung wird gewährt nach Maßgabe und bis zum Auslaufen der hierfür erforderlichen Freistellungsanzeige bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014. Das Auslaufen der Freistellungsanzeige wird vom Bundesministerium der Finanzen im Bundesgesetzblatt gesondert bekannt gegeben.
 
-> (+++ § 47a Abs. 2 Satz 1 Nr. 1: Zur Anwendung vgl. § 68 Abs. 3 +++)
+> (+++ § 47a: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
-### § 48 — Steuerentlastung bei Vermischungen von gekennzeichnetem mit anderem
-Gasöl
+### § 48 — Steuerentlastung bei Vermischungen von gekennzeichnetem mit anderem Gasöl
 
 (1) Eine Steuerentlastung wird auf Antrag gewährt für nachweislich versteuerte Anteile in Gemischen aus ordnungsgemäß gekennzeichnetem Gasöl und anderem Gasöl bis auf den Betrag nach dem Steuersatz des § 2 Abs. 3 Satz 1 Nr. 1, wenn die Gemische
 
@@ -1107,7 +1513,11 @@ Gasöl
 
 2. nachweislich verheizt oder nach § 2 Abs. 3 Satz 1 Nr. 1 versteuertem Gasöl zugeführt worden sind.
 
+Dies gilt nicht für die Anteile von Gemischen, die bei Kraftstoffkontrollen in Fahrzeugen oder Antriebsanlagen festgestellt worden sind.
+
 (2) Entlastungsberechtigt ist der Inhaber des Betriebes, der vom Hauptzollamt zum Spülen zugelassen ist, für versehentlich entstandene Gemische der Verfügungsberechtigte.
+
+> (+++ § 48: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ### § 49 — Steuerentlastung für zum Verheizen verwendete Energieerzeugnisse
 
@@ -1119,11 +1529,13 @@ Gasöl
 
 2. nach § 2 Absatz 1 Nummer 8 Buchstabe a versteuerte Flüssiggase bis auf den Betrag nach dem Steuersatz des § 2 Absatz 3 Satz 1 Nummer 5,
 
+soweit sie nachweislich zum Verheizen abgegeben worden sind.
+
 (3) Eine Steuerentlastung wird auf Antrag gewährt für nachweislich nach § 2 Absatz 1 Nummer 1 bis 3 versteuerte Energieerzeugnisse bis auf den Betrag nach dem Steuersatz des § 2 Absatz 3 Satz 1 Nummer 1 Buchstabe b, soweit sie zu gewerblichen Zwecken nachweislich verheizt worden sind.
 
 (4) Entlastungsberechtigt ist, wer die Energieerzeugnisse nach Absatz 1 oder Absatz 3 verwendet oder die Energieerzeugnisse nach Absatz 2 abgegeben hat. Die Steuerentlastung wird nur gewährt, wenn der Entlastungsbetrag mindestens 50 Euro im Kalenderjahr beträgt.
 
-> (+++ § 49: Zur Anwendung vgl. § 68 Abs. 5 +++)
+> (+++ § 49: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ### § 50 — (weggefallen)
 
@@ -1131,9 +1543,19 @@ Gasöl
 
 (1) Eine Steuerentlastung wird auf Antrag gewährt für Energieerzeugnisse, die nachweislich nach § 2 Absatz 1 Nummer 9 und 10, Absatz 3 Satz 1 oder Absatz 4a versteuert worden sind und
 
-1. von einem Unternehmen des Produzierenden Gewerbes im Sinne des § 2 Nr. 3 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378, 2000 I S. 147), das zuletzt durch Artikel 2 des Gesetzes vom 1. März 2011 (BGBl. I S. 282) geändert worden ist, in der jeweils geltenden Fassunga)für die Herstellung von Glas und Glaswaren, keramischen Erzeugnissen, keramischen Wand- und Bodenfliesen und -platten, Ziegeln und sonstiger Baukeramik, Zement, Kalk und gebranntem Gips, Erzeugnissen aus Beton, Zement und Gips, keramisch gebundenen Schleifkörpern, mineralischen Isoliermaterialien und Erzeugnissen aus mineralischen Isoliermaterialien, Katalysatorenträgern aus mineralischen Stoffen, Waren aus Asphalt und bituminösen Erzeugnissen, Waren aus Graphit oder anderen Kohlenstoffen, Erzeugnissen aus Porenbetonerzeugnissen zum Trocknen, Kalzinieren, Brennen, Schmelzen, Erwärmen, Warmhalten, Entspannen, Tempern oder Sintern der vorgenannten Erzeugnisse oder der zu ihrer Herstellung verwendeten Vorprodukte,b)für die Metallerzeugung und -bearbeitung sowie im Rahmen der Herstellung von Metallerzeugnissen für die Herstellung von Schmiede-, Press-, Zieh- und Stanzteilen, gewalzten Ringen und pulvermetallurgischen Erzeugnissen und zur Oberflächenveredlung und Wärmebehandlung,c)für chemische Reduktionsverfahren,d)gleichzeitig zu Heizzwecken und zu anderen Zwecken als als Heiz- oder Kraftstoff, für die Herstellung von Glas und Glaswaren, keramischen Erzeugnissen, keramischen Wand- und Bodenfliesen und -platten, Ziegeln und sonstiger Baukeramik, Zement, Kalk und gebranntem Gips, Erzeugnissen aus Beton, Zement und Gips, keramisch gebundenen Schleifkörpern, mineralischen Isoliermaterialien und Erzeugnissen aus mineralischen Isoliermaterialien, Katalysatorenträgern aus mineralischen Stoffen, Waren aus Asphalt und bituminösen Erzeugnissen, Waren aus Graphit oder anderen Kohlenstoffen, Erzeugnissen aus Porenbetonerzeugnissen zum Trocknen, Kalzinieren, Brennen, Schmelzen, Erwärmen, Warmhalten, Entspannen, Tempern oder Sintern der vorgenannten Erzeugnisse oder der zu ihrer Herstellung verwendeten Vorprodukte, für die Metallerzeugung und -bearbeitung sowie im Rahmen der Herstellung von Metallerzeugnissen für die Herstellung von Schmiede-, Press-, Zieh- und Stanzteilen, gewalzten Ringen und pulvermetallurgischen Erzeugnissen und zur Oberflächenveredlung und Wärmebehandlung, für chemische Reduktionsverfahren, gleichzeitig zu Heizzwecken und zu anderen Zwecken als als Heiz- oder Kraftstoff,
+1. von einem Unternehmen des Produzierenden Gewerbes im Sinne des § 2 Nr. 3 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378, 2000 I S. 147), das zuletzt durch Artikel 2 des Gesetzes vom 1. März 2011 (BGBl. I S. 282) geändert worden ist, in der jeweils geltenden Fassung
+
+a) für die Herstellung von Glas und Glaswaren, keramischen Erzeugnissen, keramischen Wand- und Bodenfliesen und -platten, Ziegeln und sonstiger Baukeramik, Zement, Kalk und gebranntem Gips, Erzeugnissen aus Beton, Zement und Gips, keramisch gebundenen Schleifkörpern, mineralischen Isoliermaterialien und Erzeugnissen aus mineralischen Isoliermaterialien, Katalysatorenträgern aus mineralischen Stoffen, Waren aus Asphalt und bituminösen Erzeugnissen, Waren aus Graphit oder anderen Kohlenstoffen, Erzeugnissen aus Porenbetonerzeugnissen zum Trocknen, Kalzinieren, Brennen, Schmelzen, Erwärmen, Warmhalten, Entspannen, Tempern oder Sintern der vorgenannten Erzeugnisse oder der zu ihrer Herstellung verwendeten Vorprodukte,
+
+b) für die Metallerzeugung und -bearbeitung sowie im Rahmen der Herstellung von Metallerzeugnissen für die Herstellung von Schmiede-, Press-, Zieh- und Stanzteilen, gewalzten Ringen und pulvermetallurgischen Erzeugnissen und zur Oberflächenveredlung und Wärmebehandlung,
+
+c) für chemische Reduktionsverfahren,
+
+d) gleichzeitig zu Heizzwecken und zu anderen Zwecken als als Heiz- oder Kraftstoff,
 
 2. für die thermische Abfall- oder Abluftbehandlung
+
+verheizt worden sind.
 
 (1a) Abweichend von Absatz 1 beträgt die Steuerentlastung ab dem 1. Januar 2009 für nachweislich nach § 2 Abs. 3 Satz 1 Nr. 1 Buchstabe a versteuerte Energieerzeugnisse 61,35 Euro für 1 000 Liter. Eine weitere Steuerentlastung kann für diese Energieerzeugnisse nicht gewährt werden.
 
@@ -1144,6 +1566,8 @@ Gasöl
 (1) Eine Steuerentlastung wird auf Antrag gewährt für nachweislich versteuerte Energieerzeugnisse, die zu den in § 27 genannten Zwecken verwendet worden sind. In den Fällen des § 27 Abs. 1 Satz 1 Nr. 1 und 2 wird die Steuerentlastung für Energieerzeugnisse der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur nur gewährt, wenn diese ordnungsgemäß gekennzeichnet sind.
 
 (2) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse verwendet hat.
+
+> (+++ § 52: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ### § 53 — Steuerentlastung für die Stromerzeugung
 
@@ -1157,6 +1581,8 @@ Gasöl
 
 3. Zusatzfeuerungen, soweit die damit erzeugte thermische Energie nicht zur Stromerzeugung genutzt, sondern vor der Wärmekraftmaschine, insbesondere einer Dampfturbine oder einem Stirlingmotor, ausgekoppelt wird.
 
+Abluftbehandlungsanlagen im Sinn des Satzes 3 Nummer 2 sind insbesondere Rauchgasentschwefelungsanlagen, Rauchgasentstickungsanlagen sowie Kombinationen davon.
+
 (3) Abweichend von Absatz 1 beträgt die Steuerentlastung für nachweislich nach
 
 1. § 2 Absatz 1 Nummer 1 Buchstabe a versteuerte Energieerzeugnisse 654,50 Euro für 1 000 Liter,
@@ -1165,7 +1591,11 @@ Gasöl
 
 3. § 2 Absatz 3 Satz 1 Nummer 1 Buchstabe a versteuerte Energieerzeugnisse 61,35 Euro für 1 000 Liter.
 
+Eine weitere Steuerentlastung kann für diese Energieerzeugnisse nicht gewährt werden.
+
 (4) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse zur Stromerzeugung verwendet hat. Verwender im Sinn des Satzes 1 ist nur diejenige Person, die die Energieerzeugnisse zum Betrieb einer Stromerzeugungsanlage in ihr einsetzt.
+
+> (+++ § 53: Zur Anwendung vgl. § 68 F 2026-04-24 +++)
 
 ### § 53a — Steuerentlastung für die gekoppelte Erzeugung von Kraft und Wärme
 
@@ -1173,13 +1603,27 @@ Gasöl
 
 (2) Die Steuerentlastung nach Absatz 1 beträgt
 
-1. für 1 000 Liter nach § 2 Absatz 3Satz 1 Nummer 1 oder Nummer 3versteuerte Energieerzeugnisse40,35 EUR,
+1.
 
-2. für 1 000 Kilogramm nach § 2Absatz 3 Satz 1 Nummer 2versteuerte Energieerzeugnisse10,00 EUR,
+| für 1 000 Liter nach § 2 Absatz 3 Satz 1 Nummer 1 oder Nummer 3 versteuerte Energieerzeugnisse | 40,35 EUR, |
+| --- | --- |
 
-3. für 1 Megawattstunde nach § 2Absatz 3 Satz 1 Nummer 4versteuerte Energieerzeugnisse4,42 EUR,
+2.
 
-4. für 1 000 Kilogramm nach § 2Absatz 3 Satz 1 Nummer 5versteuerte Energieerzeugnisse60,60 EUR.
+| für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 2 versteuerte Energieerzeugnisse | 10,00 EUR, |
+| --- | --- |
+
+3.
+
+| für 1 Megawattstunde nach § 2 Absatz 3 Satz 1 Nummer 4 versteuerte Energieerzeugnisse | 4,42 EUR, |
+| --- | --- |
+
+4.
+
+| für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 5 versteuerte Energieerzeugnisse | 60,60 EUR. |
+| --- | --- |
+
+Eine weitere Steuerentlastung kann für diese Energieerzeugnisse nicht gewährt werden.
 
 (3) Werden im Fall des Absatzes 1 die Energieerzeugnisse von einem Unternehmen des Produzierenden Gewerbes im Sinn des § 2 Nummer 3 des Stromsteuergesetzes oder von einem Unternehmen der Land- und Forstwirtschaft im Sinn des § 2 Nummer 5 des Stromsteuergesetzes zu betrieblichen Zwecken verheizt, gilt Absatz 2 mit der Maßgabe, dass die Steuerentlastung
 
@@ -1191,15 +1635,32 @@ Gasöl
 
 (5) Die Steuerentlastung nach Absatz 4 beträgt
 
-1. für 1 000 Liter nach § 2 Absatz 3 Satz 1 Nummer 1 oder Nummer 3 versteuerte Energieerzeugnisse40,35 EUR,
+1.
 
-2. für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 2 versteuerte Energieerzeugnisse4,00 EUR,
+| für 1 000 Liter nach § 2 Absatz 3 Satz 1 Nummer 1 oder Nummer 3 versteuerte Energieerzeugnisse | 40,35 EUR, |
+| --- | --- |
 
-3. für 1 Megawattstunde nach § 2 Absatz 3 Satz 1 Nummer 4 versteuerte Energieerzeugnisse4,42 EUR,
+2.
 
-4. für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 5 versteuerte Energieerzeugnisse19,60 EUR,
+| für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 2 versteuerte Energieerzeugnisse | 4,00 EUR, |
+| --- | --- |
 
-5. für 1 Gigajoule nach § 2 Absatz 1 Nummer 9 und 10 oder Absatz 4a versteuerte Energieerzeugnisse0,16 EUR.
+3.
+
+| für 1 Megawattstunde nach § 2 Absatz 3 Satz 1 Nummer 4 versteuerte Energieerzeugnisse | 4,42 EUR, |
+| --- | --- |
+
+4.
+
+| für 1 000 Kilogramm nach § 2 Absatz 3 Satz 1 Nummer 5 versteuerte Energieerzeugnisse | 19,60 EUR, |
+| --- | --- |
+
+5.
+
+| für 1 Gigajoule nach § 2 Absatz 1 Nummer 9 und 10 oder Absatz 4a versteuerte Energieerzeugnisse | 0,16 EUR. |
+| --- | --- |
+
+Eine weitere Steuerentlastung kann für diese Energieerzeugnisse nicht gewährt werden.
 
 (6) (weggefallen)
 
@@ -1223,6 +1684,13 @@ Gasöl
 
 (1a) Absatz 1 gilt für Umwandlungs- oder Verteilverluste nur dann, wenn Unternehmen des Produzierenden Gewerbes im Sinne des § 2 Nummer 3 des Stromsteuergesetzes oder Unternehmen der Land- und Forstwirtschaft im Sinne des § 2 Nummer 5 des Stromsteuergesetzes mit der erzeugten Wärme Unternehmen des Produzierenden Gewerbes oder Unternehmen der Land- und Forstwirtschaft beliefern, die die Wärme nicht zum Ausgleich von Verlusten beziehen. Satz 1 ist nur anzuwenden, wenn die Wärme an Dritte weitergeliefert wird.
 
+(2) Die Steuerentlastung beträgt
+
+| 1. | für 1 000 l nach § 2 Absatz 3 Satz 1 Nummer 1 oder Nummer 3 versteuerte Energieerzeugnisse | 15,34 EUR, |
+| --- | --- | --- |
+| 2. | für 1 MWh nach § 2 Absatz 3 Satz 1 Nummer 4 versteuerte Energieerzeugnisse | 1,38 EUR, |
+| 3. | für 1 000 kg nach § 2 Absatz 3 Satz 1 Nummer 5 versteuerte Energieerzeugnisse | 15,15 EUR. |
+
 (3) Eine Steuerentlastung wird nur gewährt, soweit der Entlastungsbetrag nach Absatz 2 im Kalenderjahr den Betrag von 250 Euro übersteigt.
 
 (4) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse verwendet hat.
@@ -1241,19 +1709,85 @@ Gasöl
 
 3. in Kraftfahrzeugen in Verkehren nach § 1 Nr. 4 Buchstabe d, g und i der Freistellungs-Verordnung vom 30. August 1962 (BGBl. I S. 601), die zuletzt durch Artikel 1 der Verordnung vom 30. Juni 1989 (BGBl. I S. 1273) geändert worden ist, in der jeweils geltenden Fassung
 
+verwendet worden sind, wenn in der Mehrzahl der Beförderungsfälle eines Verkehrsmittels die gesamte Reiseweite 50 Kilometer oder die gesamte Reisezeit eine Stunde nicht übersteigt. Satz 1 gilt nicht für die Steuer nach § 21. Die Steuerentlastung wird nur für Energieerzeugnisse oder den Anteil der Energieerzeugnisse nach Satz 1 gewährt, die im Steuergebiet nach § 1 Absatz 1 Satz 2 verwendet worden sind.
+
 (2) Die Steuerentlastung beträgt
 
-1. für 1 000 Liter Benzine nach § 2 Absatz 1 Nummer 1 oder für 1 000 Liter Gasöle nach § 2 Absatz 1 Nummer 454,02 EUR,
+1.
 
-2. für 1 000 kg Flüssiggase nach § 2 Absatz 2 Nummer 2 a)bis zum 31. Dezember 201813,37 EUR,b)vom 1. Januar 2019 bis zum 31. Dezember 201916,77 EUR,c)vom 1. Januar 2020 bis zum 31. Dezember 202020,17 EUR,d)vom 1. Januar 2021 bis zum 31. Dezember 202123,56 EUR,e)vom 1. Januar 2022 bis zum 31. Dezember 202227,00 EUR,für 1 000 kg Flüssiggase nach § 2 Absatz 1 Nummer 8 Buchstabe a f)ab dem 1. Januar 202330,33 EUR, bis zum 31. Dezember 201813,37 EUR, vom 1. Januar 2019 bis zum 31. Dezember 201916,77 EUR, vom 1. Januar 2020 bis zum 31. Dezember 202020,17 EUR, vom 1. Januar 2021 bis zum 31. Dezember 202123,56 EUR, vom 1. Januar 2022 bis zum 31. Dezember 202227,00 EUR, ab dem 1. Januar 202330,33 EUR,
+| für 1 000 Liter Benzine nach § 2 Absatz 1 Nummer 1 oder für 1 000 Liter Gasöle nach § 2 Absatz 1 Nummer 4 | 54,02 EUR, |
+| --- | --- |
 
-3. für 1 Megawattstunde Erdgas oder 1 Megawattstunde gasförmige Kohlenwasserstoffe nach § 2 Absatz 2 Nummer 1 a)bis zum 31. Dezember 20231,00 EUR,b)vom 1. Januar 2024 bis zum 31. Dezember 20241,32 EUR,c)vom 1. Januar 2025 bis zum 31. Dezember 20251,64 EUR,d)vom 1. Januar 2026 bis zum 31. Dezember 20261,97 EUR,e)ab dem 1. Januar 20272,36 EUR.Satz 1 gilt für Energieerzeugnisse nach § 2 Absatz 4 sinngemäß. bis zum 31. Dezember 20231,00 EUR, vom 1. Januar 2024 bis zum 31. Dezember 20241,32 EUR, vom 1. Januar 2025 bis zum 31. Dezember 20251,64 EUR, vom 1. Januar 2026 bis zum 31. Dezember 20261,97 EUR, ab dem 1. Januar 20272,36 EUR.
+2. für 1 000 kg Flüssiggase nach § 2 Absatz 2 Nummer 2
+
+a)
+
+| bis zum 31. Dezember 2018 | 13,37 EUR, |
+| --- | --- |
+
+b)
+
+| vom 1. Januar 2019 bis zum 31. Dezember 2019 | 16,77 EUR, |
+| --- | --- |
+
+c)
+
+| vom 1. Januar 2020 bis zum 31. Dezember 2020 | 20,17 EUR, |
+| --- | --- |
+
+d)
+
+| vom 1. Januar 2021 bis zum 31. Dezember 2021 | 23,56 EUR, |
+| --- | --- |
+
+e)
+
+| vom 1. Januar 2022 bis zum 31. Dezember 2022 | 27,00 EUR, |
+| --- | --- |
+
+für 1 000 kg Flüssiggase nach § 2 Absatz 1 Nummer 8 Buchstabe a
+
+f)
+
+| ab dem 1. Januar 2023 | 30,33 EUR, |
+| --- | --- |
+
+3. für 1 Megawattstunde Erdgas oder 1 Megawattstunde gasförmige Kohlenwasserstoffe nach § 2 Absatz 2 Nummer 1
+
+a)
+
+| bis zum 31. Dezember 2023 | 1,00 EUR, |
+| --- | --- |
+
+b)
+
+| vom 1. Januar 2024 bis zum 31. Dezember 2024 | 1,32 EUR, |
+| --- | --- |
+
+c)
+
+| vom 1. Januar 2025 bis zum 31. Dezember 2025 | 1,64 EUR, |
+| --- | --- |
+
+d)
+
+| vom 1. Januar 2026 bis zum 31. Dezember 2026 | 1,97 EUR, |
+| --- | --- |
+
+e)
+
+| ab dem 1. Januar 2027 | 2,36 EUR. |
+| --- | --- |
+
+Satz 1 gilt für Energieerzeugnisse nach § 2 Absatz 4 sinngemäß.
 
 (3) Eine Steuerentlastung wird nur gewährt, wenn der Entlastungsbetrag nach Absatz 2 mindestens 50 Euro im Kalenderjahr beträgt.
 
 (4) Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse verwendet hat.
 
 (5) Die Steuerentlastung wird gewährt nach Maßgabe und bis zum Auslaufen der hierfür erforderlichen Freistellungsanzeige bei der Europäischen Kommission nach der Verordnung (EU) Nr. 651/2014. Das Auslaufen der Freistellungsanzeige ist vom Bundesministerium der Finanzen im Bundesgesetzblatt gesondert bekannt zu geben.
+
+> (+++ § 56: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ### § 57 — Steuerentlastung für Betriebe der Land- und Forstwirtschaft
 
@@ -1265,9 +1799,17 @@ Gasöl
 
 3. Sonderfahrzeugen
 
+bei der Ausführung von Arbeiten zur Gewinnung pflanzlicher oder tierischer Erzeugnisse durch Bodenbewirtschaftung oder durch mit Bodenbewirtschaftung verbundene Tierhaltung verwendet worden sind. Eine Steuerentlastung wird abweichend von Satz 1 ebenfalls gewährt, wenn nach § 2 Absatz 1 Nummer 4 versteuerte Gasöle sowie ihnen nach § 2 Absatz 4 gleichgestellte Energieerzeugnisse in Betrieben der Imkerei zum Betrieb auch anderer als der dort aufgeführten Fahrzeuge verwendet worden sind. Eine Steuerentlastung wird jährlich für höchstens 15 Liter nach § 2 Absatz 1 Nummer 4 versteuerte Gasöle sowie ihnen nach § 2 Absatz 4 gleichgestellte Energieerzeugnisse je Bienenvolk gewährt.
+
 (2) Betriebe der Land- und Forstwirtschaft im Sinne des Absatzes 1 sind
 
-1. Betriebe, die durch Bodenbewirtschaftung oder durch mit Bodenbewirtschaftung verbundene Tierhaltung pflanzliche oder tierische Erzeugnisse gewinnen unda)aus denen natürliche Personen Einkünfte nach § 13 Abs. 1 Nr. 1 des Einkommensteuergesetzes erzielen oderb)deren Inhaber eine Personenvereinigung, eine juristische Person des privaten Rechts oder eine Hauberg-, Wald-, Forst- oder Laubgenossenschaft oder eine ähnliche Realgemeinde im Sinne des § 13 Absatz 1 Nummer 4 des Einkommensteuergesetzes ist und bei denen im Falle der Gewinnung tierischer Erzeugnisse die mit der Bodenbewirtschaftung verbundene Tierhaltung die Grenzen des § 241 des Bewertungsgesetzes in der Fassung der Bekanntmachung vom 1. Februar 1991 (BGBl. I S. 230), das zuletzt durch Artikel 31 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 411) geändert worden ist, in der jeweils geltenden Fassung nicht überschreitet oderc)deren Inhaber eine Körperschaft, Personenvereinigung oder Vermögensmasse ist, die ausschließlich und unmittelbar kirchliche, gemeinnützige oder mildtätige Zwecke verfolgt, aus denen natürliche Personen Einkünfte nach § 13 Abs. 1 Nr. 1 des Einkommensteuergesetzes erzielen oder deren Inhaber eine Personenvereinigung, eine juristische Person des privaten Rechts oder eine Hauberg-, Wald-, Forst- oder Laubgenossenschaft oder eine ähnliche Realgemeinde im Sinne des § 13 Absatz 1 Nummer 4 des Einkommensteuergesetzes ist und bei denen im Falle der Gewinnung tierischer Erzeugnisse die mit der Bodenbewirtschaftung verbundene Tierhaltung die Grenzen des § 241 des Bewertungsgesetzes in der Fassung der Bekanntmachung vom 1. Februar 1991 (BGBl. I S. 230), das zuletzt durch Artikel 31 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 411) geändert worden ist, in der jeweils geltenden Fassung nicht überschreitet oder deren Inhaber eine Körperschaft, Personenvereinigung oder Vermögensmasse ist, die ausschließlich und unmittelbar kirchliche, gemeinnützige oder mildtätige Zwecke verfolgt,
+1. Betriebe, die durch Bodenbewirtschaftung oder durch mit Bodenbewirtschaftung verbundene Tierhaltung pflanzliche oder tierische Erzeugnisse gewinnen und
+
+a) aus denen natürliche Personen Einkünfte nach § 13 Abs. 1 Nr. 1 des Einkommensteuergesetzes erzielen oder
+
+b) deren Inhaber eine Personenvereinigung, eine juristische Person des privaten Rechts oder eine Hauberg-, Wald-, Forst- oder Laubgenossenschaft oder eine ähnliche Realgemeinde im Sinne des § 13 Absatz 1 Nummer 4 des Einkommensteuergesetzes ist und bei denen im Falle der Gewinnung tierischer Erzeugnisse die mit der Bodenbewirtschaftung verbundene Tierhaltung die Grenzen des § 241 des Bewertungsgesetzes in der Fassung der Bekanntmachung vom 1. Februar 1991 (BGBl. I S. 230), das zuletzt durch Artikel 31 des Gesetzes vom 22. Dezember 2023 (BGBl. 2023 I Nr. 411) geändert worden ist, in der jeweils geltenden Fassung nicht überschreitet oder
+
+c) deren Inhaber eine Körperschaft, Personenvereinigung oder Vermögensmasse ist, die ausschließlich und unmittelbar kirchliche, gemeinnützige oder mildtätige Zwecke verfolgt,
 
 2. Imkereien, aus denen natürliche Personen Einkünfte nach § 13 Abs. 1 Nr. 2 des Einkommensteuergesetzes erzielen oder deren Inhaber eine Personenvereinigung oder eine juristische Person des privaten Rechts ist,
 
@@ -1309,6 +1851,8 @@ Gasöl
 
 (4) Der Lieferung von Energieerzeugnissen an die ausländischen Streitkräfte oder Hauptquartiere steht die Abgabe an zum Bezug berechtigte Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere gegen besondere Gutscheine oder im Rahmen eines Tankkartenverfahrens gleich.
 
+> (+++ §§ 58 u. 58a: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
+
 ### § 58a — Steuerentlastung im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik (GSVP)
 
 (1) Eine Steuerentlastung wird auf Antrag gewährt für nachweislich versteuerte Energieerzeugnisse, die
@@ -1317,7 +1861,11 @@ Gasöl
 
 2. die für den Gebrauch oder Verbrauch dieser Streitkräfte oder ihres zivilen Begleitpersonals oder für die Versorgung ihrer Kasinos oder Kantinen verwendet werden,
 
+wenn diese Streitkräfte im Steuergebiet an einer Verteidigungsanstrengung teilnehmen, die zur Durchführung einer Tätigkeit der Europäischen Union im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik unternommen wird. Entlastungsberechtigt ist derjenige, der die Energieerzeugnisse geliefert hat.
+
 (2) Den in Absatz 1 genannten Streitkräften und Personen wird auf Antrag die Steuer für Energieerzeugnisse vergütet, die sie als Kraftstoff für den Betrieb ihrer Kraftfahrzeuge aus öffentlichen Tankstellen erworben haben.
+
+> (+++ §§ 58 u. 58a: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ### § 59 — Steuervergütung für Diplomatenbenzin und -dieselkraftstoff
 
@@ -1334,6 +1882,8 @@ Gasöl
 1. Deutsche oder solche Staatenlose und Ausländer, die ihren ständigen Wohnsitz im Geltungsbereich dieses Gesetzes hatten, ehe sie zu den in Absatz 2 Nr. 2 genannten Personen gehörten,
 
 2. Personen, die im Geltungsbereich dieses Gesetzes eine private Erwerbstätigkeit ausüben.
+
+> (+++ § 59: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ### § 60 — Steuerentlastung bei Zahlungsausfall
 
@@ -1356,6 +1906,8 @@ Gasöl
 3. Nachweise über die eingetretene Zahlungsunfähigkeit des Warenempfängers.
 
 (3) Die Steuerentlastung erfolgt unter der auflösenden Bedingung einer nachträglichen Leistung des Warenempfängers. Der Verkäufer hat dem Hauptzollamt nachträgliche Leistungen des Warenempfängers unverzüglich anzuzeigen. Führt die Leistung nicht zum Erlöschen der Forderung des Verkäufers, vermindert sich die Erstattung oder Vergütung um den Teil der Teilleistung, der dem Steueranteil an der ausgefallenen Forderung entspricht. Das Hauptzollamt kann anordnen, dass der Verkäufer seine Forderung gegen den Warenempfänger in Höhe des ausgefallenen Steuerbetrages an die Bundesrepublik Deutschland (Bundesfinanzverwaltung) abtritt.
+
+> (+++ § 60: Zur Anwendung vgl. § 68 F 2022-05-24 u. F 2026-04-24 +++)
 
 ## Kapitel 6: Schlussbestimmungen
 
@@ -1427,23 +1979,127 @@ Ordnungswidrig im Sinne des § 381 Abs. 1 Nr. 1 der Abgabenordnung handelt, wer 
 
 2. (weggefallen)
 
-3. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 1 bis 3b zu erlassen und dabei insbesonderea)die Begriffe der §§ 1 bis 2 näher zu bestimmen sowie Bestimmungen zu den in § 1a genannten Bemessungsgrundlagen zu erlassen,b)für Energieerzeugnisse nach § 1 Abs. 3 unter Berücksichtigung der Heizwertunterschiede abweichend von § 2 Abs. 4 besondere Steuersätze festzusetzen,c)die Begriffe des § 3 näher zu bestimmen, Vorgaben zur Ermittlung des Monats- oder Jahresnutzungsgrads, zur Abgrenzung des Kraft-Wärme-Kopplungsprozesses sowie zur Anmeldepflicht zu machen und den Betreibern von Anlagen nach § 3 Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,d)Näheres zu den sonstigen begünstigten Anlagen nach § 3a zu bestimmen und Betreibern von solchen Anlagen Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,e)die Begriffe des § 3b näher zu bestimmen und für die Mitteilungspflichten die Form, den Inhalt, den Umfang und die Art und Weise der Übermittlung festzulegen sowie besondere Bestimmungen, einschließlich der Fristen, innerhalb derer die Angaben zu machen sind, zu erlassen, die Begriffe der §§ 1 bis 2 näher zu bestimmen sowie Bestimmungen zu den in § 1a genannten Bemessungsgrundlagen zu erlassen, für Energieerzeugnisse nach § 1 Abs. 3 unter Berücksichtigung der Heizwertunterschiede abweichend von § 2 Abs. 4 besondere Steuersätze festzusetzen, die Begriffe des § 3 näher zu bestimmen, Vorgaben zur Ermittlung des Monats- oder Jahresnutzungsgrads, zur Abgrenzung des Kraft-Wärme-Kopplungsprozesses sowie zur Anmeldepflicht zu machen und den Betreibern von Anlagen nach § 3 Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen, Näheres zu den sonstigen begünstigten Anlagen nach § 3a zu bestimmen und Betreibern von solchen Anlagen Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen, die Begriffe des § 3b näher zu bestimmen und für die Mitteilungspflichten die Form, den Inhalt, den Umfang und die Art und Weise der Übermittlung festzulegen sowie besondere Bestimmungen, einschließlich der Fristen, innerhalb derer die Angaben zu machen sind, zu erlassen,
+3. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 1 bis 3b zu erlassen und dabei insbesondere
 
-4. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 4 bis 9 zu erlassen und dabei insbesonderea)das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnis- und das Steuerlagerverfahren im Übrigen näher zu regeln, eine Mindestumschlagsmenge und eine Mindestlagerdauer vorzusehen und bei einer Gefährdung der Steuerbelange eine Sicherheit bis zur Höhe des Steuerwerts des tatsächlichen Steuerlagerbestands zu verlangen oder das Steuerlager unter amtlichen Verschluss zu nehmen,b)die Lager- und Herstellungshandlungen näher zu umschreiben sowie zu bestimmen, welche Räume, Flächen, Anlagen und Betriebsteile in das Steuerlager einzubeziehen sind,c)für die Lagerung von Energieerzeugnissen unter Steueraussetzung in einer Freizone abweichend von § 7 geringere Anforderungen zu stellen, wenn dies wegen der besonderen Verhältnisse in der Freizone erforderlich erscheint und die Steuerbelange gesichert sind,d)dem Hersteller für die Herstellung von Energieerzeugnissen außerhalb eines Herstellungsbetriebes besondere Pflichten aufzuerlegen, das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnis- und das Steuerlagerverfahren im Übrigen näher zu regeln, eine Mindestumschlagsmenge und eine Mindestlagerdauer vorzusehen und bei einer Gefährdung der Steuerbelange eine Sicherheit bis zur Höhe des Steuerwerts des tatsächlichen Steuerlagerbestands zu verlangen oder das Steuerlager unter amtlichen Verschluss zu nehmen, die Lager- und Herstellungshandlungen näher zu umschreiben sowie zu bestimmen, welche Räume, Flächen, Anlagen und Betriebsteile in das Steuerlager einzubeziehen sind, für die Lagerung von Energieerzeugnissen unter Steueraussetzung in einer Freizone abweichend von § 7 geringere Anforderungen zu stellen, wenn dies wegen der besonderen Verhältnisse in der Freizone erforderlich erscheint und die Steuerbelange gesichert sind, dem Hersteller für die Herstellung von Energieerzeugnissen außerhalb eines Herstellungsbetriebes besondere Pflichten aufzuerlegen,
+a) die Begriffe der §§ 1 bis 2 näher zu bestimmen sowie Bestimmungen zu den in § 1a genannten Bemessungsgrundlagen zu erlassen,
 
-5. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 9a bis 14 zu erlassen und dabei insbesondere a)das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen sowie das Verfahren des Bezugs von Energieerzeugnissen als registrierter Empfänger näher zu regeln,b)das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen sowie das Verfahren des Versands von Energieerzeugnissen durch registrierte Versender näher zu regeln und dabei vorzusehen, den Versand vom Ort der Einfuhr nur dann zuzulassen, wenn steuerliche Belange dem nicht entgegenstehen,c)das Verfahren der Beförderung von Energieerzeugnissen unter Steueraussetzung unter Berücksichtigung der Artikel 20 bis 31 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln und dabei das Verfahren abweichend von § 9d zu regeln sowie für Beförderungen unter Steueraussetzung im Steuergebiet Vereinfachungen zuzulassen,d)zur Durchführung von Artikel 12 der Systemrichtlinie das Verfahren zum Bezug, zur Beförderung und zur Abgabe von Energieerzeugnissen mit Freistellungsbescheinigung näher zu regeln und bei Beförderungen im Steuergebiet anstelle der Freistellungsbescheinigung andere Dokumente vorzusehen,e)Inhabern von Steuerlagern und registrierten Empfängern, ausgenommen registrierte Empfänger im Einzelfall nach § 9a Absatz 1 Satz 1 Nummer 2, zu erlauben, Energieerzeugnisse allein durch Inbesitznahme in das Steuerlager oder den Betrieb aufzunehmen,f)das Zulassungsverfahren nach § 14 Absatz 7 Satz 3 und 4 näher zu regeln und dabei insbesondere vorzusehen, dass die Vereinfachung nur zuzulassen ist, wenn der Steuerschuldner eine verbindliche Erklärung darüber abgibt, auf welchen Steuerbetrag je Beförderungsvorgang der Antrag auf Abgabe einer Steueranmeldung entsprechend § 8 Absatz 3 bis 6 beschränkt ist, das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen sowie das Verfahren des Bezugs von Energieerzeugnissen als registrierter Empfänger näher zu regeln, das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen sowie das Verfahren des Versands von Energieerzeugnissen durch registrierte Versender näher zu regeln und dabei vorzusehen, den Versand vom Ort der Einfuhr nur dann zuzulassen, wenn steuerliche Belange dem nicht entgegenstehen, das Verfahren der Beförderung von Energieerzeugnissen unter Steueraussetzung unter Berücksichtigung der Artikel 20 bis 31 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln und dabei das Verfahren abweichend von § 9d zu regeln sowie für Beförderungen unter Steueraussetzung im Steuergebiet Vereinfachungen zuzulassen, zur Durchführung von Artikel 12 der Systemrichtlinie das Verfahren zum Bezug, zur Beförderung und zur Abgabe von Energieerzeugnissen mit Freistellungsbescheinigung näher zu regeln und bei Beförderungen im Steuergebiet anstelle der Freistellungsbescheinigung andere Dokumente vorzusehen, Inhabern von Steuerlagern und registrierten Empfängern, ausgenommen registrierte Empfänger im Einzelfall nach § 9a Absatz 1 Satz 1 Nummer 2, zu erlauben, Energieerzeugnisse allein durch Inbesitznahme in das Steuerlager oder den Betrieb aufzunehmen, das Zulassungsverfahren nach § 14 Absatz 7 Satz 3 und 4 näher zu regeln und dabei insbesondere vorzusehen, dass die Vereinfachung nur zuzulassen ist, wenn der Steuerschuldner eine verbindliche Erklärung darüber abgibt, auf welchen Steuerbetrag je Beförderungsvorgang der Antrag auf Abgabe einer Steueranmeldung entsprechend § 8 Absatz 3 bis 6 beschränkt ist,
+b) für Energieerzeugnisse nach § 1 Abs. 3 unter Berücksichtigung der Heizwertunterschiede abweichend von § 2 Abs. 4 besondere Steuersätze festzusetzen,
 
-6. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 15 bis 19b zu erlassen und dabei insbesondere a)Vorschriften zu § 15a zu dem Erlaubnisverfahren, einschließlich der Zulassung von Vereinfachungen in Form eines Anzeigeverfahrens für Steuerlagerinhaber und registrierte Empfänger sowie von Regelungen zu den Empfangsorten und zur Sicherheitsleistung zu erlassen,b)Vorschriften zu § 15b zu dem Erlaubnisverfahren, einschließlich der Zulassung von Vereinfachungen in Form eines Anzeigeverfahrens für Steuerlagerinhaber und registrierte Versender sowie von Regelungen zu den Versandorten zu erlassen,c)die Begriffe Haupt- und Reservebehälter näher zu bestimmen,d)das Verfahren des Versandhandels näher zu regeln und dabei auf der Grundlage von Vereinbarungen mit anderen Mitgliedstaaten ein abweichendes vereinfachtes Verfahren zuzulassen,e)Vorschriften zu § 18b zu erlassen, insbesondere zu den Anforderungen an den Nachweis,f)die Einzelheiten zur Steueranmeldung (§ 18c) zu bestimmen,g)die Anwendung der Zollvorschriften (§ 19b Absatz 3) näher zu regeln,h)das Verfahren der Beförderung von Waren des steuerrechtlich freien Verkehrs entsprechend den Artikeln 35 bis 42 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des vereinfachten elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln; dabei kann es das Verfahren abweichend von § 15c bestimmen und zur Sicherung des Steueraufkommens Vorschriften hierzu erlassen sowie für Beförderungen von Energieerzeugnissen im Sinn des § 4 nach § 15c Absatz 3 bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten für ein vom Regelverfahren abweichendes vereinfachtes Verfahren zulassen und Ausnahmen von der verpflichtenden Verwendung eines vereinfachten elektronischen Verwaltungsdokuments vorsehen, Vorschriften zu § 15a zu dem Erlaubnisverfahren, einschließlich der Zulassung von Vereinfachungen in Form eines Anzeigeverfahrens für Steuerlagerinhaber und registrierte Empfänger sowie von Regelungen zu den Empfangsorten und zur Sicherheitsleistung zu erlassen, Vorschriften zu § 15b zu dem Erlaubnisverfahren, einschließlich der Zulassung von Vereinfachungen in Form eines Anzeigeverfahrens für Steuerlagerinhaber und registrierte Versender sowie von Regelungen zu den Versandorten zu erlassen, die Begriffe Haupt- und Reservebehälter näher zu bestimmen, das Verfahren des Versandhandels näher zu regeln und dabei auf der Grundlage von Vereinbarungen mit anderen Mitgliedstaaten ein abweichendes vereinfachtes Verfahren zuzulassen, Vorschriften zu § 18b zu erlassen, insbesondere zu den Anforderungen an den Nachweis, die Einzelheiten zur Steueranmeldung (§ 18c) zu bestimmen, die Anwendung der Zollvorschriften (§ 19b Absatz 3) näher zu regeln, das Verfahren der Beförderung von Waren des steuerrechtlich freien Verkehrs entsprechend den Artikeln 35 bis 42 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des vereinfachten elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln; dabei kann es das Verfahren abweichend von § 15c bestimmen und zur Sicherung des Steueraufkommens Vorschriften hierzu erlassen sowie für Beförderungen von Energieerzeugnissen im Sinn des § 4 nach § 15c Absatz 3 bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten für ein vom Regelverfahren abweichendes vereinfachtes Verfahren zulassen und Ausnahmen von der verpflichtenden Verwendung eines vereinfachten elektronischen Verwaltungsdokuments vorsehen,
+c) die Begriffe des § 3 näher zu bestimmen, Vorgaben zur Ermittlung des Monats- oder Jahresnutzungsgrads, zur Abgrenzung des Kraft-Wärme-Kopplungsprozesses sowie zur Anmeldepflicht zu machen und den Betreibern von Anlagen nach § 3 Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,
 
-7. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 20 bis 23 zu erlassen und dabei insbesonderea)die Begriffe des § 23 näher zu bestimmen,b)Näheres über die Anzeigepflicht nach § 23 Abs. 4 zu regeln und besondere Pflichten für die Anzeigepflichtigen vorzusehen, die Begriffe des § 23 näher zu bestimmen, Näheres über die Anzeigepflicht nach § 23 Abs. 4 zu regeln und besondere Pflichten für die Anzeigepflichtigen vorzusehen,
+d) Näheres zu den sonstigen begünstigten Anlagen nach § 3a zu bestimmen und Betreibern von solchen Anlagen Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,
 
-8. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 24 bis 30 zu erlassen und dabei insbesonderea)die Voraussetzungen für die Steuerbefreiungen einschließlich der Begriffe näher zu bestimmen sowie das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Energieerzeugnisse vorzusehen,b)die Verwendung, die Verteilung, das Verbringen und die Ausfuhr aus dem Steuergebiet von steuerfreien Energieerzeugnissen unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu regeln,c)zuzulassen, dass Energieerzeugnisse, die Erlaubnisinhaber in Besitz genommen haben, als in den Betrieb aufgenommen gelten,d)die Teile des Betriebes zu bestimmen, in denen nach § 26 Energieerzeugnisse zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden können,e)die steuerfreie Verwendung nach § 27 Abs. 1 für den Bereich der Binnengewässer einzuschränken,f)vorzusehen, dass Erlaubnisinhaber, die Energieerzeugnisse für Zwecke nach § 27 Abs. 1 steuerfrei verwenden, diese Energieerzeugnisse für nicht steuerfreie Zwecke mit der Maßgabe verwenden dürfen, dass bei ihnen eine Steuer nach dem zutreffenden Steuersatz des § 2 entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln,g)die steuerfreie Verwendung nach § 27 Abs. 2 Nr. 2 und 3 und Abs. 3 auf Betriebe zu beschränken, die durch näher zu bezeichnende Behörden genehmigt wurden, sowie die steuerfreie Verwendung nach § 27 Abs. 3 auch für andere als in § 27 Abs. 2 genannte Energieerzeugnisse zuzulassen, die Voraussetzungen für die Steuerbefreiungen einschließlich der Begriffe näher zu bestimmen sowie das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Energieerzeugnisse vorzusehen, die Verwendung, die Verteilung, das Verbringen und die Ausfuhr aus dem Steuergebiet von steuerfreien Energieerzeugnissen unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu regeln, zuzulassen, dass Energieerzeugnisse, die Erlaubnisinhaber in Besitz genommen haben, als in den Betrieb aufgenommen gelten, die Teile des Betriebes zu bestimmen, in denen nach § 26 Energieerzeugnisse zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden können, die steuerfreie Verwendung nach § 27 Abs. 1 für den Bereich der Binnengewässer einzuschränken, vorzusehen, dass Erlaubnisinhaber, die Energieerzeugnisse für Zwecke nach § 27 Abs. 1 steuerfrei verwenden, diese Energieerzeugnisse für nicht steuerfreie Zwecke mit der Maßgabe verwenden dürfen, dass bei ihnen eine Steuer nach dem zutreffenden Steuersatz des § 2 entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln, die steuerfreie Verwendung nach § 27 Abs. 2 Nr. 2 und 3 und Abs. 3 auf Betriebe zu beschränken, die durch näher zu bezeichnende Behörden genehmigt wurden, sowie die steuerfreie Verwendung nach § 27 Abs. 3 auch für andere als in § 27 Abs. 2 genannte Energieerzeugnisse zuzulassen,
+e) die Begriffe des § 3b näher zu bestimmen und für die Mitteilungspflichten die Form, den Inhalt, den Umfang und die Art und Weise der Übermittlung festzulegen sowie besondere Bestimmungen, einschließlich der Fristen, innerhalb derer die Angaben zu machen sind, zu erlassen,
 
-9. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 31 bis 37 zu erlassen und dabei insbesonderea)das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen für Kohlebetriebe und Kohlelieferer sowie die Anmeldepflicht nach § 31 Absatz 3 näher zu regeln und besondere Pflichten für Inhaber von Kohlebetrieben und Kohlelieferer vorzusehen,b)die Voraussetzungen für die steuerfreie Verwendung einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der steuerfreien Verwendung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Kohle vorzusehen,c)die sinngemäße Anwendung der bei der Einfuhr von Kohle in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln,d)die Voraussetzungen für die steuerfreie Verwendung einschließlich der Begriffe näher zu bestimmen sowie das Erlaubnisverfahren und das Verfahren der steuerfreien Verwendung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Kohle vorzusehen,e)die Verwendung von steuerfreier Kohle unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu erlauben,f)die Teile des Betriebes zu bestimmen, in denen nach § 37 Abs. 2 Satz 1 Nr. 2 Kohle zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden kann, das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen für Kohlebetriebe und Kohlelieferer sowie die Anmeldepflicht nach § 31 Absatz 3 näher zu regeln und besondere Pflichten für Inhaber von Kohlebetrieben und Kohlelieferer vorzusehen, die Voraussetzungen für die steuerfreie Verwendung einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der steuerfreien Verwendung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Kohle vorzusehen, die sinngemäße Anwendung der bei der Einfuhr von Kohle in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln, die Voraussetzungen für die steuerfreie Verwendung einschließlich der Begriffe näher zu bestimmen sowie das Erlaubnisverfahren und das Verfahren der steuerfreien Verwendung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Kohle vorzusehen, die Verwendung von steuerfreier Kohle unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu erlauben, die Teile des Betriebes zu bestimmen, in denen nach § 37 Abs. 2 Satz 1 Nr. 2 Kohle zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden kann,
+4. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 4 bis 9 zu erlassen und dabei insbesondere
 
-10. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 38 bis 44 zu erlassen und dabei insbesonderea)das Nähere über die Anmeldepflicht nach § 38 Abs. 3 zu regeln und besondere Pflichten für die Anmeldepflichtigen vorzusehen,b)die sinngemäße Anwendung der beim Verbringen von Erdgas in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln,c)die sinngemäße Anwendung der bei der nicht leitungsgebundenen Einfuhr von Erdgas in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln,d)die Voraussetzungen für die Steuerbefreiungen einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der Steuerbefreiung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung des Erdgases vorzusehen,e)die Verwendung, die Verteilung, das Verbringen und die Ausfuhr aus dem Steuergebiet von steuerfreiem Erdgas unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu regeln,f)die Teile des Betriebes zu bestimmen, in denen nach § 44 Abs. 2 Erdgas zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden kann, das Nähere über die Anmeldepflicht nach § 38 Abs. 3 zu regeln und besondere Pflichten für die Anmeldepflichtigen vorzusehen, die sinngemäße Anwendung der beim Verbringen von Erdgas in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln, die sinngemäße Anwendung der bei der nicht leitungsgebundenen Einfuhr von Erdgas in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln, die Voraussetzungen für die Steuerbefreiungen einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der Steuerbefreiung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung des Erdgases vorzusehen, die Verwendung, die Verteilung, das Verbringen und die Ausfuhr aus dem Steuergebiet von steuerfreiem Erdgas unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu regeln, die Teile des Betriebes zu bestimmen, in denen nach § 44 Abs. 2 Erdgas zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden kann,
+a) das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnis- und das Steuerlagerverfahren im Übrigen näher zu regeln, eine Mindestumschlagsmenge und eine Mindestlagerdauer vorzusehen und bei einer Gefährdung der Steuerbelange eine Sicherheit bis zur Höhe des Steuerwerts des tatsächlichen Steuerlagerbestands zu verlangen oder das Steuerlager unter amtlichen Verschluss zu nehmen,
 
-11. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 45 bis 60 zu erlassen und dabei insbesonderea)die Voraussetzungen für die Gewährung der Steuerentlastungen einschließlich der Begriffe näher zu bestimmen und das Verfahren der Steuerentlastung zu regeln sowie Vorschriften über die zum Zwecke der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen,b)zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist,c)abweichend von § 52 Abs. 1 Satz 2 für näher zu bestimmende Einzelfälle auch eine Entlastungsmöglichkeit für nicht gekennzeichnete Energieerzeugnisse vorzusehen,d)Näheres zur Ermittlung der elektrischen Nennleistung, zur Abgrenzung des Stromerzeugungsprozesses und zu den Hauptbestandteilen der Stromerzeugungsanlage (§ 53) zu bestimmen und den am Betrieb von solchen Anlagen Beteiligten Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,e)im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft zu § 57 Näheres zur Art der begünstigten Arbeiten, der Fahrzeuge und Maschinen und zur Abgrenzung des Kreises der Berechtigten zu regeln,f)(weggefallen)g)Näheres zur Berechnung und zum Nachweis des Nutzungsgrads und zu den Hauptbestandteilen der Kraft-Wärme-Kopplungsanlage (§ 53a) zu bestimmen und den am Betrieb von solchen Anlagen Beteiligten Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,h)(weggefallen) die Voraussetzungen für die Gewährung der Steuerentlastungen einschließlich der Begriffe näher zu bestimmen und das Verfahren der Steuerentlastung zu regeln sowie Vorschriften über die zum Zwecke der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen, zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist, abweichend von § 52 Abs. 1 Satz 2 für näher zu bestimmende Einzelfälle auch eine Entlastungsmöglichkeit für nicht gekennzeichnete Energieerzeugnisse vorzusehen, Näheres zur Ermittlung der elektrischen Nennleistung, zur Abgrenzung des Stromerzeugungsprozesses und zu den Hauptbestandteilen der Stromerzeugungsanlage (§ 53) zu bestimmen und den am Betrieb von solchen Anlagen Beteiligten Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen, im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft zu § 57 Näheres zur Art der begünstigten Arbeiten, der Fahrzeuge und Maschinen und zur Abgrenzung des Kreises der Berechtigten zu regeln, (weggefallen) Näheres zur Berechnung und zum Nachweis des Nutzungsgrads und zu den Hauptbestandteilen der Kraft-Wärme-Kopplungsanlage (§ 53a) zu bestimmen und den am Betrieb von solchen Anlagen Beteiligten Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen, (weggefallen)
+b) die Lager- und Herstellungshandlungen näher zu umschreiben sowie zu bestimmen, welche Räume, Flächen, Anlagen und Betriebsteile in das Steuerlager einzubeziehen sind,
+
+c) für die Lagerung von Energieerzeugnissen unter Steueraussetzung in einer Freizone abweichend von § 7 geringere Anforderungen zu stellen, wenn dies wegen der besonderen Verhältnisse in der Freizone erforderlich erscheint und die Steuerbelange gesichert sind,
+
+d) dem Hersteller für die Herstellung von Energieerzeugnissen außerhalb eines Herstellungsbetriebes besondere Pflichten aufzuerlegen,
+
+5. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 9a bis 14 zu erlassen und dabei insbesondere
+
+a) das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen sowie das Verfahren des Bezugs von Energieerzeugnissen als registrierter Empfänger näher zu regeln,
+
+b) das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen sowie das Verfahren des Versands von Energieerzeugnissen durch registrierte Versender näher zu regeln und dabei vorzusehen, den Versand vom Ort der Einfuhr nur dann zuzulassen, wenn steuerliche Belange dem nicht entgegenstehen,
+
+c) das Verfahren der Beförderung von Energieerzeugnissen unter Steueraussetzung unter Berücksichtigung der Artikel 20 bis 31 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln und dabei das Verfahren abweichend von § 9d zu regeln sowie für Beförderungen unter Steueraussetzung im Steuergebiet Vereinfachungen zuzulassen,
+
+d) zur Durchführung von Artikel 12 der Systemrichtlinie das Verfahren zum Bezug, zur Beförderung und zur Abgabe von Energieerzeugnissen mit Freistellungsbescheinigung näher zu regeln und bei Beförderungen im Steuergebiet anstelle der Freistellungsbescheinigung andere Dokumente vorzusehen,
+
+e) Inhabern von Steuerlagern und registrierten Empfängern, ausgenommen registrierte Empfänger im Einzelfall nach § 9a Absatz 1 Satz 1 Nummer 2, zu erlauben, Energieerzeugnisse allein durch Inbesitznahme in das Steuerlager oder den Betrieb aufzunehmen,
+
+f) das Zulassungsverfahren nach § 14 Absatz 7 Satz 3 und 4 näher zu regeln und dabei insbesondere vorzusehen, dass die Vereinfachung nur zuzulassen ist, wenn der Steuerschuldner eine verbindliche Erklärung darüber abgibt, auf welchen Steuerbetrag je Beförderungsvorgang der Antrag auf Abgabe einer Steueranmeldung entsprechend § 8 Absatz 3 bis 6 beschränkt ist,
+
+6. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 15 bis 19b zu erlassen und dabei insbesondere
+
+a) Vorschriften zu § 15a zu dem Erlaubnisverfahren, einschließlich der Zulassung von Vereinfachungen in Form eines Anzeigeverfahrens für Steuerlagerinhaber und registrierte Empfänger sowie von Regelungen zu den Empfangsorten und zur Sicherheitsleistung zu erlassen,
+
+b) Vorschriften zu § 15b zu dem Erlaubnisverfahren, einschließlich der Zulassung von Vereinfachungen in Form eines Anzeigeverfahrens für Steuerlagerinhaber und registrierte Versender sowie von Regelungen zu den Versandorten zu erlassen,
+
+c) die Begriffe Haupt- und Reservebehälter näher zu bestimmen,
+
+d) das Verfahren des Versandhandels näher zu regeln und dabei auf der Grundlage von Vereinbarungen mit anderen Mitgliedstaaten ein abweichendes vereinfachtes Verfahren zuzulassen,
+
+e) Vorschriften zu § 18b zu erlassen, insbesondere zu den Anforderungen an den Nachweis,
+
+f) die Einzelheiten zur Steueranmeldung (§ 18c) zu bestimmen,
+
+g) die Anwendung der Zollvorschriften (§ 19b Absatz 3) näher zu regeln,
+
+h) das Verfahren der Beförderung von Waren des steuerrechtlich freien Verkehrs entsprechend den Artikeln 35 bis 42 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie das Verfahren der Übermittlung des vereinfachten elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch zu regeln; dabei kann es das Verfahren abweichend von § 15c bestimmen und zur Sicherung des Steueraufkommens Vorschriften hierzu erlassen sowie für Beförderungen von Energieerzeugnissen im Sinn des § 4 nach § 15c Absatz 3 bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten für ein vom Regelverfahren abweichendes vereinfachtes Verfahren zulassen und Ausnahmen von der verpflichtenden Verwendung eines vereinfachten elektronischen Verwaltungsdokuments vorsehen,
+
+7. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 20 bis 23 zu erlassen und dabei insbesondere
+
+a) die Begriffe des § 23 näher zu bestimmen,
+
+b) Näheres über die Anzeigepflicht nach § 23 Abs. 4 zu regeln und besondere Pflichten für die Anzeigepflichtigen vorzusehen,
+
+8. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 24 bis 30 zu erlassen und dabei insbesondere
+
+a) die Voraussetzungen für die Steuerbefreiungen einschließlich der Begriffe näher zu bestimmen sowie das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Energieerzeugnisse vorzusehen,
+
+b) die Verwendung, die Verteilung, das Verbringen und die Ausfuhr aus dem Steuergebiet von steuerfreien Energieerzeugnissen unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu regeln,
+
+c) zuzulassen, dass Energieerzeugnisse, die Erlaubnisinhaber in Besitz genommen haben, als in den Betrieb aufgenommen gelten,
+
+d) die Teile des Betriebes zu bestimmen, in denen nach § 26 Energieerzeugnisse zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden können,
+
+e) die steuerfreie Verwendung nach § 27 Abs. 1 für den Bereich der Binnengewässer einzuschränken,
+
+f) vorzusehen, dass Erlaubnisinhaber, die Energieerzeugnisse für Zwecke nach § 27 Abs. 1 steuerfrei verwenden, diese Energieerzeugnisse für nicht steuerfreie Zwecke mit der Maßgabe verwenden dürfen, dass bei ihnen eine Steuer nach dem zutreffenden Steuersatz des § 2 entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln,
+
+g) die steuerfreie Verwendung nach § 27 Abs. 2 Nr. 2 und 3 und Abs. 3 auf Betriebe zu beschränken, die durch näher zu bezeichnende Behörden genehmigt wurden, sowie die steuerfreie Verwendung nach § 27 Abs. 3 auch für andere als in § 27 Abs. 2 genannte Energieerzeugnisse zuzulassen,
+
+9. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 31 bis 37 zu erlassen und dabei insbesondere
+
+a) das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen für Kohlebetriebe und Kohlelieferer sowie die Anmeldepflicht nach § 31 Absatz 3 näher zu regeln und besondere Pflichten für Inhaber von Kohlebetrieben und Kohlelieferer vorzusehen,
+
+b) die Voraussetzungen für die steuerfreie Verwendung einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis, das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der steuerfreien Verwendung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Kohle vorzusehen,
+
+c) die sinngemäße Anwendung der bei der Einfuhr von Kohle in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln,
+
+d) die Voraussetzungen für die steuerfreie Verwendung einschließlich der Begriffe näher zu bestimmen sowie das Erlaubnisverfahren und das Verfahren der steuerfreien Verwendung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung der Kohle vorzusehen,
+
+e) die Verwendung von steuerfreier Kohle unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu erlauben,
+
+f) die Teile des Betriebes zu bestimmen, in denen nach § 37 Abs. 2 Satz 1 Nr. 2 Kohle zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden kann,
+
+10. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 38 bis 44 zu erlassen und dabei insbesondere
+
+a) das Nähere über die Anmeldepflicht nach § 38 Abs. 3 zu regeln und besondere Pflichten für die Anmeldepflichtigen vorzusehen,
+
+b) die sinngemäße Anwendung der beim Verbringen von Erdgas in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln,
+
+c) die sinngemäße Anwendung der bei der nicht leitungsgebundenen Einfuhr von Erdgas in das Steuergebiet anzuwendenden Vorschriften und die anzuwendenden Verfahren näher zu regeln,
+
+d) die Voraussetzungen für die Steuerbefreiungen einschließlich der Begriffe näher zu bestimmen, das Erteilen und das Erlöschen einer Erlaubnis sowie das zugehörige Erlaubnisverfahren im Übrigen und das Verfahren der Steuerbefreiung zu regeln und dabei Pflichten für die Abgabe, den Bezug, die Lagerung und die Verwendung des Erdgases vorzusehen,
+
+e) die Verwendung, die Verteilung, das Verbringen und die Ausfuhr aus dem Steuergebiet von steuerfreiem Erdgas unter Verzicht auf eine förmliche Einzelerlaubnis allgemein zu regeln,
+
+f) die Teile des Betriebes zu bestimmen, in denen nach § 44 Abs. 2 Erdgas zur Aufrechterhaltung des Betriebes steuerfrei verwendet werden kann,
+
+11. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 45 bis 60 zu erlassen und dabei insbesondere
+
+a) die Voraussetzungen für die Gewährung der Steuerentlastungen einschließlich der Begriffe näher zu bestimmen und das Verfahren der Steuerentlastung zu regeln sowie Vorschriften über die zum Zwecke der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen,
+
+b) zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist,
+
+c) abweichend von § 52 Abs. 1 Satz 2 für näher zu bestimmende Einzelfälle auch eine Entlastungsmöglichkeit für nicht gekennzeichnete Energieerzeugnisse vorzusehen,
+
+d) Näheres zur Ermittlung der elektrischen Nennleistung, zur Abgrenzung des Stromerzeugungsprozesses und zu den Hauptbestandteilen der Stromerzeugungsanlage (§ 53) zu bestimmen und den am Betrieb von solchen Anlagen Beteiligten Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,
+
+e) im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft zu § 57 Näheres zur Art der begünstigten Arbeiten, der Fahrzeuge und Maschinen und zur Abgrenzung des Kreises der Berechtigten zu regeln,
+
+f) (weggefallen)
+
+g) Näheres zur Berechnung und zum Nachweis des Nutzungsgrads und zu den Hauptbestandteilen der Kraft-Wärme-Kopplungsanlage (§ 53a) zu bestimmen und den am Betrieb von solchen Anlagen Beteiligten Pflichten zum Nachweis der dort genannten Voraussetzungen aufzuerlegen,
+
+h) (weggefallen)
 
 11a. (weggefallen)
 
@@ -1463,15 +2119,51 @@ Ordnungswidrig im Sinne des § 381 Abs. 1 Nr. 1 der Abgabenordnung handelt, wer 
 
 18. (weggefallen)
 
-18a. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen in Bezug auf die steuerliche Begünstigung internationaler Einrichtungen und derer Mitglieder zu erlassen und dabei insbesondere a)die Voraussetzungen für die Gewährung einer Steuerbefreiung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug und die Verwendung der Energieerzeugnisse vorzusehen,b)die Voraussetzungen für die Gewährung einer Steuerentlastung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerentlastung zu regeln und Vorschriften über die zum Zweck der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen und zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist,c)vorzusehen, dass bei Abgabe der Energieerzeugnisse an Nichtbegünstigte eine Steuer nach § 2 entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln und zu bestimmen, dass die Steueranmeldung innerhalb bestimmter Fristen abzugeben ist, die Voraussetzungen für die Gewährung einer Steuerbefreiung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug und die Verwendung der Energieerzeugnisse vorzusehen, die Voraussetzungen für die Gewährung einer Steuerentlastung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerentlastung zu regeln und Vorschriften über die zum Zweck der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen und zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist, vorzusehen, dass bei Abgabe der Energieerzeugnisse an Nichtbegünstigte eine Steuer nach § 2 entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln und zu bestimmen, dass die Steueranmeldung innerhalb bestimmter Fristen abzugeben ist,
+18a. zur Verfahrensvereinfachung, zur Vermeidung unangemessener wirtschaftlicher Belastungen sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen in Bezug auf die steuerliche Begünstigung internationaler Einrichtungen und derer Mitglieder zu erlassen und dabei insbesondere
+
+a) die Voraussetzungen für die Gewährung einer Steuerbefreiung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerbefreiung zu regeln und Pflichten für die Abgabe, den Bezug und die Verwendung der Energieerzeugnisse vorzusehen,
+
+b) die Voraussetzungen für die Gewährung einer Steuerentlastung einschließlich der Begriffe näher zu bestimmen, das Verfahren der Steuerentlastung zu regeln und Vorschriften über die zum Zweck der Steuerentlastung erforderlichen Angaben und Nachweise einschließlich ihrer Aufbewahrung zu erlassen und zu bestimmen, dass der Anspruch auf Steuerentlastung innerhalb bestimmter Fristen geltend zu machen ist,
+
+c) vorzusehen, dass bei Abgabe der Energieerzeugnisse an Nichtbegünstigte eine Steuer nach § 2 entsteht, und das dafür erforderliche Verfahren einschließlich des Verfahrens der Steuererhebung zu regeln und zu bestimmen, dass die Steueranmeldung innerhalb bestimmter Fristen abzugeben ist,
 
 19. im Fall der Einfuhr Steuerfreiheit für Energieerzeugnisse, soweit dadurch nicht unangemessene Steuervorteile entstehen, unter den Voraussetzungen anzuordnen, unter denen sie nach der Verordnung (EG) Nr. 1186/2009 des Rates vom 16. November 2009 über das gemeinschaftliche System der Zollbefreiungen (ABl. L 324 vom 10.12.2009, S. 23) in der jeweils geltenden Fassung und anderen von den Europäischen Gemeinschaften oder der Europäischen Union erlassenen Rechtsvorschriften vom Zoll befreit werden können, und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht,
 
 20. im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat alternativ zur qualifizierten elektronischen Signatur ein anderes sicheres Verfahren zuzulassen, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. § 87a Absatz 6 Satz 2 der Abgabenordnung gilt entsprechend. In der Rechtsverordnung können auch Ausnahmen von der Pflicht zur Verwendung des nach Satz 1 zugelassenen Verfahrens vorgesehen werden. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden,
 
-20a. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise, sonstige für das Verfahren erforderliche Daten oder zur Erfüllung unionsrechtlicher Veröffentlichungs-, Informations- und Transparenzvorschriften nach Nummer 21 erforderliche Daten ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln: a)die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,b)das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,c)die Art und Weise der Übermittlung der Daten,d)die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,e)die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,f)die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,g)den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden, die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung, das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten, die Art und Weise der Übermittlung der Daten, die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten, die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden, die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat, den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+20a. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise, sonstige für das Verfahren erforderliche Daten oder zur Erfüllung unionsrechtlicher Veröffentlichungs-, Informations- und Transparenzvorschriften nach Nummer 21 erforderliche Daten ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln:
 
-21. zur Umsetzung der sich aus Durchführungsverordnungen des Rates auf Grund von Artikel 109 des Vertrags über die Arbeitsweise der Europäischen Union, Verordnungen der Kommission auf Grund von Artikel 108 Absatz 4 des Vertrags über die Arbeitsweise der Europäischen Union sowie Beschlüssen, Rahmen, Leitlinien oder Mitteilungen der Kommission zu den Artikeln 107 bis 109 des Vertrags über die Arbeitsweise der Europäischen Union ergebenden unionsrechtlichen Veröffentlichungs-, Informations- und Transparenzverpflichtungen für die Gewährung staatlicher Beihilfen ergänzende Bestimmungen zu erlassen und dabei Folgendes zu regeln: a)die Meldepflichten einschließlich des Verfahrens zur Erhebung der erforderlichen Informationen bei den Begünstigten zu bestimmen,b)den Begünstigten Pflichten zum Nachweis der beihilferechtlichen Voraussetzungen aufzuerlegen,c)die Art und Weise der Übermittlung der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,d)das Nähere über Form, Inhalt, Umfang, Verarbeitung, Nutzung und Sicherung der nach den Buchstaben a und b zu übermittelnden Daten zu bestimmen,e)die Weitergabe und Veröffentlichung der nach den Buchstaben a und b zu übermittelnden Daten vorzusehen,f)die Zuständigkeit für die Entgegennahme, Verarbeitung, Nutzung und Weitergabe der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,g)die Einhaltung der in den ergänzenden Bestimmungen normierten Verpflichtungen im Wege der Steueraufsicht sicherzustellen und zu regeln. die Meldepflichten einschließlich des Verfahrens zur Erhebung der erforderlichen Informationen bei den Begünstigten zu bestimmen, den Begünstigten Pflichten zum Nachweis der beihilferechtlichen Voraussetzungen aufzuerlegen, die Art und Weise der Übermittlung der nach den Buchstaben a und b zu übermittelnden Daten zu regeln, das Nähere über Form, Inhalt, Umfang, Verarbeitung, Nutzung und Sicherung der nach den Buchstaben a und b zu übermittelnden Daten zu bestimmen, die Weitergabe und Veröffentlichung der nach den Buchstaben a und b zu übermittelnden Daten vorzusehen, die Zuständigkeit für die Entgegennahme, Verarbeitung, Nutzung und Weitergabe der nach den Buchstaben a und b zu übermittelnden Daten zu regeln, die Einhaltung der in den ergänzenden Bestimmungen normierten Verpflichtungen im Wege der Steueraufsicht sicherzustellen und zu regeln.
+a) die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,
+
+b) das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,
+
+c) die Art und Weise der Übermittlung der Daten,
+
+d) die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,
+
+e) die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,
+
+f) die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,
+
+g) den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+
+Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden,
+
+21. zur Umsetzung der sich aus Durchführungsverordnungen des Rates auf Grund von Artikel 109 des Vertrags über die Arbeitsweise der Europäischen Union, Verordnungen der Kommission auf Grund von Artikel 108 Absatz 4 des Vertrags über die Arbeitsweise der Europäischen Union sowie Beschlüssen, Rahmen, Leitlinien oder Mitteilungen der Kommission zu den Artikeln 107 bis 109 des Vertrags über die Arbeitsweise der Europäischen Union ergebenden unionsrechtlichen Veröffentlichungs-, Informations- und Transparenzverpflichtungen für die Gewährung staatlicher Beihilfen ergänzende Bestimmungen zu erlassen und dabei Folgendes zu regeln:
+
+a) die Meldepflichten einschließlich des Verfahrens zur Erhebung der erforderlichen Informationen bei den Begünstigten zu bestimmen,
+
+b) den Begünstigten Pflichten zum Nachweis der beihilferechtlichen Voraussetzungen aufzuerlegen,
+
+c) die Art und Weise der Übermittlung der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,
+
+d) das Nähere über Form, Inhalt, Umfang, Verarbeitung, Nutzung und Sicherung der nach den Buchstaben a und b zu übermittelnden Daten zu bestimmen,
+
+e) die Weitergabe und Veröffentlichung der nach den Buchstaben a und b zu übermittelnden Daten vorzusehen,
+
+f) die Zuständigkeit für die Entgegennahme, Verarbeitung, Nutzung und Weitergabe der nach den Buchstaben a und b zu übermittelnden Daten zu regeln,
+
+g) die Einhaltung der in den ergänzenden Bestimmungen normierten Verpflichtungen im Wege der Steueraufsicht sicherzustellen und zu regeln.
 
 (2) Das Bundesministerium der Finanzen wird ermächtigt, mit anderen Mitgliedstaaten Vereinbarungen zu schließen, durch die
 
@@ -1507,6 +2199,22 @@ Ordnungswidrig im Sinne des § 381 Abs. 1 Nr. 1 der Abgabenordnung handelt, wer 
 
 (2) Für Beförderungen unter Steueraussetzung zur Ausfuhr kann die Mitteilung nach Artikel 21 Absatz 5 der Systemrichtlinie bis zum 13. Februar 2024 auf anderem Wege als über das EDV-gestützte System erfolgen.
 
-### § 68 — (weggefallen)
+### § 68 — Zeitlich begrenzte Fassungen einzelner Gesetzesvorschriften
+
+(1) § 2 Absatz 1 ist vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 mit der Maßgabe anzuwenden, dass die Steuer für
+
+1. 1 000 l Benzin der Unterpositionen 2710 12 41, 2710 12 45 und 2710 12 49 der Kombinierten Nomenklatur mit einem Schwefelgehalt von höchstens 10 mg/kg nach § 2 Absatz 1 Nummer 1 Buchstabe b 514,10 Euro,
+
+2. 1 000 l Gasöle der Unterpositionen 2710 19 43 bis 2710 19 48 und der Unterpositionen 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur mit einem Schwefelgehalt von höchstens 10 mg/kg nach § 2 Absatz 1 Nummer 4 Buchstabe b 330,00 Euro
+
+beträgt.
+
+(2) § 47a Absatz 2 Satz 1 Nummer 1 ist mit der Maßgabe anzuwenden, dass keine Steuerentlastung für nach § 2 Absatz 1 Nummer 4 Buchstabe b versteuerte und vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 bezogene Energieerzeugnisse gewährt wird.
+
+(3) § 56 ist mit der Maßgabe anzuwenden, dass keine Steuerentlastung für vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 bezogene Gasöle nach § 2 Absatz 1 Nummer 4 Buchstabe b gewährt wird.
+
+(4) § 8 Absatz 7 und die §§ 46, 47, 48, 49, 52, 53, 58, 58a, 59 sowie 60 sind mit der Maßgabe anzuwenden, dass sich die Steuerentlastung für die in Absatz 1 genannten Energieerzeugnisse, für die im Zeitraum vom 1. Mai 2026 bis zum 30. Juni 2026 und vom 1. Oktober 2026 bis zum 31. Dezember 2026 der Entlastungsanspruch entstanden ist, nach den in diesem Absatz genannten Steuersätzen bemisst.
+
+(5) Unbeschadet der Regelungen in den §§ 47a, 48, 49, 56, 57 bemisst sich die Entlastung für die in Absatz 1 genannten Energieerzeugnisse, für die zwischen dem 1. Juli 2026 bis 30. September 2026 und ab dem 1. Januar 2027 der Entlastungsanspruch entsteht, nach dem zutreffenden Steuersatz in § 2 Absatz 1.
 
 ### Anlage — (weggefallen)

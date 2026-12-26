@@ -1,5 +1,4 @@
-# Verordnung über versorgungsrechtliche Übergangsregelungen für
-Zivildienstleistende nach Herstellung der Einheit Deutschlands
+# Verordnung über versorgungsrechtliche Übergangsregelungen für Zivildienstleistende nach Herstellung der Einheit Deutschlands
 
 **Abkürzung:** ZDVÜV
 **Ausfertigungsdatum:** 1991-12-18

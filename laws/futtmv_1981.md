@@ -2,7 +2,8 @@
 
 **Abkürzung:** FuttMV 1981
 **Ausfertigungsdatum:** 1981-04-08
-**Stand:** Neugefasst durch Bek. v. 29.08.2016 I 2004;
+**Stand:** zuletzt geändert durch Art. 1 V v. 2.12.2025 I Nr. 304
+**Hinweis:** Neugefasst durch Bek. v. 29.08.2016 I 2004;
 
 ---
 
@@ -30,7 +31,11 @@ Im Sinne dieser Verordnung ist oder sind:
 
 9. mobiler Mischer: mobiler Mischer im Sinne des Artikels 3 Absatz 2 Buchstabe f der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018,
 
-10. EG-Zulassungsverordnung: Verordnung der Europäischen Gemeinschaft oder der Europäischen Union nach a)Artikel 3, 9g Absatz 5, Artikel 9h Absatz 3 oder Artikel 9i Absatz 3 der Richtlinie 70/524/EWG in der Fassung vom 23. September 2002,b)Artikel 3 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1831/2003 in der Fassung vom 20. Juni 2019, Artikel 3, 9g Absatz 5, Artikel 9h Absatz 3 oder Artikel 9i Absatz 3 der Richtlinie 70/524/EWG in der Fassung vom 23. September 2002, Artikel 3 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1831/2003 in der Fassung vom 20. Juni 2019,
+10. EG-Zulassungsverordnung: Verordnung der Europäischen Gemeinschaft oder der Europäischen Union nach
+
+a) Artikel 3, 9g Absatz 5, Artikel 9h Absatz 3 oder Artikel 9i Absatz 3 der Richtlinie 70/524/EWG in der Fassung vom 23. September 2002,
+
+b) Artikel 3 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1831/2003 in der Fassung vom 20. Juni 2019,
 
 11. Einfuhr: die Überlassung zum zollrechtlich freien Verkehr im Sinne des Artikels 201 der Verordnung (EU) Nr. 952/2013 in der Fassung vom 23. November 2022,
 
@@ -40,7 +45,13 @@ Im Sinne dieser Verordnung ist oder sind:
 
 14. Drittland: Staat, der nicht Mitgliedstaat oder Vertragsstaat ist,
 
-15. Fernabsatzvertrag: Vertrag, bei dem a)ein Futtermittelunternehmer oder eine in seinem Namen oder Auftrag handelnde Person undb)eine natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können,für die Vertragsverhandlungen und den Vertragsschluss ausschließlich Fernkommunikationsmittel verwenden, es sei denn, dass der Vertragsschluss nicht im Rahmen eines für den Fernabsatz organisierten Vertriebs- oder Dienstleistungssystems erfolgt, ein Futtermittelunternehmer oder eine in seinem Namen oder Auftrag handelnde Person und eine natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können,
+15. Fernabsatzvertrag: Vertrag, bei dem
+
+a) ein Futtermittelunternehmer oder eine in seinem Namen oder Auftrag handelnde Person und
+
+b) eine natürliche Person, die ein Rechtsgeschäft zu Zwecken abschließt, die weder ihrer gewerblichen noch ihrer selbständigen beruflichen Tätigkeit zugerechnet werden können,
+
+für die Vertragsverhandlungen und den Vertragsschluss ausschließlich Fernkommunikationsmittel verwenden, es sei denn, dass der Vertragsschluss nicht im Rahmen eines für den Fernabsatz organisierten Vertriebs- oder Dienstleistungssystems erfolgt,
 
 16. Fernkommunikationsmittel: Kommunikationsmittel, die zur Anbahnung oder zum Abschluss eines Vertrages eingesetzt werden können, ohne dass die Vertragsparteien gleichzeitig körperlich anwesend sind, wie Briefe, Kataloge, Telekopien, E-Mails oder digitale Dienste nach § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes.
 
@@ -63,6 +74,8 @@ Ein Futtermittel darf durch Fernkommunikationsmittel nur zum Verkauf angeboten w
 1. Artikel 15 Buchstabe a, c, f und g, auch in Verbindung mit Artikel 16 Absatz 1 und 2 Buchstabe a und b, Artikel 17 Absatz 1 Buchstabe a bis c und Buchstabe e, dieser auch in Verbindung mit Artikel 17 Absatz 2, und Buchstabe f, Artikel 18 und Artikel 20, der Verordnung (EG) Nr. 767/2009 in der Fassung vom 5. Dezember 2018 und
 
 2. Artikel 19 der Verordnung (EG) Nr. 767/2009 in der Fassung vom 5. Dezember 2018
+
+vor dem Abschluss eines Fernabsatzvertrags auf dem Trägermaterial des jeweiligen Fernabsatzgeschäfts erscheinen oder vor dem Abschluss eines Fernabsatzvertrags auf andere angemessene Weise bekannt gegeben werden.
 
 ### § 6 — Angaben
 
@@ -101,6 +114,8 @@ Die Aktionsgrenzwerte für unerwünschte Stoffe sind in Anhang II der Richtlinie
 1. Artikel 18 Absatz 1 der Verordnung (EG) Nr. 396/2005 in der Fassung vom 27. März 2025 und
 
 2. dem Verbot des § 21 Absatz 3 Satz 1 Nummer 3 des Lebensmittel- und Futtermittelgesetzbuches
+
+darf ein in Spalte 2 des Anhangs VII der Verordnung (EG) Nr. 396/2005 in der Fassung vom 27. März 2025 bezeichnetes Futtermittel, das mit einem in Spalte 1 des Anhangs VII der Verordnung (EG) Nr. 396/2005 in der Fassung vom 27. März 2025 genannten Wirkstoff als Begasungsmittel nach der Ernte behandelt worden ist und dessen Gehalt an einem dieser Wirkstoffe deshalb den für den Wirkstoff jeweils nach der Verordnung (EG) Nr. 396/2005 in der Fassung vom 27. März 2025 festgelegten Rückstandshöchstgehalt überschreitet, an einen Betrieb nach Satz 2 abgegeben werden. Der Betrieb, an den ein Futtermittel im Sinne des Satzes 1 abgegeben werden darf, muss das Futtermittel so behandeln oder herstellen, dass bei der Abgabe des so behandelten oder hergestellten Futtermittels an den Endverwender der Gehalt an dem Wirkstoff den nach der Verordnung (EG) Nr. 396/2005 in der Fassung vom 27. März 2025 jeweils festgelegten Rückstandshöchstgehalt nicht überschreitet.
 
 (2) Ein Futtermittel im Sinne des Absatzes 1 Satz 1 darf nur abgegeben werden, wenn es unter Angabe der Bezeichnung des Wirkstoffs oder der Wirkstoffe durch folgende Angaben gekennzeichnet ist: „Futtermittel enthält überhöhte Rückstände an …………… (Einsetzen: Bezeichnung des jeweiligen Wirkstoffs oder der jeweiligen Wirkstoffe). Nicht zur Verfütterung abgeben.“
 
@@ -184,6 +199,12 @@ In Anhang IV Kapitel II Buchstabe e Satz 1 der Verordnung (EG) Nr. 999/2001 in d
 
 3. Mischfuttermittel unter Verwendung von Vormischungen mit Futtermittelzusatzstoffen der Kategorie „Kokzidiostatika und Histomonostatika“
 
+in einem Drittland hergestellt worden sind, dürfen sie nur von in Satz 2 genannten Betrieben eingeführt werden. Betriebe im Sinne des Satzes 1 sind Betriebe, die
+
+1. als Vertreter des Herstellers durch die zuständige Behörde zugelassen worden sind oder,
+
+2. soweit sie ihren Sitz in einem Vertragsstaat haben nach Feststellung dieses Vertragsstaates als Vertreter des Herstellers die Voraussetzungen im Sinne des Kapitels I des Anhangs der Richtlinie 95/69/EG in der Fassung vom 14. April 2003 erfüllen.
+
 (5) Die Zulassung von Betrieben nach der Verordnung (EG) Nr. 183/2005 bleibt unberührt.
 
 ### § 18 — Zulassung
@@ -198,9 +219,23 @@ In Anhang IV Kapitel II Buchstabe e Satz 1 der Verordnung (EG) Nr. 999/2001 in d
 
 (3) Zulassungsbedürftige Betriebe nach § 17 Absatz 3 werden auf Antrag für die beabsichtigte Tätigkeit von der zuständigen Behörde zugelassen, wenn der Inverkehrbringer sich mit dem Antrag verpflichtet, ein Verzeichnis nach Maßgabe der folgenden Sätze zu führen und fünf Jahre aufzubewahren. In dem Verzeichnis sind die von ihm erworbenen in Satz 3 bezeichneten Stoffe, die als als Erzeugnis zu dienen bestimmt gekennzeichnet sind, unter Angabe des Tages des Erwerbes sowie unter Angabe der Menge aufzuzeichnen. Stoffe im Sinne des Satzes 2 sind
 
-1. aus Fetten pflanzlichen oder tierischen Ursprungs, Ölen pflanzlichen oder tierischen Ursprungs oder Fettsäuren pflanzlichen oder tierischen Ursprungs hergestellte a)Fette,b)Öle,c)Fettsäuren,d)mit Glycerin veresterte Fettsäuren,e)Mono- und Diglyceride von Fettsäuren undf)Salze von Fettsäuren und Fette, Öle, Fettsäuren, mit Glycerin veresterte Fettsäuren, Mono- und Diglyceride von Fettsäuren und Salze von Fettsäuren und
+1. aus Fetten pflanzlichen oder tierischen Ursprungs, Ölen pflanzlichen oder tierischen Ursprungs oder Fettsäuren pflanzlichen oder tierischen Ursprungs hergestellte
+
+a) Fette,
+
+b) Öle,
+
+c) Fettsäuren,
+
+d) mit Glycerin veresterte Fettsäuren,
+
+e) Mono- und Diglyceride von Fettsäuren und
+
+f) Salze von Fettsäuren und
 
 2. Fischöl, auch gehärtet.
+
+Soweit der Inverkehrbringer in Satz 3 bezeichnete Stoffe erwirbt, die als nicht als Erzeugnis zu dienen bestimmt gekennzeichnet sind, sind diese Stoffe unter Angabe des Tages des Erwerbes sowie unter Angabe der Menge zusätzlich in dem Verzeichnis nach Satz 1 aufzuzeichnen, um einen Abgleich der Aufzeichnungen nach Satz 2 zu ermöglichen. Die Aufbewahrungsfrist beginnt mit dem Ablauf des Jahres, in dem die jeweilige Aufzeichnung gemacht worden ist.
 
 (4) Zulassungsbedürftige Betriebe nach § 17 Absatz 4 Satz 2 Nummer 1 werden auf Antrag von der für den Betriebsort zuständigen Behörde zugelassen. Der Vertreter des Herstellers nach § 17 Absatz 4 Satz 2 Nummer 1 hat mit dem Antrag
 
@@ -214,6 +249,8 @@ In Anhang IV Kapitel II Buchstabe e Satz 1 der Verordnung (EG) Nr. 999/2001 in d
 
 2. der für die Herstellung und Qualitätssicherung im Betrieb jeweils Verantwortliche die erforderliche Zuverlässigkeit oder Sachkenntnis
 
+nicht besitzt. Die erforderliche Zuverlässigkeit nach Satz 1 besitzt insbesondere derjenige nicht, der gröblich gegen lebensmittel-, futtermittel- oder arzneimittelrechtliche Vorschriften verstoßen hat. Der Nachweis der erforderlichen Sachkenntnis des für die Herstellung und Qualitätssicherung jeweils Verantwortlichen wird erbracht durch den Nachweis für die beabsichtigte Tätigkeit ausreichender Kenntnisse auf den Gebieten des Futtermittelrechts, der Verfahrenstechnik und der Tierernährung.
+
 (6) Dem Antrag sind die für die Prüfung der Voraussetzungen für die Zulassung erforderlichen Angaben und Unterlagen beizufügen. Änderungen hinsichtlich der dem Antrag zugrunde liegenden Angaben und der vorgelegten Unterlagen sind der zuständigen Behörde vom Antragsteller unverzüglich mitzuteilen. Satz 2 findet auf bereits zugelassene Betriebe entsprechende Anwendung.
 
 (7) Die Zulassung kann mit Nebenbestimmungen versehen werden, soweit diese zur Erfüllung der Zulassungsvoraussetzungen erforderlich sind.
@@ -223,6 +260,8 @@ In Anhang IV Kapitel II Buchstabe e Satz 1 der Verordnung (EG) Nr. 999/2001 in d
 1. aus Absatz 3 und 4 Satz 2 Nummer 2,
 
 2. aus Artikel 13 Absatz 1 und 2 Satz 1 bis 3 und Artikel 16 der Verordnung (EG) Nr. 183/2005 in der Fassung vom 20. Juni 2019
+
+ergebenden Anforderungen und Pflichten nach Erteilung der Zulassung erforderliche Anordnungen treffen. Sie kann die Zulassung auch nachträglich mit Auflagen verbinden.
 
 ### § 19 — Besondere Pflichten für Trocknungsbetriebe
 
@@ -250,6 +289,12 @@ Sofern
 
 5. Mischfuttermittel für Heimtiere unter unmittelbarer Zugabe von Vitamin A, Vitamin D, Kupfer oder Selen
 
+in einem Drittland hergestellt worden sind, dürfen diese nur von in Satz 2 genannten Betrieben eingeführt werden. Betriebe im Sinne des Satzes 1 sind Betriebe, die
+
+1. als Vertreter des Herstellers von der zuständigen Behörde registriert worden sind oder,
+
+2. falls sie ihren Sitz in einem Vertragsstaat haben nach Feststellung dieses Vertragsstaates als Vertreter des Herstellers die Voraussetzungen im Sinne des Kapitels II des Anhangs der Richtlinie 95/69/EG erfüllen.
+
 ### § 21 — Registrierung
 
 (1) Registrierungsbedürftige Betriebe nach § 20 werden auf Antrag für die jeweils beabsichtigte Tätigkeit von der für den Betriebsort zuständigen Behörde registriert.
@@ -259,6 +304,8 @@ Sofern
 1. der Betriebsinhaber die erforderliche Zuverlässigkeit oder
 
 2. der für die Herstellung und Qualitätssicherung im Betrieb jeweils Verantwortliche die erforderliche Zuverlässigkeit oder Sachkenntnis
+
+nicht besitzt. Die erforderliche Zuverlässigkeit nach Satz 1 besitzt insbesondere derjenige nicht, der gröblich gegen lebensmittel-, futtermittel- oder arzneimittelrechtliche Vorschriften verstoßen hat. Der Nachweis der erforderlichen Sachkenntnis des für die Herstellung und Qualitätssicherung jeweils Verantwortlichen wird erbracht durch den Nachweis für die beabsichtigte Tätigkeit ausreichender Kenntnisse auf den Gebieten des Futtermittelrechts, der Verfahrenstechnik und der Tierernährung.
 
 (3) Der Vertreter des Herstellers nach § 20 Satz 2 Nummer 1 hat mit dem Antrag
 
@@ -336,6 +383,8 @@ Die zuständige Behörde erteilt dem Betrieb
 
 4. die Registrierung von Betrieben nach § 21
 
+sowie die Rücknahme, den Widerruf, das Ruhen, das Erlöschen und die Änderungen hinsichtlich der Tätigkeit, für die die Zulassung oder Registrierung erteilt worden ist, mit. Das Bundesamt gibt die registrierten Betriebe nach Satz 1 Nummer 2 und 4 und die zugelassenen Betriebe nach Satz 1 Nummer 3 bekannt.
+
 (2) Das Bundesamt gibt ferner die Fundstelle des Verzeichnisses der Kommission gemäß Artikel 19 Absatz 6 der Verordnung (EG) Nr. 183/2005 in der Fassung vom 20. Juni 2019 bekannt.
 
 ### § 26 — Status anerkannter, registrierter und angezeigter Betriebe
@@ -345,6 +394,8 @@ Die zuständige Behörde erteilt dem Betrieb
 1. § 17 Absatz 3 Satz 2 Nummer 1, die nach § 29 Absatz 1 der Futtermittelverordnung in der bis zum 23. März 2007 geltenden Fassung anerkannt waren,
 
 2. § 17 Absatz 2, die nach § 31 Absatz 1a der Futtermittelverordnung in der bis zum 23. März 2007 geltenden Fassung registriert waren,
+
+gelten als nach § 18 zugelassen.
 
 (2) Betriebe nach § 20 Satz 2 Nummer 1, die nach § 31 Absatz 1 Satz 1 der Futtermittelverordnung in der bis zum 23. März 2007 geltenden Fassung registriert waren, gelten als nach § 21 registriert.
 
@@ -424,7 +475,11 @@ Nach § 58 Absatz 3 des Lebensmittel- und Futtermittelgesetzbuches wird bestraft
 
 10. entgegen § 14 Futtermittel verfüttert,
 
-11. ohne Zulassung nach a)§ 17 Absatz 2 Grünfutter, Lebensmittel oder Lebensmittelreste zum Zwecke der Herstellung eines Einzelfuttermittels oder Mischfuttermittels trocknet,b)§ 17 Absatz 3 Fette, Öle, Fettsäuren, mit Glycerin veresterte Fettsäuren, Mono- und Diglyceride von Fettsäuren oder Salze von Fettsäuren lose in den Verkehr bringt, § 17 Absatz 2 Grünfutter, Lebensmittel oder Lebensmittelreste zum Zwecke der Herstellung eines Einzelfuttermittels oder Mischfuttermittels trocknet, § 17 Absatz 3 Fette, Öle, Fettsäuren, mit Glycerin veresterte Fettsäuren, Mono- und Diglyceride von Fettsäuren oder Salze von Fettsäuren lose in den Verkehr bringt,
+11. ohne Zulassung nach
+
+a) § 17 Absatz 2 Grünfutter, Lebensmittel oder Lebensmittelreste zum Zwecke der Herstellung eines Einzelfuttermittels oder Mischfuttermittels trocknet,
+
+b) § 17 Absatz 3 Fette, Öle, Fettsäuren, mit Glycerin veresterte Fettsäuren, Mono- und Diglyceride von Fettsäuren oder Salze von Fettsäuren lose in den Verkehr bringt,
 
 12. einer vollziehbaren Anordnung nach § 18 Absatz 8 Satz 1 oder § 21 Absatz 6 Satz 1 oder einer vollziehbaren Auflage nach § 18 Absatz 7 oder 8 Satz 2 oder § 21 Absatz 5 oder 6 Satz 2 zuwiderhandelt,
 
@@ -456,7 +511,33 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe b des Lebensmittel
 
 Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches handelt, wer gegen die Verordnung (EG) Nr. 183/2005 in der Fassung vom 20. Juni 2019 verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Artikel 5 a)Absatz 1 die Bestimmungen des Anhangs I Teil A Abschnitt II Nummer 1 Satz 2 auf Verlangen der zuständigen Behörde,b)Absatz 2 die Bestimmungen des Anhangs II aa)Abschnitt Einrichtungen und Ausrüstungen Nummer 7 Satz 1 oder Nummer 10,bb)Abschnitt Herstellung Nummer 2, 5 Satz 2, Nummer 7 oder Nummer 8,cc)Abschnitt Qualitätskontrolle Nummer 4 Satz 1 oder Satz 3,dd)Abschnitt Dioxinüberwachung von Ölen, Fetten und daraus hergestellten Erzeugnissen Nummer 1, auch in Verbindung mit Nummer 2 Buchstabe a Ziffer i, Buchstabe b, c Ziffer i, ii oder iii, Buchstabe d Ziffer i oder ii, Buchstabe e Ziffer i oder ii, Buchstabe f Satz 1 Ziffer i oder iii, Buchstabe g Ziffer i oder iii oder Buchstabe h Ziffer i, Nummer 5 Unterabsatz 1 in Verbindung mit Unterabsatz 2 Satz 1, Nummer 5 Unterabsatz 3 Satz 1 oder Nummer 7,ee)Abschnitt Lagerung und Beförderung Nummer 1 erster Halbsatz, Nummer 3 oder Nummer 7 Satz 1, 2 oder Satz 3 oderff)Abschnitt Dokumentation Nummer 1oderc)Absatz 5 die Bestimmungen des Anhangs III aa)Abschnitt Vorschriften für Stall- und Fütterungseinrichtungen Satz 3 oderbb)Abschnitt Fütterung Nummer 1 Satz 1 oder Nummer 2 Satz 3nicht erfüllt, Absatz 1 die Bestimmungen des Anhangs I Teil A Abschnitt II Nummer 1 Satz 2 auf Verlangen der zuständigen Behörde, Absatz 2 die Bestimmungen des Anhangs II aa)Abschnitt Einrichtungen und Ausrüstungen Nummer 7 Satz 1 oder Nummer 10,bb)Abschnitt Herstellung Nummer 2, 5 Satz 2, Nummer 7 oder Nummer 8,cc)Abschnitt Qualitätskontrolle Nummer 4 Satz 1 oder Satz 3,dd)Abschnitt Dioxinüberwachung von Ölen, Fetten und daraus hergestellten Erzeugnissen Nummer 1, auch in Verbindung mit Nummer 2 Buchstabe a Ziffer i, Buchstabe b, c Ziffer i, ii oder iii, Buchstabe d Ziffer i oder ii, Buchstabe e Ziffer i oder ii, Buchstabe f Satz 1 Ziffer i oder iii, Buchstabe g Ziffer i oder iii oder Buchstabe h Ziffer i, Nummer 5 Unterabsatz 1 in Verbindung mit Unterabsatz 2 Satz 1, Nummer 5 Unterabsatz 3 Satz 1 oder Nummer 7,ee)Abschnitt Lagerung und Beförderung Nummer 1 erster Halbsatz, Nummer 3 oder Nummer 7 Satz 1, 2 oder Satz 3 oderff)Abschnitt Dokumentation Nummer 1oder Abschnitt Einrichtungen und Ausrüstungen Nummer 7 Satz 1 oder Nummer 10, Abschnitt Herstellung Nummer 2, 5 Satz 2, Nummer 7 oder Nummer 8, Abschnitt Qualitätskontrolle Nummer 4 Satz 1 oder Satz 3, Abschnitt Dioxinüberwachung von Ölen, Fetten und daraus hergestellten Erzeugnissen Nummer 1, auch in Verbindung mit Nummer 2 Buchstabe a Ziffer i, Buchstabe b, c Ziffer i, ii oder iii, Buchstabe d Ziffer i oder ii, Buchstabe e Ziffer i oder ii, Buchstabe f Satz 1 Ziffer i oder iii, Buchstabe g Ziffer i oder iii oder Buchstabe h Ziffer i, Nummer 5 Unterabsatz 1 in Verbindung mit Unterabsatz 2 Satz 1, Nummer 5 Unterabsatz 3 Satz 1 oder Nummer 7, Abschnitt Lagerung und Beförderung Nummer 1 erster Halbsatz, Nummer 3 oder Nummer 7 Satz 1, 2 oder Satz 3 oder Abschnitt Dokumentation Nummer 1 Absatz 5 die Bestimmungen des Anhangs III aa)Abschnitt Vorschriften für Stall- und Fütterungseinrichtungen Satz 3 oderbb)Abschnitt Fütterung Nummer 1 Satz 1 oder Nummer 2 Satz 3 Abschnitt Vorschriften für Stall- und Fütterungseinrichtungen Satz 3 oder Abschnitt Fütterung Nummer 1 Satz 1 oder Nummer 2 Satz 3
+1. entgegen Artikel 5
+
+a) Absatz 1 die Bestimmungen des Anhangs I Teil A Abschnitt II Nummer 1 Satz 2 auf Verlangen der zuständigen Behörde,
+
+b) Absatz 2 die Bestimmungen des Anhangs II
+
+aa) Abschnitt Einrichtungen und Ausrüstungen Nummer 7 Satz 1 oder Nummer 10,
+
+bb) Abschnitt Herstellung Nummer 2, 5 Satz 2, Nummer 7 oder Nummer 8,
+
+cc) Abschnitt Qualitätskontrolle Nummer 4 Satz 1 oder Satz 3,
+
+dd) Abschnitt Dioxinüberwachung von Ölen, Fetten und daraus hergestellten Erzeugnissen Nummer 1, auch in Verbindung mit Nummer 2 Buchstabe a Ziffer i, Buchstabe b, c Ziffer i, ii oder iii, Buchstabe d Ziffer i oder ii, Buchstabe e Ziffer i oder ii, Buchstabe f Satz 1 Ziffer i oder iii, Buchstabe g Ziffer i oder iii oder Buchstabe h Ziffer i, Nummer 5 Unterabsatz 1 in Verbindung mit Unterabsatz 2 Satz 1, Nummer 5 Unterabsatz 3 Satz 1 oder Nummer 7,
+
+ee) Abschnitt Lagerung und Beförderung Nummer 1 erster Halbsatz, Nummer 3 oder Nummer 7 Satz 1, 2 oder Satz 3 oder
+
+ff) Abschnitt Dokumentation Nummer 1
+
+oder
+
+c) Absatz 5 die Bestimmungen des Anhangs III
+
+aa) Abschnitt Vorschriften für Stall- und Fütterungseinrichtungen Satz 3 oder
+
+bb) Abschnitt Fütterung Nummer 1 Satz 1 oder Nummer 2 Satz 3
+
+nicht erfüllt,
 
 2. entgegen Artikel 5 Absatz 6 sich ein Futtermittel beschafft oder ein Futtermittel verwendet,
 
@@ -472,7 +553,21 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel
 
 1. entgegen Artikel 4 Absatz 2 Unterabsatz 1 Buchstabe a als Futtermittelunternehmer, der ein Futtermittel in den Verkehr bringt, nicht sicherstellt, dass das Futtermittel den dort genannten Anforderungen entspricht,
 
-2. entgegen Artikel 4 Absatz 2 Unterabsatz 1 Buchstabe b in Verbindung mit a)Artikel 11 Absatz 4, dieser in Verbindung mit Anhang II Nummer 1, 2 oder 4,b)Artikel 13 Absatz 1 Buchstabe a oder Absatz 3,c)Artikel 14 Absatz 1 oder Absatz 2,d)Artikel 19,e)Artikel 20 Absatz 1 oderf)Artikel 22 Absatz 1, dieser in Verbindung mit Anhang VI Kapitel II Nummer 2 oder 3 oder Anhang VII Kapitel II Nummer 2 oder 3,als Futtermittelunternehmer, der ein Futtermittel in den Verkehr bringt, nicht sicherstellt, dass ein Futtermittel in der dort genannten Weise gekennzeichnet, verpackt oder aufgemacht wird, Artikel 11 Absatz 4, dieser in Verbindung mit Anhang II Nummer 1, 2 oder 4, Artikel 13 Absatz 1 Buchstabe a oder Absatz 3, Artikel 14 Absatz 1 oder Absatz 2, Artikel 19, Artikel 20 Absatz 1 oder Artikel 22 Absatz 1, dieser in Verbindung mit Anhang VI Kapitel II Nummer 2 oder 3 oder Anhang VII Kapitel II Nummer 2 oder 3,
+2. entgegen Artikel 4 Absatz 2 Unterabsatz 1 Buchstabe b in Verbindung mit
+
+a) Artikel 11 Absatz 4, dieser in Verbindung mit Anhang II Nummer 1, 2 oder 4,
+
+b) Artikel 13 Absatz 1 Buchstabe a oder Absatz 3,
+
+c) Artikel 14 Absatz 1 oder Absatz 2,
+
+d) Artikel 19,
+
+e) Artikel 20 Absatz 1 oder
+
+f) Artikel 22 Absatz 1, dieser in Verbindung mit Anhang VI Kapitel II Nummer 2 oder 3 oder Anhang VII Kapitel II Nummer 2 oder 3,
+
+als Futtermittelunternehmer, der ein Futtermittel in den Verkehr bringt, nicht sicherstellt, dass ein Futtermittel in der dort genannten Weise gekennzeichnet, verpackt oder aufgemacht wird,
 
 3. ohne Zulassung nach Artikel 8 Absatz 2 Satz 3 einen dort genannten Futtermittelzusatzstoff verwendet,
 
@@ -480,7 +575,17 @@ Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe a des Lebensmittel
 
 5. als Futtermittelunternehmer, der ein Futtermittel durch Fernkommunikationsmittel zum Verkauf anbietet, entgegen Artikel 11 Absatz 3 Satz 2 eine dort genannte Angabe nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bereitstellt oder
 
-6. entgegen Artikel 15, auch in Verbindung mit a)Artikel 16 Absatz 1 Buchstabe a oder Buchstabe b erster Halbsatz und Absatz 2,b)Artikel 17 Absatz 1 Buchstabe a bis d Satz 1 oder Buchstabe e, dieser auch in Verbindung mit Absatz 2, oder Buchstabe f,c)Artikel 18 oderd)Artikel 20 Absatz 1,ein dort genanntes Futtermittel in den Verkehr bringt. Artikel 16 Absatz 1 Buchstabe a oder Buchstabe b erster Halbsatz und Absatz 2, Artikel 17 Absatz 1 Buchstabe a bis d Satz 1 oder Buchstabe e, dieser auch in Verbindung mit Absatz 2, oder Buchstabe f, Artikel 18 oder Artikel 20 Absatz 1,
+6. entgegen Artikel 15, auch in Verbindung mit
+
+a) Artikel 16 Absatz 1 Buchstabe a oder Buchstabe b erster Halbsatz und Absatz 2,
+
+b) Artikel 17 Absatz 1 Buchstabe a bis d Satz 1 oder Buchstabe e, dieser auch in Verbindung mit Absatz 2, oder Buchstabe f,
+
+c) Artikel 18 oder
+
+d) Artikel 20 Absatz 1,
+
+ein dort genanntes Futtermittel in den Verkehr bringt.
 
 (2) Ordnungswidrig im Sinne des § 60 Absatz 4 Nummer 2 Buchstabe b des Lebensmittel- und Futtermittelgesetzbuches handelt, wer vorsätzlich oder fahrlässig entgegen Artikel 23 Absatz 1 Satz 1 der Verordnung (EG) Nr. 767/2009 in der Fassung vom 5. Dezember 2018, auch in Verbindung mit Satz 2, ein Einzelfuttermittel oder ein Mischfuttermittel in den Verkehr bringt.
 
@@ -562,7 +667,9 @@ Futtermittel dürfen noch bis zum 31. August 2020 mit Etiketten, die den Anforde
 
 ### Anlage 1 — (weggefallen)
 
-### Anlage 2 — (zu § 6 Absatz 1)
+### Anlage 2 — (zu § 6 Absatz 1) Schätzgleichungen zur Berechnung des Energiegehaltes von Mischfuttermitteln
+
+(Fundstelle: BGBl. I 2016, 2026; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Verwendete Abkürzungen
 
@@ -584,16 +691,90 @@ mg = Milligramm
 
 T = Trockenmasse
 
-### Anlage 3 — (zu § 6 Absatz 2)
+| Tierart | Mischfuttermittel | Schätzgleichung |  |  |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 3 |  |  |
+| Rinder, Schafe, Ziegen | alle | ME in MJ/kg T = 7,17 |  |  |
+|  | – (g/kg T) | Rohasche | × 0,01171 |  |
+|  | + (g/kg T) | Rohprotein | × 0,00712 |  |
+|  |  | + (g/kg T) | Rohfett | × 0,01657 |
+|  |  | + (g/kg T) | Stärke | × 0,00200 |
+|  |  | – (g/kg T) | Säure-Detergenzien-Faser, aschefrei | × 0,00202 |
+|  |  | + ml | Gasbildung in 200 mg Trockenmasse | × 0,06463 |
+| Schweine | alle | MEs in MJ/kg = |  |  |
+|  |  | (g/kg) | Rohprotein | × 0,021503 |
+|  |  | + (g/kg) | Rohfett | × 0,032497 |
+|  |  | – (g/kg) | Rohfaser | × 0,021071 |
+|  |  | + (g/kg) | Stärke | × 0,016309 |
+|  |  | + (g/kg) | organischer Rest (berechnet als Differenz zwischen der organischen Substanz und der Summe aus Rohprotein, Rohfett, Rohfaser und Stärke (jeweils in g/kg)) | × 0,014701 |
 
-### Anlage 4 — (zu § 18 Absatz 2)
+Soll die Angabe in NEL in MJ/kg erfolgen, ist wie folgt umzurechnen: NEL = 0,6 [1 + 0,004 (q – 57)]x ME; wobei q = ME x 100/GE. Dafür ist der GE-Gehalt im Bombenkalorimeter zu bestimmen oder wie folgt zu berechnen: GE (MJ/kg) =
 
-1. Anforderungen an Räume und Einrichtungen Betriebe nach § 17 Absatz 2 müssen Betriebsräume haben, die nach Art, Größe und Einrichtungen so beschaffen sind, dass in ihnen eine ordnungsgemäße Trocknung der Futtermittel sowie eine Prüfung und sachgerechte Lagerung der Futtermittel möglich ist. Die Räume müssen in einem ordnungsgemäßen baulichen und hygienischen Zustand, insbesondere sauber, trocken und gut belüftet, sein.
+| (g/kg) + (g/kg) + (g/kg) + (g/kg) | Rohprotein Rohfett Rohfaser N-freie Extraktstoffe | x 0,0239 x 0,0398 x 0,0201 x 0,0175. |
+| --- | --- | --- |
 
-2. Anforderungen an die Trocknungsanlage Die zur Trocknung von Futtermitteln verwendete Anlage muss so eingerichtet sein, dass a)eine Verunreinigung der Futtermittel mit unerwünschten Stoffen nach Maßgabe der Nummer 3 so weit wie möglich ausgeschlossen wird,b)während und nach der Herstellung eine Qualitätsprüfung, insbesondere hinsichtlich des Vorhandenseins unerwünschter Stoffe im Trocknungsgut, durchgeführt werden kann undc)eine gründliche Reinigung durchgeführt werden kann.Die Voraussetzungen nach Satz 1 sind durch ein Gutachten eines vereidigten Sachverständigen oder eines öffentlich-rechtlichen oder unter öffentlicher Aufsicht stehenden Untersuchungs- und Forschungsinstitutes nachzuweisen. eine Verunreinigung der Futtermittel mit unerwünschten Stoffen nach Maßgabe der Nummer 3 so weit wie möglich ausgeschlossen wird, während und nach der Herstellung eine Qualitätsprüfung, insbesondere hinsichtlich des Vorhandenseins unerwünschter Stoffe im Trocknungsgut, durchgeführt werden kann und eine gründliche Reinigung durchgeführt werden kann.
+Zu bestimmen nach HCI-Aufschluss nach Anhang III Buchstabe H der Verordnung (EG) Nr. 152/2009 in der Fassung vom 23. April 2025.
 
-3. Anforderungen an die Trocknung Durch eine anlagenspezifische Prozessführung muss sichergestellt sein, dass ein Eintrag unerwünschter Stoffe in das Trockengut so weit ausgeschlossen ist, dass das Trockengut nach Beendigung des Trocknungsverfahrens die nach Anhang I der Richtlinie 2002/32/EG in der Fassung vom 7. November 2019 festgesetzten Höchstgehalte an unerwünschten Stoffen einhält und die Voraussetzungen für das Inverkehrbringen und Verfüttern nach Artikel 15 Absatz 1 in Verbindung mit Absatz 2 der Verordnung (EG) Nr. 178/2002 in der Fassung vom 17. Januar 2024 und nach § 17 Absatz 2 Nummer 2 und 3 des Lebensmittel- und Futtermittelgesetzbuches erfüllt. Während der Trocknung muss durch geeignete Regelungstechnik und Temperaturführung auf eine Minimierung des Eintrags unerwünschter Stoffe in das Trockengut hingewirkt werden. Die Eignung des verwendeten Brennstoffes, hinsichtlich der Minimierung des Eintrags unerwünschter Stoffe in das Trockengut, ist anlagenspezifisch durch ein Gutachten eines vereidigten Sachverständigen oder eines öffentlich-rechtlichen oder unter öffentlicher Aufsicht stehenden Untersuchungs- und Forschungsinstitutes nachzuweisen.
+Zu bestimmen nach dem polarimetrischen Verfahren nach Anhang III Buchstabe L der Verordnung (EG) Nr. 152/2009 in der Fassung vom 23. April 2025.
 
-4. Ausnahmen Das Gutachten nach Nummer 2 Satz 2 zum Nachweis der Voraussetzungen nach Nummer 2 Satz 1 Buchstabe a und nach Nummer 3 Satz 3 ist entbehrlich bei Trocknungsanlagen mit Feuerungen, die mit Erdgas, Heizöl EL oder naturbelassenem Holz befeuert werden und deren Feuerungsanlagen die Anforderungen der Nummern 5.4.1.2.1, 5.4.1.2.2 und 5.4.1.2.3 der Technischen Anleitung zur Reinhaltung der Luft – TA Luft – in der jeweils geltenden Fassung einhalten, wobei die Emissionswerte auf einen Sauerstoffgehalt von 17 % bezogen werden können. Für Feuerungsanlagen, die mit naturbelassenem Holz befeuert werden, gilt Satz 1 nur, soweit der verwendete Brennstoff die im Normblatt DIN 51731, Ausgabe Oktober 1996, genannten Grenzwerte für Spurenstoffe einhält. Das Gutachten nach Nummer 2 Satz 2 zum Nachweis der Voraussetzungen nach Nummer 2 Satz 1 Buchstabe b und c ist entbehrlich, soweit für die Anlage eine Genehmigung nach dem Bundes-Immissionsschutzgesetz vorliegt, in der die Anforderungen nach Nummer 2 Satz 1 Buchstabe b und c berücksichtigt sind, oder eine Genehmigung nach dem Bundes-Immissionsschutzgesetz vorliegt und die Anforderungen nach Nummer 2 Satz 1 Buchstabe b und c im Rahmen einer Zertifizierung nach den Grundsätzen des Systems der Gefahrenanalyse und Überwachung kritischer Kontrollpunkte (HACCP) oder der ISO 9002 nachgewiesen werden.
+Die Bestimmungsmethode ist folgender Quelle zu entnehmen: Steingass, H., K. H. Menke (1986): Übersichten Tierernährung, Band 14, S. 251, DLG-Verlag, Frankfurt/Main.
+
+### Anlage 3 — (zu § 6 Absatz 2) Gruppen von Einzelfuttermitteln, deren Angabe die Angabe von Einzelfuttermitteln bei der Kennzeichnung von Mischfuttermitteln für nicht der Lebensmittelgewinnung dienende Tiere mit Ausnahme von Pelztieren ersetzt
+
+(Fundstelle: BGBl. I 2016, 2027)
+
+| Gruppe | Beschreibung |  |
+| --- | --- | --- |
+| 1. | Fleisch und tierische Nebenerzeugnisse | Alle Fleischteile geschlachteter warmblütiger Landtiere, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie alle Erzeugnisse und Nebenerzeugnisse aus der Verarbeitung von Tierkörpern oder Teilen von Tierkörpern warmblütiger Landtiere |
+| 2. | Milch und Molkereierzeugnisse | Alle Milcherzeugnisse, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenerzeugnisse aus der Verarbeitung |
+| 3. | Eier und Eiererzeugnisse | Alle Eiererzeugnisse, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenerzeugnisse aus der Verarbeitung |
+| 4. | Öle und Fette | Alle tierischen und pflanzlichen Öle und Fette |
+| 5. | Hefen | Alle Hefen, deren Zellen abgetötet und getrocknet worden sind |
+| 6. | Fisch und Fischnebenerzeugnisse | Fische oder Fischteile, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenerzeugnisse aus der Verarbeitung |
+| 7. | Getreide | Alle Arten von Getreide, ganz gleich in welcher Aufmachung, sowie die Erzeugnisse aus der Verarbeitung des Mehlkörpers |
+| 8. | Gemüse | Alle Arten von Gemüse und Hülsenfrüchten, frisch oder durch ein geeignetes Verfahren haltbar gemacht |
+| 9. | Pflanzliche Nebenerzeugnisse | Nebenerzeugnisse aus der Aufbereitung pflanzlicher Erzeugnisse, insbesondere Getreide, Gemüse, Hülsenfrüchte, Ölfrüchte |
+| 10. | Pflanzliche Eiweißextrakte | Alle Erzeugnisse pflanzlichen Ursprungs, deren Proteine durch ein geeignetes Verfahren auf mindestens 50 % Rohprotein, bezogen auf die Trockenmasse, angereichert sind und umstrukturiert (texturiert) sein können |
+| 11. | Mineralstoffe | Alle anorganischen Stoffe, die für die Tierernährung geeignet sind |
+| 12. | Zucker | Alle Zuckerarten |
+| 13. | Früchte | Alle Arten von Früchten, frisch oder durch ein geeignetes Verfahren haltbar gemacht |
+| 14. | Nüsse | Alle Kerne von Schalenfrüchten |
+| 15. | Saaten | Alle Saaten, unzerkleinert oder grob gemahlen |
+| 16. | Algen | Alle Arten von Algen, frisch oder durch ein geeignetes Verfahren haltbar gemacht |
+| 17. | Weich- und Krebstiere | Alle Arten von Weich- und Krebstieren, Muscheln, frisch oder durch ein geeignetes Verfahren haltbar gemacht, sowie die Nebenerzeugnisse aus ihrer Verarbeitung |
+| 18. | Insekten | Alle Arten von Insekten in allen Entwicklungsstadien |
+| 19. | Bäckereierzeugnisse | Alle Erzeugnisse aus der Backwarenherstellung, insbesondere Brot, Kuchen, Kekse sowie Teigwaren |
+
+### Anlage 4 — (zu § 18 Absatz 2) Anforderungen und Pflichten für Betriebe gemäß § 17 Absatz 2
+
+(Fundstelle: BGBl. I 2016, 2028; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Anforderungen an Räume und Einrichtungen
+
+Betriebe nach § 17 Absatz 2 müssen Betriebsräume haben, die nach Art, Größe und Einrichtungen so beschaffen sind, dass in ihnen eine ordnungsgemäße Trocknung der Futtermittel sowie eine Prüfung und sachgerechte Lagerung der Futtermittel möglich ist. Die Räume müssen in einem ordnungsgemäßen baulichen und hygienischen Zustand, insbesondere sauber, trocken und gut belüftet, sein.
+
+2. Anforderungen an die Trocknungsanlage
+
+Die zur Trocknung von Futtermitteln verwendete Anlage muss so eingerichtet sein, dass
+
+a) eine Verunreinigung der Futtermittel mit unerwünschten Stoffen nach Maßgabe der Nummer 3 so weit wie möglich ausgeschlossen wird,
+
+b) während und nach der Herstellung eine Qualitätsprüfung, insbesondere hinsichtlich des Vorhandenseins unerwünschter Stoffe im Trocknungsgut, durchgeführt werden kann und
+
+c) eine gründliche Reinigung durchgeführt werden kann.
+
+Die Voraussetzungen nach Satz 1 sind durch ein Gutachten eines vereidigten Sachverständigen oder eines öffentlich-rechtlichen oder unter öffentlicher Aufsicht stehenden Untersuchungs- und Forschungsinstitutes nachzuweisen.
+
+3. Anforderungen an die Trocknung
+
+Durch eine anlagenspezifische Prozessführung muss sichergestellt sein, dass ein Eintrag unerwünschter Stoffe in das Trockengut so weit ausgeschlossen ist, dass das Trockengut nach Beendigung des Trocknungsverfahrens die nach Anhang I der Richtlinie 2002/32/EG in der Fassung vom 7. November 2019 festgesetzten Höchstgehalte an unerwünschten Stoffen einhält und die Voraussetzungen für das Inverkehrbringen und Verfüttern nach Artikel 15 Absatz 1 in Verbindung mit Absatz 2 der Verordnung (EG) Nr. 178/2002 in der Fassung vom 17. Januar 2024 und nach § 17 Absatz 2 Nummer 2 und 3 des Lebensmittel- und Futtermittelgesetzbuches erfüllt. Während der Trocknung muss durch geeignete Regelungstechnik und Temperaturführung auf eine Minimierung des Eintrags unerwünschter Stoffe in das Trockengut hingewirkt werden.
+
+Die Eignung des verwendeten Brennstoffes, hinsichtlich der Minimierung des Eintrags unerwünschter Stoffe in das Trockengut, ist anlagenspezifisch durch ein Gutachten eines vereidigten Sachverständigen oder eines öffentlich-rechtlichen oder unter öffentlicher Aufsicht stehenden Untersuchungs- und Forschungsinstitutes nachzuweisen.
+
+4. Ausnahmen
+
+Das Gutachten nach Nummer 2 Satz 2 zum Nachweis der Voraussetzungen nach Nummer 2 Satz 1 Buchstabe a und nach Nummer 3 Satz 3 ist entbehrlich bei Trocknungsanlagen mit Feuerungen, die mit Erdgas, Heizöl EL oder naturbelassenem Holz befeuert werden und deren Feuerungsanlagen die Anforderungen der Nummern 5.4.1.2.1, 5.4.1.2.2 und 5.4.1.2.3 der Technischen Anleitung zur Reinhaltung der Luft – TA Luft – in der jeweils geltenden Fassung einhalten, wobei die Emissionswerte auf einen Sauerstoffgehalt von 17 % bezogen werden können. Für Feuerungsanlagen, die mit naturbelassenem Holz befeuert werden, gilt Satz 1 nur, soweit der verwendete Brennstoff die im Normblatt DIN 51731, Ausgabe Oktober 1996, genannten Grenzwerte für Spurenstoffe einhält.
+
+Das Gutachten nach Nummer 2 Satz 2 zum Nachweis der Voraussetzungen nach Nummer 2 Satz 1 Buchstabe b und c ist entbehrlich, soweit für die Anlage eine Genehmigung nach dem Bundes-Immissionsschutzgesetz vorliegt, in der die Anforderungen nach Nummer 2 Satz 1 Buchstabe b und c berücksichtigt sind, oder eine Genehmigung nach dem Bundes-Immissionsschutzgesetz vorliegt und die Anforderungen nach Nummer 2 Satz 1 Buchstabe b und c im Rahmen einer Zertifizierung nach den Grundsätzen des Systems der Gefahrenanalyse und Überwachung kritischer Kontrollpunkte (HACCP) oder der ISO 9002 nachgewiesen werden.
 
 ### Anlage 5 — (weggefallen)

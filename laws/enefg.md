@@ -57,7 +57,15 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 11. Energie: jede handelsübliche Form von Energieerzeugnissen wie Brennstoffe, Wärme, Energie aus erneuerbaren Quellen und Elektrizität, ausgenommen Bunkeröle für die Seeschifffahrt,
 
-12. Energieaudit: ein systematisches Verfahren, um Maßnahmen zur Steigerung der Energieeffizienz und zur Reduzierung des Energieverbrauchs in einem Unternehmen festzustellen, a)zur Erlangung ausreichender Informationen über das Energieverbrauchsprofil eines Unternehmens, seiner Gebäude, des Betriebsablaufs seiner Anlagen,b)zur Ermittlung und Quantifizierung der Möglichkeiten für Endenergieeinsparungen,c)zur Ermittlung des Potenzials für die Nutzung und Erzeugung erneuerbarer Energien undd)zur Erfassung der Ergebnisse in einem Bericht, zur Erlangung ausreichender Informationen über das Energieverbrauchsprofil eines Unternehmens, seiner Gebäude, des Betriebsablaufs seiner Anlagen, zur Ermittlung und Quantifizierung der Möglichkeiten für Endenergieeinsparungen, zur Ermittlung des Potenzials für die Nutzung und Erzeugung erneuerbarer Energien und zur Erfassung der Ergebnisse in einem Bericht,
+12. Energieaudit: ein systematisches Verfahren, um Maßnahmen zur Steigerung der Energieeffizienz und zur Reduzierung des Energieverbrauchs in einem Unternehmen festzustellen,
+
+a) zur Erlangung ausreichender Informationen über das Energieverbrauchsprofil eines Unternehmens, seiner Gebäude, des Betriebsablaufs seiner Anlagen,
+
+b) zur Ermittlung und Quantifizierung der Möglichkeiten für Endenergieeinsparungen,
+
+c) zur Ermittlung des Potenzials für die Nutzung und Erzeugung erneuerbarer Energien und
+
+d) zur Erfassung der Ergebnisse in einem Bericht,
 
 13. Energiedienstleistung: jede durch Dritte vertraglich erbrachte Tätigkeit, durch die die Umsetzung von Energieeffizienzmaßnahmen vorbereitet, unterstützt, geplant oder durchgeführt wird,
 
@@ -81,7 +89,13 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 23. Primärenergie: die Energie, die mit den ursprünglich vorkommenden Energieformen oder Energiequellen zur Verfügung steht,
 
-24. Rechenzentrum: a)eine Struktur oder eine Gruppe von Strukturen für die zentrale Unterbringung, die zentrale Verbindung und den zentralen Betrieb von Informationstechnologie- und Netzwerk-Telekommunikationsausrüstungen zur Erbringung von Datenspeicher-, Datenverarbeitungs- und Datentransportdiensten mit einer nicht redundanten elektrischen Nennanschlussleistung ab 300 Kilowatt sowieb)alle Anlagen und Infrastrukturen für die Leistungsverteilung, für die Umgebungskontrolle und für das erforderliche Maß an Resilienz und Sicherheit, das für die Erbringung der gewünschten Dienstverfügbarkeit erforderlich ist, mit einer nicht redundanten elektrischen Nennanschlussleistung ab 300 Kilowatt,c)ausgenommen von den Regelungen sind Rechenzentren, die dem Anschluss oder der Verbindung von anderen Rechenzentren dienen und die überwiegend keine Verarbeitung der Daten vornehmen (Netzknoten), eine Struktur oder eine Gruppe von Strukturen für die zentrale Unterbringung, die zentrale Verbindung und den zentralen Betrieb von Informationstechnologie- und Netzwerk-Telekommunikationsausrüstungen zur Erbringung von Datenspeicher-, Datenverarbeitungs- und Datentransportdiensten mit einer nicht redundanten elektrischen Nennanschlussleistung ab 300 Kilowatt sowie alle Anlagen und Infrastrukturen für die Leistungsverteilung, für die Umgebungskontrolle und für das erforderliche Maß an Resilienz und Sicherheit, das für die Erbringung der gewünschten Dienstverfügbarkeit erforderlich ist, mit einer nicht redundanten elektrischen Nennanschlussleistung ab 300 Kilowatt, ausgenommen von den Regelungen sind Rechenzentren, die dem Anschluss oder der Verbindung von anderen Rechenzentren dienen und die überwiegend keine Verarbeitung der Daten vornehmen (Netzknoten),
+24. Rechenzentrum:
+
+a) eine Struktur oder eine Gruppe von Strukturen für die zentrale Unterbringung, die zentrale Verbindung und den zentralen Betrieb von Informationstechnologie- und Netzwerk-Telekommunikationsausrüstungen zur Erbringung von Datenspeicher-, Datenverarbeitungs- und Datentransportdiensten mit einer nicht redundanten elektrischen Nennanschlussleistung ab 300 Kilowatt sowie
+
+b) alle Anlagen und Infrastrukturen für die Leistungsverteilung, für die Umgebungskontrolle und für das erforderliche Maß an Resilienz und Sicherheit, das für die Erbringung der gewünschten Dienstverfügbarkeit erforderlich ist, mit einer nicht redundanten elektrischen Nennanschlussleistung ab 300 Kilowatt,
+
+c) ausgenommen von den Regelungen sind Rechenzentren, die dem Anschluss oder der Verbindung von anderen Rechenzentren dienen und die überwiegend keine Verarbeitung der Daten vornehmen (Netzknoten),
 
 25. Sektor: ein Teilbereich einer Volkswirtschaft, der Endenergie verbraucht; dazu zählen Energiewirtschaft, Industrie, Verkehr, Gebäude, Landwirtschaft, Abfallwirtschaft und Sonstige,
 
@@ -96,6 +110,12 @@ Im Sinne dieses Gesetzes ist oder sind:
 30. vereinfachtes Energiemanagementsystem: ein System, das den Anforderungen von Level 2 der ISO 50005, Ausgabe September 2021, entspricht,
 
 31. Verteilnetzbetreiber: eine natürliche oder juristische Person oder rechtlich unselbständige Organisationseinheiten eines Energieversorgungsunternehmens, die die Aufgabe der Verteilung von Elektrizität oder Gas wahrnehmen und verantwortlich sind für den Betrieb, die Wartung sowie erforderlichenfalls den Ausbau des Verteilnetzes in einem bestimmten Gebiet und gegebenenfalls der Verbindungsleitungen zu anderen Netzen.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 4 — Energieeffizienzziele
 
@@ -114,6 +134,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 ## Abschnitt 2: Jährliche Endenergieeinsparverpflichtung des Bundes und der Länder sowie Verpflichtung öffentlicher Stellen
 
 ### § 5 — Einsparung von Endenergie
+
+(1) Der Bund bewirkt vom 1. Januar 2024 bis zum 31. Dezember 2030 mittels strategischer Maßnahmen jährlich neue Endenergieeinsparungen in Höhe von jeweils mindestens 45 Terawattstunden. Die strategischen Maßnahmen nach Satz 1 sollen die verschiedenen Sektoren in angemessener Weise berücksichtigen. Die Bundesregierung fasst die für die Erfüllung von Satz 1 geplanten strategischen Maßnahmen sektorspezifisch in der Aktualisierung des Energie- und Klimaplans nach Artikel 14 Absatz 2 der Verordnung (EU) 2018/1999 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über das Governance-System für die Energieunion und für den Klimaschutz, zur Änderung der Verordnungen (EG) Nr. 663/2009 und (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates, der Richtlinien 94/22/EG, 98/70/EG, 2009/31/EG, 2009/73,/EG, 2010/31/EU, 2012/27/EU und 2013/30/EU des Europäischen Parlaments und des Rates, der Richtlinien 2009/119/EG und (EU) 2015/652 des Rates und zur Aufhebung der Verordnung (EU) Nr. 525/2013 des Europäischen Parlaments und des Rates (ABl. L 328 vom 21.12.2018, S. 1), die zuletzt durch die Verordnung (EU) 2021/1119 (ABl. L 243 vom 9.7.2021, S. 1) geändert worden ist, im Jahr 2024 zusammen.
 
 (2) Die Länder bewirken vom 1. Januar 2024 bis zum Ablauf des 31. Dezember 2030 mittels strategischer Maßnahmen jährlich neue Endenergieeinsparungen in Höhe von jeweils mindestens 3 Terawattstunden. Dabei sollen die strategischen Maßnahmen der Länder auf die Bereiche Information, Beratung, Bildung und Förderung konzentriert werden. Der Anteil jedes einzelnen Landes an der Endenergieeinsparung nach Satz 1 bestimmt sich nach den Werten der Anlage 1 Spalte 2. Die absolut zu erreichenden Endenergieeinsparungen jedes einzelnen Landes bestimmen sich nach Anlage 1 Spalte 3.
 
@@ -141,7 +163,7 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (6) Wohnungsunternehmen, die öffentliche Stellen sind, sind von den Pflichten nach den Absätzen 1 bis 4 ausgenommen.
 
-(7) Die Länder stellen sicher, dass auf ihrem Hoheitsgebiet die Vorgaben zur Vorreiterrolle des öffentlichen Sektors im Bereich Energieeffizienz in Kapitel 2 der Richtlinie 2012/27/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und
+(7) Die Länder stellen sicher, dass auf ihrem Hoheitsgebiet die Vorgaben zur Vorreiterrolle des öffentlichen Sektors im Bereich Energieeffizienz in Kapitel 2 der Richtlinie 2012/27/EU des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur Energieeffizienz, zur Änderung der Richtlinien 2009/125/EG und 2010/30/EU und zur Aufhebung der Richtlinien 2004/8/EG und 2006/32/EG (ABl. L 315 vom 14.11.2012, S. 1), die zuletzt durch Richtlinie (EU) 2019/944 (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) geändert worden ist, in der jeweils geltenden Fassung umgesetzt wird. Von den Ländern nicht zu erfassen sind die öffentlichen Stellen, die zur unmittelbaren und mittelbaren Staatsgewalt des Bundes zählen. Die Länder ermitteln jeweils den Gesamtendenergieverbrauch aller öffentlichen Stellen und Kommunen in ihren Landesgrenzen und übermitteln diesen bis zum 1. November eines jeden Jahres über das jeweilige Vorjahr an die zuständige Stelle nach § 7 Absatz 1 und 2 Nummer 2 und 3 in einer von dieser vorgegebenen elektronischen Vorlage in der folgenden Aufschlüsselung:
 
 1. Gesamtendenergieverbrauch in Petajoule,
 
@@ -163,7 +185,11 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (2) Die Bundesstelle für Energieeffizienz hat nach diesem Gesetz folgende Aufgaben:
 
-1. Unterstützung des Bundesministeriums für Wirtschaft und Klimaschutz a)bei der Berechnung und Überwachung der Energieverbrauchsziele nach § 4 Absatz 1 Nummer 1 und 2 und die Anpassung der hierzu erforderlichen Werte und Berechnungsverfahren an den technischen Fortschritt sowieb)bei der Berichterstattung gegenüber der Europäischen Kommission; bei der Berechnung und Überwachung der Energieverbrauchsziele nach § 4 Absatz 1 Nummer 1 und 2 und die Anpassung der hierzu erforderlichen Werte und Berechnungsverfahren an den technischen Fortschritt sowie bei der Berichterstattung gegenüber der Europäischen Kommission;
+1. Unterstützung des Bundesministeriums für Wirtschaft und Klimaschutz
+
+a) bei der Berechnung und Überwachung der Energieverbrauchsziele nach § 4 Absatz 1 Nummer 1 und 2 und die Anpassung der hierzu erforderlichen Werte und Berechnungsverfahren an den technischen Fortschritt sowie
+
+b) bei der Berichterstattung gegenüber der Europäischen Kommission;
 
 2. Monitoring der Endenergieeinsparverpflichtungen des Bundes und der Länder nach § 5 Absatz 1 und 2 sowie Unterstützung der Bundesregierung bei weiteren nationalen Berichtspflichten; dabei stellt sie dafür die elektronischen Vorlagen für die Berichterstattung des Bundes und der Länder zur Verfügung;
 
@@ -181,6 +207,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Unternehmen mit einem jährlichen durchschnittlichen Gesamtendenergieverbrauch innerhalb der letzten drei abgeschlossenen Kalenderjahre von mehr als 7,5 Gigawattstunden sind verpflichtet, ein Energie- oder Umweltmanagementsystem gemäß Absatz 2 Satz 1 oder Satz 2 einzurichten.
 
+(2) Unternehmen, die bis zum Ablauf des 17. November 2023 den Status eines Unternehmens nach Absatz 1 erlangt haben, müssen ein Energie- oder Umweltmanagementsystem bis zum Ablauf des 18. Juli 2025 eingerichtet haben. Unternehmen, die ab dem 18. November 2023 den Status eines Unternehmens nach Absatz 1 erlangen, müssen ein Energie- oder Umweltmanagementsystem spätestens 20 Monate nach dem Zeitpunkt, zu dem sie diesen Status erlangt haben, eingerichtet haben. Unternehmen im Sinne von Satz 1 und 2 sind bis zum Nachweis der Einrichtung eines Energie- oder Umweltmanagementsystems von der Verpflichtung zur Durchführung von Energieaudits nach § 8 Absatz 1 des Gesetzes über Energiedienstleistungen und andere Effizienzmaßnahmen befreit, längstens jedoch bis zum Ablauf der in Satz 1 oder 2 genannten Fristen.
+
 (3) Ein Unternehmen, das nach Absatz 1 ein Energie- oder Umweltmanagementsystem einzurichten hat, hat mindestens folgende zusätzliche Anforderungen als Teil des Energie- oder Umweltmanagementsystems zu erfüllen:
 
 1. Erfassung von Zufuhr und Abgabe von Energie, Prozesstemperaturen, abwärmeführenden Medien mit ihren Temperaturen und Wärmemengen und möglichen Inhaltsstoffen sowie von technisch vermeidbarer und technisch nicht vermeidbarer Abwärme bei der Erfassung der Abwärmequellen und die Bewertung der Möglichkeit zur Umsetzung von Maßnahmen zur Abwärmerückgewinnung und -nutzung,
@@ -188,6 +216,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 2. Identifizierung und Darstellung von technisch realisierbaren Endenergieeinsparmaßnahmen sowie Maßnahmen zur Abwärmerückgewinnung und -nutzung,
 
 3. Wirtschaftlichkeitsbewertung der identifizierten Maßnahmen nach DIN EN 17463, Ausgabe Dezember 2021.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 > § 8 Abs. 2 Satz 3 Kursivdruck: Wegen offensichtlicher Unrichtigkeit wird das Wort "Umweltmanagementsytems" durch das Wort "Umweltmanagementsystems" ersetzt
 
@@ -200,6 +230,10 @@ Unternehmen mit einem jährlichen durchschnittlichen Gesamtendenergieverbrauch i
 2. Energie- oder Umweltmanagementsystemen nach § 8 Absatz 3 des Gesetzes über Energiedienstleistungen und andere Energieeffizienzmaßnahmen vom 4. November 2010 (BGBl. I S. 1483), das zuletzt durch Artikel 5 des Gesetzes vom 8. August 2020 (BGBl. I S. 1728) geändert worden ist, und
 
 3. Energieaudits nach § 8 Absatz 1 Satz 1 des Gesetzes über Energiedienstleistungen und andere Energieeffizienzmaßnahmen.
+
+Eine Maßnahme gilt als wirtschaftlich, wenn sich bei der Wirtschaftlichkeitsbetrachtung der Maßnahme nach DIN EN 17463, Ausgabe Dezember 2021, nach maximal 50 Prozent der Nutzungsdauer ein positiver Kapitalwert ergibt, jedoch begrenzt auf Maßnahmen mit einer Nutzungsdauer von maximal 15 Jahren. Zur Bestimmung der Nutzungsdauer sind die Abschreibungstabellen für die Absetzung für Abnutzung des Bundesministeriums der Finanzen zu verwenden. Die Frist nach Satz 1 beginnt in den Fällen nach Satz 1 Nummer 1 und 2 mit Abschluss der Re-Zertifizierung oder der Verlängerungseintragung, in den Fällen nach Satz 1 Nummer 3 mit Fertigstellung des Energieaudits. Unternehmen sind verpflichtet, sich die Vollständigkeit und Richtigkeit der nach Satz 1 erstellten Umsetzungspläne vor der Veröffentlichung durch Zertifizierer, Umweltgutachter oder Energieauditoren bestätigen zu lassen. Die Bestätigung hat das Unternehmen auf Anfrage des Bundesamtes für Wirtschaft und Ausfuhrkontrolle über eine vom Bundesamt für Wirtschaft und Ausfuhrkontrolle zur Verfügung gestellte elektronische Vorlage nachzuweisen. Ausgenommen von der Pflicht zur Veröffentlichung nach Satz 1 sind Informationen, die nationalen oder europäischen Vorschriften zum Schutz von Betriebs- und Geschäftsgeheimnissen oder der Vertraulichkeit unterliegen.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 10 — Stichprobenkontrolle hinsichtlich der Einrichtung von Energie- und Umweltmanagementsystemen und der Umsetzungspläne von Energieeinsparmaßnahmen
 
@@ -221,6 +255,8 @@ Das Bundesamt für Wirtschaft und Ausfuhrkontrolle hat die Einrichtung und den B
 
 2. einen Anteil an wiederverwendeter Energie nach DIN EN 50600-4-6, Ausgabe November 2020 von mindestens 10 Prozent aufweisen; Rechenzentren, die ab dem 1. Juli 2027 den Betrieb aufnehmen, müssen einen geplanten Anteil an wiederverwendeter Energie von mindestens 15 Prozent aufweisen; Rechenzentren, die ab dem 1. Juli 2028 den Betrieb aufnehmen, müssen einen geplanten Anteil an wiederverwendeter Energie von mindestens 20 Prozent aufweisen.
 
+Die Anforderungen nach Satz 1 sind spätestens zwei Jahre nach Inbetriebnahme im Jahresdurchschnitt dauerhaft zu erreichen. Bei der Berechnung der Energieverbrauchseffektivität nach Satz 1 Nummer 1 bleibt der Stromeinsatz von Anlagen, die ausschließlich der Aufwertung der Abwärme des Rechenzentrums dienen, unberücksichtigt.
+
 (3) Die Anforderungen nach Absatz 2 Satz 1 Nummer 2 sind nicht anzuwenden, wenn der Betreiber des Rechenzentrums nachweist, dass eine der nachfolgenden Voraussetzungen erfüllt ist, dass
 
 1. der Anteil an wiederverwendeter Energie nach Inbetriebnahme, durch nachträgliche Ereignisse, ohne Verschulden des Betreibers des Rechenzentrums, nicht mehr den Anforderungen nach Absatz 2 Satz 1 Nummer 2 entspricht, oder
@@ -229,6 +265,8 @@ Das Bundesamt für Wirtschaft und Ausfuhrkontrolle hat die Einrichtung und den B
 
 3. der Betreiber eines in der Umgebung befindlichen Wärmenetzes ein Angebot zur Nutzung wiederverwendeter Energie zu Gestehungskosten nicht innerhalb von sechs Monaten annimmt, obwohl der Betreiber des Rechenzentrums die notwendige Infrastruktur zur Bereitstellung der Wärme, insbesondere in Form einer Wärmeübergabestation bereithält.
 
+Der Betreiber des Wärmenetzes, dem vom Betreiber des Rechenzentrums ein Angebot zur Nutzung wiederverwendeter Energie nach Satz 1 Nummer 3 unterbreitet wird, ist verpflichtet, den Betreiber des Rechenzentrums über die Kapazität des Wärmenetzes zu informieren.
+
 (4) Die Anforderungen nach § 16 sind für Rechenzentren entsprechend anzuwenden, soweit in diesem Abschnitt keine spezielleren Anforderungen gestellt sind.
 
 (5) Betreiber von Rechenzentren decken den Stromverbrauch in ihren Rechenzentren bilanziell
@@ -236,6 +274,8 @@ Das Bundesamt für Wirtschaft und Ausfuhrkontrolle hat die Einrichtung und den B
 1. ab dem 1. Januar 2024 zu 50 Prozent durch Strom aus erneuerbaren Energien und
 
 2. ab dem 1. Januar 2027 zu 100 Prozent durch Strom aus erneuerbaren Energien.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 12 — Energie- und Umweltmanagementsysteme in Rechenzentren
 
@@ -373,9 +413,35 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (2) Das Bundesministerium der Verteidigung berichtet Endenergieverbräuche und -einsparungen der nach Absatz 1 Nummer 2 nicht ausgenommenen Einrichtungen und Anlagen in aggregierter und anonymisierter Form dem Bundesministerium für Wirtschaft und Klimaschutz.
 
-### Anlage 1 — (zu § 5 Absatz 2 Satz 2 und 3)
+### Anlage 1 — (zu § 5 Absatz 2 Satz 2 und 3) Aufteilung der Endenergieeinsparung unter den Ländern
 
-### Anlage 2 — (zu § 10 Satz 2)
+(Fundstelle: BGBl. 2023 I Nr. 309, S. 14)
+
+Aufteilung im Zeitraum vom 1. Januar 2024 bis zum 31. Dezember 2030:
+
+| Land | Anteil der Endenergieeinsparungen (in Prozent) | Kumulierte Endenergieeinsparungen (in TWh) |
+| --- | --- | --- |
+| Baden-Württemberg | 11,53 | 0,346 |
+| Bayern | 15,78 | 0,473 |
+| Berlin | 2,61 | 0,078 |
+| Brandenburg | 3,50 | 0,105 |
+| Bremen | 1,25 | 0,038 |
+| Hamburg | 1,95 | 0,059 |
+| Hessen | 8,92 | 0,268 |
+| Mecklenburg-Vorpommern | 1,54 | 0,046 |
+| Niedersachsen | 10,01 | 0,300 |
+| Nordrhein-Westfalen | 22,94 | 0,688 |
+| Rheinland-Pfalz | 5,29 | 0,159 |
+| Saarland | 1,84 | 0,055 |
+| Sachsen | 4,11 | 0,123 |
+| Sachsen-Anhalt | 3,50 | 0,105 |
+| Schleswig-Holstein | 2,90 | 0,087 |
+| Thüringen | 2,33 | 0,070 |
+| Gesamt | 100 | 3,00 |
+
+### Anlage 2 — (zu § 10 Satz 2) Erklärung für eingerichtete Energie- oder Umweltmanagementsysteme
+
+(Fundstelle: BGBl. 2023 I Nr. 309, S. 15)
 
 Die Erklärung des Unternehmens für nach § 8 Absatz 1 eingerichtete Energie- oder Umweltmanagementsysteme hat folgende Angaben zu enthalten:
 
@@ -399,8 +465,50 @@ Die Erklärung des Unternehmens für nach § 8 Absatz 1 eingerichtete Energie- o
 
 10. Nachweis über nach § 9 Absatz 1 erstellte Umsetzungspläne.
 
-### Anlage 3 — (zu § 13 Absatz 1)
+### Anlage 3 — (zu § 13 Absatz 1) Informationen von Betreibern von Rechenzentren
 
-1. Allgemeine Angaben zum Rechenzentrum: a)Bezeichnung des Rechenzentrums,b)Name des Eigentümers und Betreibers des Rechenzentrums,c)Größenklasse nach Informationstechnik-Anschlussleistung (< 500 kW, < 1 MW, < 5 MW, < 10 MW, < 50 MW, < 100 MW, > = 100 MW),d)Postleitzahl, in der sich das Rechenzentrum befindet,e)Gesamtgröße der Gebäudefläche,f)Nennanschlussleistung der Informationstechnik und die nicht redundante Nennanschlussleistung des Rechenzentrums. Bezeichnung des Rechenzentrums, Name des Eigentümers und Betreibers des Rechenzentrums, Größenklasse nach Informationstechnik-Anschlussleistung (< 500 kW, < 1 MW, < 5 MW, < 10 MW, < 50 MW, < 100 MW, > = 100 MW), Postleitzahl, in der sich das Rechenzentrum befindet, Gesamtgröße der Gebäudefläche, Nennanschlussleistung der Informationstechnik und die nicht redundante Nennanschlussleistung des Rechenzentrums.
+(Fundstelle: BGBl. 2023 I Nr. 309, S. 16)
 
-2. Allgemeine Daten zum Betrieb des Rechenzentrums im letzten vollen Kalenderjahr: a)Gesamtstromverbrauch inklusive Eigenerzeugung, Gesamtstrombezug und Stromrückspeisung in das Versorgungsnetz,b)Anteil der erneuerbaren Energien am Gesamtstromverbrauch nach DIN EN 50600-4-3, Ausgabe November 2020,c)Menge und durchschnittliche Temperatur der mess- oder schätzbaren Abwärme, die an Luft, Gewässer oder den Boden abgegeben wurde,d)Menge der Abwärme, die durch das Rechenzentrum an Wärmeabnehmer geliefert wurde, in Kilowattstunden pro Jahr und ihre durchschnittliche Temperatur in Grad Celsius,e)Menge der im Rechenzentrum gespeicherten und verarbeiteten Daten,f)Energieverbrauchseffektivität nach DIN EN 50600-4-2, Ausgabe August 2019, des gesamten Rechenzentrums,g)Anteil der wiederverwendeten Energie nach DIN EN 50600-4-6, Ausgabe November 2020,h)Effizienz des Kühlsystems nach DIN EN 50600-4-7, Ausgabe August 2020,i)Effizienzkennzahl der Wassernutzung nach DIN EN 50600-9, Ausgabe Mai 2020. Gesamtstromverbrauch inklusive Eigenerzeugung, Gesamtstrombezug und Stromrückspeisung in das Versorgungsnetz, Anteil der erneuerbaren Energien am Gesamtstromverbrauch nach DIN EN 50600-4-3, Ausgabe November 2020, Menge und durchschnittliche Temperatur der mess- oder schätzbaren Abwärme, die an Luft, Gewässer oder den Boden abgegeben wurde, Menge der Abwärme, die durch das Rechenzentrum an Wärmeabnehmer geliefert wurde, in Kilowattstunden pro Jahr und ihre durchschnittliche Temperatur in Grad Celsius, Menge der im Rechenzentrum gespeicherten und verarbeiteten Daten, Energieverbrauchseffektivität nach DIN EN 50600-4-2, Ausgabe August 2019, des gesamten Rechenzentrums, Anteil der wiederverwendeten Energie nach DIN EN 50600-4-6, Ausgabe November 2020, Effizienz des Kühlsystems nach DIN EN 50600-4-7, Ausgabe August 2020, Effizienzkennzahl der Wassernutzung nach DIN EN 50600-9, Ausgabe Mai 2020.
+1. Allgemeine Angaben zum Rechenzentrum:
+
+a) Bezeichnung des Rechenzentrums,
+
+b) Name des Eigentümers und Betreibers des Rechenzentrums,
+
+c) Größenklasse nach Informationstechnik-Anschlussleistung (< 500 kW, < 1 MW, < 5 MW, < 10 MW, < 50 MW, < 100 MW, > = 100 MW),
+
+d) Postleitzahl, in der sich das Rechenzentrum befindet,
+
+e) Gesamtgröße der Gebäudefläche,
+
+f) Nennanschlussleistung der Informationstechnik und die nicht redundante Nennanschlussleistung des Rechenzentrums.
+
+2. Allgemeine Daten zum Betrieb des Rechenzentrums im letzten vollen Kalenderjahr:
+
+a) Gesamtstromverbrauch inklusive Eigenerzeugung, Gesamtstrombezug und Stromrückspeisung in das Versorgungsnetz,
+
+b) Anteil der erneuerbaren Energien am Gesamtstromverbrauch nach DIN EN 50600-4-3, Ausgabe November 2020,
+
+c) Menge und durchschnittliche Temperatur der mess- oder schätzbaren Abwärme, die an Luft, Gewässer oder den Boden abgegeben wurde,
+
+d) Menge der Abwärme, die durch das Rechenzentrum an Wärmeabnehmer geliefert wurde, in Kilowattstunden pro Jahr und ihre durchschnittliche Temperatur in Grad Celsius,
+
+e) Menge der im Rechenzentrum gespeicherten und verarbeiteten Daten,
+
+f) Energieverbrauchseffektivität nach DIN EN 50600-4-2, Ausgabe August 2019, des gesamten Rechenzentrums,
+
+g) Anteil der wiederverwendeten Energie nach DIN EN 50600-4-6, Ausgabe November 2020,
+
+h) Effizienz des Kühlsystems nach DIN EN 50600-4-7, Ausgabe August 2020,
+
+i) Effizienzkennzahl der Wassernutzung nach DIN EN 50600-9, Ausgabe Mai 2020.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.

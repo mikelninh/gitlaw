@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Fontane-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Fontane-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1969
 **Ausfertigungsdatum:** 1969-11-04
@@ -26,4 +25,10 @@ Deutschen Mark (Fontane-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1969, 2053

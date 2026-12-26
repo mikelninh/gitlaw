@@ -42,6 +42,8 @@
 
 3. Einzelvorkommnisse, die Gegenstand politischer Diskussionen oder öffentlicher Berichterstattung sind.
 
+Auf Verlangen des Parlamentarischen Kontrollgremiums hat die Bundesregierung auch über sonstige Vorgänge zu berichten.
+
 (2) Die politische Verantwortung der Bundesregierung für die in § 1 genannten Behörden bleibt unberührt.
 
 ### § 5 — Befugnisse des Kontrollgremiums, Amtshilfe

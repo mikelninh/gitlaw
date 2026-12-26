@@ -48,6 +48,8 @@ Die Vorschriften des Allgemeinen Teils des Strafgesetzbuches lassen Vorschriften
 
 2. bei Freiheitsstrafe kein anderes Mindestmaß als das gesetzliche (§ 38 Abs. 2 des Strafgesetzbuches) und kein niedrigeres Höchstmaß als sechs Monate
 
+androhen.
+
 ### Art 4 — Verhältnis des Besonderen Teils zum Bundes- und Landesrecht
 
 (1) Die Vorschriften des Besonderen Teils des Strafgesetzbuches lassen die Strafvorschriften des Bundesrechts unberührt, soweit sie nicht durch dieses Gesetz aufgehoben oder geändert werden.
@@ -66,7 +68,11 @@ Die Vorschriften des Allgemeinen Teils des Strafgesetzbuches lassen Vorschriften
 
 1. bestimmte Taten nur mit Geldbuße bedrohen oder
 
-2. bestimmen, daß eine Tat in bestimmten Fällen,a)die unbedeutend erscheinen, nicht strafbar ist oder nicht verfolgt wird, oderb)die geringfügig erscheinen, nur auf Antrag oder nur dann verfolgt wird, wenn die Strafverfolgungsbehörde wegen des besonderen öffentlichen Interesses an der Strafverfolgung ein Einschreiten von Amts wegen für geboten hält. die unbedeutend erscheinen, nicht strafbar ist oder nicht verfolgt wird, oder die geringfügig erscheinen, nur auf Antrag oder nur dann verfolgt wird, wenn die Strafverfolgungsbehörde wegen des besonderen öffentlichen Interesses an der Strafverfolgung ein Einschreiten von Amts wegen für geboten hält.
+2. bestimmen, daß eine Tat in bestimmten Fällen,
+
+a) die unbedeutend erscheinen, nicht strafbar ist oder nicht verfolgt wird, oder
+
+b) die geringfügig erscheinen, nur auf Antrag oder nur dann verfolgt wird, wenn die Strafverfolgungsbehörde wegen des besonderen öffentlichen Interesses an der Strafverfolgung ein Einschreiten von Amts wegen für geboten hält.
 
 ## Zweiter Titel: Gemeinsame Vorschriften für Ordnungs- und Zwangsmittel
 
@@ -136,6 +142,14 @@ Droht das Gesetz Freiheitsstrafe mit einem besonderen Mindestmaß an, das einen 
 
 ### (XXXX) Art 14 bis 17
 
+Artikel 14 Polizeiaufsicht Soweit Vorschriften die Polizeiaufsicht zulassen, treten sie außer Kraft.
+
+Artikel 15 Verfall Soweit Vorschriften außerhalb des Allgemeinen Teils des Strafgesetzbuches den Verfall eines Gegenstandes oder eines ihm entsprechenden Wertersatzes wegen einer Straftat oder einer rechtswidrigen Tat vorschreiben oder zulassen, treten sie außer Kraft.
+
+Artikel 16 Rücknahme des Strafantrages Soweit Vorschriften außerhalb des Allgemeinen Teils des Strafgesetzbuches die Rücknahme des Strafantrages regeln, treten sie außer Kraft.
+
+Artikel 17 Buße zugunsten des Verletzten Soweit Vorschriften bestimmen, daß zugunsten des Verletzten einer Straftat auf eine Buße erkannt werden kann, treten sie außer Kraft.
+
 ## Dritter bis Fünfter Abschnitt: -
 
 ### (XXXX) Art 18 bis 287
@@ -203,6 +217,8 @@ Die Gerichtshilfe (§ 160 Abs. 3 Satz 2 der Strafprozeßordnung) gehört zum Ges
 2. für Teile des Gebiets einer Gemeinde über zwanzigtausend Einwohner oder eines gemeindefreien Gebiets,
 
 3. unabhängig von der Zahl der Einwohner für öffentliche Straßen, Wege, Plätze, Anlagen und für sonstige Orte, die von dort aus eingesehen werden können, im ganzen Gebiet oder in Teilen des Gebiets einer Gemeinde oder eines gemeindefreien Gebiets
+
+durch Rechtsverordnung verbieten, der Prostitution nachzugehen. Sie kann das Verbot nach Satz 1 Nr. 3 auch auf bestimmte Tageszeiten beschränken.
 
 (2) Die Landesregierung kann diese Ermächtigung durch Rechtsverordnung auf eine oberste Landesbehörde oder andere Behörden übertragen.
 
@@ -304,6 +320,8 @@ Die Vorschriften des neuen Rechts über die gerichtliche Anordnung, daß eine Ve
 
 2. für die nach dem 1. Januar 1975 begangenen Taten die Strafvorschriften des neuen Rechts (§ 203 Abs. 2, § 204 des Strafgesetzbuches) entsprechend,
 
+sofern die Strafvorschriften des neuen Rechts allein deswegen nicht anwendbar sind, weil der Täter vor dem 1. Januar 1975 nicht für den öffentlichen Dienst besonders verpflichtet worden ist, obwohl die Voraussetzungen, unter denen die Verpflichtung nach neuem Recht vorgenommen werden soll, vorgelegen hatten.
+
 (2) In den Fällen des Absatzes 1 Nr. 1 gelten die Vorschriften des neuen Rechts (§ 203 Abs. 2, 5, § 204 des Strafgesetzbuches), soweit sie im übrigen für den Täter günstiger sind.
 
 ### Art 312 — Gerichtsverfassung und Strafverfahren
@@ -321,6 +339,8 @@ Die Vorschriften des neuen Rechts über die gerichtliche Anordnung, daß eine Ve
 3. der Untersagung der Berufsausübung oder der Betriebsführung das Berufsverbot,
 
 4. der Zulässigkeit der Urteilsbekanntmachung deren Anordnung
+
+tritt.
 
 (4) Ist das Revisionsgericht der Auffassung, daß ein vor dem 1. Januar 1975 ergangenes Urteil allein wegen der Artikel 299 und 307 dem Gesetz nicht entspricht, so kann die Revision auch dann verworfen werden, wenn eine wesentlich andere Entscheidung über die Höhe der Geldstrafe oder den Verfall nicht zu erwarten ist.
 
@@ -364,7 +384,7 @@ Die Vorschriften des neuen Rechts über die gerichtliche Anordnung, daß eine Ve
 
 (4) Die Absätze 1 bis 3 finden keine Anwendung, soweit für die Tat das Strafrecht der Bundesrepublik Deutschland schon vor dem Wirksamwerden des Beitritts gegolten hat.
 
-### Art 315a — Vollstreckungs- und Verfolgungsverjährung für in der Deutschen Demokratischen Republik verfolgte und abgeurteilte Taten;
+### Art 315a — Vollstreckungs- und Verfolgungsverjährung für in der Deutschen Demokratischen Republik verfolgte und abgeurteilte Taten; Verjährung für während der Herrschaft des SED-Unrechtsregimes nicht geahndete Taten
 
 (1) Soweit die Verjährung der Verfolgung oder der Vollstreckung nach dem Recht der Deutschen Demokratischen Republik bis zum Wirksamwerden des Beitritts nicht eingetreten war, bleibt es dabei. Dies gilt auch, soweit für die Tat vor dem Wirksamwerden des Beitritts auch das Strafrecht der Bundesrepublik Deutschland gegolten hat. Die Verfolgungsverjährung gilt als am Tag des Wirksamwerdens des Beitritts unterbrochen; § 78c Abs. 3 des Strafgesetzbuches bleibt unberührt.
 
@@ -470,7 +490,15 @@ Für die Einziehung von Gegenständen, die nach dem 17. März 2021 sichergestell
 
 (1) Strafgerichtliche Urteile, die aufgrund der folgenden Vorschriften nach dem 3. Oktober 1990 ergangen sind, werden aufgehoben:
 
-1. aufgrund des § 219a des Strafgesetzbuches a)in der vom 16. Juni 1993 bis einschließlich 31. Dezember 1998 geltenden Fassung,b)in der vom 1. Januar 1999 bis einschließlich 28. März 2019 geltenden Fassung,c)in der vom 29. März 2019 bis einschließlich 31. Dezember 2020 geltenden Fassung oderd)in der seit dem 1. Januar 2021 geltenden Fassung sowie in der vom 16. Juni 1993 bis einschließlich 31. Dezember 1998 geltenden Fassung, in der vom 1. Januar 1999 bis einschließlich 28. März 2019 geltenden Fassung, in der vom 29. März 2019 bis einschließlich 31. Dezember 2020 geltenden Fassung oder in der seit dem 1. Januar 2021 geltenden Fassung sowie
+1. aufgrund des § 219a des Strafgesetzbuches
+
+a) in der vom 16. Juni 1993 bis einschließlich 31. Dezember 1998 geltenden Fassung,
+
+b) in der vom 1. Januar 1999 bis einschließlich 28. März 2019 geltenden Fassung,
+
+c) in der vom 29. März 2019 bis einschließlich 31. Dezember 2020 geltenden Fassung oder
+
+d) in der seit dem 1. Januar 2021 geltenden Fassung sowie
 
 2. aufgrund des § 219b des Strafgesetzbuches in der vom 1. Oktober 1987 bis einschließlich 15. Juni 1993 geltenden Fassung.
 
@@ -510,6 +538,8 @@ In Straf- und Bußgeldsachen werden Gebühren nach dem bisherigen Recht erhoben,
 
 ### Art 322 — Verweisungen
 
+Soweit in anderen Vorschriften auf Vorschriften verwiesen wird, die durch dieses Gesetz geändert werden, treten an deren Stelle die geänderten Vorschriften.
+
 ### Art 323
 
 -
@@ -526,7 +556,9 @@ In Straf- und Bußgeldsachen werden Gebühren nach dem bisherigen Recht erhoben,
 
 (5) Für § 74a Abs. 1 des Gerichtsverfassungsgesetzes gelten im Land Berlin die nachstehend bezeichneten Besonderheiten:
 
-1. Nummer 2 ist in folgender Fassung anzuwenden:"2.der Gefährdung des demokratischen Rechtsstaates in den Fällen der §§ 85, 86, 87 bis 90, 90a Abs. 3 und des § 90b des Strafgesetzbuches, "2.der Gefährdung des demokratischen Rechtsstaates in den Fällen der §§ 85, 86, 87 bis 90, 90a Abs. 3 und des § 90b des Strafgesetzbuches, der Gefährdung des demokratischen Rechtsstaates in den Fällen der §§ 85, 86, 87 bis 90, 90a Abs. 3 und des § 90b des Strafgesetzbuches,
+1. Nummer 2 ist in folgender Fassung anzuwenden:
+
+"2. der Gefährdung des demokratischen Rechtsstaates in den Fällen der §§ 85, 86, 87 bis 90, 90a Abs. 3 und des § 90b des Strafgesetzbuches,
 
 2. Nummer 3 ist nicht anzuwenden.
 
@@ -548,6 +580,14 @@ In Straf- und Bußgeldsachen werden Gebühren nach dem bisherigen Recht erhoben,
 
 (6) (gegenstandslos)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet C Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet C Abschnitt III (BGBl. II 1990, 889, 957) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-2. Einführungsgesetz zum Strafgesetzbuch vom 2. März 1974 (BGBl. I S. 469), zuletzt geändert durch Artikel 4 des Gesetzes vom 13. April 1986 (BGBl. I S. 393), mit folgender Maßgabe: Artikel 14 bis 292, 298 bis 306, 312 bis 314, 317 bis 319 und 322 bis 326 sind nicht anzuwenden.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+2. Einführungsgesetz zum Strafgesetzbuch vom 2. März 1974 (BGBl. I S. 469), zuletzt geändert durch Artikel 4 des Gesetzes vom 13. April 1986 (BGBl. I S. 393),
+
+mit folgender Maßgabe:
+
+Artikel 14 bis 292, 298 bis 306, 312 bis 314, 317 bis 319 und 322 bis 326 sind nicht anzuwenden.
+
+...

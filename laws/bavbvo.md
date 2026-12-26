@@ -1,5 +1,4 @@
-# Verordnung über die Bescheinigung von Grundlagen beruflicher
-Handlungsfähigkeit im Rahmen der Berufsausbildungsvorbereitung
+# Verordnung über die Bescheinigung von Grundlagen beruflicher Handlungsfähigkeit im Rahmen der Berufsausbildungsvorbereitung
 
 **Abkürzung:** BAVBVO
 **Ausfertigungsdatum:** 2003-07-16
@@ -38,6 +37,8 @@ Die Bescheinigung über die in der Berufsausbildungsvorbereitung erworbenen Grun
 
 4. durch eine Leistungsfeststellung abgeschlossen werden,
 
+richtet sich ihre Bescheinigung nach den Vorschriften der §§ 4 bis 7.
+
 (2) Für jeden Qualifizierungsbaustein hat der Anbieter eine Beschreibung nach Maßgabe der Anlage 1 zu erstellen, in der die Bezeichnung des Bausteins, der zugrunde liegende Ausbildungsberuf, das Qualifizierungsziel, die hierfür zu vermittelnden Tätigkeiten unter Bezugnahme auf die im Ausbildungsrahmenplan der entsprechenden Ausbildungsordnung enthaltenen Fertigkeiten und Kenntnisse oder die Ausbildungsinhalte einer gleichwertigen Berufsausbildung, die Dauer der Vermittlung sowie die Art der Leistungsfeststellung festzuhalten sind (Qualifizierungsbild).
 
 ### § 4 — Bestätigung des Qualifizierungsbildes
@@ -72,10 +73,68 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 3 Abs. 2)
 
+(Fundstelle: BGBl. I 2003, 1474)
+
+...................................................... ...................................................... (Name und Anschrift des Betriebes, Trägers oder sonstigen Anbieters der Berufsausbildungsvorbereitung)
+
+Qualifizierungsbild des Qualifizierungsbausteins
+
+............................................................................... (Bezeichnung des Qualifizierungsbausteins)
+
+1. Zugrunde liegender Ausbildungsberuf: ........................................................................... (Bezeichnung, Datum der Anerkennung, *P Fundstelle */ der Ausbildungsordnung im Bundesgesetzblatt/Bundesanzeiger)
+
+2. Qualifizierungsziel: ........................................................................... ........................................................................... (Allgemeine, übergreifende Beschreibung der zu erwerbenden Qualifikationen und ausgeübten Tätigkeiten)
+
+3. Dauer der Vermittlung: ........................................................................... (Angabe der Dauer in Zeitstunden bzw. Wochen mit Wochenstundenangabe)
+
+4. Zu vermittelnde Tätigkeiten, Fertigkeiten und Kenntnisse: --------------------------------------------------------------------------- I Zu vermittelnde Tätigkeiten I Zuordnung zu den Fertigkeiten und I I I Kenntnissen des Ausbildungs- I I I rahmenplans 1) I --------------------------------------------------------------------------- I I I --------------------------------------------------------------------------- I I I ---------------------------------------------------------------------------
+
+5. Leistungsfeststellung: ........................................................................... (Beschreibung der Art der Leistungsfeststellung, etwa Prüfgespräch, schriftlicher Test, kontinuierliche Tätigkeitsbewertung)
+
+Die Übereinstimmung dieses Qualifizierungsbildes mit den Vorgaben des § 3 der Berufsausbildungsvorbereitungs-Bescheinigungsverordnung wird durch
+
+............................................................................... (Bezeichnung und Anschrift der zuständigen Stelle) bestätigt. 2)
+
+Datum ................................ (Siegel) ...................................... (Unterschrift)
+
+-----
+
 1) oder zu den Ausbildungsinhalten einer gleichwertigen Berufsausbildung
 
 2) Ggf. streichen.
 
 ### Anlage 2 — (zu § 7 Abs. 1)
 
+(Fundstelle: BGBl. I 2003, 1475)
+
+........................................ ........................................ (Name und Anschrift des Betriebes, Trägers oder sonstigen Anbieters der Berufsausbildungsvorbereitung)
+
+Zeugnis nach § 7 der Berufsausbildungsvorbereitungs-Bescheinigungsverordnung über die Leistungsfeststellung zum Abschluss des Qualifizierungsbausteins
+
+............................................................................... (Bezeichnung des Qualifizierungsbausteins)
+
+Herr/Frau .........................., ...................................... (Anschrift der teilnehmenden Person) geboren am ......................... in ...................................... hat von ............................ bis ...................................... (Dauer) im Rahmen ..................................................................... (Art der berufsausbildungsvorbereitenden Maßnahme) an dem Qualifizierungsbaustein ................................................ (Bezeichnung des Qualifizierungsbausteins) teilgenommen und das Qualifizierungsziel mit .......................... Erfolg (Einordnung gemäß § 6) erreicht.
+
+Das Qualifizierungsziel umfasst: .............................................. (Angaben zum Qualifizierungsziel) Der Qualifizierungsbaustein ist dem anerkannten Ausbildungsberuf .................................... (Bezeichnung des Ausbildungsberufes) zuzuordnen.
+
+Die fachlichen Bestandteile des Qualifizierungsbausteins sind dem beigefügten Qualifizierungsbild zu entnehmen.
+
+Datum ..................................... Unterschrift(en) .......................... ........................................... (Betrieb, Träger oder sonstiger Anbieter der Berufsausbildungsvorbereitung)
+
 ### Anlage 3 — (zu § 7 Abs. 2)
+
+(Fundstelle: BGBl. I 2003, 1476)
+
+........................................ ........................................ (Name und Anschrift des Betriebes, Trägers oder sonstigen Anbieters der Berufsausbildungsvorbereitung)
+
+Teilnahmebescheinigung nach § 7 der Berufsausbildungsvorbereitungs-Bescheinigungsverordnung über die Teilnahme an dem Qualifizierungsbaustein
+
+............................................................................... (Bezeichnung des Qualifizierungsbausteins)
+
+Herr/Frau .........................., ...................................... (Anschrift der teilnehmenden Person) geboren am ......................... in ...................................... hat von ............................ bis ...................................... (Dauer) im Rahmen ..................................................................... (Art der berufsausbildungsvorbereitenden Maßnahme) an dem Qualifizierungsbaustein ................................................ (Bezeichnung des Qualifizierungsbausteins) teilgenommen.
+
+Das Qualifizierungsziel umfasst: .............................................. (Angaben zum Qualifizierungsziel) Der Qualifizierungsbaustein ist dem anerkannten Ausbildungsberuf .................................... (Bezeichnung des Ausbildungsberufes) zuzuordnen.
+
+Die fachlichen Bestandteile des Qualifizierungsbausteins sind dem beigefügten Qualifizierungsbild zu entnehmen.
+
+Datum ..................................... Unterschrift(en) .......................... ........................................... (Betrieb, Träger oder sonstiger Anbieter der Berufsausbildungsvorbereitung)

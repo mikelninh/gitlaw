@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 4. Oktober 1995 zwischen
-der Bundesrepublik Deutschland und der Republik Österreich
-über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 4. Oktober 1995 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkAUT1995G
 **Ausfertigungsdatum:** 1998-03-30

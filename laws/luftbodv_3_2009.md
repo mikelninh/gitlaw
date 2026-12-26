@@ -20,19 +20,47 @@ Diese Verordnung gilt für die Ausrüstung und den Betrieb des nach den Vorschri
 
 ## Unterabschnitt 1: Alle Luftfahrzeuge
 
-### § 2 — Ausrüstung für Flüge nach Instrumentenflugregeln
+### § 2 — Ausrüstung für Flüge nach Instrumentenflugregeln (zu § 20 Absatz 1 LuftBO)
 
 (1) Motorgetriebene Luftfahrzeuge, die nach Instrumentenflugregeln geflogen werden, sind wie folgt auszurüsten:
 
 1. einem Doppelsteuer, wenn das Luftfahrzeug nach den Vorschriften der Betriebsordnung für Luftfahrtgerät von zwei Luftfahrzeugführern zu führen und zu bedienen ist, und
 
-2. Flugüberwachungsgeräten, die für die sichere Führung und Bedienung des Luftfahrzeuges erforderlich sind, mindestens jedoch mit:a)einer Fahrtmesseranlage, die gegen Vereisung und Kondensation geschützt ist,b)zwei barometrischen Höhenmesseranlagen, darunter einem Feinhöhenmesser,c)einem Variometer,d)einem Kurskreisel,e)einem Magnetkompass,f)einem Kreiselhorizont,g)einer Scheinlotanzeige,h)einem Außenluftthermometer,i)einem Wendezeiger oder einem zusätzlichen Kreiselhorizont, die unabhängig von der Energiequelle des unter Buchstabe f geforderten Kreiselhorizontes versorgt werden,j)einer Uhr mit großem Sekundenzeiger und Stoppeinrichtung,k)einer Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte, die für die sichere Führung des Luftfahrzeugs erforderlich sind,l)einem Anzeigegerät für die ordnungsgemäße Funktion der Energieversorgung der Kreiselgeräte undm)einer elektrischen Handlampe für jedes Besatzungsmitglied, die unabhängig vom Bordnetz ist. einer Fahrtmesseranlage, die gegen Vereisung und Kondensation geschützt ist, zwei barometrischen Höhenmesseranlagen, darunter einem Feinhöhenmesser, einem Variometer, einem Kurskreisel, einem Magnetkompass, einem Kreiselhorizont, einer Scheinlotanzeige, einem Außenluftthermometer, einem Wendezeiger oder einem zusätzlichen Kreiselhorizont, die unabhängig von der Energiequelle des unter Buchstabe f geforderten Kreiselhorizontes versorgt werden, einer Uhr mit großem Sekundenzeiger und Stoppeinrichtung, einer Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte, die für die sichere Führung des Luftfahrzeugs erforderlich sind, einem Anzeigegerät für die ordnungsgemäße Funktion der Energieversorgung der Kreiselgeräte und einer elektrischen Handlampe für jedes Besatzungsmitglied, die unabhängig vom Bordnetz ist.
+2. Flugüberwachungsgeräten, die für die sichere Führung und Bedienung des Luftfahrzeuges erforderlich sind, mindestens jedoch mit:
+
+a) einer Fahrtmesseranlage, die gegen Vereisung und Kondensation geschützt ist,
+
+b) zwei barometrischen Höhenmesseranlagen, darunter einem Feinhöhenmesser,
+
+c) einem Variometer,
+
+d) einem Kurskreisel,
+
+e) einem Magnetkompass,
+
+f) einem Kreiselhorizont,
+
+g) einer Scheinlotanzeige,
+
+h) einem Außenluftthermometer,
+
+i) einem Wendezeiger oder einem zusätzlichen Kreiselhorizont, die unabhängig von der Energiequelle des unter Buchstabe f geforderten Kreiselhorizontes versorgt werden,
+
+j) einer Uhr mit großem Sekundenzeiger und Stoppeinrichtung,
+
+k) einer Beleuchtungsanlage für alle Instrumente und Bedienungsgeräte, die für die sichere Führung des Luftfahrzeugs erforderlich sind,
+
+l) einem Anzeigegerät für die ordnungsgemäße Funktion der Energieversorgung der Kreiselgeräte und
+
+m) einer elektrischen Handlampe für jedes Besatzungsmitglied, die unabhängig vom Bordnetz ist.
 
 (2) Hubschrauber sind abweichend von den Buchstaben f und g mit einem künstlichen Horizont je vorgeschriebenem Piloten und einem zusätzlichen künstlichen Horizont auszurüsten.
 
-### § 3 — Ausrüstung für Flüge nach Instrumentenflugregeln über den Nordatlantik
+### § 3 — Ausrüstung für Flüge nach Instrumentenflugregeln über den Nordatlantik (zu § 20 Absatz 1 LuftBO)
 
 (1) Flugzeuge müssen für Flüge nach Instrumentenflugregeln über den Nordatlantik zusätzlich zu der Ausrüstung nach § 2 mit zwei Langstrecken-Navigationsanlagen in folgendem begrenzten Luftraum ausgerüstet sein:
+
+zwischen Flugfläche 275 und Flugfläche 400 in dem
 
 1. im Osten durch die östlichen Grenzen der Kontrollbezirke Santa Maria Oceanic, Shanwick Oceanic und Reykjavik,
 
@@ -52,9 +80,9 @@ Diese Verordnung gilt für die Ausrüstung und den Betrieb des nach den Vorschri
 
 1. die Standardabweichung des seitlichen Kursfehlers darf 6,3 Seemeilen nicht überschreiten,
 
-2. der Anteil an der Gesamtflugzeit, den das Luftfahrzeug sich 30 Seemeilen oder mehr außerhalb des zugewiesenen Kurses über Grund befindet, muss weniger als 5,3 x 10-4 betragen (weniger als eine Stunde in etwa 2 000 Flugstunden),
+2. der Anteil an der Gesamtflugzeit, den das Luftfahrzeug sich 30 Seemeilen oder mehr außerhalb des zugewiesenen Kurses über Grund befindet, muss weniger als 5,3 x 10⁻⁴ betragen (weniger als eine Stunde in etwa 2 000 Flugstunden),
 
-3. der Anteil an der Gesamtflugzeit, den das Luftfahrzeug sich zwischen 50 und 70 Seemeilen außerhalb des zugewiesenen Kurses über Grund befindet, muss weniger als 13 x 10-5 betragen (weniger als eine Stunde in etwa 8 000 Flugstunden).
+3. der Anteil an der Gesamtflugzeit, den das Luftfahrzeug sich zwischen 50 und 70 Seemeilen außerhalb des zugewiesenen Kurses über Grund befindet, muss weniger als 13 x 10⁻⁵ betragen (weniger als eine Stunde in etwa 8 000 Flugstunden).
 
 (4) Abweichend von Absatz 1 ist die Ausrüstung des Flugzeuges mit nur einer Langstrecken-Navigationsanlage nach Absatz 2 oder Absatz 6 zusätzlich zur Ausrüstung nach § 2 zulässig, wenn Flüge nach Instrumentenflugregeln ausschließlich zwischen dem Nordteil Großbritanniens oder Irland einerseits und Nordostkanada andererseits über Island und Grönland in dem nach Absatz 1 festgelegten Luftraum durchgeführt werden.
 
@@ -64,9 +92,11 @@ Diese Verordnung gilt für die Ausrüstung und den Betrieb des nach den Vorschri
 
 2. Sumburgh, Akraberg und Myggenaes
 
+festgelegten Flugstrecken.
+
 (6) Das Luftfahrt-Bundesamt kann andere als die in Absatz 2 geforderten Navigationsanlagen als Ausrüstung genehmigen, wenn diese Ausrüstung die Navigationsgenauigkeit nach Absatz 3 aufweist.
 
-### § 4 — Ausrüstung für Flüge in Lufträumen mit verringerter Höhenstaffelung
+### § 4 — Ausrüstung für Flüge in Lufträumen mit verringerter Höhenstaffelung (Reduced Vertical Separation Minimum, RVSM) (zu § 20 Absatz 1 LuftBO)
 
 (1) Flugzeuge müssen für Flüge nach Instrumentenflugregeln in Lufträumen mit verringerter Höhenstaffelung (RVSM-Lufträume) mit
 
@@ -78,6 +108,8 @@ Diese Verordnung gilt für die Ausrüstung und den Betrieb des nach den Vorschri
 
 4. einem Flugregler mit Höhenhaltung
 
+ausgestattet und als Flugzeug-Gruppe (group aircraft) oder als einzelnes Flugzeug (non-group aircraft) den geltenden Lufttüchtigkeitsforderungen genügen und entsprechend zugelassen sein.
+
 (2) Die Ausrüstung nach Absatz 1 muss dabei für die Zulassung als Flugzeug-Gruppe folgende Anforderungen erfüllen:
 
 1. Der mittlere Fehler der Höhenmesseranlage (mean altrimetry system error; ASE) darf unter den in der technischen Dokumentation der Musterzulassungsbehörde vorgesehenen normalen Betriebsbedingungen 80 Fuß und unter allen übrigen Betriebsbedingungen 120 Fuß nicht überschreiten.
@@ -88,7 +120,7 @@ Diese Verordnung gilt für die Ausrüstung und den Betrieb des nach den Vorschri
 
 (4) Für die Zulassung der Flugzeuge nach den Absätzen 2 und 3 muss der Flugregler mit Höhenhaltung sicherstellen, dass die Abweichung von der gewählten Flughöhe nach oben und nach unten nicht mehr als 65 Fuß beträgt.
 
-### § 5 — Ausrüstung für Flüge nach Sichtflugregeln
+### § 5 — Ausrüstung für Flüge nach Sichtflugregeln (zu § 20 Absatz 1 LuftBO)
 
 (1) Für Flüge nach Sichtflugregeln am Tage sind motorgetriebene Luftfahrzeuge wie folgt auszurüsten:
 
@@ -122,7 +154,7 @@ Diese Verordnung gilt für die Ausrüstung und den Betrieb des nach den Vorschri
 
 10. für Flugzeuge mit einem Anzeigegerät für die ordnungsgemäße Funktion der Energieversorgung der Kreiselgeräte.
 
-### § 6 — Ausrüstung für kontrollierte Flüge nach Sichtflugregeln
+### § 6 — Ausrüstung für kontrollierte Flüge nach Sichtflugregeln (zu § 20 Absatz 1 LuftBO)
 
 Für kontrollierte Flüge nach Sichtflugregeln in dafür von der zuständigen Flugsicherungsorganisation festgelegten Lufträumen sind motorgetriebene Luftfahrzeuge zusätzlich zu der Ausrüstung nach § 5 Absatz 1 wie folgt auszurüsten:
 
@@ -134,7 +166,7 @@ Für kontrollierte Flüge nach Sichtflugregeln in dafür von der zuständigen Fl
 
 4. einer Scheinlotanzeige.
 
-### § 7 — Ausrüstung von Segelflugzeugen für Wolkenflüge
+### § 7 — Ausrüstung von Segelflugzeugen für Wolkenflüge (zu § 20 Absatz 1 LuftBO)
 
 Für Wolkenflüge sind Segelflugzeuge wie folgt auszurüsten:
 
@@ -148,7 +180,7 @@ Für Wolkenflüge sind Segelflugzeuge wie folgt auszurüsten:
 
 5. einem Variometer.
 
-### § 8 — Sonstige Ausrüstung
+### § 8 — Sonstige Ausrüstung (zu §§ 19 bis 22 LuftBO)
 
 Flugzeuge und Hubschrauber sind im Übrigen immer wie folgt auszurüsten:
 
@@ -162,15 +194,19 @@ Flugzeuge und Hubschrauber sind im Übrigen immer wie folgt auszurüsten:
 
 5. einer ausreichenden Anzahl von Ersatzsicherungen, sofern Schmelzsicherungen im Cockpit Verwendung finden.
 
-### § 9 — Durchbruchstellen
+### § 9 — Durchbruchstellen (zu § 19 Absatz 1 Nummer 2 LuftBO)
 
 (1) Wenn an einem Luftfahrzeug von außen aufbrechbare Rettungsöffnungen (Durchbruchstellen) gemäß den Angaben des Luftfahrzeugherstellers zur Rettung der Insassen in einem Notfall für die Rettungskräfte von außen angebracht werden, sind diese Bereiche wie unten dargestellt zu markieren. Die Markierungen müssen rot oder gelb sein und gegebenenfalls eine weiße Konturlinie haben, um sich vom Hintergrund abzuheben.
 
-### § 10 — Navigations- und Sprechfunkausrüstung
+(2) Wenn die Markierungen der Ecken eines Durchbruchbereiches weiter als zwei Meter voneinander entfernt sind, müssen Zwischenmarkierungen mit den Abmessungen neun Zentimeter x drei Zentimeter eingefugt werden, so dass nicht mehr als zwei Meter zwischen zwei benachbarten Markierungen liegen.
+
+[Abbildung: siehe amtliche Fassung]
+
+### § 10 — Navigations- und Sprechfunkausrüstung (zu § 20 LuftBO)
 
 Luftfahrzeuge müssen mit einer Navigations- und Sprechfunkausrüstung ausgestattet sein, die es ermöglicht, den Flug in Übereinstimmung mit den von der zuständigen Flugsicherungsorganisation festgelegten Regeln und Bedingungen und nach den Anweisungen des Flugverkehrskontrolldienstes durchzuführen.
 
-### § 11 — Sauerstoffversorgung
+### § 11 — Sauerstoffversorgung (zu § 21 Absatz 2 LuftBO)
 
 (1) Der erforderliche mitzuführende Sauerstoffvorrat richtet sich nach der Flughöhe, der Flugdauer in bestimmten Flughöhen und nach der Anzahl der Personen an Bord.
 
@@ -186,13 +222,13 @@ Luftfahrzeuge müssen mit einer Navigations- und Sprechfunkausrüstung ausgestat
 
 (5) Die Kabinendruckhöhe ist bei Luftfahrzeugen ohne Druckkabine die Flughöhe über Normal Null.
 
-### § 12 — Ausrüstung für Flüge über Land - Notausrüstung
+### § 12 — Ausrüstung für Flüge über Land - Notausrüstung (zu § 21 Absatz 1 LuftBO)
 
 Weist ein Staat, in dessen Luftraum der Flug durchgeführt werden soll, in seinem Luftfahrthandbuch (AIP – Aeronautical Information Publication) Landgebiete aus, in denen die Durchführung des Such- und Rettungsdienstes besonders schwierig oder nicht möglich ist, sind Luftfahrzeuge mit Signal- und Hilfsmitteln sowie mit Notvorräten auszurüsten. Die Hilfsmittel und Notvorräte müssen geeignet sein, die Personen unter den zu erwartenden Verhältnissen am Leben zu erhalten. Art und Umfang müssen den von den Behörden des überflogenen Staates erlassenen Vorschriften entsprechen.
 
 ## Unterabschnitt 2: Flugzeuge
 
-### § 13 — Ausrüstung für Flüge über Wasser - Wasserflugzeuge
+### § 13 — Ausrüstung für Flüge über Wasser - Wasserflugzeuge (zu § 21 Absatz 1 LuftBO)
 
 (1) Für Flüge über Wasser sind Wasserflugzeuge mit einer Ausrüstung, die zum Festmachen, Ankern und Manövrieren des Luftfahrzeuges auf dem Wasser erforderlich ist, auszustatten.
 
@@ -202,13 +238,13 @@ Weist ein Staat, in dessen Luftraum der Flug durchgeführt werden soll, in seine
 
 (4) Wasserflugzeuge im Sinne dieser Vorschrift sind auch Amphibienflugzeuge, sofern sie als Wasserflugzeug betrieben werden.
 
-### § 14 — Ausrüstung für Flüge über Wasser - Landflugzeuge
+### § 14 — Ausrüstung für Flüge über Wasser - Landflugzeuge (zu § 21 Absatz 1 LuftBO)
 
 (1) Wenn bei Flügen mit einmotorigen Landflugzeugen über Wasser die Entfernung von der nächsten Küste größer ist, als die jeweilige Gleitdistanz, ist für jede Person eine Schwimmweste mit einem Licht zur Ortung mitzuführen. Jede Schwimmweste ist so unterzubringen, dass sie vom Sitz oder von der Liege der Person, für die sie vorgesehen ist, leicht zugänglich ist.
 
 (2) Landflugzeuge im Sinne dieser Vorschrift sind auch Amphibienflugzeuge, sofern sie als Landflugzeuge betrieben werden.
 
-### § 15 — Ausrüstung für Flüge über Wasser - Alle Flugzeuge
+### § 15 — Ausrüstung für Flüge über Wasser - Alle Flugzeuge (zu § 21 Absatz 1 LuftBO)
 
 (1) Für Flüge über Wasser, bei denen geeignete Flächen an Land zur Notlandung mehr als 93 Kilometer (50 Nautische Meilen) vom Luftfahrzeug entfernt sind, ist für jede Person eine Schwimmweste mit einem Licht zur Ortung mitzuführen. Jede Schwimmweste ist so unterzubringen, dass sie vom Sitz oder von der Liege der Person, für die sie vorgesehen ist, leicht zugänglich ist.
 
@@ -218,7 +254,7 @@ Weist ein Staat, in dessen Luftraum der Flug durchgeführt werden soll, in seine
 
 (4) Werden die Entfernungen nach den Absätzen 2 oder 3 überschritten, ist eine ausreichende Anzahl von Rettungsflößen zur Aufnahme aller Luftfahrzeuginsassen mitzuführen. Die Rettungsflöße sind mit Überlebensausrüstung unter Berücksichtigung der zu befliegenden Strecke zu versehen und so unterzubringen, dass sie im Notfall leicht zugänglich sind.
 
-### § 16 — Notsender
+### § 16 — Notsender (zu § 22 LuftBO)
 
 (1) Für Flüge ins Ausland müssen ab dem 1. Oktober 2009 alle Flugzeuge mit mindestens einem Notsender ausgerüstet sein, der auf 121,5 Megahertz und 406 Megahertz senden kann.
 
@@ -226,7 +262,7 @@ Weist ein Staat, in dessen Luftraum der Flug durchgeführt werden soll, in seine
 
 (3) Flugzeuge, die nach dem 1. Oktober 2009 erstmals zum Verkehr zugelassen werden, müssen mit einem automatischen Notsender ausgerüstet sein, der auf 121,5 Megahertz und 406 Megahertz senden kann.
 
-### § 17 — Tonaufzeichnungsanlage für das Cockpit
+### § 17 — Tonaufzeichnungsanlage für das Cockpit (zu § 22 LuftBO)
 
 (1) Flugzeuge mit einer höchstzulässigen Startmasse von mehr als 27 000 Kilogramm, die seit dem 1. Januar 1987 erstmals zum Verkehr zugelassen worden sind, sind mit einer Tonaufzeichnungsanlage für das Cockpit auszurüsten.
 
@@ -236,7 +272,7 @@ Weist ein Staat, in dessen Luftraum der Flug durchgeführt werden soll, in seine
 
 (4) Die Aufzeichnungszeit für Tonaufzeichnungsanlagen in Flugzeugen mit einer höchstzulässigen Startmasse von mehr als 5 700 Kilogramm, die nach dem 1. Oktober 2009 erstmals zum Verkehr zugelassen werden, muss mindestens zwei Stunden betragen.
 
-### § 18 — Flugdatenschreiberanlage
+### § 18 — Flugdatenschreiberanlage (zu § 22 LuftBO)
 
 (1) Flugzeuge mit einer höchstzulässigen Startmasse von mehr als 27 000 Kilogramm, die am oder nach dem 1. Januar 1989 erstmals zum Verkehr zugelassen worden sind, sind mit einem Flugdatenschreiber des Typs I auszurüsten.
 
@@ -250,21 +286,21 @@ Weist ein Staat, in dessen Luftraum der Flug durchgeführt werden soll, in seine
 
 (6) Im Falle der Nutzung digitaler Datenverbindungen mit einer bodengestützten Gegenstelle müssen ab dem 1. Januar 2013 alle Flugzeuge, für die eine Tonaufzeichnungsanlage für das Cockpit nach § 17 vorgeschrieben ist, mit einem Flugdatenschreiber ausgerüstet sein, der die per Datenverbindung ausgetauschten Daten aufzeichnet.
 
-### § 19 — Bodenannäherungswarnanlage
+### § 19 — Bodenannäherungswarnanlage (zu § 22 LuftBO)
 
 Ab dem 1. Oktober 2009 sind turbinengetriebene Flugzeuge mit einer höchstzulässigen Startmasse von mehr als 5 700 Kilogramm oder einer höchsten genehmigten Fluggastsitzzahl von mehr als neun mit einer Bodenannäherungswarnanlage der Klasse B (TAWS Class B) auszurüsten, sofern sie nicht bereits mit einer Bodenannäherungswarnanlage (GPWS) ausgerüstet sind.
 
-### § 20 — Machzahlanzeige
+### § 20 — Machzahlanzeige (zu § 22 LuftBO)
 
 Flugzeuge, deren Kompressibilitätsgrenzwerte auf den vorgeschriebenen Fahrtmessern nicht angezeigt werden, müssen mit einer Machzahlanzeige ausgerüstet sein.
 
-### § 21 — Bordseitige Kollisionsschutzanlage
+### § 21 — Bordseitige Kollisionsschutzanlage (zu § 22 LuftBO)
 
 Turbinengetriebene Flugzeuge mit einer höchstzulässigen Startmasse von mehr als 5 700 Kilogramm oder mit einer Fluggastsitzzahl von mehr als neunzehn sind mit einer bordseitigen Kollisionsschutzanlage, die hinsichtlich der Leistungsanforderungen mindestens denen der Klasse II (ACAS II) entspricht, auszurüsten.
 
 ## Unterabschnitt 3: Hubschrauber
 
-### § 22 — Ausrüstung für Flüge über Wasser - Notschwimmeranlage
+### § 22 — Ausrüstung für Flüge über Wasser - Notschwimmeranlage (zu § 21 Absatz 1 LuftBO)
 
 Folgende Hubschrauber, die für Flüge über Wasser eingesetzt werden, müssen mit einer dauerhaft entfalteten oder schnell entfaltbaren Notschwimmeranlage ausgerüstet sein:
 
@@ -272,7 +308,7 @@ Folgende Hubschrauber, die für Flüge über Wasser eingesetzt werden, müssen m
 
 2. einmotorige Hubschrauber bei Flügen über Wasser außerhalb einer Entfernung zum Land, die im Autorotationsflug zurückgelegt werden kann oder eine sichere Notlandung erlaubt.
 
-### § 23 — Ausrüstung für Flüge über Wasser - Notausrüstung
+### § 23 — Ausrüstung für Flüge über Wasser - Notausrüstung (zu § 21 Absatz 1 LuftBO)
 
 (1) Hubschrauber dürfen für Flüge über Wasser nur betrieben werden, wenn für jede Person an Bord eine Schwimmweste mit einem Licht zur Ortung vorhanden ist. Diese muss so untergebracht sein, dass sie von dem Sitz oder der Liege der Person, für die sie vorgesehen ist, leicht zugänglich ist.
 
@@ -282,17 +318,17 @@ Folgende Hubschrauber, die für Flüge über Wasser eingesetzt werden, müssen m
 
 2. pyrotechnische Notsignalmittel.
 
-### § 24 — Ausrüstung für Flüge über Wasser - Notsender
+### § 24 — Ausrüstung für Flüge über Wasser - Notsender (zu § 21 Absatz 1 LuftBO)
 
 Ab dem 1. Oktober 2009 müssen alle Hubschrauber für Flüge über Wasser nach § 22 mit mindestens einem automatischen Notsender und einem Notsender in der Rettungsinsel oder der Schwimmweste ausgerüstet sein. Der Notsender muss auf den Frequenzen 121,5 Megahertz und 406 Megahertz senden können.
 
-### § 25 — Ausrüstung für Flüge über Land - Notsender
+### § 25 — Ausrüstung für Flüge über Land - Notsender (zu § 21 Absatz 1 LuftBO)
 
 (1) Für Flüge ins Ausland müssen ab dem 1. Oktober 2009 alle Hubschrauber mit mindestens einem automatischen Notsender ausgerüstet sein, der auf 121,5 Megahertz und 406 Megahertz senden kann.
 
 (2) Ab dem 1. Januar 2010 müssen alle Hubschrauber mit mindestens einem automatischen Notsender ausgerüstet sein, der auf 121,5 Megahertz und 406 Megahertz senden kann.
 
-### § 26 — Tonaufzeichnungsanlage für das Cockpit
+### § 26 — Tonaufzeichnungsanlage für das Cockpit (zu § 22 LuftBO)
 
 (1) Hubschrauber mit einer höchstzulässigen Startmasse von mehr als 7 000 Kilogramm, die am oder nach dem 1. Januar 1987 erstmals zum Verkehr zugelassen wurden, sind mit einer Tonaufzeichnungsanlage für das Cockpit auszurüsten.
 
@@ -302,7 +338,7 @@ Ab dem 1. Oktober 2009 müssen alle Hubschrauber für Flüge über Wasser nach �
 
 (4) Die Aufzeichnungszeit für Tonaufzeichnungsanlagen in Hubschraubern, die nach dem 1. Oktober 2009 erstmals zum Verkehr zugelassen worden sind, muss mindestens zwei Stunden betragen.
 
-### § 27 — Flugdatenschreiberanlage
+### § 27 — Flugdatenschreiberanlage (zu § 22 LuftBO)
 
 (1) Hubschrauber mit einer höchstzulässigen Startmasse von mehr als 7 000 Kilogramm, die nach dem 1. Januar 1989 erstmals zum Verkehr zugelassen worden sind, müssen mit einem Flugdatenschreiber vom Typ IV ausgerüstet sein.
 
@@ -330,33 +366,47 @@ a) Luftfahrzeuge, deren Konstruktion sich für eine nachträgliche Ausrüstung m
 
 b) Luftfahrzeuge, die in besonderen Betriebsarten (Kunstflug, Platzrundenbetrieb) betrieben werden,
 
+wenn sichergestellt ist, dass der Flug auch ohne die vorgeschriebenen Ausrüstungsgegenstände sicher durchgeführt werden kann.
+
 ## Abschnitt 3: Flugbetrieb
 
-### § 29 — Herbeiführen simulierter Gefahrenzustände
+### § 29 — Herbeiführen simulierter Gefahrenzustände (zu § 3 Absatz 1 LuftBO)
 
 Simulierte Gefahrenzustände und somit jedes absichtliche Abweichen vom Normalbetrieb eines Luftfahrzeuges dürfen nur dann herbeigeführt werden, wenn sich außer den Besatzungsmitgliedern weder Fluggaste noch gefährliche Guter an Bord befinden.
 
-### § 30 — Schleppstarts
+### § 30 — Schleppstarts (zu § 2 LuftBO)
 
 Luftfahrzeugführer dürfen Segelflugzeuge oder Motorsegler, die nicht mit einer Bugkupplung ausgerüstet sind, nur dann durch andere Luftfahrzeuge beim Start schleppen lassen, wenn sie mindestens fünf Schleppstarts innerhalb der letzten sechs Monate durchgeführt haben.
 
-### § 31 — Betriebsmindestbedingungen
+### § 31 — Betriebsmindestbedingungen (zu § 34 LuftBO)
 
 (1) Ein Flug zu einem Landeplatz darf nicht fortgesetzt werden, wenn die zuletzt erhaltenen Wetterinformationen über den Landeplatz oder zumindest über einen Ausweichlandeplatz zur voraussichtlichen Ankunftszeit nicht den Mindestbetriebsbedingungen entsprechen.
 
 (2) Die geltenden Mindestbetriebsbedingungen für die Landung dürfen nicht unterschritten werden.
 
-### § 32 — Ausweichflugplatz
+### § 32 — Ausweichflugplatz (zu § 29 LuftBO)
 
 (1) Auf die Festlegung eines Ausweichflugplatzes für einen Flug nach Instrumentenflugregeln kann verzichtet werden, wenn nach den neuesten verfügbaren Wetterinformationen für den Zeitraum von zwei Stunden vor bis zwei Stunden nach der voraussichtlichen Ankunftszeit an dem Landeplatz oder von der aktuellen Startzeit bis zwei Stunden nach der voraussichtlichen Ankunftszeit am Landeplatz mindestens folgende Wetterbedingungen herrschen:
 
-1. Wolkenuntergrenze:a)für Flugzeuge: 300 Meter (1 000 Fuß),b)für Hubschrauber: 120 Meter (400 Fuß)über dem jeweiligen Minimum des anzuwendenden Instrumentenanflugverfahrens, für Flugzeuge: 300 Meter (1 000 Fuß), für Hubschrauber: 120 Meter (400 Fuß)über dem jeweiligen Minimum des anzuwendenden Instrumentenanflugverfahrens,
+1. Wolkenuntergrenze:
 
-2. Sicht:a)für Flugzeuge: 4 Kilometer,b)für Hubschrauber: 1,5 Kilometerüber dem jeweiligen Minimum des anzuwendenden Instrumentenanflugverfahrens. für Flugzeuge: 4 Kilometer, für Hubschrauber: 1,5 Kilometerüber dem jeweiligen Minimum des anzuwendenden Instrumentenanflugverfahrens.
+a) für Flugzeuge: 300 Meter (1 000 Fuß),
+
+b) für Hubschrauber: 120 Meter (400 Fuß)
+
+über dem jeweiligen Minimum des anzuwendenden Instrumentenanflugverfahrens,
+
+2. Sicht:
+
+a) für Flugzeuge: 4 Kilometer,
+
+b) für Hubschrauber: 1,5 Kilometer
+
+über dem jeweiligen Minimum des anzuwendenden Instrumentenanflugverfahrens.
 
 (2) Für Flugzeuge kann abweichend von den Bedingungen des Absatzes 1 Nummer 2 Buchstabe a ein pauschaler Wert von 5,5 Kilometern verwendet werden.
 
-### § 33 — Betriebsstoffvorräte - Flugzeuge
+### § 33 — Betriebsstoffvorräte - Flugzeuge (zu § 29 LuftBO)
 
 (1) Für einen Flug nach Instrumentenflugregeln ohne Planung eines Ausweichflugplatzes müssen die an Bord mitgeführten Betriebsstoffmengen den Flug zum geplanten Landeplatz und eine weitere Flugzeit von 45 Minuten ermöglichen.
 
@@ -374,7 +424,7 @@ Luftfahrzeugführer dürfen Segelflugzeuge oder Motorsegler, die nicht mit einer
 
 5. weitere Umstände, die eine Verzögerung der Landung oder einen erhöhten Kraftstoffverbrauch zur Folge haben.
 
-### § 34 — Betriebsstoffvorräte - Hubschrauber
+### § 34 — Betriebsstoffvorräte - Hubschrauber (zu § 29 LuftBO)
 
 (1) Für einen Flug nach Sichtflugregeln müssen die an Bord mitgeführten Betriebsstoffmengen den Flug zum geplanten Hubschrauberflugplatz und eine weitere Flugzeit von 20 Minuten bei einer Fluggeschwindigkeit für die beste Reichweite zuzüglich 10% der geplanten Flugzeit ermöglichen.
 

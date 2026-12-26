@@ -28,6 +28,8 @@ Auf Grund des § 22 Absatz 4 des Geldwäschegesetzes vom 23. Juni 2017 (BGBl. I 
 
 5. Telefonnummer der Person nach Nummer 2.
 
+Die erfolgte Übermittlung der Mindestangaben wird demjenigen, der die Registrierung vorgenommen hat, auf der Internetseite des Transparenzregisters angezeigt.
+
 (4) Die Daten sind unter Verwendung einer von der registerführenden Stelle bestimmten, nach dem Stand der Technik gesicherten Verbindung der Datenfernübertragung zu übermitteln. Die Übermittlung der Mindestangaben ist auf der Internetseite des Transparenzregisters vorzunehmen. Für die Übermittlung sind die auf der Internetseite von der registerführenden Stelle zur Verfügung gestellten Formulare zu verwenden.
 
 (5) Für die Registrierung können andere Authentifizierungsverfahren verwendet werden, wenn sie nach dem Stand der Technik einen gleichwertigen oder höheren Sicherheitsstandard bei vergleichbarem Registrierungsaufwand gewährleisten.
@@ -57,6 +59,8 @@ Kommt es zu einer Änderung bei den Mindestangaben nach § 1 Absatz 3 Nummer 1 b
 4. Sitz und, soweit vorhanden, Anschrift des Unternehmens, bei Zweigniederlassungen die betreffenden Daten der Zweigniederlassung sowie
 
 5. Verfügbarkeit der Bekanntmachungen des Bestehens einer Beteiligung nach § 20 Absatz 6 des Aktiengesetzes und Verfügbarkeit der Stimmrechtsmitteilungen nach den §§ 26 und 26a des Wertpapierhandelsgesetzes zu den jeweiligen Unternehmen.
+
+Der Betreiber des Unternehmensregisters hat die Befugnis, die Indexdaten, die ihm nach den §§ 5 bis 7 der Unternehmensregisterverordnung von den Landesjustizverwaltungen übermittelt worden sind, zur Übermittlung nach Satz 1 an die registerführende Stelle zu verwenden.
 
 (2) Die Indexdaten sind in einem strukturierten Format zu übermitteln, das zwischen dem Betreiber des Transparenzregisters und dem Betreiber des Unternehmensregisters vereinbart worden ist.
 

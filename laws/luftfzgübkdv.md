@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung des Mehrseitigen Übereinkommens vom 22. April
-1960 über Lufttüchtigkeitszeugnisse eingeführter Luftfahrzeuge
+# Verordnung zur Durchführung des Mehrseitigen Übereinkommens vom 22. April 1960 über Lufttüchtigkeitszeugnisse eingeführter Luftfahrzeuge
 
 **Abkürzung:** LuftFzgÜbkDV
 **Ausfertigungsdatum:** 1962-01-17
@@ -27,3 +26,5 @@ Lufttüchtigkeitszeugnisse eingeführter Luftfahrzeuge werden nach Artikel 2 Abs
 (3) Der Tag des Inkrafttretens und des Außerkrafttretens ist im Bundesgesetzblatt bekanntzugeben.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

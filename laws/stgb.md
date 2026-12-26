@@ -2,11 +2,697 @@
 
 **Abkürzung:** StGB
 **Ausfertigungsdatum:** 1871-05-15
-**Stand:** Neugefasst durch Bek. v. 13.11.1998 I 3322;
+**Stand:** zuletzt geändert durch Art. 1 G v. 20.3.2026 I Nr. 95
+**Hinweis:** Neugefasst durch Bek. v. 13.11.1998 I 3322;
 
 ---
 
 ### Inhaltsübersicht
+
+| Allgemeiner Teil |  |  |
+| --- | --- | --- |
+| Erster Abschnitt |  |  |
+|  | Das Strafgesetz |  |
+| Erster Titel |  |  |
+|  | Geltungsbereich |  |
+|  | § 1 | Keine Strafe ohne Gesetz |
+|  | § 2 | Zeitliche Geltung |
+|  | § 3 | Geltung für Inlandstaten |
+|  | § 4 | Geltung für Taten auf deutschen Schiffen und Luftfahrzeugen |
+|  | § 5 | Auslandstaten mit besonderem Inlandsbezug |
+|  | § 6 | Auslandstaten gegen international geschützte Rechtsgüter |
+|  | § 7 | Geltung für Auslandstaten in anderen Fällen |
+|  | § 8 | Zeit der Tat |
+|  | § 9 | Ort der Tat |
+|  | § 10 | Sondervorschriften für Jugendliche und Heranwachsende |
+| Zweiter Titel |  |  |
+|  | Sprachgebrauch |  |
+|  | § 11 | Personen- und Sachbegriffe |
+|  | § 12 | Verbrechen und Vergehen |
+| Zweiter Abschnitt |  |  |
+|  | Die Tat |  |
+| Erster Titel |  |  |
+|  | Grundlagen der Strafbarkeit |  |
+|  | § 13 | Begehen durch Unterlassen |
+|  | § 14 | Handeln für einen anderen |
+|  | § 15 | Vorsätzliches und fahrlässiges Handeln |
+|  | § 16 | Irrtum über Tatumstände |
+|  | § 17 | Verbotsirrtum |
+|  | § 18 | Schwerere Strafe bei besonderen Tatfolgen |
+|  | § 19 | Schuldunfähigkeit des Kindes |
+|  | § 20 | Schuldunfähigkeit wegen seelischer Störungen |
+|  | § 21 | Verminderte Schuldfähigkeit |
+| Zweiter Titel |  |  |
+|  | Versuch |  |
+|  | § 22 | Begriffsbestimmung |
+|  | § 23 | Strafbarkeit des Versuchs |
+|  | § 24 | Rücktritt |
+| Dritter Titel |  |  |
+|  | Täterschaft und Teilnahme |  |
+|  | § 25 | Täterschaft |
+|  | § 26 | Anstiftung |
+|  | § 27 | Beihilfe |
+|  | § 28 | Besondere persönliche Merkmale |
+|  | § 29 | Selbständige Strafbarkeit des Beteiligten |
+|  | § 30 | Versuch der Beteiligung |
+|  | § 31 | Rücktritt vom Versuch der Beteiligung |
+| Vierter Titel |  |  |
+|  | Notwehr und Notstand |  |
+|  | § 32 | Notwehr |
+|  | § 33 | Überschreitung der Notwehr |
+|  | § 34 | Rechtfertigender Notstand |
+|  | § 35 | Entschuldigender Notstand |
+| Fünfter Titel |  |  |
+|  | Straflosigkeit parlamentarischer Äußerungen und Berichte |  |
+|  | § 36 | Parlamentarische Äußerungen |
+|  | § 37 | Parlamentarische Berichte |
+| Dritter Abschnitt |  |  |
+|  | Rechtsfolgen der Tat |  |
+| Erster Titel |  |  |
+|  | Strafen |  |
+|  |  | - Freiheitsstrafe - |
+|  | § 38 | Dauer der Freiheitsstrafe |
+|  | § 39 | Bemessung der Freiheitsstrafe |
+|  |  | - Geldstrafe - |
+|  | § 40 | Verhängung in Tagessätzen |
+|  | § 41 | Geldstrafe neben Freiheitsstrafe |
+|  | § 42 | Zahlungserleichterungen |
+|  | § 43 | Ersatzfreiheitsstrafe |
+|  | § 43a | (weggefallen) |
+|  |  | - Nebenstrafe - |
+|  | § 44 | Fahrverbot |
+|  |  | - Nebenfolgen - |
+|  | § 45 | Verlust der Amtsfähigkeit, der Wählbarkeit und des Stimmrechts |
+|  | § 45a | Eintritt und Berechnung des Verlustes |
+|  | § 45b | Wiederverleihung von Fähigkeiten und Rechten |
+| Zweiter Titel |  |  |
+|  | Strafbemessung |  |
+|  | § 46 | Grundsätze der Strafzumessung |
+|  | § 46a | Täter-Opfer-Ausgleich, Schadenswiedergutmachung |
+|  | § 46b | Hilfe zur Aufklärung oder Verhinderung von schweren Straftaten |
+|  | § 47 | Kurze Freiheitsstrafe nur in Ausnahmefällen |
+|  | § 48 | (weggefallen) |
+|  | § 49 | Besondere gesetzliche Milderungsgründe |
+|  | § 50 | Zusammentreffen von Milderungsgründen |
+|  | § 51 | Anrechnung |
+| Dritter Titel |  |  |
+|  | Strafbemessung bei mehreren Gesetzesverletzungen |  |
+|  | § 52 | Tateinheit |
+|  | § 53 | Tatmehrheit |
+|  | § 54 | Bildung der Gesamtstrafe |
+|  | § 55 | Nachträgliche Bildung der Gesamtstrafe |
+| Vierter Titel |  |  |
+|  | Strafaussetzung zur Bewährung |  |
+|  | § 56 | Strafaussetzung |
+|  | § 56a | Bewährungszeit |
+|  | § 56b | Auflagen |
+|  | § 56c | Weisungen |
+|  | § 56d | Bewährungshilfe |
+|  | § 56e | Nachträgliche Entscheidungen |
+|  | § 56f | Widerruf der Strafaussetzung |
+|  | § 56g | Straferlaß |
+|  | § 57 | Aussetzung des Strafrestes bei zeitiger Freiheitsstrafe |
+|  | § 57a | Aussetzung des Strafrestes bei lebenslanger Freiheitsstrafe |
+|  | § 57b | Aussetzung des Strafrestes bei lebenslanger Freiheitsstrafe als Gesamtstrafe |
+|  | § 58 | Gesamtstrafe und Strafaussetzung |
+| Fünfter Titel |  |  |
+|  | Verwarnung mit Strafvorbehalt; Absehen von Strafe |  |
+|  | § 59 | Voraussetzungen der Verwarnung mit Strafvorbehalt |
+|  | § 59a | Bewährungszeit, Auflagen und Weisungen |
+|  | § 59b | Verurteilung zu der vorbehaltenen Strafe |
+|  | § 59c | Gesamtstrafe und Verwarnung mit Strafvorbehalt |
+|  | § 60 | Absehen von Strafe |
+| Sechster Titel |  |  |
+|  | Maßregeln der Besserung und Sicherung |  |
+|  | § 61 | Übersicht |
+|  | § 62 | Grundsatz der Verhältnismäßigkeit |
+|  |  | - Freiheitsentziehende Maßregeln - |
+|  | § 63 | Unterbringung in einem psychiatrischen Krankenhaus |
+|  | § 64 | Unterbringung in einer Entziehungsanstalt |
+|  | § 65 | (weggefallen) |
+|  | § 66 | Unterbringung in der Sicherungsverwahrung |
+|  | § 66a | Vorbehalt der Unterbringung in der Sicherungsverwahrung |
+|  | § 66b | Nachträgliche Anordnung der Unterbringung in der Sicherungsverwahrung |
+|  | § 66c | Ausgestaltung der Unterbringung in der Sicherungsverwahrung und des vorhergehenden Strafvollzugs |
+|  | § 67 | Reihenfolge der Vollstreckung |
+|  | § 67a | Überweisung in den Vollzug einer anderen Maßregel |
+|  | § 67b | Aussetzung zugleich mit der Anordnung |
+|  | § 67c | Späterer Beginn der Unterbringung |
+|  | § 67d | Dauer der Unterbringung |
+|  | § 67e | Überprüfung |
+|  | § 67f | Mehrfache Anordnung der Maßregel |
+|  | § 67g | Widerruf der Aussetzung |
+|  | § 67h | Befristete Wiederinvollzugsetzung; Krisenintervention |
+|  |  | - Führungsaufsicht - |
+|  | § 68 | Voraussetzungen der Führungsaufsicht |
+|  | § 68a | Aufsichtsstelle, Bewährungshilfe, forensische Ambulanz |
+|  | § 68b | Weisungen |
+|  | § 68c | Dauer der Führungsaufsicht |
+|  | § 68d | Nachträgliche Entscheidungen; Überprüfungsfrist |
+|  | § 68e | Beendigung oder Ruhen der Führungsaufsicht |
+|  | § 68f | Führungsaufsicht bei Nichtaussetzung des Strafrestes |
+|  | § 68g | Führungsaufsicht und Aussetzung zur Bewährung |
+|  |  | - Entziehung der Fahrerlaubnis - |
+|  | § 69 | Entziehung der Fahrerlaubnis |
+|  | § 69a | Sperre für die Erteilung einer Fahrerlaubnis |
+|  | § 69b | Wirkung der Entziehung bei einer ausländischen Fahrerlaubnis |
+|  |  | - Berufsverbot - |
+|  | § 70 | Anordnung des Berufsverbots |
+|  | § 70a | Aussetzung des Berufsverbots |
+|  | § 70b | Widerruf der Aussetzung und Erledigung des Berufsverbots |
+|  |  | - Gemeinsame Vorschriften - |
+|  | § 71 | Selbständige Anordnung |
+|  | § 72 | Verbindung von Maßregeln |
+| Siebenter Titel |  |  |
+|  | Einziehung |  |
+|  | § 73 | Einziehung von Taterträgen bei Tätern und Teilnehmern |
+|  | § 73a | Erweiterte Einziehung von Taterträgen bei Tätern und Teilnehmern |
+|  | § 73b | Einziehung von Taterträgen bei anderen |
+|  | § 73c | Einziehung des Wertes von Taterträgen |
+|  | § 73d | Bestimmung des Wertes des Erlangten; Schätzung |
+|  | § 73e | Ausschluss der Einziehung des Tatertrages oder des Wertersatzes |
+|  | § 74 | Einziehung von Tatprodukten, Tatmitteln und Tatobjekten bei Tätern und Teilnehmern |
+|  | § 74a | Einziehung von Tatprodukten, Tatmitteln und Tatobjekten bei anderen |
+|  | § 74b | Sicherungseinziehung |
+|  | § 74c | Einziehung des Wertes von Tatprodukten, Tatmitteln und Tatobjekten bei Tätern und Teilnehmern |
+|  | § 74d | Einziehung von Verkörperungen eines Inhalts und Unbrauchbarmachung |
+|  | § 74e | Sondervorschrift für Organe und Vertreter |
+|  | § 74f | Grundsatz der Verhältnismäßigkeit |
+|  | § 75 | Wirkung der Einziehung |
+|  | § 76 | Nachträgliche Anordnung der Einziehung des Wertersatzes |
+|  | § 76a | Selbständige Einziehung |
+|  | § 76b | Verjährung der Einziehung von Taterträgen und des Wertes von Taterträgen |
+| Vierter Abschnitt |  |  |
+|  | Strafantrag, Ermächtigung, Strafverlangen |  |
+|  | § 77 | Antragsberechtigte |
+|  | § 77a | Antrag des Dienstvorgesetzten |
+|  | § 77b | Antragsfrist |
+|  | § 77c | Wechselseitig begangene Taten |
+|  | § 77d | Zurücknahme des Antrags |
+|  | § 77e | Ermächtigung und Strafverlangen |
+| Fünfter Abschnitt |  |  |
+|  | Verjährung |  |
+| Erster Titel |  |  |
+|  | Verfolgungsverjährung |  |
+|  | § 78 | Verjährungsfrist |
+|  | § 78a | Beginn |
+|  | § 78b | Ruhen |
+|  | § 78c | Unterbrechung |
+| Zweiter Titel |  |  |
+|  | Vollstreckungsverjährung |  |
+|  | § 79 | Verjährungsfrist |
+|  | § 79a | Ruhen |
+|  | § 79b | Verlängerung |
+
+| Besonderer Teil |  |  |
+| --- | --- | --- |
+| Erster Abschnitt |  |  |
+|  | Friedensverrat, Hochverrat und Gefährdung des demokratischen Rechtsstaates |  |
+| Erster Titel |  |  |
+|  | Friedensverrat |  |
+|  | § 80 | (weggefallen) |
+|  | § 80a | Aufstacheln zum Verbrechen der Aggression |
+| Zweiter Titel |  |  |
+|  | Hochverrat |  |
+|  | § 81 | Hochverrat gegen den Bund |
+|  | § 82 | Hochverrat gegen ein Land |
+|  | § 83 | Vorbereitung eines hochverräterischen Unternehmens |
+|  | § 83a | Tätige Reue |
+| Dritter Titel |  |  |
+|  | Gefährdung des demokratischen Rechtsstaates |  |
+|  | § 84 | Fortführung einer für verfassungswidrig erklärten Partei |
+|  | § 85 | Verstoß gegen ein Vereinigungsverbot |
+|  | § 86 | Verbreiten von Propagandamitteln verfassungswidriger und terroristischer Organisationen |
+|  | § 86a | Verwenden von Kennzeichen verfassungswidriger und terroristischer Organisationen |
+|  | § 87 | Agententätigkeit zu Sabotagezwecken |
+|  | § 87a | Ausübung fremder Einflussnahme und darauf gerichtete Agententätigkeit |
+|  | § 88 | Verfassungsfeindliche Sabotage |
+|  | § 89 | Verfassungsfeindliche Einwirkung auf Bundeswehr und öffentliche Sicherheitsorgane |
+|  | § 89a | Vorbereitung einer terroristischen Straftat; Versuch der Anstiftung und Androhung |
+|  | § 89b | Aufnahme von Beziehungen zur Begehung einer terroristischen Straftat |
+|  | § 89c | Terrorismusfinanzierung |
+|  | § 90 | Verunglimpfung des Bundespräsidenten |
+|  | § 90a | Verunglimpfung des Staates und seiner Symbole |
+|  | § 90b | Verfassungsfeindliche Verunglimpfung von Verfassungsorganen |
+|  | § 90c | Verunglimpfung von Symbolen der Europäischen Union |
+|  | § 91 | Anleitung zur Begehung einer terroristischen Straftat |
+|  | § 91a | Anwendungsbereich |
+| Vierter Titel |  |  |
+|  | Gemeinsame Vorschriften |  |
+|  | § 92 | Begriffsbestimmungen |
+|  | § 92a | Nebenfolgen |
+|  | § 92b | Einziehung |
+| Zweiter Abschnitt |  |  |
+|  | Landesverrat und Gefährdung der äußeren Sicherheit |  |
+|  | § 93 | Begriff des Staatsgeheimnisses |
+|  | § 94 | Landesverrat |
+|  | § 95 | Offenbaren von Staatsgeheimnissen |
+|  | § 96 | Landesverräterische Ausspähung; Auskundschaften von Staatsgeheimnissen |
+|  | § 97 | Preisgabe von Staatsgeheimnissen |
+|  | § 97a | Verrat illegaler Geheimnisse |
+|  | § 97b | Verrat in irriger Annahme eines illegalen Geheimnisses |
+|  | § 98 | Landesverräterische Agententätigkeit |
+|  | § 99 | Geheimdienstliche Agententätigkeit |
+|  | § 100 | Friedensgefährdende Beziehungen |
+|  | § 100a | Landesverräterische Fälschung |
+|  | § 101 | Nebenfolgen |
+|  | § 101a | Einziehung |
+| Dritter Abschnitt |  |  |
+|  | Straftaten gegen ausländische Staaten |  |
+|  | § 102 | Angriff gegen Organe und Vertreter ausländischer Staaten |
+|  | § 103 | (weggefallen) |
+|  | § 104 | Verletzung von Flaggen und Hoheitszeichen ausländischer Staaten |
+|  | § 104a | Voraussetzungen der Strafverfolgung |
+| Vierter Abschnitt |  |  |
+|  | Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen; Bestechlichkeit und Bestechung von Mandatsträgern |  |
+|  | § 105 | Nötigung von Verfassungsorganen |
+|  | § 106 | Nötigung des Bundespräsidenten und von Mitgliedern eines Verfassungsorgans |
+|  | § 106a | (weggefallen) |
+|  | § 106b | Störung der Tätigkeit eines Gesetzgebungsorgans |
+|  | § 107 | Wahlbehinderung |
+|  | § 107a | Wahlfälschung |
+|  | § 107b | Fälschung von Wahlunterlagen |
+|  | § 107c | Verletzung des Wahlgeheimnisses |
+|  | § 108 | Wählernötigung |
+|  | § 108a | Wählertäuschung |
+|  | § 108b | Wählerbestechung |
+|  | § 108c | Nebenfolgen |
+|  | § 108d | Geltungsbereich |
+|  | § 108e | Bestechlichkeit und Bestechung von Mandatsträgern |
+|  | § 108f | Unzulässige Interessenwahrnehmung |
+| Fünfter Abschnitt |  |  |
+|  | Straftaten gegen die Landesverteidigung |  |
+|  | § 109 | Wehrpflichtentziehung durch Verstümmelung |
+|  | § 109a | Wehrpflichtentziehung durch Täuschung |
+|  | §§ 109b | und 109c (weggefallen) |
+|  | § 109d | Störpropaganda gegen die Bundeswehr |
+|  | § 109e | Sabotagehandlungen an Verteidigungsmitteln |
+|  | § 109f | Sicherheitsgefährdender Nachrichtendienst |
+|  | § 109g | Sicherheitsgefährdendes Abbilden |
+|  | § 109h | Anwerben für fremden Wehrdienst |
+|  | § 109i | Nebenfolgen |
+|  | § 109k | Einziehung |
+| Sechster Abschnitt |  |  |
+|  | Widerstand gegen die Staatsgewalt |  |
+|  | § 110 | (weggefallen) |
+|  | § 111 | Öffentliche Aufforderung zu Straftaten |
+|  | § 112 | (weggefallen) |
+|  | § 113 | Widerstand gegen Vollstreckungsbeamte |
+|  | § 114 | Tätlicher Angriff auf Vollstreckungsbeamte |
+|  | § 115 | Widerstand gegen oder tätlicher Angriff auf Personen, die Vollstreckungsbeamten gleichstehen |
+|  | §§ 116 | bis 119 (weggefallen) |
+|  | § 120 | Gefangenenbefreiung |
+|  | § 121 | Gefangenenmeuterei |
+|  | § 122 | (weggefallen) |
+| Siebenter Abschnitt |  |  |
+|  | Straftaten gegen die öffentliche Ordnung |  |
+|  | § 123 | Hausfriedensbruch |
+|  | § 124 | Schwerer Hausfriedensbruch |
+|  | § 125 | Landfriedensbruch |
+|  | § 125a | Besonders schwerer Fall des Landfriedensbruchs |
+|  | § 126 | Störung des öffentlichen Friedens durch Androhung von Straftaten |
+|  | § 126a | Gefährdendes Verbreiten personenbezogener Daten |
+|  | § 127 | Betreiben krimineller Handelsplattformen im Internet |
+|  | § 128 | Bildung bewaffneter Gruppen |
+|  | § 129 | Bildung krimineller Vereinigungen |
+|  | § 129a | Bildung terroristischer Vereinigungen |
+|  | § 129b | Kriminelle und terroristische Vereinigungen im Ausland; Einziehung |
+|  | § 130 | Volksverhetzung |
+|  | § 130a | Anleitung zu Straftaten |
+|  | § 131 | Gewaltdarstellung |
+|  | § 132 | Amtsanmaßung |
+|  | § 132a | Mißbrauch von Titeln, Berufsbezeichnungen und Abzeichen |
+|  | § 133 | Verwahrungsbruch |
+|  | § 134 | Verletzung amtlicher Bekanntmachungen |
+|  | § 135 | (weggefallen) |
+|  | § 136 | Verstrickungsbruch; Siegelbruch |
+|  | § 137 | (weggefallen) |
+|  | § 138 | Nichtanzeige geplanter Straftaten |
+|  | § 139 | Straflosigkeit der Nichtanzeige geplanter Straftaten |
+|  | § 140 | Belohnung und Billigung von Straftaten |
+|  | § 141 | (weggefallen) |
+|  | § 142 | Unerlaubtes Entfernen vom Unfallort |
+|  | § 143 | (weggefallen) |
+|  | § 144 | (weggefallen) |
+|  | § 145 | Mißbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln |
+|  | § 145a | Verstoß gegen Weisungen während der Führungsaufsicht |
+|  | § 145b | (weggefallen) |
+|  | § 145c | Verstoß gegen das Berufsverbot |
+|  | § 145d | Vortäuschen einer Straftat |
+| Achter Abschnitt |  |  |
+|  | Geld- und Wertzeichenfälschung |  |
+|  | § 146 | Geldfälschung |
+|  | § 147 | Inverkehrbringen von Falschgeld |
+|  | § 148 | Wertzeichenfälschung |
+|  | § 149 | Vorbereitung der Fälschung von Geld und Wertzeichen |
+|  | § 150 | Einziehung |
+|  | § 151 | Wertpapiere |
+|  | § 152 | Geld, Wertzeichen und Wertpapiere eines fremden Währungsgebiets |
+|  | § 152a | Fälschung von Zahlungskarten, Schecks, Wechseln und anderen körperlichen unbaren Zahlungsinstrumenten |
+|  | § 152b | Fälschung von Zahlungskarten mit Garantiefunktion |
+|  | § 152c | Vorbereitung des Diebstahls und der Unterschlagung von Zahlungskarten, Schecks, Wechseln und anderen körperlichen unbaren Zahlungsinstrumenten |
+| Neunter Abschnitt |  |  |
+|  | Falsche uneidliche Aussage und Meineid |  |
+|  | § 153 | Falsche uneidliche Aussage |
+|  | § 154 | Meineid |
+|  | § 155 | Eidesgleiche Bekräftigungen |
+|  | § 156 | Falsche Versicherung an Eides Statt |
+|  | § 157 | Aussagenotstand |
+|  | § 158 | Berichtigung einer falschen Angabe |
+|  | § 159 | Versuch der Anstiftung zur Falschaussage |
+|  | § 160 | Verleitung zur Falschaussage |
+|  | § 161 | Fahrlässiger Falscheid; fahrlässige falsche Versicherung an Eides statt |
+|  | § 162 | Internationale Gerichte; nationale Untersuchungsausschüsse |
+|  | § 163 | (weggefallen) |
+| Zehnter Abschnitt |  |  |
+|  | Falsche Verdächtigung |  |
+|  | § 164 | Falsche Verdächtigung |
+|  | § 165 | Bekanntgabe der Verurteilung |
+| Elfter Abschnitt |  |  |
+|  | Straftaten, welche sich auf Religion und Weltanschauung beziehen |  |
+|  | § 166 | Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen |
+|  | § 167 | Störung der Religionsausübung |
+|  | § 167a | Störung einer Bestattungsfeier |
+|  | § 168 | Störung der Totenruhe |
+| Zwölfter Abschnitt |  |  |
+|  | Straftaten gegen den Personenstand, die Ehe und die Familie |  |
+|  | § 169 | Personenstandsfälschung |
+|  | § 170 | Verletzung der Unterhaltspflicht |
+|  | § 171 | Verletzung der Fürsorge- oder Erziehungspflicht |
+|  | § 172 | Doppelehe; doppelte Lebenspartnerschaft |
+|  | § 173 | Beischlaf zwischen Verwandten |
+| Dreizehnter Abschnitt |  |  |
+|  | Straftaten gegen die sexuelle Selbstbestimmung |  |
+|  | § 174 | Sexueller Mißbrauch von Schutzbefohlenen |
+|  | § 174a | Sexueller Mißbrauch von Gefangenen, behördlich Verwahrten oder Kranken und Hilfsbedürftigen in Einrichtungen |
+|  | § 174b | Sexueller Mißbrauch unter Ausnutzung einer Amtsstellung |
+|  | § 174c | Sexueller Mißbrauch unter Ausnutzung eines Beratungs-, Behandlungs- oder Betreuungsverhältnisses |
+|  | § 175 | (weggefallen) |
+|  | § 176 | Sexueller Missbrauch von Kindern |
+|  | § 176a | Sexueller Missbrauch von Kindern ohne Körperkontakt mit dem Kind |
+|  | § 176b | Vorbereitung des sexuellen Missbrauchs von Kindern |
+|  | § 176c | Schwerer sexueller Missbrauch von Kindern |
+|  | § 176d | Sexueller Missbrauch von Kindern mit Todesfolge |
+|  | § 176e | Verbreitung und Besitz von Anleitungen zu sexuellem Missbrauch von Kindern |
+|  | § 177 | Sexueller Übergriff; sexuelle Nötigung; Vergewaltigung |
+|  | § 178 | Sexueller Übergriff, sexuelle Nötigung und Vergewaltigung mit Todesfolge |
+|  | § 179 | (weggefallen) |
+|  | § 180 | Förderung sexueller Handlungen Minderjähriger |
+|  | § 180a | Ausbeutung von Prostituierten |
+|  | §§ 180b | und 181 (weggefallen) |
+|  | § 181a | Zuhälterei |
+|  | § 181b | Führungsaufsicht |
+|  | § 182 | Sexueller Mißbrauch von Jugendlichen |
+|  | § 183 | Exhibitionistische Handlungen |
+|  | § 183a | Erregung öffentlichen Ärgernisses |
+|  | § 184 | Verbreitung pornographischer Inhalte |
+|  | § 184a | Verbreitung gewalt- oder tierpornographischer Inhalte |
+|  | § 184b | Verbreitung, Erwerb und Besitz kinderpornographischer Inhalte |
+|  | § 184c | Verbreitung, Erwerb und Besitz jugendpornographischer Inhalte |
+|  | § 184d | (weggefallen) |
+|  | § 184e | Veranstaltung und Besuch kinder- und jugendpornographischer Darbietungen |
+|  | § 184f | Ausübung der verbotenen Prostitution |
+|  | § 184g | Jugendgefährdende Prostitution |
+|  | § 184h | Begriffsbestimmungen |
+|  | § 184i | Sexuelle Belästigung |
+|  | § 184j | Straftaten aus Gruppen |
+|  | § 184k | Verletzung des Intimbereichs durch Bildaufnahmen |
+|  | § 184l | Inverkehrbringen, Erwerb und Besitz von Sexpuppen mit kindlichem Erscheinungsbild |
+| Vierzehnter Abschnitt |  |  |
+|  | Beleidigung |  |
+|  | § 185 | Beleidigung |
+|  | § 186 | Üble Nachrede |
+|  | § 187 | Verleumdung |
+|  | § 188 | Gegen Personen des politischen Lebens gerichtete Beleidigung, üble Nachrede und Verleumdung |
+|  | § 189 | Verunglimpfung des Andenkens Verstorbener |
+|  | § 190 | Wahrheitsbeweis durch Strafurteil |
+|  | § 191 | (weggefallen) |
+|  | § 192 | Beleidigung trotz Wahrheitsbeweises |
+|  | § 192a | Verhetzende Beleidigung |
+|  | § 193 | Wahrnehmung berechtigter Interessen |
+|  | § 194 | Strafantrag |
+|  | §§ 195 | bis 198 (weggefallen) |
+|  | § 199 | Wechselseitig begangene Beleidigungen |
+|  | § 200 | Bekanntgabe der Verurteilung |
+| Fünfzehnter Abschnitt |  |  |
+|  | Verletzung des persönlichen Lebens- und Geheimbereichs |  |
+|  | § 201 | Verletzung der Vertraulichkeit des Wortes |
+|  | § 201a | Verletzung des höchstpersönlichen Lebensbereichs und von Persönlichkeitsrechten durch Bildaufnahmen |
+|  | § 202 | Verletzung des Briefgeheimnisses |
+|  | § 202a | Ausspähen von Daten |
+|  | § 202b | Abfangen von Daten |
+|  | § 202c | Vorbereiten des Ausspähens und Abfangens von Daten |
+|  | § 202d | Datenhehlerei |
+|  | § 203 | Verletzung von Privatgeheimnissen |
+|  | § 204 | Verwertung fremder Geheimnisse |
+|  | § 205 | Strafantrag |
+|  | § 206 | Verletzung des Post- oder Fernmeldegeheimnisses |
+|  | §§ 207 | bis 210 (weggefallen) |
+| Sechzehnter Abschnitt |  |  |
+|  | Straftaten gegen das Leben |  |
+|  | § 211 | Mord |
+|  | § 212 | Totschlag |
+|  | § 213 | Minder schwerer Fall des Totschlags |
+|  | §§ 214 | und 215 (weggefallen) |
+|  | § 216 | Tötung auf Verlangen |
+|  | § 217 | Geschäftsmäßige Förderung der Selbsttötung |
+|  | § 218 | Schwangerschaftsabbruch |
+|  | § 218a | Straflosigkeit des Schwangerschaftsabbruchs |
+|  | § 218b | Schwangerschaftsabbruch ohne ärztliche Feststellung; unrichtige ärztliche Feststellung |
+|  | § 218c | Ärztliche Pflichtverletzung bei einem Schwangerschaftsabbruch |
+|  | § 219 | Beratung der Schwangeren in einer Not- und Konfliktlage |
+|  | § 219a | (weggefallen) |
+|  | § 219b | Inverkehrbringen von Mitteln zum Abbruch der Schwangerschaft |
+|  | §§ 220 | und 220a (weggefallen) |
+|  | § 221 | Aussetzung |
+|  | § 222 | Fahrlässige Tötung |
+| Siebzehnter Abschnitt |  |  |
+|  | Straftaten gegen die körperliche Unversehrtheit |  |
+|  | § 223 | Körperverletzung |
+|  | § 224 | Gefährliche Körperverletzung |
+|  | § 225 | Mißhandlung von Schutzbefohlenen |
+|  | § 226 | Schwere Körperverletzung |
+|  | § 226a | Verstümmelung weiblicher Genitalien |
+|  | § 227 | Körperverletzung mit Todesfolge |
+|  | § 228 | Einwilligung |
+|  | § 229 | Fahrlässige Körperverletzung |
+|  | § 230 | Strafantrag |
+|  | § 231 | Beteiligung an einer Schlägerei |
+| Achtzehnter Abschnitt |  |  |
+|  | Straftaten gegen die persönliche Freiheit |  |
+|  | § 232 | Menschenhandel |
+|  | § 232a | Zwangsprostitution |
+|  | § 232b | Zwangsarbeit |
+|  | § 233 | Ausbeutung der Arbeitskraft |
+|  | § 233a | Ausbeutung unter Ausnutzung einer Freiheitsberaubung |
+|  | § 233b | Führungsaufsicht |
+|  | § 234 | Menschenraub |
+|  | § 234a | Verschleppung |
+|  | § 234b | Verschwindenlassen von Personen |
+|  | § 235 | Entziehung Minderjähriger |
+|  | § 236 | Kinderhandel |
+|  | § 237 | Zwangsheirat |
+|  | § 238 | Nachstellung |
+|  | § 239 | Freiheitsberaubung |
+|  | § 239a | Erpresserischer Menschenraub |
+|  | § 239b | Geiselnahme |
+|  | § 239c | Führungsaufsicht |
+|  | § 240 | Nötigung |
+|  | § 241 | Bedrohung |
+|  | § 241a | Politische Verdächtigung |
+| Neunzehnter Abschnitt |  |  |
+|  | Diebstahl und Unterschlagung |  |
+|  | § 242 | Diebstahl |
+|  | § 243 | Besonders schwerer Fall des Diebstahls |
+|  | § 244 | Diebstahl mit Waffen; Bandendiebstahl; Wohnungseinbruchdiebstahl |
+|  | § 244a | Schwerer Bandendiebstahl |
+|  | § 245 | Führungsaufsicht |
+|  | § 246 | Unterschlagung |
+|  | § 247 | Haus- und Familiendiebstahl |
+|  | § 248 | (weggefallen) |
+|  | § 248a | Diebstahl und Unterschlagung geringwertiger Sachen |
+|  | § 248b | Unbefugter Gebrauch eines Fahrzeugs |
+|  | § 248c | Entziehung elektrischer Energie |
+| Zwanzigster Abschnitt |  |  |
+|  | Raub und Erpressung |  |
+|  | § 249 | Raub |
+|  | § 250 | Schwerer Raub |
+|  | § 251 | Raub mit Todesfolge |
+|  | § 252 | Räuberischer Diebstahl |
+|  | § 253 | Erpressung |
+|  | § 254 | (weggefallen) |
+|  | § 255 | Räuberische Erpressung |
+|  | § 256 | Führungsaufsicht |
+| Einundzwanzigster Abschnitt |  |  |
+|  | Begünstigung und Hehlerei |  |
+|  | § 257 | Begünstigung |
+|  | § 258 | Strafvereitelung |
+|  | § 258a | Strafvereitelung im Amt |
+|  | § 259 | Hehlerei |
+|  | § 260 | Gewerbsmäßige Hehlerei; Bandenhehlerei |
+|  | § 260a | Gewerbsmäßige Bandenhehlerei |
+|  | § 261 | Geldwäsche |
+|  | § 262 | Führungsaufsicht |
+| Zweiundzwanzigster Abschnitt |  |  |
+|  | Betrug und Untreue |  |
+|  | § 263 | Betrug |
+|  | § 263a | Computerbetrug |
+|  | § 264 | Subventionsbetrug |
+|  | § 264a | Kapitalanlagebetrug |
+|  | § 265 | Versicherungsmißbrauch |
+|  | § 265a | Erschleichen von Leistungen |
+|  | § 265b | Kreditbetrug |
+|  | § 265c | Sportwettbetrug |
+|  | § 265d | Manipulation von berufssportlichen Wettbewerben |
+|  | § 265e | Besonders schwere Fälle des Sportwettbetrugs und der Manipulation von berufssportlichen Wettbewerben |
+|  | § 266 | Untreue |
+|  | § 266a | Vorenthalten und Veruntreuen von Arbeitsentgelt |
+|  | § 266b | Mißbrauch von Scheck- und Kreditkarten |
+| Dreiundzwanzigster Abschnitt |  |  |
+|  | Urkundenfälschung |  |
+|  | § 267 | Urkundenfälschung |
+|  | § 268 | Fälschung technischer Aufzeichnungen |
+|  | § 269 | Fälschung beweiserheblicher Daten |
+|  | § 270 | Täuschung im Rechtsverkehr bei Datenverarbeitung |
+|  | § 271 | Mittelbare Falschbeurkundung |
+|  | § 272 | (weggefallen) |
+|  | § 273 | Verändern von amtlichen Ausweisen |
+|  | § 274 | Urkundenunterdrückung; Veränderung einer Grenzbezeichnung |
+|  | § 275 | Vorbereitung der Fälschung von amtlichen Ausweisen; Vorbereitung der Herstellung von unrichtigen Impfausweisen |
+|  | § 276 | Verschaffen von falschen amtlichen Ausweisen |
+|  | § 276a | Aufenthaltsrechtliche Papiere; Fahrzeugpapiere |
+|  | § 277 | Unbefugtes Ausstellen von Gesundheitszeugnissen |
+|  | § 278 | Ausstellen unrichtiger Gesundheitszeugnisse |
+|  | § 279 | Gebrauch unrichtiger Gesundheitszeugnisse |
+|  | § 280 | (weggefallen) |
+|  | § 281 | Mißbrauch von Ausweispapieren |
+|  | § 282 | Einziehung |
+| Vierundzwanzigster Abschnitt |  |  |
+|  | Insolvenzstraftaten |  |
+|  | § 283 | Bankrott |
+|  | § 283a | Besonders schwerer Fall des Bankrotts |
+|  | § 283b | Verletzung der Buchführungspflicht |
+|  | § 283c | Gläubigerbegünstigung |
+|  | § 283d | Schuldnerbegünstigung |
+| Fünfundzwanzigster Abschnitt |  |  |
+|  | Strafbarer Eigennutz |  |
+|  | § 284 | Unerlaubte Veranstaltung eines Glücksspiels |
+|  | § 285 | Beteiligung am unerlaubten Glücksspiel |
+|  | § 286 | Einziehung |
+|  | § 287 | Unerlaubte Veranstaltung einer Lotterie oder einer Ausspielung |
+|  | § 288 | Vereiteln der Zwangsvollstreckung |
+|  | § 289 | Pfandkehr |
+|  | § 290 | Unbefugter Gebrauch von Pfandsachen |
+|  | § 291 | Wucher |
+|  | § 292 | Jagdwilderei |
+|  | § 293 | Fischwilderei |
+|  | § 294 | Strafantrag |
+|  | § 295 | Einziehung |
+|  | § 296 | (weggefallen) |
+|  | § 297 | Gefährdung von Schiffen, Kraft- und Luftfahrzeugen durch Bannware |
+| Sechsundzwanzigster Abschnitt |  |  |
+|  | Straftaten gegen den Wettbewerb |  |
+|  | § 298 | Wettbewerbsbeschränkende Absprachen bei Ausschreibungen |
+|  | § 299 | Bestechlichkeit und Bestechung im geschäftlichen Verkehr |
+|  | § 299a | Bestechlichkeit im Gesundheitswesen |
+|  | § 299b | Bestechung im Gesundheitswesen |
+|  | § 300 | Besonders schwere Fälle der Bestechlichkeit und Bestechung im geschäftlichen Verkehr und im Gesundheitswesen |
+|  | § 301 | Strafantrag |
+|  | § 302 | (weggefallen) |
+| Siebenundzwanzigster Abschnitt |  |  |
+|  | Sachbeschädigung |  |
+|  | § 303 | Sachbeschädigung |
+|  | § 303a | Datenveränderung |
+|  | § 303b | Computersabotage |
+|  | § 303c | Strafantrag |
+|  | § 304 | Gemeinschädliche Sachbeschädigung |
+|  | § 305 | Zerstörung von Bauwerken |
+|  | § 305a | Zerstörung wichtiger Arbeitsmittel |
+| Achtundzwanzigster Abschnitt |  |  |
+|  | Gemeingefährliche Straftaten |  |
+|  | § 306 | Brandstiftung |
+|  | § 306a | Schwere Brandstiftung |
+|  | § 306b | Besonders schwere Brandstiftung |
+|  | § 306c | Brandstiftung mit Todesfolge |
+|  | § 306d | Fahrlässige Brandstiftung |
+|  | § 306e | Tätige Reue |
+|  | § 306f | Herbeiführen einer Brandgefahr |
+|  | § 307 | Herbeiführen einer Explosion durch Kernenergie |
+|  | § 308 | Herbeiführen einer Sprengstoffexplosion |
+|  | § 309 | Mißbrauch ionisierender Strahlen |
+|  | § 310 | Vorbereitung eines Explosions- oder Strahlungsverbrechens |
+|  | § 311 | Freisetzen ionisierender Strahlen |
+|  | § 312 | Fehlerhafte Herstellung einer kerntechnischen Anlage |
+|  | § 313 | Herbeiführen einer Überschwemmung |
+|  | § 314 | Gemeingefährliche Vergiftung |
+|  | § 314a | Tätige Reue |
+|  | § 315 | Gefährliche Eingriffe in den Bahn-, Schiffs- und Luftverkehr |
+|  | § 315a | Gefährdung des Bahn-, Schiffs- und Luftverkehrs |
+|  | § 315b | Gefährliche Eingriffe in den Straßenverkehr |
+|  | § 315c | Gefährdung des Straßenverkehrs |
+|  | § 315d | Verbotene Kraftfahrzeugrennen |
+|  | § 315e | Schienenbahnen im Straßenverkehr |
+|  | § 315f | Einziehung |
+|  | § 316 | Trunkenheit im Verkehr |
+|  | § 316a | Räuberischer Angriff auf Kraftfahrer |
+|  | § 316b | Störung öffentlicher Betriebe |
+|  | § 316c | Angriffe auf den Luft- und Seeverkehr |
+|  | § 317 | Störung von Telekommunikationsanlagen |
+|  | § 318 | Beschädigung wichtiger Anlagen |
+|  | § 319 | Baugefährdung |
+|  | § 320 | Tätige Reue |
+|  | § 321 | Führungsaufsicht |
+|  | § 322 | Einziehung |
+|  | § 323 | (weggefallen) |
+|  | § 323a | Vollrausch |
+|  | § 323b | Gefährdung einer Entziehungskur |
+|  | § 323c | Unterlassene Hilfeleistung; Behinderung von hilfeleistenden Personen |
+| Neunundzwanzigster Abschnitt |  |  |
+|  | Straftaten gegen die Umwelt |  |
+|  | § 324 | Gewässerverunreinigung |
+|  | § 324a | Bodenverunreinigung |
+|  | § 325 | Luftverunreinigung |
+|  | § 325a | Verursachen von Lärm, Erschütterungen und nichtionisierenden Strahlen |
+|  | § 326 | Unerlaubter Umgang mit Abfällen |
+|  | § 327 | Unerlaubtes Betreiben von Anlagen |
+|  | § 328 | Unerlaubter Umgang mit radioaktiven Stoffen und anderen gefährlichen Stoffen und Gütern |
+|  | § 329 | Gefährdung schutzbedürftiger Gebiete |
+|  | § 330 | Besonders schwerer Fall einer Umweltstraftat |
+|  | § 330a | Schwere Gefährdung durch Freisetzen von Giften |
+|  | § 330b | Tätige Reue |
+|  | § 330c | Einziehung |
+|  | § 330d | Begriffsbestimmungen |
+| Dreißigster Abschnitt |  |  |
+|  | Straftaten im Amt |  |
+|  | § 331 | Vorteilsannahme |
+|  | § 332 | Bestechlichkeit |
+|  | § 333 | Vorteilsgewährung |
+|  | § 334 | Bestechung |
+|  | § 335 | Besonders schwere Fälle der Bestechlichkeit und Bestechung |
+|  | § 335a | Ausländische und internationale Bedienstete |
+|  | § 336 | Unterlassen der Diensthandlung |
+|  | § 337 | Schiedsrichtervergütung |
+|  | § 338 | (weggefallen) |
+|  | § 339 | Rechtsbeugung |
+|  | § 340 | Körperverletzung im Amt |
+|  | §§ 341 | und 342 (weggefallen) |
+|  | § 343 | Aussageerpressung |
+|  | § 344 | Verfolgung Unschuldiger |
+|  | § 345 | Vollstreckung gegen Unschuldige |
+|  | §§ 346 | und 347 (weggefallen) |
+|  | § 348 | Falschbeurkundung im Amt |
+|  | §§ 349 | bis 351 (weggefallen) |
+|  | § 352 | Gebührenüberhebung |
+|  | § 353 | Abgabenüberhebung; Leistungskürzung |
+|  | § 353a | Vertrauensbruch im auswärtigen Dienst |
+|  | § 353b | Verletzung des Dienstgeheimnisses und einer besonderen Geheimhaltungspflicht |
+|  | § 353c | (weggefallen) |
+|  | § 353d | Verbotene Mitteilungen über Gerichtsverhandlungen |
+|  | § 354 | (weggefallen) |
+|  | § 355 | Verletzung des Steuergeheimnisses |
+|  | § 356 | Parteiverrat |
+|  | § 357 | Verleitung eines Untergebenen zu einer Straftat |
+|  | § 358 | Nebenfolgen |
 
 ## Erster Titel: Geltungsbereich
 
@@ -44,23 +730,57 @@ Das deutsche Strafrecht gilt, unabhängig vom Recht des Tatorts, für folgende T
 
 2. Hochverrat (§§ 81 bis 83);
 
-3. Gefährdung des demokratischen Rechtsstaatesa)in den Fällen des § 86 Absatz 1 und 2, wenn Propagandamittel im Inland wahrnehmbar verbreitet oder der inländischen Öffentlichkeit zugänglich gemacht werden und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat,b)in den Fällen des § 86a Absatz 1 Nummer 1, wenn ein Kennzeichen im Inland wahrnehmbar verbreitet oder in einer der inländischen Öffentlichkeit zugänglichen Weise oder in einem im Inland wahrnehmbar verbreiteten Inhalt (§ 11 Absatz 3) verwendet wird und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat,c)in den Fällen der §§ 89, 90a Abs. 1 und des § 90b, wenn der Täter Deutscher ist und seine Lebensgrundlage im räumlichen Geltungsbereich dieses Gesetzes hat,d)in Fällen des § 89a Absatz 1 Satz 2, wenn die Tat in einem der Mitgliedstaaten der Europäischen Union begangen wird oder diese außerhalb der Mitgliedstaaten der Europäischen Union durch oder gegen einen Deutschen oder durch einen Ausländer mit Lebensgrundlage im Inland begangen wird oder der Täter im Inland betroffen und, obwohl das Auslieferungsgesetz seine Auslieferung nach der Art der Tat zuließe, nicht ausgeliefert wird, weil ein Auslieferungsersuchen innerhalb angemessener Frist nicht gestellt oder abgelehnt wird oder die Auslieferung nicht ausführbar ist, unde)in den Fällen der §§ 90 und 90a Abs. 2; in den Fällen des § 86 Absatz 1 und 2, wenn Propagandamittel im Inland wahrnehmbar verbreitet oder der inländischen Öffentlichkeit zugänglich gemacht werden und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat, in den Fällen des § 86a Absatz 1 Nummer 1, wenn ein Kennzeichen im Inland wahrnehmbar verbreitet oder in einer der inländischen Öffentlichkeit zugänglichen Weise oder in einem im Inland wahrnehmbar verbreiteten Inhalt (§ 11 Absatz 3) verwendet wird und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat, in den Fällen der §§ 89, 90a Abs. 1 und des § 90b, wenn der Täter Deutscher ist und seine Lebensgrundlage im räumlichen Geltungsbereich dieses Gesetzes hat, in Fällen des § 89a Absatz 1 Satz 2, wenn die Tat in einem der Mitgliedstaaten der Europäischen Union begangen wird oder diese außerhalb der Mitgliedstaaten der Europäischen Union durch oder gegen einen Deutschen oder durch einen Ausländer mit Lebensgrundlage im Inland begangen wird oder der Täter im Inland betroffen und, obwohl das Auslieferungsgesetz seine Auslieferung nach der Art der Tat zuließe, nicht ausgeliefert wird, weil ein Auslieferungsersuchen innerhalb angemessener Frist nicht gestellt oder abgelehnt wird oder die Auslieferung nicht ausführbar ist, und in den Fällen der §§ 90 und 90a Abs. 2;
+3. Gefährdung des demokratischen Rechtsstaates
+
+a) in den Fällen des § 86 Absatz 1 und 2, wenn Propagandamittel im Inland wahrnehmbar verbreitet oder der inländischen Öffentlichkeit zugänglich gemacht werden und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat,
+
+b) in den Fällen des § 86a Absatz 1 Nummer 1, wenn ein Kennzeichen im Inland wahrnehmbar verbreitet oder in einer der inländischen Öffentlichkeit zugänglichen Weise oder in einem im Inland wahrnehmbar verbreiteten Inhalt (§ 11 Absatz 3) verwendet wird und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat,
+
+c) in den Fällen der §§ 89, 90a Abs. 1 und des § 90b, wenn der Täter Deutscher ist und seine Lebensgrundlage im räumlichen Geltungsbereich dieses Gesetzes hat,
+
+d) in Fällen des § 89a Absatz 1 Satz 2, wenn die Tat in einem der Mitgliedstaaten der Europäischen Union begangen wird oder diese außerhalb der Mitgliedstaaten der Europäischen Union durch oder gegen einen Deutschen oder durch einen Ausländer mit Lebensgrundlage im Inland begangen wird oder der Täter im Inland betroffen und, obwohl das Auslieferungsgesetz seine Auslieferung nach der Art der Tat zuließe, nicht ausgeliefert wird, weil ein Auslieferungsersuchen innerhalb angemessener Frist nicht gestellt oder abgelehnt wird oder die Auslieferung nicht ausführbar ist, und
+
+e) in den Fällen der §§ 90 und 90a Abs. 2;
 
 4. Landesverrat und Gefährdung der äußeren Sicherheit (§§ 94 bis 100a);
 
-5. Straftaten gegen die Landesverteidigunga)in den Fällen der §§ 109 und 109e bis 109g undb)in den Fällen der §§ 109a, 109d und 109h, wenn der Täter Deutscher ist und seine Lebensgrundlage im räumlichen Geltungsbereich dieses Gesetzes hat; in den Fällen der §§ 109 und 109e bis 109g und in den Fällen der §§ 109a, 109d und 109h, wenn der Täter Deutscher ist und seine Lebensgrundlage im räumlichen Geltungsbereich dieses Gesetzes hat;
+5. Straftaten gegen die Landesverteidigung
 
-5a. Widerstand gegen die Staatsgewalt und Straftaten gegen die öffentliche Ordnung a)in den Fällen des § 111, wenn die Aufforderung im Inland wahrnehmbar ist und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat,b)in den Fällen des § 127, wenn der Zweck der Handelsplattform darauf ausgerichtet ist, die Begehung von rechtswidrigen Taten im Inland zu ermöglichen oder zu fördern und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat, undc)in den Fällen des § 130 Absatz 2 Nummer 1, auch in Verbindung mit Absatz 6, wenn ein in Absatz 2 Nummer 1 oder Absatz 3 bezeichneter Inhalt (§ 11 Absatz 3) in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, im Inland wahrnehmbar verbreitet oder der inländischen Öffentlichkeit zugänglich gemacht wird und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat; in den Fällen des § 111, wenn die Aufforderung im Inland wahrnehmbar ist und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat, in den Fällen des § 127, wenn der Zweck der Handelsplattform darauf ausgerichtet ist, die Begehung von rechtswidrigen Taten im Inland zu ermöglichen oder zu fördern und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat, und in den Fällen des § 130 Absatz 2 Nummer 1, auch in Verbindung mit Absatz 6, wenn ein in Absatz 2 Nummer 1 oder Absatz 3 bezeichneter Inhalt (§ 11 Absatz 3) in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, im Inland wahrnehmbar verbreitet oder der inländischen Öffentlichkeit zugänglich gemacht wird und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat;
+a) in den Fällen der §§ 109 und 109e bis 109g und
 
-6. Straftaten gegen die persönliche Freiheit a)in den Fällen der §§ 234a und 241a, wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat Deutsche ist und ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,b)in den Fällen des § 235 Absatz 2 Nummer 2, wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat, undc)in den Fällen des § 237, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat oder wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat; in den Fällen der §§ 234a und 241a, wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat Deutsche ist und ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat, in den Fällen des § 235 Absatz 2 Nummer 2, wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat, und in den Fällen des § 237, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat oder wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat;
+b) in den Fällen der §§ 109a, 109d und 109h, wenn der Täter Deutscher ist und seine Lebensgrundlage im räumlichen Geltungsbereich dieses Gesetzes hat;
+
+5a. Widerstand gegen die Staatsgewalt und Straftaten gegen die öffentliche Ordnung
+
+a) in den Fällen des § 111, wenn die Aufforderung im Inland wahrnehmbar ist und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat,
+
+b) in den Fällen des § 127, wenn der Zweck der Handelsplattform darauf ausgerichtet ist, die Begehung von rechtswidrigen Taten im Inland zu ermöglichen oder zu fördern und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat, und
+
+c) in den Fällen des § 130 Absatz 2 Nummer 1, auch in Verbindung mit Absatz 6, wenn ein in Absatz 2 Nummer 1 oder Absatz 3 bezeichneter Inhalt (§ 11 Absatz 3) in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, im Inland wahrnehmbar verbreitet oder der inländischen Öffentlichkeit zugänglich gemacht wird und der Täter Deutscher ist oder seine Lebensgrundlage im Inland hat;
+
+6. Straftaten gegen die persönliche Freiheit
+
+a) in den Fällen der §§ 234a und 241a, wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat Deutsche ist und ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,
+
+b) in den Fällen des § 235 Absatz 2 Nummer 2, wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat, und
+
+c) in den Fällen des § 237, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat oder wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat;
 
 7. Verletzung von Betriebs- oder Geschäftsgeheimnissen eines im räumlichen Geltungsbereich dieses Gesetzes liegenden Betriebs, eines Unternehmens, das dort seinen Sitz hat, oder eines Unternehmens mit Sitz im Ausland, das von einem Unternehmen mit Sitz im räumlichen Geltungsbereich dieses Gesetzes abhängig ist und mit diesem einen Konzern bildet;
 
 8. Straftaten gegen die sexuelle Selbstbestimmung in den Fällen des § 174 Absatz 1, 2 und 4, der §§ 176 bis 178 und des § 182, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat;
 
-9. Straftaten gegen das Leben a)in den Fällen des § 218 Absatz 2 Satz 2 Nummer 1 und Absatz 4 Satz 1, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat, undb)in den übrigen Fällen des § 218, wenn der Täter zur Zeit der Tat Deutscher ist und seine Lebensgrundlage im Inland hat; in den Fällen des § 218 Absatz 2 Satz 2 Nummer 1 und Absatz 4 Satz 1, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat, und in den übrigen Fällen des § 218, wenn der Täter zur Zeit der Tat Deutscher ist und seine Lebensgrundlage im Inland hat;
+9. Straftaten gegen das Leben
 
-9a. Straftaten gegen die körperliche Unversehrtheit a)in den Fällen des § 226 Absatz 1 Nummer 1 in Verbindung mit Absatz 2 bei Verlust der Fortpflanzungsfähigkeit, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat, undb)in den Fällen des § 226a, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat oder wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat; in den Fällen des § 226 Absatz 1 Nummer 1 in Verbindung mit Absatz 2 bei Verlust der Fortpflanzungsfähigkeit, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat, und in den Fällen des § 226a, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat oder wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat;
+a) in den Fällen des § 218 Absatz 2 Satz 2 Nummer 1 und Absatz 4 Satz 1, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat, und
+
+b) in den übrigen Fällen des § 218, wenn der Täter zur Zeit der Tat Deutscher ist und seine Lebensgrundlage im Inland hat;
+
+9a. Straftaten gegen die körperliche Unversehrtheit
+
+a) in den Fällen des § 226 Absatz 1 Nummer 1 in Verbindung mit Absatz 2 bei Verlust der Fortpflanzungsfähigkeit, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat, und
+
+b) in den Fällen des § 226a, wenn der Täter zur Zeit der Tat Deutscher ist oder seine Lebensgrundlage im Inland hat oder wenn die Tat sich gegen eine Person richtet, die zur Zeit der Tat ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat;
 
 10. falsche uneidliche Aussage, Meineid und falsche Versicherung an Eides Statt (§§ 153 bis 156) in einem Verfahren, das im räumlichen Geltungsbereich dieses Gesetzes bei einem Gericht oder einer anderen deutschen Stelle anhängig ist, die zur Abnahme von Eiden oder eidesstattlichen Versicherungen zuständig ist;
 
@@ -76,9 +796,21 @@ Das deutsche Strafrecht gilt, unabhängig vom Recht des Tatorts, für folgende T
 
 14. Taten, die jemand gegen einen Amtsträger, einen für den öffentlichen Dienst besonders Verpflichteten oder einen Soldaten der Bundeswehr während der Ausübung ihres Dienstes oder in Beziehung auf ihren Dienst begeht;
 
-15. Straftaten im Amt nach den §§ 331 bis 337, wenn a)der Täter zur Zeit der Tat Deutscher ist,b)der Täter zur Zeit der Tat Europäischer Amtsträger ist und seine Dienststelle ihren Sitz im Inland hat,c)die Tat gegenüber einem Amtsträger, einem für den öffentlichen Dienst besonders Verpflichteten oder einem Soldaten der Bundeswehr begangen wird oderd)die Tat gegenüber einem Europäischen Amtsträger oder Schiedsrichter, der zur Zeit der Tat Deutscher ist, oder einer nach § 335a gleichgestellten Person begangen wird, die zur Zeit der Tat Deutsche ist; der Täter zur Zeit der Tat Deutscher ist, der Täter zur Zeit der Tat Europäischer Amtsträger ist und seine Dienststelle ihren Sitz im Inland hat, die Tat gegenüber einem Amtsträger, einem für den öffentlichen Dienst besonders Verpflichteten oder einem Soldaten der Bundeswehr begangen wird oder die Tat gegenüber einem Europäischen Amtsträger oder Schiedsrichter, der zur Zeit der Tat Deutscher ist, oder einer nach § 335a gleichgestellten Person begangen wird, die zur Zeit der Tat Deutsche ist;
+15. Straftaten im Amt nach den §§ 331 bis 337, wenn
 
-16. Bestechlichkeit und Bestechung von Mandatsträgern (§ 108e) und unzulässige Interessenwahrnehmung (§ 108f), wenn a)der Täter zur Zeit der Tat Mitglied einer deutschen Volksvertretung oder Deutscher ist oderb)die Tat gegenüber einem Mitglied einer deutschen Volksvertretung oder einer Person, die zur Zeit der Tat Deutsche ist, begangen wird; der Täter zur Zeit der Tat Mitglied einer deutschen Volksvertretung oder Deutscher ist oder die Tat gegenüber einem Mitglied einer deutschen Volksvertretung oder einer Person, die zur Zeit der Tat Deutsche ist, begangen wird;
+a) der Täter zur Zeit der Tat Deutscher ist,
+
+b) der Täter zur Zeit der Tat Europäischer Amtsträger ist und seine Dienststelle ihren Sitz im Inland hat,
+
+c) die Tat gegenüber einem Amtsträger, einem für den öffentlichen Dienst besonders Verpflichteten oder einem Soldaten der Bundeswehr begangen wird oder
+
+d) die Tat gegenüber einem Europäischen Amtsträger oder Schiedsrichter, der zur Zeit der Tat Deutscher ist, oder einer nach § 335a gleichgestellten Person begangen wird, die zur Zeit der Tat Deutsche ist;
+
+16. Bestechlichkeit und Bestechung von Mandatsträgern (§ 108e) und unzulässige Interessenwahrnehmung (§ 108f), wenn
+
+a) der Täter zur Zeit der Tat Mitglied einer deutschen Volksvertretung oder Deutscher ist oder
+
+b) die Tat gegenüber einem Mitglied einer deutschen Volksvertretung oder einer Person, die zur Zeit der Tat Deutsche ist, begangen wird;
 
 17. Organ- und Gewebehandel (§ 18 des Transplantationsgesetzes), wenn der Täter zur Zeit der Tat Deutscher ist.
 
@@ -134,25 +866,67 @@ Für Taten von Jugendlichen und Heranwachsenden gilt dieses Gesetz nur, soweit i
 
 (1) Im Sinne dieses Gesetzes ist
 
-1. Angehöriger: wer zu den folgenden Personen gehört:a)Verwandte und Verschwägerte gerader Linie, der Ehegatte, der Lebenspartner, der Verlobte, Geschwister, Ehegatten oder Lebenspartner der Geschwister, Geschwister der Ehegatten oder Lebenspartner, und zwar auch dann, wenn die Ehe oder die Lebenspartnerschaft, welche die Beziehung begründet hat, nicht mehr besteht oder wenn die Verwandtschaft oder Schwägerschaft erloschen ist,b)Pflegeeltern und Pflegekinder; Verwandte und Verschwägerte gerader Linie, der Ehegatte, der Lebenspartner, der Verlobte, Geschwister, Ehegatten oder Lebenspartner der Geschwister, Geschwister der Ehegatten oder Lebenspartner, und zwar auch dann, wenn die Ehe oder die Lebenspartnerschaft, welche die Beziehung begründet hat, nicht mehr besteht oder wenn die Verwandtschaft oder Schwägerschaft erloschen ist, Pflegeeltern und Pflegekinder;
+1. Angehöriger:
 
-2. Amtsträger: wer nach deutschem Rechta)Beamter oder Richter ist,b)in einem sonstigen öffentlich-rechtlichen Amtsverhältnis steht oderc)sonst dazu bestellt ist, bei einer Behörde oder bei einer sonstigen Stelle oder in deren Auftrag Aufgaben der öffentlichen Verwaltung unbeschadet der zur Aufgabenerfüllung gewählten Organisationsform wahrzunehmen; Beamter oder Richter ist, in einem sonstigen öffentlich-rechtlichen Amtsverhältnis steht oder sonst dazu bestellt ist, bei einer Behörde oder bei einer sonstigen Stelle oder in deren Auftrag Aufgaben der öffentlichen Verwaltung unbeschadet der zur Aufgabenerfüllung gewählten Organisationsform wahrzunehmen;
+wer zu den folgenden Personen gehört:
 
-2a. Europäischer Amtsträger: wer a)Mitglied der Europäischen Kommission, der Europäischen Zentralbank, des Rechnungshofs oder eines Gerichts der Europäischen Union ist,b)Beamter oder sonstiger Bediensteter der Europäischen Union oder einer auf der Grundlage des Rechts der Europäischen Union geschaffenen Einrichtung ist oderc)mit der Wahrnehmung von Aufgaben der Europäischen Union oder von Aufgaben einer auf der Grundlage des Rechts der Europäischen Union geschaffenen Einrichtung beauftragt ist; Mitglied der Europäischen Kommission, der Europäischen Zentralbank, des Rechnungshofs oder eines Gerichts der Europäischen Union ist, Beamter oder sonstiger Bediensteter der Europäischen Union oder einer auf der Grundlage des Rechts der Europäischen Union geschaffenen Einrichtung ist oder mit der Wahrnehmung von Aufgaben der Europäischen Union oder von Aufgaben einer auf der Grundlage des Rechts der Europäischen Union geschaffenen Einrichtung beauftragt ist;
+a) Verwandte und Verschwägerte gerader Linie, der Ehegatte, der Lebenspartner, der Verlobte, Geschwister, Ehegatten oder Lebenspartner der Geschwister, Geschwister der Ehegatten oder Lebenspartner, und zwar auch dann, wenn die Ehe oder die Lebenspartnerschaft, welche die Beziehung begründet hat, nicht mehr besteht oder wenn die Verwandtschaft oder Schwägerschaft erloschen ist,
 
-3. Richter: wer nach deutschem Recht Berufsrichter oder ehrenamtlicher Richter ist;
+b) Pflegeeltern und Pflegekinder;
 
-4. für den öffentlichen Dienst besonders Verpflichteter: wer, ohne Amtsträger zu sein,a)bei einer Behörde oder bei einer sonstigen Stelle, die Aufgaben der öffentlichen Verwaltung wahrnimmt, oderb)bei einem Verband oder sonstigen Zusammenschluß, Betrieb oder Unternehmen, die für eine Behörde oder für eine sonstige Stelle Aufgaben der öffentlichen Verwaltung ausführen, bei einer Behörde oder bei einer sonstigen Stelle, die Aufgaben der öffentlichen Verwaltung wahrnimmt, oder bei einem Verband oder sonstigen Zusammenschluß, Betrieb oder Unternehmen, die für eine Behörde oder für eine sonstige Stelle Aufgaben der öffentlichen Verwaltung ausführen, beschäftigt oder für sie tätig und auf die gewissenhafte Erfüllung seiner Obliegenheiten auf Grund eines Gesetzes förmlich verpflichtet ist;
+2. Amtsträger:
 
-5. rechtswidrige Tat: nur eine solche, die den Tatbestand eines Strafgesetzes verwirklicht;
+wer nach deutschem Recht
 
-6. Unternehmen einer Tat: deren Versuch und deren Vollendung;
+a) Beamter oder Richter ist,
 
-7. Behörde: auch ein Gericht;
+b) in einem sonstigen öffentlich-rechtlichen Amtsverhältnis steht oder
 
-8. Maßnahme: jede Maßregel der Besserung und Sicherung, die Einziehung und die Unbrauchbarmachung;
+c) sonst dazu bestellt ist, bei einer Behörde oder bei einer sonstigen Stelle oder in deren Auftrag Aufgaben der öffentlichen Verwaltung unbeschadet der zur Aufgabenerfüllung gewählten Organisationsform wahrzunehmen;
 
-9. Entgelt: jede in einem Vermögensvorteil bestehende Gegenleistung.
+2a. Europäischer Amtsträger:
+
+wer
+
+a) Mitglied der Europäischen Kommission, der Europäischen Zentralbank, des Rechnungshofs oder eines Gerichts der Europäischen Union ist,
+
+b) Beamter oder sonstiger Bediensteter der Europäischen Union oder einer auf der Grundlage des Rechts der Europäischen Union geschaffenen Einrichtung ist oder
+
+c) mit der Wahrnehmung von Aufgaben der Europäischen Union oder von Aufgaben einer auf der Grundlage des Rechts der Europäischen Union geschaffenen Einrichtung beauftragt ist;
+
+3. Richter:
+
+wer nach deutschem Recht Berufsrichter oder ehrenamtlicher Richter ist;
+
+4. für den öffentlichen Dienst besonders Verpflichteter:
+
+wer, ohne Amtsträger zu sein,
+
+a) bei einer Behörde oder bei einer sonstigen Stelle, die Aufgaben der öffentlichen Verwaltung wahrnimmt, oder
+
+b) bei einem Verband oder sonstigen Zusammenschluß, Betrieb oder Unternehmen, die für eine Behörde oder für eine sonstige Stelle Aufgaben der öffentlichen Verwaltung ausführen,
+
+beschäftigt oder für sie tätig und auf die gewissenhafte Erfüllung seiner Obliegenheiten auf Grund eines Gesetzes förmlich verpflichtet ist;
+
+5. rechtswidrige Tat:
+
+nur eine solche, die den Tatbestand eines Strafgesetzes verwirklicht;
+
+6. Unternehmen einer Tat:
+
+deren Versuch und deren Vollendung;
+
+7. Behörde:
+
+auch ein Gericht;
+
+8. Maßnahme:
+
+jede Maßregel der Besserung und Sicherung, die Einziehung und die Unbrauchbarmachung;
+
+9. Entgelt:
+
+jede in einem Vermögensvorteil bestehende Gegenleistung.
 
 (2) Vorsätzlich im Sinne dieses Gesetzes ist eine Tat auch dann, wenn sie einen gesetzlichen Tatbestand verwirklicht, der hinsichtlich der Handlung Vorsatz voraussetzt, hinsichtlich einer dadurch verursachten besonderen Folge jedoch Fahrlässigkeit ausreichen läßt.
 
@@ -184,11 +958,15 @@ Für Taten von Jugendlichen und Heranwachsenden gilt dieses Gesetz nur, soweit i
 
 3. als gesetzlicher Vertreter eines anderen,
 
+so ist ein Gesetz, nach dem besondere persönliche Eigenschaften, Verhältnisse oder Umstände (besondere persönliche Merkmale) die Strafbarkeit begründen, auch auf den Vertreter anzuwenden, wenn diese Merkmale zwar nicht bei ihm, aber bei dem Vertretenen vorliegen.
+
 (2) Ist jemand von dem Inhaber eines Betriebs oder einem sonst dazu Befugten
 
 1. beauftragt, den Betrieb ganz oder zum Teil zu leiten, oder
 
 2. ausdrücklich beauftragt, in eigener Verantwortung Aufgaben wahrzunehmen, die dem Inhaber des Betriebs obliegen,
+
+und handelt er auf Grund dieses Auftrags, so ist ein Gesetz, nach dem besondere persönliche Merkmale die Strafbarkeit begründen, auch auf den Beauftragten anzuwenden, wenn diese Merkmale zwar nicht bei ihm, aber bei dem Inhaber des Betriebs vorliegen. Dem Betrieb im Sinne des Satzes 1 steht das Unternehmen gleich. Handelt jemand auf Grund eines entsprechenden Auftrags für eine Stelle, die Aufgaben der öffentlichen Verwaltung wahrnimmt, so ist Satz 1 sinngemäß anzuwenden.
 
 (3) Die Absätze 1 und 2 sind auch dann anzuwenden, wenn die Rechtshandlung, welche die Vertretungsbefugnis oder das Auftragsverhältnis begründen sollte, unwirksam ist.
 
@@ -312,8 +1090,7 @@ Wer in einer gegenwärtigen, nicht anders abwendbaren Gefahr für Leben, Leib, F
 
 (2) Nimmt der Täter bei Begehung der Tat irrig Umstände an, welche ihn nach Absatz 1 entschuldigen würden, so wird er nur dann bestraft, wenn er den Irrtum vermeiden konnte. Die Strafe ist nach § 49 Abs. 1 zu mildern.
 
-## Fünfter Titel: Straflosigkeit parlamentarischer
-Äußerungen und Berichte
+## Fünfter Titel: Straflosigkeit parlamentarischer Äußerungen und Berichte
 
 ### § 36 — Parlamentarische Äußerungen
 
@@ -361,14 +1138,13 @@ An die Stelle einer uneinbringlichen Geldstrafe tritt Ersatzfreiheitsstrafe. Zwe
 
 (1) Wird jemand wegen einer Straftat zu einer Freiheitsstrafe oder einer Geldstrafe verurteilt, so kann ihm das Gericht für die Dauer von einem Monat bis zu sechs Monaten verbieten, im Straßenverkehr Kraftfahrzeuge jeder oder einer bestimmten Art zu führen. Auch wenn die Straftat nicht bei oder im Zusammenhang mit dem Führen eines Kraftfahrzeugs oder unter Verletzung der Pflichten eines Kraftfahrzeugführers begangen wurde, kommt die Anordnung eines Fahrverbots namentlich in Betracht, wenn sie zur Einwirkung auf den Täter oder zur Verteidigung der Rechtsordnung erforderlich erscheint oder hierdurch die Verhängung einer Freiheitsstrafe oder deren Vollstreckung vermieden werden kann. Ein Fahrverbot ist in der Regel anzuordnen, wenn in den Fällen einer Verurteilung nach § 315c Abs. 1 Nr. 1 Buchstabe a, Abs. 3 oder § 316 die Entziehung der Fahrerlaubnis nach § 69 unterbleibt.
 
-(2) Das Fahrverbot wird wirksam, wenn der Führerschein nach Rechtskraft des Urteils in amtliche Verwahrung gelangt, spätestens jedoch mit Ablauf von einem Monat seit Eintritt der Rechtskraft. Für seine Dauer werden von einer deutschen Behörde ausgestellte nationale und internationale Führerscheine amtlich verwahrt. Dies gilt auch, wenn der Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden ist, sofern der Inhaber seinen ordentlichen Wohnsitz im Inland hat. In anderen ausländischen Führerscheinen wird das Fahrverbot vermerkt.
+(2) Das Fahrverbot wird wirksam, wenn der Führerschein nach Rechtskraft des Urteils in amtliche Verwahrung gelangt oder das Fahrverbot im Inland im Führerschein vermerkt ist, spätestens jedoch einen Monat nach Eintritt der Rechtskraft. Für seine Dauer werden von einer deutschen Behörde ausgestellte nationale und internationale Führerscheine amtlich verwahrt. Dies gilt auch, wenn der Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden ist, sofern der Inhaber seinen ordentlichen Wohnsitz im Inland hat. In einem ausländischen Führerschein, der weder von einem Mitgliedstaat der Europäischen Union noch von einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde, wird das Fahrverbot vermerkt.
 
-(3) Ist ein Führerschein amtlich zu verwahren oder das Fahrverbot in einem ausländischen Führerschein zu vermerken, so wird die Verbotsfrist erst von dem Tage an gerechnet, an dem dies geschieht. In die Verbotsfrist wird die Zeit nicht eingerechnet, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist.
+(3) Ist ein Führerschein amtlich zu verwahren oder das Fahrverbot in einem ausländischen Führerschein nach Absatz 2 Satz 4 zu vermerken, so wird die Verbotsfrist erst von dem Tag an gerechnet, an dem dies geschieht. In den übrigen Fällen wird die Verbotsfrist ab dem Tag des Eintritts der Wirksamkeit des Fahrverbots gerechnet. In die Verbotsfrist wird die Zeit nicht eingerechnet, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist.
 
 (4) Werden gegen den Täter mehrere Fahrverbote rechtskräftig verhängt, so sind die Verbotsfristen nacheinander zu berechnen. Die Verbotsfrist auf Grund des früher wirksam gewordenen Fahrverbots läuft zuerst. Werden Fahrverbote gleichzeitig wirksam, so läuft die Verbotsfrist auf Grund des früher angeordneten Fahrverbots zuerst, bei gleichzeitiger Anordnung ist die frühere Tat maßgebend.
 
-### § 45 — Verlust der Amtsfähigkeit, der Wählbarkeit und des
-Stimmrechts
+### § 45 — Verlust der Amtsfähigkeit, der Wählbarkeit und des Stimmrechts
 
 (1) Wer wegen eines Verbrechens zu Freiheitsstrafe von mindestens einem Jahr verurteilt wird, verliert für die Dauer von fünf Jahren die Fähigkeit, öffentliche Ämter zu bekleiden und Rechte aus öffentlichen Wahlen zu erlangen.
 
@@ -406,6 +1182,18 @@ Stimmrechts
 
 (2) Bei der Zumessung wägt das Gericht die Umstände, die für und gegen den Täter sprechen, gegeneinander ab. Dabei kommen namentlich in Betracht:
 
+die Beweggründe und die Ziele des Täters, besonders auch rassistische, fremdenfeindliche, antisemitische, geschlechtsspezifische, gegen die sexuelle Orientierung gerichtete oder sonstige menschenverachtende,
+
+die Gesinnung, die aus der Tat spricht, und der bei der Tat aufgewendete Wille,
+
+das Maß der Pflichtwidrigkeit,
+
+die Art der Ausführung und die verschuldeten Auswirkungen der Tat,
+
+das Vorleben des Täters, seine persönlichen und wirtschaftlichen Verhältnisse sowie
+
+sein Verhalten nach der Tat, besonders sein Bemühen, den Schaden wiedergutzumachen, sowie das Bemühen des Täters, einen Ausgleich mit dem Verletzten zu erreichen.
+
 (3) Umstände, die schon Merkmale des gesetzlichen Tatbestandes sind, dürfen nicht berücksichtigt werden.
 
 ### § 46a — Täter-Opfer-Ausgleich, Schadenswiedergutmachung
@@ -416,6 +1204,8 @@ Hat der Täter
 
 2. in einem Fall, in welchem die Schadenswiedergutmachung von ihm erhebliche persönliche Leistungen oder persönlichen Verzicht erfordert hat, das Opfer ganz oder zum überwiegenden Teil entschädigt,
 
+so kann das Gericht die Strafe nach § 49 Abs. 1 mildern oder, wenn keine höhere Strafe als Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu dreihundertsechzig Tagessätzen verwirkt ist, von Strafe absehen.
+
 ### § 46b — Hilfe zur Aufklärung oder Verhinderung von schweren Straftaten
 
 (1) Wenn der Täter einer Straftat, die mit einer im Mindestmaß erhöhten Freiheitsstrafe oder mit lebenslanger Freiheitsstrafe bedroht ist,
@@ -423,6 +1213,8 @@ Hat der Täter
 1. durch freiwilliges Offenbaren seines Wissens wesentlich dazu beigetragen hat, dass eine Tat nach § 100a Abs. 2 der Strafprozessordnung, die mit seiner Tat im Zusammenhang steht, aufgedeckt werden konnte, oder
 
 2. freiwillig sein Wissen so rechtzeitig einer Dienststelle offenbart, dass eine Tat nach § 100a Abs. 2 der Strafprozessordnung, die mit seiner Tat im Zusammenhang steht und von deren Planung er weiß, noch verhindert werden kann,
+
+kann das Gericht die Strafe nach § 49 Abs. 1 mildern, wobei an die Stelle ausschließlich angedrohter lebenslanger Freiheitsstrafe eine Freiheitsstrafe nicht unter zehn Jahren tritt. Für die Einordnung als Straftat, die mit einer im Mindestmaß erhöhten Freiheitsstrafe bedroht ist, werden nur Schärfungen für besonders schwere Fälle und keine Milderungen berücksichtigt. War der Täter an der Tat beteiligt, muss sich sein Beitrag zur Aufklärung nach Satz 1 Nr. 1 über den eigenen Tatbeitrag hinaus erstrecken. Anstelle einer Milderung kann das Gericht von Strafe absehen, wenn die Straftat ausschließlich mit zeitiger Freiheitsstrafe bedroht ist und der Täter keine Freiheitsstrafe von mehr als drei Jahren verwirkt hat.
 
 (2) Bei der Entscheidung nach Absatz 1 hat das Gericht insbesondere zu berücksichtigen:
 
@@ -450,7 +1242,15 @@ Hat der Täter
 
 2. Bei zeitiger Freiheitsstrafe darf höchstens auf drei Viertel des angedrohten Höchstmaßes erkannt werden. Bei Geldstrafe gilt dasselbe für die Höchstzahl der Tagessätze.
 
-3. Das erhöhte Mindestmaß einer Freiheitsstrafe ermäßigt sich im Falle eines Mindestmaßes von zehn oder fünf Jahren auf zwei Jahre, im Falle eines Mindestmaßes von drei oder zwei Jahren auf sechs Monate, im Falle eines Mindestmaßes von einem Jahr auf drei Monate, im übrigen auf das gesetzliche Mindestmaß.
+3. Das erhöhte Mindestmaß einer Freiheitsstrafe ermäßigt sich
+
+im Falle eines Mindestmaßes von zehn oder fünf Jahren auf zwei Jahre,
+
+im Falle eines Mindestmaßes von drei oder zwei Jahren auf sechs Monate,
+
+im Falle eines Mindestmaßes von einem Jahr auf drei Monate,
+
+im übrigen auf das gesetzliche Mindestmaß.
 
 (2) Darf das Gericht nach einem Gesetz, das auf diese Vorschrift verweist, die Strafe nach seinem Ermessen mildern, so kann es bis zum gesetzlichen Mindestmaß der angedrohten Strafe herabgehen oder statt auf Freiheitsstrafe auf Geldstrafe erkennen.
 
@@ -470,8 +1270,7 @@ Ein Umstand, der allein oder mit anderen Umständen die Annahme eines minder sch
 
 (5) Für die Anrechnung der Dauer einer vorläufigen Entziehung der Fahrerlaubnis (§ 111a der Strafprozeßordnung) auf das Fahrverbot nach § 44 gilt Absatz 1 entsprechend. In diesem Sinne steht der vorläufigen Entziehung der Fahrerlaubnis die Verwahrung, Sicherstellung oder Beschlagnahme des Führerscheins (§ 94 der Strafprozeßordnung) gleich.
 
-## Dritter Titel: Strafbemessung bei mehreren
-Gesetzesverletzungen
+## Dritter Titel: Strafbemessung bei mehreren Gesetzesverletzungen
 
 ### § 52 — Tateinheit
 
@@ -537,6 +1336,8 @@ Gesetzesverletzungen
 
 4. einen Geldbetrag zugunsten der Staatskasse zu zahlen.
 
+Eine Auflage nach Satz 1 Nr. 2 bis 4 soll das Gericht nur erteilen, soweit die Erfüllung der Auflage einer Wiedergutmachung des Schadens nicht entgegensteht.
+
 (3) Erbietet sich der Verurteilte zu angemessenen Leistungen, die der Genugtuung für das begangene Unrecht dienen, so sieht das Gericht in der Regel von Auflagen vorläufig ab, wenn die Erfüllung des Anerbietens zu erwarten ist.
 
 ### § 56c — Weisungen
@@ -562,6 +1363,8 @@ Gesetzesverletzungen
 1. sich einer Heilbehandlung, die mit einem körperlichen Eingriff verbunden ist, oder einer Entziehungskur zu unterziehen oder
 
 2. in einem geeigneten Heim oder einer geeigneten Anstalt Aufenthalt zu nehmen,
+
+darf nur mit Einwilligung des Verurteilten erteilt werden.
 
 (4) Macht der Verurteilte entsprechende Zusagen für seine künftige Lebensführung, so sieht das Gericht in der Regel von Weisungen vorläufig ab, wenn die Einhaltung der Zusagen zu erwarten ist.
 
@@ -591,11 +1394,15 @@ Das Gericht kann Entscheidungen nach den §§ 56b bis 56d auch nachträglich tre
 
 3. gegen Auflagen gröblich oder beharrlich verstößt.
 
+Satz 1 Nr. 1 gilt entsprechend, wenn die Tat in der Zeit zwischen der Entscheidung über die Strafaussetzung und deren Rechtskraft oder bei nachträglicher Gesamtstrafenbildung in der Zeit zwischen der Entscheidung über die Strafaussetzung in einem einbezogenen Urteil und der Rechtskraft der Entscheidung über die Gesamtstrafe begangen worden ist.
+
 (2) Das Gericht sieht jedoch von dem Widerruf ab, wenn es ausreicht,
 
 1. weitere Auflagen oder Weisungen zu erteilen, insbesondere die verurteilte Person einer Bewährungshelferin oder einem Bewährungshelfer zu unterstellen, oder
 
 2. die Bewährungs- oder Unterstellungszeit zu verlängern.
+
+In den Fällen der Nummer 2 darf die Bewährungszeit nicht um mehr als die Hälfte der zunächst bestimmten Bewährungszeit verlängert werden.
 
 (3) Leistungen, die die verurteilte Person zur Erfüllung von Auflagen, Anerbieten, Weisungen oder Zusagen erbracht hat, werden nicht erstattet. Das Gericht kann jedoch, wenn es die Strafaussetzung widerruft, Leistungen, die die verurteilte Person zur Erfüllung von Auflagen nach § 56b Abs. 2 Satz 1 Nr. 2 bis 4 oder entsprechenden Anerbieten nach § 56b Abs. 3 erbracht hat, auf die Strafe anrechnen.
 
@@ -615,11 +1422,15 @@ Das Gericht kann Entscheidungen nach den §§ 56b bis 56d auch nachträglich tre
 
 3. die verurteilte Person einwilligt.
 
+Bei der Entscheidung sind insbesondere die Persönlichkeit der verurteilten Person, ihr Vorleben, die Umstände ihrer Tat, das Gewicht des bei einem Rückfall bedrohten Rechtsguts, das Verhalten der verurteilten Person im Vollzug, ihre Lebensverhältnisse und die Wirkungen zu berücksichtigen, die von der Aussetzung für sie zu erwarten sind.
+
 (2) Schon nach Verbüßung der Hälfte einer zeitigen Freiheitsstrafe, mindestens jedoch von sechs Monaten, kann das Gericht die Vollstreckung des Restes zur Bewährung aussetzen, wenn
 
 1. die verurteilte Person erstmals eine Freiheitsstrafe verbüßt und diese zwei Jahre nicht übersteigt oder
 
 2. die Gesamtwürdigung von Tat, Persönlichkeit der verurteilten Person und ihrer Entwicklung während des Strafvollzugs ergibt, daß besondere Umstände vorliegen,
+
+und die übrigen Voraussetzungen des Absatzes 1 erfüllt sind.
 
 (3) Die §§ 56a bis 56e gelten entsprechend; die Bewährungszeit darf, auch wenn sie nachträglich verkürzt wird, die Dauer des Strafrestes nicht unterschreiten. Hat die verurteilte Person mindestens ein Jahr ihrer Strafe verbüßt, bevor deren Rest zur Bewährung ausgesetzt wird, unterstellt sie das Gericht in der Regel für die Dauer oder einen Teil der Bewährungszeit der Aufsicht und Leitung einer Bewährungshelferin oder eines Bewährungshelfers.
 
@@ -641,14 +1452,15 @@ Das Gericht kann Entscheidungen nach den §§ 56b bis 56d auch nachträglich tre
 
 3. die Voraussetzungen des § 57 Abs. 1 Satz 1 Nr. 2 und 3 vorliegen.
 
+§ 57 Abs. 1 Satz 2 und Abs. 6 gilt entsprechend.
+
 (2) Als verbüßte Strafe im Sinne des Absatzes 1 Satz 1 Nr. 1 gilt jede Freiheitsentziehung, die der Verurteilte aus Anlaß der Tat erlitten hat.
 
 (3) Die Dauer der Bewährungszeit beträgt fünf Jahre. § 56a Abs. 2 Satz 1 und die §§ 56b bis 56g, 57 Abs. 3 Satz 2 und Abs. 5 Satz 2 gelten entsprechend.
 
 (4) Das Gericht kann Fristen von höchstens zwei Jahren festsetzen, vor deren Ablauf ein Antrag des Verurteilten, den Strafrest zur Bewährung auszusetzen, unzulässig ist.
 
-### § 57b — Aussetzung des Strafrestes bei lebenslanger Freiheitsstrafe
-als Gesamtstrafe
+### § 57b — Aussetzung des Strafrestes bei lebenslanger Freiheitsstrafe als Gesamtstrafe
 
 Ist auf lebenslange Freiheitsstrafe als Gesamtstrafe erkannt, so werden bei der Feststellung der besonderen Schwere der Schuld (§ 57a Abs. 1 Satz 1 Nr. 2) die einzelnen Straftaten zusammenfassend gewürdigt.
 
@@ -658,8 +1470,7 @@ Ist auf lebenslange Freiheitsstrafe als Gesamtstrafe erkannt, so werden bei der 
 
 (2) Ist in den Fällen des § 55 Abs. 1 die Vollstreckung der in der früheren Entscheidung verhängten Freiheitsstrafe ganz oder für den Strafrest zur Bewährung ausgesetzt und wird auch die Gesamtstrafe zur Bewährung ausgesetzt, so verkürzt sich das Mindestmaß der neuen Bewährungszeit um die bereits abgelaufene Bewährungszeit, jedoch nicht auf weniger als ein Jahr. Wird die Gesamtstrafe nicht zur Bewährung ausgesetzt, so gilt § 56f Abs. 3 entsprechend.
 
-## Fünfter Titel: Verwarnung mit Strafvorbehalt
-
+## Fünfter Titel: Verwarnung mit Strafvorbehalt Absehen von Strafe
 
 ### § 59 — Voraussetzungen der Verwarnung mit Strafvorbehalt
 
@@ -670,6 +1481,8 @@ Ist auf lebenslange Freiheitsstrafe als Gesamtstrafe erkannt, so werden bei der 
 2. nach der Gesamtwürdigung von Tat und Persönlichkeit des Täters besondere Umstände vorliegen, die eine Verhängung von Strafe entbehrlich machen, und
 
 3. die Verteidigung der Rechtsordnung die Verurteilung zu Strafe nicht gebietet.
+
+§ 56 Abs. 1 Satz 2 gilt entsprechend.
 
 (2) Neben der Verwarnung kann auf Einziehung oder Unbrauchbarmachung erkannt werden. Neben Maßregeln der Besserung und Sicherung ist die Verwarnung mit Strafvorbehalt nicht zulässig.
 
@@ -693,6 +1506,8 @@ Ist auf lebenslange Freiheitsstrafe als Gesamtstrafe erkannt, so werden bei der 
 
 7. an einem Verkehrsunterricht teilzunehmen.
 
+Das Gericht kann dem Verwarnten weitere Weisungen erteilen, wenn er dieser Hilfe bedarf, um keine Straftaten mehr zu begehen. An die Lebensführung des Verwarnten dürfen bei Auflagen und Weisungen keine unzumutbaren Anforderungen gestellt werden; auch dürfen die Auflagen und Weisungen nach Satz 1 Nummer 3 bis 7 und Satz 2 zur Bedeutung der vom Täter begangenen Tat nicht außer Verhältnis stehen. § 56c Abs. 3 und 4 und § 56e gelten entsprechend.
+
 ### § 59b — Verurteilung zu der vorbehaltenen Strafe
 
 (1) Für die Verurteilung zu der vorbehaltenen Strafe gilt § 56f entsprechend.
@@ -709,8 +1524,7 @@ Ist auf lebenslange Freiheitsstrafe als Gesamtstrafe erkannt, so werden bei der 
 
 Das Gericht sieht von Strafe ab, wenn die Folgen der Tat, die den Täter getroffen haben, so schwer sind, daß die Verhängung einer Strafe offensichtlich verfehlt wäre. Dies gilt nicht, wenn der Täter für die Tat eine Freiheitsstrafe von mehr als einem Jahr verwirkt hat.
 
-## Sechster Titel: Maßregeln der Besserung und
-Sicherung
+## Sechster Titel: Maßregeln der Besserung und Sicherung
 
 ### § 61 — Übersicht
 
@@ -748,13 +1562,21 @@ Hat eine Person den Hang, alkoholische Getränke oder andere berauschende Mittel
 
 (1) Das Gericht ordnet neben der Strafe die Sicherungsverwahrung an, wenn
 
-1. jemand zu Freiheitsstrafe von mindestens zwei Jahren wegen einer vorsätzlichen Straftat verurteilt wird, die a)sich gegen das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder die sexuelle Selbstbestimmung richtet,b)unter den Ersten, Siebenten, Zwanzigsten oder Achtundzwanzigsten Abschnitt des Besonderen Teils oder unter das Völkerstrafgesetzbuch oder das Betäubungsmittelgesetz fällt und im Höchstmaß mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist oderc)den Tatbestand des § 145a erfüllt, soweit die Führungsaufsicht auf Grund einer Straftat der in den Buchstaben a oder b genannten Art eingetreten ist, oder den Tatbestand des § 323a, soweit die im Rausch begangene rechtswidrige Tat eine solche der in den Buchstaben a oder b genannten Art ist, sich gegen das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder die sexuelle Selbstbestimmung richtet, unter den Ersten, Siebenten, Zwanzigsten oder Achtundzwanzigsten Abschnitt des Besonderen Teils oder unter das Völkerstrafgesetzbuch oder das Betäubungsmittelgesetz fällt und im Höchstmaß mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist oder den Tatbestand des § 145a erfüllt, soweit die Führungsaufsicht auf Grund einer Straftat der in den Buchstaben a oder b genannten Art eingetreten ist, oder den Tatbestand des § 323a, soweit die im Rausch begangene rechtswidrige Tat eine solche der in den Buchstaben a oder b genannten Art ist,
+1. jemand zu Freiheitsstrafe von mindestens zwei Jahren wegen einer vorsätzlichen Straftat verurteilt wird, die
+
+a) sich gegen das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder die sexuelle Selbstbestimmung richtet,
+
+b) unter den Ersten, Siebenten, Zwanzigsten oder Achtundzwanzigsten Abschnitt des Besonderen Teils oder unter das Völkerstrafgesetzbuch oder das Betäubungsmittelgesetz fällt und im Höchstmaß mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist oder
+
+c) den Tatbestand des § 145a erfüllt, soweit die Führungsaufsicht auf Grund einer Straftat der in den Buchstaben a oder b genannten Art eingetreten ist, oder den Tatbestand des § 323a, soweit die im Rausch begangene rechtswidrige Tat eine solche der in den Buchstaben a oder b genannten Art ist,
 
 2. der Täter wegen Straftaten der in Nummer 1 genannten Art, die er vor der neuen Tat begangen hat, schon zweimal jeweils zu einer Freiheitsstrafe von mindestens einem Jahr verurteilt worden ist,
 
 3. er wegen einer oder mehrerer dieser Taten vor der neuen Tat für die Zeit von mindestens zwei Jahren Freiheitsstrafe verbüßt oder sich im Vollzug einer freiheitsentziehenden Maßregel der Besserung und Sicherung befunden hat und
 
 4. die Gesamtwürdigung des Täters und seiner Taten ergibt, dass er infolge eines Hanges zu erheblichen Straftaten, namentlich zu solchen, durch welche die Opfer seelisch oder körperlich schwer geschädigt werden, zum Zeitpunkt der Verurteilung für die Allgemeinheit gefährlich ist.
+
+Für die Einordnung als Straftat im Sinne von Satz 1 Nummer 1 Buchstabe b gilt § 12 Absatz 3 entsprechend, für die Beendigung der in Satz 1 Nummer 1 Buchstabe c genannten Führungsaufsicht § 68b Absatz 1 Satz 4.
 
 (2) Hat jemand drei Straftaten der in Absatz 1 Satz 1 Nummer 1 genannten Art begangen, durch die er jeweils Freiheitsstrafe von mindestens einem Jahr verwirkt hat, und wird er wegen einer oder mehrerer dieser Taten zu Freiheitsstrafe von mindestens drei Jahren verurteilt, so kann das Gericht unter der in Absatz 1 Satz 1 Nummer 4 bezeichneten Voraussetzung neben der Strafe die Sicherungsverwahrung auch ohne frühere Verurteilung oder Freiheitsentziehung (Absatz 1 Satz 1 Nummer 2 und 3) anordnen.
 
@@ -794,17 +1616,31 @@ Ist die Unterbringung in einem psychiatrischen Krankenhaus nach § 67d Abs. 6 f�
 
 2. die Gesamtwürdigung des Betroffenen, seiner Taten und ergänzend seiner Entwicklung bis zum Zeitpunkt der Entscheidung ergibt, dass er mit hoher Wahrscheinlichkeit erhebliche Straftaten begehen wird, durch welche die Opfer seelisch oder körperlich schwer geschädigt werden.
 
+Dies gilt auch, wenn im Anschluss an die Unterbringung nach § 63 noch eine daneben angeordnete Freiheitsstrafe ganz oder teilweise zu vollstrecken ist.
+
 > § 66b: Eingef. durch Art. 1 Nr. 2 G v. 23.7.2004 I 1838 mWv 29.7.2004; früherer Abs. 1 u. 2 aufgeh., früherer Abs. 3 jetzt einziger Text gem. Art. 1 Nr. 4 Buchst. a u. Buchst. b DBuchst. aa G v. 22.12.2010 I 2300 mWv 1.1.2011; nach Maßgabe der Entscheidungsformel mit GG (100-1) unvereinbar gem. BVerfGE v. 4.5.2011 I 1003 (2 BvR 2365/09 u. a.). Zur Umsetzung der Anforderungen des BVerfG vgl. G v. 5.12.2012 I 2425 mWv 1.6.2013
 
 ### § 66c — Ausgestaltung der Unterbringung in der Sicherungsverwahrung und des vorhergehenden Strafvollzugs
 
 (1) Die Unterbringung in der Sicherungsverwahrung erfolgt in Einrichtungen, die
 
-1. dem Untergebrachten auf der Grundlage einer umfassenden Behandlungsuntersuchung und eines regelmäßig fortzuschreibenden Vollzugsplans eine Betreuung anbieten, a)die individuell und intensiv sowie geeignet ist, seine Mitwirkungsbereitschaft zu wecken und zu fördern, insbesondere eine psychiatrische, psycho- oder sozialtherapeutische Behandlung, die auf den Untergebrachten zugeschnitten ist, soweit standardisierte Angebote nicht Erfolg versprechend sind, undb)die zum Ziel hat, seine Gefährlichkeit für die Allgemeinheit so zu mindern, dass die Vollstreckung der Maßregel möglichst bald zur Bewährung ausgesetzt oder sie für erledigt erklärt werden kann, die individuell und intensiv sowie geeignet ist, seine Mitwirkungsbereitschaft zu wecken und zu fördern, insbesondere eine psychiatrische, psycho- oder sozialtherapeutische Behandlung, die auf den Untergebrachten zugeschnitten ist, soweit standardisierte Angebote nicht Erfolg versprechend sind, und die zum Ziel hat, seine Gefährlichkeit für die Allgemeinheit so zu mindern, dass die Vollstreckung der Maßregel möglichst bald zur Bewährung ausgesetzt oder sie für erledigt erklärt werden kann,
+1. dem Untergebrachten auf der Grundlage einer umfassenden Behandlungsuntersuchung und eines regelmäßig fortzuschreibenden Vollzugsplans eine Betreuung anbieten,
 
-2. eine Unterbringung gewährleisten, a)die den Untergebrachten so wenig wie möglich belastet, den Erfordernissen der Betreuung im Sinne von Nummer 1 entspricht und, soweit Sicherheitsbelange nicht entgegenstehen, den allgemeinen Lebensverhältnissen angepasst ist, undb)die vom Strafvollzug getrennt in besonderen Gebäuden oder Abteilungen erfolgt, sofern nicht die Behandlung im Sinne von Nummer 1 ausnahmsweise etwas anderes erfordert, und die den Untergebrachten so wenig wie möglich belastet, den Erfordernissen der Betreuung im Sinne von Nummer 1 entspricht und, soweit Sicherheitsbelange nicht entgegenstehen, den allgemeinen Lebensverhältnissen angepasst ist, und die vom Strafvollzug getrennt in besonderen Gebäuden oder Abteilungen erfolgt, sofern nicht die Behandlung im Sinne von Nummer 1 ausnahmsweise etwas anderes erfordert, und
+a) die individuell und intensiv sowie geeignet ist, seine Mitwirkungsbereitschaft zu wecken und zu fördern, insbesondere eine psychiatrische, psycho- oder sozialtherapeutische Behandlung, die auf den Untergebrachten zugeschnitten ist, soweit standardisierte Angebote nicht Erfolg versprechend sind, und
 
-3. zur Erreichung des in Nummer 1 Buchstabe b genannten Ziels a)vollzugsöffnende Maßnahmen gewähren und Entlassungsvorbereitungen treffen, soweit nicht zwingende Gründe entgegenstehen, insbesondere konkrete Anhaltspunkte die Gefahr begründen, der Untergebrachte werde sich dem Vollzug der Sicherungsverwahrung entziehen oder die Maßnahmen zur Begehung erheblicher Straftaten missbrauchen, sowieb)in enger Zusammenarbeit mit staatlichen oder freien Trägern eine nachsorgende Betreuung in Freiheit ermöglichen. vollzugsöffnende Maßnahmen gewähren und Entlassungsvorbereitungen treffen, soweit nicht zwingende Gründe entgegenstehen, insbesondere konkrete Anhaltspunkte die Gefahr begründen, der Untergebrachte werde sich dem Vollzug der Sicherungsverwahrung entziehen oder die Maßnahmen zur Begehung erheblicher Straftaten missbrauchen, sowie in enger Zusammenarbeit mit staatlichen oder freien Trägern eine nachsorgende Betreuung in Freiheit ermöglichen.
+b) die zum Ziel hat, seine Gefährlichkeit für die Allgemeinheit so zu mindern, dass die Vollstreckung der Maßregel möglichst bald zur Bewährung ausgesetzt oder sie für erledigt erklärt werden kann,
+
+2. eine Unterbringung gewährleisten,
+
+a) die den Untergebrachten so wenig wie möglich belastet, den Erfordernissen der Betreuung im Sinne von Nummer 1 entspricht und, soweit Sicherheitsbelange nicht entgegenstehen, den allgemeinen Lebensverhältnissen angepasst ist, und
+
+b) die vom Strafvollzug getrennt in besonderen Gebäuden oder Abteilungen erfolgt, sofern nicht die Behandlung im Sinne von Nummer 1 ausnahmsweise etwas anderes erfordert, und
+
+3. zur Erreichung des in Nummer 1 Buchstabe b genannten Ziels
+
+a) vollzugsöffnende Maßnahmen gewähren und Entlassungsvorbereitungen treffen, soweit nicht zwingende Gründe entgegenstehen, insbesondere konkrete Anhaltspunkte die Gefahr begründen, der Untergebrachte werde sich dem Vollzug der Sicherungsverwahrung entziehen oder die Maßnahmen zur Begehung erheblicher Straftaten missbrauchen, sowie
+
+b) in enger Zusammenarbeit mit staatlichen oder freien Trägern eine nachsorgende Betreuung in Freiheit ermöglichen.
 
 (2) Hat das Gericht die Unterbringung in der Sicherungsverwahrung im Urteil (§ 66), nach Vorbehalt (§ 66a Absatz 3) oder nachträglich (§ 66b) angeordnet oder sich eine solche Anordnung im Urteil vorbehalten (§ 66a Absatz 1 und 2), ist dem Täter schon im Strafvollzug eine Betreuung im Sinne von Absatz 1 Nummer 1, insbesondere eine sozialtherapeutische Behandlung, anzubieten mit dem Ziel, die Vollstreckung der Unterbringung (§ 67c Absatz 1 Satz 1 Nummer 1) oder deren Anordnung (§ 66a Absatz 3) möglichst entbehrlich zu machen.
 
@@ -848,6 +1684,8 @@ Ist die Unterbringung in einem psychiatrischen Krankenhaus nach § 67d Abs. 6 f�
 
 2. die Unterbringung in der Sicherungsverwahrung unverhältnismäßig wäre, weil dem Täter bei einer Gesamtbetrachtung des Vollzugsverlaufs ausreichende Betreuung im Sinne des § 66c Absatz 2 in Verbindung mit § 66c Absatz 1 Nummer 1 nicht angeboten worden ist,
 
+setzt das Gericht die Vollstreckung der Unterbringung zur Bewährung aus; mit der Aussetzung tritt Führungsaufsicht ein. Der Prüfung nach Satz 1 Nummer 1 bedarf es nicht, wenn die Unterbringung in der Sicherungsverwahrung im ersten Rechtszug weniger als ein Jahr vor dem Ende des Vollzugs der Strafe angeordnet worden ist.
+
 (2) Hat der Vollzug der Unterbringung drei Jahre nach Rechtskraft ihrer Anordnung noch nicht begonnen und liegt ein Fall des Absatzes 1 oder des § 67b nicht vor, so darf die Unterbringung nur noch vollzogen werden, wenn das Gericht es anordnet. In die Frist wird die Zeit nicht eingerechnet, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist. Das Gericht ordnet den Vollzug an, wenn der Zweck der Maßregel die Unterbringung noch erfordert. Ist der Zweck der Maßregel nicht erreicht, rechtfertigen aber besondere Umstände die Erwartung, daß er auch durch die Aussetzung erreicht werden kann, so setzt das Gericht die Vollstreckung der Unterbringung zur Bewährung aus; mit der Aussetzung tritt Führungsaufsicht ein. Ist der Zweck der Maßregel erreicht, so erklärt das Gericht sie für erledigt.
 
 ### § 67d — Dauer der Unterbringung
@@ -870,6 +1708,8 @@ Ist die Unterbringung in einem psychiatrischen Krankenhaus nach § 67d Abs. 6 f�
 
 (1) Das Gericht kann jederzeit prüfen, ob die weitere Vollstreckung der Unterbringung zur Bewährung auszusetzen oder für erledigt zu erklären ist. Es muß dies vor Ablauf bestimmter Fristen prüfen.
 
+(2) Die Fristen betragen bei der Unterbringung in einer Entziehungsanstalt sechs Monate, in einem psychiatrischen Krankenhaus ein Jahr, in der Sicherungsverwahrung ein Jahr, nach dem Vollzug von zehn Jahren der Unterbringung neun Monate.
+
 (3) Das Gericht kann die Fristen kürzen. Es kann im Rahmen der gesetzlichen Prüfungsfristen auch Fristen festsetzen, vor deren Ablauf ein Antrag auf Prüfung unzulässig ist.
 
 (4) Die Fristen laufen vom Beginn der Unterbringung an. Lehnt das Gericht die Aussetzung oder Erledigungserklärung ab, so beginnen die Fristen mit der Entscheidung von neuem.
@@ -887,6 +1727,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 2. gegen Weisungen nach § 68b gröblich oder beharrlich verstößt oder
 
 3. sich der Aufsicht und Leitung der Bewährungshelferin oder des Bewährungshelfers oder der Aufsichtsstelle beharrlich entzieht
+
+und sich daraus ergibt, dass der Zweck der Maßregel ihre Unterbringung erfordert. Satz 1 Nr. 1 gilt entsprechend, wenn der Widerrufsgrund zwischen der Entscheidung über die Aussetzung und dem Beginn der Führungsaufsicht (§ 68c Abs. 4) entstanden ist.
 
 (2) Das Gericht widerruft die Aussetzung einer Unterbringung nach den §§ 63 und 64 auch dann, wenn sich während der Dauer der Führungsaufsicht ergibt, dass von der verurteilten Person infolge ihres Zustands rechtswidrige Taten zu erwarten sind und deshalb der Zweck der Maßregel ihre Unterbringung erfordert.
 
@@ -934,6 +1776,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 3. dies zur Abwehr einer erheblichen gegenwärtigen Gefahr für das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder die sexuelle Selbstbestimmung Dritter erforderlich ist.
 
+In den Fällen der Sätze 1 und 2 Nr. 2 und 3 dürfen Tatsachen im Sinne von § 203 Abs. 1, die von Mitarbeiterinnen und Mitarbeitern der forensischen Ambulanz offenbart wurden, nur zu den dort genannten Zwecken verwendet werden.
+
 ### § 68b — Weisungen
 
 (1) Das Gericht kann die verurteilte Person für die Dauer der Führungsaufsicht oder für eine kürzere Zeit anweisen,
@@ -962,6 +1806,18 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 12. die für eine elektronische Überwachung ihres Aufenthaltsortes erforderlichen technischen Mittel ständig in betriebsbereitem Zustand bei sich zu führen und deren Funktionsfähigkeit nicht zu beeinträchtigen.
 
+Das Gericht hat in seiner Weisung das verbotene oder verlangte Verhalten genau zu bestimmen. Eine Weisung nach Satz 1 Nummer 12 ist, unbeschadet des Satzes 5, nur zulässig, wenn
+
+1. die Führungsaufsicht auf Grund der vollständigen Vollstreckung einer Freiheitsstrafe oder Gesamtfreiheitsstrafe von mindestens drei Jahren oder auf Grund einer erledigten Maßregel eingetreten ist,
+
+2. die Freiheitsstrafe oder Gesamtfreiheitsstrafe oder die Unterbringung wegen einer oder mehrerer Straftaten der in § 66 Absatz 3 Satz 1 genannten Art verhängt oder angeordnet wurde,
+
+3. die Gefahr besteht, dass die verurteilte Person weitere Straftaten der in § 66 Absatz 3 Satz 1 genannten Art begehen wird, und
+
+4. die Weisung erforderlich erscheint, um die verurteilte Person durch die Möglichkeit der Datenverwendung nach § 463a Absatz 4 Satz 2 der Strafprozessordnung, insbesondere durch die Überwachung der Erfüllung einer nach Satz 1 Nummer 1 oder 2 auferlegten Weisung, von der Begehung weiterer Straftaten der in § 66 Absatz 3 Satz 1 genannten Art abzuhalten.
+
+Die Voraussetzungen von Satz 3 Nummer 1 in Verbindung mit Nummer 2 liegen unabhängig davon vor, ob die dort genannte Führungsaufsicht nach § 68e Absatz 1 Satz 1 beendet ist. Abweichend von Satz 3 Nummer 1 genügt eine Freiheits- oder Gesamtfreiheitsstrafe von zwei Jahren, wenn diese wegen einer oder mehrerer Straftaten verhängt worden ist, die unter den Ersten oder Siebenten Abschnitt des Besonderen Teils fallen; zu den in Satz 3 Nummer 2 bis 4 genannten Straftaten gehört auch eine Straftat nach § 129a Absatz 5 Satz 2, auch in Verbindung mit § 129b Absatz 1.
+
 (2) Das Gericht kann der verurteilten Person für die Dauer der Führungsaufsicht oder für eine kürzere Zeit weitere Weisungen erteilen, insbesondere solche, die sich auf Ausbildung, Arbeit, Freizeit, die Ordnung der wirtschaftlichen Verhältnisse oder die Erfüllung von Unterhaltspflichten beziehen. Das Gericht kann die verurteilte Person insbesondere anweisen, sich psychiatrisch, psycho- oder sozialtherapeutisch betreuen und behandeln zu lassen (Therapieweisung). Die Betreuung und Behandlung kann durch eine forensische Ambulanz erfolgen. § 56c Abs. 3 gilt entsprechend, auch für die Weisung, sich Alkohol- oder Suchtmittelkontrollen zu unterziehen, die mit körperlichen Eingriffen verbunden sind.
 
 (3) Bei den Weisungen dürfen an die Lebensführung der verurteilten Person keine unzumutbaren Anforderungen gestellt werden.
@@ -969,6 +1825,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 (4) Wenn mit Eintritt der Führungsaufsicht eine bereits bestehende Führungsaufsicht nach § 68e Abs. 1 Satz 1 Nr. 3 endet, muss das Gericht auch die Weisungen in seine Entscheidung einbeziehen, die im Rahmen der früheren Führungsaufsicht erteilt worden sind.
 
 (5) Soweit die Betreuung der verurteilten Person in den Fällen des Absatzes 1 Nr. 11 oder ihre Behandlung in den Fällen des Absatzes 2 nicht durch eine forensische Ambulanz erfolgt, gilt § 68a Abs. 8 entsprechend.
+
+> § 68b Abs. 1 Satz 1 Nr. 12: Eingef. durch Art. 1 Nr. 6 Buchst. a DBuchst. cc G v. 22.12.2010 I 2300 mWv 1.1.2011; verfassungsgemäß iVm § 463a Abs. 4 StPO nach Maßgabe der Entscheidungsformel gem. BVerfGE v. 1.12.2020 -2 BvR 916/11 u.a.- § 68b Abs. 1 Satz 3: Eingef. durch Art. 1 Nr. 6 Buchst. b G v. 22.12.2010 I 2300 mWv 1.1.2011; verfassungsgemäß iVm § 463a Abs. 4 StPO nach Maßgabe der Entscheidungsformel gem. BVerfGE v. 1.12.2020 -2 BvR 916/11 u.a.-
 
 ### § 68c — Dauer der Führungsaufsicht
 
@@ -980,11 +1838,19 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 2. einer Weisung, sich einer Heilbehandlung oder einer Entziehungskur zu unterziehen, oder einer Therapieweisung nicht nachkommt
 
+und eine Gefährdung der Allgemeinheit durch die Begehung weiterer erheblicher Straftaten zu befürchten ist. Erklärt die verurteilte Person in den Fällen des Satzes 1 Nr. 1 nachträglich ihre Einwilligung, setzt das Gericht die weitere Dauer der Führungsaufsicht fest. Im Übrigen gilt § 68e Abs. 3.
+
 (3) Das Gericht kann die Führungsaufsicht über die Höchstdauer nach Absatz 1 Satz 1 hinaus unbefristet verlängern, wenn
 
 1. in Fällen der Aussetzung der Unterbringung in einem psychiatrischen Krankenhaus nach § 67d Abs. 2 aufgrund bestimmter Tatsachen Gründe für die Annahme bestehen, dass die verurteilte Person andernfalls alsbald in einen Zustand nach § 20 oder § 21 geraten wird, infolge dessen eine Gefährdung der Allgemeinheit durch die Begehung weiterer erheblicher rechtswidriger Taten zu befürchten ist, oder
 
-2. sich aus dem Verstoß gegen Weisungen nach § 68b Absatz 1 oder 2 oder auf Grund anderer bestimmter Tatsachen konkrete Anhaltspunkte dafür ergeben, dass eine Gefährdung der Allgemeinheit durch die Begehung weiterer erheblicher Straftaten zu befürchten ist, und a)gegen die verurteilte Person wegen Straftaten der in § 181b genannten Art eine Freiheitsstrafe oder Gesamtfreiheitsstrafe von mehr als zwei Jahren verhängt oder die Unterbringung in einem psychiatrischen Krankenhaus oder in einer Entziehungsanstalt angeordnet wurde oderb)die Führungsaufsicht unter den Voraussetzungen des § 68b Absatz 1 Satz 3 Nummer 1 eingetreten ist und die Freiheitsstrafe oder Gesamtfreiheitsstrafe oder die Unterbringung wegen eines oder mehrerer Verbrechen gegen das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder nach den §§ 250, 251, auch in Verbindung mit § 252 oder § 255, verhängt oder angeordnet wurde. gegen die verurteilte Person wegen Straftaten der in § 181b genannten Art eine Freiheitsstrafe oder Gesamtfreiheitsstrafe von mehr als zwei Jahren verhängt oder die Unterbringung in einem psychiatrischen Krankenhaus oder in einer Entziehungsanstalt angeordnet wurde oder die Führungsaufsicht unter den Voraussetzungen des § 68b Absatz 1 Satz 3 Nummer 1 eingetreten ist und die Freiheitsstrafe oder Gesamtfreiheitsstrafe oder die Unterbringung wegen eines oder mehrerer Verbrechen gegen das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder nach den §§ 250, 251, auch in Verbindung mit § 252 oder § 255, verhängt oder angeordnet wurde.
+2. sich aus dem Verstoß gegen Weisungen nach § 68b Absatz 1 oder 2 oder auf Grund anderer bestimmter Tatsachen konkrete Anhaltspunkte dafür ergeben, dass eine Gefährdung der Allgemeinheit durch die Begehung weiterer erheblicher Straftaten zu befürchten ist, und
+
+a) gegen die verurteilte Person wegen Straftaten der in § 181b genannten Art eine Freiheitsstrafe oder Gesamtfreiheitsstrafe von mehr als zwei Jahren verhängt oder die Unterbringung in einem psychiatrischen Krankenhaus oder in einer Entziehungsanstalt angeordnet wurde oder
+
+b) die Führungsaufsicht unter den Voraussetzungen des § 68b Absatz 1 Satz 3 Nummer 1 eingetreten ist und die Freiheitsstrafe oder Gesamtfreiheitsstrafe oder die Unterbringung wegen eines oder mehrerer Verbrechen gegen das Leben, die körperliche Unversehrtheit, die persönliche Freiheit oder nach den §§ 250, 251, auch in Verbindung mit § 252 oder § 255, verhängt oder angeordnet wurde.
+
+Für die Beendigung der Führungsaufsicht gilt § 68b Absatz 1 Satz 4 entsprechend.
 
 (4) In den Fällen des § 68 Abs. 1 beginnt die Führungsaufsicht mit der Rechtskraft ihrer Anordnung, in den Fällen des § 67b Abs. 2, des § 67c Absatz 1 Satz 1 und Abs. 2 Satz 4 und des § 67d Absatz 2 Satz 3 mit der Rechtskraft der Aussetzungsentscheidung oder zu einem gerichtlich angeordneten späteren Zeitpunkt. In ihre Dauer wird die Zeit nicht eingerechnet, in welcher die verurteilte Person flüchtig ist, sich verborgen hält oder auf behördliche Anordnung in einer Anstalt verwahrt wird.
 
@@ -1004,6 +1870,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 3. mit Eintritt einer neuen Führungsaufsicht.
 
+In den übrigen Fällen ruht die Führungsaufsicht während der Dauer des Vollzugs einer Freiheitsstrafe oder einer freiheitsentziehenden Maßregel. Das Gericht ordnet das Entfallen einer nach Aussetzung einer freiheitsentziehenden Maßregel eingetretenen Führungsaufsicht an, wenn es ihrer nach Eintritt eines in Satz 1 Nummer 1 bis 3 genannten Umstandes nicht mehr bedarf. Tritt eine neue Führungsaufsicht zu einer bestehenden unbefristeten oder nach Aussetzung einer freiheitsentziehenden Maßregel eingetretenen Führungsaufsicht hinzu, ordnet das Gericht das Entfallen der neuen Maßregel an, wenn es ihrer neben der bestehenden nicht bedarf.
+
 (2) Das Gericht hebt die Führungsaufsicht auf, wenn zu erwarten ist, dass die verurteilte Person auch ohne sie keine Straftaten mehr begehen wird. Die Aufhebung ist frühestens nach Ablauf der gesetzlichen Mindestdauer zulässig. Das Gericht kann Fristen von höchstens sechs Monaten festsetzen, vor deren Ablauf ein Antrag auf Aufhebung der Führungsaufsicht unzulässig ist.
 
 (3) Ist unbefristete Führungsaufsicht eingetreten, prüft das Gericht
@@ -1011,6 +1879,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 1. in den Fällen des § 68c Abs. 2 Satz 1 spätestens mit Verstreichen der Höchstfrist nach § 68c Abs. 1 Satz 1,
 
 2. in den Fällen des § 68c Abs. 3 vor Ablauf von zwei Jahren,
+
+ob eine Entscheidung nach Absatz 2 Satz 1 geboten ist. Lehnt das Gericht eine Aufhebung der Führungsaufsicht ab, hat es vor Ablauf von zwei Jahren von neuem über eine Aufhebung der Führungsaufsicht zu entscheiden.
 
 ### § 68f — Führungsaufsicht bei Nichtaussetzung des Strafrestes
 
@@ -1042,6 +1912,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 4. des Vollrausches (§ 323a), der sich auf eine der Taten nach den Nummern 1 bis 3 bezieht,
 
+so ist der Täter in der Regel als ungeeignet zum Führen von Kraftfahrzeugen anzusehen.
+
 (3) Die Fahrerlaubnis erlischt mit der Rechtskraft des Urteils. Ein von einer deutschen Behörde ausgestellter Führerschein wird im Urteil eingezogen.
 
 ### § 69a — Sperre für die Erteilung einer Fahrerlaubnis
@@ -1064,7 +1936,7 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 (1) Darf der Täter auf Grund einer im Ausland erteilten Fahrerlaubnis im Inland Kraftfahrzeuge führen, ohne daß ihm von einer deutschen Behörde eine Fahrerlaubnis erteilt worden ist, so hat die Entziehung der Fahrerlaubnis die Wirkung einer Aberkennung des Rechts, von der Fahrerlaubnis im Inland Gebrauch zu machen. Mit der Rechtskraft der Entscheidung erlischt das Recht zum Führen von Kraftfahrzeugen im Inland. Während der Sperre darf weder das Recht, von der ausländischen Fahrerlaubnis wieder Gebrauch zu machen, noch eine inländische Fahrerlaubnis erteilt werden.
 
-(2) Ist der ausländische Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden und hat der Inhaber seinen ordentlichen Wohnsitz im Inland, so wird der Führerschein im Urteil eingezogen und an die ausstellende Behörde zurückgesandt. In anderen Fällen werden die Entziehung der Fahrerlaubnis und die Sperre in den ausländischen Führerscheinen vermerkt.
+(2) Ist der ausländische Führerschein von einer Behörde eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden und hat der Inhaber seinen ordentlichen Wohnsitz im Inland, so wird der Führerschein im Urteil eingezogen und an die ausstellende Behörde zurückgesandt. In einem ausländischen Führerschein, der weder von einem Mitgliedstaat der Europäischen Union noch von einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde, werden die Entziehung der Fahrerlaubnis und die Sperre vermerkt.
 
 ### § 70 — Anordnung des Berufsverbots
 
@@ -1093,6 +1965,8 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 2. gegen eine Weisung gröblich oder beharrlich verstößt oder
 
 3. sich der Aufsicht und Leitung der Bewährungshelferin oder des Bewährungshelfers beharrlich entzieht
+
+und sich daraus ergibt, daß der Zweck des Berufsverbots dessen weitere Anwendung erfordert.
 
 (2) Das Gericht widerruft die Aussetzung des Berufsverbots auch dann, wenn Umstände, die ihm während der Bewährungszeit bekannt werden und zur Versagung der Aussetzung geführt hätten, zeigen, daß der Zweck der Maßregel die weitere Anwendung des Berufsverbots erfordert.
 
@@ -1142,9 +2016,19 @@ Ordnet das Gericht die Unterbringung in einer Entziehungsanstalt an, so ist eine
 
 1. er durch die Tat etwas erlangt hat und der Täter oder Teilnehmer für ihn gehandelt hat,
 
-2. ihm das Erlangte a)unentgeltlich oder ohne rechtlichen Grund übertragen wurde oderb)übertragen wurde und er erkannt hat oder hätte erkennen müssen, dass das Erlangte aus einer rechtswidrigen Tat herrührt, oder unentgeltlich oder ohne rechtlichen Grund übertragen wurde oder übertragen wurde und er erkannt hat oder hätte erkennen müssen, dass das Erlangte aus einer rechtswidrigen Tat herrührt, oder
+2. ihm das Erlangte
 
-3. das Erlangte auf ihn a)als Erbe übergegangen ist oderb)als Pflichtteilsberechtigter oder Vermächtnisnehmer übertragen worden ist. als Erbe übergegangen ist oder als Pflichtteilsberechtigter oder Vermächtnisnehmer übertragen worden ist.
+a) unentgeltlich oder ohne rechtlichen Grund übertragen wurde oder
+
+b) übertragen wurde und er erkannt hat oder hätte erkennen müssen, dass das Erlangte aus einer rechtswidrigen Tat herrührt, oder
+
+3. das Erlangte auf ihn
+
+a) als Erbe übergegangen ist oder
+
+b) als Pflichtteilsberechtigter oder Vermächtnisnehmer übertragen worden ist.
+
+Satz 1 Nummer 2 und 3 findet keine Anwendung, wenn das Erlangte zuvor einem Dritten, der nicht erkannt hat oder hätte erkennen müssen, dass das Erlangte aus einer rechtswidrigen Tat herrührt, entgeltlich und mit rechtlichem Grund übertragen wurde.
 
 (2) Erlangt der andere unter den Voraussetzungen des Absatzes 1 Satz 1 Nummer 2 oder Nummer 3 einen Gegenstand, der dem Wert des Erlangten entspricht, oder gezogene Nutzungen, so ordnet das Gericht auch deren Einziehung an.
 
@@ -1170,6 +2054,8 @@ Ist die Einziehung eines Gegenstandes wegen der Beschaffenheit des Erlangten ode
 
 (2) In den Fällen des § 73b, auch in Verbindung mit § 73c, ist die Einziehung darüber hinaus ausgeschlossen, soweit der Wert des Erlangten zur Zeit der Anordnung nicht mehr im Vermögen des Betroffenen vorhanden ist, es sei denn, dem Betroffenen waren die Umstände, welche die Anordnung der Einziehung gegen den Täter oder Teilnehmer ansonsten zugelassen hätten, zum Zeitpunkt des Wegfalls der Bereicherung bekannt oder infolge von Leichtfertigkeit unbekannt.
 
+> (+++ § 73e Abs. 1 Satz 2: Zur Anwendung vgl. Art. 316j StGBEG +++) Siebenter Titel (§§ 73 bis 76b): IdF d. Art. 1 Nr. 13 G v. 13.4.2017 I 872 mWv 1.7.2017
+
 ### § 74 — Einziehung von Tatprodukten, Tatmitteln und Tatobjekten bei Tätern und Teilnehmern
 
 (1) Gegenstände, die durch eine vorsätzliche Tat hervorgebracht (Tatprodukte) oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind (Tatmittel), können eingezogen werden.
@@ -1186,6 +2072,8 @@ Verweist ein Gesetz auf diese Vorschrift, können Gegenstände abweichend von §
 
 2. sie in Kenntnis der Umstände, welche die Einziehung zugelassen hätten, in verwerflicher Weise erworben hat.
 
+> (+++ § 74a: Zur Anwendung vgl. § 95 Satz 2 MPDG +++) (+++ § 74a: Zur Anwendung vgl. §§ 184k u. 201a +++) (+++ § 74a: Zur Anwendung vgl. §176e +++) (+++ § 74a: Zur Anwendung vgl. § 15 Satz 2 AusgStG +++)
+
 ### § 74b — Sicherungseinziehung
 
 (1) Gefährden Gegenstände nach ihrer Art und nach den Umständen die Allgemeinheit oder besteht die Gefahr, dass sie der Begehung rechtswidriger Taten dienen werden, können sie auch dann eingezogen werden, wenn
@@ -1198,9 +2086,15 @@ Verweist ein Gesetz auf diese Vorschrift, können Gegenstände abweichend von §
 
 (3) Eine Entschädigung wird nicht gewährt, wenn
 
-1. der nach Absatz 2 Entschädigungsberechtigte a)mindestens leichtfertig dazu beigetragen hat, dass der Gegenstand als Tatmittel verwendet worden oder Tatobjekt gewesen ist, oderb)den Gegenstand oder das Recht an dem Gegenstand in Kenntnis der Umstände, welche die Einziehung zulassen, in verwerflicher Weise erworben hat oder mindestens leichtfertig dazu beigetragen hat, dass der Gegenstand als Tatmittel verwendet worden oder Tatobjekt gewesen ist, oder den Gegenstand oder das Recht an dem Gegenstand in Kenntnis der Umstände, welche die Einziehung zulassen, in verwerflicher Weise erworben hat oder
+1. der nach Absatz 2 Entschädigungsberechtigte
+
+a) mindestens leichtfertig dazu beigetragen hat, dass der Gegenstand als Tatmittel verwendet worden oder Tatobjekt gewesen ist, oder
+
+b) den Gegenstand oder das Recht an dem Gegenstand in Kenntnis der Umstände, welche die Einziehung zulassen, in verwerflicher Weise erworben hat oder
 
 2. es nach den Umständen, welche die Einziehung begründet haben, auf Grund von Rechtsvorschriften außerhalb des Strafrechts zulässig wäre, dem Entschädigungsberechtigten den Gegenstand oder das Recht an dem Gegenstand ohne Entschädigung dauerhaft zu entziehen.
+
+Abweichend von Satz 1 kann eine Entschädigung jedoch gewährt werden, wenn es eine unbillige Härte wäre, sie zu versagen.
 
 ### § 74c — Einziehung des Wertes von Tatprodukten, Tatmitteln und Tatobjekten bei Tätern und Teilnehmern
 
@@ -1240,6 +2134,8 @@ Hat jemand
 
 5. als sonstige Person, die für die Leitung des Betriebs oder Unternehmens einer juristischen Person oder einer in Nummer 2 oder 3 genannten Personenvereinigung verantwortlich handelt, wozu auch die Überwachung der Geschäftsführung oder die sonstige Ausübung von Kontrollbefugnissen in leitender Stellung gehört,
 
+eine Handlung vorgenommen, die ihm gegenüber unter den übrigen Voraussetzungen der §§ 74 bis 74c die Einziehung eines Gegenstandes oder des Wertersatzes zulassen oder den Ausschluss der Entschädigung begründen würde, wird seine Handlung bei Anwendung dieser Vorschriften dem Vertretenen zugerechnet. § 14 Absatz 3 gilt entsprechend.
+
 ### § 74f — Grundsatz der Verhältnismäßigkeit
 
 (1) Ist die Einziehung nicht vorgeschrieben, so darf sie in den Fällen der §§ 74 und 74a nicht angeordnet werden, wenn sie zur begangenen Tat und zum Vorwurf, der den von der Einziehung Betroffenen trifft, außer Verhältnis stünde. In den Fällen der §§ 74 bis 74b und 74d ordnet das Gericht an, dass die Einziehung vorbehalten bleibt, wenn ihr Zweck auch durch eine weniger einschneidende Maßnahme erreicht werden kann. In Betracht kommt insbesondere die Anweisung,
@@ -1250,6 +2146,8 @@ Hat jemand
 
 3. über die Gegenstände in bestimmter Weise zu verfügen.
 
+Wird die Anweisung befolgt, wird der Vorbehalt der Einziehung aufgehoben; andernfalls ordnet das Gericht die Einziehung nachträglich an. Ist die Einziehung nicht vorgeschrieben, kann sie auf einen Teil der Gegenstände beschränkt werden.
+
 (2) In den Fällen der Unbrauchbarmachung nach § 74d Absatz 1 Satz 2 und Absatz 3 gilt Absatz 1 Satz 2 und 3 entsprechend.
 
 ### § 75 — Wirkung der Einziehung
@@ -1259,6 +2157,8 @@ Hat jemand
 1. dem von der Anordnung Betroffenen zu dieser Zeit gehört oder zusteht oder
 
 2. einem anderen gehört oder zusteht, der ihn für die Tat oder andere Zwecke in Kenntnis der Tatumstände gewährt hat.
+
+In anderen Fällen geht das Eigentum an der Sache oder das Recht mit Ablauf von sechs Monaten nach der Mitteilung der Rechtskraft der Einziehungsanordnung auf den Staat über, es sei denn, dass vorher derjenige, dem der Gegenstand gehört oder zusteht, sein Recht bei der Vollstreckungsbehörde anmeldet.
 
 (2) Im Übrigen bleiben Rechte Dritter an dem Gegenstand bestehen. In den in § 74b bezeichneten Fällen ordnet das Gericht jedoch das Erlöschen dieser Rechte an. In den Fällen der §§ 74 und 74a kann es das Erlöschen des Rechts eines Dritten anordnen, wenn der Dritte
 
@@ -1284,25 +2184,73 @@ Ist die Anordnung der Einziehung eines Gegenstandes unzureichend oder nicht ausf
 
 (4) Ein wegen des Verdachts einer in Satz 3 genannten Straftat sichergestellter Gegenstand sowie daraus gezogene Nutzungen sollen auch dann selbständig eingezogen werden, wenn der Gegenstand aus einer rechtswidrigen Tat herrührt und der von der Sicherstellung Betroffene nicht wegen der ihr zugrundeliegenden Straftat verfolgt oder verurteilt werden kann. Wird die Einziehung eines Gegenstandes angeordnet, so geht das Eigentum an der Sache oder das Recht mit der Rechtskraft der Entscheidung auf den Staat über; § 75 Absatz 3 gilt entsprechend. Straftaten im Sinne des Satzes 1 sind
 
-1. aus diesem Gesetz: a)Vorbereitung einer terroristischen Straftat nach § 89a und Terrorismusfinanzierung nach § 89c Absatz 1 bis 4 und 8,b)Bildung krimineller Vereinigungen nach § 129 Absatz 1 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5, jeweils auch in Verbindung mit § 129b Absatz 1,c)Zuhälterei nach § 181a Absatz 1, auch in Verbindung mit Absatz 3,d)Verbreitung, Erwerb und Besitz kinderpornografischer Inhalte in den Fällen des § 184b Absatz 2,e)gewerbs- und bandenmäßige Begehung des Menschenhandels, der Zwangsprostitution und der Zwangsarbeit nach den §§ 232 bis 232b sowie bandenmäßige Ausbeutung der Arbeitskraft und Ausbeutung unter Ausnutzung einer Freiheitsberaubung nach den §§ 233 und 233a,f)Geldwäsche nach § 261 Absatz 1 und 2, Vorbereitung einer terroristischen Straftat nach § 89a und Terrorismusfinanzierung nach § 89c Absatz 1 bis 4 und 8, Bildung krimineller Vereinigungen nach § 129 Absatz 1 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5, jeweils auch in Verbindung mit § 129b Absatz 1, Zuhälterei nach § 181a Absatz 1, auch in Verbindung mit Absatz 3, Verbreitung, Erwerb und Besitz kinderpornografischer Inhalte in den Fällen des § 184b Absatz 2, gewerbs- und bandenmäßige Begehung des Menschenhandels, der Zwangsprostitution und der Zwangsarbeit nach den §§ 232 bis 232b sowie bandenmäßige Ausbeutung der Arbeitskraft und Ausbeutung unter Ausnutzung einer Freiheitsberaubung nach den §§ 233 und 233a, Geldwäsche nach § 261 Absatz 1 und 2,
+1. aus diesem Gesetz:
 
-2. aus der Abgabenordnung: a)Steuerhinterziehung unter den in § 370 Absatz 3 Nummer 5 genannten Voraussetzungen,b)gewerbsmäßiger, gewaltsamer und bandenmäßiger Schmuggel nach § 373,c)Steuerhehlerei im Fall des § 374 Absatz 2, Steuerhinterziehung unter den in § 370 Absatz 3 Nummer 5 genannten Voraussetzungen, gewerbsmäßiger, gewaltsamer und bandenmäßiger Schmuggel nach § 373, Steuerhehlerei im Fall des § 374 Absatz 2,
+a) Vorbereitung einer terroristischen Straftat nach § 89a und Terrorismusfinanzierung nach § 89c Absatz 1 bis 4 und 8,
 
-3. aus dem Asylgesetz: a)Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Absatz 3,b)gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a, Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Absatz 3, gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a,
+b) Bildung krimineller Vereinigungen nach § 129 Absatz 1 und Bildung terroristischer Vereinigungen nach § 129a Absatz 1, 2, 4, 5, jeweils auch in Verbindung mit § 129b Absatz 1,
 
-4. aus dem Aufenthaltsgesetz: a)Einschleusen von Ausländern nach § 96 Absatz 2,b)Einschleusen mit Todesfolge sowie gewerbs- und bandenmäßiges Einschleusen nach § 97, Einschleusen von Ausländern nach § 96 Absatz 2, Einschleusen mit Todesfolge sowie gewerbs- und bandenmäßiges Einschleusen nach § 97,
+c) Zuhälterei nach § 181a Absatz 1, auch in Verbindung mit Absatz 3,
 
-5. aus dem Außenwirtschaftsgesetz: vorsätzliche Straftaten nach den §§ 17 und 18,
+d) Verbreitung, Erwerb und Besitz kinderpornografischer Inhalte in den Fällen des § 184b Absatz 2,
 
-6. aus dem Betäubungsmittelgesetz: a)Straftaten nach einer in § 29 Absatz 3 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,b)Straftaten nach den §§ 29a, 30 Absatz 1 Nummer 1, 2 und 4 sowie den §§ 30a und 30b, Straftaten nach einer in § 29 Absatz 3 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen, Straftaten nach den §§ 29a, 30 Absatz 1 Nummer 1, 2 und 4 sowie den §§ 30a und 30b,
+e) gewerbs- und bandenmäßige Begehung des Menschenhandels, der Zwangsprostitution und der Zwangsarbeit nach den §§ 232 bis 232b sowie bandenmäßige Ausbeutung der Arbeitskraft und Ausbeutung unter Ausnutzung einer Freiheitsberaubung nach den §§ 233 und 233a,
 
-6a. aus dem Konsumcannabisgesetz: a)Straftaten nach einer in § 34 Absatz 3 Satz 2 Nummer 1 oder Nummer 4 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,b)Straftaten nach § 34 Absatz 4, Straftaten nach einer in § 34 Absatz 3 Satz 2 Nummer 1 oder Nummer 4 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen, Straftaten nach § 34 Absatz 4,
+f) Geldwäsche nach § 261 Absatz 1 und 2,
 
-6b. aus dem Medizinal-Cannabisgesetz: a)Straftaten nach einer in § 25 Absatz 4 Satz 2 Nummer 1 oder Nummer 4 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,b)Straftaten nach § 25 Absatz 5, Straftaten nach einer in § 25 Absatz 4 Satz 2 Nummer 1 oder Nummer 4 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen, Straftaten nach § 25 Absatz 5,
+2. aus der Abgabenordnung:
 
-7. aus dem Gesetz über die Kontrolle von Kriegswaffen: a)Straftaten nach § 19 Absatz 1 bis 3 und § 20 Absatz 1 und 2 sowie § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21,b)Straftaten nach § 22a Absatz 1 bis 3, Straftaten nach § 19 Absatz 1 bis 3 und § 20 Absatz 1 und 2 sowie § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21, Straftaten nach § 22a Absatz 1 bis 3,
+a) Steuerhinterziehung unter den in § 370 Absatz 3 Nummer 5 genannten Voraussetzungen,
 
-8. aus dem Waffengesetz: a)Straftaten nach § 51 Absatz 1 bis 3,b)Straftaten nach § 52 Absatz 1 Nummer 1 und 2 Buchstabe c und d sowie Absatz 5 und 6. Straftaten nach § 51 Absatz 1 bis 3, Straftaten nach § 52 Absatz 1 Nummer 1 und 2 Buchstabe c und d sowie Absatz 5 und 6.
+b) gewerbsmäßiger, gewaltsamer und bandenmäßiger Schmuggel nach § 373,
+
+c) Steuerhehlerei im Fall des § 374 Absatz 2,
+
+3. aus dem Asylgesetz:
+
+a) Verleitung zur missbräuchlichen Asylantragstellung nach § 84 Absatz 3,
+
+b) gewerbs- und bandenmäßige Verleitung zur missbräuchlichen Asylantragstellung nach § 84a,
+
+4. aus dem Aufenthaltsgesetz:
+
+a) Einschleusen von Ausländern nach § 96 Absatz 2,
+
+b) Einschleusen mit Todesfolge sowie gewerbs- und bandenmäßiges Einschleusen nach § 97,
+
+5. aus dem Außenwirtschaftsgesetz:
+
+vorsätzliche Straftaten nach den §§ 17 und 18,
+
+6. aus dem Betäubungsmittelgesetz:
+
+a) Straftaten nach einer in § 29 Absatz 3 Satz 2 Nummer 1 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,
+
+b) Straftaten nach den §§ 29a, 30 Absatz 1 Nummer 1, 2 und 4 sowie den §§ 30a und 30b,
+
+6a. aus dem Konsumcannabisgesetz:
+
+a) Straftaten nach einer in § 34 Absatz 3 Satz 2 Nummer 1 oder Nummer 4 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,
+
+b) Straftaten nach § 34 Absatz 4,
+
+6b. aus dem Medizinal-Cannabisgesetz:
+
+a) Straftaten nach einer in § 25 Absatz 4 Satz 2 Nummer 1 oder Nummer 4 in Bezug genommenen Vorschrift unter den dort genannten Voraussetzungen,
+
+b) Straftaten nach § 25 Absatz 5,
+
+7. aus dem Gesetz über die Kontrolle von Kriegswaffen:
+
+a) Straftaten nach § 19 Absatz 1 bis 3 und § 20 Absatz 1 und 2 sowie § 20a Absatz 1 bis 3, jeweils auch in Verbindung mit § 21,
+
+b) Straftaten nach § 22a Absatz 1 bis 3,
+
+8. aus dem Waffengesetz:
+
+a) Straftaten nach § 51 Absatz 1 bis 3,
+
+b) Straftaten nach § 52 Absatz 1 Nummer 1 und 2 Buchstabe c und d sowie Absatz 5 und 6.
 
 ### § 76b — Verjährung der Einziehung von Taterträgen und des Wertes von Taterträgen
 
@@ -1310,8 +2258,7 @@ Ist die Anordnung der Einziehung eines Gegenstandes unzureichend oder nicht ausf
 
 (2) In den Fällen des § 78 Absatz 2 und des § 5 des Völkerstrafgesetzbuches verjähren die erweiterte und die selbständige Einziehung des Tatertrages oder des Wertes des Tatertrages nach den §§ 73a und 76a nicht.
 
-## Vierter Abschnitt: Strafantrag, Ermächtigung,
-Strafverlangen
+## Vierter Abschnitt: Strafantrag, Ermächtigung, Strafverlangen
 
 ### § 77 — Antragsberechtigte
 
@@ -1413,6 +2360,8 @@ Die Verjährung beginnt, sobald die Tat beendet ist. Tritt ein zum Tatbestand ge
 
 4. bis zur Rücknahme dieses Ersuchens.
 
+Lässt sich das Datum des Zugangs des Ersuchens beim ausländischen Staat nicht ermitteln, gilt das Ersuchen nach Ablauf von einem Monat seit der Absendung oder Übergabe an den ausländischen Staat als zugegangen, sofern nicht die ersuchende Behörde Kenntnis davon erlangt, dass das Ersuchen dem ausländischen Staat tatsächlich nicht oder erst zu einem späteren Zeitpunkt zugegangen ist. Satz 1 gilt nicht für ein Auslieferungsersuchen, für das im ersuchten Staat auf Grund des Rahmenbeschlusses des Rates vom 13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren zwischen den Mitgliedstaaten (ABl. EG Nr. L 190 S. 1) oder auf Grund völkerrechtlicher Vereinbarung eine § 83c des Gesetzes über die internationale Rechtshilfe in Strafsachen vergleichbare Fristenregelung besteht.
+
 (6) In den Fällen des § 78 Absatz 3 Nummer 1 bis 3 ruht die Verjährung ab der Übergabe der Person an den Internationalen Strafgerichtshof oder den Vollstreckungsstaat bis zu ihrer Rückgabe an die deutschen Behörden oder bis zu ihrer Freilassung durch den Internationalen Strafgerichtshof oder den Vollstreckungsstaat.
 
 > § 78b Abs. 2 Nr. 1: Mit dem GG vereinbar, BVerfGE v. 15.11.1978 I 1967 - 2 BvL 13/77 -
@@ -1444,6 +2393,8 @@ Die Verjährung beginnt, sobald die Tat beendet ist. Tritt ein zum Tatbestand ge
 11. die vorläufige gerichtliche Einstellung des Verfahrens wegen Verhandlungsunfähigkeit des Angeschuldigten sowie jede Anordnung des Richters oder Staatsanwalts, die nach einer solchen Einstellung des Verfahrens zur Überprüfung der Verhandlungsfähigkeit des Angeschuldigten ergeht, oder
 
 12. jedes richterliche Ersuchen, eine Untersuchungshandlung im Ausland vorzunehmen.
+
+Im Sicherungsverfahren und im selbständigen Verfahren wird die Verjährung durch die dem Satz 1 entsprechenden Handlungen zur Durchführung des Sicherungsverfahrens oder des selbständigen Verfahrens unterbrochen.
 
 (2) Die Verjährung ist bei einer schriftlichen Anordnung oder Entscheidung in dem Zeitpunkt unterbrochen, in dem die Anordnung oder Entscheidung abgefasst wird. Ist das Dokument nicht alsbald nach der Abfassung in den Geschäftsgang gelangt, so ist der Zeitpunkt maßgebend, in dem es tatsächlich in den Geschäftsgang gegeben worden ist.
 
@@ -1489,7 +2440,15 @@ Die Verjährung ruht,
 
 1. solange nach dem Gesetz die Vollstreckung nicht begonnen oder nicht fortgesetzt werden kann,
 
-2. solange dem Verurteiltena)Aufschub oder Unterbrechung der Vollstreckung,b)Aussetzung zur Bewährung durch richterliche Entscheidung oder im Gnadenweg oderc)Zahlungserleichterung bei Geldstrafe oder Einziehung Aufschub oder Unterbrechung der Vollstreckung, Aussetzung zur Bewährung durch richterliche Entscheidung oder im Gnadenweg oder Zahlungserleichterung bei Geldstrafe oder Einziehung bewilligt ist,
+2. solange dem Verurteilten
+
+a) Aufschub oder Unterbrechung der Vollstreckung,
+
+b) Aussetzung zur Bewährung durch richterliche Entscheidung oder im Gnadenweg oder
+
+c) Zahlungserleichterung bei Geldstrafe oder Einziehung
+
+bewilligt ist,
 
 3. solange der Verurteilte im In- oder Ausland auf behördliche Anordnung in einer Anstalt verwahrt wird.
 
@@ -1515,6 +2474,8 @@ Wer im räumlichen Geltungsbereich dieses Gesetzes öffentlich, in einer Versamm
 
 2. die auf dem Grundgesetz der Bundesrepublik Deutschland beruhende verfassungsmäßige Ordnung zu ändern,
 
+wird mit lebenslanger Freiheitsstrafe oder mit Freiheitsstrafe nicht unter zehn Jahren bestraft.
+
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.
 
 ### § 82 — Hochverrat gegen ein Land
@@ -1524,6 +2485,8 @@ Wer im räumlichen Geltungsbereich dieses Gesetzes öffentlich, in einer Versamm
 1. das Gebiet eines Landes ganz oder zum Teil einem anderen Land der Bundesrepublik Deutschland einzuverleiben oder einen Teil eines Landes von diesem abzutrennen oder
 
 2. die auf der Verfassung eines Landes beruhende verfassungsmäßige Ordnung zu ändern,
+
+wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
 
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren.
 
@@ -1541,8 +2504,7 @@ Wer im räumlichen Geltungsbereich dieses Gesetzes öffentlich, in einer Versamm
 
 (3) Wird ohne Zutun des Täters die bezeichnete Gefahr abgewendet oder wesentlich gemindert oder die Vollendung der Tat verhindert, so genügt sein freiwilliges und ernsthaftes Bemühen, dieses Ziel zu erreichen.
 
-## Dritter Titel: Gefährdung des demokratischen
-Rechtsstaates
+## Dritter Titel: Gefährdung des demokratischen Rechtsstaates
 
 ### § 84 — Fortführung einer für verfassungswidrig erklärten Partei
 
@@ -1551,6 +2513,8 @@ Rechtsstaates
 1. einer vom Bundesverfassungsgericht für verfassungswidrig erklärten Partei oder
 
 2. einer Partei, von der das Bundesverfassungsgericht festgestellt hat, daß sie Ersatzorganisation einer verbotenen Partei ist,
+
+aufrechterhält, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft. Der Versuch ist strafbar.
 
 (2) Wer sich in einer Partei der in Absatz 1 bezeichneten Art als Mitglied betätigt oder wer ihren organisatorischen Zusammenhalt oder ihre weitere Betätigung unterstützt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
@@ -1568,6 +2532,8 @@ Rechtsstaates
 
 2. einer Vereinigung, die unanfechtbar verboten ist, weil sie sich gegen die verfassungsmäßige Ordnung oder gegen den Gedanken der Völkerverständigung richtet, oder von der unanfechtbar festgestellt ist, daß sie Ersatzorganisation einer solchen verbotenen Vereinigung ist,
 
+aufrechterhält, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Der Versuch ist strafbar.
+
 (2) Wer sich in einer Partei oder Vereinigung der in Absatz 1 bezeichneten Art als Mitglied betätigt oder wer ihren organisatorischen Zusammenhalt oder ihre weitere Betätigung unterstützt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (3) § 84 Abs. 4 und 5 gilt entsprechend.
@@ -1583,6 +2549,8 @@ Rechtsstaates
 3. einer Regierung, Vereinigung oder Einrichtung außerhalb des räumlichen Geltungsbereichs dieses Gesetzes, die für die Zwecke einer der in den Nummern 1 und 2 bezeichneten Parteien oder Vereinigungen tätig ist, oder
 
 4. die nach ihrem Inhalt dazu bestimmt sind, Bestrebungen einer ehemaligen nationalsozialistischen Organisation fortzusetzen,
+
+im Inland verbreitet oder der Öffentlichkeit zugänglich macht oder zur Verbreitung im Inland oder Ausland herstellt, vorrätig hält, einführt oder ausführt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Ebenso wird bestraft, wer Propagandamittel einer Organisation, die im Anhang der Durchführungsverordnung (EU) 2021/138 des Rates vom 5. Februar 2021 zur Durchführung des Artikels 2 Absatz 3 der Verordnung (EG) Nr. 2580/2001 über spezifische, gegen bestimmte Personen und Organisationen gerichtete restriktive Maßnahmen zur Bekämpfung des Terrorismus und zur Aufhebung der Durchführungsverordnung (EU) 2020/1128 (ABl. L 43 vom 8.2.2021, S. 1) als juristische Person, Vereinigung oder Körperschaft aufgeführt ist, im Inland verbreitet oder der Öffentlichkeit zugänglich macht oder zur Verbreitung im Inland oder Ausland herstellt, vorrätig hält, einführt oder ausführt.
 
@@ -1620,6 +2588,8 @@ Rechtsstaates
 
 6. die Verbindung zwischen einem Sabotageagenten (Nummern 1 bis 5) und einer der bezeichneten Stellen herstellt oder aufrechterhält,
 
+und sich dadurch absichtlich oder wissentlich für Bestrebungen gegen den Bestand oder die Sicherheit der Bundesrepublik Deutschland oder gegen Verfassungsgrundsätze einsetzt.
+
 (2) Sabotagehandlungen im Sinne des Absatzes 1 sind
 
 1. Handlungen, die den Tatbestand der §§ 109e, 305, 306 bis 306c, 307 bis 309, 313, 315, 315b, 316b, 316c Abs. 1 Nr. 2, der §§ 317 oder 318 verwirklichen, und
@@ -1645,6 +2615,8 @@ Rechtsstaates
 3. Unternehmen oder Anlagen, die der öffentlichen Versorgung mit Wasser, Licht, Wärme oder Kraft dienen oder sonst für die Versorgung der Bevölkerung lebenswichtig sind, oder
 
 4. Dienststellen, Anlagen, Einrichtungen oder Gegenstände, die ganz oder überwiegend der öffentlichen Sicherheit oder Ordnung dienen,
+
+ganz oder zum Teil außer Tätigkeit gesetzt oder den bestimmungsmäßigen Zwecken entzogen werden, und sich dadurch absichtlich für Bestrebungen gegen den Bestand oder die Sicherheit der Bundesrepublik Deutschland oder gegen Verfassungsgrundsätze einsetzt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (2) Der Versuch ist strafbar.
 
@@ -1678,6 +2650,8 @@ Rechtsstaates
 
 9. die Androhung, eine in den Nummern 1 bis 8 bezeichnete Tat zu begehen,
 
+wenn die Tat bestimmt ist, die Bevölkerung auf erhebliche Weise einzuschüchtern, eine Behörde oder eine internationale Organisation rechtswidrig mit Gewalt oder durch Drohung mit Gewalt zu nötigen oder die politischen, verfassungsrechtlichen, wirtschaftlichen oder sozialen Grundstrukturen eines Staates oder einer internationalen Organisation zu beseitigen oder erheblich zu beeinträchtigen und durch die Art ihrer Begehung oder ihre Auswirkungen einen Staat oder eine internationale Organisation erheblich schädigen kann.
+
 (2) Absatz 1 ist nur anzuwenden, wenn der Täter eine terroristische Straftat nach Absatz 1 Satz 2 Nummer 1 bis 8 vorbereitet, indem er
 
 1. eine andere Person unterweist oder sich unterweisen lässt in der Herstellung von oder im Umgang mit Waffen, Sprengstoffen, Spreng- oder Brandvorrichtungen, Kernbrenn- oder sonstigen radioaktiven Stoffen, Stoffen, die Gift enthalten oder hervorbringen können, anderen gesundheitsschädlichen Stoffen, zur Ausführung der Tat erforderlichen besonderen Vorrichtungen oder in sonstigen Fertigkeiten, die der Begehung einer der in Absatz 1 Satz 2 Nummer 1 bis 8 genannten Straftaten dienen,
@@ -1686,9 +2660,17 @@ Rechtsstaates
 
 3. Gegenstände oder Stoffe sich verschafft oder verwahrt, die für die Herstellung von Waffen, Stoffen oder Vorrichtungen der in Nummer 1 bezeichneten Art wesentlich sind,
 
-4. aus der Bundesrepublik Deutschland ausreist, um a)eine terroristische Straftat zu begehen oder sich an einer solchen zu beteiligen oder eine in Nummer 1 genannte Handlung zu begehen oderb)sich an einer Vereinigung im Sinne des § 129a, auch in Verbindung mit § 129b, als Mitglied zu beteiligen oder um eine solche Vereinigung zu unterstützen, oder eine terroristische Straftat zu begehen oder sich an einer solchen zu beteiligen oder eine in Nummer 1 genannte Handlung zu begehen oder sich an einer Vereinigung im Sinne des § 129a, auch in Verbindung mit § 129b, als Mitglied zu beteiligen oder um eine solche Vereinigung zu unterstützen, oder
+4. aus der Bundesrepublik Deutschland ausreist, um
 
-5. in die Bundesrepublik Deutschland einreist, um a)eine terroristische Straftat zu begehen oder sich an einer solchen zu beteiligen oder eine in Nummer 1 genannte Handlung zu begehen oderb)sich an einer Vereinigung im Sinne des § 129a, auch in Verbindung mit § 129b, als Mitglied zu beteiligen oder um eine solche Vereinigung zu unterstützen. eine terroristische Straftat zu begehen oder sich an einer solchen zu beteiligen oder eine in Nummer 1 genannte Handlung zu begehen oder sich an einer Vereinigung im Sinne des § 129a, auch in Verbindung mit § 129b, als Mitglied zu beteiligen oder um eine solche Vereinigung zu unterstützen.
+a) eine terroristische Straftat zu begehen oder sich an einer solchen zu beteiligen oder eine in Nummer 1 genannte Handlung zu begehen oder
+
+b) sich an einer Vereinigung im Sinne des § 129a, auch in Verbindung mit § 129b, als Mitglied zu beteiligen oder um eine solche Vereinigung zu unterstützen, oder
+
+5. in die Bundesrepublik Deutschland einreist, um
+
+a) eine terroristische Straftat zu begehen oder sich an einer solchen zu beteiligen oder eine in Nummer 1 genannte Handlung zu begehen oder
+
+b) sich an einer Vereinigung im Sinne des § 129a, auch in Verbindung mit § 129b, als Mitglied zu beteiligen oder um eine solche Vereinigung zu unterstützen.
 
 (2a) In den Fällen des Absatzes 1 Satz 1 in Verbindung mit Absatz 2 Nummer 1, 2, 4 oder 5 ist der Versuch strafbar.
 
@@ -1730,13 +2712,15 @@ Rechtsstaates
 
 1. öffentlich zu einer terroristischen Straftat nach § 89a Absatz 1 Satz 2 Nummer 1 bis 8 aufzufordern oder einen Inhalt (§ 11 Absatz 3) anzupreisen oder einer anderen Person zugänglich zu machen, der geeignet ist, als Anleitung zu einer terroristischen Straftat nach § 89a Absatz 1 Satz 2 Nummer 1 bis 8 zu dienen, wenn die Umstände seiner Verbreitung geeignet sind, die Bereitschaft anderer zu fördern oder zu wecken, eine terroristische Straftat zu begehen,
 
-2. einen anderen zur Begehung einer terroristischen Straftat nach § 89a Absatz 1 Satz 2 Nummer 1 bis 8 zu bestimmen, zu dessen terroristischer Straftat nach § 89a Absatz 1 Nummer 1 bis 8 Hilfe zu leisten oder eine Straftat nach § 89a Absatz 2b zu begehen,
+2. einen anderen zur Begehung einer terroristischen Straftat nach § 89a Absatz 1 Satz 2 Nummer 1 bis 8 zu bestimmen, zu dessen terroristischer Straftat nach § 89a Absatz 1 Satz 2 Nummer 1 bis 8 Hilfe zu leisten oder eine Straftat nach § 89a Absatz 2b zu begehen,
 
 3. eine Straftat nach § 89a Absatz 2 Nummer 1 zu begehen,
 
 4. zu einer Straftat nach § 89a Absatz 2 Nummer 4 oder 5 Hilfe zu leisten oder
 
 5. eine Straftat nach § 89a Absatz 8 zu begehen,
+
+wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft. Ebenso wird bestraft, wer Vermögenswerte sammelt, entgegennimmt oder zur Verfügung stellt, um selbst eine Tat nach Satz 1 zu begehen.
 
 (3) Werden die in den Absätzen 1, 2 oder 8 beschriebenen Handlungen im Ausland begangen, so gilt deutsches Strafrecht unter den Voraussetzungen des § 5 Nummer 3 Buchstabe d entsprechend. Außerdem ist deutsches Strafrecht anwendbar, wenn die finanzierte terroristische Straftat im Inland oder gegen einen Deutschen begangen werden soll.
 
@@ -1749,6 +2733,8 @@ Rechtsstaates
 (7) Das Gericht kann die Strafe nach seinem Ermessen mildern (§ 49 Absatz 2) oder von einer Bestrafung nach dieser Vorschrift absehen, wenn der Täter freiwillig die weitere Vorbereitung der Tat aufgibt und eine von ihm verursachte und erkannte Gefahr, dass andere diese Tat weiter vorbereiten oder sie ausführen, abwendet oder wesentlich mindert oder wenn er freiwillig die Vollendung dieser Tat verhindert. Wird ohne Zutun des Täters die bezeichnete Gefahr abgewendet oder wesentlich gemindert oder die Vollendung der Tat verhindert, genügt sein freiwilliges und ernsthaftes Bemühen, dieses Ziel zu erreichen.
 
 (8) In den Fällen der Absätze 1 und 2 Nummer 1 bis 4 ist der Versuch strafbar.
+
+> (+++ § 89c Abs. 1 bis 5: IdF d. Art. 1 Nr. 7 Buchst. a G v. 20.3.2026 I Nr. 95 mWv 2.4.2026 (Kursivdruck: aufgrund offensichtlicher Unrichtigkeit wurde in Abs. 2 Satz 1 Nr. 2 abweichend vom Bundesgesetzblatt die Angabe "Satz 2" ergänzt)+++)
 
 ### § 90 — Verunglimpfung des Bundespräsidenten
 
@@ -1767,6 +2753,8 @@ Rechtsstaates
 1. die Bundesrepublik Deutschland oder eines ihrer Länder oder ihre verfassungsmäßige Ordnung beschimpft oder böswillig verächtlich macht oder
 
 2. die Farben, die Flagge, das Wappen oder die Hymne der Bundesrepublik Deutschland oder eines ihrer Länder verunglimpft,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Ebenso wird bestraft, wer eine öffentlich gezeigte Flagge der Bundesrepublik Deutschland oder eines ihrer Länder oder ein von einer Behörde öffentlich angebrachtes Hoheitszeichen der Bundesrepublik Deutschland oder eines ihrer Länder entfernt, zerstört, beschädigt, unbrauchbar oder unkenntlich macht oder beschimpfenden Unfug daran verübt. Der Versuch ist strafbar.
 
@@ -1846,8 +2834,9 @@ Ist eine Straftat nach diesem Abschnitt begangen worden, so können
 
 2. Gegenstände, auf die sich eine Straftat nach den §§ 80a, 86, 86a, 89a bis 91 bezieht,
 
-## Zweiter Abschnitt: Landesverrat und Gefährdung der
-äußeren Sicherheit
+eingezogen werden. § 74a ist anzuwenden.
+
+## Zweiter Abschnitt: Landesverrat und Gefährdung der äußeren Sicherheit
 
 ### § 93 — Begriff des Staatsgeheimnisses
 
@@ -1862,6 +2851,8 @@ Ist eine Straftat nach diesem Abschnitt begangen worden, so können
 1. einer fremden Macht oder einem ihrer Mittelsmänner mitteilt oder
 
 2. sonst an einen Unbefugten gelangen läßt oder öffentlich bekanntmacht, um die Bundesrepublik Deutschland zu benachteiligen oder eine fremde Macht zu begünstigen,
+
+und dadurch die Gefahr eines schweren Nachteils für die äußere Sicherheit der Bundesrepublik Deutschland herbeiführt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 
 (2) In besonders schweren Fällen ist die Strafe lebenslange Freiheitsstrafe oder Freiheitsstrafe nicht unter fünf Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter
 
@@ -1905,6 +2896,8 @@ Wer ein Geheimnis, das wegen eines der in § 93 Abs. 2 bezeichneten Verstöße k
 
 3. die Tat nach den Umständen kein angemessenes Mittel zu diesem Zweck ist,
 
+nach den bezeichneten Vorschriften bestraft. Die Tat ist in der Regel kein angemessenes Mittel, wenn der Täter nicht zuvor ein Mitglied des Bundestages um Abhilfe angerufen hat.
+
 (2) War dem Täter als Amtsträger oder als Soldat der Bundeswehr das Staatsgeheimnis dienstlich anvertraut oder zugänglich, so wird er auch dann bestraft, wenn nicht zuvor der Amtsträger einen Dienstvorgesetzten, der Soldat einen Disziplinarvorgesetzten um Abhilfe angerufen hat. Dies gilt für die für den öffentlichen Dienst besonders Verpflichteten und für Personen, die im Sinne des § 353b Abs. 2 verpflichtet worden sind, sinngemäß.
 
 ### § 98 — Landesverräterische Agententätigkeit
@@ -1915,6 +2908,8 @@ Wer ein Geheimnis, das wegen eines der in § 93 Abs. 2 bezeichneten Verstöße k
 
 2. gegenüber einer fremden Macht oder einem ihrer Mittelsmänner sich zu einer solchen Tätigkeit bereit erklärt,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in § 94 oder § 96 Abs. 1 mit Strafe bedroht ist. In besonders schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren; § 94 Abs. 2 Satz 2 Nr. 1 gilt entsprechend.
+
 (2) Das Gericht kann die Strafe nach seinem Ermessen mildern (§ 49 Abs. 2) oder von einer Bestrafung nach diesen Vorschriften absehen, wenn der Täter freiwillig sein Verhalten aufgibt und sein Wissen einer Dienststelle offenbart. Ist der Täter in den Fällen des Absatzes 1 Satz 1 von der fremden Macht oder einem ihrer Mittelsmänner zu seinem Verhalten gedrängt worden, so wird er nach dieser Vorschrift nicht bestraft, wenn er freiwillig sein Verhalten aufgibt und sein Wissen unverzüglich einer Dienststelle offenbart.
 
 ### § 99 — Geheimdienstliche Agententätigkeit
@@ -1924,6 +2919,8 @@ Wer ein Geheimnis, das wegen eines der in § 93 Abs. 2 bezeichneten Verstöße k
 1. für den Geheimdienst einer fremden Macht eine geheimdienstliche Tätigkeit gegen die Bundesrepublik Deutschland ausübt, die auf die Mitteilung oder Lieferung von Tatsachen, Gegenständen oder Erkenntnissen gerichtet ist, oder
 
 2. gegenüber dem Geheimdienst einer fremden Macht oder einem seiner Mittelsmänner sich zu einer solchen Tätigkeit bereit erklärt,
+
+wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft, wenn die Tat nicht in § 94 oder in § 96 Absatz 1, in § 97a oder in § 97b in Verbindung mit § 94 oder § 96 Absatz 1 mit Strafe bedroht ist.
 
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
@@ -1959,8 +2956,9 @@ Ist eine Straftat nach diesem Abschnitt begangen worden, so können
 
 2. Gegenstände, die Staatsgeheimnisse sind, und Gegenstände der in § 100a bezeichneten Art, auf die sich die Tat bezieht,
 
-## Dritter Abschnitt: Straftaten gegen ausländische
-Staaten
+eingezogen werden. § 74a ist anzuwenden. Gegenstände der in Satz 1 Nr. 2 bezeichneten Art werden auch ohne die Voraussetzungen des § 74 Absatz 3 Satz 1 und des § 74b eingezogen, wenn dies erforderlich ist, um die Gefahr eines schweren Nachteils für die äußere Sicherheit der Bundesrepublik Deutschland abzuwenden; dies gilt auch dann, wenn der Täter ohne Schuld gehandelt hat.
+
+## Dritter Abschnitt: Straftaten gegen ausländische Staaten
 
 ### § 102 — Angriff gegen Organe und Vertreter ausländischer Staaten
 
@@ -1980,8 +2978,7 @@ Staaten
 
 Straftaten nach diesem Abschnitt werden nur verfolgt, wenn die Bundesrepublik Deutschland zu dem anderen Staat diplomatische Beziehungen unterhält und ein Strafverlangen der ausländischen Regierung vorliegt.
 
-## Vierter Abschnitt: Straftaten gegen Verfassungsorgane
-sowie bei Wahlen und Abstimmungen
+## Vierter Abschnitt: Straftaten gegen Verfassungsorgane sowie bei Wahlen und Abstimmungen
 
 ### § 105 — Nötigung von Verfassungsorganen
 
@@ -1993,16 +2990,25 @@ sowie bei Wahlen und Abstimmungen
 
 3. die Regierung oder das Verfassungsgericht des Bundes oder eines Landes
 
+rechtswidrig mit Gewalt oder durch Drohung mit Gewalt nötigt, ihre Befugnisse nicht oder in einem bestimmten Sinne auszuüben, wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
+
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren.
 
-### § 106 — Nötigung des Bundespräsidenten und von Mitgliedern eines
-Verfassungsorgans
+### § 106 — Nötigung des Bundespräsidenten und von Mitgliedern eines Verfassungsorgans
 
 (1) Wer
 
 1. den Bundespräsidenten oder
 
-2. ein Mitglieda)eines Gesetzgebungsorgans des Bundes oder eines Landes, b)der Bundesversammlung oder c)der Regierung oder des Verfassungsgerichts des Bundes oder eines Landes eines Gesetzgebungsorgans des Bundes oder eines Landes, der Bundesversammlung oder der Regierung oder des Verfassungsgerichts des Bundes oder eines Landes
+2. ein Mitglied
+
+a) eines Gesetzgebungsorgans des Bundes oder eines Landes,
+
+b) der Bundesversammlung oder
+
+c) der Regierung oder des Verfassungsgerichts des Bundes oder eines Landes
+
+rechtswidrig mit Gewalt oder durch Drohung mit einem empfindlichen Übel nötigt, seine Befugnisse nicht oder in einem bestimmten Sinne auszuüben, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
 
 (2) Der Versuch ist strafbar.
 
@@ -2043,6 +3049,8 @@ Verfassungsorgans
 3. die Eintragung eines Wahlberechtigten als Wähler verhindert, obwohl er dessen Wahlberechtigung kennt,
 
 4. sich als Bewerber für eine Wahl aufstellen läßt, obwohl er nicht wählbar ist,
+
+wird mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu einhundertachtzig Tagessätzen bestraft, wenn die Tat nicht in anderen Vorschriften mit schwererer Strafe bedroht ist.
 
 (2) Der Eintragung in die Wählerliste als Wähler entspricht die Ausstellung der Wahlunterlagen für die Urwahlen in der Sozialversicherung.
 
@@ -2118,8 +3126,7 @@ Die §§ 107 bis 108c gelten für Wahlen zu den Volksvertretungen, für die Wahl
 
 (3) § 108e Absatz 4 und 5 gilt entsprechend.
 
-## Fünfter Abschnitt: Straftaten gegen die
-Landesverteidigung
+## Fünfter Abschnitt: Straftaten gegen die Landesverteidigung
 
 ### § 109 — Wehrpflichtentziehung durch Verstümmelung
 
@@ -2165,6 +3172,8 @@ Landesverteidigung
 
 3. für eine dieser Tätigkeiten anwirbt oder sie unterstützt
 
+und dadurch Bestrebungen dient, die gegen die Sicherheit der Bundesrepublik Deutschland oder die Schlagkraft der Truppe gerichtet sind, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in anderen Vorschriften mit schwererer Strafe bedroht ist. Ausgenommen ist eine zur Unterrichtung der Öffentlichkeit im Rahmen der üblichen Presse- oder Funkberichterstattung ausgeübte Tätigkeit.
+
 (2) Der Versuch ist strafbar.
 
 ### § 109g — Sicherheitsgefährdendes Abbilden
@@ -2194,6 +3203,8 @@ Ist eine Straftat nach den §§ 109d bis 109g begangen worden, so können
 1. Gegenstände, die durch die Tat hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind, und
 
 2. Abbildungen, Beschreibungen und Aufnahmen, auf die sich eine Straftat nach § 109g bezieht,
+
+eingezogen werden. § 74a ist anzuwenden. Gegenstände der in Satz 1 Nr. 2 bezeichneten Art werden auch ohne die Voraussetzungen des § 74 Absatz 3 Satz 1 und des § 74b eingezogen, wenn das Interesse der Landesverteidigung es erfordert; dies gilt auch dann, wenn der Täter ohne Schuld gehandelt hat.
 
 ## Sechster Abschnitt: Widerstand gegen die Staatsgewalt
 
@@ -2265,6 +3276,8 @@ Ist eine Straftat nach den §§ 109d bis 109g begangen worden, so können
 
 3. gewaltsam einem von ihnen oder einem anderen Gefangenen zum Ausbruch verhelfen,
 
+werden mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) In besonders schweren Fällen wird die Meuterei mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter oder ein anderer Beteiligter
@@ -2281,8 +3294,7 @@ Ist eine Straftat nach den §§ 109d bis 109g begangen worden, so können
 
 -
 
-## Siebenter Abschnitt: Straftaten gegen die
-öffentliche Ordnung
+## Siebenter Abschnitt: Straftaten gegen die öffentliche Ordnung
 
 ### § 123 — Hausfriedensbruch
 
@@ -2301,6 +3313,8 @@ Wenn sich eine Menschenmenge öffentlich zusammenrottet und in der Absicht, Gewa
 1. Gewalttätigkeiten gegen Menschen oder Sachen oder
 
 2. Bedrohungen von Menschen mit einer Gewalttätigkeit,
+
+die aus einer Menschenmenge in einer die öffentliche Sicherheit gefährdenden Weise mit vereinten Kräften begangen werden, als Täter oder Teilnehmer beteiligt oder wer auf die Menschenmenge einwirkt, um ihre Bereitschaft zu solchen Handlungen zu fördern, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Soweit die in Absatz 1 Nr. 1, 2 bezeichneten Handlungen in § 113 mit Strafe bedroht sind, gilt § 113 Abs. 3, 4 sinngemäß. Dies gilt auch in Fällen des § 114, wenn die Diensthandlung eine Vollstreckungshandlung im Sinne des § 113 Absatz 1 ist.
 
@@ -2336,6 +3350,8 @@ In besonders schweren Fällen des § 125 Abs. 1 ist die Strafe Freiheitsstrafe v
 
 8. ein gemeingefährliches Vergehen in den Fällen des § 309 Abs. 6, des § 311 Abs. 1, des § 316b Abs. 1, des § 317 Abs. 1 oder des § 318 Abs. 1
 
+androht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird bestraft, wer in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, wider besseres Wissen vortäuscht, die Verwirklichung einer der in Absatz 1 genannten rechtswidrigen Taten stehe bevor.
 
 ### § 126a — Gefährdendes Verbreiten personenbezogener Daten
@@ -2345,6 +3361,8 @@ In besonders schweren Fällen des § 125 Abs. 1 ist die Strafe Freiheitsstrafe v
 1. eines gegen sie gerichteten Verbrechens oder
 
 2. einer gegen sie gerichteten sonstigen rechtswidrigen Tat gegen die sexuelle Selbstbestimmung, die körperliche Unversehrtheit, die persönliche Freiheit oder gegen eine Sache von bedeutendem Wert
+
+auszusetzen, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 (2) Handelt es sich um nicht allgemein zugängliche Daten, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
@@ -2356,7 +3374,31 @@ In besonders schweren Fällen des § 125 Abs. 1 ist die Strafe Freiheitsstrafe v
 
 1. Verbrechen,
 
-2. Vergehen nach a)den §§ 86, 86a, 91, 130, 147 und 148 Absatz 1 Nummer 3, den §§ 149, 152a und 176a Absatz 2, § 176b Absatz 2, § 180 Absatz 2, § 184b Absatz 1, § 184c Absatz 1, § 184l Absatz 1 und 3, den §§ 202a, 202b, 202c, 202d, 232 und 232a Absatz 1, 2, 5 und 6, nach § 232b Absatz 1, 2 und 4 in Verbindung mit § 232a Absatz 5, nach den §§ 233, 233a, 236, 259 und 260, nach § 261 Absatz 1 und 2 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen sowie nach den §§ 263, 263a, 267, 269, 275, 276, 303a und 303b,b)§ 4 Absatz 1 bis 3 des Anti-Doping-Gesetzes,c)§ 29 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Absatz 6, sowie Absatz 2 und 3 des Betäubungsmittelgesetzes,d)§ 19 Absatz 1 bis 3 des Grundstoffüberwachungsgesetzes,e)§ 4 Absatz 1 und 2 des Neue-psychoaktive-Stoffe-Gesetzes,f)§ 95 Absatz 1 bis 3 des Arzneimittelgesetzes,g)§ 52 Absatz 1 Nummer 1 und 2 Buchstabe b und c, Absatz 2 und 3 Nummer 1 und 7 sowie Absatz 5 und 6 des Waffengesetzes,h)§ 40 Absatz 1 bis 3 des Sprengstoffgesetzes,i)§ 13 des Ausgangsstoffgesetzes,j)§ 83 Absatz 1 Nummer 4 und 5 sowie Absatz 4 des Kulturgutschutzgesetzes,k)den §§ 143 und 144 des Markengesetzes sowiel)den §§ 51 und 65 des Designgesetzes. den §§ 86, 86a, 91, 130, 147 und 148 Absatz 1 Nummer 3, den §§ 149, 152a und 176a Absatz 2, § 176b Absatz 2, § 180 Absatz 2, § 184b Absatz 1, § 184c Absatz 1, § 184l Absatz 1 und 3, den §§ 202a, 202b, 202c, 202d, 232 und 232a Absatz 1, 2, 5 und 6, nach § 232b Absatz 1, 2 und 4 in Verbindung mit § 232a Absatz 5, nach den §§ 233, 233a, 236, 259 und 260, nach § 261 Absatz 1 und 2 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen sowie nach den §§ 263, 263a, 267, 269, 275, 276, 303a und 303b, § 4 Absatz 1 bis 3 des Anti-Doping-Gesetzes, § 29 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Absatz 6, sowie Absatz 2 und 3 des Betäubungsmittelgesetzes, § 19 Absatz 1 bis 3 des Grundstoffüberwachungsgesetzes, § 4 Absatz 1 und 2 des Neue-psychoaktive-Stoffe-Gesetzes, § 95 Absatz 1 bis 3 des Arzneimittelgesetzes, § 52 Absatz 1 Nummer 1 und 2 Buchstabe b und c, Absatz 2 und 3 Nummer 1 und 7 sowie Absatz 5 und 6 des Waffengesetzes, § 40 Absatz 1 bis 3 des Sprengstoffgesetzes, § 13 des Ausgangsstoffgesetzes, § 83 Absatz 1 Nummer 4 und 5 sowie Absatz 4 des Kulturgutschutzgesetzes, den §§ 143 und 144 des Markengesetzes sowie den §§ 51 und 65 des Designgesetzes.
+2. Vergehen nach
+
+a) den §§ 86, 86a, 91, 130, 147 und 148 Absatz 1 Nummer 3, den §§ 149, 152a und 176a Absatz 2, § 176b Absatz 2, § 180 Absatz 2, § 184b Absatz 1, § 184c Absatz 1, § 184l Absatz 1 und 3, den §§ 202a, 202b, 202c, 202d, 232 und 232a Absatz 1, 2, 5 und 6, nach § 232b Absatz 1, 2 und 4 in Verbindung mit § 232a Absatz 5, nach den §§ 233, 233a, 236, 259 und 260, nach § 261 Absatz 1 und 2 unter den in § 261 Absatz 5 Satz 2 genannten Voraussetzungen sowie nach den §§ 263, 263a, 267, 269, 275, 276, 303a und 303b,
+
+b) § 4 Absatz 1 bis 3 des Anti-Doping-Gesetzes,
+
+c) § 29 Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Absatz 6, sowie Absatz 2 und 3 des Betäubungsmittelgesetzes,
+
+d) § 19 Absatz 1 bis 3 des Grundstoffüberwachungsgesetzes,
+
+e) § 4 Absatz 1 und 2 des Neue-psychoaktive-Stoffe-Gesetzes,
+
+f) § 95 Absatz 1 bis 3 des Arzneimittelgesetzes,
+
+g) § 52 Absatz 1 Nummer 1 und 2 Buchstabe b und c, Absatz 2 und 3 Nummer 1 und 7 sowie Absatz 5 und 6 des Waffengesetzes,
+
+h) § 40 Absatz 1 bis 3 des Sprengstoffgesetzes,
+
+i) § 13 des Ausgangsstoffgesetzes,
+
+j) § 83 Absatz 1 Nummer 4 und 5 sowie Absatz 4 des Kulturgutschutzgesetzes,
+
+k) den §§ 143 und 144 des Markengesetzes sowie
+
+l) den §§ 51 und 65 des Designgesetzes.
 
 (2) Handelsplattform im Internet im Sinne dieser Vorschrift ist jede virtuelle Infrastruktur im frei zugänglichen wie im durch technische Vorkehrungen zugangsbeschränkten Bereich des Internets, die Gelegenheit bietet, Menschen, Waren, Dienstleistungen oder Inhalte (§ 11 Absatz 3) anzubieten oder auszutauschen.
 
@@ -2394,6 +3436,8 @@ Wer unbefugt eine Gruppe, die über Waffen oder andere gefährliche Werkzeuge ve
 
 2. freiwillig sein Wissen so rechtzeitig einer Dienststelle offenbart, daß Straftaten, deren Planung er kennt, noch verhindert werden können;
 
+erreicht der Täter sein Ziel, das Fortbestehen der Vereinigung zu verhindern, oder wird es ohne sein Bemühen erreicht, so wird er nicht bestraft.
+
 ### § 129a — Bildung terroristischer Vereinigungen
 
 (1) Wer eine Vereinigung (§ 129 Absatz 2) gründet, deren Zwecke oder deren Tätigkeit darauf gerichtet sind,
@@ -2403,6 +3447,8 @@ Wer unbefugt eine Gruppe, die über Waffen oder andere gefährliche Werkzeuge ve
 2. Straftaten gegen die persönliche Freiheit in den Fällen des § 239a oder des § 239b
 
 3. (weggefallen)
+
+zu begehen, oder wer sich an einer solchen Vereinigung als Mitglied beteiligt, wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
 
 (2) Ebenso wird bestraft, wer eine Vereinigung gründet, deren Zwecke oder deren Tätigkeit darauf gerichtet sind,
 
@@ -2417,6 +3463,8 @@ Wer unbefugt eine Gruppe, die über Waffen oder andere gefährliche Werkzeuge ve
 5. Straftaten nach § 51 Absatz 1 bis 3 oder § 52 Absatz 1, 3, 5 oder 6 des Waffengesetzes oder
 
 6. Straftaten nach § 310 Absatz 1 oder 2 oder § 328 Absatz 1 oder 2
+
+zu begehen, oder wer sich an einer solchen Vereinigung als Mitglied beteiligt, wenn eine der in den Nummern 1 bis 6 bezeichneten Taten bestimmt ist, die Bevölkerung auf erhebliche Weise einzuschüchtern, eine Behörde oder eine internationale Organisation rechtswidrig mit Gewalt oder durch Drohung mit Gewalt zu nötigen oder die politischen, verfassungsrechtlichen, wirtschaftlichen oder sozialen Grundstrukturen eines Staates oder einer internationalen Organisation zu beseitigen oder erheblich zu beeinträchtigen, und durch die Art ihrer Begehung oder ihre Auswirkungen einen Staat oder eine internationale Organisation erheblich schädigen kann.
 
 (3) Sind die Zwecke oder die Tätigkeit der Vereinigung darauf gerichtet, eine der in Absatz 1 und 2 bezeichneten Straftaten anzudrohen, ist auf Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu erkennen.
 
@@ -2446,9 +3494,17 @@ Wer unbefugt eine Gruppe, die über Waffen oder andere gefährliche Werkzeuge ve
 
 2. die Menschenwürde anderer dadurch angreift, dass er eine vorbezeichnete Gruppe, Teile der Bevölkerung oder einen Einzelnen wegen dessen Zugehörigkeit zu einer vorbezeichneten Gruppe oder zu einem Teil der Bevölkerung beschimpft, böswillig verächtlich macht oder verleumdet,
 
+wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
-1. einen Inhalt (§ 11 Absatz 3) verbreitet oder der Öffentlichkeit zugänglich macht oder einer Person unter achtzehn Jahren einen Inhalt (§ 11 Absatz 3) anbietet, überlässt oder zugänglich macht, der a)zum Hass gegen eine in Absatz 1 Nummer 1 bezeichnete Gruppe, gegen Teile der Bevölkerung oder gegen einen Einzelnen wegen dessen Zugehörigkeit zu einer in Absatz 1 Nummer 1 bezeichneten Gruppe oder zu einem Teil der Bevölkerung aufstachelt,b)zu Gewalt- oder Willkürmaßnahmen gegen in Buchstabe a genannte Personen oder Personenmehrheiten auffordert oderc)die Menschenwürde von in Buchstabe a genannten Personen oder Personenmehrheiten dadurch angreift, dass diese beschimpft, böswillig verächtlich gemacht oder verleumdet werden oder zum Hass gegen eine in Absatz 1 Nummer 1 bezeichnete Gruppe, gegen Teile der Bevölkerung oder gegen einen Einzelnen wegen dessen Zugehörigkeit zu einer in Absatz 1 Nummer 1 bezeichneten Gruppe oder zu einem Teil der Bevölkerung aufstachelt, zu Gewalt- oder Willkürmaßnahmen gegen in Buchstabe a genannte Personen oder Personenmehrheiten auffordert oder die Menschenwürde von in Buchstabe a genannten Personen oder Personenmehrheiten dadurch angreift, dass diese beschimpft, böswillig verächtlich gemacht oder verleumdet werden oder
+1. einen Inhalt (§ 11 Absatz 3) verbreitet oder der Öffentlichkeit zugänglich macht oder einer Person unter achtzehn Jahren einen Inhalt (§ 11 Absatz 3) anbietet, überlässt oder zugänglich macht, der
+
+a) zum Hass gegen eine in Absatz 1 Nummer 1 bezeichnete Gruppe, gegen Teile der Bevölkerung oder gegen einen Einzelnen wegen dessen Zugehörigkeit zu einer in Absatz 1 Nummer 1 bezeichneten Gruppe oder zu einem Teil der Bevölkerung aufstachelt,
+
+b) zu Gewalt- oder Willkürmaßnahmen gegen in Buchstabe a genannte Personen oder Personenmehrheiten auffordert oder
+
+c) die Menschenwürde von in Buchstabe a genannten Personen oder Personenmehrheiten dadurch angreift, dass diese beschimpft, böswillig verächtlich gemacht oder verleumdet werden oder
 
 2. einen in Nummer 1 Buchstabe a bis c bezeichneten Inhalt (§ 11 Absatz 3) herstellt, bezieht, liefert, vorrätig hält, anbietet, bewirbt oder es unternimmt, diesen ein- oder auszuführen, um ihn im Sinne der Nummer 1 zu verwenden oder einer anderen Person eine solche Verwendung zu ermöglichen.
 
@@ -2474,15 +3530,23 @@ Wer unbefugt eine Gruppe, die über Waffen oder andere gefährliche Werkzeuge ve
 
 2. öffentlich oder in einer Versammlung zu einer in § 126 Abs. 1 genannten rechtswidrigen Tat eine Anleitung gibt,
 
+um die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begehen.
+
 (3) § 86 Absatz 4 gilt entsprechend.
 
 ### § 131 — Gewaltdarstellung
 
 (1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
-1. einen Inhalt (§ 11 Absatz 3), der grausame oder sonst unmenschliche Gewalttätigkeiten gegen Menschen oder menschenähnliche Wesen in einer Art schildert, die eine Verherrlichung oder Verharmlosung solcher Gewalttätigkeiten ausdrückt oder die das Grausame oder Unmenschliche des Vorgangs in einer die Menschenwürde verletzenden Weise darstellt, a)verbreitet oder der Öffentlichkeit zugänglich macht,b)einer Person unter achtzehn Jahren anbietet, überlässt oder zugänglich macht oder verbreitet oder der Öffentlichkeit zugänglich macht, einer Person unter achtzehn Jahren anbietet, überlässt oder zugänglich macht oder
+1. einen Inhalt (§ 11 Absatz 3), der grausame oder sonst unmenschliche Gewalttätigkeiten gegen Menschen oder menschenähnliche Wesen in einer Art schildert, die eine Verherrlichung oder Verharmlosung solcher Gewalttätigkeiten ausdrückt oder die das Grausame oder Unmenschliche des Vorgangs in einer die Menschenwürde verletzenden Weise darstellt,
+
+a) verbreitet oder der Öffentlichkeit zugänglich macht,
+
+b) einer Person unter achtzehn Jahren anbietet, überlässt oder zugänglich macht oder
 
 2. einen in Nummer 1 bezeichneten Inhalt (§ 11 Absatz 3) herstellt, bezieht, liefert, vorrätig hält, anbietet, bewirbt oder es unternimmt, diesen ein- oder auszuführen, um ihn im Sinne der Nummer 1 zu verwenden oder einer anderen Person eine solche Verwendung zu ermöglichen.
+
+In den Fällen des Satzes 1 Nummer 1 ist der Versuch strafbar.
 
 (2) Absatz 1 gilt nicht, wenn die Handlung der Berichterstattung über Vorgänge des Zeitgeschehens oder der Geschichte dient.
 
@@ -2503,6 +3567,8 @@ Wer unbefugt sich mit der Ausübung eines öffentlichen Amtes befaßt oder eine 
 3. die Bezeichnung öffentlich bestellter Sachverständiger führt oder
 
 4. inländische oder ausländische Uniformen, Amtskleidungen oder Amtsabzeichen trägt,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 (2) Den in Absatz 1 genannten Bezeichnungen, akademischen Graden, Titeln, Würden, Uniformen, Amtskleidungen oder Amtsabzeichen stehen solche gleich, die ihnen zum Verwechseln ähnlich sind.
 
@@ -2560,11 +3626,15 @@ Wer wissentlich ein dienstliches Schriftstück, das zur Bekanntmachung öffentli
 
 8. einer gemeingefährlichen Straftat in den Fällen der §§ 306 bis 306c oder 307 Abs. 1 bis 3, des § 308 Absatz 1 bis 5, des § 309 Abs. 1 bis 5, der §§ 310, 313, 314 oder 315 Abs. 3, des § 315b Abs. 3 oder der §§ 316a oder 316c
 
+zu einer Zeit, zu der die Ausführung oder der Erfolg noch abgewendet werden kann, glaubhaft erfährt und es unterläßt, der Behörde oder dem Bedrohten rechtzeitig Anzeige zu machen, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird bestraft, wer
 
 1. von der Ausführung einer Straftat nach § 89a Absatz 1 in Verbindung mit Absatz 2 oder Absatz 2a oder
 
 2. von dem Vorhaben oder der Ausführung einer Straftat nach § 129a, auch in Verbindung mit § 129b Abs. 1 Satz 1 und 2,
+
+zu einer Zeit, zu der die Ausführung noch abgewendet werden kann, glaubhaft erfährt und es unterlässt, der Behörde unverzüglich Anzeige zu erstatten. § 129b Abs. 1 Satz 3 bis 5 gilt im Fall der Nummer 2 entsprechend.
 
 (3) Wer die Anzeige leichtfertig unterläßt, obwohl er von dem Vorhaben oder der Ausführung der rechtswidrigen Tat glaubhaft erfahren hat, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
@@ -2582,6 +3652,8 @@ Wer wissentlich ein dienstliches Schriftstück, das zur Bekanntmachung öffentli
 
 3. einen erpresserischen Menschenraub (§ 239a Abs. 1), eine Geiselnahme (§ 239b Abs. 1) oder einen Angriff auf den Luft- und Seeverkehr (§ 316c Abs. 1) durch eine terroristische Vereinigung (§ 129a, auch in Verbindung mit § 129b Abs. 1)
 
+handelt. Unter denselben Voraussetzungen ist ein Rechtsanwalt, Verteidiger, Arzt, Psychotherapeut, Psychologischer Psychotherapeut oder Kinder- und Jugendlichenpsychotherapeut nicht verpflichtet anzuzeigen, was ihm in dieser Eigenschaft anvertraut worden ist. Die berufsmäßigen Gehilfen der in Satz 2 genannten Personen und die Personen, die bei diesen zur Vorbereitung auf den Beruf tätig sind, sind nicht verpflichtet mitzuteilen, was ihnen in ihrer beruflichen Eigenschaft bekannt geworden ist.
+
 (4) Straffrei ist, wer die Ausführung oder den Erfolg der Tat anders als durch Anzeige abwendet. Unterbleibt die Ausführung oder der Erfolg der Tat ohne Zutun des zur Anzeige Verpflichteten, so genügt zu seiner Straflosigkeit sein ernsthaftes Bemühen, den Erfolg abzuwenden.
 
 ### § 140 — Belohnung und Billigung von Straftaten
@@ -2591,6 +3663,8 @@ Wer eine der in § 138 Absatz 1 Nummer 2 bis 4 und 5 letzte Alternative oder in 
 1. belohnt, nachdem sie begangen oder in strafbarer Weise versucht worden ist, oder
 
 2. in einer Weise, die geeignet ist, den öffentlichen Frieden zu stören, öffentlich, in einer Versammlung oder durch Verbreiten eines Inhalts (§ 11 Absatz 3) billigt,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 ### § 141 — (weggefallen)
 
@@ -2604,11 +3678,15 @@ Wer eine der in § 138 Absatz 1 Nummer 2 bis 4 und 5 letzte Alternative oder in 
 
 2. eine nach den Umständen angemessene Zeit gewartet hat, ohne daß jemand bereit war, die Feststellungen zu treffen,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (2) Nach Absatz 1 wird auch ein Unfallbeteiligter bestraft, der sich
 
 1. nach Ablauf der Wartefrist (Absatz 1 Nr. 2) oder
 
 2. berechtigt oder entschuldigt
+
+vom Unfallort entfernt hat und die Feststellungen nicht unverzüglich nachträglich ermöglicht.
 
 (3) Der Verpflichtung, die Feststellungen nachträglich zu ermöglichen, genügt der Unfallbeteiligte, wenn er den Berechtigten (Absatz 1 Nr. 1) oder einer nahe gelegenen Polizeidienststelle mitteilt, daß er an dem Unfall beteiligt gewesen ist, und wenn er seine Anschrift, seinen Aufenthalt sowie das Kennzeichen und den Standort seines Fahrzeugs angibt und dieses zu unverzüglichen Feststellungen für eine ihm zumutbare Zeit zur Verfügung hält. Dies gilt nicht, wenn er durch sein Verhalten die Feststellungen absichtlich vereitelt.
 
@@ -2624,8 +3702,7 @@ Wer eine der in § 138 Absatz 1 Nummer 2 bis 4 und 5 letzte Alternative oder in 
 
 -
 
-### § 145 — Mißbrauch von Notrufen und Beeinträchtigung von
-Unfallverhütungs- und Nothilfemitteln
+### § 145 — Mißbrauch von Notrufen und Beeinträchtigung von Unfallverhütungs- und Nothilfemitteln
 
 (1) Wer absichtlich oder wissentlich
 
@@ -2633,11 +3710,15 @@ Unfallverhütungs- und Nothilfemitteln
 
 2. vortäuscht, daß wegen eines Unglücksfalles oder wegen gemeiner Gefahr oder Not die Hilfe anderer erforderlich sei,
 
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 (2) Wer absichtlich oder wissentlich
 
 1. die zur Verhütung von Unglücksfällen oder gemeiner Gefahr dienenden Warn- oder Verbotszeichen beseitigt, unkenntlich macht oder in ihrem Sinn entstellt oder
 
 2. die zur Verhütung von Unglücksfällen oder gemeiner Gefahr dienenden Schutzvorrichtungen oder die zur Hilfeleistung bei Unglücksfällen oder gemeiner Gefahr bestimmten Rettungsgeräte oder anderen Sachen beseitigt, verändert oder unbrauchbar macht,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in § 303 oder § 304 mit Strafe bedroht ist.
 
 ### § 145a — Verstoß gegen Weisungen während der Führungsaufsicht
 
@@ -2659,11 +3740,15 @@ Wer einen Beruf, einen Berufszweig, ein Gewerbe oder einen Gewerbezweig für sic
 
 2. daß die Verwirklichung einer der in § 126 Abs. 1 genannten rechtswidrigen Taten bevorstehe,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in § 164, § 258 oder § 258a mit Strafe bedroht ist.
+
 (2) Ebenso wird bestraft, wer wider besseres Wissen eine der in Absatz 1 bezeichneten Stellen über den Beteiligten
 
 1. an einer rechtswidrigen Tat oder
 
 2. an einer bevorstehenden, in § 126 Abs. 1 genannten rechtswidrigen Tat
+
+zu täuschen sucht.
 
 (3) Mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren wird bestraft, wer
 
@@ -2672,6 +3757,8 @@ Wer einen Beruf, einen Berufszweig, ein Gewerbe oder einen Gewerbezweig für sic
 2. wider besseres Wissen einer der in Absatz 1 bezeichneten Stellen vortäuscht, dass die Verwirklichung einer der in § 46b Abs. 1 Satz 1 Nr. 2 dieses Gesetzes, in § 31 Satz 1 Nummer 2 des Betäubungsmittelgesetzes, in § 4a Satz 1 Nummer 2 des Anti-Doping-Gesetzes, in § 35 Satz 1 Nummer 2 des Konsumcannabisgesetzes oder in § 26 Satz 1 Nummer 2 des Medizinal-Cannabisgesetzes genannten rechtswidrigen Taten bevorstehe, oder
 
 3. wider besseres Wissen eine dieser Stellen über den Beteiligten an einer bevorstehenden Tat nach Nummer 2 zu täuschen sucht,
+
+um eine Strafmilderung oder ein Absehen von Strafe nach § 46b dieses Gesetzes, § 31 des Betäubungsmittelgesetzes, § 4a des Anti-Doping-Gesetzes, § 35 des Konsumcannabisgesetzes oder § 26 des Medizinal-Cannabisgesetzes zu erlangen.
 
 (4) In minder schweren Fällen des Absatzes 3 ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
@@ -2721,6 +3808,8 @@ Wer einen Beruf, einen Berufszweig, ein Gewerbe oder einen Gewerbezweig für sic
 
 3. Hologramme oder andere Bestandteile, die der Sicherung gegen Fälschung dienen,
 
+herstellt, sich oder einem anderen verschafft, feilhält, verwahrt oder einem anderen überläßt, wird, wenn er eine Geldfälschung vorbereitet, mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe, sonst mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
+
 (2) Nach Absatz 1 wird nicht bestraft, wer freiwillig
 
 1. die Ausführung der vorbereiteten Tat aufgibt und eine von ihm verursachte Gefahr, daß andere die Tat weiter vorbereiten oder sie ausführen, abwendet oder die Vollendung der Tat verhindert und
@@ -2759,6 +3848,8 @@ Die §§ 146 bis 151 sind auch auf Geld, Wertzeichen und Wertpapiere eines fremd
 
 2. solche falschen Karten, Schecks, Wechsel oder anderen körperlichen unbaren Zahlungsinstrumente sich oder einem anderen verschafft, feilhält, einem anderen überlässt oder gebraucht,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) Handelt der Täter gewerbsmäßig oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Straftaten nach Absatz 1 verbunden hat, so ist die Strafe Freiheitsstrafe von sechs Monaten bis zu zehn Jahren.
@@ -2793,10 +3884,11 @@ Die §§ 146 bis 151 sind auch auf Geld, Wertzeichen und Wertpapiere eines fremd
 
 2. Passwörter oder sonstige Sicherungscodes, die zur Begehung einer solchen Tat geeignet sind, herstellt, sich oder einem anderen verschafft oder einem anderen überlässt,
 
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
+
 (2) § 149 Absatz 2 und 3 gilt entsprechend. § 152a Absatz 4 ist anwendbar.
 
-## Neunter Abschnitt: Falsche uneidliche Aussage
-und Meineid
+## Neunter Abschnitt: Falsche uneidliche Aussage und Meineid
 
 ### § 153 — Falsche uneidliche Aussage
 
@@ -2876,8 +3968,7 @@ Für den Versuch der Anstiftung zu einer falschen uneidlichen Aussage (§ 153) u
 
 (2) Für die Art der Bekanntmachung gilt § 200 Abs. 2 entsprechend.
 
-## Elfter Abschnitt: Straftaten, welche sich auf
-Religion und Weltanschauung beziehen
+## Elfter Abschnitt: Straftaten, welche sich auf Religion und Weltanschauung beziehen
 
 ### § 166 — Beschimpfung von Bekenntnissen, Religionsgesellschaften und Weltanschauungsvereinigungen
 
@@ -2893,6 +3984,8 @@ Religion und Weltanschauung beziehen
 
 2. an einem Ort, der dem Gottesdienst einer solchen Religionsgesellschaft gewidmet ist, beschimpfenden Unfug verübt,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (2) Dem Gottesdienst stehen entsprechende Feiern einer im Inland bestehenden Weltanschauungsvereinigung gleich.
 
 ### § 167a — Störung einer Bestattungsfeier
@@ -2907,8 +4000,7 @@ Wer eine Bestattungsfeier absichtlich oder wissentlich stört, wird mit Freiheit
 
 (3) Der Versuch ist strafbar.
 
-## Zwölfter Abschnitt: Straftaten gegen den
-Personenstand, die Ehe und die Familie
+## Zwölfter Abschnitt: Straftaten gegen den Personenstand, die Ehe und die Familie
 
 ### § 169 — Personenstandsfälschung
 
@@ -2936,6 +4028,8 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer ve
 
 2. gemäß § 1 Absatz 1 des Lebenspartnerschaftsgesetzes gegenüber der für die Begründung der Lebenspartnerschaft zuständigen Stelle erklärt, mit einer dritten Person eine Lebenspartnerschaft führen zu wollen.
 
+Ebenso wird bestraft, wer mit einer dritten Person, die verheiratet ist oder eine Lebenspartnerschaft führt, die Ehe schließt oder gemäß § 1 Absatz 1 des Lebenspartnerschaftsgesetzes gegenüber der für die Begründung der Lebenspartnerschaft zuständigen Stelle erklärt, mit dieser dritten Person eine Lebenspartnerschaft führen zu wollen.
+
 ### § 173 — Beischlaf zwischen Verwandten
 
 (1) Wer mit einem leiblichen Abkömmling den Beischlaf vollzieht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
@@ -2944,8 +4038,7 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer ve
 
 (3) Abkömmlinge und Geschwister werden nicht nach dieser Vorschrift bestraft, wenn sie zur Zeit der Tat noch nicht achtzehn Jahre alt waren.
 
-## Dreizehnter Abschnitt: Straftaten gegen die
-sexuelle Selbstbestimmung
+## Dreizehnter Abschnitt: Straftaten gegen die sexuelle Selbstbestimmung
 
 ### § 174 — Sexueller Mißbrauch von Schutzbefohlenen
 
@@ -2957,17 +4050,23 @@ sexuelle Selbstbestimmung
 
 3. an einer Person unter achtzehn Jahren, die sein leiblicher oder rechtlicher Abkömmling ist oder der seines Ehegatten, seines Lebenspartners oder einer Person, mit der er in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft lebt,
 
+vornimmt oder an sich von dem Schutzbefohlenen vornehmen läßt, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft. Ebenso wird bestraft, wer unter den Voraussetzungen des Satzes 1 den Schutzbefohlenen dazu bestimmt, dass er sexuelle Handlungen an oder vor einer dritten Person vornimmt oder von einer dritten Person an sich vornehmen lässt.
+
 (2) Mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren wird eine Person bestraft, der in einer dazu bestimmten Einrichtung die Erziehung, Ausbildung oder Betreuung in der Lebensführung von Personen unter achtzehn Jahren anvertraut ist, und die sexuelle Handlungen
 
 1. an einer Person unter sechzehn Jahren, die zu dieser Einrichtung in einem Rechtsverhältnis steht, das ihrer Erziehung, Ausbildung oder Betreuung in der Lebensführung dient, vornimmt oder an sich von ihr vornehmen lässt oder
 
 2. unter Ausnutzung ihrer Stellung an einer Person unter achtzehn Jahren, die zu dieser Einrichtung in einem Rechtsverhältnis steht, das ihrer Erziehung, Ausbildung oder Betreuung in der Lebensführung dient, vornimmt oder an sich von ihr vornehmen lässt.
 
+Ebenso wird bestraft, wer unter den Voraussetzungen des Satzes 1 den Schutzbefohlenen dazu bestimmt, dass er sexuelle Handlungen an oder vor einer dritten Person vornimmt oder von einer dritten Person an sich vornehmen lässt.
+
 (3) Wer unter den Voraussetzungen des Absatzes 1 oder 2
 
 1. sexuelle Handlungen vor dem Schutzbefohlenen vornimmt, um sich oder den Schutzbefohlenen hierdurch sexuell zu erregen, oder
 
 2. den Schutzbefohlenen dazu bestimmt, daß er sexuelle Handlungen vor ihm vornimmt,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (4) Der Versuch ist strafbar.
 
@@ -3043,7 +4142,11 @@ sexuelle Selbstbestimmung
 
 1. der Täter innerhalb der letzten fünf Jahre wegen einer solchen Straftat rechtskräftig verurteilt worden ist,
 
-2. der Täter mindestens achtzehn Jahre alt ist und a)mit dem Kind den Beischlaf vollzieht oder ähnliche sexuelle Handlungen an ihm vornimmt oder an sich von ihm vornehmen lässt, die mit einem Eindringen in den Körper verbunden sind, oderb)das Kind dazu bestimmt, den Beischlaf mit einem Dritten zu vollziehen oder ähnliche sexuelle Handlungen, die mit einem Eindringen in den Körper verbunden sind, an dem Dritten vorzunehmen oder von diesem an sich vornehmen zu lassen, mit dem Kind den Beischlaf vollzieht oder ähnliche sexuelle Handlungen an ihm vornimmt oder an sich von ihm vornehmen lässt, die mit einem Eindringen in den Körper verbunden sind, oder das Kind dazu bestimmt, den Beischlaf mit einem Dritten zu vollziehen oder ähnliche sexuelle Handlungen, die mit einem Eindringen in den Körper verbunden sind, an dem Dritten vorzunehmen oder von diesem an sich vornehmen zu lassen,
+2. der Täter mindestens achtzehn Jahre alt ist und
+
+a) mit dem Kind den Beischlaf vollzieht oder ähnliche sexuelle Handlungen an ihm vornimmt oder an sich von ihm vornehmen lässt, die mit einem Eindringen in den Körper verbunden sind, oder
+
+b) das Kind dazu bestimmt, den Beischlaf mit einem Dritten zu vollziehen oder ähnliche sexuelle Handlungen, die mit einem Eindringen in den Körper verbunden sind, an dem Dritten vorzunehmen oder von diesem an sich vornehmen zu lassen,
 
 3. die Tat von mehreren gemeinschaftlich begangen wird oder
 
@@ -3135,7 +4238,11 @@ um die Bereitschaft anderer zu fördern oder zu wecken, eine solche Tat zu begeh
 
 1. bei der Tat eine Waffe oder ein anderes gefährliches Werkzeug verwendet oder
 
-2. das Opfer a)bei der Tat körperlich schwer misshandelt oderb)durch die Tat in die Gefahr des Todes bringt. bei der Tat körperlich schwer misshandelt oder durch die Tat in die Gefahr des Todes bringt.
+2. das Opfer
+
+a) bei der Tat körperlich schwer misshandelt oder
+
+b) durch die Tat in die Gefahr des Todes bringt.
 
 (9) In minder schweren Fällen der Absätze 1 und 2 ist auf Freiheitsstrafe von drei Monaten bis zu drei Jahren, in minder schweren Fällen der Absätze 4 und 5 ist auf Freiheitsstrafe von sechs Monaten bis zu zehn Jahren, in minder schweren Fällen der Absätze 7 und 8 ist auf Freiheitsstrafe von einem Jahr bis zu zehn Jahren zu erkennen.
 
@@ -3152,6 +4259,8 @@ Verursacht der Täter durch den sexuellen Übergriff, die sexuelle Nötigung ode
 1. durch seine Vermittlung oder
 
 2. durch Gewähren oder Verschaffen von Gelegenheit
+
+Vorschub leistet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Satz 1 Nr. 2 ist nicht anzuwenden, wenn der zur Sorge für die Person Berechtigte handelt; dies gilt nicht, wenn der Sorgeberechtigte durch das Vorschubleisten seine Erziehungspflicht gröblich verletzt.
 
 (2) Wer eine Person unter achtzehn Jahren bestimmt, sexuelle Handlungen gegen Entgelt an oder vor einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen, oder wer solchen Handlungen durch seine Vermittlung Vorschub leistet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
@@ -3177,6 +4286,8 @@ Verursacht der Täter durch den sexuellen Übergriff, die sexuelle Nötigung ode
 
 2. seines Vermögensvorteils wegen eine andere Person bei der Ausübung der Prostitution überwacht, Ort, Zeit, Ausmaß oder andere Umstände der Prostitutionsausübung bestimmt oder Maßnahmen trifft, die sie davon abhalten sollen, die Prostitution aufzugeben,
 
+und im Hinblick darauf Beziehungen zu ihr unterhält, die über den Einzelfall hinausgehen.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer die persönliche oder wirtschaftliche Unabhängigkeit einer anderen Person dadurch beeinträchtigt, dass er gewerbsmäßig die Prostitutionsausübung der anderen Person durch Vermittlung sexuellen Verkehrs fördert und im Hinblick darauf Beziehungen zu ihr unterhält, die über den Einzelfall hinausgehen.
 
 (3) Nach den Absätzen 1 und 2 wird auch bestraft, wer die in Absatz 1 Nr. 1 und 2 genannten Handlungen oder die in Absatz 2 bezeichnete Förderung gegenüber seinem Ehegatten oder Lebenspartner vornimmt.
@@ -3193,6 +4304,8 @@ In den Fällen der §§ 174 bis 174c, 176 bis 180, 181a, 182 und 184b kann das G
 
 2. diese dazu bestimmt, sexuelle Handlungen an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird eine Person über achtzehn Jahren bestraft, die eine Person unter achtzehn Jahren dadurch missbraucht, dass sie gegen Entgelt sexuelle Handlungen an ihr vornimmt oder an sich von ihr vornehmen lässt.
 
 (3) Eine Person über einundzwanzig Jahre, die eine Person unter sechzehn Jahren dadurch mißbraucht, daß sie
@@ -3200,6 +4313,8 @@ In den Fällen der §§ 174 bis 174c, 176 bis 180, 181a, 182 und 184b kann das G
 1. sexuelle Handlungen an ihr vornimmt oder an sich von ihr vornehmen läßt oder
 
 2. diese dazu bestimmt, sexuelle Handlungen an einem Dritten vorzunehmen oder von einem Dritten an sich vornehmen zu lassen,
+
+und dabei die ihr gegenüber fehlende Fähigkeit des Opfers zur sexuellen Selbstbestimmung ausnutzt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (4) Der Versuch ist strafbar.
 
@@ -3220,6 +4335,8 @@ In den Fällen der §§ 174 bis 174c, 176 bis 180, 181a, 182 und 184b kann das G
 1. nach einer anderen Vorschrift, die im Höchstmaß Freiheitsstrafe bis zu einem Jahr oder Geldstrafe androht, oder
 
 2. nach § 174 Absatz 3 Nummer 1 oder § 176a Absatz 1 Nummer 1
+
+bestraft wird.
 
 ### § 183a — Erregung öffentlichen Ärgernisses
 
@@ -3249,6 +4366,8 @@ Wer öffentlich sexuelle Handlungen vornimmt und dadurch absichtlich oder wissen
 
 9. auszuführen unternimmt, um diesen im Ausland unter Verstoß gegen die dort geltenden Strafvorschriften zu verbreiten oder der Öffentlichkeit zugänglich zu machen oder eine solche Verwendung zu ermöglichen,
 
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 (2) Absatz 1 Nummer 1 und 2 ist nicht anzuwenden, wenn der zur Sorge für die Person Berechtigte handelt; dies gilt nicht, wenn der Sorgeberechtigte durch das Anbieten, Überlassen oder Zugänglichmachen seine Erziehungspflicht gröblich verletzt. Absatz 1 Nr. 3a gilt nicht, wenn die Handlung im Geschäftsverkehr mit gewerblichen Entleihern erfolgt.
 
 (3) bis (7) (weggefallen)
@@ -3263,17 +4382,27 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer ei
 
 2. herstellt, bezieht, liefert, vorrätig hält, anbietet, bewirbt oder es unternimmt, diesen ein- oder auszuführen, um ihn im Sinne der Nummer 1 zu verwenden oder einer anderen Person eine solche Verwendung zu ermöglichen.
 
+In den Fällen des Satzes 1 Nummer 1 ist der Versuch strafbar.
+
 ### § 184b — Verbreitung, Erwerb und Besitz kinderpornographischer Inhalte
 
 (1) Mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren wird bestraft, wer
 
-1. einen kinderpornographischen Inhalt verbreitet oder der Öffentlichkeit zugänglich macht; kinderpornographisch ist ein pornographischer Inhalt (§ 11 Absatz 3), wenn er zum Gegenstand hat: a)sexuelle Handlungen von, an oder vor einer Person unter vierzehn Jahren (Kind),b)die Wiedergabe eines ganz oder teilweise unbekleideten Kindes in aufreizend geschlechtsbetonter Körperhaltung oderc)die sexuell aufreizende Wiedergabe der unbekleideten Genitalien oder des unbekleideten Gesäßes eines Kindes, sexuelle Handlungen von, an oder vor einer Person unter vierzehn Jahren (Kind), die Wiedergabe eines ganz oder teilweise unbekleideten Kindes in aufreizend geschlechtsbetonter Körperhaltung oder die sexuell aufreizende Wiedergabe der unbekleideten Genitalien oder des unbekleideten Gesäßes eines Kindes,
+1. einen kinderpornographischen Inhalt verbreitet oder der Öffentlichkeit zugänglich macht; kinderpornographisch ist ein pornographischer Inhalt (§ 11 Absatz 3), wenn er zum Gegenstand hat:
+
+a) sexuelle Handlungen von, an oder vor einer Person unter vierzehn Jahren (Kind),
+
+b) die Wiedergabe eines ganz oder teilweise unbekleideten Kindes in aufreizend geschlechtsbetonter Körperhaltung oder
+
+c) die sexuell aufreizende Wiedergabe der unbekleideten Genitalien oder des unbekleideten Gesäßes eines Kindes,
 
 2. es unternimmt, einer anderen Person einen kinderpornographischen Inhalt, der ein tatsächliches oder wirklichkeitsnahes Geschehen wiedergibt, zugänglich zu machen oder den Besitz daran zu verschaffen,
 
 3. einen kinderpornographischen Inhalt, der ein tatsächliches Geschehen wiedergibt, herstellt oder
 
 4. einen kinderpornographischen Inhalt herstellt, bezieht, liefert, vorrätig hält, anbietet, bewirbt oder es unternimmt, diesen ein- oder auszuführen, um ihn im Sinne der Nummer 1 oder der Nummer 2 zu verwenden oder einer anderen Person eine solche Verwendung zu ermöglichen, soweit die Tat nicht nach Nummer 3 mit Strafe bedroht ist.
+
+Gibt der kinderpornographische Inhalt in den Fällen von Absatz 1 Satz 1 Nummer 1 und 4 kein tatsächliches oder wirklichkeitsnahes Geschehen wieder, so ist auf Freiheitsstrafe von drei Monaten bis zu fünf Jahren zu erkennen.
 
 (2) Handelt der Täter in den Fällen des Absatzes 1 Satz 1 gewerbsmäßig oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung solcher Taten verbunden hat, und gibt der Inhalt in den Fällen des Absatzes 1 Satz 1 Nummer 1, 2 und 4 ein tatsächliches oder wirklichkeitsnahes Geschehen wieder, so ist auf Freiheitsstrafe nicht unter zwei Jahren zu erkennen.
 
@@ -3301,7 +4430,13 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer ei
 
 (1) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
-1. einen jugendpornographischen Inhalt verbreitet oder der Öffentlichkeit zugänglich macht; jugendpornographisch ist ein pornographischer Inhalt (§ 11 Absatz 3), wenn er zum Gegenstand hat: a)sexuelle Handlungen von, an oder vor einer vierzehn, aber noch nicht achtzehn Jahre alten Person,b)die Wiedergabe einer ganz oder teilweise unbekleideten vierzehn, aber noch nicht achtzehn Jahre alten Person in aufreizend geschlechtsbetonter Körperhaltung oderc)die sexuell aufreizende Wiedergabe der unbekleideten Genitalien oder des unbekleideten Gesäßes einer vierzehn, aber noch nicht achtzehn Jahre alten Person, sexuelle Handlungen von, an oder vor einer vierzehn, aber noch nicht achtzehn Jahre alten Person, die Wiedergabe einer ganz oder teilweise unbekleideten vierzehn, aber noch nicht achtzehn Jahre alten Person in aufreizend geschlechtsbetonter Körperhaltung oder die sexuell aufreizende Wiedergabe der unbekleideten Genitalien oder des unbekleideten Gesäßes einer vierzehn, aber noch nicht achtzehn Jahre alten Person,
+1. einen jugendpornographischen Inhalt verbreitet oder der Öffentlichkeit zugänglich macht; jugendpornographisch ist ein pornographischer Inhalt (§ 11 Absatz 3), wenn er zum Gegenstand hat:
+
+a) sexuelle Handlungen von, an oder vor einer vierzehn, aber noch nicht achtzehn Jahre alten Person,
+
+b) die Wiedergabe einer ganz oder teilweise unbekleideten vierzehn, aber noch nicht achtzehn Jahre alten Person in aufreizend geschlechtsbetonter Körperhaltung oder
+
+c) die sexuell aufreizende Wiedergabe der unbekleideten Genitalien oder des unbekleideten Gesäßes einer vierzehn, aber noch nicht achtzehn Jahre alten Person,
 
 2. es unternimmt, einer anderen Person einen jugendpornographischen Inhalt, der ein tatsächliches oder wirklichkeitsnahes Geschehen wiedergibt, zugänglich zu machen oder den Besitz daran zu verschaffen,
 
@@ -3339,13 +4474,19 @@ Wer der Prostitution
 
 2. in einem Haus, in dem Personen unter achtzehn Jahren wohnen,
 
+in einer Weise nachgeht, die diese Personen sittlich gefährdet, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 ### § 184h — Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes sind
 
-1. sexuelle Handlungen nur solche, die im Hinblick auf das jeweils geschützte Rechtsgut von einiger Erheblichkeit sind,
+1. sexuelle Handlungen
 
-2. sexuelle Handlungen vor einer anderen Person nur solche, die vor einer anderen Person vorgenommen werden, die den Vorgang wahrnimmt.
+nur solche, die im Hinblick auf das jeweils geschützte Rechtsgut von einiger Erheblichkeit sind,
+
+2. sexuelle Handlungen vor einer anderen Person
+
+nur solche, die vor einer anderen Person vorgenommen werden, die den Vorgang wahrnimmt.
 
 ### § 184i — Sexuelle Belästigung
 
@@ -3385,6 +4526,8 @@ Wer eine Straftat dadurch fördert, dass er sich an einer Personengruppe beteili
 
 3. ohne Handel zu treiben, eine in Nummer 1 beschriebene Nachbildung veräußert, abgibt oder sonst in Verkehr bringt.
 
+Satz 1 gilt nicht, wenn die Tat nach § 184b mit schwererer Strafe bedroht ist.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer eine in Absatz 1 Satz 1 Nummer 1 beschriebene Nachbildung erwirbt, besitzt oder in oder durch den räumlichen Geltungsbereich dieses Gesetzes verbringt. Absatz 1 Satz 2 gilt entsprechend.
 
 (3) In den Fällen des Absatzes 1 Satz 1 Nummer 2 und 3 ist der Versuch strafbar.
@@ -3392,6 +4535,10 @@ Wer eine Straftat dadurch fördert, dass er sich an einer Personengruppe beteili
 (4) Absatz 1 Satz 1 Nummer 3 und Absatz 2 gelten nicht für Handlungen, die ausschließlich der rechtmäßigen Erfüllung staatlicher Aufgaben oder dienstlicher oder beruflicher Pflichten dienen.
 
 (5) Gegenstände, auf die sich die Straftat bezieht, werden eingezogen. § 74a ist anzuwenden.
+
+Notifiziert gemäß der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1).
+
+> § 184l: Mit GG (100-1) vereinbar gemäß BVerfGE vom 21.5.2026 - 2 BvR 1096/22 u. a.
 
 ## Vierzehnter Abschnitt: Beleidigung
 
@@ -3459,8 +4606,7 @@ Wenn eine Beleidigung auf der Stelle erwidert wird, so kann der Richter beide Be
 
 (2) Die Art der Bekanntmachung ist im Urteil zu bestimmen. Ist die Beleidigung durch Verbreiten eines Inhalts (§ 11 Absatz 3) begangen, so soll die Bekanntmachung, wenn möglich, auf dieselbe Art erfolgen.
 
-## Fünfzehnter Abschnitt: Verletzung des persönlichen
-Lebens- und Geheimbereichs
+## Fünfzehnter Abschnitt: Verletzung des persönlichen Lebens- und Geheimbereichs
 
 ### § 201 — Verletzung der Vertraulichkeit des Wortes
 
@@ -3475,6 +4621,8 @@ Lebens- und Geheimbereichs
 1. das nicht zu seiner Kenntnis bestimmte nichtöffentlich gesprochene Wort eines anderen mit einem Abhörgerät abhört oder
 
 2. das nach Absatz 1 Nr. 1 aufgenommene oder nach Absatz 2 Nr. 1 abgehörte nichtöffentlich gesprochene Wort eines anderen im Wortlaut oder seinem wesentlichen Inhalt nach öffentlich mitteilt.
+
+Die Tat nach Satz 1 Nr. 2 ist nur strafbar, wenn die öffentliche Mitteilung geeignet ist, berechtigte Interessen eines anderen zu beeinträchtigen. Sie ist nicht rechtswidrig, wenn die öffentliche Mitteilung zur Wahrnehmung überragender öffentlicher Interessen gemacht wird.
 
 (3) Mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe wird bestraft, wer als Amtsträger oder als für den öffentlichen Dienst besonders Verpflichteter die Vertraulichkeit des Wortes verletzt (Absätze 1 und 2).
 
@@ -3516,6 +4664,8 @@ Lebens- und Geheimbereichs
 
 2. sich vom Inhalt eines solchen Schriftstücks ohne Öffnung des Verschlusses unter Anwendung technischer Mittel Kenntnis verschafft,
 
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in § 206 mit Strafe bedroht ist.
+
 (2) Ebenso wird bestraft, wer sich unbefugt vom Inhalt eines Schriftstücks, das nicht zu seiner Kenntnis bestimmt und durch ein verschlossenes Behältnis gegen Kenntnisnahme besonders gesichert ist, Kenntnis verschafft, nachdem er dazu das Behältnis geöffnet hat.
 
 (3) Einem Schriftstück im Sinne der Absätze 1 und 2 steht eine Abbildung gleich.
@@ -3537,6 +4687,8 @@ Wer unbefugt sich oder einem anderen unter Anwendung von technischen Mitteln nic
 1. Passwörter oder sonstige Sicherungscodes, die den Zugang zu Daten (§ 202a Abs. 2) ermöglichen, oder
 
 2. Computerprogramme, deren Zweck die Begehung einer solchen Tat ist,
+
+herstellt, sich oder einem anderen verschafft, verkauft, einem anderen überlässt, verbreitet oder sonst zugänglich macht, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 (2) § 149 Abs. 2 und 3 gilt entsprechend.
 
@@ -3572,6 +4724,8 @@ Wer unbefugt sich oder einem anderen unter Anwendung von technischen Mitteln nic
 
 7. Angehörigen eines Unternehmens der privaten Kranken-, Unfall- oder Lebensversicherung oder einer privatärztlichen, steuerberaterlichen oder anwaltlichen Verrechnungsstelle
 
+anvertraut worden oder sonst bekanntgeworden ist, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird bestraft, wer unbefugt ein fremdes Geheimnis, namentlich ein zum persönlichen Lebensbereich gehörendes Geheimnis oder ein Betriebs- oder Geschäftsgeheimnis, offenbart, das ihm als
 
 1. Amtsträger oder Europäischer Amtsträger,
@@ -3585,6 +4739,8 @@ Wer unbefugt sich oder einem anderen unter Anwendung von technischen Mitteln nic
 5. öffentlich bestelltem Sachverständigen, der auf die gewissenhafte Erfüllung seiner Obliegenheiten auf Grund eines Gesetzes förmlich verpflichtet worden ist, oder
 
 6. Person, die auf die gewissenhafte Erfüllung ihrer Geheimhaltungspflicht bei der Durchführung wissenschaftlicher Forschungsvorhaben auf Grund eines Gesetzes förmlich verpflichtet worden ist,
+
+anvertraut worden oder sonst bekanntgeworden ist. Einem Geheimnis im Sinne des Satzes 1 stehen Einzelangaben über persönliche oder sachliche Verhältnisse eines anderen gleich, die für Aufgaben der öffentlichen Verwaltung erfaßt worden sind; Satz 1 ist jedoch nicht anzuwenden, soweit solche Einzelangaben anderen Behörden oder sonstigen Stellen für Aufgaben der öffentlichen Verwaltung bekanntgegeben werden und das Gesetz dies nicht untersagt.
 
 (2a) (weggefallen)
 
@@ -3646,6 +4802,8 @@ Wer unbefugt sich oder einem anderen unter Anwendung von technischen Mitteln nic
 
 (1) Der Mörder wird mit lebenslanger Freiheitsstrafe bestraft.
 
+(2) Mörder ist, wer aus Mordlust, zur Befriedigung des Geschlechtstriebs, aus Habgier oder sonst aus niedrigen Beweggründen, heimtückisch oder grausam oder mit gemeingefährlichen Mitteln oder um eine andere Straftat zu ermöglichen oder zu verdecken, einen Menschen tötet.
+
 > § 211: Nach Maßgabe der Entscheidungsgründe mit dem GG vereinbar, BVerfGE v. 21.6.1977 I 1236 - 1 BvL 14/76 -
 
 ### § 212 — Totschlag
@@ -3668,6 +4826,10 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 
 ### § 217 — Geschäftsmäßige Förderung der Selbsttötung
 
+(1) Wer in der Absicht, die Selbsttötung eines anderen zu fördern, diesem hierzu geschäftsmäßig die Gelegenheit gewährt, verschafft oder vermittelt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
+(2) Als Teilnehmer bleibt straffrei, wer selbst nicht geschäftsmäßig handelt und entweder Angehöriger des in Absatz 1 genannten anderen ist oder diesem nahesteht.
+
 > § 217: IdF d. Art. 1 Nr. 2 G v. 3.12.2015 I 2177 mWv 10.12.2015; nach Maßgabe der Entscheidungsformel mit GG unvereinbar und nichtig gem. BVerfGE v. 26.2.2020 I 525 - 2 BvR 2347/15 u.a. -
 
 ### § 218 — Schwangerschaftsabbruch
@@ -3683,6 +4845,8 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 (3) Begeht die Schwangere die Tat, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 
 (4) Der Versuch ist strafbar. Die Schwangere wird nicht wegen Versuchs bestraft.
+
+> §§ 218 bis 219b (früher §§ 218 bis 219d): IdF d. Art. 13 Nr. 1 G v. 27.7.1992 I 1398 mWv 5.8.1992; Art. 13 Nr. 1 trat einstweilen nicht in Kraft gem. BVerfGE v. 4.8.1992 I 1585 - 2 BvQ 16/92 u. a. -; die einstweilige Anordnung v. 4.8.1992 wurde nach BVerfGE v. 25.1.1993 I 270 wiederholt. § 218: Anwendbar ab 16.6.1993 gem. Abschn. II Nr. 1 nach Maßgabe der Nr. 2 bis 9 der Entscheidungsformel gem. BVerfGE v. 28.5.1993 I 820 - 2 BvF 2/90 u. a. -
 
 ### § 218a — Straflosigkeit des Schwangerschaftsabbruchs
 
@@ -3700,11 +4864,15 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 
 (4) Die Schwangere ist nicht nach § 218 strafbar, wenn der Schwangerschaftsabbruch nach Beratung (§ 219) von einem Arzt vorgenommen worden ist und seit der Empfängnis nicht mehr als zweiundzwanzig Wochen verstrichen sind. Das Gericht kann von Strafe nach § 218 absehen, wenn die Schwangere sich zur Zeit des Eingriffs in besonderer Bedrängnis befunden hat.
 
+> §§ 218 bis 219b (früher §§ 218 bis 219d): IdF d. Art. 13 Nr. 1 G v. 27.7.1992 I 1398 mWv 5.8.1992; Art. 13 Nr. 1 trat einstweilen nicht in Kraft gem. BVerfGE v. 4.8.1992 I 1585 - 2 BvO 16/92 u. a. -; die einstweilige Anordnung v. 4.8.1992 wurde nach BVerfGE v. 25.1.1993 I 270 wiederholt. § 218a Abs. 4: Anwendbar ab 16.6.1993 gem. Abschn. II Nr. 1 nach Maßgabe der Nr. 2 bis 9 der Entscheidungsformel gem. BVerfGE v. 28.5.1993 - 2 BvF 2/90 u. a. -
+
 ### § 218b — Schwangerschaftsabbruch ohne ärztliche Feststellung; unrichtige ärztliche Feststellung
 
 (1) Wer in den Fällen des § 218a Abs. 2 oder 3 eine Schwangerschaft abbricht, ohne daß ihm die schriftliche Feststellung eines Arztes, der nicht selbst den Schwangerschaftsabbruch vornimmt, darüber vorgelegen hat, ob die Voraussetzungen des § 218a Abs. 2 oder 3 gegeben sind, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in § 218 mit Strafe bedroht ist. Wer als Arzt wider besseres Wissen eine unrichtige Feststellung über die Voraussetzungen des § 218a Abs. 2 oder 3 zur Vorlage nach Satz 1 trifft, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in § 218 mit Strafe bedroht ist. Die Schwangere ist nicht nach Satz 1 oder 2 strafbar.
 
 (2) Ein Arzt darf Feststellungen nach § 218a Abs. 2 oder 3 nicht treffen, wenn ihm die zuständige Stelle dies untersagt hat, weil er wegen einer rechtswidrigen Tat nach Absatz 1, den §§ 218 oder 219b oder wegen einer anderen rechtswidrigen Tat, die er im Zusammenhang mit einem Schwangerschaftsabbruch begangen hat, rechtskräftig verurteilt worden ist. Die zuständige Stelle kann einem Arzt vorläufig untersagen, Feststellungen nach § 218a Abs. 2 und 3 zu treffen, wenn gegen ihn wegen des Verdachts einer der in Satz 1 bezeichneten rechtswidrigen Taten das Hauptverfahren eröffnet worden ist.
+
+> §§ 218 bis 219b (früher §§ 218 bis 219d): IdF d. Art. 13 Nr. 1 G v. 27.7.1992 I 1398 mWv 5.8.1992; Art. 13 Nr. 1 trat einstweilen nicht in Kraft gem. BVerfGE v. 4.8.1992 I 1585 - 2 BvO 16/92 u. a. -; die einstweilige Anordnung v. 4.8.1992 wurde nach BVerfGE v. 25.1.1993 I 270 wiederholt. § 218b: Anwendbar ab 16.6.1993 gem. Abschn. II Nr. 1 nach Maßgabe der Nr. 2 bis 9 der Entscheidungsformel gem. BVerfGE v. 28.5.1993 - 2 BvF 2/90 u. a. -
 
 ### § 218c — Ärztliche Pflichtverletzung bei einem Schwangerschaftsabbruch
 
@@ -3717,6 +4885,8 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 3. ohne sich zuvor in den Fällen des § 218a Abs. 1 und 3 auf Grund ärztlicher Untersuchung von der Dauer der Schwangerschaft überzeugt zu haben oder
 
 4. obwohl er die Frau in einem Fall des § 218a Abs. 1 nach § 219 beraten hat,
+
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft, wenn die Tat nicht in § 218 mit Strafe bedroht ist.
 
 (2) Die Schwangere ist nicht nach Absatz 1 strafbar.
 
@@ -3736,13 +4906,19 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 
 (3) Mittel oder Gegenstände, auf die sich die Tat bezieht, können eingezogen werden.
 
+> §§ 218 bis 219b (früher §§ 218 bis 219d): IdF d. Art. 13 Nr. 1 G v. 27.7.1992 I 1398 mWv 5.8.1992; Art. 13 Nr. 1 trat einstweilen nicht in Kraft gem. BVerfGE v. 4.8.1992 I 1585 - 2 BvO 16/92 u. a. -; die einstweilige Anordnung v. 4.8.1992 wurde nach BVerfGE v. 25.1.1993 I 270 wiederholt. § 219b: Anwendbar ab 16.6.1993 gem. Abschn. II Nr. 1 nach Maßgabe der Nr. 2 bis 9 der Entscheidungsformel gem. BVerfGE v. 28.5.1993 - 2 BvF 2/90 u. a. -
+
 ### § 219c — (weggefallen)
 
 -
 
+> § 219c: Aufgeh. durch Art. 13 Nr. 1 G v. 27.7.1992 I 1398 mWv 5.8.1992; Art. 13 Nr. 1 trat einstweilen nicht in Kraft gem. BVerfGE v. 4.8.1992 I 1585 - 2 BvO 16/92 u. a. -; die einstweilige Anordnung v. 4.8.1992 wurde nach BVerfGE v. 25.1.1993 I 270 wiederholt. § 219c: Aufhebung wirksam ab 16.6.1993 gem. Abschn. II Nr. 1 nach Maßgabe der Nr. 2 bis 9 der Entscheidungsformel gem. BVerfGE v. 28.5.1993 - 2 BvF 2/90 u. a. -
+
 ### § 219d — (weggefallen)
 
 -
+
+> § 219d: Aufgeh. durch Art. 13 Nr. 1 G v. 27.7.1992 I 1398 mWv 5.8.1992; Art. 13 Nr. 1 trat einstweilen nicht in Kraft gem. BVerfGE v. 4.8.1992 I 1585 - 2 BvO 16/92 u. a. -; die einstweilige Anordnung v. 4.8.1992 wurde nach BVerfGE v. 25.1.1993 I 270 wiederholt. § 219d: Aufhebung wirksam ab 16.6.1993 gem. Abschn. II Nr. 1 nach Maßgabe der Nr. 2 bis 9 der Entscheidungsformel gem. BVerfGE v. 28.5.1993 - 2 BvF 2/90 u. a. -
 
 ### § 220 — (weggefallen)
 
@@ -3760,6 +4936,8 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 
 2. in einer hilflosen Lage im Stich läßt, obwohl er ihn in seiner Obhut hat oder ihm sonst beizustehen verpflichtet ist,
 
+und ihn dadurch der Gefahr des Todes oder einer schweren Gesundheitsschädigung aussetzt, wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+
 (2) Auf Freiheitsstrafe von einem Jahr bis zu zehn Jahren ist zu erkennen, wenn der Täter
 
 1. die Tat gegen sein Kind oder eine Person begeht, die ihm zur Erziehung oder zur Betreuung in der Lebensführung anvertraut ist, oder
@@ -3774,8 +4952,7 @@ War der Totschläger ohne eigene Schuld durch eine ihm oder einem Angehörigen z
 
 Wer durch Fahrlässigkeit den Tod eines Menschen verursacht, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
-## Siebzehnter Abschnitt: Straftaten gegen die
-körperliche Unversehrtheit
+## Siebzehnter Abschnitt: Straftaten gegen die körperliche Unversehrtheit
 
 ### § 223 — Körperverletzung
 
@@ -3797,6 +4974,8 @@ körperliche Unversehrtheit
 
 5. mittels einer das Leben gefährdenden Behandlung
 
+begeht, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren, in minder schweren Fällen mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+
 (2) Der Versuch ist strafbar.
 
 ### § 225 — Mißhandlung von Schutzbefohlenen
@@ -3811,6 +4990,8 @@ körperliche Unversehrtheit
 
 4. ihm im Rahmen eines Dienst- oder Arbeitsverhältnisses untergeordnet ist,
 
+quält oder roh mißhandelt, oder wer durch böswillige Vernachlässigung seiner Pflicht, für sie zu sorgen, sie an der Gesundheit schädigt, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) Auf Freiheitsstrafe nicht unter einem Jahr ist zu erkennen, wenn der Täter die schutzbefohlene Person durch die Tat in die Gefahr
@@ -3818,6 +4999,8 @@ körperliche Unversehrtheit
 1. des Todes oder einer schweren Gesundheitsschädigung oder
 
 2. einer erheblichen Schädigung der körperlichen oder seelischen Entwicklung
+
+bringt.
 
 (4) In minder schweren Fällen des Absatzes 1 ist auf Freiheitsstrafe von drei Monaten bis zu fünf Jahren, in minder schweren Fällen des Absatzes 3 auf Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu erkennen.
 
@@ -3830,6 +5013,8 @@ körperliche Unversehrtheit
 2. ein wichtiges Glied des Körpers verliert oder dauernd nicht mehr gebrauchen kann oder
 
 3. in erheblicher Weise dauernd entstellt wird oder in Siechtum, Lähmung oder geistige Krankheit oder Behinderung verfällt,
+
+so ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.
 
 (2) Verursacht der Täter eine der in Absatz 1 bezeichneten Folgen absichtlich oder wissentlich, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren.
 
@@ -3867,18 +5052,27 @@ Wer durch Fahrlässigkeit die Körperverletzung einer anderen Person verursacht,
 
 (2) Nach Absatz 1 ist nicht strafbar, wer an der Schlägerei oder dem Angriff beteiligt war, ohne daß ihm dies vorzuwerfen ist.
 
-## Achtzehnter Abschnitt: Straftaten gegen die
-persönliche Freiheit
+## Achtzehnter Abschnitt: Straftaten gegen die persönliche Freiheit
 
 ### § 232 — Menschenhandel
 
 (1) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren wird bestraft, wer eine andere Person unter Ausnutzung ihrer persönlichen oder wirtschaftlichen Zwangslage oder ihrer Hilflosigkeit, die mit dem Aufenthalt in einem fremden Land verbunden ist, oder wer eine andere Person unter einundzwanzig Jahren anwirbt, befördert, weitergibt, beherbergt oder aufnimmt, wenn
 
-1. diese Person ausgebeutet werden soll a)bei der Ausübung der Prostitution oder bei der Vornahme sexueller Handlungen an oder vor dem Täter oder einer dritten Person oder bei der Duldung sexueller Handlungen an sich selbst durch den Täter oder eine dritte Person,b)durch eine Beschäftigung,c)bei der Ausübung der Bettelei oderd)bei der Begehung von mit Strafe bedrohten Handlungen durch diese Person, bei der Ausübung der Prostitution oder bei der Vornahme sexueller Handlungen an oder vor dem Täter oder einer dritten Person oder bei der Duldung sexueller Handlungen an sich selbst durch den Täter oder eine dritte Person, durch eine Beschäftigung, bei der Ausübung der Bettelei oder bei der Begehung von mit Strafe bedrohten Handlungen durch diese Person,
+1. diese Person ausgebeutet werden soll
+
+a) bei der Ausübung der Prostitution oder bei der Vornahme sexueller Handlungen an oder vor dem Täter oder einer dritten Person oder bei der Duldung sexueller Handlungen an sich selbst durch den Täter oder eine dritte Person,
+
+b) durch eine Beschäftigung,
+
+c) bei der Ausübung der Bettelei oder
+
+d) bei der Begehung von mit Strafe bedrohten Handlungen durch diese Person,
 
 2. diese Person in Sklaverei, Leibeigenschaft, Schuldknechtschaft oder in Verhältnissen, die dem entsprechen oder ähneln, gehalten werden soll oder
 
 3. dieser Person rechtswidrig ein Organ entnommen werden soll.
+
+Ausbeutung durch eine Beschäftigung im Sinne des Satzes 1 Nummer 1 Buchstabe b liegt vor, wenn die Beschäftigung aus rücksichtslosem Gewinnstreben zu Arbeitsbedingungen erfolgt, die in einem auffälligen Missverhältnis zu den Arbeitsbedingungen solcher Arbeitnehmer stehen, welche der gleichen oder einer vergleichbaren Beschäftigung nachgehen (ausbeuterische Beschäftigung).
 
 (2) Mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren wird bestraft, wer eine andere Person, die in der in Absatz 1 Satz 1 Nummer 1 bis 3 bezeichneten Weise ausgebeutet werden soll,
 
@@ -3893,6 +5087,8 @@ persönliche Freiheit
 2. der Täter das Opfer bei der Tat körperlich schwer misshandelt oder durch die Tat oder eine während der Tat begangene Handlung wenigstens leichtfertig in die Gefahr des Todes oder einer schweren Gesundheitsschädigung bringt oder
 
 3. der Täter gewerbsmäßig handelt oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung solcher Taten verbunden hat.
+
+In den Fällen des Absatzes 2 ist auf Freiheitsstrafe von einem Jahr bis zu zehn Jahren zu erkennen, wenn einer der in Satz 1 Nummer 1 bis 3 bezeichneten Umstände vorliegt.
 
 (4) In den Fällen der Absätze 1, 2 und 3 Satz 1 ist der Versuch strafbar.
 
@@ -3917,6 +5113,8 @@ persönliche Freiheit
 1. eines Menschenhandels nach § 232 Absatz 1 Satz 1 Nummer 1 Buchstabe a, auch in Verbindung mit § 232 Absatz 2, oder
 
 2. einer Tat nach den Absätzen 1 bis 5
+
+geworden ist und der Prostitution nachgeht, gegen Entgelt sexuelle Handlungen vornimmt oder von ihr an sich vornehmen lässt und dabei deren persönliche oder wirtschaftliche Zwangslage oder deren Hilflosigkeit, die mit dem Aufenthalt in einem fremden Land verbunden ist, ausnutzt. Verkennt der Täter bei der sexuellen Handlung zumindest leichtfertig die Umstände des Satzes 1 Nummer 1 oder 2 oder die persönliche oder wirtschaftliche Zwangslage des Opfers oder dessen Hilfslosigkeit, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe. Nach den Sätzen 1 und 2 wird nicht bestraft, wer eine Tat nach Satz 1 Nummer 1 oder 2, die zum Nachteil der Person, die nach Satz 1 der Prostitution nachgeht, begangen wurde, freiwillig bei der zuständigen Behörde anzeigt oder freiwillig eine solche Anzeige veranlasst, wenn nicht diese Tat zu diesem Zeitpunkt ganz oder zum Teil bereits entdeckt war und der Täter dies wusste oder bei verständiger Würdigung der Sachlage damit rechnen musste.
 
 ### § 232b — Zwangsarbeit
 
@@ -3972,6 +5170,8 @@ persönliche Freiheit
 
 3. Vermietung von Räumen zum Wohnen an die auszubeutende Person.
 
+Satz 1 gilt nicht, wenn die Tat bereits nach anderen Vorschriften mit schwererer Strafe bedroht ist.
+
 ### § 233a — Ausbeutung unter Ausnutzung einer Freiheitsberaubung
 
 (1) Mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren wird bestraft, wer eine andere Person einsperrt oder auf andere Weise der Freiheit beraubt und sie in dieser Lage ausbeutet
@@ -4016,6 +5216,8 @@ In den Fällen der §§ 232, 232a Absatz 1 bis 5, der §§ 232b, 233 Absatz 1 bi
 
 2. das Schicksal oder den Verbleib einer Person verschleiert, die von einem Amtsträger oder im Auftrag oder mit Billigung eines Staates entführt oder sonst ihrer körperlichen Freiheit beraubt worden ist, oder die Auskunft darüber verweigert,
 
+und sie dadurch dem Schutz des Gesetzes entzieht.
+
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
 
 ### § 235 — Entziehung Minderjähriger
@@ -4025,6 +5227,8 @@ In den Fällen der §§ 232, 232a Absatz 1 bis 5, der §§ 232b, 233 Absatz 1 bi
 1. eine Person unter achtzehn Jahren mit Gewalt, durch Drohung mit einem empfindlichen Übel oder durch List oder
 
 2. ein Kind, ohne dessen Angehöriger zu sein,
+
+den Eltern, einem Elternteil, dem Vormund oder dem Pfleger entzieht oder vorenthält.
 
 (2) Ebenso wird bestraft, wer ein Kind den Eltern, einem Elternteil, dem Vormund oder dem Pfleger
 
@@ -4056,6 +5260,8 @@ In den Fällen der §§ 232, 232a Absatz 1 bis 5, der §§ 232b, 233 Absatz 1 bi
 
 2. eine Vermittlungstätigkeit ausübt, die zum Ziel hat, daß ein Dritter eine Person unter achtzehn Jahren auf Dauer bei sich aufnimmt,
 
+und dabei gegen Entgelt oder in der Absicht handelt, sich oder einen Dritten zu bereichern, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Ebenso wird bestraft, wer als Vermittler der Adoption einer Person unter achtzehn Jahren einer Person für die Erteilung der erforderlichen Zustimmung zur Adoption ein Entgelt gewährt. Bewirkt der Täter in den Fällen des Satzes 1, daß die vermittelte Person in das Inland oder in das Ausland verbracht wird, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
+
 (3) Der Versuch ist strafbar.
 
 (4) Auf Freiheitsstrafe von sechs Monaten bis zu zehn Jahren ist zu erkennen, wenn der Täter
@@ -4084,7 +5290,11 @@ In den Fällen der §§ 232, 232a Absatz 1 bis 5, der §§ 232b, 233 Absatz 1 bi
 
 2. unter Verwendung von Telekommunikationsmitteln oder sonstigen Mitteln der Kommunikation oder über Dritte Kontakt zu dieser Person herzustellen versucht,
 
-3. unter missbräuchlicher Verwendung von personenbezogenen Daten dieser Person a)Bestellungen von Waren oder Dienstleistungen für sie aufgibt oderb)Dritte veranlasst, Kontakt mit ihr aufzunehmen, Bestellungen von Waren oder Dienstleistungen für sie aufgibt oder Dritte veranlasst, Kontakt mit ihr aufzunehmen,
+3. unter missbräuchlicher Verwendung von personenbezogenen Daten dieser Person
+
+a) Bestellungen von Waren oder Dienstleistungen für sie aufgibt oder
+
+b) Dritte veranlasst, Kontakt mit ihr aufzunehmen,
 
 4. diese Person mit der Verletzung von Leben, körperlicher Unversehrtheit, Gesundheit oder Freiheit ihrer selbst, eines ihrer Angehörigen oder einer anderen ihr nahestehenden Person bedroht,
 
@@ -4218,7 +5428,11 @@ In den Fällen der §§ 239a und 239b kann das Gericht Führungsaufsicht anordne
 
 (1) Mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren wird bestraft, wer
 
-1. einen Diebstahl begeht, bei dem er oder ein anderer Beteiligtera)eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt,b)sonst ein Werkzeug oder Mittel bei sich führt, um den Widerstand einer anderen Person durch Gewalt oder Drohung mit Gewalt zu verhindern oder zu überwinden, eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt, sonst ein Werkzeug oder Mittel bei sich führt, um den Widerstand einer anderen Person durch Gewalt oder Drohung mit Gewalt zu verhindern oder zu überwinden,
+1. einen Diebstahl begeht, bei dem er oder ein anderer Beteiligter
+
+a) eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt,
+
+b) sonst ein Werkzeug oder Mittel bei sich führt, um den Widerstand einer anderen Person durch Gewalt oder Drohung mit Gewalt zu verhindern oder zu überwinden,
 
 2. als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Raub oder Diebstahl verbunden hat, unter Mitwirkung eines anderen Bandenmitglieds stiehlt oder
 
@@ -4294,7 +5508,13 @@ Der Diebstahl und die Unterschlagung geringwertiger Sachen werden in den Fällen
 
 (1) Auf Freiheitsstrafe nicht unter drei Jahren ist zu erkennen, wenn
 
-1. der Täter oder ein anderer Beteiligter am Rauba)eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt, b)sonst ein Werkzeug oder Mittel bei sich führt, um den Widerstand einer anderen Person durch Gewalt oder Drohung mit Gewalt zu verhindern oder zu überwinden, c)eine andere Person durch die Tat in die Gefahr einer schweren Gesundheitsschädigung bringt oder eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt, sonst ein Werkzeug oder Mittel bei sich führt, um den Widerstand einer anderen Person durch Gewalt oder Drohung mit Gewalt zu verhindern oder zu überwinden, eine andere Person durch die Tat in die Gefahr einer schweren Gesundheitsschädigung bringt oder
+1. der Täter oder ein anderer Beteiligter am Raub
+
+a) eine Waffe oder ein anderes gefährliches Werkzeug bei sich führt,
+
+b) sonst ein Werkzeug oder Mittel bei sich führt, um den Widerstand einer anderen Person durch Gewalt oder Drohung mit Gewalt zu verhindern oder zu überwinden,
+
+c) eine andere Person durch die Tat in die Gefahr einer schweren Gesundheitsschädigung bringt oder
 
 2. der Täter den Raub als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Raub oder Diebstahl verbunden hat, unter Mitwirkung eines anderen Bandenmitglieds begeht.
 
@@ -4304,7 +5524,11 @@ Der Diebstahl und die Unterschlagung geringwertiger Sachen werden in den Fällen
 
 2. in den Fällen des Absatzes 1 Nr. 2 eine Waffe bei sich führt oder
 
-3. eine andere Persona)bei der Tat körperlich schwer mißhandelt oder b)durch die Tat in die Gefahr des Todes bringt. bei der Tat körperlich schwer mißhandelt oder durch die Tat in die Gefahr des Todes bringt.
+3. eine andere Person
+
+a) bei der Tat körperlich schwer mißhandelt oder
+
+b) durch die Tat in die Gefahr des Todes bringt.
 
 (3) In minder schweren Fällen der Absätze 1 und 2 ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.
 
@@ -4388,6 +5612,8 @@ In den Fällen der §§ 249 bis 255 kann das Gericht Führungsaufsicht anordnen 
 
 2. als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Raub, Diebstahl oder Hehlerei verbunden hat,
 
+begeht.
+
 (2) Der Versuch ist strafbar.
 
 (3) (weggefallen)
@@ -4412,6 +5638,8 @@ In den Fällen der §§ 249 bis 255 kann das Gericht Führungsaufsicht anordnen 
 
 4. verwahrt oder für sich oder einen Dritten verwendet, wenn er dessen Herkunft zu dem Zeitpunkt gekannt hat, zu dem er ihn erlangt hat,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. In den Fällen des Satzes 1 Nummer 3 und 4 gilt dies nicht in Bezug auf einen Gegenstand, den ein Dritter zuvor erlangt hat, ohne hierdurch eine rechtswidrige Tat zu begehen. Wer als Strafverteidiger ein Honorar für seine Tätigkeit annimmt, handelt in den Fällen des Satzes 1 Nummer 3 und 4 nur dann vorsätzlich, wenn er zu dem Zeitpunkt der Annahme des Honorars sichere Kenntnis von dessen Herkunft hatte.
+
 (2) Ebenso wird bestraft, wer Tatsachen, die für das Auffinden, die Einziehung oder die Ermittlung der Herkunft eines Gegenstands nach Absatz 1 von Bedeutung sein können, verheimlicht oder verschleiert.
 
 (3) Der Versuch ist strafbar.
@@ -4434,7 +5662,23 @@ In den Fällen der §§ 249 bis 255 kann das Gericht Führungsaufsicht anordnen 
 
 1. am Tatort mit Strafe bedroht ist oder
 
-2. nach einer der folgenden Vorschriften und Übereinkommen der Europäischen Union mit Strafe zu bedrohen ist: a)Artikel 2 oder Artikel 3 des Übereinkommens vom 26. Mai 1997 aufgrund von Artikel K.3 Absatz 2 Buchstabe c des Vertrags über die Europäische Union über die Bekämpfung der Bestechung, an der Beamte der Europäischen Gemeinschaften oder der Mitgliedstaaten der Europäischen Union beteiligt sind (BGBl. 2002 II S. 2727, 2729),b)Artikel 1 des Rahmenbeschlusses 2002/946/JI des Rates vom 28. November 2002 betreffend die Verstärkung des strafrechtlichen Rahmens für die Bekämpfung der Beihilfe zur unerlaubten Ein- und Durchreise und zum unerlaubten Aufenthalt (ABl. L 328 vom 5.12.2002, S. 1),c)Artikel 2 oder Artikel 3 des Rahmenbeschlusses 2003/568/JI des Rates vom 22. Juli 2003 zur Bekämpfung der Bestechung im privaten Sektor (ABl. L 192 vom 31.7.2003, S. 54),d)Artikel 2 oder Artikel 3 des Rahmenbeschlusses 2004/757/JI des Rates vom 25. Oktober 2004 zur Festlegung von Mindestvorschriften über die Tatbestandsmerkmale strafbarer Handlungen und die Strafen im Bereich des illegalen Drogenhandels (ABl. L 335 vom 11.11.2004, S. 8), der zuletzt durch die Delegierte Richtlinie (EU) 2019/369 (ABl. L 66 vom 7.3.2019, S. 3) geändert worden ist,e)Artikel 2 Buchstabe a des Rahmenbeschlusses 2008/841/JI des Rates vom 24. Oktober 2008 zur Bekämpfung der organisierten Kriminalität (ABl. L 300 vom 11.11.2008, S. 42),f)Artikel 2 oder Artikel 3 der Richtlinie 2011/36/EU des Europäischen Parlaments und des Rates vom 5. April 2011 zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI des Rates (ABl. L 101 vom 15.4.2011, S. 1),g)den Artikeln 3 bis 8 der Richtlinie 2011/93/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates (ABl. L 335 vom 17.12.2011, S. 1; L 18 vom 21.1.2012, S. 7) oderh)den Artikeln 4 bis 9 Absatz 1 und 2 Buchstabe b oder den Artikeln 10 bis 14 der Richtlinie (EU) 2017/541 des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates (ABl. L 88 vom 31.3.2017, S. 6). Artikel 2 oder Artikel 3 des Übereinkommens vom 26. Mai 1997 aufgrund von Artikel K.3 Absatz 2 Buchstabe c des Vertrags über die Europäische Union über die Bekämpfung der Bestechung, an der Beamte der Europäischen Gemeinschaften oder der Mitgliedstaaten der Europäischen Union beteiligt sind (BGBl. 2002 II S. 2727, 2729), Artikel 1 des Rahmenbeschlusses 2002/946/JI des Rates vom 28. November 2002 betreffend die Verstärkung des strafrechtlichen Rahmens für die Bekämpfung der Beihilfe zur unerlaubten Ein- und Durchreise und zum unerlaubten Aufenthalt (ABl. L 328 vom 5.12.2002, S. 1), Artikel 2 oder Artikel 3 des Rahmenbeschlusses 2003/568/JI des Rates vom 22. Juli 2003 zur Bekämpfung der Bestechung im privaten Sektor (ABl. L 192 vom 31.7.2003, S. 54), Artikel 2 oder Artikel 3 des Rahmenbeschlusses 2004/757/JI des Rates vom 25. Oktober 2004 zur Festlegung von Mindestvorschriften über die Tatbestandsmerkmale strafbarer Handlungen und die Strafen im Bereich des illegalen Drogenhandels (ABl. L 335 vom 11.11.2004, S. 8), der zuletzt durch die Delegierte Richtlinie (EU) 2019/369 (ABl. L 66 vom 7.3.2019, S. 3) geändert worden ist, Artikel 2 Buchstabe a des Rahmenbeschlusses 2008/841/JI des Rates vom 24. Oktober 2008 zur Bekämpfung der organisierten Kriminalität (ABl. L 300 vom 11.11.2008, S. 42), Artikel 2 oder Artikel 3 der Richtlinie 2011/36/EU des Europäischen Parlaments und des Rates vom 5. April 2011 zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI des Rates (ABl. L 101 vom 15.4.2011, S. 1), den Artikeln 3 bis 8 der Richtlinie 2011/93/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates (ABl. L 335 vom 17.12.2011, S. 1; L 18 vom 21.1.2012, S. 7) oder den Artikeln 4 bis 9 Absatz 1 und 2 Buchstabe b oder den Artikeln 10 bis 14 der Richtlinie (EU) 2017/541 des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates (ABl. L 88 vom 31.3.2017, S. 6).
+2. nach einer der folgenden Vorschriften und Übereinkommen der Europäischen Union mit Strafe zu bedrohen ist:
+
+a) Artikel 2 oder Artikel 3 des Übereinkommens vom 26. Mai 1997 aufgrund von Artikel K.3 Absatz 2 Buchstabe c des Vertrags über die Europäische Union über die Bekämpfung der Bestechung, an der Beamte der Europäischen Gemeinschaften oder der Mitgliedstaaten der Europäischen Union beteiligt sind (BGBl. 2002 II S. 2727, 2729),
+
+b) Artikel 1 des Rahmenbeschlusses 2002/946/JI des Rates vom 28. November 2002 betreffend die Verstärkung des strafrechtlichen Rahmens für die Bekämpfung der Beihilfe zur unerlaubten Ein- und Durchreise und zum unerlaubten Aufenthalt (ABl. L 328 vom 5.12.2002, S. 1),
+
+c) Artikel 2 oder Artikel 3 des Rahmenbeschlusses 2003/568/JI des Rates vom 22. Juli 2003 zur Bekämpfung der Bestechung im privaten Sektor (ABl. L 192 vom 31.7.2003, S. 54),
+
+d) Artikel 2 oder Artikel 3 des Rahmenbeschlusses 2004/757/JI des Rates vom 25. Oktober 2004 zur Festlegung von Mindestvorschriften über die Tatbestandsmerkmale strafbarer Handlungen und die Strafen im Bereich des illegalen Drogenhandels (ABl. L 335 vom 11.11.2004, S. 8), der zuletzt durch die Delegierte Richtlinie (EU) 2019/369 (ABl. L 66 vom 7.3.2019, S. 3) geändert worden ist,
+
+e) Artikel 2 Buchstabe a des Rahmenbeschlusses 2008/841/JI des Rates vom 24. Oktober 2008 zur Bekämpfung der organisierten Kriminalität (ABl. L 300 vom 11.11.2008, S. 42),
+
+f) Artikel 2 oder Artikel 3 der Richtlinie 2011/36/EU des Europäischen Parlaments und des Rates vom 5. April 2011 zur Verhütung und Bekämpfung des Menschenhandels und zum Schutz seiner Opfer sowie zur Ersetzung des Rahmenbeschlusses 2002/629/JI des Rates (ABl. L 101 vom 15.4.2011, S. 1),
+
+g) den Artikeln 3 bis 8 der Richtlinie 2011/93/EU des Europäischen Parlaments und des Rates vom 13. Dezember 2011 zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates (ABl. L 335 vom 17.12.2011, S. 1; L 18 vom 21.1.2012, S. 7) oder
+
+h) den Artikeln 4 bis 9 Absatz 1 und 2 Buchstabe b oder den Artikeln 10 bis 14 der Richtlinie (EU) 2017/541 des Europäischen Parlaments und des Rates vom 15. März 2017 zur Terrorismusbekämpfung und zur Ersetzung des Rahmenbeschlusses 2002/475/JI des Rates und zur Änderung des Beschlusses 2005/671/JI des Rates (ABl. L 88 vom 31.3.2017, S. 6).
 
 (10) Gegenstände, auf die sich die Straftat bezieht, können eingezogen werden. § 74a ist anzuwenden. Die §§ 73 bis 73e bleiben unberührt und gehen einer Einziehung nach § 74 Absatz 2, auch in Verbindung mit den §§ 74a und 74c, vor.
 
@@ -4482,6 +5726,8 @@ In den Fällen der §§ 259 bis 261 kann das Gericht Führungsaufsicht anordnen 
 
 2. Passwörter oder sonstige Sicherungscodes, die zur Begehung einer solchen Tat geeignet sind, herstellt, sich oder einem anderen verschafft, feilhält, verwahrt oder einem anderen überlässt,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (4) In den Fällen des Absatzes 3 gilt § 149 Abs. 2 und 3 entsprechend.
 
 ### § 264 — Subventionsbetrug
@@ -4516,9 +5762,15 @@ In den Fällen der §§ 259 bis 261 kann das Gericht Führungsaufsicht anordnen 
 
 (8) Subvention im Sinne dieser Vorschrift ist
 
-1. eine Leistung aus öffentlichen Mitteln nach Bundes- oder Landesrecht an Betriebe oder Unternehmen, die wenigstens zum Teila)ohne marktmäßige Gegenleistung gewährt wird undb)der Förderung der Wirtschaft dienen soll; ohne marktmäßige Gegenleistung gewährt wird und der Förderung der Wirtschaft dienen soll;
+1. eine Leistung aus öffentlichen Mitteln nach Bundes- oder Landesrecht an Betriebe oder Unternehmen, die wenigstens zum Teil
+
+a) ohne marktmäßige Gegenleistung gewährt wird und
+
+b) der Förderung der Wirtschaft dienen soll;
 
 2. eine Leistung aus öffentlichen Mitteln nach dem Recht der Europäischen Union, die wenigstens zum Teil ohne marktmäßige Gegenleistung gewährt wird.
+
+Betrieb oder Unternehmen im Sinne des Satzes 1 Nr. 1 ist auch das öffentliche Unternehmen.
 
 (9) Subventionserheblich im Sinne des Absatzes 1 sind Tatsachen,
 
@@ -4533,6 +5785,8 @@ In den Fällen der §§ 259 bis 261 kann das Gericht Führungsaufsicht anordnen 
 1. dem Vertrieb von Wertpapieren, Bezugsrechten oder von Anteilen, die eine Beteiligung an dem Ergebnis eines Unternehmens gewähren sollen, oder
 
 2. dem Angebot, die Einlage auf solche Anteile zu erhöhen,
+
+in Prospekten oder in Darstellungen oder Übersichten über den Vermögensstand hinsichtlich der für die Entscheidung über den Erwerb oder die Erhöhung erheblichen Umstände gegenüber einem größeren Kreis von Personen unrichtige vorteilhafte Angaben macht oder nachteilige Tatsachen verschweigt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Absatz 1 gilt entsprechend, wenn sich die Tat auf Anteile an einem Vermögen bezieht, das ein Unternehmen im eigenen Namen, jedoch für fremde Rechnung verwaltet.
 
@@ -4556,9 +5810,17 @@ In den Fällen der §§ 259 bis 261 kann das Gericht Führungsaufsicht anordnen 
 
 (1) Wer einem Betrieb oder Unternehmen im Zusammenhang mit einem Antrag auf Gewährung, Belassung oder Veränderung der Bedingungen eines Kredits für einen Betrieb oder ein Unternehmen oder einen vorgetäuschten Betrieb oder ein vorgetäuschtes Unternehmen
 
-1. über wirtschaftliche Verhältnissea)unrichtige oder unvollständige Unterlagen, namentlich Bilanzen, Gewinn- und Verlustrechnungen, Vermögensübersichten oder Gutachten vorlegt oderb)schriftlich unrichtige oder unvollständige Angaben macht, unrichtige oder unvollständige Unterlagen, namentlich Bilanzen, Gewinn- und Verlustrechnungen, Vermögensübersichten oder Gutachten vorlegt oder schriftlich unrichtige oder unvollständige Angaben macht, die für den Kreditnehmer vorteilhaft und für die Entscheidung über einen solchen Antrag erheblich sind, oder
+1. über wirtschaftliche Verhältnisse
+
+a) unrichtige oder unvollständige Unterlagen, namentlich Bilanzen, Gewinn- und Verlustrechnungen, Vermögensübersichten oder Gutachten vorlegt oder
+
+b) schriftlich unrichtige oder unvollständige Angaben macht,
+
+die für den Kreditnehmer vorteilhaft und für die Entscheidung über einen solchen Antrag erheblich sind, oder
 
 2. solche Verschlechterungen der in den Unterlagen oder Angaben dargestellten wirtschaftlichen Verhältnisse bei der Vorlage nicht mitteilt, die für die Entscheidung über einen solchen Antrag erheblich sind,
+
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Nach Absatz 1 wird nicht bestraft, wer freiwillig verhindert, daß der Kreditgeber auf Grund der Tat die beantragte Leistung erbringt. Wird die Leistung ohne Zutun des Täters nicht erbracht, so wird er straflos, wenn er sich freiwillig und ernsthaft bemüht, das Erbringen der Leistung zu verhindern.
 
@@ -4630,6 +5892,8 @@ In besonders schweren Fällen wird eine Tat nach den §§ 265c und 265d mit Frei
 
 2. die für den Einzug der Beiträge zuständige Stelle pflichtwidrig über sozialversicherungsrechtlich erhebliche Tatsachen in Unkenntnis lässt
 
+und dadurch dieser Stelle vom Arbeitgeber zu tragende Beiträge zur Sozialversicherung einschließlich der Arbeitsförderung, unabhängig davon, ob Arbeitsentgelt gezahlt wird, vorenthält.
+
 (3) Wer als Arbeitgeber sonst Teile des Arbeitsentgelts, die er für den Arbeitnehmer an einen anderen zu zahlen hat, dem Arbeitnehmer einbehält, sie jedoch an den anderen nicht zahlt und es unterlässt, den Arbeitnehmer spätestens im Zeitpunkt der Fälligkeit oder unverzüglich danach über das Unterlassen der Zahlung an den anderen zu unterrichten, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Satz 1 gilt nicht für Teile des Arbeitsentgelts, die als Lohnsteuer einbehalten werden.
 
 (4) In besonders schweren Fällen der Absätze 1 und 2 ist die Strafe Freiheitsstrafe von sechs Monaten bis zu zehn Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter
@@ -4651,6 +5915,8 @@ In besonders schweren Fällen wird eine Tat nach den §§ 265c und 265d mit Frei
 1. die Höhe der vorenthaltenen Beiträge mitteilt und
 
 2. darlegt, warum die fristgemäße Zahlung nicht möglich ist, obwohl er sich darum ernsthaft bemüht hat.
+
+Liegen die Voraussetzungen des Satzes 1 vor und werden die Beiträge dann nachträglich innerhalb der von der Einzugsstelle bestimmten angemessenen Frist entrichtet, wird der Täter insoweit nicht bestraft. In den Fällen des Absatzes 3 gelten die Sätze 1 und 2 entsprechend.
 
 ### § 266b — Mißbrauch von Scheck- und Kreditkarten
 
@@ -4685,6 +5951,8 @@ In besonders schweren Fällen wird eine Tat nach den §§ 265c und 265d mit Frei
 1. eine unechte technische Aufzeichnung herstellt oder eine technische Aufzeichnung verfälscht oder
 
 2. eine unechte oder verfälschte technische Aufzeichnung gebraucht,
+
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (2) Technische Aufzeichnung ist eine Darstellung von Daten, Meß- oder Rechenwerten, Zuständen oder Geschehensabläufen, die durch ein technisches Gerät ganz oder zum Teil selbsttätig bewirkt wird, den Gegenstand der Aufzeichnung allgemein oder für Eingeweihte erkennen läßt und zum Beweis einer rechtlich erheblichen Tatsache bestimmt ist, gleichviel ob ihr die Bestimmung schon bei der Herstellung oder erst später gegeben wird.
 
@@ -4728,6 +5996,8 @@ Der Täuschung im Rechtsverkehr steht die fälschliche Beeinflussung einer Daten
 
 2. einen derart veränderten amtlichen Ausweis gebraucht,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft, wenn die Tat nicht in § 267 oder § 274 mit Strafe bedroht ist.
+
 (2) Der Versuch ist strafbar.
 
 ### § 274 — Urkundenunterdrückung; Veränderung einer Grenzbezeichnung
@@ -4752,6 +6022,8 @@ Der Täuschung im Rechtsverkehr steht die fälschliche Beeinflussung einer Daten
 
 3. Vordrucke für amtliche Ausweise
 
+herstellt, sich oder einem anderen verschafft, feilhält, verwahrt, einem anderen überläßt oder einzuführen oder auszuführen unternimmt, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
+
 (1a) Wer die Herstellung eines unrichtigen Impfausweises vorbereitet, indem er in einem Blankett-Impfausweis eine nicht durchgeführte Schutzimpfung dokumentiert oder einen auf derartige Weise ergänzten Blankett-Impfausweis sich oder einem anderen verschafft, feilhält, verwahrt, einem anderen überlässt oder einzuführen oder auszuführen unternimmt, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 (2) Handelt der Täter gewerbsmäßig oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Straftaten nach Absatz 1 oder Absatz 1a verbunden hat, so ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
@@ -4765,6 +6037,8 @@ Der Täuschung im Rechtsverkehr steht die fälschliche Beeinflussung einer Daten
 1. einzuführen oder auszuführen unternimmt oder
 
 2. in der Absicht, dessen Gebrauch zur Täuschung im Rechtsverkehr zu ermöglichen, sich oder einem anderen verschafft, verwahrt oder einem anderen überläßt,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 (2) Handelt der Täter gewerbsmäßig oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung von Straftaten nach Absatz 1 verbunden hat, so ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
 
@@ -4820,7 +6094,11 @@ Gegenstände, auf die sich eine Straftat nach § 267, § 268, § 271 Abs. 2 und 
 
 6. Handelsbücher oder sonstige Unterlagen, zu deren Aufbewahrung ein Kaufmann nach Handelsrecht verpflichtet ist, vor Ablauf der für Buchführungspflichtige bestehenden Aufbewahrungsfristen beiseite schafft, verheimlicht, zerstört oder beschädigt und dadurch die Übersicht über seinen Vermögensstand erschwert,
 
-7. entgegen dem Handelsrechta)Bilanzen so aufstellt, daß die Übersicht über seinen Vermögensstand erschwert wird, oder b)es unterläßt, die Bilanz seines Vermögens oder das Inventar in der vorgeschriebenen Zeit aufzustellen, oder Bilanzen so aufstellt, daß die Übersicht über seinen Vermögensstand erschwert wird, oder es unterläßt, die Bilanz seines Vermögens oder das Inventar in der vorgeschriebenen Zeit aufzustellen, oder
+7. entgegen dem Handelsrecht
+
+a) Bilanzen so aufstellt, daß die Übersicht über seinen Vermögensstand erschwert wird, oder
+
+b) es unterläßt, die Bilanz seines Vermögens oder das Inventar in der vorgeschriebenen Zeit aufzustellen, oder
 
 8. in einer anderen, den Anforderungen einer ordnungsgemäßen Wirtschaft grob widersprechenden Weise seinen Vermögensstand verringert oder seine wirklichen geschäftlichen Verhältnisse verheimlicht oder verschleiert.
 
@@ -4834,11 +6112,15 @@ Gegenstände, auf die sich eine Straftat nach § 267, § 268, § 271 Abs. 2 und 
 
 2. des Absatzes 2 die Überschuldung oder Zahlungsunfähigkeit leichtfertig verursacht,
 
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
+
 (5) Wer in den Fällen
 
 1. des Absatzes 1 Nr. 2, 5 oder 7 fahrlässig handelt und die Überschuldung oder die drohende oder eingetretene Zahlungsunfähigkeit wenigstens fahrlässig nicht kennt oder
 
 2. des Absatzes 2 in Verbindung mit Absatz 1 Nr. 2, 5 oder 7 fahrlässig handelt und die Überschuldung oder Zahlungsunfähigkeit wenigstens leichtfertig verursacht,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 (6) Die Tat ist nur dann strafbar, wenn der Täter seine Zahlungen eingestellt hat oder über sein Vermögen das Insolvenzverfahren eröffnet oder der Eröffnungsantrag mangels Masse abgewiesen worden ist.
 
@@ -4858,7 +6140,11 @@ In besonders schweren Fällen des § 283 Abs. 1 bis 3 wird der Bankrott mit Frei
 
 2. Handelsbücher oder sonstige Unterlagen, zu deren Aufbewahrung er nach Handelsrecht verpflichtet ist, vor Ablauf der gesetzlichen Aufbewahrungsfristen beiseite schafft, verheimlicht, zerstört oder beschädigt und dadurch die Übersicht über seinen Vermögensstand erschwert,
 
-3. entgegen dem Handelsrechta)Bilanzen so aufstellt, daß die Übersicht über seinen Vermögensstand erschwert wird, oder b)es unterläßt, die Bilanz seines Vermögens oder das Inventar in der vorgeschriebenen Zeit aufzustellen. Bilanzen so aufstellt, daß die Übersicht über seinen Vermögensstand erschwert wird, oder es unterläßt, die Bilanz seines Vermögens oder das Inventar in der vorgeschriebenen Zeit aufzustellen.
+3. entgegen dem Handelsrecht
+
+a) Bilanzen so aufstellt, daß die Übersicht über seinen Vermögensstand erschwert wird, oder
+
+b) es unterläßt, die Bilanz seines Vermögens oder das Inventar in der vorgeschriebenen Zeit aufzustellen.
 
 (2) Wer in den Fällen des Absatzes 1 Nr. 1 oder 3 fahrlässig handelt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
@@ -4879,6 +6165,8 @@ In besonders schweren Fällen des § 283 Abs. 1 bis 3 wird der Bankrott mit Frei
 1. in Kenntnis der einem anderen drohenden Zahlungsunfähigkeit oder
 
 2. nach Zahlungseinstellung, in einem Insolvenzverfahren oder in einem Verfahren zur Herbeiführung der Entscheidung über die Eröffnung des Insolvenzverfahrens eines anderen
+
+Bestandteile des Vermögens eines anderen, die im Falle der Eröffnung des Insolvenzverfahrens zur Insolvenzmasse gehören, mit dessen Einwilligung oder zu dessen Gunsten beiseite schafft oder verheimlicht oder in einer den Anforderungen einer ordnungsgemäßen Wirtschaft widersprechenden Weise zerstört, beschädigt oder unbrauchbar macht.
 
 (2) Der Versuch ist strafbar.
 
@@ -4904,6 +6192,8 @@ In besonders schweren Fällen des § 283 Abs. 1 bis 3 wird der Bankrott mit Frei
 
 2. als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat,
 
+wird mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren bestraft.
+
 (4) Wer für ein öffentliches Glücksspiel (Absätze 1 und 2) wirbt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
 
 ### § 285 — Beteiligung am unerlaubten Glücksspiel
@@ -4914,8 +6204,7 @@ Wer sich an einem öffentlichen Glücksspiel (§ 284) beteiligt, wird mit Freihe
 
 In den Fällen der §§ 284 und 285 werden die Spieleinrichtungen und das auf dem Spieltisch oder in der Bank vorgefundene Geld eingezogen, wenn sie dem Täter oder Teilnehmer zur Zeit der Entscheidung gehören. Andernfalls können die Gegenstände eingezogen werden; § 74a ist anzuwenden.
 
-### § 287 — Unerlaubte Veranstaltung einer Lotterie oder einer
-Ausspielung
+### § 287 — Unerlaubte Veranstaltung einer Lotterie oder einer Ausspielung
 
 (1) Wer ohne behördliche Erlaubnis öffentliche Lotterien oder Ausspielungen beweglicher oder unbeweglicher Sachen veranstaltet, namentlich den Abschluß von Spielverträgen für eine öffentliche Lotterie oder Ausspielung anbietet oder auf den Abschluß solcher Spielverträge gerichtete Angebote annimmt, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
@@ -4951,6 +6240,8 @@ Ausspielung
 
 4. für die Vermittlung einer der vorbezeichneten Leistungen
 
+Vermögensvorteile versprechen oder gewähren läßt, die in einem auffälligen Mißverhältnis zu der Leistung oder deren Vermittlung stehen, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Wirken mehrere Personen als Leistende, Vermittler oder in anderer Weise mit und ergibt sich dadurch ein auffälliges Mißverhältnis zwischen sämtlichen Vermögensvorteilen und sämtlichen Gegenleistungen, so gilt Satz 1 für jeden, der die Zwangslage oder sonstige Schwäche des anderen für sich oder einen Dritten zur Erzielung eines übermäßigen Vermögensvorteils ausnutzt.
+
 (2) In besonders schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu zehn Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter
 
 1. durch die Tat den anderen in wirtschaftliche Not bringt,
@@ -4967,6 +6258,8 @@ Ausspielung
 
 2. eine Sache, die dem Jagdrecht unterliegt, sich oder einem Dritten zueignet, beschädigt oder zerstört,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (2) In besonders schweren Fällen ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn die Tat
 
 1. gewerbs- oder gewohnheitsmäßig,
@@ -4974,6 +6267,8 @@ Ausspielung
 2. zur Nachtzeit, in der Schonzeit, unter Anwendung von Schlingen oder in anderer nicht weidmännischer Weise oder
 
 3. von mehreren mit Schußwaffen ausgerüsteten Beteiligten gemeinschaftlich
+
+begangen wird.
 
 (3) Die Absätze 1 und 2 gelten nicht für die in einem Jagdbezirk zur Ausübung der Jagd befugten Personen hinsichtlich des Jagdrechts auf den zu diesem Jagdbezirk gehörenden nach § 6a des Bundesjagdgesetzes für befriedet erklärten Grundflächen.
 
@@ -4984,6 +6279,8 @@ Wer unter Verletzung fremden Fischereirechts oder Fischereiausübungsrechts
 1. fischt oder
 
 2. eine Sache, die dem Fischereirecht unterliegt, sich oder einem Dritten zueignet, beschädigt oder zerstört,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 ### § 294 — Strafantrag
 
@@ -5005,14 +6302,15 @@ Jagd- und Fischereigeräte, Hunde und andere Tiere, die der Täter oder Teilnehm
 
 2. für den Reeder oder den Schiffsführer die Gefahr einer Bestrafung
 
+verursacht, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
+
 (2) Ebenso wird bestraft, wer als Reeder ohne Wissen des Schiffsführers eine Sache an Bord eines deutschen Schiffes bringt oder nimmt, deren Beförderung für den Schiffsführer die Gefahr einer Bestrafung verursacht.
 
 (3) Absatz 1 Nr. 1 gilt auch für ausländische Schiffe, die ihre Ladung ganz oder zum Teil im Inland genommen haben.
 
 (4) Die Absätze 1 bis 3 sind entsprechend anzuwenden, wenn Sachen in Kraft- oder Luftfahrzeuge gebracht oder genommen werden. An die Stelle des Reeders und des Schiffsführers treten der Halter und der Führer des Kraft- oder Luftfahrzeuges.
 
-## Sechsundzwanzigster Abschnitt: Straftaten gegen
-den Wettbewerb
+## Sechsundzwanzigster Abschnitt: Straftaten gegen den Wettbewerb
 
 ### § 298 — Wettbewerbsbeschränkende Absprachen bei Ausschreibungen
 
@@ -5046,6 +6344,8 @@ Wer als Angehöriger eines Heilberufs, der für die Berufsausübung oder die Fü
 
 3. bei der Zuführung von Patienten oder Untersuchungsmaterial
 
+einen anderen im inländischen oder ausländischen Wettbewerb in unlauterer Weise bevorzuge, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 ### § 299b — Bestechung im Gesundheitswesen
 
 Wer einem Angehörigen eines Heilberufs im Sinne des § 299a im Zusammenhang mit dessen Berufsausübung einen Vorteil für diesen oder einen Dritten als Gegenleistung dafür anbietet, verspricht oder gewährt, dass er
@@ -5055,6 +6355,8 @@ Wer einem Angehörigen eines Heilberufs im Sinne des § 299a im Zusammenhang mit
 2. bei dem Bezug von Arznei- oder Hilfsmitteln oder von Medizinprodukten, die jeweils zur unmittelbaren Anwendung durch den Heilberufsangehörigen oder einen seiner Berufshelfer bestimmt sind, oder
 
 3. bei der Zuführung von Patienten oder Untersuchungsmaterial
+
+ihn oder einen anderen im inländischen oder ausländischen Wettbewerb in unlauterer Weise bevorzuge, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 ### § 300 — Besonders schwere Fälle der Bestechlichkeit und Bestechung im geschäftlichen Verkehr und im Gesundheitswesen
 
@@ -5100,6 +6402,8 @@ In besonders schweren Fällen wird eine Tat nach den §§ 299, 299a und 299b mit
 
 3. eine Datenverarbeitungsanlage oder einen Datenträger zerstört, beschädigt, unbrauchbar macht, beseitigt oder verändert,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (2) Handelt es sich um eine Datenverarbeitung, die für einen fremden Betrieb, ein fremdes Unternehmen oder eine Behörde von wesentlicher Bedeutung ist, ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
 (3) Der Versuch ist strafbar.
@@ -5142,10 +6446,11 @@ In den Fällen der §§ 303, 303a Abs. 1 und 2 sowie § 303b Abs. 1 bis 3 wird d
 
 3. ein Kraftfahrzeug der Polizei, der Bundeswehr, der Feuerwehr, des Katastrophenschutzes oder eines Rettungsdienstes
 
+ganz oder teilweise zerstört, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Der Versuch ist strafbar.
 
-## Achtundzwanzigster Abschnitt: Gemeingefährliche
-Straftaten
+## Achtundzwanzigster Abschnitt: Gemeingefährliche Straftaten
 
 ### § 306 — Brandstiftung
 
@@ -5163,6 +6468,8 @@ Straftaten
 
 6. land-, ernährungs- oder forstwirtschaftliche Anlagen oder Erzeugnisse
 
+in Brand setzt oder durch eine Brandlegung ganz oder teilweise zerstört, wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
+
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren.
 
 ### § 306a — Schwere Brandstiftung
@@ -5174,6 +6481,8 @@ Straftaten
 2. eine Kirche oder ein anderes der Religionsausübung dienendes Gebäude oder
 
 3. eine Räumlichkeit, die zeitweise dem Aufenthalt von Menschen dient, zu einer Zeit, in der Menschen sich dort aufzuhalten pflegen,
+
+in Brand setzt oder durch eine Brandlegung ganz oder teilweise zerstört.
 
 (2) Ebenso wird bestraft, wer eine in § 306 Abs. 1 Nr. 1 bis 6 bezeichnete Sache in Brand setzt oder durch eine Brandlegung ganz oder teilweise zerstört und dadurch einen anderen Menschen in die Gefahr einer Gesundheitsschädigung bringt.
 
@@ -5220,6 +6529,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 3. Wälder, Heiden oder Moore oder
 
 4. bestellte Felder oder leicht entzündliche Erzeugnisse der Landwirtschaft, die auf Feldern lagern,
+
+durch Rauchen, durch offenes Feuer oder Licht, durch Wegwerfen brennender oder glimmender Gegenstände oder in sonstiger Weise in Brandgefahr bringt, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) Ebenso wird bestraft, wer eine in Absatz 1 Nr. 1 bis 4 bezeichnete Sache in Brandgefahr bringt und dadurch Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet.
 
@@ -5275,6 +6586,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 3. ihm nicht gehörende Tiere oder Pflanzen von bedeutendem Wert zu schädigen,
 
+die Sache, das Gewässer, die Luft, den Boden, die Tiere oder Pflanzen einer ionisierenden Strahlung aussetzt, die geeignet ist, solche Beeinträchtigungen, Veränderungen oder Schäden hervorzurufen, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Der Versuch ist strafbar.
+
 ### § 310 — Vorbereitung eines Explosions- oder Strahlungsverbrechens
 
 (1) Wer zur Vorbereitung
@@ -5286,6 +6599,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 3. einer Straftat nach § 309 Abs. 1 oder
 
 4. einer Straftat nach § 309 Abs. 6
+
+Kernbrennstoffe, sonstige radioaktive Stoffe, Sprengstoffe oder die zur Ausführung der Tat erforderlichen besonderen Vorrichtungen herstellt, sich oder einem anderen verschafft, befördert, verwahrt oder einem anderen überläßt, wird in den Fällen der Nummer 1 mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren, in den Fällen der Nummer 2 und der Nummer 3 mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, in den Fällen der Nummer 4 mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (2) In minder schweren Fällen des Absatzes 1 Nr. 1 ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren.
 
@@ -5299,6 +6614,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 2. Kernspaltungsvorgänge bewirkt,
 
+die geeignet sind, Leib oder Leben eines anderen Menschen, fremde Sachen von bedeutendem Wert zu schädigen oder erhebliche Schäden an Tieren oder Pflanzen, Gewässern, der Luft oder dem Boden herbeizuführen, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) Wer fahrlässig
@@ -5306,6 +6623,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 1. beim Betrieb einer Anlage, insbesondere einer Betriebsstätte, eine Handlung im Sinne des Absatzes 1 in einer Weise begeht, die geeignet ist, eine Schädigung außerhalb des zur Anlage gehörenden Bereichs herbeizuführen oder
 
 2. in sonstigen Fällen des Absatzes 1 unter grober Verletzung verwaltungsrechtlicher Pflichten handelt,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 ### § 312 — Fehlerhafte Herstellung einer kerntechnischen Anlage
 
@@ -5325,6 +6644,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 2. leichtfertig handelt und die Gefahr fahrlässig verursacht,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 ### § 313 — Herbeiführen einer Überschwemmung
 
 (1) Wer eine Überschwemmung herbeiführt und dadurch Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
@@ -5339,6 +6660,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 2. Gegenstände, die zum öffentlichen Verkauf oder Verbrauch bestimmt sind,
 
+vergiftet oder ihnen gesundheitsschädliche Stoffe beimischt oder vergiftete oder mit gesundheitsschädlichen Stoffen vermischte Gegenstände im Sinne der Nummer 2 verkauft, feilhält oder sonst in den Verkehr bringt.
+
 (2) § 308 Absatz 2, 4 und 5 gilt entsprechend.
 
 ### § 314a — Tätige Reue
@@ -5349,11 +6672,37 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 1. in den Fällen des § 309 Abs. 1 oder § 314 Abs. 1 freiwillig die weitere Ausführung der Tat aufgibt oder sonst die Gefahr abwendet oder
 
-2. in den Fällen desa)§ 307 Abs. 2,b)§ 308 Absatz 1 und 6,c)§ 309 Abs. 6,d)§ 311 Abs. 1,e)§ 312 Abs. 1 und 6 Nr. 1,f)§ 313, auch in Verbindung mit § 308 Absatz 6, § 307 Abs. 2, § 308 Absatz 1 und 6, § 309 Abs. 6, § 311 Abs. 1, § 312 Abs. 1 und 6 Nr. 1, § 313, auch in Verbindung mit § 308 Absatz 6, freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht.
+2. in den Fällen des
+
+a) § 307 Abs. 2,
+
+b) § 308 Absatz 1 und 6,
+
+c) § 309 Abs. 6,
+
+d) § 311 Abs. 1,
+
+e) § 312 Abs. 1 und 6 Nr. 1,
+
+f) § 313, auch in Verbindung mit § 308 Absatz 6,
+
+freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht.
 
 (3) Nach den folgenden Vorschriften wird nicht bestraft, wer
 
-1. in den Fällen desa)§ 307 Abs. 4,b)§ 308 Absatz 7,c)§ 311 Abs. 3,d)§ 312 Abs. 6 Nr. 2,e)§ 313 Abs. 2 in Verbindung mit § 308 Absatz 7 § 307 Abs. 4, § 308 Absatz 7, § 311 Abs. 3, § 312 Abs. 6 Nr. 2, § 313 Abs. 2 in Verbindung mit § 308 Absatz 7 freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht, oder
+1. in den Fällen des
+
+a) § 307 Abs. 4,
+
+b) § 308 Absatz 7,
+
+c) § 311 Abs. 3,
+
+d) § 312 Abs. 6 Nr. 2,
+
+e) § 313 Abs. 2 in Verbindung mit § 308 Absatz 7
+
+freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht, oder
 
 2. in den Fällen des § 310 freiwillig die weitere Ausführung der Tat aufgibt oder sonst die Gefahr abwendet.
 
@@ -5371,11 +6720,17 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 4. einen ähnlichen, ebenso gefährlichen Eingriff vornimmt,
 
+und dadurch Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe von sechs Monaten bis zu zehn Jahren bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) Auf Freiheitsstrafe nicht unter einem Jahr ist zu erkennen, wenn der Täter
 
-1. in der Absicht handelt,a)einen Unglücksfall herbeizuführen oder b)eine andere Straftat zu ermöglichen oder zu verdecken, oder einen Unglücksfall herbeizuführen oder eine andere Straftat zu ermöglichen oder zu verdecken, oder
+1. in der Absicht handelt,
+
+a) einen Unglücksfall herbeizuführen oder
+
+b) eine andere Straftat zu ermöglichen oder zu verdecken, oder
 
 2. durch die Tat eine schwere Gesundheitsschädigung eines anderen Menschen oder eine Gesundheitsschädigung einer großen Zahl von Menschen verursacht.
 
@@ -5393,6 +6748,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 2. als Führer eines solchen Fahrzeugs oder als sonst für die Sicherheit Verantwortlicher durch grob pflichtwidriges Verhalten gegen Rechtsvorschriften zur Sicherung des Schienenbahn-, Schwebebahn-, Schiffs- oder Luftverkehrs verstößt
 
+und dadurch Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet.
+
 (2) In den Fällen des Absatzes 1 Nr. 1 ist der Versuch strafbar.
 
 (3) Wer in den Fällen des Absatzes 1
@@ -5400,6 +6757,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 1. die Gefahr fahrlässig verursacht oder
 
 2. fahrlässig handelt und die Gefahr fahrlässig verursacht,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 ### § 315b — Gefährliche Eingriffe in den Straßenverkehr
 
@@ -5410,6 +6769,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 2. Hindernisse bereitet oder
 
 3. einen ähnlichen, ebenso gefährlichen Eingriff vornimmt,
+
+und dadurch Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (2) Der Versuch ist strafbar.
 
@@ -5423,9 +6784,31 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 
 (1) Wer im Straßenverkehr
 
-1. ein Fahrzeug führt, obwohl era)infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel oder b)infolge geistiger oder körperlicher Mängel infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel oder infolge geistiger oder körperlicher Mängel nicht in der Lage ist, das Fahrzeug sicher zu führen, oder
+1. ein Fahrzeug führt, obwohl er
 
-2. grob verkehrswidrig und rücksichtslosa)die Vorfahrt nicht beachtet, b)falsch überholt oder sonst bei Überholvorgängen falsch fährt, c)an Fußgängerüberwegen falsch fährt, d)an unübersichtlichen Stellen, an Straßenkreuzungen, Straßeneinmündungen oder Bahnübergängen zu schnell fährt, e)an unübersichtlichen Stellen nicht die rechte Seite der Fahrbahn einhält, f)auf Autobahnen oder Kraftfahrstraßen wendet, rückwärts oder entgegen der Fahrtrichtung fährt oder dies versucht oder g)haltende oder liegengebliebene Fahrzeuge nicht auf ausreichende Entfernung kenntlich macht, obwohl das zur Sicherung des Verkehrs erforderlich ist, die Vorfahrt nicht beachtet, falsch überholt oder sonst bei Überholvorgängen falsch fährt, an Fußgängerüberwegen falsch fährt, an unübersichtlichen Stellen, an Straßenkreuzungen, Straßeneinmündungen oder Bahnübergängen zu schnell fährt, an unübersichtlichen Stellen nicht die rechte Seite der Fahrbahn einhält, auf Autobahnen oder Kraftfahrstraßen wendet, rückwärts oder entgegen der Fahrtrichtung fährt oder dies versucht oder haltende oder liegengebliebene Fahrzeuge nicht auf ausreichende Entfernung kenntlich macht, obwohl das zur Sicherung des Verkehrs erforderlich ist,
+a) infolge des Genusses alkoholischer Getränke oder anderer berauschender Mittel oder
+
+b) infolge geistiger oder körperlicher Mängel
+
+nicht in der Lage ist, das Fahrzeug sicher zu führen, oder
+
+2. grob verkehrswidrig und rücksichtslos
+
+a) die Vorfahrt nicht beachtet,
+
+b) falsch überholt oder sonst bei Überholvorgängen falsch fährt,
+
+c) an Fußgängerüberwegen falsch fährt,
+
+d) an unübersichtlichen Stellen, an Straßenkreuzungen, Straßeneinmündungen oder Bahnübergängen zu schnell fährt,
+
+e) an unübersichtlichen Stellen nicht die rechte Seite der Fahrbahn einhält,
+
+f) auf Autobahnen oder Kraftfahrstraßen wendet, rückwärts oder entgegen der Fahrtrichtung fährt oder dies versucht oder
+
+g) haltende oder liegengebliebene Fahrzeuge nicht auf ausreichende Entfernung kenntlich macht, obwohl das zur Sicherung des Verkehrs erforderlich ist,
+
+und dadurch Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (2) In den Fällen des Absatzes 1 Nr. 1 ist der Versuch strafbar.
 
@@ -5434,6 +6817,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 1. die Gefahr fahrlässig verursacht oder
 
 2. fahrlässig handelt und die Gefahr fahrlässig verursacht,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 ### § 315d — Verbotene Kraftfahrzeugrennen
 
@@ -5444,6 +6829,8 @@ Verursacht der Täter durch eine Brandstiftung nach den §§ 306 bis 306b wenigs
 2. als Kraftfahrzeugführer an einem nicht erlaubten Kraftfahrzeugrennen teilnimmt oder
 
 3. sich als Kraftfahrzeugführer mit nicht angepasster Geschwindigkeit und grob verkehrswidrig und rücksichtslos fortbewegt, um eine höchstmögliche Geschwindigkeit zu erreichen,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 (2) Wer in den Fällen des Absatzes 1 Nummer 2 oder 3 Leib oder Leben eines anderen Menschen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
@@ -5487,6 +6874,8 @@ Kraftfahrzeuge, auf die sich eine Tat nach § 315d Absatz 1 Nummer 2 oder Nummer
 
 3. einer der öffentlichen Ordnung oder Sicherheit dienenden Einrichtung oder Anlage
 
+dadurch verhindert oder stört, daß er eine dem Betrieb dienende Sache zerstört, beschädigt, beseitigt, verändert oder unbrauchbar macht oder die für den Betrieb bestimmte elektrische Kraft entzieht, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) In besonders schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu zehn Jahren. Ein besonders schwerer Fall liegt in der Regel vor, wenn der Täter durch die Tat die Versorgung der Bevölkerung mit lebenswichtigen Gütern, insbesondere mit Wasser, Licht, Wärme oder Kraft, beeinträchtigt.
@@ -5495,9 +6884,17 @@ Kraftfahrzeuge, auf die sich eine Tat nach § 315d Absatz 1 Nummer 2 oder Nummer
 
 (1) Mit Freiheitsstrafe nicht unter fünf Jahren wird bestraft, wer
 
-1. Gewalt anwendet oder die Entschlußfreiheit einer Person angreift oder sonstige Machenschaften vornimmt, um dadurch die Herrschaft übera)ein im zivilen Luftverkehr eingesetztes und im Flug befindliches Luftfahrzeug oder b)ein im zivilen Seeverkehr eingesetztes Schiff ein im zivilen Luftverkehr eingesetztes und im Flug befindliches Luftfahrzeug oder ein im zivilen Seeverkehr eingesetztes Schiff zu erlangen oder auf dessen Führung einzuwirken, oder
+1. Gewalt anwendet oder die Entschlußfreiheit einer Person angreift oder sonstige Machenschaften vornimmt, um dadurch die Herrschaft über
+
+a) ein im zivilen Luftverkehr eingesetztes und im Flug befindliches Luftfahrzeug oder
+
+b) ein im zivilen Seeverkehr eingesetztes Schiff
+
+zu erlangen oder auf dessen Führung einzuwirken, oder
 
 2. um ein solches Luftfahrzeug oder Schiff oder dessen an Bord befindliche Ladung zu zerstören oder zu beschädigen, Schußwaffen gebraucht oder es unternimmt, eine Explosion oder einen Brand herbeizuführen.
+
+Einem im Flug befindlichen Luftfahrzeug steht ein Luftfahrzeug gleich, das von Mitgliedern der Besatzung oder von Fluggästen bereits betreten ist oder dessen Beladung bereits begonnen hat oder das von Mitgliedern der Besatzung oder von Fluggästen noch nicht planmäßig verlassen ist oder dessen planmäßige Entladung noch nicht abgeschlossen ist.
 
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von einem Jahr bis zu zehn Jahren.
 
@@ -5531,6 +6928,8 @@ Kraftfahrzeuge, auf die sich eine Tat nach § 315d Absatz 1 Nummer 2 oder Nummer
 
 2. fahrlässig handelt und die Gefahr fahrlässig verursacht,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 ### § 319 — Baugefährdung
 
 (1) Wer bei der Planung, Leitung oder Ausführung eines Baues oder des Abbruchs eines Bauwerks gegen die allgemein anerkannten Regeln der Technik verstößt und dadurch Leib oder Leben eines anderen Menschen gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
@@ -5555,9 +6954,21 @@ Kraftfahrzeuge, auf die sich eine Tat nach § 315d Absatz 1 Nummer 2 oder Nummer
 
 4. des § 319 Abs. 1 bis 3
 
+freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht.
+
 (3) Nach den folgenden Vorschriften wird nicht bestraft, wer
 
-1. in den Fällen desa)§ 315 Abs. 6,b)§ 315b Abs. 5,c)§ 318 Abs. 6 Nr. 2,d)§ 319 Abs. 4 § 315 Abs. 6, § 315b Abs. 5, § 318 Abs. 6 Nr. 2, § 319 Abs. 4 freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht, oder
+1. in den Fällen des
+
+a) § 315 Abs. 6,
+
+b) § 315b Abs. 5,
+
+c) § 318 Abs. 6 Nr. 2,
+
+d) § 319 Abs. 4
+
+freiwillig die Gefahr abwendet, bevor ein erheblicher Schaden entsteht, oder
 
 2. in den Fällen des § 316c Abs. 4 freiwillig die weitere Ausführung der Tat aufgibt oder sonst die Gefahr abwendet.
 
@@ -5574,6 +6985,8 @@ Ist eine Straftat nach den §§ 306 bis 306c, 307 bis 314 oder 316c begangen wor
 1. Gegenstände, die durch die Tat hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind, und
 
 2. Gegenstände, auf die sich eine Straftat nach den §§ 310 bis 312, 314 oder 316c bezieht,
+
+eingezogen werden.
 
 ### § 323 — (weggefallen)
 
@@ -5597,8 +7010,7 @@ Wer wissentlich einem anderen, der auf Grund behördlicher Anordnung oder ohne s
 
 (2) Ebenso wird bestraft, wer in diesen Situationen eine Person behindert, die einem Dritten Hilfe leistet oder leisten will.
 
-## Neunundzwanzigster Abschnitt: Straftaten gegen
-die Umwelt
+## Neunundzwanzigster Abschnitt: Straftaten gegen die Umwelt
 
 ### § 324 — Gewässerverunreinigung
 
@@ -5615,6 +7027,8 @@ die Umwelt
 1. in einer Weise, die geeignet ist, die Gesundheit eines anderen, Tiere, Pflanzen oder andere Sachen von bedeutendem Wert oder ein Gewässer zu schädigen, oder
 
 2. in bedeutendem Umfang
+
+verunreinigt oder sonst nachteilig verändert, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (2) Der Versuch ist strafbar.
 
@@ -5664,7 +7078,13 @@ die Umwelt
 
 3. explosionsgefährlich, selbstentzündlich oder nicht nur geringfügig radioaktiv sind oder
 
-4. nach Art, Beschaffenheit oder Menge geeignet sind,a)nachhaltig ein Gewässer, die Luft oder den Boden zu verunreinigen oder sonst nachteilig zu verändern oderb)einen Bestand von Tieren oder Pflanzen zu gefährden, nachhaltig ein Gewässer, die Luft oder den Boden zu verunreinigen oder sonst nachteilig zu verändern oder einen Bestand von Tieren oder Pflanzen zu gefährden,
+4. nach Art, Beschaffenheit oder Menge geeignet sind,
+
+a) nachhaltig ein Gewässer, die Luft oder den Boden zu verunreinigen oder sonst nachteilig zu verändern oder
+
+b) einen Bestand von Tieren oder Pflanzen zu gefährden,
+
+außerhalb einer dafür zugelassenen Anlage oder unter wesentlicher Abweichung von einem vorgeschriebenen oder zugelassenen Verfahren sammelt, befördert, behandelt, verwertet, lagert, ablagert, ablässt, beseitigt, handelt, makelt oder sonst bewirtschaftet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (2) Ebenso wird bestraft, wer Abfälle im Sinne des Absatzes 1 entgegen einem Verbot oder ohne die erforderliche Genehmigung in den, aus dem oder durch den Geltungsbereich dieses Gesetzes verbringt.
 
@@ -5688,6 +7108,8 @@ die Umwelt
 
 2. eine Betriebsstätte, in der Kernbrennstoffe verwendet werden, oder deren Lage wesentlich ändert,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
 1. eine genehmigungsbedürftige Anlage oder eine sonstige Anlage im Sinne des Bundes-Immissionsschutzgesetzes, deren Betrieb zum Schutz vor Gefahren untersagt worden ist,
@@ -5697,6 +7119,8 @@ die Umwelt
 3. eine Abfallentsorgungsanlage im Sinne des Kreislaufwirtschaftsgesetzes oder
 
 4. eine Abwasserbehandlungsanlage nach § 60 Absatz 3 des Wasserhaushaltsgesetzes
+
+ohne die nach dem jeweiligen Gesetz erforderliche Genehmigung oder Planfeststellung oder entgegen einer auf dem jeweiligen Gesetz beruhenden vollziehbaren Untersagung betreibt. Ebenso wird bestraft, wer ohne die erforderliche Genehmigung oder Planfeststellung oder entgegen einer vollziehbaren Untersagung eine Anlage, in der gefährliche Stoffe oder Gemische gelagert oder verwendet oder gefährliche Tätigkeiten ausgeübt werden, in einem anderen Mitgliedstaat der Europäischen Union in einer Weise betreibt, die geeignet ist, außerhalb der Anlage Leib oder Leben eines anderen Menschen zu schädigen oder erhebliche Schäden an Tieren oder Pflanzen, Gewässern, der Luft oder dem Boden herbeizuführen.
 
 (3) Handelt der Täter fahrlässig, so ist die Strafe
 
@@ -5711,6 +7135,8 @@ die Umwelt
 1. wer ohne die erforderliche Genehmigung oder entgegen einer vollziehbaren Untersagung Kernbrennstoffe oder
 
 2. wer ohne die erforderliche Genehmigung oder wer entgegen einer vollziehbaren Untersagung sonstige radioaktive Stoffe, die nach Art, Beschaffenheit oder Menge geeignet sind, durch ionisierende Strahlen den Tod oder eine schwere Gesundheitsschädigung eines anderen oder erhebliche Schäden an Tieren oder Pflanzen, Gewässern, der Luft oder dem Boden herbeizuführen,
+
+herstellt, aufbewahrt, befördert, bearbeitet, verarbeitet oder sonst verwendet, einführt oder ausführt.
 
 (2) Ebenso wird bestraft, wer
 
@@ -5727,6 +7153,8 @@ die Umwelt
 1. beim Betrieb einer Anlage, insbesondere einer Betriebsstätte oder technischen Einrichtung, radioaktive Stoffe oder gefährliche Stoffe und Gemische nach Artikel 3 der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1), die zuletzt durch die Verordnung (EG) Nr. 790/2009 (ABl. L 235 vom 5.9.2009, S. 1) geändert worden ist, lagert, bearbeitet, verarbeitet oder sonst verwendet oder
 
 2. gefährliche Güter befördert, versendet, verpackt oder auspackt, verlädt oder entlädt, entgegennimmt oder anderen überläßt
+
+und dadurch die Gesundheit eines anderen, Tiere oder Pflanzen, Gewässer, die Luft oder den Boden oder fremde Sachen von bedeutendem Wert gefährdet.
 
 (4) Der Versuch ist strafbar.
 
@@ -5746,6 +7174,8 @@ die Umwelt
 
 3. im Rahmen eines Gewerbebetriebes Kies, Sand, Ton oder andere feste Stoffe abbaut,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft. Betriebliche Anlage im Sinne des Satzes 1 ist auch die Anlage in einem öffentlichen Unternehmen.
+
 (3) Wer entgegen einer zum Schutz eines Naturschutzgebietes, einer als Naturschutzgebiet einstweilig sichergestellten Fläche oder eines Nationalparks erlassenen Rechtsvorschrift oder vollziehbaren Untersagung
 
 1. Bodenschätze oder andere Bodenbestandteile abbaut oder gewinnt,
@@ -5764,11 +7194,15 @@ die Umwelt
 
 8. ein Gebäude errichtet
 
+und dadurch den jeweiligen Schutzzweck nicht unerheblich beeinträchtigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (4) Wer unter Verletzung verwaltungsrechtlicher Pflichten in einem Natura 2000-Gebiet einen für die Erhaltungsziele oder den Schutzzweck dieses Gebietes maßgeblichen
 
 1. Lebensraum einer Art, die in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7) oder in Anhang II der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, aufgeführt ist, oder
 
 2. natürlichen Lebensraumtyp, der in Anhang I der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, aufgeführt ist,
+
+erheblich schädigt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
 (5) Handelt der Täter fahrlässig, so ist die Strafe
 
@@ -5795,6 +7229,8 @@ die Umwelt
 1. einen anderen Menschen in die Gefahr des Todes oder einer schweren Gesundheitsschädigung oder eine große Zahl von Menschen in die Gefahr einer Gesundheitsschädigung bringt oder
 
 2. den Tod eines anderen Menschen verursacht,
+
+wird in den Fällen der Nummer 1 mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren, in den Fällen der Nummer 2 mit Freiheitsstrafe nicht unter drei Jahren bestraft, wenn die Tat nicht in § 330a Abs. 1 bis 3 mit Strafe bedroht ist.
 
 (3) In minder schweren Fällen des Absatzes 2 Nr. 1 ist auf Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, in minder schweren Fällen des Absatzes 2 Nr. 2 auf Freiheitsstrafe von einem Jahr bis zu zehn Jahren zu erkennen.
 
@@ -5824,19 +7260,43 @@ Ist eine Straftat nach den §§ 326, 327 Abs. 1 oder 2, §§ 328, 329 Absatz 1, 
 
 2. Gegenstände, auf die sich die Tat bezieht,
 
+eingezogen werden. § 74a ist anzuwenden.
+
 ### § 330d — Begriffsbestimmungen
 
 (1) Im Sinne dieses Abschnitts ist
 
-1. ein Gewässer: ein oberirdisches Gewässer, das Grundwasser und das Meer;
+1. ein Gewässer:
 
-2. eine kerntechnische Anlage: eine Anlage zur Erzeugung oder zur Bearbeitung oder Verarbeitung oder zur Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe;
+ein oberirdisches Gewässer, das Grundwasser und das Meer;
 
-3. ein gefährliches Gut: ein Gut im Sinne des Gesetzes über die Beförderung gefährlicher Güter und einer darauf beruhenden Rechtsverordnung und im Sinne der Rechtsvorschriften über die internationale Beförderung gefährlicher Güter im jeweiligen Anwendungsbereich;
+2. eine kerntechnische Anlage:
 
-4. eine verwaltungsrechtliche Pflicht: eine Pflicht, die sich ausa)einer Rechtsvorschrift,b)einer gerichtlichen Entscheidung,c)einem vollziehbaren Verwaltungsakt,d)einer vollziehbaren Auflage odere)einem öffentlich-rechtlichen Vertrag, soweit die Pflicht auch durch Verwaltungsakt hätte auferlegt werden können, einer Rechtsvorschrift, einer gerichtlichen Entscheidung, einem vollziehbaren Verwaltungsakt, einer vollziehbaren Auflage oder einem öffentlich-rechtlichen Vertrag, soweit die Pflicht auch durch Verwaltungsakt hätte auferlegt werden können, ergibt und dem Schutz vor Gefahren oder schädlichen Einwirkungen auf die Umwelt, insbesondere auf Menschen, Tiere oder Pflanzen, Gewässer, die Luft oder den Boden, dient;
+eine Anlage zur Erzeugung oder zur Bearbeitung oder Verarbeitung oder zur Spaltung von Kernbrennstoffen oder zur Aufarbeitung bestrahlter Kernbrennstoffe;
 
-5. ein Handeln ohne Genehmigung, Planfeststellung oder sonstige Zulassung: auch ein Handeln auf Grund einer durch Drohung, Bestechung oder Kollusion erwirkten oder durch unrichtige oder unvollständige Angaben erschlichenen Genehmigung, Planfeststellung oder sonstigen Zulassung.
+3. ein gefährliches Gut:
+
+ein Gut im Sinne des Gesetzes über die Beförderung gefährlicher Güter und einer darauf beruhenden Rechtsverordnung und im Sinne der Rechtsvorschriften über die internationale Beförderung gefährlicher Güter im jeweiligen Anwendungsbereich;
+
+4. eine verwaltungsrechtliche Pflicht:
+
+eine Pflicht, die sich aus
+
+a) einer Rechtsvorschrift,
+
+b) einer gerichtlichen Entscheidung,
+
+c) einem vollziehbaren Verwaltungsakt,
+
+d) einer vollziehbaren Auflage oder
+
+e) einem öffentlich-rechtlichen Vertrag, soweit die Pflicht auch durch Verwaltungsakt hätte auferlegt werden können,
+
+ergibt und dem Schutz vor Gefahren oder schädlichen Einwirkungen auf die Umwelt, insbesondere auf Menschen, Tiere oder Pflanzen, Gewässer, die Luft oder den Boden, dient;
+
+5. ein Handeln ohne Genehmigung, Planfeststellung oder sonstige Zulassung:
+
+auch ein Handeln auf Grund einer durch Drohung, Bestechung oder Kollusion erwirkten oder durch unrichtige oder unvollständige Angaben erschlichenen Genehmigung, Planfeststellung oder sonstigen Zulassung.
 
 (2) Für die Anwendung der §§ 311, 324a, 325, 326, 327 und 328 stehen in Fällen, in denen die Tat in einem anderen Mitgliedstaat der Europäischen Union begangen worden ist,
 
@@ -5853,6 +7313,8 @@ Ist eine Straftat nach den §§ 326, 327 Abs. 1 oder 2, §§ 328, 329 Absatz 1, 
 6. einer Genehmigung und
 
 7. einer Planfeststellung
+
+entsprechende Pflichten, Verfahren, Untersagungen, Verbote, zugelassene Anlagen, Genehmigungen und Planfeststellungen auf Grund einer Rechtsvorschrift des anderen Mitgliedstaats der Europäischen Union oder auf Grund eines Hoheitsakts des anderen Mitgliedstaats der Europäischen Union gleich. Dies gilt nur, soweit damit ein Rechtsakt der Europäischen Union oder ein Rechtsakt der Europäischen Atomgemeinschaft umgesetzt oder angewendet wird, der dem Schutz vor Gefahren oder schädlichen Einwirkungen auf die Umwelt, insbesondere auf Menschen, Tiere oder Pflanzen, Gewässer, die Luft oder den Boden, dient.
 
 ## Dreißigster Abschnitt: Straftaten im Amt
 
@@ -5894,6 +7356,8 @@ Ist eine Straftat nach den §§ 326, 327 Abs. 1 oder 2, §§ 328, 329 Absatz 1, 
 
 2. künftig vornehme und dadurch seine richterlichen Pflichten verletzen würde,
 
+wird in den Fällen der Nummer 1 mit Freiheitsstrafe von drei Monaten bis zu fünf Jahren, in den Fällen der Nummer 2 mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren bestraft. Der Versuch ist strafbar.
+
 (3) Falls der Täter den Vorteil als Gegenleistung für eine künftige Handlung anbietet, verspricht oder gewährt, so sind die Absätze 1 und 2 schon dann anzuwenden, wenn er den anderen zu bestimmen versucht, daß dieser
 
 1. bei der Handlung seine Pflichten verletzt oder,
@@ -5904,9 +7368,17 @@ Ist eine Straftat nach den §§ 326, 327 Abs. 1 oder 2, §§ 328, 329 Absatz 1, 
 
 (1) In besonders schweren Fällen wird
 
-1. eine Tat nacha)§ 332 Abs. 1 Satz 1, auch in Verbindung mit Abs. 3, und b)§ 334 Abs. 1 Satz 1 und Abs. 2, jeweils auch in Verbindung mit Abs. 3, § 332 Abs. 1 Satz 1, auch in Verbindung mit Abs. 3, und § 334 Abs. 1 Satz 1 und Abs. 2, jeweils auch in Verbindung mit Abs. 3, mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren und
+1. eine Tat nach
+
+a) § 332 Abs. 1 Satz 1, auch in Verbindung mit Abs. 3, und
+
+b) § 334 Abs. 1 Satz 1 und Abs. 2, jeweils auch in Verbindung mit Abs. 3,
+
+mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren und
 
 2. eine Tat nach § 332 Abs. 2, auch in Verbindung mit Abs. 3, mit Freiheitsstrafe nicht unter zwei Jahren
+
+bestraft.
 
 (2) Ein besonders schwerer Fall im Sinne des Absatzes 1 liegt in der Regel vor, wenn
 
@@ -5920,23 +7392,41 @@ Ist eine Straftat nach den §§ 326, 327 Abs. 1 oder 2, §§ 328, 329 Absatz 1, 
 
 (1) Für die Anwendung des § 331 Absatz 2 und des § 333 Absatz 2 sowie der §§ 332 und 334, diese jeweils auch in Verbindung mit § 335, auf eine Tat, die sich auf eine künftige richterliche Handlung oder eine künftige Diensthandlung bezieht, stehen gleich:
 
-1. einem Richter: ein Mitglied eines ausländischen und eines internationalen Gerichts;
+1. einem Richter:
 
-2. einem sonstigen Amtsträger: a)ein Bediensteter eines ausländischen Staates und eine Person, die beauftragt ist, öffentliche Aufgaben für einen ausländischen Staat wahrzunehmen;b)ein Bediensteter einer internationalen Organisation und eine Person, die beauftragt ist, Aufgaben einer internationalen Organisation wahrzunehmen;c)ein Soldat eines ausländischen Staates und ein Soldat, der beauftragt ist, Aufgaben einer internationalen Organisation wahrzunehmen. ein Bediensteter eines ausländischen Staates und eine Person, die beauftragt ist, öffentliche Aufgaben für einen ausländischen Staat wahrzunehmen; ein Bediensteter einer internationalen Organisation und eine Person, die beauftragt ist, Aufgaben einer internationalen Organisation wahrzunehmen; ein Soldat eines ausländischen Staates und ein Soldat, der beauftragt ist, Aufgaben einer internationalen Organisation wahrzunehmen.
+ein Mitglied eines ausländischen und eines internationalen Gerichts;
+
+2. einem sonstigen Amtsträger:
+
+a) ein Bediensteter eines ausländischen Staates und eine Person, die beauftragt ist, öffentliche Aufgaben für einen ausländischen Staat wahrzunehmen;
+
+b) ein Bediensteter einer internationalen Organisation und eine Person, die beauftragt ist, Aufgaben einer internationalen Organisation wahrzunehmen;
+
+c) ein Soldat eines ausländischen Staates und ein Soldat, der beauftragt ist, Aufgaben einer internationalen Organisation wahrzunehmen.
 
 (2) Für die Anwendung des § 331 Absatz 1 und 3 sowie des § 333 Absatz 1 und 3 auf eine Tat, die sich auf eine künftige Diensthandlung bezieht, stehen gleich:
 
-1. einem Richter: ein Mitglied des Internationalen Strafgerichtshofes;
+1. einem Richter:
 
-2. einem sonstigen Amtsträger: ein Bediensteter des Internationalen Strafgerichtshofes.
+ein Mitglied des Internationalen Strafgerichtshofes;
+
+2. einem sonstigen Amtsträger:
+
+ein Bediensteter des Internationalen Strafgerichtshofes.
 
 (3) Für die Anwendung des § 333 Absatz 1 und 3 auf eine Tat, die sich auf eine künftige Diensthandlung bezieht, stehen gleich:
 
-1. einem Soldaten der Bundeswehr: ein Soldat der in der Bundesrepublik Deutschland stationierten Truppen der nichtdeutschen Vertragsstaaten des Nordatlantikpaktes, die sich zur Zeit der Tat im Inland aufhalten;
+1. einem Soldaten der Bundeswehr:
 
-2. einem sonstigen Amtsträger: ein Bediensteter dieser Truppen;
+ein Soldat der in der Bundesrepublik Deutschland stationierten Truppen der nichtdeutschen Vertragsstaaten des Nordatlantikpaktes, die sich zur Zeit der Tat im Inland aufhalten;
 
-3. einem für den öffentlichen Dienst besonders Verpflichteten: eine Person, die bei den Truppen beschäftigt oder für sie tätig und auf Grund einer allgemeinen oder besonderen Anweisung einer höheren Dienststelle der Truppen zur gewissenhaften Erfüllung ihrer Obliegenheiten förmlich verpflichtet worden ist.
+2. einem sonstigen Amtsträger:
+
+ein Bediensteter dieser Truppen;
+
+3. einem für den öffentlichen Dienst besonders Verpflichteten:
+
+eine Person, die bei den Truppen beschäftigt oder für sie tätig und auf Grund einer allgemeinen oder besonderen Anweisung einer höheren Dienststelle der Truppen zur gewissenhaften Erfüllung ihrer Obliegenheiten förmlich verpflichtet worden ist.
 
 ### § 336 — Unterlassen der Diensthandlung
 
@@ -5972,6 +7462,8 @@ Ein Richter, ein anderer Amtsträger oder ein Schiedsrichter, welcher sich bei d
 
 3. einem Disziplinarverfahren oder einem ehrengerichtlichen oder berufsgerichtlichen Verfahren
 
+berufen ist, einen anderen körperlich mißhandelt, gegen ihn sonst Gewalt anwendet, ihm Gewalt androht oder ihn seelisch quält, um ihn zu nötigen, in dem Verfahren etwas auszusagen oder zu erklären oder dies zu unterlassen, wird mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren bestraft.
+
 (2) In minder schweren Fällen ist die Strafe Freiheitsstrafe von sechs Monaten bis zu fünf Jahren.
 
 ### § 344 — Verfolgung Unschuldiger
@@ -5983,6 +7475,8 @@ Ein Richter, ein anderer Amtsträger oder ein Schiedsrichter, welcher sich bei d
 1. einem Bußgeldverfahren oder
 
 2. einem Disziplinarverfahren oder einem ehrengerichtlichen oder berufsgerichtlichen Verfahren
+
+berufen ist. Der Versuch ist strafbar.
 
 ### § 345 — Vollstreckung gegen Unschuldige
 
@@ -5999,6 +7493,8 @@ Ein Richter, ein anderer Amtsträger oder ein Schiedsrichter, welcher sich bei d
 3. eines Ordnungsgeldes oder einer Ordnungshaft oder
 
 4. einer Disziplinarmaßnahme oder einer ehrengerichtlichen oder berufsgerichtlichen Maßnahme
+
+berufen ist, eine solche Rechtsfolge vollstreckt, obwohl sie nach dem Gesetz nicht vollstreckt werden darf. Der Versuch ist strafbar.
 
 ### (XXXX) §§ 346 und 347 — (weggefallen)
 
@@ -6040,11 +7536,15 @@ Ein Richter, ein anderer Amtsträger oder ein Schiedsrichter, welcher sich bei d
 
 4. Europäischer Amtsträger,
 
+anvertraut worden oder sonst bekanntgeworden ist, unbefugt offenbart und dadurch wichtige öffentliche Interessen gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft. Hat der Täter durch die Tat fahrlässig wichtige öffentliche Interessen gefährdet, so wird er mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 (2) Wer, abgesehen von den Fällen des Absatzes 1, unbefugt einen Gegenstand oder eine Nachricht, zu deren Geheimhaltung er
 
 1. auf Grund des Beschlusses eines Gesetzgebungsorgans des Bundes oder eines Landes oder eines seiner Ausschüsse verpflichtet ist oder
 
 2. von einer anderen amtlichen Stelle unter Hinweis auf die Strafbarkeit der Verletzung der Geheimhaltungspflicht förmlich verpflichtet worden ist,
+
+an einen anderen gelangen läßt oder öffentlich bekanntmacht und dadurch wichtige öffentliche Interessen gefährdet, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
 (3) Der Versuch ist strafbar.
 
@@ -6052,13 +7552,23 @@ Ein Richter, ein anderer Amtsträger oder ein Schiedsrichter, welcher sich bei d
 
 (4) Die Tat wird nur mit Ermächtigung verfolgt. Die Ermächtigung wird erteilt
 
-1. von dem Präsidenten des Gesetzgebungsorgansa)in den Fällen des Absatzes 1, wenn dem Täter das Geheimnis während seiner Tätigkeit bei einem oder für ein Gesetzgebungsorgan des Bundes oder eines Landes bekanntgeworden ist,b)in den Fällen des Absatzes 2 Nr. 1; in den Fällen des Absatzes 1, wenn dem Täter das Geheimnis während seiner Tätigkeit bei einem oder für ein Gesetzgebungsorgan des Bundes oder eines Landes bekanntgeworden ist, in den Fällen des Absatzes 2 Nr. 1;
+1. von dem Präsidenten des Gesetzgebungsorgans
 
-2. von der obersten Bundesbehördea)in den Fällen des Absatzes 1, wenn dem Täter das Geheimnis während seiner Tätigkeit sonst bei einer oder für eine Behörde oder bei einer anderen amtlichen Stelle des Bundes oder für eine solche Stelle bekanntgeworden ist,b)in den Fällen des Absatzes 2 Nr. 2, wenn der Täter von einer amtlichen Stelle des Bundes verpflichtet worden ist; in den Fällen des Absatzes 1, wenn dem Täter das Geheimnis während seiner Tätigkeit sonst bei einer oder für eine Behörde oder bei einer anderen amtlichen Stelle des Bundes oder für eine solche Stelle bekanntgeworden ist, in den Fällen des Absatzes 2 Nr. 2, wenn der Täter von einer amtlichen Stelle des Bundes verpflichtet worden ist;
+a) in den Fällen des Absatzes 1, wenn dem Täter das Geheimnis während seiner Tätigkeit bei einem oder für ein Gesetzgebungsorgan des Bundes oder eines Landes bekanntgeworden ist,
+
+b) in den Fällen des Absatzes 2 Nr. 1;
+
+2. von der obersten Bundesbehörde
+
+a) in den Fällen des Absatzes 1, wenn dem Täter das Geheimnis während seiner Tätigkeit sonst bei einer oder für eine Behörde oder bei einer anderen amtlichen Stelle des Bundes oder für eine solche Stelle bekanntgeworden ist,
+
+b) in den Fällen des Absatzes 2 Nr. 2, wenn der Täter von einer amtlichen Stelle des Bundes verpflichtet worden ist;
 
 3. von der Bundesregierung in den Fällen des Absatzes 1 Satz 1 Nummer 4, wenn dem Täter das Geheimnis während seiner Tätigkeit bei einer Dienststelle der Europäischen Union bekannt geworden ist;
 
 4. von der obersten Landesbehörde in allen übrigen Fällen der Absätze 1 und 2 Nr. 2.
+
+In den Fällen des Satzes 2 Nummer 3 wird die Tat nur verfolgt, wenn zudem ein Strafverlangen der Dienststelle vorliegt.
 
 ### § 353c — (weggefallen)
 
@@ -6084,9 +7594,19 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
 (1) Wer unbefugt
 
-1. personenbezogene Daten eines anderen, die ihm als Amtsträger a)in einem Verwaltungsverfahren, einem Rechnungsprüfungsverfahren oder einem gerichtlichen Verfahren in Steuersachen,b)in einem Strafverfahren wegen einer Steuerstraftat oder in einem Bußgeldverfahren wegen einer Steuerordnungswidrigkeit,c)im Rahmen einer Weiterverarbeitung nach § 29c Absatz 1 Satz 1 Nummer 4, 5 oder 6 der Abgabenordnung oder aus anderem dienstlichen Anlass, insbesondere durch Mitteilung einer Finanzbehörde oder durch die gesetzlich vorgeschriebene Vorlage eines Steuerbescheids oder einer Bescheinigung über die bei der Besteuerung getroffenen Feststellungenbekannt geworden sind, oder in einem Verwaltungsverfahren, einem Rechnungsprüfungsverfahren oder einem gerichtlichen Verfahren in Steuersachen, in einem Strafverfahren wegen einer Steuerstraftat oder in einem Bußgeldverfahren wegen einer Steuerordnungswidrigkeit, im Rahmen einer Weiterverarbeitung nach § 29c Absatz 1 Satz 1 Nummer 4, 5 oder 6 der Abgabenordnung oder aus anderem dienstlichen Anlass, insbesondere durch Mitteilung einer Finanzbehörde oder durch die gesetzlich vorgeschriebene Vorlage eines Steuerbescheids oder einer Bescheinigung über die bei der Besteuerung getroffenen Feststellungen
+1. personenbezogene Daten eines anderen, die ihm als Amtsträger
+
+a) in einem Verwaltungsverfahren, einem Rechnungsprüfungsverfahren oder einem gerichtlichen Verfahren in Steuersachen,
+
+b) in einem Strafverfahren wegen einer Steuerstraftat oder in einem Bußgeldverfahren wegen einer Steuerordnungswidrigkeit,
+
+c) im Rahmen einer Weiterverarbeitung nach § 29c Absatz 1 Satz 1 Nummer 4, 5 oder 6 der Abgabenordnung oder aus anderem dienstlichen Anlass, insbesondere durch Mitteilung einer Finanzbehörde oder durch die gesetzlich vorgeschriebene Vorlage eines Steuerbescheids oder einer Bescheinigung über die bei der Besteuerung getroffenen Feststellungen
+
+bekannt geworden sind, oder
 
 2. ein fremdes Betriebs- oder Geschäftsgeheimnis, das ihm als Amtsträger in einem der in Nummer 1 genannten Verfahren bekannt geworden ist,
+
+offenbart oder verwertet, wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft. Personenbezogene Daten eines anderen oder fremde Betriebs- oder Geschäftsgeheimnisse sind dem Täter auch dann als Amtsträger in einem in Satz 1 Nummer 1 genannten Verfahren bekannt geworden, wenn sie sich aus Daten ergeben, zu denen er Zugang hatte und die er unbefugt abgerufen hat. Informationen, die sich auf identifizierte oder identifizierbare verstorbene natürliche Personen oder Körperschaften, rechtsfähige oder nicht rechtsfähige Personenvereinigungen oder Vermögensmassen beziehen, stehen personenbezogenen Daten eines anderen gleich.
 
 (2) Den Amtsträgern im Sinne des Absatzes 1 stehen gleich
 

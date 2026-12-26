@@ -1,9 +1,9 @@
-# Verordnung über die Behandlung von Lebensmitteln mit Elektronen-,
-Gamma- und Röntgenstrahlen, Neutronen oder ultravioletten Strahlen
+# Verordnung über die Behandlung von Lebensmitteln mit Elektronen-, Gamma- und Röntgenstrahlen, Neutronen oder ultravioletten Strahlen
 
 **Abkürzung:** LMBestrV 2000
 **Ausfertigungsdatum:** 2000-12-14
-**Stand:** Neugefasst durch Bek. v. 15.2.2019 I 116;
+**Stand:** zuletzt geändert durch Art. 4 V v. 25.11.2025 I Nr. 289
+**Hinweis:** Neugefasst durch Bek. v. 15.2.2019 I 116;
 
 ---
 
@@ -19,6 +19,8 @@ Gamma- und Röntgenstrahlen, Neutronen oder ultravioletten Strahlen
 
 3. die Vorgaben der Nummern 2 und 3 der Anlage sind einzuhalten.
 
+Die Strahlendosis im Sinne der Nummer 1 darf in mehreren Teildosen verabreicht werden. Das bei der Bestrahlung verwendete Verpackungsmaterial muss für die Zwecke der Bestrahlung nach dem Stand der Technik geeignet sein.
+
 (3) Zu Kontroll- und Messzwecken ist die Bestrahlung sowie die Behandlung von Lebensmitteln mit Neutronen zugelassen. Dabei darf die Energie der Strahlung im Falle von Röntgenstrahlung 10 Megaelektronvolt, im Falle von Neutronenstrahlung 14 Megaelektronvolt und bei anderer Strahlung 5 Megaelektronvolt nicht überschreiten. Die absorbierte Dosis darf bei Neutronenstrahlung 0,01 Gray und bei anderer Strahlung 0,5 Gray nicht überschreiten.
 
 (4) Die Behandlung durch direkte Einwirkung mit ultravioletten Strahlen (Behandlung mit UV-C-Strahlen) ist zugelassen zur Entkeimung
@@ -30,6 +32,8 @@ Gamma- und Röntgenstrahlen, Neutronen oder ultravioletten Strahlen
 3. von Hartkäse bei der Lagerung,
 
 4. von Eiern im Sinne des Anhangs I Nr. 5.1. der Verordnung (EG) Nr. 853/2004 in der Fassung vom 19. April 2024.
+
+Lebensmittelunternehmer, die eine Behandlung mit UV-C-Strahlen nach Satz 1 Nummer 4 durchführen, müssen dafür Sorge tragen, dass nur Eier ohne sichtbare Verschmutzung der Oberfläche einer solchen Behandlung unterzogen werden.
 
 (5) Die bei der Entkeimung von Luft durch ultraviolette Strahlen auftretende indirekte Einwirkung auf Lebensmittel ist zugelassen.
 
@@ -73,6 +77,8 @@ Gamma- und Röntgenstrahlen, Neutronen oder ultravioletten Strahlen
 
 4. bei der Abgabe von Lebensmitteln durch Anbieter von Gemeinschaftsverpflegung auf Speise- und Getränkekarten oder in Preisverzeichnissen oder, soweit keine solchen ausgelegt oder ausgehändigt werden, in einem sonstigen Aushang oder in einer schriftlichen Mitteilung.
 
+Im Fall der Nummer 4 dürfen die vorgeschriebenen Angaben in Fußnoten angebracht werden, wenn bei der Bezeichnung des Lebensmittels auf die entsprechende Fußnote hingewiesen wird.
+
 (4) Bei bestrahlten getrockneten aromatischen Kräutern und Gewürzen muss die Kenntlichmachung nach Absatz 1 im Falle des Absatzes 3 in Verbindung mit der Bezeichnung des Lebensmittels erfolgen.
 
 (5) Sofern das bestrahlte Lebensmittel Zutat eines zusammengesetzten Lebensmittels ist, ist die Zutat in Verbindung mit der Kenntlichmachung nach Absatz 1 anzugeben; im Falle von vorverpackten Lebensmitteln, die nach der Verordnung (EU) Nr. 1169/2011 zu kennzeichnen sind, hat die Angabe im Verzeichnis der Zutaten bei der betreffenden Zutat zu erfolgen. Anhang VII Teil E Nummer 2 Buchstabe a und b der Verordnung (EU) Nr. 1169/2011 ist nicht anzuwenden.
@@ -95,6 +101,8 @@ Gamma- und Röntgenstrahlen, Neutronen oder ultravioletten Strahlen
 
 (3) Die zuständigen Behörden erteilen jeder zugelassenen Anlage eine Referenznummer.
 
+UNO-Verlag, Am Hofgarten 10, D 53113 Bonn.
+
 ### § 5 — Aufzeichnungspflichten
 
 Der Betreiber jeder zugelassenen Bestrahlungsanlage hat für jede Quelle ionisierender Bestrahlung eine Aufzeichnung zu führen, die für jedes Los des behandelten Lebensmittels Folgendes angibt:
@@ -115,6 +123,8 @@ Der Betreiber jeder zugelassenen Bestrahlungsanlage hat für jede Quelle ionisie
 
 8. Hinweise auf die vor der Bestrahlung durchgeführten Validierungsmessungen.
 
+Die Aufzeichnungen nach Satz 1 sind von dem Betreiber der Bestrahlungsanlage fünf Jahre aufzubewahren; die Aufbewahrungsfrist beginnt mit dem Ablauf des Kalenderjahres, in dem die Bestrahlung durchgeführt worden ist.
+
 ### § 6 — Mitteilungen, Berichte
 
 (1) Die Länder teilen dem Bundesministerium für Ernährung und Landwirtschaft die nach § 4 für die Zulassung zuständigen Behörden mit.
@@ -127,7 +137,7 @@ Der Betreiber jeder zugelassenen Bestrahlungsanlage hat für jede Quelle ionisie
 
 (2) Nach § 59 Absatz 1 Nummer 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer entgegen § 3 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, ein dort genanntes Lebensmittel nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig kenntlich macht.
 
-(3) (weggefallen)
+(3) Nach § 59 Absatz 1 Nummer 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer entgegen § 2 Absatz 1 ein dort genanntes Lebensmittel in den Verkehr bringt.
 
 (4) Nach § 59 Absatz 1 Nummer 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer entgegen § 4 Absatz 1 Satz 1 eine Bestrahlungsanlage verwendet.
 
@@ -139,8 +149,59 @@ Der Betreiber jeder zugelassenen Bestrahlungsanlage hat für jede Quelle ionisie
 
 ### Anlage — (zu § 1)
 
-1. Quellen ionisierender Strahlung Lebensmittel dürfen nur mit den nachstehenden Arten ionisierender Strahlung behandelt werden: a)Gammastrahlen aus Radionukliden 60Co oder 137Cs.b)Röntgenstrahlen, die von Geräten erzeugt werden, die mit einer Nennenergie (maximale Quantenenergie) von 5 Megaelektronvolt oder darunter betrieben werden.c)Elektronen, die von Geräten erzeugt werden, die mit einer Nennenergie (maximale Quantenenergie) von 10 Megaelektronvolt oder darunter betrieben werden. Gammastrahlen aus Radionukliden 60Co oder 137Cs. Röntgenstrahlen, die von Geräten erzeugt werden, die mit einer Nennenergie (maximale Quantenenergie) von 5 Megaelektronvolt oder darunter betrieben werden. Elektronen, die von Geräten erzeugt werden, die mit einer Nennenergie (maximale Quantenenergie) von 10 Megaelektronvolt oder darunter betrieben werden.
+(Fundstelle: BGBl. I 2019, 120)
 
-2. Dosimetrie Durchschnittlich absorbierte Gesamtdosis Bei der Bestimmung der Bekömmlichkeit von Lebensmitteln, die mit einer durchschnittlichen Gesamtdosis von 10 Kilogray oder weniger behandelt worden sind, kann davon ausgegangen werden, dass alle chemischen Bestrahlungseffekte in diesem spezifischen Dosisbereich proportional zur Dosis sind. Die durchschnittliche Gesamtdosis D wird durch die nachstehende Integralgleichung für das behandelte Lebensmittel festgelegt:Hierbei istM =die Gesamtmasse der behandelten Probep =die lokale Dichte an dem betreffenden Punkt (x,y,z)d =die an dem betreffenden Punkt (x,y,z) absorbierte lokale Dosis unddV =infinitesimales Volumenelement dx dy dz Die durchschnittlich absorbierte Gesamtdosis kann für homogene Erzeugnisse oder Erzeugnisse in losem Zustand mit einer homogenen Fülldichte unmittelbar bestimmt werden, indem eine entsprechende Anzahl von Dosimetern gezielt und nach einer Zufallsverteilung über das gesamte Warenvolumen verteilt werden. Aus der so ermittelten Dosisaufteilung kann ein Durchschnittswert errechnet werden, der der durchschnittlich absorbierten Gesamtdosis entspricht. Ist der Verlauf der Dosisverteilungskurve durch das gesamte Erzeugnis klar erkennbar, kann auch ermittelt werden, wo Mindest- und Höchstdosis auftreten. Messungen der Dosisverteilung an diesen beiden Stellen bei einer Reihe von Probeexemplaren des Erzeugnisses ermöglichen eine Schätzung der durchschnittlichen Gesamtdosis. In einigen Fällen ist der Mittelwert des Durchschnittswertes der Mindest- (Dmin) und der Höchstdosis (Dmax) ein guter Schätzungswert der durchschnittlichen Gesamtdosis. In diesen Fällen entspricht
+Vorgaben für die Bestrahlung
 
-3. Verfahren Vor der routinemäßigen Bestrahlung einer gegebenen Gruppe von Lebensmitteln in einer Bestrahlungsanlage wird mit Dosismessungen im gesamten Produktvolumen ermittelt, an welcher Stelle die Höchst- und die Mindestdosis auftritt. Eine ausreichende Zahl dieser Validierungsmessungen muss vorgenommen werden (z. B. 3 bis 5), um den Schwankungen der Dichte oder Geometrie der Erzeugnisse Rechnung zu tragen. Die Messungen müssen wiederholt werden, wenn das Erzeugnis, seine Geometrie oder die Bestrahlungsbedingungen geändert werden. Während der Behandlung werden routinemäßige Dosismessungen durchgeführt, um sicherzustellen, dass die Dosisgrenzen nicht überschritten werden. Zur Durchführung der Messung werden Dosimeter beim voraussichtlichen Ort der Höchst- und Mindestdosis oder in einer Bezugsposition angeordnet. Die Dosis an dieser Bezugsposition muss mengenmäßig mit der Höchst- und der Mindestdosis verbunden sein. Die Bezugspunkte müssen an einem günstigen Punkt im oder auf dem Erzeugnis gewählt werden, an dem die Dosisschwankungen gering sind. Die routinemäßigen Dosismessungen sollten während der Produktion bei jedem Los und in geeigneten Abständen durchgeführt werden. Werden fließende, unverpackte Erzeugnisse bestrahlt, so können Mindest- und Höchstdosis nicht bestimmt werden. Das Ermitteln der Extremwerte sollte in diesen Fällen durch Stichproben erfolgen. Die Dosismessungen sollten mit anerkannten Dosimetern vorgenommen und auf Primärnormen bezogen werden. Während der Bestrahlung müssen einschlägige Parameter der Anlage ständig überwacht und aufgezeichnet werden. Bei Radionuklidanlagen umfassen die Parameter die Produkttransportgeschwindigkeit oder die Aufenthaltszeit in der Strahlungszone und die genaue Angabe der korrekten Stellung der Quelle. Für die Beschleunigungsanlagen umfassen die Parameter die Produkttransportgeschwindigkeit und das Energieniveau, den Elektronenfluss und die Scan-Breite der Anlage.
+1. Quellen ionisierender Strahlung
+
+Lebensmittel dürfen nur mit den nachstehenden Arten ionisierender Strahlung behandelt werden:
+
+a) Gammastrahlen aus Radionukliden ⁶⁰Co oder ¹³⁷Cs.
+
+b) Röntgenstrahlen, die von Geräten erzeugt werden, die mit einer Nennenergie (maximale Quantenenergie) von 5 Megaelektronvolt oder darunter betrieben werden.
+
+c) Elektronen, die von Geräten erzeugt werden, die mit einer Nennenergie (maximale Quantenenergie) von 10 Megaelektronvolt oder darunter betrieben werden.
+
+2. Dosimetrie
+
+Durchschnittlich absorbierte Gesamtdosis
+
+Bei der Bestimmung der Bekömmlichkeit von Lebensmitteln, die mit einer durchschnittlichen Gesamtdosis von 10 Kilogray oder weniger behandelt worden sind, kann davon ausgegangen werden, dass alle chemischen Bestrahlungseffekte in diesem spezifischen Dosisbereich proportional zur Dosis sind.
+
+Die durchschnittliche Gesamtdosis D wird durch die nachstehende Integralgleichung für das behandelte Lebensmittel festgelegt:
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+| Hierbei ist | M = | die Gesamtmasse der behandelten Probe |
+|  | p = | die lokale Dichte an dem betreffenden Punkt (x,y,z) |
+|  | d = | die an dem betreffenden Punkt (x,y,z) absorbierte lokale Dosis und |
+|  | dV = | infinitesimales Volumenelement dx dy dz |
+
+Die durchschnittlich absorbierte Gesamtdosis kann für homogene Erzeugnisse oder Erzeugnisse in losem Zustand mit einer homogenen Fülldichte unmittelbar bestimmt werden, indem eine entsprechende Anzahl von Dosimetern gezielt und nach einer Zufallsverteilung über das gesamte Warenvolumen verteilt werden. Aus der so ermittelten Dosisaufteilung kann ein Durchschnittswert errechnet werden, der der durchschnittlich absorbierten Gesamtdosis entspricht.
+
+Ist der Verlauf der Dosisverteilungskurve durch das gesamte Erzeugnis klar erkennbar, kann auch ermittelt werden, wo Mindest- und Höchstdosis auftreten. Messungen der Dosisverteilung an diesen beiden Stellen bei einer Reihe von Probeexemplaren des Erzeugnisses ermöglichen eine Schätzung der durchschnittlichen Gesamtdosis.
+
+In einigen Fällen ist der Mittelwert des Durchschnittswertes der Mindest- (Dmin) und der Höchstdosis (Dmax) ein guter Schätzungswert der durchschnittlichen Gesamtdosis. In diesen Fällen entspricht
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+3. Verfahren
+
+Vor der routinemäßigen Bestrahlung einer gegebenen Gruppe von Lebensmitteln in einer Bestrahlungsanlage wird mit Dosismessungen im gesamten Produktvolumen ermittelt, an welcher Stelle die Höchst- und die Mindestdosis auftritt. Eine ausreichende Zahl dieser Validierungsmessungen muss vorgenommen werden (z. B. 3 bis 5), um den Schwankungen der Dichte oder Geometrie der Erzeugnisse Rechnung zu tragen.
+
+Die Messungen müssen wiederholt werden, wenn das Erzeugnis, seine Geometrie oder die Bestrahlungsbedingungen geändert werden.
+
+Während der Behandlung werden routinemäßige Dosismessungen durchgeführt, um sicherzustellen, dass die Dosisgrenzen nicht überschritten werden. Zur Durchführung der Messung werden Dosimeter beim voraussichtlichen Ort der Höchst- und Mindestdosis oder in einer Bezugsposition angeordnet.
+
+Die Dosis an dieser Bezugsposition muss mengenmäßig mit der Höchst- und der Mindestdosis verbunden sein. Die Bezugspunkte müssen an einem günstigen Punkt im oder auf dem Erzeugnis gewählt werden, an dem die Dosisschwankungen gering sind.
+
+Die routinemäßigen Dosismessungen sollten während der Produktion bei jedem Los und in geeigneten Abständen durchgeführt werden.
+
+Werden fließende, unverpackte Erzeugnisse bestrahlt, so können Mindest- und Höchstdosis nicht bestimmt werden. Das Ermitteln der Extremwerte sollte in diesen Fällen durch Stichproben erfolgen.
+
+Die Dosismessungen sollten mit anerkannten Dosimetern vorgenommen und auf Primärnormen bezogen werden.
+
+Während der Bestrahlung müssen einschlägige Parameter der Anlage ständig überwacht und aufgezeichnet werden. Bei Radionuklidanlagen umfassen die Parameter die Produkttransportgeschwindigkeit oder die Aufenthaltszeit in der Strahlungszone und die genaue Angabe der korrekten Stellung der Quelle. Für die Beschleunigungsanlagen umfassen die Parameter die Produkttransportgeschwindigkeit und das Energieniveau, den Elektronenfluss und die Scan-Breite der Anlage.

@@ -1,5 +1,4 @@
-# Gesetz über den Schutz von zugangskontrollierten
-Diensten und von Zugangskontrolldiensten
+# Gesetz über den Schutz von zugangskontrollierten Diensten und von Zugangskontrolldiensten
 
 **Abkürzung:** ZKDSG
 **Ausfertigungsdatum:** 2002-03-19
@@ -17,7 +16,13 @@ Zweck des Gesetzes ist es, Zugangskontrolldienste gegen unerlaubte Eingriffe zu 
 
 Im Sinne dieses Gesetzes bezeichnet der Ausdruck
 
-1. "zugangskontrollierte Dienste"a)Rundfunk im Sinne von § 2 Absatz 1 Satz 1 des Medienstaatsvertrages,b)digitale Dienste im Sinne von § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes, Rundfunk im Sinne von § 2 Absatz 1 Satz 1 des Medienstaatsvertrages, digitale Dienste im Sinne von § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes, die unter der Voraussetzung eines Entgelts erbracht werden und nur unter Verwendung eines Zugangskontrolldienstes genutzt werden können,
+1. "zugangskontrollierte Dienste"
+
+a) Rundfunk im Sinne von § 2 Absatz 1 Satz 1 des Medienstaatsvertrages,
+
+b) digitale Dienste im Sinne von § 1 Absatz 4 Nummer 1 des Digitale-Dienste-Gesetzes,
+
+die unter der Voraussetzung eines Entgelts erbracht werden und nur unter Verwendung eines Zugangskontrolldienstes genutzt werden können,
 
 2. "Zugangskontrolldienste" technische Verfahren oder Vorrichtungen, die die erlaubte Nutzung eines zugangskontrollierten Dienstes ermöglichen,
 
@@ -27,8 +32,7 @@ Im Sinne dieses Gesetzes bezeichnet der Ausdruck
 
 ## Abschnitt 2: Schutz der Zugangskontrolldienste
 
-### § 3 — Verbot von gewerbsmäßigen Eingriffen zur Umgehung von
-Zugangskontrolldiensten
+### § 3 — Verbot von gewerbsmäßigen Eingriffen zur Umgehung von Zugangskontrolldiensten
 
 Verboten sind
 

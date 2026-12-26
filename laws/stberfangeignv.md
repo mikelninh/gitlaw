@@ -1,5 +1,4 @@
-# Verordnung über die fachliche Eignung für die Berufsausbildung der
-Fachangestellten im Bereich der Steuerberatung
+# Verordnung über die fachliche Eignung für die Berufsausbildung der Fachangestellten im Bereich der Steuerberatung
 
 **Abkürzung:** StBerFAngEignV
 **Ausfertigungsdatum:** 2005-09-07

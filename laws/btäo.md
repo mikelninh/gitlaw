@@ -2,7 +2,8 @@
 
 **Abkürzung:** BTÄO
 **Ausfertigungsdatum:** 1965-05-17
-**Stand:** Neugefasst durch Bek. v. 20.11.1981 I 1193;
+**Stand:** zuletzt geändert durch Art. 6 G v. 15.8.2019 I 1307
+**Hinweis:** Neugefasst durch Bek. v. 20.11.1981 I 1193;
 
 ---
 
@@ -46,6 +47,20 @@ Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Ti
 
 2. eines Ausbildungsnachweises, der sich auf eine vor dem in der Anlage zu diesem Gesetz aufgeführten jeweiligen Stichtag begonnene Ausbildung bezieht und dem eine Bescheinigung der zuständigen Behörde des jeweiligen Staates darüber beigefügt wird, dass die Ausbildung den Anforderungen des Artikels 38 der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. EU Nr. L 255 S. 22, 2007 Nr. L 271 S. 18) in der jeweils geltenden Fassung entspricht.
 
+Gleichwertig den in Satz 1 Nr. 1 genannten Ausbildungsnachweisen sind von einem der übrigen Mitgliedstaaten der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, ausgestellte Ausbildungsnachweise des Tierarztes, die den in der Anlage zu Satz 1 für den jeweiligen Staat aufgeführten Bezeichnungen nicht entsprechen, aber mit einer Bescheinigung der zuständigen Behörde oder Stelle dieses Staates darüber vorgelegt werden, dass sie eine Ausbildung abschließen, die den Mindestanforderungen des Artikels 38 der Richtlinie 2005/36/EG entspricht, und dass sie den für diesen Staat in der Anlage zu Satz 1 Nr. 1 aufgeführten Nachweisen gleichstehen. Ausbildungsnachweise, die der Antragsteller außerhalb der Europäischen Union erworben hat, sind, sofern sie bereits in einem Mitgliedstaat nach Artikel 2 Abs. 2 der Richtlinie 2005/36/EG anerkannt worden sind und eine Bescheinigung der zuständigen Behörde dieses Mitgliedstaats beigefügt ist, dass sein Inhaber den tierärztlichen Beruf mindestens drei Jahre lang ununterbrochen in diesem Mitgliedstaat ausgeübt hat, den in Satz 1 Nr. 1 genannten Ausbildungsnachweisen gleichwertig, es sei denn, die Ausbildung weist wesentliche Unterschiede im Sinne des Absatzes 1b auf, die nicht ganz oder teilweise durch Kenntnisse und Fähigkeiten ausgeglichen werden, die im Rahmen einer tierärztlichen Berufspraxis erworben worden sind. Zu den Kenntnissen und Fähigkeiten im Sinne des Satzes 3 gehören auch berufsbezogene Kenntnisse und Fähigkeiten, die im Rahmen einer
+
+1. in Teilzeit ausgeübten Tätigkeit oder
+
+2. Fortbildung im Sinne des Artikels 3 Absatz 1 Buchstabe l der Richtlinie 2005/36/EG
+
+erworben worden sind und im Falle der Fortbildung nach Nummer 2 nur, wenn die Fortbildung in dem Staat, in dem sie erfolgt ist, von einer in diesem Staat für die tierärztliche Fortbildung zuständigen Behörde oder Stelle anerkannt worden ist. Werden wesentliche Unterschiede nach Satz 3 festgestellt, die nicht ganz oder teilweise durch Kenntnisse und Fähigkeiten ausgeglichen werden, die im Rahmen einer tierärztlichen Berufspraxis oder einer Fortbildung nach Satz 4 Nummer 2 erworben worden sind, müssen die für die Ausübung des tierärztlichen Berufs erforderlichen Kenntnisse und Fähigkeiten nachgewiesen werden. Dieser Nachweis ist durch eine Eignungsprüfung zu erbringen, die
+
+1. sich auf die festgestellten wesentlichen Unterschiede bezieht und
+
+2. hinsichtlich des Verfahrens den Anforderungen genügt, die für das Ablegen der Tierärztlichen Prüfung gelten.
+
+Satz 6 Nummer 2 gilt nicht, soweit eine Rechtsverordnung nach § 5 Absatz 1 etwas anderes bestimmt. Über die Feststellung der wesentlichen Unterschiede ist Antragstellern spätestens vier Monate nach Eingang der für die Beurteilung der wesentlichen Unterschiede erforderlichen Unterlagen ein rechtsmittelfähiger Bescheid zu erteilen. Der Bescheid soll die Fächer benennen, deren Prüfung vorgesehen ist. Zusätzlich ist die Zuordnung der Ausbildung des Antragstellers nach Artikel 11 der Richtlinie 2005/36/EG mitzuteilen und auf die Zuordnung der innerstaatlichen tierärztlichen Ausbildung nach Artikel 11 Buchstabe e der Richtlinie 2005/36/EG hinzuweisen. Die zuständige Behörde stellt sicher, dass die Eignungsprüfung innerhalb von sechs Monaten ab Bekanntgabe des Bescheides abgelegt werden kann. Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Anlage zu diesem Gesetz späteren Änderungen von Anhang V Nummer 5.4.2 der Richtlinie 2005/36/EG anzupassen.
+
 (1b) Wesentliche Unterschiede im Sinne des Absatzes 1a Satz 3 liegen vor, wenn
 
 1. (weggefallen)
@@ -54,17 +69,37 @@ Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Ti
 
 3. der Beruf des Tierarztes im Geltungsbereich dieses Gesetzes eine oder mehrere tierärztliche Tätigkeiten umfasst, die im jeweiligen Herkunftsstaat der Antragsteller nicht Bestandteil des tierärztlichen Berufs sind, und dieser Unterschied in einer besonderen Ausbildung besteht, die im Geltungsbereich dieses Gesetzes gefordert wird und sich auf Fächer bezieht, die sich wesentlich von denen unterscheiden, die durch die Ausbildungsnachweise der Antragsteller nachgewiesen werden.
 
+Fächer unterscheiden sich wesentlich, wenn deren Kenntnis eine maßgebliche Voraussetzung für die Ausübung des tierärztlichen Berufs ist und die Ausbildung der Antragsteller gegenüber der tierärztlichen Ausbildung im Geltungsbereich dieses Gesetzes bedeutende Abweichungen hinsichtlich des Inhalts aufweist.
+
 (1c) Die zuständigen Behörden des Landes, in dem der tierärztliche Beruf ausgeübt wird oder zuletzt ausgeübt worden ist, unterrichten die zuständigen Behörden des Herkunftsmitgliedstaats und soweit bekannt des Aufnahmemitgliedstaats über das Vorliegen strafrechtlicher Sanktionen, über die Rücknahme, den Widerruf und die Anordnung des Ruhens der Approbation oder Erlaubnis, über die Untersagung der Ausübung der Tätigkeit und über Tatsachen, die eine dieser Sanktionen oder Maßnahmen rechtfertigen würden; dabei sind die Vorschriften zum Schutz personenbezogener Daten einzuhalten. Erhalten die zuständigen Behörden Auskünfte der zuständigen Behörden von Aufnahmemitgliedstaaten, die sich auf die Ausübung des tierärztlichen Berufs auswirken könnten, so prüfen sie die Richtigkeit der Sachverhalte, befinden über Art und Umfang der durchzuführenden Prüfungen und unterrichten den Aufnahmemitgliedstaat über die Konsequenzen, die sie aus den übermittelten Auskünften ziehen. Die Länder benennen die Behörden und Stellen, die für die Ausstellung oder Entgegennahme der in der Richtlinie 2005/36/EG genannten Ausbildungsnachweise und sonstigen Unterlagen oder Informationen zuständig sind, sowie die Behörden und Stellen, die die Anträge annehmen und die Entscheidungen treffen können, die im Zusammenhang mit dieser Richtlinie stehen. Sie sorgen dafür, dass das Bundesministerium für Ernährung und Landwirtschaft unverzüglich unterrichtet wird. Das Bundesministerium für Ernährung und Landwirtschaft übermittelt die Informationen unverzüglich den anderen Mitgliedstaaten und der Europäischen Kommission. Die Länder können zur Wahrnehmung der Aufgaben nach den Sätzen 1 bis 3 gemeinsame Stellen bestimmen. Die Länder übermitteln dem Bundesministerium für Ernährung und Landwirtschaft die Angaben, die dieses für
 
 1. den Bericht nach Artikel 60 Absatz 1 Satz 1 der Richtlinie 2005/36/EG und
 
 2. zur Weiterleitung an die Kommission für deren Bericht nach Artikel 60 Absatz 2 der Richtlinie 2005/36/EG
 
+benötigt.
+
 (2) Ist die Voraussetzung des Absatzes 1 Nummer 4 nicht erfüllt, so ist die Approbation als Tierarzt zu erteilen, wenn der Antragsteller eine abgeschlossene Ausbildung für die Ausübung des tierärztlichen Berufs erworben hat und
 
 1. die Gleichwertigkeit des Ausbildungsstandes gegeben ist oder
 
 2. ein gleichwertiger Kenntnisstand nachgewiesen worden ist.
+
+Eine Gleichwertigkeit des Ausbildungsstandes ist anzunehmen, wenn die von Antragstellern nachgewiesene Ausbildung keine wesentlichen Unterschiede im Sinne des Absatzes 1b aufweist oder nachgewiesene tierärztliche Berufserfahrung nach hinreichender Erkenntnis der zuständigen Behörde zum Ausgleich der wesentlichen Unterschiede zwischen den Ausbildungen geeignet ist. Ein gleichwertiger Kenntnisstand ist nachzuweisen, wenn
+
+1. die Gleichwertigkeit des Ausbildungsstandes nicht gegeben ist,
+
+2. eine Prüfung der Gleichwertigkeit des Ausbildungsstandes nur mit unangemessenem zeitlichen oder sachlichen Aufwand möglich ist, weil die erforderlichen Unterlagen und Nachweise aus Gründen, die nicht in der Person des Antragstellers liegen, von diesem nicht vorgelegt werden können, oder
+
+3. der Tierarzt die Anforderungen der tatsächlichen und rechtmäßigen Berufspraxis nach Artikel 23 der Richtlinie 2005/36/EG nicht erfüllt.
+
+Der Nachweis wird durch das Ablegen einer Prüfung erbracht, die
+
+1. sich auf den Inhalt der Tierärztlichen Prüfung erstreckt und
+
+2. hinsichtlich des Verfahrens den Anforderungen genügt, die für das Ablegen der Tierärztlichen Prüfung gelten.
+
+Satz 4 Nummer 2 gilt nicht, soweit eine Rechtsverordnung nach § 5 Absatz 1 etwas anderes bestimmt. Die zuständige Behörde kann im Einzelfall einen von Satz 4 abweichenden Inhalt der abzulegenden Prüfung festlegen, soweit ihr hinreichende Erkenntnisse vorliegen, dass der Ausbildungsstand des Antragstellers in erheblichen Teilen als gleichwertig anzusehen ist. Antragstellern ist spätestens vier Monate nach Eingang der für die Beurteilung der in Satz 2 geregelten Sachverhalte erforderlichen Unterlagen ein rechtsmittelfähiger Bescheid zu erteilen. Absatz 1a Satz 9 bis 11 gilt entsprechend.
 
 (3) Sind die Voraussetzungen des Absatzes 1 Nummer 4 bei Antragstellern, die Staatsangehörige eines Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates sind, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, nicht erfüllt, ist diesen abweichend von Absatz 2 die Approbation zu erteilen, wenn die von diesen Antragstellern nachgewiesene Ausbildung keine wesentlichen Unterschiede im Sinne des Absatzes 1b aufweist oder bestehende wesentliche Unterschiede, die nicht ganz oder teilweise durch Kenntnisse und Fähigkeiten ausgeglichen werden, die im Rahmen einer tierärztlichen Berufspraxis erworben worden sind, durch eine erfolgreich abgelegte Eignungsprüfung nach Absatz 1a Satz 6 ausgeglichen werden. Absatz 1a Satz 8 bis 11 gilt entsprechend.
 
@@ -75,6 +110,8 @@ Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Ti
 1. wegen Nichtvorliegens der für die Ausübung der Berufstätigkeit erforderlichen Kenntnisse der deutschen Sprache oder
 
 2. aus sonstigen Gründen nicht erteilt werden kann oder widerrufen, zurückgenommen oder das Ruhen der Approbation angeordnet worden ist.
+
+In dem Bescheid ist ausdrücklich darauf hinzuweisen, dass die Feststellung der Gleichwertigkeit des Ausbildungsnachweises nicht zur Ausübung des tierärztlichen Berufs oder zur Führung des Titels „Tierarzt“ oder „Tierärztin“ berechtigt.
 
 (3c) Im Fall des § 81a des Aufenthaltsgesetzes soll der Bescheid nach § 4 Absatz 1a Satz 8, auch in Verbindung mit Absatz 3 Satz 2, sowie nach § 4 Absatz 2 Satz 7 innerhalb von zwei Monaten erteilt werden.
 
@@ -96,7 +133,15 @@ Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Ti
 
 6. in den Fällen des Absatzes 1a Satz 3 und des Absatzes 3 zusätzliche Nachweise, um feststellen zu können, ob die Ausbildung wesentliche Unterschiede gegenüber der Ausbildung aufweist, die in diesem Gesetz und in der Rechtsverordnung zur Approbation von Tierärztinnen und Tierärzten geregelt ist,
 
-7. für den Fall, dass sich Ausbildungsnachweise nach Artikel 3 Abs. 1 Buchstabe c der Richtlinie 2005/36/EG, die von der zuständigen Behörde eines Mitgliedstaats oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, ausgestellt wurden, auf eine Ausbildung beziehen, die ganz oder teilweise in einer rechtmäßig im Hoheitsgebiet eines anderen der oben genannten Staaten niedergelassenen Einrichtung absolviert wurde, Unterlagen darüber, a)ob der Ausbildungsgang in der betreffenden Einrichtung von der Ausbildungseinrichtung des Ausstellungsmitgliedstaats offiziell bescheinigt worden ist,b)ob der ausgestellte Ausbildungsnachweis dem entspricht, der verliehen worden wäre, wenn der Ausbildungsgang vollständig im Ausstellungsmitgliedstaat absolviert worden wäre undc)ob mit dem Ausbildungsnachweis im Hoheitsgebiet des Ausstellungsmitgliedstaats dieselben beruflichen Rechte verliehen werden. ob der Ausbildungsgang in der betreffenden Einrichtung von der Ausbildungseinrichtung des Ausstellungsmitgliedstaats offiziell bescheinigt worden ist, ob der ausgestellte Ausbildungsnachweis dem entspricht, der verliehen worden wäre, wenn der Ausbildungsgang vollständig im Ausstellungsmitgliedstaat absolviert worden wäre und ob mit dem Ausbildungsnachweis im Hoheitsgebiet des Ausstellungsmitgliedstaats dieselben beruflichen Rechte verliehen werden.
+7. für den Fall, dass sich Ausbildungsnachweise nach Artikel 3 Abs. 1 Buchstabe c der Richtlinie 2005/36/EG, die von der zuständigen Behörde eines Mitgliedstaats oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, ausgestellt wurden, auf eine Ausbildung beziehen, die ganz oder teilweise in einer rechtmäßig im Hoheitsgebiet eines anderen der oben genannten Staaten niedergelassenen Einrichtung absolviert wurde, Unterlagen darüber,
+
+a) ob der Ausbildungsgang in der betreffenden Einrichtung von der Ausbildungseinrichtung des Ausstellungsmitgliedstaats offiziell bescheinigt worden ist,
+
+b) ob der ausgestellte Ausbildungsnachweis dem entspricht, der verliehen worden wäre, wenn der Ausbildungsgang vollständig im Ausstellungsmitgliedstaat absolviert worden wäre und
+
+c) ob mit dem Ausbildungsnachweis im Hoheitsgebiet des Ausstellungsmitgliedstaats dieselben beruflichen Rechte verliehen werden.
+
+Die Nachweise nach Satz 1 Nr. 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Die Vorlage der Bescheinigung nach Satz 1 Nummer 5 soll nur verlangt werden, wenn Zweifel an der Richtigkeit des Befähigungs- oder Ausbildungsnachweises nach Satz 1 Nummer 2, insbesondere im Hinblick auf die in der Anlage aufgeführte Bezeichnung des Nachweises oder die aufgeführte ausstellende Stelle, bestehen, die ohne unverhältnismäßigen Aufwand nicht anders als durch die Vorlage dieser Bescheinigung ausgeräumt werden können. Haben die zuständigen Behörden berechtigte Zweifel an der Authentizität der in dem jeweiligen Herkunftsmitgliedstaat ausgestellten Bescheinigungen und Ausbildungsnachweise, können sie von den zuständigen Behörden des Herkunftsmitgliedstaats eine Bestätigung der Authentizität dieser Bescheinigungen und Nachweise sowie eine Bestätigung darüber verlangen, dass der Antragsteller die Mindestanforderungen der Ausbildung erfüllt, die in Artikel 38 der Richtlinie 2005/36/EG verlangt werden.
 
 ### § 5
 
@@ -104,7 +149,13 @@ Die Berufsbezeichnung "Tierarzt" oder "Tierärztin" darf nur führen, wer als Ti
 
 1. das Verfahren bei der Prüfung der Voraussetzungen des § 4 Absatz 1 Nummer 2 und 3, insbesondere die Vorlage der vom Antragsteller vorzulegenden Nachweise und die Ermittlung durch die zuständigen Behörden entsprechend den Artikeln 8, 50, 51, 56 und 56a der Richtlinie 2005/36/EG zu regeln sowie
 
-2. die Fristen für a)die Meldungen zu den Prüfungen undb)die Erteilung der Approbation als Tierarzt die Meldungen zu den Prüfungen und die Erteilung der Approbation als Tierarzt
+2. die Fristen für
+
+a) die Meldungen zu den Prüfungen und
+
+b) die Erteilung der Approbation als Tierarzt
+
+festzulegen.
 
 In der Rechtsverordnung können ferner Regelungen zur Durchführung der Eignungsprüfung nach § 4 Absatz 1a, der Kenntnisprüfung nach § 4 Absatz 2 sowie zur Erteilung und Verlängerung der Berufserlaubnis nach § 11 vorgesehen werden. Des Weiteren können in der Rechtsverordnung Regelungen getroffen werden, die von § 4 Absatz 1a Satz 6 Nummer 2 oder Absatz 2 Satz 4 Nummer 2 abweichen.
 
@@ -117,6 +168,8 @@ In der Rechtsverordnung können ferner Regelungen zur Durchführung der Eignungs
 3. die Einzelheiten des Verfahrens nach Artikel 4a Absatz 1 bis 6 und den Artikeln 4b bis 4e der Richtlinie 2005/36/EG sowie
 
 4. die Durchführung der nach Artikel 4a Absatz 7 der Richtlinie 2005/36/EG erlassenen Durchführungsrechtsakte der Europäischen Kommission
+
+durch Rechtsverordnung mit Zustimmung des Bundesrates zu regeln. Das Bundesministerium für Ernährung und Landwirtschaft wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates unter den Voraussetzungen des Satzes 1 im Hinblick auf die Ausstellung des Europäischen Berufsausweises im Falle wesentlicher Unterschiede im Sinne des § 4 Absatz 1b eine Eignungsprüfung oder Fortbildungsmaßnahmen zum Ausgleich der wesentlichen Unterschiede vorzuschreiben sowie die Einzelheiten der Eignungsprüfung zu regeln.
 
 (3) Abweichungen von den in den Absätzen 1 und 2 sowie der auf dieser Grundlage erlassenen Rechtsverordnung enthaltenen Regelungen des Verwaltungsverfahrens mit Ausnahme der Fristenregelung in § 4 Absatz 3c durch Landesrecht sind ausgeschlossen.
 
@@ -176,7 +229,13 @@ Auf die Approbation kann durch schriftliche Erklärung gegenüber der zuständig
 
 1. es im Interesse der tierärztlichen Versorgung liegt oder
 
-2. im begründeten Einzelfall, insbesondere wenn die Antragstellerin oder der Antragsteller a)unanfechtbar als Asylberechtigte oder Asylberechtigter anerkannt ist,b)eine Niederlassungserlaubnis nach § 23 Absatz 2 des Aufenthaltsgesetzes besitzt oderc)im Besitz einer Einbürgerungszusicherung ist, der Einbürgerung jedoch Hindernisse entgegenstehen, die die Antragstellerin oder der Antragsteller nicht selbst beseitigen kann. unanfechtbar als Asylberechtigte oder Asylberechtigter anerkannt ist, eine Niederlassungserlaubnis nach § 23 Absatz 2 des Aufenthaltsgesetzes besitzt oder im Besitz einer Einbürgerungszusicherung ist, der Einbürgerung jedoch Hindernisse entgegenstehen, die die Antragstellerin oder der Antragsteller nicht selbst beseitigen kann.
+2. im begründeten Einzelfall, insbesondere wenn die Antragstellerin oder der Antragsteller
+
+a) unanfechtbar als Asylberechtigte oder Asylberechtigter anerkannt ist,
+
+b) eine Niederlassungserlaubnis nach § 23 Absatz 2 des Aufenthaltsgesetzes besitzt oder
+
+c) im Besitz einer Einbürgerungszusicherung ist, der Einbürgerung jedoch Hindernisse entgegenstehen, die die Antragstellerin oder der Antragsteller nicht selbst beseitigen kann.
 
 (4) Personen, denen eine Erlaubnis zur vorübergehenden Ausübung des tierärztlichen Berufs erteilt worden ist, haben im übrigen die Rechte und Pflichten eines Tierarztes
 
@@ -191,6 +250,8 @@ Auf die Approbation kann durch schriftliche Erklärung gegenüber der zuständig
 2. eine Bescheinigung darüber, dass er in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in einem Vertragsstaat, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, rechtmäßig als Tierarzt niedergelassen ist und dass ihm die Ausübung dieses Berufs zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist, und
 
 3. seinen Berufsqualifikationsnachweis;
+
+die Bescheinigungen dürfen bei ihrer Vorlage nicht älter als zwölf Monate sein. Vom Dienstleistungserbringer im Sinne des Absatzes 1 können dabei Informationen über Einzelheiten zu einem Versicherungsschutz oder einer anderen Art des individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht verlangt werden. Die für die Ausübung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache müssen vorliegen.
 
 (2a) Bestätigt die zuständige Behörde dem Dienstleistungserbringer die erstmalige oder erneute Meldung schriftlich, hat er diese Bestätigung bei seiner Tätigkeit im Inland mitzuführen und auf Verlangen der zuständigen Behörde oder der für die Durchführung tierseuchenrechtlicher oder tierarzneimittelrechtlicher Vorschriften zuständigen Behörde vorzuzeigen. Auf diese Pflicht ist der Dienstleistungserbringer in der Bestätigung der Meldung oder der erneuten Meldung hinzuweisen.
 
@@ -215,6 +276,8 @@ Auf die Approbation kann durch schriftliche Erklärung gegenüber der zuständig
 4. Dienstleistungen ohne Meldung nach Absatz 2 Satz 1 bis 4 erbracht werden oder
 
 5. ein Strafverfahren im Sinne des § 8 Absatz 1 Nummer 1 im Inland oder in dem Staat der Niederlassung eingeleitet worden ist.
+
+Eine Untersagung nach Nummer 4 erlischt mit Zugang der Meldung nach Absatz 2 Satz 1 bis 4 bei der zuständigen Behörde.
 
 ### § 12
 
@@ -272,6 +335,8 @@ Auf die Approbation kann durch schriftliche Erklärung gegenüber der zuständig
 
 3. Änderungen hinsichtlich der Angaben nach Absatz 2 Nummer 4 und teilt der betroffenen Person diese Unterrichtung mit.
 
+Im Falle des Satzes 1 Nummer 3 gilt Absatz 3 entsprechend.
+
 (6) Die zuständige Behörde löscht die Angaben nach den Absätzen 2 und 5 Nummer 3 nach Maßgabe des Artikels 56a Absatz 7 der Richtlinie 2005/36/EG.
 
 ### § 13b
@@ -308,13 +373,19 @@ Wer den tierärztlichen Beruf ausübt, solange durch vollziehbare Verfügung das
 
 3. vom früheren Jugoslawien verliehen wurden und die Aufnahme des Berufs des Tierarztes gestatten oder aus denen hervorgeht, dass die Ausbildung im Falle Sloweniens vor dem 25. Juni 1991 und im Falle Kroatiens vor dem 8. Oktober 1991 aufgenommen wurde,
 
+ist die Approbation als Tierarzt zu erteilen, wenn die zuständigen Behörden dieser Mitgliedstaaten bescheinigen, dass diese Ausbildungsnachweise hinsichtlich der Aufnahme und Ausübung des Berufs des Tierarztes in ihrem Hoheitsgebiet die gleiche Rechtsgültigkeit haben wie die von ihnen verliehenen Ausbildungsnachweise und eine von der gleichen Behörde ausgestellte Bescheinigung darüber vorgelegt wird, dass der Antragsteller in den fünf Jahren vor Ausstellung der Bescheinigung mindestens drei Jahre ununterbrochen tatsächlich und rechtmäßig den tierärztlichen Beruf in ihrem Hoheitsgebiet ausgeübt hat.
+
 (3) Bei den Staatsangehörigen der Mitgliedstaaten, deren Ausbildungsnachweise von der früheren Sowjetunion verliehen wurden und die Aufnahme des Berufs des Tierarztes gestatten oder aus denen hervorgeht, dass die Ausbildung im Falle Estlands vor dem 20. August 1991 aufgenommen wurde, ist die Approbation als Tierarzt zu erteilen, wenn die zuständigen Behörden dieses Mitgliedstaats bescheinigen, dass diese Ausbildungsnachweise hinsichtlich der Aufnahme und Ausübung des Berufs des Tierarztes in ihrem Hoheitsgebiet die gleiche Rechtsgültigkeit haben wie die von ihnen verliehenen Ausbildungsnachweise und eine von der gleichen Behörde ausgestellte Bescheinigung darüber vorgelegt wird, dass der Antragsteller in den fünf Jahren vor Ausstellung der Bescheinigung mindestens drei Jahre ununterbrochen tatsächlich und rechtmäßig den tierärztlichen Beruf in ihrem Hoheitsgebiet ausgeübt hat. Bei den Staatsangehörigen der Mitgliedstaaten, deren Ausbildungsnachweise von Estland vor dem 1. Mai 2004 verliehen wurden und die Aufnahme des Berufs des Tierarztes gestatten oder aus denen hervorgeht, dass die Ausbildung in Estland vor dem 1. Mai 2004 aufgenommen wurde, ist die Approbation als Tierarzt zu erteilen, wenn ihnen eine Bescheinigung darüber beigefügt ist, dass der Antragsteller in den sieben Jahren vor Ausstellung der Bescheinigung mindestens fünf Jahre ununterbrochen tatsächlich und rechtmäßig den tierärztlichen Beruf in Estland ausgeübt hat.
 
 ### § 15b
 
 (1) Abweichend von § 2 Absatz 1 und 2 genehmigt die zuständige Behörde Antragstellern, die Staatsangehörige eines anderen Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder eines Vertragsstaates sind, dem Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben, das Ausüben bestimmter tierärztlicher Tätigkeiten, die Teile einer tierärztlichen Berufstätigkeit im Inland umfassen. Die Genehmigung darf nur erteilt werden, wenn
 
-1. der vorgelegte Ausbildungsnachweis a)eine tierärztliche Ausbildung belegt, die an einer Universität oder einer anerkannten gleichwertigen Hochschule erfolgreich abgelegt worden ist,b)in dem Herkunftsmitgliedstaat, in dem er erworben worden ist, ohne Einschränkung zur Ausübung tierärztlicher Tätigkeiten im Sinne des Satzes 1 berechtigt, eine tierärztliche Ausbildung belegt, die an einer Universität oder einer anerkannten gleichwertigen Hochschule erfolgreich abgelegt worden ist, in dem Herkunftsmitgliedstaat, in dem er erworben worden ist, ohne Einschränkung zur Ausübung tierärztlicher Tätigkeiten im Sinne des Satzes 1 berechtigt,
+1. der vorgelegte Ausbildungsnachweis
+
+a) eine tierärztliche Ausbildung belegt, die an einer Universität oder einer anerkannten gleichwertigen Hochschule erfolgreich abgelegt worden ist,
+
+b) in dem Herkunftsmitgliedstaat, in dem er erworben worden ist, ohne Einschränkung zur Ausübung tierärztlicher Tätigkeiten im Sinne des Satzes 1 berechtigt,
 
 2. die Unterschiede zwischen der im Herkunftsmitgliedstaat rechtmäßig ausgeübten tierärztlichen Berufstätigkeit und dem tierärztlichen Beruf im Inland so erheblich sind, dass als Ausgleichsmaßnahme die tierärztliche Ausbildung im Inland vollständig absolviert werden müsste,
 
@@ -323,6 +394,8 @@ Wer den tierärztlichen Beruf ausübt, solange durch vollziehbare Verfügung das
 4. der Antragsteller die Voraussetzungen des § 4 Absatz 1 Nummer 2, 3 und 5 erfüllt und
 
 5. keine zwingenden Gründe des Allgemeinwohls, insbesondere des Schutzes der öffentlichen Gesundheit, des Tierschutzes oder des Verbraucherschutzes, entgegenstehen.
+
+Eine Genehmigung nach Satz 1 darf nicht erteilt werden, wenn dem Antragsteller eine Approbation oder eine Erlaubnis zur vorübergehenden Ausübung des tierärztlichen Berufs nach § 11 erteilt werden kann.
 
 (2) In der Genehmigung sind der Inhalt und Umfang der genehmigten tierärztlichen Tätigkeiten abschließend zu beschreiben. In der Genehmigung ist ferner auf die Verpflichtung des Genehmigungsinhabers nach Artikel 4f Absatz 5 Satz 3 der Richtlinie 2005/36/EG hinzuweisen.
 
@@ -360,8 +433,74 @@ Die Vorschriften dieses Gesetzes gelten mit Ausnahme des § 2 Absatz 3, § 4 Abs
 
 2. für heimatlose Ausländer im Sinne des Gesetzes über die Rechtsstellung heimatloser Ausländer.
 
+Bei Antragstellern nach Nummer 2 ist an Stelle des in § 4 Absatz 6 Nummer 1 genannten Staatsangehörigkeitsnachweises ein Identitätsnachweis vorzulegen.
+
 ### § 16a
 
 Das Berufsqualifikationsfeststellungsgesetz findet mit Ausnahme des § 17 keine Anwendung.
 
-### Anlage — (zu § 4 Absatz 1a Satz 1, 2 und 3 und Absatz 6 Satz 3)
+### Anlage — (zu § 4 Absatz 1a Satz 1, 2 und 3 und Absatz 6 Satz 3) Tierärztliche Diplome, Prüfungszeugnisse oder sonstige Befähigungsnachweise der übrigen Mitgliedstaaten der Europäischen Union, der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder der Vertragsstaaten, denen Deutschland und die Europäische Gemeinschaft oder Deutschland und die Europäische Union vertraglich einen entsprechenden Rechtsanspruch eingeräumt haben
+
+(Fundstelle: BGBl. I 2017, 823 - 826)
+
+| 1 | 2 | 3 | 4 | 5 |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Land | Ausbildungsnachweis | Ausstellende Stelle | Zusätzliche Bescheinigung | Stichtag |  |  |
+| België/ Belgique/ Belgien | Diploma van dierenarts/ Diplôme de docteur en médecine vétérinaire | – | De universiteiten/ Les universités |  | 21.12.1980 |  |
+| – | De bevoegde Examencommissie van de Vlaamse Gemeenschap/ Le Jury compétent d´enseignement de la Communauté française |  |  |  |  |  |
+| България | Диплома за висше образование на образователно- квалификационна | – | Лесотехнически университет София Факултет Ветеринарна медицина |  | 1.1.2007 |  |
+| степен магистър по специалност Ветеринарна медицина с професионална квалификация Ветеринарен лекар | – | Тракийски университет Стара Загора, Ветеринарномедицински факултет |  |  |  |  |
+| Česká republika | – | Diplom o ukončení studia ve studijním programu veterinární lékařství (doktor veterinární medicíny, MVDr.) | Veterinární fakulta univerzity v České republice |  | 1.5.2004 |  |
+| – | Diplom o ukončení studia ve studijním programu veterinární hygiena a ekologie (doktor veterinární medicíny, MVDr.) |  |  |  |  |  |
+| Danmark | Bevis for kandidatuddannelsen i veterinærmedicin (cand.med.vet.) | Københavns Universitet |  | 21.12.1980 |  |  |
+| Eesti | Diplom: täitnud veterinaarmeditsiini õppekava | Eesti Põllumajandusülikool |  | 1.5.2004 |  |  |
+| Loomaarstikraad Degree in Veterinary Medicine (DVM) | Eesti Maaülikool |  |  |  |  |  |
+| Ελλάς | Πτυχίo Κτηvιατρικής | 1. | Αριστοτέλειο Πανεπιστήμιο Θεσσαλονίκης |  | 1.1.1981 |  |
+| 2. | Πανεπιστήμιο Θεσσαλίας |  |  |  |  |  |
+| España | Título de Licenciado en Veterinaria | – | Ministerio de Educación y Cultura |  | 1.1.1986 |  |
+|  | – | El rector de una Universidad |  |  |  |  |
+| Título de Graduado/ a en Veterinaria | – | El rector de una Universidad | 1.1.1986 |  |  |  |
+| France | Diplôme d´Etat de docteur vétérinaire | – | L´Institut d´enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l´environnement (Vet Agro Sup) |  | 21.12.1980 |  |
+| – | L´Ecole nationale vétérinaire, agroalimentaire et de l´alimentation, Nantes-Atlantique (ONIRIS) |  |  |  |  |  |
+| – | L´Ecole nationale vétérinaire d´Alfort |  |  |  |  |  |
+| – | L´Ecole nationale vétérinaire de Toulouse |  |  |  |  |  |
+| Hrvatska | Diploma “doktor veterinarske medicine/doktorica veterinarske medicine” | Veterinarski fakultet Sveučilišta u Zagrebu |  | 1.7.2013 |  |  |
+| Ireland | – | Diploma of Bachelor in/of Veterinary Medicine (MVB) |  |  |  | 21.12.1980 |
+| – | Diploma of Membership of the Royal College of Veterinary Surgeons (MRCVS) |  |  |  |  |  |
+| Island | Die in einem anderen Staat, für den die Richtlinie 2005/36/EG gilt, ausgestellten und in dieser Anlage aufgeführten Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise |  | Bescheinigung über den Abschluss einer praktischen Ausbildung, ausgestellt von den zuständigen Behörden | 1.1.1994 |  |  |
+| Italia | Diploma di laurea in medicina veterinaria | Università | Diploma di abilitazione all´esercizio della medicina veterinaria | 1.1.1985 |  |  |
+| Κύπρος | Πιστοποιητικό Εγγραφής Kτηνιάτρου | Κτηνιατρικό Συμβούλιο |  | 1.5.2004 |  |  |
+| Latvija | Veterinārārsta diploms | Latvijas Lauksaimniecības Universitāte |  | 1.5.2004 |  |  |
+| Liechtenstein | Die in einem anderen Staat, für den die Richtlinie 2005/36/EG gilt, ausgestellten und in dieser Anlage aufgeführten Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise |  | Bescheinigung über den Abschluss einer praktischen Ausbildung, ausgestellt von den zuständigen Behörden | 1.5.1995 |  |  |
+| Lietuva | 1. | Aukštojo mokslo diplomas (veterinarijos gydytojo (DVM)) | 1. | Lietuvos Veterinarijos Akademija |  | 1.5.2004 |
+| 2. | Magistro diplomas (veterinarinės medicinos magistro kvalifikacinis laipsnis ir veterinarijos gydytojo profesinė kvalifikacija) | 2. | Lietuvos sveikatos mokslų universitetas |  |  |  |
+| Luxembourg | Diplôme d´Etat de docteur en médecine vétérinaire | Jury d´examen d´Etat |  | 21.12.1980 |  |  |
+| Magyarország | Okleveles állatorvos doktor oklevél (dr. vet) | Felsőoktatási intézmény |  | 1.5.2004 |  |  |
+| Malta | Liċenzja ta' Kirurgu Veterinarju | Kunsill tal-Kirurġi Veterinarji |  | 1.5.2004 |  |  |
+| Nederland | Getuigschrift van met goed gevolg afgelegd diergeneeskundig/ veeartsenijkundig examen |  |  | 21.12.1980 |  |  |
+| Norwegen | Vitnemål for fullført grad candidata/candidatus medicinae veterinariae, short form: cand.med.vet. | Norges veterinær-høgskole |  | 1.1.1994 |  |  |
+| Österreich | – | Diplom-Tierarzt | Universität |  | 1.1.1994 |  |
+| – | Magister medicinae veterinariae |  |  |  |  |  |
+| Polska | Dyplom lekarza weterynarii | 1. | Szkoła Główna Gospodarstwa Wiejskiego w Warszawie |  | 1.5.2004 |  |
+| 2. | Akademia Rolnicza we Wrocławiu (1) |  |  |  |  |  |
+| 3. | Uniwersytet Przyrodniczy we Wrocławiu (2) |  |  |  |  |  |
+| 4. | Akademia Rolnicza w Lublinie (3) |  |  |  |  |  |
+| 5. | Uniwersytet Przyrodniczy w Lublinie (4) |  |  |  |  |  |
+| 6. | Uniwersytet Warmińsko-Mazurski w Olsztynie |  |  |  |  |  |
+| Portugal | – | Carta de curso de licenciatura em medicina veterinária | Universidade |  | 1.1.1986 |  |
+| – | Carta de mestrado integrado em medicina veterinária |  |  |  |  |  |
+| România | Diplomă de licenţă de doctor medic veterinary | Universităţi |  | 1.1.2007 |  |  |
+| Schweiz | Eidgenössisches Tierarztdiplom | Eidgenössisches Departement des Innern |  | 1.6.2002 |  |  |
+| Diplôme fédéral de vétérinaire | Département fédéral de l´intérieur |  |  |  |  |  |
+| Diploma federale di veterinario | Dipartimento federale dell´interno |  |  |  |  |  |
+| Slovenija | Diploma, s katero se podeljuje strokovni naslov "doktor veterinarske medicine/ doktorica veterinarske medicine" | Univerza | Spričevalo o opravljenem državnem izpitu s področja veterinarstva | 1.5.2004 |  |  |
+| Slovensko | Vysokoškolský diplom o udelení akademického titulu "doktor veterinárskeho lekárstva" ("MVDr.") | Univerzita |  | 1.5.2004 |  |  |
+| Suomi/ Finland | Eläinlääketieteen lisensiaatin tutkinto/Veterinärmedicine licentiatexamen | Yliopisto |  | 1.1.1994 |  |  |
+| Sverige | Veterinärexamen | Sveriges Lantbruksuniversitet |  | 1.1.1994 |  |  |
+| United Kingdom | 1. | Bachelor of Veterinary Science (BVSc) | 1. | University of Bristol |  | 21.12.1980 |
+| 2. | Bachelor of Veterinary Science (BVSc) | 2. | University of Liverpool |  |  |  |
+| 3. | Bachelor of Veterinary Medicine (Vet MB) | 3. | University of Cambridge |  |  |  |
+| 4. | Bachelor of Veterinary Medicine and Surgery (BVM&S) | 4. | University of Edinburgh |  |  |  |
+| 5. | Bachelor of Veterinary Medicine and Surgery (BVMS) | 5. | University of Glasgow |  |  |  |
+| 6. | Bachelor of Veterinary Medicine (BvetMed) | 6. | University of London |  |  |  |
+| 7. | Bachelor of Veterinary Medicine and Bachelor of Veterinary Surgery (B.V.M., B.V.S.) | 7. | University of Nottingham |  |  |  |

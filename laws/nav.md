@@ -8,6 +8,51 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Anwendungsbereich, Begriffsbestimmungen |
+| § 2 | Netzanschlussverhältnis |
+| § 3 | Anschlussnutzungsverhältnis |
+| § 4 | Inhalt des Vertrages und der Bestätigung des Netzbetreibers |
+| Teil 2 |  |
+| Netzanschluss |  |
+| § 5 | Netzanschluss |
+| § 6 | Herstellung des Netzanschlusses |
+| § 7 | Art des Netzanschlusses |
+| § 8 | Betrieb des Netzanschlusses |
+| § 9 | Kostenerstattung für die Herstellung oder Änderung des Netzanschlusses |
+| § 10 | Transformatorenanlage |
+| § 11 | Baukostenzuschüsse |
+| § 12 | Grundstücksbenutzung |
+| § 13 | Elektrische Anlage |
+| § 14 | Inbetriebsetzung der elektrischen Anlage |
+| § 15 | Überprüfung der elektrischen Anlage |
+| Teil 3 |  |
+| Anschlussnutzung |  |
+| § 16 | Nutzung des Anschlusses |
+| § 17 | Unterbrechung der Anschlussnutzung |
+| § 18 | Haftung bei Störungen der Anschlussnutzung |
+| Teil 4 |  |
+| Gemeinsame Vorschriften |  |
+|  | Abschnitt 1 |
+|  | Anlagenbetrieb und Rechte des Netzbetreibers |
+| § 19 | Betrieb von elektrischen Anlagen, Verbrauchsgeräten und Ladeeinrichtungen, Eigenanlagen |
+| § 20 | Technische Anschlussbedingungen |
+| § 21 | Zutrittsrecht |
+| § 22 | Mess- und Steuereinrichtungen |
+|  | Abschnitt 2 |
+|  | Fälligkeit, Folge von Zuwiderhandlungen, Beendigung der Rechtsverhältnisse |
+| § 23 | Zahlung, Verzug |
+| § 24 | Unterbrechung des Anschlusses und der Anschlussnutzung |
+| § 25 | Kündigung des Netzanschlussverhältnisses |
+| § 26 | Beendigung des Anschlussnutzungsverhältnisses |
+| § 27 | Fristlose Kündigung oder Beendigung |
+| Teil 5 |  |
+| Schlussbestimmungen |  |
+| § 28 | Gerichtsstand |
+| § 29 | Übergangsregelung |
+
 ## Teil 1: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich, Begriffsbestimmungen
@@ -42,6 +87,8 @@
 
 2. dem Anschlussnutzer oder dessen Lieferanten ein Recht auf Netzzugang nach § 20 des Energiewirtschaftsgesetzes zusteht.
 
+Bei Kenntnis über den Wegfall der Voraussetzungen nach Satz 1 Nr. 2 ist der Netzbetreiber verpflichtet, den Anschlussnutzer und den Grundversorger hierüber unverzüglich in Textform zu unterrichten und den Anschlussnutzer auf die Grundversorgung nach § 36 des Energiewirtschaftsgesetzes und die Ersatzversorgung nach § 38 des Energiewirtschaftsgesetzes hinzuweisen.
+
 (3) Der Anschlussnutzer ist verpflichtet, dem Netzbetreiber die Aufnahme der Nutzung des Netzanschlusses zur Entnahme von Elektrizität unverzüglich mitzuteilen. Der Netzbetreiber hat dem Anschlussnutzer die Mitteilung unverzüglich in Textform zu bestätigen. In der Bestätigung ist auf die Allgemeinen Bedingungen einschließlich der ergänzenden Bedingungen des Netzbetreibers und auf die Haftung des Netzbetreibers nach § 18 hinzuweisen.
 
 ### § 4 — Inhalt des Vertrages und der Bestätigung des Netzbetreibers
@@ -55,6 +102,8 @@
 3. Angaben zum Netzbetreiber (Firma, Registergericht, Registernummer und Adresse) und
 
 4. gegenüber dem Anschlussnehmer auch die am Ende des Netzanschlusses vorzuhaltende Leistung.
+
+Soweit die Angaben nach Satz 1 Nr. 1 nicht vorliegen, ist der Anschlussnehmer oder -nutzer verpflichtet, diese dem Netzbetreiber auf Anforderung mitzuteilen.
 
 (2) Der Netzbetreiber ist verpflichtet, jedem Neukunden bei Entstehen des Netzanschlussverhältnisses oder des Anschlussnutzungsverhältnisses und auf Verlangen den übrigen Kunden die Allgemeinen Bedingungen unentgeltlich in Textform zur Verfügung zu stellen. Er hat die Allgemeinen Bedingungen auf seiner Internetseite zu veröffentlichen. Sofern ein Neukunde dies verlangt, sind ihm die Allgemeinen Bedingungen in Papierform auszuhändigen.
 
@@ -72,7 +121,7 @@ Der Netzanschluss verbindet das Elektrizitätsversorgungsnetz der allgemeinen Ve
 
 (2) Art, Zahl und Lage der Netzanschlüsse werden nach Beteiligung des Anschlussnehmers und unter Wahrung seiner berechtigten Interessen vom Netzbetreiber nach den anerkannten Regeln der Technik bestimmt. Das Interesse des Anschlussnehmers an einer kostengünstigen Errichtung der Netzanschlüsse ist dabei besonders zu berücksichtigen.
 
-(3) Auf Wunsch des Anschlussnehmers hat der Netzbetreiber die Errichter weiterer Anschlussleitungen sowie der Telekommunikationslinien im Sinne des § 3 Nummer 64 des Telekommunikationsgesetzes im Hinblick auf eine gemeinsame Verlegung der verschiedenen Gewerke zu beteiligen. Er führt die Herstellung oder Änderungen des Netzanschlusses entweder selbst oder mittels Nachunternehmer durch. Wünsche des Anschlussnehmers bei der Auswahl des durchführenden Nachunternehmers sind vom Netzbetreiber angemessen zu berücksichtigen. Der Anschlussnehmer ist berechtigt, die für die Herstellung des Netzanschlusses erforderlichen Erdarbeiten auf seinem Grundstück im Rahmen des technisch Möglichen und nach den Vorgaben des Netzbetreibers durchzuführen oder durchführen zu lassen. Der Anschlussnehmer hat die baulichen Voraussetzungen für die sichere Errichtung des Netzanschlusses zu schaffen; für den Hausanschlusskasten oder die Hauptverteiler ist ein nach den anerkannten Regeln der Technik geeigneter Platz zur Verfügung zu stellen; die Einhaltung der anerkannten Regeln der Technik wird insbesondere vermutet, wenn die Anforderungen der DIN 18012 (Ausgabe: November 2000)*) eingehalten sind.
+(3) Auf Wunsch des Anschlussnehmers hat der Netzbetreiber die Errichter weiterer Anschlussleitungen sowie der Telekommunikationslinien im Sinne des § 3 Nummer 64 des Telekommunikationsgesetzes im Hinblick auf eine gemeinsame Verlegung der verschiedenen Gewerke zu beteiligen. Er führt die Herstellung oder Änderungen des Netzanschlusses entweder selbst oder mittels Nachunternehmer durch. Wünsche des Anschlussnehmers bei der Auswahl des durchführenden Nachunternehmers sind vom Netzbetreiber angemessen zu berücksichtigen. Der Anschlussnehmer ist berechtigt, die für die Herstellung des Netzanschlusses erforderlichen Erdarbeiten auf seinem Grundstück im Rahmen des technisch Möglichen und nach den Vorgaben des Netzbetreibers durchzuführen oder durchführen zu lassen. Der Anschlussnehmer hat die baulichen Voraussetzungen für die sichere Errichtung des Netzanschlusses zu schaffen; für den Hausanschlusskasten oder die Hauptverteiler ist ein nach den anerkannten Regeln der Technik geeigneter Platz zur Verfügung zu stellen; die Einhaltung der anerkannten Regeln der Technik wird insbesondere vermutet, wenn die Anforderungen der DIN 18012 (Ausgabe: November 2000)*) eingehalten sind. -----
 
 *) Amtlicher Hinweis: Zu beziehen beim Beuth Verlag GmbH, Berlin.
 
@@ -96,6 +145,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 
 2. die Änderungen des Netzanschlusses, die durch eine Änderung oder Erweiterung der Kundenanlage erforderlich oder aus anderen Gründen vom Anschlussnehmer veranlasst werden,
 
+zu verlangen. Die Kosten können auf der Grundlage der durchschnittlich für vergleichbare Fälle entstehenden Kosten pauschal berechnet werden. Im Falle einer pauschalierten Kostenberechnung sind Eigenleistungen des Anschlussnehmers angemessen zu berücksichtigen. Die Netzanschlusskosten sind so darzustellen, dass der Anschlussnehmer die Anwendung des pauschalierten Berechnungsverfahrens einfach nachvollziehen kann; wesentliche Berechnungsbestandteile sind auszuweisen.
+
 (2) Der Netzbetreiber ist berechtigt, für die Herstellung oder Änderungen des Netzanschlusses Vorauszahlung zu verlangen, wenn nach den Umständen des Einzelfalles Grund zu der Annahme besteht, dass der Anschlussnehmer seinen Zahlungsverpflichtungen nicht oder nicht rechtzeitig nachkommt. Werden von einem Anschlussnehmer mehrere Netzanschlüsse beauftragt, ist der Netzbetreiber berechtigt, angemessene Abschlagszahlungen zu verlangen.
 
 (3) Kommen innerhalb von zehn Jahren nach Herstellung des Netzanschlusses weitere Anschlüsse hinzu und wird der Netzanschluss dadurch teilweise zum Bestandteil des Verteilernetzes, so hat der Netzbetreiber die Kosten neu aufzuteilen und dem Anschlussnehmer einen zu viel gezahlten Betrag zu erstatten.
@@ -103,6 +154,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 ### § 10 — Transformatorenanlage
 
 (1) Muss zum Netzanschluss eines Grundstücks eine besondere Transformatorenanlage aufgestellt werden, so kann der Netzbetreiber verlangen, dass der Anschlussnehmer einen geeigneten Raum oder Platz unentgeltlich für die Dauer des Netzanschlussverhältnisses zur Verfügung stellt. Der Netzbetreiber darf die Transformatorenanlage auch für andere Zwecke benutzen, soweit dies für den Anschlussnehmer zumutbar ist.
+
+(2) Wird der Netzanschlussverhältnis für das Grundstück beendet, so hat der Anschlussnehmer die Transformatorenanlage noch drei Jahre unentgeltlich zu dulden, es sei denn, dass ihm dies nicht zugemutet werden kann.
 
 (3) Der Anschlussnehmer kann die Verlegung der Einrichtungen an eine andere geeignete Stelle verlangen, wenn ihm ihr Verbleiben an der bisherigen Stelle nicht mehr zugemutet werden kann. Die Kosten der Verlegung hat der Netzbetreiber zu tragen; dies gilt nicht, soweit die Anlage ausschließlich dem Netzanschluss des Grundstücks dient.
 
@@ -131,6 +184,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 2. die vom Eigentümer in wirtschaftlichem Zusammenhang mit einem an das Netz angeschlossenen Grundstück genutzt werden oder
 
 3. für die die Möglichkeit des Netzanschlusses sonst wirtschaftlich vorteilhaft ist.
+
+Sie besteht nicht, wenn die Inanspruchnahme der Grundstücke den Eigentümer mehr als notwendig oder in unzumutbarer Weise belasten würde; insbesondere ist die Inanspruchnahme des Grundstücks zwecks Anschlusses eines anderen Grundstücks an das Elektrizitätsversorgungsnetz grundsätzlich verwehrt, wenn der Anschluss über das eigene Grundstück des anderen Anschlussnehmers möglich und dem Netzbetreiber zumutbar ist.
 
 (2) Der Anschlussnehmer ist rechtzeitig über Art und Umfang der beabsichtigten Inanspruchnahme des Grundstücks zu benachrichtigen.
 
@@ -172,6 +227,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 
 (1) Der Netzbetreiber ist bei Bestehen eines Anschlussnutzungsverhältnisses verpflichtet, dem Anschlussnutzer in dem im Netzanschlussverhältnis vorgesehenen Umfang die Nutzung des Netzanschlusses jederzeit zu ermöglichen. Dies gilt nicht, soweit und solange der Netzbetreiber hieran durch höhere Gewalt oder sonstige Umstände, deren Beseitigung ihm im Sinne des § 18 Absatz 1 Satz 2 Nummer 1 des Energiewirtschaftsgesetzes aus wirtschaftlichen Gründen nicht zugemutet werden kann, gehindert ist.
 
+(2) Die Anschlussnutzung hat zur Voraussetzung, dass der Gebrauch der Elektrizität mit einem Verschiebungsfaktor zwischen cos Phi = 0,9 kapazitiv und 0,9 induktiv erfolgt. Anderenfalls kann der Netzbetreiber den Einbau ausreichender Kompensationseinrichtungen verlangen.
+
 (3) Der Netzbetreiber hat Spannung und Frequenz möglichst gleichbleibend zu halten. Allgemein übliche Verbrauchsgeräte und Stromerzeugungsanlagen müssen einwandfrei betrieben werden können. Stellt der Anschlussnutzer Anforderungen an die Stromqualität, die über die Verpflichtungen nach den Sätzen 1 und 2 hinausgehen, so obliegt es ihm selbst, innerhalb seines Bereichs Vorkehrungen zum störungsfreien Betrieb seiner Geräte und Anlagen zu treffen.
 
 (4) Zwischen Anschlussnutzer und Netzbetreiber gelten die §§ 7, 8, 12 und 13 Abs. 1 und 2, § 14 Abs. 1 Satz 1, Abs. 2 und 3 sowie § 15 entsprechend.
@@ -186,6 +243,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 
 2. die Beseitigung von bereits eingetretenen Unterbrechungen verzögern würde.
 
+In den Fällen des Satzes 3 ist der Netzbetreiber verpflichtet, dem Anschlussnutzer auf Nachfrage nachträglich mitzuteilen, aus welchem Grund die Unterbrechung vorgenommen worden ist.
+
 ### § 18 — Haftung bei Störungen der Anschlussnutzung
 
 (1) Soweit der Netzbetreiber für Schäden, die ein Anschlussnutzer durch Unterbrechung oder durch Unregelmäßigkeiten in der Anschlussnutzung erleidet, aus Vertrag, Anschlussnutzungsverhältnis oder unerlaubter Handlung haftet und dabei Verschulden des Unternehmens oder eines Erfüllungs- oder Verrichtungsgehilfen vorausgesetzt wird, wird
@@ -193,6 +252,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 1. hinsichtlich eines Vermögensschadens widerleglich vermutet, dass Vorsatz oder grobe Fahrlässigkeit vorliegt,
 
 2. hinsichtlich der Beschädigung einer Sache widerleglich vermutet, dass Vorsatz oder Fahrlässigkeit vorliegt.
+
+Bei Vermögensschäden nach Satz 1 Nr. 1 ist die Haftung für sonstige Fahrlässigkeit ausgeschlossen.
 
 (2) Bei weder vorsätzlich noch grob fahrlässig verursachten Sachschäden ist die Haftung des Netzbetreibers gegenüber seinen Anschlussnutzern auf jeweils 5 000 Euro begrenzt. Die Haftung für nicht vorsätzlich verursachte Sachschäden ist je Schadensereignis insgesamt begrenzt auf
 
@@ -205,6 +266,8 @@ Die Spannung beträgt am Ende des Netzanschlusses bei Drehstrom etwa 400 oder 23
 4. 30 Millionen Euro bei 200 001 bis einer Million an das eigene Netz angeschlossenen Anschlussnutzern;
 
 5. 40 Millionen Euro bei mehr als einer Million an das eigene Netz angeschlossenen Anschlussnutzern.
+
+In diese Höchstgrenzen werden auch Schäden von Anschlussnutzern in vorgelagerten Spannungsebenen einbezogen, wenn die Haftung ihnen gegenüber im Einzelfall entsprechend Satz 1 begrenzt ist.
 
 (3) Die Absätze 1 und 2 sind auch auf Ansprüche von Anschlussnutzern anzuwenden, die diese gegen einen dritten Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes aus unerlaubter Handlung geltend machen. Die Haftung dritter Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes ist je Schadensereignis insgesamt begrenzt auf das Dreifache des Höchstbetrages, für den sie nach Absatz 2 Satz 2 eigenen Anschlussnutzern gegenüber haften. Hat der dritte Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes keine eigenen an das Netz angeschlossenen Anschlussnutzer im Sinne dieser Verordnung, so ist die Haftung insgesamt auf 200 Millionen Euro begrenzt. In den Höchstbetrag nach den Sätzen 2 und 3 können auch Schadensersatzansprüche von nicht unter diese Verordnung fallenden Kunden einbezogen werden, die diese gegen das dritte Unternehmen aus unerlaubter Handlung geltend machen, wenn deren Ansprüche im Einzelfall entsprechend Absatz 2 Satz 1 begrenzt sind. Der Netzbetreiber ist verpflichtet, seinen Anschlussnutzern auf Verlangen über die mit der Schadensverursachung durch einen dritten Netzbetreiber im Sinne des § 3 Nummer 77 des Energiewirtschaftsgesetzes zusammenhängenden Tatsachen insoweit Auskunft zu geben, als sie ihm bekannt sind oder von ihm in zumutbarer Weise aufgeklärt werden können und ihre Kenntnis zur Geltendmachung des Schadensersatzes erforderlich ist.
 
@@ -244,8 +307,7 @@ Der Anschlussnehmer oder -nutzer hat nach vorheriger Benachrichtigung dem mit ei
 
 (3) Der Anschlussnehmer oder -nutzer hat dafür Sorge zu tragen, dass die Mess- und Steuereinrichtungen zugänglich sind. Er hat den Verlust, Beschädigungen und Störungen von Mess- und Steuereinrichtungen dem Netzbetreiber und dem Messstellenbetreiber unverzüglich mitzuteilen.
 
-## Abschnitt 2: Fälligkeit, Folge von Zuwiderhandlungen,
-Beendigung der Rechtsverhältnisse
+## Abschnitt 2: Fälligkeit, Folge von Zuwiderhandlungen, Beendigung der Rechtsverhältnisse
 
 ### § 23 — Zahlung, Verzug
 
@@ -264,6 +326,8 @@ Beendigung der Rechtsverhältnisse
 2. die Anschlussnutzung ohne Messeinrichtung, unter Umgehung, Beeinflussung oder vor Anbringung der Messeinrichtungen zu verhindern oder
 
 3. zu gewährleisten, dass Störungen anderer Anschlussnehmer oder -nutzer oder störende Rückwirkungen auf Einrichtungen des Netzbetreibers oder Dritter ausgeschlossen sind.
+
+Der Netzbetreiber ist verpflichtet, dem Anschlussnehmer oder -nutzer auf Nachfrage mitzuteilen, aus welchem Grund die Unterbrechung vorgenommen worden ist.
 
 (2) Bei anderen Zuwiderhandlungen, insbesondere bei Nichterfüllung einer Zahlungsverpflichtung trotz Mahnung, ist der Netzbetreiber berechtigt, den Netzanschluss und die Anschlussnutzung vier Wochen nach Androhung zu unterbrechen. Dies gilt nicht, wenn die Folgen der Unterbrechung außer Verhältnis zur Schwere der Zuwiderhandlung stehen oder der Anschlussnehmer oder -nutzer darlegt, dass hinreichende Aussicht besteht, dass er seinen Verpflichtungen nachkommt.
 

@@ -1,5 +1,4 @@
-# Gesetz zur Durchführung des mittelfristigen finanziellen Beistands in der
-Europäischen Wirtschaftsgemeinschaft
+# Gesetz zur Durchführung des mittelfristigen finanziellen Beistands in der Europäischen Wirtschaftsgemeinschaft
 
 **Abkürzung:** EWGFinBeistG
 **Ausfertigungsdatum:** 1971-12-24

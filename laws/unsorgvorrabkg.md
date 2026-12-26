@@ -1,7 +1,4 @@
-# Gesetz über den Beitritt der Bundesrepublik Deutschland zum Abkommen über
-die Vorrechte und Befreiungen der Sonderorganisationen der Vereinten Nationen
-vom 21. November 1947 und über die Gewährung von Vorrechten und Befreiungen an
-andere zwischenstaatliche Organisationen
+# Gesetz über den Beitritt der Bundesrepublik Deutschland zum Abkommen über die Vorrechte und Befreiungen der Sonderorganisationen der Vereinten Nationen vom 21. November 1947 und über die Gewährung von Vorrechten und Befreiungen an andere zwischenstaatliche Organisationen
 
 **Abkürzung:** UNSOrgVorRAbkG
 **Ausfertigungsdatum:** 1954-06-22
@@ -23,23 +20,23 @@ andere zwischenstaatliche Organisationen
 
 Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates, soweit dies im Interesse der Pflege internationaler Beziehungen erforderlich ist, Rechtsverordnungen zu erlassen
 
-1.
+1. über die Anwendung des Abkommens auf
 
-a)
+a) die Sonderorganisationen der Vereinten Nationen,
 
-b)
+b) durch zwischenstaatliche Vereinbarungen geschaffene Organisationen, die nicht Sonderorganisationen der Vereinten Nationen sind,
 
-c)
+c) Einrichtungen anderer Staaten;
 
-2.
+2. über die Gewährung diplomatischer Vorrechte und Immunitäten an
 
-a)
+a) die in Nummer 1 genannten Organisationen und Einrichtungen,
 
-b)
+b) die Bediensteten dieser Organisationen und Einrichtungen sowie die zum Haushalt der Bediensteten gehörenden Familienmitglieder und privaten Hausangestellten,
 
-c)
+c) die Vertreter der Mitglieder dieser Organisationen sowie die zum Haushalt der Vertreter gehörenden Familienmitglieder und privaten Hausangestellten,
 
-d)
+d) die Sachverständigen, die Aufträge für diese Organisationen durchführen.
 
 ### Art 4
 

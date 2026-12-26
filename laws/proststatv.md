@@ -43,11 +43,29 @@ Erhebungsmerkmale bei den Erhebungen nach § 1 Nummer 1 sind für jeden Vorgang:
 
 Erhebungsmerkmale bei den Erhebungen nach § 1 Nummer 2 sind für jeden Vorgang:
 
-1. der Antrag auf Erteilung der Erlaubnis, der Antrag auf Verlängerung der Erlaubnis, die Erteilung der Erlaubnis, die Erteilung der Verlängerung der Erlaubnis und die Versagung der Erlaubnis zum Betrieb eines Prostitutionsgewerbes, gegliedert nach: a)Betreiben einer Prostitutionsstätte,b)Organisation oder Durchführung von Prostitutionsveranstaltungen,c)Bereitstellen eines Prostitutionsfahrzeuges undd)Betreiben einer Prostitutionsvermittlung, Betreiben einer Prostitutionsstätte, Organisation oder Durchführung von Prostitutionsveranstaltungen, Bereitstellen eines Prostitutionsfahrzeuges und Betreiben einer Prostitutionsvermittlung,
+1. der Antrag auf Erteilung der Erlaubnis, der Antrag auf Verlängerung der Erlaubnis, die Erteilung der Erlaubnis, die Erteilung der Verlängerung der Erlaubnis und die Versagung der Erlaubnis zum Betrieb eines Prostitutionsgewerbes, gegliedert nach:
+
+a) Betreiben einer Prostitutionsstätte,
+
+b) Organisation oder Durchführung von Prostitutionsveranstaltungen,
+
+c) Bereitstellen eines Prostitutionsfahrzeuges und
+
+d) Betreiben einer Prostitutionsvermittlung,
 
 2. die Rücknahme und der Widerruf einer Erlaubnis zum Betrieb eines Prostitutionsgewerbes,
 
-3. die Gründe für die Versagung, die Rücknahme und den Widerruf einer Erlaubnis zum Betrieb eines Prostitutionsgewerbes, gegliedert nach: a)Versagung nach § 14 Absatz 1 Nummer 2 des Prostituiertenschutzgesetzes,b)Versagung nach § 14 Absatz 2 Nummer 2 des Prostituiertenschutzgesetzes,c)Rücknahme nach § 23 Absatz 1 Satz 1 des Prostituiertenschutzgesetzes,d)Widerruf nach § 23 Absatz 3 des Prostituiertenschutzgesetzes unde)anderen nicht in den Buchstaben a bis d genannten Gründen, Versagung nach § 14 Absatz 1 Nummer 2 des Prostituiertenschutzgesetzes, Versagung nach § 14 Absatz 2 Nummer 2 des Prostituiertenschutzgesetzes, Rücknahme nach § 23 Absatz 1 Satz 1 des Prostituiertenschutzgesetzes, Widerruf nach § 23 Absatz 3 des Prostituiertenschutzgesetzes und anderen nicht in den Buchstaben a bis d genannten Gründen,
+3. die Gründe für die Versagung, die Rücknahme und den Widerruf einer Erlaubnis zum Betrieb eines Prostitutionsgewerbes, gegliedert nach:
+
+a) Versagung nach § 14 Absatz 1 Nummer 2 des Prostituiertenschutzgesetzes,
+
+b) Versagung nach § 14 Absatz 2 Nummer 2 des Prostituiertenschutzgesetzes,
+
+c) Rücknahme nach § 23 Absatz 1 Satz 1 des Prostituiertenschutzgesetzes,
+
+d) Widerruf nach § 23 Absatz 3 des Prostituiertenschutzgesetzes und
+
+e) anderen nicht in den Buchstaben a bis d genannten Gründen,
 
 4. der Sitz der auskunftspflichtigen Behörde nach § 8 Absatz 1 Satz 2,
 

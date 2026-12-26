@@ -2,7 +2,8 @@
 
 **Abkürzung:** AgrStatV 2015
 **Ausfertigungsdatum:** 2015-11-10
-**Stand:** Geändert durch Art. 1 V v. 22.12.2021 I 5259 mWv 30.12.2021
+**Stand:** Zuletzt geändert durch Art. 1 V v. 4.8.2026 I Nr. 234
+**Hinweis:** Ersetzt V 7860-9-1 v. 20.11.2002 I 4415 (AgrStatV 1)
 
 ---
 
@@ -27,6 +28,8 @@ Der Kreis der in der Aquakulturstatistik nach § 68a des Agrarstatistikgesetzes 
 1. Betriebe mit Teichen ohne nennenswerten kontinuierlichen Durchfluss: Erhebungseinheiten sind solche Betriebe, bei denen die Gesamtgewässerfläche der Teiche mindestens 0,3 Hektar beträgt, und
 
 2. Betriebe mit Anlagen ohne Kreislaufführung, die von Wasser kontinuierlich durchflossen werden, sowie mit Anlagen mit einer täglichen Frischwasserzufuhr von mindestens 20 Prozent des Anlagenvolumens: Erhebungseinheiten sind solche Betriebe, bei denen das Gesamtvolumen der genannten Anlagen, soweit es für die Aquakultur verwendbar ist, mindestens 200 Kubikmeter beträgt.
+
+Im Übrigen bleibt § 68a des Agrarstatistikgesetzes unberührt.
 
 ### § 4 — Inkrafttreten, Außerkrafttreten
 

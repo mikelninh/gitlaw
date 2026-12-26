@@ -18,6 +18,18 @@ Die Tierschutzkommission berät das Bundesministerium für Ernährung und Landwi
 
 Die Tierschutzkommission besteht aus zwölf Mitgliedern. Ihr gehören an: vier Sachverständige überregionaler Tierschutzverbände, ein Sachverständiger eines überregionalen Tierhalterverbandes, ein Sachverständiger der Deutschen Forschungsgemeinschaft, je ein Wissenschaftler aus dem Bereich
 
+der Geisteswissenschaften,
+
+der Verhaltenskunde,
+
+der Tierhaltung,
+
+der biomedizinischen Grundlagenforschung,
+
+der Medizin und
+
+der Veterinärmedizin.
+
 ### § 3 — Berufung der Mitglieder
 
 (1) Die Mitglieder werden vom Bundesministerium für vier Jahre berufen. Wiederberufung ist zulässig.
@@ -40,7 +52,7 @@ Das Bundesministerium und seine Beauftragten und - soweit ihre Belange berührt 
 
 Die Tierschutzkommission kann zu ihren Beratungen weitere Sachverständige heranziehen.
 
-### § 8 — Ehrenamtliche Tätigkeit
+### § 8 — Ehrenamtliche Tätigkeit Verfahrensbestimmungen
 
 (1) Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus.
 

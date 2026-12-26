@@ -3,6 +3,7 @@
 **Abkürzung:** MPBetreibV 2025
 **Ausfertigungsdatum:** 2025-02-14
 **Stand:** Zuletzt geändert durch Art. 1 V v. 31.10.2025 I Nr. 263
+**Hinweis:** Ersetzt V 7102-47-11 v. 29.6.1998 I 1762 (MPBetreibV)
 
 ---
 
@@ -66,9 +67,15 @@
 
 (3) Eine Einweisung in die ordnungsgemäße Handhabung des Produktes ist erforderlich. Für Software gilt dies auch nach jeder Installation von Softwareaktualisierungen, die die Handhabung der Software durch den Benutzer beim Betreiben und Benutzen nicht nur geringfügig ändern. Abweichend von Satz 1 ist eine Einweisung nicht erforderlich,
 
-1. wenn für das Produkt eine Gebrauchsanweisung entbehrlich ist entsprechend a)Anhang I Kapitel III Ziffer 23.1 Buchstabe d der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165; L 241 vom 8.7.2021, S. 7), die zuletzt durch die Verordnung (EU) 2024/568 (ABl. L, 2024/568, 14.2.2024) geändert worden ist, in der jeweils geltenden Fassung, oderb)Anhang I Kapitel III Ziffer 20.1 Buchstabe d der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167; L 233 vom 1.7.2021, S. 9), die zuletzt durch die Verordnung (EU) 2023/607 (ABl. L 80 vom 20.3.2023, S. 24) geändert worden ist, in der jeweils geltenden Fassung, oder Anhang I Kapitel III Ziffer 23.1 Buchstabe d der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165; L 241 vom 8.7.2021, S. 7), die zuletzt durch die Verordnung (EU) 2024/568 (ABl. L, 2024/568, 14.2.2024) geändert worden ist, in der jeweils geltenden Fassung, oder Anhang I Kapitel III Ziffer 20.1 Buchstabe d der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167; L 233 vom 1.7.2021, S. 9), die zuletzt durch die Verordnung (EU) 2023/607 (ABl. L 80 vom 20.3.2023, S. 24) geändert worden ist, in der jeweils geltenden Fassung, oder
+1. wenn für das Produkt eine Gebrauchsanweisung entbehrlich ist entsprechend
+
+a) Anhang I Kapitel III Ziffer 23.1 Buchstabe d der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165; L 241 vom 8.7.2021, S. 7), die zuletzt durch die Verordnung (EU) 2024/568 (ABl. L, 2024/568, 14.2.2024) geändert worden ist, in der jeweils geltenden Fassung, oder
+
+b) Anhang I Kapitel III Ziffer 20.1 Buchstabe d der Verordnung (EU) 2017/746 des Europäischen Parlaments und des Rates vom 5. April 2017 über In-vitro-Diagnostika und zur Aufhebung der Richtlinie 98/79/EG und des Beschlusses 2010/227/EU der Kommission (ABl. L 117 vom 5.5.2017, S. 176; L 117 vom 3.5.2019, S. 11; L 334 vom 27.12.2019, S. 167; L 233 vom 1.7.2021, S. 9), die zuletzt durch die Verordnung (EU) 2023/607 (ABl. L 80 vom 20.3.2023, S. 24) geändert worden ist, in der jeweils geltenden Fassung, oder
 
 2. wenn eine Einweisung bereits in ein baugleiches Produkt erfolgt ist.
+
+Die Einweisung in die ordnungsgemäße Handhabung aktiver nicht implantierbarer Produkte ist in geeigneter Form zu dokumentieren. Satz 4 gilt nicht in den Fällen des § 3 Absatz 2 bis 4.
 
 (4) Miteinander verbundene Produkte sowie Produkte, die mit anderen Gegenständen verbunden sind, dürfen nur betrieben und benutzt werden, wenn sie dafür in dieser Kombination unter Berücksichtigung der Zweckbestimmung und der Sicherheit der Patienten, Benutzer, Beschäftigten oder Dritten geeignet sind.
 
@@ -134,6 +141,8 @@ Sofern für eine Tätigkeit nach dieser Verordnung besondere Anforderungen vorau
 
 2. der Empfehlung nach § 8 Absatz 2.
 
+Soweit die Vorgaben nach Satz 1 Nummer 2 den Vorgaben nach Satz 1 Nummer 1 widersprechen, gehen die Vorgaben nach Satz 1 Nummer 1 vor. Die Sätze 1 und 2 gelten entsprechend für die Aufbereitung von Einmalprodukten im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745 durch von einer Gesundheitseinrichtung beauftragte externe Aufbereiter, sofern das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgeben wird.
+
 (2) Unter der Voraussetzung, dass die Anforderungen nach Artikel 17 Absatz 3 Unterabsatz 1 Buchstabe a und b und Absatz 5 der Verordnung (EU) 2017/745 erfüllt sind, gelten für Gesundheitseinrichtungen, die Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745 für die Weiterverwendung innerhalb der Gesundheitseinrichtung aufbereiten, abweichend von Artikel 17 Absatz 2 der Verordnung (EU) 2017/745 nicht die Pflichten
 
 1. zur Durchführung eines Konformitätsbewertungsverfahrens nach Artikel 52 der Verordnung (EU) 2017/745,
@@ -145,6 +154,8 @@ Sofern für eine Tätigkeit nach dieser Verordnung besondere Anforderungen vorau
 4. zur Anbringung einer CE-Kennzeichnung auf das Einmalprodukt nach Artikel 10 Absatz 6 und Artikel 20 der Verordnung (EU) 2017/745 und
 
 5. zur Durchführung einer klinischen Bewertung nach Artikel 10 Absatz 3 und Artikel 61 der Verordnung (EU) 2017/745.
+
+Satz 1 gilt auch für externe Aufbereiter, die Einmalprodukte im Auftrag einer Gesundheitseinrichtung aufbereiten, sofern das aufbereitete Einmalprodukt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgegeben wird.
 
 (3) Gesundheitseinrichtungen, die Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745 für die Weiterverwendung innerhalb der Gesundheitseinrichtung aufbereiten und externe Aufbereiter, die Einmalprodukte im Sinne des Artikels 2 Nummer 8 der Verordnung (EU) 2017/745 im Auftrag einer Gesundheitseinrichtung aufbereiten und das aufbereitete Produkt in seiner Gesamtheit an die betreffende Gesundheitseinrichtung zurückgeben, lassen die in den Gemeinsamen Spezifikationen nach Artikel 17 Absatz 5 der Verordnung (EU) 2017/745 in Verbindung mit Artikel 22 Absatz 1 der Durchführungsverordnung (EU) 2020/1207 festgelegten regelmäßigen externen Begutachtungen von der anerkannten Benannten Stelle vornehmen, die die Zertifizierung nach Artikel 17 Absatz 5 Satz 4 der Verordnung (EU) 2017/745 vorgenommen hat.
 
@@ -164,6 +175,8 @@ Sofern für eine Tätigkeit nach dieser Verordnung besondere Anforderungen vorau
 
 2. eine von dem Betreiber beauftragte Person anhand der Gebrauchsanweisung sowie beigefügter sicherheitsbezogener Informationen und Instandhaltungshinweise in die sachgerechte Handhabung, Benutzung und den Betrieb des Produktes, miteinander verbundener Produkte sowie der mit den Produkten verbundenen Gegenstände eingewiesen hat.
 
+Eine Einweisung nach Satz 1 Nummer 2 ist in den Fällen des § 4 Absatz 3 Satz 3 Nummer 2 nicht erforderlich.
+
 (2) Die in Anlage 1 aufgeführten Produkte dürfen nur von Personen betrieben und benutzt werden, die durch den Hersteller, eine dazu befugte Person, die im Einvernehmen mit dem Hersteller handelt, oder durch die nach Absatz 1 Satz 1 Nummer 2 von dem Betreiber beauftragte Person unter Berücksichtigung der Gebrauchsanweisung in die sachgerechte Handhabung dieses Produktes eingewiesen worden sind, es sei denn, die Einweisung ist nach Absatz 1 Satz 2 nicht erforderlich.
 
 (3) Die Durchführung der Funktionsprüfung nach Absatz 1 Satz 1 Nummer 1 und die Einweisung der von dem Betreiber beauftragten Person nach Absatz 1 Satz 1 Nummer 2 sind zu belegen.
@@ -181,6 +194,8 @@ Sofern für eine Tätigkeit nach dieser Verordnung besondere Anforderungen vorau
 1. über die sicherheitstechnische Kontrolle ein Protokoll anzufertigen, das das Datum der Durchführung und die Ergebnisse der sicherheitstechnischen Kontrolle unter Angabe der ermittelten Messwerte, der Messverfahren und sonstiger Beurteilungsergebnisse enthält und
 
 2. das Produkt nach den erfolgreichen sicherheitstechnischen Kontrollen mit einem Zeichen zu kennzeichnen, aus dem das Jahr und der Monat der nächsten sicherheitstechnischen Kontrolle und die Person, die die sicherheitstechnische Kontrolle durchgeführt hat, eindeutig und rückverfolgbar hervorgehen.
+
+Das Protokoll nach Satz 1 Nummer 1 hat der Betreiber ab Abschluss der sicherheitstechnischen Kontrollen bis zu den nächsten sicherheitstechnischen Kontrollen aufzubewahren.
 
 (4) Der Betreiber darf mit der Durchführung der sicherheitstechnischen Kontrollen nur Personen, Betriebe oder Einrichtungen beauftragen, die selbst oder deren Beschäftige, die die sicherheitstechnischen Kontrollen durchführen, die Voraussetzungen nach § 5 hinsichtlich der sicherheitstechnischen Kontrollen des jeweiligen Produktes erfüllen.
 
@@ -248,13 +263,23 @@ Sofern für eine Tätigkeit nach dieser Verordnung besondere Anforderungen vorau
 
 2. das Produkt nach den erfolgreichen messtechnischen Kontrollen mit einem Zeichen zu kennzeichnen, aus dem das Jahr der nächsten messtechnischen Kontrollen und die Behörde oder Person, die die messtechnischen Kontrollen durchgeführt hat, eindeutig und rückverfolgbar hervorgehen; die in dem in Absatz 1 Satz 2 genannten Leitfaden enthaltenen Anforderungen an die Kennzeichnung der messtechnischen Kontrolle sind zu beachten.
 
+Das Protokoll nach Satz 1 Nummer 1 hat der Betreiber ab Abschluss der messtechnischen Kontrollen bis zu den nächsten messtechnischen Kontrollen aufzubewahren.
+
 ### § 16 — Besondere Pflichten bei implantierbaren Produkten
 
 (1) Die für die Implantation verantwortliche Gesundheitseinrichtung ist verpflichtet, unverzüglich nach Abschluss der Implantation eines Produktes dem betroffenen Patienten
 
 1. die Informationen im Sinne des Artikels 18 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2017/745 in einer Form zur Verfügung zu stellen, die einen schnellen Zugang zu den Informationen ermöglicht, und
 
-2. den Implantationsausweis im Sinne des Artikels 18 Absatz 1 Unterabsatz 3 der Verordnung (EU) 2017/745 zur Verfügung zu stellen, der neben den Angaben nach Artikel 18 Absatz 1 Unterabsatz 1 Buchstabe a der Verordnung (EU) 2017/745 folgende zusätzliche Angaben enthält: a)den Vor- und Zunamen des Patienten,b)den Namen und die Adresse der Einrichtung, in der die Implantation durchgeführt wurde, undc)das Datum der Implantation. den Vor- und Zunamen des Patienten, den Namen und die Adresse der Einrichtung, in der die Implantation durchgeführt wurde, und das Datum der Implantation.
+2. den Implantationsausweis im Sinne des Artikels 18 Absatz 1 Unterabsatz 3 der Verordnung (EU) 2017/745 zur Verfügung zu stellen, der neben den Angaben nach Artikel 18 Absatz 1 Unterabsatz 1 Buchstabe a der Verordnung (EU) 2017/745 folgende zusätzliche Angaben enthält:
+
+a) den Vor- und Zunamen des Patienten,
+
+b) den Namen und die Adresse der Einrichtung, in der die Implantation durchgeführt wurde, und
+
+c) das Datum der Implantation.
+
+Dies gilt nicht für implantierbare Produkte im Sinne des Artikels 18 Absatz 3 der Verordnung (EU) 2017/745.
 
 (2) Der Betreiber einer Einrichtung, in der die in Anlage 3 genannten Produkte implantiert werden, hat die Dokumentation zu diesen Implantaten, mit der Patienten im Falle von Sicherheitskorrekturmaßnahmen im Feld und sonstigen notwendigen Korrekturmaßnahmen eindeutig identifiziert und erreicht werden können, so aufzubewahren, dass der betroffene Patientenkreis innerhalb von drei Werktagen über den Typ und die Chargen- oder Seriennummer des Implantates sowie über den Namen des Herstellers und, sofern vorhanden, des Bevollmächtigten oder des Importeurs ermittelt werden kann. Die Aufzeichnungen sind für die Dauer von 20 Jahren nach der Implantation aufzubewahren. Danach sind sie unverzüglich zu vernichten.
 
@@ -267,6 +292,8 @@ Sofern für eine Tätigkeit nach dieser Verordnung besondere Anforderungen vorau
 1. die ordnungsgemäße Installation der Software geprüft hat und
 
 2. eine vom Betreiber beauftragte Person anhand der Gebrauchsanweisung sowie der beigefügten sicherheitsbezogenen Informationen und Instandhaltungshinweise in die sachgerechte Benutzung und den Betrieb der Software sowie in die zulässige Verbindung mit anderen Produkten eingewiesen hat.
+
+Die Prüfung der ordnungsmäßen Installation nach Satz 1 Nummer 1 kann bei Vorliegen entsprechender technischer Voraussetzungen auch mittels Fernzugriff erfolgen. Satz 1 gilt nicht für digitale Gesundheitsanwendungen nach § 33a des Fünften Buches Sozialgesetzbuch und digitale Pflegeanwendungen nach § 78a des Elften Buches Sozialgesetzbuch.
 
 (2) Software nach Absatz 1 darf nur von Personen betrieben oder benutzt werden, die nach Absatz 1 Satz 1 Nummer 2 eingewiesen worden sind.
 
@@ -352,6 +379,8 @@ Ordnungswidrig im Sinne des § 94 Absatz 2 Nummer 10 des Medizinprodukterecht-Du
 
 ### Anlage 1 — (zu § 11 Absatz 1 und 2, § 12 Absatz 1 und § 13 Absatz 1)
 
+(Fundstelle: BGBl. 2025 I Nr. 38, S. 12)
+
 1 Nichtimplantierbare aktive Produkte zur
 
 1.1 Erzeugung und Anwendung elektrischer Energie zur unmittelbaren Beeinflussung der Funktion von Nerven und/oder Muskeln beziehungsweise der Herztätigkeit einschließlich Defibrillatoren,
@@ -370,11 +399,42 @@ Ordnungswidrig im Sinne des § 94 Absatz 2 Nummer 10 des Medizinprodukterecht-Du
 
 1.8 Therapie mittels Hypothermie
 
+und
+
+2 Säuglingsinkubatoren sowie
+
+3 externe aktive Komponenten aktiver Implantate.
+
 ### Anlage 2 — (zu § 4 Absatz 8, § 13 Absatz 1 und § 15 Absatz 1)
 
-– allgemein
+(Fundstelle: BGBl. 2025 I Nr. 263, S. 1 – 2)
+
+| 1 | Produkte, die messtechnischen Kontrollen nach § 15 Absatz 1 Satz 1 unterliegen |  |
+| --- | --- | --- |
+|  |  | Nachprüffristen in Jahren |
+| 1.1 | Produkte zur Bestimmung der Hörfähigkeit (Ton- und Sprachaudiometer) | 1 |
+| 1.2 | Produkte zur Bestimmung von Körpertemperaturen (mit Ausnahme von Quecksilberglasthermometern mit Maximumvorrichtung) |  |
+| 1.2.1 | – medizinische Elektrothermometer | 2 |
+| 1.2.2 | – mit austauschbaren Temperaturfühlern | 2 |
+| 1.2.3 | – Infrarot-Strahlungsthermometer | 1 |
+| 1.3 | Messgeräte zur nichtinvasiven Blutdruckmessung | 2 |
+| 1.4 | Produkte zur Bestimmung des Augeninnendrucks (Augentonometer) | 2 |
+| 1.5 | Therapiedosimeter bei der Behandlung von Patienten von außen |  |
+| 1.5.1 | mit Photonenstrahlung im Energiebereich bis 1,33 MeV |  |
+|  | – allgemein | 2 |
+|  | – mit geeigneter Kontrollvorrichtung, wenn der Betreiber in jedem Messbereich des Dosimeters mindestens halbjährliche Kontrollmessungen ausführt, ihre Ergebnisse aufzeichnet und die bestehenden Anforderungen erfüllt werden | 6 |
+| 1.5.2 | mit Photonenstrahlung im Energiebereich ab 1,33 MeV und mit Elektronenstrahlung aus Beschleunigern mit messtechnischer Kontrolle in Form von Vergleichsmessungen | 2 |
+| 1.5.3 | mit Photonenstrahlung aus Co-60-Bestrahlungsanlagen wahlweise nach Nummer 1.5.1 oder Nummer 1.5.2 |  |
+| 1.6 | Diagnostikdosimeter zur Durchführung von Mess- und Prüfaufgaben, sofern sie nicht nach § 90 der Strahlenschutzverordnung dem Mess- und Eichgesetz unterliegen | 5 |
+| 1.7 | Tretkurbelergometer zur definierten physikalischen und reproduzierbaren Belastung von Patienten | 2 |
+| 2 | Ausnahmen von messtechnischen Kontrollen Abweichend von Nummer 1.5.1 unterliegen keiner messtechnischen Kontrolle Therapiedosimeter, die nach jeder Einwirkung, die die Richtigkeit der Messung beeinflussen kann, sowie mindestens alle zwei Jahre in den verwendeten Messbereichen kalibriert und die Ergebnisse aufgezeichnet werden. Die Kalibrierung muss von fachkundigen Personen, die vom Betreiber bestimmt sind, mit einem Therapiedosimeter durchgeführt werden, dessen Richtigkeit entsprechend § 15 Absatz 2 sichergestellt worden ist und das bei der die Therapie durchführenden Stelle ständig verfügbar ist. |  |
+| 3 | Messtechnische Kontrollen in Form von Vergleichsmessungen |  |
+| 3.1 | Luftimpuls-Tonometer (Nummer 1.4) werden nicht auf ein nationales Normal, sondern auf ein klinisch geprüftes Referenzgerät gleicher Bauart zurückgeführt. Für diesen Vergleich dürfen nur von einem nationalen Metrologieinstitut geprüfte Verfahren und Transfernormale verwendet werden. |  |
+| 3.2 | Vergleichsmessungen nach Nummer 1.5.2 werden von einer durch die zuständige Behörde beauftragten Messstelle durchgeführt. |  |
 
 ### Anlage 3 — (zu § 16 Absatz 1 und 2)
+
+(Fundstelle: BGBl. 2025 I Nr. 38, S. 14)
 
 1 Aktive implantierbare Produkte
 

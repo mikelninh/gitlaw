@@ -2,7 +2,7 @@
 
 **Abkürzung:** EULAKStiftAbkV
 **Ausfertigungsdatum:** 2023-12-20
-**Stand:** Die V tritt gem. Art. 2 Abs. 2 an dem Tag außer Kraft, an dem das Abkommen außer Kraft tritt
+**Hinweis:** Die V tritt gem. Art. 2 Abs. 2 an dem Tag außer Kraft, an dem das Abkommen außer Kraft tritt; Die V ist gem. Art. 2 Abs. 1 iVm Bek. v. 10.1.2025 II Nr. 23 am 16.12.2024 in Kraft getreten
 
 ---
 

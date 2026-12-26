@@ -55,6 +55,8 @@ Diese Verordnung regelt die Einzelheiten für den Ersatz von notwendigen Aufwend
 
 2. für jede schriftliche Mitteilung 0,20 Euro.
 
+§ 4 Absatz 2 gilt entsprechend.
+
 (2) Stellt der Letztintermediär nach § 67c Absatz 3 des Aktiengesetzes dem Aktionär einen Nachweis aus oder übermittelt diesen an die börsennotierte Gesellschaft, so kann er als Ersatz der notwendigen Aufwendungen für jeden Nachweis von der Gesellschaft 8 Euro verlangen.
 
 ### § 6 — Kostenersatz für Aufwendungen bei Aktionärsidentifikation

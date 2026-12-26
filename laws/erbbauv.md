@@ -84,6 +84,8 @@ Verfügungen, die im Wege der Zwangsvollstreckung oder der Arrestvollziehung ode
 
 2. der jeweilige Erbbauberechtigte dem jeweiligen Inhaber der Reallast gegenüber berechtigt ist, das Erbbaurecht in einem bestimmten Umfang mit einer der Reallast im Rang vorgehenden Grundschuld, Hypothek oder Rentenschuld im Erbbaugrundbuch zu belasten.
 
+Ist das Erbbaurecht mit dinglichen Rechten belastet, ist für die Wirksamkeit der Vereinbarung die Zustimmung der Inhaber der der Erbbauzinsreallast im Rang vorgehenden oder gleichstehenden dinglichen Rechte erforderlich.
+
 (4) Zahlungsverzug des Erbbauberechtigten kann den Heimfallanspruch nur dann begründen, wenn der Erbbauberechtigte mit dem Erbbauzinse mindestens in Höhe zweier Jahresbeträge im Rückstand ist.
 
 ### § 9a
@@ -93,6 +95,8 @@ Verfügungen, die im Wege der Zwangsvollstreckung oder der Arrestvollziehung ode
 1. einer Änderung des Grundstückswerts infolge eigener zulässigerweise bewirkter Aufwendungen des Grundstückseigentümers oder
 
 2. der Vorteile, welche eine Änderung des Grundstückswerts oder die ihr zugrunde liegenden Umstände für den Erbbauberechtigten mit sich bringen,
+
+ein über diese Grenze hinausgehender Erhöhungsanspruch billig sein. Ein Anspruch auf Erhöhung des Erbbauzinses darf frühestens nach Ablauf von drei Jahren seit Vertragsabschluß und, wenn eine Erhöhung des Erbbauzinses bereits erfolgt ist, frühestens nach Ablauf von drei Jahren seit der jeweils letzten Erhöhung des Erbbauzinses geltend gemacht werden.
 
 (2) Dient ein Teil des auf Grund des Erbbaurechts errichteten Bauwerks Wohnzwecken, so gilt Absatz 1 nur für den Anspruch auf Änderung eines angemessenen Teilbetrags des Erbbauzinses.
 
@@ -307,3 +311,5 @@ Für ein Erbbaurecht, mit dem ein Grundstück am 21. Januar 1919 belastet war, b
 Erwirbt ein Erbbauberechtigter auf Grund eines Vorkaufsrechts oder einer Kaufberechtigung im Sinne des § 2 Nr. 7 das mit dem Erbbaurecht belastete Grundstück oder wird ein bestehendes Erbbaurecht erneuert, sind die Kosten und sonstigen Abgaben nicht noch einmal zu erheben, die schon bei Begründung des Erbbaurechts entrichtet worden sind.
 
 ### Schlußformel
+
+Die Reichsregierung

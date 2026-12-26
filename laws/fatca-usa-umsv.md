@@ -2,7 +2,7 @@
 
 **Abkürzung:** FATCA-USA-UmsV
 **Ausfertigungsdatum:** 2014-07-23
-**Stand:** Zuletzt geändert durch Art. 9 Abs. 1 G v. 10.2.2026 I Nr. 39
+**Stand:** Zuletzt geändert durch Art. 11 G v. 29.6.2026 I Nr. 197
 
 ---
 
@@ -24,6 +24,8 @@ Diese Verordnung regelt
 
 3. die Weiterleitung der übermittelten Daten an die zuständige Behörde der Vereinigten Staaten von Amerika
 
+entsprechend dem Abkommen zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika zur Förderung der Steuerehrlichkeit bei internationalen Sachverhalten und hinsichtlich der als Gesetz über die Steuerehrlichkeit bezüglich Auslandskonten bekannten US-amerikanischen Informations- und Meldebestimmungen, das am 31. Mai 2013 unterzeichnet wurde und am 11. Dezember 2013 in Kraft getreten ist (BGBl. 2013 II S. 1363).
+
 ### § 2 — Begriffsbestimmungen
 
 (1) Abkommen im Sinne dieser Verordnung ist das in § 1 genannte Abkommen, das am 11. Dezember 2013 in Kraft getreten ist und durch das Zustimmungsgesetz vom 10. Oktober 2013 (BGBl. 2013 II S. 1362) innerstaatlich anzuwenden ist.
@@ -40,11 +42,15 @@ Diese Verordnung regelt
 
 4. spezifizierte Versicherungsgesellschaft.
 
+Nicht erfasst sind Zweigniederlassungen eines solchen Rechtsträgers, die sich außerhalb des Geltungsbereichs des Grundgesetzes der Bundesrepublik Deutschland befinden. Von dem Begriff des meldenden deutschen Finanzinstitutes ausgenommen sind nicht meldende deutsche Finanzinstitute im Sinne des Artikels 1 Absatz 1 Buchstabe q des Abkommens.
+
 (4) Ein US-amerikanisches meldepflichtiges Konto ist ein von einem meldenden deutschen Finanzinstitut geführtes Finanzkonto, dessen Kontoinhaber
 
 1. mindestens eine spezifizierte Person der Vereinigten Staaten von Amerika im Sinne des Artikels 1 Absatz 1 Buchstabe gg des Abkommens ist oder
 
 2. ein nicht US-amerikanischer Rechtsträger im Sinne des Abkommens ist, der von mindestens einer spezifizierten Person der Vereinigten Staaten von Amerika im Sinne des Artikels 1 Absatz 1 Buchstabe gg des Abkommens beherrscht wird.
+
+Ein Konto gilt nicht als US-amerikanisches meldepflichtiges Konto, wenn es unter die nach Anlage II Abschnitt III des Abkommens ausgenommenen Konten- oder Produktarten fällt oder wenn es nach Anwendung der in § 5 geregelten Verfahren nicht als ein US-amerikanisches meldepflichtiges Konto identifiziert wird.
 
 (5) Im Übrigen gelten die Begriffsbestimmungen des Abkommens.
 
@@ -84,7 +90,13 @@ Durch Missbrauch von Gestaltungsmöglichkeiten des Rechts können die Verpflicht
 
 2. die in Anlage I Abschnitt III Unterabschnitt A des Abkommens aufgeführten Neukonten natürlicher Personen, wobei als Stichtag für die Qualifizierung als Neukonto der 1. Juli 2014 anzusetzen ist, sowie
 
-3. Neukonten von Rechtsträgern, wobei als Stichtag für die Qualifizierung als Neukonto der 1. Juli 2014 zugrundezulegen ist, a)bei denen es sich entweder um Kreditkartenkonten handelt oder um eine revolvierende Darlehensgewährung, die als Neukonto eines Rechtsträgers behandelt wird, undb)für die das Finanzinstitut Vorkehrungen getroffen hat, um einen dem Kontoinhaber geschuldeten Kontostand von über 50 000 US-Dollar zu verhindern. bei denen es sich entweder um Kreditkartenkonten handelt oder um eine revolvierende Darlehensgewährung, die als Neukonto eines Rechtsträgers behandelt wird, und für die das Finanzinstitut Vorkehrungen getroffen hat, um einen dem Kontoinhaber geschuldeten Kontostand von über 50 000 US-Dollar zu verhindern.
+3. Neukonten von Rechtsträgern, wobei als Stichtag für die Qualifizierung als Neukonto der 1. Juli 2014 zugrundezulegen ist,
+
+a) bei denen es sich entweder um Kreditkartenkonten handelt oder um eine revolvierende Darlehensgewährung, die als Neukonto eines Rechtsträgers behandelt wird, und
+
+b) für die das Finanzinstitut Vorkehrungen getroffen hat, um einen dem Kontoinhaber geschuldeten Kontostand von über 50 000 US-Dollar zu verhindern.
+
+Das Recht, Konten von der Überprüfung und Identifizierung auszunehmen, ist entweder für alle genannten Konten oder für eindeutig abgrenzbare Kontengruppen einheitlich auszuüben.
 
 (4) Alle in Anlage I des Abkommens genannten US-Dollar-Beträge schließen den Gegenwert in anderen Währungen ein. Für die Umrechnung der US-Dollar-Beträge zur Überprüfung von in Euro geführten Konten ist der von der Deutschen Bundesbank veröffentlichte Euro-Referenzkurs der Europäischen Zentralbank zum US-Dollar anzulegen, der zum letzten Tag des Kalenderjahres vor dem Jahr ermittelt wird, in dem das meldende deutsche Finanzinstitut den Saldo oder den Wert des Kontos bestimmt.
 
@@ -108,6 +120,8 @@ Kleine Finanzinstitute mit lokalem Kundenstamm im Sinne von Anlage II Abschnitt 
 
 2. bei dieser Bundessteuerbehörde eine Internationale Identifikationsnummer für Intermediäre (Global Intermediary Identification Number) zu beantragen.
 
+Sie benutzen dazu das von der Bundessteuerbehörde der Vereinigten Staaten von Amerika (Internal Revenue Service) zur Verfügung gestellte Registrierungsportal, das über das Internet erreichbar ist. Das Bundeszentralamt für Steuern veröffentlicht die Internet-Adresse des Registrierungsportals der Bundessteuerbehörde der Vereinigten Staaten von Amerika (Internal Revenue Service) auf seiner Internetseite.
+
 (2) Absatz 1 gilt auch für kleine Finanzinstitute mit lokalem Kundenstamm im Sinne von Anlage II Abschnitt II Unterabschnitt A des Abkommens, wenn sie meldepflichtige Konten im Sinne von Anlage II Abschnitt II Unterabschnitt A Buchstabe g und h des Abkommens führen.
 
 ## Abschnitt 4: Datenerhebung und Datenübermittlung
@@ -124,7 +138,11 @@ Kleine Finanzinstitute mit lokalem Kundenstamm im Sinne von Anlage II Abschnitt 
 
 4. Kontostand oder Kontowert einschließlich des Barwerts oder Rückkaufwerts bei rückkaufsfähigen Versicherungs- oder Rentenversicherungsverträgen, berechnet zum Ende des betreffenden Kalenderjahres oder, sofern das Konto im Laufe des Jahres aufgelöst wurde, zum Zeitpunkt unmittelbar vor Kontoauflösung,
 
-5. bei Verwahrkonten: a)der Gesamtbruttoertrag der Zinsen, der Gesamtbruttoertrag der Dividenden und der Gesamtbruttoertrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto oder in Bezug auf das Konto im Laufe des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, undb)die Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von Vermögensgegenständen, die während des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war, der Gesamtbruttoertrag der Zinsen, der Gesamtbruttoertrag der Dividenden und der Gesamtbruttoertrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto oder in Bezug auf das Konto im Laufe des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, und die Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von Vermögensgegenständen, die während des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war,
+5. bei Verwahrkonten:
+
+a) der Gesamtbruttoertrag der Zinsen, der Gesamtbruttoertrag der Dividenden und der Gesamtbruttoertrag anderer Einkünfte, die mittels der auf dem Konto vorhandenen Vermögenswerte erzielt und jeweils auf das Konto oder in Bezug auf das Konto im Laufe des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums eingezahlt oder dem Konto gutgeschrieben wurden, und
+
+b) die Gesamtbruttoerlöse aus der Veräußerung oder dem Rückkauf von Vermögensgegenständen, die während des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden und für die das meldende Finanzinstitut als Verwahrstelle, Makler, Bevollmächtigter oder anderweitig als Vertreter für den Kontoinhaber tätig war,
 
 6. bei Einlagenkonten: der Gesamtbruttoertrag der Zinsen, die während des Kalenderjahres oder während eines anderen geeigneten Meldezeitraums auf das Konto eingezahlt oder dem Konto gutgeschrieben wurden, und
 
@@ -136,7 +154,11 @@ Kleine Finanzinstitute mit lokalem Kundenstamm im Sinne von Anlage II Abschnitt 
 
 2. für das Kalenderjahr 2015 nur die unter Absatz 1 Nummer 1 bis 5 Buchstabe a und Nummer 6 und 7 aufgeführten Daten zu erheben und an das Bundeszentralamt für Steuern zu übermitteln.
 
-(3) Das meldende deutsche Finanzinstitut hat die Daten nach den Absätzen 1 und 2 bis zum 31. Juli des folgenden Kalenderjahres nach amtlich vorgeschriebenem Datensatz im Wege der Datenfernübertragung an das Bundeszentralamt für Steuern zu übermitteln.
+(3) Das meldende deutsche Finanzinstitut hat die Daten nach den Absätzen 1 und 2 bis zum 31. Juli des folgenden Kalenderjahres nach amtlich vorgeschriebenem Datensatz im Wege der Datenfernübertragung an das Bundeszentralamt für Steuern zu übermitteln. Liegt dem meldenden deutschen Finanzinstitut für eine spezifizierte Person der Vereinigten Staaten von Amerika die US-amerikanische Steueridentifikationsnummer nicht vor, so können zusätzlich gemeldet werden:
+
+1. die Steueridentifikationsnummer oder das funktionale Äquivalent jedes Ansässigkeitsstaates, wenn die elektronisch durchsuchbaren Kontoinformationen des meldenden deutschen Finanzinstituts diese Angaben enthalten, und
+
+2. das Geburtsdatum.
 
 (4) Von der Meldung können zudem die in § 5 Absatz 3 aufgeführten Konten ausgenommen werden, selbst wenn diese als US-amerikanische meldepflichtige Konten identifiziert wurden.
 
@@ -176,7 +198,7 @@ Kleine Finanzinstitute mit lokalem Kundenstamm im Sinne von Anlage II Abschnitt 
 
 Ordnungswidrig im Sinne des § 383a Absatz 1 der Abgabenordnung handelt, wer vorsätzlich oder leichtfertig entgegen § 8 Absatz 3 oder § 10 Absatz 1 Daten nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig übermittelt.
 
-> (+++ § 11: Zur Anwendung vgl. Art. 101 AOEG 1977 +++)
+> (+++ § 11: Zur Anwendung vgl. Art. 101 EGAO +++)
 
 ## Abschnitt 6: Schlussbestimmung
 

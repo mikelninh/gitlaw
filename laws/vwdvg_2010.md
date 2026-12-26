@@ -22,6 +22,8 @@
 
 5. die Aufgabenwahrnehmung nach § 3 Absatz 1 Nummer 9 in Verbindung mit § 8 des Bundesstatistikgesetzes.
 
+Die Daten werden für die unter den Nummern 1 bis 3 genannten Zwecke nur verwendet, wenn vorausgegangene Untersuchungen gezeigt haben, dass sie dafür geeignet sind.
+
 (3) Das Statistische Bundesamt und die statistischen Ämter der Länder dürfen Untersuchungen durchführen, um die Eignung der übermittelten Daten für Verwendungen nach Absatz 2 zu prüfen und die mit den übermittelten Daten in der laufenden Verwendung erreichte Qualität der statistischen Ergebnisse zu beurteilen. Hierbei ist es zulässig, die Daten mit Angaben aus statistischen Erhebungen und mit Angaben aus dem Statistikregister zusammenzuführen.
 
 (4) Soweit statistische Ergebnisse in ausreichender Qualität unter Verwendung von Verwaltungsdaten gewonnen werden können, sollen die statistischen Ämter davon absehen, die für die Erstellung von Wirtschaftsstatistiken angeordneten Merkmale bei den Auskunftspflichtigen zu erheben.
@@ -60,6 +62,8 @@ Die Finanzbehörden übermitteln dem Statistischen Bundesamt und den statistisch
 
 14. Beginn und Ende der Voranmeldungspflicht und der Steuerpflicht.
 
+Zusätzlich übermitteln die Finanzbehörden aktuelle Daten über die Zusammensetzung von umsatzsteuerlichen Organschaften, für die Daten nach Satz 1 geliefert werden.
+
 ### § 3 — Daten der Bundesagentur für Arbeit
 
 Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt folgende Daten von Betrieben, die für Beschäftigte Meldungen nach § 28a des Vierten Buches Sozialgesetzbuch erstatten:
@@ -75,6 +79,8 @@ Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt folgende 
 5. Betriebsnummer,
 
 6. Berichtsstichtag und Auswertungszeitpunkt.
+
+Das Statistische Bundesamt übermittelt die Daten an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich.
 
 ### § 3a — Daten der Bundesanstalt für Finanzdienstleistungsaufsicht
 
@@ -92,6 +98,8 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht übermittelt dem Statistisc
 
 6. die erfassten Daten der Formblätter zur Bilanz und Gewinn- und Verlustrechnung sowie die Nachweisungen zu den formgebundenen Erläuterungen der Gliederung der in bestimmten Aufwandsposten der Gewinn- und Verlustrechnung ausgewiesenen Aufwendungen nach Aufwandsarten, den Investitionen in selbst erstellte Anlagen sowie Anzahl der Beschäftigten und der Erträge aus den Kapitalanlagen und Aufwendungen für die Kapitalanlagen, bei Pensionsfonds einschließlich Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern.
 
+Die in § 309 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes genannten Personen sind insoweit von ihrer Verschwiegenheitspflicht befreit. Das Statistische Bundesamt übermittelt die Daten an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich. Im Übrigen gilt für die nach dieser Vorschrift erhaltenen Informationen die Verschwiegenheitspflicht gemäß § 309 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes für die bei dem Statistischen Bundesamt und den statistischen Ämtern der Länder beschäftigten Personen entsprechend.
+
 ### § 3b — Daten der Deutschen Bundesbank
 
 Die Deutsche Bundesbank übermittelt dem Statistischen Bundesamt jährlich folgende Daten der zu den Wirtschaftsgruppen 64.1 – Zentralbanken und Kreditinstitute, 64.9 – Sonstige Finanzierungsinstitutionen, 66.1 – Mit Finanzdienstleistungen verbundene Tätigkeiten und 66.3 – Fondsmanagement gehörenden rechtlichen Einheiten nach Anhang I der Verordnung (EG) Nr. 1893/2006 in Verbindung mit der vom Statistischen Bundesamt daraus erstellten Klassifikation der Wirtschaftszweige, soweit sie der Deutschen Bundesbank vorliegen:
@@ -108,6 +116,8 @@ Die Deutsche Bundesbank übermittelt dem Statistischen Bundesamt jährlich folge
 
 6. die Daten zur Bilanz und Gewinn- und Verlustrechnung sowie die erfassten Daten des Personalbestands.
 
+Die in § 9 Absatz 1 Satz 1 des Kreditwesengesetzes genannten Personen sind insoweit von ihrer Verschwiegenheitspflicht befreit. Das Statistische Bundesamt übermittelt die Daten an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich. Im Übrigen gilt für die nach dieser Vorschrift erhaltenen Informationen die Verschwiegenheitspflicht gemäß § 9 Absatz 1 Satz 1 des Kreditwesengesetzes für die bei dem Statistischen Bundesamt und den statistischen Ämtern der Länder beschäftigten Personen entsprechend.
+
 ### § 3c — Daten über bewilligte staatliche finanzwirksame Hilfen
 
 Bundesbehörden, die über die erforderlichen Daten verfügen, übermitteln dem Statistischen Bundesamt anlassbezogen zur statistischen Aufbereitung folgende Daten, die in Verfahren zur Bewilligung finanzwirksamer Hilfen im Rahmen von staatlichen Förder- und Hilfsprogrammen mit gesamtwirtschaftlicher Relevanz und Wirkung erhoben worden sind:
@@ -119,6 +129,8 @@ Bundesbehörden, die über die erforderlichen Daten verfügen, übermitteln dem 
 3. die erfassten und zur Bewilligung der finanzwirksamen Hilfen erforderlichen Daten der Antragsbegründung und
 
 4. Angaben zu Förderart, Förderhöhe und Förderzeitraum.
+
+Das Statistische Bundesamt übermittelt die Daten auf Anforderung an die statistischen Ämter der Länder jeweils für deren Zuständigkeitsbereich für statistische Aufbereitungen auf regionaler Ebene. § 8 Absatz 1 Satz 3 des Bundesstatistikgesetzes gilt für die statistischen Ämter der Länder entsprechend.
 
 ### § 4 — Rückfragen
 

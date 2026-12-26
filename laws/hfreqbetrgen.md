@@ -1,5 +1,4 @@
-# Allgemeine Genehmigung nach dem Gesetz über den Betrieb von
-Hochfrequenzgeräten
+# Allgemeine Genehmigung nach dem Gesetz über den Betrieb von Hochfrequenzgeräten
 
 **Abkürzung:** HfreqBetrGen
 **Ausfertigungsdatum:** 1969-07-07
@@ -24,9 +23,15 @@ Die Allgemeine Genehmigung wird unter folgenden Auflagen erteilt:
 
 (1) Nachstehende Funkstörungsgrenzwerte dürfen nicht überschritten werden:
 
-1. Grenzwerte der Funkstörspannunga)im Frequenzbereich von 10 kHz bis 150 kHz gelten die Werte, die sich durch geradliniges Extrapolieren der Grenzwertlinie des Funkstörgrads N (nach VDE 0875/8.66) von 200 kHz bis 150 kHz nach niederen Frequenzen hin ergeben. b)im Frequenzbereich von 150 kHz bis 30.000 kHz gelten die Grenzwerte des "Funkstörgrads N" (nach VDE 0875/8.66). im Frequenzbereich von 10 kHz bis 150 kHz gelten die Werte, die sich durch geradliniges Extrapolieren der Grenzwertlinie des Funkstörgrads N (nach VDE 0875/8.66) von 200 kHz bis 150 kHz nach niederen Frequenzen hin ergeben. im Frequenzbereich von 150 kHz bis 30.000 kHz gelten die Grenzwerte des "Funkstörgrads N" (nach VDE 0875/8.66).
+1. Grenzwerte der Funkstörspannung
 
-2. Grenzwerte der Störfeldstärke Im Frequenzbereich 30 MHz und mehr gelten in 10 Meter Meßentfernung vom Fahrzeug 40 Mikrovolt pro Meter.
+a) im Frequenzbereich von 10 kHz bis 150 kHz gelten die Werte, die sich durch geradliniges Extrapolieren der Grenzwertlinie des Funkstörgrads N (nach VDE 0875/8.66) von 200 kHz bis 150 kHz nach niederen Frequenzen hin ergeben.
+
+b) im Frequenzbereich von 150 kHz bis 30.000 kHz gelten die Grenzwerte des "Funkstörgrads N" (nach VDE 0875/8.66).
+
+2. Grenzwerte der Störfeldstärke
+
+Im Frequenzbereich 30 MHz und mehr gelten in 10 Meter Meßentfernung vom Fahrzeug 40 Mikrovolt pro Meter.
 
 (2) Geräte der in § 1 genannten Art, welche die Auflagen unter Absatz 1 Nr. 1 und/oder Absatz 1 Nr. 2 nicht einhalten, sind fristgerecht außer Betrieb zu setzen, wenn die Deutsche Bundespost schriftlich hierzu auffordert.
 

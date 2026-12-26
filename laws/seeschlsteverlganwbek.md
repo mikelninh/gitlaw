@@ -14,3 +14,5 @@ Die Europäische Kommission hat die Genehmigung mit der Maßgabe erteilt, dass d
 § 41a Absatz 4 in der Fassung des Gesetzes vom 12. Mai 2021 (BGBl. I S. 989) gilt für eine Dauer von 72 Monaten und ist erstmals für laufenden Arbeitslohn anzuwenden, der für den Lohnzahlungszeitraum Juni 2021 gezahlt wird; die Regelung ist erstmals für sonstige Bezüge anzuwenden, die ab dem 1. Juni 2021 zufließen.
 
 ### Schlussformel
+
+Bundesministerium der Finanzen

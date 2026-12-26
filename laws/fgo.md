@@ -2,7 +2,8 @@
 
 **Abkürzung:** FGO
 **Ausfertigungsdatum:** 1965-10-06
-**Stand:** Neugefasst durch Bek. v. 28.3.2001 I 442, 2262; 2002 I 679;
+**Stand:** zuletzt geändert durch Art. 14 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Neugefasst durch Bek. v. 28.3.2001 I 442, 2262; 2002 I 679;; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -13,6 +14,8 @@
 Die Finanzgerichtsbarkeit wird durch unabhängige, von den Verwaltungsbehörden getrennte, besondere Verwaltungsgerichte ausgeübt.
 
 ### § 2
+
+Gerichte der Finanzgerichtsbarkeit sind in den Ländern die Finanzgerichte als obere Landesgerichte, im Bund der Bundesfinanzhof mit dem Sitz in München.
 
 ### § 3
 
@@ -248,7 +251,7 @@ Dem Gericht dürfen keine Verwaltungsgeschäfte außerhalb der Gerichtsverwaltun
 
 2. in öffentlich-rechtlichen Streitigkeiten über die Vollziehung von Verwaltungsakten in anderen als den in Nummer 1 bezeichneten Angelegenheiten, soweit die Verwaltungsakte durch Bundesfinanzbehörden oder Landesfinanzbehörden nach den Vorschriften der Abgabenordnung zu vollziehen sind,
 
-3. in öffentlich-rechtlichen und berufsrechtlichen Streitigkeiten über Angelegenheiten, die durch den Ersten Teil, den Zweiten und den Sechsten Abschnitt des Zweiten Teils und den Ersten Abschnitt des Dritten Teils des Steuerberatungsgesetzes geregelt werden,
+3. in öffentlich-rechtlichen und berufsrechtlichen Streitigkeiten über Angelegenheiten, die durch den Ersten Teil, den Zweiten und den Sechsten Abschnitt des Zweiten Teils sowie durch § 159 des Steuerberatungsgesetzes geregelt werden,
 
 4. in anderen als den in den Nummern 1 bis 3 bezeichneten öffentlich-rechtlichen Streitigkeiten, soweit für diese durch Bundesgesetz oder Landesgesetz der Finanzrechtsweg eröffnet ist.
 
@@ -306,8 +309,7 @@ Der Bundesfinanzhof entscheidet über das Rechtsmittel
 
 (2) Jeder am Rechtsstreit Beteiligte und jedes mit dem Rechtsstreit befasste Finanzgericht kann den Bundesfinanzhof anrufen. Dieser kann ohne mündliche Verhandlung entscheiden.
 
-## Abschnitt I: Klagearten, Klagebefugnis,
-Klagevoraussetzungen, Klageverzicht
+## Abschnitt I: Klagearten, Klagebefugnis, Klagevoraussetzungen, Klageverzicht
 
 ### § 40
 
@@ -365,9 +367,17 @@ Mehrere Klagebegehren können vom Kläger in einer Klage zusammen verfolgt werde
 
 (1) Gegen Bescheide über die gesonderte und einheitliche Feststellung von Besteuerungsgrundlagen können Klage erheben:
 
-1. bei rechtsfähigen Personenvereinigungen: a)die Personenvereinigung,b)wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte; die Personenvereinigung, wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+1. bei rechtsfähigen Personenvereinigungen:
 
-2. bei nicht rechtsfähigen Personenvereinigungen und in sonstigen Fällen: a)der Klagebefugte im Sinne des Absatzes 2,b)wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte; der Klagebefugte im Sinne des Absatzes 2, wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+a) die Personenvereinigung,
+
+b) wenn die rechtsfähige Personenvereinigung nicht mehr besteht, jeder Gesellschafter oder Gemeinschafter, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
+
+2. bei nicht rechtsfähigen Personenvereinigungen und in sonstigen Fällen:
+
+a) der Klagebefugte im Sinne des Absatzes 2,
+
+b) wenn Personen nach Buchstabe a nicht vorhanden sind, jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
 
 3. in den Fällen des § 183 Absatz 2 Satz 1 Nummer 2 oder des § 183a Absatz 2 Satz 1 Nummer 2 der Abgabenordnung jeder Gesellschafter, Gemeinschafter oder Mitberechtigte, gegen den der Feststellungsbescheid ergangen ist oder zu ergehen hätte;
 
@@ -426,6 +436,8 @@ Mehrere Klagebegehren können vom Kläger in einer Klage zusammen verfolgt werde
 4. der Übermittlungsweg zwischen einem nach Durchführung eines Identifizierungsverfahrens genutzten Postfach- und Versanddienst eines Nutzerkontos im Sinne des § 2 Absatz 5 des Onlinezugangsgesetzes und der elektronischen Poststelle des Gerichts,
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
+
+Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 2 bis 4 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
 
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Gerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen. Die Vorschriften dieses Gesetzes über die Beifügung von Abschriften für die übrigen Beteiligten finden keine Anwendung.
 
@@ -561,13 +573,15 @@ Kommt nach § 60 Abs. 3 die Beiladung von mehr als 50 Personen in Betracht, kann
 
 3a. zu beschränkter geschäftsmäßiger Hilfeleistung in Steuersachen nach den §§ 3d und 3e des Steuerberatungsgesetzes berechtigte Personen im Rahmen dieser Befugnisse,
 
-4. landwirtschaftliche Buchstellen im Rahmen ihrer Befugnisse nach § 4 Nr. 8 des Steuerberatungsgesetzes,
+4. landwirtschaftliche Buchstellen im Rahmen ihrer Befugnisse nach § 4a des Steuerberatungsgesetzes,
 
-5. Lohnsteuerhilfevereine im Rahmen ihrer Befugnisse nach § 4 Nr. 11 des Steuerberatungsgesetzes,
+5. Lohnsteuerhilfevereine im Rahmen ihrer Befugnisse nach § 4 des Steuerberatungsgesetzes,
 
 6. Gewerkschaften und Vereinigungen von Arbeitgebern sowie Zusammenschlüsse solcher Verbände für ihre Mitglieder oder für andere Verbände oder Zusammenschlüsse mit vergleichbarer Ausrichtung und deren Mitglieder,
 
 7. juristische Personen, deren Anteile sämtlich im wirtschaftlichen Eigentum einer der in Nummer 6 bezeichneten Organisationen stehen, wenn die juristische Person ausschließlich die Rechtsberatung und Prozessvertretung dieser Organisation und ihrer Mitglieder oder anderer Verbände oder Zusammenschlüsse mit vergleichbarer Ausrichtung und deren Mitglieder entsprechend deren Satzung durchführt, und wenn die Organisation für die Tätigkeit der Bevollmächtigten haftet.
+
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter.
 
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen.
 
@@ -777,6 +791,8 @@ Den Beteiligten sind, soweit es noch nicht geschehen ist, die Unterlagen der Bes
 
 3. der Beteiligte über die Folgen einer Fristversäumung belehrt worden ist.
 
+Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 1 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Beteiligten zu ermitteln.
+
 ### § 80
 
 (1) Das Gericht kann das persönliche Erscheinen eines Beteiligten anordnen. § 141 Absatz 1 Satz 2 der Zivilprozessordnung gilt entsprechend. Für den Fall des Ausbleibens kann es Ordnungsgeld wie gegen einen im Vernehmungstermin nicht erschienenen Zeugen androhen. Bei schuldhaftem Ausbleiben setzt das Gericht durch Beschluss das angedrohte Ordnungsgeld fest. Androhung und Festsetzung des Ordnungsgelds können wiederholt werden.
@@ -917,7 +933,7 @@ Ist nur ein Teil des Streitgegenstands zur Entscheidung reif, so kann das Gerich
 
 (4) Kann neben der Aufhebung eines Verwaltungsakts eine Leistung verlangt werden, so ist im gleichen Verfahren auch die Verurteilung zur Leistung zulässig.
 
-> (+++ § 100: Zur Nichtanwendung vgl. Art. 97 § 13 Satz 2 AOEG 1977 +++)
+> (+++ § 100: Zur Nichtanwendung vgl. Art. 97 § 13 Satz 2 EGAO +++)
 
 ### § 101
 
@@ -996,6 +1012,8 @@ Die §§ 104 und 105 gelten für Gerichtsbescheide sinngemäß.
 2. in den Fällen des § 48 Abs. 1 Nr. 1 die nicht klageberechtigten Gesellschafter oder Gemeinschafter und
 
 3. im Fall des § 60a die Personen, die einen Antrag auf Beiladung nicht oder nicht fristgemäß gestellt haben.
+
+Die gegen eine Finanzbehörde ergangenen Urteile wirken auch gegenüber der öffentlich-rechtlichen Körperschaft, der die beteiligte Finanzbehörde angehört.
 
 (2) Die Vorschriften der Abgabenordnung und anderer Steuergesetze über die Rücknahme, Widerruf, Aufhebung und Änderung von Verwaltungsakten sowie über die Nachforderung von Steuern bleiben unberührt, soweit sich aus Absatz 1 Satz 1 nichts anderes ergibt.
 
@@ -1089,7 +1107,11 @@ Ein Urteil ist stets als auf der Verletzung von Bundesrecht beruhend anzusehen, 
 
 1. die Erklärung, inwieweit das Urteil angefochten und dessen Aufhebung beantragt wird (Revisionsanträge);
 
-2. die Angabe der Revisionsgründe, und zwara)die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; b)soweit die Revision darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben. die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt; soweit die Revision darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
+2. die Angabe der Revisionsgründe, und zwar
+
+a) die bestimmte Bezeichnung der Umstände, aus denen sich die Rechtsverletzung ergibt;
+
+b) soweit die Revision darauf gestützt wird, dass das Gesetz in Bezug auf das Verfahren verletzt sei, die Bezeichnung der Tatsachen, die den Mangel ergeben.
 
 ### § 121
 
@@ -1130,6 +1152,8 @@ Für das Revisionsverfahren gelten die Vorschriften über das Verfahren im erste
 1. in der Sache selbst entscheiden oder
 
 2. das angefochtene Urteil aufheben und die Sache zur anderweitigen Verhandlung und Entscheidung zurückverweisen.
+
+Der Bundesfinanzhof verweist den Rechtsstreit zurück, wenn der in dem Revisionsverfahren nach § 123 Abs. 1 Satz 2 Beigeladene ein berechtigtes Interesse daran hat.
 
 (4) Ergeben die Entscheidungsgründe zwar eine Verletzung des bestehenden Rechts, stellt sich die Entscheidung selbst aber aus anderen Gründen als richtig dar, so ist die Revision zurückzuweisen.
 
@@ -1192,6 +1216,8 @@ Ist während des Revisionsverfahrens ein neuer oder geänderter Verwaltungsakt G
 1. ein Rechtsmittel oder ein anderer Rechtsbehelf gegen die Entscheidung nicht gegeben ist und
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
+
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
 
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tag nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich oder zu Protokoll des Urkundsbeamten der Geschäftsstelle bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 
@@ -1287,7 +1313,15 @@ Ist ein Rechtsbehelf seinem vollen Umfang nach zurückgenommen worden, so wird �
 
 Die Anfechtung der Entscheidung über die Kosten ist unzulässig, wenn nicht gegen die Entscheidung in der Hauptsache ein Rechtsmittel eingelegt wird.
 
-### (XXXX) §§ 146 bis 148 — (weggefallen)
+### § 146
+
+(1) Wird die Wertfestsetzung für die Gerichtsgebühren nach § 63 Absatz 3 des Gerichtskostengesetzes geändert, so kann das Gericht seine getroffene Kostenentscheidung von Amts wegen ändern. Wird die Kostenentscheidung nach Satz 1 geändert, ist auch eine bereits erfolgte Kostenfestsetzung von Amts wegen zu ändern.
+
+(2) Für die Entscheidung nach Absatz 1 Satz 1 gilt § 107 Absatz 2 entsprechend. Vor der Entscheidung sind die Beteiligten zu hören. Die Änderung der Kostenentscheidung ist nur innerhalb von sechs Monaten zulässig, nachdem die Änderung der Wertfestsetzung Rechtskraft erlangt hat. Die Änderung der Kostenentscheidung hat keine Änderung der übrigen Teile des Urteils oder des Beschlusses zur Folge.
+
+(3) Entscheidungen nach Absatz 1 Satz 1 sind unanfechtbar. Auf Entscheidungen nach Absatz 1 Satz 2 ist § 149 Absatz 2 bis 4 anzuwenden.
+
+### (XXXX) §§ 147 bis 148 — (weggefallen)
 
 ### § 149
 
@@ -1320,6 +1354,8 @@ Soll zugunsten des Bundes, eines Landes, eines Gemeindeverbands, einer Gemeinde 
 (3) Urteile auf Anfechtungs- und Verpflichtungsklagen können nur wegen der Kosten für vorläufig vollstreckbar erklärt werden.
 
 (4) Für die Vollstreckung können den Beteiligten auf ihren Antrag Ausfertigungen des Urteils ohne Tatbestand und ohne Entscheidungsgründe erteilt werden, deren Zustellung in den Wirkungen der Zustellung eines vollständigen Urteils gleichsteht.
+
+(5) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 62 Absatz 2 Satz 1 und 2 Nummer 3 bis 5 Genannten treten.
 
 ### § 152
 
@@ -1373,7 +1409,7 @@ Soweit der Finanzrechtsweg auf Grund des § 33 Abs. 1 Nr. 4 eröffnet wird, kön
 
 ### § 162
 
-Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 52a bis 52d in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 52a bis 52d in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 52a bis 52d in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 52a bis 52d in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 52a bis 52d in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 ### (XXXX) §§ 163 bis 183 — (weggefallen)
 

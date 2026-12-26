@@ -1,6 +1,4 @@
-# Zweite Verordnung zur Durchführung des Gesetzes über Hilfsmaßnahmen für
-Deutsche aus der sowjetischen Besatzungszone Deutschlands und dem sowjetisch
-besetzten Sektor von Berlin
+# Zweite Verordnung zur Durchführung des Gesetzes über Hilfsmaßnahmen für Deutsche aus der sowjetischen Besatzungszone Deutschlands und dem sowjetisch besetzten Sektor von Berlin
 
 **Abkürzung:** FlüHGDV 2
 **Ausfertigungsdatum:** 1965-11-08
@@ -20,6 +18,8 @@ Auf Grund des § 23 des Gesetzes über Hilfsmaßnahmen für Deutsche aus der sow
 2. im Zeitpunkt des Schadenseintritts ihren Wohnsitz oder ständigen Aufenthalt in Berlin (West) hatten und
 
 3. sich ständig im Geltungsbereich des Gesetzes aufhalten.
+
+Für den sowjetisch besetzten Sektor von Berlin und die an Berlin unmittelbar angrenzenden Gemeinden gilt der Gebietsstand im Zeitpunkt des Inkrafttretens dieser Verordnung.
 
 (2) § 1 Abs. 1 Satz 2 und § 2 des Gesetzes sowie § 6 des Bundesvertriebenengesetzes sind anzuwenden.
 

@@ -12,7 +12,15 @@
 
 1. die Beschwerde der Bundesrepublik Deutschland vom Gerichtshof zur Stellungnahme zugestellt worden ist,
 
-2. entweder a)der Präsident des Gerichtshofs eine drittbetroffene Person gemäß Artikel 36 Absatz 2 der Europäischen Menschenrechtskonvention aufgefordert hat, schriftlich Stellung zu nehmen oder an der mündlichen Verhandlung teilzunehmen, oderb)der Antrag der drittbetroffenen Person, gemäß Artikel 36 Absatz 2 der Europäischen Menschenrechtskonvention Stellung zu nehmen oder an der mündlichen Verhandlung teilzunehmen, aa)erfolgreich war oderbb)Aussicht auf Erfolg hat und nicht mutwillig ist und der Präsident des Gerichtshofs eine drittbetroffene Person gemäß Artikel 36 Absatz 2 der Europäischen Menschenrechtskonvention aufgefordert hat, schriftlich Stellung zu nehmen oder an der mündlichen Verhandlung teilzunehmen, oder der Antrag der drittbetroffenen Person, gemäß Artikel 36 Absatz 2 der Europäischen Menschenrechtskonvention Stellung zu nehmen oder an der mündlichen Verhandlung teilzunehmen, aa)erfolgreich war oderbb)Aussicht auf Erfolg hat und nicht mutwillig ist und erfolgreich war oder Aussicht auf Erfolg hat und nicht mutwillig ist und
+2. entweder
+
+a) der Präsident des Gerichtshofs eine drittbetroffene Person gemäß Artikel 36 Absatz 2 der Europäischen Menschenrechtskonvention aufgefordert hat, schriftlich Stellung zu nehmen oder an der mündlichen Verhandlung teilzunehmen, oder
+
+b) der Antrag der drittbetroffenen Person, gemäß Artikel 36 Absatz 2 der Europäischen Menschenrechtskonvention Stellung zu nehmen oder an der mündlichen Verhandlung teilzunehmen,
+
+aa) erfolgreich war oder
+
+bb) Aussicht auf Erfolg hat und nicht mutwillig ist und
 
 3. die drittbetroffene Person nach ihren persönlichen und wirtschaftlichen Verhältnissen die Kosten der Verfahrensführung nicht, nur zum Teil oder nur in Raten aufbringen kann.
 

@@ -3,6 +3,7 @@
 **Abkürzung:** KfzTechMstrV 2020
 **Ausfertigungsdatum:** 2019-11-28
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 88 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-140 v. 10.8.2000 I 1286 (KfzTechMstrV)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Kraftfahrzeugtechniker-Handwerk hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Kraftfahrzeugtechniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Kraftfahrzeugtechniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -26,9 +49,29 @@ In den Teilen I und II der Meisterprüfung im Kraftfahrzeugtechniker-Handwerk ha
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen erbringen, insbesondere a)Fahrzeuge, Fahrzeugbaugruppen, Fahrzeug- und Karosseriebauteile sowie verknüpfte Fahrzeugsysteme anhand von standardisierten Merkmalen identifizieren, überprüfen und instand halten,b)mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen, instand halten, nachrüsten und vernetzen,c)Karosserie-, Struktur- und Lackschäden beurteilen und instand setzen sowied)Softwarestände ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren, Fahrzeuge, Fahrzeugbaugruppen, Fahrzeug- und Karosseriebauteile sowie verknüpfte Fahrzeugsysteme anhand von standardisierten Merkmalen identifizieren, überprüfen und instand halten, mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen, instand halten, nachrüsten und vernetzen, Karosserie-, Struktur- und Lackschäden beurteilen und instand setzen sowie Softwarestände ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren,
+5. Leistungen erbringen, insbesondere
 
-6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Fahrzeugtechnologien sowie vernetzten Kommunikations- und Informationstechnologien,b)die Diagnose-, Überprüfungs- und Instandhaltungstechniken,c)die berufsbezogenen Rechtsvorschriften und technischen Normen,d)die allgemein anerkannten Regeln der Technik,e)das Fachpersonal und Material sowie die Geräte, Maschinen und Werkzeuge sowief)die Möglichkeiten zum Einsatz von Auszubildenden, die Fahrzeugtechnologien sowie vernetzten Kommunikations- und Informationstechnologien, die Diagnose-, Überprüfungs- und Instandhaltungstechniken, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das Fachpersonal und Material sowie die Geräte, Maschinen und Werkzeuge sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Fahrzeuge, Fahrzeugbaugruppen, Fahrzeug- und Karosseriebauteile sowie verknüpfte Fahrzeugsysteme anhand von standardisierten Merkmalen identifizieren, überprüfen und instand halten,
+
+b) mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen, instand halten, nachrüsten und vernetzen,
+
+c) Karosserie-, Struktur- und Lackschäden beurteilen und instand setzen sowie
+
+d) Softwarestände ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren,
+
+6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Fahrzeugtechnologien sowie vernetzten Kommunikations- und Informationstechnologien,
+
+b) die Diagnose-, Überprüfungs- und Instandhaltungstechniken,
+
+c) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+d) die allgemein anerkannten Regeln der Technik,
+
+e) das Fachpersonal und Material sowie die Geräte, Maschinen und Werkzeuge sowie
+
+f) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Hersteller- und Produktinformationen beachten,
 
@@ -73,6 +116,14 @@ In den Teilen I und II der Meisterprüfung im Kraftfahrzeugtechniker-Handwerk ha
 7. Assistenzsysteme oder
 
 8. Zusatzsysteme.
+
+Dabei sind die folgenden Arbeitsschritte durchzuführen:
+
+1. ein Fahrzeug vom Kunden annehmen, dessen Anliegen aufnehmen und analysieren, das Fahrzeug anhand von standardisierten Merkmalen identifizieren und überprüfen, den Kunden beraten, einen Kostenvoranschlag erstellen und erläutern, einen Werkstattauftrag erstellen und den Instandsetzungsweg vorgeben,
+
+2. Fehler und Schäden an einem Fahrzeug mit seinen Fahrzeugsystemen diagnostizieren, beurteilen und beheben, Fahrzeugsysteme einstellen, abschließende Mess- und Prüfprotokolle erstellen, bewerten und erläutern, den Kundenauftrag auf Erweiterungen prüfen und diese mit abwickeln sowie
+
+3. die Qualitätskontrolle durchführen, eine Rechnung erstellen und dem Kunden erläutern sowie dem Kunden das Fahrzeug übergeben.
 
 (3) Die auftragsbezogenen Anforderungen an das Meisterprüfungsprojekt im Einzelnen werden vom Meisterprüfungsausschuss festgelegt.
 
@@ -150,11 +201,39 @@ In den Teilen I und II der Meisterprüfung im Kraftfahrzeugtechniker-Handwerk ha
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Betriebs im Kraftfahrzeugtechniker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und auftragsbezogene Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten; hierzu zählen insbesondere a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und jeweilige auftragsbezogenen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,b)mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen und analysieren,c)Mess- und Prüfverfahren zur Feststellung der Kundenbeanstandungen an Fahrzeugen erläutern und bewerten sowied)Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und jeweilige auftragsbezogenen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung, mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen und analysieren, Mess- und Prüfverfahren zur Feststellung der Kundenbeanstandungen an Fahrzeugen erläutern und bewerten sowie Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und auftragsbezogene Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten; hierzu zählen insbesondere
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen; hierzu zählen insbesondere a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung von Fahrzeugtechnologien, Diagnose-, Überprüfungs- und Instandhaltungstechniken sowie Kommunikations- und Informationstechnologien, entwickeln, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Hersteller- und Produktinformationen, Schaltpläne und technische Dokumentationen anwenden und bewerten,d)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten unde)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, kostenbezogene, technische, rechtliche sowie sicherheitsrelevante Gesichtspunkte erläutern und abwägen; Lösung auswählen sowie Auswahl begründen und Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung von Fahrzeugtechnologien, Diagnose-, Überprüfungs- und Instandhaltungstechniken sowie Kommunikations- und Informationstechnologien, entwickeln, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Hersteller- und Produktinformationen, Schaltpläne und technische Dokumentationen anwenden und bewerten, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, kostenbezogene, technische, rechtliche sowie sicherheitsrelevante Gesichtspunkte erläutern und abwägen; Lösung auswählen sowie Auswahl begründen und
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und jeweilige auftragsbezogenen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen mit dem Kunden vereinbaren; hierzu zählen insbesondere a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen dem Kunden erläutern und begründen. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen dem Kunden erläutern und begründen.
+b) mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen und analysieren,
+
+c) Mess- und Prüfverfahren zur Feststellung der Kundenbeanstandungen an Fahrzeugen erläutern und bewerten sowie
+
+d) Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen; hierzu zählen insbesondere
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung von Fahrzeugtechnologien, Diagnose-, Überprüfungs- und Instandhaltungstechniken sowie Kommunikations- und Informationstechnologien, entwickeln, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Hersteller- und Produktinformationen, Schaltpläne und technische Dokumentationen anwenden und bewerten,
+
+d) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, sowie Angebote bewerten und
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, kostenbezogene, technische, rechtliche sowie sicherheitsrelevante Gesichtspunkte erläutern und abwägen; Lösung auswählen sowie Auswahl begründen und
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen mit dem Kunden vereinbaren; hierzu zählen insbesondere
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen dem Kunden erläutern und begründen.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Kraftfahrzeugtechniker-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -162,11 +241,43 @@ In den Teilen I und II der Meisterprüfung im Kraftfahrzeugtechniker-Handwerk ha
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Kraftfahrzeugtechniker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten; hierzu zählen insbesondere a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Diagnose- und Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,b)mögliche Fehler und Störungen, auch in der Zusammenarbeit mit anderen Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)Anwendungshinweise, Hersteller- und Produktinformationen für Fahrzeuge, Geräte, Maschinen, Werkzeuge sowie Bauteile, Materialien und Betriebs-, Hilfs- und Gefahrstoffe auswerten und erläutern sowied)Schaltpläne und technische Dokumentationen anwenden und bewerten, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Diagnose- und Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen, mögliche Fehler und Störungen, auch in der Zusammenarbeit mit anderen Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, Anwendungshinweise, Hersteller- und Produktinformationen für Fahrzeuge, Geräte, Maschinen, Werkzeuge sowie Bauteile, Materialien und Betriebs-, Hilfs- und Gefahrstoffe auswerten und erläutern sowie Schaltpläne und technische Dokumentationen anwenden und bewerten,
+1. die Erbringung der Leistungen vorbereiten; hierzu zählen insbesondere
 
-2. die Leistungen erbringen; hierzu zählen insbesondere a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten undd)Vorgehensweise zur Erbringung von Leistungen, insbesondere die Instandhaltung von Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsystemen unter Berücksichtigung von Diagnose- und Instandsetzungsverfahren, erläutern und begründen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten und Vorgehensweise zur Erbringung von Leistungen, insbesondere die Instandhaltung von Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsystemen unter Berücksichtigung von Diagnose- und Instandsetzungsverfahren, erläutern und begründen sowie
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Diagnose- und Instandsetzungsverfahren den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen; hierzu zählen insbesondere a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Mess- und Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Auftragserweiterung und Serviceleistungen erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Mess- und Prüfergebnisse dokumentieren und bewerten, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Auftragserweiterung und Serviceleistungen erläutern und bewerten.
+b) mögliche Fehler und Störungen, auch in der Zusammenarbeit mit anderen Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) Anwendungshinweise, Hersteller- und Produktinformationen für Fahrzeuge, Geräte, Maschinen, Werkzeuge sowie Bauteile, Materialien und Betriebs-, Hilfs- und Gefahrstoffe auswerten und erläutern sowie
+
+d) Schaltpläne und technische Dokumentationen anwenden und bewerten,
+
+2. die Leistungen erbringen; hierzu zählen insbesondere
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zur Beseitigung ableiten und
+
+d) Vorgehensweise zur Erbringung von Leistungen, insbesondere die Instandhaltung von Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsystemen unter Berücksichtigung von Diagnose- und Instandsetzungsverfahren, erläutern und begründen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen; hierzu zählen insbesondere
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Mess- und Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Auftragserweiterung und Serviceleistungen erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Kraftfahrzeugtechniker-Handwerk führen und organisieren“
 
@@ -174,15 +285,63 @@ In den Teilen I und II der Meisterprüfung im Kraftfahrzeugtechniker-Handwerk ha
 
 (2) Das Handlungsfeld „Einen Betrieb im Kraftfahrzeugtechniker-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen; hierzu zählen insbesondere a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen; hierzu zählen insbesondere
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten; hierzu zählen insbesondere a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs im Kraftfahrzeugtechniker-Handwerk erstellen sowied)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs im Kraftfahrzeugtechniker-Handwerk erstellen sowie informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln; hierzu zählen insbesondere a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen; hierzu zählen insbesondere a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf der Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Kraftfahrzeugtechniker-Handwerk planen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf der Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Kraftfahrzeugtechniker-Handwerk planen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen; hierzu zählen insbesondere a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes im Kraftfahrzeugtechniker-Handwerk und der Fahrzeuge sowie betriebsspezifische Maßnahmen, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrstoffe, des Gefahrgutes, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,c)Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen und dokumentieren unter Beachtung von Wartungs- und Prüffristen,d)Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen sowiee)Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebes im Kraftfahrzeugtechniker-Handwerk und der Fahrzeuge sowie betriebsspezifische Maßnahmen, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrstoffe, des Gefahrgutes, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen und dokumentieren unter Beachtung von Wartungs- und Prüffristen, Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten; hierzu zählen insbesondere
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs im Kraftfahrzeugtechniker-Handwerk erstellen sowie
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln; hierzu zählen insbesondere
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit von Produkten erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen; hierzu zählen insbesondere
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf der Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Kraftfahrzeugtechniker-Handwerk planen sowie
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen; hierzu zählen insbesondere
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes im Kraftfahrzeugtechniker-Handwerk und der Fahrzeuge sowie betriebsspezifische Maßnahmen, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrstoffe, des Gefahrgutes, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,
+
+c) Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen und dokumentieren unter Beachtung von Wartungs- und Prüffristen,
+
+d) Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie
+
+e) Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen.
 
 ### § 12 — Gewichtung; Bestehen der Prüfung in Teil II
 

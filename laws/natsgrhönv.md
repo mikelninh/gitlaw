@@ -1,6 +1,4 @@
-# Verordnung über die Festsetzung von Naturschutzgebieten und einem
-Landschaftsschutzgebiet von zentraler Bedeutung mit der Gesamtbezeichnung
-"Biosphärenreservat Rhön"
+# Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung mit der Gesamtbezeichnung "Biosphärenreservat Rhön"
 
 **Abkürzung:** NatSGRhönV
 **Ausfertigungsdatum:** 1990-09-12
@@ -16,6 +14,10 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 In dem in § 2 näher bezeichneten Umfang werden in der Rhön Naturschutzgebiete und ein Landschaftsschutzgebiet von zentraler Bedeutung mit der Gesamtbezeichnung "Biosphärenreservat Rhön" festgesetzt.
 
 ### § 2 — Flächenbeschreibung und Abgrenzung
+
+(1) Das Biosphärenreservat ist auf thüringischer Seite die Fortsetzung und Ergänzung des gleichnamigen geplanten Biosphärenreservates in Bayern und Hessen. Auf thüringischer Seite umfaßt es folgende Bereiche: Anteile an der Hohen Rhön. Flachwellige Hochfläche über einer geschlossenen tertiären Basaltdecke um Birx, Frankenheim und dem Ellenbogen in 750 bis 814 m ü. NN. Landschaftsprägend sind ausgedehnte Grünlandflächen vor allem in ebenem bis flachgeneigtem Gelände. Die Grünländer unterliegen mit Ausnahme weniger Streifen im unmittelbarem Grenzgebiet einer intensiven Bewirtschaftung durch Weidenutzung und als Mähwiese einschließlich starker Düngung. Steiler geneigte Hanglagen, Taleinschnitte und der Abhang der Basalthochfläche sind bewaldet, z.T. mit Fichtenforsten, z.T. aber auch mit Buchenwäldern und Edellaubmischwäldern. Der größere Teil des Biosphärenreservates umfaßt die Kuppenrhön oder Vorderrhön. Dies ist ein meist stark reliefiertes Berg- und Hügelland, das im Untergrund von den Sedimenten der Trias, vor allem des Muschelkalks, aber auch kleinflächig vom Buntsandstein und Keuper sowie vereinzelt aus tertiären Lockersedimenten an der Basis der Basaltdecken aufgebaut wird. Landschaftsprägende Oberflächenformen sind kegelförmige und kuppige Berge, auf deren triasischem Sockel meist Basaltdeckenreste ruhen. Die wesentlichsten Bereiche dieser Vorderrhön-Landschaft mit Basaltkegelbergen sind in das Biosphärenreservat einbezogen. Das Gebiet ist von einem dichten Talnetz mit stets blockigen, kiesigen Bächen unterschiedlicher Größe durchzogen. Viele haben ihren Ursprung in der Hohen Rhön. Die Basaltbergkuppen und steilen Talhänge sind mit naturnahen Laubwäldern, z.T. aber auch mit Fichten- und Kiefernforsten bestockt. Viele Hanglagen sowie auch Hochflächen werden als Grünland genutzt, teils als Schafhutungen (großer Artenreichtum), teils als intensiv bewirtschaftete und überdüngte Rinderweiden oder Mähwiesen (mit Graslandansaat). In den flacheren unteren Lagen herrscht Ackerbau vor. Entfernt gelegene Grasländer und ehemalige Ackerflächen wurden in den letzten Jahrzehnten kaum genutzt, sie sind verbuscht. Die reich strukturierten Laubwaldgebiete, die Triften und die weniger intensiv genutzten Mähwiesen besitzen ein reiches Arteninventar mit zahlreichen geschützten, z.T. vom Aussterben bedrohten Tier- und Pflanzenarten. Hohe Rhön und Vorderrhön sind sehr reizvolle Landschaften und für die Erholung hervorragend geeignet.
+
+(2) Die Grenze des Biosphärenreservates verläuft wie folgt: Die West- und Südgrenze wird durch die Landgrenze zu Hessen und Bayern gebildet. Im Norden Weg von der Landesgrenze zu Hessen westlich Pferdsdorf nach Pferdsdorf. Die Straße in nordöstlicher Richtung nach Räsa, weiter bis Sünna. Von dort die Straße nordnordöstlich nach Vacha bis Papiermühle, nach Osten 50 m nördlich des Verlaufes der Öchse zur Straße Vacha-Völkershausen. Die Begrenzung folgt der genannten Straße an Völkershausen vorbei nach Willmanns bis zur Kreuzung Mariengart - Gehaus - Öchsen, weiter nach Gehaus. In Gehaus wird die Hauptstraße verlassen, weiter nach Osten um den Baier zum Bayershof, von dort nach Süden, Unteralba, Dermbach, die Straße weiter Richtung Kaltennordheim bis zur Abzweigung Glattbach, durch Glattbach bis Wiesenthal, von Wiesenthal in Richtung Nord die Straße nach Urnshausen, dort nach Osten bis Bernshausen, Waldweg Richtung Pleß bis Bernshäuser Hähl, Weg nach Rosa, Straße Rosa - Eckhardts - Hümpfershausen - Friedelhausen - Öpfershausen - Unterkatz, Richtung Süden nach Dörrensolz - Stepfershausen - Herpf - Bettenhausen - Stedtlingen-Thurmgut - Hermmansmeld, nach Süden zur Landesgrenze zu Bayern. Der Verlauf der Abgrenzung entlang der Straßen und Wege versteht sich ausschließlich dieser.
 
 (3) Die Grenze des Biosphärenreservates ist in einer Karte M 1:50.000, die als Anlage Bestandteil dieser Verordnung ist, dargestellt. Darüber hinaus ist die Grenze des Biosphärenreservates in Karten M 1:10.000 und M 1:25.000 rot eingetragen, die bei der obersten Naturschutzbehörde archivmäßig verwahrt werden und auf die Bezug genommen wird. Weitere Ausfertigungen befinden sich bei der Reservatsverwaltung und der Kreisverwaltung. Bei den genannten Behörden sind die Karten während der Sprechzeiten allgemein zugänglich.
 
@@ -39,7 +41,7 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 (1) Das Biosphärenreservat wird in die Schutzzonen I, II und III gegliedert.
 
-(2) Die
+(2) Die Schutzzone I (Kernzone) wird als Naturschutzgebiet von zentraler Bedeutung ohne wirtschaftliche Nutzung ausgewiesen (Totalreservate). Sie umfaßt folgende Teilflächen:
 
 1. Arzberg bei Otzbach, Revier 2.03 Arzberg, Bl. 2(2), Abt. 2097b, NHB 32, (Waldzustand 01. Januar 1988);
 
@@ -53,7 +55,7 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 6. Stoffelskuppe bei Bernshausen, Revier Roßdorf, Abt. 138d, c3, NHB 16, (Waldzustand 1961).
 
-(3) Die
+(3) Die Schutzzone II (Entwicklungs- und Pflegezone) wird als Naturschutzgebiet von zentraler Bedeutung ausgewiesen. Mit Ausnahme der in Abs. 2 beschriebenen Flächen umfaßt sie folgende Teilflächen:
 
 1. Öchsenberg bei Vache, im Süden Straße Sünna-Völkershausen, im Westen Waldgrenze, Weg Poppenberg-Völkershausen bis Höhe 347 (westlich Sauermühle), Weg Richtung Gipfel bis Waldgrenze, Waldgrenze bis Straße Sünna-Völkershausen;
 
@@ -103,6 +105,8 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 24. Stoffelskuppe bei Bernshausen, Revier Roßdorf, Abt. 138 a1-a2, b, c1-c2, c4, (Waldzustand 1961).
 
+(4) Die Schutzzone III (Zone der harmonischen Kulturlandschaft) wird als Landschaftsschutzgebiet von zentraler Bedeutung ausgewiesen. Sie umfaßt die in den Abs. 2 und 3 beschriebene Fläche.
+
 (5) Die Grenzen der Schutzzonen sind in den in § 2 Abs. 3 genannten Karten eingetragen.
 
 ### § 5 — Gebote
@@ -141,7 +145,7 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 ### § 6 — Verbote
 
-(1) In der
+(1) In der Schutzzone III ist es verboten,
 
 1. Grünlandflächen umzubrechen, aufzuforsten oder anderweitig zweckentfremdet zu nutzen,
 
@@ -157,7 +161,7 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 7. Kahlschläge über 3 ha anzulegen.
 
-(2) Für die
+(2) Für die Schutzzone II gelten die in Abs. 1 aufgeführten Verbote. Weiterhin ist es verboten,
 
 1. Wege zu verlassen,
 
@@ -187,7 +191,7 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 14. Kahlschläge anzulegen, sofern sie nicht dem Schutzzweck dienen.
 
-(3) Für die
+(3) Für die Schutzzone I gelten die in Absätzen 1 und 2 aufgeführten Verbote. Weiterhin ist es verboten,
 
 1. jegliche wirtschaftlichen Maßnahmen durchzuführen,
 
@@ -217,7 +221,11 @@ Mit der Festsetzung als Biosphärenreservat wird bezweckt, die naturräumliche E
 
 (1) Von den Verboten des § 6 kann auf Antrag im Einzelfall Befreiung gewährt werden, wenn
 
-1. die Durchführung der Vorschriftena)zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Biosphärenreservates (§ 3) zu vereinbaren ist oder b)zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Biosphärenreservates (§ 3) zu vereinbaren ist oder zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde
+1. die Durchführung der Vorschriften
+
+a) zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Biosphärenreservates (§ 3) zu vereinbaren ist oder
+
+b) zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde
 
 2. überwiegende Gründe des Gemeinwohls die Befreiung erfordern.
 
@@ -247,9 +255,28 @@ Die Verordnung tritt mit Wirkung vom 1. Oktober 1990 in Kraft.
 
 ### Schlußformel
 
+Der Ministerrat der Deutschen Demokratischen Republik
+
 ### Anlage
 
-### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und
-Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg)
+(Inhalt: nicht darstellbare Karte, Fundstelle: GBl. 1990, Sonderdruck Nr. 1476)
+
+### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg) (BGBl. II 1990, 885, 1239)
+
+Artikel 3 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend. ...
 
 1. bis 29. ...
+
+Zu Kapitel XII (Geschäftsbereich des Bundesministers für Umwelt, Naturschutz und Reaktorsicherheit)
+
+30. a) bis j) ...
+
+k) Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung mit der Gesamtbezeichnung "Biosphärenreservat Rhön" vom 12. September 1990 (Sonderdruck Nr. 1476 des Gesetzblattes)
+
+l) bis n) ...
+
+mit folgender Maßgabe:
+
+Die Verordnungen gelten mit der Maßgabe, daß sie auf den Neubau, den Ausbau und die Unterhaltung von Bundesverkehrswegen keine Anwendung finden. Bei der Durchführung der genannten Maßnahmen ist der Schutzzweck der Verordnungen zu berücksichtigen.
+
+...

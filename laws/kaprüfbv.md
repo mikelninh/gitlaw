@@ -38,6 +38,10 @@ Bei der Prüfung ist den Grundsätzen der risikoorientierten Prüfung und der We
 
 (4) Der Umfang der Berichterstattung unterliegt, soweit sich aus den nachfolgenden Regelungen nichts anderes ergibt, dem pflichtgemäßen Ermessen des Abschlussprüfers und hat der Bedeutung der dargestellten Vorgänge zu entsprechen. Über bedeutsame Veränderungen gegenüber dem letzten Berichtszeitraum ist stets zu berichten.
 
+(5) Der Prüfungsbericht ist vom Abschlussprüfer eigenhändig zu unterzeichnen. Eine Kopie des unterzeichneten Exemplars, die insbesondere keine weiteren Zusätze wie etwa die Lesbarkeit erschwerende Wasserzeichen oder ähnliches enthalten darf, ist der Bundesanstalt ausschließlich elektronisch über ein von ihr bereitgestelltes elektronisches Kommunikationsverfahren zu übermitteln. Berichte über die Prüfung von Spezial-AIF sind der Bundesanstalt nur einzureichen, wenn diese das verlangt.
+
+Amtlicher Hinweis: Im Internet abrufbar unter https://portal.mvp.bafin.de/MvpPortalWeb/app/login.html
+
 ### § 4 — Anlagen und Unzulässigkeit von Verweisungen
 
 (1) Für eine bessere Lesbarkeit können Details zu den nach dieser Verordnung geforderten Angaben in Form von ergänzenden Anlagen zum Prüfungsbericht vorgelegt werden, wenn die Angaben im Prüfungsbericht selbst hinreichend dargestellt sind. Details können technische Einzelheiten zur Ermittlung der Angaben, Übersichten zur Spezifizierung von Angaben und ergänzende Hinweise zur Erläuterung der Angaben sein.
@@ -156,15 +160,23 @@ Im Prüfungsbericht ist die Organisation des Anzeigewesens der Kapitalverwaltung
 
 2. darauf, ob die Beschäftigten, die Transaktionen durchführen und Transaktionen anbahnen und begründen, angemessen über die Methoden der Geldwäsche und der Terrorismusfinanzierung sowie deren Verhinderung und die damit zusammenhängenden Pflichten unterrichtet werden.
 
+Bei der Prüfung hat der Abschlussprüfer die von der externen Kapitalverwaltungsgesellschaft erstellte Gefährdungsanalyse sowie die von der internen Revision im Berichtszeitraum durchgeführte Prüfung und deren Ergebnis zu berücksichtigen.
+
 (3) Der Abschlussprüfer hat darzustellen und zu beurteilen, inwieweit die externe Kapitalverwaltungsgesellschaft den kundenbezogenen Sorgfaltspflichten nachgekommen ist, insbesondere auch den verstärkten Sorgfaltspflichten in Fällen eines erhöhten Risikos. Sofern die externe Kapitalverwaltungsgesellschaft die Durchführung von internen Sicherungsmaßnahmen oder die Wahrnehmung von kundenbezogenen Sorgfaltspflichten vertraglich auf eine dritte Person oder ein anderes Unternehmen ausgelagert hat, ist hierüber zu berichten.
 
 (4) Der Abschlussprüfer hat zu berichten, ob die Aufzeichnungs- und Aufbewahrungspflichten sowie die Pflicht, Verdachtsfälle intern zu erfassen und anzuzeigen, erfüllt wurden.
 
 (5) Bei einer externen Kapitalverwaltungsgesellschaft, die selbst nicht Tochterunternehmen eines Instituts oder eines nach dem Geldwäschegesetz verpflichteten Versicherungsunternehmens ist, aber Tochterunternehmen oder ausländische Zweigstellen oder Zweigniederlassungen besitzt, hat der Abschlussprüfer
 
-1. darzustellen, welche Maßnahmen die externe Kapitalverwaltungsgesellschaft getroffen hat, um a)einheitliche interne Sicherungsmaßnahmen zu schaffen undb)die Sorgfaltspflichten sowie die Aufzeichnungs- und Aufbewahrungspflichten zur Verhinderung von Geldwäsche und von Terrorismusfinanzierung einzuhalten, und einheitliche interne Sicherungsmaßnahmen zu schaffen und die Sorgfaltspflichten sowie die Aufzeichnungs- und Aufbewahrungspflichten zur Verhinderung von Geldwäsche und von Terrorismusfinanzierung einzuhalten, und
+1. darzustellen, welche Maßnahmen die externe Kapitalverwaltungsgesellschaft getroffen hat, um
+
+a) einheitliche interne Sicherungsmaßnahmen zu schaffen und
+
+b) die Sorgfaltspflichten sowie die Aufzeichnungs- und Aufbewahrungspflichten zur Verhinderung von Geldwäsche und von Terrorismusfinanzierung einzuhalten, und
 
 2. zu beurteilen, ob diese Maßnahmen angemessen sind.
+
+Die Darstellung nach Satz 1 Nummer 1 hat zu erfolgen, soweit sie zulässig ist nach dem Recht des betroffenen Staates, in dem das Tochterunternehmen, die Zweigstelle oder die Zweigniederlassungen ansässig ist. Soweit die nach Satz 1 zu treffenden Maßnahmen in einem Drittstaat nicht zulässig sind, hat der Abschlussprüfer ferner darzustellen, welche anderweitigen Maßnahmen die externe Kapitalverwaltungsgesellschaft stattdessen ergriffen hat, und zu beurteilen, ob diese Maßnahmen angemessen sind, um einem erhöhten Risiko der Geldwäsche und Terrorismusfinanzierung wirksam zu begegnen. Absatz 2 Satz 3 und Absatz 3 Satz 2 gelten entsprechend.
 
 (6) Bei einer externen Kapitalverwaltungsgesellschaft ist darzustellen, inwieweit diese ihre Verpflichtungen nach § 18 Absatz 6 des Kapitalanlagegesetzbuches in Verbindung mit § 24c Absatz 1 des Kreditwesengesetzes erfüllt hat. Insbesondere ist zu prüfen, ob die hierzu eingesetzten Verfahren eine zutreffende Erfassung der aufgenommenen Identifizierungsdaten mit richtiger Zuordnung zum Depot im Abrufsystem gewährleisten. Gegebenenfalls ist zu berichten, ob die Anordnungen der Bundesanstalt gemäß § 6a des Kreditwesengesetzes ordnungsgemäß erfüllt wurden.
 
@@ -197,6 +209,8 @@ Der Abschlussprüfer hat die Erfüllung der Transparenzanforderungen
 1. nach den Artikeln 3 bis 13 der Verordnung (EU) 2019/2088 des Europäischen Parlaments und des Rates vom 27. November 2019 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor (ABl. L 317 vom 9.12.2019, S. 1), die durch die Verordnung (EU) 2020/852 (ABl. L 198 vom 22.6.2020, S. 13) geändert worden ist, und
 
 2. nach den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates vom 18. Juni 2020 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088 (ABl. L 198 vom 22.6.2020, S. 13),
+
+zu beurteilen.
 
 > (+++ §§ 5, 6, 14, 14a, 25 Abs. 3: Zur Anwendung vgl. § 44 Abs. 1 Satz 1 +++)
 
@@ -251,6 +265,8 @@ Ob und inwieweit im Prüfungsbericht
 2. die Angaben unter dem Bilanzstrich und
 
 3. die Posten der Gewinn- und Verlustrechnung
+
+zu erläutern und mit den Vorjahreszahlen zu vergleichen sind, unterliegt dem pflichtgemäßen Ermessen des Abschlussprüfers unter Berücksichtigung des Grundsatzes der Wesentlichkeit.
 
 > (+++ §§ 15 bis 20: Zur Anwendung vgl. § 44 Abs. 1 Satz 3 +++)
 
@@ -318,13 +334,27 @@ Dem Prüfungsbericht ist das auszufüllende Formblatt mit Angaben zum Berichtsja
 
 8. die Einhaltung der Aufzeichnungs- und Aufbewahrungspflichten nach § 34 des Wertpapierhandelsgesetzes und nach den Artikeln 7 und 8 der Verordnung (EG) Nr. 1287/2006 der Kommission vom 10. August 2006 zur Durchführung der Richtlinie 2004/39/EG des Europäischen Parlaments und des Rates betreffend die Aufzeichnungspflichten für Wertpapierfirmen, die Meldung von Geschäften, die Markttransparenz, die Zulassung von Finanzinstrumenten zum Handel und bestimmte Begriffe im Sinne dieser Richtlinie (ABl. L 241 vom 2.9.2006, S. 1);
 
-9. die Erfüllung der Pflichten nach § 34a des Wertpapierhandelsgesetzes unter Angabe, a)inwieweit bei den verwahrenden Instituten oder externen Kapitalverwaltungsgesellschaften geprüft wurde, ob die den Kunden ausgewiesenen Gelder oder Wertpapiere mit den Salden der Treuhandkonten oder Depots übereinstimmen,b)ob bei den verwahrenden Instituten oder den externen Kapitalverwaltungsgesellschaften die Voraussetzungen des § 34a des Wertpapierhandelsgesetzes vorliegen. inwieweit bei den verwahrenden Instituten oder externen Kapitalverwaltungsgesellschaften geprüft wurde, ob die den Kunden ausgewiesenen Gelder oder Wertpapiere mit den Salden der Treuhandkonten oder Depots übereinstimmen, ob bei den verwahrenden Instituten oder den externen Kapitalverwaltungsgesellschaften die Voraussetzungen des § 34a des Wertpapierhandelsgesetzes vorliegen.
+9. die Erfüllung der Pflichten nach § 34a des Wertpapierhandelsgesetzes unter Angabe,
+
+a) inwieweit bei den verwahrenden Instituten oder externen Kapitalverwaltungsgesellschaften geprüft wurde, ob die den Kunden ausgewiesenen Gelder oder Wertpapiere mit den Salden der Treuhandkonten oder Depots übereinstimmen,
+
+b) ob bei den verwahrenden Instituten oder den externen Kapitalverwaltungsgesellschaften die Voraussetzungen des § 34a des Wertpapierhandelsgesetzes vorliegen.
+
+Bei der Darstellung im Prüfungsbericht ist auch, sofern nach der Art der erbrachten Dienstleistungen oder Nebendienstleistungen einschlägig, über die Erfüllung der jeweiligen Pflichten zu berichten, die sich aus der Wertpapierdienstleistungs-Verhaltens- und Organisationsverordnung und aus der Verordnung (EG) Nr. 1287/2006 in ihren jeweils geltenden Fassungen ergeben.
 
 (3) Soweit bei den Feststellungen nach Absatz 2 im Rahmen der letzten Prüfung keine Mängel festgestellt wurden und sich bei der laufenden Prüfung keine Änderungen der Prüfungsergebnisse ergeben haben, kann auf die Einzeldarstellung verzichtet werden. Ist in drei aufeinanderfolgenden Jahren keine Einzeldarstellung einzelner Bereiche erfolgt, kann die Bundesanstalt für die folgende Prüfung eine Einzeldarstellung dieser Bereiche verlangen, auch wenn keine Änderungen eingetreten sind.
 
 (4) Bei der Prüfung der Nebendienstleistungen nach § 20 Absatz 2 Nummer 3 und Absatz 3 Nummer 4 des Kapitalanlagegesetzbuches hat der Prüfungsbericht zudem Folgendes zu enthalten:
 
-1. Angaben, ob a)Investmentanteile für andere ordnungsgemäß verwahrt oder verwaltet wurden,b)das Verwahrungsbuch ordnungsgemäß geführt wurde,c)die Verfügungen über Kundenwertpapiere ordnungsgemäß durchgeführt wurden undd)Ermächtigungen ordnungsgemäß durchgeführt wurden, sowie Investmentanteile für andere ordnungsgemäß verwahrt oder verwaltet wurden, das Verwahrungsbuch ordnungsgemäß geführt wurde, die Verfügungen über Kundenwertpapiere ordnungsgemäß durchgeführt wurden und Ermächtigungen ordnungsgemäß durchgeführt wurden, sowie
+1. Angaben, ob
+
+a) Investmentanteile für andere ordnungsgemäß verwahrt oder verwaltet wurden,
+
+b) das Verwahrungsbuch ordnungsgemäß geführt wurde,
+
+c) die Verfügungen über Kundenwertpapiere ordnungsgemäß durchgeführt wurden und
+
+d) Ermächtigungen ordnungsgemäß durchgeführt wurden, sowie
 
 2. Angaben, ob bei verwahrten Aktien von Investmentaktiengesellschaften § 67a Absatz 3, § 67b, jeweils auch in Verbindung mit § 125 Absatz 1, 2 und 5 und § 135 des Aktiengesetzes eingehalten wurden.
 
@@ -514,9 +544,19 @@ Auf Prüfungsberichte über Immobilien-Sondervermögen und offene Spezial-AIF mi
 
 Werden im Berichtsjahr Vermögensgegenstände im Sinne des § 231 Absatz 1, des § 233 Absatz 1 und des § 234 des Kapitalanlagegesetzbuches für das Sondervermögen erworben oder für Rechnung des Sondervermögens veräußert, so sind im Prüfungsbericht
 
-1. bei einem Erwerb für das Sondervermögen darzustellen, ob bei Publikums-AIF sichergestellt wurde, dass die Verfügungsbeschränkung nach § 84 Absatz 1 Nummer 3 in Verbindung mit § 246 Absatz 1 des Kapitalanlagegesetzbuches wirksam ist und ferner aufzuführen: a)der vor Erwerb nach § 231 Absatz 2 oder § 236 des Kapitalanlagegesetzbuches ermittelte Wert,b)die vertraglich vereinbarte und die tatsächlich aus dem Sondervermögen erbrachte Gegenleistung sowiec)die Anschaffungsnebenkosten; der vor Erwerb nach § 231 Absatz 2 oder § 236 des Kapitalanlagegesetzbuches ermittelte Wert, die vertraglich vereinbarte und die tatsächlich aus dem Sondervermögen erbrachte Gegenleistung sowie die Anschaffungsnebenkosten;
+1. bei einem Erwerb für das Sondervermögen darzustellen, ob bei Publikums-AIF sichergestellt wurde, dass die Verfügungsbeschränkung nach § 84 Absatz 1 Nummer 3 in Verbindung mit § 246 Absatz 1 des Kapitalanlagegesetzbuches wirksam ist und ferner aufzuführen:
 
-2. bei einer Veräußerung für Rechnung des Sondervermögens aufzuführen: a)die in der Vermögensaufstellung der vergangenen zwei Jahre einschließlich des Berichtsjahres angesetzten Werte sowieb)die vertraglich vereinbarte und die tatsächlich dem Sondervermögen zugeflossene Gegenleistung. die in der Vermögensaufstellung der vergangenen zwei Jahre einschließlich des Berichtsjahres angesetzten Werte sowie die vertraglich vereinbarte und die tatsächlich dem Sondervermögen zugeflossene Gegenleistung.
+a) der vor Erwerb nach § 231 Absatz 2 oder § 236 des Kapitalanlagegesetzbuches ermittelte Wert,
+
+b) die vertraglich vereinbarte und die tatsächlich aus dem Sondervermögen erbrachte Gegenleistung sowie
+
+c) die Anschaffungsnebenkosten;
+
+2. bei einer Veräußerung für Rechnung des Sondervermögens aufzuführen:
+
+a) die in der Vermögensaufstellung der vergangenen zwei Jahre einschließlich des Berichtsjahres angesetzten Werte sowie
+
+b) die vertraglich vereinbarte und die tatsächlich dem Sondervermögen zugeflossene Gegenleistung.
 
 ### § 37 — Erwerb von Vermögensgegenständen im Ausland
 
@@ -547,6 +587,8 @@ Ergänzend zur Berichterstattung nach § 29 Absatz 2, ansonsten gesondert ist in
 3. die Einhaltung der in § 260 Absatz 3, gegebenenfalls in Verbindung mit Absatz 4, des Kapitalanlagegesetzbuches genannten Grenze für die Belastung von Grundstückswerten und
 
 4. die Einhaltung der in § 253 Absatz 1 und 2 des Kapitalanlagegesetzbuches enthaltenen Grenzen über die Höchst- und Mindestliquidität.
+
+Satz 1 Nummer 1 gilt nicht für offene Spezial-AIF mit einer Anlage in entsprechenden Vermögensgegenständen.
 
 ### § 41 — Vergabeverfahren
 
@@ -626,9 +668,19 @@ Im Prüfungsbericht ist zu beurteilen, ob die getroffenen organisatorischen Vork
 
 (1) Werden im Berichtsjahr Vermögensgegenstände im Sinne des § 261 Absatz 2 des Kapitalanlagegesetzbuches für das Investmentvermögen erworben oder für Rechnung des Investmentvermögens veräußert, so sind im Prüfungsbericht
 
-1. bei einem Erwerb von Investmentvermögen aufzuführen: a)der vor dem Erwerb nach § 261 Absatz 5 und 6 des Kapitalanlagegesetzbuches ermittelte Wert,b)die vertraglich vereinbarte und die tatsächlich aus dem Investmentvermögen erbrachte Gegenleistung undc)die Anschaffungsnebenkosten; der vor dem Erwerb nach § 261 Absatz 5 und 6 des Kapitalanlagegesetzbuches ermittelte Wert, die vertraglich vereinbarte und die tatsächlich aus dem Investmentvermögen erbrachte Gegenleistung und die Anschaffungsnebenkosten;
+1. bei einem Erwerb von Investmentvermögen aufzuführen:
 
-2. bei einer Veräußerung von Investmentvermögen aufzuführen: a)die bei der Veräußerung nach den §§ 271 und 272 des Kapitalanlagegesetzbuches ermittelten Werte der vergangenen zwei Jahre einschließlich des Berichtsjahres sowieb)die vertraglich vereinbarte und die tatsächlich dem Investmentvermögen zugeflossene Gegenleistung. die bei der Veräußerung nach den §§ 271 und 272 des Kapitalanlagegesetzbuches ermittelten Werte der vergangenen zwei Jahre einschließlich des Berichtsjahres sowie die vertraglich vereinbarte und die tatsächlich dem Investmentvermögen zugeflossene Gegenleistung.
+a) der vor dem Erwerb nach § 261 Absatz 5 und 6 des Kapitalanlagegesetzbuches ermittelte Wert,
+
+b) die vertraglich vereinbarte und die tatsächlich aus dem Investmentvermögen erbrachte Gegenleistung und
+
+c) die Anschaffungsnebenkosten;
+
+2. bei einer Veräußerung von Investmentvermögen aufzuführen:
+
+a) die bei der Veräußerung nach den §§ 271 und 272 des Kapitalanlagegesetzbuches ermittelten Werte der vergangenen zwei Jahre einschließlich des Berichtsjahres sowie
+
+b) die vertraglich vereinbarte und die tatsächlich dem Investmentvermögen zugeflossene Gegenleistung.
 
 (2) Im Prüfungsbericht sind die Verkehrswerte oder Kaufpreise der Sachwerte, die für das Investmentvermögen direkt oder indirekt gehalten werden, einzeln für das Berichtsjahr und für das Vorjahr anzugeben.
 
@@ -648,23 +700,46 @@ Im Prüfungsbericht ist zu beurteilen, ob die getroffenen organisatorischen Vork
 
 Diese Verordnung tritt mit Wirkung vom 22. Juli 2013 in Kraft. Gleichzeitig tritt die Investment-Prüfungsberichtsverordnung vom 15. Dezember 2008 (BGBl. I S. 2467), die durch Artikel 2 der Verordnung vom 28. Juni 2011 (BGBl. I S. 1278) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu § 20)
+### Anlage 1 — (zu § 20) Datenübersicht für externe Kapitalverwaltungsgesellschaften und intern verwaltete Investmentgesellschaften
+
+(Fundstelle: BGBl. I 2013, 2791 – 2793; bezüglich einzelner Änderungen vgl. Fußnote)
 
 Die angegebenen Beträge (kaufmännische Rundung) lauten auf Tsd. Euro (EUR); Prozentangaben sind mit einer Nachkommastelle anzugeben (kaufmännische Rundung).
 
-1. Investmentaktiengesellschaft: ja (= 0) / nein (= 1)
+|  | Position | Berichtsjahr (1) | Vorjahr (2) |
+| --- | --- | --- | --- |
+| (1) | Daten zu den organisatorischen Grundlagen 1. Investmentaktiengesellschaft: ja (= 0) / nein (= 1) 2. Investmentkommanditgesellschaft: ja (= 0) / nein (= 1) 3. Wurden Altersvorsorgeverträge abgeschlossen oder Mindestzahlungszusagen abgegeben (§ 25 Absatz 5 KAGB): ja (= 0) / nein (= 1) 4. Personalbestand gemäß § 267 Absatz 5 HGB |  |  |
+| (2) | Daten zur Vermögenslage 1. Eigenmittel gemäß § 25 KAGB 2. Kursreserven bei Schuldverschreibungen und anderen festverzinslichen Wertpapieren a) Bruttobetrag der Kursreserven b) Nettobetrag der Kursreserven (unter Berücksichtigung von Sicherungsgeschäften)¹ 3. Kursreserven bei Aktien und anderen nicht festverzinslichen Wertpapieren sowie bei Beteiligungen und Anteilen an verbundenen Unternehmen a) Bruttobetrag der Kursreserven b) Nettobetrag der Kursreserven (unter Berücksichtigung von Sicherungsgeschäften) 4. Vermiedene Abschreibungen auf Schuldverschreibungen und auf andere festverzinsliche Wertpapiere durch Übernahme in das Anlagevermögen 5. Vermiedene Abschreibungen auf Aktien und auf andere nicht festverzinsliche Wertpapiere durch Übernahme in das Anlagevermögen |  |  |
+| (3) | Daten zur Ertragslage 1. Provisionsergebnis (Erträge und Aufwendungen) a) Vergütung für die Verwaltung von Sondervermögen b) Vergütung für individuelle Vermögensverwaltung im Sinne des § 20 Absatz 2 Nummer 1 und Absatz 3 Nummer 2 KAGB c) Vereinnahmte Entgelte für Beratungsleistungen im Sinne des § 20 Absatz 2 Nummer 2 und Absatz 3 Nummer 3 KAGB in Bezug auf die aa) Portfolioverwaltung von Sondervermögen bb) durch andere erbrachte individuelle Vermögensverwaltung d) Provisionen für den Vertrieb von Investmentanteilen e) Rückvergütungen nach § 101 Absatz 2 Nummer 4 Alt. 1, ggf. in Verbindung mit § 120 Absatz 4 Satz 2, §§ 148 und 158 Satz 2 KAGB³ f) Sonstige Provisionserträge g) Für Rechnung der Gesellschaft gezahlte Vergütung für die durch andere erbrachte individuelle Vermögensverwaltung im Sinne des § 20 Absatz 2 Nummer 1 und Absatz 3 Nummer 2 KAGB h) Für Rechnung der Gesellschaft gezahlte Entgelte für Beratungsleistungen in Bezug auf die aa) Portfolioverwaltung von Sondervermögen bb) individuelle Vermögensverwaltung im Sinne des § 20 Absatz 2 Nummer 1 und Absatz 3 Nummer 2 KAGB i) Für die Vermittlung von Investmentanteilen, die von der Gesellschaft ausgegeben wurden, für Rechnung der Gesellschaft gezahlte Provisionen³ j) Sonstige Provisionsaufwendungen k) Provisionsergebnis (Saldo) 2. Zinsergebnis a) Zinserträge b) Zinsaufwendungen c) Zinsergebnis (Saldo) 3. Ergebnis aus dem sonstigen nichtzinsabhängigen Geschäft 4. Bewertungsergebnis Wertpapiere nach strengem Niederstwertprinzip 5. Allgemeiner Verwaltungsaufwand a) Personalaufwand b) Andere Verwaltungsaufwendungen 6. Sonstige und außerordentliche Erträge und Aufwendungen 7. Steuern vom Einkommen und vom Ertrag 8. Erträge aus Verlustübernahmen und baren bilanzunwirksamen Ansprüchen 9. Aufgrund einer Gewinngemeinschaft, eines Gewinnabführungs- oder eines Teilgewinnabführungsvertrages abgeführte Gewinne 10. Gewinnvortrag aus dem Vorjahr 11. Verlustvortrag aus dem Vorjahr 12. Entnahmen aus Kapital- und Gewinnrücklagen 13. Einstellungen in Kapital- und Gewinnrücklagen 14. Entnahmen aus Genussrechtskapital 15. Wiederauffüllung des Genussrechtskapitals |  |  |
+| (4) | Ergänzende Angaben 1. Abweichungen im Sinne des § 284 Absatz 2 Nummer 2 HGB a) Von Bilanzierungsmethoden ja (= 0) / nein (= 1) b) Von Bewertungsmethoden ja (= 0) / nein (= 1) 2. Buchwert der in Pension gegebenen Vermögensgegenstände bei echten Pensionsgeschäften (§ 340b Absatz 4 Satz 4 HGB) 3. Betrag der nicht mit dem Niederstwert bewerteten börsenfähigen Wertpapiere bei den folgenden Posten (§ 35 Absatz 1 Nummer 2 RechKredV) a) Schuldverschreibungen und andere festverzinsliche Wertpapiere (Aktivposten Nummer 5) b) Aktien und andere nicht festverzinsliche Wertpapiere (Aktivposten Nummer 6) 4. Nachrangige Vermögensgegenstände a) Nachrangige Forderungen an Kreditinstitute b) Nachrangige Forderungen an Kunden c) Sonstige nachrangige Vermögensgegenstände |  |  |
 
-2. Investmentkommanditgesellschaft: ja (= 0) / nein (= 1)
+_____________
 
-3. Wurden Altersvorsorgeverträge abgeschlossen oder Mindestzahlungszusagen abgegeben (§ 25 Absatz 5 KAGB): ja (= 0) / nein (= 1)
+Hier sind negative Ergebnisbeiträge aus den Sicherungsgeschäften mit den Kursreserven der gesicherten Aktiva zu verrechnen.
 
-4. Personalbestand gemäß § 267 Absatz 5 HGB
+Einschließlich einmalig erhobener Vergütungen wie Kauf-, Verkaufs- oder Bauvergütungen bei Immobilien-Sondervermögen.
 
-### Anlage 2 — (zu § 26 Absatz 1 Nummer 14)
+Einschließlich Ausgabeaufschläge.
+
+Einschließlich Erträgen aus Wertpapier-Darlehensgeschäften und Wertpapier-Pensionsgeschäften.
+
+Einschließlich laufender Erträge aus Beteiligungen, Erträgen aus Ergebnisabführungsverträgen.
+
+Hier sind alle anderen ordentlichen Ergebnisse aus dem nichtzinsabhängigen Geschäft einzuordnen, die nicht unter Nummer (3) 1 fallen.
+
+Einschließlich Aufwendungen für vertraglich vereinbarte feste Tätigkeitsvergütungen an die persönlich haftenden Gesellschafter. Aufwendungen für von fremden Arbeitgebern angemietete Arbeitskräfte sind den anderen Verwaltungsaufwendungen zuzurechnen.
+
+Hierunter fallen unter anderem Abschreibungen und Wertberichtigungen auf Sachanlagen und immaterielle Anlagewerte, ausgenommen außerordentliche Abschreibungen. Zu erfassen sind hier alle Steuern außer Steuern vom Einkommen und vom Ertrag.
+
+### Anlage 2 — (zu § 26 Absatz 1 Nummer 14) Berechnung der Portfolioumschlagsrate
+
+(Fundstelle: BGBl. I 2013, 2794)
 
 Die Portfolioumschlagsrate eines Sondervermögens, einer Investmentaktiengesellschaft mit veränderlichem Kapital oder einer offenen Investmentkommanditgesellschaft wird folgendermaßen ermittelt: Der niedrigere Betrag des Gegenwertes der Käufe und Verkäufe der Vermögensgegenstände des betreffenden Berichtszeitraums wird durch den durchschnittlichen Nettoinventarwert dividiert. Der durchschnittliche Nettoinventarwert ist das arithmetische Mittel der ermittelten Nettoinventarwerte der Vermögensgegenstände.
 
 Die Portfolioumschlagsrate ist nach folgender Formel zu berechnen und in Prozent anzugeben:
+
+Portfolioumschlagsrate = Min(X ,Y)/M
 
 Der kleinere Wert von X oder Y = Min (X,Y)
 
@@ -673,6 +748,8 @@ Wertpapierkäufe = X
 Wertpapierverkäufe = Y
 
 durchschnittlicher Nettoinventarwert = M
+
+[Abbildung: siehe amtliche Fassung]
 
 Vd Vermögen des Fonds am Tag d
 

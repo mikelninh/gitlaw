@@ -6,8 +6,7 @@
 
 ---
 
-## Art II: Übergangs- und Schlußvorschriften zum
-Zehnten Buch Sozialgesetzbuch sowie weitere Änderungen von Gesetzen
+## Art II: Übergangs- und Schlußvorschriften zum Zehnten Buch Sozialgesetzbuch sowie weitere Änderungen von Gesetzen
 
 ### (XXXX) §§ 1 bis 36 — (weggefallen)
 
@@ -22,6 +21,8 @@ Zehnten Buch Sozialgesetzbuch sowie weitere Änderungen von Gesetzen
 (weggefallen)
 
 ### § 40 — Inkrafttreten, Außerkrafttreten
+
+(1) Dieses Gesetz tritt am 1. Januar 1981 in Kraft, soweit in den Absätzen 2 bis 7 nichts anderes bestimmt ist. Mit dem Inkrafttreten treten alle entgegenstehenden oder gleichlautenden Vorschriften außer Kraft, insbesondere ...
 
 (2) Artikel I §§ 44 bis 49 ist erstmals anzuwenden, wenn nach dem 31. Dezember 1980 ein Verwaltungsakt aufgehoben wird. Dies gilt auch dann, wenn der aufzuhebende Verwaltungsakt vor dem 1. Januar 1981 erlassen worden ist. Ausgenommen sind jedoch solche Verwaltungsakte in der Sozialversicherung, die bereits bestandskräftig waren und bei denen auch nach § 1744 der Reichsversicherungsordnung in der vor dem 1. Januar 1981 geltenden Fassung eine neue Prüfung nicht vorgenommen werden konnte.
 

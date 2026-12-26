@@ -22,11 +22,11 @@
 
 (2) Ein Anrecht ist auszugleichen, sofern es
 
-1.
+1. durch Arbeit oder Vermögen geschaffen oder aufrechterhalten worden ist,
 
-2.
+2. der Absicherung im Alter oder bei Invalidität, insbesondere wegen verminderter Erwerbsfähigkeit, Berufsunfähigkeit oder Dienstunfähigkeit, dient und
 
-3.
+3. auf eine Rente gerichtet ist; ein Anrecht im Sinne des Betriebsrentengesetzes oder des Altersvorsorgeverträge-Zertifizierungsgesetzes ist unabhängig von der Leistungsform auszugleichen.
 
 (3) Eine Anwartschaft im Sinne dieses Gesetzes liegt auch vor, wenn am Ende der Ehezeit eine für das Anrecht maßgebliche Wartezeit, Mindestbeschäftigungszeit, Mindestversicherungszeit oder ähnliche zeitliche Voraussetzung noch nicht erfüllt ist.
 
@@ -68,11 +68,11 @@
 
 (1) Die Ehegatten können Vereinbarungen über den Versorgungsausgleich schließen. Sie können ihn insbesondere ganz oder teilweise
 
-1.
+1. in die Regelung der ehelichen Vermögensverhältnisse einbeziehen,
 
-2.
+2. ausschließen sowie
 
-3.
+3. Ausgleichsansprüchen nach der Scheidung gemäß den §§ 20 bis 24 vorbehalten.
 
 (2) Bestehen keine Wirksamkeits- und Durchsetzungshindernisse, ist das Familiengericht an die Vereinbarung gebunden.
 
@@ -116,11 +116,11 @@
 
 (1) Die interne Teilung muss die gleichwertige Teilhabe der Ehegatten an den in der Ehezeit erworbenen Anrechten sicherstellen. Dies ist gewährleistet, wenn im Vergleich zum Anrecht der ausgleichspflichtigen Person
 
-1.
+1. für die ausgleichsberechtigte Person ein eigenständiges und entsprechend gesichertes Anrecht übertragen wird,
 
-2.
+2. ein Anrecht in Höhe des Ausgleichswerts mit vergleichbarer Wertentwicklung entsteht und
 
-3.
+3. der gleiche Risikoschutz gewährt wird; der Versorgungsträger kann den Risikoschutz auf eine Altersversorgung beschränken, wenn er für das nicht abgesicherte Risiko einen zusätzlichen Ausgleich bei der Altersversorgung schafft.
 
 (2) Für das Anrecht der ausgleichsberechtigten Person gelten die Regelungen über das Anrecht der ausgleichspflichtigen Person entsprechend, soweit nicht besondere Regelungen für den Versorgungsausgleich bestehen.
 
@@ -140,9 +140,9 @@ Der Versorgungsträger kann die bei der internen Teilung entstehenden Kosten jew
 
 (2) Eine externe Teilung ist nur durchzuführen, wenn
 
-1.
+1. die ausgleichsberechtigte Person und der Versorgungsträger der ausgleichspflichtigen Person eine externe Teilung vereinbaren oder
 
-2.
+2. der Versorgungsträger der ausgleichspflichtigen Person eine externe Teilung verlangt und der Ausgleichswert am Ende der Ehezeit bei einem Rentenbetrag als maßgeblicher Bezugsgröße höchstens 2 Prozent, in allen anderen Fällen als Kapitalwert höchstens 240 Prozent der monatlichen Bezugsgröße nach § 18 Abs. 1 des Vierten Buches Sozialgesetzbuch beträgt; sind mehrere Anrechte im Sinne des Betriebsrentengesetzes bei einem Versorgungsträger auszugleichen, so ist die Summe der Ausgleichswerte der Anrechte maßgeblich, deren externe Teilung der Versorgungsträger verlangt.
 
 (3) § 10 Abs. 3 gilt entsprechend.
 
@@ -192,15 +192,15 @@ Ist ein Anrecht im Sinne des Betriebsrentengesetzes aus einer Direktzusage oder 
 
 (2) Ein Anrecht ist nicht ausgleichsreif,
 
-1.
+1. wenn es dem Grund oder der Höhe nach nicht hinreichend verfestigt ist, insbesondere als noch verfallbares Anrecht im Sinne des Betriebsrentengesetzes,
 
-2.
+2. soweit es auf eine abzuschmelzende Leistung gerichtet ist,
 
-3.
+3. soweit sein Ausgleich für die ausgleichsberechtigte Person unwirtschaftlich wäre,
 
-4.
+4. wenn es bei einem ausländischen, zwischenstaatlichen oder überstaatlichen Versorgungsträger besteht oder
 
-5.
+5. wenn sich bei einem Anrecht aus der betrieblichen Altersversorgung oder der privaten Altersvorsorge nach dem Ende der Ehezeit der Kapitalwert als maßgebliche Bezugsgröße und damit der Ausgleichswert verändert hat, weil die ausgleichspflichtige Person innerhalb der bisher bestehenden Leistungspflicht eine Versorgung aus dem Anrecht bezogen hat, und die ausgleichsberechtigte Person verlangt, dass das Anrecht vom Wertausgleich bei der Scheidung ausgenommen wird.
 
 (3) Hat ein Ehegatte nicht ausgleichsreife Anrechte nach Absatz 2 Nr. 4 erworben, so findet ein Wertausgleich bei der Scheidung auch in Bezug auf die sonstigen Anrechte der Ehegatten nicht statt, soweit dies für den anderen Ehegatten unbillig wäre.
 
@@ -214,11 +214,11 @@ Ist ein Anrecht im Sinne des Betriebsrentengesetzes aus einer Direktzusage oder 
 
 (2) Der Anspruch ist fällig, sobald die ausgleichsberechtigte Person
 
-1.
+1. eine eigene laufende Versorgung im Sinne des § 2 bezieht,
 
-2.
+2. die Regelaltersgrenze der gesetzlichen Rentenversicherung erreicht hat oder
 
-3.
+3. die gesundheitlichen Voraussetzungen für eine laufende Versorgung wegen Invalidität erfüllt.
 
 (3) Für die schuldrechtliche Ausgleichsrente gelten § 1585 Abs. 1 Satz 2 und 3 sowie § 1585b Abs. 2 und 3 des Bürgerlichen Gesetzbuchs entsprechend.
 
@@ -314,15 +314,15 @@ Bis zum wirksamen Abschluss eines Verfahrens über den Versorgungsausgleich ist 
 
 Die §§ 33 bis 38 gelten für Anrechte aus
 
-1.
+1. der gesetzlichen Rentenversicherung einschließlich der Höherversicherung,
 
-2.
+2. der Beamtenversorgung oder einer anderen Versorgung, die zur Versicherungsfreiheit nach § 5 Abs. 1 des Sechsten Buches Sozialgesetzbuch führt,
 
-3.
+3. einer berufsständischen oder einer anderen Versorgung, die nach § 6 Abs. 1 Nr. 1 oder Nr. 2 des Sechsten Buches Sozialgesetzbuch zu einer Befreiung von der Sozialversicherungspflicht führen kann,
 
-4.
+4. der Alterssicherung der Landwirte,
 
-5.
+5. den Versorgungssystemen der Abgeordneten und der Regierungsmitglieder im Bund und in den Ländern.
 
 > § 32: Nach Maßgabe der Entscheidungsformel mit GG (100-1) vereinbar gem. BVerfGE v. 6.5.2014 I 887 - 1 BvL 9/12, 1BvR 1145/13 -
 
@@ -394,15 +394,15 @@ Die §§ 33 bis 38 gelten für Anrechte aus
 
 (2) Die unmittelbare Bewertung ist insbesondere bei Anrechten anzuwenden, bei denen für die Höhe der laufenden Versorgung Folgendes bestimmend ist:
 
-1.
+1. die Summe der Entgeltpunkte oder vergleichbarer Rechengrößen wie Versorgungspunkten oder Leistungszahlen,
 
-2.
+2. die Höhe eines Deckungskapitals,
 
-3.
+3. die Summe der Rentenbausteine,
 
-4.
+4. die Summe der entrichteten Beiträge oder
 
-5.
+5. die Dauer der Zugehörigkeit zum Versorgungssystem.
 
 ### § 40 — Zeitratierliche Bewertung einer Anwartschaft
 
@@ -438,11 +438,13 @@ Führt weder die unmittelbare Bewertung noch die zeitratierliche Bewertung zu ei
 
 ### § 44 — Sondervorschriften für Anrechte aus einem öffentlich-rechtlichen Dienstverhältnis
 
-(1) Für Anrechte sind die Grundsätze der zeitratierlichen Bewertung anzuwenden.
+(1) Für Anrechte
 
-1.
+1. aus einem Beamtenverhältnis oder einem anderen öffentlich-rechtlichen Dienstverhältnis und
 
-2.
+2. aus einem Arbeitsverhältnis, bei dem ein Anspruch auf eine Versorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen besteht,
+
+sind die Grundsätze der zeitratierlichen Bewertung anzuwenden.
 
 (2) Stehen der ausgleichspflichtigen Person mehrere Anrechte im Sinne des Absatzes 1 zu, so ist für die Wertberechnung von den gesamten Versorgungsbezügen, die sich nach Anwendung der Ruhensvorschriften ergeben, und von der gesamten in die Ehezeit fallenden ruhegehaltfähigen Dienstzeit auszugehen.
 
@@ -494,9 +496,9 @@ Für die Bewertung eines Anrechts aus einem privaten Versicherungsvertrag sind d
 
 (2) Abweichend von Absatz 1 ist das ab dem 1. September 2009 geltende materielle Recht und Verfahrensrecht anzuwenden in Verfahren, die
 
-1.
+1. am 1. September 2009 abgetrennt oder ausgesetzt sind oder deren Ruhen angeordnet ist oder
 
-2.
+2. nach dem 1. September 2009 abgetrennt oder ausgesetzt werden oder deren Ruhen angeordnet wird.
 
 (3) Abweichend von Absatz 1 ist in Verfahren, in denen am 31. August 2010 im ersten Rechtszug noch keine Endentscheidung erlassen wurde, ab dem 1. September 2010 das ab dem 1. September 2009 geltende materielle Recht und Verfahrensrecht anzuwenden.
 
@@ -508,9 +510,9 @@ Für Verfahren nach den §§ 4 bis 10 des Gesetzes zur Regelung von Härten im V
 
 (1) Ein nach § 2 Abs. 1 Satz 2 des Versorgungsausgleichs-Überleitungsgesetzes ausgesetzter Versorgungsausgleich
 
-1.
+1. ist auf Antrag eines Ehegatten oder eines Versorgungsträgers wieder aufzunehmen, wenn aus einem im Versorgungsausgleich zu berücksichtigenden Anrecht Leistungen zu erbringen oder zu kürzen wären;
 
-2.
+2. soll von Amts wegen spätestens bis zum 1. September 2014 wieder aufgenommen werden.
 
 (2) Der Antrag nach Absatz 1 Nr. 1 ist frühestens sechs Monate vor dem Zeitpunkt zulässig, ab dem auf Grund des Versorgungsausgleichs voraussichtlich Leistungen zu erbringen oder zu kürzen wären.
 

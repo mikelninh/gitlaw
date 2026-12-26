@@ -3,6 +3,7 @@
 **Abkürzung:** BMVgBeamtVZustAnO 2021
 **Ausfertigungsdatum:** 2021-10-04
 **Stand:** Geändert durch Art. 2 AnO v. 4.10.2021 I 4626
+**Hinweis:** Ersetzt AnO 2030-14-193 v. 30.9.2013 I 3739 (BMVgBeamtVZustAnO)
 
 ---
 
@@ -10,9 +11,27 @@
 
 (1) Dem Bundesamt für das Personalmanagement der Bundeswehr werden übertragen:
 
-1. die Feststellung, welche Dienstzeiten nach den §§ 6, 6a, 8, 9, 12a, 12b und 13 Absatz 2 des Beamtenversorgungsgesetzes sowie nach § 3 der Beamtenversorgungs-Übergangsverordnung als ruhegehaltfähig berücksichtigt werden, wenn a)sich die nach § 5 des Beamtenversorgungsgesetzes der Berechnung der Versorgung zugrunde zu legenden ruhegehaltfähigen Dienstbezüge mindestens nach der Besoldungsgruppe B 6 bestimmen oderb)es sich bei den Anspruchsberechtigten um Angehörige, ehemalige Angehörige oder Hinterbliebene von Angehörigen oder ehemaligen Angehörigen des Amtes für Militärkunde oder des Bundesamtes für den Militärischen Abschirmdienst handelt, sich die nach § 5 des Beamtenversorgungsgesetzes der Berechnung der Versorgung zugrunde zu legenden ruhegehaltfähigen Dienstbezüge mindestens nach der Besoldungsgruppe B 6 bestimmen oder es sich bei den Anspruchsberechtigten um Angehörige, ehemalige Angehörige oder Hinterbliebene von Angehörigen oder ehemaligen Angehörigen des Amtes für Militärkunde oder des Bundesamtes für den Militärischen Abschirmdienst handelt,
+1. die Feststellung, welche Dienstzeiten nach den §§ 6, 6a, 8, 9, 12a, 12b und 13 Absatz 2 des Beamtenversorgungsgesetzes sowie nach § 3 der Beamtenversorgungs-Übergangsverordnung als ruhegehaltfähig berücksichtigt werden, wenn
 
-2. die folgenden Entscheidungen in Angelegenheiten der Unfallfürsorge nach Abschnitt 5 des Beamtenversorgungsgesetzes vorbehaltlich der in § 2 aufgeführten Entscheidungen: a)die Entscheidung nach § 45 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes, ob ein Unfall als Dienstunfall nach § 31 des Beamtenversorgungsgesetzes oder als Einsatzunfall nach § 31a des Beamtenversorgungsgesetzes anerkannt wird,b)die Entscheidung über die Bewilligung von Unfallfürsorgeleistungen nach den §§ 32 bis 35 des Beamtenversorgungsgesetzes,c)die Entscheidung, ob die Voraussetzungen für die Gewährung von Unfallfürsorgeleistungen nach den §§ 36 bis 39 und 41 des Beamtenversorgungsgesetzes vorliegen,d)die Anordnung einer ärztlichen Untersuchung nach § 35 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes zur Neufeststellung des Unfallausgleichs,e)die Anordnung einer ärztlichen Untersuchung nach § 38 Absatz 6 Satz 2 des Beamtenversorgungsgesetzes zur Nachprüfung des Grades der Minderung der Erwerbsfähigkeit,f)die Entscheidung, dass die Unfallfürsorge nach § 44 Absatz 2 Satz 1 des Beamtenversorgungsgesetzes versagt wird,g)die Entscheidung über den Schadensausgleich in besonderen Fällen nach § 43a des Beamtenversorgungsgesetzes nebst seiner Durchführung, die Entscheidung nach § 45 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes, ob ein Unfall als Dienstunfall nach § 31 des Beamtenversorgungsgesetzes oder als Einsatzunfall nach § 31a des Beamtenversorgungsgesetzes anerkannt wird, die Entscheidung über die Bewilligung von Unfallfürsorgeleistungen nach den §§ 32 bis 35 des Beamtenversorgungsgesetzes, die Entscheidung, ob die Voraussetzungen für die Gewährung von Unfallfürsorgeleistungen nach den §§ 36 bis 39 und 41 des Beamtenversorgungsgesetzes vorliegen, die Anordnung einer ärztlichen Untersuchung nach § 35 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes zur Neufeststellung des Unfallausgleichs, die Anordnung einer ärztlichen Untersuchung nach § 38 Absatz 6 Satz 2 des Beamtenversorgungsgesetzes zur Nachprüfung des Grades der Minderung der Erwerbsfähigkeit, die Entscheidung, dass die Unfallfürsorge nach § 44 Absatz 2 Satz 1 des Beamtenversorgungsgesetzes versagt wird, die Entscheidung über den Schadensausgleich in besonderen Fällen nach § 43a des Beamtenversorgungsgesetzes nebst seiner Durchführung,
+a) sich die nach § 5 des Beamtenversorgungsgesetzes der Berechnung der Versorgung zugrunde zu legenden ruhegehaltfähigen Dienstbezüge mindestens nach der Besoldungsgruppe B 6 bestimmen oder
+
+b) es sich bei den Anspruchsberechtigten um Angehörige, ehemalige Angehörige oder Hinterbliebene von Angehörigen oder ehemaligen Angehörigen des Amtes für Militärkunde oder des Bundesamtes für den Militärischen Abschirmdienst handelt,
+
+2. die folgenden Entscheidungen in Angelegenheiten der Unfallfürsorge nach Abschnitt 5 des Beamtenversorgungsgesetzes vorbehaltlich der in § 2 aufgeführten Entscheidungen:
+
+a) die Entscheidung nach § 45 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes, ob ein Unfall als Dienstunfall nach § 31 des Beamtenversorgungsgesetzes oder als Einsatzunfall nach § 31a des Beamtenversorgungsgesetzes anerkannt wird,
+
+b) die Entscheidung über die Bewilligung von Unfallfürsorgeleistungen nach den §§ 32 bis 35 des Beamtenversorgungsgesetzes,
+
+c) die Entscheidung, ob die Voraussetzungen für die Gewährung von Unfallfürsorgeleistungen nach den §§ 36 bis 39 und 41 des Beamtenversorgungsgesetzes vorliegen,
+
+d) die Anordnung einer ärztlichen Untersuchung nach § 35 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes zur Neufeststellung des Unfallausgleichs,
+
+e) die Anordnung einer ärztlichen Untersuchung nach § 38 Absatz 6 Satz 2 des Beamtenversorgungsgesetzes zur Nachprüfung des Grades der Minderung der Erwerbsfähigkeit,
+
+f) die Entscheidung, dass die Unfallfürsorge nach § 44 Absatz 2 Satz 1 des Beamtenversorgungsgesetzes versagt wird,
+
+g) die Entscheidung über den Schadensausgleich in besonderen Fällen nach § 43a des Beamtenversorgungsgesetzes nebst seiner Durchführung,
 
 3. die Entscheidung über die Entziehung oder Wiederzuerkennung der Versorgung nach § 62 Absatz 3 des Beamtenversorgungsgesetzes.
 

@@ -3,6 +3,7 @@
 **Abkürzung:** GBankDVDV
 **Ausfertigungsdatum:** 2017-08-30
 **Stand:** Geändert durch Art. 2 V vom 12.8.2025 I Nr. 199
+**Hinweis:** Ersetzt V 2030-8-3-1 v. 24.2.2011 I 318 (GBankDAPrV)
 
 ---
 
@@ -62,6 +63,8 @@ Der schriftliche Teil des Auswahlverfahrens besteht aus drei Abschnitten, und zw
 
 3. einem Aufsatz.
 
+Der Test nach Satz 1 Nummer 1 umfasst einen Leistungstest und einen Persönlichkeitstest.
+
 ### § 8 — Mündlicher Teil
 
 (1) Der mündliche Teil des Auswahlverfahrens besteht aus zwei Abschnitten, und zwar aus
@@ -77,6 +80,20 @@ Der schriftliche Teil des Auswahlverfahrens besteht aus drei Abschnitten, und zw
 (4) (weggefallen)
 
 ### § 9 — Bewertung der im Auswahlverfahren erbrachten Leistungen
+
+(1) Für die Einzelbewertungen der im Auswahlverfahren erbrachten Leistungen gelten folgende Noten und Notendefinitionen:
+
+|  | Note | Notendefinition |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 1 | Die Eignung liegt deutlich über den Anforderungen. Mit hoher Wahrscheinlichkeit ist eine sehr gute Bewährung in der Laufbahn zu erwarten. |
+| 2 | 1,5 | Die Eignung liegt über den Anforderungen. Mit hoher Wahrscheinlichkeit ist mindestens eine gute Bewährung in der Laufbahn zu erwarten. |
+| 3 | 2 | Die Eignung entspricht den Anforderungen in vollem Umfang. Mit hoher Wahrscheinlichkeit ist eine gute Bewährung in der Laufbahn zu erwarten. |
+| 4 | 2,5 | Die Eignung entspricht den Anforderungen überwiegend. Die Prognose für eine gute Bewährung in der Laufbahn ist noch günstig und nur mit geringen Risiken behaftet. |
+| 5 | 3 | Die Eignung entspricht den Anforderungen weitgehend. Die Prognose für eine befriedigende Bewährung in der Laufbahn ist günstig und nur mit geringen Risiken behaftet. |
+| 6 | 3,5 | Die Eignung entspricht den Anforderungen nur teilweise. Es liegen mehrere die Eignung einschränkende Abweichungen von den Anforderungen vor. Eine befriedigende Bewährung in der Laufbahn ist mit Einschränkungen noch zu erwarten, jedoch mit gewissen Risiken verbunden. |
+| 7 | 4 | Die Eignung entspricht den Anforderungen nur wenig. Es liegen viele die Eignung einschränkende Abweichungen von den Anforderungen vor. Eine ausreichende Bewährung in der Laufbahn ist mit deutlichen Einschränkungen noch zu erwarten, jedoch mit hohen Risiken verbunden. |
+| 8 | 5 | Die Eignung entspricht nicht den Anforderungen. Die Abweichungen liegen so deutlich unter den Anforderungen, dass die Wahrscheinlichkeit einer Bewährung in der Laufbahn sehr gering ist. |
 
 (2) Jeder Abschnitt des schriftlichen Teils wird gesondert bewertet. Die Tests nach § 7 Satz 1 Nummer 1 und 3 dürfen mit Unterstützung durch Informationstechnik ausgewertet werden.
 
@@ -101,6 +118,8 @@ Eine Bewerberin oder ein Bewerber wird von der weiteren Teilnahme am Auswahlverf
 2. der Test zur Erfassung der kognitiven Leistungsfähigkeit und zur Erfassung von Persönlichkeitsmerkmalen mit 25 Prozent und
 
 3. die Bewertung des mündlichen Teils mit 60 Prozent.
+
+Das Bestehen des Sprachtests nach § 7 Satz 1 Nummer 2 ist Voraussetzung für den Nachweis der erforderlichen Sprachkenntnisse; das Ergebnis des Sprachtests fließt nicht in die Ermittlung des Gesamtergebnisses ein.
 
 (2) Anhand des Gesamtergebnisses wird für die Bewerberinnen und Bewerber, die alle Abschnitte des Auswahlverfahrens absolviert haben, eine Rangfolge gebildet.
 
@@ -131,6 +150,8 @@ Eine Bewerberin oder ein Bewerber wird von der weiteren Teilnahme am Auswahlverf
 8. Bachelorthesis,
 
 9. Praxisstudium 4.
+
+Höchstens ein Monat des Praxisstudiums 1 kann dem Grundstudium zeitlich vorgelagert werden.
 
 (3) Mit dem erfolgreichen Abschluss des Studiums erwerben die Studierenden 180 Leistungspunkte nach dem Europäischen System zur Übertragung und Akkumulierung von Studienleistungen.
 
@@ -179,6 +200,8 @@ Die Fachstudien liegen in der Verantwortung der Hochschule und werden von haupt-
 2. einer hauptamtlichen Lehrkraft und
 
 3. einer oder einem Ausbildungsverantwortlichen.
+
+Für die drei weiteren Mitglieder des Prüfungsamts sind Vertreterinnen oder Vertreter zu bestellen. Die drei weiteren Mitglieder des Prüfungsamts sowie deren Vertretungen werden durch die Hochschule auf vier Jahre bestellt. Wiederbestellung ist zulässig. Die Mitgliedschaft erlischt beim Ausscheiden aus dem Hauptamt.
 
 (3) Das Prüfungsamt erlässt zur näheren Umsetzung der Vorgaben nach den §§ 15 bis 29 eine Prüfungsausgestaltungsordnung. In der Prüfungsausgestaltungsordnung sind insbesondere Festlegungen zu treffen:
 
@@ -242,6 +265,8 @@ Die Fachstudien liegen in der Verantwortung der Hochschule und werden von haupt-
 
 (8) Die Modulprüfungen sollen spätestens eine Woche vor dem Termin der Verteidigung der Bachelorthesis abgeschlossen sein.
 
+> (+++ § 18 Abs. 6: Zur Anwendung vgl. § 20 Abs. 5 +++) §§ 17 u. 18: IdF d. Art. 2 Nr. 9 V v. 12.8.2025 I Nr. 199 mWv 1.10.2025
+
 ### § 19 — Bachelorthesis
 
 (1) Zur Bachelorthesis ist zugelassen, wer die im Studienplan vorgeschriebene Zahl an Modulprüfungen der Studienabschnitte nach § 12 Absatz 2 Satz 1 Nummer 1 bis 7 bestanden hat.
@@ -274,11 +299,45 @@ Die Fachstudien liegen in der Verantwortung der Hochschule und werden von haupt-
 
 ### § 22 — Bewertung der Prüfungen
 
+(1) Die Modulprüfungen, die Bachelorthesis und die Verteidigung der Bachelorthesis werden mit Rangpunkten und Noten bewertet. Die Rangpunkte und Noten werden dem prozentualen Anteil der erreichten Punktzahl an der erreichbaren Punktzahl wie folgt zugeordnet:
+
+|  | Prozentualer Anteil der erreichten Punkt- zahl an der erreich- baren Punktzahl | Rangpunkte/Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Bei der Bewertung sind neben dem fachlichen Inhalt auch die Gliederung, die Klarheit der Darstellung und das Ausdrucksvermögen zu berücksichtigen.
 
 (3) Die Ermittlung der Rangpunktzahl der Bachelorthesis regelt die Prüfungsausgestaltungsordnung. Die Rangpunktzahl der Verteidigung der Bachelorthesis wird ermittelt, indem das arithmetische Mittel der Einzelbewertungen der Mitglieder der Prüfungskommission gebildet wird.
 
 (4) Bei der Ermittlung von Rangpunktzahlen erfolgt eine kaufmännische Rundung auf die zweite Nachkommastelle.
+
+(5) Den Rangpunktzahlen entsprechen folgende Noten:
+
+|  | Rangpunktzahl | Note |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 15,00 bis 13,50 | sehr gut |
+| 2 | 13,49 bis 10,50 | gut |
+| 3 | 10,49 bis 7,50 | befriedigend |
+| 4 | 7,49 bis 5,00 | ausreichend |
+| 5 | 4,99 bis 1,50 | mangelhaft |
+| 6 | 1,49 bis 0,00 | ungenügend |
 
 (6) Die jeweilige Prüfung ist bestanden, wenn sie mit einer Rangpunktzahl von mindestens 5,00 oder mit mindestens fünf Rangpunkten bewertet worden ist. Modulprüfungen, die sich aus mehreren Prüfungsteilen zusammensetzen, gelten als bestanden, wenn der Anteil der erreichten Punktzahl an der erreichbaren Punktzahl nach Absatz 1 für alle Prüfungsteile zusammen mindestens 50 Prozent beträgt. In diesen Fällen setzt das Prüfungsamt die erreichten Rangpunkte der Modulprüfung nach Absatz 1 fest. Das Nähere regelt die Prüfungsausgestaltungsordnung.
 
@@ -399,6 +458,8 @@ Die Fachstudien liegen in der Verantwortung der Hochschule und werden von haupt-
 5. das zu Grunde liegende Bewertungssystem.
 
 (8) Für die Anrechnung nach Absatz 2 sind dem Antrag geeignete Nachweise insbesondere über Art, Dauer, Ort und Umfang der erbrachten Leistungen, ein tabellarischer Lebenslauf sowie Nachweise über zu diesem Zeitpunkt vorliegende schulische Ausbildungen und berufliche Fort- und Weiterbildungsmaßnahmen beizufügen.
+
+(9) Erfolgen Anerkennungen nach Absatz 1 oder 2 durch das Prüfungsamt, sind die Bewertungen, soweit die Bewertungssysteme vergleichbar sind, zu übernehmen und nach Maßgabe des § 26 in die Berechnung der Rangpunktzahl der Laufbahnprüfung einzubeziehen. Sind die Bewertungssysteme nicht vergleichbar, wird die anerkannte Prüfungsleistung im relativen Verhältnis der Notenskalen den Rangpunktzahlen nach § 22 zugeordnet. Bei erforderlichen Umrechnungen erfolgt die Notenumrechnung nach der an das Rangpunktesystem nach § 22 Absatz 1 angepassten Modifizierten Bayerischen Formel X = 1 + 3 1/3 · [(15 – Nü) / (15 - 5)], wobei X die umzurechnende Note und Nü die zu ermittelnde Rangpunktzahl ist. Die ermittelte Rangpunktzahl wird kaufmännisch auf zwei Nachkommastellen gerundet.
 
 (10) Liegt für eine anerkannte oder angerechnete Prüfungsleistung keine Bewertung auf der Basis einer Notenskala vor, so wird die anerkannte oder angerechnete Prüfungsleistung im Diploma Supplement mit dem Vermerk „bestanden“ versehen.
 

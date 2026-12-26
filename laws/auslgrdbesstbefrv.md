@@ -1,6 +1,4 @@
-# Verordnung über die Gewährung von Steuerbefreiungen für Grundbesitz
-ausländischer Staaten, der für Wohnzwecke des Personals diplomatischer
-Missionen und konsularischer Vertretungen benutzt wird
+# Verordnung über die Gewährung von Steuerbefreiungen für Grundbesitz ausländischer Staaten, der für Wohnzwecke des Personals diplomatischer Missionen und konsularischer Vertretungen benutzt wird
 
 **Abkürzung:** AuslGrdBesStBefrV
 **Ausfertigungsdatum:** 1981-11-11

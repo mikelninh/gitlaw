@@ -17,6 +17,8 @@ Folgenden in Berlin am 9. Februar 2007 unterzeichneten zwischenstaatlichen Über
 
 2. der Vereinbarung zur Durchführung des Ergänzungsabkommens vom 9. Februar 2007 zwischen der Bundesrepublik Deutschland und Australien über die Soziale Sicherheit von vorübergehend im Hoheitsgebiet des anderen Staates beschäftigten Personen.
 
+Das Ergänzungsabkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
+
 ### Art 2
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vereinbarungen zur Durchführung des Ergänzungsabkommens sowie Änderungen der Durchführungsvereinbarung vom 9. Februar 2007 in Kraft zu setzen oder in Ermangelung solcher Vereinbarungen das Nähere zu regeln. Dabei können zur Anwendung und Durchführung des Ergänzungsabkommens insbesondere über folgende Gegenstände Regelungen getroffen werden:

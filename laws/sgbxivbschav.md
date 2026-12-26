@@ -15,29 +15,57 @@ Auf Grund des § 91 des Vierzehnten Buches Sozialgesetzbuch – Soziale Entschä
 
 (1) Im Sinne dieser Verordnung ist
 
-1. „Beschäftigung“: jede nicht selbständige Arbeit, insbesondere auf der Grundlage eines Arbeitsvertrages oder eines öffentlich-rechtlichen Dienstverhältnisses;
+1. „Beschäftigung“:
 
-2. „selbständige Tätigkeit“: jede Tätigkeit, die keine Beschäftigung im Sinne der Nummer 1 darstellt;
+jede nicht selbständige Arbeit, insbesondere auf der Grundlage eines Arbeitsvertrages oder eines öffentlich-rechtlichen Dienstverhältnisses;
 
-3. „Erwerbstätigkeit“: jede Beschäftigung und jede selbständige Tätigkeit.
+2. „selbständige Tätigkeit“:
+
+jede Tätigkeit, die keine Beschäftigung im Sinne der Nummer 1 darstellt;
+
+3. „Erwerbstätigkeit“:
+
+jede Beschäftigung und jede selbständige Tätigkeit.
 
 (2) Im Sinne dieser Verordnung sind
 
-1. „Einnahmen“: alle Zuflüsse in Form von Geld, Sachleistungen oder Gütern mit Geldeswert;
+1. „Einnahmen“:
 
-2. „Entgelte“: alle Einnahmen aus früherer oder gegenwärtiger Beschäftigung;
+alle Zuflüsse in Form von Geld, Sachleistungen oder Gütern mit Geldeswert;
 
-3. „Einkünfte“: alle Einnahmen aus selbständiger Tätigkeit, die sich zusammensetzen aus a)dem ermittelten Gewinn aus früherer selbständiger Tätigkeit undb)dem Wert der eigenen Arbeitsleistung aus einer gegenwärtigen selbständigen Tätigkeit; dem ermittelten Gewinn aus früherer selbständiger Tätigkeit und dem Wert der eigenen Arbeitsleistung aus einer gegenwärtigen selbständigen Tätigkeit;
+2. „Entgelte“:
 
-4. „Wert der eigenen Arbeitsleistung“: der Betrag in Höhe des Grundgehalts der Stufe 8 der Besoldungsgruppe der Bundesbesoldungsordnung A, der Beamten und Beamtinnen des Bundes in vergleichbarer Stellung zugeordnet werden würde;
+alle Einnahmen aus früherer oder gegenwärtiger Beschäftigung;
 
-5. „Einkommen“: alle Entgelte und Einkünfte nach den Nummern 2 und 3;
+3. „Einkünfte“:
 
-6. „Einnahmen in Geldeswert“: Sachbezüge, insbesondere die Kosten einer gewährten Unterkunft, Kost, Waren oder Dienstleistungen; bei der Festsetzung des Wertes der Sachbezüge sind die §§ 2 und 3 der Sozialversicherungsentgeltverordnung entsprechend anzuwenden, wobei die zum 1. Januar geltenden Werte jeweils vom 1. Juli des laufenden Kalenderjahres bis zum 30. Juni des folgenden Kalenderjahres zu berücksichtigen sind;
+alle Einnahmen aus selbständiger Tätigkeit, die sich zusammensetzen aus
 
-7. „erheblich“: Abweichungen um einen Prozentsatz von in der Regel mindestens 20;
+a) dem ermittelten Gewinn aus früherer selbständiger Tätigkeit und
 
-8. „Mehraufwendungen“: a)die zusätzlichen Kosten, die für das Führen eines Haushalts oder für Tätigkeiten im Haushalt tatsächlich entstehen, wenn diese Aufgaben vor der Schädigung durch die Geschädigten ausgeführt worden sind undb)der tatsächlich geleistete zeitliche Mehreinsatz von einer in § 89 Absatz 9 des Vierzehnten Buches Sozialgesetzbuch genannten Person für Tätigkeiten im Haushalt, wenn diese Aufgaben vor der Schädigung durch die Geschädigten selbst ausgeführt worden sind und bei der verrichtenden Person zu einer Einkommensminderung führt. die zusätzlichen Kosten, die für das Führen eines Haushalts oder für Tätigkeiten im Haushalt tatsächlich entstehen, wenn diese Aufgaben vor der Schädigung durch die Geschädigten ausgeführt worden sind und der tatsächlich geleistete zeitliche Mehreinsatz von einer in § 89 Absatz 9 des Vierzehnten Buches Sozialgesetzbuch genannten Person für Tätigkeiten im Haushalt, wenn diese Aufgaben vor der Schädigung durch die Geschädigten selbst ausgeführt worden sind und bei der verrichtenden Person zu einer Einkommensminderung führt.
+b) dem Wert der eigenen Arbeitsleistung aus einer gegenwärtigen selbständigen Tätigkeit;
+
+4. „Wert der eigenen Arbeitsleistung“:
+
+der Betrag in Höhe des Grundgehalts der Stufe 8 der Besoldungsgruppe der Bundesbesoldungsordnung A, der Beamten und Beamtinnen des Bundes in vergleichbarer Stellung zugeordnet werden würde;
+
+5. „Einkommen“:
+
+alle Entgelte und Einkünfte nach den Nummern 2 und 3;
+
+6. „Einnahmen in Geldeswert“:
+
+Sachbezüge, insbesondere die Kosten einer gewährten Unterkunft, Kost, Waren oder Dienstleistungen; bei der Festsetzung des Wertes der Sachbezüge sind die §§ 2 und 3 der Sozialversicherungsentgeltverordnung entsprechend anzuwenden, wobei die zum 1. Januar geltenden Werte jeweils vom 1. Juli des laufenden Kalenderjahres bis zum 30. Juni des folgenden Kalenderjahres zu berücksichtigen sind;
+
+7. „erheblich“:
+
+Abweichungen um einen Prozentsatz von in der Regel mindestens 20;
+
+8. „Mehraufwendungen“:
+
+a) die zusätzlichen Kosten, die für das Führen eines Haushalts oder für Tätigkeiten im Haushalt tatsächlich entstehen, wenn diese Aufgaben vor der Schädigung durch die Geschädigten ausgeführt worden sind und
+
+b) der tatsächlich geleistete zeitliche Mehreinsatz von einer in § 89 Absatz 9 des Vierzehnten Buches Sozialgesetzbuch genannten Person für Tätigkeiten im Haushalt, wenn diese Aufgaben vor der Schädigung durch die Geschädigten selbst ausgeführt worden sind und bei der verrichtenden Person zu einer Einkommensminderung führt.
 
 ### § 2 — Grundlagen für die Ermittlung des Durchschnittseinkommens nach § 89 Absatz 3 des Vierzehnten Buches Sozialgesetzbuch
 
@@ -139,7 +167,13 @@ Auf Grund des § 91 des Vierzehnten Buches Sozialgesetzbuch – Soziale Entschä
 
 1. Ruhegelder, Geldleistungen aus der Unfallfürsorge sowie andere Bezüge und geldwerte Vorteile aus früheren Erwerbstätigkeiten,
 
-2. Altersrente und Rente wegen Erwerbsminderung aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte sowie Landabgaberente; dabei bleiben unberücksichtigt: a)die Rentenanteile, die auf Kindererziehungszeiten beruhen,b)die Rentenanteile, die auf freiwilligen Beiträgen beruhen, die Geschädigte nicht – auch nicht mittelbar – aus Einkommen aus einer Erwerbstätigkeit entrichtet haben,c)die Rente wegen teilweiser Erwerbsminderung, soweit sie wegen des Bezugs von Krankengeld, Versorgungskrankengeld oder Krankengeld der Sozialen Entschädigung auf einen Sozialleistungsträger übergegangen ist, die Rentenanteile, die auf Kindererziehungszeiten beruhen, die Rentenanteile, die auf freiwilligen Beiträgen beruhen, die Geschädigte nicht – auch nicht mittelbar – aus Einkommen aus einer Erwerbstätigkeit entrichtet haben, die Rente wegen teilweiser Erwerbsminderung, soweit sie wegen des Bezugs von Krankengeld, Versorgungskrankengeld oder Krankengeld der Sozialen Entschädigung auf einen Sozialleistungsträger übergegangen ist,
+2. Altersrente und Rente wegen Erwerbsminderung aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte sowie Landabgaberente; dabei bleiben unberücksichtigt:
+
+a) die Rentenanteile, die auf Kindererziehungszeiten beruhen,
+
+b) die Rentenanteile, die auf freiwilligen Beiträgen beruhen, die Geschädigte nicht – auch nicht mittelbar – aus Einkommen aus einer Erwerbstätigkeit entrichtet haben,
+
+c) die Rente wegen teilweiser Erwerbsminderung, soweit sie wegen des Bezugs von Krankengeld, Versorgungskrankengeld oder Krankengeld der Sozialen Entschädigung auf einen Sozialleistungsträger übergegangen ist,
 
 3. laufende, auf Beiträgen beruhende Leistungen aus einer berufsständischen Versorgungseinrichtung,
 
@@ -183,15 +217,29 @@ Zum Einkommen im Sinne des § 7 gehören nicht:
 
 3. Leistungen der Träger der gesetzlichen Rentenversicherungen nach § 258 des Fünften Buches Sozialgesetzbuch und den Vorschriften des Sechsten Buches Sozialgesetzbuch über den Zuschuss zur Krankenversicherung und zur Pflegeversicherung, Zuschüsse nach § 4 Absatz 3, § 59 Absatz 3 und § 60 Absatz 1 des Zweiten Gesetzes über die Krankenversicherung der Landwirte sowie Zuschüsse des Arbeitgebers oder der Bundesagentur für Arbeit zum Krankenversicherungsbeitrag nach § 257 des Fünften Buches Sozialgesetzbuch oder § 174 des Dritten Buches Sozialgesetzbuch und Beitragszuschüsse nach § 61 des Elften Buches Sozialgesetzbuch,
 
-4. als solche ausgewiesene Weihnachts- und Neujahrsgratifikationen bis zu a)einem Zwölftel der jährlichen Einnahmen, mit denen diese Leistungen im Zusammenhang stehen, oderb)dem Betrag, der den Einnahmen für den Monat entspricht, der bei der Berechnung der Leistung zugrunde gelegt wird, einem Zwölftel der jährlichen Einnahmen, mit denen diese Leistungen im Zusammenhang stehen, oder dem Betrag, der den Einnahmen für den Monat entspricht, der bei der Berechnung der Leistung zugrunde gelegt wird,
+4. als solche ausgewiesene Weihnachts- und Neujahrsgratifikationen bis zu
 
-5. zusätzlich zum Entgelt gezahltes Urlaubsgeld bis zu a)einem Zwölftel der jährlichen Einnahmen, mit denen diese Leistungen im Zusammenhang stehen, oderb)dem Betrag, der den Einnahmen für den Monat entspricht, der bei der Berechnung der Leistung zugrunde gelegt wird, einem Zwölftel der jährlichen Einnahmen, mit denen diese Leistungen im Zusammenhang stehen, oder dem Betrag, der den Einnahmen für den Monat entspricht, der bei der Berechnung der Leistung zugrunde gelegt wird,
+a) einem Zwölftel der jährlichen Einnahmen, mit denen diese Leistungen im Zusammenhang stehen, oder
+
+b) dem Betrag, der den Einnahmen für den Monat entspricht, der bei der Berechnung der Leistung zugrunde gelegt wird,
+
+5. zusätzlich zum Entgelt gezahltes Urlaubsgeld bis zu
+
+a) einem Zwölftel der jährlichen Einnahmen, mit denen diese Leistungen im Zusammenhang stehen, oder
+
+b) dem Betrag, der den Einnahmen für den Monat entspricht, der bei der Berechnung der Leistung zugrunde gelegt wird,
 
 6. vom Arbeitgeber veranlasste Vergünstigungen und Sachzuwendungen, soweit sie lohnsteuerfrei sind,
 
 7. Stipendien zur Förderung von Schülerinnen und Schülern an höheren Schulen und von Studierenden an wissenschaftlichen Hochschulen, sonstigen Hochschulen und höheren Fachschulen,
 
-8. vereinzelt vorkommende Leistungen, die von Arbeitgebern oder Dienstherren gewährt werden a)aus besonderem Anlass, wie beispielsweise Heirats- und Geburtsbeihilfen, Jubiläumsgeschenke oderb)aufgrund einer wirtschaftlichen, energetischen oder pandemischen Notlage. aus besonderem Anlass, wie beispielsweise Heirats- und Geburtsbeihilfen, Jubiläumsgeschenke oder aufgrund einer wirtschaftlichen, energetischen oder pandemischen Notlage.
+8. vereinzelt vorkommende Leistungen, die von Arbeitgebern oder Dienstherren gewährt werden
+
+a) aus besonderem Anlass, wie beispielsweise Heirats- und Geburtsbeihilfen, Jubiläumsgeschenke oder
+
+b) aufgrund einer wirtschaftlichen, energetischen oder pandemischen Notlage.
+
+Von Nummer 8 ausgenommen sind die daraus erzielten regelmäßig wiederkehrenden Einnahmen, wie beispielsweise Zinsen oder Dividenden aus Aktien.
 
 ## Abschnitt 4: Schlussbestimmung
 

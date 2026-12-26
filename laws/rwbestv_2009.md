@@ -15,6 +15,8 @@ Auf Grund
 
 – des § 26 in Verbindung mit § 23 Absatz 4 und des § 105 in Verbindung mit § 102 Absatz 4 des Gesetzes über die Alterssicherung der Landwirte vom 29. Juli 1994 (BGBl. I S. 1890, 1891)
 
+verordnet die Bundesregierung:
+
 ### § 1 — Festsetzung des aktuellen Rentenwerts und des aktuellen Rentenwerts (Ost)
 
 (1) Der aktuelle Rentenwert beträgt ab dem 1. Juli 2009 27,20 Euro.

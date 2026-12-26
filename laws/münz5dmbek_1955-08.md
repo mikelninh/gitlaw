@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Markgraf Ludwig Wilhelm von Baden)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Markgraf Ludwig Wilhelm von Baden)
 
 **Abkürzung:** Münz5DMBek 1955-08
 **Ausfertigungsdatum:** 1955-08-08
@@ -26,4 +25,10 @@ Deutschen Mark (Gedenkmünze Markgraf Ludwig Wilhelm von Baden)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1955, 687

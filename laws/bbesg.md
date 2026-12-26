@@ -2,7 +2,8 @@
 
 **Abkürzung:** BBesG
 **Ausfertigungsdatum:** 1975-05-23
-**Stand:** Neugefasst durch Bek. v. 19.6.2009 I 1434;
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 18 G v. 22.10.2026 I Nr. 318
+**Hinweis:** Neugefasst durch Bek. v. 19.6.2009 I 1434;
 
 ---
 
@@ -85,6 +86,8 @@ Hat der Beamte, Richter oder Soldat mit Genehmigung der obersten Dienstbehörde 
 2. Vergütungen und
 
 3. Stellen- und Erschwerniszulagen, deren Voraussetzung die tatsächliche Verwendung in dem zulagefähigen Bereich oder die Ausübung der zulageberechtigenden Tätigkeit ist.
+
+Bei der Ermittlung der Mieteigenbelastung nach § 54 Absatz 1 sind die Dienstbezüge maßgeblich, die entsprechend der tatsächlich geleisteten Arbeitszeit zustünden. § 2a der Altersteilzeitzuschlagsverordnung in der Fassung der Bekanntmachung vom 23. August 2001 (BGBl. I S. 2239) gilt entsprechend.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung bei Altersteilzeit nach § 93 des Bundesbeamtengesetzes sowie nach entsprechenden Bestimmungen für Richter die Gewährung eines nichtruhegehaltfähigen Zuschlags zur Besoldung zu regeln. Zuschlag und Besoldung dürfen zusammen 83 Prozent der Nettobesoldung nicht überschreiten, die nach der bisherigen Arbeitszeit, die für die Bemessung der ermäßigten Arbeitszeit während der Altersteilzeit zugrunde gelegt worden ist, zustehen würde; § 6a ist zu berücksichtigen. Abweichend von Satz 2 dürfen Zuschlag und Besoldung im Geschäftsbereich des Bundesministeriums der Verteidigung zusammen 88 Prozent betragen, wenn Dienstposten infolge von Strukturmaßnahmen auf Grund der Neuausrichtung der Bundeswehr wegfallen. Für den Fall der vorzeitigen Beendigung der Altersteilzeit ist ein Ausgleich zu regeln. Absatz 1a Satz 1 und 2 gilt entsprechend.
 
@@ -210,7 +213,13 @@ Erhält ein Beamter, Richter oder Soldat Sachbezüge, so werden diese unter Ber�
 
 1. der Ober- und Untergrenzen der Grundgehaltsspannen um 200 Euro und sodann um 5,3 Prozent und
 
-2. der Monatsbeträge der Zonenstufen a)nach § 53 Absatz 2 Satz 1 um 160 Euro und sodann um 4,24 Prozent undb)nach § 53 Absatz 2 Satz 3 um 9,04 Prozent nach § 53 Absatz 2 Satz 1 um 160 Euro und sodann um 4,24 Prozent und nach § 53 Absatz 2 Satz 3 um 9,04 Prozent
+2. der Monatsbeträge der Zonenstufen
+
+a) nach § 53 Absatz 2 Satz 1 um 160 Euro und sodann um 4,24 Prozent und
+
+b) nach § 53 Absatz 2 Satz 3 um 9,04 Prozent
+
+die Monatsbeträge der Anlage VI.
 
 (4) Zur Abmilderung der Folgen der gestiegenen Verbraucherpreise wird Beamten, Richtern und Soldaten für den Kalendermonat Juni 2023 eine einmalige Sonderzahlung in Höhe von 1 240 Euro gewährt, wenn
 
@@ -255,6 +264,8 @@ Erhält ein Beamter, Richter oder Soldat Sachbezüge, so werden diese unter Ber�
 2. den Ort, in dem der Beamte, Richter oder Soldat mit Zustimmung der vorgesetzten Dienststelle wohnt,
 
 3. einen Ort im Inland, wenn der Beamte oder Soldat im Ausland an der deutschen Grenze beschäftigt ist.
+
+Sie kann diese Befugnis auf nachgeordnete Stellen übertragen.
 
 ### § 16 — Amt, Dienstgrad
 
@@ -322,7 +333,13 @@ Die Ämter der Beamten und Soldaten und die Zuordnung der Ämter entsprechend ih
 
 1. in Laufbahnen des einfachen Dienstes der Besoldungsgruppe A 3 oder A 4,
 
-2. in Laufbahnen a)des mittleren nichttechnischen Dienstes der Besoldungsgruppe A 6,b)des mittleren technischen Dienstes der Besoldungsgruppe A 6 oder A 7,c)des mittleren nichttechnischen Dienstes bei der Zollverwaltung der Besoldungsgruppe A 7, des mittleren nichttechnischen Dienstes der Besoldungsgruppe A 6, des mittleren technischen Dienstes der Besoldungsgruppe A 6 oder A 7, des mittleren nichttechnischen Dienstes bei der Zollverwaltung der Besoldungsgruppe A 7,
+2. in Laufbahnen
+
+a) des mittleren nichttechnischen Dienstes der Besoldungsgruppe A 6,
+
+b) des mittleren technischen Dienstes der Besoldungsgruppe A 6 oder A 7,
+
+c) des mittleren nichttechnischen Dienstes bei der Zollverwaltung der Besoldungsgruppe A 7,
 
 3. in Laufbahnen des gehobenen Dienstes der Besoldungsgruppe A 9,
 
@@ -337,6 +354,8 @@ Die Ämter der Beamten und Soldaten und die Zuordnung der Ämter entsprechend ih
 1. die Ausbildung mit einer gegenüber dem nichttechnischen oder technischen Verwaltungsdienst besonders gestalteten Prüfung abgeschlossen wird oder die Ablegung einer zusätzlichen Prüfung vorgeschrieben ist und
 
 2. im Eingangsamt Anforderungen gestellt werden, die bei sachgerechter Bewertung zwingend die Zuweisung des Eingangsamtes zu einer anderen Besoldungsgruppe als nach § 23 erfordern,
+
+kann der höheren Besoldungsgruppe zugewiesen werden, in die gleichwertige Ämter eingereiht sind. Die Festlegung als Eingangsamt ist in den Bundesbesoldungsordnungen zu kennzeichnen.
 
 (2) Das Eingangsamt in Laufbahnen des einfachen Dienstes kann, wenn die Voraussetzung des Absatzes 1 Satz 1 Nummer 2 erfüllt ist, der höheren Besoldungsgruppe zugewiesen werden, in die gleichwertige Ämter eingereiht sind.
 
@@ -382,6 +401,12 @@ Die Ämter der Beamten und Soldaten und die Zuordnung der Ämter entsprechend ih
 
 4. Verfolgungszeiten nach dem Beruflichen Rehabilitierungsgesetz, soweit eine Erwerbstätigkeit, die einem Dienst bei einem öffentlich-rechtlichen Dienstherrn (§ 29) entspricht, nicht ausgeübt werden konnte.
 
+Mit Zustimmung des Bundesministeriums des Innern, für Bau und Heimat kann hiervon abgewichen werden, wenn für die Zulassung zu einer Laufbahn besondere Voraussetzungen gelten. Zeiten nach Satz 1 werden durch Unterbrechungszeiten nach Absatz 5 Nummer 2 bis 5 nicht vermindert. Erfahrungszeiten nach Satz 1 stehen gleich:
+
+1. Zeiten einer Kinderbetreuung von bis zu drei Jahren für jedes Kind (Kinderbetreuungszeiten),
+
+2. Zeiten der tatsächlichen Pflege von Eltern, Schwiegereltern, Ehegatten, Geschwistern oder Kindern, die nach ärztlichem Gutachten pflegebedürftig sind, von bis zu drei Jahren für jeden dieser Angehörigen (Pflegezeiten).
+
 (2) Beamten können weitere hauptberufliche Zeiten, die nicht Voraussetzung für den Erwerb der Laufbahnbefähigung sind, ganz oder teilweise anerkannt werden, soweit diese für die Verwendung förderlich sind. Wird für die Einstellung ein mit einem Master abgeschlossenes Hochschulstudium oder ein gleichwertiger Abschluss vorausgesetzt, sind Beamten dafür zwei Jahre als Erfahrungszeit anzuerkennen. Zusätzliche Qualifikationen, die nicht im Rahmen von hauptberuflichen Zeiten erworben wurden, können Beamten in besonderen Einzelfällen, insbesondere zur Deckung des Personalbedarfs, mit bis zu drei Jahren als Erfahrungszeit im Sinne des § 27 Absatz 3 anerkannt werden. Die Entscheidungen nach den Sätzen 1 und 3 trifft die oberste Dienstbehörde oder die von ihr bestimmte Stelle. Absatz 1 Satz 2 und 3 gilt entsprechend.
 
 (3) Werden Soldaten auf Grund ihrer beruflichen Qualifikation mit einem höheren Dienstgrad eingestellt, können entsprechend den jeweiligen Einstellungsvoraussetzungen als Erfahrungszeiten anerkannt werden:
@@ -389,6 +414,8 @@ Die Ämter der Beamten und Soldaten und die Zuordnung der Ämter entsprechend ih
 1. in der Laufbahngruppe der Unteroffiziere für die Einstellung mit einem Dienstgrad einer Besoldungsgruppe bis A 7 höchstens vier Jahre und
 
 2. in der Laufbahngruppe der Offiziere für die Einstellung mit einem Dienstgrad einer Besoldungsgruppe bis A 13 höchstens sechs Jahre.
+
+Im Übrigen können hauptberufliche Zeiten ganz oder teilweise als Erfahrungszeiten anerkannt werden, soweit diese für die Verwendung förderlich sind. Absatz 2 Satz 3 gilt entsprechend.
 
 (4) Derselbe Zeitraum kann nur einmal anerkannt werden. Die Zeiten nach den Absätzen 1 bis 3 sind zu addieren und danach auf volle Monate aufzurunden.
 
@@ -412,7 +439,11 @@ Die Ämter der Beamten und Soldaten und die Zuordnung der Ämter entsprechend ih
 
 (2) Der Tätigkeit im Dienst eines öffentlich-rechtlichen Dienstherrn stehen gleich:
 
-1. die gleichartige Tätigkeit a)im öffentlichen Dienst eines Organs, einer Einrichtung oder eines Mitgliedstaats der Europäischen Union oderb)bei einer öffentlichen zwischenstaatlichen oder überstaatlichen Einrichtung oder Verwaltung und im öffentlichen Dienst eines Organs, einer Einrichtung oder eines Mitgliedstaats der Europäischen Union oder bei einer öffentlichen zwischenstaatlichen oder überstaatlichen Einrichtung oder Verwaltung und
+1. die gleichartige Tätigkeit
+
+a) im öffentlichen Dienst eines Organs, einer Einrichtung oder eines Mitgliedstaats der Europäischen Union oder
+
+b) bei einer öffentlichen zwischenstaatlichen oder überstaatlichen Einrichtung oder Verwaltung und
 
 2. die von volksdeutschen Vertriebenen und Spätaussiedlern ausgeübte gleichartige Tätigkeit im Dienst eines öffentlich-rechtlichen Dienstherrn ihres Herkunftslandes.
 
@@ -462,9 +493,21 @@ Die Ämter der Professoren und ihre Besoldungsgruppen sind in der Bundesbesoldun
 
 (1) Bei der ersten Stufenfestsetzung werden als Erfahrungszeiten anerkannt:
 
-1. Zeiten einer hauptberuflichen Tätigkeit an einer deutschen staatlichen Hochschule als a)Professor oder Vertretungsprofessor,b)Mitglied der Hochschulleitung oder Dekan, Professor oder Vertretungsprofessor, Mitglied der Hochschulleitung oder Dekan,
+1. Zeiten einer hauptberuflichen Tätigkeit an einer deutschen staatlichen Hochschule als
 
-2. Zeiten einer hauptberuflichen Tätigkeit als Professor oder Vertretungsprofessor a)an einer deutschen staatlich anerkannten Hochschule,b)an einer ausländischen Hochschule,sofern die Hochschule an die Berufung von Professoren und Vertretungsprofessoren Anforderungen stellt, die denen nach § 131 des Bundesbeamtengesetzes entsprechen. an einer deutschen staatlich anerkannten Hochschule, an einer ausländischen Hochschule,
+a) Professor oder Vertretungsprofessor,
+
+b) Mitglied der Hochschulleitung oder Dekan,
+
+2. Zeiten einer hauptberuflichen Tätigkeit als Professor oder Vertretungsprofessor
+
+a) an einer deutschen staatlich anerkannten Hochschule,
+
+b) an einer ausländischen Hochschule,
+
+sofern die Hochschule an die Berufung von Professoren und Vertretungsprofessoren Anforderungen stellt, die denen nach § 131 des Bundesbeamtengesetzes entsprechen.
+
+Zeiten einer hauptberuflichen wissenschaftlichen Tätigkeit an einer öffentlich geförderten in- oder ausländischen Forschungseinrichtung oder bei einer internationalen Forschungsorganisation können als Erfahrungszeiten anerkannt werden, wenn die Tätigkeit derjenigen eines in die Besoldungsgruppe W 2 oder W 3 eingestuften Professors gleichwertig ist und die Einrichtung oder Organisation an die Berufung Anforderungen stellt, die denen nach § 131 des Bundesbeamtengesetzes entsprechen. Zeiten als Juniorprofessor werden nicht anerkannt. Zeiten nach den Sätzen 1 und 2 werden durch Zeiten nach Absatz 2 nicht vermindert und werden auf volle Monate aufgerundet.
 
 (2) Abweichend von § 32a Absatz 4 wird der Aufstieg in den Stufen durch Zeiten nach § 28 Absatz 5 nicht verzögert.
 
@@ -478,6 +521,8 @@ Die Ämter der Professoren und ihre Besoldungsgruppen sind in der Bundesbesoldun
 
 3. für die Wahrnehmung von Funktionen oder besonderen Aufgaben im Rahmen der Hochschulselbstverwaltung oder der Hochschulleitung.
 
+Leistungsbezüge nach Satz 1 Nummer 1 und 2 können befristet oder unbefristet sowie als Einmalzahlung vergeben werden. Leistungsbezüge nach Satz 1 Nummer 3 werden für die Dauer der Wahrnehmung der Funktion oder Aufgabe gewährt.
+
 (2) Leistungsbezüge dürfen den Unterschiedsbetrag zwischen den Grundgehältern der Besoldungsgruppe W 3 und der Besoldungsgruppe B 10 übersteigen, wenn
 
 1. dies erforderlich ist, um den Professor aus dem Bereich außerhalb der deutschen Hochschulen zu gewinnen oder um die Abwanderung des Professors in diesen Bereich abzuwenden,
@@ -485,6 +530,8 @@ Die Ämter der Professoren und ihre Besoldungsgruppen sind in der Bundesbesoldun
 2. der Professor bereits Leistungsbezüge erhält, die den Unterschiedsbetrag zwischen den Grundgehältern der Besoldungsgruppe W 3 und der Besoldungsgruppe B 10 übersteigen, und dies erforderlich ist, um den Professor für eine andere deutsche Hochschule zu gewinnen oder um seine Abwanderung an eine andere deutsche Hochschule zu verhindern,
 
 3. die Anwendung des § 77a zu einer Überschreitung des Unterschiedsbetrages führt.
+
+Satz 1 gilt entsprechend für hauptberufliche Leiter von Hochschulen und Mitglieder von Leitungsgremien an Hochschulen, die nicht Professor sind.
 
 (3) Leistungsbezüge nach Absatz 1 Satz 1 Nummer 1 und 2 sind bis zur Höhe von zusammen 22 Prozent des jeweiligen Grundgehalts ruhegehaltfähig, soweit sie unbefristet gewährt und jeweils mindestens zwei Jahre bezogen worden sind; werden sie befristet gewährt, können sie bei wiederholter Vergabe für ruhegehaltfähig erklärt werden. Für Leistungsbezüge nach Absatz 1 Satz 1 Nummer 3 gilt § 15a des Beamtenversorgungsgesetzes entsprechend mit der Maßgabe, dass der Betrag der Leistungsbezüge als Unterschiedsbetrag gilt. Leistungsbezüge nach Absatz 1 Satz 1 Nummer 1 und 2 können über den Prozentsatz nach Satz 1 hinaus für ruhegehaltfähig erklärt werden. Treffen ruhegehaltfähige Leistungsbezüge nach Absatz 1 Satz 1 Nummer 1 und 2 mit solchen nach Absatz 1 Satz 1 Nummer 3 zusammen, die vor Beginn des Bemessungszeitraumes nach Satz 1 vergeben worden sind, wird nur der bei der Berechnung des Ruhegehalts für den Beamten günstigere Betrag als ruhegehaltfähiger Dienstbezug berücksichtigt.
 
@@ -495,6 +542,14 @@ Die Ämter der Professoren und ihre Besoldungsgruppen sind in der Bundesbesoldun
 2. das Bundesministerium des Innern, für Bau und Heimat im Einvernehmen mit dem für den jeweiligen Fachbereich zuständigen Bundesministerium für die Fachbereiche der Hochschule des Bundes für öffentliche Verwaltung sowie
 
 3. das Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat für die Hochschule der Bundesagentur für Arbeit.
+
+Insbesondere sind Bestimmungen zu treffen
+
+1. über das Vergabeverfahren, über die Zuständigkeit für die Vergabe sowie über die Voraussetzungen und die Kriterien der Vergabe,
+
+2. zur Ruhegehaltfähigkeit unbefristet gewährter Leistungsbezüge, die 22 Prozent des jeweiligen Grundgehalts übersteigen (Absatz 3 Satz 3), und von befristet gewährten Leistungsbezügen (Absatz 3 Satz 1 zweiter Halbsatz) sowie
+
+3. über die Erhöhung oder Verminderung von Leistungsbezügen aus Anlass von Besoldungsanpassungen nach § 14.
 
 (5) (weggefallen)
 
@@ -547,6 +602,8 @@ Die Ämter der Richter und Staatsanwälte, mit Ausnahme der Ämter der Vertreter
 3. geschiedene Beamte, Richter und Soldaten sowie Beamte, Richter und Soldaten, deren Ehe aufgehoben oder für nichtig erklärt ist, wenn sie dem früheren Ehegatten aus der letzten Ehe zum Unterhalt verpflichtet sind,
 
 4. andere Beamte, Richter und Soldaten, die ein Kind nicht nur vorübergehend in ihre Wohnung aufgenommen haben, für das ihnen Kindergeld nach dem Einkommensteuergesetz oder nach dem Bundeskindergeldgesetz zusteht oder ohne Berücksichtigung der §§ 64 und 65 des Einkommensteuergesetzes oder der §§ 3 und 4 des Bundeskindergeldgesetzes zustehen würde, sowie andere Beamte, Richter und Soldaten, die eine Person nicht nur vorübergehend in ihre Wohnung aufgenommen haben, weil sie aus beruflichen oder gesundheitlichen Gründen ihrer Hilfe bedürfen.
+
+Als in die Wohnung aufgenommen gilt ein Kind auch dann, wenn der Beamte, Richter oder Soldat es auf seine Kosten anderweitig untergebracht hat, ohne dass dadurch die häusliche Verbindung mit ihm aufgehoben werden soll. Beanspruchen mehrere nach Satz 1 Nummer 4 Anspruchsberechtigte, Angestellte im öffentlichen Dienst oder auf Grund einer Tätigkeit im öffentlichen Dienst Versorgungsberechtigte wegen der Aufnahme einer Person oder mehrerer Personen in die gemeinsam bewohnte Wohnung einen Familienzuschlag der Stufe 1 oder eine entsprechende Leistung, wird der Betrag der Stufe 1 des für den Beamten, Richter oder Soldaten maßgebenden Familienzuschlages nach der Zahl der Berechtigten anteilig gewährt. Satz 3 gilt entsprechend, wenn bei dauernd getrennt lebenden Eltern ein Kind in die Wohnungen beider Elternteile aufgenommen worden ist.
 
 (2) Zur Stufe 2 und den folgenden Stufen gehören die Beamten, Richter und Soldaten der Stufe 1, denen Kindergeld nach dem Einkommensteuergesetz oder nach dem Bundeskindergeldgesetz zusteht oder ohne Berücksichtigung des § 64 oder § 65 des Einkommensteuergesetzes oder des § 3 oder § 4 des Bundeskindergeldgesetzes zustehen würde. Zur Stufe 2 und den folgenden Stufen gehören auch die Beamten, Richter und Soldaten der Stufe 1, die Kinder ihres Lebenspartners in ihren Haushalt aufgenommen haben, wenn andere Beamte, Richter oder Soldaten der Stufe 1 bei sonst gleichem Sachverhalt zur Stufe 2 oder einer der folgenden Stufen gehörten. Die Stufe richtet sich nach der Anzahl der berücksichtigungsfähigen Kinder.
 
@@ -602,6 +659,8 @@ Der Familienzuschlag wird vom Ersten des Monats an gezahlt, in den das hierfür 
 
 2. für eine weitere, darüber hinausgehende Verwendung halbjährlich bis zu 1 500 Euro.
 
+Die Höhe der Prämie bemisst sich nach der Dauer der Verwendung, der Bedeutung des Ergebnisses für das öffentliche Interesse sowie der Herausforderung für den Beamten oder Soldaten. Die Auszahlung erfolgt nach erfolgreichem Abschluss der Verwendung. Im Fall des Satzes 1 Nummer 2 kann die Auszahlung halbjährlich erfolgen.
+
 (3) Die Entscheidung über die Gewährung der Prämie trifft die oberste Dienstbehörde im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen.
 
 (4) Die Absätze 1 bis 3 gelten auch für Beamte auf Widerruf.
@@ -613,6 +672,8 @@ Der Familienzuschlag wird vom Ersten des Monats an gezahlt, in den das hierfür 
 1. um einen oder mehrere gleichartige Dienstposten anforderungsgerecht besetzen zu können oder
 
 2. um sicherzustellen, dass Funktionen in von den obersten Dienstbehörden bestimmten Verwendungsbereichen wahrgenommen werden können.
+
+Der Entscheidung kann eine prognostizierte Bewerberlage zugrunde gelegt werden.
 
 (2) Die Prämie wird für höchstens 48 Monate gewährt. Sie wird in einem Betrag gezahlt. Abweichend davon kann die Prämie in Teilbeträgen für mindestens sechs Monate gezahlt werden. Nach der Erstgewährung kann die Prämie zweimal wiederholt gewährt werden, wenn – unterstellt, dass der Beamte oder Berufssoldat noch nicht gewonnen wurde – die Voraussetzungen des Absatzes 1 Satz 1 wieder oder immer noch vorlägen. Der Gewährungszeitraum endet spätestens mit dem Erreichen der Altersgrenze nach § 51 Absatz 1 bis 3 des Bundesbeamtengesetzes oder nach § 45 Absatz 1 des Soldatengesetzes.
 
@@ -678,6 +739,8 @@ Der Familienzuschlag wird vom Ersten des Monats an gezahlt, in den das hierfür 
 
 2. einem Zuschlag nach § 53 Absatz 1 Satz 5 zur Sicherung einer anforderungsgerechten Besetzung von Dienstposten im Ausland.
 
+Prämien nach Absatz 1 Nummer 1 bis 3 können nebeneinander gewährt werden, soweit sie insgesamt den Höchstbetrag nach Absatz 2 Satz 2 nicht übersteigen.
+
 (6) Entscheidungen nach den Absätzen 1 bis 5, insbesondere über eine Staffelung der Prämienbeträge in den Fällen des Absatzes 1, trifft das Bundesministerium der Verteidigung oder eine von ihm bestimmte Stelle.
 
 (7) Die Ausgaben für Prämien des Dienstherrn dürfen 2 Prozent der im Einzelplan des Bundesministeriums der Verteidigung veranschlagten jährlichen Besoldungsausgaben für Soldaten nicht überschreiten.
@@ -722,6 +785,8 @@ Der Familienzuschlag wird vom Ersten des Monats an gezahlt, in den das hierfür 
 
 3. nach der Zahl der vorgenommenen Vollstreckungshandlungen.
 
+Für das Kalenderjahr oder den Kalendermonat können Höchstbeträge bestimmt werden.
+
 (4) In der Rechtsverordnung kann bestimmt werden, inwieweit mit der Vergütung ein besonderer Aufwand des Beamten mit abgegolten ist.
 
 ### § 50 — Mehrarbeitsvergütung für Soldaten
@@ -744,6 +809,14 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 4. für Dienst im Bereitschaftsfall.
 
+Abweichend von Satz 1 Nummer 1 kann die Vergütung neben Auslandsdienstbezügen nach § 52 bei soldatischen Tätigkeiten in den Streitkräften gewährt werden, wenn eine Freistellung vom Dienst aus den folgenden zwingenden dienstlichen Gründen nicht möglich ist:
+
+1. Sicherstellung der militärischen Einsatzbereitschaft im Rahmen der Landes- und Bündnisverteidigung,
+
+2. weitere Teilnahme an angeordnetem Dienst außerhalb des Grundbetriebs nach § 30c Absatz 4 des Soldatengesetzes oder
+
+3. dienstlich notwendige Teilnahme an militärfachlichen und laufbahnspezifischen Ausbildungen.
+
 (4) Neben der Vergütung nach Absatz 1 wird keine Vergütung nach den §§ 50 und 50b gewährt.
 
 ### § 50b — Vergütung für Bereitschaftsdienst und Rufbereitschaft im Sanitätsdienst in Bundeswehrkrankenhäusern
@@ -762,9 +835,15 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 (1) Beamte, die im Einsatzdienst der Bundeswehrfeuerwehren verwendet werden und deren regelmäßige wöchentliche Arbeitszeit 48 Stunden beträgt, erhalten für jeden geleisteten Dienst von mehr als 10 Stunden eine Vergütung, wenn sie sich zu einer Verlängerung der regelmäßigen wöchentlichen Arbeitszeit auf bis zu 54 Stunden im Siebentageszeitraum schriftlich oder elektronisch bereit erklärt haben und die über 48 Stunden hinausgehende wöchentliche Arbeitszeit nicht durch Freizeit ausgeglichen werden kann. Die Vergütung beträgt bei einer durchschnittlichen Arbeitszeit von 54 Stunden im Siebentageszeitraum
 
-1. für einen Dienst von mehr als 10 Stunden25,50 Euro,
+1.
 
-2. für einen Dienst von 24 Stunden51 Euro.
+| für einen Dienst von mehr als 10 Stunden | 25,50 Euro, |
+| --- | --- |
+
+2.
+
+| für einen Dienst von 24 Stunden | 51 Euro. |
+| --- | --- |
 
 (2) Bei einer geringeren durchschnittlichen wöchentlichen Arbeitszeit werden die Beträge nach Absatz 1 Satz 2 anteilig gewährt, und zwar entsprechend dem Teil der durchschnittlichen wöchentlichen Arbeitszeit, der über 48 Stunden hinausgeht. Dabei ist die durchschnittliche wöchentliche Arbeitszeit in einem Kalendermonat auf volle Stunden zu runden. Bei einem Bruchteil von mindestens 30 Minuten wird aufgerundet; ansonsten wird abgerundet.
 
@@ -781,6 +860,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 3. oberhalb von zwölf Stunden bis 24 Stunden, 150 Euro,
 
 4. oberhalb von 24 Stunden bis 48 Stunden, 75 Euro.
+
+Soweit die Anordnung nicht für volle Kalendermonate erfolgt, wird die Vergütung anteilig gewährt.
 
 ### § 51 — Andere Zulagen und Vergütungen
 
@@ -802,6 +883,8 @@ Andere als die in diesem Abschnitt geregelten Zulagen und Vergütungen dürfen n
 
 3. wenn der Besoldungsempfänger nach der Umsetzung, Abordnung oder Kommandierung vom Ausland in das Inland nicht mehr in das Ausland zurückkehrt.
 
+Die oberste Dienstbehörde kann im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat Ausnahmen von den Sätzen 1 und 2 zulassen.
+
 (4) Beamte, Richter und Soldaten, denen für ihre Person das Grundgehalt einer höheren Besoldungsgruppe als der für ihr Amt im Ausland vorgesehenen zusteht, erhalten die Auslandsdienstbezüge nur nach der niedrigeren Besoldungsgruppe. Das Grundgehalt der niedrigeren Besoldungsgruppe und der entsprechende Familienzuschlag werden auch dem Kaufkraftausgleich zugrunde gelegt.
 
 ### § 53 — Auslandszuschlag
@@ -816,7 +899,15 @@ Andere als die in diesem Abschnitt geregelten Zulagen und Vergütungen dürfen n
 
 1. Ehegatten, die mit dem Beamten, Richter oder Soldaten am ausländischen Dienstort eine gemeinsame Wohnung haben und sich überwiegend dort aufhalten,
 
-2. Kinder, für die dem Beamten, Richter oder Soldaten Kindergeld nach den Vorschriften des Einkommensteuergesetzes zusteht oder ohne Berücksichtigung des § 63 Absatz 1 Satz 6, des § 64 oder des § 65 des Einkommensteuergesetzes zustehen würde und a)die sich nicht nur vorübergehend im Ausland aufhalten,b)die sich nicht nur vorübergehend im Inland aufhalten, wenn dort kein Haushalt eines Elternteils besteht, der für das Kind bis zum Erreichen der Volljährigkeit sorgeberechtigt ist oder war, oderc)die sich in der Übergangszeit zwischen zwei Ausbildungsabschnitten befinden, wenn und soweit sich der Beginn des nächsten Ausbildungsabschnitts durch die Auslandsverwendung des Beamten, Richters oder Soldaten verzögert hat, ungeachtet der zeitlichen Beschränkung nach § 63 Absatz 1 Satz 2 in Verbindung mit § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe b des Einkommensteuergesetzes, höchstens jedoch für ein Jahr;diese Kinder sind auch beim Familienzuschlag zu berücksichtigen, die sich nicht nur vorübergehend im Ausland aufhalten, die sich nicht nur vorübergehend im Inland aufhalten, wenn dort kein Haushalt eines Elternteils besteht, der für das Kind bis zum Erreichen der Volljährigkeit sorgeberechtigt ist oder war, oder die sich in der Übergangszeit zwischen zwei Ausbildungsabschnitten befinden, wenn und soweit sich der Beginn des nächsten Ausbildungsabschnitts durch die Auslandsverwendung des Beamten, Richters oder Soldaten verzögert hat, ungeachtet der zeitlichen Beschränkung nach § 63 Absatz 1 Satz 2 in Verbindung mit § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe b des Einkommensteuergesetzes, höchstens jedoch für ein Jahr;
+2. Kinder, für die dem Beamten, Richter oder Soldaten Kindergeld nach den Vorschriften des Einkommensteuergesetzes zusteht oder ohne Berücksichtigung des § 63 Absatz 1 Satz 6, des § 64 oder des § 65 des Einkommensteuergesetzes zustehen würde und
+
+a) die sich nicht nur vorübergehend im Ausland aufhalten,
+
+b) die sich nicht nur vorübergehend im Inland aufhalten, wenn dort kein Haushalt eines Elternteils besteht, der für das Kind bis zum Erreichen der Volljährigkeit sorgeberechtigt ist oder war, oder
+
+c) die sich in der Übergangszeit zwischen zwei Ausbildungsabschnitten befinden, wenn und soweit sich der Beginn des nächsten Ausbildungsabschnitts durch die Auslandsverwendung des Beamten, Richters oder Soldaten verzögert hat, ungeachtet der zeitlichen Beschränkung nach § 63 Absatz 1 Satz 2 in Verbindung mit § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe b des Einkommensteuergesetzes, höchstens jedoch für ein Jahr;
+
+diese Kinder sind auch beim Familienzuschlag zu berücksichtigen,
 
 2a. (weggefallen)
 
@@ -835,6 +926,8 @@ Andere als die in diesem Abschnitt geregelten Zulagen und Vergütungen dürfen n
 1. bei Beamten und Soldaten in den Besoldungsgruppen A 3 bis A 8 mehr als 20 Prozent,
 
 2. bei Beamten und Soldaten in den Besoldungsgruppen A 9 und höher sowie bei Richtern mehr als 22 Prozent
+
+der Bezüge nach Satz 1, so wird der volle Mehrbetrag als Mietzuschuss erstattet. Der Mietzuschuss wird nicht gewährt, solange ein Anspruch auf Kostenerstattung nach der Auslandsumzugskostenverordnung besteht.
 
 (2) Bei einem Empfänger von Auslandsdienstbezügen, für den das Gesetz über den Auswärtigen Dienst nicht gilt, wird bei der Ermittlung der zuschussfähigen Miete im Sinne von Absatz 1 Satz 1 die vom Auswärtigen Amt festgelegte Mietobergrenze oder, wenn keine Mietobergrenze festgelegt wurde, die im Einzelfall anerkannte Miete zugrunde gelegt. Die nach Satz 1 festgelegte Mietobergrenze oder die im Einzelfall anerkannte Miete wird um 20 Prozent vermindert.
 
@@ -866,7 +959,13 @@ Andere als die in diesem Abschnitt geregelten Zulagen und Vergütungen dürfen n
 
 4. Maßnahmen der Streitkräfte, die keine humanitären Hilfsdienste oder Hilfsleistungen nach § 2 Absatz 2 Satz 3 des Parlamentsbeteiligungsgesetzes sind, wenn zwischen dem Bundesministerium der Verteidigung und dem Auswärtigen Amt Einvernehmen über das Vorliegen einer Verwendung nach Satz 1 besteht, oder
 
-5. Einsätze der Bundespolizei nach den §§ 8 und 65 des Bundespolizeigesetzes, einschließlich der in diesem Rahmen und zu diesem Zweck abgeordneten oder zugewiesenen Beamten anderer Verwaltungen, des Bundesamtes für Migration und Flüchtlinge, des Bundeskriminalamtes und des Bundesamtes für Verfassungsschutz, wenn zwischen dem Bundesministerium des Innern, für Bau und Heimat und dem Auswärtigen Amt Einvernehmen über das Vorliegen einer Verwendung nach Satz 1 besteht.
+5. Einsätze der Bundespolizei nach den §§ 9 und 99 des Bundespolizeigesetzes, einschließlich der in diesem Rahmen und zu diesem Zweck abgeordneten oder zugewiesenen Beamten anderer Verwaltungen, des Bundesamtes für Migration und Flüchtlinge, des Bundeskriminalamtes und des Bundesamtes für Verfassungsschutz, wenn zwischen dem Bundesministerium des Innern, für Bau und Heimat und dem Auswärtigen Amt Einvernehmen über das Vorliegen einer Verwendung nach Satz 1 besteht.
+
+Satz 1 gilt entsprechend für eine Verwendung im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen, die ausschließlich dazu dient, eine besondere Verwendung im Ausland
+
+1. unmittelbar vorzubereiten oder
+
+2. unmittelbar im Anschluss endgültig abzuschließen, soweit dies wegen unvorhersehbarer Umstände nicht innerhalb der geplanten Dauer der besonderen Verwendung im Ausland möglich ist.
 
 (2) Auslandsverwendungszuschlag wird auch gezahlt für eine besondere Verwendung im Ausland, die mit außergewöhnlichen Risiken und Gefährdungen verbunden ist. Dies gilt für
 
@@ -892,6 +991,8 @@ Andere als die in diesem Abschnitt geregelten Zulagen und Vergütungen dürfen n
 
 3. die Europäische Union oder eine internationale Organisation Mitgliedern einer von ihr in denselben Staat entsandten Mission für materielle Mehraufwendungen und immaterielle Belastungen sowie für Reisekosten höhere auslandsbezogene Gesamtleistungen gewährt.
 
+Der Höchstbetrag der Prämie entspricht dem Unterschiedsbetrag zur höheren auslandsbezogenen Gesamtleistung im auf die Verpflichtung folgenden Verwendungszeitraum.
+
 (2) Für die Zahlung der Prämie gilt § 56 Absatz 2 Satz 6 und 7 entsprechend. Die Prämie darf nur gezahlt werden, wenn während der Mindestverpflichtungszeit ununterbrochen Anspruch auf Auslandsverwendungszuschlag bestand. Wird dieser Zeitraum aus Gründen nicht erreicht, die vom Beamten nicht zu vertreten sind, gilt § 3 Absatz 3 entsprechend.
 
 ### § 58 — Zulage für Kanzler an großen Botschaften
@@ -907,6 +1008,8 @@ Andere als die in diesem Abschnitt geregelten Zulagen und Vergütungen dürfen n
 1. für Kanzler an den Botschaften in London, Moskau, Paris, Peking und Washington sowie an den Ständigen Vertretungen bei der Europäischen Union in Brüssel und bei den Vereinten Nationen in New York 35 Prozent des Auslandszuschlags nach Anlage VI.1 Grundgehaltsspanne 9 Zonenstufe 13,
 
 2. für Kanzler an den übrigen Auslandsvertretungen 15 Prozent des Auslandszuschlags nach Anlage VI.1 Grundgehaltsspanne 9 Zonenstufe 13.
+
+Sie wird nicht neben einer Zulage nach § 45 gewährt.
 
 ## Abschnitt 6: Anwärterbezüge
 
@@ -929,6 +1032,8 @@ Nach Ablegung der Zwischenprüfung oder der Laufbahnprüfung wird die Besoldung 
 1. mit dem endgültigen Nichtbestehen der Zwischenprüfung,
 
 2. mit dem Bestehen oder endgültigen Nichtbestehen der Laufbahnprüfung.
+
+Wird bereits vor diesem Zeitpunkt ein Anspruch auf Bezüge aus einer hauptberuflichen Tätigkeit bei einem öffentlich-rechtlichen Dienstherrn (§ 29 Absatz 1) oder bei einer Ersatzschule erworben, so wird die Besoldung nur bis zum Tage vor Beginn dieses Anspruchs belassen.
 
 ### § 61 — Anwärtergrundbetrag
 
@@ -998,6 +1103,8 @@ Anwärter, deren Zulassung zum Vorbereitungsdienst das Bestehen der erweiterten 
 
 2. noch mindestens vier Jahre im Dienst verbleiben.
 
+Nach Ablauf von fünf Jahren kann der Zuschuss erneut gewährt werden.
+
 (4) Die Zahlungen nach Absatz 2 Satz 2 und 3 sowie Absatz 3 sollen an eine vom Bundesministerium der Verteidigung bestimmte Kleiderkasse geleistet werden, die sie treuhänderisch für die Soldaten verwaltet.
 
 (5) Tragen Soldaten auf dienstliche Anordnung im Dienst statt Dienstkleidung eigene Zivilkleidung, erhalten sie für deren besondere Abnutzung eine Entschädigung. Offiziere erhalten die Entschädigung nur, solange sie keine Entschädigung nach Absatz 2 Satz 2 erhalten.
@@ -1026,6 +1133,8 @@ Anwärter, deren Zulassung zum Vorbereitungsdienst das Bestehen der erweiterten 
 
 5. bei Schwangerschaft, Entbindung und nicht rechtswidrigem Schwangerschaftsabbruch.
 
+Diese Leistungen müssen mindestens den nach dem Fünften Buch Sozialgesetzbuch zu gewährenden Leistungen entsprechen. Die besonderen Anforderungen an die Erhaltung oder Wiederherstellung der Dienst- und Verwendungsfähigkeit der Soldaten sind zu berücksichtigen.
+
 (4) Kosten für eine künstliche Befruchtung werden in entsprechender Anwendung des § 27a des Fünften Buches Sozialgesetzbuch übernommen.
 
 (5) Die unentgeltliche truppenärztliche Versorgung umfasst nicht:
@@ -1049,6 +1158,8 @@ Anwärter, deren Zulassung zum Vorbereitungsdienst das Bestehen der erweiterten 
 1. während der Inanspruchnahme von Elternzeit und während der Zeit einer Beurlaubung nach § 92 Absatz 1 oder § 92b Absatz 1 des Bundesbeamtengesetzes, sofern die Beamten nicht nach § 10 des Fünften Buches Sozialgesetzbuch familienversichert sind, sowie
 
 2. in den Fällen des § 26 Absatz 3 der Sonderurlaubsverordnung.
+
+Das Nähere regelt das Bundesministerium des Innern, für Bau und Heimat in Anlehnung an das Fünfte Buch Sozialgesetzbuch und das Elfte Buch Sozialgesetzbuch durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium der Finanzen.
 
 (3) Für Polizeivollzugsbeamte der Bundespolizei, die auf Grund dienstlicher Verpflichtung in Gemeinschaftsunterkunft wohnen, wird die Unterkunft unentgeltlich bereitgestellt.
 
@@ -1075,6 +1186,8 @@ Anwärter, deren Zulassung zum Vorbereitungsdienst das Bestehen der erweiterten 
 1. vor dem 31. Dezember 2019 eine Teilzeitbeschäftigung nach § 9 der Arbeitszeitverordnung oder nach § 9 der Soldatinnen- und Soldatenteilzeitbeschäftigungsverordnung oder eine Altersteilzeit im Blockmodell begonnen und
 
 2. sich am 1. Januar 2020 bereits in der Freistellungsphase befunden hat.
+
+Stellenzulagen im Sinne von § 6 Absatz 1a Satz 1 Nummer 3, die erstmals ab dem 1. Januar 2020 gewährt werden, bleiben unberücksichtigt. Befand sich der Beamte, Richter oder Soldat am 1. Januar 2020 noch in der Arbeitsphase eines in Satz 1 bezeichneten Teilzeitmodells, besteht für die Zeit von Beginn des Teilzeitmodells bis zum 31. Dezember 2019 Anspruch auf Bezüge nach Maßgabe des § 6 Absatz 1a. § 6 Absatz 3 Satz 3 gilt entsprechend.
 
 (2) § 43 Absatz 6 und 7 in der bis zum 31. Dezember 2019 geltenden Fassung ist auf Personalgewinnungszuschläge, die nach § 43 bis zum 31. Dezember 2019 gewährt wurden, weiterhin anzuwenden.
 
@@ -1112,7 +1225,7 @@ Amtsbezeichnungen, die mit dem Inkrafttreten des Besoldungsstrukturenmodernisier
 
 (2) Die Höhe der Übergangszahlung ist das Dreizehnfache des Betrages, um den die Nettobezüge nach der Übernahme in das Beamtenverhältnis geringer sind als die Nettobezüge, die zuletzt im Arbeitnehmerverhältnis gewährt worden sind, höchstens jedoch 1 533,88 Euro. Beträgt die Verringerung monatlich bis 5,11 Euro, wird eine Übergangszahlung nicht gewährt. Es wird bestimmt, wie die Verringerung der Nettobezüge zu ermitteln ist, insbesondere in welchem Umfang Lohn- und Besoldungsbestandteile in den einzelnen Bereichen bei der Vergleichsberechnung zu berücksichtigen sind. Die Übergangszahlung ist zurückzuzahlen, wenn der Beamte vor Ablauf eines Jahres aus dem Beamtenverhältnis ausscheidet und er dies zu vertreten hat.
 
-### § 76 — Konkurrenzregelung beim Grundgehalt für den vom Besoldungsüberleitungsgesetz
+### § 76 — Konkurrenzregelung beim Grundgehalt für den vom Besoldungsüberleitungsgesetz erfassten Personenkreis
 
 Ansprüche auf Grundgehalt nach Anlage IV sind neben Ansprüchen auf Grundgehalt nach den Anlagen 1 oder 2 des Besoldungsüberleitungsgesetzes ausgeschlossen. Der Anspruch auf Grundgehalt nach Anlage IV entsteht erst mit der endgültigen Zuordnung zu oder dem endgültigen Erreichen einer Stufe des Grundgehaltes nach den Vorschriften des Besoldungsüberleitungsgesetzes. Bis zu diesem Zeitpunkt besteht ein Anspruch auf Grundgehalt nach den Anlagen 1 oder 2 des Besoldungsüberleitungsgesetzes.
 
@@ -1126,6 +1239,8 @@ Ansprüche auf Grundgehalt nach Anlage IV sind neben Ansprüchen auf Grundgehalt
 
 (4) Das Bundesministerium des Innern, für Bau und Heimat macht die nach den Absätzen 1 und 2 durch Anpassungen erhöhten Bezüge im Bundesgesetzblatt bekannt.
 
+> (+++ Hinweis: Nach den Absätzen 1 und 2 durch Anpassungen erhöhte Bezüge ab 1.8.2013 vgl. Bek. 2032-26-6 v. 15.8.2012 I 1771, ab 1.3.2014 und ab 1.3.2015 vgl. Bek. 2032-26-7 v. 28.11.2014 I 1899, ab 1.3.2016 und ab 1.2.2017 vgl. Bek. 2032-26-9 v. 25.11.2016 I 2695, ab 1.3.2018, ab 1.4.2019 und ab 1.3.2020 vgl. Bek. 2032-26-10 v. 13.11.2018 I 1899 +++)
+
 ### § 77a — Übergangsregelung aus Anlass des Professorenbesoldungsneuregelungsgesetzes
 
 (1) Professoren sowie hauptberufliche Leiter von Hochschulen und Mitglieder von Leitungsgremien an Hochschulen, die am 31. Dezember 2012 der Besoldungsgruppe W 2 oder W 3 angehört haben, werden auf der Grundlage des an diesem Tag maßgeblichen Amtes den Stufen des Grundgehaltes nach Anlage IV in der ab 1. Januar 2013 geltenden Fassung unter Anerkennung von berücksichtigungsfähigen Zeiten nach § 32b zugeordnet. Satz 1 gilt entsprechend für Beurlaubte ohne Anspruch auf Dienstbezüge. Bei der Zuordnung sind die berücksichtigungsfähigen Zeiten zugrunde zu legen, die bei einer Beendigung der Beurlaubung am 31. Dezember 2012 anzuerkennen gewesen wären. Die Sätze 2 und 3 gelten entsprechend in den Fällen der §§ 40 und 46 des Bundesbeamtengesetzes. § 32a Absatz 6 Satz 1 und 4 gilt entsprechend.
@@ -1137,6 +1252,8 @@ Ansprüche auf Grundgehalt nach Anlage IV sind neben Ansprüchen auf Grundgehalt
 2. befristete ruhegehaltfähige Leistungsbezüge,
 
 3. sonstige befristete Leistungsbezüge.
+
+Stehen innerhalb der Kategorien nach Satz 3 mehrere Leistungsbezüge zu, werden zunächst die Leistungsbezüge verringert, die zu einem früheren Zeitpunkt vergeben worden sind; bei wiederholter Vergabe befristeter Leistungsbezüge ist insoweit auf den Zeitpunkt der erstmaligen Vergabe abzustellen. Am gleichen Tag gewährte Leistungsbezüge verringern sich anteilig.
 
 (3) Für monatliche Leistungsbezüge nach § 33 Absatz 1 Satz 1 Nummer 1, die in der Zeit vom 1. Januar 2013 bis zum 19. Juni 2013 erstmalig oder erneut gewährt worden sind oder über deren Vergabe in diesem Zeitraum entschieden worden ist, gilt Absatz 2 entsprechend. Die Verringerung tritt am Tag der erstmaligen oder erneuten Gewährung der Leistungsbezüge ein.
 
@@ -1155,6 +1272,8 @@ Ansprüche auf Grundgehalt nach Anlage IV sind neben Ansprüchen auf Grundgehalt
 (1) Für Beamte, die bei den Postnachfolgeunternehmen beschäftigt sind, sind die Beträge des Grundgehaltes nach Anlage IV, des Familienzuschlags nach Anlage V und der Amts- und Stellenzulagen nach Anlage IX mit dem Faktor 0,9524 zu multiplizieren. Die Beträge des Grundgehaltes in den Besoldungsgruppen A 2 bis A 8 sind vor der Multiplikation um 10,42 Euro zu vermindern. Es werden aber mindestens die zuletzt geltenden Beträge gezahlt.
 
 (2) Das Bundesministerium des Innern, für Bau und Heimat macht die Beträge nach Absatz 1 in der jeweils geltenden Fassung im Bundesgesetzblatt bekannt.
+
+> (+++ Hinweis: Beträge nach Absatz 1 ab 1.1.2012 vgl. Bek. 2032-26-5 v. 20.12.2011 I 3023, ab 1.3.2012, ab 1.1.2013 und ab 1.8.2013 vgl. Bek. 2032-26-6 v. 15.8.2012 I 1771 ab 1.3.2014 und ab 1.3.2015 vgl. Bek. 2032-26-7 v. 28.11.2014 I 1899 ab 1.1.2016 vgl. Bek. 2032-26-8 v. 12.1.2016 I 95 ab 1.3.2016 und ab 1.2.2017 vgl. Bek. 2032-26-9 v. 25.11.2016 I 2695, ab 1.3.2018, ab 1.4.2019 und ab 1.3.2020 vgl. Bek. 2032-26-10 v. 13.11.2018 I 1899 +++)
 
 ### § 79 — (weggefallen)
 
@@ -1204,7 +1323,15 @@ Die Anpassung nach § 14 Absatz 2 gilt entsprechend für
 
 Für die Beamten und Richter der Länder, der Gemeinden, der Gemeindeverbände sowie der sonstigen der Aufsicht eines Landes unterstehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts gilt das Bundesbesoldungsgesetz in der bis zum 31. August 2006 geltenden Fassung, soweit nichts anderes bestimmt ist.
 
-### Anlage I — (zu § 20 Absatz 2 Satz 1)
+### Anlage I — (zu § 20 Absatz 2 Satz 1) Bundesbesoldungsordnungen A und B
+
+(Fundstelle: BGBl. I 2013, 1524 - 1537) bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Vorbemerkungen
+
+I. Allgemeine Vorbemerkungen
+
+1. Amtsbezeichnungen
 
 (1) Weibliche Beamte führen die Amtsbezeichnung soweit möglich in der weiblichen Form. Personen, für die im Personenstandsregister weder die Geschlechtsangabe „weiblich“ noch „männlich“ eingetragen ist, können wählen, ob sie eine Amtsbezeichnung soweit möglich in männlicher oder weiblicher Form oder als Doppelbezeichnung führen. Jeder Amtsbezeichnung kann auf Wunsch der Klammerzusatz „(divers)“ oder „(ohne Geschlechtsangabe)“ hinzugefügt werden.
 
@@ -1216,13 +1343,27 @@ Für die Beamten und Richter der Länder, der Gemeinden, der Gemeindeverbände s
 
 3. die Fachrichtung.
 
+Die Grundamtsbezeichnungen „Rat“, „Oberrat“, „Direktor“, „Leitender Direktor“, „Direktor und Professor“, „Erster Direktor“, „Oberdirektor“, „Präsident“ und „Präsident und Professor“ dürfen nur in Verbindung mit einem Zusatz nach Satz 2 verliehen werden.
+
 (3) Über die Beifügung der Zusätze zu den Grundamtsbezeichnungen der Bundesbesoldungsordnung B entscheidet das Bundesministerium des Innern, für Bau und Heimat im Einvernehmen mit dem Bundesministerium der Finanzen. Das Bundesministerium des Innern, für Bau und Heimat macht die Zusätze zu den Grundamtsbezeichnungen der Bundesbesoldungsordnung B jährlich zum 1. März im Gemeinsamen Ministerialblatt bekannt.
 
 (4) Die Regelungen in der Bundesbesoldungsordnung A für Ämter des mittleren, gehobenen und höheren Polizeivollzugsdienstes – mit Ausnahme des kriminalpolizeilichen Vollzugsdienstes – gelten auch für die Polizeivollzugsbeamten beim Deutschen Bundestag. Diese führen die Amtsbezeichnungen des Polizeivollzugsdienstes mit dem Zusatz „beim Deutschen Bundestag“.
 
+2. „Direktor und Professor“ in den Besoldungsgruppen B 1, B 2 und B 3
+
+Die Ämter „Direktor und Professor“ in den Besoldungsgruppen B 1, B 2 und B 3 dürfen nur an Beamte verliehen werden, denen in wissenschaftlichen Forschungseinrichtungen oder in Dienststellen und Einrichtungen mit eigenen wissenschaftlichen Forschungsbereichen überwiegend wissenschaftliche Forschungsaufgaben obliegen. Dienststellen und Einrichtungen mit eigenen wissenschaftlichen Forschungsbereichen sind: Bundesagentur für Arbeit Bundesamt für Bauwesen und Raumordnung Bundesamt für Naturschutz Bundesamt für Seeschifffahrt und Hydrographie Bundesamt für Strahlenschutz Bundesamt für Verbraucherschutz und Lebensmittelsicherheit Bundesanstalt für Arbeitsschutz und Arbeitsmedizin Bundesanstalt für Geowissenschaften und Rohstoffe Bundesanstalt für Gewässerkunde Bundesanstalt für Materialforschung und-prüfung Bundesanstalt für Straßenwesen Bundesanstalt für Wasserbau Bundesinstitut für Arzneimittel und Medizinprodukte Bundesinstitut für Risikobewertung Bundesinstitut für Sportwissenschaft Bundeskriminalamt Deutscher Wetterdienst Eisenbahn-Bundesamt
+
+Friedrich-Loeffler-Institut, Bundesforschungsinstitut für Tiergesundheit Johann Heinrich von Thünen-Institut, Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen Max Rubner-Institut, Bundesforschungsinstitut für Ernährung und Lebensmittel Paul-Ehrlich-Institut Physikalisch-Technische Bundesanstalt Robert Koch-Institut Umweltbundesamt Wehrtechnische Dienststelle für Schiffe und Marinewaffen, Maritime Technologie und Forschung Wehrwissenschaftliches Institut für Werk- und Betriebsstoffe.
+
+2a. Leiter von unteren Verwaltungsbehörden und Leiter von allgemeinbildenden oder beruflichen Schulen
+
 Die Ämter der Leiter von unteren Verwaltungsbehörden mit einem beim jeweiligen Dienstherrn örtlich begrenzten Zuständigkeitsbereich sowie die Ämter der Leiter von allgemeinbildenden oder beruflichen Schulen dürfen nur in Besoldungsgruppen der Bundesbesoldungsordnung A eingestuft werden. Die Ämter der Leiter besonders bedeutender und zugleich besonders großer unterer Verwaltungsbehörden der Zollverwaltung dürfen auch in Besoldungsgruppen der Bundesbesoldungsordnung B eingestuft werden.
 
+3. Zuordnung von Funktionen zu den Ämtern
+
 Den Grundamtsbezeichnungen beigefügte Zusätze bezeichnen die Funktionen, die diesen Ämtern zugeordnet werden können, nicht abschließend.
+
+3a. Ruhegehaltfähigkeit von Stellenzulagen
 
 (1) Zulagen nach den Nummern 4, 4a, 8, 9, 9a, 10 und 11 dieses Abschnitts gehören zu den ruhegehaltfähigen Dienstbezügen, wenn der Beamte oder Soldat
 
@@ -1237,6 +1378,10 @@ Den Grundamtsbezeichnungen beigefügte Zusätze bezeichnen die Funktionen, die d
 (4) Der für die ruhegehaltfähige Zulage maßgebende Betrag ergibt sich aus der zum Zeitpunkt des letztmaligen Bezuges der Stellenzulage geltenden Anlage IX. Die Konkurrenzvorschriften bei den einzelnen Stellenzulagen gelten entsprechend auch bei den ruhegehaltfähigen Dienstbezügen.
 
 (5) Zeiten nach den Absätzen 1 bis 3 vor dem 1. Januar 2024 sind zu berücksichtigen. Als zulageberechtigende Zeiten werden auch solche Zeiträume berücksichtigt, während denen auf Grund von Konkurrenzvorschriften die Zulage nicht gewährt wurde.
+
+II. Stellenzulagen
+
+4. Zulage für militärische Führungsfunktionen
 
 (1) Eine Stellenzulage nach Anlage IX erhalten Soldaten in Besoldungsgruppen bis A 14
 
@@ -1256,7 +1401,11 @@ Den Grundamtsbezeichnungen beigefügte Zusätze bezeichnen die Funktionen, die d
 
 (4) Das Nähere regelt das Bundesministerium der Verteidigung im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat durch allgemeine Verwaltungsvorschrift.
 
+4a. Zulage für Soldaten als Kompaniefeldwebel
+
 Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine Stellenzulage nach Anlage IX.
+
+5. Zulage für flugzeugtechnisches Personal, flugsicherungstechnisches Personal der militärischen Flugsicherung und technisches Personal des Einsatzführungsdienstes
 
 (1) Eine Stellenzulage nach Anlage IX erhalten Beamte und Soldaten als erster Spezialist oder in höherwertigen Funktionen in einer Verwendung als
 
@@ -1268,15 +1417,37 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (2) Die Stellenzulage wird neben einer Stellenzulage nach den Nummern 4, 6, 6a oder 9a nur gewährt, soweit sie diese übersteigt.
 
+5a. Zulage für Beamte und Soldaten im militärischen Flugsicherungsbetriebsdienst, Einsatzführungsdienst und Geoinformationsdienst der Bundeswehr
+
 (1) Eine Stellenzulage nach Anlage IX erhalten Beamte und Soldaten, die im militärischen Flugsicherungsbetriebsdienst, im Einsatzführungsdienst und im Geoinformationsdienst der Bundeswehr verwendet werden
 
-1. als Flugsicherungskontrollpersonal in a)Flugsicherungssektoren,b)Flugsicherungsstellen,c)einer Lehrtätigkeit an einer Schule, Flugsicherungssektoren, Flugsicherungsstellen, einer Lehrtätigkeit an einer Schule,
+1. als Flugsicherungskontrollpersonal in
+
+a) Flugsicherungssektoren,
+
+b) Flugsicherungsstellen,
+
+c) einer Lehrtätigkeit an einer Schule,
 
 2. als Flugdatenbearbeitungspersonal in Flugsicherungssektoren,
 
-3. als Flugberatungspersonal in a)Flugsicherungsstellen,b)zentralen Stellen des Flugberatungsdienstes,c)einer Lehrtätigkeit an einer Schule, Flugsicherungsstellen, zentralen Stellen des Flugberatungsdienstes, einer Lehrtätigkeit an einer Schule,
+3. als Flugberatungspersonal in
 
-4. als Betriebspersonal des Einsatzführungsdienstes a)mit erfolgreich abgeschlossenem Lehrgang Radarleitung/Einsatzführungsoffizier,b)ohne Lehrgang Radarleitung/Einsatzführungsoffizier aa)im Einsatzdienst in Luftverteidigungsanlagen,bb)in einer Lehrtätigkeit im Einsatzführungsdienst, mit erfolgreich abgeschlossenem Lehrgang Radarleitung/Einsatzführungsoffizier, ohne Lehrgang Radarleitung/Einsatzführungsoffizier aa)im Einsatzdienst in Luftverteidigungsanlagen,bb)in einer Lehrtätigkeit im Einsatzführungsdienst, im Einsatzdienst in Luftverteidigungsanlagen, in einer Lehrtätigkeit im Einsatzführungsdienst,
+a) Flugsicherungsstellen,
+
+b) zentralen Stellen des Flugberatungsdienstes,
+
+c) einer Lehrtätigkeit an einer Schule,
+
+4. als Betriebspersonal des Einsatzführungsdienstes
+
+a) mit erfolgreich abgeschlossenem Lehrgang Radarleitung/Einsatzführungsoffizier,
+
+b) ohne Lehrgang Radarleitung/Einsatzführungsoffizier
+
+aa) im Einsatzdienst in Luftverteidigungsanlagen,
+
+bb) in einer Lehrtätigkeit im Einsatzführungsdienst,
 
 5. in Stabs-, Fach- und Truppenführerfunktionen – nicht jedoch bei einer obersten Bundesbehörde – sowie als Ausbildungspersonal der militärischen Flugsicherung oder des Einsatzführungsdienstes,
 
@@ -1285,6 +1456,8 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 (2) Die Stellenzulage wird neben einer Stellenzulage nach den Nummern 6, 8, 9 oder 9a nur gewährt, soweit sie diese übersteigt.
 
 (3) Die allgemeinen Verwaltungsvorschriften erlässt das Bundesministerium der Verteidigung im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat.
+
+5b. Zulage für Soldaten als Combat Controller bei den Luftlande- und Fernspähkräften der Bundeswehr
 
 (1) Eine Stellenzulage nach Anlage IX erhalten Soldaten bei Verwendung als Combat Controller in einem Großverband, einem Verband oder einer Einheit der Luftlande- und Fernspähkräfte der Bundeswehr
 
@@ -1298,6 +1471,8 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (3) Der Erwerb der Berechtigung nach Absatz 1 wird durch allgemeine Verwaltungsvorschrift des Bundesministeriums der Verteidigung geregelt.
 
+6. Zulage für Beamte und Soldaten in fliegerischer Verwendung
+
 (1) Eine Stellenzulage nach Anlage IX erhalten Beamte und Soldaten in Besoldungsgruppen der Bundesbesoldungsordnung A, wenn sie verwendet werden
 
 1. als Luftfahrzeugführer mit der Erlaubnis zum Führen ein- oder zweisitziger strahlgetriebener Kampf- oder Schulflugzeuge oder als Waffensystemoffizier mit der Erlaubnis zum Einsatz auf zweisitzigen strahlgetriebenen Kampf- oder Schulflugzeugen,
@@ -1308,11 +1483,15 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 4. als Flugtechniker in der Bundespolizei oder als sonstiger ständiger Luftfahrzeugbesatzungsangehöriger in der Bundeswehr und in anderen Einrichtungen des Bundes.
 
+Die Stellenzulage erhöht sich um den Betrag nach Anlage IX für verantwortliche Luftfahrzeugführer, die mit der Berechtigung eines Kommandanten auf Flugzeugen verwendet werden, für die eine Mindestbesatzung von zwei Luftfahrzeugführern vorgeschrieben ist. Die Erhöhung gilt bis zum 31. Dezember 2027.
+
 (2) Die zuletzt nach Absatz 1 Satz 1 gewährte Stellenzulage wird nach Beendigung der Verwendung, auch über die Besoldungsgruppe A 16 hinaus, für fünf Jahre weitergewährt, wenn der Beamte oder Soldat
 
 1. mindestens fünf Jahre in einer Tätigkeit nach Absatz 1 verwendet worden ist oder
 
 2. bei der Verwendung nach Absatz 1 einen Dienstunfall im Flugdienst oder eine durch die Besonderheiten dieser Verwendung bedingte gesundheitliche Schädigung erlitten hat, die die weitere Verwendung nach Absatz 1 ausschließen.
+
+Der Fünfjahreszeitraum verlängert sich bei Soldaten, die zur Erhaltung ihres fliegerischen Könnens verpflichtet sind, um zwei Drittel des Verpflichtungszeitraumes, höchstens jedoch um drei Jahre. Danach verringert sich die Stellenzulage auf 50 Prozent.
 
 (3) Hat der Beamte oder Soldat einen Anspruch auf eine Stellenzulage nach Absatz 2 und wechselt er in eine weitere Verwendung, mit der ein Anspruch auf eine geringere Stellenzulage nach Absatz 1 verbunden ist, so erhält er zusätzlich zu der geringeren Stellenzulage den Unterschiedsbetrag zu der Stellenzulage nach Absatz 2. Nach Beendigung der weiteren Verwendung wird die Stellenzulage nach Absatz 2 Satz 1 und 2 nur weitergewährt, soweit sie noch nicht vor der weiteren Verwendung bezogen und auch nicht während der weiteren Verwendung durch den Unterschiedsbetrag zwischen der geringeren Stellenzulage und der Stellenzulage nach Absatz 2 abgegolten worden ist. Der Berechnung der Stellenzulage nach Absatz 2 Satz 3 wird die höhere Stellenzulage zugrunde gelegt.
 
@@ -1320,11 +1499,17 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 1. sie mindestens fünf Jahre bezogen worden ist oder
 
-2. das Dienstverhältnis beendet worden ist a)durch Tod oderb)durch Dienstunfähigkeit infolge eines durch die Verwendung erlittenen Dienstunfalls oder einer durch die Besonderheiten dieser Verwendung bedingten gesundheitlichen Schädigung. durch Tod oder durch Dienstunfähigkeit infolge eines durch die Verwendung erlittenen Dienstunfalls oder einer durch die Besonderheiten dieser Verwendung bedingten gesundheitlichen Schädigung.
+2. das Dienstverhältnis beendet worden ist
+
+a) durch Tod oder
+
+b) durch Dienstunfähigkeit infolge eines durch die Verwendung erlittenen Dienstunfalls oder einer durch die Besonderheiten dieser Verwendung bedingten gesundheitlichen Schädigung.
 
 (5) Die Stellenzulage wird neben einer Stellenzulage nach Nummer 8 nur gewährt, soweit sie diese übersteigt. Abweichend von Satz 1 wird die Stellenzulage nach Absatz 1 neben einer Stellenzulage nach Nummer 8 gewährt, soweit sie deren Hälfte übersteigt.
 
 (6) Der Erwerb der Erlaubnis und Berechtigung nach Absatz 1 Satz 1 Nummer 3 und der Berechtigung nach Absatz 1 Satz 2 wird durch allgemeine Verwaltungsvorschrift des Bundesministeriums der Verteidigung geregelt. Im Übrigen erlässt die oberste Dienstbehörde die allgemeinen Verwaltungsvorschriften im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat.
+
+6a. Zulage für Beamte und Soldaten als Luftfahrttechnisches Prüfpersonal und freigabeberechtigtes Personal
 
 (1) Beamte und Soldaten erhalten eine Stellenzulage nach Anlage IX, wenn sie eine der folgenden Qualifikationen besitzen und entsprechend der Qualifikation verwendet werden:
 
@@ -1340,15 +1525,21 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (2) Die Stellenzulage wird neben einer Stellenzulage nach Nummer 4, 5a oder 9a nur gewährt, soweit sie diese übersteigt.
 
+7. Zulage für Beamte und Soldaten bei obersten Behörden sowie bei obersten Gerichtshöfen des Bundes
+
 (1) Beamte und Soldaten erhalten, wenn sie bei obersten Bundesbehörden oder bei obersten Gerichtshöfen des Bundes verwendet werden, eine Stellenzulage nach Anlage IX.
 
 (2) Die Stellenzulage wird nicht neben der bei der Deutschen Bundesbank gewährten Bankzulage und neben Auslandsdienstbezügen oder Auslandsverwendungszuschlag nach Abschnitt 5 gewährt. Die Stellenzulage wird neben Stellenzulagen nach den Nummern 6, 6a, 8 bis 9, 10 und 15 bis 19 nur gewährt, soweit sie diese übersteigt.
 
 (3) Beamte und Soldaten erhalten während der Verwendung bei obersten Behörden eines Landes, das für die Beamten bei seinen obersten Behörden eine Regelung entsprechend Absatz 1 getroffen hat, die Stellenzulage in der nach dem Besoldungsrecht dieses Landes bestimmten Höhe.
 
+8. Zulage für Beamte und Soldaten bei den Nachrichtendiensten
+
 (1) Beamte und Soldaten erhalten, wenn sie bei den Nachrichtendiensten des Bundes oder der Länder verwendet werden, eine Stellenzulage nach Anlage IX.
 
 (2) Nachrichtendienste sind der Bundesnachrichtendienst, das Bundesamt für den Militärischen Abschirmdienst, das Bundesamt für Verfassungsschutz sowie die Einrichtungen für Verfassungsschutz der Länder.
+
+8a. Zulage für Beamte der Bundeswehr und Soldaten in der Fernmelde- und elektronischen Aufklärung, der satellitengestützten abbildenden Aufklärung, der Luftbildauswertung oder der hydroakustischen Aufklärung
 
 (1) Beamte der Bundeswehr und Soldaten erhalten eine Stellenzulage nach Anlage IX, wenn sie verwendet werden in
 
@@ -1360,9 +1551,13 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 4. der hydroakustischen Aufklärung.
 
+Die Zulage erhalten unter den gleichen Voraussetzungen auch Beamte auf Widerruf, die einen Vorbereitungsdienst ableisten.
+
 (2) Durch die Stellenzulage werden die mit dem Dienst allgemein verbundenen Erschwernisse und Aufwendungen mit abgegolten.
 
 (3) Die Stellenzulage wird neben einer Stellenzulage nach den Nummern 5, 5a, 6, 6a oder 8 nur gewährt, soweit sie diese übersteigt.
+
+8b. Zulage für Beamte bei dem Bundesamt für Sicherheit in der Informationstechnik und bei der Zentralen Stelle für Informationstechnik im Sicherheitsbereich
 
 (1) Beamte erhalten eine Stellenzulage nach Anlage IX, wenn sie verwendet werden
 
@@ -1372,9 +1567,13 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (2) Die Stellenzulage wird neben einer Stellenzulage nach Nummer 9 nur gewährt, soweit sie diese übersteigt.
 
+8c. Zulage für Beamte und Soldaten bei dem Bundesamt für Migration und Flüchtlinge
+
 (1) Beamte und Soldaten erhalten, wenn sie bei dem Bundesamt für Migration und Flüchtlinge verwendet werden, bis zum 31. Dezember 2027 eine Stellenzulage nach Anlage IX.
 
 (2) Durch die Stellenzulage werden die mit dem Dienst allgemein verbundenen Erschwernisse und Aufwendungen mit abgegolten.
+
+9. Zulage für Beamte und Soldaten mit vollzugspolizeilichen Aufgaben
 
 (1) Eine Stellenzulage nach Anlage IX erhalten, soweit ihnen Dienstbezüge nach der Bundesbesoldungsordnung A zustehen,
 
@@ -1382,13 +1581,21 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 2. Feldjäger,
 
-3. Beamte der Zollverwaltung, die a)in der Grenzabfertigung verwendet werden,b)in einem Bereich verwendet werden, in dem gemäß Bestimmung des Bundesministeriums der Finanzen typischerweise vollzugspolizeilich geprägte Tätigkeiten wahrgenommen werden, oderc)mit vollzugspolizeilichen Aufgaben betraut sind. in der Grenzabfertigung verwendet werden, in einem Bereich verwendet werden, in dem gemäß Bestimmung des Bundesministeriums der Finanzen typischerweise vollzugspolizeilich geprägte Tätigkeiten wahrgenommen werden, oder mit vollzugspolizeilichen Aufgaben betraut sind.
+3. Beamte der Zollverwaltung, die
+
+a) in der Grenzabfertigung verwendet werden,
+
+b) in einem Bereich verwendet werden, in dem gemäß Bestimmung des Bundesministeriums der Finanzen typischerweise vollzugspolizeilich geprägte Tätigkeiten wahrgenommen werden, oder
+
+c) mit vollzugspolizeilichen Aufgaben betraut sind.
 
 (2) Eine Zulage nach Absatz 1 erhalten unter den gleichen Voraussetzungen auch Beamte auf Widerruf, die einen Vorbereitungsdienst ableisten.
 
 (3) Die Stellenzulage wird nicht neben einer Stellenzulage nach Nummer 8 gewährt.
 
 (4) Durch die Stellenzulage werden die Besonderheiten des jeweiligen Dienstes, insbesondere der mit dem Posten- und Streifendienst sowie dem Nachtdienst verbundene Aufwand sowie der Aufwand für Verzehr mit abgegolten.
+
+9a. Zulage im maritimen Bereich
 
 (1) Eine Stellenzulage nach Anlage IX erhalten Beamte der Bundeswehr und Soldaten, wenn sie verwendet werden
 
@@ -1397,6 +1604,8 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 2. als Angehörige einer Besatzung in Dienst gestellter U-Boote der Marine oder anderer Seestreitkräfte oder
 
 3. als Kampfschwimmer oder Minentaucher mit gültigem Kampfschwimmer- oder Minentaucherschein auf einer Stelle des Stellenplans, die eine Kampfschwimmer- oder Minentaucherausbildung voraussetzt.
+
+Sind gleichzeitig mehrere Tatbestände nach Satz 1 Nummer 1 bis 3 erfüllt, wird nur die höhere Zulage gewährt.
 
 (2) Die Stellenzulage nach Absatz 1 Satz 1 Nummer 1 oder Nummer 2 erhalten auch Beamte der Bundeswehr und Soldaten, die auf Grund einer Abordnung oder einer Kommandierung Aufgaben an Bord eines seegehenden Schiffes oder U-Bootes der Marine oder anderer Streitkräfte zu erfüllen haben, ohne zur Besatzung zu gehören. Ist dieses Schiff oder U-Boot noch nicht in Dienst gestellt, steht die Zulage ab dem Tag der Zugehörigkeit zur Fahrmannschaft für die Dauer der Verwendung zu. Absatz 1 Satz 2 gilt entsprechend.
 
@@ -1412,6 +1621,8 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (5) Das Nähere kann die oberste Bundesbehörde durch allgemeine Verwaltungsvorschriften im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen regeln.
 
+10. Zulage für Beamte und Soldaten im Einsatzdienst der Feuerwehr
+
 (1) Beamte und Soldaten der Bundesbesoldungsordnung A, die im Einsatzdienst der Feuerwehr verwendet werden, erhalten eine Stellenzulage nach Anlage IX. Die Zulage erhalten unter den gleichen Voraussetzungen auch Beamte auf Widerruf, die Vorbereitungsdienst leisten.
 
 (2) Die Zulage erhält auch hauptamtliches feuerwehrdiensttaugliches Personal zentraler Ausbildungseinrichtungen der Bundeswehr, das nach einer Verwendung nach Absatz 1
@@ -1422,11 +1633,17 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (3) Durch die Stellenzulage nach Absatz 1 werden die Besonderheiten des Einsatzdienstes der Feuerwehr, insbesondere der mit dem Nachtdienst verbundene Aufwand sowie der Aufwand für Verzehr mit abgegolten.
 
+11. Zulage für Beamte der Bundeswehr als Gebietsärzte sowie für Soldaten als Rettungsmediziner oder als Gebietsärzte
+
 (1) Eine Stellenzulage nach Anlage IX erhalten bis zum 31. Dezember 2027
 
 1. Beamte der Bundeswehr der Besoldungsgruppen A 13 bis A 16 mit der Approbation als Arzt, die die Weiterbildung zum Gebietsarzt erfolgreich abgeschlossen haben und in diesem Fachgebiet in einer kurativen Sanitätseinrichtung der Bundeswehr verwendet werden,
 
-2. Soldaten der Besoldungsgruppen A 13 bis A 16 als Sanitätsoffiziere mit der Approbation als Arzt, die a)über die Zusatzqualifikation Rettungsmedizin verfügen und dienstlich zur Erhaltung dieser Qualifikation verpflichtet sind oderb)die Weiterbildung zum Gebietsarzt erfolgreich abgeschlossen haben und in diesem Fachgebiet verwendet werden. über die Zusatzqualifikation Rettungsmedizin verfügen und dienstlich zur Erhaltung dieser Qualifikation verpflichtet sind oder die Weiterbildung zum Gebietsarzt erfolgreich abgeschlossen haben und in diesem Fachgebiet verwendet werden.
+2. Soldaten der Besoldungsgruppen A 13 bis A 16 als Sanitätsoffiziere mit der Approbation als Arzt, die
+
+a) über die Zusatzqualifikation Rettungsmedizin verfügen und dienstlich zur Erhaltung dieser Qualifikation verpflichtet sind oder
+
+b) die Weiterbildung zum Gebietsarzt erfolgreich abgeschlossen haben und in diesem Fachgebiet verwendet werden.
 
 (2) Bei gleichzeitigem Vorliegen der Voraussetzungen nach Absatz 1 Nummer 2 Buchstabe a und b wird die Stellenzulage nur einmal gewährt.
 
@@ -1434,7 +1651,11 @@ Soldaten der Besoldungsgruppen A 7 bis A 9 erhalten als Kompaniefeldwebel eine S
 
 (4) Den Erwerb und die Erhaltung der Zusatzqualifikation Rettungsmedizin regelt das Bundesministerium der Verteidigung durch allgemeine Verwaltungsvorschrift.
 
+12. Zulage für Beamte mit Meisterprüfung oder Abschlussprüfung als staatlich geprüfter Techniker
+
 Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder die Abschlussprüfung als staatlich geprüfter Techniker vorgeschrieben ist, erhalten, wenn sie die Prüfung bestanden haben, eine Stellenzulage nach Anlage IX.
+
+13. Zulage für Beamte im Außendienst der Steuerprüfung oder der Zollfahndung sowie bei der Zentralstelle für Finanztransaktionsuntersuchungen
 
 (1) Beamte des mittleren Dienstes und des gehobenen Dienstes in der Steuerverwaltung und der Zollverwaltung erhalten für die Zeit ihrer Verwendung im Außendienst der Steuerprüfung oder der Zollfahndung eine Stellenzulage nach Anlage IX.
 
@@ -1444,9 +1665,13 @@ Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder d
 
 (4) Die allgemeinen Verwaltungsvorschriften erlässt das Bundesministerium der Finanzen im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat.
 
+14. Zulage für Flugsicherungslotsen
+
 (1) Beamte des gehobenen Dienstes in den Besoldungsgruppen A 9 bis A 11 und Soldaten in diesen Besoldungsgruppen erhalten im Flugsicherungskontrolldienst eine Stellenzulage nach Anlage IX.
 
 (2) Die Stellenzulage wird nicht neben einer Stellenzulage nach den Nummern 6a bis 10 gewährt.
+
+15. Zulage für Beamte beim Bundeskriminalamt, bei der Bundespolizei und der Zollverwaltung
 
 (1) Beamte erhalten eine Stellenzulage nach Anlage IX, wenn sie verwendet werden
 
@@ -1454,11 +1679,19 @@ Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder d
 
 2. in der Bundespolizei oder
 
-3. in der Zollverwaltung a)im Zollkriminalamt oderb)in einer örtlichen Behörde der Zollverwaltung in Bereichen, in denen typischerweise Außendienst oder gefährdungsrelevante Tätigkeiten wahrgenommen werden. im Zollkriminalamt oder in einer örtlichen Behörde der Zollverwaltung in Bereichen, in denen typischerweise Außendienst oder gefährdungsrelevante Tätigkeiten wahrgenommen werden.
+3. in der Zollverwaltung
+
+a) im Zollkriminalamt oder
+
+b) in einer örtlichen Behörde der Zollverwaltung in Bereichen, in denen typischerweise Außendienst oder gefährdungsrelevante Tätigkeiten wahrgenommen werden.
+
+Die Bereiche nach Satz 1 Nummer 3 Buchstabe b bestimmt das Bundesministerium der Finanzen durch allgemeine Verwaltungsvorschrift.
 
 (2) Die Zulage wird nicht neben einer Stellenzulage nach Nummer 9 oder Nummer 13 gewährt.
 
 (3) Mit der Zulage werden auch die mit der Tätigkeit allgemein verbundenen Aufwendungen abgegolten.
+
+16. Zulage für Beamte und Soldaten der Cyberverteidigung bei der Bundeswehr
 
 (1) Eine Stellenzulage nach Anlage IX erhalten Beamte und Soldaten der Bundeswehr in Besoldungsgruppen der Bundesbesoldungsordnung A, wenn sie verwendet werden
 
@@ -1474,6 +1707,8 @@ Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder d
 
 (4) Die allgemeinen Verwaltungsvorschriften erlässt das Bundesministerium der Verteidigung.
 
+17. Zulage für Beamte bei der Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben und beim Informationstechnikzentrum Bund
+
 (1) Beamte erhalten eine Stellenzulage nach Anlage IX, wenn sie verwendet werden
 
 1. bei der Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben oder
@@ -1482,19 +1717,65 @@ Beamte in Laufbahnen des mittleren Dienstes, in denen die Meisterprüfung oder d
 
 (2) Die Stellenzulage wird neben einer anderen Stellenzulage nur gewährt, soweit sie diese übersteigt.
 
+18. Zulage für Beamte der Bundeswehr und Soldaten in Verwendungen zur Aufrechterhaltung und Sicherstellung des IT-Betriebs und der IT-Infrastruktur der Bundeswehr
+
 (1) Eine Stellenzulage nach Anlage IX erhalten Beamte der Bundeswehr und Soldaten, die bei zentralen Einrichtungen des Geschäftsbereichs des Bundesministeriums der Verteidigung unmittelbar für die Aufrechterhaltung und Sicherstellung des IT-Betriebs und der IT-Infrastruktur der Bundeswehr verwendet werden.
 
 (2) Die Stellenzulage wird nicht neben einer Stellenzulage nach Nummer 8a, 8b oder 16 gewährt.
 
 (3) Die allgemeinen Verwaltungsvorschriften erlässt das Bundesministerium der Verteidigung.
 
+19. Zulage für Beamte der Zentrale der Bundesagentur für Arbeit
+
 Beamte, die in der Zentrale der Bundesagentur für Arbeit verwendet werden, erhalten eine Zulage nach Anlage IX. Mit der Zulage werden auch die mit der Tätigkeit allgemein verbundenen Aufwendungen abgegolten.
+
+Bundesbesoldungsordnung A Aufsteigende Gehälter
+
+Besoldungsgruppe A 2 (weggefallen)
+
+Besoldungsgruppe A 3
+
+Hauptamtsgehilfe
+
+Oberaufseher
+
+Oberschaffner
+
+Oberwachtmeister,
 
 Grenadier, Jäger, Panzerschütze, Panzergrenadier, Panzerjäger, Kanonier, Panzerkanonier, Pionier, Panzerpionier, Funker, Panzerfunker, Schütze, Flieger, Sanitätssoldat, Matrose
 
+Gefreiter
+
+Besoldungsgruppe A 4
+
+Amtsmeister
+
+Hauptaufseher
+
+Hauptschaffner
+
+Hauptwachtmeister,
+
+Oberwart,
+
 Obergefreiter
 
+Hauptgefreiter
+
+Besoldungsgruppe A 5
+
+Betriebsassistent,
+
+Erster Hauptwachtmeister,,
+
+Hauptwart,
+
+Oberamtsmeister
+
 Stabsgefreiter
+
+Oberstabsgefreiter
 
 Unteroffizier
 
@@ -1504,7 +1785,41 @@ Fahnenjunker
 
 Seekadett
 
+Besoldungsgruppe A 6
+
+Betriebsassistent
+
+Erster Hauptwachtmeister,
+
+Hauptwart
+
+Oberamtsmeister
+
+Sekretär
+
 Korporal
+
+Stabskorporal
+
+Stabsunteroffizier
+
+Obermaat
+
+Besoldungsgruppe A 7
+
+Brandmeister
+
+Oberlokomotivführer
+
+Obersekretär
+
+Oberwerkmeister
+
+Polizeimeister
+
+Stabsunteroffizier
+
+Obermaat
 
 Feldwebel
 
@@ -1514,11 +1829,39 @@ Fähnrich
 
 Fähnrich zur See
 
+Oberfeldwebel
+
+Oberbootsmann
+
+Besoldungsgruppe A 8
+
 Hauptlokomotivführer
+
+Hauptsekretär
+
+Hauptwerkmeister
 
 Oberbrandmeister
 
 Polizeiobermeister
+
+Hauptfeldwebel
+
+Hauptbootsmann
+
+Oberfähnrich
+
+Oberfähnrich zur See
+
+Besoldungsgruppe A 9
+
+Amtsinspektor
+
+Betriebsinspektor
+
+Hauptbrandmeister
+
+Inspektor
 
 Kapitän
 
@@ -1526,19 +1869,29 @@ Konsulatssekretär
 
 Kriminalkommissar
 
+Polizeihauptmeister
+
 Polizeikommissar
 
 Stabsfeldwebel
 
 Stabsbootsmann
 
+Oberstabsfeldwebel
+
+Oberstabsbootsmann
+
 Leutnant
 
 Leutnant zur See
 
+Besoldungsgruppe A 10
+
 Konsulatssekretär Erster Klasse
 
 Kriminaloberkommissar
+
+Oberinspektor
 
 Polizeioberkommissar
 
@@ -1548,11 +1901,43 @@ Oberleutnant
 
 Oberleutnant zur See
 
+Besoldungsgruppe A 11
+
+Amtmann
+
+Kanzler
+
+Kriminalhauptkommissar
+
+Polizeihauptkommissar
+
 Seeoberkapitän
+
+Hauptmann
+
+Kapitänleutnant
+
+Besoldungsgruppe A 12
+
+Amtsrat
+
+Kanzler Erster Klasse,
+
+Kriminalhauptkommissar
+
+Polizeihauptkommissar
 
 Rechnungsrat
 
 – als Prüfungsbeamter beim Bundesrechnungshof –
+
+Seehauptkapitän
+
+Hauptmann
+
+Kapitänleutnant
+
+Besoldungsgruppe A 13
 
 Akademischer Rat
 
@@ -1562,15 +1947,29 @@ Erster Kriminalhauptkommissar
 
 Erster Polizeihauptkommissar
 
+Kanzler Erster Klasse,
+
 Konsul
 
 Kustos
 
 Legationsrat
 
+Militärrabbiner
+
+Oberamtsrat
+
 Oberrechnungsrat
 
 – als Prüfungsbeamter beim Bundesrechnungshof –
+
+Pfarrer
+
+Rat
+
+Seehauptkapitän
+
+Fachschuloberlehrer,,
 
 Studienrat
 
@@ -1590,13 +1989,23 @@ Stabsarzt
 
 Stabsveterinär
 
+Besoldungsgruppe A 14
+
 Akademischer Oberrat
 
 – als wissenschaftlicher Mitarbeiter an einer Hochschule –
 
 Konsul Erster Klasse
 
+Legationsrat Erster Klasse
+
+Militärrabbiner
+
 Oberkustos
+
+Oberrat
+
+Pfarrer
 
 Fachschuldirektor
 
@@ -1616,17 +2025,35 @@ Regierungsschulrat
 
 – im Schulaufsichtsdienst –
 
+Oberstleutnant
+
+Fregattenkapitän
+
 Oberstabsapotheker
 
 Oberstabsarzt
 
 Oberstabsveterinär
 
+Besoldungsgruppe A 15
+
 Akademischer Direktor
 
 – als wissenschaftlicher Mitarbeiter an einer Hochschule –
 
+Botschafter
+
 Botschaftsrat
+
+Bundesbankdirektor
+
+Dekan
+
+Direktor
+
+Generalkonsul
+
+Gesandter
 
 Hauptkustos
 
@@ -1646,7 +2073,15 @@ Regierungsschuldirektor
 
 Studiendirektor
 
-– im höheren Dienst als der ständige Vertreter des Leiters einer Fachschule mit beruflichem Unterricht mit mehr als 360 Unterrichtsteilnehmern,, zur Koordinierung schulfachlicher Aufgaben –
+– im höheren Dienst
+
+als der ständige Vertreter des Leiters einer Fachschule mit beruflichem Unterricht mit mehr als 360 Unterrichtsteilnehmern,,
+
+zur Koordinierung schulfachlicher Aufgaben –
+
+Oberstleutnant,
+
+Fregattenkapitän,
 
 Oberfeldapotheker
 
@@ -1658,17 +2093,41 @@ Flottillenarzt
 
 Oberfeldveterinär
 
+Besoldungsgruppe A 16
+
 Abteilungsdirektor
 
 Abteilungspräsident
 
+Botschafter
+
+Botschaftsrat Erster Klasse
+
+Bundesbankdirektor
+
+Direktor
+
+Generalkonsul
+
+Gesandter
+
 Leitender Akademischer Direktor
+
+– als wissenschaftlicher Mitarbeiter an einer Hochschule –
+
+Leitender Dekan
+
+Leitender Direktor
 
 Leitender Militärrabbiner
 
 Ministerialrat
 
+– bei einer obersten Bundesbehörde oder beim Bundeseisenbahnvermögen –
+
 Museumsdirektor und Professor
+
+Vortragender Legationsrat Erster Klasse
 
 Leitender Regierungsschuldirektor
 
@@ -1676,13 +2135,63 @@ Leitender Regierungsschuldirektor
 
 Oberstudiendirektor
 
+– im höheren Dienst als Leiter einer Fachschule mit beruflichem Unterricht mit mehr als 360 Unterrichtsteilnehmern –
+
+Oberst
+
+Kapitän zur See
+
+Oberstapotheker
+
+Flottenapotheker
+
+Oberstarzt
+
+Flottenarzt
+
+Oberstveterinär
+
+Bundesbesoldungsordnung B Feste Gehälter
+
+Besoldungsgruppe B 1
+
+Direktor
+
+Direktor und Professor
+
+Besoldungsgruppe B 2
+
 Abteilungsdirektor, Abteilungspräsident
 
-– als Leiter einer großen und bedeutenden Abteilung bei einer Mittel- oder Oberbehörde, bei einer sonstigen Dienststelle oder Einrichtung, wenn deren Leiter mindestens in die Besoldungsgruppe B 5 eingestuft ist –
+– als Leiter einer großen und bedeutenden Abteilung
+
+bei einer Mittel- oder Oberbehörde,
+
+bei einer sonstigen Dienststelle oder Einrichtung, wenn deren Leiter mindestens in die Besoldungsgruppe B 5 eingestuft ist –
+
+Direktor
+
+Direktor und Professor
 
 Vizepräsident
 
 – bei einer Dienststelle oder sonstigen Einrichtung, wenn der Leiter in die Besoldungsgruppe B 5 eingestuft ist –
+
+Oberst
+
+Kapitän zur See
+
+Oberstapotheker
+
+Flottenapotheker
+
+Oberstarzt
+
+Flottenarzt
+
+Oberstveterinär
+
+Besoldungsgruppe B 3
 
 Abteilungsdirektor, Abteilungspräsident
 
@@ -1710,7 +2219,23 @@ Abteilungspräsident beim Bundesamt für Soziale Sicherung
 
 – als Leiter einer besonders großen und besonders bedeutenden Abteilung –
 
+Botschafter
+
+Botschaftsrat Erster Klasse
+
+Bundesbankdirektor
+
+Direktor
+
+Direktor und Professor
+
+Generalkonsul
+
+Gesandter
+
 Kurator der Museumsstiftung Post und Telekommunikation
+
+Leitender Polizeidirektor beim Deutschen Bundestag
 
 Leitender Postdirektor
 
@@ -1732,11 +2257,49 @@ Vizepräsident
 
 – bei einer Dienststelle oder sonstigen Einrichtung, wenn der Leiter in die Besoldungsgruppe B 6 eingestuft ist –
 
+Vortragender Legationsrat Erster Klasse
+
+Oberst
+
+Kapitän zur See
+
+Oberstapotheker
+
+Flottenapotheker
+
+Oberstarzt
+
+Flottenarzt
+
+Oberstveterinär
+
+Besoldungsgruppe B 4
+
+Direktor
+
+Direktor und Professor
+
+Erster Direktor
+
 Leitender Direktor des Marinearsenals
+
+Präsident
+
+Präsident und Professor
 
 Vizepräsident
 
 – bei einer Dienststelle oder sonstigen Einrichtung, wenn der Leiter in die Besoldungsgruppe B 7 eingestuft ist –
+
+Besoldungsgruppe B 5
+
+Bundesbankdirektor
+
+Direktor
+
+Direktor und Professor
+
+Erster Direktor
 
 Generaldirektor der Staatsbibliothek der Stiftung Preußischer Kulturbesitz
 
@@ -1744,15 +2307,37 @@ Generaldirektor und Professor der Staatlichen Museen der Stiftung Preußischer K
 
 Inspekteur der Bereitschaftspolizeien der Länder
 
+Oberdirektor
+
+Präsident
+
+Präsident und Professor
+
 Vizepräsident, Vizedirektor
 
 – bei einer Dienststelle oder sonstigen Einrichtung, wenn der Leiter in die Besoldungsgruppe B 8 eingestuft ist –
+
+Besoldungsgruppe B 6
+
+Botschafter
+
+Bundesbankdirektor
 
 Bundeswehrdisziplinaranwalt
 
 Direktionspräsident bei der Generalzolldirektion
 
+Direktor
+
+Direktor und Professor
+
+Erster Direktor
+
 Generaldirektor der Deutschen Nationalbibliothek
+
+Generalkonsul
+
+Gesandter
 
 Leiter des Militärrabbinats
 
@@ -1762,9 +2347,21 @@ Militärgeneralvikar
 
 Ministerialdirigent
 
-– bei einer obersten Bundesbehörde als Leiter einer Abteilung, als Leiter einer Unterabteilung, als der ständige Vertreter eines in die Besoldungsgruppe B 9 eingestuften Abteilungsleiters, soweit kein Unterabteilungsleiter vorhanden ist –
+– bei einer obersten Bundesbehörde
+
+als Leiter einer Abteilung,
+
+als Leiter einer Unterabteilung,
+
+als der ständige Vertreter eines in die Besoldungsgruppe B 9 eingestuften Abteilungsleiters, soweit kein Unterabteilungsleiter vorhanden ist –
 
 – beim Bundespräsidialamt und beim Bundeskanzleramt als Leiter einer auf Dauer eingerichteten Gruppe –
+
+Oberdirektor
+
+Präsident
+
+Präsident und Professor
 
 Vizepräsident
 
@@ -1780,9 +2377,21 @@ Generalapotheker
 
 Generalarzt
 
+Admiralarzt
+
+Besoldungsgruppe B 7
+
+Direktor
+
 Ministerialdirigent
 
 – im Bundesministerium der Verteidigung als ständiger Vertreter des Leiters einer großen oder bedeutenden Abteilung oder als Leiter des Stabes Organisation und Revision –
+
+Oberdirektor
+
+Präsident
+
+Präsident und Professor
 
 Vizepräsident
 
@@ -1796,11 +2405,31 @@ Konteradmiral
 
 Generalstabsarzt
 
+Admiralstabsarzt
+
+Besoldungsgruppe B 8
+
+Direktor
+
+Erster Direktor
+
+Präsident
+
+Präsident und Professor
+
+Besoldungsgruppe B 9
+
+Botschafter
+
+Bundesbankdirektor
+
 Direktor beim Bundesverfassungsgericht
 
 Ministerialdirektor
 
 – bei einer obersten Bundesbehörde als Leiter einer Abteilung –
+
+Präsident
 
 Vizepräsident des Bundesrechnungshofes
 
@@ -1809,6 +2438,10 @@ Generalleutnant
 Vizeadmiral
 
 Generaloberstabsarzt
+
+Admiraloberstabsarzt
+
+Besoldungsgruppe B 10
 
 Ministerialdirektor
 
@@ -1820,29 +2453,317 @@ Ministerialdirektor
 
 Präsident der Deutschen Rentenversicherung Bund
 
+General
+
+Admiral
+
+Besoldungsgruppe B 11
+
 Präsident des Bundesrechnungshofes
 
 Staatssekretär
 
-### Anlage II — (zu § 32 Satz 1)
+Erhält eine Amtszulage nach Anlage IX.
+
+Beamte im Justizdienst erhalten eine Amtszulage nach Anlage IX. Neben der Amtszulage steht eine Amtszulage nach der Fußnote 1 nicht zu.
+
+Als Eingangsamt.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Soweit nicht in der Besoldungsgruppe A 6.
+
+Beamte im Justizdienst erhalten eine Amtszulage nach Anlage IX. Neben der Amtszulage steht eine Amtszulage nach der Fußnote 1 nicht zu.
+
+Soweit nicht in der Besoldungsgruppe A 5.
+
+Beamte im Justizdienst erhalten eine Amtszulage nach Anlage IX.
+
+Als Eingangsamt.
+
+Soweit nicht in der Besoldungsgruppe A 7.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Als Eingangsamt.
+
+Auch als Eingangsamt.
+
+Auch als Eingangsamt für Laufbahnen des mittleren technischen Dienstes.
+
+Soweit nicht in der Besoldungsgruppe A 6.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Beamte und Soldaten in Funktionen, die sich von denen der Besoldungsgruppe A 9 abheben, können eine Amtszulage nach Anlage IX erhalten.
+
+Auch als Eingangsamt (siehe § 23 Absatz 2).
+
+Auch als Eingangsamt (siehe § 23 Absatz 2).
+
+Im Auswärtigen Dienst.
+
+Soweit nicht in der Besoldungsgruppe A 12.
+
+Soweit nicht in der Besoldungsgruppe A 13.
+
+Im Auswärtigen Dienst.
+
+Soweit nicht in der Besoldungsgruppe A 11.
+
+Beamte des gehobenen Dienstes und Soldaten im Dienstgrad Stabshauptmann oder Stabskapitänleutnant in Funktionen, die sich von denen der Besoldungsgruppe A 13 abheben, können eine Amtszulage nach Anlage IX erhalten.
+
+Soweit nicht in der Besoldungsgruppe A 12.
+
+Im Auswärtigen Dienst.
+
+Soweit nicht in der Besoldungsgruppe A 14.
+
+Mit der Befähigung für das Lehramt an Realschulen.
+
+Erhält als der ständige Vertreter eines Fachschuldirektors oder als Fachvorsteher eine Amtszulage nach Anlage IX.
+
+Als Eingangsamt.
+
+Mit der Befähigung für ein Lehramt.
+
+Führt während der Verwendung als Leiter einer Botschaft oder Gesandtschaft die Amtsbezeichnung „Botschafter“ oder „Gesandter“.
+
+Soweit nicht in der Besoldungsgruppe A 15.
+
+Soweit nicht in der Besoldungsgruppe A 13.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Mit der Befähigung für das Lehramt an Realschulen.
+
+Bei Schulen mit Teilzeitunterricht rechnen 2,5 Unterrichtsteilnehmer mit Teilzeitunterricht als einer.
+
+Mit der Befähigung für ein Lehramt.
+
+Soweit nicht in den Besoldungsgruppen A 16, B 3, B 6, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 16, B 3, B 5, B 6, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 16, B 2, B 3, B 4, B 6, B 7, B 8, B 9. Prüfer als Gruppenleiter beim Deutschen Patent- und Markenamt erhalten eine Amtszulage nach Anlage IX.
+
+Soweit nicht in den Besoldungsgruppen A 16, B 3, B 6.
+
+Soweit nicht in der Besoldungsgruppe A 14.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Bei Schulen mit Teilzeitunterricht rechnen 2,5 Unterrichtsteilnehmer mit Teilzeitunterricht als einer.
+
+Auf herausgehobenen Dienstposten.
+
+Soweit nicht in den Besoldungsgruppen A 15, B 3, B 6, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 15, B 3, B 5, B 6, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 15, B 2, B 3, B 4, B 5, B 6, B 7, B 8, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 15, B 3, B 6.
+
+Nur in Stellen von besonderer Bedeutung.
+
+Für die Leiter von besonders großen und besonders bedeutenden unteren Verwaltungsbehörden sowie die Leiter von Mittelbehörden oder Oberbehörden können nach Maßgabe des Haushalts Planstellen mit einer Amtszulage nach Anlage IX ausgestattet werden.
+
+Soweit nicht in der Besoldungsgruppe B 3.
+
+Bei Schulen mit Teilzeitunterricht rechnen 2,5 Unterrichtsteilnehmer mit Teilzeitunterricht als einer.
+
+Soweit nicht in den Besoldungsgruppen B 2, B 3.
+
+Wenn nicht in den Besoldungsgruppen B 2, B 3, B 4, B 5, B 6.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 2, B 3, B 4, B 5, B 6, B 7, B 8.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 3, B 4, B 5, B 6, B 7, B 8.
+
+Wenn nicht in den Besoldungsgruppen B 1, B 3, B 4, B 5, B 6.
+
+Der Amtsbezeichnung kann ein Zusatz beigefügt werden, der auf die Dienststelle oder sonstige Einrichtung hinweist, der der Amtsinhaber angehört. Der Zusatz „und Professor“ darf beigefügt werden, wenn der Leiter der Dienststelle oder sonstigen Einrichtung diesen Zusatz in der Amtsbezeichnung führt.
+
+Soweit nicht in den Besoldungsgruppen A 16, B 3.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 6, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 5, B 6, B 9.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 2, B 4, B 5, B 6, B 7, B 8.
+
+Wenn nicht in den Besoldungsgruppen B 1, B 2, B 4, B 5, B 6.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 6.
+
+Soweit nicht in der Besoldungsgruppe A 16.
+
+Der Leiter des Präsidialbüros des Präsidenten des Deutschen Bundestages erhält eine Stellenzulage in Höhe des Unterschiedsbetrages zwischen dem Grundgehalt der Besoldungsgruppe B 3 und dem Grundgehalt der Besoldungsgruppe B 6.
+
+Der Amtsbezeichnung kann ein Zusatz beigefügt werden, der auf die Dienststelle oder sonstige Einrichtung hinweist, der der Amtsinhaber angehört. Der Zusatz „und Professor“ darf beigefügt werden, wenn der Leiter der Dienststelle oder sonstigen Einrichtung diesen Zusatz in der Amtsbezeichnung führt.
+
+Soweit nicht in den Besoldungsgruppen A 16, B 2.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 2, B 3, B 5, B 6, B 7, B 8.
+
+Soweit nicht in den Besoldungsgruppen B 5, B 6.
+
+Soweit nicht in den Besoldungsgruppen B 5, B 6, B 7, B 8, B 9.
+
+Der Amtsbezeichnung kann ein Zusatz beigefügt werden, der auf die Dienststelle oder sonstige Einrichtung hinweist, der der Amtsinhaber angehört. Der Zusatz „und Professor“ darf beigefügt werden, wenn der Leiter der Dienststelle oder sonstigen Einrichtung diesen Zusatz in der Amtsbezeichnung führt.
+
+Wenn nicht in den Besoldungsgruppen B 1, B 2, B 3, B 5, B 6.
+
+Wenn nicht in den Besoldungsgruppen B 5, B 6, B 7, B 8.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 3, B 6, B 9.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 2, B 3, B 4, B 6, B 7, B 8.
+
+Wenn nicht in den Besoldungsgruppen B 1, B 2, B 3, B 4, B 6.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 6, B 8.
+
+Soweit nicht in den Besoldungsgruppen B 6, B 7.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 6, B 7, B 8, B 9.
+
+Wenn nicht in den Besoldungsgruppen B 4, B 6, B 7, B 8.
+
+Der Amtsbezeichnung kann ein Zusatz beigefügt werden, der auf die Dienststelle oder sonstige Einrichtung hinweist, der der Amtsinhaber angehört. Der Zusatz „und Professor“ darf beigefügt werden, wenn der Leiter der Dienststelle oder sonstigen Einrichtung diesen Zusatz in der Amtsbezeichnung führt.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 3, B 9.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 3, B 5, B 9.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 2, B 3, B 4, B 5, B 7, B 8.
+
+Wenn nicht in den Besoldungsgruppen B 1, B 2, B 3, B 4, B 5.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 5, B 8.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 3.
+
+Soweit die Funktion nicht dem Amt des Ministerialdirektors in die Besoldungsgruppe B 9 zugeordnet ist.
+
+Soweit die Funktion nicht dem Amt des Ministerialrats in die Besoldungsgruppe B 3 zugeordnet ist.
+
+Soweit nicht in den Besoldungsgruppen B 5, B 7.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 5, B 7, B 8, B 9.
+
+Wenn nicht in den Besoldungsgruppen B 4, B 5, B 7, B 8.
+
+Der Amtsbezeichnung kann ein Zusatz beigefügt werden, der auf die Dienststelle oder sonstige Einrichtung hinweist, der der Amtsinhaber angehört.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 2, B 3, B 4, B 5, B 6, B 8.
+
+Für höchstens einen Geschäftsführer, dessen Funktion sich von denen der Geschäftsführer in den Besoldungsgruppen B 5, B 6 abhebt.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 5, B 6, B 8, B 9.
+
+Wenn nicht in den Besoldungsgruppen B 4, B 5, B 6, B 8.
+
+Wenn nicht in den Besoldungsgruppen A 15, A 16, B 1, B 2, B 3, B 4, B 5, B 6, B 7.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 5, B 6.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 5, B 6, B 7, B 9.
+
+Wenn nicht in den Besoldungsgruppen B 4, B 5, B 6, B 7.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 3, B 6.
+
+Soweit nicht in den Besoldungsgruppen A 15, A 16, B 3, B 5, B 6.
+
+Soweit die Funktion nicht dem Amt des Ministerialdirigenten in Besoldungsgruppe B 6 zugeordnet ist. Auch in der Funktion einer übergeordneten Leitung mehrerer Abteilungen.
+
+Soweit nicht in den Besoldungsgruppen B 4, B 5, B 6, B 7, B 8.
+
+Erhält als Generalinspekteur der Bundeswehr eine Amtszulage nach Anlage IX.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Beamte im Justizdienst erhalten eine Amtszulage nach Anlage IX. Neben der Amtszulage steht eine Amtszulage nach der Fußnote 1 nicht zu.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+### Anlage II — (zu § 32 Satz 1) Bundesbesoldungsordnung W
+
+(Fundstelle: BGBl. I 2013, 1538) bzgl. der einzelnen Änderungen vgl. Fußnote
 
 Vorbemerkungen
+
+1. Zulagen
 
 (1) Für Professoren, die bei obersten Bundesbehörden oder bei obersten Gerichtshöfen des Bundes verwendet werden, gilt die Nummer 7 der Vorbemerkungen zu den Bundesbesoldungsordnungen A und B mit der Maßgabe entsprechend, dass sich die Zulage in der Besoldungsgruppe W 1 nach dem Endgrundgehalt der Besoldungsgruppe A 13 und in den Besoldungsgruppen W 2 und W 3 nach dem Grundgehalt der Besoldungsgruppe B 3 berechnet. Bei Professoren, denen bei ihrer Verwendung bei obersten Bundesbehörden oder bei obersten Gerichtshöfen des Bundes ein zweites Hauptamt als Beamter oder Richter übertragen worden ist, richtet sich die Stellenzulage nach dem zweiten Hauptamt. Die für das zweite Hauptamt maßgebende Besoldungsgruppe bestimmt sich nach der in Anlage IX für die Beamten, Richter und Soldaten bei obersten Behörden und obersten Gerichtshöfen des Bundes getroffenen Regelung.
 
 (2) Professoren der Besoldungsgruppe W 1 erhalten, wenn sie sich als Hochschullehrer bewährt haben (§ 132 Absatz 2 Satz 2 des Bundesbeamtengesetzes), ab dem Zeitpunkt der ersten Verlängerung des Beamtenverhältnisses auf Zeit eine nicht ruhegehaltfähige Zulage in Höhe von monatlich 273,00 Euro.
 
+2. Dienstbezüge für Professoren als Richter
+
 Professoren an einer Hochschule, die zugleich das Amt eines Richters der Besoldungsgruppen R 1 oder R 2 ausüben, erhalten, solange sie beide Ämter bekleiden, die Dienstbezüge aus ihrem Amt als Professor und eine nicht ruhegehaltfähige Zulage. Die Zulage beträgt, wenn der Professor ein Amt der Besoldungsgruppe R 1 ausübt, monatlich 205,54 Euro, wenn er ein Amt der Besoldungsgruppe R 2 ausübt, monatlich 230,08 Euro.
+
+3. Amtsbezeichnungen
 
 Weibliche Beamte führen die Amtsbezeichnung in der weiblichen Form. Personen, für die im Personenstandsregister weder die Geschlechtsangabe „weiblich“ noch „männlich“ eingetragen ist, können wählen, ob sie eine Amtsbezeichnung in männlicher oder weiblicher Form oder als Doppelbezeichnung führen. Jeder Amtsbezeichnung kann auf Wunsch der Klammerzusatz „(divers)“ oder „(ohne Geschlechtsangabe)“ hinzugefügt werden.
 
+Besoldungsgruppe W 1
+
 Professor als Juniorprofessor
 
-### Anlage III — (zu § 37 Satz 1)
+Besoldungsgruppe W 2
+
+Professor
+
+Universitätsprofessor
+
+Präsident der ...,,
+
+Vizepräsident der ...,,
+
+Kanzler der ...,,
+
+Besoldungsgruppe W 3
+
+Professor
+
+Universitätsprofessor
+
+Präsident der …,,
+
+Vizepräsident der …,,
+
+Kanzler der …,,
+
+Soweit nicht in der Besoldungsgruppe W 3.
+
+Der Amtsbezeichnung ist ein Zusatz beizufügen, der auf die Hochschule hinweist, der der Amtsinhaber angehört.
+
+Soweit nicht in Besoldungsgruppen der Bundesbesoldungsordnungen A und B (§ 32 Satz 3).
+
+Soweit nicht in der Besoldungsgruppe W 2.
+
+Der Amtsbezeichnung ist ein Zusatz beizufügen, der auf die Hochschule hinweist, der der Amtsinhaber angehört.
+
+Soweit nicht in Besoldungsgruppen der Bundesbesoldungsordnungen A und B (§ 32 Satz 3).
+
+### Anlage III — (zu § 37 Satz 1) Bundesbesoldungsordnung R
+
+(Fundstelle: BGBl. I 2013, 1539)
 
 Vorbemerkungen
 
+1. Amtsbezeichnungen
+
 Weibliche Richter und Staatsanwälte führen die Amtsbezeichnungen in der weiblichen Form. Personen, für die im Personenstandsregister weder die Geschlechtsangabe „weiblich“ noch „männlich“ eingetragen ist, können wählen, ob sie eine Amtsbezeichnung in männlicher oder weiblicher Form oder als Doppelbezeichnung führen. Jeder Amtsbezeichnung kann auf Wunsch der Klammerzusatz „(divers)“ oder „(ohne Geschlechtsangabe)“ hinzugefügt werden.
+
+2. Zulage für Richter und Staatsanwälte bei obersten Gerichtshöfen des Bundes sowie bei obersten Behörden
 
 (1) Richter und Staatsanwälte erhalten, wenn sie bei obersten Gerichtshöfen des Bundes oder obersten Bundesbehörden verwendet werden, eine Stellenzulage nach Anlage IX.
 
@@ -1850,11 +2771,19 @@ Weibliche Richter und Staatsanwälte führen die Amtsbezeichnungen in der weibli
 
 (3) Richter und Staatsanwälte erhalten während der Verwendung bei obersten Behörden eines Landes, das für die Richter und Staatsanwälte für die Verwendung bei seinen obersten Behörden eine Stellenzulage vorsieht, die Stellenzulage in der nach dem Besoldungsrecht dieses Landes bestimmten Höhe.
 
+Besoldungsgruppe R 1 (weggefallen)
+
+Besoldungsgruppe R 2
+
 Richter am Bundespatentgericht
 
 Vorsitzender Richter am Truppendienstgericht
 
+Vizepräsident des Truppendienstgerichts
+
 Staatsanwalt beim Bundesgerichtshof
+
+Besoldungsgruppe R 3
 
 Vorsitzender Richter am Bundespatentgericht
 
@@ -1862,7 +2791,13 @@ Präsident des Truppendienstgerichts
 
 Oberstaatsanwalt beim Bundesgerichtshof
 
+Besoldungsgruppe R 4 (weggefallen)
+
+Besoldungsgruppe R 5
+
 Vizepräsident des Bundespatentgerichts
+
+Besoldungsgruppe R 6
 
 Richter am Bundesarbeitsgericht
 
@@ -1876,9 +2811,15 @@ Richter am Bundesverwaltungsgericht
 
 Bundesanwalt beim Bundesgerichtshof
 
+Besoldungsgruppe R 7
+
+Bundesanwalt beim Bundesgerichtshof
+
 – als Abteilungsleiter bei der Bundesanwaltschaft –
 
 – als der ständige Vertreter des Generalbundesanwalts –
+
+Besoldungsgruppe R 8
 
 Vorsitzender Richter am Bundesarbeitsgericht
 
@@ -1892,7 +2833,21 @@ Vorsitzender Richter am Bundesverwaltungsgericht
 
 Präsident des Bundespatentgerichts
 
+Vizepräsident des Bundesarbeitsgerichts
+
+Vizepräsident des Bundesfinanzhofs
+
+Vizepräsident des Bundesgerichtshofs
+
+Vizepräsident des Bundessozialgerichts
+
+Vizepräsident des Bundesverwaltungsgerichts
+
+Besoldungsgruppe R 9
+
 Generalbundesanwalt beim Bundesgerichtshof
+
+Besoldungsgruppe R 10
 
 Präsident des Bundesarbeitsgerichts
 
@@ -1904,7 +2859,39 @@ Präsident des Bundessozialgerichts
 
 Präsident des Bundesverwaltungsgerichts
 
-### Anlage IV — (zu § 20 Absatz 2 Satz 2, § 32 Satz 2, § 37 Satz 2)
+Erhält als der ständige Vertreter des Präsidenten eine Amtszulage nach Anlage IX.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+Erhält eine Amtszulage nach Anlage IX.
+
+### Anlage IV — (zu § 20 Absatz 2 Satz 2, § 32 Satz 2, § 37 Satz 2) Gültig ab 1. März 2024
+
+(Fundstelle: BGBl. 2023 I Nr. 414, S. 14 – 15)
+
+Grundgehalt
+
+1. Bundesbesoldungsordnung A
+
+| Besol- dungs- gruppe | Grundgehalt (Monatsbetrag in Euro) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Stufe 1 | Stufe 2 | Stufe 3 | Stufe 4 | Stufe 5 | Stufe 6 | Stufe 7 | Stufe 8 |  |
+| A 3 | 2 706,99 | 2 763,31 | 2 819,66 | 2 865,01 | 2 910,36 | 2 955,72 | 3 001,08 | 3 046,42 |
+| A 4 | 2 759,23 | 2 826,55 | 2 893,88 | 2 947,47 | 3 001,08 | 3 054,68 | 3 108,26 | 3 157,76 |
+| A 5 | 2 778,44 | 2 862,26 | 2 929,59 | 2 995,58 | 3 061,57 | 3 128,91 | 3 194,84 | 3 259,46 |
+| A 6 | 2 833,40 | 2 931,00 | 3 029,92 | 3 105,51 | 3 183,86 | 3 259,46 | 3 343,26 | 3 416,11 |
+| A 7 | 2 963,97 | 3 050,57 | 3 164,65 | 3 281,42 | 3 395,49 | 3 510,94 | 3 597,53 | 3 684,10 |
+| A 8 | 3 123,39 | 3 227,85 | 3 374,87 | 3 523,33 | 3 671,73 | 3 774,80 | 3 879,24 | 3 982,32 |
+| A 9 | 3 354,26 | 3 457,34 | 3 619,52 | 3 784,42 | 3 946,56 | 4 056,80 | 4 171,47 | 4 283,30 |
+| A 10 | 3 575,51 | 3 717,07 | 3 921,86 | 4 127,55 | 4 337,08 | 4 482,89 | 4 628,67 | 4 774,53 |
+| A 11 | 4 056,80 | 4 273,37 | 4 488,54 | 4 705,13 | 4 853,76 | 5 002,40 | 5 151,04 | 5 299,72 |
+| A 12 | 4 334,26 | 4 590,49 | 4 848,12 | 5 104,32 | 5 282,70 | 5 458,23 | 5 635,18 | 5 814,97 |
+| A 13 | 5 046,30 | 5 286,94 | 5 526,17 | 5 766,83 | 5 932,45 | 6 099,51 | 6 265,11 | 6 427,89 |
+| A 14 | 5 183,60 | 5 493,61 | 5 805,05 | 6 115,06 | 6 328,80 | 6 544,01 | 6 757,73 | 6 972,92 |
+| A 15 | 6 289,17 | 6 569,48 | 6 783,22 | 6 997,00 | 7 210,74 | 7 423,08 | 7 635,43 | 7 846,32 |
+| A 16 | 6 916,29 | 7 241,90 | 7 488,19 | 7 734,52 | 7 979,41 | 8 227,16 | 8 473,46 | 8 716,97 |
+
+Erhöhungsbeträge für die Besoldungsgruppen A 5, A 6, A 9 und A 10
 
 Das Grundgehalt erhöht sich in den Besoldungsgruppen A 5 und A 6
 
@@ -1912,19 +2899,76 @@ Das Grundgehalt erhöht sich in den Besoldungsgruppen A 5 und A 6
 
 – für Soldaten in der Laufbahngruppe der Unteroffiziere sowie für Fahnenjunker und Seekadetten
 
+um 25,15 Euro.
+
 Es erhöht sich in den Besoldungsgruppen A 9 und A 10
 
 – für Beamte des gehobenen Dienstes sowie
 
 – für Offiziere
 
+um 10,97 Euro.
+
+Beträge für die weggefallene Besoldungsgruppe A 2
+
 Die Beträge für die weggefallene Besoldungsgruppe A 2 macht das Bundesministerium des Innern und für Heimat im Bundesgesetzblatt bekannt.
+
+2. Bundesbesoldungsordnung B
+
+| Besoldungsgruppe | Grundgehalt (Monatsbetrag in Euro) |
+| --- | --- |
+| B 1 | 7 846,32 |
+| B 2 | 9 080,76 |
+| B 3 | 9 603,10 |
+| B 4 | 10 149,51 |
+| B 5 | 10 776,64 |
+| B 6 | 11 372,63 |
+| B 7 | 11 947,35 |
+| B 8 | 12 548,95 |
+| B 9 | 13 294,99 |
+| B 10 | 15 612,33 |
+| B 11 | 16 084,36 |
+
+3. Bundesbesoldungsordnung W
+
+| Besoldungsgruppe | Grundgehalt (Monatsbetrag in Euro) |  |  |
+| --- | --- | --- | --- |
+| W 1 | 5 524,76 |  |  |
+|  | Stufe 1 | Stufe 2 | Stufe 3 |
+| W 2 | 6 812,67 | 7 201,04 | 7 589,39 |
+| W 3 | 7 589,39 | 8 107,20 | 8 625,02 |
+
+4. Bundesbesoldungsordnung R
+
+| Besol- dungs- gruppe | Grundgehalt (Monatsbetrag in Euro) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Stufe 1 | Stufe 2 | Stufe 3 | Stufe 4 | Stufe 5 | Stufe 6 | Stufe 7 | Stufe 8 |  |
+| R 2 | 6 086,73 | 6 388,29 | 6 688,40 | 7 098,93 | 7 512,25 | 7 924,21 | 8 337,58 | 8 750,94 |
+
+| R 3 | 9 603,10 |
+| --- | --- |
+| R 5 | 10 776,64 |
+| R 6 | 11 372,63 |
+| R 7 | 11 947,35 |
+| R 8 | 12 548,95 |
+| R 9 | 13 294,99 |
+| R 10 | 16 084,36 |
+
+Beträge für die weggefallenen Besoldungsgruppen R 1 und R 4
 
 Die Beträge für die weggefallenen Besoldungsgruppen R 1 und R 4 macht das Bundesministerium des Innern und für Heimat im Bundesgesetzblatt bekannt.
 
 > (+++ Hinweis: Für Beamtinnen und Beamte bei den Postnachfolgeunternehmen vgl. Bek. 2032-26-10 v. 13.11.2018 I 1905 +++)
 
-### Anlage V — (zu § 39 Absatz 1 Satz 1)
+### Anlage V — (zu § 39 Absatz 1 Satz 1) Gültig ab 1. März 2024
+
+(Fundstelle: BGBl. 2023 I Nr. 414, S. 16)
+
+Familienzuschlag (Monatsbetrag in Euro)
+
+|  | Stufe 1 (§ 40 Absatz 1) | Stufe 2 (§ 40 Absatz 2) |  |
+| --- | --- | --- | --- |
+|  | 171,28 | 317,66 |  |
 
 Der Familienzuschlag erhöht sich
 
@@ -1932,14 +2976,295 @@ Der Familienzuschlag erhöht sich
 
 – für jedes weitere zu berücksichtigende Kind um 456,06 Euro.
 
+Erhöhungsbeträge für die Besoldungsgruppen A 3 bis A 5 und für Anwärter des einfachen Dienstes
+
+Für die Besoldungsgruppen A 3 bis A 5 und für Anwärter des einfachen Dienstes erhöht sich der Familienzuschlag wie folgt:
+
+| 1. | für das erste zu berücksichtigende Kind für die Besoldungsgruppen A 3 bis A 5 und für Anwärter des einfachen Dienstes um | 5,37 Euro, |  |
+| --- | --- | --- | --- |
+| 2. | für jedes weitere zu berücksichtigende Kind |  |  |
+|  | – | in der Besoldungsgruppe A 3 und für Anwärter des einfachen Dienstes um | 26,84 Euro, |
+|  | – | in der Besoldungsgruppe A 4 um | 21,47 Euro, |
+|  | – | in der Besoldungsgruppe A 5 um | 16,10 Euro. |
+
+Soweit dadurch im Einzelfall die Besoldung hinter derjenigen aus einer niedrigeren Besoldungsgruppe zurückbleibt, wird der Unterschiedsbetrag zusätzlich gewährt.
+
+Anrechnungsbetrag nach § 39 Absatz 2 Satz 1
+
+| – Besoldungsgruppen A 3 bis A 8: | 144,27 Euro |
+| --- | --- |
+| – Besoldungsgruppen A 9 bis A 12: | 153,15 Euro |
+
 > (+++ Hinweis: Für Beamtinnen und Beamte bei den Postnachfolgeunternehmen vgl. Bek. 2032-26-10 v. 13.11.2019 I 1905 +++)
 
-### Anlage VI — (zu § 53 Absatz 2 Satz 1 und 3 sowie Absatz 3 Satz 1 und 4)
+### Anlage VI — (zu § 53 Absatz 2 Satz 1 und 3 sowie Absatz 3 Satz 1 und 4) Gültig ab 1. März 2024
+
+(Fundstelle: BGBl. 2023 I Nr. 414, S. 17)
+
+Auslandszuschlag
 
 VI.1 (Monatsbetrag in Euro)
 
+| Grund- gehalts- spanne | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 2 787,43 | 3 113,28 | 3 483,49 | 3 904,12 | 4 392,16 | 4 951,52 | 5 587,12 | 6 309,26 | 7 129,79 | 8 062,11 | 9 121,43 | 10 325,00 | 11 692,57 |  |  |
+| bis | bis | bis | bis | bis | bis | bis | bis | bis | bis | bis | bis | bis | bis | ab |  |
+| 2 787,42 | 3 113,27 | 3 483,48 | 3 904,11 | 4 392,15 | 4 951,51 | 5 587,11 | 6 309,25 | 7 129,78 | 8 062,10 | 9 121,42 | 10 324,99 | 11 692,56 | 13 246,45 | 13 246,46 |  |
+| Zonen- stufe |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1 | 1 019,70 | 1 090,98 | 1 167,46 | 1 253,00 | 1 345,05 | 1 447,42 | 1 558,88 | 1 682,05 | 1 818,15 | 1 969,79 | 2 135,71 | 2 205,71 | 2 279,57 | 2 358,66 | 2 442,93 |
+| 2 | 1 115,58 | 1 192,06 | 1 275,04 | 1 365,77 | 1 465,59 | 1 575,78 | 1 695,02 | 1 827,23 | 1 972,42 | 2 133,09 | 2 309,40 | 2 389,75 | 2 475,32 | 2 566,04 | 2 663,26 |
+| 3 | 1 210,23 | 1 293,19 | 1 382,61 | 1 479,83 | 1 587,44 | 1 704,08 | 1 832,41 | 1 972,42 | 2 126,64 | 2 296,43 | 2 481,83 | 2 573,84 | 2 671,05 | 2 774,74 | 2 883,61 |
+| 4 | 1 304,83 | 1 394,29 | 1 490,22 | 1 593,91 | 1 707,95 | 1 832,41 | 1 968,50 | 2 117,55 | 2 280,89 | 2 459,76 | 2 655,47 | 2 757,90 | 2 866,79 | 2 982,14 | 3 103,95 |
+| 5 | 1 400,78 | 1 495,41 | 1 597,81 | 1 707,95 | 1 828,52 | 1 960,72 | 2 104,61 | 2 261,46 | 2 433,84 | 2 623,08 | 2 829,18 | 2 941,97 | 3 062,50 | 3 189,53 | 3 325,61 |
+| 6 | 1 495,41 | 1 596,53 | 1 704,08 | 1 822,04 | 1 950,36 | 2 089,06 | 2 240,70 | 2 406,61 | 2 588,09 | 2 786,39 | 3 002,86 | 3 126,00 | 3 258,25 | 3 396,94 | 3 546,01 |
+| 7 | 1 591,32 | 1 697,61 | 1 811,67 | 1 936,07 | 2 070,92 | 2 217,38 | 2 378,10 | 2 551,80 | 2 742,33 | 2 949,72 | 3 176,57 | 3 311,37 | 3 453,95 | 3 605,61 | 3 766,34 |
+| 8 | 1 685,93 | 1 798,71 | 1 919,28 | 2 050,20 | 2 191,44 | 2 345,68 | 2 514,24 | 2 696,98 | 2 895,29 | 3 113,03 | 3 350,25 | 3 495,43 | 3 649,67 | 3 813,01 | 3 986,68 |
+| 9 | 1 781,82 | 1 899,82 | 2 026,82 | 2 164,22 | 2 313,30 | 2 475,32 | 2 650,30 | 2 842,15 | 3 049,51 | 3 276,38 | 3 523,93 | 3 679,48 | 3 845,40 | 4 020,37 | 4 207,04 |
+| 10 | 1 876,46 | 2 000,91 | 2 134,41 | 2 278,28 | 2 433,84 | 2 603,65 | 2 786,39 | 2 986,03 | 3 203,76 | 3 439,71 | 3 696,35 | 3 863,55 | 4 039,83 | 4 227,78 | 4 427,40 |
+| 11 | 1 971,13 | 2 102,00 | 2 240,70 | 2 392,36 | 2 555,67 | 2 731,95 | 2 923,82 | 3 131,21 | 3 356,75 | 3 602,99 | 3 870,05 | 4 047,63 | 4 235,54 | 4 436,49 | 4 649,06 |
+| 12 | 2 067,02 | 2 203,09 | 2 348,32 | 2 506,42 | 2 676,21 | 2 860,29 | 3 059,90 | 3 276,38 | 3 510,97 | 3 766,34 | 4 043,73 | 4 231,66 | 4 431,26 | 4 643,87 | 4 869,40 |
+| 13 | 2 161,66 | 2 304,20 | 2 455,84 | 2 619,21 | 2 796,78 | 2 988,62 | 3 196,03 | 3 421,55 | 3 665,23 | 3 929,66 | 4 217,39 | 4 415,74 | 4 627,02 | 4 851,23 | 5 089,78 |
+| 14 | 2 257,56 | 2 405,31 | 2 563,46 | 2 733,26 | 2 918,62 | 3 116,93 | 3 332,10 | 3 565,40 | 3 818,21 | 4 092,99 | 4 391,11 | 4 599,79 | 4 822,75 | 5 058,65 | 5 310,10 |
+| 15 | 2 352,18 | 2 506,42 | 2 669,77 | 2 847,31 | 3 039,17 | 3 245,26 | 3 469,50 | 3 710,61 | 3 972,45 | 4 256,33 | 4 564,79 | 4 785,15 | 5 018,44 | 5 267,36 | 5 530,45 |
+| 16 | 2 446,79 | 2 607,54 | 2 777,32 | 2 961,40 | 3 159,71 | 3 374,90 | 3 605,61 | 3 855,75 | 4 126,66 | 4 419,62 | 4 737,20 | 4 969,19 | 5 214,20 | 5 474,72 | 5 750,83 |
+| 17 | 2 542,73 | 2 708,63 | 2 884,91 | 3 075,44 | 3 281,56 | 3 503,20 | 3 741,71 | 4 000,93 | 4 280,94 | 4 582,94 | 4 910,88 | 5 153,28 | 5 409,90 | 5 682,12 | 5 972,47 |
+| 18 | 2 637,36 | 2 808,42 | 2 992,49 | 3 189,53 | 3 402,09 | 3 631,52 | 3 879,09 | 4 146,11 | 4 433,88 | 4 746,25 | 5 084,58 | 5 337,33 | 5 605,65 | 5 890,81 | 6 192,84 |
+| 19 | 2 733,26 | 2 909,55 | 3 100,08 | 3 303,61 | 3 522,62 | 3 759,85 | 4 015,20 | 4 290,01 | 4 588,15 | 4 909,60 | 5 258,29 | 5 521,37 | 5 801,37 | 6 098,23 | 6 413,18 |
+| 20 | 2 827,87 | 3 010,63 | 3 206,35 | 3 417,66 | 3 644,49 | 3 888,17 | 4 151,30 | 4 435,17 | 4 742,39 | 5 072,90 | 5 431,96 | 5 705,46 | 5 997,09 | 6 305,58 | 6 633,53 |
+
 VI.2
 
-### Anlage VIII — (zu § 61)
+| Zonen- stufe | Monats- betrag in Euro |
+| --- | --- |
+| 1 | 172,20 |
+| 2 | 189,82 |
+| 3 | 207,46 |
+| 4 | 225,06 |
+| 5 | 244,06 |
+| 6 | 261,67 |
+| 7 | 279,31 |
+| 8 | 296,95 |
+| 9 | 314,54 |
+| 10 | 332,20 |
+| 11 | 349,84 |
+| 12 | 367,44 |
+| 13 | 385,07 |
+| 14 | 402,71 |
+| 15 | 420,32 |
+| 16 | 437,97 |
+| 17 | 455,61 |
+| 18 | 473,21 |
+| 19 | 492,17 |
+| 20 | 509,81 |
 
-### Anlage IX — (zu den Anlagen I und III)
+### Anlage VIII — (zu § 61) Gültig ab 1. März 2024
+
+(Fundstelle: BGBl. 2023 I Nr. 414, S. 18)
+
+Anwärtergrundbetrag
+
+| Laufbahnen | Grundbetrag (Monatsbetrag in Euro) |
+| --- | --- |
+| des einfachen Dienstes | 1 407,63 |
+| des mittleren Dienstes | 1 473,37 |
+| des gehobenen Dienstes | 1 744,22 |
+| des höheren Dienstes | 2 624,08 |
+
+### Anlage IX — (zu den Anlagen I und III) Gültig ab 1. März 2024
+
+(Fundstelle: BGBl. 2023 I Nr. 414, S. 19 – 23; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Zulagen – in der Reihenfolge der Fundstellen im Gesetz –
+
+|  | Dem Grunde nach geregelt in | Zulagenberechtigter Personenkreis, soweit nicht bereits in Anlage I oder Anlage III geregelt | Monatsbetrag in Euro |  |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 3 |  |  |
+| 1 | Anlage I (Bundesbesoldungsordnungen A und B) |  |  |  |
+| 2 | Vorbemerkung |  |  |  |
+| 3 | Stellenzulagen |  |  |  |
+| 4 | Nummer 4 |  |  |  |
+| 5 | Absatz 1 |  |  |  |
+| 6 | Nummer 1 |  | 150,00 |  |
+| 7 | Nummer 2 |  | 130,00 |  |
+| 8 | Nummer 3, 4 und 5 |  | 100,00 |  |
+| 9 | Nummer 4a |  | 135,00 |  |
+| 10 | Nummer 5 | Mannschaften |  |  |
+| Unteroffiziere |  |  |  |  |
+| Beamte der Besoldungsgruppen A 5 und A 6 | 53,00 |  |  |  |
+| 11 | Unteroffiziere |  |  |  |
+| Beamte der Besoldungsgruppen A 7 bis A 9 | 75,00 |  |  |  |
+| 12 | Offiziere |  |  |  |
+| Beamte des gehobenen und höheren Dienstes | 113,00 |  |  |  |
+| 13 | Nummer 5a |  |  |  |
+| 14 | Absatz 1 |  |  |  |
+| 15 | Nummer 1 |  |  |  |
+| 16 | Buchstabe a | Beamte des mittleren Dienstes |  |  |
+|  | Unteroffiziere der Besoldungsgruppen A 5 bis A 9 | 308,00 |  |  |
+| 17 |  | Beamte des gehobenen Dienstes |  |  |
+|  | Offiziere der Besoldungsgruppen A 9 bis A 12 |  |  |  |
+|  | Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 | 340,00 |  |  |
+| 18 | Buchstabe b | Beamte des mittleren Dienstes |  |  |
+|  | Unteroffiziere der Besoldungsgruppen A 5 bis A 9 | 263,00 |  |  |
+| 19 |  | Beamte des gehobenen Dienstes |  |  |
+| Offiziere der Besoldungsgruppen A 9 bis A 12 |  |  |  |  |
+| Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 | 295,00 |  |  |  |
+| 20 | Buchstabe c | Beamte des gehobenen und des höheren Dienstes |  |  |
+| Offiziere der Besoldungsgruppen A 9 bis A 12 |  |  |  |  |
+| Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 |  |  |  |  |
+| Offiziere des Truppendienstes der Besoldungsgruppe A 13 und höher | 340,00 |  |  |  |
+| 21 | Nummer 2 und 3 | Beamte des mittleren Dienstes |  |  |
+| Unteroffiziere der Besoldungsgruppen A 5 bis A 9 | 212,00 |  |  |  |
+| 22 | Beamte des gehobenen Dienstes |  |  |  |
+| Offiziere der Besoldungsgruppen A 9 bis A 12 |  |  |  |  |
+| Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 | 237,00 |  |  |  |
+| 23 | Nummer 4 |  |  |  |
+| 24 | Buchstabe a | Beamte und Soldaten mit Radarleit-Jagdlizenz | 340,00 |  |
+| 25 |  | Beamte des mittleren und gehobenen Dienstes ohne Radarleit-Jagdlizenz |  |  |
+| Unteroffiziere der Besoldungsgruppen A 5 bis A 9 ohne Radarleit-Jagdlizenz |  |  |  |  |
+| Offiziere der Besoldungsgruppen A 9 bis A 12 ohne Radarleit-Jagdlizenz |  |  |  |  |
+| Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 ohne Radarleit-Jagdlizenz | 263,00 |  |  |  |
+| 26 | Buchstabe b | Beamte des mittleren und des gehobenen Dienstes |  |  |
+| Unteroffiziere der Besoldungsgruppen A 5 bis A 9 |  |  |  |  |
+| Offiziere der Besoldungsgruppen A 9 bis A 12 |  |  |  |  |
+| Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 | 212,00 |  |  |  |
+| 27 | Nummer 5 und 6 | Beamte des mittleren Dienstes |  |  |
+| Unteroffiziere der Besoldungsgruppen A 5 bis A 9 | 135,00 |  |  |  |
+| 28 | Beamte des gehobenen Dienstes |  |  |  |
+| Offiziere der Besoldungsgruppen A 9 bis A 12 |  |  |  |  |
+| Offiziere des militärfachlichen Dienstes der Besoldungsgruppe A 13 | 212,00 |  |  |  |
+| 29 | Beamte des höheren Dienstes |  |  |  |
+| Offiziere des Truppendienstes der Besoldungsgruppen A 13 und höher | 295,00 |  |  |  |
+| 30 | Nummer 5b |  |  |  |
+| 31 | Absatz 1 |  |  |  |
+| 32 | Nummer 1 |  | 150,00 |  |
+| 33 | Nummer 2 |  | 300,00 |  |
+| 34 | Nummer 3 |  | 350,00 |  |
+| 35 | Nummer 6 |  |  |  |
+| 36 | Absatz 1 Satz 1 |  |  |  |
+| 37 | Nummer 1 |  | 680,00 |  |
+| 38 | Nummer 2 |  | 540,00 |  |
+| 39 | Nummer 3 |  | 475,00 |  |
+| 40 | Nummer 4 |  | 435,00 |  |
+| 41 | Absatz 1 Satz 2 |  | 615,00 |  |
+| 42 | Nummer 6a |  | 150,00 |  |
+| 43 | Nummer 7 | Beamte und Soldaten der Besoldungsgruppe(n) |  |  |
+| 44 | – A 3 bis A 5 | 165,00 |  |  |
+| 45 | – A 6 bis A 9 | 220,00 |  |  |
+| 46 | – A 10 bis A 13 | 275,00 |  |  |
+| 47 | – A 14, A 15, B 1 | 330,00 |  |  |
+| 48 | – A 16, B 2 bis B 4 | 400,00 |  |  |
+| 49 | – B 5 bis B 7 | 470,00 |  |  |
+| 50 | – B 8 bis B 10 | 540,00 |  |  |
+| 51 | – B 11 | 610,00 |  |  |
+| 52 | Nummer 8 | Beamte und Soldaten der Besoldungsgruppen |  |  |
+| 53 | – A 3 bis A 5 | 150,00 |  |  |
+| 54 | – A 6 bis A 9 | 200,00 |  |  |
+| 55 | – A 10 bis A 13 | 250,00 |  |  |
+| 56 | – A 14 und höher | 300,00 |  |  |
+| 57 | Nummer 8a | Beamte und Soldaten der Besoldungsgruppen |  |  |
+| 58 | – A 3 bis A 5 | 103,00 |  |  |
+| 59 | – A 6 bis A 9 | 141,00 |  |  |
+| 60 | – A 10 bis A 13 | 174,00 |  |  |
+| 61 | – A 14 und höher | 206,00 |  |  |
+| 62 | Anwärter der Laufbahngruppe |  |  |  |
+| 63 | – des mittleren Dienstes | 75,00 |  |  |
+| 64 | – des gehobenen Dienstes | 99,00 |  |  |
+| 65 | – des höheren Dienstes | 122,00 |  |  |
+| 66 | Nummer 8b | Beamte der Besoldungsgruppen |  |  |
+| 67 | – A 3 bis A 5 | 120,00 |  |  |
+| 68 | – A 6 bis A 9 | 160,00 |  |  |
+| 69 | – A 10 bis A 13 | 200,00 |  |  |
+| 70 | – A 14 und höher | 240,00 |  |  |
+| 71 | Nummer 8c | Beamte und Soldaten der Besoldungsgruppen |  |  |
+| 72 | – A 3 bis A 5 | 85,00 |  |  |
+| 73 | – A 6 bis A 9 | 110,00 |  |  |
+| 74 | – A 10 bis A 13 | 125,00 |  |  |
+| 75 | – A 14 und höher | 140,00 |  |  |
+| 76 | Nummer 9 | Beamte und Soldaten nach einer Dienstzeit von |  |  |
+| 77 | – einem Jahr | 95,00 |  |  |
+| 78 | – zwei Jahren | 228,00 |  |  |
+| 79 | Nummer 9a |  |  |  |
+| 80 | Absatz 1 |  |  |  |
+| 81 | Nummer 1 |  | 350,00 |  |
+| 82 | Nummer 2 |  | 700,00 |  |
+| 83 | Nummer 3 |  | 225,00 |  |
+| 84 | Absatz 3 |  |  |  |
+| 85 | Nummer 1 |  | 136,00 |  |
+| 86 | Nummer 2 und 3 |  | 76,00 |  |
+| 87 | Nummer 10 | Beamte und Soldaten nach einer Dienstzeit von |  |  |
+| 88 | – einem Jahr | 95,00 |  |  |
+| 89 | – zwei Jahren | 190,00 |  |  |
+| 90 | Nummer 11 |  |  |  |
+| 91 | Absatz 1 |  |  |  |
+| 92 | Nummer 1 |  | 415,00 |  |
+| 93 | Nummer 2 |  | 615,00 |  |
+| 94 | Absatz 3 |  | 220,00 |  |
+| 95 | Nummer 12 |  | 55,00 |  |
+| 96 | Nummer 13 |  |  |  |
+| 97 | Absatz 1 | Beamte des mittleren Dienstes | 110,00 |  |
+| 98 |  | Beamte des gehobenen Dienstes | 160,00 |  |
+| 99 | Absatz 2 Satz 1 | Beamte der Besoldungsgruppen |  |  |
+| 100 | – A 6 bis A 9 | 200,00 |  |  |
+| 101 | – A 10 bis A 13 | 210,00 |  |  |
+| 102 | – A 14 bis A 16 | 220,00 |  |  |
+| 103 | Nummer 14 |  | 35,00 |  |
+| 104 | Nummer 15 | Beamte der Besoldungsgruppen |  |  |
+| 105 | – A 3 bis A 5 | 70,00 |  |  |
+| 106 | – A 6 bis A 9 | 90,00 |  |  |
+| 107 | – A 10 bis A 13 | 110,00 |  |  |
+| 108 | – A 14 und höher | 140,00 |  |  |
+| 109 | Nummer 16 | Beamte und Soldaten der Besoldungsgruppen |  |  |
+| 110 | – A 3 bis A 5 | 150,00 |  |  |
+| 111 | – A 6 bis A 9 | 200,00 |  |  |
+| 112 | – A 10 bis A 13 | 250,00 |  |  |
+| 113 | – A 14 und höher | 300,00 |  |  |
+| 114 | Nummer 17 | Beamte der Besoldungsgruppen |  |  |
+| 115 | – A 3 bis A 5 | 96,00 |  |  |
+| 116 | – A 6 bis A 9 | 128,00 |  |  |
+| 117 | – A 10 bis A 13 | 160,00 |  |  |
+| 118 | – A 14 und höher | 192,00 |  |  |
+| 119 | Nummer 18 | Beamte und Soldaten der Besoldungsgruppen |  |  |
+| 120 | – A 3 bis A 5 | 96,00 |  |  |
+| 121 | – A 6 bis A 9 | 128,00 |  |  |
+| 122 | – A 10 bis A 13 | 160,00 |  |  |
+| 123 | – A 14 und höher | 192,00 |  |  |
+| 124 | Nummer 19 | Beamte der Besoldungsgruppen |  |  |
+| 125 | – A 3 bis A 5 | 20,00 |  |  |
+| 126 | – A 6 bis A 9 | 40,00 |  |  |
+| 127 | – A 10 bis A 13 | 60,00 |  |  |
+| 128 | – A 14 und höher | 80,00 |  |  |
+| 129 | Amtszulagen |  |  |  |
+| 130 | Besoldungs- gruppe | Fußnote(n) |  |  |
+| 131 | A 3 | 1 |  | 49,73 |
+| 132 |  | 2 |  | 91,73 |
+| 133 |  | 3 |  | 46,31 |
+| 134 | A 4 | 1 |  | 49,73 |
+| 135 |  | 2 |  | 91,73 |
+| 136 |  | 4 |  | 9,99 |
+| 137 | A 5 | 1 |  | 49,73 |
+| 138 |  | 3 |  | 91,73 |
+| 139 | A 6 | 2, 5 |  | 49,73 |
+| 140 | A 7 | 5 |  | 61,76 |
+| 141 | A 8 | 1 |  | 79,56 |
+| 142 | A 9 | 1 |  | 370,22 |
+| 143 | A 13 | 1 |  | 376,24 |
+| 144 |  | 7 |  | 171,97 |
+| 145 | A 14 | 5 |  | 257,95 |
+| 146 | A 15 | 3 |  | 343,91 |
+| 147 |  | 8 |  | 257,95 |
+| 148 | A 16 | 6 |  | 288,47 |
+| 149 | B 10 | 1 |  | 596,09 |
+| 150 | Anlage III (Bundesbesoldungsordnung R) |  |  |  |
+| 151 | Stellenzulage |  |  |  |
+| 152 | Vorbemerkung |  |  |  |
+| 153 | Nummer 2 | Richter und Staatsanwälte der Besoldungsgruppen |  |  |
+| 154 |  | – R 2 und R 3 | 400,00 |  |
+| 155 |  | – R 5 bis R 7 | 470,00 |  |
+| 156 |  | – R 8 und höher | 540,00 |  |
+| 157 | Amtszulagen |  |  |  |
+| 158 | Besoldungs- gruppe | Fußnote |  |  |
+| 158 | R 2 | 1 |  | 285,20 |
+| 160 | R 7 | 1 |  | 424,12 |
+| 161 | R 8 | 1 |  | 570,28 |
+
+> (+++ Hinweis: Für Beamtinnen und Beamte bei den Postnachfolgeunternehmen vgl. Bek. 2032-26-10 v. 13.11.2019 I 1905 +++) Anlagen IV, V, VI, VIII u. IX: IdF d. Art. 1 Nr. 3 G v. 22.12.2023 I Nr. 414 mWv 1.6.2023

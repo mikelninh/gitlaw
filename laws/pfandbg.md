@@ -2,11 +2,104 @@
 
 **Abkürzung:** PfandBG
 **Ausfertigungsdatum:** 2005-05-22
-**Stand:** Zuletzt geändert durch Art. 52 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 23 G v. 25.3.2026 I Nr. 81
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |  |
+| --- | --- | --- |
+|  | Anwendungsbereich, Erlaubnis und Aufsicht |  |
+| § 1 | Begriffsbestimmungen |  |
+| § 2 | Erlaubnis |  |
+| § 3 | Aufsicht; Auskunfts- und Vorlageverlangen |  |
+| § 3a | Zusammenarbeit mit Stellen im Europäischen Wirtschaftsraum |  |
+| Abschnitt 2 |  |  |
+|  | Allgemeine Vorschriften über die Pfandbriefemission |  |
+| § 4 | Deckungskongruenz; Anordnung erhöhter Mindestdeckungsanforderungen |  |
+| § 4a | Umschuldungsklauseln in Staatsanleihen |  |
+| § 4b | Deckungsgeeignete Derivategeschäfte |  |
+| § 5 | Deckungsregister |  |
+| § 6 | Inhalt der Pfandbriefe |  |
+| § 7 | Treuhänder und Stellvertreter |  |
+| § 8 | Aufgaben |  |
+| § 9 | (weggefallen) |  |
+| § 10 | Befugnisse |  |
+| § 11 | Vergütung, Streitentscheidung |  |
+| Abschnitt 3 |  |  |
+|  | Besondere Vorschriften über die Deckungswerte |  |
+|  |  | Unterabschnitt 1 |
+|  | Hypothekenpfandbriefe |  |
+| § 12 | Deckungswerte |  |
+| § 13 | Belegenheit der Sicherheiten |  |
+| § 14 | Beleihungsgrenze |  |
+| § 15 | Versicherungspflicht |  |
+| § 16 | Beleihungswertermittlung |  |
+| § 17 | (weggefallen) |  |
+| § 18 | Grundschulden und ausländische Sicherungsrechte |  |
+| § 19 | Weitere Deckungswerte |  |
+|  | Unterabschnitt 2 |  |
+|  |  | Öffentliche Pfandbriefe |
+| § 20 | Deckungswerte |  |
+|  | Unterabschnitt 3 |  |
+|  |  | Schiffspfandbriefe |
+| § 21 | Deckungswerte |  |
+| § 22 | Beleihungsgrenze |  |
+| § 23 | Versicherung |  |
+| § 24 | Beleihungswertermittlung |  |
+| § 25 | Abzahlungsbeginn |  |
+| § 26 | Weitere Deckungswerte |  |
+|  | Unterabschnitt 4 |  |
+|  |  | Flugzeugpfandbriefe |
+| § 26a | Deckungswerte |  |
+| § 26b | Beleihungsgrenze |  |
+| § 26c | Versicherung |  |
+| § 26d | Beleihungswertermittlung |  |
+| § 26e | Abzahlungsbeginn |  |
+| § 26f | Weitere Deckungswerte |  |
+| Abschnitt 4 |  |  |
+|  | Allgemeine Vorschriften für das Pfandbriefgeschäft |  |
+| § 27 | Risikomanagement |  |
+| § 27a | Pfandbriefmeldungen; Verordnungsermächtigung |  |
+| § 28 | Transparenzvorschriften |  |
+| Abschnitt 5 |  |  |
+|  | Schutz vor Zwangsvollstreckung; Trennungsprinzip bei Insolvenz der Pfandbriefbank |  |
+| § 29 | Schutz vor Zwangsvollstreckung, Arresten und Aufrechnung |  |
+| § 30 | Trennungsprinzip bei Insolvenz der Pfandbriefbank; Fälligkeitsverschiebung |  |
+| § 31 | Ernennung des Sachwalters; Rechte und Pflichten |  |
+| § 31a | Vergütung des Sachwalters |  |
+| § 32 | Übertragung der Deckungsmassen und -verbindlichkeiten |  |
+| § 33 | Handelsregistereintragung |  |
+| § 34 | Übergang von Deckungswerten und -verbindlichkeiten |  |
+| § 35 | Treuhänderische Verwaltung |  |
+| § 36 | Teilweise Übertragung |  |
+| § 36a | Trennungsprinzip bei Reorganisation oder Restrukturierung der Pfandbriefbank |  |
+| Abschnitt 6 |  |  |
+|  | Rechtsbehelfe und Zuwiderhandlungen |  |
+| § 37 | Sofortige Vollziehbarkeit |  |
+| § 38 | Strafvorschriften |  |
+| § 39 | Bußgeldvorschriften |  |
+| § 40 | Verwaltungsbehörde |  |
+| Abschnitt 7 |  |  |
+|  | Schlussvorschriften |  |
+| § 40a | Bekanntmachung von Maßnahmen und Mitteilungen in Strafsachen |  |
+| § 41 | Bezeichnungsschutz Pfandbrief |  |
+| § 41a | Bezeichnungsschutz Europäische gedeckte Schuldverschreibung |  |
+| § 42 | Erlaubnis für bestehende Pfandbriefbanken |  |
+| § 43 | Erlaubnis für Hypothekenbanken |  |
+| § 44 | (weggefallen) |  |
+| § 45 | Versicherungspflicht |  |
+| § 46 | Beleihungsgrenze |  |
+| § 47 | (weggefallen) |  |
+| § 48 | (weggefallen) |  |
+| § 49 | Fortgeltende Deckungsfähigkeit |  |
+| § 50 | Fortgeltung bisherigen Rechts |  |
+| § 51 | Getrennter Pfandbriefumlauf |  |
+| § 52 | Fortgeltende Bestimmungen des Gesetzes zur Änderung und Ergänzung des Schiffsbankgesetzes |  |
+| § 53 | Übergangsvorschrift zum CRD IV-Umsetzungsgesetz |  |
+| § 54 | Übergangsvorschrift zum BRRD-Umsetzungsgesetz |  |
+| § 55 | Übergangsvorschrift zum CBD-Umsetzungsgesetz |  |
 
 ## Abschnitt 1: Anwendungsbereich, Erlaubnis und Aufsicht
 
@@ -40,6 +133,8 @@
 
 5. Der organisatorische Aufbau und die Ausstattung des Kreditinstituts müssen, abhängig von der Reichweite der Erlaubnis, künftigen Pfandbriefemissionen sowie dem Immobilienfinanzierungs-, Staatsfinanzierungs-, Schiffsfinanzierungs- oder Flugzeugfinanzierungsgeschäft angemessen Rechnung tragen.
 
+Abweichend von § 33 Absatz 3 des Kreditwesengesetzes ist die nach Satz 1 erforderliche Erlaubnis auch dann zu versagen, wenn die Voraussetzungen des Satzes 2 Nr. 1 bis 5 nicht vorliegen. § 32 Abs. 2 Satz 2 des Kreditwesengesetzes ist mit der Maßgabe anzuwenden, dass die Erlaubnis für das Pfandbriefgeschäft auch auf einzelne der in § 1 Abs. 1 Satz 2 Nr. 1 bis 4 genannten Tätigkeiten beschränkt werden kann. Die nach § 25c Absatz 1 Satz 2 des Kreditwesengesetzes vorausgesetzten theoretischen und praktischen Kenntnisse sind im Pfandbriefgeschäft abhängig von der Reichweite der Erlaubnis regelmäßig anzunehmen, wenn die Geschäftsleiter über entsprechende Kenntnisse im Bereich des Hypothekarkreditgeschäfts, des Kommunalkreditgeschäfts, des Schiffskreditgeschäfts oder des Flugzeugfinanzierungsgeschäfts und dessen Refinanzierung verfügen.
+
 (2) Die Bundesanstalt kann die Erlaubnis zum Betreiben des Pfandbriefgeschäfts außer in den Fällen des § 35 Abs. 2 des Kreditwesengesetzes auch aufheben, wenn
 
 1. die Voraussetzungen des Absatzes 1 Satz 2 Nr. 1 bis 3 und 5 nicht mehr vorliegen,
@@ -47,6 +142,8 @@
 2. die Pfandbriefbank seit mehr als zwei Jahren keine Pfandbriefe begeben hat und nicht zu erwarten ist, dass das Pfandbriefgeschäft innerhalb der nächsten sechs Monate als regelmäßig und nachhaltig betriebenes Bankgeschäft wieder aufgenommen wird oder
 
 3. die Pfandbriefbank nachhaltig gegen Bestimmungen dieses Gesetzes oder die zu dessen Durchführung erlassenen Verordnungen oder Anordnungen verstoßen hat.
+
+Absatz 1 Satz 4 gilt entsprechend.
 
 (3) Hebt die Bundesanstalt die Erlaubnis für das Pfandbriefgeschäft auf oder erlischt diese, so sind die Deckungsmassen abzuwickeln.
 
@@ -78,8 +175,7 @@
 
 (2) Die Bundesanstalt teilt der Europäischen Bankenaufsichtsbehörde nach Maßgabe des Artikels 24 Absatz 9 der Richtlinie 2019/2162 die nach § 40a veröffentlichten Maßnahmen, Bußgeldentscheidungen und Mitteilungen in Strafsachen mit und übermittelt nach Maßgabe des Artikels 26 Absatz 3 der Richtlinie 2019/2162 jährlich die nach § 2 Absatz 6 veröffentlichte Liste. Sie teilt den nach Artikel 18 Absatz 2 der Richtlinie 2019/2162 benannten Aufsichtsbehörden der anderen Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum diejenigen Umstände mit, die bei sachkundiger Betrachtung erhebliche Auswirkungen auf die Emission Europäischer gedeckter Schuldverschreibungen im betreffenden Mitgliedstaat der Europäischen Union oder im betreffenden anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum haben könnten.
 
-## Abschnitt 2: Allgemeine Vorschriften über die
-Pfandbriefemission
+## Abschnitt 2: Allgemeine Vorschriften über die Pfandbriefemission
 
 ### § 4 — Deckungskongruenz; Anordnung erhöhter Mindestdeckungsanforderungen
 
@@ -89,9 +185,23 @@ Pfandbriefemission
 
 2. Schuldverschreibungen, für deren Verzinsung und Rückzahlung eine der unter Nummer 1 bezeichneten Stellen die Gewährleistung übernommen hat,
 
-2a. Guthaben, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, befristet, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist und die unterhalten werden bei a)der Europäischen Zentralbank oderb)Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, der Europäischen Zentralbank oder Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum,
+2a. Guthaben, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, befristet, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist und die unterhalten werden bei
 
-3. Guthaben, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, befristet, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist und die unterhalten werden bei geeigneten Kreditinstituten, a)die ihren Sitz in einem der in Nummer 1 genannten Staaten haben, für den, sofern er nicht Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, die Gleichwertigkeit des Aufsichtsrahmens im Sinne des Artikels 107 Absatz 4 der Verordnung (EU) Nr. 575/2013 durch die Europäische Kommission festgestellt ist,b)denen ein der Bonitätsstufe 1 oder 2 entsprechendes Risikogewicht nach der Tabelle 3 des Artikels 120 Absatz 1 der Verordnung (EU) Nr. 575/2013 zugeordnet worden ist,c)die nicht derselben Gruppe im Sinne des § 10a Absatz 1 Satz 1 oder Absatz 2 Satz 1 des Kreditwesengesetzes wie die Pfandbriefbank angehören undd)die, sofern nach Artikel 2 Absatz 5 der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338; L 208 vom 2.8.2013, S. 73; L 20 vom 25.1.2017, S. 1; L 203 vom 26.6.2020, S. 95; L 436 vom 28.12.2020, S. 77), die zuletzt durch die Richtlinie (EU) 2022/2556 (ABl. L 333 vom 27.10.2022, S. 153) geändert worden ist, diese Richtlinie auf sie keine Anwendung findet, einem zum jeweiligen inländischen vergleichbaren Aufsichtsrahmen unterliegen. die ihren Sitz in einem der in Nummer 1 genannten Staaten haben, für den, sofern er nicht Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, die Gleichwertigkeit des Aufsichtsrahmens im Sinne des Artikels 107 Absatz 4 der Verordnung (EU) Nr. 575/2013 durch die Europäische Kommission festgestellt ist, denen ein der Bonitätsstufe 1 oder 2 entsprechendes Risikogewicht nach der Tabelle 3 des Artikels 120 Absatz 1 der Verordnung (EU) Nr. 575/2013 zugeordnet worden ist, die nicht derselben Gruppe im Sinne des § 10a Absatz 1 Satz 1 oder Absatz 2 Satz 1 des Kreditwesengesetzes wie die Pfandbriefbank angehören und die, sofern nach Artikel 2 Absatz 5 der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338; L 208 vom 2.8.2013, S. 73; L 20 vom 25.1.2017, S. 1; L 203 vom 26.6.2020, S. 95; L 436 vom 28.12.2020, S. 77), die zuletzt durch die Richtlinie (EU) 2022/2556 (ABl. L 333 vom 27.10.2022, S. 153) geändert worden ist, diese Richtlinie auf sie keine Anwendung findet, einem zum jeweiligen inländischen vergleichbaren Aufsichtsrahmen unterliegen.
+a) der Europäischen Zentralbank oder
+
+b) Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum,
+
+3. Guthaben, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, befristet, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist und die unterhalten werden bei geeigneten Kreditinstituten,
+
+a) die ihren Sitz in einem der in Nummer 1 genannten Staaten haben, für den, sofern er nicht Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, die Gleichwertigkeit des Aufsichtsrahmens im Sinne des Artikels 107 Absatz 4 der Verordnung (EU) Nr. 575/2013 durch die Europäische Kommission festgestellt ist,
+
+b) denen ein der Bonitätsstufe 1 oder 2 entsprechendes Risikogewicht nach der Tabelle 3 des Artikels 120 Absatz 1 der Verordnung (EU) Nr. 575/2013 zugeordnet worden ist,
+
+c) die nicht derselben Gruppe im Sinne des § 10a Absatz 1 Satz 1 oder Absatz 2 Satz 1 des Kreditwesengesetzes wie die Pfandbriefbank angehören und
+
+d) die, sofern nach Artikel 2 Absatz 5 der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338; L 208 vom 2.8.2013, S. 73; L 20 vom 25.1.2017, S. 1; L 203 vom 26.6.2020, S. 95; L 436 vom 28.12.2020, S. 77), die zuletzt durch die Richtlinie (EU) 2022/2556 (ABl. L 333 vom 27.10.2022, S. 153) geändert worden ist, diese Richtlinie auf sie keine Anwendung findet, einem zum jeweiligen inländischen vergleichbaren Aufsichtsrahmen unterliegen.
+
+Für die Zuordnung zu den Bonitätsstufen sind die Ratings anerkannter internationaler Ratingagenturen maßgeblich. Die Begrenzungen des § 19 Absatz 1 Satz 1 Nummer 2 Buchstabe a und b, Nummer 3 Buchstabe a bis c und Nummer 4, auch in Verbindung mit § 20 Absatz 2 Satz 1 Nummer 2, mit § 26 Absatz 1 Satz 1 Nummer 3 bis 5 oder mit § 26f Absatz 1 Satz 1 Nummer 3 bis 5, sowie des § 20 Absatz 2 Satz 1 Nummer 3 Buchstabe a und b sind insoweit nicht anzuwenden.
 
 (1a) Zusätzlich ist zur Sicherung der Liquidität für die nächsten 180 Tage ein taggenauer Abgleich der fällig werdenden Forderungen aus eingetragenen Deckungswerten und fällig werdenden Verbindlichkeiten aus ausstehenden Pfandbriefen und in Deckung befindlichen Derivategeschäften vorzunehmen. Für jeden Tag ist die Summe der bis zu diesem Tag anfallenden Tagesdifferenzen zu bilden. Die größte sich ergebende negative Summe in den nächsten 180 Tagen muss jederzeit durch die Summe aus den eingetragenen Deckungswerten, die jeweils den Anforderungen der Artikel 10, 11 oder 12 der Delegierten Verordnung (EU) 2015/61 der Kommission vom 10. Oktober 2014 zur Ergänzung der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates in Bezug auf die Liquiditätsdeckungsanforderung an Kreditinstitute (ABl. L 11 vom 17.1.2015, S. 1), die durch die Delegierte Verordnung (EU) 2018/1620 (ABl. L 271 vom 30.10.2018, S. 10) geändert worden ist, entsprechen und für diesen Zweck nach Maßgabe des Artikels 9 der Delegierten Verordnung (EU) 2015/61 bewertet werden, sowie den Deckungswerten nach Absatz 1 Satz 3 Nummer 3, deren Restlaufzeit drei Monate nicht übersteigt, gedeckt werden. Für Werte, die ausschließlich zur Sicherung der Liquidität ins Deckungsregister eingetragen werden, sind die Begrenzungen der §§ 19, 20, 26 und 26f nicht anzuwenden.
 
@@ -100,6 +210,8 @@ Pfandbriefemission
 1. bei Hypothekenpfandbriefen und Öffentlichen Pfandbriefen um mindestens 2 Prozent,
 
 2. bei Schiffspfandbriefen und Flugzeugpfandbriefen um mindestens 5 Prozent.
+
+Die Sätze 2 und 3 gelten entsprechend. Deckungswerte, die zur Erfüllung der Anforderung an eine barwertige sichernde Überdeckung nach Absatz 1 Satz 1 verwendet werden, dürfen zur Erfüllung der nennwertigen sichernden Überdeckung nicht angesetzt werden.
 
 (3) Soweit aus als Deckung verwendeten Derivategeschäften Verbindlichkeiten der Pfandbriefbank begründet werden, müssen auch die Ansprüche der Vertragspartner der Pfandbriefbank genauso wie Pfandbriefverbindlichkeiten gedeckt sein.
 
@@ -245,6 +357,8 @@ Werden mit dem Grundstück fest verbundene Bauwerke beim Beleihungswert werterh�
 
 3. die jeweils ausstehende Darlehensforderung, begrenzt auf den Zeitwertschaden, den die Pfandbriefbank aus einer wertangemessenen Gebäudeversicherung im Schadensfall erhalten hätte.
 
+Ist die Versicherung für eine Vielzahl von Objekten oder eine Vielzahl von ausstehenden Darlehensforderungen abgeschlossen, so ist die Vereinbarung einer Begrenzung der Versicherungsleistung auf den in einem Zeitraum von einem Jahr mit hoher Wahrscheinlichkeit nicht überschrittenen Schaden (Jahreshöchstentschädigung) zulässig. Bei einer Gebäudeeinzelversicherung ist eine Jahreshöchstentschädigung für einzelne Gefahrenarten mit Ausnahme der Feuergefahr zulässig. Die Pfandbriefbank darf die Versicherung für eigene Rechnung nur abschließen, wenn eine Verpflichtung des Darlehensnehmers zum Abschluss einer entsprechenden Versicherung nach Satz 3 Nummer 1 oder Nummer 2 besteht.
+
 ### § 16 — Beleihungswertermittlung
 
 (1) Die als Grundlage für die Beleihungswertfestsetzung dienende Wertermittlung ist von einem von der Kreditentscheidung unabhängigen Gutachter vorzunehmen, der über die hierzu notwendige Berufserfahrung sowie über die notwendigen Fachkenntnisse für Beleihungswertermittlungen verfügen muss.
@@ -273,25 +387,77 @@ Werden mit dem Grundstück fest verbundene Bauwerke beim Beleihungswert werterh�
 
 1. nach Maßgabe einer auf Grund des § 4b Absatz 5 erlassenen Allgemeinverfügung bis zu insgesamt 8 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das mit einem Vertragspartner nach § 4b Absatz 4 Nummer 4 unter den dort genannten Voraussetzungen besteht;
 
-2. bis zu insgesamt 10 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe a)durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 2 entsprechendes Risikogewicht zugewiesen ist,b)durch jeweilige Guthaben aus einer Kontoverbindung mit den in Buchstabe a genannten Kreditinstituten,c)durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das mit einem Kreditinstitut abgeschlossen ist, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 2 entsprechendes Risikogewicht zugewiesen ist; durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 2 entsprechendes Risikogewicht zugewiesen ist, durch jeweilige Guthaben aus einer Kontoverbindung mit den in Buchstabe a genannten Kreditinstituten, durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das mit einem Kreditinstitut abgeschlossen ist, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 2 entsprechendes Risikogewicht zugewiesen ist;
+2. bis zu insgesamt 10 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe
 
-3. bis zu insgesamt 15 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe a)durch Deckungswerte der in § 4 Absatz 1 Satz 3 Nummer 1 bezeichneten Art, sofern es sich nicht um Schuldverschreibungen handelt,b)durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, aa)gegen die Europäische Zentralbank,bb)gegen Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum odercc)gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist,c)durch jeweilige Guthaben aus einer Kontoverbindung mit den in Buchstabe b genannten Stellen,d)durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das abgeschlossen ist mit aa)dem Bund,bb)einem Land odercc)einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist; durch Deckungswerte der in § 4 Absatz 1 Satz 3 Nummer 1 bezeichneten Art, sofern es sich nicht um Schuldverschreibungen handelt, durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, aa)gegen die Europäische Zentralbank,bb)gegen Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum odercc)gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist, gegen die Europäische Zentralbank, gegen Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist, durch jeweilige Guthaben aus einer Kontoverbindung mit den in Buchstabe b genannten Stellen, durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das abgeschlossen ist mit aa)dem Bund,bb)einem Land odercc)einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist; dem Bund, einem Land oder einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist;
+a) durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 2 entsprechendes Risikogewicht zugewiesen ist,
+
+b) durch jeweilige Guthaben aus einer Kontoverbindung mit den in Buchstabe a genannten Kreditinstituten,
+
+c) durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das mit einem Kreditinstitut abgeschlossen ist, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 2 entsprechendes Risikogewicht zugewiesen ist;
+
+3. bis zu insgesamt 15 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe
+
+a) durch Deckungswerte der in § 4 Absatz 1 Satz 3 Nummer 1 bezeichneten Art, sofern es sich nicht um Schuldverschreibungen handelt,
+
+b) durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist,
+
+aa) gegen die Europäische Zentralbank,
+
+bb) gegen Zentralbanken der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder
+
+cc) gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist,
+
+c) durch jeweilige Guthaben aus einer Kontoverbindung mit den in Buchstabe b genannten Stellen,
+
+d) durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das abgeschlossen ist mit
+
+aa) dem Bund,
+
+bb) einem Land oder
+
+cc) einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist;
 
 4. bis zu insgesamt 20 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe durch Deckungswerte der in § 20 Absatz 1 bezeichneten Art, sofern es sich um Schuldverschreibungen handelt;
 
+Bei der Deckung gemäß Satz 1 Nummer 2 sind die in Satz 1 Nummer 1 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 3 sind die in Satz 1 Nummer 1 und 2 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 4 sind die in Satz 1 Nummer 1 bis 3 genannten Deckungswerte anzurechnen. Der Anteil an Geldforderungen nach Satz 1 Nummer 1 bis 3, auch als jeweiliges Guthaben aus einer Kontoverbindung, und Ansprüchen auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts gegen ein Kreditinstitut oder Kreditinstitute, die derselben Gruppe im Sinne des § 10a Absatz 1 Satz 1 oder Absatz 2 Satz 1 des Kreditwesengesetzes angehören, darf nicht höher sein als 2 Prozent des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe. Für Geldforderungen gemäß Satz 1 Nummer 2 Buchstabe a, auch in Verbindung mit Satz 1 Nummer 2 Buchstabe b, und gemäß Satz 1 Nummer 3 Buchstabe b Doppelbuchstabe cc, auch in Verbindung mit Satz 1 Nummer 3 Buchstabe c, die aus der Zahlungsabwicklung von Deckungswerten entstehen, gilt § 4 Absatz 1 Satz 3 Nummer 3 Buchstabe c nicht. § 20 Absatz 3 gilt entsprechend.
+
 (2) Im Falle des § 2 Abs. 3 kann die Bundesanstalt Ausnahmen von den Begrenzungen gemäß Absatz 1 Satz 1 Nummer 3 Buchstabe a und b Doppelbuchstabe aa und bb, auch in Verbindung mit Buchstabe c, und gemäß Absatz 1 Satz 1 Nummer 3 Buchstabe d Doppelbuchstabe aa und bb und Nummer 4 zulassen.
+
+> (+++ § 19 Abs. 1 Satz 1 Nr. 2 Buchst. a u. b, Nr. 3 Buchst. a bis c, Nr. 4, auch in Verbindung mit § 20 Abs. 2 Satz 1 Nr. 2, mit § 26 Abs. 1 Satz 1 Nr. 3 bis 5 oder mit § 26f Abs. 1 Satz 1 Nr. 3 bis 5 sowie § 20 Abs. 1 Satz 1 Nr. 3 Buchst. a u. b: Zur Nichtanwendung vgl. § 4 Abs. 1 Satz 5 +++) (+++ § 19 Abs. 1 Satz 5: Zur Geltung vgl. § 20 Abs. 2 Satz 4, § 26 Abs. 1 Satz 5 u. § 26f Abs. 1 Satz 5 +++) (+++ § 19 Abs. 1 Satz 6: Zur Geltung vgl. § 20 Abs. 2 Satz 5, § 26 Abs. 1 Satz 6 u. § 26f Abs. 1 Satz 6 +++)
 
 ## Unterabschnitt 2: Öffentliche Pfandbriefe
 
 ### § 20 — Deckungswerte
 
-(1) Zur Deckung Öffentlicher Pfandbriefe dürfen nur Geldforderungen aus der Vergabe von Darlehen, aus Schuldverschreibungen oder aus einem vergleichbaren Rechtsgeschäft oder andere, von den in Nummer 1 genannten Stellen schriftlich als einredefrei anerkannte Forderungen benutzt werden,
+(1) Zur Deckung Öffentlicher Pfandbriefe dürfen nur Geldforderungen aus der Vergabe von Darlehen, aus Schuldverschreibungen oder aus einem vergleichbaren Rechtsgeschäft oder andere, von den in Nummer 1 genannten Stellen schriftlich als einredefrei anerkannte Geldforderungen benutzt werden,
 
-1. die sich unmittelbar richten gegen a)inländische Gebietskörperschaften und solche Körperschaften und Anstalten des öffentlichen Rechts, für die eine Anstaltslast oder eine auf Gesetz beruhende Gewährträgerhaftung oder eine staatliche Refinanzierungsgarantie gilt oder die das gesetzliche Recht zur Erhebung von Gebühren, Umlagen oder anderen Abgaben innehaben,b)Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie deren Zentralnotenbanken,c)Regionalverwaltungen sowie Gebietskörperschaften der in Buchstabe b genannten Staaten,d)die Vereinigten Staaten von Amerika, Japan, die Schweiz, das Vereinigte Königreich Großbritannien und Nordirland und Kanada sowie deren Zentralnotenbanken, sofern das Risikogewicht nach Tabelle 1 des Artikels 114 Absatz 2 der Verordnung (EU) Nr. 575/2013 entsprechend der von den zuständigen Behörden vorgenommenen Zuordnung des Ratings anerkannter internationaler Ratingagenturen der Bonitätsstufe 1 zugeordnet worden ist,e)Regionalverwaltungen sowie Gebietskörperschaften der in Buchstabe d genannten Staaten, sofern sie von der jeweiligen nationalen Behörde dem Zentralstaat gleichgestellt worden sind oder sofern ihnen ein der Bonitätsstufe 1 entsprechendes Risikogewicht nach Tabelle 5 des Artikels 121 Absatz 1 der Verordnung (EU) Nr. 575/2013 nach den nationalen Regelungen zugeordnet worden ist, die zur Umsetzung der Rahmenvereinbarung „Internationale Konvergenz der Kapitalmessung und Eigenkapitalanforderungen“ des Baseler Ausschusses für Bankenaufsicht vom Juni 2004 erlassen worden sind; für die Zuordnung zur Bonitätsstufe 1 sind die Ratings anerkannter internationaler Ratingagenturen maßgeblich; hierfür gilt Artikel 115 Absatz 4 der Verordnung (EU) Nr. 575/2013 entsprechend,f)die Europäische Zentralbank sowie multilaterale Entwicklungsbanken und internationale Organisationen im Sinne von Artikel 117 Absatz 2 und Artikel 118 der Verordnung (EU) Nr. 575/2013,g)öffentliche Stellen eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum,h)öffentliche Stellen im Sinne des Artikels 4 Absatz 1 Nummer 8 der Verordnung (EU) Nr. 575/2013 der unter Buchstabe d genannten Staaten, sofern sie die in Buchstabe e aufgeführten Anforderungen erfüllen, oder inländische Gebietskörperschaften und solche Körperschaften und Anstalten des öffentlichen Rechts, für die eine Anstaltslast oder eine auf Gesetz beruhende Gewährträgerhaftung oder eine staatliche Refinanzierungsgarantie gilt oder die das gesetzliche Recht zur Erhebung von Gebühren, Umlagen oder anderen Abgaben innehaben, Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie deren Zentralnotenbanken, Regionalverwaltungen sowie Gebietskörperschaften der in Buchstabe b genannten Staaten, die Vereinigten Staaten von Amerika, Japan, die Schweiz, das Vereinigte Königreich Großbritannien und Nordirland und Kanada sowie deren Zentralnotenbanken, sofern das Risikogewicht nach Tabelle 1 des Artikels 114 Absatz 2 der Verordnung (EU) Nr. 575/2013 entsprechend der von den zuständigen Behörden vorgenommenen Zuordnung des Ratings anerkannter internationaler Ratingagenturen der Bonitätsstufe 1 zugeordnet worden ist, Regionalverwaltungen sowie Gebietskörperschaften der in Buchstabe d genannten Staaten, sofern sie von der jeweiligen nationalen Behörde dem Zentralstaat gleichgestellt worden sind oder sofern ihnen ein der Bonitätsstufe 1 entsprechendes Risikogewicht nach Tabelle 5 des Artikels 121 Absatz 1 der Verordnung (EU) Nr. 575/2013 nach den nationalen Regelungen zugeordnet worden ist, die zur Umsetzung der Rahmenvereinbarung „Internationale Konvergenz der Kapitalmessung und Eigenkapitalanforderungen“ des Baseler Ausschusses für Bankenaufsicht vom Juni 2004 erlassen worden sind; für die Zuordnung zur Bonitätsstufe 1 sind die Ratings anerkannter internationaler Ratingagenturen maßgeblich; hierfür gilt Artikel 115 Absatz 4 der Verordnung (EU) Nr. 575/2013 entsprechend, die Europäische Zentralbank sowie multilaterale Entwicklungsbanken und internationale Organisationen im Sinne von Artikel 117 Absatz 2 und Artikel 118 der Verordnung (EU) Nr. 575/2013, öffentliche Stellen eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum, öffentliche Stellen im Sinne des Artikels 4 Absatz 1 Nummer 8 der Verordnung (EU) Nr. 575/2013 der unter Buchstabe d genannten Staaten, sofern sie die in Buchstabe e aufgeführten Anforderungen erfüllen, oder
+1. die sich unmittelbar richten gegen
+
+a) inländische Gebietskörperschaften und solche Körperschaften und Anstalten des öffentlichen Rechts, für die eine Anstaltslast oder eine auf Gesetz beruhende Gewährträgerhaftung oder eine staatliche Refinanzierungsgarantie gilt oder die das gesetzliche Recht zur Erhebung von Gebühren, Umlagen oder anderen Abgaben innehaben,
+
+b) Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sowie deren Zentralnotenbanken,
+
+c) Regionalverwaltungen sowie Gebietskörperschaften der in Buchstabe b genannten Staaten,
+
+d) die Vereinigten Staaten von Amerika, Japan, die Schweiz, das Vereinigte Königreich Großbritannien und Nordirland und Kanada sowie deren Zentralnotenbanken, sofern das Risikogewicht nach Tabelle 1 des Artikels 114 Absatz 2 der Verordnung (EU) Nr. 575/2013 entsprechend der von den zuständigen Behörden vorgenommenen Zuordnung des Ratings anerkannter internationaler Ratingagenturen der Bonitätsstufe 1 zugeordnet worden ist,
+
+e) Regionalverwaltungen sowie Gebietskörperschaften der in Buchstabe d genannten Staaten, sofern sie von der jeweiligen nationalen Behörde dem Zentralstaat gleichgestellt worden sind oder sofern ihnen ein der Bonitätsstufe 1 entsprechendes Risikogewicht nach Tabelle 5 des Artikels 121 Absatz 1 der Verordnung (EU) Nr. 575/2013 nach den nationalen Regelungen zugeordnet worden ist, die zur Umsetzung der Rahmenvereinbarung „Internationale Konvergenz der Kapitalmessung und Eigenkapitalanforderungen“ des Baseler Ausschusses für Bankenaufsicht vom Juni 2004 erlassen worden sind; für die Zuordnung zur Bonitätsstufe 1 sind die Ratings anerkannter internationaler Ratingagenturen maßgeblich; hierfür gilt Artikel 115 Absatz 4 der Verordnung (EU) Nr. 575/2013 entsprechend,
+
+f) die Europäische Zentralbank sowie multilaterale Entwicklungsbanken und internationale Organisationen im Sinne von Artikel 117 Absatz 2 und Artikel 118 der Verordnung (EU) Nr. 575/2013,
+
+g) öffentliche Stellen eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum,
+
+h) öffentliche Stellen im Sinne des Artikels 4 Absatz 1 Nummer 8 der Verordnung (EU) Nr. 575/2013 der unter Buchstabe d genannten Staaten, sofern sie die in Buchstabe e aufgeführten Anforderungen erfüllen, oder
 
 2. für die eine der in Nummer 1 Buchstabe a bis f genannten Stellen oder ein Exportkreditversicherer mit Sitz in einem der in Nummer 1 Buchstabe b und d genannten Staaten, sofern die Anforderungen der Nummer 1 Buchstabe g oder Buchstabe h erfüllt sind, die Gewährleistung übernommen hat. Eine Gewährleistung liegt insoweit vor, als auf Grund eines Gesetzes, einer Verordnung, einer Satzung oder eines Rechtsgeschäfts der Forderungsinhaber einen Anspruch gegen den Gewährleistenden hat, dass dieser im Falle der Nichtzahlung des Schuldners die für die Erfüllung der Verpflichtung erforderlichen Mittel zur Verfügung stellt. Satz 2 gilt entsprechend, wenn die Pfandbriefbank einen Anspruch gegen eine inländische Gebietskörperschaft oder eine der in Nummer 1 Buchstabe b bis f genannten Stellen hat, dem Gewährleistenden die für die Erfüllung seiner Gewährleistungsverpflichtung erforderlichen Mittel zur Verfügung zu stellen; Artikel 214 Absatz 1 der Verordnung (EU) Nr. 575/2013 ist entsprechend anzuwenden. Der Gewährleistende und, im Fall des Satzes 3, die zur Ausstattung des Gewährleistenden verpflichtete Stelle dürfen gegenüber der Pfandbriefbank nicht das Recht haben, Einwendungen aus dem Rechtsverhältnis mit Dritten geltend zu machen oder sich einseitig von ihren Verpflichtungen zu lösen, oder
 
-3. die von einer a)Zentralregierung, Zentralnotenbank, Regionalverwaltung oder örtlichen Gebietskörperschaft eines in Nummer 1 Buchstabe d aufgeführten Staates oderb)von einer öffentlichen Stelle eines in Nummer 1 Buchstabe d aufgeführten Staatesgeschuldet oder von den in Buchstabe a genannten Einrichtungen gewährleistet werden, sofern der Schuldner oder Gewährleistungsgeber der Bonitätsstufe 2 zugeordnet ist und zum Zeitpunkt der Eintragung der konkreten Forderung in das Deckungsregister der Bonitätsstufe 1 zugeordnet war und diese Forderungen insgesamt 20 Prozent des Gesamtbetrages der ausstehenden Öffentlichen Pfandbriefe der Pfandbriefbank nicht übersteigen. Zentralregierung, Zentralnotenbank, Regionalverwaltung oder örtlichen Gebietskörperschaft eines in Nummer 1 Buchstabe d aufgeführten Staates oder von einer öffentlichen Stelle eines in Nummer 1 Buchstabe d aufgeführten Staates
+3. die von einer
+
+a) Zentralregierung, Zentralnotenbank, Regionalverwaltung oder örtlichen Gebietskörperschaft eines in Nummer 1 Buchstabe d aufgeführten Staates oder
+
+b) von einer öffentlichen Stelle eines in Nummer 1 Buchstabe d aufgeführten Staates
+
+geschuldet oder von den in Buchstabe a genannten Einrichtungen gewährleistet werden, sofern der Schuldner oder Gewährleistungsgeber der Bonitätsstufe 2 zugeordnet ist und zum Zeitpunkt der Eintragung der konkreten Forderung in das Deckungsregister der Bonitätsstufe 1 zugeordnet war und diese Forderungen insgesamt 20 Prozent des Gesamtbetrages der ausstehenden Öffentlichen Pfandbriefe der Pfandbriefbank nicht übersteigen.
 
 (2) Die in Absatz 1 vorgeschriebene Deckung kann auch erfolgen
 
@@ -299,9 +465,27 @@ Werden mit dem Grundstück fest verbundene Bauwerke beim Beleihungswert werterh�
 
 2. durch die in § 19 Absatz 1 Satz 1 Nummer 2 genannten Deckungswerte unter den dort genannten Voraussetzungen und Begrenzungen mit der Maßgabe, dass an die Stelle des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe der Gesamtbetrag der im Umlauf befindlichen Öffentlichen Pfandbriefe tritt;
 
-3. bis zu insgesamt 15 Prozent des Gesamtbetrages der im Umlauf befindlichen Öffentlichen Pfandbriefe a)durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist,b)durch jeweilige Guthaben aus einer Kontoverbindung mit Kreditinstituten, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist,c)durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das abgeschlossen ist mit aa)dem Bund,bb)einem Land odercc)einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist; durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist, durch jeweilige Guthaben aus einer Kontoverbindung mit Kreditinstituten, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist, durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das abgeschlossen ist mit aa)dem Bund,bb)einem Land odercc)einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist; dem Bund, einem Land oder einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist;
+3. bis zu insgesamt 15 Prozent des Gesamtbetrages der im Umlauf befindlichen Öffentlichen Pfandbriefe
 
-4. durch jeweilige Guthaben aus einer Kontoverbindung mit a)der Europäischen Zentralbank oderb)der Zentralbank eines der Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum. der Europäischen Zentralbank oder der Zentralbank eines der Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum.
+a) durch Geldforderungen, sofern die Höhe der Forderungen der Pfandbriefbank bereits beim Erwerb bekannt ist, deren Erfüllung nicht bedingt, anderen Forderungen rechtsgeschäftlich nachgeordnet oder in sonstiger Weise eingeschränkt ist, gegen Kreditinstitute, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist,
+
+b) durch jeweilige Guthaben aus einer Kontoverbindung mit Kreditinstituten, die die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllen und denen ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist,
+
+c) durch Ansprüche auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts, das abgeschlossen ist mit
+
+aa) dem Bund,
+
+bb) einem Land oder
+
+cc) einem Kreditinstitut, das die Bedingungen des § 4 Absatz 1 Satz 3 Nummer 3 erfüllt und dem ein der Bonitätsstufe 1 entsprechendes Risikogewicht zugewiesen ist;
+
+4. durch jeweilige Guthaben aus einer Kontoverbindung mit
+
+a) der Europäischen Zentralbank oder
+
+b) der Zentralbank eines der Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum.
+
+Bei der Deckung gemäß Satz 1 Nummer 2 sind die in Satz 1 Nummer 1 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 3 sind die in Satz 1 Nummer 1 und 2 genannten Deckungswerte anzurechnen. § 19 Absatz 1 Satz 5 gilt mit der Maßgabe, dass an die Stelle des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe der Gesamtbetrag der im Umlauf befindlichen Öffentlichen Pfandbriefe tritt. § 19 Absatz 1 Satz 6 gilt entsprechend.
 
 (3) Der Gesamtbetrag der Forderungen gegen außerhalb der Mitgliedstaaten der Europäischen Union ansässige Schuldner, bei denen nicht sichergestellt ist, dass sich das Vorrecht der Gläubiger der Öffentlichen Pfandbriefe nach § 30 Absatz 1 auf die Forderungen der Pfandbriefbank nach den Absätzen 1 und 2 erstreckt, darf 10 Prozent des Gesamtbetrags der Forderungen, bei denen das Vorrecht sichergestellt ist oder für die eine Verpflichtung nach Satz 3 besteht, nicht übersteigen. Satz 1 gilt entsprechend für Ansprüche gegen Gewährleistende und Ausstattungsverpflichtete nach Absatz 1 Nummer 2. Eine Anrechnung von Forderungen gegen die in den Sätzen 1 und 2 genannten Schuldner auf die in Satz 1 genannte Grenze unterbleibt, soweit eine der in Absatz 1 Nummer 1 Buchstabe b oder Buchstabe d genannten Stellen oder ein Exportkreditversicherer, der die Anforderungen des Absatzes 1 Nummer 2 erfüllt, gegenüber der Pfandbriefbank die Verpflichtung übernommen hat, die Pfandbriefbank mit beschränkter Geschäftstätigkeit im Falle der Entziehung der betreffenden Forderung schadlos zu stellen, und dieser Anspruch bei der betreffenden Forderung in das Deckungsregister für Öffentliche Pfandbriefe eingetragen wird; sofern der zur Schadlosstellung Verpflichtete seinen Sitz außerhalb der Mitgliedstaaten der Europäischen Union hat, unterbleibt die Anrechnung auf die in Satz 1 genannte Grenze nur, wenn sichergestellt ist, dass sich das Vorrecht der Pfandbriefgläubiger auf den Anspruch auf Schadlosstellung erstreckt.
 
@@ -332,6 +516,8 @@ Zur Deckung für Schiffspfandbriefe dürfen nur durch Schiffshypotheken gesicher
 2. das dingliche Recht dem Gläubiger eine der Schiffshypothek des deutschen Rechts vergleichbare Sicherheit, insbesondere das Recht gewährt, wegen der gesicherten Darlehensforderung Befriedigung aus dem Schiff oder dem Schiffsbauwerk zu suchen,
 
 3. die Rechtsverfolgung für Gläubiger, die einem anderen Staat angehören, gegenüber den eigenen Staatsangehörigen nicht wesentlich erschwert ist.
+
+Der Gesamtbetrag der Beleihungen nach Satz 1 außerhalb der Mitgliedstaaten der Europäischen Union, bei denen nicht sichergestellt ist, dass sich das Vorrecht der Schiffspfandbriefgläubiger nach § 30 Abs. 1 auf die Forderungen der Pfandbriefbank aus diesen Beleihungen erstreckt, darf 20 Prozent des Gesamtbetrages der Forderungen, bei denen das Vorrecht sichergestellt ist, nicht übersteigen. Sieht das Recht des Staates, in dessen Register das Schiff oder Schiffsbauwerk eingetragen ist, vor, dass das dingliche Recht ohne Eintragung in ein öffentliches Register entsteht, zur Sicherung der Rechte des Gläubigers Dritten gegenüber aber in ein solches Register eingetragen werden kann, so ist die Beleihung nur mit der Maßgabe zulässig, dass die Pfandbriefbank die Eintragung in das öffentliche Register unverzüglich herbeiführt. Die Beleihung ist regelmäßig nur zur ersten Stelle zulässig; Absatz 2 Satz 4 gilt entsprechend.
 
 (6) Die eingetragenen Deckungswerte erstrecken sich auch auf alle Forderungen, deren Inhaber die Pfandbriefbank ist und die auf die wirtschaftliche Substanz des Schiffes oder Schiffsbauwerkes gerichtet sind, insbesondere Forderungen, auf die sich die Schiffshypothek bei in das deutsche Seeschiffsregister eingetragenen Schiffen und Schiffsbauwerken nach den §§ 31 und 32 des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken erstrecken würde, sowie Miet- und Pachtforderungen, Forderungen auf die Übertragung des Schiffes oder Schiffsbauwerkes und Forderungen auf Auskehr des Erlöses einer Verwertung. § 12 Absatz 3 Satz 2 gilt entsprechend.
 
@@ -375,6 +561,8 @@ Der Beginn der Abzahlung darf für einen Zeitraum, der die Dauer von zwei Jahren
 
 5. durch die in § 19 Absatz 1 Satz 1 Nummer 4 genannten Deckungswerte unter den dort genannten Voraussetzungen und Begrenzungen mit der Maßgabe, dass an die Stelle des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe der Gesamtbetrag der im Umlauf befindlichen Schiffspfandbriefe tritt.
 
+Bei der Deckung gemäß Satz 1 Nummer 3 sind die in Satz 1 Nummer 2 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 4 sind die in Satz 1 Nummer 2 und 3 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 5 sind die in Satz 1 Nummer 2 bis 4 genannten Deckungswerte anzurechnen. § 19 Absatz 1 Satz 5 gilt mit der Maßgabe, dass an die Stelle des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe der Gesamtbetrag der im Umlauf befindlichen Schiffspfandbriefe tritt. § 19 Absatz 1 Satz 6 und § 20 Absatz 3 gelten entsprechend.
+
 (2) Im Falle des § 2 Abs. 3 kann die Bundesanstalt Ausnahmen von den Begrenzungen des Absatzes 1 Satz 1 Nummer 4 und 5 nach entsprechender Maßgabe des § 19 Absatz 2 zulassen.
 
 ## Unterabschnitt 4: Flugzeugpfandbriefe
@@ -398,6 +586,8 @@ Zur Deckung für Flugzeugpfandbriefe dürfen nur durch Registerpfandrechte nach 
 2. das dingliche Recht dem Gläubiger eine dem Registerpfandrecht des deutschen Rechts vergleichbare Sicherheit, insbesondere das Recht gewährt, wegen der gesicherten Darlehensforderung Befriedigung aus dem Flugzeug zu suchen, und
 
 3. die Rechtsverfolgung für Gläubiger, die einem anderen Staat angehören, gegenüber den eigenen Staatsangehörigen nicht wesentlich erschwert ist.
+
+Der Gesamtbetrag der Beleihungen nach Satz 1 außerhalb der Mitgliedstaaten der Europäischen Union, bei denen nicht sichergestellt ist, dass sich das Vorrecht der Flugzeugpfandbriefgläubiger nach § 30 Abs. 1 auf die Forderungen der Pfandbriefbank aus diesen Beleihungen erstreckt, darf 20 Prozent des Gesamtbetrages der Forderungen, bei denen das Vorrecht sichergestellt ist, nicht übersteigen. Sieht das Recht des Staates, in dessen Register das Flugzeug eingetragen ist, vor, dass das dingliche Recht ohne Eintragung in ein öffentliches Register entsteht, zur Sicherung der Rechte des Gläubigers Dritten gegenüber aber in ein solches Register eingetragen werden kann, so ist die Beleihung nur mit der Maßgabe zulässig, dass die Pfandbriefbank die Eintragung in das öffentliche Register unverzüglich herbeiführt. Die Beleihung ist regelmäßig nur zur ersten Stelle zulässig. Absatz 2 Satz 6 gilt entsprechend.
 
 (5) Die eingetragenen Deckungswerte erstrecken sich auch auf alle Forderungen, deren Inhaber die Pfandbriefbank ist und die auf die wirtschaftliche Substanz des Flugzeuges gerichtet sind, insbesondere Forderungen, auf die sich das Registerpfandrecht nach den §§ 31 und 32 des Gesetzes über Rechte an Luftfahrzeugen oder die ausländische Flugzeughypothek erstrecken würde, sowie Miet- und Pachtforderungen, Forderungen auf die Übertragung des Flugzeuges und Forderungen auf Auskehr des Erlöses einer Verwertung. § 12 Absatz 3 Satz 2 gilt entsprechend.
 
@@ -437,10 +627,11 @@ Der Beginn der Abzahlung darf für einen Zeitraum, der die Dauer von zwei Jahren
 
 5. durch die in § 19 Absatz 1 Satz 1 Nummer 4 genannten Deckungswerte unter den dort genannten Voraussetzungen und Begrenzungen mit der Maßgabe, dass an die Stelle des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe der Gesamtbetrag der im Umlauf befindlichen Flugzeugpfandbriefe tritt.
 
+Bei der Deckung gemäß Satz 1 Nummer 3 sind die in Satz 1 Nummer 2 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 4 sind die in Satz 1 Nummer 2 und 3 genannten Deckungswerte anzurechnen. Bei der Deckung gemäß Satz 1 Nummer 5 sind die in Satz 1 Nummer 2 bis 4 genannten Deckungswerte anzurechnen. § 19 Absatz 1 Satz 5 gilt mit der Maßgabe, dass an die Stelle des Gesamtbetrages der im Umlauf befindlichen Hypothekenpfandbriefe der Gesamtbetrag der im Umlauf befindlichen Flugzeugpfandbriefe tritt. § 19 Absatz 1 Satz 6 und § 20 Absatz 3 gelten entsprechend.
+
 (2) Im Falle des § 2 Abs. 3 kann die Bundesanstalt Ausnahmen von den Begrenzungen des Absatzes 1 Satz 1 Nummer 3 bis 5 mit Ausnahme von Ansprüchen auf den bei vorzeitiger Beendigung des Rahmenvertrags einheitlich an die Pfandbriefbank zu zahlenden Betrag eines Derivategeschäfts zulassen.
 
-## Abschnitt 4: Allgemeine Vorschriften für das
-Pfandbriefgeschäft
+## Abschnitt 4: Allgemeine Vorschriften für das Pfandbriefgeschäft
 
 ### § 27 — Risikomanagement
 
@@ -453,6 +644,8 @@ Pfandbriefgeschäft
 3. das Risikomanagementsystem kurzfristig an sich ändernde Bedingungen angepasst sowie zumindest jährlich einer Überprüfung unterzogen werden,
 
 4. ein gemäß dieser Vorschrift erstellter Risikoreport dem Vorstand in angemessenen Zeitabständen, mindestens vierteljährlich, vorgelegt werden.
+
+Das Risikomanagementsystem ist ausführlich und nachvollziehbar zu dokumentieren.
 
 (2) Vor Aufnahme von Geschäften in neuen Produkten, Geschäftsarten oder auf neuen Märkten hat die Pfandbriefbank eine umfassende Analyse der damit einhergehenden Risiken und der daraus resultierenden Erfordernisse an das Risikomanagementsystem vorzunehmen und zu dokumentieren. Die Pfandbriefbank darf die Werte erst nach Erwerb eines gefestigten Erfahrungswissens hinsichtlich dieser neuen Geschäfte in Deckung nehmen, bei Geschäften auf neuen Märkten im Bereich des Hypothekarkredites nicht jedoch vor Ablauf von zwei Jahren nach deren Aufnahme. Das Vorhandensein eines gefestigten Erfahrungswissens ist ausführlich in Textform zu dokumentieren. Die Pfandbriefbank darf nur solche von Dritten begründeten Forderungen in das Deckungsregister eintragen, bei denen sie sich nachträglich selbst von der Kreditwürdigkeit des Forderungsschuldners oder, sofern es sich um Darlehensforderungen handelt, von der Einhaltung der für das Kreditgeschäft geltenden kreditwesenrechtlichen Anforderungen bei der Begründung dieser Darlehensforderungen überzeugt hat.
 
@@ -474,7 +667,25 @@ Pfandbriefgeschäft
 
 3. jeweils den Betrag, um den die Deckungsmassen nach Nummer 1 den Gesamtbetrag der Pfandbriefe nach Nummer 1 übersteigen, sowie jeweils die Beträge der gesetzlichen, vertraglichen und freiwilligen Überdeckung,
 
-4. die Laufzeitenstruktur der im Umlauf befindlichen Hypothekenpfandbriefe, Öffentlichen Pfandbriefe, Schiffspfandbriefe und Flugzeugpfandbriefe sowie die Zinsbindungsfristen der entsprechenden Deckungsmassen, jeweils in folgenden Stufen: a)bis zu sechs Monate,b)mehr als sechs Monate bis zu zwölf Monate,c)mehr als zwölf Monate bis zu 18 Monate,d)mehr als 18 Monate bis zu zwei Jahre,e)mehr als zwei Jahre bis zu drei Jahre,f)mehr als drei Jahre bis zu vier Jahre,g)mehr als vier Jahre bis zu fünf Jahre,h)mehr als fünf Jahre bis zu zehn Jahre undi)über zehn Jahre, bis zu sechs Monate, mehr als sechs Monate bis zu zwölf Monate, mehr als zwölf Monate bis zu 18 Monate, mehr als 18 Monate bis zu zwei Jahre, mehr als zwei Jahre bis zu drei Jahre, mehr als drei Jahre bis zu vier Jahre, mehr als vier Jahre bis zu fünf Jahre, mehr als fünf Jahre bis zu zehn Jahre und über zehn Jahre,
+4. die Laufzeitenstruktur der im Umlauf befindlichen Hypothekenpfandbriefe, Öffentlichen Pfandbriefe, Schiffspfandbriefe und Flugzeugpfandbriefe sowie die Zinsbindungsfristen der entsprechenden Deckungsmassen, jeweils in folgenden Stufen:
+
+a) bis zu sechs Monate,
+
+b) mehr als sechs Monate bis zu zwölf Monate,
+
+c) mehr als zwölf Monate bis zu 18 Monate,
+
+d) mehr als 18 Monate bis zu zwei Jahre,
+
+e) mehr als zwei Jahre bis zu drei Jahre,
+
+f) mehr als drei Jahre bis zu vier Jahre,
+
+g) mehr als vier Jahre bis zu fünf Jahre,
+
+h) mehr als fünf Jahre bis zu zehn Jahre und
+
+i) über zehn Jahre,
 
 5. die Voraussetzungen für die Verschiebung der Fälligkeit der Pfandbriefe nach § 30 Absatz 2a, die diesbezüglichen Befugnisse des Sachwalters sowie die Auswirkungen einer derartigen Fälligkeitsverschiebung auf die Laufzeitenstruktur der Pfandbriefe nach Nummer 4,
 
@@ -498,9 +709,17 @@ Pfandbriefgeschäft
 
 15. den Anteil derjenigen Deckungswerte am Gesamtbetrag der Deckungsmasse, einschließlich der nach Absatz 2 Satz 1 Nummer 2, nach Absatz 3 Nummer 3 oder nach Absatz 4 Satz 1 Nummer 2 berücksichtigten Forderungen, für die oder für deren Schuldner ein Ausfall gemäß Artikel 178 Absatz 1 der Verordnung (EU) Nr. 575/2013 mit der Maßgabe als eingetreten gilt, dass ein Ausfall nach Artikel 178 Absatz 1 Unterabsatz 1 Buchstabe b der Verordnung (EU) Nr. 575/2013 stets nach 90 Tagen als eingetreten gilt.
 
+Die Veröffentlichung der Angaben hat für die ersten drei Quartale eines Geschäftsjahres jeweils innerhalb eines Monats nach Quartalsende zu erfolgen. Für das vierte Quartal eines Geschäftsjahres hat die Veröffentlichung der Angaben innerhalb von zwei Monaten nach Quartalsende zu erfolgen. Die Veröffentlichung der Angaben hat jeweils für die Dauer von zwei Jahren zu erfolgen. Ferner sind die Angaben in den Anhang des Jahresabschlusses aufzunehmen.
+
 (2) Für den Gesamtbetrag der zur Deckung von Hypothekenpfandbriefen verwendeten Forderungen nach § 12 Absatz 1 sind zusätzlich anzugeben:
 
-1. die Verteilung mit den nennwertig als Deckung in Ansatz gebrachten Beträgena)nach ihrer Höhe in Stufen bis zu 300 000 Euro, von mehr als 300 000 Euro bis zu 1 Million Euro, von mehr als 1 Million Euro bis zu 10 Millionen Euro und von mehr als 10 Millionen Euro,b)nach den Staaten, in denen die Grundstückssicherheiten liegen, dabei jeweilsc)nach gewerblich und wohnwirtschaftlich genutzten Grundstücken sowie nach Eigentumswohnungen, Ein- und Zweifamilienhäusern, Mehrfamilienhäusern, Bürogebäuden, Handelsgebäuden, Industriegebäuden, sonstigen gewerblich genutzten Gebäuden, unfertigen und noch nicht ertragsfähigen Neubauten sowie Bauplätzen, nach ihrer Höhe in Stufen bis zu 300 000 Euro, von mehr als 300 000 Euro bis zu 1 Million Euro, von mehr als 1 Million Euro bis zu 10 Millionen Euro und von mehr als 10 Millionen Euro, nach den Staaten, in denen die Grundstückssicherheiten liegen, dabei jeweils nach gewerblich und wohnwirtschaftlich genutzten Grundstücken sowie nach Eigentumswohnungen, Ein- und Zweifamilienhäusern, Mehrfamilienhäusern, Bürogebäuden, Handelsgebäuden, Industriegebäuden, sonstigen gewerblich genutzten Gebäuden, unfertigen und noch nicht ertragsfähigen Neubauten sowie Bauplätzen,
+1. die Verteilung mit den nennwertig als Deckung in Ansatz gebrachten Beträgen
+
+a) nach ihrer Höhe in Stufen bis zu 300 000 Euro, von mehr als 300 000 Euro bis zu 1 Million Euro, von mehr als 1 Million Euro bis zu 10 Millionen Euro und von mehr als 10 Millionen Euro,
+
+b) nach den Staaten, in denen die Grundstückssicherheiten liegen, dabei jeweils
+
+c) nach gewerblich und wohnwirtschaftlich genutzten Grundstücken sowie nach Eigentumswohnungen, Ein- und Zweifamilienhäusern, Mehrfamilienhäusern, Bürogebäuden, Handelsgebäuden, Industriegebäuden, sonstigen gewerblich genutzten Gebäuden, unfertigen und noch nicht ertragsfähigen Neubauten sowie Bauplätzen,
 
 2. der Gesamtbetrag der mindestens 90 Tage rückständigen Leistungen auf diese Forderungen sowie der Gesamtbetrag dieser Forderungen, soweit der jeweilige Rückstand mindestens 5 Prozent der Forderung beträgt, und deren Verteilung nach Staaten entsprechend Nummer 1 Buchstabe b,
 
@@ -508,7 +727,15 @@ Pfandbriefgeschäft
 
 4. der anhand des Restbetrages der Darlehensforderung gewichtete Durchschnitt der seit der Kreditvergabe verstrichenen Laufzeit sowie
 
-5. ausschließlich im Anhang des Jahresabschlussesa)die Zahl der Zwangsversteigerungs- und Zwangsverwaltungsverfahren, die am Abschlussstichtag anhängig waren, sowie die Zahl der im Geschäftsjahr durchgeführten Zwangsversteigerungen,b)die Zahl der Fälle, in denen die Pfandbriefbank während des Geschäftsjahres Grundstücke zur Verhütung von Verlusten an Hypotheken hat übernehmen müssen,c)der Gesamtbetrag der Rückstände auf die von Hypothekenschuldnern zu entrichtenden Zinsen, soweit diese nicht bereits in den vorhergehenden Jahren abgeschrieben worden sind. die Zahl der Zwangsversteigerungs- und Zwangsverwaltungsverfahren, die am Abschlussstichtag anhängig waren, sowie die Zahl der im Geschäftsjahr durchgeführten Zwangsversteigerungen, die Zahl der Fälle, in denen die Pfandbriefbank während des Geschäftsjahres Grundstücke zur Verhütung von Verlusten an Hypotheken hat übernehmen müssen, der Gesamtbetrag der Rückstände auf die von Hypothekenschuldnern zu entrichtenden Zinsen, soweit diese nicht bereits in den vorhergehenden Jahren abgeschrieben worden sind.
+5. ausschließlich im Anhang des Jahresabschlusses
+
+a) die Zahl der Zwangsversteigerungs- und Zwangsverwaltungsverfahren, die am Abschlussstichtag anhängig waren, sowie die Zahl der im Geschäftsjahr durchgeführten Zwangsversteigerungen,
+
+b) die Zahl der Fälle, in denen die Pfandbriefbank während des Geschäftsjahres Grundstücke zur Verhütung von Verlusten an Hypotheken hat übernehmen müssen,
+
+c) der Gesamtbetrag der Rückstände auf die von Hypothekenschuldnern zu entrichtenden Zinsen, soweit diese nicht bereits in den vorhergehenden Jahren abgeschrieben worden sind.
+
+Die in Satz 1 Nummer 5 bezeichneten Angaben sind getrennt nach gewerblich genutzten und Wohnzwecken dienenden Grundstücken aufzuführen.
 
 (3) Für den Gesamtbetrag der zur Deckung von Öffentlichen Pfandbriefen verwendeten Forderungen nach § 20 Absatz 1 sind zusätzlich anzugeben:
 
@@ -520,13 +747,29 @@ Pfandbriefgeschäft
 
 (4) Für den Gesamtbetrag der zur Deckung von Schiffspfandbriefen und Flugzeugpfandbriefen verwendeten Forderungen sind zusätzlich anzugeben:
 
-1. die Verteilung mit den nennwertig als Deckung in Ansatz gebrachten Beträgena)nach ihrer Höhe in Stufen bis zu 500 000 Euro, von mehr als 500 000 Euro bis zu 5 Millionen Euro und von mehr als 5 Millionen Euro,b)nach den Staaten, in denen die beliehenen Schiffe und Schiffsbauwerke registriert sind, jeweils getrennt nach Seeschiffen und Binnenschiffen, undc)nach den Staaten, in denen die beliehenen Flugzeuge registriert sind, nach ihrer Höhe in Stufen bis zu 500 000 Euro, von mehr als 500 000 Euro bis zu 5 Millionen Euro und von mehr als 5 Millionen Euro, nach den Staaten, in denen die beliehenen Schiffe und Schiffsbauwerke registriert sind, jeweils getrennt nach Seeschiffen und Binnenschiffen, und nach den Staaten, in denen die beliehenen Flugzeuge registriert sind,
+1. die Verteilung mit den nennwertig als Deckung in Ansatz gebrachten Beträgen
+
+a) nach ihrer Höhe in Stufen bis zu 500 000 Euro, von mehr als 500 000 Euro bis zu 5 Millionen Euro und von mehr als 5 Millionen Euro,
+
+b) nach den Staaten, in denen die beliehenen Schiffe und Schiffsbauwerke registriert sind, jeweils getrennt nach Seeschiffen und Binnenschiffen, und
+
+c) nach den Staaten, in denen die beliehenen Flugzeuge registriert sind,
 
 2. der Gesamtbetrag der mindestens 90 Tage rückständigen Leistungen auf diese Forderungen sowie der Gesamtbetrag dieser Forderungen, soweit der jeweilige Rückstand mindestens 5 Prozent der Forderung beträgt, sowie
 
-3. ausschließlich im Anhang des Jahresabschlussesa)die Zahl der Verfahren zur Zwangsversteigerung von Schiffen, Schiffsbauwerken und Flugzeugen, die am Abschlussstichtag anhängig waren, sowie die Zahl der im Geschäftsjahr durchgeführten Zwangsversteigerungen,b)die Zahl der Fälle, in denen die Bank während des Geschäftsjahres Schiffe, Schiffsbauwerke oder Flugzeuge zur Verhütung von Verlusten an Schiffshypotheken, Registerpfandrechten oder ausländischen Flugzeughypotheken hat übernehmen müssen,c)der Gesamtbetrag der Rückstände auf die von Darlehensschuldnern zu entrichtenden Zinsen, soweit diese nicht bereits in den vorhergehenden Jahren abgeschrieben worden sind. die Zahl der Verfahren zur Zwangsversteigerung von Schiffen, Schiffsbauwerken und Flugzeugen, die am Abschlussstichtag anhängig waren, sowie die Zahl der im Geschäftsjahr durchgeführten Zwangsversteigerungen, die Zahl der Fälle, in denen die Bank während des Geschäftsjahres Schiffe, Schiffsbauwerke oder Flugzeuge zur Verhütung von Verlusten an Schiffshypotheken, Registerpfandrechten oder ausländischen Flugzeughypotheken hat übernehmen müssen, der Gesamtbetrag der Rückstände auf die von Darlehensschuldnern zu entrichtenden Zinsen, soweit diese nicht bereits in den vorhergehenden Jahren abgeschrieben worden sind.
+3. ausschließlich im Anhang des Jahresabschlusses
+
+a) die Zahl der Verfahren zur Zwangsversteigerung von Schiffen, Schiffsbauwerken und Flugzeugen, die am Abschlussstichtag anhängig waren, sowie die Zahl der im Geschäftsjahr durchgeführten Zwangsversteigerungen,
+
+b) die Zahl der Fälle, in denen die Bank während des Geschäftsjahres Schiffe, Schiffsbauwerke oder Flugzeuge zur Verhütung von Verlusten an Schiffshypotheken, Registerpfandrechten oder ausländischen Flugzeughypotheken hat übernehmen müssen,
+
+c) der Gesamtbetrag der Rückstände auf die von Darlehensschuldnern zu entrichtenden Zinsen, soweit diese nicht bereits in den vorhergehenden Jahren abgeschrieben worden sind.
+
+Die in Satz 1 Nummer 3 Buchstabe a bis c bezeichneten Angaben sind getrennt nach Seeschiffen und Binnenschiffen vorzunehmen.
 
 (5) Für sämtliche Angaben nach den Absätzen 1 bis 4 ist jeweils auch der entsprechende Wert des Vorjahres anzugeben.
+
+> (+++ § 28 Abs. 1 bis 3 in der ab 1.1.2014 geltenden Fassung: Zur Anwendung vgl. § 53 Satz 1 +++) (+++ § 28 Abs. 1 bis 4 in der ab 19.12.2014 geltenden Fassung: Zur Anwendung vgl. § 54 Satz 1 +++) (+++ § 28 Abs. 5: Zur erstmaligen Anwendung vgl. § 55 +++)
 
 ## Abschnitt 5: Schutz vor Zwangsvollstreckung; Trennungsprinzip bei Insolvenz der Pfandbriefbank
 
@@ -538,6 +781,8 @@ Arreste und Zwangsvollstreckungen in alle in ein Deckungsregister eingetragenen 
 
 (1) Die in die Deckungsregister eingetragenen Werte einschließlich der Werte im Sinne des Absatzes 3 sowie die bei der Deutschen Bundesbank unterhaltene Mindestreserve, soweit sie auf Pfandbriefe entfällt, bilden vom allgemeinen Vermögen der Pfandbriefbank getrennte Vermögensmassen, die nicht in die Insolvenzmasse fallen, wenn über das Vermögen der Pfandbriefbank das Insolvenzverfahren eröffnet wird (insolvenzfreie Vermögen). Die Forderungen der Pfandbriefgläubiger werden von der Eröffnung des Insolvenzverfahrens über das Vermögen der Pfandbriefbank nicht berührt; das Recht der Pfandbriefgläubiger nach Absatz 6 Satz 4 bleibt gewahrt. Diese in den Sätzen 1 und 2 genannten Teile der Pfandbriefbank bestehen außerhalb des Insolvenzverfahrens für jede Pfandbriefgattung als Pfandbriefbank mit beschränkter Geschäftstätigkeit fort. Zweck der jeweiligen Pfandbriefbank mit beschränkter Geschäftstätigkeit ist die vollständige vertragsgemäße Erfüllung der Pfandbriefverbindlichkeiten und die hierzu notwendige ordnungsgemäße Verwaltung des insolvenzfreien Vermögens. Die Geschäftsführung der jeweiligen Pfandbriefbank mit beschränkter Geschäftstätigkeit steht dem nach § 31 Absatz 1 und 2 ernannten Sachwalter zu. Die jeweilige Pfandbriefbank mit beschränkter Geschäftstätigkeit haftet für die Pfandbriefverbindlichkeiten sowie für die Ansprüche nach Absatz 3 Satz 3 und 4 und den Absätzen 4 und 7 sowie für die aus Geschäften des Sachwalters entstehenden Verbindlichkeiten mit dem zugehörigen insolvenzfreien Vermögen.
 
+(2) Im Fall des Absatzes 1 ist ein Sachwalter zu ernennen; für das Verfahren gilt § 31 Absatz 1 und 2. Mit der Ernennung geht das Recht, alle eingetragenen Werte einschließlich der Werte im Sinne des Absatzes 3 zu verwalten und über sie zu verfügen, auf den Sachwalter über. Hat die Pfandbriefbank nach der Ernennung des Sachwalters über einen im Deckungsregister eingetragenen Wert verfügt, so ist diese Verfügung unwirksam; die §§ 892 und 893 des Bürgerlichen Gesetzbuchs und die §§ 16 und 17 des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken sowie die §§ 16 und 17 des Gesetzes über Rechte an Luftfahrzeugen bleiben unberührt. Hat die Pfandbriefbank am Tag der Ernennung des Sachwalters verfügt, so wird vermutet, dass sie nach der Ernennung verfügt hat. Der Sachwalter darf mit Wirkung für die jeweilige Pfandbriefbank mit beschränkter Geschäftstätigkeit nach Absatz 1 Rechtsgeschäfte tätigen, soweit dies für die ordnungsgemäße Verwaltung der Deckungsmassen im Interesse der vollständigen vertragsgemäßen Erfüllung der Pfandbriefverbindlichkeiten erforderlich ist. Insbesondere darf er liquide Mittel zur zeitgerechten Bedienung ausstehender Pfandbriefe beschaffen oder die Fälligkeit von Zinszahlungen und Tilgungszahlungen unter den Voraussetzungen der Absätze 2a und 2b hinausschieben. Für diesen Geschäftskreis vertritt er die Pfandbriefbank gerichtlich und außergerichtlich. Der Sachwalter ist unter den in Satz 5 genannten Voraussetzungen auch berechtigt, sonstige Handlungen im Hinblick auf die Verwaltung der Deckungsmassen vorzunehmen, insbesondere ein neues Refinanzierungsregister im Sinne der §§ 22a bis 22o des Kreditwesengesetzes einzurichten und ein bestehendes Refinanzierungsregister der Pfandbriefbank zu nutzen. Die Begrenzungen gemäß § 19 Absatz 1, § 20 Absatz 2, § 26 Absatz 1 und § 26f Absatz 1 gelten nicht.
+
 (2a) Der Sachwalter kann die Fälligkeiten der Tilgungszahlungen unter den Voraussetzungen des Absatzes 2b verschieben. Die Verschiebungsdauer bestimmt der Sachwalter entsprechend der Erforderlichkeit nach Absatz 2b. Insgesamt darf die Verschiebungsdauer einen Zeitraum von zwölf Monaten nicht überschreiten. Weiterhin kann der Sachwalter die Fälligkeiten der Zinszahlungen, die innerhalb eines Monats nach seiner Ernennung fällig werden, auf das Ende dieses Monatszeitraums verschieben. Der Sachwalter darf von seiner Befugnis für sämtliche Pfandbriefe einer Emission nur einheitlich, jedoch vollständig oder anteilig, Gebrauch machen. Macht der Sachwalter von der Möglichkeit der Fälligkeitsverschiebung für eine Pfandbriefemission Gebrauch, muss er auch die Fälligkeiten der innerhalb dieses Verschiebungszeitraums fällig werdenden Zahlungen anderer Pfandbriefverbindlichkeiten in mindestens dem Verhältnis verschieben, in dem die ursprünglich früher fällige Pfandbriefemission zu diesem Zeitpunkt noch nicht erfüllt ist. Pfandbriefverbindlichkeiten, deren Fälligkeit ohne die Verschiebung eingetreten wäre, bleiben auch während der Dauer ihrer Verschiebung mit der Maßgabe erfüllbar, dass die Verbindlichkeiten einer Emission nur einheitlich, aber vollständig oder anteilig, und höchstens in dem Verhältnis getilgt werden dürfen, in dem ursprünglich früher fällige, aber noch nicht vollständig zurückgezahlte Pfandbriefemissionen zu diesem Zeitpunkt erfüllt sind. Vorbehaltlich abweichender Vereinbarungen sind hinausgeschobene Beträge für die Dauer der Fälligkeitsverschiebung nach den bis zur Verschiebung geltenden Bedingungen zu verzinsen. Hinausgeschobene Zinszahlungen gelten hierbei als Kapitalbeträge. Absatz 6 Satz 1 und 2 bleibt unberührt.
 
 (2b) Der Sachwalter darf eine Fälligkeitsverschiebung nur vornehmen, sofern zum Zeitpunkt des Hinausschiebens der Fälligkeit
@@ -547,6 +792,8 @@ Arreste und Zwangsvollstreckungen in alle in ein Deckungsregister eingetragenen 
 2. die Pfandbriefbank mit beschränkter Geschäftstätigkeit nicht überschuldet ist und
 
 3. Grund zu der Annahme besteht, dass die Pfandbriefbank mit beschränkter Geschäftstätigkeit jedenfalls nach Ablauf des größtmöglichen Verschiebungszeitraums unter Berücksichtigung weiterer Verschiebungsmöglichkeiten ihre dann fälligen Verbindlichkeiten erfüllen kann.
+
+Für Fälligkeitsverschiebungen, die den Zeitraum von einem Monat nach Ernennung des Sachwalters nicht überschreiten, wird das Vorliegen dieser Voraussetzungen unwiderlegbar vermutet.
 
 (2c) Der Sachwalter hat jedes Hinausschieben der Fälligkeit unverzüglich unter Angabe der betroffenen Pfandbriefemissionen sowie des jeweiligen Verschiebungsumfangs auf der Internetseite der Pfandbriefbank bei den nach § 28 zu der betreffenden Pfandbriefgattung veröffentlichten Angaben, in mindestens einem überregionalen Börsenpflichtblatt sowie im Bundesanzeiger zu veröffentlichen. Satz 1 gilt entsprechend für nach Absatz 2a Satz 7 vorgenommene Tilgungszahlungen.
 
@@ -594,6 +841,8 @@ Arreste und Zwangsvollstreckungen in alle in ein Deckungsregister eingetragenen 
 
 (11) Für alle die Ernennung und Stellung des Sachwalters betreffenden gerichtlichen Entscheidungen richtet sich die Zuständigkeit nach den §§ 2 und 3 der Insolvenzordnung. Die Entscheidungen ergehen durch Beschluss. Für das Verfahren gelten die §§ 4, 5 Absatz 1 und 3 und § 6 Absatz 1 Satz 2 und Absatz 2 und 3 der Insolvenzordnung entsprechend. Gegen Entscheidungen des Gerichts steht der Bundesanstalt, dem Sachwalter sowie der Pfandbriefbank die sofortige Beschwerde zu; Halbsatz 1 gilt nicht in den Fällen des § 30 Absatz 6a.
 
+> (+++ §§ 31 u. 31a: Zur Geltung vgl. § 36a Abs. 2 Satz 6 +++) (+++ § 31 Abs. 1 u. 2: Zur Geltung vgl. § 36a Abs. 2 Satz 8 +++)
+
 ### § 31a — Vergütung des Sachwalters
 
 (1) Der Sachwalter hat Anspruch auf Vergütung seiner Tätigkeit und Ersatz angemessener Auslagen. Die Höhe der Vergütung soll den Aufwand des Sachwalters, den wertmäßigen Erfolg der Abwicklung und den Nennwert des Pfandbriefumlaufs berücksichtigen. Die Kosten der Verwaltung durch den Sachwalter einschließlich seiner Vergütung und der Erstattung seiner Auslagen sind aus dem Vermögen der Pfandbriefbank mit beschränkter Geschäftstätigkeit zu tragen.
@@ -601,6 +850,8 @@ Arreste und Zwangsvollstreckungen in alle in ein Deckungsregister eingetragenen 
 (2) Das für die Ernennung zuständige Gericht setzt die Vergütung und die Auslagen auf Antrag des Sachwalters fest. Aus der rechtskräftigen Entscheidung findet die Zwangsvollstreckung nach der Zivilprozessordnung statt.
 
 (3) (weggefallen)
+
+> (+++ §§ 31 u. 31a: Zur Geltung vgl. § 36a Abs. 2 Satz 6 +++) (+++ § 31a: Zur Geltung vgl. § 31 Abs. 6a Satz 6 +++)
 
 ### § 32 — Übertragung der Deckungsmassen und -verbindlichkeiten
 
@@ -658,6 +909,8 @@ Im Falle der teilweisen Übertragung der Deckungsmasse nach § 32 Abs. 1 muss de
 
 2. Sicherheiten an Grundstücken oder grundstücksgleichen Rechten, Schiffen oder Flugzeugen eingetragen, die ihrerseits außerhalb der Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum belegen oder registriert sind,
 
+kann die Übertragung nach Satz 3 jedoch nur in der Weise erfolgen, dass die Abwicklungsbehörde zeitgleich einen Sachwalter von Amts wegen vorläufig bestellt, der die übertragenen Werte gemäß § 35 treuhänderisch für die übernehmende Pfandbriefbank verwaltet. Für das Verfahren der vorläufigen Bestellung und die Rechtsstellung des Sachwalters im Sinne des Satzes 5 gelten § 31 mit der Maßgabe, dass die Bundesanstalt an die Stelle des Gerichts tritt, sowie § 31a entsprechend. Die gerichtliche Ernennung ist unverzüglich nachzuholen. Für das Verfahren der Ernennung gilt § 31 Absatz 1 und 2 entsprechend.
+
 (2) Bei Erlass der Anordnung im Sinne des Absatzes 1 Satz 1 kann die Abwicklungsbehörde den Sachwalter von Amts wegen vorläufig bestellen, sofern nicht nach Absatz 1 Satz 5 eine vorläufige Bestellung erfolgen muss. Für diesen Sachwalter gilt Absatz 1 Satz 6 bis 8 entsprechend.
 
 (3) Die Absätze 1 und 2 gelten entsprechend bei Anwendung eines Instrumentes nach den Artikeln 24 bis 26 der Verordnung (EU) Nr. 806/2014.
@@ -711,6 +964,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 2. die Stabilität der Finanzmärkte der Bundesrepublik Deutschland oder eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraums erheblich gefährden oder den Fortgang einer strafrechtlichen Ermittlung behindern würde oder
 
 3. den beteiligten Pfandbriefbanken oder natürlichen Personen einen unverhältnismäßig großen Schaden zufügen würde.
+
+Abweichend von Satz 1 kann die Bundesanstalt in den Fällen von Satz 1 Nummer 2 und 3 so lange von der Bekanntmachung nach Absatz 1 absehen, bis die Gründe für eine Bekanntmachung auf anonymisierter Basis weggefallen sind.
 
 (3) Die Maßnahmen und Bußgeldentscheidungen gemäß Absatz 1 sollen mindestens für fünf Jahre ab Bestandskraft der Maßnahme oder ab Unanfechtbarkeit der Bußgeldentscheidung auf der Internetseite der Bundesanstalt veröffentlicht bleiben. Abweichend von Satz 1 sind personenbezogene Daten unverzüglich zu löschen, sobald ihre Veröffentlichung nicht mehr erforderlich ist, spätestens aber drei Jahre nach ihrer Bekanntmachung.
 
@@ -790,6 +1045,8 @@ Hypotheken, die den Pfandbriefbanken zu Beginn des 19. Juli 2005 zustehen, sind 
 
 4. sich gegen das Vereinigte Königreich Großbritannien und Nordirland oder dort ansässige Schuldner richten oder für die von diesen Stellen die Gewährleistung übernommen worden ist
 
+und vor dem Zeitpunkt, ab dem das Vereinigte Königreich Großbritannien und Nordirland nicht mehr Mitgliedstaat der Europäischen Union ist und auch nicht wie ein solcher zu behandeln ist, gemäß § 12 Absatz 1 in Verbindung mit § 13 Absatz 1 Satz 2, § 20 Absatz 1 Nummer 1 Buchstabe b, c und g sowie Nummer 2, § 21 in Verbindung mit § 22 Absatz 5 Satz 1 und § 26a in Verbindung mit § 26b Absatz 4 Satz 1 zur Deckung verwendet worden sind, sind nicht auf die in § 13 Absatz 1 Satz 2 zweiter Halbsatz, § 20 Absatz 3, § 22 Absatz 5 Satz 2 und § 26b Absatz 4 Satz 2 genannten Grenzen anzurechnen.
+
 ### § 50 — Fortgeltung bisherigen Rechts
 
 (1) Im Falle des § 2 Abs. 3 gelten für öffentlich-rechtliche Kreditanstalten hinsichtlich der von ihnen nach den Vorschriften des Gesetzes über die Pfandbriefe und verwandten Schuldverschreibungen öffentlich-rechtlicher Kreditanstalten abgeschlossenen Geschäfte und der ausschließlich zur Deckung dieser Geschäfte geführten Deckungsregister das vorgenannte Gesetz und die zu dessen Durchführung erlassenen Rechtsverordnungen jeweils in der vor dem 19. Juli 2005 geltenden Fassung mit der Maßgabe fort, dass Forderungen gegen inländische öffentlich-rechtliche Kreditinstitute nur so weit zur ordentlichen Deckung geeignet sind, als für die Kreditinstitute eine unbeschränkte Anstaltslast oder als für die entsprechenden Verbindlichkeiten der Kreditinstitute eine Gewährträgerhaftung oder Refinanzierungsgarantie gilt.
@@ -804,8 +1061,7 @@ Hypotheken, die den Pfandbriefbanken zu Beginn des 19. Juli 2005 zustehen, sind 
 
 Abweichend von § 4 Abs. 1 bis 2 kann eine Pfandbriefbank die von ihr vor Inkrafttreten dieses Gesetzes begebenen Pfandbriefe weiter nach den bis zum Inkrafttreten dieses Gesetzes geltenden Vorschriften decken, wenn die Pfandbriefbank diese Absicht bis spätestens zum 18. Juli 2005 bei der Bundesanstalt angezeigt hat. Bei der Anzeigefrist handelt es sich um eine Ausschlussfrist. In diesem Falle ist das bisherige Deckungsregister getrennt von demjenigen nach § 5 Abs. 1 Satz 1 zu führen. Forderungen gegen inländische öffentlich-rechtliche Kreditinstitute sind nur soweit zur ordentlichen Deckung geeignet, als für die Kreditinstitute eine unbeschränkte Anstaltslast oder als für die entsprechenden Verbindlichkeiten der Kreditinstitute eine Gewährträgerhaftung oder Refinanzierungsgarantie gilt. Die Vorschriften der §§ 8, 9, 10, 27 und 28 sind hinsichtlich des bisherigen Deckungsregisters nicht anzuwenden.
 
-### § 52 — Fortgeltende Bestimmungen des Gesetzes zur Änderung und Ergänzung des
-Schiffsbankgesetzes
+### § 52 — Fortgeltende Bestimmungen des Gesetzes zur Änderung und Ergänzung des Schiffsbankgesetzes
 
 (1) Wird für eine Forderung, die in ausländischer Währung zu zahlen ist, eine Schiffshypothek in das Schiffsregister eingetragen, so kann der Geldbetrag der Forderung und etwaiger Nebenleistungen oder der Höchstbetrag, bis zu dem das Schiff haften soll, in ausländischer Währung angegeben werden. Dasselbe gilt für die Eintragung einer Schiffshypothek in das Schiffsbauregister.
 

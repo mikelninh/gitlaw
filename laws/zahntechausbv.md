@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZahntechAusbV
 **Ausfertigungsdatum:** 2022-03-23
-**Stand:** Ersetzt V 7110-6-67 v. 11.12.1997 I 3182 (ZTechAusbV)
+**Hinweis:** Ersetzt V 7110-6-67 v. 11.12.1997 I 3182 (ZTechAusbV)
 
 ---
 
@@ -38,11 +38,23 @@ Im Sinne dieser Verordnung ist
 
 6. Obturator ein Gerät zum Verschluss unerwünschter, angeborener oder erworbener Körperöffnungen, insbesondere Gaumendefekten, Gaumenspalten oder Kieferzysten,
 
-7. Scan a)extraoraler Scan: ein fotooptisches oder taktiles Verfahren zur Vermessung dreidimensionaler Modelle oder anderer Objekte zur Generierung eines Datensatzes,b)intraoraler Scan: ein fotooptisches Verfahren, das den Mundinnenraum dreidimensional vermisst und in Form eines Datensatzes abbildet, extraoraler Scan: ein fotooptisches oder taktiles Verfahren zur Vermessung dreidimensionaler Modelle oder anderer Objekte zur Generierung eines Datensatzes, intraoraler Scan: ein fotooptisches Verfahren, das den Mundinnenraum dreidimensional vermisst und in Form eines Datensatzes abbildet,
+7. Scan
+
+a) extraoraler Scan: ein fotooptisches oder taktiles Verfahren zur Vermessung dreidimensionaler Modelle oder anderer Objekte zur Generierung eines Datensatzes,
+
+b) intraoraler Scan: ein fotooptisches Verfahren, das den Mundinnenraum dreidimensional vermisst und in Form eines Datensatzes abbildet,
 
 8. stomatognathe Patientensituation das Kausystem mit Zähnen, Zahnhalteapparat, Kieferkammgeweben und Kiefergelenken und deren funktioneller Zusammenhänge,
 
-9. Zahnersatz a)bedingt herausnehmbar ein Zahnersatz, der vom Patienten eingeschränkt selbst oder vom Zahnarzt zerstörungsfrei herausgenommen werden kann, insbesondere auf Implantaten fixierte Prothesen,b)festsitzender Zahnersatz ein nicht zerstörungsfrei herausnehmbarer Zahnersatz, insbesondere Zahnkronen, Teilkronen und Zahnbrücken,c)partieller Zahnersatz eine herausnehmbare Teilprothese in einem Lückengebiss zum Ersatz fehlender eigener Zähne,d)totaler Zahnersatz eine herausnehmbare Vollprothese im Ober- oder Unterkiefer, wenn keine eigenen Zähne mehr vorhanden sind, bedingt herausnehmbar ein Zahnersatz, der vom Patienten eingeschränkt selbst oder vom Zahnarzt zerstörungsfrei herausgenommen werden kann, insbesondere auf Implantaten fixierte Prothesen, festsitzender Zahnersatz ein nicht zerstörungsfrei herausnehmbarer Zahnersatz, insbesondere Zahnkronen, Teilkronen und Zahnbrücken, partieller Zahnersatz eine herausnehmbare Teilprothese in einem Lückengebiss zum Ersatz fehlender eigener Zähne, totaler Zahnersatz eine herausnehmbare Vollprothese im Ober- oder Unterkiefer, wenn keine eigenen Zähne mehr vorhanden sind,
+9. Zahnersatz
+
+a) bedingt herausnehmbar ein Zahnersatz, der vom Patienten eingeschränkt selbst oder vom Zahnarzt zerstörungsfrei herausgenommen werden kann, insbesondere auf Implantaten fixierte Prothesen,
+
+b) festsitzender Zahnersatz ein nicht zerstörungsfrei herausnehmbarer Zahnersatz, insbesondere Zahnkronen, Teilkronen und Zahnbrücken,
+
+c) partieller Zahnersatz eine herausnehmbare Teilprothese in einem Lückengebiss zum Ersatz fehlender eigener Zähne,
+
+d) totaler Zahnersatz eine herausnehmbare Vollprothese im Ober- oder Unterkiefer, wenn keine eigenen Zähne mehr vorhanden sind,
 
 10. zahntechnisch therapeutisches Gerät eine Vorrichtung im Mund oder auf den Zähnen, festsitzend oder herausnehmbar, zur Entlastung des Kiefergelenks oder zur Bisskorrektur, insbesondere Zahnschienen.
 
@@ -61,6 +73,8 @@ Im Sinne dieser Verordnung ist
 1. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten sowie
 
 2. integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten.
+
+Die Fertigkeiten, Kenntnisse und Fähigkeiten sind in Berufsbildpositionen gebündelt.
 
 (2) Die Berufsbildpositionen der berufsprofilgebenden Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
@@ -144,6 +158,8 @@ Teil 1 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 3. eine vollanatomisch und abnehmbar gestaltete Krone bei mittelwertiger Bewegungssimulation analog zu modellieren.
 
+Dabei hat der Prüfling seine Arbeiten zu planen, zu protokollieren und zu beurteilen.
+
 (2) Der Prüfling hat jeweils ein in Absatz 1 Satz 1 Nummer 1, 2 und 3 bezeichnetes Prüfungsstück anzufertigen und seine Arbeiten jeweils mit praxisüblichen Unterlagen zu dokumentieren.
 
 (3) Die Prüfungszeit beträgt insgesamt 8 Stunden.
@@ -202,6 +218,8 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 3. eine dreigliedrige Frontzahnbrücke und eine zahnfarbene, monolithisch und vollanatomisch gefertigte Molarenkrone für den Ober- oder Unterkiefer herzustellen.
 
+Dabei hat der Prüfling seine Arbeiten zu planen, zu protokollieren und zu beurteilen.
+
 (2) Im Fall des Absatzes 1 Satz 1 Nummer 1 sind mögliche Freiend- oder Schaltlücken mit Retentionen zur Aufnahme von Ersatzzähnen zu versehen. Die einzelnen Elemente sind miteinander durch Fügetechnik zu verbinden und fertig auszuarbeiten. Die Doppelkrone ist mit einer vestibulären Verblendung zu versehen.
 
 (3) Im Fall des Absatzes 1 Satz 1 Nummer 3 ist eine Frontzahnkrone mit einer Vollverblendung aus keramischer Masse herzustellen. Die verbleibenden Teile der Brücke sind für eine Vollverblendung vorzubereiten.
@@ -244,6 +262,15 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 ### § 17 — Gewichtung der Prüfungsbereiche und Anforderungen für das Bestehen der Gesellenprüfung
 
+(1) Die Bewertungen der einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Herstellen von temporären partiellen Prothesen, Schienen und analog modellierten Kronen | mit 20 Prozent, |
+| --- | --- | --- |
+| 2. | Zahntechnische Werkstücke | mit 10 Prozent, |
+| 3. | Zahntechnische Aufträge durchführen | mit 40 Prozent, |
+| 4. | Fertigungsplanung, -technik und -kontrolle | mit 20 Prozent sowie |
+| 5. | Wirtschafts- und Sozialkunde | mit 10 Prozent. |
+
 (2) Die Gesellenprüfung ist bestanden, wenn die Prüfungsleistungen – auch unter Berücksichtigung einer mündlichen Ergänzungsprüfung nach § 18 – wie folgt bewertet worden sind:
 
 1. das Gesamtergebnis der Teile 1 und 2 mit mindestens „ausreichend“,
@@ -256,17 +283,25 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 5. in keinem Prüfungsbereich von Teil 2 mit „ungenügend“.
 
+Über das Bestehen ist ein Beschluss nach § 35a Absatz 1 Nummer 3 der Handwerksordnung zu fassen.
+
 ### § 18 — Mündliche Ergänzungsprüfung
 
 (1) Der Prüfling kann in einem Prüfungsbereich eine mündliche Ergänzungsprüfung beantragen.
 
 (2) Dem Antrag ist stattzugeben,
 
-1. wenn er für einen der folgenden Prüfungsbereiche gestellt worden ist: a)Fertigungsplanung, -technik und -kontrolle oderb)Wirtschafts- und Sozialkunde, Fertigungsplanung, -technik und -kontrolle oder Wirtschafts- und Sozialkunde,
+1. wenn er für einen der folgenden Prüfungsbereiche gestellt worden ist:
+
+a) Fertigungsplanung, -technik und -kontrolle oder
+
+b) Wirtschafts- und Sozialkunde,
 
 2. wenn der Prüfungsbereich nach Nummer 1 Buchstabe a oder Buchstabe b schlechter als mit „ausreichend“ bewertet worden ist und
 
 3. wenn die mündliche Ergänzungsprüfung für das Bestehen der Gesellenprüfung den Ausschlag geben kann.
+
+Die mündliche Ergänzungsprüfung darf nur in einem der Prüfungsbereiche nach Satz 1 Nummer 1 Buchstabe a oder Buchstabe b durchgeführt werden.
 
 (3) Die mündliche Ergänzungsprüfung soll höchstens 15 Minuten dauern.
 
@@ -278,4 +313,50 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 Diese Verordnung tritt am 1. August 2022 in Kraft. Gleichzeitig tritt die Verordnung über die Berufsausbildung zum Zahntechniker/zur Zahntechnikerin vom 11. Dezember 1997 (BGBl. I S. 3182) außer Kraft.
 
-### Anlage — (zu § 4 Absatz 1)
+### Anlage — (zu § 4 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Zahntechniker und zur Zahntechnikerin
+
+(Fundstelle: BGBl. I 2022, 594 - 600)
+
+Abschnitt A: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Berufsbildpositionen | Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 42. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Erstellen von Arbeitsunterlagen einschließlich Umsetzen in Kieferbewegungssimulatoren in konventioneller und optisch-elektronischer Form sowie deren Archivierung (§ 5 Absatz 2 Nummer 1) | a) extraorale Abformungen erstellen b) Abformungen prüfen, für die Weiterverarbeitung werkstoffgerecht vorbereiten und Arbeitsunterlagen, insbesondere individuelle Löffel, herstellen c) Modellwerkstoffe nach Eigenschaften und Verwendungszweck auswählen und verarbeiten d) Arbeitsunterlagen zu Spezialmodellen, insbesondere zu Funktions- und Stumpfmodellen sowie dreidimensional getrimmten Planungsmodellen, herstellen und weiterverarbeiten e) Bissregistrierhilfen, insbesondere nach extra- und intraoralen Registrierverfahren, unter anatomischen, werkstoff- und verfahrenstechnischen Gesichtspunkten herstellen f) Kieferbewegungssimulatoren für die individuell lagerichtige Übertragung der Kiefermodelle auswählen g) Kieferbewegungssimulatoren nach mittleren Werten und nach Messdaten einstellen h) Modelle lagerichtig in Kieferbewegungssimulatoren übertragen i) Messdaten nach Maßgabe gesetzlicher Vorgaben archivieren | 11 |  |
+|  |  | j) intraorale Abformungen erstellen |  | 2 |
+| 2 | Sowohl Herstellen als auch Instandsetzen von partiellem Zahnersatz (§ 5 Absatz 2 Nummer 2) | a) individuelle Lageorientierung des partiellen Zahnersatzes funktionsorientiert festlegen b) Restgebiss in Bezug auf Basisgestaltung und Platzierung retentiver und abstützender Elemente analysieren c) Zähne auswählen und nach Funktion und Ästhetik aufstellen d) Einsatz und Funktion vorgesehener Halte- und Stützelemente, insbesondere Klammern, beurteilen e) Konstruktions- und Modellierungstechniken auswählen f) partielle Prothesen unter Berücksichtigung von Gewebebelastung, Statik, Werkstoff, Phonetik, Ästhetik und Paradontalhygiene konstruieren und modellieren g) Prothesenbasen konstruieren und herstellen h) partielle Prothesen mit eingearbeiteten Halteelementen herstellen i) Gerüste für partielle Prothesen mit integrierten Halte- und Stützelementen, insbesondere Klammern, herstellen und ausarbeiten | 25 |  |
+|  |  | j) partielle Prothesen mit zahnfleischfarbenen Werkstoffen fertigstellen, selektiv einschleifen, ausarbeiten und polieren k) partiellen Zahnersatz überprüfen, unter wirtschaftlichen Gesichtspunkten bewerten und instand setzen |  |  |
+|  |  | l) Einsatz und Funktion vorgesehener Halte- und Stützelemente, insbesondere Doppelkronen, Geschiebe sowie Implantataufbauten, beurteilen m) partielle Prothesen mit eingearbeiteten Doppelkronen, Geschieben und Implantataufbauten herstellen |  | 9 |
+| 3 | Sowohl Herstellen als auch Instandsetzen von totalem Zahnersatz (§ 5 Absatz 2 Nummer 3) | a) totalen Zahnersatz nach Analyse von Arbeitsunterlagen konstruieren, Bissregistratwerte unter Berücksichtigung anatomischer und prothetischer Parameter übertragen b) Zähne nach Funktion und Ästhetik auswählen und systembezogen aufstellen und fertigstellen c) Totalprothesen mit zahnfleischfarbenen Werkstoffen unter Beachtung einer funktionellen Randgestaltung herstellen, selektiv einschleifen und fertigstellen d) Totalprothesen reokkludieren und Funktionsstörungen durch selektives Einschleifen korrigieren, fertig ausarbeiten und polieren e) totalen Zahnersatz überprüfen, unter wirtschaftlichen Gesichtspunkten bewerten und instand setzen |  | 24 |
+| 4 | Sowohl Herstellen als auch Wiederherstellen von festsitzendem Zahnersatz (§ 5 Absatz 2 Nummer 4) | a) Arbeitsunterlagen bewerten und aufbereiten b) Präparationsarten erkennen sowie Präparationsgrenzen freilegen und kennzeichnen c) Einschubrichtung überprüfen d) festsitzenden Zahnersatz, insbesondere unter Berücksichtigung von Gewebebelastung, Statik, Werkstoff, Phonetik, Ästhetik und Parodontalhygiene, konstruieren und modellieren e) Kauflächen und weitere funktionelle Zahnflächen unter Berücksichtigung von Gegenzahnbeziehungen aufbauen und selektiv einschleifen f) vollanatomische Einzelkronen unter Berücksichtigung der Passungsparameter modellieren und herstellen | 9 |  |
+|  |  | g) monolithische Kronen, Teilkronen, Verblendkronen und Brücken, indirekte Füllungen, Wurzelkappen und Stiftaufbauten aus unterschiedlichen Werkstoffen unter Berücksichtigung der Passungsparameter funktionsgerecht konstruieren, modellieren und herstellen h) festsitzenden Zahnersatz überprüfen, unter wirtschaftlichen Gesichtspunkten bewerten und funktionsgerecht wiederherstellen |  | 22 |
+| 5 | Sowohl Herstellen als auch Instandsetzen von bedingt herausnehmbarem Zahnersatz (§ 5 Absatz 2 Nummer 5) | a) Einschubrichtung von Verbindungselementen planen und festlegen b) konfektionierte und individuell gefertigte Halte- und Verbindungselemente, insbesondere Implantate, klassifizieren und Implantataufbauten, Geschiebe, Anker und Stege nach Funktion, Material und Abmessung auswählen c) konfektionierte und individuell gefertigte Halte- und Verbindungselemente nach Einschubrichtung, Bisssituation, Statik und harmonischer Beziehung zum Restgebiss einarbeiten d) Primärteile für individuelle Stege, Doppelkronen und Umlaufrasten nach Einschubrichtung, Bisssituation, Statik und harmonischer Beziehung zum Restgebiss herstellen e) Sekundärteile für individuelle Verbindungselemente konstruieren und modellieren sowie Passungen im verwendeten Material herstellen f) Verbindungselemente durch materialspezifische Fügeverfahren einarbeiten g) Funktion, Abzugskräfte, Handhabung, Stabilität und Gegenzahnbeziehungen der Verbindungselemente prüfen h) bedingt herausnehmbaren Zahnersatz überprüfen, unter wirtschaftlichen Gesichtspunkten bewerten und funktionsgerecht instand setzen |  | 25 |
+| 6 | Sowohl Herstellen als auch Instandsetzen von zahntechnischen therapeutischen Geräten (§ 5 Absatz 2 Nummer 6) | a) Arbeitsunterlagen bewerten und aufbereiten b) adjustierte und nichtadjustierte Aufbissbehelfe digital und anlog konstruieren c) adjustierte und nichtadjustierte Aufbissbehelfe herstellen und überprüfen | 3 |  |
+|  |  | d) therapeutische Geräte konstruieren und herstellen e) therapeutische Geräte überprüfen, unter wirtschaftlichen Gesichtspunkten bewerten und funktionsgerecht instand setzen |  | 2 |
+| 7 | Sowohl Herstellen als auch Instandsetzen von kieferorthopädischen Geräten (§ 5 Absatz 2 Nummer 7) | a) kieferorthopädische Arbeitsunterlagen, insbesondere unter Berücksichtigung von Dentitionen und Anomalien, nach gewählten Systemen vermessen und kieferorthopädische Geräte herstellen b) Halte- und Federelemente sowie Labialbögen formen und einarbeiten c) Schrauben fixieren und einarbeiten d) kieferorthopädische Geräte überprüfen, unter wirtschaftlichen Gesichtspunkten bewerten und instand setzen |  | 5 |
+| 8 | Handhaben sowohl von Epithesen als auch von Obturatoren (§ 5 Absatz 2 Nummer 8) | a) Epithesen und Obturatoren klassifizieren und nach Indikation handhaben und zuordnen b) Zahnfleischepithesen und -masken, Gaumenverschlussplatten, Wurzelstiftkappen und Wundverschlussplatten herstellen |  | 2 |
+|  |  | c) Zahnfleischepithesen und -masken, Gaumenverschlussplatten, Wurzelstiftkappen und Wundverschlussplatten überprüfen und unter wirtschaftlichen Gesichtspunkten instand setzen |  |  |
+| 9 | Beurteilen und Umsetzen von funktionalen und ästhetischen Kunden- und Patientenanforderungen (§ 5 Absatz 2 Nummer 9) | a) berufsspezifische Fachtermini anwenden b) berufsbezogene Vorschriften und Normen einhalten c) Aufträge erfassen und auf Vollständigkeit prüfen | 4 |  |
+| d) Arbeitsablauf und Materialeinsatz unter Berücksichtigung konstruktiver, organisatorischer, arbeitsteiliger und wirtschaftlicher Gesichtspunkte planen, koordinieren und festlegen e) Planungsmodelle und -skizzen sowie optische Zahn-, Gesichts- und Kopfdarstellungen anfertigen f) ästhetische Kunden- und Patientenanforderungen erkennen und umsetzen |  | 2 |  |  |
+| 10 | Erfassen der extra- und intraoralen stomatognathen Patientensituation durch optische und taktile Verfahren (§ 5 Absatz 2 Nummer 10) | a) digitale Aufträge erfassen, unter kundenspezifischen Vorgaben und unter Berücksichtigung diagnostischer Gesichtspunkte analysieren b) Prozessabläufe zur Erfüllung der Hygiene und Desinfektion im gewerblichen Dentallabor umsetzen c) Hygieneanforderungen im Dentallabor beim Umgang mit Kundinnen und Kunden sowie Patientinnen und Patienten anwenden | 4 |  |
+|  |  | d) Daten der Gingiva- und Zahnstruktur intra- und extraoral erfassen e) Farbspektrum und Anatomie der Zähne ermitteln f) Datensätze durch Verknüpfung mit anderen Datensätzen, insbesondere Gesichtsscan, analysieren, korrigieren, weiterverarbeiten und nach gesetzlichen Vorgaben archivieren g) Konstruktionsdaten für die digitale Fertigung aufbereiten |  | 4 |
+| 11 | Durchführen vorbereitender Maßnahmen zur navigierten zahnmedizinischen Implantation (§ 5 Absatz 2 Nummer 11) | a) Datensätze von 3D-Gesichtsscan, Intraoralscan und digitalen Röntgenaufnahmen zusammenführen b) individuelle Anatomie der Patientinnen und Patienten sowie der Kieferknochen dreidimensional darstellen und vermessen c) Implantate nach Vorgaben des Behandlers auswählen, Lagebestimmung durchführen und positionieren d) Datensätze generieren und archivieren e) Röntgen- und Bohrschablonen für die Behandlung der Patientinnen und Patienten herstellen |  | 3 |
+| 12 | Auswählen der Herstellungsverfahren sowie Handhaben von Arbeitsmitteln (§ 5 Absatz 2 Nummer 12) | a) Betriebs- und Gebrauchsanweisungen, Verarbeitungsanleitungen sowie Tabellenwerke und Diagramme lesen und anwenden b) Arbeitsplatz unter Berücksichtigung technischer und organisatorischer Notwendigkeiten einrichten c) Herstellungsverfahren und Arbeitsmittel nach Werkstoff, Bearbeitungskriterien und angestrebter Oberflächengüte des Werkstücks auswählen |  |  |
+|  |  | d) Arbeitsmittel und technische Einrichtungen reinigen, pflegen und warten e) Arbeitsmittel und technische Einrichtungen für formgebende und -verändernde Verfahren einstellen, programmieren und bedienen f) Störungen an Arbeitsmitteln und technischen Einrichtungen feststellen und Maßnahmen zur Störungsbeseitigung ergreifen g) Werk- und Hilfsstoffe unter Berücksichtigung ihrer fertigungstechnischen, gerätetechnischen, wirtschaftlichen und physiologisch unbedenklichen Verwendbarkeit auswählen und einsetzen | 11 |  |
+|  |  | h) Oberflächen durch mechanische, thermische und elektrochemische Verfahren beschichten und die Stoffeigenschaften von Gefügen ändern |  | 2 |
+| 13 | Kommunizieren, insbesondere Betreuen sowohl von Kundinnen und Kunden als auch Patientinnen und Patienten (§ 5 Absatz 2 Nummer 13) | a) adressatengerecht kommunizieren b) in interdisziplinären Teams unter Berücksichtigung des Patientenwohls zusammenarbeiten c) sowohl Kundinnen und Kunden als auch Patientinnen und Patienten situationsgerecht empfangen und betreuen | 4 |  |
+|  |  | d) sowohl Kundinnen und Kunden als auch Patientinnen und Patienten über technische Konstruktions- und ästhetische Gestaltungsmöglichkeiten sowie Materialien der Werkstücke, auch netzwerkbasiert, beraten und Alternativen aufzeigen e) sowohl Kundinnen und Kunden als auch Patientinnen und Patienten zu Gebrauch und Pflege der zahntechnischen Produkte informieren |  | 2 |
+| 14 | Durchführen qualitätssichernder Maßnahmen (§ 5 Absatz 2 Nummer 14) | a) Bedeutung des Qualitätsmanagements und des jeweiligen Qualitätsmanagementsystems darlegen b) Qualitätskriterien einhalten und die Einhaltung nach jedem Fertigungsschritt überprüfen c) Produktqualität prüfen und beurteilen d) Fehler und Fehlerursachen beseitigen e) Dokumentationen nach Vorgaben führen f) betrieblichen Qualitätsmanagementbeauftragten über normative Abweichungen des Werkstücks informieren | 7 |  |
+
+Abschnitt B: integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Berufsbildpositionen | Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Zuordnung |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 1 | Organisation des Ausbildungsbetriebes, Berufsbildung sowie Arbeits- und Tarifrecht (§ 5 Absatz 3 Nummer 1) | a) den Aufbau und die grundlegenden Arbeits- und Geschäftsprozesse des Ausbildungsbetriebes erläutern b) Rechte und Pflichten aus dem Ausbildungsvertrag sowie Dauer und Beendigung des Ausbildungsverhältnisses erläutern und Aufgaben der im System der dualen Berufsausbildung Beteiligten beschreiben |  |
+|  |  | c) die Bedeutung, die Funktion und die Inhalte der Ausbildungsordnung und des betrieblichen Ausbildungsplans erläutern sowie zu deren Umsetzung beitragen d) die für den Ausbildungsbetrieb geltenden arbeits-, sozial-, tarif- und mitbestimmungsrechtlichen Vorschriften erläutern e) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des Ausbildungsbetriebes erläutern f) Beziehungen des Ausbildungsbetriebes und seiner Beschäftigten zu Wirtschaftsorganisationen und Gewerkschaften erläutern g) Positionen der eigenen Entgeltabrechnung erläutern h) wesentliche Inhalte von Arbeitsverträgen erläutern i) Möglichkeiten des beruflichen Aufstiegs und der beruflichen Weiterentwicklung erläutern |  |
+| 2 | Sicherheit und Gesundheit bei der Arbeit (§ 5 Absatz 3 Nummer 2) | a) Rechte und Pflichten aus den berufsbezogenen Arbeitsschutz- und Unfallverhütungsvorschriften kennen und diese Vorschriften anwenden b) Gefährdungen von Sicherheit und Gesundheit am Arbeitsplatz und auf dem Arbeitsweg prüfen und beurteilen c) sicheres und gesundheitsgerechtes Arbeiten erläutern d) technische und organisatorische Maßnahmen zur Vermeidung von Gefährdungen sowie von psychischen und physischen Belastungen für sich und andere, auch präventiv, ergreifen e) ergonomische Arbeitsweisen beachten und anwenden f) Verhaltensweisen bei Unfällen beschreiben und erste Maßnahmen bei Unfällen einleiten g) betriebsbezogene Vorschriften des vorbeugenden Brandschutzes anwenden, Verhaltensweisen bei Bränden beschreiben und erste Maßnahmen zur Brandbekämpfung ergreifen | während der gesamten Ausbildung |
+| 3 | Umweltschutz und Nachhaltigkeit (§ 5 Absatz 3 Nummer 3) | a) Möglichkeiten zur Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft im eigenen Aufgabenbereich erkennen und zu deren Weiterentwicklung beitragen b) bei Arbeitsprozessen und im Hinblick auf Produkte, Waren oder Dienstleistungen Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Gesichtspunkten der Nachhaltigkeit nutzen c) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes einhalten d) Abfälle vermeiden sowie Stoffe und Materialien einer umweltschonenden Wiederverwertung oder Entsorgung zuführen e) Vorschläge für nachhaltiges Handeln für den eigenen Arbeitsbereich entwickeln |  |
+|  |  | f) unter Einhaltung betrieblicher Regelungen im Sinne einer ökonomischen, ökologischen und sozial nachhaltigen Entwicklung zusammenarbeiten und adressatengerecht kommunizieren |  |
+| 4 | Digitalisierte Arbeitswelt (§ 5 Absatz 3 Nummer 4) | a) mit eigenen und betriebsbezogenen Daten sowie mit Daten Dritter umgehen und dabei die Vorschriften zum Datenschutz und zur Datensicherheit einhalten b) Risiken bei der Nutzung von digitalen Medien und informationstechnischen Systemen einschätzen und bei deren Nutzung betriebliche Regelungen einhalten c) ressourcenschonend, adressatengerecht und effizient kommunizieren sowie Kommunikationsergebnisse dokumentieren d) Störungen in Kommunikationsprozessen erkennen und zu ihrer Lösung beitragen e) Informationen in digitalen Netzen recherchieren und aus digitalen Netzen beschaffen sowie Informationen, auch fremde, prüfen, bewerten und auswählen f) Lern- und Arbeitstechniken sowie Methoden des selbstgesteuerten Lernens anwenden, digitale Lernmedien nutzen und Erfordernisse des lebensbegleitenden Lernens erkennen und ableiten g) Aufgaben zusammen mit Beteiligten, einschließlich der Beteiligten anderer Arbeits- und Geschäftsbereiche, auch unter Nutzung digitaler Medien, planen, bearbeiten und gestalten h) Wertschätzung anderer unter Berücksichtigung gesellschaftlicher Vielfalt praktizieren |  |

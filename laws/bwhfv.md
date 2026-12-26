@@ -90,6 +90,8 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 
 2. medizinische Vorsorgeleistungen in gleichartigen Einrichtungen, mit denen ein Versorgungsvertrag nach § 111a des Fünften Buches Sozialgesetzbuch besteht.
 
+Kosten für die Mitaufnahme von Kindern, die das zwölfte Lebensjahr noch nicht vollendet haben und selbst nicht behandlungsbedürftig sind, werden übernommen. In Ausnahmefällen können auch die Kosten für die Mitaufnahme älterer Kinder übernommen werden. Kosten für die Aufnahme und Behandlung behandlungsbedürftiger Kinder werden nicht übernommen.
+
 (5) Soldatinnen und Soldaten, die sich auf Grund dienstlicher Anordnung im Ausland aufhalten, werden in medizinisch besonders begründeten Einzelfällen medizinische Vorsorgeleistungen auch im Ausland gewährt. Dies gilt nicht, wenn eine erfolgversprechende Maßnahme im Inland geringere Kosten verursachen würde. Die medizinische Vorsorgeleistung im Ausland ist durchzuführen in einem dem ausländischen Dienstort nahegelegenen, vom Bundesministerium der Verteidigung als geeignet anerkannten Kurort oder Heilbad.
 
 (6) Werden für stationäre Aufenthalte von Soldatinnen oder Soldaten in Vorsorgeeinrichtungen, für die weder das Krankenhausentgeltgesetz noch die Bundespflegesatzverordnung gilt, Kosten für die aus medizinischen Gründen notwendige Aufnahme einer Begleitperson in Rechnung gestellt, so werden diese Kosten übernommen. Die Entscheidung über die medizinische Notwendigkeit der Aufnahme einer Begleitperson trifft die behandelnde Ärztin oder der behandelnde Arzt der Rehabilitations- oder Kurklinik im Einvernehmen mit der zuständigen Truppenärztin oder dem zuständigen Truppenarzt; bei der Entscheidung ist ein strenger Maßstab anzulegen.
@@ -129,6 +131,8 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 4. die Wartezeit für einen Termin in einer Sanitätseinrichtung der Bundeswehr unangemessen lang wäre oder
 
 5. für eine behandlungsbedürftige Soldatin oder einen behandlungsbedürftigen Soldaten während ihres oder seines Urlaubs oder während einer Freistellung vom Dienst am inländischen Aufenthaltsort oder in der näheren Umgebung keine Versorgung in Sanitätseinrichtungen der Bundeswehr möglich ist.
+
+In den Fällen des Satzes 1 Nummer 1 bis 4 ist eine zivile Fachärztin oder ein ziviler Facharzt im Standortbereich auszuwählen, sofern nicht besondere medizinische Gründe vorliegen, die eine Inanspruchnahme einer zivilen Fachärztin oder eines zivilen Facharztes außerhalb des Standortbereiches rechtfertigen.
 
 (4) Zivile Fachärztinnen und Fachärzte sollen zunächst nur zur Konsiliaruntersuchung herangezogen werden. Die gesamte ambulante Behandlung darf ihnen nur dann durch die in den §§ 7 und 9 Absatz 2 Nummer 1 Genannten übertragen werden, wenn besondere medizinische Gründe dies erfordern und die weitere Behandlung in Sanitätseinrichtungen der Bundeswehr nicht möglich ist oder nicht ausreicht.
 
@@ -185,6 +189,8 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 2. sind bei Krankenhäusern, für die die Bundespflegesatzverordnung gilt, die Kosten für die Mitaufnahme der Begleitperson durch den Pflegesatz abgegolten,
 
 3. werden für vollstationäre Aufenthalte von Soldatinnen oder Soldaten in Krankenhäusern, für die weder das Krankenhausentgeltgesetz noch die Bundespflegesatzverordnung gelten, die Kosten für die Mitaufnahme der Begleitperson übernommen.
+
+Die Entscheidung über die medizinische Notwendigkeit der Mitaufnahme einer Begleitperson trifft die behandelnde Ärztin oder der behandelnde Arzt des Krankenhauses im Einvernehmen mit der zuständigen Truppenärztin oder dem zuständigen Truppenarzt; bei der Entscheidung ist ein strenger Maßstab anzulegen.
 
 ### § 11 — Palliativversorgung
 
@@ -252,6 +258,20 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 
 5. anderen Hilfsmitteln.
 
+Der Anspruch besteht nur, soweit die Versorgung medizinisch notwendig ist, um
+
+1. den Erfolg der Krankenbehandlung zu sichern,
+
+2. einer drohenden Behinderung vorzubeugen,
+
+3. eine Behinderung auszugleichen,
+
+4. eine Schwächung der Gesundheit zu beseitigen, die in absehbarer Zeit voraussichtlich zu einer Krankheit führen würde,
+
+5. Krankheiten zu verhüten oder deren Verschlimmerung zu vermeiden oder
+
+6. Pflegebedürftigkeit zu vermeiden.
+
 (2) Hilfsmittel, die in Anlage 11 zur Bundesbeihilfeverordnung oder im Hilfsmittelverzeichnis des GKV-Spitzenverbandes in seiner jeweils jüngsten auf der Internetseite des GKV-Spitzenverbandes (www.gkv-spitzenverband.de) veröffentlichten Fassung aufgeführt sind, können durch Truppenärztinnen und Truppenärzte sowie durch Fachärztinnen und Fachärzte der Bundeswehr verordnet werden.
 
 (3) Für Hilfsmittel, die nicht in den in Absatz 2 genannten Regelungswerken aufgeführt sind, gilt Absatz 2 mit der Maßgabe entsprechend, dass sie ausnahmsweise mit vorheriger Zustimmung des Bundesministeriums der Verteidigung nur dann verordnet werden dürfen, wenn es sich nicht um Gegenstände handelt, die
@@ -292,6 +312,8 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 
 2. die vorhandene Dienstbrille zuvor ohne eigenes grobes Verschulden unbrauchbar geworden oder verloren gegangen ist.
 
+§ 86 des Soldatenversorgungsgesetzes bleibt unberührt.
+
 ### § 18 — Eigentum an Hilfsmitteln
 
 (1) Ein Hilfsmittel geht, soweit nichts anderes bestimmt ist, nicht in das Eigentum der Soldatin oder des Soldaten über.
@@ -309,6 +331,8 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 2. die Krankenhausbehandlung durch häusliche Krankenpflege vermieden oder verkürzt werden kann oder
 
 3. häusliche Behandlungspflege zur Sicherung des Ziels der ärztlichen Behandlung erforderlich ist.
+
+Die Kosten der häuslichen Krankenpflege werden bis zur Höhe des tariflichen oder ortsüblichen Entgelts einer Pflegekraft der öffentlichen oder freigemeinnützigen Träger, die für die häusliche Krankenpflege in Betracht kommen, übernommen. Bis zu dieser Höhe werden auch die Kosten für eine Ersatzpflegekraft, die die Truppenärztin oder der Truppenarzt für geeignet erklärt, übernommen.
 
 (2) Die häusliche Krankenpflege nach Absatz 1 umfasst
 
@@ -334,6 +358,8 @@ Zu den Maßnahmen zur Verhütung und Früherkennung von Krankheiten gehören
 
 (7) In den Fällen des § 2 Absatz 1 und 2 ist § 10 der Heilverfahrensverordnung anzuwenden.
 
+> (+++ § 19 Abs. 1 Satz 2 u. 3: zur Anwendung vgl. § 27 Abs. 1 +++) (+++ § 19 Abs. 4 Satz 1: zur Anwendung vgl. § 27 Abs. 1 +++) (+++ § 19 Abs. 5: zur Anwendung vgl. § 20 Abs. 4 +++)
+
 ### § 19a — Kurzzeitpflege bei fehlender Pflegebedürftigkeit
 
 Reichen Leistungen der häuslichen Krankenpflege nach § 19 Absatz 3 bei schwerer Krankheit oder wegen akuter Verschlimmerung einer Krankheit, insbesondere nach einem Krankenhausaufenthalt, nach einer ambulanten Operation oder nach einer ambulanten Krankenhausbehandlung, nicht aus, werden die Aufwendungen für eine erforderliche Kurzzeitpflege entsprechend § 42 des Elften Buches Sozialgesetzbuch für eine Übergangszeit übernommen, wenn keine Pflegebedürftigkeit mit Pflegegrad 2, 3, 4 oder 5 im Sinne des Elften Buches festgestellt ist. Die Leistung kann in zugelassenen Einrichtungen nach dem Elften Buch Sozialgesetzbuch oder in anderen geeigneten Einrichtungen erbracht werden.
@@ -348,6 +374,8 @@ Reichen Leistungen der häuslichen Krankenpflege nach § 19 Absatz 3 bei schwere
 
 3. keine andere im Haushalt lebende Person den Haushalt weiterführen kann.
 
+In Ausnahmefällen kann aus Fürsorgegründen mit Zustimmung der obersten Dienstbehörde von diesen Voraussetzungen abgewichen werden.
+
 (2) Die Kosten für eine erforderliche Familien- und Haushaltshilfe werden bei Inanspruchnahme eines gewerblichen Dienstleisters bis zu der Höhe übernommen, in der sie von den gesetzlichen Krankenkassen erstattet werden.
 
 (3) Die Kosten für eine selbstbeschaffte, nicht berufsmäßige Familien- und Haushaltshilfe werden in der in § 28 Absatz 1 der Bundesbeihilfeverordnung genannten Höhe übernommen.
@@ -359,6 +387,8 @@ Reichen Leistungen der häuslichen Krankenpflege nach § 19 Absatz 3 bei schwere
 1. bei schwerer Krankheit einer Soldatin oder eines Soldaten oder
 
 2. bei akuter Verschlimmerung einer Krankheit einer Soldatin oder eines Soldaten,
+
+insbesondere unmittelbar nach einem Krankenhausaufenthalt, unmittelbar nach einer ambulanten Operation oder unmittelbar nach einer ambulanten Krankenhausbehandlung. Satz 1 gilt auch für Alleinstehende. Absatz 1 Satz 2 gilt entsprechend.
 
 (6) Werden statt der Inanspruchnahme einer Familien- und Haushaltshilfe Kinder, die das zwölfte Lebensjahr noch nicht vollendet haben, oder im Haushalt lebende pflegebedürftige Personen in einem Heim oder in einem fremden Haushalt untergebracht, werden die Kosten hierfür bis zur Höhe der sonst notwendigen Kosten einer Familien- und Haushaltshilfe übernommen.
 
@@ -411,6 +441,8 @@ Soziotherapie kann verordnet werden, wenn die Soldatin oder der Soldat wegen ein
 3. Tage- und Übernachtungsgelder für die Zeit der Hin- und Rückreise; der Zeitraum des auswärtigen Aufenthalts wird bei der Berechnung des Tage- und Übernachtungsgeldes nur einbezogen, wenn die Übernahme der Kosten für Unterbringung und Verpflegung in dieser Zeit nicht im Rahmen dieser Verordnung sichergestellt ist und amtliche Unterkunft und Gemeinschaftsverpflegung nicht in Anspruch genommen werden können, und
 
 4. die Erstattung von Nebenkosten; die Nebenkosten sind nachzuweisen.
+
+Bei Fahrten anlässlich eines stationären Aufenthaltes gilt der Höchstbetrag der Wegstreckenentschädigung nach Satz 2 Nummer 2 jeweils für die Hin- und Rückreise. Wird die Benutzung eines Kraftfahrzeugs truppenärztlich angeordnet, beträgt die Wegstreckenentschädigung 30 Cent je Kilometer der zurückgelegten Strecke. Fahrtkostenerstattung und Wegstreckenentschädigung nach Satz 2 Nummer 1 und 2 werden nicht gewährt, wenn ein bereitstehendes Dienstkraftfahrzeug oder eine sonstige unentgeltliche Beförderungsmöglichkeit genutzt werden kann.
 
 (3) Für Strecken von weniger als 10 Kilometern pro einfache Fahrt werden keine Kosten erstattet. Das gilt nicht für
 
@@ -487,6 +519,8 @@ Soziotherapie kann verordnet werden, wenn die Soldatin oder der Soldat wegen ein
 1. Leistungen aus einer Pflichtversicherung in der sozialen oder privaten Pflegeversicherung nach dem Elften Buch Sozialgesetzbuch,
 
 2. Leistungen aus einer sonstigen zusätzlichen privaten Pflegeversicherung, wenn sie zusammen mit den Leistungen aus der Pflichtversicherung die entstandenen Pflegekosten übersteigen.
+
+Leistungen aus einer privaten Pflegegeld- oder Pflegetagegeldversicherung werden nicht angerechnet.
 
 ### § 29 — Künstliche Befruchtung
 

@@ -1,6 +1,4 @@
-# Gesetz über den Verkauf von bundeseigenem Gelände in München zur
-Errichtung frei finanzierter Wohnungen, die während der Olympischen Spiele 1972
-als Olympisches Dorf der Männer benutzt werden sollen
+# Gesetz über den Verkauf von bundeseigenem Gelände in München zur Errichtung frei finanzierter Wohnungen, die während der Olympischen Spiele 1972 als Olympisches Dorf der Männer benutzt werden sollen
 
 **Abkürzung:** BGruVerkOlympG
 **Ausfertigungsdatum:** 1969-08-29
@@ -8,6 +6,8 @@ als Olympisches Dorf der Männer benutzt werden sollen
 ---
 
 ### § 1
+
+(1) Die Bundesregierung wird ermächtigt, eine Teilfläche des bundeseigenen Grundstücks Flur-Nr. 404/23 der Gemarkung München-Milbertshofen in der Größe von 116.169 qm abweichend von § 47 RHO zum Kaufpreis von 13.319.300 DM zu verkaufen.
 
 (2) Der Kaufpreis ist entsprechend dem im Absatz 1 festgelegten Wertverhältnis auszugleichen, wenn sich bei der Vermessung Veränderungen in der Größe des Grundstücks ergeben.
 

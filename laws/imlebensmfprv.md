@@ -3,6 +3,7 @@
 **Abkürzung:** IMLebensmFPrV
 **Ausfertigungsdatum:** 2017-01-31
 **Stand:** Geändert durch Art. 79 V v. 9.12.2019 I 2153
+**Hinweis:** Ersetzt V 806-21-7-31 v. 21.8.1985 I 1695 (LMIndMeistPrV)
 
 ---
 
@@ -22,11 +23,59 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (3) Durch die Erweiterung der beruflichen Handlungsfähigkeit soll der Geprüfte Industriemeister – Fachrichtung Lebensmittel oder die Geprüfte Industriemeisterin – Fachrichtung Lebensmittel in der Lage sein, in Betrieben unterschiedlicher Größe sowie in verschiedenen Bereichen und Tätigkeitsfeldern eines Betriebes Sach-, Organisations- und Führungsaufgaben wahrzunehmen und sich auf Änderungen von Methoden und Systemen in der Produktion, auf neue Strukturen der Arbeitsorganisation und auf neue Methoden der Organisationsentwicklung, der Personalführung und -entwicklung einzustellen sowie den technisch-organisatorischen Wandel im Betrieb mitzugestalten. Zur erweiterten beruflichen Handlungsfähigkeit gehören im Einzelnen folgende Aufgaben:
 
-1. Sachaufgaben: a)die lebensmittelspezifischen Produktionsprozesse überwachen und optimieren,b)die In- und Außerbetriebnahme von Produktionsanlagen organisieren und überwachen,c)den Einsatz von Betriebs- und Produktionsmitteln koordinieren und deren Erhaltung und Betriebsbereitschaft sowie deren Werterhalt sicherstellen,d)den Werterhalt von Rohwaren, Zusatz- und Hilfsstoffen sowie von Halbfabrikaten, Lebensmitteln und Verpackungsmaterialien bei Transport und Lagerung sicherstellen,e)Maßnahmen zur Vermeidung und Behebung von Betriebsstörungen einleiten und die Energieversorgung für die Produktionsabläufe sichern,f)bei der Einrichtung von Arbeitsstätten und der Gestaltung von Arbeitsplätzen unter Beachtung ergonomischer Gesichtspunkte und entsprechender Vorschriften mitwirken,g)technologische Weiterentwicklungen im Unternehmen umsetzen undh)bei der Entwicklung von Vorschlägen für neue technische Konzepte und Spezifikationen mitarbeiten und den kontinuierlichen Verbesserungsprozess mitgestalten; die lebensmittelspezifischen Produktionsprozesse überwachen und optimieren, die In- und Außerbetriebnahme von Produktionsanlagen organisieren und überwachen, den Einsatz von Betriebs- und Produktionsmitteln koordinieren und deren Erhaltung und Betriebsbereitschaft sowie deren Werterhalt sicherstellen, den Werterhalt von Rohwaren, Zusatz- und Hilfsstoffen sowie von Halbfabrikaten, Lebensmitteln und Verpackungsmaterialien bei Transport und Lagerung sicherstellen, Maßnahmen zur Vermeidung und Behebung von Betriebsstörungen einleiten und die Energieversorgung für die Produktionsabläufe sichern, bei der Einrichtung von Arbeitsstätten und der Gestaltung von Arbeitsplätzen unter Beachtung ergonomischer Gesichtspunkte und entsprechender Vorschriften mitwirken, technologische Weiterentwicklungen im Unternehmen umsetzen und bei der Entwicklung von Vorschlägen für neue technische Konzepte und Spezifikationen mitarbeiten und den kontinuierlichen Verbesserungsprozess mitgestalten;
+1. Sachaufgaben:
 
-2. Organisationsaufgaben: a)die Arbeitsabläufe zur Herstellung von Lebensmitteln planen und überwachen sowie sich an der Planung und Umsetzung neuer Produktionsprozesse beteiligen,b)die Kontrollen der ein- und ausgehenden Produkte sowie die Dokumentationen der Produktionsprozesse sicherstellen,c)Kostenpläne aufstellen sowie die Kostenentwicklung überwachen und auf einen wirtschaftlichen Ablauf achten,d)bei der Auswahl und Beschaffung von Geräten, Maschinen und Produktionsanlagen mitwirken,e)Qualitäts- und Quantitätsvorgaben planen und deren fristgemäße Einhaltung gewährleisten,f)die Rückverfolgbarkeit von Produkten und Prozessen sicherstellen,g)die Instandhaltung in Abstimmung mit den zuständigen Mitarbeitern und Mitarbeiterinnen sowie mit den beteiligten betrieblichen Bereichen koordinieren und überwachen,h)die Einhaltung der Arbeitssicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften sicherstellen; die Arbeitsabläufe zur Herstellung von Lebensmitteln planen und überwachen sowie sich an der Planung und Umsetzung neuer Produktionsprozesse beteiligen, die Kontrollen der ein- und ausgehenden Produkte sowie die Dokumentationen der Produktionsprozesse sicherstellen, Kostenpläne aufstellen sowie die Kostenentwicklung überwachen und auf einen wirtschaftlichen Ablauf achten, bei der Auswahl und Beschaffung von Geräten, Maschinen und Produktionsanlagen mitwirken, Qualitäts- und Quantitätsvorgaben planen und deren fristgemäße Einhaltung gewährleisten, die Rückverfolgbarkeit von Produkten und Prozessen sicherstellen, die Instandhaltung in Abstimmung mit den zuständigen Mitarbeitern und Mitarbeiterinnen sowie mit den beteiligten betrieblichen Bereichen koordinieren und überwachen, die Einhaltung der Arbeitssicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften sicherstellen;
+a) die lebensmittelspezifischen Produktionsprozesse überwachen und optimieren,
 
-3. Führungsaufgaben: a)die Mitarbeiter und Mitarbeiterinnen im Sinne der Unternehmensziele führen und ihnen Aufgaben unter Berücksichtigung betrieblicher Vorgaben, nach betriebswirtschaftlichen und arbeitsrechtlichen Gesichtspunkten und unter Berücksichtigung ihrer individuellen Eignung, ihrer Kompetenzen und ihrer Interessen zuordnen, sie zu selbstständigem, verantwortlichem Handeln anleiten, ihre Motivation fördern und sie an Entscheidungsprozessen beteiligen,b)bei der Planung des Personalbedarfs und bei Stellenbesetzungen mitwirken,c)Arbeitsgruppen betreuen und moderieren,d)die ziel- und lösungsorientierte Kooperation und Kommunikation zwischen und mit den Mitarbeitern und Mitarbeiterinnen, mit den Führungskräften sowie mit dem Betriebsrat fördern,e)Mitarbeiter und Mitarbeiterinnen sowie Gruppen von Mitarbeitern und Mitarbeiterinnen beurteilen, Personalentwicklungsmaßnahmen fördern sowie Unterweisungen durchführen und veranlassen,f)die Innovationsbereitschaft der Mitarbeiter und Mitarbeiterinnen fördern; neue Mitarbeiter und Mitarbeiterinnen in ihre Arbeitsbereiche einführen,g)die Ausbildung der zugeteilten Auszubildenden vorbereiten und organisieren und die Durchführung der Ausbildung sicherstellen sowieh)Qualitätsziele umsetzen sowie das qualitätsbewusste Handeln und die Kundenorientierung der Mitarbeiter und Mitarbeiterinnen fördern. die Mitarbeiter und Mitarbeiterinnen im Sinne der Unternehmensziele führen und ihnen Aufgaben unter Berücksichtigung betrieblicher Vorgaben, nach betriebswirtschaftlichen und arbeitsrechtlichen Gesichtspunkten und unter Berücksichtigung ihrer individuellen Eignung, ihrer Kompetenzen und ihrer Interessen zuordnen, sie zu selbstständigem, verantwortlichem Handeln anleiten, ihre Motivation fördern und sie an Entscheidungsprozessen beteiligen, bei der Planung des Personalbedarfs und bei Stellenbesetzungen mitwirken, Arbeitsgruppen betreuen und moderieren, die ziel- und lösungsorientierte Kooperation und Kommunikation zwischen und mit den Mitarbeitern und Mitarbeiterinnen, mit den Führungskräften sowie mit dem Betriebsrat fördern, Mitarbeiter und Mitarbeiterinnen sowie Gruppen von Mitarbeitern und Mitarbeiterinnen beurteilen, Personalentwicklungsmaßnahmen fördern sowie Unterweisungen durchführen und veranlassen, die Innovationsbereitschaft der Mitarbeiter und Mitarbeiterinnen fördern; neue Mitarbeiter und Mitarbeiterinnen in ihre Arbeitsbereiche einführen, die Ausbildung der zugeteilten Auszubildenden vorbereiten und organisieren und die Durchführung der Ausbildung sicherstellen sowie Qualitätsziele umsetzen sowie das qualitätsbewusste Handeln und die Kundenorientierung der Mitarbeiter und Mitarbeiterinnen fördern.
+b) die In- und Außerbetriebnahme von Produktionsanlagen organisieren und überwachen,
+
+c) den Einsatz von Betriebs- und Produktionsmitteln koordinieren und deren Erhaltung und Betriebsbereitschaft sowie deren Werterhalt sicherstellen,
+
+d) den Werterhalt von Rohwaren, Zusatz- und Hilfsstoffen sowie von Halbfabrikaten, Lebensmitteln und Verpackungsmaterialien bei Transport und Lagerung sicherstellen,
+
+e) Maßnahmen zur Vermeidung und Behebung von Betriebsstörungen einleiten und die Energieversorgung für die Produktionsabläufe sichern,
+
+f) bei der Einrichtung von Arbeitsstätten und der Gestaltung von Arbeitsplätzen unter Beachtung ergonomischer Gesichtspunkte und entsprechender Vorschriften mitwirken,
+
+g) technologische Weiterentwicklungen im Unternehmen umsetzen und
+
+h) bei der Entwicklung von Vorschlägen für neue technische Konzepte und Spezifikationen mitarbeiten und den kontinuierlichen Verbesserungsprozess mitgestalten;
+
+2. Organisationsaufgaben:
+
+a) die Arbeitsabläufe zur Herstellung von Lebensmitteln planen und überwachen sowie sich an der Planung und Umsetzung neuer Produktionsprozesse beteiligen,
+
+b) die Kontrollen der ein- und ausgehenden Produkte sowie die Dokumentationen der Produktionsprozesse sicherstellen,
+
+c) Kostenpläne aufstellen sowie die Kostenentwicklung überwachen und auf einen wirtschaftlichen Ablauf achten,
+
+d) bei der Auswahl und Beschaffung von Geräten, Maschinen und Produktionsanlagen mitwirken,
+
+e) Qualitäts- und Quantitätsvorgaben planen und deren fristgemäße Einhaltung gewährleisten,
+
+f) die Rückverfolgbarkeit von Produkten und Prozessen sicherstellen,
+
+g) die Instandhaltung in Abstimmung mit den zuständigen Mitarbeitern und Mitarbeiterinnen sowie mit den beteiligten betrieblichen Bereichen koordinieren und überwachen,
+
+h) die Einhaltung der Arbeitssicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften sicherstellen;
+
+3. Führungsaufgaben:
+
+a) die Mitarbeiter und Mitarbeiterinnen im Sinne der Unternehmensziele führen und ihnen Aufgaben unter Berücksichtigung betrieblicher Vorgaben, nach betriebswirtschaftlichen und arbeitsrechtlichen Gesichtspunkten und unter Berücksichtigung ihrer individuellen Eignung, ihrer Kompetenzen und ihrer Interessen zuordnen, sie zu selbstständigem, verantwortlichem Handeln anleiten, ihre Motivation fördern und sie an Entscheidungsprozessen beteiligen,
+
+b) bei der Planung des Personalbedarfs und bei Stellenbesetzungen mitwirken,
+
+c) Arbeitsgruppen betreuen und moderieren,
+
+d) die ziel- und lösungsorientierte Kooperation und Kommunikation zwischen und mit den Mitarbeitern und Mitarbeiterinnen, mit den Führungskräften sowie mit dem Betriebsrat fördern,
+
+e) Mitarbeiter und Mitarbeiterinnen sowie Gruppen von Mitarbeitern und Mitarbeiterinnen beurteilen, Personalentwicklungsmaßnahmen fördern sowie Unterweisungen durchführen und veranlassen,
+
+f) die Innovationsbereitschaft der Mitarbeiter und Mitarbeiterinnen fördern; neue Mitarbeiter und Mitarbeiterinnen in ihre Arbeitsbereiche einführen,
+
+g) die Ausbildung der zugeteilten Auszubildenden vorbereiten und organisieren und die Durchführung der Ausbildung sicherstellen sowie
+
+h) Qualitätsziele umsetzen sowie das qualitätsbewusste Handeln und die Kundenorientierung der Mitarbeiter und Mitarbeiterinnen fördern.
 
 (4) Die erfolgreich abgelegte Prüfung nach § 2 Absatz 1 Nummer 1 führt zusammen mit dem erbrachten Nachweis nach § 2 Absatz 1 Nummer 2 zum anerkannten Fortbildungsabschluss Geprüfter Industriemeister – Fachrichtung Lebensmittel oder Geprüfte Industriemeisterin – Fachrichtung Lebensmittel.
 
@@ -170,11 +219,29 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 Der Prüfungsteil „Handlungsspezifische Qualifikationen“ umfasst die folgenden Handlungsbereiche und Qualifikationsschwerpunkte:
 
-1. Handlungsbereich „Technik“ mit den Qualifikationsschwerpunkten a)Lebensmitteltechnologie,b)Betriebstechnik undc)Warenmanagement, Lebensmitteltechnologie, Betriebstechnik und Warenmanagement,
+1. Handlungsbereich „Technik“ mit den Qualifikationsschwerpunkten
 
-2. Handlungsbereich „Organisation“ mit den Qualifikationsschwerpunkten a)betriebliches Kostenwesen,b)Planung, Steuerung und Kommunikation undc)Arbeits-, Umwelt- und Gesundheitsschutz sowie Lebensmittelsicherheit, betriebliches Kostenwesen, Planung, Steuerung und Kommunikation und Arbeits-, Umwelt- und Gesundheitsschutz sowie Lebensmittelsicherheit,
+a) Lebensmitteltechnologie,
 
-3. Handlungsbereich „Führung und Personal“ mit den Qualifikationsschwerpunkten a)Personalführung,b)Personalentwicklung undc)Qualitätsmanagement. Personalführung, Personalentwicklung und Qualitätsmanagement.
+b) Betriebstechnik und
+
+c) Warenmanagement,
+
+2. Handlungsbereich „Organisation“ mit den Qualifikationsschwerpunkten
+
+a) betriebliches Kostenwesen,
+
+b) Planung, Steuerung und Kommunikation und
+
+c) Arbeits-, Umwelt- und Gesundheitsschutz sowie Lebensmittelsicherheit,
+
+3. Handlungsbereich „Führung und Personal“ mit den Qualifikationsschwerpunkten
+
+a) Personalführung,
+
+b) Personalentwicklung und
+
+c) Qualitätsmanagement.
 
 ### § 8 — Gliederung des Prüfungsteils
 
@@ -376,7 +443,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (3) Im Prüfungsteil „Handlungsspezifische Qualifikationen“ sind als Prüfungsleistungen zu bewerten:
 
-1. im schriftlichen Teil a)die Situationsaufgabe nach § 10 undb)die Situationsaufgabe nach § 11 und die Situationsaufgabe nach § 10 und die Situationsaufgabe nach § 11 und
+1. im schriftlichen Teil
+
+a) die Situationsaufgabe nach § 10 und
+
+b) die Situationsaufgabe nach § 11 und
 
 2. das Fachgespräch nach § 12.
 
@@ -388,7 +459,15 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. im Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ in jedem Prüfungsbereich und
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)im schriftlichen Teil aa)in der Situationsaufgabe nach § 10 undbb)in der Situationsaufgabe nach § 11 undb)im Fachgespräch nach § 12. im schriftlichen Teil aa)in der Situationsaufgabe nach § 10 undbb)in der Situationsaufgabe nach § 11 und in der Situationsaufgabe nach § 10 und in der Situationsaufgabe nach § 11 und im Fachgespräch nach § 12.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) im schriftlichen Teil
+
+aa) in der Situationsaufgabe nach § 10 und
+
+bb) in der Situationsaufgabe nach § 11 und
+
+b) im Fachgespräch nach § 12.
 
 (2) Ist die Prüfung bestanden, so wird die Bewertung für den Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ und die Bewertung der Situationsaufgabe, in der eine mündliche Ergänzungsprüfung durchgeführt wurde, kaufmännisch auf eine ganze Zahl gerundet.
 
@@ -422,6 +501,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (4) Auf Antrag können im Fall der Wiederholung einer nicht bestandenen Prüfung auch bereits bestandene Prüfungsbestandteile wiederholt werden. In diesem Fall gilt nur das Ergebnis der letzten Prüfung.
 
+> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++) (+++ § 17 Abs. 4: zur Anwendung vgl. § 18 Abs. 2 +++)
+
 ### § 18 — Übergangsvorschriften
 
 (1) Vor Ablauf des 30. Juni 2017 angemeldete Prüfungen zum anerkannten Abschluss „Geprüfter Industriemeister – Fachrichtung Lebensmittel“ und „Geprüfte Industriemeisterin – Fachrichtung Lebensmittel“ werden nach der Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Industriemeister/Geprüfte Industriemeisterin – Fachrichtung Lebensmittel vom 21. August 1985 (BGBl. I S. 1695), die zuletzt durch Artikel 29 der Verordnung vom 26. März 2014 (BGBl. I S. 274) geändert worden ist, bis zum 31. Dezember 2020 nach den bisherigen Vorschriften zu Ende geführt.
@@ -432,11 +513,71 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 Diese Verordnung tritt am 1. Juli 2017 in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Industriemeister/Geprüfte Industriemeisterin – Fachrichtung Lebensmittel vom 21. August 1985 (BGBl. I S. 1695), die zuletzt durch Artikel 29 der Verordnung vom 26. März 2014 (BGBl. I S. 274) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 14 und 15)
+### Anlage 1 — (zu den §§ 14 und 15) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2425 – 2426)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 16)
+### Anlage 2 — (zu § 16) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2426)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -450,11 +591,21 @@ Diese Verordnung tritt am 1. Juli 2017 in Kraft. Gleichzeitig tritt die Verordnu
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils sowieb)Benennung der drei Handlungsbereiche nach § 7 und Bewertung in Punkten und als Note, Benennung dieses Prüfungsteils sowie Benennung der drei Handlungsbereiche nach § 7 und Bewertung in Punkten und als Note,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils sowie
+
+b) Benennung der drei Handlungsbereiche nach § 7 und Bewertung in Punkten und als Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** PreisAngG
 **Ausfertigungsdatum:** 1984-12-03
-**Stand:** Zuletzt geändert durch Art. 296 V v. 31.8.2015 I 1474
+**Stand:** Zuletzt geändert durch Art. 1 G v. 19.10.2026 I Nr. 314
 
 ---
 

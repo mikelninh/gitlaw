@@ -3,6 +3,7 @@
 **Abkürzung:** DarlehensV 2022
 **Ausfertigungsdatum:** 2022-10-26
 **Stand:** Geändert durch Art. 1 V v. 26.8.2025 I Nr. 226
+**Hinweis:** Ersetzt V 2212-2-8-3 v. 9.7.1980 I 895 (DarlehensV 1980)
 
 ---
 
@@ -34,6 +35,8 @@ Ein im Sinne des § 18 Absatz 12 Satz 1 des Bundesausbildungsförderungsgesetzes
 
 3. Bescheiden über den Bezug staatlicher Transferleistungen, deren Zweckbestimmung einer Anrechnung auf den Bedarf im Sinne von § 21 Absatz 3 Satz 1 Nummer 4 des Gesetzes entgegensteht.
 
+Liegt im Fall von Einkommen aus selbständiger Erwerbstätigkeit kein Einkommensteuerbescheid vor, so können die Einkünfte anhand der Einnahmenüberschussrechnung nach § 4 Absatz 3 des Einkommensteuergesetzes nachgewiesen werden. Es genügt im Regelfall die Vorlage einer Kopie.
+
 (2) Die Nachweispflicht nach § 18a Absatz 3 Satz 3 des Gesetzes gilt nur für Freistellungszeiträume ab dem 1. September 2019.
 
 (3) Soweit eine Vorlage von Unterlagen nicht möglich ist, haben Darlehensnehmende das Vorliegen der für die Feststellung der Voraussetzungen erheblichen Tatsachen des § 18a Absatz 1 des Gesetzes an Eides statt zu versichern.
@@ -56,6 +59,8 @@ Ein im Sinne des § 18 Absatz 12 Satz 1 des Bundesausbildungsförderungsgesetzes
 
 2. für Darlehen, die nach § 17 Absatz 2 Satz 1 des Gesetzes in der ab dem 1. August 2019 geltenden Fassung geleistet wurden, höchstens bis zu 10 010 Euro.
 
+Für die Bemessung des Nachlasses bleibt der Teil des geleisteten Zahlungsbetrags zur Ablösung der verbleibenden Darlehensschuld unberücksichtigt, der bereits nach § 1 Absatz 3 Satz 2 auf zuvor fällige Beträge angerechnet wurde. Soweit ein Teil einer Rückzahlung, die nach dem 31. März 2020 vorzeitig geleistet wurde, auf Tilgungsraten entfällt, die zu diesem Zeitpunkt lediglich wegen vorausgegangener Freistellung von der Rückzahlungsverpflichtung nach § 18a Absatz 1 des Gesetzes noch nicht fällig waren, sind diese Tilgungsraten für die Bemessung des Nachlasses nicht zu berücksichtigen.
+
 (3) Wird die gesamte verbleibende Darlehensschuld nicht in einer Summe abgelöst, so ist der Nachlass nur für die Ablösung von mindestens 500 Euro zu gewähren. Reichen vorzeitig zurückgezahlte Beträge nicht zur Ablösung der vollen verbleibenden Darlehensschuld aus, sind sie auf die zuletzt fällig werdenden Rückzahlungsraten anzurechnen. Die verbleibende Darlehensschuld verringert sich um den vorzeitig geleisteten Zahlungsbetrag sowie den im Gegenzug gewährten Nachlass nach Maßgabe des § 18 Absatz 13 des Gesetzes.
 
 ### § 7 — Vergleiche, Veränderungen von Ansprüchen
@@ -70,6 +75,8 @@ Der Abschluss von Vergleichen sowie die Stundung, Niederschlagung und der Erlass
 
 2. 5 Euro Mahnkosten.
 
+Mahnkosten in Höhe von 5 Euro werden auch dann erhoben, wenn ausschließlich Anschriftenermittlungskosten nach § 12 Absatz 2 oder Zinsen fällig sind, die nach § 18 Absatz 2 Satz 2 des Gesetzes oder nach § 59 Absatz 1 Nummer 1 Satz 2 der Bundeshaushaltsordnung erhoben wurden.
+
 (2) Die Rechtsfolgen nach Absatz 1 treten unabhängig davon ein, ob dem Darlehensnehmenden ein Rückzahlungsbescheid nach § 10 zugegangen ist. Abweichend von Satz 1 werden Zinsen nach Absatz 1 Satz 1 Nummer 1 nicht erhoben, solange der Bescheid dem Darlehensnehmenden aus von ihm nicht zu vertretenden Gründen nicht zugegangen ist.
 
 > (+++ § 8 Abs. 1: Zur Geltung vgl. § 12 Abs. 2 +++)
@@ -81,6 +88,8 @@ Der Abschluss von Vergleichen sowie die Stundung, Niederschlagung und der Erlass
 1. die in dem Kalenderjahr geleisteten Darlehen,
 
 2. die in dem Kalenderjahr getroffenen Änderungen über in zurückliegenden Kalenderjahren geleistete Darlehen
+
+auch für die elektronische Datenverarbeitung geeigneten, maschinell lesbaren Datenträgern zur Verfügung.
 
 (2) Abweichend von Absatz 1 können die Ämter für Ausbildungsförderung in Einzelfällen, in denen die maschinelle Datenmitteilung wegen eines unverhältnismäßigen Verwaltungsaufwandes nicht vertretbar ist, die Datenmitteilung an das Bundesverwaltungsamt auf den Darlehenserfassungsbögen übermitteln.
 
@@ -120,6 +129,8 @@ Der Abschluss von Vergleichen sowie die Stundung, Niederschlagung und der Erlass
 
 4. während der Dauer der Freistellung von der Rückzahlungsverpflichtung jede nach der Geltendmachung eintretende Änderung seiner nach § 18a des Gesetzes maßgeblichen Familien- und Einkommensverhältnisse
 
+dem Bundesverwaltungsamt unverzüglich schriftlich oder elektronisch mitzuteilen.
+
 (2) Kommt der Darlehensnehmer seinen Mitteilungspflichten nach Absatz 1 Nummer 1 nicht nach und muss seine Anschrift deshalb ermittelt werden, so hat er für die Ermittlung, sofern nicht höhere Kosten nachgewiesen werden, pauschal 25 Euro zu zahlen. Anschriftenermittlungskosten sollen nicht erhoben werden, wenn der Darlehensnehmer seine Mitteilungspflichten nach Bekanntgabe des Bescheides nach § 18 Absatz 9 des Gesetzes und nach § 10 verletzt und das Darlehenskonto des Darlehensnehmers im Zeitpunkt der Notwendigkeit der Anschriftenermittlung keinen Zahlungsrückstand aufweist. § 8 Absatz 1 Nummer 2 gilt entsprechend.
 
 ### § 13 — Aufteilung der eingezogenen Beträge
@@ -133,3 +144,60 @@ Der Abschluss von Vergleichen sowie die Stundung, Niederschlagung und der Erlass
 Ordnungswidrig im Sinne des § 58 Absatz 1 Nummer 3 des Bundesausbildungsförderungsgesetzes handelt, wer vorsätzlich oder fahrlässig entgegen § 12 Absatz 1 Nummer 4 eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht.
 
 ### Anlage (zu § 6 Absatz 1)
+
+(Fundstelle: BGBl. I 2022, 1892 - 1893)
+
+| Ablösung des Darlehens bis zu einschließlich | Nachlass in Prozent zur Ablösung des Darlehensbetrages in Spalte 1 |  |
+| --- | --- | --- |
+| Euro | Nachlass in Prozent | Orientierungswert für den Zahlungsbetrag in Euro |
+| 1 | 2 | 3 |
+| 500 | 5,0 | 475 |
+| 1 000 | 6,0 | 940 |
+| 1 500 | 7,0 | 1 395 |
+| 2 000 | 8,0 | 1 840 |
+| 2 500 | 9,0 | 2 275 |
+| 3 000 | 9,5 | 2 715 |
+| 3 500 | 10,5 | 3 133 |
+| 4 000 | 11,5 | 3 540 |
+| 4 500 | 12,0 | 3 960 |
+| 5 000 | 13,0 | 4 350 |
+| 5 500 | 14,0 | 4 730 |
+| 6 000 | 14,5 | 5 130 |
+| 6 500 | 15,5 | 5 493 |
+| 7 000 | 16,0 | 5 880 |
+| 7 500 | 17,0 | 6 225 |
+| 8 000 | 18,0 | 6 560 |
+| 8 500 | 18,5 | 6 928 |
+| 9 000 | 19,5 | 7 245 |
+| 9 500 | 20,0 | 7 600 |
+| 10 000 | 21,0 | 7 900 |
+| 10 500 | 21,5 | 8 243 |
+| 11 000 | 22,0 | 8 580 |
+| 11 500 | 23,0 | 8 855 |
+| 12 000 | 23,5 | 9 180 |
+| 12 500 | 24,5 | 9 438 |
+| 13 000 | 25,0 | 9 750 |
+| 13 500 | 25,5 | 10 058 |
+| 14 000 | 26,5 | 10 290 |
+| 14 500 | 27,0 | 10 585 |
+| 15 000 | 27,5 | 10 875 |
+| 15 500 | 28,5 | 11 083 |
+| 16 000 | 29,0 | 11 360 |
+| 16 500 | 29,5 | 11 633 |
+| 17 000 | 30,0 | 11 900 |
+| 17 500 | 31,0 | 12 075 |
+| 18 000 | 31,5 | 12 330 |
+| 18 500 | 32,0 | 12 580 |
+| 19 000 | 32,5 | 12 825 |
+| 19 500 | 33,0 | 13 065 |
+| 20 000 | 33,5 | 13 300 |
+| 20 500 | 34,5 | 13 428 |
+| 21 000 | 35,0 | 13 650 |
+| 21 500 | 35,5 | 13 868 |
+| 22 000 | 36,0 | 14 080 |
+| 22 500 | 36,5 | 14 288 |
+| 23 000 | 37,0 | 14 490 |
+| 23 500 | 37,5 | 14 688 |
+| 24 000 (und mehr) | 38,0 | – |
+
+Der Orientierungswert in Spalte 3 benennt den Betrag, der bei Erreichen des jeweiligen in Spalte 1 bezeichneten Ablösungsbetrages unter Anwendung des entsprechenden Prozentsatzes der Spalte 2 zu zahlen ist.

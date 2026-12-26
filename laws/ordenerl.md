@@ -1,5 +1,4 @@
-# Erlaß über die Genehmigung der Stiftung und Verleihung von Orden und
-Ehrenzeichen und über die Anerkennung als Ehrenzeichen
+# Erlaß über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen und über die Anerkennung als Ehrenzeichen
 
 **Abkürzung:** OrdenErl
 **Ausfertigungsdatum:** 1958-07-04
@@ -10,6 +9,10 @@ Ehrenzeichen und über die Anerkennung als Ehrenzeichen
 ### Art 1
 
 Auf Grund von § 3 Abs. 1 des Gesetzes über Titel, Orden und Ehrenzeichen vom 26. Juli 1957 (Bundesgesetzbl. I S. 844) - Ordensgesetz - genehmige ich die Stiftung und Verleihung des
+
+Ordens Pour le merite
+
+für Wissenschaften und Künste.
 
 ### Art 2
 
@@ -31,6 +34,10 @@ Ich genehmige die Stiftungsbestimmungen und die Verleihungsbedingungen der in de
 
 Auf Grund von § 3 Abs. 2 des Ordensgesetzes erkenne ich das
 
+Deutsche Sportabzeichen in drei Klassen
+
+als Ehrenzeichen an.
+
 ### Art 5
 
 Die Stiftungsbestimmungen und die Verleihungsbedingungen sowie die Abbildungen und die Beschreibungen der nach den Artikeln 1 und 2 genehmigten Orden und Ehrenzeichen und der nach Artikel 4 als Ehrenzeichen anerkannten Auszeichnung werden vom Bundesminister des Innern im Bundesanzeiger veröffentlicht.
@@ -42,3 +49,5 @@ Die Stiftungsbestimmungen und die Verleihungsbedingungen sowie die Abbildungen u
 (2) Jede Änderung der Verleihungsbedingungen der nach Artikel 4 als Ehrenzeichen anerkannten Auszeichnung und jede Änderung ihrer Form und ihrer Benennung ist mir vor dem Inkraftsetzen anzuzeigen.
 
 ### Schlußformel
+
+Der Bundespräsident Der Bundesminister des Innern

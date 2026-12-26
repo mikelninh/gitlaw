@@ -2,7 +2,7 @@
 
 **Abkürzung:** RHiVtrCANG
 **Ausfertigungsdatum:** 2004-07-05
-**Stand:** Art. 2 tritt gem. Art. 3 Abs. 1 Satz 2 iVm Bek. v. 13.10.2004 II 1564 mWv 23.10.2004 in Kraft
+**Hinweis:** Art. 2 tritt gem. Art. 3 Abs. 1 Satz 2 iVm Bek. v. 13.10.2004 II 1564 mWv 23.10.2004 in Kraft
 
 ---
 

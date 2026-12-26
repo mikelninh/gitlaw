@@ -29,13 +29,27 @@
 
 Im Sinne dieses Gesetzes ist
 
-1. Geschäftsgeheimnis eine Information a)die weder insgesamt noch in der genauen Anordnung und Zusammensetzung ihrer Bestandteile den Personen in den Kreisen, die üblicherweise mit dieser Art von Informationen umgehen, allgemein bekannt oder ohne Weiteres zugänglich ist und daher von wirtschaftlichem Wert ist undb)die Gegenstand von den Umständen nach angemessenen Geheimhaltungsmaßnahmen durch ihren rechtmäßigen Inhaber ist undc)bei der ein berechtigtes Interesse an der Geheimhaltung besteht; die weder insgesamt noch in der genauen Anordnung und Zusammensetzung ihrer Bestandteile den Personen in den Kreisen, die üblicherweise mit dieser Art von Informationen umgehen, allgemein bekannt oder ohne Weiteres zugänglich ist und daher von wirtschaftlichem Wert ist und die Gegenstand von den Umständen nach angemessenen Geheimhaltungsmaßnahmen durch ihren rechtmäßigen Inhaber ist und bei der ein berechtigtes Interesse an der Geheimhaltung besteht;
+1. Geschäftsgeheimnis
 
-2. Inhaber eines Geschäftsgeheimnisses jede natürliche oder juristische Person, die die rechtmäßige Kontrolle über ein Geschäftsgeheimnis hat;
+eine Information
 
-3. Rechtsverletzer jede natürliche oder juristische Person, die entgegen § 4 ein Geschäftsgeheimnis rechtswidrig erlangt, nutzt oder offenlegt; Rechtsverletzer ist nicht, wer sich auf eine Ausnahme nach § 5 berufen kann;
+a) die weder insgesamt noch in der genauen Anordnung und Zusammensetzung ihrer Bestandteile den Personen in den Kreisen, die üblicherweise mit dieser Art von Informationen umgehen, allgemein bekannt oder ohne Weiteres zugänglich ist und daher von wirtschaftlichem Wert ist und
 
-4. rechtsverletzendes Produkt ein Produkt, dessen Konzeption, Merkmale, Funktionsweise, Herstellungsprozess oder Marketing in erheblichem Umfang auf einem rechtswidrig erlangten, genutzten oder offengelegten Geschäftsgeheimnis beruht.
+b) die Gegenstand von den Umständen nach angemessenen Geheimhaltungsmaßnahmen durch ihren rechtmäßigen Inhaber ist und
+
+c) bei der ein berechtigtes Interesse an der Geheimhaltung besteht;
+
+2. Inhaber eines Geschäftsgeheimnisses
+
+jede natürliche oder juristische Person, die die rechtmäßige Kontrolle über ein Geschäftsgeheimnis hat;
+
+3. Rechtsverletzer
+
+jede natürliche oder juristische Person, die entgegen § 4 ein Geschäftsgeheimnis rechtswidrig erlangt, nutzt oder offenlegt; Rechtsverletzer ist nicht, wer sich auf eine Ausnahme nach § 5 berufen kann;
+
+4. rechtsverletzendes Produkt
+
+ein Produkt, dessen Konzeption, Merkmale, Funktionsweise, Herstellungsprozess oder Marketing in erheblichem Umfang auf einem rechtswidrig erlangten, genutzten oder offengelegten Geschäftsgeheimnis beruht.
 
 ### § 3 — Erlaubte Handlungen
 
@@ -43,7 +57,11 @@ Im Sinne dieses Gesetzes ist
 
 1. eine eigenständige Entdeckung oder Schöpfung;
 
-2. ein Beobachten, Untersuchen, Rückbauen oder Testen eines Produkts oder Gegenstands, das oder der a)öffentlich verfügbar gemacht wurde oderb)sich im rechtmäßigen Besitz des Beobachtenden, Untersuchenden, Rückbauenden oder Testenden befindet und dieser keiner Pflicht zur Beschränkung der Erlangung des Geschäftsgeheimnisses unterliegt; öffentlich verfügbar gemacht wurde oder sich im rechtmäßigen Besitz des Beobachtenden, Untersuchenden, Rückbauenden oder Testenden befindet und dieser keiner Pflicht zur Beschränkung der Erlangung des Geschäftsgeheimnisses unterliegt;
+2. ein Beobachten, Untersuchen, Rückbauen oder Testen eines Produkts oder Gegenstands, das oder der
+
+a) öffentlich verfügbar gemacht wurde oder
+
+b) sich im rechtmäßigen Besitz des Beobachtenden, Untersuchenden, Rückbauenden oder Testenden befindet und dieser keiner Pflicht zur Beschränkung der Erlangung des Geschäftsgeheimnisses unterliegt;
 
 3. ein Ausüben von Informations- und Anhörungsrechten der Arbeitnehmer oder Mitwirkungs- und Mitbestimmungsrechte der Arbeitnehmervertretung.
 
@@ -59,7 +77,13 @@ Im Sinne dieses Gesetzes ist
 
 (2) Ein Geschäftsgeheimnis darf nicht nutzen oder offenlegen, wer
 
-1. das Geschäftsgeheimnis durch eine eigene Handlung nach Absatz 1 a)Nummer 1 oderb)Nummer 2erlangt hat, Nummer 1 oder Nummer 2
+1. das Geschäftsgeheimnis durch eine eigene Handlung nach Absatz 1
+
+a) Nummer 1 oder
+
+b) Nummer 2
+
+erlangt hat,
 
 2. gegen eine Verpflichtung zur Beschränkung der Nutzung des Geschäftsgeheimnisses verstößt oder
 
@@ -188,6 +212,8 @@ Die Verpflichtungen nach § 16 Absatz 2 bestehen auch nach Abschluss des gericht
 1. zu von den Parteien oder Dritten eingereichten oder vorgelegten Dokumenten, die Geschäftsgeheimnisse enthalten können, oder
 
 2. zur mündlichen Verhandlung, bei der Geschäftsgeheimnisse offengelegt werden könnten, und zu der Aufzeichnung oder dem Protokoll der mündlichen Verhandlung.
+
+Dies gilt nur, soweit nach Abwägung aller Umstände das Geheimhaltungsinteresse das Recht der Beteiligten auf rechtliches Gehör auch unter Beachtung ihres Rechts auf effektiven Rechtsschutz und ein faires Verfahren übersteigt. Es ist jeweils mindestens einer natürlichen Person jeder Partei und ihren Prozessvertretern oder sonstigen Vertretern Zugang zu gewähren. Im Übrigen bestimmt das Gericht nach freiem Ermessen, welche Anordnungen zur Erreichung des Zwecks erforderlich sind.
 
 (2) Wenn das Gericht Beschränkungen nach Absatz 1 Satz 1 trifft,
 

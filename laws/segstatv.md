@@ -27,7 +27,13 @@ Auf Grund des § 79 Absatz 2 Satz 1 in Verbindung mit Absatz 1 des Soldatenentsc
 
 Zur Erstellung der amtlichen Statistik werden folgende Daten erhoben:
 
-1. die Zahl der Leistungsempfängerinnen und Leistungsempfänger unterteilt nach den folgenden Empfängergruppen: a)geschädigte Personen unterteilt nach dem Grad der Schädigungsfolgen,b)Personen im Sinne des § 2 Absatz 4 bis 7 des Soldatenentschädigungsgesetzes sowiec)Partnerinnen und Partner einer verfestigten Lebensgemeinschaft im Sinne des § 50 des Soldatenentschädigungsgesetzes und geschädigte Personen unterteilt nach dem Grad der Schädigungsfolgen, Personen im Sinne des § 2 Absatz 4 bis 7 des Soldatenentschädigungsgesetzes sowie Partnerinnen und Partner einer verfestigten Lebensgemeinschaft im Sinne des § 50 des Soldatenentschädigungsgesetzes und
+1. die Zahl der Leistungsempfängerinnen und Leistungsempfänger unterteilt nach den folgenden Empfängergruppen:
+
+a) geschädigte Personen unterteilt nach dem Grad der Schädigungsfolgen,
+
+b) Personen im Sinne des § 2 Absatz 4 bis 7 des Soldatenentschädigungsgesetzes sowie
+
+c) Partnerinnen und Partner einer verfestigten Lebensgemeinschaft im Sinne des § 50 des Soldatenentschädigungsgesetzes und
 
 2. die Höhe der Ausgaben im Haushaltsjahr.
 

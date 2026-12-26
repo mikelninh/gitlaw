@@ -8,8 +8,31 @@
 
 ### Inhaltsverzeichnis
 
-## Erster Abschnitt: Allgemeine Vorschriften
-über das Registerpfandrecht an einem Luftfahrzeug
+| ERSTER TEIL |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Vorschriften für Luftfahrzeuge, die in die Luftfahrzeugrolle eingetragen sind |  |  |  |
+|  |  | Erster Abschnitt |  |  |
+|  |  |  | Allgemeine Vorschriften über das Registerpfandrecht an einem Luftfahrzeug | §§ 1 bis 23 |
+|  |  | Zweiter Abschnitt |  |  |
+|  |  |  | Eintragung und Inhalt des Registerpfandrechts an einem Luftfahrzeug | §§ 24 bis 46 |
+|  |  | Dritter Abschnitt |  |  |
+|  |  |  | Die Geltendmachung des Registerpfandrechts an einem Luftfahrzeug | §§ 47 bis 50 |
+|  |  | Vierter Abschnitt |  |  |
+|  |  |  | Übertragung, Änderung und Erlöschen des Registerpfandrechts an einem Luftfahrzeug | §§ 51 bis 67 |
+|  |  | Fünfter Abschnitt |  |  |
+|  |  |  | Die Erweiterung des Registerpfandrechts auf Ersatzteile von Luftfahrzeugen | §§ 68 bis 74 |
+|  |  | Sechster Abschnitt |  |  |
+|  |  |  | Rechte aus Bergungs- und Erhaltungsmaßnahmen | §§ 75 bis 77 |
+|  |  | Siebenter Abschnitt |  |  |
+|  |  |  | Register für Pfandrechte an Luftfahrzeugen; Verfahren | §§ 78 bis 97 |
+|  |  | Achter Abschnitt |  |  |
+|  |  |  | Anwendbarkeit der Vorschriften anderer Gesetze | §§ 98 bis 102 |
+| ZWEITER TEIL |  |  |  |  |
+|  | Vorschriften für ausländische Luftfahrzeuge | §§ 103 bis 106 |  |  |
+| DRITTER TEIL |  |  |  |  |
+|  | Übergangs- und Schlußbestimmungen | §§ 107 bis 115 |  |  |
+
+## Erster Abschnitt: Allgemeine Vorschriften über das Registerpfandrecht an einem Luftfahrzeug
 
 ### § 1
 
@@ -131,8 +154,7 @@ Ist eine Vormerkung oder ein Widerspruch auf Grund einer einstweiligen Verfügun
 
 (2) Ein Recht, wegen dessen ein Widerspruch gegen die Richtigkeit des Registers eingetragen ist, steht dem eingetragenen Recht gleich.
 
-## Zweiter Abschnitt: Eintragung und Inhalt des
-Registerpfandrechts an einem Luftfahrzeug
+## Zweiter Abschnitt: Eintragung und Inhalt des Registerpfandrechts an einem Luftfahrzeug
 
 ### § 24
 
@@ -282,8 +304,7 @@ Der Eigentümer kann gegen Befriedigung des Gläubigers die Aushändigung der zu
 
 Liegen dem Eigentümer gegenüber die Voraussetzungen vor, unter denen ein Schuldner in Verzug kommt, so gebühren dem Gläubiger Verzugszinsen aus dem Luftfahrzeug.
 
-## Dritter Abschnitt: Die Geltendmachung des
-Registerpfandrechts an einem Luftfahrzeug
+## Dritter Abschnitt: Die Geltendmachung des Registerpfandrechts an einem Luftfahrzeug
 
 ### § 47
 
@@ -307,8 +328,7 @@ Solange die Forderung dem Eigentümer gegenüber nicht fällig geworden ist, kan
 
 (3) § 45 gilt sinngemäß.
 
-## Vierter Abschnitt: Übertragung, Änderung und
-Erlöschen des Registerpfandrechts an einem Luftfahrzeug
+## Vierter Abschnitt: Übertragung, Änderung und Erlöschen des Registerpfandrechts an einem Luftfahrzeug
 
 ### § 51
 
@@ -426,8 +446,7 @@ Hat der Schuldner dadurch, daß er den Gläubiger befriedigt hat, das Registerpf
 
 (4) Für das Aufgebotsverfahren gelten die besonderen Vorschriften in § 448 Abs. 1, §§ 449, 451 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sinngemäß. Zuständig ist das Gericht, bei dem das Register für Pfandrechte an Luftfahrzeugen geführt wird.
 
-## Fünfter Abschnitt: Die Erweiterung des
-Registerpfandrechts auf Ersatzteile von Luftfahrzeugen
+## Fünfter Abschnitt: Die Erweiterung des Registerpfandrechts auf Ersatzteile von Luftfahrzeugen
 
 ### § 68
 
@@ -463,8 +482,7 @@ Werden Ersatzteile, auf welche das Registerpfandrecht sich nach § 71 erstreckt,
 
 Erlischt ein Registerpfandrecht, das sich nach § 71 auf Ersatzteile erstreckt, durch den Untergang oder die Enteignung des belasteten Luftfahrzeugs oder durch den Zuschlag in der Zwangsversteigerung des belasteten Luftfahrzeugs, so besteht es hinsichtlich der vorher in das Ersatzteillager eingebrachten Ersatzteile fort, soweit nicht die gesicherte Forderung erloschen ist.
 
-## Sechster Abschnitt: Rechte aus Bergungs- und
-Erhaltungsmaßnahmen
+## Sechster Abschnitt: Rechte aus Bergungs- und Erhaltungsmaßnahmen
 
 ### § 75
 
@@ -480,8 +498,7 @@ Das Recht gewährt dem Berechtigten im Verhältnis zu anderen Rechten an dem Luf
 
 (2) Ist das Recht erloschen oder nicht entstanden oder ist es im Geltungsbereich dieses Gesetzes nicht mehr anzuerkennen, so kann der Eigentümer des Luftfahrzeugs verlangen, daß der, für den der Schutzvermerk eingetragen ist, die Löschung des Vermerks bewilligt. Der gleiche Anspruch steht dem zu, für den ein Recht an dem Luftfahrzeug oder eine Vormerkung in das Register eingetragen ist.
 
-## Siebenter Abschnitt: Register für Pfandrechte
-an Luftfahrzeugen, Verfahren
+## Siebenter Abschnitt: Register für Pfandrechte an Luftfahrzeugen, Verfahren
 
 ### § 78
 
@@ -609,8 +626,7 @@ Wird ein im Register eingetragenes Luftfahrzeug, das in der Luftfahrzeugrolle ge
 
 Der Bundesminister der Justiz und für Verbraucherschutz wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung das Verfahren zu bestimmen, nach dem ein Register für Pfandrechte an Luftfahrzeugen, das ganz oder zum Teil zerstört oder abhanden gekommen ist, wiederhergestellt wird und nach dem vernichtete oder abhanden gekommene Urkunden ersetzt werden, auf die eine Eintragung sich gründet oder Bezug nimmt. In der Rechtsverordnung kann auch bestimmt werden, in welcher Weise bis zur Wiederherstellung des Registers für Pfandrechte an Luftfahrzeugen die zu einer Rechtsänderung erforderliche Eintragung ersetzt wird.
 
-## Achter Abschnitt: Anwendbarkeit der Vorschriften
-anderer Gesetze
+## Achter Abschnitt: Anwendbarkeit der Vorschriften anderer Gesetze
 
 ### § 98
 
@@ -646,8 +662,7 @@ Für das Verfahren des Vollstreckungsgerichts auf Festsetzung des Mindestgebots 
 
 ### § 102 — (weggefallen)
 
-## Zweiter Teil: Vorschriften für ausländische
-Luftfahrzeuge
+## Zweiter Teil: Vorschriften für ausländische Luftfahrzeuge
 
 ### § 103
 
@@ -658,6 +673,8 @@ Besteht an einem ausländischen Luftfahrzeug
 2. ein Recht zum Besitz dieses Luftfahrzeugs auf Grund eines für einen Zeitraum von sechs oder mehr Monaten abgeschlossenen Mietvertrags oder
 
 3. ein besitzloses Pfandrecht, eine Hypothek oder ein ähnliches Recht, das vertraglich zur Sicherung einer Forderung bestellt ist,
+
+so geht es allen anderen Rechten an dem Luftfahrzeug vor, sofern es nach dem Recht des Staates, in dem das Luftfahrzeug zur Zeit der Begründung des Rechts als staatszugehörig eingetragen war, gültig entstanden und in einem öffentlichen Register dieses Staates eingetragen ist.
 
 ### § 104
 
@@ -676,6 +693,8 @@ Erstreckt sich ein zur Sicherung einer Forderung eingetragenes Recht, das nach �
 2. auf die Zwangsvollstreckung in Ersatzteile, auf die sich das Recht an einem ausländischen Luftfahrzeug erstreckt, die Vorschriften für Ersatzteile, auf die sich das Registerpfandrecht an einem inländischen Luftfahrzeug nach § 71 erstreckt,
 
 3. auf die Zwangsvollstreckung in eine Forderung, für die ein Recht an einem ausländischen Luftfahrzeug besteht, die Vorschriften über die Zwangsvollstreckung in eine Forderung, für die ein Registerpfandrecht im Register für Pfandrechte an Luftfahrzeugen eingetragen ist,
+
+soweit sie nicht die Eintragung in der Luftfahrzeugrolle oder im Register für Pfandrechte an Luftfahrzeugen voraussetzen.
 
 (2) Die Zwangsvollstreckung durch Eintragung eines Registerpfandrechts für die Forderung ist ausgeschlossen.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** IRegBV
 **Ausfertigungsdatum:** 2021-09-22
-**Stand:** Zuletzt geändert durch Art. 1 V v. 22.1.2026 I Nr. 20
+**Stand:** Zuletzt geändert durch Art. 7c G v. 9.4.2026 I Nr. 98
 
 ---
 
@@ -55,6 +55,8 @@ Auf Grund des § 37 Nummer 1 und 2 Buchstabe a bis h, j und k des Implantateregi
 4. es seinen Aufgaben als Mitglied der Auswertungsgruppe wiederholt nicht nachkommt oder
 
 5. ein in den Nummern 1 bis 4 nicht genannter wichtiger Grund vorliegt.
+
+Wird ein Mitglied oder ein stellvertretendes Mitglied abberufen oder scheidet es aus sonstigen Gründen vorzeitig aus, so ist unverzüglich eine Nachfolgerin oder ein Nachfolger zu berufen.
 
 ### § 4 — Stellung der Mitglieder
 
@@ -124,7 +126,7 @@ Auf Grund des § 37 Nummer 1 und 2 Buchstabe a bis h, j und k des Implantateregi
 
 1. an das Bundesinstitut für Arzneimittel und Medizinprodukte zur weiteren Verwendung im Rahmen der Risikobewertung nach den Artikeln 89 und 94 Buchstabe a der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die durch die Verordnung (EU) 2020/561 (ABl. L 130 vom 24.4.2020, S.18) geändert worden ist, in der jeweils geltenden Fassung und § 71 des Medizinprodukterecht-Durchführungsgesetzes sowie
 
-2. an den Gemeinsamen Bundesausschuss zur Weiterentwicklung von Richtlinien und Beschlüssen zur Qualitätssicherung für implantationsmedizinische Leistungen nach den §§ 136 bis 136c des Fünften Buches Sozialgesetzbuch und zur Umsetzung dieser Richtlinien und Beschlüsse.
+2. an den Gemeinsamen Bundesausschuss zur Weiterentwicklung von Richtlinien und Beschlüssen zur Qualitätssicherung für implantationsmedizinische Leistungen nach den §§ 136 bis 136b des Fünften Buches Sozialgesetzbuch und zur Umsetzung dieser Richtlinien und Beschlüsse.
 
 ## Abschnitt 3: Beirat
 
@@ -188,7 +190,15 @@ Auf Grund des § 37 Nummer 1 und 2 Buchstabe a bis h, j und k des Implantateregi
 
 1. an die Registerstelle die Daten nach der Anlage 2 sowie
 
-2. an die Vertrauensstelle a)die Daten nach § 17 Absatz 1 Satz 2 Nummer 1 und 5 des Implantateregistergesetzes,b)das eindeutige Kennzeichen nach Absatz 1 undc)ein internes Kennzeichen des gemeldeten Datensatzes, das eigens für die Meldung gebildet wird und keinen Rückschluss auf patienten- oder fallbezogene Daten zulässt. die Daten nach § 17 Absatz 1 Satz 2 Nummer 1 und 5 des Implantateregistergesetzes, das eindeutige Kennzeichen nach Absatz 1 und ein internes Kennzeichen des gemeldeten Datensatzes, das eigens für die Meldung gebildet wird und keinen Rückschluss auf patienten- oder fallbezogene Daten zulässt.
+2. an die Vertrauensstelle
+
+a) die Daten nach § 17 Absatz 1 Satz 2 Nummer 1 und 5 des Implantateregistergesetzes,
+
+b) das eindeutige Kennzeichen nach Absatz 1 und
+
+c) ein internes Kennzeichen des gemeldeten Datensatzes, das eigens für die Meldung gebildet wird und keinen Rückschluss auf patienten- oder fallbezogene Daten zulässt.
+
+Die Übermittlung kann für jede implantatbezogene Maßnahme einzeln oder zusammenhängend für alle während eines stationären oder ambulanten Aufenthalts vorgenommenen implantatbezogenen Maßnahmen erfolgen. Die verantwortliche Gesundheitseinrichtung ist verpflichtet, das interne Kennzeichen nach Satz 1 Nummer 2 Buchstabe c zusammen mit den Daten über die Behandlung der betroffenen Patientin oder des betroffenen Patienten aufzubewahren.
 
 (3) Die Vertrauensstelle pseudonymisiert in dem Verfahren nach § 9 Absatz 2 bis 4 des Implantateregistergesetzes jeweils die Daten
 
@@ -206,6 +216,8 @@ Auf Grund des § 37 Nummer 1 und 2 Buchstabe a bis h, j und k des Implantateregi
 
 3. bei der Registerstelle nach Abschluss der Zusammenführung der Daten.
 
+> (+++ §§ 15 bis 17: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 +++) (+++ §§ 15 bis 17: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 +++)
+
 ### § 16 — Meldebestätigung
 
 Die Registerstelle übermittelt der Gesundheitseinrichtung als Meldebestätigung nach § 4 Absatz 3 des Implantateregistergesetzes eine Datenstruktur bestehend aus:
@@ -214,9 +226,17 @@ Die Registerstelle übermittelt der Gesundheitseinrichtung als Meldebestätigung
 
 2. den gemeldeten spezifischen OPS-Kodes der durchgeführten implantatbezogenen Maßnahme,
 
-3. der Angabe, ob a)die durch die verantwortliche Gesundheitseinrichtung übermittelte Implantat-Identifikationsnummer einem in der Produktdatenbank registrierten Produkt zugeordnet werden kann oderb)die verantwortliche Gesundheitseinrichtung der Registerstelle die Verwendung eines spezialangefertigten Implantats oder eines Implantats mit Sonderzulassung gemeldet hat, und die durch die verantwortliche Gesundheitseinrichtung übermittelte Implantat-Identifikationsnummer einem in der Produktdatenbank registrierten Produkt zugeordnet werden kann oder die verantwortliche Gesundheitseinrichtung der Registerstelle die Verwendung eines spezialangefertigten Implantats oder eines Implantats mit Sonderzulassung gemeldet hat, und
+3. der Angabe, ob
+
+a) die durch die verantwortliche Gesundheitseinrichtung übermittelte Implantat-Identifikationsnummer einem in der Produktdatenbank registrierten Produkt zugeordnet werden kann oder
+
+b) die verantwortliche Gesundheitseinrichtung der Registerstelle die Verwendung eines spezialangefertigten Implantats oder eines Implantats mit Sonderzulassung gemeldet hat, und
 
 4. einem aus den Angaben nach den Nummern 1 bis 3 nach einem von der Registerstelle veröffentlichten Verfahren errechneten Hash-Wert.
+
+Die Registerstelle stellt den alphanumerischen Code der Meldebestätigung und den zugehörigen Hash-Wert in einer öffentlich zugänglichen Datenbank bereit.
+
+> (+++ §§ 15 bis 17: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 +++) (+++ §§ 15 bis 17: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 +++)
 
 ### § 17 — Berichtigung
 
@@ -225,6 +245,8 @@ Die Registerstelle übermittelt der Gesundheitseinrichtung als Meldebestätigung
 (2) Für die Vervollständigung oder Korrektur gilt § 24 Absatz 1 Nummer 2 und Absatz 2 des Implantateregistergesetzes entsprechend.
 
 (3) Hat die Registerstelle Zweifel an der Richtigkeit eines gemeldeten Datensatzes, fordert sie die verantwortliche Gesundheitseinrichtung zur Überprüfung und Vervollständigung oder Korrektur nach Absatz 1 auf. Dazu übermittelt sie der Vertrauensstelle die Aufforderung zusammen mit dem nach § 15 Absatz 3 Nummer 2 gebildeten Pseudonym. Die Vertrauensstelle ersetzt das Pseudonym durch das interne Kennzeichen und übermittelt die Aufforderung zusammen mit diesem an die verantwortliche Gesundheitseinrichtung.
+
+> (+++ §§ 15 bis 17: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 +++) (+++ §§ 15 bis 17: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 +++)
 
 ### § 18 — Datenübermittlung durch die Krankenkassen, privaten Krankenversicherungsunternehmen und sonstigen Kostenträger; Abruf durch die Registerstelle
 
@@ -270,7 +292,11 @@ Die Registerstelle übermittelt der Gesundheitseinrichtung als Meldebestätigung
 
 1. Name oder Bezeichnung und Anschrift der Antragstellerin oder des Antragstellers sowie der gegebenenfalls an dem Forschungsvorhaben oder statistischen Vorhaben beteiligten Dritten,
 
-2. Erläuterungen zu a)dem geplanten Forschungsvorhaben einschließlich der zu untersuchenden Fragestellung, der Methodik, dem zu erhebenden Material und der Zielsetzung oderb)dem geplanten statistischen Vorhaben einschließlich der geplanten Zielsetzung, der Motivation, dem zu erhebenden Material und der statistischen Methode, dem geplanten Forschungsvorhaben einschließlich der zu untersuchenden Fragestellung, der Methodik, dem zu erhebenden Material und der Zielsetzung oder dem geplanten statistischen Vorhaben einschließlich der geplanten Zielsetzung, der Motivation, dem zu erhebenden Material und der statistischen Methode,
+2. Erläuterungen zu
+
+a) dem geplanten Forschungsvorhaben einschließlich der zu untersuchenden Fragestellung, der Methodik, dem zu erhebenden Material und der Zielsetzung oder
+
+b) dem geplanten statistischen Vorhaben einschließlich der geplanten Zielsetzung, der Motivation, dem zu erhebenden Material und der statistischen Methode,
 
 3. die Bezeichnung der angefragten Daten aus dem Implantateregister,
 
@@ -310,7 +336,11 @@ Die Registerstelle übermittelt der Gesundheitseinrichtung als Meldebestätigung
 
 2. die Verpflichtung der Datenempfänger bei der Veröffentlichung ihrer Ergebnisse, die auf Arbeiten mit den übermittelten Daten aus dem Implantateregister beruhen, der Geschäftsstelle binnen drei Monaten eine auffindbare Zitierung oder Verlinkung und eine kurze Zusammenfassung des Inhalts der Veröffentlichung zur Veröffentlichung auf der Internetseite des Implantateregisters bereitzustellen,
 
-3. den Hinweis, dass a)die Veröffentlichung des Forschungsergebnisses oder des Ergebnisses der statistischen Auswertungen nur dann gestattet ist, wenn gewährleistet ist, dass eine Identifizierung der betroffenen Patientinnen und Patienten mit Hilfe der veröffentlichen Ergebnisse nicht möglich ist, undb)die Antragssteller verpflichtet sind, eine Identifizierung der betroffenen Patientinnen und Patienten durch geeignete Maßnahmen auszuschließen. die Veröffentlichung des Forschungsergebnisses oder des Ergebnisses der statistischen Auswertungen nur dann gestattet ist, wenn gewährleistet ist, dass eine Identifizierung der betroffenen Patientinnen und Patienten mit Hilfe der veröffentlichen Ergebnisse nicht möglich ist, und die Antragssteller verpflichtet sind, eine Identifizierung der betroffenen Patientinnen und Patienten durch geeignete Maßnahmen auszuschließen.
+3. den Hinweis, dass
+
+a) die Veröffentlichung des Forschungsergebnisses oder des Ergebnisses der statistischen Auswertungen nur dann gestattet ist, wenn gewährleistet ist, dass eine Identifizierung der betroffenen Patientinnen und Patienten mit Hilfe der veröffentlichen Ergebnisse nicht möglich ist, und
+
+b) die Antragssteller verpflichtet sind, eine Identifizierung der betroffenen Patientinnen und Patienten durch geeignete Maßnahmen auszuschließen.
 
 ## Abschnitt 7: Weitere Verfahrensregelungen
 
@@ -336,6 +366,8 @@ Die Registerstelle übermittelt der Gesundheitseinrichtung als Meldebestätigung
 
 2. im Fall des Absatzes 1 Nummer 2 ihre Entscheidung über die Berichtigung.
 
+> (+++ § 22: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 +++) (+++ § 22: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 +++)
+
 ### § 23 — Verfahren zur unverzüglichen Information der Patientinnen und Patienten, die von einer Sicherheitskorrekturmaßnahme im Feld betroffen sind
 
 In den Fällen des § 4 Absatz 4 des Implantateregistergesetzes übermittelt die Registerstelle jeder verantwortlichen Gesundheitseinrichtung entsprechend dem in § 17 Absatz 3 geregelten Verfahren jeweils eine Übersicht über die betreffenden von ihr gemeldeten Datensätze und informiert sie über die Sicherheitsanweisung.
@@ -354,22 +386,174 @@ In den Fällen des § 4 Absatz 4 des Implantateregistergesetzes übermittelt die
 
 Diese Verordnung tritt am 1. Oktober 2021 in Kraft.
 
-### Anlage 1 — (zu § 14)
+### Anlage 1 — (zu § 14) In der Produktdatenbank zu erfassende Produktdaten
 
-I. Angaben für alle Implantattypen 1.Produkt- und Handelsname2.Identifikationsmerkmale des Produkts, a)europäische Nomenklatur für Medizinprodukteb)die dem Hersteller und dem Produkt eigene einmalige Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) einschließlich Basis-UDI-DIc)Katalog- oder Artikelnummer, Produktcode oder ähnliche herstellereigene Merkmale Produkt- und Handelsname Identifikationsmerkmale des Produkts, a)europäische Nomenklatur für Medizinprodukteb)die dem Hersteller und dem Produkt eigene einmalige Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) einschließlich Basis-UDI-DIc)Katalog- oder Artikelnummer, Produktcode oder ähnliche herstellereigene Merkmale europäische Nomenklatur für Medizinprodukte die dem Hersteller und dem Produkt eigene einmalige Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) einschließlich Basis-UDI-DI Katalog- oder Artikelnummer, Produktcode oder ähnliche herstellereigene Merkmale
+(Fundstelle: BGBl. I 2021, 4352; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-II. Besondere Angaben für Hüftendoprothesen Angaben zu Hüftkomponenten: 1.Art der Komponente (Pfanne, Kopf, Schaft, Oberflächenersatz an Kopf oder Pfanne),2.Typ, Design, Seite, Dimensionen, Fixationsverfahren, Materialien und Beschaffenheit, besondere Herstellungsverfahren Art der Komponente (Pfanne, Kopf, Schaft, Oberflächenersatz an Kopf oder Pfanne), Typ, Design, Seite, Dimensionen, Fixationsverfahren, Materialien und Beschaffenheit, besondere Herstellungsverfahren
+I. Angaben für alle Implantattypen
 
-III. Besondere Angaben für Knieendoprothesen Angaben zu Kniekomponenten: 1.Art der Komponente (Tibia-, Femur-, Patellakomponente)2.Typ, Design, Seite, Dimensionen, Fixationsverfahren, Materialien und Beschaffenheit, Stabilität, Kongruenz und Flexion, besondere Herstellungsverfahren Art der Komponente (Tibia-, Femur-, Patellakomponente) Typ, Design, Seite, Dimensionen, Fixationsverfahren, Materialien und Beschaffenheit, Stabilität, Kongruenz und Flexion, besondere Herstellungsverfahren
+1. Produkt- und Handelsname
 
-IV. Besondere Angaben für Brustimplantate 1.Art (Standard, Expander)2.Beschaffenheit von Hülle und Oberfläche3.Füllung4.Form5.Dimensionen, Volumen, Gewicht6.technische Ausstattung, zum Beispiel Injektionssystem/Port, Chip, Ventiltyp, Nahtlaschen Art (Standard, Expander) Beschaffenheit von Hülle und Oberfläche Füllung Form Dimensionen, Volumen, Gewicht technische Ausstattung, zum Beispiel Injektionssystem/Port, Chip, Ventiltyp, Nahtlaschen
+2. Identifikationsmerkmale des Produkts,
 
-V. Besondere Angaben für Aortenklappen-Implantate 1.Art (chirurgisch, mechanisch, biologisch, TAVI); bei biologischen Prothesen zusätzlich Auslieferungszustand2.Prothesendurchmesser sowie Angaben zum Aortenanulus und zur Funktionshöhe der Segel3.Material4.Aufbewahrungsmedium, Verfahren zur Antikalzifizierung und Sterilisierung5.Vorgaben bezüglich Patientenkollektiv, Zugang, Vorschriften bei Implantation Art (chirurgisch, mechanisch, biologisch, TAVI); bei biologischen Prothesen zusätzlich Auslieferungszustand Prothesendurchmesser sowie Angaben zum Aortenanulus und zur Funktionshöhe der Segel Material Aufbewahrungsmedium, Verfahren zur Antikalzifizierung und Sterilisierung Vorgaben bezüglich Patientenkollektiv, Zugang, Vorschriften bei Implantation
+a) europäische Nomenklatur für Medizinprodukte
+
+b) die dem Hersteller und dem Produkt eigene einmalige Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) einschließlich Basis-UDI-DI
+
+c) Katalog- oder Artikelnummer, Produktcode oder ähnliche herstellereigene Merkmale
+
+II. Besondere Angaben für Hüftendoprothesen
+
+Angaben zu Hüftkomponenten:
+
+1. Art der Komponente (Pfanne, Kopf, Schaft, Oberflächenersatz an Kopf oder Pfanne),
+
+2. Typ, Design, Seite, Dimensionen, Fixationsverfahren, Materialien und Beschaffenheit, besondere Herstellungsverfahren
+
+III. Besondere Angaben für Knieendoprothesen
+
+Angaben zu Kniekomponenten:
+
+1. Art der Komponente (Tibia-, Femur-, Patellakomponente)
+
+2. Typ, Design, Seite, Dimensionen, Fixationsverfahren, Materialien und Beschaffenheit, Stabilität, Kongruenz und Flexion, besondere Herstellungsverfahren
+
+IV. Besondere Angaben für Brustimplantate
+
+1. Art (Standard, Expander)
+
+2. Beschaffenheit von Hülle und Oberfläche
+
+3. Füllung
+
+4. Form
+
+5. Dimensionen, Volumen, Gewicht
+
+6. technische Ausstattung, zum Beispiel Injektionssystem/Port, Chip, Ventiltyp, Nahtlaschen
+
+V. Besondere Angaben für Aortenklappen-Implantate
+
+1. Art (chirurgisch, mechanisch, biologisch, TAVI); bei biologischen Prothesen zusätzlich Auslieferungszustand
+
+2. Prothesendurchmesser sowie Angaben zum Aortenanulus und zur Funktionshöhe der Segel
+
+3. Material
+
+4. Aufbewahrungsmedium, Verfahren zur Antikalzifizierung und Sterilisierung
+
+5. Vorgaben bezüglich Patientenkollektiv, Zugang, Vorschriften bei Implantation
 
 ### Anlage 2 — (zu § 15 Absatz 2 Satz 1 Nummer 1)
 
-I. Allgemeine Angaben 1.technische Daten der Meldung, insbesondere a)Datum und Zeit der Erstmeldungb)verwendete Meldesoftware und Version der Spezifikation der zu übermittelnden Daten2.Angaben zum Aufenthalt in der Gesundheitseinrichtung a)das eindeutige Kennzeichen nach § 15 Absatz 1b)Art des Aufenthalts (ambulant, teilstationär, stationär)c)Datum der Aufnahme bei stationärem Aufenthalt, Datum der Behandlung bei ambulantem Aufenthalt3.Angaben zur Patientin oder zum Patienten a)Alter in Jahrenb)Körpergrößec)Gewichtd)Geschlecht4.Angaben zu jeder implantatbezogenen Maßnahme a)Datumb)bei mehreren implantatbezogenen Maßnahmen deren Reihenfolgec)Lokalisationd)OP-technische Aspekte wie Zugang und Technike)Art der implantatbezogenen Maßnahme nach § 2 Nummer 4 des Implantateregistergesetzesf)Grund der implantatbezogenen Maßnahmeg)Dringlichkeit der implantatbezogenen Maßnahmeh)klassifizierter allgemeiner gesundheitlicher Zustand des Patienteni)intraoperative Maßnahmenj)simultane risikomodifizierende Prozeduren, die über eine alleinige Implantateinbringung oder -entfernung hinausgehenk)bei Revision und Explantation erhobene Befundel)Kodes aus dem Operationen- und Prozedurenschlüssel, die der implantatbezogenen Maßnahme zugeordnet worden sind, unter Angabe der Version einschließlich möglicher Zusatzkennzeichenm)intra- und postoperative Komplikationen5.Angaben zu Vorbefunden, Vorbehandlungen und Vorerkrankungen, die in direktem Zusammenhang mit dem durchgeführten Eingriff stehen6.Einzelangaben zu den Implantaten a)Implantattypb)Herstellerc)Grobklassifikation des Artikelsd)Identifikationsmerkmale des Produkts nach Anlage 1 Ziffer I.2e)Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigene Identifikationsmerkmale der Serie oder Chargef)Angabe, ob es sich bei dem Artikel um ein spezialangefertigtes Implantat oder ein Implantat mit Sonderzulassung handeltg)Angabe, ob das Implantat eingesetzt oder entfernt wurde und ob ein zuvor eingesetztes Implantat funktionslos im Körper verbleibth)bei Explantation und funktionslosem Verbleib des Implantats im Körper Datum der Implantation7.Angaben zur Entlassung a)Datum der Entlassungb)Grund der Entlassung bei stationärer Behandlung (zum Beispiel Abschluss der Behandlung, Verlegung in ein anderes Krankenhaus)c)implantatbezogene Entlassungsdiagnosen mit Haupt- und Nebendiagnosen unter Angabe der Lokalisation, auf die sich die Diagnosen beziehen, einschließlich Kodes aus der internationalen Klassifikation der Krankheiten unter Angabe der Version technische Daten der Meldung, insbesondere a)Datum und Zeit der Erstmeldungb)verwendete Meldesoftware und Version der Spezifikation der zu übermittelnden Daten Datum und Zeit der Erstmeldung verwendete Meldesoftware und Version der Spezifikation der zu übermittelnden Daten Angaben zum Aufenthalt in der Gesundheitseinrichtung a)das eindeutige Kennzeichen nach § 15 Absatz 1b)Art des Aufenthalts (ambulant, teilstationär, stationär)c)Datum der Aufnahme bei stationärem Aufenthalt, Datum der Behandlung bei ambulantem Aufenthalt das eindeutige Kennzeichen nach § 15 Absatz 1 Art des Aufenthalts (ambulant, teilstationär, stationär) Datum der Aufnahme bei stationärem Aufenthalt, Datum der Behandlung bei ambulantem Aufenthalt Angaben zur Patientin oder zum Patienten a)Alter in Jahrenb)Körpergrößec)Gewichtd)Geschlecht Alter in Jahren Körpergröße Gewicht Geschlecht Angaben zu jeder implantatbezogenen Maßnahme a)Datumb)bei mehreren implantatbezogenen Maßnahmen deren Reihenfolgec)Lokalisationd)OP-technische Aspekte wie Zugang und Technike)Art der implantatbezogenen Maßnahme nach § 2 Nummer 4 des Implantateregistergesetzesf)Grund der implantatbezogenen Maßnahmeg)Dringlichkeit der implantatbezogenen Maßnahmeh)klassifizierter allgemeiner gesundheitlicher Zustand des Patienteni)intraoperative Maßnahmenj)simultane risikomodifizierende Prozeduren, die über eine alleinige Implantateinbringung oder -entfernung hinausgehenk)bei Revision und Explantation erhobene Befundel)Kodes aus dem Operationen- und Prozedurenschlüssel, die der implantatbezogenen Maßnahme zugeordnet worden sind, unter Angabe der Version einschließlich möglicher Zusatzkennzeichenm)intra- und postoperative Komplikationen Datum bei mehreren implantatbezogenen Maßnahmen deren Reihenfolge Lokalisation OP-technische Aspekte wie Zugang und Technik Art der implantatbezogenen Maßnahme nach § 2 Nummer 4 des Implantateregistergesetzes Grund der implantatbezogenen Maßnahme Dringlichkeit der implantatbezogenen Maßnahme klassifizierter allgemeiner gesundheitlicher Zustand des Patienten intraoperative Maßnahmen simultane risikomodifizierende Prozeduren, die über eine alleinige Implantateinbringung oder -entfernung hinausgehen bei Revision und Explantation erhobene Befunde Kodes aus dem Operationen- und Prozedurenschlüssel, die der implantatbezogenen Maßnahme zugeordnet worden sind, unter Angabe der Version einschließlich möglicher Zusatzkennzeichen intra- und postoperative Komplikationen Angaben zu Vorbefunden, Vorbehandlungen und Vorerkrankungen, die in direktem Zusammenhang mit dem durchgeführten Eingriff stehen Einzelangaben zu den Implantaten a)Implantattypb)Herstellerc)Grobklassifikation des Artikelsd)Identifikationsmerkmale des Produkts nach Anlage 1 Ziffer I.2e)Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigene Identifikationsmerkmale der Serie oder Chargef)Angabe, ob es sich bei dem Artikel um ein spezialangefertigtes Implantat oder ein Implantat mit Sonderzulassung handeltg)Angabe, ob das Implantat eingesetzt oder entfernt wurde und ob ein zuvor eingesetztes Implantat funktionslos im Körper verbleibth)bei Explantation und funktionslosem Verbleib des Implantats im Körper Datum der Implantation Implantattyp Hersteller Grobklassifikation des Artikels Identifikationsmerkmale des Produkts nach Anlage 1 Ziffer I.2 Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigene Identifikationsmerkmale der Serie oder Charge Angabe, ob es sich bei dem Artikel um ein spezialangefertigtes Implantat oder ein Implantat mit Sonderzulassung handelt Angabe, ob das Implantat eingesetzt oder entfernt wurde und ob ein zuvor eingesetztes Implantat funktionslos im Körper verbleibt bei Explantation und funktionslosem Verbleib des Implantats im Körper Datum der Implantation Angaben zur Entlassung a)Datum der Entlassungb)Grund der Entlassung bei stationärer Behandlung (zum Beispiel Abschluss der Behandlung, Verlegung in ein anderes Krankenhaus)c)implantatbezogene Entlassungsdiagnosen mit Haupt- und Nebendiagnosen unter Angabe der Lokalisation, auf die sich die Diagnosen beziehen, einschließlich Kodes aus der internationalen Klassifikation der Krankheiten unter Angabe der Version Datum der Entlassung Grund der Entlassung bei stationärer Behandlung (zum Beispiel Abschluss der Behandlung, Verlegung in ein anderes Krankenhaus) implantatbezogene Entlassungsdiagnosen mit Haupt- und Nebendiagnosen unter Angabe der Lokalisation, auf die sich die Diagnosen beziehen, einschließlich Kodes aus der internationalen Klassifikation der Krankheiten unter Angabe der Version
+(Fundstelle: BGBl. I 2021, 4353 - 4354; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-II. Besondere Angaben für Brustimplantate 1.Angaben zur Patientin oder zum Patienten: Autoimmunerkrankungen2.Angaben zu den Operationen: a)Lage des Implantatsb)Verwendung azellulärer dermaler Matrices oder chirurgischer Netze mit –Hersteller–dem Hersteller und dem Produkt eigener einmaliger Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) und Katalog- oder Artikelnummer, Produktcode oder ähnlichen herstellereigenen Merkmalen–Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigenen Identifikationsmerkmalen der Serie oder Charge3.Angaben zu den Implantaten (auch bei Explantation): Form, Oberfläche, Füllung und Volumen4.Bei Explantation gegebenenfalls Art der Weiterbehandlung Angaben zur Patientin oder zum Patienten: Autoimmunerkrankungen Angaben zu den Operationen: a)Lage des Implantatsb)Verwendung azellulärer dermaler Matrices oder chirurgischer Netze mit –Hersteller–dem Hersteller und dem Produkt eigener einmaliger Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) und Katalog- oder Artikelnummer, Produktcode oder ähnlichen herstellereigenen Merkmalen–Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigenen Identifikationsmerkmalen der Serie oder Charge Lage des Implantats Verwendung azellulärer dermaler Matrices oder chirurgischer Netze mit –Hersteller–dem Hersteller und dem Produkt eigener einmaliger Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) und Katalog- oder Artikelnummer, Produktcode oder ähnlichen herstellereigenen Merkmalen–Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigenen Identifikationsmerkmalen der Serie oder Charge Hersteller dem Hersteller und dem Produkt eigener einmaliger Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) und Katalog- oder Artikelnummer, Produktcode oder ähnlichen herstellereigenen Merkmalen Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigenen Identifikationsmerkmalen der Serie oder Charge Angaben zu den Implantaten (auch bei Explantation): Form, Oberfläche, Füllung und Volumen Bei Explantation gegebenenfalls Art der Weiterbehandlung
+I. Allgemeine Angaben
 
-III. Besondere Angaben für Aortenklappen-Implantate 1.prä- und postoperative hämodynamische und anatomische Parameter (z. B. Druckgradient über der Aortenklappe, Blutrückfluss, Öffnungsfläche)2.Angaben zum postoperativen Gesundheitszustand einschließlich Medikation3.Lage der Aortenklappe nach Implantation prä- und postoperative hämodynamische und anatomische Parameter (z. B. Druckgradient über der Aortenklappe, Blutrückfluss, Öffnungsfläche) Angaben zum postoperativen Gesundheitszustand einschließlich Medikation Lage der Aortenklappe nach Implantation
+1. technische Daten der Meldung, insbesondere
+
+a) Datum und Zeit der Erstmeldung
+
+b) verwendete Meldesoftware und Version der Spezifikation der zu übermittelnden Daten
+
+2. Angaben zum Aufenthalt in der Gesundheitseinrichtung
+
+a) das eindeutige Kennzeichen nach § 15 Absatz 1
+
+b) Art des Aufenthalts (ambulant, teilstationär, stationär)
+
+c) Datum der Aufnahme bei stationärem Aufenthalt, Datum der Behandlung bei ambulantem Aufenthalt
+
+3. Angaben zur Patientin oder zum Patienten
+
+a) Alter in Jahren
+
+b) Körpergröße
+
+c) Gewicht
+
+d) Geschlecht
+
+4. Angaben zu jeder implantatbezogenen Maßnahme
+
+a) Datum
+
+b) bei mehreren implantatbezogenen Maßnahmen deren Reihenfolge
+
+c) Lokalisation
+
+d) OP-technische Aspekte wie Zugang und Technik
+
+e) Art der implantatbezogenen Maßnahme nach § 2 Nummer 4 des Implantateregistergesetzes
+
+f) Grund der implantatbezogenen Maßnahme
+
+g) Dringlichkeit der implantatbezogenen Maßnahme
+
+h) klassifizierter allgemeiner gesundheitlicher Zustand des Patienten
+
+i) intraoperative Maßnahmen
+
+j) simultane risikomodifizierende Prozeduren, die über eine alleinige Implantateinbringung oder -entfernung hinausgehen
+
+k) bei Revision und Explantation erhobene Befunde
+
+l) Kodes aus dem Operationen- und Prozedurenschlüssel, die der implantatbezogenen Maßnahme zugeordnet worden sind, unter Angabe der Version einschließlich möglicher Zusatzkennzeichen
+
+m) intra- und postoperative Komplikationen
+
+5. Angaben zu Vorbefunden, Vorbehandlungen und Vorerkrankungen, die in direktem Zusammenhang mit dem durchgeführten Eingriff stehen
+
+6. Einzelangaben zu den Implantaten
+
+a) Implantattyp
+
+b) Hersteller
+
+c) Grobklassifikation des Artikels
+
+d) Identifikationsmerkmale des Produkts nach Anlage 1 Ziffer I.2
+
+e) Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigene Identifikationsmerkmale der Serie oder Charge
+
+f) Angabe, ob es sich bei dem Artikel um ein spezialangefertigtes Implantat oder ein Implantat mit Sonderzulassung handelt
+
+g) Angabe, ob das Implantat eingesetzt oder entfernt wurde und ob ein zuvor eingesetztes Implantat funktionslos im Körper verbleibt
+
+h) bei Explantation und funktionslosem Verbleib des Implantats im Körper Datum der Implantation
+
+7. Angaben zur Entlassung
+
+a) Datum der Entlassung
+
+b) Grund der Entlassung bei stationärer Behandlung (zum Beispiel Abschluss der Behandlung, Verlegung in ein anderes Krankenhaus)
+
+c) implantatbezogene Entlassungsdiagnosen mit Haupt- und Nebendiagnosen unter Angabe der Lokalisation, auf die sich die Diagnosen beziehen, einschließlich Kodes aus der internationalen Klassifikation der Krankheiten unter Angabe der Version
+
+II. Besondere Angaben für Brustimplantate
+
+1. Angaben zur Patientin oder zum Patienten: Autoimmunerkrankungen
+
+2. Angaben zu den Operationen:
+
+a) Lage des Implantats
+
+b) Verwendung azellulärer dermaler Matrices oder chirurgischer Netze mit
+
+– Hersteller
+
+– dem Hersteller und dem Produkt eigener einmaliger Produktkennung nach dem UDI-System (UDI Device Identifier – UDI-DI) und Katalog- oder Artikelnummer, Produktcode oder ähnlichen herstellereigenen Merkmalen
+
+– Herstellungskennung nach dem UDI-System (UDI Production Identifier – UDI-PI) und herstellereigenen Identifikationsmerkmalen der Serie oder Charge
+
+3. Angaben zu den Implantaten (auch bei Explantation): Form, Oberfläche, Füllung und Volumen
+
+4. Bei Explantation gegebenenfalls Art der Weiterbehandlung
+
+III. Besondere Angaben für Aortenklappen-Implantate
+
+1. prä- und postoperative hämodynamische und anatomische Parameter (z. B. Druckgradient über der Aortenklappe, Blutrückfluss, Öffnungsfläche)
+
+2. Angaben zum postoperativen Gesundheitszustand einschließlich Medikation
+
+3. Lage der Aortenklappe nach Implantation

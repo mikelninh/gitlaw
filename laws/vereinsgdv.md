@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung des Gesetzes zur Regelung des öffentlichen
-Vereinsrechts (Vereinsgesetz)
+# Verordnung zur Durchführung des Gesetzes zur Regelung des öffentlichen Vereinsrechts (Vereinsgesetz)
 
 **Abkürzung:** VereinsGDV
 **Ausfertigungsdatum:** 1966-07-28
@@ -17,19 +16,19 @@ Auf Grund des § 19 des Gesetzes zur Regelung des öffentlichen Vereinsrechts (V
 
 (2) Bei der Bekanntgabe ist darauf hinzuweisen, daß
 
-1.
+1. das Verbot dem Verein zugestellt und im Bundesanzeiger sowie im amtlichen Mitteilungsblatt des Landes veröffentlicht worden oder nach § 16 des Vereinsgesetzes wirksam geworden ist,
 
-2.
+2. eine Zuwiderhandlung gegen das Verbot nach § 20 des Vereinsgesetzes mit Gefängnis bis zu einem Jahr oder mit Geldstrafe bestraft wird, sofern die Tat nicht nach den §§ 49b, 90a, 90b, 96a oder den §§ 129 bis 129b des Strafgesetzbuches, jeweils allein oder in Verbindung mit § 94 des Strafgesetzbuchs mit schwererer Strafe bedroht ist.
 
 ### § 2 — Registereintragung
 
 (1) Nach Eintritt der Vollziehbarkeit ist die Beschlagnahme in das Grundbuch, das Schiffsregister und das Schiffsbauregister einzutragen
 
-1.
+1. bei den Grundstücken, eingetragenen Schiffen und Schiffsbauwerken, als deren Eigentümer der Verein oder eine Teilorganisation eingetragen ist,
 
-2.
+2. bei den für den Verein oder eine Teilorganisation eingetragenen Rechten an Grundstücken, eingetragenen Schiffen oder Schiffsbauwerken oder an eingetragenen Rechten,
 
-3.
+3. bei den nach § 10 Abs. 1 Satz 3 des Vereinsgesetzes von der Beschlagnahme erfaßten Grundstücken, eingetragenen Schiffen oder Schiffsbauwerken sowie eingetragenen Rechten Dritter.
 
 (2) Die Eintragung erfolgt auf Ersuchen der Verbotsbehörde, der Vollzugsbehörde oder der Einziehungsbehörde. Sie erfolgt ferner auf Antrag des Verwalters (§ 10 Abs. 3 des Vereinsgesetzes); einer Bewilligung des von der Eintragung Betroffenen bedarf es nicht. Die Eintragung ist gebührenfrei.
 
@@ -77,11 +76,11 @@ Die Sicherstellung ist aufzuheben, wenn ihre Voraussetzungen weggefallen sind. D
 
 (2) Der Verwalter ist der Verbotsbehörde gegenüber verpflichtet, folgende Handlungen nur mit ihrer Zustimmung vorzunehmen:
 
-1.
+1. Weiterführung eines zum beschlagnahmten Vermögen gehörenden Geschäftsbetriebs,
 
-2.
+2. Herausgabe und Veräußerung beschlagnahmter Gegenstände,
 
-3.
+3. Anerkennung oder Erfüllung von Ansprüchen Dritter gegen den Verein.
 
 (3) Der Verwalter hat nach der Übernahme seines Amtes unverzüglich ein Verzeichnis der von der Beschlagnahme betroffenen Gegenstände und, wenn zu dem beschlagnahmten Vermögen ein Geschäftsbetrieb gehört, eine Bilanz aufzustellen und der Verbotsbehörde vorzulegen.
 
@@ -113,13 +112,13 @@ Ist kein Verwalter bestellt, hat die Vollzugsbehörde das beschlagnahmte Vermög
 
 Die Verbotsbehörde oder die Einziehungsbehörde setzt von dem nach § 11 Abs. 2 Satz 1 des Vereinsgesetzes erfolgten Rechtsübergang in Kenntnis
 
-1.
+1. die Schuldner des Vereins,
 
-2.
+2. die Eigentümer von Sachen, die nach § 11 Abs. 2 des Vereinsgesetzes von der Einziehung erfaßt werden,
 
-3.
+3. die Gläubiger und die Schuldner von Forderungen, die nach § 11 Abs. 2 des Vereinsgesetzes von der Einziehung erfaßt werden,
 
-4.
+4. die Inhaber sonstiger Rechte, die nach § 11 Abs. 2 des Vereinsgesetzes von der Einziehung erfaßt werden.
 
 ### § 14 — Einziehungsverfügung
 
@@ -129,11 +128,11 @@ Einziehungsverfügungen nach § 12 des Vereinsgesetzes sind schriftlich abzufass
 
 (1) Sind das Verbot und die Einziehung (§ 3 Abs. 1 Satz 2 des Vereinsgesetzes) unanfechtbar geworden, fordert die Verbotsbehörde oder die Einziehungsbehörde die Gläubiger des Vereins durch Veröffentlichung im Bundesanzeiger auf,
 
-1.
+1. ihre Forderungen bis zum Ablauf eines bestimmten Tages schriftlich unter Angabe des Betrages und des Grundes bei der auffordernden Behörde anzumelden,
 
-2.
+2. ein im Falle des Konkurses beanspruchtes Vorrecht anzugeben, soweit dieses Voraussetzung für eine vorzeitige Befriedigung nach § 16 Abs. 1 ist,
 
-3.
+3. nach Möglichkeit urkundliche Beweisstücke oder Abschriften hiervon beizufügen.
 
 (2) In der Aufforderung weist die Behörde darauf hin, daß Forderungen, die innerhalb der Ausschlußfrist nach Absatz 1 Nr. 1 nicht angemeldet werden, nach § 13 Abs. 1 Satz 3 des Vereinsgesetzes erlöschen.
 
@@ -151,8 +150,7 @@ Einziehungsverfügungen nach § 12 des Vereinsgesetzes sind schriftlich abzufass
 
 (2) Die Anordnung, daß ein nach § 11 Abs. 1 Satz 2 des Vereinsgesetzes eintretender Rechtsverlust unterbleibt oder von der Einziehung nach § 12 des Vereinsgesetzes abgesehen wird, ergeht durch schriftlichen Bescheid an den Betroffenen. Ergeht die Anordnung nach Eintritt des Rechtsverlustes oder nach erfolgter Einziehung, so hebt sie diese auf.
 
-### § 18 — Berichtigung des Grundbuchs, des Schiffsregisters und
-des Schiffsbauregisters
+### § 18 — Berichtigung des Grundbuchs, des Schiffsregisters und des Schiffsbauregisters
 
 (1) Werden durch eine wirksam gewordene Einziehung nach § 11 oder § 12 des Vereinsgesetzes Grundstücke oder Rechte erfaßt, die für den Verein, eine vom Verbot erfaßte Teilorganisation desselben oder den in § 12 des Vereinsgesetzes bezeichneten Dritten im Grundbuch eingetragen sind, ersucht die Verbotsbehörde oder die Einziehungsbehörde das Grundbuchamt um Berichtigung des Grundbuchs. Der Eintragung für den Verein, die Teilorganisation oder den Dritten steht es gleich, wenn ein Fall des § 39 Abs. 2 oder des § 40 Abs. 1 der Grundbuchordnung vorliegt. Die §§ 41 bis 43 der Grundbuchordnung bleiben unberührt.
 
@@ -164,13 +162,15 @@ des Schiffsbauregisters
 
 (1) Ausländervereine, die ihren Sitz im Geltungsbereich des Vereinsgesetzes haben, sind innerhalb von zwei Wochen nach ihrer Gründung bei der für ihren Sitz zuständigen Behörde anzumelden. Zur Anmeldung verpflichtet sind der Vorstand oder, wenn der Verein keinen Vorstand hat, die zur Vertretung berechtigten Mitglieder. Ausländervereine, die bei Inkrafttreten dieser Verordnung bereits bestehen, haben die Anmeldung innerhalb eines Monats nach Inkrafttreten dieser Verordnung vorzunehmen.
 
-(2) Die Anmeldung hat zu enthalten Die zur Anmeldung verpflichteten Personen haben der zuständigen Behörde jede Änderung der in Satz 1 genannten Angaben sowie die Auflösung des Vereins innerhalb von zwei Wochen mitzuteilen.
+(2) Die Anmeldung hat zu enthalten
 
-1.
+1. die Satzung oder, wenn der Verein keine Satzung hat, Angaben über Name, Sitz und Zweck des Vereins,
 
-2.
+2. Namen und Anschriften der Vorstandsmitglieder oder der zur Vertretung berechtigten Personen,
 
-3.
+3. Angaben, in welchen Ländern der Verein Teilorganisationen hat.
+
+Die zur Anmeldung verpflichteten Personen haben der zuständigen Behörde jede Änderung der in Satz 1 genannten Angaben sowie die Auflösung des Vereins innerhalb von zwei Wochen mitzuteilen.
 
 (3) Ausländervereine, deren Zweck auf einen wirtschaftlichen Geschäftsbetrieb gerichtet ist, sind zur Anmeldung nur verpflichtet, wenn sie von der nach Absatz 1 Satz 1 zuständigen Behörde dazu aufgefordert werden.
 
@@ -180,13 +180,13 @@ des Schiffsbauregisters
 
 (1) Ausländervereine mit Sitz im Geltungsbereich des Vereinsgesetzes haben der nach § 19 Abs. 1 Satz 1 zuständigen Behörde auf Verlangen Auskunft zu geben
 
-1.
+1. über ihre Tätigkeit;
 
-2.
+2. wenn sie sich politisch betätigen,
 
-a)
+a) über Namen und Anschrift ihrer Mitglieder,
 
-b)
+b) über Herkunft und Verwendung ihrer Mittel.
 
 (2) Die Auskunftspflicht obliegt den in § 19 Abs. 1 Satz 2 bezeichneten Personen.
 

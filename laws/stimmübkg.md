@@ -1,5 +1,4 @@
-# Gesetz zum Europäischen Übereinkommen vom 16. Mai 1972 über
-Staatenimmunität
+# Gesetz zum Europäischen Übereinkommen vom 16. Mai 1972 über Staatenimmunität
 
 **Abkürzung:** StImmÜbkG
 **Ausfertigungsdatum:** 1990-01-22

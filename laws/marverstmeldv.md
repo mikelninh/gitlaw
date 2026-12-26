@@ -30,7 +30,11 @@ Auf Grund des § 4d Absatz 9 des Finanzdienstleistungsaufsichtsgesetzes vom 22. 
 
 1. getrennt von den allgemeinen Kommunikationskanälen der Bundesanstalt, einschließlich der Kommunikationskanäle, über die die Bundesanstalt in ihren allgemeinen Arbeitsabläufen intern und mit Dritten kommuniziert, verlaufen,
 
-2. so gestaltet, eingerichtet und betrieben werden, dass a)die Vollständigkeit, Integrität und Vertraulichkeit der Informationen innerhalb der Bundesanstalt gewährleistet ist undb)der Zugang zu den speziellen Kommunikationskanälen durch nicht befugte Beschäftigte der Bundesanstalt verhindert wird, und die Vollständigkeit, Integrität und Vertraulichkeit der Informationen innerhalb der Bundesanstalt gewährleistet ist und der Zugang zu den speziellen Kommunikationskanälen durch nicht befugte Beschäftigte der Bundesanstalt verhindert wird, und
+2. so gestaltet, eingerichtet und betrieben werden, dass
+
+a) die Vollständigkeit, Integrität und Vertraulichkeit der Informationen innerhalb der Bundesanstalt gewährleistet ist und
+
+b) der Zugang zu den speziellen Kommunikationskanälen durch nicht befugte Beschäftigte der Bundesanstalt verhindert wird, und
 
 3. die Speicherung entsprechend den Dokumentationspflichten gemäß § 5 gewährleisten.
 
@@ -52,9 +56,19 @@ Auf Grund des § 4d Absatz 9 des Finanzdienstleistungsaufsichtsgesetzes vom 22. 
 
 (2) Die Informationen müssen mindestens die folgenden Elemente umfassen:
 
-1. Informationen über die speziellen Kommunikationskanäle für die Entgegennahme einer Verstoßmeldung sowie für die Folgekommunikation einschließlich: a)der Telefonnummern jeweils mit der Angabe, ob die Gespräche bei Nutzung der jeweiligen Anschlüsse aufgezeichnet werden können oder nicht sowieb)der E-Mail-Adressen und Postanschriften der speziellen Beschäftigten, der Telefonnummern jeweils mit der Angabe, ob die Gespräche bei Nutzung der jeweiligen Anschlüsse aufgezeichnet werden können oder nicht sowie der E-Mail-Adressen und Postanschriften der speziellen Beschäftigten,
+1. Informationen über die speziellen Kommunikationskanäle für die Entgegennahme einer Verstoßmeldung sowie für die Folgekommunikation einschließlich:
 
-2. Informationen über das bei Verstoßmeldungen angewendete Verfahren, insbesondere a)einen Hinweis darauf, dass Verstoßmeldungen auch anonym eingereicht werden können,b)Informationen über die Art und Weise, in der die Bundesanstalt eine meldende Person auffordern kann, die gemeldeten Informationen genauer zu fassen oder zusätzliche Informationen zu liefern, sowiec)Informationen über Art, Inhalt und Zeitrahmen der Rückmeldung über das Ergebnis einer Verstoßmeldung an die meldende Person, einen Hinweis darauf, dass Verstoßmeldungen auch anonym eingereicht werden können, Informationen über die Art und Weise, in der die Bundesanstalt eine meldende Person auffordern kann, die gemeldeten Informationen genauer zu fassen oder zusätzliche Informationen zu liefern, sowie Informationen über Art, Inhalt und Zeitrahmen der Rückmeldung über das Ergebnis einer Verstoßmeldung an die meldende Person,
+a) der Telefonnummern jeweils mit der Angabe, ob die Gespräche bei Nutzung der jeweiligen Anschlüsse aufgezeichnet werden können oder nicht sowie
+
+b) der E-Mail-Adressen und Postanschriften der speziellen Beschäftigten,
+
+2. Informationen über das bei Verstoßmeldungen angewendete Verfahren, insbesondere
+
+a) einen Hinweis darauf, dass Verstoßmeldungen auch anonym eingereicht werden können,
+
+b) Informationen über die Art und Weise, in der die Bundesanstalt eine meldende Person auffordern kann, die gemeldeten Informationen genauer zu fassen oder zusätzliche Informationen zu liefern, sowie
+
+c) Informationen über Art, Inhalt und Zeitrahmen der Rückmeldung über das Ergebnis einer Verstoßmeldung an die meldende Person,
 
 3. Informationen über die für Verstoßmeldungen geltenden Vertraulichkeitsbestimmungen nach § 4d Absatz 3 bis 5 des Finanzdienstleistungsaufsichtsgesetzes, einschließlich einer detaillierten Beschreibung der Umstände, unter denen die vertraulichen Daten einer meldenden Person nach den Artikeln 27 bis 29 der Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.06.2014, S. 1; L 287 vom 21.10.2016, S. 320; L 306 vom 15.11.2016, S. 43; L 348 vom 21.12.2016, S. 83), die zuletzt durch die Verordnung (EU) 2019/2115 (ABl. L 320 vom 11.12.2019, S. 1) geändert worden ist, offengelegt werden könnten,
 
@@ -121,6 +135,8 @@ Auf Grund des § 4d Absatz 9 des Finanzdienstleistungsaufsichtsgesetzes vom 22. 
 2. nachdem die meldende Person in die Weitergabe der ihre Identität betreffender Daten eingewilligt hat oder
 
 3. nach den Artikeln 27 bis 29 der Verordnung (EU) Nr. 596/2014.
+
+Im Falle einer Weitergabe im Sinne des Satzes 1 Nummer 1 informiert die Bundesanstalt die meldende Person über die Weitergabe. Die Information der meldenden Person nach Satz 2 unterbleibt, wenn die Strafverfolgungsbehörde, die zuständige Behörde oder das Gericht der Bundesanstalt mitgeteilt haben, dass durch diese Information die entsprechenden Ermittlungen, Untersuchungen oder Gerichtsverfahren gefährdet würden. Der meldenden Person sind mit der Information zugleich die Gründe für die Weitergabe bekannt zu geben. Ist die Verstoßmeldung anonym erfolgt, steht dies einer Weitergabe der Verstoßmeldung nicht entgegen.
 
 (3) In Fällen, in denen die meldende Person beispielsweise aufgrund einer außergewöhnlichen Bedrohungslage besonders gefährdet ist, sollen die speziellen Beschäftigten im Sinne des § 1 geeignete Maßnahmen ergreifen, um die Identität der meldenden Person oder die Informationen, aus denen mittelbar oder unmittelbar die Identität abgeleitet werden kann, auch innerhalb der Bundesanstalt zu schützen.
 

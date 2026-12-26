@@ -18,6 +18,8 @@ Im Sinne dieser Verordnung ist
 
 2. "Wechselkurs" der Wert einer Fremdwährungseinheit, wie er sich auf der Grundlage der aktuellen, von der Europäischen Zentralbank täglich veröffentlichten Euro-Referenzkurse ergibt.
 
+Bei der Umrechnung von Währungen, für die kein Euro-Referenzkurs veröffentlicht wird, sind die aktuellen Mittelkurse aus feststellbaren An- und Verkaufskursen zugrunde zu legen.
+
 ### § 2 — Barwertdeckungsrechnung
 
 Die Barwerte der im Umlauf befindlichen Hypothekenpfandbriefe, Öffentlichen Pfandbriefe, Schiffspfandbriefe und Flugzeugpfandbriefe (Pfandbriefe) und der zu ihrer Deckung verwendeten Werte sind für jede Pfandbriefgattung gesondert bankarbeitstäglich zu ermitteln und abzugleichen. Der Abgleich ist durch Abzug des Barwertes der im Umlauf befindlichen Pfandbriefe einer Gattung vom Barwert der zu ihrer Deckung verwendeten Werte vorzunehmen. Ergibt sich hieraus ein negativer Betrag, ist dieser unverzüglich in Form zusätzlicher Deckungswerte barwertig auszugleichen.
@@ -48,7 +50,15 @@ Die Pfandbriefbank hat sicherzustellen, dass die barwertige Deckung nach § 4 Ab
 
 (2) Die Berechnung der nach Absatz 1 vorzunehmenden Abschläge oder Aufschläge muss nach einem statischen oder einem dynamischen Ansatz erfolgen. Das einmal gewählte Verfahren ist durchgehend für alle Berechnungen anzuwenden.
 
-1. Für den statischen Ansatz sind auf die aktuellen Wechselkurse der jeweiligen Fremdwährungseinheit folgende prozentuale Abschläge oder Aufschläge vorzunehmen:a)10 Prozent bei Währungen anderer Mitgliedstaaten der Europäischen Union, anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz,b)(weggefallen)c)20 Prozent bei den Währungen der Vereinigten Staaten von Amerika, Kanada, Vereinigtes Königreich Großbritannien und Nordirland und Japan,d)mindestens 25 Prozent bei Währungen sonstiger Staaten. 10 Prozent bei Währungen anderer Mitgliedstaaten der Europäischen Union, anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz, (weggefallen) 20 Prozent bei den Währungen der Vereinigten Staaten von Amerika, Kanada, Vereinigtes Königreich Großbritannien und Nordirland und Japan, mindestens 25 Prozent bei Währungen sonstiger Staaten.
+1. Für den statischen Ansatz sind auf die aktuellen Wechselkurse der jeweiligen Fremdwährungseinheit folgende prozentuale Abschläge oder Aufschläge vorzunehmen:
+
+a) 10 Prozent bei Währungen anderer Mitgliedstaaten der Europäischen Union, anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz,
+
+b) (weggefallen)
+
+c) 20 Prozent bei den Währungen der Vereinigten Staaten von Amerika, Kanada, Vereinigtes Königreich Großbritannien und Nordirland und Japan,
+
+d) mindestens 25 Prozent bei Währungen sonstiger Staaten.
 
 2. Für den dynamischen Ansatz ist die Standardabweichung der Tagesdifferenzen der logarithmierten jeweiligen Wechselkurse auf Basis des historischen Beobachtungszeitraumes der vorherigen 250 Bankarbeitstage zu bestimmen. Die Standardabweichung des jeweiligen Wechselkurses ist anschließend unter Zugrundelegung eines einseitigen Konfidenzniveaus von 99 Prozent und einer Haltedauer des Portfolios von 6 Monaten mit dem Faktor 2,33 und der Quadratwurzel aus 125 zu multiplizieren. Der sich ergebende Wert ist mit dem aktuellen Wechselkurs der jeweiligen Fremdwährung zu multiplizieren. Das Ergebnis entspricht dem Abschlag oder Aufschlag, der auf den aktuellen Wechselkurs vorzunehmen ist.
 
@@ -61,6 +71,8 @@ Die Pfandbriefbank hat sicherzustellen, dass die barwertige Deckung nach § 4 Ab
 2. das Verfahren zur Ermittlung der Standardabweichung sowie das Interpolationsverfahren nach § 5 Abs. 1 Nr. 2 und
 
 3. das Verfahren zur Ermittlung der Standardabweichung nach § 6 Abs. 2 Nr. 2
+
+zu dokumentieren.
 
 (2) Die Dokumentationen sind von der Pfandbriefbank dauerhaft aufzubewahren.
 
@@ -76,4 +88,8 @@ Die Pfandbriefbank darf das von ihr einmal gewählte Berechnungsverfahren nur mi
 
 ### § 10 — Inkrafttreten, Außerkrafttreten
 
-Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig treten außer Kraft:
+
+1. die Pfandbrief-Barwertverordnung vom 19. Dezember 2003 (BGBl. I S. 2815) und
+
+2. die Hypothekenpfandbrief-Barwertverordnung vom 19. Dezember 2003 (BGBl. I S. 2818).

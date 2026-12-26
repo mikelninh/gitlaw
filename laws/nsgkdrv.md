@@ -103,6 +103,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 
 4. zur Verlegung und zum Betrieb von unterseeischen Kabeln
 
+innerhalb des Naturschutzgebietes sind vor ihrer Zulassung oder Durchführung auf ihre Verträglichkeit mit dem Schutzzweck nach § 3 Absatz 3 bis 5 zu prüfen.
+
 (2) Projekte im Sinne des Absatzes 1 sind zulässig, wenn sie nach § 34 Absatz 2 des Bundesnaturschutzgesetzes nicht zu erheblichen Beeinträchtigungen der für den Schutzzweck nach § 3 Absatz 3 bis 5 maßgeblichen Bestandteile des Gebietes führen können oder die Anforderungen nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes erfüllen.
 
 (3) Der Projektträger hat die zur Prüfung nach den Absätzen 1 und 2 erforderlichen Unterlagen vorzulegen.
@@ -116,6 +118,8 @@ Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließ
 2. Bohrungen im Festlandsockel, die Verwendung von Sprengstoffen, den Einsatz von Luftpulsern oder die Zuführung von Schadstoffen in die Meeresumwelt vorsehen oder
 
 3. von unmittelbarer Bedeutung für die Erforschung und Ausbeutung der lebenden oder nicht lebenden Ressourcen sind,
+
+gelten die Absätze 1 bis 3 entsprechend.
 
 (6) Für Pläne, die bei behördlichen Entscheidungen zu beachten oder zu berücksichtigen sind, gelten die Absätze 1 bis 4 entsprechend. Bei der Aufstellung, Änderung, Ergänzung oder Aufhebung von Raumordnungsplänen nach § 17 Absatz 3 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), das zuletzt durch Artikel 2 Absatz 15 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2808) geändert worden ist, erfolgt die Verträglichkeitsprüfung nach Maßgabe des § 7 Absatz 6 des Raumordnungsgesetzes.
 
@@ -161,4 +165,47 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 2 Absatz 2 und 4)
 
-### Anlage 2 — (zu § 2 Absatz 5)
+(Fundstelle: BGBl. I 2017, 3414)
+
+Abschnitt A
+
+Geographische Koordinaten des Naturschutzgebietes „Kadetrinne“
+
+| KDR1 | 54° 24' 37,8" N | 12° 06' 39,3" E |
+| --- | --- | --- |
+| KDR2 | 54° 26' 52,2" N | 12° 09' 19,2" E |
+| KDR3 | 54° 30' 37,4" N | 12° 13' 47,7" E |
+| KDR4 | 54° 36' 21,3" N | 12° 20' 39,5" E |
+| KDR5 | 54° 37' 09,3" N | 12° 21' 37,2" E |
+| KDR6 | 54° 36' 20,6" N | 12° 23' 42,2" E |
+| KDR7 | 54° 35' 44,6" N | 12° 22' 10,3" E |
+| KDR8 | 54° 29' 05,2" N | 12° 16' 55,7" E |
+| KDR9 | 54° 25' 04,9" N | 12° 12' 45,1" E |
+| KDR10 | 54° 23' 04,7" N | 12° 09' 08,8" E |
+| KDR1 | 54° 24' 37,8" N | 12° 06' 39,3" E |
+
+Abschnitt B
+
+Geographische Koordinaten der Zone 1
+
+| KDR2 | 54° 26' 52,2" N | 12° 09' 19,2" E |
+| --- | --- | --- |
+| KDR3 | 54° 30' 37,4" N | 12° 13' 47,7" E |
+| KDR8 | 54° 29' 05,2" N | 12° 16' 55,7" E |
+| KDR9 | 54° 25' 04,9" N | 12° 12' 45,1" E |
+| KDR2 | 54° 26' 52,2" N | 12° 09' 19,2" E |
+
+Abschnitt C
+
+Geographische Koordinaten der Zone 2
+
+| KDR3 | 54° 30' 37,4" N | 12° 13' 47,7" E |
+| --- | --- | --- |
+| KDR4 | 54° 36' 21,3" N | 12° 20' 39,6" E |
+| KDR7 | 54° 35' 44,6" N | 12° 22' 10,3" E |
+| KDR8 | 54° 29' 05,2" N | 12° 16' 55,7" E |
+| KDR3 | 54° 30' 37,4" N | 12° 13' 47,7" E |
+
+### Anlage 2 — (zu § 2 Absatz 5) Übersichtskarte des Naturschutzgebietes
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 63 v. 27.9.2017)

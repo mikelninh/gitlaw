@@ -37,7 +37,11 @@ Diese Verordnung enthält nähere Bestimmungen über die Form von und die erford
 
 5. falls der Meldende ein behördliches Auskunftsersuchen erhalten hat, ein Zusammenhang mit dem Sachverhalt besteht und keine Offenbarungsverbote entgegenstehen, die Nennung der Behörde und des Aktenzeichens,
 
-6. bei Verpflichteten gemäß § 2 Absatz 1 Nummer 1 bis 9 des Geldwäschegesetzes, a)falls der Verpflichtete wegen des Sachverhalts eine Meldung gemäß Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 bei der Bundesanstalt für Finanzdienstleistungsaufsicht abgegeben hat, das Bezugskennzeichen der Bundesanstalt für Finanzdienstleistungsaufsicht,b)falls der Verpflichtete beabsichtigt, wegen des Sachverhalts eine Meldung gemäß Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 bei der Bundesanstalt für Finanzdienstleistungsaufsicht abzugeben, einen Hinweis auf diese Absicht. falls der Verpflichtete wegen des Sachverhalts eine Meldung gemäß Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 bei der Bundesanstalt für Finanzdienstleistungsaufsicht abgegeben hat, das Bezugskennzeichen der Bundesanstalt für Finanzdienstleistungsaufsicht, falls der Verpflichtete beabsichtigt, wegen des Sachverhalts eine Meldung gemäß Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 bei der Bundesanstalt für Finanzdienstleistungsaufsicht abzugeben, einen Hinweis auf diese Absicht.
+6. bei Verpflichteten gemäß § 2 Absatz 1 Nummer 1 bis 9 des Geldwäschegesetzes,
+
+a) falls der Verpflichtete wegen des Sachverhalts eine Meldung gemäß Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 bei der Bundesanstalt für Finanzdienstleistungsaufsicht abgegeben hat, das Bezugskennzeichen der Bundesanstalt für Finanzdienstleistungsaufsicht,
+
+b) falls der Verpflichtete beabsichtigt, wegen des Sachverhalts eine Meldung gemäß Artikel 16 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 bei der Bundesanstalt für Finanzdienstleistungsaufsicht abzugeben, einen Hinweis auf diese Absicht.
 
 (2) Die Meldung muss eine Sachverhaltsdarstellung enthalten und darin die Tatsachen beschreiben, aus denen sich die Meldepflicht gemäß § 43 Absatz 1 Satz 1 oder § 44 des Geldwäschegesetzes ergibt. Zu den erforderlichen Angaben gehören bei Meldungen von Verpflichteten insbesondere:
 
@@ -63,15 +67,53 @@ Diese Verordnung tritt am 1. März 2026 in Kraft.
 
 ### Anlage — (zu § 3 Absatz 3)
 
+(Fundstelle: BGBl. 2025 I Nr. 200, S. 4 - 5)
+
+A) Allgemeine Angaben
+
 1. Bei einer Geschäftsbeziehung: Datum des Beginns und der etwaigen Beendigung der Geschäftsbeziehung,
 
-2. bei einem Konto: a)gegenwärtige und frühere Kontoinhaber,b)gegenwärtige und frühere Verfügungsberechtigte,c)kontoführendes Institut,d)Kontonummer, bei Zahlungskonten gemäß § 1 Absatz 17 des Zahlungsdiensteaufsichtsgesetzes in Form der internationalen Nummer des Zahlungskontos (IBAN),e)Kontoart,f)Währung, in der das Konto geführt wird,g)Datum der Eröffnung und gegebenenfalls der Auflösung des Kontos,h)letzter Kontostand, gegenwärtige und frühere Kontoinhaber, gegenwärtige und frühere Verfügungsberechtigte, kontoführendes Institut, Kontonummer, bei Zahlungskonten gemäß § 1 Absatz 17 des Zahlungsdiensteaufsichtsgesetzes in Form der internationalen Nummer des Zahlungskontos (IBAN), Kontoart, Währung, in der das Konto geführt wird, Datum der Eröffnung und gegebenenfalls der Auflösung des Kontos, letzter Kontostand,
+2. bei einem Konto:
+
+a) gegenwärtige und frühere Kontoinhaber,
+
+b) gegenwärtige und frühere Verfügungsberechtigte,
+
+c) kontoführendes Institut,
+
+d) Kontonummer, bei Zahlungskonten gemäß § 1 Absatz 17 des Zahlungsdiensteaufsichtsgesetzes in Form der internationalen Nummer des Zahlungskontos (IBAN),
+
+e) Kontoart,
+
+f) Währung, in der das Konto geführt wird,
+
+g) Datum der Eröffnung und gegebenenfalls der Auflösung des Kontos,
+
+h) letzter Kontostand,
 
 3. bei einem Schließfach: Inhaber und Schließfachnummer,
 
 4. Angaben zu Vermögensgegenständen im Sinne des § 1 Absatz 7 des Geldwäschegesetzes,
 
-5. bei einer Immobilie im Sinne des § 1 Absatz 7a des Geldwäschegesetzes: a)Grundbuchamt,b)Grundbuchblatt,c)aus dem Bestandsverzeichnis des Grundbuchblattes: aa)laufende Nummer der Immobilie,bb)Gemarkung, Flur und Flurstück,cc)Wirtschaftsart und Lage,dd)Größe,d)Kaufpreis. Grundbuchamt, Grundbuchblatt, aus dem Bestandsverzeichnis des Grundbuchblattes: aa)laufende Nummer der Immobilie,bb)Gemarkung, Flur und Flurstück,cc)Wirtschaftsart und Lage,dd)Größe, laufende Nummer der Immobilie, Gemarkung, Flur und Flurstück, Wirtschaftsart und Lage, Größe, Kaufpreis.
+5. bei einer Immobilie im Sinne des § 1 Absatz 7a des Geldwäschegesetzes:
+
+a) Grundbuchamt,
+
+b) Grundbuchblatt,
+
+c) aus dem Bestandsverzeichnis des Grundbuchblattes:
+
+aa) laufende Nummer der Immobilie,
+
+bb) Gemarkung, Flur und Flurstück,
+
+cc) Wirtschaftsart und Lage,
+
+dd) Größe,
+
+d) Kaufpreis.
+
+B) Zusätzliche Angaben bei Transaktionen im Sinne des § 1 Absatz 5 des Geldwäschegesetzes
 
 1. Transaktionsnummer, im Fall mehrerer in einer Meldung zusammengefasster Transaktionen für jede Transaktion gesondert, bei Transaktionen mit Kryptowerten im Sinne des § 1 Absatz 29 des Geldwäschegesetzes tritt an die Stelle der Transaktionsnummer die Transaktionsidentifikationsnummer als Transaction-ID,
 
@@ -89,11 +131,27 @@ Diese Verordnung tritt am 1. März 2026 in Kraft.
 
 8. Art des Vermögenswertes, der Gegenstand der Transaktion ist oder mit ihr im Zusammenhang steht,
 
-9. bei Transaktionen mit dem Verfahren der Society for Worldwide Interbank Financial Telecommunication (SWIFT): a)kontoführendes Institut,b)in fortlaufender Schreibweise ohne Leerzeichen, aa)internationale Nummer eines Zahlungskontos des Zahlungsdienstnutzers,bb)internationale Bankleitzahl (Business Identifier Code – BIC), kontoführendes Institut, in fortlaufender Schreibweise ohne Leerzeichen, aa)internationale Nummer eines Zahlungskontos des Zahlungsdienstnutzers,bb)internationale Bankleitzahl (Business Identifier Code – BIC), internationale Nummer eines Zahlungskontos des Zahlungsdienstnutzers, internationale Bankleitzahl (Business Identifier Code – BIC),
+9. bei Transaktionen mit dem Verfahren der Society for Worldwide Interbank Financial Telecommunication (SWIFT):
 
-10. bei Transaktionen mit anderen Kontonummernsystemen als SWIFT: a)kontoführendes Institut,b)Kontonummer,c)Bankleitzahl, kontoführendes Institut, Kontonummer, Bankleitzahl,
+a) kontoführendes Institut,
+
+b) in fortlaufender Schreibweise ohne Leerzeichen,
+
+aa) internationale Nummer eines Zahlungskontos des Zahlungsdienstnutzers,
+
+bb) internationale Bankleitzahl (Business Identifier Code – BIC),
+
+10. bei Transaktionen mit anderen Kontonummernsystemen als SWIFT:
+
+a) kontoführendes Institut,
+
+b) Kontonummer,
+
+c) Bankleitzahl,
 
 11. Herkunfts- und Zielland der Transaktion (soweit nicht bereits aus Nummer 9 oder 10 ersichtlich).
+
+C) Zusätzliche Angaben bei Kryptowerten im Sinne des § 1 Absatz 29 des Geldwäschegesetzes
 
 1. Name des Anbieters von Kryptowerte-Dienstleistungen gemäß Artikel 3 Nummer 15 der Verordnung (EU) 2023/1114,
 
@@ -101,4 +159,8 @@ Diese Verordnung tritt am 1. März 2026 in Kraft.
 
 3. weitere Informationen zur Unterscheidung unterschiedlicher Kryptowertekonten,
 
-4. bei einem Kryptowertetransfer im Sinne des § 1 Absatz 30 des Geldwäschegesetzes: a)Blockchain-Transactions-ID,b)Transaktionsbetrag in Einheiten des Kryptowertes und des Wechselkurses. Blockchain-Transactions-ID, Transaktionsbetrag in Einheiten des Kryptowertes und des Wechselkurses.
+4. bei einem Kryptowertetransfer im Sinne des § 1 Absatz 30 des Geldwäschegesetzes:
+
+a) Blockchain-Transactions-ID,
+
+b) Transaktionsbetrag in Einheiten des Kryptowertes und des Wechselkurses.

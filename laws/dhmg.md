@@ -68,6 +68,8 @@ Organe der Stiftung sind
 
 3. den Ländern, davon ein Mitglied vom Land Berlin.
 
+Für jedes Mitglied ist für den Fall der Verhinderung ein stellvertretendes Mitglied zu entsenden. Die vom Deutschen Bundestag entsandten Mitglieder und stellvertretenden Mitglieder müssen während der gesamten Zeit der Entsendung Abgeordnete des Deutschen Bundestages sein. Ist auch das stellvertretende Mitglied verhindert, kann das Stimmrecht von einem anderen Mitglied oder stellvertretenden Mitglied des Kuratoriums ausgeübt werden.
+
 (3) Die entsendungsberechtigten Stellen können jedes von ihnen entsandte Mitglied oder stellvertretende Mitglied abberufen. Scheidet ein Mitglied oder ein stellvertretendes Mitglied aus, so ist für die bis zum Ablauf der fünf Jahre verbleibende Zeit ein neues Mitglied oder ein neues stellvertretendes Mitglied zu entsenden.
 
 (4) Das Kuratorium wählt den Vorsitz aus den von der Bundesregierung entsandten Mitgliedern; den stellvertretenden Vorsitz hat das vom Land Berlin entsandte Mitglied inne.
@@ -184,6 +186,8 @@ Unter dem Namen „Stiftung Flucht, Vertreibung, Versöhnung“ wird mit Inkraft
 
 2. der wissenschaftliche Beraterkreis.
 
+Die Mitglieder des Stiftungsrates und des wissenschaftlichen Beraterkreises sind ehrenamtlich tätig.
+
 (2) Die unselbständige Stiftung hat eine Direktorin oder einen Direktor.
 
 ### § 19 — Stiftungsrat
@@ -199,6 +203,8 @@ Unter dem Namen „Stiftung Flucht, Vertreibung, Versöhnung“ wird mit Inkraft
 3. sechs Mitglieder durch den Bund der Vertriebenen e. V.,
 
 4. je zwei Mitglieder durch die Evangelische Kirche in Deutschland, die Katholische Kirche in Deutschland und den Zentralrat der Juden in Deutschland.
+
+Für jedes Mitglied ist für den Fall der Verhinderung ein stellvertretendes Mitglied vorzuschlagen. Die vom Deutschen Bundestag vorgeschlagenen Mitglieder und stellvertretenden Mitglieder müssen Abgeordnete des Deutschen Bundestages sein.
 
 (3) Die oder der Beauftragte der Bundesregierung für Kultur und Medien leitet die Vorschläge nach Absatz 2 Satz 1 Nummer 2 bis 4 und Satz 2 mit einem entsprechenden Antrag zur Wahl der Präsidentin oder dem Präsidenten des Deutschen Bundestages zu. Der Deutsche Bundestag wählt auf Grund der Vorschläge nach Absatz 2 Satz 1 Nummer 1 bis 4 und Satz 2 die Mitglieder und stellvertretenden Mitglieder. Der Wahl liegt ein Gesamtvorschlag zugrunde, der nur als Ganzes angenommen oder abgelehnt werden kann. Die Präsidentin oder der Präsident des Deutschen Bundestages teilt das Ergebnis der Wahl der oder dem Beauftragten der Bundesregierung für Kultur und Medien mit.
 

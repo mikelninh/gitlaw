@@ -50,3 +50,5 @@ Für besondere Fälle bleibt vorbehalten, im Einzelfall die Befugnisse nach den 
 Diese Anordnung tritt mit Wirkung vom 2. August 2022 in Kraft.
 
 ### Schlussformel
+
+Die Bundesministerin für Wohnen, Stadtentwicklung und Bauwesen

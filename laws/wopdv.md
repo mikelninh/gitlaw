@@ -2,7 +2,8 @@
 
 **Abkürzung:** WoPDV
 **Ausfertigungsdatum:** 1955-09-08
-**Stand:** Neugefasst durch Bek. v. 30.10.1997 I 2684;
+**Stand:** zuletzt geändert durch Art. 9 V v. 25.6.2020 I 1495
+**Hinweis:** Neugefasst durch Bek. v. 30.10.1997 I 2684;
 
 ---
 
@@ -52,6 +53,8 @@ Werden Bausparverträge auf eine andere Bausparkasse übertragen und verpflichte
 
 2. die für die Zusatzförderung nach § 10 Abs. 2 des Gesetzes erforderlichen Voraussetzungen nicht erfüllt werden.
 
+Bereits ausgezahlte Prämien sind an die Bausparkasse oder an das zuständige Finanzamt zurückzuzahlen. Bei einer Teilrückzahlung von Beiträgen kann der Bausparer bestimmen, welche Beiträge als zurückgezahlt gelten sollen. Das gilt auch, wenn die Bausparsumme zum Teil ausgezahlt oder die ausgezahlte Bausparsumme teilweise schädlich verwendet wird oder Ansprüche aus dem Vertrag zum Teil abgetreten oder beliehen werden.
+
 (2) Absatz 1 ist nicht anzuwenden, wenn unschädlich nach § 2 Abs. 2 Satz 2 bis 6 sowie Abs. 3 Satz 2 und 3 des Gesetzes verfügt worden ist. Beabsichtigt im Fall des § 2 Abs. 2 Satz 1 Nr. 2 oder Abs. 3 Satz 2 Nr. 2 des Gesetzes der Abtretungsempfänger im Zeitpunkt der Abtretung der Ansprüche aus dem Bausparvertrag eine unverzügliche und unmittelbare Verwendung zum Wohnungsbau für den Abtretenden oder dessen Angehörige (§ 15 der Abgabenordnung), so ist die Prämie dem Abtretenden auszuzahlen oder die Rückforderung bereits ausgezahlter Prämien auszusetzen, wenn der Abtretende eine Erklärung des Abtretungsempfängers über die Verwendungsabsicht beibringt.
 
 ## 2.: Bau- und Wohnungsgenossenschaften
@@ -64,6 +67,8 @@ Bau- und Wohnungsgenossenschaften im Sinne des § 2 Absatz 1 Nummer 2 des Gesetz
 
 2. die Verwaltung, Bestandserhaltung oder Modernisierung von Wohnungen, die von den Mitgliedern genutzt werden.
 
+Bei neu gegründeten Genossenschaften reicht es in den ersten drei Jahren ihres Bestehens für die tatsächliche Geschäftstätigkeit aus, wenn die Genossenschaft unverzüglich mit dem Bau oder dem Erwerb von Wohnungen, die von ihren Mitgliedern genutzt werden sollen, beginnt, wobei die üblichen Vorbereitungen wie Bauland- oder Gebäudebeschaffung, Planungs- und Bauantragsverfahren mit einzubeziehen sind. Bau- und Wohnungsgenossenschaften im Sinne des § 2 Absatz 1 Nummer 2 des Gesetzes haben gegenüber der Bausparkasse sowie gegenüber ihren Mitgliedern in Textform zu erklären, dass die vorgenannten Voraussetzungen vorliegen, und sind verpflichtet, einen Wegfall dieser Voraussetzungen unverzüglich anzuzeigen. Die Bausparkasse hat diese Unterlagen zu den Aufzeichnungen zu nehmen.
+
 ## 3.: Wohnbau-Sparverträge
 
 ### § 4 — Allgemeine Sparverträge
@@ -73,6 +78,8 @@ Bau- und Wohnungsgenossenschaften im Sinne des § 2 Absatz 1 Nummer 2 des Gesetz
 1. einem Kreditinstitut oder
 
 2. einem am 31. Dezember 1989 als gemeinnützig anerkannten Wohnungsunternehmen oder einem am 31. Dezember 1989 als Organ der staatlichen Wohnungspolitik anerkannten Unternehmen, wenn diese Unternehmen eigene Spareinrichtungen unterhalten, auf die die Vorschriften des Gesetzes über das Kreditwesen anzuwenden sind,
+
+in denen der Prämienberechtigte sich verpflichtet, die eingezahlten Sparbeiträge auf drei bis sechs Jahre festzulegen und die eingezahlten Sparbeiträge sowie die Prämien zu dem in § 2 Abs. 1 Nr. 3 des Gesetzes bezeichneten Zweck zu verwenden. Die Verträge können zugunsten dritter Personen abgeschlossen werden.
 
 (2) Die Verlängerung der Festlegung um jeweils ein Jahr oder um mehrere Jahre bis zu einer Gesamtdauer der Festlegung von sechs Jahren kann zwischen dem Prämienberechtigten und dem Unternehmen vereinbart werden. Die Vereinbarung über die Verlängerung ist vor Ablauf der Festlegungsfrist zu treffen.
 
@@ -92,8 +99,7 @@ Die Sparbeiträge dürfen erst nach Ablauf der vereinbarten Festlegungsfrist (§
 
 2. zusätzliche Einzahlungen, die vermögenswirksame Leistungen darstellen, bis zur Höhe des nach dem Fünften Vermögensbildungsgesetz geförderten Betrags.
 
-### § 7 — Rückzahlungsfrist bei Sparverträgen mit festgelegten
-Sparraten
+### § 7 — Rückzahlungsfrist bei Sparverträgen mit festgelegten Sparraten
 
 Die auf Grund eines Sparvertrags mit festgelegten Sparraten eingezahlten Sparbeiträge dürfen ein Jahr nach dem Tag der letzten Einzahlung, jedoch nicht vor Ablauf eines Jahres nach dem letzten regelmäßigen Fälligkeitstag, zurückgezahlt werden.
 
@@ -129,6 +135,8 @@ Die in § 4 Abs. 1 bezeichneten Unternehmen haben, außer im Fall des Todes des 
 
 3. Sparverträge auf ein anderes Unternehmen übertragen oder in Verträge mit Wohnungs- und Siedlungsunternehmen oder mit am 31. Dezember 1989 anerkannten Organen der staatlichen Wohnungspolitik umgewandelt werden (§ 12 Abs. 1).
 
+Die Anzeige kann auch von der Niederlassung eines Unternehmens an das Finanzamt gerichtet werden, in dessen Bezirk sich die Niederlassung befindet.
+
 ### § 12 — Übertragung und Umwandlung von Sparverträgen
 
 (1) Prämien werden auch ausgezahlt und bereits ausgezahlte Prämien werden nicht zurückgefordert, wenn
@@ -139,8 +147,7 @@ Die in § 4 Abs. 1 bezeichneten Unternehmen haben, außer im Fall des Todes des 
 
 (2) In Fällen der Übertragung (Absatz 1 Nr. 1) gelten die §§ 4 bis 11 weiter mit der Maßgabe, daß die bisherigen Einzahlungen als Einzahlungen auf Grund des Vertrags mit dem Unternehmen, auf das der Vertrag übertragen worden ist, behandelt werden. In Fällen der Umwandlung (Absatz 1 Nr. 2) gelten die §§ 15 bis 17 mit der Maßgabe, daß die bisherigen Einzahlungen als Einzahlungen auf Grund des Vertrags mit dem Wohnungs- oder Siedlungsunternehmen oder mit dem am 31. Dezember 1989 anerkannten Organ der staatlichen Wohnungspolitik behandelt werden.
 
-## 4.: Verträge mit Wohnungs- und Siedlungsunternehmen und
-Organen der staatlichen Wohnungspolitik (Baufinanzierungsverträge)
+## 4.: Verträge mit Wohnungs- und Siedlungsunternehmen und Organen der staatlichen Wohnungspolitik (Baufinanzierungsverträge)
 
 ### § 13 — Inhalt der Verträge
 
@@ -149,6 +156,8 @@ Organen der staatlichen Wohnungspolitik (Baufinanzierungsverträge)
 1. einen bestimmten Kapitalbetrag in der Weise anzusammeln, daß er für drei bis acht Jahre laufend, jedoch mindestens vierteljährlich, der Höhe nach gleichbleibende Sparraten bei dem Wohnungs- oder Siedlungsunternehmen oder dem am 31. Dezember 1989 anerkannten Organ der staatlichen Wohnungspolitik einzahlt, und
 
 2. den angesammelten Betrag und die Prämien zu dem in § 2 Abs. 1 Nr. 4 des Gesetzes bezeichneten Zweck zu verwenden (§ 16),
+
+und in denen sich das Wohnungs- oder Siedlungsunternehmen oder das am 31. Dezember 1989 anerkannte Organ der staatlichen Wohnungspolitik verpflichtet, die nach dem Vertrag vorgesehene Leistung (§ 16) zu erbringen. § 6 Abs. 2 gilt entsprechend. Die Verträge können zugunsten dritter Personen abgeschlossen werden.
 
 (2) Den in Absatz 1 bezeichneten Einzahlungen werden gleichgestellt
 
@@ -166,7 +175,13 @@ Wohnungs- und Siedlungsunternehmen im Sinne des § 13 sind
 
 3. Unternehmen, die vor Aufhebung des Reichsheimstättengesetzes zur Ausgabe von Heimstätten zugelassen waren,
 
-4. andere Wohnungs- und Siedlungsunternehmen, wenn sie die folgenden Voraussetzungen erfüllen:a)Das Unternehmen muß im Handelsregister oder im Genossenschaftsregister eingetragen sein; b)der Zweck des Unternehmens muß ausschließlich oder weit überwiegend auf den Bau und die Verwaltung oder Übereignung von Wohnungen oder die wohnungswirtschaftliche Betreuung gerichtet sein. Die tatsächliche Geschäftsführung muß dem entsprechen; c)das Unternehmen muß sich einer regelmäßigen und außerordentlichen Überprüfung seiner wirtschaftlichen Lage und seines Geschäftsgebarens, insbesondere der Verwendung der gesparten Beträge, durch einen wohnungswirtschaftlichen Verband, zu dessen satzungsmäßigem Zweck eine solche Prüfung gehört, unterworfen haben. Soweit das Unternehmen oder seine Gesellschafter an anderen Unternehmen gleicher Art beteiligt sind, muß sich die Überprüfung zugleich auf diese erstrecken. Das Unternehmen muß im Handelsregister oder im Genossenschaftsregister eingetragen sein; der Zweck des Unternehmens muß ausschließlich oder weit überwiegend auf den Bau und die Verwaltung oder Übereignung von Wohnungen oder die wohnungswirtschaftliche Betreuung gerichtet sein. Die tatsächliche Geschäftsführung muß dem entsprechen; das Unternehmen muß sich einer regelmäßigen und außerordentlichen Überprüfung seiner wirtschaftlichen Lage und seines Geschäftsgebarens, insbesondere der Verwendung der gesparten Beträge, durch einen wohnungswirtschaftlichen Verband, zu dessen satzungsmäßigem Zweck eine solche Prüfung gehört, unterworfen haben. Soweit das Unternehmen oder seine Gesellschafter an anderen Unternehmen gleicher Art beteiligt sind, muß sich die Überprüfung zugleich auf diese erstrecken.
+4. andere Wohnungs- und Siedlungsunternehmen, wenn sie die folgenden Voraussetzungen erfüllen:
+
+a) Das Unternehmen muß im Handelsregister oder im Genossenschaftsregister eingetragen sein;
+
+b) der Zweck des Unternehmens muß ausschließlich oder weit überwiegend auf den Bau und die Verwaltung oder Übereignung von Wohnungen oder die wohnungswirtschaftliche Betreuung gerichtet sein. Die tatsächliche Geschäftsführung muß dem entsprechen;
+
+c) das Unternehmen muß sich einer regelmäßigen und außerordentlichen Überprüfung seiner wirtschaftlichen Lage und seines Geschäftsgebarens, insbesondere der Verwendung der gesparten Beträge, durch einen wohnungswirtschaftlichen Verband, zu dessen satzungsmäßigem Zweck eine solche Prüfung gehört, unterworfen haben. Soweit das Unternehmen oder seine Gesellschafter an anderen Unternehmen gleicher Art beteiligt sind, muß sich die Überprüfung zugleich auf diese erstrecken.
 
 ### § 15 — Unterbrechung und Rückzahlung der Einzahlungen
 
@@ -200,9 +215,9 @@ Das Wohnungs- oder Siedlungsunternehmen oder das am 31. Dezember 1989 anerkannte
 
 3. Verträge auf ein anderes Wohnungs- oder Siedlungsunternehmen oder ein anderes am 31. Dezember 1989 anerkanntes Organ der staatlichen Wohnungspolitik übertragen oder in Sparverträge mit festgelegten Sparraten im Sinne des § 6 umgewandelt werden (§ 18 Abs. 1).
 
-### § 18 — Übertragung und Umwandlung von Verträgen mit
-Wohnungs- und Siedlungsunternehmen und Organen der staatlichen
-Wohnungspolitik
+Die Anzeige kann auch von der Niederlassung eines Wohnungs- oder Siedlungsunternehmens oder eines am 31. Dezember 1989 anerkannten Organs der staatlichen Wohnungspolitik an das Finanzamt gerichtet werden, in dessen Bezirk sich die Niederlassung befindet.
+
+### § 18 — Übertragung und Umwandlung von Verträgen mit Wohnungs- und Siedlungsunternehmen und Organen der staatlichen Wohnungspolitik
 
 (1) Prämien werden auch ausgezahlt und bereits ausgezahlte Prämien werden nicht zurückgefordert, wenn Verträge mit Wohnungs- und Siedlungsunternehmen oder am 31. Dezember 1989 anerkannten Organen der staatlichen Wohnungspolitik (§ 13) während ihrer Laufzeit unter Übertragung der bisherigen Einzahlungen und der Prämien
 
@@ -212,8 +227,7 @@ Wohnungspolitik
 
 (2) § 12 Abs. 2 ist entsprechend anzuwenden.
 
-## 5.: Änderung der Voraussetzungen für den Prämienanspruch
-in besonderen Fällen
+## 5.: Änderung der Voraussetzungen für den Prämienanspruch in besonderen Fällen
 
 ### § 19 — Änderung des zu versteuernden Einkommens
 

@@ -1,7 +1,4 @@
-# Gesetz zu dem Abkommen vom 22. Juli 1997 zwischen der
-Bundesrepublik Deutschland und der Republik Litauen zur
-Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern
-vom Einkommen und vom Vermögen
+# Gesetz zu dem Abkommen vom 22. Juli 1997 zwischen der Bundesrepublik Deutschland und der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
 **Abkürzung:** DBAG LTU
 **Ausfertigungsdatum:** 1998-07-22

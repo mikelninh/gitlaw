@@ -32,6 +32,8 @@
 
 2. der sicheren Behandlung von Schiffen mit gefährlicher Ladung dienen.
 
+Die Übermittlung der Daten an die in § 1 Absatz 3 Nummer 4 genannten Stellen darf nur erfolgen, wenn sie einem Forschungsvorhaben dient, dessen Ergebnisse der Erledigung von Aufgaben des Bundes gemäß § 1 des Seeaufgabengesetzes dienen sollen.
+
 (3) Die datenerhebende Stelle hat die nichtöffentliche Stelle bei der Übermittlung darauf hinzuweisen, dass eine Nutzung der Daten für einen anderen Zweck als den, für den sie übermittelt worden sind, unzulässig ist.
 
 (4) Die Übermittlung von personenbezogenen Daten nach Absatz 1 darf nur erfolgen, wenn sie zu den in Absatz 2 genannten Zwecken erforderlich ist. Sie ist ausgeschlossen, wenn die betroffene Person ein schutzwürdiges Interesse an dem Ausschluss der Übermittlung hat. Zur Ermöglichung der Geltendmachung eines schutzwürdigen Interesses an dem Ausschluss der Übermittlung ist die betroffene Person von einer beabsichtigten Übermittlung der Daten von der datenerhebenden Stelle rechtzeitig zu benachrichtigen.
@@ -50,8 +52,12 @@
 
 3. Zweck im Sinne von § 2 Absatz 2, zu dessen Erfüllung die Übermittlung der Daten nach Nummer 2 erforderlich ist.
 
+Die Angaben sind auf Verlangen im Einzelfall gegenüber der übermittelnden Stelle glaubhaft zu machen.
+
 (3) Die Datenübermittlung der datenerhebenden Stelle kann
 
 1. elektronisch oder
 
 2. in Papierform
+
+erfolgen.

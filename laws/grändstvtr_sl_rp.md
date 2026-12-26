@@ -1,5 +1,4 @@
-# Staatsvertrag zwischen dem Saarland und dem Land Rheinland-Pfalz über
-eine Änderung der gemeinsamen Landesgrenze
+# Staatsvertrag zwischen dem Saarland und dem Land Rheinland-Pfalz über eine Änderung der gemeinsamen Landesgrenze
 
 **Abkürzung:** GrÄndStVtr SL/RP
 **Ausfertigungsdatum:** 2003-05-27
@@ -21,6 +20,10 @@ Das Saarland und das Land Rheinland-Pfalz schließen aufgrund des Artikels 29 Ab
 (4) Die Anlagen 1 bis 3 sind Bestandteile dieses Staatsvertrags.
 
 ### Schlussformel
+
+Für das Land Rheinland-Pfalz Der Ministerpräsident
+
+Für das Saarland Der Ministerpräsident
 
 ### Art 2
 

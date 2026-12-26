@@ -2,7 +2,8 @@
 
 **Abkürzung:** AujeszkKrV
 **Ausfertigungsdatum:** 1980-04-30
-**Stand:** Neugefasst durch Bek. v. 20.12.2005 I 3609;
+**Stand:** geändert durch Art. 385 V v. 31.8.2015 I 1474
+**Hinweis:** Neugefasst durch Bek. v. 20.12.2005 I 3609;
 
 ---
 
@@ -12,9 +13,19 @@
 
 (1) Im Sinne dieser Verordnung liegen vor:
 
-1. Aujeszkysche Krankheit, wenn diesea)durch klinische und serologische Untersuchung (Antikörpernachweis),b)durch virologische Untersuchung (Virus- oder Antigennachweis) oderc)beim Rind auch durch histologische Untersuchung in Verbindung mit klinischen Erscheinungen durch klinische und serologische Untersuchung (Antikörpernachweis), durch virologische Untersuchung (Virus- oder Antigennachweis) oder beim Rind auch durch histologische Untersuchung in Verbindung mit klinischen Erscheinungen festgestellt worden ist;
+1. Aujeszkysche Krankheit, wenn diese
+
+a) durch klinische und serologische Untersuchung (Antikörpernachweis),
+
+b) durch virologische Untersuchung (Virus- oder Antigennachweis) oder
+
+c) beim Rind auch durch histologische Untersuchung in Verbindung mit klinischen Erscheinungen
+
+festgestellt worden ist;
 
 2. Verdacht auf Aujeszkysche Krankheit, wenn dieser durch klinische, serologische oder histologische Untersuchung festgestellt worden ist.
+
+Satz 1 Nr. 1 Buchstabe a sowie Nr. 2 im Falle der serologischen Untersuchung gilt bei Schweinen, die mit Impfstoffen im Sinne des § 3 Abs. 4 geimpft worden sind, nur, wenn Antikörper gegen das gl-Glykoprotein des Virus der Aujeszkyschen Krankheit nachgewiesen worden sind.
 
 (2) Im Sinne dieser Verordnung ist ein von Aujeszkyscher Krankheit freier Schweinebestand ein Bestand mit Schweinen, der
 
@@ -44,6 +55,8 @@ Zur Aufrechterhaltung des Status als frei von Aujeszkyscher Krankheit geltendes 
 
 4. die Impfung mit Impfstoffen aus vermehrungsfähigen (attenuierten) Erregern mit der Maßgabe, dass geimpfte Schweine frühestens 21 Tage nach der Impfung aus dem Bestand entfernt werden dürfen.
 
+In den Fällen der Nummern 3 und 4 kann die Ausnahme zum Zwecke der flächenhaften Durchführung der Impfung von Amts wegen und in allgemeiner Form genehmigt werden.
+
 (3) Die zuständige Behörde kann vorbehaltlich des Absatzes 4 Impfungen gegen die Aujeszkysche Krankheit nach Absatz 2 Nr. 3 und 4 mit den dort genannten Maßgaben anordnen, wenn dies aus Gründen der Seuchenbekämpfung erforderlich ist. Sie kann dabei anordnen, dass Schweine aus geimpften Beständen nur zur Schlachtung oder an geimpfte Bestände abgegeben werden dürfen.
 
 (4) Zur Impfung von Schweinen gegen die Aujeszkysche Krankheit dürfen nur Impfstoffe aus inaktivierten oder attenuierten Erregern verwendet werden, die mit Viren hergestellt sind, die eine Deletion des Glykoprotein-I-Gens aufweisen (negativer gI-Marker), und die nicht zur Bildung von gI-Antikörpern im geimpften Schwein führen.
@@ -66,14 +79,15 @@ Die zuständige Behörde kann, wenn es aus Gründen der Seuchenbekämpfung erfor
 
 2. auf Viehmärkte, Tierschauen oder -ausstellungen oder Veranstaltungen ähnlicher Art nur verbracht
 
+werden, wenn sie aus einem von Aujeszkyscher Krankheit freien Schweinebestand stammen.
+
 (2) Gilt ein Gebiet des Inlandes nach einem nicht unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaft oder der Europäischen Union auf Grund des Artikels 10 der Richtlinie 64/432/EWG in der jeweils geltenden Fassung als frei von Aujeszkyscher Krankheit und hat das Bundesministerium diesen Rechtsakt im Bundesanzeiger bekannt gemacht, dürfen in dieses Gebiet nur Schweine verbracht werden, die von einer amtstierärztlichen Bescheinigung begleitet sind, aus der sich ergibt, dass die Tiere den Bestimmungen des Rechtsaktes genügen.
 
 ### § 4a
 
 (weggefallen)
 
-## A.: Vor amtlicher Feststellung der Aujeszkyschen
-Krankheit oder des Seuchenverdachts
+## A.: Vor amtlicher Feststellung der Aujeszkyschen Krankheit oder des Seuchenverdachts
 
 ### § 5
 
@@ -93,8 +107,7 @@ Im Falle des Ausbruchs oder des Verdachts des Ausbruchs der Aujeszkyschen Krankh
 
 7. Von Schweinen stammende Teile, Erzeugnisse und Rohstoffe, ferner Futter, Einstreu, Dung und flüssige Stallabgänge sowie sonstige Gegenstände, die mit Schweinen in Berührung gekommen sind, dürfen aus dem Gehöft oder sonstigen Standort nicht entfernt werden.
 
-## B.: Nach amtlicher Feststellung der Aujeszkyschen
-Krankheit oder des Seuchenverdachts
+## B.: Nach amtlicher Feststellung der Aujeszkyschen Krankheit oder des Seuchenverdachts
 
 ### § 5a
 
@@ -108,7 +121,11 @@ Ist der Ausbruch oder der Verdacht auf Ausbruch der Aujeszkyschen Krankheit bei 
 
 2. Der Besitzer hat alle Schweine in Ställen oder an sonstigen Standorten abzusondern.
 
-3. Schweine dürfen nur mit Genehmigung der zuständigen Behörde in das Gehöft oder den sonstigen Standort verbracht oder aus dem Gehöft oder sonstigen Standort entfernt werden; das Entfernen ist nur zulässiga)zur sofortigen Schlachtung in eine von der zuständigen Behörde bestimmte Schlachtstätte oder b)zum Zwecke der Ausmästung in einen Mastbestand, sofern die zu verbringenden Schweine und alle Scheine des aufnehmenden Bestandes mindestens zweimal gegen die Aujeszkysche Krankheit geimpft worden sind und sichergestellt ist, dass die Schweine aus diesem Bestand nur zu dem in Buchstabe a genannten Zweck entfernt werden. zur sofortigen Schlachtung in eine von der zuständigen Behörde bestimmte Schlachtstätte oder zum Zwecke der Ausmästung in einen Mastbestand, sofern die zu verbringenden Schweine und alle Scheine des aufnehmenden Bestandes mindestens zweimal gegen die Aujeszkysche Krankheit geimpft worden sind und sichergestellt ist, dass die Schweine aus diesem Bestand nur zu dem in Buchstabe a genannten Zweck entfernt werden.
+3. Schweine dürfen nur mit Genehmigung der zuständigen Behörde in das Gehöft oder den sonstigen Standort verbracht oder aus dem Gehöft oder sonstigen Standort entfernt werden; das Entfernen ist nur zulässig
+
+a) zur sofortigen Schlachtung in eine von der zuständigen Behörde bestimmte Schlachtstätte oder
+
+b) zum Zwecke der Ausmästung in einen Mastbestand, sofern die zu verbringenden Schweine und alle Scheine des aufnehmenden Bestandes mindestens zweimal gegen die Aujeszkysche Krankheit geimpft worden sind und sichergestellt ist, dass die Schweine aus diesem Bestand nur zu dem in Buchstabe a genannten Zweck entfernt werden.
 
 4. Schweine des Bestandes dürfen nur mit Genehmigung der zuständigen Behörde gedeckt werden. Samen von Ebern des Bestandes darf zur künstlichen Besamung nicht verwendet werden.
 
@@ -156,6 +173,8 @@ Ist in einem Gehöft oder an einem sonstigen Standort der Ausbruch oder der Verd
 
 2. in die die Seuche bereits weiterverschleppt
 
+worden sein kann, für die Dauer von drei Wochen der behördlichen Beobachtung. Die zuständige Behörde kann die Tötung der ansteckungsverdächtigen Schweine anordnen.
+
 ## D.: Desinfektion
 
 ### § 12
@@ -184,7 +203,9 @@ Wird bei Schweinen, die sich auf Schweineausstellungen, Schweinemärkten und Ver
 
 (2) Die Aujeszkysche Krankheit gilt als erloschen, wenn
 
-1. a)alle Schweine des Bestandes verendet sind oder getötet oder entfernt worden sind oder b)die seuchenkranken und seuchenverdächtigen Schweine sowie deren bis zu zwei Wochen alten Ferkel verendet sind oder getötet oder entfernt worden sind und bei den übrigen Schweinen des Bestandes keine für Aujeszkysche Krankheit verdächtigen Erscheinungen festgestellt und zwei im Abstand von mindestens vier Wochen bei allen über drei Monate alten Schweinen entnommene Blutproben mit negativem Ergebnis auf Aujeszkysche Krankheit untersucht worden sind und alle Schweine des Bestandes verendet sind oder getötet oder entfernt worden sind oder die seuchenkranken und seuchenverdächtigen Schweine sowie deren bis zu zwei Wochen alten Ferkel verendet sind oder getötet oder entfernt worden sind und bei den übrigen Schweinen des Bestandes keine für Aujeszkysche Krankheit verdächtigen Erscheinungen festgestellt und zwei im Abstand von mindestens vier Wochen bei allen über drei Monate alten Schweinen entnommene Blutproben mit negativem Ergebnis auf Aujeszkysche Krankheit untersucht worden sind und
+1. a) alle Schweine des Bestandes verendet sind oder getötet oder entfernt worden sind oder
+
+b) die seuchenkranken und seuchenverdächtigen Schweine sowie deren bis zu zwei Wochen alten Ferkel verendet sind oder getötet oder entfernt worden sind und bei den übrigen Schweinen des Bestandes keine für Aujeszkysche Krankheit verdächtigen Erscheinungen festgestellt und zwei im Abstand von mindestens vier Wochen bei allen über drei Monate alten Schweinen entnommene Blutproben mit negativem Ergebnis auf Aujeszkysche Krankheit untersucht worden sind und
 
 2. die Maßnahmen nach § 12 Abs. 1 und 2 nach näherer Anweisung des beamteten Tierarztes durchgeführt und von diesem abgenommen worden sind.
 
@@ -194,10 +215,11 @@ Wird bei Schweinen, die sich auf Schweineausstellungen, Schweinemärkten und Ver
 
 2. bei den übrigen Schweinen des Bestandes
 
-a) keine auf Aujeszkysche Krankheit hindeutenden klinischen Erscheinungen festgestellt worden sind undb)frühestens 21 Tage nach Entfernen der seuchenverdächtigen Schweine eine serologische Untersuchung nach Abschnitt I Nr. 1 Buchstabe b der Anlage 1 mit negativem Ergebnis durchgeführt worden ist. frühestens 21 Tage nach Entfernen der seuchenverdächtigen Schweine eine serologische Untersuchung nach Abschnitt I Nr. 1 Buchstabe b der Anlage 1 mit negativem Ergebnis durchgeführt worden ist.
+a) keine auf Aujeszkysche Krankheit hindeutenden klinischen Erscheinungen festgestellt worden sind und
 
-## III.: Schutzmaßregeln gegen die Aujeszkysche
-Krankheit bei anderen Tieren
+b) frühestens 21 Tage nach Entfernen der seuchenverdächtigen Schweine eine serologische Untersuchung nach Abschnitt I Nr. 1 Buchstabe b der Anlage 1 mit negativem Ergebnis durchgeführt worden ist.
+
+## III.: Schutzmaßregeln gegen die Aujeszkysche Krankheit bei anderen Tieren
 
 ### § 15
 
@@ -249,9 +271,31 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 
 (Inkrafttreten)
 
-### Anlage 1 — (zu § 1 Abs. 2 Nr. 1 und § 14 Abs. 3)
+### Anlage 1 — (zu § 1 Abs. 2 Nr. 1 und § 14 Abs. 3) Voraussetzungen, unter denen ein Schweinebestand als frei von Aujeszkyscher Krankheit gilt
 
-1. Ein Bestand gilt als frei von Aujeszkyscher Krankheit, wenna)alle Schweine des Bestandes frei sind von klinischen Erscheinungen, die auf Aujeszkysche Krankheit hindeuten und b)eine serologische Untersuchungaa)im Falle von Zuchtbeständen bei allen Sauen, deckfähigen Jungsauen, allen Ebern und allen mindestens fünf Monate alten Jungebern, bb)im Falle gemischter Bestände bei allen Zuchtsauen, deckfähigen Jungsauen, allen Zuchtebern, allen mindestens fünf Monate alten Jungebern sowie bei den Mastschweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 4, cc)im Falle von Aufzuchtbeständen bei den Schweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 2, dd)im Falle von Mastbeständen bei den Schweinen nach dem Stichprobenschlüssel nach Abschnitt II Nr. 4 mit negativem Ergebnis gegen das Glykoprotein-I-Gen (gl-Glykoprotein) des Virus der Aujeszkyschen Krankheit durchgeführt worden ist oder c)alle Schweine des Bestandes aus von Aujeszkyscher Krankheit freien Beständen stammen und, je nach der Art der Schweinehaltung, eine Stichprobenuntersuchung entsprechend Abschnitt II Nr. 2, 3 oder 4 mit negativem Ergebnis gegen das Glykoprotein-I-Gen (gl-Glykoprotein) des Virus der Aujeszkyschen Krankheit durchgeführt worden ist. alle Schweine des Bestandes frei sind von klinischen Erscheinungen, die auf Aujeszkysche Krankheit hindeuten und eine serologische Untersuchungaa)im Falle von Zuchtbeständen bei allen Sauen, deckfähigen Jungsauen, allen Ebern und allen mindestens fünf Monate alten Jungebern, bb)im Falle gemischter Bestände bei allen Zuchtsauen, deckfähigen Jungsauen, allen Zuchtebern, allen mindestens fünf Monate alten Jungebern sowie bei den Mastschweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 4, cc)im Falle von Aufzuchtbeständen bei den Schweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 2, dd)im Falle von Mastbeständen bei den Schweinen nach dem Stichprobenschlüssel nach Abschnitt II Nr. 4 im Falle von Zuchtbeständen bei allen Sauen, deckfähigen Jungsauen, allen Ebern und allen mindestens fünf Monate alten Jungebern, im Falle gemischter Bestände bei allen Zuchtsauen, deckfähigen Jungsauen, allen Zuchtebern, allen mindestens fünf Monate alten Jungebern sowie bei den Mastschweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 4, im Falle von Aufzuchtbeständen bei den Schweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 2, im Falle von Mastbeständen bei den Schweinen nach dem Stichprobenschlüssel nach Abschnitt II Nr. 4 mit negativem Ergebnis gegen das Glykoprotein-I-Gen (gl-Glykoprotein) des Virus der Aujeszkyschen Krankheit durchgeführt worden ist oder alle Schweine des Bestandes aus von Aujeszkyscher Krankheit freien Beständen stammen und, je nach der Art der Schweinehaltung, eine Stichprobenuntersuchung entsprechend Abschnitt II Nr. 2, 3 oder 4 mit negativem Ergebnis gegen das Glykoprotein-I-Gen (gl-Glykoprotein) des Virus der Aujeszkyschen Krankheit durchgeführt worden ist.
+Fundstelle des Originaltextes: BGBl. I 2005, 3615 - 3616; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Abschnitt I
+
+Von Aujeszkyscher Krankheit freier Schweinebestand (Basisuntersuchung)
+
+1. Ein Bestand gilt als frei von Aujeszkyscher Krankheit, wenn
+
+a) alle Schweine des Bestandes frei sind von klinischen Erscheinungen, die auf Aujeszkysche Krankheit hindeuten und
+
+b) eine serologische Untersuchung
+
+aa) im Falle von Zuchtbeständen bei allen Sauen, deckfähigen Jungsauen, allen Ebern und allen mindestens fünf Monate alten Jungebern,
+
+bb) im Falle gemischter Bestände bei allen Zuchtsauen, deckfähigen Jungsauen, allen Zuchtebern, allen mindestens fünf Monate alten Jungebern sowie bei den Mastschweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 4,
+
+cc) im Falle von Aufzuchtbeständen bei den Schweinen entsprechend dem Stichprobenschlüssel nach Abschnitt II Nr. 2,
+
+dd) im Falle von Mastbeständen bei den Schweinen nach dem Stichprobenschlüssel nach Abschnitt II Nr. 4
+
+mit negativem Ergebnis gegen das Glykoprotein-I-Gen (gl-Glykoprotein) des Virus der Aujeszkyschen Krankheit durchgeführt worden ist oder
+
+c) alle Schweine des Bestandes aus von Aujeszkyscher Krankheit freien Beständen stammen und, je nach der Art der Schweinehaltung, eine Stichprobenuntersuchung entsprechend Abschnitt II Nr. 2, 3 oder 4 mit negativem Ergebnis gegen das Glykoprotein-I-Gen (gl-Glykoprotein) des Virus der Aujeszkyschen Krankheit durchgeführt worden ist.
 
 2. (weggefallen)
 
@@ -263,6 +307,79 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 
 6. Bei Schweinebeständen, die vor Inkrafttreten dieser Verordnung landesrechtlich im Hinblick auf Aujeszkysche Krankheit als unverdächtig anerkannt worden sind, gelten die Bestimmungen der Nummern 1 bis 5 als erfüllt.
 
-### Anlage 2 — (zu § 2)
+Abschnitt II
 
-1. In Zuchtbeständen werden jährlich Stichprobenuntersuchungen durchgeführt, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate (Prävalenzschwelle) von 0,2 vom Hundert befallene Bestände zu erkennen (Kontrolluntersuchungen). Die Untersuchung in den der Stichprobenuntersuchung unterfallenden Beständen ist nach folgendem Schlüssel vorzunehmen:
+Aufrechterhaltung des Status eines von Aujeszkyscher Krankheit freien Schweinebestandes (Kontrolluntersuchungen)
+
+Der Status eines Bestandes als frei von Aujeszkyscher Krankheit wird aufrechterhalten, wenn die nachfolgenden Anforderungen erfüllt sind:
+
+1. Alle Schweine sind frei von klinischen Erscheinungen, die auf die Aujeszkysche Krankheit hindeuten.
+
+2. Im Abstand von sechs Monaten müssen bei Zuchtsauen und -ebern blutserologische Kontrolluntersuchungen mit negativem Ergebnis auf Antikörper gegen das gI-Glykoprotein des Virus der Aujeszkyschen Krankheit durchgeführt worden sein. Die zuständige Behörde kann in Abhängigkeit von der epidemiologischen Situation den Abstand für die Kontrolluntersuchung auf drei Monate verkürzen oder bis auf maximal zwölf Monate verlängern. Die blutserologische Untersuchung nach Satz 1 muss grundsätzlich in einem Untersuchungsgang durchgeführt werden. Die Untersuchung ist nach folgendem Schlüssel vorzunehmen:
+
+| Anzahl der Zuchtsauen und -eber | Anzahl der zu untersuchenden Tiere |
+| --- | --- |
+| 1 bis 20 Tiere | alle Tiere |
+| 21 bis 25 Tiere | 20 Tiere |
+| 26 bis 100 Tiere | 25 Tiere |
+| 101 und mehr Tiere | 30 Tiere |
+
+Hierbei sind, soweit möglich, jeweils andere Zuchtsauen und -eber aus verschiedenen Buchten oder Stallabteilungen zu untersuchen. Bei ferkelführenden Sauen kann die Untersuchung der Sau durch die Untersuchung mindestens eines gesunden, bis zu drei Wochen alten Ferkels ihres Wurfes ersetzt werden; in Kleinbeständen (bis zu 10 Zuchtsauen und -eber) kann die Untersuchung der Sauen auch durch die Untersuchung anderer Nachzuchttiere ersetzt werden. Bei Kontrolluntersuchungen können auf die Zahl zu untersuchender Sauen Untersuchungen von Zuchtsauen und -eber oder von deckfähigen Jungsauen oder von Jungebern auf Aujeszkysche Krankheit angerechnet werden, die aus anderen Gründen im Untersuchungszeitraum durchgeführt werden.
+
+3. Nummer 2 gilt entsprechend für Zuchtschweine in Aufzuchtbetrieben und Besamungsstationen.
+
+4. In gemischten Beständen oder in Mastbeständen sind die Mastschweine nach folgendem Schlüssel serologisch mit negativem Ergebnis auf Antikörper gegen das gl-Glykoprotein des Virus der Aujeszkyschen Krankheit zu untersuchen:
+
+| Anzahl der Mastschweine pro Bestand | Anzahl zu untersuchender Mastschweine pro Bestand |
+| --- | --- |
+|  | alle Tiere, jedoch |
+| 1 bis 10 Mastschweine | maximal 8 Tiere |
+| 11 bis 20 Mastschweine | 10 Tiere |
+| 21 bis 30 Mastschweine | 11 Tiere |
+| 31 bis 60 Mastschweine | 12 Tiere |
+| 61 bis 200 Mastschweine | 13 Tiere |
+| 201 und mehr Mastschweine | 14 Tiere |
+
+Auf die Anzahl zu untersuchender Tiere können Untersuchungen der Mastschweine, die aus anderen Gründen im Untersuchungszeitraum durchgeführt werden, angerechnet werden. Die Blutprobenentnahmen können auch am Schlachthof erfolgen. Hinsichtlich des Untersuchungsintervalls gilt Nummer 2 Satz 1 und 2 entsprechend.
+
+5. Für den Fall, dass bei einer Untersuchung nach Nummer 2, 3 oder 4 einzelne Reagenten festgestellt werden, ruht der Status bis zur Beseitigung des Verdachts nach § 14 Abs. 3.
+
+6. In den Bestand dürfen nur Schweine aus einem von Aujeszkyscher Krankheit freien Schweinebestand eingestellt werden.
+
+7. Abschnitt I Nr. 4 und 5 gilt entsprechend.
+
+### Anlage 2 — (zu § 2) Untersuchungen zur Aufrechterhaltung des Status des Gebiets Deutschlands als frei von der Aujeszkyschen Krankheit
+
+Fundstelle des Originaltextes: BGBl. I 2005, 3617
+
+1. In Zuchtbeständen werden jährlich Stichprobenuntersuchungen durchgeführt, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Rate (Prävalenzschwelle) von 0,2 vom Hundert befallene Bestände zu erkennen (Kontrolluntersuchungen).
+
+Die Untersuchung in den der Stichprobenuntersuchung unterfallenden Beständen ist nach folgendem Schlüssel vorzunehmen:
+
+| Anzahl der Zuchtsauen pro Bestand | Anzahl der zu untersuchenden Zuchtsauen pro Bestand bei jeder Kontrolluntersuchung |
+| --- | --- |
+| 1 - 20 Zuchtsauen | alle Tiere |
+| 21 - 25 Zuchtsauen | 20 Tiere |
+| 26 - 100 Zuchtsauen | 25 Tiere |
+| 101 und mehr Zuchtsauen | 30 Tiere |
+
+Hierbei sind, soweit möglich, jeweils Zuchtsauen aus verschiedenen Buchten oder Stallabteilungen und von diesen vorzugsweise Zuchtsauen mit gestörtem Allgemeinbefinden, Fruchtbarkeitsstörungen oder Totgeburten zu untersuchen. Bei ferkelführenden Sauen kann die Untersuchung der Sau durch die Untersuchung mindestens eines gesunden, bis zu drei Wochen alten Ferkels ihres Wurfes ersetzt werden; in Beständen bis zu 10 Zuchtsauen kann die Untersuchung der Sauen auch durch die Untersuchung anderer Nachzuchttiere ersetzt werden. Auf die Zahl zu untersuchender Sauen können Untersuchungen von Zuchtsauen oder von deckfähigen Jungsauen oder von Jungebern des Bestandes auf Aujeszkysche Krankheit angerechnet werden, die aus anderen Gründen im Untersuchungszeitraum durchgeführt werden.
+
+2. Nummer 1 gilt entsprechend für Zuchtschweine in Aufzuchtbetrieben und Besamungsstationen.
+
+3. In gemischten Beständen oder Mastbeständen werden jährlich Stichprobenuntersuchungen durchgeführt, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 0,2 vom Hundert befallene Bestände zu erkennen.
+
+Die Untersuchung in den der Stichprobenuntersuchung unterfallenden Beständen ist nach folgendem Schlüssel vorzunehmen:
+
+| Anzahl der Mastschweine pro Bestand | Anzahl der zu untersuchenden Mastschweine pro Bestand |
+| --- | --- |
+| 1 - 10 Mastschweine | alle Tiere, jedoch maximal 8 Tiere |
+| 11 - 20 Mastschweine | 10 Tiere |
+| 21 - 30 Mastschweine | 11 Tiere |
+| 31 - 60 Mastschweine | 12 Tiere |
+| 61 - 200 Mastschweine | 13 Tiere |
+| 201 und mehr Mastschweine | 14 Tiere |
+
+Hierbei sind, soweit möglich, jeweils Mastschweine aus verschiedenen Buchten oder Stallabteilungen und von diesen vorzugsweise Mastschweine mit gestörtem Allgemeinbefinden zu untersuchen. Auf die Zahl zu untersuchender Mastschweine können Untersuchungen von Mastschweinen des Bestandes auf Aujeszkysche Krankheit angerechnet werden, die aus anderen Gründen im Untersuchungszeitraum durchgeführt werden. Die Blutprobenentnahmen können auch am Schlachthof erfolgen.
+
+Nummer 1 gilt entsprechend für Zuchtschweine in gemischten Beständen.

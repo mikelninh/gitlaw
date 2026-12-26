@@ -21,13 +21,23 @@
 
 3. eine Festlegung nicht durch eine Rechtsverordnung auf der Grundlage des Marktorganisationsgesetzes erfolgen kann,
 
+wird das Bundesministerium für Ernährung und Landwirtschaft ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Voraussetzungen oder die Höhe der Vergünstigung nach Maßgabe der Absätze 2 bis 4 festzulegen.
+
 (2) Bei der Festlegung sind, auch im Hinblick auf die Auswahl zu begünstigender Erzeugergruppen,
 
-1. die wirtschaftlichen Auswirkungen der Marktstörung auf die Marktteilnehmer, insbesondere a)in Form der Dauer und der Höhe des Preisrückgangs undb)der Erlössituationbezüglich der jeweils betroffenen Erzeugnisse, in Form der Dauer und der Höhe des Preisrückgangs und der Erlössituation
+1. die wirtschaftlichen Auswirkungen der Marktstörung auf die Marktteilnehmer, insbesondere
+
+a) in Form der Dauer und der Höhe des Preisrückgangs und
+
+b) der Erlössituation
+
+bezüglich der jeweils betroffenen Erzeugnisse,
 
 2. die Auswirkungen der Sondermaßnahme auf den Markt der jeweils betroffenen Erzeugnisse und
 
 3. die Auswirkungen anderweitig auf Grund der Marktstörung vorgesehener Vergünstigungen
+
+zu berücksichtigen.
 
 (3) Als Bemessungsgrundlage für die Vergünstigung können im Rahmen des Absatzes 2 insbesondere eine vermarktete oder nicht vermarktete Menge, eine Zahl gehaltener Tiere oder die Anzahl der Erzeuger, jeweils bezogen auf einen bestimmten Zeitraum oder einen bestimmten Zeitpunkt, herangezogen werden.
 

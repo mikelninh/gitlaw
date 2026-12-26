@@ -2,11 +2,74 @@
 
 **Abkürzung:** RechKredV
 **Ausfertigungsdatum:** 1992-02-10
-**Stand:** Neugefasst durch Bek. v. 11.12.1998 I 3658;
+**Stand:** zuletzt geändert durch Art. 25 Abs. 6 G v. 7.8.2021 I 3311
+**Hinweis:** Neugefasst durch Bek. v. 11.12.1998 I 3658;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Anwendungsbereich |  |  |
+| § 1 | Anwendungsbereich |  |  |
+| Abschnitt 2 |  |  |  |
+|  | Bilanz und Gewinn- und Verlustrechnung |  |  |
+| § 2 | Formblätter |  |  |
+| § 3 | Unterposten |  |  |
+| § 4 | Nachrangige Vermögensgegenstände und Schulden |  |  |
+| § 5 | Gemeinschaftsgeschäfte |  |  |
+| § 6 | Treuhandgeschäfte |  |  |
+| § 7 | Wertpapiere |  |  |
+| § 8 | Restlaufzeit |  |  |
+| § 9 | Fristengliederung |  |  |
+| § 10 | Verrechnung |  |  |
+| § 11 | Anteilige Zinsen |  |  |
+| Abschnitt 3 |  |  |  |
+|  | Vorschriften zu einzelnen Posten der Bilanz (Formblatt 1) |  |  |
+|  |  | Unterabschnitt 1 |  |
+|  |  |  | Posten der Aktivseite |
+| § 12 | Barreserve (Nr. 1) |  |  |
+| § 13 | Schuldtitel öffentlicher Stellen und Wechsel, die zur Refinanzierung bei Zentralnotenbanken zugelassen sind (Nr. 2) |  |  |
+| § 14 | Forderungen an Kreditinstitute (Nr. 3) |  |  |
+| § 15 | Forderungen an Kunden (Nr. 4) |  |  |
+| § 16 | Schuldverschreibungen und andere festverzinsliche Wertpapiere (Nr. 5) |  |  |
+| § 17 | Aktien und andere nicht festverzinsliche Wertpapiere (Nr. 6) |  |  |
+| § 18 | Beteiligungen (Nr. 7) |  |  |
+| § 19 | Ausgleichsforderungen gegen die öffentliche Hand einschließlich Schuldverschreibungen aus deren Umtausch (Nr. 10) |  |  |
+| § 20 | Sonstige Vermögensgegenstände (Nr. 14) |  |  |
+|  |  | Unterabschnitt 2 |  |
+|  |  |  | Posten der Passivseite |
+| § 21 | Verbindlichkeiten gegenüber Kreditinstituten (Nr. 1), Verbindlichkeiten gegenüber Kunden (Nr. 2) |  |  |
+| § 22 | Verbriefte Verbindlichkeiten (Nr. 3) |  |  |
+| § 23 | Rechnungsabgrenzungsposten (Nr. 6) |  |  |
+| § 24 | Rückstellungen (Nr. 7) |  |  |
+| § 25 | Eigenkapital (Nr. 12) |  |  |
+| § 26 | Eventualverbindlichkeiten (Nr. 1 unter dem Strich) |  |  |
+| § 27 | Andere Verpflichtungen (Nr. 2 unter dem Strich) |  |  |
+| Abschnitt 4 |  |  |  |
+|  | Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung (Formblätter 2 und 3) |  |  |
+| § 28 | Zinserträge (Formblatt 2 Spalte Erträge Nr. 1, Formblatt 3 Nr. 1) |  |  |
+| § 29 | Zinsaufwendungen (Formblatt 2 Spalte Aufwendungen Nr. 1, Formblatt 3 Nr. 2) |  |  |
+| § 30 | Provisionserträge (Formblatt 2 Spalte Erträge Nr. 4, Formblatt 3 Nr. 5), Provisionsaufwendungen (Formblatt 2 Spalte Aufwendungen Nr. 2, Formblatt 3 Nr. 6) |  |  |
+| § 31 | Allgemeine Verwaltungsaufwendungen (Formblatt 2 Spalte Aufwendungen Nr. 4, Formblatt 3 Nr. 10) |  |  |
+| § 32 | Bestimmte Abschreibungen und Wertberichtigungen sowie Zuführungen zu Rückstellungen (Formblatt 2 Spalte Aufwendungen Nr. 7, Formblatt 3 Nr. 13), bestimmte Erträge (Formblatt 2 Spalte Erträge Nr. 6, Formblatt 3 Nr. 14) |  |  |
+| § 33 | Bestimmte Abschreibungen und Wertberichtigungen (Formblatt 2 Spalte Aufwendungen Nr. 8, Formblatt 3 Nr. 15), bestimmte Erträge (Formblatt 2 Spalte Erträge Nr. 7, Formblatt 3 Nr. 16) |  |  |
+| Abschnitt 5 |  |  |  |
+|  | Anhang |  |  |
+| § 34 | Zusätzliche Erläuterungen |  |  |
+| § 35 | Zusätzliche Pflichtangaben |  |  |
+| § 36 | Termingeschäfte |  |  |
+| Abschnitt 6 |  |  |  |
+|  | Konzernrechnungslegung |  |  |
+| § 37 | Konzernrechnungslegung |  |  |
+| Abschnitt 7 |  |  |  |
+|  | Ordnungswidrigkeiten |  |  |
+| § 38 | Ordnungswidrigkeiten |  |  |
+| Abschnitt 8 |  |  |  |
+|  | Schlußvorschriften |  |  |
+| § 39 | Übergangsvorschriften |  |  |
+| § 40 | (Inkrafttreten, Aufhebung von Rechtsvorschriften) |  |  |
 
 ## Abschnitt 1: Anwendungsbereich
 
@@ -14,8 +77,7 @@
 
 Diese Verordnung ist auf Kreditinstitute, Finanzdienstleistungsinstitute und Wertpapierinstitute (Institute) sowie Zweigstellen anzuwenden, für die nach § 340 Absatz 1 Satz 1, Absatz 4 Satz 1 und Absatz 4a Satz 1 des Handelsgesetzbuchs der Erste Unterabschnitt des Vierten Abschnitts des Dritten Buchs des Handelsgesetzbuchs anzuwenden ist. Diese Verordnung ist auf Wohnungsunternehmen mit Spareinrichtung nicht anzuwenden.
 
-## Abschnitt 2: Bilanz und Gewinn- und
-Verlustrechnung
+## Abschnitt 2: Bilanz und Gewinn- und Verlustrechnung
 
 ### § 2 — Formblätter
 
@@ -26,6 +88,8 @@ Verlustrechnung
 1. sie einen Betrag enthalten, der für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs. 2 des Handelsgesetzbuchs nicht erheblich ist, oder
 
 2. dadurch die Klarheit der Darstellung vergrößert wird; in diesem Falle müssen die zusammengefaßten Posten jedoch im Anhang gesondert ausgewiesen werden.
+
+Satz 1 ist auf die der Deutschen Bundesbank und der Bundesanstalt für Finanzdienstleistungsaufsicht einzureichenden Bilanzen und Gewinn- und Verlustrechnungen nicht anzuwenden.
 
 ### § 3 — Unterposten
 
@@ -38,6 +102,8 @@ Als Unterposten sind im Formblatt jeweils gesondert auszuweisen:
 3. die verbrieften und unverbrieften Verbindlichkeiten gegenüber verbundenen Unternehmen zu den Posten "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1), "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2), "Verbriefte Verbindlichkeiten" (Passivposten Nr. 3) und "Nachrangige Verbindlichkeiten" (Passivposten Nr. 9);
 
 4. die verbrieften und unverbrieften Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht, zu den Posten "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1), "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2), "Verbriefte Verbindlichkeiten" (Passivposten Nr. 3) und "Nachrangige Verbindlichkeiten" (Passivposten Nr. 9).
+
+Die Angaben nach Satz 1 können statt in der Bilanz im Anhang in der Reihenfolge der betroffenen Posten gemacht werden.
 
 ### § 4 — Nachrangige Vermögensgegenstände und Schulden
 
@@ -90,6 +156,8 @@ Wird ein Kredit von mehreren Kreditinstituten gemeinschaftlich gewährt (Gemeins
 5. andere Verbindlichkeiten gegenüber Kunden mit vereinbarter Laufzeit oder Kündigungsfrist (Passivposten Nr. 2 Buchstabe b Doppelbuchstabe bb),
 
 6. andere verbriefte Verbindlichkeiten (Passivposten Nr. 3 Buchstabe b).
+
+Auf Pfandbriefbanken und Bausparkassen ist Satz 1 entsprechend anzuwenden; Bausparkassen brauchen die Bauspareinlagen nicht nach Restlaufzeiten aufzugliedern.
 
 (2) Für die Aufgliederung nach Absatz 1 sind folgende Restlaufzeiten maßgebend:
 
@@ -149,8 +217,7 @@ Im Posten "Forderungen an Kreditinstitute" sind alle Arten von Forderungen aus B
 
 (5) (weggefallen)
 
-### § 16 — Schuldverschreibungen und andere festverzinsliche
-Wertpapiere (Nr. 5)
+### § 16 — Schuldverschreibungen und andere festverzinsliche Wertpapiere (Nr. 5)
 
 (1) Als Schuldverschreibungen und andere festverzinsliche Wertpapiere sind die folgenden Rechte, wenn sie börsenfähig sind und nicht zu dem Unterposten "Schatzwechsel und unverzinsliche Schatzanweisungen sowie ähnliche Schuldtitel öffentlicher Stellen" (Aktivposten Nr. 2 Buchstabe a) gehören, auszuweisen: festverzinsliche Inhaberschuldverschreibungen, Orderschuldverschreibungen, die Teile einer Gesamtemission sind, Schatzwechsel, Schatzanweisungen und andere verbriefte Rechte (wie zum Beispiel commercial papers, euro-notes, certificates of deposit, bons de caisse), Kassenobligationen sowie Schuldbuchforderungen. Vor Fälligkeit hereingenommene Zinsscheine sind ebenfalls hier aufzunehmen.
 
@@ -172,9 +239,7 @@ Im Posten "Aktien und andere nicht festverzinsliche Wertpapiere" sind Aktien aus
 
 Institute in der Rechtsform der eingetragenen Genossenschaft und genossenschaftliche Zentralbanken haben Geschäftsguthaben bei Genossenschaften unter dem Posten "Beteiligungen" (Aktivposten Nr. 7) auszuweisen. In diesem Fall ist die Postenbezeichnung entsprechend anzupassen.
 
-### § 19 — Ausgleichsforderungen gegen die öffentliche Hand
-einschließlich Schuldverschreibungen aus deren Umtausch
-(Nr. 10)
+### § 19 — Ausgleichsforderungen gegen die öffentliche Hand einschließlich Schuldverschreibungen aus deren Umtausch (Nr. 10)
 
 Im Posten Nr. 10 sind Ausgleichsforderungen aus der Währungsreform von 1948 sowie Ausgleichsforderungen gegenüber dem Ausgleichsfonds Währungsumstellung auszuweisen. Hierzu zählen auch Schuldverschreibungen des Ausgleichsfonds Währungsumstellung, die aus der Umwandlung gegen ihn gerichteter Ausgleichsforderungen entstanden sind, unabhängig davon, ob das bilanzierende Institut die Schuldverschreibungen aus dem Umtausch eigener Ausgleichsforderungen oder als Erwerber von einem anderen Institut oder einem Außenhandelsbetrieb erlangt hat.
 
@@ -184,7 +249,7 @@ Im Posten "Sonstige Vermögensgegenstände" sind Forderungen und sonstige Vermö
 
 ## Unterabschnitt 2: Posten der Passivseite
 
-### § 21 — Verbindlichkeiten gegenüber Kreditinstituten (Nr. 1),
+### § 21 — Verbindlichkeiten gegenüber Kreditinstituten (Nr. 1), Verbindlichkeiten gegenüber Kunden (Nr. 2)
 
 (1) Als Verbindlichkeiten gegenüber Kreditinstituten sind alle Arten von Verbindlichkeiten aus Bankgeschäften sowie alle Verbindlichkeiten von Finanzdienstleistungsinstituten oder Wertpapierinstituten gegenüber in- und ausländischen Kreditinstituten auszuweisen, sofern es sich nicht um verbriefte Verbindlichkeiten (Passivposten Nr. 3) handelt. Hierher gehören auch Verbindlichkeiten aus Namensschuldverschreibungen, Orderschuldverschreibungen, die nicht Teile einer Gesamtemission sind, Namensgeldmarktpapieren, Haben-Salden aus Effektengeschäften und aus Verrechnungskonten sowie Verbindlichkeiten aus verkauften Wechseln einschließlich eigener Ziehungen, die den Kreditnehmern nicht abgerechnet worden sind.
 
@@ -201,6 +266,8 @@ Im Posten "Sonstige Vermögensgegenstände" sind Forderungen und sonstige Vermö
 3. sie werden nicht von Kapitalgesellschaften, Genossenschaften, wirtschaftlichen Vereinen, Personenhandelsgesellschaften oder von Unternehmen mit Sitz im Ausland mit vergleichbarer Rechtsform angenommen, es sei denn, diese Unternehmen dienen gemeinnützigen, mildtätigen oder kirchlichen Zwecken oder es handelt sich bei den von diesen Unternehmen angenommenen Geldern um Sicherheiten gemäß § 551 des Bürgerlichen Gesetzbuchs;
 
 4. sie weisen eine Kündigungsfrist von mindestens drei Monaten auf.
+
+Sparbedingungen, die dem Kunden das Recht einräumen, über seine Einlagen mit einer Kündigungsfrist von drei Monaten bis zu einem bestimmten Betrag, der jedoch pro Sparkonto und Kalendermonat 2 000 Euro nicht überschreiten darf, ohne Kündigung zu verfügen, schließen deren Einordnung als Spareinlagen im Sinne dieser Vorschrift nicht aus. Geldbeträge, die auf Grund von Vermögensbildungsgesetzen geleistet werden, gelten als Spareinlagen. Bauspareinlagen gelten nicht als Spareinlagen.
 
 ### § 22 — Verbriefte Verbindlichkeiten (Nr. 3)
 
@@ -242,8 +309,7 @@ Wird im Unterposten Buchstabe c "andere Rückstellungen" eine Rückstellung für
 
 (2) Im Unterposten Buchstabe c "Unwiderrufliche Kreditzusagen" sind alle unwiderruflichen Verpflichtungen, die Anlaß zu einem Kreditrisiko geben können, zu vermerken. Der Abschluß eines Bausparvertrages gilt nicht als unwiderrufliche Kreditzusage.
 
-## Abschnitt 4: Vorschriften zu einzelnen
-Posten der Gewinn- und Verlustrechnung (Formblätter 2 und 3)
+## Abschnitt 4: Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung (Formblätter 2 und 3)
 
 ### § 28 — Zinserträge (Formblatt 2 Spalte Erträge Nr. 1, Formblatt 3 Nr. 1)
 
@@ -259,30 +325,17 @@ Im Posten "Zinsaufwendungen" sind Zinsaufwendungen und ähnliche Aufwendungen au
 
 (2) Im Posten "Provisionsaufwendungen" sind Provisionen und ähnliche Aufwendungen aus den in Absatz 1 bezeichneten Dienstleistungsgeschäften auszuweisen.
 
-### § 31 — Allgemeine Verwaltungsaufwendungen (Formblatt 2 Spalte
-Aufwendungen Nr. 4, Formblatt 3 Nr. 10)
+### § 31 — Allgemeine Verwaltungsaufwendungen (Formblatt 2 Spalte Aufwendungen Nr. 4, Formblatt 3 Nr. 10)
 
 (1) Im Unterposten Buchstabe a Doppelbuchstabe ab "Soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung" sind gesetzliche Pflichtabgaben, Beihilfen und Unterstützungen, die das Institut zu erbringen hat, sowie Aufwendungen für die Altersversorgung, darunter auch die Zuführungen zu den Pensionsrückstellungen, auszuweisen. Der sonstige Personalaufwand (zum Beispiel freiwillige soziale Leistungen) ist dem Unterposten des Personalaufwands zuzurechnen, zu dem er seiner Art nach gehört.
 
 (2) Im Unterposten Buchstabe b "andere Verwaltungsaufwendungen" sind die gesamten Aufwendungen sachlicher Art, wie Raumkosten, Bürobetriebskosten, Kraftfahrzeugbetriebskosten, Porto, Verbandsbeiträge einschließlich der Beiträge zur Sicherungseinrichtung eines Verbandes, Werbungskosten, Repräsentation, Aufsichtsratsvergütungen, Versicherungsprämien, Rechts-, Prüfungs- und Beratungskosten und dergleichen auszuweisen; Prämien für Kreditversicherungen sind nicht hier, sondern im Posten "Abschreibungen und Wertberichtigungen auf Forderungen und bestimmte Wertpapiere sowie Zuführungen zu Rückstellungen im Kreditgeschäft" (Formblatt 2 Spalte Aufwendungen Nr. 7, Formblatt 3 Nr. 13) zu erfassen.
 
-### § 32 — Abschreibungen und Wertberichtigungen auf Forderungen
-und bestimmte Wertpapiere sowie Zuführungen zu Rückstellungen
-im Kreditgeschäft (Formblatt 2 Spalte Aufwendungen Nr. 7,
-Formblatt 3 Nr. 13), Erträge aus Zuschreibungen zu
-Forderungen und bestimmten Wertpapieren sowie aus der
-Auflösung von Rückstellungen im Kreditgeschäft (Formblatt 2
-Spalte Erträge Nr. 6, Formblatt 3 Nr. 14)
+### § 32 — Abschreibungen und Wertberichtigungen auf Forderungen und bestimmte Wertpapiere sowie Zuführungen zu Rückstellungen im Kreditgeschäft (Formblatt 2 Spalte Aufwendungen Nr. 7, Formblatt 3 Nr. 13), Erträge aus Zuschreibungen zu Forderungen und bestimmten Wertpapieren sowie aus der Auflösung von Rückstellungen im Kreditgeschäft (Formblatt 2 Spalte Erträge Nr. 6, Formblatt 3 Nr. 14)
 
 In diese Posten sind die in § 340f Abs. 3 des Handelsgesetzbuchs bezeichneten Aufwendungen und Erträge aufzunehmen. Die Posten dürfen verrechnet und in einem Aufwand- oder Ertragsposten ausgewiesen werden. Eine teilweise Verrechnung ist nicht zulässig.
 
-### § 33 — Abschreibungen und Wertberichtigungen auf Beteiligungen,
-Anteile an verbundenen Unternehmen und wie Anlagevermögen
-behandelte Wertpapiere (Formblatt 2 Spalte Aufwendungen
-Nr. 8, Formblatt 3 Nr. 15), Erträge aus Zuschreibungen zu
-Beteiligungen, Anteilen an verbundenen Unternehmen und
-wie Anlagevermögen behandelten Wertpapieren (Formblatt 2
-Spalte Erträge Nr. 7, Formblatt 3 Nr. 16)
+### § 33 — Abschreibungen und Wertberichtigungen auf Beteiligungen, Anteile an verbundenen Unternehmen und wie Anlagevermögen behandelte Wertpapiere (Formblatt 2 Spalte Aufwendungen Nr. 8, Formblatt 3 Nr. 15), Erträge aus Zuschreibungen zu Beteiligungen, Anteilen an verbundenen Unternehmen und wie Anlagevermögen behandelten Wertpapieren (Formblatt 2 Spalte Erträge Nr. 7, Formblatt 3 Nr. 16)
 
 In diese Posten sind die in § 340c Abs. 2 des Handelsgesetzbuchs bezeichneten Aufwendungen und Erträge aufzunehmen. Die Posten dürfen verrechnet und in einem Aufwand- oder Ertragsposten ausgewiesen werden. Eine teilweise Verrechnung ist nicht zulässig.
 
@@ -294,11 +347,29 @@ In diese Posten sind die in § 340c Abs. 2 des Handelsgesetzbuchs bezeichneten A
 
 (2) An Stelle der in § 285 Nr. 4, 9 Buchstabe c, Nr. 27 des Handelsgesetzbuchs vorgeschriebenen Angaben sind die folgenden Angaben zu machen:
 
-1. Der Gesamtbetrag der folgenden Posten der Gewinn- und Verlustrechnung ist nach geographischen Märkten aufzugliedern, soweit diese Märkte sich vom Standpunkt der Organisation des Instituts wesentlich voneinander unterscheiden:a)Zinserträge (Formblatt 2 Spalte Erträge Nr. 1, Formblatt 3 Nr. 1),b)laufende Erträge aus Aktien und anderen nicht festverzinslichen Wertpapieren, Beteiligungen, Anteilen an verbundenen Unternehmen (Formblatt 2 Spalte Erträge Nr. 2, Formblatt 3 Nr. 3),c)Provisionserträge (Formblatt 2 Spalte Erträge Nr. 4, Formblatt 3 Nr. 5),d)Nettoertrag des Handelsbestands (Formblatt 2 Spalte Erträge Nr. 5, Formblatt 3 Nr. 7),e)sonstige betriebliche Erträge (Formblatt 2 Spalte Erträge Nr. 8, Formblatt 3 Nr. 8). Zinserträge (Formblatt 2 Spalte Erträge Nr. 1, Formblatt 3 Nr. 1), laufende Erträge aus Aktien und anderen nicht festverzinslichen Wertpapieren, Beteiligungen, Anteilen an verbundenen Unternehmen (Formblatt 2 Spalte Erträge Nr. 2, Formblatt 3 Nr. 3), Provisionserträge (Formblatt 2 Spalte Erträge Nr. 4, Formblatt 3 Nr. 5), Nettoertrag des Handelsbestands (Formblatt 2 Spalte Erträge Nr. 5, Formblatt 3 Nr. 7), sonstige betriebliche Erträge (Formblatt 2 Spalte Erträge Nr. 8, Formblatt 3 Nr. 8). Die Aufgliederung kann unterbleiben, soweit sie nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Institut oder einem Unternehmen, von dem das Institut mindestens den fünften Teil der Anteile besitzt, einen erheblichen Nachteil zuzufügen.
+1. Der Gesamtbetrag der folgenden Posten der Gewinn- und Verlustrechnung ist nach geographischen Märkten aufzugliedern, soweit diese Märkte sich vom Standpunkt der Organisation des Instituts wesentlich voneinander unterscheiden:
+
+a) Zinserträge (Formblatt 2 Spalte Erträge Nr. 1, Formblatt 3 Nr. 1),
+
+b) laufende Erträge aus Aktien und anderen nicht festverzinslichen Wertpapieren, Beteiligungen, Anteilen an verbundenen Unternehmen (Formblatt 2 Spalte Erträge Nr. 2, Formblatt 3 Nr. 3),
+
+c) Provisionserträge (Formblatt 2 Spalte Erträge Nr. 4, Formblatt 3 Nr. 5),
+
+d) Nettoertrag des Handelsbestands (Formblatt 2 Spalte Erträge Nr. 5, Formblatt 3 Nr. 7),
+
+e) sonstige betriebliche Erträge (Formblatt 2 Spalte Erträge Nr. 8, Formblatt 3 Nr. 8).
+
+Die Aufgliederung kann unterbleiben, soweit sie nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Institut oder einem Unternehmen, von dem das Institut mindestens den fünften Teil der Anteile besitzt, einen erheblichen Nachteil zuzufügen.
 
 2. Der Gesamtbetrag der den Mitgliedern des Geschäftsführungsorgans, eines Aufsichtsrats, eines Beirats oder einer ähnlichen Einrichtung gewährten Vorschüsse und Kredite sowie der zugunsten dieser Personen eingegangenen Haftungsverhältnisse ist jeweils für jede Personengruppe anzugeben.
 
-3. Institute in der Rechtsform der eingetragenen Genossenschaft haben die im Passivposten Nr. 12 Unterposten Buchstabe a ausgewiesenen Geschäftsguthaben wie folgt aufzugliedern:a)Geschäftsguthaben der verbleibenden Mitglieder,b)Geschäftsguthaben der ausscheidenden Mitglieder,c)Geschäftsguthaben aus gekündigten Geschäftsanteilen. Geschäftsguthaben der verbleibenden Mitglieder, Geschäftsguthaben der ausscheidenden Mitglieder, Geschäftsguthaben aus gekündigten Geschäftsanteilen.
+3. Institute in der Rechtsform der eingetragenen Genossenschaft haben die im Passivposten Nr. 12 Unterposten Buchstabe a ausgewiesenen Geschäftsguthaben wie folgt aufzugliedern:
+
+a) Geschäftsguthaben der verbleibenden Mitglieder,
+
+b) Geschäftsguthaben der ausscheidenden Mitglieder,
+
+c) Geschäftsguthaben aus gekündigten Geschäftsanteilen.
 
 4. Die Gründe der Einschätzung des Risikos der Inanspruchnahme für gemäß der §§ 26 und 27 unter der Bilanz ausgewiesene Eventualverbindlichkeiten und andere Verpflichtungen.
 
@@ -332,17 +403,61 @@ In diese Posten sind die in § 340c Abs. 2 des Handelsgesetzbuchs bezeichneten A
 
 7. von Pfandbriefbanken eine Deckungsrechnung getrennt nach Hypotheken-, Schiffshypotheken- und Kommunalkreditgeschäft nach Maßgabe des § 28 des Pfandbriefgesetzes, ferner zu den Posten der Aktivseite der Bilanz die zur Deckung begebener Schuldverschreibungen bestimmten Aktiva;
 
-8. von Bausparkassena)zu den Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) und "Forderungen an Kunden" (Aktivposten Nr. 4) rückständige Zins- und Tilgungsbeträge für Baudarlehen in einem Betrag sowie noch nicht ausgezahlte bereitgestellte Baudarlehenaa)aus Zuteilung,bb)zur Vor- und Zwischenfinanzierung undcc)sonstige;b)zu den Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) und "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) die Bewegung des Bestandes an nicht zugeteilten und zugeteilten Bausparverträgen und vertraglichen Bausparsummen;c)zu den Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1), "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) und "Verbriefte Verbindlichkeiten" (Passivposten Nr. 3) die aufgenommenen Fremdgelder nach § 4 Abs. 1 Nr. 5 des Gesetzes über Bausparkassen und deren Verwendung;d)zu den Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3), "Forderungen an Kunden" (Aktivposten Nr. 4), "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) und "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) die Bewegung der Zuteilungsmasse. zu den Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) und "Forderungen an Kunden" (Aktivposten Nr. 4) rückständige Zins- und Tilgungsbeträge für Baudarlehen in einem Betrag sowie noch nicht ausgezahlte bereitgestellte Baudarlehenaa)aus Zuteilung,bb)zur Vor- und Zwischenfinanzierung undcc)sonstige; aus Zuteilung, zur Vor- und Zwischenfinanzierung und sonstige; zu den Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) und "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) die Bewegung des Bestandes an nicht zugeteilten und zugeteilten Bausparverträgen und vertraglichen Bausparsummen; zu den Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1), "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) und "Verbriefte Verbindlichkeiten" (Passivposten Nr. 3) die aufgenommenen Fremdgelder nach § 4 Abs. 1 Nr. 5 des Gesetzes über Bausparkassen und deren Verwendung; zu den Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3), "Forderungen an Kunden" (Aktivposten Nr. 4), "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) und "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) die Bewegung der Zuteilungsmasse. Die Angaben zu den Buchstaben b und d können auch in einen statistischen Anhang zum Lagebericht aufgenommen werden, sofern der Lagebericht und der statistische Anhang im Geschäftsbericht der einzelnen Bausparkasse abgedruckt werden;
+8. von Bausparkassen
 
-9. von Sparkassena)zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an die eigene Girozentrale,b)zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber der eigenen Girozentrale; zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an die eigene Girozentrale, zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber der eigenen Girozentrale;
+a) zu den Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) und "Forderungen an Kunden" (Aktivposten Nr. 4) rückständige Zins- und Tilgungsbeträge für Baudarlehen in einem Betrag sowie noch nicht ausgezahlte bereitgestellte Baudarlehen
 
-10. von Girozentralena)zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an angeschlossene Sparkassen,b)zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber angeschlossenen Sparkassen; zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an angeschlossene Sparkassen, zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber angeschlossenen Sparkassen;
+aa) aus Zuteilung,
 
-11. von Kreditgenossenschaftena)zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an die zuständige genossenschaftliche Zentralbank,b)zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber der zuständigen genossenschaftlichen Zentralbank; zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an die zuständige genossenschaftliche Zentralbank, zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber der zuständigen genossenschaftlichen Zentralbank;
+bb) zur Vor- und Zwischenfinanzierung und
 
-12. von genossenschaftlichen Zentralbankena)zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenenaa)Forderungen an die Deutsche Genossenschaftsbank,bb)Forderungen an angeschlossene Kreditgenossenschaften,b)zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenenaa)Verbindlichkeiten gegenüber der Deutschen Genossenschaftsbank,bb)Verbindlichkeiten gegenüber angeschlossenen Kreditgenossenschaften; zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenenaa)Forderungen an die Deutsche Genossenschaftsbank,bb)Forderungen an angeschlossene Kreditgenossenschaften, Forderungen an die Deutsche Genossenschaftsbank, Forderungen an angeschlossene Kreditgenossenschaften, zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenenaa)Verbindlichkeiten gegenüber der Deutschen Genossenschaftsbank,bb)Verbindlichkeiten gegenüber angeschlossenen Kreditgenossenschaften; Verbindlichkeiten gegenüber der Deutschen Genossenschaftsbank, Verbindlichkeiten gegenüber angeschlossenen Kreditgenossenschaften;
+cc) sonstige;
 
-13. von der Deutschen Genossenschaftsbanka)zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an angeschlossene Kreditinstitute sowie die darin enthaltenen Forderungen an regionale genossenschaftliche Zentralbanken,b)zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber angeschlossenen Kreditinstituten sowie die darin enthaltenen Verbindlichkeiten gegenüber regionalen genossenschaftlichen Zentralbanken. zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an angeschlossene Kreditinstitute sowie die darin enthaltenen Forderungen an regionale genossenschaftliche Zentralbanken, zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber angeschlossenen Kreditinstituten sowie die darin enthaltenen Verbindlichkeiten gegenüber regionalen genossenschaftlichen Zentralbanken.
+b) zu den Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) und "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) die Bewegung des Bestandes an nicht zugeteilten und zugeteilten Bausparverträgen und vertraglichen Bausparsummen;
+
+c) zu den Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1), "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) und "Verbriefte Verbindlichkeiten" (Passivposten Nr. 3) die aufgenommenen Fremdgelder nach § 4 Abs. 1 Nr. 5 des Gesetzes über Bausparkassen und deren Verwendung;
+
+d) zu den Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3), "Forderungen an Kunden" (Aktivposten Nr. 4), "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) und "Verbindlichkeiten gegenüber Kunden" (Passivposten Nr. 2) die Bewegung der Zuteilungsmasse.
+
+Die Angaben zu den Buchstaben b und d können auch in einen statistischen Anhang zum Lagebericht aufgenommen werden, sofern der Lagebericht und der statistische Anhang im Geschäftsbericht der einzelnen Bausparkasse abgedruckt werden;
+
+9. von Sparkassen
+
+a) zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an die eigene Girozentrale,
+
+b) zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber der eigenen Girozentrale;
+
+10. von Girozentralen
+
+a) zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an angeschlossene Sparkassen,
+
+b) zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber angeschlossenen Sparkassen;
+
+11. von Kreditgenossenschaften
+
+a) zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an die zuständige genossenschaftliche Zentralbank,
+
+b) zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber der zuständigen genossenschaftlichen Zentralbank;
+
+12. von genossenschaftlichen Zentralbanken
+
+a) zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen
+
+aa) Forderungen an die Deutsche Genossenschaftsbank,
+
+bb) Forderungen an angeschlossene Kreditgenossenschaften,
+
+b) zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen
+
+aa) Verbindlichkeiten gegenüber der Deutschen Genossenschaftsbank,
+
+bb) Verbindlichkeiten gegenüber angeschlossenen Kreditgenossenschaften;
+
+13. von der Deutschen Genossenschaftsbank
+
+a) zu dem Posten der Bilanz "Forderungen an Kreditinstitute" (Aktivposten Nr. 3) die im Gesamtbetrag enthaltenen Forderungen an angeschlossene Kreditinstitute sowie die darin enthaltenen Forderungen an regionale genossenschaftliche Zentralbanken,
+
+b) zu dem Posten der Bilanz "Verbindlichkeiten gegenüber Kreditinstituten" (Passivposten Nr. 1) die im Gesamtbetrag enthaltenen Verbindlichkeiten gegenüber angeschlossenen Kreditinstituten sowie die darin enthaltenen Verbindlichkeiten gegenüber regionalen genossenschaftlichen Zentralbanken.
 
 (2) Zu dem Posten der Bilanz "Sachanlagen" (Aktivposten Nr. 12) sind im Anhang mit ihrem Gesamtbetrag anzugeben:
 
@@ -354,7 +469,11 @@ In diese Posten sind die in § 340c Abs. 2 des Handelsgesetzbuchs bezeichneten A
 
 1. der Betrag der für nachrangige Verbindlichkeiten angefallenen Aufwendungen,
 
-2. zu jeder zehn vom Hundert des Gesamtbetrags der nachrangigen Verbindlichkeiten übersteigenden Mittelaufnahme:a)der Betrag, die Währung, auf die sie lautet, ihr Zinssatz und ihre Fälligkeit sowie, ob eine vorzeitige Rückzahlungsverpflichtung entstehen kann,b)die Bedingungen ihrer Nachrangigkeit und ihrer etwaigen Umwandlung in Kapital oder in eine andere Schuldform, der Betrag, die Währung, auf die sie lautet, ihr Zinssatz und ihre Fälligkeit sowie, ob eine vorzeitige Rückzahlungsverpflichtung entstehen kann, die Bedingungen ihrer Nachrangigkeit und ihrer etwaigen Umwandlung in Kapital oder in eine andere Schuldform,
+2. zu jeder zehn vom Hundert des Gesamtbetrags der nachrangigen Verbindlichkeiten übersteigenden Mittelaufnahme:
+
+a) der Betrag, die Währung, auf die sie lautet, ihr Zinssatz und ihre Fälligkeit sowie, ob eine vorzeitige Rückzahlungsverpflichtung entstehen kann,
+
+b) die Bedingungen ihrer Nachrangigkeit und ihrer etwaigen Umwandlung in Kapital oder in eine andere Schuldform,
 
 3. zu anderen Mittelaufnahmen die wesentlichen Bedingungen.
 
@@ -373,6 +492,8 @@ In den Anhang ist eine Aufstellung über die Arten von am Bilanzstichtag noch ni
 2. zinsbezogene Termingeschäfte, insbesondere Termingeschäfte mit festverzinslichen Wertpapieren, Zinsterminkontrakte, Forward Rate Agreements, Stillhalterverpflichtungen aus Zinsoptionen, Zinsoptionsrechte, Zinsswaps, Abnahmeverpflichtungen aus Forward Forward Deposits; Lieferverpflichtungen aus solchen Geschäften sind in dem Unterposten der Bilanz "Unwiderrufliche Kreditzusagen" (Passivposten Nr. 2 unter dem Strich Buchstabe c) zu vermerken;
 
 3. Termingeschäfte mit sonstigen Preisrisiken, insbesondere aktienkursbezogene Termingeschäfte, Stillhalterverpflichtungen aus Aktienoptionen, Aktienoptionsrechte, Indexterminkontrakte, Stillhalterverpflichtungen aus Indexoptionen, Indexoptionsrechte.
+
+Für jeden der drei Gliederungsposten der Termingeschäfte ist anzugeben, ob ein wesentlicher Teil davon zur Deckung von Zins-, Wechselkurs- oder Marktpreisschwankungen abgeschlossen wurde und ob ein wesentlicher Teil davon auf Handelsgeschäfte entfällt.
 
 ## Abschnitt 6: Konzernrechnungslegung
 
@@ -426,8 +547,273 @@ Auf den Konzernabschluß sind, soweit seine Eigenart keine Abweichung bedingt, d
 
 (Inkrafttreten, Aufhebung von Rechtsvorschriften)
 
-### Formblatt 1 — *Fe Jahresbilanz */ zum ..........................
+### Formblatt 1 — *Fe Jahresbilanz */ zum .......................... der .............................................
 
-### Formblatt 2 — (Kontoform)
+(Inhalt: nicht darstellbares Formblatt)
 
-### Formblatt 3 — (Staffelform)
+(Fundstelle: BGBl. I 1998, 3672 - 3675; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+### Formblatt 2 — (Kontoform) Gewinn- und Verlustrechnung der ................................................ für die Zeit vom ............... bis ...............
+
+(Fundstelle: BGBl. I 1998, S. 3676 - 3678; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Aufwendungen | Erträge |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Euro | Euro | Euro |  | Euro | Euro |  |  |  |  |  |
+| 1. | Zinsaufwendungen *1) *9) |  |  | ... | 1. | Zinserträge aus *2) *9) |  |  |  |  |  |
+| 2. | Provisionsaufwendungen *4) |  |  | ... |  | a) | Kredit- und Geldmarktgeschäften | ... |  |  |  |
+| 3. | Nettoaufwand des Handelsbestands |  |  | ... |  | b) | festverzinslichen Wertpapieren und Schuldbuchforderungen | ... | ... |  |  |
+| *6) | *7) |  |  |  |  |  | --- |  |  |  |  |
+| 4. | Allgemeine |  |  |  | 2. | Laufende Erträge aus |  |  |  |  |  |
+|  | Verwaltungsaufwendungen |  |  |  |  | a) | Aktien und anderen nicht festverzinslichen Wertpapieren | ... |  |  |  |
+|  | a) | Personalaufwand |  |  |  |  | b) | Beteiligungen *3) | ... |  |  |
+|  |  | aa) | Löhne und Gehälter | ... |  |  |  | c) | Anteilen an verbundenen Unternehmen | ... |  |
+|  |  | ab) | Soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung | .... | ... |  |  |  |  | --- |  |
+|  |  |  |  | --- |  |  | 3. | Erträge aus Gewinngemeinschaften, Gewinnabführungs- oder Teilgewinnabführungsverträgen |  | ... |  |
+|  |  |  | darunter: für Altersversorgung ... Euro |  |  |  | 4. | Provisionserträge *5) |  | ... |  |
+|  | b) | andere Verwaltungsaufwendungen |  | ... | ... | 5. | Nettoertrag des Handelsbestands |  | ... |  |  |
+|  |  |  | --- |  | *6) | *7) |  |  |  |  |  |
+| 5. | Abschreibungen und Wertberichtigungen auf immaterielle Anlagewerte und Sachanlagen *8) |  |  | ... | 6. | Erträge aus Zuschreibungen zu Forderungen und bestimmten Wertpapieren sowie aus der Auflösung von Rückstellungen im Kreditgeschäft |  | ... |  |  |  |
+| 6. | Sonstige betriebliche Aufwendungen |  |  | ... | 7. | Erträge aus Zuschreibungen zu Beteiligungen, Anteilen an verbundenen Unternehmen und wie Anlagevermögen behandelten Wertpapieren |  | ... |  |  |  |
+| 7. | Abschreibungen und Wertberichtigungen auf Forderungen und bestimmte Wertpapiere sowie Zuführungen zu Rückstellungen im Kreditgeschäft |  |  | ... | 8. | Sonstige betriebliche Erträge |  | ... |  |  |  |
+| 8. | Abschreibungen und Wertberichtigungen auf Beteiligungen, Anteile an verbundenen Unternehmen und wie Anlagevermögen behandelte Wertpapiere |  |  | ... | 9. | (weggefallen) |  | ... |  |  |  |
+| 9. | Aufwendungen aus Verlustübernahme |  |  | ... | 10. | Außerordentliche Erträge |  | ... |  |  |  |
+| 10. | (weggefallen) |  |  | ... | 11. | Erträge aus Verlustübernahme |  | ... |  |  |  |
+| 11. | Außerordentliche Aufwendungen |  |  | ... | 12. | Jahresfehlbetrag |  | ... |  |  |  |
+| 12. | Steuern vom Einkommen und vom Ertrag |  |  | ... |  |  |  |  |  |  |  |
+| 13. | Sonstige Steuern, soweit nicht unter Posten 6 ausgewiesen |  |  | ... |  |  |  |  |  |  |  |
+| 14. | Auf Grund einer Gewinngemeinschaft, eines Gewinnabführungs- oder eines Teilgewinnabführungsvertrags abgeführte Gewinne |  |  | ... |  |  |  |  |  |  |  |
+| 15. | Jahresüberschuß |  |  | ... |  |  |  |  |  |  |  |
+|  |  |  | --- |  |  |  |  |  |  |  |  |
+|  | Summe der Aufwendungen |  |  | ... |  | Summe der Erträge |  | ... |  |  |  |
+|  |  |  | === |  |  | === |  |  |  |  |  |
+
+| noch Gewinn- und Verlustrechnung (Kontoform) |  |  |  |
+| --- | --- | --- | --- |
+|  |  | Euro | Euro |
+| 1. | Jahresüberschuß/Jahresfehlbetrag |  | .... |
+| 2. | Gewinnvortrag/Verlustvortrag aus dem Vorjahr |  | .... |
+|  |  |  | --- |
+|  |  |  | .... |
+| 3. | Entnahmen aus der Kapitalrücklage |  | .... |
+|  |  |  | --- |
+|  |  |  | .... |
+| 4. | Entnahmen aus Gewinnrücklagen |  |  |
+|  | a) aus der gesetzlichen Rücklage | ... |  |
+|  | b) aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen | ... |  |
+|  | c) aus satzungsmäßigen Rücklagen | ... |  |
+|  | d) aus anderen Gewinnrücklagen | ... | ... |
+|  |  | --- | --- |
+|  |  |  | ... |
+| 5. | Entnahmen aus Genußrechtskapital |  | ... |
+|  |  |  | --- |
+|  |  |  | ... |
+| 6. | Einstellungen in Gewinnrücklagen |  |  |
+|  | a) in die gesetzliche Rücklage | ... |  |
+|  | b) in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen | ... |  |
+|  | c) in satzungsmäßige Rücklagen | ... |  |
+|  | d) in andere Gewinnrücklagen | ... | ... |
+|  |  | --- | --- |
+|  |  |  | ... |
+| 7. | Wiederauffüllung des Genußrechtskapitals |  | ... |
+|  |  |  | --- |
+| 8. | Bilanzgewinn/Bilanzverlust |  | ... |
+|  |  | === |  |
+
+| *1) | Bausparkassen haben den Posten 1 Zinsaufwendungen in der Gewinn- und Verlustrechnung wie folgt zu untergliedern |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | "a) | für Bauspareinlagen | ... Euro |  |
+|  |  | b) | andere Zinsaufwendungen | ... Euro | ... Euro". |
+|  | -------- |  |  |  |  |
+| *2) | Bausparkassen haben im Ertragsposten 1 den Unterposten a Zinserträge aus Kredit- und Geldmarktgeschäften in der Gewinn- und Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+|  |  | "aa) | Bauspardarlehen | ... Euro |  |
+|  |  | ab) | Vor- und Zwischenfinanzierungskrediten | ... Euro |  |
+|  |  | ac) | sonstigen Baudarlehen | ... Euro |  |
+|  |  | ad) | sonstigen Kredit- und Geldmarktgeschäften | ... Euro | ... Euro". |
+|  | -------- |  |  |  |  |
+| *3) | Institute in genossenschaftlicher Rechtsform und genossenschaftliche Zentralbanken haben im Ertragsposten 2 den Unterposten b Laufende Erträge aus Beteiligungen in der Gewinn- und Verlustrechnung um die Worte "und aus Geschäftsguthaben bei Genossenschaften" zu ergänzen. |  |  |  |  |
+| *4) | Bausparkassen haben den Posten 2 Provisionsaufwendungen in der Gewinn- und Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+|  |  | "a) | Provisionen für Vertragsabschluß und -Vermittlung | ... Euro |  |
+|  |  | b) | andere Provisionsaufwendungen | ... Euro | ... Euro". |
+|  |  |  |  | -------- |  |
+|  | Institute, die Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes und nicht CRR-Kreditinstitute im Sinne des § 1 Abs. 3d Satz 1 des Gesetzes über das Kreditwesen sind, haben den Aufwandposten 2 Provisionsaufwendungen wie folgt zu untergliedern: |  |  |  |  |
+|  |  | "davon: |  |  |  |
+|  |  | a) | Courtageaufwendungen | ... Euro |  |
+|  |  | b) | Courtage für Poolausgleich | ... Euro" |  |
+| *5) | Bausparkassen haben den Posten 4 Provisionserträge in der Gewinn- und Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+|  |  | "a) | aus Vertragsabschluß und -vermittlung | ... Euro |  |
+|  |  | b) | aus der Darlehensregelung nach der Zuteilung | ... Euro |  |
+|  |  | c) | aus Bereitstellung und Bearbeitung von Vor- und Zwischenfinanzierungskrediten | ... Euro |  |
+|  |  | d) | andere Provisionserträge | ... Euro | ... Euro". |
+|  |  |  |  | -------- |  |
+|  | Institute, die Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes und nicht CRR-Kreditinstitute im Sinne des § 1 Abs. 3d Satz 1 des Gesetzes über das Kreditwesen sind, haben den Ertragsposten 4 Provisionserträge wie folgt zu untergliedern: |  |  |  |  |
+|  |  | "davon: |  |  |  |
+|  |  | a) | Courtageerträge |  | ... Euro |
+|  |  | b) | Courtage aus Poolausgleich |  | ... Euro" |
+| *6) | Kreditgenossenschaften, die das Warengeschäft betreiben, haben nach dem Aufwandposten 3 Nettoaufwand des Handelsbestands oder nach dem Ertragsposten 5 Nettoertrag des Handelsbestands in der Gewinn- und Verlustrechnung folgenden Posten einzufügen: |  |  |  |  |
+|  |  | "3a./5a. | Rohergebnis aus Warenverkehr und Nebenbetrieben |  | ... Euro". |
+| *7) | Finanzdienstleistungsinstitute und Wertpapierinstitute, sofern sie nicht Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes sind, haben anstatt des Aufwandpostens 3 Nettoaufwand des Handelsbestands in der Gewinn- und Verlustrechnung folgenden Posten aufzuführen: |  |  |  |  |
+|  |  | "3. Aufwand des Handelsbestands |  | ... Euro" |  |
+|  | und anstatt des Ertragspostens 5 Nettoertrag des Handelsbestands folgenden Posten aufzuführen: |  |  |  |  |
+|  |  | "5. Ertrag des Handelsbestands |  | ... Euro". |  |
+|  | Institute, die Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes und nicht CRR-Kreditinstitute im Sinne des § 1 Abs. 3d Satz 1 des Gesetzes über das Kreditwesen sind, haben anstatt des Aufwandpostens 3 Nettoaufwand des Handelsbestands in der Gewinn- und Verlustrechnung folgende Posten aufzuführen: |  |  |  |  |
+|  |  | "3. Aufwand des Handelsbestands |  | ... Euro |  |
+|  |  | davon: |  |  |  |
+|  |  | a) | Wertpapiere | ... Euro |  |
+|  |  | b) | Futures | ... Euro |  |
+|  |  | c) | Optionen | ... Euro |  |
+|  |  | d) | Kursdifferenzen aus Aufgabegeschäften | ... Euro" |  |
+|  | und anstatt des Ertragspostens 5 Nettoertrag des Handelsbestands folgende Posten aufzuführen: |  |  |  |  |
+|  |  | "5. Ertrag des Handelsbestands |  | ... Euro |  |
+|  |  | davon: |  |  |  |
+|  |  | a) | Wertpapiere | ... Euro |  |
+|  |  | b) | Futures | ... Euro |  |
+|  |  | c) | Optionen | ... Euro |  |
+|  |  | d) | Kursdifferenzen aus Aufgabegeschäften | ... Euro" |  |
+| *8) | Finanzdienstleistungsinstitute im Sinn des § 1 Absatz 1a Nummer 10 des Kreditwesengesetzes haben den Aufwandsposten Nummer 5 wie folgt zu untergliedern: |  |  |  |  |
+|  |  | "5. Abschreibungen und Wertberichtigungen |  |  |  |
+|  |  | a) | auf Leasingvermögen | ... Euro |  |
+|  |  | b) | auf immaterielle Anlagewerte und Sachanlagen | ... Euro | ... Euro". |
+|  |  |  |  | -------- |  |
+| *9) | Finanzdienstleistungsinstitute im Sinn des § 1 Absatz 1a Nummer 10 des Kreditwesengesetzes haben vor dem Ertragsposten „1. Zinserträge” den Posten „01. Leasingerträge” und vor dem Aufwandsposten „1. Zinsaufwendungen” den Posten „01. Leasingaufwendungen” auszuweisen. |  |  |  |  |
+
+### Formblatt 3 — (Staffelform) Gewinn- und Verlustrechnung der ................................................ für die Zeit vom ............... bis ...............
+
+(Fundstelle: BGBl. I 1998, S. 3679 - 3681; bezüglich der einzelnen Änderungen vgl. Fußnote)
+
+|  | Euro | Euro | Euro |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1. | Zinserträge aus *1) *9) |  |  |  |  |  |
+|  | a) | Kredit- und Geldmarktgeschäften | ......... |  |  |  |
+|  | b) | festverzinslichen Wertpapieren und Schuldbuchforderungen | ......... | ........ |  |  |
+|  | ------ |  |  |  |  |  |
+| 2. | Zinsaufwendungen *2) *9) |  | ......... | ......... |  |  |
+|  |  | ------ |  |  |  |  |
+| 3. | Laufende Erträge aus |  |  |  |  |  |
+|  | a) | Aktien und anderen nicht festverzinslichen Wertpapieren |  | ........ |  |  |
+|  | b) | Beteiligungen *3) |  | ........ | ........ |  |
+|  | c) | Anteilen an verbundenen Unternehmen |  | ........ | ........ |  |
+|  |  | ----- |  |  |  |  |
+| 4. | Erträge aus Gewinngemeinschaften, Gewinnabführungs- oder Teilgewinnabführungsverträgen |  |  | ........ |  |  |
+| 5. | Provisionserträge *4) |  | ........ |  |  |  |
+| 6. | Provisionsaufwendungen *5) |  | ........ | ........ |  |  |
+|  |  | ------ |  |  |  |  |
+| 7. | Nettoertrag oder Nettoaufwand des Handelsbestands |  |  |  |  |  |
+| *6) | *7) |  |  |  |  |  |
+| 8. | Sonstige betriebliche Erträge |  |  | ........ |  |  |
+| 9. | (weggefallen) |  |  | ........ |  |  |
+| 10. | Allgemeine Verwaltungsaufwendungen |  |  |  |  |  |
+|  | a) | Personalaufwand |  |  |  |  |
+|  |  | aa) | Löhne und Gehälter | ........ |  |  |
+|  |  | ab) | Soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung | ........ | ........ |  |
+|  | ------ |  |  |  |  |  |
+|  |  |  | darunter: |  |  |  |
+|  |  |  | für Altersversorgung ..... Euro |  |  |  |
+|  | b) | andere Verwaltungsaufwendungen |  | ........ | ........ |  |
+|  |  | ------ |  |  |  |  |
+| 11. | Abschreibungen und Wertberichtigungen auf immaterielle Anlagewerte und Sachanlagen *8) |  |  | ........ |  |  |
+| 12. | Sonstige betriebliche Aufwendungen |  |  | ........ |  |  |
+| 13. | Abschreibungen und Wertberichtigungen auf Forderungen und bestimmte Wertpapiere sowie Zuführungen zu Rückstellungen im Kreditgeschäft |  | ........ |  |  |  |
+| 14. | Erträge aus Zuschreibungen zu Forderungen und bestimmten Wertpapieren sowie aus der Auflösung von Rückstellungen im Kreditgeschäft |  | ........ | ........ |  |  |
+|  |  | ------ |  |  |  |  |
+| 15. | Abschreibungen und Wertberichtigungen auf Beteiligungen, Anteile an verbundenen Unternehmen und wie Anlagevermögen behandelte Wertpapiere |  | ........ |  |  |  |
+| 16. | Erträge aus Zuschreibungen zu Beteiligungen, Anteilen an verbundenen Unternehmen und wie Anlagevermögen behandelten Wertpapieren |  | ........ | ........ |  |  |
+|  |  | ------ |  |  |  |  |
+| 17. | Aufwendungen aus Verlustübernahme |  |  | ........ |  |  |
+|  |  |  | ------ |  |  |  |
+| 18. | (weggefallen) |  |  | ........ |  |  |
+|  |  |  | ------ |  |  |  |
+| 19. | Ergebnis der normalen Geschäftstätigkeit |  |  | ........ |  |  |
+| 20. | Außerordentliche Erträge |  | ........ |  |  |  |
+| 21. | Außerordentliche Aufwendungen |  | ........ |  |  |  |
+|  |  | ------ |  |  |  |  |
+| 22. | Außerordentliches Ergebnis |  | ........ | ........ |  |  |
+| 23. | Steuern vom Einkommen und vom Ertrag |  | ........ |  |  |  |
+| 24. | Sonstige Steuern, soweit nicht unter Posten 12 ausgewiesen |  | ........ | ........ |  |  |
+|  |  | ----- |  |  |  |  |
+| 25. | Erträge aus Verlustübernahme |  |  | ........ |  |  |
+| 26. | Auf Grund einer Gewinngemeinschaft, eines Gewinnabführungs- oder eines Teilgewinnabführungsvertrags abgeführte Gewinne |  |  | ........ |  |  |
+|  |  |  | ----- |  |  |  |
+| 27. | Jahresüberschuß/Jahresfehlbetrag |  |  | ........ |  |  |
+| 28. | Gewinnvortrag/Verlustvortrag aus dem Vorjahr |  |  | ........ |  |  |
+|  |  |  | ----- |  |  |  |
+|  |  | ........ |  |  |  |  |
+| 29. | Entnahmen aus der Kapitalrücklage |  |  | ........ |  |  |
+|  |  |  | ----- |  |  |  |
+|  |  | ........ |  |  |  |  |
+| 30. | Entnahmen aus Gewinnrücklagen |  |  |  |  |  |
+|  | a) | aus der gesetzlichen Rücklage |  | .......... |  |  |
+|  | b) | aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen |  | .......... |  |  |
+|  | c) | aus satzungsmäßigen Rücklagen |  | .......... | .......... |  |
+|  | d) | aus anderen Gewinnrücklagen |  | .......... | .......... |  |
+|  |  | ------ | ------ |  |  |  |
+|  |  | .......... |  |  |  |  |
+| 31. | Entnahmen aus Genußrechtskapital |  |  | .......... |  |  |
+|  |  |  | ------ |  |  |  |
+|  |  | .......... |  |  |  |  |
+| 32. | Einstellungen in Gewinnrücklagen |  |  |  |  |  |
+|  | a) | in die gesetzliche Rücklage |  | .......... |  |  |
+|  | b) | in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen |  | .......... |  |  |
+|  | c) | in satzungsmäßige Rücklagen |  | .......... |  |  |
+|  | d) | in andere Gewinnrücklagen |  | .......... | .......... |  |
+|  |  | ------ | ------ |  |  |  |
+|  |  | .......... |  |  |  |  |
+| 33. | Wiederauffüllung des Genußrechtskapitals |  |  | .......... |  |  |
+|  |  |  | ------ |  |  |  |
+| 34. | Bilanzgewinn/Bilanzverlust |  |  | .......... |  |  |
+|  |  |  | ===== |  |  |  |
+
+| *1) | Bausparkassen haben im Ertragsposten 1 den Unterposten a Zinserträge aus Kredit- und Geldmarktgeschäften in der Gewinn- und Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | "aa) | Bauspardarlehen | ... Euro |  |  |
+| ab) | Vor- und Zwischenfinanzierungskrediten | ... Euro |  |  |  |
+| ac) | sonstigen Baudarlehen | ... Euro |  |  |  |
+| ad) | sonstigen Kredit- und Geldmarktgeschäften | ... Euro | ... Euro". |  |  |
+|  | ------ |  |  |  |  |
+| *2) | Bausparkassen Gewinn- und haben den Posten 2 Zinsaufwendungen in der Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+|  | "a) | für Bauspareinlagen | ... Euro |  |  |
+| b) | andere Zinsaufwendungen | ... Euro | ... Euro". |  |  |
+|  | -------- |  |  |  |  |
+| *3) | Institute in genossenschaftlicher Rechtsform und genossenschaftliche Zentralbanken haben im Ertragsposten 3 den Unterposten b Laufende Erträge aus Beteiligungen in der Gewinn- und Verlustrechnung um die Worte "und aus Geschäftsguthaben bei Genossenschaften" zu ergänzen. |  |  |  |  |
+| *4) | Bausparkassen haben den Posten 5 Provisionserträge in der Gewinn- und Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+|  | "a) | aus Vertragsabschluß und -Vermittlung | ... Euro |  |  |
+| b) | aus der Darlehensregelung nach der Zuteilung | ... Euro |  |  |  |
+| c) | aus Bereitstellung und Bearbeitung von Vor- und Zwischenfinanzierungskrediten | ... Euro |  |  |  |
+| d) | andere Provisionserträge | ... Euro | ... Euro". |  |  |
+|  | -------- |  |  |  |  |
+|  | Institute, die Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes und nicht CRR-Kreditinstitute im Sinne des § 1 Abs. 3d Satz 1 des Gesetzes über das Kreditwesen sind, haben den Ertragsposten 5 Provisionserträge wie folgt zu untergliedern: |  |  |  |  |
+|  | "davon: |  |  |  |  |
+| a) | Courtageerträge | ... Euro |  |  |  |
+| b) | Courtage aus Poolausgleich | ... Euro" |  |  |  |
+| *5) | Bausparkassen haben den Posten 6 Provisionsaufwendungen in der Gewinn- und Verlustrechnung wie folgt zu untergliedern: |  |  |  |  |
+|  | "a) | Provisionen für Vertragsabschluß und -Vermittlung | ... Euro |  |  |
+| b) | andere Provisionsaufwendungen | ... Euro | .. Euro". |  |  |
+|  | -------- |  |  |  |  |
+|  | Institute, die Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes und nicht CRR-Kreditinstitute im Sinne des § 1 Abs. 3d Satz 1 des Gesetzes über das Kreditwesen sind, haben den Aufwandposten 6 Provisionsaufwendungen wie folgt zu untergliedern: |  |  |  |  |
+|  | "davon: |  |  |  |  |
+| a) | Courtageaufwendungen | ... Euro |  |  |  |
+| b) | Courtage für Poolausgleich | ... Euro" |  |  |  |
+| *6) | Kreditgenossenschaften, die das Warengeschäft betreiben, haben nach dem Aufwand- oder Ertragsposten 7 Nettoertrag oder Nettoaufwand des Handelsbestands in der Gewinn- und Verlustrechnung folgenden Posten einzufügen: |  |  |  |  |
+|  | "7a. | Rohergebnis aus Warenverkehr und Nebenbetrieben | ... Euro". |  |  |
+| *7) | Finanzdienstleistungsinstitute und Wertpapierinstitute, sofern sie nicht Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes sind, haben anstatt des Aufwand- oder Ertragspostens 7 Nettoertrag oder Nettoaufwand des Handelsbestands in der Gewinn- und Verlustrechnung folgende Posten aufzuführen: |  |  |  |  |
+|  |  | "7a. | Ertrag des Handelsbestands | ... Euro |  |
+|  |  | 7b. | Aufwand des Handelsbestands | ... Euro". |  |
+|  | Institute, die Skontroführer im Sinne des § 27 Abs. 1 des Börsengesetzes und nicht CRR-Kreditinstitute im Sinne des § 1 Abs. 3d Satz 1 des Gesetzes über das Kreditwesen sind, haben anstatt des Aufwand- oder Ertragspostens 7 Nettoertrag oder Nettoaufwand des Handelsbestands in der Gewinn- und Verlustrechnung folgende Posten aufzuführen: |  |  |  |  |
+|  |  | "7a. | Ertrag des Handelsbestands |  | ... Euro |
+|  |  | davon: |  |  |  |
+|  |  | aa) | Wertpapiere | ... Euro |  |
+|  |  | ab) | Futures | ... Euro |  |
+|  |  | ac) | Optionen | ... Euro |  |
+|  |  | ad) | Kursdifferenzen aus Aufgabegeschäften | ... Euro |  |
+|  |  | 7b. | Aufwand des Handelsbestands |  | ... Euro |
+|  |  | davon: |  |  |  |
+|  |  | ba) | Wertpapiere | ... Euro |  |
+|  |  | bb) | Futures | ... Euro |  |
+|  |  | bc) | Optionen | ... Euro |  |
+|  |  | bd) | Kursdifferenzen aus Aufgabegeschäften | ... Euro" |  |
+| *8) | Finanzdienstleistungsinstitute im Sinn des § 1 Absatz 1a Nummer 10 des Kreditwesengesetzes haben den Aufwandsposten Nummer 11 wie folgt zu untergliedern: |  |  |  |  |
+|  | "11. Abschreibungen und Wertberichtigungen |  |  |  |  |
+| a) | auf Leasingvermögen | ... Euro |  |  |  |
+| b) | auf immaterielle Anlagewerte und Sachanlagen | ... Euro | ... Euro." |  |  |
+|  | ------ |  |  |  |  |
+| *9) | Finanzdienstleistungsinstitute im Sinn des § 1 Absatz 1a Nummer 10 des Kreditwesengesetzes haben vor dem Ertragsposten „1. Zinserträge” den Posten „01. Leasingerträge” und „02. Leasingaufwendungen” auszuweisen. |  |  |  |  |

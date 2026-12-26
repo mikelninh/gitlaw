@@ -66,6 +66,8 @@ Die Verordnung regelt das Nähere zur Nutzenbewertung von erstattungsfähigen Ar
 
 6. die Anforderung an eine qualitätsgesicherte Anwendung.
 
+Für Arzneimittel nach § 35a Absatz 1 Satz 11 des Fünften Buches Sozialgesetzbuch sind keine Angaben zu den Nummern 2 und 3 erforderlich, es sei denn, die Voraussetzungen des § 35a Absatz 1 Satz 12 des Fünften Buches Sozialgesetzbuch sind erfüllt.
+
 (2) Das Dossier soll auch die Zulassungsnummer, das Datum der Zulassung, den Zulassungsinhaber, die Pharmazentralnummer, die Zuordnung zur anatomisch-therapeutisch-chemischen Klassifikation und die Bezeichnung des Arzneimittels enthalten. Der pharmazeutische Unternehmer übermittelt dem Gemeinsamen Bundesausschuss das Dossier mit den Nachweisen für die Nutzenbewertung nach § 35a Absatz 1 Satz 3 des Fünften Buches Sozialgesetzbuch elektronisch. Der Gemeinsame Bundesausschuss legt die dabei zu verwendenden technischen Standards fest und gibt Formate und Gliederung vor. Er soll sich dabei an den Standards der für die Zulassung zuständigen Bundesoberbehörde (Zulassungsbehörde) orientieren. Das Dossier soll insbesondere eine Zusammenfassung der wesentlichen Aussagen enthalten, die Grundlage für Vereinbarungen nach § 130b des Fünften Buches Sozialgesetzbuch ist.
 
 (2a) Wurde für ein Arzneimittel ein europäisches Dossier vorgelegt und wurde die gemeinsame klinische Bewertung des Arzneimittels nicht nach Artikel 10 Absatz 6 Satz 1 der Verordnung (EU) 2021/2282 eingestellt, hat der pharmazeutische Unternehmer im Dossier anzugeben, ob und welche Nachweise aus dem europäischen Dossier Grundlage der Nutzenbewertung sein sollen, indem er auf diese Nachweise Bezug nimmt.
@@ -140,6 +142,8 @@ Die Verordnung regelt das Nähere zur Nutzenbewertung von erstattungsfähigen Ar
 
 6. der Nutzen des zu bewertenden Arzneimittels ist geringer als der Nutzen der zweckmäßigen Vergleichstherapie; § 7 Absatz 2 Satz 6 bleibt unberührt.
 
+Abweichungen von dem quantifizierten Ausmaß eines Zusatznutzens nach den Nummern 1 bis 6 oder einschränkende Zusätze des Beschlusses über die Nutzenbewertung nach § 7 Absatz 4 sind nicht zulässig.
+
 (8) Für Arzneimittel, die zur Behandlung eines seltenen Leidens nach der Verordnung (EG) Nr. 141/2000 zugelassen sind und für die keine Nachweise nach § 35a Absatz 1 Satz 3 Nummer 2 und 3 des Fünften Buches Sozialgesetzbuch vorgelegt werden müssen, ist unter Angabe der Aussagekraft der Nachweise nur das Ausmaß des Zusatznutzens nach Absatz 7 Satz 1 Nummer 1 bis 4 zu quantifizieren. Im Fall des Absatzes 7 Satz 1 Nummer 4 hat der Gemeinsame Bundesausschuss im Beschluss über die Nutzenbewertung nach § 7 Absatz 4 danach zu differenzieren, ob ein Zusatznutzen vorliegt, aber nicht quantifizierbar ist, weil die wissenschaftliche Datengrundlage dies nicht zulässt oder weil die erforderlichen Nachweise nicht vollständig sind. Absatz 7 Satz 2 gilt entsprechend. Sofern es unmöglich oder unangemessen ist, Studien höchster Evidenzstufe durchzuführen oder zu fordern, sind Nachweise der bestverfügbaren Evidenzstufe einzureichen.
 
 ### § 6 — Zweckmäßige Vergleichstherapie
@@ -154,6 +158,8 @@ Die Verordnung regelt das Nähere zur Nutzenbewertung von erstattungsfähigen Ar
 
 3. die zulassungsüberschreitende Anwendung nach dem allgemein anerkannten Stand der medizinischen Erkenntnisse für relevante Patientengruppen oder Indikationsbereiche den im Anwendungsgebiet bislang zugelassenen Arzneimitteln regelhaft vorzuziehen ist.
 
+Eine zweckmäßige Vergleichstherapie kann auch eine nichtmedikamentöse Therapie, die bestmögliche unterstützende Therapie einschließlich einer symptomatischen oder palliativen Behandlung oder das beobachtende Abwarten sein.
+
 (2a) Sind nach den Absätzen 1 und 2 mehrere Alternativen für die Vergleichstherapie gleichermaßen zweckmäßig, kann der Zusatznutzen gegenüber jeder dieser Therapien nachgewiesen werden. § 35a Absatz 1 Satz 4 des Fünften Buches Sozialgesetzbuch bleibt unberührt.
 
 (3) Für Arzneimittel einer Wirkstoffklasse ist die gleiche zweckmäßige Vergleichstherapie heranzuziehen, um eine einheitliche Bewertung zu gewährleisten.
@@ -167,6 +173,8 @@ Die Verordnung regelt das Nähere zur Nutzenbewertung von erstattungsfähigen Ar
 2. die vor dem Zeitpunkt, der für die Einreichung der Nachweise nach § 4 Absatz 3 maßgeblich ist, nach Artikel 12 Absatz 4 der Verordnung (EU) 2021/2282 veröffentlichten Berichte über die gemeinsame klinische Bewertung des Arzneimittels und
 
 3. alle anderen auf der IT-Plattform nach Artikel 30 der Verordnung (EU) 2021/2282 verfügbaren Informationen, die die gemeinsame klinische Bewertung des Arzneimittels betreffen.
+
+Der Gemeinsame Bundesausschuss kann das Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen oder Dritte mit der Nutzenbewertung beauftragen. Die Bestimmungen zum Schutz personenbezogener Daten bleiben unberührt.
 
 (2) Mit der Nutzenbewertung wird die Validität und Vollständigkeit der Angaben im Dossier geprüft. Dabei werden die Unterlagen hinsichtlich ihrer Planungs-, Durchführungs- und Auswertungsqualität im Hinblick auf ihre Aussagekraft für Wahrscheinlichkeit und Ausmaß des Zusatznutzens und hinsichtlich der Angaben zu den Therapiekosten bewertet. Die Nutzenbewertung enthält auch eine Zusammenfassung der wesentlichen Aussagen als Bewertung der Angaben im Dossier nach § 4 Absatz 1. Maßstab für die Beurteilung ist der allgemein anerkannte Stand der medizinischen Erkenntnisse. Grundlage sind die internationalen Standards der evidenzbasierten Medizin und der Gesundheitsökonomie. Die Bewertung darf den Feststellungen der Zulassungsbehörde über Qualität, Wirksamkeit und Unbedenklichkeit des Arzneimittels nicht widersprechen. Bei der Nutzenbewertung wird geprüft, ob für das Arzneimittel ein Zusatznutzen gegenüber der zweckmäßigen Vergleichstherapie belegt ist, welcher Zusatznutzen für welche Patientengruppen in welchem Ausmaß belegt ist, wie die vorliegende Evidenz zu bewerten ist und mit welcher Wahrscheinlichkeit der Beleg jeweils erbracht wird.
 

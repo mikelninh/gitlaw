@@ -3,6 +3,7 @@
 **Abkürzung:** NachhG
 **Ausfertigungsdatum:** 2017-01-27
 **Stand:** Geändert nach Maßgabe des Art. 5 Abs. 2 durch Art. 4 Abs. 3 G v. 5.5.2017 I 1074
+**Hinweis:** Das G ist gem. Bek. v. 16.6.2017 I 1676 am 16.6.2017 in Kraft getreten
 
 ---
 
@@ -15,6 +16,8 @@
 1. der Pflichten der Betreiber zum Abbau nach § 7 Absatz 3 des Atomgesetzes sowie
 
 2. der Entsorgungspflichten des Betreibers, die nach den Bestimmungen des Entsorgungsübergangsgesetzes nicht übergegangen sind.
+
+Das herrschende Unternehmen haftet neben dem Betreiber entsprechend Satz 1 auch für sonstige Kosten der Geltendmachung und Durchsetzung der in § 1 Satz 1 genannten Pflichten gegenüber dem jeweiligen Betreiber.
 
 (3) Können Zahlungsverpflichtungen nach Absatz 1 nicht mehr entstehen oder dem Betreiber nicht mehr auferlegt werden, weil der Betreiber als Rechtsträger erloschen ist, so kann die anspruchsberechtigte Behörde die Zahlungsverpflichtungen den herrschenden Unternehmen in dem Umfang auferlegen, in dem sie dem erloschenen Betreiber hätten auferlegt werden können, wenn er noch fortbestehen würde. Nimmt eine Behörde anstelle eines erloschenen Betreibers eine Handlung vor oder lässt sie durch einen Dritten eine Handlung vornehmen, zu der der erloschene Betreiber zur Erfüllung seiner Verpflichtungen aufgrund des zweiten Abschnitts des Atomgesetzes oder einer hierauf beruhenden Rechtsverordnung verpflichtet gewesen wäre oder hätte verpflichtet werden können, wenn er noch fortbestehen würde, so kann die Behörde die aus dieser Handlung entstehenden Kosten dem herrschenden Unternehmen auferlegen.
 

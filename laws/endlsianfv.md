@@ -19,23 +19,43 @@
 
 Im Sinne dieser Verordnung ist oder sind:
 
-1. wesentliche Barrieren die Barrieren, auf denen der sichere Einschluss der radioaktiven Abfälle beruht;
+1. wesentliche Barrieren
 
-2. weitere Barrieren die Barrieren, die zusätzlich zu den wesentlichen Barrieren und im Zusammenwirken mit ihnen eine Ausbreitung von Radionukliden be- oder verhindern;
+die Barrieren, auf denen der sichere Einschluss der radioaktiven Abfälle beruht;
 
-3. Bewertungszeitraum der Zeitraum, für den die Langzeitsicherheit des Endlagers zu prüfen und darzustellen ist;
+2. weitere Barrieren
 
-4. Endlagergebinde die zur Endlagerung vorgesehenen Behälter mit radioaktiven Abfällen;
+die Barrieren, die zusätzlich zu den wesentlichen Barrieren und im Zusammenwirken mit ihnen eine Ausbreitung von Radionukliden be- oder verhindern;
 
-5. Integrität der Erhalt der für den sicheren Einschluss der radioaktiven Abfälle relevanten Eigenschaften der Barrieren des Endlagersystems;
+3. Bewertungszeitraum
 
-6. Langzeitsicherheit der dauerhafte Schutz des Menschen und, soweit es um den langfristigen Schutz der menschlichen Gesundheit geht, der Umwelt vor der schädlichen Wirkung ionisierender Strahlung radioaktiver Abfälle;
+der Zeitraum, für den die Langzeitsicherheit des Endlagers zu prüfen und darzustellen ist;
 
-7. Sicherheitsbericht der Sicherheitsbericht nach § 3 Absatz 1 Nummer 1 der Atomrechtlichen Verfahrensverordnung;
+4. Endlagergebinde
 
-8. Sicherheitsfunktion eine Eigenschaft einer Komponente des Endlagersystems oder ein im Endlagersystem ablaufender Prozess, die oder der sicherheitsrelevante Anforderungen an ein sicherheitsbezogenes System oder Teilsystem oder an eine Einzelkomponente erfüllt;
+die zur Endlagerung vorgesehenen Behälter mit radioaktiven Abfällen;
 
-9. Robustheit die Unempfindlichkeit der Sicherheitsfunktionen des Endlagersystems und seiner Barrieren gegenüber inneren und äußeren Einflüssen und Störungen.
+5. Integrität
+
+der Erhalt der für den sicheren Einschluss der radioaktiven Abfälle relevanten Eigenschaften der Barrieren des Endlagersystems;
+
+6. Langzeitsicherheit
+
+der dauerhafte Schutz des Menschen und, soweit es um den langfristigen Schutz der menschlichen Gesundheit geht, der Umwelt vor der schädlichen Wirkung ionisierender Strahlung radioaktiver Abfälle;
+
+7. Sicherheitsbericht
+
+der Sicherheitsbericht nach § 3 Absatz 1 Nummer 1 der Atomrechtlichen Verfahrensverordnung;
+
+8. Sicherheitsfunktion
+
+eine Eigenschaft einer Komponente des Endlagersystems oder ein im Endlagersystem ablaufender Prozess, die oder der sicherheitsrelevante Anforderungen an ein sicherheitsbezogenes System oder Teilsystem oder an eine Einzelkomponente erfüllt;
+
+9. Robustheit
+
+die Unempfindlichkeit der Sicherheitsfunktionen des Endlagersystems und seiner Barrieren gegenüber inneren und äußeren Einflüssen und Störungen.
+
+Im Übrigen sind die Begriffsbestimmungen nach § 2 des Standortauswahlgesetzes anzuwenden.
 
 > (+++ § 2: Zur Anwendung vgl. § 2 EndlSiUntV +++)
 
@@ -50,6 +70,8 @@ Im Sinne dieser Verordnung ist oder sind:
 1. zu erwartende Entwicklungen oder
 
 2. abweichende Entwicklungen.
+
+Die Einordnung ist zu begründen.
 
 (3) Als zu erwartende Entwicklungen einzuordnen sind diejenigen Entwicklungen, die sicher oder in der Regel eintreten werden, insbesondere hinsichtlich der geologischen und klimatischen Situation, der geologischen, technischen und geotechnischen Barrieren sowie der einzulagernden Abfälle.
 
@@ -81,6 +103,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 2. jährlich höchstens ein Anteil von 10–9
 
+sowohl der Masse als auch der Anzahl der Atome aller ursprünglich eingelagerten Radionuklide aus dem Bereich der wesentlichen Barrieren ausgetragen wird. In diesen Anteilen sind auch radioaktive Zerfallsprodukte der ursprünglich eingelagerten Radionuklide zu berücksichtigen.
+
 (6) Für die abweichenden Entwicklungen ist zu prüfen und darzustellen, dass das Endlagersystem im Bewertungszeitraum seine Funktion nach den Absätzen 1 bis 4 beibehält.
 
 ### § 5 — Integrität und Robustheit des einschlusswirksamen Gebirgsbereichs als wesentlicher Barriere
@@ -89,7 +113,11 @@ Im Sinne dieser Verordnung ist oder sind:
 
 (2) Hinsichtlich der Integrität des einschlusswirksamen Gebirgsbereichs ist zu prüfen und darzustellen, dass
 
-1. die Ausbildung von Fluidwegsamkeiten, die zum Eindringen oder Austreten von erheblichen Mengen an Flüssigkeiten oder Gasen führen können, innerhalb des einschlusswirksamen Gebirgsbereichs ausgeschlossen ist; dafür dürfen a)die Dilatanzfestigkeiten der Gesteinsformationen des einschlusswirksamen Gebirgsbereichs außerhalb der auffahrungsbedingten Auflockerungszonen auf Grund von zu erwartenden Beanspruchungen nicht überschritten werden undb)die zu erwartenden Fluiddrücke die Fluiddruckbelastbarkeiten der Gesteinsformationen des einschlusswirksamen Gebirgsbereichs nicht in einer Weise überschreiten, die zu einer erheblichen Zunahme von Fluidwegsamkeiten im einschlusswirksamen Gebirgsbereich führt; die Dilatanzfestigkeiten der Gesteinsformationen des einschlusswirksamen Gebirgsbereichs außerhalb der auffahrungsbedingten Auflockerungszonen auf Grund von zu erwartenden Beanspruchungen nicht überschritten werden und die zu erwartenden Fluiddrücke die Fluiddruckbelastbarkeiten der Gesteinsformationen des einschlusswirksamen Gebirgsbereichs nicht in einer Weise überschreiten, die zu einer erheblichen Zunahme von Fluidwegsamkeiten im einschlusswirksamen Gebirgsbereich führt;
+1. die Ausbildung von Fluidwegsamkeiten, die zum Eindringen oder Austreten von erheblichen Mengen an Flüssigkeiten oder Gasen führen können, innerhalb des einschlusswirksamen Gebirgsbereichs ausgeschlossen ist; dafür dürfen
+
+a) die Dilatanzfestigkeiten der Gesteinsformationen des einschlusswirksamen Gebirgsbereichs außerhalb der auffahrungsbedingten Auflockerungszonen auf Grund von zu erwartenden Beanspruchungen nicht überschritten werden und
+
+b) die zu erwartenden Fluiddrücke die Fluiddruckbelastbarkeiten der Gesteinsformationen des einschlusswirksamen Gebirgsbereichs nicht in einer Weise überschreiten, die zu einer erheblichen Zunahme von Fluidwegsamkeiten im einschlusswirksamen Gebirgsbereich führt;
 
 2. durch die Temperaturentwicklung die Barrierewirkung des einschlusswirksamen Gebirgsbereichs nicht erheblich beeinträchtigt wird und
 
@@ -135,6 +163,8 @@ Im Sinne dieser Verordnung ist oder sind:
 
 2. 0,98 während des übrigen Bewertungszeitraumes.
 
+Die Berechnung erfolgt nach der Anlage.
+
 ## Abschnitt 3: Erkundung des Endlagerstandortes und Planung des Endlagers
 
 ### § 9 — Erkundung des Endlagerstandortes
@@ -179,7 +209,11 @@ Im Sinne dieser Verordnung ist oder sind:
 
 (1) Die technische Auslegung des Endlagers ist aus dem Sicherheitskonzept abzuleiten und zu optimieren. Sie hat insbesondere Folgendes zu umfassen:
 
-1. die Definition der wesentlichen Barrieren nach § 4 Absatz 3 unter Berücksichtigung der Endlagergebinde, der Einlagerungstechnik und der Einlagerungsgeometrie, dabei a)im Fall des § 4 Absatz 3 Nummer 1 Lage und Abmessungen des einschlusswirksamen Gebirgsbereichs oderb)im Fall des § 4 Absatz 3 Nummer 2 Spezifikationen der wesentlichen technischen und geotechnischen Barrieren, im Fall des § 4 Absatz 3 Nummer 1 Lage und Abmessungen des einschlusswirksamen Gebirgsbereichs oder im Fall des § 4 Absatz 3 Nummer 2 Spezifikationen der wesentlichen technischen und geotechnischen Barrieren,
+1. die Definition der wesentlichen Barrieren nach § 4 Absatz 3 unter Berücksichtigung der Endlagergebinde, der Einlagerungstechnik und der Einlagerungsgeometrie, dabei
+
+a) im Fall des § 4 Absatz 3 Nummer 1 Lage und Abmessungen des einschlusswirksamen Gebirgsbereichs oder
+
+b) im Fall des § 4 Absatz 3 Nummer 2 Spezifikationen der wesentlichen technischen und geotechnischen Barrieren,
 
 2. die Definition der weiteren Barrieren des Endlagersystems unter Berücksichtigung der Endlagergebinde, der Einlagerungstechnik und der Einlagerungsgeometrie,
 
@@ -235,9 +269,23 @@ Im Sinne dieser Verordnung ist oder sind:
 
 (2) Die Vorkehrungen sind ausreichend, wenn
 
-1. für die zu erwartenden Entwicklungen des Endlagersystems die eingelagerten Endlagergebinde für einen Zeitraum von 500 Jahren nach dem vorgesehenen Verschluss des Endlagers a)individuell aufgefunden und identifiziert werden können,b)mechanisch so stabil sind, dass eine Handhabung ganzer Endlagergebinde möglich ist, undc)bei ihrer Handhabung keine Freisetzung von radioaktiven Aerosolen erwarten lassen und individuell aufgefunden und identifiziert werden können, mechanisch so stabil sind, dass eine Handhabung ganzer Endlagergebinde möglich ist, und bei ihrer Handhabung keine Freisetzung von radioaktiven Aerosolen erwarten lassen und
+1. für die zu erwartenden Entwicklungen des Endlagersystems die eingelagerten Endlagergebinde für einen Zeitraum von 500 Jahren nach dem vorgesehenen Verschluss des Endlagers
 
-2. eine umfassende Dokumentation angelegt wird über a)das aufgefahrene Endlagerbergwerk einschließlich seiner Stilllegung,b)sämtliche eingelagerten Endlagergebinde einschließlich ihrer jeweiligen Beladung und Position im Endlagerbergwerk undc)die zu erwartenden und die abweichenden Entwicklungen des Endlagersystems.Die Dokumentation muss an mindestens zwei räumlich und organisatorisch voneinander getrennten Stellen möglichst langfristig verfügbar und lesbar gehalten werden. das aufgefahrene Endlagerbergwerk einschließlich seiner Stilllegung, sämtliche eingelagerten Endlagergebinde einschließlich ihrer jeweiligen Beladung und Position im Endlagerbergwerk und die zu erwartenden und die abweichenden Entwicklungen des Endlagersystems.
+a) individuell aufgefunden und identifiziert werden können,
+
+b) mechanisch so stabil sind, dass eine Handhabung ganzer Endlagergebinde möglich ist, und
+
+c) bei ihrer Handhabung keine Freisetzung von radioaktiven Aerosolen erwarten lassen und
+
+2. eine umfassende Dokumentation angelegt wird über
+
+a) das aufgefahrene Endlagerbergwerk einschließlich seiner Stilllegung,
+
+b) sämtliche eingelagerten Endlagergebinde einschließlich ihrer jeweiligen Beladung und Position im Endlagerbergwerk und
+
+c) die zu erwartenden und die abweichenden Entwicklungen des Endlagersystems.
+
+Die Dokumentation muss an mindestens zwei räumlich und organisatorisch voneinander getrennten Stellen möglichst langfristig verfügbar und lesbar gehalten werden.
 
 (3) Maßnahmen, die der Ermöglichung einer Bergung dienen, dürfen die Langzeitsicherheit des Endlagers nicht gefährden.
 
@@ -347,7 +395,15 @@ Im Sinne dieser Verordnung ist oder sind:
 
 (3) Absatz 2 gilt nicht für geringe Mengen schwach- und mittelradioaktiver Abfälle, deren Volumen deutlich geringer ist als das Volumen der am selben Standort einzulagernden hochradioaktiven Abfälle. Für diese geringen Mengen schwach- und mittelradioaktiver Abfälle gelten die Bestimmungen dieser Verordnung mit Ausnahme der §§ 13 und 14 entsprechend. Insbesondere ist im Sicherheitsbericht darzulegen, dass diese geringen Mengen schwach- und mittelradioaktiver Abfälle die Integrität der technischen, geotechnischen und geologischen Barrieren entsprechend Absatz 1 nicht nachteilig beeinflussen.
 
-### Anlage — (zu § 8 Absatz 2)
+### Anlage — (zu § 8 Absatz 2) Berechnung des Neutronenmultiplikationsfaktors
+
+(Fundstelle: BGBl. I 2020, 2102)
+
+Teil A
+
+Anforderungen an die Bestimmung der reaktivsten Anordnung
+
+Zum Ausschluss einer sich selbst tragenden Kettenreaktion ist jeweils die reaktivste Anordnung der Abfälle zu berücksichtigen. Die reaktivste Anordnung ist die Anordnung, die zum größten Wert des berechneten Neutronenmultiplikationsfaktors keff, calc zuzüglich der Summe σk aller seiner Ungewissheiten führt.
 
 Bei der Ermittlung der reaktivsten Anordnung sind die Bandbreiten
 
@@ -357,13 +413,21 @@ Bei der Ermittlung der reaktivsten Anordnung sind die Bandbreiten
 
 – der in Teil B genannten reaktivitätsrelevanten Gebindeparameter
 
+zu berücksichtigen. Außerdem sind alle zu erwartenden und abweichenden Entwicklungen des Endlagersystems mit den damit verbundenen geologischen, geophysikalischen und geochemischen Prozessen über den gesamten Bewertungszeitraum auf die Reaktivität der eingelagerten Spaltstoffe hin zu untersuchen und bei der Ermittlung der reaktivsten Anordnung zu berücksichtigen.
+
 Bei der Ermittlung der reaktivsten Anordnung ist die Veränderung der hochradioaktiven Abfälle während des Bewertungszeitraumes, insbesondere auf Grund des radioaktiven Zerfalls und der im betrachteten Endlagersystem ablaufenden Prozesse, zu berücksichtigen. Zu diesen Prozessen gehören auch der Stofftransport und die mögliche daraus resultierende Akkumulation von Spaltstoffen.
 
 Abdeckende oder andere konservative Annahmen dürfen für den gesamten Bewertungszeitraum oder abschnittsweise verwendet werden, wenn diese Annahmen für den jeweils unterstellten Zeitraum hinreichend begründet sind.
 
 Die eingesetzten Berechnungsprogramme und Stoffdatenbanken müssen dem Stand von Wissenschaft und Technik entsprechen und diesbezüglich qualifiziert sein.
 
-Das Rechenmodell zur Berechnung von k
+Teil B
+
+Berechnung zum Ausschluss einer sich selbst tragenden Kettenreaktion
+
+Eine sich selbst tragende Kettenreaktion im Bewertungszeitraum gilt als ausgeschlossen, wenn der berechnete Neutronenmultiplikationsfaktor keff, calc zuzüglich der Summe σk aller seiner Ungewissheiten für die reaktivste zu betrachtende Anordnung von hochradioaktiven Abfällen das Akzeptanzkriterium nach § 8 Absatz 2 erfüllt.
+
+Das Rechenmodell zur Berechnung von keff, calc hat relevante reaktivitätsbeeinflussende Größen der realen Anordnung zu berücksichtigen. Die relevanten Größen umfassen mindestens:
 
 1. die Menge der Spaltstoffe sowie ihre element- und isotopenweise Zusammensetzung,
 
@@ -373,7 +437,9 @@ Das Rechenmodell zur Berechnung von k
 
 4. die Temperatur der Anordnung.
 
-Folgende Größen des jeweils zu Grunde liegenden Rechenmodells sind bei der Ermittlung der Summe der Ungewissheiten σ
+Die Berücksichtigung von reaktivitätsmindernden Einflussfaktoren ist in dem Maße zulässig, wie ihr Vorhandensein im jeweils unterstellten Zeitraum gewährleistet werden kann.
+
+Folgende Größen des jeweils zu Grunde liegenden Rechenmodells sind bei der Ermittlung der Summe der Ungewissheiten σk mindestens zu berücksichtigen:
 
 1. Ungewissheiten bei den eingesetzten Wirkungsquerschnitten,
 
@@ -386,3 +452,5 @@ Folgende Größen des jeweils zu Grunde liegenden Rechenmodells sind bei der Erm
 5. Auswirkungen von Ungewissheiten in der Berechnung der für den Ausschluss von Kritikalität wesentlichen geologischen, geophysikalischen und geochemischen Prozesse im Endlagersystem und
 
 6. bekannte systematische Abweichungen in den verwendeten Berechnungsprogrammen.
+
+Die Ungewissheiten sowie ihre wechselseitigen Abhängigkeiten und Wechselwirkungen sind durch Unsicherheits- und Sensitivitätsanalysen zu untersuchen.

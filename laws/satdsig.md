@@ -14,9 +14,21 @@
 
 (1) Dieses Gesetz gilt
 
-1. für den Betrieb von hochwertigen Erdfernerkundungssystemen a)durch deutsche Staatsangehörige, juristische Personen oder Personenvereinigungen deutschen Rechts,b)durch ausländische juristische Personen oder Personenvereinigungen, die ihren Verwaltungssitz im Bundesgebiet haben, oderc)soweit das unveränderbare Absetzen der Befehlsfolgen zur Kommandierung des Orbitalsystems vom Bundesgebiet aus erfolgt; durch deutsche Staatsangehörige, juristische Personen oder Personenvereinigungen deutschen Rechts, durch ausländische juristische Personen oder Personenvereinigungen, die ihren Verwaltungssitz im Bundesgebiet haben, oder soweit das unveränderbare Absetzen der Befehlsfolgen zur Kommandierung des Orbitalsystems vom Bundesgebiet aus erfolgt;
+1. für den Betrieb von hochwertigen Erdfernerkundungssystemen
 
-2. für den Umgang mit den Daten, die von einem hochwertigen Erdfernerkundungssystem nach Nummer 1 erzeugt worden sind, bis zu deren Verbreiten a)durch deutsche Staatsangehörige, juristische Personen oder Personenvereinigungen deutschen Rechts,b)durch ausländische juristische Personen oder Personenvereinigungen, die ihren Verwaltungssitz im Bundesgebiet haben, oderc)soweit das Verbreiten der Daten vom Bundesgebiet aus erfolgt. durch deutsche Staatsangehörige, juristische Personen oder Personenvereinigungen deutschen Rechts, durch ausländische juristische Personen oder Personenvereinigungen, die ihren Verwaltungssitz im Bundesgebiet haben, oder soweit das Verbreiten der Daten vom Bundesgebiet aus erfolgt.
+a) durch deutsche Staatsangehörige, juristische Personen oder Personenvereinigungen deutschen Rechts,
+
+b) durch ausländische juristische Personen oder Personenvereinigungen, die ihren Verwaltungssitz im Bundesgebiet haben, oder
+
+c) soweit das unveränderbare Absetzen der Befehlsfolgen zur Kommandierung des Orbitalsystems vom Bundesgebiet aus erfolgt;
+
+2. für den Umgang mit den Daten, die von einem hochwertigen Erdfernerkundungssystem nach Nummer 1 erzeugt worden sind, bis zu deren Verbreiten
+
+a) durch deutsche Staatsangehörige, juristische Personen oder Personenvereinigungen deutschen Rechts,
+
+b) durch ausländische juristische Personen oder Personenvereinigungen, die ihren Verwaltungssitz im Bundesgebiet haben, oder
+
+c) soweit das Verbreiten der Daten vom Bundesgebiet aus erfolgt.
 
 (2) Dieses Gesetz gilt nicht für den Betrieb hochwertiger Erdfernerkundungssysteme durch eine staatliche Stelle mit militärischen oder nachrichtendienstlichen Aufgaben, soweit die Kenntnisnahme der erzeugten Daten durch Unbefugte ausgeschlossen ist. Von der Anwendung des Gesetzes ist abzusehen, wenn der Betrieb eines hochwertigen Erdfernerkundungssystems nach den Rechtsvorschriften eines anderen Mitgliedstaates der Europäischen Union erlaubt ist und diese Rechtsvorschriften den Regelungen und Schutzinteressen dieses Gesetzes vergleichbar sind. Die zuständige Behörde kann von der Anwendung des Gesetzes absehen, soweit die Rechtsvorschriften eines Drittstaates die Voraussetzungen des Satzes 2 erfüllen und eine völkerrechtliche Vereinbarung zwischen dem Drittstaat und der Bundesrepublik Deutschland besteht, in der die Vergleichbarkeit der Regelungen und Schutzinteressen festgestellt ist.
 
@@ -24,17 +36,29 @@
 
 (1) Im Sinne dieses Gesetzes
 
-1. ist Betreiber: wer das Erdfernerkundungssystem in eigener Verantwortung steuert;
+1. ist Betreiber:
 
-2. sind Daten: Signale eines Sensors oder mehrerer Sensoren eines Orbital- oder Transportsystems und alle daraus abgeleiteten Produkte, unabhängig vom Grad ihrer Verarbeitung und der Art ihrer Speicherung oder Darstellung; Datum im Sinne des § 27 ist jede Einzelangabe;
+wer das Erdfernerkundungssystem in eigener Verantwortung steuert;
 
-3. ist Datenanbieter: wer Daten, die von einem hochwertigen Erdfernerkundungssystem erzeugt worden sind, verbreitet;
+2. sind Daten:
 
-4. ist ein hochwertiges Erdfernerkundungssystem: ein raumgestütztes Transport- oder Orbitalsystem, einschließlich des Bodensegments, mit dem Daten über die Erde erzeugt werden, soweit dessen Sensor oder Sensoren selbst oder in Kombination mit einem oder mehreren anderen Sensoren technisch in der Lage ist, Daten mit besonders hohem Informationsgehalt im Sinne von Absatz 2 zu erzeugen;
+Signale eines Sensors oder mehrerer Sensoren eines Orbital- oder Transportsystems und alle daraus abgeleiteten Produkte, unabhängig vom Grad ihrer Verarbeitung und der Art ihrer Speicherung oder Darstellung; Datum im Sinne des § 27 ist jede Einzelangabe;
 
-5. ist ein Sensor: ein Teil eines raumgestützten Erdfernerkundungssystems, das elektromagnetische Wellen aller Spektralbereiche oder gravimetrische Felder aufzeichnet;
+3. ist Datenanbieter:
 
-6. ist Verbreiten: das Inverkehrbringen oder das Zugänglichmachen der Daten für Dritte.
+wer Daten, die von einem hochwertigen Erdfernerkundungssystem erzeugt worden sind, verbreitet;
+
+4. ist ein hochwertiges Erdfernerkundungssystem:
+
+ein raumgestütztes Transport- oder Orbitalsystem, einschließlich des Bodensegments, mit dem Daten über die Erde erzeugt werden, soweit dessen Sensor oder Sensoren selbst oder in Kombination mit einem oder mehreren anderen Sensoren technisch in der Lage ist, Daten mit besonders hohem Informationsgehalt im Sinne von Absatz 2 zu erzeugen;
+
+5. ist ein Sensor:
+
+ein Teil eines raumgestützten Erdfernerkundungssystems, das elektromagnetische Wellen aller Spektralbereiche oder gravimetrische Felder aufzeichnet;
+
+6. ist Verbreiten:
+
+das Inverkehrbringen oder das Zugänglichmachen der Daten für Dritte.
 
 (2) Das Bundesministerium für Wirtschaft und Energie hat durch Rechtsverordnung ohne Zustimmung des Bundesrates Bestimmungen zu erlassen, unter welchen Voraussetzungen Daten einen besonders hohen Informationsgehalt haben. Der Informationsgehalt ist dabei zu bestimmen nach
 
@@ -47,6 +71,14 @@
 4. der radiometrischen Auflösung und
 
 5. der zeitlichen Auflösung.
+
+Bei Mikrowellen- oder Radarsensoren ist der Informationsgehalt auch zu bestimmen nach
+
+1. den Polarisationsmerkmalen und
+
+2. der Phasengeschichte.
+
+Die Bestimmungen berücksichtigen die möglichen Auswirkungen, die ein Verbreiten von Daten mit besonders hohem Informationsgehalt auf die wesentlichen Sicherheitsinteressen der Bundesrepublik Deutschland, das friedliche Zusammenleben der Völker und die auswärtigen Beziehungen der Bundesrepublik Deutschland hat.
 
 ## Teil 2: Betrieb eines hochwertigen Erdfernerkundungssystems
 
@@ -66,7 +98,17 @@
 
 1. der Betreiber des hochwertigen Erdfernerkundungssystems die erforderliche Zuverlässigkeit besitzt,
 
-2. die Befehlsfolgen zur a)Kommandierung des Orbital- oder Transportsystems,b)Steuerung des Sensors oder der Sensoren,c)Steuerung der Übermittlung der Daten durch das Orbital- oder Transportsystem an ein Bodensegment des Betreibers oder einer nach § 11 zugelassenen Person undd)Steuerung des Verbreitens der Daten unmittelbar durch das Orbital- oder Transportsystemim Bundesgebiet hergestellt und durch ein vom Bundesamt für Sicherheit in der Informationstechnik geprüftes und für geeignet erklärtes Verfahren gegen Veränderung durch Dritte geschützt werden, Kommandierung des Orbital- oder Transportsystems, Steuerung des Sensors oder der Sensoren, Steuerung der Übermittlung der Daten durch das Orbital- oder Transportsystem an ein Bodensegment des Betreibers oder einer nach § 11 zugelassenen Person und Steuerung des Verbreitens der Daten unmittelbar durch das Orbital- oder Transportsystem
+2. die Befehlsfolgen zur
+
+a) Kommandierung des Orbital- oder Transportsystems,
+
+b) Steuerung des Sensors oder der Sensoren,
+
+c) Steuerung der Übermittlung der Daten durch das Orbital- oder Transportsystem an ein Bodensegment des Betreibers oder einer nach § 11 zugelassenen Person und
+
+d) Steuerung des Verbreitens der Daten unmittelbar durch das Orbital- oder Transportsystem
+
+im Bundesgebiet hergestellt und durch ein vom Bundesamt für Sicherheit in der Informationstechnik geprüftes und für geeignet erklärtes Verfahren gegen Veränderung durch Dritte geschützt werden,
 
 3. die Übermittlung der Daten durch das Orbital- oder Transportsystem an ein Bodensegment des Betreibers oder einer nach § 11 zugelassenen Person, die Übermittlung der Daten zwischen verschiedenen Standorten des Bodensegments des Betreibers und die Übermittlung der Daten vom Betreiber an eine nach § 11 zugelassene Person durch ein vom Bundesamt für Sicherheit in der Informationstechnik geprüftes und für geeignet erklärtes Verfahren gegen unbefugte Kenntnisnahme geschützt sind, und
 
@@ -86,17 +128,25 @@
 
 4. den Zeitpunkt und den Weg der Befehlsfolgen
 
+aufzuzeichnen.
+
 (2) Die Aufzeichnungen nach Absatz 1 sind mindestens fünf Jahre nach Ausführung der jeweiligen Befehlsfolge aufzubewahren und zur Einsichtnahme durch die zuständige Behörde bereitzuhalten.
 
 ### § 6 — Anzeigepflicht
 
 (1) Der Betreiber eines hochwertigen Erdfernerkundungssystems hat der zuständigen Behörde
 
-1. Änderungen von Tatsachen, die er zur Eintragung in das Handels- oder Vereinsregister anzumelden hat, und a)soweit der Betreiber in der Rechtsform einer Personenhandelsgesellschaft tätig ist, Änderungen des Gesellschaftsvertrages oderb)soweit der Betreiber in der Rechtsform einer Gesellschaft mit beschränkter Haftung tätig ist, Änderungen in den Personen der Gesellschafter oder des Umfangs ihrer Beteiligung, soweit der Betreiber in der Rechtsform einer Personenhandelsgesellschaft tätig ist, Änderungen des Gesellschaftsvertrages oder soweit der Betreiber in der Rechtsform einer Gesellschaft mit beschränkter Haftung tätig ist, Änderungen in den Personen der Gesellschafter oder des Umfangs ihrer Beteiligung,
+1. Änderungen von Tatsachen, die er zur Eintragung in das Handels- oder Vereinsregister anzumelden hat, und
+
+a) soweit der Betreiber in der Rechtsform einer Personenhandelsgesellschaft tätig ist, Änderungen des Gesellschaftsvertrages oder
+
+b) soweit der Betreiber in der Rechtsform einer Gesellschaft mit beschränkter Haftung tätig ist, Änderungen in den Personen der Gesellschafter oder des Umfangs ihrer Beteiligung,
 
 2. tatsächliche Anhaltspunkte dafür, dass ein Dritter die Befehlsfolgen zur Kommandierung des Orbital- oder Transportsystems, zur Steuerung des Sensors oder der Sensoren oder zur Steuerung der Übermittlung der Daten vom Orbital- oder Transportsystem absetzt oder abzusetzen versucht, sowie
 
 3. Änderungen der nach § 4 Abs. 1 Nr. 4 getroffenen Maßnahmen
+
+unverzüglich schriftlich oder elektronisch anzuzeigen.
 
 (2) Der Betreiber eines hochwertigen Erdfernerkundungssystems hat der zuständigen Behörde unverzüglich schriftlich oder elektronisch anzuzeigen, an welche nach § 11 zugelassenen Personen er Daten übermittelt.
 
@@ -152,11 +202,17 @@ Die vollständige oder teilweise Übernahme des Betriebs eines hochwertigen Erdf
 
 Der Datenanbieter hat der zuständigen Behörde
 
-1. Änderungen von Tatsachen, die er zur Eintragung in das Handels- oder Vereinsregister anzumelden hat, und a)soweit der Datenanbieter in der Rechtsform einer Personenhandelsgesellschaft tätig ist, Änderungen des Gesellschaftsvertrages oderb)soweit der Datenanbieter in der Rechtsform einer Gesellschaft mit beschränkter Haftung tätig ist, Änderungen in den Personen der Gesellschafter oder des Umfangs ihrer Beteiligung, soweit der Datenanbieter in der Rechtsform einer Personenhandelsgesellschaft tätig ist, Änderungen des Gesellschaftsvertrages oder soweit der Datenanbieter in der Rechtsform einer Gesellschaft mit beschränkter Haftung tätig ist, Änderungen in den Personen der Gesellschafter oder des Umfangs ihrer Beteiligung,
+1. Änderungen von Tatsachen, die er zur Eintragung in das Handels- oder Vereinsregister anzumelden hat, und
+
+a) soweit der Datenanbieter in der Rechtsform einer Personenhandelsgesellschaft tätig ist, Änderungen des Gesellschaftsvertrages oder
+
+b) soweit der Datenanbieter in der Rechtsform einer Gesellschaft mit beschränkter Haftung tätig ist, Änderungen in den Personen der Gesellschafter oder des Umfangs ihrer Beteiligung,
 
 2. Änderungen der nach § 12 Abs. 1 Nr. 2 getroffenen Maßnahmen sowie
 
 3. tatsächliche Anhaltspunkte dafür, dass die Sicherung der Daten, die mit einem hochwertigen Erdfernerkundungssystem erzeugt worden sind, nicht aufrechterhalten wird,
+
+unverzüglich schriftlich oder elektronisch anzuzeigen.
 
 ### § 14 — Auskunftspflicht
 
@@ -192,6 +248,8 @@ Die zuständige Behörde kann gegenüber dem Datenanbieter im Einzelfall diejeni
 
 4. die Bodensegmente, an welche die Daten übermittelt werden sollen,
 
+in ihrer Zusammenschau die Möglichkeit eines Schadenseintritts für die wesentlichen Sicherheitsinteressen der Bundesrepublik Deutschland, das friedliche Zusammenleben der Völker oder die auswärtigen Beziehungen der Bundesrepublik Deutschland ergeben. Die Zusammenschau nach Satz 1 erfolgt in Ansehung der Person des Anfragenden und soll die Personen berücksichtigen, die bestimmungsgemäß mit den Daten in Kontakt kommen, einschließlich deren gewöhnlichen Aufenthaltsortes. Der Datenanbieter hat dazu die Identität des Anfragenden in geeigneter Weise zu prüfen und die Nennung der Personen einschließlich deren gewöhnlichen Aufenthaltsortes zu verlangen, die bestimmungsgemäß mit den Daten in Kontakt kommen.
+
 (3) Das Bundesministerium für Wirtschaft und Energie hat im Einvernehmen mit dem Bundesministerium der Verteidigung, dem Auswärtigen Amt und dem Bundesministerium des Innern, für Bau und Heimat durch Rechtsverordnung ohne Zustimmung des Bundesrates Bestimmungen zu erlassen, unter welchen Voraussetzungen nach Absatz 2 die Möglichkeit eines Schadenseintritts für die genannten Schutzgüter gegeben ist. Dabei berücksichtigt es regelmäßig zu aktualisierende Feststellungen der Sicherheitsanforderungen der betroffenen Behörden, die Verpflichtungen und Vereinbarungen der Bundesrepublik Deutschland gegenüber den Mitgliedstaaten der Europäischen Union, den Parteien des Nordatlantikvertrages vom 4. April 1949 (BGBl. 1955 II S. 289) in der Fassung des Protokolls vom 17. Oktober 1951 (BGBl. 1955 II S. 293) und gegenüber Australien, Japan, Neuseeland und der Schweiz, den Stand der Technik in Bezug auf die Erzeugung von Daten mit besonders hohem Informationsgehalt, die bestehenden Regelungen, unter denen der Anfragende die Daten weiter übermitteln könnte, und die Verfügbarkeit von vergleichbaren Daten auf internationalen Märkten. In der Rechtsverordnung ist festzulegen, nach welchem Verfahren die Zusammenschau nach Absatz 2 Satz 1 und 2 erfolgt. Die Rechtsverordnung darf dem Datenanbieter keinen eigenen Einschätzungsspielraum belassen, ob eine Anfrage sensitiv ist. Auf bevorstehende Änderungen der Rechtsverordnung kann der Datenanbieter hingewiesen werden. Das Bundesministerium für Wirtschaft und Energie kann im Einvernehmen mit dem Bundesministerium der Verteidigung und dem Auswärtigen Amt die Ermächtigung durch Rechtsverordnung ohne Zustimmung des Bundesrates ganz oder teilweise auf das Bundesamt für Wirtschaft und Ausfuhrkontrolle übertragen.
 
 ### § 18 — Dokumentationspflicht
@@ -218,6 +276,8 @@ Die zuständige Behörde kann gegenüber dem Datenanbieter im Einzelfall diejeni
 
 10. die Rechnungen.
 
+Die Sätze 1 und 2 Nr. 4 bis 10 gelten entsprechend, wenn Daten ohne Anfrage verbreitet werden. Wird eine Anfrage auf Verbreiten von Daten eines hochwertigen Erdfernerkundungssystems aus einem Archiv ausgeführt, so ist für die Protokollierung und Dokumentation nach Satz 2 Nr. 4 und 5 ein Verweis auf eine anderweitige Protokollierung und Dokumentation ausreichend.
+
 (2) Die Aufzeichnungen nach Absatz 1 sind mindestens fünf Jahre nach Erzeugung der jeweiligen Daten aufzubewahren und zur Einsichtnahme durch die zuständige Behörde bereitzuhalten.
 
 (3) Der Datenanbieter ist verpflichtet, gleichartige Protokolle und Dokumentationen fremder Bodensegmente bereitzuhalten, die er bei der Bedienung der Anfrage auf Verbreiten von Daten eines hochwertigen Erdfernerkundungssystems einsetzt. Absatz 2 gilt entsprechend.
@@ -241,6 +301,8 @@ Die zuständige Behörde kann eine Sammelerlaubnis erteilen, wenn ein Datenanbie
 1. Darstellungen von Daten mit stark vermindertem Informationsgehalt oder Metadaten für jedermann zugänglich machen oder
 
 2. sensitive Anfragen, die in gleichartiger Weise von derselben Person für eine unbestimmte Anzahl von Daten eines hochwertigen Erdfernerkundungssystems angefragt werden, bedienen will.
+
+Die Sammelerlaubnis ergeht unter den Voraussetzungen des § 19 Abs. 2 und darf nur unter Vorbehalt des Widerrufs erteilt werden. Eine Sammelerlaubnis nach Satz 1 Nr. 1 hat zu bestimmen, welchen Informationsgehalt die Daten höchstens haben dürfen. Eine Sammelerlaubnis nach Satz 1 Nr. 2 darf nur für eine bestimmte Frist erteilt werden, die drei Jahre nicht überschreiten soll.
 
 ## Teil 4: Vorrangige Bedienung von Anfragen der Bundesrepublik Deutschland
 
@@ -296,6 +358,8 @@ Der Betreiber eines hochwertigen Erdfernerkundungssystems ist verpflichtet, in d
 
 2. zur Verhütung oder zur Verfolgung von Straftaten.
 
+Eine Übermittlung nach Satz 1 Nr. 2 ist nur zulässig, wenn tatsächliche Anhaltspunkte für die zukünftige Begehung oder das Vorliegen von Straftaten bestehen. Darüber hinaus kann die zuständige Behörde diese personenbezogenen Daten an den Bundesnachrichtendienst übermitteln, wenn die Voraussetzungen des § 10 Absatz 3 des BND-Gesetzes erfüllt sind. Der Dritte, an den die personenbezogenen Daten übermittelt werden, darf diese nur für den Zweck verwenden, zu dessen Erfüllung sie übermittelt werden.
+
 (2) In Strafverfahren wegen eines Verstoßes gegen dieses Gesetz dürfen Gerichte und Staatsanwaltschaften obersten Bundesbehörden personenbezogene Daten übermitteln, wenn dies zur Abwehr einer Gefahr für die wesentlichen Sicherheitsinteressen der Bundesrepublik Deutschland oder zur Verhinderung einer Störung des friedlichen Zusammenlebens der Völker oder einer erheblichen Störung der auswärtigen Beziehungen der Bundesrepublik Deutschland erforderlich ist. Die nach Satz 1 erlangten personenbezogenen Daten dürfen nur zu den dort genannten Zwecken verwendet werden. Der Dritte, an den die personenbezogenen Daten übermittelt werden, darf diese an eine nicht in Satz 1 genannte öffentliche Stelle zudem nur weiter übermitteln, wenn das Interesse an der Verwendung der übermittelten personenbezogenen Daten das Interesse des Betroffenen an der Geheimhaltung erheblich überwiegt und der Untersuchungszweck des Strafverfahrens nicht gefährdet werden kann.
 
 (3) Betriebs- und Geschäftsgeheimnisse stehen personenbezogenen Daten gleich.
@@ -310,7 +374,13 @@ Der Betreiber eines hochwertigen Erdfernerkundungssystems ist verpflichtet, in d
 
 2. (weggefallen)
 
-3. ohne Erlaubnis a)nach § 10 Satz 1 den Betrieb eines hochwertigen Erdfernerkundungssystems oder von Teilen eines solchen übernimmt,b)nach § 19 Abs. 1 Satz 1 eine sensitive Anfrage bedient oderc)nach § 19 Abs. 1 Satz 2 Daten ohne Anfrage verbreitet, nach § 10 Satz 1 den Betrieb eines hochwertigen Erdfernerkundungssystems oder von Teilen eines solchen übernimmt, nach § 19 Abs. 1 Satz 1 eine sensitive Anfrage bedient oder nach § 19 Abs. 1 Satz 2 Daten ohne Anfrage verbreitet,
+3. ohne Erlaubnis
+
+a) nach § 10 Satz 1 den Betrieb eines hochwertigen Erdfernerkundungssystems oder von Teilen eines solchen übernimmt,
+
+b) nach § 19 Abs. 1 Satz 1 eine sensitive Anfrage bedient oder
+
+c) nach § 19 Abs. 1 Satz 2 Daten ohne Anfrage verbreitet,
 
 4. einer vollziehbaren Anordnung nach § 9 Abs. 1, 2 oder § 16 zuwiderhandelt,
 
@@ -339,6 +409,8 @@ Der Betreiber eines hochwertigen Erdfernerkundungssystems ist verpflichtet, in d
 2. das friedliche Zusammenleben der Völker oder
 
 3. die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich
+
+zu gefährden.
 
 (2) Der Versuch ist strafbar.
 

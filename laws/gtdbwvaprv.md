@@ -2,7 +2,7 @@
 
 **Abkürzung:** GtDBWVAPrV
 **Ausfertigungsdatum:** 2009-10-02
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 12 V v. 11.3.2026 I Nr. 67
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 12 V v. 11.3.2026 I Nr. 67, Nr. 115
 
 ---
 
@@ -218,7 +218,15 @@ Das Auswahlverfahren besteht aus
 
 (1) In den Vorbereitungsdienst für den gehobenen technischen Verwaltungsdienst in der Bundeswehrverwaltung im Verwendungsbereich Wehrtechnik kann eingestellt werden, wer
 
-1. bei einem Vorbereitungsdienst a)nach § 2 Nummer 1 einen Bachelor- oder einen gleichwertigen Abschluss in einem Studienfach besitzt, das einem der Fachgebiete nach § 1 Absatz 3 zugeordnet werden kann, oderb)nach § 2 Nummer 3 aa)die Zugangsberechtigung für eine mit der Einstellungsbehörde kooperierende Hochschule nachweist undbb)ein Vorpraktikum absolviert hat, das in der Studien- und Prüfungsordnung der mit der Einstellungsbehörde kooperierenden Hochschule vorgeschrieben ist, nach § 2 Nummer 1 einen Bachelor- oder einen gleichwertigen Abschluss in einem Studienfach besitzt, das einem der Fachgebiete nach § 1 Absatz 3 zugeordnet werden kann, oder nach § 2 Nummer 3 aa)die Zugangsberechtigung für eine mit der Einstellungsbehörde kooperierende Hochschule nachweist undbb)ein Vorpraktikum absolviert hat, das in der Studien- und Prüfungsordnung der mit der Einstellungsbehörde kooperierenden Hochschule vorgeschrieben ist, die Zugangsberechtigung für eine mit der Einstellungsbehörde kooperierende Hochschule nachweist und ein Vorpraktikum absolviert hat, das in der Studien- und Prüfungsordnung der mit der Einstellungsbehörde kooperierenden Hochschule vorgeschrieben ist,
+1. bei einem Vorbereitungsdienst
+
+a) nach § 2 Nummer 1 einen Bachelor- oder einen gleichwertigen Abschluss in einem Studienfach besitzt, das einem der Fachgebiete nach § 1 Absatz 3 zugeordnet werden kann, oder
+
+b) nach § 2 Nummer 2
+
+aa) die Zugangsberechtigung für eine mit der Einstellungsbehörde kooperierende Hochschule nachweist und
+
+bb) ein Vorpraktikum absolviert hat, das in der Studien- und Prüfungsordnung der mit der Einstellungsbehörde kooperierenden Hochschule vorgeschrieben ist,
 
 2. das Auswahlverfahren bestanden hat und
 
@@ -256,8 +264,6 @@ Das Auswahlverfahren besteht aus
 
 (3) Die Reihenfolge und die Dauer der einzelnen Ausbildungsabschnitte ergeben sich aus dem Ausbildungsplan nach § 17 Absatz 2 Satz 3. Die Ausbildungsabschnitte können durch Exkursionen ergänzt werden.
 
-> § 10 Abs. 1 Satz 2 Nr. 2 Kursivdruck: IdF d. Art. 2 Abs. 12 Nr. 6 V v. 11.3.2026 I Nr. 67 mWv 17.3.2026, Änderungsanweisung müsste richtig lauten: "In § 10 Absatz 1 Satz 2 Nummer 2..."
-
 ### § 11 — Lehrgang „Aufgaben und Organisation der Bundeswehr und Statusfragen“
 
 Im Lehrgang „Aufgaben und Organisation der Bundeswehr und Statusfragen“ werden die Anwärterinnen und Anwärter mit den Rechten und Pflichten der Beamtinnen und Beamten vertraut gemacht. Ihnen wird ein Überblick vermittelt über
@@ -271,6 +277,8 @@ Im Lehrgang „Aufgaben und Organisation der Bundeswehr und Statusfragen“ werd
 4. das Beihilferecht und
 
 5. die Vorschriften zur Korruptionsprävention.
+
+Zudem wird ihnen ihr Arbeitsumfeld in der Bundeswehr mit den zugehörigen Organisationsbereichen und Arbeitsabläufen vorgestellt. Einzelheiten regelt der Lehrplan.
 
 ### § 12 — Vorstellung der Verwendungsmöglichkeiten im Verwendungsbereich Wehrtechnik des gehobenen technischen Verwaltungsdienstes
 
@@ -313,6 +321,8 @@ Den Anwärterinnen und Anwärtern werden die für die spätere Aufgabenwahrnehmu
 2. des Organisationsbereichs Cyber- und Informationsraum sowie
 
 3. des Organisationsbereichs Infrastruktur, Umweltschutz und Dienstleistungen.
+
+Der Schwerpunkt liegt hierbei auf der vorgesehenen Erstverwendung der Anwärterinnen und Anwärter. Sie sollen ihr Wissen um wehrtechnische sowie wirtschaftliche Kenntnisse ergänzen. Das in den Lehrgängen erworbene Wissen soll interdisziplinär in der Praxis angewandt und vertieft werden. Die Anwärterinnen und Anwärter werden mit den besonderen Belangen der Bundeswehrverwaltung vertraut gemacht. Sie werden zur selbständigen und eigenverantwortlichen Arbeit angeleitet. Außerdem dient die praktische Ausbildung dem Erwerb praktischer Kenntnisse in Verwaltungs- und Haushaltsangelegenheiten sowie im Vergabe- und Vertragsrecht. Die Inhalte der praktischen Ausbildung regelt der Ausbildungsrahmenplan, den die Einstellungsbehörde erstellt. Dieser bedarf der Zustimmung des Bundesministeriums der Verteidigung.
 
 (2) Die Einstellungsbehörde kann vorsehen, dass die praktische Ausbildung teilweise auch bei anderen in- oder ausländischen öffentlichen Stellen oder Industriebetrieben oder bei über- oder zwischenstaatlichen Stellen durchgeführt wird.
 
@@ -380,6 +390,8 @@ Für den erfolgreichen Abschluss des Bachelorstudiums müssen Studierende eine v
 
 3. fachlicher Gesichtspunkte in Bezug auf die Bewertung der schriftlichen Prüfungsarbeiten.
 
+Werden mehrere Prüfungskommissionen für die schriftlichen Aufsichtsarbeiten oder die mündliche Prüfung eingerichtet, so kann das Prüfungsamt eine Beamtin oder einen Beamten des höheren technischen Verwaltungsdienstes im Verwendungsbereich Wehrtechnik mit der Leitung dieses Teils der Laufbahnprüfung beauftragen.Die Beachtung einheitlicher Bewertungsmaßstäbe ist zu gewährleisten. Das Prüfungsamt bestellt die Mitglieder und Ersatzmitglieder der Prüfungskommissionen. Die Spitzenorganisationen der Gewerkschaften und der Berufsverbände des öffentlichen Dienstes können Mitglieder vorschlagen. Die Mitglieder und Ersatzmitglieder werden für die Dauer von höchstens fünf Jahren bestellt; Wiederbestellung ist zulässig.
+
 (2) Mitglieder einer Prüfungskommission für die Bewertung der schriftlichen Aufsichtsarbeiten sind
 
 1. eine Lehrkraft des Bildungszentrums der Bundeswehr oder eine Beamtin oder ein Beamter des höheren technischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender (Erstprüferin oder Erstprüfer) und
@@ -425,6 +437,8 @@ Das Prüfungsamt setzt Ort und Zeit der schriftlichen Aufsichtsarbeiten, der Pra
 1. dem Prüfungsgebiet „Allgemeine Wehrtechnik, technisches Projektmanagement und Wirtschaftlichkeit im Projektmanagement“ (§ 13 Absatz 1 bis 3) und
 
 2. dem Prüfungsgebiet „Fachtechnik einzelner wehrtechnischer Fachgebiete“ (§ 14)
+
+zu entnehmen.
 
 (3) Für die Bearbeitung stehen jeweils vier Zeitstunden zur Verfügung. Das Prüfungsamt entscheidet, welche Hilfsmittel benutzt werden dürfen, und stellt sie zur Verfügung.
 
@@ -498,9 +512,52 @@ Das Prüfungsamt setzt Ort und Zeit der schriftlichen Aufsichtsarbeiten, der Pra
 
 ### § 32 — Bewertung von Prüfungsleistungen
 
+(1) Die Leistungen werden mit folgenden Noten und Rangpunkten bewertet:
+
+| Note | Rangpunkte | Bedeutung |
+| --- | --- | --- |
+| sehr gut (1) | 14 bis 15 | eine Leistung, die den Anforderungen in besonderem Maße entspricht, |
+| gut (2) | 11 bis 13 | eine Leistung, die den Anforderungen voll entspricht, |
+| befriedigend (3) | 8 bis 10 | eine Leistung, die im Allgemeinen den Anforderungen entspricht, |
+| ausreichend (4) | 5 bis 7 | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht, |
+| mangelhaft (5) | 2 bis 4 | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten, |
+| ungenügend (6) | 0 bis 1 | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
+
+Durchschnittsrangpunktzahlen werden aus den Rangpunkten errechnet; sie werden auf zwei Dezimalstellen ohne Auf- oder Abrundung berechnet.
+
 (2) Bei der Bewertung schriftlicher Leistungen werden die Leistungspunkte entsprechend der Anzahl, der Zusammensetzung und der Schwierigkeit der für die Leistung maßgebenden Anforderungen vergeben. Soweit eine Anforderung erfüllt ist, wird die entsprechende Anzahl von Punkten der Leistung zugerechnet. Bei der Bewertung werden neben der fachlichen Leistung die Gliederung, die Klarheit der Darstellung und das Ausdrucksvermögen angemessen berücksichtigt.
 
+(3) Dem prozentualen Anteil der Leistungspunkte werden die Rangpunkte wie folgt zugeordnet:
+
+| Prozentualer Anteil der Leistungspunkte | Rangpunkte |
+| --- | --- |
+| 93,70 bis 100,00 | 15 |
+| 87,50 bis 93,69 | 14 |
+| 83,40 bis 87,49 | 13 |
+| 79,20 bis 83,39 | 12 |
+| 75,00 bis 79,19 | 11 |
+| 70,90 bis 74,99 | 10 |
+| 66,70 bis 70,89 | 9 |
+| 62,50 bis 66,69 | 8 |
+| 58,40 bis 62,49 | 7 |
+| 54,20 bis 58,39 | 6 |
+| 50,00 bis 54,19 | 5 |
+| 41,70 bis 49,99 | 4 |
+| 33,40 bis 41,69 | 3 |
+| 25,00 bis 33,39 | 2 |
+| 12,50 bis 24,99 | 1 |
+| 0,00 bis 12,49 | 0 |
+
 ### § 33 — Gesamtergebnis
+
+(1) Im Anschluss an die mündliche Prüfung setzt die Prüfungskommission die Abschlussnote fest. Dabei werden berücksichtigt:
+
+| 1. die Rangpunkte der Aufsichtsarbeiten | mit je 20 Prozent, |
+| --- | --- |
+| 2. die Rangpunkte der Praxisarbeit | mit 30 Prozent und |
+| 3. die Durchschnittsrangpunktzahl der mündlichen Prüfung | mit 30 Prozent. |
+
+Soweit die abschließend errechnete Durchschnittsrangpunktzahl 5 oder mehr beträgt, werden Dezimalstellen von 50 bis 99 für die Bildung der Abschlussnote aufgerundet; im Übrigen bleiben Dezimalstellen für die Bildung von Noten unberücksichtigt.
 
 (2) Die oder der Vorsitzende der Prüfungskommission teilt den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die erreichten Rangpunkte mit und erläutert sie auf Wunsch kurz mündlich.
 

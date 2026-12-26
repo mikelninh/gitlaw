@@ -38,18 +38,37 @@ Bei der Berechnung der Einkünfte in Geld oder Geldeswert, die nach § 82 Abs. 1
 
 4. notwendige Mehraufwendungen infolge Führung eines doppelten Haushalts nach näherer Bestimmung des Absatzes 7.
 
+Ausgaben im Sinne des Satzes 1 sind nur insoweit zu berücksichtigen, als sie von dem Bezieher des Einkommens selbst getragen werden.
+
 (5) Als Aufwendungen für Arbeitsmittel (Absatz 4 Nr. 1) kann ein monatlicher Pauschbetrag von 5,20 Euro berücksichtigt werden, wenn nicht im Einzelfall höhere Aufwendungen nachgewiesen werden.
 
 (6) Wird für die Fahrt zwischen Wohnung und Arbeitsstätte (Absatz 4 Nr. 2) ein eigenes Kraftfahrzeug benutzt, gilt folgendes:
 
 1. Wäre bei Nichtvorhandensein eines Kraftfahrzeuges die Benutzung eines öffentlichen Verkehrsmittels notwendig, so ist ein Betrag in Höhe der Kosten der tariflich günstigsten Zeitkarte abzusetzen.
 
-2. Ist ein öffentliches Verkehrsmittel nicht vorhanden oder dessen Benutzung im Einzelfall nicht zumutbar und deshalb die Benutzung eines Kraftfahrzeuges notwendig, so sind folgende monatliche Pauschbeträge abzusetzen:a)bei Benutzung eines Kraftwagens5,20 Euro,b)bei Benutzung eines Kleinstkraftwagens (drei- oder vierrädriges Kraftfahrzeug, dessen Motor einen Hubraum von nicht mehr als 500 ccm hat)3,70 Euro,c)bei Benutzung eines Motorrades oder eines Motorrollers2,30 Euro,d)bei Benutzung eines Fahrrades mit Motor1,30 Euro bei Benutzung eines Kraftwagens5,20 Euro, 5,20 Euro, 5,20 Euro, bei Benutzung eines Kleinstkraftwagens (drei- oder vierrädriges Kraftfahrzeug, dessen Motor einen Hubraum von nicht mehr als 500 ccm hat)3,70 Euro, 3,70 Euro, 3,70 Euro, bei Benutzung eines Motorrades oder eines Motorrollers2,30 Euro, 2,30 Euro, 2,30 Euro, bei Benutzung eines Fahrrades mit Motor1,30 Euro 1,30 Euro 1,30 Euro für jeden vollen Kilometer, den die Wohnung von der Arbeitsstätte entfernt liegt, jedoch für nicht mehr als 40 Kilometer. Bei einer Beschäftigungsdauer von weniger als einem Monat sind die Beträge anteilmäßig zu kürzen.
+2. Ist ein öffentliches Verkehrsmittel nicht vorhanden oder dessen Benutzung im Einzelfall nicht zumutbar und deshalb die Benutzung eines Kraftfahrzeuges notwendig, so sind folgende monatliche Pauschbeträge abzusetzen:
+
+a) bei Benutzung eines Kraftwagens
+
+5,20 Euro,
+
+b) bei Benutzung eines Kleinstkraftwagens (drei- oder vierrädriges Kraftfahrzeug, dessen Motor einen Hubraum von nicht mehr als 500 ccm hat)
+
+3,70 Euro,
+
+c) bei Benutzung eines Motorrades oder eines Motorrollers
+
+2,30 Euro,
+
+d) bei Benutzung eines Fahrrades mit Motor
+
+1,30 Euro
+
+für jeden vollen Kilometer, den die Wohnung von der Arbeitsstätte entfernt liegt, jedoch für nicht mehr als 40 Kilometer. Bei einer Beschäftigungsdauer von weniger als einem Monat sind die Beträge anteilmäßig zu kürzen.
 
 (7) Ist der Bezieher des Einkommens außerhalb des Ortes beschäftigt, an dem er einen eigenen Hausstand unterhält, und kann ihm weder der Umzug noch die tägliche Rückkehr an den Ort des eigenen Hausstandes zugemutet werden, so sind die durch Führung des doppelten Haushalts ihm nachweislich entstehenden Mehraufwendungen, höchstens ein Betrag von 130 Euro monatlich, sowie die unter Ausnutzung bestehender Tarifvergünstigungen entstehenden Aufwendungen für Fahrtkosten der zweiten Wagenklasse für eine Familienheimfahrt im Kalendermonat abzusetzen. Ein eigener Hausstand ist dann anzunehmen, wenn der Bezieher des Einkommens eine Wohnung mit eigener oder selbstbeschaffter Möbelausstattung besitzt. Eine doppelte Haushaltsführung kann auch dann anerkannt werden, wenn der Bezieher des Einkommens nachweislich ganz oder überwiegend die Kosten für einen Haushalt trägt, den er gemeinsam mit nächsten Angehörigen führt.
 
-### § 4 — Einkünfte aus Land- und Forstwirtschaft, Gewerbebetrieb
-und selbständiger Arbeit
+### § 4 — Einkünfte aus Land- und Forstwirtschaft, Gewerbebetrieb und selbständiger Arbeit
 
 (1) Welche Einkünfte zu den Einkünften aus Land- und Forstwirtschaft, Gewerbebetrieb und selbständiger Arbeit gehören, bestimmt sich nach § 13 Abs. 1 und 2, § 15 Abs. 1 und § 18 Abs. 1 des Einkommensteuergesetzes; der Nutzungswert der Wohnung im eigenen Haus bleibt unberücksichtigt.
 
@@ -69,8 +88,9 @@ und selbständiger Arbeit
 
 4. der Verordnung über Steuervergünstigungen zur Förderung des Baues von Landarbeiterwohnungen in der Fassung der Bekanntmachung vom 6. August 1974 (Bundesgesetzbl. I S. 1869)
 
-### § 5 — Sondervorschrift für die Einkünfte aus Land- und
-Forstwirtschaft
+vorgenommen worden sind, dem durch das Finanzamt festgestellten Gewinn wieder hinzuzurechnen. Soweit jedoch in diesen Fällen notwendige Ausgaben für die Anschaffung oder Herstellung der in Satz 1 genannten Wirtschaftsgüter im Feststellungszeitraum geleistet worden sind, sind sie vom Gewinn abzusetzen.
+
+### § 5 — Sondervorschrift für die Einkünfte aus Land- und Forstwirtschaft
 
 (1) Die Träger der Sozialhilfe können mit Zustimmung der zuständigen Landesbehörde die Einkünfte aus Land- und Forstwirtschaft abweichend von § 4 nach § 7 der Dritten Verordnung über Ausgleichsleistungen nach dem Lastenausgleichsgesetz (3. LeistungsDV-LA) berechnen; der Nutzungswert der Wohnung im eigenen Haus bleibt jedoch unberücksichtigt.
 
@@ -104,7 +124,18 @@ Forstwirtschaft
 
 5. sonstige Aufwendungen zur Bewirtschaftung des Haus- und Grundbesitzes, ohne besonderen Nachweis Aufwendungen in Höhe von 1 vom Hundert der Jahresroheinnahmen.
 
+Zum Erhaltungsaufwand im Sinne des Satzes 1 Nr. 4 gehören die Ausgaben für Instandsetzung und Instandhaltung, nicht jedoch die Ausgaben für Verbesserungen; ohne Nachweis können bei Wohngrundstücken, die vor dem 1. Januar 1925 bezugsfähig geworden sind, 15 vom Hundert, bei Wohngrundstücken, die nach dem 31. Dezember 1924 bezugsfähig geworden sind, 10 vom Hundert der Jahresroheinnahmen als Erhaltungsaufwand berücksichtigt werden.
+
 (3) Die in Absatz 2 genannten Ausgaben sind von den Einnahmen insoweit nicht abzusetzen, als sie auf den vom Vermieter oder Verpächter selbst genutzten Teil des vermieteten oder verpachteten Gegenstandes entfallen.
+
+(4) Als Einkünfte aus der Vermietung von möblierten Wohnungen und von Zimmern sind anzusetzen
+
+| bei möblierten Wohnungen | 80 vom Hundert, |
+| --- | --- |
+| bei möblierten Zimmern | 70 vom Hundert, |
+| bei Leerzimmern | 90 vom Hundert |
+
+der Roheinnahmen. Dies gilt nicht, wenn geringere Einkünfte nachgewiesen werden.
 
 (5) Die Einkünfte sind als Jahreseinkünfte, bei der Vermietung von möblierten Wohnungen und von Zimmern jedoch als Monatseinkünfte zu berechnen. Sind sie als Jahreseinkünfte zu berechnen, gilt § 6 Abs. 3 entsprechend.
 

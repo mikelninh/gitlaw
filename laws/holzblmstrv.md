@@ -2,7 +2,7 @@
 
 **Abkürzung:** HolzblMstrV
 **Ausfertigungsdatum:** 2022-06-09
-**Stand:** Ersetzt V 7110-3-133 v. 7.10.1997 I 2455 (HoblMstrV)
+**Hinweis:** Ersetzt V 7110-3-133 v. 7.10.1997 I 2455 (HoblMstrV)
 
 ---
 
@@ -18,7 +18,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Holzblasinstrumentenmacher-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowiei)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Holzblasinstrumentenmacher-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie
+
+i) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -30,9 +48,55 @@ In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwer
 
 6. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-7. Leistungen im Holzblasinstrumentenmacher-Handwerk erbringen, insbesondere a)Skizzen, Konstruktionszeichnungen und Fertigungspläne mit Materialbedarfsplanungen und Verfahrensauswahl auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen,b)Intonation von Holzblasinstrumenten beurteilen und verbessern,c)Klappenmechaniken und deren Aufbau planen,d)Prototypen für Holzblasinstrumente und Teile davon entwickeln, bauen und testen,e)Spezialwerkzeuge für die Herstellung und Bearbeitung von Holzblasinstrumenten, insbesondere Kopiervorrichtungen, Werkzeuge zur Bearbeitung der Innenbohrung, Biegevorrichtungen und Schablonen herstellen,f)Bauteile für Holzblasinstrumente planen, fertigen und verbinden,g)Holzblasinstrumente zerlegen und reinigen, sowohl Holz- als auch Metallbauteile entlacken,h)Mechaniken instand setzen, Korpusse und Mundstücke instand setzen,i)Oberflächen bearbeiten sowiej)Holzblasinstrumente anspielen und ausstimmen, Skizzen, Konstruktionszeichnungen und Fertigungspläne mit Materialbedarfsplanungen und Verfahrensauswahl auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen, Intonation von Holzblasinstrumenten beurteilen und verbessern, Klappenmechaniken und deren Aufbau planen, Prototypen für Holzblasinstrumente und Teile davon entwickeln, bauen und testen, Spezialwerkzeuge für die Herstellung und Bearbeitung von Holzblasinstrumenten, insbesondere Kopiervorrichtungen, Werkzeuge zur Bearbeitung der Innenbohrung, Biegevorrichtungen und Schablonen herstellen, Bauteile für Holzblasinstrumente planen, fertigen und verbinden, Holzblasinstrumente zerlegen und reinigen, sowohl Holz- als auch Metallbauteile entlacken, Mechaniken instand setzen, Korpusse und Mundstücke instand setzen, Oberflächen bearbeiten sowie Holzblasinstrumente anspielen und ausstimmen,
+7. Leistungen im Holzblasinstrumentenmacher-Handwerk erbringen, insbesondere
 
-8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)Eigenschaften und Zustand von Materialien in Abhängigkeit von äußeren Einflüssen,b)Eigenschaften von Materialien sowie die rechtlichen Rahmenbedingungen, insbesondere zum Umwelt-, Klima-, Arten- und Gesundheitsschutz für die Verwendung von Materialien,c)akustische und musikalische Grundlagen,d)Mensuren, Bauarten und Stilrichtungen von Holzblasinstrumenten, insbesondere auch von historischen Holzblasinstrumenten,e)Verfahren zur Überprüfung von Holzblasinstrumenten,f)Verfahren zur Verformung, Verbindung und Oberflächenveredelung von Materialien,g)Maßnahmen zum Arbeitsschutz und zur Unfallverhütung,h)die Handhabung, die Lagerung, die Verarbeitung und die Entsorgung von Gefahrgütern,i)Verfahren zur Ausstimmung von Holzblasinstrumenten,j)die berufsbezogenen Rechtsvorschriften und technischen Normen,k)die allgemein anerkannten Regeln der Technik,l)das einzusetzende Personal sowie die Materialien, die Arbeits- und Betriebsmittel sowiem)die Möglichkeiten zum Einsatz von Auszubildenden, Eigenschaften und Zustand von Materialien in Abhängigkeit von äußeren Einflüssen, Eigenschaften von Materialien sowie die rechtlichen Rahmenbedingungen, insbesondere zum Umwelt-, Klima-, Arten- und Gesundheitsschutz für die Verwendung von Materialien, akustische und musikalische Grundlagen, Mensuren, Bauarten und Stilrichtungen von Holzblasinstrumenten, insbesondere auch von historischen Holzblasinstrumenten, Verfahren zur Überprüfung von Holzblasinstrumenten, Verfahren zur Verformung, Verbindung und Oberflächenveredelung von Materialien, Maßnahmen zum Arbeitsschutz und zur Unfallverhütung, die Handhabung, die Lagerung, die Verarbeitung und die Entsorgung von Gefahrgütern, Verfahren zur Ausstimmung von Holzblasinstrumenten, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, die Arbeits- und Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Skizzen, Konstruktionszeichnungen und Fertigungspläne mit Materialbedarfsplanungen und Verfahrensauswahl auch unter Anwendung von Informations- und Kommunikationstechnologien anfertigen,
+
+b) Intonation von Holzblasinstrumenten beurteilen und verbessern,
+
+c) Klappenmechaniken und deren Aufbau planen,
+
+d) Prototypen für Holzblasinstrumente und Teile davon entwickeln, bauen und testen,
+
+e) Spezialwerkzeuge für die Herstellung und Bearbeitung von Holzblasinstrumenten, insbesondere Kopiervorrichtungen, Werkzeuge zur Bearbeitung der Innenbohrung, Biegevorrichtungen und Schablonen herstellen,
+
+f) Bauteile für Holzblasinstrumente planen, fertigen und verbinden,
+
+g) Holzblasinstrumente zerlegen und reinigen, sowohl Holz- als auch Metallbauteile entlacken,
+
+h) Mechaniken instand setzen, Korpusse und Mundstücke instand setzen,
+
+i) Oberflächen bearbeiten sowie
+
+j) Holzblasinstrumente anspielen und ausstimmen,
+
+8. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) Eigenschaften und Zustand von Materialien in Abhängigkeit von äußeren Einflüssen,
+
+b) Eigenschaften von Materialien sowie die rechtlichen Rahmenbedingungen, insbesondere zum Umwelt-, Klima-, Arten- und Gesundheitsschutz für die Verwendung von Materialien,
+
+c) akustische und musikalische Grundlagen,
+
+d) Mensuren, Bauarten und Stilrichtungen von Holzblasinstrumenten, insbesondere auch von historischen Holzblasinstrumenten,
+
+e) Verfahren zur Überprüfung von Holzblasinstrumenten,
+
+f) Verfahren zur Verformung, Verbindung und Oberflächenveredelung von Materialien,
+
+g) Maßnahmen zum Arbeitsschutz und zur Unfallverhütung,
+
+h) die Handhabung, die Lagerung, die Verarbeitung und die Entsorgung von Gefahrgütern,
+
+i) Verfahren zur Ausstimmung von Holzblasinstrumenten,
+
+j) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+k) die allgemein anerkannten Regeln der Technik,
+
+l) das einzusetzende Personal sowie die Materialien, die Arbeits- und Betriebsmittel sowie
+
+m) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 9. Arten und Eigenschaften von zu bearbeitenden und zu verarbeitenden Materialien berücksichtigen,
 
@@ -61,6 +125,24 @@ In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwer
 1. ein Holzblasinstrument einschließlich der Kostenkalkulation zu planen, herzustellen, anzuspielen, auszustimmen und die Ergebnisse zu dokumentieren oder
 
 2. für ein bestehendes Holzblasinstrument eine benutzerbezogene Anpassung oder Reparatur, die sowohl den Korpus mit seinen akustischen Eigenschaften als auch die Mechanik umfasst, zu planen, die dafür benötigten Teile herzustellen und in das Holzblasinstrument einzubauen, das Holzblasinstrument anzuspielen, auszustimmen und die Ergebnisse zu dokumentieren.
+
+Für die Arbeiten nach Satz 1 Nummer 2 hat der Prüfling ein Holzblasinstrument aus den folgenden Holzblasinstrumentenfamilien auszuwählen:
+
+1. Klarinetten,
+
+2. Saxophone,
+
+3. Oboen,
+
+4. Fagotte,
+
+5. Querflöten,
+
+6. Blockflöten,
+
+7. Dudelsäcke.
+
+Das ausgewählte Holzblasinstrument muss eine zusammenhängende Klappenmechanik mit Hebelverbindung aufweisen.
 
 (3) Die Planungsarbeiten bestehen aus einer Begründung des Instrumentenaufbaus und der Herstellungsweise, einer Entwurfsskizze, einer Gesamtzeichnung des Instruments mit allen zur Herstellung, Anpassung oder Reparatur notwendigen Informationen, einer Stück- und Materialliste sowie der Kostenkalkulation. Auf dieser Grundlage sind im Rahmen der Durchführung Korpusbauteile, Bauteile der Klappenmechanik und Tonlöcher herzustellen, Oberflächen zu behandeln, Bauteile zu fügen und als spielfertiges Instrument zusammenzubauen. Im Falle eines Instruments nach Absatz 2 Satz 2 Nummer 5 oder 6 ist jeweils das Kopfstück herzustellen. Der Prüfungsausschuss legt fest, welche Teile des Korpusses und der Klappenmechanik als selbst hergestellte Einzelfertigung in die Prüfungswertung einbezogen werden. Die Kontroll- und Dokumentationsarbeiten bestehen aus dem Anspielen vor dem Prüfungsausschuss, Prüfen und Ausstimmen des Instruments sowie der Dokumentation der Arbeitsschritte und des methodischen Vorgehens und der Nachkalkulation.
 
@@ -104,6 +186,8 @@ In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwer
 
 3. Fehler, Mängel oder Störungen an einem Holzblasinstrument, das nicht Gegenstand des Meisterprüfungsprojekts war, analysieren und instand setzen.
 
+Dabei sind mindestens drei Fehler, Mängel oder Störungen nach Satz 2 Nummer 3 zu beheben, wobei zwei Fehler die Klappenpolster betreffen.
+
 (3) Für die Bearbeitung der Situationsaufgabe stehen dem Prüfling acht Stunden zur Verfügung. Jede Arbeit nach Absatz 2 Satz 2 Nummer 1 bis 3 wird gesondert bewertet. Die Bewertungen der einzelnen ausgeführten Arbeiten nach Absatz 2 Satz 2 Nummer 1 bis 3 sind wie folgt zu gewichten:
 
 1. Absatz 2 Satz 2 Nummer 1 mit 40 Prozent,
@@ -144,11 +228,59 @@ In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwer
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Betriebs im Holzblasinstrumentenmacher-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere im Hinblick auf musikalische, akustische, haptische, optische und ergonomische Anforderungen, Kontaktallergien, Kundenbudget und Einsatzzweck des Instruments,b)Verfahren zur Analyse des technischen und optischen Zustands, der Intonation, der Ansprache und des Klangs erläutern sowie Prüf- und Messverfahren zur Beurteilung der Dichtheit erläutern,c)Verfahren zur geometrischen und akustischen Vermessung von Holzblasinstrumenten erläutern, deren Möglichkeiten und Grenzen beurteilen,d)Mensuren, Bauarten und Stilrichtungen von Holzblasinstrumenten unterscheiden und hinsichtlich ihrer akustischen und musikalischen Eigenschaften bewerten,e)die geschichtliche Entwicklung des Holzblasinstrumentenbaus erläutern und Holzblasinstrumente unterschiedlichen Epochen und Musikrichtungen zuordnen,f)Holzblasinstrumente analysieren und daraus Erkenntnisse für die Weiterentwicklung und Verbesserung von Holzblasinstrumenten ableiten,g)Marktwert und kulturhistorischen Wert von Holzblasinstrumenten unter Berücksichtigung von Abnutzung, Alter und kulturhistorischen Merkmalen einschätzen sowieh)Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,i)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten und Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere im Hinblick auf musikalische, akustische, haptische, optische und ergonomische Anforderungen, Kontaktallergien, Kundenbudget und Einsatzzweck des Instruments, Verfahren zur Analyse des technischen und optischen Zustands, der Intonation, der Ansprache und des Klangs erläutern sowie Prüf- und Messverfahren zur Beurteilung der Dichtheit erläutern, Verfahren zur geometrischen und akustischen Vermessung von Holzblasinstrumenten erläutern, deren Möglichkeiten und Grenzen beurteilen, Mensuren, Bauarten und Stilrichtungen von Holzblasinstrumenten unterscheiden und hinsichtlich ihrer akustischen und musikalischen Eigenschaften bewerten, die geschichtliche Entwicklung des Holzblasinstrumentenbaus erläutern und Holzblasinstrumente unterschiedlichen Epochen und Musikrichtungen zuordnen, Holzblasinstrumente analysieren und daraus Erkenntnisse für die Weiterentwicklung und Verbesserung von Holzblasinstrumenten ableiten, Marktwert und kulturhistorischen Wert von Holzblasinstrumenten unter Berücksichtigung von Abnutzung, Alter und kulturhistorischen Merkmalen einschätzen sowie Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten, Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten und
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien und Werkzeugen, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Eigenschaften und Zustand von Materialien, insbesondere auch in Abhängigkeit von äußeren Einflüssen, insbesondere durch Gebrauch, natürliche Alterung und Umwelteinflüsse, bewerten,d)Materialien, insbesondere unter Berücksichtigung der Verwendungszwecke, von möglichen Kontaktallergien, ökologischer Nachhaltigkeit und bestehenden Rechtsvorschriften, auswählen und Auswahl begründen,e)Skizzen, Pläne, Materiallisten und Fertigungszeichnungen für Holzblasinstrumente sowie deren Bauteile unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie Prototypen planen und bewerten,f)Mensurverlauf berechnen und konstruieren,g)Klappenmechaniken und deren Aufbau planen,h)Möglichkeiten der Beschaffung, der Fremdfertigung oder der Eigenfertigung von Bauteilen beurteilen, auch unter Berücksichtigung zeitlicher Planungen, sowie Lieferanten auswählen und Auswahl begründen,i)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten undj)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie musikalische, akustische, optische, haptische und ergonomische Gesichtspunkte erläutern und abwägen, daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien und Werkzeugen, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Eigenschaften und Zustand von Materialien, insbesondere auch in Abhängigkeit von äußeren Einflüssen, insbesondere durch Gebrauch, natürliche Alterung und Umwelteinflüsse, bewerten, Materialien, insbesondere unter Berücksichtigung der Verwendungszwecke, von möglichen Kontaktallergien, ökologischer Nachhaltigkeit und bestehenden Rechtsvorschriften, auswählen und Auswahl begründen, Skizzen, Pläne, Materiallisten und Fertigungszeichnungen für Holzblasinstrumente sowie deren Bauteile unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie Prototypen planen und bewerten, Mensurverlauf berechnen und konstruieren, Klappenmechaniken und deren Aufbau planen, Möglichkeiten der Beschaffung, der Fremdfertigung oder der Eigenfertigung von Bauteilen beurteilen, auch unter Berücksichtigung zeitlicher Planungen, sowie Lieferanten auswählen und Auswahl begründen, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie musikalische, akustische, optische, haptische und ergonomische Gesichtspunkte erläutern und abwägen, daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere im Hinblick auf musikalische, akustische, haptische, optische und ergonomische Anforderungen, Kontaktallergien, Kundenbudget und Einsatzzweck des Instruments,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personal-, Material- und Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Verfahren zur Analyse des technischen und optischen Zustands, der Intonation, der Ansprache und des Klangs erläutern sowie Prüf- und Messverfahren zur Beurteilung der Dichtheit erläutern,
+
+c) Verfahren zur geometrischen und akustischen Vermessung von Holzblasinstrumenten erläutern, deren Möglichkeiten und Grenzen beurteilen,
+
+d) Mensuren, Bauarten und Stilrichtungen von Holzblasinstrumenten unterscheiden und hinsichtlich ihrer akustischen und musikalischen Eigenschaften bewerten,
+
+e) die geschichtliche Entwicklung des Holzblasinstrumentenbaus erläutern und Holzblasinstrumente unterschiedlichen Epochen und Musikrichtungen zuordnen,
+
+f) Holzblasinstrumente analysieren und daraus Erkenntnisse für die Weiterentwicklung und Verbesserung von Holzblasinstrumenten ableiten,
+
+g) Marktwert und kulturhistorischen Wert von Holzblasinstrumenten unter Berücksichtigung von Abnutzung, Alter und kulturhistorischen Merkmalen einschätzen sowie
+
+h) Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,
+
+i) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten und
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien und Werkzeugen, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Eigenschaften und Zustand von Materialien, insbesondere auch in Abhängigkeit von äußeren Einflüssen, insbesondere durch Gebrauch, natürliche Alterung und Umwelteinflüsse, bewerten,
+
+d) Materialien, insbesondere unter Berücksichtigung der Verwendungszwecke, von möglichen Kontaktallergien, ökologischer Nachhaltigkeit und bestehenden Rechtsvorschriften, auswählen und Auswahl begründen,
+
+e) Skizzen, Pläne, Materiallisten und Fertigungszeichnungen für Holzblasinstrumente sowie deren Bauteile unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren sowie Prototypen planen und bewerten,
+
+f) Mensurverlauf berechnen und konstruieren,
+
+g) Klappenmechaniken und deren Aufbau planen,
+
+h) Möglichkeiten der Beschaffung, der Fremdfertigung oder der Eigenfertigung von Bauteilen beurteilen, auch unter Berücksichtigung zeitlicher Planungen, sowie Lieferanten auswählen und Auswahl begründen,
+
+i) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten und
+
+j) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte sowie musikalische, akustische, optische, haptische und ergonomische Gesichtspunkte erläutern und abwägen, daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personal-, Material- und Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Holzblasinstrumentenmacher-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -156,11 +288,61 @@ In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwer
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Holzblasinstrumentenmacher-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Maschinen, Werkzeugen und Vorrichtungen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise und Produktinformationen von eingesetzten Materialien leistungsbezogen auswerten und erläutern,d)Skizzen, Fertigungspläne und -zeichnungen, auch unter Anwendung von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren sowiee)Spezialwerkzeuge für die Bearbeitung von Holzblasinstrumenten, insbesondere Kopiervorrichtungen, Innenräumer, Schablonen, Schallstückformen, Dorne, Biegevorrichtungen und Bohrer planen, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Maschinen, Werkzeugen und Vorrichtungen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise und Produktinformationen von eingesetzten Materialien leistungsbezogen auswerten und erläutern, Skizzen, Fertigungspläne und -zeichnungen, auch unter Anwendung von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren sowie Spezialwerkzeuge für die Bearbeitung von Holzblasinstrumenten, insbesondere Kopiervorrichtungen, Innenräumer, Schablonen, Schallstückformen, Dorne, Biegevorrichtungen und Bohrer planen,
+1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,d)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Fertigungs- und Instandsetzungsverfahren erläutern und begründen,e)Vorgehensweise zum Zerlegen von Holzblasinstrumenten unter Berücksichtigung von Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen,f)Vorgehensweise zur Entlackung, zur Entfernung galvanischer Schichten und zum Reinigen von Holzblasinstrumenten mit mechanischen und chemischen Verfahren unter Berücksichtigung von Umweltschutzgesichtspunkten erläutern und begründen,g)Verfahren zur Fertigung und Verbindung von Bauteilen für Holzblasinstrumente erläutern, auswählen und deren Auswahl begründen,h)historische Fertigungsverfahren erläutern, auswählen und deren Auswahl begründen,i)Vorgehensweise zur Instandsetzung von Holzblasinstrumenten erläutern und begründen,j)Verfahren zur Oberflächenbearbeitung und -beschichtung erläutern, auftragsbezogen auswählen und begründen sowiek)Vorgehensweise zum Ausstimmen von Holzblasinstrumenten erläutern und berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Fertigungs- und Instandsetzungsverfahren erläutern und begründen, Vorgehensweise zum Zerlegen von Holzblasinstrumenten unter Berücksichtigung von Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen, Vorgehensweise zur Entlackung, zur Entfernung galvanischer Schichten und zum Reinigen von Holzblasinstrumenten mit mechanischen und chemischen Verfahren unter Berücksichtigung von Umweltschutzgesichtspunkten erläutern und begründen, Verfahren zur Fertigung und Verbindung von Bauteilen für Holzblasinstrumente erläutern, auswählen und deren Auswahl begründen, historische Fertigungsverfahren erläutern, auswählen und deren Auswahl begründen, Vorgehensweise zur Instandsetzung von Holzblasinstrumenten erläutern und begründen, Verfahren zur Oberflächenbearbeitung und -beschichtung erläutern, auftragsbezogen auswählen und begründen sowie Vorgehensweise zum Ausstimmen von Holzblasinstrumenten erläutern und
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Material, Maschinen, Werkzeugen und Vorrichtungen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Kontroll- und Messverfahren zur Prüfung des Instruments erläutern,d)Prüfergebnisse dokumentieren und bewerten,e)Vorgehensweise bei Übergabe der Leistungen und Information der Kunden über Handhabung, Pflege sowie mögliche oder notwendige Wartungen durch den Betrieb im Holzblasinstrumentenmacher-Handwerk erläutern,f)Leistungen abrechnen,g)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,h)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowiei)Serviceleistungen, insbesondere Durchsichten sowie kundenspezifische Anpassungen, anlässlich der Übergabe der Leistung erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Kontroll- und Messverfahren zur Prüfung des Instruments erläutern, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise bei Übergabe der Leistungen und Information der Kunden über Handhabung, Pflege sowie mögliche oder notwendige Wartungen durch den Betrieb im Holzblasinstrumentenmacher-Handwerk erläutern, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen, insbesondere Durchsichten sowie kundenspezifische Anpassungen, anlässlich der Übergabe der Leistung erläutern und bewerten.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise und Produktinformationen von eingesetzten Materialien leistungsbezogen auswerten und erläutern,
+
+d) Skizzen, Fertigungspläne und -zeichnungen, auch unter Anwendung von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren sowie
+
+e) Spezialwerkzeuge für die Bearbeitung von Holzblasinstrumenten, insbesondere Kopiervorrichtungen, Innenräumer, Schablonen, Schallstückformen, Dorne, Biegevorrichtungen und Bohrer planen,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Fertigungs- und Instandsetzungsverfahren erläutern und begründen,
+
+e) Vorgehensweise zum Zerlegen von Holzblasinstrumenten unter Berücksichtigung von Materialeigenschaften und deren Veränderungen im Zeitablauf erläutern und begründen,
+
+f) Vorgehensweise zur Entlackung, zur Entfernung galvanischer Schichten und zum Reinigen von Holzblasinstrumenten mit mechanischen und chemischen Verfahren unter Berücksichtigung von Umweltschutzgesichtspunkten erläutern und begründen,
+
+g) Verfahren zur Fertigung und Verbindung von Bauteilen für Holzblasinstrumente erläutern, auswählen und deren Auswahl begründen,
+
+h) historische Fertigungsverfahren erläutern, auswählen und deren Auswahl begründen,
+
+i) Vorgehensweise zur Instandsetzung von Holzblasinstrumenten erläutern und begründen,
+
+j) Verfahren zur Oberflächenbearbeitung und -beschichtung erläutern, auftragsbezogen auswählen und begründen sowie
+
+k) Vorgehensweise zum Ausstimmen von Holzblasinstrumenten erläutern und
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Kontroll- und Messverfahren zur Prüfung des Instruments erläutern,
+
+d) Prüfergebnisse dokumentieren und bewerten,
+
+e) Vorgehensweise bei Übergabe der Leistungen und Information der Kunden über Handhabung, Pflege sowie mögliche oder notwendige Wartungen durch den Betrieb im Holzblasinstrumentenmacher-Handwerk erläutern,
+
+f) Leistungen abrechnen,
+
+g) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+h) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+i) Serviceleistungen, insbesondere Durchsichten sowie kundenspezifische Anpassungen, anlässlich der Übergabe der Leistung erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Holzblasinstrumentenmacher- Handwerk führen und organisieren“
 
@@ -168,15 +350,69 @@ In den Teilen I und II der Meisterprüfung im Holzblasinstrumentenmacher-Handwer
 
 (2) Das Handlungsfeld „Einen Betrieb im Holzblasinstrumentenmacher-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten unde)Maßnahmen erläutern zur Rückverfolgbarkeit aa)der eingesetzten Materialien bei Exporten und Importen im Hinblick auf die Herkunft,bb)der eingesetzten Materialien im Hinblick auf Reklamationen sowie unter Berücksichtigung der ökologischen und sozialen Nachhaltigkeit undcc)der hergestellten Produkte im Hinblick auf Eigentumsnachweise, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten und Maßnahmen erläutern zur Rückverfolgbarkeit aa)der eingesetzten Materialien bei Exporten und Importen im Hinblick auf die Herkunft,bb)der eingesetzten Materialien im Hinblick auf Reklamationen sowie unter Berücksichtigung der ökologischen und sozialen Nachhaltigkeit undcc)der hergestellten Produkte im Hinblick auf Eigentumsnachweise, der eingesetzten Materialien bei Exporten und Importen im Hinblick auf die Herkunft, der eingesetzten Materialien im Hinblick auf Reklamationen sowie unter Berücksichtigung der ökologischen und sozialen Nachhaltigkeit und der hergestellten Produkte im Hinblick auf Eigentumsnachweise,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln sowiee)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Holzblasinstrumentenmacher-Handwerk, planen und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln sowie Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Holzblasinstrumentenmacher-Handwerk, planen und
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung der Geschäftsräume, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie ökologischen, ökonomischen, sozialen und logistischen Gesichtspunkten, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Werkzeugen, Maschinen und Vorrichtungen planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Maschinen und Vorrichtungen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung der Geschäftsräume, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie ökologischen, ökonomischen, sozialen und logistischen Gesichtspunkten, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Werkzeugen, Maschinen und Vorrichtungen planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Maschinen und Vorrichtungen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten und
+
+e) Maßnahmen erläutern zur Rückverfolgbarkeit
+
+aa) der eingesetzten Materialien bei Exporten und Importen im Hinblick auf die Herkunft,
+
+bb) der eingesetzten Materialien im Hinblick auf Reklamationen sowie unter Berücksichtigung der ökologischen und sozialen Nachhaltigkeit und
+
+cc) der hergestellten Produkte im Hinblick auf Eigentumsnachweise,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln sowie
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Holzblasinstrumentenmacher-Handwerk, planen und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung der Geschäftsräume, des Lagers und der Werkstatt, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrgutlagerung sowie ökologischen, ökonomischen, sozialen und logistischen Gesichtspunkten, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer, ökonomischer und sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Maschinen und Vorrichtungen planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material sowie Werkzeugen, Maschinen und Vorrichtungen.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

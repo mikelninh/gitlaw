@@ -21,8 +21,7 @@ Auf Grund des § 9 Abs. 1 der 33. Durchführungsverordnung zum Umstellungsgesetz
 
 (2) Die Reihenfolge nach dem Listensystem bleibt unberührt.
 
-### § 3 — Festsetzung der Bausparsumme und der Bewertungsziffer
-bei Widerspruch
+### § 3 — Festsetzung der Bausparsumme und der Bewertungsziffer bei Widerspruch
 
 (1) Macht der Bausparer von seinem Widerspruchsrecht gemäß § 1 Satz 3 BKVO Gebrauch, so ist die neue Bausparsumme gleich dem für die Zeit vom 21. Juni 1948 bis zum Ablauf des Bausparvertrages aufgezinsten, auf Deutsche Mark umgestellten Bausparguthaben zuzüglich der aufgezinsten Summe sämtlicher nach dem 20. Juni 1948 bei Berücksichtigung der längsten Wartezeit noch zu leistenden Bausparbeiträge. Die Bausparsumme ist auf volle hundert DM aufzurunden.
 

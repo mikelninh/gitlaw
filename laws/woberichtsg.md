@@ -40,9 +40,27 @@ Erhebungsmerkmale für jede wohnungslose Person sind:
 
 5. Haushaltsgröße,
 
-6. Art der Überlassung von Räumen zu Wohnzwecken an die wohnungslose Person, differenziert nach a)kurzfristigen Hilfeangeboten, wie Notunterkünften oder Übernachtungsstellen,b)teilstationären Angeboten,c)stationären Angeboten undd)sonstigen Angeboten, kurzfristigen Hilfeangeboten, wie Notunterkünften oder Übernachtungsstellen, teilstationären Angeboten, stationären Angeboten und sonstigen Angeboten,
+6. Art der Überlassung von Räumen zu Wohnzwecken an die wohnungslose Person, differenziert nach
 
-7. die Angaben nach Nummer 6 jeweils differenziert nach Angeboten a)der überörtlichen Träger der Sozialhilfe,b)der Gemeinden und Gemeindeverbände,c)der freien Träger, deren Angebote jeweils differenziert nach Verbandszugehörigkeit des Trägers,d)gewerblicher Anbieter unde)sonstiger Stellen, der überörtlichen Träger der Sozialhilfe, der Gemeinden und Gemeindeverbände, der freien Träger, deren Angebote jeweils differenziert nach Verbandszugehörigkeit des Trägers, gewerblicher Anbieter und sonstiger Stellen,
+a) kurzfristigen Hilfeangeboten, wie Notunterkünften oder Übernachtungsstellen,
+
+b) teilstationären Angeboten,
+
+c) stationären Angeboten und
+
+d) sonstigen Angeboten,
+
+7. die Angaben nach Nummer 6 jeweils differenziert nach Angeboten
+
+a) der überörtlichen Träger der Sozialhilfe,
+
+b) der Gemeinden und Gemeindeverbände,
+
+c) der freien Träger, deren Angebote jeweils differenziert nach Verbandszugehörigkeit des Trägers,
+
+d) gewerblicher Anbieter und
+
+e) sonstiger Stellen,
 
 8. Datum des Beginns der Überlassung von Räumen zu Wohnzwecken oder der Zurverfügungstellung der Übernachtungsgelegenheiten,
 
@@ -74,7 +92,11 @@ Hilfsmerkmale sind:
 
 (2) Das Statistische Bundesamt übermittelt
 
-1. den statistischen Ämtern der Länder a)Tabellen mit den Ergebnissen der Bundesstatistik für das jeweilige Land undb)die Einzeldatensätze für Sonderaufbereitungen auf regionaler Ebene für das jeweilige Land, Tabellen mit den Ergebnissen der Bundesstatistik für das jeweilige Land und die Einzeldatensätze für Sonderaufbereitungen auf regionaler Ebene für das jeweilige Land,
+1. den statistischen Ämtern der Länder
+
+a) Tabellen mit den Ergebnissen der Bundesstatistik für das jeweilige Land und
+
+b) die Einzeldatensätze für Sonderaufbereitungen auf regionaler Ebene für das jeweilige Land,
 
 2. dem in der Bundesregierung für die Berichterstattung über die Wohnungslosigkeit federführend zuständige Bundesministerium Tabellen mit den Ergebnissen der Bundesstatistik für den Bund und die Länder.
 

@@ -1,5 +1,4 @@
-# Verordnung über die Bestellung und Bestätigung sowie die
-Aufgaben und Befugnisse von Betriebsleitern für Eisenbahnen
+# Verordnung über die Bestellung und Bestätigung sowie die Aufgaben und Befugnisse von Betriebsleitern für Eisenbahnen
 
 **Abkürzung:** EBV
 **Ausfertigungsdatum:** 2000-07-07
@@ -24,6 +23,8 @@ Aufgaben und Befugnisse von Betriebsleitern für Eisenbahnen
 2. nicht dem Eisenbahnunternehmen angehörende Personen oder
 
 3. der Eisenbahnunternehmer oder eine für die Führung der Geschäfte bestellte Person
+
+bestellt werden.
 
 (6) Werden mehrere Betriebsleiter oder für einen Betriebsleiter mehrere Stellvertreter bestellt, sind deren Verantwortungsbereiche gegeneinander abzugrenzen.
 
@@ -67,7 +68,13 @@ Die zuständige Aufsichtsbehörde kann im Einzelfall
 
 1. Ausnahmen von den Vorschriften über die Bestellung und Bestätigung der Stellvertreter der Betriebsleiter bei Vorliegen einfacher Betriebsverhältnisse einer Eisenbahn zulassen sowie
 
-2. abweichend von § 2 Abs. 2 Nr. 2 die Bestellung eines Betriebsleiters bestätigen, wenna)hinsichtlich der Eisenbahnverkehrsleistungen und der zu benutzenden Eisenbahninfrastruktur einfache Betriebsverhältnisse vorliegen, b)hinsichtlich der Eisenbahninfrastruktur einfache Betriebsverhältnisse vorliegen oder c)die bestellte Person bereits bestätigter Straßenbahn-Betriebsleiter und in einem Unternehmen tätig ist, das die Genehmigung als Straßenbahnunternehmen und als Eisenbahnunternehmen besitzt. hinsichtlich der Eisenbahnverkehrsleistungen und der zu benutzenden Eisenbahninfrastruktur einfache Betriebsverhältnisse vorliegen, hinsichtlich der Eisenbahninfrastruktur einfache Betriebsverhältnisse vorliegen oder die bestellte Person bereits bestätigter Straßenbahn-Betriebsleiter und in einem Unternehmen tätig ist, das die Genehmigung als Straßenbahnunternehmen und als Eisenbahnunternehmen besitzt.
+2. abweichend von § 2 Abs. 2 Nr. 2 die Bestellung eines Betriebsleiters bestätigen, wenn
+
+a) hinsichtlich der Eisenbahnverkehrsleistungen und der zu benutzenden Eisenbahninfrastruktur einfache Betriebsverhältnisse vorliegen,
+
+b) hinsichtlich der Eisenbahninfrastruktur einfache Betriebsverhältnisse vorliegen oder
+
+c) die bestellte Person bereits bestätigter Straßenbahn-Betriebsleiter und in einem Unternehmen tätig ist, das die Genehmigung als Straßenbahnunternehmen und als Eisenbahnunternehmen besitzt.
 
 (2) Die Beurteilung, ob einfache Betriebsverhältnisse vorliegen, obliegt der für die Ausnahmegenehmigung zuständigen Aufsichtsbehörde. Ob hinsichtlich der zu benutzenden Eisenbahninfrastruktur nach Absatz 1 Nr. 2 Buchstabe a einfache Betriebsverhältnisse vorliegen, ist im Einvernehmen mit der für das Eisenbahninfrastrukturunternehmen zuständigen Aufsichtsbehörde zu beurteilen.
 
@@ -79,7 +86,15 @@ Die zuständige Aufsichtsbehörde kann im Einzelfall
 
 1. die für die Sicherheit erforderlichen Anordnungen zur Ausführung von Rechtsvorschriften und von Anweisungen der Aufsichtsbehörde zu treffen oder zu veranlassen;
 
-2. die Einhaltung von Rechtsvorschriften und von Anweisungen der Aufsichtsbehörde sowie von betrieblichen Anordnungen einschließlich derjenigen für die fachliche Ausbildung und Fortbildung sowie für die Bemessung und die Verwendung des Betriebspersonals zu überwachen, diea)das sichere Betreiben der Eisenbahninfrastruktur,b)den Zustand der Fahrzeuge undc)die sichere Durchführung der Zugfahrten und die sichere Abwicklung der Rangierarbeiten das sichere Betreiben der Eisenbahninfrastruktur, den Zustand der Fahrzeuge und die sichere Durchführung der Zugfahrten und die sichere Abwicklung der Rangierarbeiten betreffen;
+2. die Einhaltung von Rechtsvorschriften und von Anweisungen der Aufsichtsbehörde sowie von betrieblichen Anordnungen einschließlich derjenigen für die fachliche Ausbildung und Fortbildung sowie für die Bemessung und die Verwendung des Betriebspersonals zu überwachen, die
+
+a) das sichere Betreiben der Eisenbahninfrastruktur,
+
+b) den Zustand der Fahrzeuge und
+
+c) die sichere Durchführung der Zugfahrten und die sichere Abwicklung der Rangierarbeiten
+
+betreffen;
 
 3. für die Zusammenarbeit in der Eisenbahn und für eine Abstimmung zwischen Eisenbahninfrastrukturunternehmen, Eisenbahnverkehrsunternehmen und gegebenenfalls einzubindenden Dritten Sorge zu tragen, soweit dies für das sichere Betreiben der Eisenbahninfrastruktur und das sichere Erbringen von Eisenbahnverkehrsleistungen erforderlich ist;
 

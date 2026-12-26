@@ -2,7 +2,7 @@
 
 **Abkürzung:** GefStoffV 2010
 **Ausfertigungsdatum:** 2010-11-26
-**Stand:** Zuletzt geändert durch Art. 1 V v. 2.12.2024 I Nr. 384
+**Stand:** Zuletzt geändert durch Art. 1 V v. 19.11.2026 I Nr. 351
 
 ---
 
@@ -30,6 +30,8 @@
 
 4. Biozid-Wirkstoffen im Sinne des § 3 Nummer 12 des Chemikaliengesetzes, die biologische Arbeitsstoffe im Sinne der Biostoffverordnung sind, und Biozid-Produkten im Sinne des § 3 Nummer 11 des Chemikaliengesetzes, die als Wirkstoffe solche biologischen Arbeitsstoffe enthalten.
 
+Abschnitt 2 gilt auch für das Veranlassen von Tätigkeiten an baulichen und technischen Anlagen, die Gefahrstoffe enthalten können, welche durch die Tätigkeiten freigesetzt werden können und zu besonderen Gesundheitsgefahren führen können. Abschnitt 2 gilt nicht für Lebensmittel oder Futtermittel in Form von Fertigerzeugnissen, die für den Endverbrauch bestimmt sind.
+
 (3) Die Abschnitte 3 bis 6 gelten für Tätigkeiten, bei denen die Sicherheit und Gesundheit der Beschäftigten durch Stoffe, Gemische und Erzeugnisse gefährdet sein kann. Sie gelten auch, wenn die Sicherheit und Gesundheit anderer Personen aufgrund von Tätigkeiten im Sinne von § 2 Absatz 5 gefährdet sein können, die durch Beschäftigte oder Unternehmer ohne Beschäftigte ausgeübt werden. Die Sätze 1 und 2 finden auch Anwendung auf Tätigkeiten, die im Zusammenhang mit der Beförderung von Stoffen, Gemischen und Erzeugnissen ausgeübt werden. Die Vorschriften des Gefahrgutbeförderungsgesetzes und der darauf gestützten Rechtsverordnungen bleiben unberührt.
 
 (4) Sofern nicht ausdrücklich etwas anderes bestimmt ist, gilt diese Verordnung nicht für
@@ -37,6 +39,8 @@
 1. biologische Arbeitsstoffe im Sinne der Biostoffverordnung und
 
 2. private Haushalte.
+
+Diese Verordnung gilt ferner nicht für Betriebe, die dem Bundesberggesetz unterliegen, soweit dort oder in Rechtsverordnungen, die auf Grund dieses Gesetzes erlassen worden sind, entsprechende Rechtsvorschriften bestehen.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -92,7 +96,11 @@
 
 (5a) Begasung bezeichnet eine Verwendung von Biozid-Produkten oder Pflanzenschutzmitteln
 
-1. bei der bestimmungsgemäß Stoffe gasförmig freigesetzt werden, a)die als akut toxisch Kategorie 1, 2 oder 3 eingestuft sind oderb)für die in der Zulassung festgelegt wurde, dass eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat, die als akut toxisch Kategorie 1, 2 oder 3 eingestuft sind oder für die in der Zulassung festgelegt wurde, dass eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat,
+1. bei der bestimmungsgemäß Stoffe gasförmig freigesetzt werden,
+
+a) die als akut toxisch Kategorie 1, 2 oder 3 eingestuft sind oder
+
+b) für die in der Zulassung festgelegt wurde, dass eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat,
 
 2. für die in der Zulassung die Bereitstellung und Verwendung eines unabhängig von der Umgebungsatmosphäre wirkenden Atemschutzgeräts festgelegt wurde oder
 
@@ -178,6 +186,8 @@
 
 2. die Information über eine Verunreinigung oder Beimengung auf dem Kennzeichnungsetikett oder im Sicherheitsdatenblatt des Stoffs
 
+dafür nicht ausreicht.
+
 ### § 5 — Sicherheitsdatenblatt und sonstige Informationspflichten
 
 (1) Die vom Lieferanten hinsichtlich des Sicherheitsdatenblatts beim Inverkehrbringen von Stoffen und Gemischen zu beachtenden Anforderungen ergeben sich aus Artikel 31 in Verbindung mit Anhang II der Verordnung (EG) Nr. 1907/2006. Ist nach diesen Vorschriften die Übermittlung eines Sicherheitsdatenblatts nicht erforderlich, richten sich die Informationspflichten nach Artikel 32 der Verordnung (EG) Nr. 1907/2006.
@@ -218,7 +228,11 @@
 
 7. Wirksamkeit der ergriffenen oder zu ergreifenden Schutzmaßnahmen,
 
-8. tätigkeitsbezogene Erkenntnisse a)über Belastungs- und Expositionssituationen, einschließlich psychischer Belastungen,b)aus der arbeitsmedizinischen Vorsorge nach der Verordnung zur arbeitsmedizinischen Vorsorge, einschließlich Erkenntnissen aus dem Biomonitoring, soweit solche Erkenntnisse vorliegen. über Belastungs- und Expositionssituationen, einschließlich psychischer Belastungen, aus der arbeitsmedizinischen Vorsorge nach der Verordnung zur arbeitsmedizinischen Vorsorge, einschließlich Erkenntnissen aus dem Biomonitoring, soweit solche Erkenntnisse vorliegen.
+8. tätigkeitsbezogene Erkenntnisse
+
+a) über Belastungs- und Expositionssituationen, einschließlich psychischer Belastungen,
+
+b) aus der arbeitsmedizinischen Vorsorge nach der Verordnung zur arbeitsmedizinischen Vorsorge, einschließlich Erkenntnissen aus dem Biomonitoring, soweit solche Erkenntnisse vorliegen.
 
 (2) Der Arbeitgeber hat sich die für die Gefährdungsbeurteilung notwendigen Informationen beim Lieferanten, Veranlasser oder aus anderen, ihm mit zumutbarem Aufwand zugänglichen Quellen zu beschaffen. Insbesondere hat der Arbeitgeber die Informationen zu beachten, die ihm nach Titel IV der Verordnung (EG)Nr. 1907/2006 zur Verfügung gestellt werden; dazu gehören Sicherheitsdatenblätter und die Informationen zu Stoffen oder Gemischen, für die kein Sicherheitsdatenblatt zu erstellen ist. Sofern die Verordnung (EG) Nr. 1907/2006 keine Informationspflicht vorsieht, hat der Lieferant dem Arbeitgeber auf Anfrage die für die Gefährdungsbeurteilung notwendigen Informationen über die Gefahrstoffe zur Verfügung zu stellen.
 
@@ -237,6 +251,8 @@
 2. ob Zündquellen oder Bedingungen, die Brände oder Explosionen auslösen können, vorhanden sind und
 
 3. ob schädliche Auswirkungen von Bränden oder Explosionen auf die Gesundheit und Sicherheit der Beschäftigten möglich sind.
+
+Insbesondere hat er zu ermitteln, ob die Stoffe, Gemische und Erzeugnisse auf Grund ihrer Eigenschaften und der Art und Weise, wie sie am Arbeitsplatz vorhanden sind oder verwendet werden, explosionsfähige Gemische bilden können. Im Fall von nicht atmosphärischen Bedingungen sind auch die möglichen Veränderungen der für den Explosionsschutz relevanten sicherheitstechnischen Kenngrößen zu ermitteln und zu berücksichtigen.
 
 (5) Bei der Gefährdungsbeurteilung sind ferner Tätigkeiten zu berücksichtigen, bei denen auch nach Ausschöpfung sämtlicher technischer Schutzmaßnahmen die Möglichkeit einer Gefährdung besteht. Dies gilt insbesondere für Instandhaltungsarbeiten, einschließlich Wartungsarbeiten. Darüber hinaus sind auch andere Tätigkeiten wie Bedien- und Überwachungsarbeiten zu berücksichtigen, wenn diese zu einer Gefährdung von Beschäftigten durch Gefahrstoffe führen können.
 
@@ -259,6 +275,8 @@
 6. eine Begründung, wenn von den nach § 20 Absatz 4 bekannt gegebenen Regeln und Erkenntnissen abgewichen wird, und
 
 7. die Ermittlungsergebnisse, die belegen, dass der Grenzwert nach § 7 Absatz 8 Satz 1 Nummer 1 oder 2 eingehalten wird oder, bei Stoffen ohne entsprechende Werte, die ergriffenen technischen Schutzmaßnahmen wirksam sind.
+
+Im Rahmen der Dokumentation der Gefährdungsbeurteilung können auch vorhandene Gefährdungsbeurteilungen, Dokumente oder andere gleichwertige Berichte verwendet werden, die auf Grund von Verpflichtungen nach anderen Rechtsvorschriften erstellt worden sind.
 
 (9) Bei der Dokumentation nach Absatz 8 hat der Arbeitgeber in Abhängigkeit der Feststellungen nach Absatz 4 die Gefährdungen durch gefährliche explosionsfähige Gemische besonders auszuweisen (Explosionsschutzdokument). Daraus muss insbesondere hervorgehen,
 
@@ -290,6 +308,8 @@
 
 5. einen Verweis auf die entsprechenden Sicherheitsdatenblätter.
 
+Die Sätze 1 und 2 gelten nicht, wenn nur Tätigkeiten mit geringer Gefährdung nach Absatz 13 ausgeübt werden. Die Angaben nach Satz 2 Nummer 1, 2, 4 und 5 müssen allen betroffenen Beschäftigten und ihrer Vertretung zugänglich sein.
+
 (13) Ergibt sich aus der Gefährdungsbeurteilung für bestimmte Tätigkeiten auf Grund
 
 1. der gefährlichen Eigenschaften des Gefahrstoffs,
@@ -299,6 +319,8 @@
 3. einer nach Höhe und Dauer niedrigen Exposition und
 
 4. der Arbeitsbedingungen
+
+insgesamt eine nur geringe Gefährdung der Beschäftigten und reichen die nach § 8 zu ergreifenden Maßnahmen zum Schutz der Beschäftigten aus, so müssen keine weiteren Maßnahmen des Abschnitts 4 ergriffen werden.
 
 (14) Liegen für Stoffe oder Gemische keine Prüfdaten oder entsprechende aussagekräftige Informationen zur akut toxischen, reizenden, hautsensibilisierenden oder keimzellmutagenen Wirkung oder zur spezifischen Zielorgan-Toxizität bei wiederholter Exposition vor, sind die Stoffe oder Gemische bei der Gefährdungsbeurteilung wie Stoffe der Gefahrenklasse Akute Toxizität (oral, dermal und inhalativ) Kategorie 3, Ätzwirkung auf die Haut/Hautreizung Kategorie 2, Sensibilisierung der Haut Kategorie 1, Keimzellmutagenität Kategorie 2 oder Spezifische Zielorgan-Toxizität, wiederholte Exposition (STOT RE) Kategorie 2 zu behandeln. Hinsichtlich der Spezifizierung der anzuwendenden Einstufungskategorien sind die entsprechenden nach § 20 Absatz 4 Nummer 1 bekannt gegebenen Regeln und Erkenntnisse zu berücksichtigen.
 
@@ -338,6 +360,8 @@
 
 2. Grenzwerte in Anhang III der Richtlinie 2004/37/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über den Schutz der Arbeitnehmer gegen Gefährdung durch Exposition gegenüber Karzinogenen, Mutagenen oder reproduktionstoxischen Stoffen bei der Arbeit (Sechste Einzelrichtlinie im Sinne von Artikel 16 Absatz 1 der Richtlinie 89/391/EWG des Rates) (kodifizierte Fassung) (ABl. L 158 vom 30.4.2004, S. 50; L 229 vom 29.6.2004, S. 23; L 204 vom 4.8.2007, S. 28), die zuletzt durch die Richtlinie (EU) 2022/431 vom 9. März 2022 (ABl. L 088 vom 16.3.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung und nach Ablauf der in der Richtlinie festgelegten Umsetzungsfrist.
 
+Er hat die Einhaltung durch Arbeitsplatzmessungen oder durch andere geeignete Methoden zur Ermittlung der Exposition zu überprüfen. Ermittlungen sind auch durchzuführen, wenn sich die Bedingungen ändern, welche die Exposition der Beschäftigten beeinflussen können. Die Ermittlungsergebnisse sind aufzuzeichnen, aufzubewahren und den Beschäftigten und ihrer Vertretung zugänglich zu machen. Werden Tätigkeiten entsprechend einem verfahrens- und stoffspezifischen Kriterium ausgeübt, das nach § 20 Absatz 4 bekannt gegebenen worden ist, kann der Arbeitgeber in der Regel davon ausgehen, dass die Arbeitsplatzgrenzwerte eingehalten werden; in diesem Fall findet Satz 2 keine Anwendung.
+
 (8a) Kann eine Exposition am Arbeitsplatz anderenfalls nicht ausreichend beurteilt werden, können zum Zweck der Beurteilung der Exposition der Beschäftigten zur Erfüllung der Pflichten nach § 6 Absatz 1 Erkenntnisse aus dem Biomonitoring nach § 6 Absatz 2 der Verordnung zur arbeitsmedizinischen Vorsorge verwendet werden, sofern solche Erkenntnisse vorliegen. Soweit dies im Einzelfall erforderlich ist, können zu diesem Zweck auch personenbezogene Erkenntnisse verwendet werden. § 22 Absatz 2 des Bundesdatenschutzgesetzes gilt entsprechend.
 
 (9) Sofern Tätigkeiten mit Gefahrstoffen ausgeübt werden, für die keine Grenzwerte oder Konzentrationen nach § 2 Absatz 8 bis 8b oder § 7 Absatz 8 Satz 1 Nummer 2 vorliegen, hat der Arbeitgeber regelmäßig die Wirksamkeit der ergriffenen technischen Schutzmaßnahmen durch geeignete Ermittlungsmethoden zu überprüfen, zu denen auch Arbeitsplatzmessungen gehören können.
@@ -374,6 +398,8 @@
 
 3. Apparaturen und Rohrleitungen so gekennzeichnet sind, dass mindestens die enthaltenen Gefahrstoffe sowie die davon ausgehenden Gefahren eindeutig identifizierbar sind.
 
+Kennzeichnungspflichten nach anderen Rechtsvorschriften bleiben unberührt. Solange der Arbeitgeber den Verpflichtungen nach Satz 1 nicht nachgekommen ist, darf er Tätigkeiten mit den dort genannten Stoffen und Gemischen nicht ausüben lassen. Satz 1 Nummer 2 gilt nicht für Stoffe, die für Forschungs- und Entwicklungszwecke oder für wissenschaftliche Lehrzwecke neu hergestellt worden sind und noch nicht geprüft werden konnten. Eine Exposition der Beschäftigten bei Tätigkeiten mit diesen Stoffen ist zu vermeiden.
+
 (3) Der Arbeitgeber hat gemäß den Ergebnissen der Gefährdungsbeurteilung nach § 6 sicherzustellen, dass die Beschäftigten in Arbeitsbereichen, in denen sie gegenüber Gefahrstoffen exponiert sein können, keine Nahrungs- oder Genussmittel zu sich nehmen. Der Arbeitgeber hat hierfür vor Aufnahme der Tätigkeiten geeignete Bereiche einzurichten.
 
 (4) Der Arbeitgeber hat sicherzustellen, dass durch Verwendung verschließbarer Behälter eine sichere Lagerung, Handhabung und Beförderung von Gefahrstoffen auch bei der Abfallentsorgung gewährleistet ist.
@@ -402,6 +428,8 @@
 
 2. eine erhöhte Gefährdung der Beschäftigten durch inhalative Exposition gegenüber diesen Gefahrstoffen besteht.
 
+Ist die Anwendung eines geschlossenen Systems technisch nicht möglich, so hat der Arbeitgeber dafür zu sorgen, dass die Exposition der Beschäftigten nach dem Stand der Technik und unter Beachtung von § 7 Absatz 4 so weit wie möglich verringert wird.
+
 (3) Bei Überschreitung eines Arbeitsplatzgrenzwerts muss der Arbeitgeber unverzüglich die Gefährdungsbeurteilung nach § 6 erneut durchführen und geeignete zusätzliche Schutzmaßnahmen ergreifen, um den Arbeitsplatzgrenzwert einzuhalten. Wird trotz Ausschöpfung aller technischen und organisatorischen Schutzmaßnahmen der Arbeitsplatzgrenzwert nicht eingehalten, hat der Arbeitgeber unverzüglich persönliche Schutzausrüstung bereitzustellen. Dies gilt insbesondere für Abbruch-, Sanierungs- und Instandhaltungsarbeiten.
 
 (4) Besteht trotz Ausschöpfung aller technischen und organisatorischen Schutzmaßnahmen bei hautresorptiven, haut- oder augenschädigenden Gefahrstoffen eine Gefährdung durch Haut- oder Augenkontakt, hat der Arbeitgeber unverzüglich persönliche Schutzausrüstung bereitzustellen.
@@ -428,11 +456,15 @@
 
 5. sicherzustellen, dass die in einem nach Nummer 2 gekennzeichneten Arbeitsbereich abgesaugte Luft nicht in den Arbeitsbereich zurückgeführt wird.
 
+Satz 1 Nummer 2 und 4 gilt nicht für Tätigkeiten, für die nach § 20 Absatz 4 ein Arbeitsplatzgrenzwert bekannt gegeben wurde, wenn dieser Wert eingehalten wird. Satz 1 Nummer 5 gilt nicht, wenn die abgesaugte Luft unter Berücksichtigung der nach § 20 Absatz 4 bekannt gegebenen Regeln und Erkenntnisse sowie unter Anwendung von behördlich oder von den Trägern der gesetzlichen Unfallversicherung anerkannten Verfahren oder Geräten ausreichend von solchen Gefahrstoffen gereinigt ist und die Luft dabei so geführt oder gereinigt wird, dass die Gefahrstoffe nicht in die Atemluft von Beschäftigten in anderen Arbeitsbereichen gelangen.
+
 (3) Kann der Arbeitsplatzgrenzwert oder der Grenzwert nach § 7 Absatz 8 Satz 1 Nummer 2 nicht eingehalten werden oder liegen Tätigkeiten im Bereich mittleren Risikos vor oder ist bei Gefahrstoffen ohne Arbeitsplatzgrenzwert, Akzeptanzkonzentration oder Grenzwert nach § 7 Absatz 8 Satz 1 Nummer 2 die Exposition der Beschäftigten wesentlich erhöht, so hat der Arbeitgeber
 
 1. die Expositionsdauer der Beschäftigten so weit wie möglich zu verkürzen und
 
 2. den Beschäftigten geeigneten Atemschutz zur Verfügung zu stellen.
+
+Der Arbeitgeber hat bei der Festlegung dieser Maßnahmen die Beschäftigten oder deren Vertretung in geeigneter Form zu beteiligen.
 
 (4) Der Arbeitgeber hat im Rahmen der Gefährdungsbeurteilung nach § 6 festzulegen, bei welchen Tätigkeiten Beschäftigte persönliche Schutzausrüstung tragen müssen. Dies ist insbesondere der Fall
 
@@ -450,6 +482,8 @@
 
 3. der geplante Zeitrahmen.
 
+Der Maßnahmenplan ist zusammen mit der Dokumentation der Gefährdungsbeurteilung nach § 6 Absatz 8 aufzubewahren.
+
 (6) Kann auch bei Umsetzung des Maßnahmenplans nach Absatz 5 bei Tätigkeiten mit krebserzeugenden oder keimzellmutagenen Gefahrstoffen der Kategorie 1A oder 1B der Arbeitsplatzgrenzwert nicht eingehalten werden oder werden Tätigkeiten im Bereich hohen Risikos ausgeübt, hat der Arbeitgeber sicherzustellen, dass diese Tätigkeiten nur nach einer nach § 20 Absatz 4 bekannt gegebenen Regel ausgeübt werden.
 
 ### § 10a — Besondere Aufzeichnungs-, Mitteilungs- und Unterrichtungspflichten bei Tätigkeiten mit krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Gefahrstoffen der Kategorie 1A oder 1B
@@ -461,6 +495,8 @@
 1. bei Tätigkeiten mit krebserzeugenden oder keimzellmutagenen Gefahrstoffen der Kategorie 1A oder 1B 40 Jahre oder
 
 2. bei Tätigkeiten mit reproduktionstoxischen Gefahrstoffen der Kategorie 1A oder 1B fünf Jahre.
+
+Bei Beendigung des Beschäftigungsverhältnisses hat der Arbeitgeber den Beschäftigten einen Auszug aus dem Verzeichnis auszuhändigen, der die sie betreffenden Angaben enthält. Der Arbeitgeber hat einen Nachweis über die Aushändigung wie Personalunterlagen aufzubewahren.
 
 (3) Der Arbeitgeber kann seinen Pflichten nach Absatz 2 auch dadurch nachkommen, dass er die in Absatz 1 Satz 2 genannten Daten an den für den Beschäftigten zuständigen Unfallversicherungsträger oder einen Verband der Unfallversicherungsträger übermittelt.
 
@@ -476,7 +512,11 @@
 
 (6) Der Arbeitgeber hat bei Tätigkeiten mit krebserzeugenden, keimzellmutagenen oder reproduktionstoxischen Gefahrstoffen der Kategorie 1A oder 1B sicherzustellen, dass
 
-1. die Beschäftigten und ihre Vertretung nachprüfen können, ob die Bestimmungen dieser Verordnung eingehalten werden, insbesondere in Bezug auf a)durchzuführende Maßnahmen nach § 10 Absatz 4,b)die Auswahl und Verwendung der persönlichen Schutzausrüstung und die damit verbundenen Belastungen der Beschäftigten, durchzuführende Maßnahmen nach § 10 Absatz 4, die Auswahl und Verwendung der persönlichen Schutzausrüstung und die damit verbundenen Belastungen der Beschäftigten,
+1. die Beschäftigten und ihre Vertretung nachprüfen können, ob die Bestimmungen dieser Verordnung eingehalten werden, insbesondere in Bezug auf
+
+a) durchzuführende Maßnahmen nach § 10 Absatz 4,
+
+b) die Auswahl und Verwendung der persönlichen Schutzausrüstung und die damit verbundenen Belastungen der Beschäftigten,
 
 2. die Beschäftigten und ihre Vertretung bei einer unvorhergesehenen Exposition oder bei einem Unfall unverzüglich unterrichtet und über die Ursachen sowie über die bereits ergriffenen oder noch zu ergreifenden Maßnahmen informiert werden.
 
@@ -490,13 +530,23 @@
 
 3. Tätigkeiten an asbesthaltigen Materialien in oder an baulichen oder technischen Anlagen, einschließlich Geräten, Maschinen, Fahrzeugen und sonstigen Erzeugnissen.
 
+Die Regelungen des Abfallrechts bleiben unberührt.
+
 (2) Ausgenommen von den Verboten sind:
 
 1. das vollständige Entfernen asbesthaltiger Bauteile oder Materialien aus baulichen oder technischen Anlagen, einschließlich Geräten, Maschinen, Fahrzeugen und sonstigen Erzeugnissen sowie von Teilflächen oder aus Teilbereichen dieser Anlagen, einschließlich Geräten, Maschinen, Fahrzeugen und sonstigen Erzeugnissen (Abbrucharbeiten),
 
-2. folgende Sanierungsarbeiten: a)Maßnahmen zur Vermeidung von Gefährdungen der Nutzer von Gebäuden durch asbesthaltige Stäube mittels räumlicher Trennung des asbesthaltigen Materials, sofern ein vollständiges Entfernen aus technischen Gründen nicht möglich ist, undb)Sofortmaßnahmen zur vorläufigen Sicherung beschädigter asbesthaltiger Bauteile oder Materialien, sofern ein vollständiges Entfernen nicht sofort möglich ist, aber unverzüglich eingeleitet wird, Maßnahmen zur Vermeidung von Gefährdungen der Nutzer von Gebäuden durch asbesthaltige Stäube mittels räumlicher Trennung des asbesthaltigen Materials, sofern ein vollständiges Entfernen aus technischen Gründen nicht möglich ist, und Sofortmaßnahmen zur vorläufigen Sicherung beschädigter asbesthaltiger Bauteile oder Materialien, sofern ein vollständiges Entfernen nicht sofort möglich ist, aber unverzüglich eingeleitet wird,
+2. folgende Sanierungsarbeiten:
 
-3. folgende Instandhaltungsarbeiten: a)die Wartung und Inspektion asbesthaltiger Bauteile oder Materialien in oder an baulichen oder technischen Anlagen, einschließlich Geräten, Maschinen, Fahrzeugen und sonstigen Erzeugnissen sowieb)Tätigkeiten zur funktionalen Instandhaltung baulicher Anlagen, die im Rahmen der laufenden Nutzung erforderlich sind, soweit mit diesen Tätigkeiten keine Instandsetzung asbesthaltiger Materialien verbunden ist; die funktionale Instandhaltung erfasst auch die Anpassung an den Stand der Bautechnik; dies umfasst auch Maßnahmen zur energetischen Sanierung, die Wartung und Inspektion asbesthaltiger Bauteile oder Materialien in oder an baulichen oder technischen Anlagen, einschließlich Geräten, Maschinen, Fahrzeugen und sonstigen Erzeugnissen sowie Tätigkeiten zur funktionalen Instandhaltung baulicher Anlagen, die im Rahmen der laufenden Nutzung erforderlich sind, soweit mit diesen Tätigkeiten keine Instandsetzung asbesthaltiger Materialien verbunden ist; die funktionale Instandhaltung erfasst auch die Anpassung an den Stand der Bautechnik; dies umfasst auch Maßnahmen zur energetischen Sanierung,
+a) Maßnahmen zur Vermeidung von Gefährdungen der Nutzer von Gebäuden durch asbesthaltige Stäube mittels räumlicher Trennung des asbesthaltigen Materials, sofern ein vollständiges Entfernen aus technischen Gründen nicht möglich ist, und
+
+b) Sofortmaßnahmen zur vorläufigen Sicherung beschädigter asbesthaltiger Bauteile oder Materialien, sofern ein vollständiges Entfernen nicht sofort möglich ist, aber unverzüglich eingeleitet wird,
+
+3. folgende Instandhaltungsarbeiten:
+
+a) die Wartung und Inspektion asbesthaltiger Bauteile oder Materialien in oder an baulichen oder technischen Anlagen, einschließlich Geräten, Maschinen, Fahrzeugen und sonstigen Erzeugnissen sowie
+
+b) Tätigkeiten zur funktionalen Instandhaltung baulicher Anlagen, die im Rahmen der laufenden Nutzung erforderlich sind, soweit mit diesen Tätigkeiten keine Instandsetzung asbesthaltiger Materialien verbunden ist; die funktionale Instandhaltung erfasst auch die Anpassung an den Stand der Bautechnik; dies umfasst auch Maßnahmen zur energetischen Sanierung,
 
 4. Tätigkeiten, die im Rahmen von Abbruch-, Sanierungs- oder Instandhaltungsarbeiten als vorbereitende, begleitende oder abschließende Tätigkeiten erforderlich sind oder
 
@@ -540,6 +590,8 @@
 
 6. einen Arbeitsplan nach Anhang I Nummer 3.2 zu erstellen.
 
+Wenn gemäß Satz 1 Nummer 2 mit dem Bau des Objekts nach dem 31. Oktober 1993 begonnen wurde, kann in der Regel vermutet werden, dass kein Asbest vorhanden ist. Abweichend von dem in Satz 2 genannten Stichtag gelten für bestimmte asbesthaltige Stoffe, Zubereitungen oder Erzeugnisse andere Übergangsfristen, die in Anhang I Nummer 3.8 aufgeführt sind. Der Arbeitgeber darf Tätigkeiten mit Asbest nur durchführen lassen, wenn diese nach § 11 Absatz 1 bis 5 oder § 19 Absatz 1 Satz 1 zulässig sind.
+
 (2) Der Arbeitgeber darf Tätigkeiten mit Asbest nur durchführen lassen, wenn der Betrieb über die erforderliche sicherheitstechnische, organisatorische und personelle Ausstattung verfügt. Der Arbeitgeber hat vorrangig Arbeitsverfahren anzuwenden und technische Schutzmaßnahmen zu treffen, durch die eine Freisetzung von Asbestfasern verhindert oder minimiert wird. Der Arbeitgeber hat risikobezogen Schutzmaßnahmen nach Anhang I Nummer 3.3 festzulegen und umzusetzen, dabei sind die nach § 20 Absatz 4 bekannt gegebenen Regeln zu berücksichtigen. Der Arbeitgeber hat Maßnahmen zu treffen, durch die eine Gefährdung anderer Personen ausgeschlossen wird.
 
 (3) Betriebe bedürfen einer Zulassung durch die zuständige Behörde, wenn Tätigkeiten im Bereich hohen Risikos ausgeübt werden sollen. Der Arbeitgeber hat die Zulassung nach Anhang I Nummer 3.4 schriftlich oder elektronisch zu beantragen. Die Zulassung wird für einen Zeitraum von maximal sechs Jahren erteilt. Sie kann mit Auflagen sowie mit dem Vorbehalt des Widerrufs erteilt werden. Auflagen können nachträglich angeordnet werden.
@@ -555,6 +607,8 @@
 2. die Tätigkeiten von einer weisungsbefugten Person beaufsichtigt werden, die über eine Sachkunde nach Anhang I Nummer 3.7 verfügt; diese aufsichtführende Person muss während der Durchführung der Tätigkeiten ständig vor Ort anwesend sein,
 
 3. die Tätigkeiten nur von Beschäftigten ausgeübt werden, die über eine Fachkunde nach Anhang I Nummer 3.6 verfügen.
+
+Die Anforderungen an die Sachkunde nach Satz 1 Nummer 1 und 2 sind abhängig von den im Betrieb zu erfüllenden Aufgaben und dem Risikobereich der auszuführenden Tätigkeiten. Bei der Anwendung anerkannter emissionsarmer Verfahren kann die erforderliche Qualifikation der aufsichtführenden Person durch die Teilnahme an einer spezifischen praxisbezogenen Fortbildungsmaßnahme nach Anhang I Nummer 3.6 Absatz 2 erworben werden.
 
 (6) Auf Tätigkeiten mit einer Exposition unterhalb 1 000 Fasern je Kubikmeter sind die Absätze 1 bis 5 nicht anzuwenden. Bei diesen Tätigkeiten sind staubmindernde Maßnahmen nach Anhang I Nummer 2.3 zu ergreifen.
 
@@ -578,6 +632,8 @@
 
 2. Auswirkungen von Bränden und Explosionen beschränken.
 
+Dabei hat der Arbeitgeber Anhang III zu beachten.
+
 ### § 13 — Betriebsstörungen, Unfälle und Notfälle
 
 (1) Um die Gesundheit und die Sicherheit der Beschäftigten bei Betriebsstörungen, Unfällen oder Notfällen zu schützen, hat der Arbeitgeber rechtzeitig die Notfallmaßnahmen festzulegen, die beim Eintreten eines derartigen Ereignisses zu ergreifen sind. Dies schließt die Bereitstellung angemessener Erste-Hilfe-Einrichtungen und die Durchführung von Sicherheitsübungen in regelmäßigen Abständen ein.
@@ -589,6 +645,8 @@
 2. die Auswirkungen des Ereignisses zu mindern und
 
 3. wieder einen normalen Betriebsablauf herbeizuführen.
+
+Neben den Rettungskräften dürfen nur die Beschäftigten im Gefahrenbereich verbleiben, die Tätigkeiten zur Erreichung der Ziele nach Satz 1 Nummer 2 und 3 ausüben.
 
 (3) Der Arbeitgeber hat Beschäftigten, die im Gefahrenbereich tätig werden, vor Aufnahme ihrer Tätigkeit geeignete Schutzkleidung und persönliche Schutzausrüstung sowie gegebenenfalls erforderliche spezielle Sicherheitseinrichtungen und besondere Arbeitsmittel zur Verfügung zu stellen. Im Gefahrenbereich müssen die Beschäftigten die Schutzkleidung und die persönliche Schutzausrüstung für die Dauer des nicht bestimmungsgemäßen Betriebsablaufs verwenden. Die Verwendung belastender persönlicher Schutzausrüstung muss für die einzelnen Beschäftigten zeitlich begrenzt sein. Ungeschützte und unbefugte Personen dürfen sich nicht im festzulegenden Gefahrenbereich aufhalten.
 
@@ -606,9 +664,21 @@
 
 1. Informationen über die am Arbeitsplatz vorhandenen oder entstehenden Gefahrstoffe, wie beispielsweise die Bezeichnung der Gefahrstoffe, ihre Kennzeichnung sowie mögliche Gefährdungen der Gesundheit und der Sicherheit,
 
-2. Informationen über angemessene Vorsichtsmaßregeln und Maßnahmen, die die Beschäftigten zu ihrem eigenen Schutz und zum Schutz der anderen Beschäftigten am Arbeitsplatz durchzuführen haben; dazu gehören insbesondere a)Hygienevorschriften,b)Informationen über Maßnahmen, die zur Verhütung einer Exposition zu ergreifen sind,c)Informationen zum Tragen und Verwenden von persönlicher Schutzausrüstung und Schutzkleidung, Hygienevorschriften, Informationen über Maßnahmen, die zur Verhütung einer Exposition zu ergreifen sind, Informationen zum Tragen und Verwenden von persönlicher Schutzausrüstung und Schutzkleidung,
+2. Informationen über angemessene Vorsichtsmaßregeln und Maßnahmen, die die Beschäftigten zu ihrem eigenen Schutz und zum Schutz der anderen Beschäftigten am Arbeitsplatz durchzuführen haben; dazu gehören insbesondere
+
+a) Hygienevorschriften,
+
+b) Informationen über Maßnahmen, die zur Verhütung einer Exposition zu ergreifen sind,
+
+c) Informationen zum Tragen und Verwenden von persönlicher Schutzausrüstung und Schutzkleidung,
 
 3. Informationen über Maßnahmen, die bei Betriebsstörungen, Unfällen und Notfällen und zur Verhütung dieser von den Beschäftigten, insbesondere von Rettungsmannschaften, durchzuführen sind.
+
+Die Betriebsanweisung muss bei jeder maßgeblichen Veränderung der Arbeitsbedingungen aktualisiert werden. Der Arbeitgeber hat ferner sicherzustellen, dass die Beschäftigten
+
+1. Zugang haben zu allen Informationen nach Artikel 35 der Verordnung (EG) Nr. 1907/2006 über die Stoffe und Gemische, mit denen sie Tätigkeiten ausüben, insbesondere zu Sicherheitsdatenblättern, und
+
+2. über Methoden und Verfahren unterrichtet werden, die bei der Verwendung von Gefahrstoffen zum Schutz der Beschäftigten angewendet werden müssen.
 
 (2) Der Arbeitgeber hat sicherzustellen, dass die Beschäftigten anhand der Betriebsanweisung nach Absatz 1 über alle auftretenden Gefährdungen und entsprechende Schutzmaßnahmen mündlich unterwiesen werden. Teil dieser Unterweisung ist ferner eine allgemeine arbeitsmedizinisch-toxikologische Beratung. Diese dient auch zur Information der Beschäftigten über die Voraussetzungen, unter denen sie Anspruch auf arbeitsmedizinische Vorsorgeuntersuchungen nach der Verordnung zur arbeitsmedizinischen Vorsorge haben, und über den Zweck dieser Vorsorgeuntersuchungen. Die Beratung ist unter Beteiligung der Ärztin oder des Arztes nach § 7 Absatz 1 der Verordnung zur arbeitsmedizinischen Vorsorge durchzuführen, falls dies erforderlich sein sollte. Die Unterweisung muss vor Aufnahme der Beschäftigung und danach mindestens jährlich arbeitsplatzbezogen durchgeführt werden. Sie muss in für die Beschäftigten verständlicher Form und Sprache erfolgen. Inhalt und Zeitpunkt der Unterweisung sind schriftlich festzuhalten und von den Unterwiesenen durch Unterschrift zu bestätigen.
 
@@ -636,7 +706,11 @@
 
 (2) Wer Biozid-Produkte verwendet, hat dies ordnungsgemäß zu tun. Zur ordnungsgemäßen Verwendung gehört insbesondere, dass
 
-1. die Verwendung von Biozid-Produkten auf das notwendige Mindestmaß begrenzt wird durch: a)das Abwägen von Nutzen und Risiken des Einsatzes des Biozid-Produkts undb)eine sachgerechte Berücksichtigung physikalischer, biologischer, chemischer und sonstiger Alternativen, das Abwägen von Nutzen und Risiken des Einsatzes des Biozid-Produkts und eine sachgerechte Berücksichtigung physikalischer, biologischer, chemischer und sonstiger Alternativen,
+1. die Verwendung von Biozid-Produkten auf das notwendige Mindestmaß begrenzt wird durch:
+
+a) das Abwägen von Nutzen und Risiken des Einsatzes des Biozid-Produkts und
+
+b) eine sachgerechte Berücksichtigung physikalischer, biologischer, chemischer und sonstiger Alternativen,
 
 2. das Biozid-Produkt nur für die in der Kennzeichnung oder der Zulassung ausgewiesenen Verwendungszwecke eingesetzt wird,
 
@@ -652,7 +726,11 @@
 
 1. § 15a Absatz 2 Satz 2 Nummer 1 im Rahmen der Substitutionsprüfung nach § 6 Absatz 1 Satz 2 Nummer 4,
 
-2. § 15a Absatz 2 Satz 2 Nummer 3 im Rahmen der Gefährdungsbeurteilung nach § 6 Absatz 1; dabei hat der Arbeitgeber insbesondere Folgendes zu berücksichtigen: a)die in der Zulassung festgelegten Maßnahmen zum Schutz der Sicherheit und Gesundheit sowie der Umwelt,b)die Kennzeichnung nach § 4 Absatz 5 und 6 einschließlich des gegebenenfalls beigefügten Merkblatts. die in der Zulassung festgelegten Maßnahmen zum Schutz der Sicherheit und Gesundheit sowie der Umwelt, die Kennzeichnung nach § 4 Absatz 5 und 6 einschließlich des gegebenenfalls beigefügten Merkblatts.
+2. § 15a Absatz 2 Satz 2 Nummer 3 im Rahmen der Gefährdungsbeurteilung nach § 6 Absatz 1; dabei hat der Arbeitgeber insbesondere Folgendes zu berücksichtigen:
+
+a) die in der Zulassung festgelegten Maßnahmen zum Schutz der Sicherheit und Gesundheit sowie der Umwelt,
+
+b) die Kennzeichnung nach § 4 Absatz 5 und 6 einschließlich des gegebenenfalls beigefügten Merkblatts.
 
 (2) Der Arbeitgeber hat die erforderlichen Maßnahmen unter Beachtung der Rangfolge nach § 7 Absatz 4 Satz 4 und unter dem Gesichtspunkt einer nachhaltigen Verwendung so festzulegen und durchzuführen, dass eine Gefährdung der Beschäftigten, anderer Personen oder der Umwelt verhindert oder minimiert wird.
 
@@ -662,11 +740,19 @@
 
 2. deren Wirkstoffe endokrinschädigende Eigenschaften nach Artikel 5 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 528/2012 haben.
 
+Satz 1 gilt nicht, wenn das Biozid-Produkt für eine Verwendung durch die breite Öffentlichkeit zugelassen oder wenn für die Verwendung eine Sachkunde nach § 15c Absatz 3 erforderlich ist.
+
 ### § 15c — Besondere Anforderungen an die Verwendung bestimmter Biozid-Produkte
 
 (1) Der Arbeitgeber hat die Pflichten nach den Absätzen 2 und 3 zu erfüllen, wenn folgende Biozid-Produkte verwendet werden sollen:
 
-1. Schädlingsbekämpfungsmittel der Hauptgruppe 3 nach Anhang V der Verordnung (EU) Nr. 528/2012, die eingestuft sind als a)akut toxisch Kategorie 1, 2 oder 3,b)krebserzeugend, keimzellmutagen oder reproduktionstoxisch Kategorie 1A oder 1B oderc)spezifisch zielorgantoxisch Kategorie 1 SE oder RE oder akut toxisch Kategorie 1, 2 oder 3, krebserzeugend, keimzellmutagen oder reproduktionstoxisch Kategorie 1A oder 1B oder spezifisch zielorgantoxisch Kategorie 1 SE oder RE oder
+1. Schädlingsbekämpfungsmittel der Hauptgruppe 3 nach Anhang V der Verordnung (EU) Nr. 528/2012, die eingestuft sind als
+
+a) akut toxisch Kategorie 1, 2 oder 3,
+
+b) krebserzeugend, keimzellmutagen oder reproduktionstoxisch Kategorie 1A oder 1B oder
+
+c) spezifisch zielorgantoxisch Kategorie 1 SE oder RE oder
 
 2. für die über die nach Nummer 1 erfassten Fälle hinaus für die vorgesehene Anwendung in der Zulassung die Verwenderkategorie „geschulter berufsmäßiger Verwender“ festgelegt wurde.
 
@@ -675,6 +761,8 @@
 1. die erstmalige Verwendung von Biozid-Produkten der Hauptgruppe 3 nach Anhang V der Verordnung (EU) Nr. 528/2012 nach Absatz 1 und
 
 2. den Beginn einer erneuten Verwendung von Biozid-Produkten der Hauptgruppe 3 nach Anhang V der Verordnung (EU) Nr. 528/2012 nach Absatz 1 nach einer Unterbrechung von mehr als einem Jahr.
+
+Die Anzeige hat spätestens sechs Wochen vor Beginn der Verwendung zu erfolgen. Anhang I Nummer 4.2.1 ist zu beachten. Die zuständige Behörde kann verlangen, dass ihr die Anzeige elektronisch übermittelt wird, wenn sie hierfür ein Format zur Verfügung stellt. Änderungen bezüglich der Angaben nach Satz 1 hat der Arbeitgeber der zuständigen Behörde unverzüglich anzuzeigen.
 
 (3) Die Verwendung von Biozid-Produkten nach Absatz 1 darf nur durch Personen erfolgen, die über eine für das jeweilige Biozid-Produkt geltende Sachkunde im Sinne von Anhang I Nummer 4.4 verfügen. Die Anforderungen an die Sachkunde sind von der Produktart, den Anwendungen, für die das Biozid-Produkt zugelassen ist, und dem Gefährdungspotential für Mensch und Umwelt abhängig.
 
@@ -692,11 +780,23 @@
 
 2. einer Sammelanzeige zustimmen, wenn Begasungen regelmäßig wiederholt werden und dabei die in der Anzeige beschriebenen Bedingungen unverändert bleiben.
 
+Bei Schiffs- und Containerbegasungen in Häfen verkürzt sich die Frist nach Satz 1 auf 24 Stunden.
+
 (4) Der Arbeitgeber hat für jede Begasung eine verantwortliche Person zu bestellen, die Inhaber eines Befähigungsscheins (Befähigungsscheininhaber) nach Anhang I Nummer 4.5 ist. Die verantwortliche Person hat
 
 1. bei Begasungen innerhalb von Räumen die Nutzer angrenzender Räume und Gebäude spätestens 24 Stunden vor Beginn der Tätigkeit schriftlich unter Hinweis auf die Gefahren der eingesetzten Biozid-Produkte oder Pflanzenschutzmittel zu warnen und
 
-2. sicherzustellen, dass a)die Begasung von einem Befähigungsscheininhaber durchgeführt wird,b)Zugänge zu den Gefahrenbereichen gemäß Anhang I Nummer 4.6 gekennzeichnet sind undc)neben einem Befähigungsscheininhaber mindestens eine weitere sachkundige Person anwesend ist, wenn Begasungen mit Biozid-Produkten durchgeführt werden sollen, für die in der Zulassung festgelegt wurde, dass aa)eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat oderbb)ein unabhängig von der Umgebungsatmosphäre wirkendes Atemschutzgerät bereitzustellen und zu verwenden ist. die Begasung von einem Befähigungsscheininhaber durchgeführt wird, Zugänge zu den Gefahrenbereichen gemäß Anhang I Nummer 4.6 gekennzeichnet sind und neben einem Befähigungsscheininhaber mindestens eine weitere sachkundige Person anwesend ist, wenn Begasungen mit Biozid-Produkten durchgeführt werden sollen, für die in der Zulassung festgelegt wurde, dass aa)eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat oderbb)ein unabhängig von der Umgebungsatmosphäre wirkendes Atemschutzgerät bereitzustellen und zu verwenden ist. eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat oder ein unabhängig von der Umgebungsatmosphäre wirkendes Atemschutzgerät bereitzustellen und zu verwenden ist.
+2. sicherzustellen, dass
+
+a) die Begasung von einem Befähigungsscheininhaber durchgeführt wird,
+
+b) Zugänge zu den Gefahrenbereichen gemäß Anhang I Nummer 4.6 gekennzeichnet sind und
+
+c) neben einem Befähigungsscheininhaber mindestens eine weitere sachkundige Person anwesend ist, wenn Begasungen mit Biozid-Produkten durchgeführt werden sollen, für die in der Zulassung festgelegt wurde, dass
+
+aa) eine Messung oder Überwachung der Wirkstoff- oder Sauerstoffkonzentration zu erfolgen hat oder
+
+bb) ein unabhängig von der Umgebungsatmosphäre wirkendes Atemschutzgerät bereitzustellen und zu verwenden ist.
 
 (5) Bei einer Betriebsstörung, einem Unfall oder Notfall hat
 
@@ -750,9 +850,19 @@
 
 1. sicherzustellen, dass eine Kennzeichnung entsprechend Anhang I Nummer 4.6 erfolgt,
 
-2. vor Beginn der Begasung der Schiffsführerin beziehungsweise dem Schiffsführer schriftlich mitzuteilen: a)den Zeitpunkt und die betroffenen Räume,b)Art, Umfang und Dauer der Begasung einschließlich der Angaben zu dem verwendeten Begasungsmittel,c)die getroffenen Schutz- und Sicherheitsmaßnahmen einschließlich der erforderlichen technischen Änderungen, die am Schiff vorgenommen wurden, den Zeitpunkt und die betroffenen Räume, Art, Umfang und Dauer der Begasung einschließlich der Angaben zu dem verwendeten Begasungsmittel, die getroffenen Schutz- und Sicherheitsmaßnahmen einschließlich der erforderlichen technischen Änderungen, die am Schiff vorgenommen wurden,
+2. vor Beginn der Begasung der Schiffsführerin beziehungsweise dem Schiffsführer schriftlich mitzuteilen:
 
-3. vor Verlassen des Hafens oder der Beladestelle der Schiffsführerin beziehungsweise dem Schiffsführer schriftlich zu bestätigen, dass a)die begasten Räume hinreichend gasdicht sind undb)die angrenzenden Räume von Begasungsmitteln frei sind. die begasten Räume hinreichend gasdicht sind und die angrenzenden Räume von Begasungsmitteln frei sind.
+a) den Zeitpunkt und die betroffenen Räume,
+
+b) Art, Umfang und Dauer der Begasung einschließlich der Angaben zu dem verwendeten Begasungsmittel,
+
+c) die getroffenen Schutz- und Sicherheitsmaßnahmen einschließlich der erforderlichen technischen Änderungen, die am Schiff vorgenommen wurden,
+
+3. vor Verlassen des Hafens oder der Beladestelle der Schiffsführerin beziehungsweise dem Schiffsführer schriftlich zu bestätigen, dass
+
+a) die begasten Räume hinreichend gasdicht sind und
+
+b) die angrenzenden Räume von Begasungsmitteln frei sind.
 
 (3) Die Gasdichtheit der begasten Räume muss mindestens alle acht Stunden geprüft werden. Die Ergebnisse der Prüfungen sind zu dokumentieren. Die Schiffsführerin beziehungsweise der Schiffsführer hat der Hafenbehörde beziehungsweise der zuständigen Person der Entladestelle spätestens 24 Stunden vor Ankunft des Schiffs die Art und den Zeitpunkt der Begasung anzuzeigen und dabei mitzuteilen, welche Räume begast worden sind.
 
@@ -768,7 +878,11 @@
 
 3. §§ 15d und 15e auf Begasungen in vollautomatisch programmgesteuerten Sterilisatoren im medizinischen Bereich, die einem verfahrens- und stoffspezifischen Kriterium entsprechen, das nach § 20 Absatz 4 bekanntgegeben wurde,
 
-4. § 15d Absatz 3 auf Begasungen, wenn diese durchgeführt werden a)im medizinischen Bereich oderb)innerhalb ortsfester Sterilisationskammern. im medizinischen Bereich oder innerhalb ortsfester Sterilisationskammern.
+4. § 15d Absatz 3 auf Begasungen, wenn diese durchgeführt werden
+
+a) im medizinischen Bereich oder
+
+b) innerhalb ortsfester Sterilisationskammern.
 
 (2) Die Ausnahmen nach Absatz 1 gelten nicht für Biozid-Produkte soweit in der Zulassung des jeweiligen Biozid-Produkts etwas Anderes bestimmt ist.
 
@@ -796,6 +910,8 @@ Das Verwendungsverbot nach Artikel 67 in Verbindung mit Anhang XVII Nummer 16 un
 
 2. Krankheits- und Todesfälle, bei denen konkrete Anhaltspunkte dafür bestehen, dass sie durch die Tätigkeit mit Gefahrstoffen verursacht worden sind, mit der genauen Angabe der Tätigkeit und der Gefährdungsbeurteilung nach § 6.
 
+Lassen sich die für die Anzeige nach Satz 1 erforderlichen Angaben gleichwertig aus Anzeigen nach anderen Rechtsvorschriften entnehmen, kann die Anzeigepflicht auch durch Übermittlung von Kopien dieser Anzeigen an die zuständige Behörde erfüllt werden. Der Arbeitgeber hat den betroffenen Beschäftigten oder ihrer Vertretung Kopien der Anzeigen nach Satz 1 oder Satz 2 zur Kenntnis zu geben.
+
 (2) Unbeschadet des § 22 des Arbeitsschutzgesetzes hat der Arbeitgeber der zuständigen Behörde auf Verlangen Folgendes mitzuteilen:
 
 1. das Ergebnis der Gefährdungsbeurteilung nach § 6 und die ihr zugrunde liegenden Informationen, einschließlich der Dokumentation der Gefährdungsbeurteilung,
@@ -812,7 +928,17 @@ Das Verwendungsverbot nach Artikel 67 in Verbindung mit Anhang XVII Nummer 16 un
 
 1. das Ergebnis der Substitutionsprüfung,
 
-2. Informationen über a)ausgeübte Tätigkeiten und angewandte industrielle Verfahren und die Gründe für die Verwendung dieser Gefahrstoffe,b)die Menge der hergestellten oder verwendeten Gefahrstoffe,c)die Art der zu verwendenden Schutzausrüstung,d)Art und Ausmaß der Exposition,e)durchgeführte Substitutionen. ausgeübte Tätigkeiten und angewandte industrielle Verfahren und die Gründe für die Verwendung dieser Gefahrstoffe, die Menge der hergestellten oder verwendeten Gefahrstoffe, die Art der zu verwendenden Schutzausrüstung, Art und Ausmaß der Exposition, durchgeführte Substitutionen.
+2. Informationen über
+
+a) ausgeübte Tätigkeiten und angewandte industrielle Verfahren und die Gründe für die Verwendung dieser Gefahrstoffe,
+
+b) die Menge der hergestellten oder verwendeten Gefahrstoffe,
+
+c) die Art der zu verwendenden Schutzausrüstung,
+
+d) Art und Ausmaß der Exposition,
+
+e) durchgeführte Substitutionen.
 
 (4) Auf Verlangen der zuständigen Behörde ist die nach Anhang II der Verordnung (EG) Nr. 1907/2006 geforderte Fachkunde für die Erstellung von Sicherheitsdatenblättern nachzuweisen.
 
@@ -842,6 +968,8 @@ Das Verwendungsverbot nach Artikel 67 in Verbindung mit Anhang XVII Nummer 16 un
 
 3. die Arbeit, bei der die Beschäftigten gefährdet sind, einstellen zu lassen hat, wenn der Arbeitgeber die zur Bekämpfung der Gefahr angeordneten notwendigen Maßnahmen nicht unverzüglich oder nicht innerhalb der gesetzten Frist ergreift.
 
+Bei Gefahr im Verzug können die Anordnungen auch gegenüber weisungsberechtigten Personen im Betrieb erlassen werden.
+
 (4) Der zuständigen Behörde ist auf Verlangen ein Nachweis vorzulegen, dass die Gefährdungsbeurteilung fachkundig nach § 6 Absatz 11 erstellt wurde.
 
 (5) Die zuständige Behörde kann dem Arbeitgeber untersagen, Tätigkeiten mit Gefahrstoffen auszuüben oder ausüben zu lassen, und insbesondere eine Stilllegung der betroffenen Arbeitsbereiche anordnen, wenn der Arbeitgeber der Mitteilungspflicht nach § 18 Absatz 2 Nummer 1 nicht nachkommt.
@@ -868,7 +996,13 @@ Das Verwendungsverbot nach Artikel 67 in Verbindung mit Anhang XVII Nummer 16 un
 
 3. das Bundesministerium für Arbeit und Soziales in allen Fragen zu Gefahrstoffen und zur Chemikaliensicherheit zu beraten und
 
-4. Grenzwerte und Konzentrationen nach § 2 Absatz 8 bis 9 sowie entsprechende Ermittlungs- und Messverfahren vorzuschlagen und regelmäßig zu überprüfen, wobei a)bei der Festlegung dieser Grenzwerte und Konzentrationen sicherzustellen ist, dass der Schutz der Gesundheit der Beschäftigten gewahrt ist,b)für jeden Stoff, für den ein Arbeitsplatzgrenzwert oder ein biologischer Grenzwert in Rechtsakten der Europäischen Union festgelegt worden ist, unter Berücksichtigung dieses Grenzwerts ein nationaler Grenzwert vorzuschlagen ist; dabei sind die entsprechenden Bestimmungen der Richtlinien 98/24/EG, 2004/37/EG und 2009/148/EG zu berücksichtigen. bei der Festlegung dieser Grenzwerte und Konzentrationen sicherzustellen ist, dass der Schutz der Gesundheit der Beschäftigten gewahrt ist, für jeden Stoff, für den ein Arbeitsplatzgrenzwert oder ein biologischer Grenzwert in Rechtsakten der Europäischen Union festgelegt worden ist, unter Berücksichtigung dieses Grenzwerts ein nationaler Grenzwert vorzuschlagen ist; dabei sind die entsprechenden Bestimmungen der Richtlinien 98/24/EG, 2004/37/EG und 2009/148/EG zu berücksichtigen.
+4. Grenzwerte und Konzentrationen nach § 2 Absatz 8 bis 9 sowie entsprechende Ermittlungs- und Messverfahren vorzuschlagen und regelmäßig zu überprüfen, wobei
+
+a) bei der Festlegung dieser Grenzwerte und Konzentrationen sicherzustellen ist, dass der Schutz der Gesundheit der Beschäftigten gewahrt ist,
+
+b) für jeden Stoff, für den ein Arbeitsplatzgrenzwert oder ein biologischer Grenzwert in Rechtsakten der Europäischen Union festgelegt worden ist, unter Berücksichtigung dieses Grenzwerts ein nationaler Grenzwert vorzuschlagen ist; dabei sind die entsprechenden Bestimmungen der Richtlinien 98/24/EG, 2004/37/EG und 2009/148/EG zu berücksichtigen.
+
+Das Arbeitsprogramm des Ausschusses für Gefahrstoffe wird mit dem Bundesministerium für Arbeit und Soziales abgestimmt, wobei die Letztentscheidungsbefugnis beim Bundesministerium für Arbeit und Soziales liegt. Der Ausschuss arbeitet eng mit den anderen Ausschüssen beim Bundesministerium für Arbeit und Soziales zusammen.
 
 (4) Nach Prüfung kann das Bundesministerium für Arbeit und Soziales
 
@@ -895,8 +1029,6 @@ Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 8 Buchstabe b des Chemikalieng
 3a. entgegen § 10a Absatz 5 Satz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 3b. entgegen § 11a Absatz 4 Satz 1 in Verbindung mit Anhang I Nummer 3.5 Absatz 2 oder Absatz 3 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
-
-3c. entgegen § 11a Absatz 4a Satz 1 in Verbindung mit Anhang I Nummer 3.5 Absatz 2a eine Genehmigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig beantragt,
 
 4. entgegen § 15c Absatz 2 Satz 1 oder Satz 3, § 15d Absatz 3 Satz 1, § 15g Absatz 3 Satz 3 oder § 18 Absatz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet oder
 
@@ -954,9 +1086,11 @@ Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 8 Buchstabe b des Chemikalieng
 
 17e. entgegen § 11a Absatz 2 Satz 3 in Verbindung mit Anhang I Nummer 3.3 Absatz 2 Satz 1 einen Schutzanzug nicht oder nicht richtig zur Verfügung stellt,
 
-17f. entgegen § 11a Absatz 5 Satz 1 Nummer 1 erster Halbsatz nicht sicherstellt, dass eine dort genannte Aufgabe durch eine dort genannte Person erfolgt,
+17f. ohne Genehmigung nach § 11a Absatz 4a Satz 1 Abbrucharbeiten durchführt,
 
-17g. entgegen § 11a Absatz 5 Satz 1 Nummer 2 erster Halbsatz nicht sicherstellt, dass eine Tätigkeit durch eine dort genannte Person beaufsichtigt wird
+17g. entgegen § 11a Absatz 5 Satz 1 Nummer 1 erster Halbsatz nicht sicherstellt, dass eine dort genannte Aufgabe durch eine dort genannte Person erfolgt,
+
+17h. entgegen § 11a Absatz 5 Satz 1 Nummer 2 erster Halbsatz nicht sicherstellt, dass eine Tätigkeit durch eine dort genannte Person beaufsichtigt wird
 
 18. entgegen § 12 Absatz 1 Satz 3 in Verbindung mit Anhang I Nummer 1.3 Absatz 2 Satz 1 das Rauchen oder die Verwendung von offenem Feuer oder offenem Licht nicht verbietet,
 
@@ -1036,7 +1170,9 @@ Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 8 Buchstabe b des Chemikalieng
 
 3. § 15c Absatz 1 Nummer 2.
 
-(2) Für eine Verwendung von Biozid-Produkten nach § 15c Absatz 1 oder nach § 15d, die bis zum 30. September 2021 ohne Sachkunde ausgeübt werden konnte, ist die Sachkunde spätestens bis zum 28. Juli 2027 nachzuweisen.
+Für diese Biozid-Produkte sind bis zur Erteilung einer Zulassung die entsprechenden nach § 20 Absatz 4 bekanntgegebenen Regeln und Erkenntnisse zu berücksichtigen.
+
+(2) Für eine Verwendung von Biozid-Produkten nach § 15c Absatz 1 oder nach § 15d, die bis zum 30. September 2021 ohne Sachkunde ausgeübt werden konnte, ist die Sachkunde spätestens bis zum 28. Juli 2030 nachzuweisen.
 
 (3) § 10 Absatz 6 findet ab dem 1. Januar 2024 Anwendung, frühestens jedoch drei Jahre nachdem der jeweilige Arbeitsplatzgrenzwert oder die Toleranzkonzentration nach § 20 Absatz 4 bekannt gegeben wurde. Während dieser Übergangsfrist hat der Arbeitgeber mindestens die Maßnahmen nach § 10 Absatz 2 und 3 zu treffen.
 
@@ -1048,13 +1184,23 @@ Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 8 Buchstabe b des Chemikalieng
 
 (7) Für anerkannte Sachkunden nach Anhang I Nummer 4.4 Absatz 1 Satz 3 und gleichgestellte Sachkunden nach Anhang I Nummer 4.4 Absatz 2 ist der Abschluss eines behördlich anerkannten Fortbildungslehrgangs erstmals abweichend von Anhang I Nummer 4.4 Absatz 5 spätestens bis zum 28. Juli 2027 nachzuweisen.
 
-(8) Zulassungen, die nach Anhang I Nummer 2.4.2 in der am 1. Januar 2022 geltenden Fassung erteilt wurden, gelten fort bis zum 5. Dezember 2028. Betriebe, die mit dem 5. Dezember 2024 erstmals einer Zulassung nach § 11a Absatz 3 bedürfen, haben diese spätestens bis zum 5. Dezember 2025 zu beantragen. Die zulassungsrelevanten Anforderungen der nach § 20 Absatz 4 bekannt gegebenen Regeln und Erkenntnisse sind bereits während der Übergangsfrist zu berücksichtigen.
+(8) Zulassungen, die nach Anhang I Nummer 2.4.2 in der am 1. Januar 2022 geltenden Fassung erteilt wurden, gelten fort bis zum 5. Dezember 2028. Dies gilt auch für unbefristete Zulassungen für Abbruch- und Sanierungsarbeiten bei Gegenwart von Asbest in schwach gebundener Form, die bis zum 31. Dezember 2021 auf Grundlage der Gefahrstoffverordnung erteilt wurden. Betriebe, die mit dem 5. Dezember 2024 erstmals einer Zulassung nach § 11a Absatz 3 bedürfen, haben diese spätestens bis zum 5. Dezember 2025 zu beantragen. Die zulassungsrelevanten Anforderungen der nach § 20 Absatz 4 bekannt gegebenen Regeln und Erkenntnisse sind bereits während der Übergangsfrist zu berücksichtigen.
 
 (9) Bei Abbrucharbeiten mit Asbest im Bereich niedrigen und mittleren Risikos ist eine Genehmigung nach § 11a Absatz 4a bis zum Ablauf des 19. Dezember 2026 nachzuweisen.
 
-### Anhang I — (zu § 8 Absatz 8, § 11a Absatz 1 bis 6, § 12 Absatz 1 und 4, § 15b Absatz 3, § 15c Absatz 2 und 3, § 15d Absatz 1, 3, 4, 6 und 7, § 15f Absatz 2, § 15g Absatz 2)
+### Anhang I — (zu § 8 Absatz 8, § 11a Absatz 1 bis 6, § 12 Absatz 1 und 4, § 15b Absatz 3, § 15c Absatz 2 und 3, § 15d Absatz 1, 3, 4, 6 und 7, § 15f Absatz 2, § 15g Absatz 2) Besondere Vorschriften für bestimmte Gefahrstoffe und Tätigkeiten
+
+(Fundstelle: BGBl. I 2010, 1660 - 1673; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Nummer 1
+
+Brand- und Explosionsgefährdungen
+
+1.1 Anwendungsbereich
 
 Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die zu Brand- und Explosionsgefährdungen führen können.
+
+1.2 Grundlegende Anforderungen zum Schutz vor Brand- und Explosionsgefährdungen
 
 (1) Der Arbeitgeber hat auf der Grundlage der Gefährdungsbeurteilung nach § 6 die organisatorischen und technischen Schutzmaßnahmen nach dem Stand der Technik festzulegen, die zum Schutz von Gesundheit und Sicherheit der Beschäftigten oder anderer Personen vor Brand- und Explosionsgefährdungen erforderlich sind.
 
@@ -1068,7 +1214,11 @@ Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die
 
 3. gefährliche Vermischungen von Gefahrstoffen vermieden werden.
 
+Soweit nach der Gefährdungsbeurteilung erforderlich, müssen Gefahrstoffströme automatisch begrenzt oder unterbrochen werden können.
+
 (4) Frei werdende Gefahrstoffe, die zu Brand- oder Explosionsgefährdungen führen können, sind an ihrer Austritts- oder Entstehungsstelle gefahrlos zu beseitigen, soweit dies nach dem Stand der Technik möglich ist. Ausgetretene flüssige Gefahrstoffe sind aufzufangen. Flüssigkeitslachen und Staubablagerungen sind gefahrlos zu beseitigen.
+
+1.3 Schutzmaßnahmen in Arbeitsbereichen mit Brand- und Explosionsgefährdungen
 
 (1) Arbeitsbereiche mit Brand- oder Explosionsgefährdungen sind
 
@@ -1092,6 +1242,8 @@ Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die
 
 3. müssen gespeicherte Energien beim Betätigen der Notabschalteinrichtungen so schnell und sicher wie möglich abgebaut oder isoliert werden.
 
+1.4 Organisatorische Maßnahmen
+
 (1) Der Arbeitgeber darf Tätigkeiten mit Gefahrstoffen, die zu Brand- oder Explosionsgefährdungen führen können, nur zuverlässigen, mit den Tätigkeiten, den dabei auftretenden Gefährdungen und den erforderlichen Schutzmaßnahmen vertrauten und entsprechend unterwiesenen Beschäftigten übertragen.
 
 (2) In Arbeitsbereichen mit Gefahrstoffen, die zu Brand- oder Explosionsgefährdungen führen können, ist bei besonders gefährlichen Tätigkeiten und bei Tätigkeiten, die durch eine Wechselwirkung mit anderen Tätigkeiten Gefährdungen verursachen können, ein Arbeitsfreigabesystem mit besonderen schriftlichen Anweisungen des Arbeitgebers anzuwenden. Die Arbeitsfreigabe ist vor Beginn der Tätigkeiten von einer hierfür verantwortlichen Person zu erteilen.
@@ -1101,6 +1253,8 @@ Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die
 1. mit den Tätigkeiten erst begonnen wird, wenn die in der Gefährdungsbeurteilung nach § 6 festgelegten Maßnahmen ergriffen sind und ihre Wirksamkeit nachgewiesen ist, und
 
 2. ein schnelles Verlassen des Arbeitsbereichs jederzeit möglich ist.
+
+1.5 Schutzmaßnahmen für die Lagerung
 
 (1) Gefahrstoffe dürfen nur an dafür geeigneten Orten und in geeigneten Einrichtungen gelagert werden. Sie dürfen nicht an oder in der Nähe von Orten gelagert werden, an denen dies zu einer Gefährdung der Beschäftigten oder anderer Personen führen kann.
 
@@ -1112,6 +1266,8 @@ Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die
 
 (5) Soweit nach der Gefährdungsbeurteilung erforderlich, sind zu Lagerorten von Gefahrstoffen Schutz- und Sicherheitsabstände einzuhalten. Dabei ist ein Sicherheitsabstand der erforderliche Abstand zwischen Lagerorten und zu schützenden Personen, ein Schutzabstand ist der erforderliche Abstand zum Schutz des Lagers gegen gefährliche Einwirkungen von außen.
 
+1.6 Mindestvorschriften für den Explosionsschutz bei Tätigkeiten in Bereichen mit gefährlichen explosionsfähigen Gemischen
+
 (1) Bei der Festlegung von Schutzmaßnahmen nach § 12 Absatz 2 Nummer 1 sind insbesondere Maßnahmen nach folgender Rangfolge zu ergreifen:
 
 1. es sind Stoffe und Gemische einzusetzen, die keine explosionsfähigen Gemische bilden können, soweit dies nach dem Stand der Technik möglich ist,
@@ -1119,6 +1275,8 @@ Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die
 2. ist dies nicht möglich, ist die Bildung von gefährlichen explosionsfähigen Gemischen zu verhindern oder einzuschränken, soweit dies nach dem Stand der Technik möglich ist,
 
 3. gefährliche explosionsfähige Gemische sind gefahrlos nach dem Stand der Technik zu beseitigen.
+
+Soweit nach der Gefährdungsbeurteilung erforderlich, sind die Maßnahmen zur Vermeidung gefährlicher explosionsfähiger Gemische durch geeignete technische Einrichtungen zu überwachen.
 
 (2) Kann nach Durchführung der Maßnahmen nach Absatz 1 die Bildung gefährlicher explosionsfähiger Gemische nicht sicher verhindert werden, hat der Arbeitgeber zu beurteilen
 
@@ -1128,25 +1286,43 @@ Nummer 1 gilt für Maßnahmen nach § 12 bei Tätigkeiten mit Gefahrstoffen, die
 
 3. das Ausmaß der zu erwartenden Auswirkungen von Explosionen.
 
+Treten bei explosionsfähigen Gemischen mehrere Arten von brennbaren Gasen, Dämpfen, Nebeln oder Stäuben gleichzeitig auf, so müssen die Schutzmaßnahmen auf die größte Gefährdung ausgerichtet sein.
+
 (3) Kann das Auftreten gefährlicher explosionsfähiger Gemische nicht sicher verhindert werden, sind Schutzmaßnahmen zu ergreifen, um eine Zündung zu vermeiden. Für die Festlegung von Maßnahmen und die Auswahl der Arbeitsmittel kann der Arbeitgeber explosionsgefährdete Bereiche nach Nummer 1.7 in Zonen einteilen und entsprechende Zuordnungen nach Nummer 1.8 vornehmen.
 
 (4) Kann eine Explosion nicht sicher verhindert werden, sind Maßnahmen des konstruktiven Explosionsschutzes zu ergreifen, um die Ausbreitung der Explosion zu begrenzen und die Auswirkungen der Explosion auf die Beschäftigten so gering wie möglich zu halten.
 
 (5) Arbeitsbereiche, in denen gefährliche explosionsfähige Atmosphäre auftreten kann, sind an ihren Zugängen zu kennzeichnen mit dem Warnzeichen nach Anhang III der Richtlinie 1999/92/EG des Europäischen Parlaments und des Rates vom 16. Dezember 1999 über Mindestvorschriften zur Verbesserung des Gesundheitsschutzes und der Sicherheit der Arbeitnehmer, die durch explosionsfähige Atmosphären gefährdet werden können (Fünfzehnte Einzelrichtlinie im Sinne von Artikel 16 Absatz 1 der Richtlinie 89/391/EWG) (ABl. L 23 vom 28.1.2000, S. 57, L 134 vom 7.6.2000, S. 36), die durch die Richtlinie 2007/30/EG (ABl. L 165 vom 27.6.2007, S. 21) geändert worden ist.
 
+1.7 Zoneneinteilung explosionsgefährdeter Bereiche
+
+Zone 0
+
 ist ein Bereich, in dem gefährliche explosionsfähige Atmosphäre als Gemisch aus Luft und brennbaren Gasen, Dämpfen oder Nebeln ständig, über lange Zeiträume oder häufig vorhanden ist.
+
+Zone 1
 
 ist ein Bereich, in dem sich im Normalbetrieb gelegentlich eine gefährliche explosionsfähige Atmosphäre als Gemisch aus Luft und brennbaren Gasen, Dämpfen oder Nebeln bilden kann.
 
+Zone 2
+
 ist ein Bereich, in dem im Normalbetrieb eine gefährliche explosionsfähige Atmosphäre als Gemisch aus Luft und brennbaren Gasen, Dämpfen oder Nebeln normalerweise nicht auftritt, und wenn doch, dann nur selten und für kurze Zeit.
+
+Zone 20
 
 ist ein Bereich, in dem gefährliche explosionsfähige Atmosphäre in Form einer Wolke aus brennbarem Staub, der in der Luft enthalten ist, ständig, über lange Zeiträume oder häufig vorhanden ist.
 
+Zone 21
+
 ist ein Bereich, in dem sich im Normalbetrieb gelegentlich eine gefährliche explosionsfähige Atmosphäre in Form einer Wolke aus in der Luft enthaltenem brennbaren Staub bilden kann.
+
+Zone 22
 
 ist ein Bereich, in dem im Normalbetrieb eine gefährliche explosionsfähige Atmosphäre in Form einer Wolke aus in der Luft enthaltenem brennbaren Staub normalerweise nicht auftritt, und wenn doch, dann nur selten und für kurze Zeit.
 
 Als Normalbetrieb gilt der Zustand, in dem Anlagen innerhalb ihrer Auslegungsparameter verwendet werden. Im Zweifelsfall ist die strengere Zone zu wählen. Schichten, Ablagerungen und Aufhäufungen von brennbarem Staub sind wie jede andere Ursache, die zur Bildung einer gefährlichen explosionsfähigen Atmosphäre führen kann, zu berücksichtigen. Die Zoneneinteilung ist in der Dokumentation der Gefährdungsbeurteilung (Explosionsschutzdokument) zu dokumentieren.
+
+1.8 Mindestvorschriften für Einrichtungen in explosionsgefährdeten Bereichen sowie für Einrichtungen in nichtexplosionsgefährdeten Bereichen, die für den Explosionsschutz in explosionsgefährdeten Bereichen von Bedeutung sind
 
 (1) Arbeitsmittel einschließlich Anlagen und Geräte, Schutzsysteme und den dazugehörigen Verbindungsvorrichtungen dürfen nur in Betrieb genommen werden, wenn aus der Dokumentation der Gefährdungsbeurteilung hervorgeht, dass sie in explosionsgefährdeten Bereichen sicher verwendet werden können. Dies gilt auch für Arbeitsmittel und die dazugehörigen Verbindungsvorrichtungen, die nicht Geräte oder Schutzsysteme im Sinne der Richtlinie 2014/34/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten für Geräte und Schutzsysteme zur bestimmungsgemäßen Verwendung in explosionsgefährdeten Bereichen (ABl. L 96 vom 29.3.2014, S. 309) sind, wenn ihre Verwendung in einer Einrichtung an sich eine potenzielle Zündquelle darstellt. Verbindungsvorrichtungen dürfen nicht verwechselt werden können; hierfür sind die erforderlichen Maßnahmen zu ergreifen.
 
@@ -1167,6 +1343,10 @@ Als Normalbetrieb gilt der Zustand, in dem Anlagen innerhalb ihrer Auslegungspar
 2. An- und Abfahrprozesse in Anlagen, die nur sehr selten oder ausnahmsweise durchgeführt werden müssen und
 
 3. Errichtungs- oder Instandhaltungsarbeiten.
+
+Nummer 2
+
+Partikelförmige Gefahrstoffe
 
 2.1 Anwendungsbereich
 
@@ -1198,6 +1378,10 @@ Nummer 2 gilt für Tätigkeiten mit Exposition gegenüber allen alveolengängige
 
 (8) Für staubintensive Tätigkeiten sind geeignete organisatorische Maßnahmen zu ergreifen, um die Dauer der Exposition so weit wie möglich zu verkürzen. Ergibt die Gefährdungsbeurteilung nach § 6, dass die in Absatz 2 in Bezug genommenen Arbeitsplatzgrenzwerte nicht eingehalten werden können, hat der Arbeitgeber geeignete persönliche Schutzausrüstung, insbesondere zum Atemschutz, zur Verfügung zu stellen. Diese ist von den Beschäftigten zu tragen. Den Beschäftigten sind getrennte Aufbewahrungsmöglichkeiten für die Arbeitskleidung und für die Straßenkleidung sowie Waschräume zur Verfügung zu stellen.
 
+Nummer 3
+
+Asbest
+
 3.1 Anwendungsbereich
 
 Nummer 3 gilt ergänzend zu Nummer 2 für Tätigkeiten, bei denen Asbestfasern freigesetzt werden oder freigesetzt werden können.
@@ -1212,11 +1396,21 @@ Im Arbeitsplan nach § 11a Absatz 1 Nummer 6 hat der Arbeitgeber insbesondere Fo
 
 3. das Verfahren, nach dem überprüft wird, dass im Arbeitsbereich nach Abschluss der Tätigkeiten keine Gefährdung durch Asbest mehr besteht.
 
+Bei Durchführung der Tätigkeiten mit einem anerkannten emissionsarmen Verfahren nach § 2 Absatz 4c kann die dem Verfahren zugrundeliegende Beschreibung den Arbeitsplan ersetzen.
+
 3.3 Schutzmaßnahmen
 
 (1) Bei der Festlegung und Umsetzung risikobezogener Schutzmaßnahmen nach § 11a Absatz 2 hat der Arbeitgeber sicherzustellen, dass
 
-1. die Schutzmaßnahmen geeignet sind, die Ausbreitung von asbesthaltigem Staub aus dem Arbeitsbereich zu verhindern; geeignete Schutzmaßnahmen sind insbesondere a)staubdichte Abtrennung des Arbeitsbereichs,b)Lüftungseinrichtung mit ausreichender Unterdruckhaltung,c)Personenschleuse mit Dusche,d)Materialschleuse, staubdichte Abtrennung des Arbeitsbereichs, Lüftungseinrichtung mit ausreichender Unterdruckhaltung, Personenschleuse mit Dusche, Materialschleuse,
+1. die Schutzmaßnahmen geeignet sind, die Ausbreitung von asbesthaltigem Staub aus dem Arbeitsbereich zu verhindern; geeignete Schutzmaßnahmen sind insbesondere
+
+a) staubdichte Abtrennung des Arbeitsbereichs,
+
+b) Lüftungseinrichtung mit ausreichender Unterdruckhaltung,
+
+c) Personenschleuse mit Dusche,
+
+d) Materialschleuse,
 
 2. die erforderlichen Hygienemaßnahmen ergriffen und eingehalten werden,
 
@@ -1230,7 +1424,11 @@ Im Arbeitsplan nach § 11a Absatz 1 Nummer 6 hat der Arbeitgeber insbesondere Fo
 
 (1) Die Zulassung nach § 11a Absatz 3 wird erteilt, wenn
 
-1. der Arbeitgeber nachgewiesen hat, dass a)die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist undb)die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist und die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist und die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist und
+1. der Arbeitgeber nachgewiesen hat, dass
+
+a) die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist und
+
+b) die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist und
 
 2. keine Bedenken gegen die Zuverlässigkeit des Arbeitgebers bestehen.
 
@@ -1268,17 +1466,23 @@ Im Arbeitsplan nach § 11a Absatz 1 Nummer 6 hat der Arbeitgeber insbesondere Fo
 
 7. Angaben zur verantwortlichen und aufsichtführenden Person.
 
+Unternehmensbezogene Anzeigen sind spätestens nach sechs Jahren erneut vorzunehmen.
+
 (2a) Die Genehmigung nach § 11a Absatz 4a wird aufgrund einer unternehmensbezogenen Anzeige nach Absatz 2 erteilt, wenn der Arbeitgeber dies im Rahmen der Anzeige anfordert und nachgewiesen hat, dass
 
 1. die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist und
 
 2. die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist.
 
+Die Genehmigung gilt nach Ablauf einer Frist von vier Wochen nach Eingang der unternehmensbezogenen Anzeige nach Absatz 2 als erteilt, sofern die Behörde in dieser Zeit keine Einwände erhebt. Die Genehmigung wird für einen Zeitraum von sechs Jahren erteilt. Sie kann mit Auflagen sowie mit dem Vorbehalt des Widerrufs erteilt werden. Auflagen können nachträglich angeordnet werden. Sie kann widerrufen werden, wenn die Voraussetzungen nach Satz 1 nicht mehr erfüllt sind. In begründeten Fällen kann eine kürzere Befristung als sechs Jahre festgelegt werden.
+
 (3) Bei wechselnden Arbeitsstätten
 
 1. sind bei Tätigkeiten im Bereich mittleren Risikos ergänzend zur unternehmensbezogenen Anzeige der Ort der Arbeitsstätte sowie Beginn und Dauer der Tätigkeiten anzuzeigen oder
 
 2. ist bei Tätigkeiten im Bereich hohen Risikos eine objektbezogene Anzeige mit Angaben nach Absatz 2 erforderlich; ergänzend sind der Ort der Arbeitsstätte und Beginn und Dauer der Tätigkeiten anzuzeigen sowie eine Kopie der Zulassung nach § 11a Absatz 3 beizufügen.
+
+Für anerkannte emissionsarme Verfahren kann in den nach § 20 Absatz 4 bekannt gegebenen Regeln zusätzlich festgelegt werden, dass ergänzend zur unternehmensbezogenen Anzeige der Ort der Arbeitsstätte sowie Beginn und Dauer der Tätigkeit anzuzeigen sind.
 
 3.6 Fachkunde
 
@@ -1310,11 +1514,35 @@ Die Verbote galten bis zum 20. April 1994 nicht für Stoffe, Zubereitungen und E
 
 5. Krokydolith oder krokydolithhaltige Zubereitungen und Erzeugnisse.
 
+Die Verbote galten bis zum 31. Dezember 1994 nicht für folgende chrysotilhaltige Zubereitungen und Erzeugnisse einschließlich der zu ihrer Herstellung benötigten Rohstoffe:
+
+1. Kanal- und Druckrohrleitungen für den Tiefbau, ausgenommen unbeschichtete Trinkwasserrohre,
+
+2. Brunnenrohre für die Entwässerung von Braunkohletagebauten,
+
+3. Kupplungsbeläge für Fahrzeuge und Bremsklotzsohlen für schienengebundene Fahrzeuge, soweit keine sicherheitstechnisch geeigneten asbestfreien Kupplungsbeläge oder verkehrsrechtlich zugelassenen asbestfreien Bremsklotzsohlen auf dem Markt angeboten wurden,
+
+4. duroplastische Formmassen zur Herstellung von Kommutatoren,
+
+5. statische Dichtungen, dynamische Dichtungen, Packungen und Zylinderkopfdichtungen für Fahrzeuge und gewerbliche Anwendung,
+
+6. Reibbeläge für gewerbliche Anwendungen.
+
+Das Verbot erstreckte sich nicht auf natürlich vorkommende mineralische Rohstoffe, die freie Asbestfasern mit einem Massengehalt von nicht mehr als 0,1 Prozent enthielten.
+
+Nummer 4
+
+Biozid-Produkte und Begasung mit Biozid-Produkten oder Pflanzenschutzmitteln
+
 4.1 Erlaubnis
 
 (1) Die Erlaubnis nach § 15d Absatz 1 wird erteilt, wenn
 
-1. der Arbeitgeber nachgewiesen hat, dass a)die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist,b)die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist und die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist, die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist und
+1. der Arbeitgeber nachgewiesen hat, dass
+
+a) die für die Tätigkeiten notwendige personelle und sicherheitstechnische Ausstattung gegeben ist,
+
+b) die Einhaltung der einschlägigen Arbeitsschutzvorschriften gewährleistet ist und
 
 2. keine Bedenken gegen die Zuverlässigkeit des Arbeitgebers bestehen.
 
@@ -1326,11 +1554,21 @@ Die Verbote galten bis zum 20. April 1994 nicht für Stoffe, Zubereitungen und E
 
 3. den Nachweis, dass die räumliche und sicherheitstechnische Ausstattung des Unternehmens für die geplanten Begasungen ausreichend und geeignet ist,
 
-4. Angaben zur Anzahl a)der Beschäftigten, die die beabsichtigten Begasungen durchführen sollen,b)der sachkundigen Personen,c)der Befähigungsscheininhaberund der Beschäftigten, die die beabsichtigten Begasungen durchführen sollen, der sachkundigen Personen, der Befähigungsscheininhaber
+4. Angaben zur Anzahl
+
+a) der Beschäftigten, die die beabsichtigten Begasungen durchführen sollen,
+
+b) der sachkundigen Personen,
+
+c) der Befähigungsscheininhaber
+
+und
 
 5. Kopien der Sachkundenachweise der sachkundigen Personen sowie der Befähigungsscheine der Befähigungsscheininhaber.
 
 4.2 Anzeige
+
+4.2.1 Unternehmensbezogene Anzeige
 
 In der Anzeige nach § 15c Absatz 2 hat der Arbeitgeber anzugeben:
 
@@ -1338,13 +1576,31 @@ In der Anzeige nach § 15c Absatz 2 hat der Arbeitgeber anzugeben:
 
 2. die Anschrift der Betriebsstätte und
 
-3. Angaben a)über die personelle, räumliche und sicherheitstechnische Ausstattung des Unternehmens undb)zur Art und beabsichtigten Verwendung der Biozid-Produkte oder Biozid-Wirkstoffe. über die personelle, räumliche und sicherheitstechnische Ausstattung des Unternehmens und zur Art und beabsichtigten Verwendung der Biozid-Produkte oder Biozid-Wirkstoffe.
+3. Angaben
+
+a) über die personelle, räumliche und sicherheitstechnische Ausstattung des Unternehmens und
+
+b) zur Art und beabsichtigten Verwendung der Biozid-Produkte oder Biozid-Wirkstoffe.
+
+4.2.2 Tätigkeitsbezogene Anzeige
 
 In der Anzeige nach § 15d Absatz 3 hat der Arbeitgeber
 
-1. anzugeben a)das Datum der Tätigkeiten, einschließlich der geplanten Arbeitsschritte und des voraussichtlichen Beginns und Endes der Tätigkeiten, sowie Zeitpunkte der Dichtheitsprüfung und Freigabe, soweit diese erforderlich sind,b)die Bezeichnung und Zulassungs- oder Registriernummer des Biozid-Produkts oder des Pflanzenschutzmittels sowie dessen Einsatzmenge,c)den Namen der verantwortlichen Person sowie, soweit erforderlich, weiterer Befähigungsscheininhaber das Datum der Tätigkeiten, einschließlich der geplanten Arbeitsschritte und des voraussichtlichen Beginns und Endes der Tätigkeiten, sowie Zeitpunkte der Dichtheitsprüfung und Freigabe, soweit diese erforderlich sind, die Bezeichnung und Zulassungs- oder Registriernummer des Biozid-Produkts oder des Pflanzenschutzmittels sowie dessen Einsatzmenge, den Namen der verantwortlichen Person sowie, soweit erforderlich, weiterer Befähigungsscheininhaber und
+1. anzugeben
 
-2. vorzulegen a)Kopien der Befähigungsscheine undb)einen Lageplan des Ortes oder des zu begasenden Objekts. Kopien der Befähigungsscheine und einen Lageplan des Ortes oder des zu begasenden Objekts.
+a) das Datum der Tätigkeiten, einschließlich der geplanten Arbeitsschritte und des voraussichtlichen Beginns und Endes der Tätigkeiten, sowie Zeitpunkte der Dichtheitsprüfung und Freigabe, soweit diese erforderlich sind,
+
+b) die Bezeichnung und Zulassungs- oder Registriernummer des Biozid-Produkts oder des Pflanzenschutzmittels sowie dessen Einsatzmenge,
+
+c) den Namen der verantwortlichen Person sowie, soweit erforderlich, weiterer Befähigungsscheininhaber
+
+und
+
+2. vorzulegen
+
+a) Kopien der Befähigungsscheine und
+
+b) einen Lageplan des Ortes oder des zu begasenden Objekts.
 
 4.3 Fachkunde
 
@@ -1358,7 +1614,13 @@ Die Fachkunde nach § 15b Absatz 3 und § 15f Absatz 2 umfasst die fachlichen Ke
 
 1. Aus- und Weiterbildungsabschlüsse, die in einer Bekanntmachung nach § 20 Absatz 4 genannt sind hinsichtlich der dort genannten Anwendungsbereiche, sowie
 
-2. hinsichtlich der jeweiligen Bereiche der Schädlingsbekämpfung a)Abschlüsse nach der Verordnung über die Berufsausbildung zum Schädlingsbekämpfer/zur Schädlingsbekämpferin vom 15. Juli 2004 (BGBl. I S. 1638),b)Prüfungen nach der Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Schädlingsbekämpfer/Geprüfte Schädlingsbekämpferin vom 19. März 1984 (BGBl. I S. 468) undc)Prüfungen zum Gehilfen oder Meister für Schädlingsbekämpfung nach nicht mehr geltendem Recht in der Bundesrepublik Deutschland oder nach dem Recht der Deutschen Demokratischen Republik. Abschlüsse nach der Verordnung über die Berufsausbildung zum Schädlingsbekämpfer/zur Schädlingsbekämpferin vom 15. Juli 2004 (BGBl. I S. 1638), Prüfungen nach der Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Schädlingsbekämpfer/Geprüfte Schädlingsbekämpferin vom 19. März 1984 (BGBl. I S. 468) und Prüfungen zum Gehilfen oder Meister für Schädlingsbekämpfung nach nicht mehr geltendem Recht in der Bundesrepublik Deutschland oder nach dem Recht der Deutschen Demokratischen Republik.
+2. hinsichtlich der jeweiligen Bereiche der Schädlingsbekämpfung
+
+a) Abschlüsse nach der Verordnung über die Berufsausbildung zum Schädlingsbekämpfer/zur Schädlingsbekämpferin vom 15. Juli 2004 (BGBl. I S. 1638),
+
+b) Prüfungen nach der Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Schädlingsbekämpfer/Geprüfte Schädlingsbekämpferin vom 19. März 1984 (BGBl. I S. 468) und
+
+c) Prüfungen zum Gehilfen oder Meister für Schädlingsbekämpfung nach nicht mehr geltendem Recht in der Bundesrepublik Deutschland oder nach dem Recht der Deutschen Demokratischen Republik.
 
 (3) Der Sachkundelehrgang hat die erforderlichen praktischen und theoretischen Kenntnisse und Fertigkeiten zu vermitteln, um die jeweiligen Biozid-Produkte bestimmungsgemäß und sachgerecht verwenden zu können. In Abhängigkeit von Biozid-Produkt und Verwendungsart gehören hierzu die erforderlichen allgemeinen Grundkenntnisse der Toxikologie und Ökotoxikologie sowie:
 
@@ -1426,6 +1688,16 @@ Die Fachkunde nach § 15b Absatz 3 und § 15f Absatz 2 umfasst die fachlichen Ke
 
 7. die Aufschrift: ZUTRITT VERBOTEN.
 
+(2) Das Warnzeichen ist entsprechend der folgenden Abbildung zu gestalten:
+
+[Abbildung: siehe amtliche Fassung]
+
+* Die entsprechenden Angaben sind einzufügen.
+
+Nummer 5
+
+Ammoniumnitrat
+
 5.1 Anwendungsbereich
 
 (1) Nummer 5 gilt für das Lagern, Abfüllen und innerbetriebliche Befördern von
@@ -1448,15 +1720,25 @@ Die Fachkunde nach § 15b Absatz 3 und § 15f Absatz 2 umfasst die fachlichen Ke
 
 Ammoniumnitrat und die Gemische werden in folgende Gruppen eingeteilt:
 
-1. Gruppe A: Ammoniumnitrat und ammoniumnitrathaltige Gemische, die zur detonativen Reaktion fähig sind oder die nach Nummer 5.3 Absatz 7 Tabelle 1 hinsichtlich des Ammoniumnitratgehalts den Untergruppen A I, A II, A III oder A IV zugeordnet sind;
+1. Gruppe A:
 
-2. Gruppe B: ammoniumnitrathaltige Gemische die zur selbstunterhaltenden fortschreitenden thermischen Zersetzung fähig sind;
+Ammoniumnitrat und ammoniumnitrathaltige Gemische, die zur detonativen Reaktion fähig sind oder die nach Nummer 5.3 Absatz 7 Tabelle 1 hinsichtlich des Ammoniumnitratgehalts den Untergruppen A I, A II, A III oder A IV zugeordnet sind;
 
-3. Gruppe C: ammoniumnitrathaltige Gemische, die weder zur selbstunterhaltenden fortschreitenden thermischen Zersetzung noch zur detonativen Reaktion fähig sind, jedoch beim Erhitzen Stickoxide entwickeln;
+2. Gruppe B:
 
-4. Gruppe D: ammoniumnitrathaltige Gemische, die in wässriger Lösung oder Suspension ungefährlich, in kristallisiertem Zustand unter Reduktion des ursprünglichen Wassergehalts jedoch zur detonativen Reaktion fähig sind;
+ammoniumnitrathaltige Gemische die zur selbstunterhaltenden fortschreitenden thermischen Zersetzung fähig sind;
 
-5. Gruppe E: ammoniumnitrathaltige Gemische, die als Wasser-in-Öl-Emulsionen vorliegen und als Vorprodukte für die Herstellung von Sprengstoffen dienen.
+3. Gruppe C:
+
+ammoniumnitrathaltige Gemische, die weder zur selbstunterhaltenden fortschreitenden thermischen Zersetzung noch zur detonativen Reaktion fähig sind, jedoch beim Erhitzen Stickoxide entwickeln;
+
+4. Gruppe D:
+
+ammoniumnitrathaltige Gemische, die in wässriger Lösung oder Suspension ungefährlich, in kristallisiertem Zustand unter Reduktion des ursprünglichen Wassergehalts jedoch zur detonativen Reaktion fähig sind;
+
+5. Gruppe E:
+
+ammoniumnitrathaltige Gemische, die als Wasser-in-Öl-Emulsionen vorliegen und als Vorprodukte für die Herstellung von Sprengstoffen dienen.
 
 5.3 Allgemeine Bestimmungen
 
@@ -1473,6 +1755,29 @@ Ammoniumnitrat und die Gemische werden in folgende Gruppen eingeteilt:
 (6) Als verbrennlicher Bestandteil bei Ammoniumnitrat und ammoniumnitrathaltigen Gemischen der Untergruppe A I nach Absatz 7 Tabelle 1 gilt der Kohlenstoff, soweit es sich um organische Stoffe handelt.
 
 (7) Inerte Stoffe im Sinne von Nummer 5 sind Stoffe, die die thermische Sensibilität und die Sensibilität gegen eine einwirkende Detonation nicht erhöhen. Im Zweifelsfall ist dies durch ein Gutachten der Bundesanstalt für Materialforschung und -prüfung nachzuweisen.
+
+Tabelle 1
+
+Rahmenzusammensetzungen und Grenzen für Ammoniumnitrat und ammoniumnitrathaltige Gemische für die Zuordnung zu einer der Gruppen nach Nummer 5.2
+
+| Unter- gruppen | Massenanteil an Ammoniumnitrat in Prozent (%) | Andere Bestandteile | Besondere Bestimmungen |
+| --- | --- | --- | --- |
+| A I | ≥ 90 | Chloridgehalt ≤ 0,02 % Inerte Stoffe ≤ 10 % | Keine weiteren Ammoniumsalze sind erlaubt. |
+| A II | > 80 bis < 90 | Kalkstein, Dolomit oder Calciumcarbonat < 20 % |  |
+| A III | > 45 bis < 70 | Ammoniumsulfat | Inerte Stoffe sind erlaubt. |
+| A IV | > 70 bis < 90 | Kaliumsalze, Phosphate in NP-, NK- oder NPK- Düngern, Sulfate in N-Düngern; inerte Stoffe |  |
+| B I | ≤ 70 | Kaliumsalze, Phosphate, inerte Stoffe und andere Ammoniumsalze in NK- oder NPK-Düngern | Bei einem Massenanteil von mehr als 45 % Ammoniumnitrat darf der Massenanteil von Ammoniumnitrat und anderen Ammoniumsalzen zusammen nicht mehr als 70 % betragen. |
+| B II | ≤ 45 | Überschüssige Nitrate ≤ 10 % | Unbeschränkter Gehalt an verbrennlichen Bestandteilen; über den Gehalt an Ammoniumnitrat hinausgehende überschüssige Nitrate werden als Kaliumnitrat berechnet. |
+| C I | ≤ 80 | Kalkstein, Dolomit oder Calciumcarbonat ≥ 20 % | Kalkstein, Dolomit oder Calciumcarbonat mit minimaler Reinheit von 90 %. |
+| C II | ≤ 70 | Inerte Stoffe |  |
+| C III | ≤ 45 | Phosphate und andere Ammoniumsalze in NP-Düngern |  |
+| > 45 bis < 70 | Phosphate und andere Ammoniumsalze in NP-Düngern | Der Massenanteil an Ammoniumnitrat und anderen Ammoniumsalzen darf zusammen 70 % nicht übersteigen. |  |
+| C IV | ≤ 45 | Ammoniumsulfat | Inerte Stoffe sind erlaubt. |
+| D I | ≤ 45 | Harnstoff, Wasser | In wässriger Lösung. |
+| D II | ≤ 45 | Überschüssige Nitrate ≤ 10 %, Kaliumsalze, Phosphate und andere Ammoniumsalze in NP-, NK- oder NPK-Düngern; Wasser | In wässriger Lösung oder Suspension. Überschüssige Nitrate werden als Kaliumnitrat berechnet. Der Grenzgehalt aus Spalte 2 darf sowohl in der flüssigen als auch bei Suspensionen in der festen Phase nicht überschritten werden. |
+| D III | ≤ 70 | Ammoniak, Wasser | In wässriger Lösung. |
+| D IV | > 70 bis ≤ 93 | Wasser | In wässriger Lösung. |
+| E | > 60 bis ≤ 85 | ≥ 5 % bis ≤ 30 % Wasser, ≥ 2 % bis ≤ 8 % verbrennliche Bestandteile, ≥ 0,5 % bis ≤ 4 % Emulgator | Anorganische Salze; Zusätze. |
 
 (8) Ammoniumnitrat und ammoniumnitrathaltige Gemische, die den in Absatz 7 Tabelle 1 festgelegten Rahmenzusammensetzungen und Grenzen innerhalb der Gruppen A, B, C, D oder E nicht zuzuordnen sind oder den Voraussetzungen der Absätze 2 und 5 nicht entsprechen, dürfen nur nach Vorliegen eines Gutachtens der Bundesanstalt für Materialforschung und -prüfung über ihre Gefährlichkeit und nach Maßgabe der darin festgelegten Anforderungen gelagert, abgefüllt oder innerbetrieblich befördert werden.
 
@@ -1498,6 +1803,8 @@ Bei der Lagerung von Stoffen und Gemischen der Gruppen A, B, C, D und E sind fol
 
 5.4.2 Zusätzliche Maßnahmen für Stoffe und Gemische der Gruppen und Untergruppen A, D IV und E
 
+5.4.2.1 Allgemeine Maßnahmen
+
 (1) Ausgelaufene oder verschüttete Stoffe und Gemische und verunreinigte Stoffe und Gemische müssen unmittelbar verbraucht oder gefahrlos beseitigt werden.
 
 (2) Die Stoffe und Gemische der Gruppe A dürfen nur verpackt gelagert und befördert werden.
@@ -1516,11 +1823,15 @@ Bei der Lagerung von Stoffen und Gemischen der Gruppen A, B, C, D und E sind fol
 
 (4) Teilmengen bis zu 25 Tonnen von Stoffen und Gemischen der Gruppe A dürfen nur gelagert werden, wenn sie
 
-1. voneinander durch Wände aus Mauerziegeln oder Wandbausteinen ähnlicher Festigkeit oder aus Beton getrennt werden, deren Zwischenraum mit nicht brennbaren Stoffen voll ausgefüllt ist, und wenn die Wände einschließlich des Zwischenraums eine Mindestdicke d aufweisen, die sich aus der jeweils größten Teilmenge M nach folgender Beziehung errechnet: d = 0,1 M1/3 mit d in „Meter“ und M in „Kilogramm“,
+1. voneinander durch Wände aus Mauerziegeln oder Wandbausteinen ähnlicher Festigkeit oder aus Beton getrennt werden, deren Zwischenraum mit nicht brennbaren Stoffen voll ausgefüllt ist, und wenn die Wände einschließlich des Zwischenraums eine Mindestdicke d aufweisen, die sich aus der jeweils größten Teilmenge M nach folgender Beziehung errechnet:
+
+d = 0,1 M1/3 mit d in „Meter“ und M in „Kilogramm“,
 
 2. in Fällen, in denen die Trennwände nicht bis zur Decke reichen, nur bis zu einer Höhe von 1 Meter unterhalb der Wandhöhe gelagert werden.
 
 (5) Der Ort der Lagerung muss zu Gebäuden, die dem dauernden Aufenthalt von Menschen dienen, einen Mindestabstand (Schutzabstand) E haben, der sich aus der jeweils größten Teilmenge M nach folgender Beziehung errechnet:
+
+E = 11 M1/3 mit E in „Meter“ und M in „Kilogramm“.
 
 Für Betriebsgebäude gilt dies nur, wenn sie auch Wohnzwecken dienen.
 
@@ -1552,6 +1863,8 @@ Für Betriebsgebäude gilt dies nur, wenn sie auch Wohnzwecken dienen.
 
 5.4.3 Zusätzliche Maßnahmen für Gemische der Gruppe B
 
+5.4.3.1 Allgemeine Maßnahmen
+
 Feuerstätten und sonstige Zündquellen dürfen in Lagerräumen nicht vorhanden sein.
 
 5.4.3.2 Zusätzliche Maßnahmen für die Lagerung von mehr als 100 Tonnen
@@ -1582,11 +1895,15 @@ Die Gemische sind vor Austrocknung zu bewahren.
 
 5.5 Erleichternde Bestimmungen
 
+5.5.1 Erleichternde Bestimmungen für bestimmte Stoffe und Gemische
+
 Stoffe und Gemische der Untergruppen A I und A II sowie Gemische mit inerten Stoffen der Untergruppe A IV und der Gruppe E können
 
 1. abweichend von Nummer 5.4.2.2 Absatz 3 in Teilmengen (Stapel) von höchstens 100 Tonnen unterteilt werden und
 
 2. abweichend von Nummer 5.4.2.2 Absatz 5 und 6 mit einem Schutzabstand, der der Hälfte des dort geforderten Werts entspricht, gelagert werden.
+
+Voraussetzung hierfür ist der Nachweis durch ein Gutachten der Bundesanstalt für Materialforschung und -prüfung, dass die Stoffe und Gemische der Untergruppen A I, A II und A IV die Beschaffenheitsanforderungen des Anhangs III der Verordnung (EG) Nr. 2003/2003 des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über Düngemittel (ABl. L 304 vom 21.11.2003, S. 1), die zuletzt durch die Verordnung (EG) Nr. 1020/2009 (ABl. L 282 vom 29.10.2009, S. 7) geändert worden ist, erfüllen und Stoffe und Gemische der Gruppe E nicht detonationsfähig sind.
 
 5.5.2 Erleichternde Bestimmungen für ammoniumnitrat- und sprengstoffherstellende Betriebe
 
@@ -1600,7 +1917,19 @@ Für ammoniumnitrat- und sprengstoffherstellende Betriebe
 
 Ausnahmen nach § 19 Absatz 1 durch die zuständige Behörde von den in den in Nummer 5.4.2 genannten Maßnahmen für Stoffe und Gemische der Gruppen und Untergruppen A, D IV und E ergehen im Benehmen mit der Bundesanstalt für Materialforschung und -prüfung.
 
-### Anhang II — (zu § 10 Absatz 1, § 16 Absatz 2)
+Nummer im Register des Chemical Abstracts Service (CAS).
+
+### Anhang II — (zu § 10 Absatz 1, § 16 Absatz 2) Besondere Herstellungs- und Verwendungsbeschränkungen für bestimmte Stoffe, Gemische und Erzeugnisse
+
+(Fundstelle: BGBl. I 2010, 1674 - 1676; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Nummer 1
+
+(weggefallen)
+
+Nummer 2
+
+2-Naphthylamin, 4-Aminobiphenyl, Benzidin, 4-Nitrobiphenyl
 
 (1) Folgende Stoffe sowie Gemische, die diese Stoffe mit einem Massengehalt von mehr als 0,1 Prozent enthalten, dürfen nicht hergestellt werden:
 
@@ -1614,6 +1943,14 @@ Ausnahmen nach § 19 Absatz 1 durch die zuständige Behörde von den in den in N
 
 (2) Das Herstellungsverbot nach Absatz 1 gilt nicht für Forschungs- und Analysezwecke sowie für wissenschaftliche Lehrzwecke in den dafür erforderlichen Mengen.
 
+Nummer 3
+
+(weggefallen)
+
+Nummer 4
+
+Kühlschmierstoffe und Korrosionsschutzmittel
+
 (1) Kühlschmierstoffe, denen nitrosierende Agenzien als Komponenten zugesetzt worden sind, dürfen nicht verwendet werden.
 
 (2) Der Arbeitgeber hat im Rahmen der Gefährdungsbeurteilung nach § 6 sicherzustellen, dass den verwendeten Kühlschmierstoffen keine nitrosierenden Stoffe zugesetzt worden sind.
@@ -1624,6 +1961,10 @@ Ausnahmen nach § 19 Absatz 1 durch die zuständige Behörde von den in den in N
 
 (5) Der Arbeitgeber hat im Rahmen der Gefährdungsbeurteilung nach § 6 sicherzustellen, dass die eingesetzten Korrosionsschutzmittel den Anforderungen der Absätze 3 und 4 entsprechen.
 
+Nummer 5
+
+Biopersistente Fasern
+
 (1) Zu Zwecken der Wärme- und Schalldämmung, für den Brandschutz sowie für technische Dämmung im Hochbau dürfen weder hergestellt noch verwendet werden:
 
 1. Künstliche Mineralfasern, die aus ungerichteten glasigen (Silikat-)Fasern mit einem Massengehalt von über 18 Prozent an Oxiden von Natrium, Kalium, Calcium, Magnesium und Barium bestehen, sowie
@@ -1632,13 +1973,25 @@ Ausnahmen nach § 19 Absatz 1 durch die zuständige Behörde von den in den in N
 
 (2) Absatz 1 gilt nicht
 
-1. für künstliche Mineralfasern, wenn a)ein geeigneter Intraperitonealtest keine Anzeichen von übermäßiger Karzinogenität ergeben hat oderb)die Halbwertzeit nach intratrachealer Instillation von 2 Milligramm einer Fasersuspension für Fasern mit einer Länge von mehr als 5 Mikrometer, einem Durchmesser von weniger als 3 Mikrometer und einem Länge-zu-Durchmesser-Verhältnis von größer als 3 zu 1 (WHO-Fasern) höchstens 40 Tage beträgt, sowie ein geeigneter Intraperitonealtest keine Anzeichen von übermäßiger Karzinogenität ergeben hat oder die Halbwertzeit nach intratrachealer Instillation von 2 Milligramm einer Fasersuspension für Fasern mit einer Länge von mehr als 5 Mikrometer, einem Durchmesser von weniger als 3 Mikrometer und einem Länge-zu-Durchmesser-Verhältnis von größer als 3 zu 1 (WHO-Fasern) höchstens 40 Tage beträgt, sowie
+1. für künstliche Mineralfasern, wenn
 
-2. für Glasfasern, die für Hochtemperaturanwendungen bestimmt sind, die a)eine Klassifikationstemperatur von 1 000 Grad Celsius bis zu 1 200 Grad Celsius erfordern und die Fasern eine Halbwertzeit nach intratrachealer Instillation von höchstens 65 Tagen besitzen oderb)eine Klassifikationstemperatur von über 1 200 Grad Celsius erfordern und Fasern eine Halbwertzeit nach intratrachealer Instillation von höchstens 100 Tagen besitzen. eine Klassifikationstemperatur von 1 000 Grad Celsius bis zu 1 200 Grad Celsius erfordern und die Fasern eine Halbwertzeit nach intratrachealer Instillation von höchstens 65 Tagen besitzen oder eine Klassifikationstemperatur von über 1 200 Grad Celsius erfordern und Fasern eine Halbwertzeit nach intratrachealer Instillation von höchstens 100 Tagen besitzen.
+a) ein geeigneter Intraperitonealtest keine Anzeichen von übermäßiger Karzinogenität ergeben hat oder
+
+b) die Halbwertzeit nach intratrachealer Instillation von 2 Milligramm einer Fasersuspension für Fasern mit einer Länge von mehr als 5 Mikrometer, einem Durchmesser von weniger als 3 Mikrometer und einem Länge-zu-Durchmesser-Verhältnis von größer als 3 zu 1 (WHO-Fasern) höchstens 40 Tage beträgt, sowie
+
+2. für Glasfasern, die für Hochtemperaturanwendungen bestimmt sind, die
+
+a) eine Klassifikationstemperatur von 1 000 Grad Celsius bis zu 1 200 Grad Celsius erfordern und die Fasern eine Halbwertzeit nach intratrachealer Instillation von höchstens 65 Tagen besitzen oder
+
+b) eine Klassifikationstemperatur von über 1 200 Grad Celsius erfordern und Fasern eine Halbwertzeit nach intratrachealer Instillation von höchstens 100 Tagen besitzen.
 
 (3) Spritzverfahren, bei denen krebserzeugende Mineralfasern verwendet werden, sind verboten.
 
 (4) Die Absätze 1 bis 3 gelten auch für private Haushalte.
+
+Nummer 6
+
+Besonders gefährliche krebserzeugende Stoffe
 
 (1) Die folgenden besonders gefährlichen krebserzeugenden Stoffe dürfen nur in geschlossenen Anlagen hergestellt oder verwendet werden:
 
@@ -1664,15 +2017,25 @@ Ausnahmen nach § 19 Absatz 1 durch die zuständige Behörde von den in den in N
 
 11. Dimethyl- und Diethylsulfat.
 
+Die Herstellungs- und Verwendungsbeschränkung nach Satz 1 gilt auch für o-Toluidin.
+
 (2) Die Herstellungs- und Verwendungsbeschränkung nach Absatz 1 gilt nicht für Forschungs- und Analysezwecke sowie für wissenschaftliche Lehrzwecke in den dafür erforderlichen Mengen.
 
-### Anhang III — (zu § 12 Absatz 4)
+### Anhang III — (zu § 12 Absatz 4) Spezielle Anforderungen an Tätigkeiten mit organischen Peroxiden
+
+(Fundstelle: BGBl. I 2013, 2531 - 2534; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Nummer 1
+
+Anwendungsbereich und Begriffsbestimmungen
 
 (1) Der Anhang III legt nur Anforderungen fest zum Schutz von Beschäftigten und Personen nach § 1 Absatz 3 Satz 2 (andere Personen) vor
 
 a) Brand- und Explosionsgefährdungen sowie
 
 b) den Auswirkungen von Bränden oder Explosionen.
+
+Gesundheitsschädigende Wirkungen, die bei Tätigkeiten mit organischen Peroxiden auftreten können, werden von Anhang III nicht erfasst.
 
 (2) Folgende Begriffsbestimmungen gelten für Anhang III:
 
@@ -1688,21 +2051,39 @@ e) Verkehrswege sind Straßen, Schienen- und Schifffahrtswege, die uneingeschrä
 
 f) Wohnbereich ist ein Bereich, in dem sich bewohnte Gebäude befinden und der nicht mit dem Betrieb in Zusammenhang steht; zu den bewohnten Gebäuden zählen auch Gebäude und Anlagen mit Räumen, die nicht nur zum vorübergehenden Aufenthalt von Personen bestimmt und geeignet sind.
 
+Nummer 2
+
+Tätigkeiten mit organischen Peroxiden
+
+2.1 Anwendungsbereich
+
 (1) Nummer 2 gilt für Tätigkeiten mit organischen Peroxiden.
 
 (2) Nummer 2 gilt nicht für
 
-a) Tätigkeiten mit organischen Peroxiden in Form von Gemischen, wenn aa)das Gemisch nicht mehr als 1,0 Prozent Aktivsauerstoff aus den organischen Peroxiden bei höchstens 1,0 Prozent Wasserstoffperoxid enthält oderbb)das Gemisch nicht mehr als 0,5 Prozent Aktivsauerstoff aus den organischen Peroxiden bei mehr als 1,0 Prozent, jedoch höchstens 7,0 Prozent Wasserstoffperoxid enthält, das Gemisch nicht mehr als 1,0 Prozent Aktivsauerstoff aus den organischen Peroxiden bei höchstens 1,0 Prozent Wasserstoffperoxid enthält oder das Gemisch nicht mehr als 0,5 Prozent Aktivsauerstoff aus den organischen Peroxiden bei mehr als 1,0 Prozent, jedoch höchstens 7,0 Prozent Wasserstoffperoxid enthält,
+a) Tätigkeiten mit organischen Peroxiden in Form von Gemischen, wenn
 
-b) Tätigkeiten mit organischen Peroxiden in Kleinpackungen mit einem Inhalt von bis zu 100 Gramm festem oder bis zu 25 Milliliter flüssigem organischen Peroxid, sofern aa)die organischen Peroxide nicht dem Sprengstoffgesetz unterfallen,bb)die Kleinpackungen handelsfertig in Verkehr gebracht worden sind und die im Betrieb vorhandene Gesamtmasse der organischen Peroxide in den Kleinpackungen einen Inhalt von insgesamt 100 Kilogramm nicht übersteigt, die organischen Peroxide nicht dem Sprengstoffgesetz unterfallen, die Kleinpackungen handelsfertig in Verkehr gebracht worden sind und die im Betrieb vorhandene Gesamtmasse der organischen Peroxide in den Kleinpackungen einen Inhalt von insgesamt 100 Kilogramm nicht übersteigt,
+aa) das Gemisch nicht mehr als 1,0 Prozent Aktivsauerstoff aus den organischen Peroxiden bei höchstens 1,0 Prozent Wasserstoffperoxid enthält oder
+
+bb) das Gemisch nicht mehr als 0,5 Prozent Aktivsauerstoff aus den organischen Peroxiden bei mehr als 1,0 Prozent, jedoch höchstens 7,0 Prozent Wasserstoffperoxid enthält,
+
+b) Tätigkeiten mit organischen Peroxiden in Kleinpackungen mit einem Inhalt von bis zu 100 Gramm festem oder bis zu 25 Milliliter flüssigem organischen Peroxid, sofern
+
+aa) die organischen Peroxide nicht dem Sprengstoffgesetz unterfallen,
+
+bb) die Kleinpackungen handelsfertig in Verkehr gebracht worden sind und die im Betrieb vorhandene Gesamtmasse der organischen Peroxide in den Kleinpackungen einen Inhalt von insgesamt 100 Kilogramm nicht übersteigt,
 
 c) das Aufbewahren explosionsgefährlicher organischer Peroxide, sofern diese den Bestimmungen der Zweiten Verordnung zum Sprengstoffgesetz in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3543), die zuletzt durch Artikel 2 der Verordnung vom 26. November 2010 (BGBl. I S. 1643) geändert worden ist, unterliegen.
+
+2.2 Begriffsbestimmungen
 
 Folgende Begriffsbestimmungen gelten für Nummer 2:
 
 a) Aktivsauerstoff ist der für Oxidationsreaktionen verfügbare abspaltbare Sauerstoff der Peroxidgruppe (pro Peroxogruppe jeweils ein Sauerstoffatom),
 
 b) der korrigierte Stoffdurchsatz Ak (angegeben in Kilogramm/Minute) charakterisiert das Abbrandverhalten eines organischen Peroxids in seiner Verpackung bezogen auf eine Menge von 10 000 Kilogramm. Darin sind das Maß der Vollständigkeit und Gleichmäßigkeit des Abbrandes sowie das Wärmestrahlungsvermögen der Flammen berücksichtigt.
+
+2.3 Zuordnung organischer Peroxide zu Gefahrgruppen
 
 (1) Der Arbeitgeber darf eine Tätigkeit mit einem organischen Peroxid nur ausüben lassen, wenn die Bundesanstalt für Materialforschung und -prüfung für dieses organische Peroxid eine Gefahrgruppe nach Absatz 2 bekannt gegeben hat. Hat die Bundesanstalt für Materialforschung und -prüfung für explosionsgefährliche organische Peroxide die Lagergruppenzuordnung I, II oder III nach der Zweiten Verordnung zum Sprengstoffgesetz in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3543), die zuletzt durch Artikel 2 der Verordnung vom 26. November 2010 (BGBl. I S. 1643) geändert worden ist, bekannt gegeben, gilt für diese organischen Peroxide entsprechend die Gefahrgruppe OP I, OP II oder OP III als bekannt gegeben. Satz 1 findet keine Anwendung auf organische Peroxide in Form von Gemischen, die organische Peroxide mit einem Massengehalt unter 10 Prozent und Wasserstoffperoxid mit einem Massengehalt unter 5 Prozent enthalten.
 
@@ -1728,17 +2109,25 @@ b) größer oder gleich 32 Prozent, aber kleiner 57 Prozent wie organische Perox
 
 c) größer oder gleich 10 Prozent, aber kleiner 32 Prozent wie organische Peroxide der Gefahrgruppe OP III
 
+behandelt werden.
+
 (6) Nicht brennbare organische Peroxide mit einer Peroxidkonzentration größer oder gleich 10 Prozent können wie organische Peroxide der Gefahrgruppe OP IV behandelt werden, wenn hierzu die Zustimmung der zuständigen Behörde vorliegt. Die vorläufige Gefahrgruppenzuordnung darf nicht länger als zwei Jahre genutzt werden.
+
+2.4 Informationsermittlung und Gefährdungsbeurteilung
 
 (1) Bei Tätigkeiten mit einem organischen Peroxid hat der Arbeitgeber im Rahmen der Gefährdungsbeurteilung nach § 6 fachkundig zu ermitteln, ob die von der Bundesanstalt für Materialforschung un -prüfung bekannt gegebene Gefahrgruppenzuordnung des organischen Peroxids für die Tätigkeiten anwendbar ist. Stimmen die Kriterien der Zuordnung mit den Bedingungen der Tätigkeiten überein, hat er die aus der Gefahrgruppenzuordnung resultierenden Schutzmaßnahmen zu ergreifen. Stellt der Arbeitgeber fest, dass die bekannt gegebene Gefahrgruppenzuordnung für einzelne Tätigkeiten nicht übernommen werden kann, legt er fachkundig für die betreffenden Tätigkeiten eine abweichende Gefahrgruppe fest. Ist der Arbeitgeber selbst nicht fachkundig, hat er sich fachkundig beraten zu lassen.
 
 (2) Stellt der Arbeitgeber im Rahmen der Gefährdungsbeurteilung nach § 6 fest, dass bei der Herstellung, Be- oder Verarbeitung organischer Peroxide Gemische auftreten können, die detonationsfähig sind oder zur schnellen Deflagration oder heftigen Wärmeexplosion neigen, hat der Arbeitgeber ein Gutachten der Bundesanstalt für Materialforschung und -prüfung einzuholen, das insbesondere auf die zu treffenden Schutzmaßnahmen eingeht. Dies gilt auch, wenn Tätigkeiten mit organischen Peroxiden in ortsfesten Freianlagen, einschließlich der Lagerung in Tanks oder Silos, ausgeübt werden sollen.
+
+2.5 Schutz- und Sicherheitsabstände
 
 (1) Der Arbeitgeber hat für Gebäude und Freianlagen, in oder auf denen Tätigkeiten mit organischen Peroxiden durchgeführt werden, ausreichende Schutzabstände zu Wohnbereichen und öffentlichen Verkehrswegen sowie Sicherheitsabstände zu innerbetrieblichen Gebäuden oder Anlagen festzulegen. Zu Gebäuden, in denen nur Tätigkeiten mit organischen Peroxiden der Gefahrgruppe OP IV durchgeführt werden, sind keine Schutz- und Sicherheitsabstände einzuhalten.
 
 (2) Die Schutz- und Sicherheitsabstände sind in Abhängigkeit von der Gefahrgruppe und der Menge der vorhandenen organischen Peroxide sowie der Lage, Anordnung und Bauart der Gebäude und Anlagen festzulegen.
 
 (3) Beim Aufbewahren von organischen Peroxiden der Gefahrgruppe OP Ia bis zu einer Nettomasse von 100 Kilogramm und der Gefahrgruppen OP Ib, OP II und OP III bis zu einer Nettomasse von 200 Kilogramm sind keine Schutz- und Sicherheitsabstände einzuhalten. Es muss jedoch sichergestellt sein, dass eine nicht bestimmungsgemäße Umsetzung organischer Peroxide nicht nach außen oder nur in ungefährliche Richtung wirken kann.
+
+2.6 Bauliche Anforderungen
 
 Der Arbeitgeber hat Gebäude, in denen Tätigkeiten mit organischen Peroxiden durchgeführt werden, so zu errichten, dass eine Gefährdung der Beschäftigten und anderer Personen bei Betriebsstörungen oder Unfällen auf ein Minimum reduziert wird. Kann durch eine eintretende Zersetzung eine Gefährdung auftreten, hat er sicherzustellen, dass insbesondere Gebäude und Räume zum Herstellen, Bearbeiten, Verarbeiten, Abfüllen oder Vernichten organischer Peroxide
 
@@ -1748,9 +2137,15 @@ b) über ausreichend widerstandsfähige Decken und Wände verfügen und
 
 c) über ausreichend bemessene Druckentlastungsflächen in Wänden oder Decken verfügen, die im Explosionsfall einen schnellen Druckabbau ermöglichen; diese müssen aus leichten Baustoffen bestehen und ihre Widerstandsfähigkeit muss deutlich niedriger sein als die anderer Bauteile.
 
+2.7 Zündquellen
+
 Der Arbeitgeber hat die Bereiche, in denen Zündquellen vermieden werden müssen, im Rahmen der Gefährdungsbeurteilung festzulegen und hierfür die erforderlichen Schutzmaßnahmen, einschließlich der Kennzeichnung dieser Bereiche, zu ergreifen.
 
+2.8 Innerbetrieblicher Transport
+
 Zum innerbetrieblichen Transport eines organischen Peroxids dürfen nur Kraftfahrzeuge oder Flurförderzeuge eingesetzt werden, die keine Zündquelle für das organische Peroxid darstellen.
+
+2.9 Anforderungen an das Aufbewahren organischer Peroxide
 
 (1) Organische Peroxide, die dem Sprengstoffgesetz unterfallen, sind aufzubewahren nach Maßgabe der Vorschriften der Zweiten Verordnung zum Sprengstoffgesetz in der Fassung der Bekanntmachung vom 10. September 2002 (BGBl. I S. 3543), die zuletzt durch Artikel 2 der Verordnung vom 26. November 2010 (BGBl. I S. 1643) geändert worden ist. Für das Aufbewahren organischer Peroxide, die nicht dem Sprengstoffgesetz unterfallen, gelten die Absätze 2 bis 5.
 
@@ -1761,6 +2156,8 @@ Zum innerbetrieblichen Transport eines organischen Peroxids dürfen nur Kraftfah
 (4) Lagerräume müssen so errichtet und ausgerüstet sein, dass die höchstzulässige Aufbewahrungstemperatur für organische Peroxide nicht überschritten wird.
 
 (5) Der Arbeitgeber hat dafür zu sorgen, dass organische Peroxide mit anderen Stoffen, Gemischen oder Erzeugnissen nur zusammen gelagert oder gemeinsam abgestellt werden, wenn hierdurch keine wesentliche Erhöhung der Gefährdung eintreten kann.
+
+2.10 Anforderungen an Betriebsanlagen und -einrichtungen
 
 (1) Betriebsanlagen und -einrichtungen müssen so beschaffen und ausgerüstet sein, dass auch bei Betriebsstörungen oder Unfällen die Sicherheit aufrechterhalten und ein unkontrollierter Austritt von organischen Peroxiden vermieden wird. Sie müssen vollständig und gefahrlos entleert werden können.
 

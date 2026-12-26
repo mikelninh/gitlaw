@@ -1,5 +1,4 @@
-# Verordnung über den Bau und Betrieb
-der Magnetschwebebahnen
+# Verordnung über den Bau und Betrieb der Magnetschwebebahnen
 
 **Abkürzung:** MbBO
 **Ausfertigungsdatum:** 1997-09-23
@@ -7,6 +6,56 @@ der Magnetschwebebahnen
 ---
 
 ### Inhaltsverzeichnis
+
+|  |  | Erster Abschnitt |  |
+| --- | --- | --- | --- |
+|  |  |  | Allgemeines |
+| § 1 | Geltungsbereich |  |  |
+| § 2 | Begriffsbestimmungen |  |  |
+| § 3 | Allgemeine Anforderungen |  |  |
+| § 4 | Betriebserlaubnis |  |  |
+| § 5 | Ausnahmen |  |  |
+| § 6 | Abnahmen |  |  |
+| § 7 | Aufsicht |  |  |
+| § 8 | Instandhaltung |  |  |
+|  |  | Zweiter Abschnitt |  |
+|  |  |  | Bauordnung |
+| § 9 | Bauaufsichtliche Genehmigung |  |  |
+| § 10 | Baubeginn |  |  |
+| § 11 | Bauaufsicht |  |  |
+|  |  | Dritter Abschnitt |  |
+|  |  |  | Betriebsanlagen |
+| § 12 | Fahrweg |  |  |
+| § 13 | Linienführung |  |  |
+| § 14 | Lichtraum |  |  |
+| § 15 | Bahnsteige |  |  |
+| § 16 | Überwachen der Betriebsanlagen |  |  |
+|  |  | Vierter Abschnitt |  |
+|  |  |  | Fahrzeuge |
+| § 17 | Grundsätze |  |  |
+| § 18 | Ausrüstung |  |  |
+| § 19 | Trag- und Führsystem |  |  |
+| § 20 | Bremsen, Kupplung |  |  |
+| § 21 | Überwachungsbedürftige Anlagen der Fahrzeuge |  |  |
+|  |  | Fünfter Abschnitt |  |
+|  |  |  | Fahrbetrieb |
+| § 22 | Fahrtvoraussetzungen |  |  |
+| § 23 | Sicherheitskonzept |  |  |
+| § 24 | Betriebshandbuch |  |  |
+| § 25 | Störungen im Magnetschwebebahnbetrieb |  |  |
+|  |  | Sechster Abschnitt |  |
+|  |  |  | Personal |
+| § 26 | Betriebsbedienstete |  |  |
+| § 27 | Bestellung des Betriebsleiters |  |  |
+| § 28 | Stellung des Betriebsleiters |  |  |
+|  |  | Siebter Abschnitt |  |
+|  |  |  | Öffentliche Sicherheit |
+| § 29 | Benutzen und Betreten der Betriebsanlagen und Fahrzeuge |  |  |
+| § 30 | Betriebsgefährdende Handlungen |  |  |
+| § 31 | Tauglichkeit |  |  |
+| § 32 | Ordnungswidrigkeiten |  |  |
+|  |  | Anlage |  |
+|  |  |  | Lichtraum |
 
 ## Erster Abschnitt: Allgemeines
 
@@ -55,6 +104,8 @@ Diese Verordnung gilt für den Bau und den Betrieb von Magnetschwebebahnen.
 1. zu Versuchs- und Probezwecken von den Vorschriften dieser Verordnung,
 
 2. im Einzelfall aus besonderen Gründen von den Vorschriften des § 13 Abs. 2 Satz 2, des § 15 Abs. 1 Satz 3 und des § 22 Abs. 3
+
+Ausnahmen zulassen, wenn die Sicherheit auf andere Weise nachgewiesen ist.
 
 (2) Bei Fahrzeugen für Instandhaltungs- und Rettungszwecke auf dem Fahrweg kann von Vorschriften dieser Verordnung abgewichen werden, soweit diese Abweichungen für die Zweckbestimmung der Fahrzeuge erforderlich sind.
 
@@ -120,6 +171,8 @@ Mit der Ausführung genehmigter Baumaßnahmen darf erst begonnen werden, wenn
 
 3. die Räumung anordnen,
 
+wenn ein rechtmäßiger Zustand nicht durch nachträgliche Genehmigung hergestellt werden kann.
+
 (3) Wird eine bauliche Anlage ohne die erforderliche bauaufsichtliche Genehmigung errichtet, kann das Eisenbahn-Bundesamt die Stillegung der Baustelle anordnen.
 
 ## Dritter Abschnitt: Betriebsanlagen
@@ -141,6 +194,14 @@ Mit der Ausführung genehmigter Baumaßnahmen darf erst begonnen werden, wenn
 (1) Die Linienführung des Fahrwegs soll fahrdynamisch günstig sein und hohe Geschwindigkeiten zulassen.
 
 (2) Die Längsneigung des Fahrwegs darf 100 v.T. nicht überschreiten. In Bereichen, in denen stehende Fahrzeuge gegen unbeabsichtigte Bewegungen zu sichern sind, sowie im Bahnsteigbereich dürfen Längsneigungen von 5 v.T. nicht überschritten werden.
+
+(3) Die Querneigung des Fahrwegs darf 12 Grad nicht überschreiten. Im Einzelfall kann das Eisenbahn-Bundesamt eine Querneigung bis zu 16 Grad zulassen, wenn in diesem Fahrwegbereich ein Halt auf freier Strecke in der Regel ausgeschlossen ist. Im Bahnsteigbereich sind im stehenden Fahrzeug nicht mehr als 3,4 Grad Querneigung zulässig.
+
+(4) Beim Befahren von Bogen darf die unausgeglichene Seitenbeschleunigung des Fahrzeugs nach bogenaußen nicht mehr als 1,5 m/s(hoch)2, im Weichenbereich nicht mehr als 2,0 m/s(hoch)2, betragen.
+
+(5) Die Beschleunigung und die Verzögerung des Fahrzeugs in Längsrichtung dürfen 1,5 m/s(hoch)2 nicht überschreiten.
+
+(6) Die Vertikalbeschleunigung des Fahrzeugs soll auf Kuppen 0,6 m/s(hoch)2 und in Wannen 1,2 m/s(hoch)2 nicht überschreiten.
 
 (7) Höhengleiche Kreuzungen mit systemfremden Verkehrswegen sind nicht zulässig; dies gilt nicht innerhalb von Instandhaltungs- und Abstellanlagen.
 
@@ -282,6 +343,8 @@ Die Einrichtungen zum Tragen und Führen der Fahrzeuge müssen so ausgelegt sein
 
 4. als Leitender oder Aufsichtsführender über Betriebspersonal nach den Nummern 1 bis 3
 
+tätig ist.
+
 ### § 27 — Bestellung des Betriebsleiters
 
 (1) Der Unternehmer hat zur Wahrnehmung der ihm nach dieser Verordnung obliegenden Aufgaben unbeschadet seiner eigenen Verantwortlichkeit einen Betriebsleiter zu bestellen. Er hat für diesen mindestens einen Stellvertreter zu bestellen.
@@ -300,8 +363,7 @@ Der Betriebsleiter ist neben dem Unternehmer für die sichere Durchführung des 
 
 ## Siebter Abschnitt: Öffentliche Sicherheit
 
-### § 29 — Benutzen und Betreten der Betriebsanlagen und
-Fahrzeuge
+### § 29 — Benutzen und Betreten der Betriebsanlagen und Fahrzeuge
 
 Betriebsanlagen und Fahrzeuge dürfen nur zum allgemeinen Verkehrsgebrauch betreten und benutzt werden. Dies gilt nicht für Personen, denen der Unternehmer ein Betretungsrecht eingeräumt hat.
 
@@ -340,3 +402,56 @@ Ordnungswidrig im Sinne des § 12 Abs. 1 Nr. 4 des Allgemeinen Magnetschwebebahn
 11. entgegen § 31 im sicherheitsrelevanten Betriebsbereich tätig wird.
 
 ### Anlage — (zu § 14)
+
+(Fundstelle: BGBl. I 1997, 2329 - 2337)
+
+Bild 1: Lichtraum beim einspurigen Fahrweg in der Geraden und in Bogen von 350 m und mehr
+
+[Abbildung: siehe amtliche Fassung]
+
+Bereich A: Zulässig sind Einragungen von baulichen Anlagen, wenn es der Magnetschwebebahnbetrieb erfordert (z.B. Bahnsteige, Weichen, Rettungsstege), sowie Einragungen bei Bauarbeiten, wenn die erforderlichen Sicherheitsmaßnahmen getroffen sind.
+
+Bereiche B (Raumbedarf für Toleranzen des Fahrwegs und dessen Linienführung) und C (Kinematischer Raumbedarf des Fahrzeugs): Zulässig sind Einragungen nur während des Fahrgastwechsels sowie während des Reinigens und der Instandhaltung von Fahrzeugen.
+
+Zu Bild 1
+
+Tabelle 1: Geschwindigkeitsabhängige Maß des Lichtraums
+
+| Fahrzeuggeschwindigkeit | bis 300 [km/h] | bis 400 [km/h] | bis 500 [km/h] |
+| --- | --- | --- | --- |
+| halbe Lichtraumbreite I | 2,85 m | 2,85 m | 3,15 m |
+| Breite des Streckenquerschnitts b | 5,70 m | 5,70 m | 6,30 m |
+| Mindesthöhe a | 5,75 m | 5,75 m | 6,05 m |
+
+Tabelle 2: Vergrößerung des Abstands der Begrenzungslinie für kinematischen Raumbedarf des Fahrzeugs im Gleisbogen mit Radien von 350 m bis 3500 m
+
+| Bogenradius | Erforderliche Vergrößerung der halben Breitenmaße des von der Begrenzungslinie umschlossenen Raumes |  |
+| --- | --- | --- |
+| an der Bogeninnenseite | an der Bogenaußenseite |  |
+| m | mm |  |
+| von 350 m bis 3500 m | 0 | 60 |
+
+Spurbreite ist der Abstand zwischen den beiden Außenflächen der Seitenführschienen einer Spur; das Grundmaß beträgt für Bahnen des öffentlichen Verkehrs 2800 mm mit einer zulässigen Abweichung von ± 2 mm.
+
+Bild 2: Lichtraum beim doppelspurigen Fahrweg in der Geraden und in Bogen von 350 m und mehr
+
+[Abbildung: siehe amtliche Fassung]
+
+Zu Bild 2
+
+Tabelle 1: Geschwindigkeitsabhängige Maße des Lichtraums
+
+| Fahrzeuggeschwindigkeit | bis 300 [km/h] | bis 400 [km/h] | bis 500 [km/h] |
+| --- | --- | --- | --- |
+| Spurmittenabstand s | 4,40 m | 4,80 m | 5,10 m |
+| halbe Lichtraumbreite I einer Spur | 2,85 m | 2,85 m | 3,15 m |
+| Breite des Streckenquerschnitts b | 10,10 m | 10,50 m | 11,40 m |
+| Mindesthöhe a | 5,75 m | 5,75 m | 6,05 |
+
+Bild 3: Lichtraum beim geneigten ein- und doppelspurigen Fahrweg
+
+Berechnung der Breite des Streckenquerschnitts für Doppelspur b und Einzelspur bE sowie der Höhe des Streckenquerschnitts a in Abhängigkeit von der Querneigung α:
+
+[Abbildung: siehe amtliche Fassung] Das geschwindigkeitsabhängige Maß des Spurmittenabstands und die Vergrößerung des Abstands der Begrenzungslinie an der Bogenaußenseite in Gleisbogen mit einem Radius von 350 m bis 3500 m sind der Tabelle 1 zu Bild 2 sowie der Tabelle 2 zu Bild 1 zu entnehmen.
+
+[Abbildung: siehe amtliche Fassung]

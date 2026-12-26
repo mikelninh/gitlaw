@@ -1,5 +1,4 @@
-# Verordnung über die Aufhebung der staatlichen Anerkennung des
-Ausbildungsberufs Sparkassenkaufmann/Sparkassenkauffrau
+# Verordnung über die Aufhebung der staatlichen Anerkennung des Ausbildungsberufs Sparkassenkaufmann/Sparkassenkauffrau
 
 **Abkürzung:** AnerkSparkAusbAufhV
 **Ausfertigungsdatum:** 1995-04-19

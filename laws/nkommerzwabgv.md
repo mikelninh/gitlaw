@@ -1,5 +1,4 @@
-# Verordnung über die Einfuhrabgabenfreiheit von Waren in Sendungen
-von Privatpersonen an Privatpersonen
+# Verordnung über die Einfuhrabgabenfreiheit von Waren in Sendungen von Privatpersonen an Privatpersonen
 
 **Abkürzung:** NKommerzWAbgV
 **Ausfertigungsdatum:** 1979-01-11
@@ -17,13 +16,39 @@ Auf Grund des § 24 Abs. 1 und des § 79 Abs. 1 des Zollgesetzes in der Fassung 
 
 (2) Bei den nachstehend bezeichneten Waren ist die Einfuhrabgabenfreiheit auf die folgenden Höchstmengen beschränkt:
 
-1. Tabakwaren:50Zigaretten oder 25Zigarillos (Zigarren mit einem Stückgewicht von höchstens 3 Gramm) oder 10Zigarren oder 50Gramm Rauchtabak oder Zigaretten oder Zigarillos (Zigarren mit einem Stückgewicht von höchstens 3 Gramm) oder Zigarren oder Gramm Rauchtabak oder eine anteilige Zusammenstellung dieser Waren;
+1. Tabakwaren:
 
-2. Alkohol und alkoholhaltige Getränke:a)1 Liter Spirituosen mit einem Alkoholgehalt von mehr als 22% vol oder unvergällter Ethylalkohol mit einem Alkoholgehalt von 80% vol oder mehr oder1 Liter Spirituosen, Aperitifs aus Wein oder Alkohol, Taffia, Sake oder ähnliche Getränke mit einem Alkoholgehalt von 22% vol oder weniger, Schaumweine oder Likörweine odereine anteilige Zusammenstellung dieser Waren und b)2 Liter nicht schäumende Weine; 1 Liter Spirituosen mit einem Alkoholgehalt von mehr als 22% vol oder unvergällter Ethylalkohol mit einem Alkoholgehalt von 80% vol oder mehr oder 1 Liter Spirituosen, Aperitifs aus Wein oder Alkohol, Taffia, Sake oder ähnliche Getränke mit einem Alkoholgehalt von 22% vol oder weniger, Schaumweine oder Likörweine oder eine anteilige Zusammenstellung dieser Waren und 2 Liter nicht schäumende Weine;
+50 Zigaretten oder
 
-3. Parfüms: 50 Gramm oder Toilettewasser: 0,25 Liter;
+25 Zigarillos (Zigarren mit einem Stückgewicht von höchstens 3 Gramm) oder
 
-4. Kaffee: 500 Gramm oder 200 Gramm Auszüge, Essenzen oder Konzentrate aus Kaffee oder Zubereitungen auf der Grundlage dieser Waren oder auf der Grundlage von Kaffee.
+10 Zigarren oder
+
+50 Gramm Rauchtabak oder
+
+eine anteilige Zusammenstellung dieser Waren;
+
+2. Alkohol und alkoholhaltige Getränke:
+
+a) 1 Liter Spirituosen mit einem Alkoholgehalt von mehr als 22% vol oder unvergällter Ethylalkohol mit einem Alkoholgehalt von 80% vol oder mehr oder
+
+1 Liter Spirituosen, Aperitifs aus Wein oder Alkohol, Taffia, Sake oder ähnliche Getränke mit einem Alkoholgehalt von 22% vol oder weniger, Schaumweine oder Likörweine oder
+
+eine anteilige Zusammenstellung dieser Waren und
+
+b) 2 Liter nicht schäumende Weine;
+
+3. Parfüms: 50 Gramm oder
+
+Toilettewasser: 0,25 Liter;
+
+4. Kaffee:
+
+500 Gramm oder
+
+200 Gramm Auszüge, Essenzen oder Konzentrate aus Kaffee oder Zubereitungen auf der Grundlage dieser Waren oder auf der Grundlage von Kaffee.
+
+Die Mengenbeschränkungen nach Nummer 4 gelten nicht für die Zollfreiheit.
 
 ### § 2 — Steuergebiet
 

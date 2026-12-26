@@ -12,6 +12,194 @@ Auf Grund des § 39 des Mitbestimmungsgesetzes vom 4. Mai 1976 (BGBl. I S. 1153)
 
 ### Inhaltsübersicht
 
+| § 1 | Geltungsbereich |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Teil 1 |  |  |  |  |  |  |  |
+|  | Wahl der Aufsichtsratsmitglieder der Arbeitnehmer |  |  |  |  |  |  |
+|  |  | Kapitel 1 |  |  |  |  |  |
+|  |  |  | Einleitung der Wahl, Abstimmung über die Art der Wahl, Wahlvorschläge |  |  |  |  |
+|  |  |  |  | Abschnitt 1 |  |  |  |
+|  |  |  |  |  | Einleitung der Wahl |  |  |
+| § 2 | Bekanntmachung des Unternehmens |  |  |  |  |  |  |
+| § 3 | Betriebswahlvorstand |  |  |  |  |  |  |
+| § 4 | Bildung des Betriebswahlvorstands |  |  |  |  |  |  |
+| § 5 | Zusammensetzung des Betriebswahlvorstands |  |  |  |  |  |  |
+| § 6 | Mitteilungspflicht |  |  |  |  |  |  |
+| § 7 | Geschäftsführung des Betriebswahlvorstands |  |  |  |  |  |  |
+| § 8 | Wählerliste |  |  |  |  |  |  |
+| § 9 | Bekanntmachung über die Bildung des Betriebswahlvorstands und die Wählerliste |  |  |  |  |  |  |
+| § 10 | Änderungsverlangen |  |  |  |  |  |  |
+| § 11 | Einsprüche gegen die Richtigkeit der Wählerliste |  |  |  |  |  |  |
+|  |  |  |  | Abschnitt 2 |  |  |  |
+|  |  |  |  |  | Abstimmung über die Art der Wahl |  |  |
+| § 12 | Bekanntmachung |  |  |  |  |  |  |
+| § 13 | Antrag auf Abstimmung |  |  |  |  |  |  |
+| § 14 | Abstimmungsausschreiben |  |  |  |  |  |  |
+| § 15 | Stimmabgabe |  |  |  |  |  |  |
+| § 16 | Abstimmungsvorgang |  |  |  |  |  |  |
+| § 17 | (weggefallen) |  |  |  |  |  |  |
+| § 18 | Voraussetzungen der schriftlichen Stimmabgabe |  |  |  |  |  |  |
+| § 19 | Verfahren bei der schriftlichen Stimmabgabe |  |  |  |  |  |  |
+| § 20 | Öffentliche Stimmauszählung |  |  |  |  |  |  |
+| § 21 | Abstimmungsniederschrift |  |  |  |  |  |  |
+| § 22 | Bekanntmachung des Abstimmungsergebnisses |  |  |  |  |  |  |
+|  |  |  |  | Abschnitt 3 |  |  |  |
+|  |  |  |  |  | Verteilung der Sitze, Wahlvorschläge |  |  |
+|  |  |  |  |  |  | Unterabschnitt 1 |  |
+|  |  |  |  |  |  |  | Verteilung der Sitze der unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer |
+| § 23 | Verteilung der Sitze der unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 2 |  |
+|  |  |  |  |  |  |  | Wahlvorschläge |
+| § 24 | Bekanntmachung über die Einreichung von Wahlvorschlägen |  |  |  |  |  |  |
+| § 25 | Wahlvorschläge der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer |  |  |  |  |  |  |
+| § 26 | Wahlvorschläge der Gewerkschaften |  |  |  |  |  |  |
+| § 27 | Wahlvorschläge für Ersatzmitglieder |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 3 |  |
+|  |  |  |  |  |  |  | Zusätzliche Vorschriften für den Wahlvorschlag der leitenden Angestellten |
+| § 28 | Bekanntmachung über die Abstimmung für den Wahlvorschlag der leitenden Angestellten |  |  |  |  |  |  |
+| § 29 | Abstimmungsvorschläge der leitenden Angestellten |  |  |  |  |  |  |
+| § 30 | Abstimmung der leitenden Angestellten |  |  |  |  |  |  |
+| § 31 | Abstimmungsniederschrift |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 4 |  |
+|  |  |  |  |  |  |  | Prüfung und Bekanntmachung der Wahlvorschläge |
+| § 32 | Prüfung der Wahlvorschläge |  |  |  |  |  |  |
+| § 33 | Ungültige Wahlvorschläge |  |  |  |  |  |  |
+| § 34 | Nachfrist für Wahlvorschläge |  |  |  |  |  |  |
+| § 35 | Bekanntmachung der Wahlvorschläge |  |  |  |  |  |  |
+|  |  |  |  | Abschnitt 4 |  |  |  |
+|  |  |  |  |  | Anzuwendende Vorschriften |  |  |
+| § 36 | Anzuwendende Vorschriften |  |  |  |  |  |  |
+|  |  | Kapitel 2 |  |  |  |  |  |
+|  |  |  | Unmittelbare Wahl der Aufsichtsratsmitglieder der Arbeitnehmer |  |  |  |  |
+|  |  |  |  | Abschnitt 1 |  |  |  |
+|  |  |  |  |  | Wahlausschreiben |  |  |
+| § 37 | Wahlausschreiben |  |  |  |  |  |  |
+|  |  |  |  | Abschnitt 2 |  |  |  |
+|  |  |  |  |  | Durchführung der Wahl |  |  |
+|  |  |  |  |  |  | Unterabschnitt 1 |  |
+|  |  |  |  |  |  |  | Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund mehrerer Wahlvorschläge |
+| § 38 | Stimmabgabe, Wahlvorgang |  |  |  |  |  |  |
+| § 39 | Öffentliche Stimmauszählung |  |  |  |  |  |  |
+| § 40 | Verteilung der Stimmenzahlen |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 2 |  |
+|  |  |  |  |  |  |  | Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund nur eines Wahlvorschlags |
+| § 41 | Stimmabgabe, Wahlvorgang |  |  |  |  |  |  |
+| § 42 | Öffentliche Stimmauszählung |  |  |  |  |  |  |
+| § 43 | Verteilung der Stimmen auf die Bewerberinnen und Bewerber |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 3 |  |
+|  |  |  |  |  |  |  | Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang |
+| § 44 | Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 4 |  |
+|  |  |  |  |  |  |  | Schriftliche Stimmabgabe |
+| § 45 | Voraussetzungen |  |  |  |  |  |  |
+| § 46 | Verfahren bei der Stimmabgabe |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 5 |  |
+|  |  |  |  |  |  |  | Ermittlung der Gewählten, Wahlniederschrift, Benachrichtigungen |
+| § 46a | Ermittlung der Gewählten bei nicht börsennotierten Unternehmen |  |  |  |  |  |  |
+| § 46b | Ermittlung der Gewählten bei börsennotierten Unternehmen im Fall der Gesamterfüllung |  |  |  |  |  |  |
+| § 46c | Ermittlung der Gewählten bei börsennotierten Unternehmen im Fall der Getrennterfüllung |  |  |  |  |  |  |
+| § 47 | Wahlniederschrift |  |  |  |  |  |  |
+| § 48 | Bekanntmachung des Wahlergebnisses, Benachrichtigung der Gewählten |  |  |  |  |  |  |
+| § 49 | Aufbewahrung der Wahlakten |  |  |  |  |  |  |
+|  |  | Kapitel 3 |  |  |  |  |  |
+|  |  |  | Wahl der Aufsichtsratsmitglieder der Arbeitnehmer durch Delegierte |  |  |  |  |
+|  |  |  |  | Abschnitt 1 |  |  |  |
+|  |  |  |  |  | Wahl der Delegierten |  |  |
+|  |  |  |  |  |  | Unterabschnitt 1 |  |
+|  |  |  |  |  |  |  | Delegierte mit Mehrfachmandat |
+| § 50 | Keine Wahl von Delegierten nach diesem Unterabschnitt, wenn in dem Unternehmen für die Wahl von Aufsichtsratsmitgliedern anderer Unternehmen Delegierte mit Mehrfachmandat gewählt werden |  |  |  |  |  |  |
+| § 51 | Delegierte, die zugleich für die Wahl von Aufsichtsratsmitgliedern anderer Unternehmen gewählt werden |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 2 |  |
+|  |  |  |  |  |  |  | Einleitung der Wahl |
+| § 52 | Errechnung der Zahl der Delegierten |  |  |  |  |  |  |
+| § 53 | Wahlausschreiben für die Wahl der Delegierten |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 3 |  |
+|  |  |  |  |  |  |  | Wahlvorschläge für Delegierte |
+| § 54 | Einreichung von Wahlvorschlägen |  |  |  |  |  |  |
+| § 55 | Prüfung der Wahlvorschläge |  |  |  |  |  |  |
+| § 56 | Ungültige Wahlvorschläge |  |  |  |  |  |  |
+| § 57 | Nachfrist für Wahlvorschläge |  |  |  |  |  |  |
+| § 58 | Bekanntmachung der Wahlvorschläge |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 4 |  |
+|  |  |  |  |  |  |  | Wahl von Delegierten in einem Wahlgang auf Grund mehrerer Wahlvorschläge |
+| § 59 | Stimmabgabe, Wahlvorgang |  |  |  |  |  |  |
+| § 60 | Öffentliche Stimmauszählung |  |  |  |  |  |  |
+| § 61 | Ermittlung der Gewählten |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 5 |  |
+|  |  |  |  |  |  |  | Ermittlung von Delegierten bei Vorliegen nur eines Wahlvorschlags für einen Wahlgang |
+| § 62 | Ermittlung von Delegierten bei Vorliegen nur eines Wahlvorschlags für einen Wahlgang |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 6 |  |
+|  |  |  |  |  |  |  | Schriftliche Stimmabgabe |
+| § 63 | Voraussetzungen |  |  |  |  |  |  |
+| § 64 | Verfahren bei der Stimmabgabe |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 7 |  |
+|  |  |  |  |  |  |  | Wahlniederschrift, Benachrichtigungen |
+| § 65 | Wahlniederschrift |  |  |  |  |  |  |
+| § 66 | Bekanntmachung des Wahlergebnisses, Benachrichtigung der Gewählten |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 8 |  |
+|  |  |  |  |  |  |  | Ausnahme |
+| § 67 | Ausnahme |  |  |  |  |  |  |
+|  |  |  |  | Abschnitt 2 |  |  |  |
+|  |  |  |  |  | Wahl der Aufsichtsratsmitglieder der Arbeitnehmer durch die Delegierten |  |  |
+|  |  |  |  |  |  | Unterabschnitt 1 |  |
+|  |  |  |  |  |  |  | Delegiertenversammlung, Delegiertenliste |
+| § 68 | Delegiertenversammlung |  |  |  |  |  |  |
+| § 69 | Delegiertenliste |  |  |  |  |  |  |
+| § 70 | Einsprüche gegen die Richtigkeit der Delegiertenliste |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 2 |  |
+|  |  |  |  |  |  |  | Mitteilung an die Delegierten |
+| § 71 | Mitteilung an die Delegierten |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 3 |  |
+|  |  |  |  |  |  |  | Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund mehrerer Wahlvorschläge |
+| § 72 | Stimmabgabe, Wahlvorgang |  |  |  |  |  |  |
+| § 73 | Öffentliche Stimmauszählung |  |  |  |  |  |  |
+| § 74 | Verteilung der Stimmenzahlen |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 4 |  |
+|  |  |  |  |  |  |  | Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund nur eines Wahlvorschlags |
+| § 75 | Stimmabgabe, Wahlvorgang |  |  |  |  |  |  |
+| § 76 | Öffentliche Stimmauszählung |  |  |  |  |  |  |
+| § 77 | Verteilung der Stimmen auf die Bewerberinnen und Bewerber |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 5 |  |
+|  |  |  |  |  |  |  | Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang |
+| § 78 | Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang |  |  |  |  |  |  |
+|  |  |  |  |  |  | Unterabschnitt 6 |  |
+|  |  |  |  |  |  |  | Ermittlung der Gewählten, Wahlniederschrift, Benachrichtigungen |
+| § 78a | Ermittlung der Gewählten bei nicht börsennotierten Unternehmen |  |  |  |  |  |  |
+| § 78b | Ermittlung der Gewählten bei börsennotierten Unternehmen im Fall der Gesamterfüllung |  |  |  |  |  |  |
+| § 78c | Ermittlung der Gewählten bei börsennotierten Unternehmen im Fall der Getrennterfüllung |  |  |  |  |  |  |
+| § 79 | Wahlniederschrift |  |  |  |  |  |  |
+| § 80 | Bekanntmachung des Wahlergebnisses, Benachrichtigung der Gewählten |  |  |  |  |  |  |
+| § 81 | Aufbewahrung der Wahlakten |  |  |  |  |  |  |
+| Teil 2 |  |  |  |  |  |  |  |
+|  | Abberufung von Aufsichtsratsmitgliedern der Arbeitnehmer |  |  |  |  |  |  |
+|  |  | Kapitel 1 |  |  |  |  |  |
+|  |  |  | Gemeinsame Vorschriften |  |  |  |  |
+| § 82 | Einleitung des Abberufungsverfahrens |  |  |  |  |  |  |
+| § 83 | Liste der antragsberechtigten Arbeitnehmerinnen und Arbeitnehmer |  |  |  |  |  |  |
+| § 84 | Prüfung des Antrags auf Abberufung |  |  |  |  |  |  |
+| § 85 | Anzuwendende Vorschriften |  |  |  |  |  |  |
+|  |  | Kapitel 2 |  |  |  |  |  |
+|  |  |  | Abstimmung über die Abberufung eines in unmittelbarer Wahl gewählten Aufsichtsratsmitglieds der Arbeitnehmer |  |  |  |  |
+| § 86 | Abberufungsausschreiben, Wählerliste |  |  |  |  |  |  |
+| § 87 | Abstimmung, Abstimmungsergebnis, Akten |  |  |  |  |  |  |
+|  |  | Kapitel 3 |  |  |  |  |  |
+|  |  |  | Abstimmung über die Abberufung eines durch Delegierte gewählten Aufsichtsratsmitglieds der Arbeitnehmer |  |  |  |  |
+| § 88 | Delegiertenliste |  |  |  |  |  |  |
+| § 89 | Delegiertenversammlung, Mitteilung des Betriebswahlvorstands an die Delegierten |  |  |  |  |  |  |
+| § 90 | Abstimmung, Abstimmungsergebnis, Akten |  |  |  |  |  |  |
+|  |  | Kapitel 4 |  |  |  |  |  |
+|  |  |  | Ersatzmitglieder |  |  |  |  |
+| § 91 | Ersatzmitglieder |  |  |  |  |  |  |
+| Teil 3 |  |  |  |  |  |  |  |
+|  | Unternehmen mit Mehrheitsbeteiligung des Bundes |  |  |  |  |  |  |
+| § 91a |  | Geschlechteranteil in nicht börsennotierten Unternehmen |  |  |  |  |  |
+| Teil 4 |  |  |  |  |  |  |  |
+|  | Übergangs- und Schlussvorschriften |  |  |  |  |  |  |
+| § 92 | Erstmalige Anwendung des Gesetzes auf ein Unternehmen |  |  |  |  |  |  |
+| § 93 | Berechnung von Fristen |  |  |  |  |  |  |
+| § 94 | Übergangsregelung |  |  |  |  |  |  |
+| § 95 | Inkrafttreten, Außerkrafttreten |  |  |  |  |  |  |
+
 ### § 1 — Geltungsbereich
 
 (1) Besteht ein Unternehmen, in dem die Arbeitnehmerinnen und Arbeitnehmer nach § 1 Abs. 1 des Gesetzes ein Mitbestimmungsrecht haben, aus einem Betrieb, so bestimmen sich die Wahl und die Abberufung der Aufsichtsratsmitglieder der Arbeitnehmer dieses Unternehmens nach den Vorschriften dieser Verordnung. Nehmen an der Wahl oder an der Abberufung nach § 4 oder § 5 des Gesetzes auch die Arbeitnehmerinnen und Arbeitnehmer anderer Unternehmen teil, so bestimmt sie sich nach den Vorschriften der Dritten Wahlordnung zum Mitbestimmungsgesetz.
@@ -35,6 +223,8 @@ Auf Grund des § 39 des Mitbestimmungsgesetzes vom 4. Mai 1976 (BGBl. I S. 1153)
 4. bei einem börsennotierten Unternehmen, ob der Geschlechteranteil nach § 96 Absatz 2 Satz 1 des Aktiengesetzes gemäß § 96 Absatz 2 Satz 2 des Aktiengesetzes vom Aufsichtsrat insgesamt zu erfüllen ist (Gesamterfüllung) oder ob der Gesamterfüllung nach § 96 Absatz 2 Satz 3 des Aktiengesetzes widersprochen wurde, mit der Folge, dass der Geschlechteranteil für diese Wahl von der Anteilseignerseite und der Seite der Arbeitnehmer getrennt zu erfüllen ist (Getrennterfüllung);
 
 5. die Zahl der in dem Unternehmen in der Regel beschäftigten Arbeitnehmerinnen und Arbeitnehmer.
+
+Nehmen die Arbeitnehmerinnen und Arbeitnehmer des Unternehmens auch an der Wahl von Aufsichtsratsmitgliedern anderer Unternehmen teil (§§ 50, 51) und beginnt die Amtszeit dieser Aufsichtsratsmitglieder nicht mehr als zwölf Monate vor oder nach dem Beginn der Amtszeit der nach dieser Verordnung zu wählenden Aufsichtsratsmitglieder, so ist auch dies in der Bekanntmachung anzugeben.
 
 (2) Die Bekanntmachung kann durch Aushang an einer oder mehreren geeigneten, den Wahlberechtigten zugänglichen Stellen im Betrieb und durch Einsatz der im Unternehmen vorhandenen Informations- und Kommunikationstechnik erfolgen. Der Einsatz der Informations- und Kommunikationstechnik ist nur zulässig, wenn der Adressatenkreis dieser Bekanntmachungsform von der Bekanntmachung Kenntnis erlangen kann und Vorkehrungen getroffen sind, damit nur das Unternehmen Änderungen der Bekanntmachung vornehmen kann.
 
@@ -100,10 +290,11 @@ Der Betriebswahlvorstand teilt unverzüglich nach seiner Bildung dem Unternehmen
 
 3. die Eigenschaft als in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneter Arbeitnehmer oder leitender Angestellter wechselt,
 
+oder wenn sich in sonstiger Weise die Voraussetzungen, auf denen eine Eintragung in der Wählerliste beruht, ändern.
+
 (5) An Wahlen und Abstimmungen können nur Arbeitnehmerinnen und Arbeitnehmer teilnehmen, die in der Wählerliste eingetragen sind.
 
-### § 9 — Bekanntmachung über die Bildung des Betriebswahlvorstands und die
-Wählerliste
+### § 9 — Bekanntmachung über die Bildung des Betriebswahlvorstands und die Wählerliste
 
 (1) Die Einsichtnahme in die Wählerliste, das Gesetz und diese Verordnung ist unverzüglich bis zum Abschluss der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer zu ermöglichen. Die zur Einsichtnahme bestimmte Wählerliste soll die Geburtsdaten der Wahlberechtigten nicht enthalten. Die Einsichtnahme kann durch Auslegung an geeigneter Stelle im Betrieb und durch den Einsatz der im Unternehmen vorhandenen Informations- und Kommunikationstechnik ermöglicht werden.
 
@@ -161,6 +352,8 @@ Wählerliste
 
 7. die Anschrift des Betriebswahlvorstands.
 
+Sind nach den Vorschriften dieser Verordnung Delegierte bereits gewählt, deren Amtszeit bei Beginn der Amtszeit der zu wählenden Aufsichtsratsmitglieder der Arbeitnehmer noch nicht beendet ist, so muss die Bekanntmachung die in Absatz 2 Satz 2 bezeichneten Angaben enthalten.
+
 (2) In einem Unternehmen mit in der Regel insgesamt mehr als 8.000 Arbeitnehmerinnen und Arbeitnehmern erlässt der Betriebswahlvorstand zu dem in Absatz 1 Satz 1 und 2 bestimmten Zeitpunkt eine Bekanntmachung. Sie muss folgende Angaben enthalten:
 
 1. das Datum ihres Erlasses;
@@ -176,6 +369,8 @@ Wählerliste
 6. dass ein Beschluss über die unmittelbare Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nur mit der Mehrheit der abgegebenen Stimmen gefasst werden kann;
 
 7. die Anschrift des Betriebswahlvorstands.
+
+Die Sätze 1 und 2 sind auch anzuwenden, wenn nach den Vorschriften dieser Verordnung Delegierte bereits gewählt sind, deren Amtszeit bei Beginn der Amtszeit der zu wählenden Aufsichtsratsmitglieder der Arbeitnehmer noch nicht beendet ist.
 
 (3) Die Bekanntmachung durch den Betriebswahlvorstand erfolgt bis zum Erlass des Wahlausschreibens nach § 37 oder § 53. Der Betriebswahlvorstand vermerkt auf der Bekanntmachung den ersten und den letzten Tag dieses Zeitraums.
 
@@ -251,6 +446,8 @@ Wählerliste
 
 4. einen größeren Freiumschlag, der die Anschrift des Betriebswahlvorstands und als Absender den Namen und die Anschrift des Abstimmungsberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
 
+auszuhändigen oder zu übersenden. Der Betriebswahlvorstand soll den Abstimmungsberechtigten ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (§ 19 Abs. 1) aushändigen oder übersenden. Der Betriebswahlvorstand vermerkt die Aushändigung oder die Übersendung der Unterlagen in der Wählerliste.
+
 (2) Abstimmungsberechtigte, von denen dem Betriebswahlvorstand bekannt ist, dass sie im Zeitpunkt der Abstimmung nach der Eigenart ihres Beschäftigungsverhältnisses voraussichtlich nicht im Betrieb anwesend sein werden (insbesondere im Außendienst, mit Telearbeit und in Heimarbeit Beschäftigte), erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens der Abstimmungsberechtigten bedarf.
 
 (3) Der Betriebswahlvorstand kann die schriftliche Stimmabgabe beschließen
@@ -258,6 +455,8 @@ Wählerliste
 1. für Betriebsteile und Kleinstbetriebe, die räumlich weit vom Hauptbetrieb entfernt sind,
 
 2. für den Betrieb, wenn die Mehrheit der Abstimmungsberechtigten zur schriftlichen Stimmabgabe nach Absatz 2 berechtigt ist und die verbleibende Minderheit nicht mehr als insgesamt 25 Abstimmungsberechtigte ausmacht.
+
+Absatz 2 ist entsprechend anzuwenden.
 
 ### § 19 — Verfahren bei der schriftlichen Stimmabgabe
 
@@ -305,11 +504,9 @@ Nachdem das Abstimmungsergebnis ermittelt ist, stellt der Betriebswahlvorstand i
 
 Der Betriebswahlvorstand macht das Abstimmungsergebnis für die Dauer von zwei Wochen in gleicher Weise wie das Abstimmungsausschreiben bekannt.
 
-## Unterabschnitt 1: Verteilung der Sitze der
-unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer
+## Unterabschnitt 1: Verteilung der Sitze der unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer
 
-### § 23 — Verteilung der Sitze der unternehmensangehörigen Aufsichtsratsmitglieder
-der Arbeitnehmer
+### § 23 — Verteilung der Sitze der unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer
 
 (1) Der Betriebswahlvorstand stellt die Verteilung der Sitze der unternehmensangehörigen Aufsichtsratsmitglieder der Arbeitnehmer auf die in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer und die leitenden Angestellten fest.
 
@@ -367,8 +564,7 @@ der Arbeitnehmer
 
 (4) Der Betriebswahlvorstand übersendet die Bekanntmachung unverzüglich nach ihrem Erlass dem Unternehmen und den im Unternehmen vertretenen Gewerkschaften.
 
-### § 25 — Wahlvorschläge der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten
-Arbeitnehmer
+### § 25 — Wahlvorschläge der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer
 
 (1) Zur Wahl der Aufsichtsratsmitglieder der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer können die wahlberechtigten in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer Wahlvorschläge machen. Jeder Wahlvorschlag muss von einem Fünftel oder 100 der wahlberechtigten in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer unterzeichnet sein.
 
@@ -406,8 +602,7 @@ Arbeitnehmer
 
 (2) Jedes vorgeschlagene Ersatzmitglied ist in dem Wahlvorschlag unter Angabe von Familienname, Vorname, Geburtsdatum und Art der Beschäftigung neben der Bewerberin oder dem Bewerber aufzuführen, für die oder für den es als Ersatzmitglied des Aufsichtsrats vorgeschlagen wird. In dem Wahlvorschlag ist kenntlich zu machen, wer als Mitglied und wer als Ersatzmitglied des Aufsichtsrats vorgeschlagen wird. § 25 Abs. 5 Satz 2 ist entsprechend anzuwenden.
 
-## Unterabschnitt 3: Zusätzliche
-Vorschriften für den Wahlvorschlag der leitenden Angestellten
+## Unterabschnitt 3: Zusätzliche Vorschriften für den Wahlvorschlag der leitenden Angestellten
 
 ### § 28 — Bekanntmachung über die Abstimmung für den Wahlvorschlag der leitenden Angestellten
 
@@ -503,8 +698,7 @@ Nach Abschluss der Abstimmung stellt der Betriebswahlvorstand in einer Niedersch
 
 6. besondere während der Abstimmung eingetretene Zwischenfälle oder sonstige Ereignisse.
 
-## Unterabschnitt 4: Prüfung und
-Bekanntmachung der Wahlvorschläge
+## Unterabschnitt 4: Prüfung und Bekanntmachung der Wahlvorschläge
 
 ### § 32 — Prüfung der Wahlvorschläge
 
@@ -533,6 +727,8 @@ Bekanntmachung der Wahlvorschläge
 2. denen die schriftliche Zustimmung und Versicherung der Bewerberinnen und Bewerber nach § 25 Abs. 5 Satz 2 nicht beigefügt sind,
 
 3. die infolge von Streichungen gemäß § 25 Abs. 7 nicht mehr die erforderliche Zahl von Unterschriften aufweisen,
+
+sind ungültig, wenn der Betriebswahlvorstand sie beanstandet hat und die Mängel nicht innerhalb von drei Arbeitstagen seit der Beanstandung beseitigt worden sind.
 
 ### § 34 — Nachfrist für Wahlvorschläge
 
@@ -600,9 +796,9 @@ Steht fest, dass die Aufsichtsratsmitglieder der Arbeitnehmer in unmittelbarer W
 
 14. die Anschrift des Betriebswahlvorstands.
 
-## Unterabschnitt 1: Wahl mehrerer
-Aufsichtsratmitglieder der Arbeitnehmer in einem Wahlgang
-auf Grund mehrerer Wahlvorschläge
+Für die Bekanntmachung ist § 24 Abs. 3 und 4 entsprechend anzuwenden.
+
+## Unterabschnitt 1: Wahl mehrerer Aufsichtsratmitglieder der Arbeitnehmer in einem Wahlgang auf Grund mehrerer Wahlvorschläge
 
 ### § 38 — Stimmabgabe, Wahlvorgang
 
@@ -642,9 +838,7 @@ auf Grund mehrerer Wahlvorschläge
 
 (4) (weggefallen)
 
-## Unterabschnitt 2: Wahl mehrerer
-Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang
-auf Grund nur eines Wahlvorschlags
+## Unterabschnitt 2: Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund nur eines Wahlvorschlags
 
 ### § 41 — Stimmabgabe, Wahlvorgang
 
@@ -676,8 +870,7 @@ auf Grund nur eines Wahlvorschlags
 
 Der Betriebswahlvorstand bestimmt so viele Bewerberinnen und Bewerber, wie in dem Wahlgang Aufsichtsratsmitglieder zu wählen sind, nach der Reihenfolge der auf sie entfallenden Stimmenzahlen. Bei Stimmengleichheit entscheidet das Los.
 
-## Unterabschnitt 3: Wahl nur eines
-Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
+## Unterabschnitt 3: Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
 
 ### § 44 — Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
 
@@ -687,18 +880,25 @@ Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
 
 (3) Die Wählerin kennzeichnet die von ihr und der Wähler die von ihm gewählte Person durch Ankreuzen an der im Stimmzettel hierfür vorgesehenen Stelle. Es darf nicht mehr als eine Bewerberin oder ein Bewerber angekreuzt werden. § 38 Abs. 3 Satz 2, § 41 Abs. 4 und die §§ 42 und 43 sind anzuwenden.
 
-## Unterabschnitt 4: Schriftliche
-Stimmabgabe
+## Unterabschnitt 4: Schriftliche Stimmabgabe
 
 ### § 45 — Voraussetzungen
 
 (1) Einem Wahlberechtigten, der im Zeitpunkt der Wahl wegen Abwesenheit vom Betrieb verhindert ist, seine Stimme persönlich abzugeben, hat der Betriebswahlvorstand auf sein Verlangen % 1.
 
-2. für jeden Wahlgang, an dem er teilzunehmen berechtigt ist, gesonderta)die Wahlvorschläge, b)den Stimmzettel und den Wahlumschlag, die Wahlvorschläge, den Stimmzettel und den Wahlumschlag,
+das Wahlausschreiben,
+
+2. für jeden Wahlgang, an dem er teilzunehmen berechtigt ist, gesondert
+
+a) die Wahlvorschläge,
+
+b) den Stimmzettel und den Wahlumschlag,
 
 3. eine vorgedruckte, von der Wählerin oder dem Wähler abzugebende Erklärung, in der gegenüber dem Betriebswahlvorstand zu versichern ist, dass der Stimmzettel persönlich gekennzeichnet worden ist, sowie
 
 4. einen größeren Freiumschlag, der die Anschrift des Betriebswahlvorstands und als Absender den Namen und die Anschrift des Wahlberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
+
+auszuhändigen oder zu übersenden. Der Betriebswahlvorstand soll dem Wahlberechtigten ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (§ 46 Abs. 1) aushändigen oder übersenden. Der Betriebswahlvorstand vermerkt die Aushändigung oder die Übersendung der Unterlagen für jeden Wahlgang gesondert in der Wählerliste.
 
 (2) Wahlberechtigte, von denen dem Betriebswahlvorstand bekannt ist, dass sie im Zeitpunkt der Wahl nach der Eigenart ihres Beschäftigungsverhältnisses voraussichtlich nicht im Betrieb anwesend sein werden (insbesondere im Außendienst, mit Telearbeit und in Heimarbeit Beschäftigte), erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens der Wahlberechtigten bedarf.
 
@@ -707,6 +907,8 @@ Stimmabgabe
 1. für Betriebsteile und Kleinstbetriebe, die räumlich weit vom Hauptbetrieb entfernt sind,
 
 2. für den Betrieb, wenn die Mehrheit der Wahlberechtigten zur schriftlichen Stimmabgabe nach Absatz 2 berechtigt ist und die verbleibende Minderheit nicht mehr als insgesamt 25 Wahlberechtigte ausmacht.
+
+Absatz 2 ist entsprechend anzuwenden.
 
 ### § 46 — Verfahren bei der Stimmabgabe
 
@@ -788,19 +990,15 @@ Stimmabgabe
 
 Der Betriebswahlvorstand übergibt die Wahlakten dem Unternehmen. Das Unternehmen bewahrt die Wahlakten mindestens für die Dauer von fünf Jahren auf.
 
-## Unterabschnitt 1: Delegierte mit
-Mehrfachmandat
+## Unterabschnitt 1: Delegierte mit Mehrfachmandat
 
-### § 50 — Keine Wahl von Delegierten nach diesem Unterabschnitt, wenn in
-dem Unternehmen für die Wahl von Aufsichtsratsmitgliedern anderer
-Unternehmen Delegierte mit Mehrfachmandat gewählt werden
+### § 50 — Keine Wahl von Delegierten nach diesem Unterabschnitt, wenn in dem Unternehmen für die Wahl von Aufsichtsratsmitgliedern anderer Unternehmen Delegierte mit Mehrfachmandat gewählt werden
 
 (1) Sind die Aufsichtsratsmitglieder der Arbeitnehmer des Unternehmens durch Delegierte zu wählen und nehmen die Arbeitnehmerinnen und Arbeitnehmer auch an der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer anderer Unternehmen durch Delegierte teil und hat der Betriebswahlvorstand nach § 55 der Dritten Wahlordnung zum Mitbestimmungsgesetz beschlossen, dass die in dem Unternehmen für die Wahl der Aufsichtsratsmitglieder eines anderen Unternehmens zu wählenden Delegierten auch die nach den Vorschriften dieses Abschnitts zu wählenden Aufsichtsratsmitglieder der Arbeitnehmer wählen, so findet eine Wahl von Delegierten nach den Vorschriften dieses Abschnitts nicht statt.
 
 (2) Der Betriebswahlvorstand erlässt hierüber eine Bekanntmachung. § 24 Abs. 3 und 4 ist anzuwenden.
 
-### § 51 — Delegierte, die zugleich für die Wahl von Aufsichtsratsmitgliedern
-anderer Unternehmen gewählt werden
+### § 51 — Delegierte, die zugleich für die Wahl von Aufsichtsratsmitgliedern anderer Unternehmen gewählt werden
 
 Nehmen die Arbeitnehmerinnen und Arbeitnehmer des Unternehmens auch an der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer anderer Unternehmen teil und beginnt die Amtszeit der Aufsichtsratsmitglieder der anderen Unternehmen nicht später als zwölf Monate nach dem Beginn der Amtszeit der nach den Vorschriften dieses Kapitels zu wählenden Aufsichtsratsmitglieder, so kann der Betriebswahlvorstand beschließen, dass die zu wählenden Delegierten auch an der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer der anderen Unternehmen teilnehmen, sofern auch diese durch Delegierte gewählt werden. Der Beschluss kann nur vor Erlass des Wahlausschreibens für die Wahl der Delegierten gefasst werden.
 
@@ -827,6 +1025,8 @@ Nehmen die Arbeitnehmerinnen und Arbeitnehmer des Unternehmens auch an der Wahl 
 5. 125 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer oder der leitenden Angestellten auf ein Sechstel; diese Delegierten erhalten je sechs Stimmen;
 
 6. 150 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer oder der leitenden Angestellten auf ein Siebtel; diese Delegierten erhalten je sieben Stimmen.
+
+Teilzahlen werden voll gezählt, wenn sie mindestens die Hälfte der vollen Zahl betragen.
 
 (5) Auf die in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer und die leitenden Angestellten entfällt mindestens je ein Delegierter; dies gilt nicht, soweit nicht mehr als fünf in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichnete Arbeitnehmer oder leitende Angestellte wahlberechtigt sind. Soweit auf die in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer und die leitenden Angestellten lediglich nach Satz 1 Delegierte entfallen, vermehrt sich die Zahl der Delegierten entsprechend.
 
@@ -870,14 +1070,15 @@ Nehmen die Arbeitnehmerinnen und Arbeitnehmer des Unternehmens auch an der Wahl 
 
 18. die Anschrift des Betriebswahlvorstands.
 
+Für die Bekanntmachung des Wahlausschreibens ist § 24 Abs. 3 und 4 entsprechend anzuwenden.
+
 (2) Wahlgang im Sinne dieses Abschnitts ist
 
 1. die Wahl der Delegierten der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer,
 
 2. die Wahl der Delegierten der leitenden Angestellten.
 
-## Unterabschnitt 3: Wahlvorschläge für
-Delegierte
+## Unterabschnitt 3: Wahlvorschläge für Delegierte
 
 ### § 54 — Einreichung von Wahlvorschlägen
 
@@ -886,6 +1087,8 @@ Delegierte
 1. der in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer muss von einem Zwanzigstel oder 50 der wahlberechtigten in § 3 Abs. 1 Nr. 1 des Gesetzes bezeichneten Arbeitnehmer,
 
 2. der leitenden Angestellten muss von einem Zwanzigstel oder 50 der wahlberechtigten leitenden Angestellten
+
+unterzeichnet sein. Die Wahlvorschläge sind innerhalb von zwei Wochen seit Erlass des Wahlausschreibens für die Wahl der Delegierten beim Betriebswahlvorstand schriftlich einzureichen. Die Anzahl der Bewerberinnen und Bewerber in jedem Wahlvorschlag soll mindestens doppelt so hoch sein wie die Zahl der in dem Wahlgang zu wählenden Delegierten.
 
 (2) In jedem Wahlvorschlag sind die Bewerberinnen und Bewerber in erkennbarer Reihenfolge unter fortlaufender Nummer und unter Angabe von Familienname, Vorname, Geburtsdatum und Art der Beschäftigung aufzuführen. Die schriftliche Zustimmung der Bewerberinnen und Bewerber zur Aufnahme in den Wahlvorschlag und ihre schriftliche Versicherung, dass sie im Fall ihrer Wahl die Wahl annehmen werden, sind beizufügen.
 
@@ -919,6 +1122,8 @@ Delegierte
 
 3. die infolge von Streichungen gemäß § 54 Abs. 4 nicht mehr die erforderliche Zahl von Unterschriften aufweisen,
 
+sind ungültig, wenn der Betriebswahlvorstand sie beanstandet hat und die Mängel nicht innerhalb von drei Arbeitstagen seit der Beanstandung beseitigt worden sind.
+
 ### § 57 — Nachfrist für Wahlvorschläge
 
 (1) Ist nach Ablauf der für die Einreichung von Wahlvorschlägen bestimmten Frist für einen Wahlgang kein gültiger Wahlvorschlag eingereicht, so erlässt der Betriebswahlvorstand unverzüglich eine Bekanntmachung und setzt eine Nachfrist von einer Woche für die Einreichung von Wahlvorschlägen fest. Die Bekanntmachung muss folgende Angaben enthalten:
@@ -939,8 +1144,7 @@ Delegierte
 
 (2) Spätestens zwei Wochen vor dem ersten Tag der Stimmabgabe macht der Betriebswahlvorstand die gültigen Wahlvorschläge, nach Wahlgängen getrennt, in gleicher Weise bekannt wie das Wahlausschreiben für die Wahl der Delegierten. Liegt für einen Wahlgang nur ein gültiger Wahlvorschlag vor, so weist der Betriebswahlvorstand in der Bekanntmachung darauf hin, dass so viele der darin aufgeführten Bewerberinnen und Bewerber in der angegebenen Reihenfolge als gewählt gelten, wie in dem Wahlgang Delegierte zu wählen sind.
 
-## Unterabschnitt 4: Wahl von Delegierten in
-einem Wahlgang auf Grund mehrerer Wahlvorschläge
+## Unterabschnitt 4: Wahl von Delegierten in einem Wahlgang auf Grund mehrerer Wahlvorschläge
 
 ### § 59 — Stimmabgabe, Wahlvorgang
 
@@ -978,11 +1182,9 @@ einem Wahlgang auf Grund mehrerer Wahlvorschläge
 
 (3) Die Reihenfolge der Bewerberinnen und Bewerber innerhalb der einzelnen Wahlvorschläge bestimmt sich nach der Reihenfolge ihrer Benennung.
 
-## Unterabschnitt 5: Ermittlung von Delegierten bei
-Vorliegen nur eines Wahlvorschlags für einen Wahlgang
+## Unterabschnitt 5: Ermittlung von Delegierten bei Vorliegen nur eines Wahlvorschlags für einen Wahlgang
 
-### § 62 — Ermittlung von Delegierten bei Vorliegen nur eines Wahlvorschlags für
-einen Wahlgang
+### § 62 — Ermittlung von Delegierten bei Vorliegen nur eines Wahlvorschlags für einen Wahlgang
 
 (1) Liegt für einen Wahlgang nur ein gültiger Wahlvorschlag vor, so gelten so viele der darin aufgeführten Bewerberinnen und Bewerber in der im Wahlvorschlag angegebenen Reihenfolge als gewählt, wie Delegierte in dem Wahlgang zu wählen sind.
 
@@ -996,11 +1198,17 @@ einen Wahlgang
 
 1. das Wahlausschreiben,
 
-2. für jeden Wahlgang, an dem er teilzunehmen berechtigt ist, gesonderta)die Wahlvorschläge, b)den Stimmzettel und den Wahlumschlag, die Wahlvorschläge, den Stimmzettel und den Wahlumschlag,
+2. für jeden Wahlgang, an dem er teilzunehmen berechtigt ist, gesondert
+
+a) die Wahlvorschläge,
+
+b) den Stimmzettel und den Wahlumschlag,
 
 3. eine vorgedruckte, von der Wählerin oder dem Wähler abzugebende Erklärung, in der gegenüber dem Betriebswahlvorstand zu versichern ist, dass der Stimmzettel persönlich gekennzeichnet worden ist, sowie
 
 4. einen größeren Freiumschlag, der die Anschrift des Betriebswahlvorstands und als Absender den Namen und die Anschrift des Wahlberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
+
+auszuhändigen oder zu übersenden. Der Betriebswahlvorstand soll dem Wahlberechtigten ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (§ 64 Abs. 1) aushändigen oder übersenden. Der Betriebswahlvorstand vermerkt die Aushändigung oder die Übersendung der Unterlagen für jeden Wahlgang gesondert in der Wählerliste.
 
 (2) Wahlberechtigte, von denen dem Betriebswahlvorstand bekannt ist, dass sie im Zeitpunkt der Wahl nach der Eigenart ihres Beschäftigungsverhältnisses voraussichtlich nicht im Betrieb anwesend sein werden (insbesondere im Außendienst, mit Telearbeit und in Heimarbeit Beschäftigte), erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens des Wahlberechtigten bedarf.
 
@@ -1009,6 +1217,8 @@ einen Wahlgang
 1. für Betriebsteile und Kleinstbetriebe, die räumlich weit vom Hauptbetrieb entfernt sind,
 
 2. für den Betrieb, wenn die Mehrheit der Wahlberechtigten zur schriftlichen Stimmabgabe nach Absatz 2 berechtigt ist und die verbleibende Minderheit nicht mehr als insgesamt 25 Wahlberechtigte ausmacht.
+
+Absatz 2 ist entsprechend anzuwenden.
 
 ### § 64 — Verfahren bei der Stimmabgabe
 
@@ -1024,8 +1234,7 @@ einen Wahlgang
 
 (3) Verspätet eingehende Wahlbriefe nimmt der Betriebswahlvorstand mit einem Vermerk über den Zeitpunkt des Eingangs ungeöffnet zu den Wahlunterlagen. Die Wahlbriefe sind einen Monat nach Bekanntgabe des Ergebnisses der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer ungeöffnet zu vernichten, wenn die Wahl nicht angefochten worden ist.
 
-## Unterabschnitt 7: Wahlniederschrift,
-Benachrichtigungen
+## Unterabschnitt 7: Wahlniederschrift, Benachrichtigungen
 
 ### § 65 — Wahlniederschrift
 
@@ -1041,7 +1250,13 @@ Nachdem ermittelt ist, wer als Delegierter gewählt ist, stellt der Betriebswahl
 
 5. den Wahlvorschlag, dessen Bewerberinnen und Bewerber als gewählt gelten (§ 62);
 
-6. für jeden Wahlvorschlag gesondert die Namen und Anschriftena)der gewählten Delegierten,b)der Ersatzdelegierten der gewählten Delegierten, der Ersatzdelegierten in der Reihenfolge ihrer Benennung;
+6. für jeden Wahlvorschlag gesondert die Namen und Anschriften
+
+a) der gewählten Delegierten,
+
+b) der Ersatzdelegierten
+
+in der Reihenfolge ihrer Benennung;
 
 7. besondere während der Wahl eingetretene Zwischenfälle oder sonstige Ereignisse.
 
@@ -1057,8 +1272,7 @@ Nachdem ermittelt ist, wer als Delegierter gewählt ist, stellt der Betriebswahl
 
 Die Vorschriften der Unterabschnitte 1 bis 7 sind nicht anzuwenden, wenn nach den Vorschriften dieser Verordnung oder, unter den in § 50 Abs. 1 bezeichneten Voraussetzungen, nach den Vorschriften der Dritten Wahlordnung zum Mitbestimmungsgesetz Delegierte bereits gewählt sind, deren Amtszeit bei Beginn der Amtszeit der zu wählenden Aufsichtsratsmitglieder der Arbeitnehmer noch nicht beendet ist (§ 13 des Gesetzes).
 
-## Unterabschnitt 1: Delegiertenversammlung,
-Delegiertenliste
+## Unterabschnitt 1: Delegiertenversammlung, Delegiertenliste
 
 ### § 68 — Delegiertenversammlung
 
@@ -1082,8 +1296,7 @@ Delegiertenliste
 
 (3) Vor Beginn der Stimmabgabe soll der Betriebswahlvorstand die Delegiertenliste auf ihre Richtigkeit hin überprüfen. Im Übrigen kann die Delegiertenliste nur bei Schreibfehlern, offenbaren Unrichtigkeiten oder in Erledigung rechtzeitig eingelegter Einsprüche bis vor Beginn der Stimmabgabe berichtigt oder ergänzt werden.
 
-## Unterabschnitt 2: Mitteilung an die
-Delegierten
+## Unterabschnitt 2: Mitteilung an die Delegierten
 
 ### § 71 — Mitteilung an die Delegierten
 
@@ -1113,6 +1326,8 @@ Delegierten
 
 12. die Anschrift des Betriebswahlvorstands.
 
+Die Mitteilung erfolgt schriftlich gegen Empfangsbekenntnis oder durch eingeschriebenen Brief.
+
 (2) Der Betriebswahlvorstand übersendet Kopien der Mitteilung nach Absatz 1 dem Unternehmen und den im Unternehmen vertretenen Gewerkschaften.
 
 (3) Stellt der Betriebswahlvorstand fest, dass die Amtszeit eines Delegierten
@@ -1123,11 +1338,11 @@ Delegierten
 
 3. durch Verlust der Wählbarkeit
 
+vorzeitig beendet (§ 14 Abs. 1 des Gesetzes) oder dass er verhindert (§ 14 Abs. 2 Satz 1 des Gesetzes) ist, so verständigt er den Ersatzdelegierten (§ 14 Abs. 2 Satz 2 des Gesetzes) in gleicher Weise wie die Delegierten.
+
 (4) Stellt ein Delegierter fest, dass er verhindert ist, so teilt er dies dem Betriebswahlvorstand mit.
 
-## Unterabschnitt 3: Wahl mehrerer
-Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang
-auf Grund mehrerer Wahlvorschläge
+## Unterabschnitt 3: Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund mehrerer Wahlvorschläge
 
 ### § 72 — Stimmabgabe, Wahlvorgang
 
@@ -1169,9 +1384,7 @@ auf Grund mehrerer Wahlvorschläge
 
 (4) (weggefallen)
 
-## Unterabschnitt 4: Wahl mehrerer
-Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang
-auf Grund nur eines Wahlvorschlags
+## Unterabschnitt 4: Wahl mehrerer Aufsichtsratsmitglieder der Arbeitnehmer in einem Wahlgang auf Grund nur eines Wahlvorschlags
 
 ### § 75 — Stimmabgabe, Wahlvorgang
 
@@ -1205,8 +1418,7 @@ auf Grund nur eines Wahlvorschlags
 
 Der Betriebswahlvorstand bestimmt so viele Bewerberinnen und Bewerber, wie in dem Wahlgang Aufsichtsratsmitglieder zu wählen sind, nach der Reihenfolge der auf sie entfallenden Stimmenzahlen. Bei Stimmengleichheit entscheidet das Los.
 
-## Unterabschnitt 5: Wahl nur eines
-Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
+## Unterabschnitt 5: Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
 
 ### § 78 — Wahl nur eines Aufsichtsratsmitglieds der Arbeitnehmer in einem Wahlgang
 
@@ -1310,8 +1522,7 @@ Wird die Abberufung eines unternehmensangehörigen Aufsichtsratsmitglieds der Ar
 
 (3) Ist das Aufsichtsratsmitglied, dessen Abberufung beantragt ist, durch Delegierte gewählt worden, so richtet sich das weitere Abberufungsverfahren nach den Vorschriften des Kapitels 3.
 
-## Kapitel 2: Abstimmung über die Abberufung eines in
-unmittelbarer Wahl gewählten Aufsichtsratsmitglieds der Arbeitnehmer
+## Kapitel 2: Abstimmung über die Abberufung eines in unmittelbarer Wahl gewählten Aufsichtsratsmitglieds der Arbeitnehmer
 
 ### § 86 — Abberufungsausschreiben, Wählerliste
 
@@ -1341,6 +1552,8 @@ unmittelbarer Wahl gewählten Aufsichtsratsmitglieds der Arbeitnehmer
 
 11. die Anschrift des Betriebswahlvorstands.
 
+Für die Bekanntmachung des Abberufungsausschreibens ist § 24 Abs. 3 und 4 entsprechend anzuwenden.
+
 (3) Für die Abberufung wird unverzüglich eine Liste der Abstimmungsberechtigten des Betriebs (Wählerliste) aufgestellt. Die §§ 8, 9 und 11 sind entsprechend anzuwenden mit der Maßgabe, dass abweichend von § 8 Abs. 1 Satz 1 eine Trennung der Wählerliste nicht erforderlich ist.
 
 ### § 87 — Abstimmung, Abstimmungsergebnis, Akten
@@ -1355,17 +1568,17 @@ unmittelbarer Wahl gewählten Aufsichtsratsmitglieds der Arbeitnehmer
 
 3. dem Unternehmen
 
+und macht es für die Dauer von zwei Wochen in gleicher Weise wie das Abberufungsausschreiben bekannt.
+
 (3) Auf die im Zusammenhang mit einem Antrag auf Abberufung entstandenen Akten ist § 49 entsprechend anzuwenden.
 
-## Kapitel 3: Abstimmung über die Abberufung eines durch
-Delegierte gewählten Aufsichtsratsmitglieds der Arbeitnehmer
+## Kapitel 3: Abstimmung über die Abberufung eines durch Delegierte gewählten Aufsichtsratsmitglieds der Arbeitnehmer
 
 ### § 88 — Delegiertenliste
 
 Der Betriebswahlvorstand stellt für die Abberufung unverzüglich eine Liste der Delegierten (Delegiertenliste) auf. § 8 Abs. 1 Satz 2 und 3, Abs. 3 und 5, § 69 Abs. 2 und 3 und § 70 sind entsprechend anzuwenden.
 
-### § 89 — Delegiertenversammlung, Mitteilung des Betriebswahlvorstands an die
-Delegierten
+### § 89 — Delegiertenversammlung, Mitteilung des Betriebswahlvorstands an die Delegierten
 
 (1) Die Delegierten stimmen über den Antrag auf Abberufung in einer Versammlung (Delegiertenversammlung) ab. Die Delegiertenversammlung soll innerhalb von sechs Wochen nach der Feststellung, dass ein gültiger Antrag auf Abberufung eines durch Delegierte gewählten Aufsichtsratsmitglieds der Arbeitnehmer vorliegt, stattfinden.
 

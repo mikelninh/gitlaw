@@ -10,29 +10,31 @@
 
 (1) Die Vorschriften dieses Gesetzes gelten für Unternehmen,
 
-1.
+1. denen zur Ausübung bestimmter Tätigkeiten besondere oder ausschließliche Rechte im Sinne des Artikels 86 Abs. 1 des Vertrages zur Gründung der Europäischen Gemeinschaft gewährt werden, oder
 
-2.
+2. die mit Dienstleistungen von allgemeinem wirtschaftlichem Interesse im Sinne des Artikels 86 Abs. 2 des Vertrages zur Gründung der Europäischen Gemeinschaft betraut sind und in Bezug auf diese Dienstleistungen staatliche Ausgleichsleistungen in jedweder Form erhalten, die nicht für einen angemessenen Zeitraum im Rahmen eines offenen, transparenten und nicht diskriminierenden Verfahrens festgesetzt wurden.
 
 (2) Die Vorschriften dieses Gesetzes gelten nicht für Unternehmen,
 
-1.
+1. die neben den Tätigkeiten im Sinne des Absatzes 1 keine weiteren Geschäftstätigkeiten ausüben,
 
-2.
+2. deren Tätigkeit nach Art und Umfang nicht geeignet ist, den Handel zwischen den Mitgliedstaaten der Europäischen Union merklich zu beeinträchtigen, oder
 
-3.
+3. die in den letzten beiden abgeschlossenen Geschäftsjahren Umsatzerlöse von jeweils weniger als 40 Millionen Euro erzielt haben. Für die Ermittlung der Umsatzerlöse gilt § 277 Abs. 1 des Handelsgesetzbuchs. Bei Kreditinstituten tritt an die Stelle des Merkmals der Umsatzerlöse eine Bilanzsumme von 800 Millionen Euro.
 
 ### § 2 — Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes sind
 
-1.
+1. ausschließliche Rechte:
 
-2.
+Rechte zur Ausübung einer Dienstleistung oder sonstigen Tätigkeit in einem bestimmten Gebiet, die aufgrund von Rechts- oder Verwaltungsvorschriften einem einzigen Unternehmen vorbehalten sind;
 
-a)
+2. besondere Rechte:
 
-b)
+a) Rechte zur Ausübung einer Dienstleistung oder sonstigen Tätigkeit in einem bestimmten Gebiet, die aufgrund von Rechts- oder Verwaltungsvorschriften einer auf zwei oder mehr begrenzten Anzahl von Unternehmen vorbehalten sind, ohne dass die zahlenmäßige Begrenzung oder die Auswahl der berechtigten Unternehmen auf objektiven, angemessenen und nicht diskriminierenden Kriterien beruht.
+
+b) Vorteile, die einem oder mehreren Unternehmen nach anderen als solchen Kriterien durch Rechts- oder Verwaltungsvorschriften eingeräumt werden und die Fähigkeit anderer Unternehmen, die gleiche Tätigkeit in demselben Gebiet unter im Wesentlichen gleichen Bedingungen zu leisten, wesentlich beeinträchtigen.
 
 ### § 3 — Rechnungsmäßige Trennung nach Geschäftsbereichen
 
@@ -64,13 +66,13 @@ Rechnungs-, Buchführungs-, Aufzeichnungs-, Aufbewahrungs-, Vorlage- und Auskunf
 
 (1) Ordnungswidrig handelt, wer
 
-1.
+1. entgegen § 3 Abs. 1 Satz 1 ein Konto nicht oder nicht in der vorgeschriebenen Weise führt,
 
-2.
+2. entgegen § 3 Abs. 1 Satz 4 eine Aufzeichnung nicht, nicht richtig oder nicht vollständig führt,
 
-3.
+3. entgegen § 4 Satz 1 eine Aufzeichnung nicht oder nicht mindestens fünf Jahre aufbewahrt oder
 
-4.
+4. einer vollziehbaren Anordnung nach § 5 Satz 1 zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zwanzigtausend Euro geahndet werden.
 

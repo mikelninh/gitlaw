@@ -26,6 +26,8 @@ Die Ausbildung vermittelt das Wissen sowie die berufspraktischen Kenntnisse und 
 
 2. für Tätigkeiten in der Wetterbeobachtung und in der Informationstechnik.
 
+Sie sollen zu verantwortlichem Handeln in einem freiheitlichen, demokratischen und sozialen Rechtsstaat befähigt werden.
+
 ### § 3 — Dienstbehörden, Dienstaufsicht
 
 (1) Für Anwärterinnen und Anwärter, die nach Beendigung der Ausbildung ihren Dienst beim Deutschen Wetterdienst aufnehmen sollen, ist der Deutsche Wetterdienst die Einstellungsbehörde. Er ist für die Ausschreibung der Ausbildungsstellen, für die Durchführung des Auswahlverfahrens sowie für die Betreuung der von ihm eingestellten Anwärterinnen und Anwärter verantwortlich und für diese die zuständige Dienstbehörde. Er entscheidet über eine Verkürzung oder Verlängerung des Vorbereitungsdienstes.
@@ -66,6 +68,8 @@ Die Ausbildung vermittelt das Wissen sowie die berufspraktischen Kenntnisse und 
 
 4. bei Bewerbungen für den Geoinformationsdienst der Bundeswehr einer Psychologin oder einem Psychologen.
 
+Als Mitglieder der Auswahlkommission können auch vergleichbare Soldatinnen und Soldaten oder vergleichbare Tarifbeschäftigte bestellt werden, sofern sie über entsprechende Kenntnisse verfügen. Bei der Besetzung der Auswahlkommission werden Frauen und Männer in einem ausgewogenen Verhältnis berücksichtigt. Die Einstellungsbehörden bestellen aus ihrem Bereich die Mitglieder der Auswahlkommission und eine ausreichende Zahl von Ersatzmitgliedern für die Dauer von vier Jahren. Wiederbestellung ist zulässig.
+
 (5) Die Mitglieder der Auswahlkommission sind in dieser Funktion unabhängig und nicht weisungsgebunden. Die Auswahlkommission entscheidet mit Stimmenmehrheit. Stimmenthaltung ist nicht zulässig. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag.
 
 (6) Bei Bedarf können mehrere Auswahlkommissionen eingerichtet werden. In diesem Fall ist sicherzustellen, dass in allen Auswahlverfahren die gleichen Bewertungs- und Auswahlmaßstäbe angelegt werden.
@@ -85,6 +89,27 @@ Erholungsurlaub wird in Absprache mit der oder dem jeweiligen Ausbildungsbeauftr
 Der Deutsche Wetterdienst führt über jede Anwärterin und jeden Anwärter eine Ausbildungsakte. Darin aufzunehmen sind der Ausbildungsplan sowie die Bewertungen der Leistungen in den Leistungsnachweisen und der berufspraktischen Ausbildung.
 
 ### § 9 — Bewertung der Leistungen
+
+(1) Die Leistungen der Anwärterinnen und Anwärter werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahlen | Note | Erläuterung |
+| --- | --- | --- | --- |
+| 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 93,69 bis 87,50 | 14 |  |  |
+| 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 83,39 bis 79,20 | 12 |  |  |
+| 79,19 bis 75,00 | 11 |  |  |
+| 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 70,89 bis 66,70 | 9 |  |  |
+| 66,69 bis 62,50 | 8 |  |  |
+| 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 58,39 bis 54,20 | 6 |  |  |
+| 54,19 bis 50,00 | 5 |  |  |
+| 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 41,69 bis 33,40 | 3 |  |  |
+| 33,39 bis 25,00 | 2 |  |  |
+| 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 12,49 bis 0,00 | 0 |  |  |
 
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung und Klarheit der Darstellung sowie das Ausdrucksvermögen zu berücksichtigen.
 
@@ -130,6 +155,8 @@ Der Deutsche Wetterdienst führt über jede Anwärterin und jeden Anwärter eine
 
 5. fachspezifisches Englisch.
 
+Einzelheiten regeln der Ausbildungsrahmenplan und die Lehrpläne.
+
 ### § 13 — Berufspraktische Ausbildung
 
 (1) Während der berufspraktischen Ausbildung sollen die Anwärterinnen und Anwärter die wesentlichen Aufgaben des mittleren Wetterdienstes des Bundes unter Anleitung oder selbständig wahrnehmen.
@@ -151,6 +178,8 @@ Der Deutsche Wetterdienst führt über jede Anwärterin und jeden Anwärter eine
 4. Anwendungen in der Informationstechnik und
 
 5. kurze schriftliche oder mündliche Leistungstests.
+
+Das Nähere regelt der Ausbildungsrahmenplan.
 
 (2) Wer an einem Leistungsnachweis nicht teilnehmen kann, erhält Gelegenheit, ihn zu einem späteren Zeitpunkt nachzuholen. Ist der Leistungsnachweis nicht spätestens einen Tag vor der schriftlichen Abschlussprüfung nachgeholt worden, gilt er als mit null Rangpunkten bewertet.
 
@@ -180,9 +209,21 @@ Der Deutsche Wetterdienst richtet ein Prüfungsamt ein, das die Laufbahnprüfung
 
 1. einer Beamtin oder einem Beamten des höheren Dienstes des Deutschen Wetterdienstes als Vorsitzender oder Vorsitzendem oder, wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Geoinformationsdienst der Bundeswehr vorgesehen sind, aus einer Beamtin oder einem Beamten des höheren Dienstes des Geoinformationsdienstes der Bundeswehr als Vorsitzender oder Vorsitzendem,
 
-2. je einer Beamtin oder einem Beamten des gehobenen Dienstes a)des Deutschen Wetterdienstes undb)des Geoinformationsdienstes der Bundeswehr sowie des Deutschen Wetterdienstes und des Geoinformationsdienstes der Bundeswehr sowie
+2. je einer Beamtin oder einem Beamten des gehobenen Dienstes
 
-3. zwei Beamtinnen oder Beamten des mittleren Dienstes, und zwar: a)je einer Beamtin oder einem Beamten des Deutschen Wetterdienstes und des Geoinformationsdienstes der Bundeswehr,b)wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Deutschen Wetterdienst vorgesehen sind: zwei Beamtinnen oder Beamten des Deutschen Wetterdienstes,c)wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Geoinformationsdienst der Bundeswehr vorgesehen sind: zwei Beamtinnen oder Beamten des Geoinformationsdienstes der Bundeswehr. je einer Beamtin oder einem Beamten des Deutschen Wetterdienstes und des Geoinformationsdienstes der Bundeswehr, wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Deutschen Wetterdienst vorgesehen sind: zwei Beamtinnen oder Beamten des Deutschen Wetterdienstes, wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Geoinformationsdienst der Bundeswehr vorgesehen sind: zwei Beamtinnen oder Beamten des Geoinformationsdienstes der Bundeswehr.
+a) des Deutschen Wetterdienstes und
+
+b) des Geoinformationsdienstes der Bundeswehr sowie
+
+3. zwei Beamtinnen oder Beamten des mittleren Dienstes, und zwar:
+
+a) je einer Beamtin oder einem Beamten des Deutschen Wetterdienstes und des Geoinformationsdienstes der Bundeswehr,
+
+b) wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Deutschen Wetterdienst vorgesehen sind: zwei Beamtinnen oder Beamten des Deutschen Wetterdienstes,
+
+c) wenn ausschließlich Anwärterinnen oder Anwärter geprüft werden, die für eine spätere Verwendung beim Geoinformationsdienst der Bundeswehr vorgesehen sind: zwei Beamtinnen oder Beamten des Geoinformationsdienstes der Bundeswehr.
+
+Als Mitglieder einer Prüfungskommission können auch vergleichbare Soldatinnen und Soldaten oder vergleichbare Tarifbeschäftigte bestellt werden, sofern sie über entsprechende Kenntnisse verfügen. Die Spitzenorganisationen der Gewerkschaften und die Berufsverbände des öffentlichen Dienstes können geeignete Personen vorschlagen. Bei der Besetzung der Prüfungskommission werden Frauen und Männer in einem ausgewogenen Verhältnis berücksichtigt. Die Mitglieder und Ersatzmitglieder werden vom Prüfungsamt für die Dauer von höchstens drei Jahren bestellt. Wiederbestellung ist zulässig.
 
 (3) Aus dem Kreis der Prüfungskommission wird eine Vertretung der oder des Vorsitzenden gewählt.
 
@@ -286,6 +327,8 @@ Der Deutsche Wetterdienst richtet ein Prüfungsamt ein, das die Laufbahnprüfung
 
 2. in der mündlichen Abschlussprüfung nicht mindestens die Durchschnittsrangpunktzahl 5 erreicht haben,
 
+können die jeweilige Prüfung einmal wiederholen. In begründeten Ausnahmefällen kann die oberste Dienstbehörde eine zweite Wiederholung zulassen. Absatz 1 gilt entsprechend.
+
 (3) Die Rangpunkte, die bei der Wiederholung erreicht werden, ersetzen die zuvor erreichten.
 
 (4) Ist auch die letztmalige Wiederholung erfolglos, ist der Vorbereitungsdienst beendet.
@@ -331,6 +374,8 @@ Der Deutsche Wetterdienst richtet ein Prüfungsamt ein, das die Laufbahnprüfung
 4. das Protokoll über die mündliche Abschlussprüfung und
 
 5. eine Kopie des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung.
+
+Die Prüfungsakten werden nach Beendigung des Vorbereitungsdienstes zu den Ausbildungsakten genommen und beim Deutschen Wetterdienst mindestens fünf und höchstens zehn Jahre aufbewahrt.
 
 (2) Nach Bekanntgabe des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung ist den Betroffenen auf Antrag Einsicht in ihre Prüfungsakten zu gewähren. Die Einsichtnahme ist in der jeweiligen Akte zu vermerken.
 

@@ -25,6 +25,8 @@ Gesundheitliche Schädigungen im Sinne des § 3 Absatz 6 Satz 1 des Verwaltungsr
 
 2. posttraumatische Belastungsstörungen.
 
+Liegt ein schädigendes Ereignis nach § 1 Nummer 2 vor, sind auch angst- oder furchtbezogene Störungen sowie somatische Belastungsstörungen oder Störungen der Körpererfahrung jeweils gesundheitliche Schädigungen im Sinne des § 3 Absatz 6 Satz 1 des Verwaltungsrechtlichen Rehabilitierungsgesetzes.
+
 ### § 3 — Inkrafttreten
 
 Diese Verordnung tritt mit Wirkung vom 1. Juli 2025 in Kraft.

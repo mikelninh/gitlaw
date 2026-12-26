@@ -2,11 +2,170 @@
 
 **Abkürzung:** BeamtVG
 **Ausfertigungsdatum:** 1976-08-24
-**Stand:** Neugefasst durch Bek. v. 24.2.2010 I 150;
+**Stand:** zuletzt geändert durch Art. 11 G v. 27.2.2025 I Nr. 72
+**Hinweis:** Neugefasst durch Bek. v. 24.2.2010 I 150;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Geltungsbereich |
+| § 1a | Lebenspartnerschaft |
+| § 2 | Arten der Versorgung |
+| § 3 | Regelung durch Gesetz |
+| Abschnitt 2 |  |
+| Ruhegehalt, Unterhaltsbeitrag |  |
+| § 4 | Entstehen und Berechnung des Ruhegehalts |
+| § 5 | Ruhegehaltfähige Dienstbezüge |
+| § 6 | Regelmäßige ruhegehaltfähige Dienstzeit |
+| § 6a | Zeiten im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung |
+| § 7 | Erhöhung der ruhegehaltfähigen Dienstzeit |
+| § 8 | Berufsmäßiger Wehrdienst und vergleichbare Zeiten |
+| § 9 | Nichtberufsmäßiger Wehrdienst und vergleichbare Zeiten |
+| § 10 | Zeiten im privatrechtlichen Arbeitsverhältnis im öffentlichen Dienst |
+| § 11 | Sonstige Zeiten |
+| § 12 | Ausbildungszeiten |
+| § 12a | Nicht zu berücksichtigende Zeiten |
+| § 12b | Zeiten in dem in Artikel 3 des Einigungsvertrages genannten Gebiet |
+| § 13 | Zurechnungszeit und Zeit gesundheitsschädigender Verwendung |
+| § 14 | Höhe des Ruhegehalts |
+| § 14a | Vorübergehende Erhöhung des Ruhegehaltssatzes |
+| § 15 | Unterhaltsbeitrag für entlassene Beamte auf Lebenszeit und auf Probe |
+| § 15a | Beamte auf Zeit und auf Probe in leitender Funktion |
+| Abschnitt 3 |  |
+| Hinterbliebenenversorgung |  |
+| § 16 | Allgemeines |
+| § 17 | Bezüge für den Sterbemonat |
+| § 18 | Sterbegeld |
+| § 19 | Witwengeld |
+| § 20 | Höhe des Witwengeldes |
+| § 21 | Witwenabfindung |
+| § 22 | Unterhaltsbeitrag für nicht witwengeldberechtigte Witwen und frühere Ehefrauen |
+| § 23 | Waisengeld |
+| § 24 | Höhe des Waisengeldes |
+| § 25 | Zusammentreffen von Witwengeld, Waisengeld und Unterhaltsbeiträgen |
+| § 26 | Unterhaltsbeitrag für Hinterbliebene von Beamten auf Lebenszeit und auf Probe |
+| § 27 | Beginn der Zahlungen |
+| § 28 | Witwerversorgung |
+| Abschnitt 4 |  |
+| Bezüge bei Verschollenheit |  |
+| § 29 | Zahlung der Bezüge |
+| Abschnitt 5 |  |
+| Unfallfürsorge |  |
+| § 30 | Allgemeines |
+| § 31 | Dienstunfall |
+| § 31a | Einsatzversorgung |
+| § 32 | Erstattung von Sachschäden und besonderen Aufwendungen |
+| § 33 | Heilverfahren |
+| § 34 | Pflegekosten |
+| § 35 | Unfallausgleich |
+| § 36 | Unfallruhegehalt |
+| § 37 | Erhöhtes Unfallruhegehalt |
+| § 38 | Unterhaltsbeitrag für frühere Beamte und frühere Ruhestandsbeamte |
+| § 38a | Unterhaltsbeitrag bei Schädigung eines ungeborenen Kindes |
+| § 39 | Unfall-Hinterbliebenenversorgung |
+| § 40 | Unterhaltsbeitrag für Verwandte der aufsteigenden Linie |
+| § 41 | Unterhaltsbeitrag für Hinterbliebene |
+| § 42 | Höchstgrenzen der Hinterbliebenenversorgung |
+| § 43 | Einmalige Unfallentschädigung und einmalige Entschädigung |
+| § 43a | Schadensausgleich in besonderen Fällen |
+| § 44 | Nichtgewährung von Unfallfürsorge |
+| § 45 | Meldung und Untersuchungsverfahren |
+| § 46 | Begrenzung der Unfallfürsorgeansprüche |
+| § 46a | (weggefallen) |
+| Abschnitt 6 |  |
+| Übergangsgeld, Ausgleich |  |
+| § 47 | Übergangsgeld |
+| § 47a | Übergangsgeld für entlassene politische Beamte |
+| § 48 | Ausgleich bei besonderen Altersgrenzen |
+| Abschnitt 7 |  |
+| Gemeinsame Vorschriften |  |
+| § 49 | Festsetzung und Zahlung der Versorgungsbezüge, Versorgungsauskunft |
+| § 50 | Familienzuschlag und Ausgleichsbetrag |
+| § 50a | Kindererziehungszuschlag |
+| § 50b | Kindererziehungsergänzungszuschlag |
+| § 50c | Kinderzuschlag zum Witwengeld |
+| § 50d | Pflege- und Kinderpflegeergänzungszuschlag |
+| § 50e | Vorübergehende Gewährung von Zuschlägen |
+| § 50f | Abzug für Pflegeleistungen |
+| § 51 | Abtretung, Verpfändung, Aufrechnungs- und Zurückbehaltungsrecht |
+| § 52 | Rückforderung von Versorgungsbezügen |
+| § 53 | Zusammentreffen von Versorgungsbezügen mit Erwerbs- und Erwerbsersatzeinkommen |
+| § 53a | Zusammentreffen von Versorgungsbezügen mit Altersgeld, Witwenaltersgeld oder Waisenaltersgeld |
+| § 54 | Zusammentreffen mehrerer Versorgungsbezüge |
+| § 55 | Zusammentreffen von Versorgungsbezügen mit Renten |
+| § 55a | Zusammentreffen von Versorgungsbezügen mit Versorgungsabfindungen |
+| § 56 | Zusammentreffen von Versorgungsbezügen mit einer laufenden Alterssicherungsleistung aus zwischenstaatlicher oder überstaatlicher Verwendung |
+| § 57 | Kürzung der Versorgungsbezüge nach der Ehescheidung |
+| § 58 | Abwendung der Kürzung der Versorgungsbezüge |
+| § 59 | Erlöschen der Versorgungsbezüge wegen Verurteilung |
+| § 60 | Erlöschen der Versorgungsbezüge bei Ablehnung einer erneuten Berufung |
+| § 61 | Erlöschen der Witwen- und Waisenversorgung |
+| § 62 | Anzeigepflicht |
+| § 62a | Versorgungsbericht, Mitteilungspflichten |
+| § 63 | Gleichstellungen |
+| Abschnitt 8 |  |
+| Sondervorschriften |  |
+| § 64 | Entzug von Hinterbliebenenversorgung |
+| § 65 | Nichtberücksichtigung der Versorgungsbezüge |
+| Abschnitt 9 |  |
+| Versorgung besonderer Beamtengruppen |  |
+| § 66 | Beamte auf Zeit |
+| § 67 | Professoren an Hochschulen, Hochschuldozenten, Oberassistenten, Oberingenieure, Wissenschaftliche und Künstlerische Assistenten mit Bezügen nach § 77 Abs. 2 des Bundesbesoldungsgesetzes sowie Professoren und hauptberufliche Leiter und Mitglieder von Leitungsgremien an Hochschulen mit Bezügen nach der Bundesbesoldungsordnung W |
+| § 68 | Ehrenbeamte |
+| Abschnitt 10 |  |
+| Übergangsvorschriften |  |
+| § 69 | Anwendung bisherigen und neuen Rechts für am 1. Januar 1977 vorhandene Versorgungsempfänger |
+| § 69a | Anwendung bisherigen und neuen Rechts für am 1. Januar 1992 vorhandene Versorgungsempfänger |
+| § 69b | Übergangsregelungen für vor dem 1. Juli 1997 eingetretene Versorgungsfälle |
+| § 69c | Übergangsregelungen für vor dem 1. Januar 1999 eingetretene Versorgungsfälle und für am 1. Januar 1999 vorhandene Beamte |
+| § 69d | Übergangsregelungen für vor dem 1. Januar 2001 eingetretene Versorgungsfälle und für am 1. Januar 2001 vorhandene Beamte und Versorgungsempfänger |
+| § 69e | Übergangsregelungen aus Anlass des Versorgungsänderungsgesetzes 2001 sowie des Dienstrechtsneuordnungsgesetzes |
+| § 69f | Übergangsregelungen zur Berücksichtigung von Hochschulausbildungszeiten |
+| § 69g | Versorgungsüberleitungsregelungen aus Anlass des Dienstrechtsneuordnungsgesetzes |
+| § 69h | Übergangsregelungen zur Anhebung des Ruhestandseintrittsalters |
+| § 69i | Übergangsregelung aus Anlass des Einsatzversorgungs-Verbesserungsgesetzes und des Bundeswehr-Attraktivitätssteigerungsgesetzes |
+| § 69j | Übergangsregelung aus Anlass des Professorenbesoldungsneuregelungsgesetzes |
+| § 69k | Übergangsregelung aus Anlass des Gesetzes zur Änderung des Versorgungsrücklagegesetzes und weiterer dienstrechtlicher Vorschriften |
+| § 69l | Übergangsregelung zu § 55 |
+| § 69m | Übergangsregelung aus Anlass des Besoldungsstrukturenmodernisierungsgesetzes |
+| § 69n | Übergangsregelung aus Anlass der Einführung der Ruhegehaltfähigkeit von Stellenzulagen |
+| § 69o | Übergangsregelung zu Unfallfürsorgeleistungen |
+| Abschnitt 11 |  |
+| Anpassung der Versorgungsbezüge |  |
+| § 70 | Allgemeine Anpassung |
+| § 71 | Erhöhung der Versorgungsbezüge |
+| § 72 | Sonderzahlung zur Abmilderung der Folgen gestiegener Verbraucherpreise im Jahr 2023 |
+| §§ 73 bis 76 | (weggefallen) |
+| Abschnitt 12 |  |
+| (weggefallen) |  |
+| Abschnitt 13 |  |
+| Übergangsvorschriften alten Rechts |  |
+| § 84 | Ruhegehaltfähige Dienstzeit |
+| § 85 | Ruhegehaltssatz für am 31. Dezember 1991 vorhandene Beamte |
+| § 85a | Erneute Berufung in das Beamtenverhältnis |
+| § 86 | Hinterbliebenenversorgung |
+| § 87 | Unfallfürsorge |
+| § 88 | Abfindung |
+| § 89 | (weggefallen) |
+| § 90 | Zusammentreffen von Versorgungsbezügen mit Versorgung aus zwischenstaatlicher und überstaatlicher Verwendung |
+| § 91 | Hochschullehrer, Wissenschaftliche Assistenten und Lektoren |
+| §§ 92 bis 104 | (weggefallen) |
+| Abschnitt 14 |  |
+| Schlussvorschriften |  |
+| § 105 | Außerkrafttreten |
+| § 106 | Verweisung auf aufgehobene Vorschriften |
+| § 107 | Ermächtigung zum Erlass von Rechtsverordnungen und Verwaltungsvorschriften |
+| § 107a | Überleitungsregelungen aus Anlaß der Herstellung der Einheit Deutschlands |
+| § 107b | Verteilung der Versorgungslasten |
+| § 107c | Verteilung der Versorgungslasten bei erneuter Berufung in ein öffentlich-rechtliches Dienstverhältnis in dem in Artikel 3 des Einigungsvertrages genannten Gebiet |
+| § 107d | Befristete Ausnahme für Verwendungseinkommen |
+| § 107e | Sonderregelungen zur Bewältigung der COVID-19-Pandemie |
+| § 108 | Anwendungsbereich in den Ländern |
+| § 109 | (Inkrafttreten) |
 
 ## Abschnitt 1: Allgemeine Vorschriften
 
@@ -80,6 +239,8 @@ Versorgungsbezüge sind
 
 2. infolge Krankheit, Verwundung oder sonstiger Beschädigung, die er sich ohne grobes Verschulden bei Ausübung oder aus Veranlassung des Dienstes zugezogen hat, dienstunfähig geworden ist.
 
+Die Dienstzeit wird vom Zeitpunkt der ersten Berufung in das Beamtenverhältnis ab gerechnet und nur berücksichtigt, sofern sie ruhegehaltfähig ist; § 6 Absatz 1 Satz 3 und 4 ist insoweit nicht anzuwenden. Zeiten, die kraft gesetzlicher Vorschrift als ruhegehaltfähig gelten oder nach § 10 als ruhegehaltfähige Dienstzeit berücksichtigt werden, sind einzurechnen; Satz 2 zweiter Halbsatz gilt entsprechend. Satz 3 gilt nicht für Zeiten, die der Beamte vor dem 3. Oktober 1990 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet zurückgelegt hat.
+
 (2) Der Anspruch auf Ruhegehalt entsteht mit dem Beginn des Ruhestandes, in den Fällen des § 4 des Bundesbesoldungsgesetzes nach Ablauf der Zeit, für die Dienstbezüge gewährt werden.
 
 (3) Das Ruhegehalt wird auf der Grundlage der ruhegehaltfähigen Dienstbezüge und der ruhegehaltfähigen Dienstzeit berechnet.
@@ -95,6 +256,8 @@ Versorgungsbezüge sind
 3. sonstige Dienstbezüge, die im Besoldungsrecht als ruhegehaltfähig bezeichnet sind,
 
 4. Leistungsbezüge nach § 33 Abs. 1 des Bundesbesoldungsgesetzes, soweit sie nach § 33 Abs. 3 des Bundesbesoldungsgesetzes ruhegehaltfähig sind oder auf Grund der nach § 33 Absatz 4 des Bundesbesoldungsgesetzes erlassenen Rechtsverordnungen für ruhegehaltfähig erklärt wurden,
+
+die dem Beamten in den Fällen der Nummern 1 und 3 zuletzt zugestanden haben oder in den Fällen der Nummer 2 nach dem Besoldungsrecht zustehen würden; sie werden mit dem Faktor 0,9901 vervielfältigt. Bei Teilzeitbeschäftigung und Beurlaubung ohne Dienstbezüge (Freistellung) gelten als ruhegehaltfähige Dienstbezüge die dem letzten Amt entsprechenden vollen ruhegehaltfähigen Dienstbezüge. Satz 2 gilt entsprechend bei eingeschränkter Verwendung eines Beamten wegen begrenzter Dienstfähigkeit nach § 45 des Bundesbeamtengesetzes. § 78 des Bundesbesoldungsgesetzes ist nicht anzuwenden.
 
 (2) Ist der Beamte wegen Dienstunfähigkeit auf Grund eines Dienstunfalls im Sinne des § 31 in den Ruhestand versetzt worden, so ist das Grundgehalt der nach Absatz 1 Satz 1 Nr. 1, Absatz 3 oder 5 maßgebenden Besoldungsgruppe nach der Stufe zugrunde zu legen, die er bis zum Eintritt in den Ruhestand wegen Erreichens der Altersgrenze hätte erreichen können.
 
@@ -118,11 +281,17 @@ Versorgungsbezüge sind
 
 4. einer ehrenamtlichen Tätigkeit,
 
-5. einer Beurlaubung ohne Dienstbezüge; Zeiten einer Beurlaubung ohne Dienstbezüge, die keine Zeiten im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung sind, können berücksichtigt werden, wenn a)spätestens bei Beendigung des Urlaubs schriftlich oder elektronisch anerkannt worden ist, dass dieser dienstlichen Interessen oder öffentlichen Belangen dient, undb)der Beamte für die Dauer der Beurlaubung einen Versorgungszuschlag zahlt, sofern gesetzlich nichts anderes bestimmt ist; der Versorgungszuschlag beträgt 30 Prozent der ohne Beurlaubung zustehenden ruhegehaltfähigen Dienstbezüge, wobei Leistungsbezüge nach § 5 Absatz 1 Nummer 4 von Anfang an in voller Höhe zu berücksichtigen sind; das Bundesministerium des Innern, für Bau und Heimat kann Ausnahmen zulassen, spätestens bei Beendigung des Urlaubs schriftlich oder elektronisch anerkannt worden ist, dass dieser dienstlichen Interessen oder öffentlichen Belangen dient, und der Beamte für die Dauer der Beurlaubung einen Versorgungszuschlag zahlt, sofern gesetzlich nichts anderes bestimmt ist; der Versorgungszuschlag beträgt 30 Prozent der ohne Beurlaubung zustehenden ruhegehaltfähigen Dienstbezüge, wobei Leistungsbezüge nach § 5 Absatz 1 Nummer 4 von Anfang an in voller Höhe zu berücksichtigen sind; das Bundesministerium des Innern, für Bau und Heimat kann Ausnahmen zulassen,
+5. einer Beurlaubung ohne Dienstbezüge; Zeiten einer Beurlaubung ohne Dienstbezüge, die keine Zeiten im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung sind, können berücksichtigt werden, wenn
+
+a) spätestens bei Beendigung des Urlaubs schriftlich oder elektronisch anerkannt worden ist, dass dieser dienstlichen Interessen oder öffentlichen Belangen dient, und
+
+b) der Beamte für die Dauer der Beurlaubung einen Versorgungszuschlag zahlt, sofern gesetzlich nichts anderes bestimmt ist; der Versorgungszuschlag beträgt 30 Prozent der ohne Beurlaubung zustehenden ruhegehaltfähigen Dienstbezüge, wobei Leistungsbezüge nach § 5 Absatz 1 Nummer 4 von Anfang an in voller Höhe zu berücksichtigen sind; das Bundesministerium des Innern, für Bau und Heimat kann Ausnahmen zulassen,
 
 6. eines schuldhaften Fernbleibens vom Dienst unter Verlust der Dienstbezüge,
 
 7. für die eine Abfindung aus öffentlichen Mitteln gewährt ist.
+
+Zeiten einer Teilzeitbeschäftigung sind nur zu dem Teil ruhegehaltfähig, der dem Verhältnis der ermäßigten zur regelmäßigen Arbeitszeit entspricht; Zeiten einer Altersteilzeit nach § 93 des Bundesbeamtengesetzes sowie nach entsprechenden Bestimmungen für Richter sind zu neun Zehnteln der Arbeitszeit ruhegehaltfähig, die der Bemessung der ermäßigten Arbeitszeit während der Altersteilzeit zugrunde gelegt worden ist. Zeiten der eingeschränkten Verwendung eines Beamten wegen begrenzter Dienstfähigkeit nach § 45 des Bundesbeamtengesetzes sind nur zu dem Teil ruhegehaltfähig, der dem Verhältnis der ermäßigten zur regelmäßigen Arbeitszeit entspricht, mindestens im Umfang des § 13 Abs. 1 Satz 1.
 
 (2) Nicht ruhegehaltfähig sind Dienstzeiten
 
@@ -130,7 +299,13 @@ Versorgungsbezüge sind
 
 2. in einem Beamtenverhältnis auf Probe oder auf Widerruf, wenn der Beamte entlassen worden ist, weil er eine Handlung begangen hat, die bei einem Beamten auf Lebenszeit mindestens eine Kürzung der Dienstbezüge zur Folge hätte,
 
-3. in einem Beamtenverhältnis, das durch Entlassung auf Antrag des Beamten beendet worden ist,a)wenn ihm ein Verfahren mit der Folge des Verlustes der Beamtenrechte oder der Entfernung aus dem Dienst drohte oderb)wenn der Beamte den Antrag gestellt hat, um einer drohenden Entlassung nach Nummer 2 zuvorzukommen. wenn ihm ein Verfahren mit der Folge des Verlustes der Beamtenrechte oder der Entfernung aus dem Dienst drohte oder wenn der Beamte den Antrag gestellt hat, um einer drohenden Entlassung nach Nummer 2 zuvorzukommen.
+3. in einem Beamtenverhältnis, das durch Entlassung auf Antrag des Beamten beendet worden ist,
+
+a) wenn ihm ein Verfahren mit der Folge des Verlustes der Beamtenrechte oder der Entfernung aus dem Dienst drohte oder
+
+b) wenn der Beamte den Antrag gestellt hat, um einer drohenden Entlassung nach Nummer 2 zuvorzukommen.
+
+Die oberste Dienstbehörde kann Ausnahmen zulassen.
 
 (3) Der im Beamtenverhältnis zurückgelegten Dienstzeit stehen gleich
 
@@ -158,6 +333,8 @@ Die ruhegehaltfähige Dienstzeit nach § 6 erhöht sich um die Zeit, die
 
 2. im einstweiligen Ruhestand zurückgelegt worden ist, bis zu drei Jahren, wenn die Versetzung in den einstweiligen Ruhestand nach dem 31. Dezember 2011 erfolgt ist.
 
+§ 6 Abs. 1 Satz 2 Nr. 5 und 6 und Abs. 2 gilt entsprechend, für die Anwendung des Satzes 1 Nr. 1 außerdem § 6 Abs. 1 Satz 2 Nr. 7.
+
 ### § 8 — Berufsmäßiger Wehrdienst und vergleichbare Zeiten
 
 (1) Als ruhegehaltfähig gilt die Dienstzeit, in der ein Beamter vor der Berufung in das Beamtenverhältnis berufsmäßig im Dienst der Bundeswehr, der Nationalen Volksarmee der ehemaligen Deutschen Demokratischen Republik oder im Vollzugsdienst der Polizei gestanden hat.
@@ -184,15 +361,29 @@ Als ruhegehaltfähig sollen auch folgende Zeiten berücksichtigt werden, in dene
 
 2. Zeiten einer für die Laufbahn des Beamten förderlichen Tätigkeit.
 
+Der Tätigkeit im Dienst eines öffentlich-rechtlichen Dienstherrn steht die Tätigkeit im Dienst von Einrichtungen gleich, die von mehreren der im Satz 1 bezeichneten Dienstherren durch Staatsvertrag oder Verwaltungsabkommen zur Erfüllung oder Koordinierung ihnen obliegender hoheitsrechtlicher Aufgaben geschaffen worden sind. Zeiten mit einer geringeren als der regelmäßigen Arbeitszeit dürfen nur zu dem Teil als ruhegehaltfähig berücksichtigt werden, der dem Verhältnis der tatsächlichen zur regelmäßigen Arbeitszeit entspricht.
+
 ### § 11 — Sonstige Zeiten
 
 Die Zeit, während der ein Beamter vor der Berufung in das Beamtenverhältnis
 
-1. a)als Rechtsanwalt oder Verwaltungsrechtsrat oder als Beamter oder Notar, der ohne Ruhegehaltsberechtigung nur Gebühren bezieht, oderb)hauptberuflich im Dienst öffentlich-rechtlicher Religionsgesellschaften oder ihrer Verbände (Artikel 140 des Grundgesetzes) oder im öffentlichen oder nichtöffentlichen Schuldienst oderc)hauptberuflich im Dienst der Fraktionen des Bundestages oder der Landtage oder kommunaler Vertretungskörperschaften oderd)hauptberuflich im Dienst von kommunalen Spitzenverbänden oder ihren Landesverbänden sowie von Spitzenverbänden der Sozialversicherung oder ihren Landesverbänden als Rechtsanwalt oder Verwaltungsrechtsrat oder als Beamter oder Notar, der ohne Ruhegehaltsberechtigung nur Gebühren bezieht, oder hauptberuflich im Dienst öffentlich-rechtlicher Religionsgesellschaften oder ihrer Verbände (Artikel 140 des Grundgesetzes) oder im öffentlichen oder nichtöffentlichen Schuldienst oder hauptberuflich im Dienst der Fraktionen des Bundestages oder der Landtage oder kommunaler Vertretungskörperschaften oder hauptberuflich im Dienst von kommunalen Spitzenverbänden oder ihren Landesverbänden sowie von Spitzenverbänden der Sozialversicherung oder ihren Landesverbänden tätig gewesen ist oder
+1. a) als Rechtsanwalt oder Verwaltungsrechtsrat oder als Beamter oder Notar, der ohne Ruhegehaltsberechtigung nur Gebühren bezieht, oder
+
+b) hauptberuflich im Dienst öffentlich-rechtlicher Religionsgesellschaften oder ihrer Verbände (Artikel 140 des Grundgesetzes) oder im öffentlichen oder nichtöffentlichen Schuldienst oder
+
+c) hauptberuflich im Dienst der Fraktionen des Bundestages oder der Landtage oder kommunaler Vertretungskörperschaften oder
+
+d) hauptberuflich im Dienst von kommunalen Spitzenverbänden oder ihren Landesverbänden sowie von Spitzenverbänden der Sozialversicherung oder ihren Landesverbänden
+
+tätig gewesen ist oder
 
 2. hauptberuflich im ausländischen öffentlichen Dienst gestanden hat oder
 
-3. a)auf wissenschaftlichem, künstlerischem, technischem oder wirtschaftlichem Gebiet besondere Fachkenntnisse erworben hat, die die notwendige Voraussetzung für die Wahrnehmung seines Amtes bilden, oderb)als Entwicklungshelfer im Sinne des Entwicklungshelfer-Gesetzes tätig gewesen ist, auf wissenschaftlichem, künstlerischem, technischem oder wirtschaftlichem Gebiet besondere Fachkenntnisse erworben hat, die die notwendige Voraussetzung für die Wahrnehmung seines Amtes bilden, oder als Entwicklungshelfer im Sinne des Entwicklungshelfer-Gesetzes tätig gewesen ist,
+3. a) auf wissenschaftlichem, künstlerischem, technischem oder wirtschaftlichem Gebiet besondere Fachkenntnisse erworben hat, die die notwendige Voraussetzung für die Wahrnehmung seines Amtes bilden, oder
+
+b) als Entwicklungshelfer im Sinne des Entwicklungshelfer-Gesetzes tätig gewesen ist,
+
+kann als ruhegehaltfähige Dienstzeit berücksichtigt werden, die Zeit nach Nummer 1 Buchstabe a und Nr. 3 jedoch höchstens bis zur Hälfte und in der Regel nicht über zehn Jahre hinaus.
 
 ### § 12 — Ausbildungszeiten
 
@@ -201,6 +392,8 @@ Die Zeit, während der ein Beamter vor der Berufung in das Beamtenverhältnis
 1. der außer der allgemeinen Schulbildung vorgeschriebenen Ausbildung (Fachschul-, Hochschul- und praktische Ausbildung, Vorbereitungsdienst, übliche Prüfungszeit),
 
 2. einer praktischen hauptberuflichen Tätigkeit, die für die Übernahme in das Beamtenverhältnis vorgeschrieben ist,
+
+kann als ruhegehaltfähige Dienstzeit berücksichtigt werden, die Zeit einer Fachschulausbildung einschließlich der Prüfungszeit bis zu 1 095 Tagen und die Zeit einer Hochschulausbildung einschließlich der Prüfungszeit bis zu 855 Tagen, insgesamt höchstens bis zu 1 095 Tagen. Wird die allgemeine Schulbildung durch eine andere Art der Ausbildung ersetzt, so steht diese der Schulbildung gleich. Zum Zeitpunkt des Ruhestandseintritts ist das Ruhegehalt unter Berücksichtigung von Hochschulausbildungszeiten nach Satz 1 zu berechnen. Auf eine praktische hauptberufliche Tätigkeit nach Satz 1 Nummer 2 ist § 6 Absatz 1 Satz 3 entsprechend anzuwenden.
 
 (1a) Ergibt eine Berechnung des Ruhegehalts unter Berücksichtigung von Hochschulausbildungszeiten nach Absatz 1 Satz 1 in der bis zum 11. Februar 2009 geltenden Fassung gegenüber der Ruhegehaltsberechnung nach Absatz 1 Satz 3 einen Differenzbetrag, der größer ist als der Rentenbetrag, der sich durch Vervielfältigung des aktuellen Rentenwertes mit dem Faktor 2,25 ergibt, bleibt es bei der Berechnung des Ruhegehalts unter Berücksichtigung von Hochschulausbildungszeiten nach Absatz 1 Satz 1 in der bis zum 11. Februar 2009 geltenden Fassung, soweit dadurch eine ruhegehaltfähige Gesamtdienstzeit von 40 Jahren nicht überschritten wird. Die der Berechnung nach Satz 1 zugrunde gelegten Hochschulausbildungszeiten sind um die Hochschulausbildungszeiten zu vermindern, die dem Rentenbetrag entsprechen, der sich durch Vervielfältigung des aktuellen Rentenwertes mit dem Faktor 2,25 ergibt.
 
@@ -234,6 +427,8 @@ Zeiten nach § 30 des Bundesbesoldungsgesetzes sind nicht ruhegehaltfähig.
 
 2. insgesamt mindestens 180 Tage gedauert haben.
 
+Eine besondere Verwendung im Ausland ist eine Verwendung nach § 31a in der während der Verwendung geltenden Fassung.
+
 (4) Sind sowohl die Voraussetzungen des Absatzes 1 als auch die Voraussetzungen der Absätze 2 und 3 erfüllt, findet nur die für den Beamten günstigere Vorschrift Anwendung.
 
 ### § 14 — Höhe des Ruhegehalts
@@ -250,6 +445,8 @@ Zeiten nach § 30 des Bundesbesoldungsgesetzes sind nicht ruhegehaltfähig.
 
 3. vor Ablauf des Monats, in dem er das 65. Lebensjahr vollendet, wegen Dienstunfähigkeit, die nicht auf einem Dienstunfall beruht, in den Ruhestand versetzt wird;
 
+die Minderung des Ruhegehalts darf 10,8 vom Hundert in den Fällen der Nummern 1 und 3 und 14,4 vom Hundert in den Fällen der Nummer 2 nicht übersteigen. Absatz 1 Satz 2 bis 4 gilt entsprechend. Gilt für den Beamten eine vor der Vollendung des 65. Lebensjahres liegende Altersgrenze, tritt sie in den Fällen des Satzes 1 Nr. 1 und 3 an die Stelle des 65. Lebensjahres. Gilt für den Beamten eine nach Vollendung des 67. Lebensjahres liegende Altersgrenze, wird in den Fällen des Satzes 1 Nr. 2 nur die Zeit bis zum Ablauf des Monats berücksichtigt, in dem der Beamte das 67. Lebensjahr vollendet. In den Fällen des Satzes 1 Nr. 2 ist das Ruhegehalt nicht zu vermindern, wenn der Beamte zum Zeitpunkt des Eintritts in den Ruhestand das 65. Lebensjahr vollendet und mindestens 45 Jahre mit ruhegehaltfähigen Dienstzeiten nach den §§ 6, 8 bis 10, Zeiten im Sinne des § 6a und nach § 14a Abs. 2 Satz 1 erster Halbsatz berücksichtigungsfähigen Pflichtbeitragszeiten, soweit sie nicht im Zusammenhang mit Arbeitslosigkeit stehen, und Zeiten nach § 50d sowie Zeiten einer dem Beamten zuzuordnenden Erziehung eines Kindes bis zu dessen vollendetem zehnten Lebensjahr zurückgelegt hat. In den Fällen des Satzes 1 Nr. 3 ist das Ruhegehalt nicht zu vermindern, wenn der Beamte zum Zeitpunkt des Eintritts in den Ruhestand das 63. Lebensjahr vollendet und mindestens 40 Jahre mit ruhegehaltfähigen Dienstzeiten nach den §§ 6, 8 bis 10, Zeiten im Sinne des § 6a und nach § 14a Abs. 2 Satz 1 erster Halbsatz berücksichtigungsfähigen Pflichtbeitragszeiten, soweit sie nicht im Zusammenhang mit Arbeitslosigkeit stehen, und Zeiten nach § 50d sowie Zeiten einer dem Beamten zuzuordnenden Erziehung eines Kindes bis zu dessen vollendetem zehnten Lebensjahr zurückgelegt hat. Soweit sich bei der Berechnung nach den Sätzen 5 und 6 Zeiten überschneiden, sind diese nur einmal zu berücksichtigen.
+
 (4) Das Ruhegehalt beträgt mindestens fünfunddreißig Prozent der ruhegehaltfähigen Dienstbezüge (§ 5). An die Stelle des Ruhegehalts nach Satz 1 treten, wenn dies günstiger ist, fünfundsechzig Prozent der jeweils ruhegehaltfähigen Dienstbezüge aus der Endstufe der Besoldungsgruppe A 4. Die Mindestversorgung nach Satz 2 erhöht sich um 30,68 Euro für den Ruhestandsbeamten und die Witwe; der Erhöhungsbetrag bleibt bei einer Kürzung nach § 25 außer Betracht. Die Sätze 1 bis 3 sind nicht anzuwenden, wenn der Beamte eine ruhegehaltfähige Dienstzeit nach den §§ 6, 6a, 8 bis 10 und 67 von weniger als fünf Jahren zurückgelegt hat oder das erdiente Ruhegehalt allein wegen fehlender Berücksichtigung von Zeiten nach § 6a als ruhegehaltfähig hinter der Mindestversorgung nach den Sätzen 1 bis 3 zurückbleibt. Satz 4 gilt nicht, wenn in Fällen des § 4 Absatz 1 Satz 1 Nummer 2 der Beamte wegen Dienstunfähigkeit in den Ruhestand versetzt worden ist.
 
 (5) Übersteigt beim Zusammentreffen von Mindestversorgung nach Absatz 4 mit einer Rente nach Anwendung des § 55 die Versorgung das erdiente Ruhegehalt, so ruht die Versorgung bis zur Höhe des Unterschieds zwischen dem erdienten Ruhegehalt und der Mindestversorgung; in den von § 85 erfassten Fällen gilt das nach dieser Vorschrift maßgebliche Ruhegehalt als erdient. Der Erhöhungsbetrag nach Absatz 4 Satz 3 sowie der Unterschiedsbetrag nach § 50 Abs. 1 bleiben bei der Berechnung außer Betracht. Die Summe aus Versorgung und Rente darf nicht hinter dem Betrag der Mindestversorgung zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1 zurückbleiben. Zahlbar bleibt mindestens das erdiente Ruhegehalt zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1. Die Sätze 1 bis 4 gelten entsprechend für Witwen und Waisen.
@@ -262,7 +459,9 @@ Zeiten nach § 30 des Bundesbesoldungsgesetzes sind nicht ruhegehaltfähig.
 
 1. bis zum Beginn des Ruhestandes die Wartezeit von 60 Kalendermonaten für eine Rente der gesetzlichen Rentenversicherung erfüllt hat,
 
-2. a)wegen Dienstunfähigkeit im Sinne des § 44 Abs. 1 des Bundesbeamtengesetzes in den Ruhestand versetzt worden ist oderb)wegen Erreichens einer besonderen Altersgrenze in den Ruhestand getreten ist und wegen Dienstunfähigkeit im Sinne des § 44 Abs. 1 des Bundesbeamtengesetzes in den Ruhestand versetzt worden ist oder wegen Erreichens einer besonderen Altersgrenze in den Ruhestand getreten ist und
+2. a) wegen Dienstunfähigkeit im Sinne des § 44 Abs. 1 des Bundesbeamtengesetzes in den Ruhestand versetzt worden ist oder
+
+b) wegen Erreichens einer besonderen Altersgrenze in den Ruhestand getreten ist und
 
 3. einen Ruhegehaltssatz von 66,97 Prozent noch nicht erreicht hat.
 
@@ -272,11 +471,15 @@ Zeiten nach § 30 des Bundesbesoldungsgesetzes sind nicht ruhegehaltfähig.
 
 2. Pflichtbeitragszeiten, für die Leistungen nach § 50e Absatz 1 Satz 1 vorübergehend gewährt werden.
 
+Die Erhöhung ist kaufmännisch auf zwei Dezimalstellen zu runden; der erhöhte Ruhegehaltssatz darf 66,97 Prozent nicht überschreiten. In den Fällen des § 14 Absatz 3 ist das Ruhegehalt, das sich nach Anwendung der Sätze 1 und 2 ergibt, entsprechend zu vermindern. Für die Berechnung nach Satz 1 wird die Gesamtzahl der Kalendermonate in Jahre umgerechnet. Dabei werden unvollständige Jahre als Dezimalzahl angegeben. Das Ergebnis wird kaufmännisch auf zwei Dezimalstellen gerundet.
+
 (3) Die Erhöhung fällt spätestens mit Ablauf des Monats weg, in dem der Ruhestandsbeamte die Regelaltersgrenze nach § 51 Abs. 1 und 2 des Bundesbeamtengesetzes erreicht. Sie endet vorher, wenn der Ruhestandsbeamte
 
 1. aus den anrechnungsfähigen Pflichtbeitragszeiten eine Versichertenrente einer inländischen oder ausländischen Alterssicherungseinrichtung bezieht, mit Ablauf des Tages vor dem Beginn der Rente, oder
 
 2. in den Fällen des Absatzes 1 Nr. 2 Buchstabe a nicht mehr dienstunfähig ist, mit Ablauf des Monats, in dem ihm der Wegfall der Erhöhung mitgeteilt wird.
+
+§ 35 Abs. 3 Satz 2 gilt sinngemäß.
 
 (4) Die Erhöhung des Ruhegehaltssatzes wird auf Antrag vorgenommen. Anträge, die innerhalb von drei Monaten nach Eintritt des Beamten in den Ruhestand gestellt werden, gelten als zum Zeitpunkt des Ruhestandseintritts gestellt. Wird der Antrag zu einem späteren Zeitpunkt gestellt, so tritt die Erhöhung vom Beginn des Antragsmonats an ein.
 
@@ -374,6 +577,8 @@ Die Hinterbliebenenversorgung (§§ 17 bis 28) umfasst
 
 2. wenn sie das sechzigste Lebensjahr vollendet hat.
 
+Der Erziehung eines waisengeldberechtigten Kindes steht die Sorge für ein waisengeldberechtigtes Kind mit körperlichen oder geistigen Gebrechen gleich. Der nach Satz 1 festgestellte Betrag ist in einem Prozentsatz des Witwengeldes festzusetzen; der Unterhaltsbeitrag darf fünf Sechstel des entsprechend § 57 gekürzten Witwengeldes nicht übersteigen. § 21 gilt entsprechend.
+
 (3) Absatz 2 gilt entsprechend für die frühere Ehefrau eines verstorbenen Beamten oder Ruhestandsbeamten, deren Ehe mit diesem aufgehoben oder für nichtig erklärt war.
 
 ### § 23 — Waisengeld
@@ -456,6 +661,8 @@ Die §§ 19 bis 27 gelten entsprechend für den Witwer oder den geschiedenen Ehe
 
 8. Einsatzversorgung im Sinne des § 31a.
 
+Im Fall von Absatz 1 Satz 2 und 3 erhält das Kind der Beamtin Leistungen nach den Nummern 2 und 3 sowie nach § 38a.
+
 (3) Im Übrigen gelten die allgemeinen Vorschriften.
 
 ### § 31 — Dienstunfall
@@ -470,9 +677,15 @@ Die §§ 19 bis 27 gelten entsprechend für den Witwer oder den geschiedenen Ehe
 
 (2) Als Dienst gilt auch das Zurücklegen des mit dem Dienst zusammenhängenden Weges zu und von der Dienststelle. Hat der Beamte wegen der Entfernung seiner ständigen Familienwohnung vom Dienstort an diesem oder in dessen Nähe eine Unterkunft, so gilt Satz 1 auch für den Weg zwischen der Familienwohnung und der Dienststelle. Der Zusammenhang mit dem Dienst gilt als nicht unterbrochen, wenn der Beamte
 
-1. von dem unmittelbaren Weg zwischen der Wohnung und der Dienststelle in vertretbarem Umfang abweicht, a)um ein eigenes Kind, für das ihm dem Grunde nach Kindergeld zusteht, wegen seiner eigenen Berufstätigkeit oder der Berufstätigkeit seines Ehegatten in fremde Obhut zu geben oder aus fremder Obhut abzuholen oderb)weil er mit anderen berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug für den Weg zu und von der Dienststelle benutzt, oder um ein eigenes Kind, für das ihm dem Grunde nach Kindergeld zusteht, wegen seiner eigenen Berufstätigkeit oder der Berufstätigkeit seines Ehegatten in fremde Obhut zu geben oder aus fremder Obhut abzuholen oder weil er mit anderen berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug für den Weg zu und von der Dienststelle benutzt, oder
+1. von dem unmittelbaren Weg zwischen der Wohnung und der Dienststelle in vertretbarem Umfang abweicht,
+
+a) um ein eigenes Kind, für das ihm dem Grunde nach Kindergeld zusteht, wegen seiner eigenen Berufstätigkeit oder der Berufstätigkeit seines Ehegatten in fremde Obhut zu geben oder aus fremder Obhut abzuholen oder
+
+b) weil er mit anderen berufstätigen oder in der gesetzlichen Unfallversicherung versicherten Personen gemeinsam ein Fahrzeug für den Weg zu und von der Dienststelle benutzt, oder
 
 2. in seiner Wohnung Dienst leistet und Wege zurücklegt, um ein Kind im Sinne des Satzes 3 Nummer 1 Buchstabe a in fremde Obhut zu geben oder aus fremder Obhut abzuholen.
+
+Ein Unfall, den der Verletzte bei Durchführung des Heilverfahrens (§ 33) oder auf einem hierzu notwendigen Wege erleidet, gilt als Folge eines Dienstunfalles.
 
 (3) Erkrankt ein Beamter, der wegen der Art seiner dienstlichen Verrichtungen der Gefahr der Erkrankung an einer bestimmten Krankheit besonders ausgesetzt ist, an dieser Krankheit, so gilt die Erkrankung als Dienstunfall, es sei denn, dass der Beamte sich die Krankheit außerhalb des Dienstes zugezogen hat. Die Erkrankung gilt jedoch stets als Dienstunfall, wenn sie durch gesundheitsschädigende Verhältnisse verursacht worden ist, denen der Beamte am Ort seines dienstlich angeordneten Aufenthalts im Ausland besonders ausgesetzt war. Als Krankheiten im Sinne des Satzes 1 kommen die in Anlage 1 zur Berufskrankheiten-Verordnung vom 31. Oktober 1997 (BGBl. I S. 2623) in der jeweils geltenden Fassung genannten Krankheiten mit den dort bezeichneten Maßgaben in Betracht. Für die Feststellung einer Krankheit als Dienstunfall sind auch den Versicherungsschutz nach § 2, § 3 oder § 6 des Siebten Buches Sozialgesetzbuch begründende Tätigkeiten zu berücksichtigen, wenn sie ihrer Art nach geeignet waren, die Krankheit zu verursachen, und die schädigende Einwirkung überwiegend durch dienstliche Verrichtungen nach Satz 1 verursacht worden ist.
 
@@ -489,6 +702,18 @@ Die §§ 19 bis 27 gelten entsprechend für den Witwer oder den geschiedenen Ehe
 1. für die ein Beschluss der Bundesregierung vorliegt oder
 
 2. die im Rahmen von Maßnahmen nach § 56 Absatz 1 Satz 2 Nummer 4 des Bundesbesoldungsgesetzes stattfindet.
+
+Dem steht eine sonstige Verwendung im Ausland oder außerhalb des deutschen Hoheitsgebietes auf Schiffen oder in Luftfahrzeugen gleich,
+
+1. für die ein Zuschlag gezahlt wird
+
+a) auf Grundlage einer Rechtsverordnung nach § 53 Absatz 7 des Bundesbesoldungsgesetzes zur Abgeltung immaterieller Belastungen wegen der Auswirkungen eines bewaffneten Konflikts oder
+
+b) auf Grundlage einer Rechtsverordnung nach § 56 Absatz 6 des Bundesbesoldungsgesetzes zur Abgeltung hoher immaterieller Belastungen, insbesondere durch bürgerkriegsähnliche Auseinandersetzungen, terroristische Handlungen, außerordentliche Gewaltkriminalität, Piraterie, Minen oder vergleichbare gesundheitliche Gefährdungen, oder
+
+2. bei der eine gesteigerte Gefährdungslage, die der Gefährdungslage bei einer Verwendung nach Satz 2 vergleichbar ist, durch die oberste Dienstbehörde, die für die sonstige Verwendung im Ausland zuständig ist, im Benehmen mit dem Bundesministerium des Innern und für Heimat, dem Auswärtigen Amt und dem Bundesministerium der Verteidigung festgestellt wird.
+
+Die Verwendung im Sinne der Sätze 2 und 3 beginnt mit dem Eintreffen im Einsatzgebiet und endet mit dem Verlassen des Einsatzgebietes.
 
 (2) Gleiches gilt, wenn bei einem Beamten eine Erkrankung oder ihre Folgen oder ein Unfall auf gesundheitsschädigende oder sonst vom Inland wesentlich abweichende Verhältnisse bei einer Verwendung im Sinne des Absatzes 1 zurückzuführen sind oder wenn eine gesundheitliche Schädigung bei dienstlicher Verwendung im Ausland auf einen Unfall oder eine Erkrankung im Zusammenhang mit einer Verschleppung oder einer Gefangenschaft zurückzuführen ist oder darauf beruht, dass der Beamte aus sonstigen mit dem Dienst zusammenhängenden Gründen dem Einflussbereich des Dienstherrn entzogen ist.
 
@@ -532,6 +757,17 @@ Ist der Verletzte infolge des Dienstunfalles so hilflos, dass er nicht ohne frem
 
 ### § 35 — Unfallausgleich
 
+(1) Ist der Verletzte infolge des Dienstunfalles in seiner Erwerbsfähigkeit länger als sechs Monate um mindestens 30 Prozent gemindert, so erhält er, solange dieser Zustand andauert, neben den Dienstbezügen, den Anwärterbezügen oder dem Ruhegehalt einen Unfallausgleich. Dieser beträgt
+
+| 1. | bei einer Minderung der Erwerbsfähigkeit von 30 oder 40 Prozent | 400 Euro, |
+| --- | --- | --- |
+| 2. | bei einer Minderung der Erwerbsfähigkeit von 50 oder 60 Prozent | 800 Euro, |
+| 3. | bei einer Minderung der Erwerbsfähigkeit von 70 oder 80 Prozent | 1 200 Euro, |
+| 4. | bei einer Minderung der Erwerbsfähigkeit von 90 Prozent | 1 600 Euro, |
+| 5. | bei einer Minderung der Erwerbsfähigkeit von 100 Prozent | 2 000 Euro. |
+
+Wird die Minderung der Erwerbsfähigkeit bei der Feststellung gestaffelt eingeschätzt, ist der Unfallausgleich in Höhe desjenigen Grades der Minderung der Erwerbsfähigkeit zu zahlen, der wenigstens sechs Monate Bestand hat.
+
 (2) Die Minderung der Erwerbsfähigkeit ist nach der körperlichen Beeinträchtigung im Allgemeinen Erwerbsleben zu beurteilen. Hat bei Eintritt des Dienstunfalles eine abschätzbare Minderung der Erwerbsfähigkeit bereits bestanden, so ist für die Berechnung des Unfallausgleichs von der individuellen Erwerbsfähigkeit des Verletzten, die unmittelbar vor dem Eintritt des Dienstunfalles bestand, auszugehen und zu ermitteln, welcher Teil dieser individuellen Erwerbsfähigkeit durch den Dienstunfall gemindert wurde. Beruht die frühere Erwerbsminderung auf einem Dienstunfall, so kann ein einheitlicher Unfallausgleich festgesetzt werden.
 
 (3) Der Unfallausgleich wird neu festgestellt, wenn in den Verhältnissen, die für die Feststellung maßgebend gewesen sind, eine wesentliche Änderung eingetreten ist. Zu diesem Zweck ist der Beamte verpflichtet, sich auf Anordnung der obersten Dienstbehörde durch einen von ihr bestimmten Arzt untersuchen zu lassen; die oberste Dienstbehörde kann diese Befugnis auf andere Stellen übertragen.
@@ -555,6 +791,8 @@ Ist der Verletzte infolge des Dienstunfalles so hilflos, dass er nicht ohne frem
 1. in Ausübung des Dienstes durch einen rechtswidrigen Angriff oder
 
 2. außerhalb seines Dienstes durch einen Angriff im Sinne des § 31 Abs. 4
+
+einen Dienstunfall mit den in Absatz 1 genannten Folgen erleidet.
 
 (3) Unfallruhegehalt nach Absatz 1 wird auch gewährt, wenn ein Beamter einen Einsatzunfall oder ein diesem gleichstehendes Ereignis im Sinne des § 31a erleidet und er infolge des Einsatzunfalls oder des diesem gleichstehenden Ereignisses dienstunfähig geworden und in den Ruhestand versetzt wurde und im Zeitpunkt der Versetzung in den Ruhestand infolge des Einsatzunfalls oder des diesem gleichstehenden Ereignisses in seiner Erwerbsfähigkeit um mindestens 50 Prozent beschränkt ist.
 
@@ -650,6 +888,8 @@ Die Unfallversorgung der Hinterbliebenen (§§ 39 bis 41) darf insgesamt die Bez
 
 6. im Einsatz beim Ein- oder Aushängen von Außenlasten bei einem Drehflügelflugzeug
 
+einen Unfall erleidet, der nur auf die eigentümlichen Verhältnisse des Dienstes nach den Nummern 1 bis 6 zurückzuführen ist. Die Bundesregierung bestimmt durch Rechtsverordnung den Personenkreis des Satzes 1 und die zum Dienst im Sinne des Satzes 1 gehörenden dienstlichen Verrichtungen. Die Sätze 1 und 2 gelten entsprechend für andere Angehörige des öffentlichen Dienstes, zu deren Dienstobliegenheiten Tätigkeiten der in Satz 1 Nr. 1 bis 6 bezeichneten Art gehören.
+
 (4) (weggefallen)
 
 (5) Absatz 1 gilt entsprechend, wenn ein Beamter oder ein anderer Angehöriger des öffentlichen Dienstes einen Einsatzunfall oder ein diesem gleichstehendes Ereignis im Sinne des § 31a erleidet.
@@ -669,6 +909,8 @@ Die Unfallversorgung der Hinterbliebenen (§§ 39 bis 41) darf insgesamt die Bez
 1. der Witwe sowie den versorgungsberechtigten Kindern,
 
 2. den Eltern sowie den nicht versorgungsberechtigten Kindern, wenn Hinterbliebene der in Nummer 1 bezeichneten Art nicht vorhanden sind.
+
+Der Ausgleich für ausgefallene Versicherungen wird der natürlichen Person gewährt, die der Beamte oder andere Angehörige des öffentlichen Dienstes im Versicherungsvertrag begünstigt hat. Sind Versicherungsansprüche zur Finanzierung des Erwerbs von Wohneigentum an eine juristische Person abgetreten worden, wird der Ausgleich für die ausgefallene Versicherung an diese juristische Person gezahlt, wenn die Abtretung durch den Beamten dazu gedient hat, eine natürliche Person von Zahlungspflichten auf Grund der Finanzierung des Wohneigentums freizustellen.
 
 (4) Der Schadensausgleich nach den Absätzen 1 bis 3 wird nur einmal gewährt. Wird er auf Grund derselben Ursache nach § 86 des Soldatenversorgungsgesetzes vorgenommen, sind die Absätze 1 bis 3 nicht anzuwenden.
 
@@ -703,6 +945,8 @@ Die Unfallversorgung der Hinterbliebenen (§§ 39 bis 41) darf insgesamt die Bez
 1. durch eine vorsätzliche unerlaubte Handlung einer solchen Person verursacht worden oder
 
 2. bei der Teilnahme am allgemeinen Verkehr eingetreten ist.
+
+Im Fall des Satzes 1 Nummer 2 sind Leistungen, die dem Beamten und seinen Hinterbliebenen nach diesem Gesetz gewährt werden, auf die weitergehenden Ansprüche anzurechnen; der Dienstherr, der Leistungen nach diesem Gesetz gewährt, hat keinen Anspruch auf Ersatz dieser Leistungen gegen einen anderen öffentlich-rechtlichen Dienstherrn im Bundesgebiet.
 
 (3) Ersatzansprüche gegen andere Personen bleiben unberührt.
 
@@ -798,6 +1042,18 @@ Die Unfallversorgung der Hinterbliebenen (§§ 39 bis 41) darf insgesamt die Bez
 
 2. für ein nach dem 31. Dezember 1991 geborenes Kind nach 36 Kalendermonaten.
 
+Die Kindererziehungszeit endet vorzeitig mit dem
+
+1. Tod des Kindes,
+
+2. Eintritt oder der Versetzung des Anspruchsberechtigten in den Ruhestand,
+
+3. Tod des Anspruchsberechtigten oder
+
+4. Wechsel der Zuordnung der Erziehungszeit zu einem anderen Elternteil.
+
+Wird während einer Kindererziehungszeit vom erziehenden Elternteil ein weiteres Kind erzogen, für das dem erziehenden Elternteil eine Kindererziehungszeit zuzuordnen ist, wird die Kindererziehungszeit für dieses und jedes weitere Kind um die Anzahl der Kalendermonate der gleichzeitigen Erziehung verlängert.
+
 (3) Für die Zuordnung der Kindererziehungszeit zu einem Elternteil (§ 56 Abs. 1 Satz 1 Nr. 3 und Abs. 3 Nr. 2 und 3 Erstes Buch Sozialgesetzbuch) gilt § 56 Abs. 2 des Sechsten Buches Sozialgesetzbuch entsprechend.
 
 (4) Die Höhe des Kindererziehungszuschlags entspricht für jeden Monat der Kindererziehungszeit dem in § 70 Abs. 2 Satz 1 des Sechsten Buches Sozialgesetzbuch bestimmten Bruchteil des aktuellen Rentenwerts.
@@ -814,11 +1070,17 @@ Die Unfallversorgung der Hinterbliebenen (§§ 39 bis 41) darf insgesamt die Bez
 
 (1) Das Ruhegehalt erhöht sich um einen Kindererziehungsergänzungszuschlag, wenn
 
-1. nach dem 31. Dezember 1991 liegende Zeiten der Erziehung eines Kindes bis zur Vollendung des zehnten Lebensjahres oder Zeiten der nichterwerbsmäßigen Pflege eines pflegebedürftigen Kindes (§ 3 Sechstes Buch Sozialgesetzbuch) bis zur Vollendung des 18. Lebensjahresa)mit entsprechenden Zeiten für ein anderes Kind zusammentreffen oderb)mit Zeiten im Beamtenverhältnis, die als ruhegehaltfähig berücksichtigt werden, oder Zeiten nach § 50d Abs. 1 Satz 1 zusammentreffen, mit entsprechenden Zeiten für ein anderes Kind zusammentreffen oder mit Zeiten im Beamtenverhältnis, die als ruhegehaltfähig berücksichtigt werden, oder Zeiten nach § 50d Abs. 1 Satz 1 zusammentreffen,
+1. nach dem 31. Dezember 1991 liegende Zeiten der Erziehung eines Kindes bis zur Vollendung des zehnten Lebensjahres oder Zeiten der nichterwerbsmäßigen Pflege eines pflegebedürftigen Kindes (§ 3 Sechstes Buch Sozialgesetzbuch) bis zur Vollendung des 18. Lebensjahres
+
+a) mit entsprechenden Zeiten für ein anderes Kind zusammentreffen oder
+
+b) mit Zeiten im Beamtenverhältnis, die als ruhegehaltfähig berücksichtigt werden, oder Zeiten nach § 50d Abs. 1 Satz 1 zusammentreffen,
 
 2. für diese Zeiten kein Anspruch nach § 70 Abs. 3a Satz 2 des Sechsten Buches Sozialgesetzbuch besteht und
 
 3. dem Beamten die Zeiten nach § 50a Abs. 3 zuzuordnen sind.
+
+Der Kindererziehungsergänzungszuschlag wird nicht für Zeiten gewährt, für die ein Kindererziehungszuschlag zusteht.
 
 (2) Die Höhe des Kindererziehungsergänzungszuschlags entspricht für jeden angefangenen Monat, in dem die Voraussetzungen nach Absatz 1 erfüllt waren,
 
@@ -854,11 +1116,15 @@ Die Unfallversorgung der Hinterbliebenen (§§ 39 bis 41) darf insgesamt die Bez
 
 1. bis zum Beginn des Ruhestandes die allgemeine Wartezeit für eine Rente der gesetzlichen Rentenversicherung erfüllt ist,
 
-2. a)sie wegen Dienstunfähigkeit im Sinne des § 44 Abs. 1 des Bundesbeamtengesetzes in den Ruhestand versetzt worden sind oderb)sie wegen Erreichens einer besonderen Altersgrenze in den Ruhestand getreten sind, sie wegen Dienstunfähigkeit im Sinne des § 44 Abs. 1 des Bundesbeamtengesetzes in den Ruhestand versetzt worden sind oder sie wegen Erreichens einer besonderen Altersgrenze in den Ruhestand getreten sind,
+2. a) sie wegen Dienstunfähigkeit im Sinne des § 44 Abs. 1 des Bundesbeamtengesetzes in den Ruhestand versetzt worden sind oder
+
+b) sie wegen Erreichens einer besonderen Altersgrenze in den Ruhestand getreten sind,
 
 3. entsprechende Leistungen nach dem Sechsten Buch Sozialgesetzbuch dem Grunde nach zustehen, jedoch vor dem Erreichen der maßgebenden Altersgrenze noch nicht gewährt werden und
 
 4. sie einen Ruhegehaltssatz von 66,97 Prozent noch nicht erreicht haben.
+
+Durch die Leistung nach Satz 1 darf der Betrag nicht überschritten werden, der sich bei Berechnung des Ruhegehalts mit einem Ruhegehaltssatz von 66,97 Prozent ergibt.
 
 (2) Die Leistung entfällt spätestens mit Ablauf des Monats, in dem der Versorgungsempfänger die Regelaltersgrenze nach § 51 Absatz 1 und 2 des Bundesbeamtengesetzes erreicht. Sie endet vorher, wenn der Versorgungsempfänger eine Versichertenrente der gesetzlichen Rentenversicherung bezieht, mit Ablauf des Tages vor dem Beginn der Rente.
 
@@ -871,6 +1137,8 @@ Die zu zahlenden Versorgungsbezüge vermindern sich um den hälftigen Prozentsat
 1. Ruhegehalt, Witwengeld, Waisengeld, Unterhaltsbeitrag zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1 Satz 2 bis 4,
 
 2. Leistungen nach § 4 Abs. 2 Nummer 3 bis 7 des Gesetzes über die Gewährung einer jährlichen Sonderzuwendung in der Fassung der Bekanntmachung vom 15. Dezember 1998 (BGBl. I S. 3642), das zuletzt durch Artikel 18 des Gesetzes vom 10. September 2003 (BGBl. I S. 1798) geändert worden ist.
+
+Die Verminderung darf den Betrag, der sich aus dem hälftigen Prozentsatz nach § 55 Abs. 1 Satz 1 des Elften Buches Sozialgesetzbuch des zwölften Teils der jährlichen Beitragsbemessungsgrenze in der Pflegeversicherung (§ 55 Abs. 2 des Elften Buches Sozialgesetzbuch) errechnet, nicht übersteigen.
 
 ### § 51 — Abtretung, Verpfändung, Aufrechnungs- und Zurückbehaltungsrecht
 
@@ -930,6 +1198,8 @@ Die zu zahlenden Versorgungsbezüge vermindern sich um den hälftigen Prozentsat
 
 8. Bezüge nach den §§ 52 bis 56 des Bundesbesoldungsgesetzes, wenn ein Versorgungsberechtigter auf Grund seiner Verwendung außerhalb des Geltungsbereiches des Grundgesetzes ein Einkommen nach Absatz 8 bezieht.
 
+Erwerbsersatzeinkommen sind Leistungen, die auf Grund oder in entsprechender Anwendung öffentlich-rechtlicher Vorschriften kurzfristig erbracht werden, um Erwerbseinkommen zu ersetzen. Erwerbs- und Erwerbsersatzeinkommen werden in den Monaten des Zusammentreffens mit Versorgungsbezügen mit einem Zwölftel des im Kalenderjahr erzielten Einkommens angerechnet.
+
 (8) Nach Ablauf des Monats, in dem der Versorgungsberechtigte die Regelaltersgrenze nach § 51 Abs. 1 und 2 des Bundesbeamtengesetzes erreicht, gelten die Absätze 1 bis 7 nur für Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst (Verwendungseinkommen). Dies ist jede Beschäftigung im Dienst von Körperschaften, Anstalten und Stiftungen des deutschen öffentlichen Rechts oder ihrer Verbände; ausgenommen ist die Beschäftigung bei öffentlich-rechtlichen Religionsgesellschaften oder ihren Verbänden. Der Verwendung im öffentlichen Dienst steht gleich die Verwendung im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung, an der eine Körperschaft oder ein Verband im Sinne des Satzes 2 durch Zahlung von Beiträgen oder Zuschüssen oder in anderer Weise beteiligt ist. Ob die Voraussetzungen zutreffen, entscheidet auf Antrag der zuständigen Stelle oder des Versorgungsberechtigten das Bundesministerium des Innern, für Bau und Heimat.
 
 (9) Bezieht ein Wahlbeamter auf Zeit im Ruhestand neben seinen Versorgungsbezügen Verwendungseinkommen nach Absatz 8, findet an Stelle der Absätze 1 bis 8 § 53 in der bis zum 31. Dezember 1998 geltenden Fassung Anwendung. Satz 1 gilt entsprechend für Hinterbliebene.
@@ -950,6 +1220,8 @@ Bezieht ein Versorgungsempfänger Altersgeld, Witwenaltersgeld oder Waisenalters
 
 3. eine Witwe Ruhegehalt oder eine ähnliche Versorgung,
 
+so sind neben den neuen Versorgungsbezügen die früheren Versorgungsbezüge nur bis zum Erreichen der in Absatz 2 bezeichneten Höchstgrenze zu zahlen. Dabei darf die Gesamtversorgung nicht hinter der früheren Versorgung zurückbleiben.
+
 (2) Als Höchstgrenze gelten
 
 1. für Ruhestandsbeamte (Absatz 1 Satz 1 Nummer 1) das Ruhegehalt, das sich unter Zugrundelegung der gesamten ruhegehaltfähigen Dienstzeit und der ruhegehaltfähigen Dienstbezüge aus der Endstufe der Besoldungsgruppe, aus der sich das frühere Ruhegehalt berechnet, ergibt, zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1,
@@ -957,6 +1229,8 @@ Bezieht ein Versorgungsempfänger Altersgeld, Witwenaltersgeld oder Waisenalters
 2. für Witwen und Waisen (Absatz 1 Satz 1 Nummer 2) das Witwen- oder Waisengeld, das sich aus dem Ruhegehalt nach Nummer 1 ergibt, zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1,
 
 3. für Witwen (Absatz 1 Satz 1 Nummer 3) 71,75 Prozent, in den Fällen des § 36 75 Prozent, in den Fällen des § 37 80 Prozent, der ruhegehaltfähigen Dienstbezüge aus der Endstufe der Besoldungsgruppe, aus der sich das dem Witwengeld zugrundeliegende Ruhegehalt bemisst, zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1.
+
+Ist bei einem an der Ruhensregelung nach Satz 1 Nr. 1 oder 2 beteiligten Versorgungsbezug das Ruhegehalt nach § 14 Abs. 3 gemindert, ist das für die Höchstgrenze maßgebende Ruhegehalt in sinngemäßer Anwendung dieser Vorschrift festzusetzen. Ist bei der Ruhensregelung nach Satz 1 Nr. 3 das dem Witwengeld zugrundeliegende Ruhegehalt nach § 14 Abs. 3 gemindert, ist die Höchstgrenze entsprechend dieser Vorschrift zu berechnen, wobei dem zu vermindernden Ruhegehalt mindestens ein Ruhegehaltssatz von 71,75 Prozent zugrunde zu legen ist. Ist bei einem an der Ruhensregelung nach Satz 1 Nr. 1 oder 2 beteiligten Versorgungsbezug der Ruhegehaltssatz nach § 14 Abs. 1 Satz 1 Halbsatz 2 oder 3 dieses Gesetzes in der bis zum 31. Dezember 1991 geltenden Fassung gemindert, ist der für die Höchstgrenze maßgebende Ruhegehaltssatz in sinngemäßer Anwendung dieser Vorschrift festzusetzen. Ist bei der Ruhensregelung nach Satz 1 Nr. 3 der Ruhegehaltssatz des dem Witwengeld zugrundeliegenden Ruhegehalts nach § 14 Abs. 1 Satz 1 Halbsatz 2 oder 3 dieses Gesetzes in der bis zum 31. Dezember 1991 geltenden Fassung gemindert, ist die Höchstgrenze entsprechend dieser Vorschrift zu berechnen, wobei der zu vermindernde Ruhegehaltssatz mindestens 71,75 Prozent beträgt.
 
 (3) Im Falle des Absatzes 1 Nr. 3 ist neben dem neuen Versorgungsbezug mindestens ein Betrag in Höhe von 20 Prozent des früheren Versorgungsbezuges zu belassen.
 
@@ -980,11 +1254,29 @@ Bezieht ein Versorgungsempfänger Altersgeld, Witwenaltersgeld oder Waisenalters
 
 4. Leistungen aus einer berufsständischen Versorgungseinrichtung oder aus einer befreienden Lebensversicherung, zu denen der Arbeitgeber auf Grund eines Beschäftigungsverhältnisses im öffentlichen Dienst mindestens die Hälfte der Beiträge oder Zuschüsse in dieser Höhe geleistet hat.
 
+Wird eine Rente im Sinne des Satzes 2 nicht beantragt oder auf sie verzichtet oder wird an deren Stelle ein Kapitalbetrag gezahlt, so tritt an die Stelle der Rente der Betrag, der vom Leistungsträger ansonsten zu zahlen wäre. Erfolgt die Zahlung eines Kapitalbetrages, weil kein Anspruch auf eine laufende Rente besteht, so ist der Betrag zugrunde zu legen, der sich bei einer Verrentung der einmaligen Zahlung ergibt. Die Sätze 3 und 4 gelten nicht, wenn der Ruhestandsbeamte innerhalb von drei Monaten nach Zufluss den Kapitalbetrag zuzüglich der hierauf gewährten Zinsen an den Dienstherrn abführt. Zu den Renten und den Leistungen nach Nummer 4 rechnet nicht der Kinderzuschuss. Renten, Rentenerhöhungen und Rentenminderungen, die auf § 1587b des Bürgerlichen Gesetzbuchs oder § 1 des Gesetzes zur Regelung von Härten im Versorgungsausgleich, jeweils in der bis zum 31. August 2009 geltenden Fassung, beruhen, sowie übertragene Anrechte nach Maßgabe des Versorgungsausgleichsgesetzes und Zuschläge oder Abschläge beim Rentensplitting unter Ehegatten nach § 76c des Sechsten Buches Sozialgesetzbuch bleiben unberücksichtigt. Der Verrentungsbetrag nach Satz 4 berechnet sich nach folgender Formel:
+
+EP × aRW = VrB.
+
+In dieser Formel bedeutet:
+
+EP: Entgeltpunkte, die sich ergeben durch Multiplikation des Kapitalbetrages in Euro mit dem für dessen Auszahlungsjahr maßgeblichen Faktor zur Umrechnung von Kapitalwerten in Entgeltpunkte nach § 187 Absatz 3 des Sechsten Buches Sozialgesetzbuch und anschließende Division durch Euro; die Entgeltpunkte werden kaufmännisch auf vier Dezimalstellen gerundet;
+
+aRW: aktueller Rentenwert in Euro,
+
+VrB: Verrentungsbetrag in Euro.
+
 (2) Als Höchstgrenze gelten
 
-1. für Ruhestandsbeamte der Betrag, der sich als Ruhegehalt zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1 ergeben würde, wenn der Berechnung zugrunde gelegt werdena)bei den ruhegehaltfähigen Dienstbezügen die Endstufe der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet,b)als ruhegehaltfähige Dienstzeit die Zeit vom vollendeten siebzehnten Lebensjahr bis zum Eintritt des Versorgungsfalles abzüglich von Zeiten nach § 12a und nicht ruhegehaltfähiger Zeiten im Sinne des § 6a, zuzüglich ruhegehaltfähiger Dienstzeiten vor Vollendung des 17. Lebensjahres sowie der Zeiten, um die sich die ruhegehaltfähige Dienstzeit erhöht, und der bei der Rente berücksichtigten Zeiten einer rentenversicherungspflichtigen Beschäftigung oder Tätigkeit nach Eintritt des Versorgungsfalles, bei den ruhegehaltfähigen Dienstbezügen die Endstufe der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet, als ruhegehaltfähige Dienstzeit die Zeit vom vollendeten siebzehnten Lebensjahr bis zum Eintritt des Versorgungsfalles abzüglich von Zeiten nach § 12a und nicht ruhegehaltfähiger Zeiten im Sinne des § 6a, zuzüglich ruhegehaltfähiger Dienstzeiten vor Vollendung des 17. Lebensjahres sowie der Zeiten, um die sich die ruhegehaltfähige Dienstzeit erhöht, und der bei der Rente berücksichtigten Zeiten einer rentenversicherungspflichtigen Beschäftigung oder Tätigkeit nach Eintritt des Versorgungsfalles,
+1. für Ruhestandsbeamte der Betrag, der sich als Ruhegehalt zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1 ergeben würde, wenn der Berechnung zugrunde gelegt werden
+
+a) bei den ruhegehaltfähigen Dienstbezügen die Endstufe der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet,
+
+b) als ruhegehaltfähige Dienstzeit die Zeit vom vollendeten siebzehnten Lebensjahr bis zum Eintritt des Versorgungsfalles abzüglich von Zeiten nach § 12a und nicht ruhegehaltfähiger Zeiten im Sinne des § 6a, zuzüglich ruhegehaltfähiger Dienstzeiten vor Vollendung des 17. Lebensjahres sowie der Zeiten, um die sich die ruhegehaltfähige Dienstzeit erhöht, und der bei der Rente berücksichtigten Zeiten einer rentenversicherungspflichtigen Beschäftigung oder Tätigkeit nach Eintritt des Versorgungsfalles,
 
 2. für Witwen der Betrag, der sich als Witwengeld zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1, für Waisen der Betrag, der sich als Waisengeld zuzüglich des Unterschiedsbetrages nach § 50 Abs. 1, wenn dieser neben dem Waisengeld gezahlt wird, aus dem Ruhegehalt nach Nummer 1 ergeben würde.
+
+Ist bei einem an der Ruhensregelung beteiligten Versorgungsbezug das Ruhegehalt nach § 14 Abs. 3 gemindert, ist das für die Höchstgrenze maßgebende Ruhegehalt in sinngemäßer Anwendung dieser Vorschrift festzusetzen. Ist bei einem an der Ruhensregelung beteiligten Versorgungsbezug der Ruhegehaltssatz nach § 14 Abs. 1 Satz 1 Halbsatz 2 oder 3 dieses Gesetzes in der bis zum 31. Dezember 1991 geltenden Fassung gemindert, ist der für die Höchstgrenze maßgebende Ruhegehaltssatz in sinngemäßer Anwendung dieser Vorschrift festzusetzen.
 
 (3) Als Renten im Sinne des Absatzes 1 gelten nicht
 
@@ -999,6 +1291,8 @@ Bezieht ein Versorgungsempfänger Altersgeld, Witwenaltersgeld oder Waisenalters
 2. auf einer Höherversicherung beruht,
 
 3. auf Entgeltpunkten beruht, die auf Zeiten einer Verwendung bei einer Einrichtung im Sinne des § 6a zurückzuführen sind, sofern diese Zeiten nicht als ruhegehaltfähige Dienstzeiten nach § 6a berücksichtigt werden.
+
+Dies gilt nicht, soweit der Arbeitgeber mindestens die Hälfte der Beiträge oder Zuschüsse in dieser Höhe geleistet hat.
 
 (5) Bei Anwendung des § 53 ist von der nach Anwendung der Absätze 1 bis 4 verbleibenden Gesamtversorgung auszugehen.
 
@@ -1038,6 +1332,8 @@ Bezieht ein Versorgungsempfänger Altersgeld, Witwenaltersgeld oder Waisenalters
 
 2. Anrechte nach dem Versorgungsausgleichsgesetz
 
+übertragen oder begründet worden, werden nach Wirksamkeit dieser Entscheidung die Versorgungsbezüge der ausgleichspflichtigen Person und ihrer Hinterbliebenen nach Anwendung von Ruhens-, Kürzungs- und Anrechnungsvorschriften um den nach Absatz 2 oder Absatz 3 berechneten Betrag gekürzt. Das Ruhegehalt, das die ausgleichspflichtige Person im Zeitpunkt der Wirksamkeit der Entscheidung des Familiengerichts über den Versorgungsausgleich erhält, wird erst gekürzt, wenn aus der Versicherung der ausgleichsberechtigten Person eine Rente zu gewähren ist; dies gilt nur, wenn der Anspruch auf Ruhegehalt vor dem 1. September 2009 entstanden und das Verfahren über den Versorgungsausgleich zu diesem Zeitpunkt eingeleitet worden ist. Das einer Vollwaise zu gewährende Waisengeld wird nicht gekürzt, wenn nach dem Recht der gesetzlichen Rentenversicherungen die Voraussetzungen für die Gewährung einer Waisenrente aus der Versicherung der ausgleichsberechtigten Person nicht erfüllt sind.
+
 (2) Der Kürzungsbetrag für das Ruhegehalt berechnet sich aus dem Monatsbetrag der durch die Entscheidung des Familiengerichts begründeten Anwartschaften oder übertragenen Anrechte; in den Fällen des § 10 Absatz 2 des Versorgungsausgleichsgesetzes berechnet sich der Kürzungsbetrag aus dem sich nach Verrechnung ergebenden Monatsbetrag. Der Monatsbetrag erhöht oder vermindert sich bei einem Beamten um die Vomhundertsätze der nach dem Ende der Ehezeit bis zum Zeitpunkt des Eintritts in den Ruhestand eingetretenen Erhöhungen oder Verminderungen der beamtenrechtlichen Versorgungsbezüge, die in festen Beträgen festgesetzt sind. Vom Zeitpunkt des Eintritts in den Ruhestand an, bei einem Ruhestandsbeamten vom Tag nach dem Ende der Ehezeit an, erhöht oder vermindert sich der Kürzungsbetrag in dem Verhältnis, in dem sich das Ruhegehalt vor Anwendung von Ruhens-, Kürzungs- und Anrechnungsvorschriften durch Anpassung der Versorgungsbezüge erhöht oder vermindert.
 
 (3) Der Kürzungsbetrag für das Witwen- und Waisengeld berechnet sich aus dem Kürzungsbetrag nach Absatz 2 für das Ruhegehalt, das der Beamte erhalten hat oder hätte erhalten können, wenn er am Todestag in den Ruhestand getreten wäre, nach den Anteilssätzen des Witwen- oder Waisengeldes.
@@ -1062,7 +1358,15 @@ Bezieht ein Versorgungsempfänger Altersgeld, Witwenaltersgeld oder Waisenalters
 
 1. gegen den wegen einer vor Beendigung des Beamtenverhältnisses begangenen Tat eine Entscheidung ergangen ist, die nach § 41 Abs. 1 des Bundesbeamtengesetzes zum Verlust der Beamtenrechte geführt hätte, oder
 
-2. der wegen einer nach Beendigung des Beamtenverhältnisses begangenen Tat durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes im ordentlichen Strafverfahrena)wegen einer vorsätzlichen Tat zu Freiheitsstrafe von mindestens zwei Jahren oderb)wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates, Volksverhetzung oder Landesverrat und Gefährdung der äußeren Sicherheit strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten wegen einer vorsätzlichen Tat zu Freiheitsstrafe von mindestens zwei Jahren oder wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates, Volksverhetzung oder Landesverrat und Gefährdung der äußeren Sicherheit strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten verurteilt worden ist,
+2. der wegen einer nach Beendigung des Beamtenverhältnisses begangenen Tat durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes im ordentlichen Strafverfahren
+
+a) wegen einer vorsätzlichen Tat zu Freiheitsstrafe von mindestens zwei Jahren oder
+
+b) wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates, Volksverhetzung oder Landesverrat und Gefährdung der äußeren Sicherheit strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten
+
+verurteilt worden ist,
+
+verliert mit der Rechtskraft der Entscheidung seine Rechte als Ruhestandsbeamter. Entsprechendes gilt, wenn der Ruhestandsbeamte auf Grund einer Entscheidung des Bundesverfassungsgerichts gemäß Artikel 18 des Grundgesetzes ein Grundrecht verwirkt hat.
 
 (2) Die §§ 42 und 43 des Bundesbeamtengesetzes sind entsprechend anzuwenden.
 
@@ -1082,11 +1386,25 @@ Kommt ein Ruhestandsbeamter entgegen den Vorschriften des § 46 Abs. 1 und des �
 
 4. für jeden Berechtigten, der durch ein deutsches Gericht im Geltungsbereich dieses Gesetzes im ordentlichen Strafverfahren wegen eines Verbrechens zu Freiheitsstrafe von mindestens zwei Jahren oder wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates, Volksverhetzung oder Landesverrat und Gefährdung der äußeren Sicherheit strafbar ist, zu Freiheitsstrafe von mindestens sechs Monaten verurteilt worden ist, mit der Rechtskraft des Urteils.
 
+Entsprechendes gilt, wenn der Berechtigte auf Grund einer Entscheidung des Bundesverfassungsgerichts gemäß Artikel 18 des Grundgesetzes ein Grundrecht verwirkt hat. In den Fällen des Satzes 1 Nr. 4 und des Satzes 2 gilt § 41 sinngemäß. Die §§ 42 und 43 des Bundesbeamtengesetzes finden entsprechende Anwendung.
+
 (2) Waisengeld wird nach Vollendung des 18. Lebensjahres auf Antrag gewährt, solange die Waise
 
-1. das 27. Lebensjahr noch nicht vollendet hat und a)sich in Schulausbildung oder Berufsausbildung befindet,b)sich in einer Übergangszeit von höchstens vier Kalendermonaten befindet, die zwischen zwei Ausbildungsabschnitten oder zwischen einem Ausbildungsabschnitt und der Ableistung des gesetzlichen Wehr- oder Zivildienstes oder der Ableistung eines freiwilligen Dienstes im Sinne des Buchstaben c liegt, oderc)einen freiwilligen Dienst im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes leistet; sich in Schulausbildung oder Berufsausbildung befindet, sich in einer Übergangszeit von höchstens vier Kalendermonaten befindet, die zwischen zwei Ausbildungsabschnitten oder zwischen einem Ausbildungsabschnitt und der Ableistung des gesetzlichen Wehr- oder Zivildienstes oder der Ableistung eines freiwilligen Dienstes im Sinne des Buchstaben c liegt, oder einen freiwilligen Dienst im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes leistet;
+1. das 27. Lebensjahr noch nicht vollendet hat und
 
-2. wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten; Waisengeld wird auch über das 27. Lebensjahr hinaus gewährt, wenn a)die Behinderung vor Vollendung des 27. Lebensjahres eingetreten ist undb)die Waise ledig oder verwitwet ist oder ihr Ehegatte oder früherer Ehegatte ihr keinen ausreichenden Unterhalt leisten kann oder dem Grunde nach nicht unterhaltspflichtig ist und sie auch nicht unterhält. die Behinderung vor Vollendung des 27. Lebensjahres eingetreten ist und die Waise ledig oder verwitwet ist oder ihr Ehegatte oder früherer Ehegatte ihr keinen ausreichenden Unterhalt leisten kann oder dem Grunde nach nicht unterhaltspflichtig ist und sie auch nicht unterhält.
+a) sich in Schulausbildung oder Berufsausbildung befindet,
+
+b) sich in einer Übergangszeit von höchstens vier Kalendermonaten befindet, die zwischen zwei Ausbildungsabschnitten oder zwischen einem Ausbildungsabschnitt und der Ableistung des gesetzlichen Wehr- oder Zivildienstes oder der Ableistung eines freiwilligen Dienstes im Sinne des Buchstaben c liegt, oder
+
+c) einen freiwilligen Dienst im Sinne des § 32 Absatz 4 Satz 1 Nummer 2 Buchstabe d des Einkommensteuergesetzes leistet;
+
+2. wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten; Waisengeld wird auch über das 27. Lebensjahr hinaus gewährt, wenn
+
+a) die Behinderung vor Vollendung des 27. Lebensjahres eingetreten ist und
+
+b) die Waise ledig oder verwitwet ist oder ihr Ehegatte oder früherer Ehegatte ihr keinen ausreichenden Unterhalt leisten kann oder dem Grunde nach nicht unterhaltspflichtig ist und sie auch nicht unterhält.
+
+In den Fällen des Satzes 1 Nummer 1 Buchstabe a und b sowie Nummer 2 erhöht sich die jeweilige Altersgrenze für eine Waise, die einen in § 32 Absatz 5 Satz 1 Nummer 1 oder 2 des Einkommensteuergesetzes genannten Dienst oder eine in § 32 Absatz 5 Satz 1 Nummer 3 des Einkommensteuergesetzes genannte Tätigkeit ausgeübt hat, um den Zeitraum, der der Dauer des jeweiligen Dienstes oder der jeweiligen Tätigkeit entspricht. Die Altersgrenze erhöht sich jedoch höchstens um die Dauer des inländischen gesetzlichen Grundwehrdienstes oder bei anerkannten Kriegsdienstverweigerern um die Dauer des inländischen gesetzlichen Zivildienstes. Die Ableistung eines freiwilligen Dienstes im Sinne des Satzes 1 Nummer 1 Buchstabe c ist kein gleichgestellter Dienst im Sinne des Satzes 2. In den Fällen des Satzes 1 Nummer 2 wird Waisengeld ungeachtet der Höhe eines eigenen Einkommens dem Grunde nach gewährt. Soweit ein eigenes Einkommen der Waise jedoch das Zweifache des Mindestvollwaisengeldes nach § 14 Absatz 4 Satz 2 in Verbindung mit § 24 Absatz 1 übersteigt, wird es zur Hälfte auf das Waisengeld zuzüglich des Unterschiedsbetrages nach § 50 Absatz 1 angerechnet.
 
 (3) Hat eine Witwe geheiratet und wird die Ehe aufgelöst, so lebt der Anspruch auf Witwengeld wieder auf; ein von der Witwe infolge Auflösung der Ehe erworbener neuer Versorgungs-, Unterhalts- oder Rentenanspruch ist auf das Witwengeld und den Unterschiedsbetrag nach § 50 Abs. 1 anzurechnen. Wird eine in Satz 1 genannte Leistung nicht beantragt oder wird auf sie verzichtet oder wird an ihrer Stelle eine Abfindung, Kapitalleistung oder Beitragserstattung gezahlt, ist der Betrag anzurechnen, der ansonsten zu zahlen wäre. Der Auflösung der Ehe steht die Nichtigerklärung gleich.
 
@@ -1106,6 +1424,8 @@ Kommt ein Ruhestandsbeamter entgegen den Vorschriften des § 46 Abs. 1 und des �
 
 5. die Erfüllung der allgemeinen Wartezeit nach dem Sechsten Buch Sozialgesetzbuch
 
+unverzüglich anzuzeigen. Auf Verlangen der Regelungsbehörde ist der Versorgungsberechtigte verpflichtet, Nachweise vorzulegen oder der Erteilung erforderlicher Nachweise oder Auskünfte, die für die Versorgungsbezüge erheblich sind, durch Dritte zuzustimmen. Die Regelungsbehörde oder die für das Bezügezahlungsverfahren zuständige Stelle darf diejenigen Daten übermitteln, die für Datenübermittlungen nach § 69 Absatz 1 Nummer 1 und 2 des Zehnten Buches Sozialgesetzbuch oder nach § 151 des Sechsten Buches Sozialgesetzbuch erforderlich sind.
+
 (2a) Wer Dienstunfallfürsorgeleistungen nach Abschnitt 5 beantragt oder erhält, hat gegenüber der obersten Dienstbehörde oder der von ihr bestimmten Stelle alle Tatsachen anzugeben, die für die Leistung erheblich sind. Absatz 2 Satz 2 gilt entsprechend.
 
 (3) Kommt ein Versorgungsberechtigter der ihm nach Absatz 2 Satz 1 Nr. 2 und 3 auferlegten Verpflichtung schuldhaft nicht nach, so kann ihm die Versorgung ganz oder teilweise auf Zeit oder Dauer entzogen werden. Beim Vorliegen besonderer Verhältnisse kann die Versorgung ganz oder teilweise wieder zuerkannt werden. Die Entscheidung trifft die oberste Dienstbehörde oder die von ihr bestimmte Stelle.
@@ -1121,6 +1441,8 @@ Kommt ein Ruhestandsbeamter entgegen den Vorschriften des § 46 Abs. 1 und des �
 1. zu den Gründen der Dienstunfähigkeit nach Hauptdiagnoseklassen und
 
 2. zur Person und letzten Beschäftigung des Betroffenen, die zur statistischen Auswertung erforderlich sind.
+
+Soweit entsprechende Daten nicht vorliegen, können bei anderen als den in Satz 1 genannten Stellen, insbesondere solchen, die mit der ärztlichen Begutachtung beauftragt wurden, Angaben zu Gründen einer Versetzung in den Ruhestand erhoben werden.
 
 ### § 63 — Gleichstellungen
 
@@ -1147,6 +1469,8 @@ Für die Anwendung dieses Abschnitts gelten
 9. die Bezüge der nach § 32 des Deutschen Richtergesetzes oder einer entsprechenden gesetzlichen Vorschrift nicht im Amt befindlichen Richter und Mitglieder einer obersten Rechnungsprüfungsbehörde als Ruhegehalt,
 
 10. die Bezüge, die nach oder entsprechend § 4 Abs. 1 Satz 1 des Bundesbesoldungsgesetzes gewährt werden, als Ruhegehalt;
+
+die Empfänger dieser Versorgungsbezüge gelten als Ruhestandsbeamte, Witwen oder Waisen.
 
 ## Abschnitt 8: Sondervorschriften
 
@@ -1198,7 +1522,15 @@ Erleidet der Ehrenbeamte einen Dienstunfall (§ 31), so hat er Anspruch auf ein 
 
 1. Die Witwenabfindung richtet sich nach diesem Gesetz.
 
-2. Die §§ 3, 9, 22 Abs. 1 Satz 2 und 3, die §§ 33, 34, 42 Satz 2, die §§ 49 bis 50a, 51, 52, 55 Abs. 1 Satz 7 und Abs. 2 bis 8, die §§ 57 bis 65, 69e Abs. 3, 4 und 7 sowie § 70 dieses Gesetzes sind anzuwenden. § 6 Abs. 1 Satz 5, § 10 Abs. 2, § 14a Abs. 1, 3 und 4, § 55 Abs. 1 Satz 1 und 2 und § 56 sind in der bis zum 31. Dezember 1991 geltenden Fassung anzuwenden. § 14a Abs. 2 Satz 1 bis 3, § 53 Abs. 1, 2 Nr. 1 bis 3 erste Höchstgrenzenalternative, Abs. 3 bis 10 sowie § 54 sind in der am 1. Januar 2002 geltenden Fassung anzuwenden; § 53 Abs. 2 Nr. 3 zweite Höchstgrenzenalternative dieses Gesetzes ist mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „71,75“ die Zahl „75“ tritt. In den Fällen der §§ 140 und 141a des Bundesbeamtengesetzes in der Fassung vom 28. Juli 1972 (BGBl. I S. 1288) oder des entsprechenden Landesrechts richten sich die ruhegehaltfähigen Dienstbezüge und der Ruhegehaltssatz nach den §§ 36 und 37 in der bis zum 31. Dezember 1991 geltenden Fassung; § 69e Abs. 3 und 4 ist in diesen Fällen nicht anzuwenden. Satz 4 Halbsatz 2 gilt entsprechend für die Bezüge der entpflichteten Hochschullehrer sowie für die von den §§ 181a und 181b des Bundesbeamtengesetzes in der Fassung vom 28. Juli 1972 (BGBl. I S. 1288) oder entsprechenden landesrechtlichen Vorschriften erfassten Versorgungsempfänger. Ist in den Fällen des § 54 dieses Gesetzes die Ruhensregelung nach dem bis zum 31. Dezember 1976 geltenden Recht für den Versorgungsempfänger günstiger, verbleibt es dabei, solange eine weitere Versorgung besteht. Solange ein über den 1. Januar 1999 hinaus bestehendes Beschäftigungsverhältnis andauert, finden, wenn dies für den Versorgungsempfänger günstiger ist, die §§ 53 und 53a in der bis zum 31. Dezember 1998 geltenden Fassung, längstens für weitere sieben Jahre vom 1. Januar 1999 an, mit folgenden Maßgaben Anwendung:a)Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1976 geltenden Recht für den Versorgungsempfänger günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1976 hinaus bestehendes Beschäftigungsverhältnis andauert.b)Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1991 geltenden Recht günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1991 hinaus bestehendes Beschäftigungsverhältnis andauert.c)Bei der Anwendung des § 53a Abs. 1 Satz 1 treten an die Stelle der dort genannten Vorschriften die entsprechenden Vorschriften des bis zum 31. Dezember 1976 geltenden Rechts.d)§ 53a gilt nicht, solange eine am 31. Dezember 1991 über diesen Zeitpunkt hinaus bestehende Beschäftigung oder Tätigkeit eines Ruhestandsbeamten andauert. Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1976 geltenden Recht für den Versorgungsempfänger günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1976 hinaus bestehendes Beschäftigungsverhältnis andauert. Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1991 geltenden Recht günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1991 hinaus bestehendes Beschäftigungsverhältnis andauert. Bei der Anwendung des § 53a Abs. 1 Satz 1 treten an die Stelle der dort genannten Vorschriften die entsprechenden Vorschriften des bis zum 31. Dezember 1976 geltenden Rechts. § 53a gilt nicht, solange eine am 31. Dezember 1991 über diesen Zeitpunkt hinaus bestehende Beschäftigung oder Tätigkeit eines Ruhestandsbeamten andauert.
+2. Die §§ 3, 9, 22 Abs. 1 Satz 2 und 3, die §§ 33, 34, 42 Satz 2, die §§ 49 bis 50a, 51, 52, 55 Abs. 1 Satz 7 und Abs. 2 bis 8, die §§ 57 bis 65, 69e Abs. 3, 4 und 7 sowie § 70 dieses Gesetzes sind anzuwenden. § 6 Abs. 1 Satz 5, § 10 Abs. 2, § 14a Abs. 1, 3 und 4, § 55 Abs. 1 Satz 1 und 2 und § 56 sind in der bis zum 31. Dezember 1991 geltenden Fassung anzuwenden. § 14a Abs. 2 Satz 1 bis 3, § 53 Abs. 1, 2 Nr. 1 bis 3 erste Höchstgrenzenalternative, Abs. 3 bis 10 sowie § 54 sind in der am 1. Januar 2002 geltenden Fassung anzuwenden; § 53 Abs. 2 Nr. 3 zweite Höchstgrenzenalternative dieses Gesetzes ist mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „71,75“ die Zahl „75“ tritt. In den Fällen der §§ 140 und 141a des Bundesbeamtengesetzes in der Fassung vom 28. Juli 1972 (BGBl. I S. 1288) oder des entsprechenden Landesrechts richten sich die ruhegehaltfähigen Dienstbezüge und der Ruhegehaltssatz nach den §§ 36 und 37 in der bis zum 31. Dezember 1991 geltenden Fassung; § 69e Abs. 3 und 4 ist in diesen Fällen nicht anzuwenden. Satz 4 Halbsatz 2 gilt entsprechend für die Bezüge der entpflichteten Hochschullehrer sowie für die von den §§ 181a und 181b des Bundesbeamtengesetzes in der Fassung vom 28. Juli 1972 (BGBl. I S. 1288) oder entsprechenden landesrechtlichen Vorschriften erfassten Versorgungsempfänger. Ist in den Fällen des § 54 dieses Gesetzes die Ruhensregelung nach dem bis zum 31. Dezember 1976 geltenden Recht für den Versorgungsempfänger günstiger, verbleibt es dabei, solange eine weitere Versorgung besteht. Solange ein über den 1. Januar 1999 hinaus bestehendes Beschäftigungsverhältnis andauert, finden, wenn dies für den Versorgungsempfänger günstiger ist, die §§ 53 und 53a in der bis zum 31. Dezember 1998 geltenden Fassung, längstens für weitere sieben Jahre vom 1. Januar 1999 an, mit folgenden Maßgaben Anwendung:
+
+a) Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1976 geltenden Recht für den Versorgungsempfänger günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1976 hinaus bestehendes Beschäftigungsverhältnis andauert.
+
+b) Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1991 geltenden Recht günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1991 hinaus bestehendes Beschäftigungsverhältnis andauert.
+
+c) Bei der Anwendung des § 53a Abs. 1 Satz 1 treten an die Stelle der dort genannten Vorschriften die entsprechenden Vorschriften des bis zum 31. Dezember 1976 geltenden Rechts.
+
+d) § 53a gilt nicht, solange eine am 31. Dezember 1991 über diesen Zeitpunkt hinaus bestehende Beschäftigung oder Tätigkeit eines Ruhestandsbeamten andauert.
 
 3. Die Mindestversorgungsbezüge (§ 14 Abs. 4 Satz 2 und 3) und die Mindestunfallversorgungsbezüge bestimmen sich nach diesem Gesetz.
 
@@ -1220,7 +1552,13 @@ Die Rechtsverhältnisse der am 1. Januar 1992 vorhandenen Ruhestandsbeamten, ent
 
 1. § 22 Abs. 1 Satz 2 und 3, § 42 Satz 2, die §§ 49, 50, 50a, 52, 55 Abs. 1 Satz 7 und Abs. 2 bis 8 sowie die §§ 57, 58, 61, 62 und 69e Abs. 3, 4, 6 und 7 dieses Gesetzes sind anzuwenden. § 14a Abs. 2 Satz 1 bis 3, § 53 Abs. 1, 2 Nr. 1 bis 3 erste Höchstgrenzenalternative, Abs. 3 bis 10 sowie § 54 sind in der am 1. Januar 2002 geltenden Fassung anzuwenden. § 53 Abs. 2 Nr. 3 zweite Höchstgrenzenalternative dieses Gesetzes ist mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „71,75“ die Zahl „75“ tritt. Auf die von § 82 in der bis zum 31. Dezember 1991 geltenden Fassung erfassten Versorgungsfälle ist § 69e Abs. 3 und 4 nicht anzuwenden.
 
-2. Solange ein über den 1. Januar 1999 hinaus bestehendes Beschäftigungsverhältnis andauert, finden, wenn dies für den Versorgungsempfänger günstiger ist, die §§ 53 und 53a in der bis zum 31. Dezember 1998 geltenden Fassung, längstens für weitere sieben Jahre vom 1. Januar 1999 an, mit folgenden Maßgaben Anwendung:a)Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1991 geltenden Recht günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1991 hinaus bestehendes Beschäftigungsverhältnis andauert.b)Bei der Anwendung des § 53a Abs. 1 Satz 1 treten an die Stelle der dort genannten Vorschriften die entsprechenden Vorschriften des bis zum 31. Dezember 1991 geltenden Rechts.c)§ 53a gilt nicht, solange eine am 31. Dezember 1991 über diesen Zeitpunkt hinaus bestehende Beschäftigung oder Tätigkeit eines Ruhestandsbeamten andauert. Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1991 geltenden Recht günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1991 hinaus bestehendes Beschäftigungsverhältnis andauert. Bei der Anwendung des § 53a Abs. 1 Satz 1 treten an die Stelle der dort genannten Vorschriften die entsprechenden Vorschriften des bis zum 31. Dezember 1991 geltenden Rechts. § 53a gilt nicht, solange eine am 31. Dezember 1991 über diesen Zeitpunkt hinaus bestehende Beschäftigung oder Tätigkeit eines Ruhestandsbeamten andauert.
+2. Solange ein über den 1. Januar 1999 hinaus bestehendes Beschäftigungsverhältnis andauert, finden, wenn dies für den Versorgungsempfänger günstiger ist, die §§ 53 und 53a in der bis zum 31. Dezember 1998 geltenden Fassung, längstens für weitere sieben Jahre vom 1. Januar 1999 an, mit folgenden Maßgaben Anwendung:
+
+a) Ist in den Fällen des § 53 die Ruhensregelung nach dem bis zum 31. Dezember 1991 geltenden Recht günstiger, verbleibt es dabei, solange ein über den 31. Dezember 1991 hinaus bestehendes Beschäftigungsverhältnis andauert.
+
+b) Bei der Anwendung des § 53a Abs. 1 Satz 1 treten an die Stelle der dort genannten Vorschriften die entsprechenden Vorschriften des bis zum 31. Dezember 1991 geltenden Rechts.
+
+c) § 53a gilt nicht, solange eine am 31. Dezember 1991 über diesen Zeitpunkt hinaus bestehende Beschäftigung oder Tätigkeit eines Ruhestandsbeamten andauert.
 
 3. Die Rechtsverhältnisse der Hinterbliebenen eines Ruhestandsbeamten, der nach dem 31. Dezember 1991 verstorben ist, regeln sich nach den ab dem 1. Januar 1992 geltenden Vorschriften, jedoch unter Zugrundelegung des bisherigen Ruhegehalts. § 56 findet in der bis zum 31. Dezember 1991 geltenden Fassung Anwendung. Für die Hinterbliebenen eines entpflichteten Hochschullehrers, der nach dem 31. Dezember 1991 verstorben ist, gilt § 91 Abs. 2 Nr. 3 entsprechend.
 
@@ -1250,9 +1588,21 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 (3) Für am 1. Januar 2001 vorhandene Beamte, die bis zum 31. Dezember 2003 wegen Dienstunfähigkeit in den Ruhestand versetzt werden, gilt Folgendes:
 
-1. § 14 Absatz 3 ist mit folgenden Maßgaben anzuwenden: Zeitpunkt der Versetzung in den RuhestandMinderung des Ruhegehalts für jedes Jahr des vorgezogenen Ruhestandes (Prozent)Höchstsatz der Gesamt- minderung des Ruhegehalts (Prozent)vor dem 1.1.20021,83,6vor dem 1.1.20032,47,2vor dem 1.1.20043,010,8
+1. § 14 Absatz 3 ist mit folgenden Maßgaben anzuwenden:
 
-2. § 13 Absatz 1 Satz 1 ist mit folgenden Maßgaben anzuwenden: Zeitpunkt der Versetzung in den RuhestandUmfang der Berücksichtigung als Zurechnungszeit in Zwölftelnvor dem 1.1.20025vor dem 1.1.20036vor dem 1.1.20047
+| Zeitpunkt der Versetzung in den Ruhestand | Minderung des Ruhegehalts für jedes Jahr des vorgezogenen Ruhestandes (Prozent) | Höchstsatz der Gesamt- minderung des Ruhegehalts (Prozent) |
+| --- | --- | --- |
+| vor dem 1.1.2002 | 1,8 | 3,6 |
+| vor dem 1.1.2003 | 2,4 | 7,2 |
+| vor dem 1.1.2004 | 3,0 | 10,8 |
+
+2. § 13 Absatz 1 Satz 1 ist mit folgenden Maßgaben anzuwenden:
+
+| Zeitpunkt der Versetzung in den Ruhestand | Umfang der Berücksichtigung als Zurechnungszeit in Zwölfteln |
+| --- | --- |
+| vor dem 1.1.2002 | 5 |
+| vor dem 1.1.2003 | 6 |
+| vor dem 1.1.2004 | 7 |
 
 (4) Für am 1. Januar 2001 vorhandene Beamte, die vor dem 1. Januar 1942 geboren sind, wegen Dienstunfähigkeit in den Ruhestand versetzt werden und zu diesem Zeitpunkt mindestens 40 Jahre ruhegehaltfähige Dienstzeit nach § 6, § 8 oder § 9 zurückgelegt haben, gilt Absatz 1 entsprechend.
 
@@ -1269,6 +1619,20 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 3. Mit dem Inkrafttreten der achten auf den 31. Dezember 2002 folgenden Anpassung nach § 70 ist § 56 Abs. 1 und 6 in der bis zum 31. Dezember 2001 geltenden Fassung mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „1,875“ die Zahl „1,79375“ sowie an die Stelle der Zahl „2,5“ die Zahl „2,39167“ tritt. § 69c Abs. 5 bleibt unberührt.
 
 (2) Auf Versorgungsfälle, die nach dem 31. Dezember 2001 eintreten, sind § 14 Abs. 1 und 6, § 14a Abs. 1 Satz 1 Nr. 3 und Abs. 2, § 47a Abs. 1, die §§ 50e und 53 Abs. 2 Nr. 3 erste Höchstgrenzenalternative, § 54 Abs. 2 sowie § 66 Abs. 2 und 8 in der bis zum 31. Dezember 2002 geltenden Fassung anzuwenden. § 50e Abs. 1 dieses Gesetzes ist mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „66,97“ jeweils die Zahl „70“ tritt. § 53 Abs. 2 Nr. 3 zweite Höchstgrenzenalternative dieses Gesetzes ist mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „71,75“ die Zahl „75“ tritt. § 56 Abs. 1 und 6 ist mit der Maßgabe anzuwenden, dass an die Stelle der Zahl „1,79375“ die Zahl „1,875“ sowie an die Stelle der Zahl „2,39167“ die Zahl „2,5“ tritt. Die Sätze 1 bis 4 sind mit dem Inkrafttreten der achten auf den 31. Dezember 2002 folgenden Anpassung nach § 70 nicht mehr anzuwenden.
+
+(3) Ab der ersten auf den 31. Dezember 2002 folgenden Anpassung nach § 70 werden die der Berechnung der Versorgungsbezüge zugrunde liegenden ruhegehaltfähigen Dienstbezüge bis zur siebten Anpassung nach § 70 durch einen Anpassungsfaktor nach Maßgabe der folgenden Tabelle vermindert:
+
+| Anpassung nach dem 31. Dezember 2002 | Anpassungsfaktor |
+| --- | --- |
+| 1. | 0,99458 |
+| 2. | 0,98917 |
+| 3. | 0,98375 |
+| 4. | 0,97833 |
+| 5. | 0,97292 |
+| 6. | 0,96750 |
+| 7. | 0,96208 |
+
+Dies gilt nicht für das Ruhegehalt, das durch Anwendung des § 14 Absatz 4 Satz 1 und 2 und § 91 Absatz 2 Nummer 1 ermittelt ist. Für Versorgungsbezüge, deren Berechnung ein Ortszuschlag nach dem Bundesbesoldungsgesetz in der bis zum 30. Juni 1997 geltenden Fassung nicht zugrunde liegt, und für Versorgungsbezüge, die in festen Beträgen festgesetzt sind, sowie bei der Anwendung von Ruhensvorschriften (§§ 53 bis 56) gelten die Sätze 1 und 2 entsprechend. Zu den ruhegehaltfähigen Dienstbezügen im Sinne des Satzes 1 gehören auch die Anpassungszuschläge, der Strukturausgleich sowie Erhöhungszuschläge nach den Artikeln 5 und 6 des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes vom 15. April 1970 (BGBl. I S. 339). Für die von den Erhöhungen 2003/2004 nach § 71 ausgenommenen Versorgungsempfänger beginnt die Verminderung nach Satz 1 am 1. Januar 2005 mit dem dritten Anpassungsfaktor.
 
 (4) In Versorgungsfällen, die vor der achten auf den 31. Dezember 2002 folgenden Anpassung nach § 70 eingetreten sind, wird der den Versorgungsbezügen zugrunde liegende Ruhegehaltssatz mit dem Inkrafttreten und vor dem Vollzug der achten Anpassung nach § 70 mit dem Faktor 0,95667 vervielfältigt; § 14 Abs. 1 Satz 2 und 3 ist anzuwenden. Der nach Satz 1 verminderte Ruhegehaltssatz gilt als neu festgesetzt. Er ist ab dem Tag der achten Anpassung nach § 70 der Berechnung der Versorgungsbezüge zugrunde zu legen. Satz 1 gilt nicht für das Ruhegehalt, das durch Anwendung des § 14 Abs. 4 Satz 1 und 2 und § 91 Abs. 2 Nr. 1 ermittelt ist.
 
@@ -1290,7 +1654,13 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 (1) Für Versorgungsfälle, die vor dem 1. Juli 2009 eingetreten sind, gilt Folgendes:
 
-1. § 5 Abs. 1 dieses Gesetzes ist mit folgenden Maßgaben anzuwenden: a)§ 2 Abs. 1 Satz 1 sowie Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes gilt entsprechend. Die Zuordnung im Sinne des § 2 Abs. 3 des Besoldungsüberleitungsgesetzes erfolgt innerhalb der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet, zu dem Betrag der Stufe, der dem Betrag nach § 2 Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes entspricht oder unmittelbar darunter liegt. Liegt der zugeordnete Betrag nach Satz 2 unter dem Betrag nach § 2 Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes, wird in Höhe der Differenz ein Überleitungsbetrag als ruhegehaltfähiger Dienstbezug gewährt. Der Überleitungsbetrag ist bei allgemeinen Erhöhungen oder Verminderungen der Versorgungsbezüge nach § 70 entsprechend anzupassen. Der Überleitungsbetrag gehört zu den der Bemessung nach § 2 der Zweiten Besoldungs-Übergangsverordnung zugrunde zu legenden Dienstbezügen. Auf die ruhegehaltfähigen Dienstbezüge nach Satz 1, die nicht von Satz 2 erfasst werden, ist § 2 Abs. 2 Satz 2 des Besoldungsüberleitungsgesetzes entsprechend anzuwenden.b)Für Versorgungsbezüge, deren Berechnung ruhegehaltfähige Dienstbezüge nach der Bundesbesoldungsordnung B zugrunde liegen, gelten die Beträge nach § 20 Abs. 2 des Bundesbesoldungsgesetzes.c)Für die nicht von den Buchstaben a und b erfassten ruhegehaltfähigen Dienstbezüge mit Ausnahme des Familienzuschlags der Stufe 1 gilt § 2 Abs. 2 Satz 2 des Besoldungsüberleitungsgesetzes entsprechend. Zu den ruhegehaltfähigen Dienstbezügen nach Satz 1 gehören auch die Anpassungszuschläge, der Strukturausgleich sowie Erhöhungszuschläge nach den Artikeln 5 und 6 des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes vom 15. April 1970 (BGBl. I S. 339). § 2 Abs. 1 Satz 1 sowie Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes gilt entsprechend. Die Zuordnung im Sinne des § 2 Abs. 3 des Besoldungsüberleitungsgesetzes erfolgt innerhalb der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet, zu dem Betrag der Stufe, der dem Betrag nach § 2 Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes entspricht oder unmittelbar darunter liegt. Liegt der zugeordnete Betrag nach Satz 2 unter dem Betrag nach § 2 Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes, wird in Höhe der Differenz ein Überleitungsbetrag als ruhegehaltfähiger Dienstbezug gewährt. Der Überleitungsbetrag ist bei allgemeinen Erhöhungen oder Verminderungen der Versorgungsbezüge nach § 70 entsprechend anzupassen. Der Überleitungsbetrag gehört zu den der Bemessung nach § 2 der Zweiten Besoldungs-Übergangsverordnung zugrunde zu legenden Dienstbezügen. Auf die ruhegehaltfähigen Dienstbezüge nach Satz 1, die nicht von Satz 2 erfasst werden, ist § 2 Abs. 2 Satz 2 des Besoldungsüberleitungsgesetzes entsprechend anzuwenden. Für Versorgungsbezüge, deren Berechnung ruhegehaltfähige Dienstbezüge nach der Bundesbesoldungsordnung B zugrunde liegen, gelten die Beträge nach § 20 Abs. 2 des Bundesbesoldungsgesetzes. Für die nicht von den Buchstaben a und b erfassten ruhegehaltfähigen Dienstbezüge mit Ausnahme des Familienzuschlags der Stufe 1 gilt § 2 Abs. 2 Satz 2 des Besoldungsüberleitungsgesetzes entsprechend. Zu den ruhegehaltfähigen Dienstbezügen nach Satz 1 gehören auch die Anpassungszuschläge, der Strukturausgleich sowie Erhöhungszuschläge nach den Artikeln 5 und 6 des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes vom 15. April 1970 (BGBl. I S. 339).
+1. § 5 Abs. 1 dieses Gesetzes ist mit folgenden Maßgaben anzuwenden:
+
+a) § 2 Abs. 1 Satz 1 sowie Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes gilt entsprechend. Die Zuordnung im Sinne des § 2 Abs. 3 des Besoldungsüberleitungsgesetzes erfolgt innerhalb der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet, zu dem Betrag der Stufe, der dem Betrag nach § 2 Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes entspricht oder unmittelbar darunter liegt. Liegt der zugeordnete Betrag nach Satz 2 unter dem Betrag nach § 2 Abs. 2 Satz 1, 2 und 4 des Besoldungsüberleitungsgesetzes, wird in Höhe der Differenz ein Überleitungsbetrag als ruhegehaltfähiger Dienstbezug gewährt. Der Überleitungsbetrag ist bei allgemeinen Erhöhungen oder Verminderungen der Versorgungsbezüge nach § 70 entsprechend anzupassen. Der Überleitungsbetrag gehört zu den der Bemessung nach § 2 der Zweiten Besoldungs-Übergangsverordnung zugrunde zu legenden Dienstbezügen. Auf die ruhegehaltfähigen Dienstbezüge nach Satz 1, die nicht von Satz 2 erfasst werden, ist § 2 Abs. 2 Satz 2 des Besoldungsüberleitungsgesetzes entsprechend anzuwenden.
+
+b) Für Versorgungsbezüge, deren Berechnung ruhegehaltfähige Dienstbezüge nach der Bundesbesoldungsordnung B zugrunde liegen, gelten die Beträge nach § 20 Abs. 2 des Bundesbesoldungsgesetzes.
+
+c) Für die nicht von den Buchstaben a und b erfassten ruhegehaltfähigen Dienstbezüge mit Ausnahme des Familienzuschlags der Stufe 1 gilt § 2 Abs. 2 Satz 2 des Besoldungsüberleitungsgesetzes entsprechend. Zu den ruhegehaltfähigen Dienstbezügen nach Satz 1 gehören auch die Anpassungszuschläge, der Strukturausgleich sowie Erhöhungszuschläge nach den Artikeln 5 und 6 des Siebenten Gesetzes zur Änderung des Bundesbesoldungsgesetzes vom 15. April 1970 (BGBl. I S. 339).
 
 2. (weggefallen)
 
@@ -1298,7 +1668,9 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 (2) Für Versorgungsfälle, die ab dem 1. Juli 2009 eintreten, gilt Folgendes:
 
-1. § 5 Abs. 1 ist für Beamte, die aus einer zugeordneten Überleitungsstufe nach § 2 Abs. 3 des Besoldungsüberleitungsgesetzes in den Ruhestand treten oder versetzt werden, mit folgenden Maßgaben anzuwenden: Ruhegehaltfähig ist das Grundgehalt der Stufe, die unmittelbar unter der nach § 2 Abs. 3 des Besoldungsüberleitungsgesetzes zugeordneten Überleitungsstufe liegt. In Höhe der Differenz zu dem Betrag der Überleitungsstufe nach Satz 1 wird ein Überleitungsbetrag als ruhegehaltfähiger Dienstbezug gewährt. Absatz 1 Nr. 1 Buchstabe a Satz 4 und 5 ist anzuwenden.
+1. § 5 Abs. 1 ist für Beamte, die aus einer zugeordneten Überleitungsstufe nach § 2 Abs. 3 des Besoldungsüberleitungsgesetzes in den Ruhestand treten oder versetzt werden, mit folgenden Maßgaben anzuwenden:
+
+Ruhegehaltfähig ist das Grundgehalt der Stufe, die unmittelbar unter der nach § 2 Abs. 3 des Besoldungsüberleitungsgesetzes zugeordneten Überleitungsstufe liegt. In Höhe der Differenz zu dem Betrag der Überleitungsstufe nach Satz 1 wird ein Überleitungsbetrag als ruhegehaltfähiger Dienstbezug gewährt. Absatz 1 Nr. 1 Buchstabe a Satz 4 und 5 ist anzuwenden.
 
 2. Absatz 1 Nr. 3 gilt entsprechend.
 
@@ -1310,7 +1682,28 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 1. An die Stelle der Vollendung des 65. Lebensjahres tritt, wenn sie vor dem 1. Januar 1952 geboren sind, die Vollendung des 63. Lebensjahres.
 
-2. An die Stelle der Vollendung des 65. Lebensjahres tritt, wenn sie nach dem 31. Dezember 1951 und vor dem 1. Januar 1964 geboren sind, das Erreichen folgenden Lebensalters: Geburtsdatum bisLebensalterJahrMonat31. Januar 195263129. Februar 195263231. März 195263330. April 195263431. Mai 195263531. Dezember 195263631. Dezember 195363731. Dezember 195463831. Dezember 195563931. Dezember 1956631031. Dezember 1957631131. Dezember 195864031. Dezember 195964231. Dezember 196064431. Dezember 196164631. Dezember 196264831. Dezember 19636410
+2. An die Stelle der Vollendung des 65. Lebensjahres tritt, wenn sie nach dem 31. Dezember 1951 und vor dem 1. Januar 1964 geboren sind, das Erreichen folgenden Lebensalters:
+
+| Geburtsdatum bis | Lebensalter |  |
+| --- | --- | --- |
+| Jahr | Monat |  |
+| 31. Januar 1952 | 63 | 1 |
+| 29. Februar 1952 | 63 | 2 |
+| 31. März 1952 | 63 | 3 |
+| 30. April 1952 | 63 | 4 |
+| 31. Mai 1952 | 63 | 5 |
+| 31. Dezember 1952 | 63 | 6 |
+| 31. Dezember 1953 | 63 | 7 |
+| 31. Dezember 1954 | 63 | 8 |
+| 31. Dezember 1955 | 63 | 9 |
+| 31. Dezember 1956 | 63 | 10 |
+| 31. Dezember 1957 | 63 | 11 |
+| 31. Dezember 1958 | 64 | 0 |
+| 31. Dezember 1959 | 64 | 2 |
+| 31. Dezember 1960 | 64 | 4 |
+| 31. Dezember 1961 | 64 | 6 |
+| 31. Dezember 1962 | 64 | 8 |
+| 31. Dezember 1963 | 64 | 10 |
 
 3. Für am 12. Februar 2009 vorhandene Beamte, die vor dem 1. Januar 1955 geboren sind, deren Schwerbehinderung im Sinne des § 2 Abs. 2 des Neunten Buches Sozialgesetzbuch bis zum 31. Dezember 2006 anerkannt und denen Altersteilzeit nach § 93 Absatz 1 des Bundesbeamtengesetzes bewilligt wurde, sowie für Beamte, die nach den §§ 52 und 93 Absatz 2 Satz 3 des Bundesbeamtengesetzes in den Ruhestand versetzt werden, gilt § 14 Abs. 3 in der bis zum 11. Februar 2009 geltenden Fassung.
 
@@ -1318,7 +1711,14 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 1. An die Stelle des Erreichens der gesetzlichen Altersgrenze tritt, wenn sie vor dem 1. Januar 1949 geboren sind, die Vollendung des 65. Lebensjahres.
 
-2. An die Stelle des Erreichens der gesetzlichen Altersgrenze tritt, wenn sie nach dem 31. Dezember 1948 und vor dem 1. Januar 1950 geboren sind, das Erreichen folgenden Lebensalters: Geburtsdatum bisLebensalterJahrMonat31. Januar 194965128. Februar 194965231. Dezember 1949653
+2. An die Stelle des Erreichens der gesetzlichen Altersgrenze tritt, wenn sie nach dem 31. Dezember 1948 und vor dem 1. Januar 1950 geboren sind, das Erreichen folgenden Lebensalters:
+
+| Geburtsdatum bis | Lebensalter |  |
+| --- | --- | --- |
+| Jahr | Monat |  |
+| 31. Januar 1949 | 65 | 1 |
+| 28. Februar 1949 | 65 | 2 |
+| 31. Dezember 1949 | 65 | 3 |
 
 3. Für am 12. Februar 2009 vorhandene Beamte, die vor dem 1. Januar 1955 geboren sind und denen Altersteilzeit nach § 93 Absatz 1 des Bundesbeamtengesetzes bewilligt wurde, tritt an die Stelle des Erreichens der für den Beamten geltenden gesetzlichen Altersgrenze die Vollendung des 65. Lebensjahres.
 
@@ -1326,7 +1726,28 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 1. An die Stelle der Vollendung des 65. Lebensjahres tritt, wenn sie vor dem 1. Januar 2012 in den Ruhestand versetzt werden, die Vollendung des 63. Lebensjahres.
 
-2. An die Stelle der Vollendung des 65. Lebensjahres tritt, wenn sie nach dem 31. Dezember 2011 und vor dem 1. Januar 2024 in den Ruhestand versetzt werden, das Erreichen folgenden Lebensalters: Zeitpunkt der Versetzung in den Ruhestand vor demLebensalterJahrMonat1. Februar 20126311. März 20126321. April 20126331. Mai 20126341. Juni 20126351. Januar 20136361. Januar 20146371. Januar 20156381. Januar 20166391. Januar 201763101. Januar 201863111. Januar 20196401. Januar 20206421. Januar 20216441. Januar 20226461. Januar 20236481. Januar 20246410
+2. An die Stelle der Vollendung des 65. Lebensjahres tritt, wenn sie nach dem 31. Dezember 2011 und vor dem 1. Januar 2024 in den Ruhestand versetzt werden, das Erreichen folgenden Lebensalters:
+
+| Zeitpunkt der Versetzung in den Ruhestand vor dem | Lebensalter |  |
+| --- | --- | --- |
+| Jahr | Monat |  |
+| 1. Februar 2012 | 63 | 1 |
+| 1. März 2012 | 63 | 2 |
+| 1. April 2012 | 63 | 3 |
+| 1. Mai 2012 | 63 | 4 |
+| 1. Juni 2012 | 63 | 5 |
+| 1. Januar 2013 | 63 | 6 |
+| 1. Januar 2014 | 63 | 7 |
+| 1. Januar 2015 | 63 | 8 |
+| 1. Januar 2016 | 63 | 9 |
+| 1. Januar 2017 | 63 | 10 |
+| 1. Januar 2018 | 63 | 11 |
+| 1. Januar 2019 | 64 | 0 |
+| 1. Januar 2020 | 64 | 2 |
+| 1. Januar 2021 | 64 | 4 |
+| 1. Januar 2022 | 64 | 6 |
+| 1. Januar 2023 | 64 | 8 |
+| 1. Januar 2024 | 64 | 10 |
 
 3. Für Beamte, die vor dem 1. Januar 2024 in den Ruhestand versetzt werden, gilt § 14 Abs. 3 Satz 6 mit der Maßgabe, dass an die Stelle der Zahl „40“ die Zahl „35“ tritt. “
 
@@ -1334,13 +1755,27 @@ Für Versorgungsfälle, die vor dem 1. Juli 1997 eingetreten sind, finden § 5 A
 
 Ist der Anspruch nach § 43 in der Zeit vom 1. November 1991 bis zum 12. Dezember 2011 entstanden, beträgt die Unfallentschädigung
 
-1. im Fall des § 43 Absatz 1150 000 Euro,
+1.
 
-2. im Fall des § 43 Absatz 2Nummer 1100 000 Euro,
+| im Fall des § 43 Absatz 1 | 150 000 Euro, |
+| --- | --- |
 
-3. im Fall des § 43 Absatz 2Nummer 240 000 Euro,
+2.
 
-4. im Fall des § 43 Absatz 2Nummer 320 000 Euro.
+| im Fall des § 43 Absatz 2 Nummer 1 | 100 000 Euro, |
+| --- | --- |
+
+3.
+
+| im Fall des § 43 Absatz 2 Nummer 2 | 40 000 Euro, |
+| --- | --- |
+
+4.
+
+| im Fall des § 43 Absatz 2 Nummer 3 | 20 000 Euro. |
+| --- | --- |
+
+Aus gleichem Anlass bereits gewährte Leistungen nach § 43 sind anzurechnen.
 
 ### § 69j — Übergangsregelung aus Anlass des Professorenbesoldungsneuregelungsgesetzes
 
@@ -1362,7 +1797,13 @@ Für Versorgungsfälle, die vor dem 11. Januar 2017 eingetreten sind, sind § 6 
 
 2. bereits beendet war und der Beamte auf Grund dieser Verwendung einen Anspruch auf eine laufende Alterssicherungsleistung hat oder
 
-3. bereits beendet war und der Beamte auf Grund dieser Verwendung einen Anspruch auf eine Alterssicherungsleistung in Form eines Kapitalbetrages (§ 6a Absatz 2) hat mit den Maßgaben, dass a)abweichend von § 6a Absatz 3 Satz 1 der Kapitalbetrag vom Beginn des auf die Beendigung der Verwendung folgenden Monats bis zum 30. Juni 2020 zu verzinsen ist undb)der Antrag nach § 6a Absatz 4 Satz 1 bis zum 31. Januar 2022 gestellt werden kann. abweichend von § 6a Absatz 3 Satz 1 der Kapitalbetrag vom Beginn des auf die Beendigung der Verwendung folgenden Monats bis zum 30. Juni 2020 zu verzinsen ist und der Antrag nach § 6a Absatz 4 Satz 1 bis zum 31. Januar 2022 gestellt werden kann.
+3. bereits beendet war und der Beamte auf Grund dieser Verwendung einen Anspruch auf eine Alterssicherungsleistung in Form eines Kapitalbetrages (§ 6a Absatz 2) hat mit den Maßgaben, dass
+
+a) abweichend von § 6a Absatz 3 Satz 1 der Kapitalbetrag vom Beginn des auf die Beendigung der Verwendung folgenden Monats bis zum 30. Juni 2020 zu verzinsen ist und
+
+b) der Antrag nach § 6a Absatz 4 Satz 1 bis zum 31. Januar 2022 gestellt werden kann.
+
+Die Zeit einer vor dem 1. Juli 2020 bereits beendeten Verwendung im Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung ist ungeachtet des § 6a ruhegehaltfähig, sofern die für diese Zeit zustehende Alterssicherungsleistung im Sinne des § 6a Absatz 2 bereits vor dem 1. Juli 2020 an den Dienstherrn abgeführt worden ist.
 
 (2) Für am 30. Juni 2020 vorhandene Versorgungsempfänger gilt vorbehaltlich von Satz 2 die bisherige Rechtslage weiter, insbesondere sind § 6 Absatz 3 Nummer 4, § 7 Satz 1 Nummer 1 Buchstabe b, § 55 Absatz 1 Satz 8 und 9, die §§ 56, 69c Absatz 5 sowie § 85 Absatz 6 Satz 2 bis 4 in der bis zum 30. Juni 2020 geltenden Fassung weiter anzuwenden; dabei bleiben § 69 Absatz 1 Nummer 2 Satz 2, Nummer 4 Satz 1, Nummer 6 Satz 1, Absatz 4 Satz 2, § 69a Nummer 3 Satz 2, Nummer 5 Satz 3 und § 69e Absatz 1 Nummer 3 Satz 1 unberührt. Versorgungsempfänger nach Satz 1, deren Ruhensbetrag mittels Höchstgrenzenberechnung nach § 56 Absatz 1 Satz 1 in Verbindung mit Absatz 2 in einer zwischen dem 1. Oktober 1994 und dem 30. Juni 2020 anzuwendenden Fassung bestimmt wird, können einmalig für die Zukunft beantragen, dass ihr Ruhegehalt in Höhe von 1,79375 Prozent der ruhegehaltfähigen Dienstbezüge für jedes Jahr einer Verwendung im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung ruht; der Unterschiedsbetrag nach § 50 Absatz 1 ruht für jedes Jahr einer Verwendung im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung in Höhe von 2,5 Prozent. Bei der Anwendung von Satz 2 ist § 69c Absatz 5 Satz 1 bis 4 in der bis zum 30. Juni 2020 geltenden Fassung vorrangig zu berücksichtigen. Dienstzeiten, die über volle Jahre hinausgehen, sind einzubeziehen; § 14 Absatz 1 Satz 2 und 3 gilt entsprechend. Zeiten ab Beginn des Ruhestandes sind nicht zu berücksichtigen, es sei denn, sie führen zu einer Erhöhung des Ruhegehaltssatzes. Die zuständige Behörde erteilt auf schriftlichen oder elektronischen Antrag Auskunft zur Höhe des Ruhensbetrages nach Satz 2 zu dem nach Satz 7 oder 8 maßgeblichen Zeitpunkt. Anträge, die bis zum 31. Juli 2021 gestellt werden, gelten als zum 1. Juli 2020 gestellt. Wird der Antrag später gestellt, tritt die Änderung mit Beginn des Antragsmonats ein. Vor dem Änderungszeitpunkt entstandene Ruhensbeträge bleiben unberührt. Die Sätze 1 bis 9 gelten entsprechend für künftige Hinterbliebene eines vor dem 1. Juli 2020 vorhandenen Ruhestandsbeamten.
 
@@ -1377,6 +1818,8 @@ Für Versorgungsfälle, die vor dem 11. Januar 2017 eingetreten sind, sind § 6 
 1. deren Ruhestand nach dem 31. Dezember 2007 oder, sofern dem Ruhegehalt eine der Besoldungsgruppen A 1 bis A 9 zugrunde liegt, nach dem 31. Dezember 2010 begann, und
 
 2. die bei Versetzung oder Eintritt in den Ruhestand die Voraussetzungen der Anlage I Vorbemerkung Nummer 3a des Bundesbesoldungsgesetzes in der ab 1. Januar 2024 geltenden Fassung erfüllt haben.
+
+In den Fällen des § 81 Satz 2 des Bundesbesoldungsgesetzes ist Nummer 1 nicht anzuwenden. Der als ruhegehaltfähiger Dienstbezug zu berücksichtigende Betrag der jeweiligen Stellenzulage ergibt sich aus der zum Zeitpunkt des letztmaligen Bezuges der jeweiligen Stellenzulage geltenden Anlage IX des Bundesbesoldungsgesetzes. Eine Nachzahlung für Zeiträume vor dem 1. Januar 2024 erfolgt nicht.
 
 (2) Die Berücksichtigung der Stellenzulagen nach Anlage I Vorbemerkung Nummer 8 und 9 des Bundesbesoldungsgesetzes gemäß Absatz 1 als ruhegehaltfähiger Dienstbezug erfolgt nur auf schriftlichen oder elektronischen Antrag, der bei der für die Festsetzung der Versorgungsbezüge zuständigen Stelle einzureichen ist. Anträge, die bis zum 31. Dezember 2024 gestellt werden, gelten als zum 1. Januar 2024 gestellt. Wird der Antrag zu einem späteren Zeitpunkt gestellt, tritt die Änderung zum Beginn des Antragsmonats ein.
 
@@ -1400,7 +1843,13 @@ Für Versorgungsfälle, die vor dem 11. Januar 2017 eingetreten sind, sind § 6 
 
 1. in § 5 Absatz 1 Satz 1 Nummer 1 dieses Gesetzes und § 84 Nummer 1 des Bundesbesoldungsgesetzes genannten Bezügebestandteile sowie
 
-2. den Versorgungsbezügen zugrunde liegenden a)Grundvergütungen,b)Grundgehälter nach fortgeltenden oder früheren Besoldungsordnungen. Grundvergütungen, Grundgehälter nach fortgeltenden oder früheren Besoldungsordnungen.
+2. den Versorgungsbezügen zugrunde liegenden
+
+a) Grundvergütungen,
+
+b) Grundgehälter nach fortgeltenden oder früheren Besoldungsordnungen.
+
+Satz 1 gilt entsprechend für Empfänger von Versorgungsbezügen der weggefallenen Besoldungsgruppen A 1 und A 2.
 
 (2) Bei Versorgungsempfängern gilt die Erhöhung nach § 14 Absatz 2 Nummer 3 des Bundesbesoldungsgesetzes entsprechend für die
 
@@ -1454,6 +1903,8 @@ Für Versorgungsfälle, die vor dem 11. Januar 2017 eingetreten sind, sind § 6 
 
 3. im Übrigen der Anspruch aus einem späteren Rechtsverhältnis als Versorgungsempfänger dem Anspruch aus einem früheren Rechtsverhältnis als Versorgungsempfänger vorgeht.
 
+Dem öffentlichen Dienst im Sinne des Satzes 2 steht der Dienst bei öffentlich-rechtlichen Religionsgesellschaften und ihren Verbänden gleich.
+
 ### (XXXX) §§ 73 bis 76 — (weggefallen)
 
 -
@@ -1473,6 +1924,18 @@ Für am 1. Januar 1977 vorhandene Beamte können zum Ausgleich von Härten Zeite
 (3) Hat das Beamtenverhältnis, aus dem der Beamte in den Ruhestand tritt, oder ein unmittelbar vorangehendes anderes öffentlich-rechtliches Dienstverhältnis bereits am 31. Dezember 1991 bestanden und erreicht der Beamte vor dem 1. Januar 2002 die für ihn jeweils maßgebende gesetzliche Altersgrenze, so richtet sich die Berechnung der ruhegehaltfähigen Dienstzeit und des Ruhegehaltssatzes nach dem bis zum 31. Dezember 1991 geltenden Recht. Satz 1 gilt entsprechend, wenn ein von dieser Vorschrift erfasster Beamter vor dem Zeitpunkt des Erreichens der jeweils maßgebenden gesetzlichen Altersgrenze wegen Dienstunfähigkeit oder auf Antrag in den Ruhestand versetzt wird oder verstirbt.
 
 (4) Der sich nach Absatz 1, 2 oder 3 ergebende Ruhegehaltssatz wird der Berechnung des Ruhegehalts zugrunde gelegt, wenn er höher ist als der Ruhegehaltssatz, der sich nach diesem Gesetz für die gesamte ruhegehaltfähige Dienstzeit ergibt. Der sich nach Absatz 1 ergebende Ruhegehaltssatz darf den Ruhegehaltssatz, der sich nach dem bis zum 31. Dezember 1991 geltenden Recht ergäbe, nicht übersteigen.
+
+(5) Hat das Beamtenverhältnis, aus dem der Beamte in den Ruhestand tritt, oder ein unmittelbar vorangehendes anderes öffentlich-rechtliches Dienstverhältnis bereits am 31. Dezember 1991 bestanden, ist § 14 Abs. 3 mit folgenden Maßgaben anzuwenden:
+
+| Bei Erreichen der Altersgrenze nach § 42 Abs. 4 Satz 1 Nr. 2 des Bundesbeamtengesetzes oder entsprechendem Landesrecht | beträgt der Prozentsatz der Minderung für jedes Jahr |
+| --- | --- |
+| vor dem 1. Januar 1998 | 0,0, |
+| nach dem 31. Dezember 1997 | 0,6, |
+| nach dem 31. Dezember 1998 | 1,2, |
+| nach dem 31. Dezember 1999 | 1,8, |
+| nach dem 31. Dezember 2000 | 2,4, |
+| nach dem 31. Dezember 2001 | 3,0, |
+| nach dem 31. Dezember 2002 | 3,6. |
 
 (6) Errechnet sich der Ruhegehaltssatz nach Absatz 1 in Verbindung mit Absatz 4 Satz 2, Abs. 2 oder 3, ist entsprechend diesen Vorschriften auch der Ruhegehaltssatz für die Höchstgrenze nach § 54 Abs. 2 und § 55 Abs. 2 zu berechnen. § 14 Abs. 1 Satz 2 bis 4 gilt entsprechend.
 
@@ -1604,6 +2067,8 @@ Für Ruhestandsbeamte, die ein Verwendungseinkommen aus einer Beschäftigung erz
 
 2. der Durchführung von migrationsspezifischen Sicherheitsaufgaben im Ausland dient,
 
+beträgt die Höchstgrenze nach § 53 Absatz 2 Nummer 1 erste Alternative bis zum 31. Dezember 2023 120 Prozent der ruhegehaltfähigen Dienstbezüge aus der Endstufe der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet, zuzüglich des jeweils zustehenden Unterschiedsbetrages nach § 50 Absatz 1. Satz 1 gilt für Beamte, die wegen Dienstunfähigkeit oder nach § 52 des Bundesbeamtengesetzes in den Ruhestand versetzt worden sind, erst nach Ablauf des Monats, in dem sie die Regelaltersgrenze nach § 51 Absatz 1 und 2 des Bundesbeamtengesetzes erreicht haben.
+
 ### § 107e — Sonderregelungen zur Bewältigung der COVID-19-Pandemie
 
 (1) Für Ruhestandsbeamte, die ein Erwerbseinkommen aus einer Beschäftigung erzielen, die in unmittelbarem Zusammenhang mit der Bewältigung der Auswirkungen der COVID-19-Pandemie steht, beträgt die Höchstgrenze nach § 53 Absatz 2 Nummer 1 erste Alternative bis zum 31. Dezember 2022 150 Prozent der ruhegehaltfähigen Dienstbezüge aus der Endstufe der Besoldungsgruppe, aus der sich das Ruhegehalt berechnet, zuzüglich des jeweils zustehenden Unterschiedsbetrages nach § 50 Absatz 1. § 53 Absatz 5 Satz 2 und 3 ist nicht anzuwenden. Die Sätze 1 und 2 gelten nicht für Beamte, die wegen Dienstunfähigkeit oder nach § 52 Absatz 1 oder 2 des Bundesbeamtengesetzes in den Ruhestand versetzt worden sind.
@@ -1630,6 +2095,18 @@ Für Ruhestandsbeamte, die ein Verwendungseinkommen aus einer Beschäftigung erz
 
 (Inkrafttreten)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kap. XIX Sachgebiet A Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kap. XIX Sachgebiet A Abschnitt III (BGBl. II 1990, 889, 1142)
 
-9. Beamtenversorgungsgesetz in der Fassung der Bekanntmachung vom 12. Februar 1987 (BGBl. I S. 570, 1339), zuletzt geändert durch Artikel 1 des Gesetzes vom 28. Juni 1990 (BGBl. I S. 1221), mit folgenden Maßgaben:a)Das Gesetz findet in der ab 1. Januar 1992 geltenden Fassung Anwendung. b)Die Wartezeit des § 4 Abs. 1 kann nur durch die darin bezeichneten Zeiten ab Wirksamwerden des Beitritts erfüllt werden. Diese Übergangsregelung endet fünf Jahre nach Wirksamwerden des Beitritts. c)§§ 69, 69a, 77 bis 82, 84 bis 106, 108 und 109 finden keine Anwendung. Das Gesetz findet in der ab 1. Januar 1992 geltenden Fassung Anwendung. Die Wartezeit des § 4 Abs. 1 kann nur durch die darin bezeichneten Zeiten ab Wirksamwerden des Beitritts erfüllt werden. Diese Übergangsregelung endet fünf Jahre nach Wirksamwerden des Beitritts. §§ 69, 69a, 77 bis 82, 84 bis 106, 108 und 109 finden keine Anwendung.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+9. Beamtenversorgungsgesetz in der Fassung der Bekanntmachung vom 12. Februar 1987 (BGBl. I S. 570, 1339), zuletzt geändert durch Artikel 1 des Gesetzes vom 28. Juni 1990 (BGBl. I S. 1221),
+
+mit folgenden Maßgaben:
+
+a) Das Gesetz findet in der ab 1. Januar 1992 geltenden Fassung Anwendung.
+
+b) Die Wartezeit des § 4 Abs. 1 kann nur durch die darin bezeichneten Zeiten ab Wirksamwerden des Beitritts erfüllt werden. Diese Übergangsregelung endet fünf Jahre nach Wirksamwerden des Beitritts.
+
+c) §§ 69, 69a, 77 bis 82, 84 bis 106, 108 und 109 finden keine Anwendung.
+
+...

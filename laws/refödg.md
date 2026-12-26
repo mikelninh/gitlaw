@@ -30,13 +30,11 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (3) Verringerungen der Bundesbankzulage auf Grund dieses Gesetzes werden durch eine nichtruhegehaltfähige Überleitungszulage ausgeglichen. Sie wird in Höhe des Unterschiedsbetrages zwischen dem nach bisherigem Recht und dem nach diesem Gesetz zustehenden Betrag gewährt. Auf die Überleitungszulage werden alle Erhöhungen der Bundesbankzulage angerechnet.
 
-### § 2 — Wahrung des Besitzstandes nach den bisherigen
-Vorschriften
+### § 2 — Wahrung des Besitzstandes nach den bisherigen Vorschriften
 
 Abweichend von Artikel 3 Nr. 5 gelten für Beamte, Richter und Soldaten, die am Tage vor dem Inkrafttreten dieses Gesetzes die Voraussetzungen für die Zahlung von Ausgleichszulagen nach den bisherigen Vorschriften erfüllt haben, diese insoweit weiter.
 
-### § 3 — Änderung des Ortszuschlages nach bisherigem
-Recht
+### § 3 — Änderung des Ortszuschlages nach bisherigem Recht
 
 (1) Der Kläger des Ausgangsverfahrens der Entscheidung des Bundesverfassungsgerichts 2 BvL 1/86 erhält für den Zeitraum vom 1. Januar 1977 bis 31. Dezember 1989 für das dritte und jedes weitere in seinem Ortszuschlag zu berücksichtigende Kind einen monatlichen Erhöhungsbetrag von 50 Deutsche Mark. Satz 1 gilt auch für Kläger und Widerspruchsführer, die ihren Anspruch innerhalb des genannten Zeitraums geltend gemacht haben, ohne daß über ihren Anspruch schon abschließend entschieden worden ist. In den Fällen des Satzes 2 erfolgt die Nachzahlung frühestens ab dem 1. Januar des Haushaltsjahres, in dem das Vorverfahren begonnen hat.
 

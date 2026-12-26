@@ -56,6 +56,8 @@
 
 7. Lehrerinnen oder Lehrern an öffentlichen und an staatlich anerkannten privaten Schulen
 
+in Ausübung ihrer beruflichen Tätigkeit gewichtige Anhaltspunkte für die Gefährdung des Wohls eines Kindes oder eines Jugendlichen bekannt, so sollen sie mit dem Kind oder Jugendlichen und den Erziehungsberechtigten die Situation erörtern und, soweit erforderlich, bei den Erziehungsberechtigten auf die Inanspruchnahme von Hilfen hinwirken, soweit hierdurch der wirksame Schutz des Kindes oder des Jugendlichen nicht in Frage gestellt wird.
+
 (2) Die Personen nach Absatz 1 haben zur Einschätzung der Kindeswohlgefährdung gegenüber dem Träger der öffentlichen Jugendhilfe Anspruch auf Beratung durch eine insoweit erfahrene Fachkraft. Sie sind zu diesem Zweck befugt, dieser Person die dafür erforderlichen Daten zu übermitteln; vor einer Übermittlung der Daten sind diese zu pseudonymisieren.
 
 (3) Scheidet eine Abwendung der Gefährdung nach Absatz 1 aus oder ist ein Vorgehen nach Absatz 1 erfolglos und halten die in Absatz 1 genannten Personen ein Tätigwerden des Jugendamtes für erforderlich, um eine Gefährdung des Wohls eines Kindes oder eines Jugendlichen abzuwenden, so sind sie befugt, das Jugendamt zu informieren; hierauf sind die Betroffenen vorab hinzuweisen, es sei denn, dass damit der wirksame Schutz des Kindes oder des Jugendlichen in Frage gestellt wird. Zu diesem Zweck sind die Personen nach Satz 1 befugt, dem Jugendamt die erforderlichen Daten mitzuteilen. Die Sätze 1 und 2 gelten für die in Absatz 1 Nummer 1 genannten Personen mit der Maßgabe, dass diese unverzüglich das Jugendamt informieren sollen, wenn nach deren Einschätzung eine dringende Gefahr für das Wohl des Kindes oder des Jugendlichen das Tätigwerden des Jugendamtes erfordert.
@@ -81,6 +83,8 @@
 2. Fachkräfte, die hauptberuflich oder nebenamtlich bei einem Träger der öffentlichen oder freien Jugendhilfe oder einem Träger oder Leistungserbringer der Eingliederungshilfe beschäftigt sind, und
 
 3. Familienrichterinnen und Familienrichter
+
+bei Anhaltspunkten für die Gefährdung des Wohls eines Kindes oder eines Jugendlichen bedarfsgerecht zur Verfügung steht.
 
 (2) Das Beratungsangebot nach Absatz 1 ist unter einer entgeltfreien Rufnummer erreichbar und umfasst eine kostenlose Erstberatung und Information zu medizinischen Fragestellungen im Zusammenhang mit einer Kindeswohlgefährdung, zu adäquaten Vorgehensweisen bei Anhaltspunkten für eine Kindeswohlgefährdung sowie bei Bedarf zu geeigneten Ansprechpartnerinnen und Ansprechpartnern für eine weiterführende Beratung. Die medizinische Beratung nach Satz 1 erfolgt vertraulich.
 

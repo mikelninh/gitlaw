@@ -1,6 +1,4 @@
-# Gesetz zur Änderung des Abkommens über die Internationale Bank für
-Wiederaufbau und Entwicklung und des Abkommens über die Internationale
-Finanz-Corporation
+# Gesetz zur Änderung des Abkommens über die Internationale Bank für Wiederaufbau und Entwicklung und des Abkommens über die Internationale Finanz-Corporation
 
 **Abkürzung:** IBRD/IFCAbkÄndG
 **Ausfertigungsdatum:** 1965-07-30

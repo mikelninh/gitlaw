@@ -1,6 +1,4 @@
-# Verordnung über die Festsetzung von Naturschutzgebieten und einem
-Landschaftsschutzgebiet von zentraler Bedeutung "Biosphärenreservat Mittlere
-Elbe"
+# Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung "Biosphärenreservat Mittlere Elbe"
 
 **Abkürzung:** NatSGmElbeV
 **Ausfertigungsdatum:** 1990-09-12
@@ -115,7 +113,7 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 (1) Das Biosphärenreservat wird in die Schutzzonen I bis IV gegliedert.
 
-(2) Die
+(2) Die Schutzzone I (Kernzone) wird als Naturschutzgebiet von zentraler Bedeutung ohne wirtschaftliche Nutzung ausgewiesen. Sie umfaßt folgende Teilflächen:
 
 1. Totalreservat Linsterholz/Steckby: Teile der Forstabt. 202, 204, 205, 206, 208 und 209 zwischen dem Krummen Weg, der Haberlands-Allee, dem Haberlandsweg, der südlichen Forstflächengrenze entlang der Elbe bis zur Mitte des Gr. Biberlochs, dann nördlich entlang der Ostgrenze der Forstabt. 204 bis an die Elballee und den Krummen Weg.
 
@@ -133,9 +131,55 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 8. Totalreservat Kuper 48/Untere Mulde: Gehölzbestockter Forstort Kuper in einer Altwasserschlinge der Mulde im Bereich der Forstabt. 4148, der gegenwärtig den Unterabt. a(hoch)1, a(hoch)2, c(hoch)4 zugeordnet ist.
 
-(3) Die
+(3) Die Schutzzone II (Entwicklungs- und Pflegezone) wird als Naturschutzgebiet von zentraler Bedeutung ausgewiesen. Sie umfaßt folgende Teilflächen:
 
-1. Steckby-Lödderitzer Forst: Der Grenzverlauf führt, beginnend im Südwesten bei Obslau, vona)Elbe - km 278,5 in Höhe von Obslau elbaufwärts bis zur Fährrampe Steutzb)entlang der Fährstraße in Richtung Steutz bis zur Waldgrenze westlich der Straßec)westlich entlang des Waldrandes ausschließlich des Großen Wehl bis zum Ende der einbezogenen Teichreihe in Forstabt. 203d)geradewegs nördlich entlang eines Wiesenrains bis zum nördlichen Aueweg, dann westlich dem Aueweg folgend bis an den Waldrande)dem Waldrand nordwestlich folgend bis zum Steindamm, diesem folgend bis Steckbyf)einschließlich der gehölzbestockten Exklave Auberg östlich des Aubergweges, diesen als Westgrenze, den Wiesenrain als Südgrenze, den Westrand der Forstfläche 225b als Ostgrenze, den Ackerrain und zwischendurch teilweise eine Energietrasse als Nordgrenzeg)von Steckby die Ortslage entlang der umfriedeten Grundstücksgrenzen westlich umgehend, dem Waldrand entlang eines Grabens folgend bis an den Badetzer Weg und darüber hinaush)dann weiter dem Waldrand folgend bis an den südlich der Rohrwiesen nach Osten verlaufenden Wegi)dann nach Norden dem den Wald östlich begrenzenden Weg bis zur Waldgrenze westlich des Weges folgendj)westlich entlang des Wald- und Sumpfrandes bis zur Nordostecke der Forstabt. 240k)dann entlang nördlich verlaufender Nebengräben in den Funderwiesen den Fundergraben überquerend bis in den Rennegraben, diesem nordwestlich folgend entlang des Mittelgrabens im Badetzer Teich bis zum Trigonometrischen Punkt (TP)l)vom TP westlich über die Brücke des Westgrabens im Badetzer Teich dem Wiesengraben folgend bis zum Badetzer Triftwegm)dem Badetzer Triftweg folgend bis zum südlich nach Badetz abzweigenden Weg, von hier gerade nach Westen bis zum Wiesenrand, diesem folgend bis zur Wald-Feld-Grenze, dieser nördlich folgend bis an die Straße Zerbst-Tochheimn)der Straße westlich folgend bis an den Waldrand südlich der Straßeo)dem Waldrand folgend bis an die Elbe bei Elbe -km 286,5 sowie elbabwärts bis zur Fähre Tochheim-Breitenhagenp)entlang der Fährstraße nach Tochheim bis an den Deich, dann nördlich entlang der Ostgrenzen der Forstabt. 372 und 374 und weiter den Weg zur Poleymühle bis an den Lepsgrabenq)dem Lepsgraben nordwestlich folgend bis an die Brücke des Weges Walternienburg-Tochheim, diesem südöstlich folgend bis an die Nordecke der Forstabt. 382r)von der Nordecke der Forstabt. 382 entlang der Waldgrenze südwestwärts bis zur Elbe, dann elbabwärts bis zur Saalemündung *1) s)die Saale aufwärts bis zur Südspitze des Krummen Horns, dann östlich den Deich entlang bis zur Alten Elbe/Breitenhagent)dem Deich westlich der Alten Elbe südostwärts folgend bis an die Fährstraße Breitenhagen, diese überquerend dem Weg in den Bauernwerder folgend bis an die Nordwestecke der Forstabt. 419, dann weiter entlang des Westrandes der Forstabt. 419 und 418 bis an den Weg Breitenhagen-Lödderitzu)diesem südwestlich folgend bis an den Waldrand, dann entlang des Waldrandes bis an die Straße Breitenhagen-Lödderitzv)von hier entlang der Grenze des Forstreviers einschließlich des Breiten Pfuhls, von dessen Südrand östlich gerade weiter bis an den von Lödderitz nach Norden führenden Weg, diesem folgend bis an die Grenze des Forstreviers südlich des Sandsumpfes, dann wieder der Forstreviergrenze ostwärts folgend ausschließlich des Forsthauses Lödderitz an der Straße Lödderitz-Kühren und des Forsthauses Kühren, doch einschließlich der waldumschlossenen Äcker in der Südostecke der Forstabt. 396 und in der Nordwestecke der Forstabt. 374 sowie der waldumschlossenen Wiese im Süden der Forstabt. 378w)vom Forsthaus Kühren östlich der Forstreviergrenze folgend bis Elbe - km 278,5 einschließlich des der Forstabt. 376 vorgelagerten Ackers sowie der den Forstabt. 380/386 vorgelagerten Wiesen bis an die Kreisgrenze Schönebeck-Köthen, drei kleiner Hadersumpfteiche, des Kiesteiches sowie eines dazwischen liegenden Deichabschnitts im unmittelbaren Grenzbereich der Kreise Schönebeck-Köthen und schon teilweise im Kreis Köthen liegend Elbe - km 278,5 in Höhe von Obslau elbaufwärts bis zur Fährrampe Steutz entlang der Fährstraße in Richtung Steutz bis zur Waldgrenze westlich der Straße westlich entlang des Waldrandes ausschließlich des Großen Wehl bis zum Ende der einbezogenen Teichreihe in Forstabt. 203 geradewegs nördlich entlang eines Wiesenrains bis zum nördlichen Aueweg, dann westlich dem Aueweg folgend bis an den Waldrand dem Waldrand nordwestlich folgend bis zum Steindamm, diesem folgend bis Steckby einschließlich der gehölzbestockten Exklave Auberg östlich des Aubergweges, diesen als Westgrenze, den Wiesenrain als Südgrenze, den Westrand der Forstfläche 225b als Ostgrenze, den Ackerrain und zwischendurch teilweise eine Energietrasse als Nordgrenze von Steckby die Ortslage entlang der umfriedeten Grundstücksgrenzen westlich umgehend, dem Waldrand entlang eines Grabens folgend bis an den Badetzer Weg und darüber hinaus dann weiter dem Waldrand folgend bis an den südlich der Rohrwiesen nach Osten verlaufenden Weg dann nach Norden dem den Wald östlich begrenzenden Weg bis zur Waldgrenze westlich des Weges folgend westlich entlang des Wald- und Sumpfrandes bis zur Nordostecke der Forstabt. 240 dann entlang nördlich verlaufender Nebengräben in den Funderwiesen den Fundergraben überquerend bis in den Rennegraben, diesem nordwestlich folgend entlang des Mittelgrabens im Badetzer Teich bis zum Trigonometrischen Punkt (TP) vom TP westlich über die Brücke des Westgrabens im Badetzer Teich dem Wiesengraben folgend bis zum Badetzer Triftweg dem Badetzer Triftweg folgend bis zum südlich nach Badetz abzweigenden Weg, von hier gerade nach Westen bis zum Wiesenrand, diesem folgend bis zur Wald-Feld-Grenze, dieser nördlich folgend bis an die Straße Zerbst-Tochheim der Straße westlich folgend bis an den Waldrand südlich der Straße dem Waldrand folgend bis an die Elbe bei Elbe -km 286,5 sowie elbabwärts bis zur Fähre Tochheim-Breitenhagen entlang der Fährstraße nach Tochheim bis an den Deich, dann nördlich entlang der Ostgrenzen der Forstabt. 372 und 374 und weiter den Weg zur Poleymühle bis an den Lepsgraben dem Lepsgraben nordwestlich folgend bis an die Brücke des Weges Walternienburg-Tochheim, diesem südöstlich folgend bis an die Nordecke der Forstabt. 382 von der Nordecke der Forstabt. 382 entlang der Waldgrenze südwestwärts bis zur Elbe, dann elbabwärts bis zur Saalemündung *1) s) die Saale aufwärts bis zur Südspitze des Krummen Horns, dann östlich den Deich entlang bis zur Alten Elbe/Breitenhagen dem Deich westlich der Alten Elbe südostwärts folgend bis an die Fährstraße Breitenhagen, diese überquerend dem Weg in den Bauernwerder folgend bis an die Nordwestecke der Forstabt. 419, dann weiter entlang des Westrandes der Forstabt. 419 und 418 bis an den Weg Breitenhagen-Lödderitz diesem südwestlich folgend bis an den Waldrand, dann entlang des Waldrandes bis an die Straße Breitenhagen-Lödderitz von hier entlang der Grenze des Forstreviers einschließlich des Breiten Pfuhls, von dessen Südrand östlich gerade weiter bis an den von Lödderitz nach Norden führenden Weg, diesem folgend bis an die Grenze des Forstreviers südlich des Sandsumpfes, dann wieder der Forstreviergrenze ostwärts folgend ausschließlich des Forsthauses Lödderitz an der Straße Lödderitz-Kühren und des Forsthauses Kühren, doch einschließlich der waldumschlossenen Äcker in der Südostecke der Forstabt. 396 und in der Nordwestecke der Forstabt. 374 sowie der waldumschlossenen Wiese im Süden der Forstabt. 378 vom Forsthaus Kühren östlich der Forstreviergrenze folgend bis Elbe - km 278,5 einschließlich des der Forstabt. 376 vorgelagerten Ackers sowie der den Forstabt. 380/386 vorgelagerten Wiesen bis an die Kreisgrenze Schönebeck-Köthen, drei kleiner Hadersumpfteiche, des Kiesteiches sowie eines dazwischen liegenden Deichabschnitts im unmittelbaren Grenzbereich der Kreise Schönebeck-Köthen und schon teilweise im Kreis Köthen liegend
+1. Steckby-Lödderitzer Forst: Der Grenzverlauf führt, beginnend im Südwesten bei Obslau, von
+
+a) Elbe - km 278,5 in Höhe von Obslau elbaufwärts bis zur Fährrampe Steutz
+
+b) entlang der Fährstraße in Richtung Steutz bis zur Waldgrenze westlich der Straße
+
+c) westlich entlang des Waldrandes ausschließlich des Großen Wehl bis zum Ende der einbezogenen Teichreihe in Forstabt. 203
+
+d) geradewegs nördlich entlang eines Wiesenrains bis zum nördlichen Aueweg, dann westlich dem Aueweg folgend bis an den Waldrand
+
+e) dem Waldrand nordwestlich folgend bis zum Steindamm, diesem folgend bis Steckby
+
+f) einschließlich der gehölzbestockten Exklave Auberg östlich des Aubergweges, diesen als Westgrenze, den Wiesenrain als Südgrenze, den Westrand der Forstfläche 225b als Ostgrenze, den Ackerrain und zwischendurch teilweise eine Energietrasse als Nordgrenze
+
+g) von Steckby die Ortslage entlang der umfriedeten Grundstücksgrenzen westlich umgehend, dem Waldrand entlang eines Grabens folgend bis an den Badetzer Weg und darüber hinaus
+
+h) dann weiter dem Waldrand folgend bis an den südlich der Rohrwiesen nach Osten verlaufenden Weg
+
+i) dann nach Norden dem den Wald östlich begrenzenden Weg bis zur Waldgrenze westlich des Weges folgend
+
+j) westlich entlang des Wald- und Sumpfrandes bis zur Nordostecke der Forstabt. 240
+
+k) dann entlang nördlich verlaufender Nebengräben in den Funderwiesen den Fundergraben überquerend bis in den Rennegraben, diesem nordwestlich folgend entlang des Mittelgrabens im Badetzer Teich bis zum Trigonometrischen Punkt (TP)
+
+l) vom TP westlich über die Brücke des Westgrabens im Badetzer Teich dem Wiesengraben folgend bis zum Badetzer Triftweg
+
+m) dem Badetzer Triftweg folgend bis zum südlich nach Badetz abzweigenden Weg, von hier gerade nach Westen bis zum Wiesenrand, diesem folgend bis zur Wald-Feld-Grenze, dieser nördlich folgend bis an die Straße Zerbst-Tochheim
+
+n) der Straße westlich folgend bis an den Waldrand südlich der Straße
+
+o) dem Waldrand folgend bis an die Elbe bei Elbe -km 286,5 sowie elbabwärts bis zur Fähre Tochheim-Breitenhagen
+
+p) entlang der Fährstraße nach Tochheim bis an den Deich, dann nördlich entlang der Ostgrenzen der Forstabt. 372 und 374 und weiter den Weg zur Poleymühle bis an den Lepsgraben
+
+q) dem Lepsgraben nordwestlich folgend bis an die Brücke des Weges Walternienburg-Tochheim, diesem südöstlich folgend bis an die Nordecke der Forstabt. 382
+
+r) von der Nordecke der Forstabt. 382 entlang der Waldgrenze südwestwärts bis zur Elbe, dann elbabwärts bis zur Saalemündung *1) s)
+
+die Saale aufwärts bis zur Südspitze des Krummen Horns, dann östlich den Deich entlang bis zur Alten Elbe/Breitenhagen
+
+t) dem Deich westlich der Alten Elbe südostwärts folgend bis an die Fährstraße Breitenhagen, diese überquerend dem Weg in den Bauernwerder folgend bis an die Nordwestecke der Forstabt. 419, dann weiter entlang des Westrandes der Forstabt. 419 und 418 bis an den Weg Breitenhagen-Lödderitz
+
+u) diesem südwestlich folgend bis an den Waldrand, dann entlang des Waldrandes bis an die Straße Breitenhagen-Lödderitz
+
+v) von hier entlang der Grenze des Forstreviers einschließlich des Breiten Pfuhls, von dessen Südrand östlich gerade weiter bis an den von Lödderitz nach Norden führenden Weg, diesem folgend bis an die Grenze des Forstreviers südlich des Sandsumpfes, dann wieder der Forstreviergrenze ostwärts folgend ausschließlich des Forsthauses Lödderitz an der Straße Lödderitz-Kühren und des Forsthauses Kühren, doch einschließlich der waldumschlossenen Äcker in der Südostecke der Forstabt. 396 und in der Nordwestecke der Forstabt. 374 sowie der waldumschlossenen Wiese im Süden der Forstabt. 378
+
+w) vom Forsthaus Kühren östlich der Forstreviergrenze folgend bis Elbe - km 278,5 einschließlich des der Forstabt. 376 vorgelagerten Ackers sowie der den Forstabt. 380/386 vorgelagerten Wiesen bis an die Kreisgrenze Schönebeck-Köthen, drei kleiner Hadersumpfteiche, des Kiesteiches sowie eines dazwischen liegenden Deichabschnitts im unmittelbaren Grenzbereich der Kreise Schönebeck-Köthen und schon teilweise im Kreis Köthen liegend
 
 2. Diebziger Busch: In den Grenzen der Forstabt. 5301 bis 5322 einschließlich der Wiederaufforstungsflächen an den Forstabt. 5301/5302, doch mit Ausnahme der Teilflächen, die gegenwärtig den Unterabt. 5307a(hoch)4 und 5322b zugeordnet sind.
 
@@ -157,15 +201,25 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 11. Wulfener Bruchwiesen: Ein zweiteiliger durch Wege und Gräben deutlich abgegrenzter, sich jeweils beidseitig des Landgrabens erstreckender Bruchwiesenkomplex mit den Südostecken bei 51.50 N 11.58 E und 51.51 N 11.54 E, dessen genaue Grenzen nur durch die Kartenunterlagen definiert sind.
 
-12. Dornburger Mosaik: In den Teilflächena)Untere Nuthe: Der Grenzverlauf führt von der Ostseite der Eisenbahnbrücke nördlich Barby den Forstweg längs des östlichen Nutheufers nach Norden bis an die Nuthemündung, von der Mündung flußaufwärts entlang der Flußböschung bis an den Waldrand, dann entlang der Westgrenze der Forstabt. 3327 bis an die Eisenbahnbrücke.b)Scharleber See: See, Seeufer und nördlicher Waldrand in den sie einschließenden Wegen. Am Westrand bildet das Seeufer die Grenze, am Südrand die Gemarkungsgrenze.c)Sandberge bei Dornburg (sog. Lübser Heuberge): Forstort Sandberge in den ihn umschließenden Wegen einschließlich des Steilufers zum Elbtal und des südöstlich vorgelagerten Tümpels. Untere Nuthe: Der Grenzverlauf führt von der Ostseite der Eisenbahnbrücke nördlich Barby den Forstweg längs des östlichen Nutheufers nach Norden bis an die Nuthemündung, von der Mündung flußaufwärts entlang der Flußböschung bis an den Waldrand, dann entlang der Westgrenze der Forstabt. 3327 bis an die Eisenbahnbrücke. Scharleber See: See, Seeufer und nördlicher Waldrand in den sie einschließenden Wegen. Am Westrand bildet das Seeufer die Grenze, am Südrand die Gemarkungsgrenze. Sandberge bei Dornburg (sog. Lübser Heuberge): Forstort Sandberge in den ihn umschließenden Wegen einschließlich des Steilufers zum Elbtal und des südöstlich vorgelagerten Tümpels.
+12. Dornburger Mosaik: In den Teilflächen
 
-(4) Die
+a) Untere Nuthe: Der Grenzverlauf führt von der Ostseite der Eisenbahnbrücke nördlich Barby den Forstweg längs des östlichen Nutheufers nach Norden bis an die Nuthemündung, von der Mündung flußaufwärts entlang der Flußböschung bis an den Waldrand, dann entlang der Westgrenze der Forstabt. 3327 bis an die Eisenbahnbrücke.
 
-1. Dessau-Wörlitzer Kulturlandschaft. Raum zwischen Rehsen-Raguhn-Brambach südlich der Elbe.
+b) Scharleber See: See, Seeufer und nördlicher Waldrand in den sie einschließenden Wegen. Am Westrand bildet das Seeufer die Grenze, am Südrand die Gemarkungsgrenze.
 
-2. Roßlau-Dornburger Elbtal. Elbauen Coswig, Klieken, Roßlau, Elbtal zwischen Brambach und Barby nordwestlich der Elbe sowie zwischen Barby und Dornburg.
+c) Sandberge bei Dornburg (sog. Lübser Heuberge): Forstort Sandberge in den ihn umschließenden Wegen einschließlich des Steilufers zum Elbtal und des südöstlich vorgelagerten Tümpels.
 
-(5) Die
+(4) Die Schutzzone III (Zone der harmonischen Kulturlandschaft) wird als Landwirtschaftsschutzgebiet von zentraler Bedeutung ausgewiesen. Die Fläche der Schutzzone III umfaßt alle Gebiete des Biosphärenreservates, die nicht zu den ausgewiesenen Gebieten der beschriebenen Schutzzonen I, II und IV gehören; sie besteht aus den Teilflächen:
+
+1. Dessau-Wörlitzer Kulturlandschaft.
+
+Raum zwischen Rehsen-Raguhn-Brambach südlich der Elbe.
+
+2. Roßlau-Dornburger Elbtal.
+
+Elbauen Coswig, Klieken, Roßlau, Elbtal zwischen Brambach und Barby nordwestlich der Elbe sowie zwischen Barby und Dornburg.
+
+(5) Die Schutzzone IV (Regenerationszone) wird als Landschaftsschutzgebiet von zentraler Bedeutung ausgewiesen. Sie umfaßt folgendes Gebiet: Landgraben-Saaleniederung. Der Grenzverlauf führt, beginnend im Südosten bei Groß Kühnau
 
 1. entlang des Siebeneichenweges nordwärts bis an die Elbe
 
@@ -181,13 +235,13 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 ### § 5 — Gebote
 
-(1)
+(1) Schutzzone I:
 
 1. Es ist geboten, mit angemessenen Mitteln die ungestörte natürliche Entwicklung der Biogeozönose zu sichern.
 
 2. Es ist grundsätzlich Jagdruhe geboten.
 
-(2)
+(2) Schutzzone II:
 
 1. Die Pflege ist so durchzuführen, daß die Vielfalt der Pflanzen und Tiere bewahrt und die Leistungsfähigkeit des Naturhaushalts gesichert wird.
 
@@ -219,7 +273,7 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 15. Biotopschutz erfolgt entspr. § 20c des Bundesnaturschutzgesetzes, erweitert auf Wohn- und Dammbauten des Elbebibers, Höhlenbäume, Horstbäume von Greifvögeln und Koloniebrütern sowie 100 m-Bereiche um Horststandorte vom Aussterben bedrohter Großvögel.
 
-(3)
+(3) Schutzzone III und IV:
 
 1. Die auf Rohstoff- und Nahrungsmittelgewinnung gerichtete Nutzung des Landschaftsschutzgebietes erfolgt unter ökologischen, landschaftspflegerischen und denkmalpflegerischen Gesichtspunkten.
 
@@ -241,7 +295,9 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 ### § 6 — Verbote
 
-(2) Über das in Abs. 1 genannte Verbot hinaus gelten in der
+(1) In Schutzzone III und IV ist es nicht gestattet, ungenehmigte Flächennutzungsänderungen und Bebauungen vorzunehmen.
+
+(2) Über das in Abs. 1 genannte Verbot hinaus gelten in der Schutzzone II folgende Verbote:
 
 1. Es ist nicht gestattet, Baumaßnahmen durchzuführen, Deponien zu errichten, Erdaufschlüsse anzulegen, Biozide anzuwenden, das Gebiet zu verunreinigen, Feuer anzumachen, zu lärmen, zu baden, zu biwakieren, zu nächtigen und zu zelten.
 
@@ -271,13 +327,15 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 14. Genehmigungen für Forschung und Pflege trifft die Biosphärenreservatsverwaltung.
 
-(3) Über die in den Absätzen 1 und 2 genannten Verbote hinaus gelten in der
+(3) Über die in den Absätzen 1 und 2 genannten Verbote hinaus gelten in der Schutzzone I folgende Verbote:
 
 1. Jegliche Nutzung oder Einflußnahme ist nicht gestattet.
 
 2. Das Befahren, auch mit Wasserfahrzeugen, und Reiten ist nicht gestattet.
 
-3. Das Anlanden von Wasserfahrzeugen im Bereich der Elbe ist nicht gestattet. Das Betreten der Schutzzone I außerhalb markierter Wege ist verboten.
+3. Das Anlanden von Wasserfahrzeugen im Bereich der Elbe ist nicht gestattet.
+
+Das Betreten der Schutzzone I außerhalb markierter Wege ist verboten.
 
 ### § 7 — Ausnahmen
 
@@ -305,7 +363,11 @@ Auf Grund des Artikels 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (
 
 (1) Von den Verboten des § 6 kann auf Antrag im Einzelfall Befreiung gewährt werden, wenn
 
-1. die Durchführung der Vorschrifta)zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Biosphärenreservates (§ 3) zu vereinbaren ist oder b)zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Biosphärenreservates (§ 3) zu vereinbaren ist oder zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
+1. die Durchführung der Vorschrift
+
+a) zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Biosphärenreservates (§ 3) zu vereinbaren ist oder
+
+b) zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
 
 2. überwiegende Gründe des Gemeinwohls die Befreiung erfordern.
 
@@ -335,9 +397,28 @@ Die Verordnung tritt mit Wirkung vom 1. Oktober 1990 in Kraft.
 
 ### Schlußformel
 
+Der Ministerrat der Deutschen Demokratischen Republik
+
 ### Anlage
 
-### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und
-Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg)
+(Inhalt: nicht darstellbare Karte, Fundstelle: GBl. 1990, Sonderdruck Nr. 1474)
+
+### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg) (BGBl. II 1990, 885, 1239)
+
+Artikel 3 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend. ...
 
 1. bis 29. ...
+
+Zu Kapitel XII (Geschäftsbereich des Bundesministers für Umwelt, Naturschutz und Reaktorsicherheit)
+
+30. a) bis h) ...
+
+i) Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung "Biosphärenreservat Mittlere Elbe" vom 12. September 1990 (Sonderdruck Nr. 1474 des Gesetzblattes)
+
+j) bis n) ...
+
+mit folgender Maßgabe:
+
+Die Verordnungen gelten mit der Maßgabe, daß sie auf den Neubau, den Ausbau und die Unterhaltung von Bundesverkehrswegen keine Anwendung finden. Bei der Durchführung der genannten Maßnahmen ist der Schutzzweck der Verordnungen zu berücksichtigen.
+
+...

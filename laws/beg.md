@@ -8,9 +8,86 @@
 
 ### Inhaltsübersicht
 
+| ERSTER ABSCHNITT |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |  |  |  |  |
+|  |  | Erster Titel: Anspruch auf Entschädigung | §§ 1 bis 12a |  |  |  |  |
+|  |  | Zweiter Titel: Übergang und Übertragung des Anspruchs auf Entschädigung | §§ 13 und 14 |  |  |  |  |
+| ZWEITER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Schadenstatbestände |  |  |  |  |  |  |
+|  |  | Erster Titel: Schaden an Leben | §§ 15 bis 27 |  |  |  |  |
+|  |  | Zweiter Titel: Schaden an Körper oder Gesundheit | §§ 28 bis 42 |  |  |  |  |
+|  |  | Dritter Titel: Schaden an Freiheit |  |  |  |  |  |
+|  |  | I. | Freiheitsentziehung | §§ 43 bis 46 |  |  |  |
+|  |  | II. | Freiheitsbeschränkung | §§ 47 bis 50 |  |  |  |
+|  |  | Vierter Titel: Schaden an Eigentum | §§ 51 bis 55 |  |  |  |  |
+|  |  | Fünfter Titel: Schaden an Vermögen | §§ 56 bis 58 |  |  |  |  |
+|  |  | Sechster Titel: Schaden durch Zahlung von Sonderabgaben, Geldstrafen, Bußen und Kosten | §§ 59 bis 63 |  |  |  |  |
+|  |  | Siebenter Titel: Schaden im beruflichen und im wirtschaftlichen Fortkommen |  |  |  |  |  |
+|  |  | I. | Grundsatz | § 64 |  |  |  |
+|  |  | II. | Schaden im beruflichen Fortkommen |  |  |  |  |
+|  |  |  | 1. | Begriff | § 65 |  |  |
+|  |  |  | 2. | Selbständige Berufe | §§ 66 bis 86 |  |  |
+|  |  |  | 3. | Unselbständige Berufe |  |  |  |
+|  |  |  |  | A. | Privater Dienst | §§ 87 bis 98 |  |
+|  |  |  |  | B. | Öffentlicher Dienst |  |  |
+|  |  |  |  |  | a) | Gemeinsame Vorschriften | §§ 99 bis 101 |
+|  |  |  |  |  | b) | Beamte | §§ 102 bis 107 |
+|  |  |  |  |  | c) | Berufssoldaten | § 108 |
+|  |  |  |  |  | d) | Angestellte und Arbeiter | §§ 109 und 110 |
+|  |  |  |  |  | e) | Nichtbeamtete außerordentliche Professoren und Privatdozenten an den wissenschaftlichen Hochschulen | § 111 |
+|  |  |  |  | C. | Dienst bei Religionsgesellschaften | § 112 |  |
+|  |  |  | 4. | Schädigung in selbständiger und unselbständiger Erwerbstätigkeit | § 113 |  |  |
+|  |  |  | 5. | Nichtaufnahme einer Erwerbstätigkeit trotz abgeschlossener Berufsausbildung | §§ 114 und 114a |  |  |
+|  |  |  | 6. | Schaden in der Ausbildung | §§ 115 bis 119 |  |  |
+|  |  |  | 7. | (weggefallen) | §§ 120 bis 122 |  |  |
+|  |  |  | 7. | Höchstbetrag der Kapitalentschädigung | §§ 123 bis 125 |  |  |
+|  |  |  | 8. | Zusammentreffen mit Ansprüchen nach den Rechtsvorschriften zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes | § 125a |  |  |
+|  |  |  | 9. | Ermächtigung der Bundesregierung zum Erlaß von Rechtsverordnungen | § 126 |  |  |
+|  |  | III. | Schaden im wirtschaftlichen Fortkommen |  |  |  |  |
+|  |  |  | 1. | Schaden an einer Versicherung außerhalb der Sozialversicherung | §§ 127 bis 133 |  |  |
+|  |  |  | 2. | Versorgungsschäden | §§ 134 bis 137 |  |  |
+|  |  |  | 3. | Schaden in der Sozialversicherung | § 138 |  |  |
+|  |  |  | 4. | Schaden in der Kriegsopferversorgung | § 139 |  |  |
+|  |  | IV. | Gemeinsame Vorschriften über Vererblichkeit und Übertragbarkeit | § 140 |  |  |  |
+|  |  | Achter Titel: Soforthilfe für Rückwanderer | § 141 |  |  |  |  |
+|  |  | Neunter Titel: Krankenversorgung | §§ 141a bis 141c |  |  |  |  |
+|  |  | Zehnter Titel: Zusammentreffen von Ansprüchen auf Entschädigung für Schaden an Leben, Schaden an Körper oder Gesundheit und Schaden im beruflichen Fortkommen |  |  |  |  |  |
+|  |  | 1. | Zusammentreffen von zwei Ansprüchen | §§ 141d bis 141f |  |  |  |
+|  |  | 2. | Zusammentreffen von drei Ansprüchen | §§ 141g und 141h |  |  |  |
+|  |  | 3. | Zusammentreffen von vier Ansprüchen | § 141i |  |  |  |
+|  |  | 4. | Anwendbarkeit in den Fällen der §§ 41, 41a, 110, 112, 114 und 114a | § 141k |  |  |  |
+| DRITTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Besondere Vorschriften für juristische Personen, Anstalten oder Personenvereinigungen | §§ 142 bis 148a |  |  |  |  |  |
+| VIERTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Besondere Gruppen von Verfolgten |  |  |  |  |  |  |
+|  |  | Erster Titel: Grundsatz | § 149 |  |  |  |  |
+|  |  | Zweiter Titel: Verfolgte aus den Vertreibungsgebieten | §§ 150 bis 159a |  |  |  |  |
+|  |  | Dritter Titel: Staatenlose und Flüchtlinge im Sinne der Genfer Konvention | §§ 160 bis 166 |  |  |  |  |
+|  |  | Vierter Titel: Gemeinsame Vorschriften | §§ 166a bis 166c |  |  |  |  |
+| FÜNFTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | (weggefallen) | §§ 167 bis 168 |  |  |  |  |  |
+| SECHSTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Befriedigung der Entschädigungsansprüche | §§ 169 bis 170 |  |  |  |  |  |
+| SIEBENTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Härteausgleich | § 171 |  |  |  |  |  |
+| ACHTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Verteilung der Entschädigungslast | § 172 |  |  |  |  |  |
+| NEUNTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Entschädigungsorgane und Verfahren |  |  |  |  |  |  |
+|  |  | Erster Titel: Entschädigungsorgane | §§ 173 und 174 |  |  |  |  |
+|  |  | Zweiter Titel: Gemeinsame Verfahrensvorschriften | §§ 175 bis 183 |  |  |  |  |
+|  |  | Dritter Titel: Entschädigungsbehörden | §§ 184 bis 207 |  |  |  |  |
+|  |  | Vierter Titel: Entschädigungsgerichte | §§ 208 bis 227 |  |  |  |  |
+|  |  | Fünfter Titel: Verfahrensvorschriften für den Anspruch auf Krankenversorgung | §§ 227a bis 227d |  |  |  |  |
+| ZEHNTER ABSCHNITT |  |  |  |  |  |  |  |
+|  | Übergangs- und Schlußvorschriften | §§ 228 bis 241 |  |  |  |  |  |
+
 ## Erster Titel: Anspruch auf Entschädigung
 
 ### (XXXX)
+
+In Anerkennung der Tatsache, daß Personen, die aus Gründen politischer Gegnerschaft gegen den Nationalsozialismus oder aus Gründen der Rasse, des Glaubens oder der Weltanschauung unter der nationalsozialistischen Gewaltherrschaft verfolgt worden sind, Unrecht geschehen ist, daß der aus Überzeugung oder um des Glaubens oder des Gewissens willen gegen die nationalsozialistische Gewaltherrschaft geleistete Widerstand ein Verdienst um das Wohl des Deutschen Volkes und Staates war und daß auch demokratische, religiöse und wirtschaftliche Organisationen durch die nationalsozialistische Gewaltherrschaft rechtswidrig geschädigt worden sind, hat der Bundestag mit Zustimmung des Bundesrates das nachstehende Gesetz beschlossen:
 
 ### § 1
 
@@ -48,7 +125,21 @@ Der Verfolgte hat Anspruch auf Entschädigung nach diesem Gesetz.
 
 (1) Anspruch auf Entschädigung besteht,
 
-1. wenn der Verfolgtea)am 31. Dezember 1952 seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; b)vor dem 31. Dezember 1952 verstorben ist und seinen letzten Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; c)vor dem 31. Dezember 1952 ausgewandert ist, deportiert oder ausgewiesen worden ist und seinen letzten Wohnsitz oder dauernden Aufenthalt im Reichsgebiet nach dem Stande vom 31. Dezember 1937 oder im Gebiet der Freien Stadt Danzig gehabt und diesen nicht erst nach Beendigung der nationalsozialistischen Gewaltherrschaft in den unter fremder Verwaltung stehenden deutschen Ostgebieten oder im Gebiet der Freien Stadt Danzig begründet hat;d) e)Vertriebener im Sinne des § 1 des Gesetzes über die Angelegenheiten der Vertriebenen und Flüchtlinge (Bundesvertriebenengesetz) ist und im Geltungsbereich dieses Gesetzes seinen Wohnsitz oder dauernden Aufenthalt bis zum 30. April 1965 genommen hat oder nach diesem Zeitpunkt innerhalb von 6 Monaten nimmt, nachdem er das Gebiet des Staates verlassen hat, aus dem er vertrieben oder ausgesiedelt worden ist; f)als Sowjetzonenflüchtling im Sinne des § 3 des Bundesvertriebenengesetzes anerkannt ist und seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes genommen hat oder nimmt; gleichgestellt ist, wer aus der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin im Wege der Notaufnahme oder eines vergleichbaren Verfahrens zugezogen ist und am 31. Dezember 1964 seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; § 3 Abs. 2 des Bundesvertriebenengesetzes findet entsprechende Anwendung; g)im Wege der Familienzusammenführung seinen Wohnsitz oder dauernden Aufenthalt aus dem Gebiet der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin in den Geltungsbereich dieses Gesetzes verlegt hat oder verlegt, weil er infolge körperlicher oder geistiger Gebrechlichkeit ständiger Wartung oder Pflege bedarf oder mindestens 65 Jahre alt ist; § 3 Abs. 2 des Bundesvertriebenengesetzes findet entsprechende Anwendung; am 31. Dezember 1952 seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; vor dem 31. Dezember 1952 verstorben ist und seinen letzten Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; vor dem 31. Dezember 1952 ausgewandert ist, deportiert oder ausgewiesen worden ist und seinen letzten Wohnsitz oder dauernden Aufenthalt im Reichsgebiet nach dem Stande vom 31. Dezember 1937 oder im Gebiet der Freien Stadt Danzig gehabt und diesen nicht erst nach Beendigung der nationalsozialistischen Gewaltherrschaft in den unter fremder Verwaltung stehenden deutschen Ostgebieten oder im Gebiet der Freien Stadt Danzig begründet hat; d) Vertriebener im Sinne des § 1 des Gesetzes über die Angelegenheiten der Vertriebenen und Flüchtlinge (Bundesvertriebenengesetz) ist und im Geltungsbereich dieses Gesetzes seinen Wohnsitz oder dauernden Aufenthalt bis zum 30. April 1965 genommen hat oder nach diesem Zeitpunkt innerhalb von 6 Monaten nimmt, nachdem er das Gebiet des Staates verlassen hat, aus dem er vertrieben oder ausgesiedelt worden ist; als Sowjetzonenflüchtling im Sinne des § 3 des Bundesvertriebenengesetzes anerkannt ist und seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes genommen hat oder nimmt; gleichgestellt ist, wer aus der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin im Wege der Notaufnahme oder eines vergleichbaren Verfahrens zugezogen ist und am 31. Dezember 1964 seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; § 3 Abs. 2 des Bundesvertriebenengesetzes findet entsprechende Anwendung; im Wege der Familienzusammenführung seinen Wohnsitz oder dauernden Aufenthalt aus dem Gebiet der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin in den Geltungsbereich dieses Gesetzes verlegt hat oder verlegt, weil er infolge körperlicher oder geistiger Gebrechlichkeit ständiger Wartung oder Pflege bedarf oder mindestens 65 Jahre alt ist; § 3 Abs. 2 des Bundesvertriebenengesetzes findet entsprechende Anwendung;
+1. wenn der Verfolgte
+
+a) am 31. Dezember 1952 seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat;
+
+b) vor dem 31. Dezember 1952 verstorben ist und seinen letzten Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat;
+
+c) vor dem 31. Dezember 1952 ausgewandert ist, deportiert oder ausgewiesen worden ist und seinen letzten Wohnsitz oder dauernden Aufenthalt im Reichsgebiet nach dem Stande vom 31. Dezember 1937 oder im Gebiet der Freien Stadt Danzig gehabt und diesen nicht erst nach Beendigung der nationalsozialistischen Gewaltherrschaft in den unter fremder Verwaltung stehenden deutschen Ostgebieten oder im Gebiet der Freien Stadt Danzig begründet hat;
+
+d)
+
+e) Vertriebener im Sinne des § 1 des Gesetzes über die Angelegenheiten der Vertriebenen und Flüchtlinge (Bundesvertriebenengesetz) ist und im Geltungsbereich dieses Gesetzes seinen Wohnsitz oder dauernden Aufenthalt bis zum 30. April 1965 genommen hat oder nach diesem Zeitpunkt innerhalb von 6 Monaten nimmt, nachdem er das Gebiet des Staates verlassen hat, aus dem er vertrieben oder ausgesiedelt worden ist;
+
+f) als Sowjetzonenflüchtling im Sinne des § 3 des Bundesvertriebenengesetzes anerkannt ist und seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes genommen hat oder nimmt; gleichgestellt ist, wer aus der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin im Wege der Notaufnahme oder eines vergleichbaren Verfahrens zugezogen ist und am 31. Dezember 1964 seinen Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt hat; § 3 Abs. 2 des Bundesvertriebenengesetzes findet entsprechende Anwendung;
+
+g) im Wege der Familienzusammenführung seinen Wohnsitz oder dauernden Aufenthalt aus dem Gebiet der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin in den Geltungsbereich dieses Gesetzes verlegt hat oder verlegt, weil er infolge körperlicher oder geistiger Gebrechlichkeit ständiger Wartung oder Pflege bedarf oder mindestens 65 Jahre alt ist; § 3 Abs. 2 des Bundesvertriebenengesetzes findet entsprechende Anwendung;
 
 2. wenn der Verfolgte am 1. Januar 1947 sich in einem DP-Lager im Geltungsbereich dieses Gesetzes aufgehalten hat und nach dem 31. Dezember 1946 entweder während des Aufenthalts im DP-Lager verstorben ist oder aus dem Geltungsbereich dieses Gesetzes ausgewandert ist oder als heimatloser Ausländer in die Zuständigkeit der deutschen Behörden übergegangen ist oder die deutsche Staatsangehörigkeit erworben hat.
 
@@ -64,6 +155,8 @@ Der Verfolgte hat Anspruch auf Entschädigung nach diesem Gesetz.
 
 (7) Für Schaden an Grundstücken besteht der Anspruch auf Entschädigung ohne Rücksicht auf Wohnsitz oder dauernden Aufenthalt des Verfolgten, wenn das Grundstück im Geltungsbereich dieses Gesetzes belegen ist.
 
+> § 4 Abs. 1 Nr. 1 Buchst. e: Nach Maßgabe der Entscheidungsformel mit GG vereinbar, BVerfGE v. 29.10.1969 I 2186 - 1 BvL 19/69 -
+
 ### § 4a
 
 (1) Ist ein Verfolgter vor dem 31. Dezember 1952 verstorben und hatte er seinen letzten Wohnsitz oder dauernden Aufenthalt außerhalb des Geltungsbereiches dieses Gesetzes, aber im Reichsgebiet nach dem Stande vom 31. Dezember 1937 oder im Gebiet der Freien Stadt Danzig, so hat die nicht wiederverheiratete, von der Verfolgung mitbetroffene Witwe Anspruch auf Entschädigung, sofern sie die Voraussetzungen des § 4 erfüllt. Dies gilt nicht, wenn der Verfolgte erst nach Beendigung der nationalsozialistischen Gewaltherrschaft seinen Wohnsitz oder dauernden Aufenthalt in dem in Satz 1 bezeichneten Gebiet begründet hat.
@@ -75,6 +168,14 @@ Der Verfolgte hat Anspruch auf Entschädigung nach diesem Gesetz.
 ### § 5
 
 (1) Anspruch auf Entschädigung besteht nicht, soweit der Anspruch auf Wiedergutmachung des Schadens seiner Rechtsnatur nach unter besondere, im Geltungsbereich dieses Gesetzes geltende Rechtsvorschriften zur Wiedergutmachung nationalsozialistischen Unrechts fällt. Rechtsvorschriften im Sinne des Satzes 1 sind insbesondere
+
+die Rechtsvorschriften zur Rückerstattung feststellbarer Vermögensgegenstände und zur Regelung der rückerstattungsrechtlichen Geldverbindlichkeiten des Deutschen Reiches und gleichgestellter Rechtsträger,
+
+die Rechtsvorschriften für die Übertragung von Organisationsvermögen,
+
+die Rechtsvorschriften zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes,
+
+die Rechtsvorschriften zur Wiedergutmachung nationalsozialistischen Unrechts in der Sozialversicherung und in der Kriegsopferversorgung.
 
 (2) Anspruch auf Entschädigung besteht auch dann nicht, wenn der Anspruch auf Wiedergutmachung des Schadens nur deshalb nicht unter besondere Rechtsvorschriften im Sinne des Absatzes 1 fällt, weil diese in ihrer räumlichen Geltung beschränkt sind oder weil der Verfolgte seinen Anspruch auf Grund besonderer Rechtsvorschriften im Sinne des Absatzes 1 wegen Fristversäumnis nicht mehr geltend machen kann.
 
@@ -146,8 +247,7 @@ Renten werden frühestens vom 1. November 1953 an in monatlich vorauszahlbaren B
 
 Erhöhen sich wiederkehrende Leistungen aus der bundesgesetzlichen Rentenversicherung oder nach dem Vierzehnten Buch Sozialgesetzbuch, so mindern sich die Renten nach diesem Gesetz insgesamt höchstens um den Monatsbetrag, um den sich die wiederkehrenden Leistungen monatlich erhöht haben oder erhöhen. Dies gilt sinngemäß im Falle der erstmaligen Festsetzung einer Rente nach diesem Gesetz.
 
-## Zweiter Titel: Übergang und Übertragung des
-Anspruchs auf Entschädigung
+## Zweiter Titel: Übergang und Übertragung des Anspruchs auf Entschädigung
 
 ### § 13
 
@@ -221,6 +321,23 @@ Als Entschädigung werden geleistet
 
 ### § 19
 
+Fundstelle des Originaltextes: BGBl. I 1965, 1317
+
+Der monatliche Mindestbetrag der Rente beträgt für
+
+|  |  | bis 31. März 1957 | vom 1. April 1957 bis 31. Mai 1960 | vom 1. Juni 1960 bis 31. Dezember 1960 | vom 1. Januar 1961 bis 30. Juni 1962 | vom 1. Juli 1962 bis 30 September 1964 | ab 1. Oktober 1964 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| die Witwe | 200 DM | 220 DM | 236 DM | 255 DM | 270 DM | 292 DM |  |
+| den Witwer | 200 DM | 220 DM | 236 DM | 255 DM | 270 DM | 292 DM |  |
+| die Vollwaise | 100 DM | 110 DM | 118 DM | 128 DM | 136 DM | 147 DM |  |
+| die erste und zweite Halbwaise, |  |  |  |  |  |  |  |
+|  | wenn keine Rente für die Witwe oder den Witwer gezahlt wird, je | 75 DM | 83 DM | 89 DM | 97 DM | 103 DM | 111 DM |
+| wenn eine Rente für die Witwe oder den Witwer gezahlt wird, je | 55 DM | 61 DM | 66 DM | 72 DM | 76 DM | 82 DM |  |
+| die dritte und jede folgende Halbwaise, je | 50 DM | 55 DM | 59 DM | 64 DM | 68 DM | 73 DM |  |
+| den elternlosen Enkel | 100 DM | 110 DM | 118 DM | 128 DM | 136 DM | 147 DM |  |
+| die Eltern oder die Adoptiveltern zusammen | 150 DM | 165 DM | 177 DM | 192 DM | 204 DM | 220 DM |  |
+| einen überlebenden Elternteil oder Adoptivelternteil | 100 DM | 110 DM | 118 DM | 128 DM | 136 DM | 147 DM. |  |
+
 ### § 20
 
 (1) Die Renten nach § 18 dürfen zusammen das Unfallruhegehalt des vergleichbaren Bundesbeamten nicht übersteigen. Ergibt sich bei der Zusammenrechnung der Renten mehrerer Hinterbliebenen ein höherer Betrag als das Unfallruhegehalt, so werden die einzelnen Renten in dem Verhältnis gekürzt, in dem sie ihrer Höhe nach zueinander stehen. § 19 bleibt unberührt.
@@ -267,8 +384,7 @@ Für die Zeit vor dem 1. November 1953 steht den Hinterbliebenen (§ 17) vom Tod
 
 (2) Die Bundesregierung wird ferner ermächtigt, durch Rechtsverordnung die monatlichen Mindestbeträge der Rente (§ 19) angemessen zu erhöhen, wenn sich die Dienst- und Versorgungsbezüge der Bundesbeamten auf Grund gesetzlicher Vorschriften erhöhen.
 
-## Zweiter Titel: Schaden an Körper oder
-Gesundheit
+## Zweiter Titel: Schaden an Körper oder Gesundheit
 
 ### § 28
 
@@ -312,7 +428,32 @@ Als Entschädigung werden geleistet
 
 (5) Bei der Berechnung der Rente ist die jeweilige Höhe des Diensteinkommens vergleichbarer Beamtengruppen im Sinne des Absatzes 3 zugrunde zu legen.
 
+(6) Die Rente beträgt bei einer Beeinträchtigung der Erwerbsfähigkeit
+
+| von 25 bis 39 v.H. | mindestens 15 und höchstens 40 v.H. |
+| --- | --- |
+| von 40 bis 49 v.H. | mindestens 20 und höchstens 45 v.H. |
+| von 50 bis 59 v.H. | mindestens 25 und höchstens 50 v.H. |
+| von 60 bis 69 v.H. | mindestens 30 und höchstens 55 v.H. |
+| von 70 bis 79 v.H. | mindestens 35 und höchstens 60 v.H. |
+| von 80 und mehr v.H. | mindestens 40 und höchstens 70 v.H. |
+
+des Diensteinkommens, das dem Verfolgten bei der Einreihung in eine vergleichbare Beamtengruppe nach seinem Lebensalter am 1. Mai 1949 zugestanden hätte.
+
 ### § 32
+
+Fundstelle des Originaltextes: BGBl. I 1965, 1318
+
+(1) Der monatliche Mindestbetrag der Rente beträgt bei einer Beeinträchtigung der Erwerbsfähigkeit
+
+|  | bis 31. März 1957 | vom 1. April 1957 bis 31. Mai 1960 | vom 1. Juni 1960 bis 31. Dezember 1960 | vom 1. Januar 1961 bis 30. Juni 1962 | vom 1. Juli 1962 bis 30 September 1964 | ab 1. Oktober 1964 |
+| --- | --- | --- | --- | --- | --- | --- |
+| von 25 bis 39 v.H. | 100 DM | 110 DM | 118 DM | 128 DM | 136 DM | 147 DM |
+| von 40 bis 49 v.H. | 125 DM | 138 DM | 148 DM | 160 DM | 170 DM | 184 DM |
+| von 50 bis 59 v.H. | 150 DM | 165 DM | 177 DM | 192 DM | 204 DM | 220 DM |
+| von 60 bis 69 v.H. | 175 DM | 193 DM | 207 DM | 224 DM | 237 DM | 256 DM |
+| von 70 bis 79 v.H. | 200 DM | 220 DM | 236 DM | 255 DM | 270 DM | 292 DM |
+| von 80 und mehr v.H. | 250 DM | 275 DM | 295 DM | 319 DM | 338 DM | 365 DM. |
 
 (2) Der monatliche Mindestbetrag der Rente eines Verfolgten, der in seiner Erwerbsfähigkeit um mindestens 50 vom Hundert gemindert ist und das 65. Lebensjahr vollendet hat oder vollendet, beträgt 250 Deutsche Mark, ab 1. Januar 1961 300 Deutsche Mark, ab 1. Juli 1962 315 Deutsche Mark und ab 1. Oktober 1964 340 Deutsche Mark; bei Frauen tritt an Stelle des 65. das 60. Lebensjahr. Satz 1 gilt nur, wenn der Verfolgte vor dem 1. Januar 1905 geboren ist. Der Anspruch auf den monatlichen Mindestbetrag setzt nicht voraus, daß die Minderung der Erwerbsfähigkeit um 50 vom Hundert ausschließlich auf der Verfolgung beruht.
 
@@ -397,6 +538,8 @@ Dem Verfolgten, der zu einer Umschulung für einen anderen Beruf bereit ist, kö
 1. die Freiheitsentziehung dadurch ermöglicht worden ist, daß der Verfolgte die deutsche Staatsangehörigkeit oder den Schutz des Deutschen Reiches verloren hat, oder
 
 2. die Regierung des ausländischen Staates von der nationalsozialistischen deutschen Regierung zu der Freiheitsentziehung veranlaßt worden ist;
+
+bei den von den Regierungen der Staaten Bulgarien, Rumänien und Ungarn aus Gründen der Rasse vorgenommenen Freiheitsentziehungen gilt der 6. April 1941 als Zeitpunkt für den Beginn der deutschen Veranlassung.
 
 (2) Freiheitsentziehungen sind insbesondere polizeiliche oder militärische Haft, Inhaftnahme durch die NSDAP, Untersuchungshaft, Strafhaft, Konzentrationslagerhaft und Zwangsaufenthalt in einem Ghetto.
 
@@ -508,8 +651,7 @@ Steht einer auf Grund rückerstattungsrechtlicher Vorschriften errichteten Nachf
 
 Die Entschädigung nach §§ 56, 57 darf für den einzelnen Verfolgten insgesamt den Betrag von 75.000 Deutsche Mark nicht übersteigen. Im übrigen findet § 55 entsprechende Anwendung.
 
-## Sechster Titel: Schaden durch Zahlung von
-Sonderabgaben, Geldstrafen, Bußen und Kosten
+## Sechster Titel: Schaden durch Zahlung von Sonderabgaben, Geldstrafen, Bußen und Kosten
 
 ### § 59
 
@@ -524,6 +666,8 @@ Sonderabgaben, Geldstrafen, Bußen und Kosten
 3. die Entrichtung von Reichsfluchtsteuer;
 
 4. die Zahlung von Säumniszuschlägen, Verzugszinsen, Bankspesen und Vollstreckungskosten, die aus Anlaß der Entrichtung von Sonderabgaben entstanden sind.
+
+Abgaben an die Deutsche Golddiskontbank und Entrichtung von Reichsfluchtsteuer gelten als Sonderabgaben nur, wenn der Verfolgte aus den Verfolgungsgründen des § 1 zur Auswanderung genötigt gewesen ist.
 
 ### § 60
 
@@ -687,6 +831,17 @@ Der Verfolgte kann an Stelle der Kapitalentschädigung eine Rente wählen. Die R
 
 (1) Die Rente wird auf der Grundlage von zwei Dritteln der Versorgungsbezüge eines vergleichbaren Bundesbeamten errechnet. Dabei ist die jeweilige Höhe der gesetzlichen Versorgungsbezüge zugrunde zu legen. § 76 Abs. 1 Satz 2 bis 5 findet mit der Maßgabe Anwendung, daß von dem Lebensalter des Verfolgten im Zeitpunkt des Inkrafttretens dieses Gesetzes auszugehen ist.
 
+(2) Der monatliche Höchstbetrag der Rente beträgt
+
+| bis zum 31. März 1957 | = 600 DM |
+| --- | --- |
+| vom 1. April 1957 bis 31. Mai 1960 | = 630 DM |
+| vom 1. Juni 1960 bis 31. Dezember 1960 | = 660 DM |
+| vom 1. Januar 1961 bis 30. Juni 1962 | = 700 DM |
+| vom 1. Juli 1962 bis 30. September 1964 | = 735 DM |
+| vom 1. Oktober 1964 bis 31. Dezember 1965 | = 785 DM |
+| ab 1. Januar 1966 | = 1.000 DM. |
+
 (3) Hat der Verfolgte die Rente gewählt, so erhält er für die Zeit vor dem 1. November 1953 eine Entschädigung in Höhe der Rentenbezüge eines Jahres.
 
 ### § 84
@@ -803,6 +958,17 @@ Voraussetzung für das Wahlrecht nach § 93 ist, daß der Verfolgte im Zeitpunkt
 
 ### § 95
 
+(1) Der monatliche Höchstbetrag der Rente beträgt
+
+| bis zum 31. März 1957 | = 600 DM |
+| --- | --- |
+| vom 1. April 1957 bis 31. Mai 1960 | = 630 DM |
+| vom 1. Juni 1960 bis 31. Dezember 1960 | = 660 DM |
+| vom 1. Januar 1961 bis 30. Juni 1962 | = 700 DM |
+| vom 1. Juli 1962 bis 30. September 1964 | = 735 DM |
+| vom 1. Oktober 1964 bis 31. Dezember 1965 | = 785 DM |
+| ab 1. Januar 1966 | = 1.000 DM. |
+
 (2) Der monatliche Mindestbetrag der Rente beträgt 100 Deutsche Mark.
 
 (3) Der monatliche Mindestbetrag der Rente wird insoweit gekürzt, als er zusammen mit Versorgungsbezügen oder wiederkehrenden Leistungen aus deutschen öffentlichen Mitteln den Betrag von 300 Deutsche Mark im Monat übersteigt. Der Betrag von 300 Deutsche Mark erhöht sich bei verheirateten Verfolgten um 60 Deutsche Mark im Monat und für jedes Kind, für das nach dem bis zum 31. Dezember 1974 geltenden Beamtenrecht Kinderzuschläge gewährt werden können, um 20 Deutsche Mark im Monat. Ab 1. Januar 1961 erhöhen sich der Betrag von 300 Deutsche Mark auf 350 Deutsche Mark, der Betrag von 60 Deutsche Mark auf 80 Deutsche Mark und der Betrag von 20 Deutsche Mark auf 30 Deutsche Mark im Monat. Ab 1. Oktober 1964 erhöhen sich der Betrag von 350 Deutsche Mark auf 400 Deutsche Mark, der Betrag von 80 Deutsche Mark auf 100 Deutsche Mark und der Betrag von 30 Deutsche Mark auf 40 Deutsche Mark. Der Verfolgte erhält jedoch mindestens den Betrag der nach § 93 errechneten Rente.
@@ -833,13 +999,39 @@ Ist der Verfolgte vor Ausübung des Wahlrechtes verstorben, so findet § 86 ents
 
 (1) Der verfolgte Angehörige des öffentlichen Dienstes (§§ 1, 2, 2a des Gesetzes zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes) hat Anspruch auf Entschädigung für die Zeit vor dem 1. April 1950, wenn ihm auf Grund einer der folgenden Maßnahmen Bezüge entgangen sind:
 
-1. bei Beamten und Berufssoldatena)Beendigung des Dienstverhältnisses auf Grund Strafurteils, b)Entfernung aus dem Dienst, c)Entlassung ohne Versorgung oder mit gekürzter Versorgung, d)vorzeitige Versetzung in den Ruhestand, e)Versetzung in den Wartestand, f)Versetzung in ein Amt oder auf einen Dienstposten mit niedrigerem Endgrundgehalt; Beendigung des Dienstverhältnisses auf Grund Strafurteils, Entfernung aus dem Dienst, Entlassung ohne Versorgung oder mit gekürzter Versorgung, vorzeitige Versetzung in den Ruhestand, Versetzung in den Wartestand, Versetzung in ein Amt oder auf einen Dienstposten mit niedrigerem Endgrundgehalt;
+1. bei Beamten und Berufssoldaten
 
-2. bei Versorgungsempfängerna)Vorenthaltung der Versorgungsbezüge, b)Kürzung der Versorgungsbezüge; Vorenthaltung der Versorgungsbezüge, Kürzung der Versorgungsbezüge;
+a) Beendigung des Dienstverhältnisses auf Grund Strafurteils,
 
-3. bei Angestellten und Arbeiterna)Entlassung, b)vorzeitige Beendigung des Arbeitsverhältnisses, c)Verwendung in einer Tätigkeit mit geringerer Vergütung oder geringerem Lohn; Entlassung, vorzeitige Beendigung des Arbeitsverhältnisses, Verwendung in einer Tätigkeit mit geringerer Vergütung oder geringerem Lohn;
+b) Entfernung aus dem Dienst,
 
-4. bei nichtbeamteten außerordentlichen Professoren und Privatdozenten an den wissenschaftlichen Hochschulen Entziehung der Lehrbefugnis (venia legendi).
+c) Entlassung ohne Versorgung oder mit gekürzter Versorgung,
+
+d) vorzeitige Versetzung in den Ruhestand,
+
+e) Versetzung in den Wartestand,
+
+f) Versetzung in ein Amt oder auf einen Dienstposten mit niedrigerem Endgrundgehalt;
+
+2. bei Versorgungsempfängern
+
+a) Vorenthaltung der Versorgungsbezüge,
+
+b) Kürzung der Versorgungsbezüge;
+
+3. bei Angestellten und Arbeitern
+
+a) Entlassung,
+
+b) vorzeitige Beendigung des Arbeitsverhältnisses,
+
+c) Verwendung in einer Tätigkeit mit geringerer Vergütung oder geringerem Lohn;
+
+4. bei nichtbeamteten außerordentlichen Professoren und Privatdozenten an den wissenschaftlichen Hochschulen
+
+Entziehung der Lehrbefugnis (venia legendi).
+
+Es wird vermutet, daß das Dienst- oder Arbeitsverhältnis über den 8. Mai 1945 hinaus fortgedauert hätte, wenn es ohne die Verfolgung zu diesem Zeitpunkt noch bestanden hätte.
 
 (2) Als Entlassung, vorzeitige Versetzung in den Ruhestand, Vorenthaltung der Versorgungsbezüge oder Entziehung der Lehrbefugnis im Sinne des Absatzes 1 gelten auch Maßnahmen, welche die gleiche Folge kraft Gesetzes gehabt haben. Als Entlassung gelten ferner bei verfolgten Angehörigen des öffentlichen Dienstes in den in § 1 Abs. 2 des Gesetzes zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes erwähnten Gebieten die Ablehnung der Weiterverwendung und bei Verfolgten, deren Dienstverhältnis mit der Ablegung der den Vorbereitungsdienst abschließenden Prüfung geendet hat, die Nichtübernahme als außerplanmäßiger Beamter.
 
@@ -903,6 +1095,8 @@ Für die Bemessung der Entschädigung nach §§ 102 bis 105 sind die Vorschrifte
 
 4. bei einer Waise 40 vom Hundert der Dienstbezüge nach Nummer 2
 
+nicht übersteigt. Dabei ist Einkommen, das vor dem 1. Juli 1948 erzielt worden ist, nicht zu berücksichtigen.
+
 ## c): Berufssoldaten
 
 ### § 108
@@ -925,9 +1119,7 @@ Für die Bemessung der Entschädigung nach §§ 102 bis 105 sind die Vorschrifte
 
 (2) Die in Absatz 1 genannten Angestellten und Arbeiter sowie ihre Hinterbliebenen haben abweichend von § 99 Abs. 1 Anspruch auf Entschädigung auch für die Zeit nach dem 1. April 1950, längstens jedoch bis zu dem Zeitpunkt, von dem an sie laufende Bezüge nach § 21a des Gesetzes zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes erhalten.
 
-## e): Nichtbeamtete außerordentliche
-Professoren und Privatdozenten an den wissenschaftlichen
-Hochschulen
+## e): Nichtbeamtete außerordentliche Professoren und Privatdozenten an den wissenschaftlichen Hochschulen
 
 ### § 111
 
@@ -941,8 +1133,7 @@ Hochschulen
 
 §§ 109, 110, 88 finden auf Verfolgte, die im Dienst von Religionsgesellschaften oder jüdischen öffentlichen Einrichtungen gestanden haben und in diesem Dienst geschädigt worden sind, sowie auf ihre Hinterbliebenen entsprechende Anwendung. Der Anspruch auf Entschädigung besteht auch für die Zeit nach dem 1. April 1950, längstens jedoch bis zu dem Zeitpunkt, von dem an laufende Bezüge auf Grund des Gesetzes zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes gezahlt werden.
 
-## 4.: Schädigung in selbständiger und
-unselbständiger Erwerbstätigkeit
+## 4.: Schädigung in selbständiger und unselbständiger Erwerbstätigkeit
 
 ### § 113
 
@@ -952,8 +1143,7 @@ unselbständiger Erwerbstätigkeit
 
 (3) Ist das Einkommen des Verfolgten aus seiner selbständigen und seiner unselbständigen Erwerbstätigkeit annähernd gleich gewesen, so ist sein Anspruch auf Kapitalentschädigung oder auf Rente wie der eines nur selbständig Erwerbstätigen zu behandeln.
 
-## 5.: Nichtaufnahme einer Erwerbstätigkeit
-trotz abgeschlossener Berufsausbildung
+## 5.: Nichtaufnahme einer Erwerbstätigkeit trotz abgeschlossener Berufsausbildung
 
 ### § 114
 
@@ -1007,10 +1197,7 @@ Der Verfolgte hat Anspruch auf eine Kapitalentschädigung in Höhe von 10.000 De
 
 (4) Auf die Beihilfe sind Leistungen anzurechnen, die das Kind nach anderen Gesetzen wegen eines erlittenen Schadens für seine Ausbildung aus deutschen öffentlichen Mitteln erhalten hat. § 10 bleibt unberührt.
 
-## 7.: Zusammentreffen von Ansprüchen auf
-Entschädigung für Schaden im beruflichen Fortkommen mit
-Ansprüchen auf Entschädigung für Schaden an Leben, Körper
-oder Gesundheit
+## 7.: Zusammentreffen von Ansprüchen auf Entschädigung für Schaden im beruflichen Fortkommen mit Ansprüchen auf Entschädigung für Schaden an Leben, Körper oder Gesundheit
 
 ### (XXXX) §§ 120 - 122 — (weggefallen)
 
@@ -1032,17 +1219,13 @@ Soweit nach §§ 99 bis 109, 111 ein versorgungsberechtigter Hinterbliebener Ans
 
 Der Höchstbetrag des § 123 gilt auch dann, wenn Kapitalentschädigungen nach §§ 99 bis 109, 111 aus einem Dienstverhältnis zugunsten mehrerer Berechtigter zu zahlen sind.
 
-## 8.: Zusammentreffen mit Ansprüchen nach
-den Rechtsvorschriften zur Regelung der Wiedergutmachung
-nationalsozialistischen Unrechts für Angehörige des öffentlichen
-Dienstes
+## 8.: Zusammentreffen mit Ansprüchen nach den Rechtsvorschriften zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes
 
 ### § 125a
 
 Hat der Verfolgte für denselben Schadenstatbestand und denselben Entschädigungszeitraum Anspruch auf Rente für Schaden im beruflichen Fortkommen sowie Anspruch auf Wiedergutmachung nach den Rechtsvorschriften zur Regelung der Wiedergutmachung nationalsozialistischen Unrechts für Angehörige des öffentlichen Dienstes, so steht ihm der Anspruch auf Rente für Schaden im beruflichen Fortkommen nur insoweit zu, als dieser den Anspruch auf Wiedergutmachung nach den genannten Rechtsvorschriften übersteigt.
 
-## 9.: Ermächtigung der Bundesregierung
-zum Erlaß von Rechtsverordnungen
+## 9.: Ermächtigung der Bundesregierung zum Erlaß von Rechtsverordnungen
 
 ### § 126
 
@@ -1056,8 +1239,9 @@ zum Erlaß von Rechtsverordnungen
 
 3. die Freibeträge nach § 85 Abs. 2, § 95 Abs. 3 und § 97 Abs. 1
 
-## 1.: Schaden an einer Versicherung außerhalb
-der Sozialversicherung
+angemessen zu erhöhen, wenn sich die Dienst- und Versorgungsbezüge der Bundesbeamten auf Grund gesetzlicher Vorschriften erhöhen.
+
+## 1.: Schaden an einer Versicherung außerhalb der Sozialversicherung
 
 ### § 127
 
@@ -1145,6 +1329,8 @@ Für Schäden an anderen als den in §§ 127 bis 129 behandelten Versicherungen 
 
 ### § 138
 
+Die Wiedergutmachung für Schaden, den der Verfolgte oder seine Hinterbliebenen in der Sozialversicherung erlitten haben, richtet sich nach den hierfür geltenden besonderen Rechtsvorschriften, insbesondere nach dem Gesetz über die Behandlung der Verfolgten des Nationalsozialismus in der Sozialversicherung; befristete Anträge nach diesen Rechtsvorschriften können bis zum Ablauf des 30. September 1966 gestellt werden.
+
 > § 138 Kursivdruck: Vgl. jetzt G v. 22.12.1970 826-9
 
 ## 4.: Schaden in der Kriegsopferversorgung
@@ -1153,8 +1339,7 @@ Für Schäden an anderen als den in §§ 127 bis 129 behandelten Versicherungen 
 
 Die Wiedergutmachung für Schaden, den der Verfolgte oder seine Hinterbliebenen in der Kriegsopferversorgung erlitten haben, richtet sich nach dem Bundesgesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Kriegsopferversorgung und nach dem Gesetz zur Wiedergutmachung nationalsozialistischen Unrechts in der Kriegsopferversorgung für Berechtigte im Ausland.
 
-## IV.: Gemeinsame Vorschriften über Vererblichkeit
-und Übertragbarkeit
+## IV.: Gemeinsame Vorschriften über Vererblichkeit und Übertragbarkeit
 
 ### § 140
 
@@ -1284,15 +1469,13 @@ Hat der Hinterbliebene eines Verfolgten neben dem Anspruch auf Entschädigung f�
 
 Hat der Verfolgte neben den Ansprüchen auf Entschädigung für Schaden an Leben, Schaden an Körper oder Gesundheit und Schaden im beruflichen Fortkommen auch Anspruch auf Rente für Schaden im beruflichen Fortkommen nach §§ 85, 85a, 86 oder §§ 97, 97a, 98, so entfällt dieser Anspruch. Die erstgenannten Ansprüche sind nach Maßgabe des § 141g zu berechnen.
 
-## 4.: Anwendbarkeit in den Fällen der §§ 41,
-41a, 110, 112, 114 und 114a
+## 4.: Anwendbarkeit in den Fällen der §§ 41, 41a, 110, 112, 114 und 114a
 
 ### § 141k
 
 In den Fällen der §§ 41, 41a, 110, 112, 114 und 114a finden die §§ 141d bis 141i entsprechende Anwendung.
 
-## Dritter Abschnitt: Besondere Vorschriften für
-juristische Personen, Anstalten oder Personenvereinigungen
+## Dritter Abschnitt: Besondere Vorschriften für juristische Personen, Anstalten oder Personenvereinigungen
 
 ### § 142
 
@@ -1442,8 +1625,7 @@ Die Entschädigung für Schaden an Leben wird nach Maßgabe der §§ 15 bis 26, 
 
 Der Anspruch auf Entschädigung nach §§ 150 bis 159 ist vererblich, wenn der Verfolgte nach dem 1. Januar 1945 und nach dem endgültigen Verlassen der in § 1 Abs. 2 Nr. 3 des Bundesvertriebenengesetzes genannten Gebiete verstorben ist.
 
-## Dritter Titel: Staatenlose und Flüchtlinge im
-Sinne der Genfer Konvention
+## Dritter Titel: Staatenlose und Flüchtlinge im Sinne der Genfer Konvention
 
 ### § 160
 
@@ -1503,8 +1685,7 @@ Die Vorschriften der §§ 149 bis 166 finden keine Anwendung auf Verfolgte, die 
 
 -
 
-## Sechster Abschnitt: Befriedigung der
-Entschädigungsansprüche
+## Sechster Abschnitt: Befriedigung der Entschädigungsansprüche
 
 ### § 169
 
@@ -1536,7 +1717,11 @@ In den Fällen des § 13 Abs. 3 kann die Entschädigungsbehörde die Entschädig
 
 a) wenn die Wahrscheinlichkeit des ursächlichen Zusammenhangs zwischen einem Schaden an Körper oder Gesundheit und der Verfolgung nur deshalb nicht festzustellen ist, weil über die Ursache des Leidens in der ärztlichen Wissenschaft Ungewißheit besteht;
 
-b) zugunsten von Verfolgten, die wegen eines Schadens im beruflichen Fortkommen, der außerhalb des Reichsgebietes nach dem Stande vom 31. Dezember 1937, oder des Gebietes der Freien Stadt Danzig eingetreten ist, nicht anspruchsberechtigt sind, sofern sieaa)im Zeitpunkt der Entscheidung die deutsche Staatsangehörigkeit besitzen oder bb)die Voraussetzungen des § 4 erfüllen und am 1. Januar 1963 ihren Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt haben; im Zeitpunkt der Entscheidung die deutsche Staatsangehörigkeit besitzen oder die Voraussetzungen des § 4 erfüllen und am 1. Januar 1963 ihren Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt haben;
+b) zugunsten von Verfolgten, die wegen eines Schadens im beruflichen Fortkommen, der außerhalb des Reichsgebietes nach dem Stande vom 31. Dezember 1937, oder des Gebietes der Freien Stadt Danzig eingetreten ist, nicht anspruchsberechtigt sind, sofern sie
+
+aa) im Zeitpunkt der Entscheidung die deutsche Staatsangehörigkeit besitzen oder
+
+bb) die Voraussetzungen des § 4 erfüllen und am 1. Januar 1963 ihren Wohnsitz oder dauernden Aufenthalt im Geltungsbereich dieses Gesetzes gehabt haben;
 
 c) zugunsten von Verfolgten, die die Voraussetzungen der §§ 150, 154 erfüllen und ihren letzten Wohnsitz oder dauernden Aufenthalt in einem dem Deutschen Reich nach dem 30. September 1938 angegliederten Gebiet, einschließlich des ehemaligen Protektorats Böhmen und Mähren, gehabt haben, wegen eines Schadens in der Ausbildung.
 
@@ -1559,6 +1744,8 @@ c) zugunsten von Verfolgten, die die Voraussetzungen der §§ 150, 154 erfüllen
 (2) Die in Absatz 1 Satz 1 bezeichneten Länder bringen ihre nach Absatz 1 insgesamt zu tragenden Anteile an den Entschädigungsaufwendungen nach dem Verhältnis ihrer Einwohnerzahl auf. Soweit die Entschädigungsaufwendungen einzelner Länder den hiernach auf sie entfallenden Anteil übersteigen, erstattet der Bund diesen Ländern den Unterschiedsbetrag; soweit die Entschädigungsaufwendungen einzelner Länder den auf sie entfallenden Anteil nicht erreichen, führen diese Länder den Unterschiedsbetrag an den Bund ab.
 
 (3) Entschädigungsaufwendungen sind die Entschädigungsausgaben nach Abzug der damit zusammenhängenden Einnahmen.
+
+(4) Das Bundesministerium der Finanzen bestimmt nach den Vorschriften der Absätze 1 und 2 auf Grund von Schätzungen die Höhe der vorläufigen Überweisungen und auf Grund der Rechnungsergebnisse die Höhe der endgültigen Überweisungen und das Überweisungsverfahren durch Rechtsverordnung. § 7 Abs. 1 Satz 1 des Länderfinanzausgleichsgesetzes vom 27. April 1955 (Bundesgesetzbl. I S. 199) und § 6 des Vierten Überleitungsgesetzes vom 27. April 1955 (Bundesgesetzbl. I S. 189) gelten entsprechend.
 
 > § 172 Abs. 4 Satz 2 Kursivdruck: Vgl. jetzt § 9 Abs. 1 G v. 28.8.1969 603-9
 
@@ -1662,13 +1849,41 @@ Personen, die im Ausland ihren Wohnsitz oder dauernden Aufenthalt haben, früher
 
 1. die Entschädigungsbehörden des Landes, in dem der Verfolgte am 31. Dezember 1952 seinen Wohnsitz oder dauernden Aufenthalt gehabt hat (§ 4 Abs. 1 Nr. 1 Buchstabe a);
 
-2. hilfsweise: wenn der Verfolgte vor dem 31. Dezember 1952 verstorben ist, die Entschädigungsbehörden des Landes, in dem er seinen letzten Wohnsitz oder dauernden Aufenthalt gehabt hat (§ 4 Abs. 1 Nr. 1 Buchstabe b);
+2. hilfsweise:
 
-3. hilfsweise: wenn der Verfolgte vor dem 31. Dezember 1952 ausgewandert ist, deportiert oder ausgewiesen worden ist (§ 4 Abs. 1 Nr. 1 Buchstabe c) und seinen letzten Wohnsitz oder dauernden Aufenthalt gehabt hata)in einem Land innerhalb des Geltungsbereichs dieses Gesetzes,die Entschädigungsbehörden dieses Landes, b)im Gebiet der sowjetisch besetzten Zone Deutschlands,die Entschädigungsbehörden des Landes Niedersachsen, c)im sowjetisch besetzten Sektor von Berlin,die Entschädigungsbehörden des Landes Berlin, d)in Vertreibungsgebieten innerhalb der Grenzen des Deutschen Reiches nach dem Stande vom 31. Dezember 1937 und im Gebiet der Freien Stadt Danzig für Verfolgte mit Wohnsitz oder dauerndem Aufenthalt in europäischen Ländern,die Entschädigungsbehörden des Landes Nordrhein-Westfalen, für Verfolgte mit Wohnsitz oder dauerndem Aufenthalt in außereuropäischen Ländern,die Entschädigungsbehörden des Landes Rheinland-Pfalz; in einem Land innerhalb des Geltungsbereichs dieses Gesetzes,die Entschädigungsbehörden dieses Landes, die Entschädigungsbehörden dieses Landes, im Gebiet der sowjetisch besetzten Zone Deutschlands,die Entschädigungsbehörden des Landes Niedersachsen, die Entschädigungsbehörden des Landes Niedersachsen, im sowjetisch besetzten Sektor von Berlin,die Entschädigungsbehörden des Landes Berlin, die Entschädigungsbehörden des Landes Berlin, in Vertreibungsgebieten innerhalb der Grenzen des Deutschen Reiches nach dem Stande vom 31. Dezember 1937 und im Gebiet der Freien Stadt Danzig für Verfolgte mit Wohnsitz oder dauerndem Aufenthalt in europäischen Ländern,die Entschädigungsbehörden des Landes Nordrhein-Westfalen, die Entschädigungsbehörden des Landes Nordrhein-Westfalen, für Verfolgte mit Wohnsitz oder dauerndem Aufenthalt in außereuropäischen Ländern,die Entschädigungsbehörden des Landes Rheinland-Pfalz; die Entschädigungsbehörden des Landes Rheinland-Pfalz;
+wenn der Verfolgte vor dem 31. Dezember 1952 verstorben ist, die Entschädigungsbehörden des Landes, in dem er seinen letzten Wohnsitz oder dauernden Aufenthalt gehabt hat (§ 4 Abs. 1 Nr. 1 Buchstabe b);
 
-4. hilfsweise: für die in § 4 Abs. 1 Nr. 1 Buchstaben d bis g genannten Verfolgten die Entschädigungsbehörden des Landes, in dem der Verfolgte nach dem 31. Dezember 1952 erstmals seinen Wohnsitz oder dauernden Aufenthalt genommen hat oder nimmt;
+3. hilfsweise:
 
-5. hilfsweise: für die in § 4 Abs. 1 Nr. 2 genannten Verfolgten die Entschädigungsbehörden des Landes, in dem der Verfolgte sich am 1. Januar 1947 aufgehalten hat, wobei der Aufenthalt in einem Durchgangslager für Auswanderer außer Betracht bleibt.
+wenn der Verfolgte vor dem 31. Dezember 1952 ausgewandert ist, deportiert oder ausgewiesen worden ist (§ 4 Abs. 1 Nr. 1 Buchstabe c) und seinen letzten Wohnsitz oder dauernden Aufenthalt gehabt hat
+
+a) in einem Land innerhalb des Geltungsbereichs dieses Gesetzes,
+
+die Entschädigungsbehörden dieses Landes,
+
+b) im Gebiet der sowjetisch besetzten Zone Deutschlands,
+
+die Entschädigungsbehörden des Landes Niedersachsen,
+
+c) im sowjetisch besetzten Sektor von Berlin,
+
+die Entschädigungsbehörden des Landes Berlin,
+
+d) in Vertreibungsgebieten innerhalb der Grenzen des Deutschen Reiches nach dem Stande vom 31. Dezember 1937 und im Gebiet der Freien Stadt Danzig für Verfolgte mit Wohnsitz oder dauerndem Aufenthalt in europäischen Ländern,
+
+die Entschädigungsbehörden des Landes Nordrhein-Westfalen,
+
+für Verfolgte mit Wohnsitz oder dauerndem Aufenthalt in außereuropäischen Ländern,
+
+die Entschädigungsbehörden des Landes Rheinland-Pfalz;
+
+4. hilfsweise:
+
+für die in § 4 Abs. 1 Nr. 1 Buchstaben d bis g genannten Verfolgten die Entschädigungsbehörden des Landes, in dem der Verfolgte nach dem 31. Dezember 1952 erstmals seinen Wohnsitz oder dauernden Aufenthalt genommen hat oder nimmt;
+
+5. hilfsweise:
+
+für die in § 4 Abs. 1 Nr. 2 genannten Verfolgten die Entschädigungsbehörden des Landes, in dem der Verfolgte sich am 1. Januar 1947 aufgehalten hat, wobei der Aufenthalt in einem Durchgangslager für Auswanderer außer Betracht bleibt.
 
 (3) Für die Ansprüche eines Hinterbliebenen ist, wenn sich aus dem Wohnsitz oder dauernden Aufenthalt oder im Falle des Absatzes 2 Nr. 5 aus dem Aufenthalt des verstorbenen Verfolgten keine Zuständigkeit nach Absatz 2 ergibt, der Wohnsitz oder dauernde Aufenthalt oder im Falle des Absatzes 2 Nr. 5 der Aufenthalt des Hinterbliebenen maßgebend. Dies gilt sinngemäß in den Fällen der §§ 104, 119, 127 Abs. 2 und des § 134 Abs. 2.
 
@@ -2058,8 +2273,7 @@ Ist die Klage erhoben worden, weil die Entschädigungsbehörde ohne ausreichende
 
 (4) Absätze 1 und 3 finden auf die Gebühren der in § 183 Abs. 1 bezeichneten Personen entsprechende Anwendung.
 
-## Fünfter Titel: Verfahrensvorschriften für den
-Anspruch auf Krankenversorgung
+## Fünfter Titel: Verfahrensvorschriften für den Anspruch auf Krankenversorgung
 
 ### § 227a
 

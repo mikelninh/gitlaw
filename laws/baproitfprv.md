@@ -2,7 +2,7 @@
 
 **Abkürzung:** BAProITFPrV
 **Ausfertigungsdatum:** 2024-09-24
-**Stand:** Ersetzt V 806-21-7-68 v. 9.12.2019 I 2153 (IT-FortbV)
+**Hinweis:** Ersetzt V 806-21-7-68 v. 9.12.2019 I 2153 (IT-FortbV)
 
 ---
 
@@ -13,6 +13,8 @@ Auf Grund
 – des § 53 Absatz 1 in Verbindung mit Absatz 2 und mit § 53a Absatz 1 Nummer 2 und mit § 53c des Berufsbildungsgesetzes, von denen § 53 Absatz 1 durch Artikel 1 Nummer 33 Buchstabe a des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 246) und § 53c durch Artikel 1 Nummer 35 des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 246) geändert worden ist, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz sowie
 
 – des § 30 Absatz 5 des Berufsbildungsgesetzes in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920)
+
+verordnet das Bundesministerium für Bildung und Forschung nach Anhörung des Hauptausschusses des Bundesinstituts für Berufsbildung:
 
 ### Inhaltsübersicht
 
@@ -124,83 +126,443 @@ Die Prüfung im Prüfungsteil „IT-Projekt“ findet im Prüfungsbereich „Pla
 
 Im Prüfungsbereich „IT-Infrastrukturen planen, Systeme und Komponenten integrieren und vernetzen sowie Funktion und Betrieb sicherstellen“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, in unterschiedlichen Anwendungsszenarien vernetzter IT-Systeme, einschließlich Systemen im Umfeld der industriellen Produktion oder der Infrastruktur von Gebäude- und Transportsystemen, Teilkomponenten zu planen, zu vernetzen, in Betrieb zu nehmen und zu testen und den Austausch von Prozessdaten sicherzustellen sowie die Sicherheit des Gesamtsystems zu gewährleisten. Dabei hat die zu prüfende Person nachzuweisen, dass sie Kunden- und Systemanforderungen analysieren, Netzarchitekturen konzeptionieren sowie Lösungsvorschläge kommunizieren kann. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Planung, Konzeptionierung, Integration“: a)Planen der Vernetzung und Inbetriebnahme der Komponenten cyber-physischer Systeme,b)Parametrisieren der Komponenten bestehender Infrastrukturen,c)Integrieren unterschiedlicher Betriebssysteme, Plattformen und Architekturen,d)Einbinden von Protokollen zum Datenaustausch und zur Maschinenüberwachung,e)Planen benötigter Ressourcen,f)Auswählen möglicher Lizenzmodelle,g)Installieren, Konfigurieren und Betreiben ausgewählter Virtualisierungslösungen sowieh)Ermitteln und Bewerten von Möglichkeiten und Risiken unterschiedlicher Virtualisierungslösungen für vorliegende Szenarien, Planen der Vernetzung und Inbetriebnahme der Komponenten cyber-physischer Systeme, Parametrisieren der Komponenten bestehender Infrastrukturen, Integrieren unterschiedlicher Betriebssysteme, Plattformen und Architekturen, Einbinden von Protokollen zum Datenaustausch und zur Maschinenüberwachung, Planen benötigter Ressourcen, Auswählen möglicher Lizenzmodelle, Installieren, Konfigurieren und Betreiben ausgewählter Virtualisierungslösungen sowie Ermitteln und Bewerten von Möglichkeiten und Risiken unterschiedlicher Virtualisierungslösungen für vorliegende Szenarien,
+1. Qualifikationsschwerpunkt „Planung, Konzeptionierung, Integration“:
 
-2. Qualifikationsschwerpunkt „Sicherstellung des laufenden Betriebs“: a)Entwickeln von Wiederherstellungskonzepten für den Fall des Ausfalls von Komponenten und Systemen mit dem Ziel, Ausfallzeiten zu minimieren und eine hohe Verfügbarkeit des Gesamtsystems zu erreichen,b)Aufbereiten und Auswerten von Betriebs-, Prozess- und Sensordaten sowie Entwickeln von Lösungsvorschlägen bei Abweichungen von Sollwerten und Kennzahlen,c)Unterstützen bei der Automatisierung von Prozessen zur zentralen Bereitstellung und Verteilung von Betriebssystemen und Softwarekomponenten,d)Sicherstellen des Betriebs der IT-gestützten Automatisierungsinfrastruktur unter Berücksichtigung des Einsatzfeldes sowiee)Wiederherstellen des sicheren Betriebs von Systemen und Diensten, Entwickeln von Wiederherstellungskonzepten für den Fall des Ausfalls von Komponenten und Systemen mit dem Ziel, Ausfallzeiten zu minimieren und eine hohe Verfügbarkeit des Gesamtsystems zu erreichen, Aufbereiten und Auswerten von Betriebs-, Prozess- und Sensordaten sowie Entwickeln von Lösungsvorschlägen bei Abweichungen von Sollwerten und Kennzahlen, Unterstützen bei der Automatisierung von Prozessen zur zentralen Bereitstellung und Verteilung von Betriebssystemen und Softwarekomponenten, Sicherstellen des Betriebs der IT-gestützten Automatisierungsinfrastruktur unter Berücksichtigung des Einsatzfeldes sowie Wiederherstellen des sicheren Betriebs von Systemen und Diensten,
+a) Planen der Vernetzung und Inbetriebnahme der Komponenten cyber-physischer Systeme,
 
-3. Qualifikationsschwerpunkt „Qualitätssicherung und IT-Sicherheit“: a)Ermitteln und Bewerten von Risiken, insbesondere bei einer Systemintegration oder einer Migration in ein anderes IT-Umfeld,b)Mitwirken beim Erstellen und Entwickeln von IT-Sicherheitskonzepten und bei deren Umsetzung, insbesondere bei der Implementierung von IT-Sicherheitsrichtlinien,c)Identifizieren, Untersuchen und Protokollieren von Sicherheitsvorfällen und Einleiten von Sofortmaßnahmen gemäß betrieblichen Vorgaben sowie Prüfen der Sofortmaßnahmen auf ihre Wirksamkeit,d)Dokumentieren beweissicherer Informationen von Sicherheitsvorfällen sowie Umsetzen von Präventionsmaßnahmen und Sicherstellen der Wirksamkeit von Präventionsmaßnahmen,e)Entwickeln von Testszenarien durch Simulation ausgewählter Betriebssituationen,f)Durchführen von Tests zur Sicherstellung der Funktion und des Zusammenwirkens von IT-Infrastrukturen im Gesamtprozess,g)Bewerten von Betriebszuständen sowie Optimieren von Prozessabläufen und Ressourcennutzung, insbesondere durch das Analysieren von ausgewerteten System-, Diagnose- und Prozessdaten sowieh)Planen und Umsetzen von Übergabe- und Trainingsmaßnahmen, Ermitteln und Bewerten von Risiken, insbesondere bei einer Systemintegration oder einer Migration in ein anderes IT-Umfeld, Mitwirken beim Erstellen und Entwickeln von IT-Sicherheitskonzepten und bei deren Umsetzung, insbesondere bei der Implementierung von IT-Sicherheitsrichtlinien, Identifizieren, Untersuchen und Protokollieren von Sicherheitsvorfällen und Einleiten von Sofortmaßnahmen gemäß betrieblichen Vorgaben sowie Prüfen der Sofortmaßnahmen auf ihre Wirksamkeit, Dokumentieren beweissicherer Informationen von Sicherheitsvorfällen sowie Umsetzen von Präventionsmaßnahmen und Sicherstellen der Wirksamkeit von Präventionsmaßnahmen, Entwickeln von Testszenarien durch Simulation ausgewählter Betriebssituationen, Durchführen von Tests zur Sicherstellung der Funktion und des Zusammenwirkens von IT-Infrastrukturen im Gesamtprozess, Bewerten von Betriebszuständen sowie Optimieren von Prozessabläufen und Ressourcennutzung, insbesondere durch das Analysieren von ausgewerteten System-, Diagnose- und Prozessdaten sowie Planen und Umsetzen von Übergabe- und Trainingsmaßnahmen,
+b) Parametrisieren der Komponenten bestehender Infrastrukturen,
 
-4. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+c) Integrieren unterschiedlicher Betriebssysteme, Plattformen und Architekturen,
 
-5. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+d) Einbinden von Protokollen zum Datenaustausch und zur Maschinenüberwachung,
+
+e) Planen benötigter Ressourcen,
+
+f) Auswählen möglicher Lizenzmodelle,
+
+g) Installieren, Konfigurieren und Betreiben ausgewählter Virtualisierungslösungen sowie
+
+h) Ermitteln und Bewerten von Möglichkeiten und Risiken unterschiedlicher Virtualisierungslösungen für vorliegende Szenarien,
+
+2. Qualifikationsschwerpunkt „Sicherstellung des laufenden Betriebs“:
+
+a) Entwickeln von Wiederherstellungskonzepten für den Fall des Ausfalls von Komponenten und Systemen mit dem Ziel, Ausfallzeiten zu minimieren und eine hohe Verfügbarkeit des Gesamtsystems zu erreichen,
+
+b) Aufbereiten und Auswerten von Betriebs-, Prozess- und Sensordaten sowie Entwickeln von Lösungsvorschlägen bei Abweichungen von Sollwerten und Kennzahlen,
+
+c) Unterstützen bei der Automatisierung von Prozessen zur zentralen Bereitstellung und Verteilung von Betriebssystemen und Softwarekomponenten,
+
+d) Sicherstellen des Betriebs der IT-gestützten Automatisierungsinfrastruktur unter Berücksichtigung des Einsatzfeldes sowie
+
+e) Wiederherstellen des sicheren Betriebs von Systemen und Diensten,
+
+3. Qualifikationsschwerpunkt „Qualitätssicherung und IT-Sicherheit“:
+
+a) Ermitteln und Bewerten von Risiken, insbesondere bei einer Systemintegration oder einer Migration in ein anderes IT-Umfeld,
+
+b) Mitwirken beim Erstellen und Entwickeln von IT-Sicherheitskonzepten und bei deren Umsetzung, insbesondere bei der Implementierung von IT-Sicherheitsrichtlinien,
+
+c) Identifizieren, Untersuchen und Protokollieren von Sicherheitsvorfällen und Einleiten von Sofortmaßnahmen gemäß betrieblichen Vorgaben sowie Prüfen der Sofortmaßnahmen auf ihre Wirksamkeit,
+
+d) Dokumentieren beweissicherer Informationen von Sicherheitsvorfällen sowie Umsetzen von Präventionsmaßnahmen und Sicherstellen der Wirksamkeit von Präventionsmaßnahmen,
+
+e) Entwickeln von Testszenarien durch Simulation ausgewählter Betriebssituationen,
+
+f) Durchführen von Tests zur Sicherstellung der Funktion und des Zusammenwirkens von IT-Infrastrukturen im Gesamtprozess,
+
+g) Bewerten von Betriebszuständen sowie Optimieren von Prozessabläufen und Ressourcennutzung, insbesondere durch das Analysieren von ausgewerteten System-, Diagnose- und Prozessdaten sowie
+
+h) Planen und Umsetzen von Übergabe- und Trainingsmaßnahmen,
+
+4. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+5. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 9 — Prüfungsbereich „Informationssicherheit gewährleisten“
 
 Im Prüfungsbereich „Informationssicherheit gewährleisten“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, Bedrohungs- und Risikoszenarien zu analysieren, Sicherheitsmaßnahmen zu planen, einzuleiten und zu dokumentieren sowie den sicheren Betrieb von IT-Systemen zu gewährleisten. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Bedrohungs- und Risikoszenarien analysieren“: a)Durchführen von Risiko- und Schwachstellenanalysen in Bezug auf die Informationssicherheit anhand von Vorgaben,b)Mitwirken bei der Erstellung von Datenschutz-Folgenabschätzungen im Hinblick auf mögliche Datenschutzverletzungen,c)Analysieren von IT-Infrastrukturen, von Netzwerkkommunikation, von Protokolldaten, von Softwareverhalten und von System- und Softwarekonfigurationen sowie Ableiten von risikominimierenden Schutz- und Gegenmaßnahmen sowied)Identifizieren und Analysieren von Schadsoftware und deren Verbreitungswegen sowie Dokumentieren der Analyseergebnisse, Durchführen von Risiko- und Schwachstellenanalysen in Bezug auf die Informationssicherheit anhand von Vorgaben, Mitwirken bei der Erstellung von Datenschutz-Folgenabschätzungen im Hinblick auf mögliche Datenschutzverletzungen, Analysieren von IT-Infrastrukturen, von Netzwerkkommunikation, von Protokolldaten, von Softwareverhalten und von System- und Softwarekonfigurationen sowie Ableiten von risikominimierenden Schutz- und Gegenmaßnahmen sowie Identifizieren und Analysieren von Schadsoftware und deren Verbreitungswegen sowie Dokumentieren der Analyseergebnisse,
+1. Qualifikationsschwerpunkt „Bedrohungs- und Risikoszenarien analysieren“:
 
-2. Qualifikationsschwerpunkt „Sicherheitsmaßnahmen planen“: a)Mitwirken bei der Entwicklung eines Konzepts zur Informationssicherheit,b)Definieren von Notfallsystemen in Absprache mit den jeweiligen Fachabteilungen und Ansprechpartnern,c)Erstellen von Rechte- und Rollenkonzepten zur Einhaltung von Datenschutzbestimmungen und zur Gewährleistung der Datensicherheit,d)fachliches Unterstützen bei der Erstellung datenschutzrelevanter Dokumente,e)Mitwirken bei der Erstellung und Einführung eines Informationssicherheitsmanagementsystems,f)fachliches Beraten bei der Entwicklung von Testkonzepten, insbesondere zur Koordination und Durchführung von Schwachstellen- und Penetrationstests,g)Bereitstellen von aktuellen IT-Sicherheitsinformationen und Aufbereiten sicherheitsrelevanter Erkenntnisse,h)Informieren von Anwenderinnen und Anwendern über Regularien der Informationssicherheit, insbesondere zur Datenklassifizierung sowie zum Umgang mit IT-Ausstattung und mit Daten sowiei)Sicherstellen der Einhaltung der Regularien zur Informationssicherheit, Mitwirken bei der Entwicklung eines Konzepts zur Informationssicherheit, Definieren von Notfallsystemen in Absprache mit den jeweiligen Fachabteilungen und Ansprechpartnern, Erstellen von Rechte- und Rollenkonzepten zur Einhaltung von Datenschutzbestimmungen und zur Gewährleistung der Datensicherheit, fachliches Unterstützen bei der Erstellung datenschutzrelevanter Dokumente, Mitwirken bei der Erstellung und Einführung eines Informationssicherheitsmanagementsystems, fachliches Beraten bei der Entwicklung von Testkonzepten, insbesondere zur Koordination und Durchführung von Schwachstellen- und Penetrationstests, Bereitstellen von aktuellen IT-Sicherheitsinformationen und Aufbereiten sicherheitsrelevanter Erkenntnisse, Informieren von Anwenderinnen und Anwendern über Regularien der Informationssicherheit, insbesondere zur Datenklassifizierung sowie zum Umgang mit IT-Ausstattung und mit Daten sowie Sicherstellen der Einhaltung der Regularien zur Informationssicherheit,
+a) Durchführen von Risiko- und Schwachstellenanalysen in Bezug auf die Informationssicherheit anhand von Vorgaben,
 
-3. Qualifikationsschwerpunkt „Sicheren Betrieb gewährleisten“: a)Umsetzen der Vorgaben eines Sicherungs- und Wiederherstellungskonzepts sowie Testen der Funktionalität des Sicherungs- und Wiederherstellungskonzepts,b)Konfigurieren von Soft- und Hardware der Sicherheitsinfrastruktur zur Gewährleistung der Informationssicherheit anhand definierter Sicherheitsrichtlinien,c)Durchführen von Notfallübungen und Dokumentieren der Ergebnisse,d)Erstellen und Umsetzen von Schulungskonzepten zur Sicherstellung des Datenschutzes und der Datensicherheit, insbesondere im Hinblick auf die Sensibilisierung der Mitarbeitenden,e)Überprüfen der Einhaltung von Sicherheitsvorgaben, auch im Bereich von Kritischen Infrastrukturen,f)fortlaufendes Bewerten von Sicherheitsrisiken und Ableiten von Sicherheitsmaßnahmen aus den ermittelten Sicherheitsrisiken,g)fortlaufendes Berichten und Dokumentieren des Status von Maßnahmen zur Sicherstellung der Informationssicherheit,h)Mitwirken bei der Planung und Durchführung von Sicherheitsaudits sowie bei der Bewertung und Behandlung von Schwachstellen und Sicherheitsvorfällen,i)Mitwirken bei der Überprüfung und der Analyse von Anwendungssoftware im Hinblick auf die Gefährdung der Informationssicherheit,j)Gewährleisten der Sicherheit vernetzter Systeme und Geräte durch die Umsetzung von Ende-zu-Ende-Verschlüsselungen sowie durch die Integration sicherer Geräteauthentifizierungen und digitaler Identitäten,k)Mitwirken beim Einsatz von Lösungen zur Sicherheitsüberwachung unter Berücksichtigung rechtlicher Aspekte,l)Organisieren und Durchführen von Penetrationstests im laufenden Betrieb sowiem)Unterstützen bei der Implementierung eines datenbasierten Security-Information-and-Event-Managements sowie Analysieren, Auswerten und Interpretieren von aktuellen und vergangenen sicherheitsrelevanten Ereignissen, Umsetzen der Vorgaben eines Sicherungs- und Wiederherstellungskonzepts sowie Testen der Funktionalität des Sicherungs- und Wiederherstellungskonzepts, Konfigurieren von Soft- und Hardware der Sicherheitsinfrastruktur zur Gewährleistung der Informationssicherheit anhand definierter Sicherheitsrichtlinien, Durchführen von Notfallübungen und Dokumentieren der Ergebnisse, Erstellen und Umsetzen von Schulungskonzepten zur Sicherstellung des Datenschutzes und der Datensicherheit, insbesondere im Hinblick auf die Sensibilisierung der Mitarbeitenden, Überprüfen der Einhaltung von Sicherheitsvorgaben, auch im Bereich von Kritischen Infrastrukturen, fortlaufendes Bewerten von Sicherheitsrisiken und Ableiten von Sicherheitsmaßnahmen aus den ermittelten Sicherheitsrisiken, fortlaufendes Berichten und Dokumentieren des Status von Maßnahmen zur Sicherstellung der Informationssicherheit, Mitwirken bei der Planung und Durchführung von Sicherheitsaudits sowie bei der Bewertung und Behandlung von Schwachstellen und Sicherheitsvorfällen, Mitwirken bei der Überprüfung und der Analyse von Anwendungssoftware im Hinblick auf die Gefährdung der Informationssicherheit, Gewährleisten der Sicherheit vernetzter Systeme und Geräte durch die Umsetzung von Ende-zu-Ende-Verschlüsselungen sowie durch die Integration sicherer Geräteauthentifizierungen und digitaler Identitäten, Mitwirken beim Einsatz von Lösungen zur Sicherheitsüberwachung unter Berücksichtigung rechtlicher Aspekte, Organisieren und Durchführen von Penetrationstests im laufenden Betrieb sowie Unterstützen bei der Implementierung eines datenbasierten Security-Information-and-Event-Managements sowie Analysieren, Auswerten und Interpretieren von aktuellen und vergangenen sicherheitsrelevanten Ereignissen,
+b) Mitwirken bei der Erstellung von Datenschutz-Folgenabschätzungen im Hinblick auf mögliche Datenschutzverletzungen,
 
-4. Qualifikationsschwerpunkt „Sicherheitsmaßnahmen einleiten, dokumentieren und evaluieren“: a)Erkennen und Dokumentieren von IT-Sicherheitsvorfällen sowie Informieren der verantwortlichen Stellen über IT-Sicherheitsvorfälle,b)Auswählen, Durchführen und Evaluieren von Tests der Sicherheitsinfrastruktur, Dokumentieren der Evaluationsergebnisse, einschließlich Hinweisen auf Schwachstellen in der Sicherheitsinfrastruktur sowie Einleiten von Maßnahmen zur Verbesserung der Sicherheitsinfrastruktur,c)Gewährleisten der Qualitätssicherung, insbesondere durch Dokumentieren der IT-Sicherheitsmaßnahmen,d)Archivieren datenschutzrelevanter und IT-sicherheitsrelevanter Unterlagen nach betrieblichen und rechtlichen Vorgaben, insbesondere von Verträgen, Richtlinien und Dokumentationen,e)Einleiten von Notfallmaßnahmen bei akuten Bedrohungssituationen sowief)Einleiten von Prozeduren zum Wiederanlauf von Systemen gemäß Notfallhandbuch sowie Testen und Sicherstellen der Funktionalität der wiederangelaufenen Systeme, Erkennen und Dokumentieren von IT-Sicherheitsvorfällen sowie Informieren der verantwortlichen Stellen über IT-Sicherheitsvorfälle, Auswählen, Durchführen und Evaluieren von Tests der Sicherheitsinfrastruktur, Dokumentieren der Evaluationsergebnisse, einschließlich Hinweisen auf Schwachstellen in der Sicherheitsinfrastruktur sowie Einleiten von Maßnahmen zur Verbesserung der Sicherheitsinfrastruktur, Gewährleisten der Qualitätssicherung, insbesondere durch Dokumentieren der IT-Sicherheitsmaßnahmen, Archivieren datenschutzrelevanter und IT-sicherheitsrelevanter Unterlagen nach betrieblichen und rechtlichen Vorgaben, insbesondere von Verträgen, Richtlinien und Dokumentationen, Einleiten von Notfallmaßnahmen bei akuten Bedrohungssituationen sowie Einleiten von Prozeduren zum Wiederanlauf von Systemen gemäß Notfallhandbuch sowie Testen und Sicherstellen der Funktionalität der wiederangelaufenen Systeme,
+c) Analysieren von IT-Infrastrukturen, von Netzwerkkommunikation, von Protokolldaten, von Softwareverhalten und von System- und Softwarekonfigurationen sowie Ableiten von risikominimierenden Schutz- und Gegenmaßnahmen sowie
 
-5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+d) Identifizieren und Analysieren von Schadsoftware und deren Verbreitungswegen sowie Dokumentieren der Analyseergebnisse,
 
-6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+2. Qualifikationsschwerpunkt „Sicherheitsmaßnahmen planen“:
+
+a) Mitwirken bei der Entwicklung eines Konzepts zur Informationssicherheit,
+
+b) Definieren von Notfallsystemen in Absprache mit den jeweiligen Fachabteilungen und Ansprechpartnern,
+
+c) Erstellen von Rechte- und Rollenkonzepten zur Einhaltung von Datenschutzbestimmungen und zur Gewährleistung der Datensicherheit,
+
+d) fachliches Unterstützen bei der Erstellung datenschutzrelevanter Dokumente,
+
+e) Mitwirken bei der Erstellung und Einführung eines Informationssicherheitsmanagementsystems,
+
+f) fachliches Beraten bei der Entwicklung von Testkonzepten, insbesondere zur Koordination und Durchführung von Schwachstellen- und Penetrationstests,
+
+g) Bereitstellen von aktuellen IT-Sicherheitsinformationen und Aufbereiten sicherheitsrelevanter Erkenntnisse,
+
+h) Informieren von Anwenderinnen und Anwendern über Regularien der Informationssicherheit, insbesondere zur Datenklassifizierung sowie zum Umgang mit IT-Ausstattung und mit Daten sowie
+
+i) Sicherstellen der Einhaltung der Regularien zur Informationssicherheit,
+
+3. Qualifikationsschwerpunkt „Sicheren Betrieb gewährleisten“:
+
+a) Umsetzen der Vorgaben eines Sicherungs- und Wiederherstellungskonzepts sowie Testen der Funktionalität des Sicherungs- und Wiederherstellungskonzepts,
+
+b) Konfigurieren von Soft- und Hardware der Sicherheitsinfrastruktur zur Gewährleistung der Informationssicherheit anhand definierter Sicherheitsrichtlinien,
+
+c) Durchführen von Notfallübungen und Dokumentieren der Ergebnisse,
+
+d) Erstellen und Umsetzen von Schulungskonzepten zur Sicherstellung des Datenschutzes und der Datensicherheit, insbesondere im Hinblick auf die Sensibilisierung der Mitarbeitenden,
+
+e) Überprüfen der Einhaltung von Sicherheitsvorgaben, auch im Bereich von Kritischen Infrastrukturen,
+
+f) fortlaufendes Bewerten von Sicherheitsrisiken und Ableiten von Sicherheitsmaßnahmen aus den ermittelten Sicherheitsrisiken,
+
+g) fortlaufendes Berichten und Dokumentieren des Status von Maßnahmen zur Sicherstellung der Informationssicherheit,
+
+h) Mitwirken bei der Planung und Durchführung von Sicherheitsaudits sowie bei der Bewertung und Behandlung von Schwachstellen und Sicherheitsvorfällen,
+
+i) Mitwirken bei der Überprüfung und der Analyse von Anwendungssoftware im Hinblick auf die Gefährdung der Informationssicherheit,
+
+j) Gewährleisten der Sicherheit vernetzter Systeme und Geräte durch die Umsetzung von Ende-zu-Ende-Verschlüsselungen sowie durch die Integration sicherer Geräteauthentifizierungen und digitaler Identitäten,
+
+k) Mitwirken beim Einsatz von Lösungen zur Sicherheitsüberwachung unter Berücksichtigung rechtlicher Aspekte,
+
+l) Organisieren und Durchführen von Penetrationstests im laufenden Betrieb sowie
+
+m) Unterstützen bei der Implementierung eines datenbasierten Security-Information-and-Event-Managements sowie Analysieren, Auswerten und Interpretieren von aktuellen und vergangenen sicherheitsrelevanten Ereignissen,
+
+4. Qualifikationsschwerpunkt „Sicherheitsmaßnahmen einleiten, dokumentieren und evaluieren“:
+
+a) Erkennen und Dokumentieren von IT-Sicherheitsvorfällen sowie Informieren der verantwortlichen Stellen über IT-Sicherheitsvorfälle,
+
+b) Auswählen, Durchführen und Evaluieren von Tests der Sicherheitsinfrastruktur, Dokumentieren der Evaluationsergebnisse, einschließlich Hinweisen auf Schwachstellen in der Sicherheitsinfrastruktur sowie Einleiten von Maßnahmen zur Verbesserung der Sicherheitsinfrastruktur,
+
+c) Gewährleisten der Qualitätssicherung, insbesondere durch Dokumentieren der IT-Sicherheitsmaßnahmen,
+
+d) Archivieren datenschutzrelevanter und IT-sicherheitsrelevanter Unterlagen nach betrieblichen und rechtlichen Vorgaben, insbesondere von Verträgen, Richtlinien und Dokumentationen,
+
+e) Einleiten von Notfallmaßnahmen bei akuten Bedrohungssituationen sowie
+
+f) Einleiten von Prozeduren zum Wiederanlauf von Systemen gemäß Notfallhandbuch sowie Testen und Sicherstellen der Funktionalität der wiederangelaufenen Systeme,
+
+5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 10 — Prüfungsbereich „Softwarelösungen planen, entwickeln, implementieren und evaluieren“
 
 Im Prüfungsbereich „Softwarelösungen planen, entwickeln, implementieren und evaluieren“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, in unterschiedlichen Anwendungsszenarien Softwarelösungen nach kundenspezifischen Anforderungen zu planen und zu entwickeln sowie unter Einhaltung von Qualitätsstandards zu implementieren, zu testen und zu evaluieren. Dabei hat sie nachzuweisen, dass sie Kunden- und Systemanforderungen analysieren, passgenaue Softwarelösungen unter Einhaltung von Qualitätsstandards entwickeln und implementieren, Software- und Anwenderdokumentationen erstellen sowie Übergabe- und Evaluationsprozesse von Softwarelösungen initiieren kann. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Analysieren und Planen von Softwarearchitekturen“: a)Ermitteln von Kundenanforderungen,b)Auswählen, Planen und Einführen von Standardsoftware oder von individuellen Softwarelösungen,c)Analysieren und Interpretieren von Benutzeranforderungen,d)Analysieren bestehender Softwarearchitektur sowie Dokumentieren und adressatengerechtes Kommunizieren des Analyseergebnisses,e)Abstimmen von Anforderungsdefinitionen und Softwareentwürfen mit Auftraggebern,f)Auswählen von Systemplattformen und Systemumgebungen sowie Entwerfen von Grob-Designs des Gesamtsystems,g)Festlegen der Designs von Gesamtsystemen, Komponenten, Protokollen und Datenbankmodellen sowie Erstellen von Detailspezifikationen sowieh)Erstellen von Migrationsplänen sowie von Wartungskonzepten und -plänen, Ermitteln von Kundenanforderungen, Auswählen, Planen und Einführen von Standardsoftware oder von individuellen Softwarelösungen, Analysieren und Interpretieren von Benutzeranforderungen, Analysieren bestehender Softwarearchitektur sowie Dokumentieren und adressatengerechtes Kommunizieren des Analyseergebnisses, Abstimmen von Anforderungsdefinitionen und Softwareentwürfen mit Auftraggebern, Auswählen von Systemplattformen und Systemumgebungen sowie Entwerfen von Grob-Designs des Gesamtsystems, Festlegen der Designs von Gesamtsystemen, Komponenten, Protokollen und Datenbankmodellen sowie Erstellen von Detailspezifikationen sowie Erstellen von Migrationsplänen sowie von Wartungskonzepten und -plänen,
+1. Qualifikationsschwerpunkt „Analysieren und Planen von Softwarearchitekturen“:
 
-2. Qualifikationsschwerpunkt „Entwickeln von Softwarearchitekturen“: a)Analysieren, Definieren, Implementieren und Testen von Schnittstellen,b)Analysieren und Entwerfen von Datenbanken und Integrieren der Datenbanken in Anwendungen,c)Entwickeln und Erstellen der Lösungskomponenten und Implementieren in eine kundenspezifische Softwareanwendung,d)Ableiten geeigneter Datenmodelle aus den fachlichen Anforderungen und Visualisieren dieser Datenmodelle,e)Umsetzen von Kundenanforderungen in einer Applikation mithilfe einer definierten Programmiersprache und unter Einhaltung festgelegter Standards,f)Entwickeln und Umsetzen von Release-Wechseln, Updates und Patches sowieg)Umsetzen von Sicherheitsmaßnahmen bei der Entwicklung von Softwarelösungen, Analysieren, Definieren, Implementieren und Testen von Schnittstellen, Analysieren und Entwerfen von Datenbanken und Integrieren der Datenbanken in Anwendungen, Entwickeln und Erstellen der Lösungskomponenten und Implementieren in eine kundenspezifische Softwareanwendung, Ableiten geeigneter Datenmodelle aus den fachlichen Anforderungen und Visualisieren dieser Datenmodelle, Umsetzen von Kundenanforderungen in einer Applikation mithilfe einer definierten Programmiersprache und unter Einhaltung festgelegter Standards, Entwickeln und Umsetzen von Release-Wechseln, Updates und Patches sowie Umsetzen von Sicherheitsmaßnahmen bei der Entwicklung von Softwarelösungen,
+a) Ermitteln von Kundenanforderungen,
 
-3. Qualifikationsschwerpunkt „Sicherstellen der Produktqualität“: a)Festlegen von Qualitätsmerkmalen für die geplanten Softwarelösungen sowie Sicherstellen und Bewerten der Qualität der entwickelten Softwarelösungen,b)Ableiten von Testzielen anhand der Anforderungen aus Lastenheften sowie Definieren und Bewerten von Testmethoden, Testszenarien und Testfällen,c)Festlegen und Bereitstellen einer Testumgebung auf der Grundlage definierter Testziele,d)Auswählen und Umsetzen von Testverfahren sowie Bewerten und Dokumentieren von Testergebnissen sowiee)Einleiten von Maßnahmen zur Verbesserung der Produktqualität aufgrund der Testergebnisse, Festlegen von Qualitätsmerkmalen für die geplanten Softwarelösungen sowie Sicherstellen und Bewerten der Qualität der entwickelten Softwarelösungen, Ableiten von Testzielen anhand der Anforderungen aus Lastenheften sowie Definieren und Bewerten von Testmethoden, Testszenarien und Testfällen, Festlegen und Bereitstellen einer Testumgebung auf der Grundlage definierter Testziele, Auswählen und Umsetzen von Testverfahren sowie Bewerten und Dokumentieren von Testergebnissen sowie Einleiten von Maßnahmen zur Verbesserung der Produktqualität aufgrund der Testergebnisse,
+b) Auswählen, Planen und Einführen von Standardsoftware oder von individuellen Softwarelösungen,
 
-4. Qualifikationsschwerpunkt „Software- und Anwenderdokumentationen erstellen“: a)Erstellen und Bereitstellen prozessbegleitender Softwaredokumentationen,b)Erstellen und Bereitstellen von Anwenderdokumentationen,c)Erstellen kundenspezifischer Schulungsunterlagen sowied)Pflegen von Wissensdatenbanken, Erstellen und Bereitstellen prozessbegleitender Softwaredokumentationen, Erstellen und Bereitstellen von Anwenderdokumentationen, Erstellen kundenspezifischer Schulungsunterlagen sowie Pflegen von Wissensdatenbanken,
+c) Analysieren und Interpretieren von Benutzeranforderungen,
 
-5. Qualifikationsschwerpunkt „Übergeben und Einführen von Systemen“: a)Definieren von Abnahmeverfahren, Durchführen von Abnahmen und Erstellen von Abnahmeprotokollen,b)Übergeben von Softwarelösungen an Kunden,c)Mitwirken beim Roll-out des Gesamtsystems beim Kunden sowied)Vorbereiten und Durchführen von Schulungen zur Einführung von Softwarelösungen, Definieren von Abnahmeverfahren, Durchführen von Abnahmen und Erstellen von Abnahmeprotokollen, Übergeben von Softwarelösungen an Kunden, Mitwirken beim Roll-out des Gesamtsystems beim Kunden sowie Vorbereiten und Durchführen von Schulungen zur Einführung von Softwarelösungen,
+d) Analysieren bestehender Softwarearchitektur sowie Dokumentieren und adressatengerechtes Kommunizieren des Analyseergebnisses,
 
-6. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Verbesserung durchführen“: a)Bewerten und kritisches Reflektieren von Prozessschritten der Softwareentwicklung sowie Initiieren von Verbesserungen,b)Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Entwicklungsverfahren sowiec)Dokumentieren der Evaluation von Softwareentwicklungsprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement, Bewerten und kritisches Reflektieren von Prozessschritten der Softwareentwicklung sowie Initiieren von Verbesserungen, Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Entwicklungsverfahren sowie Dokumentieren der Evaluation von Softwareentwicklungsprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement,
+e) Abstimmen von Anforderungsdefinitionen und Softwareentwürfen mit Auftraggebern,
 
-7. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+f) Auswählen von Systemplattformen und Systemumgebungen sowie Entwerfen von Grob-Designs des Gesamtsystems,
 
-8. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+g) Festlegen der Designs von Gesamtsystemen, Komponenten, Protokollen und Datenbankmodellen sowie Erstellen von Detailspezifikationen sowie
+
+h) Erstellen von Migrationsplänen sowie von Wartungskonzepten und -plänen,
+
+2. Qualifikationsschwerpunkt „Entwickeln von Softwarearchitekturen“:
+
+a) Analysieren, Definieren, Implementieren und Testen von Schnittstellen,
+
+b) Analysieren und Entwerfen von Datenbanken und Integrieren der Datenbanken in Anwendungen,
+
+c) Entwickeln und Erstellen der Lösungskomponenten und Implementieren in eine kundenspezifische Softwareanwendung,
+
+d) Ableiten geeigneter Datenmodelle aus den fachlichen Anforderungen und Visualisieren dieser Datenmodelle,
+
+e) Umsetzen von Kundenanforderungen in einer Applikation mithilfe einer definierten Programmiersprache und unter Einhaltung festgelegter Standards,
+
+f) Entwickeln und Umsetzen von Release-Wechseln, Updates und Patches sowie
+
+g) Umsetzen von Sicherheitsmaßnahmen bei der Entwicklung von Softwarelösungen,
+
+3. Qualifikationsschwerpunkt „Sicherstellen der Produktqualität“:
+
+a) Festlegen von Qualitätsmerkmalen für die geplanten Softwarelösungen sowie Sicherstellen und Bewerten der Qualität der entwickelten Softwarelösungen,
+
+b) Ableiten von Testzielen anhand der Anforderungen aus Lastenheften sowie Definieren und Bewerten von Testmethoden, Testszenarien und Testfällen,
+
+c) Festlegen und Bereitstellen einer Testumgebung auf der Grundlage definierter Testziele,
+
+d) Auswählen und Umsetzen von Testverfahren sowie Bewerten und Dokumentieren von Testergebnissen sowie
+
+e) Einleiten von Maßnahmen zur Verbesserung der Produktqualität aufgrund der Testergebnisse,
+
+4. Qualifikationsschwerpunkt „Software- und Anwenderdokumentationen erstellen“:
+
+a) Erstellen und Bereitstellen prozessbegleitender Softwaredokumentationen,
+
+b) Erstellen und Bereitstellen von Anwenderdokumentationen,
+
+c) Erstellen kundenspezifischer Schulungsunterlagen sowie
+
+d) Pflegen von Wissensdatenbanken,
+
+5. Qualifikationsschwerpunkt „Übergeben und Einführen von Systemen“:
+
+a) Definieren von Abnahmeverfahren, Durchführen von Abnahmen und Erstellen von Abnahmeprotokollen,
+
+b) Übergeben von Softwarelösungen an Kunden,
+
+c) Mitwirken beim Roll-out des Gesamtsystems beim Kunden sowie
+
+d) Vorbereiten und Durchführen von Schulungen zur Einführung von Softwarelösungen,
+
+6. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Verbesserung durchführen“:
+
+a) Bewerten und kritisches Reflektieren von Prozessschritten der Softwareentwicklung sowie Initiieren von Verbesserungen,
+
+b) Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Entwicklungsverfahren sowie
+
+c) Dokumentieren der Evaluation von Softwareentwicklungsprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement,
+
+7. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+8. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 11 — Prüfungsbereich „Datenanalysen zur Optimierung von betriebs- und produktionswirtschaftlichen Prozessen planen, durchführen und evaluieren“
 
 Im Prüfungsbereich „Datenanalysen zur Optimierung von betriebs- und produktionswirtschaftlichen Prozessen planen, durchführen und evaluieren“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, in unterschiedlichen Anwendungsszenarien Datenanalysen von betriebs- und produktionswirtschaftlichen Geschäftsprozessen nach kundenspezifischen Anforderungen zu planen, durchzuführen, die Ergebnisse der Datenanalysen zu bewerten und den Analyseprozess zu evaluieren. Dabei hat sie nachzuweisen, dass sie Anforderungen an die Datenanalyse ermitteln, geeignete Datenbestände identifizieren und aufbereiten, Analyseverfahren auswählen und anwenden sowie aus den Analyseergebnissen Erkenntnisse zur Prozessoptimierung ableiten und den Analyseprozess evaluieren kann. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Anforderungen an die Datenanalyse ermitteln“: a)Identifizieren von Kundenanforderungen unter Berücksichtigung der relevanten betriebs- und produktionswirtschaftlichen Geschäftsprozesse und von deren Zusammenwirken im Unternehmen,b)Ermitteln der Fragestellung und der Intention der Datenanalyse gemeinsam mit den Stakeholdern,c)Bewerten und Dokumentieren der Berechtigung zur Sammlung, Nutzung, Verknüpfung und Auswertung der Daten unter Berücksichtigung rechtlicher Vorgaben und ethischer Aspekte sowied)Ermitteln und Dokumentieren technischer und organisatorischer Voraussetzungen für den Zugriff auf vorhandene Datenbestände, Datenarchitekturen, Datenmodelle und Auswertungsverfahren, Identifizieren von Kundenanforderungen unter Berücksichtigung der relevanten betriebs- und produktionswirtschaftlichen Geschäftsprozesse und von deren Zusammenwirken im Unternehmen, Ermitteln der Fragestellung und der Intention der Datenanalyse gemeinsam mit den Stakeholdern, Bewerten und Dokumentieren der Berechtigung zur Sammlung, Nutzung, Verknüpfung und Auswertung der Daten unter Berücksichtigung rechtlicher Vorgaben und ethischer Aspekte sowie Ermitteln und Dokumentieren technischer und organisatorischer Voraussetzungen für den Zugriff auf vorhandene Datenbestände, Datenarchitekturen, Datenmodelle und Auswertungsverfahren,
+1. Qualifikationsschwerpunkt „Anforderungen an die Datenanalyse ermitteln“:
 
-2. Qualifikationsschwerpunkt „Datenanalyse betriebs- und produktionswirtschaftlicher Geschäftsprozesse vorbereiten“: a)Analysieren von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und von deren Zusammenwirken im Unternehmen sowie Ableiten von Optimierungspotenzialen anhand der ermittelten Daten,b)Analysieren und Bereinigen vorhandener Datenbestände,c)Analysieren vorhandener Datenbankarchitekturen und Datenmodelle sowie Planen der Optimierung dieser Datenbankarchitekturen und Datenmodelle,d)Identifizieren von Schnittstellen für den Datenimport und -export,e)Anpassen von Datenformaten sowief)Entwerfen und Testen von Regeln für den Datenfluss, Analysieren von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und von deren Zusammenwirken im Unternehmen sowie Ableiten von Optimierungspotenzialen anhand der ermittelten Daten, Analysieren und Bereinigen vorhandener Datenbestände, Analysieren vorhandener Datenbankarchitekturen und Datenmodelle sowie Planen der Optimierung dieser Datenbankarchitekturen und Datenmodelle, Identifizieren von Schnittstellen für den Datenimport und -export, Anpassen von Datenformaten sowie Entwerfen und Testen von Regeln für den Datenfluss,
+a) Identifizieren von Kundenanforderungen unter Berücksichtigung der relevanten betriebs- und produktionswirtschaftlichen Geschäftsprozesse und von deren Zusammenwirken im Unternehmen,
 
-3. Qualifikationsschwerpunkt „Daten analysieren und Ergebnisse bewerten“: a)Einsetzen analytischer und statistischer Methoden und Algorithmen zur Datenanalyse,b)Einsetzen von Verfahren des maschinellen Lernens zur Datenanalyse,c)Bewerten, Auswählen und Einsetzen von Werkzeugen zur Datenanalyse,d)Auswählen geeigneter Möglichkeiten zur Visualisierung und zur Bewertung der zu analysierenden Daten,e)Visualisieren der zu analysierenden Daten,f)Bewerten der Ergebnisse der Datenanalyse und Ableiten von Verbesserungen der Analyse- und Darstellungsmethodik,g)Bestimmen geeigneter Programmiersprachen mit integrierten Auswertungsverfahren und Visualisierungswerkzeugen sowie Anwenden dieser Verfahren und Werkzeuge für den Datenanalyseprozess,h)Unterstützen bei der Steuerung von Prozessen zur Entwicklung von Simulationsmodellen und -verfahren,i)Anwenden von Simulationsverfahren,j)Anfertigen von Dokumentationen des Analyseprozesses,k)Interpretieren, Bewerten und Dokumentieren von Datenanalyseergebnissen sowiel)Aufbereiten und Vorstellen von Datenanalyseergebnissen sowie Ableiten von Empfehlungen zur Optimierung betriebs- und produktionswirtschaftlicher Geschäftsprozesse, Einsetzen analytischer und statistischer Methoden und Algorithmen zur Datenanalyse, Einsetzen von Verfahren des maschinellen Lernens zur Datenanalyse, Bewerten, Auswählen und Einsetzen von Werkzeugen zur Datenanalyse, Auswählen geeigneter Möglichkeiten zur Visualisierung und zur Bewertung der zu analysierenden Daten, Visualisieren der zu analysierenden Daten, Bewerten der Ergebnisse der Datenanalyse und Ableiten von Verbesserungen der Analyse- und Darstellungsmethodik, Bestimmen geeigneter Programmiersprachen mit integrierten Auswertungsverfahren und Visualisierungswerkzeugen sowie Anwenden dieser Verfahren und Werkzeuge für den Datenanalyseprozess, Unterstützen bei der Steuerung von Prozessen zur Entwicklung von Simulationsmodellen und -verfahren, Anwenden von Simulationsverfahren, Anfertigen von Dokumentationen des Analyseprozesses, Interpretieren, Bewerten und Dokumentieren von Datenanalyseergebnissen sowie Aufbereiten und Vorstellen von Datenanalyseergebnissen sowie Ableiten von Empfehlungen zur Optimierung betriebs- und produktionswirtschaftlicher Geschäftsprozesse,
+b) Ermitteln der Fragestellung und der Intention der Datenanalyse gemeinsam mit den Stakeholdern,
 
-4. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Optimierung durchführen“: a)Bewerten und kritisches Reflektieren von Prozessschritten zur Datenanalyse sowie Initiieren von Verbesserungen,b)Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Analyseverfahren,c)Dokumentieren der Evaluation von Datenanalyseprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement sowied)Entwickeln von systemübergreifenden Regeln zur Überwachung und Einhaltung der Datenqualität, Bewerten und kritisches Reflektieren von Prozessschritten zur Datenanalyse sowie Initiieren von Verbesserungen, Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Analyseverfahren, Dokumentieren der Evaluation von Datenanalyseprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement sowie Entwickeln von systemübergreifenden Regeln zur Überwachung und Einhaltung der Datenqualität,
+c) Bewerten und Dokumentieren der Berechtigung zur Sammlung, Nutzung, Verknüpfung und Auswertung der Daten unter Berücksichtigung rechtlicher Vorgaben und ethischer Aspekte sowie
 
-5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+d) Ermitteln und Dokumentieren technischer und organisatorischer Voraussetzungen für den Zugriff auf vorhandene Datenbestände, Datenarchitekturen, Datenmodelle und Auswertungsverfahren,
 
-6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+2. Qualifikationsschwerpunkt „Datenanalyse betriebs- und produktionswirtschaftlicher Geschäftsprozesse vorbereiten“:
+
+a) Analysieren von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und von deren Zusammenwirken im Unternehmen sowie Ableiten von Optimierungspotenzialen anhand der ermittelten Daten,
+
+b) Analysieren und Bereinigen vorhandener Datenbestände,
+
+c) Analysieren vorhandener Datenbankarchitekturen und Datenmodelle sowie Planen der Optimierung dieser Datenbankarchitekturen und Datenmodelle,
+
+d) Identifizieren von Schnittstellen für den Datenimport und -export,
+
+e) Anpassen von Datenformaten sowie
+
+f) Entwerfen und Testen von Regeln für den Datenfluss,
+
+3. Qualifikationsschwerpunkt „Daten analysieren und Ergebnisse bewerten“:
+
+a) Einsetzen analytischer und statistischer Methoden und Algorithmen zur Datenanalyse,
+
+b) Einsetzen von Verfahren des maschinellen Lernens zur Datenanalyse,
+
+c) Bewerten, Auswählen und Einsetzen von Werkzeugen zur Datenanalyse,
+
+d) Auswählen geeigneter Möglichkeiten zur Visualisierung und zur Bewertung der zu analysierenden Daten,
+
+e) Visualisieren der zu analysierenden Daten,
+
+f) Bewerten der Ergebnisse der Datenanalyse und Ableiten von Verbesserungen der Analyse- und Darstellungsmethodik,
+
+g) Bestimmen geeigneter Programmiersprachen mit integrierten Auswertungsverfahren und Visualisierungswerkzeugen sowie Anwenden dieser Verfahren und Werkzeuge für den Datenanalyseprozess,
+
+h) Unterstützen bei der Steuerung von Prozessen zur Entwicklung von Simulationsmodellen und -verfahren,
+
+i) Anwenden von Simulationsverfahren,
+
+j) Anfertigen von Dokumentationen des Analyseprozesses,
+
+k) Interpretieren, Bewerten und Dokumentieren von Datenanalyseergebnissen sowie
+
+l) Aufbereiten und Vorstellen von Datenanalyseergebnissen sowie Ableiten von Empfehlungen zur Optimierung betriebs- und produktionswirtschaftlicher Geschäftsprozesse,
+
+4. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Optimierung durchführen“:
+
+a) Bewerten und kritisches Reflektieren von Prozessschritten zur Datenanalyse sowie Initiieren von Verbesserungen,
+
+b) Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Analyseverfahren,
+
+c) Dokumentieren der Evaluation von Datenanalyseprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement sowie
+
+d) Entwickeln von systemübergreifenden Regeln zur Überwachung und Einhaltung der Datenqualität,
+
+5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 12 — Prüfungsbereich „Beratung und Unterstützung bei der Umsetzung individueller IT-Kundenlösungen“
 
 Im Prüfungsbereich „Beratung und Unterstützung bei der Umsetzung individueller IT-Kundenlösungen“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, bei der Umsetzung individueller IT-Kundenlösungen zu beraten und zu unterstützen. Dabei hat sie nachzuweisen, dass sie Kunden sowie Geschäftspartner beraten und im laufenden Betrieb fachlich betreuen, Kundenbeziehungen gestalten sowie Kunden und Geschäftspartner bei Angebots- und Vertragsgestaltung beratend unterstützen kann. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Kundenmanagement gestalten, Kunden gewinnen, beraten und betreuen“: a)Durchführen und Bewerten von Markt- und Machbarkeitsanalysen sowie Ableiten von Vertriebs- und Beratungsstrategien aus der Bewertung der Analysen,b)Gestalten von Prozessen für den Aufbau von Kundenbeziehungen sowie Sicherstellen einer nachhaltigen Kundenbindung,c)Analysieren von Kundenbeziehungen, Berücksichtigen von Rückmeldungen der Kunden und Reflektieren des eigenen Verhaltens vor diesem Hintergrund sowied)Identifizieren von Optimierungspotenzial des Kundenmanagements und Umsetzen von Optimierungsmaßnahmen, Durchführen und Bewerten von Markt- und Machbarkeitsanalysen sowie Ableiten von Vertriebs- und Beratungsstrategien aus der Bewertung der Analysen, Gestalten von Prozessen für den Aufbau von Kundenbeziehungen sowie Sicherstellen einer nachhaltigen Kundenbindung, Analysieren von Kundenbeziehungen, Berücksichtigen von Rückmeldungen der Kunden und Reflektieren des eigenen Verhaltens vor diesem Hintergrund sowie Identifizieren von Optimierungspotenzial des Kundenmanagements und Umsetzen von Optimierungsmaßnahmen,
+1. Qualifikationsschwerpunkt „Kundenmanagement gestalten, Kunden gewinnen, beraten und betreuen“:
 
-2. Qualifikationsschwerpunkt „Stakeholdermanagement durchführen“: a)Identifizieren und Analysieren von Interessengruppen,b)Reflektieren der Verhaltensweisen interner und externer Interessengruppen sowie der eigenen Verhaltensweise in Bezug auf eine erfolgreiche Geschäftsbeziehung,c)Gestalten zielgruppenspezifischer Kommunikationsstrategien sowied)Nutzen betrieblicher Organisations- und Kommunikationswege zum Gestalten von Informationsflüssen zwischen Geschäftspartnern und zum Optimieren von Geschäftsbeziehungen, Identifizieren und Analysieren von Interessengruppen, Reflektieren der Verhaltensweisen interner und externer Interessengruppen sowie der eigenen Verhaltensweise in Bezug auf eine erfolgreiche Geschäftsbeziehung, Gestalten zielgruppenspezifischer Kommunikationsstrategien sowie Nutzen betrieblicher Organisations- und Kommunikationswege zum Gestalten von Informationsflüssen zwischen Geschäftspartnern und zum Optimieren von Geschäftsbeziehungen,
+a) Durchführen und Bewerten von Markt- und Machbarkeitsanalysen sowie Ableiten von Vertriebs- und Beratungsstrategien aus der Bewertung der Analysen,
 
-3. Qualifikationsschwerpunkt „Angebots- und Vertragsmanagement durchführen“: a)Analysieren von Geschäftsprozessen und Kundenbedarfen sowie von gesellschaftlichen, organisatorischen und betrieblichen Rahmenbedingungen der Stakeholder,b)Entwickeln und Präsentieren kundenspezifischer Angebote,c)fachliches Begleiten der Ausgestaltung von Angeboten und Verträgen sowied)Koordinieren, Sicherstellen und Abnehmen der Leistungserbringung sowie Etablieren eines Reklamationsmanagements, Analysieren von Geschäftsprozessen und Kundenbedarfen sowie von gesellschaftlichen, organisatorischen und betrieblichen Rahmenbedingungen der Stakeholder, Entwickeln und Präsentieren kundenspezifischer Angebote, fachliches Begleiten der Ausgestaltung von Angeboten und Verträgen sowie Koordinieren, Sicherstellen und Abnehmen der Leistungserbringung sowie Etablieren eines Reklamationsmanagements,
+b) Gestalten von Prozessen für den Aufbau von Kundenbeziehungen sowie Sicherstellen einer nachhaltigen Kundenbindung,
 
-4. Qualifikationsschwerpunkt „Im laufenden Betrieb beraten und unterstützen“: a)Erkennen des Optimierungspotenzials in Betriebsabläufen und Entwickeln und Umsetzen von Handlungsempfehlungen aus dem erkannten Optimierungspotenzial,b)Planen, Organisieren und Durchführen zielgruppenspezifischer Schulungen sowiec)Festlegen von Qualitätsmerkmalen des Beratungsprozesses und Sicherstellen der Qualität des Beratungsprozesses, Erkennen des Optimierungspotenzials in Betriebsabläufen und Entwickeln und Umsetzen von Handlungsempfehlungen aus dem erkannten Optimierungspotenzial, Planen, Organisieren und Durchführen zielgruppenspezifischer Schulungen sowie Festlegen von Qualitätsmerkmalen des Beratungsprozesses und Sicherstellen der Qualität des Beratungsprozesses,
+c) Analysieren von Kundenbeziehungen, Berücksichtigen von Rückmeldungen der Kunden und Reflektieren des eigenen Verhaltens vor diesem Hintergrund sowie
 
-5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+d) Identifizieren von Optimierungspotenzial des Kundenmanagements und Umsetzen von Optimierungsmaßnahmen,
 
-6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+2. Qualifikationsschwerpunkt „Stakeholdermanagement durchführen“:
+
+a) Identifizieren und Analysieren von Interessengruppen,
+
+b) Reflektieren der Verhaltensweisen interner und externer Interessengruppen sowie der eigenen Verhaltensweise in Bezug auf eine erfolgreiche Geschäftsbeziehung,
+
+c) Gestalten zielgruppenspezifischer Kommunikationsstrategien sowie
+
+d) Nutzen betrieblicher Organisations- und Kommunikationswege zum Gestalten von Informationsflüssen zwischen Geschäftspartnern und zum Optimieren von Geschäftsbeziehungen,
+
+3. Qualifikationsschwerpunkt „Angebots- und Vertragsmanagement durchführen“:
+
+a) Analysieren von Geschäftsprozessen und Kundenbedarfen sowie von gesellschaftlichen, organisatorischen und betrieblichen Rahmenbedingungen der Stakeholder,
+
+b) Entwickeln und Präsentieren kundenspezifischer Angebote,
+
+c) fachliches Begleiten der Ausgestaltung von Angeboten und Verträgen sowie
+
+d) Koordinieren, Sicherstellen und Abnehmen der Leistungserbringung sowie Etablieren eines Reklamationsmanagements,
+
+4. Qualifikationsschwerpunkt „Im laufenden Betrieb beraten und unterstützen“:
+
+a) Erkennen des Optimierungspotenzials in Betriebsabläufen und Entwickeln und Umsetzen von Handlungsempfehlungen aus dem erkannten Optimierungspotenzial,
+
+b) Planen, Organisieren und Durchführen zielgruppenspezifischer Schulungen sowie
+
+c) Festlegen von Qualitätsmerkmalen des Beratungsprozesses und Sicherstellen der Qualität des Beratungsprozesses,
+
+5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 13 — Prüfungsbereich „Management von IT-Projekten“
 
@@ -256,7 +618,7 @@ Im Prüfungsbereich „Management von Prozessen mit IT-Bezug“ hat die zu prüf
 
 ### § 15 — Prüfungsbereich „Management der Einführung und des Betriebs von IT-Lösungen“
 
-Im Prüfungsbereich „Management der Einführung und des Betriebs von IT-Lösungen“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren bei IT-Projekten und IT-Prozessen zu beurteilen und zu berücksichtigen sowie dabei einzuschätzen, welche rechtlichen Aspekte relevant sind und diese zu beachten, um die Informationssicherheit zu gewährleisten
+Im Prüfungsbereich „Management der Einführung und des Betriebs von IT-Lösungen“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren bei IT-Projekten und IT-Prozessen zu beurteilen und zu berücksichtigen sowie dabei einzuschätzen, welche rechtlichen Aspekte relevant sind und diese zu beachten, um die Informationssicherheit zu gewährleisten. In diesem Rahmen wird aus den folgenden Qualifikationsinhalten geprüft:
 
 1. Durchführen branchenbezogener Marktanalysen, Berücksichtigen von Trends und Innovationen sowie Ableiten von Empfehlungen,
 
@@ -418,6 +780,8 @@ Im Prüfungsbereich „Planen, Durchführen und Dokumentieren eins IT-Projektes�
 
 (1) Die mündliche Prüfung besteht aus zwei Prüfungsleistungen in Form einer Präsentation und eines sich unmittelbar anschließenden Fachgesprächs.
 
+(2) In der Präsentation hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, eine komplexe Aufgabe der betrieblichen Praxis zu erfassen, darzustellen, zu beurteilen und zu lösen. Die zu prüfende Person wählt selbständig ein Thema für die Präsentation und reicht eine Beschreibung des Themas spätestens bis zum Termin der schriftlichen Prüfung bei der nach dem Berufsbildungsgesetz zuständigen Stelle zur Genehmigung ein. Das Thema ist so zu gestalten, dass alle Qualifikationsschwerpunkte des nach § 4 Absatz 2 gewählten Prüfungsbereichs berücksichtigt werden. Der Prüfungsausschuss führt mit der zu prüfenden Person ein Gespräch zur Genehmigung des Themas. Entspricht das Thema den Anforderungen, hat der Prüfungsausschuss es im Gespräch zu genehmigen; andernfalls fordert er die zu prüfende Person zur erneuten Vorlage auf. Das Ergebnis des Gesprächs zur Genehmigung des Themas und die vereinbarten Inhalte der Präsentation werden formlos vom Prüfungsausschuss protokolliert. Die zu prüfende Person hat innerhalb von 30 aufeinanderfolgenden Kalendertagen, gerechnet ab dem Tag der Genehmigung des Themas, die Präsentation zu erstellen und die Präsentationsunterlagen einzureichen. Die Präsentation soll höchstens 15 Minuten dauern.
+
 (3) Im Fachgespräch hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, ausgehend von ihrer Präsentation Fragen zu Hintergründen, zur Vorgehensweise und zu den entwickelten Vorschlägen zu beantworten. Das Fachgespräch soll höchstens 30 Minuten dauern.
 
 ### § 22 — Schriftliche Prüfung im Prüfungsteil „IT-spezifische Handlungsfelder“
@@ -494,7 +858,13 @@ Im Prüfungsbereich „Planen, Durchführen und Dokumentieren eins IT-Projektes�
 
 1. in der schriftlichen Prüfung jeweils die beiden schriftlichen Prüfungsleistungen nach § 20 Absatz 2 und
 
-2. in der mündlichen Prüfung jeweils a)die Präsentation nach § 21 Absatz 2 undb)das Fachgespräch nach § 21 Absatz 3. die Präsentation nach § 21 Absatz 2 und das Fachgespräch nach § 21 Absatz 3.
+2. in der mündlichen Prüfung jeweils
+
+a) die Präsentation nach § 21 Absatz 2 und
+
+b) das Fachgespräch nach § 21 Absatz 3.
+
+Aus den Bewertungen der beiden schriftlichen Prüfungsleistungen wird als Bewertung der schriftlichen Prüfung dieses Prüfungsteils das arithmetische Mittel berechnet. Aus den Bewertungen der Präsentation und des Fachgesprächs wird als Bewertung der mündlichen Prüfung dieses Prüfungsteils das gewichtete arithmetische Mittel berechnet. Dabei ist die Präsentation mit einem Drittel und das Fachgespräch mit zwei Dritteln zu gewichten. Aus der Bewertung der schriftlichen Prüfung dieses Prüfungsteils und der Bewertung der mündlichen Prüfung dieses Prüfungsteils wird als Bewertung dieses Prüfungsteils das arithmetische Mittel berechnet.
 
 (3) Im Prüfungsteil „IT-spezifische Handlungsfelder“ sind die beiden schriftlichen Prüfungsleistungen nach § 22 Absatz 2 jeweils einzeln zu bewerten. Aus den Bewertungen der beiden schriftlichen Prüfungsleistungen wird als Bewertung dieses Prüfungsteils das arithmetische Mittel berechnet.
 
@@ -504,11 +874,19 @@ Im Prüfungsbereich „Planen, Durchführen und Dokumentieren eins IT-Projektes�
 
 2. die Gesprächssimulation nach § 24 Absatz 1.
 
+Aus den Bewertungen der beiden schriftlichen Prüfungsleistungen wird als Bewertung der schriftlichen Prüfung dieses Prüfungsteils das arithmetische Mittel berechnet. Aus der Bewertung der schriftlichen Prüfung dieses Prüfungsteils und der Bewertung der Gesprächssimulation dieses Prüfungsteils wird als Bewertung dieses Prüfungsteils das gewichtete arithmetische Mittel berechnet. Dabei ist die schriftliche Prüfung mit zwei Dritteln und die Gesprächssimulation mit einem Drittel zu gewichten.
+
 (5) Im Prüfungsteil „IT-Projekt“ sind als Prüfungsleistungen jeweils einzeln zu bewerten:
 
 1. die Projektarbeit nach § 25 Absatz 1 und
 
-2. in der mündlichen Prüfung jeweils a)die Präsentation nach § 26 Absatz 2 undb)das Fachgespräch nach § 26 Absatz 3. die Präsentation nach § 26 Absatz 2 und das Fachgespräch nach § 26 Absatz 3.
+2. in der mündlichen Prüfung jeweils
+
+a) die Präsentation nach § 26 Absatz 2 und
+
+b) das Fachgespräch nach § 26 Absatz 3.
+
+Aus den Bewertungen der Präsentation und des Fachgesprächs wird als Bewertung der mündlichen Prüfung dieses Prüfungsteils das arithmetische Mittel berechnet. Aus der Bewertung der Projektarbeit dieses Prüfungsteils und der Bewertung der mündlichen Prüfung dieses Prüfungsteils wird als Bewertung dieses Prüfungsteils das gewichtete arithmetische Mittel berechnet. Dabei ist die Projektarbeit mit einem Drittel und die mündliche Prüfung mit zwei Dritteln zu gewichten.
 
 ### § 29 — Bestehen der Prüfung, Gesamtnote
 
@@ -535,6 +913,8 @@ Im Prüfungsbereich „Planen, Durchführen und Dokumentieren eins IT-Projektes�
 3. die Bewertung für den Prüfungsteil „Mitarbeitendenführung und Personalmanagement“ mit 20 Prozent sowie
 
 4. die Bewertung für den Prüfungsteil „IT-Projekt“ mit 40 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 ### § 30 — Befreiung von einzelnen Prüfungsbestandteilen
 
@@ -584,9 +964,69 @@ Wer die Prüfung nach dieser Verordnung bestanden hat, ist vom schriftlichen Tei
 
 Diese Verordnung tritt am 1. November 2024 in Kraft. Gleichzeitig tritt die IT-Fortbildungsverordnung vom 3. Mai 2002 (BGBl. I S. 1547), die zuletzt durch Artikel 22 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 28 und 29)
+### Anlage 1 — (zu den §§ 28 und 29) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 31)
+(Fundstelle: BGBl. 2024 I Nr. 295, S. 19 - 20)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 31) Zeugnisinhalte
+
+(Fundstelle: BGBl. 2024 I Nr. 295, S. 21)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -599,6 +1039,8 @@ Diese Verordnung tritt am 1. November 2024 in Kraft. Gleichzeitig tritt die IT-F
 5. Bezeichnung und Fundstelle dieser Fortbildungsprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich
 

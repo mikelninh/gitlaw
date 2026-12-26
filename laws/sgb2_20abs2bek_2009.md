@@ -2,7 +2,7 @@
 
 **Abkürzung:** SGB2§20Abs2Bek 2009
 **Ausfertigungsdatum:** 2009-06-17
-**Stand:** Nach Maßgabe der Entscheidungsformel mit GG unvereinbar gem. BVerfGE v. 9.2.2010 I 193 - 1 BvL 1/09, 1 BvL 3/09,1 BvL 4/09 -
+**Hinweis:** Nach Maßgabe der Entscheidungsformel mit GG unvereinbar gem. BVerfGE v. 9.2.2010 I 193 - 1 BvL 1/09, 1 BvL 3/09,1 BvL 4/09 -
 
 ---
 
@@ -13,3 +13,5 @@ Nach § 20 Absatz 4 Satz 3 des Zweiten Buches Sozialgesetzbuch – Grundsicherun
 Die Höhe der monatlichen Regelleistung nach § 20 Absatz 2 Satz 1 des Zweiten Buches Sozialgesetzbuch beträgt für die Zeit ab 1. Juli 2009 für Personen, die alleinstehend oder alleinerziehend sind oder deren Partner minderjährig ist, 359 Euro.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

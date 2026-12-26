@@ -40,7 +40,11 @@ In den Vorbereitungsdienst kann eingestellt werden, wer neben den allgemeinen be
 
 2. ein ausreichendes Seh-, Hör- und Sprechvermögen sowie ein hinreichendes Farberkennungs- und Farbunterscheidungsvermögen besitzt und
 
-3. bei einer Bewerbung beim Geoinformationsdienst der Bundeswehr a)für eine zivile Laufbahn die Bereitschaft erklärt hat, an Auslandseinsätzen der Bundeswehr als Soldat teilzunehmen, oderb)für eine militärische Laufbahn ein Eignungsfeststellungsverfahren erfolgreich absolviert hat. für eine zivile Laufbahn die Bereitschaft erklärt hat, an Auslandseinsätzen der Bundeswehr als Soldat teilzunehmen, oder für eine militärische Laufbahn ein Eignungsfeststellungsverfahren erfolgreich absolviert hat.
+3. bei einer Bewerbung beim Geoinformationsdienst der Bundeswehr
+
+a) für eine zivile Laufbahn die Bereitschaft erklärt hat, an Auslandseinsätzen der Bundeswehr als Soldat teilzunehmen, oder
+
+b) für eine militärische Laufbahn ein Eignungsfeststellungsverfahren erfolgreich absolviert hat.
 
 ### § 5 — Auswahlverfahren
 
@@ -55,6 +59,8 @@ In den Vorbereitungsdienst kann eingestellt werden, wer neben den allgemeinen be
 2. einer weiteren Beamtin oder einem weiteren Beamten des höheren Dienstes, die bei Bewerbungen für den Deutschen Wetterdienst dem Deutschen Wetterdienst und bei Bewerbungen für den Geoinformationsdienst der Bundeswehr dem Geoinformationsdienst der Bundeswehr angehören, und
 
 3. je einer Beamtin oder einem Beamten des gehobenen Dienstes des Deutschen Wetterdienstes und des Geoinformationsdienstes der Bundeswehr.
+
+Als Mitglieder der Auswahlkommission können auch vergleichbare Soldatinnen und Soldaten oder vergleichbare Tarifbeschäftigte bestellt werden. Die Mitglieder sind unabhängig und nicht weisungsgebunden. Die Auswahlkommission entscheidet mit Stimmenmehrheit. Stimmenthaltung ist nicht zulässig. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag. Der Deutsche Wetterdienst und der Geoinformationsdienst der Bundeswehr bestellen aus ihrem Bereich die Mitglieder und Ersatzmitglieder der Auswahlkommission für die Dauer von vier Jahren. Wiederbestellung ist zulässig.
 
 (4) Es können mehrere Auswahlkommissionen eingerichtet werden. In diesem Fall ist sicherzustellen, dass in den Auswahlverfahren die gleichen Bewertungs- und Auswahlmaßstäbe angelegt werden.
 
@@ -83,6 +89,18 @@ Für die Studierenden werden beim Deutschen Wetterdienst Ausbildungsakten gefüh
 ### § 10 — Aufbau des Studiums
 
 (1) Die im Studium zu vermittelnden Kenntnisse und Fähigkeiten orientieren sich an den Anforderungen des gehobenen Wetterdienstes. Das Studium umfasst Fachstudien an der Fachhochschule sowie Praktika.
+
+(2) Das Studium gliedert sich in folgende Abschnitte:
+
+| Studien- abschnitt I | Grundstudium | 6 Monate |
+| --- | --- | --- |
+| Praktikum I | beim Deutschen Wetterdienst oder beim Geoinformationsdienst der Bundeswehr | 6 Monate |
+| Studienabschnitt II | Hauptstudium I | 6 Monate |
+| Praktikum II | beim Deutschen Wetterdienst oder beim Geoinformationsdienst der Bundeswehr | 6 Monate |
+| Studienabschnitt III | Hauptstudium II | 6 Monate |
+| Praktikum III a | Diplomarbeit | 2 Monate |
+| Praktikum III b | beim Deutschen Wetterdienst | 2 Monate |
+| Praktikum III c | Prüfungszeit | 2 Monate |
 
 (3) Der Studienverlauf und die Inhalte der Studienabschnitte richten sich nach dem Studienplan für das Diplomstudium „Wetterdienst“. Der Studienplan bestimmt auch die Stundenzahlen der Studieninhalte sowie die Art der Leistungsnachweise.
 
@@ -214,6 +232,8 @@ Für die Organisation und Durchführung der Diplomarbeit und der schriftlichen u
 
 2. je zwei Beamtinnen oder Beamten des höheren und gehobenen Dienstes, von denen mindestens eine oder einer dem gehobenen oder höheren naturwissenschaftlichen Dienst des Bundes angehört, als Beisitzende.
 
+Aus dem Kreis der Beisitzenden wird eine Vertretung der oder des Vorsitzenden bestellt. Als Mitglieder einer Prüfungskommission oder Prüfende der Diplomarbeit können auch vergleichbare Soldatinnen und Soldaten und vergleichbare Tarifbeschäftigte bestellt werden. Mindestens drei Mitglieder einer Prüfungskommission sollen dem Deutschen Wetterdienst oder dem Geoinformationsdienst der Bundeswehr angehören; zwei Mitglieder sollen Lehrkräfte der Fachhochschule sein. Die Mitglieder und Ersatzmitglieder werden für die Dauer von höchstens drei Jahren bestellt. Wiederbestellung ist zulässig. Die Spitzenorganisationen der Gewerkschaften und die Berufsverbände des öffentlichen Dienstes können Mitglieder für die Prüfungskommissionen vorschlagen. Die Prüfungskommission ist beschlussfähig, wenn neben der oder dem Vorsitzenden drei weitere Mitglieder anwesend sind. Sie entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag. Stimmenthaltung ist nicht zulässig.
+
 (4) Für jede Diplomarbeit werden zwei Beamtinnen oder Beamte des höheren oder gehobenen Dienstes als Prüfende bestellt. Ihre Bestellung erfolgt, sobald das Thema der Diplomarbeit ausgegeben worden ist. Erstprüfende oder Erstprüfender ist, wer das Thema der Diplomarbeit vorgeschlagen hat.
 
 (5) Zur Bewertung der schriftlichen Diplomprüfung bestimmt das Prüfungsamt aus dem Kreis der Mitglieder der Prüfungskommission oder der Prüfungskommissionen für jede schriftliche Arbeit zwei Prüfende und legt fest, wer Erstprüfende oder Erstprüfender und wer Zweitprüfende oder Zweitprüfender ist.
@@ -246,6 +266,8 @@ Für die Organisation und Durchführung der Diplomarbeit und der schriftlichen u
 
 6. meteorologische Messverfahren.
 
+Die Prüfungsvorschläge und -aufgaben sind bis zum Beginn der jeweiligen Prüfung geheim zu halten.
+
 (2) Für die Bearbeitung stehen jeweils vier Zeitstunden zur Verfügung. Es dürfen nur die angegebenen Hilfsmittel benutzt werden. Die Aufsichtführenden haben die Zeitpunkte des Beginns, der Unterbrechung und der Abgabe der schriftlichen Aufsichtsarbeit sowie in Anspruch genommene Prüfungserleichterungen im Sinne des § 6 und besondere Vorkommnisse zu dokumentieren.
 
 (3) Die schriftlichen Aufsichtsarbeiten werden anstelle des Namens mit einer Kennziffer versehen, die für sämtliche Arbeiten der oder des Studierenden gleich ist. Es wird eine Übersicht mit der Zuordnung der Kennziffern und Namen erstellt, die geheim zu halten ist. Die Übersicht darf den Prüfenden erst nach der endgültigen Bewertung der schriftlichen Aufsichtsarbeiten bekannt gegeben werden.
@@ -269,6 +291,27 @@ Für die Organisation und Durchführung der Diplomarbeit und der schriftlichen u
 (6) Die mündliche Diplomprüfung ist bestanden, wenn insgesamt die Durchschnittsrangpunktzahl 5 erreicht worden ist.
 
 ### § 24 — Bewertung von Prüfungsleistungen und Leistungsnachweisen
+
+(1) Die Prüfungsleistungen und Leistungsnachweise werden mit Rangpunkten und der sich daraus ergebenden Note bewertet. Die Rangpunkte und Noten werden dem prozentualen Anteil der erreichten Punktzahl an der erreichbaren Punktzahl wie folgt zugeordnet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte | Note |
+| --- | --- | --- |
+| 100,00 bis 93,70 | 15 | sehr gut |
+| 93,69 bis 87,50 | 14 |  |
+| 87,49 bis 83,40 | 13 | gut |
+| 83,39 bis 79,20 | 12 |  |
+| 79,19 bis 75,00 | 11 |  |
+| 74,99 bis 70,90 | 10 | befriedigend |
+| 70,89 bis 66,70 | 9 |  |
+| 66,69 bis 62,50 | 8 |  |
+| 62,49 bis 58,40 | 7 | ausreichend |
+| 58,39 bis 54,20 | 6 |  |
+| 54,19 bis 50,00 | 5 |  |
+| 49,99 bis 41,70 | 4 | nicht ausreichend |
+| 41,69 bis 33,40 | 3 |  |
+| 33,39 bis 25,00 | 2 |  |
+| 24,99 bis 12,50 | 1 |  |
+| 12,49 bis 0,00 | 0 |  |
 
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung und Klarheit der Darstellung zu berücksichtigen.
 
@@ -328,6 +371,8 @@ Für die Organisation und Durchführung der Diplomarbeit und der schriftlichen u
 
 6. die Durchschnittsrangpunktzahl der mündlichen Diplomprüfung mit 15 Prozent.
 
+Wenn die Rangpunktzahl der Laufbahnprüfung mindestens 5 beträgt, wird bei Nachkommastellen ab 50 aufgerundet, bei kleineren Nachkommastellen abgerundet. Die Gesamtnote wird nach § 24 Absatz 1 Satz 2 Spalte 2 und 3 festgelegt.
+
 (2) Die Laufbahnprüfung ist bestanden, wenn insgesamt die Durchschnittsrangpunktzahl 5 erreicht worden ist. Diese ist das arithmetische Mittel der Einzelbewertungen.
 
 (3) Im Anschluss an die mündliche Diplomprüfung teilt die oder der Vorsitzende den Studierenden das Ergebnis mit und erläutert es auf Wunsch kurz.
@@ -363,3 +408,39 @@ Für Studierende, die bis zum Inkrafttreten dieser Verordnung mit dem Vorbereitu
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Laufbahn, Ausbildung und Prüfung für den gehobenen nichttechnischen Dienst des Bundes im Deutschen Wetterdienst und im Geophysikalischen Beratungsdienst der Bundeswehr vom 19. Februar 2002 (BGBl. I S. 983), die zuletzt durch Artikel 3 Absatz 17 der Verordnung vom 12. Februar 2009 (BGBl. I S. 320) geändert worden ist, außer Kraft.
 
 ### Anlage — (zu § 29 Absatz 1 Satz 2)
+
+(Fundstelle: BGBl. I 2011, 1034)
+
+| Rangpunkte | Note als Dezimalzahl | Note |
+| --- | --- | --- |
+| 15,00 | 1,0 | sehr gut (1) |
+| ab 14,70 | 1,1 |  |
+| ab 14,40 | 1,2 |  |
+| ab 14,10 | 1,3 |  |
+| ab 13,80 | 1,4 |  |
+| ab 13,50 | 1,5 |  |
+| ab 13,20 | 1,6 | gut (2) |
+| ab 12,90 | 1,7 |  |
+| ab 12,60 | 1,8 |  |
+| ab 12,30 | 1,9 |  |
+| ab 12,00 | 2,0 |  |
+| ab 11,70 | 2,1 |  |
+| ab 11,40 | 2,2 |  |
+| ab 11,10 | 2,3 |  |
+| ab 10,80 | 2,4 |  |
+| ab 10,50 | 2,5 |  |
+| ab 10,20 | 2,6 | befriedigend (3) |
+| ab 9,90 | 2,7 |  |
+| ab 9,60 | 2,8 |  |
+| ab 9,30 | 2,9 |  |
+| ab 9,00 | 3,0 |  |
+| ab 8,70 | 3,1 |  |
+| ab 8,40 | 3,2 |  |
+| ab 8,10 | 3,3 |  |
+| ab 7,80 | 3,4 |  |
+| ab 7,50 | 3,5 |  |
+| ab 7,00 | 3,6 | ausreichend (4) |
+| ab 6,50 | 3,7 |  |
+| ab 6,00 | 3,8 |  |
+| ab 5,50 | 3,9 |  |
+| ab 5,00 | 4,0 |  |

@@ -12,9 +12,38 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 ### Inhaltsübersicht
 
+| § 1 | Laufbahnämter |
+| --- | --- |
+| § 2 | Ziel des Vorbereitungsdienstes |
+| § 3 | Einstellungsbehörde |
+| § 4 | Einstellungsvoraussetzungen |
+| § 5 | Ausschreibung, Bewerbung |
+| § 6 | Auswahlverfahren |
+| § 7 | Einstellung in den Vorbereitungsdienst |
+| § 8 | Rechtsstellung während des Vorbereitungsdienstes |
+| § 9 | Verlängerung des Vorbereitungsdienstes |
+| § 10 | Schwerbehinderte Menschen |
+| § 11 | Ausbildungsmaßnahmen |
+| § 12 | Laufbahnprüfung |
+| § 13 | Prüfungsakten, Einsichtnahme |
+| § 14 | Rechtsstellung nach bestandener Prüfung, Probezeit |
+| § 15 | Gleichwertige Befähigung |
+| § 16 | Inkrafttreten |
+
 ### § 1 — Laufbahnämter
 
 (1) Die Laufbahn des gehobenen technischen Dienstes bei der Eisenbahn-Unfallkasse umfasst den Vorbereitungsdienst, die Probezeit und alle Ämter dieser Laufbahn.
+
+(2) Die Beamtinnen und Beamten führen in der Laufbahn folgende Dienst- und Amtsbezeichnungen:
+
+| 1. | im Vorbereitungsdienst | Technische Verwaltungsinspektoranwärterin/Technischer Verwaltungsinspektoranwärter, |  |
+| --- | --- | --- | --- |
+| 2. | in der Probezeit bis zur Anstellung | Technische Verwaltungsoberinspektorin zur Anstellung (z. A.)/Technischer Verwaltungsoberinspektor zur Anstellung (z. A.), |  |
+| 3. | im Eingangsamt (Besoldungsgruppe A 10) | Technische Verwaltungsoberinspektorin/Technischer Verwaltungsoberinspektor, |  |
+| 4. | in den Beförderungsämtern der |  |  |
+|  | a) | Besoldungsgruppe A 11 | Technische Verwaltungsamtfrau/Technischer Verwaltungsamtmann, |
+|  | b) | Besoldungsgruppe A 12 | Technische Verwaltungsamtsrätin/Technischer Verwaltungsamtsrat, |
+|  | c) | Besoldungsgruppe A 13 | Technische Verwaltungsoberamtsrätin/Technischer Verwaltungsoberamtsrat. |
 
 (3) Die Ämter der Laufbahn sind regelmäßig zu durchlaufen.
 
@@ -50,7 +79,11 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 4. eine Erklärung der Bewerberin oder des Bewerbers über schwebende Ermittlungs- und sonstige Strafverfahren und
 
-5. gegebenenfalls Kopiena)des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch undb)des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes. des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch und des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes.
+5. gegebenenfalls Kopien
+
+a) des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch und
+
+b) des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes.
 
 ### § 6 — Auswahlverfahren
 

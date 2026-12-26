@@ -12,73 +12,154 @@ def download_xml(xml_url: str) -> bytes:
     """Download and unzip a law XML from gesetze-im-internet.de"""
     resp = requests.get(xml_url, timeout=30)
     resp.raise_for_status()
-    z = zipfile.ZipFile(io.BytesIO(resp.content))
-    xml_filename = z.namelist()[0]
-    return z.read(xml_filename)
+    return unzip_law(resp.content)
 
 
-def _get_la_text(dd_node) -> str:
-    """Extract text from LA elements inside a DD, joining them."""
-    texts = []
-    for la in dd_node.findall(".//LA"):
-        t = "".join(la.itertext()).strip()
-        if t:
-            texts.append(t)
-    if texts:
-        return " ".join(texts)
-    # Fallback: get all text from DD
-    return "".join(dd_node.itertext()).strip()
+def unzip_law(content: bytes) -> bytes:
+    """The zip can also hold images, in any order."""
+    with zipfile.ZipFile(io.BytesIO(content)) as z:
+        return z.read(next(n for n in z.namelist() if n.lower().endswith(".xml")))
+
+
+# Bump whenever the Markdown produced for unchanged XML can change. The updater
+# then re-parses every law and records the result as a new baseline, so that a
+# parser change is never reported as a change in the law.
+PARSER_VERSION = 2
+
+IMAGE_PLACEHOLDER = "[Abbildung: siehe amtliche Fassung]"
+
+_BLOCK_TAGS = {"P", "Title", "Ident", "Footnote", "Content", "LA", "DD", "pre", "kommentar"}
+# FnR is an empty footnote marker, TOC only repeats headings we already emit.
+_SKIP_TAGS = {"FnR", "TOC", "colspec", "FILE"}
+_SUP = str.maketrans("0123456789+-n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿ")
+_SUB = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
+
+
+class _Blocks:
+    """Walks gesetze-im-internet XML in document order and collects paragraphs.
+
+    Every text node is visited exactly once. In particular the text that follows
+    a list ("... begeht, wird mit Freiheitsstrafe ... bestraft.") is part of the
+    norm and must survive.
+    """
+
+    def __init__(self) -> None:
+        self.out: list[str] = []
+        self.buf: list[str] = []
+
+    def flush(self) -> None:
+        raw = "".join(self.buf)
+        self.buf = []
+        for chunk in re.split(r"\n\s*\n", raw):
+            line = " ".join(chunk.split())
+            if line:
+                self.out.append(line)
+
+    def text(self, value: str | None) -> None:
+        # Line breaks inside XML text are formatting, only <BR/> is a real break.
+        if value:
+            self.buf.append(re.sub(r"\s+", " ", value))
+
+    def children(self, node) -> None:
+        self.text(node.text)
+        for child in node:
+            self.visit(child)
+            self.text(child.tail)
+
+    def visit(self, node) -> None:
+        tag = node.tag if isinstance(node.tag, str) else ""
+        if not tag or tag in _SKIP_TAGS:
+            return
+        if tag == "BR":
+            self.buf.append("\n")
+        elif tag == "IMG":
+            self.buf.append(f" {IMAGE_PLACEHOLDER} ")
+        elif tag == "SUP":
+            self._superscript(node)
+        elif tag == "SUB":
+            value = _inline(node)
+            self.buf.append(value.translate(_SUB) if value.isdigit() else value)
+        elif tag == "DL":
+            self._list(node)
+        elif tag == "table":
+            self._table(node)
+        elif tag in _BLOCK_TAGS:
+            self.flush()
+            self.children(node)
+            self.flush()
+        else:
+            self.children(node)
+
+    def _superscript(self, node) -> None:
+        value = _inline(node)
+        mapped = value.translate(_SUP) if re.fullmatch(r"[0-9n+-]+", value) else value
+        # class="Rec" numbers the sentences of a paragraph ("¹ Der ... ² Die ...").
+        self.buf.append(f" {mapped} " if node.get("class") == "Rec" else mapped)
+
+    def _list(self, node) -> None:
+        self.flush()
+        label = ""
+        for item in node:
+            if item.tag == "DT":
+                if label:
+                    self.out.append(label)
+                label = _inline(item)
+            elif item.tag == "DD":
+                blocks = _to_blocks(item)
+                if label:
+                    # A table cannot share its line with the item number.
+                    if blocks and not blocks[0].startswith("|"):
+                        blocks[0] = f"{label} {blocks[0]}"
+                    else:
+                        blocks.insert(0, label)
+                self.out.extend(blocks)
+                label = ""
+        if label:
+            self.out.append(label)
+
+    def _table(self, node) -> None:
+        self.flush()
+        for title in node.findall("Title"):
+            self.visit(title)
+        for group in node.findall("tgroup"):
+            rows = []
+            for row in group.iter("row"):
+                if next(row.iterancestors("tgroup")) is not group:
+                    continue
+                cells = [" ".join(_to_blocks(e)).replace("|", "/") for e in row.findall("entry")]
+                if any(cells):
+                    rows.append(cells)
+            width = max((len(r) for r in rows), default=0)
+            if width == 1:
+                self.out.extend(r[0] for r in rows)
+            elif width:
+                lines = ["| " + " | ".join(r + [""] * (width - len(r))) + " |" for r in rows]
+                lines.insert(1, "|" + " --- |" * width)
+                self.out.append("\n".join(lines))
+
+
+def _to_blocks(node) -> list[str]:
+    walker = _Blocks()
+    walker.children(node)
+    walker.flush()
+    return walker.out
+
+
+def _inline(node) -> str:
+    """All text of a node on one line. Safe for None."""
+    if node is None:
+        return ""
+    walker = _Blocks()
+    walker.children(node)
+    walker.flush()
+    return " ".join(walker.out)
 
 
 def extract_text(content_node) -> str:
-    """Extract text from a <Content> node, handling DL/DT/DD/LA structures."""
+    """Extract the complete text of a <Content> node as Markdown paragraphs."""
     if content_node is None:
         return ""
-
-    parts = []
-
-    for elem in content_node.iter():
-        tag = elem.tag if isinstance(elem.tag, str) else ""
-
-        if tag == "P":
-            # Check if P contains a DL (definition list)
-            dl = elem.find(".//DL")
-            if dl is not None:
-                # Get intro text before the DL
-                intro = (elem.text or "").strip()
-                if intro:
-                    parts.append(intro)
-                # Process DT/DD pairs
-                dts = dl.findall("DT")
-                dds = dl.findall("DD")
-                for i, dt in enumerate(dts):
-                    num = "".join(dt.itertext()).strip()
-                    if i < len(dds):
-                        content = _get_la_text(dds[i])
-                        # Check for nested DLs in DD
-                        sub_dl = dds[i].find(".//DL")
-                        if sub_dl is not None and not content:
-                            content = _get_la_text(dds[i])
-                        if num and content:
-                            parts.append(f"{num} {content}")
-                        elif num:
-                            parts.append(num)
-                    elif num:
-                        parts.append(num)
-            elif not list(elem):
-                # Simple P without children
-                text = "".join(elem.itertext()).strip()
-                if text:
-                    parts.append(text)
-
-    # Deduplicate consecutive identical lines
-    result = []
-    for p in parts:
-        line = " ".join(p.split()).strip()
-        if line and (not result or line != result[-1]):
-            result.append(line)
-
-    return "\n\n".join(result)
+    return "\n\n".join(_to_blocks(content_node))
 
 
 def parse_law(xml_content: bytes) -> dict:
@@ -90,19 +171,16 @@ def parse_law(xml_content: bytes) -> dict:
         return None
 
     # First norm contains law-level metadata
-    first = norms[0]
-    meta = first.find("metadaten")
-    law_abbr = meta.findtext("jurabk", "").strip()
-    law_name = meta.findtext("langue", "").strip()
-    law_date = ""
-    date_el = meta.find("ausfertigung-datum")
-    if date_el is not None:
-        law_date = date_el.text or ""
+    meta = norms[0].find("metadaten")
 
-    stand = ""
-    stand_el = meta.find(".//standkommentar")
-    if stand_el is not None:
-        stand = stand_el.text or ""
+    # A law can carry several notes: "Neugefasst durch ...", "zuletzt geändert
+    # durch ...", and hints about amendments that are not yet worked in.
+    stand, hinweise = [], []
+    for angabe in meta.findall("standangabe"):
+        note = _inline(angabe.find("standkommentar"))
+        if note:
+            is_stand = angabe.findtext("standtyp", "").strip().lower() == "stand"
+            (stand if is_stand else hinweise).append(note)
 
     sections = []
     current_chapter = ""
@@ -112,25 +190,22 @@ def parse_law(xml_content: bytes) -> dict:
         if nm is None:
             continue
 
-        enbez = nm.findtext("enbez", "").strip()
-        titel_el = nm.find("titel")
-        titel = titel_el.text.strip() if titel_el is not None and titel_el.text else ""
+        enbez = _inline(nm.find("enbez"))
+        titel = _inline(nm.find("titel"))
 
         # Check for structural element (Teil, Abschnitt, Kapitel)
         gl = nm.find("gliederungseinheit")
         if gl is not None:
-            gl_bez = gl.findtext("gliederungsbez", "")
-            gl_titel = gl.findtext("gliederungstitel", "")
+            gl_bez = _inline(gl.find("gliederungsbez"))
+            gl_titel = _inline(gl.find("gliederungstitel"))
             if gl_bez and gl_titel:
                 current_chapter = f"{gl_bez}: {gl_titel}"
 
-        # Get text content
-        text_node = norm.find(".//textdaten/text/Content")
-        text = extract_text(text_node)
-
-        # Get footnotes
-        fn_node = norm.find(".//textdaten/fussnoten/Content")
-        footnotes = extract_text(fn_node)
+        text = extract_text(norm.find("textdaten/text/Content"))
+        official_notes = extract_text(norm.find("textdaten/text/Footnotes"))
+        if official_notes:
+            text = f"{text}\n\n{official_notes}".strip()
+        footnotes = extract_text(norm.find("textdaten/fussnoten/Content"))
 
         if enbez or titel or text:
             sections.append({
@@ -142,10 +217,13 @@ def parse_law(xml_content: bytes) -> dict:
             })
 
     return {
-        "abbreviation": law_abbr,
-        "name": law_name,
-        "date": law_date,
-        "stand": stand,
+        "builddate": tree.get("builddate", ""),
+        "abbreviation": _inline(meta.find("jurabk")),
+        "official_abbreviation": _inline(meta.find("amtabk")),
+        "name": _inline(meta.find("langue")),
+        "date": (meta.findtext("ausfertigung-datum") or "").strip(),
+        "stand": "; ".join(stand),
+        "hinweis": "; ".join(hinweise),
         "sections": sections,
     }
 
@@ -160,6 +238,8 @@ def law_to_markdown(law: dict) -> str:
         lines.append(f"**Ausfertigungsdatum:** {law['date']}")
     if law['stand']:
         lines.append(f"**Stand:** {law['stand']}")
+    if law.get('hinweis'):
+        lines.append(f"**Hinweis:** {law['hinweis']}")
     lines.append("")
     lines.append("---")
     lines.append("")
@@ -190,10 +270,14 @@ def law_to_markdown(law: dict) -> str:
 
         # Footnotes
         if section["footnotes"]:
-            lines.append(f"> {section['footnotes']}")
+            lines.append("> " + section['footnotes'].replace("\n", "\n> "))
             lines.append("")
 
     return "\n".join(lines)
+
+
+def law_filename(abbreviation: str) -> str:
+    return re.sub(r'[^\w\-]', '_', abbreviation.lower()) + ".md"
 
 
 def process_law(xml_url: str, output_dir: str = "laws") -> str:
@@ -204,9 +288,7 @@ def process_law(xml_url: str, output_dir: str = "laws") -> str:
     if not law or not law["sections"]:
         return None
 
-    # Clean filename
-    abbr = re.sub(r'[^\w\-]', '_', law["abbreviation"].lower())
-    out_path = Path(output_dir) / f"{abbr}.md"
+    out_path = Path(output_dir) / law_filename(law["abbreviation"])
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     md = law_to_markdown(law)

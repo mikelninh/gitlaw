@@ -10,8 +10,7 @@
 
 Auf Grund des § 8a Abs. 3 und des § 13b Satz 3 der Wirtschaftsprüferordnung in der Fassung der Bekanntmachung vom 5. November 1975 (BGBl. I S. 2803), die durch Artikel 1 Nr. 6 und 12 des Gesetzes vom 1. Dezember 2003 (BGBl. I S. 2446) eingefügt worden sind, verordnet das Bundesministerium für Wirtschaft und Arbeit:
 
-## Teil 1: Anerkennung von Studiengängen (§ 8a der
-Wirtschaftsprüferordnung)
+## Teil 1: Anerkennung von Studiengängen (§ 8a der Wirtschaftsprüferordnung)
 
 ### § 1 — Besondere Eignung von Masterstudiengängen
 
@@ -42,6 +41,8 @@ Leistungen aus einem Masterstudiengang im Sinn des § 19 des Hochschulrahmengese
 5. Synthese: Studierende können korrigierend in Prozesse eingreifen, neue Vorgehensweisen entwickeln und Verbesserungsvorschläge unterbreiten; dazu gehört auch die Fähigkeit, die eigene Leistung angemessen darzustellen und lösungsorientiert weiterzuentwickeln.
 
 6. Bewertung: Studierende können Werturteile abgeben, Vergleiche heranziehen und richtige Schlussfolgerungen ziehen, sie können Prognosen erstellen und die eigenen Aussagen rechtfertigen.
+
+Diese Ausprägungen enthalten noch keine berufliche Spezialisierung, da diese erst nach der Bestellung zum Wirtschaftsprüfer oder zur Wirtschaftsprüferin durch Praxiserfahrung und Fortbildung entwickelt wird.
 
 ### § 3 — Anforderungen an den Zugang zum Masterstudiengang und dessen Ausgestaltung
 
@@ -77,8 +78,7 @@ Die Anerkennung eines Masterstudiengangs nach § 1 Satz 2 setzt voraus, dass die
 
 (4) Wenn eine Anrechnung im Einzelfall voraussichtlich nicht erfolgen kann, ist der Hochschule, die das Zeugnis über den Masterabschluss ausgestellt hat, Gelegenheit zur Stellungnahme zu geben. Erfolgt danach keine Anrechnung, teilt die Prüfungsstelle dies der antragstellenden Person mit. Die Ablehnung einer Anrechnung kann insbesondere gerechtfertigt sein, wenn der Masterstudiengang nach der Akkreditierung wesentlich umgestaltet wird, so dass eine besondere Eignung nach § 1 ganz oder in Teilen entfallen ist. Für das Widerspruchsverfahren gilt § 5 Abs. 5 der Wirtschaftsprüferordnung entsprechend.
 
-## Teil 2: Verkürzte Prüfung nach Anrechnung gleichwertiger
-Prüfungsleistungen (§ 13b der Wirtschaftsprüferordnung)
+## Teil 2: Verkürzte Prüfung nach Anrechnung gleichwertiger Prüfungsleistungen (§ 13b der Wirtschaftsprüferordnung)
 
 ### § 7 — Voraussetzungen der Anrechnung
 
@@ -90,6 +90,8 @@ Prüfungsleistungen (§ 13b der Wirtschaftsprüferordnung)
 
 3. hierin Prüfungsleistungen erbracht worden sind.
 
+§ 8 Abs. 3 der Wirtschaftsprüferordnung bleibt unberührt.
+
 (2) Schriftliche und mündliche Prüfungen sind nach Absatz 1 Satz 1 Nr. 1 als gleichwertig festzustellen, wenn sie solchen des Wirtschaftsprüfungsexamens entsprechen. Dies ist gegeben, wenn die Prüfungen nach
 
 1. ihrem Inhalt gemäß den §§ 4 und 15 Abs. 1 der Wirtschaftsprüferprüfungsverordnung in Verbindung mit den Anerkennungsgrundlagen und dem Referenzrahmen nach dieser Verordnung,
@@ -97,6 +99,8 @@ Prüfungsleistungen (§ 13b der Wirtschaftsprüferordnung)
 2. ihrer Form gemäß den §§ 10 und 15 Abs. 2, 4 und 5 der Wirtschaftsprüferprüfungsverordnung und
 
 3. ihrem gesamten zeitlichen Umfang gemäß § 7 Abs. 2 und § 15 Abs. 3 der Wirtschaftsprüferprüfungsverordnung
+
+im Ergebnis gleichzusetzen sind. Die Gleichwertigkeit ist anhand des Referenzrahmens nach § 4 Abs. 1 und, soweit verfügbar, darauf basierender Lehrpläne (Curricula) nach § 4 Abs. 2 Satz 2 zu beurteilen.
 
 ### § 8 — Bestätigung der Gleichwertigkeit an die Hochschule
 

@@ -1,5 +1,4 @@
-# Verordnung über die Eignung der Ausbildungsstätte für die
-Berufsausbildung zur Fachkraft Agrarservice
+# Verordnung über die Eignung der Ausbildungsstätte für die Berufsausbildung zur Fachkraft Agrarservice
 
 **Abkürzung:** AgrarAusbStEignV
 **Ausfertigungsdatum:** 2005-07-13

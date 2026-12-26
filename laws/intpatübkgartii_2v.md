@@ -1,5 +1,4 @@
-# Verordnung über die Übertragung der Ermächtigung nach Artikel II § 2 Abs.
-2 des Gesetzes über internationale Patentübereinkommen
+# Verordnung über die Übertragung der Ermächtigung nach Artikel II § 2 Abs. 2 des Gesetzes über internationale Patentübereinkommen
 
 **Abkürzung:** IntPatÜbkGArtII§2V
 **Ausfertigungsdatum:** 1978-11-27
@@ -23,3 +22,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Justiz

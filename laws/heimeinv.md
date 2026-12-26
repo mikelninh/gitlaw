@@ -3,6 +3,7 @@
 **Abkürzung:** HeimEinV
 **Ausfertigungsdatum:** 2024-12-17
 **Stand:** Die V tritt gem. § 2 am 21.4.2026 außer Kraft
+**Status:** Seit 2026-04-22 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

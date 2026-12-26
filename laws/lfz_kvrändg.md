@@ -1,5 +1,4 @@
-# Gesetz über die Fortzahlung des Arbeitsentgelts im Krankheitsfall und
-über Änderungen des Rechts der gesetzlichen Krankenversicherung
+# Gesetz über die Fortzahlung des Arbeitsentgelts im Krankheitsfall und über Änderungen des Rechts der gesetzlichen Krankenversicherung
 
 **Abkürzung:** LFZ/KVRÄndG
 **Ausfertigungsdatum:** 1969-07-27
@@ -38,6 +37,8 @@ Im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehende, von seinen Vorschrif
 -
 
 ### § 7 — Verweisungen
+
+Soweit in anderen Bestimmungen auf Vorschriften verwiesen wird oder Bezeichnungen verwendet werden, die durch dieses Gesetz aufgehoben oder geändert werden, treten an ihre Stelle die entsprechenden Vorschriften oder Bezeichnungen dieses Gesetzes.
 
 ### § 8 — Berlin-Klausel
 

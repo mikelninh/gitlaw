@@ -2,7 +2,7 @@
 
 **Abkürzung:** ChemKlimaschutzV 2026
 **Ausfertigungsdatum:** 2026-04-14
-**Stand:** Ersetzt V 8053-6-33 v. 2.7.2008 I 1139 (ChemKlimaschutzV)
+**Hinweis:** Ersetzt V 8053-6-33 v. 2.7.2008 I 1139 (ChemKlimaschutzV)
 
 ---
 
@@ -18,15 +18,33 @@ Im Sinne dieser Verordnung bedeutet
 
 ### § 2 — Begrenzung des Austritts von Kältemitteln in die Atmosphäre
 
-(1) Wer ortsfeste Einrichtungen nach Artikel 5 Absatz 2 Buchstabe a bis c in Verbindung mit Absatz 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024, die fluorierte Treibhausgase gemäß Anhang I oder Anhang II Gruppe 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 enthalten, betreibt, hat sicherzustellen, dass zusätzlich zu den Anforderungen des Artikels 4 Absatz 1 und 3 der Verordnung (EU)
+(1) Wer ortsfeste Einrichtungen nach Artikel 5 Absatz 2 Buchstabe a bis c in Verbindung mit Absatz 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024, die fluorierte Treibhausgase gemäß Anhang I oder Anhang II Gruppe 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 enthalten, betreibt, hat sicherzustellen, dass zusätzlich zu den Anforderungen des Artikels 4 Absatz 1 und 3 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 der spezifische Kältemittelverlust der Einrichtung während des Normalbetriebs die folgenden Grenzwerte nicht überschreitet:
 
 1. im Fall von Kälteanlagen, die in sich geschlossen nach Artikel 3 Nummer 38 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 sind, mit einer Kältemittel-Füllmenge von mindestens 3 Kilogramm: 1 Prozent;
 
-2. im Fall von nach dem 30. Juni 2008 am Aufstellungsort errichteten Einrichtungen a)mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 3 Prozent;b)mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 2 Prozent;c)mit einer Kältemittel-Füllmenge über 100 Kilogramm: 1 Prozent; mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 3 Prozent; mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 2 Prozent; mit einer Kältemittel-Füllmenge über 100 Kilogramm: 1 Prozent;
+2. im Fall von nach dem 30. Juni 2008 am Aufstellungsort errichteten Einrichtungen
 
-3. im Fall von nach dem 30. Juni 2005 und bis zum 30. Juni 2008 am Aufstellungsort errichteten Einrichtungen a)mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 6 Prozent;b)mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 4 Prozent;c)mit einer Kältemittel-Füllmenge über 100 Kilogramm: 2 Prozent; mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 6 Prozent; mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 4 Prozent; mit einer Kältemittel-Füllmenge über 100 Kilogramm: 2 Prozent;
+a) mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 3 Prozent;
 
-4. im Fall von bis zum 30. Juni 2005 am Aufstellungsort errichteten Einrichtungen a)mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 8 Prozent;b)mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 6 Prozent;c)mit einer Kältemittel-Füllmenge über 100 Kilogramm: 4 Prozent. mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 8 Prozent; mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 6 Prozent; mit einer Kältemittel-Füllmenge über 100 Kilogramm: 4 Prozent.
+b) mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 2 Prozent;
+
+c) mit einer Kältemittel-Füllmenge über 100 Kilogramm: 1 Prozent;
+
+3. im Fall von nach dem 30. Juni 2005 und bis zum 30. Juni 2008 am Aufstellungsort errichteten Einrichtungen
+
+a) mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 6 Prozent;
+
+b) mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 4 Prozent;
+
+c) mit einer Kältemittel-Füllmenge über 100 Kilogramm: 2 Prozent;
+
+4. im Fall von bis zum 30. Juni 2005 am Aufstellungsort errichteten Einrichtungen
+
+a) mit einer Kältemittel-Füllmenge unter 10 Kilogramm: 8 Prozent;
+
+b) mit einer Kältemittel-Füllmenge von 10 bis 100 Kilogramm: 6 Prozent;
+
+c) mit einer Kältemittel-Füllmenge über 100 Kilogramm: 4 Prozent.
 
 (2) Die Betreiber von Einrichtungen nach Absatz 1 haben den Zugang zu allen lösbaren Verbindungen sicherzustellen, sofern dies technisch möglich und zumutbar ist.
 
@@ -52,11 +70,15 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 
 2. Betreiber von Entsorgungsanlagen, die fluorierte Treibhausgase entsorgen.
 
+Die Aufzeichnungen sind nach ihrer Erstellung mindestens fünf Jahre lang aufzubewahren und der zuständigen Behörde auf Verlangen zur Verfügung zu stellen.
+
 (3) Absatz 2 gilt nicht für Betreiber von Entsorgungsanlagen, die nach § 49 des Kreislaufwirtschaftsgesetzes vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 5 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, in der jeweils geltenden Fassung, in Verbindung mit Teil 3 der Nachweisverordnung vom 20. Oktober 2006 (BGBl. I S. 2298), die zuletzt durch Artikel 5 der Verordnung vom 28. April 2022 (BGBl. I S. 700) geändert worden ist, in der jeweils geltenden Fassung, über die Entsorgung fluorierter Treibhausgase Register zu führen haben. Die in Satz 1 genannten Betreiber von Entsorgungsanlagen haben im Register jeweils zusätzlich anzugeben, ob eine Verwertung oder Beseitigung erfolgt ist, und den entsorgten Stoff oder die entsprechende Stoffgruppe nach Anhang I, II oder III der Verordnung (EU) 2024/573 zu nennen:
 
 1. bei der Führung des Registers nach § 24 Absatz 2 der Nachweisverordnung in den in das Register einzustellenden Begleitdokumenten im Feld „Frei für Vermerke“ und
 
 2. bei der Führung der Register nach § 24 Absatz 4 und 5 der Nachweisverordnung bei der Angabe des Abfallschlüssels und der Abfallart.
+
+Die Bestimmungen zur elektronischen Nachweis- und Registerführung nach den §§ 17 bis 22 der Nachweisverordnung finden entsprechende Anwendung mit der Maßgabe, dass die für die zusätzlichen Angaben nach Satz 2 erforderlichen Schnittstellen nach § 18 Absatz 1 Satz 2 der Nachweisverordnung vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit bekannt gegeben werden.
 
 ## Abschnitt 2: Sachkundebescheinigungen und Unternehmenszertifikate
 
@@ -71,6 +93,8 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 3. über die zu der Tätigkeit erforderliche technische Ausstattung verfügen und
 
 4. zuverlässig sind.
+
+Tätigkeiten nach Artikel 10 Absatz 1 Unterabsatz 2 der Verordnung (EU) 2024/573 können mit einer diese Tätigkeiten abdeckenden Sachkundebescheinigung nach § 6 Absatz 1 Satz 1 Nummer 1 durchgeführt werden.
 
 (2) In einem anderen Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum durch natürliche Personen erworbene Zertifikate und Ausbildungsbescheinigungen nach Artikel 10 Absatz 1 der Verordnung (EU) 2024/573 stehen der Sachkundebescheinigung nach Absatz 1 Satz 1 Nummer 1 gleich.
 
@@ -89,6 +113,8 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 3. im Fall von Tätigkeiten nach Artikel 1 Absatz 1 der Durchführungsverordnung (EU) 2025/625: nach den Mindestanforderungen des Anhangs I dieser Durchführungsverordnung oder
 
 4. im Fall von Tätigkeiten nach Artikel 1 Absatz 1 der Durchführungsverordnung (EU) 2025/627: nach den Mindestanforderungen des Anhangs I dieser Durchführungsverordnung.
+
+Sofern die theoretische und praktische Prüfung im Fall von Tätigkeiten nach Artikel 2 Absatz 1 der Durchführungsverordnung (EU) 2024/2215 auf Kenntnisse und Fähigkeiten für bestimmte Einrichtungen beschränkt ist, sind die Sachkundebescheinigungen nur für diese Einrichtungen auszustellen.
 
 (2) Sachkundebescheinigungen werden natürlichen Personen auf Antrag auch ausgestellt, sofern sie im Fall von Tätigkeiten nach Artikel 1 der Durchführungsverordnung (EU) 2025/1893 die erfolgreiche Teilnahme an einem Trainingsprogramm nach den jeweiligen Mindestanforderungen des Anhangs I dieser Durchführungsverordnung nachweisen. Sofern die im Trainingsprogramm vermittelten Kenntnisse und Fähigkeiten auf bestimmte mobile Einrichtungen beschränkt sind, sind die Sachkundebescheinigungen nur für diese mobilen Einrichtungen auszustellen.
 
@@ -140,6 +166,8 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 
 4. wenn die Prüfung den Mindestanforderungen des Anhangs I der Durchführungsverordnung (EU) 2025/627 entspricht und die Voraussetzungen des Artikels 4 Absatz 1 Unterabsatz 2, Absatz 2 und 3 sowie des Artikels 5 Absatz 1 Satz 2 und Absatz 2 bis 4 dieser Durchführungsverordnung erfüllt sind.
 
+Die Anerkennung nach Satz 1 setzt voraus, dass die Aus- und Weiterbildungseinrichtung oder das Unternehmen beurteilen kann, ob eine technische oder handwerkliche Ausbildung die Tätigkeiten abdeckt, für die die Sachkundebescheinigung ausgestellt wird. Sofern die theoretische und praktische Prüfung nach den jeweiligen Mindestanforderungen des Anhangs I der Durchführungsverordnung (EU) 2024/2215 auf Kenntnisse und Fähigkeiten für bestimmte Einrichtungen beschränkt ist, ist die Anerkennung auf die Ausstellung von Sachkundebescheinigungen für diese Einrichtungen zu beschränken.
+
 (2) Die zuständige Behörde kann Aus- und Weiterbildungseinrichtungen und Unternehmen auf Antrag als zur Durchführung von Trainingsprogrammen und zur Ausstellung von Sachkundebescheinigungen nach § 6 Absatz 2 berechtigt anerkennen, wenn das Trainingsprogramm den jeweiligen Mindestanforderungen des Anhangs I der Durchführungsverordnung (EU) 2025/1893 entspricht und die Voraussetzungen des Artikels 4 Absatz 1 Unterabsatz 2, Absatz 2 und 3 dieser Durchführungsverordnung erfüllt sind. Sofern die im Trainingsprogramm vermittelten Kenntnisse und Fähigkeiten auf bestimmte mobile Einrichtungen beschränkt sind, ist die Anerkennung auf die Ausstellung von Sachkundebescheinigungen für diese mobilen Einrichtungen zu beschränken.
 
 (3) Die zuständige Behörde kann Aus- und Weiterbildungseinrichtungen und Unternehmen auf Antrag als zur Durchführung von Auffrischungskursen nach § 8 Absatz 1, zur Bescheinigung der Teilnahme an Auffrischungskursen nach § 8 Absatz 2 und zur Ausstellung von Sachkundebescheinigungen nach § 7 Absatz 1 berechtigt anerkennen, wenn diese nachweisen können, dass die Auffrischungskurse den Anforderungen des § 8 Absatz 1 entsprechen und von Personal durchgeführt werden, das für die jeweilige Tätigkeit über Kenntnisse zu den maßgeblichen theoretischen und praktischen Mindestanforderungen nach § 6 Absatz 1 Satz 1 oder Absatz 2 Satz 1 verfügt.
@@ -153,6 +181,8 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 1. im Fall von Tätigkeiten nach Artikel 2 Absatz 2 der Durchführungsverordnung (EU) 2024/2215, sofern die Voraussetzungen des Artikels 6 Absatz 1 dieser Durchführungsverordnung erfüllt sind, oder
 
 2. im Fall von Tätigkeiten nach Artikel 1 Absatz 2 der Durchführungsverordnung (EU) 2025/625, sofern die Voraussetzungen des Artikels 5 Absatz 1 dieser Durchführungsverordnung erfüllt sind.
+
+In dem Unternehmenszertifikat ist zusätzlich zu den Angaben nach Artikel 6 Absatz 2 der Durchführungsverordnung (EU) 2024/2215 oder nach Artikel 5 Absatz 2 der Durchführungsverordnung (EU) 2025/625 mindestens der Sitz des Unternehmens anzugeben. Das Unternehmenszertifikat kann versagt werden, wenn die bei dem Unternehmen beschäftigten natürlichen Personen, die Tätigkeiten nach § 5 Absatz 1 Satz 1 durchführen, nicht die Anforderung des § 5 Absatz 1 Satz 1 Nummer 2 erfüllen. Das Unternehmenszertifikat kann insbesondere widerrufen werden, wenn nachträglich Tatsachen eintreten, die eine Versagung der Erteilung nach Satz 1 oder 3 rechtfertigen würden. Das Unternehmenszertifikat kann auch widerrufen werden, wenn Nebenbestimmungen nach Absatz 4 oder die Anforderungen des Absatzes 5 nicht eingehalten werden oder wiederholt gegen die Verordnung (EU) 2024/573 verstoßen wird.
 
 (3) Ein Unternehmen, das nach Artikel 13 der Verordnung (EG) Nr. 1221/2009 registriert ist und Tätigkeiten nach Artikel 10 Absatz 2 der Verordnung (EU) 2024/573 durchführt, erhält das in Absatz 2 genannte Unternehmenszertifikat, sofern aus der Umwelterklärung oder dem Bericht über die Umweltbetriebsprüfung hervorgeht, dass die in Absatz 2 genannten Voraussetzungen eingehalten sind und die nach Artikel 6 Absatz 2 der Durchführungsverordnung (EU) 2024/2215 oder Artikel 5 Absatz 2 der Durchführungsverordnung (EU) 2025/625 und nach Absatz 2 Satz 2 erforderlichen Angaben enthalten sind.
 
@@ -190,6 +220,8 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 
 4. Antrag auf Erteilung eines Unternehmenszertifikats nach § 10 Absatz 2.
 
+§ 42a Absatz 2 Satz 2 bis 4 des Verwaltungsverfahrensgesetzes findet Anwendung. Die Verfahren zur Ausstellung von Bescheinigungen, zur Befreiung, zur Anerkennung und zur Erteilung von Zertifikaten können jeweils über eine einheitliche Stelle abgewickelt werden. Die Bescheinigungen, Befreiungen, Anerkennungen und Zertifikate nach Satz 1 gelten jeweils im gesamten Bundesgebiet. Die zuständige Behörde kann verlangen, dass Anträge nach Satz 1 Nummer 3 und 4 elektronisch gestellt werden, wenn sie hierfür ein Format zur Verfügung stellt.
+
 (2) Für die Zwecke dieser Verordnung stehen Nachweise über die Erfüllung von Anforderungen an die Berufsausbildung nach § 6 Absatz 1, die in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt worden sind, inländischen Nachweisen gleich, soweit sie gleichwertig sind.
 
 (3) Bei der Prüfung eines Antrags auf Befreiung nach § 6 Absatz 5 oder eines Antrags auf Anerkennung nach § 9 Absatz 1, 2 oder Absatz 3 stehen Nachweise aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum inländischen Nachweisen gleich, wenn aus ihnen hervorgeht, dass der Antragsteller die betreffenden Anforderungen für die Befreiung nach § 6 Absatz 5 oder für die Anerkennung nach § 9 Absatz 1, 2 oder Absatz 3 oder die aufgrund ihrer Zielsetzung im Wesentlichen vergleichbaren Anforderungen des Ausstellungsstaats erfüllt.
@@ -215,6 +247,8 @@ Folgende Personen können die Erfüllung ihrer Pflichten auf Dritte übertragen:
 (3) Der Betreiber von Einrichtungen nach Artikel 8 Absatz 2, 3, 4 und Absatz 10 Unterabsatz 2 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 hat sicherzustellen, dass die Rückgewinnung von einer natürlichen Person durchgeführt wird, die eine diese Tätigkeiten abdeckende Sachkundebescheinigung nach § 5 Absatz 1 Satz 1 Nummer 1 vorweisen kann.
 
 ### § 15 — Verkauf und Kauf fluorierter Treibhausgase
+
+(1) Fluorierte Treibhausgase gemäß Anhang I oder Anhang II Gruppe 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 dürfen für die in Artikel 11 Absatz 6 Unterabsatz 1 Satz 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 genannten Zwecke nur an natürliche Personen, die eine Sachkundebescheinigung nach § 5 Absatz 1 Satz 1 Nummer 1 vorweisen können, oder an Unternehmen, die natürliche Personen mit Sachkundebescheinigung nach § 5 Absatz 1 Satz 1 Nummer 1 beschäftigen, verkauft werden.
 
 (2) Die in Absatz 1 genannten fluorierten Treibhausgase dürfen für die in Artikel 11 Absatz 6 Unterabsatz 1 Satz 1 der Verordnung (EU) 2024/573 genannten Zwecke nur von natürlichen Personen, die eine Sachkundebescheinigung nach § 5 Absatz 1 Satz 1 Nummer 1 vorweisen können, oder von Unternehmen, die natürliche Personen mit Sachkundebescheinigung nach § 5 Absatz 1 Satz 1 Nummer 1 beschäftigen, erworben werden.
 

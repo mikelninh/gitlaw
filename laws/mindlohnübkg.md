@@ -1,5 +1,4 @@
-# Gesetz betreffend das Internationale Übereinkommen über die Einrichtung
-von Verfahren zur Festsetzung von Mindestlöhnen
+# Gesetz betreffend das Internationale Übereinkommen über die Einrichtung von Verfahren zur Festsetzung von Mindestlöhnen
 
 **Abkürzung:** MindlohnÜbkG
 **Ausfertigungsdatum:** 1929-05-10
@@ -7,6 +6,8 @@ von Verfahren zur Festsetzung von Mindestlöhnen
 ---
 
 ### § 1
+
+(1) ... Für die Durchführung des Übereinkommens ist das Hausarbeitsgesetz vom 27. Juni 1923 (Reichsgesetzbl. I S. 472 und 730) maßgebend.
 
 (2)
 

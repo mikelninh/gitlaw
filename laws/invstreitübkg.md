@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 18. März 1965 zur Beilegung von
-Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten
+# Gesetz zu dem Übereinkommen vom 18. März 1965 zur Beilegung von Investitionsstreitigkeiten zwischen Staaten und Angehörigen anderer Staaten
 
 **Abkürzung:** InvStreitÜbkG
 **Ausfertigungsdatum:** 1969-02-25

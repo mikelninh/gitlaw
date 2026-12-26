@@ -27,11 +27,35 @@
 
 2. Unternehmen der Daseinsvorsorge, die den Vorschriften über die Vergabe von öffentlichen Aufträgen und Konzessionen unterfallen oder öffentliche Personenverkehrsdienste betreiben;
 
-3. in Bezug auf Forschungsdaten, die öffentlich finanziert und bereits über ein institutionelles oder thematisches Repositorium öffentlich bereitgestellt wurden: a)Hochschulen, Forschungseinrichtungen und Forschungsfördereinrichtungen,b)Forschende, wenn die Forschungsdaten nicht bereits durch andere durch dieses Gesetz verpflichtete Datenbereitsteller bereitgestellt wurden; Hochschulen, Forschungseinrichtungen und Forschungsfördereinrichtungen, Forschende, wenn die Forschungsdaten nicht bereits durch andere durch dieses Gesetz verpflichtete Datenbereitsteller bereitgestellt wurden;
+3. in Bezug auf Forschungsdaten, die öffentlich finanziert und bereits über ein institutionelles oder thematisches Repositorium öffentlich bereitgestellt wurden:
+
+a) Hochschulen, Forschungseinrichtungen und Forschungsfördereinrichtungen,
+
+b) Forschende, wenn die Forschungsdaten nicht bereits durch andere durch dieses Gesetz verpflichtete Datenbereitsteller bereitgestellt wurden;
+
+dies gilt nicht, soweit berechtigte Geschäftsinteressen, Wissenstransfertätigkeiten oder bestehende Rechte Dritter an geistigem Eigentum entgegenstehen.
 
 (3) Dieses Gesetz gilt nicht für
 
-1. Daten, a)die nicht oder nur eingeschränkt zugänglich sind, wobei eine Einschränkung auch vorliegt, wenn der Zugang nur bei Nachweis eines rechtlichen oder berechtigten Interesses besteht; nicht oder nur eingeschränkt zugänglich sind Daten insbesondere, aa)soweit der Schutz personenbezogener Daten entgegensteht,bb)soweit der Schutz von Geschäftsgeheimnissen entgegensteht,cc)soweit der Schutz der nationalen Sicherheit, der Verteidigung oder der öffentlichen Sicherheit entgegensteht,dd)soweit die Eigenschaft als vertrauliche Informationen über den Schutz kritischer Infrastrukturen entgegensteht oderee)soweit die statistische Geheimhaltung entgegensteht,b)die geistiges Eigentum Dritter betreffen,c)die nach den Vorschriften des Bundes oder der Länder über den Zugang der Öffentlichkeit zu Umweltinformationen zugänglich sind und uneingeschränkt, kostenlos, maschinenlesbar und über eine Anwendungsprogrammierschnittstelle nutzbar sind oderd)deren Bereitstellung nicht unter den durch Rechtsvorschrift festgelegten öffentlichen Auftrag der öffentlichen Stelle fällt; die nicht oder nur eingeschränkt zugänglich sind, wobei eine Einschränkung auch vorliegt, wenn der Zugang nur bei Nachweis eines rechtlichen oder berechtigten Interesses besteht; nicht oder nur eingeschränkt zugänglich sind Daten insbesondere, aa)soweit der Schutz personenbezogener Daten entgegensteht,bb)soweit der Schutz von Geschäftsgeheimnissen entgegensteht,cc)soweit der Schutz der nationalen Sicherheit, der Verteidigung oder der öffentlichen Sicherheit entgegensteht,dd)soweit die Eigenschaft als vertrauliche Informationen über den Schutz kritischer Infrastrukturen entgegensteht oderee)soweit die statistische Geheimhaltung entgegensteht, soweit der Schutz personenbezogener Daten entgegensteht, soweit der Schutz von Geschäftsgeheimnissen entgegensteht, soweit der Schutz der nationalen Sicherheit, der Verteidigung oder der öffentlichen Sicherheit entgegensteht, soweit die Eigenschaft als vertrauliche Informationen über den Schutz kritischer Infrastrukturen entgegensteht oder soweit die statistische Geheimhaltung entgegensteht, die geistiges Eigentum Dritter betreffen, die nach den Vorschriften des Bundes oder der Länder über den Zugang der Öffentlichkeit zu Umweltinformationen zugänglich sind und uneingeschränkt, kostenlos, maschinenlesbar und über eine Anwendungsprogrammierschnittstelle nutzbar sind oder deren Bereitstellung nicht unter den durch Rechtsvorschrift festgelegten öffentlichen Auftrag der öffentlichen Stelle fällt;
+1. Daten,
+
+a) die nicht oder nur eingeschränkt zugänglich sind, wobei eine Einschränkung auch vorliegt, wenn der Zugang nur bei Nachweis eines rechtlichen oder berechtigten Interesses besteht; nicht oder nur eingeschränkt zugänglich sind Daten insbesondere,
+
+aa) soweit der Schutz personenbezogener Daten entgegensteht,
+
+bb) soweit der Schutz von Geschäftsgeheimnissen entgegensteht,
+
+cc) soweit der Schutz der nationalen Sicherheit, der Verteidigung oder der öffentlichen Sicherheit entgegensteht,
+
+dd) soweit die Eigenschaft als vertrauliche Informationen über den Schutz kritischer Infrastrukturen entgegensteht oder
+
+ee) soweit die statistische Geheimhaltung entgegensteht,
+
+b) die geistiges Eigentum Dritter betreffen,
+
+c) die nach den Vorschriften des Bundes oder der Länder über den Zugang der Öffentlichkeit zu Umweltinformationen zugänglich sind und uneingeschränkt, kostenlos, maschinenlesbar und über eine Anwendungsprogrammierschnittstelle nutzbar sind oder
+
+d) deren Bereitstellung nicht unter den durch Rechtsvorschrift festgelegten öffentlichen Auftrag der öffentlichen Stelle fällt;
 
 2. Daten von Unternehmen der Daseinsvorsorge, die außerhalb der Tätigkeit nach § 3 Nummer 2 erstellt wurden;
 
@@ -51,7 +75,21 @@
 
 Im Sinne dieses Gesetzes
 
-1. sind öffentliche Stellen a)Gebietskörperschaften, einschließlich ihrer Sondervermögen,b)andere juristische Personen des öffentlichen und des privaten Rechts, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, wenn aa)sie überwiegend von Stellen nach Buchstabe a oder Buchstabe c einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden,bb)ihre Leitung der Aufsicht durch Stellen nach Buchstabe a oder Buchstabe c unterliegt odercc)mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Buchstabe a oder Buchstabe c bestimmt worden sind;dasselbe gilt, wenn diese juristische Person einer anderen juristischen Person des öffentlichen oder privaten Rechts einzeln oder gemeinsam mit anderen die überwiegende Finanzierung gewährt, über deren Leitung die Aufsicht ausübt oder die Mehrheit der Mitglieder eines zur Geschäftsführung oder Aufsicht berufenen Organs bestimmt hat,c)Verbände, deren Mitglieder unter Buchstabe a oder Buchstabe b fallen, Gebietskörperschaften, einschließlich ihrer Sondervermögen, andere juristische Personen des öffentlichen und des privaten Rechts, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, wenn aa)sie überwiegend von Stellen nach Buchstabe a oder Buchstabe c einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden,bb)ihre Leitung der Aufsicht durch Stellen nach Buchstabe a oder Buchstabe c unterliegt odercc)mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Buchstabe a oder Buchstabe c bestimmt worden sind;dasselbe gilt, wenn diese juristische Person einer anderen juristischen Person des öffentlichen oder privaten Rechts einzeln oder gemeinsam mit anderen die überwiegende Finanzierung gewährt, über deren Leitung die Aufsicht ausübt oder die Mehrheit der Mitglieder eines zur Geschäftsführung oder Aufsicht berufenen Organs bestimmt hat, sie überwiegend von Stellen nach Buchstabe a oder Buchstabe c einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden, ihre Leitung der Aufsicht durch Stellen nach Buchstabe a oder Buchstabe c unterliegt oder mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Buchstabe a oder Buchstabe c bestimmt worden sind; Verbände, deren Mitglieder unter Buchstabe a oder Buchstabe b fallen,
+1. sind öffentliche Stellen
+
+a) Gebietskörperschaften, einschließlich ihrer Sondervermögen,
+
+b) andere juristische Personen des öffentlichen und des privaten Rechts, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, wenn
+
+aa) sie überwiegend von Stellen nach Buchstabe a oder Buchstabe c einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden,
+
+bb) ihre Leitung der Aufsicht durch Stellen nach Buchstabe a oder Buchstabe c unterliegt oder
+
+cc) mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Buchstabe a oder Buchstabe c bestimmt worden sind;
+
+dasselbe gilt, wenn diese juristische Person einer anderen juristischen Person des öffentlichen oder privaten Rechts einzeln oder gemeinsam mit anderen die überwiegende Finanzierung gewährt, über deren Leitung die Aufsicht ausübt oder die Mehrheit der Mitglieder eines zur Geschäftsführung oder Aufsicht berufenen Organs bestimmt hat,
+
+c) Verbände, deren Mitglieder unter Buchstabe a oder Buchstabe b fallen,
 
 2. ist Unternehmen der Daseinsvorsorge ein Unternehmen im Sinne des § 100 Absatz 1 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen, das eine Tätigkeit im Sinne des § 102 des Gesetzes gegen Wettbewerbsbeschränkungen ausübt oder öffentliche Personenverkehrsdienste betreibt,
 

@@ -2,11 +2,55 @@
 
 **Abkürzung:** BörsZulV
 **Ausfertigungsdatum:** 1987-04-15
-**Stand:** Neugefasst durch Bek. v. 9.9.1998 I 2832;
+**Stand:** zuletzt geändert durch Art. 5 G v. 4.2.2026 I Nr. 33
+**Hinweis:** Neugefasst durch Bek. v. 9.9.1998 I 2832;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |
+| --- | --- |
+| Zulassung von Wertpapieren zum regulierten Markt |  |
+| Erster Abschnitt |  |
+| Zulassungsvoraussetzungen |  |
+| § 1 | Rechtsgrundlage des Emittenten |
+| § 2 | Mindestbetrag der Wertpapiere |
+| § 3 | (weggefallen) |
+| § 4 | Rechtsgrundlage der Wertpapiere |
+| § 5 | Handelbarkeit der Wertpapiere |
+| § 6 | Stückelung der Wertpapiere |
+| § 7 | Zulassung von Wertpapieren einer Gattung oder einer Emission |
+| § 8 | Druckausstattung der Wertpapiere |
+| § 9 | Streuung der Aktien |
+| § 10 | Emittenten aus Drittstaaten |
+| § 11 | Zulassung von Wertpapieren mit Umtausch- oder Bezugsrecht |
+| § 12 | Zulassung von Zertifikaten, die Aktien vertreten |
+| Zweiter Abschnitt |  |
+| (weggefallen) |  |
+| Dritter Abschnitt |  |
+| Zulassungsverfahren |  |
+| § 48 | Zulassungsantrag |
+| § 49 | (weggefallen) |
+| § 50 | Zeitpunkt der Zulassung |
+| § 51 | Veröffentlichung der Zulassung |
+| § 52 | (weggefallen) |
+| Zweites Kapitel |  |
+| Pflichten des Emittenten zugelassener Wertpapiere |  |
+| Erster Abschnitt |  |
+| (weggefallen) |  |
+| §§ 53 bis 62 | (weggefallen) |
+| Zweiter Abschnitt |  |
+| Sonstige Pflichten |  |
+| §§ 63 bis 68 | (weggefallen) |
+| § 69 | Zulassung später ausgegebener Aktien |
+| § 70 | (weggefallen) |
+| Drittes Kapitel |  |
+| Schlussvorschriften |  |
+| § 71 | (weggefallen) |
+| § 72 | Allgemeine Bestimmungen über Jahresabschlüsse |
+| § 72a | Übergangsvorschrift |
+| § 73 | (Inkrafttreten) |
 
 ## Erster Abschnitt: Zulassungsvoraussetzungen
 
@@ -44,8 +88,7 @@ Die Wertpapiere müssen in Übereinstimmung mit dem für den Emittenten geltende
 
 Die Stückelung der Wertpapiere, insbesondere die kleinste Stückelung und die Anzahl der in dieser Stückelung ausgegebenen Wertpapiere, müssen den Bedürfnissen des Börsenhandels und des Publikums Rechnung tragen.
 
-### § 7 — Zulassung von Wertpapieren einer Gattung oder
-einer Emission
+### § 7 — Zulassung von Wertpapieren einer Gattung oder einer Emission
 
 (1) Der Antrag auf Zulassung von Aktien muß sich auf alle Aktien derselben Gattung beziehen. Er kann jedoch insoweit beschränkt werden, als die nicht zuzulassenden Aktien zu einer der Aufrechterhaltung eines beherrschenden Einflusses auf den Emittenten dienenden Beteiligung gehören oder für eine bestimmte Zeit nicht gehandelt werden dürfen und wenn aus der nur teilweisen Zulassung keine Nachteile für die Erwerber der zuzulassenden Aktien zu befürchten sind. In dem Prospekt ist darauf hinzuweisen, daß nur für einen Teil der Aktien die Zulassung beantragt wurde, und der Grund hierfür anzugeben; ist ein Prospekt nicht zu veröffentlichen, so ist das Publikum auf andere geeignete Weise zu unterrichten.
 
@@ -113,9 +156,17 @@ Aktien eines Emittenten mit Sitz in einem Staat außerhalb der Europäischen Gem
 
 6. im Falle ausgedruckter Einzelurkunden ein Musterstück jeden Nennwertes der zuzulassenden Wertpapiere (Mantel und Bogen);
 
-7. im Falle einer Sammelverbriefung der zuzulassenden Wertpapiere die Erklärung des Emittenten, daßa)die Sammelurkunde bei einer Wertpapiersammelbank (§ 1 Abs. 3 des Depotgesetzes) hinterlegt ist und bei einer Auflösung der Sammelurkunde die Einzelurkunden gemäß Nummer 6 vorgelegt werden undb)er auf Anforderung der Geschäftsführung die Sammelurkunde auflösen wird, wenn er gegenüber den Inhabern der in der Sammelurkunde verbrieften Rechte verpflichtet ist, auf Verlangen einzelne Wertpapiere auszugeben; die Sammelurkunde bei einer Wertpapiersammelbank (§ 1 Abs. 3 des Depotgesetzes) hinterlegt ist und bei einer Auflösung der Sammelurkunde die Einzelurkunden gemäß Nummer 6 vorgelegt werden und er auf Anforderung der Geschäftsführung die Sammelurkunde auflösen wird, wenn er gegenüber den Inhabern der in der Sammelurkunde verbrieften Rechte verpflichtet ist, auf Verlangen einzelne Wertpapiere auszugeben;
+7. im Falle einer Sammelverbriefung der zuzulassenden Wertpapiere die Erklärung des Emittenten, daß
 
-7a. im Falle eines elektronischen Wertpapiers nach § 2 Absatz 1 des Gesetzes über elektronische Wertpapiere die Erklärung des Emittenten, a)ob gemäß § 8 Absatz 1 Nummer 1 des Gesetzes über elektronische Wertpapiere eine Sammeleintragung einer Wertpapiersammelbank als Inhaber in ein zentrales Register nach § 12 Absatz 1 des Gesetzes über elektronische Wertpapiere vorgenommen worden ist,b)dass im Falle des Vorliegens eines entsprechenden Antrags des Inhabers gemäß § 8 Absatz 2 des Gesetzes über elektronische Wertpapiere eine Einzeleintragung in eine Sammeleintragung zur Verwahrung bei einem Kreditinstitut umgewandelt worden ist; ob gemäß § 8 Absatz 1 Nummer 1 des Gesetzes über elektronische Wertpapiere eine Sammeleintragung einer Wertpapiersammelbank als Inhaber in ein zentrales Register nach § 12 Absatz 1 des Gesetzes über elektronische Wertpapiere vorgenommen worden ist, dass im Falle des Vorliegens eines entsprechenden Antrags des Inhabers gemäß § 8 Absatz 2 des Gesetzes über elektronische Wertpapiere eine Einzeleintragung in eine Sammeleintragung zur Verwahrung bei einem Kreditinstitut umgewandelt worden ist;
+a) die Sammelurkunde bei einer Wertpapiersammelbank (§ 1 Abs. 3 des Depotgesetzes) hinterlegt ist und bei einer Auflösung der Sammelurkunde die Einzelurkunden gemäß Nummer 6 vorgelegt werden und
+
+b) er auf Anforderung der Geschäftsführung die Sammelurkunde auflösen wird, wenn er gegenüber den Inhabern der in der Sammelurkunde verbrieften Rechte verpflichtet ist, auf Verlangen einzelne Wertpapiere auszugeben;
+
+7a. im Falle eines elektronischen Wertpapiers nach § 2 Absatz 1 des Gesetzes über elektronische Wertpapiere die Erklärung des Emittenten,
+
+a) ob gemäß § 8 Absatz 1 Nummer 1 des Gesetzes über elektronische Wertpapiere eine Sammeleintragung einer Wertpapiersammelbank als Inhaber in ein zentrales Register nach § 12 Absatz 1 des Gesetzes über elektronische Wertpapiere vorgenommen worden ist,
+
+b) dass im Falle des Vorliegens eines entsprechenden Antrags des Inhabers gemäß § 8 Absatz 2 des Gesetzes über elektronische Wertpapiere eine Einzeleintragung in eine Sammeleintragung zur Verwahrung bei einem Kreditinstitut umgewandelt worden ist;
 
 8. im Falle des § 3 Abs. 2 die Berichte über die Gründung und deren Prüfung (§ 32 Abs. 1, § 34 Abs. 2 des Aktiengesetzes).
 
@@ -178,6 +229,8 @@ Die Zulassung wird von der Geschäftsführung unverzüglich auf der Internetseit
 4. Abschlüsse nach anderen Vorschriften, sofern darin auf eine der vorgenannten Bestimmungen verwiesen wird, und
 
 5. Abschlüsse nach ausländischem Recht, sofern sie ihrer Art nach einem Abschluss nach den Nummern 1 bis 4 entsprechen.
+
+Die Bestimmungen dieser Verordnung betreffend ausländische Emittenten bleiben unberührt.
 
 (2) Soweit der Emittent nach dieser Verordnung einen Einzelabschluss in den Prospekt aufzunehmen oder anderweitig offen zu legen hat, kann nach seiner Wahl ein Abschluss nach Absatz 1 Satz 1 Nr. 2 an die Stelle eines solchen nach Absatz 1 Satz 1 Nr. 1 oder nach Absatz 1 Satz 1 Nr. 4 in Verbindung mit Nr. 1 treten. Entsprechendes gilt für die Zusammenfassung eines Einzelabschlusses und für den Bestätigungsvermerk dazu.
 

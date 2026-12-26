@@ -28,7 +28,21 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 8 des Tiergesundheitsgesetzes 
 
 4. entgegen Anhang VIII Kapitel C Teil B ein in Anhang VIII Kapitel C Teil A genanntes Erzeugnis innergemeinschaftlich verbringt,
 
-5. entgegen Anhang IX a)Kapitel B Teil B oder C ein Rind,b)Kapitel C Teil B, C oder D ein in Anhang IX Kapitel C Teil A genanntes Erzeugnis,c)Kapitel D Teil B ein in Teil A genanntes tierisches Nebenprodukt,d)Kapitel E Buchstabe a oder b ein Schaf oder eine Ziege,e)Kapitel F ein dort genanntes Erzeugnis oderf)Kapitel H Samen oder einen Embryoeinführt. Kapitel B Teil B oder C ein Rind, Kapitel C Teil B, C oder D ein in Anhang IX Kapitel C Teil A genanntes Erzeugnis, Kapitel D Teil B ein in Teil A genanntes tierisches Nebenprodukt, Kapitel E Buchstabe a oder b ein Schaf oder eine Ziege, Kapitel F ein dort genanntes Erzeugnis oder Kapitel H Samen oder einen Embryo
+5. entgegen Anhang IX
+
+a) Kapitel B Teil B oder C ein Rind,
+
+b) Kapitel C Teil B, C oder D ein in Anhang IX Kapitel C Teil A genanntes Erzeugnis,
+
+c) Kapitel D Teil B ein in Teil A genanntes tierisches Nebenprodukt,
+
+d) Kapitel E Buchstabe a oder b ein Schaf oder eine Ziege,
+
+e) Kapitel F ein dort genanntes Erzeugnis oder
+
+f) Kapitel H Samen oder einen Embryo
+
+einführt.
 
 ### § 2 — Inkrafttreten
 

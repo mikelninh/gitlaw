@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung einer Erhebung über Arten und Umfang der
-betrieblichen Altersversorgung
+# Verordnung zur Durchführung einer Erhebung über Arten und Umfang der betrieblichen Altersversorgung
 
 **Abkürzung:** AltersVersErhV
 **Ausfertigungsdatum:** 1974-03-11

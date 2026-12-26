@@ -1,5 +1,4 @@
-# Verordnung über die Ausbildungsförderung für den Besuch der
-Trainerakademie Köln
+# Verordnung über die Ausbildungsförderung für den Besuch der Trainerakademie Köln
 
 **Abkürzung:** TrainerV
 **Ausfertigungsdatum:** 1978-12-27

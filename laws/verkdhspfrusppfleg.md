@@ -17,13 +17,15 @@ Durch die Artikel 1 und 2 dieses Gesetzes wird das Fernmeldegeheimnis (Artikel 1
 
 (2) Die Evaluierung ist unter Einbeziehung einer oder eines wissenschaftlichen Sachverständigen vorzunehmen, die oder der im Einvernehmen mit dem Deutschen Bundestag zu bestellen ist.
 
-(3) Die Evaluierung erfolgt unter Auswertung der Übersicht gemäß § 101b der Strafprozessordnung. Zu evaluieren sind: Der Evaluierungsbericht soll auch möglichen Handlungsbedarf für eine wirksamere Strafverfolgung und Gefahrenabwehr benennen. Hierbei ist die Fortentwicklung der Kommunikationstechnik zu berücksichtigen.
+(3) Die Evaluierung erfolgt unter Auswertung der Übersicht gemäß § 101b der Strafprozessordnung. Zu evaluieren sind:
 
-1.
+1. die Auswirkung dieses Gesetzes auf die Strafverfolgung und die Gefahrenabwehr,
 
-2.
+2. die durch dieses Gesetz für die Wirtschaft und die Verwaltung verursachten Kosten sowie
 
-3.
+3. die Einhaltung der datenschutzrechtlichen Regelungen.
+
+Der Evaluierungsbericht soll auch möglichen Handlungsbedarf für eine wirksamere Strafverfolgung und Gefahrenabwehr benennen. Hierbei ist die Fortentwicklung der Kommunikationstechnik zu berücksichtigen.
 
 ### Art 8 — Inkrafttreten
 

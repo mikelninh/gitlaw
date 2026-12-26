@@ -2,7 +2,8 @@
 
 **Abkürzung:** BNatSchG 2009
 **Ausfertigungsdatum:** 2009-07-29
-**Stand:** Zuletzt geändert durch Art. 48 G v. 23.10.2024 I Nr. 323
+**Stand:** Zuletzt geändert durch Art. 2 G v. 30.9.2026 I Nr. 286
+**Hinweis:** Das G tritt gem. Art. 27 Satz 1 G v. 29.7.2009 I 2542 am 1.3.2010 in Kraft
 
 ---
 
@@ -21,6 +22,8 @@
 2. die Leistungs- und Funktionsfähigkeit des Naturhaushalts einschließlich der Regenerationsfähigkeit und nachhaltigen Nutzungsfähigkeit der Naturgüter sowie
 
 3. die Vielfalt, Eigenart und Schönheit sowie der Erholungswert von Natur und Landschaft
+
+auf Dauer gesichert sind; der Schutz umfasst auch die Pflege, die Entwicklung und, soweit erforderlich, die Wiederherstellung von Natur und Landschaft (allgemeiner Grundsatz).
 
 (2) Zur dauerhaften Sicherung der biologischen Vielfalt sind entsprechend dem jeweiligen Gefährdungsgrad insbesondere
 
@@ -58,6 +61,8 @@
 
 (7) Den Zielen des Naturschutzes und der Landschaftspflege können auch Maßnahmen dienen, die den Zustand von Biotopen und Arten durch Nutzung, Pflege oder das Ermöglichen ungelenkter Sukzession auf einer Fläche nur für einen begrenzten Zeitraum verbessern.
 
+> § 1 Abs. 2 u. 3 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 1 Abs. 4 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 1 Abs. 5 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 1 Abs. 5 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 20 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 533) § 1 Abs. 6 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365)
+
 ### § 2 — Verwirklichung der Ziele
 
 (1) Jeder soll nach seinen Möglichkeiten zur Verwirklichung der Ziele des Naturschutzes und der Landschaftspflege beitragen und sich so verhalten, dass Natur und Landschaft nicht mehr als nach den Umständen unvermeidbar beeinträchtigt werden.
@@ -75,6 +80,8 @@
 (7) Der Bereitschaft privater Personen, Unternehmen und Einrichtungen der öffentlichen Hand zur Mitwirkung und Zusammenarbeit kommt bei der Verwirklichung der Ziele des Naturschutzes und der Landschaftspflege eine besondere Bedeutung zu. Soweit sich der Zustand von Biotopen und Arten aufgrund freiwilliger Maßnahmen wie vertraglicher Vereinbarungen oder der Teilnahme an öffentlichen Programmen zur Bewirtschaftungsbeschränkung auf einer Fläche verbessert, ist dieser Beitrag bei behördlichen Entscheidungen nach diesem Gesetz oder nach dem Naturschutzrecht der Länder im Zusammenhang mit der Wiederaufnahme einer Nutzung oder einer sonstigen Änderung des Zustandes dieser Fläche, auch zur Förderung der allgemeinen Kooperationsbereitschaft, begünstigend zu berücksichtigen.
 
 (8) Für Naturschutzgebiete, Nationalparke, Nationale Naturmonumente, Naturdenkmäler, Gebiete von gemeinschaftlicher Bedeutung im Sinne des § 7 Absatz 1 Nummer 6 und gesetzlich geschützte Biotope im Sinne des § 30 können die Länder freiwillige Vereinbarungen zur Förderung der Biodiversität und zu einer nachhaltigen Bewirtschaftungsweise anbieten. Als freiwillige Vereinbarung nach Satz 1 gelten insbesondere von den Landesregierungen mit den Verbänden der Landwirtschaft und des Naturschutzes geschlossene Grundsatzvereinbarungen und Maßnahmenpakete für den Naturschutz. Bestandteil freiwilliger Vereinbarungen nach Satz 1 können auch finanzielle Anreize durch Förderung oder Ausgleich sein.
+
+> § 2 Abs. 4 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 1 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 2 Abs. 4 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 533) § 2 Abs. 4 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 1 Abs. 2 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 160)
 
 ### § 3 — Zuständigkeiten, Aufgaben und Befugnisse, vertragliche Vereinbarungen, Zusammenarbeit der Behörden
 
@@ -96,6 +103,8 @@
 
 (7) Aufgaben nach diesem Gesetz obliegen einer Gemeinde oder einem Gemeindeverband nur, wenn der Gemeinde oder dem Gemeindeverband die Aufgaben durch Landesrecht übertragen worden sind.
 
+> § 3 Abs. 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 4 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 533) § 3 Abs. 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 2 Abs. 6 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 2 Abs. 6 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 3 Buchst. b u. d G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1648) § 3 Abs. 3 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 3 Abs. 1 Satz 1 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 3 Abs. 3 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 2a des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 3 Abs. 3 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 1 Abs. 3 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 160) § 3 Abs. 4 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 5 Abs. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 3 Abs. 4 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 65 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 533)
+
 ### § 4 — Funktionssicherung bei Flächen für öffentliche Zwecke
 
 Bei Maßnahmen des Naturschutzes und der Landschaftspflege ist auf Flächen, die ausschließlich oder überwiegend Zwecken
@@ -113,6 +122,8 @@ Bei Maßnahmen des Naturschutzes und der Landschaftspflege ist auf Flächen, die
 6. des Schutzes vor Überflutung durch Hochwasser oder
 
 7. der Telekommunikation
+
+dienen oder in einem verbindlichen Plan für die genannten Zwecke ausgewiesen sind, die bestimmungsgemäße Nutzung zu gewährleisten. Die Ziele des Naturschutzes und der Landschaftspflege sind zu berücksichtigen.
 
 ### § 5 — Land-, Forst- und Fischereiwirtschaft
 
@@ -135,6 +146,8 @@ Bei Maßnahmen des Naturschutzes und der Landschaftspflege ist auf Flächen, die
 (3) Bei der forstlichen Nutzung des Waldes ist das Ziel zu verfolgen, naturnahe Wälder aufzubauen und diese ohne Kahlschläge nachhaltig zu bewirtschaften. Ein hinreichender Anteil standortheimischer Forstpflanzen ist einzuhalten.
 
 (4) Bei der fischereiwirtschaftlichen Nutzung der oberirdischen Gewässer sind diese einschließlich ihrer Uferzonen als Lebensstätten und Lebensräume für heimische Tier- und Pflanzenarten zu erhalten und zu fördern. Der Besatz dieser Gewässer mit nichtheimischen Tierarten ist grundsätzlich zu unterlassen. Bei Fischzuchten und Teichwirtschaften der Binnenfischerei sind Beeinträchtigungen der heimischen Tier- und Pflanzenarten auf das zur Erzielung eines nachhaltigen Ertrages erforderliche Maß zu beschränken.
+
+> § 5 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 2b des Bayerischen Naturschutzgesetzes (BayNatSchG), dieser idF d. Art 78 Abs. 8 des Bayerischen Wassergesetzes (BayWG) v. 25.2.2010 GVBL S. 66, BayRS 753-1-UG, mWv 1.3.2010 bis zum 29.2.2012 (vgl. BGBl. I 2010, 275); Abweichung aufgeh. durch das Bayerische Naturschutzgesetz (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-U mWv 1.3.2011 (vgl. BGBl. I 2015, 152) § 5 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 5 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 3 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 3 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 4 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1648) § 5 Abs. 2 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 5 Abs. 2 idF d. G v. 29.7.2009 I 2542: Nordrhein-Westfalen - Abweichung durch § 4 Abs. 1 des Landesnaturschutzgesetzes idF d. Bek. v. 21.7.2000 GV. NRW. S. 568, das durch G v. 15.11.216 GV. NRW. S. 934 neu gefasst wurde mWv 25.11.2016 (vgl. BGBl. I 2017, 3285) § 5 Abs. 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 7 Abs. 4 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 534) § 5 Abs. 2 Nr. 6 letzter Halbsatz idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 3 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 4 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1656) § 5 Abs. 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 3 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 3 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 4 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1656) § 5 Abs. 4 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 3 Abs. 4 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 3 Abs. 4 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 4 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1656)
 
 ### § 6 — Beobachtung von Natur und Landschaft
 
@@ -162,69 +175,163 @@ Bei Maßnahmen des Naturschutzes und der Landschaftspflege ist auf Flächen, die
 
 (1) Für dieses Gesetz gelten folgende Begriffsbestimmungen:
 
-1. biologische Vielfalt die Vielfalt der Tier- und Pflanzenarten einschließlich der innerartlichen Vielfalt sowie die Vielfalt an Formen von Lebensgemeinschaften und Biotopen;
+1. biologische Vielfalt
 
-2. Naturhaushalt die Naturgüter Boden, Wasser, Luft, Klima, Tiere und Pflanzen sowie das Wirkungsgefüge zwischen ihnen;
+die Vielfalt der Tier- und Pflanzenarten einschließlich der innerartlichen Vielfalt sowie die Vielfalt an Formen von Lebensgemeinschaften und Biotopen;
 
-3. Erholung natur- und landschaftsverträglich ausgestaltetes Natur- und Freizeiterleben einschließlich natur- und landschaftsverträglicher sportlicher Betätigung in der freien Landschaft, soweit dadurch die sonstigen Ziele des Naturschutzes und der Landschaftspflege nicht beeinträchtigt werden;
+2. Naturhaushalt
 
-4. natürliche Lebensraumtypen von gemeinschaftlichem Interesse die in Anhang I der Richtlinie 92/43/EWG aufgeführten Lebensraumtypen;
+die Naturgüter Boden, Wasser, Luft, Klima, Tiere und Pflanzen sowie das Wirkungsgefüge zwischen ihnen;
 
-5. prioritäre natürliche Lebensraumtypen die in Anhang I der Richtlinie 92/43/EWG mit dem Zeichen (*) gekennzeichneten Lebensraumtypen;
+3. Erholung
 
-6. Gebiete von gemeinschaftlicher Bedeutung die in die Liste nach Artikel 4 Absatz 2 Unterabsatz 3 der Richtlinie 92/43/EWG aufgenommenen Gebiete, auch wenn ein Schutz im Sinne des § 32 Absatz 2 bis 4 noch nicht gewährleistet ist;
+natur- und landschaftsverträglich ausgestaltetes Natur- und Freizeiterleben einschließlich natur- und landschaftsverträglicher sportlicher Betätigung in der freien Landschaft, soweit dadurch die sonstigen Ziele des Naturschutzes und der Landschaftspflege nicht beeinträchtigt werden;
 
-7. Europäische Vogelschutzgebiete Gebiete im Sinne des Artikels 4 Absatz 1 und 2 der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), wenn ein Schutz im Sinne des § 32 Absatz 2 bis 4 bereits gewährleistet ist;
+4. natürliche Lebensraumtypen von gemeinschaftlichem Interesse
 
-8. Natura 2000-Gebiete Gebiete von gemeinschaftlicher Bedeutung und Europäische Vogelschutzgebiete;
+die in Anhang I der Richtlinie 92/43/EWG aufgeführten Lebensraumtypen;
 
-9. Erhaltungsziele Ziele, die im Hinblick auf die Erhaltung oder Wiederherstellung eines günstigen Erhaltungszustands eines natürlichen Lebensraumtyps von gemeinschaftlichem Interesse, einer in Anhang II der Richtlinie 92/43/EWG oder in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG aufgeführten Art für ein Natura 2000-Gebiet festgelegt sind;
+5. prioritäre natürliche Lebensraumtypen
 
-10. günstiger Erhaltungszustand Zustand im Sinne von Artikel 1 Buchstabe e und i der Richtlinie 92/43/EWG und von Artikel 2 Nummer 4 der Richtlinie 2004/35/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Umwelthaftung zur Vermeidung und Sanierung von Umweltschäden (ABl. L 143 vom 30.4.2004, S. 56), die zuletzt durch die Richtlinie 2009/31/EG (ABl. L 140 vom 5.6.2009, S. 114) geändert worden ist.
+die in Anhang I der Richtlinie 92/43/EWG mit dem Zeichen (*) gekennzeichneten Lebensraumtypen;
+
+6. Gebiete von gemeinschaftlicher Bedeutung
+
+die in die Liste nach Artikel 4 Absatz 2 Unterabsatz 3 der Richtlinie 92/43/EWG aufgenommenen Gebiete, auch wenn ein Schutz im Sinne des § 32 Absatz 2 bis 4 noch nicht gewährleistet ist;
+
+7. Europäische Vogelschutzgebiete
+
+Gebiete im Sinne des Artikels 4 Absatz 1 und 2 der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), wenn ein Schutz im Sinne des § 32 Absatz 2 bis 4 bereits gewährleistet ist;
+
+8. Natura 2000-Gebiete
+
+Gebiete von gemeinschaftlicher Bedeutung und Europäische Vogelschutzgebiete;
+
+9. Erhaltungsziele
+
+Ziele, die im Hinblick auf die Erhaltung oder Wiederherstellung eines günstigen Erhaltungszustands eines natürlichen Lebensraumtyps von gemeinschaftlichem Interesse, einer in Anhang II der Richtlinie 92/43/EWG oder in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG aufgeführten Art für ein Natura 2000-Gebiet festgelegt sind;
+
+10. günstiger Erhaltungszustand
+
+Zustand im Sinne von Artikel 1 Buchstabe e und i der Richtlinie 92/43/EWG und von Artikel 2 Nummer 4 der Richtlinie 2004/35/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über Umwelthaftung zur Vermeidung und Sanierung von Umweltschäden (ABl. L 143 vom 30.4.2004, S. 56), die zuletzt durch die Richtlinie 2009/31/EG (ABl. L 140 vom 5.6.2009, S. 114) geändert worden ist.
 
 (2) Für dieses Gesetz gelten folgende weitere Begriffsbestimmungen:
 
-1. Tiere a)wild lebende, gefangene oder gezüchtete und nicht herrenlos gewordene sowie tote Tiere wild lebender Arten,b)Eier, auch im leeren Zustand, sowie Larven, Puppen und sonstige Entwicklungsformen von Tieren wild lebender Arten,c)ohne Weiteres erkennbare Teile von Tieren wild lebender Arten undd)ohne Weiteres erkennbar aus Tieren wild lebender Arten gewonnene Erzeugnisse; wild lebende, gefangene oder gezüchtete und nicht herrenlos gewordene sowie tote Tiere wild lebender Arten, Eier, auch im leeren Zustand, sowie Larven, Puppen und sonstige Entwicklungsformen von Tieren wild lebender Arten, ohne Weiteres erkennbare Teile von Tieren wild lebender Arten und ohne Weiteres erkennbar aus Tieren wild lebender Arten gewonnene Erzeugnisse;
+1. Tiere
 
-2. Pflanzen a)wild lebende, durch künstliche Vermehrung gewonnene sowie tote Pflanzen wild lebender Arten,b)Samen, Früchte oder sonstige Entwicklungsformen von Pflanzen wild lebender Arten,c)ohne Weiteres erkennbare Teile von Pflanzen wild lebender Arten undd)ohne Weiteres erkennbar aus Pflanzen wild lebender Arten gewonnene Erzeugnisse;als Pflanzen im Sinne dieses Gesetzes gelten auch Flechten und Pilze; wild lebende, durch künstliche Vermehrung gewonnene sowie tote Pflanzen wild lebender Arten, Samen, Früchte oder sonstige Entwicklungsformen von Pflanzen wild lebender Arten, ohne Weiteres erkennbare Teile von Pflanzen wild lebender Arten und ohne Weiteres erkennbar aus Pflanzen wild lebender Arten gewonnene Erzeugnisse;
+a) wild lebende, gefangene oder gezüchtete und nicht herrenlos gewordene sowie tote Tiere wild lebender Arten,
 
-3. Art jede Art, Unterart oder Teilpopulation einer Art oder Unterart; für die Bestimmung einer Art ist ihre wissenschaftliche Bezeichnung maßgebend;
+b) Eier, auch im leeren Zustand, sowie Larven, Puppen und sonstige Entwicklungsformen von Tieren wild lebender Arten,
 
-4. Biotop Lebensraum einer Lebensgemeinschaft wild lebender Tiere und Pflanzen;
+c) ohne Weiteres erkennbare Teile von Tieren wild lebender Arten und
 
-5. Lebensstätte regelmäßiger Aufenthaltsort der wild lebenden Individuen einer Art;
+d) ohne Weiteres erkennbar aus Tieren wild lebender Arten gewonnene Erzeugnisse;
 
-6. Population eine biologisch oder geografisch abgegrenzte Zahl von Individuen einer Art;
+2. Pflanzen
+
+a) wild lebende, durch künstliche Vermehrung gewonnene sowie tote Pflanzen wild lebender Arten,
+
+b) Samen, Früchte oder sonstige Entwicklungsformen von Pflanzen wild lebender Arten,
+
+c) ohne Weiteres erkennbare Teile von Pflanzen wild lebender Arten und
+
+d) ohne Weiteres erkennbar aus Pflanzen wild lebender Arten gewonnene Erzeugnisse;
+
+als Pflanzen im Sinne dieses Gesetzes gelten auch Flechten und Pilze;
+
+3. Art
+
+jede Art, Unterart oder Teilpopulation einer Art oder Unterart; für die Bestimmung einer Art ist ihre wissenschaftliche Bezeichnung maßgebend;
+
+4. Biotop
+
+Lebensraum einer Lebensgemeinschaft wild lebender Tiere und Pflanzen;
+
+5. Lebensstätte
+
+regelmäßiger Aufenthaltsort der wild lebenden Individuen einer Art;
+
+6. Population
+
+eine biologisch oder geografisch abgegrenzte Zahl von Individuen einer Art;
 
 7. (weggefallen)
 
 8. (weggefallen)
 
-9. invasive Art eine invasive gebietsfremde Art im Sinne des Artikels 3 Nummer 2 der Verordnung (EU) Nr. 1143/2014 a)die in der Unionsliste nach Artikel 4 Absatz 1 der Verordnung (EU) Nr. 1143/2014 aufgeführt ist,b)für die Dringlichkeitsmaßnahmen nach Artikel 10 Absatz 4 oder für die Durchführungsrechtsakte nach Artikel 11 Absatz 2 Satz 2 der Verordnung (EU) Nr. 1143/2014 in Kraft sind, soweit die Verordnung (EU) Nr. 1143/2014 nach den genannten Rechtsvorschriften anwendbar ist oderc)die in einer Rechtsverordnung nach § 54 Absatz 4 Satz 1 Nummer 1 oder Nummer 3 aufgeführt ist; die in der Unionsliste nach Artikel 4 Absatz 1 der Verordnung (EU) Nr. 1143/2014 aufgeführt ist, für die Dringlichkeitsmaßnahmen nach Artikel 10 Absatz 4 oder für die Durchführungsrechtsakte nach Artikel 11 Absatz 2 Satz 2 der Verordnung (EU) Nr. 1143/2014 in Kraft sind, soweit die Verordnung (EU) Nr. 1143/2014 nach den genannten Rechtsvorschriften anwendbar ist oder die in einer Rechtsverordnung nach § 54 Absatz 4 Satz 1 Nummer 1 oder Nummer 3 aufgeführt ist;
+9. invasive Art
 
-10. Arten von gemeinschaftlichem Interesse die in Anhang II, IV oder V der Richtlinie 92/43/EWG aufgeführten Tier- und Pflanzenarten;
+eine invasive gebietsfremde Art im Sinne des Artikels 3 Nummer 2 der Verordnung (EU) Nr. 1143/2014
 
-11. prioritäre Arten die in Anhang II der Richtlinie 92/43/EWG mit dem Zeichen (*) gekennzeichneten Tier- und Pflanzenarten;
+a) die in der Unionsliste nach Artikel 4 Absatz 1 der Verordnung (EU) Nr. 1143/2014 aufgeführt ist,
 
-12. europäische Vogelarten in Europa natürlich vorkommende Vogelarten im Sinne des Artikels 1 der Richtlinie 2009/147/EG;
+b) für die Dringlichkeitsmaßnahmen nach Artikel 10 Absatz 4 oder für die Durchführungsrechtsakte nach Artikel 11 Absatz 2 Satz 2 der Verordnung (EU) Nr. 1143/2014 in Kraft sind, soweit die Verordnung (EU) Nr. 1143/2014 nach den genannten Rechtsvorschriften anwendbar ist oder
 
-13. besonders geschützte Arten a)Tier- und Pflanzenarten, die in Anhang A oder Anhang B der Verordnung (EG) Nr. 338/97 des Rates vom 9. Dezember 1996 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 61 vom 3.3.1997, S. 1, L 100 vom 17.4.1997, S. 72, L 298 vom 1.11.1997, S. 70, L 113 vom 27.4.2006, S. 26), die zuletzt durch die Verordnung (EG) Nr. 709/2010 (ABl. L 212 vom 12.8.2010, S. 1) geändert worden ist, aufgeführt sind,b)nicht unter Buchstabe a fallende aa)Tier- und Pflanzenarten, die in Anhang IV der Richtlinie 92/43/EWG aufgeführt sind,bb)europäische Vogelarten,c)Tier- und Pflanzenarten, die in einer Rechtsverordnung nach § 54 Absatz 1 aufgeführt sind; Tier- und Pflanzenarten, die in Anhang A oder Anhang B der Verordnung (EG) Nr. 338/97 des Rates vom 9. Dezember 1996 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 61 vom 3.3.1997, S. 1, L 100 vom 17.4.1997, S. 72, L 298 vom 1.11.1997, S. 70, L 113 vom 27.4.2006, S. 26), die zuletzt durch die Verordnung (EG) Nr. 709/2010 (ABl. L 212 vom 12.8.2010, S. 1) geändert worden ist, aufgeführt sind, nicht unter Buchstabe a fallende aa)Tier- und Pflanzenarten, die in Anhang IV der Richtlinie 92/43/EWG aufgeführt sind,bb)europäische Vogelarten, Tier- und Pflanzenarten, die in Anhang IV der Richtlinie 92/43/EWG aufgeführt sind, europäische Vogelarten, Tier- und Pflanzenarten, die in einer Rechtsverordnung nach § 54 Absatz 1 aufgeführt sind;
+c) die in einer Rechtsverordnung nach § 54 Absatz 4 Satz 1 Nummer 1 oder Nummer 3 aufgeführt ist;
 
-14. streng geschützte Arten besonders geschützte Arten, die a)in Anhang A der Verordnung (EG) Nr. 338/97,b)in Anhang IV der Richtlinie 92/43/EWG,c)in einer Rechtsverordnung nach § 54 Absatz 2aufgeführt sind; in Anhang A der Verordnung (EG) Nr. 338/97, in Anhang IV der Richtlinie 92/43/EWG, in einer Rechtsverordnung nach § 54 Absatz 2
+10. Arten von gemeinschaftlichem Interesse
 
-15. gezüchtete Tiere Tiere, die in kontrollierter Umgebung geboren oder auf andere Weise erzeugt und deren Elterntiere rechtmäßig erworben worden sind;
+die in Anhang II, IV oder V der Richtlinie 92/43/EWG aufgeführten Tier- und Pflanzenarten;
 
-16. künstlich vermehrte Pflanzen Pflanzen, die aus Samen, Gewebekulturen, Stecklingen oder Teilungen unter kontrollierten Bedingungen herangezogen worden sind;
+11. prioritäre Arten
 
-17. Anbieten Erklärung der Bereitschaft zu verkaufen oder zu kaufen und ähnliche Handlungen, einschließlich der Werbung, der Veranlassung zur Werbung oder der Aufforderung zu Verkaufs- oder Kaufverhandlungen;
+die in Anhang II der Richtlinie 92/43/EWG mit dem Zeichen (*) gekennzeichneten Tier- und Pflanzenarten;
 
-18. Inverkehrbringen das Anbieten, Vorrätighalten zur Abgabe, Feilhalten und jedes Abgeben an andere;
+12. europäische Vogelarten
 
-19. rechtmäßig in Übereinstimmung mit den jeweils geltenden Rechtsvorschriften zum Schutz der betreffenden Art im jeweiligen Staat sowie mit Rechtsakten der Europäischen Gemeinschaft auf dem Gebiet des Artenschutzes und dem Übereinkommen vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen (BGBl. 1975 II S. 773, 777) – Washingtoner Artenschutzübereinkommen – im Rahmen ihrer jeweiligen räumlichen und zeitlichen Geltung oder Anwendbarkeit;
+in Europa natürlich vorkommende Vogelarten im Sinne des Artikels 1 der Richtlinie 2009/147/EG;
 
-20. Mitgliedstaat ein Staat, der Mitglied der Europäischen Union ist;
+13. besonders geschützte Arten
 
-21. Drittstaat ein Staat, der nicht Mitglied der Europäischen Union ist.
+a) Tier- und Pflanzenarten, die in Anhang A oder Anhang B der Verordnung (EG) Nr. 338/97 des Rates vom 9. Dezember 1996 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 61 vom 3.3.1997, S. 1, L 100 vom 17.4.1997, S. 72, L 298 vom 1.11.1997, S. 70, L 113 vom 27.4.2006, S. 26), die zuletzt durch die Verordnung (EG) Nr. 709/2010 (ABl. L 212 vom 12.8.2010, S. 1) geändert worden ist, aufgeführt sind,
+
+b) nicht unter Buchstabe a fallende
+
+aa) Tier- und Pflanzenarten, die in Anhang IV der Richtlinie 92/43/EWG aufgeführt sind,
+
+bb) europäische Vogelarten,
+
+c) Tier- und Pflanzenarten, die in einer Rechtsverordnung nach § 54 Absatz 1 aufgeführt sind;
+
+14. streng geschützte Arten
+
+besonders geschützte Arten, die
+
+a) in Anhang A der Verordnung (EG) Nr. 338/97,
+
+b) in Anhang IV der Richtlinie 92/43/EWG,
+
+c) in einer Rechtsverordnung nach § 54 Absatz 2
+
+aufgeführt sind;
+
+15. gezüchtete Tiere
+
+Tiere, die in kontrollierter Umgebung geboren oder auf andere Weise erzeugt und deren Elterntiere rechtmäßig erworben worden sind;
+
+16. künstlich vermehrte Pflanzen
+
+Pflanzen, die aus Samen, Gewebekulturen, Stecklingen oder Teilungen unter kontrollierten Bedingungen herangezogen worden sind;
+
+17. Anbieten
+
+Erklärung der Bereitschaft zu verkaufen oder zu kaufen und ähnliche Handlungen, einschließlich der Werbung, der Veranlassung zur Werbung oder der Aufforderung zu Verkaufs- oder Kaufverhandlungen;
+
+18. Inverkehrbringen
+
+das Anbieten, Vorrätighalten zur Abgabe, Feilhalten und jedes Abgeben an andere;
+
+19. rechtmäßig
+
+in Übereinstimmung mit den jeweils geltenden Rechtsvorschriften zum Schutz der betreffenden Art im jeweiligen Staat sowie mit Rechtsakten der Europäischen Gemeinschaft auf dem Gebiet des Artenschutzes und dem Übereinkommen vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen (BGBl. 1975 II S. 773, 777) – Washingtoner Artenschutzübereinkommen – im Rahmen ihrer jeweiligen räumlichen und zeitlichen Geltung oder Anwendbarkeit;
+
+20. Mitgliedstaat
+
+ein Staat, der Mitglied der Europäischen Union ist;
+
+21. Drittstaat
+
+ein Staat, der nicht Mitglied der Europäischen Union ist.
 
 (3) Soweit in diesem Gesetz auf Anhänge der
 
@@ -235,6 +342,8 @@ Bei Maßnahmen des Naturschutzes und der Landschaftspflege ist auf Flächen, die
 3. Richtlinien 92/43/EWG und 2009/147/EG,
 
 4. Richtlinie 83/129/EWG des Rates vom 28. März 1983 betreffend die Einfuhr in die Mitgliedstaaten von Fellen bestimmter Jungrobben und Waren daraus (ABl. L 91 vom 9.4.1983, S. 30), die zuletzt durch die Richtlinie 89/370/EWG (ABl. L 163 vom 14.6.1989, S. 37) geändert worden ist,
+
+oder auf Vorschriften der genannten Rechtsakte verwiesen wird, in denen auf Anhänge Bezug genommen wird, sind die Anhänge jeweils in der sich aus den Veröffentlichungen im Amtsblatt Teil L der Europäischen Union ergebenden geltenden Fassung maßgeblich.
 
 (4) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit gibt die besonders geschützten und die streng geschützten Arten sowie den Zeitpunkt ihrer jeweiligen Unterschutzstellung bekannt.
 
@@ -262,11 +371,31 @@ Die Ziele des Naturschutzes und der Landschaftspflege werden als Grundlage vorso
 
 3. die Beurteilung des vorhandenen und zu erwartenden Zustands von Natur und Landschaft nach Maßgabe dieser Ziele einschließlich der sich daraus ergebenden Konflikte,
 
-4. die Erfordernisse und Maßnahmen zur Umsetzung der konkretisierten Ziele des Naturschutzes und der Landschaftspflege, insbesondere a)zur Vermeidung, Minderung oder Beseitigung von Beeinträchtigungen von Natur und Landschaft,b)zum Schutz bestimmter Teile von Natur und Landschaft im Sinne des Kapitels 4 sowie der Biotope, Lebensgemeinschaften und Lebensstätten der Tiere und Pflanzen wild lebender Arten,c)auf Flächen, die wegen ihres Zustands, ihrer Lage oder ihrer natürlichen Entwicklungsmöglichkeit für künftige Maßnahmen des Naturschutzes und der Landschaftspflege, insbesondere zur Kompensation von Eingriffen in Natur und Landschaft sowie zum Einsatz natur- und landschaftsbezogener Fördermittel besonders geeignet sind,d)zum Aufbau und Schutz eines Biotopverbunds, der Biotopvernetzung und des Netzes „Natura 2000“,e)zum Schutz, zur Qualitätsverbesserung und zur Regeneration von Böden, Gewässern, Luft und Klima,f)zur Erhaltung und Entwicklung von Vielfalt, Eigenart und Schönheit sowie des Erholungswertes von Natur und Landschaft,g)zur Erhaltung und Entwicklung von Freiräumen im besiedelten und unbesiedelten Bereich,h)zur Sicherung und Förderung der biologischen Vielfalt im Planungsraum einschließlich ihrer Bedeutung für das Naturerlebnis. zur Vermeidung, Minderung oder Beseitigung von Beeinträchtigungen von Natur und Landschaft, zum Schutz bestimmter Teile von Natur und Landschaft im Sinne des Kapitels 4 sowie der Biotope, Lebensgemeinschaften und Lebensstätten der Tiere und Pflanzen wild lebender Arten, auf Flächen, die wegen ihres Zustands, ihrer Lage oder ihrer natürlichen Entwicklungsmöglichkeit für künftige Maßnahmen des Naturschutzes und der Landschaftspflege, insbesondere zur Kompensation von Eingriffen in Natur und Landschaft sowie zum Einsatz natur- und landschaftsbezogener Fördermittel besonders geeignet sind, zum Aufbau und Schutz eines Biotopverbunds, der Biotopvernetzung und des Netzes „Natura 2000“, zum Schutz, zur Qualitätsverbesserung und zur Regeneration von Böden, Gewässern, Luft und Klima, zur Erhaltung und Entwicklung von Vielfalt, Eigenart und Schönheit sowie des Erholungswertes von Natur und Landschaft, zur Erhaltung und Entwicklung von Freiräumen im besiedelten und unbesiedelten Bereich, zur Sicherung und Förderung der biologischen Vielfalt im Planungsraum einschließlich ihrer Bedeutung für das Naturerlebnis.
+4. die Erfordernisse und Maßnahmen zur Umsetzung der konkretisierten Ziele des Naturschutzes und der Landschaftspflege, insbesondere
+
+a) zur Vermeidung, Minderung oder Beseitigung von Beeinträchtigungen von Natur und Landschaft,
+
+b) zum Schutz bestimmter Teile von Natur und Landschaft im Sinne des Kapitels 4 sowie der Biotope, Lebensgemeinschaften und Lebensstätten der Tiere und Pflanzen wild lebender Arten,
+
+c) auf Flächen, die wegen ihres Zustands, ihrer Lage oder ihrer natürlichen Entwicklungsmöglichkeit für künftige Maßnahmen des Naturschutzes und der Landschaftspflege, insbesondere zur Kompensation von Eingriffen in Natur und Landschaft sowie zum Einsatz natur- und landschaftsbezogener Fördermittel besonders geeignet sind,
+
+d) zum Aufbau und Schutz eines Biotopverbunds, der Biotopvernetzung und des Netzes „Natura 2000“,
+
+e) zum Schutz, zur Qualitätsverbesserung und zur Regeneration von Böden, Gewässern, Luft und Klima,
+
+f) zur Erhaltung und Entwicklung von Vielfalt, Eigenart und Schönheit sowie des Erholungswertes von Natur und Landschaft,
+
+g) zur Erhaltung und Entwicklung von Freiräumen im besiedelten und unbesiedelten Bereich,
+
+h) zur Sicherung und Förderung der biologischen Vielfalt im Planungsraum einschließlich ihrer Bedeutung für das Naturerlebnis.
+
+Auf die Verwertbarkeit der Darstellungen der Landschaftsplanung für die Raumordnungspläne und Bauleitpläne ist Rücksicht zu nehmen. Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die für die Darstellung der Inhalte zu verwendenden Planzeichen zu regeln.
 
 (4) Die Landschaftsplanung ist fortzuschreiben, sobald und soweit dies im Hinblick auf Erfordernisse und Maßnahmen im Sinne des Absatzes 3 Satz 1 Nummer 4 erforderlich ist, insbesondere weil wesentliche Veränderungen von Natur und Landschaft im Planungsraum eingetreten, vorgesehen oder zu erwarten sind. Die Fortschreibung kann als sachlicher oder räumlicher Teilplan erfolgen, sofern die Umstände, die die Fortschreibung begründen, sachlich oder räumlich begrenzt sind.
 
 (5) In Planungen und Verwaltungsverfahren sind die Inhalte der Landschaftsplanung zu berücksichtigen. Insbesondere sind die Inhalte der Landschaftsplanung für die Beurteilung der Umweltverträglichkeit und der Verträglichkeit im Sinne des § 34 Absatz 1 dieses Gesetzes sowie bei der Aufstellung der Maßnahmenprogramme im Sinne der §§ 45h und 82 des Wasserhaushaltsgesetzes heranzuziehen. Soweit den Inhalten der Landschaftsplanung in den Entscheidungen nicht Rechnung getragen werden kann, ist dies zu begründen.
+
+> § 9 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 7 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2829) § 9 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 10 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 534) § 9 Abs. 2 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 5 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 5 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 7 Buchst. a G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1657)
 
 ### § 10 — Landschaftsprogramme und Landschaftsrahmenpläne
 
@@ -279,6 +408,8 @@ Die Ziele des Naturschutzes und der Landschaftspflege werden als Grundlage vorso
 (4) Landschaftsrahmenpläne und Landschaftsprogramme im Sinne des Absatzes 2 Satz 2 sind mindestens alle zehn Jahre fortzuschreiben. Mindestens alle zehn Jahre ist zu prüfen, ob und in welchem Umfang eine Aufstellung oder Fortschreibung sonstiger Landschaftsprogramme erforderlich ist.
 
 (5) Die landschaftsplanerischen Inhalte werden eigenständig erarbeitet und dargestellt. Im Übrigen richten sich die Zuständigkeit, das Verfahren der Aufstellung und das Verhältnis von Landschaftsprogrammen und Landschaftsrahmenplänen zu Raumordnungsplänen nach § 13 des Raumordnungsgesetzes nach Landesrecht.
+
+> § 10 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 11 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 534) § 10 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 6 Abs. 1 Satz 1 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 10 Abs. 1 Satz 1 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 11 Abs. 1 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 10 Abs. 2 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 11 Abs. 1 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 10 Abs. 2 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 6 Abs. 1 Satz 1 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 10 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 6 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 6 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 8 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1657) § 10 Abs. 2 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 5 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 6 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 8 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1657) § 10 Abs. 2 Satz 2 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 5 Abs. 2 Satz 2 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30)
 
 ### § 11 — Landschaftspläne und Grünordnungspläne
 
@@ -300,7 +431,11 @@ Die Ziele des Naturschutzes und der Landschaftspflege werden als Grundlage vorso
 
 3. Gestaltung, Pflege und Entwicklung von Teilräumen bestimmter Kulturlandschaften mit ihren jeweiligen Kulturlandschaftselementen sowie von Bereichen mit einer besonderen Bedeutung für die Erholung in der freien Landschaft.
 
+Besteht ein Landschaftsplan, so sind Grünordnungspläne aus diesem zu entwickeln.
+
 (7) Die Inhalte der Landschaftspläne und Grünordnungspläne werden eigenständig erarbeitet und dargestellt. Im Übrigen richten sich die Zuständigkeit und das Verfahren zur Aufstellung und Durchführung nach Landesrecht.
+
+> § 11 idF d. G v. 29.7.2009 I 2542: Nordrhein-Westfalen - Abweichung durch § 7 Abs. 3 des Landesnaturschutzgesetzes idF d. Bek. v. 21.7.2000 GV. NRW. S. 568, das durch G v. 15.11.216 GV. NRW. S. 934 neu gefasst wurde mWv 25.11.2016 (vgl. BGBl. I 2017, 3285) § 11 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 12 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 534) § 11 Abs. 1 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 9 Abs. 1 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2829) § 11 Abs. 1 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 5 Abs. 1 u. § 7 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 5 Abs. 1 u. § 7 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 7 Buchst. a u. Nr. 9 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1657) § 11 Abs. 2 (früher Abs. 2 Satz 1) idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 5 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 5 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 7 Buchst. a G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1658); jetzt Satz 1 gem. Art. 1 Nr. 6 Buchst. a G v. 18.8.2021 I 3908 mWv 1.3.2022 § 11 Abs. 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 7 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 7 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 9 Buchst. c G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1648)
 
 ### § 12 — Zusammenwirken der Länder bei der Planung
 
@@ -324,6 +459,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 2. auf Grund der Durchführung von vorgezogenen Kompensationsmaßnahmen, die vorgezogene Maßnahme aber nicht für eine Kompensation in Anspruch genommen wird.
 
+> § 14 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 6 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 14 Abs. 1 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 5 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970), Abweichung aufgeh. durch Art. 1 Nr. 2 des Gesetzes zur Änderung des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz sowie weiterer Gesetze zum Naturschutzrecht vom 11. November 2020 Nds. GVBl. S. 444 mWv 4.12.2020 (vgl. BGBl. I 2021, 314) § 14 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 6 Abs. 1 u. 2 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 14 Abs. 1 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 16 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2829) § 14 Abs. 1 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 6 Abs. 1 des Landesnaturschutzgesetzes (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569, geändert durch Gesetz vom 15.1.2015 GVBl LSA S. 21, mWv 22.1.2015 (vgl. BGBl. I 2015, 183) § 14 Abs. 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 14 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 534) § 14 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 8 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 8 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 10 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1649) § 14 Abs. 2 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 6 Abs. 4 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 14 Abs. 2 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 5 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 160) § 14 Abs. 3 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 6 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 14 Abs. 3 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 6 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 10.12.2010 GVBl. LSA S. 569, geändert durch Gesetz vom 15.1.2015 GVBl LSA S. 21, mWv 22.1.2015 (vgl. BGBl. I 2015, 183) § 14 Abs. 3 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 6 Abs. 5 u. Art. 8 Abs. 1 Satz 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 14 Abs. 3 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 6 Abs. 1 u. 2 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 14 Abs. 3 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 5 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 160)
+
 ### § 15 — Verursacherpflichten, Unzulässigkeit von Eingriffen; Ermächtigung zum Erlass von Rechtsverordnungen
 
 (1) Der Verursacher eines Eingriffs ist verpflichtet, vermeidbare Beeinträchtigungen von Natur und Landschaft zu unterlassen. Beeinträchtigungen sind vermeidbar, wenn zumutbare Alternativen, den mit dem Eingriff verfolgten Zweck am gleichen Ort ohne oder mit geringeren Beeinträchtigungen von Natur und Landschaft zu erreichen, gegeben sind. Soweit Beeinträchtigungen nicht vermieden werden können, ist dies zu begründen.
@@ -344,7 +481,11 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 2. die Höhe der Ersatzzahlung und das Verfahren zu ihrer Erhebung.
 
+Solange und soweit das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit von seiner Ermächtigung keinen Gebrauch macht, richtet sich das Nähere zur Kompensation von Eingriffen nach Landesrecht, soweit dieses den vorstehenden Absätzen nicht widerspricht.
+
 (8) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft, dem Bundesministerium für Verkehr und digitale Infrastruktur und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung ohne Zustimmung des Bundesrates das Nähere zur Vermeidung von Beeinträchtigungen im Sinne von Absatz 1 Satz 1 sowie zur Kompensation von Eingriffen im Sinne von Absatz 7 Satz 1 zu regeln, soweit die Verordnung und Vorschriften dieses Kapitels ausschließlich durch die Bundesverwaltung, insbesondere bundeseigene Verwaltung oder bundesunmittelbare Körperschaften oder Anstalten des öffentlichen Rechts, ausgeführt werden. Die Rechtsverordnung ist bis zum 1. März 2020 dem Bundestag zuzuleiten. Sie kann durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit zugeleitet. Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit ist bei der Verkündung der Rechtsverordnung an den Beschluss gebunden. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang einer Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit zur Verkündung zugeleitet. Absatz 7 Satz 2 ist entsprechend anzuwenden.
+
+> (+++ § 15: Zur Anwendung vgl. § 56 Abs. 3 +++) (+++ § 15 Abs. 2 Satz 3: Zur Anwendung vgl. § 48 Abs. 8 WindSeeG +++) (+++ § 15 Abs. 2 Satz 3: Zur Anwendung vgl. § 5 Abs. 7 SeeAnlG +++) § 15 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 17 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2829) § 15 Abs. 2 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 6 Abs. 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 15 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 1 des Landesnaturschutzgesetzes (LNatschG) v. 24.2.2010 GVOBl. Schl.-H. S. 301, ber. S. 486), idF d. Art. 2 Nr. 1 Buchst. a G v. 13.7.2011 GVOBl. Schl.-H. S. 225 mWv 29.7.2011 (vgl. BGBl. I 2011, 1979) § 15 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 7 Abs. 1 Satz 1 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 15 Abs. 2 Satz 2 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 9 Abs. 3 Satz 1 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 15 Abs. 2 Satz 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 6 Nr. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 9 Abs. 6 Nr 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 11 Buchst. f G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1649) § 15 Abs. 2 Satz 3 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 7 Abs. 2 Satz 1 u. 2 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 15 Abs. 2 Satz 3 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 15 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 535) § 15 Abs. 2 Satz 5 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 15 Abs. 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 535) § 15 Abs. 3 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 9 Abs. 4 (ursprünglich Abs. 3) des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 11 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1658) § 15 Abs. 4 Satz 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 15 Abs. 3 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 535) § 15 Abs. 4 Satz 3 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 7 Abs. 2 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 15 Abs. 5 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) u. Abweichung durch § 11a Abs. 1 Satz 2 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 13 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1646); geänderte Abweichung durch § 9 Abs. 3 (ursprünglich Abs. 2) des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 4 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1649) § 15 Abs. 6 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 1 des Landesnaturschutzgesetzes (LNatschG) v. 24.2.2010 GVOBl. Schl.-H. S. 301, ber. S. 486), idF d. Art. 2 Nr. 1 Buchst. a G v. 13.7.2011 GVOBl. Schl.-H. S. 225 mWv 29.7.2011 (vgl. BGBl. I 2011, 1979) § 15 Abs. 6 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 7 Abs. 5 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 15 Abs. 6 Satz 2 u. 3 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 9 Abs. 4 Satz 2 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 15 Abs. 6 Satz 3 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 6 Abs. 1 Satz 1 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 15 Abs. 6 Satz 7 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 5 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 9 Abs. 5 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 11 Buchst. b u. e G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1650) § 15 Abs. 6 Satz 7 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 6 Abs. 1 Satz 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 15 Abs. 7 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 9 Abs. 7 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 11 Buchst. g G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1646) (bezeichnet als Abs. 7 Satz 1 u. 2); geänderte Abweichung durch § 9 Abs. 7 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 11 Buchst. b u. f G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1650) § 15 Abs. 7 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 8 Abs. 3 Satz 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl. S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 15 Abs. 7 Satz 1 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 6 Abs. 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 15 Abs. 7 Satz 1 Nr. 2 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 8 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 15 Abs. 8 idF d. G v. 13.5.2019 I 706: Bayern - Abweichung durch Art. 8 Abs. 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82; 2021 S 286, BayRS 791-1-U, dieser eingef. durch § 1 G v. 23.6.2021 GVBl. S. 352, BayRS 791-1-U mWv 3.6.2020 (vgl. BGBl. I 2021, 2870)
 
 ### § 16 — Bevorratung von Kompensationsmaßnahmen
 
@@ -359,6 +500,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 4. sie Programmen und Plänen nach den §§ 10 und 11 nicht widersprechen und
 
 5. eine Dokumentation des Ausgangszustands der Flächen vorliegt; Vorschriften der Länder zu den Anforderungen an die Dokumentation bleiben unberührt.
+
+Absatz 1 Satz 1 Nummer 3 ist nicht auf durchgeführte oder zugelassene Maßnahmen des Naturschutzes und der Landschaftspflege anzuwenden, die der Kompensation von zu erwartenden Eingriffen durch Maßnahmen des Küsten- oder Hochwasserschutzes dienen und durch Träger von Küsten- oder Hochwasserschutzvorhaben durchgeführt werden oder durchgeführt worden sind.
 
 (2) Die Bevorratung von vorgezogenen Ausgleichs- und Ersatzmaßnahmen mittels Ökokonten, Flächenpools oder anderer Maßnahmen, insbesondere die Erfassung, Bewertung oder Buchung vorgezogener Ausgleichs- und Ersatzmaßnahmen in Ökokonten, deren Genehmigungsbedürftigkeit und Handelbarkeit sowie der Übergang der Verantwortung nach § 15 Absatz 4 auf Dritte, die vorgezogene Ausgleichs- und Ersatzmaßnahmen durchführen, richtet sich nach Landesrecht. Im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels richtet sich die Bevorratung nach § 56a.
 
@@ -378,6 +521,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 2. die vorgesehenen Maßnahmen zur Vermeidung, zum Ausgleich und zum Ersatz der Beeinträchtigungen von Natur und Landschaft einschließlich Angaben zur tatsächlichen und rechtlichen Verfügbarkeit der für Ausgleich und Ersatz benötigten Flächen.
 
+Die zuständige Behörde kann die Vorlage von Gutachten verlangen, soweit dies zur Beurteilung der Auswirkungen des Eingriffs und der Ausgleichs- und Ersatzmaßnahmen erforderlich ist. Bei einem Eingriff, der auf Grund eines nach öffentlichem Recht vorgesehenen Fachplans vorgenommen werden soll, hat der Planungsträger die erforderlichen Angaben nach Satz 1 im Fachplan oder in einem landschaftspflegerischen Begleitplan in Text und Karte darzustellen. Dieser soll auch Angaben zu den zur Sicherung des Zusammenhangs des Netzes „Natura 2000“ notwendigen Maßnahmen nach § 34 Absatz 5 und zu vorgezogenen Ausgleichsmaßnahmen nach § 44 Absatz 5 enthalten, sofern diese Vorschriften für das Vorhaben von Belang sind. Der Begleitplan ist Bestandteil des Fachplans.
+
 (5) Die zuständige Behörde kann die Leistung einer Sicherheit bis zur Höhe der voraussichtlichen Kosten für die Ausgleichs- oder Ersatzmaßnahmen verlangen, soweit dies erforderlich ist, um die Erfüllung der Verpflichtungen nach § 15 zu gewährleisten. Auf Sicherheitsleistungen sind die §§ 232 bis 240 des Bürgerlichen Gesetzbuches anzuwenden.
 
 (6) Die Ausgleichs- und Ersatzmaßnahmen und die dafür in Anspruch genommenen Flächen werden in einem Kompensationsverzeichnis erfasst. Hierzu übermitteln die nach den Absätzen 1 und 3 zuständigen Behörden der für die Führung des Kompensationsverzeichnisses zuständigen Stelle die erforderlichen Angaben.
@@ -392,6 +537,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 (11) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Nähere zu dem in den Absätzen 1 bis 10 geregelten Verfahren einschließlich des Kompensationsverzeichnisses zu bestimmen. Sie können die Ermächtigung nach Satz 1 durch Rechtsverordnung auf andere Landesbehörden übertragen.
 
+> § 17 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 52 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 17 Abs. 1 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 9 Abs. 2 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 17 Abs. 1 u. 3 idF d. G v. 29.7.2009 I 2542 (iVm § 11 Abs. 1, 3 bis 7 des Landesnaturschutzgesetzes (LNatSchG SH v. 24.2.2010): Schleswig-Holstein - Abweichung durch § 36 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 36 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 36 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1650) § 17 Abs. 1 u. 3 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 12 Abs. 6 Satz 1 des Naturschutzausführungsgesetzes des Landes Mecklenburg-Vorpommern (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 17 Abs. 3 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 7 Abs. 1 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970), Abweichung aufgeh. durch Art. 1 Nr. 3 Buchst. a des Gesetzes zur Änderung des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz sowie weiterer Gesetze zum Naturschutzrecht vom 11. November 2020 Nds. GVBl. S. 444 mWv 4.12.2020 (vgl. BGBl. I 2021, 314) § 17 Abs. 3 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 6 Abs. 1 bis 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 17 Abs. 3 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 19 Abs. 3 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2829) § 17 Abs. 3 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 11 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. a G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 11 Abs. 2 neu des LNatSchG) (vgl. BGBl. I 2016, 1651) § 17 Abs. 3 Satz 3 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 7 Abs. 4 Satz 1 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 17 Abs. 3 Satz 3 u. 4 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 5 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 11 Abs. 5 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1658) § 17 Abs. 3 Satz 3 u. 4 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11a Abs. 2 Satz 1 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 13 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1646) § 17 Abs. 4 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 6 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 11 Abs. 6 Satz 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. c G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1659) § 17 Abs. 4 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11a Abs. 2 Satz 2 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 13 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1646) § 17 Abs. 4 Satz 1 Nr. 2 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 10 Abs. 1 des Landesnaturschutzgesetzes (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569, geändert durch Gesetz vom 15.1.2015 GVBl LSA S. 21, mWv 22.1.2015 (vgl. BGBl. I 2015, 183) § 17 Abs. 6 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 18 Abs. 2 Satz 2 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 17 Abs. 6 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 9 Satz 4 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 17 Abs. 7 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 17 Abs. 4 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 535) § 17 Abs. 8 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 9 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 11 Abs. 9 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 11 Abs. 7 neu des LNatSchG) (vgl. BGBl. I 2016, 1651) § 17 Abs. 8 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 10 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 11 Abs. 10 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b u. d G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 11 Abs. 10 neu des LNatSchG)(vgl. BGBl. I 2016, 1651) § 17 Abs. 9 Satz 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 10 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 11 Abs. 11 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b u. e G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1652) § 17 Abs. 11 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 5, 6, 9 u. 10 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 11 Abs. 5 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1659); Abweichung aufgeh. durch § 11 Abs. 6 Satz 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. c G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1659); geänderte Abweichung durch § 11 Abs. 9 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 11 Abs. 7 neu des LNatSchG) (vgl. BGBl. I 2016, 1651); geänderte Abweichung durch § 11 Abs. 10 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b u. d G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 11 Abs. 10 neu des LNatSchG)(vgl. BGBl. I 2016, 1651); geänderte Abweichung durch § 11 Abs. 11 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 12 Buchst. b u. e G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 11 Abs. 9 neu des LNatSchG)(vgl. BGBl. I 2016, 1652) § 17 Abs. 11 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 7 Abs. 3 bis 6 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2 2010 Nds. GVBl. S. 104 mWv 19.2.2010 (vgl. BGBl. I 2010, 970)
+
 ### § 18 — Verhältnis zum Baurecht
 
 (1) Sind auf Grund der Aufstellung, Änderung, Ergänzung oder Aufhebung von Bauleitplänen oder von Satzungen nach § 34 Absatz 4 Satz 1 Nummer 3 des Baugesetzbuches Eingriffe in Natur und Landschaft zu erwarten, ist über die Vermeidung, den Ausgleich und den Ersatz nach den Vorschriften des Baugesetzbuches zu entscheiden.
@@ -402,6 +549,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 (4) Ergeben sich bei Vorhaben nach § 34 des Baugesetzbuches im Rahmen der Herstellung des Benehmens nach Absatz 3 Anhaltspunkte dafür, dass das Vorhaben eine Schädigung im Sinne des § 19 Absatz 1 Satz 1 verursachen kann, ist dies auch dem Vorhabenträger mitzuteilen. Auf Antrag des Vorhabenträgers hat die für die Erteilung der Zulassung zuständige Behörde im Benehmen mit der für Naturschutz und Landschaftspflege zuständigen Behörde die Entscheidungen nach § 15 zu treffen, soweit sie der Vermeidung, dem Ausgleich oder dem Ersatz von Schädigungen nach § 19 Absatz 1 Satz 1 dienen; in diesen Fällen gilt § 19 Absatz 1 Satz 2. Im Übrigen bleibt Absatz 2 Satz 1 unberührt.
 
+> (+++ § 18 Abs. 2 u. 3: Zur Anwendung vgl. § 246e Abs. 3 BBauG +++) § 18 Abs. 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 11 Abs. 1 Satz 1 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 13 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1647)
+
 ### § 19 — Schäden an bestimmten Arten und natürlichen Lebensräumen
 
 (1) Eine Schädigung von Arten und natürlichen Lebensräumen im Sinne des Umweltschadensgesetzes ist jeder Schaden, der erhebliche nachteilige Auswirkungen auf die Erreichung oder Beibehaltung des günstigen Erhaltungszustands dieser Lebensräume oder Arten hat. Abweichend von Satz 1 liegt keine Schädigung vor bei zuvor ermittelten nachteiligen Auswirkungen von Tätigkeiten einer verantwortlichen Person, die von der zuständigen Behörde nach den §§ 34, 35, 45 Absatz 7 oder § 67 Absatz 2 oder, wenn eine solche Prüfung nicht erforderlich ist, nach § 15 oder auf Grund der Aufstellung eines Bebauungsplans nach § 30 oder § 33 des Baugesetzbuches genehmigt wurden oder zulässig sind.
@@ -411,6 +560,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 1. Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG oder
 
 2. den Anhängen II und IV der Richtlinie 92/43/EWG
+
+aufgeführt sind.
 
 (3) Natürliche Lebensräume im Sinne des Absatzes 1 sind die
 
@@ -472,11 +623,15 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 4. weitere Flächen und Elemente, einschließlich solcher des Nationalen Naturerbes, des Grünen Bandes sowie Teilen von Landschaftsschutzgebieten und Naturparken,
 
+wenn sie zur Erreichung des in Absatz 1 genannten Zieles geeignet sind.
+
 (4) Die erforderlichen Kernflächen, Verbindungsflächen und Verbindungselemente sind durch Erklärung zu geschützten Teilen von Natur und Landschaft im Sinne des § 20 Absatz 2, durch planungsrechtliche Festlegungen, durch langfristige vertragliche Vereinbarungen oder andere geeignete Maßnahmen rechtlich zu sichern, um den Biotopverbund dauerhaft zu gewährleisten.
 
 (5) Unbeschadet des § 30 sind die oberirdischen Gewässer einschließlich ihrer Randstreifen, Uferzonen und Auen als Lebensstätten und Biotope für natürlich vorkommende Tier- und Pflanzenarten zu erhalten. Sie sind so weiterzuentwickeln, dass sie ihre großräumige Vernetzungsfunktion auf Dauer erfüllen können.
 
 (6) Auf regionaler Ebene sind insbesondere in von der Landwirtschaft geprägten Landschaften zur Vernetzung von Biotopen erforderliche lineare und punktförmige Elemente, insbesondere Hecken und Feldraine sowie Trittsteinbiotope, zu erhalten und dort, wo sie nicht in ausreichendem Maße vorhanden sind, zu schaffen (Biotopvernetzung).
+
+> § 21 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 22 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 535) § 21 Abs. 5 Satz 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 9 Abs. 2 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93)
 
 ### § 22 — Erklärung zum geschützten Teil von Natur und Landschaft
 
@@ -490,6 +645,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 2. mit Vorgaben der Richtlinie 2001/42/EG des Europäischen Parlaments und des Rates vom 27. Juni 2001 über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme (ABl. L 197 vom 21.7.2001, S. 30) ganz oder teilweise unvereinbar sind, weil eine danach erforderliche Strategische Umweltprüfung nicht durchgeführt wurde,
 
+gelten fort, wenn sich die Unvereinbarkeit mit diesen Vorgaben aus einer Entscheidung des Gerichtshofes der Europäischen Union ergibt und soweit und solange nach der Entscheidung eine Fortgeltung zulässig ist. Die zur Beseitigung der Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG erforderlichen Handlungen müssen im Rahmen eines ergänzenden Verfahrens unverzüglich nachgeholt werden. Die Erklärung zur Unterschutzstellung muss, sofern sich infolge der nachgeholten Handlungen eine Erforderlichkeit dafür ergibt, angepasst werden. Für die Nachholung der erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 gelten die Bestimmungen dieses Gesetzes sowie des Gesetzes über die Umweltverträglichkeitsprüfung oder entsprechender landesrechtlicher Vorschriften entsprechend. Der Zeitraum, innerhalb dessen die erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 nachgeholt werden müssen, richtet sich nach der Entscheidung des Gerichtshofes der Europäischen Union und hat nur den Zeitraum zu umfassen, der zwingend notwendig ist, um Maßnahmen zu treffen, die die Beseitigung der Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG ermöglichen. Sind die erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 innerhalb der Frist nach Satz 5 nachgeholt, ist die Unvereinbarkeit mit den Vorgaben der Richtlinie 2001/42/EG geheilt. Sind die erforderlichen Handlungen nach Satz 2 und Anpassungen nach Satz 3 bei Ablauf der Frist nach Satz 5 nicht nachgeholt worden, tritt die Erklärung zur Unterschutzstellung außer Kraft.
+
 (2b) Absatz 2a findet auch Anwendung auf Erklärungen zur Unterschutzstellung nach der rahmenrechtlichen Vorschrift des § 22 Absatz 1 und 2 des Bundesnaturschutzgesetzes in der bis zum 28. Februar 2010 geltenden Fassung sowie nach ausfüllendem Landesrecht. Pläne zur Durchführung von Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen im Sinne des Absatzes 1 Satz 2 bleiben gültig.
 
 (2c) Die Absätze 2a und 2b gelten entsprechend für Erklärungen zur Unterschutzstellung, die mit den Vorgaben der Richtlinie 92/43/EWG unvereinbar sind, weil eine danach erforderliche Prüfung, Feststellung oder Maßnahme nicht durchgeführt wurde. Ist in den Fällen des Satzes 1 eine Fortgeltung des mit den Vorgaben des Rechts der Europäischen Union unvereinbaren Teiles der Erklärung zur Unterschutzstellung ausgeschlossen, finden insoweit die §§ 33 bis 36 Anwendung. Satz 2 gilt entsprechend, wenn die Erklärung zur Unterschutzstellung insgesamt unwirksam ist.
@@ -499,6 +656,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 (4) Geschützte Teile von Natur und Landschaft sind zu registrieren und zu kennzeichnen. Das Nähere richtet sich nach Landesrecht.
 
 (5) Die Erklärung zum Nationalpark oder Nationalen Naturmonument einschließlich ihrer Änderung ergeht im Benehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und dem Bundesministerium für Verkehr und digitale Infrastruktur.
+
+> § 22 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 54 Abs. 3 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 22 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 10 Abs. 1 Satz 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 22 Abs. 1 Satz 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 29 Abs. 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 536) § 22 Abs. 1 Satz 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 12 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 22 Abs. 1 Satz 3 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 28 Abs. 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 536) § 22 Abs. 3 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 26 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 536) § 22 Abs. 4 Satz 1 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 14 Abs. 10 Satz 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 22 Abs. 4 Satz 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 12 Abs. 1 Satz 1 u. 2 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93)
 
 ### § 23 — Naturschutzgebiete
 
@@ -520,6 +679,10 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 2. dies aus Gründen der Verkehrssicherheit oder anderer Interessen der öffentlichen Sicherheit erforderlich ist.
 
+Weitergehende Schutzvorschriften, insbesondere solche des § 41a und einer auf Grund von § 54 Absatz 4d erlassenen Rechtsverordnung sowie solche des Landesrechts, bleiben unberührt.
+
+> § 23 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 13 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 23 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 28 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 536) § 23 Abs. 2 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 13 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 13 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 18 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1652)
+
 ### § 24 — Nationalparke, Nationale Naturmonumente
 
 (1) Nationalparke sind rechtsverbindlich festgesetzte einheitlich zu schützende Gebiete, die
@@ -540,6 +703,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 2. wegen ihrer Seltenheit, Eigenart oder Schönheit
 
+von herausragender Bedeutung sind. Nationale Naturmonumente sind wie Naturschutzgebiete zu schützen.
+
 ### § 25 — Biosphärenreservate
 
 (1) Biosphärenreservate sind einheitlich zu schützende und zu entwickelnde Gebiete, die
@@ -557,6 +722,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 (3) Biosphärenreservate sind unter Berücksichtigung der durch die Großräumigkeit und Besiedlung gebotenen Ausnahmen über Kernzonen, Pflegezonen und Entwicklungszonen zu entwickeln und wie Naturschutzgebiete oder Landschaftsschutzgebiete zu schützen. § 23 Absatz 4 gilt in Kern- und Pflegezonen von Biosphärenreservaten entsprechend.
 
 (4) Biosphärenreservate können auch als Biosphärengebiete oder Biosphärenregionen bezeichnet werden.
+
+> § 25 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 14 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 25 Abs. 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 14 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 25 Abs. 1 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 20 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 25 Abs. 1 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 20 Satz 1 des Landesnaturschutzgesetzes (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569, geändert durch Gesetz vom 15.1.2015 GVBl LSA S. 21, mWv 22.1.2015 (vgl. BGBl. I 2015, 183) § 25 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 12 Abs. 6 Satz 2 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 25 Abs. 1 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 13 Abs. 2 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 160) § 25 Abs. 3 Satz 1 (früher Abs. 3 einziger Text) idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 14 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); jetzt Satz 1 gem. Art. 1 Nr. 9 G v. 18.8.2021 I 3908 mWv 1.3.2022
 
 ### § 26 — Landschaftsschutzgebiete
 
@@ -592,6 +759,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 (3) Naturparke sollen entsprechend ihren in Absatz 1 beschriebenen Zwecken unter Beachtung der Ziele des Naturschutzes und der Landschaftspflege geplant, gegliedert, erschlossen und weiterentwickelt werden.
 
+> § 27 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 16 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 16 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 20 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1652) § 27 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 15 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 27 Abs. 1 Nr. 2 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 20 Abs. 1 Satz 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 27 Abs. 1 Nr. 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 29 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 536)
+
 ### § 28 — Naturdenkmäler
 
 (1) Naturdenkmäler sind rechtsverbindlich festgesetzte Einzelschöpfungen der Natur oder entsprechende Flächen bis zu fünf Hektar, deren besonderer Schutz erforderlich ist
@@ -601,6 +770,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 2. wegen ihrer Seltenheit, Eigenart oder Schönheit.
 
 (2) Die Beseitigung des Naturdenkmals sowie alle Handlungen, die zu einer Zerstörung, Beschädigung oder Veränderung des Naturdenkmals führen können, sind nach Maßgabe näherer Bestimmungen verboten.
+
+> § 28 Abs. 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 17 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 28 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 10 Abs. 2 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 28 Abs. 1 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 21 Abs. 1 Nr. 2 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 28 Abs. 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 30 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 537) § 28 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 17 Abs. 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 28 Abs. 2 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 21 Abs. 2 Satz 1 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 28 Abs. 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 30 Abs. 2 Satz 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 537)
 
 ### § 29 — Geschützte Landschaftsbestandteile
 
@@ -614,9 +785,13 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 4. wegen ihrer Bedeutung als Lebensstätten bestimmter wild lebender Tier- und Pflanzenarten.
 
+Der Schutz kann sich für den Bereich eines Landes oder für Teile des Landes auf den gesamten Bestand an Alleen, einseitigen Baumreihen, Bäumen, Hecken oder anderen Landschaftsbestandteilen erstrecken.
+
 (2) Die Beseitigung des geschützten Landschaftsbestandteils sowie alle Handlungen, die zu einer Zerstörung, Beschädigung oder Veränderung des geschützten Landschaftsbestandteils führen können, sind nach Maßgabe näherer Bestimmungen verboten. Für den Fall der Bestandsminderung kann die Verpflichtung zu einer angemessenen und zumutbaren Ersatzpflanzung oder zur Leistung von Ersatz in Geld vorgesehen werden.
 
 (3) Vorschriften des Landesrechts über den gesetzlichen Schutz von Alleen bleiben unberührt.
+
+> § 29 Abs. 1 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 22 Abs. 1 Nr. 3 u. 5, Abs 2 u. Abs. 3 Satz 4 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 29 Abs. 1 Satz 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 31 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 537) § 29 Abs. 1 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 18 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 18 Abs. 1 Satz 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 21 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1659) § 29 Abs. 1 Satz 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 31 Abs. 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 537) § 29 Abs. 2 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 22 Abs. 2 u. Abs. 3 Satz 4 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 29 Abs. 2 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 26 Abs. 3 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2829) § 29 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 22 Abs. 4 Satz 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970), Abweichung aufgeh. durch Art. 1 Nr. 5 Buchst. d des Gesetzes zur Änderung des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz sowie weiterer Gesetze zum Naturschutzrecht vom 11. November 2020 Nds. GVBl. S. 444 mWv 4.12.2020 (vgl. BGBl. I 2021, 314) § 29 Abs. 2 Satz 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 18 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450)
 
 ### § 30 — Gesetzlich geschützte Biotope
 
@@ -638,6 +813,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 7. magere Flachland-Mähwiesen und Berg-Mähwiesen nach Anhang I der Richtlinie 92/43/EWG, Streuobstwiesen, Steinriegel und Trockenmauern.
 
+Die Verbote des Satzes 1 gelten auch für weitere von den Ländern gesetzlich geschützte Biotope. Satz 1 Nummer 5 gilt nicht für genutzte Höhlen- und Stollenbereiche sowie für Maßnahmen zur Verkehrssicherung von Höhlen und naturnahen Stollen. Satz 1 Nummer 7 gilt nicht für die Unterhaltung von Funktionsgrünland auf Flugbetriebsflächen.
+
 (3) Von den Verboten des Absatzes 2 kann auf Antrag eine Ausnahme zugelassen werden, wenn die Beeinträchtigungen ausgeglichen werden können.
 
 (4) Sind auf Grund der Aufstellung, Änderung oder Ergänzung von Bebauungsplänen Handlungen im Sinne des Absatzes 2 zu erwarten, kann auf Antrag der Gemeinde über eine erforderliche Ausnahme oder Befreiung von den Verboten des Absatzes 2 vor der Aufstellung des Bebauungsplans entschieden werden. Ist eine Ausnahme zugelassen oder eine Befreiung gewährt worden, bedarf es für die Durchführung eines im Übrigen zulässigen Vorhabens keiner weiteren Ausnahme oder Befreiung, wenn mit der Durchführung des Vorhabens innerhalb von sieben Jahren nach Inkrafttreten des Bebauungsplans begonnen wird.
@@ -650,6 +827,8 @@ Erhebliche Beeinträchtigungen von Natur und Landschaft sind vom Verursacher vor
 
 (8) Weiter gehende Schutzvorschriften einschließlich der Bestimmungen über Ausnahmen und Befreiungen sowie bestehende landesrechtliche Regelungen, die die in Absatz 2 Satz 1 Nummer 7 genannten Biotope betreffen, bleiben unberührt.
 
+> § 30 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch §§ 36 u. 52 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 30 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 14 Abs. 1 iVm Anlage des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 21 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 21 Abs. 2 Nr. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 23 Buchst. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1653) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 21 Abs. 7 neu des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 23 Buchst. e G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1647) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 20 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 22 Abs. 2 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 14 Abs. 1 iVm Anlage des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 23 Abs. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 15 Abs. 5 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 161) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 26 Abs. 3 u. 4 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 30 Abs. 2 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 15 Abs. 2 u. 3 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 30 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 24 Abs. 1 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 30 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 33 Abs. 4 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 537) § 30 Abs. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 33 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 538) § 30 Abs. 3 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 26 Abs. 3 u. 4 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 30 Abs. 3 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 15 Abs. 2 u. 3 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 30 Abs. 3 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 20 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 30 Abs. 3 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 23 Abs. 2, 3 u. 4 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 30 Abs. 3 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 16 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 30 Abs. 3 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 33 Abs. 3 Satz 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 538) § 30 Abs. 3 u. 4 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 14 Abs. 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 30 Abs. 5 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 21 Abs. 4 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 21 Abs. 4 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 23 Buchst. d G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1653) § 30 Abs. 5 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 22 Abs. 2 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 30 Abs. 5 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 14 Abs. 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 30 Abs. 5 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 23 Abs. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 30 Abs. 6 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 22 Abs. 2 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 30 Abs. 6 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 14 Abs. 3 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 30 Abs. 6 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 33 Abs. 5 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 538)
+
 ### § 30a — Ausbringung von Biozidprodukten
 
 Außerhalb geschlossener Räume ist in Naturschutzgebieten, Nationalparken, Nationalen Naturmonumenten, Kern- und Pflegezonen von Biosphärenreservaten, Naturdenkmälern sowie in gesetzlich geschützten Biotopen verboten:
@@ -657,6 +836,8 @@ Außerhalb geschlossener Räume ist in Naturschutzgebieten, Nationalparken, Nati
 1. der flächige Einsatz von Biozidprodukten der Produktart 18 (Insektizide, Akarizide und Produkte gegen andere Arthropoden) des Anhangs V der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1; L 303 vom 20.11.2015, S. 109; L 280 vom 28.10.2017, S. 57), die zuletzt durch die Delegierte Verordnung (EU) 2019/1825 (ABl. L 279 vom 31.10.2019, S. 19) geändert worden ist,
 
 2. das Auftragen von Biozidprodukten der Produktart 8 (Holzschutzmittel) des Anhangs V der Verordnung (EU) Nr. 528/2012 durch Spritzen oder Sprühen.
+
+Die für Naturschutz und Landschaftspflege zuständige Behörde kann im Einzelfall auf Antrag Ausnahmen von dem Verbot des Satzes 1 Nummer 1 zulassen, soweit dies zum Schutz der Gesundheit von Mensch und Tier erforderlich ist. Die Länder können unter den Voraussetzungen nach Satz 2 Ausnahmen für bestimmte Fallgruppen auch in der Erklärung im Sinne von § 22 Absatz 1 zulassen. § 34 und weitergehende Schutzvorschriften des Landesrechts sowie Maßnahmen zur Bekämpfung von Gesundheitsschädlingen nach den Vorschriften des Infektionsschutzgesetzes vom 20. Juli 2000 (BGBl. I S. 1045), das zuletzt durch Artikel 1 des Gesetzes vom 28. Mai 2021 (BGBl. I S. 1174) geändert worden ist, in der jeweils geltenden Fassung oder nach den auf der Grundlage des Infektionsschutzgesetzes erlassenen Verordnungen der Länder bleiben unberührt.
 
 ## Abschnitt 2: Netz „Natura 2000“
 
@@ -680,6 +861,8 @@ Der Bund und die Länder erfüllen die sich aus den Richtlinien 92/43/EWG und 20
 
 (7) Für Schutzerklärungen im Sinne der Absätze 2 und 3, für den Schutz nach anderen Rechtsvorschriften im Sinne von Absatz 4 sowie für Pläne im Sinne von Absatz 5 gilt § 22 Absatz 2a bis 2c entsprechend. Dies gilt auch für Schutzerklärungen nach § 33 Absatz 2 bis 4 des Bundesnaturschutzgesetzes in der bis zum 28. Februar 2010 geltenden Fassung.
 
+> § 32 Abs. 2 bis 4 idF d. G v. 29.7.2009 I 2542: Hessen - Abweichung durch § 14 Abs. 2 u. 3 des Hessischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (HAGBNatSchG) v. 20.12.2010 GVBl. I S. 629 mWv 29.12.2010 (vgl. BGBl. I 2011, 663) § 32 Abs. 3 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 36 Abs. 2 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 538) § 32 Abs. 4 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 23 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 32 Abs. 4 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 20 Abs. 2 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 32 Abs. 5 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 27 Abs. 1 Satz 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (ohne Mitteilung daher ohne Fundstelle im BGBl.); geänderte Abweichung durch § 27 Abs. 1 Satz 3 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 28 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1653) § 32 Abs. 5 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 36 Abs. 6 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 538)
+
 ### § 33 — Allgemeine Schutzvorschriften
 
 (1) Alle Veränderungen und Störungen, die zu einer erheblichen Beeinträchtigung eines Natura 2000-Gebiets in seinen für die Erhaltungsziele oder den Schutzzweck maßgeblichen Bestandteilen führen können, sind unzulässig. Die für Naturschutz und Landschaftspflege zuständige Behörde kann unter den Voraussetzungen des § 34 Absatz 3 bis 5 Ausnahmen von dem Verbot des Satzes 1 sowie von Verboten im Sinne des § 32 Absatz 3 zulassen.
@@ -690,7 +873,11 @@ Der Bund und die Länder erfüllen die sich aus den Richtlinien 92/43/EWG und 20
 
 2. zur untertägigen Ablagerung von Lagerstättenwasser, das bei Maßnahmen nach Nummer 1 anfällt.
 
+§ 34 findet insoweit keine Anwendung.
+
 (2) Bei einem Gebiet im Sinne des Artikels 5 Absatz 1 der Richtlinie 92/43/EWG gilt während der Konzertierungsphase bis zur Beschlussfassung des Rates Absatz 1 Satz 1 im Hinblick auf die in ihm vorkommenden prioritären natürlichen Lebensraumtypen und prioritären Arten entsprechend. Die §§ 34 und 36 finden keine Anwendung.
+
+> § 33 Abs. 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 24 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 24 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 25 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1654) § 33 Abs. 1 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 34 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2830) § 33 Abs. 1 Satz 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 37 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 539)
 
 ### § 34 — Verträglichkeit und Unzulässigkeit von Projekten; Ausnahmen
 
@@ -714,6 +901,8 @@ Der Bund und die Länder erfüllen die sich aus den Richtlinien 92/43/EWG und 20
 
 (8) Die Absätze 1 bis 7 gelten mit Ausnahme von Bebauungsplänen, die eine Planfeststellung ersetzen, nicht für Vorhaben im Sinne des § 29 des Baugesetzbuches in Gebieten mit Bebauungsplänen nach § 30 des Baugesetzbuches und während der Planaufstellung nach § 33 des Baugesetzbuches.
 
+> § 34 Abs. 1 Satz 2 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 21 Abs. 6 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 34 Abs. 6 Satz 1 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 38 Abs. 4 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 539)
+
 ### § 35 — Gentechnisch veränderte Organismen
 
 Auf
@@ -722,6 +911,10 @@ Auf
 
 2. die land-, forst- und fischereiwirtschaftliche Nutzung von rechtmäßig in Verkehr gebrachten Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, sowie den sonstigen, insbesondere auch nicht erwerbswirtschaftlichen, Umgang mit solchen Produkten, der in seinen Auswirkungen den vorgenannten Handlungen vergleichbar ist, innerhalb eines Natura 2000-Gebiets
 
+ist § 34 Absatz 1 und 2 entsprechend anzuwenden.
+
+> § 35 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 21 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 35 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch § 19 des Landesnaturschutzgesetzes (LNatschG) v. 6.10.2015 GVBl. S. 283 mWv 16.10.2015 (vgl. BGBl. I 2016, 158) § 35 idF d. G v. 29.7.2009 I 2542: Nordrhein-Westfalen - Abweichung durch § 54 Abs. 1 des Landesnaturschutzgesetzes idF d. Bek. v. 21.7.2000 GV. NRW. S. 568, das durch G v. 15.11.216 GV. NRW. S. 934 neu gefasst wurde mWv 25.11.2016 (vgl. BGBl. I 2017, 3285) § 35 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 17 Abs. 1 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 161) § 35 Nr. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 26 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 27 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1647) § 35 Nr. 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 35 Abs. 5 und 6 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 539)
+
 ### § 36 — Pläne
 
 Auf
@@ -729,6 +922,8 @@ Auf
 1. Linienbestimmungen nach § 16 des Bundesfernstraßengesetzes und § 13 des Bundeswasserstraßengesetzes sowie
 
 2. Pläne, die bei behördlichen Entscheidungen zu beachten oder zu berücksichtigen sind
+
+ist § 34 Absatz 1 bis 5 entsprechend anzuwenden. Bei Raumordnungsplänen im Sinne des § 3 Absatz 1 Nummer 7 des Raumordnungsgesetzes und bei Bauleitplänen und Satzungen nach § 34 Absatz 4 Satz 1 Nummer 3 des Baugesetzbuches findet § 34 Absatz 1 Satz 1 keine Anwendung.
 
 ## Abschnitt 1: Allgemeine Vorschriften
 
@@ -741,6 +936,8 @@ Auf
 2. den Schutz der Lebensstätten und Biotope der wild lebenden Tier- und Pflanzenarten sowie
 
 3. die Wiederansiedlung von Tieren und Pflanzen verdrängter wild lebender Arten in geeigneten Biotopen innerhalb ihres natürlichen Verbreitungsgebiets.
+
+(2) Die Vorschriften des Pflanzenschutzrechts, des Tierschutzrechts, des Seuchenrechts sowie des Forst-,Jagd- und Fischereirechts bleiben von den Vorschriften dieses Kapitels und den auf Grund dieses Kapitels erlassenen Rechtsvorschriften unberührt. Soweit in jagd- oder fischereirechtlichen Vorschriften keine besonderen Bestimmungen zum Schutz und zur Pflege der betreffenden Arten bestehen oder erlassen werden, sind vorbehaltlich der Rechte der Jagdausübungs- oder Fischereiberechtigten die Vorschriften dieses Kapitels und die auf Grund dieses Kapitels erlassenen Rechtsvorschriften anzuwenden.
 
 ### § 38 — Allgemeine Vorschriften für den Arten-, Lebensstätten- und Biotopschutz
 
@@ -780,6 +977,24 @@ Auf
 
 4. ständig wasserführende Gräben unter Einsatz von Grabenfräsen zu räumen, wenn dadurch der Naturhaushalt, insbesondere die Tierwelt erheblich beeinträchtigt wird.
 
+Die Verbote des Satzes 1 Nummer 1 bis 3 gelten nicht für
+
+1. behördlich angeordnete Maßnahmen,
+
+2. Maßnahmen, die im öffentlichen Interesse nicht auf andere Weise oder zu anderer Zeit durchgeführt werden können, wenn sie
+
+a) behördlich durchgeführt werden,
+
+b) behördlich zugelassen sind oder
+
+c) der Gewährleistung der Verkehrssicherheit dienen,
+
+3. nach § 15 zulässige Eingriffe in Natur und Landschaft,
+
+4. zulässige Bauvorhaben, wenn nur geringfügiger Gehölzbewuchs zur Verwirklichung der Baumaßnahmen beseitigt werden muss.
+
+Die Landesregierungen werden ermächtigt, durch Rechtsverordnung bei den Verboten des Satzes 1 Nummer 2 und 3 für den Bereich eines Landes oder für Teile des Landes erweiterte Verbotszeiträume vorzusehen und den Verbotszeitraum aus klimatischen Gründen um bis zu zwei Wochen zu verschieben. Sie können die Ermächtigung nach Satz 3 durch Rechtsverordnung auf andere Landesbehörden übertragen.
+
 (6) Es ist verboten, Höhlen, Stollen, Erdkeller oder ähnliche Räume, die als Winterquartier von Fledermäusen dienen, in der Zeit vom 1. Oktober bis zum 31. März aufzusuchen; dies gilt nicht zur Durchführung unaufschiebbarer und nur geringfügig störender Handlungen sowie für touristisch erschlossene oder stark genutzte Bereiche.
 
 (7) Weiter gehende Schutzvorschriften insbesondere des Kapitels 4 und des Abschnitts 3 des Kapitels 5 einschließlich der Bestimmungen über Ausnahmen und Befreiungen bleiben unberührt.
@@ -790,11 +1005,17 @@ Auf
 
 1. der Anbau von Pflanzen in der Land- und Forstwirtschaft,
 
-2. der Einsatz von Tieren zum Zweck des biologischen Pflanzenschutzes a)der Arten, die in dem betreffenden Gebiet in freier Natur in den letzten 100 Jahren vorkommen oder vorkamen,b)anderer Arten, sofern der Einsatz einer pflanzenschutzrechtlichen Genehmigung bedarf, bei der die Belange des Artenschutzes berücksichtigt sind, der Arten, die in dem betreffenden Gebiet in freier Natur in den letzten 100 Jahren vorkommen oder vorkamen, anderer Arten, sofern der Einsatz einer pflanzenschutzrechtlichen Genehmigung bedarf, bei der die Belange des Artenschutzes berücksichtigt sind,
+2. der Einsatz von Tieren zum Zweck des biologischen Pflanzenschutzes
+
+a) der Arten, die in dem betreffenden Gebiet in freier Natur in den letzten 100 Jahren vorkommen oder vorkamen,
+
+b) anderer Arten, sofern der Einsatz einer pflanzenschutzrechtlichen Genehmigung bedarf, bei der die Belange des Artenschutzes berücksichtigt sind,
 
 3. das Ansiedeln von Tieren, die dem Jagd- oder Fischereirecht unterliegen, sofern die Art in dem betreffenden Gebiet in freier Natur in den letzten 100 Jahren vorkommt oder vorkam,
 
 4. das Ausbringen von Gehölzen und Saatgut außerhalb ihrer Vorkommensgebiete bis einschließlich 1. März 2020; bis zu diesem Zeitpunkt sollen in der freien Natur Gehölze und Saatgut vorzugsweise nur innerhalb ihrer Vorkommensgebiete ausgebracht werden.
+
+Artikel 22 der Richtlinie 92/43/EWG sowie die Vorschriften der Verordnung (EU) Nr. 1143/2014 sind zu beachten.
 
 (2) Genehmigungen nach Absatz 1 werden bei im Inland noch nicht vorkommenden Arten vom Bundesamt für Naturschutz erteilt.
 
@@ -807,6 +1028,8 @@ Auf
 1. sicherzustellen, dass die Vorschriften der Verordnung (EU) Nr. 1143/2014, dieses Kapitels und der auf ihrer Grundlage erlassenen Rechtsvorschriften in Bezug auf invasive Arten eingehalten werden und um
 
 2. die Einbringung oder Ausbreitung von invasiven Arten zu verhindern oder zu minimieren.
+
+Soweit Maßnahmen nach Satz 1 Nummer 2 in der freien Natur invasive und entweder dem Jagdrecht unterliegende oder andere Arten betreffen, bei denen die Maßnahmen im Rahmen des Jagdschutzes durchgeführt werden können, werden sie im Einvernehmen mit den nach Landesrecht für Jagd zuständigen Behörden unbeschadet des fortbestehenden Jagdrechts nach den §§ 1, 2 und 23 des Bundesjagdgesetzes festgelegt. Maßnahmen mit jagdlichen Mitteln sind im Einvernehmen mit den Jagdausübungsberechtigten, Maßnahmen ohne Einsatz jagdlicher Mittel mit Rücksicht auf deren berechtigte Interessen durchzuführen. Soweit Maßnahmen nach Satz 1 Nummer 2 in der freien Natur dem Fischereirecht unterliegende invasive Arten betreffen, werden sie im Einvernehmen mit den nach Landesrecht für Fischerei zuständigen Behörden festgelegt. Maßnahmen mit fischereilichen Mitteln sind im Einvernehmen mit dem Fischereiausübungsberechtigten, Maßnahmen ohne Einsatz fischereilicher Mittel mit Rücksicht auf deren berechtigte Interessen durchzuführen. Bei Gefahr im Verzug bedarf es des Einvernehmens nach den Sätzen 2 bis 5 nicht.
 
 (2) Liegen Anhaltspunkte für das Vorhandensein einer invasiven Art vor, sind Eigentümer und Inhaber der tatsächlichen Gewalt verpflichtet, eine Untersuchung von Gegenständen, Substraten, Transportmitteln, Anlagen, Grundstücken, Gebäuden oder Räumen im Hinblick auf das Vorhandensein invasiver Arten zu dulden.
 
@@ -890,7 +1113,13 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 6. die Aufklärung und das Bewusstsein der Öffentlichkeit in Bezug auf den Erhalt der biologischen Vielfalt gefördert wird, insbesondere durch Informationen über die zur Schau gestellten Arten und ihre natürlichen Biotope,
 
-7. sich der Zoo beteiligt an a)Forschungen, die zur Erhaltung der Arten beitragen, einschließlich des Austausches von Informationen über die Arterhaltung, oderb)der Aufzucht in Gefangenschaft, der Bestandserneuerung und der Wiederansiedlung von Arten in ihren Biotopen oderc)der Ausbildung in erhaltungsspezifischen Kenntnissen und Fähigkeiten. Forschungen, die zur Erhaltung der Arten beitragen, einschließlich des Austausches von Informationen über die Arterhaltung, oder der Aufzucht in Gefangenschaft, der Bestandserneuerung und der Wiederansiedlung von Arten in ihren Biotopen oder der Ausbildung in erhaltungsspezifischen Kenntnissen und Fähigkeiten.
+7. sich der Zoo beteiligt an
+
+a) Forschungen, die zur Erhaltung der Arten beitragen, einschließlich des Austausches von Informationen über die Arterhaltung, oder
+
+b) der Aufzucht in Gefangenschaft, der Bestandserneuerung und der Wiederansiedlung von Arten in ihren Biotopen oder
+
+c) der Ausbildung in erhaltungsspezifischen Kenntnissen und Fähigkeiten.
 
 (4) Die Genehmigung nach Absatz 2 ist zu erteilen, wenn
 
@@ -901,6 +1130,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 3. keine Tatsachen vorliegen, aus denen sich Bedenken gegen die Zuverlässigkeit des Betreibers sowie der für die Leitung des Zoos verantwortlichen Personen ergeben sowie
 
 4. andere öffentlich-rechtliche Vorschriften der Errichtung und dem Betrieb des Zoos nicht entgegenstehen.
+
+Die Genehmigung kann mit Nebenbestimmungen versehen werden; insbesondere kann eine Sicherheitsleistung für die ordnungsgemäße Auflösung des Zoos und die Wiederherstellung des früheren Zustands verlangt werden.
 
 (5) Die Länder können vorsehen, dass die in Absatz 2 Satz 1 vorgesehene Genehmigung die Erlaubnis nach § 11 Absatz 1 Satz 1 Nummer 2a und 3 Buchstabe d des Tierschutzgesetzes einschließt.
 
@@ -934,6 +1165,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 (5) Weiter gehende Vorschriften der Länder bleiben unberührt.
 
+> § 43 idF d. G v. 29.7.2009 I 2542: Nordrhein-Westfalen - Abweichung durch § 56 Abs. 1 des Landesnaturschutzgesetzes idF d. Bek. v. 21.7.2000 GV. NRW. S. 568, das durch G v. 15.11.216 GV. NRW. S. 934 neu gefasst wurde mWv 25.11.2016 (vgl. BGBl. I 2017, 3285) § 43 Abs. 3 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 28 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 28 Abs. 1 u. 2 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 30 Buchst. a u. b G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1654)
+
 ## Abschnitt 3: Besonderer Artenschutz
 
 ### § 44 — Vorschriften für besonders geschützte und bestimmte andere Tier- und Pflanzenarten
@@ -948,11 +1181,23 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 4. wild lebende Pflanzen der besonders geschützten Arten oder ihre Entwicklungsformen aus der Natur zu entnehmen, sie oder ihre Standorte zu beschädigen oder zu zerstören
 
+(Zugriffsverbote).
+
 (2) Es ist ferner verboten,
 
-1. Tiere und Pflanzen der besonders geschützten Arten in Besitz oder Gewahrsam zu nehmen, in Besitz oder Gewahrsam zu haben oder zu be- oder verarbeiten (Besitzverbote),
+1. Tiere und Pflanzen der besonders geschützten Arten in Besitz oder Gewahrsam zu nehmen, in Besitz oder Gewahrsam zu haben oder zu be- oder verarbeiten
 
-2. Tiere und Pflanzen der besonders geschützten Arten im Sinne des § 7 Absatz 2 Nummer 13 Buchstabe b und c a)zu verkaufen, zu kaufen, zum Verkauf oder Kauf anzubieten, zum Verkauf vorrätig zu halten oder zu befördern, zu tauschen oder entgeltlich zum Gebrauch oder zur Nutzung zu überlassen,b)zu kommerziellen Zwecken zu erwerben, zur Schau zu stellen oder auf andere Weise zu verwenden(Vermarktungsverbote). zu verkaufen, zu kaufen, zum Verkauf oder Kauf anzubieten, zum Verkauf vorrätig zu halten oder zu befördern, zu tauschen oder entgeltlich zum Gebrauch oder zur Nutzung zu überlassen, zu kommerziellen Zwecken zu erwerben, zur Schau zu stellen oder auf andere Weise zu verwenden
+(Besitzverbote),
+
+2. Tiere und Pflanzen der besonders geschützten Arten im Sinne des § 7 Absatz 2 Nummer 13 Buchstabe b und c
+
+a) zu verkaufen, zu kaufen, zum Verkauf oder Kauf anzubieten, zum Verkauf vorrätig zu halten oder zu befördern, zu tauschen oder entgeltlich zum Gebrauch oder zur Nutzung zu überlassen,
+
+b) zu kommerziellen Zwecken zu erwerben, zur Schau zu stellen oder auf andere Weise zu verwenden
+
+(Vermarktungsverbote).
+
+Artikel 9 der Verordnung (EG) Nr. 338/97 bleibt unberührt.
 
 (3) Die Besitz- und Vermarktungsverbote gelten auch für Waren im Sinne des Anhangs der Richtlinie 83/129/EWG, die entgegen den Artikeln 1 und 3 dieser Richtlinie nach dem 30. September 1983 in die Gemeinschaft gelangt sind.
 
@@ -966,15 +1211,23 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 3. das Verbot nach Absatz 1 Nummer 3 nicht vor, wenn die ökologische Funktion der von dem Eingriff oder Vorhaben betroffenen Fortpflanzungs- und Ruhestätten im räumlichen Zusammenhang weiterhin erfüllt wird.
 
+Soweit erforderlich, können auch vorgezogene Ausgleichsmaßnahmen festgelegt werden. Für Standorte wild lebender Pflanzen der in Anhang IV Buchstabe b der Richtlinie 92/43/EWG aufgeführten Arten gelten die Sätze 2 und 3 entsprechend. Sind andere besonders geschützte Arten betroffen, liegt bei Handlungen zur Durchführung eines Eingriffs oder Vorhabens kein Verstoß gegen die Zugriffs-, Besitz- und Vermarktungsverbote vor.
+
 (6) Die Zugriffs- und Besitzverbote gelten nicht für Handlungen zur Vorbereitung gesetzlich vorgeschriebener Prüfungen, die von fachkundigen Personen unter größtmöglicher Schonung der untersuchten Exemplare und der übrigen Tier- und Pflanzenwelt im notwendigen Umfang vorgenommen werden. Die Anzahl der verletzten oder getöteten Exemplare von europäischen Vogelarten und Arten der in Anhang IV Buchstabe a der Richtlinie 92/43/EWG aufgeführten Tierarten ist von der fachkundigen Person der für Naturschutz und Landschaftspflege zuständigen Behörde jährlich mitzuteilen.
 
 ### § 45 — Ausnahmen; Ermächtigung zum Erlass von Rechtsverordnungen
 
 (1) Von den Besitzverboten sind, soweit sich aus einer Rechtsverordnung nach § 54 Absatz 5 nichts anderes ergibt, ausgenommen
 
-1. Tiere und Pflanzen der besonders geschützten Arten, die rechtmäßig a)in der Gemeinschaft gezüchtet und nicht herrenlos geworden sind, durch künstliche Vermehrung gewonnen oder aus der Natur entnommen worden sind,b)aus Drittstaaten in die Gemeinschaft gelangt sind, in der Gemeinschaft gezüchtet und nicht herrenlos geworden sind, durch künstliche Vermehrung gewonnen oder aus der Natur entnommen worden sind, aus Drittstaaten in die Gemeinschaft gelangt sind,
+1. Tiere und Pflanzen der besonders geschützten Arten, die rechtmäßig
+
+a) in der Gemeinschaft gezüchtet und nicht herrenlos geworden sind, durch künstliche Vermehrung gewonnen oder aus der Natur entnommen worden sind,
+
+b) aus Drittstaaten in die Gemeinschaft gelangt sind,
 
 2. Tiere und Pflanzen der Arten, die in einer Rechtsverordnung nach § 54 Absatz 4 aufgeführt und vor ihrer Aufnahme in die Rechtsverordnung rechtmäßig in der Gemeinschaft erworben worden sind.
+
+Satz 1 Nummer 1 Buchstabe b gilt nicht für Tiere und Pflanzen der Arten im Sinne des § 7 Absatz 2 Nummer 13 Buchstabe b, die nach dem 3. April 2002 ohne eine Ausnahme oder Befreiung nach § 43 Absatz 8 Satz 2 oder § 62 des Bundesnaturschutzgesetzes in der bis zum 1. März 2010 geltenden Fassung oder nach dem 1. März 2010 ohne eine Ausnahme nach Absatz 8 aus einem Drittstaat unmittelbar in das Inland gelangt sind. Abweichend von Satz 2 dürfen tote Vögel von europäischen Vogelarten im Sinne des § 7 Absatz 2 Nummer 13 Buchstabe b Doppelbuchstabe bb, soweit diese nach § 2 Absatz 1 des Bundesjagdgesetzes dem Jagdrecht unterliegen, zum persönlichen Gebrauch oder als Hausrat ohne eine Ausnahme oder Befreiung aus einem Drittstaat unmittelbar in das Inland verbracht werden.
 
 (2) Soweit nach Absatz 1 Tiere und Pflanzen der besonders geschützten Arten keinen Besitzverboten unterliegen, sind sie auch von den Vermarktungsverboten ausgenommen. Dies gilt vorbehaltlich einer Rechtsverordnung nach § 54 Absatz 5 nicht für aus der Natur entnommene
 
@@ -1008,6 +1261,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 5. aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses einschließlich solcher sozialer oder wirtschaftlicher Art.
 
+Eine Ausnahme darf nur zugelassen werden, wenn zumutbare Alternativen nicht gegeben sind und sich der Erhaltungszustand der Populationen einer Art nicht verschlechtert, soweit nicht Artikel 16 Absatz 1 der Richtlinie 92/43/EWG weiter gehende Anforderungen enthält. Artikel 16 Absatz 3 der Richtlinie 92/43/EWG und Artikel 9 Absatz 2 der Richtlinie 2009/147/EG sind zu beachten. Die Landesregierungen können Ausnahmen auch allgemein durch Rechtsverordnung zulassen. Sie können die Ermächtigung nach Satz 4 durch Rechtsverordnung auf andere Landesbehörden übertragen.
+
 (8) Das Bundesamt für Naturschutz kann im Fall des Verbringens aus dem Ausland von den Verboten des § 44 unter den Voraussetzungen des Absatzes 7 Satz 2 und 3 im Einzelfall weitere Ausnahmen zulassen, um unter kontrollierten Bedingungen und in beschränktem Ausmaß eine vernünftige Nutzung von Tieren und Pflanzen bestimmter Arten im Sinne des § 7 Absatz 2 Nummer 13 Buchstabe b sowie für gezüchtete und künstlich vermehrte Tiere oder Pflanzen dieser Arten zu ermöglichen.
 
 > (+++ § 45 Abs. 5: Zur Anwendung vgl. § 45a Abs. 1 Satz 3 +++)
@@ -1032,6 +1287,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 2. die signifikante Risikoerhöhung, die aus der erhöhten Aufenthaltswahrscheinlichkeit folgt, kann nicht durch fachlich anerkannte Schutzmaßnahmen hinreichend verringert werden.
 
+Zur Feststellung des Vorliegens eines Brutplatzes nach Satz 1 sind behördliche Kataster und behördliche Datenbanken heranzuziehen; Kartierungen durch den Vorhabenträger sind nicht erforderlich.
+
 (5) Liegt zwischen dem Brutplatz einer Brutvogelart und der Windenergieanlage ein Abstand, der größer als der in Anlage 1 Abschnitt 1 für diese Brutvogelart festgelegte erweiterte Prüfbereich ist, so ist das Tötungs- und Verletzungsrisiko der den Brutplatz nutzenden Exemplare nicht signifikant erhöht; Schutzmaßnahmen sind insoweit nicht erforderlich.
 
 (6) Fachlich anerkannte Schutzmaßnahmen für die in Anlage 1 Abschnitt 1 genannten Brutvogelarten sind insbesondere die in Anlage 1 Abschnitt 2 genannten Schutzmaßnahmen. Die Anordnung von Schutzmaßnahmen, die die Abschaltung von Windenergieanlagen betreffen, gilt unter Berücksichtigung weiterer Schutzmaßnahmen auch für andere besonders geschützte Arten als unzumutbar, soweit sie den Jahresenergieertrag verringern
@@ -1040,13 +1297,21 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 2. im Übrigen um mehr als 6 Prozent.
 
+Die Berechnung nach Satz 2 erfolgt nach Anlage 2. Dabei werden Investitionskosten für Schutzmaßnahmen ab 17 000 Euro je Megawatt angerechnet. Schutzmaßnahmen, die im Sinne des Satzes 2 als unzumutbar gelten, können auf Verlangen des Trägers des Vorhabens angeordnet werden.
+
 (7) Nisthilfen für kollisionsgefährdete Vogel- und Fledermausarten dürfen in einem Umkreis von 1 500 Metern um errichtete Windenergieanlagen sowie innerhalb von Gebieten, die in einem Raumordnungsplan oder in einem Flächennutzungsplan für die Windenergienutzung ausgewiesen sind, nicht angebracht werden.
 
 (8) § 45 Absatz 7 gilt im Hinblick auf den Betrieb von Windenergieanlagen mit der Maßgabe, dass
 
 1. der Betrieb von Windenergieanlagen im überragenden öffentlichen Interesse liegt und der öffentlichen Sicherheit dient,
 
-2. bei einem Gebiet, das für die Windenergie ausgewiesen ist a)in einem Raumordnungsplan oderb)unter Berücksichtigung artenschutzrechtlicher Belange in einem Flächennutzungsplan,Standortalternativen außerhalb dieses Gebietes in der Regel nicht im Sinne des § 45 Absatz 7 Satz 2 zumutbar sind, bis gemäß § 5 des Windenergieflächenbedarfsgesetzes festgestellt wurde, dass das jeweilige Land den Flächenbeitragswert nach Anlage 1 Spalte 2 des Windenergieflächenbedarfsgesetzes oder der jeweilige regionale oder kommunale Planungsträger ein daraus abgeleitetes Teilflächenziel erreicht hat, in einem Raumordnungsplan oder unter Berücksichtigung artenschutzrechtlicher Belange in einem Flächennutzungsplan,
+2. bei einem Gebiet, das für die Windenergie ausgewiesen ist
+
+a) in einem Raumordnungsplan oder
+
+b) unter Berücksichtigung artenschutzrechtlicher Belange in einem Flächennutzungsplan,
+
+Standortalternativen außerhalb dieses Gebietes in der Regel nicht im Sinne des § 45 Absatz 7 Satz 2 zumutbar sind, bis gemäß § 5 des Windenergieflächenbedarfsgesetzes festgestellt wurde, dass das jeweilige Land den Flächenbeitragswert nach Anlage 1 Spalte 2 des Windenergieflächenbedarfsgesetzes oder der jeweilige regionale oder kommunale Planungsträger ein daraus abgeleitetes Teilflächenziel erreicht hat,
 
 3. bei einem Standort, der nicht in einem Gebiet im Sinne der Nummer 2 Buchstabe a oder b liegt, Standortalternativen außerhalb eines Radius von 20 Kilometern nicht nach § 45 Absatz 7 Satz 2 zumutbar sind, es sei denn, der vorgesehene Standort liegt in einem Natura 2000-Gebiet mit kollisionsgefährdeten oder störungsempfindlichen Vogel- oder Fledermausarten,
 
@@ -1062,6 +1327,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 2. im Übrigen um höchstens 4 Prozent.
 
+Die Berechnung nach Satz 1 erfolgt nach Anlage 2. Dabei werden Investitionskosten für Schutzmaßnahmen ab 17 000 Euro je Megawatt angerechnet.
+
 ### § 45c — Repowering von Windenergieanlagen an Land
 
 (1) Die nachfolgenden Absätze gelten für Vorhaben zur Modernisierung von Windenergieanlagen an Land nach § 16b Absatz 1 und 2 des Bundes-Immissionsschutzgesetzes.
@@ -1075,6 +1342,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 3. die Berücksichtigung der Belange des Artenschutzes zum Zeitpunkt der Genehmigung und
 
 4. die durchgeführten Schutzmaßnahmen.
+
+Soweit die Auswirkungen der Neuanlagen unter Berücksichtigung der gebotenen, fachlich anerkannten Schutzmaßnahmen geringer als oder gleich sind wie die der Bestandsanlagen, ist davon auszugehen, dass die Signifikanzschwelle in der Regel nicht überschritten ist, es sei denn, der Standort liegt in einem Natura 2000-Gebiet mit kollisionsgefährdeten oder störungsempfindlichen Vogel- oder Fledermausarten.
 
 (3) Bei der Festsetzung einer Kompensation aufgrund einer Beeinträchtigung des Landschaftsbildes ist die Kompensation abzuziehen, die für die zu ersetzende Bestandsanlage bereits geleistet worden ist.
 
@@ -1096,6 +1365,8 @@ Zum Schutz von Vogelarten sind neu zu errichtende Masten und technische Bauteile
 
 3. (weggefallen)
 
+besitzt oder die tatsächliche Gewalt darüber ausübt, kann sich gegenüber den für Naturschutz und Landschaftspflege zuständigen Behörden auf eine Berechtigung hierzu nur berufen, wenn sie auf Verlangen diese Berechtigung nachweist oder nachweist, dass sie oder ein Dritter die Tiere oder Pflanzen vor ihrer Unterschutzstellung als besonders geschützte Art in Besitz hatte.
+
 (2) Auf Erzeugnisse im Sinne des Absatzes 1 Nummer 2, die dem persönlichen Gebrauch oder als Hausrat dienen, ist Absatz 1 nicht anzuwenden. Für Tiere oder Pflanzen, die vor ihrer Unterschutzstellung als besonders geschützte Art erworben wurden und die dem persönlichen Gebrauch oder als Hausrat dienen, genügt anstelle des Nachweises nach Absatz 1 die Glaubhaftmachung. Die Glaubhaftmachung darf nur verlangt werden, wenn Tatsachen die Annahme rechtfertigen, dass keine Berechtigung vorliegt.
 
 (3) Soweit nach Artikel 8 oder Artikel 9 der Verordnung (EG) Nr. 338/97 die Berechtigung zu den dort genannten Handlungen nachzuweisen ist oder für den Nachweis bestimmte Dokumente vorgeschrieben sind, ist der Nachweis in der in der genannten Verordnung vorgeschriebenen Weise zu führen.
@@ -1112,7 +1383,19 @@ Kann für Tiere oder Pflanzen eine Berechtigung nach § 46 nicht nachgewiesen od
 
 1. das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit für den Verkehr mit anderen Vertragsparteien und mit dem Sekretariat (Artikel IX Absatz 2 des Washingtoner Artenschutzübereinkommens), mit Ausnahme der in Nummer 2 Buchstabe a und c sowie Nummer 4 genannten Aufgaben, und für die in Artikel 12 Absatz 1, 3 und 5, den Artikeln 13 und 15 Absatz 1 und 5 und Artikel 20 der Verordnung (EG) Nr. 338/97 genannten Aufgaben,
 
-2. das Bundesamt für Naturschutz a)für die Erteilung von Ein- und Ausfuhrgenehmigungen und Wiederausfuhrbescheinigungen im Sinne des Artikels 4 Absatz 1 und 2 und des Artikels 5 Absatz 1 und 4 der Verordnung (EG) Nr. 338/97 sowie von sonstigen Dokumenten im Sinne des Artikels IX Absatz 1 Buchstabe a des Washingtoner Artenschutzübereinkommens sowie für den Verkehr mit dem Sekretariat, der Kommission der Europäischen Gemeinschaften und mit Behörden anderer Vertragsstaaten und Nichtvertragsstaaten im Zusammenhang mit der Bearbeitung von Genehmigungsanträgen oder bei der Verfolgung von Ein- und Ausfuhrverstößen sowie für die in Artikel 15 Absatz 4 Buchstabe a und c der Verordnung (EG) Nr. 338/97 genannten Aufgaben,b)für die Zulassung von Ausnahmen nach Artikel 8 Absatz 3 der Verordnung (EG) Nr. 338/97 im Fall der Einfuhr,c)für die Anerkennung von Betrieben, in denen im Sinne des Artikels VII Absatz 4 des Washingtoner Artenschutzübereinkommens Exemplare für Handelszwecke gezüchtet oder künstlich vermehrt werden sowie für die Meldung des in Artikel 7 Absatz 1 Nummer 4 der Verordnung (EG) Nr. 338/97 genannten Registrierungsverfahrens gegenüber dem Sekretariat (Artikel IX Absatz 2 des Washingtoner Artenschutzübereinkommens),d)die Erteilung von Bescheinigungen nach den Artikeln 30, 37 und 44a der Verordnung (EG) Nr. 865/2006 der Kommission vom 4. Mai 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 166 vom 19.6.2006, S. 1), die durch die Verordnung (EG) Nr. 100/2008 (ABl. L 31 vom 5.2.2008, S. 3) geändert worden ist, im Fall der Ein- und Ausfuhr,e)die Registrierung von Kaviarverpackungsbetrieben nach Artikel 66 der Verordnung (EG) Nr. 865/2006,f)für die Verwertung der von den Zollstellen nach § 51 eingezogenen lebenden Tieren und Pflanzen sowie für die Verwertung der von Zollbehörden nach § 51 eingezogenen toten Tiere und Pflanzen sowie Teilen davon und Erzeugnisse daraus, soweit diese von streng geschützten Arten stammen, für die Erteilung von Ein- und Ausfuhrgenehmigungen und Wiederausfuhrbescheinigungen im Sinne des Artikels 4 Absatz 1 und 2 und des Artikels 5 Absatz 1 und 4 der Verordnung (EG) Nr. 338/97 sowie von sonstigen Dokumenten im Sinne des Artikels IX Absatz 1 Buchstabe a des Washingtoner Artenschutzübereinkommens sowie für den Verkehr mit dem Sekretariat, der Kommission der Europäischen Gemeinschaften und mit Behörden anderer Vertragsstaaten und Nichtvertragsstaaten im Zusammenhang mit der Bearbeitung von Genehmigungsanträgen oder bei der Verfolgung von Ein- und Ausfuhrverstößen sowie für die in Artikel 15 Absatz 4 Buchstabe a und c der Verordnung (EG) Nr. 338/97 genannten Aufgaben, für die Zulassung von Ausnahmen nach Artikel 8 Absatz 3 der Verordnung (EG) Nr. 338/97 im Fall der Einfuhr, für die Anerkennung von Betrieben, in denen im Sinne des Artikels VII Absatz 4 des Washingtoner Artenschutzübereinkommens Exemplare für Handelszwecke gezüchtet oder künstlich vermehrt werden sowie für die Meldung des in Artikel 7 Absatz 1 Nummer 4 der Verordnung (EG) Nr. 338/97 genannten Registrierungsverfahrens gegenüber dem Sekretariat (Artikel IX Absatz 2 des Washingtoner Artenschutzübereinkommens), die Erteilung von Bescheinigungen nach den Artikeln 30, 37 und 44a der Verordnung (EG) Nr. 865/2006 der Kommission vom 4. Mai 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 166 vom 19.6.2006, S. 1), die durch die Verordnung (EG) Nr. 100/2008 (ABl. L 31 vom 5.2.2008, S. 3) geändert worden ist, im Fall der Ein- und Ausfuhr, die Registrierung von Kaviarverpackungsbetrieben nach Artikel 66 der Verordnung (EG) Nr. 865/2006, für die Verwertung der von den Zollstellen nach § 51 eingezogenen lebenden Tieren und Pflanzen sowie für die Verwertung der von Zollbehörden nach § 51 eingezogenen toten Tiere und Pflanzen sowie Teilen davon und Erzeugnisse daraus, soweit diese von streng geschützten Arten stammen,
+2. das Bundesamt für Naturschutz
+
+a) für die Erteilung von Ein- und Ausfuhrgenehmigungen und Wiederausfuhrbescheinigungen im Sinne des Artikels 4 Absatz 1 und 2 und des Artikels 5 Absatz 1 und 4 der Verordnung (EG) Nr. 338/97 sowie von sonstigen Dokumenten im Sinne des Artikels IX Absatz 1 Buchstabe a des Washingtoner Artenschutzübereinkommens sowie für den Verkehr mit dem Sekretariat, der Kommission der Europäischen Gemeinschaften und mit Behörden anderer Vertragsstaaten und Nichtvertragsstaaten im Zusammenhang mit der Bearbeitung von Genehmigungsanträgen oder bei der Verfolgung von Ein- und Ausfuhrverstößen sowie für die in Artikel 15 Absatz 4 Buchstabe a und c der Verordnung (EG) Nr. 338/97 genannten Aufgaben,
+
+b) für die Zulassung von Ausnahmen nach Artikel 8 Absatz 3 der Verordnung (EG) Nr. 338/97 im Fall der Einfuhr,
+
+c) für die Anerkennung von Betrieben, in denen im Sinne des Artikels VII Absatz 4 des Washingtoner Artenschutzübereinkommens Exemplare für Handelszwecke gezüchtet oder künstlich vermehrt werden sowie für die Meldung des in Artikel 7 Absatz 1 Nummer 4 der Verordnung (EG) Nr. 338/97 genannten Registrierungsverfahrens gegenüber dem Sekretariat (Artikel IX Absatz 2 des Washingtoner Artenschutzübereinkommens),
+
+d) die Erteilung von Bescheinigungen nach den Artikeln 30, 37 und 44a der Verordnung (EG) Nr. 865/2006 der Kommission vom 4. Mai 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 166 vom 19.6.2006, S. 1), die durch die Verordnung (EG) Nr. 100/2008 (ABl. L 31 vom 5.2.2008, S. 3) geändert worden ist, im Fall der Ein- und Ausfuhr,
+
+e) die Registrierung von Kaviarverpackungsbetrieben nach Artikel 66 der Verordnung (EG) Nr. 865/2006,
+
+f) für die Verwertung der von den Zollstellen nach § 51 eingezogenen lebenden Tieren und Pflanzen sowie für die Verwertung der von Zollbehörden nach § 51 eingezogenen toten Tiere und Pflanzen sowie Teilen davon und Erzeugnisse daraus, soweit diese von streng geschützten Arten stammen,
 
 3. die Bundeszollverwaltung für den Informationsaustausch mit dem Sekretariat in Angelegenheiten der Bekämpfung der Artenschutzkriminalität,
 
@@ -1126,13 +1409,23 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 1. das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit für die Erfüllung von Verpflichtungen zur Notifizierung und Unterrichtung der Europäischen Kommission und anderer Mitgliedstaaten gemäß Artikel 10 Absatz 2, Artikel 12 Absatz 1 und 2, Artikel 16 Absatz 2, Artikel 17 Absatz 1 und 4, Artikel 18 Absatz 1, Artikel 19 Absatz 5, Artikel 23 und 24 Absatz 2 der Verordnung;
 
-2. das Bundesamt für Naturschutz a)für den Vollzug im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels undb)für die Erteilung von Genehmigungen gemäß § 40c bei Verbringung aus dem Ausland; für den Vollzug im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels und für die Erteilung von Genehmigungen gemäß § 40c bei Verbringung aus dem Ausland;
+2. das Bundesamt für Naturschutz
 
-3. die zuständigen Dienststellen der Bundeswehr a)im Hinblick auf militärisches Gerät der Bundeswehr,b)für die Durchführung der Überwachung nach Artikel 14, der Früherkennung nach Artikel 16 Absatz 1, von Maßnahmen zur sofortigen Beseitigung nach den Artikeln 17 und 18 der Verordnung sowie der nach § 40e festgelegten Managementmaßnahmen auf den durch die Bundeswehr militärisch genutzten Flächen; im Hinblick auf militärisches Gerät der Bundeswehr, für die Durchführung der Überwachung nach Artikel 14, der Früherkennung nach Artikel 16 Absatz 1, von Maßnahmen zur sofortigen Beseitigung nach den Artikeln 17 und 18 der Verordnung sowie der nach § 40e festgelegten Managementmaßnahmen auf den durch die Bundeswehr militärisch genutzten Flächen;
+a) für den Vollzug im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels und
+
+b) für die Erteilung von Genehmigungen gemäß § 40c bei Verbringung aus dem Ausland;
+
+3. die zuständigen Dienststellen der Bundeswehr
+
+a) im Hinblick auf militärisches Gerät der Bundeswehr,
+
+b) für die Durchführung der Überwachung nach Artikel 14, der Früherkennung nach Artikel 16 Absatz 1, von Maßnahmen zur sofortigen Beseitigung nach den Artikeln 17 und 18 der Verordnung sowie der nach § 40e festgelegten Managementmaßnahmen auf den durch die Bundeswehr militärisch genutzten Flächen;
 
 4. die Bundesanstalt für Immobilienaufgaben für die Durchführung der in Nummer 3 Buchstabe b genannten Maßnahmen auf den durch die Gaststreitkräfte militärisch genutzten Flächen;
 
 5. für alle übrigen Aufgaben die nach Landesrecht zuständigen Behörden.
+
+Die in Satz 1 Nummer 3 und 4 genannten Behörden führen die in Nummer 3 Buchstabe b und Nummer 4 genannten Maßnahmen im Benehmen mit den für Naturschutz und Landschaftspflege zuständigen Behörden und unter Berücksichtigung der durch diese festgelegten Zielvorgaben durch.
 
 ### § 49 — Mitwirkung der Zollbehörden
 
@@ -1168,6 +1461,8 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 2. in Bezug auf tierische Warenkategorien, die in der Unionsliste nach Artikel 4 Absatz 5 der Verordnung (EU) Nr. 1143/2014 aufgeführt sind und die aufgrund der tiergesundheitsrechtlichen Einfuhrvorschriften der Europäischen Union bei der Verbringung in die Union amtlichen Kontrollen unterliegen, die nach Landesrecht zuständigen Behörden.
 
+Satz 1 gilt entsprechend für in einer Rechtsverordnung nach § 54 Absatz 4 festgelegte Arten und diesen zugehörige Warenkategorien.
+
 (2) Die Zollbehörden wirken bei der Überwachung des Verbringens von invasiven Arten nach Artikel 15 der Verordnung (EU) Nr. 1143/2014 aus Drittstaaten mit. Die Zollbehörden können
 
 1. Sendungen einschließlich der Beförderungsmittel, Behälter, Lade- und Verpackungsmittel bei der Einfuhr zur Überwachung anhalten,
@@ -1175,6 +1470,8 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 2. den Verdacht eines Verstoßes gegen Vorschriften der Verordnung (EU) Nr. 1143/2014, dieses Gesetzes oder der auf ihrer Grundlage erlassenen Rechtsvorschriften, der sich bei der Wahrnehmung ihrer Aufgaben ergibt, den nach Landesrecht zuständigen Behörden und dem Bundesamt für Naturschutz mitteilen und die im Rahmen der Überwachung vorgelegten Dokumente an diese weiterleiten und
 
 3. im Fall der Nummer 2 anordnen, dass Sendungen auf Kosten und Gefahr des Verfügungsberechtigten den nach Landesrecht zuständigen Behörden vorgeführt werden.
+
+Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird insoweit eingeschränkt. Unterliegen Warenkategorien keiner amtlichen Kontrolle durch die in Absatz 1 genannten Behörden, findet § 51 Anwendung.
 
 (3) Wird im Rahmen der amtlichen Kontrollen für die in Absatz 1 Nummer 1 und 2 genannten Warenkategorien festgestellt, dass Tiere oder Pflanzen einer invasiven Art aus Drittstaaten verbracht werden sollen, ohne dass eine erforderliche Genehmigung nach § 40c vorgelegt oder eine Berechtigung nach Artikel 31 der Verordnung (EU) Nr. 1143/2014 glaubhaft gemacht wird, werden sie durch die nach Landesrecht zuständigen Behörden beschlagnahmt. Beschlagnahmte Tiere oder Pflanzen können der verfügungsberechtigten Person unter Auferlegung eines Verfügungsverbots überlassen werden.
 
@@ -1206,9 +1503,15 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 (2) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. bestimmte, nach § 7 Absatz 2 Nummer 13 Buchstabe a oder Buchstabe b besonders geschützte a)Tier- und Pflanzenarten, die in Anhang B der Verordnung (EG) Nr. 338/97 aufgeführt sind,b)europäische Vogelarten, Tier- und Pflanzenarten, die in Anhang B der Verordnung (EG) Nr. 338/97 aufgeführt sind, europäische Vogelarten,
+1. bestimmte, nach § 7 Absatz 2 Nummer 13 Buchstabe a oder Buchstabe b besonders geschützte
+
+a) Tier- und Pflanzenarten, die in Anhang B der Verordnung (EG) Nr. 338/97 aufgeführt sind,
+
+b) europäische Vogelarten,
 
 2. bestimmte sonstige Tier- und Pflanzenarten im Sinne des Absatzes 1
+
+unter strengen Schutz zu stellen, soweit es sich um natürlich vorkommende Arten handelt, die im Inland vom Aussterben bedroht sind oder für die die Bundesrepublik Deutschland in besonders hohem Maße verantwortlich ist.
 
 (3) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
@@ -1223,6 +1526,8 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 2. auf Arten, für die Durchführungsrechtsakte nach Artikel 11 Absatz 2 Satz 2 der Verordnung (EU) Nr. 1143/2014 erlassen wurden, oder
 
 3. auf weitere Arten, deren Vorkommen außerhalb ihres natürlichen Verbreitungsgebiets die biologische Vielfalt und die damit verbundenen Ökosystemdienstleistungen im Inland gefährden oder nachteilig beeinflussen.
+
+Für die betroffenen Arten gelten die Artikel 31 und 32 der Verordnung (EU) Nr. 1143/2014 entsprechend. Satz 1 Nummer 3 gilt nicht für in der Land- und Forstwirtschaft angebaute Pflanzen.
 
 (4a) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Erleichterung von Maßnahmen gegen invasive Arten bestimmte Verfahren, Mittel oder Geräte für Maßnahmen gegen invasive Arten, die durch Behörden oder Private durchgeführt werden, vorzuschreiben.
 
@@ -1244,7 +1549,11 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 3. nähere Vorgaben zur Art und Weise der Erfüllung der Um- und Nachrüstungspflicht für Beleuchtungen an öffentlichen Straßen und Wegen nach § 41a Absatz 1 Satz 3 zu erlassen und den Zeitpunkt zu bestimmen, ab dem diese Pflicht zu erfüllen ist,
 
-4. zur Konkretisierung der Anzeigepflicht nach § 41a Absatz 3 Satz 1 insbesondere zu bestimmen, a)welche Beleuchtungen der Anzeigepflicht unterliegen,b)welche Informationen in der Anzeige gegenüber der zuständigen Behörde anzugeben sind. welche Beleuchtungen der Anzeigepflicht unterliegen, welche Informationen in der Anzeige gegenüber der zuständigen Behörde anzugeben sind.
+4. zur Konkretisierung der Anzeigepflicht nach § 41a Absatz 3 Satz 1 insbesondere zu bestimmen,
+
+a) welche Beleuchtungen der Anzeigepflicht unterliegen,
+
+b) welche Informationen in der Anzeige gegenüber der zuständigen Behörde anzugeben sind.
 
 (5) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, soweit dies aus Gründen des Artenschutzes erforderlich ist und Rechtsakte der Europäischen Gemeinschaft dem nicht entgegenstehen, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
@@ -1252,11 +1561,15 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 2. das Inverkehrbringen von Tieren und Pflanzen
 
+bestimmter besonders geschützter Arten zu verbieten oder zu beschränken.
+
 (6) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, soweit dies aus Gründen des Artenschutzes, insbesondere zur Erfüllung der sich aus Artikel 15 der Richtlinie 92/43/EWG, Artikel 8 der Richtlinie 2009/147/EG oder aus internationalen Artenschutzübereinkommen ergebenden Verpflichtungen, erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 1. die Herstellung, den Besitz, das Inverkehrbringen oder die Verwendung bestimmter Geräte, Mittel oder Vorrichtungen, mit denen in Mengen oder wahllos wild lebende Tiere getötet, bekämpft oder gefangen oder Pflanzen bekämpft oder vernichtet werden können, oder durch die das örtliche Verschwinden oder sonstige erhebliche Beeinträchtigungen von Populationen der betreffenden Tier- oder Pflanzenarten hervorgerufen werden könnten,
 
 2. Handlungen oder Verfahren, die zum örtlichen Verschwinden oder zu sonstigen erheblichen Beeinträchtigungen von Populationen wild lebender Tier- oder Pflanzenarten führen können,
+
+zu beschränken oder zu verbieten. Satz 1 Nummer 1 gilt nicht für Geräte, Mittel oder Vorrichtungen, die auf Grund anderer Rechtsvorschriften einer Zulassung bedürfen, sofern bei der Zulassung die Belange des Artenschutzes zu berücksichtigen sind.
 
 (6a) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zum Schutz von Tieren und Pflanzen wild lebender Arten die Verwendung von Insektenfallen außerhalb geschlossener Räume zu beschränken oder zu verbieten. In der Rechtsverordnung kann insbesondere Folgendes geregelt werden:
 
@@ -1272,6 +1585,12 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 2. näher zu bestimmen, welche Arten von starken Projektionsscheinwerfern mit über die Horizontale nach oben gerichteten Lichtstrahlen oder Lichtkegeln, die geeignet sind, Tiere wild lebender Arten erheblich zu beeinträchtigen, dem Verbot und der Beschränkung nach Nummer 1 unterfallen.
 
+In der Rechtsverordnung kann insbesondere Folgendes geregelt werden:
+
+1. allgemeine Ausnahmen von Verboten oder Beschränkungen im Sinne von Satz 1 Nummer 1,
+
+2. die Voraussetzungen, unter denen behördliche Einzelfallausnahmen von Verboten oder Beschränkungen im Sinne von Satz 1 Nummer 1 erteilt werden können.
+
 (7) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zum Schutz von Horststandorten von Vogelarten zu erlassen, die in ihrem Bestand gefährdet und in besonderem Maße störungsempfindlich sind und insbesondere während bestimmter Zeiträume und innerhalb bestimmter Abstände Handlungen zu verbieten, die die Fortpflanzung oder Aufzucht beeinträchtigen können. Weiter gehende Schutzvorschriften einschließlich der Bestimmungen über Ausnahmen und Befreiungen bleiben unberührt.
 
 (8) Zur Erleichterung der Überwachung der Besitz- und Vermarktungsverbote wird das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
@@ -1282,7 +1601,11 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 3. die Erteilung von Bescheinigungen über den rechtmäßigen Erwerb von Tieren und Pflanzen für den Nachweis nach § 46,
 
-4. Pflichten zur Anzeige des Besitzes von a)Tieren und Pflanzen der besonders geschützten Arten,b)Tieren und Pflanzen der durch Rechtsverordnung nach § 54 Absatz 4 bestimmten Arten. Tieren und Pflanzen der besonders geschützten Arten, Tieren und Pflanzen der durch Rechtsverordnung nach § 54 Absatz 4 bestimmten Arten.
+4. Pflichten zur Anzeige des Besitzes von
+
+a) Tieren und Pflanzen der besonders geschützten Arten,
+
+b) Tieren und Pflanzen der durch Rechtsverordnung nach § 54 Absatz 4 bestimmten Arten.
 
 (9) Rechtsverordnungen nach Absatz 1 Nummer 2 bedürfen des Einvernehmens mit dem Bundesministerium für Ernährung und Landwirtschaft, mit dem Bundesministerium für Verkehr und digitale Infrastruktur sowie mit dem Bundesministerium für Wirtschaft und Energie. Rechtsverordnungen nach den Absätzen 4, 4b und 4d bedürfen des Einvernehmens mit dem Bundesministerium für Verkehr und digitale Infrastruktur. Rechtsverordnungen nach Absatz 4c bedürfen des Einvernehmens mit dem Bundesministerium der Finanzen sowie dem Bundesministerium für Ernährung und Landwirtschaft. Rechtsverordnungen nach Absatz 6 Satz 1 Nummer 1 und Absatz 8 Nummer 1, 2 und 4 bedürfen des Einvernehmens mit dem Bundesministerium für Wirtschaft und Energie. Rechtsverordnungen nach Absatz 6a bedürfen des Einvernehmens mit dem Bundesministerium für Ernährung und Landwirtschaft sowie dem Bundesministerium für Bildung und Forschung. Rechtsverordnungen nach Absatz 6b bedürfen des Einvernehmens mit dem Bundesministerium für Bildung und Forschung. Im Übrigen bedürfen die Rechtsverordnungen nach den Absätzen 1 bis 8 des Einvernehmens mit dem Bundesministerium für Ernährung und Landwirtschaft, in den Fällen der Absätze 1 bis 3, 5, 6 und 8 jedoch nur, soweit sie sich beziehen auf
 
@@ -1300,17 +1623,35 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 2. im Interesse der maßgeblich günstigen Auswirkungen auf die Umwelt oder zum Schutz der natürlich vorkommenden Tier- und Pflanzenwelt eine Ausnahme von den Zugriffs- und Besitzverboten nach § 44 Absatz 1 und 2 allgemein zugelassen wird.
 
+In der Rechtsverordnung ist insbesondere zu regeln,
+
+1. dass und zu welchem Zeitpunkt Maßnahmen im Sinne von Satz 1 der für Naturschutz und Landschaftspflege zuständigen Behörde anzuzeigen sind,
+
+2. welche Unterlagen bei dieser Anzeige vorzulegen sind,
+
+3. dass die Behörde die Durchführung der Maßnahme zeitlich befristen, anderweitig beschränken oder auf Antrag den Zeitraum für die Durchführung der Maßnahme auf insgesamt bis zu 15 Jahre verlängern kann.
+
 (10b) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie sowie mit dem Bundesministerium für Verkehr und digitale Infrastruktur durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Anforderungen für die Durchführung von Maßnahmen, die darauf abzielen, durch das Ermöglichen ungelenkter Sukzession oder durch Pflege für einen Zeitraum von mindestens einem Jahr bis zu in der Regel zehn Jahren auf Flächen mit einer zugelassenen gewerblichen, verkehrlichen oder baulichen Nutzung den Zustand von Biotopen und Arten zu verbessern, zu regeln, bei deren Beachtung im Rahmen der Inanspruchnahme der Fläche oder eines Teils derselben
 
 1. nicht gegen die Zugriffs- und Besitzverbote nach § 44 Absatz 1 und 2 verstoßen wird oder
 
 2. im Interesse der maßgeblich günstigen Auswirkungen auf die Umwelt oder zum Schutz der natürlich vorkommenden Tier- und Pflanzenwelt eine Ausnahme von den Zugriffs- und Besitzverboten nach § 44 Absatz 1 und 2 allgemein zugelassen wird.
 
+In der Rechtsverordnung ist insbesondere zu regeln,
+
+1. dass und zu welchem Zeitpunkt Maßnahmen im Sinne von Satz 1 der für Naturschutz und Landschaftspflege zuständigen Behörde anzuzeigen sind,
+
+2. welche Unterlagen bei dieser Anzeige vorzulegen sind,
+
+3. dass die Behörde die Durchführung der Maßnahme zeitlich befristen, anderweitig beschränken oder auf Antrag den Zeitraum für die Durchführung der Maßnahme auf insgesamt bis zu 15 Jahre verlängern kann.
+
 (10c) Die Bundesregierung wird ermächtigt durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 1. die Anlage 1 zu ändern, insbesondere sie um Anforderungen an die Habitatpotentialanalyse und um weitere artspezifische Schutzmaßnahmen zu ergänzen sowie sie an den Stand von Wissenschaft und Technik anzupassen,
 
 2. die Anlage 2 zu ändern, insbesondere weitere Festlegungen zur Höhe der in § 45d Absatz 2 genannten Zahlung und zum Verfahren ihrer Erhebung zu treffen.
+
+Die Rechtsverordnungen sind dem Bundestag zuzuleiten. Die Zuleitung erfolgt vor der Zuleitung an den Bundesrat. Die Rechtsverordnungen können durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird der Bundesregierung zugeleitet. Hat sich der Bundestag nach Ablauf von fünf Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesrat zugeleitet. Eine Rechtsverordnung zur Konkretisierung der Anforderungen an die Habitatpotentialanalyse nach Satz 1 Nummer 1 ist dem Bundestag bis zum 31. Dezember 2022 zuzuleiten.
 
 (11) Die Bundesregierung erlässt mit Zustimmung des Bundesrates zur Durchführung dieses Gesetzes allgemeine Verwaltungsvorschriften, insbesondere über
 
@@ -1319,6 +1660,16 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 2. die Voraussetzungen und Bedingungen für Abweichungsentscheidungen im Sinne von § 34 Absatz 3 und
 
 3. die zur Sicherung des Zusammenhangs des Netzes „Natura 2000“ notwendigen Maßnahmen im Sinne des § 34 Absatz 5.
+
+(12) Die Bundesregierung erlässt mit Zustimmung des Bundesrates allgemeine Verwaltungsvorschriften über die Anforderungen hinsichtlich
+
+1. der Bestandserfassung wild lebender Tiere der besonders geschützten Arten im Hinblick auf die Zugriffsverbote nach § 44 Absatz 1 bei Vorhaben an Eisenbahnbetriebsanlagen,
+
+2. wirksamer und fachlich anerkannter Schutzmaßnahmen in Bezug auf wild lebende Tiere der besonders geschützten Arten bei Vorhaben an Eisenbahnbetriebsanlagen, bei deren Beachtung in der Regel kein Verstoß gegen die Zugriffsverbote nach § 44 Absatz 1 vorliegt, sowie hinsichtlich der Maßnahmen zur Sicherung des Erhaltungszustands dieser Arten im Sinne des § 45 Absatz 7 Satz 2,
+
+3. der Durchführung von Unterhaltungs- und Erneuerungsmaßnahmen an Eisenbahnbetriebsanlagen, bei deren Beachtung in der Regel kein Verstoß gegen die Zugriffsverbote nach § 44 Absatz 1 vorliegt,
+
+4. der Ausstattung von Bahnstrecken mit einer Oberleitung (Elektrifizierung), einschließlich deren Erneuerung, bei deren Beachtung in Bezug auf Stromschlag und Leitungsanflug von Vögeln in der Regel kein Verstoß gegen die Zugriffsverbote nach § 44 Absatz 1 vorliegt und den Vorgaben des § 41 Satz 1 entsprochen wird.
 
 ### § 55 — Durchführung gemeinschaftsrechtlicher oder internationaler Vorschriften; Ermächtigung zum Erlass von Rechtsverordnungen
 
@@ -1346,6 +1697,8 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 2. im jeweiligen Raum den Zielen des Naturschutzes und der Landschaftspflege sowie den Erfordernissen und Maßnahmen zur Umsetzung dieser Ziele nicht widerspricht.
 
+Die Verortung von vorgezogenen Ausgleichs- und Ersatzmaßnahmen erfolgt im Benehmen mit den Behörden, deren Aufgabenbereich berührt ist. Das Bundesamt für Naturschutz kann die Vorlage von Gutachten verlangen, soweit dies zur Beurteilung der Maßnahme erforderlich ist.
+
 (2) Art, Ort, Umfang und Kompensationswert der Maßnahmen werden verbindlich in einem Ökokonto festgestellt, wenn die Maßnahmen gemäß der Zustimmung nach Absatz 1 durchgeführt worden sind. Der Anspruch auf Anerkennung der bevorrateten Maßnahmen nach § 16 Absatz 1 ist auf Dritte übertragbar.
 
 (3) Die Verantwortung für die Ausführung, Unterhaltung und Sicherung der Ausgleichs- und Ersatzmaßnahmen nach § 15 Absatz 4 kann von Dritten mit befreiender Wirkung übernommen werden, soweit diese nach Satz 2 anerkannt sind. Das Bundesamt für Naturschutz hat die Berechtigung juristischer Personen zur Übernahme von Kompensationspflichten im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels anzuerkennen, wenn
@@ -1353,6 +1706,8 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 1. sie die Gewähr dafür bieten, dass die Verpflichtungen ordnungsgemäß erfüllt werden, insbesondere durch Einsatz von Beschäftigten mit geeigneter Ausbildung sowie durch wirtschaftliche Leistungsfähigkeit, und
 
 2. keine Tatsachen vorliegen, die die Annahme der Unzuverlässigkeit der vertretungsberechtigten Personen rechtfertigen.
+
+Die Übernahme der Verantwortung erfolgt durch unbedingte schriftliche Vereinbarung, die nicht widerrufen werden kann. Der Verursacher oder sein Rechtsnachfolger übermittelt die Vereinbarung der für die Zulassungsentscheidung zuständigen Behörde.
 
 ### § 57 — Geschützte Meeresgebiete im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels; Ermächtigung zum Erlass von Rechtsverordnungen
 
@@ -1368,9 +1723,17 @@ Zuständig für den Vollzug der Verordnung (EU) Nr. 1143/2014, der Vorschriften 
 
 3. Beschränkungen der Fischerei sind nur in Übereinstimmung mit dem Recht der Europäischen Gemeinschaft und nach Maßgabe des Seefischereigesetzes in der Fassung der Bekanntmachung vom 6. Juli 1998 (BGBl. I S. 1791), das zuletzt durch Artikel 217 der Verordnung vom 31. Oktober 2006 (BGBl. I S. 2407) geändert worden ist, zulässig.
 
-4. Beschränkungen der Verlegung von unterseeischen Kabeln und Rohrleitungen sind nur in Übereinstimmung mit Artikel 56 Absatz 3 in Verbindung mit Artikel 79 des Seerechtsübereinkommens der Vereinten Nationen zulässig und a)im Hinblick auf Erhaltungsziele nach § 7 Absatz 1 Nummer 9 nur nach § 34 sowieb)im Hinblick auf weitere der Erfüllung bestehender völkerrechtlicher Verpflichtungen oder der Umsetzung der Richtlinie 2008/56/EG dienenden Schutzzwecke nur, wenn die Verlegung diese erheblich beeinträchtigen kann. im Hinblick auf Erhaltungsziele nach § 7 Absatz 1 Nummer 9 nur nach § 34 sowie im Hinblick auf weitere der Erfüllung bestehender völkerrechtlicher Verpflichtungen oder der Umsetzung der Richtlinie 2008/56/EG dienenden Schutzzwecke nur, wenn die Verlegung diese erheblich beeinträchtigen kann.
+4. Beschränkungen der Verlegung von unterseeischen Kabeln und Rohrleitungen sind nur in Übereinstimmung mit Artikel 56 Absatz 3 in Verbindung mit Artikel 79 des Seerechtsübereinkommens der Vereinten Nationen zulässig und
 
-5. Beschränkungen der Energieerzeugung aus Wasser, Strömung und Wind sowie der Aufsuchung und Gewinnung von Bodenschätzen sind zulässig a)im Hinblick auf Erhaltungsziele nach § 7 Absatz 1 Nummer 9 nur nach § 34 sowieb)im Hinblick auf weitere der Erfüllung bestehender völkerrechtlicher Verpflichtungen oder der Umsetzung der Richtlinie 2008/56/EG dienenden Schutzzwecke nur, wenn das Vorhaben diese erheblich beeinträchtigen kann. im Hinblick auf Erhaltungsziele nach § 7 Absatz 1 Nummer 9 nur nach § 34 sowie im Hinblick auf weitere der Erfüllung bestehender völkerrechtlicher Verpflichtungen oder der Umsetzung der Richtlinie 2008/56/EG dienenden Schutzzwecke nur, wenn das Vorhaben diese erheblich beeinträchtigen kann.
+a) im Hinblick auf Erhaltungsziele nach § 7 Absatz 1 Nummer 9 nur nach § 34 sowie
+
+b) im Hinblick auf weitere der Erfüllung bestehender völkerrechtlicher Verpflichtungen oder der Umsetzung der Richtlinie 2008/56/EG dienenden Schutzzwecke nur, wenn die Verlegung diese erheblich beeinträchtigen kann.
+
+5. Beschränkungen der Energieerzeugung aus Wasser, Strömung und Wind sowie der Aufsuchung und Gewinnung von Bodenschätzen sind zulässig
+
+a) im Hinblick auf Erhaltungsziele nach § 7 Absatz 1 Nummer 9 nur nach § 34 sowie
+
+b) im Hinblick auf weitere der Erfüllung bestehender völkerrechtlicher Verpflichtungen oder der Umsetzung der Richtlinie 2008/56/EG dienenden Schutzzwecke nur, wenn das Vorhaben diese erheblich beeinträchtigen kann.
 
 ### § 58 — Zuständige Behörden; Gebühren und Auslagen; Ermächtigung zum Erlass von Rechtsverordnungen
 
@@ -1406,15 +1769,21 @@ Das Betreten der freien Landschaft erfolgt auf eigene Gefahr. Durch die Betretun
 
 3. Anlagen des öffentlichen Verkehrs einschließlich Nebenanlagen und Zubehör, des Rettungswesens, des Küsten- und Hochwasserschutzes sowie der Verteidigung.
 
+Weiter gehende Vorschriften der Länder über Ausnahmen bleiben unberührt.
+
 (3) Von dem Verbot des Absatzes 1 kann auf Antrag eine Ausnahme zugelassen werden, wenn
 
 1. die durch die bauliche Anlage entstehenden Beeinträchtigungen des Naturhaushalts oder des Landschaftsbildes, insbesondere im Hinblick auf die Funktion der Gewässer und ihrer Uferzonen, geringfügig sind oder dies durch entsprechende Maßnahmen sichergestellt werden kann oder
 
 2. dies aus Gründen des überwiegenden öffentlichen Interesses, einschließlich solcher sozialer oder wirtschaftlicher Art, notwendig ist; in diesem Fall gilt § 15 entsprechend.
 
+> § 61 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 35 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 35 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 35 Buchst. a, b u. c G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1654) § 61 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 29 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1621) § 61 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 15 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93)
+
 ### § 62 — Bereitstellen von Grundstücken
 
 Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts stellen in ihrem Eigentum oder Besitz stehende Grundstücke, die sich nach ihrer natürlichen Beschaffenheit für die Erholung der Bevölkerung eignen oder den Zugang der Allgemeinheit zu solchen Grundstücken ermöglichen oder erleichtern, in angemessenem Umfang für die Erholung bereit, soweit dies mit einer nachhaltigen Nutzung und den sonstigen Zielen von Naturschutz und Landschaftspflege vereinbar ist und eine öffentliche Zweckbindung dem nicht entgegensteht.
+
+> § 62 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 37 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 62 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 48 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 539)
 
 ## Kapitel 8: Mitwirkung von anerkannten Naturschutzvereinigungen
 
@@ -1429,6 +1798,8 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 3. in Planfeststellungsverfahren, die von Behörden des Bundes oder im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels von Behörden der Länder durchgeführt werden, wenn es sich um Vorhaben handelt, die mit Eingriffen in Natur und Landschaft verbunden sind,
 
 4. bei Plangenehmigungen, die von Behörden des Bundes erlassen werden und an die Stelle einer Planfeststellung im Sinne der Nummer 3 treten, wenn eine Öffentlichkeitsbeteiligung vorgesehen ist,
+
+soweit sie durch das Vorhaben in ihrem satzungsgemäßen Aufgabenbereich berührt wird.
 
 (2) Einer nach § 3 des Umwelt-Rechtsbehelfsgesetzes von einem Land anerkannten Naturschutzvereinigung, die nach ihrer Satzung landesweit tätig ist, ist Gelegenheit zur Stellungnahme und zur Einsicht in die einschlägigen Sachverständigengutachten zu geben
 
@@ -1452,23 +1823,15 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 8. in weiteren Verfahren zur Ausführung von landesrechtlichen Vorschriften, wenn das Landesrecht dies vorsieht,
 
+soweit sie durch das Vorhaben in ihrem satzungsgemäßen Aufgabenbereich berührt wird.
+
 (3) § 28 Absatz 2 Nummer 1 und 2, Absatz 3 und § 29 Absatz 2 des Verwaltungsverfahrensgesetzes gelten entsprechend. Eine in anderen Rechtsvorschriften des Bundes oder der Länder vorgeschriebene inhaltsgleiche oder weiter gehende Form der Mitwirkung bleibt unberührt.
 
 (4) Die Länder können bestimmen, dass in Fällen, in denen Auswirkungen auf Natur und Landschaft nicht oder nur im geringfügigen Umfang zu erwarten sind, von einer Mitwirkung abgesehen werden kann.
 
-### § 64 — Rechtsbehelfe
+> § 63 Abs. 2 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 38 Abs. 1 Satz 2 u. Abs. 5 Satz 3 d. Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 63 Abs. 2 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 21 Abs. 1 u. 2 d. Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93); geänderte Abweichung durch § 21 Abs. 1 Nr. 4 d. Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402, dieser geändert durch Art. 2 G v. 2.12.2013 HmbGVBl. S. 484, mWv 7.12.2013 (vgl. BGBl. I 2015, 123) § 63 Abs. 2 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 45 Abs. 1 d. Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2830) § 63 Abs. 2 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 40 Abs. 2 des Landesnaturschutzgesetzes (LNatSchG), idF d. Art. 1 Nr. 39 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1647) § 63 Abs. 2 idF d. G v. 29.7.2009 I 2542: Baden-Württemberg - Abweichung durch § 49 Abs. 1 des Gesetzes des Landes Baden-Württemberg zum Schutz der Natur und zur Pflege der Landschaft (NatSchG) v. 23.6.2015 GBl. BW 2015, S. 585, geändert durch Artikel 1 des Gesetzes vom 21.11.2017 GBl. BW 2017, S. 597, ber. S. 643, ber. 2018 S. 4, mWv. 14.7.2015 (vgl. BGBl. I 2018, 539) § 63 Abs. 2 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 29 Abs. 1 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 161) § 63 Abs. 2 Nr. 8 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 56 d. Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 63 Abs. 3 Satz 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 40 Abs. 3 d. Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450)
 
-(1) Eine anerkannte Naturschutzvereinigung kann, soweit § 1 Absatz 3 des Umwelt-Rechtsbehelfsgesetzes nicht entgegensteht, ohne in eigenen Rechten verletzt zu sein, Rechtsbehelfe nach Maßgabe der Verwaltungsgerichtsordnung einlegen gegen Entscheidungen nach § 63 Absatz 1 Nummer 2 bis 4 und Absatz 2 Nummer 4a bis 7, wenn die Vereinigung
-
-1. geltend macht, dass die Entscheidung Vorschriften dieses Gesetzes, Rechtsvorschriften, die auf Grund dieses Gesetzes erlassen worden sind oder fortgelten, Naturschutzrecht der Länder oder anderen Rechtsvorschriften, die bei der Entscheidung zu beachten und zumindest auch den Belangen des Naturschutzes und der Landschaftspflege zu dienen bestimmt sind, widerspricht,
-
-2. in ihrem satzungsgemäßen Aufgaben- und Tätigkeitsbereich, soweit sich die Anerkennung darauf bezieht, berührt wird und
-
-3. zur Mitwirkung nach § 63 Absatz 1 Nummer 2 oder Absatz 2 Nummer 4a bis 5 berechtigt war und sie sich hierbei in der Sache geäußert hat oder ihr keine Gelegenheit zur Äußerung gegeben worden ist; dies gilt auch für die Mitwirkung nach § 63 Absatz 1 Nummer 3 und Absatz 2 Nummer 6, sofern für ein solches Planfeststellungsverfahren eine Anwendung des Bundesnaturschutzgesetzes nicht nach § 1 Absatz 3 des Umwelt-Rechtsbehelfsgesetzes ausgeschlossen ist.
-
-(2) § 1 Absatz 1 Satz 3 und 4, § 2 Absatz 3 Satz 1 und § 5 des Umwelt-Rechtsbehelfsgesetzes gelten entsprechend.
-
-(3) Die Länder können Rechtsbehelfe von anerkannten Naturschutzvereinigungen auch in anderen Fällen zulassen, in denen nach § 63 Absatz 2 Nummer 8 eine Mitwirkung vorgesehen ist.
+### § 64 — (weggefallen)
 
 ## Kapitel 9: Eigentumsbindung, Befreiungen
 
@@ -1492,6 +1855,8 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 3. auf denen sich oberirdische Gewässer befinden.
 
+Liegen die Merkmale des Satzes 1 Nummer 1 bis 3 nur bei einem Teil des Grundstücks vor, so erstreckt sich das Vorkaufsrecht nur auf diesen Teil. Der Eigentümer kann verlangen, dass sich der Vorkauf auf das gesamte Grundstück erstreckt, wenn ihm der weitere Verbleib in seinem Eigentum wirtschaftlich nicht zuzumuten ist.
+
 (2) Das Vorkaufsrecht darf nur ausgeübt werden, wenn dies aus Gründen des Naturschutzes und der Landschaftspflege einschließlich der Erholungsvorsorge erforderlich ist.
 
 (3) Das Vorkaufsrecht bedarf nicht der Eintragung in das Grundbuch. Es geht rechtsgeschäftlich und landesrechtlich begründeten Vorkaufsrechten mit Ausnahme solcher auf den Gebieten des Grundstücksverkehrs und des Siedlungswesens im Rang vor. Bei einem Eigentumserwerb auf Grund der Ausübung des Vorkaufsrechts erlöschen durch Rechtsgeschäft begründete Vorkaufsrechte. Die §§ 463 bis 469, 471, 1098 Absatz 2 und die §§ 1099 bis 1102 des Bürgerlichen Gesetzbuches finden Anwendung. Das Vorkaufsrecht erstreckt sich nicht auf einen Verkauf, der an einen Ehegatten, eingetragenen Lebenspartner oder einen Verwandten ersten Grades erfolgt.
@@ -1499,6 +1864,8 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 (4) Das Vorkaufsrecht kann von den Ländern auf Antrag auch zugunsten von Körperschaften und Stiftungen des öffentlichen Rechts und anerkannten Naturschutzvereinigungen ausgeübt werden.
 
 (5) Abweichende Vorschriften der Länder bleiben unberührt.
+
+> § 66 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 50 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 66 idF d. G v. 29.7.2009 I 2542: Sachsen - Abweichung durch § 36 des Sächsischen Naturschutzgesetzes (SächsNatSchG) idF d. Bek. v. 3.7.2007 SächsGVBl. S. 321, zuletzt geändert durch Artikel 17 des G v. 15.12.2010 SächsGVBl. S. 387, 398, mWv 15.5.2010 (vgl. BGBl. I 2011, 842) § 66 idF d. G v. 29.7.2009 I 2542: Berlin - Abweichung durch § 53 des Berliner Naturschutzgesetzes (NatSchG Bln) v. 29.5.2013 GVBl. BE S. 140 mWv 9.6.2013 (vgl. BGBl. I 2013, 2830) § 66 idF d. G v. 29.7.2009 I 2542: Nordrhein-Westfalen - Abweichung durch § 74 Abs. 1 des Landesnaturschutzgesetzes idF d. Bek. v. 21.7.2000 GV. NRW. S. 568, das durch G v. 15.11.216 GV. NRW. S. 934 neu gefasst wurde mWv 25.11.2016 (vgl. BGBl. I 2017, 3285) § 66 Abs. 1, 3 u. 4 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 34 Abs. 1, 2 u. 5 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1622) § 66 Abs. 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 50 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 50 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 44 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 50 Abs. 1 LNatSchG) (vgl. BGBl. I 2016, 1655) § 66 Abs. 1 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 31 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 161) § 66 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 18a Abs. 1 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402, dieser eingef. durch das Dritte Gesetz zur Änderung des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes v. 24.1.2020 HmbGVBl. 2020 S. 92, mWv 8.2.2020 (vgl. BGBl. I 2021, 261) § 66 Abs. 3 Satz 3 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 50 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); geänderte Abweichung durch § 50 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 44 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (§ 50 Abs. 3 LNatSchG) (vgl. BGBl. I 2016, 1655) § 66 Abs. 3 Satz 4 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 18a des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402, dieser eingef. durch das Gesetz zur Änderung des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes v. 23.12.2011 HmbGVBl. 2012 S. 3, mWv 7.1.2012 (vgl. BGBl. I 2013, 821) § 66 Abs. 4 idF d. G v. 29.7.2009 I 2542: Thüringen - Abweichung durch § 31 des Thüringer Naturschutzgesetzes (ThürNatG) v. 30.7.2019 GVBl TH 2019, S. 323, 340, geändert durch Art. 1a des Gesetzes v. 30.7.2019, mWv 20.8.2019 (vgl. BGBl. I 2020, 161)
 
 ### § 67 — Befreiungen
 
@@ -1508,9 +1875,13 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 2. die Durchführung der Vorschriften im Einzelfall zu einer unzumutbaren Belastung führen würde und die Abweichung mit den Belangen von Naturschutz und Landschaftspflege vereinbar ist.
 
+Im Rahmen des Kapitels 5 gilt Satz 1 nur für die §§ 39 und 40, 42 und 43.
+
 (2) Von den Verboten des § 33 Absatz 1 Satz 1 und des § 44 sowie von Geboten und Verboten im Sinne des § 32 Absatz 3 kann auf Antrag Befreiung gewährt werden, wenn die Durchführung der Vorschriften im Einzelfall zu einer unzumutbaren Belastung führen würde. Im Fall des Verbringens von Tieren oder Pflanzen aus dem Ausland wird die Befreiung vom Bundesamt für Naturschutz gewährt.
 
 (3) Die Befreiung kann mit Nebenbestimmungen versehen werden. § 15 Absatz 1 bis 4 und Absatz 6 sowie § 17 Absatz 5 und 7 finden auch dann Anwendung, wenn kein Eingriff in Natur und Landschaft im Sinne des § 14 vorliegt.
+
+> § 67 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 52 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 67 idF d. G v. 29.7.2009 I 2542: Rheinland-Pfalz - Abweichung durch das Landesgesetz zu dem Staatsvertrag zwischen dem Land Rheinland-Pfalz und dem Saarland über die Errichtung und Unterhaltung des Nationalparks Hunsrück-Hochwald (Nationparkgesetz Hunsrück-Hochwald) v. 4.2.2015 iVm § 16 des Staatsvertrages Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz vom 12.2.2015, Seite 2 und vom 15.5.2015, Seite 68, mWv 1.3.2015 (vgl. BGBl. I 2015, 1423) § 67 idF d. G v. 29.7.2009 I 2542: Saarland - Abweichung durch das Gesetz Nr. 1842 über die Zustimmung zu dem Staatsvertrag zwischen dem Land Rheinland-Pfalz und dem Saarland über die Errichtung und Unterhaltung des Nationalparks Hunsrück-Hochwald (Nationparkgesetz Hunsrück-Hochwald) v. 12.11.2014 Amtsblatt des Saarlandes, Teil I vom 19.2.2015 Seite 170, zuletzt geändert durch Gesetz Nr. 1858 zur Änderung des Nationalparkgesetzes Hunsrück-Hochwald vom 20.5.2015 iVm § 16 des Staatvertrages, Amtsblatt des Saarlandes, Teil I vom 25.6.2015 Seite 376, mWv 1.3.2015 (vgl. BGBl. I 2015, 1424) § 67 Abs. 1 idF d. G v. 29.7.2009 I 2542: Bayern - Abweichung durch Art. 23 Abs. 3 u. 4 des Bayerischen Naturschutzgesetzes (BayNatSchG) v. 23.2.2011 GVBl S. 82, BayRS 791-1-UG mWv 1.3.2011 (vgl. BGBl. I 2011, 365) § 67 Abs. 1 u. 2 Satz 1 idF d. G v. 29.7.2009 I 2542: Sachsen-Anhalt - Abweichung durch § 9 Satz 1 des Naturschutzgesetzes des Landes Sachsen-Anhalt (NatSchG LSA) v. 10.12.2010 GVBl. LSA S. 569 mWv 17.12.2010 (vgl. BGBl. I 2011, 30) § 67 Abs. 3 Satz 2 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 41 Abs. 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970)
 
 ### § 68 — Beschränkungen des Eigentums; Entschädigung und Ausgleich
 
@@ -1522,6 +1893,8 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 (4) Die Länder können vorsehen, dass Eigentümern und Nutzungsberechtigten, denen auf Grund von Vorschriften dieses Gesetzes, Rechtsvorschriften, die auf Grund dieses Gesetzes erlassen worden sind oder fortgelten, oder Naturschutzrecht der Länder insbesondere die land-, forst- und fischereiwirtschaftliche Nutzung von Grundstücken wesentlich erschwert wird, ohne dass eine Entschädigung nach den Absätzen 1 bis 3 zu leisten ist, auf Antrag ein angemessener Ausgleich nach Maßgabe des jeweiligen Haushaltsgesetzes gezahlt werden kann.
 
+> § 68 Abs. 1 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 54 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450); Abweichung aufgeh. durch § 54 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 2010, S 301, ber. S. 486; GVOBl. Schl.-H. 2011, S. 225, dieser geändert durch Art. 1 Nr. 45 G v. 27.5.2016 GVOBl. Schl.-H. S. 162, mWv 24.6.2016 (vgl. BGBl. I 2016, 1659) § 68 Abs. 1 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 20 des Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93) § 68 Abs. 1 u. 2 idF d. G v. 29.7.2009 I 2542: Mecklenburg-Vorpommern - Abweichung durch § 36 Abs. 1 des Naturschutzausführungsgesetzes (NatSchAG M-V) v. 23.2.2010 GVOBl. M.-V. S. 66 mWv 1.3.2010 (vgl. BGBl. I 2010, 1622)
+
 ## Kapitel 10: Bußgeld- und Strafvorschriften
 
 ### § 69 — Bußgeldvorschriften
@@ -1530,15 +1903,29 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 (2) Ordnungswidrig handelt, wer
 
-1. entgegen § 44 Absatz 1 Nummer 1 a)einem wild lebenden Tier nachstellt, es fängt oder verletzt oder seine Entwicklungsformen aus der Natur entnimmt oder beschädigt oderb)ein wild lebendes Tier tötet oder seine Entwicklungsformen zerstört, einem wild lebenden Tier nachstellt, es fängt oder verletzt oder seine Entwicklungsformen aus der Natur entnimmt oder beschädigt oder ein wild lebendes Tier tötet oder seine Entwicklungsformen zerstört,
+1. entgegen § 44 Absatz 1 Nummer 1
+
+a) einem wild lebenden Tier nachstellt, es fängt oder verletzt oder seine Entwicklungsformen aus der Natur entnimmt oder beschädigt oder
+
+b) ein wild lebendes Tier tötet oder seine Entwicklungsformen zerstört,
 
 2. entgegen § 44 Absatz 1 Nummer 2 ein wild lebendes Tier erheblich stört,
 
 3. entgegen § 44 Absatz 1 Nummer 3 eine Fortpflanzungs- oder Ruhestätte aus der Natur entnimmt, beschädigt oder zerstört,
 
-4. entgegen § 44 Absatz 1 Nummer 4 a)eine wild lebende Pflanze oder ihre Entwicklungsformen aus der Natur entnimmt oder sie oder ihren Standort beschädigt oderb)eine wild lebende Pflanze oder ihre Entwicklungsformen zerstört, eine wild lebende Pflanze oder ihre Entwicklungsformen aus der Natur entnimmt oder sie oder ihren Standort beschädigt oder eine wild lebende Pflanze oder ihre Entwicklungsformen zerstört,
+4. entgegen § 44 Absatz 1 Nummer 4
 
-5. entgegen § 44 Absatz 2 Satz 1 Nummer 1, auch in Verbindung mit § 44 Absatz 3, a)ein Tier oder eine Pflanze einer anderen als in § 71a Absatz 1 Nummer 2 genannten besonders geschützten Art oderb)eine Ware im Sinne des Anhangs der Richtlinie 83/129/EWGin Besitz oder Gewahrsam nimmt, in Besitz oder Gewahrsam hat oder be- oder verarbeitet und erkennt oder fahrlässig nicht erkennt, dass sich die Handlung auf ein Tier oder eine Pflanze einer in Buchstabe a genannten Art oder auf eine in Buchstabe b genannte Ware bezieht, oder ein Tier oder eine Pflanze einer anderen als in § 71a Absatz 1 Nummer 2 genannten besonders geschützten Art oder eine Ware im Sinne des Anhangs der Richtlinie 83/129/EWG
+a) eine wild lebende Pflanze oder ihre Entwicklungsformen aus der Natur entnimmt oder sie oder ihren Standort beschädigt oder
+
+b) eine wild lebende Pflanze oder ihre Entwicklungsformen zerstört,
+
+5. entgegen § 44 Absatz 2 Satz 1 Nummer 1, auch in Verbindung mit § 44 Absatz 3,
+
+a) ein Tier oder eine Pflanze einer anderen als in § 71a Absatz 1 Nummer 2 genannten besonders geschützten Art oder
+
+b) eine Ware im Sinne des Anhangs der Richtlinie 83/129/EWG
+
+in Besitz oder Gewahrsam nimmt, in Besitz oder Gewahrsam hat oder be- oder verarbeitet und erkennt oder fahrlässig nicht erkennt, dass sich die Handlung auf ein Tier oder eine Pflanze einer in Buchstabe a genannten Art oder auf eine in Buchstabe b genannte Ware bezieht, oder
 
 6. einer Rechtsverordnung nach § 54 Absatz 4 Satz 1, Absatz 4a oder Absatz 4d Satz 1 Nummer 2 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
@@ -1604,7 +1991,15 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 26. entgegen § 61 Absatz 1 Satz 1 oder Satz 2 an einem Gewässer eine bauliche Anlage errichtet oder wesentlich ändert oder
 
-27. einer Rechtsverordnung nach a)(weggefallen)b)§ 54 Absatz 5,c)§ 54 Absatz 6 Satz 1, Absatz 7 oder Absatz 8oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. (weggefallen) § 54 Absatz 5, § 54 Absatz 6 Satz 1, Absatz 7 oder Absatz 8
+27. einer Rechtsverordnung nach
+
+a) (weggefallen)
+
+b) § 54 Absatz 5,
+
+c) § 54 Absatz 6 Satz 1, Absatz 7 oder Absatz 8
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (4) Ordnungswidrig handelt, wer gegen die Verordnung (EG) Nr. 338/97 des Rates vom 9. Dezember 1996 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 61 vom 3.3.1997, S. 1, L 100 vom 17.4.1997, S. 72, L 298 vom 1.11.1997, S. 70, L 113 vom 27.4.2006, S. 26), die zuletzt durch die Verordnung (EG) Nr. 318/2008 (ABl. L 95 vom 8.4.2008, S. 3) geändert worden ist, verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -1628,11 +2023,23 @@ Der Bund, die Länder und sonstige juristische Personen des öffentlichen Rechts
 
 (8) Die Länder können gesetzlich bestimmen, dass weitere rechtswidrige und vorwerfbare Handlungen, die gegen Vorschriften dieses Gesetzes oder Rechtsvorschriften verstoßen, die auf Grund dieses Gesetzes erlassen worden sind oder fortgelten, als Ordnungswidrigkeiten geahndet werden können.
 
+> § 69 Abs. 3 Nr. 1 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 43 Abs. 1 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970), Abweichung aufgeh. durch Art. 1 Nr. 16 Buchst. a des Gesetzes zur Änderung des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz sowie weiterer Gesetze zum Naturschutzrecht vom 11. November 2020 Nds. GVBl. S. 444 mWv 4.12.2020 (vgl. BGBl. I 2021, 314) § 69 Abs. 3 Nr. 5 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 43 Abs. 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104 mWv 1.3.2010 (vgl. BGBl. I 2010, 970) § 69 Abs. 3 Nr. 5 idF d. G v. 29.7.2009 I 2542: Niedersachsen - Abweichung durch § 43 Abs. 2 des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz (NAGBNatSchG) v. 19.2.2010 Nds. GVBl. S. 104, dieser idF d. Art. 1 Nr. 16 Buchst. b des Gesetzes zur Änderung des Niedersächsischen Ausführungsgesetzes zum Bundesnaturschutzgesetz sowie weiterer Gesetze zum Naturschutzrecht vom 11. November 2020 Nds. GVBl. S. 444 mWv 4.12.2020 (vgl. BGBl. I 2021, 314) § 69 Abs. 3 Nr. 19 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 57 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450) § 69 Abs. 3 Nr. 26 idF d. G v. 29.7.2009 I 2542: Schleswig-Holstein - Abweichung durch § 57 Abs. 1 des Landesnaturschutzgesetzes (LNatSchG) v. 24.2.2010 GVOBl. Schl.-H. S. 301 mWv 1.3.2010 (vgl. BGBl. I 2010, 450)
+
 ### § 70 — Verwaltungsbehörde
 
 Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-1. das Bundesamt für Naturschutz in den Fällen a)des § 69 Absatz 2 Nummer 5 und 6, Absatz 3 Nummer 21, Absatz 4 Nummer 3 und Absatz 6 bei Handlungen im Zusammenhang mit der Einfuhr in die oder der Ausfuhr aus der Gemeinschaft oder dem Verbringen in die oder aus der Bundesrepublik Deutschland,b)des § 69 Absatz 3 Nummer 24 bei Verletzungen der Auskunftspflicht gegenüber dem Bundesamt,c)des § 69 Absatz 3 Nummer 25 und Absatz 4 Nummer 4 bei Maßnahmen des Bundesamtes,d)des § 69 Absatz 4 Nummer 1 und Absatz 5 Nummer 2,e)von sonstigen Ordnungswidrigkeiten nach § 69 Absatz 1 bis 6, die im Bereich der deutschen ausschließlichen Wirtschaftszone oder des Festlandsockels begangen worden sind, des § 69 Absatz 2 Nummer 5 und 6, Absatz 3 Nummer 21, Absatz 4 Nummer 3 und Absatz 6 bei Handlungen im Zusammenhang mit der Einfuhr in die oder der Ausfuhr aus der Gemeinschaft oder dem Verbringen in die oder aus der Bundesrepublik Deutschland, des § 69 Absatz 3 Nummer 24 bei Verletzungen der Auskunftspflicht gegenüber dem Bundesamt, des § 69 Absatz 3 Nummer 25 und Absatz 4 Nummer 4 bei Maßnahmen des Bundesamtes, des § 69 Absatz 4 Nummer 1 und Absatz 5 Nummer 2, von sonstigen Ordnungswidrigkeiten nach § 69 Absatz 1 bis 6, die im Bereich der deutschen ausschließlichen Wirtschaftszone oder des Festlandsockels begangen worden sind,
+1. das Bundesamt für Naturschutz in den Fällen
+
+a) des § 69 Absatz 2 Nummer 5 und 6, Absatz 3 Nummer 21, Absatz 4 Nummer 3 und Absatz 6 bei Handlungen im Zusammenhang mit der Einfuhr in die oder der Ausfuhr aus der Gemeinschaft oder dem Verbringen in die oder aus der Bundesrepublik Deutschland,
+
+b) des § 69 Absatz 3 Nummer 24 bei Verletzungen der Auskunftspflicht gegenüber dem Bundesamt,
+
+c) des § 69 Absatz 3 Nummer 25 und Absatz 4 Nummer 4 bei Maßnahmen des Bundesamtes,
+
+d) des § 69 Absatz 4 Nummer 1 und Absatz 5 Nummer 2,
+
+e) von sonstigen Ordnungswidrigkeiten nach § 69 Absatz 1 bis 6, die im Bereich der deutschen ausschließlichen Wirtschaftszone oder des Festlandsockels begangen worden sind,
 
 2. das zuständige Hauptzollamt in den Fällen des § 69 Absatz 3 Nummer 22 und 23 und Absatz 4 Nummer 2,
 
@@ -1647,6 +2054,8 @@ Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordn
 2. § 69 Absatz 2 Nummer 1 Buchstabe b oder Nummer 4 Buchstabe b oder
 
 3. § 69 Absatz 3 Nummer 21, Absatz 4 Nummer 1 oder Absatz 5
+
+bezeichnete vorsätzliche Handlung begeht, die sich auf ein Tier oder eine Pflanze einer streng geschützten Art bezieht.
 
 (2) Ebenso wird bestraft, wer entgegen Artikel 8 Absatz 1 der Verordnung (EG) Nr. 338/97 des Rates vom 9. Dezember 1996 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 61 vom 3.3.1997, S. 1), die zuletzt durch die Verordnung (EG) Nr. 398/2009 (ABl. L 126 vom 21.5.2009, S. 5) geändert worden ist, ein Exemplar einer in Anhang A genannten Art
 
@@ -1670,7 +2079,11 @@ Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordn
 
 1a. entgegen § 44 Absatz 1 Nummer 1 Entwicklungsformen eines wild lebenden Tieres, das in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG aufgeführt ist, aus der Natur entnimmt,
 
-2. entgegen § 44 Absatz 2 Satz 1 Nummer 1 ein Tier oder eine Pflanze in Besitz oder Gewahrsam nimmt, in Besitz oder Gewahrsam hat oder be- oder verarbeitet, das oder die a)einer streng geschützten Art angehört, die in Anhang IV der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2006/105/EG (ABl. L 363 vom 20.12.2006, S. 368) geändert worden ist, aufgeführt ist oderb)einer besonders geschützten Art angehört, die in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG aufgeführt ist, oder einer streng geschützten Art angehört, die in Anhang IV der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2006/105/EG (ABl. L 363 vom 20.12.2006, S. 368) geändert worden ist, aufgeführt ist oder einer besonders geschützten Art angehört, die in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG aufgeführt ist, oder
+2. entgegen § 44 Absatz 2 Satz 1 Nummer 1 ein Tier oder eine Pflanze in Besitz oder Gewahrsam nimmt, in Besitz oder Gewahrsam hat oder be- oder verarbeitet, das oder die
+
+a) einer streng geschützten Art angehört, die in Anhang IV der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2006/105/EG (ABl. L 363 vom 20.12.2006, S. 368) geändert worden ist, aufgeführt ist oder
+
+b) einer besonders geschützten Art angehört, die in Artikel 4 Absatz 2 oder Anhang I der Richtlinie 2009/147/EG aufgeführt ist, oder
 
 3. eine in § 69 Absatz 2 Nummer 1 bis 4, Absatz 3 Nummer 21, Absatz 4 Nummer 1 oder Absatz 5 bezeichnete vorsätzliche Handlung gewerbs- oder gewohnheitsmäßig begeht.
 
@@ -1694,6 +2107,8 @@ Ist eine Ordnungswidrigkeit nach § 69 Absatz 1 bis 6 oder eine Straftat nach §
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
 
+eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten und § 74a des Strafgesetzbuches sind anzuwenden.
+
 ### § 73 — Befugnisse der Zollbehörden
 
 Die zuständigen Verwaltungsbehörden und die Staatsanwaltschaft können im Rahmen ihrer Zuständigkeit zur Aufklärung von Straftaten oder Ordnungswidrigkeiten nach diesem Gesetz Ermittlungen auch durch die Hauptzollämter oder die Behörden des Zollfahndungsdienstes und deren Beamte vornehmen lassen. § 21 Absatz 2 bis 4 des Außenwirtschaftsgesetzes gilt entsprechend.
@@ -1710,7 +2125,7 @@ Die zuständigen Verwaltungsbehörden und die Staatsanwaltschaft können im Rahm
 
 (2) Vor dem 3. April 2002 begonnene Verwaltungsverfahren sind nach § 29 des Bundesnaturschutzgesetzes in der bis zu diesem Tag geltenden Fassung zu Ende zu führen. Vor dem 1. März 2010 begonnene Verwaltungsverfahren sind nach § 58 des Bundesnaturschutzgesetzes in der bis zu diesem Tag geltenden Fassung zu Ende zu führen.
 
-(3) Die §§ 63 und 64 gelten auch für Vereine, die nach § 29 des Bundesnaturschutzgesetzes in der bis zum 3. April 2002 geltenden Fassung oder nach § 59 oder im Rahmen von § 60 Absatz 1 und 3 des Bundesnaturschutzgesetzes in der bis zum 1. März 2010 geltenden Fassung vom Bund oder den Ländern anerkannt worden sind.
+(3) (weggefallen)
 
 (4) § 45b Absatz 1 bis 6 sind nicht anzuwenden auf bereits genehmigte Vorhaben zur Errichtung und zum Betrieb von Windenergieanlagen an Land sowie auf solche Vorhaben,
 
@@ -1722,34 +2137,208 @@ Die zuständigen Verwaltungsbehörden und die Staatsanwaltschaft können im Rahm
 
 (6) Das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz prüft gemeinsam mit dem Bundesministerium für Wirtschaft und Klimaschutz unter Einbeziehung der maßgeblich betroffenen Verbände die Einführung einer probabilistischen Methode zur Berechnung der Kollisionswahrscheinlichkeit und legt dem Bundeskabinett hierzu bis zum 30. Juni 2023 einen Bericht zur Einführung der Methode oder einen Vorschlag zur Anpassung dieses Gesetzes oder eine Rechtsverordnung zur Einführung der Methode nach Maßgabe von § 54 Absatz 10c Satz 1 Nummer 1 vor. Das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz evaluiert gemeinsam mit dem Bundesministerium für Wirtschaft und Klimaschutz die in den §§ 45b bis 45d enthaltenen Bestimmungen über einen Zeitraum von zwei Jahren ab dem 29. Juli 2022 und danach alle drei Jahre.
 
-> § 74 Abs. 3 idF d. G v. 29.7.2009 I 2542: Hamburg - Abweichung durch § 21 Abs. 1 d. Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402 mWv 1.6.2010 (vgl. BGBl. I 2011, 93); geänderte Abweichung durch § 21 Abs. 1 Nr. 4 d. Hamburgischen Gesetzes zur Ausführung des Bundesnaturschutzgesetzes (HmbBNatSchAG) v. 11.5.2010 HmbGVBl. S. 350, 402, dieser geändert durch Art. 2 G v. 2.12.2013 HmbGVBl. S. 484, mWv 7.12.2013 (vgl. BGBl. I 2015, 123)
-
 ### Anlage 1 — (zu § 45b Absatz 1 bis 5)
+
+(Fundstelle des Originaltextes: BGBl. I 2022, 1365 - 1367)
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Bereiche zur Prüfung bei kollisionsgefährdeten Brutvogelarten |  |
+
+| Brutvogelarten | Nahbereich* | Zentraler Prüfbereich* | Erweiterter Prüfbereich* |
+| --- | --- | --- | --- |
+| Seeadler Haliaeetus albicilla | 500 | 2 000 | 5 000 |
+| Fischadler Pandion haliaetus | 500 | 1 000 | 3 000 |
+| Schreiadler Clanga pomarina | 1 500 | 3 000 | 5 000 |
+| Steinadler Aquila chrysaetos | 1 000 | 3 000 | 5 000 |
+| Wiesenweihe¹ Circus pygargus | 400 | 500 | 2 500 |
+| Kornweihe Circus cyaneus | 400 | 500 | 2 500 |
+| Rohrweihe¹ Circus aeruginosus | 400 | 500 | 2 500 |
+| Rotmilan Milvus milvus | 500 | 1 200 | 3 500 |
+| Schwarzmilan Milvus migrans | 500 | 1 000 | 2 500 |
+| Wanderfalke Falco peregrinus | 500 | 1 000 | 2 500 |
+| Baumfalke Falco subbuteo | 350 | 450 | 2 000 |
+| Wespenbussard Pernis apivorus | 500 | 1 000 | 2 000 |
+| Weißstorch Ciconia ciconia | 500 | 1 000 | 2 000 |
+| Sumpfohreule Asio flammeus | 500 | 1 000 | 2 500 |
+| Uhu¹ Bubo bubo | 500 | 1 000 | 2 500 |
+| * Abstände in Metern, gemessen vom Mastfußmittelpunkt |  |  |  |
+| ¹ Rohrweihe, Wiesenweihe und Uhu sind nur dann kollisionsgefährdet, wenn die Höhe der Rotorunterkante in Küstennähe (bis 100 Kilometer) weniger als 30 m, im weiteren Flachland weniger als 50 m oder in hügeligem Gelände weniger als 80 m beträgt. Dies gilt, mit Ausnahme der Rohrweihe, nicht für den Nahbereich. |  |  |  |
+
+Abschnitt 2
+
+Schutzmaßnahmen
+
+Zur Vermeidung der Tötung oder Verletzung von Exemplaren europäischer Vogelarten nach Abschnitt 1 durch Windenergieanlagen sind insbesondere nachfolgend aufgeführte Schutzmaßnahmen fachlich anerkannt:
+
+| Schutzmaßnahme | Beschreibung/Wirksamkeit |
+| --- | --- |
+| Kleinräumige Standortwahl (Micro-Siting) | Beschreibung: Im Einzelfall kann durch die Verlagerung von Windenergieanlagen die Konfliktintensität verringert werden, beispielsweise durch ein Herausrücken der Windenergieanlagen aus besonders kritischen Bereichen einer Vogelart oder durch das Freihalten von Flugrouten zu essentiellen Nahrungshabitaten. |
+|  | Wirksamkeit: Vermeidung bzw. Verminderung des Eintritts von Verbotstatbeständen oder des Umfangs von Schutzmaßnahmen. Für alle Arten der Tabelle in Abschnitt 1 wirksam. |
+| Antikollisionssystem | Beschreibung: Auf Basis automatisierter kamera- und/oder radarbasierter Detektion der Zielart muss das System in der Lage sein, bei Annäherung der Zielart rechtzeitig bei Unterschreitung einer vorab artspezifisch festgelegten Entfernung zur Windenergieanlage per Signal die Rotordrehgeschwindigkeit bis zum „Trudelbetrieb“ zu verringern. |
+|  | Wirksamkeit: Nach dem derzeitigen Stand der Wissenschaft und Technik kommt die Maßnahme in Deutschland derzeit nur für den Rotmilan in Frage, für den ein nachweislich wirksames, kamerabasiertes System zur Verfügung steht. Grundsätzlich erscheint es möglich, die Anwendung von Antikollisionssystemen zukünftig auch für weitere kollisionsgefährdete Großvögel, wie Seeadler, Fischadler, Schreiadler, Schwarzmilan und Weißstorch, einzusetzen. Antikollisionssysteme, deren Wirksamkeit noch nicht belegt ist, können im Einzelfall im Testbetrieb angeordnet werden, wenn begleitende Maßnahmen zur Erfolgskontrolle angeordnet werden. |
+| Abschaltung bei landwirtschaftlichen Bewirtschaftungsereignissen | Beschreibung: Vorübergehende Abschaltung im Falle der Grünlandmahd und Ernte von Feldfrüchten sowie des Pflügens zwischen 1. April und 31. August auf Flächen, die in weniger als 250 Metern Entfernung vom Mastfußmittelpunkt einer Windenergieanlage gelegen sind. Bei Windparks sind in Bezug auf die Ausgestaltung der Maßnahme gegebenenfalls die diesbezüglichen Besonderheiten zu berücksichtigen. Die Abschaltmaßnahmen erfolgen von Beginn des Bewirtschaftungsereignisses bis mindestens 24 Stunden nach Beendigung des Bewirtschaftungsereignisses jeweils von Sonnenaufgang bis Sonnenuntergang. Bei für den Artenschutz besonders konfliktträchtigen Standorten mit drei Brutvorkommen oder, bei besonders gefährdeten Vogelarten, mit zwei Brutvorkommen ist für mindestens 48 Stunden nach Beendigung des Bewirtschaftungsereignisses jeweils von Sonnenaufgang bis Sonnenuntergang abzuschalten. Die Maßnahme ist unter Berücksichtigung von artspezifischen Verhaltensmustern anzuordnen, insbesondere des von der Windgeschwindigkeit abhängigen Flugverhaltens beim Rotmilan. |
+|  | Wirksamkeit: Die Abschaltung bei Bewirtschaftungsereignissen trägt regelmäßig zur Senkung des Kollisionsrisikos bei und bringt eine übergreifende Vorteilswirkung mit sich. Durch die Abschaltung der Windenergieanlage während und kurz nach dem Bewirtschaftungsereignis wird eine wirksame Reduktion des temporär deutlich erhöhten Kollisionsrisikos erreicht. Die Maßnahme ist insbesondere für Rotmilan und Schwarzmilan, Rohrweihe, Schreiadler sowie den Weißstorch wirksam. |
+| Anlage von attraktiven Ausweichnahrungshabitaten | Beschreibung: Die Anlage von attraktiven Ausweichnahrungshabitaten wie zum Beispiel Feuchtland oder Nahrungsgewässern oder die Umstellung auf langfristig extensiv bewirtschaftete Ablenkflächen ist artspezifisch in ausreichend großem Umfang vorzunehmen. Über die Eignung und die Ausgestaltung der Fläche durch artspezifische Maßnahmen muss im Einzelfall entschieden werden. Eine vertragliche Sicherung zu Nutzungsbeschränkungen und/oder Bearbeitungsauflagen ist nachzuweisen. Die Umsetzung der Maßnahmen ist für die gesamte Betriebsdauer der Windenergieanlage durch vertragliche Vereinbarungen zwischen dem Vorhabenträger und den Flächenbewirtschaftern und -eigentümern sicherzustellen. Die Möglichkeit und Umsetzbarkeit solcher vertraglichen Regelungen ist der Genehmigungsbehörde vorab darzulegen. |
+|  | Wirksamkeit: Die Schutzmaßnahme ist insbesondere für Rotmilan, Schwarzmilan, Weißstorch, Baumfalke, Fischadler, Schreiadler, Weihen, Uhu, Sumpfohreule und Wespenbussard wirksam. Die Wirksamkeit der Schutzmaßnahme ergibt sich aus dem dauerhaften Weglocken der kollisionsgefährdeten Arten bzw. der Verlagerung der Flugaktivität aus dem Vorhabenbereich heraus. Eine Wirksamkeit ist, je nach Konstellation und Art auch nur ergänzend zu weiteren Maßnahmen anzunehmen. |
+| Senkung der Attraktivität von Habitaten im Mastfußbereich | Beschreibung: Die Minimierung und unattraktive Gestaltung des Mastfußbereiches (entspricht der vom Rotor überstrichenen Fläche zuzüglich eines Puffers von 50 Metern) sowie der Kranstellfläche kann dazu dienen, die Anlockwirkung von Flächen im direkten Umfeld der Windenergieanlage für kollisionsgefährdete Arten zu verringern. Hierfür ist die Schutzmaßnahme regelmäßig durchzuführen. Auf Kurzrasenvegetation, Brachen sowie auf zu mähendes Grünland ist in jedem Fall zu verzichten. Je nach Standort, der umgebenden Flächennutzung sowie dem betroffenen Artenspektrum kann es geboten sein, die Schutzmaßnahme einzelfallspezifisch anzupassen. |
+|  | Wirksamkeit: Die Schutzmaßnahme ist insbesondere für Rotmilan, Schwarzmilan, Schreiadler, Weißstorch und Wespenbussard wirksam. Die Maßnahme ist als alleinige Schutzmaßnahme nicht ausreichend. |
+| Phänologiebedingte Abschaltung | Beschreibung: Die phänologiebedingte Abschaltung von Windenergieanlagen umfasst bestimmte, abgrenzbare Entwicklungs-/Lebenszyklen mit erhöhter Nutzungsintensität des Brutplatzes (z. B. Balzzeit oder Zeit flügger Jungvögel). Sie beträgt in der Regel bis zu 4 oder bis zu 6 Wochen innerhalb des Zeitraums vom 1. März bis zum 31. August von Sonnenaufgang bis Sonnenuntergang. Die Zeiträume können bei bestimmten Witterungsbedingungen wie Starkregen oder hohen Windgeschwindigkeiten artspezifisch im Einzelfall beschränkt werden, sofern hinreichend belegt ist, dass auf Grund bestimmter artspezifischer Verhaltensmuster während dieser Zeiten keine regelmäßigen Flüge stattfinden, die zu einer signifikanten Erhöhung des Tötungs- und Verletzungsrisikos führen. |
+|  | Wirksamkeit: Die Maßnahme ist grundsätzlich für alle Arten wirksam. Da sie mit erheblichen Energieverlusten verbunden ist, soll sie aber nur angeordnet werden, wenn keine andere Maßnahme zur Verfügung steht. |
 
 ### Anlage 2 — (zu § 45b Absatz 6 und 9, zu § 45d Absatz 2)
 
-1. Begriffsbestimmungen Im Sinne dieser Anlage ist –AAHP der prozentuale Anteil des Jahresertrages der Windenergieanlage, der mindestens im Rahmen des jährlich zu leistenden Beitrags in ein Artenhilfsprogramm zu leisten ist und der mit 2 Prozent festgelegt wird,–AKSa die anzunehmende Abschaltung bei Verwendung eines Antikollisionssystems je Jahr, die mit 3 Prozent festgelegt wird,–AW der anzulegende Wert in Euro je Megawattstunde, auf Grundlage der durchschnittlichen, mengengewichteten Zuschlagswerte der vergangenen drei Ausschreibungen von Windenergieanlagen an Land, veröffentlicht durch die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen,–BAbs der prozentuale Anteil der Abschaltungen auf Grund individueller fachlich anerkannter Schutzmaßnahmen im Basisschutz; der Basisschutz umfasst alle fachlich anerkannten Schutzmaßnahmen inklusive Fledermausabschaltungen,–BMK die monetären Kosten in Euro aller individuellen fachlich anerkannten Schutzmaßnahmen im Basisschutz,–BMV der maximal zumutbare monetäre Verlust in Euro im Basisschutz über 20 Jahre,–BS der als Prozentwert im Verhältnis zum Jahresertrag ausgedrückte Schwellenwert für die Verringerung des Jahresertrages infolge von als Basisschutz erfolgenden Anordnungen von Schutzmaßnahmen, der in der artenschutzrechtlichen Ausnahme nicht überschritten werden darf, und der mit 4 Prozent für einen Regelfall-Standort oder mit 6 Prozent für einen windreichen Standort festgelegt wird,–d die prognostizierte Mindestnutzungsdauer einer Windenergieanlage an Land in Höhe von 20 Jahren,–Er der reale Energieertrag der Windenergieanlage in Megawattstunden des vergangenen Kalenderjahres,–Ernte die durchschnittliche Häufigkeit je Jahr eines Erntevorgangs je Flurstück, die mit 1 festgelegt wird,–Flma die anzunehmende Abschaltung zum Schutz von Fledermäusen, die mit 2,5 Prozent festgelegt oder auf Grundlage eines Gutachtens oder einer Untersuchung der Fledermausaktivitäten ermittelt wird; sollte der Antragsteller ein Gutachten oder eine Untersuchung der Fledermausaktivitäten beauftragen, ist der Prozentwert der Abschaltung im Verhältnis zum Jahresertrag aus dem Gutachten oder der Untersuchung anzusetzen,–FlstAusn die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage, auf denen drei Brutvorkommen oder zwei Brutvorkommen bei besonders gefährdeten Vogelarten betroffen sind,–FlstErnte die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Feldfrüchten, auf denen Erntevorgänge erfolgen,–FlstMahd die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Grünland, auf denen Mahdvorgänge erfolgen,–FlstPflügen die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Ackerland, auf denen Pflugvorgänge erfolgen,–h die anzunehmende Stundenanzahl bezogen auf die Abschaltung bei einem landwirtschaftlichen Bewirtschaftungsereignis (Ernte, Mahd, Pflügen), die mit 14 festgelegt wird,–ha die Anzahl der Stunden eines Jahres, die mit 8 760 festgelegt wird,–IK die Summe der Investitionskosten in Euro aller Schutzmaßnahmen,–KAS der Selbstbehalt von den Investitionskosten für den Antragsteller in Höhe von 17 000 Euro je Megawatt zu installierender Leistung,–Mahd die durchschnittliche Häufigkeit je Jahr eines Mahdvorgangs je Flurstück, die mit 4 festgelegt wird,–Mr der reale monetäre Ertrag der Windenergieanlage in Euro im vergangenen Kalenderjahr,–P die zu installierende Leistung der geplanten Windenergieanlage an Land in Megawatt, das heißt, die elektrische Wirkleistung, die eine Anlage bei bestimmungsgemäßem Betrieb ohne zeitliche Einschränkungen unbeschadet kurzfristiger geringfügiger Abweichungen technisch erbringen kann,–Pflügen die durchschnittliche Häufigkeit je Jahr eines Pflugvorgangs je Flurstück, die mit 0,5 festgelegt wird,–Phäno die Anzahl der Tage mit phänologischen Abschaltungen,–Regelfall-Standort ein Standort mit einem Gütefaktor ≤ 90 Prozent; die Prognose des Gütefaktors ist aus dem Ertragsgutachten zu entnehmen,–VBH die Anzahl der Vollbenutzungsstunden der Windenergieanlage, die aus den Ertragsgutachten zu entnehmen ist,–VBHr die Anzahl der realen Vollbenutzungsstunden der Windenergieanlage des vergangenen Kalenderjahres,–windreicher Standort ein Standort mit einem Gütefaktor > 90 Prozent; die Prognose des Gütefaktors ist aus dem Ertragsgutachten zu entnehmen,–ZAbs der prozentuale Anteil der Abschaltungen auf Grund individueller fachlich anerkannter Schutzmaßnahmen,–ZAHPa die Höhe des jährlich zu leistenden Beitrags in Euro in ein Artenhilfsprogramm,–ZMo die monetären Kosten in Euro der individuellen, fachlich anerkannten Schutzmaßnahmen in der Zumutbarkeit,–ZMV der maximal zumutbare monetäre Verlust in Euro über 20 Jahre,–Zum der als Prozentwert im Verhältnis zum Jahresertrag ausgedrückte Schwellenwert, oberhalb dessen Verringerungen des Jahresertrages infolge der Anordnung von Schutzmaßnahmen als nicht mehr zumutbar gelten, und der mit 6 Prozent für einen Regelfall-Standort oder mit 8 Prozent für einen windreichen Standort festgelegt wird; die Zumutbarkeitsschwelle umfasst alle fachlich anerkannten Schutzmaßnahmen inklusive Fledermausabschaltungen. AAHP der prozentuale Anteil des Jahresertrages der Windenergieanlage, der mindestens im Rahmen des jährlich zu leistenden Beitrags in ein Artenhilfsprogramm zu leisten ist und der mit 2 Prozent festgelegt wird, AKSa die anzunehmende Abschaltung bei Verwendung eines Antikollisionssystems je Jahr, die mit 3 Prozent festgelegt wird, AW der anzulegende Wert in Euro je Megawattstunde, auf Grundlage der durchschnittlichen, mengengewichteten Zuschlagswerte der vergangenen drei Ausschreibungen von Windenergieanlagen an Land, veröffentlicht durch die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen, BAbs der prozentuale Anteil der Abschaltungen auf Grund individueller fachlich anerkannter Schutzmaßnahmen im Basisschutz; der Basisschutz umfasst alle fachlich anerkannten Schutzmaßnahmen inklusive Fledermausabschaltungen, BMK die monetären Kosten in Euro aller individuellen fachlich anerkannten Schutzmaßnahmen im Basisschutz, BMV der maximal zumutbare monetäre Verlust in Euro im Basisschutz über 20 Jahre, BS der als Prozentwert im Verhältnis zum Jahresertrag ausgedrückte Schwellenwert für die Verringerung des Jahresertrages infolge von als Basisschutz erfolgenden Anordnungen von Schutzmaßnahmen, der in der artenschutzrechtlichen Ausnahme nicht überschritten werden darf, und der mit 4 Prozent für einen Regelfall-Standort oder mit 6 Prozent für einen windreichen Standort festgelegt wird, d die prognostizierte Mindestnutzungsdauer einer Windenergieanlage an Land in Höhe von 20 Jahren, Er der reale Energieertrag der Windenergieanlage in Megawattstunden des vergangenen Kalenderjahres, Ernte die durchschnittliche Häufigkeit je Jahr eines Erntevorgangs je Flurstück, die mit 1 festgelegt wird, Flma die anzunehmende Abschaltung zum Schutz von Fledermäusen, die mit 2,5 Prozent festgelegt oder auf Grundlage eines Gutachtens oder einer Untersuchung der Fledermausaktivitäten ermittelt wird; sollte der Antragsteller ein Gutachten oder eine Untersuchung der Fledermausaktivitäten beauftragen, ist der Prozentwert der Abschaltung im Verhältnis zum Jahresertrag aus dem Gutachten oder der Untersuchung anzusetzen, FlstAusn die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage, auf denen drei Brutvorkommen oder zwei Brutvorkommen bei besonders gefährdeten Vogelarten betroffen sind, FlstErnte die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Feldfrüchten, auf denen Erntevorgänge erfolgen, FlstMahd die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Grünland, auf denen Mahdvorgänge erfolgen, FlstPflügen die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Ackerland, auf denen Pflugvorgänge erfolgen, h die anzunehmende Stundenanzahl bezogen auf die Abschaltung bei einem landwirtschaftlichen Bewirtschaftungsereignis (Ernte, Mahd, Pflügen), die mit 14 festgelegt wird, ha die Anzahl der Stunden eines Jahres, die mit 8 760 festgelegt wird, IK die Summe der Investitionskosten in Euro aller Schutzmaßnahmen, KAS der Selbstbehalt von den Investitionskosten für den Antragsteller in Höhe von 17 000 Euro je Megawatt zu installierender Leistung, Mahd die durchschnittliche Häufigkeit je Jahr eines Mahdvorgangs je Flurstück, die mit 4 festgelegt wird, Mr der reale monetäre Ertrag der Windenergieanlage in Euro im vergangenen Kalenderjahr, P die zu installierende Leistung der geplanten Windenergieanlage an Land in Megawatt, das heißt, die elektrische Wirkleistung, die eine Anlage bei bestimmungsgemäßem Betrieb ohne zeitliche Einschränkungen unbeschadet kurzfristiger geringfügiger Abweichungen technisch erbringen kann, Pflügen die durchschnittliche Häufigkeit je Jahr eines Pflugvorgangs je Flurstück, die mit 0,5 festgelegt wird, Phäno die Anzahl der Tage mit phänologischen Abschaltungen, Regelfall-Standort ein Standort mit einem Gütefaktor ≤ 90 Prozent; die Prognose des Gütefaktors ist aus dem Ertragsgutachten zu entnehmen, VBH die Anzahl der Vollbenutzungsstunden der Windenergieanlage, die aus den Ertragsgutachten zu entnehmen ist, VBHr die Anzahl der realen Vollbenutzungsstunden der Windenergieanlage des vergangenen Kalenderjahres, windreicher Standort ein Standort mit einem Gütefaktor > 90 Prozent; die Prognose des Gütefaktors ist aus dem Ertragsgutachten zu entnehmen, ZAbs der prozentuale Anteil der Abschaltungen auf Grund individueller fachlich anerkannter Schutzmaßnahmen, ZAHPa die Höhe des jährlich zu leistenden Beitrags in Euro in ein Artenhilfsprogramm, ZMo die monetären Kosten in Euro der individuellen, fachlich anerkannten Schutzmaßnahmen in der Zumutbarkeit, ZMV der maximal zumutbare monetäre Verlust in Euro über 20 Jahre, Zum der als Prozentwert im Verhältnis zum Jahresertrag ausgedrückte Schwellenwert, oberhalb dessen Verringerungen des Jahresertrages infolge der Anordnung von Schutzmaßnahmen als nicht mehr zumutbar gelten, und der mit 6 Prozent für einen Regelfall-Standort oder mit 8 Prozent für einen windreichen Standort festgelegt wird; die Zumutbarkeitsschwelle umfasst alle fachlich anerkannten Schutzmaßnahmen inklusive Fledermausabschaltungen.
+(Fundstelle: BGBl. I 2022, 1368 - 1370)
 
-2. Berechnung der Zumutbarkeitsschwelle Die Zumutbarkeitsschwelle für die Anordnung von Schutzmaßnahmen für Windenergieanlagen an Land nach § 45b Absatz 6 wird nach folgenden Formeln bestimmt, bei deren Berechnung auf zwei Nachkommastellen zu runden ist:
+| Zumutbarkeit und Höhe der Zahlung in Artenhilfsprogramme |  |
+| --- | --- |
 
-2.1 Maximal zumutbarer monetärer Verlust ZMV = P · VBH · Zum · AW · d
+1. Begriffsbestimmungen
+
+Im Sinne dieser Anlage ist
+
+– AAHP der prozentuale Anteil des Jahresertrages der Windenergieanlage, der mindestens im Rahmen des jährlich zu leistenden Beitrags in ein Artenhilfsprogramm zu leisten ist und der mit 2 Prozent festgelegt wird,
+
+– AKSa die anzunehmende Abschaltung bei Verwendung eines Antikollisionssystems je Jahr, die mit 3 Prozent festgelegt wird,
+
+– AW der anzulegende Wert in Euro je Megawattstunde, auf Grundlage der durchschnittlichen, mengengewichteten Zuschlagswerte der vergangenen drei Ausschreibungen von Windenergieanlagen an Land, veröffentlicht durch die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen,
+
+– BAbs der prozentuale Anteil der Abschaltungen auf Grund individueller fachlich anerkannter Schutzmaßnahmen im Basisschutz; der Basisschutz umfasst alle fachlich anerkannten Schutzmaßnahmen inklusive Fledermausabschaltungen,
+
+– BMK die monetären Kosten in Euro aller individuellen fachlich anerkannten Schutzmaßnahmen im Basisschutz,
+
+– BMV der maximal zumutbare monetäre Verlust in Euro im Basisschutz über 20 Jahre,
+
+– BS der als Prozentwert im Verhältnis zum Jahresertrag ausgedrückte Schwellenwert für die Verringerung des Jahresertrages infolge von als Basisschutz erfolgenden Anordnungen von Schutzmaßnahmen, der in der artenschutzrechtlichen Ausnahme nicht überschritten werden darf, und der mit 4 Prozent für einen Regelfall-Standort oder mit 6 Prozent für einen windreichen Standort festgelegt wird,
+
+– d die prognostizierte Mindestnutzungsdauer einer Windenergieanlage an Land in Höhe von 20 Jahren,
+
+– Er der reale Energieertrag der Windenergieanlage in Megawattstunden des vergangenen Kalenderjahres,
+
+– Ernte die durchschnittliche Häufigkeit je Jahr eines Erntevorgangs je Flurstück, die mit 1 festgelegt wird,
+
+– Flma die anzunehmende Abschaltung zum Schutz von Fledermäusen, die mit 2,5 Prozent festgelegt oder auf Grundlage eines Gutachtens oder einer Untersuchung der Fledermausaktivitäten ermittelt wird; sollte der Antragsteller ein Gutachten oder eine Untersuchung der Fledermausaktivitäten beauftragen, ist der Prozentwert der Abschaltung im Verhältnis zum Jahresertrag aus dem Gutachten oder der Untersuchung anzusetzen,
+
+– FlstAusn die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage, auf denen drei Brutvorkommen oder zwei Brutvorkommen bei besonders gefährdeten Vogelarten betroffen sind,
+
+– FlstErnte die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Feldfrüchten, auf denen Erntevorgänge erfolgen,
+
+– FlstMahd die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Grünland, auf denen Mahdvorgänge erfolgen,
+
+– FlstPflügen die Anzahl der Flurstücke in einem Umkreis von 250 Metern um den Mastfußmittelpunkt der Windenergieanlage mit Ackerland, auf denen Pflugvorgänge erfolgen,
+
+– h die anzunehmende Stundenanzahl bezogen auf die Abschaltung bei einem landwirtschaftlichen Bewirtschaftungsereignis (Ernte, Mahd, Pflügen), die mit 14 festgelegt wird,
+
+– ha die Anzahl der Stunden eines Jahres, die mit 8 760 festgelegt wird,
+
+– IK die Summe der Investitionskosten in Euro aller Schutzmaßnahmen,
+
+– KAS der Selbstbehalt von den Investitionskosten für den Antragsteller in Höhe von 17 000 Euro je Megawatt zu installierender Leistung,
+
+– Mahd die durchschnittliche Häufigkeit je Jahr eines Mahdvorgangs je Flurstück, die mit 4 festgelegt wird,
+
+– Mr der reale monetäre Ertrag der Windenergieanlage in Euro im vergangenen Kalenderjahr,
+
+– P die zu installierende Leistung der geplanten Windenergieanlage an Land in Megawatt, das heißt, die elektrische Wirkleistung, die eine Anlage bei bestimmungsgemäßem Betrieb ohne zeitliche Einschränkungen unbeschadet kurzfristiger geringfügiger Abweichungen technisch erbringen kann,
+
+– Pflügen die durchschnittliche Häufigkeit je Jahr eines Pflugvorgangs je Flurstück, die mit 0,5 festgelegt wird,
+
+– Phäno die Anzahl der Tage mit phänologischen Abschaltungen,
+
+– Regelfall-Standort ein Standort mit einem Gütefaktor ≤ 90 Prozent; die Prognose des Gütefaktors ist aus dem Ertragsgutachten zu entnehmen,
+
+– VBH die Anzahl der Vollbenutzungsstunden der Windenergieanlage, die aus den Ertragsgutachten zu entnehmen ist,
+
+– VBHr die Anzahl der realen Vollbenutzungsstunden der Windenergieanlage des vergangenen Kalenderjahres,
+
+– windreicher Standort ein Standort mit einem Gütefaktor > 90 Prozent; die Prognose des Gütefaktors ist aus dem Ertragsgutachten zu entnehmen,
+
+– ZAbs der prozentuale Anteil der Abschaltungen auf Grund individueller fachlich anerkannter Schutzmaßnahmen,
+
+– ZAHPa die Höhe des jährlich zu leistenden Beitrags in Euro in ein Artenhilfsprogramm,
+
+– ZMo die monetären Kosten in Euro der individuellen, fachlich anerkannten Schutzmaßnahmen in der Zumutbarkeit,
+
+– ZMV der maximal zumutbare monetäre Verlust in Euro über 20 Jahre,
+
+– Zum der als Prozentwert im Verhältnis zum Jahresertrag ausgedrückte Schwellenwert, oberhalb dessen Verringerungen des Jahresertrages infolge der Anordnung von Schutzmaßnahmen als nicht mehr zumutbar gelten, und der mit 6 Prozent für einen Regelfall-Standort oder mit 8 Prozent für einen windreichen Standort festgelegt wird; die Zumutbarkeitsschwelle umfasst alle fachlich anerkannten Schutzmaßnahmen inklusive Fledermausabschaltungen.
+
+2. Berechnung der Zumutbarkeitsschwelle
+
+Die Zumutbarkeitsschwelle für die Anordnung von Schutzmaßnahmen für Windenergieanlagen an Land nach § 45b Absatz 6 wird nach folgenden Formeln bestimmt, bei deren Berechnung auf zwei Nachkommastellen zu runden ist:
+
+2.1 Maximal zumutbarer monetärer Verlust
+
+ZMV = P · VBH · Zum · AW · d
 
 2.2 Prozentualer Anteil der Abschaltungen
 
-2.3 Monetäre Zumutbarkeit der Maßnahmen ZMo = P · VBH · ZAbs · AW · d + (IK – KAS) Ergibt sich bei der Berechnung von (IK– KAS) ein Wert kleiner null, wird das Ergebnis der Subtraktion von (IK – KAS) mit null festgesetzt. Ist ZMo ≤ ZMV sind die Schutzmaßnahmen zumutbar und es erfolgt keine Zahlung in Artenhilfsprogramme. Ist ZMo > ZMV gelten die Schutzmaßnahmen als unzumutbar und die Berechnungen ab Nummer 3 sind durchzuführen.
+Die Formel ZAbs wird wie folgt gefasst:
+
+[Abbildung: siehe amtliche Fassung]
+
+Werden keine Abschaltungen auf Grund landwirtschaftlicher Bewirtschaftungsereignisse angeordnet, ist ((FlstMahd · Mahd) + (FlstErnte · Ernte) + (FlstPflügen · Pflügen)) · h + (FlstAusn · h) bei der Berechnung aus der Formel zu streichen.
+
+Werden nur einzelne Abschaltungen auf Grund landwirtschaftlicher Bewirtschaftungsereignisse (nur Mahd, nur Ernte oder nur Pflügen oder eine andere Kombination dieser drei Ereignisse) angeordnet, ist das nicht angeordnete Ereignis aus der Formel zu streichen, das heißt (FlstMahd · Mahd) oder (FlstErnte · Ernte) oder (FlstPflügen · Pflügen).
+
+Werden keine phänologischen Abschaltungen angeordnet, ist (Phäno · h) bei der Berechnung aus der Formel zu streichen.
+
+Ist ZAbs ≤ Zum können die Abschaltungen zumutbar sein, sofern sie auch monetär zumutbar sind (Berechnung durch Nummer 2.3).
+
+Ist ZAbs > Zum gelten die Abschaltungen als unzumutbar und die Berechnungen ab Nummer 3 sind durchzuführen.
+
+2.3 Monetäre Zumutbarkeit der Maßnahmen
+
+ZMo = P · VBH · ZAbs · AW · d + (IK – KAS)
+
+Ergibt sich bei der Berechnung von (IK– KAS) ein Wert kleiner null, wird das Ergebnis der Subtraktion von (IK – KAS) mit null festgesetzt.
+
+Ist ZMo ≤ ZMV sind die Schutzmaßnahmen zumutbar und es erfolgt keine Zahlung in Artenhilfsprogramme.
+
+Ist ZMo > ZMV gelten die Schutzmaßnahmen als unzumutbar und die Berechnungen ab Nummer 3 sind durchzuführen.
 
 3. Berechnung des Basisschutzes in der artenschutzrechtlichen Ausnahme
 
-3.1 Maximal zulässiger monetärer Verlust im Basisschutz BMV = P · VBH · BS · d · AW
+3.1 Maximal zulässiger monetärer Verlust im Basisschutz
+
+BMV = P · VBH · BS · d · AW
 
 3.2 Prozentualer Anteil der Abschaltungen im Basisschutz
 
-3.3 Monetäre Kosten der Maßnahmen im Basisschutz BMK = BAbs · P · VBH · AW · d + (IK – KAS) Ergibt sich bei der Berechnung von (IK – KAS) ein Wert kleiner null, wird das Ergebnis der Subtraktion von IK – KAS mit null festgesetzt. Ist BMK > BMV sind die Maßnahmen unzulässig und müssen reduziert werden, bis BMK ≤ BMV. Ist BMK ≤ BMV sind die Maßnahmen zulässig und werden bei der Berechnung der Zahlung in Artenhilfsprogramme (Nummer 4) berücksichtigt.
+Die Formel BAbs wird wie folgt gefasst:
+
+[Abbildung: siehe amtliche Fassung]
+
+Werden keine Abschaltungen auf Grund landwirtschaftlicher Bewirtschaftungsereignisse angeordnet, ist ((FlstMahd · Mahd) + (FlstErnte · Ernte) + (FlstPflügen · Pflügen)) · h + (FlstAusn · h) bei der Berechnung aus der Formel zu streichen.
+
+Werden nur einzelne Abschaltungen auf Grund landwirtschaftlicher Bewirtschaftungsereignisse (nur Mahd, nur Ernte oder nur Pflügen oder eine andere Kombination dieser drei Ereignisse) angeordnet, ist das nicht angeordnete Ereignis aus der Formel zu streichen, das heißt (FlstMahd · Mahd) oder (FlstErnte · Ernte) oder (FlstPflügen · Pflügen).
+
+Werden keine phänologischen Abschaltungen angeordnet, ist (Phäno · h) bei der Berechnung aus der Formel zu streichen.
+
+Ist BAbs > BS, sind die Maßnahmen unzulässig und müssen reduziert werden, bis BAbs ≤ BS.
+
+Ist BAbs ≤ BS, sind die Maßnahmen zulässig und werden bei der Berechnung der Zahlung in Artenhilfsprogramme (Nummer 4) berücksichtigt.
+
+3.3 Monetäre Kosten der Maßnahmen im Basisschutz
+
+BMK = BAbs · P · VBH · AW · d + (IK – KAS)
+
+Ergibt sich bei der Berechnung von (IK – KAS) ein Wert kleiner null, wird das Ergebnis der Subtraktion von IK – KAS mit null festgesetzt.
+
+Ist BMK > BMV sind die Maßnahmen unzulässig und müssen reduziert werden, bis BMK ≤ BMV.
+
+Ist BMK ≤ BMV sind die Maßnahmen zulässig und werden bei der Berechnung der Zahlung in Artenhilfsprogramme (Nummer 4) berücksichtigt.
 
 4. Berechnung der Zahlungen in Artenhilfsprogramme
 
-4.1 Berechnung des realen Energieertrags im vergangenen Kalenderjahr Er = P · VBHr
+4.1 Berechnung des realen Energieertrags im vergangenen Kalenderjahr
 
-4.2 Berechnung des realen monetären Ertrags im vergangenen Kalenderjahr Mr = Er · AW
+Er = P · VBHr
+
+4.2 Berechnung des realen monetären Ertrags im vergangenen Kalenderjahr
+
+Mr = Er · AW
 
 4.3 Berechnung der Höhe des zu zahlenden Beitrags in das Artenhilfsprogramm für das vergangene Kalenderjahr
+
+[Abbildung: siehe amtliche Fassung]

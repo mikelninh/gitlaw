@@ -8,6 +8,46 @@
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |
+| --- | --- |
+| Prüfungsausschüsse |  |
+| § 1 | Errichtung |
+| § 2 | Zusammensetzung und Berufung |
+| § 3 | Ausschluß und Befangenheit |
+| § 4 | Beschlußfähigkeit und Abstimmung |
+| § 5 | Geschäftsführung |
+| § 6 | Verschwiegenheit |
+| Zweiter Abschnitt |  |
+| Zulassung zur Prüfung |  |
+| § 7 | Zulassungsvoraussetzungen |
+| § 8 | Anmeldung zur Prüfung |
+| § 9 | Entscheidung über die Zulassung |
+| Dritter Abschnitt |  |
+| Durchführung der Prüfung |  |
+| § 10 | Prüfungstermine |
+| § 11 | Prüfungsgegenstand |
+| § 12 | Gliederung der Prüfung |
+| § 13 | Schriftlicher Teil der Prüfung |
+| § 14 | Mündlicher Teil der Prüfung |
+| § 15 | Nichtöffentlichkeit |
+| § 16 | Ausweispflicht und Belehrung |
+| § 17 | Täuschungshandlungen und Ordnungsverstöße |
+| § 18 | Rücktritt und Nichtteilnahme |
+| Vierter Abschnitt |  |
+| Bewertung und Feststellung der Prüfungsergebnisse sowie Prüfungszeugnis |  |
+| § 19 | Bewertung der Prüfungsleistungen |
+| § 20 | Feststellung und Bekanntgabe des Prüfungsergebnisses |
+| § 21 | Prüfungszeugnis |
+| § 22 | Nichtbestandene Prüfung |
+| Fünfter Abschnitt |  |
+| Wiederholungsprüfung |  |
+| § 23 | Wiederholungsprüfung |
+| Sechster Abschnitt |  |
+| Schluß- und Übergangsvorschriften |  |
+| § 24 | Prüfungsunterlagen |
+| § 25 | Berlin-Klausel |
+| § 26 | Inkrafttreten und Übergangsvorschriften |
+
 ### Eingangsformel
 
 Auf Grund des § 57 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes in der im Bundesgesetzblatt Teil III, Gliederungsnummer 9240-1, veröffentlichten bereinigten Fassung, der zuletzt durch § 70 Abs. 2 des Gesetzes vom 15. März 1974 (BGBl. I S. 721) geändert worden ist, wird verordnet:
@@ -29,6 +69,8 @@ Auf Grund des § 57 Abs. 1 Nr. 3 des Personenbeförderungsgesetzes in der im Bun
 2. Beamten des höheren nichttechnischen Verwaltungsdienstes mit Befähigung zum Richteramt oder diesen vergleichbaren Beschäftigten,
 
 3. bestätigten Straßenbahnbetriebsleitern
+
+die Mitglieder des Prüfungsausschusses jeweils für fünf Jahre. Die Mitglieder müssen für die Prüfungsgebiete sachkundig und für die Mitwirkung im Prüfungswesen geeignet sein.
 
 (2) Die Mitglieder des Prüfungsausschusses können von der berufenden Behörde nach Absatz 1 aus wichtigem Grund abberufen werden.
 
@@ -70,7 +112,15 @@ Die Mitglieder des Prüfungsausschusses haben über alle Prüfungsvorgänge gege
 
 Zur Prüfung wird auf Antrag einmalig zugelassen, wer
 
-1. ein Studium des Bauingenieurwesens, der Elektrotechnik, des Maschinenbaus oder einer Ingenieurwissenschaft des Verkehrswesens ana)einer deutschen wissenschaftlichen Hochschule,b)einer deutschen staatlichen oder staatlich anerkannten Fachhochschule,c)einer von der zuständigen Stelle des Landes als gleichwertig anerkannten ausländischen Hochschule einer deutschen wissenschaftlichen Hochschule, einer deutschen staatlichen oder staatlich anerkannten Fachhochschule, einer von der zuständigen Stelle des Landes als gleichwertig anerkannten ausländischen Hochschule erfolgreich abgeschlossen hat und
+1. ein Studium des Bauingenieurwesens, der Elektrotechnik, des Maschinenbaus oder einer Ingenieurwissenschaft des Verkehrswesens an
+
+a) einer deutschen wissenschaftlichen Hochschule,
+
+b) einer deutschen staatlichen oder staatlich anerkannten Fachhochschule,
+
+c) einer von der zuständigen Stelle des Landes als gleichwertig anerkannten ausländischen Hochschule
+
+erfolgreich abgeschlossen hat und
 
 2. mindestens drei Jahre in Straßenbahnunternehmen in den für den Bau und Betrieb der Straßenbahn wesentlichen Fachbereichen als Ingenieur tätig gewesen ist; Tätigkeiten bei anderen Stellen als Ingenieur in der Planung, dem Bau, dem Betrieb oder der Überwachung spurgebundener Bahnen können bis zu einem Jahr angerechnet werden.
 
@@ -244,6 +294,18 @@ Die Kandidaten haben sich auf Verlangen des Vorsitzenden des Prüfungsausschusse
 
 (1) Die einzelnen schriftlichen Arbeiten und die Leistungen in jedem Fach des mündlichen Teils der Prüfung sind wie folgt zu bewerten:
 
+Sehr gut (1), wenn eine Leistung den Anforderungen in besonderem Maße entspricht;
+
+gut (2), wenn eine Leistung den Anforderungen voll entspricht;
+
+befriedigend (3), wenn eine Leistung im allgemeinen den Anforderungen entspricht;
+
+ausreichend (4), wenn eine Leistung zwar Mängel aufweist, aber im ganzen den Anforderungen noch entspricht;
+
+mangelhaft (5), wenn eine Leistung den Anforderungen nicht entspricht, jedoch erkennen läßt, daß die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können;
+
+ungenügend (6), wenn eine Leistung den Anforderungen nicht entspricht und selbst die Grundkenntnisse so lückenhaft sind, daß die Mängel in absehbarer Zeit nicht behoben werden können.
+
 (2) Bei der Bewertung der Prüfungsleistungen sind neben Kenntnissen auch Form und Ausdrucksweise zu berücksichtigen.
 
 ### § 20 — Feststellung und Bekanntgabe des Prüfungsergebnisses
@@ -305,3 +367,7 @@ Wer die Prüfung bestanden hat, erhält hierüber ein Zeugnis, das vom Vorsitzen
 (5) Hat der Kandidat die nach Absatz 4 durchgeführte Wiederholungsprüfung nach Inkrafttreten dieser Verordnung nicht bestanden, ist eine zweite Wiederholung der Prüfung nur nach § 23 dieser Verordnung zulässig.
 
 ### Schlußformel
+
+Der Bundesrat hat zugestimmt.
+
+Der Bundesminister für Verkehr

@@ -1,6 +1,4 @@
-# Satzung der DSL Bank AG (Anhang des
-Gesetzes über die Umwandlung der Deutschen Siedlungs- und
-Landesrentenbank in eine Aktiengesellschaft)
+# Satzung der DSL Bank AG (Anhang des Gesetzes über die Umwandlung der Deutschen Siedlungs- und Landesrentenbank in eine Aktiengesellschaft)
 
 **Abkürzung:** DSLBSa
 **Ausfertigungsdatum:** 1999-12-16
@@ -196,6 +194,8 @@ Die Mitglieder des Aufsichtsrats haben - auch nach dem Ausscheiden aus dem Amt -
 (1) Vorstand und Aufsichtsrat sind ermächtigt, bei der Feststellung des Jahresabschlusses Beträge bis zur Hälfte des Jahresüberschusses in andere Gewinnrücklagen einzustellen. Sie sind darüber hinaus ermächtigt, weitere Beträge bis zu einem Viertel des Jahresüberschusses in andere Gewinnrücklagen einzustellen, solange die anderen Gewinnrücklagen die Hälfte des Grundkapitals nicht übersteigen oder insoweit sie nach der Einstellung die Hälfte des Grundkapitals nicht übersteigen würden.
 
 (2) Stellt die Hauptversammlung den Jahresabschluss fest, so ist ein Viertel des Jahresüberschusses in andere Gewinnrücklagen einzustellen.
+
+(3) Bei der Errechnung des gemäß Absatz 1 oder 2 in andere Gewinnrücklagen einzustellenden Teils des Jahresüberschusses sind vorweg Zuweisungen zu gesetzlichen Rücklagen und Verlustvorträge abzuziehen. Der Bilanzgewinn wird an die Aktionäre verteilt, soweit die Hauptversammlung nicht eine andere Verwendung beschließt.
 
 ### § 25 — Bundesrechnungshof
 

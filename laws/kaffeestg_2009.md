@@ -52,6 +52,8 @@
 
 10. bei einer Ware, die mehr als 700 bis 900 Gramm löslichen Kaffee je Kilogramm enthält, 3,83 Euro je Kilogramm der Ware.
 
+(3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung die Art und Weise der Bestimmung der für die Besteuerung maßgebenden Kaffeemengen und -arten festzulegen und kaffeehaltige Waren nach dem tatsächlichen Kaffeegehalt zu besteuern.
+
 ### § 3 — Kaffeehaltige Waren
 
 Für kaffeehaltige Waren gelten die §§ 15 bis 19 entsprechend.
@@ -64,7 +66,21 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. Verfahren der Steueraussetzung: steuerliches Verfahren, das auf die Herstellung, die Bearbeitung, die Verarbeitung, die Lagerung in Steuerlagern sowie die Beförderung von Kaffee unter Aussetzung der Kaffeesteuer anzuwenden ist;
 
-3. steuerrechtlich freier Verkehr: Verkehr, der Kaffee erfasst, der a)sich in keinem der folgenden Verfahren befindet: aa)in dem Verfahren der Steueraussetzung nach Nummer 2,bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex undb)nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegt; sich in keinem der folgenden Verfahren befindet: aa)in dem Verfahren der Steueraussetzung nach Nummer 2,bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und in dem Verfahren der Steueraussetzung nach Nummer 2, in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex, in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex, in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex, in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegt;
+3. steuerrechtlich freier Verkehr: Verkehr, der Kaffee erfasst, der
+
+a) sich in keinem der folgenden Verfahren befindet:
+
+aa) in dem Verfahren der Steueraussetzung nach Nummer 2,
+
+bb) in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,
+
+cc) in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,
+
+dd) in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,
+
+ee) in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und
+
+b) nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegt;
 
 4. Verbrauchsteuergebiet der Europäischen Union: das Gebiet, in dem die Systemrichtlinie gilt;
 
@@ -150,15 +166,27 @@ Im Sinn dieses Gesetzes ist oder sind
 
 6. im Fall des Absatzes 1 Nummer 6 im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik der Union
 
+und eine Freistellungsbescheinigung (Artikel 12 der Systemrichtlinie) vorliegen.
+
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Verfahren für den Empfang unter Steueraussetzung mit Freistellungsbescheinigung für Begünstigte näher zu regeln und zur Verfahrensvereinfachung anstelle einer Freistellungsbescheinigung andere geeignete Dokumente zuzulassen.
 
 ### § 9 — Beförderungen im und aus dem Steuergebiet
 
 (1) Kaffee darf unter Steueraussetzung befördert werden
 
-1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet a)in andere Steuerlager im Steuergebiet,b)zu Begünstigten (§ 8),c)an Empfänger in anderen Mitgliedstaaten oderd)unmittelbar oder über andere Mitgliedstaaten aus dem Steuergebiet zu einem Ort, an dem der Kaffee das Verbrauchsteuergebiet der Europäischen Union verlässt oder in das externe Versandverfahren nach Artikel 226 des Unionszollkodex überführt wird, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 264 vom 30.9.2016, S. 44; L 192 vom 30.7.2018, S. 62), die zuletzt durch die Delegierte Verordnung (EU) 2020/877 (ABl. L 203 vom 26.6.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, vorgesehen ist; in andere Steuerlager im Steuergebiet, zu Begünstigten (§ 8), an Empfänger in anderen Mitgliedstaaten oder unmittelbar oder über andere Mitgliedstaaten aus dem Steuergebiet zu einem Ort, an dem der Kaffee das Verbrauchsteuergebiet der Europäischen Union verlässt oder in das externe Versandverfahren nach Artikel 226 des Unionszollkodex überführt wird, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 264 vom 30.9.2016, S. 44; L 192 vom 30.7.2018, S. 62), die zuletzt durch die Delegierte Verordnung (EU) 2020/877 (ABl. L 203 vom 26.6.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, vorgesehen ist;
+1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet
+
+a) in andere Steuerlager im Steuergebiet,
+
+b) zu Begünstigten (§ 8),
+
+c) an Empfänger in anderen Mitgliedstaaten oder
+
+d) unmittelbar oder über andere Mitgliedstaaten aus dem Steuergebiet zu einem Ort, an dem der Kaffee das Verbrauchsteuergebiet der Europäischen Union verlässt oder in das externe Versandverfahren nach Artikel 226 des Unionszollkodex überführt wird, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 264 vom 30.9.2016, S. 44; L 192 vom 30.7.2018, S. 62), die zuletzt durch die Delegierte Verordnung (EU) 2020/877 (ABl. L 203 vom 26.6.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, vorgesehen ist;
 
 2. aus anderen Mitgliedstaaten in Steuerlager im Steuergebiet.
+
+Für Beförderungen unter Steueraussetzung im Steuergebiet an Begünstigte (§ 8) ist zusätzlich eine Freistellungsbescheinigung erforderlich, soweit nicht nach § 8 Absatz 3 andere Dokumente anstelle der Freistellungsbescheinigung zugelassen worden sind.
 
 (2) Wenn Steuerbelange gefährdet erscheinen, hat in den Fällen des Absatzes 1 Nummer 1 der Steuerlagerinhaber als Versender oder der registrierte Versender Sicherheit für die Beförderung zu leisten. Das Hauptzollamt kann auf Antrag zulassen, dass die Sicherheit durch den Eigentümer, den Beförderer oder den Empfänger des Kaffees geleistet wird.
 
@@ -210,6 +238,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. vollständig oder teilweise unwiederbringlich verloren gegangen ist.
 
+Dies gilt auch für die Fälle, in denen eine Zerstörung vorher angezeigt wurde. Kaffee gilt dann als vollständig zerstört oder vollständig oder teilweise unwiederbringlich verloren gegangen, wenn er als Kaffee nicht mehr genutzt werden kann. Die vollständige Zerstörung sowie der unwiederbringliche Gesamt- oder Teilverlust des Kaffees sind hinreichend nachzuweisen. Eine Überführung in den steuerrechtlich freien Verkehr findet nicht statt, wenn der Kaffee auf Grund seiner Beschaffenheit während des Verfahrens der Steueraussetzung teilweise verloren gegangen ist.
+
 (4) In den Fällen des Absatzes 2 Nummer 3 entsteht die Steuer nicht, wenn der Versender innerhalb von vier Monaten nach Beginn der Beförderung im Sinn des § 9 nachweist, dass der Kaffee
 
 1. zu Personen befördert worden ist, die zum Empfang von Kaffee unter Steueraussetzung berechtigt sind,
@@ -218,13 +248,25 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. ordnungsgemäß ausgeführt worden ist.
 
+Die Steuer entsteht auch dann nicht, wenn der Kaffee
+
+1. das Steuergebiet auf Grund unvorhersehbarer Umstände nur kurzzeitig verlassen hat und im Anschluss daran wieder zu Personen im Sinn des Satzes 1 Nummer 1 im Steuergebiet befördert worden ist oder
+
+2. zu einem anderen zugelassenen Ort befördert worden ist als zu Beginn der Beförderung vorgesehen.
+
+Die Unregelmäßigkeit darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist für die Vorlage des Nachweises an dem Tag, an dem durch eine Steueraufsichtsmaßnahme oder durch eine Außenprüfung festgestellt wurde, dass eine Unregelmäßigkeit eingetreten ist.
+
 (5) Steuerschuldner ist oder sind in den Fällen
 
 1. des Absatzes 2 Nummer 1 der Steuerlagerinhaber, daneben bei einer unrechtmäßigen Entnahme die Person, die den Kaffee entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war,
 
 2. des Absatzes 2 Nummer 2 der Hersteller und jede an der Herstellung beteiligte Person,
 
-3. des Absatzes 2 Nummer 3: a)bei Beförderungen nach § 9 Absatz 1 Nummer 1 der Steuerlagerinhaber als Versender oder der registrierte Versender und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die den Kaffee aus der Beförderung entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war,b)bei Beförderungen nach § 9 Absatz 1 Nummer 2 der Steuerlagerinhaber und daneben die Person, die den Kaffee aus der Beförderung entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war. bei Beförderungen nach § 9 Absatz 1 Nummer 1 der Steuerlagerinhaber als Versender oder der registrierte Versender und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die den Kaffee aus der Beförderung entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war, bei Beförderungen nach § 9 Absatz 1 Nummer 2 der Steuerlagerinhaber und daneben die Person, die den Kaffee aus der Beförderung entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war.
+3. des Absatzes 2 Nummer 3:
+
+a) bei Beförderungen nach § 9 Absatz 1 Nummer 1 der Steuerlagerinhaber als Versender oder der registrierte Versender und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die den Kaffee aus der Beförderung entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war,
+
+b) bei Beförderungen nach § 9 Absatz 1 Nummer 2 der Steuerlagerinhaber und daneben die Person, die den Kaffee aus der Beförderung entnommen hat oder in deren Namen der Kaffee entnommen wurde sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war.
 
 (6) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
@@ -259,6 +301,8 @@ Im Sinn dieses Gesetzes ist oder sind
 1. jede Person nach Artikel 77 Absatz 3 des Unionszollkodex,
 
 2. jede andere Person, die an einem unrechtmäßigen Eingang beteiligt ist.
+
+§ 11 Absatz 6 gilt entsprechend.
 
 (3) Für die Fälligkeit, den Zahlungsaufschub, das Erlöschen in anderen Fällen als denen des Absatzes 1 Nummer 3 sowie die Nacherhebung, den Erlass und die Erstattung, in anderen Fällen als nach den Artikeln 119 und 120 des Unionszollkodex und das Steuerverfahren gelten die Zollvorschriften sinngemäß. Abweichend von Satz 1 bleiben die §§ 163 und 227 der Abgabenordnung unberührt.
 
@@ -296,6 +340,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. den außerhalb des Steuergebietes in Empfang genommenen Kaffee in das Steuergebiet befördert oder befördern lässt.
 
+Die Steuer entsteht nicht, sofern sich an die Beförderung eine Steuerbefreiung anschließt. Steuerschuldner ist der Bezieher des Kaffees.
+
 (2) Gelangt Kaffee aus dem zollrechtlich freien Verkehr eines anderen Mitgliedstaats zu gewerblichen Zwecken anders als in den in Absatz 1 genannten Fällen in das Steuergebiet, entsteht die Steuer dadurch, dass der Kaffee erstmals im Steuergebiet in Besitz gehalten oder verwendet wird. In allen anderen Fällen entsteht die Steuer mit dem Inbesitzhalten des Kaffees, wenn die Steuer im Steuergebiet noch nicht erhoben wurde. Dies gilt nicht, wenn der in Besitz gehaltene Kaffee
 
 1. im Anschluss an die Beförderung von der Steuer befreit ist,
@@ -303,6 +349,8 @@ Im Sinn dieses Gesetzes ist oder sind
 2. nicht für das Steuergebiet bestimmt ist und unter Berücksichtigung des Absatzes 4 Satz 2 durch das Steuergebiet befördert wird oder
 
 3. sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befindet, aber nicht im Steuergebiet zum Verkauf steht.
+
+Steuerschuldner ist, wer den Kaffee versendet, in Besitz hält oder verwendet.
 
 (3) § 11 Absatz 3 und 6 gilt entsprechend.
 
@@ -376,7 +424,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 1. der Kaffee in der Annahme befördert wurde, dass für diesen ein Steueraussetzungsverfahren nach § 9 wirksam eröffnet worden ist, und
 
-2. dieser Kaffee a)zu Personen befördert worden ist, die zum Empfang von Kaffee unter Steueraussetzung berechtigt sind,b)zu Empfängern in anderen Mitgliedstaaten befördert worden ist oderc)ordnungsgemäß ausgeführt worden ist. zu Personen befördert worden ist, die zum Empfang von Kaffee unter Steueraussetzung berechtigt sind, zu Empfängern in anderen Mitgliedstaaten befördert worden ist oder ordnungsgemäß ausgeführt worden ist.
+2. dieser Kaffee
+
+a) zu Personen befördert worden ist, die zum Empfang von Kaffee unter Steueraussetzung berechtigt sind,
+
+b) zu Empfängern in anderen Mitgliedstaaten befördert worden ist oder
+
+c) ordnungsgemäß ausgeführt worden ist.
+
+Die Unwirksamkeit des Steueraussetzungsverfahrens darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist für die Vorlage des Nachweises an dem Tag, an dem durch eine Steueraufsichtsmaßnahme oder durch eine Außenprüfung festgestellt wurde, dass das Steueraussetzungsverfahren nach § 9 unwirksam war. Die Steuer wird nur erlassen oder erstattet, sofern der Betrag 500 Euro je Beförderung übersteigt.
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
@@ -402,11 +458,29 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. nach § 17 Absatz 2 Satz 2 befördert oder in Besitz gehalten wird.
 
+Die §§ 215, 216 der Abgabenordnung finden entsprechende Anwendung.
+
 ### § 23 — Besondere Ermächtigungen
 
 (1) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. in Durchführung völkerrechtlicher Übereinkünfte a)zum Zweck der Umsetzung der aa)einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,bb)nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens odercc)nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen,b)Kaffee und kaffeehaltige Waren, die zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt sind, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Verfahrensvorschriften zu erlassen,c)Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen,d)zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht; zum Zweck der Umsetzung der aa)einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,bb)nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens odercc)nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen, einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens, nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens oder nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954 Kaffee und kaffeehaltige Waren, die zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt sind, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Verfahrensvorschriften zu erlassen, Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen, zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
+1. in Durchführung völkerrechtlicher Übereinkünfte
+
+a) zum Zweck der Umsetzung der
+
+aa) einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,
+
+bb) nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens oder
+
+cc) nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954
+
+gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen,
+
+b) Kaffee und kaffeehaltige Waren, die zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt sind, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Verfahrensvorschriften zu erlassen,
+
+c) Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen,
+
+d) zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
 
 2. die Steuerbefreiungen, die für Tätigkeiten der Union im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik vorgesehen sind, näher zu regeln sowie das Steuerverfahren zu bestimmen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
 
@@ -416,7 +490,23 @@ Im Sinn dieses Gesetzes ist oder sind
 
 5. im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat alternativ zur qualifizierten elektronischen Signatur ein anderes sicheres Verfahren zuzulassen, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. § 87a Absatz 6 Satz 2 der Abgabenordnung gilt entsprechend. In der Rechtsverordnung können auch Ausnahmen von der Pflicht zur Verwendung des nach Satz 1 zugelassenen Verfahrens vorgesehen werden. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist;
 
-6. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln: a)die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,b)das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,c)die Art und Weise der Übermittlung der Daten,d)die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,e)die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,f)die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,g)den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist; die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung, das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten, die Art und Weise der Übermittlung der Daten, die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten, die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden, die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat, den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+6. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln:
+
+a) die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,
+
+b) das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,
+
+c) die Art und Weise der Übermittlung der Daten,
+
+d) die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,
+
+e) die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,
+
+f) die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,
+
+g) den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+
+Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist;
 
 7. den Wortlaut des Gesetzes an geänderte Fassungen oder Neufassungen des Zollkodex anzupassen, soweit sich hieraus steuerliche Änderungen nicht ergeben;
 

@@ -22,6 +22,8 @@ Auf Grund des § 13 Abs. 4 des Bundesausbildungsförderungsgesetzes in der Fassu
 
 4. Aufwendungen für die Krankenversicherung (§ 5).
 
+Satz 1 Nr. 3 und 4 gilt entsprechend für Praktika nach § 5 Abs. 5 des Gesetzes.
+
 (2) Zuschläge nach dieser Verordnung werden nicht geleistet, soweit § 12 Abs. 4 des Gesetzes gilt.
 
 ### § 2 — Höhe des Auslandszuschlags

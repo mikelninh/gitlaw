@@ -32,6 +32,8 @@ Die Einrichtungen (§ 1) sind aufgelöst.
 
 4. der Organisation Todt (OT)
 
+entstanden sind.
+
 (2) Diesem Gesetz unterliegen vorbehaltlich des § 27 nicht Ansprüche, die sich auf Grund besatzungsrechtlicher Vorschriften oder Maßnahmen gegen denjenigen richten, der Vermögen einer Einrichtung (§ 1) gemäß der Direktive Nr. 50 des Kontrollrats erworben hat. Auf einem Vermögensgegenstand ruhende Ansprüche im Sinne von Artikel V Abs. 5 dieser Direktive sind nur folgende Ansprüche:
 
 1. Ansprüche aus einem Recht an einem Grundstück, die durch dieses Recht gesicherten Ansprüche sowie Ansprüche aus einer öffentlichen Last des Grundstücks,
@@ -66,6 +68,8 @@ Zu erfüllen sind
 
 2. Ansprüche (§ 1), die auf einer Verletzung des Lebens, des Körpers, der Gesundheit oder der Freiheit beruhen und nicht auf Zahlung von Renten gerichtet sind, jedoch nicht über den Betrag der Leistungen hinaus, die das Bundesentschädigungsgesetz für Schäden dieser Art vorsieht,
 
+sofern nicht wegen des Schadens Ansprüche entstanden sind, die bereits der Regelung des § 5 Abs. 1 des Allgemeinen Kriegsfolgengesetzes unterliegen.
+
 (2) Absatz 1 ist nicht anzuwenden auf Ansprüche, die unmittelbar oder mittelbar auf nationalsozialistischen Gewaltmaßnahmen im Sinne des § 2 des Bundesentschädigungsgesetzes beruhen, oder auf Ansprüche zugunsten von Personen, die unter der nationalsozialistischen Gewaltherrschaft aus Gründen ihrer Nationalität geschädigt worden sind, sowie auf Ansprüche zugunsten der Hinterbliebenen dieser Personen.
 
 (3) Absatz 1 ist ferner nicht anzuwenden, wenn die Verletzung bei der Vorbereitung oder Ausführung einer nationalsozialistischen Gewaltmaßnahme, an der sich der Verletzte beteiligt hatte, oder unmittelbar danach entstanden war.
@@ -88,6 +92,8 @@ Zu erfüllen sind
 
 3. sich gegen die freiheitliche demokratische Grundordnung im Sinne des Grundgesetzes betätigt haben,
 
+sowie von Rechtsnachfolgern und Hinterbliebenen dieser Personen.
+
 (2) § 7 findet ferner keine Anwendung, wenn und soweit die Erfüllung des Anspruchs (§ 1) nur wegen der engen Verbindung des Gläubigers zum Nationalsozialismus von einer Einrichtung (§ 1) übernommen worden ist.
 
 ### § 9 — Wohnsitzvoraussetzungen
@@ -100,7 +106,17 @@ Zu erfüllen sind
 
 3. natürlichen Personen, die nach dem 31. Dezember 1952 aus der sowjetischen Besatzungszone oder aus dem sowjetisch besetzten Sektor von Berlin im Wege der Notaufnahme oder eines vergleichbaren Verfahrens zugezogen sind und am 31. Dezember 1961 ihren Wohnsitz oder ständigen Aufenthalt im Geltungsbereich dieses Gesetzes gehabt haben;
 
-4. natürlichen Personen, die nach dem 31. Dezember 1952 ihren Wohnsitz oder ständigen Aufenthalt im Geltungsbereich dieses Gesetzes genommen haben oder nehmen, sofern siea)anerkannte Vertriebene nach § 1 des Bundesvertriebenengesetzes sind und nicht mehr als sechs Monate vorher die zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete oder das Gebiet desjenigen Staates, aus dem sie vertrieben oder ausgesiedelt worden sind, verlassen haben; hierbei werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 1 Abs. 2 Nr. 3 des Bundesvertriebenengesetzes bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone oder im sowjetisch besetzten Sektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; oder anerkannte Vertriebene nach § 1 des Bundesvertriebenengesetzes sind und nicht mehr als sechs Monate vorher die zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete oder das Gebiet desjenigen Staates, aus dem sie vertrieben oder ausgesiedelt worden sind, verlassen haben; hierbei werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 1 Abs. 2 Nr. 3 des Bundesvertriebenengesetzes bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone oder im sowjetisch besetzten Sektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; oder b)c)anerkannte Sowjetzonenflüchtlinge nach § 3 des Bundesvertriebenengesetzes sind, oder d)im Wege der Familienzusammenführung zu ihren Ehegatten oder als Minderjährige zu ihren Eltern oder als hilfsbedürftige Elternteile zu ihren Kindern zugezogen sind, vorausgesetzt, daß der nachträglich Zugezogene mit einer Person zusammengeführt wird, die schon am 31. Dezember 1952 im Geltungsbereich dieses Gesetz den Wohnsitz oder ständigen Aufenthalt hatte oder unter Buchstabe a, b oder c fällt; dabei sind im Verhältnis zwischen Eltern und Kinder auch Schwiegerkinder zu berücksichtigen, wenn das einzige oder letzte Kind verstorben oder verschollen ist. anerkannte Sowjetzonenflüchtlinge nach § 3 des Bundesvertriebenengesetzes sind, oder im Wege der Familienzusammenführung zu ihren Ehegatten oder als Minderjährige zu ihren Eltern oder als hilfsbedürftige Elternteile zu ihren Kindern zugezogen sind, vorausgesetzt, daß der nachträglich Zugezogene mit einer Person zusammengeführt wird, die schon am 31. Dezember 1952 im Geltungsbereich dieses Gesetz den Wohnsitz oder ständigen Aufenthalt hatte oder unter Buchstabe a, b oder c fällt; dabei sind im Verhältnis zwischen Eltern und Kinder auch Schwiegerkinder zu berücksichtigen, wenn das einzige oder letzte Kind verstorben oder verschollen ist.
+4. natürlichen Personen, die nach dem 31. Dezember 1952 ihren Wohnsitz oder ständigen Aufenthalt im Geltungsbereich dieses Gesetzes genommen haben oder nehmen, sofern sie
+
+a) anerkannte Vertriebene nach § 1 des Bundesvertriebenengesetzes sind und nicht mehr als sechs Monate vorher die zur Zeit unter fremder Verwaltung stehenden deutschen Ostgebiete oder das Gebiet desjenigen Staates, aus dem sie vertrieben oder ausgesiedelt worden sind, verlassen haben; hierbei werden solche Zeiten nicht mitgerechnet, in denen ein Vertriebener nach Verlassen eines der in § 1 Abs. 2 Nr. 3 des Bundesvertriebenengesetzes bezeichneten Staaten, aus dem er vertrieben oder ausgesiedelt worden ist, in einem anderen der dort bezeichneten Staaten sich aufgehalten hat, ferner nicht solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger im Anschluß an die Aussiedlung erkrankt und infolgedessen zur Fortsetzung der Reise außerstande war, sowie solche Zeiten, in denen er oder ein mit ihm ausgesiedelter Familienangehöriger in der sowjetischen Besatzungszone oder im sowjetisch besetzten Sektor von Berlin aus Gründen, die er nicht zu vertreten hat, gewaltsam festgehalten worden ist; oder
+
+b)
+
+c) anerkannte Sowjetzonenflüchtlinge nach § 3 des Bundesvertriebenengesetzes sind, oder
+
+d) im Wege der Familienzusammenführung zu ihren Ehegatten oder als Minderjährige zu ihren Eltern oder als hilfsbedürftige Elternteile zu ihren Kindern zugezogen sind, vorausgesetzt, daß der nachträglich Zugezogene mit einer Person zusammengeführt wird, die schon am 31. Dezember 1952 im Geltungsbereich dieses Gesetz den Wohnsitz oder ständigen Aufenthalt hatte oder unter Buchstabe a, b oder c fällt; dabei sind im Verhältnis zwischen Eltern und Kinder auch Schwiegerkinder zu berücksichtigen, wenn das einzige oder letzte Kind verstorben oder verschollen ist.
+
+Die Ansprüche der unter Nummern 3 und 4 fallenden Personen auf Zahlung von Renten sind nur für die Zeit vom Ersten des Monats ab zu erfüllen, in dem sie unter den Voraussetzungen der Nummern 3 und 4 ihren Wohnsitz oder ständigen Aufenthalt im Geltungsbereich dieses Gesetzes genommen haben.
 
 (2) Ansprüche, die zum Gesamtgut einer ehelichen Gütergemeinschaft oder zum gemeinschaftlichen Vermögen einer Erbengemeinschaft gehören, können auch dann geltend gemacht werden, wenn die Voraussetzungen des Absatzes 1 in der Person nur eines der Mitberechtigten gegeben sind.
 
@@ -146,6 +162,8 @@ Anmeldestelle für die nach diesem Gesetz vom Bund zu erfüllenden Ansprüche is
 
 3. in den Fällen des § 9 Abs. 1 Nr. 4 mit dem Zeitpunkt, in dem nach Inkrafttreten dieses Gesetzes der Wohnsitz oder ständige Aufenthalt begründet worden ist.
 
+Die Frist gilt auch dann als gewahrt, wenn der Anspruch innerhalb der Frist bei einer unzuständigen Dienststelle im Geltungsbereich dieses Gesetzes angemeldet wird.
+
 (2) War der Antragsteller ohne sein Verschulden verhindert, die Anmeldefrist einzuhalten, so ist ihm auf Antrag Nachsicht zu gewähren. Nach Ablauf eines Jahres, von dem Ende der versäumten Frist an gerechnet, kann Nachsichtgewährung nicht mehr beantragt werden.
 
 (3) Ablehnende Entscheidungen der Oberfinanzdirektion München sind nach den Vorschriften des Verwaltungszustellungsgesetzes zuzustellen.
@@ -154,8 +172,7 @@ Anmeldestelle für die nach diesem Gesetz vom Bund zu erfüllenden Ansprüche is
 
 Lehnt die Anmeldestelle (§ 17) die Erfüllung eines nach § 16 angemeldeten Anspruchs ab, so kann der Anspruch nur innerhalb von sechs Monaten und nur vor dem Gericht geltend gemacht werden, das nach der Natur des Anspruchs zuständig ist. Entsprechendes gilt, wenn die Nachsichtgewährung nach § 18 Abs. 2 verlangt wird. Die Frist ist eine Notfrist im Sinne der Zivilprozeßordnung. Sie beginnt mit Zustellung des Ablehnungsbescheides; § 58 der Verwaltungsgerichtsordnung gilt entsprechend. Die Frist gilt auch dann als gewahrt, wenn der Anspruch bei einem unzuständigen Gericht geltend gemacht wird.
 
-## Dritter Abschnitt: Sozialversicherungsrechtliche
-Ansprüche
+## Dritter Abschnitt: Sozialversicherungsrechtliche Ansprüche
 
 ### § 20 — Nachversicherung
 
@@ -191,8 +208,7 @@ Den Trägern der gesetzlichen Rentenversicherung werden die Leistungen, die auf 
 
 (4) § 20 Abs. 4 und §§ 21 bis 23 gelten entsprechend.
 
-## Zweiter Teil: Vermögenswerte der NSDAP und ihrer
-Einrichtungen
+## Zweiter Teil: Vermögenswerte der NSDAP und ihrer Einrichtungen
 
 ### § 24 — Vermögensübergang
 
@@ -205,6 +221,8 @@ Einrichtungen
 2. die auf Grund des Artikels 3 Abs. 1 der Verordnung Nr. 254 des Hohen Kommissars des Vereinigten Königreichs für Deutschland vom 18. Juni 1954 (Amtsblatt der Alliierten Hohen Kommission für Deutschland S. 3003) auf ein Land übertragen sind, oder
 
 3. die nach Artikel 1 der Verordnung Nr. 141 des Französischen Oberkommandos in Deutschland (Journal Officiel S. 1312) oder nach Artikel 9 der Verordnung Nr. 49-24 des Hohen Kommissars der Republik Frankreich im Saargebiet vom 28. Juni 1949 (Amtsblatt des Saarlandes S. 611) einem Land übergeben und die nicht auf eine Organisation nach den Artikel II oder III der Direktive Nr. 50 des Kontrollrats übertragen worden sind,
+
+sind Vermögen des Landes.
 
 ## Dritter Teil: Schlußbestimmungen
 

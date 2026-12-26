@@ -2,7 +2,8 @@
 
 **Abkürzung:** AbwAG
 **Ausfertigungsdatum:** 1976-09-13
-**Stand:** Neugefasst durch Bek. v. 18.1.2005 I 114
+**Stand:** Zuletzt geändert durch Art. 2 V v. 22.8.2018 I 1327
+**Hinweis:** Neugefasst durch Bek. v. 18.1.2005 I 114
 
 ---
 
@@ -21,6 +22,8 @@ Für das Einleiten von Abwasser in ein Gewässer im Sinne von § 3 Nummer 1 bis 
 (3) Abwasserbehandlungsanlage im Sinne dieses Gesetzes ist eine Einrichtung, die dazu dient, die Schädlichkeit des Abwassers zu vermindern oder zu beseitigen; ihr steht eine Einrichtung gleich, die dazu dient, die Entstehung von Abwasser ganz oder teilweise zu verhindern.
 
 ### § 3 — Bewertungsgrundlage
+
+(1) Die Abwasserabgabe richtet sich nach der Schädlichkeit des Abwassers, die unter Zugrundelegung der oxidierbaren Stoffe, des Phosphors, des Stickstoffs, der organischen Halogenverbindungen, der Metalle Quecksilber, Cadmium, Chrom, Nickel, Blei, Kupfer und ihrer Verbindungen sowie der Giftigkeit des Abwassers gegenüber Fischeiern nach der Anlage zu diesem Gesetz in Schadeinheiten bestimmt wird. Eine Bewertung der Schädlichkeit entfällt außer bei Niederschlagswasser (§ 7) und Kleineinleitungen (§ 8), wenn die der Ermittlung der Zahl der Schadeinheiten zugrunde zu legende Schadstoffkonzentration oder Jahresmenge die in der Anlage angegebenen Schwellenwerte nicht überschreitet oder der Verdünnungsfaktor G(tief)EI nicht mehr als 2 beträgt.
 
 (2) In den Fällen des § 9 Abs. 3 (Flusskläranlagen) richtet sich die Abgabe nach der Zahl der Schadeinheiten im Gewässer unterhalb der Flusskläranlage.
 
@@ -52,16 +55,13 @@ Für das Einleiten von Abwasser in ein Gewässer im Sinne von § 3 Nummer 1 bis 
 
 (2) § 4 Abs. 2 bis 5 gilt entsprechend.
 
-### § 7 — Pauschalierung bei Einleitung von verschmutztem
-Niederschlagswasser
+### § 7 — Pauschalierung bei Einleitung von verschmutztem Niederschlagswasser
 
 (1) Die Zahl der Schadeinheiten von Niederschlagswasser, das über eine öffentliche Kanalisation eingeleitet wird, beträgt zwölf vom Hundert der Zahl der angeschlossenen Einwohner. Wird das Niederschlagswasser von befestigten gewerblichen Flächen über eine nichtöffentliche Kanalisation eingeleitet, sind der Abgabenberechnung 18 Schadeinheiten je volles Hektar zugrunde zu legen, wenn die befestigten gewerblichen Flächen größer als drei Hektar sind. Die Zahl der angeschlossenen Einwohner oder die Größe der befestigten Fläche kann geschätzt werden.
 
 (2) Die Länder können bestimmen, unter welchen Voraussetzungen die Einleitung von Niederschlagswasser ganz oder zum Teil abgabefrei bleibt.
 
-### § 8 — Pauschalierung bei Kleineinleitungen von
-Schmutzwasser aus Haushaltungen und ähnlichem
-Schmutzwasser
+### § 8 — Pauschalierung bei Kleineinleitungen von Schmutzwasser aus Haushaltungen und ähnlichem Schmutzwasser
 
 (1) Die Zahl der Schadeinheiten von Schmutzwasser aus Haushaltungen und ähnlichem Schmutzwasser, für das eine Körperschaft des öffentlichen Rechts nach § 9 Abs. 2 Satz 2 abgabepflichtig ist, beträgt die Hälfte der Zahl der nicht an die Kanalisation angeschlossenen Einwohner, soweit die Länder nichts anderes bestimmen. Ist die Zahl der Einwohner nicht oder nur mit unverhältnismäßigem Aufwand zu ermitteln, kann sie geschätzt werden.
 
@@ -77,11 +77,29 @@ Schmutzwasser
 
 (3) Wird das Wasser eines Gewässers in einer Flusskläranlage gereinigt, können die Länder bestimmen, dass an Stelle der Einleiter eines festzulegenden Einzugsbereichs der Betreiber der Flusskläranlage abgabepflichtig ist. Absatz 2 Satz 3 gilt entsprechend.
 
+(4) Die Abgabepflicht entsteht bis zum 31. Dezember 1980 nicht. Der Abgabesatz beträgt für jede Schadeinheit
+
+| - ab 1. Januar 1981 | 12 DM, |
+| --- | --- |
+| - ab 1. Januar 1982 | 18 DM, |
+| - ab 1. Januar 1983 | 24 DM, |
+| - ab 1. Januar 1984 | 30 DM, |
+| - ab 1. Januar 1985 | 36 DM, |
+| - ab 1. Januar 1986 | 40 DM, |
+| - ab 1. Januar 1991 | 50 DM, |
+| - ab 1. Januar 1993 | 60 DM, |
+| - ab 1. Januar 1997 | 70 DM, |
+| - ab 1. Januar 2002 | 35,79 Euro |
+
+im Jahr.
+
 (5) Der Abgabesatz nach Absatz 4 ermäßigt sich außer bei Niederschlagswasser (§ 7) und bei Kleineinleitungen (§ 8) um 75 vom Hundert, vom Veranlagungsjahr 1999 an um die Hälfte für die Schadeinheiten, die nicht vermieden werden, obwohl
 
 1. der Inhalt des Bescheides nach § 4 Absatz 1 oder die Erklärung nach § 6 Absatz 1 Satz 1 mindestens den in einer Rechtsverordnung nach § 7a des Wasserhaushaltsgesetzes in der am 28. Februar 2010 geltenden Fassung oder § 23 Absatz 1 Nummer 3 in Verbindung mit § 57 Absatz 2 des Wasserhaushaltsgesetzes festgelegten Anforderungen entspricht und
 
 2. die in einer Rechtsverordnung nach Nummer 1 festgelegten Anforderungen im Veranlagungszeitraum eingehalten werden.
+
+Satz 1 gilt entsprechend, wenn für die im Bescheid nach § 4 Absatz 1 festgesetzten oder die nach § 6 Absatz 1 Satz 1 erklärten Überwachungswerte in einer Rechtsverordnung nach Satz 1 Nummer 1 keine Anforderungen festgelegt sind.
 
 (6) Im Falle einer Erklärung nach § 4 Abs. 5 berechnet sich die Ermäßigung nach dem erklärten Wert, wenn der Bescheid im Anschluss an die Erklärung an den erklärten Wert angepasst wird und dieser die Voraussetzungen des Absatzes 5 erfüllt.
 
@@ -105,8 +123,7 @@ Schmutzwasser
 
 (5) Werden in dem in Artikel 3 des Einigungsvertrages genannten Gebiet Abwasseranlagen errichtet oder erweitert, deren Aufwendungen nach Absatz 3 oder 4 verrechnungsfähig sind, so können die Aufwendungen oder Leistungen hierzu nach Maßgabe der Absätze 3 und 4 auch mit Abwasserabgaben verrechnet werden, die der Abgabepflichtige für andere Einleitungen in diesem Gebiet bis zum Veranlagungsjahr 2005 schuldet.
 
-## Vierter Abschnitt: Festsetzung, Erhebung und
-Verwendung der Abgabe
+## Vierter Abschnitt: Festsetzung, Erhebung und Verwendung der Abgabe
 
 ### § 11 — Veranlagungszeitraum, Erklärungspflicht
 
@@ -148,8 +165,7 @@ Widerspruch und Anfechtungsklage gegen die Anforderung der Abgabe haben keine au
 
 ## Fünfter Abschnitt: Gemeinsame Vorschriften; Schlussvorschriften
 
-### § 14 — Anwendung von Straf- und Bußgeldvorschriften
-der Abgabenordnung
+### § 14 — Anwendung von Straf- und Bußgeldvorschriften der Abgabenordnung
 
 Für die Hinterziehung von Abwasserabgaben gelten die Strafvorschriften des § 370 Abs. 1, 2 und 4 und des § 371 der Abgabenordnung (AO 1977) entsprechend, für die Verkürzung von Abwasserabgaben gilt die Bußgeldvorschrift des § 378 der Abgabenordnung (AO 1977) entsprechend.
 
@@ -176,5 +192,31 @@ Für die Hinterziehung von Abwasserabgaben gelten die Strafvorschriften des § 3
 (Inkrafttreten)
 
 ### Anlage — (zu § 3)
+
+(Fundstelle: BGBl. I 2005, 119; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(1) Die Bewertungen der Schadstoffe und Schadstoffgruppen sowie die Schwellenwerte ergeben sich aus folgender Tabelle:
+
+| Nr. | Bewertete Schadstoffe und Schadstoffgruppen | Einer Schadeinheit entsprechen jeweils folgende volle Messeinheiten | Schwellenwerte nach Konzentration und Jahresmenge | Verfahren zur Bestimmung der Schädlichkeit des Abwassers |
+| --- | --- | --- | --- | --- |
+| 1 | Oxidierbare Stoffe in chemischem Sauerstoffbedarf (CSB) | 50 Kilogramm Sauerstoff | 20 Milligramm je Liter und |  |
+| 250 Kilogramm Jahresmenge | 303 |  |  |  |
+| 2 | Phosphor | 3 Kilogramm | 0,1 Milligramm je Liter und |  |
+| 15 Kilogramm Jahresmenge | 108 |  |  |  |
+| 3 | Stickstoff als Summe der Einzelbestimmungen aus Nitratstickstoff, Nitritstickstoff und Ammoniumstickstoff | 25 Kilogramm | 5 Milligramm je Liter und | Nitratstickstoff: 106 |
+| 125 Kilogramm Jahresmenge | Nitritstickstoff: 107 Ammoniumstickstoff: 202 |  |  |  |
+| 4 | Organische Halogenverbindungen als adsorbierbare organisch gebundene Halogene (AOX) | 2 Kilogramm Halogen, berechnet als organisch gebundenes Chlor | 100 Mikrogramm je Liter und |  |
+| 10 Kilogramm Jahresmenge | 302 |  |  |  |
+| 5 | Metalle und ihre Verbindungen: |  | und |  |
+| 5.1 | Quecksilber | 20 Gramm | 1 Mikrogramm 100 Gramm | 215 |
+| 5.2 | Cadmium | 100 Gramm | 5 Mikrogramm 500 Gramm | 207 |
+| 5.3 | Chrom | 500 Gramm | 50 Mikrogramm 2,5 Kilogramm | 209 |
+| 5.4 | Nickel | 500 Gramm | 50 Mikrogramm 2,5 Kilogramm | 214 |
+| 5.5 | Blei | 500 Gramm | 50 Mikrogramm 2,5 Kilogramm | 206 |
+| 5.6 | Kupfer | 1 000 Gramm | 100 Mikrogramm 5 Kilogramm | 213 |
+| Metall | je Liter Jahresmenge |  |  |  |
+| 6 | Giftigkeit gegenüber Fischeiern | 6 000 Kubikmeter Abwasser geteilt durch G(tief)EI | G(tief)EI = 2 | 401 |
+
+G(tief)EI ist der Verdünnungsfaktor, bei dem Abwasser im Fischeitest nicht mehr giftig ist. Die Verfahren zur Bestimmung der Schädlichkeit des Abwassers entsprechen den Analyse- und Messverfahren nach den Nummern, die in Anlage 1 der Abwasserverordnung angegeben sind.
 
 (2) Wird Abwasser in Küstengewässer eingeleitet, bleibt die Giftigkeit gegenüber Fischeiern insoweit unberücksichtigt, als sie auf dem Gehalt an solchen Salzen beruht, die den Hauptbestandteilen des Meerwassers gleichen. Das Gleiche gilt für das Einleiten von Abwasser in Mündungsstrecken oberirdischer Gewässer in das Meer, die einen ähnlichen natürlichen Salzgehalt wie die Küstengewässer aufweisen.

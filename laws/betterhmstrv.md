@@ -3,6 +3,7 @@
 **Abkürzung:** BetTerHMstrV
 **Ausfertigungsdatum:** 2021-02-16
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 96 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-104 v. 21.1.1993 I 87 (BetTerMstrV)
 
 ---
 
@@ -18,7 +19,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Werkstein- und Terrazzohersteller-Handwerk hat der Prüfling die berufliche Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Werkstein- und Terrazzohersteller-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowiei)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Werkstein- und Terrazzohersteller-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie
+
+i) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -26,9 +45,55 @@ In den Teilen I und II der Meisterprüfung im Werkstein- und Terrazzohersteller-
 
 4. Geschäfts- und Arbeitsprozesse zum Erbringen der Leistungen planen, organisieren und überwachen,
 
-5. Leistungen erbringen, insbesondere a)Projekte zur Herstellung von Produkten aus Betonwerksteinen, Terrazzo, Werksteinen aus künstlichen Materialien und Naturwerksteinen, auch für Innen- und Außentreppen, Bodenbeläge für Innenräume und den Außenbereich, jeweils auch aus Fliesen und Platten, Fassaden und Möblierung nach Kundenwünschen, im Betrieb und auf der Baustelle, unter Berücksichtigung des Herstellungsverfahrens, der werksteinmäßigen Oberflächenbearbeitung und -behandlung, der Be- und Verarbeitung, des Transports, der Montage sowie des Verlegens, Verankerns, Verbindens und Versetzens, planen, umsetzen und die Ausführung der Arbeiten bewerten,b)Projekte zur Gestaltung von Bodenbelägen, insbesondere von Terrazzoböden und sonstigen zementgebundenen geschliffenen Böden und Böden mit Werksteinen aus künstlichen Materialien, nach Kundenwünschen im Betrieb und auf der Baustelle unter Berücksichtigung des Herstellungsverfahrens, der Bearbeitung und Verarbeitung, des Verlegens sowie der werksteinmäßigen Oberflächenbearbeitung und -behandlung, planen, umsetzen und die Ausführung der Arbeiten bewerten,c)Projekte zur Herstellung und Gestaltung von Beton- und Stahlbetonfertigteilen nach Kundenwünschen im Betrieb und auf der Baustelle unter Berücksichtigung des Herstellungsverfahrens, der Oberflächenbehandlung, des Transports, der Montage, des Verankerns und des Versetzens planen, umsetzen und die Ausführung der Arbeiten bewerten,d)Maßnahmen zur Instandhaltung planen und durchführen,e)Konzepte für die Restauration und Rekonstruktion der Produkte nach den Buchstaben a bis c unter Berücksichtigung von Instandhaltungsalternativen, Stilkunde, Materialien und bauhistorischen Gesichtspunkten entwickeln und umsetzen,f)Restaurations- und Rekonstruktionsarbeiten an Produkten nach den Buchstaben a bis c durchführen,g)Schalungen, auch spezielle Formen nach Kundenanforderungen, sowie Modelle zur Gestaltung der Oberflächen und Formen unter Berücksichtigung von Materialeigenschaften und Herstellungsverfahren planen, herstellen und einsetzen,h)Bewehrungen, Verstärkungen und Befestigungen unter Berücksichtigung von Wirkungsweisen und Statik anforderungsbezogen planen, herstellen und einbauen,i)Betone, Vorsatzbetone und Mörtel unter Berücksichtigung des Verwendungszwecks projektieren, herstellen und prüfen sowie im Hinblick auf Qualität und Geeignetheit für das Anwendungsgebiet bewerten,j)Abdichtungen und Dämmungen sowie Schallschutz bei Leistungen nach den Buchstaben a bis h unter Berücksichtigung von Materialeigenschaften, Verwendungszweck und bauphysikalischen Zusammenhängen planen, herstellen und prüfen, Projekte zur Herstellung von Produkten aus Betonwerksteinen, Terrazzo, Werksteinen aus künstlichen Materialien und Naturwerksteinen, auch für Innen- und Außentreppen, Bodenbeläge für Innenräume und den Außenbereich, jeweils auch aus Fliesen und Platten, Fassaden und Möblierung nach Kundenwünschen, im Betrieb und auf der Baustelle, unter Berücksichtigung des Herstellungsverfahrens, der werksteinmäßigen Oberflächenbearbeitung und -behandlung, der Be- und Verarbeitung, des Transports, der Montage sowie des Verlegens, Verankerns, Verbindens und Versetzens, planen, umsetzen und die Ausführung der Arbeiten bewerten, Projekte zur Gestaltung von Bodenbelägen, insbesondere von Terrazzoböden und sonstigen zementgebundenen geschliffenen Böden und Böden mit Werksteinen aus künstlichen Materialien, nach Kundenwünschen im Betrieb und auf der Baustelle unter Berücksichtigung des Herstellungsverfahrens, der Bearbeitung und Verarbeitung, des Verlegens sowie der werksteinmäßigen Oberflächenbearbeitung und -behandlung, planen, umsetzen und die Ausführung der Arbeiten bewerten, Projekte zur Herstellung und Gestaltung von Beton- und Stahlbetonfertigteilen nach Kundenwünschen im Betrieb und auf der Baustelle unter Berücksichtigung des Herstellungsverfahrens, der Oberflächenbehandlung, des Transports, der Montage, des Verankerns und des Versetzens planen, umsetzen und die Ausführung der Arbeiten bewerten, Maßnahmen zur Instandhaltung planen und durchführen, Konzepte für die Restauration und Rekonstruktion der Produkte nach den Buchstaben a bis c unter Berücksichtigung von Instandhaltungsalternativen, Stilkunde, Materialien und bauhistorischen Gesichtspunkten entwickeln und umsetzen, Restaurations- und Rekonstruktionsarbeiten an Produkten nach den Buchstaben a bis c durchführen, Schalungen, auch spezielle Formen nach Kundenanforderungen, sowie Modelle zur Gestaltung der Oberflächen und Formen unter Berücksichtigung von Materialeigenschaften und Herstellungsverfahren planen, herstellen und einsetzen, Bewehrungen, Verstärkungen und Befestigungen unter Berücksichtigung von Wirkungsweisen und Statik anforderungsbezogen planen, herstellen und einbauen, Betone, Vorsatzbetone und Mörtel unter Berücksichtigung des Verwendungszwecks projektieren, herstellen und prüfen sowie im Hinblick auf Qualität und Geeignetheit für das Anwendungsgebiet bewerten, Abdichtungen und Dämmungen sowie Schallschutz bei Leistungen nach den Buchstaben a bis h unter Berücksichtigung von Materialeigenschaften, Verwendungszweck und bauphysikalischen Zusammenhängen planen, herstellen und prüfen,
+5. Leistungen erbringen, insbesondere
 
-6. technische, organisatorische, rechtliche und gestalterische Gesichtspunkte beim Erbringen der Leistungen berücksichtigen, insbesondere a)die Herstellungsverfahren, Oberflächenbearbeitungen und -behandlungen sowie Konstruktions-, Fertigungs-, Verlege-, Versetz- und Montagetechniken,b)die Statik,c)die physikalischen Zusammenhänge des Wärme-, Schall-, Brand- und Feuchteschutzes sowie Maßnahmen zur Energieeinsparung,d)die Beton- und Stahlbetonbautechnologien sowie Abbinde- und Erhärtungsvorgänge,e)die Voraussetzungen für das Ausschalen, Nachbehandeln und Lagern von hergestellten Werksteinen oder Beton- oder Stahlbetonfertigteilen,f)die Betonkosmetik und Betonsanierung,g)die Stillehre und Kunsthistorik,h)Aufmaße und Mengenberechnungen,i)die automatisierten Technologien,j)die berufsbezogenen Rechtsvorschriften und technischen Normen,k)die allgemein anerkannten Regeln der Technik,l)das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie technische Einrichtungen undm)die Möglichkeiten zum Einsatz von Auszubildenden, die Herstellungsverfahren, Oberflächenbearbeitungen und -behandlungen sowie Konstruktions-, Fertigungs-, Verlege-, Versetz- und Montagetechniken, die Statik, die physikalischen Zusammenhänge des Wärme-, Schall-, Brand- und Feuchteschutzes sowie Maßnahmen zur Energieeinsparung, die Beton- und Stahlbetonbautechnologien sowie Abbinde- und Erhärtungsvorgänge, die Voraussetzungen für das Ausschalen, Nachbehandeln und Lagern von hergestellten Werksteinen oder Beton- oder Stahlbetonfertigteilen, die Betonkosmetik und Betonsanierung, die Stillehre und Kunsthistorik, Aufmaße und Mengenberechnungen, die automatisierten Technologien, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie technische Einrichtungen und die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Projekte zur Herstellung von Produkten aus Betonwerksteinen, Terrazzo, Werksteinen aus künstlichen Materialien und Naturwerksteinen, auch für Innen- und Außentreppen, Bodenbeläge für Innenräume und den Außenbereich, jeweils auch aus Fliesen und Platten, Fassaden und Möblierung nach Kundenwünschen, im Betrieb und auf der Baustelle, unter Berücksichtigung des Herstellungsverfahrens, der werksteinmäßigen Oberflächenbearbeitung und -behandlung, der Be- und Verarbeitung, des Transports, der Montage sowie des Verlegens, Verankerns, Verbindens und Versetzens, planen, umsetzen und die Ausführung der Arbeiten bewerten,
+
+b) Projekte zur Gestaltung von Bodenbelägen, insbesondere von Terrazzoböden und sonstigen zementgebundenen geschliffenen Böden und Böden mit Werksteinen aus künstlichen Materialien, nach Kundenwünschen im Betrieb und auf der Baustelle unter Berücksichtigung des Herstellungsverfahrens, der Bearbeitung und Verarbeitung, des Verlegens sowie der werksteinmäßigen Oberflächenbearbeitung und -behandlung, planen, umsetzen und die Ausführung der Arbeiten bewerten,
+
+c) Projekte zur Herstellung und Gestaltung von Beton- und Stahlbetonfertigteilen nach Kundenwünschen im Betrieb und auf der Baustelle unter Berücksichtigung des Herstellungsverfahrens, der Oberflächenbehandlung, des Transports, der Montage, des Verankerns und des Versetzens planen, umsetzen und die Ausführung der Arbeiten bewerten,
+
+d) Maßnahmen zur Instandhaltung planen und durchführen,
+
+e) Konzepte für die Restauration und Rekonstruktion der Produkte nach den Buchstaben a bis c unter Berücksichtigung von Instandhaltungsalternativen, Stilkunde, Materialien und bauhistorischen Gesichtspunkten entwickeln und umsetzen,
+
+f) Restaurations- und Rekonstruktionsarbeiten an Produkten nach den Buchstaben a bis c durchführen,
+
+g) Schalungen, auch spezielle Formen nach Kundenanforderungen, sowie Modelle zur Gestaltung der Oberflächen und Formen unter Berücksichtigung von Materialeigenschaften und Herstellungsverfahren planen, herstellen und einsetzen,
+
+h) Bewehrungen, Verstärkungen und Befestigungen unter Berücksichtigung von Wirkungsweisen und Statik anforderungsbezogen planen, herstellen und einbauen,
+
+i) Betone, Vorsatzbetone und Mörtel unter Berücksichtigung des Verwendungszwecks projektieren, herstellen und prüfen sowie im Hinblick auf Qualität und Geeignetheit für das Anwendungsgebiet bewerten,
+
+j) Abdichtungen und Dämmungen sowie Schallschutz bei Leistungen nach den Buchstaben a bis h unter Berücksichtigung von Materialeigenschaften, Verwendungszweck und bauphysikalischen Zusammenhängen planen, herstellen und prüfen,
+
+6. technische, organisatorische, rechtliche und gestalterische Gesichtspunkte beim Erbringen der Leistungen berücksichtigen, insbesondere
+
+a) die Herstellungsverfahren, Oberflächenbearbeitungen und -behandlungen sowie Konstruktions-, Fertigungs-, Verlege-, Versetz- und Montagetechniken,
+
+b) die Statik,
+
+c) die physikalischen Zusammenhänge des Wärme-, Schall-, Brand- und Feuchteschutzes sowie Maßnahmen zur Energieeinsparung,
+
+d) die Beton- und Stahlbetonbautechnologien sowie Abbinde- und Erhärtungsvorgänge,
+
+e) die Voraussetzungen für das Ausschalen, Nachbehandeln und Lagern von hergestellten Werksteinen oder Beton- oder Stahlbetonfertigteilen,
+
+f) die Betonkosmetik und Betonsanierung,
+
+g) die Stillehre und Kunsthistorik,
+
+h) Aufmaße und Mengenberechnungen,
+
+i) die automatisierten Technologien,
+
+j) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+k) die allgemein anerkannten Regeln der Technik,
+
+l) das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie technische Einrichtungen und
+
+m) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Arbeits- und Schutzgerüste verwenden,
 
@@ -63,6 +128,8 @@ In den Teilen I und II der Meisterprüfung im Werkstein- und Terrazzohersteller-
 4. eines konstruktiven Fertigteils oder eines profilierten Fertigteils oder
 
 5. eines Bauteils, Elements, Grabsteins oder Monuments, das jeweils künstlerisch gestaltet wird, soweit nicht bereits nach den Nummern 1 bis 4 erfasst.
+
+Die Planungsarbeiten bestehen aus einem Entwurf, statischen Berechnungen und einer Kalkulation. Auf dieser Grundlage sind die entsprechenden Herstellungs-, Oberflächenbearbeitungs- und -behandlungs-, Be- und Verarbeitungsverfahren sowie Montage-, Verlege-, Verankerungs- und Versetzarbeiten auszuführen. Dabei hat der Prüfling die Eignung der Bauteile sicherzustellen. Die durchgeführten Arbeiten sind zu dokumentieren.
 
 (3) Die Anforderungen an das jeweilige Meisterprüfungsprojekt werden nach Maßgabe der Vorschriften der Meisterprüfungsverfahrensverordnung festgelegt.
 
@@ -124,11 +191,39 @@ In den Teilen I und II der Meisterprüfung im Werkstein- und Terrazzohersteller-
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Werkstein- und Terrazzohersteller-Betriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren und bewerten sowie daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, auch unter Berücksichtigung von Rahmenbedingungen für eine ergebnisorientierte Gesprächsführung,b)Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,c)Verfahren zur Feststellung der Rahmenbedingungen an Bauwerken, insbesondere der Statik, der vorhandenen Böden oder Fassaden, erläutern und bewerten sowie fehlerhafte Vorleistungen erkennen undd)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, auch unter Berücksichtigung von Rahmenbedingungen für eine ergebnisorientierte Gesprächsführung, Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten, Verfahren zur Feststellung der Rahmenbedingungen an Bauwerken, insbesondere der Statik, der vorhandenen Böden oder Fassaden, erläutern und bewerten sowie fehlerhafte Vorleistungen erkennen und Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren und bewerten sowie daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Rohstoffen, Bauteilen, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren darstellen, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Pläne, insbesondere Verlege- und Versetzpläne, Bewehrungspläne, Schalpläne, Skizzen, Entwürfe, technische Zeichnungen, Modelle, Rezepturen, Schnittmuster und Konstruktionen unter Berücksichtigung der Anforderungen, auch unter Einsatz von Informations- und Kommunikationstechnologien, erstellen, bewerten und korrigieren,d)Kriterien für die Vergabe von Unteraufträgen festlegen, auch unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten unde)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostenaspekte sowie gestalterische, rechtliche und sicherheitstechnische Aspekte erläutern und abwägen, eine Lösung auswählen sowie die Auswahl begründen, Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Rohstoffen, Bauteilen, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren darstellen, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Pläne, insbesondere Verlege- und Versetzpläne, Bewehrungspläne, Schalpläne, Skizzen, Entwürfe, technische Zeichnungen, Modelle, Rezepturen, Schnittmuster und Konstruktionen unter Berücksichtigung der Anforderungen, auch unter Einsatz von Informations- und Kommunikationstechnologien, erstellen, bewerten und korrigieren, Kriterien für die Vergabe von Unteraufträgen festlegen, auch unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostenaspekte sowie gestalterische, rechtliche und sicherheitstechnische Aspekte erläutern und abwägen, eine Lösung auswählen sowie die Auswahl begründen,
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, auch unter Berücksichtigung von Rahmenbedingungen für eine ergebnisorientierte Gesprächsführung,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen sowie Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen sowie Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,
+
+c) Verfahren zur Feststellung der Rahmenbedingungen an Bauwerken, insbesondere der Statik, der vorhandenen Böden oder Fassaden, erläutern und bewerten sowie fehlerhafte Vorleistungen erkennen und
+
+d) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Rohstoffen, Bauteilen, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren darstellen, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Pläne, insbesondere Verlege- und Versetzpläne, Bewehrungspläne, Schalpläne, Skizzen, Entwürfe, technische Zeichnungen, Modelle, Rezepturen, Schnittmuster und Konstruktionen unter Berücksichtigung der Anforderungen, auch unter Einsatz von Informations- und Kommunikationstechnologien, erstellen, bewerten und korrigieren,
+
+d) Kriterien für die Vergabe von Unteraufträgen festlegen, auch unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten und
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostenaspekte sowie gestalterische, rechtliche und sicherheitstechnische Aspekte erläutern und abwägen, eine Lösung auswählen sowie die Auswahl begründen,
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen sowie Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 9 — Handlungsfeld „Leistungen eines Werkstein- und Terrazzohersteller-Betriebs erbringen, kontrollieren und übergeben“
 
@@ -136,11 +231,43 @@ In den Teilen I und II der Meisterprüfung im Werkstein- und Terrazzohersteller-
 
 (2) Das Handlungsfeld „Leistungen eines Werkstein- und Terrazzohersteller-Betriebs erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungs-, Herstellungs-, Bearbeitungs-, Behandlungs- und Instandhaltungsverfahren, Verlege-, Versetz-, Verankerungs- und Montagearbeiten, den Einsatz von Personal, Material, Geräten, Maschinen, Werkzeugen, Rohstoffen und Bauteilen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise und Produktinformationen für Geräte, Maschinen, Werkzeuge sowie Materialien, Rohstoffe und Bauteile leistungsbezogen auswerten und erläutern sowied)Pläne, insbesondere Verlege- und Versetzpläne, Bewehrungspläne, Schalpläne, Skizzen, Entwürfe, technische Zeichnungen, Modelle, Rezepturen, Schnittmuster, Konstruktionszeichnungen unter Berücksichtigung der Anforderungen auch unter Einsatz von Informations- und Kommunikationstechnologien erarbeiten, bewerten und korrigieren, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungs-, Herstellungs-, Bearbeitungs-, Behandlungs- und Instandhaltungsverfahren, Verlege-, Versetz-, Verankerungs- und Montagearbeiten, den Einsatz von Personal, Material, Geräten, Maschinen, Werkzeugen, Rohstoffen und Bauteilen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise und Produktinformationen für Geräte, Maschinen, Werkzeuge sowie Materialien, Rohstoffe und Bauteile leistungsbezogen auswerten und erläutern sowie Pläne, insbesondere Verlege- und Versetzpläne, Bewehrungspläne, Schalpläne, Skizzen, Entwürfe, technische Zeichnungen, Modelle, Rezepturen, Schnittmuster, Konstruktionszeichnungen unter Berücksichtigung der Anforderungen auch unter Einsatz von Informations- und Kommunikationstechnologien erarbeiten, bewerten und korrigieren,
+1. das Erbringen der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen daraus ableiten,c)Fehler und Mängel beim Erbringen der Leistungen erkennen, erläutern sowie Maßnahmen zu deren Beseitigung ableiten undd)Vorgehensweise zum Erbringen von Leistungen unter Berücksichtigung unterschiedlicher Fertigungs-, Herstellungs-, Bearbeitungs-, Behandlungs- und Instandhaltungsverfahren, Verlege-, Versetz-, Verankerungs- und Montagearbeiten erläutern und begründen, berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen daraus ableiten, Fehler und Mängel beim Erbringen der Leistungen erkennen, erläutern sowie Maßnahmen zu deren Beseitigung ableiten und Vorgehensweise zum Erbringen von Leistungen unter Berücksichtigung unterschiedlicher Fertigungs-, Herstellungs-, Bearbeitungs-, Behandlungs- und Instandhaltungsverfahren, Verlege-, Versetz-, Verankerungs- und Montagearbeiten erläutern und begründen,
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie unter Berücksichtigung einzusetzender Fertigungs-, Herstellungs-, Bearbeitungs-, Behandlungs- und Instandhaltungsverfahren, Verlege-, Versetz-, Verankerungs- und Montagearbeiten, den Einsatz von Personal, Material, Geräten, Maschinen, Werkzeugen, Rohstoffen und Bauteilen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfungen im Hinblick auf die Anforderungen durchführen und Ergebnisse daraus dokumentieren und bewerten,d)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen anlässlich der Übergabe erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfungen im Hinblick auf die Anforderungen durchführen und Ergebnisse daraus dokumentieren und bewerten, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe erläutern und bewerten.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise und Produktinformationen für Geräte, Maschinen, Werkzeuge sowie Materialien, Rohstoffe und Bauteile leistungsbezogen auswerten und erläutern sowie
+
+d) Pläne, insbesondere Verlege- und Versetzpläne, Bewehrungspläne, Schalpläne, Skizzen, Entwürfe, technische Zeichnungen, Modelle, Rezepturen, Schnittmuster, Konstruktionszeichnungen unter Berücksichtigung der Anforderungen auch unter Einsatz von Informations- und Kommunikationstechnologien erarbeiten, bewerten und korrigieren,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen daraus ableiten,
+
+c) Fehler und Mängel beim Erbringen der Leistungen erkennen, erläutern sowie Maßnahmen zu deren Beseitigung ableiten und
+
+d) Vorgehensweise zum Erbringen von Leistungen unter Berücksichtigung unterschiedlicher Fertigungs-, Herstellungs-, Bearbeitungs-, Behandlungs- und Instandhaltungsverfahren, Verlege-, Versetz-, Verankerungs- und Montagearbeiten erläutern und begründen,
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfungen im Hinblick auf die Anforderungen durchführen und Ergebnisse daraus dokumentieren und bewerten,
+
+d) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen anlässlich der Übergabe erläutern und bewerten.
 
 ### § 10 — Handlungsfeld „Einen Werkstein- und Terrazzohersteller-Betrieb führen und organisieren“
 
@@ -148,15 +275,63 @@ In den Teilen I und II der Meisterprüfung im Werkstein- und Terrazzohersteller-
 
 (2) Das Handlungsfeld „Einen Werkstein- und Terrazzohersteller-Betrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erbringen undd)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erbringen und informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, auch unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, undd)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, auch unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, und Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur Qualifizierung, auch unter Berücksichtigung des Berufslaufbahnkonzepts im Werkstein- und Terrazzohersteller-Handwerk, planen und umsetzen, Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur Qualifizierung, auch unter Berücksichtigung des Berufslaufbahnkonzepts im Werkstein- und Terrazzohersteller-Handwerk, planen und umsetzen,
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung, auch unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrstofflagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, zur Ressourceneffizienz sowie zum Umweltschutz planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen sowief)Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung, auch unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrstofflagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, zur Ressourceneffizienz sowie zum Umweltschutz planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erbringen und
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, auch unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, und
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur Qualifizierung, auch unter Berücksichtigung des Berufslaufbahnkonzepts im Werkstein- und Terrazzohersteller-Handwerk, planen und umsetzen,
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung, auch unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrstofflagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, zur Ressourceneffizienz sowie zum Umweltschutz planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie
+
+f) Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen.
 
 ### § 11 — Gewichtung, Bestehen der Prüfung in Teil II
 

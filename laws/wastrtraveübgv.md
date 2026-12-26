@@ -1,5 +1,4 @@
-# Verordnung über den Übergang von zur Bundeswasserstraße Trave gehörenden 
-Nebenstrecken auf die Hansestadt Lübeck
+# Verordnung über den Übergang von zur Bundeswasserstraße Trave gehörenden Nebenstrecken auf die Hansestadt Lübeck
 
 **Abkürzung:** WaStrTraveÜbgV
 **Ausfertigungsdatum:** 2007-06-29

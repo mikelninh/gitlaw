@@ -2,11 +2,49 @@
 
 **Abkürzung:** GenRegV
 **Ausfertigungsdatum:** 1889-07-11
-**Stand:** Neugefasst durch Bek. v. 16.10.2006 I 2268;
+**Stand:** zuletzt geändert durch Art. 6 G v. 5.7.2021 I 3338
+**Hinweis:** Neugefasst durch Bek. v. 16.10.2006 I 2268;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeines |  |
+| § 1 | Zuständigkeit und Verfahren |
+| § 2 | (weggefallen) |
+| § 3 | Benachrichtigung der Beteiligten |
+| § 4 | Bekanntmachung der Registereintragungen |
+| § 5 | (weggefallen) |
+| § 6 | Form der Anmeldung |
+| § 7 | Sonstige Anzeigen und Erklärungen |
+| § 8 | Form der einzureichenden Abschrift einer Urkunde |
+| § 9 | (weggefallen) |
+| § 10 | (weggefallen) |
+| § 11 | (weggefallen) |
+| Abschnitt 2 |  |
+| Eintragungen in das Genossenschaftsregister |  |
+| § 12 | (weggefallen) |
+| § 13 | (weggefallen) |
+| § 14 | (weggefallen) |
+| § 15 | Eintragung der Satzung |
+| § 16 | Eintragung von Satzungsänderungen |
+| § 17 | (weggefallen) |
+| § 18 | Vorstandsmitglieder, Prokuristen |
+| § 19 | (weggefallen) |
+| § 20 | Eintragung der Auflösung |
+| § 21 | Anmeldepflicht bei Beendigung der Liquidation und Eintragungen bei Insolvenz |
+| § 21a | (weggefallen) |
+| § 21b | (weggefallen) |
+| § 22 | Eintragung der Nichtigkeit der Genossenschaft |
+| § 23 | Eintragung der Nichtigkeit von Beschlüssen der Generalversammlung |
+| § 24 | Berichtigung von Schreibfehlern |
+| § 25 | Gestaltung des Genossenschaftsregisters |
+| § 26 | Inhalt der Eintragungen |
+| § 27 | (weggefallen) |
+| Anlage 1 Inhalt des Genossenschaftsregisters in spaltenweiser Wiedergabe |  |
+| Anlage 2 Inhalt des Genossenschaftsregisters als fortlaufender Text |  |
 
 ## Abschnitt 1: Allgemeines
 
@@ -112,6 +150,8 @@ In den Fällen, in welchen die Abschrift einer Urkunde zum Genossenschaftsregist
 
 4. die Zeitdauer der Genossenschaft, falls diese auf eine bestimmte Zeit beschränkt ist;
 
+5. die Mitglieder des Vorstands, ihre Vertretungsbefugnis (Gesetz § 25) und ihre Stellvertreter (Gesetz § 35).
+
 (4) In den Auszug sind ferner die Bestimmungen der Satzung über die Nachschusspflicht der Mitglieder (Gesetz § 6 Nr. 3) aufzunehmen. Ist in der Satzung bestimmt, dass sich bei Beteiligung mit mehr als einem Geschäftsanteil die Haftsumme auf einen höheren Betrag als den Gesamtbetrag der Geschäftsanteile erhöht (Gesetz § 121 Satz 2) oder dass durch die Beteiligung mit weiteren Geschäftsanteilen eine Erhöhung der Haftsumme nicht eintritt (Gesetz § 121 Satz 3), sind auch diese Bestimmungen aufzunehmen. Bestimmt die Satzung ein Mindestkapital (§ 8a Abs. 1 des Gesetzes), ist auch diese Bestimmung aufzunehmen.
 
 (5) Die Satzung (Gesetz § 11 Abs. 2 Nr. 1) ist zu den Akten zu nehmen.
@@ -146,7 +186,13 @@ In den Fällen, in welchen die Abschrift einer Urkunde zum Genossenschaftsregist
 
 1. in den Fällen der §§ 78 und 79 des Gesetzes auf Grund der Anmeldung des Vorstands, bei einer Europäischen Genossenschaft auf Grund der Anmeldung des Leitungsorgans oder der geschäftsführenden Direktoren,
 
-2. in den übrigen Fällen von Amts wegen, und zwara)im Falle des § 80 des Gesetzes sowie im Falle des Artikels 73 Abs. 1 der Verordnung (EG) Nr. 1435/2003 nach Eintritt der Rechtskraft des von dem Registergericht erlassenen Auflösungsbeschlusses, b)im Falle des § 81 des Gesetzes auf Grund der von dem zuständigen Landgericht dem Registergericht mitgeteilten rechtskräftigen Entscheidung, durch welche die Auflösung ausgesprochen ist, c)im Falle der Eröffnung des Insolvenzverfahrens und im Falle des § 81a Nr. 1 des Gesetzes auf Grund der Mitteilung der Geschäftsstelle des Insolvenzgerichts (§ 31 der Insolvenzordnung). im Falle des § 80 des Gesetzes sowie im Falle des Artikels 73 Abs. 1 der Verordnung (EG) Nr. 1435/2003 nach Eintritt der Rechtskraft des von dem Registergericht erlassenen Auflösungsbeschlusses, im Falle des § 81 des Gesetzes auf Grund der von dem zuständigen Landgericht dem Registergericht mitgeteilten rechtskräftigen Entscheidung, durch welche die Auflösung ausgesprochen ist, im Falle der Eröffnung des Insolvenzverfahrens und im Falle des § 81a Nr. 1 des Gesetzes auf Grund der Mitteilung der Geschäftsstelle des Insolvenzgerichts (§ 31 der Insolvenzordnung).
+2. in den übrigen Fällen von Amts wegen, und zwar
+
+a) im Falle des § 80 des Gesetzes sowie im Falle des Artikels 73 Abs. 1 der Verordnung (EG) Nr. 1435/2003 nach Eintritt der Rechtskraft des von dem Registergericht erlassenen Auflösungsbeschlusses,
+
+b) im Falle des § 81 des Gesetzes auf Grund der von dem zuständigen Landgericht dem Registergericht mitgeteilten rechtskräftigen Entscheidung, durch welche die Auflösung ausgesprochen ist,
+
+c) im Falle der Eröffnung des Insolvenzverfahrens und im Falle des § 81a Nr. 1 des Gesetzes auf Grund der Mitteilung der Geschäftsstelle des Insolvenzgerichts (§ 31 der Insolvenzordnung).
 
 (2) In allen Fällen der Auflösung, außer dem Falle der Eröffnung des Insolvenzverfahrens und der Auflösung infolge Verschmelzung oder Aufspaltung, sind die Liquidatoren von dem Vorstand, bei einer Europäischen Genossenschaft vom Leitungsorgan oder den geschäftsführenden Direktoren anzumelden. Dies gilt auch dann, wenn die Liquidation durch die Mitglieder des Vorstands, bei einer Europäischen Genossenschaft des Leitungsorgans oder die geschäftsführenden Direktoren als Liquidatoren erfolgt (Gesetz §§ 83, 84). Sind die Liquidatoren durch das Gericht ernannt, so geschieht die Eintragung der Ernennung und der Abberufung von Amts wegen (Gesetz § 84 Abs. 2).
 
@@ -210,7 +256,15 @@ In das Genossenschaftsregister werden Angaben entsprechend den folgenden Nummern
 
 5. In Spalte 5 sind die die Prokura betreffenden Eintragungen einschließlich Familienname, Vorname, Geburtsdatum und Wohnort der Prokuristen und die sich jeweils darauf beziehenden Änderungen anzugeben.
 
-6. In Spalte 6 sind unter Buchstabe a die Rechtsform, das Datum und Änderungen der Satzung sowie die Zeitdauer der Genossenschaft oder Europäischen Genossenschaft, falls diese auf eine bestimmte Zeit beschränkt ist, einzutragen. Änderungen der Satzung, die nicht die Änderung von einzutragenden Angaben betreffen, sind nur unter der allgemeinen Bezeichnung des Gegenstandes der Änderung einzutragen. Unter Buchstabe b sind die sonstigen Rechtsverhältnisse einzutragen, namentlichaa)die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 102 Satz 2 Nr. 2 des Gesetzes sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung;bb)die Auflösung, Fortsetzung und die Nichtigkeit der Genossenschaft oder Europäischen Genossenschaft; das Erlöschen der Firma, die Löschung der Genossenschaft oder Europäischen Genossenschaft sowie Löschungen von Amts wegen;cc)Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz;dd)die Nichtigkeit von Beschlüssen der Generalversammlung. die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 102 Satz 2 Nr. 2 des Gesetzes sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung; die Auflösung, Fortsetzung und die Nichtigkeit der Genossenschaft oder Europäischen Genossenschaft; das Erlöschen der Firma, die Löschung der Genossenschaft oder Europäischen Genossenschaft sowie Löschungen von Amts wegen; Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz; die Nichtigkeit von Beschlüssen der Generalversammlung.
+6. In Spalte 6 sind unter Buchstabe a die Rechtsform, das Datum und Änderungen der Satzung sowie die Zeitdauer der Genossenschaft oder Europäischen Genossenschaft, falls diese auf eine bestimmte Zeit beschränkt ist, einzutragen. Änderungen der Satzung, die nicht die Änderung von einzutragenden Angaben betreffen, sind nur unter der allgemeinen Bezeichnung des Gegenstandes der Änderung einzutragen. Unter Buchstabe b sind die sonstigen Rechtsverhältnisse einzutragen, namentlich
+
+aa) die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 102 Satz 2 Nr. 2 des Gesetzes sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung;
+
+bb) die Auflösung, Fortsetzung und die Nichtigkeit der Genossenschaft oder Europäischen Genossenschaft; das Erlöschen der Firma, die Löschung der Genossenschaft oder Europäischen Genossenschaft sowie Löschungen von Amts wegen;
+
+cc) Eintragungen nach dem Umwandlungsgesetz und nach dem Sanierungs- und Abwicklungsgesetz;
+
+dd) die Nichtigkeit von Beschlüssen der Generalversammlung.
 
 7. In Spalte 7 erfolgt unter Buchstabe a die Angabe des Tages der Eintragung und unter Buchstabe b die Eintragung sonstiger Bemerkungen.
 
@@ -220,18 +274,30 @@ In das Genossenschaftsregister werden Angaben entsprechend den folgenden Nummern
 
 -
 
-### Anlage 1 — (zu § 25)
+### Anlage 1 — (zu § 25) Inhalt des Genossenschaftsregisters in spaltenweiser Wiedergabe
 
-a) Firma
+(Fundstelle: BGBl. I 2006, 2274; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-b) Sitz, Niederlassung, inländische Geschäftsanschrift und empfangsberechtigte Person der Europäischen Genossenschaft, Zweigniederlassungen
+| Genossenschaftsregister des Amtsgerichts | Nummer der Firma: GnR |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Nummer der Eintragung | a) Firma b) Sitz, Niederlassung, inländische Geschäftsanschrift und empfangsberechtigte Person der Europäischen Genossenschaft, Zweigniederlassungen c) Gegenstand des Unternehmens | Nachschusspflicht, Mindestkapital; Grundkapital der Europäischen Genossenschaft | a) Allgemeine Vertretungsregelung b) Vorstand; Leitungsorgan oder geschäftsführende Direktoren der Europäischen Genossenschaft; Vertretungsberechtigte und besondere Vertretungsbefugnis | Prokura | a) Rechtsform und Satzung b) Sonstige Rechtsverhältnisse | a) Tag der Eintragung b) Bemerkungen |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| ----- |  |  |  |  |  |  |
+| Anmerkung: | Die Kopfzeile und die Spaltenüberschriften müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein. |  |  |  |  |  |
 
-c) Gegenstand des Unternehmens
+### Anlage 2 — (zu § 25) Inhalt des Genossenschaftsregisters als fortlaufender Text
 
-### Anlage 2 — (zu § 25)
+(Fundstelle: BGBl. I 2006, 2274; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-a) Firma:
-
-b) Sitz, Niederlassung, inländische Geschäftsanschrift und empfangsberechtigte Person der Europäischen Genossenschaft, Zweigniederlassungen:
-
-c) Gegenstand des Unternehmens:
+| Genossenschaftsregister des Amtsgerichts |  |
+| --- | --- |
+| Nummer der Firma: GnR |  |
+| Wiedergabe des aktuellen Registerinhalts |  |
+| 1. | Anzahl der bisherigen Eintragungen: |
+| 2. | a) Firma: b) Sitz, Niederlassung, inländische Geschäftsanschrift und empfangsberechtigte Person der Europäischen Genossenschaft, Zweigniederlassungen: c) Gegenstand des Unternehmens: |
+| 3. | Nachschusspflicht, Mindestkapital; Grundkapital der Europäischen Genossenschaft: |
+| 4. | a) Allgemeine Vertretungsregelung: b) Vorstand; Leitungsorgan oder geschäftsführende Direktoren der Europäischen Genossenschaft; Vertretungsberechtigte und besondere Vertretungsbefugnis: |
+| 5. | Prokura: |
+| 6. | a) Rechtsform und Satzung: b) Sonstige Rechtsverhältnisse: |
+| 7. | Tag der letzten Eintragung: |
+| Anmerkung: | Die beiden Kopfzeilen müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein. |

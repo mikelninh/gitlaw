@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 20. April 1998 zwischen der
-Bundesrepublik Deutschland und Japan über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 20. April 1998 zwischen der Bundesrepublik Deutschland und Japan über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkJPNG
 **Ausfertigungsdatum:** 1999-09-22
@@ -17,6 +16,8 @@ Folgenden in Tokio am 20. April 1998 unterzeichneten zwischenstaatlichen Überei
 1. dem Abkommen zwischen der Bundesrepublik Deutschland und Japan über Soziale Sicherheit,
 
 2. der Vereinbarung zur Durchführung des Abkommens vom 20. April 1998 zwischen der Bundesrepublik Deutschland und Japan über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

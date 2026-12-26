@@ -40,6 +40,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 5. ihren Sitz im Geltungsbereich des Grundgesetzes haben.
 
+Satz 1 Nummer 1 gilt nicht für juristische Personen des privaten Rechts, an denen ausschließlich die Bundesrepublik Deutschland beteiligt und deren Zweck die Unterstützung der Bundesregierung bei der Erreichung ihrer entwicklungspolitischen Ziele ist.
+
 (2) Über die Anerkennung eines Trägers des Entwicklungsdienstes entscheidet auf dessen Antrag der Bundesminister für wirtschaftliche Zusammenarbeit. Er kann die Anerkennung mit Auflagen verbinden, insbesondere über die allgemeinen Bedingungen der mit den Entwicklungshelfern zu schließenden Verträge, über Entsendungsgrundsätze, die im Interesse der Gesundheit des Entwicklungshelfers erforderlich sind, über den Versicherungsschutz, über die Höhe der Unterhaltsleistungen, der Wiedereingliederungsbeihilfen und der Reisekostenerstattung sowie über Art und Dauer der Fortbildung (§ 22) und des Vorbereitungsdienstes. Die Auflagen können unter dem Vorbehalt späterer Änderungen erteilt werden.
 
 (3) Der Bundesminister für wirtschaftliche Zusammenarbeit hat die Anerkennung zu widerrufen, wenn eine der in Absatz 1 genannten Voraussetzungen nicht mehr vorliegt, es sei denn, die Voraussetzung des Absatzes 1 Satz 1 Nr. 1 ist nur deshalb entfallen, weil die Mehrheit der Entsandten allein wegen Fehlens der deutschen Staatsangehörigkeit keine Entwicklungshelfer nach § 1 Abs. 1 sind; die Anerkennung kann auch aus anderen wichtigen Gründen widerrufen werden, insbesondere, wenn eine Auflage nicht erfüllt worden ist. Durch den Widerruf oder die Rücknahme der Anerkennung werden die Rechte des Entwicklungshelfers nach diesem Gesetz nicht berührt.
@@ -92,6 +94,8 @@ Zu den Aufwendungen für Leistungen, die dem anerkannten Träger des Entwicklung
 
 2. Erstattung von Rückführungs- und Überführungskosten.
 
+In dem Gruppenversicherungsvertrag muß außerdem bestimmt sein, daß der Versicherte das Recht hat, die Versicherung innerhalb eines Monats nach dem Ausscheiden aus dem Gruppenversicherungsvertrag oder nach Beendigung des Gruppenversicherungsvertrages als Einzelversicherung nach den geltenden Krankheitskostentarifen fortzusetzen. Krankheiten, die sich der Entwicklungshelfer oder ein Familienangehöriger im Sinne des Satzes 1 während der Dauer seiner Versicherung im Gruppenversicherungsvertrag zugezogen hat, sind dabei ohne Risikozuschlag in den Versicherungsschutz einzubeziehen.
+
 (2) Für die Zeit des Vorbereitungsdienstes hat der Träger für den Fall, daß der Entwicklungshelfer in der gesetzlichen Krankenversicherung versichert ist, die Beiträge in voller Höhe zu übernehmen; ist der Entwicklungshelfer oder ein Familienangehöriger im Sinne des Absatzes 1 Satz 1 bereits in einer privaten Krankheitskostenversicherung versichert, so hat der Träger die Beiträge oder Prämien in Höhe der Aufwendungen zu übernehmen, höchstens jedoch den Betrag, der für einen versicherungspflichtigen Angestellten mit einem Arbeitsverdienst in Höhe der für die gesetzliche Krankenversicherung geltenden Beitragsbemessungsgrenze zu zahlen wäre; hierbei ist der Beitragssatz der für den Sitz des Trägers zuständigen allgemeinen Ortskrankenkasse zugrunde zu legen. Sind der Entwicklungshelfer und seine Familienangehörigen im Sinne des Absatzes 1 Satz 1 für diese Zeit weder in der gesetzlichen Krankenversicherung noch anderweitig in einer privaten Krankheitskostenversicherung versichert, so hat der Träger sie nach Absatz 1 zu versichern.
 
 (3) Entstehen dem Entwicklungshelfer oder einem Familienangehörigen im Sinne des Absatzes 1 Satz 1 durch den Eintritt eines Versicherungsfalles (Absatz 1 Satz 1 Nummer 1 oder 2) notwendige Kosten, die weder nach Absatz 1 noch durch Leistungen auf Grund sozialversicherungsrechtlicher Vorschriften gedeckt sind, so trägt diese der Bund, soweit die Gesamtkosten die ortsüblichen Kosten nicht übersteigen. Der Bund kann in diesem Umfang auch Kosten übernehmen, die nach Beendigung des Entwicklungsdienstes erwachsen, sofern dies zur Abwendung einer unbilligen Härte geboten ist.
@@ -112,6 +116,8 @@ Zu den Aufwendungen für Leistungen, die dem anerkannten Träger des Entwicklung
 
 3. soweit kein Anspruch auf Krankengeld aus der gesetzlichen Krankenversicherung besteht.
 
+Wird das Dienstverhältnis des Entwicklungshelfers während der Arbeitsunfähigkeit aufgelöst, so bleibt der Anspruch auf Tagegeld hiervon unberührt.
+
 (2) Tagegeld wird wegen derselben Krankheit oder desselben Unfalles längstens für achtundsiebzig Wochen gewährt, gerechnet vom Tag des Beginns der Arbeitsunfähigkeit an.
 
 (3) Der Anspruch auf Tagegeld endet mit dem Tag, von dem an
@@ -122,14 +128,15 @@ Zu den Aufwendungen für Leistungen, die dem anerkannten Träger des Entwicklung
 
 3. eine entsprechende Leistung aus einer Versicherungs- oder Versorgungseinrichtung im Sinne der Vorschrift über die Versicherungsbefreiung in der gesetzlichen Rentenversicherung zugebilligt wird.
 
+Ist über diesen Zeitraum hinaus Tagegeld gezahlt worden, so geht der Anspruch auf die in Satz 1 bezeichneten Leistungen bis zur Höhe des für denselben Zeitraum gezahlten Tagegeldes auf den Bund über. Übersteigt das Tagegeld die genannten Leistungen, so kann der überschießende Betrag nicht zurückgefordert werden.
+
 (4) Wird dem Anspruchsberechtigten während des Tagegeldbezugs Rente wegen teilweiser Erwerbsminderung oder Berufsunfähigkeit aus der gesetzlichen Rentenversicherung zugebilligt, so wird das Tagegeld um den Betrag der für denselben Zeitraum gewährten Rente gekürzt. Insoweit geht bei rückwirkender Gewährung der Rente aus der gesetzlichen Rentenversicherung der Rentenanspruch auf den Bund über. Entsprechendes gilt für Leistungen nach Absatz 3 Satz 1 Nummer 2 und 3, wenn sie wegen teilweiser Erwerbsminderung oder Berufsunfähigkeit gewährt werden.
 
 (5) Der Anspruch auf Tagegeld entfällt, solange von einem Träger der Rentenversicherung Übergangsgeld gewährt wird. Absatz 3 Satz 2 und 3 gilt entsprechend.
 
 (6) Werden dem Anspruchsberechtigten während des Tagegeldbezugs Dienst- oder Versorgungsbezüge nach beamtenrechtlichen Vorschriften oder Grundsätzen oder entsprechenden kirchenrechtlichen Regelungen oder eine Versorgungsrente von einer Zusatzversorgungseinrichtung des öffentlichen Dienstes oder als Arbeitnehmer im öffentlichen Dienst oder im kirchlichen Dienst Krankenbezüge zugebilligt, so gilt Absatz 3 entsprechend, wenn die Bezüge nicht geringer als das Tagegeld sind; andernfalls gilt Absatz 4 entsprechend.
 
-### § 10 — Leistungen bei Gesundheitsstörungen oder Tod infolge typischer
-Risiken des Entwicklungslandes
+### § 10 — Leistungen bei Gesundheitsstörungen oder Tod infolge typischer Risiken des Entwicklungslandes
 
 (1) Ist eine Gesundheitsstörung oder der Tod des Entwicklungshelfers auf Verhältnisse zurückzuführen, die dem Entwicklungsland eigentümlich sind und für den Entwicklungshelfer eine besondere Gefahr auch außerhalb des Entwicklungsdienstes bedeuten, und beruht die Gesundheitsstörung oder der Tod nicht auf einem Arbeitsunfall oder einer Berufskrankheit, so gewährt der Bund dem Berechtigten die Leistungen, die er im Falle eines Arbeitsunfalls oder einer Berufskrankheit aus der gesetzlichen Unfallversicherung erhielte. Ein Anspruch auf die Leistungen besteht nicht, wenn der Entwicklungshelfer die Gesundheitsstörung oder den Tod vorsätzlich herbeigeführt hat.
 
@@ -137,8 +144,7 @@ Risiken des Entwicklungslandes
 
 (3) Trifft eine Leistung nach Absatz 1 mit einer Leistung nach Absatz 2 zusammen, so finden die Vorschriften des Sechsten Buches Sozialgesetzbuch über das Zusammentreffen von Rente und Leistungen aus der Unfallversicherung entsprechende Anwendung.
 
-### § 11 — Leistungen für den Fall der Erwerbsminderung, Erwerbsunfähigkeit,
-Berufsunfähigkeit oder des Todes
+### § 11 — Leistungen für den Fall der Erwerbsminderung, Erwerbsunfähigkeit, Berufsunfähigkeit oder des Todes
 
 Der Träger ist verpflichtet, den Antrag auf Versicherungspflicht in der gesetzlichen Rentenversicherung bei Beginn der Dienstzeit für alle Entwicklungshelfer zu stellen, welche die dort genannten Voraussetzungen erfüllen und nicht auf Grund des § 18 Abs. 3 des Einkommensgrenzen-Erhöhungsgesetzes vom 13. August 1952 (Bundesgesetzbl. I S. 437) oder des Artikels 2 § 1 des Angestelltenversicherungs-Neuregelungsgesetzes in den jeweils geltenden Fassungen von der Versicherungspflicht in der Angestelltenversicherung befreit sind. Entwicklungshelfern, für die der Antrag auf Versicherung nach Satz 1 nicht zu stellen ist und die freiwillig in der gesetzlichen Rentenversicherung oder in einer von der Versicherungspflicht befreienden Versicherung bei einem öffentlichen oder privaten Versicherungsunternehmen versichert sind, hat der Träger Beitragszuschüsse zu diesen Versicherungen in Höhe der Beiträge, die er im Falle der Pflichtversicherung auf Antrag zu entrichten hätte, höchstens jedoch bis zur Höhe der tatsächlich geleisteten Beiträge, zu gewähren. Die Verpflichtung des Trägers nach den Sätzen 1 und 2 entfällt, wenn den Entwicklungshelfern eine Anwartschaft auf lebenslängliche Versorgung und Hinterbliebenenversorgung nach beamtenrechtlichen Vorschriften oder Grundsätzen oder entsprechenden kirchenrechtlichen Regelungen gewährleistet ist.
 

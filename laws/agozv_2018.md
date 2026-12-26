@@ -24,39 +24,85 @@ Diese Verordnung regelt die Anforderungen an Anbaumaterial von
 
 3. Zierpflanzenarten mit Ausnahme von Anbaumaterial, das für die forstliche oder landwirtschaftliche Nutzung bestimmt ist,
 
+der in der Anlage 1 aufgeführten Arten hinsichtlich des Inverkehrbringens sowie der Einfuhr.
+
 ### § 2 — Begriffsbestimmungen
 
 Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
-1. Anbaumaterial, auch Vermehrungsmaterial nach § 2 Absatz 1 Nummer 1a des Saatgutverkehrsgesetzes: Standardmaterial oder anerkanntes Material a)der in Anlage 1 aufgeführten Zierpflanzenarten, das zur Erzeugung von Pflanzen zu gewerblichen Zwecken bestimmt ist;b)der in Anlage 1 aufgeführten Obstarten zur Fruchterzeugung sowie Gemüsearten, das entweder zur Erzeugung von Pflanzen zu gewerblichen Zwecken oder sonst zum Anbau bestimmt ist;c)anderer Arten, sofern es zur Veredelung mit den in Anlage 1 aufgeführten Pflanzenarten bestimmt ist; der in Anlage 1 aufgeführten Zierpflanzenarten, das zur Erzeugung von Pflanzen zu gewerblichen Zwecken bestimmt ist; der in Anlage 1 aufgeführten Obstarten zur Fruchterzeugung sowie Gemüsearten, das entweder zur Erzeugung von Pflanzen zu gewerblichen Zwecken oder sonst zum Anbau bestimmt ist; anderer Arten, sofern es zur Veredelung mit den in Anlage 1 aufgeführten Pflanzenarten bestimmt ist;
+1. Anbaumaterial, auch Vermehrungsmaterial nach § 2 Absatz 1 Nummer 1a des Saatgutverkehrsgesetzes: Standardmaterial oder anerkanntes Material
 
-2. Standardmaterial: Anbaumaterial, das die Mindestanforderungen erfüllt; dazu zählt auch Conformitas Agraria Communitatis-Material (CAC-Material) von Obstarten zur Fruchterzeugung;
+a) der in Anlage 1 aufgeführten Zierpflanzenarten, das zur Erzeugung von Pflanzen zu gewerblichen Zwecken bestimmt ist;
 
-3. anerkanntes Anbaumaterial von Obstarten zur Fruchterzeugung: a)Vorstufenmaterial:Anbaumaterial, das von einer dem Basismaterial vorhergehenden Vermehrungsstufe gewonnen worden und amtlich anerkannt ist;b)Basismaterial:Anbaumaterial, das aus Vorstufenmaterial gewonnen worden und amtlich anerkannt ist;c)Zertifiziertes Material:Anbaumaterial, das aus Basismaterial, Vorstufenmaterial oder aus Zertifiziertem Material zur Erzeugung von Anbaumaterial gewonnen worden und amtlich anerkannt ist; Vorstufenmaterial: Anbaumaterial, das von einer dem Basismaterial vorhergehenden Vermehrungsstufe gewonnen worden und amtlich anerkannt ist; Basismaterial: Anbaumaterial, das aus Vorstufenmaterial gewonnen worden und amtlich anerkannt ist; Zertifiziertes Material: Anbaumaterial, das aus Basismaterial, Vorstufenmaterial oder aus Zertifiziertem Material zur Erzeugung von Anbaumaterial gewonnen worden und amtlich anerkannt ist;
+b) der in Anlage 1 aufgeführten Obstarten zur Fruchterzeugung sowie Gemüsearten, das entweder zur Erzeugung von Pflanzen zu gewerblichen Zwecken oder sonst zum Anbau bestimmt ist;
 
-4. Kategorien: Standardmaterial, Vorstufenmaterial, Basismaterial oder Zertifiziertes Material;
+c) anderer Arten, sofern es zur Veredelung mit den in Anlage 1 aufgeführten Pflanzenarten bestimmt ist;
 
-5. Mutterpflanze: eine Pflanze, die zur Erzeugung von Nachkommen bestimmt ist;
+2. Standardmaterial:
 
-6. Kandidatenmutterpflanze: eine Mutterpflanze, die dazu bestimmt ist, Mutterpflanze für Vorstufenmaterial zu werden;
+Anbaumaterial, das die Mindestanforderungen erfüllt; dazu zählt auch Conformitas Agraria Communitatis-Material (CAC-Material) von Obstarten zur Fruchterzeugung;
 
-7. Erneuerung: das Ersetzen einer Mutterpflanze durch eine vegetativ aus ihr gewonnenen Pflanze;
+3. anerkanntes Anbaumaterial von Obstarten zur Fruchterzeugung:
 
-8. Multiplikation: die vegetative Erzeugung von Mutterpflanzen zum Zweck der Erzeugung einer ausreichenden Zahl von Mutterpflanzen derselben Kategorie;
+a) Vorstufenmaterial:
 
-9. Mikrovermehrung: die Multiplikation von Pflanzenmaterial zur Erzeugung einer Vielzahl von Pflanzen mit Hilfe einer In-vitro-Kultur aus ausdifferenzierten vegetativen Knospen beziehungsweise ausdifferenzierten vegetativen Meristemen einer Pflanze;
+Anbaumaterial, das von einer dem Basismaterial vorhergehenden Vermehrungsstufe gewonnen worden und amtlich anerkannt ist;
 
-10. Klon: eine genetisch einheitliche vegetative Nachkommenschaft einer einzigen Pflanze einer Obstart;
+b) Basismaterial:
 
-11. visuelle Kontrolle: die Überprüfung von Pflanzen oder Pflanzenteilen mit bloßem Auge, Linse, Stereoskop oder Mikroskop;
+Anbaumaterial, das aus Vorstufenmaterial gewonnen worden und amtlich anerkannt ist;
 
-12. Untersuchung: eine Überprüfung von Pflanzen oder Pflanzenteilen mit Methoden, die über die visuelle Kontrolle hinausgehen;
+c) Zertifiziertes Material:
 
-13. Drittland: ein Staat, der nicht Mitgliedstaat der Europäischen Union ist;
+Anbaumaterial, das aus Basismaterial, Vorstufenmaterial oder aus Zertifiziertem Material zur Erzeugung von Anbaumaterial gewonnen worden und amtlich anerkannt ist;
 
-14. Partie: bestimmte Stückzahl ein und derselben Ware, die in Bezug auf Zusammensetzung und Ursprung homogen ist;
+4. Kategorien:
 
-15. Kryokonservierung: die Erhaltung von Pflanzenmaterial durch Herunterkühlen auf extrem niedrige Temperaturen, um die Vitalität des Materials zu erhalten;
+Standardmaterial, Vorstufenmaterial, Basismaterial oder Zertifiziertes Material;
+
+5. Mutterpflanze:
+
+eine Pflanze, die zur Erzeugung von Nachkommen bestimmt ist;
+
+6. Kandidatenmutterpflanze:
+
+eine Mutterpflanze, die dazu bestimmt ist, Mutterpflanze für Vorstufenmaterial zu werden;
+
+7. Erneuerung:
+
+das Ersetzen einer Mutterpflanze durch eine vegetativ aus ihr gewonnenen Pflanze;
+
+8. Multiplikation:
+
+die vegetative Erzeugung von Mutterpflanzen zum Zweck der Erzeugung einer ausreichenden Zahl von Mutterpflanzen derselben Kategorie;
+
+9. Mikrovermehrung:
+
+die Multiplikation von Pflanzenmaterial zur Erzeugung einer Vielzahl von Pflanzen mit Hilfe einer In-vitro-Kultur aus ausdifferenzierten vegetativen Knospen beziehungsweise ausdifferenzierten vegetativen Meristemen einer Pflanze;
+
+10. Klon:
+
+eine genetisch einheitliche vegetative Nachkommenschaft einer einzigen Pflanze einer Obstart;
+
+11. visuelle Kontrolle:
+
+die Überprüfung von Pflanzen oder Pflanzenteilen mit bloßem Auge, Linse, Stereoskop oder Mikroskop;
+
+12. Untersuchung:
+
+eine Überprüfung von Pflanzen oder Pflanzenteilen mit Methoden, die über die visuelle Kontrolle hinausgehen;
+
+13. Drittland:
+
+ein Staat, der nicht Mitgliedstaat der Europäischen Union ist;
+
+14. Partie:
+
+bestimmte Stückzahl ein und derselben Ware, die in Bezug auf Zusammensetzung und Ursprung homogen ist;
+
+15. Kryokonservierung:
+
+die Erhaltung von Pflanzenmaterial durch Herunterkühlen auf extrem niedrige Temperaturen, um die Vitalität des Materials zu erhalten;
 
 16. Schadorganismen: Unionsquarantäneschädlinge, Schutzgebiet-Quarantäneschädlinge und unionsgeregelte Nicht-Quarantäneschädlinge im Sinne der Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates vom 26. Oktober 2016 über Maßnahmen zum Schutz vor Pflanzenschädlingen, zur Änderung der Verordnungen (EU) Nr. 228/2013, (EU) Nr. 652/2014 und (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/EG, 2000/29/EG, 2006/91/EG und 2007/33/EG des Rates (ABl. L 317 vom 23.11.2016, S. 4; L 35 vom 7.2.2020, S. 51), die durch die Verordnung (EU) 2017/625 (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 322 vom 18.12.2018, S. 85) geändert worden ist, in der jeweils geltenden Fassung;
 
@@ -76,6 +122,20 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 3. im Fall von Anbaumaterial von Obstarten als Verfügungsberechtigter Anbaumaterial zu gewerblichen Zwecken behandeln, erhalten, erzeugen oder vermehren will,
 
+muss von der zuständigen Behörde in ein amtliches Verzeichnis unter Erteilung einer Registriernummer aufgenommen worden sein (Registrierung). Die Aufnahme erfolgt auf Antrag. Der Antrag muss mindestens folgende Angaben enthalten:
+
+1. Name, Anschrift und Telekommunikationsdaten des Antragstellers,
+
+2. Name der Person,
+
+a) die über die Pflanzenerzeugung im Betrieb oder,
+
+b) im Fall von Satz 1 Nummer 2, die über die Gleichwertigkeit des Anbaumaterials hinsichtlich Qualität, Identitätsnachweis und Pflanzengesundheit gemäß § 18 Absatz 1 und die Maßnahmen des Pflanzenschutzes die erforderlichen Auskünfte geben kann,
+
+3. botanische Bezeichnung des Anbaumaterials, das in Verkehr gebracht werden soll, und
+
+4. Art und Umfang der ausgeübten Tätigkeit gemäß Satz 1 Nummer 1 und 2 und im Fall von Anbaumaterial von Obstarten zusätzlich die Tätigkeiten gemäß Satz 1 Nummer 3.
+
 (2) Die zuständige Behörde kann auch nachträglich weitere Angaben verlangen, soweit dies zur Durchführung dieser Verordnung erforderlich ist. Der Antragsteller hat der zuständigen Behörde Änderungen der dem Antrag zugrundeliegenden Angaben unverzüglich mitzuteilen.
 
 (3) Der Antragsteller kann auf Angaben verweisen, die bereits zur Registrierung nach Artikel 66 der Verordnung (EU) 2016/2031 geführt haben, wenn der Antrag nach Absatz 1 bei der für die Registrierung zuständigen Behörde gestellt wird und soweit er dieselben Angaben enthalten würde.
@@ -87,6 +147,8 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 1. nicht im eigenen Betrieb erzeugtes und für nicht gewerbliche Endverbraucher bestimmtes Anbaumaterial von Obst- und Gemüsearten oder
 
 2. Zierpflanzen, die für nicht gewerbliche Endverbraucher bestimmt sind,
+
+in den Verkehr bringt.
 
 (6) Von der Pflicht zur Antragstellung gemäß Absatz 1 ist ausgenommen, wer zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits registriert worden ist.
 
@@ -108,13 +170,29 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 2. auf das Auftreten von in Anhang II der Durchführungsverordnung (EU) 2019/2072 aufgeführten Schadorganismen,
 
-3. im Fall von Zierpflanzen auf das Auftreten von a)RNQPs, die aufgeführt sind im Anhang der Richtlinie 93/49/EWG der Kommission vom 23. Juni 1993 zur Festlegung der Tabelle mit den Anforderungen an Vermehrungsmaterial und Pflanzen von Zierpflanzenarten gemäß der Richtlinie 91/682/EWG des Rates (ABl. L 250 vom 7.10.1993, S. 9), die zuletzt durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowieb)Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen, RNQPs, die aufgeführt sind im Anhang der Richtlinie 93/49/EWG der Kommission vom 23. Juni 1993 zur Festlegung der Tabelle mit den Anforderungen an Vermehrungsmaterial und Pflanzen von Zierpflanzenarten gemäß der Richtlinie 91/682/EWG des Rates (ABl. L 250 vom 7.10.1993, S. 9), die zuletzt durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowie Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen,
+3. im Fall von Zierpflanzen auf das Auftreten von
 
-4. im Fall von Obstarten auf das Auftreten von a)RNQPs, die aufgeführt sind in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der spezifischen Anforderungen an die in deren Anhang I aufgeführten Gattungen und Arten von Obstpflanzen, der spezifischen Anforderungen an die Versorger und ausführlicher Bestimmungen für die amtliche Prüfung (ABl. L 298 vom 16.10.2014, S. 22; L 87 vom 23.3.2020, S. 6), die durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, zumindest durch visuelle Kontrolle und, soweit dies erforderlich ist durch Beprobung und Untersuchung gemäß Anhang IV der Durchführungsrichtlinie 2014/98/EU, sowieb)Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen,während der Kryokonservierung sind keine Kontrollen durchzuführen, RNQPs, die aufgeführt sind in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der spezifischen Anforderungen an die in deren Anhang I aufgeführten Gattungen und Arten von Obstpflanzen, der spezifischen Anforderungen an die Versorger und ausführlicher Bestimmungen für die amtliche Prüfung (ABl. L 298 vom 16.10.2014, S. 22; L 87 vom 23.3.2020, S. 6), die durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, zumindest durch visuelle Kontrolle und, soweit dies erforderlich ist durch Beprobung und Untersuchung gemäß Anhang IV der Durchführungsrichtlinie 2014/98/EU, sowie Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen,
+a) RNQPs, die aufgeführt sind im Anhang der Richtlinie 93/49/EWG der Kommission vom 23. Juni 1993 zur Festlegung der Tabelle mit den Anforderungen an Vermehrungsmaterial und Pflanzen von Zierpflanzenarten gemäß der Richtlinie 91/682/EWG des Rates (ABl. L 250 vom 7.10.1993, S. 9), die zuletzt durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowie
 
-5. im Fall von Gemüsearten auf das Auftreten von a)RNQPs, die aufgeführt sind im Anhang der Richtlinie 93/61/EWG der Kommission vom 2. Juli 1993 zur Aufstellung der Tabelle mit den Anforderungen an Gemüsepflanzgut und Gemüsevermehrungsmaterial mit Ausnahme von Saatgut gemäß der Richtlinie 92/33/EWG des Rates (ABl. L 250 vom 7.10.1993, S. 19), die durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowieb)Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen, und RNQPs, die aufgeführt sind im Anhang der Richtlinie 93/61/EWG der Kommission vom 2. Juli 1993 zur Aufstellung der Tabelle mit den Anforderungen an Gemüsepflanzgut und Gemüsevermehrungsmaterial mit Ausnahme von Saatgut gemäß der Richtlinie 92/33/EWG des Rates (ABl. L 250 vom 7.10.1993, S. 19), die durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowie Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen, und
+b) Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen,
+
+4. im Fall von Obstarten auf das Auftreten von
+
+a) RNQPs, die aufgeführt sind in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der spezifischen Anforderungen an die in deren Anhang I aufgeführten Gattungen und Arten von Obstpflanzen, der spezifischen Anforderungen an die Versorger und ausführlicher Bestimmungen für die amtliche Prüfung (ABl. L 298 vom 16.10.2014, S. 22; L 87 vom 23.3.2020, S. 6), die durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, zumindest durch visuelle Kontrolle und, soweit dies erforderlich ist durch Beprobung und Untersuchung gemäß Anhang IV der Durchführungsrichtlinie 2014/98/EU, sowie
+
+b) Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen,
+
+während der Kryokonservierung sind keine Kontrollen durchzuführen,
+
+5. im Fall von Gemüsearten auf das Auftreten von
+
+a) RNQPs, die aufgeführt sind im Anhang der Richtlinie 93/61/EWG der Kommission vom 2. Juli 1993 zur Aufstellung der Tabelle mit den Anforderungen an Gemüsepflanzgut und Gemüsevermehrungsmaterial mit Ausnahme von Saatgut gemäß der Richtlinie 92/33/EWG des Rates (ABl. L 250 vom 7.10.1993, S. 19), die durch die Durchführungsrichtlinie (EU) 2020/177 (ABl. L 41 vom 13.2.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowie
+
+b) Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen, und
 
 6. auf die Echtheit und Reinheit von Art und Sorte des Anbaumaterials.
+
+Die Verpackung des Anbaumaterials und das gelagerte Anbaumaterial sind in die innerbetrieblichen Kontrollen einzubeziehen, soweit dies erforderlich ist, um das Auftreten von Schadorganismen oder sonstige nachteilige Auswirkungen auf die Qualität des Anbaumaterials zu verhindern. Kontrollen hinsichtlich des Auftretens von Schadorganismen sind zumindest visuell durchzuführen. Bei Verdacht auf Befall mit einem Schadorganismus sind im Rahmen der innerbetrieblichen Kontrollen auch Proben für Untersuchungen in geeigneten Laboren zu entnehmen, soweit dies zur Klärung des Verdachtes erforderlich ist. In Gebieten, die nach den Anforderungen des Artikels 10 der Durchführungsrichtlinie 2014/98/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der spezifischen Anforderungen an die in deren Anhang I aufgeführten Gattungen und Arten von Obstpflanzen, der spezifischen Anforderungen an die Versorger und ausführlicher Bestimmungen für die amtliche Prüfung (ABl. L 298 vom 16.10.2014, S. 22) in der jeweils geltenden Fassung von der zuständigen Behörde als befallsfrei für diesen RNQP eingestuft worden sind, sind keine Kontrollen auf diesen RNQP durchzuführen.
 
 (2a) Wer nach § 3 Absatz 1 registriert ist, hat
 
@@ -126,19 +204,33 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 1. über eine Beschreibung der Sorte einschließlich der Sortenbezeichnung und der allgemein bekannten Synonyme verfügen, es sei denn, das Standardmaterial wird ohne eine Bezugnahme auf die Sorte in den Verkehr gebracht, und
 
-2. auf Anfrage der zuständigen Behörde Angaben a)zur Sortenerhaltung und zum angewandten Vermehrungssystem undb)zur Unterscheidung der Sorte von der nächstähnlichen Sortemachen können. zur Sortenerhaltung und zum angewandten Vermehrungssystem und zur Unterscheidung der Sorte von der nächstähnlichen Sorte
+2. auf Anfrage der zuständigen Behörde Angaben
+
+a) zur Sortenerhaltung und zum angewandten Vermehrungssystem und
+
+b) zur Unterscheidung der Sorte von der nächstähnlichen Sorte
+
+machen können.
 
 (4) Wer nach § 3 Absatz 1 Satz 1 registriert ist, hat der zuständigen Behörde unverzüglich Folgendes anzuzeigen:
 
 1. das Auftreten oder den Verdacht eines Auftretens eines in Anhang II der Durchführungsverordnung (EU) 2019/2072 aufgeführten Quarantäneschadorganismus,
 
-2. das übermäßige nicht zu erwartende Auftreten oder den Verdacht eines außergewöhnlichen Auftretens eines RNQP, der aufgeführt ist a)in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU im Fall von Anbaumaterial von Obst,b)in dem Anhang der Richtlinie 93/49/EWG im Fall von Anbaumaterial von Zierpflanzen undc)in dem Anhang der Richtlinie 93/61/EWG im Fall von Anbaumaterial von Gemüse. in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU im Fall von Anbaumaterial von Obst, in dem Anhang der Richtlinie 93/49/EWG im Fall von Anbaumaterial von Zierpflanzen und in dem Anhang der Richtlinie 93/61/EWG im Fall von Anbaumaterial von Gemüse.
+2. das übermäßige nicht zu erwartende Auftreten oder den Verdacht eines außergewöhnlichen Auftretens eines RNQP, der aufgeführt ist
+
+a) in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU im Fall von Anbaumaterial von Obst,
+
+b) in dem Anhang der Richtlinie 93/49/EWG im Fall von Anbaumaterial von Zierpflanzen und
+
+c) in dem Anhang der Richtlinie 93/61/EWG im Fall von Anbaumaterial von Gemüse.
 
 (5) Wer nach § 3 Absatz 1 registriert ist und Anbaumaterial von Obstarten zu gewerblichen Zwecken in den Verkehr bringen will, hat vor dem erstmaligen Inverkehrbringen im Fall
 
 1. von Sorten nach § 57a Absatz 1 Satz 2 Nummer 5 und 6 des Saatgutverkehrsgesetzes beim Bundessortenamt einen Antrag auf amtliche Anerkennung der Sortenbeschreibung und Eintragung der Sorte in die Gesamtliste der Obstsorten nach § 57a Absatz 1 des Saatgutverkehrsgesetzes zu stellen,
 
 2. von Sorten nach § 57a Absatz 1 Satz 2 Nummer 7 des Saatgutverkehrsgesetzes dem Bundessortenamt die Absicht des Inverkehrbringens anzuzeigen,
+
+sofern die betreffende Sorte nicht bereits in die Gesamtliste der Obstsorten eingetragen ist. Für die Antragstellung und die Anzeige sind Vordrucke des Bundessortenamtes zu verwenden.
 
 (6) Wer nach § 3 Absatz 1 registriert ist, hat Aufzeichnungen zu führen über
 
@@ -161,6 +253,8 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 9. sonstige chemische Maßnahmen und
 
 10. die Ergebnisse der Kontrollen nach Absatz 2.
+
+Die Aufzeichnungen können auch durch andere zuverlässig nachprüfbare systematische Aufzeichnungen im Rahmen der betrieblichen Buchführung vorgenommen werden. Im Fall der Erzeugung und Vermehrung von Anbaumaterial von Obstarten hat er zusätzlich der zuständigen Behörde auf Verlangen Angaben zum Anbauort und -umfang, zum Anbauzeitplan, zu Vermehrungsvorgängen sowie zu Verpackungs-, Lagerungs- und Transportvorgängen vorzulegen.
 
 (7) Die Aufzeichnungen nach Absatz 6 Satz 1 sind mindestens ein Jahr, im Fall von Anbaumaterial von Obstarten zur Fruchterzeugung so lange aufzubewahren, wie sich das entsprechende Material im Betrieb des Verfügungsberechtigten befindet, sowie mindestens drei Jahre lang, nachdem es in Verkehr gebracht oder beseitigt worden ist. Die Frist beginnt mit Beginn des Jahres, das auf das Jahr folgt, in dem das Material im Betrieb vorhanden war oder es in den Verkehr gebracht oder beseitigt worden ist.
 
@@ -188,7 +282,11 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 (2) Bestände, die der Erzeugung von Standardmaterial von Obstpflanzen dienen, müssen mindestens folgende Anforderungen erfüllen:
 
-1. Der Aufwuchs ist zumindest dem Augenschein nach praktisch frei von a)den in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU aufgeführten Schadorganismen im Fall der dort jeweils aufgeführten Obstarten, soweit in Anhang IV der Durchführungsrichtlinie 2014/98/EU nichts anderes vorgesehen ist, undb)Schadorganismen, die den Gebrauchswert des Materials herabsetzen. den in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU aufgeführten Schadorganismen im Fall der dort jeweils aufgeführten Obstarten, soweit in Anhang IV der Durchführungsrichtlinie 2014/98/EU nichts anderes vorgesehen ist, und Schadorganismen, die den Gebrauchswert des Materials herabsetzen.
+1. Der Aufwuchs ist zumindest dem Augenschein nach praktisch frei von
+
+a) den in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU aufgeführten Schadorganismen im Fall der dort jeweils aufgeführten Obstarten, soweit in Anhang IV der Durchführungsrichtlinie 2014/98/EU nichts anderes vorgesehen ist, und
+
+b) Schadorganismen, die den Gebrauchswert des Materials herabsetzen.
 
 2. Bestände zur Erzeugung von Standardmaterial dürfen keine deutlich sichtbaren sonstigen Mängel aufweisen, die den Gebrauchswert des daraus gewonnenen Anbaumaterials herabsetzen.
 
@@ -202,13 +300,21 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 (5) Standardmaterial von Obstpflanzen muss zum Zeitpunkt des Inverkehrbringens mindestens folgende Anforderungen erfüllen:
 
-1. Es muss dem Augenschein nach a)frei sein von Anzeichen oder Symptomen der RNQPs, die in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU für die betreffende Gattung oder Art aufgeführt sind, undb)praktisch frei sein von Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen. frei sein von Anzeichen oder Symptomen der RNQPs, die in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU für die betreffende Gattung oder Art aufgeführt sind, und praktisch frei sein von Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen.
+1. Es muss dem Augenschein nach
+
+a) frei sein von Anzeichen oder Symptomen der RNQPs, die in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU für die betreffende Gattung oder Art aufgeführt sind, und
+
+b) praktisch frei sein von Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen.
 
 2. Es muss die in Anhang IV der Durchführungsrichtlinie 2014/98/EU aufgeführten Anforderungen an die Beprobung und Untersuchung, die Produktionsfläche, den Ort der Erzeugung oder das Gebiet für CAC-Material erfüllen.
 
 3. Art und Sorte oder die Pflanzengruppe müssen eine hinreichende Echtheit und Reinheit aufweisen.
 
-4. Es muss a)einer Sorte nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe aa bis ee und gg des Saatgutverkehrsgesetzes zugehören oderb)einer Unterlage nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe c des Saatgutverkehrsgesetzes zugehören. einer Sorte nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe aa bis ee und gg des Saatgutverkehrsgesetzes zugehören oder einer Unterlage nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe c des Saatgutverkehrsgesetzes zugehören.
+4. Es muss
+
+a) einer Sorte nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe aa bis ee und gg des Saatgutverkehrsgesetzes zugehören oder
+
+b) einer Unterlage nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe c des Saatgutverkehrsgesetzes zugehören.
 
 5. Es genügt den Anforderungen in Bezug auf Schadorganismen, die in den gemäß der Verordnung (EU) 2016/2031 erlassenen Durchführungsrechtsakten und den nach Artikel 30 Absatz 1 der Verordnung (EU) 2016/2031 erlassenen Maßnahmen festgelegt sind.
 
@@ -228,7 +334,11 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 (2) Bestände, die der Erzeugung von Standardmaterial von Zierpflanzen dienen, müssen mindestens folgende Anforderungen erfüllen:
 
-1. Der Aufwuchs ist zumindest dem Augenschein nach praktisch frei von a)den im Anhang der Richtlinie 93/49/EWG aufgeführten RNQPs undb)allen nicht im Anhang der Richtlinie 93/49/EWG in Bezug auf das Anbaumaterial aufgeführten Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen. den im Anhang der Richtlinie 93/49/EWG aufgeführten RNQPs und allen nicht im Anhang der Richtlinie 93/49/EWG in Bezug auf das Anbaumaterial aufgeführten Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen.
+1. Der Aufwuchs ist zumindest dem Augenschein nach praktisch frei von
+
+a) den im Anhang der Richtlinie 93/49/EWG aufgeführten RNQPs und
+
+b) allen nicht im Anhang der Richtlinie 93/49/EWG in Bezug auf das Anbaumaterial aufgeführten Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen.
 
 2. Die Bestände müssen die Anforderungen zur Verhütung des Auftretens von RNQPs auf Vermehrungsmaterial von Zierpflanzen nach Anhang V Teil C der Durchführungsverordnung (EU) 2019/2072 erfüllen.
 
@@ -266,7 +376,11 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 (2) Bestände, die der Erzeugung von Standardmaterial von Gemüsepflanzen dienen, müssen mindestens folgende Anforderungen erfüllen:
 
-1. Der Aufwuchs ist zumindest dem Augenschein nach praktisch frei von a)den im Anhang der Richtlinie 93/61/EWG aufgeführten RNQPs undb)allen nicht im Anhang der Richtlinie 93/61/EWG in Bezug auf das jeweilige Anbaumaterial aufgeführten Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen. den im Anhang der Richtlinie 93/61/EWG aufgeführten RNQPs und allen nicht im Anhang der Richtlinie 93/61/EWG in Bezug auf das jeweilige Anbaumaterial aufgeführten Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen.
+1. Der Aufwuchs ist zumindest dem Augenschein nach praktisch frei von
+
+a) den im Anhang der Richtlinie 93/61/EWG aufgeführten RNQPs und
+
+b) allen nicht im Anhang der Richtlinie 93/61/EWG in Bezug auf das jeweilige Anbaumaterial aufgeführten Schadorganismen, die den Gebrauchswert des Anbaumaterials herabsetzen.
 
 2. Die Bestände müssen die Anforderungen zur Verhütung des Auftretens von RNQPs auf Gemüsepflanzgut und Gemüsevermehrungsmaterial, außer Samen, nach Anhang V Teil H der Durchführungsverordnung (EU) 2019/2072 erfüllen.
 
@@ -308,11 +422,15 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 2. eine Merkmalsausprägung aufweisen, die der amtlichen oder amtlich anerkannten Sortenbeschreibung entspricht.
 
+Bei Vorstufenmaterial kann die zuständige Behörde zum Nachweis des Vorliegens der Voraussetzung nach Satz 1 Nummer 2 vom Antragsteller verlangen, eine von der Mutterpflanze des anzuerkennenden Anbaumaterials gewonnene fruchttragende Pflanze anzubauen.
+
 (2) Wird in den Fällen des § 14b Absatz 1 Satz 2 des Saatgutverkehrsgesetzes die Anerkennung des dort genannten Anbaumaterials einer Sorte als Vorstufenmaterial, Basismaterial oder Zertifiziertes Material beantragt, muss der Antragsteller der zuständigen Behörde
 
 1. eine Beschreibung der Sorte, die mindestens die Angaben des im laufenden Verfahren der Sortenzulassung oder der Sortenschutzerteilung vorzulegenden Technischen Fragebogens beinhaltet, sowie
 
 2. eine die Unterscheidbarkeit, Homogenität und Beständigkeit der Sorte bestätigende Bescheinigung der für die Sortenzulassung oder die Sortenschutzerteilung zuständigen Stelle
+
+vorlegen. Satz 1 gilt nicht für sonstige Unterlagen, die keiner Sorte zugehören.
 
 (3) Eine Mutterpflanze oder sonstiges anerkanntes Anbaumaterial muss
 
@@ -332,6 +450,8 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 3. im Fall der Erzeugung von Zertifizierten Pflanzen von Obstarten, die zum Anbau bestimmt sind, soweit nicht anders angegeben.
 
+Die Frist von fünf Jahren nach Satz 1 Nummer 1 beginnt mit Beginn des Jahres, das fünf Jahre vor dem Jahr des Anbaus liegt.
+
 (6) Mutterpflanzen für anerkanntes Anbaumaterial dürfen nur über den Zeitraum verwendet werden, in dem ihre Sortenechtheit gewährleistet ist.
 
 (7) Die Erneuerung und Multiplikation von Vorstufenmutterpflanzen sowie die Vermehrung des von diesen Mutterpflanzen gewonnenen Vorstufenmaterials ist gemäß geeigneter Protokolle der Pflanzenschutzorganisation für Europa und den Mittelmeerraum (EPPO) oder anderer geeigneter, international anerkannter Protokolle oder, falls solche Protokolle nicht vorhanden sind, gemäß den von der zuständigen Behörde akzeptierten und dokumentierten Verfahrensabläufen der Vermehrung durchzuführen. Diese können auch die Mikrovermehrung betreffen. Die Protokolle oder Verfahrensabläufe müssen an den betreffenden Gattungen oder Arten über einen Zeitraum getestet worden sein, der von der zuständigen Behörde für geeignet erachtet wird. Ein Zeitraum gilt in der Regel als geeignet, wenn der Phänotyp der Pflanzen im Hinblick auf die Übereinstimmung mit der Sortenbeschreibung auf der Grundlage einer Beobachtung der Früchte oder der vegetativen Entwicklung von Unterlagen nachgewiesen werden kann. Die Sätze 1 und 2 gelten für die Multiplikation und Mikrovermehrung von Basismaterial entsprechend.
@@ -346,7 +466,11 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 (1) Auf Antrag kann die zuständige Behörde die Verwendung von Mutterpflanzen für Vorstufenmaterial mit Ausnahme von sonstigen Unterlagen, die keiner Sorte zugehören, genehmigen, wenn die Anforderungen des § 8 erfüllt sind und sie
 
-1. von Kandidatenmutterpflanzen stammen, die a)frei sind von den in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU für die betreffende Gattung oder Art aufgeführten Schadorganismen undb)insektensicher sowie physisch getrennt von Mutterpflanzen für Vorstufenmaterial in Einrichtungen gehalten werden, die für die betreffenden Gattungen oder Arten bestimmt sind und einen Befall durch luftbürtige Vektoren sowie andere mögliche Quellen während des gesamten Erzeugungsprozesses verhindern, bis alle Untersuchungen auf Einhaltung der Gesundheitsanforderungen gemäß § 8 Absatz 3 abgeschlossen sind, oder frei sind von den in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU für die betreffende Gattung oder Art aufgeführten Schadorganismen und insektensicher sowie physisch getrennt von Mutterpflanzen für Vorstufenmaterial in Einrichtungen gehalten werden, die für die betreffenden Gattungen oder Arten bestimmt sind und einen Befall durch luftbürtige Vektoren sowie andere mögliche Quellen während des gesamten Erzeugungsprozesses verhindern, bis alle Untersuchungen auf Einhaltung der Gesundheitsanforderungen gemäß § 8 Absatz 3 abgeschlossen sind, oder
+1. von Kandidatenmutterpflanzen stammen, die
+
+a) frei sind von den in den Anhängen I und II der Durchführungsrichtlinie 2014/98/EU für die betreffende Gattung oder Art aufgeführten Schadorganismen und
+
+b) insektensicher sowie physisch getrennt von Mutterpflanzen für Vorstufenmaterial in Einrichtungen gehalten werden, die für die betreffenden Gattungen oder Arten bestimmt sind und einen Befall durch luftbürtige Vektoren sowie andere mögliche Quellen während des gesamten Erzeugungsprozesses verhindern, bis alle Untersuchungen auf Einhaltung der Gesundheitsanforderungen gemäß § 8 Absatz 3 abgeschlossen sind, oder
 
 2. in Einrichtungen gehalten werden, die für die betreffenden Gattungen oder Arten bestimmt sowie insektensicher sind und einen Befall durch luftbürtige Vektoren sowie andere mögliche Quellen während des gesamten Erzeugungsprozesses verhindern,
 
@@ -370,7 +494,11 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 1. wenn das Anbaumaterial den Anforderungen von § 8 entspricht und
 
-2. von einer Mutterpflanze für Basismaterial stammt, die entweder a)direkt aus Vorstufenmaterial oderb)durch Multiplikation einer Basismutterpflanze erzeugt worden ist. Sind mehrere Generationen von Mutterpflanzen für Basismaterial zugelassen, dürfen alle Generationen mit Ausnahme der ersten aus jeder beliebigen vorherigen Generation hervorgehen. Dabei darf die maximal zulässige Anzahl der Generationen gemäß Anlage 3 und die maximal zulässige Lebensdauer von Mutterpflanzen der Arten Ribes und Rubus gemäß Anlage 3 nicht überschritten werden. Das Anbaumaterial unterschiedlicher Generationen ist getrennt zu halten. direkt aus Vorstufenmaterial oder durch Multiplikation einer Basismutterpflanze erzeugt worden ist. Sind mehrere Generationen von Mutterpflanzen für Basismaterial zugelassen, dürfen alle Generationen mit Ausnahme der ersten aus jeder beliebigen vorherigen Generation hervorgehen. Dabei darf die maximal zulässige Anzahl der Generationen gemäß Anlage 3 und die maximal zulässige Lebensdauer von Mutterpflanzen der Arten Ribes und Rubus gemäß Anlage 3 nicht überschritten werden. Das Anbaumaterial unterschiedlicher Generationen ist getrennt zu halten.
+2. von einer Mutterpflanze für Basismaterial stammt, die entweder
+
+a) direkt aus Vorstufenmaterial oder
+
+b) durch Multiplikation einer Basismutterpflanze erzeugt worden ist. Sind mehrere Generationen von Mutterpflanzen für Basismaterial zugelassen, dürfen alle Generationen mit Ausnahme der ersten aus jeder beliebigen vorherigen Generation hervorgehen. Dabei darf die maximal zulässige Anzahl der Generationen gemäß Anlage 3 und die maximal zulässige Lebensdauer von Mutterpflanzen der Arten Ribes und Rubus gemäß Anlage 3 nicht überschritten werden. Das Anbaumaterial unterschiedlicher Generationen ist getrennt zu halten.
 
 (2) Die Bestände von Basismaterial müssen zu anderen Obstbeständen einen ausreichenden Abstand aufweisen, der zur Verhinderung des Befalls mit Viren, Viruskrankheiten oder virusähnlichen Schadorganismen über Pollen, Vektoren oder Wurzelverwachsungen erforderlich ist. Die zuständige Behörde bestimmt den ausreichenden Abstand und berücksichtigt dabei regionale Gegebenheiten, Art, Gattung und Typ des Anbaumaterials, das Auftreten von Schadorganismen im betreffenden Gebiet und das sich daraus ergebende Risiko.
 
@@ -450,6 +578,14 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 13. Jahr der Ausstellung des Originaletiketts, falls das Originaletikett ersetzt worden ist.
 
+Das Etikett muss deutlich sichtbar, gut lesbar und unverwischbar bedruckt sein. Zur Kennzeichnung der Kategorie des anerkannten Anbaumaterials muss das Etikett die folgende Farbe haben:
+
+1. bei Vorstufenmaterial weiß mit einem von links unten nach rechts oben verlaufenden violetten Diagonalstreifen,
+
+2. bei Basismaterial weiß,
+
+3. bei Zertifiziertem Material blau.
+
 (2) Das Etikett wird auf Antrag durch die zuständige Behörde ausgestellt, soweit aufgrund von Kontrollen der zuständigen Behörde gemäß § 15 festgestellt wurde, dass das Anbaumaterial den Anforderungen an die Anerkennung für Vorstufenmaterial gemäß § 9, für Basismaterial gemäß § 10, für Zertifiziertes Material gemäß § 11 oder für Unterlagen, die keiner Sorte zugehören, gemäß § 12 entspricht.
 
 (3) Abweichend von Absatz 2 kann die zuständige Behörde einem Betrieb, der nach § 3 Absatz 1 registriert worden ist, auf Antrag das Ausstellen des Etikettes genehmigen, wenn die weiteren Voraussetzungen des Absatzes 2 erfüllt sind. Soweit dies zur Einhaltung der Vorschriften dieser Verordnung erforderlich ist, kann die Genehmigung, auch nachträglich, mit Auflagen verbunden werden. Sie kann befristet erteilt werden, soweit dies nach den Umständen, insbesondere hinsichtlich des Anbauverfahrens der Pflanzen oder der Gefahr des Befalls von Schadorganismen, erforderlich ist. Die zuständige Behörde kann die Genehmigung widerrufen, wenn eine der Voraussetzungen für ihre Erteilung nachträglich weggefallen ist.
@@ -510,6 +646,8 @@ Im Anwendungsbereich dieser Verordnung gelten folgende Begriffsbestimmungen:
 
 3. Artikel 14 Absatz 2 der Richtlinie 2008/90/EG
 
+in der jeweils geltenden Fassung durchgeführt werden. Die zuständige Behörde kann Proben auch an eine andere zuständige Behörde im Inland oder in einem anderen Mitgliedstaat, die Vergleichsprüfungen nach Satz 1 durchführt, weiterleiten.
+
 (3) Stellt die zuständige Behörde bei den Untersuchungen nach Absatz 1 oder 2 fest, dass Anbaumaterial die Voraussetzungen dieser Verordnung nicht erfüllt, gilt § 15 Absatz 8 entsprechend.
 
 (4) Bei der Durchführung der Untersuchungen und Versuche nach den Absätzen 1 und 2 wirkt das Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen, nach § 57 Absatz 2 Nummer 10 des Pflanzenschutzgesetzes in Abstimmung mit der zuständigen Behörde mit.
@@ -558,7 +696,17 @@ Dem Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen, wird di
 
 9. Stückzahl oder Gewicht des Anbaumaterials;
 
-10. Bestätigung, dass das einzuführende Anbaumaterial mit solchem Anbaumaterial gleichwertig ist, das die folgenden Anforderungen erfüllt: a)im Fall von Standardmaterial von Obstpflanzen die Anforderungen des § 6 Absatz 1,b)im Fall von anerkanntem Material von Obstpflanzen die Anforderungen der §§ 8 bis 12,c)im Fall von Anbaumaterial von Zierpflanzen die Anforderungen des § 6a Absatz 1 undd)im Fall von Anbaumaterial von Gemüsepflanzen die Anforderungen des § 6b Absatz 1. im Fall von Standardmaterial von Obstpflanzen die Anforderungen des § 6 Absatz 1, im Fall von anerkanntem Material von Obstpflanzen die Anforderungen der §§ 8 bis 12, im Fall von Anbaumaterial von Zierpflanzen die Anforderungen des § 6a Absatz 1 und im Fall von Anbaumaterial von Gemüsepflanzen die Anforderungen des § 6b Absatz 1.
+10. Bestätigung, dass das einzuführende Anbaumaterial mit solchem Anbaumaterial gleichwertig ist, das die folgenden Anforderungen erfüllt:
+
+a) im Fall von Standardmaterial von Obstpflanzen die Anforderungen des § 6 Absatz 1,
+
+b) im Fall von anerkanntem Material von Obstpflanzen die Anforderungen der §§ 8 bis 12,
+
+c) im Fall von Anbaumaterial von Zierpflanzen die Anforderungen des § 6a Absatz 1 und
+
+d) im Fall von Anbaumaterial von Gemüsepflanzen die Anforderungen des § 6b Absatz 1.
+
+Für Anbaumaterial von Zierpflanzen ist die Angabe nach Satz 1 Nummer 7 nicht erforderlich, sofern das Anbaumaterial nicht mit Bezugnahme auf die Sorte in Verkehr gebracht werden soll.
 
 (3) Wird das Anbaumaterial von einem Pflanzengesundheitszeugnis begleitet, das die Anforderungen des Internationalen Pflanzenschutzübereinkommens erfüllt, können die Angaben nach Absatz 2 auf diesem eingetragen sein. Dabei kann die erforderliche Angabe nach Absatz 2 Satz 1 Nummer 7 in dem Feld „Unterscheidungsmerkmale“ und die Angabe nach Absatz 2 Satz 1 Nummer 8 sowie die Angabe nach Absatz 2 Satz 1 Nummer 10 für anerkanntes Anbaumaterial in dem Feld „Zusätzliche Erklärung“ eingetragen werden.
 
@@ -577,6 +725,16 @@ Dem Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen, wird di
 1. der für seine Registrierung zuständigen Behörde die Einfuhr von Anbaumaterial unter Angabe des Bestimmungsortes innerhalb einer Woche nach der Einfuhr schriftlich anzuzeigen und dabei im Fall von anerkanntem Anbaumaterial von Obst zusätzlich eine amtliche Bescheinigung des Ursprungslandes über die Gleichwertigkeit des eingeführten Anbaumaterials mit anerkanntem Anbaumaterial im Sinne dieser Verordnung vorzulegen,
 
 2. einen Nachweis über den Vertrag mit dem Lieferanten im Drittland mindestens ein Jahr, im Fall von Anbaumaterial von Obstarten zur Fruchterzeugung mindestens drei Jahre, aufzubewahren.
+
+Die Jahresfrist nach Satz 1 Nummer 2 beginnt mit dem Jahr, das auf das Jahr folgt, in dem der Vertrag geschlossen wurde. Im Fall von Satz 1 Nummer 1 gilt die amtliche Bescheinigung im Pflanzengesundheitszeugnis als amtliche Bescheinigung für anerkanntes Anbaumaterial. Aus dem in Satz 1 Nummer 2 genannten Nachweis müssen mindestens folgende Angaben hervorgehen:
+
+1. Name und Anschrift des Lieferanten;
+
+2. Stückzahl oder Gewicht des Anbaumaterials;
+
+3. Art (botanische Bezeichnung);
+
+4. Zweckbestimmung, aus der sich insbesondere ergibt, ob das Anbaumaterial zur gewerblichen Weiterkultur oder für die Abgabe an den Endverbraucher vorgesehen ist.
 
 (6) Das Vereinigte Königreich Großbritannien und Nordirland ist im Hinblick auf Anbaumaterial von Gemüsepflanzen, Standardmaterial von Obstpflanzen und anerkanntem Material von Obstpflanzen kein Drittland im Sinne der vorstehenden Absätze, sondern gilt als den Mitgliedstaaten der Europäischen Union gleichgestellt nach dem Durchführungsbeschluss (EU) 2020/2219 der Kommission vom 22. Dezember 2020 über die Gleichstellung von Gemüsepflanzgut und Gemüsevermehrungsmaterial mit Ausnahme von Saatgut sowie von Vermehrungsmaterial und Pflanzen von Obstarten zur Fruchterzeugung, die im Vereinigten Königreich erzeugt wurden (ABl. L 438 vom 28.12.2020, S. 66).
 
@@ -632,6 +790,127 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu den §§ 1 und 2 Nummer 1)
 
-### Anlage 2 — (zu § 6a Absatz 2 Nummer 3)
+(Fundstelle: BGBl. I 2018, 1976 - 1977; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 3 — (zu § 10 Absatz 1)
+Pflanzenarten im Anwendungsbereich dieser Verordnung
+
+| Art/Botanische Bezeichnung/Gruppe bzw. Sorte | Deutsche Bezeichnung |  |  |
+| --- | --- | --- | --- |
+| 1 | 2 |  |  |
+| A. | Zierpflanzenarten |  |  |
+|  | Zierpflanzen im Sinne des Artikels 1 Absatz 1 der Richtlinie 98/56/EG des Rates vom 20. Juli 1998 über das Inverkehrbringen von Vermehrungsmaterial von Zierpflanzen (ABl. L 226 vom 13.8.1998, S. 16), die zuletzt durch die Verordnung (EU) Nr. 652/2014 (ABl. L 189 vom 27.6.2014, S. 1) geändert worden ist, in der jeweils geltenden Fassung |  |  |
+| B) | Gemüsearten und deren Hybriden |  |  |
+| 1 | 2 |  |  |
+| 1.1 | 1.2 | 1.3 |  |
+|  | Art Botanische Bezeichnung | Gruppe nach ICNCP bzw. Sorte | Deutsche Bezeichnung |
+| 1 | Allium cepa L. | – Cepa-Gruppe – Aggregatum-Gruppe | – Zwiebel, Echalion – Schalotte |
+| 2 | Allium fistulosum L. | alle Sorten | Winterheckenzwiebel |
+| 3 | Allium porrum L. | alle Sorten | Porree |
+| 4 | Allium sativum L. | alle Sorten | Knoblauch |
+| 5 | Allium schoenoprasum L. | alle Sorten | Schnittlauch |
+| 6 | Anthriscus cerefolium (L.) Hoffm. | alle Sorten | Kerbel |
+| 7 | Apium graveolens L. | – Sellerie-Gruppe – Knollensellerie-Gruppe | – Sellerie – Knollensellerie |
+| 8 | Asparagus officinalis L. | alle Sorten | Spargel |
+| 9 | Beta vulgaris L. | – Rote-Rüben-Gruppe – Blattmangold-Gruppe | – Rote Rübe, Rote Bete – Mangold |
+| 10 | Brassica oleracea L. | – Grünkohl-Gruppe – Blumenkohl- oder Karfiol-Gruppe – Capitata-Gruppe – Rosenkohl- oder Kohlsprossen-Gruppe – Kohlrabi-Gruppe – Wirsing- oder Wirsingkohl-Gruppe – Brokkoli-Gruppe – Palmkohl-Gruppe – Tronchuda-Gruppe | – Grünkohl – Blumenkohl – Rotkohl, Weißkohl – Rosenkohl – Kohlrabi – Wirsing – Brokkoli – Palmkohl – portugiesischer Kohl |
+| 11 | Brassica rapa L. | – Chinakohl-Gruppe – Herbstrüben-, Mairüben- oder Stoppelrüben-Gruppe | – Chinakohl – Herbstrübe, Mairübe, Stoppelrübe |
+| 12 | Capsicum annuum L. | alle Sorten | Chili, Paprika, Pfefferoni |
+| 13 | Cichorium endivia L. | alle Sorten | Endivie |
+| 14 | Cichorium intybus L. | – Chicorée- oder Zichorie-Gruppe – Blattzichorie-Gruppe – Wurzelzichorie- oder Industriezichorie-Gruppe | – Chicorée, Zichorie – Blattzichorie – Wurzelzichorie, Industriezichorie |
+| 15 | Citrullus lanatus (Thunb.) Matsum. et Nakai | alle Sorten | Wassermelone |
+| 16 | Cucumis melo L. | alle Sorten | Melone, Zuckermelone |
+| 17 | Cucumis sativus L. | – Gurken- oder Salatgurken-Gruppe – Einlegegurken-Gruppe | – Gurke, Salatgurke – Einlegegurke |
+| 18 | Cucurbita maxima Duchesne | alle Sorten | Riesenkürbis |
+| 19 | Cucurbita pepo L. | alle Sorten | Gartenkürbis, einschließlich reifer Gartenkürbis, Patisson oder Zucchini, einschließlich unreifer Patisson |
+| 20 | Cynara cardunculus L. | – Artischocken-Gruppe – Cardy- oder Kardonenartischocken- Gruppe | – Artischocke – Cardy, Kardonenartischocke |
+| 21 | Daucus carota L. | alle Sorten | Karotte, Möhre, Futtermöhre |
+| 22 | Foeniculum vulgare Mill. | Azoricum-Gruppe | Knollenfenchel |
+| 23 | Lactuca sativa L. | alle Sorten | Salat |
+| 24 | Petroselinum crispum (Mill.) Nyman ex A. W. Hill | – Blattpetersilien-Gruppe – Wurzelpetersilien-Gruppe | – Blattpetersilie – Wurzelpetersilie |
+| 25 | Phaseolus coccineus L. | alle Sorten | Prunkbohne, Feuerbohne |
+| 26 | Phaseolus vulgaris L. | – Stangenbohnen-Gruppe – Buschbohnen-Gruppe | – Stangenbohne – Buschbohne |
+| 27 | Pisum sativum L. | – Schalerbsen-Gruppe – Markerbsen- oder Runzelerbsen-Gruppe – Zuckererbsen-Gruppe | – Schalerbse – Markerbse – Zuckererbse |
+| 28 | Raphanus sativus L. | – Radieschen-Gruppe – Rettich-Gruppe | – Radieschen – Rettich |
+| 29 | Rheum rhabarbarum L. | alle Sorten | Rhabarber |
+| 30 | Scorzonera hispanica L. | alle Sorten | Schwarzwurzel |
+| 31 | Solanum lycopersicum L. | alle Sorten | Tomate |
+| 32 | Solanum melongena L. | alle Sorten | Aubergine, Eierfrucht |
+| 33 | Spinacia oleracea L. | alle Sorten | Spinat |
+| 34 | Valerianella locusta (L.) Laterr. | alle Sorten | Rapunzel, Feldsalat |
+| 35 | Vicia faba L. | alle Sorten | Dicke Bohne, Puffbohne |
+| 36 | Zea mays L. | – Zuckermais-Gruppe – Puffmais-Gruppe | – Zuckermais – Puffmais |
+| C. | Obstarten zur Fruchterzeugung und deren Hybriden |  |  |
+|  | 1. Castanea sativa Mill. | Esskastanie |  |
+|  | 2. Citrus L. | Zitrus |  |
+|  | 3. Corylus avellana L. | Haselnuss |  |
+|  | 4. Cydonia oblonga Mill. | Quitte |  |
+|  | 5. Ficus carica L. | Feige |  |
+|  | 6. Fortunella Swingle | Kumquat |  |
+|  | 7. Fragaria L. | Erdbeere |  |
+|  | 8. Juglans regia L. | Walnuss |  |
+|  | 9. Malus Mill. | Apfel |  |
+|  | 10. Olea europaea L. | Ölbaum |  |
+|  | 11. Pistacia vera L. | Pistazie |  |
+|  | 12. Poncirus Raf. | Bitterorange |  |
+|  | 13. Prunus dulcis (Mill.) D.A. Webb | Mandel |  |
+|  | 14. Prunus armeniaca L. | Aprikose |  |
+|  | 15. Prunus avium (L.) L. | Süßkirsche |  |
+|  | 16. Prunus cerasus L. | Sauerkirsche |  |
+|  | 17. Prunus domestica L. | Pflaume |  |
+|  | 18. Prunus persica (L.) Batsch | Pfirsich |  |
+|  | 19. Prunus salicina Lindl. | Japanische Pflaume |  |
+|  | 20. Pyrus L. | Birne |  |
+|  | 21. Ribes L. | Johannisbeere, Stachelbeere, Jostabeere |  |
+|  | 22. Rubus L. | Himbeere, Brombeere |  |
+|  | 23. Vaccinium L. | Heidelbeere, Preiselbeere |  |
+
+_____________
+
+Entsprechend Artenverzeichnis.
+
+ICNCP – Internationaler Code der Nomenklatur der Kulturpflanzen (International Code of Nomenclature for Cultivated Plants).
+
+### Anlage 2 — (zu § 6a Absatz 2 Nummer 3) Besondere Anforderungen an Bestände von Anbaumaterial von Zierpflanzen
+
+(Fundstelle: BGBl. I 2018, 1991 - 1992; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Pflanzenarten | Besondere Anforderungen |  |
+| --- | --- | --- |
+| 1. | Citrus L. (Zitrus für Zierzwecke) | Das Anbaumaterial muss von Vermehrungsbeständen stammen, die visuell untersucht worden sind und dabei keine Anzeichen für einen Befall mit Viren und virusartigen Organismen aufwiesen. Anbaumaterial, das in Verkehr gebracht werden soll, muss visuell untersucht und seit Beginn der letzten Vegetationsperiode frei von Anzeichen von Viren und virusartigen Organismen sein. Im Fall von veredeltem Anbaumaterial dürfen Edelreiser nur auf Unterlagen gepfropft werden, die für Viroide nicht anfällig sind. |
+| 2. | Blumenzwiebel-Arten | Aufwüchse von Beständen, die zur Erzeugung von Zwiebeln oder Bulben bestimmt sind, müssen frei von Anzeichen für einen Befall mit Schadorganismen sein. |
+
+### Anlage 3 — (zu § 10 Absatz 1) Maximal zulässige Anzahl Generationen für Basismaterial auf dem Feld unter nicht insektensicheren Bedingungen und maximal zulässige Lebensdauer von Mutterpflanzen für Basismaterial
+
+(Fundstelle: BGBl. 2023 I Nr. 277, S. 19)
+
+|  | Zulässige Anzahl Generationen auf dem Feld |  |
+| --- | --- | --- |
+| Gattung oder Art | Unterlagen | Anderes Material |
+| Castanea sativa Mill. | 3 | 2 |
+| Citrus L. | 3 | 1 |
+| Corylus avelana L. | 2 | 2 |
+| Cydonia oblonga Mill. | 3 | 2 |
+| Ficus carcia L. | 2 | 2 |
+| Fortunella Swingle | 3 | 1 |
+| Fragaria L. |  | 5 |
+| Juglans regia L. | 2 | 2 |
+| Malus Mill. | 3 | 2 |
+| Olea europea L. | 1 | 1 |
+| Poncirus Raf. | 3 | 1 |
+| Prunus armenica L. | 3 | 2 |
+| Prunus avium L. | 3 | 2 |
+| Prunus cerasus L. | 3 | 2 |
+| Prunus domestica L. | 3 | 2 |
+| Prunus dulcis (Mill.) D. A. Webb | 3 | 2 |
+| Prunus persica (L.) Batsch | 3 | 2 |
+| Prunus salicina Lindl. | 3 | 2 |
+| Pyrus L. | 3 | 2 |
+| Ribes L. | 3 | 3 |
+| Rubus L. | 2 | 2 |
+| Vaccinium L. | 2 | 2 |
+
+_____________
+
+Mutterpflanzen von Ribes L. dürfen maximal sechs Jahre als Mutterpflanze gehalten werden.
+
+Mutterpflanzen von Rubus L. dürfen maximal vier Jahre als Mutterpflanze gehalten werden.

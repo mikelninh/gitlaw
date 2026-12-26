@@ -22,4 +22,14 @@ Der Bundesminister der Justiz
 
 ### Anlage 1
 
+Amtliches Gewährzeichen der Milchabsatzbehörde
+
+(Inhalt: Nicht darstellbares Gewährzeichen,
+
+Fundstelle: BGBl. I 1972, 1389)
+
 ### Anlage 2
+
+Fundstelle: BGBl. I 1972, 1390)
+
+Amtliche Prüf- und Gewährzeichen für Gold- und Silberwaren [Abbildung: siehe amtliche Fassung]

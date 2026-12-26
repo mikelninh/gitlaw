@@ -1,5 +1,4 @@
-# Gesetz über den Bau des Abschnitts Wismar West-Wismar Ost der
-Bundesautobahn A 20 Lübeck-Bundesgrenze (A 11)
+# Gesetz über den Bau des Abschnitts Wismar West-Wismar Ost der Bundesautobahn A 20 Lübeck-Bundesgrenze (A 11)
 
 **Abkürzung:** BABWismarG
 **Ausfertigungsdatum:** 1994-03-02
@@ -29,10 +28,11 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. soweit es sich um Planänderungen von unwesentlicher Bedeutung handelt.
 
+Auf das Verfahren finden die für die Planfeststellung geltenden Vorschriften Anwendung.
+
 (3) Über die Gültigkeit der Rechtsverordnungen nach Absatz 1 entscheidet auf Antrag das Bundesverwaltungsgericht. Auf das Verfahren finden die Vorschriften des § 47 der Verwaltungsgerichtsordnung entsprechende Anwendung.
 
-### § 3 — Enteignungsverfahren, Enteignungsentschädigung,
-gerichtliches Verfahren
+### § 3 — Enteignungsverfahren, Enteignungsentschädigung, gerichtliches Verfahren
 
 (1) Die Enteignung zugunsten des Trägers der Straßenbaulast ist zulässig, soweit sie zur Ausführung der in dem Plan nach § 1 und § 2 Abs. 1 und 2 festgestellten Bauvorhaben notwendig ist.
 
@@ -64,25 +64,48 @@ Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.
 
 ### Anlage 1 — Erläuterungsbericht
 
+(Inhalt: nicht erfaßter Erläuterungsbericht mit nicht darstellbaren Graphiken und Übersichtskarten, Fundstelle: Anlageband I zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 11 - 158)
+
 ### Anlage 2 — Übersichtskarte
+
+(Inhalt: nicht darstellbare Übersichtskarten, Fundstelle: Anlageband I zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 159 - 164)
 
 ### Anlage 3 — Übersichtsplan
 
+(Inhalt: nicht darstellbarer Übersichtsplan, Fundstelle: Anlageband I zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 165 - 166)
+
 ### Anlage 4 — Übersichtslageplan und Übersichtshöhenplan
 
-### Anlage 5 — Verzeichnis der Bauwerke, Versorgungsleitungen und
-sonstigen Anlagen (Bauwerksverzeichnis)
+(Inhalt: nicht darstellbarer Übersichtslageplan und Übersichtshöhenplan, Fundstelle: Anlageband I zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 167 - 168)
+
+### Anlage 5 — Verzeichnis der Bauwerke, Versorgungsleitungen und sonstigen Anlagen (Bauwerksverzeichnis)
+
+(Inhalt: nicht erfaßtes Bauwerksverzeichnis, Fundstelle: Anlageband I zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 169 - 214)
 
 ### Anlage 6 — Querschnitte
 
+(Inhalt: nicht darstellbare Querschnittszeichnungen, Fundstelle: Anlageband I zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 215 - 219)
+
 ### Anlage 7 — Lageplan und Höhenplan
+
+(Inhalt: nicht darstellbare Lage- und Höhenpläne, Fundstelle: Anlageband II zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 221 - 228)
 
 ### Anlage 8 — Versorgungsleitungsplan
 
+(Inhalt: nicht darstellbarer Versorgungsleitungsplan - die von dem Plan betroffenen Versorgungsleitungen sind in den Anlagen 5 und 7 enthalten -, Fundstelle: Anlageband II zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 229)
+
 ### Anlage 9 — Grunderwerbsverzeichnis
+
+(Inhalt: nicht erfaßtes Grunderwerbsverzeichnis, Fundstelle: Anlageband II zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 231 - 280)
 
 ### Anlage 10 — Grunderwerbspläne
 
+(Inhalt: nicht darstellbare Grunderwerbspläne, Fundstelle: Anlageband II zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 281 - 282)
+
 ### Anlage 11 — Ergebnisse der landschaftspflegerischen Begleitplanung
 
+(Inhalt: nicht erfaßter Erläuterungsbericht mit nicht darstellbaren Graphiken und Plänen, Fundstelle: Anlageband III zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 283 - 378)
+
 ### Anlage 12 — Schalltechnische Untersuchung
+
+(Inhalt: nicht erfaßter Erläuterungsbericht mit nicht darstellbaren Übersichtslageplänen, Fundstelle: Anlageband III zum BGBl. I Nr. 22 vom 19.4.1994 I 734, S. 379 - 396)

@@ -1,5 +1,4 @@
-# Gesetz zur Änderung der Verordnung über die steuerliche Begünstigung von
-Wasserkraftwerken
+# Gesetz zur Änderung der Verordnung über die steuerliche Begünstigung von Wasserkraftwerken
 
 **Abkürzung:** WasKwVÄndG
 **Ausfertigungsdatum:** 1957-07-26
@@ -11,6 +10,8 @@ Wasserkraftwerken
 -
 
 ### § 2
+
+Die Bundesregierung wird ermächtigt, die Verordnung über die steuerliche Begünstigung von Wasserkraftwerken vom 26. Oktober 1944 neu bekanntzumachen und dabei den Wortlaut den seit dem Erlaß der Verordnung geänderten Rechtsverhältnissen anzupassen sowie die Geltung im Land Berlin und die Nichtgeltung im Saarland auszusprechen.
 
 ### § 3
 

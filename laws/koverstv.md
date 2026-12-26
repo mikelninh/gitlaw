@@ -1,6 +1,4 @@
-# Verordnung über die vom Bund zu tragenden Aufwendungen für die Heil- und
-Krankenbehandlung Versorgungsberechtigter in Versorgungskrankenanstalten der
-Länder
+# Verordnung über die vom Bund zu tragenden Aufwendungen für die Heil- und Krankenbehandlung Versorgungsberechtigter in Versorgungskrankenanstalten der Länder
 
 **Abkürzung:** KOVErstV
 **Ausfertigungsdatum:** 1967-07-31
@@ -9,6 +7,8 @@ Länder
 ---
 
 ### Eingangsformel
+
+Auf Grund des § 1 Abs. 1 Nr. 8 letzter Halbsatz des Ersten Überleitungsgesetzes in der Fassung vom 28. April 1955 (Bundesgesetzbl. I S. 193), geändert durch das Zweite Neuordnungsgesetz vom 21. Februar 1964 (Bundesgesetzbl. I S. 85), verordnet die Bundesregierung mit Zustimmung des Bundesrates:
 
 ### § 1
 
@@ -38,7 +38,17 @@ b) alle Einnahmen, die nicht für die Gewährung stationärer Heil- und Krankenb
 
 a) Gebäuden und Außenanlagen in Höhe von jährlich 1,25 vom Hundert,
 
-b) sonstigen Wirtschaftsgütern in Versorgungskrankenanstalten mit bis zu 100 Betten in Höhe von jährlich 1 500 Deutsche Mark, in Versorgungskrankenanstalten mit mehr als 100 bis zu 250 Betten in Höhe von jährlich 3 000 Deutsche Mark, in Versorgungskrankenanstalten mit mehr als 250 bis zu 400 Betten in Höhe von jährlich 6 000 Deutsche Mark und in Versorgungskrankenanstalten mit mehr als 400 Betten in Höhe von jährlich 10 000 Deutsche Mark
+b) sonstigen Wirtschaftsgütern
+
+in Versorgungskrankenanstalten mit bis zu 100 Betten in Höhe von jährlich 1 500 Deutsche Mark,
+
+in Versorgungskrankenanstalten mit mehr als 100 bis zu 250 Betten in Höhe von jährlich 3 000 Deutsche Mark,
+
+in Versorgungskrankenanstalten mit mehr als 250 bis zu 400 Betten in Höhe von jährlich 6 000 Deutsche Mark und
+
+in Versorgungskrankenanstalten mit mehr als 400 Betten in Höhe von jährlich 10 000 Deutsche Mark
+
+berücksichtigt. Übersteigen in einem Rechnungsjahr die Aufwendungen für die Beschaffung sonstiger Wirtschaftsgüter bei den Versorgungskrankenanstalten eines Landes insgesamt das Fünfzehnfache der nach Satz 1 Buchstabe b zu berücksichtigenden Teilbeträge, so werden die Teilbeträge so erhöht oder ermäßigt, daß diese Aufwendungen innerhalb von 15 Jahren bei der Ermittlung der Erstattungsbeträge berücksichtigt werden.
 
 (2) Sonstige Wirtschaftsgüter im Sinne des Absatzes 1 sind alle erforderlichen besonderen Betriebseinrichtungen im Sinne der Wertermittlungsrichtlinien vom 11. Juli 1966 (Bundesanzeiger Nr. 181 vom 27. September 1966) in der jeweils geltenden Fassung sowie Geräte und Ausstattungsgegenstände mit einer betriebsgewöhnlichen Nutzungsdauer von mehr als drei Jahren, deren Anschaffungskosten im Einzelfall ohne Umsatzsteuer mehr als 800 Deutsche Mark betragen.
 
@@ -55,6 +65,10 @@ b) ambulante und stationäre Beobachtung und Begutachtung von Versorgungsberecht
 c) Mehrkosten infolge Minderbelegung der Versorgungskrankenanstalten.
 
 (2) Als nicht erstattungsfähige Aufwendungen nach Absatz 1 Buchstabe b gelten
+
+für die ambulante Beobachtung und Begutachtung die Vollkostensätze des Krankenhaustarifs für ambulante Leistungen und stationäre Nebenleistungen der Deutschen Krankenhausgesellschaft (Krankenhaustarif),
+
+für die stationäre Beobachtung und Begutachtung das Zweifache der durchschnittlichen Aufwendung für einen Vergleichstag (§ 6 Abs. 2).
 
 (3) Mehrkosten infolge Minderbelegung nach Absatz 1 Buchstabe c sind die Kosten, die dadurch entstehen, daß die nach Kalendertagen errechnete durchschnittliche Jahresbelegung der Versorgungskrankenanstalt weniger als 80 vom Hundert der Normalbettenzahl beträgt. Die Zahl der Normalbetten wird auf Grund der landesrechtlichen Vorschriften über Bau und Errichtung von Krankenanstalten von der zuständigen Landesbehörde im Einvernehmen mit der zuständigen Gesundheitsbehörde festgelegt.
 
@@ -88,6 +102,8 @@ Für die Zeit vom 1. April 1955 bis zum 31. Dezember 1965 fordern die Länder di
 
 (1) Das Bundesministerium für Arbeit und Soziales oder die von ihm Beauftragten können die den Eintragungen in den Abrechnungsbogen zugrunde liegenden Unterlagen einsehen und im Bedarfsfall im Benehmen mit den zuständigen obersten Landesbehörden eine Prüfung in den Versorgungskrankenanstalten vornehmen. Beim Vorliegen eines besonderen Grundes kann diese Prüfung auch nach der Zahlung vorgenommen oder wiederholt werden.
 
+(2) Der Bundesrechnungshof kann nach Maßgabe des § 4 des Gesetzes über Errichtung und Aufgaben des Bundesrechnungshofes vom 27. November 1950 (Bundesgesetzbl. S. 765) die Haushalts- und Wirtschaftsführung der Versorgungskrankenanstalten prüfen.
+
 (3) Wird bei den Prüfungen eine Unrichtigkeit festgestellt, ist die Höhe der vom Bund zu tragenden Aufwendungen zu berichtigen und der Unterschiedsbetrag bei Zahlungen nach den §§ 8 bis 10 zu verrechnen.
 
 ### § 12
@@ -101,3 +117,98 @@ Der Bund kann mit den Ländern oder mit einzelnen von ihnen vereinbaren, daß di
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Anlage — (zu §§ 7 und 10)
+
+(Fundstelle: BGBl. I 1967, 863 — 865)
+
+Muster
+
+Abrechnungsbogen
+
+| Versorgungs | ..................................... | ...................................................... |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Abrechnungszeitraum (Rechnungsjahr): |  |  |  |  |  |  |  |  |
+| A | I. | Zahl der Normalbeten: | ...................................... | II. | Ausnutzungsgrad: | ..........,........... v.H. |  |  |
+|  |  | davon |  |  |  |  |  |  |
+|  |  | .......................................... | Abt.: | ............... |  | Ausnutzungsgrad | ..........,........... v.H. |  |
+|  |  | .......................................... | Abt.: | ............... |  | Ausnutzungsgrad | ..........,........... v.H. |  |
+|  |  | .......................................... | Abt.: | ............... |  | Ausnutzungsgrad | ..........,........... v.H. |  |
+|  |  | .......................................... | Abt.: | ............... |  | Ausnutzungsgrad | ..........,........... v.H. |  |
+|  |  | .......................................... | Abt.: | ............... |  | Ausnutzungsgrad | ..........,........... v.H. |  |
+| B | I. | Im Abrechnungszeitraum wurden geleistet |  |  | (Umrechnungsfaktor) |  | II. Vergleichstage |  |
+|  |  | 1. Behandlungstage 1. Klasse |  | ............... mal | 2 | gleich | ............... |  |
+|  |  | 2. Behandlungstage 2. Klasse |  | ............... mal | 1,5 | gleich | ............... |  |
+|  |  | 3. Behandlungstage 3. Klasse |  |  |  |  |  |  |
+|  |  |  | a) von der Versorgungsverw. eingewiesene VB |  | ............... |  | gleich | ............... |
+|  |  |  | b) von den Krankenkassen eingewiesene VB |  | ............... |  | gleich | ............... |
+|  |  |  | c) sonstige Patienten |  | ............... |  | gleich | ............... |
+|  |  | 4. Stationäre Beobachtungs- und Begutachtungstage |  | ............... mal | 2 | gleich | ............... |  |
+|  |  |  | Summe B/I. |  | ............... | Summe B/II. | ............... |  |
+| C | Ausgaben |  |  |  |  |  |  |  |
+|  |  |  | Ausgabengruppe | Haushaltstitel | Rechnungsmäßig nachgewiesene Ausgaben | Berichtigungen | Bereinigte Ausgaben |  |
+|  | DM | DM | DM |  |  |  |  |  |
+|  |  |  | 1 | 2 | 3 | 4 | 5 |  |
+|  | I. | Personalausgaben |  |  |  |  |  |  |
+|  |  | 1. Dienstbezüge der Beamten | ............... | ............... | ............... | ............... |  |  |
+|  |  | 2. Bezüge der nichtbeamteten Kräfte | ............... | ............... | ............... | ............... |  |  |
+|  |  | 3. Unterstützungen für Bedienstete | ............... | ............... | ............... | ............... |  |  |
+|  |  | 4. Beihilfen für Bedienstete | ............... | ............... | ............... | ............... |  |  |
+|  |  | 5. Beschäftigungsvergütungen usw. | ............... | ............... | ............... | ............... |  |  |
+|  |  | 6. Sonstige | ............... | ............... | ............... | ............... |  |  |
+|  |  | Summe C/I. |  |  |  |  |  |  |
+|  |  |  | Ausgaben- bzw. Einnahmengruppe | Haushaltstitel | Rechnungsmäßig nachgewiesene Ausgaben bzw. Einnahmen | Berichtigungen | Bereinigte Ausgaben bzw. Einnahmen |  |
+| DM | DM | DM | DM |  |  |  |  |  |
+|  |  |  | 1 | 2 | 3 | 4 | 5 |  |
+|  | II. | Sachausgaben |  |  |  |  |  |  |
+|  |  | 1. Verpflegung | ............... | ............... | ............... | ............... |  |  |
+|  |  | 2. Medizinischer Bedarf | ............... | ............... | ............... | ............... |  |  |
+|  |  | 3. Bewirtschaftung von Grundstücken und Gebäuden | ............... | ............... | ............... | ............... |  |  |
+|  |  | 4. Betrieb von Fahrzeugen | ............... | ............... | ............... | ............... |  |  |
+|  |  | 5. Verwaltungsbedarf | ............... | ............... | ............... | ............... |  |  |
+|  |  | 6. Unterhaltung der Gebäude und Außenanlagen | ............... | ............... | ............... | ............... |  |  |
+|  |  | 7. Unterhaltung der sonstigen Wirtschaftsgüter | ............... | ............... | ............... | ............... |  |  |
+|  |  | 8. Ersatz und Ergänzung der kurzlebigen oder kleinwertigen Wirtschaftsgüter | ............... | ............... | ............... | ............... |  |  |
+|  |  | 9. Ersatz und Ergänzung der sonstigen Wirtschaftsgüter | ............... | ............... | ............... |  |  |  |
+|  |  | 10. Neu-, Um- und Erweiterungsbauten | ............... | ............... | ............... |  |  |  |
+|  |  | 11. Teilbeträge nach § 4 der Verordnung | entfällt | entfällt | ............... | ............... |  |  |
+|  |  | 12. Sonstiges | ............... | ............... | ............... | ............... |  |  |
+|  |  | Summe C/II. |  |  |  |  |  |  |
+|  | Brutto-Gesamtaufwand (Summe C) |  |  |  |  |  |  |  |
+| D |  | Einnahmen |  |  |  |  |  |  |
+|  |  | 1. Mieten, Pachten u. ä. | ............... | ............... | ............... | ............... |  |  |
+|  |  | 2. Erlöse aus dem Verkauf von sonstigen Wirtschaftsgütern u. a. | ............... | ............... | ............... | ............... |  |  |
+|  |  | 3. Einnahmen aus stationärer Krankenbehandlung | ............... | ............... | ............... | ............... |  |  |
+|  |  | 4. Einnahmen aus ambulanter Krankenbehandlung | ............... | ............... | ............... | ............... |  |  |
+|  |  | 5. Einnahmen aus Beobachtung und Begutachtung | ............... | ............... | ............... | ............... |  |  |
+|  |  | 6. Einnahmen aus der Verpflegung von Personal und Gästen | ............... | ............... | ............... | ............... |  |  |
+|  |  | 7. Erlöse aus Leistungen und Lieferungen der Hilfsbetriebe | ............... | ............... | ............... | ............... |  |  |
+|  |  | 8. Sonstige Einnahmen | ............... | ............... | ............... | ............... |  |  |
+|  |  | Gesamteinnahmen (Summe D) |  |  |  |  |  |  |
+|  |  |  |  |  |  |  | Bereinigte Aufwendungen |  |
+|  |  |  |  |  |  |  | DM |  |
+| E |  | Netto-Gesamtaufwand (Summe C — D) |  |  |  |  |  |  |
+|  |  | Etwaiger Abzug für Minderbelegung laut beiliegender Sonderrechnung |  |  |  |  |  |  |
+| F |  | Gesamtaufwendungen für die Heil- und Krankenbehandlung |  |  |  |  |  |  |
+| G |  | Berechnung des Aufwands für einen Vergleichstag |  |  |  |  |  |  |
+|  |  | Summe F ..................................... geteilt durch die Gesamtzahl der Vergleichstage (Summe B/II.) ............... gleich |  |  |  |  |  |  |
+|  |  |  |  | Aufwand für einen Vergleichstag: ............... DM |  |  |  |  |
+| H |  | Berechnung der vom Bund zu tragenden Aufwendungen |  |  |  |  |  |  |
+|  |  |  | a) Gesamtzahl der im Abrechnungszeitraum für von den Verwaltungsbehörden der Kriegsopferversorgung eingewiesene Versorgungsberechtigte geleisteten Behandlungstage mit ihrem Vergleichstagewert ............... mal Aufwand für einen |  |  |  |  |  |
+|  |  |  | Vergleichstag | ..........,........... DM |  | gleich |  | ..........,........... DM |
+|  |  |  | b) Gesamtzahl der im Abrechnungszeitraum für von den Krankenkassen eingewiesene Versorgungsberechtigte geleisteten Behandlungstage mi ihrem Vergleichsagewert von ............... mal Aufwand für einen |  |  |  |  |  |
+|  |  |  | Vergleichstag | ..........,........... DM | gleich | ..........,........... DM |  |  |
+|  |  |  | abzüglich der von den Krankenkassen bereits geleisteten oder zu leistenden Zahlungen | ..........,........... DM |  | ..........,........... DM |  |  |
+|  |  |  |  |  |  | Summe H |  | DM |
+| Amtskasse des/ der ..................................... |  |  | ...................................., | den ...... 19.. |  |  |  |  |
+|  |  |  |  | Bescheinigung |  |  |  |  |
+|  |  |  | Die in dem vorstehenden Abrechnungsbogen erfassten Haushaltseinnahmen und ­ausgaben stimmen mit den Abschlusszahlen in den Titelbüchern der Amtskasse überein. |  |  |  |  |  |
+|  |  |  | ..................................... |  |  |  | ..................................... |  |
+|  |  |  | (Kassenleiter) |  |  |  | (Buchhalter) |  |
+| Versorgungs..................................................................... |  |  |  | ...................................., | den ...... 19.. |  |  |  |
+|  |  |  |  | Sachlich richtig und festgestellt |  |  |  |  |
+| ............... Anlagen |  |  |  |  |  |  |  |  |
+|  |  |  |  | .............................................. |  |  |  |  |
+|  |  |  |  | (Unterschrift, Amtsbezeichnung) |  |  |  |  |
+| Landesversorgungsamt | .................................... |  |  | ...................................., | den ...... 19.. |  |  |  |
+|  |  |  |  | Geprüft! |  |  |  |  |
+|  |  |  |  | .............................................. |  |  |  |  |
+|  |  |  |  | (Unterschrift, Amtsbezeichnung) |  |  |  |  |

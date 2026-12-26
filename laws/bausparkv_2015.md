@@ -3,6 +3,7 @@
 **Abkürzung:** BauSparkV 2015
 **Ausfertigungsdatum:** 2015-12-29
 **Stand:** Geändert durch Art. 1 V v. 23.7.2021 I 3206
+**Hinweis:** Ersetzt V 7691-2-1-2 v. 19.12.1990 I 2947 (BauSparkV 1990)
 
 ---
 
@@ -14,7 +15,7 @@ Auf Grund des § 10 des Gesetzes über Bausparkassen, der zuletzt durch Artikel 
 
 (1) Ein bauspartechnisches Simulationsmodell ist jeweils nur dann als geeignet anzusehen für die in § 8 Absatz 4 des Gesetzes über Bausparkassen und die in § 2 genannten Zwecke sowie zur Beurteilung, ob nach § 4 Absatz 3 eine nachhaltig gesicherte kollektive Liquidität sichergestellt ist und die Bausparkasse aufgrund einer nachhaltig gesicherten kollektiven Liquidität jederzeit in der Lage ist, Ansprüche auf Auszahlung der Bauspardarlehen und Bausparguthaben zu befriedigen, wenn damit eine hinreichend genaue Fortschreibung der Entwicklung des Bauspargeschäfts im Sinne des § 1 Absatz 1 des Gesetzes über Bausparkassen sowie der zugehörigen Zinsaufwendungen und -erträge über einen Zeitraum von in der Regel 20 Jahren (Simulationszeitraum) möglich ist.
 
-(2) Zur Überprüfung der Güte des bauspartechnischen Simulationsmodells hat jede Bausparkasse mindestens einmal jährlich einen Rückvergleich durchzuführen. Zur Beurteilung der Güte der Simulationsparameter sind mindestens einmal jährlich Soll-Ist-
+(2) Zur Überprüfung der Güte des bauspartechnischen Simulationsmodells hat jede Bausparkasse mindestens einmal jährlich einen Rückvergleich durchzuführen. Zur Beurteilung der Güte der Simulationsparameter sind mindestens einmal jährlich Soll-Ist-Vergleiche durchzuführen. Die Ergebnisse des Rückvergleichs und der Soll-Ist-Vergleiche hat die jeweilige Bausparkasse in einem Validierungsbericht zusammenzufassen. Der Validierungsbericht ist vorzulegen bei
 
 1. einem unabhängigen Wirtschaftsprüfer oder einer unabhängigen Wirtschaftsprüfungsgesellschaft einmalig im Rahmen einer Prüfung nach § 8 Absatz 5 des Gesetzes über Bausparkassen und
 
@@ -35,6 +36,8 @@ Auf Grund des § 10 des Gesetzes über Bausparkassen, der zuletzt durch Artikel 
 6. der Aufbau des Modells und der Ablauf des Verfahrens einschließlich der Prämissen- und Parameterfestlegung schriftlich dokumentiert wird und sichergestellt ist, dass diese Dokumentation regelmäßig aktualisiert wird, und
 
 7. die Ergebnisse des Validierungsberichts nach Absatz 2 den Anforderungen nach Absatz 1 nicht entgegenstehen.
+
+Der Prüfungsbericht nach § 8 Absatz 5 des Gesetzes über Bausparkassen muss zweifelsfrei ergeben, ob die in Absatz 1 und 2 genannten Anforderungen an ein bauspartechnisches Simulationsmodell erfüllt sind. Der Prüfer hat den Prüfungsbericht und den Bestätigungsvermerk nach § 8 Absatz 5 des Gesetzes über Bausparkassen unverzüglich nach Beendigung der Prüfung der Bundesanstalt vorzulegen.
 
 (4) Die Bundesanstalt kann der Bausparkasse die Verwendung des bauspartechnischen Simulationsmodells für sämtliche oder einzelne der in Absatz 1 genannten Zwecke untersagen, wenn es die Anforderungen nach den Absätzen 1 bis 3 nicht erfüllt. Zur Beurteilung, ob die Voraussetzungen der Absätze 1 bis 3 vorliegen, zieht die Bundesanstalt in der Regel den in Absatz 3 genannten Prüfungsbericht und den Bestätigungsvermerk mit heran.
 
@@ -80,6 +83,8 @@ Auf Grund des § 10 des Gesetzes über Bausparkassen, der zuletzt durch Artikel 
 
 14. der gesamte Zinsüberschuss.
 
+Das Teilbetriebsergebnis im Sinne des Satzes 4 Nummer 10 ist die Summe aus Zinsüberschuss und Provisionsüberschuss abzüglich des Verwaltungsaufwands. Die kollektive Zinsspanne im Sinne des Satzes 4 Nummer 11 ist die Differenz von durchschnittlicher Verzinsung der Bauspardarlehen und durchschnittlicher Verzinsung der Bauspareinlagen. Die durchschnittliche Verzinsung der Bauspardarlehen im Sinne des Satzes 6 ist das Verhältnis Zinsertrag zu Jahresdurchschnittsbestand an Bauspardarlehen. Die durchschnittliche Verzinsung der Bauspareinlagen im Sinne des Satzes 6 ist das Verhältnis Zinsaufwand zu Jahresdurchschnittsbestand an Bauspareinlagen. Die Annahmen, die der Prognose über die Entwicklung der in Satz 4 Nummer 1 bis 9 genannten Größen zugrunde liegen, sind nachvollziehbar darzulegen und zu begründen.
+
 (5) Die Bundesanstalt kann weitere zu prognostizierende Größen benennen, sofern dies erforderlich erscheint, um zu beurteilen, ob die Voraussetzungen nach § 10 Nummer 10 Buchstabe a bis k des Gesetzes über Bausparkassen vorliegen.
 
 (6) Die Ergebnisse einer nach den Absätzen 4 und 5 erstellten Prognose (Prognoseergebnisse) sind von der Bausparkasse nachvollziehbar zu dokumentieren. Absatz 1 Satz 1 und Absatz 3 gelten entsprechend. Die den Prognoseergebnissen zugrunde liegenden Annahmen, die Prognoseparameter und die Abhängigkeiten, die zu den jeweiligen Prognoseergebnissen führen, sowie die Zusammenhänge mit den Simulationsergebnissen nach Absatz 2 sind von der Bausparkasse nachvollziehbar darzulegen und zu begründen.
@@ -91,6 +96,8 @@ Auf Grund des § 10 des Gesetzes über Bausparkassen, der zuletzt durch Artikel 
 1. aktuelle Simulations- und Prognoseergebnisse sowie
 
 2. einen Bericht zu den Simulations- und Prognoseergebnissen.
+
+Diese müssen den Anforderungen nach den Absätzen 1 bis 7 entsprechen.
 
 ### § 3 — Kollektiver Lagebericht
 
@@ -140,6 +147,8 @@ Auf Grund des § 10 des Gesetzes über Bausparkassen, der zuletzt durch Artikel 
 
 2. gravierende Abweichungen im Sinne des Absatzes 2 Nummer 2 nicht nur einmalig auftreten und die Abweichungen nicht nachweislich auf von der Bausparkasse nicht prognostizierbare externe Faktoren zurückzuführen sind.
 
+Bei ihrer Entscheidung über eine Versagung, einen Widerruf oder eine Nebenbestimmung zu der Genehmigung berücksichtigt die Bundesanstalt die Belange der Bausparer. Liegen die Voraussetzungen vor, eine Genehmigung zu widerrufen, kann die Bundesanstalt anstelle eines sofortigen Widerrufs insbesondere die Genehmigung nachträglich befristen und mit Auflagen versehen, wenn dies geeignet und erforderlich erscheint, um der Bausparkasse zu ermöglichen, ihre Kollektivsteuerung innerhalb eines angemessenen Zeitraums an den Umstand anzupassen, dass sie die Zuteilungsmasse nicht mehr gemäß der ursprünglichen Genehmigung verwenden darf.
+
 ### § 6 — Tarifgenehmigungsanträge und Anträge auf Genehmigung von Bestandsübertragungen
 
 (1) Die Bausparkasse hat Anträgen auf eine Genehmigung nach § 9 Absatz 1 Satz 1 und 2 und nach § 14 Absatz 3 des Gesetzes über Bausparkassen insbesondere die nachfolgend aufgeführten Unterlagen beizufügen:
@@ -147,6 +156,8 @@ Auf Grund des § 10 des Gesetzes über Bausparkassen, der zuletzt durch Artikel 
 1. die Allgemeinen Geschäftsgrundsätze und Allgemeinen Bedingungen für Bausparverträge, die Gegenstand des Antrags sind, sowie
 
 2. Nachweise darüber, dass die Anforderungen nach § 4 eingehalten worden sind.
+
+Die Unterlagen können auch in elektronischer Form bei der Bundesanstalt vorgelegt werden.
 
 (2) Die Bausparkasse hat Anträgen auf eine Genehmigung nach § 14 Absatz 1 des Gesetzes über Bausparkassen insbesondere die folgenden Unterlagen beizufügen:
 

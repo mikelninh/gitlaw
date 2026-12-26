@@ -2,7 +2,7 @@
 
 **Abkürzung:** UNSOrgVorRV 3
 **Ausfertigungsdatum:** 1988-10-28
-**Stand:** V in Kraft gem. Bek. v. 21.6.1989 II 559 mWv 3.3.1989
+**Hinweis:** V in Kraft gem. Bek. v. 21.6.1989 II 559 mWv 3.3.1989
 
 ---
 

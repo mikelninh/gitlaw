@@ -64,8 +64,7 @@ Ein dem Gemeinsamen Ausschuß angehörender Abgeordneter scheidet aus diesem zu 
 
 (3) Der Vorsitzende des Gemeinsamen Ausschusses unterrichtet die Bundesregierung unverzüglich über die Einberufung.
 
-### § 9 — Feststellung nach Artikel 115a Abs. 2 und 115e Abs. 1 des
-Grundgesetzes
+### § 9 — Feststellung nach Artikel 115a Abs. 2 und 115e Abs. 1 des Grundgesetzes
 
 Der Gemeinsame Ausschuß soll eine Feststellung nach Artikel 115a Abs. 2 oder Artikel 115e Abs. 1 des Grundgesetzes erst treffen, nachdem der amtierende Präsident des Bundestages mitgeteilt hat, daß einem rechtzeitigen Zusammentritt des Bundestages unüberwindliche Hindernisse entgegenstehen oder daß dieser nicht beschlußfähig ist.
 
@@ -103,8 +102,7 @@ Gesetzentwürfe werden in einer Beratung verabschiedet. Mindestens sechs Mitglie
 
 Wahlen werden mit verdeckten Stimmzetteln durchgeführt.
 
-### § 16 — Anträge nach Artikel 115h Abs. 2 des Grundgesetzes
-(Mißtrauensvotum)
+### § 16 — Anträge nach Artikel 115h Abs. 2 des Grundgesetzes (Mißtrauensvotum)
 
 Ein Antrag nach Artikel 115h Abs. 2 Satz 2 des Grundgesetzes muß von mindestens neun Mitgliedern des Gemeinsamen Ausschusses gestellt werden.
 
@@ -120,7 +118,6 @@ Ein Antrag nach Artikel 115h Abs. 2 Satz 2 des Grundgesetzes muß von mindestens
 
 (2) Können nach den nach Absatz 1 anwendbaren Vorschriften der Geschäftsordnung des Bundestages bestimmte Rechte nur von einer Mehrzahl von Mitgliedern ausgeübt werden, so können diese Rechte im Gemeinsamen Ausschuß von zwei Mitgliedern ausgeübt werden.
 
-### § 19 — Änderung der Geschäftsordnung und Abweichungen von der
-Geschäftsordnung
+### § 19 — Änderung der Geschäftsordnung und Abweichungen von der Geschäftsordnung
 
 Ist die Feststellung nach Artikel 115e Abs. 1 des Grundgesetzes getroffen, kann der Gemeinsame Ausschuß diese Geschäftsordnung ändern und im Einzelfall mit einer Mehrheit von zwei Dritteln seiner Mitglieder von den Bestimmungen dieser Geschäftsordnung abweichen.

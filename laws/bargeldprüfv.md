@@ -35,7 +35,13 @@ Die Berichte nach § 36 Absatz 2 und 3 Satz 1 des Gesetzes über die Deutsche Bu
 
 7. Namen und Anschrift sämtlicher bekannter Vorbesitzer der falschen oder als falsch verdächtigen Banknote oder Münze oder des Gegenstandes und
 
-8. bei Einzahlung über einen Einzahlungsautomaten, einen Ein- und Auszahlungsautomaten oder einen kombinierten Einzahlungsautomaten a)die Bankleitzahl des kontoführenden Instituts und die Kontonummer oderb)die Internationale Bankkontonummer (IBAN)des Kontos, auf das die falsche oder als falsch verdächtige Banknote oder Münze oder der Gegenstand eingezahlt werden sollte. die Bankleitzahl des kontoführenden Instituts und die Kontonummer oder die Internationale Bankkontonummer (IBAN)
+8. bei Einzahlung über einen Einzahlungsautomaten, einen Ein- und Auszahlungsautomaten oder einen kombinierten Einzahlungsautomaten
+
+a) die Bankleitzahl des kontoführenden Instituts und die Kontonummer oder
+
+b) die Internationale Bankkontonummer (IBAN)
+
+des Kontos, auf das die falsche oder als falsch verdächtige Banknote oder Münze oder der Gegenstand eingezahlt werden sollte.
 
 ### § 3 — Meldepflichten
 
@@ -49,6 +55,8 @@ Die Berichte nach § 36 Absatz 2 und 3 Satz 1 des Gesetzes über die Deutsche Bu
 
 2. für alle kundenbedienten Systeme und Geldautomaten zu den insgesamt ausgegebenen Banknoten.
 
+Für die Meldungen ist das Formular „Meldung statistischer Daten an die Deutsche Bundesbank – Operationale Daten“ aus Anlage 2 zu dieser Verordnung oder im Fall einer Auslagerung das Formular „Meldung statistischer Daten an die Deutsche Bundesbank – Operationale Daten – Auslagerung“ aus Anlage 3 zu dieser Verordnung zu verwenden.
+
 (4) Die Meldungen nach den Absätzen 2 und 3 sind der Deutschen Bundesbank elektronisch zu übermitteln. Die elektronische Form im Sinne des § 3a des Verwaltungsverfahrensgesetzes ist nicht erforderlich. Die Deutsche Bundesbank veröffentlicht im Bundesanzeiger die Adresse, an die die Meldungen zu übermitteln sind.
 
 (5) Der Meldeweg nach Absatz 4 ist nicht einzuhalten, soweit Meldepflichtige Meldungen über das ExtraNet der Deutschen Bundesbank gemäß den dafür geltenden Bedingungen erstatten.
@@ -57,24 +65,126 @@ Die Berichte nach § 36 Absatz 2 und 3 Satz 1 des Gesetzes über die Deutsche Bu
 
 Diese Verordnung tritt am 1. Januar 2013 in Kraft.
 
-### Anlage 1 — Meldung statistischer Daten an die Deutsche Bundesbank nach § 3 der Bargeldprüfungsverordnung
+### Anlage 1 — Meldung statistischer Daten an die Deutsche Bundesbank nach § 3 der Bargeldprüfungsverordnung – Stammdaten –
 
-1. Angaben zum Meldepflichtigen (Bargeldakteur)Name des Meldepflichtigen (Bargeldakteur)Geschäftssitz (Hauptsitz)AnschriftStraße; HausnummerPLZOrtAnsprechpartnerNameVornameTelefon-Nr.Telefax-Nr.E-Mail-AdresseBMS-Kundennummer Unternehmenstyp: ⃞ Kreditinstitut ⃞ Wechselstube ⃞ Wertdienstleister (kein Zahlungsinstitut) ⃞ Händler ⃞ Kasino ⃞ andere Institute, einschließlich Zahlungsinstitute (sofern nicht bereits einer anderen Gruppe zugeordnet) Auslagerungsunternehmen (sofern relevant):NameAnschriftStraße; HausnummerPLZOrtBMS-Kundennummer (sofern bekannt)
+(Fundstelle: BGBl. I 2012, 2707 - 2709)
 
-2. Kundenbediente SystemeArt der Meldung Inbetriebnahme (I),Außerbetriebnahme (A) Bestands­meldung (B)Datumgültig abMaschinentypCIM, CRM, CCM, COMIdenti-fikations-nummer der EZBEingesetzter Systemtyp(Hersteller; Maschinenname und Hardware-/Software-Version) gemäß Ausweis auf der EZB-InternetseiteAnschrift der Aufstellungsorte(Filiale/Cash Center) der eingesetzten SystemeAnzahlder eingesetzten Systeme pro Filiale/Cash Center
+1. Angaben zum Meldepflichtigen (Bargeldakteur)
 
-3. Beschäftigtenbediente SystemeArt der MeldungInbetriebnahme (I), Außerbetriebnahme (A) Bestandsmeldung (B)Datumgültig abMaschinentypBPM, BAM, AKT, R-AKTIdenti-fikations-nummer der EZBEingesetzter Systemtyp(Hersteller; Maschinenname und Hardware-/Software-Version) gemäß Ausweis auf der EZB-InternetseiteAnschrift der Aufstellungsorte(Filiale/Cash Center) der eingesetzten SystemeAnzahlder eingesetzten Systeme pro Filiale/Cash Center
+| Name des Meldepflichtigen (Bargeldakteur) |  |  |
+| --- | --- | --- |
+| Geschäftssitz (Hauptsitz) |  |  |
+| Anschrift | Straße; Hausnummer |  |
+| PLZ |  |  |
+| Ort |  |  |
+| Ansprechpartner | Name |  |
+| Vorname |  |  |
+| Telefon-Nr. |  |  |
+| Telefax-Nr. |  |  |
+| E-Mail-Adresse |  |  |
+| BMS-Kundennummer |  |  |
 
-4. Beschäftigtenbediente Systemedes AuslagerungsunternehmensArt der MeldungInbetriebnahme (I),Außerbetriebnahme (A) Bestandsmeldung (B)Datumgültig abMaschinentypBPMIdenti-fikations-nummer der EZBEingesetzter Systemtyp(Hersteller; Maschinenname und Hardware-/Software-Version) gemäß Ausweis auf der EZB-InternetseiteInterne Maschinen-ID des Auslagerungs-unternehmensAnschrift der Aufstellungsorte(Filiale/Cash Center) der eingesetzten SystemeAnzahlder eingesetzten Systeme pro Filiale/Cash Center
+Unternehmenstyp:
 
-5. Geldausgabe- und andere kundenbediente Automaten ohne RecyclingfunktionAutomatentypAnzahl in Betrieb befindlicher SystemeGeldausgabeautomatenSCoTs (Selbstbedienungsterminals mitAuszahlungsfunktion)Andere Automaten
+⃞ Kreditinstitut ⃞ Wechselstube ⃞ Wertdienstleister (kein Zahlungsinstitut) ⃞ Händler ⃞ Kasino ⃞ andere Institute, einschließlich Zahlungsinstitute (sofern nicht bereits einer anderen Gruppe zugeordnet)
 
-### Anlage 2 — Meldung statistischer Daten an die Deutsche Bundesbank nach § 3 der Bargeldprüfungsverordnung
+Auslagerungsunternehmen (sofern relevant):
 
-1. Operationale Daten zu kundenbedienten SystemenAnzahl der bearbeiteten Banknotendavon: Anzahl der an Kunden wieder ausgegebenen Banknoten (Hinweis: Bei der Bundesbank eingezahlte Banknoten sind hier nicht auszuweisen.)davon: Anzahl nicht umlauffähiger Banknoten 5 € 10 € 20 € 50 €100 €200 €500 €
+| Name |  |  |
+| --- | --- | --- |
+| Anschrift | Straße; Hausnummer |  |
+| PLZ |  |  |
+| Ort |  |  |
+| BMS-Kundennummer (sofern bekannt) |  |  |
 
-2. Operationale Daten zu beschäftigtenbedienten SystemenAnzahl der bearbeiteten Banknotendavon: Anzahl der an Kunden wieder ausgegebenen Banknoten (Hinweis: Bei der Bundesbank eingezahlte Banknoten sind hier nicht auszuweisen.)davon: Anzahl nicht umlauffähiger Banknoten 5 € 10 € 20 € 50 €100 €200 €500 €
+2. Kundenbediente Systeme
 
-3. Anzahl der durch kundenbediente Systeme und Geldautomaten ausgegebenen Euro-BanknotenStück Banknoten
+| Art der Meldung Inbetriebnahme (I), Außerbetriebnahme (A) Bestands­meldung (B) | Datum gültig ab | Maschinentyp CIM, CRM, CCM, COM | Identi- fikations- nummer der EZB | Eingesetzter Systemtyp (Hersteller; Maschinenname und Hardware-/Software-Version) gemäß Ausweis auf der EZB-Internetseite | Anschrift der Aufstellungsorte (Filiale/Cash Center) der eingesetzten Systeme | Anzahl der eingesetzten Systeme pro Filiale/Cash Center |
+| --- | --- | --- | --- | --- | --- | --- |
 
-### Anlage 3 — Meldung statistischer Daten an die Deutsche Bundesbank nach § 3 der Bargeldprüfungsverordnung
+3. Beschäftigtenbediente Systeme
+
+| Art der Meldung Inbetriebnahme (I), Außerbetriebnahme (A) Bestandsmeldung (B) | Datum gültig ab | Maschinentyp BPM, BAM, AKT, R-AKT | Identi- fikations- nummer der EZB | Eingesetzter Systemtyp (Hersteller; Maschinenname und Hardware-/Software-Version) gemäß Ausweis auf der EZB-Internetseite | Anschrift der Aufstellungsorte (Filiale/Cash Center) der eingesetzten Systeme | Anzahl der eingesetzten Systeme pro Filiale/Cash Center |
+| --- | --- | --- | --- | --- | --- | --- |
+
+4. Beschäftigtenbediente Systemedes Auslagerungsunternehmens
+
+| Art der Meldung Inbetriebnahme (I), Außerbetriebnahme (A) Bestandsmeldung (B) | Datum gültig ab | Maschinentyp BPM | Identi- fikations- nummer der EZB | Eingesetzter Systemtyp (Hersteller; Maschinenname und Hardware-/Software-Version) gemäß Ausweis auf der EZB-Internetseite | Interne Maschinen-ID des Auslagerungs- unternehmens | Anschrift der Aufstellungsorte (Filiale/Cash Center) der eingesetzten Systeme | Anzahl der eingesetzten Systeme pro Filiale/Cash Center |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+5. Geldausgabe- und andere kundenbediente Automaten ohne Recyclingfunktion
+
+| Automatentyp | Anzahl in Betrieb befindlicher Systeme |
+| --- | --- |
+| Geldausgabeautomaten |  |
+| SCoTs (Selbstbedienungsterminals mit Auszahlungsfunktion) |  |
+| Andere Automaten |  |
+
+CIM (Cash-in machine) – Einzahlungsautomat; CRM (Cash-recycling machine) – Ein- und Auszahlungsautomat; CCM (Combined cash-in machine) – Kombinierter Einzahlungsautomat; COM (Cash-out machine) – Auszahlungsautomat.
+
+BPM (Banknote processing machine) – Banknotenbearbeitungsgerät; BAM (Banknote authentication machine) – Banknoten-Echtheitsprüfgerät; AKT – Automatischer Kassentresor mit Echtheitsprüfung; R-AKT – Automatischer Recycling-Kassentresor.
+
+Alle im Cash Center des Auslagerungsunternehmens eingesetzten beschäftigtenbedienten Systeme sind zu melden.
+
+BPM (Banknote processing machine) – Banknotenbearbeitungsgerät.
+
+### Anlage 2 — Meldung statistischer Daten an die Deutsche Bundesbank nach § 3 der Bargeldprüfungsverordnung – Operationale Daten –
+
+(Fundstelle: BGBl. I 2012, 2710)
+
+| Name des Meldepflichtigen (Bargeldakteur) |  |
+| --- | --- |
+| BMS-Kundennummer |  |
+| Berichtszeitraum: |  |
+
+1. Operationale Daten zu kundenbedienten Systemen
+
+|  | Anzahl der bearbeiteten Banknoten | davon: Anzahl der an Kunden wieder ausgegebenen Banknoten (Hinweis: Bei der Bundesbank eingezahlte Banknoten sind hier nicht auszuweisen.) | davon: Anzahl nicht umlauffähiger Banknoten |
+| --- | --- | --- | --- |
+| 5 € |  |  |  |
+| 10 € |  |  |  |
+| 20 € |  |  |  |
+| 50 € |  |  |  |
+| 100 € |  |  |  |
+| 200 € |  |  |  |
+| 500 € |  |  |  |
+
+2. Operationale Daten zu beschäftigtenbedienten Systemen
+
+|  | Anzahl der bearbeiteten Banknoten | davon: Anzahl der an Kunden wieder ausgegebenen Banknoten (Hinweis: Bei der Bundesbank eingezahlte Banknoten sind hier nicht auszuweisen.) | davon: Anzahl nicht umlauffähiger Banknoten |
+| --- | --- | --- | --- |
+| 5 € |  |  |  |
+| 10 € |  |  |  |
+| 20 € |  |  |  |
+| 50 € |  |  |  |
+| 100 € |  |  |  |
+| 200 € |  |  |  |
+| 500 € |  |  |  |
+
+3. Anzahl der durch kundenbediente Systeme und Geldautomaten ausgegebenen Euro-Banknoten
+
+| Stück Banknoten |  |
+| --- | --- |
+
+### Anlage 3 — Meldung statistischer Daten an die Deutsche Bundesbank nach § 3 der Bargeldprüfungsverordnung – Operationale Daten – Auslagerung
+
+(Fundstelle: BGBl. I 2012, 2711)
+
+| Name des Meldepflichtigen (Bargeldakteur) |  |
+| --- | --- |
+| BMS-Kundennummer |  |
+| Name des Auslagerungsunternehmens |  |
+| BMS-Kundennummer des Auslagerungsunternehmens (sofern bekannt) |  |
+| Berichtszeitraum: |  |
+
+Operationale Daten zu den beschäftigtenbedienten Systemen des Auslagerungsunternehmens
+
+|  | Anzahl der für den Meldepflichtigen (Bargeldakteur) bearbeiteten Banknoten | davon: Anzahl der an den Meldepflichtigen (Bargeldakteur) abgegebenen Banknoten (Hinweis: Bei der Bundesbank eingezahlte Banknoten sind hier nicht auszuweisen.) | davon: Anzahl nicht umlauffähiger Banknoten |
+| --- | --- | --- | --- |
+| 5 € |  |  |  |
+| 10 € |  |  |  |
+| 20 € |  |  |  |
+| 50 € |  |  |  |
+| 100 € |  |  |  |
+| 200 € |  |  |  |
+| 500 € |  |  |  |

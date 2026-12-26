@@ -1,5 +1,4 @@
-# Verordnung zur Verlängerung der Frist für die Stellung von Anträgen nach
-§ 1 Abs. 4 sowie § 10 des Vermögenszuordnungsgesetzes
+# Verordnung zur Verlängerung der Frist für die Stellung von Anträgen nach § 1 Abs. 4 sowie § 10 des Vermögenszuordnungsgesetzes
 
 **Abkürzung:** AnFrV
 **Ausfertigungsdatum:** 1994-06-14

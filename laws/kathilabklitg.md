@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 15. März 1994 zwischen der Bundesrepublik
-Deutschland und der Republik Litauen über die gegenseitige Hilfeleistung bei
-Katastrophen oder schweren Unglücksfällen
+# Gesetz zu dem Abkommen vom 15. März 1994 zwischen der Bundesrepublik Deutschland und der Republik Litauen über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen
 
 **Abkürzung:** KatHiLAbkLITG
 **Ausfertigungsdatum:** 1996-01-12

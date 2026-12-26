@@ -1,9 +1,4 @@
-# Gesetz zu den Verträgen vom 27. April 1999 und 8. Juli 1999
-zwischen der Bundesrepublik Deutschland und der Schweizerischen
-Eidgenossenschaft über grenzüberschreitende polizeiliche Zusammenarbeit,
-Auslieferung, Rechtshilfe sowie zu dem Abkommen vom 8. Juli 1999
-zwischen der Bundesrepublik Deutschland und der Schweizerischen
-Eidgenossenschaft über Durchgangsrechte
+# Gesetz zu den Verträgen vom 27. April 1999 und 8. Juli 1999 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über grenzüberschreitende polizeiliche Zusammenarbeit, Auslieferung, Rechtshilfe sowie zu dem Abkommen vom 8. Juli 1999 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über Durchgangsrechte
 
 **Abkürzung:** PolZusuaVtrCHEG
 **Ausfertigungsdatum:** 2001-09-25

@@ -14,7 +14,15 @@
 
 1. für die Berufsunteroffiziere die Vollendung des zweiundfünfzigsten Lebensjahres,
 
-2. für die Offiziere des Truppendienstesa)für Leutnante, Oberleutnante und Hauptleute die Vollendung des zweiundfünfzigsten Lebensjahres, b)für Majore die Vollendung des vierundfünfzigsten Lebensjahres, c)für Oberstleutnante die Vollendung des sechsundfünfzigsten Lebensjahres, d)für Obersten die Vollendung des achtundfünfzigsten Lebensjahres, für Leutnante, Oberleutnante und Hauptleute die Vollendung des zweiundfünfzigsten Lebensjahres, für Majore die Vollendung des vierundfünfzigsten Lebensjahres, für Oberstleutnante die Vollendung des sechsundfünfzigsten Lebensjahres, für Obersten die Vollendung des achtundfünfzigsten Lebensjahres,
+2. für die Offiziere des Truppendienstes
+
+a) für Leutnante, Oberleutnante und Hauptleute die Vollendung des zweiundfünfzigsten Lebensjahres,
+
+b) für Majore die Vollendung des vierundfünfzigsten Lebensjahres,
+
+c) für Oberstleutnante die Vollendung des sechsundfünfzigsten Lebensjahres,
+
+d) für Obersten die Vollendung des achtundfünfzigsten Lebensjahres,
 
 3. für die Offiziere des militärfachlichen Dienstes die Vollendung des zweiundfünfzigsten Lebensjahres.
 
@@ -67,6 +75,14 @@ Die Versorgung der von Abschnitt I erfaßten Berufssoldaten und Soldaten auf Zei
 (6) (weggefallen)
 
 ### § 7
+
+(1) Berufssoldaten, die nach § 1 in den Ruhestand versetzt worden sind, erhalten unbeschadet der Regelung des § 53 des Soldatenversorgungsgesetzes einen einmaligen Ausgleich für die Anzahl der Monate, um die die Versetzung in den Ruhestand vor dem Zeitpunkt liegt, von dem an die Berufssoldaten nach § 44 Abs. 2 in Verbindung mit § 45 Abs. 2 und 3 des Soldatengesetzes in der vor Inkrafttreten dieses Gesetzes geltenden Fassung in den Ruhestand hätten versetzt werden können. Der Ausgleich beträgt bei einer Vorverlegung der Zurruhesetzung um
+
+| einen bis drei Monate | eintausend Deutsche Mark, |
+| --- | --- |
+| vier bis sechs Monate | zweitausend Deutsche Mark, |
+| sieben bis elf Monate | dreitausend Deutsche Mark, |
+| zwölf und mehr Monate | viertausend Deutsche Mark. |
 
 (2) Für Berufssoldaten, die nach § 2 in den Ruhestand versetzt worden sind, findet § 53 des Soldatenversorgungsgesetzes entsprechende Anwendung. Darüber hinaus gilt § 4 Abs. 1 Satz 1 des Bundesbesoldungsgesetzes entsprechend mit der Maßgabe, daß der Mehrbetrag, der auf der Weitergewährung der Besoldung anstelle von Ruhegehalt beruht, insgesamt viertausend Deutsche Mark nicht übersteigen darf.
 

@@ -1,5 +1,4 @@
-# Verordnung über den Wert der Sachbezüge in der Sozialversicherung für das
-Kalenderjahr 1991 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
+# Verordnung über den Wert der Sachbezüge in der Sozialversicherung für das Kalenderjahr 1991 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
 
 **Abkürzung:** SachBezV BG
 **Ausfertigungsdatum:** 1990-12-17

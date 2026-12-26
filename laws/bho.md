@@ -2,7 +2,7 @@
 
 **Abkürzung:** BHO
 **Ausfertigungsdatum:** 1969-08-19
-**Stand:** Zuletzt geändert durch Art. 2 G v. 30.9.2025 I Nr. 231
+**Stand:** Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -26,8 +26,7 @@ Der Haushaltsplan dient der Feststellung und Deckung des Finanzbedarfs, der zur 
 
 Rechnungsjahr (Haushaltsjahr) ist das Kalenderjahr. Das Bundesministerium der Finanzen kann für einzelne Bereiche etwas anderes bestimmen.
 
-### § 5 — Allgemeine Verwaltungsvorschriften, vorläufige und endgültige
-Haushalts- und Wirtschaftsführung
+### § 5 — Allgemeine Verwaltungsvorschriften, vorläufige und endgültige Haushalts- und Wirtschaftsführung
 
 Die allgemeinen Verwaltungsvorschriften zu diesem Gesetz sowie zur vorläufigen und endgültigen Haushalts- und Wirtschaftsführung erläßt das Bundesministerium der Finanzen.
 
@@ -109,7 +108,21 @@ Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung 
 
 1. bei den Einnahmen: Steuern, Verwaltungseinnahmen, Einnahmen aus Vermögensveräußerungen, Darlehensrückflüsse, Zuweisungen und Zuschüsse, Einnahmen aus Krediten, wozu nicht Kredite zur Aufrechterhaltung einer ordnungsmäßigen Kassenwirtschaft (Kassenverstärkungskredite) zählen, Entnahmen aus Rücklagen, Münzeinnahmen;
 
-2. bei den Ausgaben: Personalausgaben, sächliche Verwaltungsausgaben, Zinsausgaben, Zuweisungen an Gebietskörperschaften, Zuschüsse an Unternehmen, Tilgungsausgaben, Schuldendiensthilfen, Zuführungen an Rücklagen, Ausgaben für Investitionen. Ausgaben für Investitionen sind die Ausgaben füra)Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen,b)den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt,c)den Erwerb von unbeweglichen Sachen,d)den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen,e)Darlehen,f)die Inanspruchnahme aus Gewährleistungen,g)Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke. Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen, den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt, den Erwerb von unbeweglichen Sachen, den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen, Darlehen, die Inanspruchnahme aus Gewährleistungen, Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke.
+2. bei den Ausgaben: Personalausgaben, sächliche Verwaltungsausgaben, Zinsausgaben, Zuweisungen an Gebietskörperschaften, Zuschüsse an Unternehmen, Tilgungsausgaben, Schuldendiensthilfen, Zuführungen an Rücklagen, Ausgaben für Investitionen. Ausgaben für Investitionen sind die Ausgaben für
+
+a) Baumaßnahmen, soweit sie nicht militärische Anlagen betreffen,
+
+b) den Erwerb von beweglichen Sachen, soweit sie nicht als sächliche Verwaltungsausgaben veranschlagt werden oder soweit es sich nicht um Ausgaben für militärische Beschaffungen handelt,
+
+c) den Erwerb von unbeweglichen Sachen,
+
+d) den Erwerb von Beteiligungen und sonstigem Kapitalvermögen, von Forderungen und Anteilsrechten an Unternehmen, von Wertpapieren sowie für die Heraufsetzung des Kapitals von Unternehmen,
+
+e) Darlehen,
+
+f) die Inanspruchnahme aus Gewährleistungen,
+
+g) Zuweisungen und Zuschüsse zur Finanzierung von Ausgaben für die in den Buchstaben a bis f genannten Zwecke.
 
 (4) Der Gesamtplan enthält
 
@@ -125,13 +138,21 @@ Alle Einnahmen dienen als Deckungsmittel für alle Ausgaben. Auf die Verwendung 
 
 (1) Der Haushaltsplan hat folgende Anlagen:
 
-1. Darstellungen der Einnahmen und Ausgabena)in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht),b)in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht),c)in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt); in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht), in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht), in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt);
+1. Darstellungen der Einnahmen und Ausgaben
+
+a) in einer Gruppierung nach bestimmten Arten (Gruppierungsübersicht),
+
+b) in einer Gliederung nach bestimmten Aufgabengebieten (Funktionenübersicht),
+
+c) in einer Zusammenfassung nach Buchstabe a und Buchstabe b (Haushaltsquerschnitt);
 
 2. eine aggregierte Darstellung des Anteils der für das jeweilige Haushaltsjahr insgesamt veranschlagten Ausgaben für Investitionen an den veranschlagten Ausgaben im Bundeshaushalt; dabei werden die veranschlagten Ausgaben für Investitionen um ausgabenseitige finanzielle Transaktionen bereinigt; darüber hinaus werden von den veranschlagten Ausgaben im Bundeshaushalt die Ausgaben der Bereichsausnahme nicht berücksichtigt, soweit sie 1 Prozent des nominalen Bruttoinlandprodukts übersteigen sowie ausgabenseitige finanzielle Transaktionen abgezogen,
 
 3. eine Übersicht über die den Haushalt in Einnahmen und Ausgaben durchlaufenden Posten;
 
 4. eine Übersicht über die Planstellen der Beamten und die Stellen der Angestellten und Arbeiter.
+
+Die Anlagen sind dem Entwurf des Haushaltsplans beizufügen.
 
 (2) Die Funktionenübersicht richtet sich nach Verwaltungsvorschriften über die Gliederung der Einnahmen und Ausgaben des Haushaltsplans nach Aufgabengebieten (Funktionenplan).
 
@@ -165,17 +186,79 @@ Die Verpflichtungsermächtigungen sind bei den jeweiligen Ausgaben gesondert zu 
 
 (1) Die Anteile der Beförderungsämter dürfen nach Maßgabe sachgerechter Bewertung nach § 18 des Bundesbesoldungsgesetzes folgende Obergrenzen nicht überschreiten:
 
-1. im einfachen Dienst in der Besoldungsgruppe A 650 Prozent;
+1.
 
-2. im mittleren Polizeivollzugsdienst in der Bundespolizei a)in der Besoldungsgruppe A 850 Prozent,b)in der Besoldungsgruppe A 950 Prozent;die Obergrenzen nach den Buchstaben a und b gelten nur für Planstellen, die Funktionen zugeordnet sind, in denen Polizeivollzugsbeamte in der Bundespolizei bis zum Eintritt in den Ruhestand verwendet werden können; in der Besoldungsgruppe A 850 Prozent, in der Besoldungsgruppe A 950 Prozent;
+| im einfachen Dienst in der Besoldungsgruppe A 6 | 50 Prozent; |
+| --- | --- |
 
-3. im mittleren Zolldienst des Bundes a)in der Besoldungsgruppe A 850 Prozent,b)in der Besoldungsgruppe A 950 Prozent; in der Besoldungsgruppe A 850 Prozent, in der Besoldungsgruppe A 950 Prozent;
+2. im mittleren Polizeivollzugsdienst in der Bundespolizei
 
-4. im mittleren Dienst in allen übrigen Laufbahnen a)in der Besoldungsgruppe A 8, soweit überwiegend im Bereich der Erstellung und Betreuung von Verfahren der Informations- und Kommunikationstechnik verwendet50 Prozent,b)im Übrigen in der Besoldungsgruppe A 840 Prozent,c)in der Besoldungsgruppe A 940 Prozent; in der Besoldungsgruppe A 8, soweit überwiegend im Bereich der Erstellung und Betreuung von Verfahren der Informations- und Kommunikationstechnik verwendet50 Prozent, im Übrigen in der Besoldungsgruppe A 840 Prozent, in der Besoldungsgruppe A 940 Prozent;
+a)
 
-5. im gehobenen Dienst a)in der Besoldungsgruppe A 1240 Prozent,b)in der Besoldungsgruppe A 1330 Prozent; in der Besoldungsgruppe A 1240 Prozent, in der Besoldungsgruppe A 1330 Prozent;
+| in der Besoldungsgruppe A 8 | 50 Prozent, |
+| --- | --- |
 
-6. im höheren Dienst a)in den Besoldungsgruppen A 15, A 16 und B 2 nach Einzel- bewertung zusammen50 Prozent,b)in den Besoldungsgruppen A 16 und B 2 zusammen15 Prozent. in den Besoldungsgruppen A 15, A 16 und B 2 nach Einzel- bewertung zusammen50 Prozent, in den Besoldungsgruppen A 16 und B 2 zusammen15 Prozent.
+b)
+
+| in der Besoldungsgruppe A 9 | 50 Prozent; |
+| --- | --- |
+
+die Obergrenzen nach den Buchstaben a und b gelten nur für Planstellen, die Funktionen zugeordnet sind, in denen Polizeivollzugsbeamte in der Bundespolizei bis zum Eintritt in den Ruhestand verwendet werden können;
+
+3. im mittleren Zolldienst des Bundes
+
+a)
+
+| in der Besoldungsgruppe A 8 | 50 Prozent, |
+| --- | --- |
+
+b)
+
+| in der Besoldungsgruppe A 9 | 50 Prozent; |
+| --- | --- |
+
+4. im mittleren Dienst in allen übrigen Laufbahnen
+
+a)
+
+| in der Besoldungsgruppe A 8, soweit überwiegend im Bereich der Erstellung und Betreuung von Verfahren der Informations- und Kommunikationstechnik verwendet | 50 Prozent, |
+| --- | --- |
+
+b)
+
+| im Übrigen in der Besoldungsgruppe A 8 | 40 Prozent, |
+| --- | --- |
+
+c)
+
+| in der Besoldungsgruppe A 9 | 40 Prozent; |
+| --- | --- |
+
+5. im gehobenen Dienst
+
+a)
+
+| in der Besoldungsgruppe A 12 | 40 Prozent, |
+| --- | --- |
+
+b)
+
+| in der Besoldungsgruppe A 13 | 30 Prozent; |
+| --- | --- |
+
+6. im höheren Dienst
+
+a)
+
+| in den Besoldungsgruppen A 15, A 16 und B 2 nach Einzel- bewertung zusammen | 50 Prozent, |
+| --- | --- |
+
+b)
+
+| in den Besoldungsgruppen A 16 und B 2 zusammen | 15 Prozent. |
+| --- | --- |
+
+Die Prozentsätze nach Satz 1 beziehen sich auf die Gesamtzahl aller Planstellen bei einem Dienstherrn in der jeweiligen Laufbahngruppe, im höheren Dienst auf die Gesamtzahl der Planstellen in den Besoldungsgruppen A 13 bis A 16 und B 2. Die für dauernd beschäftigte Arbeitnehmer ausgebrachten gleichwertigen Stellen können mit der Maßgabe in die Berechnungsgrundlage einbezogen werden, dass eine entsprechende Anrechnung auf die jeweiligen Stellen für Beförderungsämter erfolgt. Soweit der Anteil an Beförderungsämtern nach der bis zum 31. Dezember 2015 geltenden Rechtslage über den in Satz 1 genannten Obergrenzen liegt, gilt dieser Anteil unverändert fort.
 
 (2) Absatz 1 gilt nicht
 
@@ -204,6 +287,8 @@ Die Verpflichtungsermächtigungen sind bei den jeweiligen Ausgaben gesondert zu 
 6. beim Bundessortenamt ist die Zahl der in der Besoldungsgruppe A 15 ausgebrachten Planstellen für Prüfer auf 90 Prozent der insgesamt für Prüfer ausgebrachten Planstellen begrenzt,
 
 7. in obersten Bundesbehörden und beim Bundeseisenbahnvermögen ist die Zahl der Planstellen in der Besoldungsgruppe B 3 auf 75 Prozent der Gesamtzahl der für Ministerialräte, Vortragende Legationsräte Erster Klasse sowie Oberste, Kapitäne zur See, Oberstapotheker, Flottenapotheker, Oberstärzte, Flottenärzte und Oberstveterinäre ausgebrachten Planstellen begrenzt.
+
+Außerhalb der obersten Bundesbehörden dürfen für die in Satz 1 Nummer 7 genannten Dienstgrade bis zu 21 Prozent der Gesamtzahl der im Geschäftsbereich der obersten Bundesbehörden ausgebrachten Planstellen in der Besoldungsgruppe B 3 ausgebracht werden.
 
 (4) Mit Zustimmung der obersten Bundesbehörde, des Bundesministeriums des Innern, für Bau und Heimat und des Bundesministeriums der Finanzen können die im jeweiligen Einzelplan ausgewiesenen Beförderungsämter die in den Absätzen 1 und 3 genannten Obergrenzen überschreiten, soweit dies wegen der mit den Aufgaben der Behörde verbundenen Anforderungen nach Maßgabe sachgerechter Bewertung erforderlich ist und ein erhebliches öffentliches Interesse besteht. Dies gilt insbesondere bei der Neueinrichtung, der Umstrukturierung oder bei Personalüberhängen von Behörden.
 
@@ -235,9 +320,15 @@ Die Verpflichtungsermächtigungen sind bei den jeweiligen Ausgaben gesondert zu 
 
 (1) Deckungsfähig sind innerhalb desselben Kapitels
 
-1. gegenseitig die Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter,
+1. gegenseitig
 
-2. einseitiga)die Ausgaben für Bezüge der Beamten zugunsten der Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter, b)die Ausgaben für Unterstützungen zugunsten der Ausgaben für Beihilfen. die Ausgaben für Bezüge der Beamten zugunsten der Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter, die Ausgaben für Unterstützungen zugunsten der Ausgaben für Beihilfen.
+die Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter,
+
+2. einseitig
+
+a) die Ausgaben für Bezüge der Beamten zugunsten der Ausgaben für Vergütungen der Angestellten und Löhne der Arbeiter,
+
+b) die Ausgaben für Unterstützungen zugunsten der Ausgaben für Beihilfen.
 
 (2) Im Haushaltsplan können Ausgaben und Verpflichtungsermächtigungen jeweils für gegenseitig oder einseitig deckungsfähig erklärt werden, wenn ein verwaltungsmäßiger oder sachlicher Zusammenhang besteht oder eine wirtschaftliche und sparsame Verwendung gefördert wird.
 
@@ -257,8 +348,7 @@ Ausgaben, die aus besonderen Gründen zunächst noch nicht geleistet oder zu der
 
 Ausgaben und Verpflichtungsermächtigungen für Leistungen an Stellen außerhalb der Bundesverwaltung zur Erfüllung bestimmter Zwecke (Zuwendungen) dürfen nur veranschlagt werden, wenn der Bund an der Erfüllung durch solche Stellen ein erhebliches Interesse hat, das ohne die Zuwendungen nicht oder nicht im notwendigen Umfang befriedigt werden kann. Zuwendungen auf Grundlage von Beschlüssen des Bundestages erfüllen grundsätzlich die in Satz 1 genannten Voraussetzungen.
 
-### § 24 — Baumaßnahmen, größere Beschaffungen, größere
-Entwicklungsvorhaben
+### § 24 — Baumaßnahmen, größere Beschaffungen, größere Entwicklungsvorhaben
 
 (1) Ausgaben und Verpflichtungsermächtigungen für Baumaßnahmen dürfen erst veranschlagt werden, wenn Pläne, Kostenermittlungen und Erläuterungen vorliegen, aus denen die Art der Ausführung, die Kosten der Baumaßnahme, des Grunderwerbs und der Einrichtungen sowie die vorgesehene Finanzierung und ein Zeitplan ersichtlich sind. Den Unterlagen ist eine Schätzung der nach Fertigstellung der Maßnahme entstehenden jährlichen Haushaltsbelastungen beizufügen.
 
@@ -287,6 +377,8 @@ Entwicklungsvorhaben
 1. juristischen Personen des öffentlichen Rechts, die vom Bund ganz oder zum Teil zu unterhalten sind, und
 
 2. Stellen außerhalb der Bundesverwaltung, die vom Bund Zuwendungen zur Deckung der gesamten Ausgaben oder eines nicht abgegrenzten Teils der Ausgaben erhalten,
+
+sind Übersichten dem Haushaltsplan als Anlagen beizufügen oder in die Erläuterungen aufzunehmen. Das Bundesministerium der Finanzen kann Ausnahmen zulassen.
 
 ### § 27 — Voranschläge
 
@@ -372,6 +464,8 @@ Nur mit vorheriger Zustimmung (Einwilligung) des Bundesministeriums der Finanzen
 
 2. in den Fällen des § 16 Satz 2 Jahresbeträge nicht angegeben sind.
 
+Das Bundesministerium der Finanzen kann auf seine Befugnisse verzichten.
+
 (3) Das Bundesministerium der Finanzen ist bei Maßnahmen nach Absatz 1 von grundsätzlicher oder erheblicher finanzieller Bedeutung über den Beginn und Verlauf von Verhandlungen zu unterrichten.
 
 (4) Verpflichtungen für laufende Geschäfte dürfen eingegangen werden, ohne daß die Voraussetzungen der Absätze 1 und 2 vorliegen. Einer Verpflichtungsermächtigung bedarf es auch dann nicht, wenn zu Lasten übertragbarer Ausgaben Verpflichtungen eingegangen werden, die im folgenden Haushaltsjahr zu Ausgaben führen. Das Nähere regelt das Bundesministerium der Finanzen.
@@ -389,6 +483,8 @@ Nur mit vorheriger Zustimmung (Einwilligung) des Bundesministeriums der Finanzen
 1. ob die Voraussetzungen für die Kreditzusage oder ihre Erfüllung vorliegen oder vorgelegen haben,
 
 2. ob im Falle der Übernahme einer Gewährleistung eine Inanspruchnahme des Bundes in Betracht kommen kann oder die Voraussetzungen für eine solche vorliegen oder vorgelegen haben.
+
+Von der Ausbedingung eines Prüfungsrechts kann ausnahmsweise mit Einwilligung des Bundesministeriums der Finanzen abgesehen werden.
 
 ### § 40 — Andere Maßnahmen von finanzieller Bedeutung
 
@@ -456,6 +552,12 @@ Deckungsfähige Ausgaben dürfen, solange sie verfügbar sind, nach Maßgabe des
 
 2. ein außerordentlicher Mangel an gleich geeigneten jüngeren Bewerberinnen und Bewerbern besteht und die Berufung oder Versetzung einen erheblichen Vorteil für den Bund bedeutet.
 
+An die Stelle des 50. Lebensjahres tritt
+
+1. das 55. Lebensjahr, wenn die zukünftigen Versorgungslasten nach dem Versorgungslastenteilungs-Staatsvertrag, nach § 107b des Beamtenversorgungsgesetzes, nach § 110 des Soldatenversorgungsgesetzes oder dem Militärseelsorgevertrag vom 22. Februar 1957 (BGBl. 1957 II S. 702) mit dem abgebenden Dienstherrn geteilt werden, oder
+
+2. das 62. Lebensjahr, wenn bereits Ansprüche auf Versorgung nach beamten- oder soldatenrechtlichen Vorschriften oder Grundsätzen zu Lasten des Bundes erworben wurden und das vorgesehene Amt höchstens der Besoldungsgruppe zugeordnet ist, aus der zuletzt Dienstbezüge gezahlt wurden.
+
 (2) Für die Berufung oder Versetzung in den Polizeivollzugsdienst des Bundes gilt Absatz 1 Satz 1 mit der Maßgabe, dass bei einer Verwendung im Bundesministerium des Innern, für Bau und Heimat, im Bundeskriminalamt oder im Polizeivollzugsdienst beim Deutschen Bundestag an die Stelle des 50. Lebensjahres das 45. Lebensjahr und bei einer Verwendung in anderen Bereichen an die Stelle des 50. Lebensjahres das 40. Lebensjahr tritt. Außerdem gilt in diesen Fällen Absatz 1 Satz 2 Nummer 2 mit der Maßgabe, dass an die Stelle des 62. Lebensjahres das 52. Lebensjahr tritt. Absatz 1 Satz 2 Nummer 1 findet keine Anwendung.
 
 (3) Für die Berufung in ein Soldatenverhältnis oder die Umwandlung des Dienstverhältnisses eines Soldaten auf Zeit in das Dienstverhältnis eines Berufssoldaten gilt Absatz 1 Satz 1 mit der Maßgabe, dass an die Stelle des 50. Lebensjahres das 40. Lebensjahr tritt. Außerdem gilt in diesen Fällen Absatz 1 Satz 2 Nummer 2 mit der Maßgabe, dass an die Stelle des 62. Lebensjahres eine Diensterwartung von mehr als drei Jahren tritt. Absatz 1 Satz 2 Nummer 1 findet keine Anwendung.
@@ -500,11 +602,11 @@ Leistungen aus Gründen der Billigkeit dürfen nur gewährt werden, wenn dafür 
 
 (3) Verträge über Beschaffungsmaßnahmen und Entwicklungsvorhaben sowie Betreiberverträge, die im Geschäftsbereich des Bundesministeriums der Verteidigung geschlossen werden sollen und die ein Finanzvolumen von 25 Millionen Euro überschreiten, sind dem Haushaltsausschuss des Deutschen Bundestages zur Billigung vorzulegen. Bis zur Billigung des Haushaltsausschusses des Deutschen Bundestages sind Verträge zu der entsprechenden Maßnahme schwebend unwirksam. Die Sätze 1 und 2 finden auf Verträge im Rahmen von Regierungsverkäufen an Partnerstaaten keine Anwendung.
 
-### § 55 — Öffentliche Ausschreibung
+### § 55 — Öffentliche Aufträge
 
-(1) Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentliche Ausschreibung oder eine Beschränkte Ausschreibung mit Teilnahmewettbewerb vorausgehen, sofern nicht die Natur des Geschäfts oder besondere Umstände eine Ausnahme rechtfertigen. Teilnahmewettbewerb ist ein Verfahren, bei dem der öffentliche Auftraggeber nach vorheriger öffentlicher Aufforderung zur Teilnahme eine beschränkte Anzahl von geeigneten Unternehmen nach objektiven, transparenten und nichtdiskriminierenden Kriterien auswählt und zur Abgabe von Angeboten auffordert.
+(1) Dem Abschluss von Verträgen über Lieferungen und Leistungen muss eine Öffentliche Ausschreibung, eine Beschränkte Ausschreibung mit Teilnahmewettbewerb, eine Verhandlungsvergabe oder eine freihändige Vergabe jeweils mit Teilnahmewettbewerb oder Bekanntmachung vorausgehen, sofern nicht die Natur des Geschäfts oder besondere Umstände eine Ausnahme rechtfertigen. Teilnahmewettbewerb ist ein Verfahren, bei dem der öffentliche Auftraggeber nach vorheriger öffentlicher Aufforderung zur Teilnahme eine beschränkte Anzahl von geeigneten Unternehmen nach objektiven, transparenten und nichtdiskriminierenden Kriterien auswählt und zur Abgabe von Angeboten auffordert. Bekanntmachung ist eine öffentliche Aufforderung zur Abgabe von Angeboten.
 
-(2) Beim Abschluß von Verträgen ist nach einheitlichen Richtlinien zu verfahren.
+(2) Leistungen bis zu einem voraussichtlichen Auftragswert von 50 000 Euro ohne Umsatzsteuer können unter Berücksichtigung der Grundsätze der Wirtschaftlichkeit und Sparsamkeit ohne die Durchführung eines Vergabeverfahrens nach Absatz 1 beschafft werden (Direktauftrag), sofern nicht die Natur des Geschäfts oder besondere Umstände eine höhere Wertgrenze rechtfertigen. Der Auftraggeber soll zwischen den beauftragen Unternehmen wechseln.
 
 ### § 56 — Vorleistungen
 
@@ -524,6 +626,8 @@ Zwischen Angehörigen des öffentlichen Dienstes und ihrer Dienststelle dürfen 
 
 2. einen Vergleich nur abschließen, wenn dies für den Bund zweckmäßig und wirtschaftlich ist.
 
+Das zuständige Bundesministerium kann seine Befugnisse übertragen.
+
 (2) Maßnahmen nach Absatz 1 bedürfen der Einwilligung des Bundesministeriums der Finanzen, soweit es nicht darauf verzichtet.
 
 ### § 59 — Veränderung von Ansprüchen
@@ -536,9 +640,13 @@ Zwischen Angehörigen des öffentlichen Dienstes und ihrer Dienststelle dürfen 
 
 3. erlassen, wenn die Einziehung nach Lage des einzelnen Falles für den Anspruchsgegner eine besondere Härte bedeuten würde. Das gleiche gilt für die Erstattung oder Anrechnung von geleisteten Beträgen und für die Freigabe von Sicherheiten.
 
+Das zuständige Bundesministerium kann seine Befugnisse übertragen.
+
 (2) Maßnahmen nach Absatz 1 bedürfen der Einwilligung des Bundesministeriums der Finanzen, soweit es nicht darauf verzichtet.
 
 (3) Andere Regelungen in Rechtsvorschriften bleiben unberührt.
+
+> (+++ § 59 Abs. 1: Zur entsprechenden Anwendung vgl. § 36 Abs. 1 Satz 1 FFG 2017 +++) "(+++ § 59 Abs. 1 Satz 1 Nr. 1: Zur Anwendung im Haushaltsjahr 2020 vgl. Art. 3 G v. 27.3.2020 I 556 (HNtragsG 2020) +++) (+++ § 59 Abs. 2: Zur entsprechenden Anwendung vgl. § 36 Abs. 1 Satz 2 FFG 2017 +++)
 
 ### § 60 — Vorschüsse, Verwahrungen
 
@@ -608,6 +716,8 @@ Zur Aufrechterhaltung einer ordnungsmäßigen Kassenwirtschaft ohne Inanspruchna
 
 (7) Haben Anteile an Unternehmen besondere Bedeutung und ist deren Veräußerung im Haushaltsplan nicht vorgesehen, so dürfen sie nur mit Einwilligung des Bundestages und des Bundesrates veräußert werden, soweit nicht aus zwingenden Gründen eine Ausnahme geboten ist. Ist die Zustimmung nicht eingeholt worden, so sind der Bundestag und der Bundesrat alsbald von der Veräußerung zu unterrichten.
 
+> (+++ § 65: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++) (+++ § 65 Abs. 1: Zur Anwendung für den Deutschen Wetterdienst vgl. § 5 Abs. 2 DWDG F ab 1996-05-02 +++)
+
 ### § 66 — Unterrichtung des Bundesrechnungshofes
 
 Besteht eine Mehrheitsbeteiligung im Sinne des § 53 des Haushaltsgrundsätzegesetzes, so hat das zuständige Bundesministerium darauf hinzuwirken, daß dem Bundesrechnungshof die in § 54 des Haushaltsgrundsätzegesetzes bestimmten Befugnisse eingeräumt werden.
@@ -637,6 +747,8 @@ Das zuständige Bundesministerium übersendet dem Bundesrechnungshof innerhalb v
 2. die Berichte, welche die auf seine Veranlassung gewählten oder entsandten Mitglieder des Überwachungsorgans unter Beifügung aller ihnen über das Unternehmen zur Verfügung stehenden Unterlagen zu erstatten haben,
 
 3. die ihm nach § 53 des Haushaltsgrundsätzegesetzes und nach § 67 zu übersendenden Prüfungsberichte.
+
+Es teilt dabei das Ergebnis seiner Prüfung mit.
 
 > (+++ § 69: Zur Nichtanwendung vgl. § 61 Abs. 2 Satz 3 SAG +++)
 
@@ -752,9 +864,43 @@ Für Zahlungen oder Buchungen zuständige Stellen sind mindestens jährlich, fü
 
 (2) Bei den einzelnen Titeln und entsprechend bei den Schlußsummen sind besonders anzugeben:
 
-1. bei den Einnahmen:a)die Ist-Einnahmen, b)die zu übertragenden Einnahmereste, c)die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste, d)die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht, e)die veranschlagten Einnahmen, f)die aus dem Vorjahr übertragenen Einnahmereste, g)die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste, h)der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g; die Ist-Einnahmen, die zu übertragenden Einnahmereste, die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste, die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht, die veranschlagten Einnahmen, die aus dem Vorjahr übertragenen Einnahmereste, die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste, der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g;
+1. bei den Einnahmen:
 
-2. bei den Ausgaben:a)die Ist-Ausgaben, b)die zu übertragenden Ausgabereste oder die Vorgriffe, c)die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe, d)die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht, e)die veranschlagten Ausgaben, f)die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe, g)die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe, h)der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g, i)der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe. die Ist-Ausgaben, die zu übertragenden Ausgabereste oder die Vorgriffe, die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe, die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht, die veranschlagten Ausgaben, die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe, die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe, der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g, der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe.
+a) die Ist-Einnahmen,
+
+b) die zu übertragenden Einnahmereste,
+
+c) die Summe der Ist-Einnahmen und der zu übertragenden Einnahmereste,
+
+d) die vermögenswirksamen Beträge der Ist-Einnahmen, soweit eine Vermögensbuchführung besteht,
+
+e) die veranschlagten Einnahmen,
+
+f) die aus dem Vorjahr übertragenen Einnahmereste,
+
+g) die Summe der veranschlagten Einnahmen und der übertragenen Einnahmereste,
+
+h) der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g;
+
+2. bei den Ausgaben:
+
+a) die Ist-Ausgaben,
+
+b) die zu übertragenden Ausgabereste oder die Vorgriffe,
+
+c) die Summe der Ist-Ausgaben und der zu übertragenden Ausgabereste oder der Vorgriffe,
+
+d) die vermögenswirksamen Beträge der Ist-Ausgaben, soweit eine Vermögensbuchführung besteht,
+
+e) die veranschlagten Ausgaben,
+
+f) die aus dem Vorjahr übertragenen Ausgabereste oder die Vorgriffe,
+
+g) die Summe der veranschlagten Ausgaben und der übertragenen Ausgabereste oder der Vorgriffe,
+
+h) der Mehr- oder Minderbetrag der Summe aus Buchstabe c gegenüber der Summe aus Buchstabe g,
+
+i) der Betrag der über- oder außerplanmäßigen Ausgaben sowie der Vorgriffe.
 
 (3) Für die jeweiligen Titel und entsprechend für die Schlußsummen ist die Höhe der eingegangenen Verpflichtungen und der Geldforderungen im Sinne des § 71 Abs. 1 Satz 2 besonders anzugeben.
 
@@ -764,17 +910,39 @@ Für Zahlungen oder Buchungen zuständige Stellen sind mindestens jährlich, fü
 
 In dem kassenmäßigen Abschluß sind nachzuweisen:
 
-1. a)die Summe der Ist-Einnahmen, b)die Summe der Ist-Ausgaben, c)der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis), d)die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre, e)das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d; die Summe der Ist-Einnahmen, die Summe der Ist-Ausgaben, der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis), die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre, das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d;
+1. a) die Summe der Ist-Einnahmen,
 
-2. a)die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen, b)die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags, c)der Finanzierungssaldo aus Buchstabe a und Buchstabe b. die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen, die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags, der Finanzierungssaldo aus Buchstabe a und Buchstabe b.
+b) die Summe der Ist-Ausgaben,
+
+c) der Unterschied aus Buchstabe a und Buchstabe b (kassenmäßiges Jahresergebnis),
+
+d) die haushaltsmäßig noch nicht abgewickelten kassenmäßigen Jahresergebnisse früherer Jahre,
+
+e) das kassenmäßige Gesamtergebnis aus Buchstabe c und Buchstabe d;
+
+2. a) die Summe der Ist-Einnahmen mit Ausnahme der Einnahmen aus Krediten vom Kreditmarkt, der Entnahmen aus Rücklagen, der Einnahmen aus kassenmäßigen Überschüssen und der Münzeinnahmen,
+
+b) die Summe der Ist-Ausgaben mit Ausnahme der Ausgaben zur Schuldentilgung am Kreditmarkt, der Zuführungen an Rücklagen und der Ausgaben zur Deckung eines kassenmäßigen Fehlbetrags,
+
+c) der Finanzierungssaldo aus Buchstabe a und Buchstabe b.
 
 ### § 83 — Haushaltsabschluß
 
 In dem Haushaltsabschluß sind nachzuweisen:
 
-1. a)das kassenmäßige Jahresergebnis nach § 82 Nr. 1 Buchstabe c, b)das kassenmäßige Gesamtergebnis nach § 82 Nr. 1 Buchstabe e; das kassenmäßige Jahresergebnis nach § 82 Nr. 1 Buchstabe c, das kassenmäßige Gesamtergebnis nach § 82 Nr. 1 Buchstabe e;
+1. a) das kassenmäßige Jahresergebnis nach § 82 Nr. 1 Buchstabe c,
 
-2. a)die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste, b)die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste, c)der Unterschied aus Buchstabe a und Buchstabe b, d)das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c, e)das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b; die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste, die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste, der Unterschied aus Buchstabe a und Buchstabe b, das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c, das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b;
+b) das kassenmäßige Gesamtergebnis nach § 82 Nr. 1 Buchstabe e;
+
+2. a) die aus dem Vorjahr übertragenen Einnahmereste und Ausgabereste,
+
+b) die in das folgende Haushaltsjahr zu übertragenden Einnahmereste und Ausgabereste,
+
+c) der Unterschied aus Buchstabe a und Buchstabe b,
+
+d) das rechnungsmäßige Jahresergebnis aus Nummer 1 Buchstabe a und Nummer 2 Buchstabe c,
+
+e) das rechnungsmäßige Gesamtergebnis aus Nummer 1 Buchstabe b und Nummer 2 Buchstabe b;
 
 3. die Höhe der eingegangenen Verpflichtungen und der Geldforderungen im Sinne des § 71 Abs. 1 Satz 2.
 
@@ -857,6 +1025,8 @@ Die Prüfung erstreckt sich auf die Einhaltung der für die Haushalts- und Wirts
 4. als juristische Personen des privaten Rechts, an denen der Bund einschließlich seiner Sondervermögen unmittelbar oder mittelbar mit Mehrheit beteiligt ist, nicht im Wettbewerb stehen, bestimmungsgemäß ganz oder überwiegend öffentliche Aufgaben erfüllen oder diesem Zweck dienen und hierfür Haushaltsmittel oder Gewährleistungen des Bundes oder eines seiner Sondervermögen erhalten oder
 
 5. Finanzierungsmittel bewirtschaften, die der Bund den Ländern zweckgebunden zur Erfüllung von Länderaufgaben zugewiesen hat.
+
+Leiten diese Stellen die Mittel an Dritte weiter, so kann der Bundesrechnungshof auch bei diesen prüfen.
 
 (2) Die Prüfung erstreckt sich auf die bestimmungsmäßige und wirtschaftliche Verwaltung und Verwendung. Bei Zuwendungen kann sie sich auch auf die sonstige Haushalts- und Wirtschaftsführung des Empfängers erstrecken, soweit es der Bundesrechnungshof für seine Prüfung für notwendig hält.
 
@@ -1004,8 +1174,7 @@ Die Rechnung des Bundesrechnungshofes wird von dem Bundestag und dem Bundesrat g
 
 (3) Steht dem Bund vom Gewinn eines Unternehmens, an dem er nicht beteiligt ist, mehr als der vierte Teil zu, so prüft der Bundesrechnungshof den Abschluß und die Geschäftsführung daraufhin, ob die Interessen des Bundes nach den bestehenden Bestimmungen gewahrt worden sind.
 
-## Teil VI: Bundesunmittelbare juristische Personen
-des öffentlichen Rechts
+## Teil VI: Bundesunmittelbare juristische Personen des öffentlichen Rechts
 
 ### § 105 — Grundsatz
 
@@ -1014,6 +1183,8 @@ des öffentlichen Rechts
 1. die §§ 106 bis 110,
 
 2. die §§ 1 bis 87 entsprechend,
+
+soweit nicht durch Gesetz oder auf Grund eines Gesetzes etwas anderes bestimmt ist.
 
 (2) Für bundesunmittelbare juristische Personen des öffentlichen Rechts kann das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesrechnungshof Ausnahmen von den in Absatz 1 bezeichneten Vorschriften zulassen, soweit kein erhebliches finanzielles Interesse des Bundes besteht.
 
@@ -1038,6 +1209,8 @@ Der Haushaltsplan und die Festsetzung der Umlagen oder der Beiträge bedürfen b
 (2) Die Rechnung und die Haushalts- und Wirtschaftsführung der bundesunmittelbaren juristischen Person des öffentlichen Rechts sind, unbeschadet einer Prüfung durch den Bundesrechnungshof nach § 111, von durch Gesetz oder Satzung bestimmten Stellen zu prüfen. Die Satzungsvorschrift über die Durchführung der Prüfung bedarf der Zustimmung des zuständigen Bundesministeriums im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesrechnungshof. Die Ergebnisse der Prüfung sind dem Bundesrechnungshof vorzulegen. Er kann zulassen, daß die Prüfung beschränkt wird.
 
 (3) Die Entlastung erteilt das zuständige Bundesministerium im Einvernehmen mit dem Bundesministerium der Finanzen. Ist ein besonderes Beschlußorgan vorhanden, obliegt ihm die Entlastung; die Entlastung bedarf dann der Genehmigung des zuständigen Bundesministeriums und des Bundesministeriums der Finanzen.
+
+> (+++ § 109 Abs. 2: Zur Nichtanwendung vgl. § 37 Abs. 4 Satz 3 FFG 2017 +++) (+++ § 109 Abs. 3: Zur Nichtanwendung vgl. § 8 Abs. 2 Satz 2 FFG 2017 +++)
 
 ### § 110 — Wirtschaftsplan
 
@@ -1100,6 +1273,10 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 ### § 119 — Inkrafttreten
 
 (1) Dieses Gesetz tritt am 1. Januar 1970 in Kraft.
+
+(2) ... Ferner treten diejenigen Vorschriften anderer Gesetze außer Kraft, die mit den Bestimmungen dieses Gesetzes nicht vereinbar sind.
+
+(3) Soweit in anderen Gesetzen auf die nach Absatz 2 aufgehobenen Bestimmungen Bezug genommen wird, treten an ihre Stelle die Vorschriften dieses Gesetzes.
 
 (4)
 

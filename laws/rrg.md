@@ -42,8 +42,18 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 
 (1) Dieses Gesetz tritt, vorbehaltlich des Absatzes 2, am 1. Januar 1973 in Kraft.
 
-(2) Es treten in Kraft
+(2) Es treten in Kraft ... ...
 
-am Tage nach der Verkündung ... Artikel 5 §§ 1 bis 14 und § 16 Artikel 6 § 4 und § 6 ... Artikel 4 § 4 Nr. 4
+am Tage nach der Verkündung ...
 
-am 1. Januar 1974 ... Artikel 6 § 3.
+Artikel 5 §§ 1 bis 14 und § 16
+
+Artikel 6 § 4 und § 6
+
+...
+
+Artikel 4 § 4 Nr. 4
+
+am 1. Januar 1974 ...
+
+Artikel 6 § 3.

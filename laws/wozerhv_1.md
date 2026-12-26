@@ -1,5 +1,4 @@
-# Erste Verordnung über die Erhöhung der Zinsen für Darlehen aus
-Wohnungsfürsorgemitteln des Bundes
+# Erste Verordnung über die Erhöhung der Zinsen für Darlehen aus Wohnungsfürsorgemitteln des Bundes
 
 **Abkürzung:** WoZErhV 1
 **Ausfertigungsdatum:** 1982-07-26
@@ -18,6 +17,8 @@ Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassun
 
 2. für Angehörige des öffentlichen Dienstes oder ähnliche Personengruppen aus öffentlichen Haushalten des Bundes mittelbar oder unmittelbar zur Verfügung gestellt
 
+worden sind.
+
 (2) Diese Verordnung gilt nicht für Wohnheime (§ 15 des Zweiten Wohnungsbaugesetzes).
 
 ### § 2 — Zinserhöhung
@@ -28,9 +29,15 @@ Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassun
 
 (3) Die höhere Verzinsung beginnt bei
 
-1. a)Familienheimen im Sinne des § 7 des Zweiten Wohnungsbaugesetzes, b)Eigentumswohnungen, bei denen die Voraussetzungen des § 7 des Zweiten Wohnungsbaugesetzes vorliegen, Familienheimen im Sinne des § 7 des Zweiten Wohnungsbaugesetzes, Eigentumswohnungen, bei denen die Voraussetzungen des § 7 des Zweiten Wohnungsbaugesetzes vorliegen, am 1. Oktober 1982 und
+1. a) Familienheimen im Sinne des § 7 des Zweiten Wohnungsbaugesetzes,
+
+b) Eigentumswohnungen, bei denen die Voraussetzungen des § 7 des Zweiten Wohnungsbaugesetzes vorliegen,
+
+am 1. Oktober 1982 und
 
 2. allen übrigen Wohnungen einschließlich der zweiten Wohnungen in Familienheimen am 1. April 1983.
+
+Stimmt der Beginn eines neuen Zahlungsabschnittes (§ 18b Abs. 4 des Wohnungsbindungsgesetzes) mit diesen Zeitpunkten nicht überein, beginnt die höhere Verzinsung mit dem darauffolgenden Zahlungsabschnitt.
 
 (4) Fallen auf Grund vertraglicher Vereinbarungen oder entsprechender Bewilligungsbescheide für die von der Zinserhöhung betroffenen Wohnungen Aufwendungsdarlehen, Aufwendungszuschüsse, Zinszuschüsse oder Annuitätsdarlehen aus öffentlichen Haushalten ganz oder teilweise weg und ist deswegen eine Mieterhöhung zulässig, so verschiebt sich der nach Absatz 3 maßgebende Zeitpunkt für den Beginn der Zinserhöhung bei einem Wegfall
 
@@ -42,7 +49,19 @@ Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassun
 
 (1) Betrifft die Zinserhöhung nach § 2 Abs. 1 und 2 Wohnungen im Sinne des § 2 Abs. 3 Nr. 2, ist sie wie folgt begrenzt:
 
-1. Die monatliche Durchschnittsmiete je Quadratmeter Wohnfläche darf nach Abzug des Betriebskostenanteils folgende Beträge nicht übersteigen (Kappungsgrenzen):(Inhalt: nicht darstellbare TabelleFundstelle: BGBl I 1982, 1010) (Inhalt: nicht darstellbare Tabelle Fundstelle: BGBl I 1982, 1010) Die Kappungsgrenzen erhöhen sich um 0,75 Deutsche Mark je Quadratmeter Wohnfläche bei Einfamilienhäusern und bei Wohnungen für Alleinstehende. Sie verringern sich um die entsprechenden Kostenansätze füra)kleine Instandhaltungen nach § 28 Abs. 3 der Zweiten Berechnungsverordnung undb)Schönheitsreparaturen nach § 28 Abs. 4 der Zweiten Berechnungsverordnung, kleine Instandhaltungen nach § 28 Abs. 3 der Zweiten Berechnungsverordnung und Schönheitsreparaturen nach § 28 Abs. 4 der Zweiten Berechnungsverordnung, wenn der Mieter diese Kosten trägt. Gelten für Wohnungen in Gebäuden oder Wirtschaftseinheiten unterschiedliche Kappungsgrenzen, so sind die Kappungsgrenzen unter Zugrundelegung der Wohnflächen zu mitteln. Bauliche Änderungen, für die ein Zuschlag nach § 26 Abs. 1 Nr. 4 der Neubaumietenverordnung 1970 erhoben wird, sind bei Anwendung der Kappungsgrenzen nicht zu berücksichtigen.
+1. Die monatliche Durchschnittsmiete je Quadratmeter Wohnfläche darf nach Abzug des Betriebskostenanteils folgende Beträge nicht übersteigen (Kappungsgrenzen):
+
+(Inhalt: nicht darstellbare Tabelle
+
+Fundstelle: BGBl I 1982, 1010)
+
+Die Kappungsgrenzen erhöhen sich um 0,75 Deutsche Mark je Quadratmeter Wohnfläche bei Einfamilienhäusern und bei Wohnungen für Alleinstehende. Sie verringern sich um die entsprechenden Kostenansätze für
+
+a) kleine Instandhaltungen nach § 28 Abs. 3 der Zweiten Berechnungsverordnung und
+
+b) Schönheitsreparaturen nach § 28 Abs. 4 der Zweiten Berechnungsverordnung,
+
+wenn der Mieter diese Kosten trägt. Gelten für Wohnungen in Gebäuden oder Wirtschaftseinheiten unterschiedliche Kappungsgrenzen, so sind die Kappungsgrenzen unter Zugrundelegung der Wohnflächen zu mitteln. Bauliche Änderungen, für die ein Zuschlag nach § 26 Abs. 1 Nr. 4 der Neubaumietenverordnung 1970 erhoben wird, sind bei Anwendung der Kappungsgrenzen nicht zu berücksichtigen.
 
 2. Der Anstieg der monatlichen Durchschnittsmiete darf 0,70 Deutsche Mark je Quadratmeter Wohnfläche zuzüglich des sich aus der Zinserhöhung ergebenden Mietausfallwagnisses nicht übersteigen (Kappungsbetrag).
 
@@ -50,8 +69,7 @@ Auf Grund des § 87a Abs. 5 Satz 2 des Zweiten Wohnungsbaugesetzes in der Fassun
 
 (2) Die Begrenzung der Zinserhöhung nach Absatz 1 Nr. 3 setzt voraus, daß der Darlehnsschuldner sie nach Maßgabe des § 6 geltend macht.
 
-### § 4 — Begrenzung der Zinserhöhung bei Familienheimen und
-Eigentumswohnungen
+### § 4 — Begrenzung der Zinserhöhung bei Familienheimen und Eigentumswohnungen
 
 Betrifft die Zinserhöhung nach § 2 Abs. 1 und 2 Wohnungen im Sinne des § 2 Abs. 3 Nr. 1, ist sie so begrenzt, daß die monatliche Mehrbelastung 100 Deutsche Mark je Wohnung nicht übersteigt.
 

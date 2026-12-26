@@ -16,37 +16,39 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und des § 30 Absatz 5 d
 
 (2) Ziel der Prüfung ist der Nachweis der Befähigung, eigenständig und verantwortlich in verschiedenen Bereichen der gesetzlichen Renten- und knappschaftlichen Sozialversicherung, insbesondere in Leistungs-, Service- und Grundsatzbereichen sowie bei Beratungsstellen der Bundes- und Regionalträger, Leistungserstellung unter Einbeziehung interner und externer Stellen zu planen, zu steuern, deren Qualität zu beurteilen und zu verbessern. Es soll nachgewiesen werden, dass sich die Bearbeitung, Steuerung und Optimierung aller verwaltungsmäßigen Vorgänge an den Bedürfnissen der Kunden orientiert und soziale, wirtschaftliche und rechtliche Aspekte berücksichtigt werden. Organisationsstrukturen und Ablaufprozesse der Träger sollen analysiert werden, um Veränderungen im eigenen Arbeitsbereich zu initiieren und Mitarbeiterinnen und Mitarbeiter hierbei zu unterstützen. Ferner sind die Kompetenzen nachzuweisen, Auszubildende, Studierende, Mitarbeiterinnen und Mitarbeiter motivieren und führen sowie Organisationseinheiten prozessbegleitend im eigenen Verantwortungsbereich leiten zu können. Hierzu gehören insbesondere folgende Aufgaben:
 
-1.
+1. Aufbereiten, Analysieren und Entscheiden von komplexen Sachverhalten in Kern- und Dienstleistungsprozessen,
 
-2.
+2. Beraten von Versicherten und Antragstellern in Bezug auf komplexe Leistungserstellungsprozesse,
 
-3.
+3. Ermitteln und Interpretieren von sozialversicherungsrechtlich relevanten Daten,
 
-4.
+4. Vorbereiten und Einleiten von Arbeitgeberprüfverfahren,
 
-5.
+5. Mitwirken bei Widerspruchs- und Klageverfahren,
 
-6.
+6. Kooperieren mit internen und externen Stellen unter Lenkung von Kommunikationsprozessen,
 
-7.
+7. Planen, Steuern, Evaluieren und Optimieren von Kern- und Dienstleistungsprozessen im eigenen Aufgabenbereich unter Einbeziehung von Steuerungs- und Controllinginstrumenten,
 
-8.
+8. Entwickeln, Durchführen und Bewerten von Projekten und Maßnahmen des Kunden-, Veränderungs- und Qualitätsmanagements,
 
-9.
+9. Qualifizieren und Fördern von Mitarbeiterinnen und Mitarbeitern anhand einer zielorientierten Führung sowie Planen und Durchführen der Ausbildung,
 
-10.
+10. Steuern einer sachgerechten Arbeitsverteilung auf Grundlage einer bedarfsgerechten Personalplanung und -kontrolle.
 
 (3) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss „Geprüfter Sozialversicherungsfachwirt – Fachrichtung gesetzliche Renten- und knappschaftliche Sozialversicherung“ oder „Geprüfte Sozialversicherungsfachwirtin – Fachrichtung gesetzliche Renten- und knappschaftliche Sozialversicherung“.
 
 ### § 2 — Zulassungsvoraussetzungen
 
-(1) Zur Prüfung ist zuzulassen, wer nachweist.
+(1) Zur Prüfung ist zuzulassen, wer
 
-1.
+1. eine mit Erfolg abgelegte Prüfung als Sozialversicherungsfachangestellte oder Sozialversicherungsfachangestellter und danach eine mindestens zweijährige Berufspraxis oder
 
-2.
+2. eine mit Erfolg abgelegte Prüfung in einem anderen anerkannten Ausbildungsberuf mit einer vorgeschriebenen Ausbildungszeit von mindestens drei Jahren oder einen Abschluss eines Hochschulstudiums und danach eine mindestens vierjährige Berufspraxis oder
 
-3.
+3. eine mindestens sechsjährige Berufspraxis
+
+nachweist.
 
 (2) Die Berufspraxis nach Absatz 1 soll inhaltlich wesentliche Bezüge zu in § 1 Absatz 2 genannten Aufgaben haben.
 
@@ -56,41 +58,41 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und des § 30 Absatz 5 d
 
 (1) Die Prüfung gliedert sich in folgende Prüfungsteile:
 
-1.
+1. Sachaufgaben in allgemeinen Leistungsprozessen,
 
-2.
+2. Sachaufgaben in besonderen Leistungsprozessen,
 
-3.
+3. Organisationsaufgaben,
 
-4.
+4. Personalaufgaben.
 
 (2) Der Prüfungsteil „Sachaufgaben in allgemeinen Leistungsprozessen“ gliedert sich in folgende Handlungsbereiche:
 
-1.
+1. Versicherungsverhältnisse und Beitragszahlungen nach dem Sozialgesetzbuch,
 
-2.
+2. System der sozialen Sicherung,
 
-3.
+3. Sozialverwaltungsverfahren.
 
 (3) Der Prüfungsteil „Sachaufgaben in besonderen Leistungsprozessen“ gliedert sich in folgende Handlungsbereiche:
 
-1.
+1. Leistungen in der gesetzlichen Rentenversicherung,
 
-2.
+2. Leistungen in der knappschaftlichen Sozialversicherung.
 
 (4) Der Prüfungsteil „Organisationsaufgaben“ gliedert sich in folgende Handlungsbereiche:
 
-1.
+1. Betriebswirtschaftliches Management in der öffentlichen Verwaltung,
 
-2.
+2. Kundenmanagement,
 
-3.
+3. Veränderungsmanagement.
 
 (5) Der Prüfungsteil „Personalaufgaben“ gliedert sich in folgende Handlungsbereiche:
 
-1.
+1. Mitarbeiterführung,
 
-2.
+2. Personalmanagement.
 
 (6) Die Prüfung in den Prüfungsteilen „Sachaufgaben in allgemeinen Leistungsprozessen“ und „Sachaufgaben in besonderen Leistungsprozessen“ sowie „Organisationsaufgaben“ ist schriftlich durchzuführen.
 
@@ -120,123 +122,123 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und des § 30 Absatz 5 d
 
 (1) Im Handlungsbereich „Versicherungsverhältnisse und Beitragszahlungen nach dem Sozialgesetzbuch“ soll die Fähigkeit nachgewiesen werden, Anfragen von Versicherten und Arbeitgebern klären und Beratungen hinsichtlich möglicher Versicherungsverhältnisse durchführen zu können. Es sollen Begründung und Beendigung von Versicherungs- und Beitragsverhältnissen erläutert und entsprechende Sachverhalte bearbeitet werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Beraten zu versicherungs- und beitragsrechtlichen Fragestellungen,
 
-2.
+2. Aufzeigen von Gestaltungsoptionen zum Erwerb von Leistungsansprüchen,
 
-3.
+3. Ermitteln und Würdigen sowie rechtliches Bewerten und zutreffendes Entscheiden versicherungs- und beitragsrechtlicher Sachverhalte sowie
 
-4.
+4. Einfordern und Erstatten von Beiträgen.
 
 (2) Im Handlungsbereich „System der sozialen Sicherung“ soll die Fähigkeit nachgewiesen werden, unterschiedliche Sozialleistungen in Leistungsprozessen zu berücksichtigen. Hierbei sollen mittels des Verständnisses von dem Aufbau, der Entwicklung sowie von dem Sicherungszweck dieses Systems Versicherten mögliche Ansprüche auf sonstige Sozialleistungen, deren Voraussetzungen und Zusammenwirken dargelegt werden können. Darüber hinaus können die Gestaltungsmöglichkeiten im Rahmen der ergänzenden Risikoabdeckung aufgezeigt werden. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Klären von Leistungen der sonstigen gesetzlichen Sicherungs-, Entschädigungs- und Fürsorgesysteme, bei Berechnungen berücksichtigen und in Beziehung zueinander setzen,
 
-2.
+2. Aufzeigen der Arten und Leistungsvoraussetzungen der betrieblichen und der privaten sowie der zulagegeförderten Alterssicherung und entsprechend beraten und
 
-3.
+3. Berücksichtigen der Zweige der gesetzlichen Sozialversicherung, deren Leistungen und Voraussetzungen in Leistungsprozessen.
 
 (3) Im Handlungsbereich „Sozialverwaltungsverfahren“ soll die Fähigkeit nachgewiesen werden, dass die Handlungsformen öffentlicher Verwaltung überblickt und die Grundsätze des Verwaltungshandelns und -verfahrens beherrscht werden. Hierzu gehört insbesondere die Fähigkeit, die Rechtmäßigkeit von Verwaltungsakten auch im Widerspruchs- und Klageverfahren zu prüfen und zu beurteilen. Ferner können die Grundzüge des Sozialgerichtsverfahrens erläutert und dessen verschiedene Klagearten voneinander abgegrenzt werden. Die wesentlichen Vorschriften des Sozialdatenschutzes können hierbei angewandt werden. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Erlassen und Korrigieren von Verwaltungsakten,
 
-2.
+2. Aufzeigen und Bearbeiten von Folgen fehlerhafter Auskunft und Beratung,
 
-3.
+3. Prüfen und Beurteilen der Erfolgsaussichten von Widersprüchen und Klagen,
 
-4.
+4. Prüfen von Ansprüchen Dritter auf Sozialleistungen sowie Regressansprüche gegen Dritte und
 
-5.
+5. Anwenden der Vorschriften des Sozialdatenschutzes in der Praxis.
 
 (4) Im Handlungsbereich „Leistungen in der gesetzlichen Rentenversicherung“ soll die Fähigkeit nachgewiesen werden, Versicherte und Antragsteller über die Leistungen aus der gesetzlichen Rentenversicherung beraten zu können. Ferner soll dargelegt werden, dass im Zusammenhang mit Ansprüchen auf Leistungen eigenverantwortlich und auf der Grundlage der gesetzlichen Vorschriften Sachverhalte ermittelt, gewürdigt, rechtlich bewertet und entschieden werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Beraten zu leistungsrechtlichen Fragestellungen,
 
-2.
+2. Feststellen von Maßnahmen und Leistungen zur wirtschaftlichen Sicherung bei Einschränkungen der Erwerbsfähigkeit und den Versicherten entsprechende Entscheidungsoptionen aufzeigen,
 
-3.
+3. Beraten der Versicherten hinsichtlich der wirtschaftlichen Sicherung im Alter und ebenso umfassend Hinterbliebenen deren Sicherungsansprüche und daraus resultierende Maßnahmen aufzeigen,
 
-4.
+4. Erkennen des Zusammentreffens gesetzlicher Sozialleistungen und Darstellen der Auswirkungen weiterer Einkünfte auf die Rentenhöhe,
 
-5.
+5. Beurteilen und Berücksichtigen maßgebender Faktoren für die Rentenhöhe,
 
-6.
+6. Ermitteln und Bearbeiten von Ausgleichssachverhalten zwischen den Leistungsträgern.
 
 (5) Im Handlungsbereich „Leistungen in der knappschaftlichen Sozialversicherung“ soll die Fähigkeit nachgewiesen werden, Versicherte, Antragsteller und andere Kunden über die Leistungen aus der knappschaftlichen Sozialversicherung informieren sowie beraten zu können. Ferner soll nachgewiesen werden, dass im Zusammenhang mit Ansprüchen auf Leistungen, unter Beachtung der knappschaftlichen Besonderheiten, eigenverantwortlich und auf der Grundlage der gesetzlichen Vorschriften Sachverhalte ermittelt, gewürdigt, rechtlich bewertet und entschieden werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Beraten zu leistungsrechtlichen Fragestellungen,
 
-2.
+2. Feststellen von Maßnahmen und Leistungen zur wirtschaftlichen Sicherung bei Einschränkungen der Erwerbsfähigkeit und den Versicherten entsprechende Entscheidungsoptionen aufzeigen,
 
-3.
+3. Versicherte hinsichtlich der wirtschaftlichen Sicherung im Alter umfassend beraten und Hinterbliebenen ihre Sicherungsansprüche und daraus resultierende Maßnahmen aufzeigen,
 
-4.
+4. Erkennen des Zusammentreffens gesetzlicher Sozialleistungen und Darstellen der Auswirkungen weiterer Einkünfte auf die Rentenhöhe,
 
-5.
+5. Beurteilen und Berücksichtigen maßgebender Faktoren für die Rentenhöhe,
 
-6.
+6. Feststellen der Leistungen zur wirtschaftlichen Sicherung bei Arbeitsunfähigkeit und deren Höhe ermitteln,
 
-7.
+7. Beraten der Kunden zu Leistungen der Krankenbehandlung und Bewerten entsprechender Leistungsanträge,
 
-8.
+8. Beraten von Pflegebedürftigen, Pflegepersonen und weiteren Kunden über die Leistungen bei Pflegebedürftigkeit und Aufzeigen der daraus resultierenden Handlungsoptionen,
 
-9.
+9. Ermitteln und Bearbeiten von Ausgleichssachverhalten zwischen den Leistungsträgern.
 
 (6) Im Handlungsbereich „Betriebswirtschaftliches Management in der öffentlichen Verwaltung“ soll die Fähigkeit nachgewiesen werden, Charakteristika von Unternehmen und Verwaltungen einschließlich der Organisation in ihren Unterschieden darstellen und beurteilen zu können. Des Weiteren soll nachgewiesen werden, dass mit betriebswirtschaftlichen Instrumenten im eigenen Verantwortungsbereich umgegangen werden kann. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Beurteilen der Organisation aus Sicht des eigenen Verantwortungsbereiches,
 
-2.
+2. Begründen betrieblicher Entscheidungen mit Hilfe von Kennzahlen sowie der Kosten- und Leistungsrechnung,
 
-3.
+3. Erläutern und Abgrenzen der Grundbegriffe des Rechnungswesens sowie entsprechende Geschäftsvorfälle zuordnen und Verfahren der Wirtschaftlichkeitsrechnung durchführen,
 
-4.
+4. Erläutern und Begründen der Funktion und Anwendungsfelder des Controllings im eigenen Verantwortungsbereich sowie
 
-5.
+5. Einsetzen der Elemente des Projektmanagements für eigene Projekte.
 
 (7) Im Handlungsbereich „Kundenmanagement“ soll die Fähigkeit nachgewiesen werden, mit Kunden dienstleistungsorientiert umgehen zu können. Dabei soll auch dargelegt werden, wie die kundenorientierte Ausrichtung des eigenen Bereichs erkannt, bewertet und zur Verbesserung Maßnahmen abgeleitet werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Vorschlagen und Begründen von Maßnahmen des Kundenmanagements,
 
-2.
+2. kundenzentriertes Planen der Arbeitsabläufe und der Organisation,
 
-3.
+3. Umsetzen von Strategien und Programmen zur Anpassung an Kundenanforderungen,
 
-4.
+4. Optimieren der Arbeitsergebnisse durch das Qualitäts- und Beschwerdemanagement.
 
 (8) Im Handlungsbereich „Veränderungsmanagement“ soll die Fähigkeit nachgewiesen werden, dass Organisationsprozesse und Strukturen beurteilt und Veränderungen bezogen auf den eigenen Verantwortungsbereich vorgeschlagen und weiterentwickelt werden können. Des Weiteren soll nachgewiesen werden, wie sich an der Umsetzung von Veränderungsprozessen beteiligt werden kann. Hierbei sollen Rahmenbedingungen und Einflussfaktoren für die Veränderung von Organisationen und Verwaltungen definiert und berücksichtigt werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Analysieren der Rahmenbedingungen für das Change-Management einschließlich der Akteure und Interessengruppen,
 
-2.
+2. Begleiten und Unterstützen in den Phasen des Change-Managements,
 
-3.
+3. Entwickeln einer Vorgehensweise zur Veränderung von Prozessen und Strukturen,
 
-4.
+4. Auswählen geeigneter Methoden zur Veränderung von Organisationsstrukturen,
 
-5.
+5. Fördern der Veränderungsbereitschaft der Mitarbeiterinnen und Mitarbeiter und konstruktives Umgehen mit Widerständen durch Kommunikation und Information.
 
 (9) Im Handlungsbereich „Mitarbeiterführung“ soll anhand des Verständnisses von Kommunikations- und Führungstheorien die Fähigkeit nachgewiesen werden, Personalführungsprozesse im direkten Kontakt mit Mitarbeitern gestalten zu können. Im Besonderen soll dargelegt werden, wie die Führungsrolle und die Führungsfunktionen unter Berücksichtigung von Gleichstellung und Gender Mainstreaming verantwortlich wahrgenommen werden können. Dabei soll selbstreflektiertes, kooperatives und zielorientiertes Handeln in der Beziehung zur Mitarbeiterin oder zum Mitarbeiter sichtbar werden. Des Weiteren soll die Berufsausbildung geplant und durchgeführt werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Planen von Personalentwicklungsmaßnahmen für Mitarbeiterinnen und Mitarbeiter,
 
-2.
+2. Auszubildende anleiten und zielorientiert führen und im Lernprozess unterstützen,
 
-3.
+3. Umsetzen von Führungsmodellen, -konzepten und -techniken und mitarbeiterorientiert Einfluss nehmen,
 
-4.
+4. Anwenden von Führungsinstrumenten,
 
-5.
+5. Kommunizieren und Präsentieren von Sachverhalten entsprechend den Adressaten und Informationen angemessen weitergeben sowie Besprechungen ergebnisorientiert leiten und moderieren und
 
-6.
+6. Entwickeln und nachhaltiges Beeinflussen der Gruppendynamik und Kooperation in einer Organisationseinheit durch Teamführung.
 
 (10) Im Handlungsbereich „Personalmanagement“ soll die Fähigkeit nachgewiesen werden, das Personal in der eigenen Organisationseinheit vor dem Hintergrund des gesamtorganisatorischen Zusammenhangs und unter Berücksichtigung von Gleichstellung und Gender Mainstreaming adäquat einsetzen zu können. Es soll dargelegt werden, wie über Managementfunktionen zielorientiert Einfluss genommen wird, und dass die strukturellen Bedingungen der Personalauswahl, -beschaffung, -planung und -entwicklung gekannt und genutzt werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1.
+1. Einsetzen der Instrumente des Personalmanagements im Führungshandeln sowie die Einbeziehung von Dritten beschreiben,
 
-2.
+2. Planen des Personalbedarfs, der Ressourcen und der Arbeitsverteilung unter Berücksichtigung von Aufgaben und Strukturen und Anpassen im Rahmen der gesamtorganisatorischen Möglichkeiten,
 
-3.
+3. Ausüben personalwirtschaftlicher Kontrolle und Steuerung in der eigenen Arbeitseinheit.
 
 ### § 5 — Befreiung von einzelnen Prüfungsbestandteilen
 
@@ -254,11 +256,13 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (4) Im Prüfungsteil „Organisationsaufgaben“ ist die schriftliche Prüfungsleistung in der handlungsbereichsübergreifenden Aufgabenstellung nach § 3 Absatz 10 zu bewerten.
 
-(5) Im Prüfungsteil „Personalaufgaben“ sind als mündliche Prüfungsleistungen zu bewerten: Aus den einzelnen Bewertungen wird als zusammengefasste Bewertung des Prüfungsteils das arithmetische Mittel berechnet.
+(5) Im Prüfungsteil „Personalaufgaben“ sind als mündliche Prüfungsleistungen zu bewerten:
 
-1.
+1. die Präsentation nach § 3 Absatz 13 und
 
-2.
+2. das Fachgespräch nach § 3 Absatz 15.
+
+Aus den einzelnen Bewertungen wird als zusammengefasste Bewertung des Prüfungsteils das arithmetische Mittel berechnet.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -268,21 +272,23 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (2) Ist die Prüfung bestanden, werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
-1.
+1. die Bewertung für den Prüfungsteil „Sachaufgaben in allgemeinen Leistungsprozessen“,
 
-2.
+2. die Bewertung für den Prüfungsteil „Sachaufgaben in besonderen Leistungsprozessen“ sowie
 
-3.
+3. die zusammengefasste Bewertung für den Prüfungsteil „Personalaufgaben“.
 
-(3) Für die Bildung einer Gesamtnote ist als Gesamtpunktzahl das gewichtete arithmetische Mittel zu berechnen. Dabei werden die Bewertungen wie folgt gewichtet: Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
+(3) Für die Bildung einer Gesamtnote ist als Gesamtpunktzahl das gewichtete arithmetische Mittel zu berechnen. Dabei werden die Bewertungen wie folgt gewichtet:
 
-1.
+1. die Bewertung für den Prüfungsteil „Sachaufgaben in allgemeinen Leistungsprozessen“ mit 30 Prozent,
 
-2.
+2. die Bewertung für den Prüfungsteil „Sachaufgaben in besonderen Leistungsprozessen“ mit 40 Prozent,
 
-3.
+3. die Bewertung für den Prüfungsteil „Organisationsaufgaben“ mit 15 Prozent und
 
-4.
+4. die Bewertung für den Prüfungsteil „Personalaufgaben“ mit 15 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -294,9 +300,9 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (3) Die Zeugnisse können zusätzliche nicht amtliche Bemerkungen zur Information (Bemerkungen) enthalten, insbesondere
 
-1.
+1. über den erworbenen Abschluss oder
 
-2.
+2. auf Antrag der geprüften Person über während oder anlässlich der Fortbildung erworbene besondere oder zusätzliche Fertigkeiten, Kenntnisse und Fähigkeiten.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -336,72 +342,130 @@ Diese Verordnung tritt am 1. März 2013 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 6 und 7)
+### Anlage 1 — (zu den §§ 6 und 7) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2373 - 2374)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 8)
+### Anlage 2 — (zu § 8) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2374 - 2375)
 
 Teil A – Zeugnis ohne Prüfungsergebnisse:
 
-1.
+1. Bezeichnung der ausstellenden Behörde,
 
-2.
+2. Name und Geburtsdatum der geprüften Person,
 
-3.
+3. Datum des Bestehens der Prüfung,
 
-4.
+4. Bezeichnung des erworbenen Fortbildungsabschlusses nach § 1 Absatz 3,
 
-5.
+5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
-6.
+6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
 Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 
-1.
+1. Benennung des Prüfungsteils „Sachaufgaben in allgemeinen Leistungsprozessen“ und Bewertung mit Punkten, Benennung der Handlungsbereiche und jeweils Bewertung mit Punkten
 
-a)
+a) Versicherungsverhältnisse und Beitragszahlungen nach dem Sozialgesetzbuch,
 
-b)
+b) System der sozialen Sicherung und
 
-c)
+c) Sozialverwaltungsverfahren,
 
-2.
+2. Benennung des Prüfungsteils „Sachaufgaben in besonderen Leistungsprozessen“ und Bewertung mit Punkten, Benennung der Handlungsbereiche und jeweils Bewertung mit Punkten
 
-a)
+a) Leistungen in der gesetzlichen Rentenversicherung oder
 
-b)
+b) Leistungen in der knappschaftlichen Sozialversicherung,
 
-3.
+3. Benennung des Prüfungsteils „Organisationsaufgaben“ und Bewertung mit Punkten, Benennung der Handlungsbereiche
 
-a)
+a) Betriebswirtschaftliches Management in der öffentlichen Verwaltung,
 
-b)
+b) Kundenmanagement,
 
-c)
+c) Veränderungsmanagement,
 
-4.
+4. Benennung des Prüfungsteils „Personalaufgaben“ und Bewertung mit Punkten, Benennung der Handlungsbereiche
 
-a)
+a) Mitarbeiterführung,
 
-b)
+b) Personalmanagement,
 
-5.
+5. Benennung und Bewertung mit Punkten von
 
-a)
+a) Präsentation und
 
-b)
+b) Fachgespräch,
 
-6.
+6. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 
-7.
+7. die Gesamtnote als Dezimalzahl,
 
-8.
+8. die Gesamtnote in Worten,
 
-9.
+9. Befreiungen nach § 5,
 
-10.
+10. Bescheinigung der Befreiung vom schriftlichen Teil der Prüfung nach der Ausbilder-Eignungsverordnung nach § 10.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)

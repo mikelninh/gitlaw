@@ -1,6 +1,4 @@
-# Gesetz zur Änderung von örtlichen Zuständigkeiten der
-Landesversicherungsanstalten in Niedersachsen und zur Änderung des
-Bundesversorgungsgesetzes
+# Gesetz zur Änderung von örtlichen Zuständigkeiten der Landesversicherungsanstalten in Niedersachsen und zur Änderung des Bundesversorgungsgesetzes
 
 **Abkürzung:** LVANDZustÄndG
 **Ausfertigungsdatum:** 1979-01-19
@@ -19,7 +17,11 @@ Im Land Niedersachsen sind örtlich zuständig:
 
 2. die Landesversicherungsanstalt Oldenburg-Bremen für den Regierungsbezirk Weser-Ems mit Ausnahme der Landkreise Aurich, Emsland, Grafschaft Bentheim, Leer, Osnabrück und der kreisfreien Städte Emden und Osnabrück,
 
-3. die Landesversicherungsanstalt Hannover für die Regierungsbezirke Hannover und Lüneburg unda)die Landkreise Aurich, Emsland, Gifhorn, Göttingen, Grafschaft Bentheim, Leer, Northeim, Osnabrück, Osterode am Harz und b)die kreisfreien Städte Emden, Osnabrück und Wolfsburg. die Landkreise Aurich, Emsland, Gifhorn, Göttingen, Grafschaft Bentheim, Leer, Northeim, Osnabrück, Osterode am Harz und die kreisfreien Städte Emden, Osnabrück und Wolfsburg.
+3. die Landesversicherungsanstalt Hannover für die Regierungsbezirke Hannover und Lüneburg und
+
+a) die Landkreise Aurich, Emsland, Gifhorn, Göttingen, Grafschaft Bentheim, Leer, Northeim, Osnabrück, Osterode am Harz und
+
+b) die kreisfreien Städte Emden, Osnabrück und Wolfsburg.
 
 ### § 2
 

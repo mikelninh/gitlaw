@@ -54,6 +54,8 @@ Bestehen für in der Partnerschaft ausgeübte Berufe Berufskammern, so soll das 
 
 4. die Eröffnung, Einstellung und Aufhebung des Insolvenzverfahrens sowie die Aufhebung des Eröffnungsbeschlusses; die Bestellung eines vorläufigen Insolvenzverwalters unter den Voraussetzungen des § 32 Abs. 1 Satz 2 Nr. 2 des Handelsgesetzbuchs sowie die Aufhebung einer derartigen Sicherungsmaßnahme; die Anordnung der Eigenverwaltung durch den Schuldner und deren Aufhebung sowie die Anordnung der Zustimmungsbedürftigkeit bestimmter Rechtsgeschäfte des Schuldners nach § 277 der Insolvenzordnung; die Überwachung der Erfüllung eines Insolvenzplans und die Aufhebung der Überwachung
 
+und die sich jeweils darauf beziehenden Änderungen.
+
 (5) In Spalte 5 erfolgt unter a die Angabe des Tages der Eintragung, unter b sonstige Bemerkungen.
 
 (6) Enthält eine Eintragung die Nennung eines in ein öffentliches Register eingetragenen Rechtsträgers, so sind Art und Ort des Registers und die Registernummer dieses Rechtsträgers mit zu vermerken.
@@ -84,17 +86,41 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 2 Abs. 1 und 2)
 
-a) Name
+(Fundstelle: BGBl. I 2001, 3696; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-b) Sitz, Zweigniederlassungen
+| Partnerschaftsregister des Amtsgerichts | Nummer der Partnerschaft: PR |  |  |  |
+| --- | --- | --- | --- | --- |
+| Nummer der Eintragung | a) Name b) Sitz, Zweigniederlassungen c) Gegenstand | a) Allgemeine Vertretungsregelung b) Partner, Vertretungsberechtigte und besondere Vertretungsbefugnis | a) Rechtsform b) Sonstige Rechtsverhältnisse | a) Tag der Eintragung b) Bemerkungen |
+| 1 | 2 | 3 | 4 | 5 |
+| 1 | a) Müller und Partner, Rechtsanwälte und Steuerberater b) München c) Ausübung rechtsanwaltlicher und steuerberatender Tätigkeit | a) Jeder Partner ist zur Vertretung der Partnerschaft berechtigt. b) Müller, Peter, Rechtsanwalt, Starnberg, geb. 1. Januar 1966; Schmidt, Christian, Steuerberater, München, geb. 12. Mai 1967; Dr. Mittler, Gabriele, Rechtsanwältin, Dachau, geb. 25. April 1968 | a) Partnerschaft | a) 28. Juli 2001 Röcken |
+| 2 |  | b) Jung, Ute, Rechtsanwältin, Augsburg, geb. 15. Oktober 1965. Ute Jung ist als Partnerin in die Partnerschaft eingetreten. *) Ute Jung ist nur gemeinsam mit Peter Müller oder Christian Schmidt vertretungsberechtigt. |  | a) 10. Oktober 2001 Schirmer |
+| 3 |  | b) Jung, Ute, ist nun einzelvertretungsberechtigt. *) |  | a) 1. Januar 2002 Schirmer |
+| 4 | b) In Augsburg ist eine Zweigniederlassung (Amtsgericht Augsburg, PR 345) errichtet. |  |  | a) 5. Februar 2002 Schirmer |
+| 5 | a) Müller, Schmidt und Partner, Rechtsanwälte und Steuerberater |  | b) der Name der Partnerschaft ist geändert. *) | a) 18. Oktober 2002 Schirmer |
+| 6 |  | a) Die Liquidatoren sind nur gemeinsam zur Vertretung der Partnerschaft berechtigt. b) Liquidatoren: Schmidt, Christian, Steuerberater, München, geb. 12. Mai 1967; Jung, Ute, Rechtsanwältin, Augsburg, geb. 15. Oktober 1965 | b) Die Partnerschaft ist aufgelöst. | a) 10. Januar 2003 M. Schmidt |
+| 7 |  |  | b) Der Name der Partnerschaft ist erloschen. ++) | a) 30. April 2003 Scholz |
 
-c) Gegenstand
+Anmerkung: Die Kopfzeile und die Spaltenüberschriften müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein.
+
+*) Als nicht in den aktuellen Ausdruck aufzunehmen kenntlich gemacht gemäß § 1 der Partnerschaftsregisterverordnung i. V. m. § 16a der Handelsregisterverordnung.
+
+++) Die Durchkreuzung oder die auf sonstige Weise erfolgte Kenntlichmachung des Registerblattes als gegenstandslos ist hier weggelassen.
 
 ### Anlage 2 — (zu § 2 Abs. 2)
 
+(Fundstelle des Originaltextes: BGBl. I 2001, 3697)
+
+Partnerschaftsregister des Amtsgerichts Nummer der Partnerschaft: PR Wiedergabe des aktuellen Registerinhalts ------------------------------------------------------------------------------- 1. Anzahl der bisherigen Eintragungen: 2. a) Name: b) Sitz, Zweigniederlassungen: c) Gegenstand: 3. a) Allgemeine Vertretungsregelung: b) Partner, Vertretungsberechtigte und besondere Vertretungsbefugnis: 4. a) Rechtsform: b) Sonstige Rechtsverhältnisse: 5. Tag der letzten Eintragung: ----- Anmerkung: Die beiden Kopfzeilen müssen beim Abruf der Registerdaten auf dem Bildschirm stets sichtbar sein.
+
 ### Anlage 3 — (zu § 2 Abs. 2)
 
-### Anlage 4 — (zu § 7)
+(Fundstelle: BGBl. I 1995, 812)
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 4 — (zu § 7) Muster für Registerbekanntmachungen
+
+(Fundstelle: BGBl. I 2021, 3348)
 
 [Bezeichnung des zuständigen Gerichts],
 
@@ -103,5 +129,7 @@ Aktenzeichen: [Registernummer]
 [Anlass der Bekanntmachung]
 
 [ggf. Datum der Eintragung]
+
+[Registernummer], [Name], [Sitz], [Inhalt der Bekanntmachung]
 
 Tag der Registerbekanntmachung: [Datum].

@@ -2,7 +2,8 @@
 
 **Abkürzung:** DEÜV
 **Ausfertigungsdatum:** 1998-02-10
-**Stand:** Neugefasst durch Bek. v. 23.1.2006 I 152;
+**Stand:** Zuletzt geändert durch Art. 11 Abs. 16 G v. 16.4.2026 I Nr. 107
+**Hinweis:** Neugefasst durch Bek. v. 23.1.2006 I 152;
 
 ---
 
@@ -22,6 +23,10 @@ Meldungen sind zu erstatten von
 
 3. Zahlstellen,
 
+4. dem Bundesministerium der Verteidigung oder den von ihm bestimmten Stellen und dem Bundesamt für Familie und zivilgesellschaftliche Aufgaben,
+
+5. den Leistungsträgern.
+
 ### § 3 — Zu meldender Personenkreis
 
 Meldungen sind zu erstatten für
@@ -37,6 +42,8 @@ Meldungen sind zu erstatten für
 5. Bezieher von Entgeltersatzleistungen oder von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch,
 
 6. Wehr- und Zivildienstleistende.
+
+Den Beschäftigten stehen Personen gleich, für die ein anderer wie ein Arbeitgeber Beiträge auf Grund gesetzlicher Vorschriften zahlt.
 
 ### § 4 — (weggefallen)
 
@@ -244,8 +251,7 @@ Der Beitragsnachweis nach § 28f Abs. 3 Satz 1 des Vierten Buches Sozialgesetzbu
 
 (4) (weggefallen)
 
-## Sechster Abschnitt: Übernahme und Weiterleitung
-der Meldungen durch die Sozialversicherungsträger
+## Sechster Abschnitt: Übernahme und Weiterleitung der Meldungen durch die Sozialversicherungsträger
 
 ### § 32 — (weggefallen)
 
@@ -332,6 +338,8 @@ Das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle hat die
 1. die der Leistung zugrunde liegenden beitragspflichtigen Einnahmen nach § 166 Absatz 1 Nummer 1 Buchstabe c des Sechsten Buches Sozialgesetzbuch anzugeben und
 
 2. Übergangsgebührnisse, die nach Dienstzeiten im Beitrittsgebiet gewährt werden, bis zum 31. Dezember 2024 besonders zu kennzeichnen.
+
+§ 5 Absatz 1, 3 und 4 sowie § 38 Absatz 2 Satz 1 und Absatz 4 gelten entsprechend.
 
 ## Achter Abschnitt: Ordnungswidrigkeiten
 

@@ -3,6 +3,7 @@
 **Abkürzung:** APMAG
 **Ausfertigungsdatum:** 1998-07-06
 **Stand:** Zuletzt geändert durch Art. 27 V v. 31.8.2015 I 1474
+**Hinweis:** G in Kraft gem. Art. 3 Abs. 1 Satz 2 dieses G iVm Bek. v. 20.11.1998 II 3004 mWv 1.3.1999
 
 ---
 
@@ -45,6 +46,8 @@ Im Sinne dieses Gesetzes bedeuten:
 6. Standortbestimmungen, Messungen, Kartierungen, Aufnahmen oder Beobachtungen unter Nutzung der zugelassenen Ausrüstung vorzunehmen,
 
 7. Proben zu entnehmen und zu analysieren.
+
+Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird in den Fällen des Satzes 1 Nr. 2 und 3 eingeschränkt. Die richterliche Anordnung nach Satz 1 Nr. 3 ergeht durch das Landgericht, in dessen Bezirk die Durchsuchung erfolgen soll. Für das Verfahren gelten die Vorschriften des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechend.
 
 (2) Eine Person, die nach Absatz 1 Satz 1 Nr. 5 Fragen zu beantworten hat, kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Sie ist über das Recht zur Verweigerung der Aussage zu belehren.
 
@@ -94,6 +97,10 @@ Die Bundesregierung regelt durch Rechtsverordnung mit Zustimmung des Bundesrates
 
 1. die ihm nach Absatz 1 übermittelten Daten an den Generalsekretär der Vereinten Nationen übermitteln, soweit dies zur Erfüllung der Verpflichtungen aus dem Übereinkommen erforderlich ist,
 
-2. die ihm vom Generalsekretär der Vereinten Nationen mitgeteilten Daten, einschließlich personenbezogener Daten, an andere Behörden übermitteln, soweit dies erforderlich ist,a)um diesen im Rahmen ihrer Zuständigkeit die Überprüfung der Einhaltung des Übereinkommens durch die Vertragsstaaten zu ermöglichen oderb)zur Verfolgung von Straftaten von erheblicher Bedeutung. um diesen im Rahmen ihrer Zuständigkeit die Überprüfung der Einhaltung des Übereinkommens durch die Vertragsstaaten zu ermöglichen oder zur Verfolgung von Straftaten von erheblicher Bedeutung.
+2. die ihm vom Generalsekretär der Vereinten Nationen mitgeteilten Daten, einschließlich personenbezogener Daten, an andere Behörden übermitteln, soweit dies erforderlich ist,
+
+a) um diesen im Rahmen ihrer Zuständigkeit die Überprüfung der Einhaltung des Übereinkommens durch die Vertragsstaaten zu ermöglichen oder
+
+b) zur Verfolgung von Straftaten von erheblicher Bedeutung.
 
 (6) Die in den Absätzen 1 bis 3 genannten Behörden dürfen die übermittelten Daten nur für den Zweck verwenden, zu dem sie übermittelt worden sind. Sie haben die im Übereinkommen enthaltenen Bestimmungen zum Schutz vertraulicher Daten einzuhalten. Eine Verwendung für andere Zwecke ist zulässig, soweit die Daten auch dafür hätten übermittelt werden dürfen.

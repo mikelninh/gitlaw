@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Holzbildhauer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Holzbildhauer-Handwerk
 
 **Abkürzung:** HolzbhMstrV
 **Ausfertigungsdatum:** 1987-04-10
@@ -88,11 +86,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 27. Instandhalten von Maschinen, Geräten und Werkzeugen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen
-I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -128,21 +124,57 @@ Prüfung
 
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden sechs Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik: Berechnena)des Materials, des Gewichts, des Verschnitts, der Kräfte und der Hebel, b)der Fundamente, der Verdübelungen und der Verankerungen; des Materials, des Gewichts, des Verschnitts, der Kräfte und der Hebel, der Fundamente, der Verdübelungen und der Verankerungen;
+1. Technische Mathematik:
 
-2. Fachzeichnen:a)Anfertigen von Skizzen, b)Anfertigen und Auswerten von Zeichnungen sowie von Versetz- und Verlegeplänen; Anfertigen von Skizzen, Anfertigen und Auswerten von Zeichnungen sowie von Versetz- und Verlegeplänen;
+Berechnen
 
-3. Fachtechnologie:a)physikalische und chemische Eigenschaften von Holz, Stein, Metall und Kunststoff, b)Lagern, Trocknen und Verleimen von Holz, c)Oberflächenbehandlung, d)Funktionsweise der berufsbezogenen Maschinen und Geräte, e)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, f)Vorschriften des Umwelt-, insbesondere des Immissionsschutzes sowie die jeweils hierzu geltenden VDI-Richtlinien, die Vorschriften der Bauaufsicht, die Verdingungsordnung für Bauleistungen, die Gerüstordnung und die jeweils geltenden DIN-Normen; physikalische und chemische Eigenschaften von Holz, Stein, Metall und Kunststoff, Lagern, Trocknen und Verleimen von Holz, Oberflächenbehandlung, Funktionsweise der berufsbezogenen Maschinen und Geräte, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, Vorschriften des Umwelt-, insbesondere des Immissionsschutzes sowie die jeweils hierzu geltenden VDI-Richtlinien, die Vorschriften der Bauaufsicht, die Verdingungsordnung für Bauleistungen, die Gerüstordnung und die jeweils geltenden DIN-Normen;
+a) des Materials, des Gewichts, des Verschnitts, der Kräfte und der Hebel,
 
-4. Gestaltung und Formgebung:a)Entwurfslehre, b)Schriftarten, c)figürliches und ornamentales Gestalten, d)Kunstgeschichte und Stilkunde, e)Formgebung und Farbenlehre; Entwurfslehre, Schriftarten, figürliches und ornamentales Gestalten, Kunstgeschichte und Stilkunde, Formgebung und Farbenlehre;
+b) der Fundamente, der Verdübelungen und der Verankerungen;
 
-5. Werkstoffkunde: Arten, Eigenschaften, Verarbeitung, Herstellung und Verwendung der Werk- und Hilfsstoffe, insbesondere der Holzarten sowie der natürlichen und künstlichen Steine, Metalle, Kunststoffe, Bindemittel, Zuschläge sowie Isolier- und Dämmstoffe;
+2. Fachzeichnen:
 
-6. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren und Berechnung für die Angebotskalkulation.
+a) Anfertigen von Skizzen,
+
+b) Anfertigen und Auswerten von Zeichnungen sowie von Versetz- und Verlegeplänen;
+
+3. Fachtechnologie:
+
+a) physikalische und chemische Eigenschaften von Holz, Stein, Metall und Kunststoff,
+
+b) Lagern, Trocknen und Verleimen von Holz,
+
+c) Oberflächenbehandlung,
+
+d) Funktionsweise der berufsbezogenen Maschinen und Geräte,
+
+e) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+f) Vorschriften des Umwelt-, insbesondere des Immissionsschutzes sowie die jeweils hierzu geltenden VDI-Richtlinien, die Vorschriften der Bauaufsicht, die Verdingungsordnung für Bauleistungen, die Gerüstordnung und die jeweils geltenden DIN-Normen;
+
+4. Gestaltung und Formgebung:
+
+a) Entwurfslehre,
+
+b) Schriftarten,
+
+c) figürliches und ornamentales Gestalten,
+
+d) Kunstgeschichte und Stilkunde,
+
+e) Formgebung und Farbenlehre;
+
+5. Werkstoffkunde:
+
+Arten, Eigenschaften, Verarbeitung, Herstellung und Verwendung der Werk- und Hilfsstoffe, insbesondere der Holzarten sowie der natürlichen und künstlichen Steine, Metalle, Kunststoffe, Bindemittel, Zuschläge sowie Isolier- und Dämmstoffe;
+
+6. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren und Berechnung für die Angebotskalkulation.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 
@@ -173,3 +205,5 @@ Die bei Inkrafttreten dieser Verordnung laufenden Prüfungsverfahren werden nach
 (2) Auf Grund des § 122 der Handwerksordnung weiter anzuwendende Vorschriften sind, soweit sie Gegenstände dieser Verordnung regeln, nicht mehr anzuwenden.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

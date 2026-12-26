@@ -8,14 +8,101 @@
 
 ### Inhaltsübersicht
 
+| Erster Teil | Ergänzung und Änderung des Sozialgesetzbuchs |
+| --- | --- |
+| Artikel 1 | Sozialgesetzbuch (SGB) |
+|  | Fünftes Buch (V) |
+|  | Gesetzliche Krankenversicherung |
+| Artikel 2 | Änderung des Ersten Buches Sozialgesetzbuch |
+| Artikel 3 | Änderung des Vierten Buches Sozialgesetzbuch |
+| Artikel 4 | Änderung des Zehnten Buches Sozialgesetzbuch |
+| Zweiter Teil | Änderung weiterer Gesetze |
+| Artikel 5 | Reichsversicherungsordnung |
+| Artikel 6 | Gesetz über die Krankenversicherung der Landwirte |
+| Artikel 7 | Angestelltenversicherungsgesetz |
+| Artikel 8 | Zweites Gesetz über die Krankenversicherung der Landwirte (KVLG 1989) |
+| Artikel 9 | Reichsknappschaftsgesetz |
+| Artikel 10 | Gesetz über die Sozialversicherung Behinderter |
+| Artikel 11 | Künstlersozialversicherungsgesetz |
+| Artikel 12 | Handwerkerversicherungsgesetz |
+| Artikel 13 | Gesetz über die Verwaltung der Mittel der Träger der Krankenversicherung |
+| Artikel 14 | Arbeiterrentenversicherungs-Neuregelungsgesetz |
+| Artikel 15 | Angestelltenversicherungs-Neuregelungsgesetz |
+| Artikel 16 | Knappschaftsrentenversicherungs-Neuregelungsgesetz |
+| Artikel 17 | Gesetz über Kassenarztrecht |
+| Artikel 18 | Zulassungsordnung für Kassenärzte |
+| Artikel 19 | Zulassungsordnung für Kassenzahnärzte |
+| Artikel 20 | Schiedsamtsordnung |
+| Artikel 21 | KV-Pauschalbeitragsverordnung |
+| Artikel 22 | Krankenhausfinanzierungsgesetz |
+| Artikel 23 | Bundespflegesatzverordnung |
+| Artikel 24 | Apothekenbetriebsordnung |
+| Artikel 25 | Gesetz über den Aufbau der Sozialversicherung |
+| Artikel 26 | Dritte Verordnung zum Aufbau der Sozialversicherung (Gemeinschaftsaufgaben) |
+| Artikel 27 | Selbstverwaltungs- und Krankenversicherungsangleichungsgesetz Berlin |
+| Artikel 28 | Sozialversicherungs-Angleichungsgesetz Saar |
+| Artikel 29 | Selbstverwaltungsgesetz |
+| Artikel 30 | Siebentes Gesetz zur Änderung des Selbstverwaltungsgesetzes |
+| Artikel 31 | Sozialversicherungsabkommen |
+| Artikel 32 | Sozialgerichtsgesetz |
+| Artikel 33 | Bundesausbildungsförderungsgesetz |
+| Artikel 34 | Arbeitsförderungsgesetz |
+| Artikel 35 | Vorruhestandsgesetz |
+| Artikel 36 | Arbeitssicherstellungsgesetz |
+| Artikel 37 | Bundesversorgungsgesetz |
+| Artikel 38 | Bundesvertriebenengesetz |
+| Artikel 39 | Heimkehrergesetz |
+| Artikel 40 | Häftlingshilfegesetz |
+| Artikel 41 | Gesetz über die Angleichung der Leistungen zur Rehabilitation |
+| Artikel 42 | Bundessozialhilfegesetz |
+| Artikel 43 | Soldatenversorgungsgesetz |
+| Artikel 44 | Zivildienstgesetz |
+| Artikel 45 | Bundesärzteordnung |
+| Artikel 46 | Viertes Gesetz zur Änderung der Bundesärzteordnung |
+| Artikel 47 | Approbationsordnung für Ärzte |
+| Artikel 48 | Fünfte Verordnung zur Änderung der Approbationsordnung für Ärzte |
+| Artikel 49 | Gesetz über die Zulassung von nach § 19 des Zahnheilkundegesetzes berechtigten Personen zur Behandlung der Versicherten in der gesetzlichen Krankenversicherung |
+| Artikel 50 | Zweites Gesetz zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern |
+| Artikel 51 | Strafvollzugsgesetz |
+| Artikel 52 | Mutterschutzgesetz |
+| Artikel 53 | Seemannsgesetz |
+| Artikel 54 | Lohnfortzahlungsgesetz |
+| Artikel 55 | Rückkehr zum einheitlichen Verordnungsrang |
+| Dritter Teil | Überleitungs- und Schlußvorschriften |
+| Erster Abschnitt Überleitungsvorschriften |  |
+| Artikel 56 | Krankenversicherung der Rentner und der Studenten |
+| Artikel 57 | Befreiung von der Versicherungspflicht für Ärzte im Praktikum |
+| Artikel 58 | Berücksichtigung von Krankengeldleistungen im Finanzausgleich der Krankenversicherung der Rentner |
+| Artikel 59 | Freiwillige Versicherung |
+| Artikel 60 | Kieferorthopädische Behandlung und Versorgung mit Zahnersatz |
+| Artikel 61 | Kostenerstattung |
+| Artikel 62 | Leistungsausschluß für Familienversicherte |
+| Artikel 63 | Kostenerstattung durch die Träger der gesetzlichen Unfallversicherung |
+| Artikel 64 | Beteiligte Ärzte und Zahnärzte als Mitglieder der Kassenärztlichen Vereinigungen |
+| Artikel 65 | Umwandlung von Beteiligungen in Ermächtigungen |
+| Artikel 66 | Vertragsärzte |
+| Artikel 67 | Medizinisch-technische Großgeräte |
+| Artikel 68 | Dienstordnung |
+| Artikel 69 | Landesverbände der Krankenkassen |
+| Artikel 70 | Regionale Kassenverbände |
+| Artikel 71 | Beitragssatz für Studenten und Praktikanten |
+| Artikel 72 | Rücklagenbildung bei der Bundesknappschaft |
+| Artikel 73 | Vertrauensärztliche Dienste bei den Landesversicherungsanstalten |
+| Artikel 74 | Übergang der Prüfdienste bei den Landesversicherungsanstalten auf die Länder |
+| Artikel 75 | Betrieb von Vorsorge- oder Rehabilitationseinrichtungen der gesetzlichen Krankenversicherung durch Landesversicherungsanstalten |
+| Artikel 76 | Fortführung des Institutionskennzeichens |
+| Artikel 77 | Verweisungen und Bezeichnungen in anderen Vorschriften |
+| Zweiter Abschnitt Schlußvorschriften |  |
+| Artikel 78 | Berlin-Klausel |
+| Artikel 79 | Inkrafttreten, Außerkrafttreten |
+
 ### Eingangsformel
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Teil: Ergänzung und Änderung des
-Sozialgesetzbuchs
+## Erster Teil: Ergänzung und Änderung des Sozialgesetzbuchs
 
-### Art 1 — Sozialgesetzbuch (SGB)
+### Art 1 — Sozialgesetzbuch (SGB) Fünftes Buch (V) Gesetzliche Krankenversicherung
 
 -
 
@@ -27,8 +114,7 @@ Sozialgesetzbuchs
 
 ### (XXXX) Art 5 bis 7
 
-### Art 8 — Zweites Gesetz über die Krankenversicherung der Landwirte
-(KVLG 1989)
+### Art 8 — Zweites Gesetz über die Krankenversicherung der Landwirte (KVLG 1989)
 
 -
 
@@ -60,13 +146,11 @@ Die auf den Artikeln 18 bis 21, 23, 24, 26, 47 und 48 beruhenden Teile der dort 
 
 > Art. 56 Abs. 3 Halbsatz 1: Nach Maßgabe der Entscheidungsformel mit Art. 2 Abs. 1 des GG unvereinbar und nichtig gem. BVerfGE v. 15.3.2000 I 1300, - 1 BvL 16/96 -,- 1 BvL 17/96 -, - 1 BvL 18/96 -, - 1 BvL 19/96 -, - 1 BvL 20/96 -, - 1 BvL 18/97 -
 
-### Art 57 — Befreiung von der Versicherungspflicht für Ärzte im
-Praktikum
+### Art 57 — Befreiung von der Versicherungspflicht für Ärzte im Praktikum
 
 Personen, die durch die Beschäftigung als Arzt im Praktikum am 31. Dezember 1988 versicherungspflichtig sind, werden auf Antrag von der Versicherungspflicht befreit. Der Antrag ist bis zum 31. März 1989 bei der Krankenkasse zu stellen. § 8 Abs. 2 Satz 2 und 3 des Fünften Buches Sozialgesetzbuch gilt entsprechend.
 
-### Art 58 — Berücksichtigung von Krankengeldleistungen im Finanzausgleich
-der Krankenversicherung der Rentner
+### Art 58 — Berücksichtigung von Krankengeldleistungen im Finanzausgleich der Krankenversicherung der Rentner
 
 (1) Zu den ausgleichsfähigen Leistungsaufwendungen nach § 393b Abs. 1 der Reichsversicherungsordnung in der bis zum 31. Dezember 1988 geltenden Fassung gehört nicht das Krankengeld für Bezugszeiträume vor dem 1. Januar 1984, es sei denn, das Krankengeld wurde wegen Ausfalls von Arbeitseinkommen im Sinne des § 180 Abs. 5 Nr. 3 der Reichsversicherungsordnung in der bis zum 31. Dezember 1988 geltenden Fassung geleistet.
 
@@ -84,8 +168,7 @@ der Krankenversicherung der Rentner
 
 (2) Der Beitritt ist der Krankenkasse in den Fällen des Absatzes 1 Nr. 1 und 2 spätestens bis zum 31. März 1989 schriftlich anzuzeigen; die Mitgliedschaft beginnt am 1. Januar 1989. In den Fällen des Absatzes 1 Nr. 3 ist der Krankenkasse der Beitritt spätestens bis zum 30. Juni 1989 schriftlich anzuzeigen; die Mitgliedschaft beginnt in diesen Fällen mit dem Tag des Beitritts.
 
-### Art 60 — Kieferorthopädische Behandlung und Versorgung mit
-Zahnersatz
+### Art 60 — Kieferorthopädische Behandlung und Versorgung mit Zahnersatz
 
 Versicherte, deren zahnärztliche Behandlung zur Versorgung mit Zahnersatz oder Zahnkronen oder deren kieferorthopädische Behandlung vor dem 1. Januar 1989 begonnen hat, haben Anspruch nach den am 31. Dezember 1988 geltenden Rechtsvorschriften, wenn die Krankenkasse vor dem 27. April 1988 über den Anspruch bereits schriftlich entschieden hat.
 
@@ -97,8 +180,7 @@ Versicherte, deren zahnärztliche Behandlung zur Versorgung mit Zahnersatz oder 
 
 Bis zum 31. Dezember 1990 haben die nach § 10 des Fünften Buches Sozialgesetzbuch Versicherten aus dieser Versicherung keinen Anspruch auf Leistungen, die als Folge eines Arbeitsunfalls oder einer Berufskrankheit im Sinne der gesetzlichen Unfallversicherung zu erbringen sind.
 
-### Art 63 — Kostenerstattung durch die Träger der gesetzlichen
-Unfallversicherung
+### Art 63 — Kostenerstattung durch die Träger der gesetzlichen Unfallversicherung
 
 (1) Die Träger der gesetzlichen Unfallversicherung haben den Krankenkassen die Kosten zu erstatten, die über den 31. Dezember 1988 hinaus für Krankheiten aufgewandt werden, die Folge eines Arbeitsunfalls oder einer Berufskrankheit sind.
 
@@ -108,8 +190,9 @@ Unfallversicherung
 
 2. durch eine von ihnen festzulegende jährliche Gesamtpauschale oder durch eine Gesamtpauschale für den gesamten Zeitraum der Weitergeltung des § 565 Abs. 1 der Reichsversicherungsordnung bis zum 31. Dezember 1990
 
-### Art 64 — Beteiligte Ärzte und Zahnärzte als Mitglieder der
-Kassenärztlichen Vereinigungen
+abgegolten werden. Soweit eine Gesamtpauschale nach Satz 1 Nr. 2 vereinbart wird, sind die von den Trägern der gesetzlichen Unfallversicherung aufzubringenden Ausgleichsanteile an der Pauschale nach dem Verhältnis der Zahl der bei dem jeweiligen Unfallversicherungsträger anzuzeigenden Arbeitsunfälle zu der Zahl der bei allen betroffenen Trägern anzuzeigenden Arbeitsunfälle in den betreffenden Jahren zu berechnen; Arbeitsunfälle der nach § 539 Abs. 1 Nr. 14 Buchstabe a, b oder d der Reichsversicherungsordnung Versicherten sowie Berufskrankheiten bleiben hierbei außer Betracht. Die Spitzenverbände der Krankenkassen verteilen die Gesamtpauschale unter den Krankenkassen nach der Zahl der Mitglieder, für die Kosten nach Absatz 1 aufgewandt worden sind.
+
+### Art 64 — Beteiligte Ärzte und Zahnärzte als Mitglieder der Kassenärztlichen Vereinigungen
 
 Die Mitgliedschaft von Ärzten und Zahnärzten bei den Kassenärztlichen Vereinigungen und Kassenärztlichen Bundesvereinigungen, die nach dem bis zum 31. Dezember 1988 geltenden Recht beteiligt waren, bleibt bis zum Ablauf der auf den 31. Dezember 1988 folgenden Amtsperiode, längstens bis zum 31. Dezember 1992, erhalten.
 
@@ -165,8 +248,7 @@ Die Bundesknappschaft als Träger der knappschaftlichen Krankenversicherung hat 
 
 (9) Der Übergang der Rechte und Pflichten und die Übernahme der Personen nach Absatz 3 und 5 erfolgen mit Ablauf des Monats, in dem die Genehmigung der Satzung des Medizinischen Dienstes durch die jeweils zuständige Aufsichtsbehörde des Landes erteilt wird. Bis zu diesem Zeitpunkt besteht der Vertrauensärztliche Dienst fort und nimmt die Aufgaben des Medizinischen Dienstes nach dem Fünften Buch Sozialgesetzbuch wahr. Bis zum 1. Oktober 1989 hat der Verwaltungsrat die Satzung zu beschließen, den Haushaltsplan festzustellen und den Geschäftsführer zu wählen (§ 280 Abs. 1 Nr. 1, 2 und 6 des Fünften Buches Sozialgesetzbuch).
 
-### Art 74 — Übergang der Prüfdienste bei den Landesversicherungsanstalten
-auf die Länder
+### Art 74 — Übergang der Prüfdienste bei den Landesversicherungsanstalten auf die Länder
 
 (1) Die Rechte und Pflichten der Landesversicherungsanstalten gehen, soweit es sich um die Durchführung von Aufgaben der Prüfung der Geschäfts-, Rechnungs- und Betriebsführung der Krankenkassen handelt, auf die für die Sozialversicherung zuständigen obersten Verwaltungsbehörden der Länder über.
 
@@ -180,8 +262,7 @@ auf die Länder
 
 (6) Soweit die Landesversicherungsanstalten für die Durchführung der Aufgaben der Prüfung der Geschäfts-, Rechnungs- und Betriebsführung der Krankenkassen Mietverträge oder sonstige Vereinbarungen abgeschlossen haben, treten die für die Sozialversicherung zuständigen obersten Verwaltungsbehörden der Länder in die Rechte und Pflichten aus diesen Verträgen oder sonstigen Vereinbarungen ein. Das gleiche gilt für Vereinbarungen, die die gemeinsame Nutzung von Gebäuden und technischen Geräten der Landesversicherungsanstalten für Aufgaben der Rentenversicherung und der Prüfung der Geschäfts-, Rechnungs- und Betriebsführung der Krankenkassen regeln. Die Länder und die Landesversicherungsanstalten können miteinander Abweichendes vereinbaren.
 
-### Art 75 — Betrieb von Vorsorge- oder Rehabilitationseinrichtungen
-der gesetzlichen Krankenversicherung durch Landesversicherungsanstalten
+### Art 75 — Betrieb von Vorsorge- oder Rehabilitationseinrichtungen der gesetzlichen Krankenversicherung durch Landesversicherungsanstalten
 
 (1) Landesversicherungsanstalten, die am 1. Januar 1989 nach den zu diesem Zeitpunkt geltenden Vorschriften über Gemeinschaftsaufgaben der Krankenversicherung Vorsorge- oder Rehabilitationseinrichtungen oder ähnliche Einrichtungen betreiben, dürfen diese als Einrichtungen der gesetzlichen Krankenversicherung längstens bis zum 31. Dezember 1989 weiterbetreiben.
 
@@ -190,6 +271,8 @@ der gesetzlichen Krankenversicherung durch Landesversicherungsanstalten
 1. den Übergang der Einrichtungen auf Krankenkassen oder deren Verbände oder
 
 2. eine anderweitige Verwendung der Einrichtungen, insbesondere ihren Weiterbetrieb als Einrichtungen der gesetzlichen Rentenversicherung,
+
+spätestens zum 1. Januar 1990 regeln. Der Vertrag bedarf der Zustimmung der Krankenkassen, auf die jeweils allein im Durchschnitt der Jahre 1986 bis 1988 mehr als 10 vom Hundert der Berechnungstage der Einrichtung entfallen, soweit er nicht mit diesen Krankenkassen geschlossen wird.
 
 (3) Die auf Krankenkassen oder deren Verbände übergehenden Einrichtungen gelten als Eigeneinrichtungen nach § 140 Abs. 1 des Fünften Buches Sozialgesetzbuch.
 

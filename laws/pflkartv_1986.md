@@ -2,7 +2,8 @@
 
 **Abkürzung:** PflKartV 1986
 **Ausfertigungsdatum:** 1986-01-21
-**Stand:** Neugefasst durch Bek. v. 23.11.2004 I 2918;
+**Stand:** zuletzt geändert durch Art. 2 V v. 13.7.2022 I 1186
+**Hinweis:** Neugefasst durch Bek. v. 23.11.2004 I 2918;
 
 ---
 
@@ -16,15 +17,27 @@ Die Vorschriften dieser Verordnung gelten für Pflanzgut von Kartoffel.
 
 Im Sinne dieser Verordnung sind
 
-1. Kennfarbe: zur Kennzeichnung von Pflanzgut dienende Farbe von Etiketten und Einlegern; die Kennfarbe ist beia)Basispflanzgutweiß,b)Zertifiziertem Pflanzgutblau,c)Vorstufenpflanzgutweiß mit einem von links unten nach rechts oben verlaufenden 5 mm breiten violetten Diagonalstreifen,d)Pflanzgut nicht zugelassener Sorten nach § 3 Absatz 2 des Saatgutverkehrsgesetzesorange;
+1. Kennfarbe: zur Kennzeichnung von Pflanzgut dienende Farbe von Etiketten und Einlegern; die Kennfarbe ist bei
+
+| a) | Basispflanzgut | weiß, |
+| --- | --- | --- |
+| b) | Zertifiziertem Pflanzgut | blau, |
+| c) | Vorstufenpflanzgut | weiß mit einem von links unten nach rechts oben verlaufenden 5 mm breiten violetten Diagonalstreifen, |
+| d) | Pflanzgut nicht zugelassener Sorten nach § 3 Absatz 2 des Saatgutverkehrsgesetzes | orange; |
 
 2. Knollenkrankheiten: an der Kartoffelknolle auftretende Krankheiten außer Viruskrankheiten;
 
 2a. RNQPs: unionsgeregelte Nicht-Quarantäneschädlinge (regulated non-quarantine pests) im Sinne des Artikels 36 der Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates vom 26. Oktober 2016 über Maßnahmen zum Schutz vor Pflanzenschädlingen, zur Änderung der Verordnungen (EU) Nr. 228/2013, (EU) Nr. 652/2014 und (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/EG, 2000/29/EG, 2006/91/EG und 2007/33/EG des Rates (ABl. L 317 vom 23.11.2016, S. 4; L 35 vom 7.2.2020, S. 51), die durch die Verordnung (EU) 2017/625 (ABL. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 322 vom 18.12.2018, S. 85) geändert worden ist, in der jeweils geltenden Fassung;
 
-3. Pflanzgutklasse PBTC: Vorstufenpflanzgutaus Gewebekultur(Pre-Basic TissueCulture);
+3. Pflanzgutklasse PBTC: Vorstufenpflanzgut
 
-4. Pflanzgutklasse PB: Vorstufenpflanzgut(Pre-Basic SeedPotatoes).
+|  | aus Gewebekultur (Pre-Basic Tissue Culture); |  |
+| --- | --- | --- |
+
+4. Pflanzgutklasse PB: Vorstufenpflanzgut
+
+|  | (Pre-Basic Seed Potatoes). |  |
+| --- | --- | --- |
 
 ## Abschnitt 2: Anerkennung von Pflanzgut
 
@@ -32,9 +45,23 @@ Im Sinne dieser Verordnung sind
 
 (1) Vorstufenpflanzgut wird wie folgt in die Klassen PBTC und PB eingeteilt:
 
-1. Vorstufenpflanzgut der Klasse PBTC a)stammt aus Mikrovermehrung,b)wird nur bis zur ersten Generation, die nicht als Feldgeneration zählt, vermehrt undc)darf nicht zu Vorstufenpflanzgut der Klasse PBTC weitervermehrt werden; stammt aus Mikrovermehrung, wird nur bis zur ersten Generation, die nicht als Feldgeneration zählt, vermehrt und darf nicht zu Vorstufenpflanzgut der Klasse PBTC weitervermehrt werden;
+1. Vorstufenpflanzgut der Klasse PBTC
 
-2. Vorstufenpflanzgut der Klasse PB darf erwachsen sein aus a)klonaler Selektion (A-Stamm),b)Vorstufenpflanzgut der Klasse PBTC oderc)Vorstufenpflanzgut der Klasse PB. klonaler Selektion (A-Stamm), Vorstufenpflanzgut der Klasse PBTC oder Vorstufenpflanzgut der Klasse PB.
+a) stammt aus Mikrovermehrung,
+
+b) wird nur bis zur ersten Generation, die nicht als Feldgeneration zählt, vermehrt und
+
+c) darf nicht zu Vorstufenpflanzgut der Klasse PBTC weitervermehrt werden;
+
+2. Vorstufenpflanzgut der Klasse PB darf erwachsen sein aus
+
+a) klonaler Selektion (A-Stamm),
+
+b) Vorstufenpflanzgut der Klasse PBTC oder
+
+c) Vorstufenpflanzgut der Klasse PB.
+
+Die Anzahl der Feldgenerationen ist für Vorstufenpflanzgut der Klasse PB auf vier begrenzt. Ist die Feldgeneration nicht auf dem Etikett angegeben und der zuständigen Anerkennungsstelle nicht bekannt, wird das Pflanzgut der vierten Feldgeneration zugerechnet und darf nicht zu Vorstufenpflanzgut weitervermehrt werden. Vorstufenpflanzgut der Klasse PBTC kann als Vorstufenpflanzgut EU-Klasse PBTC, Vorstufenpflanzgut der Klasse PB kann als Vorstufenpflanzgut EU-Klasse PB gekennzeichnet werden.
 
 (2) Basispflanzgut wird in die Klassen S, SE und E eingeteilt. Basispflanzgut darf erwachsen sein in der
 
@@ -44,6 +71,8 @@ Im Sinne dieser Verordnung sind
 
 3. Klasse E aus anerkanntem Vorstufenpflanzgut, aus Basispflanzgut der Klasse S oder aus Basispflanzgut der Klasse SE.
 
+Die Anzahl der Feldgenerationen ist für Basispflanzgut auf drei begrenzt. Basispflanzgut der Klasse S kann als Basispflanzgut EU-Klasse S, Basispflanzgut der Klasse SE kann als Basispflanzgut EU-Klasse SE und Basispflanzgut der Klasse E kann als Basispflanzgut EU-Klasse E gekennzeichnet werden.
+
 (3) Zertifiziertes Pflanzgut wird in die Klassen A und B eingeteilt. Zertifiziertes Pflanzgut der Klassen A oder B darf erwachsen sein aus
 
 1. anerkanntem Vorstufenpflanzgut,
@@ -51,6 +80,8 @@ Im Sinne dieser Verordnung sind
 2. Basispflanzgut,
 
 3. Zertifiziertem Pflanzgut der Klasse A, sofern dieses in demselben Betrieb unmittelbar aus anerkanntem Vorstufenpflanzgut oder Basispflanzgut erwachsen ist.
+
+Die Anzahl der Feldgenerationen ist für Zertifiziertes Pflanzgut auf zwei begrenzt. Ist die Feldgeneration nicht auf dem Etikett angegeben, wird das Pflanzgut der zweiten Feldgeneration Zertifizierten Pflanzguts zugerechnet und darf nicht zu Zertifiziertem Pflanzgut weitervermehrt werden. Zertifiziertes Pflanzgut der Klasse A kann als Zertifiziertes Pflanzgut EU-Klasse A, Zertifiziertes Pflanzgut der Klasse B kann als Zertifiziertes Pflanzgut EU-Klasse B gekennzeichnet werden.
 
 ### § 4 — Anerkennungsstelle
 
@@ -66,15 +97,53 @@ Im Sinne dieser Verordnung sind
 
 (3) Der Antragsteller hat bei Vorstufenpflanzgut im Antrag die Feldgeneration des Ausgangspflanzgutes anzugeben und
 
-1. im Antrag zu erklären, dassa)auf den vorgesehenen Vermehrungsflächen drei Jahre vor Antragstellung, bei Anträgen ab dem 1. Januar 2028 vier Jahre vor Antragstellung, keine Kartoffeln angebaut worden sind;b)das Pflanzgut der angegebenen Sorte zugehört und nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter seiner Aufsicht und nach seiner Anweisung gewonnen worden ist;c)das verwendete Pflanzgut auf Flächen erwachsen ist, die in den letzten drei Jahren, bei Anträgen ab dem 1. Januar 2028 in den letzten vier Jahren, nicht mit Kartoffeln bestellt waren;d)das verwendete Pflanzgut nicht von den in Anlage 2 Nr. 2.1 genannten Quarantäneschadorganismen befallen ist;e)bei Vorstufenpflanzgut der Klasse PB der Feldbestand aus klonaler Selektion (A-Stamm), Vorstufenpflanzgut der Klasse PBTC oder Vorstufenpflanzgut der Klasse PB erwächst; auf den vorgesehenen Vermehrungsflächen drei Jahre vor Antragstellung, bei Anträgen ab dem 1. Januar 2028 vier Jahre vor Antragstellung, keine Kartoffeln angebaut worden sind; das Pflanzgut der angegebenen Sorte zugehört und nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter seiner Aufsicht und nach seiner Anweisung gewonnen worden ist; das verwendete Pflanzgut auf Flächen erwachsen ist, die in den letzten drei Jahren, bei Anträgen ab dem 1. Januar 2028 in den letzten vier Jahren, nicht mit Kartoffeln bestellt waren; das verwendete Pflanzgut nicht von den in Anlage 2 Nr. 2.1 genannten Quarantäneschadorganismen befallen ist; bei Vorstufenpflanzgut der Klasse PB der Feldbestand aus klonaler Selektion (A-Stamm), Vorstufenpflanzgut der Klasse PBTC oder Vorstufenpflanzgut der Klasse PB erwächst;
+1. im Antrag zu erklären, dass
 
-2. dem Antrag Nachweise aus einer amtlichen oder einer unter amtlicher Überwachung durchgeführten Untersuchung darüber beizufügen, dass die Mutterknolle frei von folgenden RNQPs ist: a)Pectobacterium spp.,b)Dickeya spp.,c)Candidatus Liberibacter solanacearum Liefting et al. (Zebra-Chip),d)Candidatus Phytoplasma solani Quaglino et al. (Stolbur),e)Potato spindle tuber viroid (PSTVd),f)Kartoffelblattrollvirus,g)Kartoffelvirus A,h)Kartoffelvirus M,i)Kartoffelvirus S,j)Kartoffelvirus X,k)Kartoffelvirus Y. Pectobacterium spp., Dickeya spp., Candidatus Liberibacter solanacearum Liefting et al. (Zebra-Chip), Candidatus Phytoplasma solani Quaglino et al. (Stolbur), Potato spindle tuber viroid (PSTVd), Kartoffelblattrollvirus, Kartoffelvirus A, Kartoffelvirus M, Kartoffelvirus S, Kartoffelvirus X, Kartoffelvirus Y.
+a) auf den vorgesehenen Vermehrungsflächen drei Jahre vor Antragstellung, bei Anträgen ab dem 1. Januar 2028 vier Jahre vor Antragstellung, keine Kartoffeln angebaut worden sind;
+
+b) das Pflanzgut der angegebenen Sorte zugehört und nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter seiner Aufsicht und nach seiner Anweisung gewonnen worden ist;
+
+c) das verwendete Pflanzgut auf Flächen erwachsen ist, die in den letzten drei Jahren, bei Anträgen ab dem 1. Januar 2028 in den letzten vier Jahren, nicht mit Kartoffeln bestellt waren;
+
+d) das verwendete Pflanzgut nicht von den in Anlage 2 Nr. 2.1 genannten Quarantäneschadorganismen befallen ist;
+
+e) bei Vorstufenpflanzgut der Klasse PB der Feldbestand aus klonaler Selektion (A-Stamm), Vorstufenpflanzgut der Klasse PBTC oder Vorstufenpflanzgut der Klasse PB erwächst;
+
+2. dem Antrag Nachweise aus einer amtlichen oder einer unter amtlicher Überwachung durchgeführten Untersuchung darüber beizufügen, dass die Mutterknolle frei von folgenden RNQPs ist:
+
+a) Pectobacterium spp.,
+
+b) Dickeya spp.,
+
+c) Candidatus Liberibacter solanacearum Liefting et al. (Zebra-Chip),
+
+d) Candidatus Phytoplasma solani Quaglino et al. (Stolbur),
+
+e) Potato spindle tuber viroid (PSTVd),
+
+f) Kartoffelblattrollvirus,
+
+g) Kartoffelvirus A,
+
+h) Kartoffelvirus M,
+
+i) Kartoffelvirus S,
+
+j) Kartoffelvirus X,
+
+k) Kartoffelvirus Y.
 
 (4) Der Antragsteller hat bei Basispflanzgut im Antrag die Feldgeneration des Ausgangspflanzgutes anzugeben und zu erklären,
 
 1. dass auf den vorgesehenen Vermehrungsflächen zwei Jahre vor Antragstellung, bei Anträgen ab dem 1. Januar 2028 vier Jahre vor Antragstellung, keine Kartoffeln angebaut worden sind;
 
-2. für die Erzeugung von Basispflanzgut a)der Klasse S, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut erwächst,b)der Klasse SE, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut oder aus Basispflanzgut der Klasse S erwächst,c)der Klasse E, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut, aus Basispflanzgut der Klasse S oder aus Basispflanzgut der Klasse SE erwächst. der Klasse S, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut erwächst, der Klasse SE, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut oder aus Basispflanzgut der Klasse S erwächst, der Klasse E, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut, aus Basispflanzgut der Klasse S oder aus Basispflanzgut der Klasse SE erwächst.
+2. für die Erzeugung von Basispflanzgut
+
+a) der Klasse S, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut erwächst,
+
+b) der Klasse SE, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut oder aus Basispflanzgut der Klasse S erwächst,
+
+c) der Klasse E, dass der Feldbestand aus anerkanntem Vorstufenpflanzgut, aus Basispflanzgut der Klasse S oder aus Basispflanzgut der Klasse SE erwächst.
 
 (5) Der Antragsteller hat bei Zertifiziertem Pflanzgut im Antrag die Feldgeneration des Ausgangspflanzgutes anzugeben und zu erklären, dass
 
@@ -100,7 +169,11 @@ Im Sinne dieser Verordnung sind
 
 4. es nicht in Unterkulturen von Obstanlagen oder in Zwischenkulturen erwächst und
 
-5. in dem Vermehrungsbetrieba)Pflanzgut nur von jeweils einer Kategorie einer Sorte erzeugt wird undb)Pflanzgut einer Sorte nur für einen Vertragspartner erzeugt wird. Pflanzgut nur von jeweils einer Kategorie einer Sorte erzeugt wird und Pflanzgut einer Sorte nur für einen Vertragspartner erzeugt wird.
+5. in dem Vermehrungsbetrieb
+
+a) Pflanzgut nur von jeweils einer Kategorie einer Sorte erzeugt wird und
+
+b) Pflanzgut einer Sorte nur für einen Vertragspartner erzeugt wird.
 
 (2) Die Anerkennungsstelle kann die Anerkennung davon abhängig machen, dass
 
@@ -154,8 +227,7 @@ Ergibt die Feldbestandsprüfung, dass die Anforderungen an den Feldbestand nicht
 
 Die Beschaffenheitsprüfung besteht aus der Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und Schleimkrankheit sowie der Prüfung auf weitere Knollenkrankheiten und äußere Mängel.
 
-### § 14 — Probenahme für die Prüfung auf Viruskrankheiten,
-Bakterielle Ringfäule und Schleimkrankheit
+### § 14 — Probenahme für die Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und Schleimkrankheit
 
 (1) Der von der zuständigen Behörde Beauftragte (Probenehmer) entnimmt die Probe für die Prüfung auf Viruskrankheiten
 
@@ -185,8 +257,7 @@ Bakterielle Ringfäule und Schleimkrankheit
 
 (7) Wurde in einem Gebiet Befall mit Bakterieller Ringfäule oder Schleimkrankheit festgestellt oder bestehen Anhaltspunkte für eine Gefahr der Ausbreitung dieser Krankheiten, kann die zuständige Behörde einen über den in Anlage 3 Nr. 1a festgelegten Probenumfang hinausgehenden Probenumfang festlegen.
 
-### § 15 — Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und
-Schleimkrankheit
+### § 15 — Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und Schleimkrankheit
 
 (1) Ergibt die Prüfung auf Viruskrankheiten, dass die Anforderungen nicht erfüllt sind, so gestattet die Anerkennungsstelle auf Antrag die Entnahme einer weiteren Probe; für sie gilt Anlage 3 Nr. 2.
 
@@ -194,13 +265,11 @@ Schleimkrankheit
 
 (3) Die Laborprüfung auf Bakterielle Ringfäule ist nach dem Verfahren des Anhangs I der Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der bakteriellen Ringfäule der Kartoffel (ABl. EG Nr. L 259 S. 1) und die Laborprüfung auf Schleimkrankheit ist nach dem Verfahren des Anhangs II der Richtlinie 98/57/EG des Rates vom 20. Juli 1998 zur Bekämpfung von Ralstonia solanacearum (Smith) Yabuuchi et al. (ABl. EG Nr. L 235 S. 1) durchzuführen.
 
-### § 16 — Mitteilung des Ergebnisses der Prüfung auf Viruskrankheiten,
-Bakterielle Ringfäule und Schleimkrankheit
+### § 16 — Mitteilung des Ergebnisses der Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und Schleimkrankheit
 
 Das Ergebnis der Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und Schleimkrankheit wird dem Antragsteller und, wenn die Anforderungen nicht erfüllt sind, auch demjenigen, in dessen Betrieb die Probe entnommen worden ist, schriftlich mitgeteilt.
 
-### § 17 — Probenahme für die Prüfung auf Knollenkrankheiten und
-äußere Mängel
+### § 17 — Probenahme für die Prüfung auf Knollenkrankheiten und äußere Mängel
 
 (1) Der Probenehmer entnimmt dem für das Inverkehrbringen zu gewerblichen Zwecken aufbereiteten Pflanzgut eine Probe für die Prüfung auf Knollenkrankheiten und äußere Mängel; für sie gilt Anlage 3 Nr. 3.
 
@@ -208,7 +277,11 @@ Das Ergebnis der Prüfung auf Viruskrankheiten, Bakterielle Ringfäule und Schle
 
 1. angezeigt hat, von welchem Zeitpunkt an die Prüfung vorgenommen werden kann; dabei sind das voraussichtliche Gewicht der Partie und die voraussichtliche Zahl der Packungen oder Behältnisse oder die Absicht des Inverkehrbringens in Kleinpackungen zu gewerblichen Zwecken anzugeben;
 
-2. schriftlich erklärt hat, dass die Partie ausschließlich aus Feldbeständen stammt,a)die sich bei ihrer Prüfung als für die Anerkennung geeignet erwiesen haben oder b)hinsichtlich derer die Anerkennungsstelle das Anerkennungsverfahren nach § 10 Abs. 2 fortgesetzt hat. die sich bei ihrer Prüfung als für die Anerkennung geeignet erwiesen haben oder hinsichtlich derer die Anerkennungsstelle das Anerkennungsverfahren nach § 10 Abs. 2 fortgesetzt hat.
+2. schriftlich erklärt hat, dass die Partie ausschließlich aus Feldbeständen stammt,
+
+a) die sich bei ihrer Prüfung als für die Anerkennung geeignet erwiesen haben oder
+
+b) hinsichtlich derer die Anerkennungsstelle das Anerkennungsverfahren nach § 10 Abs. 2 fortgesetzt hat.
 
 (3) Ist das Pflanzgut auf Viruskrankheiten geprüft worden, so tritt an die Stelle der Erklärung nach Absatz 2 Nr. 2 Buchstabe a eine schriftliche Erklärung, dass die Partie sich auf Grund dieser Prüfung als für die Anerkennung geeignet erwiesen hat. Ist die Durchführung der Feldbesichtigungen nach § 9 Abs. 2 Satz 3 gestattet oder das Anerkennungsverfahren nach § 10 Abs. 2 fortgesetzt worden, so ist der Anerkennungsstelle auf Verlangen eine Bescheinigung der zuständigen Behörde vorzulegen, dass diese keinen Befall des Pflanzgutes mit Kartoffelnematoden festgestellt hat.
 
@@ -272,8 +345,7 @@ Die Nachprüfung durch Anbau soll in der der Probenahme folgenden Vegetationsper
 
 Das Bundessortenamt verbindet die Genehmigung nach § 3 Absatz 2 des Saatgutverkehrsgesetzes mit der Auflage, dass derjenige, der dieses Pflanzgut auf der ersten Handelsstufe abgibt oder sonst erstmalig in den Verkehr bringt, dem Bundessortenamt am Ende eines jeden Wirtschaftsjahres einen Bericht über die Verwendung der Etiketten des Bundessortenamtes nach § 32 Absatz 1a vorzulegen hat.
 
-## Abschnitt 3: Verpackung, Kennzeichnung
-und Verschließung
+## Abschnitt 3: Verpackung, Kennzeichnung und Verschließung
 
 ### § 23 — Verpackung
 
@@ -296,6 +368,8 @@ Wird Pflanzgut in Packungen oder in nicht zur Wiederverwendung vorgesehenen Beh�
 2. die Vorschriften der Durchführungsverordnung (EU) 2017/2313 der Kommission vom 13. Dezember 2017 zur Festlegung der formalen Anforderungen an den Pflanzenpass für die Verbringung innerhalb des Gebiets der Union und den Pflanzenpass für das Einführen in ein Schutzgebiet und die Verbringung innerhalb dieses Gebiets (ABl. L 331 vom 14.12.2017, S. 44) in der jeweils geltenden Fassung und
 
 3. die Vorschriften der Durchführungsverordnung (EU) 2019/2072 der Kommission vom 28. November 2019 zur Festlegung einheitlicher Bedingungen für die Durchführung der Verordnung (EU) 2016/2031 des Europäischen Parlaments und des Rates in Bezug auf Maßnahmen zum Schutz vor Pflanzenschädlingen und zur Aufhebung der Verordnung (EG) Nr. 690/2008 der Kommission sowie zur Änderung der Durchführungsverordnung (EU) 2018/2019 der Kommission (ABl. L 319 vom 10.12.2019, S. 1) in der jeweils geltenden Fassung.
+
+Dies gilt insbesondere für die Vorschriften der in Satz 1 genannten Rechtsakte, nach denen bei Pflanzgut, das als Vorstufenpflanzgut, Basispflanzgut oder Zertifiziertes Pflanzgut erzeugt oder auf dem Markt bereitgestellt werden soll, der Pflanzenpass mit dem amtlichen Etikett kombiniert wird.
 
 (2) Der Pflanzenpass wird durch die zuständige Behörde ausgestellt und nach den Vorgaben der in Absatz 1 genannten Rechtsakte mit dem amtlichen Etikett zu einem gemeinsamen Etikett zusammengefasst. Das gemeinsame Etikett enthält die nach den in Absatz 1 genannten Rechtsakten erforderlichen Angaben.
 
@@ -375,6 +449,8 @@ Ist Pflanzgut einer chemischen Behandlung unterzogen worden, so ist dies anzugeb
 
 5. im Fall einer chemischen Behandlung die Angaben nach § 26.
 
+Werden die Angaben auf einem Etikett oder bei Klarsichtpackungen, bei denen die Angaben durch die Verpackung hindurch deutlich lesbar sind, auf einem Einleger gemacht, so müssen die Etiketten oder Einleger die Kennfarbe haben.
+
 (4) Die Betriebsnummer wird für Betriebe, die Kleinpackungen herstellen, von der Anerkennungsstelle, in deren Bereich der Betrieb liegt, auf Antrag festgesetzt. Die Betriebsnummer setzt sich aus den Buchstaben „DE”, einer Zahl und dem Kennzeichen der Anerkennungsstelle zusammen.
 
 ### § 31 — Abgabe in kleinen Mengen
@@ -387,6 +463,8 @@ Ist Pflanzgut einer chemischen Behandlung unterzogen worden, so ist dies anzugeb
 
 3. die Anerkennungsnummer.
 
+Beim Inverkehrbringen von Pflanzgut aus Kleinpackungen zu gewerblichen Zwecken treten an die Stelle der Anerkennungsnummer Name und Anschrift des Herstellers der Kleinpackungen oder seine Betriebsnummer sowie die Partienummer der Kleinpackung.
+
 (2) Ist Pflanzgut chemisch behandelt worden, so ist der Erwerber auch ohne Verlangen hierauf hinzuweisen. § 26 Satz 2 gilt entsprechend.
 
 ### § 32 — Kennzeichnung von nicht anerkanntem Pflanzgut in besonderen Fällen
@@ -397,7 +475,17 @@ Ist Pflanzgut einer chemischen Behandlung unterzogen worden, so ist dies anzugeb
 
 2. die Art "Kartoffel" und die Sortenbezeichnung sowie
 
-3. im Fallea)des § 3 Abs. 1 Satz 1 Nr. 5 des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Vorstufenpflanzgut zum vertraglichen Vermehrungsanbau",b)des § 3 Abs. 1 Satz 1 Nr. 6 des Saatgutverkehrsgesetzes je nach Verwendungszweck den Hinweis "Pflanzgut für Ausstellungszwecke" oder "Zum Anbau außerhalb der Vertragsstaaten bestimmt",c)des § 3 Abs. 1 Satz 1 Nr. 8 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut für wissenschaftliche Zwecke oder Züchtungszwecke",d)des § 3 Abs. 2 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut einer nicht zugelassenen Sorte"; hat das Bundessortenamt die Genehmigung mit einer Auflage für die Kennzeichnung des Pflanzgutes verbunden, so ist eine Angabe entsprechend der Auflage zu machen,e)des § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Pflanzgut, zur Bearbeitung". des § 3 Abs. 1 Satz 1 Nr. 5 des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Vorstufenpflanzgut zum vertraglichen Vermehrungsanbau", des § 3 Abs. 1 Satz 1 Nr. 6 des Saatgutverkehrsgesetzes je nach Verwendungszweck den Hinweis "Pflanzgut für Ausstellungszwecke" oder "Zum Anbau außerhalb der Vertragsstaaten bestimmt", des § 3 Abs. 1 Satz 1 Nr. 8 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut für wissenschaftliche Zwecke oder Züchtungszwecke", des § 3 Abs. 2 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut einer nicht zugelassenen Sorte"; hat das Bundessortenamt die Genehmigung mit einer Auflage für die Kennzeichnung des Pflanzgutes verbunden, so ist eine Angabe entsprechend der Auflage zu machen, des § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Pflanzgut, zur Bearbeitung".
+3. im Falle
+
+a) des § 3 Abs. 1 Satz 1 Nr. 5 des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Vorstufenpflanzgut zum vertraglichen Vermehrungsanbau",
+
+b) des § 3 Abs. 1 Satz 1 Nr. 6 des Saatgutverkehrsgesetzes je nach Verwendungszweck den Hinweis "Pflanzgut für Ausstellungszwecke" oder "Zum Anbau außerhalb der Vertragsstaaten bestimmt",
+
+c) des § 3 Abs. 1 Satz 1 Nr. 8 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut für wissenschaftliche Zwecke oder Züchtungszwecke",
+
+d) des § 3 Abs. 2 des Saatgutverkehrsgesetzes den Hinweis "Pflanzgut einer nicht zugelassenen Sorte"; hat das Bundessortenamt die Genehmigung mit einer Auflage für die Kennzeichnung des Pflanzgutes verbunden, so ist eine Angabe entsprechend der Auflage zu machen,
+
+e) des § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa des Saatgutverkehrsgesetzes den Hinweis "Nicht anerkanntes Pflanzgut, zur Bearbeitung".
 
 (1a) Zur Kennzeichnung von Pflanzgut nach Absatz 1 Satz 2 Nummer 3 Buchstabe d ist ein Etikett des Bundessortenamtes nach Anlage 4 Nummer 3 zu verwenden.
 
@@ -417,10 +505,11 @@ Ist Pflanzgut einer chemischen Behandlung unterzogen worden, so ist dies anzugeb
 
 6. "Nicht anerkanntes Pflanzgut, zur Bearbeitung".
 
+Die Sätze 1 und 2 gelten entsprechend für Pflanzgut, das nach § 18 Abs. 2 Nr. 5 des Saatgutverkehrsgesetzes in verschlossenen Packungen oder Behältnissen eingeführt worden ist.
+
 (3) § 26 gilt entsprechend; die Angaben sind auf den besonderen Etiketten und Einlegern zu machen.
 
-## Abschnitt 4: Zusätzliche Anforderungen
-für das Inverkehrbringen
+## Abschnitt 4: Zusätzliche Anforderungen für das Inverkehrbringen
 
 ### § 33
 
@@ -436,9 +525,26 @@ Etiketten, die am 17. Juni 2017 bereits hergestellt waren, dürfen noch bis zum 
 
 (Inkrafttreten)
 
-### Anlage 1 — (zu § 8 Absatz 1 Satz 1)
+### Anlage 1 — (zu § 8 Absatz 1 Satz 1) Anforderungen an den Feldbestand
 
-____________
+(Fundstelle: BGBl. I 2015, 2328; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+|  | Anforderung | Vorstufenpflanzgut der Klasse | Basispflanzgut der Klasse | Zertifiziertes Pflanzgut der Klasse |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | PBTC | PB | S | SE | E | A | B |  |  |
+|  | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |  |
+| 1 | Fremdbesatz |  |  |  |  |  |  |  |  |
+|  | Die Anzahl der Pflanzen, die nicht hinreichend sortenecht sind oder einer anderen Sorte zugehören, darf je Hektar höchstens betragen: | 0 | 2 | 2 | 4 | 8 | 16 | 16 |  |
+| 2 | Fehlstellen |  |  |  |  |  |  |  |  |
+|  | Die Anzahl der Fehlstellen darf auf 100 Pflanzstellen höchstens betragen: |  |  | 15 | 15 | 20 | 20 | 20 |  |
+| 3 | Krankheiten |  |  |  |  |  |  |  |  |
+| 3.1 | Der Anteil der Pflanzen, die von folgenden Krankheiten befallen sind, darf im Durchschnitt von mindestens 5 Auszählungen je 100 Pflanzen höchstens betragen: |  |  |  |  |  |  |  |  |
+| 3.1.1 | Schwarzbeinigkeit (Pectobacterium spp., Dickeya spp.); als schwarzbeinige Pflanze gilt auch jede Stelle, an der Knollen oder Kraut von schwarzbeinigen Pflanzen liegengeblieben sind | 0 | 0 | 0,1 | 0,4 | 0,6 | 1,0 | 1,2 |  |
+| 3.1.2 | Candidatus Liberibacter solanacearum Liefting et al. (Zebra-Chip) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| 3.1.3 | Candidatus Phytoplasma solani Quaglino et al. (Stolbur) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+| 3.1.4 | Viruskrankheiten (Anzeichen des Befalls mit Mosaikvirus und Blattrollvirus); als viruskranke Pflanze gilt, außer im Fall des § 9 Absatz 3 auch der Nachwuchs nicht entfernter Knollen herausgereinigter Pflanzen sowie jede Stelle, an der Knollen oder Kraut von solchen Pflanzen liegengeblieben sind | 0 | 0,1 | 0,2 | 0,4 | 0,6 | 1,0 | 2,0 |  |
+| 3.1.5 | Potato spindle tuber viroid (PSTVd) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
+|  | ____________ |  |  |  |  |  |  |  |  |
 
 3.2 (weggefallen)
 
@@ -450,25 +556,53 @@ ____________
 
 4.1.2 Der Feldbestand darf keinen Befall der Vermehrungsfläche mit Kartoffelnematoden erkennen lassen.
 
-4.2 RNQPs Die unter den Nummern 3.1.1 bis 3.1.5 aufgeführten Krankheiten sind RNQPs. Für die nachfolgend genannten RNQPs gelten folgende zusätzliche Anforderungen (entsprechend Anhang V Teil F der Durchführungsverordnung (EU) 2019/2072):
+4.2 RNQPs
 
-4.2.1 RNQP nach Nummer 3.1.2: a)Das Pflanzgut muss in Gebieten erzeugt werden, die bekanntermaßen frei von Candidatus Liberibacter solanacearum sind; einem möglichen Auftreten von Vektoren ist dabei Rechnung zu tragen oderb)bei amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Candidatus Liberibacter solanacearum festgestellt. Das Pflanzgut muss in Gebieten erzeugt werden, die bekanntermaßen frei von Candidatus Liberibacter solanacearum sind; einem möglichen Auftreten von Vektoren ist dabei Rechnung zu tragen oder bei amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Candidatus Liberibacter solanacearum festgestellt.
+Die unter den Nummern 3.1.1 bis 3.1.5 aufgeführten Krankheiten sind RNQPs.
 
-4.2.2 RNQP nach Nummer 3.1.3: a)Bei amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Candidatus Phytoplasma solani festgestellt oderb)alle Pflanzen, die Anzeichen eines Befalls mit Candidatus Phytoplasma solani aufweisen, müssen inklusive ihres Knollenanhangs von der Vermehrungsfläche entfernt und vernichtet werden und Knollen einer betroffenen Pflanzgutpartie müssen daraufhin amtlich geprüft werden, dass sie keine Anzeichen eines Befalls mit Candidatus Phytoplasma solani aufweisen. Bei amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Candidatus Phytoplasma solani festgestellt oder alle Pflanzen, die Anzeichen eines Befalls mit Candidatus Phytoplasma solani aufweisen, müssen inklusive ihres Knollenanhangs von der Vermehrungsfläche entfernt und vernichtet werden und Knollen einer betroffenen Pflanzgutpartie müssen daraufhin amtlich geprüft werden, dass sie keine Anzeichen eines Befalls mit Candidatus Phytoplasma solani aufweisen.
+Für die nachfolgend genannten RNQPs gelten folgende zusätzliche Anforderungen (entsprechend Anhang V Teil F der Durchführungsverordnung (EU) 2019/2072):
 
-4.2.3 RNQP nach Nummer 3.1.5: Sobald Symptome auf einen Befall hindeuten, müssen Knollen der betroffenen Partien amtlichen Nacherntetests unterzogen und als frei von PSTVd befunden werden.
+4.2.1 RNQP nach Nummer 3.1.2:
+
+a) Das Pflanzgut muss in Gebieten erzeugt werden, die bekanntermaßen frei von Candidatus Liberibacter solanacearum sind; einem möglichen Auftreten von Vektoren ist dabei Rechnung zu tragen oder
+
+b) bei amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Candidatus Liberibacter solanacearum festgestellt.
+
+4.2.2 RNQP nach Nummer 3.1.3:
+
+a) Bei amtlichen Feldbesichtigungen der Vermehrungsflächen wurden seit Beginn der letzten abgeschlossenen Vegetationsperiode keine Symptome von Candidatus Phytoplasma solani festgestellt oder
+
+b) alle Pflanzen, die Anzeichen eines Befalls mit Candidatus Phytoplasma solani aufweisen, müssen inklusive ihres Knollenanhangs von der Vermehrungsfläche entfernt und vernichtet werden und Knollen einer betroffenen Pflanzgutpartie müssen daraufhin amtlich geprüft werden, dass sie keine Anzeichen eines Befalls mit Candidatus Phytoplasma solani aufweisen.
+
+4.2.3 RNQP nach Nummer 3.1.5:
+
+Sobald Symptome auf einen Befall hindeuten, müssen Knollen der betroffenen Partien amtlichen Nacherntetests unterzogen und als frei von PSTVd befunden werden.
 
 5 Abgrenzung Der Feldbestand muss von allen anderen Kartoffelbeständen ausreichend abgegrenzt sein.
 
 6 Beeinträchtigung des Feldbestandes durch viruskranke Nachbarbestände Der Feldbestand muss von benachbarten Beständen oder Vorgewenden, die mit Viruskrankheiten befallen sind, so weit entfernt sein, dass der Feldbestand nicht infiziert werden kann; dies gilt nicht, wenn zu erwarten ist, dass bei einer anzuordnenden Prüfung des Pflanzgutes auf Viruskrankheiten keine Überschreitung des zulässigen Besatzes mit viruskranken Knollen festgestellt wird.
 
-### Anlage 2 — (zu § 8 Absatz 1 Satz 2, § 15 Absatz 2, § 29 Absatz 2 Satz 2)
+Bestehen bei Vorstufenpflanzgut nach der Feldbesichtigung Zweifel über das Vorliegen der Anforderungen nach den Nummern 1 oder 3, ist eine Laboruntersuchung des Laubes durchzuführen.
+
+### Anlage 2 — (zu § 8 Absatz 1 Satz 2, § 15 Absatz 2, § 29 Absatz 2 Satz 2) Anforderungen an die Beschaffenheit des Pflanzgutes
+
+(Fundstelle: BGBl. I 2015, 2329 - 2330; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1 Viruskrankheiten
 
 1.1 Für die Prüfung auf Viruskrankheiten sind mindestens 100 Knollen heranzuziehen; im Falle der Entnahme einer weiteren Probe nach § 15 Absatz 1 ist ein Gesamtergebnis der Prüfung von mindestens 100 Knollen aus der ersten Probe und mindestens 200 Knollen aus der weiteren Probe zu ermitteln.
 
-1.2 Der Anteil der Knollen, die Viren aufweisen, die Viruskrankheiten der Kartoffel hervorrufen können, darf bei Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut höchstens betragen: KategorieKlasseViren insgesamt v. H. der ProbeVorstufenpflanzgutPBTC 0 PB 0,5BasispflanzgutS 1,0SE 2,0E 2,0Zertifiziertes PflanzgutA 8,0B10,0
+1.2 Der Anteil der Knollen, die Viren aufweisen, die Viruskrankheiten der Kartoffel hervorrufen können, darf bei Vorstufenpflanzgut, Basispflanzgut und Zertifiziertem Pflanzgut höchstens betragen:
+
+| Kategorie | Klasse | Viren insgesamt v. H. der Probe |
+| --- | --- | --- |
+| Vorstufenpflanzgut | PBTC | 0 |
+| PB | 0,5 |  |
+| Basispflanzgut | S | 1,0 |
+| SE | 2,0 |  |
+| E | 2,0 |  |
+| Zertifiziertes Pflanzgut | A | 8,0 |
+| B | 10,0 |  |
 
 1.3 Bakterielle Ringfäule und Schleimkrankheit
 
@@ -482,6 +616,23 @@ ____________
 
 2.2 Der Anteil der Knollen mit nachstehenden Krankheiten oder Mängeln darf höchstens betragen:
 
+| Krankheit oder Mangel | Vorstufenpflanzgut der Klasse | Basispflanzgut der Klasse | Zertifiziertes Pflanzgut der Klasse |  |  |
+| --- | --- | --- | --- | --- | --- |
+| PBTC | PB | S, SE, E | A, B |  |  |
+| v. H. des Gewichtes |  |  |  |  |  |
+| 2.2.1 | Fäule (Nassfäule, Trockenfäule)/ davon Nassfäule höchstens | 0 | 0,2/ 0,2 | 0,5/ 0,2 | 0,5/ 0,2 |
+| 2.2.2 | Kartoffelschorf, sofern die Knollen auf mehr als einem Drittel der Oberfläche befallen sind | 0 | 5,0 | 5,0 | 5,0 |
+| 2.2.3 | Candidatus Liberibacter solanacearum Liefting et al. (Zebra-Chip) | 0 | 0 | 0 | 0 |
+| 2.2.4 | Candidatus Phytoplasma solani Quaglino et al. (Stolbur) | 0 | 0 | 0 | 0 |
+| 2.2.5 | Ditylenchus destructor Thorne | 0 | 0 | 0 | 0 |
+| 2.2.6 | Potato spindle tuber viroid (PSTVd) | 0 | 0 | 0 | 0 |
+| 2.2.7 | Rhizoctonia Pusteln (Wurzeltöterkrankheit, verursacht durch Thanatephorus cucumeris (A.B. Frank) Donk), sofern die Knollen auf mehr als 10 v. H. der Oberfläche befallen sind | 0 | 1,0 | 5,0 | 5,0 |
+| 2.2.8 | Pulverschorf (verursacht durch Spongospora subterranea (Wallr.) Lagerh.), sofern die Knollen auf mehr als 10 v. H. der Oberfläche befallen sind | 0 | 1,0 | 3,0 | 3,0 |
+| 2.2.9 | Stark geschrumpelte Knollen (ausgeprägter Turgeszenzverlust zum Zeitpunkt der Bonitur, u. a. verursacht durch Silberschorf) | 0 | 0,5 | 1,0 | 1,0 |
+| 2.2.10 | äußere Fehler (z. B. missgestaltete oder beschädigte Knollen) | 0 | 3,0 | 3,0 | 3,0 |
+| 2.2.11 | Gesamttoleranz für 2.2.1 bis 2.2.10 | 0 | 6,0 | 6,0 | 8,0 |
+| 2.2.12 | Anhaftende Erde und Fremdstoffe |  | 1,0 | 1,0 | 2,0 |
+
 Die in den Nummern 1.2 sowie 2.2.3 bis 2.2.8 aufgeführten Krankheiten sind RNQPs.
 
 3 Sonstige Anforderungen
@@ -490,9 +641,22 @@ Die in den Nummern 1.2 sowie 2.2.3 bis 2.2.8 aufgeführten Krankheiten sind RNQP
 
 3.2 Das Pflanzgut darf nicht geschnitten sein.
 
-### Anlage 3 — (zu § 14 Abs. 2, § 15 Abs. 1, § 17 Abs. 1, § 20 Abs. 3)
+### Anlage 3 — (zu § 14 Abs. 2, § 15 Abs. 1, § 17 Abs. 1, § 20 Abs. 3) Größe der Partien und Proben
 
-### Anlage 4 — (zu § 24 Absatz 2, § 24a, § 25 Satz 1 und § 32 Absatz 1a)
+Fundstelle des Originaltextes: BGBl. I 2004, 2930
+
+| Nr. | Probe nach | Höchstfläche für die Entnahme einer Probe ha | Höchstgewicht einer Partie dt | Mindestmenge einer Probe |
+| --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 |
+| 1 | § 14 Abs. 2 Nr. 1 | 3 | 500 | 105 Knollen |
+| 1a | § 14 Abs. 2 Nr. 2 | 3 | 500 | 210 Knollen |
+| 2 | § 15 Abs. 1 | - | 500 | 210 Knollen |
+| 3 | § 17 Abs. 1 | - | 500 | 25 kg |
+| 4 | § 20 Abs. 3 | - | 500 | 105 Knollen |
+
+### Anlage 4 — (zu § 24 Absatz 2, § 24a, § 25 Satz 1 und § 32 Absatz 1a) Angaben auf dem Etikett
+
+(Fundstelle: BGBl. I 2015, 2330; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1 Vorstufenpflanzgut, Basispflanzgut, Zertifiziertes Pflanzgut
 
@@ -542,7 +706,9 @@ Die in den Nummern 1.2 sowie 2.2.3 bis 2.2.8 aufgeführten Krankheiten sind RNQP
 
 3. Kennzeichnung mit einem nach den in § 24a Absatz 1 genannten Rechtsakten der Europäischen Union erforderlichen Pflanzenpass entsprechend den dort geregelten Vorgaben
 
-### Anlage 5 — (zu § 33)
+### Anlage 5 — (zu § 33) Größensortierung
+
+Fundstelle des Originaltextes: BGBl. I 2004, 2930
 
 1. Die Knollen dürfen bestimmte Sortierungsgrößen nicht unterschreiten und nicht überschreiten. Zur Sortierung sind Siebe mit quadratischem Querschnitt der Maschen zu verwenden. Der Unterschied im Seitenmaß der Maschen zur Absortierung von Untergrößen und Übergrößen darf 25 mm nicht übersteigen. Die Mindestgröße des Siebes zur Absortierung der Untergrößen beträgt 25 mm.
 

@@ -23,6 +23,8 @@ Diese Verordnung regelt das Verfahren und die Kosten der Datenabgleiche, die nac
 
 2. in den anderen Kalendervierteljahren eines Jahres alle nach Absatz 1 einbezogenen Personen, die im vorangegangenen Kalendervierteljahr erstmals oder erneut Leistungen nach dem Zwölften Buch Sozialgesetzbuch erhalten haben.
 
+Abgleichszeitraum für den Datenabgleich im ersten und zweiten Kalendervierteljahr ist das vorvergangene Kalenderjahr. Abgleichszeitraum für den Datenabgleich im dritten und vierten Kalendervierteljahr ist das vergangene Kalenderjahr.
+
 (3) Der Datenabgleich nach § 118 Absatz 1a des Zwölften Buches Sozialgesetzbuch richtet sich nach dem dort beschriebenen Verfahren. Ein erneuter Bezug der Leistungen nach dem Dritten und Vierten Kapitel ist wie ein erstmaliger Bezug anzuzeigen.
 
 ### § 3 — Übermittlung der Anfragedatensätze an die Vermittlungsstelle

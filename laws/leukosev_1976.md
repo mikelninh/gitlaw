@@ -2,7 +2,7 @@
 
 **Abkürzung:** LeukoseV 1976
 **Ausfertigungsdatum:** 1976-08-10
-**Stand:** Neugefasst durch Bek. v. 17.5.2017 I 1262;
+**Hinweis:** Neugefasst durch Bek. v. 17.5.2017 I 1262;
 
 ---
 
@@ -14,19 +14,61 @@
 
 (1a) Im Sinne dieser Verordnung liegen in einem Rinderbestand vor:
 
-1. Leukose der Rinder, wenn bei einem über sechs Monate alten Rind durch a)blut- oder milchserologische Untersuchung (serologische Untersuchung),b)molekularbiologische Untersuchung mittels Nukleinsäureamplifikationstechnikein positiver Befund festgestellt worden ist; blut- oder milchserologische Untersuchung (serologische Untersuchung), molekularbiologische Untersuchung mittels Nukleinsäureamplifikationstechnik
+1. Leukose der Rinder, wenn bei einem über sechs Monate alten Rind durch
 
-2. Verdacht auf Leukose der Rinder, wenn a)bei einem über sechs Monate alten Rind durch zwei im Abstand von vier bis sechs Wochen durchgeführte serologische Untersuchungen jeweils ein zweifelhafter Befund festgestellt worden ist,b)bei einem Rind durch eine klinische oder pathologisch-anatomische Untersuchung leukotische Tumoren oder leukotische Infiltrationen festgestellt worden sind. bei einem über sechs Monate alten Rind durch zwei im Abstand von vier bis sechs Wochen durchgeführte serologische Untersuchungen jeweils ein zweifelhafter Befund festgestellt worden ist, bei einem Rind durch eine klinische oder pathologisch-anatomische Untersuchung leukotische Tumoren oder leukotische Infiltrationen festgestellt worden sind.
+a) blut- oder milchserologische Untersuchung (serologische Untersuchung),
+
+b) molekularbiologische Untersuchung mittels Nukleinsäureamplifikationstechnik
+
+ein positiver Befund festgestellt worden ist;
+
+2. Verdacht auf Leukose der Rinder, wenn
+
+a) bei einem über sechs Monate alten Rind durch zwei im Abstand von vier bis sechs Wochen durchgeführte serologische Untersuchungen jeweils ein zweifelhafter Befund festgestellt worden ist,
+
+b) bei einem Rind durch eine klinische oder pathologisch-anatomische Untersuchung leukotische Tumoren oder leukotische Infiltrationen festgestellt worden sind.
 
 (2) Im Sinne dieser Verordnung ist ein Rinderbestand leukoseunverdächtig, wenn
 
-1. a)in den letzten zwölf Monaten zwei serologische Untersuchungen aller über ein Jahr alten Rinder auf Leukose im Abstand von mindestens vier Monaten durchgeführt worden sind und diese Untersuchungen keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben oderb)in einem Betrieb, dessen Bestand an Rindern über zwei Jahren zu mindestens 30 vom Hundert aus Milchkühen besteht, in den letzten zwölf Monaten aa)zwei serologische Untersuchungen aus der Bestandsmilch im Abstand von mindestens fünf und höchstens sieben Monaten undbb)eine blutserologische Untersuchung der Zuchtbullendurchgeführt worden sind und diese Untersuchungen keine positiven oder wiederholt zweifelhaften Befunde ergeben haben undc)in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in dem Bestand die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt, in den letzten zwölf Monaten zwei serologische Untersuchungen aller über ein Jahr alten Rinder auf Leukose im Abstand von mindestens vier Monaten durchgeführt worden sind und diese Untersuchungen keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben oder in einem Betrieb, dessen Bestand an Rindern über zwei Jahren zu mindestens 30 vom Hundert aus Milchkühen besteht, in den letzten zwölf Monaten aa)zwei serologische Untersuchungen aus der Bestandsmilch im Abstand von mindestens fünf und höchstens sieben Monaten undbb)eine blutserologische Untersuchung der Zuchtbullendurchgeführt worden sind und diese Untersuchungen keine positiven oder wiederholt zweifelhaften Befunde ergeben haben und zwei serologische Untersuchungen aus der Bestandsmilch im Abstand von mindestens fünf und höchstens sieben Monaten und eine blutserologische Untersuchung der Zuchtbullen in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in dem Bestand die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,
+1. a) in den letzten zwölf Monaten zwei serologische Untersuchungen aller über ein Jahr alten Rinder auf Leukose im Abstand von mindestens vier Monaten durchgeführt worden sind und diese Untersuchungen keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben oder
 
-2. a)in den letzten zwölf Monaten mindestens eine serologische Untersuchung aller über ein Jahr alten Rinder auf Leukose durchgeführt worden ist und diese Untersuchungen keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben undb)in den letzten vier Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in dem Bestand die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt;dies gilt nur, wenn in einem Land oder in dem Teil eines Landes, der mindestens einem Regierungsbezirk vergleichbar ist, in weniger als 0,5 vom Hundert aller Rinder haltenden Betriebe Leukose oder Verdacht auf Leukose der Rinder festgestellt ist, in den letzten zwölf Monaten mindestens eine serologische Untersuchung aller über ein Jahr alten Rinder auf Leukose durchgeführt worden ist und diese Untersuchungen keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben und in den letzten vier Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in dem Bestand die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt;
+b) in einem Betrieb, dessen Bestand an Rindern über zwei Jahren zu mindestens 30 vom Hundert aus Milchkühen besteht, in den letzten zwölf Monaten
+
+aa) zwei serologische Untersuchungen aus der Bestandsmilch im Abstand von mindestens fünf und höchstens sieben Monaten und
+
+bb) eine blutserologische Untersuchung der Zuchtbullen
+
+durchgeführt worden sind und diese Untersuchungen keine positiven oder wiederholt zweifelhaften Befunde ergeben haben und
+
+c) in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in dem Bestand die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,
+
+2. a) in den letzten zwölf Monaten mindestens eine serologische Untersuchung aller über ein Jahr alten Rinder auf Leukose durchgeführt worden ist und diese Untersuchungen keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben und
+
+b) in den letzten vier Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in dem Bestand die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt;
+
+dies gilt nur, wenn in einem Land oder in dem Teil eines Landes, der mindestens einem Regierungsbezirk vergleichbar ist, in weniger als 0,5 vom Hundert aller Rinder haltenden Betriebe Leukose oder Verdacht auf Leukose der Rinder festgestellt ist,
 
 3. der Bestand nur aus Rindern besteht, die innerhalb der letzten sechs Monate aus leukoseunverdächtigen Beständen verbracht worden sind, oder
 
-4. der Bestand die Anforderungen nach Nummer 1, 2 oder 3 erfüllt hat und danach a)regelmäßig im Abstand von drei Jahren bei allen über zwei Jahre alten Rindern eine blutserologische Untersuchung durchgeführt worden ist und diese Untersuchungen keine positiven oder wiederholt zweifelhaften Befunde ergeben haben undb)innerhalb des in Buchstabe a genannten Zeitraumes aa)keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen,bb)nur Rinder aus leukoseunverdächtigen Beständen in den Bestand verbracht worden sind undcc)zum Decken nur Bullen verwendet worden sind, die in leukoseunverdächtigen Beständen stehen und nur zum Decken von Rindern aaa)aus leukoseunverdächtigen Beständen oderbbb)aus Beständen, von denen in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in denen die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,verwendet werden. regelmäßig im Abstand von drei Jahren bei allen über zwei Jahre alten Rindern eine blutserologische Untersuchung durchgeführt worden ist und diese Untersuchungen keine positiven oder wiederholt zweifelhaften Befunde ergeben haben und innerhalb des in Buchstabe a genannten Zeitraumes aa)keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen,bb)nur Rinder aus leukoseunverdächtigen Beständen in den Bestand verbracht worden sind undcc)zum Decken nur Bullen verwendet worden sind, die in leukoseunverdächtigen Beständen stehen und nur zum Decken von Rindern aaa)aus leukoseunverdächtigen Beständen oderbbb)aus Beständen, von denen in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in denen die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,verwendet werden. keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, nur Rinder aus leukoseunverdächtigen Beständen in den Bestand verbracht worden sind und zum Decken nur Bullen verwendet worden sind, die in leukoseunverdächtigen Beständen stehen und nur zum Decken von Rindern aaa)aus leukoseunverdächtigen Beständen oderbbb)aus Beständen, von denen in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in denen die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,verwendet werden. aus leukoseunverdächtigen Beständen oder aus Beständen, von denen in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in denen die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,
+4. der Bestand die Anforderungen nach Nummer 1, 2 oder 3 erfüllt hat und danach
+
+a) regelmäßig im Abstand von drei Jahren bei allen über zwei Jahre alten Rindern eine blutserologische Untersuchung durchgeführt worden ist und diese Untersuchungen keine positiven oder wiederholt zweifelhaften Befunde ergeben haben und
+
+b) innerhalb des in Buchstabe a genannten Zeitraumes
+
+aa) keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen,
+
+bb) nur Rinder aus leukoseunverdächtigen Beständen in den Bestand verbracht worden sind und
+
+cc) zum Decken nur Bullen verwendet worden sind, die in leukoseunverdächtigen Beständen stehen und nur zum Decken von Rindern
+
+aaa) aus leukoseunverdächtigen Beständen oder
+
+bbb) aus Beständen, von denen in den letzten zwei Jahren keine Tatsachen bekannt geworden sind, die auf Leukose schließen lassen, oder in denen die Leukose als erloschen oder der Verdacht auf Leukose als beseitigt gilt,
+
+verwendet werden.
+
+In Beständen, die mindestens zu 30 vom Hundert aus Milchkühen bestehen, ist die blutserologische Untersuchung mit Ausnahme der Untersuchung der Zuchtbullen entbehrlich, wenn die Kühe mittels einer serologischen Untersuchung der Einzel-, Kannen- oder Tankmilch untersucht worden sind.
 
 (3) Für die Untersuchungsmethode und die Beurteilung der Befunde bei der serologischen Untersuchung gilt Anhang D Kapitel II der Richtlinie 64/432/EWG des Rates vom 26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Rindern und Schweinen (ABl. 121 vom 29.7.1964, S. 1977) in der jeweils geltenden Fassung.
 
@@ -59,6 +101,8 @@ Impfungen gegen die Leukose der Rinder und Heilversuche sind verboten. Die zust�
 1. in einen Rinderbestand nur verbracht oder eingestellt oder
 
 2. auf Viehmärkte, Tierschauen oder -ausstellungen, Tierversteigerungen, Veranstaltungen ähnlicher Art oder Gemeinschaftsweiden nur verbracht
+
+werden, wenn die Tiere aus einem leukoseunverdächtigen Rinderbestand stammen. Die zuständige Behörde kann Ausnahmen von Satz 1 genehmigen für weniger als 30 Monate alte zur Mast bestimmte Rinder, sofern diese Tiere nicht in einen leukoseunverdächtigen Bestand eingestellt werden und eine Verbreitung der Seuche dadurch nicht zu befürchten ist.
 
 (2) (weggefallen)
 
@@ -106,6 +150,8 @@ Nach Entfernung der Rinder, bei denen leukotische Tumoren, positive oder wiederh
 
 2. die verwendeten Gerätschaften und sonstigen Gegenstände, die Träger des Seuchenerregers sein können,
 
+nach näherer Anweisung des beamteten Tierarztes zu reinigen und zu desinfizieren.
+
 ## III.: Aufhebung der Schutzmaßregeln
 
 ### § 11
@@ -116,7 +162,9 @@ Nach Entfernung der Rinder, bei denen leukotische Tumoren, positive oder wiederh
 
 1. alle Rinder des Bestandes verendet sind oder getötet oder entfernt worden sind oder
 
-2. a)Rinder mit leukotischen Tumoren oder mit positiven oder wiederholt zweifelhaften serologischen Befunden verendet sind oder getötet oder entfernt worden sind undb)bei den im Bestand verbliebenen über sechs Monate alten Rindern mindestens drei in Abständen von mindestens vier Monaten durchgeführte serologische Untersuchungen, von denen die erste Nachuntersuchung frühestens zwei Monate nach Entfernung der in Buchstabe a bezeichneten Tiere durchgeführt worden ist, keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben und während dieser Zeit an keinem lebenden oder toten Tier leukotische Tumoren oder leukotische Infiltrationen festgestellt worden sind sowie Rinder mit leukotischen Tumoren oder mit positiven oder wiederholt zweifelhaften serologischen Befunden verendet sind oder getötet oder entfernt worden sind und bei den im Bestand verbliebenen über sechs Monate alten Rindern mindestens drei in Abständen von mindestens vier Monaten durchgeführte serologische Untersuchungen, von denen die erste Nachuntersuchung frühestens zwei Monate nach Entfernung der in Buchstabe a bezeichneten Tiere durchgeführt worden ist, keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben und während dieser Zeit an keinem lebenden oder toten Tier leukotische Tumoren oder leukotische Infiltrationen festgestellt worden sind sowie
+2. a) Rinder mit leukotischen Tumoren oder mit positiven oder wiederholt zweifelhaften serologischen Befunden verendet sind oder getötet oder entfernt worden sind und
+
+b) bei den im Bestand verbliebenen über sechs Monate alten Rindern mindestens drei in Abständen von mindestens vier Monaten durchgeführte serologische Untersuchungen, von denen die erste Nachuntersuchung frühestens zwei Monate nach Entfernung der in Buchstabe a bezeichneten Tiere durchgeführt worden ist, keine positiven oder wiederholt zweifelhaften serologischen Befunde ergeben haben und während dieser Zeit an keinem lebenden oder toten Tier leukotische Tumoren oder leukotische Infiltrationen festgestellt worden sind sowie
 
 3. eine Desinfektion nach näherer Anweisung des beamteten Tierarztes durchgeführt und vom beamteten Tierarzt abgenommen worden ist.
 
@@ -141,6 +189,8 @@ Ein Rinderbestand, der sich im Inland befindet, ist im Sinne des Artikels 3 Absa
 1. der Verdacht auf Leukose der Rinder besteht oder
 
 2. Leukose der Rinder amtlich festgestellt worden ist.
+
+In den Fällen des Verdachts auf Leukose der Rinder kann die zuständige Behörde für die Dauer der behördlichen Untersuchungen anstelle des Entzugs das Ruhen der amtlichen Anerkennung anordnen, soweit zu erwarten ist, dass über den Ausbruch der Rinderleukose in absehbarer Zeit behördlich entschieden werden kann.
 
 (2) Ist die amtliche Anerkennung nach Absatz 1 Satz 1 entzogen worden, erkennt die zuständige Behörde den Rinderbestand erneut amtlich als frei von Leukose der Rinder an, soweit der Verdacht im Sinne des § 11 Absatz 3 beseitigt ist oder die Leukose der Rinder im Sinne des § 11 Absatz 2 erloschen ist.
 
@@ -185,6 +235,8 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 1. wegen des Verdachts auf Leukose der Rinder eine Untersuchung bei einem Rind oder sonstige Schutzmaßregeln im Hinblick auf den Rinderbestand angeordnet hat oder
 
 2. Leukose der Rinder in dem Rinderbestand amtlich festgestellt worden ist.
+
+Die zuständige Behörde erkennt den Rinderbestand amtlich als frei von Leukose der Rinder an, soweit die Voraussetzungen nach § 11b Absatz 2 vorliegen.
 
 ### § 14
 

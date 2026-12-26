@@ -2,7 +2,8 @@
 
 **Abkürzung:** LuKIFG
 **Ausfertigungsdatum:** 2025-10-20
-**Stand:** Das G tritt gem. § 10 mit Ablauf des 31.12.2050 außer Kraft
+**Stand:** Geändert durch Art. 19 G v. 22.7.2026 I Nr. 224
+**Hinweis:** Das G tritt gem. § 10 mit Ablauf des 31.12.2050 außer Kraft
 
 ---
 
@@ -15,6 +16,26 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 Mit dem Ziel der Behebung von Defiziten im Bereich der öffentlichen Infrastruktur und der Schaffung von Wirtschaftswachstum überlässt der Bund den Ländern gemäß Artikel 143h Absatz 2 Satz 1 des Grundgesetzes einen Betrag von insgesamt 100 Milliarden Euro aus dem Sondervermögen Infrastruktur und Klimaneutralität zur Finanzierung von Sachinvestitionen in Infrastruktur, die in die Aufgabenzuständigkeit der Länder und Kommunen fällt.
 
 ### § 2 — Verteilung
+
+(1) Der Betrag nach § 1 wird nach den folgenden Prozentsätzen auf die Länder verteilt:
+
+| Baden-Württemberg | 13,14980 |
+| --- | --- |
+| Bayern | 15,70230 |
+| Berlin | 5,21980 |
+| Brandenburg | 2,99920 |
+| Bremen | 0,94085 |
+| Hamburg | 2,65860 |
+| Hessen | 7,43735 |
+| Mecklenburg-Vorpommern | 1,92510 |
+| Niedersachsen | 9,42410 |
+| Nordrhein-Westfalen | 21,09560 |
+| Rheinland-Pfalz | 4,84570 |
+| Saarland | 1,17910 |
+| Sachsen | 4,83800 |
+| Sachsen-Anhalt | 2,61390 |
+| Schleswig-Holstein | 3,43080 |
+| Thüringen | 2,53980. |
 
 (2) Die Länder legen jeweils die Höhe des Anteils der dem jeweiligen Land zustehenden Mittel fest, der für die kommunale Infrastruktur zu verwenden ist. Bei der Verteilung der Mittel sollen die Länder die Bedürfnisse finanzschwacher Kommunen besonders berücksichtigen. Die Länder bestimmen die finanzschwachen Kommunen entsprechend den landesspezifischen Gegebenheiten. Die Sätze 1 bis 3 gelten nicht für die Länder Berlin, Bremen und Hamburg.
 
@@ -58,6 +79,10 @@ Mit dem Ziel der Behebung von Defiziten im Bereich der öffentlichen Infrastrukt
 
 (2) Investitionsmaßnahmen nach § 3 sind bis zum 31. Dezember 2042 förderfähig, sofern sie bis zum 31. Dezember 2036 von den für die Durchführung dieses Gesetzes zuständigen Stellen des Landes bewilligt wurden. Bis zum 31. Dezember 2029 soll mindestens ein Drittel der jedem Land zur Verfügung stehenden Mittel durch bewilligte Maßnahmen gebunden sein. Im Jahr 2043 können Mittel aus dem Sondervermögen nur noch für Investitionsvorhaben oder selbständige Abschnitte von Investitionsvorhaben eingesetzt werden, die bis zum 31. Dezember 2042 vollständig abgenommen wurden und die im Jahr 2043 vollständig abgerechnet werden.
 
+### § 4a — Mittelverwendung zur Erbringung von Eigenanteilen und bei Doppelförderungsverboten
+
+Die nach diesem Gesetz zur Verfügung gestellten Mittel können durch die Länder und Kommunen zur Erbringung von in anderen Bundesgesetzen oder sonstigen Vorschriften des Bundes sowie in Verwaltungsvereinbarungen mit den Ländern vorgesehenen Eigenanteilen von Ländern und Kommunen wie eigene Haushaltsmittel eingesetzt werden. Eine vollständige Erbringung solcher Eigenanteile aus Mitteln nach diesem Gesetz ist zulässig, sofern eine Überförderung derselben förderfähigen Ausgaben ausgeschlossen ist. Der Einsatz von Mitteln nach diesem Gesetz ist unbeachtlich im Rahmen von Regelungen in anderen Bundesgesetzen, sonstigen Vorschriften des Bundes sowie Verwaltungsvereinbarungen mit den Ländern, die eine Kumulierung von Bundesmitteln untersagen (Doppelförderungsverbote).
+
 ### § 5 — Sicherstellung der zweckentsprechenden Mittelverwendung
 
 (1) Die Länder stellen die zweckentsprechende Mittelverwendung sicher und legen hierfür die Verfahren fest.
@@ -69,6 +94,8 @@ Mit dem Ziel der Behebung von Defiziten im Bereich der öffentlichen Infrastrukt
 1. erläuternde Berichte der Länder und Kommunen oder weitergehende Nachweise verlangen und bei Ländern und Kommunen Bücher, Belege und sonstige Unterlagen einsehen sowie
 
 2. anlassbezogen örtliche Erhebungen durchführen.
+
+Ein unverhältnismäßiger Verwaltungsaufwand ist zu vermeiden.
 
 (4) Stellen die zuständigen Stellen der Länder oder der Bund eine nicht zweckentsprechende Mittelverwendung fest, sind die für die Durchführung der Investitionsmaßnahmen zuständigen Stellen verpflichtet, die entsprechenden Verfahren wieder aufzunehmen und die Mittel zurückzufordern.
 

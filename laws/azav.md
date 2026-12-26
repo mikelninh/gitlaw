@@ -26,6 +26,12 @@ Bei der Prüfung nach § 177 Absatz 2 Satz 1 Nummer 2 des Dritten Buches Sozialg
 
 4. eine Übersicht über sein aktuelles Angebot an Maßnahmen.
 
+Damit die fachkundige Stelle die Zuverlässigkeit des Trägers beurteilen kann, erhält sie von dem Träger grundsätzlich folgende Angaben und Nachweise:
+
+1. bei natürlichen Personen Name, Geburtsdatum, Geburtsort, zustellungsfähige Anschrift, Anschrift des Geschäftssitzes und der Zweigstellen, von denen aus die Maßnahmen der Arbeitsförderung angeboten werden sollen, sowie bei juristischen Personen und rechtsfähigen Personengesellschaften Name, Geburtsdatum und Geburtsort der Vertreterinnen oder der Vertreter nach Gesetz, Satzung oder Gesellschaftsvertrag, Anschrift des Geschäftssitzes und der Zweigstellen, von denen die Maßnahmen der Arbeitsförderung angeboten werden sollen und soweit der Träger in das Vereins- oder Handelsregister eingetragen ist, einen entsprechenden Auszug,
+
+2. eine Erklärung des Trägers, der gesetzlichen Vertreterin oder des gesetzlichen Vertreters oder bei juristischen Personen oder sonstigen Personenvereinigungen der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten über Vorstrafen, anhängige Strafverfahren, staatsanwaltschaftliche Ermittlungsverfahren und Gewerbeuntersagungen innerhalb der letzten fünf Jahre.
+
 (2) Die Fähigkeit des Trägers, die Eingliederung der Teilnehmenden nach § 178 Nummer 2 des Dritten Buches Sozialgesetzbuch zu unterstützen, setzt insbesondere voraus, dass er bei der Durchführung von Maßnahmen Lage und Entwicklung des Ausbildungs- und Arbeitsmarktes berücksichtigt. Damit die fachkundige Stelle diese Fähigkeit des Trägers beurteilen kann, erhält sie von dem Träger grundsätzlich folgende Angaben und Nachweise:
 
 1. eine Darstellung von Art und Umfang der Zusammenarbeit mit Akteuren des Ausbildungs- und Arbeitsmarktes vor Ort,
@@ -91,6 +97,8 @@ Bei der Prüfung nach § 177 Absatz 2 Satz 1 Nummer 2 des Dritten Buches Sozialg
 3. eine besondere technische Ausstattung oder
 
 4. eine besondere inhaltliche Ausgestaltung.
+
+Als besondere Aufwendungen können auch Kosten anerkannt werden, die auf eine barrierefreie Ausgestaltung der Maßnahme oder auf eine begründete geringere Teilnehmerzahl zurückzuführen sind.
 
 (5) Die Bundesagentur für Arbeit kann bei der Ermittlung der durchschnittlichen Kostensätze neben den ihr nach § 181 Absatz 8 des Dritten Buches Sozialgesetzbuch vorliegenden Daten auch die allgemeine Preisentwicklung oder die Lohnentwicklung im Bereich der beruflichen Erwachsenenbildung berücksichtigen, sofern der Anstieg bei den durchschnittlichen Kostensätzen die allgemeine Preis- und Lohnentwicklung nicht übersteigt.
 

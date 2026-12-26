@@ -2,11 +2,163 @@
 
 **Abkürzung:** GmbHG
 **Ausfertigungsdatum:** 1892-04-20
-**Stand:** Zuletzt geändert durch Art. 21 G v. 23.10.2024 I Nr. 323
+**Stand:** Zuletzt geändert durch Art. 5 G v. 30.11.2026 I Nr. 361
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Errichtung der Gesellschaft |  |
+| § 1 | Zweck; Gründerzahl |
+| § 2 | Form des Gesellschaftsvertrags |
+| § 3 | Inhalt des Gesellschaftsvertrags |
+| § 4 | Firma |
+| § 4a | Sitz der Gesellschaft |
+| § 5 | Stammkapital; Geschäftsanteil |
+| § 5a | Unternehmergesellschaft |
+| § 6 | Geschäftsführer |
+| § 7 | Anmeldung der Gesellschaft |
+| § 8 | Inhalt der Anmeldung |
+| § 9 | Überbewertung der Sacheinlagen |
+| § 9a | Ersatzansprüche der Gesellschaft |
+| § 9b | Verzicht auf Ersatzansprüche |
+| § 9c | Ablehnung der Eintragung |
+| § 10 | Inhalt der Eintragung |
+| § 11 | Rechtszustand vor der Eintragung |
+| § 12 | Bekanntmachungen der Gesellschaft |
+
+| Abschnitt 2 |  |
+| --- | --- |
+| Rechtsverhältnisse der Gesellschaft und der Gesellschafter |  |
+| § 13 | Juristische Person; Handelsgesellschaft |
+| § 14 | Einlagepflicht |
+| § 15 | Übertragung von Geschäftsanteilen |
+| § 16 | Rechtsstellung bei Wechsel der Gesellschafter oder Veränderung des Umfangs ihrer Beteiligung; Erwerb vom Nichtberechtigten |
+| § 17 | (weggefallen) |
+| § 18 | Mitberechtigung am Geschäftsanteil |
+| § 19 | Leistung der Einlagen |
+| § 20 | Verzugszinsen |
+| § 21 | Kaduzierung |
+| § 22 | Haftung der Rechtsvorgänger |
+| § 23 | Versteigerung des Geschäftsanteils |
+| § 24 | Aufbringung von Fehlbeträgen |
+| § 25 | Zwingende Vorschriften |
+| § 26 | Nachschusspflicht |
+| § 27 | Unbeschränkte Nachschusspflicht |
+| § 28 | Beschränkte Nachschusspflicht |
+| § 29 | Ergebnisverwendung |
+| § 30 | Kapitalerhaltung |
+| § 31 | Erstattung verbotener Rückzahlungen |
+| § 32 | Rückzahlung von Gewinn |
+| § 32a | (weggefallen) |
+| § 32b | (weggefallen) |
+| § 33 | Erwerb eigener Geschäftsanteile |
+| § 34 | Einziehung von Geschäftsanteilen |
+
+| Abschnitt 3 |  |
+| --- | --- |
+| Vertretung und Geschäftsführung |  |
+| § 35 | Vertretung der Gesellschaft |
+| § 35a | Angaben auf Geschäftsbriefen |
+| § 36 | Zielgrößen und Fristen zur gleichberechtigten Teilhabe von Frauen und Männern |
+| § 37 | Beschränkungen der Vertretungsbefugnis |
+| § 38 | Widerruf der Bestellung |
+| § 39 | Anmeldung der Geschäftsführer |
+| § 40 | Liste der Gesellschafter, Verordnungsermächtigung |
+| § 41 | Buchführung |
+| § 42 | Bilanz |
+| § 42a | Vorlage des Jahresabschlusses und des Lageberichts |
+| § 43 | Haftung der Geschäftsführer |
+| § 43a | Kreditgewährung aus Gesellschaftsvermögen |
+| § 44 | Stellvertreter von Geschäftsführern |
+| § 45 | Rechte der Gesellschafter |
+| § 46 | Aufgabenkreis der Gesellschafter |
+| § 47 | Abstimmung |
+| § 48 | Gesellschafterversammlung |
+| § 49 | Einberufung der Versammlung |
+| § 50 | Minderheitsrechte |
+| § 51 | Form der Einberufung |
+| § 51a | Auskunfts- und Einsichtsrecht |
+| § 51b | Gerichtliche Entscheidung über das Auskunfts- und Einsichtsrecht |
+| § 52 | Aufsichtsrat |
+
+| Abschnitt 4 |  |
+| --- | --- |
+| Abänderungen des Gesellschaftsvertrags |  |
+| § 53 | Form der Satzungsänderung |
+| § 54 | Anmeldung und Eintragung der Satzungsänderung |
+| § 55 | Erhöhung des Stammkapitals |
+| § 55a | Genehmigtes Kapital |
+| § 56 | Kapitalerhöhung mit Sacheinlagen |
+| § 56a | Leistungen auf das neue Stammkapital |
+| § 57 | Anmeldung der Erhöhung |
+| § 57a | Ablehnung der Eintragung |
+| § 57b | (weggefallen) |
+| § 57c | Kapitalerhöhung aus Gesellschaftsmitteln |
+| § 57d | Ausweisung von Kapital- und Gewinnrücklagen |
+| § 57e | Zugrundelegung der letzten Jahresbilanz; Prüfung |
+| § 57f | Anforderungen an die Bilanz |
+| § 57g | Vorherige Bekanntgabe des Jahresabschlusses |
+| § 57h | Arten der Kapitalerhöhung |
+| § 57i | Anmeldung und Eintragung des Erhöhungsbeschlusses |
+| § 57j | Verteilung der Geschäftsanteile |
+| § 57k | Teilrechte; Ausübung der Rechte |
+| § 57l | Teilnahme an der Erhöhung des Stammkapitals |
+| § 57m | Verhältnis der Rechte; Beziehungen zu Dritten |
+| § 57n | Gewinnbeteiligung der neuen Geschäftsanteile |
+| § 57o | Anschaffungskosten |
+| § 58 | Herabsetzung des Stammkapitals |
+| § 58a | Vereinfachte Kapitalherabsetzung |
+| § 58b | Beträge aus Rücklagenauflösung und Kapitalherabsetzung |
+| § 58c | Nichteintritt angenommener Verluste |
+| § 58d | Gewinnausschüttung |
+| § 58e | Beschluss über die Kapitalherabsetzung |
+| § 58f | Kapitalherabsetzung bei gleichzeitiger Erhöhung des Stammkapitals |
+| § 59 | (weggefallen) |
+
+| Abschnitt 5 |  |
+| --- | --- |
+| Auflösung und Nichtigkeit der Gesellschaft |  |
+| § 60 | Auflösungsgründe |
+| § 61 | Auflösung durch Urteil |
+| § 62 | Auflösung durch eine Verwaltungsbehörde |
+| § 63 | (weggefallen) |
+| § 64 | (weggefallen) |
+| § 65 | Anmeldung und Eintragung der Auflösung |
+| § 66 | Liquidatoren |
+| § 67 | Anmeldung der Liquidatoren |
+| § 68 | Zeichnung der Liquidatoren |
+| § 69 | Rechtsverhältnisse von Gesellschaft und Gesellschaftern |
+| § 70 | Aufgaben der Liquidatoren |
+| § 71 | Eröffnungsbilanz; Rechte und Pflichten |
+| § 72 | Vermögensverteilung |
+| § 73 | Sperrjahr |
+| § 74 | Schluss der Liquidation |
+| § 75 | Nichtigkeitsklage |
+| § 76 | Heilung von Mängeln durch Gesellschafterbeschluss |
+| § 77 | Wirkung der Nichtigkeit |
+| Abschnitt 6 |  |
+| Sondervorschriften bei Beteiligung des Bundes |  |
+| § 77a | Besetzung von Organen bei Gesellschaften mit Mehrheitsbeteiligung des Bundes |
+
+| Abschnitt 7 |  |
+| --- | --- |
+| Ordnungs-, Straf- und Bußgeldvorschriften |  |
+| § 78 | Anmeldepflichtige |
+| § 79 | Zwangsgelder |
+| § 80 | (weggefallen) |
+| § 81 | (weggefallen) |
+| § 82 | Falsche Angaben |
+| § 83 | (weggefallen) |
+| § 84 | Verletzung der Verlustanzeigepflicht |
+| § 85 | Verletzung der Geheimhaltungspflicht |
+| § 86 | Verletzung der Pflichten bei Abschlussprüfungen |
+| § 87 | Bußgeldvorschriften |
+| § 88 | Mitteilungen an die Abschlussprüferaufsichtsstelle |
+| Anlage 1 (zu § 2 Absatz 1a) |  |
+| Anlage 2 (zu § 2 Absatz 3) |  |
 
 ## Abschnitt 1: Errichtung der Gesellschaft
 
@@ -84,7 +236,21 @@ Sitz der Gesellschaft ist der Ort im Inland, den der Gesellschaftsvertrag bestim
 
 2. aufgrund eines gerichtlichen Urteils oder einer vollziehbaren Entscheidung einer Verwaltungsbehörde einen Beruf, einen Berufszweig, ein Gewerbe oder einen Gewerbezweig nicht ausüben darf, sofern der Unternehmensgegenstand ganz oder teilweise mit dem Gegenstand des Verbots übereinstimmt,
 
-3. wegen einer oder mehrerer vorsätzlich begangener Straftaten a)des Unterlassens der Stellung des Antrags auf Eröffnung des Insolvenzverfahrens (Insolvenzverschleppung),b)nach den §§ 283 bis 283d des Strafgesetzbuchs (Insolvenzstraftaten),c)der falschen Angaben nach § 82 dieses Gesetzes oder § 399 des Aktiengesetzes,d)der unrichtigen Darstellung nach § 400 des Aktiengesetzes, § 331 des Handelsgesetzbuchs, § 346 des Umwandlungsgesetzes oder § 17 des Publizitätsgesetzes odere)nach den §§ 263 bis 264a oder den §§ 265b bis 266a des Strafgesetzbuchs zu einer Freiheitsstrafe von mindestens einem Jahr des Unterlassens der Stellung des Antrags auf Eröffnung des Insolvenzverfahrens (Insolvenzverschleppung), nach den §§ 283 bis 283d des Strafgesetzbuchs (Insolvenzstraftaten), der falschen Angaben nach § 82 dieses Gesetzes oder § 399 des Aktiengesetzes, der unrichtigen Darstellung nach § 400 des Aktiengesetzes, § 331 des Handelsgesetzbuchs, § 346 des Umwandlungsgesetzes oder § 17 des Publizitätsgesetzes oder nach den §§ 263 bis 264a oder den §§ 265b bis 266a des Strafgesetzbuchs zu einer Freiheitsstrafe von mindestens einem Jahr verurteilt worden ist; dieser Ausschluss gilt für die Dauer von fünf Jahren seit der Rechtskraft des Urteils, wobei die Zeit nicht eingerechnet wird, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist.
+3. wegen einer oder mehrerer vorsätzlich begangener Straftaten
+
+a) des Unterlassens der Stellung des Antrags auf Eröffnung des Insolvenzverfahrens (Insolvenzverschleppung),
+
+b) nach den §§ 283 bis 283d des Strafgesetzbuchs (Insolvenzstraftaten),
+
+c) der falschen Angaben nach § 82 dieses Gesetzes oder § 399 des Aktiengesetzes,
+
+d) der unrichtigen Darstellung nach § 400 des Aktiengesetzes, § 331 des Handelsgesetzbuchs, § 346 des Umwandlungsgesetzes oder § 17 des Publizitätsgesetzes oder
+
+e) nach den §§ 263 bis 264a oder den §§ 265b bis 266a des Strafgesetzbuchs zu einer Freiheitsstrafe von mindestens einem Jahr
+
+verurteilt worden ist; dieser Ausschluss gilt für die Dauer von fünf Jahren seit der Rechtskraft des Urteils, wobei die Zeit nicht eingerechnet wird, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist.
+
+Satz 2 Nummer 2 gilt entsprechend, wenn die Person in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum einem vergleichbaren Verbot unterliegt. Satz 2 Nr. 3 gilt entsprechend bei einer Verurteilung im Ausland wegen einer Tat, die mit den in Satz 2 Nr. 3 genannten Taten vergleichbar ist.
 
 (3) Zu Geschäftsführern können Gesellschafter oder andere Personen bestellt werden. Die Bestellung erfolgt entweder im Gesellschaftsvertrag oder nach Maßgabe der Bestimmungen des dritten Abschnitts.
 
@@ -393,6 +559,8 @@ Die Geschäftsführer einer Gesellschaft, die der Mitbestimmung unterliegt, lege
 1. widerrufen und dabei die Wiederbestellung nach Ablauf des Zeitraums der in § 3 Absatz 1 und 2 des Mutterschutzgesetzes genannten Schutzfristen zugesichert werden,
 
 2. in den Fällen der Elternzeit, der Pflege eines Familienangehörigen oder der Krankheit widerrufen und dabei die Wiederbestellung nach einem Zeitraum von bis zu drei Monaten entsprechend dem Verlangen des Geschäftsführers zugesichert werden; von dem Widerruf der Bestellung kann abgesehen werden, wenn ein wichtiger Grund vorliegt.
+
+In den in Satz 2 Nummer 2 genannten Fällen kann die Bestellung des Geschäftsführers auf dessen Verlangen für einen Zeitraum von bis zu zwölf Monaten widerrufen werden. § 77a Absatz 2 findet auf Bestellungen während des Zeitraums nach den Sätzen 2 oder 3 keine Anwendung, wenn das Beteiligungsgebot ohne den Widerruf eingehalten wäre.
 
 ### § 39 — Anmeldung der Geschäftsführer
 
@@ -924,7 +1092,13 @@ Ein Mangel, der die Bestimmungen über den Gegenstand des Unternehmens betrifft,
 
 2. die große Kapitalgesellschaften (§ 267 Absatz 3 des Handelsgesetzbuchs) sind und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit vom Bund gehalten werden, oder
 
-3. die in der Regel mehr als 500 Arbeitnehmerinnen und Arbeitnehmer haben und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit a)vom Bund gehalten werden oderb)von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden. vom Bund gehalten werden oder von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden.
+3. die in der Regel mehr als 500 Arbeitnehmerinnen und Arbeitnehmer haben und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit
+
+a) vom Bund gehalten werden oder
+
+b) von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden.
+
+Anteile, die über ein Sondervermögen des Bundes gehalten werden, bleiben außer Betracht. Dem Bund stehen öffentlich-rechtliche Anstalten des Bundes, die unternehmerisch tätig sind, gleich.
 
 (2) Hat eine Gesellschaft mit beschränkter Haftung mit Mehrheitsbeteiligung des Bundes mehr als zwei Geschäftsführer, muss mindestens ein Geschäftsführer eine Frau und mindestens ein Geschäftsführer ein Mann sein. Eine Bestellung eines Geschäftsführers unter Verstoß gegen das Beteiligungsgebot ist nichtig. Gilt das Beteiligungsgebot nach Satz 1, entfällt eine Pflicht zur Zielgrößensetzung für die Geschäftsführung.
 
@@ -965,6 +1139,8 @@ Die in diesem Gesetz vorgesehenen Anmeldungen zum Handelsregister sind durch die
 4. als Geschäftsführer in der in § 57i Abs. 1 Satz 2 vorgeschriebenen Erklärung oder
 
 5. als Geschäftsführer einer Gesellschaft mit beschränkter Haftung oder als Geschäftsleiter einer ausländischen juristischen Person in der nach § 8 Abs. 3 Satz 1 oder § 39 Abs. 3 Satz 1 abzugebenden Versicherung oder als Liquidator in der nach § 67 Abs. 3 Satz 1 abzugebenden Versicherung
+
+falsche Angaben macht.
 
 (2) Ebenso wird bestraft, wer
 
@@ -1020,8 +1196,74 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 ### Anlage 1 — (zu § 2 Abs. 1a)
 
+(Fundstelle: BGBl. I 2008, 2044 - 2045)
+
 ### Anlage 2 — (zu § 2 Absatz 3)
 
-a) Musterprotokoll für die Gründung einer Einpersonengesellschaft mittels VideokommunikationUR. Nr.______________________________________Heute, den______________________________________,erschien mittels Videokommunikation vor mir,______________________________________,Notar/in mit dem Amtssitz in________________________________,Herr/Frau________________________________________________________________1.Der/Die Erschienene errichtet hiermit nach § 2 Absatz 3 GmbHG mittels einer Beurkundung im Wege der Videokommunikation nach den §§ 16a ff. BeurkG eine Gesellschaft mit beschränkter Haftung unter der Firma _____________________________________________________________________________________________________________________________mit dem Sitz in_______________________________________________________________________________________2.Gegenstand des Unternehmens ist __________________________________________________________3.Das Stammkapital der Gesellschaft beträgt _______________________ € (i. W. _______________________ Euro)und wird vollständig von:Herrn/Frau _______________________ (Geschäftsanteil Nr. 1) übernommen.Die Einlage ist in Geld zu erbringen, und zwar sofort in voller Höhe/zu 50 Prozent sofort, im Übrigen sobald die Gesellschafterversammlung ihre Einforderung beschließt.4.Zum Geschäftsführer der Gesellschaft wird/Zu den Geschäftsführern der Gesellschaft werdenHerr/Frau_______________________________________________________________________________________geboren am _______________________, wohnhaft in _____________________________________________________________________________________________________________________________________________________________________________________________bestellt.Der Geschäftsführer ist/Die Geschäftsführer sind von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs befreit. Ist nur ein Geschäftsführer bestellt, so vertritt dieser die Gesellschaft allein. Sind mehrere Geschäftsführer bestellt, so wird die Gesellschaft durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinschaftlich mit einem Prokuristen vertreten.5.Die Gesellschaft trägt die mit der Gründung verbundenen Kosten bis zu einem Gesamtbetrag von 600 €, höchstens jedoch bis zum Betrag ihres Stammkapitals. Darüberhinausgehende Kosten trägt der Gesellschafter.6.Von dieser Urkunde erhält eine Ausfertigung jeder Gesellschafter, beglaubigte Ablichtungen die Gesellschaft und das Registergericht (in elektronischer Form) sowie eine einfache Abschrift das Finanzamt – Körperschaftsteuerstelle –.7.Der/Die Erschienene wurden vom Notar/von der Notarin insbesondere auf Folgendes hingewiesen:_______________________________________________________________________________________ Der/Die Erschienene errichtet hiermit nach § 2 Absatz 3 GmbHG mittels einer Beurkundung im Wege der Videokommunikation nach den §§ 16a ff. BeurkG eine Gesellschaft mit beschränkter Haftung unter der Firma ______________________________________ _______________________________________________________________________________________ mit dem Sitz in _______________________________________________________________________________________ Gegenstand des Unternehmens ist __________________________________________________________ Das Stammkapital der Gesellschaft beträgt _______________________ € (i. W. _______________________ Euro)und wird vollständig von: Herrn/Frau _______________________ (Geschäftsanteil Nr. 1) übernommen. Die Einlage ist in Geld zu erbringen, und zwar sofort in voller Höhe/zu 50 Prozent sofort, im Übrigen sobald die Gesellschafterversammlung ihre Einforderung beschließt. Zum Geschäftsführer der Gesellschaft wird/Zu den Geschäftsführern der Gesellschaft werden Herr/Frau _______________________________________________________________________________________ geboren am _______________________, wohnhaft in _______________________ _______________________________________________________________________________________ _______________________________________________________________________________bestellt. Der Geschäftsführer ist/Die Geschäftsführer sind von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs befreit. Ist nur ein Geschäftsführer bestellt, so vertritt dieser die Gesellschaft allein. Sind mehrere Geschäftsführer bestellt, so wird die Gesellschaft durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinschaftlich mit einem Prokuristen vertreten. Die Gesellschaft trägt die mit der Gründung verbundenen Kosten bis zu einem Gesamtbetrag von 600 €, höchstens jedoch bis zum Betrag ihres Stammkapitals. Darüberhinausgehende Kosten trägt der Gesellschafter. Von dieser Urkunde erhält eine Ausfertigung jeder Gesellschafter, beglaubigte Ablichtungen die Gesellschaft und das Registergericht (in elektronischer Form) sowie eine einfache Abschrift das Finanzamt – Körperschaftsteuerstelle –. Der/Die Erschienene wurden vom Notar/von der Notarin insbesondere auf Folgendes hingewiesen: _______________________________________________________________________________________
+(Fundstelle: BGBl. I 2021, 3364 - 3366)
 
-b) Musterprotokoll für die Gründung einer Mehrpersonengesellschaft mittels VideokommunikationUR. Nr.______________________________________Heute, den______________________________________,erschien mittels Videokommunikation vor mir,______________________________________,Notar/in mit dem Amtssitz in________________________________,Herr/Frau________________________________________________________________Herr/Frau________________________________________________________________Herr/Frau________________________________________________________________1.Die Erschienenen errichten hiermit nach § 2 Absatz 3 GmbHG durch Beurkundung des Gesellschaftsvertrages mittels Videokommunikation nach den §§ 16a ff. BeurkG eine Gesellschaft mit beschränkter Haftung unter der Firma______________________________________________________________________________________________________________________________________________________________________________mit dem Sitz in_______________________________________________________________________________________2.Gegenstand des Unternehmens ist __________________________________________________________3.Das Stammkapital der Gesellschaft beträgt _______________________ € (i. W. _______________________ Euro)und wird wie folgt übernommen:Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________€ (i. W. _______________________ Euro) (Geschäftsanteil Nr. 1),Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________ € (i. W. _______________________Euro) (Geschäftsanteil Nr. 2),Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________ € (i. W. _______________________ Euro) (Geschäftsanteil Nr. 3).Die Einlagen sind in Geld zu erbringen, und zwar sofort in voller Höhe/zu 50 Prozent sofort, im Übrigen sobald die Gesellschafterversammlung ihre Einforderung beschließt.4.Zum Geschäftsführer der Gesellschaft wird/Zu den Geschäftsführern der Gesellschaft werdenHerr/Frau_______________________________________________________________________________________geboren am _______________________, wohnhaft in ______________________________________________________________________________________________________________Herr/Frau_______________________________________________________________________________________geboren am _______________________, wohnhaft in _____________________________________________________________________________________________________________________________________________________________________________________________bestellt.Der Geschäftsführer ist/Die Geschäftsführer sind von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs befreit. Ist nur ein Geschäftsführer bestellt, so vertritt dieser die Gesellschaft allein. Sind mehrere Geschäftsführer bestellt, so wird die Gesellschaft durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinschaftlich mit einem Prokuristen vertreten.5.Die Gesellschaft trägt die mit der Gründung verbundenen Kosten bis zu einem Gesamtbetrag von 600 €, höchstens jedoch bis zum Betrag ihres Stammkapitals. Darüberhinausgehende Kosten tragen die Gesellschafter im Verhältnis der Nennbeträge ihrer Geschäftsanteile.6.Von dieser Urkunde erhält eine Ausfertigung jeder Gesellschafter, beglaubigte Ablichtungen die Gesellschaft und das Registergericht (in elektronischer Form) sowie eine einfache Abschrift das Finanzamt – Körperschaftsteuerstelle –.7.Die Erschienenen wurden vom Notar/von der Notarin insbesondere auf Folgendes hingewiesen:_______________________________________________________________________________________ Die Erschienenen errichten hiermit nach § 2 Absatz 3 GmbHG durch Beurkundung des Gesellschaftsvertrages mittels Videokommunikation nach den §§ 16a ff. BeurkG eine Gesellschaft mit beschränkter Haftung unter der Firma _______________________________________________________________________________________ _______________________________________________________________________________________ mit dem Sitz in _______________________________________________________________________________________ Gegenstand des Unternehmens ist __________________________________________________________ Das Stammkapital der Gesellschaft beträgt _______________________ € (i. W. _______________________ Euro)und wird wie folgt übernommen: Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________€ (i. W. _______________________ Euro) (Geschäftsanteil Nr. 1), Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________ € (i. W. _______________________Euro) (Geschäftsanteil Nr. 2), Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________ € (i. W. _______________________ Euro) (Geschäftsanteil Nr. 3). Die Einlagen sind in Geld zu erbringen, und zwar sofort in voller Höhe/zu 50 Prozent sofort, im Übrigen sobald die Gesellschafterversammlung ihre Einforderung beschließt. Zum Geschäftsführer der Gesellschaft wird/Zu den Geschäftsführern der Gesellschaft werden Herr/Frau _______________________________________________________________________________________ geboren am _______________________, wohnhaft in _______________________ _______________________________________________________________________________________ Herr/Frau _______________________________________________________________________________________ geboren am _______________________, wohnhaft in _______________________ _______________________________________________________________________________________ _______________________________________________________________________________bestellt. Der Geschäftsführer ist/Die Geschäftsführer sind von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs befreit. Ist nur ein Geschäftsführer bestellt, so vertritt dieser die Gesellschaft allein. Sind mehrere Geschäftsführer bestellt, so wird die Gesellschaft durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinschaftlich mit einem Prokuristen vertreten. Die Gesellschaft trägt die mit der Gründung verbundenen Kosten bis zu einem Gesamtbetrag von 600 €, höchstens jedoch bis zum Betrag ihres Stammkapitals. Darüberhinausgehende Kosten tragen die Gesellschafter im Verhältnis der Nennbeträge ihrer Geschäftsanteile. Von dieser Urkunde erhält eine Ausfertigung jeder Gesellschafter, beglaubigte Ablichtungen die Gesellschaft und das Registergericht (in elektronischer Form) sowie eine einfache Abschrift das Finanzamt – Körperschaftsteuerstelle –. Die Erschienenen wurden vom Notar/von der Notarin insbesondere auf Folgendes hingewiesen: _______________________________________________________________________________________
+a)
+
+| Musterprotokoll für die Gründung einer Einpersonengesellschaft mittels Videokommunikation |  |
+| --- | --- |
+| UR. Nr. | ______________________________________ |
+| Heute, den | ______________________________________, |
+| erschien mittels Videokommunikation vor mir, | ______________________________________, |
+| Notar/in mit dem Amtssitz in |  |
+| ________________________________, |  |
+| Herr/Frau |  |
+| ________________________________ |  |
+| ________________________________ |  |
+| 1. Der/Die Erschienene errichtet hiermit nach § 2 Absatz 3 GmbHG mittels einer Beurkundung im Wege der Videokommunikation nach den §§ 16a ff. BeurkG eine Gesellschaft mit beschränkter Haftung unter der Firma ______________________________________ _______________________________________________________________________________________ mit dem Sitz in _______________________________________________________________________________________ |  |
+| 2. Gegenstand des Unternehmens ist __________________________________________________________ |  |
+| 3. Das Stammkapital der Gesellschaft beträgt _______________________ € (i. W. _______________________ Euro) und wird vollständig von: Herrn/Frau _______________________ (Geschäftsanteil Nr. 1) übernommen. Die Einlage ist in Geld zu erbringen, und zwar sofort in voller Höhe/zu 50 Prozent sofort, im Übrigen sobald die Gesellschafterversammlung ihre Einforderung beschließt. |  |
+| 4. Zum Geschäftsführer der Gesellschaft wird/Zu den Geschäftsführern der Gesellschaft werden Herr/Frau _______________________________________________________________________________________ geboren am _______________________, wohnhaft in _______________________ _______________________________________________________________________________________ _______________________________________________________________________________bestellt. Der Geschäftsführer ist/Die Geschäftsführer sind von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs befreit. Ist nur ein Geschäftsführer bestellt, so vertritt dieser die Gesellschaft allein. Sind mehrere Geschäftsführer bestellt, so wird die Gesellschaft durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinschaftlich mit einem Prokuristen vertreten. |  |
+| 5. Die Gesellschaft trägt die mit der Gründung verbundenen Kosten bis zu einem Gesamtbetrag von 600 €, höchstens jedoch bis zum Betrag ihres Stammkapitals. Darüberhinausgehende Kosten trägt der Gesellschafter. |  |
+| 6. Von dieser Urkunde erhält eine Ausfertigung jeder Gesellschafter, beglaubigte Ablichtungen die Gesellschaft und das Registergericht (in elektronischer Form) sowie eine einfache Abschrift das Finanzamt – Körperschaftsteuerstelle –. |  |
+| 7. Der/Die Erschienene wurden vom Notar/von der Notarin insbesondere auf Folgendes hingewiesen: _______________________________________________________________________________________ |  |
+
+b)
+
+| Musterprotokoll für die Gründung einer Mehrpersonengesellschaft mittels Videokommunikation |  |
+| --- | --- |
+| UR. Nr. | ______________________________________ |
+| Heute, den | ______________________________________, |
+| erschien mittels Videokommunikation vor mir, | ______________________________________, |
+| Notar/in mit dem Amtssitz in |  |
+| ________________________________, |  |
+| Herr/Frau |  |
+| ________________________________ |  |
+| ________________________________ |  |
+| Herr/Frau |  |
+| ________________________________ |  |
+| ________________________________ |  |
+| Herr/Frau |  |
+| ________________________________ |  |
+| ________________________________ |  |
+| 1. Die Erschienenen errichten hiermit nach § 2 Absatz 3 GmbHG durch Beurkundung des Gesellschaftsvertrages mittels Videokommunikation nach den §§ 16a ff. BeurkG eine Gesellschaft mit beschränkter Haftung unter der Firma _______________________________________________________________________________________ _______________________________________________________________________________________ mit dem Sitz in _______________________________________________________________________________________ |  |
+| 2. Gegenstand des Unternehmens ist __________________________________________________________ |  |
+| 3. Das Stammkapital der Gesellschaft beträgt _______________________ € (i. W. _______________________ Euro) und wird wie folgt übernommen: Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________€ (i. W. _______________________ Euro) (Geschäftsanteil Nr. 1), Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________ € (i. W. _______________________Euro) (Geschäftsanteil Nr. 2), Herr/Frau _______________________ übernimmt einen Geschäftsanteil mit einem Nennbetrag in Höhe von _______________________ € (i. W. _______________________ Euro) (Geschäftsanteil Nr. 3). Die Einlagen sind in Geld zu erbringen, und zwar sofort in voller Höhe/zu 50 Prozent sofort, im Übrigen sobald die Gesellschafterversammlung ihre Einforderung beschließt. |  |
+| 4. Zum Geschäftsführer der Gesellschaft wird/Zu den Geschäftsführern der Gesellschaft werden Herr/Frau _______________________________________________________________________________________ geboren am _______________________, wohnhaft in _______________________ _______________________________________________________________________________________ Herr/Frau _______________________________________________________________________________________ geboren am _______________________, wohnhaft in _______________________ _______________________________________________________________________________________ _______________________________________________________________________________bestellt. Der Geschäftsführer ist/Die Geschäftsführer sind von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs befreit. Ist nur ein Geschäftsführer bestellt, so vertritt dieser die Gesellschaft allein. Sind mehrere Geschäftsführer bestellt, so wird die Gesellschaft durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer gemeinschaftlich mit einem Prokuristen vertreten. |  |
+| 5. Die Gesellschaft trägt die mit der Gründung verbundenen Kosten bis zu einem Gesamtbetrag von 600 €, höchstens jedoch bis zum Betrag ihres Stammkapitals. Darüberhinausgehende Kosten tragen die Gesellschafter im Verhältnis der Nennbeträge ihrer Geschäftsanteile. |  |
+| 6. Von dieser Urkunde erhält eine Ausfertigung jeder Gesellschafter, beglaubigte Ablichtungen die Gesellschaft und das Registergericht (in elektronischer Form) sowie eine einfache Abschrift das Finanzamt – Körperschaftsteuerstelle –. |  |
+| 7. Die Erschienenen wurden vom Notar/von der Notarin insbesondere auf Folgendes hingewiesen: _______________________________________________________________________________________ |  |
+
+Nicht Zutreffendes streichen. Bei juristischen Personen ist die Anrede Herr/Frau wegzulassen.
+
+Hier sind neben der Bezeichnung des Gesellschafters und den Angaben zur notariellen Identitätsfeststellung ggf. der Güterstand und die Zustimmung des Ehegatten sowie die Angaben zu einer etwaigen Vertretung zu vermerken.
+
+Nicht Zutreffendes streichen. Bei der Unternehmergesellschaft muss die zweite Alternative gestrichen werden.
+
+Nicht Zutreffendes streichen.
+
+Weitere Geschäftsführer können ergänzt werden.
+
+Nicht Zutreffendes streichen. Bei juristischen Personen ist die Anrede Herr/Frau wegzulassen.
+
+Hier sind jeweils neben der Bezeichnung des Gesellschafters und den Angaben zur notariellen Identitätsfeststellung ggf. der Güterstand und die Zustimmung des Ehegatten sowie die Angaben zu einer etwaigen Vertretung zu vermerken.
+
+Nicht Zutreffendes streichen.
+
+Nicht Zutreffendes streichen. Bei der Unternehmergesellschaft muss die zweite Alternative gestrichen werden.
+
+Weitere Geschäftsführer können ergänzt werden.

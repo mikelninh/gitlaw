@@ -3,6 +3,7 @@
 **Abkürzung:** MTSKraftV
 **Ausfertigungsdatum:** 2013-03-22
 **Stand:** Geändert durch Art. 27 G v. 6.5.2024 I Nr. 149
+**Hinweis:** Der § 4 Abs. 2 ist gem. Bek. v. 23.8.2013 I 3304 am 31.8.2013 in Kraft getreten.; Die §§ 5 und 7 sind gem. Bek. v. 23.8.2013 I 3304 am 1.12.2013 in Kraft getreten.
 
 ---
 
@@ -44,6 +45,8 @@ Diese Rechtsverordnung bestimmt
 
 2. und falls vorhanden, seine Firma, den Namen einer vertretungsberechtigten Person, Telefaxnummer und E-Mail-Adresse.
 
+Außerdem hat der Meldepflichtige glaubhaft zu machen, dass es sich bei ihm um einen Meldepflichtigen nach Absatz 1 handelt. Änderungen der Daten nach Satz 1 sind der Markttransparenzstelle unverzüglich zu übermitteln.
+
 ### § 3 — Befreiung von der Meldepflicht
 
 (1) Die Markttransparenzstelle stellt einen Meldepflichtigen auf Antrag von den Pflichten zur Übermittlung der Angaben nach § 4 Absatz 1 und 2 frei, wenn
@@ -66,6 +69,8 @@ Diese Rechtsverordnung bestimmt
 
 4. und falls vorhanden, Unternehmenskennzeichen der Tankstelle im Sinne von § 5 Absatz 2 Satz 1 des Markengesetzes.
 
+Änderungen der Grunddaten sind der Markttransparenzstelle in der Woche vor ihrer Geltung zu übermitteln.
+
 (2) Der Meldepflichtige hat der Markttransparenzstelle für jede der Tankstellen, bei denen er über die Preissetzungshoheit verfügt, bei jeder Änderung eines der Kraftstoffpreise für die Kraftstoffsorten Super E5, Super E10 und Diesel den jeweils neuen Verkaufspreis der betreffenden Kraftstoffsorte zu übermitteln (Preisdaten). Die Preisänderungen sind der Markttransparenzstelle unter Angabe ihres Änderungszeitpunktes innerhalb von fünf Minuten nach der Änderung zu übermitteln. Der Änderungszeitpunkt ist der Zeitpunkt, zu dem die Änderung an der Zapfsäule wirksam wird.
 
 (3) Die Verpflichtungen nach den Absätzen 1 und 2 können durch einen Erfüllungsgehilfen des Meldepflichtigen (Preismelder) erfüllt werden, wenn der Meldepflichtige
@@ -75,6 +80,8 @@ Diese Rechtsverordnung bestimmt
 2. alle Angaben nach den Absätzen 1 und 2 ausschließlich über den Preismelder an die Markttransparenzstelle übermittelt und
 
 3. den Preismelder ermächtigt hat, alle Rückmeldungen der Markttransparenzstelle zu Übermittlungen nach den Absätzen 1 und 2 entgegenzunehmen.
+
+Änderungen der Angaben nach Satz 1 Nummer 1 sind der Markttransparenzstelle unverzüglich zu übermitteln.
 
 (4) Die Daten nach den Absätzen 1 und 2 sind elektronisch über die Standardschnittstelle der Markttransparenzstelle nach § 8 Absatz 2 zu übermitteln. Änderungsmeldungen nach den Absätzen 1 und 2 sind auf die jeweils geänderten Daten zu beschränken. Die Markttransparenzstelle stellt umgehend eine elektronische Rückmeldung zu den eingegangenen Daten zur Verfügung.
 
@@ -92,7 +99,25 @@ Die Markttransparenzstelle erteilt auf Antrag die Zulassung eines Anbieters von 
 
 1. die nach § 5 Absatz 1 von der Markttransparenzstelle zur Verfügung gestellten Daten verwendet werden, um die Verbraucherinnen und Verbraucher von Kraftstoffen über die bundesweit aktuellen Kraftstoffpreise zu informieren, und
 
-2. die Verbraucherinformation über die bundesweit aktuellen Kraftstoffpreise a)auf Dauer angelegt ist,b)mittels eines bundesweit verfügbaren Informationsdienstes veröffentlicht wird undc)nicht auf einen bestimmten Nutzerkreis beschränkt ist. auf Dauer angelegt ist, mittels eines bundesweit verfügbaren Informationsdienstes veröffentlicht wird und nicht auf einen bestimmten Nutzerkreis beschränkt ist.
+2. die Verbraucherinformation über die bundesweit aktuellen Kraftstoffpreise
+
+a) auf Dauer angelegt ist,
+
+b) mittels eines bundesweit verfügbaren Informationsdienstes veröffentlicht wird und
+
+c) nicht auf einen bestimmten Nutzerkreis beschränkt ist.
+
+Der Antrag hat zudem folgende Angaben zu enthalten:
+
+1. den Namen und die Anschrift des Antragstellers, falls vorhanden, dessen Telefaxnummer und E-Mail-Adresse,
+
+2. die Bezeichnung des Verbraucher-Informationsdienstes,
+
+3. den Namen einer Kontaktperson unter Angabe von deren Telefonnummer,
+
+4. und falls vorhanden, den Namen des gesetzlichen Vertreters oder des Verantwortlichen nach § 5 des Digitale-Dienste-Gesetzes oder des § 18 Absatz 2 des Medienstaatsvertrags sowie dessen Adresse und Telefonnummer sowie, falls vorhanden, dessen Telefaxnummer und E-Mail-Adresse.
+
+Änderungen der Angaben nach den Sätzen 1 und 2 sind der Markttransparenzstelle unverzüglich zu übermitteln.
 
 ### § 7 — Information der Verbraucherinnen und Verbraucher von Kraftstoffen
 

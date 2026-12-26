@@ -2,14 +2,204 @@
 
 **Abkürzung:** SGB 10
 **Ausfertigungsdatum:** 1980-08-18
-**Stand:** Neugefasst durch Bek. v. 18.1.2001 I 130;
+**Stand:** zuletzt geändert durch Art. 2 G v. 15.10.2026 I Nr. 307
+**Hinweis:** Neugefasst durch Bek. v. 18.1.2001 I 130;
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Anwendungsbereich, Zuständigkeit,
-Amtshilfe
+| Erstes Kapitel |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Verwaltungsverfahren |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Anwendungsbereich, Zuständigkeit, Amtshilfe |  |  |
+| § 1 | Anwendungsbereich |  |  |  |  |
+| § 2 | Örtliche Zuständigkeit |  |  |  |  |
+| § 3 | Amtshilfepflicht |  |  |  |  |
+| § 4 | Voraussetzungen und Grenzen der Amtshilfe |  |  |  |  |
+| § 5 | Auswahl der Behörde |  |  |  |  |
+| § 6 | Durchführung der Amtshilfe |  |  |  |  |
+| § 7 | Kosten der Amtshilfe |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Allgemeine Vorschriften über das Verwaltungsverfahren |  |  |
+|  |  |  |  | Erster Titel |  |
+|  |  |  |  |  | Verfahrensgrundsätze |
+| § 8 | Begriff des Verwaltungsverfahrens |  |  |  |  |
+| § 9 | Nichtförmlichkeit des Verwaltungsverfahrens |  |  |  |  |
+| § 10 | Beteiligungsfähigkeit |  |  |  |  |
+| § 11 | Vornahme von Verfahrenshandlungen |  |  |  |  |
+| § 12 | Beteiligte |  |  |  |  |
+| § 13 | Bevollmächtigte und Beistände |  |  |  |  |
+| § 14 | Bestellung eines Empfangsbevollmächtigten |  |  |  |  |
+| § 15 | Bestellung eines Vertreters von Amts wegen |  |  |  |  |
+| § 16 | Ausgeschlossene Personen |  |  |  |  |
+| § 17 | Besorgnis der Befangenheit |  |  |  |  |
+| § 18 | Beginn des Verfahrens |  |  |  |  |
+| § 19 | Amtssprache |  |  |  |  |
+| § 20 | Untersuchungsgrundsatz |  |  |  |  |
+| § 21 | Beweismittel |  |  |  |  |
+| § 22 | Vernehmung durch das Sozial- oder Verwaltungsgericht |  |  |  |  |
+| § 23 | Glaubhaftmachung, Versicherung an Eides statt |  |  |  |  |
+| § 24 | Anhörung Beteiligter |  |  |  |  |
+| § 25 | Akteneinsicht durch Beteiligte |  |  |  |  |
+|  |  |  |  | Zweiter Titel |  |
+|  |  |  |  |  | Fristen, Termine, Wiedereinsetzung |
+| § 26 | Fristen und Termine |  |  |  |  |
+| § 27 | Wiedereinsetzung in den vorigen Stand |  |  |  |  |
+| § 28 | Wiederholte Antragstellung |  |  |  |  |
+|  |  |  |  | Dritter Titel |  |
+|  |  |  |  |  | Amtliche Beglaubigung |
+| § 29 | Beglaubigung von Dokumenten |  |  |  |  |
+| § 30 | Beglaubigung von Unterschriften |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Verwaltungsakt |  |  |
+|  |  |  |  | Erster Titel |  |
+|  |  |  |  |  | Zustandekommen des Verwaltungsaktes |
+| § 31 | Begriff des Verwaltungsaktes |  |  |  |  |
+| § 31a | Vollständig automatisierter Erlass eines Verwaltungsaktes |  |  |  |  |
+| § 32 | Nebenbestimmungen zum Verwaltungsakt |  |  |  |  |
+| § 33 | Bestimmtheit und Form des Verwaltungsaktes |  |  |  |  |
+| § 34 | Zusicherung |  |  |  |  |
+| § 35 | Begründung des Verwaltungsaktes |  |  |  |  |
+| § 36 | Rechtsbehelfsbelehrung |  |  |  |  |
+| § 37 | Bekanntgabe des Verwaltungsaktes |  |  |  |  |
+| § 38 | Offenbare Unrichtigkeiten im Verwaltungsakt |  |  |  |  |
+|  |  |  |  | Zweiter Titel |  |
+|  |  |  |  |  | Bestandskraft des Verwaltungsaktes |
+| § 39 | Wirksamkeit des Verwaltungsaktes |  |  |  |  |
+| § 40 | Nichtigkeit des Verwaltungsaktes |  |  |  |  |
+| § 41 | Heilung von Verfahrens- und Formfehlern |  |  |  |  |
+| § 42 | Folgen von Verfahrens- und Formfehlern |  |  |  |  |
+| § 43 | Umdeutung eines fehlerhaften Verwaltungsaktes |  |  |  |  |
+| § 44 | Rücknahme eines rechtswidrigen nicht begünstigenden Verwaltungsaktes |  |  |  |  |
+| § 45 | Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes |  |  |  |  |
+| § 46 | Widerruf eines rechtmäßigen nicht begünstigenden Verwaltungsaktes |  |  |  |  |
+| § 47 | Widerruf eines rechtmäßigen begünstigenden Verwaltungsaktes |  |  |  |  |
+| § 48 | Aufhebung eines Verwaltungsaktes mit Dauerwirkung bei Änderung der Verhältnisse |  |  |  |  |
+| § 49 | Rücknahme und Widerruf im Rechtsbehelfsverfahren |  |  |  |  |
+| § 50 | Erstattung zu Unrecht erbrachter Leistungen |  |  |  |  |
+| § 51 | Rückgabe von Urkunden und Sachen |  |  |  |  |
+|  |  |  |  | Dritter Titel |  |
+|  |  |  |  |  | Verjährungsrechtliche Wirkungen des Verwaltungsaktes |
+| § 52 | Hemmung der Verjährung durch Verwaltungsakt |  |  |  |  |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Öffentlich-rechtlicher Vertrag |  |  |
+| § 53 | Zulässigkeit des öffentlich-rechtlichen Vertrages |  |  |  |  |
+| § 54 | Vergleichsvertrag |  |  |  |  |
+| § 55 | Austauschvertrag |  |  |  |  |
+| § 56 | Schriftform |  |  |  |  |
+| § 57 | Zustimmung von Dritten und Behörden |  |  |  |  |
+| § 58 | Nichtigkeit des öffentlich-rechtlichen Vertrages |  |  |  |  |
+| § 59 | Anpassung und Kündigung in besonderen Fällen |  |  |  |  |
+| § 60 | Unterwerfung unter die sofortige Vollstreckung |  |  |  |  |
+| § 61 | Ergänzende Anwendung von Vorschriften |  |  |  |  |
+|  |  | Fünfter Abschnitt |  |  |  |
+|  |  |  | Rechtsbehelfsverfahren |  |  |
+| § 62 | Rechtsbehelfe gegen Verwaltungsakte |  |  |  |  |
+| § 63 | Erstattung von Kosten im Vorverfahren |  |  |  |  |
+|  |  | Sechster Abschnitt |  |  |  |
+|  |  |  | Kosten, Zustellung und Vollstreckung |  |  |
+| § 64 | Kostenfreiheit |  |  |  |  |
+| § 65 | Zustellung |  |  |  |  |
+| § 66 | Vollstreckung |  |  |  |  |
+| Zweites Kapitel |  |  |  |  |  |
+|  | Schutz der Sozialdaten |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Begriffsbestimmungen |  |  |
+| § 67 | Begriffsbestimmungen |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Verarbeitung von Sozialdaten |  |  |
+| § 67a | Erhebung von Sozialdaten |  |  |  |  |
+| § 67b | Speicherung, Veränderung, Nutzung, Übermittlung, Einschränkung der Verarbeitung und Löschung von Sozialdaten |  |  |  |  |
+| § 67c | Zweckbindung sowie Speicherung, Veränderung und Nutzung von Sozialdaten zu anderen Zwecken |  |  |  |  |
+| § 67d | Übermittlungsgrundsätze |  |  |  |  |
+| § 67e | Erhebung und Übermittlung zur Bekämpfung von Leistungsmissbrauch und illegaler Ausländerbeschäftigung |  |  |  |  |
+| § 67f | Erhebung und Übermittlung von Sozialdaten zur Nachweiserbringung |  |  |  |  |
+| § 68 | Übermittlung für Aufgaben der Polizeibehörden, der Staatsanwaltschaften, Gerichte und der Behörden der Gefahrenabwehr |  |  |  |  |
+| § 69 | Übermittlung für die Erfüllung sozialer Aufgaben |  |  |  |  |
+| § 70 | Übermittlung für die Durchführung des Arbeitsschutzes |  |  |  |  |
+| § 71 | Übermittlung für die Erfüllung besonderer gesetzlicher Pflichten und Mitteilungsbefugnisse |  |  |  |  |
+| § 72 | Übermittlung für den Schutz der inneren und äußeren Sicherheit |  |  |  |  |
+| § 73 | Übermittlung für die Durchführung eines Strafverfahrens |  |  |  |  |
+| § 74 | Übermittlung bei Verletzung der Unterhaltspflicht und beim Versorgungsausgleich |  |  |  |  |
+| § 74a | Übermittlung zur Durchsetzung öffentlich-rechtlicher Ansprüche und im Vollstreckungsverfahren |  |  |  |  |
+| § 75 | Übermittlung von Sozialdaten für die Forschung und Planung |  |  |  |  |
+| § 76 | Einschränkung der Übermittlungsbefugnis bei besonders schutzwürdigen Sozialdaten |  |  |  |  |
+| § 77 | Übermittlung ins Ausland und an internationale Organisationen |  |  |  |  |
+| § 77a | Grenzüberschreitende Nachweisabrufe |  |  |  |  |
+| § 78 | Zweckbindung und Geheimhaltungspflicht eines Dritten, an den Daten übermittelt werden |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Besondere Datenverarbeitungsarten |  |  |
+| § 79 | Einrichtung automatisierter Verfahren auf Abruf |  |  |  |  |
+| § 80 | Verarbeitung von Sozialdaten im Auftrag |  |  |  |  |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Rechte der betroffenen Person, Beauftragte für den Datenschutz und Schlussvorschriften |  |  |
+| § 81 | Recht auf Anrufung, Beauftragte für den Datenschutz |  |  |  |  |
+| § 81a | Gerichtlicher Rechtsschutz |  |  |  |  |
+| § 81b | Klagen gegen den Verantwortlichen oder Auftragsverarbeiter |  |  |  |  |
+| § 81c | Antrag auf gerichtliche Entscheidung bei angenommener Europarechtswidrigkeit eines Angemessenheitsbeschlusses der Europäischen Kommission |  |  |  |  |
+| § 82 | Informationspflichten bei der Erhebung von Sozialdaten bei der betroffenen Person |  |  |  |  |
+| § 82a | Informationspflichten, wenn Sozialdaten nicht bei der betroffenen Person erhoben wurden |  |  |  |  |
+| § 83 | Auskunftsrecht der betroffenen Personen |  |  |  |  |
+| § 83a | (weggefallen) |  |  |  |  |
+| § 84 | Recht auf Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch |  |  |  |  |
+| § 85 | Strafvorschriften |  |  |  |  |
+| § 85a | Bußgeldvorschriften |  |  |  |  |
+| Drittes Kapitel |  |  |  |  |  |
+|  | Zusammenarbeit der Leistungsträger und ihre Beziehungen zu Dritten |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Zusammenarbeit der Leistungsträger untereinander und mit Dritten |  |  |
+|  |  |  |  | Erster Titel |  |
+|  |  |  |  |  | Allgemeine Vorschriften |
+| § 86 | Zusammenarbeit |  |  |  |  |
+|  |  |  |  | Zweiter Titel |  |
+|  |  |  |  |  | Zusammenarbeit der Leistungsträger untereinander |
+| § 87 | Beschleunigung der Zusammenarbeit |  |  |  |  |
+| § 88 | Auftrag |  |  |  |  |
+| § 89 | Ausführung des Auftrags |  |  |  |  |
+| § 90 | Anträge und Widerspruch beim Auftrag |  |  |  |  |
+| § 91 | Erstattung von Aufwendungen |  |  |  |  |
+| § 92 | Kündigung des Auftrags |  |  |  |  |
+| § 93 | Gesetzlicher Auftrag |  |  |  |  |
+| § 94 | Arbeitsgemeinschaften |  |  |  |  |
+| § 95 | Zusammenarbeit bei Planung und Forschung |  |  |  |  |
+| § 96 | Ärztliche Untersuchungen, psychologische Eignungsuntersuchungen |  |  |  |  |
+|  |  |  |  | Dritter Titel |  |
+|  |  |  |  |  | Zusammenarbeit der Leistungsträger mit Dritten |
+| § 97 | Durchführung von Aufgaben durch Dritte |  |  |  |  |
+| § 98 | Auskunftspflicht des Arbeitgebers |  |  |  |  |
+| § 99 | Auskunftspflicht von Angehörigen, Unterhaltspflichtigen oder sonstigen Personen |  |  |  |  |
+| § 100 | Auskunftspflicht des Arztes oder Angehörigen eines anderen Heilberufs |  |  |  |  |
+| § 101 | Auskunftspflicht der Leistungsträger |  |  |  |  |
+| § 101a | Mitteilungen der Meldebehörden |  |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Erstattungsansprüche der Leistungsträger untereinander |  |  |
+| § 102 | Anspruch des vorläufig leistenden Leistungsträgers |  |  |  |  |
+| § 103 | Anspruch des Leistungsträgers, dessen Leistungsverpflichtung nachträglich entfallen ist |  |  |  |  |
+| § 104 | Anspruch des nachrangig verpflichteten Leistungsträgers |  |  |  |  |
+| § 105 | Anspruch des unzuständigen Leistungsträgers |  |  |  |  |
+| § 106 | Rangfolge bei mehreren Erstattungsberechtigten |  |  |  |  |
+| § 107 | Erfüllung |  |  |  |  |
+| § 108 | Erstattung in Geld, Verzinsung |  |  |  |  |
+| § 109 | Verwaltungskosten und Auslagen |  |  |  |  |
+| § 110 | Pauschalierung |  |  |  |  |
+| § 111 | Ausschlussfrist |  |  |  |  |
+| § 112 | Rückerstattung |  |  |  |  |
+| § 113 | Verjährung |  |  |  |  |
+| § 114 | Rechtsweg |  |  |  |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Erstattungs- und Ersatzansprüche der Leistungsträger gegen Dritte |  |  |
+| § 115 | Ansprüche gegen den Arbeitgeber |  |  |  |  |
+| § 116 | Ansprüche gegen Schadenersatzpflichtige |  |  |  |  |
+| § 117 | Schadenersatzansprüche mehrerer Leistungsträger |  |  |  |  |
+| § 118 | Bindung der Gerichte |  |  |  |  |
+| § 119 | Übergang von Beitragsansprüchen |  |  |  |  |
+| Viertes Kapitel |  |  |  |  |  |
+|  | Übergangs- und Schlussvorschriften |  |  |  |  |
+| § 120 | Übergangsregelung |  |  |  |  |
+
+## Erster Abschnitt: Anwendungsbereich, Zuständigkeit, Amtshilfe
 
 ### § 1 — Anwendungsbereich
 
@@ -56,6 +246,8 @@ Amtshilfe
 1. sie hierzu aus rechtlichen Gründen nicht in der Lage ist,
 
 2. durch die Hilfeleistung dem Wohl des Bundes oder eines Landes erhebliche Nachteile bereitet würden.
+
+Die ersuchte Behörde ist insbesondere zur Vorlage von Urkunden oder Akten sowie zur Erteilung von Auskünften nicht verpflichtet, wenn die Vorgänge nach einem Gesetz oder ihrem Wesen nach geheim gehalten werden müssen.
 
 (3) Die ersuchte Behörde braucht Hilfe nicht zu leisten, wenn
 
@@ -191,6 +383,8 @@ Ein Beteiligter ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschäft
 
 6. wer außerhalb seiner amtlichen Eigenschaft in der Angelegenheit ein Gutachten abgegeben hat oder sonst tätig geworden ist.
 
+Dem Beteiligten steht gleich, wer durch die Tätigkeit oder durch die Entscheidung einen unmittelbaren Vorteil oder Nachteil erlangen kann. Dies gilt nicht, wenn der Vor- oder Nachteil nur darauf beruht, dass jemand einer Berufs- oder Bevölkerungsgruppe angehört, deren gemeinsame Interessen durch die Angelegenheit berührt werden.
+
 (2) Absatz 1 gilt nicht für Wahlen zu einer ehrenamtlichen Tätigkeit und für die Abberufung von ehrenamtlich Tätigen. Absatz 1 Nr. 3 und 5 gilt auch nicht für das Verwaltungsverfahren auf Grund der Beziehungen zwischen Ärzten, Zahnärzten und Krankenkassen.
 
 (3) Wer nach Absatz 1 ausgeschlossen ist, darf bei Gefahr im Verzug unaufschiebbare Maßnahmen treffen.
@@ -214,6 +408,14 @@ Ein Beteiligter ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschäft
 7. Geschwister der Eltern,
 
 8. Personen, die durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Eltern und Kind miteinander verbunden sind (Pflegeeltern und Pflegekinder).
+
+Angehörige sind die in Satz 1 aufgeführten Personen auch dann, wenn
+
+1. in den Fällen der Nummern 2, 3 und 6 die die Beziehung begründende Ehe oder Lebenspartnerschaft nicht mehr besteht,
+
+2. in den Fällen der Nummern 3 bis 7 die Verwandtschaft oder Schwägerschaft durch Annahme als Kind erloschen ist,
+
+3. im Fall der Nummer 8 die häusliche Gemeinschaft nicht mehr besteht, sofern die Personen weiterhin wie Eltern und Kind miteinander verbunden sind.
 
 ### § 17 — Besorgnis der Befangenheit
 
@@ -260,6 +462,8 @@ Die Behörde entscheidet nach pflichtgemäßem Ermessen, ob und wann sie ein Ver
 3. Urkunden und Akten beiziehen,
 
 4. den Augenschein einnehmen.
+
+Urkunden und Akten können auch in elektronischer Form beigezogen werden, es sei denn, durch Rechtsvorschrift ist etwas anderes bestimmt.
 
 (2) Die Beteiligten sollen bei der Ermittlung des Sachverhalts mitwirken. Sie sollen insbesondere ihnen bekannte Tatsachen und Beweismittel angeben. Eine weitergehende Pflicht, bei der Ermittlung des Sachverhalts mitzuwirken, insbesondere eine Pflicht zum persönlichen Erscheinen oder zur Aussage, besteht nur, soweit sie durch Rechtsvorschrift besonders vorgesehen ist.
 
@@ -387,13 +591,25 @@ Die Behörde entscheidet nach pflichtgemäßem Ermessen, ob und wann sie ein Ver
 
 3. Ausdrucken elektronischer Dokumente,
 
-4. elektronischen Dokumenten,a)die zur Abbildung eines Schriftstücks hergestellt wurden,b)die ein anderes technisches Format als das Ausgangsdokument, das verbunden ist mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde, erhalten haben. die zur Abbildung eines Schriftstücks hergestellt wurden, die ein anderes technisches Format als das Ausgangsdokument, das verbunden ist mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde, erhalten haben.
+4. elektronischen Dokumenten,
+
+a) die zur Abbildung eines Schriftstücks hergestellt wurden,
+
+b) die ein anderes technisches Format als das Ausgangsdokument, das verbunden ist mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde, erhalten haben.
 
 (5) Der Beglaubigungsvermerk muss zusätzlich zu den Angaben nach Absatz 3 Satz 2 bei der Beglaubigung
 
-1. des Ausdrucks eines elektronischen Dokuments, das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde verbunden ist, die Feststellungen enthalten, a)wen die Signaturprüfung als Inhaber der Signatur oder welche Behörde die Signaturprüfung als Inhaber des Siegels ausweist,b)welchen Zeitpunkt die Signaturprüfung für die Anbringung der Signatur oder des Siegels ausweist undc)welche Zertifikate mit welchen Daten dieser Signatur oder diesem Siegel zugrunde lagen; wen die Signaturprüfung als Inhaber der Signatur oder welche Behörde die Signaturprüfung als Inhaber des Siegels ausweist, welchen Zeitpunkt die Signaturprüfung für die Anbringung der Signatur oder des Siegels ausweist und welche Zertifikate mit welchen Daten dieser Signatur oder diesem Siegel zugrunde lagen;
+1. des Ausdrucks eines elektronischen Dokuments, das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde verbunden ist, die Feststellungen enthalten,
+
+a) wen die Signaturprüfung als Inhaber der Signatur oder welche Behörde die Signaturprüfung als Inhaber des Siegels ausweist,
+
+b) welchen Zeitpunkt die Signaturprüfung für die Anbringung der Signatur oder des Siegels ausweist und
+
+c) welche Zertifikate mit welchen Daten dieser Signatur oder diesem Siegel zugrunde lagen;
 
 2. eines elektronischen Dokuments den Namen des für die Beglaubigung zuständigen Bediensteten und die Bezeichnung der Behörde, die die Beglaubigung vornimmt, enthalten; die Unterschrift des für die Beglaubigung zuständigen Bediensteten und das Dienstsiegel nach Absatz 3 Satz 2 Nummer 4 werden durch eine dauerhaft überprüfbare qualifizierte elektronische Signatur oder durch ein dauerhaft überprüfbares qualifiziertes elektronisches Siegel der Behörde ersetzt.
+
+Wird ein elektronisches Dokument, das ein anderes technisches Format erhalten hat als das Ausgangsdokument, das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde verbunden ist, nach Satz 1 Nummer 2 beglaubigt, so muss der Beglaubigungsvermerk zusätzlich die Feststellungen nach Satz 1 Nummer 1 für das Ausgangsdokument enthalten.
 
 (6) Die nach Absatz 4 hergestellten Dokumente stehen, sofern sie beglaubigt sind, beglaubigten Abschriften gleich.
 
@@ -445,6 +661,12 @@ Ein Verwaltungsakt kann vollständig durch automatische Einrichtungen erlassen w
 
 3. einem Vorbehalt des Widerrufs
 
+oder verbunden werden mit
+
+4. einer Bestimmung, durch die dem Begünstigten ein Tun, Dulden oder Unterlassen vorgeschrieben wird (Auflage),
+
+5. einem Vorbehalt der nachträglichen Aufnahme, Änderung oder Ergänzung einer Auflage.
+
 (3) Eine Nebenbestimmung darf dem Zweck des Verwaltungsaktes nicht zuwiderlaufen.
 
 ### § 33 — Bestimmtheit und Form des Verwaltungsaktes
@@ -453,7 +675,7 @@ Ein Verwaltungsakt kann vollständig durch automatische Einrichtungen erlassen w
 
 (2) Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. Ein mündlicher Verwaltungsakt ist schriftlich oder elektronisch zu bestätigen, wenn hieran ein berechtigtes Interesse besteht und der Betroffene dies unverzüglich verlangt. Ein elektronischer Verwaltungsakt ist unter denselben Voraussetzungen schriftlich zu bestätigen; § 36a Absatz 2 und 2a des Ersten Buches findet insoweit keine Anwendung.
 
-(3) Ein schriftlicher oder elektronischer Verwaltungsakt muss die erlassende Behörde erkennen lassen und die Unterschrift oder die Namenswiedergabe des Behördenleiters, seines Vertreters oder seines Beauftragten enthalten. Wird für einen Verwaltungsakt, für den durch Rechtsvorschrift die Schriftform angeordnet ist, die elektronische Form verwendet, muss auch das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die erlassende Behörde erkennen lassen. Im Fall des § 36a Absatz 2a Nummer 3 Buchstabe b des Ersten Buches muss die Bestätigung nach § 5 Absatz 5 des De-Mail-Gesetzes die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lassen.
+(3) Ein schriftlicher oder elektronischer Verwaltungsakt muss die erlassende Behörde erkennen lassen und die Unterschrift oder die Namenswiedergabe des Behördenleiters, seines Vertreters oder seines Beauftragten enthalten. Wird für einen Verwaltungsakt, für den durch Rechtsvorschrift die Schriftform angeordnet ist, die elektronische Form verwendet, muss auch das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die erlassende Behörde erkennen lassen.
 
 (4) Für einen Verwaltungsakt kann für die nach § 36a Absatz 2 des Ersten Buches erforderliche Signatur oder für das nach § 36a Absatz 2a Nummer 3 Buchstabe a des Ersten Buches erforderliche Siegel durch Rechtsvorschrift die dauerhafte Überprüfbarkeit vorgeschrieben werden.
 
@@ -509,8 +731,7 @@ Erlässt die Behörde einen schriftlichen Verwaltungsakt oder bestätigt sie sch
 
 Die Behörde kann Schreibfehler, Rechenfehler und ähnliche offenbare Unrichtigkeiten in einem Verwaltungsakt jederzeit berichtigen. Bei berechtigtem Interesse des Beteiligten ist zu berichtigen. Die Behörde ist berechtigt, die Vorlage des Dokumentes zu verlangen, das berichtigt werden soll.
 
-## Zweiter Titel: Bestandskraft des
-Verwaltungsaktes
+## Zweiter Titel: Bestandskraft des Verwaltungsaktes
 
 ### § 39 — Wirksamkeit des Verwaltungsaktes
 
@@ -612,9 +833,13 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 40 nichtig ist, kann nic
 
 2. der Verwaltungsakt mit einem zulässigen Vorbehalt des Widerrufs erlassen wurde.
 
+In den Fällen des Satzes 3 kann ein Verwaltungsakt über eine laufende Geldleistung auch nach Ablauf der Frist von zehn Jahren zurückgenommen werden, wenn diese Geldleistung mindestens bis zum Beginn des Verwaltungsverfahrens über die Rücknahme gezahlt wurde. War die Frist von zehn Jahren am 15. April 1998 bereits abgelaufen, gilt Satz 4 mit der Maßgabe, dass der Verwaltungsakt nur mit Wirkung für die Zukunft aufgehoben wird.
+
 (4) Nur in den Fällen von Absatz 2 Satz 3 und Absatz 3 Satz 2 wird der Verwaltungsakt mit Wirkung für die Vergangenheit zurückgenommen. Die Behörde muss dies innerhalb eines Jahres seit Kenntnis der Tatsachen tun, welche die Rücknahme eines rechtswidrigen begünstigenden Verwaltungsaktes für die Vergangenheit rechtfertigen.
 
 (5) § 44 Abs. 3 gilt entsprechend.
+
+> (+++ § 45: Zur Nichtanwendung vgl. § 108 Abs. 2 Satz 3 SGB 6 +++) (+++ § 45 Abs. 2: Zur Nichtanwendung vgl. § 44a SGB 12 F. 22.12.2016 +++)
 
 ### § 46 — Widerruf eines rechtmäßigen nicht begünstigenden Verwaltungsaktes
 
@@ -636,6 +861,8 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 40 nichtig ist, kann nic
 
 2. mit dem Verwaltungsakt eine Auflage verbunden ist und der Begünstigte diese nicht oder nicht innerhalb einer ihm gesetzten Frist erfüllt hat.
 
+Der Verwaltungsakt darf mit Wirkung für die Vergangenheit nicht widerrufen werden, soweit der Begünstigte auf den Bestand des Verwaltungsaktes vertraut hat und sein Vertrauen unter Abwägung mit dem öffentlichen Interesse an einem Widerruf schutzwürdig ist. Das Vertrauen ist in der Regel schutzwürdig, wenn der Begünstigte erbrachte Leistungen verbraucht oder eine Vermögensdisposition getroffen hat, die er nicht mehr oder nur unter unzumutbaren Nachteilen rückgängig machen kann. Auf Vertrauen kann sich der Begünstigte nicht berufen, soweit er die Umstände kannte oder infolge grober Fahrlässigkeit nicht kannte, die zum Widerruf des Verwaltungsaktes geführt haben. § 45 Abs. 4 Satz 2 gilt entsprechend.
+
 (3) § 44 Abs. 3 gilt entsprechend.
 
 ### § 48 — Aufhebung eines Verwaltungsaktes mit Dauerwirkung bei Änderung der Verhältnisse
@@ -649,6 +876,8 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 40 nichtig ist, kann nic
 3. nach Antragstellung oder Erlass des Verwaltungsaktes Einkommen oder Vermögen erzielt worden ist, das zum Wegfall oder zur Minderung des Anspruchs geführt haben würde, oder
 
 4. der Betroffene wusste oder nicht wusste, weil er die erforderliche Sorgfalt in besonders schwerem Maße verletzt hat, dass der sich aus dem Verwaltungsakt ergebende Anspruch kraft Gesetzes zum Ruhen gekommen oder ganz oder teilweise weggefallen ist.
+
+Als Zeitpunkt der Änderung der Verhältnisse gilt in Fällen, in denen Einkommen oder Vermögen auf einen zurückliegenden Zeitraum auf Grund der besonderen Teile dieses Gesetzbuches anzurechnen ist, der Beginn des Anrechnungszeitraumes.
 
 (2) Der Verwaltungsakt ist im Einzelfall mit Wirkung für die Zukunft auch dann aufzuheben, wenn der zuständige oberste Gerichtshof des Bundes in ständiger Rechtsprechung nachträglich das Recht anders auslegt als die Behörde bei Erlass des Verwaltungsaktes und sich dieses zugunsten des Berechtigten auswirkt; § 44 bleibt unberührt.
 
@@ -680,8 +909,7 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 40 nichtig ist, kann nic
 
 Ist ein Verwaltungsakt unanfechtbar widerrufen oder zurückgenommen oder ist seine Wirksamkeit aus einem anderen Grund nicht oder nicht mehr gegeben, kann die Behörde die auf Grund dieses Verwaltungsaktes erteilten Urkunden oder Sachen, die zum Nachweis der Rechte aus dem Verwaltungsakt oder zu deren Ausübung bestimmt sind, zurückfordern. Der Inhaber und, sofern er nicht der Besitzer ist, auch der Besitzer dieser Urkunden oder Sachen sind zu ihrer Herausgabe verpflichtet. Der Inhaber oder der Besitzer kann jedoch verlangen, dass ihm die Urkunden oder Sachen wieder ausgehändigt werden, nachdem sie von der Behörde als ungültig gekennzeichnet sind; dies gilt nicht bei Sachen, bei denen eine solche Kennzeichnung nicht oder nicht mit der erforderlichen Offensichtlichkeit oder Dauerhaftigkeit möglich ist.
 
-## Dritter Titel: Verjährungsrechtliche Wirkungen
-des Verwaltungsaktes
+## Dritter Titel: Verjährungsrechtliche Wirkungen des Verwaltungsaktes
 
 ### § 52 — Hemmung der Verjährung durch Verwaltungsakt
 
@@ -767,8 +995,7 @@ Für förmliche Rechtsbehelfe gegen Verwaltungsakte gelten, wenn der Sozialrecht
 
 (3) Die Behörde, die die Kostenentscheidung getroffen hat, setzt auf Antrag den Betrag der zu erstattenden Aufwendungen fest; hat ein Ausschuss oder Beirat die Kostenentscheidung getroffen, obliegt die Kostenfestsetzung der Behörde, bei der der Ausschuss oder Beirat gebildet ist. Die Kostenentscheidung bestimmt auch, ob die Zuziehung eines Rechtsanwalts oder eines sonstigen Bevollmächtigten notwendig war.
 
-## Sechster Abschnitt: Kosten, Zustellung und
-Vollstreckung
+## Sechster Abschnitt: Kosten, Zustellung und Vollstreckung
 
 ### § 64 — Kostenfreiheit
 
@@ -802,11 +1029,31 @@ Vollstreckung
 
 2. einer bestimmten Krankenkasse
 
+als Vollstreckungsbeamte und sonstige hierfür fachlich geeignete Bedienstete der genannten Verbände und Krankenkassen als Vollziehungsbeamte bestellen darf. Der nach Satz 4 beauftragte Verband der Krankenkassen ist berechtigt, Verwaltungsakte zur Erfüllung der mit der Vollstreckung verbundenen Aufgabe zu erlassen.
+
 (2) Absatz 1 Satz 1 bis 3 gilt auch für die Vollstreckung durch die nach Landesrecht zur Durchführung des Vierzehnten Buches zuständigen Stellen; das Land bestimmt die Vollstreckungsbehörde.
 
-(3) Für die Vollstreckung zugunsten der übrigen Behörden gelten die jeweiligen landesrechtlichen Vorschriften über das Verwaltungsvollstreckungsverfahren. Für die landesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts gilt Absatz 1 Satz 2 bis 5 entsprechend. Abweichend von Satz 1 vollstrecken die nach Landesrecht zuständigen Vollstreckungsbehörden zugunsten der landesunmittelbaren Krankenkassen, die sich über mehr als ein Bundesland erstrecken, nach den Vorschriften des Verwaltungs-Vollstreckungsgesetzes.
+(3) Für die Vollstreckung zugunsten der übrigen Behörden gelten die jeweiligen landesrechtlichen Vorschriften über das Verwaltungsvollstreckungsverfahren. Für die landesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts gilt Absatz 1 Satz 2 bis 5 entsprechend. Abweichend von Satz 1 vollstrecken die nach Landesrecht zuständigen Vollstreckungsbehörden zugunsten der landesunmittelbaren Krankenkassen, die sich über mehr als ein Land erstrecken, nach den Vorschriften des Verwaltungs-Vollstreckungsgesetzes.
 
 (4) Aus einem Verwaltungsakt kann auch die Zwangsvollstreckung in entsprechender Anwendung der Zivilprozessordnung stattfinden. Der Vollstreckungsschuldner soll vor Beginn der Vollstreckung mit einer Zahlungsfrist von einer Woche gemahnt werden. Die vollstreckbare Ausfertigung erteilt der Behördenleiter, sein allgemeiner Vertreter oder ein anderer auf Antrag eines Leistungsträgers von der Aufsichtsbehörde ermächtigter Angehöriger des öffentlichen Dienstes. Bei den Versicherungsträgern und der Bundesagentur für Arbeit tritt in Satz 3 an die Stelle der Aufsichtsbehörden der Vorstand.
+
+(5) Bei einer Vollstreckung aus einem Verwaltungsakt, der zu einer Geldleistung verpflichtet, kann in den Fällen des Absatzes 4 an die Stelle der vollstreckbaren Ausfertigung der Vollstreckungsauftrag oder der Vollstreckungsantrag an das jeweils zuständige Vollstreckungsorgan treten. Der Vollstreckungsauftrag und der Vollstreckungsantrag müssen im Fall des Satzes 1 enthalten:
+
+1. die Bezeichnung des Vollstreckungsgläubigers,
+
+2. die Bezeichnung des Vollstreckungsschuldners,
+
+3. die Bezeichnung des zu vollstreckenden Verwaltungsaktes unter Angabe der erlassenden Behörde, des Datums und des Aktenzeichens,
+
+4. die Angabe des Grundes und der Höhe der Geldforderung,
+
+5. die Angabe, dass der Vollstreckungsschuldner fristgerecht gemahnt worden ist oder dass die Mahnung unterbleiben konnte, und
+
+6. die Angabe, dass der Verwaltungsakt unanfechtbar geworden ist oder dass die aufschiebende Wirkung des Rechtsbehelfs entfällt.
+
+Der Vollstreckungsauftrag und der Vollstreckungsantrag müssen dem Vollstreckungsschuldner nicht zugestellt werden.
+
+(6) Bei einer Vollstreckung nach Absatz 4 besteht keine Pflicht zur Nutzung der mit Rechtsverordnung nach § 753 Absatz 3, § 758a Absatz 6 und § 829 Absatz 4 der Zivilprozessordnung eingeführten Formulare. Der Vollstreckungsauftrag und der Vollstreckungsantrag sind beim jeweils zuständigen Vollstreckungsorgan als elektronisches Dokument einzureichen. Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 73 Absatz 2 Satz 1 des Sozialgerichtsgesetzes genannten Rechtsanwälte und die in § 73 Absatz 2 Satz 2 Nummer 3 und 4 des Sozialgerichtsgesetzes Genannten treten.
 
 ## Erster Abschnitt: Begriffsbestimmungen
 
@@ -838,9 +1085,23 @@ Vollstreckung
 
 (2) Sozialdaten sind bei der betroffenen Person zu erheben. Als Erhebung nach Satz 1 gilt auch die Entscheidung der betroffenen Person nach § 67f Absatz 1 Satz 1 Nummer 1 in Verbindung mit Absatz 4 Satz 2 oder ein ausdrückliches Ersuchen im Anwendungsbereich des § 77a. Ohne ihre Mitwirkung dürfen sie nur erhoben werden
 
-1. bei den in § 35 des Ersten Buches oder in § 69 Absatz 2 genannten Stellen, wenn a)diese zur Übermittlung der Daten an die erhebende Stelle befugt sind,b)die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde undc)keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden, diese zur Übermittlung der Daten an die erhebende Stelle befugt sind, die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde und keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden,
+1. bei den in § 35 des Ersten Buches oder in § 69 Absatz 2 genannten Stellen, wenn
 
-2. bei anderen Personen oder Stellen, wenn a)eine Rechtsvorschrift die Erhebung bei ihnen zulässt oder die Übermittlung an die erhebende Stelle ausdrücklich vorschreibt oderb)aa)die Aufgaben nach diesem Gesetzbuch ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oderbb)die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würdeund keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden. eine Rechtsvorschrift die Erhebung bei ihnen zulässt oder die Übermittlung an die erhebende Stelle ausdrücklich vorschreibt oder aa)die Aufgaben nach diesem Gesetzbuch ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oderbb)die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würdeund keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden. die Aufgaben nach diesem Gesetzbuch ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oder die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde
+a) diese zur Übermittlung der Daten an die erhebende Stelle befugt sind,
+
+b) die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde und
+
+c) keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden,
+
+2. bei anderen Personen oder Stellen, wenn
+
+a) eine Rechtsvorschrift die Erhebung bei ihnen zulässt oder die Übermittlung an die erhebende Stelle ausdrücklich vorschreibt oder
+
+b) aa) die Aufgaben nach diesem Gesetzbuch ihrer Art nach eine Erhebung bei anderen Personen oder Stellen erforderlich machen oder
+
+bb) die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde
+
+und keine Anhaltspunkte dafür bestehen, dass überwiegende schutzwürdige Interessen der betroffenen Person beeinträchtigt werden.
 
 ### § 67b — Speicherung, Veränderung, Nutzung, Übermittlung, Einschränkung der Verarbeitung und Löschung von Sozialdaten
 
@@ -892,6 +1153,8 @@ Bei der Prüfung nach § 2 des Schwarzarbeitsbekämpfungsgesetzes oder nach § 2
 
 4. ob und welche ausländischen Arbeitnehmerinnen und Arbeitnehmer sie mit einer für ihre Tätigkeit erforderlichen Genehmigung und nicht zu ungünstigeren Arbeitsbedingungen als vergleichbare deutsche Arbeitnehmerinnen und Arbeitnehmer beschäftigt.
 
+Zu Prüfzwecken dürfen die Antworten auf Fragen nach Satz 1 Nummer 1 an den jeweils zuständigen Leistungsträger und nach Satz 1 Nummer 2 bis 4 an die jeweils zuständige Einzugsstelle und die Bundesagentur für Arbeit übermittelt werden. Der Empfänger hat die Prüfung unverzüglich durchzuführen.
+
 ### § 67f — Erhebung und Übermittlung von Sozialdaten zur Nachweiserbringung
 
 (1) Wird ein Verwaltungsverfahren elektronisch durchgeführt, ist die Erhebung von Sozialdaten zulässig, wenn nach Wahl der betroffenen Person
@@ -900,11 +1163,15 @@ Bei der Prüfung nach § 2 des Schwarzarbeitsbekämpfungsgesetzes oder nach § 2
 
 2. die betroffene Person den jeweiligen Nachweis elektronisch einreicht.
 
+Nachweise sind Unterlagen und Daten jeder Art unabhängig vom verwendeten Medium, die zur Ermittlung des Sachverhalts geeignet sind. Nachweisanfordernde Stelle kann die für die Entscheidung zuständige Behörde oder eine andere öffentliche Stelle sein, die dafür zuständig ist, Nachweise einzuholen und an die für die Entscheidung zuständige Behörde weiterzuleiten. Nachweisliefernde Stelle ist diejenige öffentliche Stelle, die dafür zuständig ist, den Nachweis auszustellen.
+
 (2) Hat sich die betroffene Person für den automatisierten Nachweisabruf entschieden, darf die nachweisanfordernde Stelle den Nachweis der betroffenen Person bei der nachweisliefernden Stelle abrufen und die nachweisliefernde Stelle den Nachweis an die nachweisanfordernde Stelle übermitteln, wenn
 
 1. dies zur Erfüllung der Aufgabe der nachweisanfordernden Stelle erforderlich ist und
 
 2. die nachweisanfordernde Stelle den Nachweis auch auf Grund anderer Rechtsvorschriften bei der betroffenen Person erheben dürfte.
+
+Die in Absatz 1 Satz 3 zweite Alternative genannte andere öffentliche Stelle darf den Nachweis an die für die Entscheidung zuständige Stelle übermitteln. Die Datenübermittlungen zwischen öffentlichen Stellen nach diesem Absatz sind durch die jeweiligen Stellen in einer Weise zu protokollieren, die eine Kontrolle der Zulässigkeit von Datenabrufen technisch unterstützt. Die Pflicht nach Satz 3 gilt ab dem Tag, der dem Tag folgt, an dem das Bundesministerium des Innern und für Heimat im Bundesanzeiger bekannt gibt, dass die technischen und rechtlichen Voraussetzungen für eine Anzeige der Datenübermittlungen nach diesem Absatz im Datenschutzcockpit nach § 10 des Onlinezugangsgesetzes vorliegen. § 9 Absatz 2 und 3 des Identifikationsnummerngesetzes gilt ab diesem Zeitpunkt entsprechend.
 
 (3) Soll der Nachweis aus einem Register, welches in der Anlage zum Identifikationsnummerngesetz aufgeführt ist, abgerufen werden, darf die nachweisanfordernde Stelle die Identifikationsnummer nach § 1 des Identifikationsnummerngesetzes zur Zuordnung der Datensätze der betroffenen Person und zum Abruf des Nachweises an die nachweisliefernde Stelle übermitteln. Das Nachweisabrufersuchen darf zusätzlich weitere Daten im Sinne von § 4 Absatz 2 und 3 des Identifikationsnummerngesetzes, in der Regel das Geburtsdatum, zur Validierung der Zuordnung enthalten. Zu diesem Zweck darf die nachweisliefernde Stelle diese Daten verarbeiten.
 
@@ -978,7 +1245,11 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 11. zur Erfüllung der Aufgaben der Deutschen Rentenversicherung Knappschaft-Bahn-See, soweit sie bei geringfügig Beschäftigten Aufgaben nach dem Einkommensteuergesetz durchführt,
 
-12. zur Erfüllung der Aufgaben des Statistischen Bundesamtes nach § 5a Absatz 1 in Verbindung mit Absatz 3 des Bundesstatistikgesetzes sowie nach § 7 des Registerzensuserprobungsgesetzes zum Zwecke der Entwicklung von Verfahren für die zuverlässige Zuordnung von Personendatensätzen aus ihren Datenbeständen und von Verfahren der Qualitätssicherung eines Registerzensus,
+12. zur Erfüllung der Aufgaben des Statistischen Bundesamtes
+
+a) nach § 5a Absatz 1 in Verbindung mit Absatz 3 des Bundesstatistikgesetzes und
+
+b) nach § 12 des Registerzensuserprobungsgesetzes zum Zwecke der Erprobung von Verfahren zur Ermittlung des Bildungsstands der Bevölkerung,
 
 13. nach § 58 des Energiefinanzierungsgesetzes zur Berechnung der Bruttowertschöpfung im Verfahren der Besonderen Ausgleichsregelung,
 
@@ -988,11 +1259,21 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 16. nach § 5 Absatz 1 des Rentenübersichtsgesetzes zur Erfüllung der Aufgaben der Zentralen Stelle für die Digitale Rentenübersicht.
 
+Erklärungspflichten als Drittschuldner, welche das Vollstreckungsrecht vorsieht, werden durch Bestimmungen dieses Gesetzbuches nicht berührt. Eine Übermittlung von Sozialdaten ist zulässig, soweit sie erforderlich ist für die Erfüllung der gesetzlichen Pflichten zur Sicherung und Nutzung von Archivgut des Bundes nach § 1 Nummer 8 und 9, § 3 Absatz 4, nach den §§ 5 bis 7 sowie nach den §§ 10 bis 13 des Bundesarchivgesetzes oder nach entsprechenden gesetzlichen Vorschriften der Länder, die die Schutzfristen dieses Gesetzes nicht unterschreiten. Eine Übermittlung von Sozialdaten ist auch zulässig, soweit sie erforderlich ist, Meldebehörden nach § 6 Absatz 2 des Bundesmeldegesetzes über konkrete Anhaltspunkte für die Unrichtigkeit oder Unvollständigkeit von diesen auf Grund Melderechts übermittelter Daten zu unterrichten. Zur Überprüfung des Anspruchs auf Kindergeld ist die Übermittlung von Sozialdaten gemäß § 68 Absatz 7 des Einkommensteuergesetzes an die Familienkassen zulässig. Eine Übermittlung von Sozialdaten ist auch zulässig, soweit sie zum Schutz des Kindeswohls nach § 4 Absatz 1 und 5 des Gesetzes zur Kooperation und Information im Kinderschutz erforderlich ist. Eine Übermittlung von Sozialdaten ist zulässig, soweit sie für die Qualitätssicherung nach § 10 des Identifikationsnummerngesetzes erforderlich ist.
+
 (2) Eine Übermittlung von Sozialdaten eines Ausländers ist auch zulässig, soweit sie erforderlich ist
 
-1. im Einzelfall auf Ersuchen der mit der Ausführung des Aufenthaltsgesetzes betrauten Behörden nach § 87 Absatz 1 des Aufenthaltsgesetzes mit der Maßgabe, dass über die Angaben nach § 68 hinaus nur mitgeteilt werden können a)für die Entscheidung über den Aufenthalt des Ausländers oder eines Familienangehörigen des Ausländers Daten über die Gewährung oder Nichtgewährung von Leistungen, Daten über frühere und bestehende Versicherungen und das Nichtbestehen einer Versicherung,b)für die Entscheidung über den Aufenthalt oder über die ausländerrechtliche Zulassung oder Beschränkung einer Erwerbstätigkeit des Ausländers Daten über die Zustimmung nach § 4a Absatz 2 Satz 1, § 16a Absatz 1 Satz 1 und § 18 Absatz 2 Nummer 2 des Aufenthaltsgesetzes,c)für eine Entscheidung über den Aufenthalt des Ausländers Angaben darüber, ob die in § 54 Absatz 2 Nummer 4 des Aufenthaltsgesetzes bezeichneten Voraussetzungen vorliegen, undd)durch die Jugendämter für die Entscheidung über den weiteren Aufenthalt oder die Beendigung des Aufenthalts eines Ausländers, bei dem ein Ausweisungsgrund nach den §§ 53 bis 56 des Aufenthaltsgesetzes vorliegt, Angaben über das zu erwartende soziale Verhalten, für die Entscheidung über den Aufenthalt des Ausländers oder eines Familienangehörigen des Ausländers Daten über die Gewährung oder Nichtgewährung von Leistungen, Daten über frühere und bestehende Versicherungen und das Nichtbestehen einer Versicherung, für die Entscheidung über den Aufenthalt oder über die ausländerrechtliche Zulassung oder Beschränkung einer Erwerbstätigkeit des Ausländers Daten über die Zustimmung nach § 4a Absatz 2 Satz 1, § 16a Absatz 1 Satz 1 und § 18 Absatz 2 Nummer 2 des Aufenthaltsgesetzes, für eine Entscheidung über den Aufenthalt des Ausländers Angaben darüber, ob die in § 54 Absatz 2 Nummer 4 des Aufenthaltsgesetzes bezeichneten Voraussetzungen vorliegen, und durch die Jugendämter für die Entscheidung über den weiteren Aufenthalt oder die Beendigung des Aufenthalts eines Ausländers, bei dem ein Ausweisungsgrund nach den §§ 53 bis 56 des Aufenthaltsgesetzes vorliegt, Angaben über das zu erwartende soziale Verhalten,
+1. im Einzelfall auf Ersuchen der mit der Ausführung des Aufenthaltsgesetzes betrauten Behörden nach § 87 Absatz 1 des Aufenthaltsgesetzes mit der Maßgabe, dass über die Angaben nach § 68 hinaus nur mitgeteilt werden können
 
-2. für die Erfüllung der in § 87 Absatz 2 des Aufenthaltsgesetzes oder in § 11 Absatz 7 des Freizügigkeitsgesetzes/EU bezeichneten Mitteilungspflichten,
+a) für die Entscheidung über den Aufenthalt des Ausländers oder eines Familienangehörigen des Ausländers Daten über die Gewährung oder Nichtgewährung von Leistungen, Daten über frühere und bestehende Versicherungen und das Nichtbestehen einer Versicherung,
+
+b) für die Entscheidung über den Aufenthalt oder über die ausländerrechtliche Zulassung oder Beschränkung einer Erwerbstätigkeit des Ausländers Daten über die Zustimmung nach § 4a Absatz 2 Satz 1, § 16a Absatz 1 Satz 1 und § 18 Absatz 2 Nummer 2 des Aufenthaltsgesetzes,
+
+c) für eine Entscheidung über den Aufenthalt des Ausländers Angaben darüber, ob die in § 54 Absatz 2 Nummer 4 des Aufenthaltsgesetzes bezeichneten Voraussetzungen vorliegen, und
+
+d) durch die Jugendämter für die Entscheidung über den weiteren Aufenthalt oder die Beendigung des Aufenthalts eines Ausländers, bei dem ein Ausweisungsgrund nach den §§ 53 bis 56 des Aufenthaltsgesetzes vorliegt, Angaben über das zu erwartende soziale Verhalten,
+
+2. für die Erfüllung der in § 87 Absatz 2 und 7 des Aufenthaltsgesetzes bezeichneten Mitteilungspflichten,
 
 3. für die Erfüllung der in § 99 Absatz 1 Nummer 14 Buchstabe d, f und j des Aufenthaltsgesetzes bezeichneten Mitteilungspflichten, wenn die Mitteilung die Erteilung, den Widerruf oder Beschränkungen der Zustimmung nach § 4 Absatz 2 Satz 1, § 16a Absatz 1 Satz 1 und § 18 Absatz 2 Nummer 2 des Aufenthaltsgesetzes oder eines Versicherungsschutzes oder die Gewährung von Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch betrifft,
 
@@ -1001,6 +1282,12 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 5. für die Erfüllung der in § 32 Absatz 1 Satz 1 und 2 des Staatsangehörigkeitsgesetzes bezeichneten Mitteilungspflichten oder
 
 6. für die Erfüllung der nach § 8 Absatz 1c des Asylgesetzes bezeichneten Mitteilungspflichten der Träger der Grundsicherung für Arbeitsuchende.
+
+Daten über die Gesundheit eines Ausländers dürfen nur übermittelt werden,
+
+1. wenn der Ausländer die öffentliche Gesundheit gefährdet und besondere Schutzmaßnahmen zum Ausschluss der Gefährdung nicht möglich sind oder von dem Ausländer nicht eingehalten werden oder
+
+2. soweit sie für die Feststellung erforderlich sind, ob die Voraussetzungen des § 54 Absatz 2 Nummer 4 des Aufenthaltsgesetzes vorliegen.
 
 (2a) Eine Übermittlung personenbezogener Daten eines Leistungsberechtigten nach § 1 des Asylbewerberleistungsgesetzes ist zulässig, soweit sie für die Durchführung des Asylbewerberleistungsgesetzes erforderlich ist.
 
@@ -1026,11 +1313,21 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 (1) Eine Übermittlung von Sozialdaten ist zulässig, soweit sie erforderlich ist
 
-1. für die Durchführung a)eines gerichtlichen Verfahrens oder eines Vollstreckungsverfahrens wegen eines gesetzlichen oder vertraglichen Unterhaltsanspruchs oder eines an seine Stelle getretenen Ersatzanspruchs oderb)eines Verfahrens über den Versorgungsausgleich nach § 220 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit oder eines gerichtlichen Verfahrens oder eines Vollstreckungsverfahrens wegen eines gesetzlichen oder vertraglichen Unterhaltsanspruchs oder eines an seine Stelle getretenen Ersatzanspruchs oder eines Verfahrens über den Versorgungsausgleich nach § 220 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit oder
+1. für die Durchführung
 
-2. für die Geltendmachung a)eines gesetzlichen oder vertraglichen Unterhaltsanspruchs außerhalb eines Verfahrens nach Nummer 1 Buchstabe a, soweit die betroffene Person nach den Vorschriften des bürgerlichen Rechts, insbesondere nach § 1605 oder nach § 1361 Absatz 4 Satz 4, § 1580 Satz 2, § 1615a oder § 1615l Absatz 3 Satz 1 in Verbindung mit § 1605 des Bürgerlichen Gesetzbuchs, zur Auskunft verpflichtet ist, oderb)eines Ausgleichsanspruchs im Rahmen des Versorgungsausgleichs außerhalb eines Verfahrens nach Nummer 1 Buchstabe b, soweit die betroffene Person nach § 4 Absatz 1 des Versorgungsausgleichsgesetzes zur Auskunft verpflichtet ist, oder eines gesetzlichen oder vertraglichen Unterhaltsanspruchs außerhalb eines Verfahrens nach Nummer 1 Buchstabe a, soweit die betroffene Person nach den Vorschriften des bürgerlichen Rechts, insbesondere nach § 1605 oder nach § 1361 Absatz 4 Satz 4, § 1580 Satz 2, § 1615a oder § 1615l Absatz 3 Satz 1 in Verbindung mit § 1605 des Bürgerlichen Gesetzbuchs, zur Auskunft verpflichtet ist, oder eines Ausgleichsanspruchs im Rahmen des Versorgungsausgleichs außerhalb eines Verfahrens nach Nummer 1 Buchstabe b, soweit die betroffene Person nach § 4 Absatz 1 des Versorgungsausgleichsgesetzes zur Auskunft verpflichtet ist, oder
+a) eines gerichtlichen Verfahrens oder eines Vollstreckungsverfahrens wegen eines gesetzlichen oder vertraglichen Unterhaltsanspruchs oder eines an seine Stelle getretenen Ersatzanspruchs oder
+
+b) eines Verfahrens über den Versorgungsausgleich nach § 220 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit oder
+
+2. für die Geltendmachung
+
+a) eines gesetzlichen oder vertraglichen Unterhaltsanspruchs außerhalb eines Verfahrens nach Nummer 1 Buchstabe a, soweit die betroffene Person nach den Vorschriften des bürgerlichen Rechts, insbesondere nach § 1605 oder nach § 1361 Absatz 4 Satz 4, § 1580 Satz 2, § 1615a oder § 1615l Absatz 3 Satz 1 in Verbindung mit § 1605 des Bürgerlichen Gesetzbuchs, zur Auskunft verpflichtet ist, oder
+
+b) eines Ausgleichsanspruchs im Rahmen des Versorgungsausgleichs außerhalb eines Verfahrens nach Nummer 1 Buchstabe b, soweit die betroffene Person nach § 4 Absatz 1 des Versorgungsausgleichsgesetzes zur Auskunft verpflichtet ist, oder
 
 3. für die Anwendung der Öffnungsklausel des § 22 Nummer 1 Satz 3 Buchstabe a Doppelbuchstabe bb Satz 2 des Einkommensteuergesetzes auf eine im Versorgungsausgleich auf die ausgleichsberechtigte Person übertragene Rentenanwartschaft, soweit die ausgleichspflichtige Person nach § 22 Nummer 1 Satz 3 Buchstabe a Doppelbuchstabe bb Satz 2 des Einkommensteuergesetzes in Verbindung mit § 4 Absatz 1 des Versorgungsausgleichsgesetzes zur Auskunft verpflichtet ist.
+
+In den Fällen des Satzes 1 Nummer 2 und 3 ist eine Übermittlung nur zulässig, wenn die auskunftspflichtige Person ihre Pflicht, nachdem sie unter Hinweis auf die in diesem Buch enthaltene Übermittlungsbefugnis der in § 35 des Ersten Buches genannten Stellen gemahnt wurde, innerhalb angemessener Frist nicht oder nicht vollständig erfüllt hat. Diese Stellen dürfen die Anschrift der auskunftspflichtigen Person zum Zwecke der Mahnung übermitteln.
 
 (2) Eine Übermittlung von Sozialdaten durch die Träger der gesetzlichen Rentenversicherung und durch die Träger der Grundsicherung für Arbeitsuchende ist auch zulässig, soweit sie für die Erfüllung der nach § 5 des Auslandsunterhaltsgesetzes der zentralen Behörde (§ 4 des Auslandsunterhaltsgesetzes) obliegenden Aufgaben und zur Erreichung der in den §§ 16 und 17 des Auslandsunterhaltsgesetzes bezeichneten Zwecke erforderlich ist.
 
@@ -1040,7 +1337,13 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 (2) Zur Durchführung eines Vollstreckungsverfahrens dürfen die Träger der gesetzlichen Rentenversicherung im Einzelfall auf Ersuchen des Gerichtsvollziehers die derzeitige Anschrift der betroffenen Person, ihren derzeitigen oder zukünftigen Aufenthaltsort sowie Namen, Vornamen oder Firma und Anschriften ihrer derzeitigen Arbeitgeber übermitteln, soweit kein Grund zu der Annahme besteht, dass dadurch schutzwürdige Interessen der betroffenen Person beeinträchtigt werden, und das Ersuchen nicht länger als sechs Monate zurückliegt. Die Träger der gesetzlichen Rentenversicherung sind über § 4 Absatz 3 hinaus zur Übermittlung auch dann nicht verpflichtet, wenn sich die ersuchende Stelle die Angaben auf andere Weise beschaffen kann. Die Übermittlung ist nur zulässig, wenn
 
-1. die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Schuldner nicht zustellbar ist und a)die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oderb)die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oderc)die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist,
+1. die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Schuldner nicht zustellbar ist und
+
+a) die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder
+
+b) die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder
+
+c) die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist,
 
 2. der Schuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem dem Ersuchen zugrundeliegenden Vollstreckungsverfahren nicht nachkommt,
 
@@ -1048,13 +1351,23 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 4. die Anschrift oder der derzeitige oder zukünftige Aufenthaltsort des Schuldners trotz Anfrage bei der Meldebehörde nicht bekannt ist.
 
+Der Gerichtsvollzieher hat in seinem Ersuchen zu bestätigen, dass diese Voraussetzungen vorliegen. Das Ersuchen und die Auskunft sind elektronisch zu übermitteln.
+
 (3) Ersucht ein Insolvenzgericht nach § 98 Absatz 1a der Insolvenzordnung die Träger der gesetzlichen Rentenversicherung um Übermittlung des Namens und der Vornamen oder der Firma sowie der Anschrift der derzeitigen Arbeitgeber der betroffenen Person, so dürfen die Träger der gesetzlichen Rentenversicherung diese Daten vorbehaltlich der Sätze 2 bis 4 im Einzelfall übermitteln, wenn versicherungspflichtige Beschäftigungsverhältnisse der betroffenen Person vorliegen. Eine Übermittlung nach Satz 1 ist nur dann zulässig, wenn
 
-1. eine Aufforderung zur Auskunftserteilung nach § 97 Absatz 1 der Insolvenzordnung nicht zustellbar ist und a)die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oderb)die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oderc)die Meldebehörde innerhalb von drei Monaten vor der Aufforderung zur Auskunftserteilung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist; die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder die Meldebehörde innerhalb von drei Monaten vor der Aufforderung zur Auskunftserteilung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist;
+1. eine Aufforderung zur Auskunftserteilung nach § 97 Absatz 1 der Insolvenzordnung nicht zustellbar ist und
+
+a) die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder
+
+b) die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder
+
+c) die Meldebehörde innerhalb von drei Monaten vor der Aufforderung zur Auskunftserteilung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist;
 
 2. der Schuldner seiner Auskunftspflicht nach § 97 der Insolvenzordnung nicht nachkommt oder
 
 3. dies aus anderen Gründen zur Erreichung der Zwecke des Insolvenzverfahrens erforderlich erscheint.
+
+Die Träger der gesetzlichen Rentenversicherung sind zur Übermittlung nicht verpflichtet, wenn sich das Insolvenzgericht die Angaben auf andere Weise beschaffen kann oder wenn Grund zu der Annahme besteht, dass durch die Übermittlung schutzwürdige Interessen der betroffenen Person beeinträchtigt werden; § 4 Absatz 3 bleibt unberührt. Das Insolvenzgericht hat in seinem Ersuchen zu bestätigen, dass die Voraussetzungen des Satzes 2 vorliegen. Das Ersuchen und die Auskunft sind elektronisch zu übermitteln.
 
 ### § 75 — Übermittlung von Sozialdaten für die Forschung und Planung
 
@@ -1063,6 +1376,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 1. der wissenschaftlichen Forschung im Sozialleistungsbereich oder der wissenschaftlichen Arbeitsmarkt- und Berufsforschung oder
 
 2. der Planung im Sozialleistungsbereich durch eine öffentliche Stelle im Rahmen ihrer Aufgaben
+
+und schutzwürdige Interessen der betroffenen Person nicht beeinträchtigt werden oder das öffentliche Interesse an der Forschung oder Planung das Geheimhaltungsinteresse der betroffenen Person erheblich überwiegt. Eine Übermittlung ohne Einwilligung der betroffenen Person ist nicht zulässig, soweit es zumutbar ist, ihre Einwilligung einzuholen. Angaben über den Namen und Vornamen, die Anschrift, die Telefonnummer sowie die für die Einleitung eines Vorhabens nach Satz 1 zwingend erforderlichen Strukturmerkmale der betroffenen Person können für Befragungen auch ohne Einwilligungen übermittelt werden. Der nach Absatz 4 Satz 1 zuständigen Behörde ist ein Datenschutzkonzept vorzulegen.
 
 (2) Ergibt sich aus dem Vorhaben nach Absatz 1 Satz 1 eine Forschungsfrage, die in einem inhaltlichen Zusammenhang mit diesem steht, können hierzu auf Antrag die Frist nach Absatz 4 Satz 5 Nummer 4 zur Verarbeitung der erforderlichen Sozialdaten verlängert oder eine neue Frist festgelegt und weitere erforderliche Sozialdaten übermittelt werden.
 
@@ -1077,6 +1392,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 3. die wissenschaftliche Forschung oder die Planung, zu der die übermittelten Sozialdaten verarbeitet werden dürfen, und
 
 4. den Tag, bis zu dem die übermittelten Sozialdaten verarbeitet werden dürfen,
+
+genau bezeichnen und steht auch ohne besonderen Hinweis unter dem Vorbehalt der nachträglichen Aufnahme, Änderung oder Ergänzung einer Auflage. Nach Ablauf der Frist nach Satz 5 Nummer 4 können die verarbeiteten Daten bis zu zehn Jahre lang gespeichert werden, um eine Nachprüfung der Forschungsergebnisse auf der Grundlage der ursprünglichen Datenbasis sowie eine Verarbeitung für weitere Forschungsvorhaben nach Absatz 2 zu ermöglichen.
 
 (4a) Ergänzend zur Übermittlung von Sozialdaten zu einem bestimmten Forschungsvorhaben nach Absatz 1 Satz 1 kann die Verarbeitung dieser Sozialdaten auch für noch nicht bestimmte, aber inhaltlich zusammenhängende Forschungsvorhaben des gleichen Forschungsbereiches beantragt werden. Die Genehmigung ist unter den Voraussetzungen des Absatzes 4 zu erteilen, wenn sich der Datenempfänger gegenüber der genehmigenden Stelle verpflichtet, auch bei künftigen Forschungsvorhaben im Forschungsbereich die Genehmigungsvoraussetzungen einzuhalten. Die nach Absatz 4 Satz 1 zuständige Behörde kann vom Antragsteller die Vorlage einer unabhängigen Begutachtung des Datenschutzkonzeptes verlangen. Der Antragsteller ist verpflichtet, der nach Absatz 4 Satz 1 zuständigen Behörde jedes innerhalb des genehmigten Forschungsbereiches vorgesehene Forschungsvorhaben vor dessen Beginn anzuzeigen und dabei die Erfüllung der Genehmigungsvoraussetzungen darzulegen. Mit dem Forschungsvorhaben darf acht Wochen nach Eingang der Anzeige bei der Genehmigungsbehörde begonnen werden, sofern nicht die Genehmigungsbehörde vor Ablauf der Frist mitteilt, dass für das angezeigte Vorhaben ein gesondertes Genehmigungsverfahren erforderlich ist.
 
@@ -1114,6 +1431,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 4. die Voraussetzungen des § 73 vorliegen; für die Anordnung einer Übermittlung nach § 73 ist ein inländisches Gericht zuständig.
 
+Die Übermittlung von Sozialdaten unterbleibt, soweit sie zu den in Artikel 6 des Vertrages über die Europäische Union enthaltenen Grundsätzen in Widerspruch stünde.
+
 (2) Absatz 1 gilt entsprechend für die Übermittlung an Personen oder Stellen in einem Drittstaat sowie an internationale Organisationen, wenn deren angemessenes Datenschutzniveau durch Angemessenheitsbeschluss gemäß Artikel 45 der Verordnung (EU) 2016/679 festgestellt wurde.
 
 (3) Liegt kein Angemessenheitsbeschluss vor, ist eine Übermittlung von Sozialdaten an Personen oder Stellen in einem Drittstaat oder an internationale Organisationen abweichend von Artikel 46 Absatz 2 Buchstabe a und Artikel 49 Absatz 1 Unterabsatz 1 Buchstabe g der Verordnung (EU) 2016/679 unzulässig. Eine Übermittlung aus wichtigen Gründen des öffentlichen Interesses nach Artikel 49 Absatz 1 Unterabsatz 1 Buchstabe d und Absatz 4 der Verordnung (EU) 2016/679 liegt nur vor, wenn
@@ -1122,6 +1441,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 2. soweit die Voraussetzungen des § 69 Absatz 1 Nummer 1 und 2 oder des § 70 vorliegen
 
+und soweit die betroffene Person kein schutzwürdiges Interesse an dem Ausschluss der Übermittlung hat.
+
 (4) Die Stelle, an die die Sozialdaten übermittelt werden, ist auf den Zweck hinzuweisen, zu dessen Erfüllung die Sozialdaten übermittelt werden.
 
 > (+++ § 77: Änderungsanweisungen durch Art. 38 Nr. 4 G v. 12.12.2019 I 2652 mWv 1.1.2020 wegen textlicher Unstimmigkeit nicht ausführbar +++)
@@ -1129,6 +1450,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 ### § 77a — Grenzüberschreitende Nachweisabrufe
 
 (1) Die zuständige Behörde darf bei einer Behörde eines anderen Mitgliedstaats der Europäischen Union einen Nachweis nach Artikel 14 Absatz 2 der Verordnung (EU) 2018/1724 des Europäischen Parlaments und des Rates vom 2. Oktober 2018 über die Einrichtung eines einheitlichen digitalen Zugangstors zu Informationen, Verfahren, Hilfs- und Problemlösungsdiensten und zur Änderung der Verordnung (EU) Nr. 1024/2012 (ABl. L 295 vom 21.11.2018, S. 1) automatisiert abrufen, wenn dies zur Erfüllung ihrer Aufgaben für eines der Verfahren nach Artikel 14 Absatz 1 der Verordnung (EU) 2018/1724 erforderlich ist.
+
+(2) Die automatisierte Übermittlung eines Nachweises nach Artikel 14 Absatz 2 der Verordnung (EU) 2018/1724 an eine Behörde eines anderen Mitgliedstaats der Europäischen Union ist zulässig, wenn diese Behörde zuständig ist und die Übermittlung zur Erfüllung ihrer Aufgaben für eines der Verfahren nach Artikel 14 Absatz 1 der Verordnung (EU) 2018/1724 erforderlich ist.
 
 (3) Bei der Verarbeitung nach den Absätzen 1 und 2 können intermediäre Plattformen zum Einsatz kommen.
 
@@ -1180,6 +1503,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 
 4. den Abschluss von etwaigen Unterauftragsverhältnissen
 
+schriftlich oder elektronisch anzeigt. Soll eine öffentliche Stelle mit der Verarbeitung von Sozialdaten beauftragt werden, hat diese rechtzeitig vor der Auftragserteilung die beabsichtigte Beauftragung ihrer Rechts- oder Fachaufsichtsbehörde schriftlich oder elektronisch anzuzeigen.
+
 (2) Der Auftrag zur Verarbeitung von Sozialdaten darf nur erteilt werden, wenn die Verarbeitung im Inland, in einem anderen Mitgliedstaat der Europäischen Union, in einem diesem nach § 35 Absatz 7 des Ersten Buches gleichgestellten Staat, oder, sofern ein Angemessenheitsbeschluss gemäß Artikel 45 der Verordnung (EU) 2016/679 vorliegt, in einem Drittstaat oder in einer internationalen Organisation erfolgt.
 
 (3) Die Erteilung eines Auftrags zur Verarbeitung von Sozialdaten durch nicht-öffentliche Stellen ist nur zulässig, wenn
@@ -1187,6 +1512,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 1. beim Verantwortlichen sonst Störungen im Betriebsablauf auftreten können oder
 
 2. die übertragenen Arbeiten beim Auftragsverarbeiter erheblich kostengünstiger besorgt werden können.
+
+Dies gilt nicht, wenn Dienstleister in der Informationstechnik, deren absolute Mehrheit der Anteile oder deren absolute Mehrheit der Stimmen dem Bund oder den Ländern zusteht, mit vorheriger Genehmigung der obersten Dienstbehörde des Verantwortlichen beauftragt werden.
 
 (4) Ist der Auftragsverarbeiter eine in § 35 des Ersten Buches genannte Stelle, gelten neben den §§ 85 und 85a die §§ 9, 13, 14 und 16 des Bundesdatenschutzgesetzes. Bei den in § 35 des Ersten Buches genannten Stellen, die nicht solche des Bundes sind, tritt anstelle des oder der Bundesbeauftragten insoweit die nach Landesrecht für die Kontrolle des Datenschutzes zuständige Stelle. Ist der Auftragsverarbeiter eine nicht-öffentliche Stelle, unterliegt dieser der Aufsicht der gemäß § 40 des Bundesdatenschutzgesetzes zuständigen Behörde.
 
@@ -1223,6 +1550,8 @@ Eine Übermittlung von Sozialdaten ist zulässig, soweit sie zur Erfüllung der 
 1. die natürliche oder juristische Person als Klägerin oder Antragstellerin und
 
 2. der oder die Bundesbeauftragte oder die nach Landesrecht für die Kontrolle des Datenschutzes zuständige Stelle als Beklagter oder Beklagte oder als Antragsgegner oder Antragsgegnerin.
+
+§ 69 Nummer 3 des Sozialgerichtsgesetzes bleibt unberührt.
 
 (6) Ein Vorverfahren findet nicht statt.
 
@@ -1268,9 +1597,15 @@ Hält der oder die Bundesbeauftragte oder eine nach Landesrecht für die Kontrol
 
 (1) Die Pflicht einer in § 35 des Ersten Buches genannten Stelle zur Information der betroffenen Person gemäß Artikel 14 Absatz 1, 2 und 4 der Verordnung (EU) 2016/679 besteht ergänzend zu den in Artikel 14 Absatz 5 der Verordnung (EU) 2016/679 genannten Ausnahmen nicht,
 
-1. soweit die Erteilung der Information a)die ordnungsgemäße Erfüllung der in der Zuständigkeit des Verantwortlichen liegenden Aufgaben gefährden würde oderb)die öffentliche Sicherheit oder Ordnung gefährden oder sonst dem Wohle des Bundes oder eines Landes Nachteile bereiten würde, oder die ordnungsgemäße Erfüllung der in der Zuständigkeit des Verantwortlichen liegenden Aufgaben gefährden würde oder die öffentliche Sicherheit oder Ordnung gefährden oder sonst dem Wohle des Bundes oder eines Landes Nachteile bereiten würde, oder
+1. soweit die Erteilung der Information
+
+a) die ordnungsgemäße Erfüllung der in der Zuständigkeit des Verantwortlichen liegenden Aufgaben gefährden würde oder
+
+b) die öffentliche Sicherheit oder Ordnung gefährden oder sonst dem Wohle des Bundes oder eines Landes Nachteile bereiten würde, oder
 
 2. soweit die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten geheim gehalten werden müssen
+
+und deswegen das Interesse der betroffenen Person an der Informationserteilung zurücktreten muss.
 
 (2) Werden Sozialdaten bei einer nicht-öffentlichen Stelle erhoben, so ist diese auf die Rechtsvorschrift, die zur Auskunft verpflichtet, sonst auf die Freiwilligkeit hinzuweisen.
 
@@ -1286,7 +1621,13 @@ Hält der oder die Bundesbeauftragte oder eine nach Landesrecht für die Kontrol
 
 1. die betroffene Person nach § 82a Absatz 1, 4 und 5 nicht zu informieren ist oder
 
-2. die Sozialdaten a)nur deshalb gespeichert sind, weil sie auf Grund gesetzlicher oder satzungsmäßiger Aufbewahrungsvorschriften nicht gelöscht werden dürfen, oderb)ausschließlich zu Zwecken der Datensicherung oder der Datenschutzkontrolle dienenund die Auskunftserteilung einen unverhältnismäßigen Aufwand erfordern würde sowie eine Verarbeitung zu anderen Zwecken durch geeignete technische und organisatorische Maßnahmen ausgeschlossen ist. nur deshalb gespeichert sind, weil sie auf Grund gesetzlicher oder satzungsmäßiger Aufbewahrungsvorschriften nicht gelöscht werden dürfen, oder ausschließlich zu Zwecken der Datensicherung oder der Datenschutzkontrolle dienen
+2. die Sozialdaten
+
+a) nur deshalb gespeichert sind, weil sie auf Grund gesetzlicher oder satzungsmäßiger Aufbewahrungsvorschriften nicht gelöscht werden dürfen, oder
+
+b) ausschließlich zu Zwecken der Datensicherung oder der Datenschutzkontrolle dienen
+
+und die Auskunftserteilung einen unverhältnismäßigen Aufwand erfordern würde sowie eine Verarbeitung zu anderen Zwecken durch geeignete technische und organisatorische Maßnahmen ausgeschlossen ist.
 
 (2) Die betroffene Person soll in dem Antrag auf Auskunft gemäß Artikel 15 der Verordnung (EU) 2016/679 die Art der Sozialdaten, über die Auskunft erteilt werden soll, näher bezeichnen. Sind die Sozialdaten nicht automatisiert oder nicht in nicht automatisierten Dateisystemen gespeichert, wird die Auskunft nur erteilt, soweit die betroffene Person Angaben macht, die das Auffinden der Daten ermöglichen, und der für die Erteilung der Auskunft erforderliche Aufwand nicht außer Verhältnis zu dem von der betroffenen Person geltend gemachten Informationsinteresse steht. Soweit Artikel 15 und 12 Absatz 3 der Verordnung (EU) 2016/679 keine Regelungen enthalten, bestimmt der Verantwortliche das Verfahren, insbesondere die Form der Auskunftserteilung, nach pflichtgemäßem Ermessen. § 25 Absatz 2 gilt entsprechend.
 
@@ -1332,8 +1673,7 @@ Hält der oder die Bundesbeauftragte oder eine nach Landesrecht für die Kontrol
 
 Die Leistungsträger, ihre Verbände und die in diesem Gesetzbuch genannten öffentlich-rechtlichen Vereinigungen sind verpflichtet, bei der Erfüllung ihrer Aufgaben nach diesem Gesetzbuch eng zusammenzuarbeiten.
 
-## Zweiter Titel: Zusammenarbeit der
-Leistungsträger untereinander
+## Zweiter Titel: Zusammenarbeit der Leistungsträger untereinander
 
 ### § 87 — Beschleunigung der Zusammenarbeit
 
@@ -1350,6 +1690,8 @@ Leistungsträger untereinander
 2. zur Durchführung der Aufgaben und
 
 3. im wohlverstandenen Interesse der Betroffenen
+
+zweckmäßig ist. Satz 1 gilt nicht im Recht der Ausbildungsförderung, des Kindergelds, der Unterhaltsvorschüsse und Unterhaltsausfallleistungen, im Wohngeldrecht sowie im Recht der Jugendhilfe und der Sozialhilfe.
 
 (2) Der Auftrag kann für Einzelfälle sowie für gleichartige Fälle erteilt werden. Ein wesentlicher Teil des gesamten Aufgabenbereichs muss beim Auftraggeber verbleiben.
 
@@ -1415,6 +1757,8 @@ Handelt ein Leistungsträger auf Grund gesetzlichen Auftrags für einen anderen,
 
 2. gemeinsame örtliche und überörtliche Pläne in ihrem Aufgabenbereich über soziale Dienste und Einrichtungen, insbesondere deren Bereitstellung und Inanspruchnahme, anstreben.
 
+Die jeweiligen Gebietskörperschaften sowie die gemeinnützigen und freien Einrichtungen und Organisationen sollen insbesondere hinsichtlich der Bedarfsermittlung beteiligt werden.
+
 (2) Die in § 86 genannten Stellen sollen Forschungsvorhaben über den gleichen Gegenstand aufeinander abstimmen.
 
 ### § 96 — Ärztliche Untersuchungen, psychologische Eignungsuntersuchungen
@@ -1425,8 +1769,7 @@ Handelt ein Leistungsträger auf Grund gesetzlichen Auftrags für einen anderen,
 
 (3) Die Bildung einer Zentraldatei mehrerer Leistungsträger für Daten der ärztlich untersuchten Leistungsempfänger ist nicht zulässig.
 
-## Dritter Titel: Zusammenarbeit der
-Leistungsträger mit Dritten
+## Dritter Titel: Zusammenarbeit der Leistungsträger mit Dritten
 
 ### § 97 — Durchführung von Aufgaben durch Dritte
 
@@ -1452,6 +1795,8 @@ Leistungsträger mit Dritten
 
 2. entgegen Absatz 1 Satz 2 oder Satz 3, jeweils auch in Verbindung mit Absatz 1 Satz 6 oder Absatz 3,
 
+eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt. Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünftausend Euro geahndet werden. Die Sätze 1 und 2 gelten nicht für die Leistungsträger, wenn sie wie ein Arbeitgeber Beiträge für eine kraft Gesetzes versicherte Person zu entrichten haben.
+
 ### § 99 — Auskunftspflicht von Angehörigen, Unterhaltspflichtigen oder sonstigen Personen
 
 Ist nach dem Recht der Sozialversicherung einschließlich der Arbeitslosenversicherung oder dem sozialen Entschädigungsrecht
@@ -1460,6 +1805,8 @@ Ist nach dem Recht der Sozialversicherung einschließlich der Arbeitslosenversic
 
 2. die Sozialleistung oder ihre Erstattung von der Höhe eines Unterhaltsanspruchs abhängig, der dem Leistungsempfänger gegen einen Unterhaltspflichtigen zusteht,
 
+gelten für diese Personen § 60 Abs. 1 Nr. 1 und 3 sowie § 65 Abs. 1 des Ersten Buches entsprechend. Das Gleiche gilt für den in Satz 1 genannten Anwendungsbereich in den Fällen, in denen Unterhaltspflichtige, Angehörige, der frühere Ehegatte, der frühere Lebenspartner oder Erben zum Ersatz der Aufwendungen des Leistungsträgers herangezogen werden. Auskünfte auf Fragen, deren Beantwortung einem nach Satz 1 oder Satz 2 Auskunftspflichtigen oder einer ihm nahe stehenden Person (§ 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung) die Gefahr zuziehen würde, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden.
+
 ### § 100 — Auskunftspflicht des Arztes oder Angehörigen eines anderen Heilberufs
 
 (1) Der Arzt oder Angehörige eines anderen Heilberufs ist verpflichtet, dem Leistungsträger im Einzelfall auf Verlangen Auskunft zu erteilen, soweit es für die Durchführung von dessen Aufgaben nach diesem Gesetzbuch erforderlich und
@@ -1467,6 +1814,8 @@ Ist nach dem Recht der Sozialversicherung einschließlich der Arbeitslosenversic
 1. es gesetzlich zugelassen ist oder
 
 2. der Betroffene im Einzelfall eingewilligt hat.
+
+Die Einwilligung soll zum Nachweis im Sinne des Artikels 7 Absatz 1 der Verordnung (EU) 2016/679, dass die betroffene Person in die Verarbeitung ihrer personenbezogenen Daten eingewilligt hat, schriftlich oder elektronisch erfolgen. Die Sätze 1 und 2 gelten entsprechend für Krankenhäuser sowie für Vorsorge- oder Rehabilitationseinrichtungen.
 
 (2) Auskünfte auf Fragen, deren Beantwortung dem Arzt, dem Angehörigen eines anderen Heilberufs oder ihnen nahe stehenden Personen (§ 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung) die Gefahr zuziehen würde, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden.
 
@@ -1496,8 +1845,7 @@ Die Leistungsträger haben auf Verlangen eines behandelnden Arztes Untersuchungs
 
 2. im Übrigen im Rahmen eines öffentlich-rechtlichen oder privatrechtlichen Vertrages der Deutschen Post AG mit den Leistungsträgern, den berufsständischen Versorgungseinrichtungen oder den in § 69 Abs. 2 genannten Stellen.
 
-## Zweiter Abschnitt: Erstattungsansprüche der
-Leistungsträger untereinander
+## Zweiter Abschnitt: Erstattungsansprüche der Leistungsträger untereinander
 
 ### § 102 — Anspruch des vorläufig leistenden Leistungsträgers
 
@@ -1533,7 +1881,7 @@ Leistungsträger untereinander
 
 ### § 106 — Rangfolge bei mehreren Erstattungsberechtigten
 
-(1) Ist ein Leistungsträger mehreren Leistungsträgern zur Erstattung verpflichtet, sind die Ansprüche in folgender Rangfolge zu befriedigen:
+(1) Ist ein Leistungsträger mehreren Leistungsträgern zur Erstattung verpflichtet, sind die Ansprüche in folgender Rangfolge zu befriedigen: 1. (weggefallen)
 
 2. der Anspruch des vorläufig leistenden Leistungsträgers nach § 102,
 
@@ -1563,6 +1911,8 @@ Leistungsträger untereinander
 
 2. für den Zeitraum nach Ablauf eines Kalendermonats nach Eingang des vollständigen, den gesamten Erstattungszeitraum umfassenden Erstattungsantrages beim zuständigen Erstattungsverpflichteten bis zum Ablauf des Kalendermonats vor der Zahlung
 
+auf Antrag mit vier vom Hundert zu verzinsen. Die Verzinsung beginnt frühestens nach Ablauf von sechs Kalendermonaten nach Eingang des vollständigen Leistungsantrages des Leistungsberechtigten beim zuständigen Leistungsträger, beim Fehlen eines Antrages nach Ablauf eines Kalendermonats nach Bekanntgabe der Entscheidung über die Leistung. § 44 Abs. 3 des Ersten Buches findet Anwendung; § 16 des Ersten Buches gilt nicht.
+
 ### § 109 — Verwaltungskosten und Auslagen
 
 Verwaltungskosten sind nicht zu erstatten. Auslagen sind auf Anforderung zu erstatten, wenn sie im Einzelfall 200 Euro übersteigen. Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates den in Satz 2 genannten Betrag entsprechend der jährlichen Steigerung der monatlichen Bezugsgröße nach § 18 des Vierten Buches anheben und dabei auf zehn Euro nach unten oder oben runden.
@@ -1589,8 +1939,7 @@ Soweit eine Erstattung zu Unrecht erfolgt ist, sind die gezahlten Beträge zurü
 
 Für den Erstattungsanspruch ist derselbe Rechtsweg wie für den Anspruch auf die Sozialleistung gegeben. Maßgebend ist im Fall des § 102 der Anspruch gegen den vorleistenden Leistungsträger und im Fall der §§ 103 bis 105 der Anspruch gegen den erstattungspflichtigen Leistungsträger.
 
-## Dritter Abschnitt: Erstattungs- und Ersatzansprüche
-der Leistungsträger gegen Dritte
+## Dritter Abschnitt: Erstattungs- und Ersatzansprüche der Leistungsträger gegen Dritte
 
 ### § 115 — Ansprüche gegen den Arbeitgeber
 
@@ -1641,6 +1990,8 @@ Hat ein Gericht über einen nach § 116 übergegangenen Anspruch zu entscheiden,
 1. der Arbeitgeber das Arbeitsentgelt fortzahlt oder sonstige der Beitragspflicht unterliegende Leistungen erbringt oder
 
 2. der Anspruch auf Ersatz von Beiträgen nach § 116 übergegangen ist.
+
+Für den Anspruch auf Ersatz von Beiträgen zur Rentenversicherung gilt § 116 Abs. 3 Satz 1 und 2 entsprechend, soweit die Beiträge auf den Unterschiedsbetrag zwischen dem bei unbegrenzter Haftung zu ersetzenden Arbeitsentgelt oder Arbeitseinkommen und der bei Bezug von Sozialleistungen beitragspflichtigen Einnahme entfallen.
 
 (2) Der Versicherungsträger, auf den ein Teil des Anspruchs auf Ersatz von Beiträgen zur Rentenversicherung nach § 116 übergeht, übermittelt den von ihm festgestellten Sachverhalt dem Träger der Rentenversicherung auf einem einheitlichen Meldevordruck. Das Nähere über den Inhalt des Meldevordrucks und das Mitteilungsverfahren bestimmen die Spitzenverbände der Sozialversicherungsträger.
 

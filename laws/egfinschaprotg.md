@@ -3,6 +3,7 @@
 **Abkürzung:** EGFinSchAProtG
 **Ausfertigungsdatum:** 2000-07-10
 **Stand:** Geändert durch Art. 2 G v. 21.10.2002 II 2722; 2016 II 1110
+**Hinweis:** Art. 2 tritt gem. Art. 3 Satz 2 iVm Abschn. I Bek. v. 27.4.2007 II 794 mWv 17.10.2002 in Kraft
 
 ---
 

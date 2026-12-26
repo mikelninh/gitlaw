@@ -16,6 +16,8 @@
 
 3. die von einem TSE-infizierten Muttertier abstammen.
 
+Für die Durchführung der Untersuchungen nach Satz 1 sind die sich aus dem Anhang III Kapitel A Abschnitt I Nr. 1 der Verordnung (EG) Nr. 999/2001 ergebenden Labormethoden anzuwenden.
+
 (1a) Abweichend von Artikel 6 Absatz 1 in Verbindung mit Absatz 1a Satz 1 Buchstabe b und Anhang III Kapitel A Abschnitt I Nummer 2.2 der Verordnung (EG) Nr. 999/2001 wird von der Untersuchung gesundgeschlachteter Rinder auf Bovine Spongiforme Enzephalopathie im Rahmen des dort genannten Untersuchungsprogramms abgesehen, soweit die Rinder in einem der in der Anlage aufgeführten Mitgliedstaaten geboren worden sind.
 
 (2) Abweichend von Artikel 6 Abs. 1 in Verbindung mit Abs. 1a Satz 1 Buchstabe c und Anhang III Kapitel A Abschnitt I Nr. 3.1 der Verordnung (EG) Nr. 999/2001 sind die Untersuchungen der dort bezeichneten Rinder, soweit sie in einem der in der Anlage aufgeführten Mitgliedstaaten geboren worden sind, erst bei den über 48 Monate alten Tieren durchzuführen.
@@ -39,6 +41,8 @@ Unbeschadet der TSE-Vorsorgeverordnung bleibt die Befugnis der zuständigen Beh�
 Die Färbung von spezifiziertem Risikomaterial nach Anhang V Nr. 3 der Verordnung (EG) Nr. 999/2001 hat mit dem Farbstoff Brillantblau FCF zu erfolgen, der in Anhang II Teil B Nummer 1 der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe (ABl. L 354 vom 31.12.2008, S. 16) mit der E-Nummer „E 133“ aufgeführt ist. Die Färbung hat so zu erfolgen, dass diese deutlich zu erkennen ist.
 
 ### Anlage — (zu § 1 Absatz 1a und 2, § 1a Absatz 2)
+
+(Fundstelle: BGBl. I 2010, 190; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Belgien
 

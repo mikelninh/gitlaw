@@ -27,7 +27,11 @@ Diese Verordnung ist anzuwenden auf die Übermittlung des Anzeigeschreibens und 
 
 ### § 3 — Übertragungsweg
 
+(1) Die Anzeige ist der Bundesanstalt über deren Melde- und Veröffentlichungsplattform Portal (MVP Portal) zu übermitteln.
+
 (2) Die Zulassung zur Nutzung des MVP Portals richtet sich nach dem von der Bundesanstalt vorgesehenen Verfahren. Die Einzelheiten sind dem Benutzerhandbuch zum MVP Portal zu entnehmen. Dem unterschriebenen Zugangsantrag ist eine von der Geschäftsleitung der OGAW-Kapitalverwaltungsgesellschaft, EU-OGAW-Verwaltungsgesellschaft oder AIF-Kapitalverwaltungsgesellschaft unterschriebene Erklärung darüber beizufügen, dass die Person, die die Zulassung beantragt, für die Gesellschaft tätig und zur Übermittlung von Anzeigen nach dieser Verordnung befugt ist. Änderungen der Angaben in dieser Bescheinigung sind der Bundesanstalt unverzüglich mitzuteilen. Satz 3 ist nicht anzuwenden, wenn die Geschäftsleiter selbst die Zulassung beantragen. Die Sätze 3 bis 5 gelten für bevollmächtige Personen mit der Maßgabe, dass an die Stelle der Geschäftsleitung die bevollmächtigte Person tritt.
+
+Amtlicher Hinweis: Im Internet abrufbar unter www.bafin.de in der Rubrik „Daten & Dokumente – MVP Portal/Meldeplattform – MVP Portal“.
 
 ### § 4 — Übertragungsformate
 
@@ -41,33 +45,65 @@ Diese Verordnung ist anzuwenden auf die Übermittlung des Anzeigeschreibens und 
 
 (1) Für die Anzeige nach § 312 Absatz 1 des Kapitalanlagegesetzbuches sind die in der inneren ZIP-Datei verpackten Dateien wie folgt zu bezeichnen:
 
-1. Anzeigeschreiben: BaFin-ID und Bezeichnung „Notification Letter“,
+1. Anzeigeschreiben:
 
-2. Anlagebedingungen: BaFin-ID und Bezeichnung „Terms and Conditions for Investment“,
+BaFin-ID und Bezeichnung „Notification Letter“,
 
-3. Satzung: BaFin-ID und Bezeichnung „Articles of Association“,
+2. Anlagebedingungen:
 
-4. Verkaufsprospekt: BaFin-ID und Bezeichnung „Prospectus“,
+BaFin-ID und Bezeichnung „Terms and Conditions for Investment“,
 
-5. Jahresbericht: BaFin-ID und Bezeichnung „Annual Report“,
+3. Satzung:
 
-6. Halbjahresbericht: BaFin-ID und Bezeichnung „Half-yearly Report“,
+BaFin-ID und Bezeichnung „Articles of Association“,
 
-7. wesentliche Anlegerinformationen: BaFin-ID und Bezeichnung „Key Investor Information“,
+4. Verkaufsprospekt:
 
-8. zusätzliche Dokumente, die der Anzeige gemäß Teil B Nummer 3 des Anzeigeschreibens nach den Rechts- und Verwaltungsvorschriften des jeweiligen Aufnahmemitgliedstaates beizufügen sind: BaFin-ID und eine den Inhalt kennzeichnende Bezeichnung,
+BaFin-ID und Bezeichnung „Prospectus“,
 
-9. Anschreiben zur Ergänzungsanzeige nach § 6 Satz 3: BaFin-ID und Bezeichnung „Ergänzungsanzeige“.
+5. Jahresbericht:
+
+BaFin-ID und Bezeichnung „Annual Report“,
+
+6. Halbjahresbericht:
+
+BaFin-ID und Bezeichnung „Half-yearly Report“,
+
+7. wesentliche Anlegerinformationen:
+
+BaFin-ID und Bezeichnung „Key Investor Information“,
+
+8. zusätzliche Dokumente, die der Anzeige gemäß Teil B Nummer 3 des Anzeigeschreibens nach den Rechts- und Verwaltungsvorschriften des jeweiligen Aufnahmemitgliedstaates beizufügen sind:
+
+BaFin-ID und eine den Inhalt kennzeichnende Bezeichnung,
+
+9. Anschreiben zur Ergänzungsanzeige nach § 6 Satz 3:
+
+BaFin-ID und Bezeichnung „Ergänzungsanzeige“.
+
+Die äußere und die darin enthaltene innere ZIP-Datei sind wie folgt zu bezeichnen: „P312KAGB_“ + BaFin-ID + „_beliebiger Dateiname.zip“.
 
 (2) Für die Anzeige nach § 331 Absatz 1 des Kapitalanlagegesetzbuches sind die in der inneren ZIP-Datei verpackten Dateien wie folgt zu bezeichnen:
 
-1. Anzeigeschreiben: BaFin-ID und Bezeichnung „Notification Letter“,
+1. Anzeigeschreiben:
 
-2. Anlagebedingungen einerseits oder andererseits Satzung oder Gesellschaftsvertrag: BaFin-ID und Bezeichnung „Terms and Conditions for Investment“ einerseits oder andererseits „Articles of Association“,
+BaFin-ID und Bezeichnung „Notification Letter“,
 
-3. Jahresbericht: BaFin-ID und Bezeichnung „Annual Report“,
+2. Anlagebedingungen einerseits oder andererseits Satzung oder Gesellschaftsvertrag:
 
-4. Anschreiben zur Ergänzungsanzeige nach § 6 Satz 3: BaFin-ID und Bezeichnung „Ergänzungsanzeige“.
+BaFin-ID und Bezeichnung „Terms and Conditions for Investment“ einerseits oder andererseits „Articles of Association“,
+
+3. Jahresbericht:
+
+BaFin-ID und Bezeichnung „Annual Report“,
+
+4. Anschreiben zur Ergänzungsanzeige nach § 6 Satz 3:
+
+BaFin-ID und Bezeichnung „Ergänzungsanzeige“.
+
+Die äußere und die darin enthaltene innere ZIP-Datei sind wie folgt zu bezeichnen: „P331KAGB_“ + BaFin-ID + „_beliebiger Dateiname.zip“.
+
+(3) Eine gemäß § 2 Absatz 3 beizufügende Vollmacht ist wie folgt zu bezeichnen: BaFin-ID und Bezeichnung „Vollmacht“.
 
 ### § 6 — Ergänzungsanzeigen
 

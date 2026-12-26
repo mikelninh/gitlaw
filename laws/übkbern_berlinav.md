@@ -7,6 +7,8 @@
 
 ### Eingangsformel
 
+Wir Wilhelm, ... Deutscher Kaiser, König von Preußen usw. verordnen im Namen des Reichs, auf Grund des Artikel IV § 3 des Gesetzes zur Ausführung der revidierten Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst vom 13. November 1908 (Reichsgesetzbl. 1910 S. 793), nach erfolgter Zustimmung des Bundesrats, was folgt:*
+
 ### § 1
 
 Die in Artikel 18 der Übereinkunft vorgesehene Anwendung ihrer Bestimmungen auf alle Werke, die beim Inkrafttreten der Übereinkunft noch nicht im Ursprungslande zufolge des Ablaufs der Schutzfrist Gemeingut geworden sind, unterliegt, soweit nicht nach Artikel 18 Abs. 3 der Übereinkunft bestehende Verträge Platz greifen und unbeschadet der in Artikel IV § 2 des Ausführungsgesetzes getroffenen Vorschriften über die Benutzung von Werken der Tonkunst zur Wiedergabe auf mechanischen Musikinstrumenten, den nachstehenden Einschränkungen.

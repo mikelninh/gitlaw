@@ -1,5 +1,4 @@
-# Verordnung über den Zeitpunkt der Verlegung des Sitzes der
-Rundfunkanstalt des Bundesrechts Deutsche Welle von Köln nach Bonn
+# Verordnung über den Zeitpunkt der Verlegung des Sitzes der Rundfunkanstalt des Bundesrechts Deutsche Welle von Köln nach Bonn
 
 **Abkürzung:** DW-SVV
 **Ausfertigungsdatum:** 2003-04-25

@@ -49,6 +49,16 @@ Bei der Anforderung weiterer Auskünfte vom Betreiber kann das Bundesamt für Wi
 
 3. Reststoffbearbeitung und Verpackung der radioaktiven Abfälle.
 
+Die Aufgaben sind nach den folgenden Aufwandsarten zu unterteilen:
+
+1. Eigener Personalaufwand;
+
+2. Materialaufwand, gegliedert nach
+
+a) Aufwendungen für Roh-, Hilfs- und Betriebsstoffe und für bezogene Waren, sowie
+
+b) Aufwendungen für bezogene Leistungen.
+
 (3) In der Aufstellung hat der Betreiber gemäß § 2 Absatz 2 Satz 3 des Transparenzgesetzes die für die Erfüllung der Rückbauverpflichtungen verfügbaren liquiden Mittel darzustellen. Die Darstellung hat für die jeweils folgenden drei Jahre getrennt nach Geschäftsjahren zu erfolgen. Für die darauf folgende Zeit ist die Verfügbarkeit der liquiden Mittel für überschaubare Zeiträume von jeweils maximal zehn Jahren zu erläutern. Die Darstellung für die ersten drei Jahre hat insbesondere folgende Angaben zu enthalten:
 
 1. eine Darstellung der Vermögenswerte des Betreibers einschließlich seiner Ansprüche gegen Unternehmen des Haftungskreises und gegen andere verbundene Unternehmen sowie der erwarteten Geschäftsvorfälle, die zur Gewinnung der liquiden Mittel vorgesehen sind;

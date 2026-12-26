@@ -1,5 +1,4 @@
-# Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung 
-von elektrischer Energie
+# Verordnung zur Regelung des Netzanschlusses von Anlagen zur Erzeugung von elektrischer Energie
 
 **Abkürzung:** KraftNAV
 **Ausfertigungsdatum:** 2007-06-26
@@ -12,6 +11,25 @@ von elektrischer Energie
 Auf Grund des § 17 Abs. 3 Satz 1 in Verbindung mit Satz 2, des § 24 Satz 1 Nr. 1 in Verbindung mit Satz 2 Nr. 2 und 3 sowie Satz 3 und des § 29 Abs. 3 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970) verordnet die Bundesregierung:
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Anwendungsbereich |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Verfahren |
+| § 4 | Anschlusszusage und Netzanschlussvertrag |
+| § 5 | Informationspflichten des Netzbetreibers |
+| § 6 | Netzanschluss |
+| § 7 | Netzzugang bei Engpässen |
+| § 8 | Kostentragung |
+| Teil 2 |  |
+| Sonstige Bestimmungen |  |
+| § 9 | Kraftwerksanschluss-Register |
+| § 10 | Festlegungen der Regulierungsbehörde |
+| Teil 3 |  |
+| Schlussvorschriften |  |
+| § 11 | Inkrafttreten |
 
 ## Teil 1: Allgemeine Vorschriften
 
@@ -61,6 +79,8 @@ Im Sinne dieser Verordnung
 
 2. ein Netzanschlussvertrag drei Monate nach dem im Verhandlungsfahrplan vorgesehenen Zeitpunkt nicht zustande gekommen ist und weder Anschlussnehmer noch Netzbetreiber einen Antrag nach § 31 des Energiewirtschaftsgesetzes bei der Regulierungsbehörde gestellt haben.
 
+Der Netzbetreiber hat im Rahmen des Zumutbaren durch rechtzeitige eigene Vorleistungen zum zügigen Abschluss eines Netzanschlussvertrages beizutragen.
+
 (4) Der Netzanschlussvertrag muss unter Beachtung der Vorschriften des Energiewirtschaftsgesetzes und dieser Verordnung mindestens Regelungen zu folgenden Gegenständen enthalten:
 
 1. Beschreibung von Kraftwerks- und Netzanschlusskonzept,
@@ -107,11 +127,27 @@ Im Sinne dieser Verordnung
 
 5. der Beginn von Baumaßnahmen.
 
+Der Anschlussnehmer hat den Verhandlungsfahrplan und den Realisierungsfahrplan der Regulierungsbehörde unverzüglich vorzulegen.
+
 ### § 5 — Informationspflichten des Netzbetreibers
 
 (1) Der Netzbetreiber ist im Rahmen seiner Prüfung nach § 3 Abs. 3 Satz 1 verpflichtet, auf Antrag dem Anschlussnehmer die Netzdaten unverzüglich in geeigneter Weise zur Verfügung zu stellen, die erforderlich sind, um eigene Bewertungen der zukünftigen Netznutzungssituation vorzunehmen. Die erforderlichen Netzdaten umfassen insbesondere
 
-1. eine Dokumentation der durch den Netzbetreiber durchgeführten Lastflussberechnungen in vereinfachter Form, aus denen die zu Grunde gelegten Annahmen zua)den einzelnen Kraftwerken, nach Primärenergieträgern, b)der aggregierten Netzbelastung, c)den Lastflüssen aus den und in die angrenzenden Regelzonen, d)den Kuppelstellen zu ausländischen Netzbetreibern, e)den Einspeisungen und Entnahmen und f)den Transiten den einzelnen Kraftwerken, nach Primärenergieträgern, der aggregierten Netzbelastung, den Lastflüssen aus den und in die angrenzenden Regelzonen, den Kuppelstellen zu ausländischen Netzbetreibern, den Einspeisungen und Entnahmen und den Transiten für die vom Antragsteller bezeichneten und für das Anschlussbegehren relevanten Netzbereiche hervorgehen, jeweils für das Netz im Ist-Zustand und für den angegebenen Zeitpunkt der Inbetriebnahme der anzuschließenden Erzeugungsanlage; im Fall von Netzengpässen müssen die Ergebnisse zu Häufigkeit, Höhe und Dauer an den jeweiligen Netzengpassstellen dokumentiert werden sowie der erforderliche Netzausbau zur dauerhaften Beseitigung des Netzengpasses;
+1. eine Dokumentation der durch den Netzbetreiber durchgeführten Lastflussberechnungen in vereinfachter Form, aus denen die zu Grunde gelegten Annahmen zu
+
+a) den einzelnen Kraftwerken, nach Primärenergieträgern,
+
+b) der aggregierten Netzbelastung,
+
+c) den Lastflüssen aus den und in die angrenzenden Regelzonen,
+
+d) den Kuppelstellen zu ausländischen Netzbetreibern,
+
+e) den Einspeisungen und Entnahmen und
+
+f) den Transiten
+
+für die vom Antragsteller bezeichneten und für das Anschlussbegehren relevanten Netzbereiche hervorgehen, jeweils für das Netz im Ist-Zustand und für den angegebenen Zeitpunkt der Inbetriebnahme der anzuschließenden Erzeugungsanlage; im Fall von Netzengpässen müssen die Ergebnisse zu Häufigkeit, Höhe und Dauer an den jeweiligen Netzengpassstellen dokumentiert werden sowie der erforderliche Netzausbau zur dauerhaften Beseitigung des Netzengpasses;
 
 2. eine Dokumentation des verwendeten Netzmodells anhand eines 1-poligen Ersatzschaltbildes mit den Auslegungsdaten der Netzbetriebsmittel für den Ist- Zustand und den geplanten Netzausbau;
 
@@ -134,6 +170,8 @@ Im Sinne dieser Verordnung
 1. eine ausreichende Kurzschlussleistung oder
 
 2. einen ausreichenden Abfuhrquerschnitt
+
+verfügt.
 
 (2) Ein Netzanschluss kann nicht mit dem Hinweis darauf verweigert werden, dass in einem mit dem Anschlusspunkt direkt oder indirekt verbundenen Netz Kapazitätsengpässe auftreten oder auftreten werden.
 

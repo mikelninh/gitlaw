@@ -12,17 +12,21 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### § 1 — Geltungsdauer, Anwendungsbereich
 
-(1) Für die Planung des Baus und der Änderung von in den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie von gelten die besonderen Vorschriften dieses Gesetzes bis zum Ablauf des 16. Dezember 2006. Zu den Verkehrswegen gehören auch die für den Betrieb von Verkehrswegen notwendigen Anlagen.
+(1) Für die Planung des Baus und der Änderung von
 
-1.
+1. Verkehrswegen der Eisenbahnen des Bundes,
 
-2.
+2. Bundesfernstraßen und Bundeswasserstraßen,
 
-3.
+3. Verkehrsflughäfen,
 
-4.
+4. Straßenbahnen im Sinne des § 4 Abs. 1 und 2 des Personenbeförderungsgesetzes in der Fassung der Bekanntmachung vom 8. August 1990 (BGBl. I S. 1690)
 
-5.
+in den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie von
+
+5. Fernverkehrswegen im Sinne von Nummern 1 und 2 zwischen diesen Ländern und den nächsten Knotenpunkten des Hauptfernverkehrsnetzes des übrigen Bundesgebietes
+
+gelten die besonderen Vorschriften dieses Gesetzes bis zum Ablauf des 16. Dezember 2006. Zu den Verkehrswegen gehören auch die für den Betrieb von Verkehrswegen notwendigen Anlagen.
 
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates die Fernverkehrswege zwischen den in Absatz 1 Satz 1 genannten Ländern und den nächsten Knotenpunkten des Hauptfernverkehrsnetzes des übrigen Bundesgebietes im einzelnen.
 
@@ -72,8 +76,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 Sind die Eigentumsverhältnisse an einem Grundstück ungeklärt, so hat die kommunale Aufsichtsbehörde der Gemeinde, in der das Grundstück liegt, in den Fällen, in denen ein Plangenehmigungsverfahren oder Vorarbeiten durchgeführt werden sollen, auf Antrag der Planfeststellungsbehörde und in den Fällen, in denen eine vorzeitige Besitzeinweisung angeordnet werden soll, auf Antrag der Enteignungsbehörde innerhalb von zwei Wochen nach Antragstellung einen Vertreter des Eigentümers zu bestellen. § 16 Abs. 3 und 4 des Verwaltungsverfahrensgesetzes findet Anwendung.
 
-### § 9 — Enteignungsentschädigung, Enteignungsverfahren,
-gerichtliches Verfahren
+### § 9 — Enteignungsentschädigung, Enteignungsverfahren, gerichtliches Verfahren
 
 (1) Für die Enteignung gelten die §§ 86, 87, 90 bis 92 des Baugesetzbuches entsprechend, soweit keine landesrechtlichen Regelungen bestehen. Für die Enteignungsentschädigung gelten die §§ 93 bis 103 des Baugesetzbuches, soweit keine landesrechtlichen Regelungen bestehen.
 
@@ -93,11 +96,11 @@ gerichtliches Verfahren
 
 (2) Planungen für Verkehrswege und Verkehrsflughäfen, für die ein Verfahren nach den Vorschriften dieses Gesetzes begonnen wurde, sind auch nach den in § 1 Abs. 1 Satz 1 genannten Zeitpunkten nach den Vorschriften dieses Gesetzes zu Ende zu führen. Die Planung gilt als begonnen
 
-1.
+1. bei Linienbestimmungen mit dem Antrag auf Linienbestimmung an das Bundesministerium für Verkehr und digitale Infrastruktur,
 
-2.
+2. bei Planfeststellungsverfahren mit dem Antrag auf Einleitung der Planfeststellung bei der Anhörungsbehörde,
 
-3.
+3. bei der Plangenehmigung mit dem Antrag auf Plangenehmigung.
 
 ### § 12 — Inkrafttreten
 

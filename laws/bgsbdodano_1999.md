@@ -1,5 +1,4 @@
-# Anordnung zur Durchführung der
-Bundesdisziplinarordnung für den Bundesgrenzschutz
+# Anordnung zur Durchführung der Bundesdisziplinarordnung für den Bundesgrenzschutz
 
 **Abkürzung:** BGSBDODAnO 1999
 **Ausfertigungsdatum:** 1999-03-19

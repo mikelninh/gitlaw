@@ -12,6 +12,46 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 ### Inhaltsübersicht
 
+| Kapitel 1 |  |
+| --- | --- |
+| Laufbahn und Ausbildung |  |
+| § 1 | Laufbahnämter |
+| § 2 | Ziel der Ausbildung |
+| § 3 | Einstellungsbehörden |
+| § 4 | Einstellungsvoraussetzungen |
+| § 5 | Ausschreibung, Bewerbung |
+| § 6 | Auswahlverfahren |
+| § 7 | Einstellung in den Vorbereitungsdienst |
+| § 8 | Rechtsstellung während des Vorbereitungsdienstes |
+| § 9 | Dauer, Verkürzung und Verlängerung des Vorbereitungsdienstes |
+| § 10 | Urlaub während des Vorbereitungsdienstes |
+| § 11 | Ausbildungsakte |
+| § 12 | Schwerbehinderte Menschen |
+| § 13 | Gliederung des Vorbereitungsdienstes |
+| § 14 | Ausbildungsleitung, Ausbilderinnen und Ausbilder |
+| § 15 | Leistungsnachweise während des Vorbereitungsdienstes |
+| § 16 | Bewertungen während des Vorbereitungsdienstes |
+| Kapitel 2 |  |
+| Laufbahnprüfung |  |
+| § 17 | Prüfungsamt |
+| § 18 | Prüfungskommission |
+| § 19 | Ziel und Inhalt der Laufbahnprüfung |
+| § 20 | Prüfungsort, Prüfungstermin |
+| § 21 | Schriftliche Prüfung |
+| § 22 | Zulassung zur mündlichen Prüfung |
+| § 23 | Mündliche Prüfung |
+| § 24 | Verhinderung, Rücktritt, Säumnis |
+| § 25 | Täuschung, Ordnungsverstoß |
+| § 26 | Bewertung von Prüfungsleistungen |
+| § 27 | Gesamtergebnis |
+| § 28 | Zeugnis |
+| § 29 | Prüfungsakten, Einsichtnahme |
+| § 30 | Wiederholung |
+| Kapitel 3 |  |
+| Sonstige Vorschriften |  |
+| § 31 | Übergangsregelung |
+| § 32 | Inkrafttreten |
+
 ## Kapitel 1: Laufbahn und Ausbildung
 
 ### § 1 — Laufbahnämter
@@ -26,6 +66,8 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 4. Elektrotechnik/Nachrichtentechnik
 
+umfasst den Vorbereitungsdienst, die Probezeit und alle Ämter dieser Laufbahn.
+
 (2) Die Beamtinnen und Beamten führen in der Laufbahn folgende Dienst- und Amtsbezeichnungen:
 
 1. im Vorbereitungsdienst Bauoberinspektoranwärterin/Bauoberinspektoranwärter,
@@ -34,7 +76,13 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 3. im Eingangsamt Bauoberinspektorin/(Besoldungsgruppe A 10) Bauoberinspektor,
 
-4. in den Beförderungsämtern dera)Besoldungsgruppe A 11 Bauamtfrau/Bauamtmann, b)Besoldungsgruppe A 12 Bauamtsrätin/Bauamtsrat, c)Besoldungsgruppe A 13 Bauoberamtsrätin/Bauoberamtsrat. Besoldungsgruppe A 11 Bauamtfrau/Bauamtmann, Besoldungsgruppe A 12 Bauamtsrätin/Bauamtsrat, Besoldungsgruppe A 13 Bauoberamtsrätin/Bauoberamtsrat.
+4. in den Beförderungsämtern der
+
+a) Besoldungsgruppe A 11 Bauamtfrau/Bauamtmann,
+
+b) Besoldungsgruppe A 12 Bauamtsrätin/Bauamtsrat,
+
+c) Besoldungsgruppe A 13 Bauoberamtsrätin/Bauoberamtsrat.
 
 (3) Die Ämter der Laufbahn sind regelmäßig zu durchlaufen.
 
@@ -76,7 +124,13 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 3. eine Ablichtung des Abschlusszeugnisses der Hochschule oder des Nachweises eines gleichwertigen Bildungsabschlusses sowie eine Ablichtung der Diplomurkunde, zumindest jedoch eine Bescheinigung des vorletzten Studiensemesters,
 
-4. gegebenenfallsa)Nachweise über etwaige berufliche Tätigkeiten nach der Schulentlassung oder nach Abschluss der Hochschulausbildung,b)eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch undc)eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes. Nachweise über etwaige berufliche Tätigkeiten nach der Schulentlassung oder nach Abschluss der Hochschulausbildung, eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch und eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes.
+4. gegebenenfalls
+
+a) Nachweise über etwaige berufliche Tätigkeiten nach der Schulentlassung oder nach Abschluss der Hochschulausbildung,
+
+b) eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch und
+
+c) eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes.
 
 ### § 6 — Auswahlverfahren
 
@@ -118,7 +172,13 @@ Beisitzende können auch geeignete Angestellte sein. Die Mitglieder der Auswahlk
 
 5. ein Führungszeugnis nach § 30 des Bundeszentralregistergesetzes zur unmittelbaren Vorlage bei der Einstellungsbehörde und
 
-6. eine Erklärung der Bewerberin oder des Bewerbers darüber, ob sie oder era)in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird undb)in geordneten wirtschaftlichen Verhältnissen lebt. in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und in geordneten wirtschaftlichen Verhältnissen lebt.
+6. eine Erklärung der Bewerberin oder des Bewerbers darüber, ob sie oder er
+
+a) in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und
+
+b) in geordneten wirtschaftlichen Verhältnissen lebt.
+
+Die Kosten des Gesundheitszeugnisses trägt die Einstellungsbehörde.
 
 ### § 8 — Rechtsstellung während des Vorbereitungsdienstes
 
@@ -144,6 +204,8 @@ Beisitzende können auch geeignete Angestellte sein. Die Mitglieder der Auswahlk
 
 4. aus anderen zwingenden Gründen
 
+unterbrochen worden und bei Verkürzung von Ausbildungsabschnitten die zielgerechte Fortsetzung des Vorbereitungsdienstes nicht gewährleistet ist.
+
 (5) Der Vorbereitungsdienst kann nach Anhörung der Anwärterin oder des Anwärters in den Fällen des Absatzes 4 Nr. 1 und 4 höchstens zweimal um nicht mehr als insgesamt neun Monate verlängert werden. Die Verlängerung soll so bemessen werden, dass die Laufbahnprüfung zusammen mit den Anwärterinnen und Anwärtern, die zu einem späteren Zeitpunkt eingestellt worden sind, abgelegt werden kann.
 
 (6) Bei Nichtbestehen der Laufbahnprüfung richtet sich die Verlängerung des Vorbereitungsdienstes nach § 30 Abs. 2.
@@ -167,6 +229,42 @@ Für die Anwärterinnen und Anwärter sind Personalteilakten "Ausbildung" zu fü
 (4) Bezüglich der Bewertungen während des Vorbereitungsdienstes nach § 16 wird auf die Rahmenintegrationsvereinbarung hingewiesen.
 
 ### § 13 — Gliederung des Vorbereitungsdienstes
+
+(1) Der Vorbereitungsdienst gliedert sich für die jeweiligen Fachrichtungen wie folgt in eine praktische Ausbildung (Praktika) und praxisbezogene Lehrveranstaltungen (Lehrgänge), die aufeinander abgestimmt und gegebenenfalls durch eine Exkursion ergänzt werden:
+
+| 1. Fachrichtungen Hochbau und Bauingenieurwesen: |  |  |  |
+| --- | --- | --- | --- |
+| Abschnitt | Ausbildungsdauer in Wochen | Art der Ausbildung (Praktika/Lehrgang) | Ausbildungsinhalt |
+| I | 3 | Lehrgang | Grundlagen der öffentlichen Bauverwaltung |
+| 15 | Praktikum | Vorbereitung, Vergabe, Durchführung und Abrechnung von Baumaßnahmen |  |
+| 22 | Praktikum | Projektleitung und Facility-Management |  |
+| 3 | Praktikum | Standortbewertung, Wirtschaftlichkeitsvergleiche - Mieten, Kaufen, Bauen - |  |
+| 3 | Praktikum | Bauleitplanung, Zustimmungsverfahren |  |
+| II | 1 | Exkursion | Projektreise innerhalb der Europäischen Union |
+| III | 5 | Praktikum | Allgemeine Aufgaben der Bauverwaltungen, Rechtsangelegenheiten |
+| 4 | Praktikum | Aufgaben und Arbeitsweisen der Baurechtsbehörden, Bauaufsicht |  |
+| 1 | Praktikum | Kassen-, Haushalts- und Rechnungswesen |  |
+| 1 | Praktikum | Aufgaben und Arbeitsweisen des Bundesrechnungshofes |  |
+| 6 | Lehrgang | Verwaltung und Recht |  |
+| IV | 5 | Praktikum/Lehrgang | Laufbahnprüfung; Vorbereitung |
+|  | 9 | Urlaub |  |
+|  | 78 Wochen |  |  |
+| 2. Fachrichtungen Maschinenbau/Versorgungstechnik und Elektrotechnik/Nachrichtentechnik: |  |  |  |
+| I | 3 | Lehrgang | Grundlagen der öffentlichen Bauverwaltung |
+| 15 | Praktikum | Vorbereitung, Vergabe, Durchführung und Abrechnung von maschinen- und elektronischen Anlagen (einschließlich ton-meldetechnischen Anlagen) bei Bauunterhaltungsarbeiten sowie kleineren Neu-, Um-und Erweiterungsbauten |  |
+| 22 | Praktikum/Lehrgang | Projektleitung und Facility-Management bei einer großen Baumaßnahme, Verdingungswesen, Vertragsabschlüsse |  |
+| 2 | Praktikum | Aufgaben der Gewerbeaufsicht, insbesondere Genehmigungen, Arbeitsschutz, Immissionsschutz |  |
+| 2 | Praktikum | Aufgaben der Technischen Überwachungsstelle (TÜV) |  |
+| 2 | Praktikum | Betrieb von Versorgungsanlagen (einschließlich Verteiler), Energielieferverträge |  |
+| II | 1 | Exkursion | Projektreise innerhalb der Europäischen Union |
+| III | 5 | Praktikum | Allgemeine Aufgaben der Bauverwaltungen, Rechtsangelegenheiten |
+| 4 | Praktikum | Aufgaben und Arbeitsweisen der Baurechtsbehörden, Bauaufsicht |  |
+| 1 | Praktikum | Kassen-, Haushalts- und Rechnungswesen |  |
+| 1 | Praktikum | Aufgaben und Arbeitsweisen des Bundesrechnungshofes |  |
+| 6 | Lehrgang | Verwaltung und Recht |  |
+| IV | 5 | Praktikum/Lehrgang | Laufbahnprüfung; Vorbereitung |
+|  | 9 | Urlaub |  |
+|  | 78 Wochen |  |  |
 
 (2) Die Einzelheiten der Ausbildung werden für jede Anwärterin und jeden Anwärter in einem Ausbildungsplan festgelegt, insbesondere die Ausbildungsstellen und die Zeiträume der Zuweisung. Den Ausbildungsplan stellt die Ausbildungsleitung im Einvernehmen mit dem Prüfungsamt auf.
 
@@ -228,6 +326,8 @@ Dem beim Bundesamt für Bauwesen und Raumordnung eingerichteten Prüfungsamt obl
 
 3. zwei Beamtinnen oder Beamte des gehobenen bautechnischen Verwaltungsdienstes, davon eine oder einer der jeweiligen Fachrichtung als Beisitzende oder Beisitzender.
 
+Bei der Bildung gesonderter Prüfungskommissionen für die schriftliche und die mündliche Prüfung sowie bei der Bildung mehrerer Prüfungskommissionen kann das Prüfungsamt eine Beamtin oder einen Beamten des höheren Dienstes als Leiterin oder Leiter der schriftlichen und mündlichen Prüfung bestellen. Es können auch geeignete Angestellte Mitglieder einer Prüfungskommission sein.
+
 (3) Die Mitglieder und Ersatzmitglieder der Prüfungskommission werden für die Dauer von höchstens drei Jahren bestellt. Die Wiederbestellung ist zulässig.
 
 (4) Die Mitglieder der Prüfungskommission sind bei ihrer Prüfungstätigkeit unabhängig und an Weisungen nicht gebunden.
@@ -260,9 +360,21 @@ Dem beim Bundesamt für Bauwesen und Raumordnung eingerichteten Prüfungsamt obl
 
 1. allgemeine und fachbezogene Rechts- und Verwaltungsgrundlagen,
 
-2. je nach Fachrichtung:a)Hochbau und Bauingenieurwesen:Anfertigen eines Entwurfs für eine Baumaßnahme kleineren Umfangs aus dem Bereich der Bauverwaltung unter Zugrundelegung der geltenden Vorschriften oder eine baufachliche Stellungnahme zu einem solchen Entwurf oderb)Maschinenbau/Versorgungstechnik und Elektrotechnik/Nachrichtentechnik:Anfertigen eines Entwurfs aus dem Bereich der technischen Gebäudeausrüstung für eine Maßnahme kleineren Umfangs aus dem Bereich der Bauverwaltung einschließlich Festlegung und Begründung der Systeme und Anlagenteile, Berechnung und Bemessung, zeichnerische Darstellung (gegebenenfalls auch schematisch), Anlagenbeschreibung und Kostenberechnung nach DIN 276 unter Zugrundelegung der geltenden Vorschriften und Hochbau und Bauingenieurwesen: Anfertigen eines Entwurfs für eine Baumaßnahme kleineren Umfangs aus dem Bereich der Bauverwaltung unter Zugrundelegung der geltenden Vorschriften oder eine baufachliche Stellungnahme zu einem solchen Entwurf oder Maschinenbau/Versorgungstechnik und Elektrotechnik/Nachrichtentechnik: Anfertigen eines Entwurfs aus dem Bereich der technischen Gebäudeausrüstung für eine Maßnahme kleineren Umfangs aus dem Bereich der Bauverwaltung einschließlich Festlegung und Begründung der Systeme und Anlagenteile, Berechnung und Bemessung, zeichnerische Darstellung (gegebenenfalls auch schematisch), Anlagenbeschreibung und Kostenberechnung nach DIN 276 unter Zugrundelegung der geltenden Vorschriften und
+2. je nach Fachrichtung:
 
-3. für alle Fachrichtungen zwei Aufgaben aus folgenden Gebieten:a)Aufstellung von Mengenberechnungen, Leistungsbeschreibungen einschließlich Kostenermittlung undb)Auswahlverfahren nach den Abschnitten 5 und 6 der Vergabeverordnung (Grundsätzliches) und Entwurf eines Vertrages mit einem freiberuflich Tätigen einschließlich Vermerk und Honorarberechnung. Aufstellung von Mengenberechnungen, Leistungsbeschreibungen einschließlich Kostenermittlung und Auswahlverfahren nach den Abschnitten 5 und 6 der Vergabeverordnung (Grundsätzliches) und Entwurf eines Vertrages mit einem freiberuflich Tätigen einschließlich Vermerk und Honorarberechnung.
+a) Hochbau und Bauingenieurwesen:
+
+Anfertigen eines Entwurfs für eine Baumaßnahme kleineren Umfangs aus dem Bereich der Bauverwaltung unter Zugrundelegung der geltenden Vorschriften oder eine baufachliche Stellungnahme zu einem solchen Entwurf oder
+
+b) Maschinenbau/Versorgungstechnik und Elektrotechnik/Nachrichtentechnik:
+
+Anfertigen eines Entwurfs aus dem Bereich der technischen Gebäudeausrüstung für eine Maßnahme kleineren Umfangs aus dem Bereich der Bauverwaltung einschließlich Festlegung und Begründung der Systeme und Anlagenteile, Berechnung und Bemessung, zeichnerische Darstellung (gegebenenfalls auch schematisch), Anlagenbeschreibung und Kostenberechnung nach DIN 276 unter Zugrundelegung der geltenden Vorschriften und
+
+3. für alle Fachrichtungen zwei Aufgaben aus folgenden Gebieten:
+
+a) Aufstellung von Mengenberechnungen, Leistungsbeschreibungen einschließlich Kostenermittlung und
+
+b) Auswahlverfahren nach den Abschnitten 5 und 6 der Vergabeverordnung (Grundsätzliches) und Entwurf eines Vertrages mit einem freiberuflich Tätigen einschließlich Vermerk und Honorarberechnung.
 
 (2) Für die Bearbeitung stehen für die Aufgabe aus Absatz 1 Nr. 2 sechs Zeitstunden, für die übrigen Aufgaben jeweils vier Zeitstunden zur Verfügung. Bei jeder Aufgabe werden die Hilfsmittel, die benutzt werden dürfen, angegeben; die Hilfsmittel werden zur Verfügung gestellt. Sollen eigene Hilfsmittel benutzt werden, wird dies in der Ladung zur Prüfung ausdrücklich bekannt gegeben.
 
@@ -288,11 +400,105 @@ Dem beim Bundesamt für Bauwesen und Raumordnung eingerichteten Prüfungsamt obl
 
 (1) Die mündliche Prüfung richtet sich auf unterschiedliche Schwerpunkte der Ausbildungsinhalte aus. Die Prüfungskommission wählt die Prüfungsfragen aus folgenden Prüfungsfächern je nach Fachrichtung aus:
 
-1. Fachrichtungen Hochbau und Bauingenieurwesen:a)Technik:aa)Grundrissordnung von verwaltungstypischen Gebäuden oder Bauvorhaben,bb)konstruktiver Aufbau verschiedener Gebäudetypen oder Bauwerkstypen,cc)betriebstechnische Einrichtungen und Anlagen unddd)Bauordnung undb)Stoffe, Preise:aa)Anwendung von Baustoffen und Bauelementen und ihre wesentlichen Eigenschaften undbb)Ermittlung von Baukosten und Beurteilung von Baupreisen oder Technik:aa)Grundrissordnung von verwaltungstypischen Gebäuden oder Bauvorhaben,bb)konstruktiver Aufbau verschiedener Gebäudetypen oder Bauwerkstypen,cc)betriebstechnische Einrichtungen und Anlagen unddd)Bauordnung und Grundrissordnung von verwaltungstypischen Gebäuden oder Bauvorhaben, konstruktiver Aufbau verschiedener Gebäudetypen oder Bauwerkstypen, betriebstechnische Einrichtungen und Anlagen und Bauordnung und Stoffe, Preise:aa)Anwendung von Baustoffen und Bauelementen und ihre wesentlichen Eigenschaften undbb)Ermittlung von Baukosten und Beurteilung von Baupreisen oder Anwendung von Baustoffen und Bauelementen und ihre wesentlichen Eigenschaften und Ermittlung von Baukosten und Beurteilung von Baupreisen oder
+1. Fachrichtungen Hochbau und Bauingenieurwesen:
 
-2. Fachrichtungen Maschinenbau/Versorgungstechnik und Elektrotechnik/Nachrichtentechnik:a)Technik:aa)Systeme und Anlagenteile für verwaltungstypische Gebäude einschließlich Systemanalyse (Darstellung der möglichen Systeme nach Aufwand, Nutzen, Wirtschaftlichkeit und Durchführbarkeit),bb)Entwurfs-, Werk- und Detailplanung,cc)Energiewirtschaft, Energiekennzahlen unddd)Normen, Richtlinien und technische Vorschriften undb)Stoffe, Preise:aa)Anwendung von Werkstoffen, Medien und Anlagensystemen und ihre wesentlichen Eigenschaften in wirtschaftlicher und energetischer Hinsicht undbb)Ermittlung von Anlagen- und Betriebskosten und Beurteilung von spezifischen Preisen und Einheitspreisen und Technik:aa)Systeme und Anlagenteile für verwaltungstypische Gebäude einschließlich Systemanalyse (Darstellung der möglichen Systeme nach Aufwand, Nutzen, Wirtschaftlichkeit und Durchführbarkeit),bb)Entwurfs-, Werk- und Detailplanung,cc)Energiewirtschaft, Energiekennzahlen unddd)Normen, Richtlinien und technische Vorschriften und Systeme und Anlagenteile für verwaltungstypische Gebäude einschließlich Systemanalyse (Darstellung der möglichen Systeme nach Aufwand, Nutzen, Wirtschaftlichkeit und Durchführbarkeit), Entwurfs-, Werk- und Detailplanung, Energiewirtschaft, Energiekennzahlen und Normen, Richtlinien und technische Vorschriften und Stoffe, Preise:aa)Anwendung von Werkstoffen, Medien und Anlagensystemen und ihre wesentlichen Eigenschaften in wirtschaftlicher und energetischer Hinsicht undbb)Ermittlung von Anlagen- und Betriebskosten und Beurteilung von spezifischen Preisen und Einheitspreisen und Anwendung von Werkstoffen, Medien und Anlagensystemen und ihre wesentlichen Eigenschaften in wirtschaftlicher und energetischer Hinsicht und Ermittlung von Anlagen- und Betriebskosten und Beurteilung von spezifischen Preisen und Einheitspreisen und
+a) Technik:
 
-3. alle Fachrichtungen:a)Vertrags- und Verdingungswesen:aa)Gesetz gegen Wettbewerbsbeschränkungen, Abschnitt 5 und 6 der Vergabeverordnung: aaa)inhaltlich wichtige Regelungen,bbb)Anwendungsbereich, Auswirkungen,ccc)Bedeutung der Schwellenwerte,ddd)Vergabebedingungen,eee)Vergabearten,fff)Vertragsarten,ggg)Vertragsbedingungen,bb)Bau- und Lieferleistungen im Rahmen der Vergabe- und Vertragsordnung für Bauleistungen, der Verdingungsordnung für Leistungen und des Vergabehandbuches:-Bedeutung der Schwellenwerte,-Vergabebedingungen,-Vergabearten,-Vertragsarten,-Vertragsbedingungen,cc)Sicherheitsleistungen unddd)Aufmaßfragen,b)Organisation und Verwaltung:aa)Bauverwaltungen des Bundes und der Länder sowie Bundeswehrverwaltung,bb)Gesetze, Verordnungen und Verwaltungsvorschriften, die das Bauwesen regeln oder hiermit in Beziehung stehen, undcc)Grundsätze und Einzelbestimmungen des Haushalts-, Kassen- und Rechnungswesens,c)Vertragswesen und Rechtsfragen:aa)Werk- und Dienstvertrag,bb)Kaufvertrag, Miet- und Pachtverträge, Abtretungen, Pfändungen,cc)Grundstücksrecht, Grundbuchwesen,dd)Bauaufsichtswesen undee)Unfallverhütung im Bauwesen unter Zugrundelegung der Baustellenverordnung undd)Grundzüge des Staats- und Verwaltungsrechts, öffentliches Dienstrecht:aa)Grundgesetz für die Bundesrepublik Deutschland (Grundrechte, Verfassungsorgane, Gesetzgebung),bb)allgemeines Verwaltungsrecht undcc)öffentliches Dienstrecht, Tarifrecht. Vertrags- und Verdingungswesen:aa)Gesetz gegen Wettbewerbsbeschränkungen, Abschnitt 5 und 6 der Vergabeverordnung: aaa)inhaltlich wichtige Regelungen,bbb)Anwendungsbereich, Auswirkungen,ccc)Bedeutung der Schwellenwerte,ddd)Vergabebedingungen,eee)Vergabearten,fff)Vertragsarten,ggg)Vertragsbedingungen,bb)Bau- und Lieferleistungen im Rahmen der Vergabe- und Vertragsordnung für Bauleistungen, der Verdingungsordnung für Leistungen und des Vergabehandbuches:-Bedeutung der Schwellenwerte,-Vergabebedingungen,-Vergabearten,-Vertragsarten,-Vertragsbedingungen,cc)Sicherheitsleistungen unddd)Aufmaßfragen, Gesetz gegen Wettbewerbsbeschränkungen, Abschnitt 5 und 6 der Vergabeverordnung: aaa)inhaltlich wichtige Regelungen,bbb)Anwendungsbereich, Auswirkungen,ccc)Bedeutung der Schwellenwerte,ddd)Vergabebedingungen,eee)Vergabearten,fff)Vertragsarten,ggg)Vertragsbedingungen, inhaltlich wichtige Regelungen, Anwendungsbereich, Auswirkungen, Bedeutung der Schwellenwerte, Vergabebedingungen, Vergabearten, Vertragsarten, Vertragsbedingungen, Bau- und Lieferleistungen im Rahmen der Vergabe- und Vertragsordnung für Bauleistungen, der Verdingungsordnung für Leistungen und des Vergabehandbuches:-Bedeutung der Schwellenwerte,-Vergabebedingungen,-Vergabearten,-Vertragsarten,-Vertragsbedingungen, Bedeutung der Schwellenwerte, Vergabebedingungen, Vergabearten, Vertragsarten, Vertragsbedingungen, Sicherheitsleistungen und Aufmaßfragen, Organisation und Verwaltung:aa)Bauverwaltungen des Bundes und der Länder sowie Bundeswehrverwaltung,bb)Gesetze, Verordnungen und Verwaltungsvorschriften, die das Bauwesen regeln oder hiermit in Beziehung stehen, undcc)Grundsätze und Einzelbestimmungen des Haushalts-, Kassen- und Rechnungswesens, Bauverwaltungen des Bundes und der Länder sowie Bundeswehrverwaltung, Gesetze, Verordnungen und Verwaltungsvorschriften, die das Bauwesen regeln oder hiermit in Beziehung stehen, und Grundsätze und Einzelbestimmungen des Haushalts-, Kassen- und Rechnungswesens, Vertragswesen und Rechtsfragen:aa)Werk- und Dienstvertrag,bb)Kaufvertrag, Miet- und Pachtverträge, Abtretungen, Pfändungen,cc)Grundstücksrecht, Grundbuchwesen,dd)Bauaufsichtswesen undee)Unfallverhütung im Bauwesen unter Zugrundelegung der Baustellenverordnung und Werk- und Dienstvertrag, Kaufvertrag, Miet- und Pachtverträge, Abtretungen, Pfändungen, Grundstücksrecht, Grundbuchwesen, Bauaufsichtswesen und Unfallverhütung im Bauwesen unter Zugrundelegung der Baustellenverordnung und Grundzüge des Staats- und Verwaltungsrechts, öffentliches Dienstrecht:aa)Grundgesetz für die Bundesrepublik Deutschland (Grundrechte, Verfassungsorgane, Gesetzgebung),bb)allgemeines Verwaltungsrecht undcc)öffentliches Dienstrecht, Tarifrecht. Grundgesetz für die Bundesrepublik Deutschland (Grundrechte, Verfassungsorgane, Gesetzgebung), allgemeines Verwaltungsrecht und öffentliches Dienstrecht, Tarifrecht.
+aa) Grundrissordnung von verwaltungstypischen Gebäuden oder Bauvorhaben,
+
+bb) konstruktiver Aufbau verschiedener Gebäudetypen oder Bauwerkstypen,
+
+cc) betriebstechnische Einrichtungen und Anlagen und
+
+dd) Bauordnung und
+
+b) Stoffe, Preise:
+
+aa) Anwendung von Baustoffen und Bauelementen und ihre wesentlichen Eigenschaften und
+
+bb) Ermittlung von Baukosten und Beurteilung von Baupreisen oder
+
+2. Fachrichtungen Maschinenbau/Versorgungstechnik und Elektrotechnik/Nachrichtentechnik:
+
+a) Technik:
+
+aa) Systeme und Anlagenteile für verwaltungstypische Gebäude einschließlich Systemanalyse (Darstellung der möglichen Systeme nach Aufwand, Nutzen, Wirtschaftlichkeit und Durchführbarkeit),
+
+bb) Entwurfs-, Werk- und Detailplanung,
+
+cc) Energiewirtschaft, Energiekennzahlen und
+
+dd) Normen, Richtlinien und technische Vorschriften und
+
+b) Stoffe, Preise:
+
+aa) Anwendung von Werkstoffen, Medien und Anlagensystemen und ihre wesentlichen Eigenschaften in wirtschaftlicher und energetischer Hinsicht und
+
+bb) Ermittlung von Anlagen- und Betriebskosten und Beurteilung von spezifischen Preisen und Einheitspreisen und
+
+3. alle Fachrichtungen:
+
+a) Vertrags- und Verdingungswesen:
+
+aa) Gesetz gegen Wettbewerbsbeschränkungen, Abschnitt 5 und 6 der Vergabeverordnung:
+
+aaa) inhaltlich wichtige Regelungen,
+
+bbb) Anwendungsbereich, Auswirkungen,
+
+ccc) Bedeutung der Schwellenwerte,
+
+ddd) Vergabebedingungen,
+
+eee) Vergabearten,
+
+fff) Vertragsarten,
+
+ggg) Vertragsbedingungen,
+
+bb) Bau- und Lieferleistungen im Rahmen der Vergabe- und Vertragsordnung für Bauleistungen, der Verdingungsordnung für Leistungen und des Vergabehandbuches:
+
+- Bedeutung der Schwellenwerte,
+
+- Vergabebedingungen,
+
+- Vergabearten,
+
+- Vertragsarten,
+
+- Vertragsbedingungen,
+
+cc) Sicherheitsleistungen und
+
+dd) Aufmaßfragen,
+
+b) Organisation und Verwaltung:
+
+aa) Bauverwaltungen des Bundes und der Länder sowie Bundeswehrverwaltung,
+
+bb) Gesetze, Verordnungen und Verwaltungsvorschriften, die das Bauwesen regeln oder hiermit in Beziehung stehen, und
+
+cc) Grundsätze und Einzelbestimmungen des Haushalts-, Kassen- und Rechnungswesens,
+
+c) Vertragswesen und Rechtsfragen:
+
+aa) Werk- und Dienstvertrag,
+
+bb) Kaufvertrag, Miet- und Pachtverträge, Abtretungen, Pfändungen,
+
+cc) Grundstücksrecht, Grundbuchwesen,
+
+dd) Bauaufsichtswesen und
+
+ee) Unfallverhütung im Bauwesen unter Zugrundelegung der Baustellenverordnung und
+
+d) Grundzüge des Staats- und Verwaltungsrechts, öffentliches Dienstrecht:
+
+aa) Grundgesetz für die Bundesrepublik Deutschland (Grundrechte, Verfassungsorgane, Gesetzgebung),
+
+bb) allgemeines Verwaltungsrecht und
+
+cc) öffentliches Dienstrecht, Tarifrecht.
 
 (2) Die oder der Vorsitzende der Prüfungskommission leitet die Prüfung und stellt sicher, dass die Anwärterinnen und Anwärter in geeigneter Weise geprüft werden.
 
@@ -324,9 +530,42 @@ Dem beim Bundesamt für Bauwesen und Raumordnung eingerichteten Prüfungsamt obl
 
 ### § 26 — Bewertung von Prüfungsleistungen
 
+(1) Die Leistungen werden mit folgenden Noten und Rangpunkten bewertet:
+
+| sehr gut (1) 15 bis 14 Punkte | eine Leistung, die den Anforderungen in besonderem Maße entspricht, |
+| --- | --- |
+| gut (2) 13 bis 11 Punkte | eine Leistung, die den Anforderungen voll entspricht, |
+| befriedigend (3) 10 bis 8 Punkte | eine Leistung, die im Allgemeinen den Anforderungen entspricht, |
+| ausreichend (4) 7 bis 5 Punkte | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| mangelhaft (5) 4 bis 2 Punkte | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten, |
+| ungenügend (6) 1 bis 0 Punkte | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
+
+Durchschnittsrangpunktzahlen werden aus den Rangpunkten errechnet; sie werden auf zwei Dezimalstellen nach dem Komma ohne Auf- oder Abrundung berechnet.
+
 (2) Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Anforderungen ihrer Anzahl, Zusammensetzung und Schwierigkeit entsprechend Leistungspunkte zugeteilt. Soweit eine Anforderung erfüllt ist, wird die entsprechende Anzahl von Punkten der Leistung zugerechnet. Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und Klarheit der Darstellung und die Gewandtheit des Ausdrucks angemessen berücksichtigt.
 
 (3) Die Note "ausreichend" setzt voraus, dass der Anteil der erreichten Leistungspunkte 50 vom Hundert der erreichbaren Gesamtpunktzahl beträgt.
+
+(4) Die Leistungspunkte werden einer gleichmäßigen Steigerung des Anforderungsgrades entsprechend wie folgt nach ihrem Vom-Hundert-Anteil an der erreichbaren Gesamtpunktzahl der Rangpunkte zugeordnet:
+
+| vom-Hundert-Anteil der Leistungspunkte | Rangpunkte |
+| --- | --- |
+| 100 bis 93,7 | 15 |
+| unter 93,7 bis 87,5 | 14 |
+| unter 87,5 bis 83,4 | 13 |
+| unter 83,4 bis 79,2 | 12 |
+| unter 79,2 bis 75,0 | 11 |
+| unter 75,0 bis 70,9 | 10 |
+| unter 70,9 bis 66,7 | 9 |
+| unter 66,7 bis 62,5 | 8 |
+| unter 62,5 bis 58,4 | 7 |
+| unter 58,4 bis 54,2 | 6 |
+| unter 54,2 bis 50,0 | 5 |
+| unter 50,0 bis 41,7 | 4 |
+| unter 41,7 bis 33,4 | 3 |
+| unter 33,4 bis 25,0 | 2 |
+| unter 25,0 bis 12,5 | 1 |
+| unter 12,5 bis 0 | 0. |
 
 (5) Ist nach der Art des Leistungsnachweises oder der Prüfungsarbeit die Bewertung nach Absatz 2 nicht durchführbar, werden den Grundsätzen der Absätze 3 und 4 entsprechend für den unteren Rangpunkt jeder Note typische Anforderungen festgelegt. Von diesen Anforderungen aus wird die Erteilung des der Leistung entsprechenden Rangpunktes begründet. Für die Bewertung mündlicher Leistungen gelten diese Grundsätze sinngemäß.
 
@@ -336,9 +575,17 @@ Dem beim Bundesamt für Bauwesen und Raumordnung eingerichteten Prüfungsamt obl
 
 1. die Durchschnittspunktzahl der drei Leistungsnachweise des Vorbereitungsdienstes mit 25 vom Hundert,
 
-2. die Rangpunkte der vier schriftlichen Aufsichtsarbeiten mita)jeweils 10 vom Hundert für je eine Arbeit nach § 21 Abs. 1 Nr. 1 und 3 Buchstabe b und b)jeweils 15 vom Hundert für je eine Arbeit nach § 21 Abs. 1, Nr. 2 und 3 Buchstabe a, jeweils 10 vom Hundert für je eine Arbeit nach § 21 Abs. 1 Nr. 1 und 3 Buchstabe b und jeweils 15 vom Hundert für je eine Arbeit nach § 21 Abs. 1, Nr. 2 und 3 Buchstabe a, insgesamt 50 vom Hundert, und
+2. die Rangpunkte der vier schriftlichen Aufsichtsarbeiten mit
+
+a) jeweils 10 vom Hundert für je eine Arbeit nach § 21 Abs. 1 Nr. 1 und 3 Buchstabe b und
+
+b) jeweils 15 vom Hundert für je eine Arbeit nach § 21 Abs. 1, Nr. 2 und 3 Buchstabe a,
+
+insgesamt 50 vom Hundert, und
 
 3. die Durchschnittspunktzahl der mündlichen Prüfung mit 25 vom Hundert.
+
+Soweit die abschließend errechnete Durchschnittspunktzahl fünf oder mehr beträgt, werden Dezimalstellen von 50 bis 99 für die Bildung der Abschlussnote aufgerundet; im Übrigen bleiben Dezimalstellen für die Bildung von Noten unberücksichtigt.
 
 (2) Die Prüfung ist bestanden, wenn im Gesamtergebnis nach Absatz 1 und in der mündlichen Prüfung mindestens die Durchschnittspunktzahl fünf erreicht ist.
 

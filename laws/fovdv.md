@@ -25,6 +25,8 @@ Die Stammzertifikate für Vermehrungsgut von
 
 4. Klonen und Klonmischungen
 
+müssen den aus den Anlagen 1 bis 4 ersichtlichen Mustern entsprechen.
+
 ### § 2 — Kennzeichnung von forstlichem Vermehrungsgut
 
 Die Kennzeichnung der Partien bei allen Stufen der Erzeugung nach § 9 Abs. 1 des Forstvermehrungsgutgesetzes muss folgende Angaben umfassen:
@@ -143,6 +145,8 @@ Der Forstsamen- oder Forstpflanzenbetrieb hat den Versand von forstlichem Vermeh
 
 7. die von der Bundesanstalt bekannt gemachte Warennummer nach KN-Code.
 
+Die Einfuhranzeige muss dem von der Bundesanstalt im Bundesanzeiger bekannt gemachten Muster entsprechen. Das Stammzertifikat oder gleichwertige Zeugnis nach § 15 Abs. 3 des Forstvermehrungsgutgesetzes ist beizufügen. Die Bundesanstalt kann neue Stammzertifikatsnummern vergeben, die beim weiteren Vertrieb zu verwenden sind.
+
 (2) Die Bundesanstalt kann den Bestätigungsvermerk
 
 1. zur Überwachung der Einfuhr und Erlangung der notwendigen Marktübersicht zeitlich auf sechs Monate, oder wenn die Einfuhr des forstlichen Vermehrungsgutes auf Grund anderer Rechtsvorschriften nur innerhalb kürzerer Frist zulässig ist, entsprechend befristen;
@@ -167,15 +171,33 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 1 Nr. 1)
+### Anlage 1 — (zu § 1 Nr. 1) Stammzertifikat für Vermehrungsgut von Saatgutquellen und Erntebeständen
 
-### Anlage 2 — (zu § 1 Nr. 2)
+Fundstelle des Originaltextes: BGBl. I 2002, S. 4714
 
-### Anlage 3 — (zu § 1 Nr. 3)
+... (nicht darstellbares Muster eines Stammzertifikates für Vermehrungsgut von Saatgutquellen und Erntebeständen)
 
-### Anlage 4 — (zu § 1 Nr. 4)
+### Anlage 2 — (zu § 1 Nr. 2) Stammzertifikat für Mischungen
 
-### Anlage 5 — (zu § 9)
+Fundstelle des Originaltextes: BGBl. I 2002, S. 4715 u. 4716
+
+... (nicht darstellbares Muster eines Stammzertifikates für Mischungen)
+
+### Anlage 3 — (zu § 1 Nr. 3) Stammzertifikat für Vermehrungsgut von Samenplantagen und Familieneltern
+
+Fundstelle des Originaltextes: BGBl. I 2002, S. 4717; 2003 I 61
+
+... (nicht darstellbares Muster eines Stammzertifikates für Vermehrungsgut von Samenplantagen und Familieneltern)
+
+### Anlage 4 — (zu § 1 Nr. 4) Stammzertifikat für Vermehrungsgut von Klonen und Klonmischungen
+
+Fundstelle des Originaltextes: BGBl. I 2002, S. 4718 u. 4719
+
+... (nicht darstellbares Muster eines Stammzertifikates für Vermehrungsgut von Klonen und Klonmischungen)
+
+### Anlage 5 — (zu § 9) Liste zulässiger Abkürzungen
+
+Fundstelle des Originaltextes: BGBl. I 2002, S. 4720
 
 1. Kategorie: Kat.
 

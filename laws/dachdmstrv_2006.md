@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die 
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im 
-Dachdecker-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Dachdecker-Handwerk
 
 **Abkürzung:** DachdMstrV 2006
 **Ausfertigungsdatum:** 2006-05-23
@@ -82,7 +80,15 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 (3) Als Meisterprüfungsprojekt ist eine der nachfolgenden Aufgaben durchzuführen:
 
-1. eine Dachdeckung auf vorgegebener Unterkonstruktiona)mit eingebundener Haupt- oder Wangenkehle oder b)als runde oder geschweifte Turmfläche oder c)mit Hauptkehle, Fledermausgaube oder geschweifter Schleppgaube mit eingebundener Haupt- oder Wangenkehle oder als runde oder geschweifte Turmfläche oder mit Hauptkehle, Fledermausgaube oder geschweifter Schleppgaube mit Schiefer, Dachplatten, Dachziegeln oder Reet;
+1. eine Dachdeckung auf vorgegebener Unterkonstruktion
+
+a) mit eingebundener Haupt- oder Wangenkehle oder
+
+b) als runde oder geschweifte Turmfläche oder
+
+c) mit Hauptkehle, Fledermausgaube oder geschweifter Schleppgaube
+
+mit Schiefer, Dachplatten, Dachziegeln oder Reet;
 
 2. eine Dachabdichtung auf vorgegebener Unterkonstruktion mit allen funktionsbedingten Schichten, insbesondere mit Bitumen-, Kunststoff- oder Elastomerbahnen oder Flüssigabdichtungen. Die Dachabdichtung muss eine Außen- und Innenecke, einen Dachrandabschluss, eine Dachdurchdringung, einen Dacheinlauf, einen Wandanschluss und eine Dehnungsfuge umfassen.
 
@@ -108,6 +114,8 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 5. eine Dachabdichtung mit Anschlussdetails.
 
+Davon ist in jedem Fall die Arbeit nach Nummer 5 auszuführen, wenn der Prüfling das Meisterprüfungsprojekt nach § 4 Abs. 3 Nr. 1 und die Arbeit nach Nummer 4, wenn der Prüfling das Meisterprüfungsprojekt nach § 4 Abs. 3 Nr. 2 durchgeführt hat. Die Vorschläge des Prüflings sollen bei der Auswahl der übrigen auszuführenden Arbeiten nach Nummer 1, 2 oder 3 nach Möglichkeit berücksichtigt werden, soweit dies den Vorgaben des Absatzes 1 entspricht.
+
 (3) Die Gesamtbewertung der Situationsaufgabe wird aus dem arithmetischen Mittel der Einzelbewertungen nach Absatz 2 gebildet.
 
 ### § 7 — Prüfungsdauer und Bestehen des Teils I
@@ -132,11 +140,63 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Dach-, Wand- und Abdichtungstechnik Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Dach-, Wand- und Abdichtungstechnik unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Dachdeckerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis f aufgeführten Qualifikationen verknüpft werden:a)Dachstuhlkonstruktionen, Unterkonstruktionen, Deckunterlagen sowie bauphysikalische Funktionsschichten beschreiben, analysieren, berechnen und bewerten,b)Dachdeckungen, insbesondere mit Dachziegeln, Dachsteinen, Schiefer, Dachplatten, Schindeln, Reet und metallischen Werkstoffen beschreiben, berechnen und beurteilen,c)Außenwandbekleidungen als Wanddeckungen und -bekleidungen mit offenen oder hinterlegten Fugen beschreiben, berechnen und einteilen,d)Dachabdichtungen, Bauwerksabdichtungen und Dachbegrünungen mit allen funktionsbedingten Schichten planen und beschreiben sowie Werkstoffe für die Ausführung bestimmen,e)Einbauteile für Dachdeckungen, Abdichtungen und Außenwandbekleidungen beurteilen, auswählen und bemessen sowie Auswahl begründen,f)Dachentwässerungen planen, bemessen und beurteilen; Dachstuhlkonstruktionen, Unterkonstruktionen, Deckunterlagen sowie bauphysikalische Funktionsschichten beschreiben, analysieren, berechnen und bewerten, Dachdeckungen, insbesondere mit Dachziegeln, Dachsteinen, Schiefer, Dachplatten, Schindeln, Reet und metallischen Werkstoffen beschreiben, berechnen und beurteilen, Außenwandbekleidungen als Wanddeckungen und -bekleidungen mit offenen oder hinterlegten Fugen beschreiben, berechnen und einteilen, Dachabdichtungen, Bauwerksabdichtungen und Dachbegrünungen mit allen funktionsbedingten Schichten planen und beschreiben sowie Werkstoffe für die Ausführung bestimmen, Einbauteile für Dachdeckungen, Abdichtungen und Außenwandbekleidungen beurteilen, auswählen und bemessen sowie Auswahl begründen, Dachentwässerungen planen, bemessen und beurteilen;
+1. Dach-, Wand- und Abdichtungstechnik
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs-, Verarbeitungs-, Montage- und Instandsetzungstechnik, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandsetzung und bei Dienstleistungen beurteilen,e)technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten, bewerten und korrigieren,f)auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)Mängel- und Schadensaufnahme, insbesondere an Dachdeckungen und Abdichtungen sowie an Wandbekleidungen darstellen, Instandsetzungsalternativen aufzeigen sowie die erforderlichen Maßnahmen bestimmen und begründen,i)Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs-, Verarbeitungs-, Montage- und Instandsetzungstechnik, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandsetzung und bei Dienstleistungen beurteilen, technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten, bewerten und korrigieren, auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Mängel- und Schadensaufnahme, insbesondere an Dachdeckungen und Abdichtungen sowie an Wandbekleidungen darstellen, Instandsetzungsalternativen aufzeigen sowie die erforderlichen Maßnahmen bestimmen und begründen, Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Dach-, Wand- und Abdichtungstechnik unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Dachdeckerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis f aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Dachstuhlkonstruktionen, Unterkonstruktionen, Deckunterlagen sowie bauphysikalische Funktionsschichten beschreiben, analysieren, berechnen und bewerten,
+
+b) Dachdeckungen, insbesondere mit Dachziegeln, Dachsteinen, Schiefer, Dachplatten, Schindeln, Reet und metallischen Werkstoffen beschreiben, berechnen und beurteilen,
+
+c) Außenwandbekleidungen als Wanddeckungen und -bekleidungen mit offenen oder hinterlegten Fugen beschreiben, berechnen und einteilen,
+
+d) Dachabdichtungen, Bauwerksabdichtungen und Dachbegrünungen mit allen funktionsbedingten Schichten planen und beschreiben sowie Werkstoffe für die Ausführung bestimmen,
+
+e) Einbauteile für Dachdeckungen, Abdichtungen und Außenwandbekleidungen beurteilen, auswählen und bemessen sowie Auswahl begründen,
+
+f) Dachentwässerungen planen, bemessen und beurteilen;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs-, Verarbeitungs-, Montage- und Instandsetzungstechnik, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandsetzung und bei Dienstleistungen beurteilen,
+
+e) technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten, bewerten und korrigieren,
+
+f) auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Mängel- und Schadensaufnahme, insbesondere an Dachdeckungen und Abdichtungen sowie an Wandbekleidungen darstellen, Instandsetzungsalternativen aufzeigen sowie die erforderlichen Maßnahmen bestimmen und begründen,
+
+i) Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

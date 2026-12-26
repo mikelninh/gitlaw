@@ -2,7 +2,8 @@
 
 **Abkürzung:** GebrMG
 **Ausfertigungsdatum:** 1936-05-05
-**Stand:** Neugefasst durch Bek. v. 28.8.1986 I 1455;
+**Stand:** zuletzt geändert durch Art. 17 G v. 15.7.2024 I Nr. 237
+**Hinweis:** Neugefasst durch Bek. v. 28.8.1986 I 1455;
 
 ---
 
@@ -74,6 +75,8 @@ Als Gebrauchsmuster werden nicht geschützt:
 
 2. oder, wenn diese Stelle durch Bekanntmachung des Bundesministeriums der Justiz und für Verbraucherschutz im Bundesgesetzblatt dazu bestimmt ist, bei einem Patentinformationszentrum
 
+eingegangen sind.
+
 (2) Wenn die Anmeldung eine Bezugnahme auf Zeichnungen enthält und der Anmeldung keine Zeichnungen beigefügt sind oder wenn mindestens ein Teil einer Zeichnung fehlt, so fordert das Deutsche Patent- und Markenamt den Anmelder auf, innerhalb einer Frist von einem Monat nach Zustellung der Aufforderung entweder die Zeichnungen nachzureichen oder zu erklären, dass die Bezugnahme als nicht erfolgt gelten soll. Reicht der Anmelder auf diese Aufforderung die fehlenden Zeichnungen oder die fehlenden Teile nach, so wird der Tag des Eingangs der Zeichnungen oder der fehlenden Teile beim Deutschen Patent- und Markenamt Anmeldetag; anderenfalls gilt die Bezugnahme auf die Zeichnungen als nicht erfolgt.
 
 (3) Absatz 2 gilt entsprechend für fehlende Teile der Beschreibung.
@@ -101,6 +104,8 @@ Ist die Anmeldung nicht oder teilweise nicht in deutscher Sprache abgefasst, so 
 1. auf einer amtlichen oder amtlich anerkannten internationalen Ausstellung im Sinne des am 22. November 1928 in Paris unterzeichneten Abkommens über internationale Ausstellungen oder
 
 2. auf einer sonstigen inländischen oder ausländischen Ausstellung
+
+zur Schau gestellt, kann er, wenn er die Erfindung innerhalb einer Frist von sechs Monaten seit der erstmaligen Zurschaustellung zum Gebrauchsmuster anmeldet, von diesem Tag an ein Prioritätsrecht in Anspruch nehmen.
 
 (2) Die in Absatz 1 Nummer 1 bezeichneten Ausstellungen werden vom Bundesministerium der Justiz und für Verbraucherschutz im Bundesanzeiger bekanntgemacht.
 
@@ -153,6 +158,8 @@ Ist die Anmeldung nicht oder teilweise nicht in deutscher Sprache abgefasst, so 
 2. die Mitteilungspflicht gemäß Artikel 19 Satz 2 der Verordnung (EU) 2016/679 und
 
 3. das Recht auf Widerspruch gemäß Artikel 21 Absatz 1 der Verordnung (EU) 2016/679.
+
+Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register oder in öffentlich zugängliche elektronische Informationsdienste des Deutschen Patent- und Markenamtes nehmen kann.
 
 ### § 9
 
@@ -304,6 +311,8 @@ Die Vorschriften des Patentgesetzes über die Erteilung oder Zurücknahme einer 
 
 4. nach den Angaben einer in Nummer 1, 2 oder Nummer 3 genannten Person an der Herstellung, Erzeugung oder am Vertrieb solcher Erzeugnisse oder an der Erbringung solcher Dienstleistungen beteiligt war,
 
+es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
+
 (3) Der zur Auskunft Verpflichtete hat Angaben zu machen über
 
 1. Namen und Anschrift der Hersteller, Lieferanten und anderer Vorbesitzer der Erzeugnisse oder der Nutzer der Dienstleistungen sowie der gewerblichen Abnehmer und Verkaufsstellen, für die sie bestimmt waren, und
@@ -393,6 +402,8 @@ Ansprüche aus anderen gesetzlichen Vorschriften bleiben unberührt.
 1. Nimmt der Antragsteller den Antrag zurück, hebt die Zollbehörde die Beschlagnahme unverzüglich auf.
 
 2. Hält der Antragsteller den Antrag aufrecht und legt er eine vollziehbare gerichtliche Entscheidung vor, die die Verwahrung des beschlagnahmten Erzeugnisses oder eine Verfügungsbeschränkung anordnet, trifft die Zollbehörde die erforderlichen Maßnahmen.
+
+Liegen die Fälle der Nummern 1 oder 2 nicht vor, hebt die Zollbehörde die Beschlagnahme nach Ablauf von zwei Wochen nach Zustellung der Mitteilung an den Antragsteller nach Satz 1 auf; weist der Antragsteller nach, daß die gerichtliche Entscheidung nach Nummer 2 beantragt, ihm aber noch nicht zugegangen ist, wird die Beschlagnahme für längstens zwei weitere Wochen aufrechterhalten.
 
 (5) Erweist sich die Beschlagnahme als von Anfang an ungerechtfertigt und hat der Antragsteller den Antrag nach Absatz 1 in bezug auf das beschlagnahmte Erzeugnis aufrechterhalten oder sich nicht unverzüglich erklärt (Absatz 4 Satz 2), so ist er verpflichtet, den dem Verfügungsberechtigten durch die Beschlagnahme entstandenen Schaden zu ersetzen.
 

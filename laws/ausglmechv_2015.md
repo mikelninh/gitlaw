@@ -70,6 +70,10 @@ Die Übertragungsnetzbetreiber sind verpflichtet, folgende Daten ergänzend zu d
 
 4. bei Bezug von negativer (gelieferter) Ausgleichsenergie die gelieferte Menge (VKAE) mit der Differenz zwischen dem Preis des Vortageshandels (PVT) und dem tatsächlich gezahlten Preis (PAE) multipliziert wird.
 
+Als Preis des Vortageshandels (PVT) gilt der Spotmarktpreis nach § 3 Nummer 42a des Erneuerbare-Energien-Gesetzes. Als Aktivitäten an einem untertägigen Spotmarkt gelten für die Ermittlung der beeinflussbaren Differenzkosten die Handelsaktivitäten nach § 2 Absatz 3 und 4. Die beeinflussbaren Differenzkosten pro Viertelstunde werden nach der folgenden Formel ermittelt:
+
+KUT ∙ (PUT – PVT) + VKUT ∙ (PVT – PUT) + KAE ∙ (PAE – PVT) + VKAE ∙ (PVT – PAE).
+
 (3) Für die Ermittlung der spezifischen beeinflussbaren Differenzkosten eines Übertragungsnetzbetreibers im Sinn des Absatzes 1 ist die Summe der nach Maßgabe des Absatzes 2 ermittelten Viertelstundenwerte eines Kalenderjahres durch die innerhalb dieses Zeitraums zu vermarktende Menge des nach § 19 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes vergüteten oder nach § 13a Absatz 1a des Energiewirtschaftsgesetzes bilanziell ausgeglichenen Stroms zu dividieren.
 
 (4) Der Vergleichswert im Sinn des Absatzes 1 ist der arithmetische Mittelwert der jeweiligen spezifischen beeinflussbaren Differenzkosten aller Übertragungsnetzbetreiber der beiden Vorjahre.
@@ -88,7 +92,13 @@ Die Übertragungsnetzbetreiber sind verpflichtet, folgende Daten ergänzend zu d
 
 1. nach § 19 Absatz 1 Nummer 2 des Erneuerbare-Energien-Gesetzes zu vergütenden Strom erzeugen und
 
-2. mit technischen Einrichtungen ausgestattet sind, über die der Netzbetreiber a)in viertelstündlicher Auflösung die Ist-Einspeisung abrufen kann undb)die Einspeiseleistung vollständig oder, sobald jeweils die technische Möglichkeit besteht, stufenweise oder stufenlos ferngesteuert regeln kann. in viertelstündlicher Auflösung die Ist-Einspeisung abrufen kann und die Einspeiseleistung vollständig oder, sobald jeweils die technische Möglichkeit besteht, stufenweise oder stufenlos ferngesteuert regeln kann.
+2. mit technischen Einrichtungen ausgestattet sind, über die der Netzbetreiber
+
+a) in viertelstündlicher Auflösung die Ist-Einspeisung abrufen kann und
+
+b) die Einspeiseleistung vollständig oder, sobald jeweils die technische Möglichkeit besteht, stufenweise oder stufenlos ferngesteuert regeln kann.
+
+Die Anforderung nach Satz 1 Nummer 2 muss durch vorherige Abrufe, die auch testweise erfolgen können, sichergestellt werden.
 
 (3) Als fernsteuerbare Anlagen nach Absatz 2 gelten auch sonstige Anlagen nach Absatz 2 Satz 1 Nummer 1, die die Anforderung nach Absatz 2 Satz 1 Nummer 2 nicht vollständig erfüllen, wenn der Übertragungsnetzbetreiber gegenüber der Bundesnetzagentur schriftlich oder in elektronischer Form erklärt, dass solche Anlagen als fernsteuerbare Anlagen gelten sollen. Der Übertragungsnetzbetreiber kann Vereinbarungen mit Betreibern von Anlagen oder mit Dritten schließen, wenn dies erforderlich ist, um Anlagen in einer Erklärung nach Satz 1 berücksichtigen zu können. Vereinbarungen nach Satz 2 sind der Bundesnetzagentur auf Verlangen jederzeit vorzulegen. Macht der Übertragungsnetzbetreiber von der Erklärung nach Satz 1 keinen Gebrauch, legt er der Bundesnetzagentur erstmals zum 1. Januar 2026 und danach jährlich zum 1. Januar einen Bericht vor, in dem die Hemmnisse dargestellt werden, die einer Erklärung nach Satz 1 entgegenstehen. In dem Bericht sind konkrete Handlungsoptionen zur Überwindung der identifizierten Hemmnisse sowie Maßnahmen und Zeitpläne zur Umsetzung darzustellen.
 
@@ -144,7 +154,11 @@ Die Übertragungsnetzbetreiber sind verpflichtet, folgende Daten ergänzend zu d
 
 5. den Standort, den Typ, die installierte Leistung und den Zeitpunkt der Inbetriebnahme der Anlage, in der der Strom erzeugt wurde, sowie
 
-6. Angaben dazu, ob und in welcher Art a)für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden,b)für die Strommenge in sonstiger Weise eine Förderung im Sinne von Artikel 2 Buchstabe k der Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinien 2001/77/EG und 2003/30/EG (ABl. L 140 vom 5.6.2009, S. 16) gezahlt oder erbracht wurde. für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden, für die Strommenge in sonstiger Weise eine Förderung im Sinne von Artikel 2 Buchstabe k der Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinien 2001/77/EG und 2003/30/EG (ABl. L 140 vom 5.6.2009, S. 16) gezahlt oder erbracht wurde.
+6. Angaben dazu, ob und in welcher Art
+
+a) für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden,
+
+b) für die Strommenge in sonstiger Weise eine Förderung im Sinne von Artikel 2 Buchstabe k der Richtlinie 2009/28/EG des Europäischen Parlaments und des Rates vom 23. April 2009 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen und zur Änderung und anschließenden Aufhebung der Richtlinien 2001/77/EG und 2003/30/EG (ABl. L 140 vom 5.6.2009, S. 16) gezahlt oder erbracht wurde.
 
 (2) Ein Herkunftsnachweis für Strom aus erneuerbaren Energien, der in hocheffizienten KWK-Anlagen erzeugt worden ist, muss darüber hinaus folgende Angaben enthalten:
 
@@ -160,9 +174,9 @@ Die Übertragungsnetzbetreiber sind verpflichtet, folgende Daten ergänzend zu d
 
 6. gesamte Primärenergieeinsparung,
 
-7. erzeugte CO2-Emissionen,
+7. erzeugte CO₂-Emissionen,
 
-8. eingesparte CO2-Emissionen,
+8. eingesparte CO₂-Emissionen,
 
 9. Nutzwärme aus KWK,
 
@@ -184,7 +198,11 @@ Ein Regionalnachweis muss mindestens die folgenden Angaben enthalten:
 
 4. das Postleitzahlengebiet, in dem sich der physikalische Zählpunkt der Anlage befindet, in der der Strom erzeugt wurde,
 
-5. Angaben dazu, ob und in welcher Art a)für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden,b)der Anlagenbetreiber für die Strommenge eine Zahlung nach dem Erneuerbare-Energien-Gesetz beansprucht hat. für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden, der Anlagenbetreiber für die Strommenge eine Zahlung nach dem Erneuerbare-Energien-Gesetz beansprucht hat.
+5. Angaben dazu, ob und in welcher Art
+
+a) für die Anlage, in der der Strom erzeugt wurde, Investitionsbeihilfen geleistet wurden,
+
+b) der Anlagenbetreiber für die Strommenge eine Zahlung nach dem Erneuerbare-Energien-Gesetz beansprucht hat.
 
 ### § 11 — Grundsätze für Herkunftsnachweise
 
@@ -208,7 +226,11 @@ Für Strom aus Anlagen, in denen Biogas eingesetzt wird, verlängert sich der ur
 
 2. die installierte Leistung der Anlage am Standort der Biogaserzeugungsanlage am 31. März 2021 150 Kilowatt nicht überschritten hat und
 
-3. der Anlagenbetreiber a)die Geltendmachung dieses verlängerten Zahlungsanspruchs dem Netzbetreiber nach Maßgabe des § 12d mitgeteilt hat undb)mit dieser Anlage bis zur Mitteilung an den Netzbetreiber nach § 12d nicht an Ausschreibungen nach § 39g des Erneuerbare-Energien-Gesetzes teilgenommen hat. die Geltendmachung dieses verlängerten Zahlungsanspruchs dem Netzbetreiber nach Maßgabe des § 12d mitgeteilt hat und mit dieser Anlage bis zur Mitteilung an den Netzbetreiber nach § 12d nicht an Ausschreibungen nach § 39g des Erneuerbare-Energien-Gesetzes teilgenommen hat.
+3. der Anlagenbetreiber
+
+a) die Geltendmachung dieses verlängerten Zahlungsanspruchs dem Netzbetreiber nach Maßgabe des § 12d mitgeteilt hat und
+
+b) mit dieser Anlage bis zur Mitteilung an den Netzbetreiber nach § 12d nicht an Ausschreibungen nach § 39g des Erneuerbare-Energien-Gesetzes teilgenommen hat.
 
 ### § 12b — Zahlungsbestimmungen
 
@@ -222,13 +244,19 @@ Der ursprüngliche Anspruch auf Zahlung besteht in dem Anschlusszeitraum nach §
 
 4. die übrigen Voraussetzungen für die Zahlung nach der für die Anlage maßgeblichen Fassung des Erneuerbare-Energien-Gesetzes erfüllt sind.
 
+Wurde ein Anlagenbetreiber aufgrund einer Sperre im Sinn von § 6 Absatz 1 Nummer 18 des Tiergesundheitsgesetzes im Einsatz von Gülle beeinträchtigt und konnte deshalb den vorgesehenen Güllemindestanteil nicht einhalten, ist der Zeitraum der Sperre zuzüglich 30 Kalendertagen bei der Berechnung des durchschnittlichen Gülleanteils nach Satz 1 Nummer 3 nicht zu berücksichtigen. In diesem Fall entfällt der Vergütungsanspruch für den nicht berücksichtigten Zeitraum.
+
 ### § 12c — Höhe des Zahlungsanspruchs
 
 (1) In dem Anschlusszeitraum nach § 12a ist der ursprüngliche Anspruch auf Zahlung der Höhe nach begrenzt
 
 1. auf die durchschnittliche Höhe des anzulegenden Werts für den in der jeweiligen Anlage erzeugten Strom in Cent pro Kilowattstunde nach dem Erneuerbare-Energien-Gesetz in der für die Anlage maßgeblichen Fassung, wobei der Durchschnitt der drei letzten Kalenderjahre des ursprünglichen Anspruchszeitraums maßgeblich ist, und
 
-2. auf höchstens a)15,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 75 Kilowatt undb)7,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 150 Kilowatt. 15,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 75 Kilowatt und 7,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 150 Kilowatt.
+2. auf höchstens
+
+a) 15,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 75 Kilowatt und
+
+b) 7,5 Cent pro Kilowattstunde bis einschließlich einer Bemessungsleistung von 150 Kilowatt.
 
 (2) Die Höhe der Anspruchsbegrenzung nach Absatz 1 Nummer 2 verringert sich ab dem Jahr 2022 jeweils zum 1. Januar eines Kalenderjahres für Anlagen, deren Anschlusszeitraum nach § 12a vor diesem Zeitpunkt noch nicht begonnen hat, um 0,5 Prozent gegenüber der im jeweils vorangegangenen Kalenderjahr geltenden Anspruchsbegrenzung und wird auf zwei Stellen nach dem Komma gerundet. Für die Berechnung der Höhe der Anspruchsbegrenzung aufgrund einer erneuten Anpassung nach Satz 1 sind die ungerundeten Werte zugrunde zu legen.
 
@@ -243,6 +271,8 @@ Die Anlagenbetreiber müssen dem Netzbetreiber unter Angabe der Nummer, unter de
 1. dass er den nach § 12a verlängerten Zahlungsanspruch geltend machen wird und
 
 2. für welche installierte Leistung er diesen Zahlungsanspruch geltend machen wird.
+
+Die Bundesnetzagentur kann für die Mitteilung nach Satz 1 Formatvorgaben machen. Die Mitteilung kann von der Bundesnetzagentur auf ein elektronisches Verfahren umgestellt werden.
 
 (2) Die Bundesnetzagentur veröffentlicht die Anlagen, deren Betreiber eine Mitteilung nach Absatz 1 vorgenommen haben, unter Angabe der Nummern, unter denen die Anlagen im Marktstammdatenregister registriert sind, in nicht personenbezogener Form auf ihrer Internetseite.
 
@@ -266,7 +296,11 @@ Die Bundesregierung evaluiert die Anschlussförderung nach diesem Abschnitt bis 
 
 1. weitere Anforderungen an den Inhalt, die Gültigkeitsdauer und die Form der Herkunftsnachweise und der Regionalnachweise sowie die verwendeten Datenformate und Schnittstellen zu anderen informationstechnischen Systemen festzulegen,
 
-2. Anforderungen zu regeln an a)die Ausstellung, Übertragung, Entwertung und Verwendung von Herkunftsnachweisen und Regionalnachweisen undb)die Anerkennung von Herkunftsnachweisen für Strom aus erneuerbaren Energien aus dem Ausland nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes, die Ausstellung, Übertragung, Entwertung und Verwendung von Herkunftsnachweisen und Regionalnachweisen und die Anerkennung von Herkunftsnachweisen für Strom aus erneuerbaren Energien aus dem Ausland nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes,
+2. Anforderungen zu regeln an
+
+a) die Ausstellung, Übertragung, Entwertung und Verwendung von Herkunftsnachweisen und Regionalnachweisen und
+
+b) die Anerkennung von Herkunftsnachweisen für Strom aus erneuerbaren Energien aus dem Ausland nach § 79 Absatz 3 des Erneuerbare-Energien-Gesetzes,
 
 3. Voraussetzungen für die vorläufige oder dauerhafte Sperrung von Konten und den Ausschluss von Kontoinhabern von der Nutzung des Herkunftsnachweisregisters und des Regionalnachweisregisters festzulegen,
 
@@ -276,7 +310,11 @@ Die Bundesregierung evaluiert die Anschlussförderung nach diesem Abschnitt bis 
 
 6. im Anwendungsbereich von § 79a Absatz 6 des Erneuerbare-Energien-Gesetzes zu regeln und zu veröffentlichen, welche Postleitzahlengebiete jeweils eine Region für die regionale Grünstromkennzeichnung um ein oder mehrere Postleitzahlengebiete, in denen Strom verbraucht wird, bilden,
 
-7. für Strom aus Anlagen außerhalb des Bundesgebiets, die einen Zuschlag in einer Ausschreibung nach § 5 Absatz 2 Satz 2 des Erneuerbare-Energien-Gesetzes erhalten haben: a)zu bestimmen, welche Gebiete in den betreffenden Staaten von der jeweiligen Region für die regionale Grünstromkennzeichnung nach § 79a Absatz 6 des Erneuerbare-Energien-Gesetzes umfasst sind und die Veröffentlichung dieser Gebiete zu regeln,b)Anforderungen zu regeln an die Ausstellung, Übertragung und Entwertung von Regionalnachweisen für Strom aus Anlagen in Gebieten nach Buchstabe a, zu bestimmen, welche Gebiete in den betreffenden Staaten von der jeweiligen Region für die regionale Grünstromkennzeichnung nach § 79a Absatz 6 des Erneuerbare-Energien-Gesetzes umfasst sind und die Veröffentlichung dieser Gebiete zu regeln, Anforderungen zu regeln an die Ausstellung, Übertragung und Entwertung von Regionalnachweisen für Strom aus Anlagen in Gebieten nach Buchstabe a,
+7. für Strom aus Anlagen außerhalb des Bundesgebiets, die einen Zuschlag in einer Ausschreibung nach § 5 Absatz 2 Satz 2 des Erneuerbare-Energien-Gesetzes erhalten haben:
+
+a) zu bestimmen, welche Gebiete in den betreffenden Staaten von der jeweiligen Region für die regionale Grünstromkennzeichnung nach § 79a Absatz 6 des Erneuerbare-Energien-Gesetzes umfasst sind und die Veröffentlichung dieser Gebiete zu regeln,
+
+b) Anforderungen zu regeln an die Ausstellung, Übertragung und Entwertung von Regionalnachweisen für Strom aus Anlagen in Gebieten nach Buchstabe a,
 
 8. im Anwendungsbereich von § 79a Absatz 5 Satz 3 des Erneuerbare-Energien-Gesetzes Bestimmungen zum Nachweis zu treffen, dass die Übertragung von Regionalnachweisen nur entlang der vertraglichen Lieferkette erfolgt ist, sowie
 

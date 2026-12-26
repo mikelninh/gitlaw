@@ -1,6 +1,4 @@
-# Verordnung über die Amtsdauer, Amtsführung und Entschädigung der
-Mitglieder des Gemeinsamen Bundesausschusses und der Landesausschüsse
-der Ärzte (Zahnärzte) und Krankenkassen
+# Verordnung über die Amtsdauer, Amtsführung und Entschädigung der Mitglieder des Gemeinsamen Bundesausschusses und der Landesausschüsse der Ärzte (Zahnärzte) und Krankenkassen
 
 **Abkürzung:** RVO§368oAbs4V
 **Ausfertigungsdatum:** 1956-11-10
@@ -69,3 +67,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 Diese Verordnung tritt mit Wirkung vom 1. September 1955 in Kraft. ...
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit

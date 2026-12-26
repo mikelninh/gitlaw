@@ -1,9 +1,9 @@
-# Verordnung zum Schutz der Rinder vor einer Infektion mit dem
-Bovinen Herpesvirus Typ 1
+# Verordnung zum Schutz der Rinder vor einer Infektion mit dem Bovinen Herpesvirus Typ 1
 
 **Abkürzung:** BHV1V
 **Ausfertigungsdatum:** 1997-11-25
-**Stand:** Neugefasst durch Bek. v. 19.5.2015 I 767;
+**Stand:** geändert durch Art. 1 V v. 3.5.2016 I 1057
+**Hinweis:** Neugefasst durch Bek. v. 19.5.2015 I 767;
 
 ---
 
@@ -13,17 +13,61 @@ Bovinen Herpesvirus Typ 1
 
 (1) Im Sinne dieser Verordnung liegen vor:
 
-1. Ausbruch der Bovinen Herpesvirus Typ 1-Infektion (BHV1-Infektion), wenn diese a)durch virologische Untersuchung (Virusnachweis, Antigennachweis oder Genomnachweis) oderb)durch klinische und serologische Untersuchung auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion (Antikörpernachweis)festgestellt worden ist; durch virologische Untersuchung (Virusnachweis, Antigennachweis oder Genomnachweis) oder durch klinische und serologische Untersuchung auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion (Antikörpernachweis)
+1. Ausbruch der Bovinen Herpesvirus Typ 1-Infektion (BHV1-Infektion), wenn diese
+
+a) durch virologische Untersuchung (Virusnachweis, Antigennachweis oder Genomnachweis) oder
+
+b) durch klinische und serologische Untersuchung auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion (Antikörpernachweis)
+
+festgestellt worden ist;
 
 2. Verdacht des Ausbruchs der BHV1-Infektion, wenn das Ergebnis der klinischen oder serologischen Untersuchung den Ausbruch einer BHV1-Infektion befürchten lässt.
 
+Im Falle der serologischen Untersuchung bei Rindern, die mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, liegt der Verdacht des Ausbruchs der BHV1-Infektion nur vor, wenn Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion nachgewiesen worden sind. Verdacht des Ausbruchs der BHV1-Infektion liegt im Falle einer serologischen Untersuchung von Rindern nach Satz 1 Nummer 2 dann nicht vor, wenn bei dieser Untersuchung Antikörper gegen das gE-Glykoprotein des BHV1 nachgewiesen worden sind und die Rinder nachweislich rechtmäßig mit Impfstoffen geimpft worden sind, bei deren Herstellung Virusstämme verwendet wurden, die keine Deletion aufweisen, und wenn der Ausbruch einer Infektion im Bestand auf Grund weitergehender Untersuchungen nicht zu befürchten ist.
+
 (2) Im Sinne dieser Verordnung sind:
 
-1. BHV1-freier Rinderbestand: Bestand mit Zucht- oder Nutzrindern, der a)die Voraussetzungen der Anlage 1 erfüllt oderb)in einem Mitgliedstaat oder einem Teil eines Mitgliedstaates liegt, der nach einer Entscheidung der Europäischen Gemeinschaft, die auf Grund des Artikels 10 der Richtlinie 64/432/EWG des Rates vom 26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Rindern und Schweinen (ABl. EG Nr. L 121 S. 1977) in der jeweils geltenden Fassung erlassen und vom Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) im Bundesanzeiger bekannt gemacht worden ist, als BHV1-frei gilt und die Voraussetzungen der Anlage 1 Abschnitt II erfüllt; die Voraussetzungen der Anlage 1 erfüllt oder in einem Mitgliedstaat oder einem Teil eines Mitgliedstaates liegt, der nach einer Entscheidung der Europäischen Gemeinschaft, die auf Grund des Artikels 10 der Richtlinie 64/432/EWG des Rates vom 26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Rindern und Schweinen (ABl. EG Nr. L 121 S. 1977) in der jeweils geltenden Fassung erlassen und vom Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) im Bundesanzeiger bekannt gemacht worden ist, als BHV1-frei gilt und die Voraussetzungen der Anlage 1 Abschnitt II erfüllt;
+1. BHV1-freier Rinderbestand:
 
-2. BHV1-freies Rind: ein Zucht- oder Nutzrind, das a)aus einem BHV1-freien Rinderbestand stammt oderb)aus einem Rinderbestand stammt, in dem aa)alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind,bb)die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind,cc)alle weiblichen Rinder sowie die zur Zucht vorgesehenen männlichen Rinder, ausgenommen Reagenten, blutserologisch auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion regelmäßig im Abstand von längstens zwölf Monaten mit negativem Ergebnis untersucht worden sind unddd)das Rind frühestens 14 Tage vor einem eventuellen Verbringen blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden ist, oderc)aus einem Rinderbestand stammt, in dem aa)alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind und die Rinder keine auf eine BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen undbb)das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt innerhalb von zehn Tagen vor Beendigung der Absonderung mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden sind, oderd)aus einem Rinderbestand stammt, in dem das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt bei einer zweimaligen Untersuchung im Abstand von mindestens 21 Tagen blutserologisch mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion untersucht worden sind; aus einem BHV1-freien Rinderbestand stammt oder aus einem Rinderbestand stammt, in dem aa)alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind,bb)die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind,cc)alle weiblichen Rinder sowie die zur Zucht vorgesehenen männlichen Rinder, ausgenommen Reagenten, blutserologisch auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion regelmäßig im Abstand von längstens zwölf Monaten mit negativem Ergebnis untersucht worden sind unddd)das Rind frühestens 14 Tage vor einem eventuellen Verbringen blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden ist, oder alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind, alle weiblichen Rinder sowie die zur Zucht vorgesehenen männlichen Rinder, ausgenommen Reagenten, blutserologisch auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion regelmäßig im Abstand von längstens zwölf Monaten mit negativem Ergebnis untersucht worden sind und das Rind frühestens 14 Tage vor einem eventuellen Verbringen blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden ist, oder aus einem Rinderbestand stammt, in dem aa)alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind und die Rinder keine auf eine BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen undbb)das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt innerhalb von zehn Tagen vor Beendigung der Absonderung mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden sind, oder alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind und die Rinder keine auf eine BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen und das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt innerhalb von zehn Tagen vor Beendigung der Absonderung mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden sind, oder aus einem Rinderbestand stammt, in dem das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt bei einer zweimaligen Untersuchung im Abstand von mindestens 21 Tagen blutserologisch mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion untersucht worden sind;
+Bestand mit Zucht- oder Nutzrindern, der
 
-3. Reagent: ein Rind, bei dem a)durch virologische Untersuchungsverfahren der Wildtyp des Bovinen Herpesvirus Typ 1 nachgewiesen ist oderb)durch serologische Untersuchungsverfahren Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion nachgewiesen sind. durch virologische Untersuchungsverfahren der Wildtyp des Bovinen Herpesvirus Typ 1 nachgewiesen ist oder durch serologische Untersuchungsverfahren Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion nachgewiesen sind.
+a) die Voraussetzungen der Anlage 1 erfüllt oder
+
+b) in einem Mitgliedstaat oder einem Teil eines Mitgliedstaates liegt, der nach einer Entscheidung der Europäischen Gemeinschaft, die auf Grund des Artikels 10 der Richtlinie 64/432/EWG des Rates vom 26. Juni 1964 zur Regelung viehseuchenrechtlicher Fragen beim innergemeinschaftlichen Handelsverkehr mit Rindern und Schweinen (ABl. EG Nr. L 121 S. 1977) in der jeweils geltenden Fassung erlassen und vom Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) im Bundesanzeiger bekannt gemacht worden ist, als BHV1-frei gilt und die Voraussetzungen der Anlage 1 Abschnitt II erfüllt;
+
+2. BHV1-freies Rind:
+
+ein Zucht- oder Nutzrind, das
+
+a) aus einem BHV1-freien Rinderbestand stammt oder
+
+b) aus einem Rinderbestand stammt, in dem
+
+aa) alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind,
+
+bb) die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind,
+
+cc) alle weiblichen Rinder sowie die zur Zucht vorgesehenen männlichen Rinder, ausgenommen Reagenten, blutserologisch auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion regelmäßig im Abstand von längstens zwölf Monaten mit negativem Ergebnis untersucht worden sind und
+
+dd) das Rind frühestens 14 Tage vor einem eventuellen Verbringen blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden ist, oder
+
+c) aus einem Rinderbestand stammt, in dem
+
+aa) alle Rinder des Bestandes entsprechend den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, die geimpften Rinder regelmäßig nach den Empfehlungen des Impfstoffherstellers mit Impfstoffen im Sinne des § 2 Absatz 1 nachgeimpft worden sind und die Rinder keine auf eine BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen und
+
+bb) das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt innerhalb von zehn Tagen vor Beendigung der Absonderung mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden sind, oder
+
+d) aus einem Rinderbestand stammt, in dem das Rind für die Dauer von mindestens 30 Tagen in einem von den übrigen Ställen getrennt liegenden Isolierstall abgesondert gehalten worden ist und alle in der Absonderung befindlichen Rinder zum gleichen Zeitpunkt bei einer zweimaligen Untersuchung im Abstand von mindestens 21 Tagen blutserologisch mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion untersucht worden sind;
+
+3. Reagent:
+
+ein Rind, bei dem
+
+a) durch virologische Untersuchungsverfahren der Wildtyp des Bovinen Herpesvirus Typ 1 nachgewiesen ist oder
+
+b) durch serologische Untersuchungsverfahren Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion nachgewiesen sind.
+
+Satz 1 Nummer 2 Buchstabe b Doppelbuchstabe aa und bb und Nummer 2 Buchstabe c Doppelbuchstabe aa gelten im Hinblick auf die Verpflichtung zur Impfung oder Nachimpfung nicht im Falle von Rindern, die aus einem BHV1-freien Bestand im Sinne der Nummer 2 Buchstabe a in den Bestand eingestellt worden sind, soweit in diesem Bestand alle Reagenten entfernt worden sind.
 
 ## Unterabschnitt 1: Allgemeine Schutzmaßregeln
 
@@ -51,11 +95,15 @@ Bovinen Herpesvirus Typ 1
 
 2. sofern die Rinder des Bestandes mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
 
+untersuchen zu lassen. Satz 1 gilt nicht für Reagenten. Die zuständige Behörde kann im Falle der Untersuchung männlicher Rinder nach Satz 1 zulassen, dass diese im Rahmen der Schlachtung auf eine BHV1-Infektion untersucht werden. Ferner kann die zuständige Behörde für Bestände, in denen alle Rinder ausschließlich in Stallhaltung gemästet und unmittelbar zur Schlachtung abgegeben werden, Ausnahmen von Satz 1 zulassen, wenn unter Berücksichtigung des seuchenhygienischen Risikos des Bestandes und der Seuchensituation ihres Zuständigkeitsgebietes Belange der Seuchenbekämpfung nicht entgegenstehen und die Rinder des Bestandes regelmäßig entsprechend den Empfehlungen des Impfstoffherstellers geimpft werden. Bei Rindern in Beständen, in denen alle Rinder ausschließlich in Stallhaltung gemästet und zur Schlachtung abgegeben werden, kann der Tierhalter auf die regelmäßige Nachimpfung verzichten, sofern die Rinder mindestens grundimmunisiert und erneut im Abstand von drei bis sechs Monaten geimpft worden sind.
+
 (2) Die zuständige Behörde kann, soweit es aus Gründen der Tierseuchenbekämpfung erforderlich ist, die Untersuchung
 
 1. einzelner oder aller Rinder eines Bestandes oder ihres Zuständigkeitsgebietes, einschließlich der Entnahme von Blut- oder Milchproben,
 
 2. nicht gegen die BHV1-Infektion geimpfter Rinder auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+anordnen.
 
 (3) Der Tierhalter hat auf Verlangen der zuständigen Behörde schriftlich oder in elektronischer Form Auskunft über die Anzahl, die Art sowie den Zeitpunkt der nach Absatz 1 durchgeführten Untersuchungen sowie das Ergebnis dieser Untersuchungen zu erteilen.
 
@@ -75,11 +123,19 @@ Die zuständigen obersten Landesbehörden übermitteln dem Bundesministerium jä
 
 4. aus einem Bestand verbracht und mit Genehmigung der zuständigen Behörde unmittelbar in einen Bestand eingestellt werden, in dem alle Rinder ausschließlich in Stallhaltung gemästet und zur Schlachtung abgegeben oder entsprechend den Anforderungen nach Nummer 3 ausgeführt oder verbracht werden.
 
+Abweichend von Satz 1 kann die zuständige Behörde genehmigen, dass Rinder, die über eine Sammelstelle, auf die ausschließlich nicht BHV1-freie Rinder aufgetrieben werden,
+
+1. zur Schlachtung verbracht werden oder
+
+2. in einen Bestand eingestellt werden, in dem alle Rinder ausschließlich in Stallhaltung gemästet und zur Schlachtung abgegeben werden.
+
 (1a) Der Tierhalter darf in Absatz 1 Satz 1 genannte Bescheinigungen nicht mehr verwenden, soweit im Rahmen einer Kontrolluntersuchung nach Anlage 1 Abschnitt II
 
 1. ein nicht geimpftes Rind mit nicht negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder
 
 2. ein mit einem Impfstoff im Sinne des § 2 Absatz 1 geimpftes Rind mit nicht negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+untersucht worden ist. Im Falle der Bescheinigung nach dem Muster der Anlage 3 gilt das Verbot der Verwendung, soweit ein Rind des Bestandes, für den die Bescheinigung ausgestellt worden ist, mit einem in Satz 1 genannten Ergebnis untersucht worden ist. Der Tierhalter hat die jeweilige Bescheinigung unverzüglich nach Kenntniserlangung des Ergebnisses der Untersuchung nach Satz 1 der zuständigen Behörde zuzuleiten.
 
 (2) Ist ein Sanierungsprogramm zur Tilgung von BHV1-Infektionen für das gesamte Inland, einen Teil des Inlands, einen Mitgliedstaat oder einen Teil eines Mitgliedstaats durch eine Entscheidung der Europäischen Gemeinschaft nach Artikel 9 der Richtlinie 64/432/EWG in der jeweils geltenden Fassung anerkannt und hat das Bundesministerium diese Entscheidung im Bundesanzeiger bekannt gemacht, dürfen in die Rinderbestände des betroffenen Gebietes nur Rinder verbracht werden, die den Bestimmungen dieser Entscheidung genügen. In diesem Fall muss die Bescheinigung nach Absatz 1 Satz 1 durch eine durch die Entscheidung vorgeschriebene Zusatzerklärung ergänzt sein.
 
@@ -185,6 +241,8 @@ Ist der Ausbruch der BHV1-Infektion bei Rindern in einem Gehöft oder an einem s
 
 2. in die die Seuche bereits weiterverschleppt
 
+worden sein kann, für die Dauer von 30 Tagen der behördlichen Beobachtung. Die zuständige Behörde kann die Entnahme von Blutproben zur Untersuchung auf eine BHV1-Infektion sowie für diesen Bestand die Impfung anordnen.
+
 (2) Die zuständige Behörde kann im Falle des Verdachts des Ausbruchs der BHV1-Infektion Maßnahmen nach Absatz 1 anordnen.
 
 (3) Die zuständige Behörde kann ferner in nach Artikel 10 der Richtlinie 64/432/EWG in der jeweils geltenden Fassung als BHV1-frei anerkannten Gebieten die Tötung ansteckungsverdächtiger Rinder anordnen, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
@@ -213,7 +271,15 @@ Wird bei Rindern, die sich auf Ausstellungen, Märkten und Veranstaltungen ähnl
 
 1. alle Rinder des Bestandes verendet sind oder getötet oder entfernt worden sind oder
 
-2. die infizierten Rinder verendet sind oder getötet oder entfernt worden sind, die übrigen Rinder des Bestandes keine auf die BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen und frühestens 30 Tage nach Entfernen des letzten infizierten Rindes bei allen übrigen Rindern des Bestandes entnommene Blutproben, a)sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder,b)sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionuntersucht worden sind und sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder, sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+2. die infizierten Rinder verendet sind oder getötet oder entfernt worden sind, die übrigen Rinder des Bestandes keine auf die BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen und frühestens 30 Tage nach Entfernen des letzten infizierten Rindes bei allen übrigen Rindern des Bestandes entnommene Blutproben,
+
+a) sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder,
+
+b) sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+untersucht worden sind und
+
+die Maßnahmen nach § 10 Absatz 1 und 2 durchgeführt und von der zuständigen Behörde abgenommen worden sind.
 
 (3) Abweichend von Absatz 2 Nummer 2 kann die zuständige Behörde genehmigen, dass nur diejenigen Rinder eines Bestandes nach Maßgabe der Sätze 2 und 3 zu untersuchen sind, die mit einem Rind, bei dem Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion nachgewiesen worden sind, innerhalb des Zeitraumes zwischen der letzten Untersuchung des betroffenen Rindes mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion und dem positiven Nachweis der Antikörper gegen das gE-Glykoprotein des BHV1, längstens jedoch sechs Monate vor diesem Nachweis, in Berührung gekommen sind (Kontaktgruppe). Die Größe der Kontaktgruppe ist von der zuständigen Behörde in Abhängigkeit von der Bestandsgröße festzulegen. Hierbei sind so viele Tiere einzubeziehen, dass mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 5 vom Hundert eine BHV1-Infektion festgestellt werden kann.
 
@@ -223,7 +289,13 @@ Wird bei Rindern, die sich auf Ausstellungen, Märkten und Veranstaltungen ähnl
 
 1. sich dieser als unbegründet erwiesen hat oder
 
-2. die seuchenverdächtigen Rinder verendet sind oder getötet oder entfernt worden sind und die übrigen Rinder des Bestandes keine auf eine BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen und frühestens 30 Tage nach Entfernen der seuchenverdächtigen Rinder bei allen übrigen Rindern des Bestandes entnommene Blutproben, a)sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder,b)sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionuntersucht worden sind. Absatz 3 gilt entsprechend. sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder, sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+2. die seuchenverdächtigen Rinder verendet sind oder getötet oder entfernt worden sind und die übrigen Rinder des Bestandes keine auf eine BHV1-Infektion hinweisenden klinischen Erscheinungen zeigen und frühestens 30 Tage nach Entfernen der seuchenverdächtigen Rinder bei allen übrigen Rindern des Bestandes entnommene Blutproben,
+
+a) sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion oder,
+
+b) sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+untersucht worden sind. Absatz 3 gilt entsprechend.
 
 ## Abschnitt 4: Ordnungswidrigkeiten, Übergangsvorschriften
 
@@ -273,38 +345,210 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 
 § 3 Absatz 1 Satz 3 ist mit Ablauf des 31. Dezember 2005 nicht mehr anzuwenden.
 
-### Anlage 1 — (zu § 1 Absatz 2 Nummer 1 Buchstabe a und b)
+### Anlage 1 — (zu § 1 Absatz 2 Nummer 1 Buchstabe a und b) Voraussetzungen, unter denen ein Rinderbestand als frei von einer BHV1-Infektion gilt
 
-1. In einem Rinderbestand, der mindestens zu 30 vom Hundert aus Kühen besteht, müssen a)alle Rinder des Bestandes frei sein von klinischen Erscheinungen, die auf eine BHV1-Infektion hindeuten, undb)bei einer zweimaligen Untersuchung aller über neun Monate alten weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder im Abstand von fünf bis sieben Monaten oder bei einer serologischen Untersuchung aller weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder frühestens 30 Tage nach Entfernen des letzten Reagenten, aa)sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch keine Antikörper gegen das Virus der BHV1-Infektion oder,bb)sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionfestgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein undc)in den letzten drei Monaten der Verdacht des Ausbruchs der BHV1-Infektion oder der Ausbruch der BHV1-Infektion nicht zur amtlichen Kenntnis gelangt sein und in diesem Zeitraum nur BHV1-freie Rinder in den Bestand eingestellt worden sein.Die serologische Untersuchung nach Satz 1 Buchstabe b muss jeweils in einem Untersuchungsgang durchgeführt werden. Die zuständige Behörde kann in Abhängigkeit von der epidemiologischen Situation den in Satz 1 Buchstabe b vorgesehenen Abstand für die Untersuchung von fünf bis sieben Monaten bis auf maximal zwölf Monate verlängern. Die zuständige Behörde kann ferner, soweit bei der Untersuchung nach Satz 1 Buchstabe b Reagenten festgestellt werden, genehmigen, dass 30 Tage nach Entfernen des letzten Reagenten die im Bestand verbliebenen Rinder nach Satz 1 Buchstabe b Doppelbuchstabe aa oder Doppelbuchstabe bb untersucht werden. Im Rahmen der Genehmigung nach Satz 4 kann die zuständige Behörde die Untersuchung auf eine von ihr festzulegende Kontaktgruppe begrenzen. Soweit die Untersuchung der Rinder nach Satz 4 mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion durchgeführt worden ist, gelten die Anforderungen des Abschnitts I als erfüllt. alle Rinder des Bestandes frei sein von klinischen Erscheinungen, die auf eine BHV1-Infektion hindeuten, und bei einer zweimaligen Untersuchung aller über neun Monate alten weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder im Abstand von fünf bis sieben Monaten oder bei einer serologischen Untersuchung aller weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder frühestens 30 Tage nach Entfernen des letzten Reagenten, aa)sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch keine Antikörper gegen das Virus der BHV1-Infektion oder,bb)sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionfestgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein und sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch keine Antikörper gegen das Virus der BHV1-Infektion oder, sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion in den letzten drei Monaten der Verdacht des Ausbruchs der BHV1-Infektion oder der Ausbruch der BHV1-Infektion nicht zur amtlichen Kenntnis gelangt sein und in diesem Zeitraum nur BHV1-freie Rinder in den Bestand eingestellt worden sein.
+(Fundstelle: BGBl. I 2015, 775 - 777)
 
-1a. In einem Rinderbestand, der zu weniger als 30 vom Hundert aus Kühen besteht, müssen bei einer serologischen Untersuchung aller weiblichen Rinder und der bis zu neun Monate alten männlichen Rinder frühestens 30 Tage nach Entfernen des letzten Reagenten, a)sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch1 keine Antikörper gegen das Virus der BHV1-Infektion oder,b)sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionfestgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein. Die zuständige Behörde kann, soweit bei der Untersuchung nach Satz 1 Reagenten festgestellt werden, genehmigen, dass 30 Tage nach Entfernen des letzten Reagenten die im Bestand verbliebenen Rinder nach Satz 1 Buchstabe a oder b untersucht werden. Im Rahmen der Genehmigung nach Satz 2 kann die zuständige Behörde die Untersuchung auf eine von ihr festzulegende Kontaktgruppe begrenzen. Soweit die Untersuchung der Rinder nach Satz 2 mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion durchgeführt worden ist, gelten die Anforderungen der Nummer 1a als erfüllt. Nummer 1 Satz 1 Buchstabe a und c gilt entsprechend. sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch1 keine Antikörper gegen das Virus der BHV1-Infektion oder, sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+Abschnitt I
 
-1b. In einem Rinderbestand, der zu mehr als 50 vom Hundert aus bis zu neun Monate alten Rindern besteht, müssen, vorbehaltlich des Satzes 4, bei einer Stichprobenuntersuchung der Rinder, die frühestens 30 Tage nach Entfernen des letzten Reagenten erfolgt, a)sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch1 keine Antikörper gegen das Virus der BHV1-Infektion oder,b)sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionfestgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein. In die Untersuchung nach Satz 1 sind so viele Rinder einzubeziehen, dass mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 5 vom Hundert eine BHV1-Infektion festgestellt werden kann. Nummer 1 Satz 1 Buchstabe a und c gilt entsprechend. In den Fällen der Nummer 1a finden die Sätze 1 bis 3 keine Anwendung. sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch1 keine Antikörper gegen das Virus der BHV1-Infektion oder, sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+Von einer BHV1-Infektion freier Rinderbestand (Basisuntersuchung)
+
+1. In einem Rinderbestand, der mindestens zu 30 vom Hundert aus Kühen besteht, müssen
+
+a) alle Rinder des Bestandes frei sein von klinischen Erscheinungen, die auf eine BHV1-Infektion hindeuten, und
+
+b) bei einer zweimaligen Untersuchung aller über neun Monate alten weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder im Abstand von fünf bis sieben Monaten oder bei einer serologischen Untersuchung aller weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder frühestens 30 Tage nach Entfernen des letzten Reagenten,
+
+aa) sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch keine Antikörper gegen das Virus der BHV1-Infektion oder,
+
+bb) sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+festgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein und
+
+c) in den letzten drei Monaten der Verdacht des Ausbruchs der BHV1-Infektion oder der Ausbruch der BHV1-Infektion nicht zur amtlichen Kenntnis gelangt sein und in diesem Zeitraum nur BHV1-freie Rinder in den Bestand eingestellt worden sein.
+
+Die serologische Untersuchung nach Satz 1 Buchstabe b muss jeweils in einem Untersuchungsgang durchgeführt werden. Die zuständige Behörde kann in Abhängigkeit von der epidemiologischen Situation den in Satz 1 Buchstabe b vorgesehenen Abstand für die Untersuchung von fünf bis sieben Monaten bis auf maximal zwölf Monate verlängern. Die zuständige Behörde kann ferner, soweit bei der Untersuchung nach Satz 1 Buchstabe b Reagenten festgestellt werden, genehmigen, dass 30 Tage nach Entfernen des letzten Reagenten die im Bestand verbliebenen Rinder nach Satz 1 Buchstabe b Doppelbuchstabe aa oder Doppelbuchstabe bb untersucht werden. Im Rahmen der Genehmigung nach Satz 4 kann die zuständige Behörde die Untersuchung auf eine von ihr festzulegende Kontaktgruppe begrenzen. Soweit die Untersuchung der Rinder nach Satz 4 mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion durchgeführt worden ist, gelten die Anforderungen des Abschnitts I als erfüllt.
+
+1a. In einem Rinderbestand, der zu weniger als 30 vom Hundert aus Kühen besteht, müssen bei einer serologischen Untersuchung aller weiblichen Rinder und der bis zu neun Monate alten männlichen Rinder frühestens 30 Tage nach Entfernen des letzten Reagenten,
+
+a) sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch¹ keine Antikörper gegen das Virus der BHV1-Infektion oder,
+
+b) sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+festgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein. Die zuständige Behörde kann, soweit bei der Untersuchung nach Satz 1 Reagenten festgestellt werden, genehmigen, dass 30 Tage nach Entfernen des letzten Reagenten die im Bestand verbliebenen Rinder nach Satz 1 Buchstabe a oder b untersucht werden. Im Rahmen der Genehmigung nach Satz 2 kann die zuständige Behörde die Untersuchung auf eine von ihr festzulegende Kontaktgruppe begrenzen. Soweit die Untersuchung der Rinder nach Satz 2 mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion durchgeführt worden ist, gelten die Anforderungen der Nummer 1a als erfüllt. Nummer 1 Satz 1 Buchstabe a und c gilt entsprechend.
+
+1b. In einem Rinderbestand, der zu mehr als 50 vom Hundert aus bis zu neun Monate alten Rindern besteht, müssen, vorbehaltlich des Satzes 4, bei einer Stichprobenuntersuchung der Rinder, die frühestens 30 Tage nach Entfernen des letzten Reagenten erfolgt,
+
+a) sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, blut- oder milchserologisch¹ keine Antikörper gegen das Virus der BHV1-Infektion oder,
+
+b) sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch keine Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+festgestellt worden sein oder der Bestand nur mit BHV1-freien Rindern aufgebaut worden sein. In die Untersuchung nach Satz 1 sind so viele Rinder einzubeziehen, dass mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 5 vom Hundert eine BHV1-Infektion festgestellt werden kann. Nummer 1 Satz 1 Buchstabe a und c gilt entsprechend. In den Fällen der Nummer 1a finden die Sätze 1 bis 3 keine Anwendung.
 
 2. Die Rinder des Bestandes dürfen keinen Kontakt zu Rindern außerhalb des Bestandes, die nicht frei von einer BHV1-Infektion sind, haben. Dies gilt auch für die Teilnahme der Rinder des Bestandes an Märkten, Tierschauen oder ähnlichen Veranstaltungen sowie für deren Transport und die Beschickung von Gemeinschaftsweiden oder zum Verbringen in eine Tierklinik.
 
-3. Die Rinder des Bestandes dürfen nur a)von Bullen, die frei von einer BHV1-Infektion sind, gedeckt werden oderb)mit Samen von Bullen besamt werden, der aus einer zum Zeitpunkt der Samengewinnung BHV1-freien Besamungsstation stammt oder, im Falle des Ruhens des BHV1-Status nach Abschnitt II Nummer 3, vor der Probenahme für die letzte mit negativem Ergebnis abgeschlossene Untersuchung nach Abschnitt II Nummer 2 gewonnen worden ist.In Bestände, die frei von einer BHV1-Infektion sind, dürfen nur Bullen, die frei von einer BHV1-Infektion sind, eingestellt werden. von Bullen, die frei von einer BHV1-Infektion sind, gedeckt werden oder mit Samen von Bullen besamt werden, der aus einer zum Zeitpunkt der Samengewinnung BHV1-freien Besamungsstation stammt oder, im Falle des Ruhens des BHV1-Status nach Abschnitt II Nummer 3, vor der Probenahme für die letzte mit negativem Ergebnis abgeschlossene Untersuchung nach Abschnitt II Nummer 2 gewonnen worden ist. Zur künstlichen Besamung darf nur Samen von Bullen verwendet werden, die, a)sofern die Bullen nicht gegen eine BHV1-Infektion geimpft worden sind, blutserologisch mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion,b)sofern die Bullen mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektionuntersucht worden sind. sofern die Bullen nicht gegen eine BHV1-Infektion geimpft worden sind, blutserologisch mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion, sofern die Bullen mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+3. Die Rinder des Bestandes dürfen nur
 
-### Anlage 2 — (zu § 3 Absatz 1 Satz 1)
+a) von Bullen, die frei von einer BHV1-Infektion sind, gedeckt werden oder
+
+b) mit Samen von Bullen besamt werden, der aus einer zum Zeitpunkt der Samengewinnung BHV1-freien Besamungsstation stammt oder, im Falle des Ruhens des BHV1-Status nach Abschnitt II Nummer 3, vor der Probenahme für die letzte mit negativem Ergebnis abgeschlossene Untersuchung nach Abschnitt II Nummer 2 gewonnen worden ist.
+
+In Bestände, die frei von einer BHV1-Infektion sind, dürfen nur Bullen, die frei von einer BHV1-Infektion sind, eingestellt werden.
+
+Zur künstlichen Besamung darf nur Samen von Bullen verwendet werden, die,
+
+a) sofern die Bullen nicht gegen eine BHV1-Infektion geimpft worden sind, blutserologisch mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion,
+
+b) sofern die Bullen mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, blutserologisch mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+untersucht worden sind.
+
+Abschnitt II
+
+Aufrechterhaltung der BHV1-Freiheit eines Rinderbestandes (Kontrolluntersuchungen)
+
+Die BHV1-Freiheit eines Bestandes wird aufrechterhalten, wenn die nachfolgenden Anforderungen erfüllt sind:
+
+1. Alle Rinder des Bestandes sind frei von klinischen Erscheinungen, die auf eine BHV1-Infektion hindeuten.
+
+2. In Abhängigkeit von der epidemiologischen Situation müssen bei allen über 24 Monate alten Rindern blutserologische Kontrolluntersuchungen,
+
+a) sofern die Rinder nicht gegen eine BHV1-Infektion geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das Virus der BHV1-Infektion,
+
+b) sofern die Rinder mit Impfstoffen im Sinne des § 2 Absatz 1 geimpft worden sind, mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion
+
+im Abstand von maximal zwölf Monaten durchgeführt worden sein. Satz 1 gilt für Rinder in Beständen nach
+
+a) Abschnitt I Nummer 1a mit der Maßgabe, dass die blutserologischen Kontrolluntersuchungen² bei allen weiblichen Rindern und den bis zu neun Monate alten männlichen Rindern durchzuführen sind, sofern nicht der Rinderbestand aus Rindern besteht, die ausschließlich in Stallhaltung gemästet und unmittelbar zur Schlachtung abgegeben werden,
+
+b) Abschnitt I Nummer 1b mit der Maßgabe, dass die blutserologischen Kontrolluntersuchungen so durchzuführen sind, dass mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 5 vom Hundert eine BHV1-Infektion festgestellt werden kann.
+
+Für den Fall, dass der maximale Untersuchungsabstand nach Satz 1 oder 2 um bis zu drei Monate überschritten wird, ruht der Status für die Dauer von höchstens drei Monaten, bis durch eine einmalige blutserologische Untersuchung²
+
+a) im Falle des Satzes 1 aller über 24 Monate alten Rinder,
+
+b) im Falle des Satzes 2
+
+aa) Buchstabe a aller weiblichen Rinder und der bis zu neun Monate alten männlichen Rinder,
+
+bb) Buchstabe b mit einer Wahrscheinlichkeit von 95 vom Hundert und einer Prävalenzschwelle von 5 vom Hundert bei unter neun Monate alten Rindern
+
+des Bestandes keine Reagenten festgestellt worden sind.
+
+2a. (weggefallen)
+
+3. Für den Fall, dass bei einer Untersuchung
+
+a) nach Nummer 2 Satz 1 und Satz 2 Buchstabe a Reagenten festgestellt werden, ruht der Status, bis durch eine frühestens 30 Tage nach Entfernen des letzten Reagenten durchgeführte blutserologische Untersuchung²
+
+aa) aller weiblichen Rinder und der zur Zucht vorgesehenen männlichen Rinder keine Reagenten festgestellt worden sind oder,
+
+bb) sofern die zuständige Behörde dies genehmigt, bei den Rindern einer von ihr festzulegenden Kontaktgruppe keine Reagenten festgestellt worden sind und sichergestellt ist, dass alle Rinder, die innerhalb von sechs Monaten nach Entfernen des letzten Reagenten aus dem Bestand, ausgenommen unmittelbar zur Schlachtung, verbracht werden, frühestens 14 Tage vor dem Verbringen blutserologisch² mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden sind,
+
+b) nach Nummer 2 Satz 2 Buchstabe b Reagenten festgestellt werden, ruht der Status, bis durch eine frühestens 30 Tage nach Entfernen des letzten Reagenten durchgeführte blutserologische Untersuchung² bei den Rindern einer von der zuständigen Behörde festzulegenden Kontaktgruppe keine Reagenten festgestellt worden sind und sichergestellt ist, dass alle Rinder, die innerhalb von sechs Monaten nach Entfernen des letzten Reagenten aus dem Bestand, ausgenommen unmittelbar zur Schlachtung, verbracht werden, frühestens 14 Tage vor dem Verbringen blutserologisch² mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion untersucht worden sind.
+
+Soweit die Untersuchung der Rinder nach Satz 1 mit negativem Ergebnis auf Antikörper gegen das gE-Glykoprotein des Virus der BHV1-Infektion durchgeführt worden ist, gelten die Anforderungen des Abschnitts II als erfüllt. Im Falle einer nach Artikel 5 in Verbindung mit Anhang A der Richtlinie 88/407/EWG des Rates vom 14. Juni 1988 zur Festlegung der tierseuchenrechtlichen Anforderungen an den innergemeinschaftlichen Handelsverkehr mit Samen von Rindern und an dessen Einfuhr (ABl. EG Nr. L 194 S. 10) in der jeweils geltenden Fassung zugelassenen Besamungsstation ruht der Status, bis durch eine frühestens 21 Tage nach Entfernung der Reagenten durchgeführte blutserologische Untersuchung aller Rinder keine Reagenten festgestellt worden sind.
+
+4. In den Bestand dürfen nur Rinder eingestellt werden, die frei von einer BHV1-Infektion sind.
+
+5. Abweichend von Nummer 2 kann die zuständige Behörde genehmigen, dass zur Aufrechterhaltung der BHV1-Freiheit eines Bestandes, der in einem Teil des Inlands gelegen ist, der auf Grund einer im Bundesanzeiger bekannt gemachten Entscheidung der Europäischen Gemeinschaft nach Artikel 10 der Richtlinie 64/432/EWG in der jeweils geltenden Fassung als frei von einer BHV1-Infektion gilt, die Kontrolluntersuchungen² der über 24 Monate alten Rinder
+
+a) im Abstand von längstens drei Jahren durchgeführt werden oder
+
+b) in Form einer Stichprobenuntersuchung durchgeführt werden, bei der mit einer Wahrscheinlichkeit von 99 vom Hundert und einer Prävalenzschwelle von 0,2 vom Hundert eine BHV1-Infektion festgestellt werden kann.
+
+Die Entnahme der Blutproben für die Kontrolluntersuchungen nach Satz 1 Buchstabe a kann auch in einer Schlachtstätte erfolgen.
+
+6. Abschnitt I Nummer 2 und 3 gilt entsprechend.
+
+-----
+
+Die milchserologische Untersuchung kann vorgenommen werden durch
+
+– zwei Einzelmilchproben aller laktierenden Kühe im Abstand von fünf bis sieben Monaten, die Einzelmilchproben können von bis zu 50 Tieren zusammen (gepoolt) untersucht werden, oder
+
+– drei Bestandsmilchproben im Abstand von mindestens drei Monaten, sofern zumindest 30 v. H. des Bestandes aus Kühen besteht, von denen regelmäßig Milch abgegeben wird, und durch eine einmalige blutserologische Untersuchung aller über neun Monate alten weiblichen nicht milchgebenden Rinder sowie aller Zuchtbullen und der zur Zucht vorgesehenen männlichen Rinder. Die Bestandsmilchprobe ist auf Bestände mit maximal 50 laktierenden Kühen beschränkt; größere Bestände müssen hinsichtlich dieser Untersuchung geteilt werden.
+
+Die blutserologische Untersuchung kann in Beständen
+
+1. mit ausschließlich nicht geimpften Kühen ersetzt werden durch
+
+– Einzelmilchproben, die von bis zu 50 Tieren zusammen (gepoolt) untersucht werden können, oder
+
+– zwei Bestandsmilchproben im Abstand von mindestens drei Monaten, soweit zumindest 30 vom Hundert des Bestandes aus Kühen besteht, von denen regelmäßig Milch abgegeben wird. Die Bestandsmilchprobe ist auf Bestände mit höchstens 50 laktierenden Kühen beschränkt; größere Bestände müssen hinsichtlich dieser Untersuchung geteilt werden. In Beständen, die in einem Teil des Inlands gelegen sind, der auf Grund einer im Bundesanzeiger bekannt gemachten Entscheidung der Europäischen Gemeinschaft nach Artikel 10 der Richtlinie 64/432/EWG in der jeweils geltenden Fassung als frei von BHV1 gilt, können Einzelmilchproben von bis zu 100 Tieren zusammen (gepoolt) untersucht werden. Die Bestandsmilchprobe ist auf Bestände mit höchstens 100 laktierenden Kühen beschränkt; größere Bestände müssen hinsichtlich dieser Untersuchung geteilt werden;
+
+2. mit geimpften Kühen und nicht geimpften Kühen durch zwei im Abstand von drei Monaten von den nicht geimpften Kühen entnommenen Einzelmilchproben ersetzt werden, wobei die Einzelmilchproben von bis zu 50 Tieren zusammen (gepoolt) untersucht werden können.
+
+### Anlage 2 — (zu § 3 Absatz 1 Satz 1) Amtstierärztliche Bescheinigung über die BHV1-Freiheit eines Rindes
+
+(Fundstelle: BGBl. I 2015, 778)
+
+Das (Die) Zucht-/Nutzrind(er) mit der (den) Ohrmarkennummer(n)
+
+aus dem Betrieb mit der Registriernummer nach § 26 Absatz 2 der Viehverkehrsverordnung
+
+des
+
+in Kreis
 
 Land
 
  stammt (stammen) aus einem Bestand, der in einem Gebiet gelegen ist, das nach Artikel 10 der Richtlinie 64/432/EWG als BHV1-frei anerkannt ist,
 
- stammt (stammen) nicht aus einem Bestand, der in einem Gebiet gelegen ist, das nach Artikel 10 der Richtlinie 64/432/EWG als BHV1-frei anerkannt ist, und ist im Sinne des § 1 Absatz 2 Nummer 2 Buchstabe a2,§ 1 Absatz 2 Nummer 2 Buchstabe b2,§ 1 Absatz 2 Nummer 2 Buchstabe c2 oder§ 1 Absatz 2 Nummer 2 Buchstabe d2 § 1 Absatz 2 Nummer 2 Buchstabe a2, § 1 Absatz 2 Nummer 2 Buchstabe b2, § 1 Absatz 2 Nummer 2 Buchstabe c2 oder § 1 Absatz 2 Nummer 2 Buchstabe d2
+ stammt (stammen) nicht aus einem Bestand, der in einem Gebiet gelegen ist, das nach Artikel 10 der Richtlinie 64/432/EWG als BHV1-frei anerkannt ist, und ist im Sinne des
+
+ § 1 Absatz 2 Nummer 2 Buchstabe a²,
+
+ § 1 Absatz 2 Nummer 2 Buchstabe b²,
+
+ § 1 Absatz 2 Nummer 2 Buchstabe c² oder
+
+ § 1 Absatz 2 Nummer 2 Buchstabe d²
+
+der BHV1-Verordnung frei von einer BHV1-Infektion.
+
+Die letzte serologische Untersuchung des Rindes/der Rinder mit der/den Ohrmarkennummer(n) erfolgte am
+
+Das (Die) Zucht-/Nutzrind(er) mit der (den) Ohrmarkennummer(n)¹ ist/sind alle mit einem Impfstoff geimpft worden, bei dessen Herstellung ein Virusstamm verwendet worden ist, der eine Deletion des Glykoprotein-E-Gens aufweist.
+
+Für Rinder aus einem Bestand, der nicht in einem Gebiet gelegen ist, das nach Artikel 10 der Richtlinie 64/432/EWG als BHV1-frei anerkannt worden ist, verliert diese Bescheinigung ihre Gültigkeit zwei Wochen/zwei Monate nach dem Tage der Ausstellung. Sie darf vor Ablauf dieser Frist nicht weiterverwendet werden, wenn die genannten Rinder mit nicht BHV1-freien Rindern in Berührung gekommen sind.
+
+| Stempel der zuständigen Behörde | (Unterschrift) |
+| --- | --- |
 
 _____________
 
-### Anlage 3 — (zu § 3 Absatz 1 Satz 1)
+Bei mehreren Ohrmarken sind alle Ohrmarkennummern einzeln aufzuführen.
 
-Die Zuchttiere des Bestandes sind
+Zutreffendes bitte ankreuzen.
 
- insgesamt nicht geimpft,
+Nichtzutreffendes streichen; Bescheinigungen mit zweimonatiger Gültigkeit sind nur für Rinder im Sinne des § 1 Absatz 2 Nummer 2 Buchstabe a und b auszustellen, die jünger als neun Monate sind.
 
- insgesamt oder teilweise geimpft im Sinne des § 2 Absatz 1.
+### Anlage 3 — (zu § 3 Absatz 1 Satz 1) Amtstierärztliche Bescheinigung über die BHV1-Freiheit eines Rinderbestandes
 
-Die Masttiere des Bestandes sind
+(Fundstelle: BGBl. I 2015, 779)
 
- insgesamt nicht geimpft,
+| Der Bestand (Die Bestände) |  |
+| --- | --- |
+| des (der) .................... mit der Registriernummer nach § 26 Absatz 2 der |  |
+| Viehverkehrsverordnung .................... |  |
+| in .................... | Kreis .................... |
+| Land .................... |  |
+|  ist (sind) im Sinne des § 1 Absatz 2 Nummer 1 der BHV1-Verordnung frei von einer BHV1-Infektion. |  |
+| Die Zuchttiere des Bestandes sind  insgesamt nicht geimpft,  insgesamt oder teilweise geimpft im Sinne des § 2 Absatz 1. |  |
+| Die Masttiere des Bestandes sind  insgesamt nicht geimpft,  insgesamt oder teilweise geimpft im Sinne des § 2 Absatz 1. |  |
+| Die letzte serologische Untersuchung des Bestandes ................... |  |
+| erfolgte am .................... |  |
+|  Der Bestand (Die Bestände).................... ist (sind) in einem Gebiet gelegen, das nach Artikel 10 der Richtlinie 64/432/EWG als BHV1-frei anerkannt ist. |  |
+| Für einen Bestand, der nicht in einem Gebiet gelegen ist, das nach Artikel 10 der Richtlinie 64/432/EWG als BHV1-frei anerkannt worden ist, verliert diese Bescheinigung ihre Gültigkeit drei Monate/sechs Monate/neun Monate/zwölf Monate nach der letzten serologischen Untersuchung, spätestens jedoch für den Bestand .................... |  |
+| am .................... |  |
+| Sie darf vor Ablauf dieser Frist nicht weiterverwendet werden, wenn Rinder des Bestandes mit nicht BHV1-freien Rindern in Berührung gekommen sind. |  |
+| Stempel der zuständigen Behörde | .................... (Unterschrift) |
 
- insgesamt oder teilweise geimpft im Sinne des § 2 Absatz 1.
+_____________
+
+Bei mehreren Beständen sind die Bestände einzeln aufzuführen.
+
+Zutreffendes bitte ankreuzen.
+
+Nichtzutreffendes streichen.

@@ -1,5 +1,4 @@
-# Gesetz über den Bau der "Südumfahrung Stendal" der Eisenbahnstrecke
-Berlin-Oebisfelde
+# Gesetz über den Bau der "Südumfahrung Stendal" der Eisenbahnstrecke Berlin-Oebisfelde
 
 **Abkürzung:** SüdumfStG
 **Ausfertigungsdatum:** 1993-10-29
@@ -29,10 +28,11 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. soweit es sich um Planänderungen von unwesentlicher Bedeutung handelt.
 
+Auf das Verfahren finden die für die Planfeststellung geltenden Vorschriften Anwendung.
+
 (3) Über die Gültigkeit der Rechtsverordnungen nach Absatz 1 entscheidet auf Antrag das Bundesverwaltungsgericht im Rahmen seiner Gerichtsbarkeit. Auf das Verfahren finden die Vorschriften des § 47 der Verwaltungsgerichtsordnung entsprechende Anwendung.
 
-### § 3 — Enteignungsverfahren, Enteignungsentschädigung, gerichtliches
-Verfahren
+### § 3 — Enteignungsverfahren, Enteignungsentschädigung, gerichtliches Verfahren
 
 (1) Die Enteignung zugunsten der Bundesrepublik Deutschland - Sondervermögen Deutsche Reichsbahn - ist zulässig, soweit sie zur Ausführung des Planes nach den §§ 1 und 2 notwendig ist.
 
@@ -63,3 +63,5 @@ Sind die Eigentumsverhältnisse an einem Grundstück ungeklärt, so hat die komm
 Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.
 
 ### (XXXX) Anlage 1 bis 12
+
+( Inhalt: nicht erfaßte Anlagen 1 bis 12 Fundstelle: Anlagebände I bis III zum BGBl. I Nr. 62 vom 30.11.1993 )

@@ -2,7 +2,8 @@
 
 **Abkürzung:** SpielV
 **Ausfertigungsdatum:** 1962-02-06
-**Stand:** Neugefasst durch Bek. v. 27.1.2006 I 280;
+**Stand:** zuletzt geändert durch Art. 4 Abs. 61 G v. 18.7.2016 I 1666
+**Hinweis:** Neugefasst durch Bek. v. 27.1.2006 I 280;
 
 ---
 
@@ -91,6 +92,8 @@ Die Aufstellung und der Betrieb von Spielgeräten, die keine Bauartzulassung ode
 a) wenn diese als Gewinn Berechtigungen zum Weiterspielen sowie sonstige Gewinnberechtigungen oder Chancenerhöhungen anbieten oder
 
 b) wenn auf der Grundlage ihrer Spielergebnisse Gewinne ausgegeben, ausgezahlt, auf Konten, Geldkarten oder ähnliche zur Geldauszahlung benutzbare Speichermedien aufgebucht werden.
+
+Die Rückgewähr getätigter Einsätze ist unzulässig. Die Gewährung von Freispielen ist nur zulässig, wenn sie ausschließlich in unmittelbarem zeitlichen Anschluss an das entgeltliche Spiel abgespielt werden und nicht mehr als sechs Freispiele gewonnen werden können.
 
 ### § 7
 
@@ -186,6 +189,8 @@ Folgende Prüfungszeugnisse werden als Nachweis der Unterrichtung anerkannt:
 
 4. die Möglichkeit besteht, sämtliche Einsätze, Gewinne und Kasseninhalte für steuerliche Erhebungen zu dokumentieren.
 
+Die Physikalisch-Technische Bundesanstalt ist berechtigt, weitere Untersuchungen zur Einhaltung der in den Nummern 1 bis 4 aufgeführten Angaben durchzuführen.
+
 (3) Der Antragsteller hat mit dem Antrag ein Gutachten einer vom Bundesamt für Sicherheit in der Informationstechnik anerkannten oder gleichwertigen Prüfstelle darüber vorzulegen, dass das von ihm zur Prüfung eingereichte Geldspielgerät gemäß § 13 Nummer 11 gegen Veränderungen gesichert gebaut ist. Die Physikalisch-Technische Bundesanstalt kann vom Antragsteller die Vorlage weiterer Gutachten fordern, wenn dies zur Erfüllung ihrer Aufgaben erforderlich und wirtschaftlich vertretbar ist.
 
 (4) Die Physikalisch-Technische Bundesanstalt kann technische Richtlinien herausgeben und anwenden
@@ -226,9 +231,23 @@ Die Physikalisch-Technische Bundesanstalt darf die Bauart eines Geldspielgeräte
 
 9. Das Spielgerät beinhaltet eine Kontrolleinrichtung, die sämtliche Einsätze, Gewinne und den Kasseninhalt zeitgerecht, unmittelbar und auslesbar erfasst. Die Kontrolleinrichtung gewährleistet die in den Nummern 1 bis 5 Satz 1 und Nummer 6a aufgeführten Begrenzungen.
 
-9a. Das Spielgerät zeichnet nach dem Stand der Technik die von der Kontrolleinrichtung gemäß Nummer 8 erfassten Daten dauerhaft so auf, dass a)sie jederzeit elektronisch verfügbar, lesbar und auswertbar sind,b)sie auf das erzeugende Spielgerät zurückgeführt werden können,c)die einzelnen Daten mit dem Zeitpunkt ihrer Entstehung verknüpft sind,d)ihre Vollständigkeit erkennbar ist unde)feststellbar ist, ob nachträglich Veränderungen vorgenommen worden sind. sie jederzeit elektronisch verfügbar, lesbar und auswertbar sind, sie auf das erzeugende Spielgerät zurückgeführt werden können, die einzelnen Daten mit dem Zeitpunkt ihrer Entstehung verknüpft sind, ihre Vollständigkeit erkennbar ist und feststellbar ist, ob nachträglich Veränderungen vorgenommen worden sind.
+9a. Das Spielgerät zeichnet nach dem Stand der Technik die von der Kontrolleinrichtung gemäß Nummer 8 erfassten Daten dauerhaft so auf, dass
 
-10. Der Spielbetrieb darf nur bei ständiger Verwendung eines gültigen gerätegebundenen, personenungebundenen Identifikationsmittels möglich sein, wobei a)die Gültigkeit des verwendeten Identifikationsmittels durch das Spielgerät vor Aufnahme des Spielbetriebs geprüft werden muss undb)während des Spielbetriebs keine Daten auf dem verwendeten Identifikationsmittel gespeichert werden dürfen. die Gültigkeit des verwendeten Identifikationsmittels durch das Spielgerät vor Aufnahme des Spielbetriebs geprüft werden muss und während des Spielbetriebs keine Daten auf dem verwendeten Identifikationsmittel gespeichert werden dürfen.
+a) sie jederzeit elektronisch verfügbar, lesbar und auswertbar sind,
+
+b) sie auf das erzeugende Spielgerät zurückgeführt werden können,
+
+c) die einzelnen Daten mit dem Zeitpunkt ihrer Entstehung verknüpft sind,
+
+d) ihre Vollständigkeit erkennbar ist und
+
+e) feststellbar ist, ob nachträglich Veränderungen vorgenommen worden sind.
+
+10. Der Spielbetrieb darf nur bei ständiger Verwendung eines gültigen gerätegebundenen, personenungebundenen Identifikationsmittels möglich sein, wobei
+
+a) die Gültigkeit des verwendeten Identifikationsmittels durch das Spielgerät vor Aufnahme des Spielbetriebs geprüft werden muss und
+
+b) während des Spielbetriebs keine Daten auf dem verwendeten Identifikationsmittel gespeichert werden dürfen.
 
 11. Das Spielgerät und seine Komponenten müssen der Funktion entsprechend nach Maßgabe des Standes der Technik zuverlässig und gegen Veränderungen gesichert gebaut sein.
 
@@ -286,8 +305,7 @@ Die Physikalisch-Technische Bundesanstalt darf die Bauart eines Geldspielgeräte
 
 ### § 17 — (weggefallen)
 
-## V.: Erteilung von Unbedenklichkeitsbescheinigungen für
-gewerbsmäßig betriebene Ausspielungen
+## V.: Erteilung von Unbedenklichkeitsbescheinigungen für gewerbsmäßig betriebene Ausspielungen
 
 ### § 18
 
@@ -361,7 +379,15 @@ Das Bundeskriminalamt und die Landeskriminalämter dürfen die Unbedenklichkeits
 
 ### Anlage — (zu § 5a)
 
-1. Begünstigt nach § 5a sinda)Preisspiele und Gewinnspiele, die in Schank- oder Speisewirtschaften, Beherbergungsbetrieben, auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten, b)Ausspielungen, die auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten und c)Jahrmarktspielgeräte für Spiele, die auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten veranstaltet werden. Preisspiele und Gewinnspiele, die in Schank- oder Speisewirtschaften, Beherbergungsbetrieben, auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten, Ausspielungen, die auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten und Jahrmarktspielgeräte für Spiele, die auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten veranstaltet werden.
+Fundstelle des Originaltextes: BGBl. I 2006, 286
+
+1. Begünstigt nach § 5a sind
+
+a) Preisspiele und Gewinnspiele, die in Schank- oder Speisewirtschaften, Beherbergungsbetrieben, auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten,
+
+b) Ausspielungen, die auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten und
+
+c) Jahrmarktspielgeräte für Spiele, die auf Volksfesten, Schützenfesten oder ähnlichen Veranstaltungen, Jahrmärkten oder Spezialmärkten veranstaltet werden.
 
 2. Preisspiele sind unter Beteiligung von mehreren Spielern turniermäßig betriebene Geschicklichkeitsspiele, bei denen das Entgelt für die Teilnahme höchstens 15 Euro beträgt.
 

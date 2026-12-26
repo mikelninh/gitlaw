@@ -61,6 +61,8 @@ Diese Verordnung gilt für die Zertifizierung, Zulassung und Überwachung von Si
 
 7. den anzuwendenden Funktionstest.
 
+Der Antragsteller kann dem Antrag eine Kopie des Zertifikats einer Behörde eines Mitgliedstaates oder eines Drittstaates beifügen.
+
 (2) Die zuständige Zertifizierungsstelle prüft den Antrag auf Vollständigkeit der Angaben nach Absatz 1 Satz 2 und führt erforderlichenfalls Gerätetests zur Feststellung durch, ob die in § 3 Absatz 1 und 2 genannten maßgeblichen Standards und weitergehenden Anforderungen für Sicherheitsausrüstung eingehalten werden. Soweit Gerätetests erforderlich werden, hat der Antragsteller ein baugleiches Gerät an dem von der Zertifizierungsstelle bestimmten Ort zur Verfügung zu stellen.
 
 ### § 5 — Zertifikat
@@ -172,6 +174,8 @@ Eine nationale Zertifizierungsstelle erkennt das von der anderen nationalen Zert
 (4) Eine Zertifizierung für Sprengstoffspürhunde, den Hundeführer und das Sprengstoffspürhunde-Team erfolgt nicht.
 
 ### § 13 — Anforderungen
+
+Die Anforderungen für die Verwendung von Sprengstoffspürhunden ergeben sich aus Anlage 12-D des Durchführungsbeschlusses der Kommission C (2015) 8005 und der Anlage R zum Nationalen Luftsicherheitsprogramm. Die Anforderungen für den Hundeführer ergeben sich aus Nummer 12.9.4.1. d) des Anhangs der Durchführungsverordnung (EU) 2015/1998. Die Anforderungen für Sprengstoffspürhunde-Teams ergeben sich aus Nummer 12.9.2.2. bis Nummer 12.9.2.4. des Anhangs der Durchführungsverordnung (EU) 2015/1998 in Verbindung mit Nummer 12.9. des Durchführungsbeschlusses der Kommission C (2015) 8005.
 
 ### § 14 — Zulassungsverfahren
 

@@ -15,13 +15,15 @@ Das Bundesamt für Seeschifffahrt und Hydrographie verordnet auf Grund des § 15
 
 ### § 1 — Anwendungsbereich
 
-Für die im Flächenentwicklungsplan vom 28. Juni 2019
+Für die im Flächenentwicklungsplan vom 28. Juni 2019 festgelegten Flächen N-3.7 und N-3.8 in der deutschen ausschließlichen Wirtschaftszone der Nordsee und O-1.3 in der deutschen ausschließlichen Wirtschaftszone der Ostsee werden durch diese Verordnung
 
 1. die Eignung nach § 12 Absatz 5 Satz 1 des Windenergie-auf-See-Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258, 2310), das zuletzt durch Artikel 1 des Gesetzes vom 3. Dezember 2020 (BGBl. I S. 2682) geändert worden ist, festgestellt,
 
 2. Vorgaben für das spätere Vorhaben nach § 12 Absatz 5 Satz 2 und Satz 3 des Windenergie-auf-See-Gesetzes festgelegt und
 
 3. die auf den Flächen zu installierende Leistung nach § 12 Absatz 5 Satz 1 in Verbindung mit § 10 Absatz 3 des Windenergie-auf-See-Gesetzes festgestellt.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -47,11 +49,21 @@ Im Sinne dieser Verordnung ist oder sind
 
 10. „TLOF“ die festgelegte Aufsetz- und Abhebefläche auf der ein Hubschrauber aufsetzen oder von der ein Hubschrauber abheben kann; dabei sind auf einem Hubschrauberlandedeck FATO und TLOF deckungsgleich,
 
-11. „Träger des Vorhabens“ unbeschadet der Regelung des § 56 des Windenergie-auf-See-Gesetzes a)die natürliche oder juristische Person, die in der Ausschreibung der Bundesnetzagentur nach § 23 des Windenergie-auf-See-Gesetzes den Zuschlag und damit nach § 24 des Windenergie-auf-See-Gesetzes das Recht erhält, ein Planfeststellungsverfahren auf der jeweiligen Fläche zu führen,b)der Adressat des Planfeststellungsbeschlusses oder der Plangenehmigung im Sinne des § 56 Absatz 1 Nummer 1 des Windenergie-auf-See-Gesetzes oderc)der Rechtsnachfolger der natürlichen oder juristischen Person nach Buchstabe a oder b. die natürliche oder juristische Person, die in der Ausschreibung der Bundesnetzagentur nach § 23 des Windenergie-auf-See-Gesetzes den Zuschlag und damit nach § 24 des Windenergie-auf-See-Gesetzes das Recht erhält, ein Planfeststellungsverfahren auf der jeweiligen Fläche zu führen, der Adressat des Planfeststellungsbeschlusses oder der Plangenehmigung im Sinne des § 56 Absatz 1 Nummer 1 des Windenergie-auf-See-Gesetzes oder der Rechtsnachfolger der natürlichen oder juristischen Person nach Buchstabe a oder b.
+11. „Träger des Vorhabens“ unbeschadet der Regelung des § 56 des Windenergie-auf-See-Gesetzes
+
+a) die natürliche oder juristische Person, die in der Ausschreibung der Bundesnetzagentur nach § 23 des Windenergie-auf-See-Gesetzes den Zuschlag und damit nach § 24 des Windenergie-auf-See-Gesetzes das Recht erhält, ein Planfeststellungsverfahren auf der jeweiligen Fläche zu führen,
+
+b) der Adressat des Planfeststellungsbeschlusses oder der Plangenehmigung im Sinne des § 56 Absatz 1 Nummer 1 des Windenergie-auf-See-Gesetzes oder
+
+c) der Rechtsnachfolger der natürlichen oder juristischen Person nach Buchstabe a oder b.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ## Kapitel 1: Eignungsfeststellung
 
 ### § 3 — Feststellung der Eignung
+
+Die im Flächenentwicklungsplan vom 28. Juni 2019 festgelegten Flächen N-3.7 und N-3.8 in der deutschen ausschließlichen Wirtschaftszone der Nordsee und O-1.3 in der deutschen ausschließlichen Wirtschaftszone der Ostsee sind nach dem Ergebnis der Voruntersuchung dieser Flächen gemäß Teil 2 Abschnitt 2 des Windenergie-auf-See-Gesetzes zur Ausschreibung für voruntersuchte Flächen nach Teil 3 Abschnitt 2 des Windenergie-auf-See-Gesetzes geeignet.
 
 ## Unterabschnitt 1: Auswirkungen des Vorhabens auf die Meeresumwelt
 
@@ -131,6 +143,8 @@ Zur Anlagenkühlung soll ein geschlossenes Kühlsystem eingesetzt werden, bei de
 
 3. das Abwasser regelmäßig zu beproben und zu analysieren.
 
+Die Chlorierung von Abwässern ist nicht zulässig.
+
 ### § 12 — Drainagesystem
 
 (1) Bei Einsatz eines Leichtflüssigkeitsabscheiders darf anfallendes Drainagewasser einen Ölgehalt von 5 Milligramm je Liter nicht überschreiten.
@@ -171,21 +185,39 @@ Zur Anlagenkühlung soll ein geschlossenes Kühlsystem eingesetzt werden, bei de
 
 (2) Bei der Errichtung weiterer Offshore-Windparks unmittelbar angrenzend an die Fläche hat der Träger des Vorhabens die Kennzeichnung zur Sicherung des Schiffs- und Luftverkehrs nach Absatz 1 in Abstimmung mit den Trägern der angrenzenden Vorhaben entsprechend der gesamten Bebauungssituation im Verkehrsraum anzupassen.
 
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen über: International Association of Marine Aids to Navigation and Lighthouse Authorities, IALA-AISM HEADQUARTERS, 10 rue des Gaudines, 78100, St Germain en Laye, France.
+
 > (+++ § 15 Abs. 2: Zur Geltung vgl. § 25 Abs. 1 Satz 2 +++)
 
 ## Unterabschnitt 3: Besondere Vorschriften für die Sicherheit und Leichtigkeit des Schiffsverkehrs
 
 ### § 16 — Seeraumbeobachtung
 
+Der Träger des Vorhabens hat eine Seeraumbeobachtung für die Fläche nach dem Stand der Technik durchzuführen und die erforderlichen Maßnahmen zur Vermeidung von Kollisionen zu ergreifen. Die Einhaltung des Stands der Technik wird vermutet, wenn die Vorgaben der Durchführungsrichtlinie „Seeraumbeobachtung Offshore-Windparks“ des Bundesministeriums für Verkehr und digitale Infrastruktur, Stand April 2014 eingehalten werden.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesministerium für Verkehr und digitale Infrastruktur, Invalidenstraße 44, 10115 Berlin.
+
 ### § 17 — Bauweise
+
+(1) Der Träger des Vorhabens hat die Anlage in einer Weise zu konstruieren und zu errichten, dass im Fall einer Schiffskollision der Schiffskörper so wenig wie möglich beschädigt wird. Die Anforderungen des Standards „Mindestanforderungen an die konstruktive Ausführung von Offshore-Bauwerken in der ausschließlichen Wirtschaftszone (AWZ)“ (Standard Konstruktion) sind zu berücksichtigen.
 
 (2) Die Bebauung der Fläche soll zusammenhängend erfolgen. Die zu errichtenden Anlagen sollen sich in die Bebauungssituation des Gebiets, in dem die Fläche liegt, integrieren.
 
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
 ### § 18 — Verkehrssicherung während der Bauphase
+
+(1) Zur Sicherung des Umfeldes der Baustelle und zur Vermeidung von Kollisionen mit Schiffen hat der Träger des Vorhabens ab Installationsbeginn oder gegebenenfalls bereits ab Beginn erforderlicher bauvorbereitender Maßnahmen während der gesamten Bauphase ein Verkehrssicherungsfahrzeug im Baustellenumfeld einzusetzen, durch das bei Bedarf verkehrssichernde Maßnahmen ergriffen werden. Das Verkehrssicherungsfahrzeug ist ausschließlich für diesen Zweck einzusetzen. Die Anforderungen der Nummer 6.2.1 der „Richtlinie Offshore-Anlagen zur Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs“ Version 3.0 vom 1. Juli 2019 sind einzuhalten.
 
 (2) Bis zur Inbetriebnahme der regulären Kennzeichnung hat der Träger des Vorhabens die Anlagen gemäß den Nummern 6.2.2 und 6.2.4 der „Richtlinie Offshore-Anlagen zur Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs“, Version 3.0 vom 1. Juli 2019 behelfsmäßig visuell und funktechnisch zu kennzeichnen.
 
 (3) Der Träger des Vorhabens hat das Baufeld gemäß Nummer 6.2.3 der „Richtlinie Offshore-Anlagen zur Gewährleistung der Sicherheit und Leichtigkeit des Schiffsverkehrs“, Version 3.0 vom 1. Juli 2019 durch Auslegung befeuerter Kardinaltonnen als allgemeine Gefahrenstelle zu kennzeichnen.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
 
 ### § 19 — Anforderungen an Fahrzeuge und Arbeitsgeräte
 
@@ -199,13 +231,15 @@ Alle eingesetzten Arbeitsgeräte und Fahrzeuge einschließlich des Verkehrssiche
 
 ### § 20 — Hubschrauberwindenbetrieb
 
-(1) Auf einer Offshore-Plattform kann eine Windenbetriebsfläche für den Notfall (Rettungsfläche) eingerichtet werden. Ihre Nutzung ist grundsätzlich auf die Abwehr von Gefahren für Leib und Leben von Personen (Notfall) oder auf erforderliche hoheitliche Maßnahmen beschränkt.
+(1) Auf einer Offshore-Plattform kann eine Windenbetriebsfläche für den Notfall (Rettungsfläche) eingerichtet werden. Ihre Nutzung ist grundsätzlich auf die Abwehr von Gefahren für Leib und Leben von Personen (Notfall) oder auf erforderliche hoheitliche Maßnahmen beschränkt. Eine ausnahmsweise Nutzung der Rettungsfläche ist zulässig, wenn ein technischer Störfall im weiteren Verlauf zu einem Notfall führen kann und nebeneinander folgende Voraussetzungen erfüllt sind:
 
 1. eine Einflussnahme von Land aus ist nicht möglich oder eingeleitete Gegenmaßnahmen sind ohne Erfolg geblieben,
 
 2. das Gefahrenpotential muss innerhalb eines kurzen Zeitraums reduziert werden, um den Eintritt eines Notfalls zu verhindern,
 
 3. es stehen temporär keine geeigneteren Zugangsmöglichkeiten zur Offshore-Plattform zur Verfügung.
+
+Ein Regelzugang von Personen zur Offshore-Plattform mittels Hubschrauberwindenbetrieb ist nicht gestattet.
 
 (2) Die Windenbetriebsfläche auf einer Windenergieanlage ist durch den Träger des Vorhabens nach den Regelungen der „Gemeinsamen Grundsätze des Bundes und der Länder über Windenbetriebsflächen auf Windenergieanlagen“ vom 18. Januar 2012 (BAnz. Nr. 16, S. 338) oder nach den Folgeregelungen für die deutsche ausschließliche Wirtschaftszone auszugestalten, zu kennzeichnen und zu betreiben.
 
@@ -216,6 +250,8 @@ Alle eingesetzten Arbeitsgeräte und Fahrzeuge einschließlich des Verkehrssiche
 (2) Durch bauliche und betriebliche Maßnahmen hat der Träger des Vorhabens den sicheren Betrieb des Hubschrauberlandedecks zu gewährleisten.
 
 ### § 22 — Flugkorridore
+
+(1) Der Träger des Vorhabens hat mindestens zwei Flugkorridore, jeweils bestehend aus einem Innenkorridor und zwei ihn flankierenden Außenkorridoren, vorzusehen, für deren Einrichtung nachfolgende Regelungen oder nach dessen Inkrafttreten die Bestimmungen des „Standards Offshore-Luftfahrt für die deutsche ausschließliche Wirtschaftszone“ einzuhalten sind. Die Flugkorridore sind grundsätzlich von jeglicher Bebauung oberhalb der Wasseroberfläche freizuhalten. In begründeten Ausnahmefällen kann die Errichtung von Hindernissen im Flugkorridor oder die Einrichtung eines Flugkorridors trotz vorhandener Hindernisse durch das Bundesamt für Seeschifffahrt und Hydrographie mit Zustimmung des Bundesministeriums für Verkehr und digitale Infrastruktur zugelassen werden. Der Träger des Vorhabens hat durch Vorlage einer Gefährdungsbeurteilung eines Luftfahrtsachverständigen gegenüber dem Bundesamt für Seeschifffahrt und Hydrographie nachzuweisen, dass die Hindernisse für einen sicheren Betrieb des Hubschrauberlandedecks unbedenklich sind. Flugkorridore dürfen nicht über Grenzen der deutschen ausschließlichen Wirtschaftszone hinaus angelegt werden.
 
 (2) Bei der Planung eines Flugkorridors zu oder von einer Offshore-Plattform ist die jeweilige Korridorachse derart auszurichten, dass An- oder Abflüge mit Rückenwind vermieden und Querwindbedingungen minimiert werden können sowie ein sicheres Durchstarten möglich ist. Ein Flugkorridor ist auf seiner gesamten Länge geradlinig zu planen, dabei sind Überschneidungen mit benachbarten Flugkorridoren nicht zulässig. Die jeweilige Korridorachse beginnt im Mittelpunkt der FATO.
 
@@ -237,11 +273,21 @@ Alle eingesetzten Arbeitsgeräte und Fahrzeuge einschließlich des Verkehrssiche
 
 (6) Die An- und Abfluggrundlinien entsprechen dem Verlauf der jeweiligen Korridorachse.
 
+Amtlicher Hinweis: Nach Veröffentlichung zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg.
+
 ### § 23 — Turmanstrahlung
+
+(1) Wenn das Hubschrauberlandedeck nachts betrieben werden soll, hat der Träger des Vorhabens die eigenen Windenergieanlagen entlang der Flugkorridore mit einer Turmanstrahlung gemäß den „WSV-Rahmenvorgaben Kennzeichnung Offshore-Anlagen“ zu versehen. Es sind Vorkehrungen zu treffen, die die Aktivierung und Deaktivierung der Turmanstrahlung zusammen mit der übrigen aeronautischen Befeuerung des Hubschrauberlandedecks sicherstellen.
 
 (2) Soweit Flugkorridore Dritter in der Fläche liegen oder unmittelbar an diese angrenzen, hat der Träger des Vorhabens die Installation von Turmanstrahlungen an den betroffenen Windenergieanlagen zu dulden und den Fernzugriff zum Zweck der Steuerung der Turmanstrahlung zu ermöglichen. Dem Dritten ist als Betreiber der Turmanstrahlung zum Zweck des geregelten Betriebs, der Wartung während der üblichen Betriebs- und Geschäftszeiten und zur Störungsbehebung Zugang zu den betreffenden Windenergieanlagen zu gewähren, soweit keine anderweitigen Vereinbarungen über Wartung und Betrieb einschließlich der Störungsbehebung getroffen wurden. Die Kosten, die für die Installation, den Betrieb und der Störungsbehebung sowie die Wartung der Turmanstrahlung anfallen, sind ausschließlich vom Dritten als Betreiber dieser Systeme zu tragen. Die Vorgabe zur Hindernisfreiheit von Flugkorridoren sind für Flugkorridore benachbarter Vorhaben auf der Fläche entsprechend anzuwenden.
 
+Amtlicher Hinweis: Herausgegeben von und zu beziehen bei der Generaldirektion Wasserstraßen und Schifffahrt, Am Propsthof 51, 53121 Bonn.
+
 ### § 24 — Kennzeichnung von Luftfahrthindernissen
+
+Der Träger des Vorhabens hat die Anlagen als Luftfahrthindernisse sowie sonstige Hindernisse in der Umgebung des Hubschrauberlandedecks entsprechend den Vorgaben des „Standards Offshore-Luftfahrt, Teil 5: Kennzeichnung von Luftfahrthindernissen in der AWZ“ vom 17. August 2020 zu kennzeichnen.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ## Unterabschnitt 5: Sicherheit der Landes- und Bündnisverteidigung
 
@@ -307,6 +353,12 @@ Am Netzanschlusspunkt darf keine höhere als die bezuschlagte Gebotsmenge einges
 
 (2) Der Träger des Vorhabens hat mindestens die Systeme, deren Ausfall oder Fehlfunktion die Integrität der Anlagen, die Sicherheit des Verkehrs oder die Meeresumwelt gefährden können, so auszuführen, dass bei einem Ausfall oder einer Fehlfunktion sowohl eine Überwachung als auch ein vollständiger Zugriff auch vom Land aus möglich sind.
 
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig niedergelegt.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig niedergelegt.
+
+Amtlicher Hinweis: Herausgegeben von und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig niedergelegt.
+
 ### § 35 — Ermittlung, Dokumentation und Meldung von Objekten und errichteten Anlagen
 
 (1) Der Träger des Vorhabens hat vor Beginn der Planung und Realisierung der Anlagen vorhandene Kabel, Leitungen, Wracks, Fundmunition, Kultur- und Sachgüter sowie sonstige Objekte auf der Fläche zu ermitteln und alle daraus gegebenenfalls resultierenden Schutzmaßnahmen zu ergreifen. Das Auffinden von Objekten ist unverzüglich zu dokumentieren und der Planfeststellungsbehörde zu melden. Sollte bei der Planung oder Errichtung der Anlagen Fundmunition aufgefunden werden, hat der Träger des Vorhabens entsprechende Schutzmaßnahmen zu ergreifen. Munitionsfunde und der weitere Umgang damit sind dem Maritimen Sicherheitszentrum Cuxhaven zu melden. Bei der Standort- oder Trassenwahl sind etwaige Fundstellen von Objekten zu berücksichtigen.
@@ -369,11 +421,15 @@ Der Träger des Vorhabens hat den im Flächenentwicklungsplan festgelegten Trass
 
 3. die Wetterbedingungen und Sichtweiten.
 
+(2) In Bezug auf den Kranich ist während Ereignissen mit sehr hohen Zugintensitäten über der Fläche O-1.3 von einem signifikant erhöhten Kollisionsrisiko durch die Windenergieanlagen auszugehen. Die Datenerfassung nach Absatz 1 ist mit Beobachtungen der Rastplätze in Südschweden für den Herbstzug sowie in der Rügen-Bock-Region und auf dem Darß für den Frühjahrszug zu verbinden, um so Informationen über den Zugbeginn zu erhalten.
+
 (3) Insbesondere für Greifvögel, Gänse, Watvögel sowie Singvögel ist während Ereignissen mit sehr hohen Zugintensitäten über der Fläche O-1.3 unter den folgenden Gegebenheiten von einem signifikant erhöhten Kollisionsrisiko durch die Windenergieanlagen auszugehen:
 
 1. in der Nacht oder
 
 2. am Tag bei Sichtweiten unter 500 Metern.
+
+Die Windenergieanlagen sind mit geeigneten Geräten auszustatten, die eine Erfassung der Zugintensitäten in Echtzeit auch unter den genannten Gegebenheiten ermöglichen.
 
 (4) Solange aufgrund der Datenerfassung nach Absatz 1 erkennbar ist, dass das Kollisionsrisiko für die in Absatz 2 und 3 bezeichneten Vogelarten signifikant erhöht ist, sind die Windenergieanlagen abzuschalten und aus dem Wind zu drehen. Soweit andere gleich geeignete Minderungsmaßnahmen umgesetzt werden, kann von einer Abschaltung abgesehen werden.
 

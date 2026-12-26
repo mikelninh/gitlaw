@@ -24,6 +24,8 @@ Mit Inkrafttreten dieses Gesetzes treten außer Kraft:
 
 2. das Bundesbahngesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 931-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 6 Abs. 129 dieses Gesetzes, soweit sich aus § 3 nichts anderes ergibt,
 
+3.
+
 ### § 2
 
 (weggefallen)

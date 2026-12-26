@@ -23,4 +23,9 @@ Der Entwurf der nationalen Seite der Gedenkmünze stammt von Herrn Heinz Hoyer, 
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

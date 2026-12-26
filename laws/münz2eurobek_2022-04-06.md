@@ -17,6 +17,15 @@ Das Motiv der Bildseite wurde entsprechend dem von der Europäischen Kommission 
 
 Die Wertseite der Münze, die Randschrift (Schriftzug „EINIGKEIT UND RECHT UND FREIHEIT“ sowie eine stilisierte Darstellung des Bundesadlers) und die technischen Parameter entsprechen der 2-Euro-Umlaufmünze.
 
+Die Prägung der 2-Euro-Gedenkmünze erfolgt durch die fünf deutschen Münzstätten. Die für den Umlauf bestimmte Auflage der Münze beträgt maximal 17 Millionen Stück. Daneben werden ca. 500 000 Stück in der höherwertigen Prägequalität Spiegelglanz für Sammlerzwecke produziert.
+
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2022, 725)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

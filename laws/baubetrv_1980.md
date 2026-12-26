@@ -1,5 +1,4 @@
-# Verordnung über die Betriebe des Baugewerbes, in denen die ganzjährige
-Beschäftigung zu fördern ist
+# Verordnung über die Betriebe des Baugewerbes, in denen die ganzjährige Beschäftigung zu fördern ist
 
 **Abkürzung:** BaubetrV 1980
 **Ausfertigungsdatum:** 1980-10-28
@@ -172,3 +171,5 @@ Nicht als förderfähige Betriebe im Sinne des § 1 Abs. 1 anzusehen sind Betrie
 Diese Verordnung tritt am 1. November 1980 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

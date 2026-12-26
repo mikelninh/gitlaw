@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vollstreckbarerklärung von
-gerichtlichen Entscheidungen, Vergleichen und öffentlichen Urkunden
+## Erster Abschnitt: Vollstreckbarerklärung von gerichtlichen Entscheidungen, Vergleichen und öffentlichen Urkunden
 
 ### § 1
 
@@ -43,12 +42,13 @@ Hängt die Vollstreckung nach dem Inhalt des Schuldtitels (§ 1 Abs. 1) von eine
 
 2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
 
+entstanden sind.
+
 ### § 5
 
 Aus den für vollstreckbar erklärten Schuldtiteln (§ 1 Abs. 1) findet die Zwangsvollstreckung statt, sofern die Entscheidung über die Vollstreckbarkeit rechtskräftig oder für vorläufig vollstreckbar erklärt ist.
 
-## Zweiter Abschnitt: Aufhebung oder Abänderung der
-Vollstreckbarerklärung
+## Zweiter Abschnitt: Aufhebung oder Abänderung der Vollstreckbarerklärung
 
 ### § 6
 
@@ -58,8 +58,7 @@ Vollstreckbarerklärung
 
 (3) Für die Einstellung der Zwangsvollstreckung und die Aufhebung bereits getroffener Vollstreckungsmaßregeln gelten §§ 769, 770 der Zivilprozeßordnung entsprechend. Die Aufhebung einer Vollstreckungsmaßregel ist auch ohne Sicherheitsleistung zulässig.
 
-## Dritter Abschnitt: Besondere Vorschriften für
-deutsche gerichtliche Entscheidungen
+## Dritter Abschnitt: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 7
 

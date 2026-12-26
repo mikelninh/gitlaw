@@ -1,5 +1,4 @@
-# Achte Verordnung über die Versicherung von Arbeitnehmern in der
-hüttenknappschaftlichen Zusatzversicherung
+# Achte Verordnung über die Versicherung von Arbeitnehmern in der hüttenknappschaftlichen Zusatzversicherung
 
 **Abkürzung:** HZvV 8
 **Ausfertigungsdatum:** 1991-12-19

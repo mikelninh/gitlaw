@@ -56,4 +56,8 @@ Schilder, die am 30. Juni 2016 aufgestellt sind, gelten neben den nach dieser Ve
 
 (2) Gleichzeitig tritt die Verordnung über die Sicherung von Strandschutzwerken auf der Nordseeinsel Borkum vom 22. Februar 1973 (VkBl. 1973, 218) außer Kraft.
 
-### Anlage — (zu § 1 Absatz 2)
+### Anlage — (zu § 1 Absatz 2) Schild zur Kennzeichnung der Verbote
+
+(Fundstelle: VkBl. 2016, 439)
+
+[Abbildung: siehe amtliche Fassung]

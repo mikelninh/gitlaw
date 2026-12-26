@@ -38,6 +38,8 @@
 
 2. Körperschaften, Personenvereinigungen und Vermögensmassen im Saarland, die am 19. Dezember 1958 nach Satzung oder sonstiger Verfassung und nach ihrer tatsächlichen Geschäftsführung ausschließlich und unmittelbar kirchlichen, gemeinnützigen oder mildtätigen Zwecken dienten,
 
+soweit zu ihren Gunsten eine Sparanlage in Deutsche Mark umgewandelt oder auf Deutsche Mark umgestellt worden ist, die am 19. Dezember 1958 für den Zweck der Versorgung oder Unterstützung natürlicher Personen gebunden war.
+
 ### § 3 — Rechtsnachfolge
 
 Ein Wechsel in der Person des Gläubigers zwischen dem 19. Dezember 1958 und dem Ende der Übergangszeit schließt einen Anspruch nach diesem Gesetz aus, es sei denn, daß der Wechsel beruht auf Erwerb
@@ -100,6 +102,8 @@ Eine nach dem 19. Dezember 1958 begründete Sparanlage wird bei Anwendung des §
 
 3. die Tatsachen, auf die der Anspruch auf Leistung gegen den Bund gegründet wird.
 
+Dem Antrag sollen die vorhandenen Unterlagen beigefügt werden.
+
 (3) Durch den Antrag ermächtigt der Berechtigte die beteiligten Institute, alle zur Durchführung des Gesetzes erforderlichen Auskünfte zu erteilen.
 
 (4) Steht die Sparanlage am Ende der Übergangszeit mehreren Berechtigten zu, so kann der Antrag von jedem Berechtigten mit Wirkung für alle Berechtigten gestellt werden.
@@ -154,8 +158,7 @@ Beruht der Anspruch auf Leistung gegen den Bund auf einem Bausparguthaben, so wi
 
 (2) Ist in den Fällen des § 1 Abs. 1 Nr. 5 der Anspruch auf Leistung gegen den Bund durch die Oberfinanzdirektion Saarbrücken nach § 9 festgestellt worden, so erfüllt ihn die Oberfinanzdirektion Saarbrücken durch Barzahlung.
 
-### § 17 — Erfüllung bei Ansprüchen aus Guthaben bei
-gemeinnützigen Wohnungsunternehmen
+### § 17 — Erfüllung bei Ansprüchen aus Guthaben bei gemeinnützigen Wohnungsunternehmen
 
 In den Fällen des § 1 Abs. 1 Nr. 6 wird der durch die Oberfinanzdirektion Saarbrücken festgestellte Anspruch auf Leistung gegen den Bund in der Weise erfüllt, daß die Oberfinanzdirektion Saarbrücken den festgestellten Betrag für Rechnung des Berechtigten an das gemeinnützige Wohnungsunternehmen zahlt. § 12 Abs. 3 gilt sinngemäß.
 

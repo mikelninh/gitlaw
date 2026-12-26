@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 2. Februar 2000 zwischen der
-Bundesrepublik Deutschland und der Tschechischen Republik
-über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in
-Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung
+# Gesetz zu dem Vertrag vom 2. Februar 2000 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über die Ergänzung des Europäischen Übereinkommens über die Rechtshilfe in Strafsachen vom 20. April 1959 und die Erleichterung seiner Anwendung
 
 **Abkürzung:** EuRHiÜbkErgVtrCZEG
 **Ausfertigungsdatum:** 2001-07-13

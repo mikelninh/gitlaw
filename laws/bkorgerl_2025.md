@@ -89,6 +89,8 @@ Dem Bundesministerium für Forschung, Technologie und Raumfahrt werden übertrag
 
 2. aus dem Geschäftsbereich des Bundesministeriums für Verkehr die Zuständigkeiten für die Förderung von U-Spaces und Advanced Air Mobility, Erdbeobachtung, Satellitennavigation und -kommunikation sowie die Deutsche Galileo-PRS-Behörde.
 
+Die Zuständigkeiten für Quantentechnologien und Kernfusion verbleiben beim Bundesministerium für Forschung, Technologie und Raumfahrt.
+
 ### XI.
 
 Dem Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung werden übertragen alle Projekte und Programme der öffentlichen Entwicklungsleistungen (ODA) – sofern sie nicht Beiträge an ausländische Organisationen und Einrichtungen sind –, aus allen anderen Bundesministerien mit Ausnahme solcher des Auswärtigen Amtes, des Bundesministeriums der Verteidigung sowie des Bundesministeriums für Forschung, Technologie und Raumfahrt sowie derer, bei denen aus sachlichen Gründen ein Verbleib im jeweiligen Fachressort unabweisbar geboten ist.
@@ -97,13 +99,45 @@ Dem Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung werden
 
 Dem Bundesministerium für Digitales und Staatsmodernisierung werden übertragen
 
-1. aus dem Bundeskanzleramt die Zuständigkeiten für –strategische Vorausschau,–Verhaltenswissenschaften und bürgerzentrierte Politik und–Grundsatzfragen der Digitalpolitik; strategische Vorausschau, Verhaltenswissenschaften und bürgerzentrierte Politik und Grundsatzfragen der Digitalpolitik;
+1. aus dem Bundeskanzleramt die Zuständigkeiten für
 
-2. aus dem Geschäftsbereich des Bundesministeriums des Innern die Zuständigkeiten für –digitale Verwaltung einschließlich Steuerung OZG – ohne Pass- und Ausweiswesen sowie Identitätsmanagement –,–digitale Gesellschaft einschließlich Informationstechnik – ohne Statistik, Integrität, Korruptionsprävention, Sponsoring, die Bundesakademie für öffentliche Verwaltung sowie Datenpolitik des BMI –, sowie die allgemeine IT-Beschaffung (ZIB),–die Steuerung der IT des Bundes einschließlich der zugehörigen Infrastruktur und der darauf begrenzten zugehörigen IT-Sicherheit,–die Netze des Bundes, – wobei die spezifischen Anforderungen der Sicherheitsbehörden an die Netze in der Fachzuständigkeit des Bundesministeriums des Innern bleiben –,–Cybersicherheit in der Bundesverwaltung,–Netzinfrastrukturen, Netzstrategie 2030, Informationsverbund der öffentlichen Verwaltung sowie–das Recht der digitalen Verwaltung; digitale Verwaltung einschließlich Steuerung OZG – ohne Pass- und Ausweiswesen sowie Identitätsmanagement –, digitale Gesellschaft einschließlich Informationstechnik – ohne Statistik, Integrität, Korruptionsprävention, Sponsoring, die Bundesakademie für öffentliche Verwaltung sowie Datenpolitik des BMI –, sowie die allgemeine IT-Beschaffung (ZIB), die Steuerung der IT des Bundes einschließlich der zugehörigen Infrastruktur und der darauf begrenzten zugehörigen IT-Sicherheit, die Netze des Bundes, – wobei die spezifischen Anforderungen der Sicherheitsbehörden an die Netze in der Fachzuständigkeit des Bundesministeriums des Innern bleiben –, Cybersicherheit in der Bundesverwaltung, Netzinfrastrukturen, Netzstrategie 2030, Informationsverbund der öffentlichen Verwaltung sowie das Recht der digitalen Verwaltung;
+– strategische Vorausschau,
 
-3. aus dem Geschäftsbereich des Bundesministeriums für Verkehr die Zuständigkeiten für –Digital- und Datenpolitik und–digitale Infrastrukturen; Digital- und Datenpolitik und digitale Infrastrukturen;
+– Verhaltenswissenschaften und bürgerzentrierte Politik und
 
-4. aus dem Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie die Zuständigkeiten für –europäische und nationale bessere Rechtsetzung und Bürokratieabbau,–Digitalpolitik – ohne Post –,–das Recht der Datennutzung,–digitale Wirtschaft, Datenverfügbarkeit, digitale Souveränität, Investitionsprüfungen und den Digitalgipfel; europäische und nationale bessere Rechtsetzung und Bürokratieabbau, Digitalpolitik – ohne Post –, das Recht der Datennutzung, digitale Wirtschaft, Datenverfügbarkeit, digitale Souveränität, Investitionsprüfungen und den Digitalgipfel;
+– Grundsatzfragen der Digitalpolitik;
+
+2. aus dem Geschäftsbereich des Bundesministeriums des Innern die Zuständigkeiten für
+
+– digitale Verwaltung einschließlich Steuerung OZG – ohne Pass- und Ausweiswesen sowie Identitätsmanagement –,
+
+– digitale Gesellschaft einschließlich Informationstechnik – ohne Statistik, Integrität, Korruptionsprävention, Sponsoring, die Bundesakademie für öffentliche Verwaltung sowie Datenpolitik des BMI –, sowie die allgemeine IT-Beschaffung (ZIB),
+
+– die Steuerung der IT des Bundes einschließlich der zugehörigen Infrastruktur und der darauf begrenzten zugehörigen IT-Sicherheit,
+
+– die Netze des Bundes, – wobei die spezifischen Anforderungen der Sicherheitsbehörden an die Netze in der Fachzuständigkeit des Bundesministeriums des Innern bleiben –,
+
+– Cybersicherheit in der Bundesverwaltung,
+
+– Netzinfrastrukturen, Netzstrategie 2030, Informationsverbund der öffentlichen Verwaltung sowie
+
+– das Recht der digitalen Verwaltung;
+
+3. aus dem Geschäftsbereich des Bundesministeriums für Verkehr die Zuständigkeiten für
+
+– Digital- und Datenpolitik und
+
+– digitale Infrastrukturen;
+
+4. aus dem Geschäftsbereich des Bundesministeriums für Wirtschaft und Energie die Zuständigkeiten für
+
+– europäische und nationale bessere Rechtsetzung und Bürokratieabbau,
+
+– Digitalpolitik – ohne Post –,
+
+– das Recht der Datennutzung,
+
+– digitale Wirtschaft, Datenverfügbarkeit, digitale Souveränität, Investitionsprüfungen und den Digitalgipfel;
 
 5. aus dem Geschäftsbereich des Bundesministeriums der Finanzen die Zuständigkeit für das Informationstechnikzentrum (ITZBund) – ohne diejenigen Aufgaben des ITZBund, die gemäß Artikel 108 des Grundgesetzes vom ITZBund als Bundesfinanzbehörde gemäß § 1 des Finanzverwaltungsgesetzes zu erbringen sind, für die ein neuer IT-Dienstleister im Geschäftsbereich des Bundesministeriums der Finanzen gegründet wird –, sowie die souveräne Cloud;
 
@@ -133,6 +167,8 @@ Dem Geschäftsbereich des Bundeskanzleramtes werden übertragen
 
 2. aus dem Geschäftsbereich des Bundesministeriums für Bildung, Familie, Senioren, Frauen und Jugend die Zuständigkeit für die Engagementpolitik.
 
+Diese Zuständigkeiten werden von einer Staatsministerin beim Bundeskanzler wahrgenommen.
+
 ### XVIII.
 
 Alle Zuständigkeitsübertragungen schließen deren europäische und internationale Bezüge sowie die entsprechenden übergeordneten und Querschnittsbereiche wie insbesondere Grundsatz- und Planungsangelegenheiten ein, soweit nicht anders angeordnet.
@@ -144,3 +180,5 @@ Bei der Errichtung des Bundesministeriums für Digitales und Staatsmodernisierun
 Weitere Einzelheiten des Übergangs werden zwischen den beteiligten Mitgliedern der Bundesregierung geregelt und dem Chef des Bundeskanzleramtes bis zum 1. August 2025 mitgeteilt.
 
 ### Schlussformel
+
+Der Bundeskanzler

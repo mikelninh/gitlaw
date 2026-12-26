@@ -8,6 +8,70 @@
 
 ### Inhaltsübersicht
 
+| ERSTER ABSCHNITT |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Anwendungsbereich und Begriffsbestimmungen |  |  |  |
+|  |  |  | Anwendungsbereich | § 1 |
+|  |  |  | Erfindungen | § 2 |
+|  |  |  | Technische Verbesserungsvorschläge | § 3 |
+|  |  |  | Diensterfindungen und freie Erfindungen | § 4 |
+| ZWEITER ABSCHNITT |  |  |  |  |
+|  | Erfindungen und technische Verbesserungsvorschläge von Arbeitnehmern im privaten Dienst |  |  |  |
+|  |  | 1. | Diensterfindungen |  |
+|  |  |  | Meldepflicht | § 5 |
+|  |  |  | Inanspruchnahme | § 6 |
+|  |  |  | Wirkung der Inanspruchnahme | § 7 |
+|  |  |  | Frei gewordene Diensterfindungen | § 8 |
+|  |  |  | Vergütung bei Inanspruchnahme | § 9 |
+|  |  |  | (weggefallen) | § 10 |
+|  |  |  | Vergütungsrichtlinien | § 11 |
+|  |  |  | Feststellung oder Festsetzung der Vergütung | § 12 |
+|  |  |  | Schutzrechtsanmeldung im Inland | § 13 |
+|  |  |  | Schutzrechtsanmeldung im Ausland | § 14 |
+|  |  |  | Gegenseitige Rechte und Pflichten beim Erwerb von Schutzrechten | § 15 |
+|  |  |  | Aufgabe der Schutzrechtsanmeldung oder des Schutzrechts | § 16 |
+|  |  |  | Betriebsgeheimnisse | § 17 |
+|  |  | 2. | Freie Erfindungen |  |
+|  |  |  | Mitteilungspflicht | § 18 |
+|  |  |  | Anbietungspflicht | § 19 |
+|  |  | 3. | Technische Verbesserungsvorschläge | § 20 |
+|  |  | 4. | Gemeinsame Bestimmungen |  |
+|  |  |  | (weggefallen) | § 21 |
+|  |  |  | Unabdingbarkeit | § 22 |
+|  |  |  | Unbilligkeit | § 23 |
+|  |  |  | Geheimhaltungspflicht | § 24 |
+|  |  |  | Verpflichtungen aus dem Arbeitsverhältnis | § 25 |
+|  |  |  | Auflösung des Arbeitsverhältnisses | § 26 |
+|  |  |  | Insolvenzverfahren | § 27 |
+|  |  | 5. | Schiedsverfahren |  |
+|  |  |  | Gütliche Einigung | § 28 |
+|  |  |  | Errichtung der Schiedsstelle | § 29 |
+|  |  |  | Besetzung der Schiedsstelle | § 30 |
+|  |  |  | Anrufung der Schiedsstelle | § 31 |
+|  |  |  | Antrag auf Erweiterung der Schiedsstelle | § 32 |
+|  |  |  | Verfahren vor der Schiedsstelle | § 33 |
+|  |  |  | Einigungsvorschlag der Schiedsstelle | § 34 |
+|  |  |  | Erfolglose Beendigung des Schiedsverfahrens | § 35 |
+|  |  |  | Kosten des Schiedsverfahrens | § 36 |
+|  |  | 6. | Gerichtliche Verfahren |  |
+|  |  |  | Voraussetzungen für die Erhebung der Klage | § 37 |
+|  |  |  | Klage auf angemessene Vergütung | § 38 |
+|  |  |  | Zuständigkeit | § 39 |
+| DRITTER ABSCHNITT |  |  |  |  |
+|  | Erfindungen und technische Verbesserungsvorschläge von Arbeitnehmern im öffentlichen Dienst, von Beamten und Soldaten |  |  |  |
+|  |  |  | Arbeitnehmer im öffentlichen Dienst | § 40 |
+|  |  |  | Beamte, Soldaten | § 41 |
+|  |  |  | Besondere Bestimmungen für Erfindungen an Hochschulen | § 42 |
+| VIERTER ABSCHNITT |  |  |  |  |
+|  | Übergangs- und Schlußbestimmungen |  |  |  |
+|  |  |  | Übergangsvorschrift | § 43 |
+|  |  |  | (weggefallen) | § 44 |
+|  |  |  | Durchführungsbestimmungen | § 45 |
+|  |  |  | Außerkrafttreten von Vorschriften | § 46 |
+|  |  |  | (weggefallen) | § 47 |
+|  |  |  | (weggefallen) | § 48 |
+|  |  |  | Inkrafttreten | § 49 |
+
 ## Erster Abschnitt: Anwendungsbereich und Begriffsbestimmungen
 
 ### § 1 — Anwendungsbereich
@@ -246,6 +310,8 @@ Der Antrag auf Erweiterung der Besetzung der Schiedsstelle ist von demjenigen, d
 
 ### § 33 — Verfahren vor der Schiedsstelle
 
+(1) Auf das Verfahren vor der Schiedsstelle sind §§ 41 bis 48, 1042 Abs. 1 und § 1050 der Zivilprozeßordnung sinngemäß anzuwenden. § 1042 Abs. 2 der Zivilprozeßordnung ist mit der Maßgabe sinngemäß anzuwenden, daß auch Patentanwälte und Erlaubnisscheininhaber (Artikel 3 des Zweiten Gesetzes zur Änderung und Überleitung von Vorschriften auf dem Gebiet des gewerblichen Rechtsschutzes vom 2. Juli 1949 - WiGBl. S. 179) sowie Verbandsvertreter im Sinne des § 11 des Arbeitsgerichtsgesetzes von der Schiedsstelle nicht zurückgewiesen werden dürfen.
+
 (2) Im übrigen bestimmt die Schiedsstelle das Verfahren selbst.
 
 > § 33 Abs. 1 Kursivdruck: Aufgeh. durch § 188 Nr. 2 G v. 7.9.1966 I 557 mWv 1.1.1967. Wegen der Fortgeltung von Erlaubnisscheinen vgl. § 177 G v. 7.9.1966 424-5-1
@@ -310,9 +376,7 @@ Besteht Streit über die Höhe der Vergütung, so kann die Klage auch auf Zahlun
 
 (2) Ausgenommen von der Regelung des Absatzes 1 sind Rechtsstreitigkeiten, die ausschließlich Ansprüche auf Leistung einer festgestellten oder festgesetzten Vergütung für eine Erfindung zum Gegenstand haben.
 
-## Dritter Abschnitt: Erfindungen und technische
-Verbesserungsvorschläge von Arbeitnehmern im öffentlichen Dienst,
-von Beamten und Soldaten
+## Dritter Abschnitt: Erfindungen und technische Verbesserungsvorschläge von Arbeitnehmern im öffentlichen Dienst, von Beamten und Soldaten
 
 ### § 40 — Arbeitnehmer im öffentlichen Dienst
 
@@ -367,6 +431,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im
 2. wie die auf Grund der Vorschlagslisten ausgewählten Beisitzer für ihre Tätigkeit zu entschädigen sind.
 
 ### § 46 — Außerkrafttreten von Vorschriften
+
+Mit dem Inkrafttreten dieses Gesetzes werden folgende Vorschriften aufgehoben, soweit sie nicht bereits außer Kraft getreten sind:
 
 1. die Verordnung über die Behandlung von Erfindungen von Gefolgschaftsmitgliedern vom 12. Juli 1942 (Reichsgesetzbl. I S. 466);
 

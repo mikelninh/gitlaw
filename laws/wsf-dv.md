@@ -30,6 +30,8 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 
 4. der Mitteilung C(2020) 4509 der Kommission vom 29. Juni 2020 – Änderung des Befristeten Rahmens für staatliche Beihilfen zur Stützung der Wirtschaft angesichts des derzeitigen Ausbruchs von COVID-19 (ABl. C 218 vom 2.7.2020, S. 3)
 
+(Befristeter Rahmen für staatliche Beihilfen).
+
 (6) Einzelheiten der Zusammenarbeit zwischen Kreditanstalt für Wiederaufbau und Finanzagentur werden nach § 6 Absatz 1 der Stabilisierungsfondsgesetz-Übertragungsverordnung geregelt.
 
 (7) Die Finanzagentur kann sich bei der Erfüllung ihrer Aufgaben nach den Absätzen 1 und 2 Dritter bedienen. § 8 der Stabilisierungsfondsgesetz-Übertragungsverordnung gilt entsprechend.
@@ -43,6 +45,8 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 1. nicht nachrangige Schuldtitel oder sonstige Verbindlichkeiten wie Bankkredite und Kreditlinien im Sinne des Abschnitts 3.2 des Befristeten Rahmens für staatliche Beihilfen oder
 
 2. sonstige Kreditformen unter Berücksichtigung der jeweils anwendbaren beihilferechtlichen Bestimmungen, einschließlich einer Einzelfallgenehmigung,
+
+übernehmen, um Liquiditätsengpässe des begünstigten Unternehmens in der Krise infolge des COVID-19-Ausbruchs zu beheben oder dessen Refinanzierung am Kapitalmarkt zu unterstützen oder beides. Zu sonstigen Kreditformen nach Nummer 2 zählen zum Beispiel Avale, Akkreditive oder Derivate. Maßnahmen nach Nummer 2 stehen unter dem Vorbehalt der Genehmigung durch die Europäischen Kommission.
 
 (2) Es sollen in der Regel nur Garantien für solche Verbindlichkeiten gewährt werden, für die unter anderen Programmen, insbesondere auch den Sonderprogrammen der Kreditanstalt für Wiederaufbau, keine oder keine ausreichende staatliche Absicherung erlangt werden kann. Dies gilt nicht, wenn mit dem Antrag nach Absatz 1 zugleich Rekapitalisierungsinstrumente nach § 22 des Stabilisierungsfondsgesetzes beantragt werden.
 
@@ -67,6 +71,15 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 (1) Der Wirtschaftsstabilisierungsfonds erhält vom begünstigten Unternehmen eine Vergütung für die Übernahme der Garantie. Die Ermittlung der Angemessenheit hat unter Anwendung marktüblicher Kriterien unter Berücksichtigung der Art des Produktes, wie zum Beispiel Schuldtitel, Bankkredit, Kreditlinie, Darlehen oder Aval, dem Rang der Forderung, des Ausfallrisikos und der Höhe der Absicherung durch die Garantie zu erfolgen. Die Verwendung von Instrumenten, die nicht von Abschnitt 3.2 des Befristeten Rahmens für staatliche Beihilfen umfasst sind, steht dabei unter dem Vorbehalt einer Genehmigung durch die Europäische Kommission.
 
 (2) Die Gegenleistung wird fällig mit Inanspruchnahme der Garantie.
+
+(3) Die angemessene Gegenleistung nach Absatz 1 bemisst sich aus dem Produkt, dem Ausfallrisiko, dem garantierten Betrag und der Garantieprämie zuzüglich sonstiger Vergütungsbestandteile. Die Prämie hat folgende Mindestprämien einzuhalten, die sich aus den angegebenen Prozentsätzen der Garantiesumme ergeben:
+
+| Art des Unternehmens | Prämie für eine Garantie mit einer Laufzeit bis zu einem Jahr (pro Jahr) | Prämie für eine Garantie ab dem 2. Jahr der Laufzeit (pro Jahr) | Prämie für eine Garantie ab dem 4. Jahr der Laufzeit (pro Jahr) |
+| --- | --- | --- | --- |
+| KMU | 0,25 Prozent | 0,5 Prozent | 1,0 Prozent |
+| Großunternehmen | 0,5 Prozent | 1,0 Prozent | 2,0 Prozent |
+
+Die Bezeichnung als kleines und mittleres Unternehmen (KMU) bestimmt sich nach Anhang 1 Artikel 2 Nummer 1 der Verordnung (EU) Nr. 651/2014 der Kommission vom 17. Juni 2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union (ABl. L 187 vom 26.6.2014, S. 1; L 283 vom 27.9.2014, S. 65), die durch die Verordnung (EU) 2017/1084 (ABl. L 156 vom 20.6.2017, S. 1) geändert worden ist.
 
 (4) Die Absicherung mit Mitteln des Wirtschaftsstabilisierungsfonds kann unter dem Vorbehalt der beihilferechtlichen Einzelfallgenehmigung durch die Europäische Kommission im Rahmen der Vereinbarkeit mit den Vorgaben des europäischen Beihilferechts im Einzelfall mehr als 90 Prozent betragen. Dies gilt insbesondere für kurzfristige Kreditlinien und Kreditformen mit einer Laufzeit von unter einem Jahr. Soweit eine Absicherung von mehr als 90 Prozent erfolgt, hat die Vergütung einen besonderen marktgerechten Aufschlag gegenüber den Vorgaben des Befristeten Rahmens für staatliche Beihilfen nach § 1 Absatz 5 Satz 3 zu enthalten.
 
@@ -102,6 +115,13 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 
 (2) Der Wirtschaftsstabilisierungsfonds erhält eine angemessene Vergütung durch das begünstigte Unternehmen. Diese Vergütung geht den Gewinnbeteiligungsrechten der übrigen Gesellschafter des begünstigten Unternehmens vor. Die Vergütung kann insbesondere in Form einer bevorzugten Gewinn- oder Zinszuweisung erfolgen.
 
+(3) Die Angemessenheit der Vergütung wird anhand marktüblicher Kriterien ermittelt. Dabei sind die Merkmale des Instrumentes, insbesondere der Rang der Forderung, das Ausfallrisiko sowie alle Zahlungsmodalitäten, die Anreize zur Beendigung der Stützung und ein geeigneter Basiszins zu berücksichtigen. Die Mindestvergütung verzinslicher hybrider Instrumente bestimmt sich im Regelfall aus der Summe von Basiszins und aus der Übersicht ersichtlichen Aufschlägen. Basiszins ist der 1-Jahres-IBOR oder ein von der Europäischen Kommission veröffentlichter gleichwertiger Zinssatz.
+
+| Art des Empfängers | 1. Jahr | 2. und 3. Jahr | 4. und 5. Jahr | 6. und 7. Jahr | 8. Jahr und danach |
+| --- | --- | --- | --- | --- | --- |
+| KMU | 2,25 Prozent | 3,25 Prozent | 4,5 Prozent | 6,0 Prozent | 8,0 Prozent |
+| Großunternehmen | 2,5 Prozent | 3,5 Prozent | 5,0 Prozent | 7,0 Prozent | 9,5 Prozent |
+
 (4) Bei Nachrangdarlehen mit vom Gewinn unabhängigem Festzins, ohne Verlustbeteiligung und ohne Wandlungsrecht (Nachrangdarlehen) richtet sich die Mindestvergütung abweichend von Absatz 3 nach der Summe aus dem Basiszinssatz nach Nummer 27 Buchstabe a, des Befristeten Rahmens für staatliche Beihilfen, den Mindestbeträgen für die Garantieprämien in § 4 Absatz 3 sowie jeweils einem Zuschlag in Höhe von 2,0 Prozentpunkten für Großunternehmen und von 1,50 Prozentpunkten für KMU. Dies gilt soweit der Betrag des Nachrangdarlehens bei Großunternehmen eine Höhe von zwei Dritteln der jährlichen Lohnsumme beim begünstigten Unternehmen und bei KMU die gesamte jährliche Lohnsumme beim begünstigten Unternehmen und bei Großunternehmen 8,4 Prozentpunkte und bei KMU 12,5 Prozentpunkte des Gesamtumsatzes des begünstigten Unternehmens im Jahr 2019 nicht übersteigt. In die jährliche Lohnsumme nach Satz 2 sind Sozialversicherungsbeiträge und Kosten für Personal einzurechnen, das am Standort des Unternehmens arbeitet, aber formal auf der Lohn- und Gehaltsliste von Subunternehmen steht.
 
 (5) Vorzugsbeteiligungen nach § 5 Absatz 2 Nummer 1 sollen grundsätzlich ausschließlich an den Wirtschaftsstabilisierungsfonds ausgegeben werden, so dass sie eine eigene Gattung bilden. Der Ausgabebetrag bestimmt sich nach § 7 Absatz 4 und 5. Die Sätze 1 und 2 gelten auch für Rekapitalisierungsinstrumente, die ein Recht zur Wandlung in Unternehmensbeteiligungen mit Stimmrechten vorsehen. Bei Vorzugsbeteiligungen kann abweichend von Absatz 3 auch eine nicht aufsteigende Vergütung oder eine niedrigere Vergütung vereinbart werden, wenn bei der Bestimmung des Ausgabebetrags ein deutlicher Abschlag vom Marktwert vorgenommen wird.
@@ -121,6 +141,8 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 (3) Eine Beteiligung mit Vollstimmrecht hat grundsätzlich in der Zeichnung neuer Aktien oder neuer Gesellschaftsanteile zu bestehen. Der Erwerb von Beteiligungen von Altgesellschaftern soll nur ausnahmsweise erfolgen, wenn der Zweck der Stabilisierungsmaßnahme in anderer Weise nicht erreicht werden kann.
 
 (4) Bei börsennotierten Gesellschaften soll sich der Basiswert für den Ausgabebetrag eng an dem Börsenkurs des Unternehmens zu dem Zeitpunkt orientieren, zu dem die Rekapitalisierungsmaßnahme bekannt wird. § 31 des Wertpapiererwerbs- und Übernahmegesetzes sowie § 5 der WpÜG-Angebotsverordnung gelten entsprechend mit der Maßgabe, dass der Gegenleistung der Durchschnittskurs der letzten 15 Tage vor der ersten schriftlichen Anfrage des Unternehmens betreffend die Gewährung von Stabilisierungsmaßnahmen zugrunde zu legen ist. Bei der Festlegung des Ausgabebetrags sind zusätzlich das Risikoprofil des Unternehmens, die Besonderheiten des gewählten Instruments, Sondereffekte bei der Börsenpreisbildung sowie Anreize für die Beendigung der Maßnahme zu berücksichtigen. Dies kann dazu führen, dass beim Ausgabebetrag ein angemessener Abschlag vom Basiswert vorzunehmen ist.
+
+(5) Bei nicht börsennotierten Gesellschaften ist der Basiswert für den Ausgabebetrag durch Sachverständigengutachten unter Anwendung von anerkannten Methoden der Unternehmensbewertung zu ermitteln. Ab einer Rekapitalisierung in Höhe von 250 Millionen Euro ist grundsätzlich eine Bewertung nach den Grundsätzen des Wirtschaftsprüferstandards IDW S1 vorzulegen. Bei Rekapitalisierungsmaßnahmen in Höhe von unter 250 Millionen Euro kann eine vereinfachte Bewertungsmethode angewandt werden, wie zum Beispiel eine Bewertung auf der Grundlage von Multiplikatoren. § 5 Absatz 1 Satz 2 der WpÜG-Angebotsverordnung gilt entsprechend.
 
 (6) Bei Beteiligungen mit Vollstimmrecht müssen die Bedingungen für die Ausgabe der Anteile so gestaltet sein, dass sie dazu beitragen, sicherzustellen, dass die Beteiligung nicht länger aufrechterhalten wird, als im Hinblick auf die Stabilisierung des Unternehmens und das Gebot der Wirtschaftlichkeit geboten. Dies hat zu erfolgen durch
 
@@ -154,6 +176,8 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 
 (3) Um Anreize für eine zügige Beendigung der Stabilisierungsmaßnahme zu setzen, dürfen während der Dauer der Stabilisierungsmaßnahme grundsätzlich keine Dividenden oder sonstige, vertraglich oder gesetzlich nicht geschuldete, Gewinnausschüttungen an andere Gesellschafter als den Wirtschaftsstabilisierungsfonds geleistet werden. Weiterhin darf das Unternehmen keine Aktien oder sonstige Bestandteile der haftenden Eigenmittel des Unternehmens zurückkaufen und keine sonstigen, vertraglich oder gesetzlich nicht geschuldeten Leistungen an andere Gesellschafter oder mit ihnen verbundene Unternehmen leisten. Verbundene Unternehmen sind im Verhältnis zueinander in Mehrheitsbesitz stehende Unternehmen und mit Mehrheit beteiligte Unternehmen nach Maßgabe der §§ 15 und 16 des Aktiengesetzes.
 
+(4) Unternehmen, die Teil einer multinationalen Unternehmensgruppe im Sinne von § 90 Absatz 3 Satz 4 der Abgabenordnung sind, sind verpflichtet, die tatsächlichen Eigentümerverhältnisse sämtlicher Unternehmensteile gegenüber dem Wirtschaftsstabilisierungsfonds offenzulegen. Wenn sie verpflichtet sind, einen länderbezogenen Bericht nach § 138a Absatz 1 der Abgabenordnung zu erstellen, haben sie auch diesen Bericht gegenüber dem Wirtschaftsstabilisierungsfonds offenzulegen. Unternehmen nach Satz 1 haben zu bestätigen, dass Mittel des Wirtschaftsstabilisierungsfonds nicht in nicht kooperative Jurisdiktionen im Sinne der EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke, Anhang I, abfließen. Unternehmen mit Sitz in nicht kooperativen Jurisdiktionen können nicht Empfänger von Stabilisierungsmaßnahmen sein.
+
 (5) Unternehmen müssen dem Wirtschaftsstabilisierungsfonds innerhalb von zwölf Monaten nach Vorlage des Rückzahlungsplans und danach regelmäßig alle zwölf Monate über die Fortschritte bei der Umsetzung des Rückzahlungsplans und die Einhaltung der Voraussetzungen nach den Nummern 71 bis 78 des Befristeten Rahmens für staatliche Beihilfen Bericht erstatten.
 
 (6) Während der Dauer der Stabilisierungsmaßnahme haben Großunternehmen innerhalb von zwölf Monaten ab dem Datum der Beihilfegewährung und danach regelmäßig alle zwölf Monate Informationen über die Verwendung erhaltener Beihilfen zu veröffentlichen. Hierzu gehören Informationen darüber, inwieweit die erhaltenen Beihilfen ihre Tätigkeiten im Einklang mit den EU-Zielen und den Verpflichtungen der Mitgliedstaaten hinsichtlich des ökologischen und des digitalen Wandels, etwa dem EU-Ziel der Klimaneutralität bis 2050, unterstützen.
@@ -167,6 +191,8 @@ Auf Grund des § 20 Absatz 6 Satz 1, des § 21 Absatz 2, des § 22 Absatz 3 und 
 2. Nachweis eines Beitrags zur wirtschaftlichen Leistungsfähigkeit, zur Stabilisierung von Produktionsketten und zur dauerhaften Sicherung von Arbeitsplätzen;
 
 3. Vergütungsbeschränkungen nach Absatz 1 auch für Mitarbeitern der nachgelagerten Führungsebene. Sofern variable Vergütungen gewährt werden, darf von Erfolgszielen und anderen Parametern für erfolgsabhängige Vergütungen nicht nachträglich zu Lasten des Unternehmens abgewichen werden.
+
+Aktuelle Version jeweils abrufbar unter: https://www.consilium.europa.eu/de/policies/eu-list-of-non-cooperative-jurisdictions/
 
 > (+++ § 9 Abs. 1, 3 und 4: Zur Anwendung vgl. § 10 S 2 +++)
 

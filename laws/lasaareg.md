@@ -1,5 +1,4 @@
-# Gesetz zur Einführung von Vorschriften des Lastenausgleichsrechts im
-Saarland
+# Gesetz zur Einführung von Vorschriften des Lastenausgleichsrechts im Saarland
 
 **Abkürzung:** LASaarEG
 **Ausfertigungsdatum:** 1960-07-30
@@ -9,8 +8,61 @@ Saarland
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Grundsätze und
-Begriffsbestimmungen
+| ERSTER ABSCHNITT |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Grundsätze und Begriffsbestimmungen |  |  |  |
+| Grundsatz | § 1 |  |  |  |
+| Ausgleichsleistungen | § 2 |  |  |  |
+| Beiträge der öffentlichen Haushalte an den Bund | § 3 |  |  |  |
+| Begriffsbestimmungen | § 4 |  |  |  |
+| Währungsstichtag | § 5 |  |  |  |
+| ZWEITER ABSCHNITT |  |  |  |  |
+|  | Schadensfeststellung |  |  |  |
+| Nichtberücksichtigung saarländischer Vorauszahlungen | § 6 |  |  |  |
+| Feststellung von Hausratverlusten | § 7 |  |  |  |
+| Schadensberechnung bei Kriegssachschäden an land- und forstwirtschaftlichem Vermögen, Grundvermögen und Betriebsvermögen im Saarland | § 8 |  |  |  |
+| Schadensberechnung bei Sparerschäden | § 9 |  |  |  |
+| Frühere Feststellungen | § 10 |  |  |  |
+| DRITTER ABSCHNITT |  |  |  |  |
+|  | Ausgleichsleistungen |  |  |  |
+|  |  | Erster Titel |  |  |
+|  |  |  | Ergänzende Vorschriften zu den einzelnen Ausgleichsleistungen |  |
+| Kürzung des Grundbetrags der Hauptentschädigung | § 11 |  |  |  |
+| Anrechnung saarländischer Vorauszahlungen auf die Hauptentschädigung | § 12 |  |  |  |
+| Verhältnis von saarländischen Aufbaudarlehen zur Hauptentschädigung | § 13 |  |  |  |
+| Berücksichtigung von Einkünften bei der Kriegsschadenrente | § 14 |  |  |  |
+| Verhältnis der saarländischen Unterhaltshilfe zur Hauptentschädigung | § 15 |  |  |  |
+| Erstattung saarländischer Unterhaltshilfe | § 16 |  |  |  |
+| Verhältnis der Kriegsschadenrente zu saarländischen Aufbaudarlehen | § 17 |  |  |  |
+| Hausratentschädigung | § 18 |  |  |  |
+| Ausgleichsämter | § 19 |  |  |  |
+| Sondervorschriften für die Verwendung von Mitteln | § 20 |  |  |  |
+| Wiederaufnahme von Verfahren über Leistungen nach saarländischen Rechts- oder Verwaltungsvorschriften | § 21 |  |  |  |
+| Erstattung und Verrechnung von Leistungen nach saarländischen Rechts- oder Verwaltungsvorschriften | § 22 |  |  |  |
+| Ausschließung von Ausgleichsleistungen | § 23 |  |  |  |
+| Umrechnung von Franken in Deutsche Mark | § 24 |  |  |  |
+| Ausschluß der Entschädigungsberechtigung nach dem Währungsausgleichsgesetz | § 25 |  |  |  |
+| Anwendung von Vorschriften des Altsparergesetzes | § 26 |  |  |  |
+|  |  | Zweiter Titel |  |  |
+|  |  |  | Übergangsvorschriften |  |
+| Überleitung der saarländischen Unterhaltshilfe | § 27 |  |  |  |
+| Übergangsregelung bei der Kriegsschadenrente | § 28 |  |  |  |
+| Überleitung der Behördenorganisation im Saarland | § 29 |  |  |  |
+| Überleitung anhängiger Verfahren | § 30 |  |  |  |
+| Überleitung saarländischer Mittel auf den Ausgleichsfonds | § 31 |  |  |  |
+| Überleitung nach saarländischem Recht begründeter Verpflichtungen auf den Ausgleichsfonds | § 32 |  |  |  |
+| Verwaltungskosten | § 33 |  |  |  |
+| VIERTER ABSCHNITT |  |  |  |  |
+|  | Sonstige und Schlußvorschriften |  |  |  |
+| Änderung des Lastenausgleichsgesetzes | § 34 |  |  |  |
+| Änderung des Allgemeinen Kriegsfolgengesetzes | § 35 |  |  |  |
+| Änderung des Länderfinanzausgleichsgesetzes 1958 | § 36 |  |  |  |
+| Erlaß von Rechtsverordnungen | § 37 |  |  |  |
+| Aufhebung von Rechts- und Verwaltungsvorschriften | § 38 |  |  |  |
+| Anwendung in Berlin | § 39 |  |  |  |
+| Inkrafttreten | § 40 |  |  |  |
+
+## Erster Abschnitt: Grundsätze und Begriffsbestimmungen
 
 ### § 1 — Grundsatz
 
@@ -21,6 +73,8 @@ Begriffsbestimmungen
 2. des Feststellungsgesetzes in der Fassung vom 14. August 1952 (BGBl. I S. 534),
 
 3. des Gesetzes über einen Währungsausgleich für Sparguthaben Vertriebener in der Fassung vom 14. August 1952 (BGBl. I S. 546)
+
+jeweils in der Fassung der dazu ergangenen Änderungsgesetze gelten, soweit sich nicht aus diesem Gesetz etwas anderes ergibt, auch im Saarland. Das Altsparergesetz in der Fassung vom 1. April 1959 (BGBl. I S. 169) gilt im Saarland nach Maßgabe des § 26.
 
 (2) Soweit Vorschriften des Dritten Teils des Lastenausgleichsgesetzes und Vorschriften der in Absatz 1 Nr. 2 und 3 bezeichneten Gesetze auf den Geltungsbereich des Grundgesetzes bezogen sind, umfaßt diese Bezugnahme auch das Saarland.
 
@@ -48,8 +102,7 @@ Als Ausgleichsleistungen werden gewährt:
 
 9. Entschädigung nach dem Altsparergesetz nach Maßgabe des § 26.
 
-### § 3 — Beiträge der öffentlichen Haushalte
-an den Bund
+### § 3 — Beiträge der öffentlichen Haushalte an den Bund
 
 (1) Das Saarland leistet an den Ausgleichsfonds bis zum 31. Dezember 1979 einen jährlichen Zuschuß in Höhe von 25 vom Hundert seines Aufkommens an Vermögensteuer im jeweiligen Rechnungsjahr.
 
@@ -57,7 +110,9 @@ an den Bund
 
 (3) Der Ausgleichsfonds leistet einmalig
 
-a) an das Saarland einen Betrag von neunzig Millionen Deutsche Mark in drei Raten am 25. August und 25. November 1971 sowie am 25. Mai 1972,
+a) an das Saarland einen Betrag von neunzig Millionen Deutsche Mark in drei Raten
+
+am 25. August und 25. November 1971 sowie am 25. Mai 1972,
 
 b) an den Bund einen Betrag von zwei Millionen Deutsche Mark.
 
@@ -81,8 +136,7 @@ Soweit in Vorschriften des Lastenausgleichsgesetzes und des Feststellungsgesetze
 
 ## Zweiter Abschnitt: Schadensfeststellung
 
-### § 6 — Nichtberücksichtigung saarländischer
-Vorauszahlungen
+### § 6 — Nichtberücksichtigung saarländischer Vorauszahlungen
 
 § 8 Abs. 2 Nr. 4 des Feststellungsgesetzes gilt nicht für Entschädigungszahlungen, die auf Grund saarländischer Rechts- oder Verwaltungsvorschriften gewährt worden sind.
 
@@ -96,9 +150,7 @@ Kriegssachschäden an Hausrat, die bis zum 31. Juli 1945 im Saarland entstanden 
 
 3. bei Erben, die nach saarländischen Rechts- oder Verwaltungsvorschriften zum Empfang von Vorauszahlungen für Hausratschäden nicht berechtigt waren.
 
-### § 8 — Schadensberechnung bei Kriegssachschäden
-an land- und forstwirtschaftlichem Vermögen,
-Grundvermögen und Betriebsvermögen im Saarland
+### § 8 — Schadensberechnung bei Kriegssachschäden an land- und forstwirtschaftlichem Vermögen, Grundvermögen und Betriebsvermögen im Saarland
 
 (1) Bei der Berechnung von Kriegssachschäden an land- und forstwirtschaftlichem Vermögen und an Grundvermögen im Saarland nach § 13 Abs. 1 des Feststellungsgesetzes tritt an die Stelle des für den Währungsstichtag geltenden Einheitswertes der Reichsmarkbetrag, der dem für den 20. November 1947 geltenden Einheitswert zugrunde liegt. Durch Rechtsverordnung kann bestimmt werden, daß statt des Einheitswertes ein Sonderwert zugrunde zu legen ist, soweit dies wegen der vom übrigen Geltungsbereich des Grundgesetzes abweichenden Durchführung der Wertfortschreibung im Saarland zur Vermeidung von Härten erforderlich ist.
 
@@ -106,7 +158,15 @@ Grundvermögen und Betriebsvermögen im Saarland
 
 1. Betriebsgrundstücke sind mit dem nach Absatz 1 für den 20. November 1947 sich ergebenden Wert anzusetzen, Gewerbeberechtigungen mit dem Wert, der sich in entsprechender Anwendung des Absatzes 1 Satz 1 für den 20. November 1947 ergibt.
 
-2. Die Wertansätze für die übrigen Wirtschaftsgüter sind umzurechnena)für Bargeld, für Forderungen und Verbindlichkeiten sowie für Posten, die der Rechnungsabgrenzung dienen, im Verhältnis von 60 Franken zu einer Reichsmark, b)für Gegenstände des Vorratsvermögens im Verhältnis von 40 Franken zu einer Reichsmark, c)für Gegenstände des Anlagevermögens im Verhältnis von 80 Franken zu einer Reichsmark. für Bargeld, für Forderungen und Verbindlichkeiten sowie für Posten, die der Rechnungsabgrenzung dienen, im Verhältnis von 60 Franken zu einer Reichsmark, für Gegenstände des Vorratsvermögens im Verhältnis von 40 Franken zu einer Reichsmark, für Gegenstände des Anlagevermögens im Verhältnis von 80 Franken zu einer Reichsmark.
+2. Die Wertansätze für die übrigen Wirtschaftsgüter sind umzurechnen
+
+a) für Bargeld, für Forderungen und Verbindlichkeiten sowie für Posten, die der Rechnungsabgrenzung dienen, im Verhältnis von 60 Franken zu einer Reichsmark,
+
+b) für Gegenstände des Vorratsvermögens im Verhältnis von 40 Franken zu einer Reichsmark,
+
+c) für Gegenstände des Anlagevermögens im Verhältnis von 80 Franken zu einer Reichsmark.
+
+§ 13 Abs. 6 Nr. 1 des Feststellungsgesetzes findet keine Anwendung. Der Endvergleichswert ist jedoch auf Antrag um den Betrag zu kürzen, um den die veranlagte Währungsbereicherungsteuer den dafür bei der Einheitswertfeststellung abgezogenen Betrag übersteigt. Dieser Betrag ist nach Nummer 2 Buchstabe a umzurechnen.
 
 ### § 9 — Schadensberechnung bei Sparerschäden
 
@@ -122,15 +182,13 @@ Grundvermögen und Betriebsvermögen im Saarland
 
 § 42 des Feststellungsgesetzes findet auch auf die Feststellungen Anwendung, die auf Grund saarländischer Rechts- oder Verwaltungsvorschriften getroffen worden sind.
 
-## Erster Titel: Ergänzende Vorschriften zu den
-einzelnen Ausgleichsleistungen
+## Erster Titel: Ergänzende Vorschriften zu den einzelnen Ausgleichsleistungen
 
 ### § 11 — Kürzung des Grundbetrags der Hauptentschädigung
 
 Die Ermächtigung in § 249 Abs. 5 Nr. 1 des Lastenausgleichsgesetzes gilt auch für die Bestimmungen über die Berechnung des im Saarland belegenen Vermögens.
 
-### § 12 — Anrechnung saarländischer Vorauszahlungen
-auf die Hauptentschädigung
+### § 12 — Anrechnung saarländischer Vorauszahlungen auf die Hauptentschädigung
 
 (1) Auf den Anspruch auf Hauptentschädigung (§ 251 Abs. 1 des Lastenausgleichsgesetzes) sind die Vorauszahlungen anzurechnen, die auf Grund saarländischer Rechts- und Verwaltungsvorschriften für Schäden im Sinne des Feststellungsgesetzes gewährt worden sind oder werden. Das gilt nicht für Vorauszahlungen für Hausratverluste.
 
@@ -142,8 +200,7 @@ auf die Hauptentschädigung
 
 3. In Erbfällen kann der Grundsatz des § 18 Abs. 1 zweiter Halbsatz angewandt und bestimmt werden, daß Vorauszahlungen auch auf mehrere Hauptentschädigungsansprüche eines Berechtigten aus eigenen Schäden oder Schäden von Erblassern anzurechnen sind.
 
-### § 13 — Verhältnis von saarländischen Aufbaudarlehen
-zur Hauptentschädigung
+### § 13 — Verhältnis von saarländischen Aufbaudarlehen zur Hauptentschädigung
 
 Nach Maßgabe des § 258 des Lastenausgleichsgesetzes werden auf den Anspruch auf Hauptentschädigung auch Darlehen angerechnet, die nach den folgenden saarländischen Verwaltungsvorschriften einschließlich der dazu ergangenen ergänzenden Bestimmungen gewährt worden sind:
 
@@ -153,13 +210,11 @@ Nach Maßgabe des § 258 des Lastenausgleichsgesetzes werden auf den Anspruch au
 
 3. Richtlinien über die Gewährung von staatlichen Mitteln an Saarländische Binnenschiffer vom 14. August 1957 (Amtsblatt des Saarlandes S. 1214).
 
-### § 14 — Berücksichtigung von Einkünften
-bei der Kriegsschadenrente
+### § 14 — Berücksichtigung von Einkünften bei der Kriegsschadenrente
 
 Soweit in § 267 Abs. 2 des Lastenausgleichsgesetzes auf das Bundesversorgungsgesetz Bezug genommen ist, umfaßt diese Bezugnahme auch die im Saarland geltenden entsprechenden Vorschriften. Bei der Anwendung des § 267 Abs. 2 Nr. 2 Buchstaben a und e des Lastenausgleichsgesetzes auf Renten nach saarländischem Recht ist von den Sätzen der Grundrente oder Elternrente auszugehen, die sich nach dem Bundesversorgungsgesetz ergeben würden.
 
-### § 15 — Verhältnis der saarländischen Unterhaltshilfe
-zur Hauptentschädigung
+### § 15 — Verhältnis der saarländischen Unterhaltshilfe zur Hauptentschädigung
 
 Bei Anwendung des § 278a des Lastenausgleichsgesetzes werden die nach dem saarländischen Unterhaltshilfe-Gesetz für Zeiträume bis zum Inkrafttreten dieses Gesetzes geleisteten Zahlungen ohne Mietbeihilfe mit 30 vom Hundert auf den Grundbetrag der Hauptentschädigung angerechnet.
 
@@ -167,8 +222,7 @@ Bei Anwendung des § 278a des Lastenausgleichsgesetzes werden die nach dem saarl
 
 § 290 des Lastenausgleichsgesetzes ist auch auf Unterhaltshilfe nach dem saarländischen Unterhaltshilfe-Gesetz anzuwenden.
 
-### § 17 — Verhältnis der Kriegsschadenrente
-zu saarländischen Aufbaudarlehen
+### § 17 — Verhältnis der Kriegsschadenrente zu saarländischen Aufbaudarlehen
 
 § 291 des Lastenausgleichsgesetzes gilt auch für Darlehen im Sinne des § 13.
 
@@ -182,8 +236,7 @@ zu saarländischen Aufbaudarlehen
 
 Abweichend von § 308 Abs. 1 des Lastenausgleichsgesetzes kann im Saarland für mehrere Landkreise oder Stadt- und Landkreise ein Ausgleichsamt eingerichtet werden. In diesem Falle gilt § 310 Abs. 3 Halbsatz 2 des Lastenausgleichsgesetzes entsprechend.
 
-### § 20 — Sondervorschriften für die Verwendung
-von Mitteln
+### § 20 — Sondervorschriften für die Verwendung von Mitteln
 
 (1) Die für die Gewährung von Aufbaudarlehen im Saarland bereitzustellenden Mittel bleiben bei den in § 323 Abs. 1 des Lastenausgleichsgesetzes bestimmten Höchstbeträgen außer Ansatz.
 
@@ -191,13 +244,11 @@ von Mitteln
 
 (3) Für die Gewährung von Arbeitsplatzdarlehen im Saarland können Mittel bis zum Ablauf des Rechnungsjahres 1965 bereitgestellt werden.
 
-### § 21 — Wiederaufnahme von Verfahren über Leistungen
-nach saarländischen Rechts- oder Verwaltungsvorschriften
+### § 21 — Wiederaufnahme von Verfahren über Leistungen nach saarländischen Rechts- oder Verwaltungsvorschriften
 
 §§ 342 und 343 Abs. 4 des Lastenausgleichsgesetzes sind auch auf Verfahren über Leistungen anzuwenden, die nach saarländischen Rechts- oder Verwaltungsvorschriften gewährt worden und den Ausgleichsleistungen vergleichbar sind.
 
-### § 22 — Erstattung und Verrechnung von Leistungen nach
-saarländischen Rechts- oder Verwaltungsvorschriften
+### § 22 — Erstattung und Verrechnung von Leistungen nach saarländischen Rechts- oder Verwaltungsvorschriften
 
 § 350a des Lastenausgleichsgesetzes ist auch auf die nach saarländischen Rechts- oder Verwaltungsvorschriften gewährten Leistungen anzuwenden, die den Ausgleichsleistungen vergleichbar sind.
 
@@ -209,8 +260,7 @@ Bei Anwendung des § 360 des Lastenausgleichsgesetzes gelten als Ausgleichsleist
 
 Bei der Anwendung der §§ 12, 15, 16, 18 Abs. 1 und des § 22 sind Zahlungen in Franken mit dem aus der Anlage ersichtlichen, am Tage der jeweiligen Zahlung geltenden Umrechnungssatz in Deutsche Mark umzurechnen. Bei Anrechnung von Darlehen im Sinne des § 13 auf die Hauptentschädigung sind Zahlungen in Franken im Verhältnis von 0,8507 Deutsche Mark für 100 Franken umzurechnen.
 
-### § 25 — Ausschluß der Entschädigungsberechtigung
-nach dem Währungsausgleichsgesetz
+### § 25 — Ausschluß der Entschädigungsberechtigung nach dem Währungsausgleichsgesetz
 
 Bei Anwendung des § 1 Abs. 4 des Währungsausgleichsgesetzes wird Entschädigung auch aus solchen Spareinlagen nicht gewährt, die im Saarland auf Franken umgestellt worden sind oder umstellungsfähig waren.
 
@@ -221,6 +271,8 @@ Die Vorschriften des Altsparergesetzes gelten im Saarland, soweit sie sich bezie
 1. nach dem Gesetz über die Umwandlung von Reichsmarkguthaben im Saarland vom 15. April 1961 (BGBl. I S. 441) in Deutsche Mark umgewandelte Spareinlagen im Sinne des § 2 Abs. 1 Nr. 1 des Altsparergesetzes und nach § 2a des Altsparergesetzes gleichgestellte Geldeinlagen,
 
 2. ablösbare Kapitalansprüche im Sinne des § 2b Abs. 1 Nr. 1 des Altsparergesetzes, soweit Kreditinstitute im Saarland als Anmeldestellen im Sinne des § 42 Abs. 1 des Allgemeinen Kriegsfolgengesetzes tätig werden.
+
+Im Falle des § 2b Abs. 2 Satz 2 des Altsparergesetzes gelten dessen Vorschriften im Saarland auch dann, wenn Kreditinstitute im Saarland die ablösbaren Kapitalansprüche am 20. Juni 1948 verwahrt oder verwaltet haben.
 
 ## Zweiter Titel: Übergangsvorschriften
 
@@ -258,21 +310,21 @@ Die Vorschriften des Altsparergesetzes gelten im Saarland, soweit sie sich bezie
 
 3. Die bei dem Oberverwaltungsgericht anhängigen Rechtsbeschwerden werden als Anfechtungsklagen nach dem Lastenausgleichsgesetz auf das Verwaltungsgericht übergeleitet. Dies gilt auch für Rechtsbeschwerden, die nach dem Inkrafttreten dieses Gesetzes eingelegt werden, sofern die angefochtene Entscheidung des Beschwerdeausschusses bereits vor diesem Zeitpunkt ergangen ist.
 
+Für das weitere Verfahren gelten die Vorschriften des Lastenausgleichsgesetzes.
+
 (2) Die bei Inkrafttreten dieses Gesetzes nach saarländischen Rechts- oder Verwaltungsvorschriften anhängigen oder nach diesem Zeitpunkt noch anhängig werdenden Beweissicherungsverfahren für Hausratverluste und Verfahren über die Gewährung von Vorauszahlungen für Hausratverluste werden nach den bis zum Inkrafttreten dieses Gesetzes geltenden saarländischen Rechts- oder Verwaltungsvorschriften durchgeführt; die Vertreter der Interessen des Ausgleichsfonds sind nach Maßgabe des § 322 des Lastenausgleichsgesetzes an den Verfahren beteiligt. Vom 1. Juni 1963 ab gilt Satz 1 erster Halbsatz nur noch für das Verfahren vor dem Ausgleichsamt; für das weitere Verfahren gelten die Vorschriften des Lastenausgleichsgesetzes. Am 1. Juni 1963 anhängige Vorverfahren werden auf die Beschwerdeausschüsse nach dem Lastenausgleichsgesetz übergeleitet; dies gilt auch für Rechtsbehelfe im Vorverfahren, die nach dem 1. Juni 1963 eingelegt werden, sofern der angefochtene Bescheid vor diesem Zeitpunkt ergangen ist.
 
 (3) Die bei Inkrafttreten dieses Gesetzes nach saarländischen Rechts- oder Verwaltungsvorschriften bei den Feststellungsbehörden anhängigen Beweissicherungsverfahren und Verfahren über die Gewährung von Vorauszahlungen für Verluste an anderen Wirtschaftsgütern als Hausrat werden nach entsprechender Antragstellung als Verfahren über Schadensfeststellung und Zuerkennung der Hauptentschädigung weitergeführt. Die bei den Verwaltungsgerichten anhängigen Verfahren im Sinne des Satzes 1 werden eingestellt; Gerichtskosten werden nicht erhoben, außergerichtliche Kosten gegeneinander aufgehoben.
 
 (4) Die bei Inkrafttreten dieses Gesetzes anhängigen Verfahren über Darlehen im Sinne des § 13 werden nach entsprechender Antragstellung als Verfahren über Aufbaudarlehen weitergeführt.
 
-### § 31 — Überleitung saarländischer Mittel auf den
-Ausgleichsfonds
+### § 31 — Überleitung saarländischer Mittel auf den Ausgleichsfonds
 
 (1) Soweit die Mittel, die dem Saarland aus der Gemeinschaftshilfeabgabe zufließen, bis zum 31. Dezember 1959 noch nicht für Zwecke der Kriegsschädenregelung ausgegeben waren, sind sie dem Ausgleichsfonds zuzuführen; dies gilt auch für die Beträge, die aus der Gemeinschaftshilfeabgabe nach diesem Zeitpunkt aufgekommen sind oder aufkommen.
 
 (2) Die Ansprüche aus den nach saarländischen Rechts- oder Verwaltungsvorschriften gewährten Darlehen im Sinne des § 13 sowie Rückforderungsansprüche aus Leistungen, die aus Mitteln der Gemeinschaftshilfeabgabe gewährt worden sind, gehen mit Wirkung vom 1. Januar 1960 ab auf den Ausgleichsfonds über.
 
-### § 32 — Überleitung nach saarländischem Recht begründeter
-Verpflichtungen auf den Ausgleichsfonds
+### § 32 — Überleitung nach saarländischem Recht begründeter Verpflichtungen auf den Ausgleichsfonds
 
 (1) Ansprüche auf Unterhaltshilfe nach dem saarländischen Unterhaltshilfe-Gesetz werden vom 1. Januar 1960 ab aus dem Ausgleichsfonds erfüllt.
 
@@ -282,9 +334,13 @@ Verpflichtungen auf den Ausgleichsfonds
 
 2. bis zum Inkrafttreten dieses Gesetzes durch Bescheid begründete Ansprüche auf andere Leistungen aus Mitteln der Gemeinschaftshilfeabgabe; bei Bescheiden, die nach dem 31. Dezember 1959 ergangen sind, gilt dies jedoch nur insoweit, als sie den Leistungen des Lastenausgleichsgesetzes entsprechen.
 
+Die Abwicklung der hiernach nicht vom Ausgleichsfonds zu übernehmenden Leistungen bestimmt das Landesrecht.
+
 (3)
 
 ### § 33 — Verwaltungskosten
+
+§ 351 Abs. 3 Satz 1 des Lastenausgleichsgesetzes ist auch auf Reisekostenvergütungen und auf Kosten für die Beschaffung von Schulungsmaterial anzuwenden, die vor dem Inkrafttreten dieses Gesetzes im Saarland durch die vorbereitende Schulung der künftigen Bediensteten der Ausgleichsbehörden entstanden sind.
 
 > § 33 Kursivdruck: § 351 LAG jetzt idF d. Art. 2 Abs. 2 G v. 30.8.1971 I 1426
 
@@ -327,3 +383,20 @@ Dieses Gesetz gilt nach Maßgabe des § 12 Abs. 1 und des § 13 Abs. 1 des Dritt
 Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.
 
 ### Anlage — (zu § 24)
+
+Fundstelle des Originaltextes: BGBl. I 1960, 646
+
+| Zahlungszeitraum | Umrechnungssatz für 100 Franken |
+| --- | --- |
+| 21. Juni 1948 bis 31. Dezember 1948 | 1,27 Deutsche Mark |
+| 1. Januar 1949 bis 18. September 1949 | 1,23 Deutsche Mark |
+| 19. September 1949 bis 31. Dezember 1952 | 1,20 Deutsche Mark |
+| 1. Januar 1953 bis 31. Dezember 1953 | 1,1965 Deutsche Mark |
+| 1. Januar 1954 bis 31. Dezember 1954 | 1,1956 Deutsche Mark |
+| 1. Januar 1955 bis 31. Dezember 1955 | 1,2003 Deutsche Mark |
+| 1. Januar 1956 bis 31. Dezember 1956 | 1,1913 Deutsche Mark |
+| 1. Januar 1957 bis 11. August 1957 | 1,1911 Deutsche Mark |
+| 12. August 1957 bis 31. Dezember 1957 | 0,9971 Deutsche Mark |
+| 1. Januar 1958 bis 24. Dezember 1958 | 0,9949 Deutsche Mark |
+| 25. Dezember 1958 bis 31. Dezember 1958 | 0,8522 Deutsche Mark |
+| ab 1. Januar 1959 | 0,8526 Deutsche Mark |

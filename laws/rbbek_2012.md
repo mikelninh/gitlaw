@@ -26,3 +26,5 @@ Als Regelbedarfe nach § 20 Absatz 2 bis 4 sowie nach § 23 Nummer 1 des Zweiten
 7. für Leistungsberechtigte im 15. Lebensjahr monatlich 287 Euro (§ 23 Nummer 1 dritte Alternative in Verbindung mit § 77 Absatz 4 Nummer 4 SGB II).
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

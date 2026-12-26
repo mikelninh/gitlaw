@@ -10,8 +10,7 @@
 
 Auf Grund des § 1 Abs. 4 in Verbindung mit § 72 Abs. 2 des Soldatengesetzes vom 19. März 1956 (Bundesgesetzbl. I S. 114) wird verordnet:
 
-## I.: Vorgesetztenverhältnis auf Grund der
-Dienststellung
+## I.: Vorgesetztenverhältnis auf Grund der Dienststellung
 
 ### § 1 — Unmittelbare Vorgesetzte
 
@@ -27,8 +26,7 @@ Ein Soldat, dem nach seiner Dienststellung die Leitung des Fachdiensts von Solda
 
 Ein Soldat, dem nach seiner Dienststellung ein besonderer Aufgabenbereich zugewiesen ist, hat im Dienst die Befugnis, anderen Soldaten Befehle zu erteilen, die zur Erfüllung seiner Aufgaben notwendig sind. Wenn sich dies aus seinem Aufgabenbereich ergibt, hat er Befehlsbefugnis auch gegenüber Soldaten, die sich nicht im Dienst befinden.
 
-## II.: Vorgesetztenverhältnis auf Grund des
-Dienstgrads
+## II.: Vorgesetztenverhältnis auf Grund des Dienstgrads
 
 ### § 4
 
@@ -40,12 +38,13 @@ Dienstgrads
 
 3. den Stabsunteroffizieren und den Unteroffizieren gegenüber allen Mannschaften.
 
+An Bord von Schiffen haben die Angehörigen der Besatzung und deren unmittelbare Vorgesetzte in und außer Dienst Befehlsbefugnis nach Satz 1 auch gegenüber Soldaten, die sich nicht im Dienst befinden oder nicht zu bestimmtem Dienst eingeteilt sind, und gegenüber Soldaten, die nicht zur Besatzung gehören.
+
 (2) In Stäben und anderen militärischen Dienststellen gilt Absatz 1 Satz 1 entsprechend, jedoch kann der Kommandeur oder der Leiter der Dienststelle die Befehlsbefugnis auf Untergliederungen des Stabes oder der Dienststelle beschränken.
 
 (3) Innerhalb umschlossener militärischer Anlagen können Soldaten einer höheren Dienstgradgruppe den Soldaten einer niedrigeren Dienstgradgruppe in und außer Dienst Befehle erteilen.
 
-## III.: Vorgesetztenverhältnis auf Grund besonderer
-Anordnung
+## III.: Vorgesetztenverhältnis auf Grund besonderer Anordnung
 
 ### § 5
 
@@ -53,8 +52,7 @@ Anordnung
 
 (2) Durch die Anordnung der Unterstellung, die den Untergebenen dienstlich bekanntzugeben ist, erhält der Soldat die Befugnis, den unterstellten Soldaten Befehle zu erteilen, die zur Erfüllung seiner Aufgabe notwendig sind.
 
-## IV.: Vorgesetztenverhältnis auf Grund eigener
-Erklärung
+## IV.: Vorgesetztenverhältnis auf Grund eigener Erklärung
 
 ### § 6
 
@@ -77,3 +75,5 @@ Erklärung
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verteidigung

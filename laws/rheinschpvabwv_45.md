@@ -2,7 +2,7 @@
 
 **Abkürzung:** RheinSchPVAbwV 45
 **Ausfertigungsdatum:** 2024-07-16
-**Stand:** Die V tritt gem. § 4 dieser V mit Ablauf d. 30.11.2027 außer Kraft
+**Hinweis:** Die V tritt gem. § 4 dieser V mit Ablauf d. 30.11.2027 außer Kraft
 
 ---
 
@@ -32,19 +32,37 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 Diese Verordnung tritt am 1. Dezember 2024 in Kraft und mit Ablauf des 30. November 2027 außer Kraft.
 
-### Anhang 1 — (zu § 1 Satz 1)
+### Anhang 1 — (zu § 1 Satz 1) Abweichung zur Rheinschifffahrtspolizeiverordnung (RheinSchPV)
+
+(Fundstelle: BGBl. 2024 II Nr. 280, S. 3)
+
+I. Inhaltsübersicht
+
+• Inland AIS und Inland ECDIS Geräte (§ 4.07 Nummer 3 Satz 3)
+
+II. Vorübergehende Regelungen
 
 § 4.07 Nummer 3 der Rheinschifffahrtspolizeiverordnung ist in der folgenden Fassung anzuwenden:
 
 „3. Fahrzeuge, die mit einem Inland AIS Gerät ausgerüstet sein müssen, ausgenommen Fähren, müssen zusätzlich mit einem Inland ECDIS Gerät im Informationsmodus oder einem vergleichbaren Gerät zur Anzeige elektronischer Binnenschifffahrtskarten, das mit dem Inland AIS Gerät verbunden sein muss, ausgestattet sein und dieses zusammen mit einer aktuellen elektronischen Binnenschifffahrtskarte nutzen. Das Inland ECDIS Gerät im Informationsmodus muss den Bestimmungen von Teil I des ES-RIS entsprechen. Das vergleichbare Gerät zur Anzeige elektronischer Karten und die elektronische Binnenschifffahrtskarte müssen den Mindestanforderungen an Geräte zur Anzeige elektronischer Binnenschifffahrtskarten zur Nutzung von Inland AIS-Daten an Bord von Fahrzeugen (Anhang 3 der Fünfundvierzigsten Verordnung zur vorübergehenden Abweichung von der Rheinschifffahrtspolizeiverordnung) entsprechen.“
 
-### Anhang 2 — (zu § 1 Satz 2)
+Wiederholung ohne Änderungen
+
+### Anhang 2 — (zu § 1 Satz 2) Beschluss der Zentralkommission für die Rheinschifffahrt
+
+(Fundstelle: BGBl. 2024 II Nr. 280, S. 3)
 
 Beschluss vom 13. Juni 2024 (2024-I-10) über die Verlängerung einer Anordnung vorübergehender Art zu § 4.07 Nummer 3 der Rheinschifffahrtspolizeiverordnung.
 
-### Anhang 3 — (zu § 1 und Angang 1)
+### Anhang 3 — (zu § 1 und Angang 1) Mindestanforderungen an Geräte zur Anzeige elektronischer Binnenschifffahrtskarten zur Nutzung von Inland AIS-Daten an Bord von Fahrzeugen
+
+(Fundstelle: BGBl. 2024 II Nr. 280, S. 4 - 5)
+
+Vorwort
 
 Die ZKR hat mit Beschluss 2013-II-16 eine Ausrüstungs- und Nutzungsverpflichtung von Inland AIS auf dem Rhein ab dem 1. Dezember 2014 eingeführt.
+
+Zeitgleich mit der Einführung von Inland AIS wurde die verpflichtende Nutzung von Inland ECDIS Geräten im Informationsmodus oder einem vergleichbaren Gerät zur Anzeige elektronischer Binnenschifffahrtskarten auf Fahrzeugen festgeschrieben. Das Inland AIS Gerät ist mit dem Inland ECDIS Gerät im Informationsmodus oder dem vergleichbaren Kartenanzeigegerät zu verbinden und es ist eine aktuelle elektronische Binnenschifffahrtskarte zu nutzen.
 
 In vorliegendem Dokument werden die Mindestanforderungen an vergleichbare elektronische Geräte zur Anzeigeelektronischer Binnenschifffahrtskarten zur Nutzung von Inland AIS-Daten festgelegt.
 
@@ -64,6 +82,8 @@ Hinweis:
 
 Der ES-RIS ist der Europäische Standard für Binnenschifffahrtsinformationsdienste gemäß § 1.01 Buchstabe ai der Rheinschifffahrtspolizeiverordnung. Bei der Anwendung des ES-RIS ist unter Mitgliedstaat ein Rheinuferstaat oder Belgien zu verstehen.
 
+1. Mindestanforderungen und Empfehlungen an die verwendeten elektronischen Binnenschifffahrtskarten
+
 Mindestanforderungen:
 
 – Die elektronischen Binnenschifffahrtskarten müssen eine präzise Darstellung der Umrisse des Flusses und der Fahrrinne wiedergeben und auf den amtlichen elektronischen Binnenschifffahrtskarten basieren.
@@ -73,6 +93,8 @@ Mindestanforderungen:
 Empfehlung:
 
 – Die neuesten amtlichen ENCs sollten verwendet werden.
+
+2. Mindestanforderungen und Empfehlungen für die Geräte zur Anzeige elektronischer Binnenschifffahrtskarten
 
 Mindestanforderungen:
 
@@ -90,6 +112,8 @@ Empfehlungen:
 
 __________
 
+3. Mindestanforderungen und Empfehlungen für die Software zur Anzeige elektronischer Binnenschifffahrtskarten
+
 Mindestanforderungen:
 
 – Die Software muss auf der elektronischen Binnenschifffahrtskarte die korrekte und aktuelle Position des eigenen Fahrzeugs anzeigen.
@@ -103,3 +127,9 @@ Empfehlungen:
 – Die Software zur Anzeige der elektronischen Binnenschifffahrtskarte sollte den Anforderungen des in Teil I des ES-RIS aufgeführten Inland ECDIS Standards im Navigationsmodus entsprechen.
 
 – Wenn keine Vorausrichtung verfügbar ist, sollte die Software zur Anzeige elektronischer Binnenschifffahrtskarten diese so orientieren, dass das Fahrzeug der Wasserstraßenachse folgt.
+
+Ausgenommen sind Fähren.
+
+Der Inland ECDIS Standard unterscheidet zwischen dem Informationsmodus und dem Navigationsmodus. Informationsmodus bedeutet die Verwendung des Inland ECDIS nur für Informationszwecke ohne überlagertes Radarbild, Navigationsmodus bedeutet die Verwendung von Inland ECDIS beim Steuern des Fahrzeugs mit überlagertem Radarbild.
+
+ENCs: elektronische Binnenschifffahrtskarten

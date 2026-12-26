@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung der zentralen Archivierung von Unterlagen aus
-dem Bereich des Lastenausgleichs
+# Verordnung zur Durchführung der zentralen Archivierung von Unterlagen aus dem Bereich des Lastenausgleichs
 
 **Abkürzung:** LAArchV
 **Ausfertigungsdatum:** 1988-02-19
@@ -98,6 +97,8 @@ Aus den nachstehend aufgeführten Bereichen des Lastenausgleichs, insbesondere d
 
 20. Reparationsschädengesetz (soweit nicht von § 3 Abs. 1 erfaßt).
 
+Dabei ist neben der Arbeitsweise der Ausgleichsverwaltung insbesondere die wirtschaftliche und gesellschaftliche Eingliederung des begünstigten Personenkreises darzustellen.
+
 ### § 6
 
 (1) Die Ausgleichsämter haben vor Abgabe der in § 3 Abs. 1 bezeichneten Akten einen Vordruck nach Anlage 1 zu dieser Verordnung in zweifacher Ausfertigung auszufüllen. Die erste Ausfertigung ist dem Lastenausgleichsarchiv gesondert zu übersenden, die zweite Ausfertigung ist der jeweiligen Akte beizuheften.
@@ -118,8 +119,24 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
 
+Der Bundesminister des Innern
+
 ### Anlage 1 — (zu § 6 Abs. 1)
 
-### Anlage 2 — (zu § 6 Abs. 2)
+(Fundstelle: BGBl. I 1988, 163)
 
-### Anlage 3 — (zu § 6 Abs. 2)
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 2 — (zu § 6 Abs. 2) Abgabeliste für negativ beschiedene oder sonstwie abgeschlossene FG-Akten
+
+Fundstelle des Originaltextes: BGBl. I 1988, 164
+
+| Lfd. Nr. | Aktenzeichen | Lfd. Nr. | Aktenzeichen | Lfd. Nr. | Aktenzeichen |
+| --- | --- | --- | --- | --- | --- |
+
+### Anlage 3 — (zu § 6 Abs. 2) Abgabeliste für Sachakten
+
+Fundstelle des Originaltextes: BGBl. I 1988, 165
+
+| Lfd. Nr. | Archiv-Signatur | Aktenzeichen | Aktenbetreff | Bd.-Nr. | Zeitraum |
+| --- | --- | --- | --- | --- | --- |

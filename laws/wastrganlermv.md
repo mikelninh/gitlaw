@@ -1,6 +1,4 @@
-# Verordnung zur Übertragung der Ermächtigung zum Erlaß von
-Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des
-Betriebs von Anlagen
+# Verordnung zur Übertragung der Ermächtigung zum Erlaß von Rechtsverordnungen nach dem Bundeswasserstraßengesetz über die Regelung des Betriebs von Anlagen
 
 **Abkürzung:** WaStrGAnlErmV
 **Ausfertigungsdatum:** 1970-03-31
@@ -21,3 +19,5 @@ Die Generaldirektion Wasserstraßen und Schifffahrt wird ermächtigt, Rechtsvero
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

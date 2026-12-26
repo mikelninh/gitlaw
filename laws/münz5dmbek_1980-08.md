@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Kölner Dom)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Kölner Dom)
 
 **Abkürzung:** Münz5DMBek 1980-08
 **Ausfertigungsdatum:** 1980-08-27
@@ -16,7 +15,17 @@ Deutschen Mark (Gedenkmünze Kölner Dom)
 
 (4) Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden glatten Randstab umgeben.
 
+(5) Die Bildseite zeigt die Turmfassade des Kölner Doms. Die Umschrift lautet:
+
+"DER KÖLNER DOM . 100 JAHRE VOLLENDET . 1880 1980".
+
+(6) Die Wertseite trägt einen Adler und die Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND . 5 DEUTSCHE MARK 1980".
+
 (7) Das Münzzeichen "F" der Staatlichen Münze Stuttgart befindet sich rechts unten zwischen dem Wort "MARK" und der Jahreszahl "1980".
+
+(8) Der glatte Münzrand enthält die vertiefte Inschrift: "ZEUGNIS DES GLAUBENS - ZEICHEN DER EINHEIT".
 
 (9) Zwischen Ende und Anfang der Randschrift ist ein kleiner Stern eingeprägt.
 
@@ -26,4 +35,10 @@ Deutschen Mark (Gedenkmünze Kölner Dom)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1980, 1683

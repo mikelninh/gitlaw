@@ -3,6 +3,7 @@
 **Abkürzung:** EUBeitrVtrG
 **Ausfertigungsdatum:** 1994-09-02
 **Stand:** Geändert durch Art. 29 V v. 19.6.2020 I 1328
+**Hinweis:** Vertrag in Kraft gem. Bek. v. 30.8.1996 II 1486 mWv 1.1.1995
 
 ---
 

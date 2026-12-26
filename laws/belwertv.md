@@ -50,6 +50,8 @@ Gegenstand der Beleihungswertermittlung ist das Grundstück, grundstücksgleiche
 
 3. das Ergebnis der Plausibilitätsprüfung dokumentiert wird.
 
+Gutachten, die vom Darlehensnehmer vorgelegt oder in Auftrag gegeben worden sind, dürfen nicht zugrunde gelegt werden.
+
 (3) Das Gutachten muss zur Objekt- und Standortqualität, zum regionalen Immobilienmarkt, zu den rechtlichen und tatsächlichen Objekteigenschaften und zur Beleihungsfähigkeit des Objekts, seiner Verwertbarkeit und Vermietbarkeit Stellung nehmen. Das Gutachten hat sich auch damit auseinander zu setzen, ob für die begutachtete Immobilie ein genügend großer potenzieller Käufer- und Nutzerkreis besteht und somit die nachhaltige Ertragsfähigkeit der Immobilie oder die dauerhafte Nachfrage von Eigennutzern anhand ihrer vielseitigen Verwendbarkeit und ihrer ausreichenden Nutzbarkeit durch Dritte gewährleistet ist; ein im Zeitablauf zu erwartender Wertverlust ist darzustellen und insbesondere bei der Bemessung des Modernisierungsrisikos (§ 11 Abs. 7) und der Restnutzungsdauer (§ 12 Abs. 2) zu berücksichtigen. Die wesentlichen Objektdaten, Bewertungsparameter und getroffenen Annahmen sind nachvollziehbar darzulegen und zu begründen.
 
 (4) Alle den Ertragswert, den Sachwert oder den Vergleichswert beeinflussenden Umstände, insbesondere etwaige Nutzungsbeschränkungen, Mieterdienstbarkeiten und andere Dienstbarkeiten, Duldungspflichten, Vorkaufsrechte, Sanierungsvermerke, Baulasten und alle sonstigen Beschränkungen und Lasten sind zu nennen, zu beachten und gegebenenfalls wertmindernd zu berücksichtigen.
@@ -116,6 +118,8 @@ Der Gutachter muss nach seiner Ausbildung und beruflichen Tätigkeit über beson
 
 ### § 12 — Kapitalisierung der Reinerträge
 
+(1) Der um den Verzinsungsbetrag des Bodenwerts nach § 9 Abs. 2 verminderte Reinertrag ist in Abhängigkeit von der Restnutzungsdauer der baulichen Anlage und dem Kapitalisierungszinssatz mit dem sich daraus ergebenden Vervielfältiger zu kapitalisieren. Der Vervielfältiger V errechnet sich gemäß V = (qⁿ – 1) / (qⁿ · z), mit n = Restnutzungsdauer, q = 1 + z und z = Kapitalisierungszinssatz.
+
 (2) Bei der Bemessung der Restnutzungsdauer ist im Gegensatz zur technischen Lebensdauer ausschließlich auf den Zeitraum abzustellen, in dem die bauliche Anlage bei ordnungsgemäßer Unterhaltung und Bewirtschaftung noch wirtschaftlich betrieben werden kann. Die wirtschaftliche Restnutzungsdauer ist unter Berücksichtigung der sich in zunehmend kürzer werdenden zeitlichen Abständen wandelnden Nutzeranforderungen objektspezifisch anhand der Fragestellung, wie lange die wirtschaftliche Nutzung des Objekts zu den angenommenen Erträgen gesichert erscheint, einzuschätzen. Bei im Inland belegenen Objekten sind die in Anlage 2 genannten Maximalsätze für die Nutzungsdauer baulicher Anlagen zu berücksichtigen.
 
 (3) Der Kapitalisierungszinssatz entspricht dem angenommenen Zinssatz, mit dem die künftig erzielbaren nachhaltigen Reinerträge eines Grundstücks auf den Zeitraum ihrer angenommenen Zahlung nach vorsichtiger Schätzung erfahrungsgemäß diskontiert werden. Er muss aus der regional maßgeblichen langfristigen und nutzungsspezifischen Marktentwicklung abgeleitet werden. Verschiedene Nutzungsarten sind jeweils gesondert zu betrachten.
@@ -139,6 +143,8 @@ Der Gutachter muss nach seiner Ausbildung und beruflichen Tätigkeit über beson
 7. eine besonders hohe Marktgängigkeit und
 
 8. ein sehr guter Objektzustand.
+
+Ein Unterschreiten bedarf einer nachvollziehbaren, im Gutachten dokumentierten Begründung.
 
 ### § 13 — Ermittlung des Ertragswerts in besonderen Fällen
 
@@ -185,6 +191,8 @@ Der Sachwert des Beleihungsobjekts setzt sich aus dem Bodenwert und dem nach § 
 3. die Bauweise und die für den Rohbau verwendeten Materialien,
 
 4. die Ausstattung und die wertbeeinflussenden Nebenanlagen.
+
+Die Kosten für Außenanlagen dürfen im Regelfall mit nicht mehr als 5 Prozent des Herstellungswerts angesetzt werden.
 
 (2) Um eventuellen Baupreissenkungen und damit der nachhaltigen Gültigkeit der Ansätze Rechnung zu tragen, ist der nach Absatz 1 ermittelte Herstellungswert um einen Sicherheitsabschlag von mindestens 10 Prozent zu kürzen. Aus allen Bewertungen müssen der Ausgangswert je Raum- oder Flächeneinheit, der Sicherheitsabschlag sowie gegebenenfalls die Wertminderung wegen Alters ersichtlich sein.
 
@@ -244,13 +252,23 @@ Maschinen und Betriebseinrichtungen sind bei der Ermittlung des Sachwerts grunds
 
 4. bei Beleihung eines neu errichteten Fertighauses der Pfandbriefbank oder dem kooperierenden Kreditinstitut oder Versicherungsunternehmen der Bauplatz bekannt ist und das Fertighaus nach Art und Typus anhand des Katalogs des Herstellers eindeutig bestimmt werden kann oder
 
-5. stattdessen eine Ansicht des zu bewertenden Objekts, für das eine Restnutzungsdauer von mindestens 40 Jahren zu erwarten sein muss, per Videoübertragung vorgenommen wird, sofern a)der Wertermittler dabei einen zumindest annähernd vollständigen Einblick der gesamten Immobilie, ihres Zustands und ihres Umfelds erhält,b)die per Videoübertragung durchgeführte Ansicht der Immobilie hinsichtlich Umfang und Erkenntnissen sowie mittels einer Fotosammlung (Bildschirmfotos) dokumentiert wird undc)auf das Ergebnis der Beleihungswertermittlung ein Abschlag in Höhe von mindestens 5 Prozent vorgenommen wird. der Wertermittler dabei einen zumindest annähernd vollständigen Einblick der gesamten Immobilie, ihres Zustands und ihres Umfelds erhält, die per Videoübertragung durchgeführte Ansicht der Immobilie hinsichtlich Umfang und Erkenntnissen sowie mittels einer Fotosammlung (Bildschirmfotos) dokumentiert wird und auf das Ergebnis der Beleihungswertermittlung ein Abschlag in Höhe von mindestens 5 Prozent vorgenommen wird.
+5. stattdessen eine Ansicht des zu bewertenden Objekts, für das eine Restnutzungsdauer von mindestens 40 Jahren zu erwarten sein muss, per Videoübertragung vorgenommen wird, sofern
+
+a) der Wertermittler dabei einen zumindest annähernd vollständigen Einblick der gesamten Immobilie, ihres Zustands und ihres Umfelds erhält,
+
+b) die per Videoübertragung durchgeführte Ansicht der Immobilie hinsichtlich Umfang und Erkenntnissen sowie mittels einer Fotosammlung (Bildschirmfotos) dokumentiert wird und
+
+c) auf das Ergebnis der Beleihungswertermittlung ein Abschlag in Höhe von mindestens 5 Prozent vorgenommen wird.
+
+Die Gründe für das Unterbleiben der Besichtigung sind in nachvollziehbarer Weise zu dokumentieren.
 
 (3a) Abweichend von § 5 Absatz 1 Satz 2 kann in den Fällen des Absatzes 1 auf eine Innenbesichtigung des zu bewertenden Objekts verzichtet werden, wenn der Person, die die Wertermittlung durchführt, die wesentlichen Bewertungsparameter hinreichend bekannt sind und
 
 1. die Immobilie innerhalb der letzten zehn Jahre fertiggestellt worden ist, oder
 
 2. ein Abschlag in Höhe von mindestens 10 Prozent auf das Ergebnis der Beleihungswertermittlung vorgenommen wird.
+
+Die Gründe für den Verzicht auf die Innenbesichtigung sind nachvollziehbar zu dokumentieren.
 
 (4) Bei Erwerb einer Vielzahl von Darlehensforderungen im Sinne des Absatzes 1 von anderen Kreditinstituten oder Versicherungsunternehmen können von diesen oder für diese erstellte vereinfachte Wertermittlungen zugrunde gelegt werden, wenn
 
@@ -259,6 +277,8 @@ Maschinen und Betriebseinrichtungen sind bei der Ermittlung des Sachwerts grunds
 2. ein nicht mit der Kreditentscheidung befasster, fachkundiger Mitarbeiter der Pfandbriefbank eine Plausibilitätsprüfung, auch im Hinblick auf die einzelnen angesetzten Bewertungsparameter, durchführt und
 
 3. das Ergebnis der Plausibilitätsprüfung dokumentiert wird.
+
+Die nach Satz 1 Nr. 2 erforderliche Plausibilitätsprüfung kann auf eine repräsentative, das erworbene Portfolio regional und objektmäßig abbildende Anzahl von Bewertungen beschränkt werden. Ergibt sich hierbei, dass die seinerzeit ermittelten Werte der Beleihungsobjekte nicht nur in Einzelfällen zu hoch angesetzt worden sind oder ergeben sich sonstige Zweifel bezüglich der Angemessenheit der ermittelten Werte, so ist in Abhängigkeit vom Ergebnis der Überprüfung die Stichprobe angemessen auszuweiten oder eine Einzelprüfung aller Bewertungen für bestimmte Regionen oder Objekttypen oder eine vollständige Neubewertung bestimmter oder aller Beleihungsobjekte nach Absatz 1 Satz 3 in Verbindung mit Absatz 2 Satz 1 und 2 durchzuführen. Die Wertermittlungen nach Satz 1 sind in die nach Absatz 2 Satz 3 vorzunehmende Überprüfung einzubeziehen.
 
 ## Abschnitt 5: Im Ausland belegene Objekte
 
@@ -294,13 +314,21 @@ Die in § 6 Satz 1 genannte DIN-Norm ist im Beuth Verlag GmbH, Berlin erschienen
 
 (2) Für Beleihungswertermittlungen, die auf Grundlage der bis zum 7. Oktober 2022 geltenden Fassung dieser Verordnung erfolgt sind, dürfen auch nach diesem Zeitpunkt die Vorschriften der vorbezeichneten Fassung dieser Verordnung, ab 9. Oktober 2022 mit Ausnahme des § 26 Absatz 1, weiterhin zugrunde gelegt werden. Die Bundesanstalt gibt auf ihrer Internetseite unverzüglich nach dem 8. Oktober 2022 die bis zu einer Anpassung nach § 12 Absatz 4 Satz 2 maßgeblichen Mindestkapitalisierungszinssätze nach § 12 Absatz 4 Satz 1 auf der Grundlage der für den 30. September 2022 von der Deutschen Bundesbank veröffentlichten Rendite 30-jähriger Bundesanleihen bekannt.
 
-### Anlage 1 — (zu § 11 Absatz 2)
+### Anlage 1 — (zu § 11 Absatz 2) Mindestsätze für die Einzelkostenansätze für die Ermittlung der Bewirtschaftungskosten
+
+(Fundstelle: BGBl. I 2022, 1713 - 1714)
 
 Verwaltungskosten
 
-a) Wohnungsbau Für Wohnungen, Ein- und Zweifamilienhäuser, Eigentumswohnungen, Garagen und Tiefgaragenstellplätze: die in Anlage 3 (zu § 12 Absatz 5 Satz 2) der Immobilienwertermittlungsverordnung in der jeweils geltenden Fassung genannten Beträge
+a) Wohnungsbau
 
-b) Gewerbliche Objekte 1 Prozent des Jahresrohertrags
+Für Wohnungen, Ein- und Zweifamilienhäuser, Eigentumswohnungen, Garagen und Tiefgaragenstellplätze:
+
+die in Anlage 3 (zu § 12 Absatz 5 Satz 2) der Immobilienwertermittlungsverordnung in der jeweils geltenden Fassung genannten Beträge
+
+b) Gewerbliche Objekte
+
+1 Prozent des Jahresrohertrags
 
 In jedem Einzelfall ist darauf zu achten, dass der ausgewiesene absolute Betrag unzweifelhaft für eine ordnungsgemäße Verwaltung angemessen ist.
 
@@ -308,36 +336,82 @@ Instandhaltungskosten
 
 Kalkulationsbasis: Herstellungskosten pro Quadratmeter Wohn- oder Nutzfläche (ohne Baunebenkosten und Außenanlagen). Objektzustand, Ausstattungsgrad und Alter sind bei der Bemessung der Instandhaltungskosten zu berücksichtigen.
 
-a) Lager- und Produktionshallen, gewerbliche Objekte einfachen Standards und Selbstbedienungs-Verbrauchermärkte: 0,8 Prozent
+a) Lager- und Produktionshallen, gewerbliche Objekte einfachen Standards und Selbstbedienungs-Verbrauchermärkte:
 
-b) Wohngebäude und gewerbliche Gebäude mit mittlerem Standard: 0,5 Prozent
+0,8 Prozent
 
-c) Hochwertige Büro- und Handels- und andere gewerbliche Objekte: 0,4 Prozent
+b) Wohngebäude und gewerbliche Gebäude mit mittlerem Standard:
+
+0,5 Prozent
+
+c) Hochwertige Büro- und Handels- und andere gewerbliche Objekte:
+
+0,4 Prozent
 
 Mietausfallwagnis
 
-a) Wohnungsbau: 2 Prozent
+a) Wohnungsbau:
 
-b) Gewerbliche Objekte: 4 Prozent
+2 Prozent
+
+b) Gewerbliche Objekte:
+
+4 Prozent
 
 Modernisierungsrisiko
 
 Berechnungsbasis sind die Herstellungskosten (ohne Baunebenkosten und Außenanlagen).
 
-a) Geringes Modernisierungsrisiko (zum Beispiel größere Bürogebäude, Wohn-, Büro- und Geschäftshäuser mit besonderen Ausstattungsmerkmalen, Einzelhandel mit einfachem Standard): 0,2 Prozent
+a) Geringes Modernisierungsrisiko
 
-b) Mittleres Modernisierungsrisiko (zum Beispiel innerstädtische Hotels, Einzelhandel mit höherem Standard, Freizeitimmobilien mit einfachem Standard): 0,5 Prozent
+(zum Beispiel größere Bürogebäude, Wohn-, Büro- und Geschäftshäuser mit besonderen Ausstattungsmerkmalen, Einzelhandel mit einfachem Standard):
 
-c) Hohes Modernisierungsrisiko (zum Beispiel Rehabilitationseinrichtungen, Kliniken, Freizeitimmobilien mit höherem Standard, Hotels und Einzelhandelsobjekte mit besonders hohem Standard): 0,75 Prozent.
+0,2 Prozent
 
-### Anlage 2 — (zu § 12 Absatz 2)
+b) Mittleres Modernisierungsrisiko
 
-A) Wohnwirtschaftliche Nutzung: Wohnhäuser: 80 Jahre
+(zum Beispiel innerstädtische Hotels, Einzelhandel mit höherem Standard, Freizeitimmobilien mit einfachem Standard):
 
-B) Gewerbliche Nutzung: a)Geschäftshäuser und Bürohäuser:60 Jahreb)Warenhäuser, Einkaufszentren, Hotels, landwirtschaftlich genutzte Objekte, Kliniken, Rehabilitationseinrichtungen, Pflegeheime, Lager- und Logistikimmobilien, Produktionsimmobilien und Parkhäuser:40 Jahrec)Freizeitimmobilien (zum Beispiel Sportanlagen), Selbstbedienungs- und Fachmärkte, Verbrauchermärkte und Tankstellen:30 Jahre. Geschäftshäuser und Bürohäuser: 60 Jahre Warenhäuser, Einkaufszentren, Hotels, landwirtschaftlich genutzte Objekte, Kliniken, Rehabilitationseinrichtungen, Pflegeheime, Lager- und Logistikimmobilien, Produktionsimmobilien und Parkhäuser: 40 Jahre Freizeitimmobilien (zum Beispiel Sportanlagen), Selbstbedienungs- und Fachmärkte, Verbrauchermärkte und Tankstellen: 30 Jahre.
+0,5 Prozent
 
-### Anlage 3 — (zu § 12 Absatz 4)
+c) Hohes Modernisierungsrisiko
 
-A) Warenhäuser, Selbstbedienungs- und Fachmärkte, Hotels, Kliniken, Rehabilitationseinrichtungen, Pflegeheime, landwirtschaftlich genutzte Objekte, Verbrauchermärkte, Einkaufszentren, Freizeitimmobilien, Parkhäuser, Tankstellen sowie Lager- und Logistikimmobilien: 0,5 Prozentpunkte
+(zum Beispiel Rehabilitationseinrichtungen, Kliniken, Freizeitimmobilien mit höherem Standard, Hotels und Einzelhandelsobjekte mit besonders hohem Standard):
 
-B) Produktionsimmobilien: 1,0 Prozentpunkte.
+0,75 Prozent.
+
+### Anlage 2 — (zu § 12 Absatz 2) Maximalsätze für die Nutzungsdauer in Deutschland belegener baulicher Anlagen
+
+(Fundstelle: BGBl. I 2022, 1714)
+
+A) Wohnwirtschaftliche Nutzung:
+
+Wohnhäuser:
+
+80 Jahre
+
+B) Gewerbliche Nutzung:
+
+a) Geschäftshäuser und Bürohäuser:
+
+60 Jahre
+
+b) Warenhäuser, Einkaufszentren, Hotels, landwirtschaftlich genutzte Objekte, Kliniken, Rehabilitationseinrichtungen, Pflegeheime, Lager- und Logistikimmobilien, Produktionsimmobilien und Parkhäuser:
+
+40 Jahre
+
+c) Freizeitimmobilien (zum Beispiel Sportanlagen), Selbstbedienungs- und Fachmärkte, Verbrauchermärkte und Tankstellen:
+
+30 Jahre.
+
+### Anlage 3 — (zu § 12 Absatz 4) Bei den Mindestkapitalisierungszinssätzen nach § 12 Absatz 4 für einzelne Nutzungsarten zu berücksichtigende Aufschläge
+
+(Fundstelle: BGBl. I 2022, 1714)
+
+A) Warenhäuser, Selbstbedienungs- und Fachmärkte, Hotels, Kliniken, Rehabilitationseinrichtungen, Pflegeheime, landwirtschaftlich genutzte Objekte, Verbrauchermärkte, Einkaufszentren, Freizeitimmobilien, Parkhäuser, Tankstellen sowie Lager- und Logistikimmobilien:
+
+0,5 Prozentpunkte
+
+B) Produktionsimmobilien:
+
+1,0 Prozentpunkte.

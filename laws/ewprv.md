@@ -98,6 +98,8 @@ Eine registerführende Stelle kann die technischen Vorkehrungen für die Registe
 
 3. bei einer Gesellschaft bürgerlichen Rechts: zur Bezeichnung der Gesellschafter die Merkmale gemäß Nummer 1 oder Nummer 2; zur Bezeichnung der Gesellschaft können zusätzlich deren Name und Sitz angegeben werden.
 
+Bei der Bezeichnung von juristischen Personen sowie Handels- und Partnerschaftsgesellschaften sollen zudem das Registergericht und das Registerblatt der Eintragung in das Handels-, Genossenschafts-, Partnerschafts- oder Vereinsregister angegeben werden, wenn sich diese Angaben aus den der registerführenden Stelle vorliegenden Aufzeichnungen ergeben oder der registerführenden Stelle anderweitig bekannt sind. Die Angaben nach Satz 2 sind nicht erforderlich, wenn für die juristische Person, Handels- oder Partnerschaftsgesellschaft die gültige Kennung für Rechtsträger angegeben worden ist.
+
 (2) Bei einem elektronischen Wertpapier in Einzeleintragung hat die registerführende Stelle sicherzustellen, dass das elektronische Wertpapierregister zur Bezeichnung des Emittenten und von Personen, zugunsten derer ein Recht oder eine Verfügungsbeschränkung einzutragen ist, die Angaben nach Absatz 1 enthält. Die Bezeichnung des Inhabers kann bei Zentralregisterwertpapieren in Einzeleintragung durch die Angaben nach Absatz 1 oder durch Zuordnung einer eindeutigen Kennung erfolgen. Bei Kryptowertpapieren in Einzeleintragung ist der Inhaber durch Zuordnung einer eindeutigen Kennung zu bezeichnen.
 
 ### § 9 — Wechsel der Begebungsform nach § 6 des Gesetzes über elektronische Wertpapiere
@@ -148,9 +150,31 @@ Eine registerführende Stelle kann die technischen Vorkehrungen für die Registe
 
 (2) Die registerführende Stelle hat bei der Identifizierung nach Absatz 1 folgende Angaben zu erheben:
 
-1. bei einer natürlichen Person: a)Vorname und Nachname,b)Geburtsort,c)Geburtsdatum,d)Staatsangehörigkeit unde)Anschrift; Vorname und Nachname, Geburtsort, Geburtsdatum, Staatsangehörigkeit und Anschrift;
+1. bei einer natürlichen Person:
 
-2. bei einer juristischen Person oder Personengesellschaft: a)Firma, Name oder Bezeichnung,b)Rechtsform,c)Registernummer, falls vorhanden,d)Anschrift des Sitzes oder der Hauptniederlassung unde)die Vor- und Nachnamen der Mitglieder des Vertretungsorgans oder die Vor- und Nachnamen der gesetzlichen Vertreter und, sofern ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person ist, von dieser Person die Angaben nach den Buchstaben a bis d. Firma, Name oder Bezeichnung, Rechtsform, Registernummer, falls vorhanden, Anschrift des Sitzes oder der Hauptniederlassung und die Vor- und Nachnamen der Mitglieder des Vertretungsorgans oder die Vor- und Nachnamen der gesetzlichen Vertreter und, sofern ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person ist, von dieser Person die Angaben nach den Buchstaben a bis d.
+a) Vorname und Nachname,
+
+b) Geburtsort,
+
+c) Geburtsdatum,
+
+d) Staatsangehörigkeit und
+
+e) Anschrift;
+
+2. bei einer juristischen Person oder Personengesellschaft:
+
+a) Firma, Name oder Bezeichnung,
+
+b) Rechtsform,
+
+c) Registernummer, falls vorhanden,
+
+d) Anschrift des Sitzes oder der Hauptniederlassung und
+
+e) die Vor- und Nachnamen der Mitglieder des Vertretungsorgans oder die Vor- und Nachnamen der gesetzlichen Vertreter und, sofern ein Mitglied des Vertretungsorgans oder der gesetzliche Vertreter eine juristische Person ist, von dieser Person die Angaben nach den Buchstaben a bis d.
+
+Die registerführende Stelle darf die nach Satz 1 erhobenen personenbezogenen Daten speichern und verwenden, soweit dies zur Erfüllung ihrer Aufgaben nach dieser Vorschrift erforderlich ist.
 
 (3) Die registerführende Stelle hat die Angaben nach Absatz 2 Satz 1 anhand geeigneter Nachweise zu überprüfen. Geeignete Nachweise sind
 

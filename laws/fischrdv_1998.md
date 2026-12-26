@@ -1300,17 +1300,91 @@ Ordnungswidrig im Sinne des § 18 Absatz 2 Nummer 11 Buchstabe a des Seefischere
 
 19. entgegen Anhang IA Teil A Tabelle Kabeljau Kattegat (COD/03AS.) in Verbindung mit Fußnote 1 Satz 2 fischt,
 
-20. entgegen Anhang IA Teil B a)Tabelle Lumb Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 1, 2 und 14 (USK/1214EI) in Verbindung mit Fußnote 1 Satz 2,b)Tabelle Lumb Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 4 (USK/04-C.) in Verbindung mit Fußnote 2 Satz 2,c)Tabelle Kabeljau 6b Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer des Gebiets 5b westlich von 12°00‘W sowie von 12 und 14 (COD/5W6-14) in Verbindung mit Fußnote 1 Satz 2,d)Tabelle Kabeljau Gebiet: 7a (COD/07A.) in Verbindung mit Fußnote 1 Satz 2,e)Tabelle Kabeljau Gebiet: 7b, 7c, 7e-k, 8, 9 und 10; Unionsgewässer von CECAF 34.1.1 (COD/7XAD34) in Verbindung mit Fußnote 1 Satz 2f)Tabelle Wittling Gebiet: 7a (WHG/07A.) in Verbindung mit Fußnote 1 Satz 2,g)Tabelle Wittling Gebiet: 7b, 7c, 7d, 7f, 7g, 7h, 7j und 7k (WHG/7X7A-C) in Verbindung mit Fußnote 1 Satz 2 zweiter Halbsatz oder in Verbindung mit Fußnote 3 Satz 3,h)Tabelle Blauleng Gebiet: Internationale Gewässer von 12 (BLI/12INT-) in Verbindung mit Fußnote 1 Satz 2,i)Tabelle Blauleng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer von 2; Gewässer des Vereinigten Königreichs und Unionsgewässer von 4 (BLI/24-) in Verbindung mit Fußnote 1 Satz 2,j)Tabelle Leng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer von 1 und 2 (LIN/1/2.) in Verbindung mit Fußnote 1 Satz 2,k)Tabelle Leng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer 5 (LIN/05EI.) in Verbindung mit Fußnote 1 Satz 2,l)Tabelle Eismeergarnele Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 4; Gewässer des Vereinigten Königreichs von 2a (PRA/2AC4-C) in Verbindung mit Fußnote 1 Satz 2,m)Tabelle Scholle Gebiet: 7h, 7j und 7k (PLE/7HJK.) in Verbindung mit Fußnote 1 Satz 2,n)Tabelle Pollack Gebiet: 6; Gewässern des Vereinigten Königreichs und internationalen Gewässern von 5b; internationale Gewässer von 12 und 14 (POL/56-14) in Verbindung mit Fußnote 1 Satz 2,o)Tabelle Pollack Gebiet: 7 (POL/07.) in Verbindung mit Fußnote 1 Satz 2,p)Tabelle Seezunge Gebiet: 7a (SOL/07A.) in Verbindung mit Fußnote 1 Satz 2,q)Tabelle Bastardmakrele und dazugehörige Beifänge Gebiet: Gewässer des Vereinigten Königreichs von 2a und 4a; 6, 7a-c, e-k; 8a-b, d-e; Gewässer des Vereinigten Königreichs und internationale Gewässer von 5b; internationale Gewässer von 12 und 14 (JAX/2A-14) in Verbindung mit Fußnote 1 Satz 2 oderr)Tabelle Bastardmakrele Gebiet: 8c (JAX/08C.) in Verbindung mit Fußnote 1 Satz 2 Tabelle Lumb Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 1, 2 und 14 (USK/1214EI) in Verbindung mit Fußnote 1 Satz 2, Tabelle Lumb Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 4 (USK/04-C.) in Verbindung mit Fußnote 2 Satz 2, Tabelle Kabeljau 6b Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer des Gebiets 5b westlich von 12°00‘W sowie von 12 und 14 (COD/5W6-14) in Verbindung mit Fußnote 1 Satz 2, Tabelle Kabeljau Gebiet: 7a (COD/07A.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Kabeljau Gebiet: 7b, 7c, 7e-k, 8, 9 und 10; Unionsgewässer von CECAF 34.1.1 (COD/7XAD34) in Verbindung mit Fußnote 1 Satz 2 Tabelle Wittling Gebiet: 7a (WHG/07A.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Wittling Gebiet: 7b, 7c, 7d, 7f, 7g, 7h, 7j und 7k (WHG/7X7A-C) in Verbindung mit Fußnote 1 Satz 2 zweiter Halbsatz oder in Verbindung mit Fußnote 3 Satz 3, Tabelle Blauleng Gebiet: Internationale Gewässer von 12 (BLI/12INT-) in Verbindung mit Fußnote 1 Satz 2, Tabelle Blauleng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer von 2; Gewässer des Vereinigten Königreichs und Unionsgewässer von 4 (BLI/24-) in Verbindung mit Fußnote 1 Satz 2, Tabelle Leng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer von 1 und 2 (LIN/1/2.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Leng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer 5 (LIN/05EI.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Eismeergarnele Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 4; Gewässer des Vereinigten Königreichs von 2a (PRA/2AC4-C) in Verbindung mit Fußnote 1 Satz 2, Tabelle Scholle Gebiet: 7h, 7j und 7k (PLE/7HJK.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Pollack Gebiet: 6; Gewässern des Vereinigten Königreichs und internationalen Gewässern von 5b; internationale Gewässer von 12 und 14 (POL/56-14) in Verbindung mit Fußnote 1 Satz 2, Tabelle Pollack Gebiet: 7 (POL/07.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Seezunge Gebiet: 7a (SOL/07A.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Bastardmakrele und dazugehörige Beifänge Gebiet: Gewässer des Vereinigten Königreichs von 2a und 4a; 6, 7a-c, e-k; 8a-b, d-e; Gewässer des Vereinigten Königreichs und internationale Gewässer von 5b; internationale Gewässer von 12 und 14 (JAX/2A-14) in Verbindung mit Fußnote 1 Satz 2 oder Tabelle Bastardmakrele Gebiet: 8c (JAX/08C.) in Verbindung mit Fußnote 1 Satz 2 eine dort genannte Art befischt,
+20. entgegen Anhang IA Teil B
+
+a) Tabelle Lumb Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 1, 2 und 14 (USK/1214EI) in Verbindung mit Fußnote 1 Satz 2,
+
+b) Tabelle Lumb Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 4 (USK/04-C.) in Verbindung mit Fußnote 2 Satz 2,
+
+c) Tabelle Kabeljau 6b Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer des Gebiets 5b westlich von 12°00‘W sowie von 12 und 14 (COD/5W6-14) in Verbindung mit Fußnote 1 Satz 2,
+
+d) Tabelle Kabeljau Gebiet: 7a (COD/07A.) in Verbindung mit Fußnote 1 Satz 2,
+
+e) Tabelle Kabeljau Gebiet: 7b, 7c, 7e-k, 8, 9 und 10; Unionsgewässer von CECAF 34.1.1 (COD/7XAD34) in Verbindung mit Fußnote 1 Satz 2
+
+f) Tabelle Wittling Gebiet: 7a (WHG/07A.) in Verbindung mit Fußnote 1 Satz 2,
+
+g) Tabelle Wittling Gebiet: 7b, 7c, 7d, 7f, 7g, 7h, 7j und 7k (WHG/7X7A-C) in Verbindung mit Fußnote 1 Satz 2 zweiter Halbsatz oder in Verbindung mit Fußnote 3 Satz 3,
+
+h) Tabelle Blauleng Gebiet: Internationale Gewässer von 12 (BLI/12INT-) in Verbindung mit Fußnote 1 Satz 2,
+
+i) Tabelle Blauleng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer von 2; Gewässer des Vereinigten Königreichs und Unionsgewässer von 4 (BLI/24-) in Verbindung mit Fußnote 1 Satz 2,
+
+j) Tabelle Leng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer von 1 und 2 (LIN/1/2.) in Verbindung mit Fußnote 1 Satz 2,
+
+k) Tabelle Leng Gebiet: Gewässer des Vereinigten Königreichs und internationale Gewässer 5 (LIN/05EI.) in Verbindung mit Fußnote 1 Satz 2,
+
+l) Tabelle Eismeergarnele Gebiet: Gewässer des Vereinigten Königreichs und Unionsgewässer von 4; Gewässer des Vereinigten Königreichs von 2a (PRA/2AC4-C) in Verbindung mit Fußnote 1 Satz 2,
+
+m) Tabelle Scholle Gebiet: 7h, 7j und 7k (PLE/7HJK.) in Verbindung mit Fußnote 1 Satz 2,
+
+n) Tabelle Pollack Gebiet: 6; Gewässern des Vereinigten Königreichs und internationalen Gewässern von 5b; internationale Gewässer von 12 und 14 (POL/56-14) in Verbindung mit Fußnote 1 Satz 2,
+
+o) Tabelle Pollack Gebiet: 7 (POL/07.) in Verbindung mit Fußnote 1 Satz 2,
+
+p) Tabelle Seezunge Gebiet: 7a (SOL/07A.) in Verbindung mit Fußnote 1 Satz 2,
+
+q) Tabelle Bastardmakrele und dazugehörige Beifänge Gebiet: Gewässer des Vereinigten Königreichs von 2a und 4a; 6, 7a-c, e-k; 8a-b, d-e; Gewässer des Vereinigten Königreichs und internationale Gewässer von 5b; internationale Gewässer von 12 und 14 (JAX/2A-14) in Verbindung mit Fußnote 1 Satz 2 oder
+
+r) Tabelle Bastardmakrele Gebiet: 8c (JAX/08C.) in Verbindung mit Fußnote 1 Satz 2
+
+eine dort genannte Art befischt,
 
 21. entgegen Anhang IA Teil B Tabelle Perlrochen Gebiet: 7d und 7e (RJU/7DE.) in Verbindung mit Fußnote 1 ein Exemplar anlandet,
 
-22. entgegen Anhang IB a)Tabelle Schwarzer Heilbutt Gebiet: Norwegische Gewässer von 1 und 2 (GHL/IN2AB.) in Verbindung mit Fußnote 1 Satz 2,b)Tabelle Schwarzer Heilbutt Gebiet: Internationale Gewässer von 1 und 2 (GHL/1/2INT) in Verbindung mit Fußnote 1 Satz 2 oderc)Tabelle Andere Arten Gebiet: Norwegische Gewässer von 1 und 2 (OTH/1N2AB.) in Verbindung mit Fußnote 1 Satz 2 Tabelle Schwarzer Heilbutt Gebiet: Norwegische Gewässer von 1 und 2 (GHL/IN2AB.) in Verbindung mit Fußnote 1 Satz 2, Tabelle Schwarzer Heilbutt Gebiet: Internationale Gewässer von 1 und 2 (GHL/1/2INT) in Verbindung mit Fußnote 1 Satz 2 oder Tabelle Andere Arten Gebiet: Norwegische Gewässer von 1 und 2 (OTH/1N2AB.) in Verbindung mit Fußnote 1 Satz 2 eine dort genannte Art befischt,
+22. entgegen Anhang IB
 
-23. entgegen Anhang IC a)Tabelle Kabeljau Gebiet: NAFO 2J3KL (COD/N2J3KL) in Verbindung mit Fußnote 1 Satz 1,b)Tabelle Kabeljau Gebiet: NAFO 3NO (COD/N3NO.) in Verbindung mit Fußnote 1 Satz 1,c)Tabelle Kabeljau Gebiet: NAFO 3M (COD/N3M.) in Verbindung mit Fußnote 1 Satz 1,d)Tabelle Rotzunge Gebiet: NAFO 3L (WIT/N3L.) in Verbindung mit Fußnote 1 Satz 1,e)Tabelle Raue Scharbe Gebiet: NAFO 3M (PLA/N3M.) in Verbindung mit Fußnote 1 Satz 1,f)Tabelle Raue Scharbe Gebiet: NAFO 3LNO (PLA/N3LNO.) in Verbindung mit Fußnote 1 Satz 1,g)Tabelle Gelbschwanzflunder Gebiet: NAFO 3LNO (YEL/N3LNO.) in Verbindung mit Fußnote 1 Satz 1,h)Tabelle Lodde Gebiet: NAFO 3NO (CAP/N3NO.) in Verbindung mit Fußnote 1 Satz 1,i)Tabelle Eismeergarnele Gebiet: NAFO-Gebiet 3LNO (PRA/N3LNOX) in Verbindung mit Fußnote 3 Satz 1 oderj)Tabelle Rotbarsche Gebiet: NAFO-Untergebiet 2, Divisionen 1F und 3K (RED/N1F3K) in Verbindung mit Fußnote 1 Satz 1 Tabelle Kabeljau Gebiet: NAFO 2J3KL (COD/N2J3KL) in Verbindung mit Fußnote 1 Satz 1, Tabelle Kabeljau Gebiet: NAFO 3NO (COD/N3NO.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Kabeljau Gebiet: NAFO 3M (COD/N3M.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Rotzunge Gebiet: NAFO 3L (WIT/N3L.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Raue Scharbe Gebiet: NAFO 3M (PLA/N3M.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Raue Scharbe Gebiet: NAFO 3LNO (PLA/N3LNO.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Gelbschwanzflunder Gebiet: NAFO 3LNO (YEL/N3LNO.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Lodde Gebiet: NAFO 3NO (CAP/N3NO.) in Verbindung mit Fußnote 1 Satz 1, Tabelle Eismeergarnele Gebiet: NAFO-Gebiet 3LNO (PRA/N3LNOX) in Verbindung mit Fußnote 3 Satz 1 oder Tabelle Rotbarsche Gebiet: NAFO-Untergebiet 2, Divisionen 1F und 3K (RED/N1F3K) in Verbindung mit Fußnote 1 Satz 1 eine dort genannte Art befischt,
+a) Tabelle Schwarzer Heilbutt Gebiet: Norwegische Gewässer von 1 und 2 (GHL/IN2AB.) in Verbindung mit Fußnote 1 Satz 2,
+
+b) Tabelle Schwarzer Heilbutt Gebiet: Internationale Gewässer von 1 und 2 (GHL/1/2INT) in Verbindung mit Fußnote 1 Satz 2 oder
+
+c) Tabelle Andere Arten Gebiet: Norwegische Gewässer von 1 und 2 (OTH/1N2AB.) in Verbindung mit Fußnote 1 Satz 2
+
+eine dort genannte Art befischt,
+
+23. entgegen Anhang IC
+
+a) Tabelle Kabeljau Gebiet: NAFO 2J3KL (COD/N2J3KL) in Verbindung mit Fußnote 1 Satz 1,
+
+b) Tabelle Kabeljau Gebiet: NAFO 3NO (COD/N3NO.) in Verbindung mit Fußnote 1 Satz 1,
+
+c) Tabelle Kabeljau Gebiet: NAFO 3M (COD/N3M.) in Verbindung mit Fußnote 1 Satz 1,
+
+d) Tabelle Rotzunge Gebiet: NAFO 3L (WIT/N3L.) in Verbindung mit Fußnote 1 Satz 1,
+
+e) Tabelle Raue Scharbe Gebiet: NAFO 3M (PLA/N3M.) in Verbindung mit Fußnote 1 Satz 1,
+
+f) Tabelle Raue Scharbe Gebiet: NAFO 3LNO (PLA/N3LNO.) in Verbindung mit Fußnote 1 Satz 1,
+
+g) Tabelle Gelbschwanzflunder Gebiet: NAFO 3LNO (YEL/N3LNO.) in Verbindung mit Fußnote 1 Satz 1,
+
+h) Tabelle Lodde Gebiet: NAFO 3NO (CAP/N3NO.) in Verbindung mit Fußnote 1 Satz 1,
+
+i) Tabelle Eismeergarnele Gebiet: NAFO-Gebiet 3LNO (PRA/N3LNOX) in Verbindung mit Fußnote 3 Satz 1 oder
+
+j) Tabelle Rotbarsche Gebiet: NAFO-Untergebiet 2, Divisionen 1F und 3K (RED/N1F3K) in Verbindung mit Fußnote 1 Satz 1
+
+eine dort genannte Art befischt,
 
 24. entgegen Anhang IF Tabelle Südlicher Blauflossenthun Gebiet: Alle Verbreitungsgebiete (SBF/F41-81) in Verbindung mit Fußnote 1 Satz 2 eine dort genannte Art befischt,
 
-25. entgegen Anhang IJ a)Tabelle Gelbflossenthun Gebiet: IOTC-Zuständigkeitsbereich (YFT/IOTC) in Verbindung mit Fußnote 1 Satz 2 oderb)Tabelle Großaugenthun Gebiet: IOTC-Zuständigkeitsbereich (BET/IOTC) in Verbindung mit Fußnote 1 Satz 2 Tabelle Gelbflossenthun Gebiet: IOTC-Zuständigkeitsbereich (YFT/IOTC) in Verbindung mit Fußnote 1 Satz 2 oder Tabelle Großaugenthun Gebiet: IOTC-Zuständigkeitsbereich (BET/IOTC) in Verbindung mit Fußnote 1 Satz 2 eine dort genannte Art befischt oder
+25. entgegen Anhang IJ
+
+a) Tabelle Gelbflossenthun Gebiet: IOTC-Zuständigkeitsbereich (YFT/IOTC) in Verbindung mit Fußnote 1 Satz 2 oder
+
+b) Tabelle Großaugenthun Gebiet: IOTC-Zuständigkeitsbereich (BET/IOTC) in Verbindung mit Fußnote 1 Satz 2
+
+eine dort genannte Art befischt oder
 
 26. entgegen Anhang IK Tabelle Portugiesenhai Gebiet: SIOFA-Untergebiete 2 (CYO/F517S2) in Verbindung mit Fußnote 3 Satz 2 eine dort genannte Art befischt.
 

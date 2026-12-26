@@ -1,6 +1,4 @@
-# Erste Durchführungsbestimmung zur Verordnung über die Pflichten und
-Rechte der Lehrkräfte und Erzieher - Arbeitsordnung für pädagogische Kräfte der
-Volksbildung -
+# Erste Durchführungsbestimmung zur Verordnung über die Pflichten und Rechte der Lehrkräfte und Erzieher - Arbeitsordnung für pädagogische Kräfte der Volksbildung -
 
 **Abkürzung:** LehrErzVDBest 1
 **Ausfertigungsdatum:** 1966-01-05
@@ -65,8 +63,7 @@ Sind Leiter, Lehrkräfte und Erzieher an Veranstaltungen beteiligt, die außerha
 
 (7) Der Leiter ist verpflichtet, Verletzungen dieser Durchführungsbestimmung mit allen Mitarbeitern in Zusammenarbeit mit der Abteilungsgewerkschaftsleitung bzw. Gewerkschaftsgruppe auszuwerten und die notwendigen Schlußfolgerungen zu ziehen. Schwere Verstöße hat er sofort seiner vorgesetzten Dienststelle zu melden.
 
-## -: Pflichten und Rechte der Lehrkräfte und
-Erzieher
+## -: Pflichten und Rechte der Lehrkräfte und Erzieher
 
 ### § 6
 
@@ -133,3 +130,5 @@ Die besondere Verantwortung von Lehrkräften und Erziehern im naturwissenschaftl
 Diese Durchführungsbestimmung tritt mit ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Minister für Volksbildung

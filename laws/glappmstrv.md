@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Glasapparatebauer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Glasapparatebauer-Handwerk
 
 **Abkürzung:** GlAppMstrV
 **Ausfertigungsdatum:** 1990-01-11
@@ -68,11 +66,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 21. Warten und Instandhalten der berufsbezogenen Maschinen, Werkzeuge und Geräte.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -130,22 +126,61 @@ Prüfung (Teil I)
 
 9. Einschleifen eines Hahnrohlings, 6 mm Bohrung.
 
+Die Arbeiten nach Nummer 3 bis 7 sind unter Verwendung fertiger Normschliffe und Rundkolben auszuführen.
+
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
-(Teil II)
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik: Berechnen von Körpern, Flächen, Ausdehnungen, Drücken, Winkeln und Drehzahlen;
+1. Technische Mathematik:
 
-2. Technisches Zeichnen:a)Anfertigen von maßstabsgerechten Zeichnungen der Glasapparate, b)Skizzieren eines Glasapparates mit Bemaßung; Anfertigen von maßstabsgerechten Zeichnungen der Glasapparate, Skizzieren eines Glasapparates mit Bemaßung;
+Berechnen von Körpern, Flächen, Ausdehnungen, Drücken, Winkeln und Drehzahlen;
 
-3. Fachtechnologie:a)Wirkungsweise und Anwendung von Glasinstrumenten und Glasapparaturen, b)Heißbearbeitung, einschließlich Verschmelzungen mit Metall und Keramik, c)Kaltbearbeitung, insbesondere Trennen, Schleifen, Bohren und Verspiegeln, d)lösbare Verbindungsteile, insbesondere Schliffe, sowie Absperrhähne und -ventile, e)Justieren, Graduieren, Einfärben, Wachsen, Ätzen und Kalibrieren, f)Vakuumtechnik, g)berufsbezogene Eich- und Normvorschriften, h)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, i)berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes, k)berufsbezogene Werkzeuge, Maschinen und Geräte; Wirkungsweise und Anwendung von Glasinstrumenten und Glasapparaturen, Heißbearbeitung, einschließlich Verschmelzungen mit Metall und Keramik, Kaltbearbeitung, insbesondere Trennen, Schleifen, Bohren und Verspiegeln, lösbare Verbindungsteile, insbesondere Schliffe, sowie Absperrhähne und -ventile, Justieren, Graduieren, Einfärben, Wachsen, Ätzen und Kalibrieren, Vakuumtechnik, berufsbezogene Eich- und Normvorschriften, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes, berufsbezogene Werkzeuge, Maschinen und Geräte;
+2. Technisches Zeichnen:
 
-4. Werkstoffkunde:a)Rohstoffe und Herstellung von Glas, b)Halbzeuge, c)Arten, Sorten, Kennzeichnung und Daten der Gläser und der mit ihnen verschmelzbaren Metalle und Keramiken sowie ihre Verwendung und ihr Einsatz, d)Anwendung und Einsatz von Hilfs- und Betriebsstoffen, insbesondere unter Berücksichtigung der Umweltverträglichkeit, e)gebräuchliche Säuren und Laugen in der Glasverarbeitung; Rohstoffe und Herstellung von Glas, Halbzeuge, Arten, Sorten, Kennzeichnung und Daten der Gläser und der mit ihnen verschmelzbaren Metalle und Keramiken sowie ihre Verwendung und ihr Einsatz, Anwendung und Einsatz von Hilfs- und Betriebsstoffen, insbesondere unter Berücksichtigung der Umweltverträglichkeit, gebräuchliche Säuren und Laugen in der Glasverarbeitung;
+a) Anfertigen von maßstabsgerechten Zeichnungen der Glasapparate,
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+b) Skizzieren eines Glasapparates mit Bemaßung;
+
+3. Fachtechnologie:
+
+a) Wirkungsweise und Anwendung von Glasinstrumenten und Glasapparaturen,
+
+b) Heißbearbeitung, einschließlich Verschmelzungen mit Metall und Keramik,
+
+c) Kaltbearbeitung, insbesondere Trennen, Schleifen, Bohren und Verspiegeln,
+
+d) lösbare Verbindungsteile, insbesondere Schliffe, sowie Absperrhähne und -ventile,
+
+e) Justieren, Graduieren, Einfärben, Wachsen, Ätzen und Kalibrieren,
+
+f) Vakuumtechnik,
+
+g) berufsbezogene Eich- und Normvorschriften,
+
+h) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes,
+
+i) berufsbezogene Vorschriften des Umwelt-, insbesondere des Immissionsschutzes,
+
+k) berufsbezogene Werkzeuge, Maschinen und Geräte;
+
+4. Werkstoffkunde:
+
+a) Rohstoffe und Herstellung von Glas,
+
+b) Halbzeuge,
+
+c) Arten, Sorten, Kennzeichnung und Daten der Gläser und der mit ihnen verschmelzbaren Metalle und Keramiken sowie ihre Verwendung und ihr Einsatz,
+
+d) Anwendung und Einsatz von Hilfs- und Betriebsstoffen, insbesondere unter Berücksichtigung der Umweltverträglichkeit,
+
+e) gebräuchliche Säuren und Laugen in der Glasverarbeitung;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

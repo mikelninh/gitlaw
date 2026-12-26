@@ -2,7 +2,8 @@
 
 **Abkürzung:** AFWoG
 **Ausfertigungsdatum:** 1981-12-22
-**Stand:** Neugefasst durch Bek. v. 13.9.2001 I 2414;
+**Stand:** zuletzt geändert durch Art. 8 G v. 5.9.2006 I 2098
+**Hinweis:** Neugefasst durch Bek. v. 13.9.2001 I 2414;
 
 ---
 
@@ -13,6 +14,8 @@
 1. ihre Wohnung in einer Gemeinde liegt, die durch landesrechtliche Vorschriften nach Absatz 4 bestimmt ist, und
 
 2. ihr Einkommen die Einkommensgrenze (§ 3) um mehr als 20 vom Hundert übersteigt.
+
+Mehrere Inhaber derselben Wohnung sind Gesamtschuldner.
 
 (2) Ist mehr als die Hälfte der Wohnfläche einer Wohnung untervermietet, so gilt auch der untervermietete Teil als selbständige Wohnung. Ist die Hälfte oder weniger als die Hälfte der Wohnfläche einer Wohnung untervermietet, so bilden der untervermietete und der nicht untervermietete Teil zusammen eine Wohnung; die Benutzer des untervermieteten Teils gelten nicht als Wohnungsinhaber, es sei denn, es handelt sich um Haushaltsangehörige im Sinne des § 18 des Wohnraumförderungsgesetzes. Vermietet der Eigentümer oder sonstige Verfügungsberechtigte einen Teil der von ihm selbst genutzten Wohnung, so gelten die Sätze 1 und 2 entsprechend.
 
@@ -34,11 +37,25 @@
 
 2. ein Wohnungsinhaber Wohngeld erhält;
 
-3. ein Wohnungsinhabera)laufende Leistungen zum Lebensunterhalt nach dem Zwölften Buch Sozialgesetzbuch oder b)ergänzende Hilfe zum Lebensunterhalt nach § 27a des Bundesversorgungsgesetzes oder c)Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch laufende Leistungen zum Lebensunterhalt nach dem Zwölften Buch Sozialgesetzbuch oder ergänzende Hilfe zum Lebensunterhalt nach § 27a des Bundesversorgungsgesetzes oder Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch erhält und daneben keine Einkünfte erzielt werden, bei deren Berücksichtigung eine Ausgleichszahlung zu leisten wäre;
+3. ein Wohnungsinhaber
+
+a) laufende Leistungen zum Lebensunterhalt nach dem Zwölften Buch Sozialgesetzbuch oder
+
+b) ergänzende Hilfe zum Lebensunterhalt nach § 27a des Bundesversorgungsgesetzes oder
+
+c) Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch Sozialgesetzbuch
+
+erhält und daneben keine Einkünfte erzielt werden, bei deren Berücksichtigung eine Ausgleichszahlung zu leisten wäre;
 
 4. ein Wohnungsinhaber die Wohnung auf Grund einer Bescheinigung über die Wohnberechtigung (§ 5 des Wohnungsbindungsgesetzes) nutzt, die innerhalb der letzten zwei Jahre, in den Fällen des bis zum 31. Dezember 2001 geltenden § 5 Abs. 1 Satz 2 Buchstabe b des Wohnungsbindungsgesetzes und des ab dem 1. Januar 2002 geltenden § 5 des Wohnungsbindungsgesetzes in Verbindung mit § 27 Abs. 3 Satz 4 Nr. 2 des Wohnungsraumförderungsgesetzes innerhalb der letzten drei Jahre vor Beginn des Leistungszeitraums (§ 4) erteilt worden ist, oder
 
-5. nach dem bis zum 31. Dezember 2001 geltenden § 7 des Wohnungsbindungsgesetzes eine Freistellung ausgesprochen worden ista)für das Gebiet, in dem die Wohnung liegt, oder b)für eine Wohnung unter der Auflage einer höheren Verzinsung oder einer sonstigen laufenden Zahlung für das Gebiet, in dem die Wohnung liegt, oder für eine Wohnung unter der Auflage einer höheren Verzinsung oder einer sonstigen laufenden Zahlung oder nach dem ab dem 1. Januar 2002 geltenden § 7 Abs. 1 des Wohnungsbindungsgesetzes in Verbindung mit § 30 des Wohnraumförderungsgesetzes eine Freistellung für das Gebiet ausgesprochen worden ist, in dem die Wohnung liegt.
+5. nach dem bis zum 31. Dezember 2001 geltenden § 7 des Wohnungsbindungsgesetzes eine Freistellung ausgesprochen worden ist
+
+a) für das Gebiet, in dem die Wohnung liegt, oder
+
+b) für eine Wohnung unter der Auflage einer höheren Verzinsung oder einer sonstigen laufenden Zahlung
+
+oder nach dem ab dem 1. Januar 2002 geltenden § 7 Abs. 1 des Wohnungsbindungsgesetzes in Verbindung mit § 30 des Wohnraumförderungsgesetzes eine Freistellung für das Gebiet ausgesprochen worden ist, in dem die Wohnung liegt.
 
 (2) Von der Erhebung einer Ausgleichszahlung kann für einzelne Wohnungen oder für Wohnungen bestimmter Art ganz oder teilweise abgesehen werden, wenn Tatsachen die Annahme rechtfertigen, dass die Vermietbarkeit dieser Wohnungen sonst während des Leistungszeitraums nicht gesichert wäre.
 
@@ -55,6 +72,8 @@
 2. in den Fällen des § 4 Abs. 4 Satz 3 der Zeitpunkt der Aufforderung nach § 5 Abs. 1 und
 
 3. in den Fällen des § 7 Abs. 2 der Zeitpunkt der Antragstellung
+
+maßgebend.
 
 ### § 4 — Beginn der Ausgleichszahlungen, Leistungszeitraum
 
@@ -120,8 +139,7 @@ Der Antrag kann nur bis spätestens sechs Monate vor Ablauf des Leistungszeitrau
 
 Dieses Gesetz ist auf Inhaber von Wohnungen, die nach dem Gesetz zur Förderung des Bergarbeiterwohnungsbaus im Kohlenbergbau gefördert worden sind, entsprechend anzuwenden, wenn der Wohnungsinhaber nicht wohnungsberechtigt im Sinne des § 4 Abs. 1 Buchstabe a, b oder c des genannten Gesetzes ist.
 
-### § 9 — Geltung für Wohnungen, die mit Wohnungsfürsorgemitteln gefördert
-worden sind
+### § 9 — Geltung für Wohnungen, die mit Wohnungsfürsorgemitteln gefördert worden sind
 
 (1) Dieses Gesetz ist auf Inhaber von steuerbegünstigten oder freifinanzierten Wohnungen, die mit Wohnungsfürsorgemitteln im Sinne der §§ 87a und 111 des Zweiten Wohnungsbaugesetzes gefördert worden sind, entsprechend anzuwenden, solange das Besetzungsrecht besteht. § 2 Abs. 1 Nr. 5 ist nicht anzuwenden.
 

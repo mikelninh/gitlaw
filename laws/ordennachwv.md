@@ -10,8 +10,7 @@
 
 Auf Grund des § 7 Abs. 2, des § 9 Abs. 2 und des § 10 Abs. 1 des Gesetzes über Titel, Orden und Ehrenzeichen vom 26. Juli 1957 (Bundesgesetzbl. I S. 844) - Ordensgesetz - wird mit Zustimmung des Bundesrates verordnet:
 
-## Erster Abschnitt: Nachweis der Verleihung von
-Orden und Ehrenzeichen
+## Erster Abschnitt: Nachweis der Verleihung von Orden und Ehrenzeichen
 
 ### § 1 — Ausstellung eines urkundlichen Besitznachweises
 
@@ -67,9 +66,21 @@ Für die Ausstellung einer Ersatzurkunde nach § 9 Abs. 1 des Ordensgesetzes ist
 
 (1) Die für die Ausstellung der Ersatzurkunde zuständige Behörde leitet eine Ausfertigung des Antrags wie folgt weiter:
 
-1. bei Kriegsauszeichnungen des Zweiten Weltkrieges a)von Angehörigen der früheren Kriegsmarine: an das Bundesarchiv;b)von Angehörigen der früheren Wehrmacht (mit Ausnahme der Kriegsmarine), des Volkssturms im Einsatz, der Waffen-SS, des Reichsarbeitsdienstes und der Organisation Todt: an das Bundesarchiv;c)von Angehörigen der früheren Polizei: an das Bundesarchiv;d)von Personen, die im zivilen öffentlichen Dienst gestanden haben: an die Behörden oder öffentlichen Archive, denen die Personalakten des Antragstellers oder einschlägige Listen und Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen; von Angehörigen der früheren Kriegsmarine: an das Bundesarchiv; von Angehörigen der früheren Wehrmacht (mit Ausnahme der Kriegsmarine), des Volkssturms im Einsatz, der Waffen-SS, des Reichsarbeitsdienstes und der Organisation Todt: an das Bundesarchiv; von Angehörigen der früheren Polizei: an das Bundesarchiv; von Personen, die im zivilen öffentlichen Dienst gestanden haben: an die Behörden oder öffentlichen Archive, denen die Personalakten des Antragstellers oder einschlägige Listen und Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen;
+1. bei Kriegsauszeichnungen des Zweiten Weltkrieges
 
-2. bei nichtmilitärischen Auszeichnungen a)von Personen, die im öffentlichen Dienst gestanden haben: an die Behörden oder öffentlichen Archive, denen die Personalakten des Antragstellers oder einschlägige Listen oder Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen;b)im Übrigen: an die Behörden oder öffentlichen Archive, denen einschlägige Listen oder Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen. von Personen, die im öffentlichen Dienst gestanden haben: an die Behörden oder öffentlichen Archive, denen die Personalakten des Antragstellers oder einschlägige Listen oder Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen; im Übrigen: an die Behörden oder öffentlichen Archive, denen einschlägige Listen oder Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen.
+a) von Angehörigen der früheren Kriegsmarine: an das Bundesarchiv;
+
+b) von Angehörigen der früheren Wehrmacht (mit Ausnahme der Kriegsmarine), des Volkssturms im Einsatz, der Waffen-SS, des Reichsarbeitsdienstes und der Organisation Todt: an das Bundesarchiv;
+
+c) von Angehörigen der früheren Polizei: an das Bundesarchiv;
+
+d) von Personen, die im zivilen öffentlichen Dienst gestanden haben: an die Behörden oder öffentlichen Archive, denen die Personalakten des Antragstellers oder einschlägige Listen und Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen;
+
+2. bei nichtmilitärischen Auszeichnungen
+
+a) von Personen, die im öffentlichen Dienst gestanden haben: an die Behörden oder öffentlichen Archive, denen die Personalakten des Antragstellers oder einschlägige Listen oder Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen;
+
+b) im Übrigen: an die Behörden oder öffentlichen Archive, denen einschlägige Listen oder Akten über die Verleihung von Orden und Ehrenzeichen zur Verfügung stehen.
 
 (2) Der nach § 3 Abs. 3 zuständige Disziplinarvorgesetzte leitet eine Ausfertigung des Antrags von Soldaten an den Bundesminister der Verteidigung, von Beamten in der Bundespolizei an den Bundesminister des Innern, für Bau und Heimat weiter.
 
@@ -117,6 +128,12 @@ Die in § 5 genannten Stellen erledigen den Antrag durch Ausstellung einer Zweit
 
 ### § 9 — Verwundetenabzeichen des zweiten Weltkrieges
 
+(1) Sind bei der Stelle, an die eine Ausfertigung des Antrags weitergeleitet wurde (§ 5 Abs. 1, 2 und 3) Unterlagen über die Verleihung des Verwundetenabzeichens des zweiten Weltkrieges nicht vorhanden oder nicht zu ermitteln, so gibt sie die Ausfertigung des Antrags an die für die Ausstellung der Ersatzurkunde zuständige Behörde, in den Fällen des § 3 Abs. 3 an den Bundesminister für Verteidigung oder den Bundesminister des Innern, für Bau und Heimat ab. Sie vermerkt auf der Ausfertigung des Antrags die durch Kriegseinwirkungen verursachten Verwundungen und Beschädigungen des Antragstellers, die aus ihren Unterlagen ersichtlich sind.
+
+(2) Die für die Ausstellung der Ersatzurkunde zuständige Behörde, in den Fällen des § 3 Abs. 3 der Bundesminister für Verteidigung oder der Bundesminister des Innern, für Bau und Heimat, gibt dem Antragsteller eine Ausfertigung seines Antrags mit den Vermerken nach Absatz 1 Satz 2 zurück, teilt ihm mit, daß Unterlagen über die Verleihung des Verwundetenabzeichens des zweiten Weltkrieges an ihn nicht zu ermitteln sind und weist ihn auf die Möglichkeit, einen Berechtigungsausweis nach dem zweiten Abschnitt dieser Verordnung zu erlangen, hin. Sein Antrag ist damit erledigt.
+
+> § 9 Abs. 1 Satz 1 Kursivdruck: Jetzt "Bundesminister der Verteidigung" § 9 Abs. 2 Satz 1 Kursivdruck: Jetzt "Bundesminister der Verteidigung
+
 ### § 10 — Ausstellung der Ersatzurkunde
 
 Hält die für die Ausstellung der Ersatzurkunde zuständige Behörde den Nachweis der ordnungsgemäßen Verleihung für erbracht und sind keine Tatsachen bekannt, aus denen sich ergibt, daß die Verleihung der Auszeichnung widerrufen oder durch Entziehung oder auf Grund strafgerichtlicher Verurteilung ein Verlust der Auszeichnung eingetreten ist, so stellt sie eine Ersatzurkunde nach dem Muster der Anlage 4 aus.
@@ -129,8 +146,7 @@ Liegen die Voraussetzungen für die Ausstellung einer Ersatzurkunde nach § 10 n
 
 Ablehnende Bescheide nach § 11 und Mitteilungen nach § 9 Abs. 2 sind schriftlich zu erteilen, zu begründen, mit einer Rechtsmittelbelehrung zu versehen und zuzustellen.
 
-## Zweiter Abschnitt: Nachweis von Verwundungen und
-Beschädigungen
+## Zweiter Abschnitt: Nachweis von Verwundungen und Beschädigungen
 
 ### § 13 — Berechtigungsausweis
 
@@ -143,6 +159,8 @@ Beschädigungen
 2. wenn das Besitzzeugnis verlorengegangen ist, der Antragsteller auch nicht im Besitz einer in § 10 Abs. 1 des Ordensgesetzes oder in § 1 Abs. 1 Buchstabe b dieser Verordnung als Besitznachweis anerkannten Urkunde ist und ihm eine Bescheinigung nach § 1 Abs. 1 Buchstabe a dieser Verordnung nicht ausgestellt werden konnte;
 
 3. wenn die Verleihung zwar urkundlich nachgewiesen werden kann, der Antragsteller aber nach der letzten Verleihung wenigstens eine weitere Verwundung oder Beschädigung erlitten hat oder eine Änderung der dauernden Verwundungsfolgen eingetreten ist, die ihn berechtigt, eine höhere als die verliehene Stufe des Verwundetenabzeichens des zweiten Weltkrieges zu tragen.
+
+In anderen Fällen und an Hinterbliebene wird ein Berechtigungsausweis nicht ausgestellt.
 
 ### § 14 — Zuständigkeit
 
@@ -192,8 +210,7 @@ Zuständig für die Ausstellung von Berechtigungsausweisen sind die von den Land
 
 8. bei früheren Wehrmachtsangehörigen Angaben über den Wehrmachts- und Truppenteil, dem der Antragsteller zur Zeit der jeweiligen Verwundung oder Beschädigung angehört hat; bei früheren Angehörigen militärähnlicher Organisationen Angaben über die Dienststellen, denen der Antragsteller zur Zeit der jeweiligen Verwundung oder Beschädigung angehört hat.
 
-### § 18 — Nachweis von Verwundungen und Beschädigungen durch den
-Antragsteller
+### § 18 — Nachweis von Verwundungen und Beschädigungen durch den Antragsteller
 
 Verwundungen oder Beschädigungen kann der Antragsteller der zuständigen Behörde (§ 14) gegenüber nachweisen durch
 
@@ -239,12 +256,24 @@ Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 3 Abs. 1)
+Der Bundesminister des Innern
+
+### Anlage 1 — (zu § 3 Abs. 1) Antrag auf Zustellung eines urkundlichen Besitznachweises
+
+(Inhalt: nicht erfaßtes Muster eines Antrags, Fundstelle: BGBl. Teil III 1133-2, S. 18 - 19)
 
 ### Anlage 2 — (zu § 7 Abs. 1)
 
+(Inhalt: nicht erfaßtes Muster einer Bescheinigung, Fundstelle: BGBl. Teil III 1133-2, S. 20)
+
 ### Anlage 3 — (zu § 7 Abs. 3)
+
+(Inhalt: nicht erfaßtes Muster eines Formblatts, Fundstelle: BGBl. Teil III 1133-2, S. 20)
 
 ### Anlage 4
 
+(Inhalt: nicht erfaßtes Muster einer Ersatzurkunde, Fundstelle: BGBl. Teil III 1133-2, S. 21)
+
 ### Anlage 5 — (zu § 13 Abs. 1)
+
+(Inhalt: nicht erfaßtes Muster eines Berechtigungsausweises, Fundstelle: BGBl. Teil III 1133-2, S. 21)

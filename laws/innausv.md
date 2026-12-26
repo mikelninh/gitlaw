@@ -2,7 +2,8 @@
 
 **Abkürzung:** InnAusV
 **Ausfertigungsdatum:** 2020-01-20
-**Stand:** Die V tritt nach § 20 am 31.12.2028 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 6 G v. 21.2.2025 I Nr. 51
+**Hinweis:** Die V tritt nach § 20 am 31.12.2028 außer Kraft
 
 ---
 
@@ -14,7 +15,13 @@ Diese Verordnung regelt die Innovationsausschreibungen nach § 39n des Erneuerba
 
 Im Sinne dieser Verordnung ist:
 
-1. „Anlagenkombination“ ein Zusammenschluss a)von mehreren Anlagen verschiedener erneuerbarer Energien nach § 3 Nummer 21 des Erneuerbare-Energien-Gesetzes oderb)von Anlagen mit Einrichtungen, die zwischengespeicherte Energie, die ausschließlich aus erneuerbaren Energien stammt, aufnehmen und in elektrische Energie umwandeln,wovon mindestens eine erneuerbare Energie Windenergie an Land oder solare Strahlungsenergie ist, und der über einen gemeinsamen Netzverknüpfungspunkt einspeist, von mehreren Anlagen verschiedener erneuerbarer Energien nach § 3 Nummer 21 des Erneuerbare-Energien-Gesetzes oder von Anlagen mit Einrichtungen, die zwischengespeicherte Energie, die ausschließlich aus erneuerbaren Energien stammt, aufnehmen und in elektrische Energie umwandeln,
+1. „Anlagenkombination“ ein Zusammenschluss
+
+a) von mehreren Anlagen verschiedener erneuerbarer Energien nach § 3 Nummer 21 des Erneuerbare-Energien-Gesetzes oder
+
+b) von Anlagen mit Einrichtungen, die zwischengespeicherte Energie, die ausschließlich aus erneuerbaren Energien stammt, aufnehmen und in elektrische Energie umwandeln,
+
+wovon mindestens eine erneuerbare Energie Windenergie an Land oder solare Strahlungsenergie ist, und der über einen gemeinsamen Netzverknüpfungspunkt einspeist,
 
 2. „Innovationsausschreibung“ eine nach den Vorschriften dieser Verordnung durchgeführte Ausschreibung.
 
@@ -43,6 +50,8 @@ In den Innovationsausschreibungen können nur Gebote für Anlagenkombinationen a
 3. eine Eigenerklärung enthalten, dass die geplanten Anlagen über einen gemeinsamen Netzverknüpfungspunkt einspeisen werden,
 
 4. die jeweiligen Nummern, unter der die Anlagen als Projekte im Register registriert wurden, enthalten, auch wenn die Anlagenkombination Anlagen umfasst, die nicht Windenergieanlagen an Land, Solaranlagen und Biomasseanlagen sind.
+
+Satz 1 Nummer 1 gilt entsprechend auch für die Teile der Anlagenkombination, für die ansonsten die Marktprämie nicht nach § 22 Absatz 2 bis 4 des Erneuerbare-Energien-Gesetzes durch Ausschreibungen ermittelt würde.
 
 (3) Sofern Gebote für Anlagenkombinationen Anlagen enthalten, die nicht Windenergieanlagen an Land oder Biomasseanlagen sind, sind diese Anlagen vor dem Gebotstermin als Projekt im Register zu registrieren.
 
@@ -87,6 +96,8 @@ Für Anlagen, die Zahlungen aufgrund eines Zuschlags in der Innovationsauschreib
 1. sofern die Anlagenkombination einen Speicher enthält, wenn dessen installierte Leistung nicht mindestens 25 Prozent der installierten Gesamtleistung der Anlagenkombination entspricht und die Energiespeicherkapazität nicht mindestens eine Einspeicherung von zwei Stunden der Arbeit der Nennleistung der Energiespeichertechnologie ermöglicht, oder
 
 2. sofern die Anlagenkombination keinen Speicher enthält, wenn sie technisch nicht so beschaffen ist, dass sie für mindestens 25 Prozent ihrer installierten Leistung positive Sekundärregelleistung erbringen kann.
+
+Die Voraussetzungen nach Satz 1 sind jährlich durch die Bestätigung eines Umweltgutachters gegenüber dem Anschlussnetzbetreiber nachzuweisen.
 
 (3) Bei Geboten für Anlagenkombinationen müssen Bieter an den verantwortlichen Übertragungsnetzbetreiber eine Pönale leisten, sofern mehr als 5 Prozent der Gebotsmenge eines bezuschlagten Gebots einer Anlagenkombination nach § 35a des Erneuerbare-Energien-Gesetzes entwertet werden. Die Höhe der Pönale berechnet sich aus der entwerteten Gebotsmenge multipliziert mit 60 Euro pro Kilowatt. § 55 Absatz 6 bis 8 des Erneuerbare-Energien-Gesetzes gilt entsprechend.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** WRMG
 **Ausfertigungsdatum:** 2007-04-29
-**Stand:** Neugefasst gem. Bek. v. 17.7.2013 I 2538;
+**Stand:** zuletzt geändert durch Art. 10 Abs. 3 G v. 27.7.2021 I 3274
+**Hinweis:** Neugefasst gem. Bek. v. 17.7.2013 I 2538;
 
 ---
 
@@ -64,6 +65,13 @@ In den Fällen des § 5 Absatz 2 und § 6 ist ein jeweils auszuwählender Kreis 
 
 (1) Die Wasserversorgungsunternehmen haben dem Verbraucher den Härtebereich des von ihnen abgegebenen Trinkwassers mindestens einmal jährlich, ferner bei jeder nicht nur vorübergehenden Änderung des Härtebereichs in Form von Aufklebern oder in einer ähnlich wirksamen Weise mitzuteilen.
 
+(2) Die Härtebereiche sind wie folgt anzugeben:
+
+| Härtebereich weich | weniger als 1,5 Millimol Calciumcarbonat je Liter, |
+| --- | --- |
+| Härtebereich mittel | 1,5 bis 2,5 Millimol Calciumcarbonat je Liter, |
+| Härtebereich hart | mehr als 2, 5 Millimol Calciumcarbonat je Liter. |
+
 ### § 10 — Übermittlung von Daten zu medizinischen Zwecken
 
 (1) Hersteller von Wasch- und Reinigungsmitteln, die nach dem Inkrafttreten dieses Gesetzes erstmalig im Geltungsbereich dieses Gesetzes in den Verkehr gebracht werden, haben dem Bundesinstitut für Risikobewertung spätestens zum Zeitpunkt ihres erstmaligen Inverkehrbringens unentgeltlich ein Datenblatt nach Anhang VII Abschnitt C der Verordnung (EG) Nr. 648/2004 zu übermitteln, wenn keine Mitteilungspflicht besteht nach
@@ -71,6 +79,8 @@ In den Fällen des § 5 Absatz 2 und § 6 ist ein jeweils auszuwählender Kreis 
 1. Anhang VIII der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1; L 16 vom 20.1.2011, S. 1; L 94 vom 10.4.2015, S. 9), die zuletzt durch die Verordnung (EU) 2017/542 (ABl. L 78 vom 23.3.2017, S. 1) geändert worden ist, in ihrer jeweils geltenden Fassung, oder
 
 2. Artikel 13 der Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel (ABl. L 342 vom 22.12.2009, S. 59), die zuletzt durch die Verordnung (EU) 2016/1198 (ABl. L 198 vom 23.7.2016, S. 10) geändert worden ist, in ihrer jeweils geltenden Fassung.
+
+Die Übermittlung hat auf elektronischem Weg in vom Bundesinstitut für Risikobewertung vorgegebener Form zu erfolgen. § 16e Absatz 3 des Chemikaliengesetzes gilt entsprechend. Die Sätze 1 bis 3 gelten im Falle einer Änderung der zu übermittelnden Daten entsprechend. Die Informations- und Behandlungszentren für Vergiftungen dürfen die Angaben nach Satz 1 medizinischem Personal nur insoweit mitteilen, als sie dies im Einzelfall für erforderlich halten, um Anfragen medizinischen Inhalts zu bearbeiten und mit der Nennung von vorbeugenden und heilenden Maßnahmen zu beantworten. Die Angaben nach Satz 1 sind von den Informations- und Behandlungszentren für Vergiftungen und medizinischem Personal vertraulich zu behandeln und dürfen nur für medizinische Zwecke verwendet werden.
 
 (2) Das Bundesinstitut für Risikobewertung teilt dem Umweltbundesamt den Namen des Herstellers und den Handelsnamen des Wasch- und Reinigungsmittels mit. Satz 1 gilt auch im Falle des § 16e Absatz 1 des Chemikaliengesetzes.
 

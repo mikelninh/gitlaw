@@ -22,7 +22,15 @@
 
 (2) Die Erhebungen erstrecken sich auf
 
-1. folgende Wirtschaftsgruppen des Anhangs I der Verordnung (EG) Nr. 1893/2006 in Verbindung mit der vom Statistischen Bundesamt daraus erstellten Klassifikation der Wirtschaftszweige: a)55.1 – Hotels, Gasthöfe und Pensionen,b)55.2 – Ferienunterkünfte und ähnliche Beherbergungsstätten,c)55.3 – Campingplätze,d)55.4 – Vermittlungstätigkeiten für Beherbergungsdienstleistungen; 55.1 – Hotels, Gasthöfe und Pensionen, 55.2 – Ferienunterkünfte und ähnliche Beherbergungsstätten, 55.3 – Campingplätze, 55.4 – Vermittlungstätigkeiten für Beherbergungsdienstleistungen;
+1. folgende Wirtschaftsgruppen des Anhangs I der Verordnung (EG) Nr. 1893/2006 in Verbindung mit der vom Statistischen Bundesamt daraus erstellten Klassifikation der Wirtschaftszweige:
+
+a) 55.1 – Hotels, Gasthöfe und Pensionen,
+
+b) 55.2 – Ferienunterkünfte und ähnliche Beherbergungsstätten,
+
+c) 55.3 – Campingplätze,
+
+d) 55.4 – Vermittlungstätigkeiten für Beherbergungsdienstleistungen;
 
 2. Schulungsheime;
 

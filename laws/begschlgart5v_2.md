@@ -1,5 +1,4 @@
-# Zweite Verordnung zu Artikel V des Zweiten Gesetzes zur Änderung des
-Bundesentschädigungsgesetzes
+# Zweite Verordnung zu Artikel V des Zweiten Gesetzes zur Änderung des Bundesentschädigungsgesetzes
 
 **Abkürzung:** BEGSchlGArt5V 2
 **Ausfertigungsdatum:** 1984-06-27

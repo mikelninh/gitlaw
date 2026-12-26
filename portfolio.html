@@ -329,7 +329,7 @@
         <div class="jd">"Data pipelines + automated regulatory updates."</div>
         <div class="built"><strong>Parser-Pipeline + wöchentlicher Auto-Update-Cron</strong>
           Crawl <code>gesetze-im-internet.de</code> → Parse → Markdown → FAISS. Sonntags-Cron prüft neue BGH-Urteile via OpenAI Structured Outputs, öffnet PR mit Diff. Separater Workflow für Gesetzesänderungen.<br>
-          <code><a href="https://github.com/mikelninh/gitlaw/blob/main/parser/fetch_all.py">parser/fetch_all.py</a></code> · <code><a href="https://github.com/mikelninh/gitlaw/blob/main/.github/workflows/update-laws.yml">update-laws.yml</a></code>
+          <code><a href="https://github.com/mikelninh/gitlaw/blob/main/parser/update_corpus.py">parser/update_corpus.py</a></code> · <code><a href="https://github.com/mikelninh/gitlaw/blob/main/.github/workflows/update-laws.yml">update-laws.yml</a></code>
         </div>
       </div>
     </div>

@@ -72,6 +72,8 @@ Jede Person hat das Recht, sich in Angelegenheiten der Opfer der SED-Diktatur un
 
 2. durch Entlassung auf Verlangen der oder des Opferbeauftragten.
 
+Die Abberufung und die Entlassung werden mit der Aushändigung der Entlassungsurkunde wirksam. Auf Ersuchen der Präsidentin oder des Präsidenten des Deutschen Bundestages ist die oder der Opferbeauftragte verpflichtet, die Geschäfte bis zur Ernennung einer Nachfolgerin oder eines Nachfolgers weiterzuführen.
+
 (4) Der Deutsche Bundestag kann auf Antrag des Ausschusses für Kultur und Medien die Präsidentin oder den Präsidenten des Deutschen Bundestages beauftragen, die oder den Opferbeauftragten abzuberufen. Der Beschluss bedarf der Zustimmung der Mehrheit der Mitglieder des Deutschen Bundestages.
 
 (5) Die oder der Opferbeauftragte kann jederzeit die eigene Entlassung verlangen. Die Präsidentin oder der Präsident des Deutschen Bundestages spricht die Entlassung aus.
@@ -99,6 +101,8 @@ Jede Person hat das Recht, sich in Angelegenheiten der Opfer der SED-Diktatur un
 (1) Die oder der Opferbeauftragte hat ihren oder seinen Sitz beim Deutschen Bundestag.
 
 (2) Der oder dem Opferbeauftragten werden Beschäftigte für die Erfüllung ihrer oder seiner Aufgaben beigegeben. Die Beamtinnen und Beamten bei der oder dem Opferbeauftragten sind Beamtinnen und Beamte des Deutschen Bundestages nach § 129 des Bundesbeamtengesetzes. Die oder der Opferbeauftragte ist Vorgesetzte oder Vorgesetzter der ihr oder ihm beigegebenen Beschäftigten.
+
+(3) Eine Beschäftigung von ehemaligen Mitarbeiterinnen und Mitarbeitern des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik im Sinne des § 6 Absatz 4 des Stasi-Unterlagen-Gesetzes bei der oder dem Opferbeauftragten ist unzulässig.
 
 (4) Die ihr oder ihm für die Erfüllung der Aufgaben zur Verfügung zu stellende notwendige Personal- und Sachausstattung ist im Einzelplan des Deutschen Bundestages in einem eigenen Kapitel auszuweisen.
 

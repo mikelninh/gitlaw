@@ -60,6 +60,8 @@ Zur Sicherung der Energieversorgung werden nach Maßgabe dieses Gesetzes Vorrät
 
 2. Vorräte an Erdölerzeugnissen gemäß Absatz 1 Nummer 2 mit ihrem Rohöläquivalent, das sich durch Multiplikation der Summe dieser Mengen mit dem Faktor 1,2 ergibt.
 
+Von den so ermittelten Anrechnungsmengen wird jeweils ein Anteil von 10 Prozent abgezogen.
+
 (6) Für die Erfüllung der Bevorratungspflicht können Vorräte berücksichtigt werden, die sich im Geltungsbereich dieses Gesetzes oder in einem anderen Mitgliedstaat der Europäischen Union befinden und wie folgt gehalten werden:
 
 1. in Vorratsbehältern von Raffinerien,
@@ -74,6 +76,34 @@ Zur Sicherung der Energieversorgung werden nach Maßgabe dieses Gesetzes Vorrät
 
 6. in Form von Tankbodeninhalten.
 
+Nicht für die Erfüllung der Bevorratungspflicht zu berücksichtigen sind noch nicht gefördertes Erdöl und Vorräte, die wie folgt gehalten werden:
+
+1. in Ölleitungen,
+
+2. in Straßentankwagen,
+
+3. in Eisenbahnkesselwagen,
+
+4. auf Leichtern,
+
+5. auf Küstentankschiffen,
+
+6. in Bunkern von Schiffen,
+
+7. in Tankstellen,
+
+8. in Einzelhandelsgeschäften,
+
+9. von sonstigen Verbrauchern,
+
+10. als Betriebsvorräte,
+
+11. auf Binnentankschiffen,
+
+12. auf Tankschiffen auf See oder
+
+13. als militärische Vorräte.
+
 (7) Die Bevorratungspflicht kann nicht mit Beständen erfüllt werden, die für ein vorratspflichtiges Unternehmen oder eine sonstige vorratspflichtige Stelle eines anderen Staates zur Verfügung gehalten werden.
 
 ### § 5 — Spezifische Vorräte
@@ -87,6 +117,8 @@ Zur Sicherung der Energieversorgung werden nach Maßgabe dieses Gesetzes Vorrät
 2. Dieselkraftstoff und Heizöl Extra Leicht sowie für
 
 3. Flugturbinenkraftstoff auf Petroleumbasis,
+
+sofern diese als spezifische Vorräte ausgewählt wurden.
 
 (3) Die Summe der Rohöläquivalente der im Inland verbrauchten Mengen an Erdölerzeugnissen, die als spezifische Vorräte ausgewählt wurden, muss in dem Kalenderjahr vor dem Bevorratungszeitraum mindestens 75 Prozent des Rohöläquivalents des Inlandsverbrauchs nach Absatz 4 ausmachen. Bei der Berechnung der in Satz 1 genannten Mengen gilt § 3 Absatz 5 entsprechend. Die in Satz 1 genannten Rohöläquivalente ergeben sich durch Multiplikation der jeweiligen Mengen an Erdölerzeugnissen mit dem Faktor 1,2.
 
@@ -113,6 +145,8 @@ Zur Sicherung der Energieversorgung werden nach Maßgabe dieses Gesetzes Vorrät
 1. innerhalb von 90 Tagen, soweit es sich um Erdölerzeugnisse und Komponenten handelt,
 
 2. innerhalb von 150 Tagen, soweit es sich um Erdöl handelt.
+
+In Ausnahmefällen können die in Satz 1 genannten Fristen bei unterirdischer Lagerung um bis zu 10 Prozent überschritten werden, wenn dadurch diese Vorratsräume wirtschaftlicher zu nutzen sind und die Sicherung der Versorgung mit Erdölerzeugnissen nicht beeinträchtigt wird.
 
 (5) Für den Erwerb von Vorräten legt der Beirat auf Vorschlag des Vorstandes Richtlinien fest.
 
@@ -187,6 +221,8 @@ Zur Sicherung der Energieversorgung werden nach Maßgabe dieses Gesetzes Vorrät
 5. sofortigen Reaktion in Fällen von besonderer Dringlichkeit oder
 
 6. Behebung lokaler Krisensituationen
+
+durch Rechtsverordnung, die der Zustimmung des Bundesrates bedarf, zu regeln, dass vorübergehend geringere Mengen an Erdöl, an Erdölerzeugnissen oder an einer Kombination aus beiden gehalten werden, als nach diesem Gesetz vorgeschrieben ist (Freigabe). In dieser Rechtsverordnung kann dem Bundesamt für Wirtschaft und Ausfuhrkontrolle die Befugnis eingeräumt werden, den Erdölbevorratungsverband zu verpflichten, bestimmten Abnehmern Erdöl oder Erdölerzeugnisse bereitzustellen, soweit dies erforderlich ist, um die Versorgung der Bevölkerung oder öffentlicher Einrichtungen mit lebenswichtigen Gütern oder Leistungen sicherzustellen. Die Sicherheit der Energieversorgung insgesamt in den von den Unternehmen belieferten Regionen ist dabei angemessen zu berücksichtigen. Soll lediglich lokalen Störungen entgegengewirkt werden, kann diese Rechtsverordnung auf einzelne Vorratslager beschränkt werden. Einer Zustimmung des Bundesrates bedarf es nicht, sofern sich die Freigabe auf einen Zeitraum von nicht mehr als sechs Monaten erstreckt.
 
 (2) Die Rechtsverordnung nach Absatz 1 Satz 1 ist aufzuheben, sobald die ihren Erlass rechtfertigenden Gründe wegfallen.
 
@@ -352,11 +388,23 @@ Organe des Erdölbevorratungsverbandes sind
 
 (2) Die Höhe des jeweiligen Beitrags richtet sich nach den von dem Mitglied eingeführten und hergestellten Mengen an Erdölerzeugnissen des § 13 Absatz 1 abzüglich
 
-1. der ausgeführten Mengen mit Ausnahme a)der Mengen in der vorübergehenden Verwahrung, im Versandverfahren, in Freizonen, in Zolllagern oder in der aktiven Veredelung, die gemäß Satz 3 nicht als eingeführt gelten,b)des Inhalts der Treibstofftanks von Kraftfahrzeugen, Schienenfahrzeugen, Schiffen oder Flugzeugen, der Mengen in der vorübergehenden Verwahrung, im Versandverfahren, in Freizonen, in Zolllagern oder in der aktiven Veredelung, die gemäß Satz 3 nicht als eingeführt gelten, des Inhalts der Treibstofftanks von Kraftfahrzeugen, Schienenfahrzeugen, Schiffen oder Flugzeugen,
+1. der ausgeführten Mengen mit Ausnahme
+
+a) der Mengen in der vorübergehenden Verwahrung, im Versandverfahren, in Freizonen, in Zolllagern oder in der aktiven Veredelung, die gemäß Satz 3 nicht als eingeführt gelten,
+
+b) des Inhalts der Treibstofftanks von Kraftfahrzeugen, Schienenfahrzeugen, Schiffen oder Flugzeugen,
 
 2. der Mengen, die zum Bebunkern von Seeschiffen im Sinne des § 4 Nummer 2 in Verbindung mit § 8 Absatz 1 Nummer 1 und 4 des Umsatzsteuergesetzes in der Fassung der Bekanntmachung vom 21. Februar 2005 (BGBl. I S. 386), das zuletzt durch Artikel 2 des Gesetzes vom 5. April 2011 (BGBl. I S. 554) geändert worden ist, verwendet werden,
 
-3. der Mengen, a)die einer Weiterverarbeitung in einem Mineralölherstellungsbetrieb zugeführt werden,b)die der chemischen Weiterverarbeitung zur nichtenergetischen Nutzung zugeführt werden, wenn dieser Gesamtvorgang einem kontinuierlichen Produktionsablauf vergleichbar ist, oderc)die einem auch nach Vermischung nicht beitragspflichtigen Erdölerzeugnis zugemischt werden, wenn das Mischprodukt für eine Bebunkerung im Sinne der Nummer 2 verwendet wird, dieser Abzug geltend gemacht wird und derjenige, der den Abzug geltend macht, dieses bis zum Ablauf des übernächsten Kalendermonats nach der Mischung nachweisen kann, wobei für diese geltend gemachten zugemischten Mengen die Abzugsmöglichkeit nach Nummer 2 entfällt und die Prüfungsrechte des Erdölbevorratungsverbandes nach Absatz 3 Satz 3 und § 38 Absatz 2 und 4 unberührt bleiben. die einer Weiterverarbeitung in einem Mineralölherstellungsbetrieb zugeführt werden, die der chemischen Weiterverarbeitung zur nichtenergetischen Nutzung zugeführt werden, wenn dieser Gesamtvorgang einem kontinuierlichen Produktionsablauf vergleichbar ist, oder die einem auch nach Vermischung nicht beitragspflichtigen Erdölerzeugnis zugemischt werden, wenn das Mischprodukt für eine Bebunkerung im Sinne der Nummer 2 verwendet wird, dieser Abzug geltend gemacht wird und derjenige, der den Abzug geltend macht, dieses bis zum Ablauf des übernächsten Kalendermonats nach der Mischung nachweisen kann, wobei für diese geltend gemachten zugemischten Mengen die Abzugsmöglichkeit nach Nummer 2 entfällt und die Prüfungsrechte des Erdölbevorratungsverbandes nach Absatz 3 Satz 3 und § 38 Absatz 2 und 4 unberührt bleiben.
+3. der Mengen,
+
+a) die einer Weiterverarbeitung in einem Mineralölherstellungsbetrieb zugeführt werden,
+
+b) die der chemischen Weiterverarbeitung zur nichtenergetischen Nutzung zugeführt werden, wenn dieser Gesamtvorgang einem kontinuierlichen Produktionsablauf vergleichbar ist, oder
+
+c) die einem auch nach Vermischung nicht beitragspflichtigen Erdölerzeugnis zugemischt werden, wenn das Mischprodukt für eine Bebunkerung im Sinne der Nummer 2 verwendet wird, dieser Abzug geltend gemacht wird und derjenige, der den Abzug geltend macht, dieses bis zum Ablauf des übernächsten Kalendermonats nach der Mischung nachweisen kann, wobei für diese geltend gemachten zugemischten Mengen die Abzugsmöglichkeit nach Nummer 2 entfällt und die Prüfungsrechte des Erdölbevorratungsverbandes nach Absatz 3 Satz 3 und § 38 Absatz 2 und 4 unberührt bleiben.
+
+Mitglieder können die Mengen des Satzes 1 Nummer 1 bis 3 nur geltend machen, wenn sie diese Abzugstatbestände selbst verwirklicht haben. Befinden sich die in Satz 1 genannten Erdölerzeugnisse bei oder nach dem Verbringen in den Geltungsbereich dieses Gesetzes in der vorübergehenden Verwahrung, im Versandverfahren, in einer Freizone, einem Zolllager oder in der aktiven Veredelung, so gelten sie erst mit dem Entstehen einer Einfuhrabgabenschuld als eingeführt, es sei denn, die Erdölerzeugnisse werden in der Freizone verbraucht, verwendet oder anderweitig verarbeitet. Für die Bestimmung des Ausführers ist § 2 Absatz 2 des Außenwirtschaftsgesetzes in der Fassung der Bekanntmachung vom 6. Juni 2013 (BGBl. I S. 1482), das zuletzt durch Artikel 6 des Gesetzes vom 3. Dezember 2015 (BGBl. I S. 2178) geändert worden ist, anzuwenden. § 2 Absatz 2 Satz 2 des Außenwirtschaftsgesetzes ist in Bezug auf die Verwirklichung des Ausfuhrtatbestandes durch ein Mitglied mit der Maßgabe anzuwenden, dass als Ausführer die in dem in § 13 Absatz 1 genannten Gebiet ansässige Vertragspartei gilt, wenn die Verfügungsrechte über die Güter einer außerhalb des in § 13 Absatz 1 genannten Gebietes ansässigen Vertragspartei zustehen. Der Ausfuhr steht das sonstige Verbringen aus dem Geltungsbereich dieses Gesetzes gleich.
 
 (3) Übersteigen im Einzelfall die Abzugsmengen die Herstellungs- und Einfuhrmengen, besteht insoweit gegenüber dem Erdölbevorratungsverband ein Anspruch auf Beitragserstattung. Ein Anspruch auf Beitragserstattung kann auch von denjenigen geltend gemacht werden, die, ohne Mitglied zu sein, einen Tatbestand des Absatzes 2 verwirklicht haben (Nichtmitglieder). Wird ein Antrag auf Beitragserstattung gestellt, sind die für Mitglieder geltenden Auskunfts- und Nachweispflichten des § 38 Absatz 2 und 4 für Nichtmitglieder entsprechend anzuwenden. Die Antragstellung der Nichtmitglieder hat entsprechend der in der Beitragssatzung vorgegebenen Form zu erfolgen.
 
@@ -400,6 +448,8 @@ Organe des Erdölbevorratungsverbandes sind
 
 2. einen Vergleich nur abschließen, wenn dies für ihn zweckmäßig und wirtschaftlich ist.
 
+Die Aufhebung, die Änderung und der Vergleich nach Satz 1 bedürfen bei Überschreiten bestimmter Schwellenwerte der Einwilligung durch den Beirat. Näheres regelt das Finanzstatut.
+
 (4) Der Erdölbevorratungsverband darf Ansprüche nur
 
 1. stunden, wenn die sofortige Einziehung mit erheblichen Härten für den Anspruchsgegner verbunden wäre und der Anspruch durch die Stundung nicht gefährdet wird; die Stundung soll gegen angemessene Verzinsung und in der Regel nur gegen Sicherheitsleistung gewährt werden;
@@ -407,6 +457,8 @@ Organe des Erdölbevorratungsverbandes sind
 2. niederschlagen, wenn feststeht, dass die Einziehung keinen Erfolg haben wird oder wenn die Kosten der Einziehung außer Verhältnis zur Höhe des Anspruchs stehen;
 
 3. erlassen, wenn die Einziehung nach Lage des Einzelfalls für den Anspruchsgegner eine besondere Härte bedeuten würde; das Gleiche gilt für die Erstattung oder Anrechnung von geleisteten Beträgen und für die Freigabe von Sicherheiten.
+
+Die Stundung, die Niederschlagung und der Erlass von Ansprüchen nach den Nummern 1 bis 3 bedürfen bei Überschreitung bestimmter Schwellenwerte der Einwilligung durch den Beirat. Näheres regelt das Finanzstatut. Andere Regelungen in Rechtsvorschriften bleiben unberührt.
 
 ### § 27 — Aufstellung des Wirtschaftsplans
 
@@ -447,6 +499,8 @@ Organe des Erdölbevorratungsverbandes sind
 1. der Bilanz und
 
 2. der Gewinn-und-Verlust-Rechnung.
+
+Der Jahresabschluss ist um einen Anhang sowie um eine Kapitalflussrechnung zu erweitern, die mit der Bilanz- und der Gewinn-und-Verlust-Rechnung eine Einheit bilden.
 
 (2) Dem Jahresabschluss ist ein Lagebericht beizufügen.
 
@@ -556,11 +610,15 @@ Organe des Erdölbevorratungsverbandes sind
 
 2. solchen juristischen und natürlichen Personen, bei denen auf Grund bestimmter Tatsachen anzunehmen ist, dass sie eine Tätigkeit ausüben, die die Mitgliedschaft im Erdölbevorratungsverband begründet.
 
+Die in Satz 2 Nummer 1 und 2 genannten Personen haben die in Satz 1 bezeichneten Maßnahmen zu dulden.
+
 (5) Das Bundesministerium für Wirtschaft und Energie, das Bundesamt für Wirtschaft und Ausfuhrkontrolle und der Erdölbevorratungsverband haben die Personen zu unterstützen, die von der Kommission der Europäischen Union mit der Durchführung von Überprüfungen der Notfallvorsorge beauftragt sind. Sie stellen für ihren Zuständigkeitsbereich sicher, dass diesen Personen während der üblichen Betriebs- und Geschäftszeiten Zugang gewährt wird zu
 
 1. allen Unterlagen im Zusammenhang mit den Vorräten sowie
 
 2. ihren Betriebsgrundstücken und Geschäftsräumen von Standorten, an denen Vorräte gehalten werden, und zu allen damit zusammenhängenden Dokumenten.
+
+Informationen, die diese Personen im Rahmen dieser Überprüfungen erlangen, dürfen an Unbefugte nicht weitergegeben werden. Vertreter des Bundesministeriums für Wirtschaft und Energie, des Erdölbevorratungsverbandes und des Bundesamtes für Wirtschaft und Ausfuhrkontrolle können Überprüfungsmaßnahmen der Kommission der Europäischen Union begleiten.
 
 (6) Die in Absatz 9 genannten Personen sowie diejenigen, die mit der Verwaltung von Vorräten einschließlich von spezifischen Vorräten betraut sind, haben dem Bundesministerium für Wirtschaft und Energie, dem Bundesamt für Wirtschaft und Ausfuhrkontrolle, dem Erdölbevorratungsverband und den Personen der Kommission der Europäischen Union, die mit der Durchführung von Überprüfungen der Notfallvorsorge beauftragt sind, während der üblichen Betriebs- und Geschäftszeiten
 

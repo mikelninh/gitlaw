@@ -1,6 +1,4 @@
-# Gesetz zur Anpassung verschiedener Vorschriften über die
-Finanzbeziehungen zwischen dem Bund und den Ländern an die Neuregelung der
-Finanzverfassung
+# Gesetz zur Anpassung verschiedener Vorschriften über die Finanzbeziehungen zwischen dem Bund und den Ländern an die Neuregelung der Finanzverfassung
 
 **Abkürzung:** FAnpG
 **Ausfertigungsdatum:** 1971-08-30
@@ -22,8 +20,7 @@ Finanzverfassung
 
 ### (XXXX) Art 5 bis 11
 
-## Teil III: Anpassung des Gesetzes zur Förderung der
-Stabilität und des Wachstums der Wirtschaft
+## Teil III: Anpassung des Gesetzes zur Förderung der Stabilität und des Wachstums der Wirtschaft
 
 ### Art 12
 

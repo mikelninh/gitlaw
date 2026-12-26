@@ -1,6 +1,4 @@
-# Verordnung über die Zuweisung von Aufgaben und Befugnissen einer
-Entschädigungseinrichtung an die Entschädigungseinrichtung
-deutscher Banken GmbH
+# Verordnung über die Zuweisung von Aufgaben und Befugnissen einer Entschädigungseinrichtung an die Entschädigungseinrichtung deutscher Banken GmbH
 
 **Abkürzung:** EntschdtBankV
 **Ausfertigungsdatum:** 1998-08-24

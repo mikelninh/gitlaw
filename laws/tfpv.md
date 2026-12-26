@@ -32,23 +32,25 @@ In der theoretischen Prüfung ist festzustellen, ob der Prüfling über die Fach
 
 (2) Zur Prüfung wird zugelassen, wer
 
-1.
+1. eine Ausbildung zum Erwerb des Triebfahrzeugführerscheins entsprechend den Anforderungen nach § 6 in Verbindung mit Anlage 5 der Triebfahrzeugführerscheinverordnung absolviert hat,
 
-2.
+2. das 19. Lebensjahr vollendet hat oder das 17. Lebensjahr vollendet hat und zusätzlich die Voraussetzungen des § 5 Absatz 1 Satz 2 der Triebfahrzeugführerscheinverordnung erfüllt und
 
-3.
+3. folgende Dokumente dem Antrag beifügt:
 
-a)
+a) eine Bescheinigung der Ausbildungsorganisation über die nach Nummer 1 erforderliche Ausbildung,
 
-b)
+b) Nachweise über die in Nummer 2 genannten Voraussetzungen,
 
-c)
+c) eine Erklärung darüber, ob er eine der folgenden Prüfungen nicht bestanden hat:
 
-aa)
+aa) eine Triebfahrzeugführerschein-Prüfung nach dieser Verordnung oder in einem anderen Mitgliedstaat der Europäischen Union oder
 
-bb)
+bb) eine Eisenbahnfahrzeug-Führerschein-Prüfung nach den bis zum 28. November 2013 angewandten Bestimmungen
 
-d)
+und
+
+d) eine Erklärung darüber, ob er sich bereits in einem Prüfungsverfahren bei einer anderen Prüfungsorganisation befindet.
 
 ### § 5 — Entscheidung über die Zulassung
 
@@ -58,13 +60,13 @@ d)
 
 (3) Die Zulassung darf nur abgelehnt werden, wenn
 
-1.
+1. die in § 4 Absatz 2 Nummer 1 und 2 genannten Voraussetzungen nicht erfüllt sind,
 
-2.
+2. die in § 4 Absatz 2 Nummer 3 genannten Unterlagen unvollständig sind,
 
-3.
+3. der Prüfungsbewerber sich bereits bei einer anderen Prüfungsorganisation zur Prüfung angemeldet hat oder
 
-4.
+4. der Prüfungsbewerber die Prüfung für den Erwerb des Triebfahrzeugführerscheins nach § 20 Absatz 4 Satz 1 oder eine Eisenbahnführerschein-Prüfung nach den bis zum 28. November 2013 angewandten Bestimmungen endgültig nicht bestanden hat und die Voraussetzungen einer erneuten Prüfung nach § 21 nicht vorliegen.
 
 ## Dritter Abschnitt: Durchführung der Prüfung
 
@@ -72,19 +74,19 @@ d)
 
 Die Prüfungsorganisation
 
-1.
+1. soll mindestens einmal innerhalb von zwölf Monaten Prüfungen durchführen,
 
-2.
+2. setzt die Prüfungstermine und -orte fest und gibt diese mindestens vier Wochen vor Prüfungsbeginn den zugelassenen Prüflingen schriftlich bekannt, wobei sie die Prüflinge auch informiert über
 
-a)
+a) den Prüfungsablauf,
 
-b)
+b) die jeweilige Dauer des schriftlichen und des mündlichen Teils der Prüfung,
 
-c)
+c) die während des schriftlichen und des mündlichen Teils der Prüfung zugelassenen Arbeits- und Hilfsmittel, die von den Prüflingen zur Prüfung mitzubringen sind, sowie
 
-d)
+d) die pseudonyme Kennziffer, die der Prüfling im Rahmen des schriftlichen Teils der Prüfung verwenden muss,
 
-3.
+3. bereitet sämtliche Prüfungsunterlagen einschließlich der Prüfungsaufgaben für den schriftlichen Teil der Prüfung vor; die Prüfungsaufgaben sind vertraulich zu behandeln.
 
 ### § 7 — Anforderungen an die Prüfer
 
@@ -98,9 +100,11 @@ d)
 
 (2) Die Prüfung wird in der Regel in deutscher Sprache abgelegt. Auf Antrag des Prüflings kann die Prüfung auch in einer Sprache eines anderen Mitgliedstaates der Europäischen Union durchgeführt werden. Über den Antrag nach Satz 2 entscheidet die Prüfungsorganisation. Wird die Prüfung in der Sprache eines anderen Mitgliedstaates der Europäischen Union durchgeführt, muss die Prüfungsorganisation sicherstellen, dass
 
-1.
+1. die Prüfer über ausreichende Sprachkenntnisse entsprechend dem Niveau B 2 des Gemeinsamen europäischen Referenzrahmens für Sprachen verfügen und
 
-2.
+2. der Prüfling über ausreichende Sprachkenntnisse entsprechend dem Niveau B 1 des Gemeinsamen europäischen Referenzrahmens für Sprachen verfügt.
+
+Amtlicher Hinweis: Dieser Referenzrahmen ist erschienen unter dem Titel „Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen, Begleitband", ISBN: 978-3-12-676999-0, © Ernst Klett Sprachen GmbH, Stuttgart, 2020.
 
 ### § 9 — Schriftlicher Teil der Prüfung
 
@@ -136,11 +140,11 @@ d)
 
 (2) Die Aufsichtsperson oder der Vorsitzende hat den Prüfling jeweils vor Beginn des schriftlichen und des mündlichen Teils der Prüfung über Folgendes zu belehren:
 
-1.
+1. die zur Verfügung stehende Zeit,
 
-2.
+2. die während der Prüfung zugelassenen Arbeits- und Hilfsmittel sowie
 
-3.
+3. die Folgen von Täuschungen und Ordnungsverstößen.
 
 ### § 12 — Täuschungen und Ordnungsverstöße
 
@@ -152,17 +156,17 @@ d)
 
 (1) Die Prüfung gilt als nicht angetreten, wenn der Prüfling
 
-1.
+1. seinen Rücktritt von der Prüfung vor Bekanntgabe der ersten Aufgabe des schriftlichen Teils der Prüfung schriftlich oder zu Protokoll erklärt,
 
-2.
+2. zum schriftlichen Teil der Prüfung aus wichtigem Grund nicht erscheint,
 
-3.
+3. den schriftlichen Teil der Prüfung aus wichtigem Grund nicht beendet.
 
 (2) Die Prüfung gilt insgesamt als nicht bestanden, wenn der Prüfling
 
-1.
+1. zum schriftlichen Teil der Prüfung nicht erscheint und die Voraussetzungen des Absatzes 1 Nummer 1 oder Nummer 2 nicht vorliegen,
 
-2.
+2. nach Beginn des schriftlichen Teils der Prüfung ohne Vorliegen eines wichtigen Grundes zurücktritt.
 
 (3) Hat der Prüfling den schriftlichen Teil der Prüfung abgelegt und tritt er vor der mündlichen Prüfung aus wichtigem Grund zurück, ist die Leistung des schriftlichen Teils von der Prüfungsorganisation anzuerkennen. Die Prüfungsorganisation lädt den Prüfling unverzüglich, spätestens jedoch sechs Monate nach dem Termin des schriftlichen Teils der Prüfung erneut zum mündlichen Teil der Prüfung.
 
@@ -184,19 +188,33 @@ Der schriftliche und der mündliche Teil der Prüfung sind von den Prüfern mit 
 
 (1) Die theoretische Prüfung ist bestanden, wenn nach § 7 Absatz 4 Satz 1 und 2 der Triebfahrzeugführerscheinverordnung in Verbindung mit Anlage 2 dieser Verordnung
 
+1. sowohl der schriftliche als auch der mündliche Teil der Prüfung mit mindestens „ausreichend“ bewertet wurde und
+
+2. Fragen, bei denen mangelndes Wissen in der Wirklichkeit eine Gefährdung des Bahnbetriebes zur Folge haben kann, richtig beantwortet wurden.
+
+(2) Für das Gesamtprüfungsergebnis der theoretischen Prüfung ist der Mittelwert aus den Dezimalnoten des schriftlichen und des mündlichen Teils zu bilden. Das Gesamtergebnis lautet bei einem Notenmittelwert
+
 1.
+
+| von 1,00 bis 1,49 | „sehr gut“, |
+| --- | --- |
 
 2.
 
-(2) Für das Gesamtprüfungsergebnis der theoretischen Prüfung ist der Mittelwert aus den Dezimalnoten des schriftlichen und des mündlichen Teils zu bilden. Das Gesamtergebnis lautet bei einem Notenmittelwert Der Notenmittelwert wird auf zwei Dezimalstellen hinter dem Komma ohne Auf- und Abrundung berechnet.
-
-1.
-
-2.
+| von 1,50 bis 2,44 | „gut“, |
+| --- | --- |
 
 3.
 
+| von 2,45 bis 3,34 | „befriedigend“, |
+| --- | --- |
+
 4.
+
+| von 3,35 bis 4,00 | „ausreichend“. |
+| --- | --- |
+
+Der Notenmittelwert wird auf zwei Dezimalstellen hinter dem Komma ohne Auf- und Abrundung berechnet.
 
 (3) Der Vorsitzende der mündlichen Prüfung stellt auf Grund der Bewertung der einzelnen Prüfungsleistungen das Gesamtprüfungsergebnis für die theoretische Prüfung fest.
 
@@ -248,24 +266,79 @@ Die Prüfungsorganisation stellt dem Prüfling über das Nichtbestehen der theor
 
 Die zuständige Behörde kann die Prüfungsorganisation auffordern,
 
-1.
+1. die Prüfungstermine mitzuteilen,
 
-2.
+2. über die Entwicklung der Prüfungen Bericht zu erstatten; dabei sind insbesondere die Anzahl der Prüfungen und die Benotungen in nicht personenbezogener Form anzugeben,
 
-3.
+3. ein Berichterstattungsverfahren einzuführen, das vorschreibt, dass bestimmte Informationen in regelmäßigen Abständen oder auf Anfrage zu übermitteln sind, und
 
-4.
+4. Zugang zu allen Unterlagen zu ermöglichen, die für die Vorbereitung, Durchführung und Bewertung der Prüfungen relevant sind.
 
-### Anlage 1 — (zu § 9 Absatz 3 und § 10 Absatz 6)
+### Anlage 1 — (zu § 9 Absatz 3 und § 10 Absatz 6) Prüfungsniederschrift
+
+(Fundstelle: BGBl. I 2013, 4013; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| zur Triebfahrzeugführerscheinprüfung vom . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| --- | --- | --- |
+| durch (Prüfstelle/Prüfer(in)) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Ort: . . . . . . . . . . . . . . . . . . . . |  |  |
+| Schriftlicher Teil der Prüfung am . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Prüfungsbeginn: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  | Prüfungsende: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| Teilnehmerzahl: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  | Aufsichtführende(r): . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| Anzahl der beendeten Prüfungen: . . . . . . . . . . . . . . . . . . |  |  |
+| Anzahl der bestandenen Prüfungen: . . . . . . . . . . . . . . . . |  | . . . . . . . . . . Prozent |
+| Anzahl der nicht bestandenen Prüfungen: . . . . . . . . . . . . |  | . . . . . . . . . . Prozent |
+| Belehrung gemäß § 11 Absatz 2 der Triebfahrzeugführerschein-Prüfungsverordnung erfolgt |  | Ja/Nein |
+| Unregelmäßigkeiten: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Mündlicher Teil der Prüfung am . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Prüfungsbeginn: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  | Prüfungsende: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| Teilnehmerzahl: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Anzahl der beendeten Prüfungen: . . . . . . . . . . . . . . . . . . |  |  |
+| Anzahl der bestandenen Prüfungen: . . . . . . . . . . . . . . . . |  | . . . . . . . . . . Prozent |
+| Anzahl der nicht bestandenen Prüfungen: . . . . . . . . . . . . |  | . . . . . . . . . . Prozent |
+| Belehrung gemäß § 11 Absatz 2 der Triebfahrzeugführerschein-Prüfungsverordnung erfolgt |  | Ja/Nein* |
+| Unregelmäßigkeiten: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Namen der Prüfer(innen) |  |  |
+| Vorsitzende(r): . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| Beisitzer(in): . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| ___________________________________ (Unterschrift Aufsichtsführende(r)) |  |  |
+| ___________________________________ (Unterschrift Vorsitzende(r)/Prüfer(in)) |  |  |
 
 _____________
 
+Nichtzutreffendes streichen.
+
 ### Anlage 2 — (zu den §§ 15, 16 Absatz 1)
+
+(Fundstelle: BGBl. I 2013, 4014)
+
+| 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- |
+| Note | Zwischennote als Dezimalnote | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Bewertungsmaßstab |
+| sehr gut | 1,0 1,3 | 100 bis 96,3 unter 96,3 bis 92,6 | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| gut | 1,7 2,0 2,3 | unter 92,6 bis 90,0 unter 90,0 bis 87,5 unter 87,5 bis 85,0 | eine Leistung, die den Anforderungen voll entspricht |
+| befriedigend | 2,7 3,0 3,3 | unter 85,0 bis 82,6 unter 82,6 bis 80,0 unter 80,0 bis 77,5 | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| ausreichend | 3,7 4,0 | unter 77,5 bis 73,7 unter 73,7 bis 70,0 | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| mangelhaft | 5,0 | unter 70,0 bis 35,0 | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| ungenügend | 6,0 | unter 35,0 | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
 
 Andere als die in Spalte 2 aufgeführten Zwischennoten dürfen nicht verwendet werden.
 
-### Anlage 3 — (zu § 17)
+### Anlage 3 — (zu § 17) Muster
+
+(Fundstelle: BGBl. I 2013, 4015; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Prüfungsbescheinigung
+
+| Herr/Frau: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| --- | --- |
+| geboren am . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | in . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| hat am . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . die theoretische Prüfung zum Erwerb des Triebfahrzeug- führerscheins |  |
 
 mit der Note . . . . . . (Dezimalnote) bestanden.
 
 Die Prüfung ist nach der Triebfahrzeugführerschein-Prüfungsverordnung vom 22. November 2013 (BGBl. I S. 4008) durchgeführt worden.
+
+| Ausstellungsort . . . . . . . . . . , den . . . . . . . . . . |  |
+| --- | --- |
+| Namen der Prüfer und, im Falle einer Prüfstelle, zusätzlich der Name der Stelle |  |

@@ -1,5 +1,4 @@
-# Zweite Verordnung zur Durchführung einer Erhebung über Arten und Umfang
-der betrieblichen Altersversorgung
+# Zweite Verordnung zur Durchführung einer Erhebung über Arten und Umfang der betrieblichen Altersversorgung
 
 **Abkürzung:** AltersVersErhV 2
 **Ausfertigungsdatum:** 1977-04-06

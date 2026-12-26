@@ -2,7 +2,8 @@
 
 **Abkürzung:** BfJG
 **Ausfertigungsdatum:** 2006-12-17
-**Stand:** Zuletzt geändert durch Art. 3 G v. 30.9.2025 I Nr. 233
+**Stand:** Zuletzt geändert durch Art. 15 Abs. 1 G v. 3.7.2026 I Nr. 199
+**Hinweis:** Änderung durch Art. 1 G v. 22.10.2026 I Nr. 320 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -22,7 +23,15 @@
 
 2. Durchführung der automatisierten Normendokumentation,
 
-3. europäischen und internationalen rechtlichen Zusammenarbeit, insbesonderea)auf dem Gebiet der Rechtshilfe in Zivilsachen,b)auf dem Gebiet der Auslieferung, der Vollstreckungshilfe und sonstigen Rechtshilfe in Strafsachen,c)im Rahmen der Aufgaben als nationale Kontaktstelle im Bereich der internationalen Rechtshilfe in Strafsachen, insbesondere als eine der nationalen Kontaktstellen des Europäischen Justiziellen Netzes,d)als Vermögensabschöpfungsstelle; § 9 Absatz 6 des Bundeskriminalamtgesetzes gilt entsprechend,e)in Fragen der Vereinfachung des internationalen Rechtsverkehrs, auf dem Gebiet der Rechtshilfe in Zivilsachen, auf dem Gebiet der Auslieferung, der Vollstreckungshilfe und sonstigen Rechtshilfe in Strafsachen, im Rahmen der Aufgaben als nationale Kontaktstelle im Bereich der internationalen Rechtshilfe in Strafsachen, insbesondere als eine der nationalen Kontaktstellen des Europäischen Justiziellen Netzes, als Vermögensabschöpfungsstelle; § 9 Absatz 6 des Bundeskriminalamtgesetzes gilt entsprechend, in Fragen der Vereinfachung des internationalen Rechtsverkehrs,
+3. europäischen und internationalen rechtlichen Zusammenarbeit, insbesondere
+
+a) auf dem Gebiet der Rechtshilfe in Zivilsachen,
+
+b) auf dem Gebiet der Auslieferung, der Vollstreckungshilfe und sonstigen Rechtshilfe in Strafsachen,
+
+c) im Rahmen der Aufgaben als nationale Kontaktstelle im Bereich der internationalen Rechtshilfe in Strafsachen, insbesondere als eine der nationalen Kontaktstellen des Europäischen Justiziellen Netzes,
+
+d) in Fragen der Vereinfachung des internationalen Rechtsverkehrs,
 
 4. Durchführung der Justizforschung, der kriminologischen Forschung und auf dem Gebiet der Kriminalprävention,
 
@@ -68,13 +77,11 @@ Soweit das Bundesamt Aufgaben aus einem anderen Geschäftsbereich als dem des Bu
 
 (3) Sichere Übermittlungswege sind:
 
-1. der Postfach- und Versanddienst eines De-Mail-Kontos, wenn der Absender bei Versand der Nachricht gemäß § 4 Absatz 1 Satz 2 des De-Mail-Gesetzes angemeldet ist und er sich die sichere Anmeldung gemäß § 5 Absatz 5 desDe-Mail-Gesetzes bestätigen lässt,
+1. der Übermittlungsweg zwischen den besonderen elektronischen Anwaltspostfächern nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach und der elektronischen Poststelle des Bundesamts,
 
-2. der Übermittlungsweg zwischen den besonderen elektronischen Anwaltspostfächern nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach und der elektronischen Poststelle des Bundesamts,
+2. der Übermittlungsweg zwischen dem besonderen elektronischen Notarpostfach nach § 78n der Bundesnotarordnung und der elektronischen Poststelle des Bundesamts,
 
-3. der Übermittlungsweg zwischen dem besonderen elektronischen Notarpostfach nach § 78n der Bundesnotarordnung und der elektronischen Poststelle des Bundesamts,
-
-4. der Übermittlungsweg zwischen einem besonderen elektronischen Behördenpostfach nach § 6 der Elektronischer-Rechtsverkehr-Verordnung und der elektronischen Poststelle des Bundesamts.
+3. der Übermittlungsweg zwischen einem besonderen elektronischen Behördenpostfach nach § 6 der Elektronischer-Rechtsverkehr-Verordnung und der elektronischen Poststelle des Bundesamts.
 
 (4) Das Bundesamt kann elektronische Dokumente versenden, wenn die empfangende Stelle hierfür einen Zugang eröffnet hat.
 
@@ -90,7 +97,13 @@ Soweit das Bundesamt Aufgaben aus einem anderen Geschäftsbereich als dem des Bu
 
 4. die Standards für die Erstellung und für die Übertragung von elektronischen Dokumenten durch das Bundesamt vorgeben,
 
-5. die Einführung elektronischer Formulare zulassen und hierbei a)bestimmen, dass die in diesen Formularen enthaltenen Angaben ganz oder teilweise in strukturierter und maschinenlesbarer Form zu übermitteln sind,b)eine Kommunikationsplattform vorgeben, auf der die Formulare im Internet zur Nutzung bereitzustellen sind, undc)bestimmen, dass für sämtliche oder einzelne elektronische Formulare eine Identifikation des Formularverwenders durch Nutzung des elektronischen Identitätsnachweises (§ 18 des Personalausweisgesetzes oder § 78 Absatz 5 des Aufenthaltsgesetzes) erfolgen kann, sowie bestimmen, dass die in diesen Formularen enthaltenen Angaben ganz oder teilweise in strukturierter und maschinenlesbarer Form zu übermitteln sind, eine Kommunikationsplattform vorgeben, auf der die Formulare im Internet zur Nutzung bereitzustellen sind, und bestimmen, dass für sämtliche oder einzelne elektronische Formulare eine Identifikation des Formularverwenders durch Nutzung des elektronischen Identitätsnachweises (§ 18 des Personalausweisgesetzes oder § 78 Absatz 5 des Aufenthaltsgesetzes) erfolgen kann, sowie
+5. die Einführung elektronischer Formulare zulassen und hierbei
+
+a) bestimmen, dass die in diesen Formularen enthaltenen Angaben ganz oder teilweise in strukturierter und maschinenlesbarer Form zu übermitteln sind,
+
+b) eine Kommunikationsplattform vorgeben, auf der die Formulare im Internet zur Nutzung bereitzustellen sind, und
+
+c) bestimmen, dass für sämtliche oder einzelne elektronische Formulare eine Identifikation des Formularverwenders durch Nutzung des elektronischen Identitätsnachweises (§ 18 des Personalausweisgesetzes oder § 78 Absatz 5 des Aufenthaltsgesetzes) erfolgen kann, sowie
 
 6. Regelungen zur Erteilung von Abschriften und beglaubigten Abschriften treffen.
 

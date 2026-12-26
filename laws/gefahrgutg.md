@@ -2,13 +2,13 @@
 
 **Abkürzung:** GefahrgutG
 **Ausfertigungsdatum:** 1975-08-06
-**Stand:** Neugefasst durch Bek. v. 7.7.2009 I 1774, 3975
+**Stand:** Neugefasst durch Bek. v. 7.7.2009 I 1774, 3975; Zuletzt geändert durch Art. 26 G v. 2.3.2023 I Nr. 56
 
 ---
 
 ### § 1 — Geltungsbereich
 
-(1) Dieses Gesetz gilt für die Beförderung gefährlicher Güter mit Eisenbahn-, Magnetschwebebahn-, Straßen-, Wasser- und Luftfahrzeugen sowie für das Herstellen, Einführen und Inverkehrbringen von Verpackungen, Beförderungsbehältnissen und Fahrzeugen für die Beförderung gefährlicher Güter.
+(1) Dieses Gesetz gilt für die Beförderung gefährlicher Güter mit Eisenbahn-, Magnetschwebebahn-, Straßen-, Wasser- und Luftfahrzeugen sowie für das Herstellen, Einführen und Inverkehrbringen von Verpackungen, Beförderungsbehältnissen und Fahrzeugen für die Beförderung gefährlicher Güter. Es findet keine Anwendung auf die Beförderung
 
 1. innerhalb eines Betriebes oder mehrerer verbundener Betriebsgelände (Industrieparks), in denen gefährliche Güter hergestellt, bearbeitet, verarbeitet, aufgearbeitet, gelagert, verwendet oder entsorgt werden, soweit sie auf einem abgeschlossenen Gelände stattfindet,
 
@@ -36,11 +36,25 @@
 
 1. die Zulassung der Güter zur Beförderung,
 
-2. das Zusammenpacken, Zusammenladen und die Verpackung, einschließlich deren a)Zulassung einschließlich Konformitätsbewertung,b)Herstellen, Einführen und Inverkehrbringen,c)Betreiben und Verwenden, Zulassung einschließlich Konformitätsbewertung, Herstellen, Einführen und Inverkehrbringen, Betreiben und Verwenden,
+2. das Zusammenpacken, Zusammenladen und die Verpackung, einschließlich deren
+
+a) Zulassung einschließlich Konformitätsbewertung,
+
+b) Herstellen, Einführen und Inverkehrbringen,
+
+c) Betreiben und Verwenden,
 
 3. die Kennzeichnung von Versandstücken,
 
-4. die Beförderungsbehältnisse und die Fahrzeuge, einschließlich deren a)Bau, Beschaffenheit, Ausrüstung, Prüfung und Kennzeichnung,b)Zulassung einschließlich Konformitätsbewertung,c)Herstellen, Einführen und Inverkehrbringen,d)Betreiben und Verwenden, Bau, Beschaffenheit, Ausrüstung, Prüfung und Kennzeichnung, Zulassung einschließlich Konformitätsbewertung, Herstellen, Einführen und Inverkehrbringen, Betreiben und Verwenden,
+4. die Beförderungsbehältnisse und die Fahrzeuge, einschließlich deren
+
+a) Bau, Beschaffenheit, Ausrüstung, Prüfung und Kennzeichnung,
+
+b) Zulassung einschließlich Konformitätsbewertung,
+
+c) Herstellen, Einführen und Inverkehrbringen,
+
+d) Betreiben und Verwenden,
 
 5. das Verhalten während der Beförderung,
 
@@ -69,6 +83,8 @@
 17. die Geltung von Bescheiden über Zulassung und Prüfung der Verpackung nach Nummer 2 sowie der Beförderungsbehältnisse und Fahrzeuge nach Nummer 4, die in einem anderen Mitgliedstaat der Europäischen Union oder des Abkommens über den Europäischen Wirtschaftsraum oder in Drittstaaten ausgestellt sind,
 
 18. die Zusammenarbeit und den Erfahrungsaustausch der mit Aufgaben der Zulassung einschließlich Konformitätsbewertung und Prüfung betrauten Behörden und Stellen,
+
+soweit dies zum Schutz gegen die von der Beförderung gefährlicher Güter ausgehenden Gefahren und erheblichen Belästigungen erforderlich ist. Die Rechtsverordnungen nach Satz 1 haben den Stand der Technik zu berücksichtigen. Das Grundrecht auf körperliche Unversehrtheit (Artikel 2 Abs. 2 Satz 1 des Grundgesetzes) wird nach Maßgabe des Satzes 1 Nr. 13 eingeschränkt. In den Rechtsverordnungen nach Satz 1 kann auch geregelt werden, dass bei der Beförderung gefährlicher Güter eine zusätzliche haftungsrechtliche Versicherung abzuschließen und nachzuweisen ist.
 
 (2) Rechtsverordnungen und allgemeine Verwaltungsvorschriften nach Absatz 1 können auch zur Durchführung oder Umsetzung von Rechtsakten der Europäischen Gemeinschaften und zur Erfüllung von Verpflichtungen aus zwischenstaatlichen Vereinbarungen erlassen werden. Rechtsverordnungen nach Absatz 1 Satz 1, die der Verwirklichung neuer Erkenntnisse hinsichtlich der internationalen Beförderung gefährlicher Güter auf dem Gebiet der See- und Binnenschiffahrt dienen sowie Rechtsverordnungen zur Inkraftsetzung von Abkommen nach Artikel 5 § 2 des Anhanges B des Übereinkommens über den internationalen Eisenbahnverkehr vom 9. Mai 1980 (COTIF-Übereinkommen, BGBl. 1985 II S. 132), erlässt das Bundesministerium für Verkehr und digitale Infrastruktur ohne Zustimmung des Bundesrates; diese Rechtsverordnungen bedürfen jedoch der Zustimmung des Bundesrates, wenn sie die Einrichtung der Landesbehörden oder die Regelung ihres Verwaltungsverfahrens betreffen.
 
@@ -158,6 +174,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann allgemeine Au
 
 5. Wissenschaft
 
+angehören. Das Bundesministerium für Verkehr und digitale Infrastruktur die Zahl der Beiratsmitglieder und benennt die dem Beirat angehörenden Stellen im Einzelnen.
+
 (4) Die Bundesministerien haben das Recht, in Sitzungen des Beirats vertreten zu sein und gehört zu werden.
 
 ### § 8 — Maßnahmen der zuständigen Behörden
@@ -218,6 +236,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann allgemeine Au
 
 5. die Höhe der Geldbuße.
 
+Die in Absatz 5 bestimmten Stellen dürfen diese Daten verwenden, soweit es für den in Satz 1 genannten Zweck erforderlich ist. Zur Feststellung der Wiederholungsfälle haben sie die Zuwiderhandlungen der Angehörigen desselben Unternehmens zusammenzuführen. Die nach Satz 1 gespeicherten Daten sind zwei Jahre nach dem Eintritt der Rechtskraft des Bußgeldbescheides oder der gerichtlichen Entscheidung zu löschen, wenn in dieser Zeit keine weiteren Eintragungen im Sinne von Satz 1 Nr. 4 hinzugekommen sind. Sie sind spätestens fünf Jahre nach ihrer Speicherung zu löschen.
+
 (7) Die zuständigen Verwaltungsbehörden im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten übermitteln den in Absatz 5 bestimmten Stellen nach Eintritt der Rechtskraft des Bußgeldbescheides oder nach dem Eintritt der Rechtskraft der gerichtlichen Entscheidung die in Absatz 6 Satz 1 genannten Daten.
 
 (8) Der Empfänger der Mitteilung oder des Ersuchens ist darauf hinzuweisen, dass die übermittelten Daten nur zu dem Zweck verwendet werden dürfen, zu dessen Erfüllung sie ihm übermittelt werden.
@@ -230,7 +250,13 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann allgemeine Au
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nach a)§ 3 Abs. 1 Satz 1 Nr. 2 Buchstabe b und c oder Nr. 4 Buchstabe c und d,b)§ 3 Abs. 1 Satz 1 Nr. 1, 2 Buchstabe a, Nr. 3, 4 Buchstabe a und b, Nr. 5 bis 16 oder Nr. 17oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 3 Abs. 1 Satz 1 Nr. 2 Buchstabe b und c oder Nr. 4 Buchstabe c und d, § 3 Abs. 1 Satz 1 Nr. 1, 2 Buchstabe a, Nr. 3, 4 Buchstabe a und b, Nr. 5 bis 16 oder Nr. 17
+1. einer Rechtsverordnung nach
+
+a) § 3 Abs. 1 Satz 1 Nr. 2 Buchstabe b und c oder Nr. 4 Buchstabe c und d,
+
+b) § 3 Abs. 1 Satz 1 Nr. 1, 2 Buchstabe a, Nr. 3, 4 Buchstabe a und b, Nr. 5 bis 16 oder Nr. 17
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 1a. einer Rechtsverordnung nach § 6, § 7 Abs. 1 Satz 2 oder § 7 Abs. 2 in Verbindung mit § 7 Abs. 1 Satz 2 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 

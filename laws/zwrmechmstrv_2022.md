@@ -3,6 +3,7 @@
 **Abkürzung:** ZwrMechMstrV 2022
 **Ausfertigungsdatum:** 2021-01-28
 **Stand:** Geändert durch Art. 2 Abs. 95 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-158 v. 29.8.2005 I 2562 (ZwrMechMstrV 2005)
 
 ---
 
@@ -18,7 +19,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Zweiradmechaniker-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Zweiradmechaniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowiei)technologischer und gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie technologischer und gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Zweiradmechaniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Aus-, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen und sozialen Nachhaltigkeit sowie
+
+i) technologischer und gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -26,9 +45,31 @@ In den Teilen I und II der Meisterprüfung im Zweiradmechaniker-Handwerk hat der
 
 4. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. nach Maßgabe des Satzes 3 Leistungen erbringen an a)Fahrrädern, auch Lastenrädern, ohne Tretunterstützung,b)Fahrrädern, auch Lastenrädern, mit Tretunterstützung,c)Fahrzeugen nach EG-Fahrzeugklasse L im Sinne des Artikels 4 der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates vom 15. Januar 2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 52), die zuletzt durch die Verordnung (EU) 2020/1694 (ABl. L 381 vom 13.11.2020, S. 4) geändert worden ist, in der jeweils geltenden Fassung,d)Elektrokleinstfahrzeugen im Sinne der straßenverkehrsrechtlichen Vorschriften odere)aus den Buchstaben a, b, c oder d abgeleiteten Fahrzeugen, die im Rahmen der Hilfsmittelversorgung der medizinischen Rehabilitation oder der Physiotherapie dienen, Fahrrädern, auch Lastenrädern, ohne Tretunterstützung, Fahrrädern, auch Lastenrädern, mit Tretunterstützung, Fahrzeugen nach EG-Fahrzeugklasse L im Sinne des Artikels 4 der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates vom 15. Januar 2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 52), die zuletzt durch die Verordnung (EU) 2020/1694 (ABl. L 381 vom 13.11.2020, S. 4) geändert worden ist, in der jeweils geltenden Fassung, Elektrokleinstfahrzeugen im Sinne der straßenverkehrsrechtlichen Vorschriften oder aus den Buchstaben a, b, c oder d abgeleiteten Fahrzeugen, die im Rahmen der Hilfsmittelversorgung der medizinischen Rehabilitation oder der Physiotherapie dienen,
+5. nach Maßgabe des Satzes 3 Leistungen erbringen an
 
-6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Montage-, Mess-, Prüf-, Diagnose-, Instandhaltungs-, Fertigungs-, Herstellungs- und Gestaltungstechniken,b)die digitalen Informations- und Kommunikationstechnologien,c)die berufsbezogenen Rechtsvorschriften und technischen Normen,d)die allgemein anerkannten Regeln der Technik,e)die Werkstattauslastung, das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowief)die Möglichkeiten zum Einsatz von Auszubildenden, die Montage-, Mess-, Prüf-, Diagnose-, Instandhaltungs-, Fertigungs-, Herstellungs- und Gestaltungstechniken, die digitalen Informations- und Kommunikationstechnologien, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, die Werkstattauslastung, das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Fahrrädern, auch Lastenrädern, ohne Tretunterstützung,
+
+b) Fahrrädern, auch Lastenrädern, mit Tretunterstützung,
+
+c) Fahrzeugen nach EG-Fahrzeugklasse L im Sinne des Artikels 4 der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates vom 15. Januar 2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 52), die zuletzt durch die Verordnung (EU) 2020/1694 (ABl. L 381 vom 13.11.2020, S. 4) geändert worden ist, in der jeweils geltenden Fassung,
+
+d) Elektrokleinstfahrzeugen im Sinne der straßenverkehrsrechtlichen Vorschriften oder
+
+e) aus den Buchstaben a, b, c oder d abgeleiteten Fahrzeugen, die im Rahmen der Hilfsmittelversorgung der medizinischen Rehabilitation oder der Physiotherapie dienen,
+
+6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Montage-, Mess-, Prüf-, Diagnose-, Instandhaltungs-, Fertigungs-, Herstellungs- und Gestaltungstechniken,
+
+b) die digitalen Informations- und Kommunikationstechnologien,
+
+c) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+d) die allgemein anerkannten Regeln der Technik,
+
+e) die Werkstattauslastung, das einzusetzende Personal sowie die Materialien, Arbeits- und Betriebsmittel sowie
+
+f) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Hersteller- und Produktinformationen sowie Herstellerfreigaben beachten, Dokumentationen über die erbrachten Leistungen auch unter Einsatz von Informations- und Kommunikationstechnologien anfertigen sowie technische Abnahmen vorbereiten,
 
@@ -39,6 +80,16 @@ In den Teilen I und II der Meisterprüfung im Zweiradmechaniker-Handwerk hat der
 10. fortlaufende Qualitätskontrollen durchführen, Fehler, Mängel und Störungen analysieren und beseitigen, Ergebnisse bewerten und dokumentieren sowie
 
 11. erbrachte Leistungen kontrollieren, Mängel beseitigen, Leistungen dokumentieren und übergeben sowie Nachkalkulationen durchführen, Auftragsabwicklung auswerten und dem Kunden erläutern.
+
+Die nach Satz 2 Nummer 5 zu erbringenden Leistungen sind insbesondere:
+
+1. Fahrzeuge, Baugruppen, Bauteile, und Systeme überprüfen, herstellen und instand halten,
+
+2. Fahrzeuge nach Satz 2 Nummer 5 Buchstabe e konstruieren, planen, herstellen und instand halten,
+
+3. Fahrzeugkomponenten planen, konfigurieren und herstellen sowie
+
+4. mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Komfort-, Assistenz-, Zusatz-, und Sicherheitssysteme überprüfen, instand halten, umrüsten und vernetzen.
 
 ### § 3 — Ziel und Gliederung der Prüfung in Teil I
 
@@ -124,11 +175,39 @@ In den Teilen I und II der Meisterprüfung im Zweiradmechaniker-Handwerk hat der
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Betriebs im Zweiradmechaniker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,b)Erfassen von physiologischen Voraussetzungen des Kunden, insbesondere der relevanten Körpermaße und Bewegungsabläufe, und daraus ergonomische und technische Anforderungen an das Fahrzeug ableiten,c)Feststellen und Dokumentieren der technischen Voraussetzungen des Fahrzeugzustandes und dabei insbesondere die Betriebs- und Verkehrssicherheit überprüfen und dokumentieren sowied)Ergebnisse der Tätigkeiten nach den Buchstaben a bis c dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung, Erfassen von physiologischen Voraussetzungen des Kunden, insbesondere der relevanten Körpermaße und Bewegungsabläufe, und daraus ergonomische und technische Anforderungen an das Fahrzeug ableiten, Feststellen und Dokumentieren der technischen Voraussetzungen des Fahrzeugzustandes und dabei insbesondere die Betriebs- und Verkehrssicherheit überprüfen und dokumentieren sowie Ergebnisse der Tätigkeiten nach den Buchstaben a bis c dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und daraus Konsequenzen ableiten,c)Skizzen und technische Zeichnungen unter Berücksichtigung von Anforderungen erstellen,d)Kriterien für die Vergabe von Serviceleistungen festlegen, insbesondere unter Berücksichtigung von Qualität und rechtlichen Bestimmungen, sowie Angebote bewerten unde)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, kostenbezogene, gestalterische, ergonomische, rechtliche, sicherheitstechnische Gesichtspunkte, Hersteller- und Produktinformationen sowie Herstellerfreigaben erläutern und abwägen und daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und daraus Konsequenzen ableiten, Skizzen und technische Zeichnungen unter Berücksichtigung von Anforderungen erstellen, Kriterien für die Vergabe von Serviceleistungen festlegen, insbesondere unter Berücksichtigung von Qualität und rechtlichen Bestimmungen, sowie Angebote bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, kostenbezogene, gestalterische, ergonomische, rechtliche, sicherheitstechnische Gesichtspunkte, Hersteller- und Produktinformationen sowie Herstellerfreigaben erläutern und abwägen und daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote mit branchenspezifischer Software erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote mit branchenspezifischer Software erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Erfassen von physiologischen Voraussetzungen des Kunden, insbesondere der relevanten Körpermaße und Bewegungsabläufe, und daraus ergonomische und technische Anforderungen an das Fahrzeug ableiten,
+
+c) Feststellen und Dokumentieren der technischen Voraussetzungen des Fahrzeugzustandes und dabei insbesondere die Betriebs- und Verkehrssicherheit überprüfen und dokumentieren sowie
+
+d) Ergebnisse der Tätigkeiten nach den Buchstaben a bis c dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und daraus Konsequenzen ableiten,
+
+c) Skizzen und technische Zeichnungen unter Berücksichtigung von Anforderungen erstellen,
+
+d) Kriterien für die Vergabe von Serviceleistungen festlegen, insbesondere unter Berücksichtigung von Qualität und rechtlichen Bestimmungen, sowie Angebote bewerten und
+
+e) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, kostenbezogene, gestalterische, ergonomische, rechtliche, sicherheitstechnische Gesichtspunkte, Hersteller- und Produktinformationen sowie Herstellerfreigaben erläutern und abwägen und daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote mit branchenspezifischer Software erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Zweiradmechaniker-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -136,11 +215,53 @@ In den Teilen I und II der Meisterprüfung im Zweiradmechaniker-Handwerk hat der
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Zweiradmechaniker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen und dabei unter Berücksichtigung einzusetzender Montage-, Mess-, Fertigungs-,Herstellungs-, Instandhaltungs-, Prüf- und Diagnosetechniken den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,b)mögliche Störungen, auch in der Zusammenarbeit mit anderen Arbeitsbereichen und Unterauftragnehmern, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)Handhabungshinweise, Hersteller- und Produktinformationen sowie Herstellerfreigaben für die in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichneten Fahrzeuge, Geräte, Maschinen, Werkzeuge, Materialien, Bauteile, Baugruppen und Systeme leistungsbezogen auswerten und erläutern,d)technische Arbeitspläne, Fertigungszeichnungen und Montageanweisungen unter Verwendung branchenspezifischer Software erarbeiten, bewerten und korrigieren sowiee)Wechselwirkungen zwischen Komponenten der in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichneten Fahrzeuge beurteilen und ihre Auswirkungen auf das Gesamtsystem ableiten und dokumentieren, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen und dabei unter Berücksichtigung einzusetzender Montage-, Mess-, Fertigungs-,Herstellungs-, Instandhaltungs-, Prüf- und Diagnosetechniken den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen, mögliche Störungen, auch in der Zusammenarbeit mit anderen Arbeitsbereichen und Unterauftragnehmern, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, Handhabungshinweise, Hersteller- und Produktinformationen sowie Herstellerfreigaben für die in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichneten Fahrzeuge, Geräte, Maschinen, Werkzeuge, Materialien, Bauteile, Baugruppen und Systeme leistungsbezogen auswerten und erläutern, technische Arbeitspläne, Fertigungszeichnungen und Montageanweisungen unter Verwendung branchenspezifischer Software erarbeiten, bewerten und korrigieren sowie Wechselwirkungen zwischen Komponenten der in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichneten Fahrzeuge beurteilen und ihre Auswirkungen auf das Gesamtsystem ableiten und dokumentieren,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, insbesondere unter Berücksichtigung der Betriebs- und Verkehrssicherheit,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern, sowie Maßnahmen zur Beseitigung ableiten,d)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Montage-, Mess-, Fertigungs-, Herstellungs-, Instandhaltungs-, Prüf- und Diagnosetechniken, erläutern und begründen,e)Softwarestände der einzelnen Systeme ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren,f)individuelle Bauteile unter Berücksichtigung von anerkannten Regeln der Technik und Wirkungsweise von Materialien und Werkstoffen herstellen sowieg)in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichnete Fahrzeuge auswählen, umbauen, anpassen und herstellen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, insbesondere unter Berücksichtigung der Betriebs- und Verkehrssicherheit, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern, sowie Maßnahmen zur Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Montage-, Mess-, Fertigungs-, Herstellungs-, Instandhaltungs-, Prüf- und Diagnosetechniken, erläutern und begründen, Softwarestände der einzelnen Systeme ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren, individuelle Bauteile unter Berücksichtigung von anerkannten Regeln der Technik und Wirkungsweise von Materialien und Werkstoffen herstellen sowie in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichnete Fahrzeuge auswählen, umbauen, anpassen und herstellen sowie
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen und dabei unter Berücksichtigung einzusetzender Montage-, Mess-, Fertigungs-,Herstellungs-, Instandhaltungs-, Prüf- und Diagnosetechniken den Einsatz von Personal, Material, Geräten, Maschinen und Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Qualität von Fremdleistungen prüfen und dokumentieren,c)Leistungen dokumentieren,d)gesetzliche Dokumentationspflichten sicherstellen, insbesondere bei der Veränderung von Fahrwerkseigenschaften, und die technische Abnahme nach gesetzlichen Vorgaben vorbereiten,e)Prüfergebnisse dokumentieren und bewerten,f)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,g)Leistungen abrechnen,h)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten sowiei)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Qualität von Fremdleistungen prüfen und dokumentieren, Leistungen dokumentieren, gesetzliche Dokumentationspflichten sicherstellen, insbesondere bei der Veränderung von Fahrwerkseigenschaften, und die technische Abnahme nach gesetzlichen Vorgaben vorbereiten, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten sowie Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen.
+b) mögliche Störungen, auch in der Zusammenarbeit mit anderen Arbeitsbereichen und Unterauftragnehmern, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) Handhabungshinweise, Hersteller- und Produktinformationen sowie Herstellerfreigaben für die in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichneten Fahrzeuge, Geräte, Maschinen, Werkzeuge, Materialien, Bauteile, Baugruppen und Systeme leistungsbezogen auswerten und erläutern,
+
+d) technische Arbeitspläne, Fertigungszeichnungen und Montageanweisungen unter Verwendung branchenspezifischer Software erarbeiten, bewerten und korrigieren sowie
+
+e) Wechselwirkungen zwischen Komponenten der in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichneten Fahrzeuge beurteilen und ihre Auswirkungen auf das Gesamtsystem ableiten und dokumentieren,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, insbesondere unter Berücksichtigung der Betriebs- und Verkehrssicherheit,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern, sowie Maßnahmen zur Beseitigung ableiten,
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Montage-, Mess-, Fertigungs-, Herstellungs-, Instandhaltungs-, Prüf- und Diagnosetechniken, erläutern und begründen,
+
+e) Softwarestände der einzelnen Systeme ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren,
+
+f) individuelle Bauteile unter Berücksichtigung von anerkannten Regeln der Technik und Wirkungsweise von Materialien und Werkstoffen herstellen sowie
+
+g) in § 2 Satz 2 Nummer 5 Buchstabe a bis e bezeichnete Fahrzeuge auswählen, umbauen, anpassen und herstellen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Qualität von Fremdleistungen prüfen und dokumentieren,
+
+c) Leistungen dokumentieren,
+
+d) gesetzliche Dokumentationspflichten sicherstellen, insbesondere bei der Veränderung von Fahrwerkseigenschaften, und die technische Abnahme nach gesetzlichen Vorgaben vorbereiten,
+
+e) Prüfergebnisse dokumentieren und bewerten,
+
+f) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,
+
+g) Leistungen abrechnen,
+
+h) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten sowie
+
+i) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Zweiradmechaniker-Handwerk führen und organisieren“
 
@@ -148,15 +269,63 @@ In den Teilen I und II der Meisterprüfung im Zweiradmechaniker-Handwerk hat der
 
 (2) Das Handlungsfeld „Einen Betrieb im Zweiradmechaniker-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten unde)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten und Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen undd)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen und informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen sowied)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen sowie Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Zweiradmechaniker-Handwerk, planen und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Zweiradmechaniker-Handwerk, planen und
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,e)Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung sowie des Einsatzes von Personal, Material, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowief)Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen, Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung sowie des Einsatzes von Personal, Material, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen.
+d) Maßnahmen zur Effizienzsteigerung ableiten und
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen und
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen sowie
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Zweiradmechaniker-Handwerk, planen und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,
+
+e) Betriebsabläufe planen und verbessern unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung sowie des Einsatzes von Personal, Material, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie
+
+f) Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Aspekte planen.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** MilchQuotV
 **Ausfertigungsdatum:** 2008-03-04
-**Stand:** Neugefasst durch Bek. v. 3.5.2011 I 775;
+**Stand:** zuletzt geändert durch Art. 9 Abs. 12 G v. 3.12.2015 I 2178
+**Hinweis:** Neugefasst durch Bek. v. 3.5.2011 I 775;
 
 ---
 
@@ -62,7 +63,11 @@ Soweit nach der EU-Milchquotenregelung und unter Berücksichtigung der Vorschrif
 
 1. einer Erbfolge im Sinne des § 21 Absatz 1,
 
-2. einer Übertragung nach § 21 Absatz 2 zwischen a)Ehegatten oder eingetragenen Lebenspartnern oderb)Verwandten in gerader Linie, wenn der Ehegatte oder eingetragene Lebenspartner des übernehmenden Verwandten Milcherzeuger ist, Ehegatten oder eingetragenen Lebenspartnern oder Verwandten in gerader Linie, wenn der Ehegatte oder eingetragene Lebenspartner des übernehmenden Verwandten Milcherzeuger ist,
+2. einer Übertragung nach § 21 Absatz 2 zwischen
+
+a) Ehegatten oder eingetragenen Lebenspartnern oder
+
+b) Verwandten in gerader Linie, wenn der Ehegatte oder eingetragene Lebenspartner des übernehmenden Verwandten Milcherzeuger ist,
 
 3. der Beendigung eines vor dem 1. April 2000 abgeschlossenen Pachtvertrages im Sinne des § 48 Absatz 1 Satz 1 und
 
@@ -120,9 +125,19 @@ Soweit nach der EU-Milchquotenregelung und unter Berücksichtigung der Vorschrif
 
 (2) Dem Angebot sind zur Kontrolle, dass die Quote übertragbar ist, beizufügen:
 
-1. ein Nachweis, in welcher Höhe der Anbieter über eine noch nicht belieferte Quote verfügt, wobei a)für die Nichtbelieferung das Ende des Monats, der dem Zeitpunkt der Ausstellung des Nachweises vorangeht, maßgeblich ist undb)eine bis zum Zeitpunkt der Ausstellung des Nachweises nach § 32 Absatz 1 Satz 1 erfolgte Meldung zur Einziehung anzugeben ist; für die Nichtbelieferung das Ende des Monats, der dem Zeitpunkt der Ausstellung des Nachweises vorangeht, maßgeblich ist und eine bis zum Zeitpunkt der Ausstellung des Nachweises nach § 32 Absatz 1 Satz 1 erfolgte Meldung zur Einziehung anzugeben ist;
+1. ein Nachweis, in welcher Höhe der Anbieter über eine noch nicht belieferte Quote verfügt, wobei
 
-2. ein Nachweis a)über den Betriebssitz des Anbieters einschließlich der Angabe, ob der Betriebssitz innerhalb des laufenden und des vorangegangenen Zwölfmonatszeitraums im Sinne des § 16 Absatz 5 Satz 2 verlagert worden ist,b)über den Referenzfettgehalt der dem Anbieter dauerhaft zur Verfügung stehenden Quote undc)darüber, dass die angebotene Quote keiner von einer Landesstelle vorzunehmenden Einziehung unterliegt und von keinem Übertragungsverbot betroffen ist, wobei insbesondere der Anspruch eines Dritten auf Rückgewähr oder Übernahme der Quote und die Voraussetzung des Absatzes 6 zu prüfen sind. über den Betriebssitz des Anbieters einschließlich der Angabe, ob der Betriebssitz innerhalb des laufenden und des vorangegangenen Zwölfmonatszeitraums im Sinne des § 16 Absatz 5 Satz 2 verlagert worden ist, über den Referenzfettgehalt der dem Anbieter dauerhaft zur Verfügung stehenden Quote und darüber, dass die angebotene Quote keiner von einer Landesstelle vorzunehmenden Einziehung unterliegt und von keinem Übertragungsverbot betroffen ist, wobei insbesondere der Anspruch eines Dritten auf Rückgewähr oder Übernahme der Quote und die Voraussetzung des Absatzes 6 zu prüfen sind.
+a) für die Nichtbelieferung das Ende des Monats, der dem Zeitpunkt der Ausstellung des Nachweises vorangeht, maßgeblich ist und
+
+b) eine bis zum Zeitpunkt der Ausstellung des Nachweises nach § 32 Absatz 1 Satz 1 erfolgte Meldung zur Einziehung anzugeben ist;
+
+2. ein Nachweis
+
+a) über den Betriebssitz des Anbieters einschließlich der Angabe, ob der Betriebssitz innerhalb des laufenden und des vorangegangenen Zwölfmonatszeitraums im Sinne des § 16 Absatz 5 Satz 2 verlagert worden ist,
+
+b) über den Referenzfettgehalt der dem Anbieter dauerhaft zur Verfügung stehenden Quote und
+
+c) darüber, dass die angebotene Quote keiner von einer Landesstelle vorzunehmenden Einziehung unterliegt und von keinem Übertragungsverbot betroffen ist, wobei insbesondere der Anspruch eines Dritten auf Rückgewähr oder Übernahme der Quote und die Voraussetzung des Absatzes 6 zu prüfen sind.
 
 (3) Der Nachweis nach Absatz 2 Nummer 1 ist frühestens zwei Monate vor dem Ende der Angebotsfrist auf Antrag des Anbieters von dem für ihn zuständigen Käufer auszustellen. Für den Übertragungsstellentermin 1. April ist in dem Nachweis keine Angabe zur Höhe der noch nicht erfolgten Belieferung erforderlich. Anlieferungen des Anbieters, die ab der Ausstellung des Nachweises bis zum auf die Ausstellung folgenden Übertragungsstellentermin vorgenommen werden, sind auf die von dem Nachweis erfasste Quote nur anrechenbar, soweit die Quote nicht übertragen wird.
 
@@ -157,6 +172,8 @@ Soweit nach der EU-Milchquotenregelung und unter Berücksichtigung der Vorschrif
 2. 1. Juli bis zum vorhergehenden 1. Juni und
 
 3. 2. November bis zum vorhergehenden 1. Oktober
+
+bei der zuständigen Übertragungsstelle schriftlich einzureichen. Die erforderlichen Nachweise und Sicherheiten sind beizufügen. Fällt der in Satz 1 genannte Einreichtermin auf einen Samstag, Sonntag oder Feiertag, ist der nachfolgende Werktag maßgeblich.
 
 (2) Das Bundesministerium kann im Bundesanzeiger Formulare bekannt geben, die für die Gebote und die zu erbringenden Nachweise zu verwenden sind.
 
@@ -308,9 +325,19 @@ Die zwangsweise Übertragung einer Quote zur wirtschaftlichen Verwertung insbeso
 
 (2) Dem Antrag nach Absatz 1 sind neben den für die Nachprüfung der Übertragung erforderlichen Unterlagen zur Kontrolle, dass die Quote übertragbar ist, folgende Nachweise, die sich je nach übertragener Quote auf Anlieferungs- oder Direktverkaufsquoten zu beziehen haben, beizufügen:
 
-1. ein Nachweis, in welcher Höhe der Übertragende über eine noch nicht genutzte Quote verfügt, wobei a)für die Nichtnutzung der Zeitpunkt der Übertragung maßgeblich ist undb)eine bis zum Zeitpunkt der Ausstellung des Nachweises erfolgte Meldung zur Einziehung nach § 32 Absatz 1 Satz 1 anzugeben ist; für die Nichtnutzung der Zeitpunkt der Übertragung maßgeblich ist und eine bis zum Zeitpunkt der Ausstellung des Nachweises erfolgte Meldung zur Einziehung nach § 32 Absatz 1 Satz 1 anzugeben ist;
+1. ein Nachweis, in welcher Höhe der Übertragende über eine noch nicht genutzte Quote verfügt, wobei
 
-2. ein Nachweis a)über den Referenzfettgehalt der Quote, wenn es sich um eine Anlieferungsquote handelt, undb)darüber, dass die Quote keiner von einer Landesstelle vorzunehmenden Einziehung unterliegt und von keinem Übertragungsverbot betroffen ist, wobei insbesondere der Anspruch eines Dritten auf Rückgewähr oder Übernahme der Quote zu prüfen ist. über den Referenzfettgehalt der Quote, wenn es sich um eine Anlieferungsquote handelt, und darüber, dass die Quote keiner von einer Landesstelle vorzunehmenden Einziehung unterliegt und von keinem Übertragungsverbot betroffen ist, wobei insbesondere der Anspruch eines Dritten auf Rückgewähr oder Übernahme der Quote zu prüfen ist.
+a) für die Nichtnutzung der Zeitpunkt der Übertragung maßgeblich ist und
+
+b) eine bis zum Zeitpunkt der Ausstellung des Nachweises erfolgte Meldung zur Einziehung nach § 32 Absatz 1 Satz 1 anzugeben ist;
+
+2. ein Nachweis
+
+a) über den Referenzfettgehalt der Quote, wenn es sich um eine Anlieferungsquote handelt, und
+
+b) darüber, dass die Quote keiner von einer Landesstelle vorzunehmenden Einziehung unterliegt und von keinem Übertragungsverbot betroffen ist, wobei insbesondere der Anspruch eines Dritten auf Rückgewähr oder Übernahme der Quote zu prüfen ist.
+
+In dem Antrag sind zudem Name und Anschrift des Käufers, an den der Übernehmer liefert, anzugeben. Erzeugt und liefert der Übernehmer keine Milch, hat jedoch Vorbereitungen getroffen, in nächster Zeit Milch zu erzeugen und zu liefern, sind in dem Antrag Name und Anschrift des Käufers, an den der Übernehmer liefern wird, anzugeben und dem Antrag Nachweise über die Vorbereitungen beizufügen. Ist der Übernehmer kein Milcherzeuger, hat er diesen Umstand anstelle der Angaben nach Satz 2 und 3 anzugeben.
 
 (3) Der Nachweis nach Absatz 2 Satz 1 Nummer 1 ist auf Verlangen des Übertragenden im Falle einer Anlieferungsquote von dem für ihn zuständigen Käufer und im Falle einer Direktverkaufsquote von dem für ihn zuständigen Hauptzollamt nach dem in Absatz 2 Satz 1 Nummer 1 Buchstabe a genannten Zeitpunkt auszustellen. Der maßgebliche Zeitpunkt ist vom Übertragenden zu benennen und in den Nachweis aufzunehmen. Trifft der aufgenommene Zeitpunkt nach Ansicht der in Absatz 1 genannten Landesstelle nicht zu, setzt sie den Übertragenden davon in Kenntnis. Der Übertragende hat entsprechend Satz 1 und 2 einen neuen Nachweis zu verlangen. Bezüglich einer Übertragung zum 1. April braucht der Nachweis keine Angabe zur Höhe der noch nicht erfolgten Nutzung zu enthalten und kann abweichend von Satz 1 vor dem 1. April ausgestellt werden. Ist der Übernehmer bereits vor der Übertragung der Inhaber der Quote, bedarf es keines Nachweises nach Absatz 2 Satz 1 Nummer 1.
 
@@ -354,11 +381,15 @@ Die zwangsweise Übertragung einer Quote zur wirtschaftlichen Verwertung insbeso
 
 2. im Falle des Verendens oder der Nottötung von mindestens 20 vom Hundert der Milchkühe seines Bestandes infolge höherer Gewalt
 
+während des laufenden und des nächsten Zwölfmonatszeitraums seine Quote, soweit er sie in einem Zwölfmonatszeitraum nicht selbst nutzt, für den laufenden und den nächsten Zwölfmonatszeitraum einem anderen Milcherzeuger zur Nutzung überlassen. Im Falle einer Anlieferungsquote müssen der Überlassende und der Übernehmer vor und der Übernehmer während der Überlassung an denselben Käufer liefern. Jede Überlassungsvereinbarung hat eine Quote von mindestens 1 000 Kilogramm zu erfassen, soweit nicht die Quote des Überlassenden geringer ist. § 8 Absatz 3 findet keine Anwendung.
+
 (2) Die Überlassungsvereinbarung muss zwischen dem Überlassenden und dem Übernehmer schriftlich abgeschlossen werden. Eine Ausfertigung der Vereinbarung muss bis zum 31. März des jeweiligen Zwölfmonatszeitraums im Falle einer Anlieferungsquote dem in Absatz 1 Satz 2 genannten Käufer und im Falle einer Direktverkaufsquote dem für den Überlassenden zuständigen Hauptzollamt zur Registrierung vorliegen. Das Bundesministerium kann im Bundesanzeiger ein Muster für die Überlassungsvereinbarung bekannt machen. Der Ausfertigung der Vereinbarung sind ein Nachweis über den Gesamtbestand der Milchkühe vor dem Eintritt des in Absatz 1 vorausgesetzten Ereignisses sowie im Falle
 
 1. des Absatzes 1 Satz 1 Nummer 1 die Ablichtung einer entsprechenden amtstierärztlichen Bescheinigung und ein Nachweis über das Verenden oder die Tötung sowie
 
 2. des Absatzes 1 Satz 1 Nummer 2 ein Nachweis über das Vorliegen höherer Gewalt sowie das Verenden oder die Nottötung
+
+beizufügen.
 
 (3) Erfüllt die Überlassungsvereinbarung unter Berücksichtigung der beizufügenden Nachweise die Voraussetzungen des Absatzes 1, registriert im Falle einer Anlieferungsquote der Käufer und im Falle einer Direktverkaufsquote das Hauptzollamt die Überlassungsvereinbarung bis zum 31. März des jeweiligen Zwölfmonatszeitraums und teilt die Registrierung in Form einer Neuberechnung nach § 35 innerhalb einer Woche den in Absatz 2 Satz 1 genannten Milcherzeugern und im Falle einer Anlieferungsquote zusätzlich dem für den Käufer zuständigen Hauptzollamt mit. Der Mitteilung an das Hauptzollamt ist die Überlassungsvereinbarung einschließlich der zugehörigen Nachweise beizufügen.
 
@@ -388,6 +419,8 @@ Die zwangsweise Übertragung einer Quote zur wirtschaftlichen Verwertung insbeso
 
 3. ein in der EU-Milchquotenregelung vorgesehener Ausnahmefall vorliegt.
 
+Satz 1 ist nur anzuwenden, soweit der Inhaber der Quote die jeweiligen Voraussetzungen unter Beifügung entsprechender Nachweise dem zuständigen Hauptzollamt vor dem in Absatz 1 Satz 2 genannten Zeitpunkt mitgeteilt hat.
+
 (3) Soweit der vormalige Inhaber der Quote bis spätestens zum Ende des zweiten Zwölfmonatszeitraums, der auf die Einziehung der Mengen folgt, wieder Milcherzeuger wird, kann er ab dem Zeitpunkt der Wiederaufnahme der Milcherzeugung einen Antrag auf Wiederzuteilung der eingezogenen Quote bei dem in Absatz 1 Satz 1 genannten Hauptzollamt stellen. Dem Antrag nach Satz 1 sind Nachweise zur Wiederaufnahme der Milcherzeugung beizufügen. Das Hauptzollamt teilt dem vormaligen Inhaber der Quote die Quote für den Zwölfmonatszeitraum, in dem der Antrag nach Satz 1 gestellt wird, ganz oder teilweise wieder zu. Der Umfang der Wiederzuteilung nach Satz 3 richtet sich nach dem Umfang der tatsächlichen oder für die nächste Zukunft vorbereiteten Wiederaufnahme der Milcherzeugung.
 
 (4) Sobald feststeht, dass eine Wiederzuteilung nach Absatz 3 nicht mehr möglich ist, überweist die Bundesfinanzverwaltung eine nach den Absätzen 1 bis 3 eingezogene Quote der Reserve des Landes, in dem sich der Betriebssitz des vormaligen Inhabers der Quote befindet. Ist kein Betriebssitz vorhanden, findet § 2 Absatz 2 Satz 2 entsprechende Anwendung.
@@ -414,6 +447,12 @@ Die zwangsweise Übertragung einer Quote zur wirtschaftlichen Verwertung insbeso
 
 ### § 34 — Saldierung nicht genutzter Quoten
 
+(1) Soweit die einzelstaatliche Anlieferungsquote der Bundesrepublik Deutschland in einem Zwölfmonatszeitraum überschritten wird, werden auf der Ebene des Käufers alle Anlieferungsquoten, die in demselben Zwölfmonatszeitraum nicht genutzt worden sind (Unterlieferungen), allen Milcherzeugern, deren Anlieferungen die ihnen zur Verfügung stehende Anlieferungsquote überschritten haben (Überlieferungen), einheitlich nach folgender Berechnungsformel zugeteilt:
+
+[Abbildung: siehe amtliche Fassung]
+
+Die Zuteilung ist auf 10 vom Hundert der dem jeweiligen Überlieferer zur Verfügung stehenden Anlieferungsquote beschränkt. Die Zuteilung wird nach der Berechnungsformel des Satzes 1 wiederholt, bis sämtliche nicht genutzten Anlieferungsquoten mit Anlieferungen, die über zur Verfügung stehende Anlieferungsquoten hinaus erfolgt sind, verrechnet worden sind; Satz 2 gilt entsprechend. Rundungen zu Gunsten der Überlieferer sind nicht zulässig.
+
 (2) Unterlieferungen, die nach Anwendung des Absatzes 1 verblieben sind, werden bundesweit einheitlich Milcherzeugern, die nach Anwendung des Absatzes 1 noch über Überlieferungen verfügen, im Verhältnis der Summe der Unterlieferungen zur Summe der Überlieferungen zugeteilt.
 
 (3) Die Zuteilung nach den Absätzen 1 und 2 wird durch den Käufer vorgenommen. Ihre Wirkung beschränkt sich auf die Erhebung der Überschussabgabe in dem nach Absatz 1 maßgeblichen Zwölfmonatszeitraum. Das für den jeweiligen Käufer zuständige Hauptzollamt teilt dem Käufer zwischen den in § 40 Absatz 1 Satz 1 und Absatz 3 genannten Zeitpunkten mit, welche Anlieferungsquoten, ausgedrückt in einem Vomhundertsatz, nach Absatz 2 zugeteilt werden.
@@ -437,6 +476,8 @@ Die zwangsweise Übertragung einer Quote zur wirtschaftlichen Verwertung insbeso
 (4) Im Falle einer Anlieferungsquote wird die Neuberechnung von dem für den Inhaber der Quote zuständigen Käufer und im Falle einer Direktverkaufsquote von dem für ihn zuständigen Hauptzollamt vorgenommen. Soweit der Käufer keine Neuberechnung von sich aus vornimmt, kann ihre Vornahme von dem Inhaber der Quote beantragt werden. Die Neuberechnung ist innerhalb eines Monats nach Vornahme dem Inhaber der Quote, der für ihn bezüglich besonderer Übertragungen zuständigen Landesstelle und im Falle einer Anlieferungsquote auch dem für den Käufer zuständigen Hauptzollamt mitzuteilen.
 
 (5) Das Bundesministerium der Finanzen kann für die Neuberechnung Muster bekannt geben, die ab der Bekanntgabe zu verwenden sind. Mit Zustimmung des zuständigen Hauptzollamtes kann von den Mustern abgewichen werden.
+
+(6) Lehnt der Käufer eine Neuberechnung ab, kann der Inhaber der Quote bei dem für den Käufer zuständigen Hauptzollamt die Festsetzung durch Bescheid beantragen. Bestehen Zweifel des Käufers, ob oder mit welchem Inhalt eine Neuberechung auszustellen ist, hat er den Vorgang dem für ihn zuständigen Hauptzollamt zur Bescheidung vorzulegen.
 
 (7) Der für den Übernehmer einer Quote zuständige Käufer darf die Neuberechnung erst vornehmen, wenn ihm die Neuberechnung des für den Übertragenden zuständigen Käufers vorliegt. Satz 1 gilt nicht für Übertragungen im Rahmen des Übertragungsstellenverfahrens.
 
@@ -478,11 +519,23 @@ Soweit nach der EU-Milchquotenregelung während der Beförderung von Milch Dokum
 
 1. die Summe aller Anlieferungsquoten, die Personen zustehen, für die der Käufer zuständig ist,
 
-2. die Summe aller beim Käufer erfolgten Anlieferungen sowie ihre durch den Fettgehalt bedingte Erhöhung oder Verminderung, getrennt nach Anlieferungen, die a)von Milcherzeugern mit Anlieferungsquoten undb)von Milcherzeugern ohne Anlieferungsquotenerfolgt sind, von Milcherzeugern mit Anlieferungsquoten und von Milcherzeugern ohne Anlieferungsquoten
+2. die Summe aller beim Käufer erfolgten Anlieferungen sowie ihre durch den Fettgehalt bedingte Erhöhung oder Verminderung, getrennt nach Anlieferungen, die
 
-3. den durchschnittlichen gewogenen a)Referenzfettgehalt der nach Nummer 1 vom Käufer mitzuteilenden Summe der Anlieferungsquoten,b)Fettgehalt der nach Nummer 2 vom Käufer mitzuteilenden Summe der Anlieferungen von Erzeugern nach Nummer 2 Buchstabe a, Referenzfettgehalt der nach Nummer 1 vom Käufer mitzuteilenden Summe der Anlieferungsquoten, Fettgehalt der nach Nummer 2 vom Käufer mitzuteilenden Summe der Anlieferungen von Erzeugern nach Nummer 2 Buchstabe a,
+a) von Milcherzeugern mit Anlieferungsquoten und
+
+b) von Milcherzeugern ohne Anlieferungsquoten
+
+erfolgt sind,
+
+3. den durchschnittlichen gewogenen
+
+a) Referenzfettgehalt der nach Nummer 1 vom Käufer mitzuteilenden Summe der Anlieferungsquoten,
+
+b) Fettgehalt der nach Nummer 2 vom Käufer mitzuteilenden Summe der Anlieferungen von Erzeugern nach Nummer 2 Buchstabe a,
 
 4. die Summen aller nach Anwendung des § 34 Absatz 1 verbleibenden Unterlieferungen und Überlieferungen.
+
+Der Referenzfettgehalt nach Satz 1 Nummer 3 Buchstabe a und der Fettgehalt nach Satz 1 Nummer 3 Buchstabe b sind als Prozentzahl mit drei Nachkommastellen auszuweisen.
 
 (2) Der Mitteilung nach Absatz 1 sind bezogen auf den jeweiligen Zwölfmonatszeitraum für jeden Milcherzeuger folgende Angaben beizufügen:
 
@@ -514,9 +567,25 @@ Soweit nach der EU-Milchquotenregelung während der Beförderung von Milch Dokum
 
 (4) Der Abgabeanmeldung nach Absatz 3 sind bezogen auf den jeweiligen Zwölfmonatszeitraum folgende Angaben beizufügen:
 
-1. für jeden Milcherzeuger a)die in Absatz 2 genannten Angaben, wobei im Rahmen von Absatz 2 Nummer 6 auch die Zuteilung einer Anlieferungsquote nach § 34 Absatz 2 anzugeben ist, undb)den Betrag der Überschussabgabe; die in Absatz 2 genannten Angaben, wobei im Rahmen von Absatz 2 Nummer 6 auch die Zuteilung einer Anlieferungsquote nach § 34 Absatz 2 anzugeben ist, und den Betrag der Überschussabgabe;
+1. für jeden Milcherzeuger
 
-2. eine Übersicht mit a)der Anzahl derjenigen Milcherzeuger, die aa)ihre Anlieferungsquoten vor der Anwendung des § 34 überschritten haben,bb)nach der Anwendung des § 34 Überschussabgabe zahlen müssen, sowieb)den Summen der Anlieferungsmengen derjenigen Milcherzeuger, bei denen aa)eine positive Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der positiven Fettgehaltskorrekturmenge, undbb)eine negative Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der negativen Fettgehaltskorrekturmenge. der Anzahl derjenigen Milcherzeuger, die aa)ihre Anlieferungsquoten vor der Anwendung des § 34 überschritten haben,bb)nach der Anwendung des § 34 Überschussabgabe zahlen müssen, sowie ihre Anlieferungsquoten vor der Anwendung des § 34 überschritten haben, nach der Anwendung des § 34 Überschussabgabe zahlen müssen, sowie den Summen der Anlieferungsmengen derjenigen Milcherzeuger, bei denen aa)eine positive Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der positiven Fettgehaltskorrekturmenge, undbb)eine negative Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der negativen Fettgehaltskorrekturmenge. eine positive Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der positiven Fettgehaltskorrekturmenge, und eine negative Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der negativen Fettgehaltskorrekturmenge.
+a) die in Absatz 2 genannten Angaben, wobei im Rahmen von Absatz 2 Nummer 6 auch die Zuteilung einer Anlieferungsquote nach § 34 Absatz 2 anzugeben ist, und
+
+b) den Betrag der Überschussabgabe;
+
+2. eine Übersicht mit
+
+a) der Anzahl derjenigen Milcherzeuger, die
+
+aa) ihre Anlieferungsquoten vor der Anwendung des § 34 überschritten haben,
+
+bb) nach der Anwendung des § 34 Überschussabgabe zahlen müssen, sowie
+
+b) den Summen der Anlieferungsmengen derjenigen Milcherzeuger, bei denen
+
+aa) eine positive Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der positiven Fettgehaltskorrekturmenge, und
+
+bb) eine negative Fettgehaltskorrektur vorzunehmen war, einschließlich der Summe der negativen Fettgehaltskorrekturmenge.
 
 (5) Das Bundesministerium der Finanzen kann für die Mitteilung nach Absatz 1 und die Abgabeanmeldung nach Absatz 3 einschließlich der nach den Absätzen 2 und 4 beizufügenden Angaben Muster bekannt geben, die ab der Bekanntgabe zu verwenden sind. Soweit es für die Anmeldung oder Abrechnung der Überschussabgabe erforderlich ist, kann in den Mustern die Mitteilung von Angaben, die über die in den Absätzen 1 bis 4 enthaltenen Angaben hinausgehen, vorgesehen werden.
 
@@ -538,6 +607,19 @@ Soweit nach der EU-Milchquotenregelung während der Beförderung von Milch Dokum
 
 ### § 43 — Äquivalenzmengen für Käse
 
+(1) Im Falle von Direktverkäufen werden die Äquivalenzmengen je Kilogramm Käse wie folgt festgesetzt:
+
+| Hartkäse |  | 12,20 kg |
+| --- | --- | --- |
+| Schnittkäse | bis 40 % Fett i. Tr. | 12,30 kg |
+| Schnittkäse | ab 45 % Fett i. Tr. | 10,60 kg |
+| Halbfester Schnittkäse | bis 45 % Fett i. Tr. | 8,90 kg |
+| Halbfester Schnittkäse | ab 50 % Fett i. Tr. | 8,40 kg |
+| Weichkäse | bis 45 % Fett i. Tr. | 8,80 kg |
+| Weichkäse | ab 50 % Fett i. Tr. | 7,70 kg |
+| Frischkäse | bis 10 % Fett i. Tr. | 5,60 kg |
+| Frischkäse | ab 20 % Fett i. Tr. | 4,40 kg. |
+
 (2) Für die Rahmmengen, die bei der Käseherstellung zusätzlich anfallen, erfolgt keine erneute Äquivalenzmengenberechnung.
 
 ### § 44 — Mitwirkungspflichten
@@ -556,7 +638,13 @@ Soweit es für die Durchführung der Milchquotenregelung einschließlich ihrer �
 
 Die Länder teilen der vom Bundesministerium der Finanzen bekannt zu gebenden Stelle innerhalb von zwei Monaten nach Ablauf jedes Zwölfmonatszeitraums Folgendes mit:
 
-1. die Höhe der in dem betreffenden Zwölfmonatszeitraum a)übertragenen Quoten, getrennt aufgeführt nach Anlieferungs- und Direktverkaufsquoten und den Vorschriften über die Übertragung,b)eingezogenen Quoten, getrennt aufgeführt nach Anlieferungs- und Direktverkaufsquoten und den Vorschriften über die Einziehung,c)zugeteilten Anlieferungsquoten, getrennt aufgeführt nach den Vorschriften über die Zuteilung, übertragenen Quoten, getrennt aufgeführt nach Anlieferungs- und Direktverkaufsquoten und den Vorschriften über die Übertragung, eingezogenen Quoten, getrennt aufgeführt nach Anlieferungs- und Direktverkaufsquoten und den Vorschriften über die Einziehung, zugeteilten Anlieferungsquoten, getrennt aufgeführt nach den Vorschriften über die Zuteilung,
+1. die Höhe der in dem betreffenden Zwölfmonatszeitraum
+
+a) übertragenen Quoten, getrennt aufgeführt nach Anlieferungs- und Direktverkaufsquoten und den Vorschriften über die Übertragung,
+
+b) eingezogenen Quoten, getrennt aufgeführt nach Anlieferungs- und Direktverkaufsquoten und den Vorschriften über die Einziehung,
+
+c) zugeteilten Anlieferungsquoten, getrennt aufgeführt nach den Vorschriften über die Zuteilung,
 
 2. die Höhe der zum Ablauf des Zwölfmonatszeitraums vorhandenen Landesreserven.
 
@@ -589,6 +677,8 @@ Ordnungswidrig im Sinne des § 36 Absatz 3 Nummer 3 des Gesetzes zur Durchführu
 1. der Pächter nach dem 31. März 2000 von einem Dritten entgeltlich oder unentgeltlich erhalten hat oder
 
 2. dem Pächter vor dem 1. April 2000 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet zugeteilt worden sind,
+
+nicht zu berücksichtigen.
 
 (5) Soweit für die Geltungsdauer des Pachtvertrages eine Betriebs- oder Flächenbindung der Quote besteht, ist diese mit dem Ende des Pachtvertrages sowie der zugehörigen Betriebs- oder Flächenrückgabe aufgehoben.
 
@@ -642,11 +732,19 @@ Ordnungswidrig im Sinne des § 36 Absatz 3 Nummer 3 des Gesetzes zur Durchführu
 
 2. auf Grund höherer Gewalt oder eines vorübergehenden Ausfalls der Produktionskapazität keine Milch erzeugen und vermarkten können.
 
+Der nach Satz 1 maßgebliche Zeitraum ist
+
+1. für die Erhöhung zum 1. Februar 2010 der Zeitraum vom 1. Februar 2010 bis zum Ablauf des 28. Februar 2010 und
+
+2. für die Erhöhungen zum jeweils 1. April der Jahre 2010 bis einschließlich 2013 der Zeitraum vom 1. April bis zum Ablauf des 30. April des jeweils maßgeblichen Jahres.
+
 (3) Im Falle des Absatzes 2 Satz 1 Nummer 2 erfolgt die Erhöhung nach Absatz 1 nur auf Antrag, der
 
 1. für die Erhöhung zum 1. Februar 2010 bis zum Ablauf des 30. April 2010 und
 
 2. für die Erhöhungen zum jeweils 1. April der Jahre 2010 bis einschließlich 2013 bis zum Ablauf des 30. Juni des jeweils maßgeblichen Jahres
+
+bei dem für den Milcherzeuger zuständigen Hauptzollamt zu stellen ist. Dem Antrag sind die für das Vorliegen der Voraussetzungen des Absatzes 2 Satz 1 Nummer 2 erforderlichen Nachweise beizufügen.
 
 (4) Hat ein Quoteninhaber zwischen dem 1. April 2009 und dem 31. Januar 2010 eine Quotenübertragung vorgenommen, die auf Grund des § 8 Absatz 4 erst zum 1. April 2010 wirksam wird, und erfüllt er nicht die in Absatz 2 enthaltenen Voraussetzungen für eine Erhöhung zum 1. Februar 2010, tritt die nach Absatz 1 zum 1. Februar 2010 vorgesehene Erhöhung der betreffenden Quote zum 1. April 2010 bei dem Übernehmer der Quote ein.
 
@@ -663,6 +761,8 @@ Ordnungswidrig im Sinne des § 36 Absatz 3 Nummer 3 des Gesetzes zur Durchführu
 1. im Falle des § 53 Absatz 2 Satz 1 Nummer 1 in Bezug auf Anlieferungsquoten der zuständige Käufer und
 
 2. in allen übrigen Fällen das zuständige Hauptzollamt
+
+vor.
 
 ### § 55 — Erhöhung von zeitweilig übertragenen Quoten
 
@@ -691,6 +791,8 @@ Von den Bestimmungen über das Verwaltungsverfahren in § 2 Absatz 2, §§ 3 und
 1. Bestimmungen dieser Verordnung in ihrer ab dem 1. April 2011 geltenden Fassung Beschränkungen, die vor dem 1. April 2011 im Zusammenhang mit der Übertragung oder Nutzung von Quoten bestanden, (vormalige Beschränkungen) verringern oder aufheben und
 
 2. eine vormalige Beschränkung bezüglich einer einzelnen Übertragung oder Nutzung nicht vor dem 1. April 2011 beendet war,
+
+ist die jeweilige vormalige Beschränkung mit Wirkung ab dem 1. April 2011 verringert oder aufgehoben. Für die Zeit vor dem 1. April 2011 kann eine Verringerung oder Aufhebung nicht geltend gemacht werden. Ist eine vormalige Beschränkung Inhalt einer amtlichen Bescheinigung über eine Quote, steht diese Bescheinigung einer Anwendung des Satzes 1 nicht entgegen.
 
 (7) Vormalige Beschränkungen im Sinne des Absatzes 6 sind
 

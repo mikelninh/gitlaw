@@ -34,11 +34,17 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (1) Zur Prüfung im Prüfungsteil "Wirtschaftsbezogene Qualifikationen" ist zuzulassen, wer
 
-1. eine mit Erfolg abgelegte Abschlussprüfung in einem dreijährigen anerkannten Ausbildungsberuf und danach eine mindestens einjährige Berufspraxis oder
+1. eine mit Erfolg abgelegte Abschlussprüfung in einem dreijährigen anerkannten Ausbildungsberuf und danach eine mindestens einjährige Berufspraxis
 
-2. eine mit Erfolg abgelegte Abschlussprüfung in einem zweijährigen anerkannten Ausbildungsberuf und danach eine mindestens zweijährige Berufspraxis oder
+oder
+
+2. eine mit Erfolg abgelegte Abschlussprüfung in einem zweijährigen anerkannten Ausbildungsberuf und danach eine mindestens zweijährige Berufspraxis
+
+oder
 
 3. eine mindestens vierjährige Berufspraxis
+
+nachweist.
 
 (2) Zur Prüfung im Prüfungsteil "Handlungsspezifische Qualifikationen" ist zuzulassen, wer
 
@@ -48,6 +54,8 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. in dem in Absatz 1 Nr. 3 genannten Fall zu den dort genannten Praxiszeiten mindestens eine weitere zweijährige Berufspraxis
 
+nachweist.
+
 (3) Zur Prüfung im Prüfungsteil "Praktische Prüfung" ist zuzulassen, wer
 
 1. den Prüfungsteil "Wirtschaftsbezogene Qualifikationen" und den Prüfungsteil "Handlungsspezifische Qualifikationen" abgelegt hat und
@@ -55,6 +63,8 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. in den in Absatz 1 Nr. 1 und 2 genannten Fällen zu den dort genannten Praxiszeiten mindestens zwei weitere Jahre Berufspraxis oder
 
 3. in dem in Absatz 1 Nr. 3 genannten Fall zu den dort genannten Praxiszeiten mindestens vier weitere Jahre Berufspraxis
+
+nachweist.
 
 (4) Der Prüfungsteil "Berufs- und arbeitspädagogische Qualifikationen" ist durch eine Prüfung gemäß der Ausbilder-Eignungsverordnung nachzuweisen. Die Aneignung der berufs- und arbeitspädagogischen Kenntnisse soll in der Regel vor Zulassung zum Prüfungsteil "Grundlegende Qualifikationen" erfolgen. Der Nachweis ist vor Beginn der letzten Prüfungsleistung zu erbringen.
 
@@ -83,6 +93,18 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 3. Recht und Steuern,
 
 4. Unternehmensführung.
+
+(3) Der Prüfungsteil "Handlungsspezifische Qualifikationen" gliedert sich in folgende Qualifikationsschwerpunkte:
+
+1. Gäste betreuen und beraten,
+
+2. Mitarbeiter führen und fördern,
+
+3. Abläufe planen, durchführen und kontrollieren,
+
+4. Produkte beschaffen und pflegen,
+
+5. Gäste bewirten.
 
 (4) Die „Wirtschaftsbezogenen Qualifikationen“ nach Absatz 2 Nummer 1 bis 4 sowie die „Handlungsspezifischen Qualifikationen“ nach Absatz 3 Nummer 1 bis 5 sind schriftlich in Form von anwendungsbezogenen Aufgabenstellungen nach den §§ 4 und 5 zu prüfen.
 
@@ -127,6 +149,16 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. Personalführung,
 
 3. Personalentwicklung.
+
+(5) Die schriftliche Prüfung besteht für jeden Qualifikationsbereich aus einer unter Aufsicht anzufertigenden Arbeit, deren Mindestbearbeitungszeiten jeweils betragen:
+
+| 1. | Volks- und Betriebswirtschaft | 60 Minuten, |
+| --- | --- | --- |
+| 2. | Rechnungswesen | 90 Minuten, |
+| 3. | Recht und Steuern | 60 Minuten, |
+| 4. | Unternehmensführung | 90 Minuten. |
+
+Die Gesamtdauer der Prüfung soll 330 Minuten nicht überschreiten.
 
 (6) Wurden in nicht mehr als einem Qualifikationsbereich mangelhafte Prüfungsleistungen erbracht, ist in diesem Qualifikationsbereich eine mündliche Ergänzungsprüfung anzubieten. Bei einer oder mehreren ungenügenden Leistungen besteht diese Möglichkeit nicht. Die Ergänzungsprüfung soll anwendungsbezogen durchgeführt werden und in der Regel nicht länger als 20 Minuten dauern. Die Bewertungen der schriftlichen Prüfungsleistung und der mündlichen Ergänzungsprüfung werden zu einer Note zusammengefasst. Dabei wird die Bewertung der schriftlichen Prüfungsleistung doppelt gewichtet.
 
@@ -246,6 +278,12 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. die zweite Situationsaufgabe nach § 6 Absatz 2 Satz 5.
 
+Aus den Bewertungen der beiden Situationsaufgaben wird als zusammengefasste Bewertung des Prüfungsteils „Praktische Prüfung“ das gewichtete arithmetische Mittel berechnet. Dabei werden gewichtet:
+
+1. die Bewertung der ersten Situationsaufgabe mit 75 Prozent und
+
+2. die Bewertung der zweiten Situationsaufgabe mit 25 Prozent.
+
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 10 — Bestehen der Prüfung, Gesamtnote
@@ -300,11 +338,71 @@ Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 9 und 10)
+### Anlage 1 — (zu den §§ 9 und 10) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2251 – 2252)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 11)
+### Anlage 2 — (zu § 11) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2253)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -318,13 +416,27 @@ Diese Verordnung tritt am 1. Oktober 2003 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Wirtschaftsbezogene Qualifikationen“ a)Benennung dieses Prüfungsteils mit Note,b)Benennung und Bewertung der vier Qualifikationsbereiche dieses Prüfungsteils mit Punkten, Benennung dieses Prüfungsteils mit Note, Benennung und Bewertung der vier Qualifikationsbereiche dieses Prüfungsteils mit Punkten,
+1. zum Prüfungsteil „Wirtschaftsbezogene Qualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils mit Note,b)Benennung und Bewertung der fünf Qualifikationsschwerpunkte und des situationsbezogenen gastorientierten Fachgesprächs dieses Prüfungsteils mit Punkten, Benennung dieses Prüfungsteils mit Note, Benennung und Bewertung der fünf Qualifikationsschwerpunkte und des situationsbezogenen gastorientierten Fachgesprächs dieses Prüfungsteils mit Punkten,
+a) Benennung dieses Prüfungsteils mit Note,
 
-3. zum Prüfungsteil „Praktische Prüfung“ a)Benennung dieses Prüfungsteils mit Note,b)Benennung und Bewertung der ersten Situationsaufgabe (schriftlich und praktisch) und der zweiten Situationsaufgabe (praktisch und mündlich) dieses Prüfungsteils mit Punkten, Benennung dieses Prüfungsteils mit Note, Benennung und Bewertung der ersten Situationsaufgabe (schriftlich und praktisch) und der zweiten Situationsaufgabe (praktisch und mündlich) dieses Prüfungsteils mit Punkten,
+b) Benennung und Bewertung der vier Qualifikationsbereiche dieses Prüfungsteils mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils mit Note,
+
+b) Benennung und Bewertung der fünf Qualifikationsschwerpunkte und des situationsbezogenen gastorientierten Fachgesprächs dieses Prüfungsteils mit Punkten,
+
+3. zum Prüfungsteil „Praktische Prüfung“
+
+a) Benennung dieses Prüfungsteils mit Note,
+
+b) Benennung und Bewertung der ersten Situationsaufgabe (schriftlich und praktisch) und der zweiten Situationsaufgabe (praktisch und mündlich) dieses Prüfungsteils mit Punkten,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

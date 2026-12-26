@@ -2,7 +2,7 @@
 
 **Abkürzung:** BeamtVAltGZustAnO
 **Ausfertigungsdatum:** 2025-06-13
-**Stand:** Berichtigung vom 16.7.2025 I Nr. 170 ist berücksichtigt
+**Hinweis:** Berichtigung vom 16.7.2025 I Nr. 170 ist berücksichtigt; Ersetzt AnO 2030-14-210 v. 15.12.2015 I 2358 (BeamtVZustAnO 2016) u. AnO 2030-14-224 v. 9.4.2018 I 462 (AltGZustAnO)
 
 ---
 
@@ -26,6 +26,68 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 – in Verbindung mit § 1 Absatz 2 des Zuständigkeitsanpassungsgesetzes vom 16. August 2002 (BGBl. I S. 3165), das durch Artikel 7 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, und dem Organisationserlass des Bundeskanzlers vom 6. Mai 2025 (BGBl. 2025 I Nr. 131)
 
+im Einvernehmen mit
+
+– der Chefin des Bundespräsidialamtes,
+
+– dem Direktor beim Deutschen Bundestag,
+
+– der Direktorin des Bundesrates,
+
+– dem Präsidenten des Bundesverfassungsgerichts,
+
+– dem Chef des Bundeskanzleramtes,
+
+– dem Präsidenten des Bundesrechnungshofes,
+
+– dem Bundesministerium des Innern,
+
+– dem Auswärtigen Amt,
+
+– dem Bundesministerium der Verteidigung,
+
+– dem Bundesministerium für Wirtschaft und Energie,
+
+– dem Bundesministerium für Forschung, Technologie und Raumfahrt,
+
+– dem Bundesministerium der Justiz und für Verbraucherschutz,
+
+– dem Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend,
+
+– dem Bundesministerium für Arbeit und Soziales,
+
+– dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit,
+
+– dem Bundesministerium für Gesundheit,
+
+– dem Bundesministerium für Landwirtschaft, Ernährung und Heimat,
+
+– dem Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung,
+
+– dem Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen,
+
+– dem Presse- und Informationsamt der Bundesregierung,
+
+– dem Beauftragten der Bundesregierung für Kultur und Medien,
+
+– dem Vorstand der Berufsgenossenschaft Verkehrswirtschaft, Post-Logistik und Telekommunikation,
+
+– dem Kuratorium der Museumsstiftung Post und Telekommunikation,
+
+– dem Vorstand der Unfallversicherung Bund und Bahn,
+
+– dem Präsidenten der Bundesanstalt für Finanzdienstleistungsaufsicht,
+
+– dem Präsidenten der Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben,
+
+– dem Sprecher des Vorstandes der Bundesanstalt für Immobilienaufgaben,
+
+– der Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und
+
+– dem Präsidenten des Unabhängigen Kontrollrates
+
+an:
+
 ### § 1 — Anordnungsgegenstand
 
 (1) Diese Anordnung regelt für die in der Anlage genannten Geschäftsbereiche nach Übertragung der Befugnisse durch die obersten Dienstbehörden die Zuständigkeiten für
@@ -34,15 +96,35 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 2. die Festsetzung der Leistungen nach § 10 Absatz 5 des Altersgeldgesetzes in Verbindung mit § 49 Absatz 1 Satz 1 des Beamtenversorgungsgesetzes oder nach § 2 Absatz 3 Satz 1 und § 10 Absatz 5 des Altersgeldgesetzes in Verbindung mit § 63 Absatz 1 Satz 1 des Soldatenversorgungsgesetzes und die Festsetzung des aus Artikel 45 des Vertrages über die Arbeitsweise der Europäischen Union abgeleiteten Nachteilsausgleichs,
 
-3. die Anerkennung eines Dienstunfalls nach § 45 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes und die anschließende Festsetzung der weiteren Unfallfürsorgeleistungen nach § 49 Absatz 1 in Verbindung mit § 2 Nummer 4 des Beamtenversorgungsgesetzes sowie die damit zusammenhängenden folgenden Befugnisse: a)die Bestimmung der Ärztin oder des Arztes nach § 33 Absatz 3 Satz 3 des Beamtenversorgungsgesetzes,b)die Anordnung einer Nachuntersuchung nach § 35 Absatz 3 Satz 2 und § 38 Absatz 6 Satz 2 des Beamtenversorgungsgesetzes,c)die Feststellung einer dauerhaften Minderung der Erwerbsfähigkeit nach § 43 Absatz 1 des Beamtenversorgungsgesetzes,d)die Versagung von Unfallfürsorgeleistungen nach § 44 Absatz 2 Satz 1 des Beamtenversorgungsgesetzes, die Bestimmung der Ärztin oder des Arztes nach § 33 Absatz 3 Satz 3 des Beamtenversorgungsgesetzes, die Anordnung einer Nachuntersuchung nach § 35 Absatz 3 Satz 2 und § 38 Absatz 6 Satz 2 des Beamtenversorgungsgesetzes, die Feststellung einer dauerhaften Minderung der Erwerbsfähigkeit nach § 43 Absatz 1 des Beamtenversorgungsgesetzes, die Versagung von Unfallfürsorgeleistungen nach § 44 Absatz 2 Satz 1 des Beamtenversorgungsgesetzes,
+3. die Anerkennung eines Dienstunfalls nach § 45 Absatz 3 Satz 2 des Beamtenversorgungsgesetzes und die anschließende Festsetzung der weiteren Unfallfürsorgeleistungen nach § 49 Absatz 1 in Verbindung mit § 2 Nummer 4 des Beamtenversorgungsgesetzes sowie die damit zusammenhängenden folgenden Befugnisse:
+
+a) die Bestimmung der Ärztin oder des Arztes nach § 33 Absatz 3 Satz 3 des Beamtenversorgungsgesetzes,
+
+b) die Anordnung einer Nachuntersuchung nach § 35 Absatz 3 Satz 2 und § 38 Absatz 6 Satz 2 des Beamtenversorgungsgesetzes,
+
+c) die Feststellung einer dauerhaften Minderung der Erwerbsfähigkeit nach § 43 Absatz 1 des Beamtenversorgungsgesetzes,
+
+d) die Versagung von Unfallfürsorgeleistungen nach § 44 Absatz 2 Satz 1 des Beamtenversorgungsgesetzes,
 
 4. die Geltendmachung eines nach § 76 des Bundesbeamtengesetzes auf den Dienstherrn übergegangenen Schadensersatzanspruchs auf Grund eines Unfalls,
 
-5. die Erteilung a)einer Vorabentscheidung über ruhegehaltfähige Zeiten nach § 10 des Beamtenversorgungsgesetzes oder auf Grund von Kann-Vorschriften nach §§ 6a, 11 bis 12, 13 Absatz 2 und 3 in Verbindung mit § 49 Absatz 2 Satz 2 und 3 des Beamtenversorgungsgesetzes sowie über Zeiten nach § 67 Absatz 2 Satz 1 bis 4 des Beamtenversorgungsgesetzes und vorstehende Zeiten in Verbindung mit § 67 Absatz 3 Satz 1 des Beamtenversorgungsgesetzes,b)einer Versorgungsauskunft nach § 49 Absatz 10 Satz 1 des Beamtenversorgungsgesetzes sowiec)einer Altersgeldauskunft nach § 10 Absatz 7 des Altersgeldgesetzes in Verbindung mit § 49 Absatz 10 des Beamtenversorgungsgesetzes, einer Vorabentscheidung über ruhegehaltfähige Zeiten nach § 10 des Beamtenversorgungsgesetzes oder auf Grund von Kann-Vorschriften nach §§ 6a, 11 bis 12, 13 Absatz 2 und 3 in Verbindung mit § 49 Absatz 2 Satz 2 und 3 des Beamtenversorgungsgesetzes sowie über Zeiten nach § 67 Absatz 2 Satz 1 bis 4 des Beamtenversorgungsgesetzes und vorstehende Zeiten in Verbindung mit § 67 Absatz 3 Satz 1 des Beamtenversorgungsgesetzes, einer Versorgungsauskunft nach § 49 Absatz 10 Satz 1 des Beamtenversorgungsgesetzes sowie einer Altersgeldauskunft nach § 10 Absatz 7 des Altersgeldgesetzes in Verbindung mit § 49 Absatz 10 des Beamtenversorgungsgesetzes,
+5. die Erteilung
+
+a) einer Vorabentscheidung über ruhegehaltfähige Zeiten nach § 10 des Beamtenversorgungsgesetzes oder auf Grund von Kann-Vorschriften nach §§ 6a, 11 bis 12, 13 Absatz 2 und 3 in Verbindung mit § 49 Absatz 2 Satz 2 und 3 des Beamtenversorgungsgesetzes sowie über Zeiten nach § 67 Absatz 2 Satz 1 bis 4 des Beamtenversorgungsgesetzes und vorstehende Zeiten in Verbindung mit § 67 Absatz 3 Satz 1 des Beamtenversorgungsgesetzes,
+
+b) einer Versorgungsauskunft nach § 49 Absatz 10 Satz 1 des Beamtenversorgungsgesetzes sowie
+
+c) einer Altersgeldauskunft nach § 10 Absatz 7 des Altersgeldgesetzes in Verbindung mit § 49 Absatz 10 des Beamtenversorgungsgesetzes,
 
 6. die Feststellung über die Wahrscheinlichkeit des Ablebens sowie die sich daran anschließende Festsetzung der Bezüge bei Verschollenheit nach § 29 Absatz 1 und 2 in Verbindung mit § 2 Nummer 3 des Beamtenversorgungsgesetzes,
 
-7. folgende Befugnisse, die zur Erfüllung der Aufgaben nach Nummern 1 bis 6 erforderlich oder zweckmäßig sind: a)die Bestellung eines Empfangsbevollmächtigten nach § 49 Absatz 6 des Beamtenversorgungsgesetzes,b)das Absehen von einer Rückforderung aus Billigkeitsgründen nach § 52 Absatz 2 Satz 3 des Beamtenversorgungsgesetzes,c)die Entscheidung über den Entzug und die Wiederzuerkennung von Versorgungsbezügen oder Leistungen nach dem Altersgeldgesetz nach § 62 Absatz 3 Satz 1 und 2 des Beamtenversorgungsgesetzes, die Bestellung eines Empfangsbevollmächtigten nach § 49 Absatz 6 des Beamtenversorgungsgesetzes, das Absehen von einer Rückforderung aus Billigkeitsgründen nach § 52 Absatz 2 Satz 3 des Beamtenversorgungsgesetzes, die Entscheidung über den Entzug und die Wiederzuerkennung von Versorgungsbezügen oder Leistungen nach dem Altersgeldgesetz nach § 62 Absatz 3 Satz 1 und 2 des Beamtenversorgungsgesetzes,
+7. folgende Befugnisse, die zur Erfüllung der Aufgaben nach Nummern 1 bis 6 erforderlich oder zweckmäßig sind:
+
+a) die Bestellung eines Empfangsbevollmächtigten nach § 49 Absatz 6 des Beamtenversorgungsgesetzes,
+
+b) das Absehen von einer Rückforderung aus Billigkeitsgründen nach § 52 Absatz 2 Satz 3 des Beamtenversorgungsgesetzes,
+
+c) die Entscheidung über den Entzug und die Wiederzuerkennung von Versorgungsbezügen oder Leistungen nach dem Altersgeldgesetz nach § 62 Absatz 3 Satz 1 und 2 des Beamtenversorgungsgesetzes,
 
 8. Maßnahmen betreffend den Versorgungsausgleich und die Durchführung des Bundesversorgungsteilungsgesetzes,
 
@@ -51,6 +133,8 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 10. die Versorgungsangelegenheiten nach dem Gesetz zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen (G 131) in der Fassung der Bekanntmachung vom 13. Oktober 1965 (BGBl. I S. 1685), das zuletzt durch Artikel 6 Absatz 21 des Gesetzes vom 27. Dezember 1993 (BGBl. I S. 2378) geändert worden ist, in der bis zum 30. September 1994 geltenden Fassung,
 
 11. die Entscheidung über Widersprüche und die Regelung der Vertretung des Dienstherrn bei Klagen aus den in den Nummern 1 bis 10 genannten Angelegenheiten.
+
+Die Festsetzung von Leistungen im Sinne dieser Anordnung umfasst auch die weitere rechtliche Bearbeitung sowie Zusammenhangstätigkeiten, insbesondere die Anwendung von Kürzungs-, Anrechnungs- und Ruhensvorschriften.
 
 (2) Davon unberührt bleibt die Zuständigkeit
 
@@ -64,7 +148,29 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 1. einem Beamten- oder Richterverhältnis zum Bund,
 
-2. einem öffentlich-rechtlichen Amtsverhältnis als a)Bundespräsidentin oder Bundespräsident,b)Mitglied der Bundesregierung,c)Parlamentarische Staatssekretärin oder Parlamentarischer Staatssekretär,d)Präsidentin oder Präsident oder Vizepräsidentin oder Vizepräsident des Bundesverfassungsgerichts,e)Wehrbeauftragte oder Wehrbeauftragter des Deutschen Bundestages,f)Bundesbeauftragte oder Bundesbeauftragter für den Datenschutz und die Informationsfreiheit,g)Bundesbeauftragte oder Bundesbeauftragter für die Unterlagen des Staatssicherheitsdienstes der Deutschen Demokratischen Republik,h)Bundesbeauftragte oder Bundesbeauftragter beim Deutschen Bundestag für die Opfer der SED-Diktatur,i)Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter für Antidiskriminierung,j)Polizeibeauftragte oder Polizeibeauftragter des Bundes oderk)Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter gegen sexuellen Missbrauch von Kindern und Jugendlichen, Bundespräsidentin oder Bundespräsident, Mitglied der Bundesregierung, Parlamentarische Staatssekretärin oder Parlamentarischer Staatssekretär, Präsidentin oder Präsident oder Vizepräsidentin oder Vizepräsident des Bundesverfassungsgerichts, Wehrbeauftragte oder Wehrbeauftragter des Deutschen Bundestages, Bundesbeauftragte oder Bundesbeauftragter für den Datenschutz und die Informationsfreiheit, Bundesbeauftragte oder Bundesbeauftragter für die Unterlagen des Staatssicherheitsdienstes der Deutschen Demokratischen Republik, Bundesbeauftragte oder Bundesbeauftragter beim Deutschen Bundestag für die Opfer der SED-Diktatur, Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter für Antidiskriminierung, Polizeibeauftragte oder Polizeibeauftragter des Bundes oder Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter gegen sexuellen Missbrauch von Kindern und Jugendlichen,
+2. einem öffentlich-rechtlichen Amtsverhältnis als
+
+a) Bundespräsidentin oder Bundespräsident,
+
+b) Mitglied der Bundesregierung,
+
+c) Parlamentarische Staatssekretärin oder Parlamentarischer Staatssekretär,
+
+d) Präsidentin oder Präsident oder Vizepräsidentin oder Vizepräsident des Bundesverfassungsgerichts,
+
+e) Wehrbeauftragte oder Wehrbeauftragter des Deutschen Bundestages,
+
+f) Bundesbeauftragte oder Bundesbeauftragter für den Datenschutz und die Informationsfreiheit,
+
+g) Bundesbeauftragte oder Bundesbeauftragter für die Unterlagen des Staatssicherheitsdienstes der Deutschen Demokratischen Republik,
+
+h) Bundesbeauftragte oder Bundesbeauftragter beim Deutschen Bundestag für die Opfer der SED-Diktatur,
+
+i) Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter für Antidiskriminierung,
+
+j) Polizeibeauftragte oder Polizeibeauftragter des Bundes oder
+
+k) Unabhängige Bundesbeauftragte oder Unabhängiger Bundesbeauftragter gegen sexuellen Missbrauch von Kindern und Jugendlichen,
 
 3. einem Vertrag mit dem Bund.
 
@@ -90,7 +196,11 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 6. dem Bundesministerium der Justiz und für Verbraucherschutz für Versorgungsberechtigte des Bundesministeriums der Justiz und für Verbraucherschutz und des Bundesamtes für Justiz sowie für die Präsidentinnen und Präsidenten der zum Geschäftsbereich des Bundesministeriums der Justiz und für Verbraucherschutz gehörenden Gerichte und Behörden sowie für die Generalbundesanwältin oder den Generalbundesanwalt beim Bundesgerichtshof,
 
-7. dem Bundesministerium für Arbeit und Soziales für Versorgungsberechtigte nach a)§ 2 Absatz 1 Nummer 2 Buchstabe b und c undb)§ 2 Absatz 1 Nummer 3, sofern vertraglich ein Entgelt in Höhe des Grundgehalts der Dienstbezüge einer Bundesbeamtin oder eines Bundesbeamten von der Besoldungsgruppe B9 an aufwärts vereinbart worden ist, § 2 Absatz 1 Nummer 2 Buchstabe b und c und § 2 Absatz 1 Nummer 3, sofern vertraglich ein Entgelt in Höhe des Grundgehalts der Dienstbezüge einer Bundesbeamtin oder eines Bundesbeamten von der Besoldungsgruppe B9 an aufwärts vereinbart worden ist,
+7. dem Bundesministerium für Arbeit und Soziales für Versorgungsberechtigte nach
+
+a) § 2 Absatz 1 Nummer 2 Buchstabe b und c und
+
+b) § 2 Absatz 1 Nummer 3, sofern vertraglich ein Entgelt in Höhe des Grundgehalts der Dienstbezüge einer Bundesbeamtin oder eines Bundesbeamten von der Besoldungsgruppe B9 an aufwärts vereinbart worden ist,
 
 8. (weggefallen)
 
@@ -102,11 +212,15 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 12. dem Bundesrechnungshof.
 
+Satz 1 gilt auch für die Festsetzung von Versorgungsbezügen nach § 2 Nummer 2 des Beamtenversorgungsgesetzes für Versorgungsberechtigte nach § 2 Absatz 2, wenn Versorgungsberechtigte nach § 2 Absatz 1 noch während des Dienstverhältnisses, des öffentlich-rechtlichen Amtsverhältnisses oder des Vertragsverhältnisses versterben.
+
 (3) Dem Bundesministerium der Verteidigung ist die Feststellung vorbehalten, welche Dienstzeiten nach den §§ 6, 8, 9 und 12b des Beamtenversorgungsgesetzes sowie nach § 3 der Beamtenversorgungs-Übergangsverordnung als ruhegehaltfähig berücksichtigt werden oder nach § 12a des Beamtenversorgungsgesetzes von einer Berücksichtigung als ruhegehaltfähig ausgeschlossen werden, wenn
 
 1. sich die nach § 5 des Beamtenversorgungsgesetzes der Berechnung der Versorgung zugrundeliegenden ruhegehaltfähigen Dienstbezüge mindestens nach der Besoldungsgruppe B6 bestimmen oder
 
 2. Versorgungsberechtigte nach § 2 Absatz 1 dem Amt für Militärkunde oder dem Bundesamt für den Militärischen Abschirmdienst angehören oder angehört haben; dies gilt auch für Versorgungsberechtigte nach § 2 Absatz 2, wenn Versorgungsberechtigte nach § 2 Absatz 1 noch während ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses versterben.
+
+Satz 1 gilt auch für Dienstzeiten nach § 6a sowie den §§ 10 bis 12 und 13 Absatz 2 und 3 des Beamtenversorgungsgesetzes, sofern hierüber nicht bereits eine Vorabentscheidung nach § 49 Absatz 2 Satz 2 des Beamtenversorgungsgesetzes vorliegt.
 
 ### § 4 — Sachliche Zuständigkeit für die Festsetzung von Leistungen nach dem Altersgeldgesetz und des aus Artikel 45 AEUV abgeleiteten Nachteilsausgleichs
 
@@ -118,6 +232,8 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 3. des aus Artikel 45 des Vertrages über die Arbeitsweise der Europäischen Union abgeleiteten Nachteilsausgleichs
 
+ist die Generalzolldirektion, soweit sich aus den Absätzen 2 und 3 nichts Abweichendes ergibt.
+
 (2) Die Festsetzung nach Absatz 1 Nummer 1 und die erste Festsetzung nach Absatz 1 Nummer 2 für Altersgeldberechtigte nach § 2 Absatz 3 Satz 1 ist folgenden obersten Dienstbehörden oder den von ihnen bestimmten Stellen mit den jeweils genannten Maßgaben vorbehalten:
 
 1. dem Bundeskanzleramt, soweit es sich um Altersgeldberechtigte aus dem Bundesnachrichtendienst handelt,
@@ -127,6 +243,8 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 3. dem Bundesministerium für Forschung, Technologie und Raumfahrt soweit es sich um Altersgeldberechtigte des Ministeriums handelt sowie
 
 4. dem Bundesrechnungshof.
+
+Sofern Altersgeldberechtigte nach § 2 Absatz 3 Satz 1 während des Ruhens des Altersgeldes nach § 3 Absatz 3 des Altersgeldgesetzes versterben, umfasst die Zuständigkeit nach Satz 1 auch die erste Festsetzung nach Absatz 1 Nummer 2 für Altersgeldberechtigte nach § 2 Absatz 3 Satz 2. Satz 1 und 2 gelten für die Festsetzung des aus Artikel 45 des Vertrages über die Arbeitsweise der Europäischen Union abgeleiteten Nachteilsausgleichs entsprechend.
 
 (3) Dem Bundesministerium der Verteidigung ist die Feststellung der altersgeldfähigen Dienstzeit vorbehalten, wenn
 
@@ -143,6 +261,8 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 2. der Museumsstiftung Post und Telekommunikation sowie
 
 3. der Bundesanstalt für Immobilienaufgaben
+
+ist die Generalzolldirektion, soweit sich aus Absatz 5 nichts Abweichendes ergibt.
 
 (2) Absatz 1 gilt entsprechend für
 
@@ -192,6 +312,8 @@ Das Bundesministerium der Finanzen ordnet nach erfolgter Übertragung der Befugn
 
 3. einer Altersgeldauskunft nach § 10 Absatz 7 des Altersgeldgesetzes in Verbindung mit § 49 Absatz 10 des Beamtenversorgungsgesetzes sowie § 2 Absatz 3 Satz 1 und § 10 Absatz 7 des Altersgeldgesetzes in Verbindung mit § 63 Absatz 8 des Soldatenversorgungsgesetzes
 
+ist die Generalzolldirektion, soweit sich aus den Absätzen 2 und 3 nichts Abweichendes ergibt.
+
 (2) Die Erteilung von Vorabentscheidungen nach Absatz 1 Nummer 1 bleibt dem Bundesministerium der Verteidigung für Versorgungsberechtigte nach § 3 Absatz 3 vorbehalten. Für die übrigen Versorgungsberechtigten aus diesem Geschäftsbereich bleibt dem Bundesministerium der Verteidigung die Erteilung von Vorabentscheidungen mit der Maßgabe vorbehalten, dass Zeiten nach § 6a und nach § 13 Absatz 2 und 3 des Beamtenversorgungsgesetzes durch die Generalzolldirektion festgestellt werden.
 
 (3) Die Erteilung von Vorabentscheidungen nach Absatz 1 Nummer 1 und Auskünften nach Absatz 1 Nummer 2 bleibt den obersten Dienstbehörden oder den von ihnen bestimmten Stellen vorbehalten, die sich nach § 3 Absatz 2 die erste Festsetzung der Versorgungsbezüge vorbehalten haben.
@@ -212,6 +334,8 @@ Zuständig für die Feststellung nach § 29 Absatz 1 des Beamtenversorgungsgeset
 
 3. den Entzug und die Wiederzuerkennung von Versorgungsbezügen nach § 62 Absatz 3 Satz 1 und 2 des Beamtenversorgungsgesetzes
 
+ist ab dem Ende des Dienstverhältnisses, des öffentlich-rechtlichen Amtsverhältnisses oder des Vertragsverhältnisses für Versorgungsberechtigte nach § 2 Absatz 1 und 2 die Generalzolldirektion; dies gilt in Fällen der Nummer 1 ab dem Zeitpunkt, zu dem die Generalzolldirektion für die weitere Festsetzung nach § 3 zuständig ist.
+
 (2) Bei Rückforderungen, die einen Gesamtbetrag von 15 000 Euro übersteigen, ist die Erteilung der Zustimmung nach § 52 Absatz 2 Satz 3 des Beamtenversorgungsgesetzes auf das Bundesministerium der Finanzen übertragen.
 
 (3) Die Absätze 1 und 2 gelten nach § 10 Absatz 5 des Altersgeldgesetzes in Verbindung mit § 49 Absatz 6, § 52 Absatz 2 Satz 3 sowie § 62 Absatz 3 Satz 3 des Beamtenversorgungsgesetzes sowie § 2 Absatz 3 Satz 1 und § 10 Absatz 5 des Altersgeldgesetzes in Verbindung mit § 63 Absatz 1 Satz 3 in Verbindung mit § 63 Absatz 5 sowie § 81 Absatz 4 Satz 3 des Soldatenversorgungsgesetzes entsprechend für Altersgeldberechtigte. Abweichend davon ist nach Absatz 1 Nummer 2 und Absatz 2 nach § 66 Absatz 2 Satz 3 des Soldatenversorgungsgesetzes für altersgeldberechtigte Soldatinnen und Soldaten das Bundesministerium der Verteidigung zuständig.
@@ -220,11 +344,29 @@ Zuständig für die Feststellung nach § 29 Absatz 1 des Beamtenversorgungsgeset
 
 (1) Zuständig beim Versorgungsausgleich und bei der Durchführung des Bundesversorgungsteilungsgesetzes ist, soweit sich aus dem Nachstehenden nichts Abweichendes ergibt, die Generalzolldirektion für
 
-1. die Erteilung von Auskünften an die Familiengerichte nach § 220 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit über a)Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1,b)sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre,c)Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1, sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre, Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses,
+1. die Erteilung von Auskünften an die Familiengerichte nach § 220 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit über
 
-2. die Festsetzung des Kapitalbetrages nach § 58 des Beamtenversorgungsgesetzes für a)Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1,b)sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre,c)Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1, sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre, Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses,
+a) Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1,
 
-3. die Erstattung von Aufwendungen der Träger der Rentenversicherung nach § 225 Absatz 1 Satz 1 und § 290 des Sechsten Buches Sozialgesetzbuch auf Grund von Rentenanwartschaften, die durch eine Entscheidung des Familiengerichts begründet worden sind, betreffend a)Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1,b)sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre,c)Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, wenn das Dienstverhältnis, das öffentlich-rechtliche Amtsverhältnis oder das Vertragsverhältnis durch Eintritt oder Versetzung in den Ruhestand geendet hat oder geendet hätte, Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1, sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre, Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, wenn das Dienstverhältnis, das öffentlich-rechtliche Amtsverhältnis oder das Vertragsverhältnis durch Eintritt oder Versetzung in den Ruhestand geendet hat oder geendet hätte,
+b) sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre,
+
+c) Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses,
+
+2. die Festsetzung des Kapitalbetrages nach § 58 des Beamtenversorgungsgesetzes für
+
+a) Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1,
+
+b) sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre,
+
+c) Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses,
+
+3. die Erstattung von Aufwendungen der Träger der Rentenversicherung nach § 225 Absatz 1 Satz 1 und § 290 des Sechsten Buches Sozialgesetzbuch auf Grund von Rentenanwartschaften, die durch eine Entscheidung des Familiengerichts begründet worden sind, betreffend
+
+a) Versorgungsberechtigte des Bundesverfassungsgerichts nach § 2 Absatz 1,
+
+b) sonstige Versorgungsberechtigte nach § 2 Absatz 1 bis zum Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, sofern die Generalzolldirektion für die erste Festsetzung der Versorgungsbezüge zuständig wäre,
+
+c) Versorgungsberechtigte nach § 2 Absatz 1 ab dem Ende ihres Dienstverhältnisses, ihres öffentlich-rechtlichen Amtsverhältnisses oder ihres Vertragsverhältnisses, wenn das Dienstverhältnis, das öffentlich-rechtliche Amtsverhältnis oder das Vertragsverhältnis durch Eintritt oder Versetzung in den Ruhestand geendet hat oder geendet hätte,
 
 4. die Durchführung des Bundesversorgungsteilungsgesetzes für Versorgungsberechtigte nach § 2 Absatz 1,
 
@@ -242,7 +384,11 @@ Zuständig für die Feststellung nach § 29 Absatz 1 des Beamtenversorgungsgeset
 
 (1) Zuständig bei der Versorgungslastenteilung ist die Generalzolldirektion für
 
-1. die Durchführung des Gesetzes zu dem Staatsvertrag vom 16. Dezember 2009 und 26. Januar 2010 über die Verteilung von Versorgungslasten bei bund- und länderübergreifenden Dienstherrenwechseln vom 5. September 2010 (BGBl. I S. 1288, 1404), insbesondere für a)die Berechnung, Dokumentation und Zahlbarmachung der vom Bund an die aufnehmenden Dienstherren zu leistenden Abfindungen nach § 4 oder den Übergangsregelungen sowie der laufenden Erstattungen nach den Übergangsregelungen des Versorgungslastenteilungs-Staatsvertrags,b)die Prüfung der Dokumentation der Abfindungen und Mitteilung des anzufordernden Abfindungsbetrages an den aufnehmenden Dienstherrn nach § 4 oder nach den Übergangsregelungen des Versorgungslastenteilungs-Staatsvertrags, die Berechnung, Dokumentation und Zahlbarmachung der vom Bund an die aufnehmenden Dienstherren zu leistenden Abfindungen nach § 4 oder den Übergangsregelungen sowie der laufenden Erstattungen nach den Übergangsregelungen des Versorgungslastenteilungs-Staatsvertrags, die Prüfung der Dokumentation der Abfindungen und Mitteilung des anzufordernden Abfindungsbetrages an den aufnehmenden Dienstherrn nach § 4 oder nach den Übergangsregelungen des Versorgungslastenteilungs-Staatsvertrags,
+1. die Durchführung des Gesetzes zu dem Staatsvertrag vom 16. Dezember 2009 und 26. Januar 2010 über die Verteilung von Versorgungslasten bei bund- und länderübergreifenden Dienstherrenwechseln vom 5. September 2010 (BGBl. I S. 1288, 1404), insbesondere für
+
+a) die Berechnung, Dokumentation und Zahlbarmachung der vom Bund an die aufnehmenden Dienstherren zu leistenden Abfindungen nach § 4 oder den Übergangsregelungen sowie der laufenden Erstattungen nach den Übergangsregelungen des Versorgungslastenteilungs-Staatsvertrags,
+
+b) die Prüfung der Dokumentation der Abfindungen und Mitteilung des anzufordernden Abfindungsbetrages an den aufnehmenden Dienstherrn nach § 4 oder nach den Übergangsregelungen des Versorgungslastenteilungs-Staatsvertrags,
 
 2. die Durchführung der Versorgungslastenteilung nach § 107b des Beamtenversorgungsgesetzes bei bundesinternen Dienstherrenwechseln,
 
@@ -311,3 +457,70 @@ Die Generalzolldirektion führt den erforderlichen Schriftverkehr mit den zustä
 (3) Des Weiteren tritt § 3 Absatz 2 Nummer 8 mit Ablauf des Monats Dezember 2025 außer Kraft.
 
 ### Anlage — (zu § 1)
+
+(Fundstelle: BGBl. 2025 I Nr. 146, S. 11 - 12)
+
+| 1 | Bundespräsidialamt |
+| --- | --- |
+| 2 | Verwaltung des Deutschen Bundestages |
+| 3 | Verwaltung des Bundesrates |
+| 4 | Bundesverfassungsgericht |
+| 5 | Bundeskanzleramt |
+| 5.1 | Bundesnachrichtendienst |
+| 6 | Bundesrechnungshof |
+| 7 | Bundesministerium der Finanzen |
+| 7.1 | unmittelbar nachgeordneter Bereich |
+| 7.2 | Museumsstiftung Post und Telekommunikation |
+| 7.3 | Bundesanstalt für Finanzdienstleistungsaufsicht |
+| 7.4 | Bundesanstalt für Immobilienaufgaben |
+| 8 | Bundesministerium des Innern |
+| 8.1 | unmittelbar nachgeordneter Bereich |
+| 8.2 | Bundesanstalt für den Digitalfunk der Behörden und Organisationen mit Sicherheitsaufgaben |
+| 9 | Auswärtiges Amt |
+| 9.1 | Bundesamt für Auswärtige Angelegenheiten |
+| 9.2 | Deutsches Archäologisches Institut |
+| 10 | Bundesministerium der Verteidigung |
+| 10.1 | unmittelbar nachgeordneter Bereich |
+| 11 | Bundesministerium für Wirtschaft und Energie |
+| 11.1 | unmittelbar nachgeordneter Bereich |
+| 12 | Bundesministerium für Forschung, Technologie und Raumfahrt |
+| 13 | Bundesministerium der Justiz und für Verbraucherschutz |
+| 13.1 | Gerichte und nachgeordnete Behörden |
+| 13.2 | Bundesamt für Justiz |
+| 14 | Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend |
+| 14.1 | unmittelbar nachgeordneter Bereich |
+| 14.2 | Bundesinstitut für Berufsbildung |
+| 15 | Bundesministerium für Arbeit und Soziales |
+| 15.1 | Gerichte und unmittelbar nachgeordneter Bereich |
+| 15.2 | Unfallversicherung Bund und Bahn |
+| 15.3 | ehemalige Unfallkasse Post und Telekom |
+| 16 | Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit |
+| 16.1 | unmittelbar nachgeordneter Bereich |
+| 17 | Bundesministerium für Gesundheit |
+| 17.1 | unmittelbar nachgeordneter Bereich |
+| 18 | Bundesministerium für Landwirtschaft, Ernährung und Heimat |
+| 18.1 | unmittelbar nachgeordneter Bereich |
+| 18.2 | Bundesanstalt für Landwirtschaft und Ernährung |
+| 18.3 | Bundesinstitut für Risikobewertung |
+| 19 | Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung |
+| 20 | Bundesministerium für Wohnen, Stadtentwicklung und Bauen |
+| 20.1 | Bundesamt für Bauwesen und Raumordnung |
+| 21 | Presse- und Informationsamt der Bundesregierung |
+| 22 | Die oder der Beauftragte der Bundesregierung für Kultur und Medien |
+| 22.1 | unmittelbar nachgeordneter Bereich |
+| 22.2 | Deutsche Nationalbibliothek |
+| 22.3 | Stiftung Haus der Geschichte der Bundesrepublik Deutschland |
+| 22.4 | Stiftung Bundespräsident-Theodor-Heuss-Haus |
+| 22.5 | Bundeskanzler-Willy-Brandt-Stiftung |
+| 22.6 | Stiftung Bundeskanzler-Adenauer-Haus |
+| 22.7 | Otto-von-Bismarck-Stiftung |
+| 22.8 | Stiftung Jüdisches Museum Berlin |
+| 22.9 | Stiftung Preußischer Kulturbesitz |
+| 22.10 | Stiftung Deutsches Historisches Museum |
+| 22.11 | Bundeskanzler-Helmut-Schmidt-Stiftung |
+| 22.12 | Bundeskanzler-Helmut-Kohl-Stiftung |
+| 22.13 | Bundesstiftung zur Aufarbeitung der SED-Diktatur |
+| 22.14 | Stiftung Orte der deutschen Demokratiegeschichte |
+| 22.15 | Reichspräsident-Friedrich-Ebert-Stiftung |
+| 23 | Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit |
+| 24 | Unabhängiger Kontrollrat |

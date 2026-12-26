@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 1. Juni 1967 über das Verhalten beim
-Fischfang im Nordatlantik
+# Gesetz zu dem Übereinkommen vom 1. Juni 1967 über das Verhalten beim Fischfang im Nordatlantik
 
 **Abkürzung:** FischNATÜbkG
 **Ausfertigungsdatum:** 1975-12-19
@@ -33,6 +32,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 2. für den Bereich nach Artikel 8 Abs. 2 des Übereinkommens für solche Fahrzeuge oder Geräte, die wegen ihrer Größe oder Art nur in Küstengewässern verwendet werden, besondere Bestimmungen zu erlassen oder Befreiungen vorzusehen in bezug auf die Registrierung und Kennzeichnung von Fischereifahrzeugen (Artikel 8 Abs. 3 und Anlage II des Übereinkommens).
 
+Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung ganz oder zum Teil auf oberste Landesbehörden übertragen.
+
 (4) Die Landesregierungen oder die von ihnen bestimmten obersten Landesbehörden unterrichten das Bundesministerium für Ernährung und Landwirtschaft über die Zuteilung der Kennzeichen an die Fischereifahrzeuge.
 
 ### Art 3
@@ -59,11 +60,21 @@ Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) 
 
 1. als Eigentümer, Besitzer oder Führer eines Fischereifahrzeugs einer Vorschrift der Regel 1 Abs. 1, 2 oder 3 der Anlage II des Übereinkommens über das Aufmalen der Buchstaben, der Nummer und des Namens des Fischereifahrzeugs oder deren Erkennbarkeit,
 
-2. als Führer eines Fischereifahrzeugsa)der Regel 2 Abs. 1 der Anlage II des Übereinkommens über das Mitführen der Urkunde an Bord,b)einer Vorschrift der Regel 1 Abs. 2 Satz 1, Abs. 4 Satz 1, der Regel 2 Abs. 1 und 3 oder der Regel 3 Abs. 1 der Anlage III des Übereinkommens über das Führen, Zeigen oder Setzen von Lichtern, der Flagge oder eines Scheinwerfers,c)der Vorschrift der Regel 4 der Anlage III des Übereinkommens über das Benutzen von Schallsignalen,d)einer Vorschrift der Regel 1 Abs. 1, Abs. 2 Satz 1 und 2, Abs. 3 und 5 oder der Regel 2 Abs. 1 der Anlage IV des Übereinkommens über die Kennzeichnung von Netzen, Leinen und sonstigen Geräten, der Regel 2 Abs. 1 der Anlage II des Übereinkommens über das Mitführen der Urkunde an Bord, einer Vorschrift der Regel 1 Abs. 2 Satz 1, Abs. 4 Satz 1, der Regel 2 Abs. 1 und 3 oder der Regel 3 Abs. 1 der Anlage III des Übereinkommens über das Führen, Zeigen oder Setzen von Lichtern, der Flagge oder eines Scheinwerfers, der Vorschrift der Regel 4 der Anlage III des Übereinkommens über das Benutzen von Schallsignalen, einer Vorschrift der Regel 1 Abs. 1, Abs. 2 Satz 1 und 2, Abs. 3 und 5 oder der Regel 2 Abs. 1 der Anlage IV des Übereinkommens über die Kennzeichnung von Netzen, Leinen und sonstigen Geräten,
+2. als Führer eines Fischereifahrzeugs
+
+a) der Regel 2 Abs. 1 der Anlage II des Übereinkommens über das Mitführen der Urkunde an Bord,
+
+b) einer Vorschrift der Regel 1 Abs. 2 Satz 1, Abs. 4 Satz 1, der Regel 2 Abs. 1 und 3 oder der Regel 3 Abs. 1 der Anlage III des Übereinkommens über das Führen, Zeigen oder Setzen von Lichtern, der Flagge oder eines Scheinwerfers,
+
+c) der Vorschrift der Regel 4 der Anlage III des Übereinkommens über das Benutzen von Schallsignalen,
+
+d) einer Vorschrift der Regel 1 Abs. 1, Abs. 2 Satz 1 und 2, Abs. 3 und 5 oder der Regel 2 Abs. 1 der Anlage IV des Übereinkommens über die Kennzeichnung von Netzen, Leinen und sonstigen Geräten,
 
 3. als Führer eines Fahrzeugs einer Vorschrift der Regeln 2 bis 6 und 7 Abs. 1, 2, 1. Halbsatz, und Abs. 3 der Anlage V des Übereinkommens über das Verhalten der Fahrzeuge,
 
 4. einer Rechtsverordnung nach Artikel 2 Abs. 1 oder Abs. 3 Nr. 2, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1, 2 Buchstabe a und Nr. 4, soweit die Rechtsverordnung auf Grund des Artikels 2 Abs. 3 Nr. 2 erlassen ist, mit einer Geldbuße bis zu tausendfünfhundert Euro, in den Fällen des Absatzes 1 Nr. 2 Buchstabe b bis d, Nr. 3 und Nr. 4, soweit die Rechtsverordnung auf Grund des Artikels 2 Abs. 1 erlassen ist, mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 

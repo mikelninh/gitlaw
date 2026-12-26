@@ -18,3 +18,35 @@ Der Bundesminister der Justiz
 ### Anlage
 
 Bezeichnungen
+
+Europäische Patentorganisation
+
+Europäisches Patentamt
+
+European Patent Organisation
+
+European Patent Office
+
+Organisation europeenne des brevets
+
+Office europeen des brevets
+
+Abkürzungen
+
+EPO
+
+EPA
+
+EPO
+
+EPO
+
+OEB
+
+OEB
+
+Kennzeichen
+
+(Inhalt: Nicht darstellbare Kennzeichen und Bezeichnungen,
+
+Fundstelle: BGBl. I 1979, 1999)

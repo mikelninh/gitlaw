@@ -2,7 +2,7 @@
 
 **Abkürzung:** IntV
 **Ausfertigungsdatum:** 2004-12-13
-**Stand:** Zuletzt geändert durch Art. 1 V v. 3.12.2024 I Nr. 393
+**Stand:** Zuletzt geändert durch Art. 1 V v. 22.7.2026 I Nr. 218
 
 ---
 
@@ -34,8 +34,7 @@ Die Verordnung findet auch Anwendung auf Ausländer, deren Rechtsstellung sich n
 
 (2) Über ausreichende Kenntnisse der deutschen Sprache nach Absatz 1 Nr. 1 verfügt, wer sich im täglichen Leben in seiner Umgebung selbständig sprachlich zurechtfinden und entsprechend seinem Alter und Bildungsstand ein Gespräch führen und sich schriftlich ausdrücken kann (Niveau B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen – Empfehlungen des Ministerkomitees des Europarates an die Mitgliedstaaten Nr. R (98) 6 vom 17. März 1998 zum Gemeinsamen Europäischen Referenzrahmen für Sprachen – GER).
 
-## Abschnitt 2: Rahmenbedingungen für die Teilnahme,
-Datenverarbeitung und Kursgebühren
+## Abschnitt 2: Rahmenbedingungen für die Teilnahme, Datenverarbeitung und Kursgebühren
 
 ### § 4 — Teilnahmeberechtigung
 
@@ -53,9 +52,15 @@ Datenverarbeitung und Kursgebühren
 
 6. Ausländer, die nach § 44a Absatz 1 Satz 1 Nummer 4 des Aufenthaltsgesetzes zur Teilnahme verpflichtet worden sind.
 
+Teilnahmeberechtigte sind zur einmaligen Teilnahme am Integrationskurs berechtigt. Die Berechtigung zur Teilnahme am Integrationskurs erlischt, wenn der Teilnahmeberechtigte aus von ihm zu vertretenden Gründen nicht spätestens ein Jahr nach der Anmeldung beim Integrationskursträger mit dem Integrationskurs beginnt oder die Kursteilnahme länger als ein Jahr unterbricht.
+
 (2) Ein Teilnahmeanspruch nach Absatz 1 Satz 1 Nr. 1 besteht nicht bei erkennbar geringem Integrationsbedarf (§ 44 Abs. 3 Satz 1 Nr. 2 des Aufenthaltsgesetzes). Ein solcher ist in der Regel anzunehmen, wenn
 
-1. ein Ausländera)einen Hochschul- oder Fachhochschulabschluss oder eine entsprechende Qualifikation besitzt, es sei denn, er kann wegen mangelnder Sprachkenntnisse innerhalb eines angemessenen Zeitraums keine seiner Qualifikation entsprechende Erwerbstätigkeit im Bundesgebiet erlaubt aufnehmen, oderb)eine Erwerbstätigkeit ausübt, die regelmäßig eine Qualifikation nach Buchstabe a erfordert, und einen Hochschul- oder Fachhochschulabschluss oder eine entsprechende Qualifikation besitzt, es sei denn, er kann wegen mangelnder Sprachkenntnisse innerhalb eines angemessenen Zeitraums keine seiner Qualifikation entsprechende Erwerbstätigkeit im Bundesgebiet erlaubt aufnehmen, oder eine Erwerbstätigkeit ausübt, die regelmäßig eine Qualifikation nach Buchstabe a erfordert, und
+1. ein Ausländer
+
+a) einen Hochschul- oder Fachhochschulabschluss oder eine entsprechende Qualifikation besitzt, es sei denn, er kann wegen mangelnder Sprachkenntnisse innerhalb eines angemessenen Zeitraums keine seiner Qualifikation entsprechende Erwerbstätigkeit im Bundesgebiet erlaubt aufnehmen, oder
+
+b) eine Erwerbstätigkeit ausübt, die regelmäßig eine Qualifikation nach Buchstabe a erfordert, und
 
 2. die Annahme gerechtfertigt ist, dass sich der Ausländer ohne staatliche Hilfe in das wirtschaftliche, gesellschaftliche und kulturelle Leben der Bundesrepublik Deutschland integrieren wird.
 
@@ -73,6 +78,8 @@ Datenverarbeitung und Kursgebühren
 
 2. eine Schwerbehinderung vorliegt und sie nach § 9 Absatz 2 von der Kostenbeitragspflicht befreit wurden oder nach § 9 Absatz 5 befreit sind.
 
+Der Antrag auf Fahrtkostenzuschuss ist vor Beginn des Kursabschnitts zu stellen, ab dem dem Teilnahmeberechtigten Fahrtkostenzuschüsse gewährt werden sollen. Das Bundesamt kann in begründeten Fällen von dem in Satz 2 bestimmten Zeitpunkt der Antragstellung Ausnahmen zulassen.
+
 (2) Das Bundesamt kann die Teilnahme am Integrationskurs durch Förderung von Maßnahmen zur Ermöglichung und Sicherstellung einer integrationskursbegleitenden Kinderbetreuung unterstützen, soweit für betreuungsbedürftige und nicht der Schulpflicht unterliegende Kinder eines Teilnehmers kein anderweitiges örtliches Betreuungsangebot besteht.
 
 (3) Das Bundesamt kann kursbegleitende Maßnahmen fördern, die eine Teilnahme am Integrationskurs unterstützen. Das Bundesamt kann ferner festlegen, dass eine kursbegleitende Maßnahme in einem Online-Format durchgeführt werden darf.
@@ -87,15 +94,15 @@ Datenverarbeitung und Kursgebühren
 
 (4) Bei der Entscheidung über die Zulassung ist die Integrationsbedürftigkeit des Antragstellers zu beachten. Vorrangig zu berücksichtigen sind insbesondere:
 
-1. Ausländer, die einen gesetzlichen Anspruch auf Teilnahme an einem Integrationskurs hatten, aber bislang nicht teilgenommen haben,
+1. Ausländer, die eine Aufenthaltserlaubnis nach § 24 des Aufenthaltsgesetzes besitzen,
 
-2. deutsche Staatsangehörige sowie Unionsbürger und deren Familienangehörige, die nicht über ausreichende deutsche Sprachkenntnisse verfügen.
+2. deutsche Staatsangehörige und andere Unionsbürger, die nicht über ausreichende deutsche Sprachkenntnisse verfügen, um eine Erwerbstätigkeit oder Ausbildung aufzunehmen, sowie die Familienangehörigen dieser beiden Personengruppen.
 
 (5) (weggefallen)
 
 ### § 5a — Zulassung durch den Träger der Grundsicherung für Arbeitsuchende
 
-(1) Der Träger der Grundsicherung für Arbeitsuchende kann einen Ausländer zur Teilnahme an einem Integrationskurs nach § 44 Absatz 4 des Aufenthaltsgesetzes zulassen, wenn die Teilnahme im Rahmen eines Kooperationsplans nach § 15 Absatz 2 des Zweiten Buches Sozialgesetzbuch vorgesehen ist.
+(1) Der Träger der Grundsicherung für Arbeitsuchende kann eine Person zur Teilnahme an einem Integrationskurs nach § 44 Absatz 4 des Aufenthaltsgesetzes zulassen, wenn die Teilnahme im Rahmen eines Kooperationsplans nach § 15 Absatz 2 des Zweiten Buches Sozialgesetzbuch vorgesehen ist.
 
 (2) Der Träger der Grundsicherung für Arbeitsuchende bestätigt die Teilnahmeberechtigung schriftlich und vermerkt in dieser, dass die Teilnahme an einem Integrationskurs nach einem Kooperationsplan gemäß § 15 Absatz 2 des Zweiten Buches Sozialgesetzbuch vorgesehen ist, sowie den Zeitpunkt des Erlöschens der Teilnahmeberechtigung.
 
@@ -133,6 +140,8 @@ Datenverarbeitung und Kursgebühren
 
 2. zum Zweck der Teilnahmeförderung die Testergebnisse des Teilnahmeberechtigten beim Einstufungstest nach § 11 Absatz 2.
 
+Die Daten werden elektronisch übermittelt. Dabei sind die nach § 9 des Bundesdatenschutzgesetzes erforderlichen technischen und organisatorischen Maßnahmen zu treffen.
+
 (3) Der Kursträger hat die zuständige Ausländerbehörde, den zuständigen Träger der Grundsicherung für Arbeitsuchende oder den zuständigen Träger der Leistungen nach dem Asylbewerberleistungsgesetz zu unterrichten, wenn er feststellt, dass ein zur Teilnahme verpflichteter Ausländer oder ein Ausländer, dessen Teilnahme an einem Integrationskurs im Rahmen eines Kooperationsplans nach § 15 Absatz 2 des Zweiten Buches Sozialgesetzbuch vorgesehen ist, nicht ordnungsgemäß im Sinne von § 14 Absatz 6 Satz 2 am Integrationskurs teilnimmt. Das Bundesamt übermittelt der Ausländerbehörde, dem Träger der Grundsicherung für Arbeitsuchende oder dem Träger der Leistungen nach dem Asylbewerberleistungsgesetz auf Ersuchen die Daten zur Kursanmeldung und zur Kursteilnahme des zur Teilnahme verpflichteten Ausländers oder des Ausländers, bei dem die Teilnahme an einem Integrationskurs im Rahmen eines Kooperationsplans nach § 15 Absatz 2 des Zweiten Buches Sozialgesetzbuch vorgesehen ist. Auf Personen, die vor der Zulassung zur Wiederholung nach § 13 Absatz 1 Satz 4 zur Teilnahme am Integrationskurs verpflichtet waren, findet Satz 2 für die Teilnahme an der Wiederholung von höchstens 300 Unterrichtsstunden des Sprachkurses entsprechende Anwendung.
 
 (4) Die Übermittlungen nach Absatz 1 Satz 2 und Absatz 3 Satz 2 können auch im automatisierten Abrufverfahren nach § 10 des Bundesdatenschutzgesetzes erfolgen, wenn der automatische Datenabruf wegen der Vielzahl oder der besonderen Eilbedürftigkeit der zu erwartenden Übermittlungsersuchen unter Berücksichtigung der schutzwürdigen Interessen des Betroffenen angemessen ist. Im automatisierten Verfahren dürfen Daten nur von Bediensteten abgerufen werden, die von ihrer Behördenleitung hierzu besonders ermächtigt sind. Das Bundesamt stellt sicher, dass im automatisierten Verfahren nur Daten abgerufen werden können, wenn die abrufende Stelle einen Verwendungszweck angibt, der ihr den Abruf der Daten erlaubt.
@@ -147,6 +156,8 @@ Datenverarbeitung und Kursgebühren
 
 4. der Anlass und Zweck der Übermittlung.
 
+Die Auswertung der Protokolldaten ist nach dem Stand der Technik zu gewährleisten. Die protokollierten Daten dürfen nur für Zwecke der Datenschutzkontrolle und Datensicherheit oder zur Sicherstellung eines ordnungsgemäßen Betriebes der Datenverarbeitungsanlage verwendet werden. Die Protokolldaten sind gegen unberechtigten Zugriff zu sichern. Die Protokolldaten sind nach sechs Monaten zu löschen, sofern sie nicht für ein bereits eingeleitetes Kontrollverfahren benötigt werden.
+
 (6) Namen, Vornamen und Geburtsdatum der Teilnahmeberechtigten sind nach spätestens zehn Jahren, die übrigen personenbezogenen Daten nach spätestens fünf Jahren zu löschen.
 
 (7) Das Bundesamt darf die nach den §§ 5, 5a, 6, 7, 8 und 17 gespeicherten Daten zu Integrationskursteilnehmern verarbeiten und nutzen, soweit dies für wissenschaftliche Forschungsvorhaben nach § 75 Nummer 4a des Aufenthaltsgesetzes erforderlich ist. Die Daten dürfen in personalisierter Form verwendet werden, soweit
@@ -154,6 +165,8 @@ Datenverarbeitung und Kursgebühren
 1. eine Verwendung anonymisierter Daten zu diesem Zweck nicht möglich oder die Anonymisierung mit einem unverhältnismäßigen Aufwand verbunden ist und
 
 2. schutzwürdige Interessen der Betroffenen nicht beeinträchtigt werden oder das öffentliche Interesse an dem Forschungsvorhaben das Geheimhaltungsinteresse der Betroffenen erheblich überwiegt und der Forschungszweck auf andere Weise nicht erreicht werden kann.
+
+Bei der Abwägung nach Satz 2 Nummer 2 ist im Rahmen des öffentlichen Interesses das wissenschaftliche Interesse an dem Forschungsvorhaben besonders zu berücksichtigen. Personenbezogene Daten sind zu pseudonymisieren, wenn der Forschungszweck unter Verwendung pseudonymisierter Daten erreicht werden kann und keinen im Verhältnis zu dem angestrebten Schutzzweck unverhältnismäßigen Aufwand erfordert. Die Merkmale, mit denen ein Personenbezug hergestellt werden kann, sind gesondert zu speichern. Sie dürfen mit den Einzelangaben nur zusammengeführt werden, soweit der Forschungszweck dies erfordert. Die Zuordnungsmöglichkeit ist aufzuheben, sobald der Forschungszweck dies erlaubt, spätestens mit der Beendigung des Forschungsvorhabens, sofern ausnahmsweise eine Löschung der Daten noch nicht in Betracht kommt.
 
 (8) Die Speicherung, Veränderung und Nutzung personenbezogener Daten zu dem in Absatz 7 genannten Zweck hat räumlich und organisatorisch getrennt von der Verarbeitung und Nutzung personenbezogener Daten für die Erfüllung anderer Aufgaben des Bundesamtes zu erfolgen.
 
@@ -168,6 +181,8 @@ Datenverarbeitung und Kursgebühren
 2. die Arbeitslosengeld nach dem Dritten Buch Sozialgesetzbuch beziehen oder
 
 3. die beschäftigt sind und deren Bruttoentgelt 33 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung nicht übersteigt. Der Betrag erhöht sich um 10 Prozent der jährlichen Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung bei einem, um 20 Prozent bei zwei oder mehr nach § 32 des Einkommensteuergesetzes berücksichtigungsfähigen Kindern.
+
+Das Bundesamt kann Teilnahmeberechtigte darüber hinaus auf Antrag von der Kostenbeitragspflicht befreien, wenn diese für den Teilnahmeberechtigten unter Berücksichtigung seiner persönlichen Umstände und wirtschaftlichen Situation eine unzumutbare Härte darstellen würde. Aus Gründen der Verwaltungsvereinfachung kann das Bundesamt in bestimmten Fällen vom Antragserfordernis nach Satz 1 oder 2 absehen. Teilnahmeberechtigte, die von der Kostenbeitragspflicht befreit wurden, sind verpflichtet, dem Bundesamt unverzüglich mitzuteilen, wenn ihnen die Leistungen oder Hilfen nach Satz 1 Nummer 1 und 2 nicht mehr gewährt werden, die Höhe ihres Bruttoentgelts die für sie geltenden Werte in Satz 1 Nummer 3 übersteigt oder die Umstände weggefallen sind, die zur Annahme einer unzumutbaren Härte nach Satz 2 geführt haben.
 
 (3) Anspruchsberechtigt hinsichtlich des Kostenbeitrags gemäß Absatz 1 ist das Bundesamt. Der dem Bundesamt zustehende Kostenbeitrag für einen Kursabschnitt ist zum Beginn des Kursabschnitts an die Träger des Integrationskurses zu entrichten. Kostenbeiträge nach Absatz 1 werden bei der Abrechnung des Kostenerstattungssatzes nach § 20 Absatz 6 durch das Bundesamt in Abzug gebracht.
 
@@ -207,6 +222,8 @@ Der Orientierungskurs umfasst 100 Unterrichtsstunden. Er findet im Anschluss an 
 
 3. die einen besonderen sprachpädagogischen Förderbedarf haben.
 
+Teilnahmeberechtigte, die an einem Kurs nach Satz 3 Nummer 1 oder 3 teilgenommen und nach Ausschöpfung des individuellen Stundenkontingents im Sprachkurs ohne Erfolg am Sprachtest nach § 17 Absatz 1 Satz 1 Nummer 1 teilgenommen haben, können zur einmaligen Wiederholung von maximal 300 Unterrichtseinheiten des Sprachkurses vom Bundesamt zugelassen werden. Das Bundesamt kann auf die Voraussetzung der erfolglosen Teilnahme am Sprachtest vor Erteilung der Zulassung zur Wiederholung verzichten.
+
 (2) Bei Bedarf kann der Integrationskurs als Intensivkurs, der 500 Unterrichtsstunden umfasst, durchgeführt werden. Der Sprachkurs umfasst 400 Unterrichtsstunden und besteht aus vier Kursabschnitten. Auf den Orientierungskurs entfallen 100 Unterrichtsstunden. Für die Teilnahme an einem Intensivkurs ist erforderlich, dass das Ergebnis des Einstufungstests die erfolgreiche Teilnahme am Sprachtest (§ 17 Abs. 1 Satz 1 Nr. 1) innerhalb des Unterrichtsumfangs nach Satz 2 erwarten lässt.
 
 (3) Das Bundesamt stellt in Abstimmung mit den Kommunen, dem Bundesverwaltungsamt, anderen nach Bundes- oder Landesrecht zuständigen Stellen, den Trägern migrationsspezifischer Beratungsangebote sowie mit den zugelassenen Kursträgern den örtlichen Bedarf für die Integrationskurse nach den Absätzen 1 und 2 fest.
@@ -237,6 +254,8 @@ Der Orientierungskurs umfasst 100 Unterrichtsstunden. Er findet im Anschluss an 
 
 4. persönliche Eignung für die Vermittlung der Ziele nach § 3 Absatz 1.
 
+Dem Antrag ist zur Berücksichtigung im Rahmen der Prüfung der persönlichen Eignung nach Satz 3 Nummer 4 ein Bekenntnis des Antragstellenden zur freiheitlichen demokratischen Grundordnung des Grundgesetzes für die Bundesrepublik Deutschland beizufügen.
+
 (2) Lehrkräfte, die in Alphabetisierungskursen unterrichten, müssen über eine ergänzende Zulassung des Bundesamtes verfügen. Die Erteilung einer Zulassung bedarf eines Antrags beim Bundesamt. Die Zulassung für die Unterrichtung von Alphabetisierungskursen wird vom Bundesamt erteilt, wenn eine ausreichende fachliche Qualifikation und Eignung nachgewiesen wird.
 
 (3) Das Bundesamt kann die methodisch-didaktische Fortbildung von Lehrkräften fördern. Um Zusatzqualifizierungen des Bundesamtes anbieten zu dürfen, muss die jeweilige Einrichtung über eine Zulassung des Bundesamtes verfügen.
@@ -260,6 +279,8 @@ Lehr- und Lernmittel für den Integrationskurs können auf Antrag vom Bundesamt 
 1. den skalierten Sprachtest „Deutsch-Test für Zuwanderer“ des Bundesamtes, der die Sprachkompetenzen in den Fertigkeiten Hören, Lesen, Schreiben und Sprechen auf den Stufen A2 bis B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen nachweist, und
 
 2. den skalierten Test „Leben in Deutschland“.
+
+Diese Tests werden bei hierfür zugelassenen Stellen (§ 20a) abgelegt. Diese Stellen müssen hierbei zur Gewährleistung der ordnungsgemäßen Durchführung der Prüfung und eines Höchstmaßes an Prüfungssicherheit mindestens einen trägerunabhängigen Prüfer einsetzen. Das Bundesamt kann im Wege der Ausschreibung ein Testinstitut mit der Organisation und Auswertung dieser Tests beauftragen.
 
 (2) Die Teilnahme am Integrationskurs ist erfolgreich im Sinne von § 43 Absatz 2 Satz 2 des Aufenthaltsgesetzes, wenn im Sprachtest das Sprachniveau B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen nachgewiesen und im Test „Leben in Deutschland“ die für das Bestehen des Orientierungskurses notwendige Punktzahl erreicht ist. Der Nachweis des Sprachniveaus B1 des Gemeinsamen Europäischen Referenzrahmens für Sprachen kann neben dem „Deutsch-Test für Zuwanderer“ auch durch andere Sprachnachweise erbracht werden. Die Anerkennung von Sprachnachweisen nach Satz 2 setzt voraus, dass
 
@@ -301,13 +322,19 @@ Lehr- und Lernmittel für den Integrationskurs können auf Antrag vom Bundesamt 
 
 1. bei natürlichen Personen Angaben zu Namen, Vornamen, Geburtsdatum, Geburtsort, zustellungsfähiger Anschrift, Anschrift des Geschäftssitzes und der Zweigstellen, von denen aus der Integrationskurs angeboten werden soll, sowie bei juristischen Personen und rechtsfähigen Personengesellschaften Angaben zu Namen, Vornamen, Geburtsdatum, Geburtsort der Vertreter nach Gesetz, Satzung oder Gesellschaftsvertrag, Anschrift des Geschäftssitzes und der Zweigstellen, von denen aus der Integrationskurs angeboten werden soll; soweit eine Eintragung in das Gesellschafts-, Vereins- oder Handelsregister erfolgt ist, ist ein entsprechender Auszug vorzulegen,
 
-2. eine Erklärung des Antragstellers oder des gesetzlichen Vertreters oder, bei juristischen Personen oder sonstigen Personenvereinigungen, der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigtena)über Insolvenzverfahren, Vorstrafen, anhängige Strafverfahren und staatsanwaltschaftliche Ermittlungsverfahren innerhalb der letzten fünf Jahre oderb)zu entsprechenden ausländischen Verfahren und Strafen, über Insolvenzverfahren, Vorstrafen, anhängige Strafverfahren und staatsanwaltschaftliche Ermittlungsverfahren innerhalb der letzten fünf Jahre oder zu entsprechenden ausländischen Verfahren und Strafen,
+2. eine Erklärung des Antragstellers oder des gesetzlichen Vertreters oder, bei juristischen Personen oder sonstigen Personenvereinigungen, der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten
+
+a) über Insolvenzverfahren, Vorstrafen, anhängige Strafverfahren und staatsanwaltschaftliche Ermittlungsverfahren innerhalb der letzten fünf Jahre oder
+
+b) zu entsprechenden ausländischen Verfahren und Strafen,
 
 3. eine Übersicht über bislang durchgeführte oder laufende Förderprogramme oder vergleichbare Maßnahmen,
 
 4. eine Erklärung dazu, ob innerhalb der letzten fünf Jahre ein Zulassungsantrag des Antragstellers oder seines gesetzlichen Vertreters oder des zur Vertretung oder Geschäftsführung Berechtigten abgelehnt oder die Zulassung widerrufen wurde und
 
 5. einen Auszug aus dem Gewerbezentralregister, der in der Regel nicht älter als drei Monate sein darf.
+
+Das Bundesamt kann darüber hinaus einen Nachweis über die Gewerbeanzeige nach der Gewerbeordnung verlangen. Dies gilt nicht im Fall einer Eintragung in das Vereins- oder Handelsregister, die durch Vorlage eines Registerauszugs nachzuweisen ist.
 
 (2) Zur Beurteilung der Leistungsfähigkeit des Antragstellers muss der Antrag Angaben zu Folgendem enthalten:
 
@@ -386,6 +413,8 @@ Lehr- und Lernmittel für den Integrationskurs können auf Antrag vom Bundesamt 
 5. im Einstufungsverfahren wiederholt eine falsche Kurszuweisung erfolgte oder
 
 6. bei der Durchführung der Tests nach § 17 Absatz 1 das vorgeschriebene Verfahren wiederholt nicht eingehalten wurde.
+
+Die §§ 48 und 49 des Verwaltungsverfahrensgesetzes bleiben unberührt.
 
 (2) Die Zulassung erlischt, wenn der Kursträger die Tätigkeit auf Dauer einstellt oder über einen Zeitraum von mehr als einem Jahr keinen Integrationskurs durchgeführt hat, es sei denn, das Nichtzustandekommen von Kursen beruht darauf, dass die zunächst bei dem Kursträger angemeldeten Teilnehmer nach § 7 Absatz 5 einem anderen Kursträger zugewiesen oder an einen anderen Kursträger verwiesen wurden.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** LStDV
 **Ausfertigungsdatum:** 1949-06-16
-**Stand:** Neugefasst durch Bek. v. 10.10.1989 I 1848;
+**Stand:** zuletzt geändert durch Art. 3 V v. 19.12.2025 I Nr. 372
+**Hinweis:** Neugefasst durch Bek. v. 10.10.1989 I 1848;
 
 ---
 
@@ -89,6 +90,8 @@
 2. nach § 40b des Einkommensteuergesetzes in der am 31. Dezember 2004 geltenden Fassung pauschal besteuerten oder
 
 3. individuell besteuerten
+
+Beiträge mitzuteilen. Ferner hat der Arbeitgeber oder die Unterstützungskasse die nach § 3 Nr. 66 des Einkommensteuergesetzes steuerfrei belassenen Leistungen mitzuteilen. Die Mitteilungspflicht des Arbeitgebers oder der Unterstützungskasse kann durch einen Auftragnehmer wahrgenommen werden.
 
 (3) Eine Mitteilung nach Absatz 2 kann unterbleiben, wenn die Versorgungseinrichtung die steuerliche Behandlung der für den einzelnen Arbeitnehmer im Kalenderjahr geleisteten Beiträge bereits kennt oder aus den bei ihr vorhandenen Daten feststellen kann, und dieser Umstand dem Arbeitgeber mitgeteilt worden ist. Unterbleibt die Mitteilung des Arbeitgebers, ohne dass ihm eine entsprechende Mitteilung der Versorgungseinrichtung vorliegt, so hat die Versorgungseinrichtung davon auszugehen, dass es sich insgesamt bis zu den in § 3 Nr. 56 oder 63 des Einkommensteuergesetzes genannten Höchstbeträgen um steuerbegünstigte Beiträge handelt, die in der Auszahlungsphase als Leistungen im Sinne von § 22 Nr. 5 Satz 1 des Einkommensteuergesetzes zu besteuern sind.
 

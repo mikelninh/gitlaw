@@ -70,6 +70,8 @@ Ungeachtet der in den §§ 8 bis 10 sowie in § 20 benannten Gründe ist eine un
 
 3. Personen, die wegen ihrer wirtschaftlichen Unselbstständigkeit als arbeitnehmerähnliche Personen anzusehen sind; zu diesen gehören auch die in Heimarbeit Beschäftigten und die ihnen Gleichgestellten.
 
+Als Beschäftigte gelten auch die Bewerberinnen und Bewerber für ein Beschäftigungsverhältnis sowie die Personen, deren Beschäftigungsverhältnis beendet ist.
+
 (2) Arbeitgeber (Arbeitgeber und Arbeitgeberinnen) im Sinne dieses Abschnitts sind natürliche und juristische Personen sowie rechtsfähige Personengesellschaften, die Personen nach Absatz 1 beschäftigen. Werden Beschäftigte einem Dritten zur Arbeitsleistung überlassen, so gilt auch dieser als Arbeitgeber im Sinne dieses Abschnitts. Für die in Heimarbeit Beschäftigten und die ihnen Gleichgestellten tritt an die Stelle des Arbeitgebers der Auftraggeber oder Zwischenmeister.
 
 (3) Soweit es die Bedingungen für den Zugang zur Erwerbstätigkeit sowie den beruflichen Aufstieg betrifft, gelten die Vorschriften dieses Abschnitts für Selbstständige und Organmitglieder, insbesondere Geschäftsführer oder Geschäftsführerinnen und Vorstände, entsprechend.
@@ -88,8 +90,7 @@ Ungeachtet der in den §§ 8 bis 10 sowie in § 20 benannten Gründe ist eine un
 
 (2) Die Vereinbarung einer geringeren Vergütung für gleiche oder gleichwertige Arbeit wegen eines in § 1 genannten Grundes wird nicht dadurch gerechtfertigt, dass wegen eines in § 1 genannten Grundes besondere Schutzvorschriften gelten.
 
-### § 9 — Zulässige unterschiedliche Behandlung wegen der Religion oder
-Weltanschauung
+### § 9 — Zulässige unterschiedliche Behandlung wegen der Religion oder Weltanschauung
 
 (1) Ungeachtet des § 8 ist eine unterschiedliche Behandlung wegen der Religion oder der Weltanschauung bei der Beschäftigung durch Religionsgemeinschaften, die ihnen zugeordneten Einrichtungen ohne Rücksicht auf ihre Rechtsform oder durch Vereinigungen, die sich die gemeinschaftliche Pflege einer Religion oder Weltanschauung zur Aufgabe machen, auch zulässig, wenn eine bestimmte Religion oder Weltanschauung unter Beachtung des Selbstverständnisses der jeweiligen Religionsgemeinschaft oder Vereinigung im Hinblick auf ihr Selbstbestimmungsrecht oder nach der Art der Tätigkeit eine gerechtfertigte berufliche Anforderung darstellt.
 
@@ -111,8 +112,7 @@ Ungeachtet des § 8 ist eine unterschiedliche Behandlung wegen des Alters auch z
 
 6. Differenzierungen von Leistungen in Sozialplänen im Sinne des Betriebsverfassungsgesetzes, wenn die Parteien eine nach Alter oder Betriebszugehörigkeit gestaffelte Abfindungsregelung geschaffen haben, in der die wesentlich vom Alter abhängenden Chancen auf dem Arbeitsmarkt durch eine verhältnismäßig starke Betonung des Lebensalters erkennbar berücksichtigt worden sind, oder Beschäftigte von den Leistungen des Sozialplans ausgeschlossen haben, die wirtschaftlich abgesichert sind, weil sie, gegebenenfalls nach Bezug von Arbeitslosengeld, rentenberechtigt sind.
 
-## Unterabschnitt 2: Organisationspflichten des
-Arbeitgebers
+## Unterabschnitt 2: Organisationspflichten des Arbeitgebers
 
 ### § 11 — Ausschreibung
 
@@ -180,6 +180,8 @@ Ergreift der Arbeitgeber keine oder offensichtlich ungeeignete Maßnahmen zur Un
 
 2. Vereinigung, deren Mitglieder einer bestimmten Berufsgruppe angehören oder die eine überragende Machtstellung im wirtschaftlichen oder sozialen Bereich innehat, wenn ein grundlegendes Interesse am Erwerb der Mitgliedschaft besteht,
 
+sowie deren jeweiligen Zusammenschlüssen.
+
 (2) Wenn die Ablehnung einen Verstoß gegen das Benachteiligungsverbot des § 7 Abs. 1 darstellt, besteht ein Anspruch auf Mitgliedschaft oder Mitwirkung in den in Absatz 1 genannten Vereinigungen.
 
 ## Abschnitt 3: Schutz vor Benachteiligung im Zivilrechtsverkehr
@@ -191,6 +193,8 @@ Ergreift der Arbeitgeber keine oder offensichtlich ungeeignete Maßnahmen zur Un
 1. typischerweise ohne Ansehen der Person zu vergleichbaren Bedingungen in einer Vielzahl von Fällen zustande kommen (Massengeschäfte) oder bei denen das Ansehen der Person nach der Art des Schuldverhältnisses eine nachrangige Bedeutung hat und die zu vergleichbaren Bedingungen in einer Vielzahl von Fällen zustande kommen oder
 
 2. eine privatrechtliche Versicherung zum Gegenstand haben,
+
+ist unzulässig.
 
 (2) Eine Benachteiligung aus Gründen der Rasse oder wegen der ethnischen Herkunft ist darüber hinaus auch bei der Begründung, Durchführung und Beendigung sonstiger zivilrechtlicher Schuldverhältnisse im Sinne des § 2 Abs. 1 Nr. 5 bis 8 unzulässig.
 
@@ -242,8 +246,7 @@ Wenn im Streitfall die eine Partei Indizien beweist, die eine Benachteiligung we
 
 (4) Besondere Klagerechte und Vertretungsbefugnisse von Verbänden zu Gunsten von behinderten Menschen bleiben unberührt.
 
-## Abschnitt 5: Sonderregelungen für öffentlich-rechtliche
-Dienstverhältnisse
+## Abschnitt 5: Sonderregelungen für öffentlich-rechtliche Dienstverhältnisse
 
 ### § 24 — Sonderregelung für öffentlich-rechtliche Dienstverhältnisse
 
@@ -306,6 +309,8 @@ Die Vorschriften dieses Gesetzes gelten unter Berücksichtigung ihrer besonderen
 1. auf eigenes Verlangen oder
 
 2. auf Vorschlag der Bundesregierung, wenn die oder der Unabhängige Bundesbeauftragte für Antidiskriminierung eine schwere Verfehlung begangen hat oder die Voraussetzungen für die Wahrnehmung ihrer oder seiner Aufgaben nicht mehr erfüllt.
+
+Die Entlassung erfolgt durch die Bundespräsidentin oder den Bundespräsidenten.
 
 (5) Im Fall der Beendigung des Amtsverhältnisses vollzieht die Bundespräsidentin oder der Bundespräsident eine Urkunde. Die Entlassung wird mit der Aushändigung der Urkunde wirksam.
 
@@ -374,6 +379,8 @@ Die oder der Unabhängige Bundesbeauftragte für Antidiskriminierung ist verpfli
 2. Beratung durch andere Stellen vermitteln,
 
 3. eine gütliche Beilegung zwischen den Beteiligten anstreben.
+
+Soweit Beauftragte des Deutschen Bundestages oder der Bundesregierung zuständig sind, leitet die Antidiskriminierungsstelle des Bundes die Anliegen der in Absatz 1 genannten Personen mit deren Einverständnis unverzüglich an diese weiter.
 
 (3) Die Antidiskriminierungsstelle des Bundes nimmt auf unabhängige Weise folgende Aufgaben wahr, soweit nicht die Zuständigkeit der Beauftragten der Bundesregierung oder des Deutschen Bundestages berührt ist:
 

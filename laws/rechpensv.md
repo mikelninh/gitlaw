@@ -12,6 +12,71 @@ Auf Grund des § 330 Abs. 1 in Verbindung mit Abs. 3 und 5 des Handelsgesetzbuch
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Anwendungsbereich |  |  |
+| § 1 | Anwendungsbereich |  |  |
+| Abschnitt 2 |  |  |  |
+|  | Bilanz und Gewinn- und Verlustrechnung |  |  |
+| § 2 | Formblätter |  |  |
+| § 3 | Davon-Vermerke |  |  |
+| § 4 | Zusätze |  |  |
+| § 5 | Anwendung von Bestimmungen der Verordnung über die Rechnungslegung von Versicherungsunternehmen zur Bilanz und Gewinn- und Verlustrechnung |  |  |
+| Abschnitt 3 |  |  |  |
+|  | Vorschriften zu einzelnen Posten der Bilanz |  |  |
+|  |  | Unterabschnitt 1 |  |
+|  |  |  | Posten der Aktivseite |
+| § 6 | Verträge bei Lebensversicherungsunternehmen |  |  |
+| § 7 | Sonstige Ausleihungen |  |  |
+| § 8 | Vermögen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern |  |  |
+| § 9 | Abrechnungsforderungen aus dem Rückversicherungsgeschäft |  |  |
+| § 10 | Forderungen an Lebensversicherungsunternehmen |  |  |
+| § 11 | Sonstige Forderungen |  |  |
+|  |  | Unterabschnitt 2 |  |
+|  |  |  | Posten der Passivseite |
+| § 12 | Pensionsfondstechnische Rückstellungen |  |  |
+| § 13 | Deckungsrückstellung |  |  |
+| § 14 | Rückstellung für noch nicht abgewickelte Versorgungsfälle |  |  |
+| § 15 | Rückstellung für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattung |  |  |
+| § 16 | Sonstige pensionsfondstechnische Rückstellungen |  |  |
+| § 17 | Pensionsfondstechnische Rückstellungen entsprechend dem Vermögen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern |  |  |
+| § 18 | Depotverbindlichkeiten aus dem in Rückversicherung gegebenen Pensionsfondsgeschäft |  |  |
+| § 19 | Abrechnungsverbindlichkeiten aus dem Rückversicherungsgeschäft |  |  |
+| § 20 | Verbindlichkeiten gegenüber Lebensversicherungsunternehmen |  |  |
+| Abschnitt 4 |  |  |  |
+|  | Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung |  |  |
+| § 21 | Gebuchte Bruttobeiträge |  |  |
+| § 22 | Abgegebene Rückversicherungsbeiträge |  |  |
+| § 23 | Nicht realisierte Gewinne aus Kapitalanlagen, nicht realisierte Verluste aus Kapitalanlagen |  |  |
+| § 24 | Sonstige pensionsfondstechnische Erträge für eigene Rechnung |  |  |
+| § 25 | Aufwendungen für Versorgungsfälle für eigene Rechnung |  |  |
+| § 26 | Aufwendungen für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattungen für eigene Rechnung |  |  |
+| § 27 | Aufwendungen für den Pensionsfondsbetrieb für eigene Rechnung |  |  |
+| § 28 | Sonstige pensionsfondstechnische Aufwendungen für eigene Rechnung |  |  |
+| § 29 | Erträge aus Kapitalanlagen |  |  |
+| § 30 | Aufwendungen für Kapitalanlagen |  |  |
+| § 31 | Sonstige Erträge |  |  |
+| § 32 | Sonstige Aufwendungen |  |  |
+| § 33 | Sonstige Steuern |  |  |
+| Abschnitt 5 |  |  |  |
+|  | Anhang |  |  |
+| § 34 | Zusätzliche Erläuterungen |  |  |
+| § 35 | Zusätzliche Pflichtangaben |  |  |
+| § 36 | Anwendung von Bestimmungen der Verordnung über die Rechnungslegung von Versicherungsunternehmen zum Zeitwert |  |  |
+| Abschnitt 6 |  |  |  |
+|  | Lagebericht |  |  |
+| § 37 | Lagebericht |  |  |
+| Abschnitt 7 |  |  |  |
+|  | Konzernrechnungslegung |  |  |
+| § 38 | Konzernbilanz und Konzern-Gewinn- und Verlustrechnung |  |  |
+| § 39 | Konzernanhang |  |  |
+| Abschnitt 8 |  |  |  |
+|  | Ordnungswidrigkeiten |  |  |
+| § 40 | Ordnungswidrigkeiten |  |  |
+| Abschnitt 9 |  |  |  |
+|  | Schlussvorschriften |  |  |
+| § 41 | Übergangsvorschriften |  |  |
+
 ## Abschnitt 1: Anwendungsbereich
 
 ### § 1 — Anwendungsbereich
@@ -40,8 +105,7 @@ In der Bilanz (Formblatt 1) sind jeweils gesondert anzugeben:
 
 (3) Wird das Pensionsfondsgeschäft nicht in Rückversicherung gegeben, entfallen die in den Formblättern enthaltenen Zusätze "Brutto" und "Netto" und "für eigene Rechnung" sowie zusätzlich in der Bilanz bei den Passivposten E und F die mit einer arabischen Zahl versehenen Unterposten.
 
-### § 5 — Anwendung von Bestimmungen der Verordnung über die Rechnungslegung
-Versicherungsunternehmen zur Bilanz und Gewinn- und Verlustrechnung
+### § 5 — Anwendung von Bestimmungen der Verordnung über die Rechnungslegung Versicherungsunternehmen zur Bilanz und Gewinn- und Verlustrechnung
 
 Die §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 und 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen vom 8. November 1994 (BGBl. I S. 3378), die zuletzt durch Artikel 6 des Gesetzes vom 10. Dezember 2001 (BGBl. I S. 3414) geändert worden ist, in der jeweils geltenden Fassung sind entsprechend anzuwenden, § 6 Abs. 2 mit der Maßgabe, dass die Darstellung nur im Anhang zu erfolgen hat.
 
@@ -61,7 +125,11 @@ Die §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 und 22 bis 24 der Verordnung üb
 
 2. Schuldscheinforderungen und Darlehen,
 
-3. übrige Ausleihungen, zu denen insbesondere gehören:a)Tilgungsstreckungsdarlehen, b)Darlehen und Gehaltsvorschüsse an Mitarbeiter (Arbeitnehmer und selbständige Vermittler) in Höhe von mehr als sechs Monatsbezügen; geringere Ausleihungen sind unter dem Posten "Sonstige Forderungen" auszuweisen. Tilgungsstreckungsdarlehen, Darlehen und Gehaltsvorschüsse an Mitarbeiter (Arbeitnehmer und selbständige Vermittler) in Höhe von mehr als sechs Monatsbezügen; geringere Ausleihungen sind unter dem Posten "Sonstige Forderungen" auszuweisen.
+3. übrige Ausleihungen, zu denen insbesondere gehören:
+
+a) Tilgungsstreckungsdarlehen,
+
+b) Darlehen und Gehaltsvorschüsse an Mitarbeiter (Arbeitnehmer und selbständige Vermittler) in Höhe von mehr als sechs Monatsbezügen; geringere Ausleihungen sind unter dem Posten "Sonstige Forderungen" auszuweisen.
 
 (2) Die übrigen Ausleihungen sind im Anhang aufzugliedern, wenn sie einen größeren Umfang haben.
 
@@ -121,7 +189,13 @@ Für die Höhe der Rückstellung für noch nicht abgewickelte Versorgungsfälle 
 
 1. die Entwicklung (Anfangsbestand, Zuführungen, Entnahmen, Endbestand) der Rückstellung für Beitragsrückerstattung,
 
-2. die Teile der Rückstellung für Beitragsrückerstattung, die entfallena)auf bereits festgelegte, aber noch nicht zugeteilte laufende Überschussanteile,b)auf bereits festgelegte, aber noch nicht zugeteilte Schlussüberschussanteile,c)auf den Fonds für Schlussüberschussanteile (ohne die Beträge, die nach Buchstabe b anzugeben sind), auf bereits festgelegte, aber noch nicht zugeteilte laufende Überschussanteile, auf bereits festgelegte, aber noch nicht zugeteilte Schlussüberschussanteile, auf den Fonds für Schlussüberschussanteile (ohne die Beträge, die nach Buchstabe b anzugeben sind),
+2. die Teile der Rückstellung für Beitragsrückerstattung, die entfallen
+
+a) auf bereits festgelegte, aber noch nicht zugeteilte laufende Überschussanteile,
+
+b) auf bereits festgelegte, aber noch nicht zugeteilte Schlussüberschussanteile,
+
+c) auf den Fonds für Schlussüberschussanteile (ohne die Beträge, die nach Buchstabe b anzugeben sind),
 
 3. für die einzelnen Abrechnungsverbände die festgesetzten Überschussanteile und gegebenenfalls der verwendete Ansammlungszinssatz unter Angabe des Zuteilungsjahres,
 
@@ -137,8 +211,7 @@ Zu dem Posten "Sonstige pensionsfondstechnische Rückstellungen" gehört insbeso
 
 (2) Eine nach den auf Grund des § 240 des Versicherungsaufsichtsgesetzes erlassenen Vorschriften zu bildende Deckungsrückstellung ist im Posten "Pensionsfondstechnische Rückstellungen entsprechend dem Vermögen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern" auszuweisen, soweit nach den Festlegungen im Pensionsfondsvertrag die Bildung des Vermögens aus geleisteten Beiträgen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern erfolgt und der Wert des besagten Vermögens der zu bildenden Deckungsrückstellung mindestens entspricht. Der Betrag der zu bildenden Deckungsrückstellung ist im Anhang anzugeben.
 
-### § 18 — Depotverbindlichkeiten aus dem in Rückversicherung gegebenen
-Pensionsfondsgeschäft
+### § 18 — Depotverbindlichkeiten aus dem in Rückversicherung gegebenen Pensionsfondsgeschäft
 
 (1) Im Posten "Depotverbindlichkeiten aus dem in Rückversicherung gegebenen Pensionsfondsgeschäft" sind die Verbindlichkeiten gegenüber Rückversicherern in Höhe der Beträge auszuweisen, die vom bilanzierenden Pensionsfonds als Sicherheit einbehalten oder ihm vom Rückversicherer zu diesem Zweck belassen worden sind.
 
@@ -152,8 +225,7 @@ Im Posten "Abrechnungsverbindlichkeiten aus dem Rückversicherungsgeschäft" sin
 
 Im Posten "Verbindlichkeiten gegenüber Lebensversicherungsunternehmen" sind die sich aus den abgeschlossenen Verträgen zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten ergebenden Verbindlichkeiten auszuweisen.
 
-## Abschnitt 4: Vorschriften zu einzelnen Posten der
-Gewinn- und Verlustrechnung
+## Abschnitt 4: Vorschriften zu einzelnen Posten der Gewinn- und Verlustrechnung
 
 ### § 21 — Gebuchte Bruttobeiträge
 
@@ -179,8 +251,9 @@ Im Unterposten "Abgegebene Rückversicherungsbeiträge" sind folgende Beträge a
 
 2. die bei Abschluss oder Erhöhung des in Rückversicherung gegebenen Pensionsfondsgeschäfts an den Rückversicherer abgeführten Portefeuille-Eintrittsbeiträge.
 
-### § 23 — Nicht realisierte Gewinne aus Kapitalanlagen, nicht realisierte
-Verluste aus Kapitalanlagen
+Von den Beträgen gemäß Satz 1 sind die bei Aufgabe oder Verminderung des in Rückversicherung gegebenen Pensionsfondsgeschäfts vom Rückversicherer erhaltenen Portefeuille-Austrittsbeiträge abzusetzen. Beiträge des Pensionsfonds für Verträge, die bei Lebensversicherungsunternehmen zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden, sind keine abgegebenen Rückversicherungsbeiträge.
+
+### § 23 — Nicht realisierte Gewinne aus Kapitalanlagen, nicht realisierte Verluste aus Kapitalanlagen
 
 Im Posten "Nicht realisierte Gewinne aus Kapitalanlagen" oder im Posten "Nicht realisierte Verluste aus Kapitalanlagen" sind die nicht realisierten Gewinne oder Verluste aus den Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern auszuweisen.
 
@@ -188,9 +261,15 @@ Im Posten "Nicht realisierte Gewinne aus Kapitalanlagen" oder im Posten "Nicht r
 
 Im Posten "Sonstige pensionsfondstechnische Erträge für eigene Rechnung" sind die pensionsfondstechnischen Erträge auszuweisen, die einem anderen Posten nicht zugeordnet werden können. Hierzu gehören insbesondere:
 
-1. die von den Arbeitgebern und Arbeitnehmerna)zu leistenden Mahngebühren und Verzugszinsen, b)nicht abgehobenen, verjährten Beitragsrückerstattungen, zu leistenden Mahngebühren und Verzugszinsen, nicht abgehobenen, verjährten Beitragsrückerstattungen,
+1. die von den Arbeitgebern und Arbeitnehmern
+
+a) zu leistenden Mahngebühren und Verzugszinsen,
+
+b) nicht abgehobenen, verjährten Beitragsrückerstattungen,
 
 2. die Erträge aus den Zuwendungen von Arbeitgebern zur vollständigen oder teilweisen Deckung der Aufwendungen für den Pensionsfondsbetrieb.
+
+Von den vorstehenden Erträgen sind die Anteile der Rückversicherer abzusetzen.
 
 ### § 25 — Aufwendungen für Versorgungsfälle für eigene Rechnung
 
@@ -204,8 +283,7 @@ Im Posten "Sonstige pensionsfondstechnische Erträge für eigene Rechnung" sind 
 
 (5) Ist das Ergebnis aus der Abwicklung der aus dem vorhergehenden Geschäftsjahr übernommenen Rückstellung für noch nicht abgewickelte Versorgungsfälle erheblich, so ist dieses nach Art und Höhe im Anhang zu erläutern.
 
-### § 26 — Aufwendungen für erfolgsabhängige und erfolgsunabhängige
-Beitragsrückerstattungen für eigene Rechnung
+### § 26 — Aufwendungen für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattungen für eigene Rechnung
 
 (1) Die Aufwendungen für die erfolgsabhängige Beitragsrückerstattung umfassen die Zuführungen zur Rückstellung für erfolgsabhängige Beitragsrückerstattung.
 
@@ -214,6 +292,8 @@ Beitragsrückerstattungen für eigene Rechnung
 1. die Zuführung zur Rückstellung für erfolgsunabhängige Beitragsrückerstattung,
 
 2. die Verluste aus der Abwicklung der aus dem vorhergehenden Geschäftsjahr übernommenen Rückstellungen; entsprechende Gewinne vermindern die Aufwendungen.
+
+Von den in Absatz 1 und in Satz 1 bezeichneten Aufwendungen sind die Anteile der Rückversicherer abzusetzen.
 
 (3) Erreichen die erfolgsabhängigen und die erfolgsunabhängigen Beitragsrückerstattungen einen größeren Umfang, so sind sie im Anhang getrennt anzugeben.
 
@@ -229,11 +309,25 @@ Beitragsrückerstattungen für eigene Rechnung
 
 4. Verwaltung von Kapitalanlagen.
 
+Aufwendungen, die diesen Funktionsbereichen nicht zugeordnet werden können, sind unter dem Posten "Sonstige Aufwendungen" auszuweisen. Die Zuordnung der Aufwendungen auf die Funktionsbereiche ist, soweit sie nicht direkt zurechenbar sind, grundsätzlich nach der Inanspruchnahme des Betriebsbereichs für den Funktionsbereich vorzunehmen.
+
 (2) Als Abschlussaufwendungen sind die durch den Abschluss eines Pensionsfondsvertrags und die Begründung von Versorgungsverhältnissen anfallenden Aufwendungen auszuweisen, auch soweit sie rechnungsmäßig gedeckt sind. Die Abschlussaufwendungen umfassen sowohl
 
-1. die unmittelbar zurechenbaren Aufwendungen, wie insbesonderea)die Abschlussprovisionen und Zusatzprovisionen für die Policenausfertigung, b)die Courtagen an die Makler, c)die Aufwendungen für die Anlegung der Vertragsakten, für die Aufnahme des Pensionsfondsvertrags und des Versorgungsverhältnisses in den Bestand, d)die Aufwendungen für die ärztlichen Untersuchungen im Zusammenhang mit der Begründung eines Versorgungsverhältnisses, als auch die Abschlussprovisionen und Zusatzprovisionen für die Policenausfertigung, die Courtagen an die Makler, die Aufwendungen für die Anlegung der Vertragsakten, für die Aufnahme des Pensionsfondsvertrags und des Versorgungsverhältnisses in den Bestand, die Aufwendungen für die ärztlichen Untersuchungen im Zusammenhang mit der Begründung eines Versorgungsverhältnisses, als auch
+1. die unmittelbar zurechenbaren Aufwendungen, wie insbesondere
 
-2. die mittelbar zurechenbaren Aufwendungen, wie insbesonderea)die allgemeinen Werbeaufwendungen, b)die Sachaufwendungen, die im Zusammenhang mit der Antragsbearbeitung und Policierung anfallen. die allgemeinen Werbeaufwendungen, die Sachaufwendungen, die im Zusammenhang mit der Antragsbearbeitung und Policierung anfallen.
+a) die Abschlussprovisionen und Zusatzprovisionen für die Policenausfertigung,
+
+b) die Courtagen an die Makler,
+
+c) die Aufwendungen für die Anlegung der Vertragsakten, für die Aufnahme des Pensionsfondsvertrags und des Versorgungsverhältnisses in den Bestand,
+
+d) die Aufwendungen für die ärztlichen Untersuchungen im Zusammenhang mit der Begründung eines Versorgungsverhältnisses, als auch
+
+2. die mittelbar zurechenbaren Aufwendungen, wie insbesondere
+
+a) die allgemeinen Werbeaufwendungen,
+
+b) die Sachaufwendungen, die im Zusammenhang mit der Antragsbearbeitung und Policierung anfallen.
 
 (3) Die Verwaltungsaufwendungen umfassen insbesondere die Aufwendungen für:
 
@@ -241,7 +335,11 @@ Beitragsrückerstattungen für eigene Rechnung
 
 2. die Bestandsverwaltung einschließlich der entsprechenden Provisionen,
 
-3. die Bearbeitung dera)Beitragsrückerstattung, b)passiven Rückversicherung. Beitragsrückerstattung, passiven Rückversicherung.
+3. die Bearbeitung der
+
+a) Beitragsrückerstattung,
+
+b) passiven Rückversicherung.
 
 (4) Von den Bruttoaufwendungen für den Pensionsfondsbetrieb sind die erhaltenen Provisionen und Gewinnbeteiligungen aus dem in Rückversicherung gegebenen Pensionsfondsgeschäft abzuziehen und gesondert auszuweisen. Hierzu gehören auch die vom Rückversicherer geleistete anteilige Erstattung der dem Pensionsfonds entstandenen originalen Aufwendungen für den Pensionsfondsbetrieb sowie die erhaltenen Aufbauprovisionen und anderen Aufbauzuschüsse.
 
@@ -254,6 +352,8 @@ Im Posten "Sonstige pensionsfondstechnische Aufwendungen für eigene Rechnung" s
 2. die Direktgutschrift von Überschussanteilen, soweit diese nicht der Deckungsrückstellung zugeführt werden,
 
 3. die an die Rückversicherer gezahlten Depotzinsen auf die einbehaltenen Sicherheiten.
+
+Von den vorstehenden Aufwendungen sind die Anteile der Rückversicherer abzusetzen.
 
 ### § 29 — Erträge aus Kapitalanlagen
 
@@ -285,7 +385,11 @@ Im Posten "Sonstige Erträge" sind die nichtpensionsfondstechnischen Erträge au
 
 3. sonstige Zinsen und ähnliche Erträge, soweit sie nicht aus Kapitalanlagen herrühren,
 
-4. die Erträge auf Grund von Eingängen aus abgeschriebenen Forderungen sowie Erträge aus der Auflösung und Verminderung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Erträge nicht aus dena)zu den Kapitalanlagen gehörenden Forderungen herrühren, die im Posten "Erträge aus Zuschreibungen" zu erfassen sind,b)Beitragsforderungen an die Arbeitgeber und Arbeitnehmer herrühren, die im Posten "Gebuchte Bruttobeiträge" zu erfassen sind. zu den Kapitalanlagen gehörenden Forderungen herrühren, die im Posten "Erträge aus Zuschreibungen" zu erfassen sind, Beitragsforderungen an die Arbeitgeber und Arbeitnehmer herrühren, die im Posten "Gebuchte Bruttobeiträge" zu erfassen sind.
+4. die Erträge auf Grund von Eingängen aus abgeschriebenen Forderungen sowie Erträge aus der Auflösung und Verminderung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Erträge nicht aus den
+
+a) zu den Kapitalanlagen gehörenden Forderungen herrühren, die im Posten "Erträge aus Zuschreibungen" zu erfassen sind,
+
+b) Beitragsforderungen an die Arbeitgeber und Arbeitnehmer herrühren, die im Posten "Gebuchte Bruttobeiträge" zu erfassen sind.
 
 ### § 32 — Sonstige Aufwendungen
 
@@ -297,7 +401,11 @@ Im Posten "Sonstige Aufwendungen" sind die nichtpensionsfondstechnischen Aufwend
 
 3. die Zinsaufwendungen einschließlich der Zinszuführungen zur Pensionsrückstellung; nicht im Posten "Sonstige Aufwendungen" auszuweisen sind die an die Rückversicherer gezahlten Depotzinsen für die einbehaltenen Sicherheiten, die im Posten "Sonstige pensionsfondstechnische Aufwendungen für eigene Rechnung" zu erfassen sind,
 
-4. die Abschreibungen auf Forderungen sowie die Aufwendungen aus der Bildung und Erhöhung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Aufwendungen nichta)die zu den Kapitalanlagen gehörenden Forderungen betreffen, die im Posten "Abschreibungen auf Kapitalanlagen" zu erfassen sind,b)die Beitragsforderungen an die Arbeitgeber und Arbeitnehmer betreffen, die im Posten "Gebuchte Bruttobeiträge" als Abzugsposten zu behandeln sind. die zu den Kapitalanlagen gehörenden Forderungen betreffen, die im Posten "Abschreibungen auf Kapitalanlagen" zu erfassen sind, die Beitragsforderungen an die Arbeitgeber und Arbeitnehmer betreffen, die im Posten "Gebuchte Bruttobeiträge" als Abzugsposten zu behandeln sind.
+4. die Abschreibungen auf Forderungen sowie die Aufwendungen aus der Bildung und Erhöhung der Pauschalwertberichtigungen zu den Forderungen, soweit diese Aufwendungen nicht
+
+a) die zu den Kapitalanlagen gehörenden Forderungen betreffen, die im Posten "Abschreibungen auf Kapitalanlagen" zu erfassen sind,
+
+b) die Beitragsforderungen an die Arbeitgeber und Arbeitnehmer betreffen, die im Posten "Gebuchte Bruttobeiträge" als Abzugsposten zu behandeln sind.
 
 ### § 33 — Sonstige Steuern
 
@@ -315,7 +423,25 @@ Im Posten "Sonstige Steuern" sind Steuern auszuweisen, soweit es sich nicht um S
 
 (4) An Stelle der in § 285 Nr. 4 des Handelsgesetzbuchs vorgeschriebenen Angaben sind die folgenden Angaben unter Gegenüberstellung mit den entsprechenden Angaben des vorausgegangenen Geschäftsjahres zu machen:
 
-1. die gebuchten Bruttobeiträge sind untergliedert nach folgenden Gruppen anzugeben:a)gebuchte Bruttobeiträge, untergliedert nachaa)laufenden Beiträgen,bb)Einmalbeiträgen,b)gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaa)ohne Gewinnbeteiligung,bb)mit Gewinnbeteiligung,c)gebuchte Bruttobeiträge aus:aa)beitragsbezogenen Pensionsplänen,bb)leistungsbezogenen Pensionsplänen. gebuchte Bruttobeiträge, untergliedert nachaa)laufenden Beiträgen,bb)Einmalbeiträgen, laufenden Beiträgen, Einmalbeiträgen, gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgenaa)ohne Gewinnbeteiligung,bb)mit Gewinnbeteiligung, ohne Gewinnbeteiligung, mit Gewinnbeteiligung, gebuchte Bruttobeiträge aus:aa)beitragsbezogenen Pensionsplänen,bb)leistungsbezogenen Pensionsplänen. beitragsbezogenen Pensionsplänen, leistungsbezogenen Pensionsplänen.
+1. die gebuchten Bruttobeiträge sind untergliedert nach folgenden Gruppen anzugeben:
+
+a) gebuchte Bruttobeiträge, untergliedert nach
+
+aa) laufenden Beiträgen,
+
+bb) Einmalbeiträgen,
+
+b) gebuchte Bruttobeiträge, untergliedert nach Beiträgen im Rahmen von Verträgen
+
+aa) ohne Gewinnbeteiligung,
+
+bb) mit Gewinnbeteiligung,
+
+c) gebuchte Bruttobeiträge aus:
+
+aa) beitragsbezogenen Pensionsplänen,
+
+bb) leistungsbezogenen Pensionsplänen.
 
 2. Der Rückversicherungssaldo ist anzugeben; hierunter ist der Saldo aus den verdienten Beiträgen des Rückversicherers und den Anteilen des Rückversicherers an den Bruttoaufwendungen für Versorgungsfälle und den Bruttoaufwendungen für den Pensionsfondsbetrieb zuzüglich der Veränderung des Anteils der Rückversicherer an der Brutto-Deckungsrückstellung zu verstehen.
 
@@ -337,12 +463,27 @@ Zu den Posten der Bilanz und der Gewinn- und Verlustrechnung sind im Anhang zus�
 
 5. die im Unterposten der Bilanz "Verbindlichkeiten aus dem Pensionsfondsgeschäft gegenüber Versorgungsberechtigten" enthaltenen verzinslich angesammelten Überschussanteile,
 
-6. die in den Unterposten des Postens "Erträge aus Kapitalanlagen" ausgewiesenen Beträge sind untergliedert nach folgenden Gruppen anzugeben:a)Erträge aus Kapitalanlagen (Aktivposten C),b)Erträge aus Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern (Aktivposten D I),c)Erträge aus im Aktivposten C enthaltenen Lebensversicherungsverträgen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden,d)Erträge aus im Aktivposten D I enthaltenen Verträgen bei Lebensversicherungsunternehmen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden, Erträge aus Kapitalanlagen (Aktivposten C), Erträge aus Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern (Aktivposten D I), Erträge aus im Aktivposten C enthaltenen Lebensversicherungsverträgen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden, Erträge aus im Aktivposten D I enthaltenen Verträgen bei Lebensversicherungsunternehmen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden,
+6. die in den Unterposten des Postens "Erträge aus Kapitalanlagen" ausgewiesenen Beträge sind untergliedert nach folgenden Gruppen anzugeben:
 
-7. die in den Unterposten des Postens "Aufwendungen für Kapitalanlagen" ausgewiesenen Beträge sind untergliedert nach folgenden Gruppen anzugeben:a)Aufwendungen für Kapitalanlagen (Aktivposten C),b)Aufwendungen für Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern (Aktivposten D I),c)Aufwendungen für im Aktivposten C enthaltene Lebensversicherungsverträge, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden,d)Aufwendungen für im Aktivposten D I enthaltene Verträge bei Lebensversicherungsunternehmen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden. Aufwendungen für Kapitalanlagen (Aktivposten C), Aufwendungen für Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern (Aktivposten D I), Aufwendungen für im Aktivposten C enthaltene Lebensversicherungsverträge, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden, Aufwendungen für im Aktivposten D I enthaltene Verträge bei Lebensversicherungsunternehmen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden.
+a) Erträge aus Kapitalanlagen (Aktivposten C),
 
-### § 36 — Anwendung von Bestimmungen der Verordnung über die Rechnungslegung
-von Versicherungsunternehmen zum Zeitwert
+b) Erträge aus Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern (Aktivposten D I),
+
+c) Erträge aus im Aktivposten C enthaltenen Lebensversicherungsverträgen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden,
+
+d) Erträge aus im Aktivposten D I enthaltenen Verträgen bei Lebensversicherungsunternehmen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden,
+
+7. die in den Unterposten des Postens "Aufwendungen für Kapitalanlagen" ausgewiesenen Beträge sind untergliedert nach folgenden Gruppen anzugeben:
+
+a) Aufwendungen für Kapitalanlagen (Aktivposten C),
+
+b) Aufwendungen für Kapitalanlagen für Rechnung und Risiko von Arbeitnehmern und Arbeitgebern (Aktivposten D I),
+
+c) Aufwendungen für im Aktivposten C enthaltene Lebensversicherungsverträge, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden,
+
+d) Aufwendungen für im Aktivposten D I enthaltene Verträge bei Lebensversicherungsunternehmen, die von Pensionsfonds zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden.
+
+### § 36 — Anwendung von Bestimmungen der Verordnung über die Rechnungslegung von Versicherungsunternehmen zum Zeitwert
 
 Die §§ 54 bis 56 der Verordnung über die Rechnungslegung von Versicherungsunternehmen in der jeweils geltenden Fassung sind entsprechend anzuwenden.
 
@@ -372,6 +513,8 @@ Die §§ 54 bis 56 der Verordnung über die Rechnungslegung von Versicherungsunt
 
 2. die gemäß § 5 dieser Verordnung entsprechend anwendbaren §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 und 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen, § 6 Abs. 2 mit der vorgeschriebenen Maßgabe,
 
+entsprechend anzuwenden.
+
 ### § 39 — Konzernanhang
 
 § 59 der Verordnung über die Rechnungslegung von Versicherungsunternehmen ist entsprechend anzuwenden.
@@ -382,11 +525,25 @@ Die §§ 54 bis 56 der Verordnung über die Rechnungslegung von Versicherungsunt
 
 Ordnungswidrig im Sinne des § 341p in Verbindung mit § 341n Absatz 1 Satz 1 Nummer 6 des Handelsgesetzbuchs handelt, wer als Mitglied des vertretungsberechtigten Organs oder des Aufsichtsrats eines Pensionsfonds
 
-1. bei der Aufstellung oder Feststellung des Jahresabschlussesa)entgegen § 2 nicht das vorgeschriebene Formblatt anwendet,b)entgegen § 3, § 4 Abs. 1 oder 2 oder § 36, dieser in Verbindung mit § 54, § 55 oder § 56 der Verordnung über die Rechnungslegung von Versicherungsunternehmen, eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht,c)einer Vorschrift des § 5 in Verbindung mit §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 oder 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen oder der §§ 6 bis 11, 13 bis 33 über die in einzelne Posten der Bilanz oder der Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt,d)einer Vorschrift des § 34 oder des § 35 über zusätzliche Erläuterungen oder zusätzliche Pflichtangaben zuwiderhandelt oder entgegen § 2 nicht das vorgeschriebene Formblatt anwendet, entgegen § 3, § 4 Abs. 1 oder 2 oder § 36, dieser in Verbindung mit § 54, § 55 oder § 56 der Verordnung über die Rechnungslegung von Versicherungsunternehmen, eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht, einer Vorschrift des § 5 in Verbindung mit §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 oder 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen oder der §§ 6 bis 11, 13 bis 33 über die in einzelne Posten der Bilanz oder der Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt, einer Vorschrift des § 34 oder des § 35 über zusätzliche Erläuterungen oder zusätzliche Pflichtangaben zuwiderhandelt oder
+1. bei der Aufstellung oder Feststellung des Jahresabschlusses
+
+a) entgegen § 2 nicht das vorgeschriebene Formblatt anwendet,
+
+b) entgegen § 3, § 4 Abs. 1 oder 2 oder § 36, dieser in Verbindung mit § 54, § 55 oder § 56 der Verordnung über die Rechnungslegung von Versicherungsunternehmen, eine Angabe nicht, nicht richtig oder nicht in der vorgeschriebenen Weise macht,
+
+c) einer Vorschrift des § 5 in Verbindung mit §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 oder 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen oder der §§ 6 bis 11, 13 bis 33 über die in einzelne Posten der Bilanz oder der Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt,
+
+d) einer Vorschrift des § 34 oder des § 35 über zusätzliche Erläuterungen oder zusätzliche Pflichtangaben zuwiderhandelt oder
 
 2. bei der Aufstellung des Lageberichts einer Vorschrift des § 37 über zusätzliche Angaben zuwiderhandelt oder
 
-3. bei der Aufstellung des Konzernabschlussesa)entgegen § 38 Abs. 1 nicht das vorgeschriebene Formblatt anwendet,b)einer Vorschrift des § 38 Abs. 2 Nr. 2 in Verbindung mit den §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 oder 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen über die in einzelne Posten der Konzernbilanz oder der Konzern-Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt oderc)entgegen § 39 in Verbindung mit § 59 Abs. 2 bis 4 der Verordnung über die Rechnungslegung von Versicherungsunternehmen eine Angabe nicht oder nicht richtig macht. entgegen § 38 Abs. 1 nicht das vorgeschriebene Formblatt anwendet, einer Vorschrift des § 38 Abs. 2 Nr. 2 in Verbindung mit den §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 oder 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen über die in einzelne Posten der Konzernbilanz oder der Konzern-Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt oder entgegen § 39 in Verbindung mit § 59 Abs. 2 bis 4 der Verordnung über die Rechnungslegung von Versicherungsunternehmen eine Angabe nicht oder nicht richtig macht.
+3. bei der Aufstellung des Konzernabschlusses
+
+a) entgegen § 38 Abs. 1 nicht das vorgeschriebene Formblatt anwendet,
+
+b) einer Vorschrift des § 38 Abs. 2 Nr. 2 in Verbindung mit den §§ 6 bis 9 Satz 1, §§ 11, 12, 18 bis 20 oder 22 bis 24 der Verordnung über die Rechnungslegung von Versicherungsunternehmen über die in einzelne Posten der Konzernbilanz oder der Konzern-Gewinn- und Verlustrechnung aufzunehmenden Angaben zuwiderhandelt oder
+
+c) entgegen § 39 in Verbindung mit § 59 Abs. 2 bis 4 der Verordnung über die Rechnungslegung von Versicherungsunternehmen eine Angabe nicht oder nicht richtig macht.
 
 ## Abschnitt 9: Schlussvorschriften
 
@@ -410,12 +567,52 @@ Der Bundesrat hat zugestimmt.
 
 ### Formblatt 1
 
+(Inhalt: nicht darstellbares Formblatt)
+
+(Fundstelle: BGBl. I 2003, S. 256 - 257; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Formblatt 2
+
+(Fundstelle: BGBl. I 2003, S. 258 - 259; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Name: ................................... Sitz: ................................... Gewinn- und Verlustrechnung für die Zeit vom ........ bis ........
+
+Posten ------------------------------------------------------------------------------- Euro Euro Euro I. Pensionsfondstechnische Rechnung 1. Verdiente Beiträge für eigene Rechnung a) Gebuchte Bruttobeiträge .... b) Abgegebene Rückversicherungsbeiträge .... .... ---- c) Veränderung der Bruttobeitragsüberträge .... d) Veränderung des Anteils der Rückversicherer an den Bruttobeitragsüberträgen .... .... .... ---- ---- 2. Beiträge aus der Brutto-Rückstellung für Beitragsrückerstattung .... 3. Erträge aus Kapitalanlagen a) Erträge aus Beteiligungen .... davon: aus verbundenen Unternehmen .... Euro b) Erträge aus anderen Kapitalanlagen davon: aus verbundenen Unternehmen .... Euro aa) Erträge aus Grundstücken, grundstücksgleichen Rechten und Bauten einschließlich der Bauten auf fremden Grundstücken .... bb) Erträge aus anderen Kapitalanlagen .... .... ---- c) Erträge aus Zuschreibungen .... d) Gewinne aus dem Abgang von Kapitalanlagen .... e) Erträge aus Gewinngemeinschaften, Gewinnabführungs- und Teilgewinnabführungsverträgen .... .... ---- 4. Nicht realisierte Gewinne aus Kapitalanlagen .... 5. Sonstige pensionsfondstechnische Erträge für eigene Rechnung .... 6. Aufwendungen für Versorgungsfälle für eigene Rechnung a) Zahlungen für Versorgungsfälle aa) Bruttobetrag .... bb) Anteil der Rückversicherer .... .... ---- b) Veränderung der Rückstellung für noch nicht abgewickelte Versorgungsfälle aa) Bruttobetrag .... bb) Anteil der Rückversicherer .... .... .... ---- ---- 7. Veränderung der übrigen pensionsfondstechnischen Netto-Rückstellungen a) Deckungsrückstellung aa) Bruttobetrag .... bb) Anteil der Rückversicherer .... .... ---- b) Sonstige pensionsfondstechnische Netto-Rückstellungen .... .... ---- 8. Aufwendungen für erfolgsabhängige und erfolgsunabhängige Beitragsrückerstattung für eigene Rechnung .... 9. Aufwendungen für den Pensionsfondsbetrieb für eigene Rechnung a) Abschlussaufwendungen .... b) Verwaltungsaufwendungen .... .... ---- c) davon ab: Erhaltene Provisionen und Gewinnbeteiligungen aus dem in Rückversicherung gegebenen Pensionsfondsgeschäft .... .... ----
+
+noch Posten ------------------------------------------------------------------------------- Euro Euro 10. Aufwendungen für Kapitalanlagen a) Aufwendungen für die Verwaltung von Kapitalanlagen, Zinsaufwendungen und sonstige Aufwendungen für die Kapitalanlagen .... b) Abschreibungen auf Kapitalanlagen .... c) Verluste aus dem Abgang von Kapitalanlagen .... d) Aufwendungen aus Verlustübernahme .... .... ---- 11. Nicht realisierte Verluste aus Kapitalanlagen .... 12. Sonstige pensionsfondstechnische Aufwendungen für eigene Rechnung .... ---- 13. Pensionsfondstechnisches Ergebnis für eigene Rechnung .... II. Nichtpensionsfondstechnische Rechnung 1. Sonstige Erträge .... 2. Sonstige Aufwendungen .... .... ---- ---- 3. Ergebnis der normalen Geschäftstätigkeit .... 4. Außerordentliche Erträge .... 5. Außerordentliche Aufwendungen .... ---- 6. Außerordentliches Ergebnis .... 7. Steuern von Einkommen und vom Ertrag .... 8. Sonstige Steuern .... .... ---- 9. Erträge aus Verlustübernahme .... 10. Auf Grund einer Gewinngemeinschaft, eines Gewinnabführungs- oder Teilgewinnabführungsvertrags abgeführte Gewinne .... .... ---- ---- 11. Jahresüberschuss/Jahresfehlbetrag 1) .... ====
+
+Fußnoten zu Formblatt 2: 1) Bei Berücksichtigung der Veränderungen von Kapital- und Gewinnrücklagen sowie des Genussrechtskapitals in der nichtpensionsfondstechnischen Rechnung ist diese in Fortführung der Nummerierung um folgende Posten zu ergänzen: "12. Gewinnvortrag/Verlustvortrag aus dem Vorjahr .... ---- .... 13. Entnahmen aus der Kapitalrücklage .... ---- .... 14. Entnahmen aus Gewinnrücklagen a) aus der gesetzlichen Rücklage a) .... b) aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen .... c) aus satzungsmäßigen Rücklagen .... d) aus anderen Gewinnrücklagen .... .... ---- ---- 15. Entnahmen aus Genussrechtskapital .... ---- .... 16. Einstellungen in Gewinnrücklagen a) in die gesetzliche Rücklage b) .... b) in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen .... c) in satzungsmäßige Rücklagen .... d) in andere Gewinnrücklagen .... .... ---- ---- .... 17. Wiederauffüllung des Genussrechtskapitals .... ---- 18. Bilanzgewinn/Bilanzverlust ..." ====
+
+a) An die Stelle des Postens II 14 a "aus der gesetzlichen Rücklage" in der nichtpensionsfondstechnischen Rechnung tritt bei den Pensionsfondsvereinen auf Gegenseitigkeit der Posten II 14 a "aus der Verlustrücklage gemäß § 193 VAG". b) An die Stelle des Postens II 16 a "in die gesetzliche Rücklage" in der nichtpensionsfondstechnischen Rechnung tritt bei den Pensionsfondsvereinen auf Gegenseitigkeit der Posten II 16 a "in die Verlustrücklage gemäß § 193 VAG". Die Angaben ab Posten II 12 können statt in der nichtpensionsfondstechnischen Rechnung auch im Anhang gemacht werden.
 
 ### Muster 1
 
+(Inhalt: nicht darstellbares Formular)
+
+(Fundstelle: BGBl. I 2003, S. 260; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 ### Muster 2
+
+(Inhalt: nicht darstellbares Formular)
+
+(Fundstelle: BGBl. I 2003, S. 261; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 ### Muster 3
 
+(Fundstelle: BGBl. I 2003, 262)
+
+| Provisionen und sonstige Bezüge der Vertreter, Personal-Aufwendungen | Vorjahr | Geschäftsjahr |  |
+| --- | --- | --- | --- |
+|  | Tsd. Euro | Tsd. Euro |  |
+| 1. | Provisionen jeglicher Art der Vertreter |  |  |
+| 2. | Sonstige Bezüge der Vertreter |  |  |
+| 3. | Löhne und Gehälter |  |  |
+| 4. | Soziale Abgaben und Aufwendungen für Unterstützung |  |  |
+| 5. | Aufwendungen für Altersversorgung |  |  |
+| 6. | Aufwendungen insgesamt |  |  |
+
 ### Muster 4
+
+(Fundstelle: BGBl. I 2003, 263)
+
+(Inhalt: nicht darstellbares Formular)

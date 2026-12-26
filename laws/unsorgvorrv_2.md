@@ -1,5 +1,4 @@
-# Zweite Verordnung über die Gewährung von Vorrechten und Befreiungen an
-die Sonderorganisationen der Vereinten Nationen
+# Zweite Verordnung über die Gewährung von Vorrechten und Befreiungen an die Sonderorganisationen der Vereinten Nationen
 
 **Abkürzung:** UNSOrgVorRV 2
 **Ausfertigungsdatum:** 1979-07-19
@@ -12,7 +11,17 @@ Auf Grund des Artikels 3 des Gesetzes vom 22. Juni 1954 über den Beitritt der B
 
 ### § 1
 
-Für die Gewährung von Vorrechten und Befreiungen an die folgenden Sonderorganisationen der Vereinten Nationen: gilt das Abkommen über die Vorrechte und Befreiungen der Sonderorganisationen der Vereinten Nationen mit seinen Anlagen XV und XVI, die nachstehend veröffentlicht werden.
+Für die Gewährung von Vorrechten und Befreiungen an die folgenden Sonderorganisationen der Vereinten Nationen:
+
+Weltorganisation für geistiges Eigentum
+
+(WIPO - Anlage XV -)
+
+Internationaler Fonds für landwirtschaftliche Entwicklung
+
+(IFAD - Anlage XVI -)
+
+gilt das Abkommen über die Vorrechte und Befreiungen der Sonderorganisationen der Vereinten Nationen mit seinen Anlagen XV und XVI, die nachstehend veröffentlicht werden.
 
 ### § 2
 

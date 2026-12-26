@@ -1,6 +1,4 @@
-# Gesetz zu dem Zusatzabkommen vom 27. August 2002 zum Abkommen vom
-14. November 1985 zwischen der Bundesrepublik Deutschland und Kanada über
-Soziale Sicherheit
+# Gesetz zu dem Zusatzabkommen vom 27. August 2002 zum Abkommen vom 14. November 1985 zwischen der Bundesrepublik Deutschland und Kanada über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbk1985ZusAbkCANG
 **Ausfertigungsdatum:** 2003-07-18

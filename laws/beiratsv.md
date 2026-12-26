@@ -59,3 +59,5 @@ Die Geschäfte des Beirates führt das Bundesministerium für Bildung und Forsch
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie und Gesundheit

@@ -2,7 +2,7 @@
 
 **Abkürzung:** FFVAV
 **Ausfertigungsdatum:** 2021-09-28
-**Stand:** Geändert durch Art. 2 G v. 4.1.2023 I Nr. 9
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 8 G v. 23.7.2026 I Nr. 226
 
 ---
 
@@ -30,6 +30,8 @@
 
 (3) Messeinrichtungen, die nach dem 5. Oktober 2021 installiert werden, müssen fernablesbar sein. Vor dem 5. Oktober 2021 installierte, nicht fernablesbare Messeinrichtungen sind bis einschließlich 31. Dezember 2026 mit der Funktion der Fernablesbarkeit nachzurüsten oder durch fernablesbare Messeinrichtungen zu ersetzen.
 
+(4) Fernablesbare Messeinrichtungen nach Absatz 3 müssen mit den Messeinrichtungen gleicher Art anderer Hersteller interoperabel sein und den Datenschutz sowie die Datensicherheit gewährleisten.Die Interoperabilität ist in der Weise zu gewährleisten, dass im Fall der Übernahme der Ablesung durch eine andere Person diese die Messeinrichtung selbst fernablesen kann. Fernablesbare Messeinrichtungen müssen dem jeweiligen Stand der Technik entsprechen. Die Einhaltung des Stands der Technik wird vermutet, soweit Schutzprofile und technische Richtlinien eingehalten werden, die vom Bundesamt für Sicherheit in der Informationstechnik bekanntgemacht worden sind.
+
 (5) Wird an der Übergabestelle eine Messeinrichtung installiert, die zum Zweck der Fernablesbarkeit an ein Smart-Meter-Gateway angeschlossen wird, muss dieses Smart-Meter-Gateway die technischen Vorgaben zur Gewährleistung von Datenschutz und Datensicherheit nach dem Messstellenbetriebsgesetz vom 29. August 2016 (BGBl. I S. 2034), das zuletzt durch Artikel 10 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, in der jeweils geltenden Fassung erfüllen.
 
 (6) Ist an der Übergabestelle eine Messeinrichtung installiert, die an ein Smart-Meter-Gateway angeschlossen ist, unterliegen die Einrichtung und die Abrechnung des Messstellenbetriebs den Vorgaben des Messstellenbetriebs im Messstellenbetriebsgesetz.
@@ -52,6 +54,8 @@
 
 2. ansonsten mindestens zweimal im Jahr.
 
+Ab dem 1. Januar 2022 sind die Abrechnungsinformationen einschließlich Verbrauchsinformationen nach Satz 1 monatlich zur Verfügung zu stellen.
+
 (5) Das Versorgungsunternehmen hat bei der Verarbeitung der Abrechnungsinformationen einschließlich Verbrauchsinformationen die Einhaltung datenschutz- und datensicherheitsrechtlicher Anforderungen zu gewährleisten.
 
 ### § 5 — Inhalt und Transparenz der Abrechnungen
@@ -60,7 +64,13 @@
 
 1. die für die Versorgung des Kunden geltenden tatsächlichen Preise und dessen tatsächlichen Verbrauch,
 
-2. Informationen über a)den aktuellen und prozentualen Anteil der eingesetzten Energieträger und der eingesetzten Wärme- oder Kältegewinnungstechnologien im Gesamtenergiemix im Durchschnitt des letzten Jahres,b)die mit dem Energiemix verbundenen jährlichen Treibhausgasemissionen; bei Kunden, die mit Fernkälte oder Fernwärme aus technisch zusammenhängenden Fernkälte- oder Fernwärmesystemen mit einer thermischen Gesamtnennleistung unter 20 Megawatt versorgt werden, ist diese Verpflichtung erst ab dem 1. Januar 2022 anzuwenden,c)die auf Wärme oder Kälte erhobenen Steuern, Abgaben oder Zölle, den aktuellen und prozentualen Anteil der eingesetzten Energieträger und der eingesetzten Wärme- oder Kältegewinnungstechnologien im Gesamtenergiemix im Durchschnitt des letzten Jahres, die mit dem Energiemix verbundenen jährlichen Treibhausgasemissionen; bei Kunden, die mit Fernkälte oder Fernwärme aus technisch zusammenhängenden Fernkälte- oder Fernwärmesystemen mit einer thermischen Gesamtnennleistung unter 20 Megawatt versorgt werden, ist diese Verpflichtung erst ab dem 1. Januar 2022 anzuwenden, die auf Wärme oder Kälte erhobenen Steuern, Abgaben oder Zölle,
+2. Informationen über
+
+a) den aktuellen und prozentualen Anteil der eingesetzten Energieträger und der eingesetzten Wärme- oder Kältegewinnungstechnologien im Gesamtenergiemix im Durchschnitt des letzten Jahres,
+
+b) die mit dem Energiemix verbundenen jährlichen Treibhausgasemissionen; bei Kunden, die mit Fernkälte oder Fernwärme aus technisch zusammenhängenden Fernkälte- oder Fernwärmesystemen mit einer thermischen Gesamtnennleistung unter 20 Megawatt versorgt werden, ist diese Verpflichtung erst ab dem 1. Januar 2022 anzuwenden,
+
+c) die auf Wärme oder Kälte erhobenen Steuern, Abgaben oder Zölle,
 
 3. einen Vergleich des gegenwärtigen, witterungsbereinigten Wärme- oder Kälteverbrauchs des Kunden mit dessen witterungsbereinigtem Wärme- oder Kälteverbrauch im gleichen Zeitraum des Vorjahres in grafischer Form,
 
@@ -74,6 +84,6 @@
 
 (2) Abweichend von Absatz 1 muss das Versorgungsunternehmen, soweit Abrechnungen im Fall des § 4 Absatz 3 Satz 2 nicht auf dem tatsächlichen Verbrauch beruhen, auf klare und verständliche Weise erklären, wie der in der Abrechnung ausgewiesene Betrag berechnet wurde. In der Abrechnung sind insoweit mindestens die Informationen gemäß Absatz 1 Nummer 4 und 5 anzugeben.
 
-(3) Das Versorgungsunternehmen hat zudem in leicht zugänglicher Form, auf seiner Internetseite und in den Abrechnungen, Informationen über den Primärenergiefaktor seines technisch zusammenhängenden Fernwärme- oder Fernkältesystems zugänglich zu machen sowie darüber, wie hoch in seinem technisch zusammenhängenden Fernwärme- oder Fernkältesystem der prozentuale Anteil der eingesetzten erneuerbaren Energien im Sinne des § 3 Absatz 2 des Gebäudeenergiegesetzes vom 8. August 2020 (BGBl. I S. 1728) in der jeweils geltenden Fassung ist.
+(3) Das Versorgungsunternehmen hat zudem in leicht zugänglicher Form, auf seiner Internetseite und in den Abrechnungen, Informationen über den Primärenergiefaktor seines technisch zusammenhängenden Fernwärme- oder Fernkältesystems zugänglich zu machen sowie darüber, wie hoch in seinem technisch zusammenhängenden Fernwärme- oder Fernkältesystem der prozentuale Anteil der eingesetzten erneuerbaren Energien im Sinne des § 3 Absatz 2 des Gebäudemodernisierungsgesetzes vom 8. August 2020 (BGBl. I S. 1728), das zuletzt durch Artikel 4 des Gesetzes vom 23. Juli 2026 (BGBl. 2026 I Nr. 226) geändert worden ist, in der jeweils geltenden Fassung ist.
 
 (4) Auf Verlangen des Kunden ist das Versorgungsunternehmen verpflichtet, Informationen über die Abrechnungen und den historischen Verbrauch des Kunden, soweit verfügbar, einem vom Kunden benannten Energiedienstleister zur Verfügung zu stellen.

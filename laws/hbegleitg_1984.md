@@ -30,8 +30,7 @@
 
 -
 
-### Art 7 — Änderung des Gesetzes über die Sozialversicherung
-Behinderter
+### Art 7 — Änderung des Gesetzes über die Sozialversicherung Behinderter
 
 -
 
@@ -55,13 +54,11 @@ Behinderter
 
 -
 
-### Art 13 — Änderung des Gesetzes zur Neuregelung der Altershilfe
-für Landwirte
+### Art 13 — Änderung des Gesetzes zur Neuregelung der Altershilfe für Landwirte
 
 -
 
-### Art 14 — Änderung des Gesetzes über die Krankenversicherung der
-Landwirte
+### Art 14 — Änderung des Gesetzes über die Krankenversicherung der Landwirte
 
 -
 
@@ -81,8 +78,7 @@ Landwirte
 
 -
 
-### Art 19 — Änderung des Gesetzes über die Angleichung der
-Leistungen zur Rehabilitation
+### Art 19 — Änderung des Gesetzes über die Angleichung der Leistungen zur Rehabilitation
 
 -
 
@@ -90,8 +86,7 @@ Leistungen zur Rehabilitation
 
 -
 
-### Art 21 — Änderung des Gesetzes über die unentgeltliche Beförderung
-Schwerbehinderter im öffentlichen Personenverkehr
+### Art 21 — Änderung des Gesetzes über die unentgeltliche Beförderung Schwerbehinderter im öffentlichen Personenverkehr
 
 -
 
@@ -110,6 +105,8 @@ Schwerbehinderter im öffentlichen Personenverkehr
 ### Art 25 — Änderung des Arbeitsplatzschutzgesetzes
 
 -
+
+> Art. 14 bis 21, 23 bis 26: Änderungsvorschriften. Art. 25 gilt nicht in Berlin
 
 ### Art 26 — Änderung des Bundessozialhilfegesetzes
 
@@ -133,7 +130,7 @@ Schwerbehinderter im öffentlichen Personenverkehr
 
 ### Art 30 — Gesetz zur Änderung besoldungsrechtlicher Vorschriften
 
-1.
+1. 2. 3.
 
 4. Übergangsvorschrift
 
@@ -141,9 +138,7 @@ Schwerbehinderter im öffentlichen Personenverkehr
 
 (2) Absatz 1 gilt entsprechend für Beamte auf Widerruf im Vorbereitungsdienst hinsichtlich Nummer 3.
 
-### Art 31 — Gesetz zur Einsparung von Personalausgaben in der
-mittelbaren Bundesverwaltung sowie bei der Deutschen
-Bundesbahn und der Deutschen Bundespost
+### Art 31 — Gesetz zur Einsparung von Personalausgaben in der mittelbaren Bundesverwaltung sowie bei der Deutschen Bundesbahn und der Deutschen Bundespost
 
 -
 
@@ -172,6 +167,8 @@ Bundesbahn und der Deutschen Bundespost
 ### Art 35 — Änderung des 2. Haushaltsstrukturgesetzes
 
 -
+
+> Art. 32 Abs. 1, 33 Abs. 1, 34 Abs. 1 u. Art. 35 bis 37: Änderungsvorschriften. Art. 35 Abs. 2 gilt nicht in Berlin
 
 ### Art 36 — Änderung des Investitionshilfegesetzes
 

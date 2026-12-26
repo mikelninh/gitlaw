@@ -1,5 +1,4 @@
-# Verordnung zur Durchführung und Ergänzung des Gesetzes zum Schutze des
-Wappens der Schweizerischen Eidgenossenschaft
+# Verordnung zur Durchführung und Ergänzung des Gesetzes zum Schutze des Wappens der Schweizerischen Eidgenossenschaft
 
 **Abkürzung:** WpSchCHEGDV
 **Ausfertigungsdatum:** 1936-12-29
@@ -30,3 +29,5 @@ Ein aufrechtes, gleicharmiges, geradliniges weißes Kreuz auf grünem Grund gilt
 -
 
 ### Schlußformel
+
+Der Reichsminister des Innern

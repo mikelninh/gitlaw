@@ -2,7 +2,8 @@
 
 **Abkürzung:** SpielUBeschV
 **Ausfertigungsdatum:** 1962-02-06
-**Stand:** Neugefasst durch Bek. v. 10.4.1995 I 510;
+**Stand:** zuletzt geändert durch Art. 225 V v. 19.6.2020 I 1328
+**Hinweis:** Neugefasst durch Bek. v. 10.4.1995 I 510;
 
 ---
 
@@ -18,9 +19,9 @@ Der Antragsteller hat dem Antrag eine Spielbeschreibung, die Spielregeln und, so
 
 (1) Die Unbedenklichkeitsbescheinigung wird erteilt
 
-1.
+1. dem Hersteller, wenn es sich um eine Spieleinrichtung handelt, die serienmäßig gefertigt werden soll und wenn die Übereinstimmung der Nachbauten mit dem geprüften Muster sichergestellt ist,
 
-2.
+2. in allen übrigen Fällen dem Veranstalter.
 
 (2) Für jeden Nachbau einer Spieleinrichtung nach Absatz 1 Nr. 1 erhält der Hersteller einen Abdruck der Unbedenklichkeitsbescheinigung.
 
@@ -28,21 +29,21 @@ Der Antragsteller hat dem Antrag eine Spielbeschreibung, die Spielregeln und, so
 
 Die Unbedenklichkeitsbescheinigung enthält
 
-1.
+1. Bezeichnung des Spieles,
 
-2.
+2. a) im Falle des § 3 Abs. 1 Nr. 1 Firmenbezeichnung und Sitz des Herstellers, b)
 
-a)
+im Falle des § 3 Abs. 1 Nr. 2 Namen, Geburtsdatum und -ort sowie Wohnort des Veranstalters,
 
-3.
+3. Beschreibung des Spieles, des Spielablaufs und, soweit erforderlich, Abbildungen oder Übersichtszeichnungen,
 
-4.
+4. Spielregeln und Gewinnplan,
 
-5.
+5. Bezeichnung der Plätze, an denen das Spiel veranstaltet werden darf,
 
-6.
+6. Angabe der Geltungsdauer,
 
-7.
+7. etwaige Nebenbestimmungen.
 
 ### § 5
 

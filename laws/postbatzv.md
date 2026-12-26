@@ -10,7 +10,11 @@
 
 (1) Den bei der Deutschen Post AG beschäftigten Beamtinnen und Beamten, die Anspruch auf Besoldung haben, kann auf Antrag Teilzeitbeschäftigung als Altersteilzeit mit der Hälfte der bisherigen Arbeitszeit außer in den Fällen des § 93 Absatz 1 bis 3 des Bundesbeamtengesetzes bewilligt werden, wenn
 
-1. sie bei Beginn der Altersteilzeit a)das 59. Lebensjahr vollendet haben oderb)das 57. Lebensjahr vollendet haben und zum Zeitpunkt der Antragstellung schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch sind, das 59. Lebensjahr vollendet haben oder das 57. Lebensjahr vollendet haben und zum Zeitpunkt der Antragstellung schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch sind,
+1. sie bei Beginn der Altersteilzeit
+
+a) das 59. Lebensjahr vollendet haben oder
+
+b) das 57. Lebensjahr vollendet haben und zum Zeitpunkt der Antragstellung schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch sind,
 
 2. die Altersteilzeit bis zum 31. Dezember 2025 beantragt wird und vor dem 1. Januar 2036 beginnt,
 
@@ -23,6 +27,8 @@
 1. vor dem Jahr 1961 geboren sind, oder
 
 2. vor dem Jahr 1963 geboren sind und zum Zeitpunkt der Antragsstellung schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch sind.
+
+Beamtinnen und Beamte, die unter Anerkennung des dienstlichen Interesses beurlaubt sind, müssen kein Zeitguthaben ansparen, wenn ihre Beurlaubung längstens einen Monat vor dem Beginn der Altersteilzeit endet.
 
 (3) Die Altersteilzeit umfasst einen Zeitraum von mindestens zwei und höchstens sechs Jahren. Der Antrag muss sich auf die gesamte Zeit bis zum Beginn des Ruhestands erstrecken.
 
@@ -48,10 +54,14 @@
 
 6. Ausgleichszulagen, die wegen des Wegfalls oder der Verminderung der Bezüge nach den Nummern 1 bis 5 zustehen.
 
+§ 78 Absatz 1 des Bundesbesoldungsgesetzes ist anzuwenden.
+
 (4) Der Prozentsatz der Nettobesoldung nach Absatz 2 Satz 1 beträgt
 
 1. bei einem Statusgrundgehalt, das nicht höher ist als das Endgrundgehalt der Besoldungsgruppe A 4: 81 Prozent;
 
 2. bei einem Statusgrundgehalt, das mindestens dem Endgrundgehalt der Besoldungsgruppe A 14 entspricht: 73 Prozent.
+
+In den übrigen Fällen ergibt sich der Prozentsatz aus der folgenden Formel:
 
 (5) Maßgeblich sind jeweils die am Tag vor dem Beginn der Altersteilzeit geltenden persönlichen und rechtlichen Bedingungen. Das Statusgrundgehalt ist das der Beamtin oder dem Beamten im Fall einer Vollzeitbeschäftigung zustehende Grundgehalt. Der Prozentsatz wird auf eine Stelle nach dem Komma kaufmännisch gerundet.

@@ -20,3 +20,5 @@ Der Vorstand überträgt dem Hauptgeschäftsführer / der Hauptgeschäftsführer
 Die vorstehende Anordnung tritt am Tage nach ihrer Bekanntmachung in Kraft.
 
 ### Schlussformel
+
+Verwaltungs-Berufsgenossenschaft (VBG) Der Vorsitzende des Vorstands

@@ -14,3 +14,5 @@
 (3) Die Münzen tragen auf beiden Seiten innerhalb des erhabenen Randes einen feinen Perlenkranz.
 
 (4) Die Wertseite zeit in Balkenschrift die Umschrift "BANK DEUTSCHER LÄNDER" und am unteren Rand, den Schriftkranz schließend, das Wort "PFENNIG". In der Mitte befindet sich die Wertbezeichnung "50" in arabischen Ziffern, darunter sehr klein das Münzzeichen.
+
+(5) Auf der Schauseite ist ein kniendes Mädchen abgebildet, das ein fünfblättriges, mit 4 Wurzelfäden versehenes Eichenreis pflanzt. Eine längere und vier kürzere leicht gekrümmte Linien deuten das Erdreich an. Darunter befindet sich die Jahreszahl 1949. Bank deutscher Länder

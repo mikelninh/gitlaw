@@ -1,5 +1,4 @@
-# Anordnung zur Durchführung des Bundesdisziplinargesetzes für den 
-Geschäftsbereich des Bundesministeriums für Arbeit und Soziales
+# Anordnung zur Durchführung des Bundesdisziplinargesetzes für den Geschäftsbereich des Bundesministeriums für Arbeit und Soziales
 
 **Abkürzung:** BMinASBDGAnO
 **Ausfertigungsdatum:** 2006-02-28

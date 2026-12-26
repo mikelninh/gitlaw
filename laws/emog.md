@@ -2,7 +2,8 @@
 
 **Abkürzung:** EmoG
 **Ausfertigungsdatum:** 2015-06-05
-**Stand:** Das G tritt gem. § 8 Abs. 2 dieses G mit Ablauf des 31.12.2026 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 34 G v. 20.12.2022 I 2752
+**Hinweis:** Das G tritt gem. § 8 Abs. 2 dieses G mit Ablauf des 31.12.2026 außer Kraft
 
 ---
 
@@ -14,15 +15,27 @@ Mit diesem Gesetz werden Maßnahmen zur Bevorrechtigung der Teilnahme elektrisch
 
 2. der Klassen L3e, L4e, L5e und L7e im Sinne des Anhangs I der Verordnung (EU) Nr. 168/2013 des Europäischen Parlaments und des Rates vom 15. Januar 2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 52)
 
+am Straßenverkehr ermöglicht, um deren Verwendung zur Verringerung insbesondere klima- und umweltschädlicher Auswirkungen des motorisierten Individualverkehrs zu fördern. Satz 1 gilt auch für ein elektrisch betriebenes Fahrzeug der Klasse N2 im Sinne des Anhangs II Teil A der Richtlinie 2007/46/EG, soweit es im Inland mit der Fahrerlaubnis der Klasse B geführt werden darf.
+
 ### § 2 — Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes sind
 
 1. ein elektrisch betriebenes Fahrzeug: ein reines Batterieelektrofahrzeug, ein von außen aufladbares Hybridelektrofahrzeug oder ein Brennstoffzellenfahrzeug,
 
-2. ein reines Batterieelektrofahrzeug: ein Kraftfahrzeug mit einem Antrieb, a)dessen Energiewandler ausschließlich elektrische Maschinen sind undb)dessen Energiespeicher zumindest von außerhalb des Fahrzeuges wieder aufladbar sind, dessen Energiewandler ausschließlich elektrische Maschinen sind und dessen Energiespeicher zumindest von außerhalb des Fahrzeuges wieder aufladbar sind,
+2. ein reines Batterieelektrofahrzeug: ein Kraftfahrzeug mit einem Antrieb,
 
-3. ein von außen aufladbares Hybridelektrofahrzeug: ein Kraftfahrzeug mit einem Antrieb, der über mindestens zwei verschiedene Arten von a)Energiewandlern, davon mindestens ein Energiewandler als elektrische Antriebsmaschine, undb)Energiespeichern, davon mindestens einer von einer außerhalb des Fahrzeuges befindlichen Energiequelle elektrisch wieder aufladbar,verfügt, Energiewandlern, davon mindestens ein Energiewandler als elektrische Antriebsmaschine, und Energiespeichern, davon mindestens einer von einer außerhalb des Fahrzeuges befindlichen Energiequelle elektrisch wieder aufladbar,
+a) dessen Energiewandler ausschließlich elektrische Maschinen sind und
+
+b) dessen Energiespeicher zumindest von außerhalb des Fahrzeuges wieder aufladbar sind,
+
+3. ein von außen aufladbares Hybridelektrofahrzeug: ein Kraftfahrzeug mit einem Antrieb, der über mindestens zwei verschiedene Arten von
+
+a) Energiewandlern, davon mindestens ein Energiewandler als elektrische Antriebsmaschine, und
+
+b) Energiespeichern, davon mindestens einer von einer außerhalb des Fahrzeuges befindlichen Energiequelle elektrisch wieder aufladbar,
+
+verfügt,
 
 4. ein Brennstoffzellenfahrzeug: ein Kraftfahrzeug mit einem Antrieb, dessen Energiewandler ausschließlich aus den Brennstoffzellen und mindestens einer elektrischen Antriebsmaschine bestehen,
 
@@ -60,6 +73,8 @@ Im Sinne dieses Gesetzes sind
 
 3. die erforderlichen straßenverkehrsrechtlichen Anordnungen, insbesondere Verkehrszeichen und Verkehrseinrichtungen, bestimmt werden.
 
+Rechtsverordnungen mit Regelungen nach Satz 1 erlässt das Bundesministerium für Verkehr und digitale Infrastruktur gemeinsam mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf eine Rechtsverordnung mit Regelungen nach Satz 1 nicht anzuwenden.
+
 (6) In Rechtsverordnungen nach § 6a Absatz 6 Satz 2, auch in Verbindung mit Satz 4, des Straßenverkehrsgesetzes können als Bevorrechtigungen Ermäßigungen der Gebühren oder Befreiungen von der Gebührenpflicht vorgesehen werden.
 
 ### § 4 — Kennzeichnung
@@ -73,6 +88,8 @@ Im Sinne dieses Gesetzes sind
 2. die Art und Weise der Anbringung der Kennzeichnung und
 
 3. das Verfahren für das Erteilen der Kennzeichnung
+
+geregelt werden. In Rechtsverordnungen nach Satz 1 kann die Kennzeichnung im Inland gehaltener Fahrzeuge durch das Zuteilen eines für den Betrieb des Fahrzeuges auf öffentlichen Straßen erforderlichen Kennzeichens geregelt werden. Rechtsverordnungen mit Regelungen nach Satz 1 erlässt das Bundesministerium für Verkehr und digitale Infrastruktur gemeinsam mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit. § 6 Absatz 7 des Straßenverkehrsgesetzes ist auf Rechtsverordnungen mit Regelungen nach Satz 1 nicht anzuwenden.
 
 (3) Für individuell zurechenbare öffentliche Leistungen nach Absatz 1 in Verbindung mit Rechtsverordnungen nach Absatz 2 werden Gebühren und Auslagen erhoben. § 6a Absatz 2 bis 5 und 8 des Straßenverkehrsgesetzes gilt entsprechend.
 

@@ -1,8 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber
-Dritten auf dem Gebiet der Kernenergie nebst Zusatzvereinbarungen, zu dem
-Übereinkommen vom 25. Mai 1962 über die Haftung der Inhaber von Reaktorschiffen
-nebst Zusatzprotokoll und zu dem Übereinkommen vom 17. Dezember 1971 über die
-zivilrechtliche Haftung bei der Beförderung von Kernmaterial auf See
+# Gesetz zu dem Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie nebst Zusatzvereinbarungen, zu dem Übereinkommen vom 25. Mai 1962 über die Haftung der Inhaber von Reaktorschiffen nebst Zusatzprotokoll und zu dem Übereinkommen vom 17. Dezember 1971 über die zivilrechtliche Haftung bei der Beförderung von Kernmaterial auf See
 
 **Abkürzung:** AtHaftÜbkG
 **Ausfertigungsdatum:** 1975-07-08
@@ -25,6 +21,8 @@ Den folgenden Übereinkommen wird zugestimmt:
 5. dem in Paris am 28. Januar 1964 von der Bundesrepublik Deutschland unterzeichneten Zusatzprotokoll zum Zusatzübereinkommen vom 31. Januar 1963 zum Pariser Übereinkommen vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie und
 
 6. dem in Brüssel am 17. Dezember 1971 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen über die zivilrechtliche Haftung bei der Beförderung von Kernmaterial auf See (Brüsseler Kernmaterial-Seetransport-Übereinkommen).
+
+Die Übereinkommen werden nachstehend veröffentlicht.
 
 ### Art 1a
 

@@ -1,5 +1,4 @@
-# Gesetz über eine Wiedereingliederungshilfe im Wohnungsbau für
-rückkehrende Ausländer
+# Gesetz über eine Wiedereingliederungshilfe im Wohnungsbau für rückkehrende Ausländer
 
 **Abkürzung:** AuslWoBauG
 **Ausfertigungsdatum:** 1986-02-18

@@ -32,8 +32,7 @@ Zweck des Gesetzes ist es,
 
 2. Nachtarbeit an mindestens 48 Tagen im Kalenderjahr leisten.
 
-## Zweiter Abschnitt: Werktägliche Arbeitszeit
-und arbeitsfreie Zeiten
+## Zweiter Abschnitt: Werktägliche Arbeitszeit und arbeitsfreie Zeiten
 
 ### § 3 — Arbeitszeit der Arbeitnehmer
 
@@ -69,6 +68,8 @@ b) im Haushalt des Arbeitnehmers ein Kind unter zwölf Jahren lebt, das nicht vo
 
 c) der Arbeitnehmer einen schwerpflegebedürftigen Angehörigen zu versorgen hat, der nicht von einem anderen im Haushalt lebenden Angehörigen versorgt werden kann,
 
+sofern dem nicht dringende betriebliche Erfordernisse entgegenstehen. Stehen der Umsetzung des Nachtarbeitnehmers auf einen für ihn geeigneten Tagesarbeitsplatz nach Auffassung des Arbeitgebers dringende betriebliche Erfordernisse entgegen, so ist der Betriebs- oder Personalrat zu hören. Der Betriebs- oder Personalrat kann dem Arbeitgeber Vorschläge für eine Umsetzung unterbreiten.
+
 (5) Soweit keine tarifvertraglichen Ausgleichsregelungen bestehen, hat der Arbeitgeber dem Nachtarbeitnehmer für die während der Nachtzeit geleisteten Arbeitsstunden eine angemessene Zahl bezahlter freier Tage oder einen angemessenen Zuschlag auf das ihm hierfür zustehende Bruttoarbeitsentgelt zu gewähren.
 
 (6) Es ist sicherzustellen, daß Nachtarbeitnehmer den gleichen Zugang zur betrieblichen Weiterbildung und zu aufstiegsfördernden Maßnahmen haben wie die übrigen Arbeitnehmer.
@@ -77,13 +78,23 @@ c) der Arbeitnehmer einen schwerpflegebedürftigen Angehörigen zu versorgen hat
 
 (1) In einem Tarifvertrag oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung kann zugelassen werden,
 
-1. abweichend von § 3a)die Arbeitszeit über zehn Stunden werktäglich zu verlängern, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft oder Bereitschaftsdienst fällt, b)einen anderen Ausgleichszeitraum festzulegen, c)(weggefallen) die Arbeitszeit über zehn Stunden werktäglich zu verlängern, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft oder Bereitschaftsdienst fällt, einen anderen Ausgleichszeitraum festzulegen, (weggefallen)
+1. abweichend von § 3
+
+a) die Arbeitszeit über zehn Stunden werktäglich zu verlängern, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft oder Bereitschaftsdienst fällt,
+
+b) einen anderen Ausgleichszeitraum festzulegen,
+
+c) (weggefallen)
 
 2. abweichend von § 4 Satz 2 die Gesamtdauer der Ruhepausen in Schichtbetrieben und Verkehrsbetrieben auf Kurzpausen von angemessener Dauer aufzuteilen,
 
 3. abweichend von § 5 Abs. 1 die Ruhezeit um bis zu zwei Stunden zu kürzen, wenn die Art der Arbeit dies erfordert und die Kürzung der Ruhezeit innerhalb eines festzulegenden Ausgleichszeitraums ausgeglichen wird,
 
-4. abweichend von § 6 Abs. 2a)die Arbeitszeit über zehn Stunden werktäglich hinaus zu verlängern, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft oder Bereitschaftsdienst fällt, b)einen anderen Ausgleichszeitraum festzulegen, die Arbeitszeit über zehn Stunden werktäglich hinaus zu verlängern, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft oder Bereitschaftsdienst fällt, einen anderen Ausgleichszeitraum festzulegen,
+4. abweichend von § 6 Abs. 2
+
+a) die Arbeitszeit über zehn Stunden werktäglich hinaus zu verlängern, wenn in die Arbeitszeit regelmäßig und in erheblichem Umfang Arbeitsbereitschaft oder Bereitschaftsdienst fällt,
+
+b) einen anderen Ausgleichszeitraum festzulegen,
 
 5. den Beginn des siebenstündigen Nachtzeitraums des § 2 Abs. 3 auf die Zeit zwischen 22 und 24 Uhr festzulegen.
 
@@ -191,13 +202,29 @@ In einem Tarifvertrag oder auf Grund eines Tarifvertrags in einer Betriebs- oder
 
 4. abweichend von § 11 Abs. 2 die Arbeitszeit in vollkontinuierlichen Schichtbetrieben an Sonn- und Feiertagen auf bis zu zwölf Stunden zu verlängern, wenn dadurch zusätzliche freie Schichten an Sonn- und Feiertagen erreicht werden.
 
+§ 7 Abs. 3 bis 6 findet Anwendung.
+
 ### § 13 — Ermächtigung, Anordnung, Bewilligung
 
 (1) Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates zur Vermeidung erheblicher Schäden unter Berücksichtigung des Schutzes der Arbeitnehmer und der Sonn- und Feiertagsruhe
 
 1. die Bereiche mit Sonn- und Feiertagsbeschäftigung nach § 10 sowie die dort zugelassenen Arbeiten näher bestimmen,
 
-2. über die Ausnahmen nach § 10 hinaus weitere Ausnahmen abweichend von § 9a)für Betriebe, in denen die Beschäftigung von Arbeitnehmern an Sonn- oder Feiertagen zur Befriedigung täglicher oder an diesen Tagen besonders hervortretender Bedürfnisse der Bevölkerung erforderlich ist, b)für Betriebe, in denen Arbeiten vorkommen, deren Unterbrechung oder Aufschubaa)nach dem Stand der Technik ihrer Art nach nicht oder nur mit erheblichen Schwierigkeiten möglich ist, bb)besondere Gefahren für Leben oder Gesundheit der Arbeitnehmer zur Folge hätte, cc)zu erheblichen Belastungen der Umwelt oder der Energie- oder Wasserversorgung führen würde, c)aus Gründen des Gemeinwohls, insbesondere auch zur Sicherung der Beschäftigung, für Betriebe, in denen die Beschäftigung von Arbeitnehmern an Sonn- oder Feiertagen zur Befriedigung täglicher oder an diesen Tagen besonders hervortretender Bedürfnisse der Bevölkerung erforderlich ist, für Betriebe, in denen Arbeiten vorkommen, deren Unterbrechung oder Aufschubaa)nach dem Stand der Technik ihrer Art nach nicht oder nur mit erheblichen Schwierigkeiten möglich ist, bb)besondere Gefahren für Leben oder Gesundheit der Arbeitnehmer zur Folge hätte, cc)zu erheblichen Belastungen der Umwelt oder der Energie- oder Wasserversorgung führen würde, nach dem Stand der Technik ihrer Art nach nicht oder nur mit erheblichen Schwierigkeiten möglich ist, besondere Gefahren für Leben oder Gesundheit der Arbeitnehmer zur Folge hätte, zu erheblichen Belastungen der Umwelt oder der Energie- oder Wasserversorgung führen würde, aus Gründen des Gemeinwohls, insbesondere auch zur Sicherung der Beschäftigung, zulassen und die zum Schutz der Arbeitnehmer und der Sonn- und Feiertagsruhe notwendigen Bedingungen bestimmen.
+2. über die Ausnahmen nach § 10 hinaus weitere Ausnahmen abweichend von § 9
+
+a) für Betriebe, in denen die Beschäftigung von Arbeitnehmern an Sonn- oder Feiertagen zur Befriedigung täglicher oder an diesen Tagen besonders hervortretender Bedürfnisse der Bevölkerung erforderlich ist,
+
+b) für Betriebe, in denen Arbeiten vorkommen, deren Unterbrechung oder Aufschub
+
+aa) nach dem Stand der Technik ihrer Art nach nicht oder nur mit erheblichen Schwierigkeiten möglich ist,
+
+bb) besondere Gefahren für Leben oder Gesundheit der Arbeitnehmer zur Folge hätte,
+
+cc) zu erheblichen Belastungen der Umwelt oder der Energie- oder Wasserversorgung führen würde,
+
+c) aus Gründen des Gemeinwohls, insbesondere auch zur Sicherung der Beschäftigung,
+
+zulassen und die zum Schutz der Arbeitnehmer und der Sonn- und Feiertagsruhe notwendigen Bedingungen bestimmen.
 
 (2) Soweit die Bundesregierung von der Ermächtigung des Absatzes 1 Nr. 2 Buchstabe a keinen Gebrauch gemacht hat, können die Landesregierungen durch Rechtsverordnung entsprechende Bestimmungen erlassen. Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung auf oberste Landesbehörden übertragen.
 
@@ -205,7 +232,15 @@ In einem Tarifvertrag oder auf Grund eines Tarifvertrags in einer Betriebs- oder
 
 1. feststellen, ob eine Beschäftigung nach § 10 zulässig ist,
 
-2. abweichend von § 9 bewilligen, Arbeitnehmer zu beschäftigena)im Handelsgewerbe an bis zu zehn Sonn- und Feiertagen im Jahr, an denen besondere Verhältnisse einen erweiterten Geschäftsverkehr erforderlich machen, b)an bis zu fünf Sonn- und Feiertagen im Jahr, wenn besondere Verhältnisse zur Verhütung eines unverhältnismäßigen Schadens dies erfordern, c)an einem Sonntag im Jahr zur Durchführung einer gesetzlich vorgeschriebenen Inventur, im Handelsgewerbe an bis zu zehn Sonn- und Feiertagen im Jahr, an denen besondere Verhältnisse einen erweiterten Geschäftsverkehr erforderlich machen, an bis zu fünf Sonn- und Feiertagen im Jahr, wenn besondere Verhältnisse zur Verhütung eines unverhältnismäßigen Schadens dies erfordern, an einem Sonntag im Jahr zur Durchführung einer gesetzlich vorgeschriebenen Inventur,
+2. abweichend von § 9 bewilligen, Arbeitnehmer zu beschäftigen
+
+a) im Handelsgewerbe an bis zu zehn Sonn- und Feiertagen im Jahr, an denen besondere Verhältnisse einen erweiterten Geschäftsverkehr erforderlich machen,
+
+b) an bis zu fünf Sonn- und Feiertagen im Jahr, wenn besondere Verhältnisse zur Verhütung eines unverhältnismäßigen Schadens dies erfordern,
+
+c) an einem Sonntag im Jahr zur Durchführung einer gesetzlich vorgeschriebenen Inventur,
+
+und Anordnungen über die Beschäftigungszeit unter Berücksichtigung der für den öffentlichen Gottesdienst bestimmten Zeit treffen.
 
 (4) Die Aufsichtsbehörde soll abweichend von § 9 bewilligen, daß Arbeitnehmer an Sonn- und Feiertagen mit Arbeiten beschäftigt werden, die aus chemischen, biologischen, technischen oder physikalischen Gründen einen ununterbrochenen Fortgang auch an Sonn- und Feiertagen erfordern.
 
@@ -223,6 +258,8 @@ In einem Tarifvertrag oder auf Grund eines Tarifvertrags in einer Betriebs- oder
 
 2. bei Forschung und Lehre, bei unaufschiebbaren Vor- und Abschlußarbeiten sowie bei unaufschiebbaren Arbeiten zur Behandlung, Pflege und Betreuung von Personen oder zur Behandlung und Pflege von Tieren an einzelnen Tagen,
 
+wenn dem Arbeitgeber andere Vorkehrungen nicht zugemutet werden können.
+
 (3) Wird von den Befugnissen nach Absatz 1 oder 2 Gebrauch gemacht, darf die Arbeitszeit 48 Stunden wöchentlich im Durchschnitt von sechs Kalendermonaten oder 24 Wochen nicht überschreiten.
 
 (4) (weggefallen)
@@ -231,7 +268,11 @@ In einem Tarifvertrag oder auf Grund eines Tarifvertrags in einer Betriebs- oder
 
 (1) Die Aufsichtsbehörde kann
 
-1. eine von den §§ 3, 6 Abs. 2 und § 11 Abs. 2 abweichende längere tägliche Arbeitszeit bewilligena)für kontinuierliche Schichtbetriebe zur Erreichung zusätzlicher Freischichten,b)für Bau- und Montagestellen, für kontinuierliche Schichtbetriebe zur Erreichung zusätzlicher Freischichten, für Bau- und Montagestellen,
+1. eine von den §§ 3, 6 Abs. 2 und § 11 Abs. 2 abweichende längere tägliche Arbeitszeit bewilligen
+
+a) für kontinuierliche Schichtbetriebe zur Erreichung zusätzlicher Freischichten,
+
+b) für Bau- und Montagestellen,
 
 2. eine von den §§ 3, 6 Abs. 2 und § 11 Abs. 2 abweichende längere tägliche Arbeitszeit für Saison- und Kampagnebetriebe für die Zeit der Saison oder Kampagne bewilligen, wenn die Verlängerung der Arbeitszeit über acht Stunden werktäglich durch eine entsprechende Verkürzung der Arbeitszeit zu anderen Zeiten ausgeglichen wird,
 
@@ -323,6 +364,8 @@ Für die Beschäftigung von Arbeitnehmern als Besatzungsmitglieder von Luftfahrz
 
 3. für Arbeitnehmer, die sich beim Fahren abwechseln, die während der Fahrt neben dem Fahrer oder in einer Schlafkabine verbrachte Zeit.
 
+Für die Zeiten nach Satz 1 Nr. 1 und 2 gilt dies nur, wenn der Zeitraum und dessen voraussichtliche Dauer im Voraus, spätestens unmittelbar vor Beginn des betreffenden Zeitraums bekannt ist. Die in Satz 1 genannten Zeiten sind keine Ruhezeiten. Die in Satz 1 Nr. 1 und 2 genannten Zeiten sind keine Ruhepausen.
+
 (4) Die Arbeitszeit darf 48 Stunden wöchentlich nicht überschreiten. Sie kann auf bis zu 60 Stunden verlängert werden, wenn innerhalb von vier Kalendermonaten oder 16 Wochen im Durchschnitt 48 Stunden wöchentlich nicht überschritten werden.
 
 (5) Die Ruhezeiten bestimmen sich nach den Vorschriften der Europäischen Gemeinschaften für Kraftfahrer und Beifahrer sowie nach dem AETR. Dies gilt auch für Auszubildende und Praktikanten.
@@ -332,6 +375,8 @@ Für die Beschäftigung von Arbeitnehmern als Besatzungsmitglieder von Luftfahrz
 1. nähere Einzelheiten zu den in Absatz 3 Satz 1 Nr. 1, 2 und Satz 2 genannten Voraussetzungen zu regeln,
 
 2. abweichend von Absatz 4 sowie den §§ 3 und 6 Abs. 2 die Arbeitszeit festzulegen, wenn objektive, technische oder arbeitszeitorganisatorische Gründe vorliegen. Dabei darf die Arbeitszeit 48 Stunden wöchentlich im Durchschnitt von sechs Kalendermonaten nicht überschreiten.
+
+§ 7 Abs. 1 Nr. 2 und Abs. 2a gilt nicht. § 7 Abs. 3 gilt entsprechend.
 
 (7) Der Arbeitgeber ist verpflichtet, die Arbeitszeit der Arbeitnehmer aufzuzeichnen. Die Aufzeichnungen sind mindestens zwei Jahre aufzubewahren. Der Arbeitgeber hat dem Arbeitnehmer auf Verlangen eine Kopie der Aufzeichnungen seiner Arbeitszeit auszuhändigen.
 
@@ -373,12 +418,13 @@ Für die Beschäftigung von Arbeitnehmern als Besatzungsmitglieder von Luftfahrz
 
 2. beharrlich wiederholt,
 
+wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 (2) Wer in den Fällen des Absatzes 1 Nr. 1 die Gefahr fahrlässig verursacht, wird mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 180 Tagessätzen bestraft.
 
 ## Achter Abschnitt: Schlußvorschriften
 
-### § 24 — Umsetzung von zwischenstaatlichen Vereinbarungen
-und Rechtsakten der EG
+### § 24 — Umsetzung von zwischenstaatlichen Vereinbarungen und Rechtsakten der EG
 
 Die Bundesregierung kann mit Zustimmung des Bundesrates zur Erfüllung von Verpflichtungen aus zwischenstaatlichen Vereinbarungen oder zur Umsetzung von Rechtsakten des Rates oder der Kommission der Europäischen Gemeinschaften, die Sachbereiche dieses Gesetzes betreffen, Rechtsverordnungen nach diesem Gesetz erlassen.
 

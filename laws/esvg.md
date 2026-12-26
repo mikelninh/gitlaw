@@ -14,7 +14,11 @@
 
 (1) Eine Versorgungskrise liegt vor, wenn die Bundesregierung festgestellt hat, dass
 
-1. die Deckung des lebensnotwendigen Bedarfs an Lebensmitteln in wesentlichen Teilen des Bundesgebietes ernsthaft gefährdet ist a)im Spannungsfall nach Artikel 80a des Grundgesetzes oder im Verteidigungsfall nach Artikel 115a des Grundgesetzes oderb)infolge einer Naturkatastrophe, eines besonders schweren Unglücksfalles, einer Sabotagehandlung, einer wirtschaftlichen Krisenlage oder eines sonstigen vergleichbaren Ereignisses und im Spannungsfall nach Artikel 80a des Grundgesetzes oder im Verteidigungsfall nach Artikel 115a des Grundgesetzes oder infolge einer Naturkatastrophe, eines besonders schweren Unglücksfalles, einer Sabotagehandlung, einer wirtschaftlichen Krisenlage oder eines sonstigen vergleichbaren Ereignisses und
+1. die Deckung des lebensnotwendigen Bedarfs an Lebensmitteln in wesentlichen Teilen des Bundesgebietes ernsthaft gefährdet ist
+
+a) im Spannungsfall nach Artikel 80a des Grundgesetzes oder im Verteidigungsfall nach Artikel 115a des Grundgesetzes oder
+
+b) infolge einer Naturkatastrophe, eines besonders schweren Unglücksfalles, einer Sabotagehandlung, einer wirtschaftlichen Krisenlage oder eines sonstigen vergleichbaren Ereignisses und
 
 2. diese Gefährdung ohne hoheitliche Eingriffe in den Markt nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln zu beheben ist.
 
@@ -26,7 +30,19 @@ Im Sinne dieses Gesetzes ist oder sind
 
 1. Grundversorgung: die Deckung des lebensnotwendigen Bedarfs der Bevölkerung an Lebensmitteln im Falle einer Versorgungskrise,
 
-2. Erzeugnisse: a)Lebensmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist,b)lebende Tiere, die der Gewinnung von Lebensmitteln dienen können, und Bruteier,c)Futtermittel im Sinne des Artikels 3 Nummer 4 der Verordnung (EG) Nr. 178/2002,d)Pflanzen vor dem Ernten, die der Gewinnung von Lebensmitteln oder Futtermitteln dienen können,e)Saatgut im Sinne des § 2 Absatz 1 Nummer 1 des Saatgutverkehrsgesetzes undf)Vermehrungsmaterial im Sinne des § 2 Absatz 1 Nummer 1a des Saatgutverkehrsgesetzes, Lebensmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist, lebende Tiere, die der Gewinnung von Lebensmitteln dienen können, und Bruteier, Futtermittel im Sinne des Artikels 3 Nummer 4 der Verordnung (EG) Nr. 178/2002, Pflanzen vor dem Ernten, die der Gewinnung von Lebensmitteln oder Futtermitteln dienen können, Saatgut im Sinne des § 2 Absatz 1 Nummer 1 des Saatgutverkehrsgesetzes und Vermehrungsmaterial im Sinne des § 2 Absatz 1 Nummer 1a des Saatgutverkehrsgesetzes,
+2. Erzeugnisse:
+
+a) Lebensmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist,
+
+b) lebende Tiere, die der Gewinnung von Lebensmitteln dienen können, und Bruteier,
+
+c) Futtermittel im Sinne des Artikels 3 Nummer 4 der Verordnung (EG) Nr. 178/2002,
+
+d) Pflanzen vor dem Ernten, die der Gewinnung von Lebensmitteln oder Futtermitteln dienen können,
+
+e) Saatgut im Sinne des § 2 Absatz 1 Nummer 1 des Saatgutverkehrsgesetzes und
+
+f) Vermehrungsmaterial im Sinne des § 2 Absatz 1 Nummer 1a des Saatgutverkehrsgesetzes,
 
 3. Herstellen: Herstellen im Sinne des § 3 Nummer 2 des Lebensmittel- und Futtermittelgesetzbuches,
 
@@ -62,7 +78,15 @@ Im Sinne dieses Gesetzes ist oder sind
 
 3. die Festsetzung von Preisen, Kostenansätzen, Handelsspannen, Bearbeitungs- und Verarbeitungsspannen sowie Zahlungs- und Lieferungsbedingungen für Erzeugnisse,
 
-4. die Verwendung von a)Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,b)Treibstoffen und Brennstoffen für diese Maschinen und Geräte,c)Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowied)sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen, Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen, Treibstoffen und Brennstoffen für diese Maschinen und Geräte, Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowie sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,
+4. die Verwendung von
+
+a) Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,
+
+b) Treibstoffen und Brennstoffen für diese Maschinen und Geräte,
+
+c) Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowie
+
+d) sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,
 
 5. die Sicherstellung von Erzeugnissen,
 
@@ -92,7 +116,17 @@ Soweit dieses Gesetz nach § 3 Absatz 1 Satz 1 von den Ländern als eigene Angel
 
 2. den Bezug, die Erfassung, die Lagerung, den Transport, die Verteilung oder die Abgabe von Erzeugnissen anordnen, untersagen, beschränken oder unter hoheitliche Aufsicht stellen,
 
-3. die Verwendung von a)Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,b)Treibstoffen und Brennstoffen für diese Maschinen und Geräte,c)Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowied)sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissenregeln, Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen, Treibstoffen und Brennstoffen für diese Maschinen und Geräte, Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowie sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen
+3. die Verwendung von
+
+a) Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,
+
+b) Treibstoffen und Brennstoffen für diese Maschinen und Geräte,
+
+c) Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowie
+
+d) sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen
+
+regeln,
 
 4. Erzeugnisse sicherstellen,
 
@@ -140,7 +174,17 @@ Bei Beendigung der Versorgungskrise sind sämtliche Maßnahmen, die nach einer n
 
 2. Maßnahmen zur Sicherstellung einer geordneten Abgabe von Erzeugnissen durch Ernährungsunternehmen und
 
-3. das Vorhalten und die Verwendung von a)Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,b)Treibstoffen und Brennstoffen für diese Maschinen und Geräte,c)Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowied)sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen. Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen, Treibstoffen und Brennstoffen für diese Maschinen und Geräte, Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowie sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen.
+3. das Vorhalten und die Verwendung von
+
+a) Maschinen und Geräten zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen,
+
+b) Treibstoffen und Brennstoffen für diese Maschinen und Geräte,
+
+c) Geräten zur Notstromversorgung zum Betrieb dieser Maschinen und Geräte sowie
+
+d) sonstigen Betriebsmitteln zum Herstellen, Behandeln oder Inverkehrbringen von Erzeugnissen.
+
+In Rechtsverordnungen nach Satz 1 Nummer 2 kann auch vorgesehen werden, dass Erzeugnisse nur bis zu einer bestimmten Menge je Verbraucherin oder Verbraucher abgegeben werden dürfen. Soweit es erforderlich ist, um eine unzumutbare Belastung der betroffenen Ernährungsunternehmen durch eine Rechtsverordnung nach Satz 1 Nummer 1 auszuschließen, ist in der Rechtsverordnung vorzusehen, dass den Ernährungsunternehmen für die Kosten der Vorratshaltung Zuschüsse, Kredite, Bürgschaften oder sonstige Gewährleistungen gewährt werden.
 
 (3) Die Bundesregierung kann die Befugnis zum Erlass von Rechtsverordnungen nach Absatz 2 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesministerium übertragen.
 
@@ -167,6 +211,8 @@ Bei Beendigung der Versorgungskrise sind sämtliche Maßnahmen, die nach einer n
 6. dem InVeKoS-Daten-Gesetz oder
 
 7. einer auf Grund eines dieser Gesetze erlassenen Rechtsverordnung.
+
+Die Übermittlung erfolgt nach näherer Bestimmung einer Rechtsverordnung nach Absatz 3 von den jeweils zuständigen Behörden.
 
 (2) Die zuständige Behörde darf die ihr nach Absatz 1 übermittelten Daten nur für den dort genannten Zweck verwenden.
 
@@ -236,7 +282,15 @@ Zustellungen der Verwaltungsbehörden können, soweit es zur Sicherstellung der 
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nach a)§ 4 Absatz 1 Nummer 1 bis 6 oder 7,b)§ 4 Absatz 1 Nummer 8 oderc)§ 11 Absatz 2 Satz 1oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 4 Absatz 1 Nummer 1 bis 6 oder 7, § 4 Absatz 1 Nummer 8 oder § 11 Absatz 2 Satz 1
+1. einer Rechtsverordnung nach
+
+a) § 4 Absatz 1 Nummer 1 bis 6 oder 7,
+
+b) § 4 Absatz 1 Nummer 8 oder
+
+c) § 11 Absatz 2 Satz 1
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. einer vollziehbaren Anordnung nach § 6 Absatz 1 Satz 1 zuwiderhandelt,
 

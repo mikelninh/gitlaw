@@ -8,13 +8,15 @@
 
 ### Eingangsformel
 
-Getragen von der Absicht, wird folgendes Gesetz erlassen:
+Getragen von der Absicht,
 
--
+- die unternehmerische Tätigkeit des Staates durch Privatisierung so rasch und so weit wie möglich zurückzuführen,
 
--
+- die Wettbewerbsfähigkeit möglichst vieler Unternehmen herzustellen und somit Arbeitsplätze zu sichern und neue zu schaffen,
 
--
+- Grund und Boden für wirtschaftliche Zwecke bereitzustellen,
+
+wird folgendes Gesetz erlassen:
 
 ### § 1 — Vermögensübertragung
 
@@ -26,15 +28,17 @@ Getragen von der Absicht, wird folgendes Gesetz erlassen:
 
 (4) Die Treuhandanstalt wird nach Maßgabe dieses Gesetzes Inhaber der Anteile der Kapitalgesellschaften, die durch Umwandlung der im Register der volkseigenen Wirtschaft eingetragenen volkseigenen Kombinate, Betriebe, Einrichtungen und sonstigen juristisch selbständigen Wirtschaftseinheiten (nachfolgend Wirtschaftseinheiten genannt) entstehen oder bis zum Inkrafttreten dieses Gesetzes bereits entstanden sind.
 
-(5) Die Vorschriften dieses Paragraphen finden nicht für volkseigenes Vermögen Anwendung, soweit dessen Rechtsträger sind.
+(5) Die Vorschriften dieses Paragraphen finden nicht für volkseigenes Vermögen Anwendung, soweit dessen Rechtsträger
 
--
+- der Staat,
 
--
+- die Deutsche Post mit ihren Generaldirektionen, die Deutsche Reichsbahn, die Verwaltung von Wasserstraßen, die Verwaltung des öffentlichen Straßennetzes und andere Staatsunternehmen,
 
--
+- Gemeinden, Städten, Kreisen und Ländern unterstellte Betriebe oder Einrichtungen,
 
--
+- eine Wirtschaftseinheit, für die bis zum Inkrafttreten dieses Gesetzes ein Liquidationsvermerk im Register der volkseigenen Wirtschaft eingetragen wurde,
+
+sind.
 
 (6) Für die Privatisierung und Reorganisation des volkseigenen Vermögens in der Land- und Forstwirtschaft ist die Treuhandschaft so zu gestalten, daß den ökonomischen, ökologischen, strukturellen und eigentumsrechtlichen Besonderheiten dieses Bereiches Rechnung getragen wird.
 
@@ -92,11 +96,11 @@ Das verbliebene Vermögen der Anstalt wird durch das Bundesministerium der Finan
 
 (1) Die Treuhand-Aktiengesellschaften haben unter Hinzuziehung von Unternehmensberatungs- und Verkaufsgesellschaften sowie Banken und anderen geeigneten Unternehmen zu gewährleisten, daß in ihrem Bereich folgende Aufgaben unternehmerisch und weitestgehend dezentral gelöst werden:
 
--
+- Privatisierung durch Veräußerung von Geschäftsanteilen oder Vermögensanteilen,
 
--
+- Sicherung der Effizienz und Wettbewerbsfähigkeit der Unternehmen,
 
--
+- Stillegung und Verwertung des Vermögens von nicht sanierungsfähigen Unternehmen oder Unternehmensteilen.
 
 (2) Die Treuhand-Aktiengesellschaften haben der Treuhandanstalt über den Fortgang der Privatisierung zu berichten.
 
@@ -118,8 +122,7 @@ Das verbliebene Vermögen der Anstalt wird durch das Bundesministerium der Finan
 
 (3) Die Vorstände der Treuhand-Aktiengesellschaften sollen über Erfahrungen bei der Leitung von Unternehmen, insbesondere bei der Sanierung und der Veräußerung von Geschäftsanteilen verfügen.
 
-## -: Umwandlung der Wirtschaftseinheiten
-in Kapitalgesellschaften
+## -: Umwandlung der Wirtschaftseinheiten in Kapitalgesellschaften
 
 ### § 11
 
@@ -129,15 +132,15 @@ in Kapitalgesellschaften
 
 (3) Der Umwandlung gemäß Abs. 1 unterliegen nicht
 
--
+- Wirtschaftseinheiten, für die bis zum Inkrafttreten dieses Gesetzes ein Liquidationsvermerk im Register der volkseigenen Wirtschaft eingetragen wurde,
 
--
+- die Deutsche Post mit ihren Generaldirektionen, die Deutsche Reichsbahn, die Verwaltung von Wasserstraßen, die Verwaltung des öffentlichen Straßennetzes und andere Staatsunternehmen,
 
--
+- Gemeinden, Städten, Kreisen und Ländern unterstellte Betriebe oder Einrichtungen,
 
--
+- Außenhandelsbetriebe in Abwicklung, die gemäß Anlage 1 Artikel 8 § 4 Abs. 1 des Vertrages über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion zwischen der Deutschen Demokratischen Republik und der Bundesrepublik Deutschland Forderungen und Verbindlichkeiten in westlichen Währungen abzuwickeln haben,
 
--
+- volkseigene Güter und staatliche Forstwirtschaftsbetriebe.
 
 ### § 12
 
@@ -159,13 +162,13 @@ Die Firma der gemäß § 11 Abs. 2 entstandenen Kapitalgesellschaft muß die Bez
 
 (2) Für die Eintragung in das Handelsregister sind dem Registergericht durch die Kapitalgesellschaft bis spätestens 16. Juli 1990 mitzuteilen:
 
-1.
+1. Name der bisherigen Wirtschaftseinheit;
 
-2.
+2. Firma und Sitz der Gesellschaft;
 
-3.
+3. Gegenstand des Unternehmens;
 
-4.
+4. Name jedes Mitgliedes des vorläufigen Vorstandes oder der vorläufigen Geschäftsführer.
 
 (3) Der Treuhandanstalt und der zuständigen Treuhand-Aktiengesellschaft sind zeitgleich die Angaben nach Abs. 2 mitzuteilen. Bis zum 31. Juli 1990 sind ihnen darüber hinaus eine Aufstellung über das Vermögen der Kapitalgesellschaft zum Zeitpunkt der Umwandlung sowie eine vorläufige Konzeption für die Geschäftstätigkeit zu übergeben. Bei Vermögensposten, deren Bestandsmengen kurzfristigen Veränderungen unterliegen, ist auf den 1. Juli 1990 eine körperliche Bestandsaufnahme vorzunehmen.
 
@@ -195,13 +198,13 @@ Unverzüglich nach der Eintragung der Aktiengesellschaft im Aufbau oder der Gese
 
 (1) Die Kapitalgesellschaften haben der Treuhandanstalt bis zum 31. Oktober 1990 zu übergeben:
 
-1.
+1. Entwurf eines Gesellschaftsvertrages oder einer Satzung entsprechend den gesetzlichen Bestimmungen unter Angabe des Stammkapitals oder Grundkapitals und einer gegebenenfalls beabsichtigten oder erforderlichen Kapitalerhöhung;
 
-2.
+2. Schlußbilanz der Wirtschaftseinheit und Eröffnungsbilanz zum Stichtag der Umwandlung sowie eine Aufstellung über alle Rechte und Pflichten, Forderungen und Verbindlichkeiten, die mit den Banken getroffenen Vereinbarungen und bei beabsichtigter Gründung weiterer Gesellschaften eine Regelung über die Rechtsnachfolge. Die Bilanzen sind durch den Rechnungshof oder Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften zu prüfen;
 
-3.
+3. Gründungsbericht und Lagebericht, in dem auch der Geschäftsverlauf und die Lage der Wirtschaftseinheit für das letzte Geschäftsjahr darzustellen sind;
 
-4.
+4. Angaben über Bodenflächen der Kapitalgesellschaften.
 
 (2) Für Wirtschaftseinheiten, die einen Antrag auf die Umwandlung und die dazu erforderlichen Unterlagen ordnungsgemäß bei der Treuhandanstalt vor Inkrafttreten dieses Gesetzes eingereicht haben, gelten die Anforderungen gemäß Abs. 1 als erfüllt.
 
@@ -211,13 +214,13 @@ Unverzüglich nach der Eintragung der Aktiengesellschaft im Aufbau oder der Gese
 
 (1) Das vorläufige Leitungsorgan hat die Durchführung der Maßnahmen nach § 19 bei dem Handelsregister anzumelden. Der Anmeldung sind beizufügen:
 
-1.
+1. der Gesellschaftsvertrag oder die Satzung;
 
-2.
+2. die Eröffnungsbilanz;
 
-3.
+3. der Gründungsbericht;
 
-4.
+4. der Prüfungsbericht.
 
 (2) Im Falle des § 20 Abs. 3 veranlaßt die Treuhandanstalt die Anmeldung.
 

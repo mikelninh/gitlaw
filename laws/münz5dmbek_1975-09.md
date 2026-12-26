@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Europäisches Denkmalschutzjahr 1975)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Europäisches Denkmalschutzjahr 1975)
 
 **Abkürzung:** Münz5DMBek 1975-09
 **Ausfertigungsdatum:** 1975-09-18
@@ -16,12 +15,32 @@ Deutschen Mark (Gedenkmünze Europäisches Denkmalschutzjahr 1975)
 
 (4) Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden glatten Randstab umgeben.
 
+(5) Die Bildseite trägt die Aufschrift "EUROPÄISCHES DENKMALSCHUTZJAHR 1975" eingebettet in Gebäudefassaden und Mauerflächen, die mittels vereinfachter Stilelemente verschiedene Bauepochen vertreten.
+
 (6) Die Wertseite zeigt im oberen Teil einen Adler, darunter die Aufschrift
 
+"5 DEUTSCHE MARK
+
+BUNDESREPUBLIK
+
+DEUTSCHLAND".
+
+Die Jahreszahl "1975" wird durch den Kopf des Adlers in "19" und "75" getrennt. Das Münzzeichen "F" der Staatlichen Münze Stuttgart befindet sich unterhalb des Buchstabens "C" des Wortes "DEUTSCHLAND".
+
 (7) Der glatte Münzrand ist mit der vertieften Inschrift
+
+"ZUKUNFT FÜR UNSERE VERGANGENHEIT"
+
+versehen. Zwischen Ende und Anfang der Randbeschriftung ist ein liegender Rhombus eingeprägt.
 
 (8) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1975, 2532

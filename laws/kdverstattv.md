@@ -1,6 +1,4 @@
-# Verordnung über die Erstattung von Auslagen, Verdienstausfall
-und Aufwendungen bei der Anhörung im Anerkennungsverfahren als
-Kriegsdienstverweigerin oder Kriegsdienstverweigerer
+# Verordnung über die Erstattung von Auslagen, Verdienstausfall und Aufwendungen bei der Anhörung im Anerkennungsverfahren als Kriegsdienstverweigerin oder Kriegsdienstverweigerer
 
 **Abkürzung:** KDVErstattV
 **Ausfertigungsdatum:** 2003-11-03

@@ -17,4 +17,12 @@ Der Bundesminister der Justiz
 
 ### Anlage 1
 
+Fundstelle: BGBl. I 1980, 449)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 2 — Kennzeichen der Kommission der Europäischen Gemeinschaften
+
+Fundstelle: BGBl. I 1980, 450)
+
+[Abbildung: siehe amtliche Fassung]

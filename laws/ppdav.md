@@ -2,7 +2,7 @@
 
 **Abkürzung:** PPDAV
 **Ausfertigungsdatum:** 2021-08-20
-**Stand:** Geändert durch Art. 5 V v. 30.10.2023 I Nr. 290
+**Stand:** Zuletzt geändert durch Art. 2 V v. 30.1.2026 I Nr. 31
 
 ---
 
@@ -63,5 +63,7 @@
 1. bei Abrufen nach § 1 Absatz 1 Nummer 1 und Nummer 2 eine Übermittlung des Lichtbilds und
 
 2. bei Abrufen nach § 1 Absatz 1 Nummer 3 und Nummer 4 eine Übermittlung des Lichtbilds und der Unterschrift
+
+nur dann erfolgen, wenn die Anfrage zu einer eindeutigen Übereinstimmung geführt hat.
 
 (3) Als Auswahldaten für Abrufe nach § 1 Absatz 1 Nummer 5 sowie zur Adressierung von automatisierten Mitteilungen nach § 1 Absatz 1 Nummer 5 können die Seriennummer und das Geburtsdatum verwendet werden.

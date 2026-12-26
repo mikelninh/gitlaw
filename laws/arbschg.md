@@ -3,6 +3,7 @@
 **Abkürzung:** ArbSchG
 **Ausfertigungsdatum:** 1996-08-07
 **Stand:** Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369
+**Hinweis:** Änderung der Inhaltsübersicht durch Art. 1 Nr. 1 V v. 23.10.2013 I 3882 ist nicht ausführbar, da dieses G keine amtliche Inhaltsübersicht hat
 
 ---
 
@@ -154,8 +155,7 @@ Der Arbeitgeber hat den Beschäftigten auf ihren Wunsch unbeschadet der Pflichte
 
 (2) Der Arbeitgeber kann zuverlässige und fachkundige Personen schriftlich damit beauftragen, ihm obliegende Aufgaben nach diesem Gesetz in eigener Verantwortung wahrzunehmen.
 
-### § 14 — Unterrichtung und Anhörung der Beschäftigten des
-öffentlichen Dienstes
+### § 14 — Unterrichtung und Anhörung der Beschäftigten des öffentlichen Dienstes
 
 (1) Die Beschäftigten des öffentlichen Dienstes sind vor Beginn der Beschäftigung und bei Veränderungen in ihren Arbeitsbereichen über Gefahren für Sicherheit und Gesundheit, denen sie bei der Arbeit ausgesetzt sein können, sowie über die Maßnahmen und Einrichtungen zur Verhütung dieser Gefahren und die nach § 10 Abs. 2 getroffenen Maßnahmen zu unterrichten.
 
@@ -207,8 +207,7 @@ Der Arbeitgeber hat den Beschäftigten auf ihren Wunsch unbeschadet der Pflichte
 
 2. spezielle Rechtsverordnungen nach Absatz 1 erlassen.
 
-### § 19 — Rechtsakte der Europäischen Gemeinschaften und zwischenstaatliche
-Vereinbarungen
+### § 19 — Rechtsakte der Europäischen Gemeinschaften und zwischenstaatliche Vereinbarungen
 
 Rechtsverordnungen nach § 18 können auch erlassen werden, soweit dies zur Durchführung von Rechtsakten des Rates oder der Kommission der Europäischen Gemeinschaften oder von Beschlüssen internationaler Organisationen oder von zwischenstaatlichen Vereinbarungen, die Sachbereiche dieses Gesetzes betreffen, erforderlich ist, insbesondere um Arbeitsschutzpflichten für andere als in § 2 Abs. 3 genannte Personen zu regeln.
 
@@ -266,6 +265,8 @@ Rechtsverordnungen nach § 18 können auch erlassen werden, soweit dies zur Durc
 
 3. der Förderung eines Daten- und sonstigen Informationsaustausches, insbesondere über Betriebsbesichtigungen und deren wesentliche Ergebnisse.
 
+Die zuständigen Landesbehörden vereinbaren mit den Unfallversicherungsträgern nach § 20 Abs. 2 Satz 3 des Siebten Buches Sozialgesetzbuch die Maßnahmen, die zur Umsetzung der gemeinsamen Arbeitsprogramme nach § 20a Abs. 2 Nr. 2 und der gemeinsamen Beratungs- und Überwachungsstrategie notwendig sind; sie evaluieren deren Zielerreichung mit den von der Nationalen Arbeitsschutzkonferenz nach § 20a Abs. 2 Nr. 3 bestimmten Kennziffern.
+
 (3a) Zu nach dem 1. Januar 2023 durchgeführten Betriebsbesichtigungen und deren Ergebnissen übermitteln die für den Arbeitsschutz zuständigen Landesbehörden an den für die besichtigte Betriebsstätte zuständigen Unfallversicherungsträger im Wege elektronischer Datenübertragung folgende Informationen:
 
 1. Name und Anschrift des Betriebs,
@@ -286,11 +287,25 @@ Rechtsverordnungen nach § 18 können auch erlassen werden, soweit dies zur Durc
 
 9. Art der betriebsärztlichen Betreuung,
 
-10. Bewertung der Arbeitsschutzorganisation einschließlich a)der Unterweisung,b)der arbeitsmedizinischen Vorsorge undc)der Ersten Hilfe und sonstiger Notfallmaßnahmen, der Unterweisung, der arbeitsmedizinischen Vorsorge und der Ersten Hilfe und sonstiger Notfallmaßnahmen,
+10. Bewertung der Arbeitsschutzorganisation einschließlich
 
-11. Bewertung der Gefährdungsbeurteilung einschließlich a)der Ermittlung von Gefährdungen und Festlegung von Maßnahmen,b)der Prüfung der Umsetzung der Maßnahmen und ihrer Wirksamkeit undc)der Dokumentation der Gefährdungen und Maßnahmen, der Ermittlung von Gefährdungen und Festlegung von Maßnahmen, der Prüfung der Umsetzung der Maßnahmen und ihrer Wirksamkeit und der Dokumentation der Gefährdungen und Maßnahmen,
+a) der Unterweisung,
+
+b) der arbeitsmedizinischen Vorsorge und
+
+c) der Ersten Hilfe und sonstiger Notfallmaßnahmen,
+
+11. Bewertung der Gefährdungsbeurteilung einschließlich
+
+a) der Ermittlung von Gefährdungen und Festlegung von Maßnahmen,
+
+b) der Prüfung der Umsetzung der Maßnahmen und ihrer Wirksamkeit und
+
+c) der Dokumentation der Gefährdungen und Maßnahmen,
 
 12. Verwaltungshandeln in Form von Feststellungen, Anordnungen oder Bußgeldern.
+
+Die übertragenen Daten dürfen von den Unfallversicherungsträgern nur zur Erfüllung der in ihrer Zuständigkeit nach § 17 Absatz 1 des Siebten Buches Sozialgesetzbuch liegenden Aufgaben verarbeitet werden.
 
 (4) Die für den Arbeitsschutz zuständige oberste Landesbehörde kann mit Trägern der gesetzlichen Unfallversicherung vereinbaren, daß diese in näher zu bestimmenden Tätigkeitsbereichen die Einhaltung dieses Gesetzes, bestimmter Vorschriften dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen überwachen. In der Vereinbarung sind Art und Umfang der Überwachung sowie die Zusammenarbeit mit den staatlichen Arbeitsschutzbehörden festzulegen.
 
@@ -308,6 +323,8 @@ Rechtsverordnungen nach § 18 können auch erlassen werden, soweit dies zur Durc
 
 2. welche Maßnahmen der Arbeitgeber und die verantwortlichen Personen zur Abwendung einer besonderen Gefahr für Leben und Gesundheit der Beschäftigten zu treffen haben.
 
+Die zuständige Behörde hat, wenn nicht Gefahr im Verzug ist, zur Ausführung der Anordnung eine angemessene Frist zu setzen. Wird eine Anordnung nach Satz 1 nicht innerhalb einer gesetzten Frist oder eine für sofort vollziehbar erklärte Anordnung nicht sofort ausgeführt, kann die zuständige Behörde die von der Anordnung betroffene Arbeit oder die Verwendung oder den Betrieb der von der Anordnung betroffenen Arbeitsmittel untersagen. Maßnahmen der zuständigen Behörde im Bereich des öffentlichen Dienstes, die den Dienstbetrieb wesentlich beeinträchtigen, sollen im Einvernehmen mit der obersten Bundes- oder Landesbehörde oder dem Hauptverwaltungsbeamten der Gemeinde getroffen werden.
+
 ### § 23 — Betriebliche Daten, Zusammenarbeit mit anderen Behörden, Jahresbericht, Bundesfachstelle
 
 (1) Der Arbeitgeber hat der zuständigen Behörde zu einem von ihr bestimmten Zeitpunkt Mitteilungen über
@@ -319,6 +336,8 @@ Rechtsverordnungen nach § 18 können auch erlassen werden, soweit dies zur Durc
 3. seinen Namen, seine Firma und seine Anschrift sowie
 
 4. den Wirtschaftszweig, dem sein Betrieb angehört,
+
+zu machen. Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zu bestimmen, daß die Stellen der Bundesverwaltung, denen der Arbeitgeber die in Satz 1 genannten Mitteilungen bereits auf Grund einer Rechtsvorschrift mitgeteilt hat, diese Angaben an die für die Behörden nach Satz 1 zuständigen obersten Landesbehörden als Schreiben oder auf maschinell verwertbaren Datenträgern oder durch Datenübertragung weiterzuleiten haben. In der Rechtsverordnung können das Nähere über die Form der weiterzuleitenden Angaben sowie die Frist für die Weiterleitung bestimmt werden. Die weitergeleiteten Angaben dürfen nur zur Erfüllung der in der Zuständigkeit der Behörden nach § 21 Abs. 1 liegenden Arbeitsschutzaufgaben verarbeitet werden.
 
 (2) Die mit der Überwachung beauftragten Personen dürfen die ihnen bei ihrer Überwachungstätigkeit zur Kenntnis gelangenden Geschäfts- und Betriebsgeheimnisse nur in den gesetzlich geregelten Fällen oder zur Verfolgung von Gesetzwidrigkeiten oder zur Erfüllung von gesetzlich geregelten Aufgaben zum Schutz der Versicherten dem Träger der gesetzlichen Unfallversicherung oder zum Schutz der Umwelt den dafür zuständigen Behörden offenbaren. Soweit es sich bei Geschäfts- und Betriebsgeheimnissen um Informationen über die Umwelt im Sinne des Umweltinformationsgesetzes handelt, richtet sich die Befugnis zu ihrer Offenbarung nach dem Umweltinformationsgesetz.
 
@@ -345,6 +364,8 @@ Rechtsverordnungen nach § 18 können auch erlassen werden, soweit dies zur Durc
 10. Verstöße gegen das Mindestlohngesetz,
 
 11. Verstöße gegen das Arbeitnehmer-Entsendegesetz,
+
+unterrichten sie die für die Verfolgung und Ahndung zuständigen Behörden, die Träger der Sozialhilfe sowie die Behörden nach § 71 des Aufenthaltsgesetzes. In den Fällen des Satzes 1 arbeiten die zuständigen Behörden insbesondere mit den Agenturen für Arbeit, den Hauptzollämtern, den Rentenversicherungsträgern, den Krankenkassen als Einzugsstellen für die Sozialversicherungsbeiträge, den Trägern der gesetzlichen Unfallversicherung, den nach Landesrecht für die Verfolgung und Ahndung von Verstößen gegen das Gesetz zur Bekämpfung der Schwarzarbeit zuständigen Behörden, den Trägern der Sozialhilfe, den in § 71 des Aufenthaltsgesetzes genannten Behörden, den Finanzbehörden und der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen zusammen.
 
 (3a) Leitet die Generalzolldirektion im Rahmen ihrer Funktion als Verbindungsbüro im Sinne des Artikels 4 Absatz 1 der Richtlinie 96/71/EG in der Fassung vom 28. Juni 2018 ein über das Binnenmarkt-Informationssystem eingehendes Ersuchen, das die Mindestarbeitsbedingungen nach Artikel 3 Absatz 1 Buchstabe e der Richtlinie 96/71/EG in der Fassung vom 28. Juni 2018 betrifft, an die zuständigen Behörden weiter, so können diese die zur Beantwortung erforderlichen Informationen an die Generalzolldirektion zur Weiterleitung an die ersuchenden Behörden übermitteln.
 
@@ -378,6 +399,8 @@ Die Bundesregierung kann mit Zustimmung des Bundesrates allgemeine Verwaltungsvo
 
 4. das Bundesministerium für Arbeit und Soziales in allen Fragen des Arbeitsschutzes zu beraten.
 
+Das Arbeitsprogramm des Ausschusses für Sicherheit und Gesundheit bei der Arbeit wird mit dem Bundesministerium für Arbeit und Soziales abgestimmt. Der Ausschuss arbeitet eng mit den anderen Ausschüssen beim Bundesministerium für Arbeit und Soziales nach § 18 Absatz 2 Nummer 5 zusammen.
+
 (4) Das Bundesministerium für Arbeit und Soziales kann die vom Ausschuss für Sicherheit und Gesundheit bei der Arbeit ermittelten Regeln und Erkenntnisse im Gemeinsamen Ministerialblatt bekannt geben und die Empfehlungen veröffentlichen. Der Arbeitgeber hat die bekannt gegebenen Regeln und Erkenntnisse zu berücksichtigen. Bei Einhaltung dieser Regeln und bei Beachtung dieser Erkenntnisse ist davon auszugehen, dass die in diesem Gesetz gestellten Anforderungen erfüllt sind, soweit diese von der betreffenden Regel abgedeckt sind. Die Anforderungen aus Rechtsverordnungen nach § 18 und dazu bekannt gegebene Regeln und Erkenntnisse bleiben unberührt.
 
 (5) Die Bundesministerien sowie die obersten Landesbehörden können zu den Sitzungen des Ausschusses für Sicherheit und Gesundheit bei der Arbeit Vertreterinnen oder Vertreter entsenden. Auf Verlangen ist ihnen in der Sitzung das Wort zu erteilen.
@@ -390,7 +413,11 @@ Die Bundesregierung kann mit Zustimmung des Bundesrates allgemeine Verwaltungsvo
 
 1. einer Rechtsverordnung nach § 18 Abs. 1 oder § 19 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
-2. a)als Arbeitgeber oder als verantwortliche Person einer vollziehbaren Anordnung nach § 22 Abs. 3 oderb)als Beschäftigter einer vollziehbaren Anordnung nach § 22 Abs. 3 Satz 1 Nr. 1 als Arbeitgeber oder als verantwortliche Person einer vollziehbaren Anordnung nach § 22 Abs. 3 oder als Beschäftigter einer vollziehbaren Anordnung nach § 22 Abs. 3 Satz 1 Nr. 1 zuwiderhandelt.
+2. a) als Arbeitgeber oder als verantwortliche Person einer vollziehbaren Anordnung nach § 22 Abs. 3 oder
+
+b) als Beschäftigter einer vollziehbaren Anordnung nach § 22 Abs. 3 Satz 1 Nr. 1
+
+zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1 und 2 Buchstabe b mit einer Geldbuße bis zu fünftausend Euro, in den Fällen des Absatzes 1 Nr. 2 Buchstabe a mit einer Geldbuße bis zu dreißigtausend Euro geahndet werden.
 

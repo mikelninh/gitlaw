@@ -3,6 +3,7 @@
 **Abkürzung:** EMASPrivilegV
 **Ausfertigungsdatum:** 2002-06-24
 **Stand:** Zuletzt geändert durch Art. 3 Abs. 2 V v. 6.7.2021 I 2514
+**Hinweis:** Änderung durch Art. 6 V v. 19.11.2026 I Nr. 352 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -38,6 +39,8 @@ Die zuständige Behörde soll bei EMAS-Anlagen Messungen nach § 28 Satz 1 Nr. 2
 
 4. Messungen nach § 8 Absatz 3 der Verordnung zur Begrenzung der Emissionen flüchtiger organischer Verbindungen beim Umfüllen oder Lagern von Ottokraftstoffen, Kraftstoffgemischen oder Rohbenzin vom 27. Mai 1998 (BGBl. I S. 1174), die zuletzt durch Artikel 7 der Verordnung vom 2. Mai 2013 (BGBl. I S. 1021) geändert worden ist, in der jeweils geltenden Fassung
 
+mit eigenem Personal durchzuführen, wenn der Betreiber, Immissionsschutzbeauftragte oder ein sonstiger geeigneter Betriebsangehöriger die hierfür erforderliche Fachkunde und Zuverlässigkeit besitzt und sichergestellt ist, dass geeignete Geräte und Einrichtungen eingesetzt werden.
+
 (2) Unter den gleichen Voraussetzungen soll die zuständige Behörde dem Betreiber einer EMAS-Anlage auf Antrag gestatten, für diese Anlage Funktionsprüfungen nach
 
 1. § 12 Absatz 7 Satz 2 der Verordnung zur Emissionsbegrenzung von leichtflüchtigen halogenierten organischen Verbindungen,
@@ -48,15 +51,15 @@ Die zuständige Behörde soll bei EMAS-Anlagen Messungen nach § 28 Satz 1 Nr. 2
 
 4. § 7 Absatz 3 der Verordnung über Anlagen zur Feuerbestattung vom 19. März 1997 (BGBl. I S. 545), die durch Artikel 11 des Gesetzes vom 3. Mai 2000 (BGBl. I S. 632) geändert worden ist, in der jeweils geltenden Fassung
 
+mit eigenem Personal durchzuführen. Satz 1 gilt nicht für die erstmalige Funktionsprüfung.
+
 ### § 6 — Sicherheitstechnische Prüfungen
 
 Die zuständige Behörde soll dem Betreiber einer EMAS-Anlage auf Antrag gestatten, sicherheitstechnische Prüfungen nach § 29a Abs. 2 Nr. 1 bis 4 des Bundes-Immissionsschutzgesetzes mit eigenem Personal durchzuführen, wenn die Belange der Anlagensicherheit Gegenstand des Audits und der Prüfung durch einen dafür fachkundigen Umweltgutachter gewesen sind und sichergestellt ist, dass der Betreiber, Störfallbeauftragte oder ein sonstiger geeigneter Betriebsangehöriger die hierfür erforderliche Fachkunde und Zuverlässigkeit besitzt und geeignete Geräte und Einrichtungen eingesetzt werden. Die Ergebnisse der Prüfungen sind der Behörde auf deren Verlangen vorzulegen.
 
 ### § 7 — Berichte
 
-(1) Betreiber von EMAS-Anlagen können der zuständigen Behörde anstelle einer Emissionserklärung gemäß der Verordnung über Emissionserklärungen eine vom Umweltgutachter validierte Umwelterklärung vorlegen, die den Anforderungen des § 27 Abs. 1 des Bundes-Immissionsschutzgesetzes sowie der Verordnung über Emissionserklärungen genügt. In der Umwelterklärung ist zu erklären, dass die Voraussetzungen nach Satz 1 eingehalten sind.
-
-(2) Der Betreiber einer EMAS-Anlage hat
+Der Betreiber einer EMAS-Anlage hat
 
 1. eine Durchschrift des Berichts nach § 12 Abs. 6 der Verordnung zur Emissionsbegrenzung von leichtflüchtigen halogenierten organischen Verbindungen in der jeweils geltenden Fassung,
 
@@ -65,6 +68,8 @@ Die zuständige Behörde soll dem Betreiber einer EMAS-Anlage auf Antrag gestatt
 3. eine Durchschrift des Berichts nach § 5 Absatz 5 Satz 3 der Verordnung zur Begrenzung der Kohlenwasserstoffemissionen bei der Betankung von Kraftfahrzeugen vom 7. Oktober 1992 (BGBl. I S. 1730) in der jeweils geltenden Fassung,
 
 4. die Bescheinigung und die Berichte nach § 7 Abs. 3 Satz 3, § 8 Abs. 2, § 10 Abs. 1 der Verordnung über Anlagen zur Feuerbestattung in der jeweils geltenden Fassung
+
+der zuständigen Behörde nur auf deren Verlangen vorzulegen; sind nach den Berichten die zu erfüllenden Anforderungen nicht eingehalten, so sind die Berichte unaufgefordert der zuständigen Behörde vorzulegen. Satz 1 gilt nicht für Anlagen, die dem Anwendungsbereich der Verordnung zur Emissionsbegrenzung von leichtflüchtigen halogenierten organischen Verbindungen unterliegen und der Genehmigung in einem Verfahren nach § 4 Abs. 1 des Bundes-Immissionsschutzgesetzes unter Einbeziehung der Öffentlichkeit bedürfen.
 
 ### § 8 — Verlängerung von Messintervallen
 

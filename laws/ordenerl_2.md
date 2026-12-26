@@ -1,5 +1,4 @@
-# Zweiter Erlaß über die Genehmigung der Stiftung und Verleihung von Orden
-und Ehrenzeichen
+# Zweiter Erlaß über die Genehmigung der Stiftung und Verleihung von Orden und Ehrenzeichen
 
 **Abkürzung:** OrdenErl 2
 **Ausfertigungsdatum:** 1959-06-15
@@ -33,3 +32,5 @@ Die Stiftungsbestimmungen und die Verleihungsbedingungen sowie die Abbildungen u
 Jede Änderung der Stiftungsbestimmungen und der Verleihungsbedingungen der nach Artikel 1 genehmigten Ehrenzeichen und jede Änderung ihrer Form und ihrer Benennung bedarf meiner Genehmigung.
 
 ### Schlußformel
+
+Der Bundespräsident Der Bundesminister des Innern

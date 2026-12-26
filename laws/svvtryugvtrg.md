@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 10. März 1956 zwischen der Bundesrepublik
-Deutschland und der Föderativen Volksrepublik Jugoslawien über die Regelung
-gewisser Forderungen aus der Sozialversicherung
+# Gesetz zu dem Vertrag vom 10. März 1956 zwischen der Bundesrepublik Deutschland und der Föderativen Volksrepublik Jugoslawien über die Regelung gewisser Forderungen aus der Sozialversicherung
 
 **Abkürzung:** SVVtrYUGVtrG
 **Ausfertigungsdatum:** 1958-06-25
@@ -54,15 +52,15 @@ Aufwendungen, die nicht nach Artikel 8 vom Bund getragen werden, sind von den ve
 
 Die Bundesregierung kann durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1.
+1. in den Fällen, in denen die Versicherungspflicht über das Bundesrecht hinausging oder in denen die Beitragsberechnung, insbesondere in der freiwilligen Versicherung, abweichend vom Bundesrecht geregelt war, und für sonstige besondere Fälle zur Vermeidung von Härten Näheres über die Anrechnung der in Artikel 1 Abs. 1 Buchstabe a des Vertrags bezeichneten Versicherungszeiten bestimmen. In derselben Weise können auch bestimmte Beitragsklassen für die Rentenberechnung auf Grund der anzurechnenden Versicherungszeiten festgelegt werden;
 
-2.
+2. die Steigerungsbeträge für solche nach Artikel 5 dieses Gesetzes anzurechnende Versicherungszeiten feststellen,
 
-a)
+a) bei denen das zu berücksichtigende Entgelt oder die Höhe des Beitrags nicht feststeht oder
 
-b)
+b) die nicht nachweisbar sind, aber durch Arbeitsbescheinigungen oder sonstige als zuverlässig zu erachtende Unterlagen glaubhaft gemacht werden;
 
-3.
+3. bestimmen, welche Zeiten als Beitrags- und Ersatzzeiten der jugoslawischen gesetzlichen Rentenversicherung anzusehen sind.
 
 ### Art 11
 

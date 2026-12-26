@@ -3,6 +3,7 @@
 **Abkürzung:** PPBV
 **Ausfertigungsdatum:** 2024-06-12
 **Stand:** Geändert durch Art. 5b G v. 5.12.2024 I Nr. 400
+**Status:** Seit 2026-07-30 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

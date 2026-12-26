@@ -2,14 +2,42 @@
 
 **Abkürzung:** SGG
 **Ausfertigungsdatum:** 1953-09-03
-**Stand:** Neugefasst durch Bek. v. 23.9.1975 I 2535;
+**Stand:** zuletzt geändert durch Art. 12 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Neugefasst durch Bek. v. 23.9.1975 I 2535;; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Gerichtsbarkeit und
-Richteramt
+| Erster Teil |  |  |  |
+| --- | --- | --- | --- |
+| Gerichtsverfassung |  |  |  |
+|  | Erster Abschnitt | Gerichtsbarkeit und Richteramt | §§ 1 bis 6 |
+|  | Zweiter Abschnitt | Sozialgerichte | §§ 7 bis 27 |
+|  | Dritter Abschnitt | Landessozialgerichte | §§ 28 bis 35 |
+|  | Vierter Abschnitt | Bundessozialgericht | §§ 38 bis 50 |
+|  | Fünfter Abschnitt | Rechtsweg und Zuständigkeit | §§ 51 bis 59 |
+| Zweiter Teil |  |  |  |
+| Verfahren |  |  |  |
+|  | Erster Abschnitt | Gemeinsame Verfahrensvorschriften |  |
+|  | Erster Unterabschnitt | Allgemeine Vorschriften | §§ 60 bis 75 |
+|  | Zweiter Unterabschnitt | Beweissicherungsverfahren | § 76 |
+|  | Dritter Unterabschnitt | Vorverfahren und einstweiliger Rechtsschutz | §§ 77 bis 86b |
+|  | Vierter Unterabschnitt | Verfahren im ersten Rechtszug . | §§ 87 bis 122 |
+|  | Fünfter Unterabschnitt | Urteile und Beschlüsse | §§ 123 bis 142 |
+|  | Sechster Unterabschnitt | (weggefallen) |  |
+|  | Zweiter Abschnitt | Rechtsmittel |  |
+|  | Erster Unterabschnitt | Berufung | §§ 143 bis 159 |
+|  | Zweiter Unterabschnitt | Revision | §§ 160 bis 171 |
+|  | Dritter Unterabschnitt | Beschwerde, Erinnerung, Anhörungsrüge | §§ 172 bis 178a |
+|  | Dritter Abschnitt | Wiederaufnahme des Verfahrens und besondere Verfahrensvorschriften | §§ 179 bis 182a |
+|  | Vierter Abschnitt | Kosten und Vollstreckung |  |
+|  | Erster Unterabschnitt | Kosten | §§ 183 bis 197b |
+|  | Zweiter Unterabschnitt | Vollstreckung | §§ 198 bis 201 |
+| Dritter Teil |  |  |  |
+| Übergangs- und Schlussvorschriften | §§ 202 bis 219 |  |  |
+
+## Erster Abschnitt: Gerichtsbarkeit und Richteramt
 
 ### § 1
 
@@ -149,6 +177,8 @@ Die Sozialgerichte entscheiden, soweit durch Gesetz nichts anderes bestimmt ist,
 
 5. Mitglieder und Angestellte von Vereinigungen von Arbeitgebern sowie Vorstandsmitglieder und Angestellte von Zusammenschlüssen solcher Vereinigungen, wenn diese Personen kraft Satzung oder Vollmacht zur Vertretung befugt sind.
 
+Ehrenamtlicher Richter aus den Kreisen der Arbeitgeber kann auch sein, wer in einem Zeitraum bis zu einem Jahr vor seiner Berufung die Voraussetzungen des Satzes 1 erfüllt hat und zum Zeitpunkt der Berufung weder eine Rente aus eigener Versicherung bezieht noch Versicherter ist, es sei denn, er steht oder stand in einem Beschäftigungsverhältnis nach Satz 1 Nummer 3, 4 oder 5.
+
 (5) Bei Sozialgerichten, in deren Bezirk wesentliche Teile der Bevölkerung in der Seeschiffahrt beschäftigt sind, können ehrenamtliche Richter aus dem Kreis der Versicherten auch befahrene Schiffahrtskundige sein, die nicht Reeder, Reedereileiter (Korrespondentreeder, §§ 492 bis 499 des Handelsgesetzbuchs in der bis zum 24. April 2013 geltenden Fassung) oder Bevollmächtigte sind.
 
 (6) Die ehrenamtlichen Richter sollen im Bezirk des Sozialgerichts wohnen oder ihren Betriebssitz haben oder beschäftigt sein.
@@ -162,6 +192,8 @@ Die Sozialgerichte entscheiden, soweit durch Gesetz nichts anderes bestimmt ist,
 2. wer wegen einer Tat angeklagt ist, die den Verlust der Fähigkeit zur Bekleidung öffentlicher Ämter zur Folge haben kann,
 
 3. wer das Wahlrecht zum Deutschen Bundestag nicht besitzt.
+
+Personen, die in Vermögensverfall geraten sind, sollen nicht zu ehrenamtlichen Richtern berufen werden.
 
 (2) Mitglieder der Vorstände von Trägern und Verbänden der Sozialversicherung, der Kassenärztlichen (Kassenzahnärztlichen) Vereinigungen und der Bundesagentur für Arbeit können nicht ehrenamtliche Richter sein. Davon unberührt bleibt die Regelung in Absatz 4.
 
@@ -263,9 +295,7 @@ Der Vorsitzende kann gegen einen ehrenamtlichen Richter, der sich der Erfüllung
 
 3. Streitigkeiten betreffend den Ausgleich unter den gewerblichen Berufsgenossenschaften nach dem Siebten Buch Sozialgesetzbuch,
 
-4. Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 172a des Fünften Buches Sozialgesetzbuch betreffen,
-
-5. Streitigkeiten betreffend die Veröffentlichung des Transparenzverzeichnisses nach § 135d des Fünften Buches Sozialgesetzbuch.
+4. Streitigkeiten über Entscheidungen des Bundeskartellamts, die die freiwillige Vereinigung von Krankenkassen nach § 172a des Fünften Buches Sozialgesetzbuch betreffen.
 
 (4) Das Landessozialgericht Berlin-Brandenburg entscheidet im ersten Rechtszug über
 
@@ -275,7 +305,9 @@ Der Vorsitzende kann gegen einen ehrenamtlichen Richter, der sich der Erfüllung
 
 3. Klagen gegen Entscheidungen und Richtlinien des Gemeinsamen Bundesausschusses (§§ 91, 92 des Fünften Buches Sozialgesetzbuch), Klagen in Aufsichtsangelegenheiten gegenüber dem Gemeinsamen Bundesausschuss, Klagen gegen die Festsetzung von Festbeträgen durch die Spitzenverbände der Krankenkassen oder den Spitzenverband Bund der Krankenkassen, Klagen gegen Entscheidungen der Schiedsstellen nach den §§ 125, 129, 130b, 131, 134, 134a des Fünften Buches Sozialgesetzbuch und der Schlichtungsstelle nach § 319 des Fünften Buches Sozialgesetzbuch sowie Klagen gegen Entscheidungen des Schlichtungsausschusses Bund nach § 19 des Krankenhausfinanzierungsgesetzes in der Fassung der Bekanntmachung vom 10. April 1991 (BGBl. I S. 886), das zuletzt durch Artikel 3 des Gesetzes vom 14. Dezember 2019 (BGBl. I S. 2789) geändert worden ist,
 
-4. Klagen gegen Entscheidungen des Qualitätsausschusses nach § 113b Absatz 1 des Elften Buches Sozialgesetzbuch sowie des erweiterten Qualitätsausschusses nach § 113b Absatz 3 des Elften Buches Sozialgesetzbuch und gegen Entscheidungen des Bundesministeriums für Gesundheit nach § 113b Absatz 9 des Elften Buches Sozialgesetzbuch gegenüber dem Qualitätsausschuss und dem erweiterten Qualitätsausschuss sowie über Klagen, welche die Mitwirkung an den Richtlinien des Medizinischen Dienstes Bund betreffen (§ 17 Absatz 1 und 1c, § 112a Absatz 2, § 114a Absatz 7 und § 114c Absatz 1 des Elften Buches Sozialgesetzbuch).
+4. Klagen gegen Entscheidungen des Qualitätsausschusses nach § 113b Absatz 1 des Elften Buches Sozialgesetzbuch sowie des erweiterten Qualitätsausschusses nach § 113b Absatz 3 des Elften Buches Sozialgesetzbuch und gegen Entscheidungen des Bundesministeriums für Gesundheit nach § 113b Absatz 9 des Elften Buches Sozialgesetzbuch gegenüber dem Qualitätsausschuss und dem erweiterten Qualitätsausschuss sowie über Klagen, welche die Mitwirkung an den Richtlinien des Medizinischen Dienstes Bund betreffen (§ 17 Absatz 1 und 1c, § 112a Absatz 2, § 114a Absatz 7 und § 114c Absatz 1 des Elften Buches Sozialgesetzbuch),
+
+5. Streitigkeiten betreffend die Veröffentlichung des Transparenzverzeichnisses nach § 135d des Fünften Buches Sozialgesetzbuch.
 
 (5) (weggefallen)
 
@@ -459,6 +491,8 @@ Der Geschäftsgang wird durch eine Geschäftsordnung geregelt, die das Präsidiu
 
 4. die Feststellung der Nichtigkeit eines Verwaltungsakts,
 
+wenn der Kläger ein berechtigtes Interesse an der baldigen Feststellung hat.
+
 (2) Unter Absatz 1 Nr. 1 fällt auch die Feststellung, in welchem Umfang Beiträge zu berechnen oder anzurechnen sind.
 
 (3) Mit Klagen, die sich gegen Verwaltungsakte der Deutschen Rentenversicherung Bund nach § 7a des Vierten Buches Sozialgesetzbuch richten, kann die Feststellung begehrt werden, ob eine Erwerbstätigkeit als Beschäftigung oder selbständige Tätigkeit ausgeübt wird.
@@ -597,6 +631,8 @@ Auf Antrag kann der Vorsitzende richterliche Fristen abkürzen oder verlängern.
 
 5. sonstige bundeseinheitliche Übermittlungswege, die durch Rechtsverordnung der Bundesregierung mit Zustimmung des Bundesrates festgelegt werden, bei denen die Authentizität und Integrität der Daten sowie die Barrierefreiheit gewährleistet sind.
 
+Das Nähere zu den Übermittlungswegen gemäß Satz 1 Nummer 2 bis 4 regelt die Rechtsverordnung nach Absatz 2 Satz 2.
+
 (5) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung des Gerichts gespeichert ist. Dem Absender ist eine automatisierte Bestätigung über den Zeitpunkt des Eingangs zu erteilen. Die Vorschriften dieses Gesetzes über die Beifügung von Abschriften für die übrigen Beteiligten finden keine Anwendung.
 
 (6) Ist ein elektronisches Dokument für das Gericht zur Bearbeitung nicht geeignet, ist dies dem Absender unter Hinweis auf die Unwirksamkeit des Eingangs unverzüglich mitzuteilen. Das Dokument gilt als zum Zeitpunkt der früheren Einreichung eingegangen, sofern der Absender es unverzüglich in einer für das Gericht zur Bearbeitung geeigneten Form nachreicht und glaubhaft macht, dass es mit dem zuerst eingereichten Dokument inhaltlich übereinstimmt.
@@ -657,6 +693,8 @@ Vorbereitende Schriftsätze und deren Anlagen sowie schriftlich einzureichende A
 
 ### § 69
 
+Beteiligte am Verfahren sind 1. der Kläger, 2. der Beklagte, 3. der Beigeladene.
+
 ### § 70
 
 Fähig, am Verfahren beteiligt zu sein, sind
@@ -714,6 +752,8 @@ Fähig, am Verfahren beteiligt zu sein, sind
 8. Vereinigungen, deren satzungsgemäße Aufgaben die gemeinschaftliche Interessenvertretung, die Beratung und Vertretung der Leistungsempfänger nach dem Sozialen Entschädigungsrecht, dem Soldatenentschädigungsrecht oder der Menschen mit Behinderungen wesentlich umfassen und die unter Berücksichtigung von Art und Umfang ihrer Tätigkeit sowie ihres Mitgliederkreises die Gewähr für eine sachkundige Prozessvertretung bieten, für ihre Mitglieder,
 
 9. juristische Personen, deren Anteile sämtlich im wirtschaftlichen Eigentum einer der in den Nummern 5 bis 8 bezeichneten Organisationen stehen, wenn die juristische Person ausschließlich die Rechtsberatung und Prozessvertretung dieser Organisation und ihrer Mitglieder oder anderer Verbände oder Zusammenschlüsse mit vergleichbarer Ausrichtung und deren Mitglieder entsprechend deren Satzung durchführt, und wenn die Organisation für die Tätigkeit der Bevollmächtigten haftet.
+
+Bevollmächtigte, die keine natürlichen Personen sind, handeln durch ihre Organe und mit der Prozessvertretung beauftragten Vertreter. § 157 der Zivilprozessordnung gilt entsprechend.
 
 (3) Das Gericht weist Bevollmächtigte, die nicht nach Maßgabe des Absatzes 2 vertretungsbefugt sind, durch unanfechtbaren Beschluss zurück. Prozesshandlungen eines nicht vertretungsbefugten Bevollmächtigten und Zustellungen oder Mitteilungen an diesen Bevollmächtigten sind bis zu seiner Zurückweisung wirksam. Das Gericht kann den in Absatz 2 Satz 2 Nr. 1 und 2 bezeichneten Bevollmächtigten durch unanfechtbaren Beschluss die weitere Vertretung untersagen, wenn sie nicht in der Lage sind, das Sach- und Streitverhältnis sachgerecht darzustellen. Satz 3 gilt nicht für Beschäftigte eines Sozialleistungsträgers oder eines Spitzenverbandes der Sozialversicherung.
 
@@ -775,8 +815,7 @@ Die §§ 59 bis 65 der Zivilprozeßordnung über die Streitgenossenschaft und di
 
 (3) Für das Verfahren gelten die §§ 487, 490 bis 494 der Zivilprozeßordnung entsprechend.
 
-## Dritter Unterabschnitt: Vorverfahren
-und einstweiliger Rechtsschutz
+## Dritter Unterabschnitt: Vorverfahren und einstweiliger Rechtsschutz
 
 ### § 77
 
@@ -826,6 +865,8 @@ Für das Vorverfahren gilt § 25 Abs. 4 des Zehnten Buches Sozialgesetzbuch nich
 
 4. in Angelegenheiten der kommunalen Selbstverwaltung die Selbstverwaltungsbehörde, soweit nicht durch Gesetz anderes bestimmt wird.
 
+Abweichend von Satz 1 Nr. 1 ist in Angelegenheiten nach dem Zweiten Buch Sozialgesetzbuch und, soweit Landesrecht nichts Abweichendes vorsieht, in Angelegenheiten nach dem Vierten Kapitel des Zwölften Buches Sozialgesetzbuch der zuständige Träger, der den dem Widerspruch zugrunde liegenden Verwaltungsakt erlassen hat, auch für die Entscheidung über den Widerspruch zuständig; § 44b Abs. 1 Satz 3 des Zweiten Buches Sozialgesetzbuch bleibt unberührt. Vorschriften, nach denen im Vorverfahren Ausschüsse oder Beiräte an die Stelle einer Behörde treten, bleiben unberührt. Die Ausschüsse oder Beiräte können abweichend von Satz 1 Nr. 1 auch bei der Behörde gebildet werden, die den Verwaltungsakt erlassen hat.
+
 (3) Der Widerspruchsbescheid ist schriftlich zu erlassen, zu begründen und den Beteiligten bekanntzugeben. Nimmt die Behörde eine Zustellung vor, gelten die §§ 2 bis 10 des Verwaltungszustellungsgesetzes. § 5 Abs. 4 des Verwaltungszustellungsgesetzes und § 178 Abs. 1 Nr. 2 der Zivilprozessordnung sind auf die nach § 73 Abs. 2 Satz 2 Nr. 3 bis 9 als Bevollmächtigte zugelassenen Personen entsprechend anzuwenden. Die Beteiligten sind hierbei über die Zulässigkeit der Klage, die einzuhaltende Frist und den Sitz des zuständigen Gerichts zu belehren.
 
 (4) Über ruhend gestellte Widersprüche kann durch eine öffentlich bekannt gegebene Allgemeinverfügung entschieden werden, wenn die den angefochtenen Verwaltungsakten zugrunde liegende Gesetzeslage durch eine Entscheidung des Bundesverfassungsgerichts bestätigt wurde, Widerspruchsbescheide gegenüber einer Vielzahl von Widerspruchsführern zur gleichen Zeit ergehen müssen und durch sie die Rechtsstellung der Betroffenen ausschließlich nach einem für alle identischen Maßstab verändert wird. Die öffentliche Bekanntgabe erfolgt durch Veröffentlichung der Entscheidung über den Internetauftritt der Behörde, im Bundesanzeiger und in mindestens drei überregional erscheinenden Tageszeitungen. Auf die öffentliche Bekanntgabe, den Ort ihrer Bekanntgabe sowie die Klagefrist des § 87 Abs. 1 Satz 3 ist bereits in der Ruhensmitteilung hinzuweisen.
@@ -863,6 +904,8 @@ Wird während des Vorverfahrens der Verwaltungsakt abgeändert, so wird auch der
 2. in den Fällen, in denen Widerspruch oder Anfechtungsklage keine aufschiebende Wirkung haben, die aufschiebende Wirkung ganz oder teilweise anordnen,
 
 3. in den Fällen des § 86a Abs. 3 die sofortige Vollziehung ganz oder teilweise wiederherstellen.
+
+Ist der Verwaltungsakt im Zeitpunkt der Entscheidung schon vollzogen oder befolgt worden, kann das Gericht die Aufhebung der Vollziehung anordnen. Die Wiederherstellung der aufschiebenden Wirkung oder die Anordnung der sofortigen Vollziehung kann mit Auflagen versehen oder befristet werden. Das Gericht der Hauptsache kann auf Antrag die Maßnahmen jederzeit ändern oder aufheben.
 
 (2) Soweit ein Fall des Absatzes 1 nicht vorliegt, kann das Gericht der Hauptsache auf Antrag eine einstweilige Anordnung in Bezug auf den Streitgegenstand treffen, wenn die Gefahr besteht, dass durch eine Veränderung des bestehenden Zustands die Verwirklichung eines Rechts des Antragstellers vereitelt oder wesentlich erschwert werden könnte. Einstweilige Anordnungen sind auch zur Regelung eines vorläufigen Zustands in Bezug auf ein streitiges Rechtsverhältnis zulässig, wenn eine solche Regelung zur Abwendung wesentlicher Nachteile nötig erscheint. Das Gericht der Hauptsache ist das Gericht des ersten Rechtszugs und, wenn die Hauptsache im Berufungsverfahren anhängig ist, das Berufungsgericht. Die §§ 920, 921, 923, 926, 928, 929 Absatz 1 und 3, die §§ 930 bis 932, 938, 939 und 945 der Zivilprozessordnung gelten entsprechend.
 
@@ -1023,6 +1066,8 @@ Der Vorsitzende übermittelt eine Abschrift der Klage an die übrigen Beteiligte
 2. der Beteiligte die Verspätung nicht genügend entschuldigt und
 
 3. der Beteiligte über die Folgen einer Fristversäumung belehrt worden ist.
+
+Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 1 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Beteiligten zu ermitteln.
 
 ### § 107
 
@@ -1310,6 +1355,8 @@ Gegen die Urteile der Sozialgerichte findet die Berufung an das Landessozialgeri
 
 2. bei einer Erstattungsstreitigkeit zwischen juristischen Personen des öffentlichen Rechts oder Behörden 10.000 Euro
 
+nicht übersteigt. Das gilt nicht, wenn die Berufung wiederkehrende oder laufende Leistungen für mehr als ein Jahr betrifft.
+
 (2) Die Berufung ist zuzulassen, wenn
 
 1. die Rechtssache grundsätzliche Bedeutung hat,
@@ -1383,6 +1430,8 @@ Gegen die Urteile der Sozialgerichte findet die Berufung an das Landessozialgeri
 4. über den Streitwert;
 
 5. über Kosten.
+
+In dringenden Fällen entscheidet der Vorsitzende auch über den Antrag nach § 86b Abs. 1 oder 2.
 
 (3) Im Einverständnis der Beteiligten kann der Vorsitzende auch sonst anstelle des Senats entscheiden.
 
@@ -1514,8 +1563,7 @@ Eine Abschrift des Urteils ist den ehrenamtlichen Richtern, die bei der Entschei
 
 Wird während des Revisionsverfahrens der angefochtene Verwaltungsakt durch einen neuen abgeändert oder ersetzt, so gilt der neue Verwaltungsakt als mit der Klage beim Sozialgericht angefochten, es sei denn, daß der Kläger durch den neuen Verwaltungsakt klaglos gestellt oder dem Klagebegehren durch die Entscheidung des Revisionsgerichts zum ersten Verwaltungsakt in vollem Umfang genügt wird.
 
-## Dritter Unterabschnitt: Beschwerde, Erinnerung,
-Anhörungsrüge
+## Dritter Unterabschnitt: Beschwerde, Erinnerung, Anhörungsrüge
 
 ### § 172
 
@@ -1527,7 +1575,13 @@ Anhörungsrüge
 
 1. in Verfahren des einstweiligen Rechtsschutzes, wenn in der Hauptsache die Berufung der Zulassung bedürfte,
 
-2. gegen die Ablehnung von Prozesskostenhilfe, wenn a)das Gericht die persönlichen oder wirtschaftlichen Voraussetzungen für die Prozesskostenhilfe verneint,b)in der Hauptsache die Berufung der Zulassung bedürfte oderc)das Gericht in der Sache durch Beschluss entscheidet, gegen den die Beschwerde ausgeschlossen ist, das Gericht die persönlichen oder wirtschaftlichen Voraussetzungen für die Prozesskostenhilfe verneint, in der Hauptsache die Berufung der Zulassung bedürfte oder das Gericht in der Sache durch Beschluss entscheidet, gegen den die Beschwerde ausgeschlossen ist,
+2. gegen die Ablehnung von Prozesskostenhilfe, wenn
+
+a) das Gericht die persönlichen oder wirtschaftlichen Voraussetzungen für die Prozesskostenhilfe verneint,
+
+b) in der Hauptsache die Berufung der Zulassung bedürfte oder
+
+c) das Gericht in der Sache durch Beschluss entscheidet, gegen den die Beschwerde ausgeschlossen ist,
 
 3. gegen Kostengrundentscheidungen nach § 193,
 
@@ -1565,6 +1619,8 @@ Gegen die Entscheidungen des ersuchten oder beauftragten Richters oder des Urkun
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
 
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
+
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tage nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich oder zu Protokoll des Urkundsbeamten der Geschäftsstelle bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge muss die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nr. 2 genannten Voraussetzungen darlegen.
 
 (3) Den übrigen Beteiligten ist, soweit erforderlich, Gelegenheit zur Stellungnahme zu geben.
@@ -1575,8 +1631,7 @@ Gegen die Entscheidungen des ersuchten oder beauftragten Richters oder des Urkun
 
 (6) § 175 Satz 3 ist entsprechend anzuwenden.
 
-## Dritter Abschnitt: Wiederaufnahme des
-Verfahrens und besondere Verfahrensvorschriften
+## Dritter Abschnitt: Wiederaufnahme des Verfahrens und besondere Verfahrensvorschriften
 
 ### § 179
 
@@ -1630,6 +1685,15 @@ Das Verfahren vor den Gerichten der Sozialgerichtsbarkeit ist für Versicherte, 
 
 (1) Kläger und Beklagte, die nicht zu den in § 183 genannten Personen gehören, haben für jede Streitsache eine Gebühr zu entrichten. Die Gebühr entsteht, sobald die Streitsache rechtshängig geworden ist; sie ist für jeden Rechtszug zu zahlen. Soweit wegen derselben Streitsache ein Mahnverfahren (§ 182a) vorausgegangen ist, wird die Gebühr für das Verfahren über den Antrag auf Erlass eines Mahnbescheids nach dem Gerichtskostengesetz angerechnet.
 
+(2) Die Höhe der Gebühr wird für das Verfahren
+
+| vor den Sozialgerichten auf | 150 Euro, |
+| --- | --- |
+| vor den Landessozialgerichten auf | 225 Euro, |
+| vor dem Bundessozialgericht auf | 300 Euro |
+
+festgesetzt.
+
 (3) § 2 des Gerichtskostengesetzes gilt entsprechend.
 
 ### § 185
@@ -1670,6 +1734,8 @@ Ist das persönliche Erscheinen eines Beteiligten angeordnet worden, so werden i
 
 2. der Beteiligte den Rechtsstreit fortführt, obwohl ihm vom Vorsitzenden die Missbräuchlichkeit der Rechtsverfolgung oder -verteidigung dargelegt worden und er auf die Möglichkeit der Kostenauferlegung bei Fortführung des Rechtsstreites hingewiesen worden ist.
 
+Dem Beteiligten steht gleich sein Vertreter oder Bevollmächtigter. Als verursachter Kostenbetrag gilt dabei mindestens der Betrag nach § 184 Abs. 2 für die jeweilige Instanz.
+
 (2) (weggefallen)
 
 (3) Die Entscheidung nach Absatz 1 wird in ihrem Bestand nicht durch die Rücknahme der Klage berührt. Sie kann nur durch eine zu begründende Kostenentscheidung im Rechtsmittelverfahren aufgehoben werden.
@@ -1706,7 +1772,7 @@ Wird der Rechtsstreit durch gerichtlichen Vergleich erledigt und haben die Betei
 
 ### § 197a
 
-(1) Gehört in einem Rechtszug weder der Kläger noch der Beklagte zu den in § 183 genannten Personen oder handelt es sich um ein Verfahren wegen eines überlangen Gerichtsverfahrens (§ 202 Satz 2), werden Kosten nach den Vorschriften des Gerichtskostengesetzes erhoben; die §§ 184 bis 195 finden keine Anwendung; die §§ 154 bis 162 der Verwaltungsgerichtsordnung sind entsprechend anzuwenden. Wird die Klage zurückgenommen, findet § 161 Abs. 2 der Verwaltungsgerichtsordnung keine Anwendung.
+(1) Gehört in einem Rechtszug weder der Kläger noch der Beklagte zu den in § 183 genannten Personen oder handelt es sich um ein Verfahren wegen eines überlangen Gerichtsverfahrens (§ 202 Satz 2), werden Kosten nach den Vorschriften des Gerichtskostengesetzes erhoben; die §§ 184 bis 195 finden keine Anwendung; die §§ 154 bis 162 der Verwaltungsgerichtsordnung sind entsprechend anzuwenden. Wird die Klage zurückgenommen, findet § 161 Abs. 2 der Verwaltungsgerichtsordnung keine Anwendung. § 163 der Verwaltungsgerichtsordnung ist mit der Maßgabe entsprechend anzuwenden, dass § 138 Satz 2 bis 5 an die Stelle von § 118 Absatz 2 der Verwaltungsgerichtsordnung und § 197 Absatz 2 an die Stelle von § 165 der Verwaltungsgerichtsordnung tritt.
 
 (2) Dem Beigeladenen werden die Kosten außer in den Fällen des § 154 Abs. 3 der Verwaltungsgerichtsordnung auch auferlegt, soweit er verurteilt wird (§ 75 Abs. 5). Ist eine der in § 183 genannten Personen beigeladen, können dieser Kosten nur unter den Voraussetzungen von § 192 auferlegt werden. Aufwendungen des Beigeladenen werden unter den Voraussetzungen des § 191 vergütet; sie gehören nicht zu den Gerichtskosten.
 
@@ -1725,6 +1791,8 @@ Für Ansprüche, die beim Bundessozialgericht entstehen, gelten das Justizverwal
 (2) Die Vorschriften über die vorläufige Vollstreckbarkeit sind nicht anzuwenden.
 
 (3) An die Stelle der sofortigen Beschwerde tritt die Beschwerde (§§ 172 bis 177).
+
+(4) Die §§ 752a und 753a der Zivilprozessordnung sind mit der Maßgabe anzuwenden, dass an die Stelle der in § 79 Absatz 2 Satz 1 und 2 Nummer 3 und 4 der Zivilprozessordnung Genannten die in § 73 Absatz 2 Satz 1 genannten Rechtsanwälte und die in § 73 Absatz 2 Satz 2 Nummer 3 und 4 Genannten treten.
 
 ### § 199
 
@@ -1810,7 +1878,7 @@ Verfahren in Streitigkeiten über Entscheidungen von Vergabekammern, die Rechtsb
 
 ### § 211
 
-(1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 65a bis 65d in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 65a bis 65d in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+(1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 65a bis 65d in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 65a bis 65d in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 65a bis 65d in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
 (2) Die Bundesregierung und die Landesregierungen können jeweils für ihren Bereich durch Rechtsverordnung bestimmen, dass Akten abweichend von § 65b Absatz 1 Satz 1 und Absatz 2 Satz 1 bis einschließlich 31. Dezember 2026 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates. Die Bundesregierung kann die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Bundesministerien übertragen. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die für die Sozialgerichtsbarkeit zuständigen obersten Landesbehörden übertragen.
 

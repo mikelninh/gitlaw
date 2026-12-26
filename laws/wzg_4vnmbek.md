@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Prüf- und Gewährzeichen der Sozialistischen Republik Vietnam
+
+(Inhalt: Nicht darstellbare Muster,
+
+Fundstelle: BGBl. I 1985, 1265)

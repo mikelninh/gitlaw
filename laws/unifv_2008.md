@@ -22,25 +22,25 @@ Uniform ist die Uniform der Soldatinnen und Soldaten der Bundeswehr mit den Abze
 
 Das Tragen der Uniform kann genehmigt werden für
 
-1.
+1. festliche Familienereignisse, wie Hochzeiten, Taufen oder Anlässe ähnlicher Bedeutung,
 
-2.
+2. Bestattungen von Angehörigen, Kameradinnen und Kameraden,
 
-3.
+3. festliche Veranstaltungen und öffentliche Gedenkfeiern des Bundes, der Länder und Gemeinden und anderer Körperschaften des öffentlichen Rechts,
 
-4.
+4. Veranstaltungen von Soldatinnen-, Soldaten-, Reservistinnen- und Reservistenvereinigungen, zu denen kein Kontaktverbot der Bundeswehr besteht,
 
-5.
+5. andere repräsentative oder im Interesse der Bundeswehr besonders förderungswürdige Veranstaltungen sowie
 
-6.
+6. Reisen zu dienstlichen Veranstaltungen nach § 81 des Soldatengesetzes einschließlich der Rückreisen.
 
 ### § 4 — Ausschlusstatbestände
 
 Eine Genehmigung darf nicht erteilt werden für
 
-1.
+1. Veranstaltungen, an denen die frühere Soldatin oder der frühere Soldat beruflich oder ehrenamtlich teilnimmt, mit Ausnahme der Veranstaltungen nach § 3 Nr. 4 sowie
 
-2.
+2. Anlässe, bei denen auch Soldatinnen und Soldaten der Bundeswehr die Uniform nicht tragen dürfen.
 
 ### § 5 — Antrag, Zuständigkeiten
 
@@ -50,11 +50,11 @@ Eine Genehmigung darf nicht erteilt werden für
 
 (3) Das Streitkräfteamt entscheidet,
 
-1.
+1. soweit eine Zuständigkeit nach Absatz 2 nicht gegeben ist,
 
-2.
+2. wenn die Uniform im Einzelfall im Ausland getragen werden soll und
 
-3.
+3. wenn in den Fällen des Absatzes 2 Satz 2 Anträge von Generalen und Admiralen gestellt werden.
 
 (4) In den Fällen des § 3 Nr. 6 entscheidet die für die Zuziehung im Einzelfall zuständige Stelle.
 

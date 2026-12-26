@@ -3,6 +3,7 @@
 **Abkürzung:** GntZollDVDV 2023
 **Ausfertigungsdatum:** 2023-10-19
 **Stand:** Geändert durch Art. 2 Abs. 33 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-8-5-7 v. 2.6.2016 I 1322 (GntZollDVDV)
 
 ---
 
@@ -260,6 +261,8 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn in den Simulations
 
 2. die Auswahlkommission festgestellt hat, dass sie von der Eignung der Bewerberin oder des Bewerbers überzeugt ist.
 
+Die Gesamtmindestpunktzahl ermittelt sich aus der Summe der Mindestpunktzahlen für das Bestehen des schriftlichen Teils des Auswahlverfahrens multipliziert mit 20 Prozent und der Summe der Mindestpunktzahlen für das Bestehen des mündlichen Teils des Auswahlverfahrens multipliziert mit 80 Prozent.
+
 (2) Wer nach Absatz 1 nicht in die Rangfolge aufgenommen wird, hat erfolglos am Auswahlverfahren teilgenommen.
 
 ### § 23 — Täuschung
@@ -307,6 +310,33 @@ Das Studium vermittelt rechtswissenschaftliche, ökonomische und verwaltungspsyc
 ### § 27 — Studienstruktur
 
 (1) Die Studieninhalte werden in thematisch und zeitlich abgegrenzten Modulen vermittelt. Die Module können interdisziplinär ausgestaltet sein.
+
+(2) Das Studium gliedert sich in folgende Abschnitte und Module:
+
+|  | Semester | Studienabschnitt | Modulnummer | Modultitel |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 1. und 2. Semester | Fachstudien | Modul 1 | Rechtswissenschaftliche Grundlagen I |
+| 2 | Modul 2 | Rechtswissenschaftliche Grundlagen II |  |  |
+| 3 | Modul 3 | Betriebswirtschaftliche Grundlagen |  |  |
+| 4 | Modul 4 | Volks- und finanzwirtschaftliche Grundlagen |  |  |
+| 5 | Modul 5 | Verwaltungspsychologische Grundlagen |  |  |
+| 6 | Modul 6 | Zoll I |  |  |
+| 7 | Modul 7 | Steuern I |  |  |
+| 8 | Modul 8 | Arbeit I |  |  |
+| 9 | Modul 9 | BWL und Digitale Verwaltung I |  |  |
+| 10 | 3. und 4. Semester | Praxisintegrierende Fachstudien | Modul 10 | Zoll II |
+| 11 | Modul 11 | Steuern II |  |  |
+| 12 | Modul 12 | Arbeit II |  |  |
+| 13 | Modul 13 | BWL, Digitale Verwaltung und Verwaltungspsychologie II |  |  |
+| 14 | 5. Semester | Fachstudien | Modul 14 | Zoll III |
+| 15 | Modul 15 | Steuern III |  |  |
+| 16 | Modul 16 | Arbeit III |  |  |
+| 17 | Modul 17 | Digitale Verwaltung und Verwaltungspsychologie III |  |  |
+| 18 | Modul 18 | Wahlpflichtmodul 1 |  |  |
+| 19 | Modul 19 | Wahlpflichtmodul 2 |  |  |
+| 20 | 6. Semester | Bachelorarbeit | Modul 20 | Bachelorarbeit |
+| 21 | Wahlpflichtpraktikum | Modul 21 | Wahlpflichtpraktikum |  |
 
 ### § 28 — Modulhandbuch
 
@@ -436,11 +466,59 @@ Prüfungen können aus mehreren Teilprüfungen bestehen. Jede Teilprüfung ist z
 
 ### § 40 — Bewertung der Prüfungsleistungen
 
+(1) Die Prüfungsleistungen werden, soweit sich aus § 41 nichts anderes ergibt, wie folgt bewertet:
+
+|  | Note | Beschreibung | numerischer Notenwert |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht | 1,0 und 1,3 |
+| 2 | gut | eine Leistung, die den Anforderungen voll entspricht | 1,7 und 2,0 und 2,3 |
+| 3 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht | 2,7 und 3,0 und 3,3 |
+| 4 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht | 3,7 und 4,0 |
+| 5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können | 5,0 |
+| 6 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können | 6,0 |
+
+(2) Als Bewertungshilfsgröße können Bewertungspunkte verwendet werden. Die Zuordnung von Bewertungspunkten zu dem numerischen Notenwert wird wie folgt bestimmt:
+
+|  | Bewertungspunkte (Prozentanteile) | numerischer Notenwert | Note |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | ab 95 | 1,0 | sehr gut |
+| 2 | ab 90 | 1,3 |  |
+| 3 | ab 85 | 1,7 | gut |
+| 4 | ab 80 | 2,0 |  |
+| 5 | ab 75 | 2,3 |  |
+| 6 | ab 70 | 2,7 | befriedigend |
+| 7 | ab 65 | 3,0 |  |
+| 8 | ab 60 | 3,3 |  |
+| 9 | ab 55 | 3,7 | ausreichend |
+| 10 | ab 50 | 4,0 |  |
+| 11 | ab 25 | 5,0 | mangelhaft |
+| 12 | unter 25 | 6,0 | unbefriedigend |
+
 (3) Mit dem numerischen Notenwert 4,0 darf eine Prüfungsleistung erst bewertet werden, wenn die Anforderungen mindestens zur Hälfte erfüllt worden sind.
 
 (4) Besteht eine Prüfung aus mehreren Teilprüfungen, wird der numerische Notenwert für die Bewertung der Prüfung aus dem gewichteten arithmetischen Mittel der numerischen Notenwerte der Bewertungen der einzelnen Teilprüfungen errechnet. Die einzelnen Teilprüfungen sind dabei entsprechend den ausgewiesenen Prozentsätzen zu gewichten.
 
 (5) Wird eine Prüfungsleistung von mehreren Prüfenden bewertet, wird das arithmetische Mittel der von diesen Prüfenden vergebenen numerischen Notenwerte gebildet.
+
+(6) Bei der Berechnung des gewichteten arithmetischen Mittels und des arithmetischen Mittels wird nur die erste Dezimalstelle hinter dem Komma ohne Rundung berücksichtigt. Die Note lautet dann:
+
+|  | Durchschnittsbereich | numerischer Notenwert | Note |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | bei einem Durchschnitt bis einschließlich 1,1 | 1,0 | sehr gut |
+| 2 | bei einem Durchschnitt von 1,2 bis einschließlich 1,4 | 1,3 |  |
+| 3 | bei einem Durchschnitt von 1,5 bis einschließlich 1,8 | 1,7 | gut |
+| 4 | bei einem Durchschnitt von 1,9 bis einschließlich 2,1 | 2,0 |  |
+| 5 | bei einem Durchschnitt von 2,2 bis einschließlich 2,4 | 2,3 |  |
+| 6 | bei einem Durchschnitt von 2,5 bis einschließlich 2,8 | 2,7 | befriedigend |
+| 7 | bei einem Durchschnitt von 2,9 bis einschließlich 3,1 | 3,0 |  |
+| 8 | bei einem Durchschnitt von 3,2 bis einschließlich 3,4 | 3,3 |  |
+| 9 | bei einem Durchschnitt von 3,5 bis einschließlich 3,8 | 3,7 | ausreichend |
+| 10 | bei einem Durchschnitt von 3,9 bis einschließlich 4,0 | 4,0 |  |
+| 11 | bei einem Durchschnitt von 4,1 bis einschließlich 5,0 | 5,0 | mangelhaft |
+| 12 | bei einem Durchschnitt von 5,1 und höher | 6,0 | ungenügend |
 
 (7) Prüfungsleistungen, die nicht oder nicht fristgerecht erbracht werden, gelten als mit der Note „ungenügend“, numerischer Notenwert 6,0, bewertet.
 
@@ -460,11 +538,37 @@ Prüfungen können aus mehreren Teilprüfungen bestehen. Jede Teilprüfung ist z
 
 2. die Aufgabe im Übrigen richtig beantwortet worden ist.
 
+In allen anderen Fällen ist die Aufgabe falsch beantwortet.
+
 (4) Bei einer Prüfung, die ausschließlich aus Multiple-Choice-Aufgaben besteht, werden die Note „ausreichend“ und der numerische Notenwert 4,0 vergeben, wenn die Mindestpunktzahl erreicht worden ist. Die Mindestpunktzahl entspricht einheitlich für alle Teilnehmenden einer Prüfung
 
 1. 60 Prozent der erreichbaren Punkte oder
 
 2. in dem Fall, dass die Grenze nach Nummer 1 von der um 22 Prozent geminderten durchschnittlichen Leistung aller Teilnehmenden an der jeweiligen Prüfung unterschritten wird, 78 Prozent der durchschnittlichen Punkte, mindestens jedoch 50 Prozent der erreichbaren Punkte.
+
+(5) Überschreitet die erreichte Punktzahl die Mindestpunktzahl, wird die Note wie folgt vergeben:
+
+|  | Überschreiten der Mindestpunktzahl um mindestens … Prozent der Differenz zwischen erreichbarer Punktzahl und Mindestpunktzahl | numerischer Notenwert | Note |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | 87,50 | 1,0 | sehr gut |
+| 2 | 75,00 | 1,3 |  |
+| 3 | 66,67 | 1,7 | gut |
+| 4 | 58,33 | 2,0 |  |
+| 5 | 50,00 | 2,3 |  |
+| 6 | 41,67 | 2,7 | befriedigend |
+| 7 | 33,33 | 3,0 |  |
+| 8 | 25,00 | 3,3 |  |
+| 9 | 12,50 | 3,7 | ausreichend |
+| 10 | 0,00 | 4,0 |  |
+
+Unterschreitet die erreichte Punktzahl die Mindestpunktzahl, wird die Note wie folgt vergeben:
+
+|  | Unterschreiten der Mindestpunktzahl um bis zu … Prozent | numerischer Notenwert | Note |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | 50,00 | 5,0 | mangelhaft |
+| 2 | 100,00 | 6,0 | ungenügend |
 
 (6) Besteht eine Prüfung oder Teilprüfung sowohl aus Multiple-Choice-Aufgaben als auch aus anderen Aufgaben, werden die Prüfungsleistungen bei den Multiple-Choice-Aufgaben nach den Absätzen 2 bis 5 bewertet und die Prüfungsleistungen bei den anderen Aufgaben nach § 40. Aus beiden Aufgabenteilen wird entsprechend ihrer Gewichtung der numerische Notenwert der Bewertung auf eine Dezimalstelle ohne Rundung berechnet.
 
@@ -630,6 +734,8 @@ Die Bachelorarbeit besteht aus der Bachelorthesis und ihrer mündlichen Verteidi
 
 2. kann das Prüfungsamt allgemein oder im Einzelfall gestatten, dass mit der Ausbildung der Studierenden befasste, auch nicht der Hochschule angehörige Personen bei der Verteidigung anwesend sind.
 
+Zuhörerinnen und Zuhörer dürfen während der Prüfung keine Aufzeichnungen anfertigen. Bei den Beratungen über die Bewertung der Prüfungsleistung dürfen nur die Prüfenden anwesend sein.
+
 (5) § 48 Absatz 5 Satz 2 bis 4 gilt entsprechend.
 
 ### § 56 — Wiederholung der Verteidigung
@@ -661,6 +767,17 @@ Die Bachelorarbeit besteht aus der Bachelorthesis und ihrer mündlichen Verteidi
 (3) Die Abschlussnote ergibt sich aus dem gewichteten arithmetischen Mittel der Noten der Modulprüfungen und der Gesamtnote der Bachelorarbeit. Die Gewichtung der einzelnen Modulprüfungen und der Bachelorarbeit entspricht den zu vergebenden ECTS-Leistungspunkten.
 
 (4) Bei der Berechnung der Abschlussnote wird nur die erste Dezimalstelle hinter dem Komma ohne Rundung berücksichtigt.
+
+(5) Die Abschlussnote lautet wie folgt:
+
+|  | Numerischer Notenwert | Abschlussnote |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | bis einschließlich 1,5 | sehr gut |
+| 2 | über 1,5 bis einschließlich 2,5 | gut |
+| 3 | über 2,5 bis einschließlich 3,5 | befriedigend |
+| 4 | über 3,5 bis einschließlich 4,0 | ausreichend |
+| 5 | über 4,0 | nicht ausreichend |
 
 (6) Zusätzlich zur Abschlussnote erhalten alle erfolgreichen Absolventinnen und Absolventen das relative Leistungsniveau entsprechend dem ECTS Users Guide in der jeweils geltenden Fassung ausgewiesen. Bezugsbasis für die Ausweisung des relativen Leistungsniveaus bilden die Abschlussnoten des jeweiligen Abschlusssemesters. Der ECTS Users Guide ist auf der Internetseite der Kommission der Europäischen Union veröffentlicht und wird beim Fachbereich Finanzen in der jeweils geltenden Fassung in unveränderlicher Form vorgehalten und archiviert.
 
@@ -741,6 +858,8 @@ Wer die Bachelorprüfung nicht bestanden hat, erhält vom Prüfungsamt einen Bes
 3. die Prüfung für endgültig nicht bestanden und damit das Studium für beendet erklären oder
 
 4. bei sonstigen Ordnungsverstößen nach Absatz 1 Nummer 4 außerdem die Bewertung der Prüfung oder der Teilprüfung um eine Note herabsetzen.
+
+Die Einleitung disziplinarrechtlicher Maßnahmen bleibt unbenommen.
 
 (4) Wird eine Täuschung erst nach dem Abschluss der Bachelorprüfung bekannt oder kann sie erst dann nachgewiesen werden, kann das Prüfungsamt die Bachelorprüfung innerhalb von fünf Jahren nach Beendigung des Studiums für ungültig erklären und die Einziehung der Bachelorurkunde, des Abschlusszeugnisses und des Diploma Supplements verfügen. Die Bachelorprüfung gilt in diesem Fall als nicht bestanden.
 

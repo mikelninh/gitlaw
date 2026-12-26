@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 16. Dezember 1992 zwischen der Regierung der
-Bundesrepublik Deutschland und der Regierung der Russischen Föderation über die
-gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen
+# Gesetz zu dem Abkommen vom 16. Dezember 1992 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Russischen Föderation über die gegenseitige Hilfeleistung bei Katastrophen oder schweren Unglücksfällen
 
 **Abkürzung:** KatHiLAbkRussFöG
 **Ausfertigungsdatum:** 1994-10-19

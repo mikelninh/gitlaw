@@ -2,11 +2,76 @@
 
 **Abkürzung:** WStrG
 **Ausfertigungsdatum:** 1957-03-30
-**Stand:** Neugefasst durch Bek. v. 24.5.1974 I 1213;
+**Stand:** zuletzt geändert durch Art. 1 G v. 21.2.2025 I Nr. 55
+**Hinweis:** Neugefasst durch Bek. v. 24.5.1974 I 1213;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Teil |  |  |  |
+| --- | --- | --- | --- |
+| Allgemeine Bestimmungen |  |  |  |
+|  |  | Geltungsbereich | § 1 |
+|  |  | Auslandstaten | § 1a |
+|  |  | Begriffsbestimmungen | § 2 |
+|  |  | Anwendung des allgemeinen Strafrechts | § 3 |
+|  |  | Militärische Straftaten gegen verbündete Streitkräfte | § 4 |
+|  |  | Handeln auf Befehl | § 5 |
+|  |  | Furcht vor persönlicher Gefahr | § 6 |
+|  |  | Selbstverschuldete Trunkenheit | § 7 |
+|  |  | weggefallen | § 8 |
+|  |  | Strafarrest | § 9 |
+|  |  | Geldstrafe bei Straftaten von Soldaten | § 10 |
+|  |  | Ersatzfreiheitsstrafe | § 11 |
+|  |  | Strafarrest statt Freiheitsstrafe | § 12 |
+|  |  | Zusammentreffen mehrerer Straftaten | § 13 |
+|  |  | Strafaussetzung zur Bewährung bei Freiheitsstrafe | § 14 |
+|  |  | Strafaussetzung zur Bewährung bei Strafarrest | § 14a |
+| Zweiter Teil |  |  |  |
+| Militärische Straftaten |  |  |  |
+|  | Erster Abschnitt |  |  |
+|  | Straftaten gegen die Pflicht zur militärischen Dienstleistung |  |  |
+|  |  | Eigenmächtige Abwesenheit | § 15 |
+|  |  | Fahnenflucht | § 16 |
+|  |  | Selbstverstümmelung | § 17 |
+|  |  | Dienstentziehung durch Täuschung | § 18 |
+|  | Zweiter Abschnitt |  |  |
+|  | Straftaten gegen die Pflichten der Untergebenen |  |  |
+|  |  | Ungehorsam | § 19 |
+|  |  | Gehorsamsverweigerung | § 20 |
+|  |  | Leichtfertiges Nichtbefolgen eines Befehls | § 21 |
+|  |  | Verbindlichkeit des Befehls; Irrtum | § 22 |
+|  |  | Bedrohung eines Vorgesetzten | § 23 |
+|  |  | Nötigung eines Vorgesetzten | § 24 |
+|  |  | Tätlicher Angriff gegen einen Vorgesetzten | § 25 |
+|  |  | weggefallen | § 26 |
+|  |  | Meuterei | § 27 |
+|  |  | Verabredung zur Unbotmäßigkeit | § 28 |
+|  |  | Taten gegen Soldaten mit höherem Dienstgrad | § 29 |
+|  | Dritter Abschnitt |  |  |
+|  | Straftaten gegen die Pflichten der Vorgesetzten |  |  |
+|  |  | Mißhandlung | § 30 |
+|  |  | Entwürdigende Behandlung | § 31 |
+|  |  | Mißbrauch der Befehlsbefugnis zu unzulässigen Zwecken | § 32 |
+|  |  | Verleiten zu einer rechtswidrigen Tat | § 33 |
+|  |  | Erfolgloses Verleiten zu einer rechtswidrigen Tat | § 34 |
+|  |  | Unterdrücken von Beschwerden | § 35 |
+|  |  | Taten von Soldaten mit höherem Dienstgrad | § 36 |
+|  |  | Beeinflussung der Rechtspflege | § 37 |
+|  |  | Anmaßen von Befehlsbefugnissen | § 38 |
+|  |  | Mißbrauch der Disziplinarbefugnis | § 39 |
+|  |  | Unterlassene Mitwirkung bei Strafverfahren | § 40 |
+|  |  | Mangelhafte Dienstaufsicht | § 41 |
+|  | Vierter Abschnitt |  |  |
+|  | Straftaten gegen andere militärische Pflichten |  |  |
+|  |  | Unwahre dienstliche Meldung | § 42 |
+|  |  | Unterlassene Meldung | § 43 |
+|  |  | Wachverfehlung | § 44 |
+|  |  | Pflichtverletzung bei Sonderaufträgen | § 45 |
+|  |  | Rechtswidriger Waffengebrauch | § 46 |
+|  |  | Tätigkeit für eine fremde Macht | § 47 |
+|  |  | Verletzung anderer Dienstpflichten | § 48 |
 
 ## Erster Teil: Allgemeine Bestimmungen
 
@@ -120,8 +185,7 @@ Darf auf Geldstrafe nach § 10 nicht erkannt werden oder ist bei Straftaten von 
 
 (3) Bewährungsauflagen und Weisungen (§§ 56b und 56c des Strafgesetzbuches) sollen die Besonderheiten des Wehrdienstes berücksichtigen.
 
-## Erster Abschnitt: Straftaten gegen die Pflicht
-zur militärischen Dienstleistung
+## Erster Abschnitt: Straftaten gegen die Pflicht zur militärischen Dienstleistung
 
 ### § 15 — Eigenmächtige Abwesenheit
 
@@ -151,8 +215,7 @@ zur militärischen Dienstleistung
 
 (2) Der Versuch ist strafbar.
 
-## Zweiter Abschnitt: Straftaten gegen die
-Pflichten der Untergebenen
+## Zweiter Abschnitt: Straftaten gegen die Pflichten der Untergebenen
 
 ### § 19 — Ungehorsam
 
@@ -165,6 +228,8 @@ Pflichten der Untergebenen
 1. wenigstens fahrlässig die Gefahr eines schweren Nachteils für die Sicherheit der Bundesrepublik Deutschland oder die Schlagkraft der Truppe oder
 
 2. fahrlässig den Tod oder eine schwere Körperverletzung eines anderen (§ 226 des Strafgesetzbuches)
+
+verursacht.
 
 (4) Die Vorschriften über den Versuch der Beteiligung nach § 30 Abs. 1 des Strafgesetzbuches gelten für Straftaten nach Absatz 1 entsprechend.
 
@@ -240,10 +305,11 @@ Wer im Dienst oder in Beziehung auf eine Diensthandlung einen Vorgesetzten mit d
 
 2. im Dienst dessen Vorgesetzter ist,
 
+und der Täter oder der andere zur Zeit der Tat im Dienst ist oder die Tat sich auf eine Diensthandlung bezieht.
+
 (2) In den Fällen des Absatzes 1 Nr. 1 ist § 4 nicht anzuwenden.
 
-## Dritter Abschnitt: Straftaten gegen die Pflichten
-der Vorgesetzten
+## Dritter Abschnitt: Straftaten gegen die Pflichten der Vorgesetzten
 
 ### § 30 — Mißhandlung
 
@@ -293,6 +359,8 @@ Wer durch Mißbrauch seiner Befehlsbefugnis oder Dienststellung einen Untergeben
 
 2. im Dienst dessen Vorgesetzter ist
 
+und der bei der Tat seine Dienststellung mißbraucht.
+
 (2) In den Fällen des Absatzes 1 Nr. 1 ist § 4 nicht anzuwenden.
 
 ### § 37 — Beeinflussung der Rechtspflege
@@ -313,6 +381,8 @@ Ein Disziplinarvorgesetzter, der absichtlich oder wissentlich
 
 3. ein Dienstvergehen mit unerlaubten Maßnahmen ahndet,
 
+wird mit Freiheitsstrafe bis zu fünf Jahren bestraft.
+
 ### § 40 — Unterlassene Mitwirkung bei Strafverfahren
 
 Wer es seiner Pflicht als Vorgesetzter zuwider unterläßt,
@@ -320,6 +390,8 @@ Wer es seiner Pflicht als Vorgesetzter zuwider unterläßt,
 1. den Verdacht zu melden oder zu untersuchen, daß ein Untergebener eine rechtswidrige Tat begangen hat, die den Tatbestand eines Strafgesetzes verwirklicht, oder
 
 2. eine solche Sache an die Strafverfolgungsbehörde abzugeben,
+
+um den Untergebenen der im Gesetz vorgesehenen Strafe oder Maßnahme (§ 11 Abs. 1 Nr. 8 des Strafgesetzbuches) zu entziehen, wird mit Freiheitsstrafe bis zu drei Jahren bestraft.
 
 ### § 41 — Mangelhafte Dienstaufsicht
 
@@ -331,8 +403,7 @@ Wer es seiner Pflicht als Vorgesetzter zuwider unterläßt,
 
 (4) Die Absätze 1 bis 3 sind nicht anzuwenden, wenn die Tat in anderen Vorschriften mit schwererer Strafe bedroht ist.
 
-## Vierter Abschnitt: Straftaten gegen andere
-militärische Pflichten
+## Vierter Abschnitt: Straftaten gegen andere militärische Pflichten
 
 ### § 42 — Unwahre dienstliche Meldung
 
@@ -343,6 +414,8 @@ militärische Pflichten
 2. eine solche Meldung weitergibt, ohne sie pflichtgemäß zu berichtigen, oder
 
 3. eine dienstliche Meldung unrichtig übermittelt
+
+und dadurch wenigstens fahrlässig eine schwerwiegende Folge (§ 2 Nr. 3) verursacht, wird mit Freiheitsstrafe bis zu drei Jahren bestraft.
 
 (2) Der Versuch ist strafbar.
 
@@ -364,6 +437,8 @@ militärische Pflichten
 
 3. sich außerstande setzt, seinen Dienst zu versehen,
 
+wird mit Freiheitsstrafe bis zu drei Jahren bestraft.
+
 (2) Ebenso wird bestraft, wer im Wachdienst in anderen als den in Absatz 1 bezeichneten Fällen Befehle nicht befolgt, die für den Wachdienst gelten, und dadurch wenigstens fahrlässig eine schwerwiegende Folge (§ 2 Nr. 3) verursacht.
 
 (3) Der Versuch ist strafbar.
@@ -384,6 +459,8 @@ Nach § 44 Abs. 1, 3 bis 6 wird auch bestraft, wer als Führer eines Kommandos o
 
 3. Befehle nicht befolgt, die für die Ausführung des Auftrags gelten,
 
+und dadurch wenigstens fahrlässig eine schwerwiegende Folge (§ 2 Nr. 3) verursacht.
+
 ### § 46 — Rechtswidriger Waffengebrauch
 
 Wer von der Waffe einen rechtswidrigen Gebrauch macht, wird mit Freiheitsstrafe bis zu einem Jahr bestraft, wenn die Tat nicht in anderen Vorschriften mit schwererer Strafe bedroht ist.
@@ -403,5 +480,27 @@ Wer von der Waffe einen rechtswidrigen Gebrauch macht, wird mit Freiheitsstrafe 
 ### § 48 — Verletzung anderer Dienstpflichten
 
 (1) Für die Anwendung der Vorschriften des Strafgesetzbuches über
+
+Gefangenenbefreiung (§ 120 Abs. 2),
+
+Verletzung der Vertraulichkeit des Wortes (§ 201 Abs. 3),
+
+Verletzung von Privatgeheimnissen (§ 203 Absatz 2, 5 und 6, §§ 204, 205),
+
+Verletzung des Post- oder Fernmeldegeheimnisses (§ 206 Abs. 4),
+
+Vorteilsannahme und Bestechlichkeit (§§ 331, 332, 335 Abs. 1 Nr. 1 Buchstabe a, Abs. 2, § 336),
+
+Körperverletzung im Amt (§ 340),
+
+Aussageerpressung (§ 343),
+
+Vollstreckung gegen Unschuldige (§ 345),
+
+Falschbeurkundung im Amt (§ 348) und
+
+Verletzung des Dienstgeheimnisses (§ 353b Abs. 1)
+
+stehen Offiziere und Unteroffiziere den Amtsträgern und ihr Wehrdienst dem Amt gleich.
 
 (2) Für die Anwendung der Vorschriften des Strafgesetzbuches über Gefangenenbefreiung (§ 120 Abs. 2), Vorteilsannahme und Bestechlichkeit (§§ 331, 332, 335 Absatz 1 Nummer 1 Buchstabe a, Absatz 2, § 336), Falschbeurkundung im Amt (§ 348) und Verletzung des Dienstgeheimnisses (§ 353b Abs. 1) stehen auch Mannschaften den Amtsträgern und ihr Wehrdienst dem Amt gleich.

@@ -2,7 +2,7 @@
 
 **Abkürzung:** ImmVermV
 **Ausfertigungsdatum:** 2016-04-28
-**Stand:** Zuletzt geändert durch Art. 11 V v. 11.12.2024 I Nr. 411
+**Stand:** Zuletzt geändert durch Art. 3 V v. 28.7.2026 I Nr. 229
 
 ---
 
@@ -20,6 +20,8 @@
 
 3. Finanzierung und Kreditprodukte.
 
+Die inhaltlichen Anforderungen an die Sachkundeprüfung bestimmen sich nach der Anlage 1.
+
 ### § 2 — Zuständige Stelle und Prüfungsausschuss
 
 (1) Die Abnahme der Sachkundeprüfung erfolgt durch die Industrie- und Handelskammern. Die Sachkundeprüfung kann bei jeder Industrie- und Handelskammer abgelegt werden, die diese Prüfung anbietet.
@@ -34,13 +36,7 @@
 
 (2) Der schriftliche Teil der Prüfung umfasst die in § 1 Absatz 2 Satz 1 Nummer 2 und 3 aufgeführten Sachgebiete. Sie sind in einem ausgewogenen Verhältnis zueinander zu prüfen. Der Prüfling soll anhand praxisbezogener Aufgaben nachweisen, dass er die grundlegenden fachlichen und rechtlichen Kenntnisse auf dem Gebiet der Immobiliardarlehensvermittlung erworben hat und diese Kenntnisse praktisch anwenden kann.
 
-(3) Die Auswahl der Prüfungsaufgaben für den schriftlichen Teil der Prüfung trifft ein nach Maßgabe des § 32 Absatz 2 der Gewerbeordnung eingerichteter bundesweit einheitlich tätiger Aufgabenauswahlausschuss. Der Aufgabenauswahlausschuss wird mit sieben Mitgliedern und sieben stellvertretenden Mitgliedern besetzt. Die Berufung der Mitglieder und der Stellvertreter erfolgt nach Anhörung von Vertretern der Kreditinstitute, der Bausparkassen, der Versicherungsunternehmen sowie der Kreditvermittler. Es werden berufen:
-
-1. drei Mitglieder und drei Stellvertreter jeweils aus den Reihen der Kreditinstitute einschließlich der Bausparkassen und der Versicherungsunternehmen oder der Vertreter ihrer jeweiligen Interessen,
-
-2. drei Mitglieder und drei Stellvertreter aus den Reihen der Kreditvermittler oder der Vertreter ihrer Interessen sowie
-
-3. ein Mitglied und ein Stellvertreter aus den Reihen der Industrie- und Handelskammern oder der Vertreter ihrer Interessen.
+(3) Die Prüfungsaufgaben werden nach der Prüfung nicht veröffentlicht; sie stehen den Prüflingen nur während der Prüfungen zur Verfügung.
 
 (4) Im praktischen Teil der Prüfung, der als Simulation eines Kundenberatungsgesprächs durchgeführt wird, wird jeweils ein Prüfling geprüft. Hier soll der Prüfling nachweisen, dass er über die Fähigkeiten verfügt, kundengerechte Lösungen zu entwickeln und anzubieten.
 
@@ -66,6 +62,8 @@
 
 5. Personen, die in einen Prüfungsausschuss berufen werden.
 
+Diese Personen dürfen nicht in die laufende Prüfung eingreifen oder in die Beratung über das Prüfungsergebnis einbezogen werden.
+
 (7) Die Leistung des Prüflings ist vom Prüfungsausschuss mit „bestanden“ oder „nicht bestanden“ zu bewerten. Die Prüfung ist bestanden, wenn sowohl der schriftliche als auch der praktische Teil der Prüfung mit „bestanden“ bewertet worden sind. Der schriftliche Teil der Prüfung ist bestanden, wenn der Prüfling in jedem der Sachgebiete nach § 1 Absatz 2 Satz 1 Nummer 2 und 3 mindestens 50 Prozent der erreichbaren Punkte erzielt hat. Der praktische Teil der Prüfung ist bestanden, wenn der Prüfling mindestens 50 Prozent der erreichbaren Punkte erzielt hat.
 
 (8) Die Industrie- und Handelskammer stellt unverzüglich eine Bescheinigung nach Anlage 2 aus, wenn der Prüfling die Prüfung erfolgreich abgelegt hat. Wurde die Prüfung nicht erfolgreich abgelegt, erhält der Prüfling darüber einen Bescheid, in dem auf die Möglichkeit einer Wiederholungsprüfung hinzuweisen ist.
@@ -76,7 +74,27 @@
 
 (1) Folgende Berufsqualifikationen und deren Vorläufer oder Nachfolger sind dem Nachweis der erforderlichen Sachkunde gleichgestellt:
 
-1. eine mit Erfolg abgelegte Abschlussprüfung a)als Immobilienkaufmann oder als Immobilienkauffrau,b)als Bankkaufmann oder Bankkauffrau,c)als Sparkassenkaufmann oder Sparkassenkauffrau,d)als Kaufmann für Versicherungen und Finanzen „Fachrichtung Finanzberatung“ oder als Kauffrau für Versicherungen und Finanzen „Fachrichtung Finanzberatung“, wenn aa)die Abschlussprüfung auf der Grundlage der bis zum 31. Juli 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen vom 17. Mai 2006 (BGBl. I S. 1187) abgelegt wurde oderbb)die Abschlussprüfung nach der ab dem 1. August 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen abgelegt wurde und der Antragsteller die Wahlqualifikationseinheit „Private Immobilienfinanzierung und Versicherungen“ gewählt hat,e)als Geprüfter Immobilienfachwirt oder als Geprüfte Immobilienfachwirtin,f)als Geprüfter Bankfachwirt oder Geprüfte Bankfachwirtin,g)als Geprüfter Fachwirt für Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung,h)als Geprüfter Fachwirt für Versicherungen und Finanzen oder als Geprüfte Fachwirtin für Versicherungen und Finanzen; als Immobilienkaufmann oder als Immobilienkauffrau, als Bankkaufmann oder Bankkauffrau, als Sparkassenkaufmann oder Sparkassenkauffrau, als Kaufmann für Versicherungen und Finanzen „Fachrichtung Finanzberatung“ oder als Kauffrau für Versicherungen und Finanzen „Fachrichtung Finanzberatung“, wenn aa)die Abschlussprüfung auf der Grundlage der bis zum 31. Juli 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen vom 17. Mai 2006 (BGBl. I S. 1187) abgelegt wurde oderbb)die Abschlussprüfung nach der ab dem 1. August 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen abgelegt wurde und der Antragsteller die Wahlqualifikationseinheit „Private Immobilienfinanzierung und Versicherungen“ gewählt hat, die Abschlussprüfung auf der Grundlage der bis zum 31. Juli 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen vom 17. Mai 2006 (BGBl. I S. 1187) abgelegt wurde oder die Abschlussprüfung nach der ab dem 1. August 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen abgelegt wurde und der Antragsteller die Wahlqualifikationseinheit „Private Immobilienfinanzierung und Versicherungen“ gewählt hat, als Geprüfter Immobilienfachwirt oder als Geprüfte Immobilienfachwirtin, als Geprüfter Bankfachwirt oder Geprüfte Bankfachwirtin, als Geprüfter Fachwirt für Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung, als Geprüfter Fachwirt für Versicherungen und Finanzen oder als Geprüfte Fachwirtin für Versicherungen und Finanzen;
+1. eine mit Erfolg abgelegte Abschlussprüfung
+
+a) als Immobilienkaufmann oder als Immobilienkauffrau,
+
+b) als Bankkaufmann oder Bankkauffrau,
+
+c) als Sparkassenkaufmann oder Sparkassenkauffrau,
+
+d) als Kaufmann für Versicherungen und Finanzen „Fachrichtung Finanzberatung“ oder als Kauffrau für Versicherungen und Finanzen „Fachrichtung Finanzberatung“, wenn
+
+aa) die Abschlussprüfung auf der Grundlage der bis zum 31. Juli 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen vom 17. Mai 2006 (BGBl. I S. 1187) abgelegt wurde oder
+
+bb) die Abschlussprüfung nach der ab dem 1. August 2014 geltenden Fassung der Verordnung über die Berufsausbildung zum Kaufmann für Versicherungen und Finanzen/zur Kauffrau für Versicherungen und Finanzen abgelegt wurde und der Antragsteller die Wahlqualifikationseinheit „Private Immobilienfinanzierung und Versicherungen“ gewählt hat,
+
+e) als Geprüfter Immobilienfachwirt oder als Geprüfte Immobilienfachwirtin,
+
+f) als Geprüfter Bankfachwirt oder Geprüfte Bankfachwirtin,
+
+g) als Geprüfter Fachwirt für Finanzberatung oder Geprüfte Fachwirtin für Finanzberatung,
+
+h) als Geprüfter Fachwirt für Versicherungen und Finanzen oder als Geprüfte Fachwirtin für Versicherungen und Finanzen;
 
 2. ein Abschlusszeugnis als Finanzfachwirt (FH) oder Finanzfachwirtin (FH) mit einem abgeschlossenen weiterbildenden Zertifikatsstudium an einer Hochschule, wenn zusätzlich eine mindestens einjährige Berufserfahrung im Bereich der Immobiliardarlehensvermittlung vorliegt;
 
@@ -117,6 +135,8 @@ Unterscheiden sich die nach § 13c der Gewerbeordnung vorgelegten Nachweise hins
 10. der Familienname und der Vorname der vom Eintragungspflichtigen beschäftigten Personen, die unmittelbar bei der Vermittlung oder Beratung mitwirken oder dafür in leitender Position verantwortlich sind, sowie
 
 11. die Geburtsdaten der nach Nummer 10 eingetragenen Personen.
+
+Ist der Eintragungspflichtige eine juristische Person, so werden neben ihrer Firma auch der Familienname und der Vorname der natürlichen Personen gespeichert, die innerhalb des für die Geschäftsführung verantwortlichen Organs für die Vermittlertätigkeiten zuständig sind.
 
 (2) Zudem werden im Register nach § 11a der Gewerbeordnung Angaben nach Absatz 1 Satz 1 Nummer 1, 2, 5, 6, 8 und 9 sowie die Angaben nach Absatz 1 Satz 2 eines in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassenen Immobiliardarlehensvermittlers unter einer Registrierungsnummer gespeichert, die die zuständige Behörde des Herkunftsstaates der zuständigen Registerbehörde mitgeteilt hat.
 
@@ -164,6 +184,8 @@ Die Versicherung nach § 34i Absatz 2 Nummer 3 der Gewerbeordnung muss für das 
 
 3. jede Änderung des Versicherungsvertrages, die den vorgeschriebenen Versicherungsschutz im Verhältnis zu Dritten beeinträchtigen kann.
 
+Die zuständige Behörde hat dem Versicherungsunternehmen das Datum des Eingangs der Anzeige mitzuteilen.
+
 (3) Zuständige Stelle im Sinne des § 117 Absatz 2 des Versicherungsvertragsgesetzes ist die für die Erlaubniserteilung nach § 34i Absatz 1 der Gewerbeordnung zuständige Behörde.
 
 ## Abschnitt 4: Verhaltenspflichten
@@ -186,6 +208,8 @@ Der Gewerbetreibende ist nicht befugt, sich im Zusammenhang mit der Immobiliarda
 
 3. den Tag und den Grund der Auftragsbeendigung.
 
+Er hat die entsprechenden Unterlagen und Belege übersichtlich zu sammeln. Die Aufzeichnungen sind unverzüglich und in deutscher Sprache vorzunehmen.
+
 (2) Die in Absatz 1 genannten Unterlagen sind fünf Jahre auf einem dauerhaften Datenträger vorzuhalten und in den Geschäftsräumen aufzubewahren. Die Aufbewahrungsfrist beginnt mit dem Ende des Kalenderjahres, in dem der letzte aufzeichnungspflichtige Vorgang für den jeweiligen Auftrag angefallen ist. Sonstige Vorschriften über Aufzeichnungs- und Buchführungspflichten bleiben unberührt.
 
 ### § 15 — Außerordentliche Prüfungen
@@ -196,7 +220,13 @@ Der Gewerbetreibende ist nicht befugt, sich im Zusammenhang mit der Immobiliarda
 
 1. Wirtschaftsprüfer, vereidigte Buchprüfer, Wirtschaftsprüfungs- und Buchprüfungsgesellschaften,
 
-2. Prüfungsverbände, zu deren gesetzlichem oder satzungsmäßigem Zweck die regelmäßige und außerordentliche Prüfung ihrer Mitglieder gehört, sofern a)mindestens einer ihrer gesetzlichen Vertreter Wirtschaftsprüfer ist,b)sie die Voraussetzungen zur Zusammensetzung des Vorstandes nach § 63b Absatz 5 des Genossenschaftsgesetzes in der Fassung der Bekanntmachung vom 16. Oktober 2006 (BGBl. I S. 2230), das zuletzt durch Artikel 7 des Gesetzes vom 31. März 2016 (BGBl. I S. 518) geändert worden ist, erfüllen oderc)sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen. mindestens einer ihrer gesetzlichen Vertreter Wirtschaftsprüfer ist, sie die Voraussetzungen zur Zusammensetzung des Vorstandes nach § 63b Absatz 5 des Genossenschaftsgesetzes in der Fassung der Bekanntmachung vom 16. Oktober 2006 (BGBl. I S. 2230), das zuletzt durch Artikel 7 des Gesetzes vom 31. März 2016 (BGBl. I S. 518) geändert worden ist, erfüllen oder sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen.
+2. Prüfungsverbände, zu deren gesetzlichem oder satzungsmäßigem Zweck die regelmäßige und außerordentliche Prüfung ihrer Mitglieder gehört, sofern
+
+a) mindestens einer ihrer gesetzlichen Vertreter Wirtschaftsprüfer ist,
+
+b) sie die Voraussetzungen zur Zusammensetzung des Vorstandes nach § 63b Absatz 5 des Genossenschaftsgesetzes in der Fassung der Bekanntmachung vom 16. Oktober 2006 (BGBl. I S. 2230), das zuletzt durch Artikel 7 des Gesetzes vom 31. März 2016 (BGBl. I S. 518) geändert worden ist, erfüllen oder
+
+c) sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen.
 
 (3) Geeignete Prüfer sind auch andere Personen, die öffentlich bestellt oder zugelassen worden sind und die auf Grund ihrer Vorbildung und Erfahrung in der Lage sind, eine ordnungsgemäße Prüfung in dem jeweiligen Gewerbebetrieb durchzuführen, sowie deren Zusammenschlüsse.
 
@@ -222,17 +252,19 @@ Die für die Erlaubniserteilung zuständigen Behörden und die Registerbehörde 
 
 (1) Ordnungswidrig im Sinne des § 144 Absatz 2 Nummer 6 der Gewerbeordnung handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen § 13 sich Eigentum oder Besitz an Geldern eines Immobiliardarlehensnehmers verschafft,
+1. entgegen § 7 Absatz 1 Satz 1 oder Satz 2 oder Absatz 2 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-2. entgegen § 14 Absatz 1 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt,
+2. entgegen § 13 sich Eigentum oder Besitz an Geldern eines Immobiliardarlehensnehmers verschafft,
 
-3. entgegen § 14 Absatz 2 Satz 1 eine dort genannte Unterlage nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht mindestens fünf Jahre aufbewahrt,
+3. entgegen § 14 Absatz 1 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig fertigt,
 
-4. einer vollziehbaren Anordnung nach § 15 Absatz 1 Satz 1 zuwiderhandelt,
+4. entgegen § 14 Absatz 2 Satz 1 eine dort genannte Unterlage nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht mindestens fünf Jahre aufbewahrt,
 
-5. entgegen § 16 Absatz 1 Satz 1 einem Prüfer eine Einsicht nicht gestattet oder
+5. einer vollziehbaren Anordnung nach § 15 Absatz 1 Satz 1 zuwiderhandelt,
 
-6. entgegen § 16 Absatz 1 Satz 2 einem Prüfer eine Aufklärung oder einen Nachweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt.
+6. entgegen § 16 Absatz 1 Satz 1 einem Prüfer eine Einsicht nicht gestattet oder
+
+7. entgegen § 16 Absatz 1 Satz 2 einem Prüfer eine Aufklärung oder einen Nachweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig gibt.
 
 (2) Ordnungswidrig im Sinne des § 145 Absatz 2 Nummer 9 der Gewerbeordnung handelt, wer vorsätzlich oder fahrlässig eine in Absatz 1 bezeichnete Handlung in Ausübung eines Reisegewerbes begeht.
 
@@ -240,9 +272,132 @@ Die für die Erlaubniserteilung zuständigen Behörden und die Registerbehörde 
 
 ### § 20 — Übergangsregelung
 
-### Anlage 1 — (zu § 1 Absatz 2)
+Ein vor dem 21. März 2016 abgelegter Abschluss nach dem Standard des gemeinsamen Lernzielkatalogs der deutschen Bausparkassen des Berufsbildungswerks der Bausparkassen e. V., der Industrie- und Handelskammer Potsdam, der Industrie- und Handelskammer Nord Westfalen, der Sparkassenakademie Niedersachsen, der Sparkassenakademie Schloss Waldthausen, der Sparkassenakademie Baden-Württemberg, der Wirtschaftsakademie Schleswig Holstein/Niederlassung Lübeck oder der Beruflichen Fortbildungszentren der Bayerischen Wirtschaft (BFZ) gemeinnützige GmbH steht der erfolgreich abgelegten Sachkundeprüfung gleich.
 
-### Anlage 2 — (zu § 3 Absatz 8)
+Nichtamtlicher Hinweis: Ausbildungsprogramm für die Qualifikation „Bauspar- und Finanzfachmann/-fachfrau (BWB)“, Berufsbildungswerk der Bausparkassen (BWB) e. V., Dezember 2012, http://www.bwbprofi.de/_files/files/Ausbildungsprogramm_ab_2013.pdf; Lernzielkatalog, Herausgeber: Bundesgeschäftsstelle Landesbausparkassen, Januar 2012.
+
+### Anlage 1 — (zu § 1 Absatz 2) Inhaltliche Anforderungen an die Sachkundeprüfung
+
+(Fundstelle: BGBl. I 2016, 1052 - 1054)
+
+| 1. | Kundenberatung |
+| --- | --- |
+| 1.1 | Serviceerwartungen des Kunden |
+| 1.2 | Besuchsvorbereitung/Kundenkontakte |
+| 1.3 | Kundengespräch unter Beachtung ethischer Grundsätze |
+| 1.3.1 | Kundensituation |
+| 1.3.2 | Kundenbedarf und kundengerechte Lösung |
+| 1.3.3 | Gesprächsführung und Systematik |
+| 1.4 | Kundenbetreuung |
+| 2. | Kenntnisse für Immobiliardarlehensvermittlung und -beratung |
+| 2.1 | Allgemeine rechtliche Grundlagen |
+| 2.1.1 | Rechtsfähigkeit und Geschäftsfähigkeit |
+| 2.1.2 | Vertragsrecht |
+| 2.2 | Rechtliche Grundlagen des Immobilienerwerbs |
+| 2.2.1 | Grundstücke, grundstücksgleiche Rechte (Erbbaurecht; Wohnungseigentum), Rechte an Immobilien |
+| 2.2.2 | Verpflichtungsgeschäft (notarieller Kaufvertrag) |
+| 2.2.3 | Verfügungsgeschäft und Eintragung im Grundbuch (Vormerkung, Auflassung) |
+| 2.3 | Aufbau und Funktionsweise von Grundbüchern |
+| 2.3.1 | Grundlagen |
+| 2.3.2 | Aufbau des Grundbuchs |
+| 2.3.3 | Reihenfolge der Eintragungen; Rangfolge der Rechte |
+| 2.3.4 | Änderungen im Grundbuch |
+| 2.3.5 | Nicht eingetragene Lasten |
+| 2.4 | Rechtliche Grundlagen der Immobiliardarlehensvermittlung und -beratung |
+| 2.4.1 | Verbraucherkreditrecht |
+| 2.4.2 | Immobiliar-Verbraucherdarlehensvertrag |
+| 2.4.3 | Rechtliche Grundlagen für die Tätigkeit, insbesondere Verhaltens- und Informationspflichten als Immobiliendarlehensvermittler |
+| 2.4.4 | Besondere Anforderungen an die Beratung |
+| 2.4.5 | Kreditwesengesetz |
+| 2.4.6 | Geldwäschegesetz |
+| 2.5 | Vermittler- und Beraterrecht |
+| 2.5.1 | Rechtsstellung |
+| 2.5.2 | Berufsvereinigungen/Berufsverbände |
+| 2.5.3 | Arbeitnehmervertretungen |
+| 2.6 | Verbraucherschutz |
+| 2.6.1 | Grundlagen des Verbraucherschutzes |
+| 2.6.2 | Schlichtungsstellen |
+| 2.7 | Unlauterer Wettbewerb |
+| 2.7.1 | Allgemeine Wettbewerbsgrundsätze |
+| 2.7.2 | Unzulässige Werbung |
+| 2.8 | Datenschutz |
+| 2.8.1 | Datensicherheit |
+| 2.8.2 | Umgang mit Informationen |
+| 2.8.3 | Verschwiegenheit |
+| 2.9 | Zuständigkeiten der Aufsicht |
+| 2.10 | Europäischer Binnenmarkt: Dienstleistungs- und Niederlassungsfreiheit |
+| 2.11 | Finanzwirtschaftliche und wirtschaftliche Grundlagen |
+| 2.11.1 | Markt der Immobilien- und Baufinanzierung (Kreditgeber und Kreditvermittler, Immobilienmärkte und deren Preisbildung, Kreditmärkte und deren Preisbildung) |
+| 2.11.2 | Konjunkturzyklen und deren Wirkung auf das Kreditgeschäft |
+| 2.11.3 | Geld- und Notenbankpolitik |
+| 2.11.4 | Unmittelbare Einflüsse auf das Zinsniveau |
+| 2.11.5 | Grundlagen der Verzinsung |
+| 2.12 | Steuerliche Aspekte des Immobilienerwerbs |
+| 3. | Finanzierung und Kreditprodukte |
+| 3.1 | Finanzierungsanlässe |
+| 3.2 | Kreditprodukte |
+| 3.2.1 | Annuitätendarlehen |
+| 3.2.2 | Zinszahlungsdarlehen |
+| 3.2.3 | Tilgungsdarlehen |
+| 3.2.4 | Zwischenfinanzierungen |
+| 3.2.5 | Anschlussdarlehen/Forward-Darlehen |
+| 3.2.6 | Cap-Darlehen |
+| 3.2.7 | Festdarlehen |
+| 3.2.8 | Policendarlehen |
+| 3.2.9 | Bauspardarlehen und Bausparfinanzierung |
+| 3.2.10 | Staatliche Fördermittel |
+| 3.3 | Finanzierungsbedarf und -bestandteile |
+| 3.3.1 | Erwerbskosten |
+| 3.3.2 | Direkte Erwerbsnebenkosten (insbesondere Grunderwerbssteuer, Notar- und Grundbuchkosten, Maklercourtage) |
+| 3.3.3 | Indirekte Erwerbsnebenkosten (insbesondere Bereitstellungszins, Disagio) |
+| 3.3.4 | Eigenmittel |
+| 3.3.5 | Fremdmittel |
+| 3.4 | Konditionsvergleich |
+| 3.4.1 | Zinshöhe in Abhängigkeit von der Besicherung |
+| 3.4.2 | Effektiver Jahreszins |
+| 3.4.3 | Variabler Zinssatz |
+| 3.4.4 | Zinsfestschreibung |
+| 3.4.5 | Tilgungssatz |
+| 3.4.6 | Sondertilgungen |
+| 3.4.7 | Bewertung tilgungsfreier Zeiträume |
+| 3.4.8 | Ermittlung Finanzierungslaufzeit |
+| 3.4.9 | Sollzinsbindungsfristen |
+| 3.5 | Zinsrechnung |
+| 3.6 | Finanzierungsangebot |
+| 3.6.1 | Kosten- und Finanzierungsplan; Finanzierungsbausteine |
+| 3.6.2 | Darstellung der Finanzierung im Kreditantrag |
+| 3.6.3 | Einzureichende Unterlagen |
+| 3.6.4 | Auszahlungsvoraussetzungen |
+| 3.7 | Kreditwürdigkeitsprüfung |
+| 3.7.1 | Grundlagen |
+| 3.7.2 | Kreditfähigkeit |
+| 3.7.3 | Kreditwürdigkeit |
+| 3.7.4 | Bonitätsnachweise |
+| 3.7.5 | Tragfähigkeit der Finanzierung |
+| 3.8 | Kreditsicherung |
+| 3.8.1 | Grundlagen |
+| 3.8.2 | Grundschuld |
+| 3.8.3 | Hypothek |
+| 3.8.4 | Weitere Sicherheiten (insbesondere Abtretung, Bürgschaft) |
+| 3.9 | Beleihungsprüfung/Bewertung von Sicherheiten |
+| 3.9.1 | Grundlagen |
+| 3.9.2 | Verkehrswert |
+| 3.9.3 | Verfahren zur Ermittlung des Beleihungswertes |
+| 3.9.4 | Beleihungsgrenzen |
+| 3.10 | Koppelungsgeschäfte/Nebenleistungen |
+| 3.11 | Risiken der Finanzierung |
+| 3.11.1 | Zinsänderungsrisiko |
+| 3.11.2 | Änderung der persönlichen Situation |
+| 3.11.3 | Notleidende Kredite |
+| 3.12 | Beendigung des Kreditvertrags |
+| 3.12.1 | Kündigungsmöglichkeiten durch Kreditgeber und Kreditnehmer |
+| 3.12.2 | Risiken (Vorfälligkeitsentschädigung) |
+| 3.12.3 | Kreditprolongation |
+| 3.12.4 | Umschuldung |
+
+### Anlage 2 — (zu § 3 Absatz 8) Bescheinigung über die erfolgreiche Ablegung der Sachkundeprüfung „Geprüfter Fachmann für Immobiliardarlehensvermittlung IHK“ und „Geprüfte Fachfrau für Immobiliardarlehensvermittlung IHK“ nach § 34i Absatz 2 Nummer 4 der Gewerbeordnung
+
+(Fundstelle: BGBl. I 2016, 1055)
 
 Herr/Frau . . . . . .
 
@@ -277,3 +432,9 @@ Die Sachkundeprüfung erstreckte sich insbesondere auf die fachspezifischen Kenn
 8. fachliche Kenntnis über ethische Standards im Geschäftsleben,
 
 9. Finanz- und Wirtschaftskompetenz.
+
+|  | . . . . . . |  |
+| --- | --- | --- |
+|  | (Stempel/Siegel) |  |
+| . . . . . . |  | . . . . . . |
+| (Ort und Datum) |  | (Unterschrift) |

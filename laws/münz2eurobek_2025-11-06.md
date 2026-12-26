@@ -19,4 +19,11 @@ Der Münzrand der deutschen 2-Euro-Gedenkmünze enthält in vertiefter Prägung 
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### Anlage
+
+(Fundstelle: BGBl. 2025 I Nr. 271, S. 2)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

@@ -15,9 +15,15 @@ Auf Grund des § 10 Absatz 2 des Tiergesundheitsgesetzes vom 22. Mai 2013 (BGBl.
 
 (2) Für die im Rahmen des Monitorings nach Absatz 1 durchzuführenden Untersuchungen sind
 
-1. während der Monate September bis Januar des Folgejahres a)mittels kombiniertem Rachen- und Kloakentupfer Proben von den Wildvogelarten im Sinne des Absatzes 1 Satz 1, für die Jagdzeiten festgesetzt sind, oderb)frische Proben von beobachtet abgesetztem Kot von den übrigen Wildvogelarten im Sinne des Absatzes 1 Satz 1, mittels kombiniertem Rachen- und Kloakentupfer Proben von den Wildvogelarten im Sinne des Absatzes 1 Satz 1, für die Jagdzeiten festgesetzt sind, oder frische Proben von beobachtet abgesetztem Kot von den übrigen Wildvogelarten im Sinne des Absatzes 1 Satz 1,
+1. während der Monate September bis Januar des Folgejahres
+
+a) mittels kombiniertem Rachen- und Kloakentupfer Proben von den Wildvogelarten im Sinne des Absatzes 1 Satz 1, für die Jagdzeiten festgesetzt sind, oder
+
+b) frische Proben von beobachtet abgesetztem Kot von den übrigen Wildvogelarten im Sinne des Absatzes 1 Satz 1,
 
 2. während der übrigen Monate eines Jahres frische Proben von beobachtet abgesetztem Kot von sämtlichen Wildvogelarten im Sinne des Absatzes 1 Satz 1
+
+zu gewinnen. Bei der Gewinnung, Lagerung und Beförderung der Proben sind die Vorgaben der Anlage 1 zu beachten.
 
 (3) Die Gesamtzahl der im jeweiligen Land mindestens zu untersuchenden Proben bestimmt sich nach der Anlage 2. Der Anteil der Kotproben an der Gesamtzahl der jeweils zu untersuchenden Proben darf 50 vom Hundert nicht überschreiten.
 
@@ -39,12 +45,36 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 1 Absatz 2)
+### Anlage 1 — (zu § 1 Absatz 2) Vorgaben für das im Rahmen des Monitorings zu untersuchende Probenmaterial
+
+(Fundstelle: BGBl. I 2016, 450)
+
+Teil 1
 
 1. Kombinierte Rachen- und Kloakentupferproben nach Kapitel IV Nummer 4 Buchstabe a Satz 5 und 7 und Nummer 5 des Anhangs der Entscheidung 2006/437/EG der Kommission vom 4. August 2006 über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG des Rates (ABl. L 237 vom 31.8.2006, S. 1).
 
 2. Für den Transport der Proben gelten die Mindestanforderungen nach Kapitel XII des Anhangs der Entscheidung 2006/437/EG.
 
+Teil 2
+
 Für den Transport der Proben gelten die Mindestanforderungen gemäß Kapitel XII des Anhangs der Entscheidung 2006/437/EG.
 
-### Anlage 2 — (zu § 1 Absatz 3)
+### Anlage 2 — (zu § 1 Absatz 3) Probenschlüssel für die Untersuchungen auf Geflügelpest-Virus bei Wildvögeln
+
+(Fundstelle: BGBl. I 2016, 451)
+
+| Land | Mindestprobenzahl |
+| --- | --- |
+| Baden-Württemberg | 170 |
+| Bayern | 750 |
+| Brandenburg | 100 |
+| Hamburg | 100 |
+| Hessen | 110 |
+| Mecklenburg-Vorpommern | 90 |
+| Niedersachsen | 750 |
+| Nordrhein-Westfalen | 750 |
+| Rheinland-Pfalz | 60 |
+| Sachsen | 70 |
+| Sachsen-Anhalt | 50 |
+| Schleswig-Holstein | 450 |
+| Thüringen | 50 |

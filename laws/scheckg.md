@@ -50,6 +50,12 @@ Der Scheck kann nicht angenommen werden. Ein auf den Scheck gesetzter Annahmever
 
 (1) Der Scheck kann zahlbar gestellt werden:
 
+an eine bestimmte Person, mit oder ohne den ausdrücklichen Vermerk "an Order";
+
+an eine bestimmte Person, mit dem Vermerk "nicht an Order" oder mit einem gleichbedeutenden Vermerk;
+
+an den Inhaber.
+
 (2) Ist im Scheck eine bestimmte Person mit dem Zusatz "oder Überbringer" oder mit einem gleichbedeutenden Vermerk als Zahlungsempfänger bezeichnet, so gilt der Scheck als auf den Inhaber gestellt.
 
 (3) Ein Scheck ohne Angabe des Nehmers gilt als zahlbar an den Inhaber.
@@ -370,8 +376,7 @@ Wer den Scheck eingelöst hat, kann von seinen Vormännern verlangen:
 
 (5) Tatsachen, die rein persönlich den Inhaber oder denjenigen betreffen, den er mit der Vorlegung des Schecks oder mit der Erhebung des Protestes oder mit der Herbeiführung einer gleichbedeutenden Feststellung beauftragt hat, gelten nicht als Fälle höherer Gewalt.
 
-## Siebenter Abschnitt: Ausfertigung mehrerer Stücke
-eines Schecks
+## Siebenter Abschnitt: Ausfertigung mehrerer Stücke eines Schecks
 
 ### Art 49
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** MDV
 **Ausfertigungsdatum:** 2021-10-20
-**Stand:** Zuletzt geändert durch Art. 1 V v. 1.7.2022 I 1039
+**Stand:** Zuletzt geändert durch Art. 2 G v. 15.5.2026 I Nr. 148
+**Hinweis:** Die V tritt gem. § 9 idF d. Art. 2 G v. 15.5.2026 I Nr. 148 mit Ablauf des 30.11.2028 außer Kraft
 
 ---
 
@@ -26,11 +27,15 @@ Diese Verordnung konkretisiert:
 
 2. bei juristischen Personen auch den Firmennamen, den Namen einer vertretungsberechtigen Person und die Telefonnummer sowie die E-Mail-Adresse dieser Person.
 
+Im Fall der freiwilligen Bereitstellung von in § 3a Absatz 1 des Personenbeförderungsgesetzes bezeichneten Daten durch einen Einzelunternehmer ist nach § 3a Absatz 3 des Personenbeförderungsgesetzes ein Nachweis über die Einwilligung zur Verwendung personenbezogener Daten im Sinne des Artikels 4 Nummer 11 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2; L 74 vom 4.3.2021, S. 35) gegenüber dem Nationalen Zugangspunkt zu erbringen.
+
 (2) Wird zur Bereitstellung der Daten nach § 3a Absatz 1 des Personenbeförderungsgesetzes ein Erfüllungsgehilfe nach § 3a Absatz 4 des Personenbeförderungsgesetzes eingesetzt, hat dieser gegenüber dem Nationalen Zugangspunkt anzugeben:
 
 1. den Namen und eine zustellungsfähige Anschrift sowie eine Kontaktperson unter Angabe von deren Telefonnummer und E-Mail-Adresse,
 
 2. die Erklärung, dass die Daten nach § 3a Absatz 1 des Personenbeförderungsgesetzes ausschließlich über den Erfüllungsgehilfen an den Nationalen Zugangspunkt übermittelt werden.
+
+Der Erfüllungsgehilfe hat gegenüber dem Nationalen Zugangspunkt einen Nachweis zu erbringen, für wen die Daten nach § 3a Absatz 1 des Personenbeförderungsgesetzes bereitgestellt werden und dass der Erfüllungsgehilfe ermächtigt ist, alle Rückmeldungen des Nationalen Zugangspunktes zur Bereitstellung dieser Daten für den Unternehmer und Vermittler entgegenzunehmen. Im Fall der freiwilligen Bereitstellung von in § 3a Absatz 1 des Personenbeförderungsgesetzes bezeichneten Daten durch einen Einzelunternehmer nach § 3a Absatz 3 des Personenbeförderungsgesetzes hat der Erfüllungsgehilfe ferner den Nachweis über die in Absatz 1 Satz 2 bezeichnete Einwilligung des Unternehmers zu erbringen.
 
 (3) Die nach den Absätzen 1 und 2 geforderten Angaben, Nachweise und Erklärungen durch Unternehmer, Vermittler und den Erfüllungsgehilfen sind elektronisch zu übermitteln.
 
@@ -78,6 +83,8 @@ Diese Verordnung konkretisiert:
 
 3. der Name einer Kontaktperson sowie die Telefonnummer und die E-Mail-Adresse dieser Person.
 
+Der Nationale Zugangspunkt ist befugt, die in Satz 2 genannten Registrierungsdaten zu erheben, zu speichern und zu verwenden, soweit dies für seine Aufgabenerfüllung nach dieser Verordnung erforderlich ist. Änderungen der Angaben nach Absatz 1 Satz 2 sind vom Dritten unverzüglich mitzuteilen.
+
 (2) Die Registrierung sowie die Übermittlung von Änderungsmitteilungen erfolgen elektronisch.
 
 ### § 7 — Verwendung von Daten durch Dritte
@@ -98,9 +105,9 @@ Für Dritte gilt in Bezug auf die nach § 5 Absatz 1 abgerufenen Daten, dass
 
 (2) Erfolgt die elektronische Datenbereitstellung nach § 3a Absatz 1 des Personenbeförderungsgesetzes über Systeme, die in den Ländern, Gemeinden oder Gemeindeverbänden einzeln oder in einem gemeinsamen Systemverbund betrieben werden, bestimmen diese die technische Ausgestaltung der elektronischen Datenbereitstellung gegenüber dem Unternehmer oder dem Vermittler. Absatz 1 Satz 2 gilt entsprechend. Die Systeme der Länder, Gemeinden oder Gemeindeverbände müssen jederzeit gewährleisten, dass eine Datenweitergabe an den Nationalen Zugangspunkt auch in Echtzeit möglich ist.
 
-### § 9 — Inkrafttreten
+### § 9 — Außerkrafttreten
 
-Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+Diese Verordnung tritt mit Ablauf des 30. November 2028 außer Kraft.
 
 ### Schlussformel
 
@@ -108,7 +115,36 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage — (zu § 1 Nummer 1, §§ 3 und 5 Absatz 1)
 
-a) Taxenverkehr: Beförderungsentgelt nach § 51 PBefG; Sonderprodukte nach § 51 Abs. 1 S. 4 PBefG; Allgemeine Beförderungsbedingungen soweit sie den Preis oder das Beförderungsentgelt betreffen.
+(Fundstelle: BGBl. I 2022, 1040 - 1043)
+
+| Datenkategorie | Konkrete Daten und Informationen | Detailinformationen | Datenart | Datenmodell(e)/-standard(s), geforderte(s) Datenformat(e) | Alternative(s) Daten- modell(e), geforderte(s) Datenformat(e) |
+| --- | --- | --- | --- | --- | --- |
+| Daten im Zusammenhang mit der Beförderung von Personen im Linienverkehr | Unternehmer oder Vermittler | Name des Unternehmers oder des Vermittlers, Kontaktdaten (Telefon, Webseite, E-Mail), Beschreibung der Dienstleistung | statisch | NeTEx-EU-Profil/VDV-462 (XML) | GTFS (CSV) |
+| Fahrpläne | (Soll-)Fahrpläne mit An- und Abfahrtszeiten an den jeweiligen Haltestellen unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432), Haltezeiten, Anschlüsse, Betriebszeiten und Betriebskalender mit einer Zuordnung zwischen Tageskategorien und Kalendertagen | statisch | NeTEx-EU-Profil/VDV-462 (XML) | GTFS (CSV) |  |
+| Routen | Netztopologie unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432), Streckendaten, Liniennetz, Bediengebiet beim Linienbedarfsverkehr | statisch | NeTEx-EU-Profil/VDV-462 (XML) oder Geodaten gemäß INSPIRE-Vorgaben | GTFS (CSV), Geodaten als (Geo)JSON, GML |  |
+| Tarifstruktur/Preise | Gängige Basis-/Normaltarife, Fahrgastkategorien, gängige Tarifprodukte, Sondertarifprodukte, Tarifzonen, grundlegende Tarifinformationen in Bezug auf Rückerstattung/Ersatz/Umtausch/Übertragung einschließlich Verkaufsdauer, Gültigkeitsperioden, eingeschränkte Streckenführung/Tarifzonenabfolge, Mindestaufenthalt | statisch | NeTEx-EU-Profil/VDV-462 (XML) | VDV-KA, GTFS (CSV) |  |
+| Buchungs- und Bezahlmöglichkeiten | Vertriebskanäle (Webseite, App, Verkaufsstellen), Zahlungsarten und -möglichkeiten | statisch | NeTEx-EU-Profil (XML) | CSV, JSON |  |
+| Daten zum Umweltstandard und der Barrierefreiheit der eingesetzten Fahrzeuge | Fahrzeugart (Bus, U-Bahn, Straßenbahn, Kleinfahrzeug), Eigenschaften (Antriebsart einschließlich der Schadstoffklasse, Niederflur oder rollstuhlgängig, Anzahl Sitz- und Stehplätze) | statisch | NeTEx-EU-Profil/VDV-462 (XML) | GTFS (CSV) |  |
+|  | Ausfälle, Störungen | Statusänderungen bezogen auf Fahrplan, eingesetztes Fahrzeug oder Routen, Umleitungen unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432), Abweichungen zum standardmäßig eingesetzten Fahrzeug | dynamisch | SIRI PT, ET, SX (XML) | GTFS-RT (Protocol buffers), (Geo)JSON, CSV, VDV 453/454 (XML) |
+|  | Verspätungen | Abweichungen vom Soll-Fahrplan unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432) | dynamisch | SIRI PT, ET (XML) | GTFS-RT (Protocol buffers), (Geo)JSON, CSV, VDV 453/454 (XML) |
+|  | Voraussichtliche Abfahrts-/Ankunftszeit | Voraussichtliche Ankunftszeit an der Haltestelle oder am Haltepunkt und voraussichtliche Abfahrtszeit von der Haltestelle oder vom Haltepunkt unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432) | dynamisch | SIRI PT, ET, VM (XML) | GTFS-RT (Protocol buffers), VDV 453/454 (XML), (Geo)JSON, CSV |
+|  | Tatsächliche oder prognostizierte Auslastung | Gemessener oder prognostizierter Auslastungsgrad „hoch“ (75 bis 100 %), „moderat“ (50 bis 75 %) oder „gering“ (0 bis 50 %) des eingesetzten Fahrzeugs oder Obusses oder der eingesetzten Straßenbahn, bezogen auf den jeweiligen Fahrtabschnitt, unter Anwendung der Bestimmungen des Regelwerks VDV 7052 zur Erstellung von Auslastungsinformationen in der Fahrgastkommunikation | dynamisch | SIRI VM, ET, SM (XML) | GTFS-RT (Protocol buffers), VDV-454 (XML), CSV |
+| Daten im Zusammenhang mit der Beförderung von Personen im Gelegenheitsverkehr | Unternehmer oder Vermittler | Name des Anbieters, Kontaktdaten des Anbieters (Telefon, Webseite, E-Mail), Beschreibung der Dienstleistung | statisch | NeTEx-EU-Profil (XML), JSON | XML, CSV |
+| Bediengebiet und -zeiten | Gebiete, in denen die Beförderungsdienstleistung gemäß behördlicher Genehmigung angeboten wird (Taxi-, Mietwagen- und gebündelter Bedarfsverkehr) inklusive Angaben zum Pflichtfahrgebiet (Taxiverkehr); ggf. Angaben ab wann Dienste im entsprechenden Gebiet angeboten werden (Mietwagen- und gebündelter Bedarfsverkehr) | statisch | GeoJSON oder Geodaten gemäß INSPIRE-Vorgaben | XML, CSV, GML |  |
+| Preise/Beförderungsentgelte | a) Taxenverkehr: Beförderungsentgelt nach § 51 PBefG; Sonderprodukte nach § 51 Abs. 1 S. 4 PBefG; Allgemeine Beförderungsbedingungen soweit sie den Preis oder das Beförderungsentgelt betreffen. | statisch | NeTEx-EU-Profil/VDV-462 (XML) | GTFS (CSV), XML, CSV |  |
+|  |  | b) Mietwagenverkehr und gebündelter Bedarfsverkehr: Gängiger Basis-/Normalpreis, Sonderprodukte sowie behördlich nach § 51a Abs. 1 oder 2 PBefG festgelegte Entgelte inkl. Angaben zum zeitlichen oder räumlichen Geltungsbereich. Allgemeine Geschäftsbedingungen soweit sie den Preis oder das Beförderungsentgelt betreffen. |  |  |  |
+|  | Buchungs- und Bezahlmöglichkeiten | Vertriebskanäle (Webseite, App, Verkaufsstellen), Zahlungsarten und -möglichkeiten | statisch | JSON | XML, CSV |
+|  | Daten zum Umweltstandard und der Barrierefreiheit der eingesetzten Fahrzeuge | Fahrzeugart, Eigenschaften (Antriebsart einschließlich der Schadstoffklasse sowie Angaben zur Barrierefreiheit nach § 64c PBefG inkl. der Anzahl barrierefreier Fahrzeuge im Taxen- und gebündelten Bedarfsverkehr) sowie die Ordnungsnummer der Fahrzeuge | statisch | NeTEx-EU-Profil/VDV-462 (XML), JSON | XML, CSV |
+|  | Daten zu den tatsächlich abgerechneten Kosten | entfällt | dynamisch | JSON, XML | CSV |
+|  | Verfügbarkeit von Fahrzeugen im Verkehr in Echtzeit | Geokoordinaten, Fahrzeugtyp und Barrierefreiheit von für eine Fahrt verfügbaren Fahrzeugen unter Verwendung der Ordnungsnummer in Echtzeit | dynamisch | (Geo)JSON, XML | GML |
+|  | Auslastung | Auslastungsgrad (freie Sitzplätze, freie barrierefreie Sitzplätze) | dynamisch | JSON, XML | GML |
+| Daten zu Zugangsknoten und deren Infrastruktur im Linien- und Gelegenheitsverkehr | Zugangsknoten | a) Linienverkehr: Geokoordinaten von Haltestellen, Haltestellenbereichen, Haltepunkten, Bahnhöfen und anderen Zugangsknoten unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432) b) Gelegenheitsverkehr: Geokoordinaten und Adresse vom Betriebssitz oder anderen behördlich zugelassenen Stellen oder anderen Abstellorten als den Betriebssitz | statisch | a) Linienverkehr: NeTEx-EU-Profil/VDV 462 (XML) oder Geodaten gemäß INSPIRE-Vorgaben b) Gelegenheitsverkehr: (Geo)JSON oder Geodaten gemäß INSPIRE-Vorgaben | a) Linienverkehr: GTFS (CSV), Geodaten als (Geo)JSON, GML b) Gelegenheits-verkehr: XML, CSV, GML |
+|  | Infrastruktur an Zugangsknoten | Bahnsteige oder Plattformen, Zugänglichkeit wie Treppen, Rolltreppen oder Aufzüge, Fußwege, barrierefreie Zugangsmöglichkeiten, Standorte von Verkaufsstellen und Ticketautomaten (inkl. Angaben zu deren Barrierefreiheit) sowie allgemeine Informationen wie Öffnungszeiten | statisch | NeTEx-EU-Profil/VDV-462 XML) oder Geodaten gemäß INSPIRE-Vorgaben | GTFS (CSV), Geodaten als (Geo)JSON, GML |
+|  | Aktueller Betriebsstatus der Zugangsknoten und von dort vorhandener Infrastruktur | Statusänderungen an beschreibenden Eigenschaften einer Haltestelle/eines Haltepunktes (Bereiche, Masten, Haltepositionen) einschließlich Angaben zur vorübergehenden oder dauerhaften Stilllegung unter Angabe des Zeitpunkts oder Zeitraums der Stilllegung unter Verwendung der deutschlandweit einheitlichen Haltestellen-ID (VDV 432). Aktueller Zustand der Infrastruktur (wie z. B. geschlossene Zu-/Ausgänge, Bahnsteige, Verkaufsstellen, Treppenhäuser, Rolltreppen, Aufzüge, eingeschränkte barrierefreie Zugangsmöglichkeiten). | dynamisch | SIRI FM, SX (XML) oder Geodaten gemäß INSPIRE-Vorgaben | GTFS-RT (Protocol buffers), (Geo)JSON, CSV, GML |
+
+Datenprotokolle und Serviceschnittstellen
+
+Der Nationale Zugangspunkt unterstützt die im Folgenden genannten Protokolle/Schnittstellen für Datengeber und Datennehmer. Die Protokolle/Schnittstellen können unabhängig voneinander gewählt werden. Details der Verwendung der Protokolle werden vom Nationalen Zugangspunkt festgelegt und in dessen technischer Dokumentation beschrieben.
 
 – HTTPS: Komplette Datensätze (sowohl zeichenbasiert als auch binär-kodiert) können per HTTPS-Protokoll ausgetauscht werden.
 
@@ -119,3 +155,5 @@ a) Taxenverkehr: Beförderungsentgelt nach § 51 PBefG; Sonderprodukte nach § 5
 – REST: Komplette, JSON-kodierte Datensätze können per REST (basierend auf HTTPS) ausgetauscht werden.
 
 Werden Daten über Webservices mit anderen WSDL-Spezifikationen oder über andere Serviceschnittstellen (zum Beispiel OGC-konforme WMS/WFS) bereitgestellt, insbesondere um Dritten eine nach Aufrufparametern gestaltete, datennehmerspezifische Antwort zu übermitteln, kann der Nationale Zugangspunkt für die Speicherung der Metadaten der Webservices und zur Vermittlung des Datenaustausches zwischen Datengeber und Datennehmer genutzt werden. Der Aufruf der Dienste findet jedoch direkt zwischen Datennehmer- und Datengebersystem statt.
+
+Können ergänzend bereitgestellt werden oder alternativ zum geforderten Datenformat, bis dieses produktiv eingesetzt wird.

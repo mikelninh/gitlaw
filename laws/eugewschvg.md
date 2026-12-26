@@ -2,7 +2,7 @@
 
 **Abkürzung:** EUGewSchVG
 **Ausfertigungsdatum:** 2014-12-05
-**Stand:** Geändert durch Art. 5 G v. 10.8.2021 I 3424
+**Stand:** Zuletzt geändert durch Art. 6 G v. 2.7.2026 I Nr. 198
 
 ---
 
@@ -32,6 +32,10 @@ Im Sinne dieses Abschnitts ist
 
 6. gefährdende Person eine natürliche Person, vor der die geschützte Person durch eine Europäische Schutzanordnung geschützt wird.
 
+### § 2a — Gestattung der Anhörung mittels Videokonferenz oder Fernkommunikation
+
+Für Ersuchen der Anordnungsbehörde eines anderen Mitgliedstaats um Gestattung der Anhörung einer Person mittels Videokonferenz oder Fernkommunikation nach Artikel 6 Absatz 1 Buchstabe e der Verordnung (EU) 2023/2844 ist das Familiengericht ausschließlich zuständig, in dessen Bezirk sich die anzuhörende Person aufhält.
+
 ### § 3 — Entgegennahme und Übermittlung eines Antrags auf Erlass einer Europäischen Schutzanordnung
 
 (1) Für die Entgegennahme eines Antrags auf Erlass einer Europäischen Schutzanordnung ist das Familiengericht ausschließlich zuständig, in dessen Bezirk sich die geschützte Person aufhält.
@@ -48,21 +52,51 @@ Im Sinne dieses Abschnitts ist
 
 (3) Enthält die Europäische Schutzanordnung nicht mindestens die Angaben gemäß § 6 Nummer 1 in deutscher Sprache, unterrichtet das Gericht die Anordnungsbehörde hierüber unverzüglich in schriftlicher Form und setzt ihr eine angemessene Frist zur Vervollständigung.
 
-### § 5 — Zuständigkeitskonzentration
+### § 5 — Zuständigkeitskonzentration; Verordnungsermächtigungen
 
 (1) In Verfahren über eine in den §§ 3 und 4 bezeichnete Sache ist das Familiengericht zuständig, in dessen Bezirk ein Oberlandesgericht seinen Sitz hat, für den Bezirk dieses Oberlandesgerichts.
 
 (2) Im Bezirk des Kammergerichts entscheidet das Familiengericht Pankow.
 
-(3) Die Landesregierungen werden ermächtigt, diese Zuständigkeit durch Rechtsverordnungen einem anderen Familiengericht des Oberlandesgerichtsbezirks oder, wenn in einem Land mehrere Oberlandesgerichte errichtet sind, einem Familiengericht für die Bezirke aller oder mehrerer Oberlandesgerichte zuzuweisen. Sie können die Ermächtigungen auf die Landesjustizverwaltungen übertragen.
+(3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung diese Zuständigkeit einem anderen Familiengericht des Oberlandesgerichtsbezirks oder, wenn in einem Land mehrere Oberlandesgerichte errichtet sind, einem Familiengericht für die Bezirke aller oder mehrerer Oberlandesgerichte zuzuweisen. Diese Ermächtigung kann von der jeweiligen Landesregierung durch Rechtsverordnung auf die Landesjustizverwaltung übertragen werden.
+
+(4) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zuständigkeit nach § 2a einem in den Absätzen 1 oder 2 oder einem durch Rechtsverordnung nach Absatz 3 bezeichneten Familiengericht zuzuweisen. Diese Ermächtigung kann von der jeweiligen Landesregierung durch Rechtsverordnung auf die Landesjustizverwaltung übertragen werden.
 
 ### § 6 — Versagung der Anerkennung einer Europäischen Schutzanordnung
 
 Die Anerkennung kann nur versagt werden, wenn
 
-1. die Europäische Schutzanordnung nicht mindestens folgende Angaben in deutscher Sprache enthält und diese auch binnen der gemäß § 4 Absatz 3 gesetzten Frist nicht vervollständigt worden sind: a)Name, Anschrift und Staatsangehörigkeit der geschützten Person sowie Name, Anschrift und Staatsangehörigkeit ihres Vormunds oder ihres Vertreters, wenn sie minderjährig oder geschäftsunfähig ist,b)Tag, ab dem die geschützte Person im Inland ihren Wohnsitz hat oder sich dort aufhalten möchte, und der Zeitraum oder die Zeiträume des Aufenthalts, sofern bekannt,c)Name, Anschrift, Telefon- und Faxnummer sowie E-Mail-Adresse der Anordnungsbehörde,d)Angaben zu dem Rechtsakt (beispielsweise Nummer und Datum), der die Schutzmaßnahme, die dem Erlass der Europäischen Schutzanordnung zugrunde liegt, enthält,e)Zusammenfassung des Sachverhalts und der Umstände, die zum Erlass der Schutzmaßnahme geführt haben,f)Verbote oder Beschränkungen, die der gefährdenden Person mit der der Europäischen Schutzanordnung zugrunde liegenden Schutzmaßnahme auferlegt wurden, Dauer dieser Verbote oder Beschränkungen und gegebenenfalls Angabe der Sanktionen, die ein Verstoß gegen diese Verbote oder Beschränkungen nach sich zieht,g)soweit vorliegend, Angaben zu einer verwendeten technischen Vorrichtung, die der geschützten Person oder der gefährdenden Person als Mittel zur Vollstreckung der Schutzmaßnahme zur Verfügung gestellt wurde,h)Name, Anschrift und Staatsangehörigkeit der gefährdenden Person,i)sofern diese Angaben der Anordnungsbehörde bekannt sind, Angaben darüber, ob der geschützten Person oder der gefährdenden Person im anordnenden Staat Verfahrenskostenhilfe gewährt worden ist,j)soweit vorliegend, eine Beschreibung sonstiger Umstände, die auf die Bewertung der Gefahr, die der geschützten Person droht, Einfluss haben könnten,k)soweit zutreffend, ein Hinweis, dass ein Urteil im Sinne des Artikels 2 des Rahmenbeschlusses 2008/947/JI des Rates vom 27. November 2008 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung auf Urteile und Bewährungsentscheidungen im Hinblick auf die Überwachung von Bewährungsmaßnahmen und alternativen Sanktionen (ABl. L 337 vom 16.12.2008, S. 102), der durch Rahmenbeschluss 2009/299/JI (ABl. L 81 vom 27.3.2009, S. 24) geändert worden ist, oder eine Entscheidung über Überwachungsmaßnahmen im Sinne des Artikels 4 des Rahmenbeschlusses 2009/829/JI des Rates vom 23. Oktober 2009 über die Anwendung – zwischen den Mitgliedstaaten der Europäischen Union – des Grundsatzes der gegenseitigen Anerkennung auf Entscheidungen über Überwachungsmaßnahmen als Alternative zur Untersuchungshaft (ABl. L 294 vom 11.11.2009, S. 20) bereits einem anderen Mitgliedstaat übermittelt wurde, sofern es sich dabei nicht um die Bundesrepublik Deutschland handelt, sowie Angabe der für die Vollstreckung dieses Urteils oder dieser Entscheidung zuständigen Behörde dieses anderen Mitgliedstaates, Name, Anschrift und Staatsangehörigkeit der geschützten Person sowie Name, Anschrift und Staatsangehörigkeit ihres Vormunds oder ihres Vertreters, wenn sie minderjährig oder geschäftsunfähig ist, Tag, ab dem die geschützte Person im Inland ihren Wohnsitz hat oder sich dort aufhalten möchte, und der Zeitraum oder die Zeiträume des Aufenthalts, sofern bekannt, Name, Anschrift, Telefon- und Faxnummer sowie E-Mail-Adresse der Anordnungsbehörde, Angaben zu dem Rechtsakt (beispielsweise Nummer und Datum), der die Schutzmaßnahme, die dem Erlass der Europäischen Schutzanordnung zugrunde liegt, enthält, Zusammenfassung des Sachverhalts und der Umstände, die zum Erlass der Schutzmaßnahme geführt haben, Verbote oder Beschränkungen, die der gefährdenden Person mit der der Europäischen Schutzanordnung zugrunde liegenden Schutzmaßnahme auferlegt wurden, Dauer dieser Verbote oder Beschränkungen und gegebenenfalls Angabe der Sanktionen, die ein Verstoß gegen diese Verbote oder Beschränkungen nach sich zieht, soweit vorliegend, Angaben zu einer verwendeten technischen Vorrichtung, die der geschützten Person oder der gefährdenden Person als Mittel zur Vollstreckung der Schutzmaßnahme zur Verfügung gestellt wurde, Name, Anschrift und Staatsangehörigkeit der gefährdenden Person, sofern diese Angaben der Anordnungsbehörde bekannt sind, Angaben darüber, ob der geschützten Person oder der gefährdenden Person im anordnenden Staat Verfahrenskostenhilfe gewährt worden ist, soweit vorliegend, eine Beschreibung sonstiger Umstände, die auf die Bewertung der Gefahr, die der geschützten Person droht, Einfluss haben könnten, soweit zutreffend, ein Hinweis, dass ein Urteil im Sinne des Artikels 2 des Rahmenbeschlusses 2008/947/JI des Rates vom 27. November 2008 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung auf Urteile und Bewährungsentscheidungen im Hinblick auf die Überwachung von Bewährungsmaßnahmen und alternativen Sanktionen (ABl. L 337 vom 16.12.2008, S. 102), der durch Rahmenbeschluss 2009/299/JI (ABl. L 81 vom 27.3.2009, S. 24) geändert worden ist, oder eine Entscheidung über Überwachungsmaßnahmen im Sinne des Artikels 4 des Rahmenbeschlusses 2009/829/JI des Rates vom 23. Oktober 2009 über die Anwendung – zwischen den Mitgliedstaaten der Europäischen Union – des Grundsatzes der gegenseitigen Anerkennung auf Entscheidungen über Überwachungsmaßnahmen als Alternative zur Untersuchungshaft (ABl. L 294 vom 11.11.2009, S. 20) bereits einem anderen Mitgliedstaat übermittelt wurde, sofern es sich dabei nicht um die Bundesrepublik Deutschland handelt, sowie Angabe der für die Vollstreckung dieses Urteils oder dieser Entscheidung zuständigen Behörde dieses anderen Mitgliedstaates,
+1. die Europäische Schutzanordnung nicht mindestens folgende Angaben in deutscher Sprache enthält und diese auch binnen der gemäß § 4 Absatz 3 gesetzten Frist nicht vervollständigt worden sind:
 
-2. der Europäischen Schutzanordnung keine Schutzmaßnahme zugrunde liegt, mit der der gefährdenden Person eines oder mehrere der folgenden Verbote oder Beschränkungen auferlegt wurden: a)das Verbot des Betretens bestimmter Räumlichkeiten, Orte oder festgelegter Gebiete, in oder an denen sich die geschützte Person aufhält oder die sie aufsucht,b)das Verbot jeglicher Form der Kontaktaufnahme mit der geschützten Person oder eine Regelung dazu oderc)das Verbot, sich der geschützten Person auf eine geringere als die festgelegte Entfernung zu nähern, oder eine Regelung dazu, das Verbot des Betretens bestimmter Räumlichkeiten, Orte oder festgelegter Gebiete, in oder an denen sich die geschützte Person aufhält oder die sie aufsucht, das Verbot jeglicher Form der Kontaktaufnahme mit der geschützten Person oder eine Regelung dazu oder das Verbot, sich der geschützten Person auf eine geringere als die festgelegte Entfernung zu nähern, oder eine Regelung dazu,
+a) Name, Anschrift und Staatsangehörigkeit der geschützten Person sowie Name, Anschrift und Staatsangehörigkeit ihres Vormunds oder ihres Vertreters, wenn sie minderjährig oder geschäftsunfähig ist,
+
+b) Tag, ab dem die geschützte Person im Inland ihren Wohnsitz hat oder sich dort aufhalten möchte, und der Zeitraum oder die Zeiträume des Aufenthalts, sofern bekannt,
+
+c) Name, Anschrift, Telefon- und Faxnummer sowie E-Mail-Adresse der Anordnungsbehörde,
+
+d) Angaben zu dem Rechtsakt (beispielsweise Nummer und Datum), der die Schutzmaßnahme, die dem Erlass der Europäischen Schutzanordnung zugrunde liegt, enthält,
+
+e) Zusammenfassung des Sachverhalts und der Umstände, die zum Erlass der Schutzmaßnahme geführt haben,
+
+f) Verbote oder Beschränkungen, die der gefährdenden Person mit der der Europäischen Schutzanordnung zugrunde liegenden Schutzmaßnahme auferlegt wurden, Dauer dieser Verbote oder Beschränkungen und gegebenenfalls Angabe der Sanktionen, die ein Verstoß gegen diese Verbote oder Beschränkungen nach sich zieht,
+
+g) soweit vorliegend, Angaben zu einer verwendeten technischen Vorrichtung, die der geschützten Person oder der gefährdenden Person als Mittel zur Vollstreckung der Schutzmaßnahme zur Verfügung gestellt wurde,
+
+h) Name, Anschrift und Staatsangehörigkeit der gefährdenden Person,
+
+i) sofern diese Angaben der Anordnungsbehörde bekannt sind, Angaben darüber, ob der geschützten Person oder der gefährdenden Person im anordnenden Staat Verfahrenskostenhilfe gewährt worden ist,
+
+j) soweit vorliegend, eine Beschreibung sonstiger Umstände, die auf die Bewertung der Gefahr, die der geschützten Person droht, Einfluss haben könnten,
+
+k) soweit zutreffend, ein Hinweis, dass ein Urteil im Sinne des Artikels 2 des Rahmenbeschlusses 2008/947/JI des Rates vom 27. November 2008 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung auf Urteile und Bewährungsentscheidungen im Hinblick auf die Überwachung von Bewährungsmaßnahmen und alternativen Sanktionen (ABl. L 337 vom 16.12.2008, S. 102), der durch Rahmenbeschluss 2009/299/JI (ABl. L 81 vom 27.3.2009, S. 24) geändert worden ist, oder eine Entscheidung über Überwachungsmaßnahmen im Sinne des Artikels 4 des Rahmenbeschlusses 2009/829/JI des Rates vom 23. Oktober 2009 über die Anwendung – zwischen den Mitgliedstaaten der Europäischen Union – des Grundsatzes der gegenseitigen Anerkennung auf Entscheidungen über Überwachungsmaßnahmen als Alternative zur Untersuchungshaft (ABl. L 294 vom 11.11.2009, S. 20) bereits einem anderen Mitgliedstaat übermittelt wurde, sofern es sich dabei nicht um die Bundesrepublik Deutschland handelt, sowie Angabe der für die Vollstreckung dieses Urteils oder dieser Entscheidung zuständigen Behörde dieses anderen Mitgliedstaates,
+
+2. der Europäischen Schutzanordnung keine Schutzmaßnahme zugrunde liegt, mit der der gefährdenden Person eines oder mehrere der folgenden Verbote oder Beschränkungen auferlegt wurden:
+
+a) das Verbot des Betretens bestimmter Räumlichkeiten, Orte oder festgelegter Gebiete, in oder an denen sich die geschützte Person aufhält oder die sie aufsucht,
+
+b) das Verbot jeglicher Form der Kontaktaufnahme mit der geschützten Person oder eine Regelung dazu oder
+
+c) das Verbot, sich der geschützten Person auf eine geringere als die festgelegte Entfernung zu nähern, oder eine Regelung dazu,
 
 3. die gefährdende Person nach innerstaatlichem Recht Immunität genießt und diese Immunität den Erlass von Maßnahmen auf der Grundlage der Europäischen Schutzanordnung unmöglich macht oder
 
@@ -95,6 +129,8 @@ Gegen die Entscheidung, mit der die Anerkennung abgelehnt wird, findet die Besch
 1. die Anordnungsbehörde und
 
 2. die mit der Überwachung befasste Behörde des Mitgliedstaates, der gemäß Rahmenbeschluss 2008/947/JI die Überwachung der der gefährdenden Person auferlegten Bewährungsmaßnahmen oder alternativen Sanktionen oder gemäß Rahmenbeschluss 2009/829/JI die Überwachung der gegen die gefährdende Person zur Vermeidung von Untersuchungshaft verhängten Auflagen und Weisungen übernommen hat.
+
+Das ausgefüllte Formblatt ist in die Amtssprache oder eine der Amtssprachen des anordnenden Mitgliedstaates und des Mitgliedstaates der Überwachung zu übersetzen.
 
 (2) In den Fällen des Absatzes 1 teilt das Gericht den Verstoß der zuständigen Polizeibehörde und anderen öffentlichen Stellen, die von der Durchführung der nach § 9 Absatz 1 erlassenen Maßnahme betroffen sind, unverzüglich mit. Die geschützte Person und die gefährdende Person sollen über die Mitteilung unterrichtet werden.
 
@@ -166,6 +202,8 @@ Für die Zwangsvollstreckung ist das Familiengericht ausschließlich örtlich zu
 
 2. die Zwangsvollstreckung durchgeführt werden soll.
 
+Für den Bezirk des Kammergerichts entscheidet das Amtsgericht Pankow.
+
 ### § 20 — Anpassung eines ausländischen Titels
 
 (1) Das Gericht passt den ausländischen Titel nach Artikel 11 der Verordnung (EU) Nr. 606/2013 an, soweit dies erforderlich ist, um ihm Wirkung zu verleihen.
@@ -200,4 +238,74 @@ Der Antrag nach § 95 Absatz 1 des Gesetzes über das Verfahren in Familiensache
 
 Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer einer bestimmten vollstreckbaren Anordnung nach § 9 Absatz 1 dieses Gesetzes in Verbindung mit § 1 Absatz 1 Satz 1 oder Satz 3 des Gewaltschutzgesetzes, jeweils auch in Verbindung mit § 1 Absatz 2 Satz 1 des Gewaltschutzgesetzes, zuwiderhandelt. Die Strafbarkeit nach anderen Vorschriften bleibt unberührt.
 
-### Anlage — (zu § 10 Absatz 3)
+### Anlage — (zu § 10 Absatz 3) Formblatt zur Meldung eines Verstoßes gegen eine aufgrund der Europäischen Schutzanordnung erlassene Maßnahme
+
+(Fundstelle: BGBl. I 2014, 1969 - 1971)
+
+Die in diesem Formblatt enthaltenen Daten sind vertraulich zu behandeln.
+
+| 1 | Nähere Angaben zu der gefährdenden Person |  |
+| --- | --- | --- |
+| 1.1 | Familienname: |  |
+| 1.2 | Vorname(n): |  |
+| 1.3 | Ggf. Geburtsname oder früherer Name: |  |
+| 1.4 | Ggf. Aliasname(n): |  |
+| 1.5 | Geschlecht: |  |
+| 1.6 | Staatsangehörigkeit: |  |
+| 1.7 | Kennnummer oder Sozialversicherungsnummer (sofern vorhanden): |  |
+| 1.8 | Geburtsdatum: |  |
+| 1.9 | Geburtsort: |  |
+| 1.10 | Anschrift: |  |
+| 1.11 | Sprache oder Sprachen, die die gefährdende Person versteht (sofern bekannt): |  |
+| 2 | Nähere Angaben zu der geschützten Person |  |
+| 2.1 | Familienname: |  |
+| 2.2 | Vorname(n): |  |
+| 2.3 | Ggf. Geburtsname oder früherer Name: |  |
+| 2.4 | Geschlecht: |  |
+| 2.5 | Staatsangehörigkeit: |  |
+| 2.6 | Geburtsdatum: |  |
+| 2.7 | Geburtsort: |  |
+| 2.8 | Anschrift: |  |
+| 2.9 | Sprache oder Sprachen, die die geschützte Person versteht (sofern bekannt): |  |
+| 3 | Nähere Angaben zu der Europäischen Schutzanordnung |  |
+| 3.1 | Die Anordnung wurde erlassen am: |  |
+| 3.2 | Aktenzeichen (sofern vorhanden): |  |
+| 3.3 | Behörde, die die Anordnung erlassen hat |  |
+| 3.3.1 | Offizielle Bezeichnung: |  |
+| 3.3.2 | Anschrift: |  |
+| 4 | Behörde, die für die Vollstreckung einer Schutzmaßnahme zuständig ist, die eventuell im ausführenden Staat erlassen worden ist |  |
+| 4.1 | Offizielle Bezeichnung: |  |
+| 4.2 | Zu kontaktierende Person |  |
+| 4.2.1 | Name: |  |
+| 4.2.2 | Funktion (Verwendungsbezeichnung/Dienstrang): |  |
+| 4.2.3 | Vollständige Anschrift: |  |
+| 4.2.4 | Telefonnummer (Ländervorwahl) (Regional-/Ortsnetzkennzahl) (Nummer): |  |
+| 4.2.5 | Faxnummer (Ländervorwahl) (Regional-/Ortsnetzkennzahl) (Nummer): |  |
+| 4.2.6 | E-Mail: |  |
+| 4.2.7 | Sprachen, die für die Verständigung genutzt werden können: |  |
+| 5 | Verstoß gegen das/die von den zuständigen Behörden des vollstreckenden Staates nach Anerkennung der Europäischen Schutzanordnung auferlegte(n) Verbot(e) oder Beschränkung(en) und/oder sonstige Erkenntnisse, die eine weitere Entscheidung nach sich ziehen könnten |  |
+| 5.1 | Der Verstoß betrifft das/die folgende(n) Verbot(e) oder Beschränkung(en) (Mehrfachwahl möglich): |  |
+|  | – | ein Verbot des Betretens bestimmter Räumlichkeiten, Orte oder festgelegter Gebiete, in beziehungsweise an denen sich die geschützte Person aufhält oder die sie aufsucht; |
+|  | – | ein Verbot oder eine Regelung jeglicher Form der Kontaktaufnahme – auch telefonisch, auf elektronischem Weg oder per Post oder Fax oder mit anderen Mitteln – mit der geschützten Person; |
+|  | – | ein Verbot, sich der geschützten Person auf eine geringere als die festgelegte Entfernung zu nähern, oder eine entsprechende Regelung; |
+|  | – | andere von den zuständigen Behörden des vollstreckenden Staates nach Anerkennung der Europäischen Schutzanordnung getroffene Maßnahmen, die sich auf die Schutzmaßnahme beziehen, die der Europäischen Schutzanordnung zugrunde liegt. |
+| 5.2 | Beschreibung des Verstoßes/der Verstöße (Ort, Datum und nähere Umstände): |  |
+| 5.3 | Maßnahmen, die im vollstreckenden Staat infolge des Verstoßes ergriffen wurden: |  |
+| 5.4 | Mögliche Rechtsfolgen des Verstoßes im Vollstreckungsstaat: |  |
+| 5.5 | Sonstige Erkenntnisse, die eine weitere Entscheidung nach sich ziehen könnten, und Beschreibung dieser Erkenntnisse: |  |
+| 6 | Nähere Angaben zu der im vollstreckenden Staat zu kontaktierenden Person, falls zusätzliche Informationen zu dem Verstoß eingeholt werden sollen |  |
+| 6.1 | Familienname: |  |
+| 6.2 | Vorname(n): |  |
+| 6.3 | Anschrift: |  |
+| 6.4 | Telefonnummer (Ländervorwahl) (Regional-/Ortsnetzkennzahl) (Nummer): |  |
+| 6.5 | Faxnummer (Ländervorwahl) (Regional-/Ortsnetzkennzahl) (Nummer): |  |
+| 6.6 | E-Mail: |  |
+| 6.7 | Sprachen, die für die Verständigung genutzt werden können: |  |
+| 7 | Unterzeichnender |  |
+| 7.1 | Name: |  |
+| 7.2 | Funktion (Verwendungsbezeichnung/Dienstrang): |  |
+
+| Datum: |  |
+| --- | --- |
+| Unterschrift des Vertreters der das Formblatt ausstellenden Behörde zur Bestätigung der Richtigkeit des Inhalts des Formblatts: |  |
+| (Gegebenenfalls) Dienststempel: |  |

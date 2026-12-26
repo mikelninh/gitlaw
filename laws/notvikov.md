@@ -17,7 +17,11 @@ Im Sinne dieser Verordnung bezeichnet:
 
 2. „Amtsperson“ einen Notar, einen Notariatsverwalter oder eine Notarvertretung;
 
-3. „Beteiligter“ a)im Fall der Beurkundung von Willenserklärungen mittels Videokommunikation (§§ 16a bis 16e des Beurkundungsgesetzes) einen Erschienenen im Sinne des § 6 Absatz 2 des Beurkundungsgesetzes undb)im Fall der Beglaubigung einer qualifizierten elektronischen Signatur mittels Videokommunikation (§ 40a des Beurkundungsgesetzes) eine Person, welche die qualifizierte elektronische Signatur anerkennt; im Fall der Beurkundung von Willenserklärungen mittels Videokommunikation (§§ 16a bis 16e des Beurkundungsgesetzes) einen Erschienenen im Sinne des § 6 Absatz 2 des Beurkundungsgesetzes und im Fall der Beglaubigung einer qualifizierten elektronischen Signatur mittels Videokommunikation (§ 40a des Beurkundungsgesetzes) eine Person, welche die qualifizierte elektronische Signatur anerkennt;
+3. „Beteiligter“
+
+a) im Fall der Beurkundung von Willenserklärungen mittels Videokommunikation (§§ 16a bis 16e des Beurkundungsgesetzes) einen Erschienenen im Sinne des § 6 Absatz 2 des Beurkundungsgesetzes und
+
+b) im Fall der Beglaubigung einer qualifizierten elektronischen Signatur mittels Videokommunikation (§ 40a des Beurkundungsgesetzes) eine Person, welche die qualifizierte elektronische Signatur anerkennt;
 
 4. „hinzugezogene Person“ eine Person, deren Zuziehung zu einer Urkundstätigkeit nach dem Beurkundungsgesetz vorgesehen ist;
 
@@ -25,7 +29,47 @@ Im Sinne dieser Verordnung bezeichnet:
 
 6. „Nutzer“ eine Person, die das Videokommunikationssystem als Beteiligter, hinzugezogene Person oder Dritter nutzt;
 
-7. „Nutzerdaten“ folgende Daten zu einem Nutzer: a)Familienname,b)Geburtsname,c)Vornamen,d)Anrede,e)akademische Grade und Ehrengrade sowie die Bezeichnung als Professor,f)Tag der Geburt,g)Ort der Geburt,h)Anschriften,i)Staatsangehörigkeit,j)Familienstand,k)den Nutzer betreffende Eintragungen in einem öffentlichen Register,l)Nutzername,m)De-Mail-Adressen oder vergleichbare Adressen eines Zustelldienstes eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44),n)E-Mail-Adressen,o)Telefon- und Mobilfunknummern,p)Telefaxnummern undq)bezüglich eines vom Nutzer verwendeten elektronischen Identitätsnachweises oder Identifizierungsmittels nach § 16c Satz 1 des Beurkundungsgesetzes aa)die Dokumentenart,bb)der letzte Tag der Gültigkeitsdauer sowiecc)das dienste- und kartenspezifische Kennzeichen oder eine andere eindeutige Kennung; Familienname, Geburtsname, Vornamen, Anrede, akademische Grade und Ehrengrade sowie die Bezeichnung als Professor, Tag der Geburt, Ort der Geburt, Anschriften, Staatsangehörigkeit, Familienstand, den Nutzer betreffende Eintragungen in einem öffentlichen Register, Nutzername, De-Mail-Adressen oder vergleichbare Adressen eines Zustelldienstes eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44), E-Mail-Adressen, Telefon- und Mobilfunknummern, Telefaxnummern und bezüglich eines vom Nutzer verwendeten elektronischen Identitätsnachweises oder Identifizierungsmittels nach § 16c Satz 1 des Beurkundungsgesetzes aa)die Dokumentenart,bb)der letzte Tag der Gültigkeitsdauer sowiecc)das dienste- und kartenspezifische Kennzeichen oder eine andere eindeutige Kennung; die Dokumentenart, der letzte Tag der Gültigkeitsdauer sowie das dienste- und kartenspezifische Kennzeichen oder eine andere eindeutige Kennung;
+7. „Nutzerdaten“ folgende Daten zu einem Nutzer:
+
+a) Familienname,
+
+b) Geburtsname,
+
+c) Vornamen,
+
+d) Anrede,
+
+e) akademische Grade und Ehrengrade sowie die Bezeichnung als Professor,
+
+f) Tag der Geburt,
+
+g) Ort der Geburt,
+
+h) Anschriften,
+
+i) Staatsangehörigkeit,
+
+j) Familienstand,
+
+k) den Nutzer betreffende Eintragungen in einem öffentlichen Register,
+
+l) Nutzername,
+
+m) De-Mail-Adressen oder vergleichbare Adressen eines Zustelldienstes eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44),
+
+n) E-Mail-Adressen,
+
+o) Telefon- und Mobilfunknummern,
+
+p) Telefaxnummern und
+
+q) bezüglich eines vom Nutzer verwendeten elektronischen Identitätsnachweises oder Identifizierungsmittels nach § 16c Satz 1 des Beurkundungsgesetzes
+
+aa) die Dokumentenart,
+
+bb) der letzte Tag der Gültigkeitsdauer sowie
+
+cc) das dienste- und kartenspezifische Kennzeichen oder eine andere eindeutige Kennung;
 
 8. „Sachverhaltsdaten“ Daten zu den Einzelheiten einer Urkundstätigkeit einschließlich der dafür relevanten oder zu prüfenden personenbezogenen Daten und Verfahrensinformationen.
 
@@ -75,6 +119,8 @@ Im Sinne dieser Verordnung bezeichnet:
 
 11. dienste- und kartenspezifische Kennzeichen.
 
+Bei Verwendung eines elektronischen Identifizierungsmittels nach § 16c Satz 1 Nummer 2 des Beurkundungsgesetzes sind die in Satz 3 Nummer 1 bis 10 genannten Daten sowie die eindeutige Kennung auszulesen und als Nutzerdaten zu speichern, soweit sie in dem Datensatz des elektronischen Identifizierungsmittels enthalten sind.
+
 (4) Die technische Zugangsberechtigung nach § 2 Absatz 2 Satz 1 ist von der Amtsperson einzuräumen, bei der die Person beschäftigt ist. Diese Amtsperson kann den bei ihr beschäftigten Personen auch die Befugnis einräumen, weitere technische Zugangsberechtigungen nach § 2 Absatz 2 Satz 1 zu erteilen. Befugnisse nach Satz 2 können in ihrem Umfang eingeschränkt werden. Der beschäftigenden Amtsperson im Sinne dieses Absatzes steht deren Notarvertretung gleich.
 
 ### § 4 — Wegfall und Entziehung der technischen Zugangsberechtigung
@@ -113,7 +159,15 @@ Im Sinne dieser Verordnung bezeichnet:
 
 2. bei der befassten Amtsperson beschäftigte Personen, soweit ihnen eine technische Zugangsberechtigung eingeräumt worden ist, sowie
 
-3. folgende Nutzer: a)der Nutzer, der den Vorgang selbst erstellt hat,b)der Nutzer, der die Erstellung durch eine Amtsperson veranlasst hat, undc)die Nutzer, denen der Zugriff eingeräumt worden ist. der Nutzer, der den Vorgang selbst erstellt hat, der Nutzer, der die Erstellung durch eine Amtsperson veranlasst hat, und die Nutzer, denen der Zugriff eingeräumt worden ist.
+3. folgende Nutzer:
+
+a) der Nutzer, der den Vorgang selbst erstellt hat,
+
+b) der Nutzer, der die Erstellung durch eine Amtsperson veranlasst hat, und
+
+c) die Nutzer, denen der Zugriff eingeräumt worden ist.
+
+Die Befugnis, Nutzern den Zugriff auf einen Vorgang einzuräumen (Satz 1 Nummer 3 Buchstabe c), haben die nach Satz 1 Nummer 1 bis 3 Buchstabe b zugriffsberechtigten Personen.
 
 (3) Geht die Zuständigkeit der befassten Amtsperson für die Verwahrung ihrer Akten und Verzeichnisse auf eine andere Amtsperson über, so soll die befasste Amtsperson den Zugriff auf die Vorgänge, die sie erstellt hat oder mit denen sie auf Veranlassung eines Nutzers befasst ist, auf die andere Amtsperson überleiten. Wird der anderen Amtsperson der Zugriff auf die Vorgänge nach Satz 1 nicht durch die befasste Amtsperson übergeleitet, so ist er durch die Notarkammer einzuräumen. Die Einräumung erfolgt aufgrund eines Beschlusses des Vorstands der Notarkammer. Kann ein Beschluss des Vorstands nicht rechtzeitig herbeigeführt werden, so entscheidet der Präsident der Notarkammer. In diesem Fall ist die Entscheidung des Vorstands unverzüglich nachzuholen. Sobald der anderen Amtsperson der Zugriff auf die Vorgänge nach Satz 1 gewährt worden ist, gilt sie als die mit diesen Vorgängen befasste Amtsperson.
 
@@ -134,6 +188,8 @@ Im Sinne dieser Verordnung bezeichnet:
 2. bei der befassten Amtsperson beschäftigte Personen, denen eine technische Zugangsberechtigung eingeräumt worden ist, sowie
 
 3. den betroffenen Nutzer.
+
+Satz 1 gilt nicht für Nutzerdaten nach § 1 Nummer 7 Buchstabe a bis e sowie für in Sachverhaltsdaten oder in elektronischen Dokumenten enthaltene personenbezogene Daten.
 
 ### § 6 — Sicherungsmaßnahmen gegen Missbrauch
 
@@ -183,7 +239,7 @@ Das Videokommunikationssystem ist für Amtspersonen und die bei diesen beschäft
 
 2. bei Verwendung eines elektronischen Identifizierungsmittels nach § 16c Satz 1 Nummer 2 des Beurkundungsgesetzes die in § 3 Absatz 3 Satz 3 Nummer 1 bis 8 genannten Daten, soweit sie in dem Datensatz des elektronischen Identifizierungsmittels enthalten sind.
 
-(3) Das Videokommunikationssystem hat einen Lichtbildabgleich durch die Amtsperson zu ermöglichen. Hierzu ist mit Zustimmung des Inhabers das elektronische Speicher- und Verarbeitungsmedium eines in
+(3) Das Videokommunikationssystem hat einen Lichtbildabgleich durch die Amtsperson zu ermöglichen. Hierzu ist mit Zustimmung des Inhabers das elektronische Speicher- und Verarbeitungsmedium eines in § 16c Satz 2 des Beurkundungsgesetzes genannten amtlichen Ausweises, Passes oder elektronischen Aufenthaltstitels nach dem Stand der Technik auszulesen. Die Echtheit und Gültigkeit des Ausweises, Passes oder elektronischen Aufenthaltstitels sowie die Manipulationsfreiheit der ausgelesenen Daten sind nach dem Stand der Technik zu prüfen. Von den ausgelesenen Daten sind an die Amtsperson zu übermitteln:
 
 1. das Lichtbild,
 
@@ -196,6 +252,8 @@ Das Videokommunikationssystem ist für Amtspersonen und die bei diesen beschäft
 5. der ausstellende Staat und
 
 6. die Dokumentenart.
+
+Ausgelesene Daten, die nicht an die Amtsperson zu übermitteln sind, sind unverzüglich zu löschen.
 
 ### § 11 — Übermittlung elektronischer Dokumente zur Durchsicht
 
@@ -269,6 +327,8 @@ Das Videokommunikationssystem ist für Amtspersonen und die bei diesen beschäft
 
 3. die Umsetzung der Vorgaben dieser Verordnung.
 
+In dem Funktions- und Sicherheitskonzept sind zudem die Mindestanforderungen an die zur Nutzung des Videokommunikationssystems erforderliche technische Ausstattung festzulegen. Das Funktions- und Sicherheitskonzept und dessen Umsetzung sind durch die Bundesnotarkammer regelmäßig zu überprüfen.
+
 (3) Die Bundesnotarkammer hat in dem Funktions- und Sicherheitskonzept geeignete technische und organisatorische Maßnahmen festzulegen, um die Betriebsbereitschaft des Videokommunikationssystems zur Vornahme von Urkundstätigkeiten mittels Videokommunikation zu gewährleisten. Bei der Festlegung der folgenden Merkmale hat die Bundesnotarkammer insbesondere zu berücksichtigen, welche Auswirkungen diese auf die Datenübermittlung und die Funktionsfähigkeit des Videokommunikationssystems sowie auf seine Eignung zur Erfüllung der im Rahmen von Urkundstätigkeiten bestehenden notariellen Amtspflichten haben können:
 
 1. Struktur,
@@ -291,7 +351,11 @@ Das Videokommunikationssystem ist für Amtspersonen und die bei diesen beschäft
 
 (4) Datenschutzrechtlich verantwortlich ist
 
-1. die Bundesnotarkammer a)für die technischen und organisatorischen Maßnahmen der Datensicherheit undb)für die mittels des Videokommunikationssystems verarbeiteten Daten, soweit nicht nach Nummer 2 eine Amtsperson verantwortlich ist, sowie für die technischen und organisatorischen Maßnahmen der Datensicherheit und für die mittels des Videokommunikationssystems verarbeiteten Daten, soweit nicht nach Nummer 2 eine Amtsperson verantwortlich ist, sowie
+1. die Bundesnotarkammer
+
+a) für die technischen und organisatorischen Maßnahmen der Datensicherheit und
+
+b) für die mittels des Videokommunikationssystems verarbeiteten Daten, soweit nicht nach Nummer 2 eine Amtsperson verantwortlich ist, sowie
 
 2. die mit einem Vorgang befasste Amtsperson für die in dem Vorgang zusammengefassten Daten.
 

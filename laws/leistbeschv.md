@@ -1,5 +1,4 @@
-# Rechtsverordnung über die Beteiligung sachverständiger Stellen der
-gewerblichen Wirtschaft an dem Verfahren der Erteilung von Leistungsbescheiden
+# Rechtsverordnung über die Beteiligung sachverständiger Stellen der gewerblichen Wirtschaft an dem Verfahren der Erteilung von Leistungsbescheiden
 
 **Abkürzung:** LeistBeschV
 **Ausfertigungsdatum:** 1962-12-13

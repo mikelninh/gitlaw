@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Gerüstbauer-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Gerüstbauer-Handwerk
 
 **Abkürzung:** GerüstbMstrV
 **Ausfertigungsdatum:** 2000-12-12
@@ -110,6 +108,8 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 3. eine Wetterschutzeinhausung.
 
+Für die vorgegebenen fehlerhaften Gerüstkonstruktionen sind Lösungsmöglichkeiten aufzuzeigen, die Mängel sind zu beseitigen. Die Überprüfung erfolgt auf der Grundlage der einschlägigen Normen und Vorschriften anhand der statischen Berechnungen dieser Einrüstungen, die der Meisterprüfungsausschuss zur Verfügung stellt.
+
 ### § 7 — Gliederung, Prüfungsdauer und Bestehen des Teils II
 
 (1) Durch die Prüfung in Teil II soll der Prüfling durch Verknüpfung technologischer, ablauf- und verfahrenstechnischer, werkstofftechnischer und mathematischer Kenntnisse nachweisen, dass er Probleme analysieren und bewerten sowie geeignete Lösungswege aufzeigen und dokumentieren kann.
@@ -124,11 +124,63 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In jedem der Prüfungsfächer ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss. Dabei sind im Einzelnen folgende Qualifikationen nachzuweisen:
 
-1. Gerüstbautechnik: Der Prüfling soll nachweisen, dass er in der Lage ist, Gerüstkonstruktionen unter Beachtung der einschlägigen Normen und Vorschriften zu planen, zu entwerfen und zu berechnen. Hierfür kommen in Betracht:a)Gerüstbauarten, Ausführungsarten, Verwendungsarten, Verbindungsarten, Belagarten, Überbrückungsarten oder Gerüstgruppen beschreiben, analysieren und bewerten,b)Lasteinleitung und Lastabtragung, Tragverhalten von Gerüstkonstruktionen und Gerüstbauteilen berechnen,c)Untergründe und Aufhängepunkte beurteilen, Auswirkungen von konstruktiven und ausführungstechnischen Mängeln auf die Funktion darstellen. Gerüstbauarten, Ausführungsarten, Verwendungsarten, Verbindungsarten, Belagarten, Überbrückungsarten oder Gerüstgruppen beschreiben, analysieren und bewerten, Lasteinleitung und Lastabtragung, Tragverhalten von Gerüstkonstruktionen und Gerüstbauteilen berechnen, Untergründe und Aufhängepunkte beurteilen, Auswirkungen von konstruktiven und ausführungstechnischen Mängeln auf die Funktion darstellen. Als Gerüstbauarten für die Buchstaben a bis c kommen in Betracht:aa)Traggerüste,bb)Arbeitsgerüste,cc)Schutzgerüste einschließlich Schutzmaßnahmen,dd)Sonderkonstruktionen,ee)horizontal oder vertikal bewegliche Arbeitsplattformen. Traggerüste, Arbeitsgerüste, Schutzgerüste einschließlich Schutzmaßnahmen, Sonderkonstruktionen, horizontal oder vertikal bewegliche Arbeitsplattformen.
+1. Gerüstbautechnik:
 
-2. Auftragsabwicklung: Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablauftechnischen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Gerüstbaubetrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Hierfür kommen in Betracht:a)Vor- und Nachkalkulation durchführen,b)Einsatz von Material, Geräten und Personal planen,c)Vermessungstechniken darstellen,d)Montageanweisungen erstellen,e)Brauchbarkeitsnachweise darstellen,f)Prüfung und Freigabe von Gerüstbauleistungen darstellen,g)Gerüstbauleistungen aufmessen und abrechnen. Vor- und Nachkalkulation durchführen, Einsatz von Material, Geräten und Personal planen, Vermessungstechniken darstellen, Montageanweisungen erstellen, Brauchbarkeitsnachweise darstellen, Prüfung und Freigabe von Gerüstbauleistungen darstellen, Gerüstbauleistungen aufmessen und abrechnen.
+Der Prüfling soll nachweisen, dass er in der Lage ist, Gerüstkonstruktionen unter Beachtung der einschlägigen Normen und Vorschriften zu planen, zu entwerfen und zu berechnen. Hierfür kommen in Betracht:
 
-3. Betriebsführung und Betriebsorganisation: Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Gerüstbaubetrieb wahrzunehmen. Hierfür kommen in Betracht:a)Rechtsvorschriften für die Vergabe von Bauleistungen sowie sonstige berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden,b)betriebliche Kosten ermitteln,c)Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefährdung beurteilen und Maßnahmen zur Gefährdungsabwehr festlegen,d)betriebliches Qualitätsmanagement darstellen,e)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen,f)Betriebs-, Lager- und Baustellenausstattung sowie Logistik planen,g)Erfordernisse der Wartung von Gerüsten, Bauteilen, Sicherheitseinrichtungen und Maschinen beschreiben. Rechtsvorschriften für die Vergabe von Bauleistungen sowie sonstige berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden, betriebliche Kosten ermitteln, Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefährdung beurteilen und Maßnahmen zur Gefährdungsabwehr festlegen, betriebliches Qualitätsmanagement darstellen, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen, Betriebs-, Lager- und Baustellenausstattung sowie Logistik planen, Erfordernisse der Wartung von Gerüsten, Bauteilen, Sicherheitseinrichtungen und Maschinen beschreiben.
+a) Gerüstbauarten, Ausführungsarten, Verwendungsarten, Verbindungsarten, Belagarten, Überbrückungsarten oder Gerüstgruppen beschreiben, analysieren und bewerten,
+
+b) Lasteinleitung und Lastabtragung, Tragverhalten von Gerüstkonstruktionen und Gerüstbauteilen berechnen,
+
+c) Untergründe und Aufhängepunkte beurteilen, Auswirkungen von konstruktiven und ausführungstechnischen Mängeln auf die Funktion darstellen.
+
+Als Gerüstbauarten für die Buchstaben a bis c kommen in Betracht:
+
+aa) Traggerüste,
+
+bb) Arbeitsgerüste,
+
+cc) Schutzgerüste einschließlich Schutzmaßnahmen,
+
+dd) Sonderkonstruktionen,
+
+ee) horizontal oder vertikal bewegliche Arbeitsplattformen.
+
+2. Auftragsabwicklung:
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablauftechnischen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg in einem Gerüstbaubetrieb notwendig sind, kundenorientiert einzuleiten und abzuschließen. Hierfür kommen in Betracht:
+
+a) Vor- und Nachkalkulation durchführen,
+
+b) Einsatz von Material, Geräten und Personal planen,
+
+c) Vermessungstechniken darstellen,
+
+d) Montageanweisungen erstellen,
+
+e) Brauchbarkeitsnachweise darstellen,
+
+f) Prüfung und Freigabe von Gerüstbauleistungen darstellen,
+
+g) Gerüstbauleistungen aufmessen und abrechnen.
+
+3. Betriebsführung und Betriebsorganisation:
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Gerüstbaubetrieb wahrzunehmen. Hierfür kommen in Betracht:
+
+a) Rechtsvorschriften für die Vergabe von Bauleistungen sowie sonstige berufsbezogene Gesetze, Normen, Regeln und Vorschriften anwenden,
+
+b) betriebliche Kosten ermitteln,
+
+c) Erfordernisse der Arbeitssicherheit, des Gesundheitsschutzes und des Umweltschutzes darstellen; Gefährdung beurteilen und Maßnahmen zur Gefährdungsabwehr festlegen,
+
+d) betriebliches Qualitätsmanagement darstellen,
+
+e) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen,
+
+f) Betriebs-, Lager- und Baustellenausstattung sowie Logistik planen,
+
+g) Erfordernisse der Wartung von Gerüsten, Bauteilen, Sicherheitseinrichtungen und Maschinen beschreiben.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als neun Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

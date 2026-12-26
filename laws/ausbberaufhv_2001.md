@@ -1,5 +1,4 @@
-# Verordnung über die Aufhebung der Anerkennung von
-Ausbildungsberufen
+# Verordnung über die Aufhebung der Anerkennung von Ausbildungsberufen
 
 **Abkürzung:** AusbBerAufhV 2001
 **Ausfertigungsdatum:** 2001-10-01

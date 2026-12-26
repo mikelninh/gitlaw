@@ -2,7 +2,8 @@
 
 **Abkürzung:** ErzUrlSoldV
 **Ausfertigungsdatum:** 1990-12-04
-**Stand:** Neugefasst durch Bek. v. 18.11.2004 I 2855;
+**Stand:** zuletzt geändert durch Art. 58 G v. 23.10.2024 I Nr. 323
+**Hinweis:** Neugefasst durch Bek. v. 18.11.2004 I 2855;
 
 ---
 

@@ -59,3 +59,12 @@ Die Vertragsschließenden werden etwa in Zukunft auftretende Meinungsverschieden
 (2) Er tritt am Tag des Inkrafttretens des Gesetzes, mit dem diesem Vertrag zugestimmt wird, in Kraft.
 
 ### Schlussformel
+
+| Für die Bundesrepublik Deutschland | Für den Zentralrat der Juden in Deutschland K.d.ö.R. |
+| --- | --- |
+| ... | ... |
+| Bundeskanzler | Präsident |
+|  | ... |
+|  | Vizepräsidentin |
+|  | ... |
+|  | Vizepräsident |

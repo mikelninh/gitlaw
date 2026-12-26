@@ -2,7 +2,8 @@
 
 **Abkürzung:** DüngMProbV
 **Ausfertigungsdatum:** 1977-12-19
-**Stand:** Neugefasst durch Bek. v. 27.7.2006 I 1822;
+**Stand:** geändert durch Art. 3 V v. 6.2.2009 I 153
+**Hinweis:** Neugefasst durch Bek. v. 27.7.2006 I 1822;
 
 ---
 
@@ -36,12 +37,24 @@ Im Sinne dieser Verordnung ist
 
 Ist eine Partie so groß oder so gelagert, dass ihr nicht an jeder Stelle Einzelproben entnommen werden können, so gilt für die Probenahme nur der Teil als Partie, dem die Einzelproben entnommen worden sind.
 
-### § 5 — Anzahl und Umfang der erforderlichen
-Einzelproben
+### § 5 — Anzahl und Umfang der erforderlichen Einzelproben
 
 (1) Bei den in Spalte 1 der folgenden Tabelle aufgeführten Partien ist die dort in Spalte 2 festgesetzte Mindestzahl an Einzelproben zu ziehen.
 
-a) bis 2,5 t oder bis 2,5 cbm
+| 1 | 2 |
+| --- | --- |
+| Art und Umfang der Partie | Probenzahl |
+| Unverpackt oder in Behältnissen über 100 kg oder 100 Liter: | Mindestzahl der Einzelproben: |
+| a) bis 2,5 t oder bis 2,5 cbm | 7 |
+| b) über 2,5 t bis 80 t oder über 2,5 cbm bis 80 cbm | die Quadratwurzel aus dem 20fachen Gewicht oder Volumen der Partie in Tonnen oder cbm, aufgerundet auf ganze Zahlen |
+| c) über 80 t oder über 80 cbm | 40 |
+| Verpackt: | Mindestzahl der zu beprobenden Packungen: |
+| a) Packungen bis 1 kg oder 1 l Inhalt | 4 |
+| b) Packungen über 1 kg oder 1 l Inhalt: |  |
+| - bis 4 Packungen | alle |
+| - 5 bis 16 Packungen | 4 |
+| - 17 bis 400 Packungen | die Quadratwurzel aus der Anzahl der Packungen, aufgerundet auf ganze Zahlen |
+| - über 400 Packungen | 20 |
 
 (2) Bei Packungen oder Behältnissen bis zu einem Kilogramm oder einem Liter Inhalt bildet jeweils der Inhalt einer Packung oder eines Behältnisses die Einzelprobe. Bei unverpackten Stoffen oder bei größeren Packungen oder Behältnissen darf die Einzelprobe die Menge von 200 Gramm oder 200 Millilitern nicht unterschreiten. Wird zur Probenahme aus bewegtem Gut eine mechanische Vorrichtung benutzt, so braucht diese Mindestmenge für die Einzelprobe nicht eingehalten zu werden.
 
@@ -57,9 +70,15 @@ a) bis 2,5 t oder bis 2,5 cbm
 
 (2) Die Menge einer Sammelprobe darf
 
-1. bei unverpackten oder verpackten Stoffen mit einem Packungsinhalt von mehr als einem Kilogramm oder mehr als einem Litera)vier Kilogramm für feste oder vier Liter für flüssige Stoffe, die nicht unter Buchstabe b fallen,b)im Falle von Wirtschaftsdüngern, Düngemitteln nach Anlage 1 Abschnitt 3 der Düngemittelverordnung, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln zehn Kilogramm für feste oder zehn Liter für flüssige Stoffe, vier Kilogramm für feste oder vier Liter für flüssige Stoffe, die nicht unter Buchstabe b fallen, im Falle von Wirtschaftsdüngern, Düngemitteln nach Anlage 1 Abschnitt 3 der Düngemittelverordnung, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln zehn Kilogramm für feste oder zehn Liter für flüssige Stoffe,
+1. bei unverpackten oder verpackten Stoffen mit einem Packungsinhalt von mehr als einem Kilogramm oder mehr als einem Liter
+
+a) vier Kilogramm für feste oder vier Liter für flüssige Stoffe, die nicht unter Buchstabe b fallen,
+
+b) im Falle von Wirtschaftsdüngern, Düngemitteln nach Anlage 1 Abschnitt 3 der Düngemittelverordnung, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln zehn Kilogramm für feste oder zehn Liter für flüssige Stoffe,
 
 2. bei verpackten Stoffen mit bis zu einem Kilogramm oder einem Liter den Inhalt von vier Originalpackungen
+
+nicht unterschreiten.
 
 ### § 7 — Anzahl und Umfang der erforderlichen Endproben
 
@@ -70,6 +89,8 @@ a) bis 2,5 t oder bis 2,5 cbm
 1. 500 Gramm für feste oder 500 Milliliter für flüssige Stoffe, die nicht unter Nummer 2 fallen,
 
 2. bei Wirtschaftsdüngern, Düngemitteln nach Anlage 1 Abschnitt 3 der Düngemittelverordnung, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln drei Kilogramm für feste oder drei Liter für flüssige Stoffe
+
+nicht unterschreiten. Bei verpackten Stoffen mit einem Packungsinhalt von bis zu 250 Gramm oder 250 Milliliter darf die Menge einer Endprobe den Inhalt von zwei Originalpackungen nicht unterschreiten.
 
 (3) Bei Endproben von Ammoniumnitrat-Einnährstoffdünger mit hohem Stickstoffgehalt zur Prüfung der Anforderungen nach der Gefahrstoffverordnung darf die Menge ein Kilogramm, für die Prüfung der Detonationsfähigkeit 25 Kilogramm nicht unterschreiten.
 
@@ -99,6 +120,8 @@ a) bis 2,5 t oder bis 2,5 cbm
 
 2. bei Wirtschaftsdüngern, Düngemitteln nach Anlage 1 Abschnitt 3 der Düngemittelverordnung, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln zehn Kilogramm für feste oder zehn Liter für flüssige Stoffe
 
+nicht unterschreiten.
+
 (6) Das Gewicht oder Volumen der einzelnen Endproben muss annähernd gleich sein.
 
 (7) Für alle Sammelproben, reduzierte Sammelproben und Endproben ist sicherzustellen, dass diese hinsichtlich ihrer Stoffeigenschaften der beprobten Partie entsprechen.
@@ -114,6 +137,8 @@ a) bis 2,5 t oder bis 2,5 cbm
 2. Nummer des Probenahmeprotokolls,
 
 3. bei Düngemitteln im Sinne des § 2 Satz 1 Nr. 1 des Düngegesetzes die Typenbezeichnung, bei sonstigen Stoffen die Bezeichnung nach § 2 Satz 1 Nr. 2 bis 7 des Düngegesetzes.
+
+Die Kennzeichnung der Probe muss von der Plombe oder dem Siegel mit erfasst werden.
 
 ### § 10 — Probenahmeprotokoll
 
@@ -159,6 +184,16 @@ Eine Endprobe ist der mit der Untersuchung beauftragten Stelle von der Überwach
 
 2. für die Untersuchung von Sekundärrohstoffdüngern, Kultursubstraten und Bodenhilfsstoffen Methodenbuch Band II. 2, 1. Auflage 2000,
 
+jeweils VDLUFA Verlag Darmstadt, anzuwenden. Soweit dort keine geeigneten Methoden vorliegen, sind
+
+1. solche nach dem Methodenbuch zur Analyse von Kompost der Bundesgütegemeinschaft Kompost e. V., 4. Auflage, Juli 1998, Verlag Abfall Now e. V., Stuttgart, ISBN 3-928179-32-2,
+
+2. solche des Deutschen Instituts für Normung, soweit sie in der Anlage aufgeführt sind, oder anderenfalls
+
+3. andere wissenschaftlich anerkannte Methoden
+
+anzuwenden.
+
 (3) Die jeweils angewendete Prüfmethode ist im Prüfbericht anzugeben.
 
 ### § 13 — (weggefallen)
@@ -169,4 +204,21 @@ Eine Endprobe ist der mit der Untersuchung beauftragten Stelle von der Überwach
 
 -
 
-### Anlage — (zu § 12 Abs. 2 Satz 2 Nr. 2)
+### Anlage — (zu § 12 Abs. 2 Satz 2 Nr. 2) Analysemethoden des Deutschen Instituts für Normung
+
+(Fundstelle des Originaltextes: BGBl. I 2006, 1826)
+
+| Bezeichnung | Titel |
+| --- | --- |
+| DIN EN 12048 | Feste Düngemittel und Calcium-/Magnesium-Bodenverbesserungsmittel - Bestimmung des Feuchtegehaltes - Gravimetrisches Verfahren durch Trocknung bei (105 +- 2) Grad C (ISO 8190 : 1992, modifiziert); Deutsche Fassung EN 12048 : 1996 |
+| DIN EN 12049 | Feste Düngemittel und Calcium-/Magnesium-Bodenverbesserungsmittel - Bestimmung des Feuchtegehaltes - Gravimetrisches Verfahren durch Trocknung unter reduziertem Druck (ISO 8189 : 1992, modifiziert); Deutsche Fassung EN 12049 : 1996 |
+| DIN EN 13366 | Düngemittel - Behandlung mit einem Kationenaustauscherharz zur Bestimmung des chelatisierten Spurennährstoffgehaltes und des chelatgebundenen Anteils von Spurennährstoffen - Deutsche Fassung EN 13366 : 2001 |
+| DIN EN 13368-1 | Düngemittel - Bestimmung von Chelatbildnern in Düngemitteln durch Ionenchromatographie - Teil 1: EDTA, HEDTA und DTPA - Deutsche Fassung EN 13368-1 : 2001 |
+| DIN EN 13368-2 | Düngemittel - Bestimmung von Chelatbildnern in Düngemitteln durch Ionenchromatographie - Teil 2: EDDHA und EDDHMA - Deutsche Fassung EN 13368-2 : 2001 |
+| DIN EN 13466-1 | Düngemittel - Bestimmung des Wassergehaltes (Karl-Fischer-Verfahren) - Teil 1: Methanol als Extraktionsmittel; Deutsche Fassung EN 13466-1 : 2001 |
+| DIN EN 13466-2 | Düngemittel - Bestimmung des Wassergehaltes (Karl-Fischer-Verfahren) - Teil 2: 2-Propanol als Extraktionsmittel; Deutsche Fassung EN 13466-2 : 2001 |
+| DIN EN 13651 | Bodenverbesserungsmittel und Kultursubstrate - Extraktion von in Calciumchlorid/DTPA (CAT) löslichen Nährstoffen; Deutsche Fassung EN 13651 : 2001 |
+| DIN EN 13652 | Bodenverbesserungsmittel und Kultursubstrate - Extraktion wasserlöslicher Nährstoffe und Elemente; Deutsche Fassung EN 13652 : 2001 |
+| DIN EN 13654-1 | Bodenverbesserungsmittel und Kultursubstrate - Bestimmung von Stickstoff - Teil 1: Modifiziertes Verfahren nach Kjeldahl; Deutsche Fassung EN 13654-1 : 2001 |
+
+Die DIN-Normen sind zu beziehen beim Beuth Verlag Berlin.

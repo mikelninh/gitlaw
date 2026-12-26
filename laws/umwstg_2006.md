@@ -8,57 +8,111 @@
 
 ### Inhaltsübersicht
 
+| Erster Teil Allgemeine Vorschriften |  |
+| --- | --- |
+| Anwendungsbereich und Begriffsbestimmungen | § 1 |
+| Steuerliche Rückwirkung | § 2 |
+| Zweiter Teil Vermögensübergang bei Verschmelzung auf eine Personengesellschaft oder auf eine natürliche Person und Formwechsel einer Kapitalgesellschaft in eine Personengesellschaft |  |
+| Wertansätze in der steuerlichen Schlussbilanz der übertragenden Körperschaft | § 3 |
+| Auswirkungen auf den Gewinn des übernehmenden Rechtsträgers | § 4 |
+| Besteuerung der Anteilseigner der übertragenden Körperschaft | § 5 |
+| Gewinnerhöhung durch Vereinigung von Forderungen und Verbindlichkeiten | § 6 |
+| Besteuerung offener Rücklagen | § 7 |
+| Vermögensübergang auf einen Rechtsträger ohne Betriebsvermögen | § 8 |
+| Formwechsel in eine Personengesellschaft | § 9 |
+| (weggefallen) | § 10 |
+| Dritter Teil Verschmelzung oder Vermögensübertragung (Vollübertragung) auf eine andere Körperschaft |  |
+| Wertansätze in der steuerlichen Schlussbilanz der übertragenden Körperschaft | § 11 |
+| Auswirkungen auf den Gewinn der übernehmenden Körperschaft | § 12 |
+| Besteuerung der Anteilseigner der übertragenden Körperschaft | § 13 |
+| (weggefallen) | § 14 |
+| Vierter Teil Aufspaltung, Abspaltung und Vermögensübertragung (Teilübertragung) |  |
+| Aufspaltung, Abspaltung und Teilübertragung auf andere Körperschaften | § 15 |
+| Aufspaltung oder Abspaltung auf eine Personengesellschaft | § 16 |
+| Fünfter Teil Gewerbesteuer |  |
+| (weggefallen) | § 17 |
+| Gewerbesteuer bei Vermögensübergang auf eine Personengesellschaft oder auf eine natürliche Person sowie bei Formwechsel in eine Personengesellschaft | § 18 |
+| Gewerbesteuer bei Vermögensübergang auf eine andere Körperschaft | § 19 |
+| Sechster Teil Einbringung von Unternehmensteilen in eine Kapitalgesellschaft oder Genossenschaft und Anteilstausch |  |
+| Einbringung von Unternehmensteilen in eine Kapitalgesellschaft oder Genossenschaft | § 20 |
+| Bewertung der Anteile beim Anteilstausch | § 21 |
+| Besteuerung des Anteilseigners | § 22 |
+| Auswirkungen bei der übernehmenden Gesellschaft | § 23 |
+| Siebter Teil Einbringung eines Betriebs, Teilbetriebs oder Mitunternehmeranteils in eine Personengesellschaft |  |
+| Einbringung von Betriebsvermögen in eine Personengesellschaft | § 24 |
+| Achter Teil Formwechsel einer Personengesellschaft in eine Kapitalgesellschaft oder Genossenschaft |  |
+| Entsprechende Anwendung des Sechsten Teils | § 25 |
+| Neunter Teil Verhinderung von Missbräuchen |  |
+| (weggefallen) | § 26 |
+| Zehnter Teil Anwendungsvorschriften und Ermächtigung |  |
+| Anwendungsvorschriften | § 27 |
+| Bekanntmachungserlaubnis | § 28 |
+
 ## Erster Teil: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich und Begriffsbestimmungen
 
-(1) Der Zweite bis Fünfte Teil gilt nur für Diese Teile gelten nicht für die Ausgliederung im Sinne des § 123 Abs. 3 des Umwandlungsgesetzes.
+(1) Der Zweite bis Fünfte Teil gilt nur für
 
-1.
+1. die Verschmelzung, Aufspaltung und Abspaltung im Sinne der §§ 2, 123 Abs. 1 und 2 des Umwandlungsgesetzes von Körperschaften oder vergleichbare ausländische Vorgänge sowie des Artikels 17 der Verordnung (EG) Nr. 2157/2001 und des Artikels 19 der Verordnung (EG) Nr. 1435/2003;
 
-2.
+2. den Formwechsel einer Kapitalgesellschaft in eine Personengesellschaft im Sinne des § 190 Abs. 1 des Umwandlungsgesetzes oder vergleichbare ausländische Vorgänge;
 
-3.
+3. die Umwandlung im Sinne des § 1 Abs. 2 des Umwandlungsgesetzes, soweit sie einer Umwandlung im Sinne des § 1 Abs. 1 des Umwandlungsgesetzes entspricht sowie
 
-4.
+4. die Vermögensübertragung im Sinne des § 174 des Umwandlungsgesetzes.
+
+Diese Teile gelten nicht für die Ausgliederung im Sinne des § 123 Abs. 3 des Umwandlungsgesetzes.
 
 (2) (weggefallen)
 
 (3) Der Sechste bis Achte Teil gilt nur für
 
-1.
+1. die Verschmelzung, Aufspaltung und Abspaltung im Sinne der §§ 2 und 123 Abs. 1 und 2 des Umwandlungsgesetzes von Personengesellschaften oder vergleichbare ausländische Vorgänge;
 
-2.
+2. die Ausgliederung von Vermögensteilen im Sinne des § 123 Abs. 3 des Umwandlungsgesetzes oder vergleichbare ausländische Vorgänge;
 
-3.
+3. den Formwechsel einer Personengesellschaft in eine Kapitalgesellschaft oder Genossenschaft im Sinne des § 190 Abs. 1 des Umwandlungsgesetzes oder vergleichbare ausländische Vorgänge;
 
-4.
+4. die Einbringung von Betriebsvermögen durch Einzelrechtsnachfolge in eine Kapitalgesellschaft, eine Genossenschaft oder Personengesellschaft sowie
 
-5.
+5. den Austausch von Anteilen.
 
-(4) Absatz 3 gilt nur, wenn Satz 1 ist in den Fällen der Einbringung eines Betriebs, Teilbetriebs oder Mitunternehmeranteils in eine Personengesellschaft nach § 24 nicht anzuwenden.
+(4) Absatz 3 gilt nur, wenn
 
-1.
+1. der übernehmende Rechtsträger eine Europäische Gesellschaft im Sinne der Verordnung (EG) Nr. 2157/2001, eine Europäische Genossenschaft im Sinne der Verordnung (EG) Nr. 1435/2003 oder eine andere Gesellschaft im Sinne des Artikels 54 des Vertrags über die Arbeitsweise der Europäischen Union oder des Artikels 34 des Abkommens über den Europäischen Wirtschaftsraum ist, deren Sitz und Ort der Geschäftsleitung sich innerhalb des Hoheitsgebiets eines dieser Staaten befindet, und
 
-2.
+2. in den Fällen des Absatzes 3 Nr. 1 bis 4
 
-a)
+a) beim Formwechsel der umwandelnde Rechtsträger, bei der Einbringung durch Einzelrechtsnachfolge der einbringende Rechtsträger oder bei den anderen Umwandlungen der übertragende Rechtsträger
 
-aa)
+aa) eine natürliche Person ist, deren Wohnsitz oder gewöhnlicher Aufenthalt sich innerhalb des Hoheitsgebiets eines der Staaten im Sinne der Nummer 1 befindet und die nicht auf Grund eines Abkommens zur Vermeidung der Doppelbesteuerung mit einem dritten Staat als außerhalb des Hoheitsgebiets dieser Staaten ansässig angesehen wird, oder
 
-bb)
+bb) eine Gesellschaft im Sinne der Nummer 1 ist und, wenn es sich um eine Personengesellschaft handelt, soweit an dieser Körperschaften, Personenvereinigungen, Vermögensmassen oder natürliche Personen unmittelbar oder mittelbar über eine oder mehrere Personengesellschaften beteiligt sind, die die Voraussetzungen im Sinne der Nummern 1 und 2 Buchstabe a Doppelbuchstabe aa erfüllen,
 
-b)
+oder
+
+b) das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der erhaltenen Anteile nicht ausgeschlossen oder beschränkt ist.
+
+Satz 1 ist in den Fällen der Einbringung eines Betriebs, Teilbetriebs oder Mitunternehmeranteils in eine Personengesellschaft nach § 24 nicht anzuwenden.
 
 (5) Soweit dieses Gesetz nichts anderes bestimmt, ist
 
-1.
+1. Richtlinie 2009/133/EG
 
-2.
+die Richtlinie 2009/133/EG des Rates vom 19. Oktober 2009 über das gemeinsame Steuersystem für Fusionen, Spaltungen, Abspaltungen, die Einbringung von Unternehmensteilen und den Austausch von Anteilen, die Gesellschaften verschiedener Mitgliedstaaten betreffen, sowie für die Verlegung des Sitzes einer Europäischen Gesellschaft oder einer Europäischen Genossenschaft von einem Mitgliedstaat in einen anderen Mitgliedstaat (ABl. L 310 vom 25.11.2009, S. 34), die zuletzt durch die Richtlinie 2013/13/EU (ABl. L 141 vom 28.5.2013, S. 30) geändert worden ist, in der zum Zeitpunkt des steuerlichen Übertragungsstichtags jeweils geltenden Fassung;
 
-3.
+2. Verordnung (EG) Nr. 2157/2001
 
-4.
+die Verordnung (EG) Nr. 2157/2001 des Rates vom 8. Oktober 2001 über das Statut der Europäischen Gesellschaft (SE) (ABl. EG Nr. L 294 S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 885/2004 des Rates vom 26. April 2004 (ABl. EU Nr. L 168 S. 1), in der zum Zeitpunkt des steuerlichen Übertragungsstichtags jeweils geltenden Fassung;
+
+3. Verordnung (EG) Nr. 1435/2003
+
+die Verordnung (EG) Nr. 1435/2003 des Rates vom 22. Juli 2003 über das Statut der Europäischen Genossenschaften (SCE) (ABl. EU Nr. L 207 S. 1) in der zum Zeitpunkt des steuerlichen Übertragungsstichtags jeweils geltenden Fassung;
+
+4. Buchwert
+
+der Wert, der sich nach den steuerrechtlichen Vorschriften über die Gewinnermittlung in einer für den steuerlichen Übertragungsstichtag aufzustellenden Steuerbilanz ergibt oder ergäbe.
 
 > (+++ § 1: Zur Anwendung vgl. § 27 +++)
 
@@ -76,21 +130,21 @@ b)
 
 > (+++ § 2 Abs. 4: Zur erstmaligen Anwendung vgl. § 27 Abs. 9, 10, 12 +++) (+++ § 2 Abs. 5: Zur erstmaligen Anwendung vgl. § 27 Abs. 16 +++)
 
-## Zweiter Teil: Vermögensübergang bei Verschmelzung auf eine
-Personengesellschaft oder auf eine natürliche Person und Formwechsel
-einer Kapitalgesellschaft in eine Personengesellschaft
+## Zweiter Teil: Vermögensübergang bei Verschmelzung auf eine Personengesellschaft oder auf eine natürliche Person und Formwechsel einer Kapitalgesellschaft in eine Personengesellschaft
 
 ### § 3 — Wertansätze in der steuerlichen Schlussbilanz der übertragenden Körperschaft
 
 (1) Bei einer Verschmelzung auf eine Personengesellschaft oder natürliche Person sind die übergehenden Wirtschaftsgüter, einschließlich nicht entgeltlich erworbener und selbst geschaffener immaterieller Wirtschaftsgüter, in der steuerlichen Schlussbilanz der übertragenden Körperschaft mit dem gemeinen Wert anzusetzen. Für die Bewertung von Pensionsrückstellungen gilt § 6a des Einkommensteuergesetzes.
 
-(2) Auf Antrag können die übergehenden Wirtschaftsgüter abweichend von Absatz 1 einheitlich mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert nach Absatz 1, angesetzt werden, soweit Der Antrag ist spätestens bis zur erstmaligen Abgabe der steuerlichen Schlussbilanz bei dem für die Besteuerung der übertragenden Körperschaft zuständigen Finanzamt zu stellen.
+(2) Auf Antrag können die übergehenden Wirtschaftsgüter abweichend von Absatz 1 einheitlich mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert nach Absatz 1, angesetzt werden, soweit
 
-1.
+1. sie Betriebsvermögen der übernehmenden Personengesellschaft oder natürlichen Person werden und sichergestellt ist, dass sie später der Besteuerung mit Einkommensteuer oder Körperschaftsteuer unterliegen, und
 
-2.
+2. das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der übertragenen Wirtschaftsgüter bei den Gesellschaftern der übernehmenden Personengesellschaft oder bei der natürlichen Person nicht ausgeschlossen oder beschränkt wird und
 
-3.
+3. eine Gegenleistung nicht gewährt wird oder in Gesellschaftsrechten besteht.
+
+Der Antrag ist spätestens bis zur erstmaligen Abgabe der steuerlichen Schlussbilanz bei dem für die Besteuerung der übertragenden Körperschaft zuständigen Finanzamt zu stellen.
 
 (2a) Die steuerliche Schlussbilanz der übertragenden Körperschaft ist dem zuständigen Finanzamt spätestens bis zum Ablauf der nach § 149 der Abgabenordnung maßgebenden Frist zur Abgabe der Körperschaftsteuererklärung für den Besteuerungszeitraum, in den der steuerliche Übertragungsstichtag fällt, elektronisch zu übermitteln; § 5b des Einkommensteuergesetzes gilt entsprechend.
 
@@ -150,20 +204,21 @@ Im Falle des Formwechsels einer Kapitalgesellschaft in eine Personengesellschaft
 
 -
 
-## Dritter Teil: Verschmelzung oder Vermögensübertragung
-(Vollübertragung) auf eine andere Körperschaft
+## Dritter Teil: Verschmelzung oder Vermögensübertragung (Vollübertragung) auf eine andere Körperschaft
 
 ### § 11 — Wertansätze in der steuerlichen Schlussbilanz der übertragenden Körperschaft
 
 (1) Bei einer Verschmelzung oder Vermögensübertragung (Vollübertragung) auf eine andere Körperschaft sind die übergehenden Wirtschaftsgüter, einschließlich nicht entgeltlich erworbener oder selbst geschaffener immaterieller Wirtschaftsgüter, in der steuerlichen Schlussbilanz der übertragenden Körperschaft mit dem gemeinen Wert anzusetzen. Für die Bewertung von Pensionsrückstellungen gilt § 6a des Einkommensteuergesetzes.
 
-(2) Auf Antrag können die übergehenden Wirtschaftsgüter abweichend von Absatz 1 einheitlich mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert nach Absatz 1, angesetzt werden, soweit Anteile an der übernehmenden Körperschaft sind mindestens mit dem Buchwert, erhöht um Abschreibungen sowie um Abzüge nach § 6b des Einkommensteuergesetzes und ähnliche Abzüge, die in früheren Jahren steuerwirksam vorgenommen worden sind, höchstens mit dem gemeinen Wert, anzusetzen. Auf einen sich daraus ergebenden Gewinn findet § 8b Abs. 2 Satz 4 und 5 des Körperschaftsteuergesetzes Anwendung.
+(2) Auf Antrag können die übergehenden Wirtschaftsgüter abweichend von Absatz 1 einheitlich mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert nach Absatz 1, angesetzt werden, soweit
 
-1.
+1. sichergestellt ist, dass sie später bei der übernehmenden Körperschaft der Besteuerung mit Körperschaftsteuer unterliegen und
 
-2.
+2. das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der übertragenen Wirtschaftsgüter bei der übernehmenden Körperschaft nicht ausgeschlossen oder beschränkt wird und
 
-3.
+3. eine Gegenleistung nicht gewährt wird oder in Gesellschaftsrechten besteht.
+
+Anteile an der übernehmenden Körperschaft sind mindestens mit dem Buchwert, erhöht um Abschreibungen sowie um Abzüge nach § 6b des Einkommensteuergesetzes und ähnliche Abzüge, die in früheren Jahren steuerwirksam vorgenommen worden sind, höchstens mit dem gemeinen Wert, anzusetzen. Auf einen sich daraus ergebenden Gewinn findet § 8b Abs. 2 Satz 4 und 5 des Körperschaftsteuergesetzes Anwendung.
 
 (3) § 3 Absatz 2 Satz 2, Absatz 2a und 3 gilt entsprechend.
 
@@ -183,18 +238,19 @@ Im Falle des Formwechsels einer Kapitalgesellschaft in eine Personengesellschaft
 
 (1) Die Anteile an der übertragenden Körperschaft gelten als zum gemeinen Wert veräußert und die an ihre Stelle tretenden Anteile an der übernehmenden Körperschaft gelten als mit diesem Wert angeschafft.
 
-(2) Abweichend von Absatz 1 sind auf Antrag die Anteile an der übernehmenden Körperschaft mit dem Buchwert der Anteile an der übertragenden Körperschaft anzusetzen, wenn Der Antrag ist spätestens bis zur erstmaligen Abgabe der Steuererklärung bei dem für die Besteuerung des Anteilseigners zuständigen Finanzamt zu stellen. Die Anteile an der übernehmenden Körperschaft treten steuerlich an die Stelle der Anteile an der übertragenden Körperschaft. Gehören die Anteile an der übertragenden Körperschaft nicht zu einem Betriebsvermögen, treten an die Stelle des Buchwerts die Anschaffungskosten.
+(2) Abweichend von Absatz 1 sind auf Antrag die Anteile an der übernehmenden Körperschaft mit dem Buchwert der Anteile an der übertragenden Körperschaft anzusetzen, wenn
 
-1.
+1. das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der Anteile an der übernehmenden Körperschaft nicht ausgeschlossen oder beschränkt wird oder
 
-2.
+2. die Mitgliedstaaten der Europäischen Union bei einer Verschmelzung Artikel 8 der Richtlinie 2009/133/EG anzuwenden haben; in diesem Fall ist der Gewinn aus einer späteren Veräußerung der erworbenen Anteile ungeachtet der Bestimmungen eines Abkommens zur Vermeidung der Doppelbesteuerung in der gleichen Art und Weise zu besteuern, wie die Veräußerung der Anteile an der übertragenden Körperschaft zu besteuern wäre. § 15 Abs. 1a Satz 2 des Einkommensteuergesetzes ist entsprechend anzuwenden.
+
+Der Antrag ist spätestens bis zur erstmaligen Abgabe der Steuererklärung bei dem für die Besteuerung des Anteilseigners zuständigen Finanzamt zu stellen. Die Anteile an der übernehmenden Körperschaft treten steuerlich an die Stelle der Anteile an der übertragenden Körperschaft. Gehören die Anteile an der übertragenden Körperschaft nicht zu einem Betriebsvermögen, treten an die Stelle des Buchwerts die Anschaffungskosten.
 
 ### § 14 — (weggefallen)
 
 -
 
-## Vierter Teil: Aufspaltung, Abspaltung und
-Vermögensübertragung (Teilübertragung)
+## Vierter Teil: Aufspaltung, Abspaltung und Vermögensübertragung (Teilübertragung)
 
 ### § 15 — Aufspaltung, Abspaltung und Teilübertragung auf andere Körperschaften
 
@@ -230,26 +286,27 @@ Soweit Vermögen einer Körperschaft durch Aufspaltung oder Abspaltung auf eine 
 
 (2) Für die vortragsfähigen Fehlbeträge der übertragenden Körperschaft im Sinne des § 10a des Gewerbesteuergesetzes gelten § 12 Abs. 3 und § 15 Abs. 3 entsprechend.
 
-## Sechster Teil: Einbringung von Unternehmensteilen in eine
-Kapitalgesellschaft oder Genossenschaft und Anteilstausch
+## Sechster Teil: Einbringung von Unternehmensteilen in eine Kapitalgesellschaft oder Genossenschaft und Anteilstausch
 
 ### § 20 — Einbringung von Unternehmensteilen in eine Kapitalgesellschaft oder Genossenschaft
 
 (1) Wird ein Betrieb oder Teilbetrieb oder ein Mitunternehmeranteil in eine Kapitalgesellschaft oder eine Genossenschaft (übernehmende Gesellschaft) eingebracht und erhält der Einbringende dafür neue Anteile an der Gesellschaft (Sacheinlage), gelten für die Bewertung des eingebrachten Betriebsvermögens und der neuen Gesellschaftsanteile die nachfolgenden Absätze.
 
-(2) Die übernehmende Gesellschaft hat das eingebrachte Betriebsvermögen mit dem gemeinen Wert anzusetzen; für die Bewertung von Pensionsrückstellungen gilt § 6a des Einkommensteuergesetzes. Abweichend von Satz 1 kann das übernommene Betriebsvermögen auf Antrag einheitlich mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert im Sinne des Satzes 1, angesetzt werden, soweit Der Antrag ist spätestens bis zur erstmaligen Abgabe der steuerlichen Schlussbilanz bei dem für die Besteuerung der übernehmenden Gesellschaft zuständigen Finanzamt zu stellen. Erhält der Einbringende neben den neuen Gesellschaftsanteilen auch sonstige Gegenleistungen, ist das eingebrachte Betriebsvermögen abweichend von Satz 2 mindestens mit dem gemeinen Wert der sonstigen Gegenleistungen anzusetzen, wenn dieser den sich nach Satz 2 ergebenden Wert übersteigt. Das eingebrachte Betriebsvermögen im Sinne von Satz 2 Nummer 2 und 4 sowie Satz 4 ermittelt sich unter Berücksichtigung der Entnahmen und Einlagen im Sinne des Absatzes 5 Satz 2.
+(2) Die übernehmende Gesellschaft hat das eingebrachte Betriebsvermögen mit dem gemeinen Wert anzusetzen; für die Bewertung von Pensionsrückstellungen gilt § 6a des Einkommensteuergesetzes. Abweichend von Satz 1 kann das übernommene Betriebsvermögen auf Antrag einheitlich mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert im Sinne des Satzes 1, angesetzt werden, soweit
 
-1.
+1. sichergestellt ist, dass es später bei der übernehmenden Körperschaft der Besteuerung mit Körperschaftsteuer unterliegt,
 
-2.
+2. die Passivposten des eingebrachten Betriebsvermögens die Aktivposten nicht übersteigen; dabei ist das Eigenkapital nicht zu berücksichtigen,
 
-3.
+3. das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung des eingebrachten Betriebsvermögens bei der übernehmenden Gesellschaft nicht ausgeschlossen oder beschränkt wird und
 
-4.
+4. der gemeine Wert von sonstigen Gegenleistungen, die neben den neuen Gesellschaftsanteilen gewährt werden, nicht mehr beträgt als
 
-a)
+a) 25 Prozent des Buchwerts des eingebrachten Betriebsvermögens oder
 
-b)
+b) 500 000 Euro, höchstens jedoch den Buchwert des eingebrachten Betriebsvermögens.
+
+Der Antrag ist spätestens bis zur erstmaligen Abgabe der steuerlichen Schlussbilanz bei dem für die Besteuerung der übernehmenden Gesellschaft zuständigen Finanzamt zu stellen. Erhält der Einbringende neben den neuen Gesellschaftsanteilen auch sonstige Gegenleistungen, ist das eingebrachte Betriebsvermögen abweichend von Satz 2 mindestens mit dem gemeinen Wert der sonstigen Gegenleistungen anzusetzen, wenn dieser den sich nach Satz 2 ergebenden Wert übersteigt. Das eingebrachte Betriebsvermögen im Sinne von Satz 2 Nummer 2 und 4 sowie Satz 4 ermittelt sich unter Berücksichtigung der Entnahmen und Einlagen im Sinne des Absatzes 5 Satz 2.
 
 (3) Der Wert, mit dem die übernehmende Gesellschaft das eingebrachte Betriebsvermögen ansetzt, gilt für den Einbringenden als Veräußerungspreis und als Anschaffungskosten der Gesellschaftsanteile. Ist das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung des eingebrachten Betriebsvermögens im Zeitpunkt der Einbringung ausgeschlossen und wird dieses auch nicht durch die Einbringung begründet, gilt für den Einbringenden insoweit der gemeine Wert des Betriebsvermögens im Zeitpunkt der Einbringung als Anschaffungskosten der Anteile. Soweit neben den Gesellschaftsanteilen auch andere Wirtschaftsgüter gewährt werden, ist deren gemeiner Wert bei der Bemessung der Anschaffungskosten der Gesellschaftsanteile von dem sich nach den Sätzen 1 und 2 ergebenden Wert abzuziehen.
 
@@ -269,21 +326,25 @@ b)
 
 ### § 21 — Bewertung der Anteile beim Anteilstausch
 
-(1) Werden Anteile an einer Kapitalgesellschaft oder einer Genossenschaft (erworbene Gesellschaft) in eine Kapitalgesellschaft oder Genossenschaft (übernehmende Gesellschaft) gegen Gewährung neuer Anteile an der übernehmenden Gesellschaft eingebracht (Anteilstausch), hat die übernehmende Gesellschaft die eingebrachten Anteile mit dem gemeinen Wert anzusetzen. Abweichend von Satz 1 können die eingebrachten Anteile auf Antrag mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem gemeinen Wert, angesetzt werden, wenn § 20 Absatz 2 Satz 3 gilt entsprechend. Erhält der Einbringende neben den neuen Gesellschaftsanteilen auch sonstige Gegenleistungen, sind die eingebrachten Anteile abweichend von Satz 2 mindestens mit dem gemeinen Wert der sonstigen Gegenleistungen anzusetzen, wenn dieser den sich nach Satz 2 ergebenden Wert übersteigt.
+(1) Werden Anteile an einer Kapitalgesellschaft oder einer Genossenschaft (erworbene Gesellschaft) in eine Kapitalgesellschaft oder Genossenschaft (übernehmende Gesellschaft) gegen Gewährung neuer Anteile an der übernehmenden Gesellschaft eingebracht (Anteilstausch), hat die übernehmende Gesellschaft die eingebrachten Anteile mit dem gemeinen Wert anzusetzen. Abweichend von Satz 1 können die eingebrachten Anteile auf Antrag mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem gemeinen Wert, angesetzt werden, wenn
 
-1.
+1. die übernehmende Gesellschaft nach der Einbringung auf Grund ihrer Beteiligung einschließlich der eingebrachten Anteile nachweisbar unmittelbar die Mehrheit der Stimmrechte an der erworbenen Gesellschaft hat (qualifizierter Anteilstausch) und soweit
 
-2.
+2. der gemeine Wert von sonstigen Gegenleistungen, die neben den neuen Anteilen gewährt werden, nicht mehr beträgt als
 
-a)
+a) 25 Prozent des Buchwerts der eingebrachten Anteile oder
 
-b)
+b) 500 000 Euro, höchstens jedoch den Buchwert der eingebrachten Anteile.
 
-(2) Der Wert, mit dem die übernehmende Gesellschaft die eingebrachten Anteile ansetzt, gilt für den Einbringenden als Veräußerungspreis der eingebrachten Anteile und als Anschaffungskosten der erhaltenen Anteile. Abweichend von Satz 1 gilt für den Einbringenden der gemeine Wert der eingebrachten Anteile als Veräußerungspreis und als Anschaffungskosten der erhaltenen Anteile, wenn für die eingebrachten Anteile nach der Einbringung das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung dieser Anteile ausgeschlossen oder beschränkt ist; dies gilt auch, wenn das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der erhaltenen Anteile ausgeschlossen oder beschränkt ist. Auf Antrag gilt in den Fällen des Satzes 2 unter den Voraussetzungen des Absatzes 1 Satz 2 der Buchwert oder ein höherer Wert, höchstens der gemeine Wert, als Veräußerungspreis der eingebrachten Anteile und als Anschaffungskosten der erhaltenen Anteile, wenn Der Antrag ist spätestens bis zur erstmaligen Abgabe der Steuererklärung bei dem für die Besteuerung des Einbringenden zuständigen Finanzamt zu stellen. Haben die eingebrachten Anteile beim Einbringenden nicht zu einem Betriebsvermögen gehört, treten an die Stelle des Buchwerts die Anschaffungskosten. § 20 Abs. 3 Satz 3 gilt entsprechend.
+§ 20 Absatz 2 Satz 3 gilt entsprechend. Erhält der Einbringende neben den neuen Gesellschaftsanteilen auch sonstige Gegenleistungen, sind die eingebrachten Anteile abweichend von Satz 2 mindestens mit dem gemeinen Wert der sonstigen Gegenleistungen anzusetzen, wenn dieser den sich nach Satz 2 ergebenden Wert übersteigt.
 
-1.
+(2) Der Wert, mit dem die übernehmende Gesellschaft die eingebrachten Anteile ansetzt, gilt für den Einbringenden als Veräußerungspreis der eingebrachten Anteile und als Anschaffungskosten der erhaltenen Anteile. Abweichend von Satz 1 gilt für den Einbringenden der gemeine Wert der eingebrachten Anteile als Veräußerungspreis und als Anschaffungskosten der erhaltenen Anteile, wenn für die eingebrachten Anteile nach der Einbringung das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung dieser Anteile ausgeschlossen oder beschränkt ist; dies gilt auch, wenn das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der erhaltenen Anteile ausgeschlossen oder beschränkt ist. Auf Antrag gilt in den Fällen des Satzes 2 unter den Voraussetzungen des Absatzes 1 Satz 2 der Buchwert oder ein höherer Wert, höchstens der gemeine Wert, als Veräußerungspreis der eingebrachten Anteile und als Anschaffungskosten der erhaltenen Anteile, wenn
 
-2.
+1. das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der erhaltenen Anteile nicht ausgeschlossen oder beschränkt ist oder
+
+2. der Gewinn aus dem Anteilstausch auf Grund Artikel 8 der Richtlinie 2009/133/EG nicht besteuert werden darf; in diesem Fall ist der Gewinn aus einer späteren Veräußerung der erhaltenen Anteile ungeachtet der Bestimmungen eines Abkommens zur Vermeidung der Doppelbesteuerung in der gleichen Art und Weise zu besteuern, wie die Veräußerung der Anteile an der erworbenen Gesellschaft zu besteuern gewesen wäre; § 15 Abs. 1a Satz 2 des Einkommensteuergesetzes ist entsprechend anzuwenden.
+
+Der Antrag ist spätestens bis zur erstmaligen Abgabe der Steuererklärung bei dem für die Besteuerung des Einbringenden zuständigen Finanzamt zu stellen. Haben die eingebrachten Anteile beim Einbringenden nicht zu einem Betriebsvermögen gehört, treten an die Stelle des Buchwerts die Anschaffungskosten. § 20 Abs. 3 Satz 3 gilt entsprechend.
 
 (3) Auf den beim Anteilstausch entstehenden Veräußerungsgewinn ist § 17 Abs. 3 des Einkommensteuergesetzes nur anzuwenden, wenn der Einbringende eine natürliche Person ist und die übernehmende Gesellschaft die eingebrachten Anteile nach Absatz 1 Satz 1 oder in den Fällen des Absatzes 2 Satz 2 der Einbringende mit dem gemeinen Wert ansetzt; dies gilt für die Anwendung von § 16 Abs. 4 des Einkommensteuergesetzes unter der Voraussetzung, dass eine im Betriebsvermögen gehaltene Beteiligung an einer Kapitalgesellschaft eingebracht wird, die das gesamte Nennkapital der Kapitalgesellschaft umfasst. § 34 Abs. 1 des Einkommensteuergesetzes findet keine Anwendung.
 
@@ -291,33 +352,37 @@ b)
 
 ### § 22 — Besteuerung des Anteilseigners
 
-(1) Soweit in den Fällen einer Sacheinlage unter dem gemeinen Wert (§ 20 Abs. 2 Satz 2) der Einbringende die erhaltenen Anteile innerhalb eines Zeitraums von sieben Jahren nach dem Einbringungszeitpunkt veräußert, ist der Gewinn aus der Einbringung rückwirkend im Wirtschaftsjahr der Einbringung als Gewinn des Einbringenden im Sinne von § 16 des Einkommensteuergesetzes zu versteuern (Einbringungsgewinn I); § 16 Abs. 4 und § 34 des Einkommensteuergesetzes sind nicht anzuwenden. Die Veräußerung der erhaltenen Anteile gilt insoweit als rückwirkendes Ereignis im Sinne von § 175 Abs. 1 Satz 1 Nr. 2 der Abgabenordnung. Einbringungsgewinn I ist der Betrag, um den der gemeine Wert des eingebrachten Betriebsvermögens im Einbringungszeitpunkt nach Abzug der Kosten für den Vermögensübergang den Wert, mit dem die übernehmende Gesellschaft dieses eingebrachte Betriebsvermögen angesetzt hat, übersteigt, vermindert um jeweils ein Siebtel für jedes seit dem Einbringungszeitpunkt abgelaufene Zeitjahr. Der Einbringungsgewinn I gilt als nachträgliche Anschaffungskosten der erhaltenen Anteile. Umfasst das eingebrachte Betriebsvermögen auch Anteile an Kapitalgesellschaften oder Genossenschaften, ist insoweit § 22 Abs. 2 anzuwenden; ist in diesen Fällen das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der erhaltenen Anteile ausgeschlossen oder beschränkt, sind daneben auch die Sätze 1 bis 4 anzuwenden. Die Sätze 1 bis 5 gelten entsprechend, wenn Satz 4 gilt in den Fällen des Satzes 6 Nr. 4 und 5 auch hinsichtlich der Anschaffungskosten der auf einer Weitereinbringung dieser Anteile (§ 20 Abs. 1 und § 21 Abs. 1 Satz 2) zum Buchwert beruhenden Anteile.
+(1) Soweit in den Fällen einer Sacheinlage unter dem gemeinen Wert (§ 20 Abs. 2 Satz 2) der Einbringende die erhaltenen Anteile innerhalb eines Zeitraums von sieben Jahren nach dem Einbringungszeitpunkt veräußert, ist der Gewinn aus der Einbringung rückwirkend im Wirtschaftsjahr der Einbringung als Gewinn des Einbringenden im Sinne von § 16 des Einkommensteuergesetzes zu versteuern (Einbringungsgewinn I); § 16 Abs. 4 und § 34 des Einkommensteuergesetzes sind nicht anzuwenden. Die Veräußerung der erhaltenen Anteile gilt insoweit als rückwirkendes Ereignis im Sinne von § 175 Abs. 1 Satz 1 Nr. 2 der Abgabenordnung. Einbringungsgewinn I ist der Betrag, um den der gemeine Wert des eingebrachten Betriebsvermögens im Einbringungszeitpunkt nach Abzug der Kosten für den Vermögensübergang den Wert, mit dem die übernehmende Gesellschaft dieses eingebrachte Betriebsvermögen angesetzt hat, übersteigt, vermindert um jeweils ein Siebtel für jedes seit dem Einbringungszeitpunkt abgelaufene Zeitjahr. Der Einbringungsgewinn I gilt als nachträgliche Anschaffungskosten der erhaltenen Anteile. Umfasst das eingebrachte Betriebsvermögen auch Anteile an Kapitalgesellschaften oder Genossenschaften, ist insoweit § 22 Abs. 2 anzuwenden; ist in diesen Fällen das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des Gewinns aus der Veräußerung der erhaltenen Anteile ausgeschlossen oder beschränkt, sind daneben auch die Sätze 1 bis 4 anzuwenden. Die Sätze 1 bis 5 gelten entsprechend, wenn
 
-1.
+1. der Einbringende die erhaltenen Anteile unmittelbar oder mittelbar unentgeltlich auf eine Kapitalgesellschaft oder eine Genossenschaft überträgt,
 
-2.
+2. der Einbringende die erhaltenen Anteile entgeltlich überträgt, es sei denn, er weist nach, dass die Übertragung durch einen Vorgang im Sinne des § 20 Absatz 1 oder § 21 Absatz 1 oder auf Grund vergleichbarer ausländischer Vorgänge zu Buchwerten erfolgte und keine sonstigen Gegenleistungen erbracht wurden, die die Grenze des § 20 Absatz 2 Satz 2 Nummer 4 oder die Grenze des § 21 Absatz 1 Satz 2 Nummer 2 übersteigen,
 
-3.
+3. die Kapitalgesellschaft, an der die Anteile bestehen, aufgelöst und abgewickelt wird oder das Kapital dieser Gesellschaft herabgesetzt und an die Anteilseigner zurückgezahlt wird oder Beträge aus dem steuerlichen Einlagekonto im Sinne des § 27 des Körperschaftsteuergesetzes ausgeschüttet oder zurückgezahlt werden,
 
-4.
+4. der Einbringende die erhaltenen Anteile durch einen Vorgang im Sinne des § 21 Absatz 1 oder einen Vorgang im Sinne des § 20 Absatz 1 oder auf Grund vergleichbarer ausländischer Vorgänge zum Buchwert in eine Kapitalgesellschaft oder eine Genossenschaft eingebracht hat und diese Anteile anschließend unmittelbar oder mittelbar veräußert oder durch einen Vorgang im Sinne der Nummern 1 oder 2 unmittelbar oder mittelbar übertragen werden, es sei denn, er weist nach, dass diese Anteile zu Buchwerten übertragen wurden und keine sonstigen Gegenleistungen erbracht wurden, die die Grenze des § 20 Absatz 2 Satz 2 Nummer 4 oder die Grenze des § 21 Absatz 1 Satz 2 Nummer 2 übersteigen (Ketteneinbringung),
 
-5.
+5. der Einbringende die erhaltenen Anteile in eine Kapitalgesellschaft oder eine Genossenschaft durch einen Vorgang im Sinne des § 20 Absatz 1 oder einen Vorgang im Sinne des § 21 Absatz 1 oder auf Grund vergleichbarer ausländischer Vorgänge zu Buchwerten einbringt und die aus dieser Einbringung erhaltenen Anteile anschließend unmittelbar oder mittelbar veräußert oder durch einen Vorgang im Sinne der Nummern 1 oder 2 unmittelbar oder mittelbar übertragen werden, es sei denn, er weist nach, dass die Einbringung zu Buchwerten erfolgte und keine sonstigen Gegenleistungen erbracht wurden, die die Grenze des § 20 Absatz 2 Satz 2 Nummer 4 oder die Grenze des § 21 Absatz 1 Satz 2 Nummer 2 übersteigen, oder
 
-6.
+6. für den Einbringenden oder die übernehmende Gesellschaft im Sinne der Nummer 4 die Voraussetzungen im Sinne von § 1 Abs. 4 nicht mehr erfüllt sind.
+
+Satz 4 gilt in den Fällen des Satzes 6 Nr. 4 und 5 auch hinsichtlich der Anschaffungskosten der auf einer Weitereinbringung dieser Anteile (§ 20 Abs. 1 und § 21 Abs. 1 Satz 2) zum Buchwert beruhenden Anteile.
 
 (2) Soweit im Rahmen einer Sacheinlage (§ 20 Abs. 1) oder eines Anteilstausches (§ 21 Abs. 1) unter dem gemeinen Wert eingebrachte Anteile innerhalb eines Zeitraums von sieben Jahren nach dem Einbringungszeitpunkt durch die übernehmende Gesellschaft unmittelbar oder mittelbar veräußert werden und soweit beim Einbringenden der Gewinn aus der Veräußerung dieser Anteile im Einbringungszeitpunkt nicht nach § 8b Abs. 2 des Körperschaftsteuergesetzes steuerfrei gewesen wäre, ist der Gewinn aus der Einbringung im Wirtschaftsjahr der Einbringung rückwirkend als Gewinn des Einbringenden aus der Veräußerung von Anteilen zu versteuern (Einbringungsgewinn II); § 16 Abs. 4 und § 34 des Einkommensteuergesetzes sind nicht anzuwenden. Absatz 1 Satz 2 gilt entsprechend. Einbringungsgewinn II ist der Betrag, um den der gemeine Wert der eingebrachten Anteile im Einbringungszeitpunkt nach Abzug der Kosten für den Vermögensübergang den Wert, mit dem der Einbringende die erhaltenen Anteile angesetzt hat, übersteigt, vermindert um jeweils ein Siebtel für jedes seit dem Einbringungszeitpunkt abgelaufene Zeitjahr. Der Einbringungsgewinn II gilt als nachträgliche Anschaffungskosten der erhaltenen Anteile. Sätze 1 bis 4 sind nicht anzuwenden, soweit der Einbringende die erhaltenen Anteile unter Aufdeckung der stillen Reserven veräußert hat; dies gilt auch in den Fällen von § 6 des Außensteuergesetzes vom 8. September 1972 (BGBl. I S. 1713), das zuletzt durch Artikel 7 des Gesetzes vom 7. Dezember 2006 (BGBl. I S. 2782) geändert worden ist, in der jeweils geltenden Fassung, wenn und soweit die Steuer nicht gestundet wird. Sätze 1 bis 5 gelten entsprechend, wenn die übernehmende Gesellschaft die eingebrachten Anteile ihrerseits durch einen Vorgang nach Absatz 1 Satz 6 Nr. 1 bis 5 weiter überträgt oder für diese die Voraussetzungen nach § 1 Abs. 4 nicht mehr erfüllt sind. Absatz 1 Satz 7 ist entsprechend anzuwenden.
 
-(3) Der Einbringende hat in den dem Einbringungszeitpunkt folgenden sieben Jahren jährlich spätestens bis zum 31. Mai den Nachweis darüber zu erbringen, wem mit Ablauf des Tages, der dem maßgebenden Einbringungszeitpunkt entspricht, zuzurechnen sind. Erbringt er den Nachweis nicht, gelten die Anteile im Sinne des Absatzes 1 oder des Absatzes 2 an dem Tag, der dem Einbringungszeitpunkt folgt oder der in den Folgejahren diesem Kalendertag entspricht, als veräußert.
+(3) Der Einbringende hat in den dem Einbringungszeitpunkt folgenden sieben Jahren jährlich spätestens bis zum 31. Mai den Nachweis darüber zu erbringen, wem mit Ablauf des Tages, der dem maßgebenden Einbringungszeitpunkt entspricht,
 
-1.
+1. in den Fällen des Absatzes 1 die erhaltenen Anteile und die auf diesen Anteilen beruhenden Anteile und
 
-2.
+2. in den Fällen des Absatzes 2 die eingebrachten Anteile und die auf diesen Anteilen beruhenden Anteile
+
+zuzurechnen sind. Erbringt er den Nachweis nicht, gelten die Anteile im Sinne des Absatzes 1 oder des Absatzes 2 an dem Tag, der dem Einbringungszeitpunkt folgt oder der in den Folgejahren diesem Kalendertag entspricht, als veräußert.
 
 (4) Ist der Veräußerer von Anteilen nach Absatz 1
 
-1.
+1. eine juristische Person des öffentlichen Rechts, gilt in den Fällen des Absatzes 1 der Gewinn aus der Veräußerung der erhaltenen Anteile als in einem Betrieb gewerblicher Art dieser Körperschaft entstanden,
 
-2.
+2. von der Körperschaftsteuer befreit, gilt in den Fällen des Absatzes 1 der Gewinn aus der Veräußerung der erhaltenen Anteile als in einem wirtschaftlichen Geschäftsbetrieb dieser Körperschaft entstanden.
 
 (5) Das für den Einbringenden zuständige Finanzamt bescheinigt der übernehmenden Gesellschaft auf deren Antrag die Höhe des zu versteuernden Einbringungsgewinns, die darauf entfallende festgesetzte Steuer und den darauf entrichteten Betrag; nachträgliche Minderungen des versteuerten Einbringungsgewinns sowie die darauf entfallende festgesetzte Steuer und der darauf entrichtete Betrag sind dem für die übernehmende Gesellschaft zuständigen Finanzamt von Amts wegen mitzuteilen.
 
@@ -335,11 +400,13 @@ b)
 
 (2) In den Fällen des § 22 Abs. 1 kann die übernehmende Gesellschaft auf Antrag den versteuerten Einbringungsgewinn im Wirtschaftsjahr der Veräußerung der Anteile oder eines gleichgestellten Ereignisses (§ 22 Abs. 1 Satz 1 und Satz 6 Nr. 1 bis 6) als Erhöhungsbetrag ansetzen, soweit der Einbringende die auf den Einbringungsgewinn entfallende Steuer entrichtet hat und dies durch Vorlage einer Bescheinigung des zuständigen Finanzamts im Sinne von § 22 Abs. 5 nachgewiesen wurde; der Ansatz des Erhöhungsbetrags bleibt ohne Auswirkung auf den Gewinn. Satz 1 ist nur anzuwenden, soweit das eingebrachte Betriebsvermögen in den Fällen des § 22 Abs. 1 noch zum Betriebsvermögen der übernehmenden Gesellschaft gehört, es sei denn, dieses wurde zum gemeinen Wert übertragen. Wurden die veräußerten Anteile auf Grund einer Einbringung von Anteilen nach § 20 Abs. 1 oder § 21 Abs. 1 (§ 22 Abs. 2) erworben, erhöhen sich die Anschaffungskosten der eingebrachten Anteile in Höhe des versteuerten Einbringungsgewinns, soweit der Einbringende die auf den Einbringungsgewinn entfallende Steuer entrichtet hat; Satz 1 und § 22 Abs. 1 Satz 7 gelten entsprechend.
 
-(3) Setzt die übernehmende Gesellschaft das eingebrachte Betriebsvermögen mit einem über dem Buchwert, aber unter dem gemeinen Wert liegenden Wert an, gilt § 12 Abs. 3 erster Halbsatz entsprechend mit der folgenden Maßgabe: Bei einer Erhöhung der Anschaffungskosten oder Herstellungskosten auf Grund rückwirkender Besteuerung des Einbringungsgewinns (Absatz 2) gilt dies mit der Maßgabe, dass an die Stelle des Zeitpunkts der Einbringung der Beginn des Wirtschaftsjahrs tritt, in welches das die Besteuerung des Einbringungsgewinns auslösende Ereignis fällt.
+(3) Setzt die übernehmende Gesellschaft das eingebrachte Betriebsvermögen mit einem über dem Buchwert, aber unter dem gemeinen Wert liegenden Wert an, gilt § 12 Abs. 3 erster Halbsatz entsprechend mit der folgenden Maßgabe:
 
-1.
+1. Die Absetzungen für Abnutzung oder Substanzverringerung nach § 7 Abs. 1, 4, 5 und 6 des Einkommensteuergesetzes sind vom Zeitpunkt der Einbringung an nach den Anschaffungs- oder Herstellungskosten des Einbringenden, vermehrt um den Unterschiedsbetrag zwischen dem Buchwert der einzelnen Wirtschaftsgüter und dem Wert, mit dem die Kapitalgesellschaft die Wirtschaftsgüter ansetzt, zu bemessen.
 
-2.
+2. Bei den Absetzungen für Abnutzung nach § 7 Abs. 2 des Einkommensteuergesetzes tritt im Zeitpunkt der Einbringung an die Stelle des Buchwerts der einzelnen Wirtschaftsgüter der Wert, mit dem die Kapitalgesellschaft die Wirtschaftsgüter ansetzt.
+
+Bei einer Erhöhung der Anschaffungskosten oder Herstellungskosten auf Grund rückwirkender Besteuerung des Einbringungsgewinns (Absatz 2) gilt dies mit der Maßgabe, dass an die Stelle des Zeitpunkts der Einbringung der Beginn des Wirtschaftsjahrs tritt, in welches das die Besteuerung des Einbringungsgewinns auslösende Ereignis fällt.
 
 (4) Setzt die übernehmende Gesellschaft das eingebrachte Betriebsvermögen mit dem gemeinen Wert an, gelten die eingebrachten Wirtschaftsgüter als im Zeitpunkt der Einbringung von der Kapitalgesellschaft angeschafft, wenn die Einbringung des Betriebsvermögens im Wege der Einzelrechtsnachfolge erfolgt; erfolgt die Einbringung des Betriebsvermögens im Wege der Gesamtrechtsnachfolge nach den Vorschriften des Umwandlungsgesetzes, gilt Absatz 3 entsprechend.
 
@@ -349,22 +416,23 @@ b)
 
 > (+++ § 23: Zur Nichtanwendung vgl. § 27 Abs. 4 +++)
 
-## Siebter Teil: Einbringung eines Betriebs, Teilbetriebs oder
-Mitunternehmeranteils in eine Personengesellschaft
+## Siebter Teil: Einbringung eines Betriebs, Teilbetriebs oder Mitunternehmeranteils in eine Personengesellschaft
 
 ### § 24 — Einbringung von Betriebsvermögen in eine Personengesellschaft
 
 (1) Wird ein Betrieb oder Teilbetrieb oder ein Mitunternehmeranteil in eine Personengesellschaft eingebracht und wird der Einbringende Mitunternehmer der Gesellschaft, gelten für die Bewertung des eingebrachten Betriebsvermögens die Absätze 2 bis 4.
 
-(2) Die Personengesellschaft hat das eingebrachte Betriebsvermögen in ihrer Bilanz einschließlich der Ergänzungsbilanzen für ihre Gesellschafter mit dem gemeinen Wert anzusetzen; für die Bewertung von Pensionsrückstellungen gilt § 6a des Einkommensteuergesetzes. Abweichend von Satz 1 kann das übernommene Betriebsvermögen auf Antrag mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert im Sinne des Satzes 1, angesetzt werden, soweit § 20 Abs. 2 Satz 3 gilt entsprechend. Erhält der Einbringende neben den neuen Gesellschaftsanteilen auch sonstige Gegenleistungen, ist das eingebrachte Betriebsvermögen abweichend von Satz 2 mindestens mit dem gemeinen Wert der sonstigen Gegenleistungen anzusetzen, wenn dieser den sich nach Satz 2 ergebenden Wert übersteigt.
+(2) Die Personengesellschaft hat das eingebrachte Betriebsvermögen in ihrer Bilanz einschließlich der Ergänzungsbilanzen für ihre Gesellschafter mit dem gemeinen Wert anzusetzen; für die Bewertung von Pensionsrückstellungen gilt § 6a des Einkommensteuergesetzes. Abweichend von Satz 1 kann das übernommene Betriebsvermögen auf Antrag mit dem Buchwert oder einem höheren Wert, höchstens jedoch mit dem Wert im Sinne des Satzes 1, angesetzt werden, soweit
 
-1.
+1. das Recht der Bundesrepublik Deutschland hinsichtlich der Besteuerung des eingebrachten Betriebsvermögens nicht ausgeschlossen oder beschränkt wird und
 
-2.
+2. der gemeine Wert von sonstigen Gegenleistungen, die neben den neuen Gesellschaftsanteilen gewährt werden, nicht mehr beträgt als
 
-a)
+a) 25 Prozent des Buchwerts des eingebrachten Betriebsvermögens oder
 
-b)
+b) 500 000 Euro, höchstens jedoch den Buchwert des eingebrachten Betriebsvermögens.
+
+§ 20 Abs. 2 Satz 3 gilt entsprechend. Erhält der Einbringende neben den neuen Gesellschaftsanteilen auch sonstige Gegenleistungen, ist das eingebrachte Betriebsvermögen abweichend von Satz 2 mindestens mit dem gemeinen Wert der sonstigen Gegenleistungen anzusetzen, wenn dieser den sich nach Satz 2 ergebenden Wert übersteigt.
 
 (3) Der Wert, mit dem das eingebrachte Betriebsvermögen in der Bilanz der Personengesellschaft einschließlich der Ergänzungsbilanzen für ihre Gesellschafter angesetzt wird, gilt für den Einbringenden als Veräußerungspreis. § 16 Abs. 4 des Einkommensteuergesetzes ist nur anzuwenden, wenn das eingebrachte Betriebsvermögen mit dem gemeinen Wert angesetzt wird und es sich nicht um die Einbringung von Teilen eines Mitunternehmeranteils handelt; in diesen Fällen ist § 34 Abs. 1 und 3 des Einkommensteuergesetzes anzuwenden, soweit der Veräußerungsgewinn nicht nach § 3 Nr. 40 Satz 1 Buchstabe b in Verbindung mit § 3c Abs. 2 des Einkommensteuergesetzes teilweise steuerbefreit ist. In den Fällen des Satzes 2 gilt § 16 Abs. 2 Satz 3 des Einkommensteuergesetzes entsprechend.
 
@@ -376,8 +444,7 @@ b)
 
 > (+++ § 24: Zur Anwendung vgl. § 27 Abs. 4, 5 +++) (+++ § 24 Abs. 2: Zur erstmaligen Anwendung vgl. § 27 Abs. 14 +++)
 
-## Achter Teil: Formwechsel einer Personengesellschaft in eine
-Kapitalgesellschaft oder Genossenschaft
+## Achter Teil: Formwechsel einer Personengesellschaft in eine Kapitalgesellschaft oder Genossenschaft
 
 ### § 25 — Entsprechende Anwendung des Sechsten Teils
 
@@ -397,15 +464,17 @@ In den Fällen des Formwechsels einer Personengesellschaft in eine Kapitalgesell
 
 (2) Das Umwandlungssteuergesetz in der Fassung der Bekanntmachung vom 15. Oktober 2002 (BGBl. I S. 4133, 2003 I S. 738), geändert durch Artikel 3 des Gesetzes vom 16. Mai 2003 (BGBl. I S. 660), ist letztmals auf Umwandlungen und Einbringungen anzuwenden, bei denen die Anmeldung zur Eintragung in das für die Wirksamkeit des jeweiligen Vorgangs maßgebende öffentliche Register bis zum 12. Dezember 2006 erfolgt ist. Für Einbringungen, deren Wirksamkeit keine Eintragung in ein öffentliches Register voraussetzt, ist diese Fassung letztmals anzuwenden, wenn das wirtschaftliche Eigentum an den eingebrachten Wirtschaftsgütern bis zum 12. Dezember 2006 übergegangen ist.
 
-(3) Abweichend von Absatz 2 ist § 20 Absatz 3 Satz 4 und § 21 Absatz 2 Satz 6 in der Fassung des Gesetzes vom 7. Dezember 2006 (BGBl. I S. 2782) sind letztmals anzuwenden, wenn die Sacheinlage im Sinne von § 20 Absatz 1 oder der Anteilstausch im Sinne von § 21 Absatz 1 vor dem 1. Januar 2025 erfolgt.
+(3) Abweichend von Absatz 2 ist
 
-1.
+1. § 5 Absatz 4 für einbringungsgeborene Anteile im Sinne von § 21 Absatz 1 mit der Maßgabe weiterhin anzuwenden, dass die Anteile zu dem Wert im Sinne von § 5 Absatz 2 oder Absatz 3 in der Fassung des Absatzes 1 als zum steuerlichen Übertragungsstichtag in das Betriebsvermögen des übernehmenden Rechtsträgers überführt gelten, sofern der steuerliche Übertragungsstichtag vor dem 1. Januar 2025 liegt,
 
-2.
+2. § 21 in der am 21. Mai 2003 geltenden Fassung für einbringungsgeborene Anteile im Sinne von § 21 Absatz 1, die auf einem Einbringungsvorgang beruhen, auf den Absatz 2 anwendbar war, letztmals anzuwenden, wenn das die Besteuerung auslösende Ereignis vor dem 1. Januar 2025 eintritt. Für § 21 Absatz 2 Satz 1 Nummer 2 in der am 21. Mai 2003 geltenden Fassung gilt dies mit der Maßgabe, dass
 
-a)
+a) eine Stundung der Steuer gemäß § 6 Absatz 5 des Außensteuergesetzes in der Fassung des Gesetzes vom 7. Dezember 2006 (BGBl. I S. 2782) erfolgt, wenn die Einkommensteuer noch nicht bestandskräftig festgesetzt ist und das die Besteuerung auslösende Ereignis vor dem 1. Januar 2022 eingetreten ist; § 6 Absatz 6 und 7 des Außensteuergesetzes in der bis zum 30. Juni 2021 geltenden Fassung und § 21 Absatz 3 Satz 2 des Außensteuergesetzes sind entsprechend anzuwenden;
 
-b)
+b) eine Stundung oder ein Entfallen der Steuer gemäß § 6 Absatz 3 und 4 des Außensteuergesetzes in der ab dem 1. Juli 2021 geltenden Fassung auf Antrag des Steuerpflichtigen erfolgt, wenn das die Besteuerung auslösende Ereignis nach dem 31. Dezember 2021 eintritt; § 6 Absatz 5 des Außensteuergesetzes ist entsprechend anzuwenden.
+
+§ 20 Absatz 3 Satz 4 und § 21 Absatz 2 Satz 6 in der Fassung des Gesetzes vom 7. Dezember 2006 (BGBl. I S. 2782) sind letztmals anzuwenden, wenn die Sacheinlage im Sinne von § 20 Absatz 1 oder der Anteilstausch im Sinne von § 21 Absatz 1 vor dem 1. Januar 2025 erfolgt.
 
 (4) Abweichend von Absatz 1 sind §§ 22, 23 und 24 Abs. 5 nicht anzuwenden, soweit hinsichtlich des Gewinns aus der Veräußerung der Anteile oder einem gleichgestellten Ereignis im Sinne von § 22 Abs. 1 die Steuerfreistellung nach § 8b Abs. 4 des Körperschaftsteuergesetzes in der am 12. Dezember 2006 geltenden Fassung oder nach § 3 Nr. 40 Satz 3 und 4 des Einkommensteuergesetzes in der am 12. Dezember 2006 geltenden Fassung ausgeschlossen ist.
 

@@ -9,7 +9,11 @@
 
 ### § 1
 
-1. Die Firma lautet: DG BANK Deutsche Genossenschaftsbank Aktiengesellschaft
+1. Die Firma lautet:
+
+DG BANK
+
+Deutsche Genossenschaftsbank Aktiengesellschaft
 
 2. Die Aktiengesellschaft hat ihren Sitz in Frankfurt am Main. Sie kann dort, wo sie anstelle von genossenschaftlichen Zentralbanken Regionalverantwortung übernimmt, Hauptverwaltungen und Zweigniederlassungen bilden und unterhalten. Hierbei hat sie den selbständigen und eigenverantwortlich tätigen genossenschaftlichen Kreditinstituten neben einem marktgeforderten Leistungsangebot die erforderliche Präsenz zu gewährleisten.
 

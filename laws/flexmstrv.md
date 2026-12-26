@@ -5,6 +5,7 @@ Flexografen-Handwerk
 **Abkürzung:** FlexMstrV
 **Ausfertigungsdatum:** 1994-08-01
 **Stand:** Geändert durch Art. 2 Abs. 16 V v. 18.1.2022 I 39
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

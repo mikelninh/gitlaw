@@ -2,7 +2,7 @@
 
 **Abkürzung:** DerivateV 2013
 **Ausfertigungsdatum:** 2013-07-16
-**Stand:** Zuletzt geändert durch Art. 18 Abs. 1 G v. 3.6.2021 I 1498
+**Stand:** Zuletzt geändert durch Art. 11 G v. 9.4.2026 I Nr. 97
 
 ---
 
@@ -28,7 +28,11 @@ Auf Grund des § 197 Absatz 3 Satz 1 und des § 204 Absatz 3 Satz 1 des Kapitala
 
 (1) Der Einsatz von Derivaten, Wertpapier-Darlehen und Pensionsgeschäften darf
 
-1. nicht zu einer Veränderung des Anlagecharakters führen, der a)nach dem Kapitalanlagegesetzbuch und den jeweiligen Anlagebedingungen zulässig ist sowieb)bei Publikumsinvestmentvermögen im Verkaufsprospekt und in den wesentlichen Anlegerinformationen gemäß den §§ 165 und 166 des Kapitalanlagegesetzbuches beschrieben ist und nach dem Kapitalanlagegesetzbuch und den jeweiligen Anlagebedingungen zulässig ist sowie bei Publikumsinvestmentvermögen im Verkaufsprospekt und in den wesentlichen Anlegerinformationen gemäß den §§ 165 und 166 des Kapitalanlagegesetzbuches beschrieben ist und
+1. nicht zu einer Veränderung des Anlagecharakters führen, der
+
+a) nach dem Kapitalanlagegesetzbuch und den jeweiligen Anlagebedingungen zulässig ist sowie
+
+b) bei Publikumsinvestmentvermögen im Verkaufsprospekt und in den wesentlichen Anlegerinformationen gemäß den §§ 165 und 166 des Kapitalanlagegesetzbuches beschrieben ist und
 
 2. nicht mit wesentlichen zusätzlichen Risiken im Vergleich zum ursprünglichen, in den Verkaufsunterlagen beschriebenen Risikoprofil verbunden sein.
 
@@ -118,6 +122,8 @@ Im Rahmen des qualifizierten Ansatzes kann die Kapitalverwaltungsgesellschaft de
 
 3. es eine befriedigende Prognosegüte aufweist.
 
+In begründeten Einzelfällen kann die Bundesanstalt ein Risikomodell auf Antrag auch bei Abweichungen von Absatz 2 als geeignet bestätigen.
+
 (3) Der Prüfungsbericht gemäß den §§ 102, 121 Absatz 3 und § 136 Absatz 3 des Kapitalanlagegesetzbuches hat Angaben darüber zu enthalten, ob die Anforderungen nach Absatz 2 eingehalten sind. Das Recht der Bundesanstalt, die Einhaltung der Anforderungen nach Absatz 2 zu überprüfen oder eine Eignungsprüfung zu wiederholen, bleibt unberührt. Sind die Anforderungen nicht eingehalten, kann die Bundesanstalt geeignete Maßnahmen veranlassen.
 
 ### § 11 — Quantitative Vorgaben
@@ -130,6 +136,8 @@ Bei der Ermittlung des potenziellen Risikobetrags für das Marktrisiko ist
 
 3. ein effektiver historischer Beobachtungszeitraum von mindestens einem Jahr zugrunde zu legen.
 
+Abweichend von Satz 1 Nummer 1 ist die Annahme einer Haltedauer von weniger als 20 Arbeitstagen zulässig. Eine Abweichung von Satz 1 Nummer 2 ist bis zu einem Wahrscheinlichkeitsniveau von 95 Prozent zulässig. Bei einer Abweichung von Satz 1 Nummer 1 und 2 ist der Prozentsatz in § 7 Absatz 2 entsprechend anzupassen. Eine Abweichung von Satz 1 Nummer 3 ist nur aufgrund außergewöhnlicher Marktbedingungen und nach vorheriger Zustimmung der Bundesanstalt im Sinne des § 10 Absatz 2 Satz 2 zulässig.
+
 ### § 12 — Zu erfassende Risikofaktoren
 
 (1) Bei der Ermittlung des potenziellen Risikobetrags für das Marktrisiko sind alle nicht nur unerheblichen Marktrisikofaktoren in einer dem Umfang und der Struktur des Investmentvermögens angemessenen Weise zu berücksichtigen. Dabei sind sowohl das allgemeine als auch das besondere Marktrisiko zu berücksichtigen.
@@ -141,6 +149,8 @@ Bei der Ermittlung des potenziellen Risikobetrags für das Marktrisiko ist
 1. besondere Zinsänderungsrisiken für die nicht gleichförmige Entwicklung kurzfristiger und langfristiger Zinssätze (Zinsstrukturrisiken) und
 
 2. die nicht gleichförmige Entwicklung der Zinssätze verschiedener, auf die gleiche Währung lautender zinsbezogener Finanzinstrumente mit vergleichbarer Restlaufzeit (Spreadrisiken).
+
+Bei der Ermittlung der Zinsstrukturrisiken sind eine dem Umfang des Investmentvermögens angemessene Anzahl und eine der Struktur des Investmentvermögens angemessene Verteilung von zeitmäßig bestimmten Zinsrisikozonen zu berücksichtigen. Die Anzahl der Zinsrisikozonen muss mindestens sechs betragen, sofern im jeweiligen Markt verfügbar.
 
 (4) Bei der Ermittlung der Aktienkursrisiken sind Unterschiede in der Entwicklung der Kurse oder Preise von Produktgruppen und Produkten sowie Unterschiede in der Entwicklung von Kassa- und Terminpreisen in angemessener Weise zu berücksichtigen.
 
@@ -175,6 +185,8 @@ Bei der Ermittlung des potenziellen Risikobetrags für das Marktrisiko ist
 2. in regelmäßigen zeitlichen Abständen (laufende Validierung) und
 
 3. bei jeder wesentlichen Änderung, die dazu führen könnte, dass das Risikomodell nicht mehr angemessen ist.
+
+Personen, die direkt in den Entwicklungsprozess des Risikomodells eingebunden sind, dürfen nicht in die Validierung bei der Entwicklung und bei wesentlichen Änderungen einbezogen sein. Die laufende Validierung ist durch die Risikocontrollingfunktion entsprechend Absatz 2 Nummer 4 durchzuführen. Validierung und Überprüfung der Angemessenheit sind angemessen zu dokumentieren und das Risikomodell ist bei Bedarf anzupassen.
 
 (5) Die für die Zeitreihenanalysen verwendeten empirischen Daten der Entwicklung von Preisen, Kursen und Zinssätzen sowie deren Zusammenhänge sind regelmäßig, mindestens aber dreimonatlich zu aktualisieren; bei Bedarf sind sie unverzüglich zu aktualisieren.
 
@@ -216,19 +228,31 @@ Die Prognosegüte eines Risikomodells ist mittels eines täglichen Vergleichs de
 
 (7) Der Anrechnungsbetrag für das Marktrisiko für Grundformen von Derivaten ist bei
 
-1. Finanzterminkontrakten die Anzahl der Kontrakte multipliziert mit dem Kontraktwert multipliziert mit dem Marktwert des Basiswertes, wobei der Marktwert des Basiswertes a)dem Marktwert der günstigsten lieferbaren Referenzanleihe entspricht, sofern der Basiswert eine Anleihe ist, oderb)dem aktuellen Stand des Basiswertes entspricht, sofern der Basiswert ein Finanzindex, Wechselkurs oder Zinssatz ist, dem Marktwert der günstigsten lieferbaren Referenzanleihe entspricht, sofern der Basiswert eine Anleihe ist, oder dem aktuellen Stand des Basiswertes entspricht, sofern der Basiswert ein Finanzindex, Wechselkurs oder Zinssatz ist,
+1. Finanzterminkontrakten die Anzahl der Kontrakte multipliziert mit dem Kontraktwert multipliziert mit dem Marktwert des Basiswertes, wobei der Marktwert des Basiswertes
+
+a) dem Marktwert der günstigsten lieferbaren Referenzanleihe entspricht, sofern der Basiswert eine Anleihe ist, oder
+
+b) dem aktuellen Stand des Basiswertes entspricht, sofern der Basiswert ein Finanzindex, Wechselkurs oder Zinssatz ist,
 
 2. Optionen die Anzahl der Kontrakte multipliziert mit dem Kontraktwert multipliziert mit dem Marktwert des zugrunde liegenden Basiswertes multipliziert mit dem zugehörigen Delta nach § 18 Absatz 1, wobei der Marktwert des Basiswertes dem aktuellen Stand des Basiswertes entspricht, sofern der Basiswert ein Finanzindex, Wechselkurs oder Zinssatz ist,
 
 3. Swaptions der Anrechnungsbetrag des Swaps multipliziert mit dem zugehörigen Delta,
 
-4. Zinsswaps und Inflationsswaps a)der Marktwert des zugrunde liegenden Basiswertes oderb)der Nominalwert der festen Vertragsseite, der Marktwert des zugrunde liegenden Basiswertes oder der Nominalwert der festen Vertragsseite,
+4. Zinsswaps und Inflationsswaps
+
+a) der Marktwert des zugrunde liegenden Basiswertes oder
+
+b) der Nominalwert der festen Vertragsseite,
 
 5. Währungsswaps, Zins-Währungsswaps und außerbörslichen Währungstermingeschäften der Nominalwert der Währungsseite oder -seiten,
 
 6. Total Return Swaps der Marktwert des zugrunde liegenden Basiswertes; bei komplexen Total Return Swaps sind die Marktwerte beider Vertragsseiten zu addieren,
 
-7. Credit Default Swaps, die sich auf einen einzelnen Basiswert beziehen (Single Name Credit Default Swaps), a)bezüglich des Verkäufers oder Sicherungsgebers der höhere Betrag des Marktwertes des zugrunde liegenden Basiswertes und des Nominalwertes des Credit Default Swaps undb)bezüglich des Käufers oder Sicherungsnehmers der Marktwert des zugrunde liegenden Basiswertes, bezüglich des Verkäufers oder Sicherungsgebers der höhere Betrag des Marktwertes des zugrunde liegenden Basiswertes und des Nominalwertes des Credit Default Swaps und bezüglich des Käufers oder Sicherungsnehmers der Marktwert des zugrunde liegenden Basiswertes,
+7. Credit Default Swaps, die sich auf einen einzelnen Basiswert beziehen (Single Name Credit Default Swaps),
+
+a) bezüglich des Verkäufers oder Sicherungsgebers der höhere Betrag des Marktwertes des zugrunde liegenden Basiswertes und des Nominalwertes des Credit Default Swaps und
+
+b) bezüglich des Käufers oder Sicherungsnehmers der Marktwert des zugrunde liegenden Basiswertes,
 
 8. finanziellen Differenzgeschäften der Marktwert des zugrunde liegenden Basiswertes.
 
@@ -252,7 +276,11 @@ Die Prognosegüte eines Risikomodells ist mittels eines täglichen Vergleichs de
 
 Bei der Ermittlung des Anrechnungsbetrags nach § 16 Absatz 3 dürfen unberücksichtigt bleiben:
 
-1. Swaps, die die Entwicklung von Basiswerten, die in dem Investmentvermögen direkt gehalten werden, gegen die Entwicklung von anderen Basiswerten tauschen, sofern a)das Marktrisiko der getauschten Basiswerte aus dem Investmentvermögen vollständig eliminiert wird, so dass diese Vermögensgegenstände keinen Einfluss auf die Veränderung des Wertes des Investmentvermögens haben, undb)der Swap weder Optionsrechte einräumt noch Leverage oder sonstige zusätzliche Risiken enthält, die über die direkte Investition der relevanten Basiswerte hinausgehen, und das Marktrisiko der getauschten Basiswerte aus dem Investmentvermögen vollständig eliminiert wird, so dass diese Vermögensgegenstände keinen Einfluss auf die Veränderung des Wertes des Investmentvermögens haben, und der Swap weder Optionsrechte einräumt noch Leverage oder sonstige zusätzliche Risiken enthält, die über die direkte Investition der relevanten Basiswerte hinausgehen, und
+1. Swaps, die die Entwicklung von Basiswerten, die in dem Investmentvermögen direkt gehalten werden, gegen die Entwicklung von anderen Basiswerten tauschen, sofern
+
+a) das Marktrisiko der getauschten Basiswerte aus dem Investmentvermögen vollständig eliminiert wird, so dass diese Vermögensgegenstände keinen Einfluss auf die Veränderung des Wertes des Investmentvermögens haben, und
+
+b) der Swap weder Optionsrechte einräumt noch Leverage oder sonstige zusätzliche Risiken enthält, die über die direkte Investition der relevanten Basiswerte hinausgehen, und
 
 2. Derivate, die weder zusätzliches Marktrisikopotenzial noch Leverage generieren und denen entsprechende risikolose liquide Mittel zugeordnet werden können, so dass die Kombination aus Derivat und risikolosen liquiden Mitteln der direkten Investition in den zugrunde liegenden Basiswert äquivalent ist.
 
@@ -272,11 +300,34 @@ Bei der Ermittlung des Anrechnungsbetrags nach § 16 Absatz 3 dürfen unberücks
 
 3. der Anrechnungsbetrag der Derivate nach den Vorgaben des § 16 Absatz 1 Satz 1 ermittelt wird und
 
-4. sich die Derivate beziehen auf a)den gleichen Basiswert oder einen Basiswert, der exakt dem abzusichernden nichtderivativen Vermögensgegenstand nach den §§ 193 bis 196 und 198 des Kapitalanlagegesetzbuches im Investmentvermögen entspricht, oderb)einen Basiswert, der nicht exakt dem abzusichernden nichtderivativen Vermögensgegenstand nach den §§ 193 bis 196, 198 und 231 des Kapitalanlagegesetzbuches im Investmentvermögen entspricht, sofern aa)das derivative Geschäft nicht auf einer Anlagestrategie beruht, die der Gewinnerzielung dient,bb)das Derivat zu einer nachweisbaren Reduktion des Risikos des Investmentvermögens führt,cc)das allgemeine und das besondere Marktrisiko des Derivates ausgeglichen werden,dd)die zu verrechnenden Derivate, Basiswerte oder Vermögensgegenstände der gleichen Art von Finanzinstrumenten angehören undee)davon ausgegangen werden kann, dass die Absicherungsstrategie auch unter außergewöhnlichen Marktbedingungen effizient ist. den gleichen Basiswert oder einen Basiswert, der exakt dem abzusichernden nichtderivativen Vermögensgegenstand nach den §§ 193 bis 196 und 198 des Kapitalanlagegesetzbuches im Investmentvermögen entspricht, oder einen Basiswert, der nicht exakt dem abzusichernden nichtderivativen Vermögensgegenstand nach den §§ 193 bis 196, 198 und 231 des Kapitalanlagegesetzbuches im Investmentvermögen entspricht, sofern aa)das derivative Geschäft nicht auf einer Anlagestrategie beruht, die der Gewinnerzielung dient,bb)das Derivat zu einer nachweisbaren Reduktion des Risikos des Investmentvermögens führt,cc)das allgemeine und das besondere Marktrisiko des Derivates ausgeglichen werden,dd)die zu verrechnenden Derivate, Basiswerte oder Vermögensgegenstände der gleichen Art von Finanzinstrumenten angehören undee)davon ausgegangen werden kann, dass die Absicherungsstrategie auch unter außergewöhnlichen Marktbedingungen effizient ist. das derivative Geschäft nicht auf einer Anlagestrategie beruht, die der Gewinnerzielung dient, das Derivat zu einer nachweisbaren Reduktion des Risikos des Investmentvermögens führt, das allgemeine und das besondere Marktrisiko des Derivates ausgeglichen werden, die zu verrechnenden Derivate, Basiswerte oder Vermögensgegenstände der gleichen Art von Finanzinstrumenten angehören und davon ausgegangen werden kann, dass die Absicherungsstrategie auch unter außergewöhnlichen Marktbedingungen effizient ist.
+4. sich die Derivate beziehen auf
+
+a) den gleichen Basiswert oder einen Basiswert, der exakt dem abzusichernden nichtderivativen Vermögensgegenstand nach den §§ 193 bis 196 und 198 des Kapitalanlagegesetzbuches im Investmentvermögen entspricht, oder
+
+b) einen Basiswert, der nicht exakt dem abzusichernden nichtderivativen Vermögensgegenstand nach den §§ 193 bis 196, 198 und 231 des Kapitalanlagegesetzbuches im Investmentvermögen entspricht, sofern
+
+aa) das derivative Geschäft nicht auf einer Anlagestrategie beruht, die der Gewinnerzielung dient,
+
+bb) das Derivat zu einer nachweisbaren Reduktion des Risikos des Investmentvermögens führt,
+
+cc) das allgemeine und das besondere Marktrisiko des Derivates ausgeglichen werden,
+
+dd) die zu verrechnenden Derivate, Basiswerte oder Vermögensgegenstände der gleichen Art von Finanzinstrumenten angehören und
+
+ee) davon ausgegangen werden kann, dass die Absicherungsstrategie auch unter außergewöhnlichen Marktbedingungen effizient ist.
 
 (2) Für Investmentvermögen, die überwiegend in Derivate investiert sind, die sich auf Zinssätze beziehen (Zinsderivate), kann zum Zweck der Verrechnung von Anrechnungsbeträgen die Korrelation zwischen Laufzeitsegmenten der Zinsstrukturkurve nach der in § 20 beschriebenen Methode berücksichtigt werden. Die Methode nach § 20 darf nicht angewendet werden, wenn die Anwendung zu einer falschen Ermittlung des Risikoprofils des Investmentvermögens und zu überhöhtem Leverage führt und wenn wesentliche Risiken unberücksichtigt bleiben.
 
 ### § 20 — Absicherungen bei Zinsderivaten
+
+(1) Zur Verrechnung von Zinsderivaten nach § 19 Absatz 2 sind die Zinsderivate entsprechend den restlichen Zinsbindungsfristen der zugrunde liegenden Basiswerte den folgenden Laufzeitbändern zuzuordnen:
+
+| Laufzeitband | Restliche Zinsbindungsfrist |
+| --- | --- |
+| 1 | bis zu 2 Jahren |
+| 2 | über 2 bis zu 7 Jahren |
+| 3 | über 7 bis zu 15 Jahren |
+| 4 | über 15 Jahre |
 
 (2) Jedes Zinsderivat ist in das entsprechende Basiswertäquivalent umzurechnen. Das Basiswertäquivalent ergibt sich in diesem Fall entgegen den Vorgaben aus § 16 aus der Duration des Zinsderivats dividiert durch die Zielduration des Investmentvermögens multipliziert mit dem Marktwert des zugrunde liegenden Basiswertes. Die Zielduration des Investmentvermögens entspricht dem erwarteten Risikoniveau und der Duration des Investmentvermögens unter regulären Marktbedingungen und ergibt sich aus der Anlagestrategie.
 
@@ -344,6 +395,8 @@ Der Anrechnungsbetrag für das Marktrisiko für strukturierte Investmentvermöge
 
 2. die Vermögensgegenstände, denen die Credit Default Swaps nach Nummer 1 direkt zugeordnet sind.
 
+Sichert ein Kreditderivat nur einen Teil des Kreditrisikos des zugeordneten Vermögensgegenstandes ab, so ist der verbleibende Teil in die Berechnung der Auslastung der Ausstellergrenzen einzubeziehen.
+
 (3) Die Ausstellergrenzen müssen nach Anrechnung und Verrechnung der Derivate eingehalten werden, so dass das tatsächliche Exposure des Investmentvermögens gemäß den Ausstellergrenzen diversifiziert ist. Unabhängig von Verrechnungen müssen beim Einsatz von Total Return Swaps oder Derivaten mit ähnlichen Eigenschaften, die das tatsächliche Exposure des Investmentvermögens überwiegend beeinflussen, zusätzlich sowohl die direkt von dem Investmentvermögen gehaltenen Vermögensgegenstände (Grundinvestment) als auch die Basiswerte der Derivate den Ausstellergrenzen entsprechen.
 
 ## Unterabschnitt 2: Liquiditätsrisiko und Kontrahentenrisiko
@@ -364,7 +417,11 @@ Der Anrechnungsbetrag für das Marktrisiko für strukturierte Investmentvermöge
 
 2. bei einem einfachen Pensionsgeschäft (Repo-Geschäft) die zugrunde liegenden Wertpapiere zurückzufordern und
 
-3. bei einem umgekehrten Pensionsgeschäft (Reverse-Repo-Geschäft) a)den vollen Geldbetrag zurückzufordern oderb)den angelaufenen Geldbetrag in Höhe des Marktwertes des Reverse-Repo-Geschäftes zurückzufordern; anzusetzen ist der Marktwert des Reverse-Repo-Geschäftes bei der Bewertung des Nettoinventarwertes des Investmentvermögens. den vollen Geldbetrag zurückzufordern oder den angelaufenen Geldbetrag in Höhe des Marktwertes des Reverse-Repo-Geschäftes zurückzufordern; anzusetzen ist der Marktwert des Reverse-Repo-Geschäftes bei der Bewertung des Nettoinventarwertes des Investmentvermögens.
+3. bei einem umgekehrten Pensionsgeschäft (Reverse-Repo-Geschäft)
+
+a) den vollen Geldbetrag zurückzufordern oder
+
+b) den angelaufenen Geldbetrag in Höhe des Marktwertes des Reverse-Repo-Geschäftes zurückzufordern; anzusetzen ist der Marktwert des Reverse-Repo-Geschäftes bei der Bewertung des Nettoinventarwertes des Investmentvermögens.
 
 (3) Pensionsgeschäfte mit einer Laufzeit von bis zu einer Woche gelten als Geschäfte, bei denen der volle Geldbetrag oder die zugrunde liegenden Wertpapiere jederzeit zurückgefordert werden können.
 
@@ -374,7 +431,7 @@ Der Anrechnungsbetrag für das Marktrisiko für strukturierte Investmentvermöge
 
 ### § 27 — Anrechnungsbetrag für das Kontrahentenrisiko
 
-(1) Derivate, Wertpapier-Darlehen und Pensionsgeschäfte dürfen nur insoweit abgeschlossen werden, als der Anrechnungsbetrag für das Kontrahentenrisiko des Vertragspartners 5 Prozent des Wertes des Investmentvermögens nicht überschreitet. Wenn der Vertragspartner ein Kreditinstitut mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist oder seinen Sitz in einem Drittstaat hat und Aufsichtsbestimmungen unterliegt, die nach Ansicht der Bundesanstalt denjenigen des Gemeinschaftsrechtes gleichwertig sind, darf der Anrechnungsbetrag bis zu 10 Prozent des Wertes des Investmentvermögens betragen. Überschreitet der Anrechnungsbetrag für das Kontrahentenrisiko die Grenze nach Satz 1 oder Satz 2, darf die Kapitalverwaltungsgesellschaft weitere Geschäfte mit dem Vertragspartner nur tätigen, wenn der Anrechnungsbetrag dadurch nicht erhöht wird. Die Grenze gemäß § 200 Absatz 1 des Kapitalanlagegesetzbuches bleibt unberührt.
+(1) Derivate, die nicht durch eine gemäß Artikel 14 der Verordnung (EU) Nr. 648/2012 zugelassene oder gemäß Artikel 25 der Verordnung (EU) Nr. 648/2012 anerkannte zentrale Gegenpartei gecleart werden, Wertpapier-Darlehen und Pensionsgeschäfte dürfen nur insoweit abgeschlossen werden, als der Anrechnungsbetrag für das Kontrahentenrisiko des Vertragspartners 5 Prozent des Wertes des Investmentvermögens nicht überschreitet. Wenn der Vertragspartner ein Kreditinstitut mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist oder seinen Sitz in einem Drittstaat hat und Aufsichtsbestimmungen unterliegt, die nach Ansicht der Bundesanstalt denjenigen des Gemeinschaftsrechtes gleichwertig sind, darf der Anrechnungsbetrag bis zu 10 Prozent des Wertes des Investmentvermögens betragen. Überschreitet der Anrechnungsbetrag für das Kontrahentenrisiko die Grenze nach Satz 1 oder Satz 2, darf die Kapitalverwaltungsgesellschaft weitere Geschäfte mit dem Vertragspartner nur tätigen, wenn der Anrechnungsbetrag dadurch nicht erhöht wird. Die Grenze gemäß § 200 Absatz 1 des Kapitalanlagegesetzbuches bleibt unberührt.
 
 (2) Die Kapitalverwaltungsgesellschaft kann bei Spezial-AIF mit festen Anlagebedingungen unter den Voraussetzungen des § 284 Absatz 2 des Kapitalanlagegesetzbuches von Absatz 1 abweichen. Der Grundsatz der Risikomischung nach § 282 Absatz 1 des Kapitalanlagegesetzbuches bleibt hiervon unberührt.
 
@@ -410,11 +467,25 @@ Der Anrechnungsbetrag für das Marktrisiko für strukturierte Investmentvermöge
 
 11. müssen rechtlichen Vorkehrungen für den Fall der Insolvenz des Sicherungsgebers unterliegen.
 
+Von einer angemessenen Diversifizierung gemäß Satz 1 Nummer 6 kann im Hinblick auf die Emittentenkonzentration ausgegangen werden, wenn der Wert der von einem Vertragspartner gestellten Sicherheiten desselben Emittenten 20 Prozent des Wertes des Investmentvermögens nicht übersteigt. Stellen mehrere Vertragspartner Sicherheiten, sind die Werte der Sicherheiten desselben Emittenten zu aggregieren; ihr Gesamtwert darf 20 Prozent des Wertes des Investmentvermögens nicht übersteigen. Abweichend von den Sätzen 2 und 3 liegt eine angemessene Diversifizierung im Hinblick auf die Emittentenkonzentration auch dann vor, wenn es sich bei den zugunsten eines Investmentvermögens gestellten Sicherheiten ausschließlich um Wertpapiere oder Geldmarktinstrumente handelt, die begeben oder garantiert werden vom Bund, von einem Land, von einem anderen Mitgliedstaat der Europäischen Union oder dessen Gebietskörperschaften, von einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder von den Gebietskörperschaften dieses Vertragsstaats, von einem Drittstaat oder von einer internationalen Organisation, der der Bund, ein anderer Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum angehört. Die nach Satz 4 gestellten Sicherheiten müssen Wertpapiere oder Geldmarktinstrumente umfassen, die im Rahmen von mindestens sechs verschiedenen Emissionen begeben worden sind, wobei der Wert der im Rahmen derselben Emission begebenen Wertpapiere oder Geldmarktinstrumente 30 Prozent des Wertes des Investmentvermögens nicht überschreiten darf. Die Kapitalverwaltungsgesellschaft kann bei Spezial-AIF mit festen Anlagebedingungen unter den Voraussetzungen des § 284 Absatz 2 des Kapitalanlagegesetzbuches von den Sätzen 2 bis 5 abweichen.
+
 (8) Sicherheiten dürfen nicht wiederverwendet werden. Sicherheiten in Form von Bankguthaben dürfen nur in der Währung des Guthabens
 
-1. unterhalten werden auf Sperrkonten a)bei der Verwahrstelle oderb)mit Zustimmung der Verwahrstelle bei anderen Kreditinstituten mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder bei anderen Kreditinstituten mit Sitz in einem Drittstaat nach Maßgabe des § 195 Satz 2 zweiter Halbsatz des Kapitalanlagegesetzbuches oder bei der Verwahrstelle oder mit Zustimmung der Verwahrstelle bei anderen Kreditinstituten mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder bei anderen Kreditinstituten mit Sitz in einem Drittstaat nach Maßgabe des § 195 Satz 2 zweiter Halbsatz des Kapitalanlagegesetzbuches oder
+1. unterhalten werden auf Sperrkonten
 
-2. angelegt werden a)in Schuldverschreibungen, die eine hohe Qualität aufweisen und die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat ausgegeben worden sind,b)in Geldmarktfonds mit kurzer Laufzeitstruktur entsprechend den Richtlinien, die von der Bundesanstalt auf Grundlage von § 4 Absatz 2 des Kapitalanlagegesetzbuches erlassen worden sind, oderc)im Wege eines umgekehrten Pensionsgeschäftes mit einem Kreditinstitut, das die jederzeitige Rückforderung des aufgelaufenen Guthabens gewährleistet. in Schuldverschreibungen, die eine hohe Qualität aufweisen und die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat ausgegeben worden sind, in Geldmarktfonds mit kurzer Laufzeitstruktur entsprechend den Richtlinien, die von der Bundesanstalt auf Grundlage von § 4 Absatz 2 des Kapitalanlagegesetzbuches erlassen worden sind, oder im Wege eines umgekehrten Pensionsgeschäftes mit einem Kreditinstitut, das die jederzeitige Rückforderung des aufgelaufenen Guthabens gewährleistet.
+a) bei der Verwahrstelle oder
+
+b) mit Zustimmung der Verwahrstelle bei anderen Kreditinstituten mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder bei anderen Kreditinstituten mit Sitz in einem Drittstaat nach Maßgabe des § 195 Satz 2 zweiter Halbsatz des Kapitalanlagegesetzbuches oder
+
+2. angelegt werden
+
+a) in Schuldverschreibungen, die eine hohe Qualität aufweisen und die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat ausgegeben worden sind,
+
+b) in Geldmarktfonds mit kurzer Laufzeitstruktur entsprechend den Richtlinien, die von der Bundesanstalt auf Grundlage von § 4 Absatz 2 des Kapitalanlagegesetzbuches erlassen worden sind, oder
+
+c) im Wege eines umgekehrten Pensionsgeschäftes mit einem Kreditinstitut, das die jederzeitige Rückforderung des aufgelaufenen Guthabens gewährleistet.
+
+Bei der Anlage der Sicherheiten in Form von Bankguthaben ist neben der Anrechnung auf die Anlagegrenzen gemäß den §§ 206 und 207 des Kapitalanlagegesetzbuches auch die Diversifizierung nach Absatz 7 Satz 2 zu beachten. Die Kapitalverwaltungsgesellschaft kann bei Spezial-AIF mit festen Anlagebedingungen unter den Voraussetzungen des § 284 Absatz 2 des Kapitalanlagegesetzbuches von den Anforderungen der Sätze 1 bis 3 abweichen. Sicherheiten in Form von anderen Vermögensgegenständen dürfen nicht veräußert, übertragen, verpfändet oder investiert werden.
 
 (9) Eine Kapitalverwaltungsgesellschaft muss über eine eindeutige Haircut-Strategie verfügen, die auf alle als Sicherheiten entgegengenommenen Arten von Vermögensgegenständen abgestimmt ist. Bei der Erarbeitung der Haircut-Strategie sind die Eigenschaften der Vermögensgegenstände wie das Ausfallrisiko des Emittenten, die Preisvolatilität und die Ergebnisse der gemäß § 32 durchgeführten Stresstests zu berücksichtigen. Die Haircut-Strategie ist zu dokumentieren. Sie dient der Rechtfertigung der Anwendung eines bestimmten Bewertungsabschlags auf einen Vermögensgegenstand.
 
@@ -540,6 +611,8 @@ Der Anrechnungsbetrag für das Marktrisiko für strukturierte Investmentvermöge
 
 7. die Angabe, ob und gegebenenfalls auf welche Weise das Unternehmen nach Nummer 6 mit der Kapitalverwaltungsgesellschaft oder der Verwahrstelle des Investmentvermögens verbunden ist.
 
+Die Angaben nach Satz 1 Nummer 6 und 7 können alternativ zusammen im Jahresbericht erfolgen.
+
 (4) Der Verkaufsprospekt eines Publikumsinvestmentvermögens gemäß § 165 des Kapitalanlagegesetzbuches muss eindeutige Informationen zur Sicherheitenstrategie enthalten. Hierzu zählen Angaben zu zulässigen Arten von Sicherheiten, zum erforderlichen Umfang der Besicherung und zur Haircut-Strategie sowie, im Fall von Barsicherheiten, zur Strategie für die Anlage der Sicherheiten einschließlich der damit verbundenen Risiken. Sofern die Sicherheitenstrategie eine erhöhte Emittentenkonzentration nach § 27 Absatz 7 Satz 4 vorsieht, muss der Verkaufsprospekt gesonderte Darlegungen hierzu enthalten und dabei die Emittenten oder Garanten derjenigen Sicherheiten benennen, deren Wert mehr als 20 Prozent des Wertes des Investmentvermögens ausmachen kann.
 
 (5) Die zur Ermittlung der Grenzauslastung nach § 5 angewendete Methode ist im Verkaufsprospekt eines Publikumsinvestmentvermögens darzustellen.
@@ -601,6 +674,8 @@ Die Informationen nach § 35 Absatz 2 sind in zusammengefasster Form auch in den
 4. gegebenenfalls weitere Informationen, die die Bundesanstalt bei der Anforderung festlegt.
 
 (3) Die Bundesanstalt kann der Deutschen Bundesbank, der Europäischen Wertpapier- und Marktaufsichtsbehörde und dem Europäischen Ausschuss für Systemrisiken die nach den Absätzen 1 und 2 eingehenden Informationen zum Zweck der Überwachung von Systemrisiken übermitteln.
+
+(4) Sofern die Kapitalverwaltungsgesellschaft ihrer Meldepflicht nach § 35 des Kapitalanlagegesetzbuches nachkommt, entfällt die Berichtspflicht nach § 38 Absatz 1.
 
 ## Abschnitt 7: Schlussbestimmungen
 

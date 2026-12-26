@@ -1,10 +1,9 @@
-# Verordnung über die Erstattung von Umsatzsteuer an ausländische ständige
-diplomatische Missionen und berufskonsularische Vertretungen sowie an
-ihre ausländischen Mitglieder
+# Verordnung über die Erstattung von Umsatzsteuer an ausländische ständige diplomatische Missionen und berufskonsularische Vertretungen sowie an ihre ausländischen Mitglieder
 
 **Abkürzung:** UStErstVO
 **Ausfertigungsdatum:** 1970-04-03
-**Stand:** Neugefasst durch Bek. v. 3.10.1988 I 1780;
+**Stand:** zuletzt geändert durch Art. 3 V v. 19.12.2022 I 2432
+**Hinweis:** Neugefasst durch Bek. v. 3.10.1988 I 1780;
 
 ---
 
@@ -12,9 +11,9 @@ ihre ausländischen Mitglieder
 
 (1) Hat eine im Geltungsbereich dieser Verordnung errichtete ausländische ständige diplomatische Mission oder ausländische ständige berufskonsularische Vertretung für ihren amtlichen Gebrauch Gegenstände erworben oder sonstige Leistungen in Anspruch genommen, wird ihr auf Antrag aus dem Aufkommen der Umsatzsteuer
 
-1.
+1. die von dem Unternehmer nach § 14 des Umsatzsteuergesetzes in Rechnung gestellte und von ihr bezahlte Umsatzsteuer erstattet, wenn der Rechnungsbetrag einschließlich der Steuer 100 Euro übersteigt;
 
-2.
+2. die von ihr nach § 13b Absatz 5 des Umsatzsteuergesetzes geschuldete und von ihr entrichtete Umsatzsteuer erstattet, wenn der Rechnungsbetrag zuzüglich der Steuer 100 Euro übersteigt.
 
 (2) Die Vergünstigung nach Absatz 1 ist auf der Grundlage besonderer Vereinbarung mit dem Entsendestaat nach Maßgabe der Gegenseitigkeit zu gewähren.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** GerüstbArbbV 9
 **Ausfertigungsdatum:** 2025-12-17
-**Stand:** V aufgeh. durch § 2 dieser V mit Ablauf des 31.12.2027
+**Hinweis:** V aufgeh. durch § 2 dieser V mit Ablauf des 31.12.2027
 
 ---
 
@@ -22,4 +22,8 @@ Diese Verordnung tritt mit Ablauf des 31. Dezember 2027 außer Kraft.
 
 Diese Verordnung tritt am 1. Januar 2026 in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Rechtsnormen des Tarifvertrags zur Regelung eines Mindestlohnes im Gerüstbauerhandwerk im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 25. September 2025
+
+(Fundstelle: BGBl. 2025 I Nr. 332, S. 3 - 4)
+
+(Text der Anlage siehe: TVMindestlohn Gerüstb 9)

@@ -2,7 +2,7 @@
 
 **Abkürzung:** BBergG
 **Ausfertigungsdatum:** 1980-08-13
-**Stand:** Zuletzt geändert durch Art. 4 G v. 29.3.2026 I Nr. 84
+**Stand:** Zuletzt geändert durch Art. 4 G v 13.10.2026 I Nr. 304
 
 ---
 
@@ -11,6 +11,301 @@
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
 ### Inhaltsübersicht
+
+| Erster Teil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Einleitende Bestimmungen |  |  |  |  |
+|  |  |  | Zweck des Gesetzes | § 1 |  |
+|  |  |  | Sachlicher und räumlicher Geltungsbereich | § 2 |  |
+|  |  |  | Bergfreie und grundeigene Bodenschätze | § 3 |  |
+|  |  |  | Begriffsbestimmungen | § 4 |  |
+|  |  |  | Anwendung des Verwaltungsverfahrensgesetzes | § 5 |  |
+|  |  |  | Öffentliche Bekanntgabe | § 5a |  |
+| Zweiter Teil |  |  |  |  |  |
+|  | Bergbauberechtigungen |  |  |  |  |
+|  | Erstes Kapitel |  |  |  |  |
+|  |  | Bergfreie Bodenschätze |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Erlaubnis, Bewilligung, Bergwerkseigentum |  |  |
+|  |  |  | Grundsatz | § 6 |  |
+|  |  |  | Erlaubnis | § 7 |  |
+|  |  |  | Bewilligung | § 8 |  |
+|  |  |  | Bergwerkseigentum | § 9 |  |
+|  |  |  | Antrag | § 10 |  |
+|  |  |  | Versagung der Erlaubnis | § 11 |  |
+|  |  |  | Versagung der Bewilligung | § 12 |  |
+|  |  |  | Versagung der Verleihung von Bergwerkseigentum | § 13 |  |
+|  |  |  | Vorrang | § 14 |  |
+|  |  |  | Beteiligung anderer Behörden | § 15 |  |
+|  |  |  | Form, Inhalt und Nebenbestimmungen | § 16 |  |
+|  |  |  | Entstehung des Bergwerkseigentums | § 17 |  |
+|  |  |  | Widerruf | § 18 |  |
+|  |  |  | Aufhebung der Erlaubnis und Bewilligung | § 19 |  |
+|  |  |  | Aufhebung von Bergwerkseigentum | § 20 |  |
+|  |  |  | Beteiligung an der Aufsuchung | § 21 |  |
+|  |  |  | Übertragung und Übergang der Erlaubnis und Bewilligung | § 22 |  |
+|  |  |  | Veräußerung von Bergwerkseigentum | § 23 |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Vereinigung, Teilung und Austausch von Bergwerkseigentum |  |  |
+|  |  |  | Zulässigkeit der Vereinigung | § 24 |  |
+|  |  |  | Voraussetzungen der Vereinigung | § 25 |  |
+|  |  |  | Genehmigung der Vereinigung, Berechtsamsurkunde | § 26 |  |
+|  |  |  | Wirkung der Vereinigung | § 27 |  |
+|  |  |  | Teilung | § 28 |  |
+|  |  |  | Austausch | § 29 |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Feldes- und Förderabgabe |  |  |
+|  |  |  | Feldesabgabe | § 30 |  |
+|  |  |  | Förderabgabe | § 31 |  |
+|  |  |  | Feststellung, Erhebung und Änderung der Feldes- und Förderabgabe | § 32 |  |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Fundanzeige |  |  |
+|  |  |  | Anzeige und Entschädigung | § 33 |  |
+|  | Zweites Kapitel |  |  |  |  |
+|  |  | Grundeigene Bodenschätze |  |  |  |
+|  |  |  | Inhalt der Befugnis zur Aufsuchung und Gewinnung grundeigener Bodenschätze | § 34 |  |
+|  | Drittes Kapitel |  |  |  |  |
+|  |  | Zulegung |  |  |  |
+|  |  |  | Voraussetzungen | § 35 |  |
+|  |  |  | Verfahren | § 36 |  |
+|  |  |  | Entschädigung | § 37 |  |
+|  |  |  | Inhalt der Zulegung, Aufhebung, Förderabgabe | § 38 |  |
+| Dritter Teil |  |  |  |  |  |
+|  | Aufsuchung, Gewinnung und Aufbereitung |  |  |  |  |
+|  | Erstes Kapitel |  |  |  |  |
+|  |  | Allgemeine Vorschriften über die Aufsuchung und Gewinnung |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Aufsuchung |  |  |
+|  |  |  | Einigung mit dem Grundeigentümer, Zustimmung anderer Behörden, Entschädigung | § 39 |  |
+|  |  |  | Streitentscheidung | § 40 |  |
+|  |  |  | Gewinnung von Bodenschätzen bei der Aufsuchung | § 41 |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Gewinnung |  |  |
+|  |  |  | Mitgewinnung von Bodenschätzen bei der Gewinnung bergfreier Bodenschätze | § 42 |  |
+|  |  |  | Mitgewinnung von Bodenschätzen bei der Gewinnung grundeigener Bodenschätze | § 43 |  |
+|  |  |  | Hilfsbaurecht | § 44 |  |
+|  |  |  | Mitgewinnung von Bodenschätzen bei Anlegung von Hilfsbauen | § 45 |  |
+|  |  |  | Hilfsbau bei Bergwerkseigentum | § 46 |  |
+|  |  |  | Benutzung fremder Grubenbaue | § 47 |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Verbote und Beschränkungen |  |  |
+|  |  |  | Allgemeine Verbote und Beschränkungen | § 48 |  |
+|  |  |  | Beschränkung der Aufsuchung auf dem Festlandsockel und innerhalb der Küstengewässer | § 49 |  |
+|  | Zweites Kapitel |  |  |  |  |
+|  |  | Anzeige, Betriebsplan |  |  |  |
+|  |  |  | Anzeige | § 50 |  |
+|  |  |  | Betriebsplanpflicht | § 51 |  |
+|  |  |  | Betriebspläne für die Errichtung und Führung des Betriebes | § 52 |  |
+|  |  |  | Betriebsplan für die Einstellung des Betriebes, Betriebschronik | § 53 |  |
+|  |  |  | Zulassungsverfahren | § 54 |  |
+|  |  |  | Zulassung des Betriebsplanes | § 55 |  |
+|  |  |  | Form und Inhalt der Zulassung, Sicherheitsleistung | § 56 |  |
+|  |  |  | Abweichungen von einem zugelassenen Betriebsplan | § 57 |  |
+|  |  |  | Planfeststellungsverfahren, Umweltverträglichkeitsprüfung | § 57a |  |
+|  |  |  | Vorzeitiger Beginn, Vorbescheide, Teilgenehmigungen, Vorrang | § 57b |  |
+|  |  |  | Verordnungsermächtigung | § 57c |  |
+|  |  |  | Zulassungsverfahren für störfallrelevante Vorhaben | § 57d |  |
+|  |  |  | Verfahren im Zusammenhang mit Vorhaben zur Erzeugung von Energie aus erneuerbaren Quellen sowie mit Vorhaben zur Untergrundspeicherung von Wärme oder Wasserstoff | § 57e |  |
+|  |  |  | Maßgaben für die Zulassung von Betriebsplänen für Vorhaben, die dem Geltungsbereich der Industrieemissions-Richtlinie unterliegen | § 57f |  |
+|  |  |  | Anwendung der BVT-Merkblätter und der BVT-Schlussfolgerungen, die in Bezug auf Vorhaben nach § 57f Absatz 1 erlassen werden | § 57g |  |
+|  |  |  | Besondere Bedingungen für die Zulassung von Betriebsplänen nach Maßgaben des § 57f | § 57h |  |
+|  |  |  | Zusätzliche Angaben für Betriebspläne nach Maßgaben des § 57f | § 57i |  |
+|  |  |  | Zusätzliche Verfahrensanforderungen und Berichtspflichten bei der Errichtung und Führung von Betrieben nach Maßgaben des § 57f | § 57j |  |
+|  |  |  | Überwachungsauflagen, Umweltinspektionen | § 57k |  |
+|  |  |  | Grenzüberschreitende Auswirkungen | § 57l |  |
+|  |  |  | Zukunftstechniken | § 57m |  |
+|  |  |  | Tiefgreifende industrielle Transformation | § 57n |  |
+|  |  |  | Analyse und Überwachung der Schadstoffkonzentration im Aufnahmemilieu | § 57o |  |
+|  |  |  | Abweichungen im Fall einer Krise | § 57p |  |
+|  | Drittes Kapitel |  |  |  |  |
+|  |  | Verantwortliche Personen |  |  |  |
+|  |  |  | Personenkreis | § 58 |  |
+|  |  |  | Beschäftigung verantwortlicher Personen | § 59 |  |
+|  |  |  | Form der Bestellung und Abberufung verantwortlicher Personen, Namhaftmachung | § 60 |  |
+|  |  |  | Allgemeine Pflichten | § 61 |  |
+|  |  |  | Übertragbarkeit bestimmter Pflichten und Befugnisse | § 62 |  |
+|  | Viertes Kapitel |  |  |  |  |
+|  |  | Sonstige Bestimmungen für den Betrieb |  |  |  |
+|  |  |  | Rißwerk | § 63 |  |
+|  |  |  | Markscheider | § 64 |  |
+|  |  |  | (weggefallen) | § 64a |  |
+| Vierter Teil |  |  |  |  |  |
+|  | Ermächtigungen zum Erlaß von Bergverordnungen |  |  |  |  |
+|  |  |  | Anzeige, Genehmigung, allgemeine Zulassung, Prüfung | § 65 |  |
+|  |  |  | Schutzmaßnahmen, Wiedernutzbarmachung, Fachkunde | § 66 |  |
+|  |  |  | Technische und statistische Unterlagen, Markscheidewesen | § 67 |  |
+|  |  |  | Erlaß von Bergverordnungen | § 68 |  |
+|  |  |  | Vorgaben für nach § 57f Absatz 1 Nummer 6 erforderliche Umweltmanagementsysteme; Verordnungsermächtigung | § 68a |  |
+| Fünfter Teil |  |  |  |  |  |
+|  | Bergaufsicht |  |  |  |  |
+|  |  |  | Allgemeine Aufsicht | § 69 |  |
+|  |  |  | Allgemeine Aufsichtsbefugnisse, Auskunfts- und Duldungspflichten | § 70 |  |
+|  |  |  | Allgemeine Anordnungsbefugnis | § 71 |  |
+|  |  |  | Verhinderung unerlaubter Tätigkeiten, Sicherstellung | § 72 |  |
+|  |  |  | Untersagung der Beschäftigung verantwortlicher Personen | § 73 |  |
+|  |  |  | Hilfeleistung, Anzeigepflicht | § 74 |  |
+| Sechster Teil |  |  |  |  |  |
+|  | Berechtsamsbuch, Berechtsamskarte |  |  |  |  |
+|  |  |  | Anlegung und Führung des Berechtsamsbuchs und der Berechtsamskarte | § 75 |  |
+|  |  |  | Einsicht | § 76 |  |
+| Siebenter Teil |  |  |  |  |  |
+|  | Bergbau und Grundbesitz, öffentliche Verkehrsanlagen |  |  |  |  |
+|  | Erstes Kapitel |  |  |  |  |
+|  |  | Grundabtretung |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Zulässigkeit und Voraussetzungen der Grundabtretung |  |  |
+|  |  |  | Zweck der Grundabtretung | § 77 |  |
+|  |  |  | Gegenstand der Grundabtretung | § 78 |  |
+|  |  |  | Voraussetzungen für die Zulässigkeit der Grundabtretung | § 79 |  |
+|  |  |  | Grundabtretungsbegünstigter und -pflichtiger | § 80 |  |
+|  |  |  | Umfang der Grundabtretung | § 81 |  |
+|  |  |  | Ausdehnung der Grundabtretung | § 82 |  |
+|  |  |  | Sinngemäße Anwendung von Vorschriften | § 83 |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Entschädigung |  |  |
+|  |  |  | Entschädigungsgrundsätze | § 84 |  |
+|  |  |  | Entschädigung für den Rechtsverlust | § 85 |  |
+|  |  |  | Entschädigung für andere Vermögensnachteile, Mitverschulden | § 86 |  |
+|  |  |  | Behandlung der Rechte der Nebenberechtigten | § 87 |  |
+|  |  |  | Schuldübergang bei Entziehung des Eigentums an Grundstücken | § 88 |  |
+|  |  |  | Entschädigungsleistung | § 89 |  |
+|  |  |  | Wertänderungen, Veränderungen, Begründung neuer Rechtsverhältnisse | § 90 |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Vorabentscheidung, Ausführung und Rückgängigmachen der Grundabtretung |  |  |
+|  |  |  | Vorabentscheidung | § 91 |  |
+|  |  |  | Ausführung der Grundabtretung | § 92 |  |
+|  |  |  | Hinterlegung | § 93 |  |
+|  |  |  | Geltendmachung der Rechte an der Hinterlegung, Verteilungsverfahren | § 94 |  |
+|  |  |  | Lauf der Verwendungsfrist | § 95 |  |
+|  |  |  | Aufhebung der Grundabtretung | § 96 |  |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Vorzeitige Besitzeinweisung |  |  |
+|  |  |  | Voraussetzungen | § 97 |  |
+|  |  |  | Besitzeinweisungsentschädigung | § 98 |  |
+|  |  |  | Zustandsfeststellung | § 99 |  |
+|  |  |  | Wirksamwerden und Rechtsfolgen der vorzeitigen Besitzeinweisung, Sicherheitsleistung | § 100 |  |
+|  |  |  | Aufhebung und Änderung der vorzeitigen Besitzeinweisung | § 101 |  |
+|  |  |  | Entschädigung bei Aufhebung oder Änderung der vorzeitigen Besitzeinweisung | § 102 |  |
+|  |  | Fünfter Abschnitt |  |  |  |
+|  |  |  | Kosten, Zwangsvollstreckung, Verfahren |  |  |
+|  |  |  | Kosten | § 103 |  |
+|  |  |  | Vollstreckbarer Titel | § 104 |  |
+|  |  |  | Verfahren | § 105 |  |
+|  |  |  | Benachrichtigungen | § 106 |  |
+|  | Zweites Kapitel |  |  |  |  |
+|  |  | Baubeschränkungen |  |  |  |
+|  |  |  | Festsetzung von Baubeschränkungsgebieten | § 107 |  |
+|  |  |  | Wirkung der Festsetzung | § 108 |  |
+|  |  |  | Entschädigung | § 109 |  |
+|  | Drittes Kapitel |  |  |  |  |
+|  |  | Bergschaden |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Anpassung |  |  |
+|  |  |  | Anpassungspflicht | § 110 |  |
+|  |  |  | Sicherungsmaßnahmen | § 111 |  |
+|  |  |  | Verlust des Ersatzanspruchs | § 112 |  |
+|  |  |  | Bauwarnung | § 113 |  |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Haftung für Bergschäden |  |  |
+|  |  |  | Erster Unterabschnitt |  |  |
+|  |  |  |  | Allgemeine Bestimmungen |  |
+|  |  |  | Bergschaden | § 114 |  |
+|  |  |  | Ersatzpflicht des Unternehmers | § 115 |  |
+|  |  |  | Ersatzpflicht des Bergbauberechtigten | § 116 |  |
+|  |  |  | Umfang der Ersatzpflicht, Verjährung, Rechte Dritter | § 117 |  |
+|  |  |  | Mitwirkendes Verschulden | § 118 |  |
+|  |  |  | Mitwirkung eines Dritten | § 119 |  |
+|  |  |  | Bergschadensvermutung | § 120 |  |
+|  |  |  | Schadensersatz bei Tätigkeiten nach § 57f | § 120a |  |
+|  |  |  | Verhältnis zu anderen Vorschriften | § 121 |  |
+|  |  |  | Zweiter Unterabschnitt |  |  |
+|  |  |  |  | Bergschadensausfallkasse |  |
+|  |  |  | Ermächtigung | § 122 |  |
+|  |  |  | Durchführungsverordnung | § 123 |  |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Bergbau und öffentliche Verkehrsanlagen |  |  |
+|  |  |  | Öffentliche Verkehrsanlagen | § 124 |  |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Beobachtung der Oberfläche |  |  |
+|  |  |  | Messungen | § 125 |  |
+| Achter Teil |  |  |  |  |  |
+|  | Sonstige Tätigkeiten und Einrichtungen |  |  |  |  |
+|  |  |  | Untergrundspeicherung | § 126 |  |
+|  |  |  | Bohrungen | § 127 |  |
+|  |  |  | Alte Halden | § 128 |  |
+|  |  |  | Versuchsgruben, Bergbauversuchsanstalten | § 129 |  |
+|  |  |  | (weggefallen) | § 130 |  |
+|  |  |  | Hauptstellen für das Grubenrettungswesen | § 131 |  |
+| Neunter Teil |  |  |  |  |  |
+|  | Besondere Vorschriften für den Festlandsockel |  |  |  |  |
+|  |  |  | Forschungshandlungen | § 132 |  |
+|  |  |  | Unterwasserkabel und Transit-Rohrleitungen | § 133 |  |
+|  |  |  | Überwachung und Vollziehung von Verwaltungsakten, Zusammenwirken | § 134 |  |
+|  |  |  | (weggefallen) | § 135 |  |
+|  |  |  | Zuständigkeiten für sonstige Verwaltungsaufgaben | § 136 |  |
+|  |  |  | Übergangsregelung | § 137 |  |
+| Zehnter Teil |  |  |  |  |  |
+|  | Bundesprüfanstalt, Sachverständigenausschuß, Durchführung |  |  |  |  |
+|  | Erstes Kapitel |  |  |  |  |
+|  |  | Bundesprüfanstalt für den Bergbau |  |  |  |
+|  |  |  | Errichtung | § 138 |  |
+|  |  |  | Aufgaben | § 139 |  |
+|  |  |  | Inanspruchnahme, Gebühren | § 140 |  |
+|  | Zweites Kapitel |  |  |  |  |
+|  |  | Sachverständigenausschuß, Durchführung |  |  |  |
+|  |  |  | Sachverständigenausschuß Bergbau | § 141 |  |
+|  |  |  | Zuständige Behörden | § 142 |  |
+|  |  |  | Verwaltungsvorschriften | § 143 |  |
+| Elfter Teil |  |  |  |  |  |
+|  | Rechtsweg, Bußgeld- und Strafvorschriften |  |  |  |  |
+|  |  |  | Klage vor den ordentlichen Gerichten | § 144 |  |
+|  |  |  | Ordnungswidrigkeiten | § 145 |  |
+|  |  |  | Straftaten | § 146 |  |
+|  |  |  | Erforschung von Straftaten | § 147 |  |
+|  |  |  | Tatort, Gerichtsstand | § 148 |  |
+| Zwölfter Teil |  |  |  |  |  |
+|  | Übergangs- und Schlußbestimmungen |  |  |  |  |
+|  | Erstes Kapitel |  |  |  |  |
+|  |  | Alte Rechte und Verträge |  |  |  |
+|  |  |  | Voraussetzungen für die Aufrechterhaltung alter Rechte und Verträge | § 149 |  |
+|  |  |  | Ausnahmen von der Bergfreiheit von Bodenschätzen | § 150 |  |
+|  |  |  | Bergwerkseigentum | § 151 |  |
+|  |  |  | Aufrechterhaltene Rechte und Verträge zur Aufsuchung, Forschungshandlungen | § 152 |  |
+|  |  |  | Konzessionen, Erlaubnisse und Verträge zur Gewinnung | § 153 |  |
+|  |  |  | Bergwerke, Bergwerksberechtigungen und Sonderrechte | § 154 |  |
+|  |  |  | Dingliche Gewinnungsrechte | § 155 |  |
+|  |  |  | Aufrechterhaltene Rechte und Verträge über grundeigene Bodenschätze | § 156 |  |
+|  |  |  | Grundrenten | § 157 |  |
+|  |  |  | Erbstollengerechtigkeiten | § 158 |  |
+|  |  |  | Alte Rechte und Aufsuchung zu wissenschaftlichen Zwecken | § 159 |  |
+|  |  |  | Enteignung alter Rechte und Verträge | § 160 |  |
+|  |  |  | Ausdehnung von Bergwerkseigentum auf aufgehobene Längenfelder | § 161 |  |
+|  |  |  | Entscheidung, Rechtsänderung | § 162 |  |
+|  | Zweites Kapitel |  |  |  |  |
+|  |  | Auflösung und Abwicklung der bergrechtlichen Gewerkschaften |  |  |  |
+|  |  |  | Auflösung oder Umwandlung | § 163 |  |
+|  |  |  | Abwicklung | § 164 |  |
+|  |  |  | Überleitung | § 164a |  |
+|  |  |  | Fortgeltendes Recht | § 165 |  |
+|  | Drittes Kapitel |  |  |  |  |
+|  |  | Sonstige Übergangs- und Schlußvorschriften |  |  |  |
+|  |  |  | Bestehende Hilfsbaue | § 166 |  |
+|  |  |  | Fortgeltung von Betriebsplänen und Anerkennungen | § 167 |  |
+|  |  |  | Übergangsvorschrift zu § 57f | § 167a |  |
+|  |  |  | Erlaubnisse für Transit-Rohrleitungen | § 168 |  |
+|  |  |  | Genehmigungen im Bereich der Erweiterung des Küstenmeeres | § 168a |  |
+|  |  |  | Vorhandene Unterwasserkabel | § 168b |  |
+|  |  |  | Übergangszeit bei Unterstellung unter die Bergaufsicht, eingestellte Betriebe | § 169 |  |
+|  |  |  | Haftung für verursachte Schäden | § 170 |  |
+|  |  |  | Verjährung bei Bergschäden | § 170a |  |
+|  |  |  | Eingeleitete Verfahren | § 171 |  |
+|  |  |  | Mutungen | § 172 |  |
+|  |  |  | Zusammenhängende Betriebe | § 173 |  |
+|  |  |  | Änderung von Bundesgesetzen | § 174 |  |
+|  |  |  | Außerkrafttreten von Bundesrecht | § 175 |  |
+|  |  |  | Außerkrafttreten von Landesrecht, Verweisungen | § 176 |  |
+|  |  |  | (weggefallen) | § 177 |  |
+|  |  |  | Inkrafttreten | § 178 |  |
 
 ## Erster Teil: Einleitende Bestimmungen
 
@@ -42,6 +337,8 @@ Zweck dieses Gesetzes ist es,
 
 3. sonstige Tätigkeiten und Einrichtungen,
 
+soweit dies ausdrücklich bestimmt ist. Satz 1 Nummer 1 und 2 ist nur anwendbar, soweit nicht Tätigkeiten oder Einrichtungen des Absatzes 1 betroffen sind.
+
 (3) Dieses Gesetz gilt im Bereich des Festlandsockels der Bundesrepublik Deutschland für die durch die Absätze 1 und 2 Nr. 1 und 2 erfaßten Tätigkeiten und Einrichtungen, für Unterwasserkabel, Transit-Rohrleitungen und für Forschungshandlungen in bezug auf den Festlandsockel. Die völkerrechtlichen Regeln über die Hohe See, die ausschließliche Wirtschaftszone und den Festlandsockel bleiben unberührt.
 
 (4) Dieses Gesetz gilt nicht für das Verladen, Befördern und Abladen von Bodenschätzen, Nebengestein und sonstigen Massen im Sinne des Absatzes 1 Nr. 1
@@ -54,7 +351,11 @@ Zweck dieses Gesetzes ist es,
 
 4. in Luftfahrzeugen und
 
-5. in Rohrleitungen ab Übergabestation, Einleitung in Sammelleitungen oder letzter Meßstation für den Ausgang, soweit die Leitungena)unmittelbar und ausschließlich der Abgabe an Dritte oderb)an andere Betriebe desselben Unternehmens dienen, die nicht zum Aufsuchen, Gewinnen oder Aufbereiten von bergfreien oder grundeigenen Bodenschätzen bestimmt sind. unmittelbar und ausschließlich der Abgabe an Dritte oder an andere Betriebe desselben Unternehmens dienen, die nicht zum Aufsuchen, Gewinnen oder Aufbereiten von bergfreien oder grundeigenen Bodenschätzen bestimmt sind.
+5. in Rohrleitungen ab Übergabestation, Einleitung in Sammelleitungen oder letzter Meßstation für den Ausgang, soweit die Leitungen
+
+a) unmittelbar und ausschließlich der Abgabe an Dritte oder
+
+b) an andere Betriebe desselben Unternehmens dienen, die nicht zum Aufsuchen, Gewinnen oder Aufbereiten von bergfreien oder grundeigenen Bodenschätzen bestimmt sind.
 
 ### § 3 — Bergfreie und grundeigene Bodenschätze
 
@@ -62,11 +363,15 @@ Zweck dieses Gesetzes ist es,
 
 (2) Grundeigene Bodenschätze stehen im Eigentum des Grundeigentümers. Auf bergfreie Bodenschätze erstreckt sich das Eigentum an einem Grundstück nicht.
 
-(3) Bergfreie Bodenschätze sind, soweit sich aus aufrechterhaltenen alten Rechten (§§ 149 bis 159) oder aus Absatz 4 nichts anderes ergibt:
+(3) Bergfreie Bodenschätze sind, soweit sich aus aufrechterhaltenen alten Rechten (§§ 149 bis 159) oder aus Absatz 4 nichts anderes ergibt: Actinium und die Actiniden, Aluminium, Antimon, Arsen, Beryllium, Blei, Bor, Caesium, Chrom, Eisen, Francium, Gallium, Germanium, Gold, Hafnium, Indium, Iridium, Kadmium, Kobalt, Kupfer, Lanthan und die Lanthaniden, Mangan, Molybdän, Nickel, Niob, Osmium, Palladium, Phosphor, Platin, Polonium, Quecksilber, Radium, Rhenium, Rhodium, Rubidium, Ruthenium, Scandium, Schwefel, Selen, Silber, Strontium, Tantal, Tellur, Thallium, Titan, Vanadium, Wismut, Wolfram, Yttrium, Zink, Zinn, Zirkonium - gediegen und als Erze außer in Raseneisen-, Alaun- und Vitriolerzen -; Lithium; Kohlenwasserstoffe nebst den bei ihrer Gewinnung anfallenden Gasen; Stein- und Braunkohle nebst den im Zusammenhang mit ihrer Gewinnung auftretenden Gasen; Graphit; Stein-, Kali-, Magnesia- und Borsalze nebst den mit diesen Salzen in der gleichen Lagerstätte auftretenden Salzen; Sole; Flußspat und Schwerspat; Helium und Wasserstoff. Als bergfreie Bodenschätze gelten:
 
 1. alle Bodenschätze im Bereich des Festlandsockels und,
 
-2. soweit sich aus aufrechterhaltenen alten Rechten (§§ 149 bis 159) nichts anderes ergibt,a)alle Bodenschätze im Bereich der Küstengewässer sowieb)Erdwärme aus Bohrungen ab einer Teufe von 400 Metern und die im Zusammenhang mit ihrer Gewinnung auftretenden anderen Energien. alle Bodenschätze im Bereich der Küstengewässer sowie Erdwärme aus Bohrungen ab einer Teufe von 400 Metern und die im Zusammenhang mit ihrer Gewinnung auftretenden anderen Energien.
+2. soweit sich aus aufrechterhaltenen alten Rechten (§§ 149 bis 159) nichts anderes ergibt,
+
+a) alle Bodenschätze im Bereich der Küstengewässer sowie
+
+b) Erdwärme aus Bohrungen ab einer Teufe von 400 Metern und die im Zusammenhang mit ihrer Gewinnung auftretenden anderen Energien.
 
 (4) Grundeigene Bodenschätze im Sinne dieses Gesetzes sind nur, soweit sich aus aufrechterhaltenen alten Rechten (§§ 149 bis 159) nichts anderes ergibt:
 
@@ -84,6 +389,8 @@ Zweck dieses Gesetzes ist es,
 
 3. des Sammelns von Mineralien in Form von Handstücken oder kleinen Proben für mineralogische oder geologische Sammlungen.
 
+Eine großräumige Aufsuchung ist eine mit Hilfe von geophysikalischen oder geochemischen Verfahren durchgeführte Untersuchung, wenn sie auf die Ermittlung von Kennwerten beschränkt ist, die großräumige Rückschlüsse auf das mögliche Vorkommen von Bodenschätzen zulassen.
+
 (2) Gewinnen (Gewinnung) ist das Lösen oder Freisetzen von Bodenschätzen einschließlich der damit zusammenhängenden vorbereitenden, begleitenden und nachfolgenden Tätigkeiten; ausgenommen ist das Lösen oder Freisetzen von Bodenschätzen
 
 1. in einem Grundstück aus Anlaß oder im Zusammenhang mit dessen baulicher oder sonstiger städtebaulicher Nutzung und
@@ -95,6 +402,8 @@ Zweck dieses Gesetzes ist es,
 1. Trennen oder Anreichern von Bodenschätzen nach stofflichen Bestandteilen oder geometrischen Abmessungen auf physikalischer oder physikalisch-chemischer Grundlage einschließlich der damit zusammenhängenden vorbereitenden, begleitenden und nachfolgenden Tätigkeiten,
 
 2. Brikettieren, Verschwelen, Verkoken, Vergasen, Verflüssigen und Verlösen von Bodenschätzen,
+
+wenn der Unternehmer Bodenschätze der aufzubereitenden Art in unmittelbarem betrieblichem Zusammenhang selbst gewinnt oder wenn die Bodenschätze in unmittelbarem räumlichem Zusammenhang mit dem Ort ihrer Gewinnung aufbereitet werden. Eine Aufbereitung liegt nicht vor, wenn eine Tätigkeit im Sinne des Satzes 1 mit einer sonstigen Bearbeitung oder Verarbeitung von Bodenschätzen (Weiterverarbeitung) oder mit der Herstellung anderer Erzeugnisse (Nebengewinnung) durchgeführt wird und das Schwergewicht der Tätigkeit nicht bei der Aufbereitung liegt; die Nutzung von Erdwärme ist einer Weiterverarbeitung gleichzustellen.
 
 (4) Wiedernutzbarmachung ist die ordnungsgemäße Gestaltung der vom Bergbau in Anspruch genommenen Oberfläche unter Beachtung des öffentlichen Interesses.
 
@@ -116,12 +425,11 @@ Auf die Ausführung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen
 
 ### § 5a — Öffentliche Bekanntgabe
 
-(1) Entscheidungen, die in Ausführung dieses Gesetzes ergehen und auf die § 1 Absatz 1 Satz 1 Nummer 1, 5 oder 6 des Umwelt-Rechtsbehelfsgesetzes Anwendung findet, können von der zuständigen Behörde auch öffentlich bekannt gegeben werden. Vorschriften über die Bekanntgabe einer Entscheidung mittels Zustellung sowie andere Vorschriften über die öffentliche Bekanntgabe bleiben unberührt.
+(1) Entscheidungen, die in Ausführung dieses Gesetzes ergehen und auf die § 1 Absatz 1 Satz 1 Nummer 1 oder § 1 Absatz 1 Satz 1a Nummer 3 oder 6 des Umwelt-Rechtsbehelfsgesetzes Anwendung findet, können von der zuständigen Behörde auch öffentlich bekannt gegeben werden. Vorschriften über die Bekanntgabe einer Entscheidung mittels Zustellung sowie andere Vorschriften über die öffentliche Bekanntgabe bleiben unberührt.
 
 (2) Die öffentliche Bekanntgabe wird dadurch bewirkt, dass der verfügende Teil der Entscheidung und die Rechtsbehelfsbelehrung im amtlichen Veröffentlichungsblatt der zuständigen Behörde und außerdem in örtlichen Tageszeitungen bekannt gemacht werden, die in dem Bereich verbreitet sind, in dem sich die Entscheidung voraussichtlich auswirken wird; auf Auflagen ist hinzuweisen. Sofern die Entscheidung nicht vollständig bekannt gemacht wird, ist die Entscheidung einschließlich zugehöriger Pläne und der Begründung mit Rechtsbehelfsbelehrung nach der Bekanntmachung zwei Wochen zur Einsicht auszulegen. Nach Ablauf von zwei Wochen nach der Bekanntmachung gilt die Entscheidung auch denjenigen, denen Rechtsbehelfe nach dem Umwelt-Rechtsbehelfsgesetz zustehen, als bekannt gegeben; hierauf ist in der Bekanntmachung hinzuweisen. Nach der öffentlichen Bekanntmachung kann die Entscheidung bis zum Ablauf der Rechtsbehelfsfrist von den in Satz 3 genannten Vereinigungen und denjenigen, denen die Entscheidung bekannt zu geben war, schriftlich angefordert werden. In der öffentlichen Bekanntmachung ist anzugeben, wo und wann die Entscheidung nach Satz 2 eingesehen und nach Satz 4 angefordert werden kann.
 
-## Erster Abschnitt: Erlaubnis, Bewilligung,
-Bergwerkseigentum
+## Erster Abschnitt: Erlaubnis, Bewilligung, Bergwerkseigentum
 
 ### § 6 — Grundsatz
 
@@ -136,6 +444,8 @@ Wer bergfreie Bodenschätze aufsuchen will, bedarf der Erlaubnis, wer bergfreie 
 2. bei planmäßiger Aufsuchung notwendigerweise zu lösende oder freizusetzende Bodenschätze zu gewinnen und das Eigentum daran zu erwerben,
 
 3. die Einrichtungen im Sinne des § 2 Abs. 1 Nr. 3 zu errichten und zu betreiben, die zur Aufsuchung der Bodenschätze und zur Durchführung der damit nach § 2 Abs. 1 Nr. 1 und 2 im Zusammenhang stehenden Tätigkeiten erforderlich sind.
+
+Bei einer Erlaubnis zur großräumigen Aufsuchung gilt Satz 1 mit den sich aus § 4 Abs. 1 Satz 2 ergebenden Einschränkungen.
 
 (2) Eine Erlaubnis zur Aufsuchung zu gewerblichen Zwecken schließt die Erteilung einer Erlaubnis zur großräumigen Aufsuchung sowie einer oder mehrerer Erlaubnisse zur Aufsuchung zu wissenschaftlichen Zwecken, eine Erlaubnis zur großräumigen Aufsuchung die Erteilung einer oder mehrerer Erlaubnisse zur Aufsuchung zu wissenschaftlichen Zwecken für dasselbe Feld nicht aus.
 
@@ -177,7 +487,13 @@ Die Erlaubnis ist zu versagen, wenn
 
 4. der Antragsteller sich nicht verpflichtet, die Ergebnisse der Aufsuchung unverzüglich nach ihrem Abschluß, spätestens beim Erlöschen der Erlaubnis, der zuständigen Behörde auf Verlangen bekanntzugeben,
 
-5. der Antragsteller sich nicht verpflichtet, auf Verlangen der zuständigen Behördea)bei einer Aufsuchung zu wissenschaftlichen Zwecken den Inhabern einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken, b)bei einer großräumigen Aufsuchung den Inhabern einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken oder einer Bewilligung oder den Bergwerkseigentümern, bei einer Aufsuchung zu wissenschaftlichen Zwecken den Inhabern einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken, bei einer großräumigen Aufsuchung den Inhabern einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken oder einer Bewilligung oder den Bergwerkseigentümern, deren Felder hinsichtlich desselben Bodenschatzes von dem zuzuteilenden Feld ganz oder teilweise überdeckt wird, das Recht einzuräumen, sich gegen Übernahme eines angemessenen Teiles der Aufwendungen an der Aufsuchung zu beteiligen oder sich dabei vertreten zu lassen; das gilt im Falle des Buchstaben a nicht, wenn die wissenschaftliche Aufsuchung der Entwicklung von neuen Methoden oder Geräten dient,
+5. der Antragsteller sich nicht verpflichtet, auf Verlangen der zuständigen Behörde
+
+a) bei einer Aufsuchung zu wissenschaftlichen Zwecken den Inhabern einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken,
+
+b) bei einer großräumigen Aufsuchung den Inhabern einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken oder einer Bewilligung oder den Bergwerkseigentümern,
+
+deren Felder hinsichtlich desselben Bodenschatzes von dem zuzuteilenden Feld ganz oder teilweise überdeckt wird, das Recht einzuräumen, sich gegen Übernahme eines angemessenen Teiles der Aufwendungen an der Aufsuchung zu beteiligen oder sich dabei vertreten zu lassen; das gilt im Falle des Buchstaben a nicht, wenn die wissenschaftliche Aufsuchung der Entwicklung von neuen Methoden oder Geräten dient,
 
 6. Tatsachen die Annahme rechtfertigen, daß der Antragsteller, bei juristischen Personen und Personenhandelsgesellschaften die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit nicht besitzen,
 
@@ -213,7 +529,15 @@ Die Verleihung von Bergwerkseigentum ist zu versagen, wenn
 
 3. das Feld, in dem gewonnen werden soll, nicht dem § 4 Abs. 7 entspricht oder seine Begrenzung an der Oberfläche nach der horizontalen Projektion eine Fläche von mehr als 25 Quadratkilometer umfassen soll,
 
-4. folgende Angaben und Unterlagen des Antragstellers nicht oder nicht vollständig vorliegen:a)die genaue Bezeichnung der Bodenschätze, für die das Bergwerkseigentum verliehen werden soll, b)die Eintragung des Feldes, für das die Verleihung des Bergwerkseigentums beantragt ist, in einem Lageriß in zweifacher Ausfertigung, der von einem anerkannten Markscheider oder einem öffentlich bestellten Vermessungsingenieur angefertigt worden ist und der den Anforderungen einer Bergverordnung nach § 67 entspricht, c)der Name des zu verleihenden Bergwerkseigentums, d)die Beschreibung von Art und Umfang der Erschließung des Vorkommens unter Angabe der geologisch-lagerstättenkundlichen Merkmale. die genaue Bezeichnung der Bodenschätze, für die das Bergwerkseigentum verliehen werden soll, die Eintragung des Feldes, für das die Verleihung des Bergwerkseigentums beantragt ist, in einem Lageriß in zweifacher Ausfertigung, der von einem anerkannten Markscheider oder einem öffentlich bestellten Vermessungsingenieur angefertigt worden ist und der den Anforderungen einer Bergverordnung nach § 67 entspricht, der Name des zu verleihenden Bergwerkseigentums, die Beschreibung von Art und Umfang der Erschließung des Vorkommens unter Angabe der geologisch-lagerstättenkundlichen Merkmale.
+4. folgende Angaben und Unterlagen des Antragstellers nicht oder nicht vollständig vorliegen:
+
+a) die genaue Bezeichnung der Bodenschätze, für die das Bergwerkseigentum verliehen werden soll,
+
+b) die Eintragung des Feldes, für das die Verleihung des Bergwerkseigentums beantragt ist, in einem Lageriß in zweifacher Ausfertigung, der von einem anerkannten Markscheider oder einem öffentlich bestellten Vermessungsingenieur angefertigt worden ist und der den Anforderungen einer Bergverordnung nach § 67 entspricht,
+
+c) der Name des zu verleihenden Bergwerkseigentums,
+
+d) die Beschreibung von Art und Umfang der Erschließung des Vorkommens unter Angabe der geologisch-lagerstättenkundlichen Merkmale.
 
 ### § 14 — Vorrang
 
@@ -238,6 +562,8 @@ Die Verleihung von Bergwerkseigentum ist zu versagen, wenn
 1. für den Unternehmer und für Einrichtungen der von ihm betriebenen Art wirtschaftlich vertretbar und
 
 2. nach den allgemein anerkannten Regeln der Technik erfüllbar
+
+sind und soweit dies zur Wahrung der in den §§ 11 und 12 Abs. 1 bezeichneten Rechtsgüter und Belange erforderlich ist.
 
 (4) Die Erlaubnis ist auf höchstens fünf Jahre zu befristen. Sie soll um jeweils drei Jahre verlängert werden, soweit das Erlaubnisfeld trotz planmäßiger, mit der zuständigen Behörde abgestimmter Aufsuchung noch nicht ausreichend untersucht werden konnte.
 
@@ -301,6 +627,8 @@ Die Verleihung von Bergwerkseigentum ist zu versagen, wenn
 
 2. den Inhalt einer Erlaubnis zur großräumigen Aufsuchung jedem Inhaber einer Erlaubnis zur Aufsuchung zu gewerblichen Zwecken oder einer Bewilligung und jedem Bergwerkseigentümer
 
+unverzüglich mitzuteilen, wenn sich die Felder dieser Berechtigungen mit dem Feld der Erlaubnis zur Aufsuchung zu wissenschaftlichen Zwecken oder der Erlaubnis zur großräumigen Aufsuchung hinsichtlich desselben Bodenschatzes ganz oder teilweise überdecken.
+
 (2) Die zuständige Behörde hat ein Verlangen im Sinne des § 11 Nr. 5 zu stellen, wenn einer der Berechtigten bis zum Ablauf von sechs Wochen nach Zugang der Mitteilung gemäß Absatz 1 für sich einen entsprechenden Antrag stellt und glaubhaft macht, daß er die zur Übernahme des angemessenen Teils der Aufwendungen gemäß § 11 Nr. 5 erforderlichen Mittel aufbringen kann. Nach Ablauf dieser Frist kann die Behörde bei Vorliegen der übrigen Voraussetzungen des Satzes 1 ein Verlangen stellen, wenn die Entscheidung des Berechtigten über seine Beteiligung vorher nicht möglich war und für den verpflichteten Antragsteller im Zeitpunkt des Verlangens die Beteiligung noch zumutbar ist.
 
 ### § 22 — Übertragung und Übergang der Erlaubnis und Bewilligung
@@ -311,6 +639,8 @@ Die Verleihung von Bergwerkseigentum ist zu versagen, wenn
 
 2. bei einer Beteiligung eine der Voraussetzungen des § 11 Nr. 4 bis 7, auch in Verbindung mit § 12 Abs. 1 Satz 1,
 
+vorliegt. Die Zustimmung bedarf der Schriftform.
+
 (2) Mit dem Tode des Inhabers einer Erlaubnis oder Bewilligung geht das Recht auf die Erben über. Bis zur Dauer von zehn Jahren nach dem Erbfall darf es von einem Nachlaßinsolvenzverwalter, Nachlaßpfleger oder Testamentsvollstrecker ausgeübt werden. Die in Satz 1 und 2 bezeichneten Personen haben der zuständigen Behörde unverzüglich den Erbfall anzuzeigen. Die Rechtsfolgen nach Satz 1 oder Satz 2 treten nicht ein für Erben oder in Satz 2 genannte Verfügungsberechtigte, in deren Person ein Versagungsgrund nach § 11 Nr. 6, auch in Verbindung mit § 12 Abs. 1 Satz 1, gegeben ist. Die Sätze 1 bis 3 gelten für sonstige Fälle der Gesamtrechtsnachfolge entsprechend.
 
 ### § 23 — Veräußerung von Bergwerkseigentum
@@ -319,8 +649,7 @@ Die Verleihung von Bergwerkseigentum ist zu versagen, wenn
 
 (2) Die Genehmigung kann auch vor der Beurkundung des Rechtsgeschäfts erteilt werden. Sie gilt als erteilt, wenn sie nicht innerhalb von zwei Monaten nach Eingang des Antrages versagt wird. Hierüber hat die zuständige Behörde auf Verlangen ein Zeugnis zu erteilen.
 
-## Zweiter Abschnitt: Vereinigung, Teilung
-und Austausch von Bergwerkseigentum
+## Zweiter Abschnitt: Vereinigung, Teilung und Austausch von Bergwerkseigentum
 
 ### § 24 — Zulässigkeit der Vereinigung
 
@@ -388,8 +717,7 @@ Der Austausch von Teilen von Bergwerksfeldern ist zulässig, wenn die auszutausc
 
 (3) § 30 Abs. 2 gilt entsprechend.
 
-### § 32 — Feststellung, Erhebung und Änderung der Feldes- und
-Förderabgabe
+### § 32 — Feststellung, Erhebung und Änderung der Feldes- und Förderabgabe
 
 (1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die zur Durchführung der §§ 30 und 31 erforderlichen Vorschriften über die Feststellung des Marktwertes und des Wertes nach § 31 Abs. 2 Satz 2 sowie über die Erhebung und Bezahlung der Feldes- und Förderabgabe zu erlassen. Natürliche und juristische Personen können zur Erteilung von Auskünften verpflichtet werden, soweit dies zur Festsetzung des Marktwertes erforderlich ist.
 
@@ -400,6 +728,8 @@ Förderabgabe
 2. für Erlaubnisse auf bestimmte Bodenschätze oder in bestimmten Gebieten einen von § 30 Abs. 3 Satz 1 abweichenden Betrag und eine andere Staffelung festzusetzen,
 
 3. für Bewilligungen und Bergwerkseigentum auf bestimmte Bodenschätze oder in bestimmten Gebieten einen von § 31 Abs. 2 abweichenden Vomhundertsatz oder Bemessungsmaßstab festzusetzen,
+
+soweit dies zur Anpassung an die bei Inkrafttreten dieses Gesetzes geltenden Regelungen geboten, zur Abwehr einer Störung des gesamtwirtschaftlichen Gleichgewichts, zur Abwehr einer Gefährdung der Wettbewerbslage der aufsuchenden oder gewinnenden Unternehmen, zur Sicherung der Versorgung des Marktes mit Rohstoffen, zur Verbesserung der Ausnutzung von Lagerstätten oder zum Schutz sonstiger volkswirtschaftlicher Belange erforderlich ist oder soweit die Bodenschätze im Gewinnungsbetrieb verwendet werden. Dabei dürfen die Abgaben höchstens auf das Vierfache des sich aus § 30 Abs. 3 Satz 1 oder § 31 Abs. 2 Satz 1 ergebenden Beträge erhöht werden.
 
 (3) Die Landesregierungen können die Ermächtigung nach den Absätzen 1 und 2 durch Rechtsverordnung auf andere Stellen übertragen.
 
@@ -413,14 +743,15 @@ Förderabgabe
 
 ## Zweites Kapitel: Grundeigene Bodenschätze
 
-### § 34 — Inhalt der Befugnis zur Aufsuchung und Gewinnung grundeigener
-Bodenschätze
+### § 34 — Inhalt der Befugnis zur Aufsuchung und Gewinnung grundeigener Bodenschätze
 
 Für die Befugnis des Grundeigentümers, bei der Aufsuchung und Gewinnung grundeigener Bodenschätze nach Maßgabe dieses Gesetzes andere Bodenschätze mitzugewinnen, das Eigentum daran zu erwerben, Hilfsbaue anzulegen und fremde Grubenbaue zu benutzen, gelten,
 
 1. soweit sich dies nicht schon aus dem Inhalt des Grundeigentums und
 
 2. soweit sich nicht aus den §§ 149 bis 158 etwas anderes
+
+ergibt, § 7 Abs. 1 und die §§ 8 und 9 mit der Maßgabe entsprechend, daß an die Stelle des Erlaubnis-, Bewilligungs- und Bergwerksfeldes das Grundstück tritt, auf das sich das Grundeigentum bezieht.
 
 ## Drittes Kapitel: Zulegung
 
@@ -438,7 +769,19 @@ Die zuständige Behörde kann auf Antrag dem Inhaber einer Gewinnungsberechtigun
 
 5. Bodenschätze, deren Schutz im öffentlichen Interesse liegt, durch die Zulegung nicht beeinträchtigt werden,
 
-6. folgende Angaben und Unterlagen des Antragstellers vorliegen:a)Ein Lageriß mit genauer Eintragung des Hauptfeldes und des Feldes der fremden Berechtigung unter besonderer Kennzeichnung des zuzulegenden Feldesteiles, b)eine Darstellung der zur bergwirtschaftlichen und bergtechnischen Beurteilung der Zulegung bedeutsamen tatsächlichen Verhältnisse, c)Angaben über das im Hauptfeld durchgeführte sowie über das im Feld der fremden Berechtigung beabsichtigte Arbeitsprogramm, insbesondere über die technische Durchführung der Gewinnung, die danach erforderlichen Einrichtungen unter und über Tage und den Zeitplan, d)glaubhafte Angaben darüber, daß die für eine ordnungsgemäße Durchführung des grenzüberschreitenden Abbaus und der damit nach § 2 Abs. 1 Nr. 1 und 2 im Zusammenhang stehenden Tätigkeiten erforderlichen Mittel aufgebracht werden können, e)Angaben über Verwendung und Absatz der durch den grenzüberschreitenden Abbau zu gewinnenden Bodenschätze, f)eine Begründung zu dem Vorliegen der in den Nummern 3 und 4 bezeichneten Voraussetzungen. Ein Lageriß mit genauer Eintragung des Hauptfeldes und des Feldes der fremden Berechtigung unter besonderer Kennzeichnung des zuzulegenden Feldesteiles, eine Darstellung der zur bergwirtschaftlichen und bergtechnischen Beurteilung der Zulegung bedeutsamen tatsächlichen Verhältnisse, Angaben über das im Hauptfeld durchgeführte sowie über das im Feld der fremden Berechtigung beabsichtigte Arbeitsprogramm, insbesondere über die technische Durchführung der Gewinnung, die danach erforderlichen Einrichtungen unter und über Tage und den Zeitplan, glaubhafte Angaben darüber, daß die für eine ordnungsgemäße Durchführung des grenzüberschreitenden Abbaus und der damit nach § 2 Abs. 1 Nr. 1 und 2 im Zusammenhang stehenden Tätigkeiten erforderlichen Mittel aufgebracht werden können, Angaben über Verwendung und Absatz der durch den grenzüberschreitenden Abbau zu gewinnenden Bodenschätze, eine Begründung zu dem Vorliegen der in den Nummern 3 und 4 bezeichneten Voraussetzungen.
+6. folgende Angaben und Unterlagen des Antragstellers vorliegen:
+
+a) Ein Lageriß mit genauer Eintragung des Hauptfeldes und des Feldes der fremden Berechtigung unter besonderer Kennzeichnung des zuzulegenden Feldesteiles,
+
+b) eine Darstellung der zur bergwirtschaftlichen und bergtechnischen Beurteilung der Zulegung bedeutsamen tatsächlichen Verhältnisse,
+
+c) Angaben über das im Hauptfeld durchgeführte sowie über das im Feld der fremden Berechtigung beabsichtigte Arbeitsprogramm, insbesondere über die technische Durchführung der Gewinnung, die danach erforderlichen Einrichtungen unter und über Tage und den Zeitplan,
+
+d) glaubhafte Angaben darüber, daß die für eine ordnungsgemäße Durchführung des grenzüberschreitenden Abbaus und der damit nach § 2 Abs. 1 Nr. 1 und 2 im Zusammenhang stehenden Tätigkeiten erforderlichen Mittel aufgebracht werden können,
+
+e) Angaben über Verwendung und Absatz der durch den grenzüberschreitenden Abbau zu gewinnenden Bodenschätze,
+
+f) eine Begründung zu dem Vorliegen der in den Nummern 3 und 4 bezeichneten Voraussetzungen.
 
 ### § 36 — Verfahren
 
@@ -472,8 +815,7 @@ Die zuständige Behörde kann auf Antrag dem Inhaber einer Gewinnungsberechtigun
 
 ## Erster Abschnitt: Aufsuchung
 
-### § 39 — Einigung mit dem Grundeigentümer, Zustimmung anderer Behörden,
-Entschädigung
+### § 39 — Einigung mit dem Grundeigentümer, Zustimmung anderer Behörden, Entschädigung
 
 (1) Wer zum Zwecke der Aufsuchung ein fremdes Grundstück benutzen will, hat vor Beginn der Aufsuchung
 
@@ -481,11 +823,17 @@ Entschädigung
 
 2. wenn das Grundstück durch Gesetz oder auf Grund eines Gesetzes einem öffentlichen Zweck gewidmet ist, auch die Zustimmung der für die Wahrung dieses Zweckes zuständigen Behörde
 
+einzuholen. § 905 Satz 2 des Bürgerlichen Gesetzbuchs bleibt unberührt.
+
 (2) Bei einem unter Absatz 1 Satz 1 Nr. 2 fallenden Grundstück ist
 
 1. die Zustimmung nach Absatz 1 Satz 1 Nr. 1 nicht erforderlich, wenn das Grundstück ausschließlich dem öffentlichen Zweck dient, dem es gewidmet ist,
 
-2. die Zustimmung nach Absatz 1 Satz 1 Nr. 2 nicht erforderlich, wenna)sich Art und Form der Tätigkeit, die der Aufsuchung dient oder zu dienen bestimmt ist, nicht von den Tätigkeiten unterscheidet, die im Rahmen der Widmung ausgeübt werden dürfen oder von der Widmung nicht betroffen sind oder b)für die Zulassung der Tätigkeit nach den Vorschriften, auf denen die Widmung beruht, eine besondere behördliche Erlaubnis, Genehmigung oder Zustimmung vorgesehen und diese von der dafür zuständigen Behörde erteilt worden ist. sich Art und Form der Tätigkeit, die der Aufsuchung dient oder zu dienen bestimmt ist, nicht von den Tätigkeiten unterscheidet, die im Rahmen der Widmung ausgeübt werden dürfen oder von der Widmung nicht betroffen sind oder für die Zulassung der Tätigkeit nach den Vorschriften, auf denen die Widmung beruht, eine besondere behördliche Erlaubnis, Genehmigung oder Zustimmung vorgesehen und diese von der dafür zuständigen Behörde erteilt worden ist.
+2. die Zustimmung nach Absatz 1 Satz 1 Nr. 2 nicht erforderlich, wenn
+
+a) sich Art und Form der Tätigkeit, die der Aufsuchung dient oder zu dienen bestimmt ist, nicht von den Tätigkeiten unterscheidet, die im Rahmen der Widmung ausgeübt werden dürfen oder von der Widmung nicht betroffen sind oder
+
+b) für die Zulassung der Tätigkeit nach den Vorschriften, auf denen die Widmung beruht, eine besondere behördliche Erlaubnis, Genehmigung oder Zustimmung vorgesehen und diese von der dafür zuständigen Behörde erteilt worden ist.
 
 (3) Der Aufsuchungsberechtigte hat nach Abschluß der Aufsuchungsarbeiten den früheren Zustand fremder Grundstücke wiederherzustellen, es sei denn, daß die Aufrechterhaltung der Einwirkungen auf die Grundstücke nach Entscheidung der zuständigen Behörde für spätere Gewinnungsarbeiten zulässig ist oder die zuständige Behörde zur Wiedernutzbarmachung der Oberfläche eine Abweichung von dem früheren Zustand angeordnet hat.
 
@@ -505,8 +853,7 @@ Der Aufsuchungsberechtigte hat das Recht, Bodenschätze zu gewinnen, soweit die 
 
 ## Zweiter Abschnitt: Gewinnung
 
-### § 42 — Mitgewinnung von Bodenschätzen bei der Gewinnung bergfreier
-Bodenschätze
+### § 42 — Mitgewinnung von Bodenschätzen bei der Gewinnung bergfreier Bodenschätze
 
 (1) Bei der Gewinnung bergfreier Bodenschätze hat der Gewinnungsberechtigte das Recht, innerhalb des Feldes seiner Gewinnungsberechtigung andere Bodenschätze mitzugewinnen, soweit sie nach der Entscheidung der zuständigen Behörde bei planmäßiger Durchführung der Gewinnung aus bergtechnischen oder sicherheitstechnischen Gründen nur gemeinschaftlich gewonnen werden können. Andere an diesen Bodenschätzen Berechtigte hat der Gewinnungsberechtigte von der Entscheidung nach Satz 1 unverzüglich in Kenntnis zu setzen.
 
@@ -516,12 +863,19 @@ Bodenschätze
 
 2. mitgewonnener nicht bergfreier Bodenschätze
 
+dem jeweils anderen Berechtigten gegen Erstattung der für die Gewinnung und eine erforderliche Aufbereitung gemachten Aufwendungen und einer für die Gewinnung zu zahlenden Förderabgabe anzubieten und diese Bodenschätze auf Verlangen herauszugeben. Der andere Berechtigte kann die Herausgabe nur innerhalb von zwei Monaten nach Kenntnisnahme nach Absatz 1 Satz 2 verlangen. Die bis zu dem Zeitpunkt des Verlangens mitgewonnenen Bodenschätze unterliegen nicht der Herausgabepflicht. Das gleiche gilt, wenn
+
+1. die Trennung der mitgewonnenen Bodenschätze von den übrigen Bodenschätzen nicht möglich oder wegen der damit verbundenen Aufwendungen nicht zumutbar ist oder
+
+2. die mitgewonnenen Bodenschätze zur Sicherung des eigenen Betriebes des Gewinnungsberechtigten oder in diesem Betrieb zur Sicherung der Oberfläche verwendet werden.
+
+Können herauszugebende Bodenschätze nicht voneinander getrennt werden oder ist eine Trennung wegen der damit verbundenen Aufwendungen nicht zumutbar und stehen sie mehreren anderen Berechtigten zu, so hat der Gewinnungsberechtigte jedem dieser Berechtigten einen seiner Berechtigung entsprechenden Anteil herauszugeben.
+
 (3) Ist dem jeweils anderen Berechtigten die Übernahme herauszugebender Bodenschätze nicht zumutbar, so kann er für diese Bodenschätze von dem Gewinnungsberechtigten einen angemessenen Ausgleich in Geld verlangen, soweit der Gewinnungsberechtigte die Bodenschätze verwerten kann. Die Aufwendungen für die Gewinnung und eine erforderliche Aufbereitung sowie eine für die Gewinnung zu zahlende Förderabgabe sind anzurechnen.
 
 (4) Auf Antrag des Gewinnungsberechtigten oder eines anderen Berechtigten entscheidet die zuständige Behörde über die Unmöglichkeit oder Unzumutbarkeit der Trennung der Bodenschätze und die Größe der Anteile.
 
-### § 43 — Mitgewinnung von Bodenschätzen bei der Gewinnung grundeigener
-Bodenschätze
+### § 43 — Mitgewinnung von Bodenschätzen bei der Gewinnung grundeigener Bodenschätze
 
 Bei der Gewinnung grundeigener Bodenschätze gilt für die Mitgewinnung bergfreier Bodenschätze § 42 entsprechend.
 
@@ -549,6 +903,8 @@ Ein Hilfsbau, der auf Grund von Bergwerkseigentum rechtmäßig angelegt worden i
 
 2. er einen angemessenen Teil der Aufwendungen für die Errichtung und Unterhaltung der zu benutzenden Grubenbaue übernimmt.
 
+Satz 1 gilt nicht für Grubenbaue, die für andere Zwecke als die Aufsuchung oder Gewinnung bergfreier oder grundeigener Bodenschätze benutzt werden.
+
 (2) Ist eine zweckmäßige Benutzung nach Absatz 1 Satz 1 nur bei entsprechender Veränderung der Grubenbaue möglich und wird dadurch die Gewinnung durch den anderen Berechtigten nicht gefährdet oder wesentlich beeinträchtigt, so ist dieser verpflichtet, die Veränderung nach eigener Wahl entweder selbst vorzunehmen oder zu dulden. Die Aufwendungen für die Veränderung trägt der Gewinnungsberechtigte. Die Übernahme von Aufwendungen nach Absatz 1 Satz 1 Nr. 2 entfällt, wenn der Grubenbau vom anderen Berechtigten nicht mehr benutzt wird; in diesem Fall trägt der Gewinnungsberechtigte die Aufwendungen für die Unterhaltung allein.
 
 (3) Für den durch die Benutzung entstehenden Schaden hat der Gewinnungsberechtigte dem anderen Berechtigten Ersatz in Geld zu leisten.
@@ -563,8 +919,7 @@ Ein Hilfsbau, der auf Grund von Bergwerkseigentum rechtmäßig angelegt worden i
 
 (2) In anderen Fällen als denen des Absatzes 1 und des § 15 kann, unbeschadet anderer öffentlich-rechtlicher Vorschriften, die für die Zulassung von Betriebsplänen zuständige Behörde eine Aufsuchung oder eine Gewinnung beschränken oder untersagen, soweit ihr überwiegende öffentliche Interessen entgegenstehen. Bei der Prüfung, ob eine Beschränkung oder Untersagung zu erfolgen hat, sind bei raumbedeutsamen Vorhaben Ziele der Raumordnung zu beachten. Soweit die öffentlichen Interessen zugleich den Schutz von Rechten Dritter umfassen, kann die für die Zulassung von Betriebsplänen zuständige Behörde den Plan auslegen, wenn voraussichtlich mehr als 300 Personen betroffen sind oder der Kreis der Betroffenen nicht abschließend bekannt ist. § 73 Abs. 3, 4 und 5 Satz 1 und 2 Nr. 1, 2 und 4 Buchstabe b des Verwaltungsverfahrensgesetzes ist mit der Maßgabe entsprechend anzuwenden, daß an die Stelle der Gemeinde die zuständige Behörde tritt. Verspätet erhobene Einwendungen sind ausgeschlossen. Hierauf ist in der Bekanntmachung hinzuweisen.
 
-### § 49 — Beschränkung der Aufsuchung auf dem Festlandsockel und
-innerhalb der Küstengewässer
+### § 49 — Beschränkung der Aufsuchung auf dem Festlandsockel und innerhalb der Küstengewässer
 
 Im Bereich des Festlandsockels und der Küstengewässer ist die Aufsuchung insoweit unzulässig, als sie
 
@@ -575,6 +930,8 @@ Im Bereich des Festlandsockels und der Küstengewässer ist die Aufsuchung insow
 3. die Benutzung der Schiffahrtswege, die Schiffahrt oder den Fischfang unangemessen
 
 4. die Pflanzen- und Tierwelt sowie die Gewässer als Bestandteil des Naturhaushalts unangemessen
+
+beeinträchtigt.
 
 ## Zweites Kapitel: Anzeige, Betriebsplan
 
@@ -588,6 +945,8 @@ Im Bereich des Festlandsockels und der Küstengewässer ist die Aufsuchung insow
 
 3. eines Aufbereitungsbetriebes
 
+rechtzeitig, spätestens zwei Wochen vor Beginn der beabsichtigten Tätigkeit anzuzeigen; in der Anzeige ist der Tag des Beginns der Errichtung oder der Aufnahme des Betriebes anzugeben. Zum Betrieb gehören auch die in § 2 Abs. 1 bezeichneten Tätigkeiten und Einrichtungen. Die Pflicht zur Anzeige entfällt, wenn ein Betriebsplan nach § 52 eingereicht wird.
+
 (2) Absatz 1 gilt für die Einstellung des Betriebes mit Ausnahme der in § 57 Abs. 1 Satz 1 und Absatz 2 bezeichneten Fälle entsprechend. § 57 Abs. 1 Satz 2 bleibt unberührt.
 
 (3) Unternehmer, deren Betrieb nicht nach § 51 der Betriebsplanpflicht unterliegt, haben der Anzeige über die Errichtung oder die Aufnahme eines Gewinnungsbetriebes einen Abbauplan beizufügen, der alle wesentlichen Einzelheiten der beabsichtigten Gewinnung, insbesondere
@@ -599,6 +958,8 @@ Im Bereich des Festlandsockels und der Küstengewässer ist die Aufsuchung insow
 3. Angaben über das beabsichtigte Arbeitsprogramm, die vorgesehenen Einrichtungen unter und über Tage und über den Zeitplan,
 
 4. Angaben über Maßnahmen zur Wiedernutzbarmachung der Oberfläche während des Abbaues und über entsprechende Vorsorgemaßnahmen für die Zeit nach Einstellung des Betriebes
+
+enthalten muß. Wesentliche Änderungen des Abbauplanes sind der zuständigen Behörde unverzüglich anzuzeigen.
 
 ### § 51 — Betriebsplanpflicht
 
@@ -632,8 +993,7 @@ Im Bereich des Festlandsockels und der Küstengewässer ist die Aufsuchung insow
 
 (5) Für bestimmte Arbeiten und Einrichtungen, die nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung einer besonderen Genehmigung bedürfen oder allgemein zuzulassen sind, kann in Haupt- und Sonderbetriebsplänen an Stelle der nach Absatz 4 Satz 1 erforderlichen Darstellung und Nachweise der Nachweis treten, daß die Genehmigung oder Zulassung vorliegt oder beantragt ist.
 
-### § 53 — Betriebsplan für die Einstellung des Betriebes,
-Betriebschronik
+### § 53 — Betriebsplan für die Einstellung des Betriebes, Betriebschronik
 
 (1) Für die Einstellung eines Betriebes ist ein Abschlußbetriebsplan aufzustellen, der eine genaue Darstellung der technischen Durchführung und der Dauer der beabsichtigten Betriebseinstellung, den Nachweis, daß die in § 55 Abs. 1 Satz 1 Nr. 3 bis 13 und Absatz 2 bezeichneten Voraussetzungen erfüllt sind, und in anderen als den in § 55 Abs. 2 Satz 1 Nr. 3 genannten Fällen auch Angaben über eine Beseitigung der betrieblichen Anlagen und Einrichtungen oder über deren anderweitige Verwendung enthalten muß. Abschlußbetriebspläne können ergänzt und abgeändert werden.
 
@@ -657,6 +1017,8 @@ Betriebschronik
 
 9. eine Darstellung der Verkehrslage und der für den Abtransport der Verkaufserzeugnisse wesentlichen Verhältnisse des Gewinnungsbetriebes.
 
+Satz 1 gilt nicht bei Gewinnungsbetrieben, die in Form von Tagebauen betrieben wurden, es sei denn, daß der Lagerstätte nach Feststellung der zuständigen Behörde noch eine wirtschaftliche Bedeutung für die Zukunft zukommen kann.
+
 ### § 54 — Zulassungsverfahren
 
 (1) Der Unternehmer hat den Betriebsplan, dessen Verlängerung, Ergänzung oder Abänderung vor Beginn der vorgesehenen Arbeiten zur Zulassung einzureichen.
@@ -677,13 +1039,19 @@ Betriebschronik
 
 6. der organisatorischen Vorbereitung und Durchführung eines Erörterungstermins.
 
+Die Entscheidung über die Betriebsplanzulassung bleibt bei der zuständigen Behörde. Erfolgt die Beauftragung auf Vorschlag oder mit Zustimmung des Unternehmers, so kann die Behörde entscheiden, dass der Unternehmer die Kosten der Vorbereitung und Durchführung von Verfahrensschritten durch den Dritten tragen muss.
+
 ### § 55 — Zulassung des Betriebsplanes
 
 (1) Die Zulassung eines Betriebsplanes im Sinne des § 52 ist zu erteilen, wenn
 
 1. für die im Betriebsplan vorgesehene Aufsuchung oder Gewinnung von Bodenschätzen die erforderliche Berechtigung nachgewiesen ist,
 
-2. nicht Tatsachen die Annahme rechtfertigen, daßa)der Unternehmer, bei juristischen Personen und Personenhandelsgesellschaften eine der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit und, falls keine unter Buchstabe b fallende Person bestellt ist, auch die erforderliche Fachkunde oder körperliche Eignung nicht besitzt, b)eine der zur Leitung oder Beaufsichtigung des zuzulassenden Betriebes oder Betriebsteiles bestellten Personen die erforderliche Zuverlässigkeit, Fachkunde oder körperliche Eignung nicht besitzt, der Unternehmer, bei juristischen Personen und Personenhandelsgesellschaften eine der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit und, falls keine unter Buchstabe b fallende Person bestellt ist, auch die erforderliche Fachkunde oder körperliche Eignung nicht besitzt, eine der zur Leitung oder Beaufsichtigung des zuzulassenden Betriebes oder Betriebsteiles bestellten Personen die erforderliche Zuverlässigkeit, Fachkunde oder körperliche Eignung nicht besitzt,
+2. nicht Tatsachen die Annahme rechtfertigen, daß
+
+a) der Unternehmer, bei juristischen Personen und Personenhandelsgesellschaften eine der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit und, falls keine unter Buchstabe b fallende Person bestellt ist, auch die erforderliche Fachkunde oder körperliche Eignung nicht besitzt,
+
+b) eine der zur Leitung oder Beaufsichtigung des zuzulassenden Betriebes oder Betriebsteiles bestellten Personen die erforderliche Zuverlässigkeit, Fachkunde oder körperliche Eignung nicht besitzt,
 
 3. die erforderliche Vorsorge gegen Gefahren für Leben, Gesundheit und zum Schutz von Sachgütern, Beschäftigter und Dritter im Betrieb, insbesondere durch die den allgemein anerkannten Regeln der Sicherheitstechnik entsprechenden Maßnahmen, sowie dafür getroffen ist, daß die für die Errichtung und Durchführung eines Betriebes auf Grund dieses Gesetzes erlassenen oder geltenden Vorschriften und die sonstigen Arbeitsschutzvorschriften eingehalten werden,
 
@@ -691,13 +1059,25 @@ Betriebschronik
 
 5. für den Schutz der Oberfläche im Interesse der persönlichen Sicherheit und des öffentlichen Verkehrs Sorge getragen ist,
 
-6. die anfallenden Abfälle ordnungsgemäß verwendet oder beseitigt werden,
+6. die anfallenden Abfälle ordnungsgemäß verwertet oder beseitigt werden,
 
 7. die erforderliche Vorsorge zur Wiedernutzbarmachung der Oberfläche in dem nach den Umständen gebotenen Ausmaß getroffen ist,
 
 8. die erforderliche Vorsorge getroffen ist, daß die Sicherheit eines nach den §§ 50 und 51 zulässigerweise bereits geführten Betriebes nicht gefährdet wird,
 
 9. gemeinschädliche Einwirkungen der Aufsuchung oder Gewinnung nicht zu erwarten sind und
+
+bei einem Betriebsplan für einen Betrieb im Bereich des Festlandsockels oder der Küstengewässer ferner,
+
+10. der Betrieb und die Wirkung von Schiffahrtsanlagen und -zeichen nicht beeinträchtigt werden,
+
+11. die Benutzung der Schiffahrtswege und des Luftraumes, die Schiffahrt, der Fischfang und die Pflanzen- und Tierwelt nicht unangemessen beeinträchtigt werden,
+
+12. das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen nicht mehr als nach den Umständen unvermeidbar beeinträchtigt werden und
+
+13. sichergestellt ist, daß sich die schädigenden Einwirkungen auf das Meer auf ein möglichst geringes Maß beschränken.
+
+Satz 1 Nr. 2 gilt nicht bei Rahmenbetriebsplänen.
 
 (2) Für die Erteilung der Zulassung eines Abschlußbetriebsplanes gilt Absatz 1 Satz 1 Nr. 2 bis 13 mit der Maßgabe entsprechend, daß
 
@@ -714,6 +1094,8 @@ Betriebschronik
 1. für den Unternehmer und für Einrichtungen der von ihm betriebenen Art wirtschaftlich vertretbar und
 
 2. nach den allgemein anerkannten Regeln der Technik erfüllbar
+
+sind, soweit es zur Sicherstellung der Voraussetzungen nach § 55 Abs. 1 Satz 1 Nr. 2 bis 13 und Absatz 2 erforderlich ist.
 
 (2) Die zuständige Behörde kann die Zulassung von der Leistung einer Sicherheit abhängig machen, soweit diese erforderlich ist, um die Erfüllung der in § 55 Abs. 1 Satz 1 Nr. 3 bis 13 und Absatz 2 genannten Voraussetzungen zu sichern. Der Nachweis einer entsprechenden Versicherung des Unternehmers mit einem im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb zugelassenen Versicherer darf von der zuständigen Behörde als Sicherheitsleistung nur abgelehnt werden, wenn die Deckungssumme nicht angemessen ist. Über die Freigabe einer gestellten Sicherheit entscheidet die zuständige Behörde.
 
@@ -739,7 +1121,7 @@ Betriebschronik
 
 (4) Die Entscheidung über die Planfeststellung ist hinsichtlich der eingeschlossenen Entscheidungen nach Maßgabe der hierfür geltenden Vorschriften zu treffen. Das Verhältnis zwischen Unternehmer und Betroffenen und der Schutz von Belangen Dritter im Sinne des Bergrechts bestimmen sich nach den dafür geltenden Vorschriften dieses Gesetzes; dies gilt auch für eine Aufhebung des Planfeststellungsbeschlusses.
 
-(5) Hinsichtlich der vom Vorhaben berührten Belange Dritter und der Aufgabenbereiche Beteiligter im Sinne des § 54 Abs. 2 erstrecken sich die Rechtswirkungen der Planfeststellung auch auf die Zulassung und Verlängerung der zur Durchführung des Rahmenbetriebsplanes erforderlichen Haupt-, Sonder- und Abschlußbetriebspläne, soweit über die sich darauf beziehenden Einwendungen entschieden worden ist oder bei rechtzeitiger Geltendmachung hätte entschieden werden können; Entscheidungen nach § 48 Abs. 2 werden außer in den in § 48 Abs. 2 Satz 2 genannten Fällen des Schutzes von Rechten Dritter durch einen Planfeststellungsbeschluß ausgeschlossen.
+(5) Hinsichtlich der vom Vorhaben berührten Belange Dritter und der Aufgabenbereiche Beteiligter im Sinne des § 54 Abs. 2 erstrecken sich die Rechtswirkungen der Planfeststellung auch auf die Zulassung und Verlängerung der zur Durchführung des Rahmenbetriebsplanes erforderlichen Haupt-, Sonder- und Abschlußbetriebspläne, soweit über die sich darauf beziehenden Einwendungen entschieden worden ist oder bei rechtzeitiger Geltendmachung hätte entschieden werden können; Entscheidungen nach § 48 Abs. 2 werden außer in den in § 48 Absatz 2 Satz 3 genannten Fällen des Schutzes von Rechten Dritter durch einen Planfeststellungsbeschluß ausgeschlossen.
 
 (6) Für das Verfahren zur grenzüberschreitenden Umweltverträglichkeitsprüfung sind die Vorschriften des Teils 5 des Gesetzes über die Umweltverträglichkeitsprüfung anzuwenden.
 
@@ -769,9 +1151,11 @@ Betriebschronik
 
 Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften darüber zu erlassen,
 
-1. welche betriebsplanpflichtigen Vorhaben, die erhebliche Auswirkungen auf die Umwelt haben können, unter Beachtung der Rechtsakte des Rates oder der Kommission der Europäischen Gemeinschaften einer Umweltverträglichkeitsprüfung bedürfen,
+1. welche betriebsplanpflichtigen Vorhaben, die erhebliche Auswirkungen auf die Umwelt haben können, unter Beachtung der Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union einer Umweltverträglichkeitsprüfung bedürfen,
 
 2. welche Angaben im einzelnen im Rahmen des UVP-Berichts zu machen sind, welchen Anforderungen die Angaben genügen müssen und welche Unterlagen dazu beizubringen sind.
+
+In der Rechtsverordnung können für die Bestimmung der Vorhaben nach Satz 1 Nr. 1 auch Gruppen oder Arten von Vorhaben durch Festlegung von Schwellenwerten und anderen Kriterien bestimmt werden. In einer Rechtsverordnung nach Satz 1 Nummer 2 kann insbesondere bestimmt werden, welche Angaben nach Anlage 4 des Gesetzes über die Umweltverträglichkeitsprüfung der UVP-Bericht bei bestimmten Vorhaben enthalten muss.
 
 ### § 57d — Zulassungsverfahren für störfallrelevante Vorhaben
 
@@ -783,11 +1167,15 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einverneh
 
 3. keine Öffentlichkeitsbeteiligung im Rahmen eines Planfeststellungsverfahrens nach § 52 Absatz 2a Satz 1 vorgesehen ist.
 
+§ 18 der Störfall-Verordnung ist mit der Maßgabe entsprechend anzuwenden, dass anstelle des Antrags nach § 23b Absatz 1 des Bundes-Immissionsschutzgesetzes der Antrag auf Betriebsplanzulassung tritt. Anforderungen nach § 22 des Bundes-Immissionsschutzgesetzes sowie der auf Grundlage des § 23 des Bundes-Immissionsschutzgesetzes erlassenen Verordnungen sind, sofern sie über die Anforderungen nach § 55 hinausgehen, öffentliche Interessen im Sinne des § 48 Absatz 2 Satz 1.
+
 (2) Bei Vorhaben, die die Voraussetzungen des Absatzes 1 Satz 1 Nummer 1 und 2 erfüllen und bei denen die Öffentlichkeitsbeteiligung nach den in Absatz 1 Satz 1 Nummer 3 genannten Vorschriften erfolgt, ist die Öffentlichkeitsbeteiligung mit der Maßgabe durchzuführen, dass sich der Umfang der vorzulegenden Unterlagen, Berichte und Empfehlungen entsprechend § 23b Absatz 2 Satz 2 des Bundes-Immissionsschutzgesetzes bestimmt. Die Regelungen des § 18 der Störfall-Verordnung sind dabei mit der Maßgabe entsprechend anzuwenden, dass
 
 1. an die Stelle des Antrags nach § 23b Absatz 1 des Bundes-Immissionsschutzgesetzes der Antrag auf Betriebsplanzulassung tritt und
 
 2. an die Stelle der in § 18 Absatz 2 Nummer 4 der Störfall-Verordnung genannten Frist die im Verfahren nach § 52 Absatz 2a Satz 1 geltende Frist tritt.
+
+3. u. 4 (weggefallen)
 
 Absatz 1 Satz 3 ist anzuwenden.
 
@@ -813,9 +1201,187 @@ Absatz 1 Satz 3 ist anzuwenden.
 
 3. bei Vorhaben zur Errichtung und zum Betrieb eines Untergrundspeichers zur Speicherung von Wasserstoff oder Wasserstoffgemischen innerhalb von zwei Jahren.
 
+Die zuständige Behörde kann die Frist nach Satz 1 Nummer 1 und 3 in durch außergewöhnliche Umstände hinreichend begründeten Fällen einmalig um bis zu sechs Monate verlängern. Bei Vorhaben mit einer Stromerzeugungskapazität von weniger als 150 Kilowatt und bei Vorhaben zur Modernisierung von Anlagen zur Gewinnung von Erdwärme beträgt die Verlängerungsfrist abweichend von Satz 2 längstens drei Monate. Die zuständige Behörde teilt in den Fällen des Absatzes 2 Satz 1 der einheitlichen Stelle, andernfalls dem Träger des Vorhabens, die außergewöhnlichen Umstände mit, die die jeweilige Verlängerung der Frist nach Satz 1 Nummer 1 und 3 rechtfertigen. Die Fristen nach Satz 1 beginnen mit Bestätigung der Vollständigkeit der Antragsunterlagen durch die zuständige Behörde oder, falls die Behörde nicht reagiert, mit Ablauf der Frist nach Absatz 5 Satz 1. Wenn die Behörde oder in den Fällen des Absatzes 2 Satz 1 die einheitliche Stelle den Träger des Vorhabens zur Ergänzung der Antragsunterlagen aufgefordert hat, beginnt die jeweilige Frist nach Satz 1 mit Bestätigung des vollständigen Eingangs der von der Behörde erstmalig nachgeforderten Antragsunterlagen.
+
 (7) Die Entscheidung wird dem Träger des Vorhabens zugestellt. Im Übrigen wird die Entscheidung öffentlich bekannt gegeben. Die öffentliche Bekanntgabe wird dadurch bewirkt, dass die Entscheidung auf der Internetseite der zuständigen Behörde und durch eine Veröffentlichung in einer Tageszeitung oder auf eine andere Weise öffentlich bekannt gemacht wird.
 
 (8) Ist bei Vorhaben im Zusammenhang mit der Aufsuchung oder Gewinnung von Erdwärme oder der Speicherung von Wärme- oder Wasserstoff nach diesem Gesetz ein Planfeststellungsverfahren nach § 52 Absatz 2a erforderlich, ist kein Erörterungstermin nach § 73 Absatz 6 des Verwaltungsverfahrensgesetzes durchzuführen.
+
+### § 57f — Maßgaben für die Zulassung von Betriebsplänen für Vorhaben, die dem Geltungsbereich der Industrieemissions-Richtlinie unterliegen
+
+(1) Zur Gewährleistung eines insgesamt hohen Schutzniveaus sind für die Zulassung von Betriebsplänen zur Gewinnung im industriellen Maßstab der Erze Bauxit, Blei, Chrom, Eisen, Gold, Kobalt, Kupfer, Lithium, Mangan, Nickel, Palladium, Platin, Wolfram, Zink und Zinn § 48 Absatz 2 und § 55 mit der Maßgabe anzuwenden, dass:
+
+1. schädliche Umwelteinwirkungen und sonstige Gefahren, erhebliche Nachteile und erhebliche Belästigungen für die Allgemeinheit und benachbarte Grundstücke nicht hervorgerufen werden können,
+
+2. Vorsorge gegen schädliche Umwelteinwirkungen und sonstige Gefahren, erhebliche Nachteile und erhebliche Belästigungen getroffen wird, insbesondere durch dem Stand der Technik entsprechende Maßnahmen; der Einsatz einer bestimmten Technik darf hierdurch nicht vorgeschrieben werden, wenn mehr als eine Technik verfügbar ist,
+
+3. Abfälle, die nicht den Regelungen des § 22a der Allgemeinen Bundesbergverordnung vom 23. Oktober 1995 (BGBl. I S. 1466), die zuletzt durch Artikel 4 der Verordnung vom 18. Oktober 2017 (BGBl. I S. 3584) geändert worden ist, unterliegen, vermieden werden, nicht zu vermeidende Abfälle verwertet werden und nicht zu verwertende Abfälle ohne Beeinträchtigung des Wohls der Allgemeinheit beseitigt werden, wobei
+
+a) Abfälle nicht zu vermeiden sind, soweit die Vermeidung technisch nicht möglich oder nicht zumutbar ist;
+
+b) die Vermeidung unzulässig ist, soweit sie zu nachteiligeren Umweltauswirkungen führt als die Verwertung;
+
+die Verwertung und Beseitigung von Abfällen erfolgt nach den Vorschriften des Kreislaufwirtschaftsgesetzes und den sonstigen für die Abfälle geltenden Vorschriften;
+
+4. Energie sparsam und effizient verwendet wird,
+
+5. materielle Ressourcen einschließlich Wasser effizient genutzt werden, auch durch Wiederverwendung, und
+
+6. der Unternehmer ein Umweltmanagementsystem mit dem in der Rechtsverordnung nach § 68a näher bestimmten Inhalt und Verfahren einrichtet und für die Dauer der Zulassung betreibt.
+
+Die von der Bundesregierung zur Durchführung des § 5 Absatz 1 Nummer 1 und 2 des Bundes-Immissionsschutzgesetzes erlassenen Verwaltungsvorschriften sind entsprechend anzuwenden. Die für Betriebspläne nach Satz 1 gemäß § 1 Absatz 2 und 3 des Bundes-Immissionsschutzgesetzes geltenden Vorschriften sind öffentliche Interessen im Sinne von § 48 Absatz 2. Satz 1 gilt entsprechend für Betriebspläne zur Aufbereitung der genannten Erze einschließlich der damit verbundenen Weiterverarbeitung in unmittelbarem räumlichem Zusammenhang mit dem Ort der Gewinnung.
+
+(2) Soweit die Anforderungen nach Absatz 1 Satz 1 Nummer 1 bis 5 und Absatz 1 Satz 2 bereits bei der Zulassung eines Betriebsplans geprüft und berücksichtigt worden sind, bedarf es keiner erneuten Prüfung und Berücksichtigung in späteren Betriebsplänen, die sich auf dasselbe Vorhaben beziehen, soweit sich die Anforderungen in der Zwischenzeit nicht geändert haben. § 57a Absatz 5 gilt entsprechend. Bei wesentlichen Änderungen des Vorhabens sind die Anforderungen nach Absatz 1 Satz 1 Nummer 1 bis 5 und Absatz 1 Satz 2 neu zu prüfen.
+
+(3) § 20 Absatz 1 sowie § 52a Absatz 5 des Bundes-Immissionsschutzgesetzes sind entsprechend anzuwenden.
+
+(4) Werden Anforderungen nach Absatz 1 Satz 1 Nummer 1 bis 5 und Satz 2 nicht eingehalten, so hat der Unternehmer dies der zuständigen Behörde unverzüglich mitzuteilen. Der zur Mitteilung Verpflichtete kann die Mitteilung auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+
+(5) Sofern es für die Zulassung eines Vorhabens nach Absatz 1, bei der die Anforderungen des Absatzes 1 Satz 1 Nummer 1 bis 5 und Satz 2 geprüft werden, keines Rahmenbetriebsplans nach § 52 Absatz 2a bedarf, schließt die Zulassung andere das Vorhaben betreffende behördliche Entscheidungen ein, insbesondere öffentlich-rechtliche Genehmigungen, Zulassungen, Verleihungen, mit Ausnahme von Planfeststellungen, behördlichen Entscheidungen auf Grund atomrechtlicher Vorschriften sowie wasserrechtlichen Erlaubnissen und wasserrechtlichen Bewilligungen nach § 8 in Verbindung mit § 10 des Wasserhaushaltsgesetzes. Für Vorhaben nach Satz 1 ist eine Öffentlichkeitsbeteiligung nach den Anforderungen des § 10 Absatz 3 bis 5 des Bundes-Immissionsschutzgesetzes durchzuführen. Eine Öffentlichkeitsbeteiligung nach der erstmaligen Zulassung des Vorhabens ist bei weiteren zu erlassenden Hauptbetriebsplänen oder Sonderbetriebsplänen oder beim Abschlussbetriebsplan nur durchzuführen, wenn eine Änderung des Vorhabens, die erhebliche nachteilige Auswirkungen auf die menschliche Gesundheit oder die Umwelt haben kann, vorliegt.
+
+(6) Bei einer Betriebsplanzulassung nach Absatz 1 sind folgende Unterlagen von der zuständigen Behörde im Internet öffentlich bekannt zu machen:
+
+1. der Genehmigungsbescheid mit Ausnahme in Bezug genommener Antragsunterlagen,
+
+2. eine konsolidierte Fassung der der Sicherstellung der wesentlichen Anforderungen der Industrieemissions-Richtlinie dienenden Inhalts- und Nebenbestimmungen zur Genehmigung sowie nachträglicher Auflagen, soweit dies im Einzelfall zur Information der Öffentlichkeit erforderlich ist, und
+
+3. die Bezeichnung des für die betreffende Anlage maßgeblichen Merkblatts zu den besten verfügbaren Techniken.
+
+Soweit die zu veröffentlichenden Unterlagen Geschäftsgeheimnisse enthalten, sind die entsprechenden Stellen unkenntlich zu machen. Von der Unkenntlichmachung kann abgesehen werden, wenn der Betroffene in eine Veröffentlichung eingewilligt hat oder auf eine Unkenntlichmachung verzichtet. Die Veröffentlichung hat kostenlos und ohne Einschränkung des Zugangs auf angemeldete Benutzer auf einer einfach auffindbaren Internetseite bis zum Erlöschen der Genehmigung zu erfolgen.
+
+### § 57g — Anwendung der BVT-Merkblätter und der BVT-Schlussfolgerungen, die in Bezug auf Vorhaben nach § 57f Absatz 1 erlassen werden
+
+Bei der Gewinnung und Aufbereitung von Bodenschätzen, die mit einem Betriebsplan nach den Maßgaben des § 57f zugelassen sind, sind zur Erfüllung der Anforderungen an den Stand der Technik nach § 57f Absatz 1 Satz 1 Nummer 2 und nach § 57 Absatz 1 Nummer 1 des Wasserhaushaltsgesetzes
+
+1. die BVT-Merkblätter im Sinne des § 3 Absatz 6a des Bundes-Immissionsschutzgesetzes, die jeweils auf Grund des Informationsaustausches nach Artikel 13 der Richtlinie 2010/75/EU veröffentlicht werden, zu berücksichtigen,
+
+2. die nach Artikel 13 Absatz 5 der Richtlinie 2010/75/EU von der Europäischen Kommission veröffentlichten BVT-Schlussfolgerungen im Sinne des § 3 Absatz 6b des Bundes-Immissionsschutzgesetzes, die jeweils für Vorhaben, die in Anhang I Nr. 3.6 der Richtlinie 2010/75/EU genannt sind, erlassen werden, anzuwenden.
+
+### § 57h — Besondere Bedingungen für die Zulassung von Betriebsplänen nach Maßgaben des § 57f
+
+(1) Die Zulassung nach Maßgabe des § 57f ist unter Bedingungen zu erteilen und mit Auflagen zu verbinden, soweit dies erforderlich ist, um sicherzustellen, dass
+
+1. die Emissionen unter normalen Betriebsbedingungen die in den BVT-Schlussfolgerungen im Sinne des § 3 Absatz 6b des Bundes-Immissionsschutzgesetzes genannten Emissionsbandbreiten nicht überschreiten und unter Berücksichtigung der gesamten Emissionsbandbreiten die strengstmöglichen Emissionsgrenzwerte festgelegt werden, die bei Anwendung der besten verfügbaren Techniken und unter Berücksichtigung möglicher Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes erreichbar sind und zur bestmöglichen Gesamtleistung der Anlage insgesamt beitragen, und
+
+2. die Umweltleistung unter normalen Betriebsbedingungen das obere Ende der mit den besten verfügbaren Techniken assoziierten Umweltleistungswerte im Sinne des § 3 Absatz 6k des Bundes-Immissionsschutzgesetzes nicht überschreitet.
+
+(2) Abweichend von Absatz 1 kann die zuständige Behörde weniger strenge Emissionsbegrenzungen festlegen, wenn eine Bewertung ergibt, dass auf Grund des geografischen Standorts und lokaler Umweltbedingungen oder wegen technischer Merkmale des Vorhabens die Anwendung der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten unverhältnismäßig wäre, da sie gemessen am Umweltnutzen zu unverhältnismäßig höheren Kosten führen würde. Bei der Gewährung einer Ausnahme sind die Kriterien des Anhangs II der Richtlinie 2010/75/EU anzuwenden. Die Emissionsbegrenzungen dürfen die in den Anhängen der Richtlinie 2010/75/EU festgelegten Emissionsgrenzwerte nicht überschreiten.
+
+(3) Abweichend von Absatz 1 kann die zuständige Behörde weniger strenge Umweltleistungs- oder Umweltleistungsgrenzwerte festlegen, wenn im Einzelfall auf Grund des geografischen Standorts und lokaler Umweltbedingungen oder wegen technischer Merkmale der betroffenen Anlagenart die Anwendung der in den BVT-Schlussfolgerungen im Sinne des § 3 Absatz 6b des Bundes-Immissionsschutzgesetzes genannten Leistungswerte insofern unverhältnismäßig wäre, als sie zu erheblichen negativen Umweltauswirkungen, einschließlich medienübergreifender Auswirkungen, oder erheblichen wirtschaftlichen Auswirkungen für den Unternehmer führen würde. Die zuständige Behörde stellt sicher, dass der Betrieb mit weniger strengen verbindlichen Spannen für die Umweltleistung oder Umweltleistungsgrenzwerten keine erheblichen Auswirkungen auf die Umwelt, einschließlich der Erschöpfung von Wasserressourcen, verursacht und ein hohes Schutzniveau für die Umwelt insgesamt erreicht wird.
+
+(4) Abweichend von den nach Absatz 1 festgelegten Umweltleistungsgrenzwerten in Bezug auf Wasser kann die zuständige Behörde auf Antrag Umweltleistungsbegrenzungen oberhalb der Umweltleistungsgrenzwerte und weniger strenge Fristen festlegen, wenn wegen des geografischen Standortes oder lokaler Umweltbedingungen die Anwendung der Umweltleistungsgrenzwerte in Bezug auf Wasser zu erheblichen negativen Umweltauswirkungen, einschließlich medienübergreifender Auswirkungen, führen würde oder für den Anlagenbetreiber unverhältnismäßig wäre.
+
+(5) Bei der Festlegung der Emissionsbegrenzungen nach den Absätzen 2 und 3 sind insbesondere mögliche Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes zu berücksichtigen. Dabei ist ein hohes Schutzniveau für die Umwelt insgesamt zu gewährleisten. Emissionsbegrenzungen nach Satz 1 dürfen die in den Anhängen der Richtlinie 2010/75/EU festgelegten Emissionsgrenzwerte nicht überschreiten und keine schädlichen Umwelteinwirkungen hervorrufen.
+
+(6) Die zuständige Behörde kann auf Antrag Emissionsbegrenzungen festlegen, die in Bezug auf Werte, Zeiträume und Referenzbedingungen von den in den BVT-Schlussfolgerungen festgelegten Emissionsgrenzwerten abweichen, sofern ein gleichwertiges Umweltschutzniveau gewährleistet ist.
+
+### § 57i — Zusätzliche Angaben für Betriebspläne nach Maßgaben des § 57f
+
+Betriebspläne, die nach den Maßgaben des § 57f zugelassen werden, müssen Beschreibungen enthalten zu:
+
+1. den Roh- und Hilfsstoffen, sonstigen Stoffen, Energie und Wasser, die im Betrieb verwendet oder erzeugt werden und die nicht Bodenschätze sind, die im unmittelbaren betrieblichen Zusammenhang des Gewinnens oder Aufbereitens stehen,
+
+2. den Quellen sowie der Art und Menge der vorhersehbaren Emissionen des Betriebs, einschließlich von Gerüchen, aus der Anlage in jedes einzelne Umweltmedium sowie die Feststellung von erheblichen Auswirkungen der Emissionen auf die Umwelt,
+
+3. dem Zustand des Betriebsgeländes einschließlich eines Berichts über dessen über- und untertägigen Zustand vor Aufnahme von Tätigkeiten nach § 2 Absatz 1 Nummer 1 und 2, soweit diese Angaben nicht durch das Risswerk gemäß § 63 sowie durch Darstellungen auf Grund von Anforderungen der Verordnung über markscheiderische Arbeiten und Beobachtungen der Oberfläche und der Bergverordnung über Einwirkungsbereiche vorliegen,
+
+4. den vorgesehenen Technologien und sonstigen Techniken zur Vermeidung der Emissionen aus dem Vorhaben oder, sofern dies nicht möglich ist, zur Verminderung derselben,
+
+5. den Maßnahmen zur Vermeidung, zur Vorbereitung, zur Wiederverwendung, zum Recycling und zur Verwertung der von dem Vorhaben erzeugten Abfälle, soweit sie nicht den Regelungen des § 22a der Allgemeinen Bundesbergverordnung unterliegen,
+
+6. den vorgesehenen Maßnahmen zur Überwachung der Emissionen in die Umwelt,
+
+7. den wichtigsten vom Unternehmer geprüften Alternativen zu den vorgeschlagenen Technologien, Techniken und Maßnahmen in einer Übersicht.
+
+Betriebspläne nach Satz 1 müssen zudem eine nichttechnische Zusammenfassung der in den Nummern 1 bis 7 genannten Angaben enthalten.
+
+### § 57j — Zusätzliche Verfahrensanforderungen und Berichtspflichten bei der Errichtung und Führung von Betrieben nach Maßgaben des § 57f
+
+(1) Für Betriebe, die nach den Maßgaben des § 57f errichtet oder geführt werden, hat der Unternehmer der zuständigen Behörde jährlich Folgendes vorzulegen:
+
+1. eine Zusammenfassung der Ergebnisse der Emissionsüberwachung,
+
+2. sonstige Daten, die erforderlich sind, um die Einhaltung der Genehmigungsanforderungen gemäß § 57f Absatz 1 Satz 1 Nummer 1 bis 5 und Satz 2 zu überprüfen.
+
+Die Pflicht besteht nicht, soweit die erforderlichen Angaben der zuständigen Behörde bereits auf Grund anderer Vorschriften vorzulegen sind.
+
+(2) Der Unternehmer hat für Betriebe, die nach den Maßgaben des § 57f errichtet und geführt werden,
+
+1. bei allen Ereignissen mit schädlichen Umwelteinwirkungen die zuständige Behörde unverzüglich zu unterrichten, soweit er hierzu nicht bereits nach § 4 des Umweltschadensgesetzes oder nach § 19 der Störfall-Verordnung verpflichtet ist, sowie
+
+2. das Ergebnis einer auf Grund einer Anordnung der zuständigen Behörde durchgeführten Messung dieser auf Verlangen mitzuteilen und die Aufzeichnungen der Messgeräte von kontinuierlichen Messungen fünf Jahre lang aufzubewahren, dabei kann die zuständige Behörde die Art der Übermittlung der Messergebnisse vorschreiben.
+
+Die Ergebnisse der nach Satz 1 Nummer 2 durchgeführten Messungen, die bei der Behörde vorliegen, sind für die Öffentlichkeit nach den Bestimmungen des Umweltinformationsgesetzes mit Ausnahme des § 12 zugänglich zu machen. Für Landesbehörden gelten die landesrechtlichen Vorschriften.
+
+(3) Der Unternehmer hat der zuständigen Behörde die in einem Durchführungsrechtsakt gemäß Artikel 72 Absatz 2 der Richtlinie 2010/75/EU festgelegten Daten sowie auf Anfrage der Behörde diejenigen Daten, die zur Erfüllung der Berichtspflicht nach § 62 der Richtlinie 2010/75/EU erforderlich sind, zu übermitteln. Dies gilt nicht, soweit die Daten bereits auf Grund anderer Vorschriften bei der zuständigen Behörde vorliegen.
+
+### § 57k — Überwachungsauflagen, Umweltinspektionen
+
+(1) Die zuständige Behörde stellt zur regelmäßigen Überwachung von Betrieben, die nach § 57f errichtet oder geführt werden, Überwachungspläne und Überwachungsprogramme auf. § 52 Absatz 1b des Bundes-Immissionsschutzgesetzes gilt entsprechend. Die Häufigkeit der wiederkehrenden Überwachung nach Artikel 16 Absatz 2 und Artikel 23 der Richtlinie 2010/75/EU wird von der zuständigen Behörde für Betriebe, die nach den Maßgaben des § 57f errichtet und geführt werden, im Rahmen der Zulassung festgelegt.
+
+(2) Der Überwachungsplan, die Bewertung der Umweltrisiken, die Benachrichtigung des Unternehmers und die Veröffentlichung der Ergebnisse der Umweltinspektionen durch die zuständige Behörde richten sich nach den Maßgaben des Artikels 23 der Richtlinie 2010/75/EU.
+
+### § 57l — Grenzüberschreitende Auswirkungen
+
+(1) Für nicht UVP-pflichtige Vorhaben, die nach § 57f zugelassen werden, sind die Vorschriften des Teils 5 Abschnitt 1 und 3 des Gesetzes über die Umweltverträglichkeitsprüfung für ein Verfahren zur grenzüberschreitenden Behörden- und Öffentlichkeitsbeteiligung entsprechend anzuwenden. Abweichend von Satz 1 sind die Vorgaben zur Veröffentlichung von Informationen in dem jeweiligen zentralen Internetportal nach § 59 Absatz 4 des Gesetzes über die Umweltverträglichkeitsprüfung nicht anzuwenden.
+
+(2) Rechtsvorschriften zur Geheimhaltung, insbesondere nach § 30 des Verwaltungsverfahrensgesetzes sowie zum Schutz von Geschäftsgeheimnissen gemäß § 76 Absatz 1 bleiben unberührt; entgegenstehende Rechte Dritter sind zu beachten. Ebenfalls unberührt bleiben die Vorschriften zur Datenübermittlung an Stellen im Ausland sowie an über- und zwischenstaatliche Stellen.
+
+(3) Die zuständige Behörde übermittelt den beteiligten Behörden des anderen Staates die Bezeichnung des für den betreffenden Betrieb maßgeblichen BVT-Merkblatts.
+
+(4) Die zuständige Behörde macht der Öffentlichkeit auch Aktualisierungen von Genehmigungen von Behörden anderer Staaten nach den Bestimmungen über den Zugang zu Umweltinformationen zugänglich.
+
+### § 57m — Zukunftstechniken
+
+Von der zuständigen Behörde können bei der Zulassung von Vorhaben nach den Maßgaben des § 57f
+
+1. weniger strenge Emissionsgrenzwerte, Umweltleistungsgrenzwerte und Fristen festgelegt werden, wenn dort Zukunftstechniken im Sinne des § 3 Absatz 6e des Bundes-Immissionsschutzgesetzes für einen Gesamtzeitraum von höchstens 30 Monaten erprobt werden sollen, sofern nach dem festgelegten Zeitraum die Anwendung der betreffenden Technik beendet wird oder in der Anlage mindestens die in den BVT-Schlussfolgerungen assoziierten Emissionswerte eingehalten werden,
+
+2. abweichende Emissionsbegrenzungen festgelegt werden, wenn sichergestellt ist, dass die Anlage innerhalb von sechs Jahren nach Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit unter normalen Betriebsbedingungen die Emissionsbandbreiten für Zukunftstechniken einhält, oder
+
+3. anstelle von Umweltleistungsgrenzwerten Orientierungswerte für die Umweltleistung festgelegt werden.
+
+### § 57n — Tiefgreifende industrielle Transformation
+
+(1) Die zuständige Behörde kann im Fall einer tiefgreifenden industriellen Transformation im Sinne des § 3 Absatz 6m des Bundes-Immissionsschutzgesetzes den Zeitraum, innerhalb dessen die aktualisierten Genehmigungsauflagen nach § 57g erfüllt sein oder erstmals angewandt werden müssen, auf insgesamt höchstens acht Jahre verlängern, sofern die tiefgreifende industrielle Transformation in der Änderung der Tätigkeiten des Gewinnens oder der Aufbereitung oder der Schließung einer Einrichtung nach § 2 Absatz 1 Nummer 3 und ihrer Ersetzung durch eine neue Einrichtung am selben Standort oder einem Standort innerhalb der Europäischen Union besteht.
+
+(2) Bei einer Verlängerung nach Absatz 1 muss
+
+1. die Zulassung eine Beschreibung der tiefgreifenden industriellen Transformation, der Emissionswerte und der Ressourceneffizienz enthalten, die mit den Änderungen der Tätigkeiten erreicht werden sollen, sowie den Zeitplan für die Umsetzung und die Etappenziele oder eine Beschreibung des Schließungsplans und des zugehörigen Zeitplans und der Etappenziele;
+
+2. der Unternehmer der zuständigen Behörde jährlich Bericht erstatten über die Fortschritte bei der Umsetzung der tiefgreifenden industriellen Transformation oder in Bezug auf den Schließungsplan für die bestehende Einrichtung und deren Ersatz durch eine neue Einrichtung;
+
+3. die zuständige Behörde während des für die Transformation der Anlage oder des für die Schließung der Einrichtung genehmigten Zeitraums dafür sorgen, dass keine erhebliche Umweltverschmutzung verursacht und ein hohes Schutzniveau für die Umwelt insgesamt erreicht wird.
+
+### § 57o — Analyse und Überwachung der Schadstoffkonzentration im Aufnahmemilieu
+
+(1) Wurden für ein Vorhaben nach § 57f Absatz 1 in der Zulassung Emissionsbegrenzungen unterhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten festgelegt, bewertet die zuständige Behörde die Auswirkungen der strengeren Emissionsbegrenzungen auf die Konzentration der betreffenden Schadstoffe im Aufnahmemilieu. Steht auf Grundlage der Bewertung fest, dass der Immissionsbeitrag der Anlage relevant ist und quantifizierbare oder messbare Auswirkungen auf die Umwelt hat, hat die zuständige Behörde sicherzustellen, dass die Konzentration der betreffenden Schadstoffe im betreffenden Aufnahmemilieu überwacht wird.
+
+(2) Gewährt die zuständige Behörde eine Abweichung nach § 57h Absatz 2 oder Absatz 3 oder § 57m, hat der Betreiber eine Bewertung der Auswirkungen der Ausnahme auf die Konzentration der betreffenden Schadstoffe im Aufnahmemilieu vorzunehmen. Steht auf Grundlage dieser Bewertung fest, dass die Abweichung zu einer relevanten Änderung des Immissionsbeitrags der Anlage führt und diese Änderung des Immissionsbeitrags der Anlage quantifizierbare oder messbare Auswirkungen auf die Umwelt haben wird, hat die zuständige Behörde sicherzustellen, dass die Konzentration der betreffenden Schadstoffe im betreffenden Aufnahmemilieu überwacht wird.
+
+(3) Für die Überwachung nach den Absätzen 1 und 2 soll auf Ergebnisse der Überwachung nach den §§ 57g bis 57o oder auf sonstige vorliegende Daten des Unternehmers oder der zuständigen Behörde zurückgegriffen werden. Soweit dies für eine angemessene Überwachung erforderlich ist, kann die zuständige Behörde anordnen, dass der Betreiber Ermittlungen durchführen lässt.
+
+### § 57p — Abweichungen im Fall einer Krise
+
+(1) Die zuständige Behörde kann auf Antrag des Unternehmers bei Vorhaben nach § 57f in Abweichung von den in BVT-Schlussfolgerungen festgelegten Emissionswerten, Emissionsgrenzwerten und Umweltleistungsgrenzwerten weniger strenge Emissionsbegrenzungen und Umweltleistungsbegrenzungen festlegen, wenn außergewöhnliche Umstände, die sich der Kontrolle des Unternehmers und der staatlichen Institutionen entziehen, zu Folgendem führen:
+
+1. einer schwerwiegenden Störung der Energieversorgung, wenn ein überwiegendes öffentliches Interesse an der Sicherheit der Energieversorgung besteht,
+
+2. einem Mangel an Ressourcen, Materialien oder Ausrüstung, die der Unternehmer für die Ausübung von Tätigkeiten im öffentlichen Interesse unter Einhaltung der geltenden Emissionsgrenzwerte oder Umweltleistungsgrenzwerte benötigt, oder
+
+3. einem Mangel an wesentlichen Ressourcen, Materialien oder Ausrüstung, wenn die Produktionsleistung des Vorhabens einen solchen Mangel aus Gründen der öffentlichen Gesundheit oder der öffentlichen Sicherheit oder aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses ausgleicht.
+
+Schädliche Umwelteinwirkungen dürfen nicht hervorgerufen werden. Es sind vorrangig andere Maßnahmen zur Krisenbewältigung zu nutzen, die zu einer geringeren Umweltverschmutzung führen.
+
+(2) Die Abweichung darf nur für einen Zeitraum von bis zu drei Monaten zugelassen werden. Wenn die Gründe für die Zulassung der Abweichung fortbestehen, kann die Zulassung der Abweichung um höchstens drei weitere Monate verlängert werden. Sobald die Bedingungen in Bezug auf die Energieversorgung oder Versorgung mit Ressourcen, Materialen oder Ausrüstung wiederhergestellt sind oder wenn es eine Alternative bei der Energieversorgung oder zu den Ressourcen, Materialien oder Ausrüstungen gibt, ist die Zulassung der Abweichung aufzuheben.
+
+(3) Über die Zulassung der Abweichung nach Absatz 1 hinaus bedarf es weder einer Änderungsgenehmigung noch einer Anzeige.
+
+(4) Die Zulassung der Abweichung hat schriftlich zu erfolgen, sie ist zu begründen und dem Antragsteller zuzustellen. Die zuständige Behörde hat den Bescheid über die Zulassung der Abweichung über das Internet zugänglich zu machen. § 57f Absatz 6 ist entsprechend anzuwenden.
+
+(5) Die zuständige Behörde stellt sicher, dass die Emissionen, die sich aus der Zulassung der Abweichung ergeben, durch den Betreiber überwacht werden.
+
+(6) § 31a Absatz 2 des Bundes-Immissionsschutzgesetzes ist entsprechend anzuwenden.
 
 ## Drittes Kapitel: Verantwortliche Personen
 
@@ -835,8 +1401,7 @@ Absatz 1 Satz 3 ist anzuwenden.
 
 (2) Verantwortliche Personen im Sinne des § 58 Abs. 1 Nr. 2 sind in einer für die planmäßige und sichere Führung des Betriebes erforderlichen Anzahl zu bestellen. Die Aufgaben und Befugnisse der verantwortlichen Personen sind eindeutig und lückenlos festzusetzen sowie so aufeinander abzustimmen, daß eine geordnete Zusammenarbeit gewährleistet ist.
 
-### § 60 — Form der Bestellung und Abberufung verantwortlicher Personen,
-Namhaftmachung
+### § 60 — Form der Bestellung und Abberufung verantwortlicher Personen, Namhaftmachung
 
 (1) Die Bestellung und Abberufung verantwortlicher Personen sind schriftlich zu erklären. In Fällen, die nach § 57 Abs. 1 Satz 1 und Absatz 2 eine Abweichung von einem zugelassenen Betriebsplan rechtfertigen, kann die Erklärung auch mündlich erfolgen; sie ist unverzüglich schriftlich zu bestätigen. In der Bestellung sind die Aufgaben und Befugnisse genau zu beschreiben; die Befugnisse müssen den Aufgaben entsprechen.
 
@@ -846,7 +1411,11 @@ Namhaftmachung
 
 (1) Der Unternehmer ist für die ordnungsgemäße Leitung des Betriebes verantwortlich; ihm obliegt die Sicherheit und Ordnung im Betrieb. Er ist verpflichtet,
 
-1. für die ordnungsgemäße Errichtung des Betriebes und den ordnungsgemäßen Betriebsablauf zu sorgen, insbesonderea)unter Beachtung der allgemein anerkannten sicherheitstechnischen, arbeitsmedizinischen und arbeitshygienischen Regeln sowie der sonstigen gesicherten arbeitswissenschaftlichen Erkenntnisse die erforderlichen Maßnahmen und Vorkehrungen zu treffen, um Beschäftigte und Dritte vor Gefahren für Leben, Gesundheit und Sachgüter zu schützen, soweit die Eigenart des Betriebes dies zuläßt, b)durch innerbetriebliche Anordnungen sicherzustellen, daß die verantwortlichen Personen ihre Aufgaben erfüllen und ihre Befugnisse wahrnehmen können, unter Beachtung der allgemein anerkannten sicherheitstechnischen, arbeitsmedizinischen und arbeitshygienischen Regeln sowie der sonstigen gesicherten arbeitswissenschaftlichen Erkenntnisse die erforderlichen Maßnahmen und Vorkehrungen zu treffen, um Beschäftigte und Dritte vor Gefahren für Leben, Gesundheit und Sachgüter zu schützen, soweit die Eigenart des Betriebes dies zuläßt, durch innerbetriebliche Anordnungen sicherzustellen, daß die verantwortlichen Personen ihre Aufgaben erfüllen und ihre Befugnisse wahrnehmen können,
+1. für die ordnungsgemäße Errichtung des Betriebes und den ordnungsgemäßen Betriebsablauf zu sorgen, insbesondere
+
+a) unter Beachtung der allgemein anerkannten sicherheitstechnischen, arbeitsmedizinischen und arbeitshygienischen Regeln sowie der sonstigen gesicherten arbeitswissenschaftlichen Erkenntnisse die erforderlichen Maßnahmen und Vorkehrungen zu treffen, um Beschäftigte und Dritte vor Gefahren für Leben, Gesundheit und Sachgüter zu schützen, soweit die Eigenart des Betriebes dies zuläßt,
+
+b) durch innerbetriebliche Anordnungen sicherzustellen, daß die verantwortlichen Personen ihre Aufgaben erfüllen und ihre Befugnisse wahrnehmen können,
 
 2. bei Zuständen oder Ereignissen im Betrieb, die eine unmittelbare Gefahr für Leben oder Gesundheit Beschäftigter oder Dritter herbeizuführen geeignet sind oder herbeigeführt haben, die zur Abwehr der Gefahr oder zur Rettung von Verunglückten geeigneten Maßnahmen zu treffen,
 
@@ -862,8 +1431,9 @@ Der Unternehmer kann
 
 2. die sich aus § 57 Abs. 1 und 2 sowie aus dieser Vorschrift ergebenden Befugnisse
 
-## Viertes Kapitel: Sonstige Bestimmungen für den
-Betrieb
+auf verantwortliche Personen übertragen. Die Pflichten des Unternehmers nach § 61 Abs. 1 Satz 1 zweiter Halbsatz und Satz 2 bleiben bestehen, auch wenn verantwortliche Personen bestellt worden sind.
+
+## Viertes Kapitel: Sonstige Bestimmungen für den Betrieb
 
 ### § 63 — Rißwerk
 
@@ -874,6 +1444,8 @@ Betrieb
 1. das Grubenbild und
 
 2. sonstige Unterlagen wie Risse, Karten und Pläne.
+
+Inhalt und Form des Rißwerkes sowie die nach Art des Betriebes erforderlichen Unterlagen im Sinne des Satzes 1 Nr. 2 ergeben sich aus einer Rechtsverordnung nach § 67.
 
 (3) Ein Stück des Rißwerkes ist der zuständigen Behörde einzureichen, das andere an einem geeigneten Ort im Betrieb oder in dessen Nähe aufzubewahren. Mit Zustimmung der zuständigen Behörde kann von der Einreichung der in Absatz 2 Satz 1 Nr. 2 genannten Unterlagen abgesehen werden.
 
@@ -887,8 +1459,7 @@ Betrieb
 
 (3) Die Länder können Vorschriften über die Voraussetzungen erlassen, unter denen eine Person als Markscheider tätig werden kann.
 
-## Vierter Teil: Ermächtigungen zum Erlaß von
-Bergverordnungen
+## Vierter Teil: Ermächtigungen zum Erlaß von Bergverordnungen
 
 ### § 65 — Anzeige, Genehmigung, allgemeine Zulassung, Prüfung
 
@@ -904,21 +1475,41 @@ Zum Schutze der in § 55 Abs. 1 Satz 1 Nr. 3 und 4 bezeichneten Rechtsgüter und
 
 5. daß Genehmigungen und allgemeine Zulassungen im Sinne der Nummern 2 und 3 von bestimmten persönlichen und sachlichen Voraussetzungen abhängig zu machen sind,
 
-6. daß die Anerkennung einer Person oder Stelle als Sachverständiger im Sinne der Nummern 3 und 4 von bestimmten persönlichen und sachlichen Voraussetzungen abhängig zu machen, insbesondere welche Anforderungen an die Ausbildung, die beruflichen Kenntnisse und Fähigkeiten, an Zuverlässigkeit und Unparteilichkeit zu stellen sind und welche Voraussetzungen im Hinblick auf die technische Ausstattung und auf die Zusammenarbeit verschiedener Sachverständiger oder Stellen erfüllt werden müssen. Zur Durchführung von Rechtsakten des Rats oder der Kommission der Europäischen Gemeinschaften können durch Rechtsverordnung (Bergverordnung) für Einrichtungen und Stoffe über Satz 1 hinaus und auch zum Schutz anderer als der dort genannten Rechtsgüter sicherheitstechnische Beschaffenheitsanforderungen und sonstige Voraussetzungen des Inverkehrbringens und der bestimmungsgemäßen Verwendung, insbesondere Prüfungen, Produktionsüberwachung, Bescheinigungen, Kennzeichnung, Aufbewahrungs- und Mitteilungspflichten, sowie behördliche Maßnahmen geregelt werden.
+6. daß die Anerkennung einer Person oder Stelle als Sachverständiger im Sinne der Nummern 3 und 4 von bestimmten persönlichen und sachlichen Voraussetzungen abhängig zu machen, insbesondere welche Anforderungen an die Ausbildung, die beruflichen Kenntnisse und Fähigkeiten, an Zuverlässigkeit und Unparteilichkeit zu stellen sind und welche Voraussetzungen im Hinblick auf die technische Ausstattung und auf die Zusammenarbeit verschiedener Sachverständiger oder Stellen erfüllt werden müssen. Zur Durchführung von Rechtsakten der Europäischen Gemeinschaften oder der Europäischen Union können durch Rechtsverordnung (Bergverordnung) für Einrichtungen und Stoffe über Satz 1 hinaus und auch zum Schutz anderer als der dort genannten Rechtsgüter sicherheitstechnische Beschaffenheitsanforderungen und sonstige Voraussetzungen des Inverkehrbringens und der bestimmungsgemäßen Verwendung, insbesondere Prüfungen, Produktionsüberwachung, Bescheinigungen, Kennzeichnung, Aufbewahrungs- und Mitteilungspflichten, sowie behördliche Maßnahmen geregelt werden.
 
 ### § 66 — Schutzmaßnahmen, Wiedernutzbarmachung, Fachkunde
 
 Zum Schutze der Beschäftigten und Dritter vor Gefahren im Betrieb und zur Wahrung der in § 55 Abs. 1 Satz 1 Nr. 2 bis 13 und Absatz 2 bezeichneten Rechtsgüter und Belange kann durch Rechtsverordnung (Bergverordnung) bestimmt werden,
 
-1. daß Einrichtungen der in § 2 Abs. 1 Nr. 3 genannten Art hinsichtlicha)der Wahl des Standortes undb)der Errichtung, Ausstattung, Unterhaltung und des Betriebes der Wahl des Standortes und der Errichtung, Ausstattung, Unterhaltung und des Betriebes bestimmten Anforderungen genügen müssen,
+1. daß Einrichtungen der in § 2 Abs. 1 Nr. 3 genannten Art hinsichtlich
+
+a) der Wahl des Standortes und
+
+b) der Errichtung, Ausstattung, Unterhaltung und des Betriebes
+
+bestimmten Anforderungen genügen müssen,
 
 2. welche Anforderungen an Aufsuchungs-, Gewinnungs- und Aufbereitungsverfahren zu stellen sind,
 
 3. daß und welche Sicherheitszonen im Bereich des Festlandsockels und der Küstengewässer um Betriebe zu errichten, wie sie anzulegen, einzurichten und zu kennzeichnen sind,
 
-4. daßa)die Beschäftigung bestimmter Personengruppen mit bestimmten Arbeiten nicht oder nur unter Einschränkungen zulässig ist,b)die Beschäftigung an bestimmten Betriebspunkten unter Tage eine bestimmte Höchstdauer nicht überschreiten darf,c)ein arbeitsmedizinischer Dienst einzurichten ist und welche Aufgaben er wahrzunehmen hat,d)die Beschäftigung von Personen mit Arbeiten unter oder über Tage nur nach Maßgabe einer Bescheinigung eines mit den Arbeitsbedingungen im Bergbau vertrauten Arztes erfolgen darf, daß, in welchem Umfange und in welchen Zeitabständen Nachuntersuchungen bei diesen Personen und bei einer Änderung der Tätigkeit von Beschäftigten durchzuführen sind und daß für die Aufzeichnung der Untersuchungsbefunde und Bescheinigungen bestimmte Vordrucke zu verwenden sind,e)Aufwendungen für die ärztlichen Untersuchungen nach Buchstabe d, soweit sie nicht von Sozialversicherungsträgern übernommen werden, von dem Unternehmer zu tragen sind, in dessen Betrieb die untersuchte Person beschäftigt werden soll oder beschäftigt ist, die Beschäftigung bestimmter Personengruppen mit bestimmten Arbeiten nicht oder nur unter Einschränkungen zulässig ist, die Beschäftigung an bestimmten Betriebspunkten unter Tage eine bestimmte Höchstdauer nicht überschreiten darf, ein arbeitsmedizinischer Dienst einzurichten ist und welche Aufgaben er wahrzunehmen hat, die Beschäftigung von Personen mit Arbeiten unter oder über Tage nur nach Maßgabe einer Bescheinigung eines mit den Arbeitsbedingungen im Bergbau vertrauten Arztes erfolgen darf, daß, in welchem Umfange und in welchen Zeitabständen Nachuntersuchungen bei diesen Personen und bei einer Änderung der Tätigkeit von Beschäftigten durchzuführen sind und daß für die Aufzeichnung der Untersuchungsbefunde und Bescheinigungen bestimmte Vordrucke zu verwenden sind, Aufwendungen für die ärztlichen Untersuchungen nach Buchstabe d, soweit sie nicht von Sozialversicherungsträgern übernommen werden, von dem Unternehmer zu tragen sind, in dessen Betrieb die untersuchte Person beschäftigt werden soll oder beschäftigt ist,
+4. daß
 
-5. welche Maßnahmen verantwortliche Personen in Erfüllung der sich aus § 61 ergebenden Pflichten zu treffen haben, insbesonderea)welche Vorsorge- und Überwachungsmaßnahmen im Hinblick auf die Regelung eines den zugelassenen Betriebsplänen entsprechenden Arbeitsablaufs zu treffen sind,b)daß die Beschäftigten vor Beginn der Beschäftigung über die Unfall- und Gesundheitsgefahren, denen sie bei der Beschäftigung ausgesetzt sind, sowie über die Schutzeinrichtungen und Maßnahmen zur Abwendung dieser Gefahren zu belehren und in welchen Zeitabständen die Belehrungen zu wiederholen sind, welche Vorsorge- und Überwachungsmaßnahmen im Hinblick auf die Regelung eines den zugelassenen Betriebsplänen entsprechenden Arbeitsablaufs zu treffen sind, daß die Beschäftigten vor Beginn der Beschäftigung über die Unfall- und Gesundheitsgefahren, denen sie bei der Beschäftigung ausgesetzt sind, sowie über die Schutzeinrichtungen und Maßnahmen zur Abwendung dieser Gefahren zu belehren und in welchen Zeitabständen die Belehrungen zu wiederholen sind,
+a) die Beschäftigung bestimmter Personengruppen mit bestimmten Arbeiten nicht oder nur unter Einschränkungen zulässig ist,
+
+b) die Beschäftigung an bestimmten Betriebspunkten unter Tage eine bestimmte Höchstdauer nicht überschreiten darf,
+
+c) ein arbeitsmedizinischer Dienst einzurichten ist und welche Aufgaben er wahrzunehmen hat,
+
+d) die Beschäftigung von Personen mit Arbeiten unter oder über Tage nur nach Maßgabe einer Bescheinigung eines mit den Arbeitsbedingungen im Bergbau vertrauten Arztes erfolgen darf, daß, in welchem Umfange und in welchen Zeitabständen Nachuntersuchungen bei diesen Personen und bei einer Änderung der Tätigkeit von Beschäftigten durchzuführen sind und daß für die Aufzeichnung der Untersuchungsbefunde und Bescheinigungen bestimmte Vordrucke zu verwenden sind,
+
+e) Aufwendungen für die ärztlichen Untersuchungen nach Buchstabe d, soweit sie nicht von Sozialversicherungsträgern übernommen werden, von dem Unternehmer zu tragen sind, in dessen Betrieb die untersuchte Person beschäftigt werden soll oder beschäftigt ist,
+
+5. welche Maßnahmen verantwortliche Personen in Erfüllung der sich aus § 61 ergebenden Pflichten zu treffen haben, insbesondere
+
+a) welche Vorsorge- und Überwachungsmaßnahmen im Hinblick auf die Regelung eines den zugelassenen Betriebsplänen entsprechenden Arbeitsablaufs zu treffen sind,
+
+b) daß die Beschäftigten vor Beginn der Beschäftigung über die Unfall- und Gesundheitsgefahren, denen sie bei der Beschäftigung ausgesetzt sind, sowie über die Schutzeinrichtungen und Maßnahmen zur Abwendung dieser Gefahren zu belehren und in welchen Zeitabständen die Belehrungen zu wiederholen sind,
 
 6. daß ein sicherheitstechnischer Dienst einzurichten ist und welche sonstigen Vorsorge- und Überwachungsmaßnahmen zum Schutz der Beschäftigten und Dritter im Betrieb zu treffen sind und wie sich diese Personen im Betrieb zur Vermeidung von Gefahren zu verhalten haben,
 
@@ -928,9 +1519,21 @@ Zum Schutze der Beschäftigten und Dritter vor Gefahren im Betrieb und zur Wahru
 
 9. welche fachlichen Anforderungen an die technischen und rechtlichen Kenntnisse (Fachkunde) bestimmter verantwortlicher Personen nach der Art der ihnen zu übertragenden Aufgaben und Befugnisse unter Berücksichtigung des jeweiligen Standes der Technik gestellt werden müssen, welche Nachweise hierüber zu erbringen sind und auf welche Weise die zuständige Behörde das Vorliegen der erforderlichen Fachkunde zu prüfen hat,
 
-10. daßa)die Verantwortung für die Erfüllung bestimmter Pflichten auch anderen als den in § 58 Abs. 1 bezeichneten Personen übertragen werden kann,b)mit der Durchführung bestimmter gefährlicher Arbeiten oder mit besonderer Verantwortung verbundener Tätigkeiten nur Personen betraut werden dürfen, die Verantwortung für die Erfüllung bestimmter Pflichten auch anderen als den in § 58 Abs. 1 bezeichneten Personen übertragen werden kann, mit der Durchführung bestimmter gefährlicher Arbeiten oder mit besonderer Verantwortung verbundener Tätigkeiten nur Personen betraut werden dürfen, die den hierfür in der Bergverordnung festgesetzten persönlichen und fachlichen Anforderungen genügen, welche Nachweise hierüber zu erbringen sind und auf welche Weise die zuständige Behörde das Vorliegen der festgesetzten Anforderungen zu prüfen hat,
+10. daß
+
+a) die Verantwortung für die Erfüllung bestimmter Pflichten auch anderen als den in § 58 Abs. 1 bezeichneten Personen übertragen werden kann,
+
+b) mit der Durchführung bestimmter gefährlicher Arbeiten oder mit besonderer Verantwortung verbundener Tätigkeiten nur Personen betraut werden dürfen,
+
+die den hierfür in der Bergverordnung festgesetzten persönlichen und fachlichen Anforderungen genügen, welche Nachweise hierüber zu erbringen sind und auf welche Weise die zuständige Behörde das Vorliegen der festgesetzten Anforderungen zu prüfen hat,
 
 11. unter welchen Voraussetzungen und in welcher Weise die aus Anzeigen nach § 74 gewonnenen Erkenntnisse, ausgenommen Einzelangaben über persönliche und sachliche Verhältnisse, zum Zwecke der Verbesserung der Sicherheit und Unfallverhütung durch in der Bergverordnung zu bezeichnende Stellen veröffentlicht werden dürfen.
+
+Die Regelung über Sicherheitszonen (Satz 1 Nr. 3) läßt § 27 des Bundeswasserstraßengesetzes vom 2. April 1968 (BGBl. II S. 173), zuletzt geändert durch Artikel 5 des Gesetzes vom 10. Mai 1978 (BGBl. I S. 613), und § 9 des Gesetzes über die Aufgaben des Bundes auf dem Gebiet der Seeschiffahrt vom 24. Mai 1965 (BGBl. II S. 833) in der Fassung der Bekanntmachung vom 30. Juni 1977 (BGBl. I S. 1314), geändert durch Artikel 1 des Gesetzes vom 10. Mai 1978 (BGBl. I S. 613), unberührt. Rechtsverordnungen (Bergverordnungen) können gemäß Satz 1 auch erlassen werden, soweit dies zur Durchführung von Rechtsakten der Europäischen Gemeinschaften oder der Europäischen Union oder von Beschlüssen internationaler Organisationen oder von zwischenstaatlichen Vereinbarungen, die Gegenstände dieses Gesetzes betreffen, erforderlich ist; durch solche Rechtsverordnungen können auch anderen Personen als Unternehmern und Beschäftigten Pflichten auferlegt werden. Rechtsverordnungen zur Durchführung von Rechtsakten im Sinne des Satzes 3 (Bergverordnungen) können auch festlegen:
+
+1. die Art und den Umfang einer Deckungsvorsorge für Haftungsverbindlichkeiten, die infolge bergbaulicher Tätigkeiten entstehen können, sowie Anforderungen an den Nachweis der Deckungsvorsorge und
+
+2. die Art und den Umfang der technischen und finanziellen Leistungsfähigkeit, die erforderlich ist, um Vermeidungs-, Schadensbegrenzungs-, Notfalleinsatz- und Sanierungsmaßnahmen durchzuführen, sowie Anforderungen an den Nachweis der technischen und finanziellen Leistungsfähigkeit.
 
 ### § 67 — Technische und statistische Unterlagen, Markscheidewesen
 
@@ -962,7 +1565,7 @@ Soweit es zur Durchführung der Bergaufsicht, der Vorschriften über Erteilung, 
 
 2. soweit sie Tätigkeiten im Sinne des § 2 im Bereich des Festlandsockels betreffen und
 
-3. soweit für gleichartige Verhältnisse der Schutz der in den §§ 65 bis 67 bezeichneten Rechtsgüter und Belange durch Bergverordnungen nach Absatz 1 nicht gleichwertig sichergestellt wird oder soweit Rechtsakte des Rates oder der Kommission der Europäischen Gemeinschaften oder Beschlüsse internationaler Organisationen oder zwischenstaatliche Vereinbarungen, die Gegenstände dieses Gesetzes betreffen, durchgeführt werden.
+3. soweit für gleichartige Verhältnisse der Schutz der in den §§ 65 bis 67 bezeichneten Rechtsgüter und Belange durch Bergverordnungen nach Absatz 1 nicht gleichwertig sichergestellt wird oder soweit Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union oder Beschlüsse internationaler Organisationen oder zwischenstaatliche Vereinbarungen, die Gegenstände dieses Gesetzes betreffen, durchgeführt werden.
 
 (3) Bergverordnungen nach Absatz 2 ergehen mit Zustimmung des Bundesrates und
 
@@ -973,6 +1576,10 @@ Soweit es zur Durchführung der Bergaufsicht, der Vorschriften über Erteilung, 
 3. Bergverordnungen auf Grund des § 66 Satz 1 Nr. 3 sowie alle anderen Bergverordnungen, soweit sie Tätigkeiten im Sinne des § 2 Abs. 1 im Bereich des Festlandsockels und der Küstengewässer betreffen, im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur.
 
 (4) In den Bergverordnungen kann wegen technischer Anforderungen auf Bekanntmachungen sachverständiger Stellen unter Angabe der Fundstelle verwiesen werden.
+
+### § 68a — Vorgaben für nach § 57f Absatz 1 Nummer 6 erforderliche Umweltmanagementsysteme; Verordnungsermächtigung
+
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, welche Anforderungen das nach § 57f Absatz 1 Satz 1 Nummer 6 einzurichtende und für die Dauer der Zulassung zu betreibende Umweltmanagementsystem nach Artikel 14a der Richtlinie 2010/75/EU zu erfüllen hat, insbesondere, dass das Umweltmanagementsystem Ziele und Maßnahmen zur Ausweitung der Nutzung und Erzeugung erneuerbarer Energien, soweit technisch möglich und wirtschaftlich zumutbar, beinhalten muss. Darüber hinaus kann in der Rechtsverordnung nach Satz 1 geregelt werden, welche Veröffentlichungspflichten, Berichts- und Vorlagepflichten, Datenerhebungs- und Messverpflichtungen, Konformitätsbewertungen und Nachweispflichten der Unternehmer im Zusammenhang mit dem Umweltmanagementsystem zu erfüllen hat.
 
 ## Fünfter Teil: Bergaufsicht
 
@@ -1020,6 +1627,8 @@ Soweit es zur Durchführung der Bergaufsicht, der Vorschriften über Erteilung, 
 
 2. Tatsachen die Annahme rechtfertigen, daß die Person die erforderliche Fachkunde oder körperliche Eignung nicht besitzt.
 
+Kommt der Unternehmer einer Anordnung nach Satz 1 nicht nach, so kann die zuständige Behörde die Fortführung des Betriebes bis zur Befolgung der Anordnung untersagen.
+
 (2) Liegen Tatsachen vor, die die Annahme rechtfertigen, daß der Unternehmer die zur Gewährleistung von Sicherheit und Ordnung im Betrieb erforderliche Zuverlässigkeit oder Fachkunde nicht besitzt, so kann die zuständige Behörde die Fortführung des Betriebes bis zur Bestellung einer mit der Gesamtleitung beauftragten verantwortlichen Person untersagen und, wenn der Unternehmer der Untersagung nicht nachkommt, verhindern. Dies gilt entsprechend, wenn bei juristischen Personen und Personenhandelsgesellschaften die Voraussetzungen des Satzes 1 bei einer der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Person vorliegen.
 
 ### § 74 — Hilfeleistung, Anzeigepflicht
@@ -1034,10 +1643,11 @@ Soweit es zur Durchführung der Bergaufsicht, der Vorschriften über Erteilung, 
 
 2. Betriebsereignisse, deren Kenntnis für die Verhütung oder Beseitigung von Gefahren für Leben und Gesundheit der Beschäftigten oder Dritter oder für den Betrieb von besonderer Bedeutung ist,
 
+unverzüglich anzuzeigen. Bei Vorhaben nach § 57f Absatz 1 ist § 52a Absatz 8 des Bundes-Immissionsschutzgesetzes entsprechend anzuwenden.
+
 ## Sechster Teil: Berechtsamsbuch, Berechtsamskarte
 
-### § 75 — Anlegung und Führung des Berechtsamsbuchs und der
-Berechtsamskarte
+### § 75 — Anlegung und Führung des Berechtsamsbuchs und der Berechtsamskarte
 
 (1) Bei der zuständigen Behörde werden ein Berechtsamsbuch und eine Berechtsamskarte angelegt und geführt.
 
@@ -1077,8 +1687,9 @@ Berechtsamskarte
 
 5. Bodenschatz, auf den sich die Bergbauberechtigung bezieht.
 
-## Erster Abschnitt: Zulässigkeit und
-Voraussetzungen der Grundabtretung
+§ 3 Absatz 2 des Umweltinformationsgesetzes ist entsprechend anzuwenden. Die zuständige Behörde kann die in Satz 1 genannten Angaben öffentlich einsehbar machen. Die Einsicht in weitere Angaben nach Absatz 1, die Anforderung von Auszügen nach Absatz 2 und die Gestattung der Einsicht oder die Veröffentlichung von Angaben auf Grund der Zustimmung des betroffenen Unternehmers oder auf Grund anderer Vorschriften bleiben unberührt.
+
+## Erster Abschnitt: Zulässigkeit und Voraussetzungen der Grundabtretung
 
 ### § 77 — Zweck der Grundabtretung
 
@@ -1096,13 +1707,21 @@ Durch Grundabtretung können
 
 2. persönliche Rechte, die zum Erwerb, zum Besitz oder zur Nutzung von Grundstücken berechtigen oder deren Benutzung beschränken,
 
+entzogen, übertragen, geändert, mit einem dinglichen Recht belastet oder sonst beschränkt werden.
+
 ### § 79 — Voraussetzungen für die Zulässigkeit der Grundabtretung
 
 (1) Die Grundabtretung ist im einzelnen Falle zulässig, wenn sie dem Wohle der Allgemeinheit dient, insbesondere die Versorgung des Marktes mit Rohstoffen, die Erhaltung der Arbeitsplätze im Bergbau, der Bestand oder die Verbesserung der Wirtschaftsstruktur oder der sinnvolle und planmäßige Abbau der Lagerstätte gesichert werden sollen, und der Grundabtretungszweck unter Beachtung der Standortgebundenheit des Gewinnungsbetriebes auf andere zumutbare Weise nicht erreicht werden kann.
 
 (2) Die Grundabtretung setzt voraus, daß der Grundabtretungsbegünstigte
 
-1. sich ernsthafta)um den freihändigen Erwerb des Grundstücks zu angemessenen Bedingungen, insbesondere, soweit ihm dies möglich und zumutbar ist, unter Angebot geeigneter anderer Grundstücke aus dem eigenen Vermögen, oder b)um die Vereinbarung eines für die Durchführung des Vorhabens ausreichenden Nutzungsverhältnisses zu angemessenen Bedingungen um den freihändigen Erwerb des Grundstücks zu angemessenen Bedingungen, insbesondere, soweit ihm dies möglich und zumutbar ist, unter Angebot geeigneter anderer Grundstücke aus dem eigenen Vermögen, oder um die Vereinbarung eines für die Durchführung des Vorhabens ausreichenden Nutzungsverhältnisses zu angemessenen Bedingungen vergeblich bemüht hat und
+1. sich ernsthaft
+
+a) um den freihändigen Erwerb des Grundstücks zu angemessenen Bedingungen, insbesondere, soweit ihm dies möglich und zumutbar ist, unter Angebot geeigneter anderer Grundstücke aus dem eigenen Vermögen, oder
+
+b) um die Vereinbarung eines für die Durchführung des Vorhabens ausreichenden Nutzungsverhältnisses zu angemessenen Bedingungen
+
+vergeblich bemüht hat und
 
 2. glaubhaft macht, daß das Grundstück innerhalb angemessener Frist zu dem vorgesehenen Zweck verwendet werden wird.
 
@@ -1127,6 +1746,8 @@ Durch Grundabtretung können
 2. im Zeitpunkt der Grundabtretung damit zu rechnen ist, daß die Grundstücke auf Grund behördlich angeordneter Maßnahmen zur Wiedernutzbarmachung der Oberfläche eine Wertsteigerung erfahren werden oder
 
 3. der Eigentümer die Entziehung des Eigentums nach § 82 verlangt.
+
+Reicht in den in Satz 1 Nr. 1 genannten Fällen die Belastung des Eigentums an Grundstücken mit einem dinglichen Nutzungsrecht zur Verwirklichung des Grundabtretungszweckes aus, so ist die Grundabtretung hierauf zu beschränken. In den Fällen des Satzes 1 Nr. 2 ist die Entziehung des Eigentums nicht zulässig, wenn der Eigentümer sich verpflichtet, nach Beendigung der Benutzung des Grundstücks die durch die Maßnahme zur Wiedernutzbarmachung der Oberfläche eingetretene Werterhöhung in Geld auszugleichen.
 
 (3) Der Grundabtretungsbegünstigte ist, soweit nicht die Entziehung des Eigentums an einem Grundstück oder einer in § 82 Abs. 5 bezeichneten Sache Gegenstand der Grundabtretung ist, verpflichtet, nach Beendigung der Benutzung der abgetretenen Sachen zu dem vorgesehenen Zweck oder, wenn das Grundstück danach einem Zweck zugeführt wird, der eine Grundabtretung rechtfertigen würde, nach Beendigung der Benutzung zu diesem Zweck,
 
@@ -1224,8 +1845,7 @@ Wird das Eigentum an einem Grundstück entzogen und haftet bei einem Grundpfandr
 
 (4) Lassen sich im Zeitpunkt der Entscheidung über die Grundabtretung Vermögensnachteile nicht abschätzen, so kann die zuständige Behörde auf Antrag des Entschädigungsberechtigten anordnen, daß der Entschädigungspflichtige Sicherheit zu leisten hat. Über die Freigabe einer Sicherheit entscheidet die zuständige Behörde.
 
-### § 90 — Wertänderungen, Veränderungen, Begründung neuer
-Rechtsverhältnisse
+### § 90 — Wertänderungen, Veränderungen, Begründung neuer Rechtsverhältnisse
 
 (1) Bei der Festsetzung der Entschädigung bleiben folgende Wertänderungen unberücksichtigt:
 
@@ -1245,8 +1865,7 @@ Rechtsverhältnisse
 
 (5) Ist eine Veränderung an dem Gegenstand der Grundabtretung, die nach Einleitung des Grundabtretungsverfahrens ohne Zustimmung der zuständigen Behörde vorgenommen wird, für dessen neuen Verwendungszweck nachteilig und war dieser Umstand dem Grundabtretungspflichtigen, der die Veränderung vorgenommen hat, bekannt, so kann die zuständige Behörde auf Antrag des Grundabtretungsbegünstigten die Wiederherstellung des früheren Zustandes anordnen.
 
-## Dritter Abschnitt: Vorabentscheidung,
-Ausführung und Rückgängigmachen der Grundabtretung
+## Dritter Abschnitt: Vorabentscheidung, Ausführung und Rückgängigmachen der Grundabtretung
 
 ### § 91 — Vorabentscheidung
 
@@ -1260,6 +1879,8 @@ Auf Antrag des Grundabtretungsbegünstigten, des Grundabtretungspflichtigen oder
 
 2. bei Festsetzung einer Entschädigung in wiederkehrenden Leistungen die erste Rate gezahlt oder zulässigerweise unter Verzicht auf das Recht der Rücknahme hinterlegt und für weitere drei Raten angemessene Sicherheit geleistet hat.
 
+Satz 1 gilt entsprechend, wenn die Entscheidung nach § 91 unanfechtbar geworden ist; in diesem Fall kann die zuständige Behörde auf Antrag des Entschädigungsberechtigten die Ausführung der Grundabtretung davon abhängig machen, daß der Grundabtretungsbegünstigte zusätzlich für einen angemessenen Betrag Sicherheit leistet. Einer unanfechtbaren Entscheidung über einen Antrag nach § 77 steht eine Einigung der Beteiligten im Verfahren gleich, wenn die Einigung durch eine Niederschrift von der zuständigen Behörde beurkundet worden ist. Mit Beginn des von der zuständigen Behörde festzusetzenden Tages wird der bisherige Rechtszustand durch den in der Entscheidung über die Grundabtretung geregelten Rechtszustand ersetzt.
+
 (2) Wird die Entscheidung über die Grundabtretung nur wegen der Höhe der Entschädigung von einem oder mehreren Entschädigungsberechtigten angefochten, so kann die zuständige Behörde auf Antrag des Grundabtretungsbegünstigten die vorzeitige Ausführung der Grundabtretung anordnen, wenn eine von ihr zur Sicherung der Ansprüche der Anfechtenden für erforderlich erachtete Sicherheit geleistet ist und im übrigen die Voraussetzungen nach Absatz 1 vorliegen. Über die Freigabe einer gestellten Sicherheit entscheidet die zuständige Behörde.
 
 (3) Ist die Ausführung der Grundabtretung zulässig, übersendet die zuständige Behörde dem Grundbuchamt eine beglaubigte Abschrift der Entscheidung über den Antrag nach § 77, der Entscheidung nach § 91 oder der Niederschrift nach Absatz 1 Satz 3 und ersucht es, die Rechtsänderungen in das Grundbuch einzutragen. Mit dem Ersuchen ist dem Grundbuchamt eine beglaubigte Abschrift der Festsetzung nach Absatz 1 Satz 4 und im Fall des Absatzes 2 auch der Anordnung über die vorzeitige Ausführung der Grundabtretung zu übersenden.
@@ -1270,8 +1891,7 @@ Auf Antrag des Grundabtretungsbegünstigten, des Grundabtretungspflichtigen oder
 
 (2) Andere Vorschriften, nach denen die Hinterlegung geboten oder statthaft ist, bleiben unberührt.
 
-### § 94 — Geltendmachung der Rechte an der Hinterlegung,
-Verteilungsverfahren
+### § 94 — Geltendmachung der Rechte an der Hinterlegung, Verteilungsverfahren
 
 (1) Nach Eintritt des neuen Rechtszustandes (§ 92 Abs. 1 Satz 4) kann jeder Beteiligte seine Rechte an der hinterlegten Summe gegen einen Mitbeteiligten, der dieses Recht bestreitet, vor den ordentlichen Gerichten geltend machen oder die Einleitung eines gerichtlichen Verteilungsverfahrens beantragen.
 
@@ -1301,13 +1921,21 @@ Verteilungsverfahren
 
 2. vor Ablauf der Frist eine Gesamtrechtsnachfolge eintritt und der Rechtsnachfolger nachweist, daß er den Grundabtretungszweck innerhalb der festgesetzten Frist nicht erfüllen kann.
 
+Der frühere Grundabtretungspflichtige ist vor der Entscheidung zu hören.
+
 ### § 96 — Aufhebung der Grundabtretung
 
 (1) Auf Antrag des früheren Grundabtretungspflichtigen hat die zuständige Behörde vorbehaltlich des Absatzes 2 die durch die Entscheidung über die Grundabtretung bewirkten Rechtsänderungen mit Wirkung für die Zukunft aufzuheben, soweit
 
-1. der Grundabtretungsbegünstigte oder sein Rechtsnachfolgera)das Grundstück nicht innerhalb der festgesetzten Frist (§ 81 Abs. 1 Satz 2, § 95) zu dem Grundabtretungszweck verwendet oder b)den Grundabtretungszweck vor Ablauf der Frist aufgegeben hat oder das Grundstück nicht innerhalb der festgesetzten Frist (§ 81 Abs. 1 Satz 2, § 95) zu dem Grundabtretungszweck verwendet oder den Grundabtretungszweck vor Ablauf der Frist aufgegeben hat oder
+1. der Grundabtretungsbegünstigte oder sein Rechtsnachfolger
+
+a) das Grundstück nicht innerhalb der festgesetzten Frist (§ 81 Abs. 1 Satz 2, § 95) zu dem Grundabtretungszweck verwendet oder
+
+b) den Grundabtretungszweck vor Ablauf der Frist aufgegeben hat oder
 
 2. der Entschädigungsverpflichtete bei einer Entschädigung in wiederkehrenden Leistungen mit zwei aufeinanderfolgenden Raten in Verzug ist.
+
+Satz 1 Nr. 1 Buchstabe b gilt nur, wenn durch die Grundabtretung das Eigentum an dem Grundstück entzogen worden ist.
 
 (2) In den Fällen des Absatzes 1 Satz 1 Nr. 1 ist die Aufhebung ausgeschlossen, solange das Grundstück einem Zweck zugeführt wird, der eine Grundabtretung rechtfertigen würde.
 
@@ -1335,8 +1963,7 @@ Ist die sofortige Ausführung des die Grundabtretung erfordernden Vorhabens aus 
 
 Auf Antrag des Grundabtretungsbegünstigten, des Besitzers oder des Eigentümers hat die zuständige Behörde den Zustand des Grundstücks vor der Besitzeinweisung festzustellen, soweit er für die Besitzeinweisungs- oder Grundabtretungsentschädigung von Bedeutung ist. Der Zustand des Grundstückes kann auch von Amts wegen festgestellt werden.
 
-### § 100 — Wirksamwerden und Rechtsfolgen der vorzeitigen Besitzeinweisung,
-Sicherheitsleistung
+### § 100 — Wirksamwerden und Rechtsfolgen der vorzeitigen Besitzeinweisung, Sicherheitsleistung
 
 (1) Die Besitzeinweisung wird in dem von der zuständigen Behörde bezeichneten Zeitpunkt wirksam. In diesem Zeitpunkt wird dem Eigentümer des Grundstücks und, wenn ein anderer unmittelbarer Besitzer ist, auch diesem der Besitz entzogen und der Grundabtretungsbegünstigte Besitzer. Der Grundabtretungsbegünstigte darf auf dem Grundstück das im Grundabtretungsantrag bezeichnete Vorhaben ausführen und die dafür erforderlichen Maßnahmen treffen. Ein Recht zur Nutzung des Grundstücks wird durch die Besitzeinweisung insoweit ausgeschlossen, als die Ausübung der Nutzung mit dem Zweck der Besitzeinweisung nicht vereinbar ist.
 
@@ -1356,8 +1983,7 @@ Sicherheitsleistung
 
 (3) Mit dem Zeitpunkt, in dem die Entscheidung über die Aufhebung der vorzeitigen Besitzeinweisung unanfechtbar wird, ist dem Grundabtretungsbegünstigten der Besitz entzogen und der vorherige Besitzer wieder Besitzer.
 
-### § 102 — Entschädigung bei Aufhebung oder Änderung der vorzeitigen
-Besitzeinweisung
+### § 102 — Entschädigung bei Aufhebung oder Änderung der vorzeitigen Besitzeinweisung
 
 (1) Wird die vorzeitige Besitzeinweisung aufgehoben oder die Entscheidung über die Besitzeinweisung geändert, so hat der Grundabtretungsbegünstigte
 
@@ -1365,10 +1991,11 @@ Besitzeinweisung
 
 2. im Falle der Änderung der Entscheidung über die Besitzeinweisung für die in bezug auf die Änderung entstandenen,
 
+durch die Besitzeinweisungsentschädigung nicht abgegoltenen Vermögensnachteile eine Entschädigung in Geld zu leisten. An Stelle der Entschädigung in Geld hat der Grundabtretungsbegünstigte auf Verlangen der von der vorzeitigen Besitzeinweisung Betroffenen den früheren Zustand wiederherzustellen, es sei denn, daß die Wiederherstellung mit unzumutbaren Aufwendungen verbunden ist oder die zuständige Behörde eine vom früheren Zustand abweichende Wiedernutzbarmachung der Oberfläche angeordnet hat.
+
 (2) Kommt eine Einigung nicht zustande, hat die zuständige Behörde auf Antrag die Höhe der Entschädigung festzusetzen und, wenn die Wiederherstellung des früheren Zustandes zulässigerweise verlangt wird, die Verpflichtung hierzu auszusprechen.
 
-## Fünfter Abschnitt: Kosten, Zwangsvollstreckung,
-Verfahren
+## Fünfter Abschnitt: Kosten, Zwangsvollstreckung, Verfahren
 
 ### § 103 — Kosten
 
@@ -1468,8 +2095,7 @@ Werden bauliche Anlagen unter Verstoß gegen § 110 oder § 111 errichtet, erwei
 
 (3) Wenn ausschließlich infolge der Bauwarnung nach Absatz 1 ein Grundstück nicht bebaut oder Art oder Maß der baulichen Nutzung in der sonst zulässigen Weise nicht ausgeschöpft werden können, hat der Unternehmer Ersatz für die Minderung des Verkehrswertes des Grundstücks zu leisten. Ist es dem Eigentümer mit Rücksicht auf die Bauwarnung wirtschaftlich nicht mehr zuzumuten, das Grundstück zu behalten oder es in der bisherigen oder einer anderen zulässigen Art zu nutzen, so kann er vom Unternehmer die Übernahme des Grundstücks verlangen. In diesem Fall hat der Unternehmer den Verkehrswert, den das Grundstück ohne die Bauwarnung hätte, sowie die für die Beschaffung eines Ersatzgrundstücks erforderlichen Aufwendungen zu ersetzen. Ein Anspruch nach Satz 1 besteht insoweit nicht, als Tatsachen die Annahme rechtfertigen, daß die Absicht, eine bauliche Anlage zu errichten, zu erweitern oder wesentlich zu verändern, nur erklärt wird, um einen Wertersatz zu erlangen.
 
-## Erster Unterabschnitt: Allgemeine
-Bestimmungen
+## Erster Unterabschnitt: Allgemeine Bestimmungen
 
 ### § 114 — Bergschaden
 
@@ -1527,15 +2153,27 @@ Hat bei der Entstehung eines Bergschadens eine Ursache mitgewirkt, die die Ersat
 
 2. für die Ersatzpflicht gegenüber dem Geschädigten § 115 Abs. 3
 
+entsprechend. Der Ersatzpflichtige ist jedoch nicht verpflichtet, über die Haftungshöchstbeträge des § 117 hinaus Ersatz zu leisten.
+
 ### § 120 — Bergschadensvermutung
 
 (1) Entsteht im Einwirkungsbereich der untertägigen Aufsuchung oder Gewinnung eines Bergbaubetriebes oder bei einer bergbaulichen Tätigkeit mit Hilfe von Bohrungen, die nicht der Aufsuchung oder Gewinnung von Gasen oder Erdwärme aus Grubenräumen stillgelegter Bergwerke dienen, durch Senkungen, Hebungen, Pressungen oder Zerrungen der Oberfläche oder durch Erdrisse oder durch Erschütterungen ein Schaden, der seiner Art nach ein Bergschaden sein kann, so wird vermutet, daß der Schaden durch diesen Bergbaubetrieb verursacht worden ist. Dies gilt nicht, wenn feststeht, daß
 
 1. der Schaden durch einen offensichtlichen Baumangel oder eine baurechtswidrige Nutzung verursacht sein kann oder
 
-2. die Senkungen, Hebungen, Pressungen, Zerrungen, Erdrisse oder Erschütterungena)durch natürlich bedingte geologische oder hydrologische Gegebenheiten oder Veränderungen des Baugrundes oderb)von einem Dritten verursacht sein können, der, ohne Bodenschätze untertägig aufzusuchen oder zu gewinnen oder ohne bergbauliche Tätigkeiten mit Hilfe von Bohrungen durchzuführen, im Einwirkungsbereich des Bergbaubetriebes auf die Oberfläche eingewirkt hat. durch natürlich bedingte geologische oder hydrologische Gegebenheiten oder Veränderungen des Baugrundes oder von einem Dritten verursacht sein können, der, ohne Bodenschätze untertägig aufzusuchen oder zu gewinnen oder ohne bergbauliche Tätigkeiten mit Hilfe von Bohrungen durchzuführen, im Einwirkungsbereich des Bergbaubetriebes auf die Oberfläche eingewirkt hat.
+2. die Senkungen, Hebungen, Pressungen, Zerrungen, Erdrisse oder Erschütterungen
+
+a) durch natürlich bedingte geologische oder hydrologische Gegebenheiten oder Veränderungen des Baugrundes oder
+
+b) von einem Dritten verursacht sein können, der, ohne Bodenschätze untertägig aufzusuchen oder zu gewinnen oder ohne bergbauliche Tätigkeiten mit Hilfe von Bohrungen durchzuführen, im Einwirkungsbereich des Bergbaubetriebes auf die Oberfläche eingewirkt hat.
 
 (2) Wer sich wegen eines Schadens an einer baulichen Anlage auf eine Bergschadensvermutung beruft, hat dem Ersatzpflichtigen auf Verlangen Einsicht in die Baugenehmigung und die dazugehörigen Unterlagen für diese bauliche Anlage sowie bei Anlagen, für die wiederkehrende Prüfungen vorgeschrieben sind, auch Einsicht in die Prüfunterlagen zu gewähren oder zu ermöglichen.
+
+### § 120a — Schadensersatz bei Tätigkeiten nach § 57f
+
+(1) Wird infolge einer Tätigkeit nach § 57f Absatz 1 gegen Maßgaben nach § 57f Absatz 1 Satz 1 Nummer 1, 2, 4 und 5 oder Satz 2 verstoßen und wird dadurch die Gesundheit eines anderen verletzt, so ist der für den Verstoß verantwortliche Unternehmer verpflichtet, dem Verletzten den daraus entstandenen Schaden zu ersetzen.
+
+(2) § 65 Absatz 3 des Bundes-Immissionsschutzgesetzes ist entsprechend anzuwenden.
 
 ### § 121 — Verhältnis zu anderen Vorschriften
 
@@ -1571,8 +2209,7 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 5. die Aufsicht über die Bergschadensausfallkasse.
 
-## Dritter Abschnitt: Bergbau und öffentliche
-Verkehrsanlagen
+## Dritter Abschnitt: Bergbau und öffentliche Verkehrsanlagen
 
 ### § 124 — Öffentliche Verkehrsanlagen
 
@@ -1602,6 +2239,8 @@ Verkehrsanlagen
 
 3. die Anforderungen an die Voraussetzungen, die nach Absatz 2 an die Gebiete gestellt werden, für die Messungen verlangt werden können.
 
+In der Rechtsverordnung kann die entsprechende Anwendung des § 70 Abs. 1 bis 3 vorgeschrieben und bei der Bestimmung von Anforderungen im Sinne des Satzes 1 Nr. 1 auf Bekanntmachungen sachverständiger Stellen unter Angabe der Fundstelle verwiesen werden.
+
 ## Achter Teil: Sonstige Tätigkeiten und Einrichtungen
 
 ### § 126 — Untergrundspeicherung
@@ -1609,6 +2248,8 @@ Verkehrsanlagen
 (1) Auf Untersuchungen des Untergrundes auf seine Eignung zur Errichtung von Untergrundspeichern und auf Untergrundspeicher sind die §§ 39, 40, 48, 50 bis 74, 77 bis 104, 106 und 131 entsprechend anzuwenden. Soweit zur Errichtung des Untergrundspeichers ein künstlicher Hohlraum geschaffen wird oder geschaffen worden ist, sind auf die Errichtung und den Betrieb von Untergrundspeichern zudem die §§ 110 bis 123 entsprechend anzuwenden. Mit der Vorlage des ersten Betriebsplans hat der Unternehmer nachzuweisen, daß er eine allgemeine Beschreibung des geplanten Untergrundspeichers unter möglichst genauer Angabe der Lage und der voraussichtlich größten Ausdehnung im Untergrund durch Veröffentlichung in mindestens zwei der im Bereich des Standorts des Untergrundspeichers allgemein verbreiteten Tageszeitungen mindestens einen Monat vorher bekanntgemacht hat. Bei nachträglichen Veränderungen ist dieser Nachweis erneut zu erbringen, wenn sich die Ausdehnung des Untergrundspeichers im Untergrund wesentlich ändert.
 
 (2) Eine Untersuchung des Untergrundes auf seine Eignung zur Errichtung von Untergrundspeichern liegt nur vor, soweit damit eine Aufsuchung nicht verbunden ist.
+
+(3) Auf die Errichtung und den Betrieb einer Anlage zur Lagerung, Sicherstellung oder Endlagerung radioaktiver Stoffe im Sinne des Atomgesetzes in der Fassung der Bekanntmachung vom 31. Oktober 1976 (BGBl. I S. 3053), zuletzt geändert durch Artikel 14 des Gesetzes vom 28. März 1980 (BGBl. I S. 373), sind die §§ 39, 40, 48, 50 bis 74 und 77 bis 104 und 106 entsprechend anzuwenden, wenn die Anlage ihrer Art nach auch zur unterirdischen behälterlosen Speicherung geeignet ist.
 
 ### § 127 — Bohrungen
 
@@ -1650,8 +2291,7 @@ Für das Aufsuchen und Gewinnen mineralischer Rohstoffe in Halden gelten die §�
 
 (3) Auf Hauptstellen für das Grubenrettungswesen sind die §§ 58 bis 62 und, soweit die Hauptstellen nicht von einem Träger der gesetzlichen Unfallversicherung unterhalten werden, für die Überwachung der Einhaltung des Absatzes 1, der §§ 58 bis 62 und der Rechtsverordnungen nach Absatz 2 die §§ 69 bis 74 entsprechend anzuwenden.
 
-## Neunter Teil: Besondere Vorschriften für den
-Festlandsockel
+## Neunter Teil: Besondere Vorschriften für den Festlandsockel
 
 ### § 132 — Forschungshandlungen
 
@@ -1663,7 +2303,19 @@ Festlandsockel
 
 2. dem Bundesamt für Seeschiffahrt und Hydrographie keine Angaben über das Forschungsprogramm und über dessen technische Durchführung gemacht werden oder
 
-3. überwiegende öffentliche Interessen entgegenstehen, insbesondere durch die beabsichtigte Forschungshandlunga)der Betrieb und die Wirkung von Schiffahrtsanlagen und -zeichen, b)die Benutzung der Schiffahrtswege und des Luftraumes, die Schiffahrt, der Fischfang und die Pflanzen- und Tierwelt in unvertretbarer Weise, c)das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen mehr als nach den Umständen unvermeidbar der Betrieb und die Wirkung von Schiffahrtsanlagen und -zeichen, die Benutzung der Schiffahrtswege und des Luftraumes, die Schiffahrt, der Fischfang und die Pflanzen- und Tierwelt in unvertretbarer Weise, das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen mehr als nach den Umständen unvermeidbar beeinträchtigt würden,d)eine Verunreinigung des Meeres zu besorgen ist oder e)die Sicherheit der Bundesrepublik Deutschland gefährdet wird. eine Verunreinigung des Meeres zu besorgen ist oder die Sicherheit der Bundesrepublik Deutschland gefährdet wird.
+3. überwiegende öffentliche Interessen entgegenstehen, insbesondere durch die beabsichtigte Forschungshandlung
+
+a) der Betrieb und die Wirkung von Schiffahrtsanlagen und -zeichen,
+
+b) die Benutzung der Schiffahrtswege und des Luftraumes, die Schiffahrt, der Fischfang und die Pflanzen- und Tierwelt in unvertretbarer Weise,
+
+c) das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen mehr als nach den Umständen unvermeidbar
+
+beeinträchtigt würden,
+
+d) eine Verunreinigung des Meeres zu besorgen ist oder
+
+e) die Sicherheit der Bundesrepublik Deutschland gefährdet wird.
 
 (3) Forschungshandlungen im Sinne des Absatzes 1 Satz 1 unterliegen, soweit sich aus § 134 nichts anderes ergibt, der Überwachung durch das Bundesamt für Seeschiffahrt und Hydrographie; die §§ 70 und 71 Abs. 1 und 2 sind anzuwenden. Unberührt bleibt die Flugverkehrskontrolle im Luftraum über dem Festlandsockel auf Grund internationaler Vereinbarungen.
 
@@ -1677,9 +2329,13 @@ Festlandsockel
 
 2. hinsichtlich der Ordnung der Nutzung und Benutzung der Gewässer über dem Festlandsockel und des Luftraumes über diesen Gewässern.
 
+Für die Erteilung der Genehmigung nach Satz 1 Nr. 1 ist die gemäß § 136 bestimmte Behörde und für die Genehmigung nach Satz 1 Nr. 2 das Bundesamt für Seeschiffahrt und Hydrographie zuständig. Die Genehmigung nach Satz 1 Nr. 2 darf nur nach Vorliegen der Genehmigung nach Satz 1 Nr. 1 erteilt werden.
+
 (2) Die Genehmigungen nach Absatz 1 dürfen nur versagt werden, wenn eine Gefährdung des Lebens oder der Gesundheit von Personen oder von Sachgütern oder eine Beeinträchtigung überwiegender öffentlicher Interessen zu besorgen ist, die nicht durch eine Befristung, durch Bedingungen oder Auflagen verhütet oder ausgeglichen werden kann. Eine Beeinträchtigung überwiegender öffentlicher Interessen liegt insbesondere in den in § 132 Abs. 2 Nr. 3 genannten Fällen vor. Die nachträgliche Aufnahme, Änderung oder Ergänzung von Auflagen ist zulässig, wenn sie für den Unternehmer und für Rohrleitungen vergleichbarer Art wirtschaftlich vertretbar und nach den allgemein anerkannten Regeln der Technik erfüllbar ist.
 
 (2a) Für die Errichtung und den Betrieb einer Transit-Rohrleitung, die zugleich ein Vorhaben im Sinne des § 1 Absatz 1 Nummer 1 des Gesetzes über die Umweltverträglichkeitsprüfung ist, ist eine Prüfung der Umweltverträglichkeit im Genehmigungsverfahren nach Absatz 1 Satz 1 Nr. 2 nach dem Gesetz über die Umweltverträglichkeitsprüfung durchzuführen. Bei der Anwendung der Vorschriften des Verwaltungsverfahrensgesetzes nach § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung tritt an die Stelle der Gemeinde die Genehmigungsbehörde. Auf die Auslegung des Plans nach § 73 Absatz 2 des Verwaltungsverfahrensgesetzes und der Unterlagen nach § 19 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung ist durch amtliche Bekanntmachung im Verkündungsblatt der Genehmigungsbehörde und durch Veröffentlichung in zwei überregionalen Tageszeitungen hinzuweisen.
+
+(3) Für die Errichtung und den Betrieb einer Transit-Rohrleitung gelten die §§ 58 bis 62 und 65 bis 74 mit folgender Maßgabe entsprechend: Für die Aufsicht nach den §§ 69 bis 74 ist, soweit sich aus § 134 nichts anderes ergibt, das Bundesamt für Seeschiffahrt und Hydrographie im Rahmen des mit der Genehmigung nach Absatz 1 Satz 1 Nr. 2 verfolgten Zwecks, im übrigen die nach § 136 bestimmte Behörde zuständig.
 
 (4) Die Absätze 1 bis 3 gelten entsprechend für die Verlegung und den Betrieb von Unterwasserkabeln.
 
@@ -1690,6 +2346,8 @@ Festlandsockel
 1. nicht unbefugt eine Aufsuchung oder Gewinnung durchgeführt, eine Forschungshandlung vorgenommen, ein Unterwasserkabel verlegt oder betrieben oder eine Transit-Rohrleitung errichtet oder betrieben wird und
 
 2. die nach § 72 Abs. 1, § 132 Abs. 4 und § 133 Abs. 3, auch in Verbindung mit Abs. 4 erlassenen Anordnungen durchgeführt werden.
+
+§ 70 Abs. 2 gilt entsprechend.
 
 (2) Im Bereich des Festlandsockels werden die auf Grund dieses Gesetzes erlassenen Verwaltungsakte nach dem Verwaltungs-Vollstreckungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 201-4, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 40 des Gesetzes vom 14. Dezember 1976 (BGBl. I S. 3341), und dem Gesetz über den unmittelbaren Zwang bei Ausübung öffentlicher Gewalt durch Vollzugsbeamte des Bundes vollzogen. Unmittelbarer Zwang wird von den Vollzugsbeamten der Bundespolizei und der Zollverwaltung angewandt.
 
@@ -1707,8 +2365,7 @@ Soweit sich aus den §§ 132 bis 134 nichts anderes ergibt, nimmt die Verwaltung
 
 (2) Die endgültige Regelung der Rechte am Festlandsockel einschließlich einer Regelung über die Zuweisung der Feldes- und Förderabgabe bleibt einem besonderen Gesetz vorbehalten.
 
-## Erstes Kapitel: Bundesprüfanstalt für den
-Bergbau
+## Erstes Kapitel: Bundesprüfanstalt für den Bergbau
 
 ### § 138 — Errichtung
 
@@ -1738,8 +2395,7 @@ Die Bundesprüfanstalt hat Prüfungen und Abnahmen im Sinne des § 65 Nr. 3 und 
 
 (3) Für die Abgeltung mehrfacher gleichartiger Nutzungsleistungen für denselben Empfänger können Pauschgebühren vorgesehen werden. Bei der Bemessung der Pauschgebührensätze ist der geringere Umfang des Verwaltungsaufwandes zu berücksichtigen.
 
-## Zweites Kapitel: Sachverständigenausschuß,
-Durchführung
+## Zweites Kapitel: Sachverständigenausschuß, Durchführung
 
 ### § 141 — Sachverständigenausschuß Bergbau
 
@@ -1768,6 +2424,8 @@ Die Landesregierungen oder die von ihnen bestimmten Stellen bestimmen die für d
 1. mit der Zustellung der Entscheidung der Behörde oder,
 
 2. falls in derselben Sache ein Verwaltungsstreitverfahren eingeleitet wird, mit dem rechtskräftigen Abschluß dieses Verfahrens.
+
+Die Frist ist eine Notfrist im Sinne der Zivilprozeßordnung.
 
 (4) Der Rechtsstreit ist zwischen dem Entschädigungsberechtigten und dem Entschädigungsverpflichteten zu führen. Dies gilt sinngemäß, wenn der Rechtsstreit eine Ausgleichszahlung betrifft.
 
@@ -1845,9 +2503,23 @@ g) Nummer 10, 11, 14 bis 16 und 18 gelten auch für Transit-Rohrleitungen nach �
 
 2. § 65 und § 66 mit Ausnahme von Satz 1 Nr. 4 Buchstabe e
 
-(4) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1, 2, 6, 8 bis 11, 15 bis 18, 20, 21 und des Absatzes 3 Nr. 2 mit einer Geldbuße bis zu fünfundzwanzigtausend Euro, in den Fällen des Absatzes 1 Nr. 3 bis 5, 7, 12 bis 14, 19, 22 und des Absatzes 3 Nr. 1 mit einer Geldbuße bis zu zweitausendfünfhundert Euro, jeweils auch in Verbindung mit Absatz 2, geahndet werden.
+zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
-(5) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist für Ordnungswidrigkeiten im Bereich des Festlandsockels im Zusammenhang mit Forschungshandlungen (§ 132) und mit der Überwachungstätigkeit der in § 134 Abs. 1 bezeichneten Behörden des Bundes die vom Bundesministerium für Verkehr und digitale Infrastruktur durch Rechtsverordnung ohne Zustimmung des Bundesrates bestimmte Behörde.
+(4) Die Ordnungswidrigkeit kann geahndet werden
+
+1. in den Fällen
+
+a) des Absatzes 1 Nummer 1, 2, 6, 8 bis 11, 15 bis 18, 20 und 21, jeweils auch in Verbindung mit Absatz 2, und
+
+b) des Absatzes 3 Nummer 2
+
+mit einer Geldbuße bis zu dreißigtausend Euro und
+
+2. in den übrigen Fällen des Absatzes 1, auch in Verbindung mit Absatz 2, und in den Fällen des Absatzes 3 Nummer 1 mit einer Geldbuße bis zu dreitausend Euro.
+
+(5) Gegenüber einer juristischen Person oder Personenvereinigung mit einem Gesamtumsatz von mehr als 1 Million Euro kann abweichend von Absatz 4 Nummer 1 Buchstabe a in Verbindung mit § 30 Absatz 2 Satz 2 des Gesetzes über Ordnungswidrigkeiten eine bei Errichtung, Führung oder Einstellung eines Gewinnungsbetriebs oder Betriebs zur Aufbereitung von bergfreien und grundeigenen Bodenschätzen nach der Richtlinie 2010/75/EU vorsätzlich begangene Ordnungswidrigkeit nach Absatz 1 Nummer 6 oder 8 mit einer Geldbuße bis zu 3 Prozent des Jahresumsatzes geahndet werden. Jahresumsatz nach Satz 1 ist die Summe der Umsatzerlöse, die die juristische Person oder Personenvereinigung in dem der Behördenentscheidung vorausgegangenen Geschäftsjahr in der Europäischen Union erzielt hat. Der Jahresumsatz kann geschätzt werden.
+
+(6) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist für Ordnungswidrigkeiten im Bereich des Festlandsockels im Zusammenhang mit Forschungshandlungen (§ 132) und mit der Überwachungstätigkeit der in § 134 Abs. 1 bezeichneten Behörden des Bundes die vom Bundesministerium für Verkehr und digitale Infrastruktur durch Rechtsverordnung ohne Zustimmung des Bundesrates bestimmte Behörde.
 
 ### § 146 — Straftaten
 
@@ -1860,6 +2532,8 @@ g) Nummer 10, 11, 14 bis 16 und 18 gelten auch für Transit-Rohrleitungen nach �
 1. die Gefahr fahrlässig verursacht oder
 
 2. fahrlässig handelt und die Gefahr fahrlässig verursacht,
+
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
 
 ### § 147 — Erforschung von Straftaten
 
@@ -1875,8 +2549,7 @@ Die für die Ausführung des Gesetzes zuständigen Landesbehörden haben bei der
 
 ## Erstes Kapitel: Alte Rechte und Verträge
 
-### § 149 — Voraussetzungen für die Aufrechterhaltung alter Rechte
-und Verträge
+### § 149 — Voraussetzungen für die Aufrechterhaltung alter Rechte und Verträge
 
 (1) Nach Maßgabe der Vorschriften dieses Gesetzes bleiben aufrechterhalten
 
@@ -1898,6 +2571,16 @@ und Verträge
 
 9. Erbstollengerechtigkeiten,
 
+soweit diese Rechte und Verträge
+
+a) nach den beim Inkrafttreten dieses Gesetzes geltenden bergrechtlichen Vorschriften der Länder oder der Vorschriften des Gesetzes zur vorläufigen Regelung der Rechte am Festlandsockel aufrechterhalten, eingeführt, übertragen, begründet oder nicht aufgehoben worden sind,
+
+b) innerhalb von drei Jahren nach Inkrafttreten dieses Gesetzes unter Beifügung der zum Nachweis ihres Bestehens erforderlichen Unterlagen bei der zuständigen Behörde angezeigt werden und
+
+c) ihre Aufrechterhaltung von der zuständigen Behörde bestätigt wird.
+
+Zur Anzeige nach Satz 1 Buchstabe b ist nur der Inhaber des Rechts, bei Verträgen jeder Vertragspartner berechtigt. Bei Miteigentümern oder sonst gemeinsam Berechtigten genügt die Anzeige eines Mitberechtigten.
+
 (2) Für im Grundbuch eingetragene Rechte im Sinne des Absatzes 1 Satz 1 mit Ausnahme der in Absatz 2a bezeichneten Rechte gilt Absatz 1 mit folgender Maßgabe:
 
 1. Die in Absatz 1 Satz 1 Buchstabe b bezeichnete Frist beginnt mit dem Tage der Bekanntmachung einer öffentlichen Aufforderung durch die zuständige Behörde nach den Sätzen 2 und 3.
@@ -1906,15 +2589,29 @@ und Verträge
 
 3. Zur Anzeige sind auch die Inhaber der im Grundbuch eingetragenen dinglichen Rechte berechtigt.
 
+Die öffentliche Aufforderung soll innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes von der zuständigen Behörde im Bundesanzeiger und im amtlichen Veröffentlichungsblatt der zuständigen Behörde bekanntgemacht werden. In die öffentliche Aufforderung sind insbesondere aufzunehmen
+
+1. die sich aus dem Grundbuch ergebende Bezeichnung des Rechts im Sinne des Absatzes 1 Satz 1;
+
+2. der im Grundbuch eingetragene Inhaber dieses Rechts;
+
+3. der Hinweis auf die sich aus den Absätzen 4 und 5 ergebenden Rechtsfolgen.
+
 (2a) Für Rechte im Sinne des Absatzes 1 Satz 1 Nr. 5, die auf Grund des in § 176 Abs. 1 Nr. 50 aufgehobenen Gesetzes in das Grundbuch eingetragen worden sind, gilt Absatz 1 mit der Maßgabe, daß die in Absatz 1 Satz 1 Buchstabe b bezeichnete Frist entfällt. Absatz 2 Satz 1 Nr. 2 und 3 findet entsprechende Anwendung.
 
 (3) Unbeschadet des Absatzes 1 bleiben außerdem in den Gebieten, in denen bei Inkrafttreten dieses Gesetzes das Verfügungsrecht des Grundeigentümers über in § 3 Abs. 3 Satz 1 oder 2 Nr. 2 genannte Bodenschätze nicht entzogen war, Grundeigentümer und sonstige Ausbeutungsberechtigte, die ihr Recht vom Grundeigentum herleiten, auch noch nach Inkrafttreten dieses Gesetzes in den räumlichen Grenzen ihres Grundeigentums oder Ausbeutungsrechts zur Verfügung über einen bestimmten dieser Bodenschätze unter der Voraussetzung berechtigt, daß
 
-1. bereits vor Inkrafttreten dieses Gesetzesa)mit der Nutzung dieses bestimmten Bodenschatzes begonnen worden ist oder b)durch diesen bestimmten Bodenschatz eine Steigerung des Verkehrswertes des Grundstückes eingetreten ist, mit der Nutzung dieses bestimmten Bodenschatzes begonnen worden ist oder durch diesen bestimmten Bodenschatz eine Steigerung des Verkehrswertes des Grundstückes eingetreten ist,
+1. bereits vor Inkrafttreten dieses Gesetzes
+
+a) mit der Nutzung dieses bestimmten Bodenschatzes begonnen worden ist oder
+
+b) durch diesen bestimmten Bodenschatz eine Steigerung des Verkehrswertes des Grundstückes eingetreten ist,
 
 2. das Recht innerhalb von drei Jahren nach Inkrafttreten dieses Gesetzes bei der zuständigen Behörde angezeigt wird und
 
 3. die Aufrechterhaltung des Rechts von der zuständigen Behörde bestätigt wird.
+
+Mit der Anzeige ist neben dem Vorliegen der Voraussetzungen nach Satz 1 Nr. 1 bei Anzeigen sonstiger Ausbeutungsberechtigter der Inhalt des mit dem Grundeigentümer oder anderen Berechtigten geschlossenen Vertrages, insbesondere das Vertragsgebiet, nachzuweisen. Absatz 1 Satz 2 und 3 und Absatz 2 Satz 1 Nr. 3 gelten entsprechend.
 
 (4) Die Bestätigung darf nur versagt werden, wenn im Falle der Absätze 1 und 2 die in Absatz 1 Satz 1 Buchstabe a, im Falle des Absatzes 3 die in Absatz 3 Satz 1 Nr. 1 bezeichneten Voraussetzungen nicht nachgewiesen sind.
 
@@ -1954,8 +2651,7 @@ und Verträge
 
 4. Vereinigung und Austausch mit nach Inkrafttreten dieses Gesetzes verliehenen Bergwerkseigentum sind nicht zulässig.
 
-### § 152 — Aufrechterhaltene Rechte und Verträge zur Aufsuchung,
-Forschungshandlungen
+### § 152 — Aufrechterhaltene Rechte und Verträge zur Aufsuchung, Forschungshandlungen
 
 (1) Aufrechterhaltene Rechte und Verträge im Sinne des § 149 Abs. 1 Satz 1 Nr. 1, 2 und 4, die nur zur Aufsuchung von Bodenschätzen berechtigen, gelten für die Bodenschätze, die Zeit und den Bereich, für die sie aufrechterhalten bleiben, als Erlaubnisse nach § 7, soweit dieses Gesetz nichts anderes bestimmt.
 
@@ -1981,8 +2677,7 @@ Aufrechterhaltene Rechte und Verträge im Sinne des § 149 Abs. 1 Satz 1 Nr. 2 u
 
 Aufrechterhaltene dingliche Gewinnungsrechte im Sinne des § 149 Abs. 1 Satz 1 Nr. 3 treten für die Bodenschätze, die Zeit und den Bereich, für die sie aufrechterhalten bleiben, an die Stelle des durch sie belasteten Bergwerkseigentums. Die §§ 24 bis 29 sind nicht anzuwenden.
 
-### § 156 — Aufrechterhaltene Rechte und Verträge über grundeigene
-Bodenschätze
+### § 156 — Aufrechterhaltene Rechte und Verträge über grundeigene Bodenschätze
 
 (1) Der Inhalt aufrechterhaltener Rechte und Verträge im Sinne des § 149 Abs. 1 Satz 1 Nr. 5 und 6 bleibt unberührt, soweit dieses Gesetz nichts anderes bestimmt.
 
@@ -2026,6 +2721,8 @@ Aufrechterhaltene alte Rechte und Verträge, die allein oder neben anderen Befug
 
 2. den durch die Aufhebung betroffenen Bereich des Längenfeldes ganz umschließt,
 
+auf Antrag des Bergwerkseigentümers des Geviertfeldes durch Entscheidung der zuständigen Behörde auf den durch die Aufhebung betroffenen Bereich des Längenfeldes auszudehnen. Wird nur ein Teil des durch die Aufhebung betroffenen Bergwerkseigentums für ein Längenfeld von einem auf den gleichen Bodenschatz verliehenen Bergwerkseigentum für ein Geviertfeld umschlossen, so ist hinsichtlich des umschlossenen Teils Satz 1 anzuwenden.
+
 (2) Geviertfeld ist ein Feld, das den Voraussetzungen des § 4 Abs. 7 entspricht. Längenfeld ist ein Feld, das im Streichen und Einfallen dem Verlauf einer Lagerstätte folgt. Als Längenfeld im Sinne des Absatzes 1 gilt auch ein Feld, das, wie Breitenfelder, Vertikallagerungsfelder, Gevierte Grubenfelder, weder die Voraussetzungen des Satzes 1 noch des Satzes 2 erfüllt.
 
 ### § 162 — Entscheidung, Rechtsänderung
@@ -2034,8 +2731,7 @@ Aufrechterhaltene alte Rechte und Verträge, die allein oder neben anderen Befug
 
 (2) Mit Unanfechtbarkeit der Entscheidung wird die Ausdehnung des Geviertfeldes wirksam. Die zuständige Behörde hat die erforderlichen Zusatzurkunden auszufertigen. Die zuständige Behörde ersucht das Grundbuchamt, die Rechtsänderung im Grundbuch einzutragen.
 
-## Zweites Kapitel: Auflösung und Abwicklung der
-bergrechtlichen Gewerkschaften
+## Zweites Kapitel: Auflösung und Abwicklung der bergrechtlichen Gewerkschaften
 
 ### § 163 — Auflösung und Umwandlung
 
@@ -2046,6 +2742,8 @@ bergrechtlichen Gewerkschaften
 2. ein Beschluß über die Verschmelzung der Gewerkschaft mit einer Aktiengesellschaft oder einer Kommanditgesellschaft auf Aktien nach den §§ 357 oder 358 des Aktiengesetzes oder mit einer Gesellschaft mit beschränkter Haftung nach den Vorschriften des Zweiten Abschnitts des Gesetzes über die Kapitalerhöhung aus Gesellschaftsmitteln und über die Verschmelzung von Gesellschaften mit beschränkter Haftung zur Eintragung in das Handelsregister angemeldet ist oder
 
 3. die Gewerkschaft durch Beschluß der Gewerkenversammlung oder in sonstiger Weise aufgelöst ist.
+
+Ist der Beschluß über die Umwandlung oder die Verschmelzung angefochten worden, so tritt an die Stelle des in Satz 1 genannten Tages der sechs Monate nach dem Tag der Rechtskraft der Entscheidung liegende Tag. Die Entstehung neuer Gewerkschaften ist ausgeschlossen.
 
 (2) Die Bezeichnung "Gewerkschaft" und der bisher von der Gewerkschaft verwendete Name können in die Firma des Unternehmens, in das die Gewerkschaft umgewandelt worden ist, aufgenommen werden. Die sonstigen firmenrechtlichen Vorschriften bleiben unberührt.
 
@@ -2069,8 +2767,7 @@ Die Fortsetzung einer nach § 163 Abs. 1 aufgelösten Gewerkschaft gilt mit dem 
 
 Bis zu dem in § 163 Abs. 1 Satz 1 oder 2 genannten Zeitpunkt und für den Zeitraum einer Abwicklung nach § 164 sind die beim Inkrafttreten dieses Gesetzes für Gewerkschaften geltenden bergrechtlichen Vorschriften der Länder weiterhin anzuwenden, soweit sich aus § 163 Abs. 1 Satz 3 und § 164 nichts anderes ergibt.
 
-## Drittes Kapitel: Sonstige Übergangs- und
-Schlußvorschriften
+## Drittes Kapitel: Sonstige Übergangs- und Schlußvorschriften
 
 ### § 166 — Bestehende Hilfsbaue
 
@@ -2088,6 +2785,10 @@ Die bei Inkrafttreten dieses Gesetzes bestehenden, nach den vor diesem Zeitpunkt
 
 (2) Absatz 1 Nr. 2 und 3 gilt von dem Zeitpunkt ab nicht, von dem ab nach einer auf Grund des § 66 Satz 1 Nr. 9 erlassenen Bergverordnung die Fachkunde der in Absatz 1 Nr. 2 und 3 genannten Personen für die ihnen übertragenen Geschäftskreise oder Aufgaben und Befugnisse wegen der in der Bergverordnung gestellten Anforderungen nicht ausreicht oder der Unternehmer ihre Bestellung im Sinne des § 59 ändert.
 
+### § 167a — Übergangsvorschrift zu § 57f
+
+Betriebspläne, deren Zulassung der Gewinnung oder Aufbereitung von bergfreien und grundeigenen Bodenschätzen nach Maßgabe des § 57f dient und die vor der Veröffentlichung der Schlussfolgerungen im Amtsblatt der Europäischen Union zu den besten verfügbaren Techniken, die Tätigkeiten des Anhangs I Nummer 3.6 der Richtlinie 2010/75/EU betreffen, zugelassen werden, müssen erst nach Ablauf von vier Jahren ab dem Zeitpunkt der Veröffentlichung dieser Schlussfolgerungen, spätestens ab dem 1. September 2034, nach den Anforderungen des § 57f ergänzt werden.
+
 ### § 168 — Erlaubnisse für Transit-Rohrleitungen
 
 Die am 1. Januar 1982 nach § 2 des Gesetzes zur vorläufigen Regelung der Rechte am Festlandsockel erteilten vorläufigen Erlaubnisse zur Errichtung oder zum Betrieb von Transit-Rohrleitungen gelten für die Dauer ihrer Laufzeit als Genehmigungen im Sinne des § 133.
@@ -2100,8 +2801,7 @@ Bestehende Rechte im Bereich der Erweiterung des Küstenmeeres nach dem Beschlu�
 
 Soweit Unterwasserkabel bereits verlegt worden sind und betrieben werden, gelten sie als nach § 133 Abs. 4 genehmigt, wenn sie den Voraussetzungen des § 133 Abs. 2 entsprechen.
 
-### § 169 — Übergangszeit bei Unterstellung unter die Bergaufsicht,
-eingestellte Betriebe
+### § 169 — Übergangszeit bei Unterstellung unter die Bergaufsicht, eingestellte Betriebe
 
 (1) Für Tätigkeiten und Einrichtungen im Sinne des § 2 und der §§ 126 bis 131 (Betriebe), die erst mit Inkrafttreten dieses Gesetzes der Bergaufsicht unterliegen, gilt folgendes:
 
@@ -2139,6 +2839,8 @@ Verfahren nach § 52 Absatz 2a bis Absatz 2c des Bundesberggesetzes sind nach de
 
 2. die Angaben nach § 57a Absatz 2 Satz 2 bis 5 dieses Gesetzes in Verbindung mit § 2 der Verordnung über die Umweltverträglichkeitsprüfung bergbaulicher Vorhaben in der bis dahin geltenden Fassung gemacht wurden.
 
+§ 74 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung bleibt unberührt.
+
 ### § 172 — Mutungen
 
 Auf Mutungen, die bei Inkrafttreten dieses Gesetzes bereits eingelegt sind und auf die nach den beim Inkrafttreten dieses Gesetzes jeweils geltenden bergrechtlichen Vorschriften der Länder über das Muten und Verleihen Bergwerkseigentum zu verleihen gewesen wäre, ist für die Bodenschätze und das Feld, für die Bergwerkseigentum zu verleihen gewesen wäre, eine Bewilligung zu erteilen, wenn der Muter nicht innerhalb von zwölf Monaten nach Inkrafttreten dieses Gesetzes auf die Erteilung verzichtet.
@@ -2159,7 +2861,7 @@ Auf Mutungen, die bei Inkrafttreten dieses Gesetzes bereits eingelegt sind und a
 
 ### § 176 — Außerkrafttreten von Landesrecht, Verweisung
 
-(1) Landesrechtliche Vorschriften, deren Gegenstände in diesem Gesetz geregelt sind oder die ihm widersprechen, treten, soweit in diesem Gesetz nichts anderes bestimmt ist, mit dem Inkrafttreten dieses Gesetzes außer Kraft, insbesondere:
+(1) Landesrechtliche Vorschriften, deren Gegenstände in diesem Gesetz geregelt sind oder die ihm widersprechen, treten, soweit in diesem Gesetz nichts anderes bestimmt ist, mit dem Inkrafttreten dieses Gesetzes außer Kraft, insbesondere: Baden-Württemberg
 
 1. das badische Berggesetz in der Fassung der Bekanntmachung vom 17. April 1925 (Badisches Gesetz- und Verordnungsblatt S. 103), zuletzt geändert durch Artikel 1 des Dritten Gesetzes zur Änderung bergrechtlicher Vorschriften vom 8. April 1975 (Gesetzblatt für Baden-Württemberg S. 237) und § 69 Abs. 6 des Naturschutzgesetzes vom 21. Oktober 1975 (Gesetzblatt für Baden-Württemberg S. 654; ber. 1976 S. 96);
 
@@ -2177,9 +2879,213 @@ Auf Mutungen, die bei Inkrafttreten dieses Gesetzes bereits eingelegt sind und a
 
 8. das Gesetz über die behälterlose unterirdische Speicherung von Gas (Gasspeichergesetz) vom 18. Mai 1971 (Gesetzblatt für Baden-Württemberg S. 172);
 
+Bayern
+
+9. das Berggesetz in der Fassung der Bekanntmachung vom 10. Januar 1967 (Bayerisches Gesetz- und Verordnungsblatt S. 185), zuletzt geändert durch Artikel 52 Abs. 11 des Bayerischen Gesetzes über die entschädigungspflichtige Enteignung vom 11. November 1974 (Bayerisches Gesetz- und Verordnungsblatt S. 610);
+
+10. das Gesetz über die Änderung des Berggesetzes vom 17. August 1918 (Bereinigte Sammlung des Bayerischen Landesrechts Band IV S. 162);
+
+11. die Bekanntmachung zum Vollzug des Gesetzes vom 17. August 1918 über die Änderung des Berggesetzes vom 18. August 1918 (Bereinigte Sammlung des Bayerischen Landesrechts Band IV S. 163);
+
+12. das Gesetz über Graphitgewinnung (Graphitgesetz) vom 12. November 1937 (Bereinigte Sammlung des Bayerischen Landesrechts Band IV S. 164);
+
+13. das Gesetz über die Änderung des Berggesetzes und des Wassergesetzes vom 23. März 1938 (Bereinigte Sammlung des Bayerischen Landesrechts Band IV S. 165);
+
+14. die Bekanntmachung über Aufsuchung und Gewinnung von Waschgold (Goldwäscherei) vom 19. Mai 1938 (Bereinigte Sammlung des Bayerischen Landesrechts Band IV S. 165);
+
+15. das Gesetz zur Änderung des Berggesetzes vom 29. Dezember 1949 (Bereinigte Sammlung des Bayerischen Landesrechts Band IV S. 166);
+
+16. das Gesetz über die behälterlose unterirdische Speicherung von Gas vom 25. Oktober 1966 (Bayerisches Gesetz- und Verordnungsblatt S. 335), zuletzt geändert durch § 18 des Zweiten Gesetzes zur Bereinigung des Landesrechts und zur Anpassung von Straf- und Bußgeldvorschriften an das Bundesrecht vom 24. Juli 1974 (Bayerisches Gesetz- und Verordnungsblatt S. 354);
+
+Berlin
+
+17. das Allgemeine Berggesetz vom 24. Juni 1865 (Gesetz- und Verordnungsblatt für Berlin, Sonderband I 750-1), zuletzt geändert durch das Gesetz zur Änderung des Allgemeinen Berggesetzes vom 5. Februar 1980 (Gesetz- und Verordnungsblatt für Berlin S. 406);
+
+18. das Gesetz betreffend die Abänderung des Allgemeinen Berggesetzes vom 18. Juni 1907 (Gesetz- und Verordnungsblatt für Berlin, Sonderband I 750-1-1);
+
+Bremen
+
+19. das Allgemeine Berggesetz für die Preußischen Staaten vom 24. Juni 1865 (Sammlung des bremischen Rechts 751-c-2), zuletzt geändert durch § 60 Nr. 53 des Beurkundungsgesetzes vom 28. August 1969 (BGBl. I S. 1513);
+
+20. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben, Tiefspeichern und Tiefbohrungen vom 18. Dezember 1933 (Sammlung des bremischen Rechts 751-c-3), zuletzt geändert durch das Gesetz zur Änderung des Gesetzes über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben und Tiefbohrungen vom 14. Oktober 1969 (Gesetzblatt der Freien Hansestadt Bremen S. 131);
+
+21. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen (Erdölgesetz) vom 12. Mai 1934 (Sammlung des bremischen Rechts 751-c-4);
+
+22. das Phosphoritgesetz vom 16. Oktober 1934 (Sammlung des bremischen Rechts 751-c-5);
+
+23. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934 (Sammlung des bremischen Rechts 751-c-6);
+
+24. die Verordnung über die polizeiliche Beaufsichtigung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 (Sammlung des bremischen Rechts 751-c-7);
+
+25. die Verordnung über das Bergrecht in Bremen vom 15. Juli 1941 (Sammlung des bremischen Rechts 751-c-1);
+
+26. die Bekanntmachung des Oberbergamts für die Freie Hansestadt Bremen vom 20. August 1949 (Sammlung des bremischen Rechts 751-b-1);
+
+Hamburg
+
+27. das Allgemeine Berggesetz vom 24. Juni 1865 (Sammlung des bereinigten hamburgischen Landesrechts II 750-m), zuletzt geändert durch Artikel 37 des Gesetzes zur Anpassung des hamburgischen Landesrechts an das Zweite Gesetz zur Reform des Strafrechts und das Einführungsgesetz zum Strafgesetzbuch vom 9. Dezember 1974 (Hamburgisches Gesetz- und Verordnungsblatt I S. 381);
+
+28. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben, Tiefspeichern und Tiefbohrungen vom 18. Dezember 1933 (Sammlung des bereinigten hamburgischen Landesrechts II 750-o), zuletzt geändert durch Artikel 38 des Gesetzes zur Anpassung des hamburgischen Landesrechts an das Zweite Gesetz zur Reform des Strafrechts und das Einführungsgesetz zum Strafgesetzbuch vom 9. Dezember 1974 (Hamburgisches Gesetz- und Verordnungsblatt I S. 381);
+
+29. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen (Erdölgesetz) vom 12. Mai 1934 (Sammlung des bereinigten hamburgischen Landesrechts II 750-p);
+
+30. das Phosphoritgesetz vom 16. Oktober 1934 (Sammlung des bereinigten hamburgischen Landesrechts II 750-q);
+
+31. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934 (Sammlung des bereinigten hamburgischen Landesrechts II 750-q-1);
+
+32. die Verordnung über das Bergrecht in Groß-Hamburg vom 25. März 1937 (Sammlung des bereinigten hamburgischen Landesrechts II 750-r);
+
+33. die Dritte Verordnung über das Bergrecht in Groß-Hamburg vom 7. Dezember 1938 (Sammlung des bereinigten hamburgischen Landesrechts II 750-s);
+
+Hessen
+
+34. das Allgemeine Berggesetz für das Land Hessen in der Fassung der Bekanntmachung vom 10. November 1969 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 223), zuletzt geändert durch Artikel 53 des Hessischen Gesetzes zur Anpassung des Landesrechts an das Einführungsgesetz zum Strafgesetzbuch (EGStGB) und das Zweite Gesetz zur Reform des Strafrechts (2. StrRG) vom 4. September 1974 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 361);
+
+35. die Verordnung, betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in das Gebiet des vormaligen Herzogtums Nassau vom 22. Februar 1867 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 237), zuletzt geändert durch Artikel 27 Nr. 2 des Hessischen Gesetzes zur Anpassung des Landesrechts an das Erste Gesetz zur Reform des Strafrechts vom 18. März 1970 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 245);
+
+36. die Verordnung, betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in die mit der Preußischen Monarchie vereinigten Landesteile der Großherzoglich Hessischen Provinz Oberhessen, sowie in das Gebiet der vormaligen Landgrafschaft Hessen-Homburg, einschließlich des Ober-Amtsbezirks Meisenheim vom 22. Februar 1867 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 242), zuletzt geändert durch Artikel 27 Nr. 3 des Hessischen Gesetzes zur Anpassung des Landesrechts an das Erste Gesetz zur Reform des Strafrechts vom 18. März 1970 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 245);
+
+37. die Verordnung, betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in das mit der Preußischen Monarchie vereinigte Gebiet des vormaligen Kurfürstentums Hessen und der vormaligen freien Stadt Frankfurt sowie der vormals Königlich Bayerischen Landesteile vom 1. Juni 1867 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 770), zuletzt geändert durch Artikel 27 Nr. 4 des Hessischen Gesetzes zur Anpassung des Landesrechts an das Erste Gesetz zur Reform des Strafrechts vom 18. März 1970 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 245);
+
+38. das Gesetz betreffend die Einführung des Preußischen Allgemeinen Berggesetzes vom 24. Juni 1865 in die Fürstentümer Waldeck und Pyrmont vom 1. Januar 1869 (Fürstlich Waldeckisches Regierungsblatt S. 3), zuletzt geändert durch § 1 des Gesetzes zur Bereinigung des Hessischen Landesrechts vom 6. Februar 1962 (Gesetz- und Verordnungsblatt für das Land Hessen S. 21);
+
+39. das Gesetz über den Bergwerksbetrieb ausländischer juristischer Personen und den Geschäftsbetrieb außerpreußischer Gewerkschaften vom 23. Juni 1909 (Preußische Gesetz-Sammlung S. 619), zuletzt geändert durch § 1 des Gesetzes zur Bereinigung des Hessischen Landesrechts vom 6. Februar 1962 (Gesetz- und Verordnungsblatt für das Land Hessen S. 21);
+
+40. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben, Tiefspeichern und Tiefbohrungen in der Fassung der Bekanntmachung vom 9. August 1968 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 251), zuletzt geändert durch Artikel 54 des Hessischen Gesetzes zur Anpassung der Straf- und Bußgeldvorschriften an das Gesetz über Ordnungswidrigkeiten (OWiG) und das Einführungsgesetz zum Gesetz über Ordnungswidrigkeiten (EGOWiG) vom 5. Oktober 1970 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 598);
+
+41. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen (Erdölgesetz) vom 12. Mai 1934 in der Fassung der Bekanntmachung vom 1. April 1953 (Gesetz- und Verordnungsblatt für das Land Hessen S. 89), zuletzt geändert durch Artikel 55 des Hessischen Gesetzes zur Anpassung der Straf- und Bußgeldvorschriften an das Gesetz über Ordnungswidrigkeiten (OWiG) und das Einführungsgesetz zum Gesetz über Ordnungswidrigkeiten (EGOWiG) vom 5. Oktober 1970 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 598);
+
+42. das Phosphoritgesetz vom 16. Oktober 1934 in der Fassung der Bekanntmachung vom 1. April 1953 (Gesetz- und Verordnungsblatt für das Land Hessen S. 90), zuletzt geändert durch Artikel 56 des Hessischen Gesetzes zur Anpassung der Straf- und Bußgeldvorschriften an das Gesetz über Ordnungswidrigkeiten (OWiG) und das Einführungsgesetz zum Gesetz über Ordnungswidrigkeiten (EGOWiG) vom 5. Oktober 1970 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 598);
+
+43. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934 in der Fassung der Bekanntmachung vom 1. April 1953 (Gesetz- und Verordnungsblatt für das Land Hessen S. 91), zuletzt geändert durch § 1 des Gesetzes zur Bereinigung des Hessischen Landesrechts vom 6. Februar 1962 (Gesetz- und Verordnungsblatt für das Land Hessen S. 21);
+
+44. die Verordnung über die polizeiliche Beaufsichtigung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 (Preußische Gesetzsammlung S. 19), zuletzt geändert durch § 1 des Gesetzes zur Bereinigung des Hessischen Landesrechts vom 6. Februar 1962 (Gesetz- und Verordnungsblatt für das Land Hessen S. 21);
+
+45. das Gesetz über das Bergrecht im Land Hessen vom 6. Juli 1952 (Gesetz- und Verordnungsblatt für das Land Hessen S. 130), zuletzt geändert durch § 10 Nr. 4 des Gesetzes über die Verkündung von Rechtsverordnungen, Organisationsanordnungen und Anstaltsordnungen vom 2. November 1971 (Gesetz- und Verordnungsblatt für das Land Hessen I S. 258);
+
+Niedersachsen
+
+46. das Gesetz zur Änderung und Bereinigung des Bergrechts im Lande Niedersachsen vom 10. März 1978 (Niedersächsisches Gesetz- und Verordnungsblatt S. 253);
+
+47. das Allgemeine Berggesetz für das Land Niedersachsen in der Fassung der Anlage zu Artikel I des Gesetzes zur Änderung und Bereinigung des Bergrechts im Lande Niedersachsen vom 10. März 1978 (Niedersächsisches Gesetz- und Verordnungsblatt S. 253);
+
+48. die Verordnung betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in das Gebiet des vormaligen Königreichs Hannover vom 8. Mai 1867 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband III S. 307), zuletzt geändert durch Artikel IV des Gesetzes zur Änderung und Bereinigung des Bergrechts im Lande Niedersachsen vom 10. März 1978 (Niedersächsisches Gesetz- und Verordnungsblatt S. 253);
+
+49. die Verordnung betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in das mit der Preußischen Monarchie vereinigte Gebiet des vormaligen Kurfürstentums Hessen und der vormaligen freien Stadt Frankfurt, sowie der vormals Königlich Bayerischen Landestheile vom 1. Juni 1867 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband III S. 308);
+
+50. das Gesetz über die Bestellung von Salzabbaugerechtigkeiten in der Provinz Hannover vom 4. August 1904 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband III S. 359);
+
+51. das Gesetz betreffend die Abänderung des Allgemeinen Berggesetzes vom 24. Juni 1865 vom 18. Juni 1907 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband III S. 308);
+
+52. das Gesetz über den Bergwerksbetrieb ausländischer juristischer Personen und den Geschäftsbetrieb außerpreußischer Gewerkschaften vom 23. Juni 1909 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband III S. 309);
+
+53. das Gesetz über die Verleihung von Braunkohlenfeldern an den Staat vom 3. Januar 1924 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband II S. 701);
+
+54. das Phosphoritgesetz vom 16. Oktober 1934 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband II S. 702), zuletzt geändert durch Artikel 56 des Gesetzes zur Anpassung des Landesrechts an das Erste Gesetz zur Reform des Strafrechts, an das Gesetz über Ordnungswidrigkeiten und an das Einführungsgesetz zum Gesetz über Ordnungswidrigkeiten (Erstes Anpassungsgesetz) vom 24. Juni 1970 (Niedersächsisches Gesetz- und Verordnungsblatt S. 237);
+
+55. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband II S. 709);
+
+56. die Verordnung über die polizeiliche Beaufsichtigung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband II S. 703), zuletzt geändert durch Artikel III des Gesetzes zur Änderung und Bereinigung des Bergrechts im Lande Niedersachsen vom 10. März 1978 (Niedersächsisches Gesetz- und Verordnungsblatt S. 253);
+
+57. die Verordnung über Salze und Solquellen im Landkreis Holzminden (Regierungsbezirk Hildesheim) vom 4. Januar 1943 (Niedersächsisches Gesetz- und Verordnungsblatt, Sammelband II S. 710);
+
+Nordrhein-Westfalen
+
+58. das Allgemeine Berggesetz vom 24. Juni 1865 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 164), zuletzt geändert durch Artikel XXXIII des Zweiten Gesetzes zur Anpassung landesrechtlicher Straf- und Bußgeldvorschriften an das Bundesrecht vom 3. Dezember 1974 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 1504);
+
+59. das Gesetz betreffend die Abänderung des Allgemeinen Berggesetzes vom 24. Juni 1865 vom 18. Juni 1907 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 185);
+
+60. das Gesetz über den Bergwerksbetrieb ausländischer juristischer Personen und den Geschäftsbetrieb außerpreußischer Gewerkschaften vom 23. Juni 1909 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 185);
+
+61. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben und Tiefbohrungen vom 18. Dezember 1933 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 189), zuletzt geändert durch das Gesetz zur Änderung des Gesetzes über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben und Tiefbohrungen vom 15. Oktober 1974 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 1048);
+
+62. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen (Erdölgesetz) vom 12. Mai 1934 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 189), zuletzt geändert durch Artikel III des Vierten Gesetzes zur Änderung berggesetzlicher Vorschriften im Lande Nordrhein-Westfalen vom 11. Juni 1968 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 201);
+
+63. das Phosphoritgesetz vom 16. Oktober 1934 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 190), zuletzt geändert durch Artikel II des Vierten Gesetzes zur Änderung berggesetzlicher Vorschriften im Lande Nordrhein-Westfalen vom 11. Juni 1968 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 201);
+
+64. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 191);
+
+65. die Verordnung über die bergaufsichtliche Überwachung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 (Sammlung des in Nordrhein-Westfalen geltenden preußischen Rechts S. 192), zuletzt geändert durch die Dritte Verordnung zur Änderung der Verordnung über die bergaufsichtliche Überwachung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 7. September 1977 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 346);
+
+66. das Zweite Gesetz zur Änderung berggesetzlicher Vorschriften im Lande Nordrhein-Westfalen vom 25. Mai 1954 (Sammlung des bereinigten Landesrechts Nordrhein-Westfalen S. 694);
+
+67. die Verordnung über die Beaufsichtigung von Tiefbohrungen durch die Bergbehörden vom 1. April 1958 (Gesetz- und Verordnungsblatt für das Land Nordrhein-Westfalen S. 135);
+
+Rheinland-Pfalz
+
+68. das Allgemeine Berggesetz für das Land Rheinland-Pfalz (ABGRhPf) in der Fassung der Bekanntmachung vom 12. Februar 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 113), geändert durch Artikel 41 des Dritten Landesgesetzes zur Änderung strafrechtlicher Vorschriften (3. LStrafÄndG) vom 5. November 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 469);
+
+69. das Gesetz über die Bestrafung unbefugter Gewinnung oder Aneignung von Mineralien vom 26. März 1856 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 78), zuletzt geändert durch Artikel 67 des Dritten Landesgesetzes zur Änderung strafrechtlicher Vorschriften vom 5. November 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 469);
+
+70. die Verordnung, betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in das Gebiet des vormaligen Herzogtums Nassau (für den Regierungsbezirk Montabaur) vom 22. Februar 1867 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 113);
+
+71. die Verordnung, betreffend die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in die mit der Preußischen Monarchie vereinigten Landesteile der Großherzoglich Hessischen Provinz Oberhessen sowie in das Gebiet der vormaligen Landgrafschaft Hessen-Homburg, einschließlich des Oberamtsbezirks Meisenheim vom 22. Februar 1867 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 113);
+
+72. das Gesetz, betreffend die Abänderung des Berggesetzes vom 24. Juni 1865 (für die Regierungsbezirke Koblenz, Trier und Montabaur) vom 18. Juni 1907 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 114);
+
+73. das Gesetz über den Bergwerksbetrieb ausländischer juristischer Personen und den Geschäftsbetrieb außerpreußischer Gewerkschaften (für die Regierungsbezirke Koblenz, Trier und Montabaur) vom 23. Juni 1909 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 114);
+
+74. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben und Tiefbohrungen vom 18. Dezember 1933 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 118), zuletzt geändert durch Artikel 2 des Landesgesetzes über das Bergrecht im Lande Rheinland-Pfalz vom 3. Januar 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 1);
+
+75. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen - Erdölgesetz - vom 12. Mai 1934 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 119), zuletzt geändert durch Artikel 3 des Landesgesetzes über das Bergrecht im Lande Rheinland-Pfalz vom 3. Januar 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 1);
+
+76. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen - Erdölverordnung - vom 13. Dezember 1934 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 120), zuletzt geändert durch Artikel 5 des Landesgesetzes über das Bergrecht im Lande Rheinland-Pfalz vom 3. Januar 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 1);
+
+77. das Phosphoritgesetz vom 16. Oktober 1934 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 121), zuletzt geändert durch Artikel 4 des Landesgesetzes über das Bergrecht im Lande Rheinland-Pfalz vom 3. Januar 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 1);
+
+78. die Verordnung über die polizeiliche Beaufsichtigung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 in der Fassung der Bekanntmachung vom 27. November 1968 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz 1968, Sondernummer Koblenz, Trier, Montabaur S. 122), zuletzt geändert durch Artikel 5 des Landesgesetzes über das Bergrecht im Lande Rheinland-Pfalz vom 3. Januar 1974 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 1);
+
+79. die Landesverordnung über die Beaufsichtigung von Tiefbohrungen durch die Bergbehörden vom 29. Juli 1976 (Gesetz- und Verordnungsblatt für das Land Rheinland-Pfalz S. 215);
+
+Saarland
+
+80. das Allgemeine Berggesetz für die Preußischen Staaten vom 24. Juni 1865 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 705), zuletzt geändert durch Artikel 36 des Zweiten Gesetzes zur Änderung und Bereinigung von Straf- und Bußgeldvorschriften des Saarlandes vom 13. November 1974 (Amtsblatt des Saarlandes S. 1011);
+
+81. das Gesetz über die Bestrafung unbefugter Gewinnung oder Aneignung von Mineralien vom 26. März 1856 (Gesetz-Sammlung für die Königlichen Preußischen Staaten S. 203), zuletzt geändert durch Artikel 37 des Zweiten Gesetzes zur Änderung und Bereinigung von Straf- und Bußgeldvorschriften des Saarlandes vom 13. November 1974 (Amtsblatt des Saarlandes S. 1011);
+
+82. das Gesetz betreffend die Abänderung des Allgemeinen Berggesetzes vom 24. Juni 1865 vom 18. Juni 1907 (Preußische Gesetzsammlung S. 119), geändert durch § 8 Nr. 2 des Gesetzes zur Überführung der privaten Bergregale und Regalitätsrechte an den Staat vom 29. Dezember 1942 (Preußische Gesetzsammlung 1943 S. 1);
+
+83. das Gesetz über den Bergwerksbetrieb ausländischer juristischer Personen und den Geschäftsbetrieb außerpreußischer Gewerkschaften vom 23. Juni 1909 (Preußische Gesetzsammlung S. 619);
+
+84. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben und Tiefbohrungen vom 18. Dezember 1933 (Preußische Gesetzsammlung S. 493), zuletzt geändert durch Artikel 39 des Gesetzes Nr. 907 zur Änderung und Bereinigung von Straf- und Bußgeldvorschriften sowie zur Anpassung des Rechts des Saarlandes an das Erste Gesetz zur Reform des Strafrechts vom 13. März 1970 (Amtsblatt des Saarlandes S. 267);
+
+85. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen (Erdölgesetz) vom 12. Mai 1934 (Preußische Gesetzsammlung S. 257), zuletzt geändert durch § 15 des Gesetzes zur Änderung berggesetzlicher Vorschriften vom 24. September 1937 (Preußische Gesetzsammlung S. 93);
+
+86. das Phosphoritgesetz vom 16. Oktober 1934 (Preußische Gesetzsammlung S. 404), zuletzt geändert durch § 16 des Gesetzes zur Änderung berggesetzlicher Vorschriften vom 24. September 1937 (Preußische Gesetzsammlung S. 93);
+
+87. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934 (Preußische Gesetzsammlung S. 463), zuletzt geändert durch § 17 des Gesetzes zur Änderung berggesetzlicher Vorschriften vom 24. September 1937 (Preußische Gesetzsammlung S. 93);
+
+88. das Gesetz zur Änderung berggesetzlicher Vorschriften vom 24. September 1937 (Preußische Gesetzsammlung S. 93);
+
+89. die Verordnung über die polizeiliche Beaufsichtigung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 (Preußische Gesetzsammlung S. 19), geändert durch Verordnung vom 29. April 1980 (Amtsblatt des Saarlandes S. 549);
+
+90. das Gesetz über die Berechtigung zur Aufsuchung und Gewinnung von Eisen- und Manganerzen vom 10. Juli 1953 (Amtsblatt des Saarlandes S. 533), zuletzt geändert durch das Gesetz zur Änderung des Gesetzes über die Berechtigung zur Aufsuchung und Gewinnung von Eisen- und Manganerzen vom 11. Dezember 1956 (Amtsblatt des Saarlandes S. 1657);
+
+Schleswig-Holstein
+
+91. das Allgemeine Berggesetz für die Preußischen Staaten vom 24. Juni 1865 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-1), zuletzt geändert durch Artikel 45 des Gesetzes zur Anpassung des schleswig-holsteinischen Landesrechts an das Zweite Gesetz zur Reform des Strafrechts und andere straf- und bußgeldrechtliche Vorschriften des Bundes vom 9. Dezember 1974 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 453);
+
+92. das Gesetz über die Einführung des Allgemeinen Berggesetzes für die Preußischen Staaten vom 24. Juni 1865 in das Gebiet des Herzogtums Lauenburg vom 6. Mai 1868 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-2);
+
+93. das Gesetz über die Einführung des Allgemeinen Berggesetzes vom 24. Juni 1865 in das Gebiet der Herzogtümer Schleswig und Holstein vom 12. März 1869 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-3);
+
+94. das Gesetz über die Abänderung des Allgemeinen Berggesetzes vom 24. Juni 1865 vom 18. Juni 1907 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-4);
+
+95. das Gesetz über die Beaufsichtigung von unterirdischen Mineralgewinnungsbetrieben, Tiefspeichern und Tiefbohrungen vom 18. Dezember 1933 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-5), zuletzt geändert durch Artikel 46 des Gesetzes zur Anpassung des schleswig-holsteinischen Landesrechts an das Zweite Gesetz zur Reform des Strafrechts und andere straf- und bußgeldrechtliche Vorschriften des Bundes vom 9. Dezember 1974 (Gesetz- und Verordnungsblatt für Schleswig-Holstein S. 453);
+
+96. das Gesetz zur Erschließung von Erdöl und anderen Bodenschätzen (Erdölgesetz) vom 12. Mai 1934 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-6);
+
+97. das Phosphoritgesetz vom 16. Oktober 1934 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-7);
+
+98. die Verordnung über die Berechtigung zur Aufsuchung und Gewinnung von Erdöl und anderen Bodenschätzen (Erdölverordnung) vom 13. Dezember 1934; (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-7-1);
+
+99. die Verordnung über die polizeiliche Beaufsichtigung der bergbaulichen Nebengewinnungs- und Weiterverarbeitungsanlagen durch die Bergbehörden vom 22. Januar 1938 (Sammlung des schleswig-holsteinischen Landesrechts 1971, Gl.-Nr. 750-1-1).
+
 (2) Die Vorschriften des Landesrechts über die grundbuchmäßige Behandlung von Bergbauberechtigungen, einschließlich der Vorschriften über die Einrichtung und Führung der Berggrundbücher, bleiben unberührt, soweit sie nicht in den in Absatz 1 aufgeführten Gesetzen und Verordnungen enthalten sind. Die Länder können in dem in Satz 1 genannten Bereich auch neue Vorschriften erlassen und die bestehenden Vorschriften des Landesrechts aufheben oder ändern.
 
 (3) Verordnungen (Berg(polizei)verordnungen), die vor dem Inkrafttreten dieses Gesetzes ganz oder teilweise auf Grund der durch Absatz 1 aufgehobenen Vorschriften erlassen worden sind, und die zugehörigen gesetzlichen Bußgeldvorschriften, gelten bis zu ihrer Aufhebung fort, soweit nicht deren Gegenstände in diesem Gesetz geregelt sind oder soweit sie nicht mit den Vorschriften dieses Gesetzes in Widerspruch stehen. Die Landesregierungen oder die von ihnen nach § 68 Abs. 1 bestimmten Stellen werden ermächtigt, die jeweils in ihrem Land geltenden, nach Satz 1 aufrechterhaltenen Vorschriften durch Rechtsverordnung aufzuheben, soweit von ihnen über die darin geregelten Gegenstände Bergverordnungen auf Grund des § 68 Abs. 1 erlassen werden. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, die nach Satz 1 aufrechterhaltenen Vorschriften durch Rechtsverordnung mit Zustimmung des Bundesrates aufzuheben, soweit über die darin geregelten Gegenstände Bergverordnungen auf Grund des § 68 Abs. 2 erlassen werden.
+
+(4) Soweit in Gesetzen und Verordnungen des Bundes auf die nach Absatz 1 oder § 175 außer Kraft getretenen Vorschriften verwiesen wird, treten an ihre Stelle die entsprechenden Vorschriften dieses Gesetzes.
 
 ### § 177 — (weggefallen)
 
@@ -2187,4 +3093,60 @@ Auf Mutungen, die bei Inkrafttreten dieses Gesetzes bereits eingelegt sind und a
 
 Dieses Gesetz tritt am 1. Januar 1982 in Kraft. Abweichend hiervon treten die §§ 32, 65 bis 68, 122 Abs. 4, §§ 123, 125 Abs. 4, § 129 Abs. 2, § 131 Abs. 2, §§ 141 und 176 Abs. 3 Satz 2 und 3 am Tage nach der Verkündung des Gesetzes in Kraft.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel V Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1003) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: Bundesberggesetz vom 13. August 1980 (BGBl. I S. 1310), zuletzt geändert durch Gesetz vom 12. Februar 1990 (BGBl. I S. 215), mit folgenden Maßgaben:
+
+a) (weggefallen)
+
+b) Untersuchungs-, Gewinnungs- und Speicherrechte des Staates im Sinne des § 5 Abs. 2 bis 4 des Berggesetzes der Deutschen Demokratischen Republik, die Dritten zur Ausübung übertragen worden sind (alte Rechte), werden nach Maßgabe der Buchstaben c) bis g) aufrechterhalten. Soweit sich daraus nichts anderes ergibt, erlischt das Untersuchungs-, Gewinnungs- und Speicherrecht des Staates im Sinne des § 5 des Berggesetzes der Deutschen Demokratischen Republik.
+
+c) Untersuchungsrechte erlöschen zwölf Monate nach dem Tage des Wirksamwerdens des Beitritts. § 14 Abs. 1 ist für die Erteilung einer Erlaubnis und insoweit mit der Maßgabe entsprechend anzuwenden, daß an die Stelle des Inhabers einer Erlaubnis der durch ein Lagerstätteninteressengebiet Begünstigte tritt, das auf der Grundlage der Lagerstättenwirtschaftsanordnung vom 15. März 1971 (GBl. II Nr. 34 S. 279) festgelegt worden ist.
+
+d) (1) bis (3) (weggefallen)
+
+(4) Ein bestätigtes Gewinnungsrecht gilt für die Bodenschätze, die Zeit und den Bereich, für die es bestätigt wird,
+
+1. in den Fällen des Absatzes 2 Nr. 1.1. und 1.2. erster und dritter Anstrich als Bewilligung im Sinne des § 8,
+
+2. im Falle des Absatzes 2 Nr. 1.2. zweiter Anstrich als Bergwerkseigentum im Sinne des § 151.
+
+(5) Die §§ 75 und 76 gelten für bestätigte alte Rechte sinngemäß.
+
+(6) Nicht oder nicht fristgemäß angemeldete Rechte erlöschen mit Fristablauf. Rechte, denen die Bestätigung versagt wird, erlöschen mit dem Eintritt der Unanfechtbarkeit der Versagung.
+
+(7) Bergrechtliche Pflichten aus einem bis zum Tage des Wirksamwerdens des Beitritts ausgeübten Gewinnungsrecht bleiben von einer das bisherige Gewinnungsrecht nicht voll umfassenden Bestätigung unberührt. Ist die Rechtsnachfolge in bergrechtlichen Pflichten strittig, stellt die für die Bestätigung zuständige Behörde die Verantwortung fest. Die Rechtsnachfolger sind verpflichtet, die dazu erforderlichen Auskünfte zu erteilen.
+
+e) Für Gewinnungsrechte an anderen mineralischen Rohstoffen gilt Buchstabe d) entsprechend
+
+mit folgenden Maßgaben:
+
+aa) und bb) (weggefallen)
+
+cc) Die Übertragung der Bewilligung (§ 22) bedarf der Zustimmung des Grundeigentümers. Eine Verleihung von Bergwerkseigentum ist ausgeschlossen. § 31 findet keine Anwendung.
+
+f) Auf Untersuchungen des Untergrundes und auf Untergrundspeicher findet § 126 mit der Maßgabe Anwendung, daß auch die Vorschriften der §§ 107 bis 125 entsprechende Anwendung finden.
+
+g) § 153 Satz 2 und 3 und die §§ 159 und 160 finden auf bestätigte alte Rechte entsprechende Anwendung.
+
+h) Die §§ 50 bis 62 und 169 sind mit folgender Maßgabe anzuwenden:
+
+aa) Technische Betriebspläne, die am Tage des Wirksamwerdens des Beitritts nach dem Berggesetz der Deutschen Demokratischen Republik und den auf Grund dieses Gesetzes erlassenen Vorschriften genehmigt sind, gelten, soweit im folgenden nichts anderes bestimmt ist, für die Dauer ihrer Laufzeit, höchstens jedoch bis zum 31. Dezember 1991 als im Sinne der §§ 50 bis 56 zugelassen. Technische Betriebspläne mit einer Laufzeit bis längstens zum 31. Dezember 1990 können bei Fortführung des Vorhabens ohne wesentliche Veränderung nach Maßgabe des bis zum Tage des Wirksamwerdens des Beitritts geltenden Rechts bis längstens 31. Dezember 1991 verlängert werden. Technische Betriebspläne für die am Tage des Wirksamwerdens des Beitritts laufende oder künftige Einstellung eines Betriebes, die vor dem 1. Oktober 1990 genehmigt worden sind, sind innerhalb einer Frist von vier Monaten nach dem Tage des Wirksamwerdens des Beitritts der zuständigen Behörde zur Zulassung als Abschlußbetriebsplan einzureichen; § 169 Abs. 1 Nr. 2 Satz 2 gilt entsprechend. Für Tätigkeiten und Einrichtungen im Sinne der §§ 2, 126 bis 129 und 131, die erst mit dem Wirksamwerden des Beitritts der Betriebsplanpflicht unterliegen, gilt § 169 Abs. 1 Nr. 1 und 2 entsprechend. § 169 Abs. 2 Satz 2 findet keine Anwendung. In allen Fällen ist der Nachweis der Berechtigung im Sinne des § 55 Abs. 1 Satz 1 Nr. 1 unverzüglich nach der Entscheidung über die Bestätigung, bei Erlaubnissen innerhalb von zwölf Monaten nach dem Tage des Wirksamwerdens des Beitritts zu führen.
+
+bb) § 52 Abs. 2a gilt nicht für Vorhaben, bei denen das Verfahren zur Zulassung des Betriebes, insbesondere zur Genehmigung eines technischen Betriebsplanes, am Tage des Wirksamwerdens des Beitritts bereits begonnen war.
+
+cc) (weggefallen)
+
+i) Festgesetzte Bergbauschutzgebiete im Sinne des § 11 des Berggesetzes der Deutschen Demokratischen Republik, bei denen nach Feststellung der für die Zulassung von Betriebsplänen zuständigen Behörde innerhalb der nächsten fünfzehn Jahre eine bergbauliche Inanspruchnahme von Grundstücken zu erwarten ist, gelten für den Bereich des Feldes, für das das Gewinnungsrecht bestätigt worden ist, als Baubeschränkungsgebiete nach §§ 107 bis 109 mit der Maßgabe, daß § 107 Abs. 4 unabhängig von den Voraussetzungen für die Festsetzung der Bergbauschutzgebiete gilt, aber erstmalig ab 1. Januar 1995 anzuwenden ist, es sei denn, daß der durch die Baubeschränkung begünstigte Unternehmer eine frühere Aufhebung beantragt. Im übrigen gelten Bergbauschutzgebiete mit dem Tage des Wirksamwerdens des Beitritts als aufgehoben. Das Register der nach Satz 1 als Baubeschränkungsgebiete geltenden Bergbauschutzgebiete gilt als archivmäßige Sicherung nach § 107 Abs. 2.
+
+k) § 112 findet mit der Maßgabe Anwendung, daß als Verstoß auch die Unterlassung oder die nicht ordnungsgemäße Durchführung von Maßnahmen im Sinne der §§ 110 oder 111 gilt, sofern diese vor dem Tage des Wirksamwerdens des Beitritts in bergbaulichen Stellungnahmen gefordert wurde, zu deren Einholung der Bauherr nach dem Berggesetz der Deutschen Demokratischen Republik und den dazu erlassenen Rechtsvorschriften verpflichtet war. Die §§ 114 bis 124 gelten mit der Maßgabe, daß die Haftung nach diesen Vorschriften nur für die Schäden gilt, die ausschließlich ab dem Tage des Wirksamwerdens des Beitritts verursacht werden. Im übrigen sind die für derartige Schäden vor dem Tage des Beitritts geltenden Vorschriften der Deutschen Demokratischen Republik anzuwenden. An die Stelle der in § 124 Abs. 2 enthaltenen planungsrechtlichen Verfahrensabschnitte treten die entsprechenden Verfahrensabschnitte nach dem fortgeltenden Recht der Deutschen Demokratischen Republik, soweit nicht Recht des Gebiets, in dem das Bundesberggesetz schon vor dem Beitritt gegolten hat, auf das in Artikel 3 des Vertrages genannte Gebiet übergeleitet wird.
+
+l) Soweit im übrigen auf Rechtsvorschriften verwiesen wird, die nicht auf das in Artikel 3 des Vertrages genannte Gebiet übergeleitet werden, treten an deren Stelle die entsprechenden Vorschriften des fortgeltenden Rechts der Deutschen Demokratischen Republik.
+
+m) Der Bundesminister für Wirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
+
+aa) eine andere Zuordnung der in Buchstabe a) erfaßten mineralischen Rohstoffe, soweit dies die im Verhältnis zu § 3 Abs. 3 und 4 geltenden anderen oder unbestimmten Kriterien erfordern,
+
+bb) eine Verlängerung der in diesem Gesetz geforderten Fristen um höchstens sechs Monate, soweit das mit Rücksicht auf die erforderliche Anpassung geboten ist,
+
+cc) nähere Einzelheiten zur Aufrechterhaltung und Bestätigung alter Rechte im Sinne des Buchstaben b) sowie für die nach Buchstabe i) als Baubeschränkungsgebiete geltenden Bergbauschutzgebiete und zu deren Aufhebung.

@@ -2,7 +2,8 @@
 
 **Abkürzung:** PfandLV
 **Ausfertigungsdatum:** 1961-02-01
-**Stand:** Neugefasst durch Bek. v. 1.6.1976 I 1334;
+**Stand:** zuletzt geändert durch Art. 12 V v. 11.12.2024 I Nr. 411
+**Hinweis:** Neugefasst durch Bek. v. 1.6.1976 I 1334;
 
 ---
 
@@ -32,7 +33,17 @@ Die Erlaubnis zum Betrieb des Gewerbes eines Pfandleihers gilt für den Geltungs
 
 7. Tag der Einlösung,
 
-8. Bezeichnung des Pfandes nach Zahl und Art sowie die zur Unterscheidung geeigneten Angaben, wie Maß, Fabrikmarke und -nummer, bei Gold- und Silbersachen Gewicht und etwaiger Feingehaltsstempel, bei Kraftfahrzeugen und Kraftfahrzeuganhängerna)Art, Hersteller und Typ,b)amtliches Kennzeichen,c)Fabriknummer des Fahrgestells und des Motors,d)Anzahl der Ersatzreifen,e)Nutzlast (nur für Lastkraftwagen und Kraftfahrzeuganhänger), Art, Hersteller und Typ, amtliches Kennzeichen, Fabriknummer des Fahrgestells und des Motors, Anzahl der Ersatzreifen, Nutzlast (nur für Lastkraftwagen und Kraftfahrzeuganhänger),
+8. Bezeichnung des Pfandes nach Zahl und Art sowie die zur Unterscheidung geeigneten Angaben, wie Maß, Fabrikmarke und -nummer, bei Gold- und Silbersachen Gewicht und etwaiger Feingehaltsstempel, bei Kraftfahrzeugen und Kraftfahrzeuganhängern
+
+a) Art, Hersteller und Typ,
+
+b) amtliches Kennzeichen,
+
+c) Fabriknummer des Fahrgestells und des Motors,
+
+d) Anzahl der Ersatzreifen,
+
+e) Nutzlast (nur für Lastkraftwagen und Kraftfahrzeuganhänger),
 
 9. Zahlungen des Verpfänders,
 
@@ -57,6 +68,8 @@ Die Erlaubnis zum Betrieb des Gewerbes eines Pfandleihers gilt für den Geltungs
 1. er sich wegen seiner Forderungen auf Rückzahlung des Darlehens sowie auf Zahlung von Zinsen, Vergütungen und Kosten nur aus dem Pfand befriedigen darf,
 
 2. er berechtigt ist, drei Jahre nach Ablauf des Jahres, in dem das Pfand verwertet worden ist, den Teil des Erlöses, der ihm nicht zu seiner Befriedigung gebührt und nicht an den Verpfänder ausgezahlt worden ist, an die zuständige Behörde abzuführen oder sich daraus nach Maßgabe des § 11 Abs. 2 zu befriedigen, und daß damit dieser Teil des Erlöses verfällt.
+
+Er darf für die Fälligkeit des Darlehens keine kürzere Frist als drei Monate vereinbaren.
 
 (2) Ist der Überbringer nicht der Verpfänder, so darf der Pfandleiher das Pfand nur annehmen, wenn ihm der Überbringer eine schriftliche Vollmacht des Verpfänders aushändigt.
 
@@ -96,6 +109,8 @@ Der Pfandleiher hat das Pfand mindestens zum doppelten Betrag des Darlehens gege
 
 3. die notwendigen Kosten der Verwertung.
 
+Wird das Darlehen in Teilbeträgen zurückgezahlt, sind die Zinsen und die Vergütungen für die Kosten des Geschäftsbetriebs nach dem noch geschuldeten Teil des Darlehens zu berechnen.
+
 (2) Kosten des Geschäftsbetriebs im Sinne des Absatzes 1 sind nicht
 
 1. Prämien für eine auf Verlangen des Verpfänders abgeschlossene besondere Versicherung,
@@ -126,7 +141,15 @@ Ordnungswidrig im Sinne des § 144 Absatz 2 Nummer 1b der Gewerbeordnung handelt
 
 1. einer Vorschrift des § 3 Abs. 1, 2 oder 3 über Aufzeichnungen, Unterlagen und Belege zuwiderhandelt,
 
-2. einer Vorschrifta)des § 5 über die Annahme des Pfandes und die Fälligkeit des Darlehens,b)des § 6 über die Aushändigung, den Inhalt und die Erneuerung des Pfandscheins oderc)des § 7 Abs. 1 oder 2 über die Numerierung und die Aufbewahrung des Pfandes oder des § 7 Abs. 4 über das Versehen des Pfandes mit einem Vermerk des § 5 über die Annahme des Pfandes und die Fälligkeit des Darlehens, des § 6 über die Aushändigung, den Inhalt und die Erneuerung des Pfandscheins oder des § 7 Abs. 1 oder 2 über die Numerierung und die Aufbewahrung des Pfandes oder des § 7 Abs. 4 über das Versehen des Pfandes mit einem Vermerk zuwiderhandelt,
+2. einer Vorschrift
+
+a) des § 5 über die Annahme des Pfandes und die Fälligkeit des Darlehens,
+
+b) des § 6 über die Aushändigung, den Inhalt und die Erneuerung des Pfandscheins oder
+
+c) des § 7 Abs. 1 oder 2 über die Numerierung und die Aufbewahrung des Pfandes oder des § 7 Abs. 4 über das Versehen des Pfandes mit einem Vermerk
+
+zuwiderhandelt,
 
 3. entgegen § 8 ein Pfand nicht vorschriftsmäßig versichert,
 
@@ -155,3 +178,28 @@ Ordnungswidrig im Sinne des § 144 Absatz 2 Nummer 1b der Gewerbeordnung handelt
 (2) (weggefallen)
 
 ### Anlage — (zu § 10 Abs. 1 Nr. 2)
+
+Fundstelle des Originaltextes: BGBl. I 1976, 1340; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Für die Kosten des Geschäftsbetriebs darf der Pfandleiher höchstens fordern, vereinbaren oder sich gewähren lassen
+
+| 1. | eine monatliche Vergütung von |  |
+| --- | --- | --- |
+|  | Euro 1,00 | bei einem Darlehen bis einschließlich |
+|  | Euro 15,00 |  |
+|  | Euro 1,50 | bei einem Darlehen bis einschließlich |
+|  | Euro 30,00 |  |
+|  | Euro 2,00 | bei einem Darlehen bis einschließlich |
+|  | Euro 50,00 |  |
+|  | Euro 2,50 | bei einem Darlehen bis einschließlich |
+|  | Euro 100,00 |  |
+|  | Euro 3,50 | bei einem Darlehen bis einschließlich |
+|  | Euro 150,00 |  |
+|  | Euro 4,50 | bei einem Darlehen bis einschließlich |
+|  | Euro 200,00 |  |
+|  | Euro 5,50 | bei einem Darlehen bis einschließlich |
+|  | Euro 250,00 |  |
+|  | Euro 6,50 | bei einem Darlehen bis einschließlich |
+|  | Euro 300,00. |  |
+|  | Bei einem Darlehen, das den Betrag von 300 Euro übersteigt, unterliegt die monatliche Vergütung der freien Vereinbarung. |  |
+| 2. | Neben der in Nummer 1 genannten monatlichen Vergütung kann für die Aufbewahrung, Pflege und Versicherung von Fahrrädern mit Hilfsmotor, Kleinkrafträdern, Krafträdern mit und ohne Beiwagen, Kraftwagen, Zugmaschinen und Kraftfahrzeuganhängern eine tägliche Vergütung vereinbart werden. |  |

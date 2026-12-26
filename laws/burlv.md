@@ -2,7 +2,8 @@
 
 **Abkürzung:** BUrlV
 **Ausfertigungsdatum:** 1954-08-06
-**Stand:** Neugefasst durch Bek. v. 11.11.2004 I 2831;
+**Stand:** Zuletzt geändert durch Art. 6 V v. 16.8.2021 I 3582
+**Hinweis:** Neugefasst durch Bek. v. 11.11.2004 I 2831;
 
 ---
 
@@ -36,6 +37,8 @@ Urlaubsjahr ist das Kalenderjahr. Für die bei den Postnachfolgeunternehmen besc
 
 2. einer Freistellung von der Arbeit nach § 9 der Arbeitszeitverordnung
 
+um ein Zwölftel gekürzt.
+
 (4) Arbeitstage im Sinne dieser Verordnung sind alle Kalendertage, an denen die Beamtin oder der Beamte Dienst zu leisten hat. Endet ein Dienst erst am folgenden Kalendertag, gilt als Arbeitstag nur der Kalendertag, an dem der Dienst begonnen hat. Ein nach Absatz 1 als Erholungsurlaub zustehender Arbeitstag entspricht einem Fünftel der jeweiligen regelmäßigen Arbeitszeit der Beamtin oder des Beamten; ändert sich deren Dauer im Laufe eines Monats, ist die höhere Dauer für den ganzen Monat anzusetzen.
 
 (5) Ist die regelmäßige Arbeitszeit im Durchschnitt des Urlaubsjahres auf mehr oder weniger als fünf Tage in der Kalenderwoche verteilt, ist der Urlaubsanspruch nach Absatz 1 entsprechend umzurechnen. Bei der Umrechnung auf eine Sechs-Tage-Woche gelten alle Kalendertage, die nicht Sonntage sind, als Arbeitstage; ausgenommen sind gesetzlich anerkannte Feiertage, Heiligabend und Silvester, soweit diese zu einer Verminderung der regelmäßigen Arbeitszeit führen. In Verwaltungen, in denen die Verteilung der regelmäßigen Arbeitszeit häufig wechselt, kann der Erholungsurlaub generell auf der Grundlage einer Sechs-Tage-Woche berechnet werden.
@@ -61,6 +64,8 @@ Urlaubsjahr ist das Kalenderjahr. Für die bei den Postnachfolgeunternehmen besc
 4. Dienstunfähigkeit nach § 44 des Bundesbeamtengesetzes,
 
 5. begrenzte Dienstfähigkeit nach § 45 des Bundesbeamtengesetzes.
+
+Satz 1 Nummer 4 findet nur Anwendung, wenn eine erneute Berufung in das Beamtenverhältnis nach § 46 des Bundesbeamtengesetzes erfolgt.
 
 (2) Der Urlaubsanspruch, der über den Urlaubsanspruch hinausgeht, der nach Absatz 1 unberührt bleibt, ist ab dem Zeitpunkt des Übergangs im selben Verhältnis zu verringern wie die Zahl der wöchentlichen Arbeitstage. Das gilt nicht, wenn der Erholungsurlaub nach Stunden berechnet wird.
 
@@ -122,6 +127,8 @@ Urlaubsjahr ist das Kalenderjahr. Für die bei den Postnachfolgeunternehmen besc
 
 2. im Kalendermonat mindestens 35 Stunden Dienst in der Zeit zwischen 20 Uhr und 6 Uhr (Nachtdienststunden) leisten.
 
+Dienst zu wechselnden Zeiten wird geleistet, wenn mindestens viermal im Kalendermonat die Differenz zwischen den Anfangsuhrzeiten zweier Dienste mindestens 7 und höchstens 17 Stunden beträgt. Bereitschaftsdienst gilt nicht als Dienst im Sinne dieser Vorschrift. Geleistete Nachtdienststunden, die nicht für einen halben Arbeitstag Zusatzurlaub ausreichen, und Nachtdienststunden, die in einem Kalendermonat über 35 Nachtdienststunden hinaus geleistet worden sind, werden jeweils in den folgenden Kalendermonat übertragen. Der Übertrag ist auf 70 Nachtdienststunden begrenzt. Im Urlaubsjahr werden bis zu sechs Arbeitstage Zusatzurlaub gewährt. Es werden nur ganze Arbeitstage Zusatzurlaub gewährt. Absatz 5 bleibt unberührt. § 5 Absatz 5 ist nicht anzuwenden.
+
 (2) Soweit Beamtinnen und Beamte die Voraussetzungen des Absatzes 1 Satz 1 nicht erfüllen, erhalten sie für jeweils 100 geleistete Nachtdienststunden einen Arbeitstag Zusatzurlaub. Im Urlaubsjahr werden bis zu sechs Arbeitstage Zusatzurlaub gewährt. Nachtdienststunden, die nicht durch die Gewährung eines Arbeitstages Zusatzurlaub abgegolten sind, und Nachtdienststunden, die in einem Urlaubsjahr über 600 Nachtdienststunden hinaus geleistet worden sind, werden in das folgende Urlaubsjahr übertragen. Der Übertrag ist auf 100 Nachtdienststunden begrenzt. Absatz 5 bleibt unberührt. § 5 Absatz 5 ist nicht anzuwenden.
 
 (3) Bei Teilzeitbeschäftigung verringern sich die für die Gewährung von Zusatzurlaub erforderlichen Nachtdienststunden entsprechend dem Verhältnis zwischen der ermäßigten und der regelmäßigen wöchentlichen Arbeitszeit. § 5 Absatz 4 Satz 3 gilt entsprechend. Der Zusatzurlaub ist nach Stunden zu berechnen. Für die Umrechnung entspricht ein als Zusatzurlaub zustehender Arbeitstag der ermäßigten wöchentlichen Arbeitszeit, geteilt durch die Zahl der Wochentage, auf die die ermäßigte Arbeitszeit verteilt ist.
@@ -153,6 +160,8 @@ Der Zusatzurlaub für Dienst zu wechselnden Zeiten wird nicht gewährt
 2. Beamtinnen und Beamten, die sich zwischen Dienstende und nächstem Dienstbeginn an Bord von ruhenden Schiffen oder auf ruhenden schwimmenden Geräten bereithalten,
 
 3. Beamtinnen und Beamten, die an Bord von Schiffen oder auf schwimmenden Geräten zur Bord- und Hafenwache oder zur Ankerwache eingesetzt sind.
+
+Dauert mindestens ein Viertel der Schichten, die Beamtinnen und Beamte der Feuerwehr oder des Wachdienstes leisten, weniger als 24, aber mehr als 11 Stunden, erhalten sie für je fünf Monate Schichtdienst im Urlaubsjahr einen Arbeitstag Zusatzurlaub; § 12 Absatz 5 ist nicht anzuwenden.
 
 ### § 15 — Geltungsbereich
 

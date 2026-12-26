@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 12. Juli 2001 zwischen der
-Bundesrepublik Deutschland und der Volksrepublik China
-über Sozialversicherung
+# Gesetz zu dem Abkommen vom 12. Juli 2001 zwischen der Bundesrepublik Deutschland und der Volksrepublik China über Sozialversicherung
 
 **Abkürzung:** SVAbkCHNG
 **Ausfertigungsdatum:** 2002-01-17
@@ -19,11 +17,11 @@ Dem in Peking am 12. Juli 2001 unterzeichneten Abkommen zwischen der Bundesrepub
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vereinbarungen zur Durchführung des Abkommens in Kraft zu setzen oder in Ermangelung solcher Vereinbarungen das Nähere zu regeln. Dabei können zur Anwendung und Durchführung des Abkommens insbesondere über folgende Gegenstände Regelungen getroffen werden:
 
-1.
+1. Aufklärungs-, Anzeige- und Mitteilungspflichten sowie das Bereitstellen von Beweismitteln zwischen den mit der Durchführung des Abkommens befassten Stellen sowie zwischen diesen und den betroffenen Personen,
 
-2.
+2. das Ausstellen, die Vorlage und Übermittlung von Bescheinigungen sowie die Verwendung von Vordrucken,
 
-3.
+3. die Zuständigkeit der Versicherungsträger oder anderer im Abkommen genannter Stellen und Behörden.
 
 ### Art 3
 

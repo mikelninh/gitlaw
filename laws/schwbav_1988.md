@@ -12,13 +12,66 @@ Auf Grund des § 11 Abs. 3 Satz 3, § 12 Abs. 2 und § 33 Abs. 2 Satz 5 des Schw
 
 ### Inhaltsübersicht
 
+|  | Erster Abschnitt |
+| --- | --- |
+|  | (weggefallen) |
+| §§ 1 bis 13 | (weggefallen) |
+|  | Zweiter Abschnitt |
+|  | Förderung der Teilhabe schwerbehinderter Menschen am Arbeitsleben aus Mitteln der Ausgleichsabgabe durch die Hauptfürsorgestellen |
+| § 14 | Verwendungszwecke |
+|  | 1. Unterabschnitt Leistungen zur Förderung des Arbeits- und Ausbildungsplatzangebots für schwerbehinderte Menschen |
+| § 15 | Leistungen an Arbeitgeber zur Schaffung von Arbeits- und Ausbildungsplätzen für schwerbehinderte Menschen |
+| § 16 | Arbeitsmarktprogramme für schwerbehinderte Menschen |
+|  | 2. Unterabschnitt Leistungen zur begleitenden Hilfe im Arbeitsleben |
+| § 17 | Leistungsarten |
+| § 18 | Leistungsvoraussetzungen |
+|  | I. Leistungen an schwerbehinderte Menschen |
+| § 19 | Technische Arbeitshilfen |
+| § 20 | Hilfen zum Erreichen des Arbeitsplatzes |
+| § 21 | Hilfen zur Gründung und Erhaltung einer selbständigen beruflichen Existenz |
+| § 22 | Hilfen zur Beschaffung, Ausstattung und Erhaltung einer behinderungsgerechten Wohnung |
+| § 23 | (aufgehoben) |
+| § 24 | Hilfen zur Teilnahme an Maßnahmen zur Erhaltung und Erweiterung beruflicher Kenntnisse und Fertigkeiten |
+| § 25 | Hilfen in besonderen Lebenslagen |
+|  | II. Leistungen an Arbeitgeber |
+| § 26 | Leistungen zur behinderungsgerechten Einrichtung von Arbeits- und Ausbildungsplätzen für Schwerbehinderte |
+| § 26a | Zuschüsse zu den Gebühren bei der Berufsausbildung besonders betroffener schwerbehinderter Jugendlicher und junger Erwachsener |
+| § 26b | Prämien und Zuschüsse zu den Kosten der Berufsausbildung behinderter Jugendlicher und junger Erwachsener |
+| § 26c | Prämien zur Einführung eines betrieblichen Eingliederungsmanagements |
+| § 27 | Leistungen bei außergewöhnlichen Belastungen |
+|  | III. Sonstige Leistungen |
+| § 27a | Leistungen an Integrationsfachdienste |
+| § 28 | Leistungen zur Durchführung der psychosozialen Betreuung schwerbehinderter Menschen |
+| § 28a | Leistungen an Integrationsprojekte |
+| § 29 | Leistungen zur Durchführung von Aufklärungs-, Schulungs- und Bildungsmaßnahmen |
+|  | 3. Unterabschnitt (weggefallen) |
+| §§ 30 bis 34 | (weggefallen) |
+|  | Dritter Abschnitt |
+|  | Ausgleichsfonds |
+|  | 1. Unterabschnitt Gestaltung des Ausgleichsfonds |
+| § 35 | Rechtsform |
+| § 36 | Weiterleitung der Mittel an den Ausgleichsfonds |
+| § 37 | Anwendung der Vorschriften der Bundeshaushaltsordnung |
+| § 38 | Aufstellung eines Wirtschaftsplans |
+| § 39 | Feststellung des Wirtschaftsplans |
+| § 40 | Ausführung des Wirtschaftsplans |
+|  | 2. Unterabschnitt Förderung der Teilhabe schwerbehinderter Menschen am Arbeitsleben aus Mitteln des Ausgleichsfonds |
+| § 41 | Verwendungszwecke |
+|  | 3. Unterabschnitt Verfahren zur Vergabe der Mittel des Ausgleichsfonds |
+| § 42 | Anmeldeverfahren und Anträge |
+| § 43 | Vorschlagsrecht des Beirates |
+| § 44 | Entscheidung |
+| § 45 | Vorhaben des Bundesministeriums für Arbeit und Soziales |
+|  | Vierter Abschnitt |
+|  | Schlußvorschriften |
+| § 46 | Übergangsvorschrift |
+| § 47 | Inkrafttreten, Außerkrafttreten |
+
 ## Erster Abschnitt: (weggefallen)
 
 ### (XXXX) §§ 1 bis 13 — (weggefallen)
 
-## Zweiter Abschnitt: Förderung der Teilhabe
-schwerbehinderter Menschen am Arbeitsleben aus Mitteln
-der Ausgleichsabgabe durch die Integrationsämter
+## Zweiter Abschnitt: Förderung der Teilhabe schwerbehinderter Menschen am Arbeitsleben aus Mitteln der Ausgleichsabgabe durch die Integrationsämter
 
 ### § 14 — Verwendungszwecke
 
@@ -40,16 +93,27 @@ der Ausgleichsabgabe durch die Integrationsämter
 
 (3) Die Integrationsämter können sich an der Förderung von Vorhaben nach § 41 Absatz 1 Nummer 4 bis 6 durch den Ausgleichsfonds beteiligen.
 
-## 1. Unterabschnitt: Leistungen zur Förderung des
-Arbeits- und Ausbildungsplatzangebots für schwerbehinderte Menschen
+## 1. Unterabschnitt: Leistungen zur Förderung des Arbeits- und Ausbildungsplatzangebots für schwerbehinderte Menschen
 
 ### § 15 — Leistungen an Arbeitgeber zur Schaffung von Arbeits- und Ausbildungsplätzen für schwerbehinderte Menschen
 
 (1) Arbeitgeber können Darlehen oder Zuschüsse bis zur vollen Höhe der entstehenden notwendigen Kosten zu den Aufwendungen für folgende Maßnahmen erhalten:
 
-1. die Schaffung neuer geeigneter, erforderlichenfalls behinderungsgerecht ausgestatteter Arbeitsplätze in Betrieben oder Dienststellen für schwerbehinderte Menschen,a)die ohne Beschäftigungspflicht oder über die Beschäftigungspflicht hinaus (§ 154 des Neunten Buches Sozialgesetzbuch) eingestellt werden sollen,b)die im Rahmen der Erfüllung der besonderen Beschäftigungspflicht gegenüber im Arbeits- und Berufsleben besonders betroffenen schwerbehinderten Menschen (§ 154 Absatz 1 Satz 2 und § 155 des Neunten Buches Sozialgesetzbuch) eingestellt werden sollen,c)die nach einer längerfristigen Arbeitslosigkeit von mehr als 12 Monaten eingestellt werden sollen,d)die im Anschluß an eine Beschäftigung in einer anerkannten Werkstatt für behinderte Menschen eingestellt werden sollen odere)die zur Durchführung von Maßnahmen der besonderen Fürsorge und Förderung nach § 164 Absatz 3 Satz 1, Absatz 4 Satz 1 Nummer 1, 4 und 5 und Absatz 5 Satz 1 des Neunten Buches Sozialgesetzbuch auf einen neu zu schaffenden Arbeitsplatz umgesetzt werden sollen oder deren Beschäftigungsverhältnis ohne Umsetzung auf einen neu zu schaffenden Arbeitsplatz enden würde, die ohne Beschäftigungspflicht oder über die Beschäftigungspflicht hinaus (§ 154 des Neunten Buches Sozialgesetzbuch) eingestellt werden sollen, die im Rahmen der Erfüllung der besonderen Beschäftigungspflicht gegenüber im Arbeits- und Berufsleben besonders betroffenen schwerbehinderten Menschen (§ 154 Absatz 1 Satz 2 und § 155 des Neunten Buches Sozialgesetzbuch) eingestellt werden sollen, die nach einer längerfristigen Arbeitslosigkeit von mehr als 12 Monaten eingestellt werden sollen, die im Anschluß an eine Beschäftigung in einer anerkannten Werkstatt für behinderte Menschen eingestellt werden sollen oder die zur Durchführung von Maßnahmen der besonderen Fürsorge und Förderung nach § 164 Absatz 3 Satz 1, Absatz 4 Satz 1 Nummer 1, 4 und 5 und Absatz 5 Satz 1 des Neunten Buches Sozialgesetzbuch auf einen neu zu schaffenden Arbeitsplatz umgesetzt werden sollen oder deren Beschäftigungsverhältnis ohne Umsetzung auf einen neu zu schaffenden Arbeitsplatz enden würde,
+1. die Schaffung neuer geeigneter, erforderlichenfalls behinderungsgerecht ausgestatteter Arbeitsplätze in Betrieben oder Dienststellen für schwerbehinderte Menschen,
+
+a) die ohne Beschäftigungspflicht oder über die Beschäftigungspflicht hinaus (§ 154 des Neunten Buches Sozialgesetzbuch) eingestellt werden sollen,
+
+b) die im Rahmen der Erfüllung der besonderen Beschäftigungspflicht gegenüber im Arbeits- und Berufsleben besonders betroffenen schwerbehinderten Menschen (§ 154 Absatz 1 Satz 2 und § 155 des Neunten Buches Sozialgesetzbuch) eingestellt werden sollen,
+
+c) die nach einer längerfristigen Arbeitslosigkeit von mehr als 12 Monaten eingestellt werden sollen,
+
+d) die im Anschluß an eine Beschäftigung in einer anerkannten Werkstatt für behinderte Menschen eingestellt werden sollen oder
+
+e) die zur Durchführung von Maßnahmen der besonderen Fürsorge und Förderung nach § 164 Absatz 3 Satz 1, Absatz 4 Satz 1 Nummer 1, 4 und 5 und Absatz 5 Satz 1 des Neunten Buches Sozialgesetzbuch auf einen neu zu schaffenden Arbeitsplatz umgesetzt werden sollen oder deren Beschäftigungsverhältnis ohne Umsetzung auf einen neu zu schaffenden Arbeitsplatz enden würde,
 
 2. die Schaffung neuer geeigneter, erforderlichenfalls behinderungsgerecht ausgestatteter Ausbildungsplätze und Plätze zur sonstigen beruflichen Bildung für schwerbehinderte Menschen, insbesondere zur Teilnahme an Leistungen zur Teilhabe am Arbeitsleben nach § 49 Absatz 3 Nummer 4 des Neunten Buches Sozialgesetzbuch, in Betrieben oder Dienststellen,
+
+wenn gewährleistet wird, daß die geförderten Plätze für einen nach Lage des Einzelfalles zu bestimmenden langfristigen Zeitraum schwerbehinderten Menschen vorbehalten bleiben. Leistungen können auch zu den Aufwendungen erbracht werden, die durch die Ausbildung schwerbehinderter Menschen im Gebrauch der nach Satz 1 geförderten Gegenstände entstehen.
 
 (2) Leistungen sollen nur erbracht werden, wenn sich der Arbeitgeber in einem angemessenen Verhältnis an den Gesamtkosten beteiligt. Sie können nur erbracht werden, soweit Mittel für denselben Zweck nicht von anderer Seite zu erbringen sind oder erbracht werden. Art und Höhe der Leistung bestimmen sich nach den Umständen des Einzelfalles. Darlehen sollen mit jährlich 10 vom Hundert getilgt werden; von der Tilgung kann im Jahr der Auszahlung und dem darauf folgenden Kalenderjahr abgesehen werden. Auch von der Verzinsung kann abgesehen werden.
 
@@ -59,20 +123,45 @@ Arbeits- und Ausbildungsplatzangebots für schwerbehinderte Menschen
 
 Die Integrationsämter können der Bundesagentur für Arbeit Mittel der Ausgleichsabgabe zur Durchführung befristeter regionaler Arbeitsmarktprogramme gemäß § 187 Absatz 3 des Neunten Buches Sozialgesetzbuch zuweisen.
 
-## 2. Unterabschnitt: Leistungen zur begleitenden
-Hilfe im Arbeitsleben
+## 2. Unterabschnitt: Leistungen zur begleitenden Hilfe im Arbeitsleben
 
 ### § 17 — Leistungsarten
 
 (1) Leistungen zur begleitenden Hilfe im Arbeitsleben können erbracht werden
 
-1. an schwerbehinderte Menschena)für technische Arbeitshilfen (§ 19),b)zum Erreichen des Arbeitsplatzes (§ 20),c)zur Gründung und Erhaltung einer selbständigen beruflichen Existenz (§ 21),d)zur Beschaffung, Ausstattung und Erhaltung einer behinderungsgerechten Wohnung (§ 22),e)(weggefallen)f)zur Teilnahme an Maßnahmen zur Erhaltung und Erweiterung beruflicher Kenntnisse und Fertigkeiten (§ 24) undg)in besonderen Lebenslagen (§ 25), für technische Arbeitshilfen (§ 19), zum Erreichen des Arbeitsplatzes (§ 20), zur Gründung und Erhaltung einer selbständigen beruflichen Existenz (§ 21), zur Beschaffung, Ausstattung und Erhaltung einer behinderungsgerechten Wohnung (§ 22), (weggefallen) zur Teilnahme an Maßnahmen zur Erhaltung und Erweiterung beruflicher Kenntnisse und Fertigkeiten (§ 24) und in besonderen Lebenslagen (§ 25),
+1. an schwerbehinderte Menschen
 
-2. an Arbeitgebera)zur behinderungsgerechten Einrichtung von Arbeits- und Ausbildungsplätzen für schwerbehinderte Menschen (§ 26),b)für Zuschüsse zu den Gebühren bei der Berufsausbildung besonders betroffener schwerbehinderter Jugendlicher und junger Erwachsener (§ 26a),c)für Prämien und Zuschüsse zu den Kosten der Berufsausbildung behinderter Jugendlicher und junger Erwachsener (§ 26 b),d)für Prämien zur Einführung eines betrieblichen Eingliederungsmanagements (§ 26c) unde)bei außergewöhnlichen Belastungen (§ 27), zur behinderungsgerechten Einrichtung von Arbeits- und Ausbildungsplätzen für schwerbehinderte Menschen (§ 26), für Zuschüsse zu den Gebühren bei der Berufsausbildung besonders betroffener schwerbehinderter Jugendlicher und junger Erwachsener (§ 26a), für Prämien und Zuschüsse zu den Kosten der Berufsausbildung behinderter Jugendlicher und junger Erwachsener (§ 26 b), für Prämien zur Einführung eines betrieblichen Eingliederungsmanagements (§ 26c) und bei außergewöhnlichen Belastungen (§ 27),
+a) für technische Arbeitshilfen (§ 19),
+
+b) zum Erreichen des Arbeitsplatzes (§ 20),
+
+c) zur Gründung und Erhaltung einer selbständigen beruflichen Existenz (§ 21),
+
+d) zur Beschaffung, Ausstattung und Erhaltung einer behinderungsgerechten Wohnung (§ 22),
+
+e) (weggefallen)
+
+f) zur Teilnahme an Maßnahmen zur Erhaltung und Erweiterung beruflicher Kenntnisse und Fertigkeiten (§ 24) und
+
+g) in besonderen Lebenslagen (§ 25),
+
+2. an Arbeitgeber
+
+a) zur behinderungsgerechten Einrichtung von Arbeits- und Ausbildungsplätzen für schwerbehinderte Menschen (§ 26),
+
+b) für Zuschüsse zu den Gebühren bei der Berufsausbildung besonders betroffener schwerbehinderter Jugendlicher und junger Erwachsener (§ 26a),
+
+c) für Prämien und Zuschüsse zu den Kosten der Berufsausbildung behinderter Jugendlicher und junger Erwachsener (§ 26 b),
+
+d) für Prämien zur Einführung eines betrieblichen Eingliederungsmanagements (§ 26c) und
+
+e) bei außergewöhnlichen Belastungen (§ 27),
 
 3. an Träger von Integrationsfachdiensten zu den Kosten ihrer Inanspruchnahme (§ 27a) einschließlich freier gemeinnütziger Einrichtungen und Organisationen zu den Kosten einer psychosozialen Betreuung schwerbehinderter Menschen (§ 28) sowie an Träger von Inklusionsbetrieben (§ 28a),
 
 4. zur Durchführung von Aufklärungs-, Schulungs- und Bildungsmaßnahmen (§ 29).
+
+Daneben können solche Leistungen unter besonderen Umständen an Träger sonstiger Maßnahmen erbracht werden, die dazu dienen und geeignet sind, die Teilhabe schwerbehinderter Menschen am Arbeitsleben auf dem allgemeinen Arbeitsmarkt (Aufnahme, Ausübung oder Sicherung einer möglichst dauerhaften Beschäftigung) zu ermöglichen, zu erleichtern oder zu sichern.
 
 (1a) Schwerbehinderte Menschen haben im Rahmen der Zuständigkeit des Integrationsamtes für die begleitende Hilfe im Arbeitsleben aus den ihm aus der Ausgleichsabgabe zur Verfügung stehenden Mitteln Anspruch auf Übernahme der Kosten einer notwendigen Arbeitsassistenz.
 
@@ -102,8 +191,7 @@ Für die Beschaffung technischer Arbeitshilfen, ihre Wartung, Instandsetzung und
 
 Schwerbehinderte Menschen können Leistungen zum Erreichen des Arbeitsplatzes nach Maßgabe der Kraftfahrzeughilfe-Verordnung vom 28. September 1987 (BGBl. I S. 2251) erhalten.
 
-### § 21 — Hilfen zur Gründung und Erhaltung einer
-selbständigen beruflichen Existenz
+### § 21 — Hilfen zur Gründung und Erhaltung einer selbständigen beruflichen Existenz
 
 (1) Schwerbehinderte Menschen können Darlehen oder Zinszuschüsse zur Gründung und zur Erhaltung einer selbständigen beruflichen Existenz erhalten, wenn
 
@@ -119,8 +207,7 @@ selbständigen beruflichen Existenz
 
 (4) Die §§ 17 bis 20 und die §§ 22 bis § 27 sind zugunsten von schwerbehinderten Menschen, die eine selbständige Tätigkeit ausüben oder aufzunehmen beabsichtigen, entsprechend anzuwenden.
 
-### § 22 — Hilfen zur Beschaffung, Ausstattung und Erhaltung
-einer behinderungsgerechten Wohnung
+### § 22 — Hilfen zur Beschaffung, Ausstattung und Erhaltung einer behinderungsgerechten Wohnung
 
 (1) Schwerbehinderte Menschen können Leistungen erhalten
 
@@ -138,9 +225,7 @@ einer behinderungsgerechten Wohnung
 
 (weggefallen)
 
-### § 24 — Hilfen zur Teilnahme an Maßnahmen zur Erhaltung
-und Erweiterung beruflicher Kenntnisse und
-Fertigkeiten
+### § 24 — Hilfen zur Teilnahme an Maßnahmen zur Erhaltung und Erweiterung beruflicher Kenntnisse und Fertigkeiten
 
 Schwerbehinderte Menschen, die an inner- oder außerbetrieblichen Maßnahmen der beruflichen Bildung zur Erhaltung und Erweiterung ihrer beruflichen Kenntnisse und Fertigkeiten oder zur Anpassung an die technische Entwicklung teilnehmen, vor allem an besonderen Fortbildungs- und Anpassungsmaßnahmen, die nach Art, Umfang und Dauer den Bedürfnissen dieser schwerbehinderten Menschen entsprechen, können Zuschüsse bis zur Höhe der ihnen durch die Teilnahme an diesen Maßnahmen entstehenden Aufwendungen erhalten. Hilfen können auch zum beruflichen Aufstieg erbracht werden.
 
@@ -161,6 +246,8 @@ Andere Leistungen zur begleitenden Hilfe im Arbeitsleben als die in den §§ 19 
 3. die Ausstattung von Arbeits- oder Ausbildungsplätzen mit notwendigen technischen Arbeitshilfen, deren Wartung und Instandsetzung sowie die Ausbildung des schwerbehinderten Menschen im Gebrauch der nach den Nummern 1 bis 3 geförderten Gegenstände,
 
 4. sonstige Maßnahmen, durch die eine möglichst dauerhafte behinderungsgerechte Beschäftigung schwerbehinderter Menschen in Betrieben oder Dienststellen ermöglicht, erleichtert oder gesichert werden kann.
+
+Gleiches gilt für Ersatzbeschaffungen oder Beschaffungen zur Anpassung an die technische Weiterentwicklung.
 
 (2) Art und Höhe der Leistung bestimmen sich nach den Umständen des Einzelfalls, insbesondere unter Berücksichtigung, ob eine Verpflichtung des Arbeitgebers zur Durchführung von Maßnahmen nach Absatz 1 gemäß § 164 Absatz 3 Satz 1, Absatz 4 Satz 1 Nummer 4 und 5 und Absatz 5 Satz 1 des Neunten Buches Sozialgesetzbuch besteht und erfüllt wird sowie ob schwerbehinderte Menschen ohne Beschäftigungspflicht oder über die Beschäftigungspflicht hinaus (§ 154 des Neunten Buches Sozialgesetzbuch) oder im Rahmen der Erfüllung der besonderen Beschäftigungspflicht gegenüber bei der Teilhabe am Arbeitsleben besonders betroffenen schwerbehinderten Menschen (§ 154 Absatz 1 Satz 2 und § 155 des Neunten Buches Sozialgesetzbuch) beschäftigt werden.
 
@@ -196,8 +283,7 @@ Arbeitgeber können zur Einführung eines betrieblichen Eingliederungsmanagement
 
 (2) Die Länder legen dem Bundesministerium für Arbeit und Soziales jährlich zum 30. Juni einen Bericht über die Beauftragung der Integrationsfachdienste oder anderer geeigneter Träger als Einheitliche Ansprechstellen für Arbeitgeber vor. Sie berichten auch über deren Aktivitäten in diesem Zusammenhang sowie über die Verwendung der Mittel, die ab dem 30. Juni 2022 nach § 36 nicht mehr an den Ausgleichsfonds abzuführen sind, für diesen Zweck. Der Bericht kann auch gesammelt durch die Bundesarbeitsgemeinschaft der Integrationsämter und Hauptfürsorgestellen erfolgen.
 
-### § 28 — Leistungen zur Durchführung der psychosozialen
-Betreuung schwerbehinderter Menschen
+### § 28 — Leistungen zur Durchführung der psychosozialen Betreuung schwerbehinderter Menschen
 
 (1) Freie gemeinnützige Träger psychosozialer Dienste, die das Integrationsamt an der Durchführung der ihr obliegenden Aufgabe der im Einzelfall erforderlichen psychosozialen Betreuung schwerbehinderter Menschen unter Fortbestand ihrer Verantwortlichkeit beteiligt, können Leistungen zu den daraus entstehenden notwendigen Kosten erhalten.
 
@@ -205,7 +291,15 @@ Betreuung schwerbehinderter Menschen
 
 1. der psychosoziale Dienst nach seiner personellen, räumlichen und sächlichen Ausstattung zur Durchführung von Maßnahmen der psychosozialen Betreuung geeignet ist, insbesondere mit Fachkräften ausgestattet ist, die über eine geeignete Berufsqualifikation, eine psychosoziale Zusatzqualifikation und ausreichende Berufserfahrung verfügen, und
 
-2. die Maßnahmena)nach Art, Umfang und Dauer auf die Aufnahme, Ausübung oder Sicherung einer möglichst dauerhaften Beschäftigung schwerbehinderter Menschen auf dem allgemeinen Arbeitsmarkt ausgerichtet und dafür geeignet sind,b)nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit durchgeführt werden, insbesondere die Kosten angemessen sind, undc)aufgrund einer Vereinbarung zwischen dem Integrationsamt und dem Träger des psychosozialen Dienstes durchgeführt werden. nach Art, Umfang und Dauer auf die Aufnahme, Ausübung oder Sicherung einer möglichst dauerhaften Beschäftigung schwerbehinderter Menschen auf dem allgemeinen Arbeitsmarkt ausgerichtet und dafür geeignet sind, nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit durchgeführt werden, insbesondere die Kosten angemessen sind, und aufgrund einer Vereinbarung zwischen dem Integrationsamt und dem Träger des psychosozialen Dienstes durchgeführt werden.
+2. die Maßnahmen
+
+a) nach Art, Umfang und Dauer auf die Aufnahme, Ausübung oder Sicherung einer möglichst dauerhaften Beschäftigung schwerbehinderter Menschen auf dem allgemeinen Arbeitsmarkt ausgerichtet und dafür geeignet sind,
+
+b) nach den Grundsätzen der Wirtschaftlichkeit und Sparsamkeit durchgeführt werden, insbesondere die Kosten angemessen sind, und
+
+c) aufgrund einer Vereinbarung zwischen dem Integrationsamt und dem Träger des psychosozialen Dienstes durchgeführt werden.
+
+Leistungen können gleichermaßen für Maßnahmen für schwerbehinderte Menschen erbracht werden, die diesen Dienst unter bestimmten, in der Vereinbarung näher zu regelnden Voraussetzungen im Einvernehmen mit dem Integrationsamt unmittelbar in Anspruch nehmen.
 
 (3) Leistungen sollen in der Regel bis zur vollen Höhe der notwendigen Kosten erbracht werden, die aus der Beteiligung an den im Einzelfall erforderlichen Maßnahmen entstehen. Das Nähere über die Höhe der zu übernehmenden Kosten, ihre Erfassung, Darstellung und Abrechnung bestimmt sich nach der Vereinbarung zwischen dem Integrationsamt und dem Träger des psychosozialen Dienstes gemäß Absatz 2 Satz 1 Nr. 2 Buchstabe c.
 
@@ -231,8 +325,7 @@ Inklusionsbetriebe im Sinne des Kapitels 11 des Teils 3 des Neunten Buches Sozia
 
 ### § 34 — (weggefallen)
 
-## 1. Unterabschnitt: Gestaltung des
-Ausgleichsfonds
+## 1. Unterabschnitt: Gestaltung des Ausgleichsfonds
 
 ### § 35 — Rechtsform
 
@@ -242,8 +335,7 @@ Der Ausgleichsfonds für überregionale Vorhaben zur Teilhabe schwerbehinderter 
 
 Die Integrationsämter leiten zum 30. Juni eines jeden Jahres 18 vom Hundert des im Zeitraum vom 1. Juni des vorangegangenen Jahres bis zum 31. Mai des Jahres eingegangenen Aufkommens an Ausgleichsabgabe an den Ausgleichsfonds weiter. Sie teilen dem Bundesministerium für Arbeit und Soziales zum 30. Juni eines jeden Jahres das Aufkommen an Ausgleichsabgabe für das vorangegangene Kalenderjahr auf der Grundlage des bis zum 31. Mai des Jahres tatsächlich an die Integrationsämter gezahlten Aufkommens mit. Sie teilen zum 31. Januar eines jeden Jahres das Aufkommen an Ausgleichsabgabe für das vorvergangene Kalenderjahr dem Bundesministerium für Arbeit und Soziales mit. Abweichend von Satz 1 leiten die Integrationsämter zum 30. Juni 2020 10 Prozent des im Zeitraum vom 1. Juni 2019 bis zum 31. Mai 2020 eingegangenen Aufkommens an Ausgleichsabgabe und zum 30. Juni 2021 10 Prozent des im Zeitraum vom 1. Juni 2020 bis zum 31. Mai 2021 eingegangenen Aufkommens an Ausgleichsabgabe an den Ausgleichsfonds weiter.
 
-### § 37 — Anwendung der Vorschriften der
-Bundeshaushaltsordnung
+### § 37 — Anwendung der Vorschriften der Bundeshaushaltsordnung
 
 Für den Ausgleichsfonds gelten die Bundeshaushaltsordnung sowie die zu ihrer Ergänzung und Durchführung erlassenen Vorschriften entsprechend, soweit die Vorschriften dieser Verordnung nichts anderes bestimmen.
 
@@ -258,6 +350,8 @@ Für den Ausgleichsfonds gelten die Bundeshaushaltsordnung sowie die zu ihrer Er
 2. voraussichtlich zu leistenden Ausgaben und
 
 3. voraussichtlich benötigten Verpflichtungsermächtigungen.
+
+Zinsen, Tilgungsbeträge aus Darlehen, zurückgezahlte Zuschüsse sowie unverbrauchte Mittel des Vorjahres fließen dem Ausgleichsfonds als Einnahmen zu.
 
 (3) Der Wirtschaftsplan ist in Einnahmen und Ausgaben auszugleichen.
 
@@ -281,11 +375,17 @@ Das Bundesministerium für Arbeit und Soziales stellt im Benehmen mit dem Bundes
 
 2. entsprechende Einnahmeerhöhungen vorliegen.
 
+Außerplanmäßige Ausgaben sind nur zulässig, wenn
+
+1. hierfür ein unvorhergesehenes und unabweisbares Bedürfnis besteht und
+
+2. Beträge in gleicher Höhe bei anderen Ausgabeansätzen eingespart werden oder entsprechende Einnahmeerhöhungen vorliegen.
+
+Die Entscheidung hierüber trifft das Bundesministerium für Arbeit und Soziales im Benehmen mit dem Bundesministerium der Finanzen und im Einvernehmen mit dem Beirat.
+
 (4) Bis zur bestimmungsmäßigen Verwendung sind die Ausgabemittel verzinslich anzulegen.
 
-## 2. Unterabschnitt: Förderung der Teilhabe
-schwerbehinderter Menschen am Arbeitsleben aus Mitteln
-des Ausgleichsfonds
+## 2. Unterabschnitt: Förderung der Teilhabe schwerbehinderter Menschen am Arbeitsleben aus Mitteln des Ausgleichsfonds
 
 ### § 41 — Verwendungszwecke
 
@@ -309,8 +409,7 @@ des Ausgleichsfonds
 
 (4) (weggefallen)
 
-## 3. Unterabschnitt: Verfahren zur Vergabe der
-Mittel des Ausgleichsfonds
+## 3. Unterabschnitt: Verfahren zur Vergabe der Mittel des Ausgleichsfonds
 
 ### § 42 — Anmeldeverfahren und Anträge
 

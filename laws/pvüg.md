@@ -13,6 +13,8 @@ Den folgenden von der Bundesrepublik Deutschland am 21. Juli 1971 in Paris unter
 
 2. dem revidierten Welturheberrechtsabkommen vom 6. September 1952 (bisherige Fassung: Bundesgesetzbl. 1955 II S. 101) sowie seinen Zusatzprotokollen 1 und 2.
 
+Die Übereinkünfte werden nachstehend veröffentlicht.
+
 ### Art 2
 
 Die Bundesregierung wird ermächtigt, die in Artikel VI Abs. 1 Ziffer ii des Anhangs zur Pariser Fassung der Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst vorgesehene Erklärung abzugeben.
@@ -40,3 +42,5 @@ Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung die
 2. das revidierte Welturheberrechtsabkommen nach seinem Artikel IX und die Zusatzprotokolle 1 und 2 zu diesem Abkommen jeweils nach ihrer Ziffer 2 Buchstabe b für die Bundesrepublik Deutschland in Kraft treten,
 
 3. die in Artikel VI Abs. 1 Ziffer ii des Anhangs zur Pariser Fassung der Berner Übereinkunft zum Schutz von Werken der Literatur und Kunst vorgesehene Erklärung nach Artikel VI Abs. 2 dieses Anhangs für die Bundesrepublik Deutschland wirksam wird,
+
+ist im Bundesgesetzblatt bekanntzugeben.

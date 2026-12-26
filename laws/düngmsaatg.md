@@ -39,8 +39,12 @@ Das Pfandrecht erlischt mit dem 1. April des auf die Ernte folgenden Jahres, wen
 
 ### § 5
 
+Die Vorschriften der §§ 18 und 19a der Verordnung über Maßnahmen auf dem Gebiete der Zwangsvollstreckung vom 26. Mai 1933 (Reichsgesetzbl. I S. 302) in der Fassung des Gesetzes zur Änderung der Vorschriften über die Zwangsvollstreckung vom 24. Oktober 1934 (Reichsgesetzbl. I S. 1070) sind auf die Zwangsvollstreckung wegen Forderungen der in § 1 bezeichneten Art in die dem Pfandrecht unterliegenden Früchte nicht anzuwenden.
+
 ### § 6
 
 -
 
 ### § 7
+
+Dieses Gesetz tritt mit Wirkung vom 1. August 1948 an in Kraft und tritt am 1. August 1951 außer Kraft.

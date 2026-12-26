@@ -28,8 +28,7 @@ Auf Grund des § 5 Abs. 2 des Finanzverwaltungsgesetzes in der Fassung des Artik
 
 (2) Solange das für die Aufteilung auf die Länder maßgebende Vorjahresaufkommen noch nicht feststeht, sind die Abrechnungen nach den letzten bekannten Jahressteuereinnahmen vorläufig durchzuführen. Die vorläufigen Abrechnungen sind durch endgültige zu ersetzen, sobald die für die Aufteilung auf die Länder maßgebenden Aufkommenszahlen des Vorjahres vorliegen.
 
-### § 3 — Vom Bundeszentralamt für Steuern durchgeführte Erstattungen von
-Umsatzsteuer
+### § 3 — Vom Bundeszentralamt für Steuern durchgeführte Erstattungen von Umsatzsteuer
 
 Die vom Bundeszentralamt für Steuern durchgeführten Erstattungen von Umsatzsteuer werden aus dem Aufkommen an der von Bundesfinanzbehörden verwalteten Umsatzsteuer vor dessen Aufteilung auf Bund und Länder geleistet.
 
@@ -42,3 +41,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt mit Wirkung vom 1. Januar 1977 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Finanzen

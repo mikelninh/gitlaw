@@ -2,7 +2,8 @@
 
 **Abkürzung:** BStatG 1987
 **Ausfertigungsdatum:** 1987-01-22
-**Stand:** Neugefasst durch Bek. v. 20.10.2016 I 2394
+**Stand:** Zuletzt geändert durch Art. 14 G v. 8.5.2024 I Nr. 152
+**Hinweis:** Neugefasst durch Bek. v. 20.10.2016 I 2394
 
 ---
 
@@ -84,6 +85,8 @@ Die Statistik für Bundeszwecke (Bundesstatistik) hat im föderativ gegliederten
 
 3. die voraussichtlichen Kosten der jeweiligen Bundesstatistik ohne die Kosten für die Veröffentlichung dürfen beim Bund und bei den Ländern einschließlich der Gemeinden und Gemeindeverbände zusammen zwei Millionen Euro für die Erhebungen innerhalb eines Jahres nicht übersteigen.
 
+Wirtschafts- und Umweltstatistiken dürfen mit Auskunftspflicht sonstige Bundesstatistiken dürfen nur ohne Auskunftspflicht angeordnet werden.
+
 (2a) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Bundesstatistiken anzuordnen sowie durch Gesetz angeordnete Bundesstatistiken zu ergänzen, wenn dies zur Umsetzung oder Durchführung von Rechtsakten der Europäischen Union nach Artikel 338 des Vertrags über die Arbeitsweise der Europäischen Union erforderlich ist. Wirtschafts- und Umweltstatistiken dürfen mit Auskunftspflicht angeordnet werden, sonstige Bundesstatistiken dürfen nur ohne Auskunftspflicht angeordnet werden.
 
 (3) Die Bundesregierung erstattet dem Deutschen Bundestag alle zwei Jahre einen Bericht über die nach den Absätzen 2 und 2a angeordneten Bundesstatistiken sowie über die Bundesstatistiken nach § 7. Dabei sind die geschätzten Kosten darzulegen, die dem Bund und den Ländern einschließlich der Gemeinden und Gemeindeverbände entstehen. Ferner soll auf die Belastung der zu Befragenden eingegangen werden.
@@ -110,6 +113,8 @@ Die Statistik für Bundeszwecke (Bundesstatistik) hat im föderativ gegliederten
 
 2. Fragebogen und Erhebungsverfahren auf ihre Zweckmäßigkeit erproben.
 
+Für die Erhebung von Angaben nach Satz 1 Nummer 1 besteht Auskunftspflicht, soweit für die Bundesstatistik eine Auskunftspflicht festgelegt ist. Im Übrigen besteht für die Angaben nach Satz 1 Nummer 1 und 2 keine Auskunftspflicht. Die Angaben nach Nummern 1 und 2 sind zum frühestmöglichen Zeitpunkt zu löschen, die Angaben nach Nummer 1 spätestens nachdem die entsprechenden im Rahmen der Durchführung der jeweiligen Bundesstatistik zu erhebenden Angaben auf ihre Schlüssigkeit und Vollständigkeit überprüft worden sind, die Angaben nach Nummer 2 spätestens 3 Jahre nach Durchführung der Erprobung. Bei den Angaben nach Nummer 2 sind Name und Anschrift von den übrigen Angaben zum frühestmöglichen Zeitpunkt zu trennen und gesondert aufzubewahren.
+
 (2) Die Angaben nach Absatz 1 Nummer 1 dürfen zur Führung des Statistikregisters nach § 13 Absatz 1 verwendet werden, sofern sie zur Vorbereitung und Durchführung von durch Rechtsvorschrift angeordneten Wirtschafts- und Umweltstatistiken erhoben wurden.
 
 (3) Das Statistische Bundesamt und die statistischen Ämter der Länder können auch zur Vorbereitung einer eine Bundesstatistik anordnenden Rechtsvorschrift
@@ -118,13 +123,21 @@ Die Statistik für Bundeszwecke (Bundesstatistik) hat im föderativ gegliederten
 
 2. Fragebogen und Erhebungsverfahren auf ihre Zweckmäßigkeit erproben.
 
+Für die Angaben nach Nummern 1 und 2 besteht keine Auskunftspflicht. Sie sind zum frühestmöglichen Zeitpunkt zu löschen, die Angaben nach Nummer 2 spätestens drei Jahre nach Durchführung der Erprobung. Bei den Angaben nach Nummer 2 sind Name und Anschrift von den übrigen Angaben zum frühestmöglichen Zeitpunkt zu trennen und gesondert aufzubewahren.
+
 (4) Ein Unternehmen mit weniger als 50 Beschäftigten soll im Kalenderjahr in höchstens drei Stichprobenerhebungen für Bundesstatistiken mit Auskunftspflicht einbezogen werden. Dabei gelten mehrmals im Kalenderjahr durchgeführte Erhebungen als eine einzige Erhebung.
 
 (5) Um direkte Befragungen zu ersetzen oder zu vereinfachen, darf zur Erstellung von Bundesstatistiken Folgendes verwendet werden:
 
 1. Angaben aus vorangegangenen Erhebungen der jeweiligen Bundesstatistik sowie
 
-2. bei Wirtschafts- und Umweltstatistiken bei Unternehmen, Betrieben und Arbeitsstätten a)Angaben aus anderen Wirtschafts- und Umweltstatistiken sowieb)Daten aus allgemein zugänglichen Quellen. Angaben aus anderen Wirtschafts- und Umweltstatistiken sowie Daten aus allgemein zugänglichen Quellen.
+2. bei Wirtschafts- und Umweltstatistiken bei Unternehmen, Betrieben und Arbeitsstätten
+
+a) Angaben aus anderen Wirtschafts- und Umweltstatistiken sowie
+
+b) Daten aus allgemein zugänglichen Quellen.
+
+Zu dem in Satz 1 genannten Zweck dürfen Angaben zu den Erhebungsmerkmalen vorübergehend mit Angaben zu den Hilfsmerkmalen zusammengeführt werden. Das Ersetzen von Angaben durch Daten aus allgemein zugänglichen Quellen darf nur mit Zustimmung des für die der Bundesstatistik zugrunde liegenden Rechtsvorschrift zuständigen Bundesministeriums erfolgen. Soweit Daten nach den Sätzen 1 und 2 verwendet werden, darf von der Erhebung im Übrigen abgesehen werden.
 
 > (+++ § 6 Abs. 4: Zur Nichtanwendung vgl. § 93 Abs. 1 Satz 2 AgrStatG (F 2009-03-06) +++)
 
@@ -192,6 +205,8 @@ Die Statistik für Bundeszwecke (Bundesstatistik) hat im föderativ gegliederten
 
 4. die Arten von an der Anschrift vorhandenen Sozial-, Bildungs-, Kultur-, Gesundheits- oder Verwaltungseinrichtungen.
 
+Die statistischen Ämter der Länder wirken bei der Pflege des Anschriftenregisters mit und dürfen es nutzen, soweit es zur Erfüllung ihrer Aufgaben nach diesem Gesetz oder einem sonstigen Bundes- oder Landesgesetz erforderlich ist. Zur Pflege und Führung des Registers dürfen Angaben aus Bundes- und Landesstatistiken sowie aus allgemein zugänglichen Quellen verwendet werden. Zu den Daten nach Satz 2 Nummer 1 bis 3 werden vorherige Stände vier Jahre nach dem Ende des Kalenderjahres gelöscht, in dem die Übermittlung der Daten erfolgt ist.
+
 (3) Zur Pflege der Register nach den Absätzen 1 und 2 übermittelt das Bundesamt für Kartographie und Geodäsie dem Statistischen Bundesamt ab dem 1. November 2022 jährlich zum 1. November den jeweils aktuellen Datenbestand „Georeferenzierte Adressdaten“, soweit vorhanden.
 
 ### § 13a — Zusammenführung von Daten
@@ -207,6 +222,8 @@ Soweit es zur Gewinnung von statistischen Informationen ohne zusätzliche statis
 4. Daten, die die statistischen Ämter des Bundes und der Länder aus allgemein zugänglichen Quellen gewinnen sowie
 
 5. Daten oberster Bundesbehörden, die diese zur Erfüllung statistischer Berichtspflichten nach dem Recht der Europäischen Union erhoben haben oder die zu diesem Zweck in deren Auftrag erhoben wurden.
+
+Für Zusammenführungen nach Satz 1 darf die Deutsche Bundesbank Daten aus den von ihr erstellten Wirtschaftsstatistiken an das Statistische Bundesamt übermitteln. Für Zusammenführungen nach Satz 1 dürfen die obersten Bundesbehörden und die von ihnen beauftragten Stellen die in Satz 1 Nummer 5 genannten Daten an das Statistische Bundesamt übermitteln. Soweit die nach Satz 1 Nummer 5 zusammengeführten Daten Merkmale enthalten, die der Identifikation von Einheiten im Statistikregister nach § 13 Absatz 1 dienen, werden diese Merkmale beim Statistischen Bundesamt spätestens vier Jahre nach Übermittlung der Daten gelöscht. Für Zusammenführungen nach Satz 1 dürfen Kennnummern nach § 1 Absatz 1 Satz 4 des Statistikregistergesetzes in den Datensätzen mit den Angaben zu den Erhebungsmerkmalen bis zu 30 Jahre gespeichert werden. Nach Ablauf der Speicherfrist sind die Kennnummern zu löschen. Die Frist beginnt mit Abschluss der jeweiligen Erhebung.
 
 ### § 14 — Erhebungsbeauftragte
 
@@ -234,6 +251,8 @@ Soweit es zur Gewinnung von statistischen Informationen ohne zusätzliche statis
 
 2. bei elektronischer Übermittlung von der für den Empfang bestimmten Einrichtung in für die Erhebungsstelle bearbeitbarer Weise aufgezeichnet worden ist.
 
+Die Antwort ist, soweit in einer Rechtsvorschrift nichts anderes bestimmt ist, für den Empfänger kosten- und portofrei zu erteilen.
+
 (6) Wird bei einer mündlichen oder telefonischen Befragung die Antwort nach Absatz 4 Satz 2 schriftlich erteilt, können die ausgefüllten Fragebogen den Erhebungsbeauftragten übergeben, bei der Erhebungsstelle abgegeben oder dorthin übersandt werden.
 
 (7) Widerspruch und Anfechtungsklage gegen die Aufforderung zur Auskunftserteilung haben keine aufschiebende Wirkung.
@@ -250,6 +269,8 @@ Soweit es zur Gewinnung von statistischen Informationen ohne zusätzliche statis
 
 4. Einzelangaben, wenn sie den Befragten oder Betroffenen nicht zuzuordnen sind.
 
+Die §§ 93, 97, 105 Absatz 1, § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung vom 16. März 1976 (BGBl. I S. 613; 1977 I S. 269), zuletzt geändert durch Artikel 1 des Gesetzes vom 19. Dezember 1985 (BGBl. I S. 2436), gelten nicht für Personen und Stellen, soweit sie mit der Durchführung von Bundes- , Landes- oder Kommunalstatistiken betraut sind.
+
 (2) Die Übermittlung von Einzelangaben zwischen den mit der Durchführung einer Bundesstatistik betrauten Personen und Stellen ist zulässig, soweit dies zur Erstellung der Bundesstatistik erforderlich ist. Darüber hinaus ist die Übermittlung von Einzelangaben zwischen den an einer Zusammenarbeit nach § 3a beteiligten statistischen Ämtern und die zentrale Verarbeitung und Nutzung dieser Einzelangaben in einem oder mehreren statistischen Ämtern zulässig.
 
 (3) Das Statistische Bundesamt darf an die statistischen Ämter der Länder die ihren jeweiligen Erhebungsbereich betreffenden Einzelangaben für Sonderaufbereitungen auf regionaler Ebene übermitteln. Für die Erstellung der Volkswirtschaftlichen Gesamtrechnungen und sonstiger Gesamtsysteme des Bundes und der Länder dürfen sich das Statistische Bundesamt und die statistischen Ämter der Länder untereinander Einzelangaben aus Bundesstatistiken übermitteln.
@@ -263,6 +284,8 @@ Soweit es zur Gewinnung von statistischen Informationen ohne zusätzliche statis
 1. Einzelangaben übermitteln, wenn die Einzelangaben nur mit einem unverhältnismäßig großen Aufwand an Zeit, Kosten und Arbeitskraft zugeordnet werden können (faktisch anonymisierte Einzelangaben),
 
 2. innerhalb speziell abgesicherter Bereiche des Statistischen Bundesamtes und der statistischen Ämter der Länder Zugang zu formal anonymisierten Einzelangaben gewähren, wenn wirksame Vorkehrungen zur Wahrung der Geheimhaltung getroffen werden.
+
+Berechtigte können nur Amtsträger oder Amtsträgerinnen, für den öffentlichen Dienst besonders Verpflichtete oder Verpflichtete nach Absatz 7 sein.
 
 (7) Personen, die Einzelangaben nach Absatz 6 erhalten sollen, sind vor der Übermittlung zur Geheimhaltung zu verpflichten, soweit sie nicht Amtsträger oder Amtsträgerinnen oder für den öffentlichen Dienst besonders Verpflichtete sind. § 1 Absatz 2, 3 und 4 Nummer 2 des Verpflichtungsgesetzes vom 2. März 1974 (BGBl. I S. 469, Artikel 42), das durch Gesetz vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist, gilt entsprechend.
 
@@ -341,6 +364,8 @@ Verwaltungsbehörde im Sinne des § 36 Absatz 1 des Gesetzes über Ordnungswidri
 2. nach § 3 Absatz 1 Nummer 5, auch in Verbindung mit § 5 Absatz 2, 2a und § 6 Absatz 1 erhebt oder
 
 3. aufgrund dieses oder eines sonstigen Bundesgesetzes aufbereitet.
+
+Das Gleiche gilt, soweit dem Statistischen Bundesamt entsprechende Aufgaben bei der Durchführung der Erhebungen nach § 18 obliegen.
 
 ### § 25 — Aufschiebende Wirkung von Widerspruch und Anfechtungsklage bei Landes- und Kommunalstatistiken
 

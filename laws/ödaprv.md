@@ -68,6 +68,8 @@ Diese Verordnung ist anzuwenden auf die Abschlussprüfung und die Prüfung der Z
 
 2. die Stellvertreter und Stellvertreterinnen der Mitglieder in geeigneter Weise über den Termin und den Inhalt der Sitzung unterrichtet werden.
 
+Kann ein Mitglied an einer Sitzung nicht teilnehmen, so soll es dies unverzüglich der zuständigen Stelle mitteilen. Für ein verhindertes Mitglied ist ein Stellvertreter oder eine Stellvertreterin einzuladen, der oder die derselben Gruppe nach § 40 Absatz 2 Satz 1 des Berufsbildungsgesetzes angehören soll.
+
 (3) Zu jeder Sitzung des Prüfungsausschusses ist ein Sitzungsprotokoll zu erstellen. Das Sitzungsprotokoll ist von der protokollführenden Person und dem Vorsitz zu bestätigen.
 
 ### § 5 — Zusammensetzung der Prüferdelegation
@@ -85,6 +87,8 @@ Die Prüferdelegation besteht
 1. die Mitglieder rechtzeitig eingeladen werden und
 
 2. die Stellvertreter und Stellvertreterinnen in geeigneter Weise über den Termin und den Inhalt der Sitzung unterrichtet werden.
+
+Kann ein Mitglied an einer Sitzung nicht teilnehmen, so soll es dies unverzüglich der zuständigen Stelle mitteilen. Für ein verhindertes Mitglied ist ein Stellvertreter oder eine Stellvertreterin einzuladen, der oder die derselben Gruppe nach § 42 Absatz 2 Satz 2 in Verbindung mit § 40 Absatz 2 Satz 1 des Berufsbildungsgesetzes angehören soll.
 
 (2) Zu jeder Sitzung der Prüferdelegation ist ein Sitzungsprotokoll zu erstellen. Das Sitzungsprotokoll ist von allen anwesenden Mitgliedern zu bestätigen.
 
@@ -160,9 +164,21 @@ Die Mitglieder des Prüfungsausschusses, die Mitglieder der Prüferdelegation un
 
 (1) Dem Antrag auf Zulassung zur Abschlussprüfung sind die folgenden Unterlagen beizufügen:
 
-1. in den Fällen, in denen die Ausbildungsordnung eine Zwischenprüfung und eine Abschlussprüfung vorsieht: a)die Bescheinigung über die Teilnahme an der Zwischenprüfung undb)den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss, die Bescheinigung über die Teilnahme an der Zwischenprüfung und den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss,
+1. in den Fällen, in denen die Ausbildungsordnung eine Zwischenprüfung und eine Abschlussprüfung vorsieht:
 
-2. in den Fällen, in denen die Abschlussprüfung aus zwei Teilen besteht, a)für Teil 1: den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss, undb)für Teil 2: aa)entweder die Bescheinigung über die Ablegung von Teil 1 der Abschlussprüfung oder die Bescheinigung darüber, von der Ablegung von Teil 1 der Abschlussprüfung befreit zu sein aufgrund einer Regelung in der Ausbildungsordnung, die aufgrund des § 5 Absatz 2 Satz 1 Nummer 3 des Berufsbildungsgesetzes getroffen worden ist, undbb)den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss. für Teil 1: den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss, und für Teil 2: aa)entweder die Bescheinigung über die Ablegung von Teil 1 der Abschlussprüfung oder die Bescheinigung darüber, von der Ablegung von Teil 1 der Abschlussprüfung befreit zu sein aufgrund einer Regelung in der Ausbildungsordnung, die aufgrund des § 5 Absatz 2 Satz 1 Nummer 3 des Berufsbildungsgesetzes getroffen worden ist, undbb)den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss. entweder die Bescheinigung über die Ablegung von Teil 1 der Abschlussprüfung oder die Bescheinigung darüber, von der Ablegung von Teil 1 der Abschlussprüfung befreit zu sein aufgrund einer Regelung in der Ausbildungsordnung, die aufgrund des § 5 Absatz 2 Satz 1 Nummer 3 des Berufsbildungsgesetzes getroffen worden ist, und den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss.
+a) die Bescheinigung über die Teilnahme an der Zwischenprüfung und
+
+b) den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss,
+
+2. in den Fällen, in denen die Abschlussprüfung aus zwei Teilen besteht,
+
+a) für Teil 1: den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss, und
+
+b) für Teil 2:
+
+aa) entweder die Bescheinigung über die Ablegung von Teil 1 der Abschlussprüfung oder die Bescheinigung darüber, von der Ablegung von Teil 1 der Abschlussprüfung befreit zu sein aufgrund einer Regelung in der Ausbildungsordnung, die aufgrund des § 5 Absatz 2 Satz 1 Nummer 3 des Berufsbildungsgesetzes getroffen worden ist, und
+
+bb) den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss.
 
 (2) Wer einen Antrag stellt, dass er vor Ablauf der Ausbildungsdauer zur Abschlussprüfung zugelassen wird (§ 45 Absatz 1 des Berufsbildungsgesetzes), hat dem Antrag zusätzlich die folgenden Unterlagen beizufügen:
 
@@ -180,7 +196,11 @@ Die Mitglieder des Prüfungsausschusses, die Mitglieder der Prüferdelegation un
 
 (4) Fügt ein Mensch mit Behinderungen dem Antrag auf Zulassung zur Abschlussprüfung eine Bescheinigung über Art und Umfang der Behinderungen bei, so entfällt für ihn das Erfordernis, die folgenden Unterlagen beizufügen:
 
-1. die Bescheinigung a)über die Teilnahme an der Zwischenprüfung oderb)über die Ablegung von Teil 1 der Abschlussprüfung und über die Teilnahme an der Zwischenprüfung oder über die Ablegung von Teil 1 der Abschlussprüfung und
+1. die Bescheinigung
+
+a) über die Teilnahme an der Zwischenprüfung oder
+
+b) über die Ablegung von Teil 1 der Abschlussprüfung und
 
 2. den Ausbildungsnachweis nach § 13 Satz 2 Nummer 7 des Berufsbildungsgesetzes, der über den Ausbilder oder die Ausbilderin schriftlich oder elektronisch vorgelegt werden muss.
 
@@ -191,6 +211,8 @@ Die Mitglieder des Prüfungsausschusses, die Mitglieder der Prüferdelegation un
 2. im Falle des § 45 Absatz 2 Satz 2 den Nachweis über die in der Ausbildungsordnung vorgeschriebene erforderliche Dauer der Berufsausbildung im Ausbildungsberuf oder in einem anderen einschlägigen Ausbildungsberuf oder eine Bescheinigung über den Erwerb der beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten und
 
 3. im Falle des § 45 Absatz 2 Satz 3 eine glaubhafte Darlegung über den Erwerb der beruflichen Handlungsfähigkeit.
+
+(6) Wer im Rahmen eines Verfahrens nach § 1 Absatz 6 des Berufsbildungsgesetzes das Zeugnis der vollständigen Vergleichbarkeit seiner individuellen beruflichen Handlungsfähigkeit mit der für die Ausübung des im Antrag bestimmten anerkannten Ausbildungsberufs erforderlichen beruflichen Handlungsfähigkeit erhalten hat, hat dem Antrag das Zeugnis über die Feststellung der vollständigen Vergleichbarkeit der beruflichen Handlungsfähigkeit nach § 50c Absatz 3 Satz 2 des Berufsbildungsgesetzes beizufügen.
 
 ### § 13 — Entscheidung über die Zulassung
 
@@ -238,7 +260,11 @@ Die Abschlussprüfung wird unter der Leitung des Vorsitzes vom gesamten Prüfung
 
 1. die zuständige Stelle die erforderlichen digitalen Endgeräte mit der erforderlichen digitalen Ausstattung (digitales Prüfungssystem) zur Verfügung stellt,
 
-2. sichergestellt ist, dass nach dem jeweiligen Stand der Technik a)die Daten, die Prüflinge und die Prüfenden eingegeben haben, stets eindeutig und dauerhaft zugeordnet werden können undb)die Daten, die vom jeweiligen Prüfling und den jeweiligen Prüfenden abschließend übermittelt worden sind, nicht verändert werden können, die Daten, die Prüflinge und die Prüfenden eingegeben haben, stets eindeutig und dauerhaft zugeordnet werden können und die Daten, die vom jeweiligen Prüfling und den jeweiligen Prüfenden abschließend übermittelt worden sind, nicht verändert werden können,
+2. sichergestellt ist, dass nach dem jeweiligen Stand der Technik
+
+a) die Daten, die Prüflinge und die Prüfenden eingegeben haben, stets eindeutig und dauerhaft zugeordnet werden können und
+
+b) die Daten, die vom jeweiligen Prüfling und den jeweiligen Prüfenden abschließend übermittelt worden sind, nicht verändert werden können,
 
 3. den Prüflingen und den Prüfenden ausreichend Gelegenheit gegeben worden ist, sich mit dem digitalen Prüfungssystem vertraut zu machen, und
 
@@ -261,6 +287,8 @@ Die Abschlussprüfung wird unter der Leitung des Vorsitzes vom gesamten Prüfung
 3. die Mitglieder des Berufsbildungsausschusses der zuständigen Stelle und
 
 4. auf Wunsch des Betroffenen die jeweils zuständige Schwerbehindertenvertretung.
+
+Der Prüfungsausschuss oder die Prüferdelegation kann im Einvernehmen mit der zuständigen Stelle auch die Anwesenheit anderer Personen zulassen, sofern dem keiner der Prüflinge widerspricht. Der Widerspruch muss vor Abnahme der Prüfungsleistungen des jeweiligen Prüfungsbereiches schriftlich oder elektronisch erklärt worden sein. Darauf sind die Prüflinge hinzuweisen.
 
 ### § 20 — Nachteilsausgleich
 
@@ -300,9 +328,23 @@ Die Abschlussprüfung wird unter der Leitung des Vorsitzes vom gesamten Prüfung
 
 (2) Der Prüfling ist vor Beginn jeder Prüfungsleistung von der aufsichtführenden Person
 
-1. zu informieren a)über den Prüfungsablauf,b)über die Bearbeitungszeit,c)über die erlaubten Arbeits- und Hilfsmittel und über den Prüfungsablauf, über die Bearbeitungszeit, über die erlaubten Arbeits- und Hilfsmittel und
+1. zu informieren
 
-2. zu belehren über die Folgen a)einer Täuschungshandlung,b)eines Ordnungsverstoßes, insbesondere das Nichteinhalten von Sicherheitsvorschriften,c)von einem Rücktritt von der Abschlussprüfung oder von Teil 1 oder Teil 2 der Abschlussprüfung undd)von einer Nichtteilnahme an der Erbringung einer Prüfungsleistung. einer Täuschungshandlung, eines Ordnungsverstoßes, insbesondere das Nichteinhalten von Sicherheitsvorschriften, von einem Rücktritt von der Abschlussprüfung oder von Teil 1 oder Teil 2 der Abschlussprüfung und von einer Nichtteilnahme an der Erbringung einer Prüfungsleistung.
+a) über den Prüfungsablauf,
+
+b) über die Bearbeitungszeit,
+
+c) über die erlaubten Arbeits- und Hilfsmittel und
+
+2. zu belehren über die Folgen
+
+a) einer Täuschungshandlung,
+
+b) eines Ordnungsverstoßes, insbesondere das Nichteinhalten von Sicherheitsvorschriften,
+
+c) von einem Rücktritt von der Abschlussprüfung oder von Teil 1 oder Teil 2 der Abschlussprüfung und
+
+d) von einer Nichtteilnahme an der Erbringung einer Prüfungsleistung.
 
 ### § 24 — Prüfungsprotokoll
 
@@ -354,6 +396,8 @@ Die Abschlussprüfung wird unter der Leitung des Vorsitzes vom gesamten Prüfung
 
 2. vor Beginn von Teil 2 noch von Teil 2 zurücktreten.
 
+Voraussetzung ist, dass er der zuständigen Stelle vor Beginn des jeweiligen Teils der Abschlussprüfung eine schriftliche oder elektronische Erklärung übermittelt. In diesem Fall gilt der jeweilige Teil der Abschlussprüfung als nicht begonnen. In der Erklärung ist eine Begründung nicht erforderlich.
+
 (4) Erfolgt der Rücktritt bei einer gestreckten Abschlussprüfung im Sinne des Absatzes 3 von Teil 1 erst nach Beginn von Teil 1 der Abschlussprüfung, so wird Teil 1 mit null Punkten bewertet. Erfolgt der Rücktritt von Teil 2 erst nach Beginn von Teil 2 der Abschlussprüfung, so ist die Abschlussprüfung nicht bestanden.
 
 ### § 28 — Nichtteilnahme an der Erbringung einer Prüfungsleistung
@@ -385,6 +429,16 @@ Die Abschlussprüfung wird unter der Leitung des Vorsitzes vom gesamten Prüfung
 ### § 30 — Bewertungsschlüssel
 
 (1) Die in der Abschlussprüfung erbrachten Prüfungsleistungen sind nach dem folgenden Bewertungsschlüssel zu bewerten:
+
+|  | Erreichte Punkte | Note als Zahl | Note in Worten | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 92,00 bis 100,00 | 1 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 81,00 bis 91,99 | 2 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 3 | 67,00 bis 80,99 | 3 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 4 | 50,00 bis 66,99 | 4 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 5 | 30,00 bis 49,99 | 5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse vorhanden sind |
+| 6 | 0,00 bis 29,99 | 6 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
 
 (2) Wenn eine Prüfungsleistung von mehr als einer oder einem Prüfenden bewertet wird oder wenn die Bewertungen mehrerer Prüfungsleistungen zu einer Bewertung zusammengefasst werden, ist die Bewertung auf zwei Nachkommastellen ohne Rundung zu berechnen und anzugeben.
 
@@ -540,6 +594,8 @@ Unmittelbar nach der Feststellung des Gesamtergebnisses der Abschlussprüfung is
 
 3. von welchen Prüfungsleistungen er auf Antrag bei einer Wiederholung der Abschlussprüfung befreit werden kann.
 
+Zudem muss der Bescheid einen Hinweis auf die besonderen Bedingungen der Wiederholung der Abschlussprüfung enthalten, insbesondere auf den frühestmöglichen Termin und den erforderlichen Antrag.
+
 (3) Die Ausstellung des Bescheids über die nichtbestandene Abschlussprüfung erfolgt schriftlich oder elektronisch.
 
 (4) Über das Nichtbestehen der Abschlussprüfung muss die zuständige Stelle zudem den Ausbildenden oder die Ausbildende informieren.
@@ -555,6 +611,8 @@ Unmittelbar nach der Feststellung des Gesamtergebnisses der Abschlussprüfung is
 1. für die schriftlich zu bearbeitenden Aufgaben ein Jahr und
 
 2. für die Ergebnisniederschriften zur Feststellung der Bewertung der Prüfungsleistungen zehn Jahre.
+
+Sie beginnt an dem Tag, an dem dem Prüfling das Prüfungszeugnis oder der Bescheid über die nichtbestandene Abschlussprüfung zugegangen ist. Der Ablauf der Aufbewahrungsfrist wird durch das Einlegen eines Rechtsmittels gehemmt.
 
 ## Unterabschnitt 7: Wiederholung der Abschlussprüfung
 
@@ -582,7 +640,11 @@ Die Abschlussprüfung kann frühestens zum nächsten Termin für die Abschlusspr
 
 1. er die Befreiung beantragt hat,
 
-2. höchstens zwei Jahre liegen zwischen a)dem Tag, an dem der Prüfling die Wiederholung der Abschlussprüfung beantragt hat, undb)dem Tag, an dem festgestellt worden ist, dass er die Abschlussprüfung nicht bestanden hat, und dem Tag, an dem der Prüfling die Wiederholung der Abschlussprüfung beantragt hat, und dem Tag, an dem festgestellt worden ist, dass er die Abschlussprüfung nicht bestanden hat, und
+2. höchstens zwei Jahre liegen zwischen
+
+a) dem Tag, an dem der Prüfling die Wiederholung der Abschlussprüfung beantragt hat, und
+
+b) dem Tag, an dem festgestellt worden ist, dass er die Abschlussprüfung nicht bestanden hat, und
 
 3. dieser Prüfungsbereich mindestens mit der Note „ausreichend“ bewertet worden ist.
 

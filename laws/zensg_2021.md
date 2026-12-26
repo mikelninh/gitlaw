@@ -164,6 +164,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. Angehörigen der Polizeibehörden des Bundes und der Länder,
 
+sowie für ihre dort ansässigen in Deutschland nicht gemeldeten Familienangehörigen sind dem Statistischen Bundesamt durch die zuständigen obersten Bundesbehörden innerhalb von zwölf Wochen nach dem Zensusstichtag elektronisch die Daten zu den Merkmalen nach den Absätzen 2 und 3 zu übermitteln.
+
 (2) Erhebungsmerkmale sind
 
 1. Geschlecht,
@@ -198,6 +200,8 @@ Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt für Zwec
 
 4. Anzahl der Personen, die als Teilnehmerinnen oder Teilnehmer an Maßnahmen der aktiven Arbeitsförderung geführt werden.
 
+Die Daten sind getrennt für jede Wohnsitz-Gemeinde und untergliedert nach Geschlecht und Altersklassen zu übermitteln. Die Daten sind auch zu übermitteln, sofern Einzelangaben, welche Betroffenen zugeordnet werden können, enthalten sind.
+
 ## Unterabschnitt 2: Gebäude- und Wohnungszählung
 
 ### § 9 — Erhebungseinheiten der Gebäude- und Wohnungszählung
@@ -212,9 +216,35 @@ Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt für Zwec
 
 (1) Erhebungsmerkmale sind
 
-1. für Gebäude mit Wohnraum und bewohnte Unterkünfte: a)Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel,b)Art des Gebäudes,c)Eigentumsverhältnisse,d)Gebäudetyp,e)Baujahr,f)Heizungsart und Energieträger,g)Zahl der Wohnungen, Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel, Art des Gebäudes, Eigentumsverhältnisse, Gebäudetyp, Baujahr, Heizungsart und Energieträger, Zahl der Wohnungen,
+1. für Gebäude mit Wohnraum und bewohnte Unterkünfte:
 
-2. für Wohnungen: a)Art der Nutzung,b)Leerstandsgründe,c)Leerstandsdauer,d)Fläche der Wohnung,e)Zahl der Räume,f)Nettokaltmiete. Art der Nutzung, Leerstandsgründe, Leerstandsdauer, Fläche der Wohnung, Zahl der Räume, Nettokaltmiete.
+a) Gemeinde, Postleitzahl und amtlicher Gemeindeschlüssel,
+
+b) Art des Gebäudes,
+
+c) Eigentumsverhältnisse,
+
+d) Gebäudetyp,
+
+e) Baujahr,
+
+f) Heizungsart und Energieträger,
+
+g) Zahl der Wohnungen,
+
+2. für Wohnungen:
+
+a) Art der Nutzung,
+
+b) Leerstandsgründe,
+
+c) Leerstandsdauer,
+
+d) Fläche der Wohnung,
+
+e) Zahl der Räume,
+
+f) Nettokaltmiete.
 
 (2) Hilfsmerkmale sind:
 
@@ -238,6 +268,20 @@ Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt für Zwec
 
 2. in allen Kreisen, in Gemeinden mit mindestens 10 000 Einwohnern sowie in Städten mit mindestens 400 000 Einwohnern für Teile der Stadt mit durchschnittlich etwa 200 000 Einwohnern der Erhebung von Daten zu Zensusmerkmalen, die nicht aus Verwaltungsregistern gewonnen werden können.
 
+Als Gemeinden nach Satz 2 gelten
+
+1. in Mecklenburg-Vorpommern neben den kreisfreien Städten, amtsfreien Gemeinden und amtsangehörigen Gemeinden mit mindestens 2 000 Einwohnern auch die innerhalb eines Amtes zusammengefassten amtsangehörigen Gemeinden mit weniger als 2 000 Einwohnern,
+
+2. in Niedersachsen neben den übrigen kreisangehörigen Gemeinden auch Samtgemeinden für ihre Mitgliedsgemeinden,
+
+3. in Rheinland-Pfalz neben den verbandsfreien Städten und Gemeinden auch Verbandsgemeinden,
+
+4. in Schleswig-Holstein neben den kreisfreien Städten, amtsfreien Gemeinden und amtsangehörigen Gemeinden mit mindestens 2 000 Einwohnern auch die innerhalb eines Amtes zusammengefassten amtsangehörigen Gemeinden mit weniger als 2 000 Einwohnern und
+
+5. in Thüringen neben den Städten und Gemeinden, die keiner Verwaltungsgemeinschaft angehören, auch Verwaltungsgemeinschaften.
+
+Die Gemeinden nach Satz 3 Nummer 1 bis 5 umfassen alle zugehörigen oder nach Maßgabe von Satz 3 Nummer 1 und 4 zusammengefassten Gemeinden. Für jede Gemeinde, die einer Zusammenfassung oder einem Zusammenschluss angehört, ist eine Einwohnerzahl zu ermitteln.
+
 (2) Für die Erhebungen nach Absatz 1 Satz 2 Nummer 1 sind bei der Auswahl der Stichprobeneinheiten folgende Genauigkeiten anzustreben:
 
 1. in Gemeinden mit mindestens 10 000 Einwohnern ein einfacher relativer Standardfehler von höchstens 0,5 Prozent;
@@ -245,6 +289,8 @@ Die Bundesagentur für Arbeit übermittelt dem Statistischen Bundesamt für Zwec
 2. in Gemeinden mit weniger als 10 000 Einwohnern und mindestens 1 000 Einwohnern mithilfe einer Präzisionszielfunktion ein gleitender Übergang zu einem einfachen absoluten Standardfehler von 15 Personen bei Gemeinden von 1 000 Einwohnern;
 
 3. in Gemeinden mit weniger als 1 000 Einwohnern ein einfacher absoluter Standardfehler von 15 Personen.
+
+Bei Nichterreichen der angestrebten Präzisionsziele sind nachträgliche erneute Stichprobenziehungen ausgeschlossen.
 
 (3) Erhebungen nach Absatz 1 Satz 2 Nummer 2 finden wie folgt statt:
 
@@ -410,9 +456,21 @@ An Anschriften mit reinen Gemeinschaftsunterkünften darf keine Gebäude- und Wo
 
 (2) Zu den nach Absatz 1 ausgewählten Anschriften werden für jede dort wohnende Person Daten zu den folgenden Merkmalen erhoben:
 
-1. Erhebungsmerkmale: a)Monat und Jahr der Geburt,b)Geschlecht,c)Wohnungsstatus, Monat und Jahr der Geburt, Geschlecht, Wohnungsstatus,
+1. Erhebungsmerkmale:
 
-2. Hilfsmerkmale: a)Familienname und Vornamen,b)Tag der Geburt ohne Monats- und Jahresangabe,c)Anschrift der Wohnung und Lage der Wohnung im Gebäude. Familienname und Vornamen, Tag der Geburt ohne Monats- und Jahresangabe, Anschrift der Wohnung und Lage der Wohnung im Gebäude.
+a) Monat und Jahr der Geburt,
+
+b) Geschlecht,
+
+c) Wohnungsstatus,
+
+2. Hilfsmerkmale:
+
+a) Familienname und Vornamen,
+
+b) Tag der Geburt ohne Monats- und Jahresangabe,
+
+c) Anschrift der Wohnung und Lage der Wohnung im Gebäude.
 
 ## Abschnitt 5: Auskunftspflicht
 
@@ -539,6 +597,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 6. festzulegen, welcher Aktualisierungsstand des Steuerungsregisters nach § 3 des Zensusvorbereitungsgesetzes 2022 nach § 17 Absatz 1 Satz 3 dieses Gesetzes maßgeblich ist und
 
 7. festzulegen, dass für die Mehrfachfallprüfung nach § 21 Absatz 1 die nach Nummer 4 gegebenenfalls festgelegte zusätzliche Übermittlung der Meldebehörden anstelle der Übermittlung nach § 5 Absatz 2 Nummer 1a maßgeblich ist,
+
+soweit dies erforderlich ist, um eine ordnungsgemäße Durchführung des Zensus 2022 zu gewährleisten.
 
 ### § 37 — Inkrafttreten
 

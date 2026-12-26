@@ -64,13 +64,11 @@
 
 ## Abschnitt 2: Übergangsregelungen zum Selbstverwaltungsrecht
 
-### § 5 — Übergangsregelungen zu den Selbstverwaltungsorganen und der
-Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See
+### § 5 — Übergangsregelungen zu den Selbstverwaltungsorganen und der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 Bis zum Ablauf der am 1. Oktober 2005 laufenden Wahlperiode richtet sich die Bildung der Selbstverwaltungsorgane und der Geschäftsführung sowie die Beschlussfassung in den Selbstverwaltungsorganen der Deutschen Rentenversicherung Knappschaft-Bahn-See abweichend von den Vorschriften des Vierten Abschnitts des Vierten Buches Sozialgesetzbuch nach den §§ 6 bis 10.
 
-### § 6 — Zusammensetzung der Vertreterversammlung der Deutschen Rentenversicherung
-Knappschaft-Bahn-See
+### § 6 — Zusammensetzung der Vertreterversammlung der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 (1) Die Vertreterversammlung der Deutschen Rentenversicherung Knappschaft-Bahn-See besteht aus 69 Mitgliedern.
 
@@ -82,21 +80,21 @@ b) der Bahnversicherungsanstalt zwölf Vertreterinnen und Vertreter der Versiche
 
 c) der Seekasse vier Vertreterinnen und Vertreter der Versicherten und vier Vertreterinnen und Vertreter der Arbeitgeber.
 
+Bei der Wahl der Vertreterinnen und Vertreter der Versicherten gilt § 46 Abs. 2 Satz 2 des Vierten Buches Sozialgesetzbuch nicht.
+
 (3) Die von der Vertreterversammlung der Bahnversicherungsanstalt bestimmte Arbeitgebervertreterin oder der von der Vertreterversammlung der Bahnversicherungsanstalt bestimmte Arbeitgebervertreter hat dieselbe Zahl der Stimmen wie die von der Vertreterversammlung der Bahnversicherungsanstalt gewählten Versichertenvertreterinnen und Versichertenvertreter; bei einer Abstimmung kann sie oder er jedoch nicht mehr Stimmen abgeben als den anwesenden Versichertenvertreterinnen und Versichertenvertretern zustehen.
 
 (4) Die Wahl der Vertreterversammlung der Deutschen Rentenversicherung Knappschaft-Bahn-See nach Absatz 2 hat spätestens am 30. September 2005 zu erfolgen.
 
 (5) Die Vertreterversammlung der Deutschen Rentenversicherung Knappschaft-Bahn-See tritt spätestens am 31. Oktober 2005 erstmals zusammen. Für die erste Sitzung der Vertreterversammlung gelten die Vorschriften der §§ 73 und 74 der Wahlordnung für die Sozialversicherung entsprechend mit der Maßgabe, dass die oder der Vorsitzende des Vorstandes der Bundesknappschaft die Aufgaben der oder des Vorsitzenden des Wahlausschusses wahrnimmt.
 
-### § 7 — Zusammensetzung des Vorstandes der Deutschen Rentenversicherung
-Knappschaft-Bahn-See
+### § 7 — Zusammensetzung des Vorstandes der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 (1) Der Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See setzt sich entsprechend der Stimmenverteilung in der Vertreterversammlung nach § 6 Abs. 2 und 3 zusammen. Die Zahl der Mitglieder wird durch die Vertreterversammlung festgelegt. § 77 der Wahlordnung für die Sozialversicherung gilt entsprechend.
 
 (2) Der am 30. September 2005 amtierende Vorstand der Bundesknappschaft nimmt die Aufgaben und Befugnisse des Vorstandes der Deutschen Rentenversicherung Knappschaft-Bahn-See wahr, bis dieser zu seiner ersten Sitzung zusammentritt.
 
-### § 8 — Selbstverwaltungsorgane der Deutschen Rentenversicherung
-Knappschaft-Bahn-See
+### § 8 — Selbstverwaltungsorgane der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 (1) Die Selbstverwaltungsorgane der Deutschen Rentenversicherung Knappschaft-Bahn-See wählen aus ihrer Mitte eine Vorsitzende oder einen Vorsitzenden sowie eine erste stellvertretende Vorsitzende oder einen ersten stellvertretenden Vorsitzenden und eine zweite stellvertretende Vorsitzende oder einen zweiten stellvertretenden Vorsitzenden. Die Vorsitzende oder der Vorsitzende und die erste stellvertretende Vorsitzende oder der erste stellvertretende Vorsitzende müssen verschiedenen Gruppen angehören.
 
@@ -126,8 +124,7 @@ Knappschaft-Bahn-See
 
 Die am 30. September 2005 amtierenden Mitglieder der Geschäftsführung der Bundesknappschaft nehmen die Aufgaben der Mitglieder der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See bis zu deren Ernennung nach § 143 Abs. 6 des Sechsten Buches Sozialgesetzbuch in der ab 1. Oktober 2005 geltenden Fassung wahr.
 
-### § 11 — Übergangsregelungen zu den Selbstverwaltungsorganen und der
-Geschäftsführung der Deutschen Rentenversicherung Bund
+### § 11 — Übergangsregelungen zu den Selbstverwaltungsorganen und der Geschäftsführung der Deutschen Rentenversicherung Bund
 
 Bis zum Ablauf der am 1. Oktober 2005 laufenden Wahlperiode richtet sich die Bildung der Selbstverwaltungsorgane und der Geschäftsführung der Deutschen Rentenversicherung Bund abweichend von den Vorschriften des Vierten Abschnitts des Vierten Buches Sozialgesetzbuch nach den §§ 12 bis 14.
 
@@ -149,8 +146,7 @@ Die am 30. September 2005 amtierenden Mitglieder der Geschäftsführung der Bund
 
 Die Geschäftsführerin oder der Geschäftsführer und die stellvertretende Geschäftsführerin oder der stellvertretende Geschäftsführer des Verbandes Deutscher Rentenversicherungsträger, die am 30. September 2005 amtieren, nehmen bis zur Errichtung des Erweiterten Direktoriums bei der Deutschen Rentenversicherung Bund dessen Aufgaben wahr.
 
-## Abschnitt 3: Überleitung des Satzungsrechts der
-Bahnversicherungsanstalt und sonstige Übergangsregelungen
+## Abschnitt 3: Überleitung des Satzungsrechts der Bahnversicherungsanstalt und sonstige Übergangsregelungen
 
 ### § 16 — Überleitung des Satzungsrechts der Bahnversicherungsanstalt
 
@@ -176,9 +172,7 @@ In Abänderung der Fristen nach § 70 Abs. 4 und § 71 Abs. 3 des Vierten Buches
 
 Für das Kalenderjahr 2005 teilt der Verband Deutscher Rentenversicherungsträger den Einzugsstellen die nach § 28k Abs. 1 des Vierten Buches Sozialgesetzbuch in der ab dem 1. Januar 2005 geltenden Fassung zuständigen Träger der Rentenversicherung und deren Beitragsanteil unverzüglich nach Inkrafttreten dieses Gesetzes mit.
 
-### § 20 — Zuständigkeit der Träger der Rentenversicherung bis zur Errichtung der
-Deutschen Rentenversicherung Bund und der Deutschen Rentenversicherung
-Knappschaft-Bahn-See
+### § 20 — Zuständigkeit der Träger der Rentenversicherung bis zur Errichtung der Deutschen Rentenversicherung Bund und der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 (1) Bis zum 30. September 2005 tritt in Vorschriften, die durch das Gesetz zur Organisationsreform in der gesetzlichen Rentenversicherung zum 1. Januar 2005 geändert worden sind, an die Stelle der Deutschen Rentenversicherung Bund die Bundesversicherungsanstalt für Angestellte.
 

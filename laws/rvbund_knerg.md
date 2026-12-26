@@ -1,5 +1,4 @@
-# Gesetz zur Errichtung der Deutschen Rentenversicherung Bund und der
-Deutschen Rentenversicherung Knappschaft-Bahn-See
+# Gesetz zur Errichtung der Deutschen Rentenversicherung Bund und der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 **Abkürzung:** RVBund/KnErG
 **Ausfertigungsdatum:** 2004-12-09
@@ -13,8 +12,7 @@ Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 Die durch das Gesetz über die Errichtung der Bundesversicherungsanstalt für Angestellte vom 7. August 1953 (BGBl. I S. 857) errichtete Bundesversicherungsanstalt für Angestellte wird unter dem Namen "Deutsche Rentenversicherung Bund" fortgeführt. Sitz der Deutschen Rentenversicherung Bund ist Berlin mit Verwaltungsstellen in Gera, Stralsund und Brandenburg/Havel.
 
-### § 2 — Eingliederung des Verbandes Deutscher Rentenversicherungsträger e. V.
-(VDR)
+### § 2 — Eingliederung des Verbandes Deutscher Rentenversicherungsträger e. V. (VDR)
 
 (1) Der Verband Deutscher Rentenversicherungsträger e. V. wird am 1. Oktober 2005 in die Deutsche Rentenversicherung Bund eingegliedert.
 
@@ -30,8 +28,7 @@ Die Satzung der Deutschen Rentenversicherung Bund wird vom Bundesministerium fü
 
 Die Deutsche Rentenversicherung Bund darf im Rahmen der Festlegungen des Rates der IT-Beauftragten für Bundesbehörden Dienstleistungen in ihrer Funktion als Signaturstelle erbringen, soweit dies ihre durch dieses Gesetz oder andere Bundesgesetze oder auf Grund dieser Gesetze zugewiesenen Aufgaben nicht beeinträchtigt. Dadurch entstehende Kosten sind ihr zu erstatten. Das Nähere ist jeweils in Verwaltungsvereinbarungen zu regeln.
 
-## Abschnitt 2: Errichtung der Deutschen Rentenversicherung
-Knappschaft-Bahn-See
+## Abschnitt 2: Errichtung der Deutschen Rentenversicherung Knappschaft-Bahn-See
 
 ### § 4 — Fortführung der Bundesknappschaft
 

@@ -1,5 +1,4 @@
-# Gesetz zu dem Straßburger Übereinkommen vom 4. November 1988 über
-die Beschränkung der Haftung in der Binnenschiffahrt (CLNI)
+# Gesetz zu dem Straßburger Übereinkommen vom 4. November 1988 über die Beschränkung der Haftung in der Binnenschiffahrt (CLNI)
 
 **Abkürzung:** CLNIG
 **Ausfertigungsdatum:** 1998-08-06

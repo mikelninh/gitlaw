@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die
-Dienstkleidung der Beamten des Brandschutzdienstes der Bundeswehr
+# Anordnung des Bundespräsidenten über den Erlaß von Bestimmungen für die Dienstkleidung der Beamten des Brandschutzdienstes der Bundeswehr
 
 **Abkürzung:** BPräsKldgBrdSchAnO
 **Ausfertigungsdatum:** 1964-03-25

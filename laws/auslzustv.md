@@ -1,5 +1,4 @@
-# Verordnung über die Zuständigkeit der Verwaltungsbehörden der
-Kriegsopferversorgung für Berechtigte im Ausland
+# Verordnung über die Zuständigkeit der Verwaltungsbehörden der Kriegsopferversorgung für Berechtigte im Ausland
 
 **Abkürzung:** AuslZustV
 **Ausfertigungsdatum:** 1991-05-28
@@ -34,7 +33,13 @@ i) in Rumänien vom Versorgungsamt Gelsenkirchen,
 
 k) in Ungarn vom Versorgungsamt Münster,
 
-l) in dem Teil Polens, der nach dem Stande vom 31. Dezember 1937 zum Staatsgebiet des Deutschen Reiches gehört hat, wenn es sich um Beschädigte handelt, vom Versorgungsamt Münster, wenn es sich um Witwen, Witwer oder Waisen handelt, vom Versorgungsamt Gelsenkirchen, wenn es sich um Eltern handelt, vom Versorgungsamt Hamburg,
+l) in dem Teil Polens, der nach dem Stande vom 31. Dezember 1937 zum Staatsgebiet des Deutschen Reiches gehört hat,
+
+wenn es sich um Beschädigte handelt, vom Versorgungsamt Münster,
+
+wenn es sich um Witwen, Witwer oder Waisen handelt, vom Versorgungsamt Gelsenkirchen,
+
+wenn es sich um Eltern handelt, vom Versorgungsamt Hamburg,
 
 m) in Kanada, den USA, Lateinamerika und der Karibik vom Versorgungsamt Bremen,
 

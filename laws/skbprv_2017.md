@@ -3,6 +3,7 @@
 **Abkürzung:** SKBPRV 2017
 **Ausfertigungsdatum:** 2017-05-31
 **Stand:** Zuletzt geändert durch Art. 2 V v. 18.10.2024 I Nr. 316
+**Hinweis:** Ersetzt V 51-3-5 v. 21.8.2012 I 1804 (SKBPRV)
 
 ---
 

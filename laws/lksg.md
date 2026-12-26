@@ -15,6 +15,14 @@
 
 2. in der Regel mindestens 3 000 Arbeitnehmer im Inland beschäftigen; ins Ausland entsandte Arbeitnehmer sind erfasst.
 
+Abweichend von Satz 1 Nummer 1 ist dieses Gesetz auch anzuwenden auf Unternehmen ungeachtet ihrer Rechtsform, die
+
+1. eine Zweigniederlassung gemäß § 13d des Handelsgesetzbuchs im Inland haben und
+
+2. in der Regel mindestens 3 000 Arbeitnehmer im Inland beschäftigen.
+
+Ab dem 1. Januar 2024 betragen die in Satz 1 Nummer 2 und Satz 2 Nummer 2 vorgesehenen Schwellenwerte jeweils 1 000 Arbeitnehmer.
+
 (2) Leiharbeitnehmer sind bei der Berechnung der Arbeitnehmerzahl (Absatz 1 Satz 1 Nummer 2 und Satz 2 Nummer 2) des Entleihunternehmens zu berücksichtigen, wenn die Einsatzdauer sechs Monate übersteigt.
 
 (3) Innerhalb von verbundenen Unternehmen (§ 15 des Aktiengesetzes) sind die im Inland beschäftigten Arbeitnehmer sämtlicher konzernangehöriger Gesellschaften bei der Berechnung der Arbeitnehmerzahl (Absatz 1 Satz 1 Nummer 2) der Obergesellschaft zu berücksichtigen; ins Ausland entsandte Arbeitnehmer sind erfasst.
@@ -27,25 +35,61 @@
 
 1. das Verbot der Beschäftigung eines Kindes unter dem Alter, mit dem nach dem Recht des Beschäftigungsortes die Schulpflicht endet, wobei das Beschäftigungsalter 15 Jahre nicht unterschreiten darf; dies gilt nicht, wenn das Recht des Beschäftigungsortes hiervon in Übereinstimmung mit Artikel 2 Absatz 4 sowie den Artikeln 4 bis 8 des Übereinkommens Nr. 138 der Internationalen Arbeitsorganisation vom 26. Juni 1973 über das Mindestalter für die Zulassung zur Beschäftigung (BGBl. 1976 II S. 201, 202) abweicht;
 
-2. das Verbot der schlimmsten Formen der Kinderarbeit für Kinder unter 18 Jahren; dies umfasst gemäß Artikel 3 des Übereinkommens Nr. 182 der Internationalen Arbeitsorganisation vom 17. Juni 1999 über das Verbot und unverzügliche Maßnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit (BGBl. 2001 II S. 1290, 1291): a)alle Formen der Sklaverei oder alle sklavereiähnlichen Praktiken, wie den Verkauf von Kindern und den Kinderhandel, Schuldknechtschaft und Leibeigenschaft sowie Zwangs- oder Pflichtarbeit, einschließlich der Zwangs- oder Pflichtrekrutierung von Kindern für den Einsatz in bewaffneten Konflikten,b)das Heranziehen, Vermitteln oder Anbieten eines Kindes zur Prostitution, zur Herstellung von Pornographie oder zu pornographischen Darbietungen,c)das Heranziehen, Vermitteln oder Anbieten eines Kindes zu unerlaubten Tätigkeiten, insbesondere zur Gewinnung von und zum Handel mit Drogen,d)Arbeit, die ihrer Natur nach oder aufgrund der Umstände, unter denen sie verrichtet wird, voraussichtlich für die Gesundheit, die Sicherheit oder die Sittlichkeit von Kindern schädlich ist; alle Formen der Sklaverei oder alle sklavereiähnlichen Praktiken, wie den Verkauf von Kindern und den Kinderhandel, Schuldknechtschaft und Leibeigenschaft sowie Zwangs- oder Pflichtarbeit, einschließlich der Zwangs- oder Pflichtrekrutierung von Kindern für den Einsatz in bewaffneten Konflikten, das Heranziehen, Vermitteln oder Anbieten eines Kindes zur Prostitution, zur Herstellung von Pornographie oder zu pornographischen Darbietungen, das Heranziehen, Vermitteln oder Anbieten eines Kindes zu unerlaubten Tätigkeiten, insbesondere zur Gewinnung von und zum Handel mit Drogen, Arbeit, die ihrer Natur nach oder aufgrund der Umstände, unter denen sie verrichtet wird, voraussichtlich für die Gesundheit, die Sicherheit oder die Sittlichkeit von Kindern schädlich ist;
+2. das Verbot der schlimmsten Formen der Kinderarbeit für Kinder unter 18 Jahren; dies umfasst gemäß Artikel 3 des Übereinkommens Nr. 182 der Internationalen Arbeitsorganisation vom 17. Juni 1999 über das Verbot und unverzügliche Maßnahmen zur Beseitigung der schlimmsten Formen der Kinderarbeit (BGBl. 2001 II S. 1290, 1291):
+
+a) alle Formen der Sklaverei oder alle sklavereiähnlichen Praktiken, wie den Verkauf von Kindern und den Kinderhandel, Schuldknechtschaft und Leibeigenschaft sowie Zwangs- oder Pflichtarbeit, einschließlich der Zwangs- oder Pflichtrekrutierung von Kindern für den Einsatz in bewaffneten Konflikten,
+
+b) das Heranziehen, Vermitteln oder Anbieten eines Kindes zur Prostitution, zur Herstellung von Pornographie oder zu pornographischen Darbietungen,
+
+c) das Heranziehen, Vermitteln oder Anbieten eines Kindes zu unerlaubten Tätigkeiten, insbesondere zur Gewinnung von und zum Handel mit Drogen,
+
+d) Arbeit, die ihrer Natur nach oder aufgrund der Umstände, unter denen sie verrichtet wird, voraussichtlich für die Gesundheit, die Sicherheit oder die Sittlichkeit von Kindern schädlich ist;
 
 3. das Verbot der Beschäftigung von Personen in Zwangsarbeit; dies umfasst jede Arbeitsleistung oder Dienstleistung, die von einer Person unter Androhung von Strafe verlangt wird und für die sie sich nicht freiwillig zur Verfügung gestellt hat, etwa in Folge von Schuldknechtschaft oder Menschenhandel; ausgenommen von der Zwangsarbeit sind Arbeits- oder Dienstleistungen, die mit Artikel 2 Absatz 2 des Übereinkommens Nr. 29 der Internationalen Arbeitsorganisation vom 28. Juni 1930 über Zwangs-oder Pflichtarbeit (BGBl. 1956 II S. 640, 641) oder mit Artikel 8 Buchstabe b und c des Internationen Paktes vom 19. Dezember 1966 über bürgerliche und politische Rechte (BGBl. 1973 II S. 1533, 1534) vereinbar sind;
 
 4. das Verbot aller Formen der Sklaverei, sklavenähnlicher Praktiken, Leibeigenschaft oder anderer Formen von Herrschaftsausübung oder Unterdrückung im Umfeld der Arbeitsstätte, etwa durch extreme wirtschaftliche oder sexuelle Ausbeutung und Erniedrigungen;
 
-5. das Verbot der Missachtung der nach dem Recht des Beschäftigungsortes geltenden Pflichten des Arbeitsschutzes, wenn hierdurch die Gefahr von Unfällen bei der Arbeit oder arbeitsbedingte Gesundheitsgefahren entstehen, insbesondere durch: a)offensichtlich ungenügende Sicherheitsstandards bei der Bereitstellung und der Instandhaltung der Arbeitsstätte, des Arbeitsplatzes und der Arbeitsmittel,b)das Fehlen geeigneter Schutzmaßnahmen, um Einwirkungen durch chemische, physikalische oder biologische Stoffe zu vermeiden,c)das Fehlen von Maßnahmen zur Verhinderung übermäßiger körperlicher und geistiger Ermüdung, insbesondere durch eine ungeeignete Arbeitsorganisation in Bezug auf Arbeitszeiten und Ruhepausen oderd)die ungenügende Ausbildung und Unterweisung von Beschäftigten; offensichtlich ungenügende Sicherheitsstandards bei der Bereitstellung und der Instandhaltung der Arbeitsstätte, des Arbeitsplatzes und der Arbeitsmittel, das Fehlen geeigneter Schutzmaßnahmen, um Einwirkungen durch chemische, physikalische oder biologische Stoffe zu vermeiden, das Fehlen von Maßnahmen zur Verhinderung übermäßiger körperlicher und geistiger Ermüdung, insbesondere durch eine ungeeignete Arbeitsorganisation in Bezug auf Arbeitszeiten und Ruhepausen oder die ungenügende Ausbildung und Unterweisung von Beschäftigten;
+5. das Verbot der Missachtung der nach dem Recht des Beschäftigungsortes geltenden Pflichten des Arbeitsschutzes, wenn hierdurch die Gefahr von Unfällen bei der Arbeit oder arbeitsbedingte Gesundheitsgefahren entstehen, insbesondere durch:
 
-6. das Verbot der Missachtung der Koalitionsfreiheit, nach der a)Arbeitnehmer sich frei zu Gewerkschaften zusammenzuschließen oder diesen beitreten können,b)die Gründung, der Beitritt und die Mitgliedschaft zu einer Gewerkschaft nicht als Grund für ungerechtfertigte Diskriminierungen oder Vergeltungsmaßnahmen genutzt werden dürfen,c)Gewerkschaften sich frei und in Übereinstimmung mit dem Recht des Beschäftigungsortes betätigen dürfen; dieses umfasst das Streikrecht und das Recht auf Kollektivverhandlungen; Arbeitnehmer sich frei zu Gewerkschaften zusammenzuschließen oder diesen beitreten können, die Gründung, der Beitritt und die Mitgliedschaft zu einer Gewerkschaft nicht als Grund für ungerechtfertigte Diskriminierungen oder Vergeltungsmaßnahmen genutzt werden dürfen, Gewerkschaften sich frei und in Übereinstimmung mit dem Recht des Beschäftigungsortes betätigen dürfen; dieses umfasst das Streikrecht und das Recht auf Kollektivverhandlungen;
+a) offensichtlich ungenügende Sicherheitsstandards bei der Bereitstellung und der Instandhaltung der Arbeitsstätte, des Arbeitsplatzes und der Arbeitsmittel,
+
+b) das Fehlen geeigneter Schutzmaßnahmen, um Einwirkungen durch chemische, physikalische oder biologische Stoffe zu vermeiden,
+
+c) das Fehlen von Maßnahmen zur Verhinderung übermäßiger körperlicher und geistiger Ermüdung, insbesondere durch eine ungeeignete Arbeitsorganisation in Bezug auf Arbeitszeiten und Ruhepausen oder
+
+d) die ungenügende Ausbildung und Unterweisung von Beschäftigten;
+
+6. das Verbot der Missachtung der Koalitionsfreiheit, nach der
+
+a) Arbeitnehmer sich frei zu Gewerkschaften zusammenzuschließen oder diesen beitreten können,
+
+b) die Gründung, der Beitritt und die Mitgliedschaft zu einer Gewerkschaft nicht als Grund für ungerechtfertigte Diskriminierungen oder Vergeltungsmaßnahmen genutzt werden dürfen,
+
+c) Gewerkschaften sich frei und in Übereinstimmung mit dem Recht des Beschäftigungsortes betätigen dürfen; dieses umfasst das Streikrecht und das Recht auf Kollektivverhandlungen;
 
 7. das Verbot der Ungleichbehandlung in Beschäftigung, etwa aufgrund von nationaler und ethnischer Abstammung, sozialer Herkunft, Gesundheitsstatus, Behinderung, sexueller Orientierung, Alter, Geschlecht, politischer Meinung, Religion oder Weltanschauung, sofern diese nicht in den Erfordernissen der Beschäftigung begründet ist; eine Ungleichbehandlung umfasst insbesondere die Zahlung ungleichen Entgelts für gleichwertige Arbeit;
 
 8. das Verbot des Vorenthaltens eines angemessenen Lohns; der angemessene Lohn ist mindestens der nach dem anwendbaren Recht festgelegte Mindestlohn und bemisst sich ansonsten nach dem Recht des Beschäftigungsortes;
 
-9. das Verbot der Herbeiführung einer schädlichen Bodenveränderung, Gewässerverunreinigung, Luftverunreinigung, schädlichen Lärmemission oder eines übermäßigen Wasserverbrauchs, die a)die natürlichen Grundlagen zum Erhalt und der Produktion von Nahrung erheblich beeinträchtigt,b)einer Person den Zugang zu einwandfreiem Trinkwasser verwehrt,c)einer Person den Zugang zu Sanitäranlagen erschwert oder zerstört oderd)die Gesundheit einer Person schädigt; die natürlichen Grundlagen zum Erhalt und der Produktion von Nahrung erheblich beeinträchtigt, einer Person den Zugang zu einwandfreiem Trinkwasser verwehrt, einer Person den Zugang zu Sanitäranlagen erschwert oder zerstört oder die Gesundheit einer Person schädigt;
+9. das Verbot der Herbeiführung einer schädlichen Bodenveränderung, Gewässerverunreinigung, Luftverunreinigung, schädlichen Lärmemission oder eines übermäßigen Wasserverbrauchs, die
+
+a) die natürlichen Grundlagen zum Erhalt und der Produktion von Nahrung erheblich beeinträchtigt,
+
+b) einer Person den Zugang zu einwandfreiem Trinkwasser verwehrt,
+
+c) einer Person den Zugang zu Sanitäranlagen erschwert oder zerstört oder
+
+d) die Gesundheit einer Person schädigt;
 
 10. das Verbot der widerrechtlichen Zwangsräumung und das Verbot des widerrechtlichen Entzugs von Land, von Wäldern und Gewässern bei dem Erwerb, der Bebauung oder anderweitigen Nutzung von Land, Wäldern und Gewässern, deren Nutzung die Lebensgrundlage einer Person sichert;
 
-11. das Verbot der Beauftragung oder Nutzung privater oder öffentlicher Sicherheitskräfte zum Schutz des unternehmerischen Projekts, wenn aufgrund mangelnder Unterweisung oder Kontrolle seitens des Unternehmens bei dem Einsatz der Sicherheitskräfte a)das Verbot von Folter und grausamer, unmenschlicher oder erniedrigender Behandlung missachtet wird,b)Leib oder Leben verletzt werden oderc)die Vereinigungs- und Koalitionsfreiheit beeinträchtigt werden; das Verbot von Folter und grausamer, unmenschlicher oder erniedrigender Behandlung missachtet wird, Leib oder Leben verletzt werden oder die Vereinigungs- und Koalitionsfreiheit beeinträchtigt werden;
+11. das Verbot der Beauftragung oder Nutzung privater oder öffentlicher Sicherheitskräfte zum Schutz des unternehmerischen Projekts, wenn aufgrund mangelnder Unterweisung oder Kontrolle seitens des Unternehmens bei dem Einsatz der Sicherheitskräfte
+
+a) das Verbot von Folter und grausamer, unmenschlicher oder erniedrigender Behandlung missachtet wird,
+
+b) Leib oder Leben verletzt werden oder
+
+c) die Vereinigungs- und Koalitionsfreiheit beeinträchtigt werden;
 
 12. das Verbot eines über die Nummern 1 bis 11 hinausgehenden Tuns oder pflichtwidrigen Unterlassens, das unmittelbar geeignet ist, in besonders schwerwiegender Weise eine geschützte Rechtsposition zu beeinträchtigen und dessen Rechtswidrigkeit bei verständiger Würdigung aller in Betracht kommenden Umstände offensichtlich ist.
 
@@ -61,7 +105,15 @@
 
 5. das Verbot der nicht umweltgerechten Handhabung, Sammlung, Lagerung und Entsorgung von Abfällen nach den Regelungen, die in der anwendbaren Rechtsordnung nach den Maßgaben des Artikels 6 Absatz 1 Buchstabe d Ziffer i und ii des POPs-Übereinkommens gelten;
 
-6. das Verbot der Ausfuhr gefährlicher Abfälle im Sinne des Artikel 1 Absatz 1 und anderer Abfälle im Sinne des Artikel 1 Absatz 2 des Basler Übereinkommens über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung vom 22. März 1989 (BGBl. 1994 II S. 2703, 2704) (Basler Übereinkommen), zuletzt geändert durch die Dritte Verordnung zur Änderung von Anlagen zum Basler Übereinkommen vom 22. März 1989 vom 6. Mai 2014 (BGBl. II S. 306, 307), und im Sinne der Verordnung (EG) Nr. 1013/2006 des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Verbringung von Abfällen (ABl. L 190 vom 12.7.2006, S. 1) (Verordnung (EG) Nr. 1013/2006), die zuletzt durch die Delegierte Verordnung (EU) 2020/2174 der Kommission vom 19. Oktober 2020 (ABl. L 433 vom 22.12.2020, S. 11) geändert worden ist a)in eine Vertragspartei, die die Einfuhr solcher gefährlichen und anderer Abfälle verboten hat (Artikel 4 Absatz 1 Buchstabe b des Basler Übereinkommens),b)in einen Einfuhrstaat im Sinne des Artikel 2 Nummer 11 des Basler Übereinkommens, der nicht seine schriftliche Einwilligung zu der bestimmten Einfuhr gegeben hat, wenn dieser Einfuhrstaat die Einfuhr dieser gefährlichen Abfälle nicht verboten hat (Artikel 4 Absatz 1 Buchstabe c des Basler Übereinkommens),c)in eine Nichtvertragspartei des Basler Übereinkommens (Artikel 4 Absatz 5 des Basler Übereinkommens),d)in einen Einfuhrstaat, wenn solche gefährlichen Abfälle oder andere Abfälle in diesem Staat oder anderswo nicht umweltgerecht behandelt werden (Artikel 4 Absatz 8 Satz 1 des Basler Übereinkommens); in eine Vertragspartei, die die Einfuhr solcher gefährlichen und anderer Abfälle verboten hat (Artikel 4 Absatz 1 Buchstabe b des Basler Übereinkommens), in einen Einfuhrstaat im Sinne des Artikel 2 Nummer 11 des Basler Übereinkommens, der nicht seine schriftliche Einwilligung zu der bestimmten Einfuhr gegeben hat, wenn dieser Einfuhrstaat die Einfuhr dieser gefährlichen Abfälle nicht verboten hat (Artikel 4 Absatz 1 Buchstabe c des Basler Übereinkommens), in eine Nichtvertragspartei des Basler Übereinkommens (Artikel 4 Absatz 5 des Basler Übereinkommens), in einen Einfuhrstaat, wenn solche gefährlichen Abfälle oder andere Abfälle in diesem Staat oder anderswo nicht umweltgerecht behandelt werden (Artikel 4 Absatz 8 Satz 1 des Basler Übereinkommens);
+6. das Verbot der Ausfuhr gefährlicher Abfälle im Sinne des Artikel 1 Absatz 1 und anderer Abfälle im Sinne des Artikel 1 Absatz 2 des Basler Übereinkommens über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung vom 22. März 1989 (BGBl. 1994 II S. 2703, 2704) (Basler Übereinkommen), zuletzt geändert durch die Dritte Verordnung zur Änderung von Anlagen zum Basler Übereinkommen vom 22. März 1989 vom 6. Mai 2014 (BGBl. II S. 306, 307), und im Sinne der Verordnung (EG) Nr. 1013/2006 des Europäischen Parlaments und des Rates vom 14. Juni 2006 über die Verbringung von Abfällen (ABl. L 190 vom 12.7.2006, S. 1) (Verordnung (EG) Nr. 1013/2006), die zuletzt durch die Delegierte Verordnung (EU) 2020/2174 der Kommission vom 19. Oktober 2020 (ABl. L 433 vom 22.12.2020, S. 11) geändert worden ist
+
+a) in eine Vertragspartei, die die Einfuhr solcher gefährlichen und anderer Abfälle verboten hat (Artikel 4 Absatz 1 Buchstabe b des Basler Übereinkommens),
+
+b) in einen Einfuhrstaat im Sinne des Artikel 2 Nummer 11 des Basler Übereinkommens, der nicht seine schriftliche Einwilligung zu der bestimmten Einfuhr gegeben hat, wenn dieser Einfuhrstaat die Einfuhr dieser gefährlichen Abfälle nicht verboten hat (Artikel 4 Absatz 1 Buchstabe c des Basler Übereinkommens),
+
+c) in eine Nichtvertragspartei des Basler Übereinkommens (Artikel 4 Absatz 5 des Basler Übereinkommens),
+
+d) in einen Einfuhrstaat, wenn solche gefährlichen Abfälle oder andere Abfälle in diesem Staat oder anderswo nicht umweltgerecht behandelt werden (Artikel 4 Absatz 8 Satz 1 des Basler Übereinkommens);
 
 7. das Verbot der Ausfuhr gefährlicher Abfälle von in Anlage VII des Basler Übereinkommens aufgeführten Staaten in Staaten, die nicht in Anlage VII aufgeführt sind (Artikel 4A des Basler Übereinkommens, Artikel 36 der Verordnung (EG) Nr. 1013/2006) sowie
 
@@ -131,6 +183,8 @@
 
 ### § 5 — Risikoanalyse
 
+(1) Im Rahmen des Risikomanagements hat das Unternehmen eine angemessene Risikoanalyse nach den Absätzen 2 bis 4 durchzuführen, um die menschenrechtlichen und umweltbezogenen Risiken im eigenen Geschäftsbereich sowie bei seinen unmittelbaren Zulieferern zu ermitteln. In Fällen, in denen ein Unternehmen eine missbräuchliche Gestaltung der unmittelbaren Zuliefererbeziehung oder ein Umgehungsgeschäft vorgenommen hat, um die Anforderungen an die Sorgfaltspflichten in Hinblick auf den unmittelbaren Zulieferer zu umgehen, gilt ein mittelbarer Zulieferer als unmittelbarer Zulieferer.
+
 (2) Die ermittelten menschenrechtlichen und umweltbezogenen Risiken sind angemessen zu gewichten und zu priorisieren. Dabei sind insbesondere die in § 3 Absatz 2 genannten Kriterien maßgeblich.
 
 (3) Das Unternehmen muss dafür Sorge tragen, dass die Ergebnisse der Risikoanalyse intern an die maßgeblichen Entscheidungsträger, etwa an den Vorstand oder an die Einkaufsabteilung, kommuniziert werden.
@@ -192,6 +246,8 @@
 2. die Umsetzung der im Konzept erarbeiteten Maßnahmen nach Ablauf der im Konzept festgelegten Zeit keine Abhilfe bewirkt,
 
 3. dem Unternehmen keine anderen milderen Mittel zur Verfügung stehen und eine Erhöhung des Einflussvermögens nicht aussichtsreich erscheint.
+
+Die bloße Tatsache, dass ein Staat eines der in der Anlage zu diesem Gesetz aufgelisteten Übereinkommen nicht ratifiziert oder nicht in sein nationales Recht umgesetzt hat, führt nicht zu einer Pflicht zum Abbruch der Geschäftsbeziehung. Von Satz 2 unberührt bleiben Einschränkungen des Außenwirtschaftsverkehrs durch oder aufgrund von Bundesrecht, Recht der Europäischen Union oder Völkerrecht.
 
 (4) Die Wirksamkeit der Abhilfemaßnahmen ist einmal im Jahr sowie anlassbezogen zu überprüfen, wenn das Unternehmen mit einer wesentlich veränderten oder wesentlich erweiterten Risikolage im eigenen Geschäftsbereich oder beim unmittelbaren Zulieferer rechnen muss, etwa durch die Einführung neuer Produkte, Projekte oder eines neuen Geschäftsfeldes. Erkenntnisse aus der Bearbeitung von Hinweisen nach § 8 Absatz 1 sind zu berücksichtigen. Die Maßnahmen sind bei Bedarf unverzüglich zu aktualisieren.
 
@@ -281,9 +337,17 @@
 
 (1) Die zuständige Behörde wird tätig:
 
-1. von Amts wegen nach pflichtgemäßem Ermessen, a)um die Einhaltung der Pflichten nach den §§ 3 bis 10 Absatz 1 im Hinblick auf mögliche menschenrechtliche und umweltbezogene Risiken sowie Verletzungen einer menschenrechtsbezogenen oder einer umweltbezogenen Pflicht zu kontrollieren undb)Verstöße gegen Pflichten nach Buchstabe a festzustellen, zu beseitigen und zu verhindern; um die Einhaltung der Pflichten nach den §§ 3 bis 10 Absatz 1 im Hinblick auf mögliche menschenrechtliche und umweltbezogene Risiken sowie Verletzungen einer menschenrechtsbezogenen oder einer umweltbezogenen Pflicht zu kontrollieren und Verstöße gegen Pflichten nach Buchstabe a festzustellen, zu beseitigen und zu verhindern;
+1. von Amts wegen nach pflichtgemäßem Ermessen,
 
-2. auf Antrag, wenn die antragstellende Person substantiiert geltend macht, a)infolge der Nichterfüllung einer in den §§ 3 bis 9 enthaltenen Pflicht in einer geschützten Rechtsposition verletzt zu sein oderb)dass eine in Buchstabe a genannte Verletzung unmittelbar bevorsteht. infolge der Nichterfüllung einer in den §§ 3 bis 9 enthaltenen Pflicht in einer geschützten Rechtsposition verletzt zu sein oder dass eine in Buchstabe a genannte Verletzung unmittelbar bevorsteht.
+a) um die Einhaltung der Pflichten nach den §§ 3 bis 10 Absatz 1 im Hinblick auf mögliche menschenrechtliche und umweltbezogene Risiken sowie Verletzungen einer menschenrechtsbezogenen oder einer umweltbezogenen Pflicht zu kontrollieren und
+
+b) Verstöße gegen Pflichten nach Buchstabe a festzustellen, zu beseitigen und zu verhindern;
+
+2. auf Antrag, wenn die antragstellende Person substantiiert geltend macht,
+
+a) infolge der Nichterfüllung einer in den §§ 3 bis 9 enthaltenen Pflicht in einer geschützten Rechtsposition verletzt zu sein oder
+
+b) dass eine in Buchstabe a genannte Verletzung unmittelbar bevorsteht.
 
 (2) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie ohne Zustimmung des Bundesrates das Verfahren der risikobasierten Kontrolle nach Absatz 1 und den §§ 15 bis 17 näher zu regeln.
 
@@ -379,7 +443,13 @@ Die Höhe des Zwangsgeldes im Verwaltungszwangsverfahren der nach § 19 Absatz 1
 
 6. entgegen § 7 Absatz 1 Satz 1 eine Abhilfemaßnahme nicht oder nicht rechtzeitig ergreift,
 
-7. entgegen a)§ 7 Absatz 2 Satz 1 oderb)§ 9 Absatz 3 Nummer 3ein Konzept nicht oder nicht rechtzeitig erstellt oder nicht oder nicht rechtzeitig umsetzt, § 7 Absatz 2 Satz 1 oder § 9 Absatz 3 Nummer 3 ein Konzept nicht oder nicht rechtzeitig erstellt oder nicht oder nicht rechtzeitig umsetzt,
+7. entgegen
+
+a) § 7 Absatz 2 Satz 1 oder
+
+b) § 9 Absatz 3 Nummer 3
+
+ein Konzept nicht oder nicht rechtzeitig erstellt oder nicht oder nicht rechtzeitig umsetzt,
 
 8. entgegen § 8 Absatz 1 Satz 1, auch in Verbindung mit § 9 Absatz 1, nicht dafür sorgt, dass ein Beschwerdeverfahren eingerichtet ist,
 
@@ -395,11 +465,19 @@ Die Höhe des Zwangsgeldes im Verwaltungszwangsverfahren der nach § 19 Absatz 1
 
 (2) Die Ordnungswidrigkeit kann geahndet werden
 
-1. in den Fällen des Absatzes 1 a)Nummer 3, 7 Buchstabe b und Nummer 8b)Nummer 6 und 7 Buchstabe amit einer Geldbuße bis zu achthunderttausend Euro, Nummer 3, 7 Buchstabe b und Nummer 8 Nummer 6 und 7 Buchstabe a
+1. in den Fällen des Absatzes 1
+
+a) Nummer 3, 7 Buchstabe b und Nummer 8
+
+b) Nummer 6 und 7 Buchstabe a
+
+mit einer Geldbuße bis zu achthunderttausend Euro,
 
 2. in den Fällen des Absatzes 1 Nummer 1, 2, 4, 5 und 13 mit einer Geldbuße bis zu fünfhunderttausend Euro und
 
 3. in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu hunderttausend Euro.
+
+In den Fällen des Satzes 1 Nummer 1 und 2 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
 
 (3) Bei einer juristischen Person oder Personenvereinigung mit einem durchschnittlichen Jahresumsatz von mehr als 400 Millionen Euro kann abweichend von Absatz 2 Satz 2 in Verbindung mit Satz 1 Nummer 1 Buchstabe b eine Ordnungswidrigkeit nach Absatz 1 Nummer 6 oder 7 Buchstabe a mit einer Geldbuße bis zu 2 Prozent des durchschnittlichen Jahresumsatzes geahndet werden. Bei der Ermittlung des durchschnittlichen Jahresumsatzes der juristischen Person oder Personenvereinigung ist der weltweite Umsatz aller natürlichen und juristischen Personen sowie aller Personenvereinigungen der letzten drei Geschäftsjahre, die der Behördenentscheidung vorausgehen, zugrunde zu legen, soweit diese Personen und Personenvereinigungen als wirtschaftliche Einheit operieren. Der durchschnittliche Jahresumsatz kann geschätzt werden.
 
@@ -424,6 +502,10 @@ Die Höhe des Zwangsgeldes im Verwaltungszwangsverfahren der nach § 19 Absatz 1
 (5) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Bundesamt für Wirtschaft und Ausfuhrkontrolle. Für die Rechts- und Fachaufsicht über das Bundesamt gilt § 19 Absatz 1 Satz 2 und 3.
 
 ### Anlage — (zu § 2 Absatz 1, § 7 Absatz 3 Satz 2)
+
+(Fundstelle: BGBl. I 2021, 2968)
+
+Übereinkommen
 
 1. Übereinkommen Nr. 29 der Internationalen Arbeitsorganisation vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit (BGBl. 1956 II S. 640, 641) (ILO-Übereinkommen Nr. 29)
 

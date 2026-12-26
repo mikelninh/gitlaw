@@ -22,6 +22,8 @@ Auf Grund des § 12a des Gesetzes über die Kreditanstalt für Wiederaufbau, der
 
 4. der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) in der jeweils geltenden Fassung
 
+entsprechend anzuwenden sind auf die Kreditanstalt für Wiederaufbau (Anstalt) und die KfW-Gruppe sowie die Aufsicht über die Anstalt und die KfW-Gruppe. Die Zusammensetzung der KfW-Gruppe ergibt sich aus einer entsprechenden Anwendung des § 10a des Kreditwesengesetzes. § 2 Absatz 1 Nummer 2, Absatz 2 und 6 Nummer 2 des Kreditwesengesetzes bleibt unberührt.
+
 (2) Rechtsverordnungen und Rechtsakte zur Durchführung der in dieser Verordnung für anwendbar erklärten bankaufsichtsrechtlichen Vorschriften sind entsprechend in der jeweils geltenden Fassung anzuwenden.
 
 (3) Die Verordnung regelt ferner die Zuweisung der Aufsicht über die Einhaltung der in dieser Verordnung für entsprechend anwendbar erklärten bankaufsichtsrechtlichen Vorschriften durch die Anstalt und die KfW-Gruppe an die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt).
@@ -125,6 +127,8 @@ Für Zuweisungsgeschäfte nach § 2 Absatz 4 des Gesetzes über die Kreditanstal
 1. beabsichtigt, Anordnungen zu treffen oder Maßnahmen zu ergreifen, oder
 
 2. Anordnungen getroffen oder Maßnahmen ergriffen hat.
+
+Die jeweils geltenden Grundsätze für die Ausübung der Rechts- und Fachaufsicht des Bundesministeriums der Finanzen über die Bundesanstalt bleiben hiervon unberührt.
 
 (3) § 9 des Kreditwesengesetzes gilt für die dort genannten Personen, soweit sie zur Durchführung dieser Verordnung tätig werden, entsprechend; hiervon ausgenommen ist § 9 Absatz 1 Satz 4 Nummer 7, 9 bis 11 und 16 bis 18 des Kreditwesengesetzes.
 

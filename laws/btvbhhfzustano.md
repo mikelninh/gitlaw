@@ -2,7 +2,7 @@
 
 **Abkürzung:** BTVBhHFZustAnO
 **Ausfertigungsdatum:** 2022-03-07
-**Stand:** Ersetzt V 2030-14-199 v. 13.8.2014 I 1472 (BTBeihZustAnO)
+**Hinweis:** Ersetzt V 2030-14-199 v. 13.8.2014 I 1472 (BTBeihZustAnO)
 
 ---
 

@@ -1,8 +1,9 @@
-# Verordnung zur Regelung bestimmter Fragen der amtlichen Überwachung des Herstellens, Behandelns und Inverkehrbringens von Lebensmitteln tierischen Ursprungs
+# Verordnung zur Regelung bestimmter Fragen der amtlichen Überwachung des Herstellens, Behandelns und Inverkehrbringens von Lebensmitteln tierischen Ursprungs,
 
 **Abkürzung:** Tier-LMÜV
 **Ausfertigungsdatum:** 2007-08-08
-**Stand:** Neugefasst durch Bek. v. 3.9.2018 I 1358, 1844
+**Stand:** Zuletzt geändert durch Art. 2 V v. 11.4.2024 I Nr. 129
+**Hinweis:** Neugefasst durch Bek. v. 3.9.2018 I 1358, 1844
 
 ---
 
@@ -36,6 +37,8 @@ Diese Verordnung dient der Regelung der amtlichen Überwachung des Herstellens, 
 
 5. Artikels 2 der Durchführungsverordnung (EU) 2019/627 der Kommission vom 15. März 2019 zur Festlegung einheitlicher praktischer Modalitäten für die Durchführung der amtlichen Kontrollen in Bezug auf für den menschlichen Verzehr bestimmte Erzeugnisse tierischen Ursprungs gemäß der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EG) Nr. 2074/2005 der Kommission in Bezug auf amtliche Kontrollen (ABl. L 131 vom 17.5.2019, S. 51)
 
+entsprechend.
+
 ### § 2a — Anforderungen an amtliche Tierärztinnen und Tierärzte für Kontrollaufgaben nach Artikel 13 Absatz 1 Satz 2 Buchstabe a der Delegierten Verordnung (EU) 2019/624
 
 Die zuständige Behörde darf abweichend von Artikel 13 Absatz 1 Satz 1 der Delegierten Verordnung (EU) 2019/624 Personen, die nach § 2 der Bundes-Tierärzteordnung zur Ausübung des tierärztlichen Berufs befugt sind, nach Artikel 5 Absatz 2 der Verordnung (EU) 2017/625 zu amtlichen Tierärztinnen und Tierärzten für die in Artikel 13 Absatz 1 Satz 2 Buchstabe a der Delegierten Verordnung (EU) 2019/624 bezeichneten Überwachungsaufgaben ernennen.
@@ -50,7 +53,15 @@ Die zuständige Behörde darf abweichend von Artikel 13 Absatz 1 Satz 1 der Dele
 
 3. die erforderliche Zuverlässigkeit durch ein amtliches Führungszeugnis und
 
-4. die Befähigung durch eine amtliche Bescheinigung nach Maßgabe des Absatzes 2 über die erfolgreiche Schulung und Prüfung nach a)Anhang II Kapitel II Nummer 5, auch in Verbindung mit Nummer 6, der Delegierten Verordnung (EU) 2019/624,b)§ 3 Absatz 2 Satz 3 der Fleischkontrolleur-Verordnung vom 30. Juni 1992 (BGBl. I S. 1227) in der bis zum 14. August 2007 geltenden Fassung oderc)§ 4 Absatz 2 Satz 3 der Verordnung über Geflügelfleischkontrolleure vom 24. Juli 1973 (BGBl. I S. 899) in der bis zum 14. August 2007 geltenden Fassung Anhang II Kapitel II Nummer 5, auch in Verbindung mit Nummer 6, der Delegierten Verordnung (EU) 2019/624, § 3 Absatz 2 Satz 3 der Fleischkontrolleur-Verordnung vom 30. Juni 1992 (BGBl. I S. 1227) in der bis zum 14. August 2007 geltenden Fassung oder § 4 Absatz 2 Satz 3 der Verordnung über Geflügelfleischkontrolleure vom 24. Juli 1973 (BGBl. I S. 899) in der bis zum 14. August 2007 geltenden Fassung
+4. die Befähigung durch eine amtliche Bescheinigung nach Maßgabe des Absatzes 2 über die erfolgreiche Schulung und Prüfung nach
+
+a) Anhang II Kapitel II Nummer 5, auch in Verbindung mit Nummer 6, der Delegierten Verordnung (EU) 2019/624,
+
+b) § 3 Absatz 2 Satz 3 der Fleischkontrolleur-Verordnung vom 30. Juni 1992 (BGBl. I S. 1227) in der bis zum 14. August 2007 geltenden Fassung oder
+
+c) § 4 Absatz 2 Satz 3 der Verordnung über Geflügelfleischkontrolleure vom 24. Juli 1973 (BGBl. I S. 899) in der bis zum 14. August 2007 geltenden Fassung
+
+nachweisen.
 
 (2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung Vorschriften zu erlassen
 
@@ -72,6 +83,8 @@ Für Personal von Schlachtbetrieben im Sinne von Artikel 18 Absatz 3 der Verordn
 
 2. die Schlachtung räumlich getrennt von den übrigen Schlachtungen vorzunehmen ist, wenn der Verdacht besteht, dass das untersuchte Tier von einer ansteckenden Krankheit befallen ist, die auf das Schlachtpersonal übertragen werden kann.
 
+Im Falle des Satzes 1 Nummer 2 sind besondere Vorkehrungen zum Schutz des Schlachtpersonals zu treffen.
+
 (2) Der amtliche Tierarzt ordnet erforderlichenfalls unter Berücksichtigung der erregerspezifischen Eigenschaften weitere Maßnahmen an, um eine Kontamination anderer Tiere oder des Fleisches anderer Tiere zu vermeiden. Im begründeten Einzelfall kann das Bundesinstitut für Risikobewertung beteiligt werden.
 
 (3) Nach Abschluss der Schlachtungen nach Absatz 1 hat der amtliche Tierarzt eine geeignete Reinigung und Desinfektion aller Räumlichkeiten, Einrichtungs- und Ausrüstungsgegenstände anzuordnen, die im Rahmen der Schlachtungen nach Absatz 1 mit Erregern von Tierseuchen oder Zoonosen verunreinigt worden sein könnten.
@@ -84,11 +97,23 @@ Für Personal von Schlachtbetrieben im Sinne von Artikel 18 Absatz 3 der Verordn
 
 2. die amtliche Untersuchung auf Trichinen nach Artikel 2 Absatz 2 Unterabsatz 2 in Verbindung mit Anhang I Kapitel I oder II und Anhang III der Durchführungsverordnung (EU) 2015/1375 der Kommission vom 10. August 2015 mit spezifischen Vorschriften für die amtlichen Fleischuntersuchungen auf Trichinen (ABl. L 212 vom 11.8.2015, S. 7).
 
+Für die Beurteilung auf Grund der Ergebnisse der Untersuchungen nach Satz 1 gilt Artikel 28 Absatz 6, auch in Verbindung mit Artikel 45, und Artikel 31 der Durchführungsverordnung (EU) 2019/627 entsprechend.
+
 (2) Die zuständige Behörde kann einem Jäger, der Inhaber eines gültigen Jahresjagdscheines ist und
 
 1. nach § 2b der Tierische Lebensmittel-Hygieneverordnung Wild zum Zweck der Verwendung als Lebensmittel für den eigenen häuslichen Verbrauch erlegt oder
 
 2. nach § 3 Absatz 1 Satz 1 Nummer 5 der Tierische Lebensmittel-Hygieneverordnung kleine Mengen von erlegtem Wild oder Fleisch von erlegtem Wild abgibt,
+
+im Fall von Wildschweinen oder Dachsen die Entnahme von Proben zur Untersuchung auf Trichinen nach Absatz 1 Satz 1 Nummer 2 übertragen. Eine Übertragung nach Satz 1 darf nur erfolgen, wenn
+
+1. der Jäger
+
+a) von der zuständigen Behörde für die Wahrnehmung dieser Tätigkeit geschult worden ist oder
+
+b) einen Nachweis über die erfolgreiche Teilnahme an einer Schulung nach Buchstabe a durch Bescheinigung einer anderen hierfür zuständigen Behörde vorlegt und
+
+2. keine Tatsachen vorliegen, die die Annahme rechtfertigen, dass der Jäger die erforderliche Zuverlässigkeit für diese Tätigkeit nicht besitzt.
 
 ### § 7 — Schlachttieruntersuchung bei der Abgabe kleiner Mengen Fleisch von Geflügel oder Hasentieren
 
@@ -103,6 +128,8 @@ Die zuständige Behörde hat in landwirtschaftlichen Betrieben, in denen kleine 
 2. die amtliche Fleischuntersuchung nach Artikel 12 Absatz 2 und 3, auch in Verbindung mit Artikel 15 Absatz 2 und 3, Artikel 18 bis 24, Artikel 27 Absatz 1 Buchstabe a bis c, Artikel 29, 30, 32 Absatz 3, Artikel 33, 34 und 45 Buchstabe c bis u der Durchführungsverordnung (EU) 2019/627 und
 
 3. die amtliche Untersuchung auf Trichinen nach Artikel 31 der Durchführungsverordnung (EU) 2019/627 in Verbindung mit Artikel 2 Absatz 2 Unterabsatz 2 in Verbindung mit Anhang I und III der Durchführungsverordnung (EU) 2015/1375.
+
+Die zuständige Behörde kann abweichend von Satz 1 Nummer 3 die Untersuchung auf Trichinen nach Artikel 2 Absatz 2 Unterabsatz 2 in Verbindung mit Anhang I Kapitel III der Verordnung (EG) Nr. 2075/2005 der Kommission vom 5. Dezember 2005 mit spezifischen Vorschriften für die amtlichen Fleischuntersuchungen auf Trichinen (ABl. L 338 vom 22.12.2005, S. 60), die zuletzt durch die Durchführungsverordnung (EU) Nr. 1114/2014 (ABl. L 302 vom 22.10.2014, S. 46) geändert worden ist, in der bis zum 30. August 2015 geltenden Fassung durchführen.
 
 (2) Bei erlegtem Großwild, das nach § 2b der Tierische Lebensmittel-Hygieneverordnung zur amtlichen Fleischuntersuchung oder zur amtlichen Untersuchung auf Trichinen angemeldet worden ist, gilt § 6 Absatz 1 entsprechend.
 
@@ -134,6 +161,8 @@ Die zuständige Behörde hat in landwirtschaftlichen Betrieben, in denen kleine 
 
 2. amtliche Proben von lebenden Tieren im Sinne des § 4 Absatz 1 Nummer 1 des Lebensmittel- und Futtermittelgesetzbuches und von Lebensmitteln tierischen Ursprungs nach den Vorgaben des nach § 2 Nummer 10 des BVL-Gesetzes erstellten Rückstandsüberwachungsplanes auf Rückstände zu untersuchen.
 
+Amtliche Proben nach Satz 1 sind zur Identitätssicherung mit Angaben zu Tierart, Art und Methode der Probenahme, Menge der Probe, Geschlecht des Tieres sowie Ursprung des Tieres oder des Lebensmittels zu kennzeichnen.
+
 (2) Die zuständige Behörde hat Kontrollen im Rahmen der Rückstandsüberwachung ohne Vorankündigung durchzuführen.
 
 (3) Wenn bei lebenden Tieren im Sinne des § 4 Absatz 1 Nummer 1 des Lebensmittel- und Futtermittelgesetzbuches aus einem Betrieb oder bei von diesen Tieren gewonnenen Lebensmitteln wiederholt festgestellt worden ist, dass festgesetzte Höchstmengen für zugelassene Stoffe nach Anhang I der Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmaßnahmen hinsichtlich bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidung 89/187/EWG und 91/664/EWG (ABl. EG Nr. L 125 S. 10) oder deren Umwandlungsprodukte überschritten worden sind, hat die zuständige Behörde über einen Zeitraum von mindestens sechs Monaten in verstärktem Umfang amtliche Proben von lebenden Tieren im Sinne des § 4 Absatz 1 Nummer 1 des Lebensmittel- und Futtermittelgesetzbuches oder Lebensmitteln tierischen Ursprungs aus diesem Betrieb zu untersuchen.
@@ -158,12 +187,20 @@ Die zuständige Behörde hat in landwirtschaftlichen Betrieben, in denen kleine 
 
 Abweichend von § 6 Absatz 2 ist bis zum 20. November 2010 § 22a Absatz 1 Satz 2 und 3 des Fleischhygienegesetzes in der Fassung der Bekanntmachung vom 30. Juni 2003 (BGBl. I S. 1242, 1585) in der bis zum 6. September 2005 geltenden Fassung weiter anzuwenden.
 
-### Anlage 1 — (zu § 8)
+### Anlage 1 — (zu § 8) Stempel zur Kennzeichnung der Genusstauglichkeit
+
+(Fundstelle: BGBl. I 2018, 1364)
 
 1. Stempel für genusstaugliches Fleisch von erlegtem Großwild, das der Untersuchung auf Trichinen unterzogen wurde
 
+[Abbildung: siehe amtliche Fassung]
+
 2. Stempel für genusstaugliches Fleisch von erlegtem Großwild, das der Fleischuntersuchung unterzogen wurde
+
+[Abbildung: siehe amtliche Fassung]
 
 3. (weggefallen)
 
 4. Stempel für genussuntaugliches Fleisch
+
+[Abbildung: siehe amtliche Fassung]

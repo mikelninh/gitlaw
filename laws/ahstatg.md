@@ -3,6 +3,7 @@
 **Abkürzung:** AHStatG
 **Ausfertigungsdatum:** 2021-06-14
 **Stand:** Geändert durch Art. 1 G v. 27.2.2025 I Nr. 71
+**Hinweis:** Ersetzt G 7402-1 v. 1.5.1957 I 413 (AHStatGes)
 
 ---
 
@@ -53,6 +54,8 @@
 (8) „Exporte“ sind Warenverkehre aus dem Erhebungsgebiet heraus.
 
 (9) „Importe“ sind Warenverkehre in das Erhebungsgebiet hinein.
+
+(10) „Intrahandel“ umfasst die Warenverkehre mit anderen Mitgliedstaaten der Europäischen Union, deren Territorien zum statistischen Erhebungsgebiet der Europäischen Union nach Anhang 5 Kapitel I Abschnitt 4 der Durchführungsverordnung (EU) 2020/1197 der Kommission vom 30. Juli 2020 zur Festlegung technischer Spezifikationen und Einzelheiten nach der Verordnung (EU) 2019/2152 des Europäischen Parlaments und des Rates über europäische Unternehmensstatistiken, zur Aufhebung von zehn Rechtsakten im Bereich Unternehmensstatistiken (ABl. L 271 vom 18.8.2020, S. 1) gehören.
 
 (11) „Intrahandelsstatistik“ ist die Statistik über den Intrahandel, sie umfasst die Verkehrsrichtungen Eingang und Versendung.
 
@@ -136,9 +139,19 @@ Die Außenhandelsstatistik wird vom Statistischen Bundesamt erhoben und aufberei
 
 (2) Für die Intrahandelsstatistik sind anzumelden
 
-1. als Versendungen grenzüberschreitende Warenbewegungen von a)Unionswaren, einschließlich solcher, die sich in der Endverwendung unter zollamtlicher Überwachung befinden, mit Ausnahme von Waren im einfachen Verkehr zwischen Mitgliedstaaten,b)Nicht-Unionswaren, die im Zollgebiet zum Zollverfahren der aktiven Veredelung abgefertigt worden sind, wenn sie aus dem Erhebungsgebiet in einen anderen Mitgliedstaat der Europäischen Union versendet werden; Unionswaren, einschließlich solcher, die sich in der Endverwendung unter zollamtlicher Überwachung befinden, mit Ausnahme von Waren im einfachen Verkehr zwischen Mitgliedstaaten, Nicht-Unionswaren, die im Zollgebiet zum Zollverfahren der aktiven Veredelung abgefertigt worden sind, wenn sie aus dem Erhebungsgebiet in einen anderen Mitgliedstaat der Europäischen Union versendet werden;
+1. als Versendungen grenzüberschreitende Warenbewegungen von
 
-2. als Eingänge grenzüberschreitende Warenbewegungen von a)Unionswaren mit Ausnahme von Waren im einfachen Verkehr zwischen Mitgliedstaaten,b)Nicht-Unionswaren, die im Zollverfahren der aktiven Veredelung in das deutsche Erhebungsgebiet importiert werden, sowie solche, die aus dem Zolllager entnommen und in den freien Verkehr überlassen oder in die aktive Veredelung überführt werden,c)Waren, die ursprünglich im Versendungsmitgliedstaat zum Zollverfahren der aktiven Veredelung abgefertigt worden sind und im Zollverfahren der aktiven Veredelung verbleiben oder im deutschen Zollgebiet zum zollrechtlich freien Verkehr überlassen werden. Unionswaren mit Ausnahme von Waren im einfachen Verkehr zwischen Mitgliedstaaten, Nicht-Unionswaren, die im Zollverfahren der aktiven Veredelung in das deutsche Erhebungsgebiet importiert werden, sowie solche, die aus dem Zolllager entnommen und in den freien Verkehr überlassen oder in die aktive Veredelung überführt werden, Waren, die ursprünglich im Versendungsmitgliedstaat zum Zollverfahren der aktiven Veredelung abgefertigt worden sind und im Zollverfahren der aktiven Veredelung verbleiben oder im deutschen Zollgebiet zum zollrechtlich freien Verkehr überlassen werden.
+a) Unionswaren, einschließlich solcher, die sich in der Endverwendung unter zollamtlicher Überwachung befinden, mit Ausnahme von Waren im einfachen Verkehr zwischen Mitgliedstaaten,
+
+b) Nicht-Unionswaren, die im Zollgebiet zum Zollverfahren der aktiven Veredelung abgefertigt worden sind, wenn sie aus dem Erhebungsgebiet in einen anderen Mitgliedstaat der Europäischen Union versendet werden;
+
+2. als Eingänge grenzüberschreitende Warenbewegungen von
+
+a) Unionswaren mit Ausnahme von Waren im einfachen Verkehr zwischen Mitgliedstaaten,
+
+b) Nicht-Unionswaren, die im Zollverfahren der aktiven Veredelung in das deutsche Erhebungsgebiet importiert werden, sowie solche, die aus dem Zolllager entnommen und in den freien Verkehr überlassen oder in die aktive Veredelung überführt werden,
+
+c) Waren, die ursprünglich im Versendungsmitgliedstaat zum Zollverfahren der aktiven Veredelung abgefertigt worden sind und im Zollverfahren der aktiven Veredelung verbleiben oder im deutschen Zollgebiet zum zollrechtlich freien Verkehr überlassen werden.
 
 (3) Für die Extrahandelsstatistik sind anzumelden grenzüberschreitende Warenbewegungen zwischen dem Erhebungsgebiet und Gebieten außerhalb des Zollgebietes der Europäischen Union, untergliedert nach den Verkehrsrichtungen nach § 2 Absatz 16.
 
@@ -218,9 +231,21 @@ Die Außenhandelsstatistik wird vom Statistischen Bundesamt erhoben und aufberei
 
 Hilfsmerkmale sind
 
-1. für die Intrahandelsstatistik a)für den Rechtsverkehr verbindliche Angabe von Name oder Firma, Verwaltungsanschrift unter Angabe von Straße, Hausnummer, Postfach, Postleitzahl, Ort und Länderkennzeichen, Telefon- und Telefaxnummern sowie Adresse für elektronische Post der Auskunftspflichtigen,b)Steuernummer aus der Umsatzsteuer-Voranmeldung sowie Umsatzsteuer-Identifikationsnummer der Auskunftspflichtigen; bei umsatzsteuerrechtlichen Organschaften die Umsatzsteuer-Identifikationsnummer des Organträgers und die Umsatzsteuer-Identifikationsnummer der Organgesellschaft, welche die Ware versendet oder bei der sie eingeht; bundeseinheitliche Wirtschaftsnummer für Unternehmen nach § 2 des Unternehmensbasisdatenregistergesetzes,c)Bevollmächtigte für die statistische Auskunftserteilung einschließlich deren Kontaktdaten; für den Rechtsverkehr verbindliche Angabe von Name oder Firma, Verwaltungsanschrift unter Angabe von Straße, Hausnummer, Postfach, Postleitzahl, Ort und Länderkennzeichen, Telefon- und Telefaxnummern sowie Adresse für elektronische Post der Auskunftspflichtigen, Steuernummer aus der Umsatzsteuer-Voranmeldung sowie Umsatzsteuer-Identifikationsnummer der Auskunftspflichtigen; bei umsatzsteuerrechtlichen Organschaften die Umsatzsteuer-Identifikationsnummer des Organträgers und die Umsatzsteuer-Identifikationsnummer der Organgesellschaft, welche die Ware versendet oder bei der sie eingeht; bundeseinheitliche Wirtschaftsnummer für Unternehmen nach § 2 des Unternehmensbasisdatenregistergesetzes, Bevollmächtigte für die statistische Auskunftserteilung einschließlich deren Kontaktdaten;
+1. für die Intrahandelsstatistik
 
-2. für die Extrahandelsstatistik a)für den Rechtsverkehr verbindliche Angabe von Name oder Firma, Verwaltungsanschrift unter Angabe von Straße, Hausnummer, Postfach, Postleitzahl, Ort und Länderkennzeichen, Telefon- und Telefaxnummern sowie Adresse für elektronische Post der Auskunftspflichtigen,b)EORI-Nummer, ergänzende nationale Niederlassungsnummer zur EORI-Nummer, TCUI-Nummer, IOSS-Nummer, Steuernummer der Auskunftspflichtigen aus der Umsatzsteuer-Voranmeldung, Umsatzsteuer-Identifikationsnummer der Auskunftspflichtigen, Registriernummer der Zollanmeldung, sowie weitere, aufgrund einer Rechtsverordnung nach § 18 Nummer 3 festgelegte Identifikatoren,c)Bevollmächtigte für die statistische Auskunftserteilung einschließlich deren Kontaktdaten. für den Rechtsverkehr verbindliche Angabe von Name oder Firma, Verwaltungsanschrift unter Angabe von Straße, Hausnummer, Postfach, Postleitzahl, Ort und Länderkennzeichen, Telefon- und Telefaxnummern sowie Adresse für elektronische Post der Auskunftspflichtigen, EORI-Nummer, ergänzende nationale Niederlassungsnummer zur EORI-Nummer, TCUI-Nummer, IOSS-Nummer, Steuernummer der Auskunftspflichtigen aus der Umsatzsteuer-Voranmeldung, Umsatzsteuer-Identifikationsnummer der Auskunftspflichtigen, Registriernummer der Zollanmeldung, sowie weitere, aufgrund einer Rechtsverordnung nach § 18 Nummer 3 festgelegte Identifikatoren, Bevollmächtigte für die statistische Auskunftserteilung einschließlich deren Kontaktdaten.
+a) für den Rechtsverkehr verbindliche Angabe von Name oder Firma, Verwaltungsanschrift unter Angabe von Straße, Hausnummer, Postfach, Postleitzahl, Ort und Länderkennzeichen, Telefon- und Telefaxnummern sowie Adresse für elektronische Post der Auskunftspflichtigen,
+
+b) Steuernummer aus der Umsatzsteuer-Voranmeldung sowie Umsatzsteuer-Identifikationsnummer der Auskunftspflichtigen; bei umsatzsteuerrechtlichen Organschaften die Umsatzsteuer-Identifikationsnummer des Organträgers und die Umsatzsteuer-Identifikationsnummer der Organgesellschaft, welche die Ware versendet oder bei der sie eingeht; bundeseinheitliche Wirtschaftsnummer für Unternehmen nach § 2 des Unternehmensbasisdatenregistergesetzes,
+
+c) Bevollmächtigte für die statistische Auskunftserteilung einschließlich deren Kontaktdaten;
+
+2. für die Extrahandelsstatistik
+
+a) für den Rechtsverkehr verbindliche Angabe von Name oder Firma, Verwaltungsanschrift unter Angabe von Straße, Hausnummer, Postfach, Postleitzahl, Ort und Länderkennzeichen, Telefon- und Telefaxnummern sowie Adresse für elektronische Post der Auskunftspflichtigen,
+
+b) EORI-Nummer, ergänzende nationale Niederlassungsnummer zur EORI-Nummer, TCUI-Nummer, IOSS-Nummer, Steuernummer der Auskunftspflichtigen aus der Umsatzsteuer-Voranmeldung, Umsatzsteuer-Identifikationsnummer der Auskunftspflichtigen, Registriernummer der Zollanmeldung, sowie weitere, aufgrund einer Rechtsverordnung nach § 18 Nummer 3 festgelegte Identifikatoren,
+
+c) Bevollmächtigte für die statistische Auskunftserteilung einschließlich deren Kontaktdaten.
 
 ### § 9 — Auskunftspflicht
 
@@ -228,7 +253,15 @@ Hilfsmerkmale sind
 
 (2) Zusätzlich zu Absatz 1 umfasst die Auskunftspflicht
 
-1. die Beantwortung von Rückfragen des Statistischen Bundesamtes zu a)den angemeldeten Warenverkehren in der Intrahandels- und Extrahandelsstatistik,b)den nach § 12 übermittelten Daten und Informationen, insbesondere von den Finanzbehörden zu den Umsatzsteuervoranmeldungen sowie zu den Unterlagen, welche die Auskunftspflichtigen im Rahmen der Umsatzsteuer-Voranmeldung den zuständigen Finanzbehörden vorzulegen haben,c)den Daten, die von der Deutschen Bundesbank zu Veredelungsverkehren übermittelt werden, sowied)den Einzelangaben, die dem Statistischen Bundesamt im Rahmen des Datenaustausches nach § 15 Absatz 6 übermittelt werden, den angemeldeten Warenverkehren in der Intrahandels- und Extrahandelsstatistik, den nach § 12 übermittelten Daten und Informationen, insbesondere von den Finanzbehörden zu den Umsatzsteuervoranmeldungen sowie zu den Unterlagen, welche die Auskunftspflichtigen im Rahmen der Umsatzsteuer-Voranmeldung den zuständigen Finanzbehörden vorzulegen haben, den Daten, die von der Deutschen Bundesbank zu Veredelungsverkehren übermittelt werden, sowie den Einzelangaben, die dem Statistischen Bundesamt im Rahmen des Datenaustausches nach § 15 Absatz 6 übermittelt werden,
+1. die Beantwortung von Rückfragen des Statistischen Bundesamtes zu
+
+a) den angemeldeten Warenverkehren in der Intrahandels- und Extrahandelsstatistik,
+
+b) den nach § 12 übermittelten Daten und Informationen, insbesondere von den Finanzbehörden zu den Umsatzsteuervoranmeldungen sowie zu den Unterlagen, welche die Auskunftspflichtigen im Rahmen der Umsatzsteuer-Voranmeldung den zuständigen Finanzbehörden vorzulegen haben,
+
+c) den Daten, die von der Deutschen Bundesbank zu Veredelungsverkehren übermittelt werden, sowie
+
+d) den Einzelangaben, die dem Statistischen Bundesamt im Rahmen des Datenaustausches nach § 15 Absatz 6 übermittelt werden,
 
 2. für Personen, die nach § 14 Absatz 5 anmeldepflichtig sind, eine Anzeige an das Statistische Bundesamt, falls in einem Bezugszeitraum keine Warenverkehre nach § 6 Absatz 2 stattgefunden haben (Fehlanzeige),
 

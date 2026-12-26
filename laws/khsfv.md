@@ -20,7 +20,11 @@ Auf Grund des § 12 Absatz 3 des Krankenhausfinanzierungsgesetzes, der durch Art
 
 2. akutstationäre Versorgungskapazitäten, insbesondere Fachrichtungen mehrerer Krankenhäuser, standortübergreifend konzentriert werden, soweit in den beteiligten Krankenhäusern jeweils mindestens eine Abteilung betroffen ist und das Vorhaben insgesamt zu einem Abbau von Versorgungskapazitäten oder zur Verminderung von Vorhaltungsaufwand führt, oder
 
-3. ein Krankenhaus oder Teile von akutstationären Versorgungseinrichtungen eines Krankenhauses, insbesondere ein Standort, eine unselbständige Betriebsstätte oder eine Fachrichtung, mindestens aber eine Abteilung eines Krankenhauses, umgewandelt werden in a)eine bedarfsnotwendige andere Fachrichtung oderb)eine nicht akutstationäre Versorgungseinrichtung, insbesondere in eine Einrichtung der ambulanten, der sektorenübergreifenden oder der palliativen Versorgung, in eine stationäre Pflegeeinrichtung oder in eine Einrichtung der stationären Rehabilitation. eine bedarfsnotwendige andere Fachrichtung oder eine nicht akutstationäre Versorgungseinrichtung, insbesondere in eine Einrichtung der ambulanten, der sektorenübergreifenden oder der palliativen Versorgung, in eine stationäre Pflegeeinrichtung oder in eine Einrichtung der stationären Rehabilitation.
+3. ein Krankenhaus oder Teile von akutstationären Versorgungseinrichtungen eines Krankenhauses, insbesondere ein Standort, eine unselbständige Betriebsstätte oder eine Fachrichtung, mindestens aber eine Abteilung eines Krankenhauses, umgewandelt werden in
+
+a) eine bedarfsnotwendige andere Fachrichtung oder
+
+b) eine nicht akutstationäre Versorgungseinrichtung, insbesondere in eine Einrichtung der ambulanten, der sektorenübergreifenden oder der palliativen Versorgung, in eine stationäre Pflegeeinrichtung oder in eine Einrichtung der stationären Rehabilitation.
 
 (2) Voraussetzung für eine Förderung ist, dass die Umsetzung des Vorhabens am 1. Januar 2016 noch nicht begonnen hat. Als Vorhabenbeginn gilt der Abschluss eines der Ausführung zuzurechnenden Liefer-, Dienstleistungs- oder Werkvertrags. Im Fall von Baumaßnahmen gelten Planungen und Baugrunduntersuchungen nicht als Beginn des Vorhabens. Einzelne Vorhaben, die selbständige Abschnitte eines vor dem 1. Januar 2016 begonnenen Gesamtvorhabens darstellen, können gefördert werden, wenn sie nach dem 1. Januar 2016 begonnen werden und die Voraussetzungen des Absatzes 1 erfüllen.
 
@@ -62,13 +66,19 @@ Auf Grund des § 12 Absatz 3 des Krankenhausfinanzierungsgesetzes, der durch Art
 
 3. die Erklärung zur Verpflichtung, die Voraussetzungen des § 12 Absatz 2 Satz 1 Nummer 3 des Krankenhausfinanzierungsgesetzes einzuhalten,
 
-4. bei Vorhaben nach § 1 Absatz 1 Nummer 1 die Bestätigung, dass a)die stillgelegte Versorgungsfunktion durch Krankenhäuser in erreichbarer Nähe sichergestellt wird undb)der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund der Schließung nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist, die stillgelegte Versorgungsfunktion durch Krankenhäuser in erreichbarer Nähe sichergestellt wird und der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund der Schließung nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist,
+4. bei Vorhaben nach § 1 Absatz 1 Nummer 1 die Bestätigung, dass
+
+a) die stillgelegte Versorgungsfunktion durch Krankenhäuser in erreichbarer Nähe sichergestellt wird und
+
+b) der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund der Schließung nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist,
 
 5. bei Vorhaben nach § 1 Absatz 1 Nummer 3 Buchstabe b die Erklärung, dass die mit der Umwandlung beabsichtigte Nachfolgenutzung in Übereinstimmung mit den maßgeblichen rechtlichen Vorgaben steht,
 
 6. die Berechnung des Barwerts nach § 2 Absatz 3 einschließlich einer Erläuterung der zu Grunde gelegten versicherungsmathematischen Annahmen, wenn ein förderungsfähiges Vorhaben durch Aufnahme eines Darlehens des Krankenhausträgers finanziert werden soll, und
 
 7. den Nachweis, dass mit den Landesverbänden der Krankenkassen und den Ersatzkassen das Einvernehmen über die Förderung des Vorhabens und die Beantragung von Mitteln aus dem Strukturfonds herbeigeführt worden ist.
+
+Das Bundesamt für Soziale Sicherung kann im Einzelfall weitere Nachweise verlangen, wenn dies erforderlich ist, um die Förderungsfähigkeit eines Vorhabens zu prüfen.
 
 ### § 5 — Nachverteilung
 
@@ -106,6 +116,8 @@ Auf Grund des § 12 Absatz 3 des Krankenhausfinanzierungsgesetzes, der durch Art
 
 4. aussagekräftige Unterlagen, aus denen sich ergibt, dass die Bestimmungen des § 12 Absatz 2 Satz 1 und 2 des Krankenhausfinanzierungsgesetzes, insbesondere die Verpflichtungen nach § 12 Absatz 2 Satz 1 Nummer 3 des Krankenhausfinanzierungsgesetzes eingehalten worden sind.
 
+§ 3 Absatz 3 Satz 2 gilt entsprechend. Das Bundesamt für Soziale Sicherung kann weitergehende Nachweise verlangen, sofern diese für die Auswertung der Wirkungen der Förderung erforderlich sind.
+
 (2) Spätestens innerhalb von 15 Monaten nach Abschluss eines Vorhabens übersenden die Länder dem Bundesamt für Soziale Sicherung sowie den Landesverbänden der Krankenkassen und den Ersatzkassen den Nachweis über die zweckentsprechende Verwendung der Fördermittel; das Bundesamt für Soziale Sicherung kann die Frist in begründeten Ausnahmefällen einmalig verlängern. § 3 Absatz 3 Satz 2 gilt entsprechend.
 
 (3) Die Länder teilen dem Bundesamt für Soziale Sicherung sowie den Landesverbänden der Krankenkassen und den Ersatzkassen einschlägige Prüfungsbemerkungen ihrer obersten Rechnungsprüfungsbehörden mit. § 3 Absatz 3 Satz 2 gilt entsprechend.
@@ -128,11 +140,29 @@ Im Fall einer finanziellen Beteiligung der privaten Krankenversicherung an der F
 
 1. ein Krankenhaus oder Teile von akutstationären Versorgungseinrichtungen eines Krankenhauses dauerhaft geschlossen werden, insbesondere wenn ein Standort, eine unselbständige Betriebsstätte oder eine Fachrichtung eines Krankenhauses geschlossen wird,
 
-2. akutstationäre Versorgungskapazitäten, insbesondere Fachrichtungen mehrerer Krankenhäuser, in wettbewerbsrechtlich zulässiger Weise standortübergreifend konzentriert werden, insbesondere sofern a)Versorgungseinrichtungen betroffen sind, die von einem nicht universitären Krankenhaus an eine Einrichtung eines Hochschulklinikums verlegt werden, und für die aa)der Gemeinsame Bundesausschuss Mindestmengen festgelegt hat oderbb)in den Krankenhausplänen der Länder Mindestfallzahlen vorgesehen sind,b)es sich um Versorgungseinrichtungen zur Behandlung seltener Erkrankungen handelt, die von einem nicht universitären Krankenhaus an eine Einrichtung eines Hochschulklinikums verlegt werden, oderc)die beteiligten Krankenhäuser eine dauerhafte Zusammenarbeit im Rahmen eines Krankenhausverbunds, etwa durch gemeinsame Abstimmung des Versorgungsangebots, vereinbart haben, Versorgungseinrichtungen betroffen sind, die von einem nicht universitären Krankenhaus an eine Einrichtung eines Hochschulklinikums verlegt werden, und für die aa)der Gemeinsame Bundesausschuss Mindestmengen festgelegt hat oderbb)in den Krankenhausplänen der Länder Mindestfallzahlen vorgesehen sind, der Gemeinsame Bundesausschuss Mindestmengen festgelegt hat oder in den Krankenhausplänen der Länder Mindestfallzahlen vorgesehen sind, es sich um Versorgungseinrichtungen zur Behandlung seltener Erkrankungen handelt, die von einem nicht universitären Krankenhaus an eine Einrichtung eines Hochschulklinikums verlegt werden, oder die beteiligten Krankenhäuser eine dauerhafte Zusammenarbeit im Rahmen eines Krankenhausverbunds, etwa durch gemeinsame Abstimmung des Versorgungsangebots, vereinbart haben,
+2. akutstationäre Versorgungskapazitäten, insbesondere Fachrichtungen mehrerer Krankenhäuser, in wettbewerbsrechtlich zulässiger Weise standortübergreifend konzentriert werden, insbesondere sofern
 
-3. ein Krankenhaus oder Teile von akutstationären Versorgungseinrichtungen eines Krankenhauses, insbesondere ein Standort, eine unselbständige Betriebsstätte oder eine Fachrichtung, mindestens aber eine Abteilung eines Krankenhauses, umgewandelt werden in a)eine bedarfsnotwendige andere Fachrichtung oderb)eine nicht akutstationäre Versorgungseinrichtung, insbesondere in eine Einrichtung der ambulanten, der sektorenübergreifenden oder der palliativen Versorgung, in eine stationäre Pflegeeinrichtung oder in eine Einrichtung der stationären Rehabilitation; bei Umwandlung eines gesamten Krankenhauses in eine Einrichtung der sektorenübergreifenden Versorgung muss mindestens die Hälfte der stationären Versorgungskapazitäten des Krankenhauses von der Umwandlung betroffen sein, eine bedarfsnotwendige andere Fachrichtung oder eine nicht akutstationäre Versorgungseinrichtung, insbesondere in eine Einrichtung der ambulanten, der sektorenübergreifenden oder der palliativen Versorgung, in eine stationäre Pflegeeinrichtung oder in eine Einrichtung der stationären Rehabilitation; bei Umwandlung eines gesamten Krankenhauses in eine Einrichtung der sektorenübergreifenden Versorgung muss mindestens die Hälfte der stationären Versorgungskapazitäten des Krankenhauses von der Umwandlung betroffen sein,
+a) Versorgungseinrichtungen betroffen sind, die von einem nicht universitären Krankenhaus an eine Einrichtung eines Hochschulklinikums verlegt werden, und für die
 
-4. die Beschaffung, Errichtung, Erweiterung oder Entwicklung informationstechnischer oder kommunikationstechnischer Anlagen, Systeme oder Verfahren oder bauliche Maßnahmen erforderlich sind, um a)die Informationstechnik der Krankenhäuser, die die Voraussetzungen des Anhangs 5 Teil 3 der BSI-Kritisverordnung vom 22. April 2016 (BGBl. I S. 958), die zuletzt durch Artikel 1 der Verordnung vom 29. November 2023 (BGBl. 2023 I Nr. 339) geändert worden ist, erfüllen, an die Anforderungen der §§ 30, 31 und 39 des BSI-Gesetzes anzupassen oderb)telemedizinische Netzwerkstrukturen insbesondere zwischen Krankenhäusern der Schwerpunkt- und Maximalversorgung einschließlich der Hochschulkliniken einerseits und Krankenhäusern der Grund- und Regelversorgung andererseits zu schaffen; im Rahmen der geförderten telemedizinischen Netzwerkstrukturen sind Dienste und Anwendungen der Telematikinfrastruktur nach dem Fünften Buch Sozialgesetzbuch zu nutzen, sobald diese zur Verfügung stehen, die Informationstechnik der Krankenhäuser, die die Voraussetzungen des Anhangs 5 Teil 3 der BSI-Kritisverordnung vom 22. April 2016 (BGBl. I S. 958), die zuletzt durch Artikel 1 der Verordnung vom 29. November 2023 (BGBl. 2023 I Nr. 339) geändert worden ist, erfüllen, an die Anforderungen der §§ 30, 31 und 39 des BSI-Gesetzes anzupassen oder telemedizinische Netzwerkstrukturen insbesondere zwischen Krankenhäusern der Schwerpunkt- und Maximalversorgung einschließlich der Hochschulkliniken einerseits und Krankenhäusern der Grund- und Regelversorgung andererseits zu schaffen; im Rahmen der geförderten telemedizinischen Netzwerkstrukturen sind Dienste und Anwendungen der Telematikinfrastruktur nach dem Fünften Buch Sozialgesetzbuch zu nutzen, sobald diese zur Verfügung stehen,
+aa) der Gemeinsame Bundesausschuss Mindestmengen festgelegt hat oder
+
+bb) in den Krankenhausplänen der Länder Mindestfallzahlen vorgesehen sind,
+
+b) es sich um Versorgungseinrichtungen zur Behandlung seltener Erkrankungen handelt, die von einem nicht universitären Krankenhaus an eine Einrichtung eines Hochschulklinikums verlegt werden, oder
+
+c) die beteiligten Krankenhäuser eine dauerhafte Zusammenarbeit im Rahmen eines Krankenhausverbunds, etwa durch gemeinsame Abstimmung des Versorgungsangebots, vereinbart haben,
+
+3. ein Krankenhaus oder Teile von akutstationären Versorgungseinrichtungen eines Krankenhauses, insbesondere ein Standort, eine unselbständige Betriebsstätte oder eine Fachrichtung, mindestens aber eine Abteilung eines Krankenhauses, umgewandelt werden in
+
+a) eine bedarfsnotwendige andere Fachrichtung oder
+
+b) eine nicht akutstationäre Versorgungseinrichtung, insbesondere in eine Einrichtung der ambulanten, der sektorenübergreifenden oder der palliativen Versorgung, in eine stationäre Pflegeeinrichtung oder in eine Einrichtung der stationären Rehabilitation; bei Umwandlung eines gesamten Krankenhauses in eine Einrichtung der sektorenübergreifenden Versorgung muss mindestens die Hälfte der stationären Versorgungskapazitäten des Krankenhauses von der Umwandlung betroffen sein,
+
+4. die Beschaffung, Errichtung, Erweiterung oder Entwicklung informationstechnischer oder kommunikationstechnischer Anlagen, Systeme oder Verfahren oder bauliche Maßnahmen erforderlich sind, um
+
+a) die Informationstechnik der Krankenhäuser, die die Voraussetzungen des Anhangs 5 Teil 3 der BSI-Kritisverordnung vom 22. April 2016 (BGBl. I S. 958), die zuletzt durch Artikel 1 der Verordnung vom 29. November 2023 (BGBl. 2023 I Nr. 339) geändert worden ist, erfüllen, an die Anforderungen der §§ 30, 31 und 39 des BSI-Gesetzes anzupassen oder
+
+b) telemedizinische Netzwerkstrukturen insbesondere zwischen Krankenhäusern der Schwerpunkt- und Maximalversorgung einschließlich der Hochschulkliniken einerseits und Krankenhäusern der Grund- und Regelversorgung andererseits zu schaffen; im Rahmen der geförderten telemedizinischen Netzwerkstrukturen sind Dienste und Anwendungen der Telematikinfrastruktur nach dem Fünften Buch Sozialgesetzbuch zu nutzen, sobald diese zur Verfügung stehen,
 
 5. es die Bildung integrierter Notfallstrukturen insbesondere durch bauliche Maßnahmen zum Gegenstand hat oder
 
@@ -146,7 +176,17 @@ Im Fall einer finanziellen Beteiligung der privaten Krankenversicherung an der F
 
 (1) Gefördert werden können
 
-1. bei Vorhaben nach § 11 Absatz 1 Nummer 1 die Kosten für eine Verminderung der Zahl der krankenhausplanerisch festgesetzten Betten des Krankenhauses mit a)4 500 Euro je Bett bei einer Verminderung um 11 bis 30 Betten,b)6 000 Euro je Bett bei einer Verminderung um 31 bis 60 Betten,c)8 500 Euro je Bett bei einer Verminderung um 61 bis 90 Betten,d)12 000 Euro je Bett bei einer Verminderung um mehr als 90 Betten,höchstens jedoch jeweils in Höhe der tatsächlich entstehenden Kosten, bei vollständiger Schließung eines Krankenhauses oder eines Krankenhausstandorts die Kosten der Schließung, 4 500 Euro je Bett bei einer Verminderung um 11 bis 30 Betten, 6 000 Euro je Bett bei einer Verminderung um 31 bis 60 Betten, 8 500 Euro je Bett bei einer Verminderung um 61 bis 90 Betten, 12 000 Euro je Bett bei einer Verminderung um mehr als 90 Betten,
+1. bei Vorhaben nach § 11 Absatz 1 Nummer 1 die Kosten für eine Verminderung der Zahl der krankenhausplanerisch festgesetzten Betten des Krankenhauses mit
+
+a) 4 500 Euro je Bett bei einer Verminderung um 11 bis 30 Betten,
+
+b) 6 000 Euro je Bett bei einer Verminderung um 31 bis 60 Betten,
+
+c) 8 500 Euro je Bett bei einer Verminderung um 61 bis 90 Betten,
+
+d) 12 000 Euro je Bett bei einer Verminderung um mehr als 90 Betten,
+
+höchstens jedoch jeweils in Höhe der tatsächlich entstehenden Kosten, bei vollständiger Schließung eines Krankenhauses oder eines Krankenhausstandorts die Kosten der Schließung,
 
 2. bei Vorhaben nach § 11 Absatz 1 Nummer 2, 3 und 5 die Kosten für die Schließung eines Krankenhauses oder von Teilen eines Krankenhauses sowie die Kosten für die erforderlichen Baumaßnahmen,
 
@@ -184,9 +224,17 @@ Im Fall einer finanziellen Beteiligung der privaten Krankenversicherung an der F
 
 1. die Erklärung zur Verpflichtung, die Voraussetzungen des § 12a Absatz 3 Satz 1 Nummer 3 des Krankenhausfinanzierungsgesetzes einzuhalten,
 
-2. bei Vorhaben nach § 11 Absatz 1 Nummer 1 die Bestätigung, dass a)die stillgelegte Versorgungsfunktion durch Krankenhäuser in erreichbarer Nähe sichergestellt ist,b)der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund der Schließung nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist, die stillgelegte Versorgungsfunktion durch Krankenhäuser in erreichbarer Nähe sichergestellt ist, der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund der Schließung nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist,
+2. bei Vorhaben nach § 11 Absatz 1 Nummer 1 die Bestätigung, dass
 
-3. bei allen Vorhaben nach § 11 Absatz 1 Nummer 2 die Bestätigung, a)dass die Konzentration von akutstationären Versorgungskapazitäten wettbewerbsrechtlich zulässig ist,b)der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund des Vorhabens nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist, dass die Konzentration von akutstationären Versorgungskapazitäten wettbewerbsrechtlich zulässig ist, der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund des Vorhabens nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist,
+a) die stillgelegte Versorgungsfunktion durch Krankenhäuser in erreichbarer Nähe sichergestellt ist,
+
+b) der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund der Schließung nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist,
+
+3. bei allen Vorhaben nach § 11 Absatz 1 Nummer 2 die Bestätigung,
+
+a) dass die Konzentration von akutstationären Versorgungskapazitäten wettbewerbsrechtlich zulässig ist,
+
+b) der betroffene Krankenhausträger gegenüber dem antragstellenden Land auf Grund des Vorhabens nicht zur Rückzahlung von Mitteln für die Investitionsfinanzierung verpflichtet ist,
 
 4. bei Vorhaben nach § 11 Absatz 1 Nummer 2 Buchstabe a zusätzlich die Bestätigung, dass für die betroffenen akutstationären Versorgungskapazitäten Mindestmengen oder Mindestfallzahlen bestehen,
 
@@ -202,7 +250,15 @@ Im Fall einer finanziellen Beteiligung der privaten Krankenversicherung an der F
 
 10. die Berechnung des Barwerts nach § 12 Absatz 3 in Verbindung mit § 2 Absatz 3 Satz 3 einschließlich einer Erläuterung der zu Grunde gelegten versicherungsmathematischen Annahmen, wenn ein förderfähiges Vorhaben durch Aufnahme eines Darlehens des Krankenhausträgers finanziert werden soll,
 
-11. bei länderübergreifenden Vorhaben zusätzlich die Erklärung, a)in welchem Umfang die beteiligten Länder jeweils die Kosten des Vorhabens nach § 12a Absatz 3 Satz 1 Nummer 2 des Krankenhausfinanzierungsgesetzes tragen,b)in welchem Verhältnis die Fördermittel an die beteiligten Länder auszuzahlen sind,c)in welchem Umfang die beteiligten Länder den ihnen zustehenden Anteil nach § 12a Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes in Anspruch nehmen undd)in welchem Umfang die beteiligten Länder jeweils zurückzuzahlende Beträge aufbringen würden. in welchem Umfang die beteiligten Länder jeweils die Kosten des Vorhabens nach § 12a Absatz 3 Satz 1 Nummer 2 des Krankenhausfinanzierungsgesetzes tragen, in welchem Verhältnis die Fördermittel an die beteiligten Länder auszuzahlen sind, in welchem Umfang die beteiligten Länder den ihnen zustehenden Anteil nach § 12a Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes in Anspruch nehmen und in welchem Umfang die beteiligten Länder jeweils zurückzuzahlende Beträge aufbringen würden.
+11. bei länderübergreifenden Vorhaben zusätzlich die Erklärung,
+
+a) in welchem Umfang die beteiligten Länder jeweils die Kosten des Vorhabens nach § 12a Absatz 3 Satz 1 Nummer 2 des Krankenhausfinanzierungsgesetzes tragen,
+
+b) in welchem Verhältnis die Fördermittel an die beteiligten Länder auszuzahlen sind,
+
+c) in welchem Umfang die beteiligten Länder den ihnen zustehenden Anteil nach § 12a Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes in Anspruch nehmen und
+
+d) in welchem Umfang die beteiligten Länder jeweils zurückzuzahlende Beträge aufbringen würden.
 
 ### § 15 — Auszahlungsbescheide des Bundesamtes für Soziale Sicherung
 
@@ -270,6 +326,8 @@ Der Bundesrat hat zugestimmt.
 
 11. Vorhaben zur Anpassung von Patientenzimmern an die besonderen Behandlungserfordernisse im Fall einer Epidemie, insbesondere durch Umwandlung von Zimmern mit mehr als zwei Betten in Ein- oder Zweibettzimmer, sofern das Vorhaben zu einer entsprechenden Verringerung der Zahl der krankenhausplanerisch festgesetzten Betten führt.
 
+Vorhaben an Hochschulkliniken und Vorhaben, an denen Hochschulkliniken beteiligt sind, sind förderfähig. Für Vorhaben nach Satz 2 dürfen maximal 10 Prozent der nach § 14a Absatz 3 Satz 1 des Krankenhausfinanzierungsgesetzes zustehenden Mittel verwendet werden.
+
 (2) Die in Absatz 1 Satz 1 Nummer 2 bis 6 und 9 genannten Vorhaben werden nur gefördert, wenn
 
 1. international anerkannte technische, syntaktische und semantische Standards zur Herstellung einer durchgehenden einrichtungsinternen und einrichtungsexternen Interoperabilität digitaler Dienste verwendet werden,
@@ -316,6 +374,8 @@ Der Bundesrat hat zugestimmt.
 
 3. die Höhe der bewilligten Fördermittel insgesamt und differenziert nach Ländern und länderübergreifenden Vorhaben.
 
+Im Fall von Satz 1 Nummer 3 sind die Fördermittel für Vorhaben und Vorhaben, an denen Hochschulkliniken beteiligt sind, gesondert auszuweisen. Die veröffentlichten Angaben dürfen keinen Bezug zu den betroffenen Vorhaben haben.
+
 (5) Das Bundesamt für Soziale Sicherung berechtigt ab dem 1. Januar 2021 Mitarbeiterinnen und Mitarbeiter von IT-Dienstleistern, die über die notwendige Eignung verfügen, festzustellen, ob informationstechnische Maßnahmen, die bei einem Vorhaben, für das Fördermittel beantragt werden, vorgesehen sind, die Voraussetzungen für die Gewährung von Fördermitteln nach § 19 Absatz 1 Satz 1 Nummer 2 bis 6, 8 und 10 und dem Krankenhausfinanzierungsgesetz erfüllen. Das Bundesamt für Soziale Sicherung entwickelt zum Erwerb der Berechtigung nach Satz 1 bis zum 31. Dezember 2020 ein Schulungsprogramm, welches es kostenlos auf seiner Internetseite bereitstellt. Hierfür kann es sich der Unterstützung Dritter bedienen.
 
 (6) Das Bundesamt für Soziale Sicherung beauftragt die Kreditanstalt für Wiederaufbau mit einem den Krankenhauszukunftsfonds begleitenden Kreditprogramm, das Krankenhausträger bei der Zahlung des von ihnen nach § 14a Absatz 5 Nummer 2 des Krankenhausfinanzierungsgesetzes zu tragenden Anteils der förderungsfähigen Kosten unterstützt.
@@ -348,7 +408,13 @@ Der Bundesrat hat zugestimmt.
 
 11. die Berechnung des Barwerts nach § 20 Absatz 3 in Verbindung mit § 2 Absatz 3 Satz 3 einschließlich einer Erläuterung der zu Grunde gelegten versicherungsmathematischen Annahmen, wenn ein förderfähiges Vorhaben durch Aufnahme eines Darlehens des Krankenhausträgers finanziert werden soll, sowie
 
-12. bei länderübergreifenden Vorhaben zusätzlich die Erklärung der beteiligten Länder, a)in welchem Verhältnis sie den von ihnen nach § 14a Absatz 5 Nummer 2 des Krankenhausfinanzierungsgesetzes zu tragenden Anteil der förderungsfähigen Kosten zahlen,b)in welchem Verhältnis die Fördermittel an sie auszuzahlen sind undc)in welchem Verhältnis sie die zurückgeforderten Fördermittel erstatten. in welchem Verhältnis sie den von ihnen nach § 14a Absatz 5 Nummer 2 des Krankenhausfinanzierungsgesetzes zu tragenden Anteil der förderungsfähigen Kosten zahlen, in welchem Verhältnis die Fördermittel an sie auszuzahlen sind und in welchem Verhältnis sie die zurückgeforderten Fördermittel erstatten.
+12. bei länderübergreifenden Vorhaben zusätzlich die Erklärung der beteiligten Länder,
+
+a) in welchem Verhältnis sie den von ihnen nach § 14a Absatz 5 Nummer 2 des Krankenhausfinanzierungsgesetzes zu tragenden Anteil der förderungsfähigen Kosten zahlen,
+
+b) in welchem Verhältnis die Fördermittel an sie auszuzahlen sind und
+
+c) in welchem Verhältnis sie die zurückgeforderten Fördermittel erstatten.
 
 ### § 23 — Auszahlungsbescheide des Bundesamtes für Soziale Sicherung
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** GAPInVeKoSG
 **Ausfertigungsdatum:** 2021-08-10
-**Stand:** Gem. § 18 Abs. 2 iVm Nr. 3 Bek. v. 5.12.2022 I 2262 ist dieses G mit Ausnahme der §§ 1 u. 17 am 22.11.2022 in Kraft getreten
+**Stand:** Geändert durch Art. 1 G v. 3.12.2026 I Nr. 369
+**Hinweis:** Gem. § 18 Abs. 2 iVm Nr. 3 Bek. v. 5.12.2022 I 2262 ist dieses G mit Ausnahme der §§ 1 u. 17 am 22.11.2022 in Kraft getreten
 
 ---
 
@@ -14,7 +15,15 @@
 
 1. der Vorschriften zum Integrierten Verwaltungs- und Kontrollsystem des Rechtsaktes der Europäischen Union, der die Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über die Finanzierung, die Verwaltung und das Kontrollsystem der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnungen (EWG) Nr. 352/78, (EG) Nr. 165/94, (EG) Nr. 2799/98, (EG) Nr. 814/2000, (EG) Nr. 1290/2005 und (EG) Nr. 485/2008 des Rates (ABl. L 347 vom 20.12.2013, S. 549; L 130 vom 19.5.2016, S. 9; L 327 vom 9.12.2017, S. 83), die zuletzt durch die Verordnung (EU) 2020/2220 (ABl. L 437 vom 28.12.2020, S. 1) geändert worden ist, aufhebt, in der jeweils geltenden Fassung sowie die im Rahmen dieses Rechtsaktes und zu seiner Durchführung erlassenen weiteren Rechtsakte der Europäischen Union (Unionsregelung),
 
-2. der Vorschriften des Rechtsaktes der Europäischen Union, der die Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608) aufhebt, in der jeweils geltenden Fassung sowie der im Rahmen dieses Rechtsaktes und zu seiner Durchführung erlassenen weiteren Rechtsakte der Europäischen Union und der Vorschriften der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung sowie der zu ihrer Durchführung erlassenen Rechtsakte der Europäischen Union hinsichtlich a)der finanziellen Unterstützung durch die Europäische Union, die den Erzeugerorganisationen im Sektor Obst und Gemüse gewährt werden kann, soweit die Vergabe der Betriebsnummer nach § 7 Absatz 2 betroffen ist,b)der Beihilfezahlungen an anerkannte Erzeugerorganisationen im Hopfensektor, soweit die Vergabe der Betriebsnummer nach § 7 Absatz 1, Angaben im Sammelantrag nach § 5 oder Meldungen an die Bundesanstalt für Landwirtschaft und Ernährung betroffen sind,c)der flächenbezogenen Zahlungen im Weinsektor, soweit Angaben im Sammelantrag nach § 5, die Vergabe der Betriebsnummer nach § 7 Absatz 1, das System zur Identifizierung landwirtschaftlicher Parzellen oder die Durchführung von Kontrollen betroffen sind, sowied)der Mitteilung von Angaben im Tabaksektor. der finanziellen Unterstützung durch die Europäische Union, die den Erzeugerorganisationen im Sektor Obst und Gemüse gewährt werden kann, soweit die Vergabe der Betriebsnummer nach § 7 Absatz 2 betroffen ist, der Beihilfezahlungen an anerkannte Erzeugerorganisationen im Hopfensektor, soweit die Vergabe der Betriebsnummer nach § 7 Absatz 1, Angaben im Sammelantrag nach § 5 oder Meldungen an die Bundesanstalt für Landwirtschaft und Ernährung betroffen sind, der flächenbezogenen Zahlungen im Weinsektor, soweit Angaben im Sammelantrag nach § 5, die Vergabe der Betriebsnummer nach § 7 Absatz 1, das System zur Identifizierung landwirtschaftlicher Parzellen oder die Durchführung von Kontrollen betroffen sind, sowie der Mitteilung von Angaben im Tabaksektor.
+2. der Vorschriften des Rechtsaktes der Europäischen Union, der die Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608) aufhebt, in der jeweils geltenden Fassung sowie der im Rahmen dieses Rechtsaktes und zu seiner Durchführung erlassenen weiteren Rechtsakte der Europäischen Union und der Vorschriften der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung sowie der zu ihrer Durchführung erlassenen Rechtsakte der Europäischen Union hinsichtlich
+
+a) der finanziellen Unterstützung durch die Europäische Union, die den Erzeugerorganisationen im Sektor Obst und Gemüse gewährt werden kann, soweit die Vergabe der Betriebsnummer nach § 7 Absatz 2 betroffen ist,
+
+b) der Beihilfezahlungen an anerkannte Erzeugerorganisationen im Hopfensektor, soweit die Vergabe der Betriebsnummer nach § 7 Absatz 1, Angaben im Sammelantrag nach § 5 oder Meldungen an die Bundesanstalt für Landwirtschaft und Ernährung betroffen sind,
+
+c) der flächenbezogenen Zahlungen im Weinsektor, soweit Angaben im Sammelantrag nach § 5, die Vergabe der Betriebsnummer nach § 7 Absatz 1, das System zur Identifizierung landwirtschaftlicher Parzellen oder die Durchführung von Kontrollen betroffen sind, sowie
+
+d) der Mitteilung von Angaben im Tabaksektor.
 
 (2) Dieses Gesetz dient ferner der Durchführung
 
@@ -64,7 +73,7 @@ Das Integrierte Verwaltungs- und Kontrollsystem gemäß der in § 1 Absatz 1 Num
 
 (3) Der Sammelantrag muss alle zur Feststellung der Förderfähigkeit und zur Kontrolle der Konditionalität erforderlichen Angaben enthalten.
 
-(4) Der Betriebsinhaber kann den Sammelantrag jederzeit zurücknehmen. Hat die zuständige Behörde den Betriebsinhaber bereits auf einen Verstoß hingewiesen, ihn von ihrer Absicht unterrichtet, eine Kontrolle vor Ort durchzuführen, oder wird bei einer Kontrolle vor Ort ein Verstoß festgestellt, so können die von dem Verstoß betroffenen Teile des Sammelantrags nicht zurückgenommen werden.
+(4) Der Sammelantrag kann jederzeit insgesamt zurückgenommen werden. Der Sammelantrag kann nach Maßgabe des Artikels 7 der Durchführungsverordnung (EU) 2022/1173 bis zum Ablauf des 30. September des Antragsjahres geändert oder teilweise zurückgenommen werden.
 
 ### § 6 — Fristen
 
@@ -158,7 +167,21 @@ Ein Antrag auf die jeweilige Direktzahlung wird abgelehnt, wenn der Betriebsinha
 
 (3) Die Zahlstellen übermitteln auf Anforderung Betriebsdaten an öffentliche Stellen,
 
-1. soweit dies erforderlich ist: a)zur wissenschaftlichen Forschung zur Agrarstruktur oder zu den Umweltauswirkungen der Landwirtschaft,b)für Vorhaben im Bereich der Planung, des Monitorings und der Evaluierung von Politiken zur Agrarstruktur und den Umweltauswirkungen der Landwirtschaft,c)zur Erfüllung rechtlicher Verpflichtungen zur Klima- und Umweltberichterstattung sowied)zur Erfüllung rechtlicher Verpflichtungen aa)auf dem Gebiet der Wasserpolitik der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik (ABl. L 327 vom 22.12.2000, S. 1), die zuletzt durch die Richtlinie 2014/101/EU (ABl. L 311 vom 31.10.2014, S. 32) geändert worden ist,bb)auf dem Gebiet der Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, undcc)auf dem Gebiet der Erhaltung der wildlebenden Vogelarten im Rahmen der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Verordnung (EU) 2019/1010 (ABl. L 170 vom 25.6.2019, S. 115) geändert worden ist, und zur wissenschaftlichen Forschung zur Agrarstruktur oder zu den Umweltauswirkungen der Landwirtschaft, für Vorhaben im Bereich der Planung, des Monitorings und der Evaluierung von Politiken zur Agrarstruktur und den Umweltauswirkungen der Landwirtschaft, zur Erfüllung rechtlicher Verpflichtungen zur Klima- und Umweltberichterstattung sowie zur Erfüllung rechtlicher Verpflichtungen aa)auf dem Gebiet der Wasserpolitik der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik (ABl. L 327 vom 22.12.2000, S. 1), die zuletzt durch die Richtlinie 2014/101/EU (ABl. L 311 vom 31.10.2014, S. 32) geändert worden ist,bb)auf dem Gebiet der Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, undcc)auf dem Gebiet der Erhaltung der wildlebenden Vogelarten im Rahmen der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Verordnung (EU) 2019/1010 (ABl. L 170 vom 25.6.2019, S. 115) geändert worden ist, und auf dem Gebiet der Wasserpolitik der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik (ABl. L 327 vom 22.12.2000, S. 1), die zuletzt durch die Richtlinie 2014/101/EU (ABl. L 311 vom 31.10.2014, S. 32) geändert worden ist, auf dem Gebiet der Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, und auf dem Gebiet der Erhaltung der wildlebenden Vogelarten im Rahmen der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Verordnung (EU) 2019/1010 (ABl. L 170 vom 25.6.2019, S. 115) geändert worden ist, und
+1. soweit dies erforderlich ist:
+
+a) zur wissenschaftlichen Forschung zur Agrarstruktur oder zu den Umweltauswirkungen der Landwirtschaft,
+
+b) für Vorhaben im Bereich der Planung, des Monitorings und der Evaluierung von Politiken zur Agrarstruktur und den Umweltauswirkungen der Landwirtschaft,
+
+c) zur Erfüllung rechtlicher Verpflichtungen zur Klima- und Umweltberichterstattung sowie
+
+d) zur Erfüllung rechtlicher Verpflichtungen
+
+aa) auf dem Gebiet der Wasserpolitik der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 2000/60/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2000 zur Schaffung eines Ordnungsrahmens für Maßnahmen der Gemeinschaft im Bereich der Wasserpolitik (ABl. L 327 vom 22.12.2000, S. 1), die zuletzt durch die Richtlinie 2014/101/EU (ABl. L 311 vom 31.10.2014, S. 32) geändert worden ist,
+
+bb) auf dem Gebiet der Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen der Europäischen Gemeinschaft im Rahmen der Umsetzung der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, und
+
+cc) auf dem Gebiet der Erhaltung der wildlebenden Vogelarten im Rahmen der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7), die zuletzt durch die Verordnung (EU) 2019/1010 (ABl. L 170 vom 25.6.2019, S. 115) geändert worden ist, und
 
 2. soweit schutzwürdige Interessen des Betriebsinhabers nicht beeinträchtigt werden oder das öffentliche Interesse an Forschung, Planung, Monitoring und Evaluierung das Geheimhaltungsinteresse des Betriebsinhabers überwiegt.
 
@@ -172,7 +195,15 @@ Ein Antrag auf die jeweilige Direktzahlung wird abgelehnt, wenn der Betriebsinha
 
 1. das System zur Identifizierung landwirtschaftlicher Parzellen gemäß § 3 Nummer 1,
 
-2. das geodatenbasierte Antragssystem gemäß § 3 Nummer 2, hier insbesondere nähere Einzelheiten a)zum Inhalt des Sammelantrages gemäß § 5,b)zu den Formularen und Mustern gemäß § 4 Absatz 2,c)zu Abweichungsmöglichkeiten bei der Frist zur Antragstellung undd)zur Möglichkeit der Änderung und Rücknahme von Anträgen sowie zur Korrektur offensichtlicher Irrtümer, zum Inhalt des Sammelantrages gemäß § 5, zu den Formularen und Mustern gemäß § 4 Absatz 2, zu Abweichungsmöglichkeiten bei der Frist zur Antragstellung und zur Möglichkeit der Änderung und Rücknahme von Anträgen sowie zur Korrektur offensichtlicher Irrtümer,
+2. das geodatenbasierte Antragssystem gemäß § 3 Nummer 2, hier insbesondere nähere Einzelheiten
+
+a) zum Inhalt des Sammelantrages gemäß § 5,
+
+b) zu den Formularen und Mustern gemäß § 4 Absatz 2,
+
+c) zu Abweichungsmöglichkeiten bei der Frist zur Antragstellung und
+
+d) zur Möglichkeit der Änderung und Rücknahme von Anträgen sowie zur Korrektur offensichtlicher Irrtümer,
 
 3. das tierbezogene Antragssystem gemäß § 3 Nummer 2,
 
@@ -180,7 +211,25 @@ Ein Antrag auf die jeweilige Direktzahlung wird abgelehnt, wenn der Betriebsinha
 
 5. das System zur Identifizierung der Betriebsinhaber gemäß § 3 Nummer 4,
 
-6. das Kontroll- und Sanktionssystem gemäß § 3 Nummer 5, hier insbesondere nähere Einzelheiten a)zum Kontrollsystem gemäß § 9,b)zu Schwellenwerten bei der Durchführung von Kontrollen im Rahmen des Flächenmonitorings,c)zum Kontrollbericht gemäß § 9 Absatz 3,d)zur Stichprobenauswahl und Höhe des Mindestkontrollsatzes gemäß § 10,e)zur Anwendung der Kürzungen, Sanktionen und Ausschlüsse nach § 11,f)zur Berechnung der Kürzungen und Sanktionen,g)zur Umsetzung und näheren Regelung der Ausnahmen von Kürzungen und Sanktionen,h)zur Reihenfolge der Anwendung der Kürzungen, Sanktionen und Rückforderungen,i)zur Sanktionierung eines Verstoßes gegen die Fördervoraussetzungen, der gleichzeitig einen Verstoß gegen die Konditionalität darstellt, zum Kontrollsystem gemäß § 9, zu Schwellenwerten bei der Durchführung von Kontrollen im Rahmen des Flächenmonitorings, zum Kontrollbericht gemäß § 9 Absatz 3, zur Stichprobenauswahl und Höhe des Mindestkontrollsatzes gemäß § 10, zur Anwendung der Kürzungen, Sanktionen und Ausschlüsse nach § 11, zur Berechnung der Kürzungen und Sanktionen, zur Umsetzung und näheren Regelung der Ausnahmen von Kürzungen und Sanktionen, zur Reihenfolge der Anwendung der Kürzungen, Sanktionen und Rückforderungen, zur Sanktionierung eines Verstoßes gegen die Fördervoraussetzungen, der gleichzeitig einen Verstoß gegen die Konditionalität darstellt,
+6. das Kontroll- und Sanktionssystem gemäß § 3 Nummer 5, hier insbesondere nähere Einzelheiten
+
+a) zum Kontrollsystem gemäß § 9,
+
+b) zu Schwellenwerten bei der Durchführung von Kontrollen im Rahmen des Flächenmonitorings,
+
+c) zum Kontrollbericht gemäß § 9 Absatz 3,
+
+d) zur Stichprobenauswahl und Höhe des Mindestkontrollsatzes gemäß § 10,
+
+e) zur Anwendung der Kürzungen, Sanktionen und Ausschlüsse nach § 11,
+
+f) zur Berechnung der Kürzungen und Sanktionen,
+
+g) zur Umsetzung und näheren Regelung der Ausnahmen von Kürzungen und Sanktionen,
+
+h) zur Reihenfolge der Anwendung der Kürzungen, Sanktionen und Rückforderungen,
+
+i) zur Sanktionierung eines Verstoßes gegen die Fördervoraussetzungen, der gleichzeitig einen Verstoß gegen die Konditionalität darstellt,
 
 7. die Durchführung von Regelungen zur Transparenz über die Begünstigten von EU-Zahlungen einschließlich der Zugehörigkeit zu Gruppen oder Unternehmen im Sinne von Artikel 2 Nummer 11 bis 13 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19),
 

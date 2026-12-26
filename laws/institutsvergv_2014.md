@@ -2,7 +2,8 @@
 
 **Abkürzung:** InstitutsVergV 2014
 **Ausfertigungsdatum:** 2013-12-16
-**Stand:** Zuletzt geändert durch Art. 11 G v. 25.3.2026 I Nr. 81
+**Stand:** Zuletzt geändert durch Art. 10 G v. 12.5.2026 I Nr. 139
+**Hinweis:** Ersetzt V 7610-2-38 v. 6.10.2010 I 1374
 
 ---
 
@@ -24,7 +25,13 @@ Auf Grund des § 25a Absatz 6 des Kreditwesengesetzes, der durch Artikel 1 Numme
 
 1. sie übergeordnete Unternehmen sind, deren Bilanzsumme auf konsolidierter oder teilkonsolidierter Basis gemäß Artikel 18 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 176 vom 27.6.2013, S. 1; L 208 vom 2.8.2013, S. 68; L 321 vom 30.11.2013, S. 6; L 193 vom 21.7.2015, S. 166; L 20 vom 25.1.2017, S. 3; L 13 vom 17.1.2020, S. 58; L 335 vom 13.10.2020, S. 20; L 405 vom 2.12.2020, S. 79), die zuletzt durch die Verordnung (EU) 2020/873 (ABl. L 204 vom 26.6.2020, S. 4) geändert worden ist, 30 Milliarden Euro erreicht oder überschreitet, oder
 
-2. ihre Bilanzsumme im Durchschnitt zu den jeweiligen Stichtagen der letzten vier abgeschlossenen Geschäftsjahre 5 Milliarden Euro überschritten hat und die Institute mindestens eine der folgenden weiteren Voraussetzungen erfüllen: a)sie fallen weder unter die Befreiung des § 20 Absatz 1 des Sanierungs- und Abwicklungsgesetzes, noch unterliegen sie den vereinfachten Anforderungen der §§ 19 und 41 des Sanierungs- und Abwicklungsgesetzes;b)ihre Handelsbuchtätigkeiten zum Abschluss des letzten Geschäftsjahres gehen über einen geringen Umfang im Sinne des Artikels 94 Absatz 1 der Verordnung (EU) Nr. 575/2013 hinaus oderc)ihr Gesamtwert an Derivatepositionen, die mit Handelsabsicht gehalten werden, übersteigt zum Abschluss des letzten Geschäftsjahres 2 Prozent der gesamten bilanziellen und außerbilanziellen Vermögenswerte oder ihr Gesamtwert an allen Derivatepositionen übersteigt 5 Prozent, wobei beide Werte gemäß Artikel 273a Absatz 3 der Verordnung (EU) Nr. 575/2013 berechnet werden. sie fallen weder unter die Befreiung des § 20 Absatz 1 des Sanierungs- und Abwicklungsgesetzes, noch unterliegen sie den vereinfachten Anforderungen der §§ 19 und 41 des Sanierungs- und Abwicklungsgesetzes; ihre Handelsbuchtätigkeiten zum Abschluss des letzten Geschäftsjahres gehen über einen geringen Umfang im Sinne des Artikels 94 Absatz 1 der Verordnung (EU) Nr. 575/2013 hinaus oder ihr Gesamtwert an Derivatepositionen, die mit Handelsabsicht gehalten werden, übersteigt zum Abschluss des letzten Geschäftsjahres 2 Prozent der gesamten bilanziellen und außerbilanziellen Vermögenswerte oder ihr Gesamtwert an allen Derivatepositionen übersteigt 5 Prozent, wobei beide Werte gemäß Artikel 273a Absatz 3 der Verordnung (EU) Nr. 575/2013 berechnet werden.
+2. ihre Bilanzsumme im Durchschnitt zu den jeweiligen Stichtagen der letzten vier abgeschlossenen Geschäftsjahre 5 Milliarden Euro überschritten hat und die Institute mindestens eine der folgenden weiteren Voraussetzungen erfüllen:
+
+a) sie fallen weder unter die Befreiung des § 20 Absatz 1 des Sanierungs- und Abwicklungsgesetzes, noch unterliegen sie den vereinfachten Anforderungen der §§ 19 und 41 des Sanierungs- und Abwicklungsgesetzes;
+
+b) ihre Handelsbuchtätigkeiten zum Abschluss des letzten Geschäftsjahres gehen über einen geringen Umfang im Sinne des Artikels 94 Absatz 1 der Verordnung (EU) Nr. 575/2013 hinaus oder
+
+c) ihr Gesamtwert an Derivatepositionen, die mit Handelsabsicht gehalten werden, übersteigt zum Abschluss des letzten Geschäftsjahres 2 Prozent der gesamten bilanziellen und außerbilanziellen Vermögenswerte oder ihr Gesamtwert an allen Derivatepositionen übersteigt 5 Prozent, wobei beide Werte gemäß Artikel 273a Absatz 3 der Verordnung (EU) Nr. 575/2013 berechnet werden.
 
 (4) Diese Verordnung ist mit Ausnahme von § 16 Absatz 1 Satz 1 Nummer 1 und 3 nicht anzuwenden auf Vergütungen, die
 
@@ -43,6 +50,8 @@ Auf Grund des § 25a Absatz 6 des Kreditwesengesetzes, der durch Artikel 1 Numme
 2. sämtliche Sachbezüge, gleich welcher Art, einschließlich der Leistungen zur Altersversorgung, und
 
 3. sämtliche Leistungen von Dritten,
+
+die ein Mitarbeiter oder eine Mitarbeiterin im Hinblick auf seine oder ihre berufliche Tätigkeit für das Institut erhält. Sachbezüge gemäß Satz 1 Nummer 2, die nach dem Einkommensteuergesetz nicht als Einkünfte aus nichtselbständiger Arbeit anzusehen sind oder gemäß § 8 Absatz 2 Satz 11 des Einkommensteuergesetzes außer Ansatz bleiben, müssen nicht berücksichtigt werden.
 
 (2) Vergütungssysteme im Sinne dieser Verordnung sind die institutsinternen Regelungen zur Vergütung sowie deren tatsächliche Umsetzung und Anwendung durch das Institut.
 
@@ -68,11 +77,27 @@ Auf Grund des § 25a Absatz 6 des Kreditwesengesetzes, der durch Artikel 1 Numme
 
 7. der nicht leistungsabhängig oder sonst vom Eintritt zuvor vereinbarter Bedingungen abhängig ausgestaltet ist.
 
+Als fixe Vergütung gelten auch finanzielle Leistungen oder Sachbezüge, die auf einer zuvor festgelegten allgemeinen, ermessensunabhängigen und institutsweiten Regelung beruhen, die nicht leistungsabhängig sind, keine Anreize für eine Risikoübernahme bieten und entweder einen Großteil der Mitarbeiter und Mitarbeiterinnen oder Mitarbeiter und Mitarbeiterinnen, die vorab festgelegte Kriterien erfüllen, begünstigen, sowie Zahlungen in Erfüllung gesetzlicher Verpflichtungen. Abweichend von Satz 1 Nummer 5 gelten bei Erfüllung der zusätzlichen Voraussetzungen gemäß Satz 4 auch Zulagen als fixe Vergütung, die
+
+1. an ins Ausland entsandte Mitarbeiter und Mitarbeiterinnen für die Dauer ihres Auslandsaufenthalts entweder im Hinblick auf die dortigen Lebenshaltungskosten sowie die dortige Steuerlast gezahlt werden oder um die vertraglich vereinbarte fixe Vergütung gemäß Satz 1 an das für eine vergleichbare Tätigkeit im jeweiligen Markt übliche Vergütungsniveau anzupassen (Auslandszulage) oder
+
+2. an Mitarbeiter und Mitarbeiterinnen im Hinblick auf eine vorübergehend übernommene anspruchsvollere Aufgabe, Funktion oder organisatorische Verantwortung gezahlt werden (Funktionszulage).
+
+Die Zulagen gemäß Satz 3 müssen folgende zusätzliche Voraussetzungen erfüllen, um als fixe Vergütung zu gelten:
+
+1. Die Zulage wird aufgrund einer einheitlichen institutsweiten Regelung in vergleichbaren Fällen ermessensunabhängig an alle betroffenen Mitarbeiter und Mitarbeiterinnen geleistet;
+
+2. die Höhe der Zulage basiert auf vorbestimmten Kriterien und
+
+3. der Anspruch auf die Leistung der Zulage steht unter der auflösenden Bedingung des Wegfalls des jeweiligen Grundes ihrer Gewährung.
+
 (7) Mitarbeiter und Mitarbeiterinnen im Sinne dieser Verordnung sind alle Arbeitnehmer des Instituts gemäß § 5 Absatz 1 des Arbeitsgerichtsgesetzes sowie alle natürlichen Personen,
 
 1. deren sich das Institut beim Betreiben von Bankgeschäften oder bei der Erbringung von Finanzdienstleistungen bedient, insbesondere aufgrund eines Arbeits-, Geschäftsbesorgungs- oder Dienstverhältnisses, oder
 
 2. die im Rahmen einer Auslagerungsvereinbarung mit einem gruppenangehörigen Auslagerungsunternehmen unmittelbar an Dienstleistungen für das Institut beteiligt sind, um Bankgeschäfte zu betreiben oder Finanzdienstleistungen zu erbringen.
+
+Als Mitarbeiter und Mitarbeiterinnen im Sinne dieser Verordnung gelten auch Geschäftsleiter und Geschäftsleiterinnen gemäß § 1 Absatz 2 des Kreditwesengesetzes. Nicht als Mitarbeiter und Mitarbeiterinnen im Sinne dieser Verordnung gelten Handelsvertreter und Handelsvertreterinnen gemäß § 84 Absatz 1 des Handelsgesetzbuchs.
 
 (8) Risikoträger und Risikoträgerinnen im Sinne dieser Verordnung sind solche gemäß § 1 Absatz 21 sowie § 25a Absatz 5b Satz 1 und 2 des Kreditwesengesetzes. Gruppen-Risikoträger und Gruppen-Risikoträgerinnen sind Mitarbeiter und Mitarbeiterinnen, deren berufliche Tätigkeit sich wesentlich auf das Gesamtrisikoprofil einer Gruppe gemäß Absatz 12 auswirkt.
 
@@ -88,7 +113,7 @@ Auf Grund des § 25a Absatz 6 des Kreditwesengesetzes, der durch Artikel 1 Numme
 
 ### § 3 — Verantwortlichkeiten; Beteiligung der Kontrolleinheiten
 
-(1) Die Geschäftsleitung ist für die angemessene Ausgestaltung der Vergütungssysteme der Mitarbeiter und Mitarbeiterinnen, die keine Geschäftsleiter oder Geschäftsleiterinnen sind, nach Maßgabe des § 25a Absatz 1 Nummer 6 in Verbindung mit Absatz 5 des Kreditwesengesetzes und dieser Verordnung verantwortlich. Sie hat das Verwaltungs- oder Aufsichtsorgan mindestens einmal jährlich über die Ausgestaltung der Vergütungssysteme des Instituts zu informieren. Die Sätze 1 und 2 gelten bei bedeutenden Instituten gemäß § 1 Absatz 3c des Kreditwesengesetzes auch in Bezug auf den Prozess der Ermittlung der Risikoträger und Risikoträgerinnen gemäß § 25a Absatz 5b des Kreditwesengesetzes sowie der Gruppen-Risikoträger und Gruppen-Risikoträgerinnen gemäß § 27 Absatz 2 Satz 1. Dem oder der Vorsitzenden des Verwaltungs- oder Aufsichtsorgans ist ein entsprechendes Auskunftsrecht gegenüber der Geschäftsleitung einzuräumen.
+(1) Die Geschäftsleitung ist für die angemessene Ausgestaltung der Vergütungssysteme der Mitarbeiter und Mitarbeiterinnen, die keine Geschäftsleiter oder Geschäftsleiterinnen sind, nach Maßgabe des § 25a Absatz 1 Nummer 6 in Verbindung mit Absatz 5 des Kreditwesengesetzes und dieser Verordnung verantwortlich. Sie hat das Verwaltungs- oder Aufsichtsorgan mindestens einmal jährlich über die Ausgestaltung der Vergütungssysteme des Instituts zu informieren. Die Sätze 1 und 2 gelten auch in Bezug auf den Prozess zur Ermittlung der Risikoträger und Risikoträgerinnen nach § 25a Absatz 5b des Kreditwesengesetzes sowie bei Instituten nach § 1 Absatz 3 auf den Prozess zur Ermittlung der Gruppen-Risikoträger und Gruppen-Risikoträgerinnen nach § 27 Absatz 2 Satz 1 und 3. Dem oder der Vorsitzenden des Verwaltungs- oder Aufsichtsorgans ist ein entsprechendes Auskunftsrecht gegenüber der Geschäftsleitung einzuräumen.
 
 (2) Das Verwaltungs- oder Aufsichtsorgan ist für die angemessene Ausgestaltung der Vergütungssysteme der Geschäftsleiter und Geschäftsleiterinnen nach Maßgabe des § 25a Absatz 1 Nummer 6 in Verbindung mit Absatz 5 des Kreditwesengesetzes und dieser Verordnung verantwortlich.
 
@@ -96,7 +121,7 @@ Auf Grund des § 25a Absatz 6 des Kreditwesengesetzes, der durch Artikel 1 Numme
 
 ### § 4 — Ausrichtung an der Strategie des Instituts
 
-Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung der Ziele ausgerichtet sein, die in den Geschäfts- und Risikostrategien des jeweiligen Instituts niedergelegt sind. Dabei ist auch die Unternehmenskultur zu berücksichtigen. Die Vergütungsparameter müssen sich an den Strategien ausrichten und das Erreichen der strategischen Ziele unterstützen.
+Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung der Ziele ausgerichtet sein, die in den Geschäfts- und Risikostrategien des jeweiligen Instituts niedergelegt sind. Dabei ist auch die Unternehmenskultur zu berücksichtigen. Die Vergütungsparameter sind zu Beginn des Bemessungszeitraums festzulegen und müssen sich an den Strategien ausrichten sowie das Erreichen der strategischen Ziele unterstützen. Dabei sind auch die ESG-Risiken zu berücksichtigen.
 
 ### § 5 — Angemessenheit der Vergütung und der Vergütungssysteme
 
@@ -104,13 +129,17 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 1. Anreize für die Mitarbeiter und Mitarbeiterinnen, unverhältnismäßig hohe Risiken einzugehen, vermieden werden;
 
+1a. im Falle einer leistungsabhängigen Vergütung finanzielle und nichtfinanzielle Kriterien berücksichtigt werden, einschließlich solcher nach § 4 Satz 4;
+
 2. die Vergütungssysteme nicht der Überwachungsfunktion der Kontrolleinheiten und des für die Risikosteuerung zuständigen Mitglieds der Geschäftsleitung zuwiderlaufen;
 
 3. sie die Verbraucherrechte und -interessen berücksichtigen; insbesondere dürfen nicht ausschließlich quantitative Vergütungsparameter verwendet werden, sofern unmittelbar Verbraucherinteressen betroffen sind;
 
-4. sie nicht der Einhaltung der Verpflichtung zuwiderlaufen, bei der Erbringung von Beratungsleistungen gemäß § 511 des Bürgerlichen Gesetzbuchs im besten Interesse des Darlehensnehmers zu handeln; insbesondere darf die Vergütung nicht an Absatzziele in Bezug auf Immobiliar-Verbraucherdarlehensverträge gemäß § 491 Absatz 3 des Bürgerlichen Gesetzbuchs gekoppelt sein;
+4. sie nicht der Einhaltung der Verpflichtung zuwiderlaufen, bei der Erbringung von Beratungsleistungen gemäß § 511 des Bürgerlichen Gesetzbuchs im besten Interesse des Darlehensnehmers zu handeln; insbesondere darf die Vergütung nicht an Absatzziele in Bezug auf Verbraucherdarlehensverträge gemäß § 491 Absatz 1 des Bürgerlichen Gesetzbuchs gekoppelt sein;
 
-5. die Vergütung der für die Prüfung der Kreditwürdigkeit zuständigen Mitarbeiter und Mitarbeiterinnen nicht von der Zahl oder dem Anteil der genehmigten Anträge auf Abschluss eines Immobiliar-Verbraucherdarlehensvertrags gemäß § 491 Absatz 3 des Bürgerlichen Gesetzbuchs abhängt; und
+5. die Vergütung der für die Prüfung der Kreditwürdigkeit zuständigen Mitarbeiter und Mitarbeiterinnen nicht von der Zahl oder dem Anteil der genehmigten Anträge auf Abschluss eines Verbraucherdarlehensvertrags gemäß § 491 Absatz 1 des Bürgerlichen Gesetzbuchs abhängt und die Vergütungspolitik an der Geschäftsstrategie, den Zielen, Werten und langfristigen Interessen des Instituts ausgerichtet ist und Maßnahmen zur Vermeidung von Interessenskonflikten beinhaltet;
+
+5a. die Vergütungspolitik der für die Prüfung der Kreditwürdigkeit zuständigen Mitarbeiter und Mitarbeiterinnen mit einem soliden und wirksamen Risikomanagement vereinbar und diesem förderlich ist und
 
 6. sie geschlechtsneutral sind, so dass eine Entgeltbenachteiligung wegen des Geschlechts bei gleicher oder gleichwertiger Arbeit ausgeschlossen ist.
 
@@ -132,15 +161,35 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 3. unter der Bedingung, dass das Institut zum Zeitpunkt der Auszahlung die Anforderungen gemäß § 7 Absatz 1 Satz 3 erfüllt.
 
+In bedeutenden Instituten gemäß § 1 Absatz 3c des Kreditwesengesetzes sind die Anforderungen der §§ 20 und 22 darauf nicht anzuwenden. Bei der Berechnung des Verhältnisses zwischen der variablen und der fixen jährlichen Vergütung gemäß § 25a Absatz 5 des Kreditwesengesetzes kann eine garantierte variable Vergütung nur dann unberücksichtigt bleiben, wenn sie vor Beginn der Tätigkeit zugesagt worden ist.
+
 (6) Abfindungen und vertraglich festgelegte Karenzentschädigungen für die Dauer eines nachvertraglichen Wettbewerbsverbots gelten als variable Vergütung. Das Institut hat in Bezug auf die Zusage von Abfindungen schriftlich oder elektronisch Grundsätze festzulegen, in denen insbesondere ein Höchstbetrag oder die Kriterien für die Bestimmung der Abfindungsbeträge zu regeln sind. Abfindungen sind im Einklang mit dem Rahmenkonzept gemäß § 11 Absatz 1 Nummer 3 zu gewähren und angemessen zu dokumentieren. Sie müssen vorbehaltlich Satz 5 der Leistung des Mitarbeiters oder der Mitarbeiterin im Zeitverlauf Rechnung tragen und dürfen negative Erfolgsbeiträge oder Fehlverhalten des Mitarbeiters oder der Mitarbeiterin nicht belohnen. Folgende Vergütungen fallen nicht in den Anwendungsbereich der §§ 7 und 20 und müssen bei der Berechnung des Verhältnisses der variablen zur fixen Vergütung gemäß § 25a Absatz 5 Satz 2 bis 5 des Kreditwesengesetzes nicht berücksichtigt werden:
 
-1. Abfindungen, a)auf die ein gesetzlicher Anspruch besteht,b)die aufgrund eines Sozialplans gemäß § 112 Absatz 1 des Betriebsverfassungsgesetzes oder gemäß § 79 Absatz 1 Nummer 5 des Bundespersonalvertretungsgesetzes oder gemäß den entsprechenden landesrechtlichen Regelungen geleistet werden,c)die aufgrund eines rechtskräftigen Urteils oder Prozessvergleichs zu leisten sind, oderd)die im Fall einer einvernehmlichen oder institutsseitigen betriebsbedingten Vertragsbeendigung oder bei Abwendung eines unmittelbar drohenden gerichtlichen Verfahrens einen Betrag nicht überschreiten, der anhand einer vorher in den Grundsätzen gemäß Satz 2 festgelegten allgemeinen Formel berechnet wurde; auf die ein gesetzlicher Anspruch besteht, die aufgrund eines Sozialplans gemäß § 112 Absatz 1 des Betriebsverfassungsgesetzes oder gemäß § 79 Absatz 1 Nummer 5 des Bundespersonalvertretungsgesetzes oder gemäß den entsprechenden landesrechtlichen Regelungen geleistet werden, die aufgrund eines rechtskräftigen Urteils oder Prozessvergleichs zu leisten sind, oder die im Fall einer einvernehmlichen oder institutsseitigen betriebsbedingten Vertragsbeendigung oder bei Abwendung eines unmittelbar drohenden gerichtlichen Verfahrens einen Betrag nicht überschreiten, der anhand einer vorher in den Grundsätzen gemäß Satz 2 festgelegten allgemeinen Formel berechnet wurde;
+1. Abfindungen,
+
+a) auf die ein gesetzlicher Anspruch besteht,
+
+b) die aufgrund eines Sozialplans gemäß § 112 Absatz 1 des Betriebsverfassungsgesetzes oder gemäß § 79 Absatz 1 Nummer 5 des Bundespersonalvertretungsgesetzes oder gemäß den entsprechenden landesrechtlichen Regelungen geleistet werden,
+
+c) die aufgrund eines rechtskräftigen Urteils oder Prozessvergleichs zu leisten sind, oder
+
+d) die im Fall einer einvernehmlichen oder institutsseitigen betriebsbedingten Vertragsbeendigung oder bei Abwendung eines unmittelbar drohenden gerichtlichen Verfahrens einen Betrag nicht überschreiten, der anhand einer vorher in den Grundsätzen gemäß Satz 2 festgelegten allgemeinen Formel berechnet wurde;
 
 2. vertraglich festgelegten Karenzentschädigungen für die Dauer eines nachvertraglichen Wettbewerbsverbots, sofern die Zahlungen vorbehaltlich § 74 Absatz 2 des Handelsgesetzbuchs die ursprünglich geschuldete Fixvergütung nicht überschreiten, und
 
-3. sonstige Abfindungen, sofern das Institut der Aufsichtsbehörde gemäß § 1 Absatz 5 des Kreditwesengesetzes die Gründe für die Gewährung sowie die Angemessenheit des Betrages schlüssig dargelegt hat; bei Abfindungen bis zu einer Höhe, die a)200 000 Euro nicht überschreitet undb)nicht mehr als 200 Prozent der fixen Vergütung des Mitarbeiters oder der Mitarbeiterin im letzten abgeschlossenen Geschäftsjahr entspricht,gilt der Betrag als angemessen, und es kann auf eine Darlegung verzichtet werden. 200 000 Euro nicht überschreitet und nicht mehr als 200 Prozent der fixen Vergütung des Mitarbeiters oder der Mitarbeiterin im letzten abgeschlossenen Geschäftsjahr entspricht,
+3. sonstige Abfindungen, sofern das Institut der Aufsichtsbehörde gemäß § 1 Absatz 5 des Kreditwesengesetzes die Gründe für die Gewährung sowie die Angemessenheit des Betrages schlüssig dargelegt hat; bei Abfindungen bis zu einer Höhe, die
+
+a) 200 000 Euro nicht überschreitet und
+
+b) nicht mehr als 200 Prozent der fixen Vergütung des Mitarbeiters oder der Mitarbeiterin im letzten abgeschlossenen Geschäftsjahr entspricht,
+
+gilt der Betrag als angemessen, und es kann auf eine Darlegung verzichtet werden.
+
+Setzt sich die Vergütung aus mehreren Bestandteilen gemäß den Nummern 1 bis 3 zusammen, so ist in jedem Fall eine Darlegung bei der Aufsichtsbehörde gemäß Nummer 3 notwendig.
 
 (7) Zusätzliche variable Vergütungen, die zum Zweck der Bindung der Mitarbeiter und Mitarbeiterinnen an das Institut gewährt werden (Halteprämien), sind nur zulässig, wenn das Institut in der Lage ist, sein berechtigtes Interesse an der Gewährung von Halteprämien zu begründen. Sie müssen insbesondere den Anforderungen gemäß den §§ 4 und 7 genügen. Bei der Berechnung des Verhältnisses gemäß § 25a Absatz 5 des Kreditwesengesetzes sind Halteprämien entweder zeitanteilig oder mit dem Gesamtbetrag zum Zeitpunkt der Fälligkeit zu berücksichtigen. Bei Risikoträgern und Risikoträgerinnen von bedeutenden Instituten gemäß § 1 Absatz 3c des Kreditwesengesetzes sind zusätzlich auch die Anforderungen der §§ 20 und 22 einzuhalten.
+
+> (+++ § 5 Abs. 1 Nr. 2, 4 u. 5: Zur erstmaligen Anwendung vgl. § 28 Abs. 1 +++) (+++ § 5 Abs. 1 Nr. 3: Zur erstmaligen Anwendung vgl. § 28 Abs. 2 +++)
 
 ### § 6 — Verhältnis von variabler zu fixer Vergütung; Billigung einer höheren Obergrenze gemäß § 25a Absatz 5 Satz 5 des Kreditwesengesetzes
 
@@ -162,7 +211,17 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 1. sind die Risikotragfähigkeit, die mehrjährige Kapitalplanung und die Ertragslage des Instituts und der Gruppe hinreichend zu berücksichtigen und
 
-2. ist sicherzustellen, dass das Institut und die Gruppe in der Lage sind, a)eine angemessene Eigenmittel- und Liquiditätsausstattung,b)die kombinierten Kapitalpufferanforderungen gemäß § 10i des Kreditwesengesetzes undc)sofern es sich um ein global systemrelevantes Institut handelt, die Anforderung an den Puffer der Verschuldungsquote gemäß § 10j des Kreditwesengesetzesdauerhaft aufrechtzuerhalten oder wiederherzustellen. eine angemessene Eigenmittel- und Liquiditätsausstattung, die kombinierten Kapitalpufferanforderungen gemäß § 10i des Kreditwesengesetzes und sofern es sich um ein global systemrelevantes Institut handelt, die Anforderung an den Puffer der Verschuldungsquote gemäß § 10j des Kreditwesengesetzes
+2. ist sicherzustellen, dass das Institut und die Gruppe in der Lage sind,
+
+a) eine angemessene Eigenmittel- und Liquiditätsausstattung,
+
+b) die kombinierten Kapitalpufferanforderungen gemäß § 10i des Kreditwesengesetzes und
+
+c) sofern es sich um ein global systemrelevantes Institut handelt, die Anforderung an den Puffer der Verschuldungsquote gemäß § 10j des Kreditwesengesetzes
+
+dauerhaft aufrechtzuerhalten oder wiederherzustellen.
+
+(2) Eine Ermittlung und eine Erdienung von variabler Vergütung darf nur erfolgen, wenn und soweit zu den jeweiligen Zeitpunkten die Voraussetzungen gemäß Absatz 1 Satz 3 erfüllt sind. Ein späterer Ausgleich für eine Verringerung der variablen Vergütung ist nicht zulässig.
 
 ### § 8 — Verbot der Einschränkung oder Aufhebung der Risikoadjustierung
 
@@ -232,6 +291,8 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 3. betriebliche Übungen,
 
+die mit dieser Verordnung nicht vereinbar sind, soweit rechtlich zulässig, angepasst werden.
+
 (2) Die Anpassung hat auf Grundlage einer für Dritte nachvollziehbaren fundierten juristischen Begutachtung der Rechtslage und unter Berücksichtigung der konkreten Erfolgsaussichten zu erfolgen.
 
 ### § 15 — Aufgaben des Vergütungskontrollausschusses
@@ -260,7 +321,13 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 
 (1) Unbeschadet der Offenlegungspflichten gemäß Artikel 450 der Verordnung (EU) Nr. 575/2013 haben bedeutende Institute gemäß § 1 Absatz 3c des Kreditwesengesetzes, unterteilt nach den jeweiligen Geschäftsbereichen des Instituts, folgende Informationen offenzulegen:
 
-1. eine Darstellung der Vergütungssysteme mit a)Erläuterungen dazu, wie die Anforderungen dieser Verordnung erfüllt werden, insbesondere die Anforderungen an die Ausgestaltung der Vergütungssysteme gemäß den §§ 4 bis 10,b)gegebenenfalls einer Darstellung vorhandener Unterschiede und Besonderheiten in der Ausgestaltung der Vergütungssysteme von einzelnen Mitarbeiterkategorien undc)gegebenenfalls einer Darstellung der wesentlichen Veränderungen in der Vergütungsstrategie einschließlich der Auswirkungen auf die jeweilige Zusammensetzung der variablen und fixen Vergütung, Erläuterungen dazu, wie die Anforderungen dieser Verordnung erfüllt werden, insbesondere die Anforderungen an die Ausgestaltung der Vergütungssysteme gemäß den §§ 4 bis 10, gegebenenfalls einer Darstellung vorhandener Unterschiede und Besonderheiten in der Ausgestaltung der Vergütungssysteme von einzelnen Mitarbeiterkategorien und gegebenenfalls einer Darstellung der wesentlichen Veränderungen in der Vergütungsstrategie einschließlich der Auswirkungen auf die jeweilige Zusammensetzung der variablen und fixen Vergütung,
+1. eine Darstellung der Vergütungssysteme mit
+
+a) Erläuterungen dazu, wie die Anforderungen dieser Verordnung erfüllt werden, insbesondere die Anforderungen an die Ausgestaltung der Vergütungssysteme gemäß den §§ 4 bis 10,
+
+b) gegebenenfalls einer Darstellung vorhandener Unterschiede und Besonderheiten in der Ausgestaltung der Vergütungssysteme von einzelnen Mitarbeiterkategorien und
+
+c) gegebenenfalls einer Darstellung der wesentlichen Veränderungen in der Vergütungsstrategie einschließlich der Auswirkungen auf die jeweilige Zusammensetzung der variablen und fixen Vergütung,
 
 2. bei Einrichtung eines Vergütungskontrollausschusses gemäß § 15 Angaben zu seiner Zusammensetzung und seinen Aufgaben sowie Erläuterungen dazu, wie die Anforderungen an die Zusammenarbeit mit diesem Vergütungskontrollausschuss erfüllt werden, sowie
 
@@ -331,6 +398,8 @@ Die Vergütungsstrategie und die Vergütungssysteme müssen auf die Erreichung d
 1. je nach Rechtsform des jeweiligen Instituts aus Aktien oder gleichwertigen Beteiligungen oder aus aktienbasierten oder gleichwertigen Instrumenten, die den Wert des Unternehmens nachhaltig widerspiegeln,
 
 2. falls verfügbar, aus Instrumenten im Sinne der Delegierten Verordnung (EU) Nr. 527/2014 der Kommission vom 12. März 2014 zur Ergänzung der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates durch technische Regulierungsstandards zur Bezeichnung der Klassen von Instrumenten, die die Bonität eines Instituts unter der Annahme der Unternehmensfortführung angemessen widerspiegeln und die für eine Verwendung zu Zwecken der variablen Vergütung geeignet sind (ABl. L 148 vom 20.5.2014, S. 21).
+
+Die in Satz 1 genannten Instrumente sind mit einer angemessenen Sperrfrist von in der Regel mindestens einem Jahr zu versehen, nach deren Ablauf frühestens über den jeweiligen Anteil der variablen Vergütung verfügt werden darf.
 
 (6) In den Fällen des § 18 Absatz 5 Satz 3 Nummer 1 und 2 hat das Institut auf Grundlage entsprechender Vereinbarungen mit den Risikoträgern und Risikoträgerinnen eine bereits ausgezahlte variable Vergütung zurückzufordern und Ansprüche auf die Auszahlung variabler Vergütung zum Erlöschen zu bringen. Dies gilt auf Basis einer periodengerechten Zuordnung des negativen Erfolgsbeitrags zu einem Bemessungszeitraum mindestens für einen Zeitraum, der mit der Auszahlung des nicht gemäß den Absätzen 1 und 2 zurückbehaltenen Anteils der variablen Vergütung beginnt und zwei Jahre nach Ablauf der Zurückbehaltungsfrist für den zuletzt gemäß Absatz 4 Satz 1 Nummer 1 erdienten Vergütungsbestandteil endet.
 

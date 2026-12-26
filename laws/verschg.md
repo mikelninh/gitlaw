@@ -6,7 +6,7 @@
 
 ---
 
-## Abschnitt I: Voraussetzungen der Todeserklärung.
+## Abschnitt I: Voraussetzungen der Todeserklärung. Lebens- und Todesvermutungen
 
 ### § 1
 
@@ -58,13 +58,13 @@ Liegen bei einem Verschollenen die Voraussetzungen sowohl des § 4 als auch der 
 
 (3) Läßt sich ein solcher Zeitpunkt nicht angeben, so ist als Zeitpunkt des Todes festzustellen:
 
-a)
+a) in den Fällen des § 3 das Ende des fünften Jahres oder, wenn der Verschollene das achtzigste Lebensjahr vollendet hätte, des dritten Jahres nach dem letzten Jahr, in dem der Verschollene den vorhandenen Nachrichten zufolge noch gelebt hat;
 
-b)
+b) in den Fällen des § 4 der Zeitpunkt, in dem der Verschollene vermißt worden ist;
 
-c)
+c) in den Fällen der §§ 5 und 6 der Zeitpunkt, in dem das Schiff untergegangen, das Luftfahrzeug zerstört oder das sonstige die Verschollenheit begründende Ereignis eingetreten oder - falls dies nicht feststellbar ist - der Verschollene zuerst vermißt worden ist;
 
-d)
+d) in den Fällen des § 7 der Beginn der Lebensgefahr.
 
 (4) Ist die Todeszeit nur dem Tage nach festgestellt, so gilt das Ende des Tages als Zeitpunkt des Todes.
 
@@ -82,9 +82,9 @@ Kann nicht bewiesen werden, daß von mehreren gestorbenen oder für tot erklärt
 
 (1) Für Todeserklärungen und Verfahren bei Feststellung der Todeszeit sind die deutschen Gerichte zuständig, wenn der Verschollene oder der Verstorbene in dem letzten Zeitpunkt, in dem er nach den vorhandenen Nachrichten noch gelebt hat,
 
-1.
+1. Deutscher war oder
 
-2.
+2. seinen gewöhnlichen Aufenthalt im Inland hatte.
 
 (2) Die deutschen Gerichte sind auch dann zuständig, wenn ein berechtigtes Interesse an einer Todeserklärung oder Feststellung der Todeszeit durch sie besteht.
 
@@ -132,11 +132,11 @@ Ist anzunehmen, daß mehrere Personen infolge desselben Ereignisses verschollen 
 
 (2) Den Antrag können stellen:
 
-a)
+a) der Staatsanwalt;
 
-b)
+b) der gesetzliche Vertreter des Verschollenen;
 
-c)
+c) der Ehegatte, der Lebenspartner, die Abkömmlinge und die Eltern des Verschollenen sowie jeder andere, der ein rechtliches Interesse an der Todeserklärung hat.
 
 (3) Der Inhaber der elterlichen Sorge, Vormund oder Pfleger kann den Antrag nur mit Genehmigung des Familiengerichts, der Betreuer nur mit Genehmigung des Betreuungsgerichts stellen.
 
@@ -156,11 +156,11 @@ Vor der Einleitung des Verfahrens hat der Antragsteller die zur Begründung des 
 
 (2) In das Aufgebot ist insbesondere aufzunehmen:
 
-a)
+a) die Bezeichnung des Antragstellers;
 
-b)
+b) die Aufforderung an den Verschollenen, sich bis zu einem bestimmten Zeitpunkt zu melden, widrigenfalls er für tot erklärt werden könne;
 
-c)
+c) die Aufforderung an alle, die Auskunft über den Verschollenen geben können, dem Gericht bis zu dem nach Buchstabe b bestimmten Zeitpunkt Anzeige zu machen.
 
 ### § 20
 
@@ -206,9 +206,9 @@ Der Beschluß, durch den die Todeserklärung abgelehnt wird, ist dem Antragstell
 
 (2) Die Beschwerde steht zu
 
-a)
+a) gegen den Beschluß, durch den der Verschollene für tot erklärt wird, dem Antragsteller und jedem, der an der Aufhebung der Todeserklärung oder an der Berichtigung des Zeitpunktes des Todes ein rechtliches Interesse hat;
 
-b)
+b) gegen den Beschluß, durch den die Todeserklärung abgelehnt wird, dem Antragsteller.
 
 ### § 27
 
@@ -358,12 +358,14 @@ Auf das Verfahren sind § 13 Abs. 1, §§ 14 bis 17, 22, 22a, 24 bis 38 entsprec
 
 ### (XXXX) §§ 55 bis 58 — (weggefallen)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet B Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel III Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 953)
 
-Abschnitt III
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
 
-9.
+9. Verschollenheitsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 401-6, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 3 des Gesetzes vom 25. Juli 1986 (BGBl. I S. 1142),
 
-a)
+... mit folgenden Maßgaben:
 
-b)
+a) Die Vorschriften dieser Gesetze sind auf Verfahren, die vor dem Wirksamwerden des Beitritts in dem in Artikel 3 des Vertrags genannten Gebiet bereits eingeleitet sind, nicht anzuwenden. Solche Verfahren sind auf der Grundlage des bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Rechts abzuschließen.
+
+b) Die Wirkung einer vor dem Wirksamwerden des Beitritts erfolgten Todeserklärung bestimmt sich nach dem bislang in dem in Artikel 3 des Vertrages genannten Gebiet geltenden Recht.

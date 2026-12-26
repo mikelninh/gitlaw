@@ -13,6 +13,8 @@
 
 2. dem Gesetz über die Entschädigung für die Bereitstellung von Grundstücken - Entschädigungsgesetz - vom 15. Juni 1984 (GBl. I S. 209)
 
+begründet wurden.
+
 (2) Dieses Gesetz gilt nicht für Ansprüche aus ehemals gegen die Deutsche Demokratische Republik gerichteten Schuldbuchforderungen, die einer staatlichen Verwaltung unterlagen und aus diesem Grunde bereits gelöscht wurden.
 
 ### § 2 — Schuldbuchforderungen mit besonderen Vermerken

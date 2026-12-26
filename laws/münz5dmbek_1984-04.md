@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze 150. Gründungstag des Deutschen Zollvereins)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze 150. Gründungstag des Deutschen Zollvereins)
 
 **Abkürzung:** Münz5DMBek 1984-04
 **Ausfertigungsdatum:** 1984-04-04
@@ -16,8 +15,26 @@ Deutschen Mark (Gedenkmünze 150. Gründungstag des Deutschen Zollvereins)
 
 (4) Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden glatten Randstab umgeben.
 
+(5) Die Bildseite zeigt eine Postkutsche, die eine geöffnete Zollschranke durchfährt. Die Umschrift lautet:
+
+"GRÜNDUNG DES DEUTSCHEN ZOLLVEREINS 1934".
+
+(6) Die Wertseite trägt einen Adler, die Jahreszahl 1984, das Münzzeichen "D" des Bayerischen Hauptmünzamtes und die Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND 5 DEUTSCHE MARK".
+
+(7) Die Jahreszahl ist - unterteilt in "19" und "84" - beiderseits der Wertziffer 5 angebracht. Das Münzzeichen befindet sich links unten neben der Wertziffer. Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"ZOLLVEREIN-DEUTSCHLAND * EWG-EUROPA".
+
 (8) Zwischen Ende und Anfang der Randschrift ist eine liegende Raute eingeprägt.
 
 (9) Der Entwurf der Münze stammt von Reinhart Heinsdorff, Friedberg-Ottmaring.
 
+(10) Dies wird namens der Bundesregierung bekanntgemacht. Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1984, 616

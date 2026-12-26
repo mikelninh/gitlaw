@@ -1,5 +1,4 @@
-# Verordnung über die Feststellung und Deckung des Arbeitskräftebedarfs
-nach dem Arbeitssicherstellungsgesetz
+# Verordnung über die Feststellung und Deckung des Arbeitskräftebedarfs nach dem Arbeitssicherstellungsgesetz
 
 **Abkürzung:** ArbSV
 **Ausfertigungsdatum:** 1989-05-30
@@ -18,6 +17,8 @@ Auf Grund des § 34 des Arbeitssicherstellungsgesetzes vom 9. Juli 1968 (BGBl. I
 1. den Ersatz- und Zusatzbedarf an Arbeitnehmern, für den im Falle des § 3 des Arbeitssicherstellungsgesetzes Maßnahmen nach § 2 Nr. 2 und 3 dieses Gesetzes möglich sind, festzustellen und bei der zuständigen Agentur für Arbeit anzumelden, soweit er durch innerbetriebliche Maßnahmen nicht ausgeglichen werden kann, und
 
 2. der zuständigen Agentur für Arbeit spätere Veränderungen des Bedarfs anzuzeigen.
+
+Sie wirken darauf hin, daß die in Satz 1 genannten Maßnahmen bei den öffentlichen Arbeitgebern ihres Zuständigkeitsbereichs für deren Behörden, Dienststellen, Betriebe und Einrichtungen durchgeführt werden.
 
 (2) Vor Eintritt der Voraussetzungen für die Sicherstellung von Arbeitsleistungen (§ 3 des Gesetzes) sollen die fachlich zuständigen Bundes- und Landesbehörden die Feststellung und Anmeldung des Arbeitskräftebedarfs nur empfehlen oder auf die Bedarfsfeststellung und -anmeldung hinwirken, wenn der Arbeitskräftebedarf nach Eintritt der Voraussetzungen des § 3 des Arbeitssicherstellungsgesetzes voraussichtlich nicht oder nicht rechtzeitig festgestellt und angemeldet werden kann und deswegen die Deckung des Arbeitskräftebedarfs gefährdet wird.
 
@@ -69,6 +70,8 @@ Für die Deckung des Arbeitskräftebedarfs sind, wenn und soweit dies ohne Nacht
 
 4. der Versorgung der Zivilbevölkerung mit lebensnotwendigen Gütern und Leistungen einschließlich ihrer gesundheitlichen Versorgung
 
+dienen.
+
 (4) Die Agentur für Arbeit hat vor seiner Entscheidung über die Verteilung der Arbeitskräfte den Arbeitskräfteausschuß bei der Agentur für Arbeit (§ 8) zu hören, es sei denn, die sofortige Entscheidung liegt im öffentlichen Interesse. Hat die Agentur für Arbeit ohne vorherige Anhörung des Arbeitskräfteausschusses entschieden, so ist der Ausschuß unverzüglich zu unterrichten.
 
 ### § 7 — Entscheidung der Agentur für Arbeit
@@ -89,6 +92,8 @@ Für die Deckung des Arbeitskräftebedarfs sind, wenn und soweit dies ohne Nacht
 
 3. der Arbeitnehmer- sowie der Arbeitgebergruppe im Verwaltungsausschuss der Agentur für Arbeit.
 
+Jedes Mitglied hat mindestens zwei persönlich benannte Stellvertreter oder Stellvertreterinnen.
+
 (3) Absatz 2 Satz 1 Nr. 1 gilt für die Agenturen für Arbeit Berlin, Bremen und Hamburg mit der Maßgabe, dass den Arbeitskräfteausschüssen dieser Agenturen für Arbeit als Mitglied eine Vertreterin oder ein Vertreter des Landes angehört, in dessen Gebiet die Agentur für Arbeit ihren Sitz hat.
 
 (4) Der Arbeitskräfteausschuss wird von der Geschäftsführung der Agentur für Arbeit nach Bedarf einberufen. Er muss einberufen werden, wenn es zwei Mitglieder des Arbeitskräfteausschusses verlangen. Die Sitzungen des Ausschusses leitet ein Mitglied der Geschäftsführung der Agentur für Arbeit.
@@ -100,6 +105,8 @@ Für die Deckung des Arbeitskräftebedarfs sind, wenn und soweit dies ohne Nacht
 2. Vertreter der fachlich zuständigen Bundes- und Landesbehörden, der Behörden der allgemeinen Verwaltung auf der Kreisstufe sowie der Gemeinden und Gemeindeverbände im Bezirk der Agentur für Arbeit, die im Arbeitskräfteausschuß nicht mit einem Mitglied vertreten sind, und
 
 3. sonstige Vertreter sachverständiger Stellen,
+
+wenn und soweit dies erforderlich ist oder es zwei Mitglieder des Arbeitskräfteausschusses verlangen. Die Behörden der allgemeinen Verwaltung auf der Kreisstufe nach Satz 1 Nr. 2 sind zu den Beratungen auch auf deren Verlangen hinzuzuziehen.
 
 ### § 9 — Arbeitskräfteausschüsse bei den durch den Vorstand der Bundesagentur für Arbeit beauftragten Stellen
 
@@ -113,12 +120,13 @@ Für die Deckung des Arbeitskräftebedarfs sind, wenn und soweit dies ohne Nacht
 
 3. der Arbeitnehmer- sowie der Arbeitgebergruppe, die im Bezirk der Dienststelle der Bundesagentur für Arbeit, die durch den Vorstand der Bundesagentur für Arbeit mit der Wahrnehmung der Aufgaben nach § 7 Absatz 2 Satz 3 beauftragt ist, Beratungsfunktionen wahrnehmen, die der Selbstverwaltung entsprechen.
 
+Jedes Mitglied hat mindestens zwei persönlich benannte Stellvertreter oder Stellvertreterinnen.
+
 (3) Der Arbeitskräfteausschuss wird vom Vorstand der Bundesagentur für Arbeit nach Bedarf einberufen. Er muss einberufen werden, wenn es zwei Mitglieder des Arbeitskräfteausschusses verlangen. Die Sitzungen des Ausschusses leitet die vom Vorsitzenden des Vorstands der Bundesagentur für Arbeit beauftragte Person.
 
 (4) § 8 Abs. 5 gilt entsprechend.
 
-### § 10 — Weitere Aufgaben der Arbeitskräfteausschüsse und
-der Bundesagentur für Arbeit
+### § 10 — Weitere Aufgaben der Arbeitskräfteausschüsse und der Bundesagentur für Arbeit
 
 (1) Der Arbeitskräfteausschuss bei der Agentur für Arbeit hat unbeschadet seiner Aufgabe nach § 6 Abs. 4 die Agentur für Arbeit bei den Planungen zur Sicherstellung von Arbeitsleistungen für Zwecke der Verteidigung einschließlich des Schutzes der Zivilbevölkerung zu beraten. Er hat insbesondere Maßnahmen zur Feststellung und Deckung des Arbeitskräftebedarfs vorzuschlagen und die Zusammenarbeit der Agentur für Arbeit mit Behörden, Betrieben und anderen beteiligten Stellen zu fördern.
 
@@ -130,6 +138,8 @@ der Bundesagentur für Arbeit
 
 3. der Deckung des Arbeitskräftebedarfs nach Eintritt der Voraussetzungen für die Sicherstellung von Arbeitsleistungen (§ 3 des Gesetzes)
 
+zu unterrichten.
+
 (3) Die Absätze 1 und 2 gelten für den Arbeitskräfteausschuss bei der nach § 7 Abs. 2 mit der Wahrnehmung der Aufgaben beauftragten Dienststelle und für die beauftragte Dienststelle entsprechend.
 
 ### § 11 — Entschädigung und Auslagenerstattung
@@ -139,6 +149,8 @@ Die Mitglieder der Arbeitskräfteausschüsse, ihre Stellvertreter und Personen, 
 1. Ersatz der ihnen entstandenen baren Auslagen, sofern sie keinen Anspruch auf Reisekostenvergütung nach den Vorschriften des Reisekostenrechts für Bundesbeamte oder nach entsprechenden landesrechtlichen Vorschriften haben, und
 
 2. eine Entschädigung für entgangenen Arbeitsverdienst oder Zeitverlust.
+
+Für die Entschädigung und Auslagenerstattung nach Satz 1 gelten die Vorschriften der Satzung der Bundesagentur für Arbeit über die Entschädigung und Auslagenerstattung für Organmitglieder und die vom Verwaltungsrat erlassenen Grundsätze für die Erstattung der baren Auslagen an die Mitglieder der Organe der Bundesagentur für Arbeit; dabei entsprechen die Arbeitskräfteausschüsse bei den Agenturen für Arbeit den Verwaltungsausschüssen der Agenturen für Arbeit und die Arbeitskräfteausschüsse bei den beauftragten Dienststellen den Verwaltungsausschüssen der beauftragten Dienststellen.
 
 ### § 12 — Inkrafttreten
 

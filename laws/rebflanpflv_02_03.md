@@ -3,6 +3,7 @@
 **Abkürzung:** RebflAnpflV 02/03
 **Ausfertigungsdatum:** 2000-11-09
 **Stand:** Zuletzt geändert durch Art. 4 V v. 7.11.2008 I 2166
+**Status:** Seit 2026-09-02 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

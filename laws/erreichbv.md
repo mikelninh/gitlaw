@@ -2,6 +2,7 @@
 
 **Abkürzung:** ErreichbV
 **Ausfertigungsdatum:** 2023-07-28
+**Stand:** Geändert durch Art. 11 Abs. 15 G v. 16.4.2026 I Nr. 107
 
 ---
 
@@ -37,6 +38,8 @@ Ein wichtiger Grund für einen Aufenthalt außerhalb des näheren Bereichs nach 
 
 3. im Todesfall eines oder einer Angehörigen nach § 16 Absatz 5 des Zehnten Buches Sozialgesetzbuch.
 
+Voraussetzung für die Anerkennung eines wichtigen Grundes nach Satz 1 ist, dass die Unterstützung erforderlich ist und die Eingliederung in Ausbildung oder Arbeit nicht wesentlich beeinträchtigt wird. Auf Aufforderung des Jobcenters haben die erwerbsfähigen Leistungsberechtigten die Erforderlichkeit der Unterstützungsleistung nachzuweisen.
+
 ### § 4 — Zustimmungsverfahren
 
 (1) Die erwerbsfähige leistungsberechtigte Person soll die Zustimmung der zuständigen Dienststelle des örtlich zuständigen Jobcenters zu einem Aufenthalt außerhalb des näheren Bereichs in der Regel spätestens fünf Werktage vor dem Verlassen des näheren Bereichs beantragen. Für Abwesenheiten, die sich nur auf Samstage, Sonntage oder Feiertage beziehen, ist keine Zustimmung erforderlich, wenn die erwerbsfähige leistungsberechtigte Person sicherstellt, dass sie die zugehenden Mitteilungen und Aufforderungen vor dem nächsten Werktag zur Kenntnis nehmen kann. § 6 dieser Verordnung sowie § 7b Absatz 2 Satz 3 des Zweiten Buches Sozialgesetzbuch bleiben unberührt.
@@ -67,15 +70,17 @@ Für Aufenthalte außerhalb des näheren Bereichs während der Ausübung einer E
 
 2. dem Jobcenter mitgeteilt hat, dass die Erwerbstätigkeit eine Abwesenheit erfordert.
 
+Für Aufenthalte außerhalb des näheren Bereichs aufgrund der Ausübung einer selbständigen Erwerbstätigkeit gilt Satz 1 mit der Maßgabe, dass die Abwesenheit zur Ausübung der Tätigkeit erforderlich sein muss. Die Mitteilung nach Satz 1 Nummer 2 soll vor dem erstmaligen Verlassen des näheren Bereichs aufgrund der Ausübung der Erwerbstätigkeit erfolgen. Dem Jobcenter ist zudem mitzuteilen, auf welchem Weg während der Abwesenheit eine Kontaktaufnahme möglich ist.
+
 ### § 7 — Zustimmung bei Aufenthalt außerhalb des näheren Bereichs ohne wichtigen Grund
 
 (1) Die nach § 7b Absatz 3 Satz 1 des Zweiten Buches Sozialgesetzbuch mögliche Zustimmung ist zu erteilen, wenn die Eingliederung in Ausbildung oder Arbeit durch den Aufenthalt außerhalb des näheren Bereichs nicht wesentlich beeinträchtigt wird. Eine wesentliche Beeinträchtigung liegt insbesondere vor, wenn ein konkretes Ausbildungs- oder Arbeitsangebot vorliegt, das nach Ablauf des Aufenthalts außerhalb des näheren Bereichs nicht mehr angenommen werden kann. Die nach § 7b Absatz 3 Satz 2 des Zweiten Buches Sozialgesetzbuch mögliche Dauer des Aufenthalts außerhalb des näheren Bereichs ohne wichtigen Grund soll drei Wochen je Kalenderjahr nicht überschreiten. Bei Vorliegen besonderer Umstände kann die Zustimmung auch zu einem länger als drei Wochen dauernden Aufenthalt außerhalb des näheren Bereichs erteilt werden.
 
-(2) Erwerbsfähigen Leistungsberechtigten, die Bürgergeld ergänzend zu Einkommen aus einer sozialversicherungspflichtigen Beschäftigung beziehen, ist die Zustimmung zu einem Aufenthalt außerhalb des näheren Bereichs ohne wichtigen Grund für die Dauer ihres arbeitsvertraglichen Urlaubsanspruchs zu erteilen.
+(2) Erwerbsfähigen Leistungsberechtigten, die Grundsicherungsgeld ergänzend zu Einkommen aus einer sozialversicherungspflichtigen Beschäftigung beziehen, ist die Zustimmung zu einem Aufenthalt außerhalb des näheren Bereichs ohne wichtigen Grund für die Dauer ihres arbeitsvertraglichen Urlaubsanspruchs zu erteilen.
 
-### § 8 — Erreichbarkeit von Personen, die Arbeitslosengeld und Bürgergeld beziehen
+### § 8 — Erreichbarkeit von Personen, die Arbeitslosengeld und Grundsicherungsgeld beziehen
 
-Sofern die Agentur für Arbeit bei einer Person, die Anspruch auf Arbeitslosengeld oder Teilarbeitslosengeld hat, den Aufenthalt außerhalb des zeit- und ortsnahen Bereichs nach § 3 der Erreichbarkeits-Anordnung vom 23. Oktober 1997 (ANBA S. 1685; 1998 S. 1100), die zuletzt durch die Anordnung vom 26. September 2008 (ANBA Nr. 12 S. 5) geändert worden ist, anerkannt hat, so gilt für diese Person auch für den Bezug von Bürgergeld die Zustimmung für die Abwesenheit außerhalb des näheren Bereich als erteilt.
+Sofern die Agentur für Arbeit bei einer Person, die Anspruch auf Arbeitslosengeld oder Teilarbeitslosengeld hat, den Aufenthalt außerhalb des zeit- und ortsnahen Bereichs nach § 3 der Erreichbarkeits-Anordnung vom 23. Oktober 1997 (ANBA S. 1685; 1998 S. 1100), die zuletzt durch die Anordnung vom 26. September 2008 (ANBA Nr. 12 S. 5) geändert worden ist, anerkannt hat, so gilt für diese Person auch für den Bezug von Grundsicherungsgeld die Zustimmung für die Abwesenheit außerhalb des näheren Bereich als erteilt.
 
 ### § 9 — Inkrafttreten
 

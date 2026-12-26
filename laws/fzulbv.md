@@ -2,7 +2,8 @@
 
 **Abkürzung:** FZulBV
 **Ausfertigungsdatum:** 2020-01-30
-**Stand:** Die V ist gem. Bek. v. 19.8.2020 I 1954 am 1.8.2020 in Kraft getreten
+**Stand:** Zuletzt geändert durch Art. 1 V v. 12.4.2024 I Nr. 122
+**Hinweis:** Die V ist gem. Bek. v. 19.8.2020 I 1954 am 1.8.2020 in Kraft getreten
 
 ---
 
@@ -30,7 +31,15 @@ Diese Verordnung regelt das Bescheinigungsverfahren nach § 6 des Gesetzes.
 
 (3) Der Antrag muss enthalten:
 
-1. Angaben zu den Forschungs- und Entwicklungsvorhaben, für die eine Bescheinigung begehrt wird; insbesondere a)eine aussagekräftige, nachvollziehbare inhaltliche Beschreibung des Forschungs- und Entwicklungsvorhabens,b)die Angabe, ob es sich um eigenbetriebliche Forschung, Auftragsforschung oder ein Kooperationsvorhaben handelt,c)den zeitlichen, personellen und den finanziellen Umfang des Forschungs- und Entwicklungsvorhabens,d)sofern im Antrag nach § 5 des Gesetzes auch förderfähige Aufwendungen im Sinne des § 3 Absatz 3a des Gesetzes geltend gemacht werden: eine Auflistung der im Forschungs- und Entwicklungsvorhaben ausschließlich eigenbetrieblich genutzten abnutzbaren beweglichen Wirtschaftsgüter des Anlagevermögens, soweit die Wirtschaftsgüter nach dem 27. März 2024 angeschafft oder hergestellt wurden, jeweils verbunden mit einer Begründung, weshalb das betreffende Wirtschaftsgut für die Durchführung des begünstigten Forschungs- und Entwicklungsvorhabens erforderlich ist, sowie mit der Angabe, im Rahmen welcher Abschnitte des Arbeitsplans des jeweiligen Forschungs- und Entwicklungsvorhabens das betreffende Wirtschaftsgut benötigt wird. eine aussagekräftige, nachvollziehbare inhaltliche Beschreibung des Forschungs- und Entwicklungsvorhabens, die Angabe, ob es sich um eigenbetriebliche Forschung, Auftragsforschung oder ein Kooperationsvorhaben handelt, den zeitlichen, personellen und den finanziellen Umfang des Forschungs- und Entwicklungsvorhabens, sofern im Antrag nach § 5 des Gesetzes auch förderfähige Aufwendungen im Sinne des § 3 Absatz 3a des Gesetzes geltend gemacht werden: eine Auflistung der im Forschungs- und Entwicklungsvorhaben ausschließlich eigenbetrieblich genutzten abnutzbaren beweglichen Wirtschaftsgüter des Anlagevermögens, soweit die Wirtschaftsgüter nach dem 27. März 2024 angeschafft oder hergestellt wurden, jeweils verbunden mit einer Begründung, weshalb das betreffende Wirtschaftsgut für die Durchführung des begünstigten Forschungs- und Entwicklungsvorhabens erforderlich ist, sowie mit der Angabe, im Rahmen welcher Abschnitte des Arbeitsplans des jeweiligen Forschungs- und Entwicklungsvorhabens das betreffende Wirtschaftsgut benötigt wird.
+1. Angaben zu den Forschungs- und Entwicklungsvorhaben, für die eine Bescheinigung begehrt wird; insbesondere
+
+a) eine aussagekräftige, nachvollziehbare inhaltliche Beschreibung des Forschungs- und Entwicklungsvorhabens,
+
+b) die Angabe, ob es sich um eigenbetriebliche Forschung, Auftragsforschung oder ein Kooperationsvorhaben handelt,
+
+c) den zeitlichen, personellen und den finanziellen Umfang des Forschungs- und Entwicklungsvorhabens,
+
+d) sofern im Antrag nach § 5 des Gesetzes auch förderfähige Aufwendungen im Sinne des § 3 Absatz 3a des Gesetzes geltend gemacht werden: eine Auflistung der im Forschungs- und Entwicklungsvorhaben ausschließlich eigenbetrieblich genutzten abnutzbaren beweglichen Wirtschaftsgüter des Anlagevermögens, soweit die Wirtschaftsgüter nach dem 27. März 2024 angeschafft oder hergestellt wurden, jeweils verbunden mit einer Begründung, weshalb das betreffende Wirtschaftsgut für die Durchführung des begünstigten Forschungs- und Entwicklungsvorhabens erforderlich ist, sowie mit der Angabe, im Rahmen welcher Abschnitte des Arbeitsplans des jeweiligen Forschungs- und Entwicklungsvorhabens das betreffende Wirtschaftsgut benötigt wird.
 
 2. den Namen (gegebenenfalls inklusive Rechtsformzusatz), die Anschrift, die Kontaktdaten (Telefonnummer, E-Mail-Adresse, Ansprechperson des Antragstellers);
 
@@ -83,6 +92,8 @@ Diese Verordnung regelt das Bescheinigungsverfahren nach § 6 des Gesetzes.
 5. die Gesamtaufwendungen für Forschung und Entwicklung, unterteilt nach Personal- und Sachaufwendungen sowie internen und externen Aufwendungen, jeweils für die letzten drei abgeschlossenen Wirtschaftsjahre (gegebenenfalls vorläufiger Wert oder Schätzung),
 
 6. die Eigenschaft eines verbundenen Unternehmens.
+
+Bei verbundenen Unternehmen sollen die Angaben zu 2. bis 5. grundsätzlich für den gesamten Unternehmensverbund gemacht werden. Ersatzweise können Angaben für das jeweils rechtlich selbstständige Unternehmen gemacht werden, das den Antrag stellt. In diesem Fall sind zusätzlich Angaben zur Zahl der Beschäftigten und zum Umsatz im letzten abgeschlossenen Wirtschaftsjahr für den Unternehmensverbund zu machen (gegebenenfalls vorläufige Werte oder Schätzungen). Die verpflichtenden Angaben nach Satz 1 Nummer 3 bis 5 werden bis zu einer Antragstellung im Jahr 2025 für die letzten drei abgeschlossenen Wirtschaftsjahre erhoben. Für Anträge nach dem Jahr 2025 sind diese Angaben für das letzte abgeschlossene Wirtschaftsjahr zu erheben.
 
 (3) Nach näherer Bestimmung der zuständigen Stelle (§ 2) stellt die Bescheinigungsstelle für statistische Zwecke oder zu Zwecken der Evaluierung und Erfolgskontrolle weitere Erhebungen bei den Antragstellern ohne Auskunftspflicht an und teilt die Angaben der zuständigen Stelle und, auf Weisung der zuständigen Stelle, den für die Evaluierung beziehungsweise für die Durchführung der in § 7 Absatz 3 genannten Erhebungen zuständigen Stellen mit.
 

@@ -1,5 +1,4 @@
-# Verordnung über die Festsetzung von Naturschutzgebieten und einem
-Landschaftsschutzgebiet von zentraler Bedeutung als Naturpark "Drömling"
+# Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung als Naturpark "Drömling"
 
 **Abkürzung:** NatPDrömlV
 **Ausfertigungsdatum:** 1990-09-12
@@ -26,9 +25,17 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 2. Im Norden: Die Straße von Böckwitz Richtung Jahrstedt bis 250 m hinter dem Ortsausgang Böckwitz, dann ein in Richtung Südost verlaufender Feldweg, der nach 1.250 m nach Osten abbiegt und bis Jahrstedt führt. Von Jahrstedt aus die Straße zum Ortsteil Germenau. Germenau 500 m die Straße in Richtung Süden, dann ein in Richtung Osten im Abstand von 500 m zur Straße Germau-Kunrau verlaufender Weg über Kunrau bis zur Bahnlinie Oebisfelde-Salzwedel. Weiter der südlich der Bahnlinie verlaufende Weg bis zur Landstraße Neuferchau - Röwitz und diese bis Röwitz. Von hier der 2.500 m Richtung Osten verlaufende und dann nach Nordosten abbiegende Weg nach Wenze. In Wenze die Hauptstraße nach Klötze bis zur nach rechts abbiegenden Landstraße nach Quarnebeck und diese bis Quarnebeck. Von hier der Weg in Richtung Eigentum, nach 2.000 m der von diesem in Richtung Süden abzweigende Weg nach Jeggau.
 
-3. Im Osten: Ab Jeggau die Landstraße nach Trippigleben, von dort der nach SSD führende Weg nach Peckfitz, der nach 2.100 m auf die Landstraße Köckte-Peckfitz trifft, weiter diese bis Peckfitz. Von dort die Straße über die Kolonie Himmelreich nach Mieste, die westlich des Ortes die Bahnlinie Gardelegen-Oebisfelde überquert und dann auf die F 188 trifft. Weiter die F 188 bis Wernitz, dort ab Bahnübergang die nach Süden abbiegende Landstraße nach Sachau. Nach 800 m der von dieser nach links abbiegende Weg in Richtung Solpke bis zur Bahnlinie (Oebisfelde-Gardelegen), diese bis zur Straße Solpke-Sachau und weiter diese bis Sachau. Von Sachau über 1.500 m der in Richtung Kolonie Breiteiche II führende Weg, dann der über das Einzelgehöft Jerchel (südöstlich Kämeritz) verlaufende Weg bis Jeseritz. Ab Jeseritz die Straße nach Berenbrock bis 300 m hinter Elsebeck. Ab hier die in Richtung Südwest führende Asphaltstraße, die nach 1.300 m auf den Bauerngraben trifft. Weiter das östliche Ufer des Bauerngrabens bis zur Landstraße Lössewitz-Calvörde.
+3. Im Osten: Ab Jeggau die Landstraße nach Trippigleben, von dort der nach SSD führende Weg nach Peckfitz, der nach 2.100 m auf die Landstraße Köckte-Peckfitz trifft, weiter diese bis Peckfitz. Von dort die Straße über die Kolonie Himmelreich nach Mieste, die westlich des Ortes die Bahnlinie Gardelegen-Oebisfelde überquert und dann auf die F 188 trifft. Weiter die F 188 bis Wernitz, dort ab Bahnübergang die nach Süden abbiegende Landstraße nach Sachau. Nach 800 m der von dieser nach links abbiegende Weg in Richtung Solpke bis zur Bahnlinie (Oebisfelde-Gardelegen), diese bis zur Straße Solpke-Sachau und weiter diese bis Sachau.
 
-4. Im Süden: Die Landstraße Lössewitz-Calvörde bis 200 m hinter der Ohre-Brücke, dann der parallel zur Ohre in Richtung Nordwesten verlaufende Weg. Weiter der nach 2.300 m von diesem abbiegende Weg zur Velsdorfer-Kanalbrücke. Dann der südlich des Mittellandkanals verlaufende Fanggraben Richtung West bis zur Kanalbrücke Piplockenburg. Von dort 1.500 m der Weg in Richtung Etingen bis zur Waldkante, weiter der nördlich des Waldes in westlicher Richtung verlaufende Weg, der nach 1.400 m auf die Straße nach Etingen stößt. Danach diese Straße bis zur Bahnlinie Magdeburg-Oebisfelde und weiter die genannte Bahnlinie bis zum diese überquerenden Niendorfer Weg, der in nordwestlicher Richtung nach 250 m in die F 188 einmündet. Die F 188 bis nach Niendorf. Ab Niendorf der die Bahnlinie Oebisfelde-Stendal überquerende, nach 2.700 m nach Nordost abbiegende 300 m in dieser Richtung verlaufende und dann nach Nordwesten über die Landstraße Bruchhorst-Wassensdorf (am TP 57,9) bis zur Bahnlinie Oebisfelde-Salzwedel führende Weg. Die genannte Bahnlinie Richtung Oebisfelde bis zu einem nach 1.100 m die Bahnlinie überquerendem Weg. Weiter Richtung Westen bis zum Wolmirshorster Weg (TP 58,0) der bis Breitenrode führt. Ab Breitenrode die nach Grafenhorst führende Straße bis zur Landesgrenze.
+Von Sachau über 1.500 m der in Richtung Kolonie Breiteiche II führende Weg, dann der über das Einzelgehöft Jerchel (südöstlich Kämeritz) verlaufende Weg bis Jeseritz. Ab Jeseritz die Straße nach Berenbrock bis 300 m hinter Elsebeck. Ab hier die in Richtung Südwest führende Asphaltstraße, die nach 1.300 m auf den Bauerngraben trifft. Weiter das östliche Ufer des Bauerngrabens bis zur Landstraße Lössewitz-Calvörde.
+
+4. Im Süden: Die Landstraße Lössewitz-Calvörde bis 200 m hinter der Ohre-Brücke, dann der parallel zur Ohre in Richtung Nordwesten verlaufende Weg. Weiter der nach 2.300 m von diesem abbiegende Weg zur Velsdorfer-Kanalbrücke. Dann der südlich des Mittellandkanals verlaufende Fanggraben Richtung West bis zur Kanalbrücke Piplockenburg. Von dort 1.500 m der Weg in Richtung Etingen bis zur Waldkante, weiter der nördlich des Waldes in westlicher Richtung verlaufende Weg, der nach 1.400 m auf die Straße nach Etingen stößt.
+
+Danach diese Straße bis zur Bahnlinie Magdeburg-Oebisfelde und weiter die genannte Bahnlinie bis zum diese überquerenden Niendorfer Weg, der in nordwestlicher Richtung nach 250 m in die F 188 einmündet. Die F 188 bis nach Niendorf.
+
+Ab Niendorf der die Bahnlinie Oebisfelde-Stendal überquerende, nach 2.700 m nach Nordost abbiegende 300 m in dieser Richtung verlaufende und dann nach Nordwesten über die Landstraße Bruchhorst-Wassensdorf (am TP 57,9) bis zur Bahnlinie Oebisfelde-Salzwedel führende Weg.
+
+Die genannte Bahnlinie Richtung Oebisfelde bis zu einem nach 1.100 m die Bahnlinie überquerendem Weg. Weiter Richtung Westen bis zum Wolmirshorster Weg (TP 58,0) der bis Breitenrode führt. Ab Breitenrode die nach Grafenhorst führende Straße bis zur Landesgrenze.
 
 (3) Die Grenze des Naturparkes verläuft, wenn nicht anders beschrieben, in der Mitte der Straßen und Wege sowie auf den äußeren, dem Naturpark abgewandten Grabenrändern.
 
@@ -58,23 +65,104 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 ### § 4 — Schutzzonen
 
-(2) Als
+(1) Das Gebiet des Naturparkes wird in 3 Schutzzonen gegliedert:
 
-1. Totalreservat "Breitenroder-Oebisfelder Drömling". Die Grenze bildet:a)Im Westen und Norden die Landesgrenze zu Niedersachsen vom nördlichen Dammfuß des Mittellandkanals bis zum Grenzknick. b)Im Osten eine Linie vom Grenzknick ca. 30 m nach Süden zum Nordufer des Ohreentlasters und dieses bis zum Mittellandkanal. c)Im Süden der nördliche Dammfuß des Mittellandkanals bis zur Landesgrenze zu Niedersachsen. Im Westen und Norden die Landesgrenze zu Niedersachsen vom nördlichen Dammfuß des Mittellandkanals bis zum Grenzknick. Im Osten eine Linie vom Grenzknick ca. 30 m nach Süden zum Nordufer des Ohreentlasters und dieses bis zum Mittellandkanal. Im Süden der nördliche Dammfuß des Mittellandkanals bis zur Landesgrenze zu Niedersachsen.
+| Die Schutzzone I | (Kernzone) |
+| --- | --- |
+| Die Schutzzone II | (Entwicklungszone) |
+| Die Schutzzone III | (Erholungszone) |
 
-2. Totalreservat "Böckwitz-Jahrstedter Drömling". Die Grenze bildet:a)Im Westen die Landesgrenze zu Niedersachsen vom Grenzknick 2.850 m nach Nordwest. b)Im Norden ein noch erkennbarer Weg, der 1.100 m südlich der Schwarzen Brücke auf die Ohre trifft, von dort das westliche Ohreufer bis 20 m südlich des TP 57,2.Nach Überqueren der Ohre bildet ein Graben in nordöstlicher Richtung, der auf den Weg zur Schwarzen Brücke trifft, die Nordgrenze. c)Im Osten das östliche Ufer des östlich des Weges gelegenen Grabens bis zur Bahnlinie Oebisfelde-Salzwedel. Weiterhin der westliche Bahndammfuß bis zur Ohre. d)Im Süden das linke Ohreufer flußaufwärts bis zum Verteilerbauwerk Buchhorst. Nach Überqueren der Ohre das westliche Ufer des Ohreentlasters bis 30 m südlich des Grenzknicks und dann eine gerade Linie nach Norden zum Grenzknick. Im Westen die Landesgrenze zu Niedersachsen vom Grenzknick 2.850 m nach Nordwest. Im Norden ein noch erkennbarer Weg, der 1.100 m südlich der Schwarzen Brücke auf die Ohre trifft, von dort das westliche Ohreufer bis 20 m südlich des TP 57,2. Nach Überqueren der Ohre bildet ein Graben in nordöstlicher Richtung, der auf den Weg zur Schwarzen Brücke trifft, die Nordgrenze. Im Osten das östliche Ufer des östlich des Weges gelegenen Grabens bis zur Bahnlinie Oebisfelde-Salzwedel. Weiterhin der westliche Bahndammfuß bis zur Ohre. Im Süden das linke Ohreufer flußaufwärts bis zum Verteilerbauwerk Buchhorst. Nach Überqueren der Ohre das westliche Ufer des Ohreentlasters bis 30 m südlich des Grenzknicks und dann eine gerade Linie nach Norden zum Grenzknick.
+(2) Als Schutzzone I (Kernzone) werden nachfolgende Naturschutzgebiete von zentraler Bedeutung ohne jegliche Nutzung (Totalreservat) ausgeschieden:
 
-(3) Als
+1. Totalreservat "Breitenroder-Oebisfelder Drömling".
 
-1. Naturschutzgebiet "Nördlicher Drömling". Die Grenze bildet:a)Im Westen von der Einmündung des Ohreentlasters in den Mittellandkanal die Ostgrenze des unter Punkt (2) 1. beschriebenen Totalreservats "Breitenroder-Oebisfelder Drömling". Weiter die Süd-, Ost- und Nordgrenze des unter Punkt (2) 2. beschriebenen Totalreservats "Böckwitz-Jahrstedter Drömling". Dann die Landesgrenze zu Niedersachsen nach Norden bis 3.650 m nördlich des Grenzknicks. b)Im Norden der Weg 1.100 m nach Norden bis zum Verbindungsweg Böckwitz-Schwarze Brücke und dieser bis zur Schwarzen Brücke, dann der Weg 700 m nach Ost-Südost bis zur Wegegabelung, weiter der Weg nach Nordosten bis auf den von Germenau kommenden Weg, dieser nach Norden bis zum Steimker Graben. Das Westufer des Steimker Grabens bildet die Grenze bis zur Bahnlinie. Östlich des Bahndamms verläuft sie weiter 1.150 m nach Norden, von wo sie dem Weg in Richtung Südost bis Belfort folgt. Das Grundstück Belfort wird in seinen umfriedeten Grenzen ausgenommen. Im weiteren bildet der Weg von Belfort in östlicher Richtung bis zum Kunrauer Vorflutgraben 200 m nach Südost bis Höhe Bauerndamm (Mareitsdamm) und Richtung Nordost entlang des Bauerndamms (Mareitsdamm) bis zum Plattenweg, welcher als Grenze Richtung Südost bis zur Rowitz-Buchhorster Straßenabbiegung nach Norden verläuft. c)Im Osten der anschließende Weg nach Süden bis zum Flötgraben, das östliche Flötgrabenufer bis zu den Schleusen an der Einmündung des Wilhelmkanal, das Ostufer des Wilhelmkanals bis zum Zufluß des Kalten Moorgrabens. d)Im Süden das Südufer des Kalten Moorgrabens bis zum trigonometrischen Punkt 56,3, das Südufer des Verbindungsgrabens zum Schöpfwerk Buchhorst bis zur Straße Röwitz-Buchhorst, diese bis zur Ohre, das Südufer der Ohre bis zur Bahnlinie Oebisfelde-Salzwedel, der Fuß des westlichen Bahndamms bis zum trigonometrischen Punkt 57,9, die Straße Richtung Wolmirshorst bis zum südlichen Dammfuß des Mittellandkanals, dieser bis zur Grenze. Im Westen von der Einmündung des Ohreentlasters in den Mittellandkanal die Ostgrenze des unter Punkt (2) 1. beschriebenen Totalreservats "Breitenroder-Oebisfelder Drömling". Weiter die Süd-, Ost- und Nordgrenze des unter Punkt (2) 2. beschriebenen Totalreservats "Böckwitz-Jahrstedter Drömling". Dann die Landesgrenze zu Niedersachsen nach Norden bis 3.650 m nördlich des Grenzknicks. Im Norden der Weg 1.100 m nach Norden bis zum Verbindungsweg Böckwitz-Schwarze Brücke und dieser bis zur Schwarzen Brücke, dann der Weg 700 m nach Ost-Südost bis zur Wegegabelung, weiter der Weg nach Nordosten bis auf den von Germenau kommenden Weg, dieser nach Norden bis zum Steimker Graben. Das Westufer des Steimker Grabens bildet die Grenze bis zur Bahnlinie. Östlich des Bahndamms verläuft sie weiter 1.150 m nach Norden, von wo sie dem Weg in Richtung Südost bis Belfort folgt. Das Grundstück Belfort wird in seinen umfriedeten Grenzen ausgenommen. Im weiteren bildet der Weg von Belfort in östlicher Richtung bis zum Kunrauer Vorflutgraben 200 m nach Südost bis Höhe Bauerndamm (Mareitsdamm) und Richtung Nordost entlang des Bauerndamms (Mareitsdamm) bis zum Plattenweg, welcher als Grenze Richtung Südost bis zur Rowitz-Buchhorster Straßenabbiegung nach Norden verläuft. Im Osten der anschließende Weg nach Süden bis zum Flötgraben, das östliche Flötgrabenufer bis zu den Schleusen an der Einmündung des Wilhelmkanal, das Ostufer des Wilhelmkanals bis zum Zufluß des Kalten Moorgrabens. Im Süden das Südufer des Kalten Moorgrabens bis zum trigonometrischen Punkt 56,3, das Südufer des Verbindungsgrabens zum Schöpfwerk Buchhorst bis zur Straße Röwitz-Buchhorst, diese bis zur Ohre, das Südufer der Ohre bis zur Bahnlinie Oebisfelde-Salzwedel, der Fuß des westlichen Bahndamms bis zum trigonometrischen Punkt 57,9, die Straße Richtung Wolmirshorst bis zum südlichen Dammfuß des Mittellandkanals, dieser bis zur Grenze.
+Die Grenze bildet:
 
-2. Naturschutzgebiet "Südlicher Drömling" Die Grenze bildet:a)Im Westen der Mannhauser Damm ab TP 55,8 (Brücke Allerkanal), nach Norden die weiterführende Straße über Breiteiche I und Breiteiche II in Richtung Mieste bis zur Sichauer Beeke. b)Im Norden die Sichauer Beeke 400 m nach Südost bis zum Weg, der nach Nordost auf den Wernitzer Wiesenweg trifft, dieser nach Süden bis zum Hauptflutgraben, dieser bis zur Werbnitz-Sachauer-Straße, der Straße nach Sachau folgend bis 200 m nach der Rechtskurve, von dort der Graben nach Nordosten bis zum Melkstandweg, dieser bis zum Melkstand, dann 10 m südwestlich der Graben bis zum Wallgraben (Solpker Wiesengraben). c)Im Osten der Wallgraben (Solpker Wiesengraben) und in dessen direkter Verlängerung der Sachauer Grenzgraben bis auf Höhe des Beginns des Sachauer Moorgrabens, folgt dann dem Verbindungsgraben nach Süd-Südost bis zum Moorgraben und dem Moorgraben bis zur Sichauer Beeke, der Sichauer Beeke bis zum Jeseritzer Weg, folgt diesem Richtung Osten 1.500 m bis zum Melkstand, dann einem Weg 1.000 m nach Südosten und bis zum Bauerngraben.Der Bauerngraben bildet dann die Grenze bis zur Asphaltstraße. Die Grenze wird auf der Asphaltstraße bis 200 m südlich der Spohnstiegbrücke fortgesetzt. d)Im Süden der Weg südlich der Ohre auf einer Länge von 3.100 m, danach der Graben 600 m nach Norden bis zur Ohre und das südliche Ohreufer 50 m nach Westen sowie der Graben südlich des Allerkanals bis zum Mannhauser Damm. Im Westen der Mannhauser Damm ab TP 55,8 (Brücke Allerkanal), nach Norden die weiterführende Straße über Breiteiche I und Breiteiche II in Richtung Mieste bis zur Sichauer Beeke. Im Norden die Sichauer Beeke 400 m nach Südost bis zum Weg, der nach Nordost auf den Wernitzer Wiesenweg trifft, dieser nach Süden bis zum Hauptflutgraben, dieser bis zur Werbnitz-Sachauer-Straße, der Straße nach Sachau folgend bis 200 m nach der Rechtskurve, von dort der Graben nach Nordosten bis zum Melkstandweg, dieser bis zum Melkstand, dann 10 m südwestlich der Graben bis zum Wallgraben (Solpker Wiesengraben). Im Osten der Wallgraben (Solpker Wiesengraben) und in dessen direkter Verlängerung der Sachauer Grenzgraben bis auf Höhe des Beginns des Sachauer Moorgrabens, folgt dann dem Verbindungsgraben nach Süd-Südost bis zum Moorgraben und dem Moorgraben bis zur Sichauer Beeke, der Sichauer Beeke bis zum Jeseritzer Weg, folgt diesem Richtung Osten 1.500 m bis zum Melkstand, dann einem Weg 1.000 m nach Südosten und bis zum Bauerngraben. Der Bauerngraben bildet dann die Grenze bis zur Asphaltstraße. Die Grenze wird auf der Asphaltstraße bis 200 m südlich der Spohnstiegbrücke fortgesetzt. Im Süden der Weg südlich der Ohre auf einer Länge von 3.100 m, danach der Graben 600 m nach Norden bis zur Ohre und das südliche Ohreufer 50 m nach Westen sowie der Graben südlich des Allerkanals bis zum Mannhauser Damm.
+a) Im Westen und Norden die Landesgrenze zu Niedersachsen vom nördlichen Dammfuß des Mittellandkanals bis zum Grenzknick.
 
-3. Naturschutzgebiet "Jeggauer Moor" Die Grenze bildet:a)Im Norden das Nordufer des Flötgrabens ab 1. durchgehendem Dammgraben (420 m östlich der Straße Trippigleben-Quarnebeck) bis zum TP 61,8 und das Nordufer des Grabens in südöstlicher Richtung bis vor den Melkstand. b)Im Osten ab Melkstand (den Melkstand ausnehmend) der Weg nach Süden bis zu seiner Gabelung. c)Im Süden anschließend der nach West führende Weg bis zum Flötgraben und dieser 20 m nach Süden, dann der nach Westen führende Graben. d)Im Westen der von der Nordgrenze (Flötgraben) bis zur Südgrenze durchgehende 1. Dammgraben. Im Norden das Nordufer des Flötgrabens ab 1. durchgehendem Dammgraben (420 m östlich der Straße Trippigleben-Quarnebeck) bis zum TP 61,8 und das Nordufer des Grabens in südöstlicher Richtung bis vor den Melkstand. Im Osten ab Melkstand (den Melkstand ausnehmend) der Weg nach Süden bis zu seiner Gabelung. Im Süden anschließend der nach West führende Weg bis zum Flötgraben und dieser 20 m nach Süden, dann der nach Westen führende Graben. Im Westen der von der Nordgrenze (Flötgraben) bis zur Südgrenze durchgehende 1. Dammgraben.
+b) Im Osten eine Linie vom Grenzknick ca. 30 m nach Süden zum Nordufer des Ohreentlasters und dieses bis zum Mittellandkanal.
 
-4. Naturschutzgebiet "Bekassinenwiese" Die Grenze bildet:a)Im Westen der am Dammfuß des Mittellandkanals beginnende Weg, der östlich einer etwa 3 m über Geländeoberfläche anstehenden Aufspülung 550 m Richtung Nord zum TP 56,2 am Südufer der Ohre führt. b)Im Norden das Südufer der Ohre von TP 56,2 875 m Richtung Südost bis zum Graben, der die Gemarkungsgrenze zwischen Lockstedt und Rätzlingen bildet. c)Im Osten der Graben vom südlichen Ohreufer entlang der Gemarkungsgrenze Lockstedt-Rätzlingen nach Süden bis zum Dammfuß des Mittellandkanals. d)Im Süden der nördliche Dammfuß des Mittellandkanals von der Gemarkungsgrenze Lockstedt-Rätzlingen 770 m nach Nordwesten bis zur ca. 3 m über Gelände anstehenden Aufspülung. Im Westen der am Dammfuß des Mittellandkanals beginnende Weg, der östlich einer etwa 3 m über Geländeoberfläche anstehenden Aufspülung 550 m Richtung Nord zum TP 56,2 am Südufer der Ohre führt. Im Norden das Südufer der Ohre von TP 56,2 875 m Richtung Südost bis zum Graben, der die Gemarkungsgrenze zwischen Lockstedt und Rätzlingen bildet. Im Osten der Graben vom südlichen Ohreufer entlang der Gemarkungsgrenze Lockstedt-Rätzlingen nach Süden bis zum Dammfuß des Mittellandkanals. Im Süden der nördliche Dammfuß des Mittellandkanals von der Gemarkungsgrenze Lockstedt-Rätzlingen 770 m nach Nordwesten bis zur ca. 3 m über Gelände anstehenden Aufspülung.
+c) Im Süden der nördliche Dammfuß des Mittellandkanals bis zur Landesgrenze zu Niedersachsen.
 
-5. Naturschutzgebiet "Stauberg" Die Grenze bildet:a)Im Süden der 2. Weg von Stauanlage bis Grenzweg zwischen den Gemarkungen Wassensdorf und Breitenrode. b)Im Westen dieser Grenzweg vom 2. Weg 470 m nach Norden bis zu einem Graben. c)Im Norden dieser Graben 340 m nach Osten und Verlängerung an der Ackergrenze entlang um 110 m bis zum Ende des Ödlandes (Moor). d)Im Osten die Ackergrenze 190 m nach Südwest, dann 140 m nach West bis zum Graben, dann der östliche Grabenrand 290 m nach Süden bis zur Stauanlage. Das Gebiet liegt 2 km nördlich Wassensdorf und umfaßt in der Gemarkung Wassensdorf in der Flur 7 die Flurstücke 43, 44 und 46. Im Süden der 2. Weg von Stauanlage bis Grenzweg zwischen den Gemarkungen Wassensdorf und Breitenrode. Im Westen dieser Grenzweg vom 2. Weg 470 m nach Norden bis zu einem Graben. Im Norden dieser Graben 340 m nach Osten und Verlängerung an der Ackergrenze entlang um 110 m bis zum Ende des Ödlandes (Moor). Im Osten die Ackergrenze 190 m nach Südwest, dann 140 m nach West bis zum Graben, dann der östliche Grabenrand 290 m nach Süden bis zur Stauanlage. Das Gebiet liegt 2 km nördlich Wassensdorf und umfaßt in der Gemarkung Wassensdorf in der Flur 7 die Flurstücke 43, 44 und 46.
+2. Totalreservat "Böckwitz-Jahrstedter Drömling".
+
+Die Grenze bildet:
+
+a) Im Westen die Landesgrenze zu Niedersachsen vom Grenzknick 2.850 m nach Nordwest.
+
+b) Im Norden ein noch erkennbarer Weg, der 1.100 m südlich der Schwarzen Brücke auf die Ohre trifft, von dort das westliche Ohreufer bis 20 m südlich des TP 57,2.
+
+Nach Überqueren der Ohre bildet ein Graben in nordöstlicher Richtung, der auf den Weg zur Schwarzen Brücke trifft, die Nordgrenze.
+
+c) Im Osten das östliche Ufer des östlich des Weges gelegenen Grabens bis zur Bahnlinie Oebisfelde-Salzwedel. Weiterhin der westliche Bahndammfuß bis zur Ohre.
+
+d) Im Süden das linke Ohreufer flußaufwärts bis zum Verteilerbauwerk Buchhorst. Nach Überqueren der Ohre das westliche Ufer des Ohreentlasters bis 30 m südlich des Grenzknicks und dann eine gerade Linie nach Norden zum Grenzknick.
+
+(3) Als Schutzzone II (Entwicklungs- und Pflegezone) werden nachfolgende Naturschutzgebiete von zentraler Bedeutung ausgewiesen:
+
+1. Naturschutzgebiet "Nördlicher Drömling".
+
+Die Grenze bildet:
+
+a) Im Westen von der Einmündung des Ohreentlasters in den Mittellandkanal die Ostgrenze des unter Punkt (2) 1. beschriebenen Totalreservats "Breitenroder-Oebisfelder Drömling". Weiter die Süd-, Ost- und Nordgrenze des unter Punkt (2) 2. beschriebenen Totalreservats "Böckwitz-Jahrstedter Drömling". Dann die Landesgrenze zu Niedersachsen nach Norden bis 3.650 m nördlich des Grenzknicks.
+
+b) Im Norden der Weg 1.100 m nach Norden bis zum Verbindungsweg Böckwitz-Schwarze Brücke und dieser bis zur Schwarzen Brücke, dann der Weg 700 m nach Ost-Südost bis zur Wegegabelung, weiter der Weg nach Nordosten bis auf den von Germenau kommenden Weg, dieser nach Norden bis zum Steimker Graben. Das Westufer des Steimker Grabens bildet die Grenze bis zur Bahnlinie. Östlich des Bahndamms verläuft sie weiter 1.150 m nach Norden, von wo sie dem Weg in Richtung Südost bis Belfort folgt. Das Grundstück Belfort wird in seinen umfriedeten Grenzen ausgenommen. Im weiteren bildet der Weg von Belfort in östlicher Richtung bis zum Kunrauer Vorflutgraben 200 m nach Südost bis Höhe Bauerndamm (Mareitsdamm) und Richtung Nordost entlang des Bauerndamms (Mareitsdamm) bis zum Plattenweg, welcher als Grenze Richtung Südost bis zur Rowitz-Buchhorster Straßenabbiegung nach Norden verläuft.
+
+c) Im Osten der anschließende Weg nach Süden bis zum Flötgraben, das östliche Flötgrabenufer bis zu den Schleusen an der Einmündung des Wilhelmkanal, das Ostufer des Wilhelmkanals bis zum Zufluß des Kalten Moorgrabens.
+
+d) Im Süden das Südufer des Kalten Moorgrabens bis zum trigonometrischen Punkt 56,3, das Südufer des Verbindungsgrabens zum Schöpfwerk Buchhorst bis zur Straße Röwitz-Buchhorst, diese bis zur Ohre, das Südufer der Ohre bis zur Bahnlinie Oebisfelde-Salzwedel, der Fuß des westlichen Bahndamms bis zum trigonometrischen Punkt 57,9, die Straße Richtung Wolmirshorst bis zum südlichen Dammfuß des Mittellandkanals, dieser bis zur Grenze.
+
+2. Naturschutzgebiet "Südlicher Drömling"
+
+Die Grenze bildet:
+
+a) Im Westen der Mannhauser Damm ab TP 55,8 (Brücke Allerkanal), nach Norden die weiterführende Straße über Breiteiche I und Breiteiche II in Richtung Mieste bis zur Sichauer Beeke.
+
+b) Im Norden die Sichauer Beeke 400 m nach Südost bis zum Weg, der nach Nordost auf den Wernitzer Wiesenweg trifft, dieser nach Süden bis zum Hauptflutgraben, dieser bis zur Werbnitz-Sachauer-Straße, der Straße nach Sachau folgend bis 200 m nach der Rechtskurve, von dort der Graben nach Nordosten bis zum Melkstandweg, dieser bis zum Melkstand, dann 10 m südwestlich der Graben bis zum Wallgraben (Solpker Wiesengraben).
+
+c) Im Osten der Wallgraben (Solpker Wiesengraben) und in dessen direkter Verlängerung der Sachauer Grenzgraben bis auf Höhe des Beginns des Sachauer Moorgrabens, folgt dann dem Verbindungsgraben nach Süd-Südost bis zum Moorgraben und dem Moorgraben bis zur Sichauer Beeke, der Sichauer Beeke bis zum Jeseritzer Weg, folgt diesem Richtung Osten 1.500 m bis zum Melkstand, dann einem Weg 1.000 m nach Südosten und bis zum Bauerngraben.
+
+Der Bauerngraben bildet dann die Grenze bis zur Asphaltstraße. Die Grenze wird auf der Asphaltstraße bis 200 m südlich der Spohnstiegbrücke fortgesetzt.
+
+d) Im Süden der Weg südlich der Ohre auf einer Länge von 3.100 m, danach der Graben 600 m nach Norden bis zur Ohre und das südliche Ohreufer 50 m nach Westen sowie der Graben südlich des Allerkanals bis zum Mannhauser Damm.
+
+3. Naturschutzgebiet "Jeggauer Moor"
+
+Die Grenze bildet:
+
+a) Im Norden das Nordufer des Flötgrabens ab 1. durchgehendem Dammgraben (420 m östlich der Straße Trippigleben-Quarnebeck) bis zum TP 61,8 und das Nordufer des Grabens in südöstlicher Richtung bis vor den Melkstand.
+
+b) Im Osten ab Melkstand (den Melkstand ausnehmend) der Weg nach Süden bis zu seiner Gabelung.
+
+c) Im Süden anschließend der nach West führende Weg bis zum Flötgraben und dieser 20 m nach Süden, dann der nach Westen führende Graben.
+
+d) Im Westen der von der Nordgrenze (Flötgraben) bis zur Südgrenze durchgehende 1. Dammgraben.
+
+4. Naturschutzgebiet "Bekassinenwiese"
+
+Die Grenze bildet:
+
+a) Im Westen der am Dammfuß des Mittellandkanals beginnende Weg, der östlich einer etwa 3 m über Geländeoberfläche anstehenden Aufspülung 550 m Richtung Nord zum TP 56,2 am Südufer der Ohre führt.
+
+b) Im Norden das Südufer der Ohre von TP 56,2 875 m Richtung Südost bis zum Graben, der die Gemarkungsgrenze zwischen Lockstedt und Rätzlingen bildet.
+
+c) Im Osten der Graben vom südlichen Ohreufer entlang der Gemarkungsgrenze Lockstedt-Rätzlingen nach Süden bis zum Dammfuß des Mittellandkanals.
+
+d) Im Süden der nördliche Dammfuß des Mittellandkanals von der Gemarkungsgrenze Lockstedt-Rätzlingen 770 m nach Nordwesten bis zur ca. 3 m über Gelände anstehenden Aufspülung.
+
+5. Naturschutzgebiet "Stauberg"
+
+Die Grenze bildet:
+
+a) Im Süden der 2. Weg von Stauanlage bis Grenzweg zwischen den Gemarkungen Wassensdorf und Breitenrode.
+
+b) Im Westen dieser Grenzweg vom 2. Weg 470 m nach Norden bis zu einem Graben.
+
+c) Im Norden dieser Graben 340 m nach Osten und Verlängerung an der Ackergrenze entlang um 110 m bis zum Ende des Ödlandes (Moor).
+
+d) Im Osten die Ackergrenze 190 m nach Südwest, dann 140 m nach West bis zum Graben, dann der östliche Grabenrand 290 m nach Süden bis zur Stauanlage. Das Gebiet liegt 2 km nördlich Wassensdorf und umfaßt in der Gemarkung Wassensdorf in der Flur 7 die Flurstücke 43, 44 und 46.
+
+(4) Die Schutzzone III (Erholungszone) wird als Landschaftsschutzgebiet von zentraler Bedeutung ausgewiesen. Sie umfaßt alle übrigen Flächen des Naturparks in seiner äußeren Umgrenzung außer den Flächen der Schutzzonen I und II.
 
 (5) Die Grenzen der Schutzzonen sind in den in § 2 Abs. 4 genannten Karten eingetragen.
 
@@ -104,7 +192,9 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 11. Wissenschaftliche Arbeiten im Naturpark an Naturschutzobjekten sind nur in Abstimmung und mit Genehmigung der Nationalparkverwaltung durchzuführen.
 
-(3) Spezielle Gebote für
+(2) Spezielle Gebote für Schutzzone I: In der Schutzzone I des Naturparkes ist die ungestörte natürliche Entwicklung der Lebensgemeinschaften und ihrer Pflanzen- und Tierarten zu sichern. Jegliche Nutzung natürlicher Ressourcen sowie Pflegeeingriffe sind ausgeschlossen. Es sind alle Möglichkeiten zu nutzen, um eine möglichst schnelle Überführung in einen weitgehend unbeeinflußten Naturzustand zu erreichen. Deshalb sind vorhandene bauliche Anlagen in dieser Zone zu entfernen.
+
+(3) Spezielle Gebote für Schutzzone II:
 
 1. In der Schutzzone II ist die gezielte Biotoppflege auf der Grundlage abgestimmter Behandlungsrichtlinien in Zusammenarbeit mit Naturparkverwaltung, Nutzern, Eigentümern und Verbänden zu organisieren.
 
@@ -116,7 +206,7 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 5. Die durch den Anglerverband bewirtschaftete Gewässerfläche in Schutzzone II ist nicht zu erweitern und möglichst in einen nutzungsfreien Zustand zu überführen.
 
-(4) Spezielle Gebote für
+(4) Spezielle Gebote für Schutzzone III: In der Schutzzone III sind alle Maßnahmen geboten, die einer Abwendung negativer Auswirkungen aller Art auf die Zonen I und II und dem landschaftsverträglichen Bildungstourismus dienen. Dazu gehören:
 
 1. Die Einrichtung touristensteuernder Objekte (z.B. Naturlehrpfade, Ruheplätze, Aussichtspunkte, Angelplätze, Reitstützpunkte, Informationstafeln) und die Wegemarkierung und -beschilderung.
 
@@ -128,7 +218,7 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 ### § 6 — Verbote
 
-(1) Allgemeingültige Verbote:
+(1) Allgemeingültige Verbote: Im Naturpark ist es verboten:
 
 1. Bodenbestandteile abzubauen, die Bodengestalt zu verändern, Mineralien und sonstige Bodenschätze zu suchen, zu gewinnen oder sich anzueignen.
 
@@ -152,13 +242,13 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 11. Grünland in Ackerland umzubrechen.
 
-(2) Spezielle Verbote in
+(2) Spezielle Verbote in Schutzzone I:
 
 1. Das Betreten ist grundsätzlich verboten. Ausnahmen können nur in Abstimmung mit der Naturparkverwaltung gewährt werden.
 
 2. Jede Nutzung, Beeinflussung oder Veränderung ist verboten.
 
-(3) Spezielle Verbote in
+(3) Spezielle Verbote in Schutzzone II: In Schutzzone II ist es grundsätzlich verboten:
 
 1. Hoch- und Tiefbauten aller Art durchzuführen.
 
@@ -176,7 +266,7 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 8. Organisierte Veranstaltungen aller Art (Führung, Wanderungen), ausgenommen Veranstaltungen unter der Leitung oder mit Genehmigung der Naturparkverwaltung, durchzuführen.
 
-(4) Spezielle Verbote in
+(4) Spezielle Verbote in Schutzzone III sind:
 
 1. Das Angeln in Gebieten, die im Rahmen des Fischotterartenschutzprogramms ausgewiesen werden.
 
@@ -206,7 +296,11 @@ Mit der Festsetzung als Naturpark "Drömling" wird bezweckt:
 
 (1) Von den Verboten des § 6 kann auf Antrag im Einzelfall Befreiung gewährt werden, wenn
 
-1. die Durchführung der Vorschrifta)zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Naturparkes (§ 3) zu vereinbaren ist oder b)zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Naturparkes (§ 3) zu vereinbaren ist oder zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
+1. die Durchführung der Vorschrift
+
+a) zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Naturparkes (§ 3) zu vereinbaren ist oder
+
+b) zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
 
 2. überwiegende Gründe des Gemeinwohls die Befreiung erfordern.
 
@@ -236,9 +330,28 @@ Diese Verordnung tritt mit Wirkung vom 1. Oktober 1990 in Kraft.
 
 ### Schlußformel
 
+Der Ministerrat der Deutschen Demokratischen Republik
+
 ### Anlage
 
-### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und
-Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg)
+(Inhalt: nicht darstellbare Karte, Fundstelle: GBl. 1990, Sonderdruck Nr. 1478)
+
+### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg) (BGBl. II 1990, 885, 1239)
+
+Artikel 3 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend. ...
 
 1. bis 29. ...
+
+Zu Kapitel XII (Geschäftsbereich des Bundesministers für Umwelt, Naturschutz und Reaktorsicherheit)
+
+30. a) bis l) ...
+
+m) Verordnung über die Festsetzung von Naturschutzgebieten und einem Landschaftsschutzgebiet von zentraler Bedeutung als Naturpark "Drömling" vom 12. September 1990 (Sonderdruck Nr. 1478 des Gesetzblattes)
+
+n) ...
+
+mit folgender Maßgabe:
+
+Die Verordnungen gelten mit der Maßgabe, daß sie auf den Neubau, den Ausbau und die Unterhaltung von Bundesverkehrswegen keine Anwendung finden. Bei der Durchführung der genannten Maßnahmen ist der Schutzzweck der Verordnungen zu berücksichtigen.
+
+...

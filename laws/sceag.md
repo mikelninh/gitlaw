@@ -8,6 +8,67 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Anwendungsbereich |
+| § 2 | Kontrolle der Gründung |
+| § 3 | Eintragung |
+| § 4 | Zulassung investierender Mitglieder |
+| Abschnitt 2 |  |
+| Gründung einer Europäischen Genossenschaft durch Verschmelzung |  |
+| § 5 | Bekanntmachung |
+| § 6 | Verschmelzungsprüfer |
+| § 7 | Verbesserung des Umtauschverhältnisses |
+| § 8 | Ausschlagung durch einzelne Mitglieder |
+| § 9 | Gläubigerschutz bei Verschmelzung |
+| Abschnitt 3 |  |
+| Sitz und Sitzverlegung |  |
+| § 10 | Auseinanderfallen von Sitzstaat und Hauptverwaltung |
+| § 11 | Gläubigerschutz bei Sitzverlegung; Negativerklärung |
+| Abschnitt 4 |  |
+| Aufbau der Europäischen Genossenschaft |  |
+|  | Unterabschnitt 1 |
+|  | Dualistisches System |
+| § 12 | Bestellung der Mitglieder des Leitungsorgans |
+| § 13 | Wahrnehmung der Geschäftsleitung durch Mitglieder des Aufsichtsorgans |
+| § 14 | Zahl der Mitglieder des Leitungsorgans |
+| § 15 | Zahl der Mitglieder und Zusammensetzung des Aufsichtsorgans |
+| § 16 | Informationsverlangen einzelner Mitglieder des Aufsichtsorgans |
+|  | Unterabschnitt 2 |
+|  | Monistisches System |
+| § 17 | Anmeldung und Eintragung |
+| § 18 | Aufgaben und Rechte des Verwaltungsrats |
+| § 19 | Zahl der Mitglieder und Zusammensetzung des Verwaltungsrats |
+| § 20 | Abberufung der Mitglieder des Verwaltungsrats |
+| § 21 | Sorgfaltspflicht und Verantwortlichkeit der Verwaltungsratsmitglieder |
+| § 22 | Geschäftsführende Direktoren |
+| § 23 | Vertretung |
+| § 24 | (weggefallen) |
+| § 25 | Angaben auf Geschäftsbriefen |
+| § 26 | Anmeldung von Änderungen |
+| § 27 | Aufstellung, Prüfung und Feststellung des Jahresabschlusses |
+|  | Unterabschnitt 3 |
+|  | Generalversammlung |
+| § 28 | Einberufung durch Prüfungsverband |
+| § 29 | Mehrstimmrechte |
+| § 30 | Stimmrechte investierender Mitglieder |
+| § 31 | Sektor- und Sektionsversammlungen |
+| Abschnitt 5 |  |
+| Jahresabschluss und Lagebericht |  |
+| § 32 | Aufstellung des Jahresabschlusses und Lageberichts |
+| § 33 | Offenlegung |
+| § 34 | Prüfung |
+| Abschnitt 6 |  |
+| Zuständigkeits-, Straf- und Bußgeldvorschriften |  |
+| § 35 | Zuständigkeiten |
+| § 36 | Straf- und Bußgeldvorschriften |
+| Abschnitt 7 |  |
+| Schlussbestimmungen |  |
+| § 37 | Übergangsvorschrift zum Bilanzrechtsmodernisierungsgesetz |
+| § 38 | Übergangsvorschrift zum Gesetz zur Umsetzung der Aktionärsrechterichtlinie |
+| § 39 | Übergangsvorschrift zum Abschlussprüfungsreformgesetz |
+
 ## Abschnitt 1: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich
@@ -26,8 +87,7 @@ Die Europäische Genossenschaft wird entsprechend den für Aktiengesellschaften 
 
 Die Satzung der Europäischen Genossenschaft kann bestimmen, dass Personen, die für die Nutzung oder Produktion der Güter und die Nutzung oder Erbringung der Dienste der Europäischen Genossenschaft nicht in Frage kommen, als investierende Mitglieder zugelassen werden können.
 
-## Abschnitt 2: Gründung einer Europäischen Genossenschaft durch 
-Verschmelzung
+## Abschnitt 2: Gründung einer Europäischen Genossenschaft durch Verschmelzung
 
 ### § 5 — Bekanntmachung
 
@@ -56,6 +116,8 @@ Die Prüfung des Verschmelzungsplans und die Erstellung des schriftlichen Berich
 1. erscheint und gegen den Verschmelzungsbeschluss Widerspruch zu Protokoll erklärt oder
 
 2. nicht erscheint, sofern es zu der Versammlung zu Unrecht nicht zugelassen worden ist oder die Versammlung nicht ordnungsgemäß einberufen oder der Gegenstand der Beschlussfassung nicht ordnungsgemäß bekannt gemacht worden ist.
+
+Hat eine Vertreterversammlung die Verschmelzung beschlossen, ist jedes Mitglied zur Ausschlagung berechtigt; für die Vertreter gilt Satz 1.
 
 (3) Die Ausschlagung ist gegenüber der Europäischen Genossenschaft in Textform binnen zwei Monaten nach dem Tag zu erklären, an dem die Verschmelzung im Sitzstaat der Europäischen Genossenschaft nach den dort geltenden Vorschriften eingetragen und bekannt gemacht worden ist. Die Ausschlagung kann nicht unter einer Bedingung oder einer Zeitbestimmung erklärt werden. Sie wird in dem Zeitpunkt wirksam, in dem die Ausschlagungserklärung der Europäischen Genossenschaft zugeht.
 
@@ -263,6 +325,8 @@ Für die Eintragung der Europäischen Genossenschaft und für die in Artikel 7 A
 
 3. Mitglieder des vertretungsberechtigten Organs
 
+einer Genossenschaft betreffen, gelten sie bei der Europäischen Genossenschaft mit dualistischem System in den Fällen der Nummern 1 und 3 für die Mitglieder des Leitungsorgans und in den Fällen der Nummer 2 für die Mitglieder des Aufsichtsorgans. Bei der Europäischen Genossenschaft mit monistischem System gelten sie in den Fällen des Satzes 2 Nr. 1 und 3 für die geschäftsführenden Direktoren und in den Fällen des Satzes 2 Nr. 2 für die Mitglieder des Verwaltungsrats. § 153 des Genossenschaftsgesetzes gilt bei Anwendung der Strafvorschriften des § 151a des Genossenschaftsgesetzes sowie der Bußgeldvorschriften des § 152 Absatz 1a des Genossenschaftsgesetzes entsprechend.
+
 (2) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
 1. als Vorstandsmitglied entgegen § 9 Satz 2,
@@ -270,6 +334,8 @@ Für die Eintragung der Europäischen Genossenschaft und für die in Artikel 7 A
 2. als Mitglied des Leitungsorgans einer Europäischen Genossenschaft mit dualistischem System oder als geschäftsführender Direktor einer Europäischen Genossenschaft mit monistischem System entgegen § 11 Abs. 3 Nr. 1 oder
 
 3. als geschäftsführender Direktor einer Europäischen Genossenschaft mit monistischem System entgegen § 17 Abs. 2 Satz 1, auch in Verbindung mit § 26 Satz 2,
+
+eine Versicherung nicht richtig abgibt.
 
 ## Abschnitt 7: Schlussbestimmungen
 

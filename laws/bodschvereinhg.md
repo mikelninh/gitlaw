@@ -1,5 +1,4 @@
-# Gesetz zur Vereinheitlichung der Rechtsverhältnisse
-bei Bodenschätzen
+# Gesetz zur Vereinheitlichung der Rechtsverhältnisse bei Bodenschätzen
 
 **Abkürzung:** BodSchVereinhG
 **Ausfertigungsdatum:** 1996-04-15

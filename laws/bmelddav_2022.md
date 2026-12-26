@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMeldDAV 2022
 **Ausfertigungsdatum:** 2021-07-27
-**Stand:** Zuletzt geändert durch Art. 3 V v. 22.1.2025 I Nr. 23
+**Stand:** Zuletzt geändert durch Art. 13 G v. 3.7.2026 I Nr. 199
 
 ---
 
@@ -42,13 +42,34 @@ Auf Grund des § 56 Absatz 1 Nummer 3 des Bundesmeldegesetzes vom 3. Mai 2013 (B
 
 (4) Das Datenaustauschformat OSCI-XMeld, das Übermittlungsprotokoll OSCI-Transport und der DSMeld sind beim Bundesarchiv, Potsdamer Straße 1, 56075 Koblenz, archivmäßig gesichert niedergelegt und der Öffentlichkeit zugänglich. Sie können beim Informationstechnikzentrum Bund (ITZBund), Bernkasteler Straße 8, 53175 Bonn, bezogen werden.
 
-(5) Änderungen des Datenaustauschformats OSCI-XMeld, des Übermittlungsprotokolls OSCI-Transport sowie des DSMeld werden vom Bundesministerium des Innern, für Bau und Heimat im Bundesanzeiger bekannt gemacht. In der Bekanntmachung sind das Herausgabedatum und der Beginn der Anwendung anzugeben.
+(5) Änderungen des Datenaustauschformats OSCI-XMeld, des Übermittlungsprotokolls OSCI-Transport sowie des DSMeld werden vom Bundesministerium des Innern im Bundesanzeiger bekannt gemacht. In der Bekanntmachung sind das Herausgabedatum und der Beginn der Anwendung anzugeben.
 
 (6) Die in dieser Verordnung hinter den zu übermittelnden Meldedaten angegebenen Zahlen bezeichnen die zugehörigen Blattnummern des DSMeld – Datenblatt.
 
 ### § 4 — Auswahldaten für die Personensuche
 
 (1) Für automatisierte Abrufe von Meldedaten in der Personensuche nach § 34a Absatz 2 Satz 1 des Bundesmeldegesetzes sind von der abrufenden Stelle die folgenden Auswahldaten nach § 38 Absatz 1 des Bundesmeldegesetzes zu verwenden:
+
+| 1. | hinsichtlich des Namens |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | a) | Familienname und mindestens ein Vorname | 0101a und 0301 bis 0303, |  |
+|  | b) | früherer Name und mindestens ein Vorname | 0201a, 0203a und 0301 bis 0303, |  |
+|  | c) | Ordensname oder | 0501, |  |
+|  | d) | Künstlername | 0502, |  |
+| 2. | sowie zusätzlich zu den Angaben nach Nummer 1 |  |  |  |
+|  | a) | eine Anschrift, bestehend aus: |  |  |
+|  |  | aa) | dem Gemeindeschlüssel | 1201, |
+|  |  | bb) | der Postleitzahl und | 1202, |
+|  |  | cc) | der Straße sowie | 1205, |
+|  |  | dd) | der Hausnummer, sofern vorhanden, | 1206, 1208, 1209, |
+|  | oder |  |  |  |
+|  | b) | ein Wohnort bestehend aus dem Gemeindeschlüssel und mindestens eines der folgenden Daten: | 1201, |  |
+|  |  | aa) | Straße | 1205, |
+|  |  | bb) | Geburtsdatum | 0601, |
+|  |  | cc) | Geburtsort sowie bei Geburt im Ausland auch den Staat | 0602, 0603, |
+|  |  | dd) | Geschlecht | 0701, |
+|  |  | ee) | Sterbedatum | 1901, |
+|  |  | ff) | Sterbeort sowie bei Versterben im Ausland auch den Staat | 1904, 1905. |
 
 Als zusätzliches Auswahldatum darf unter den Voraussetzungen des § 38 Absatz 1 Satz 2 des Bundesmeldegesetzes die AZR-Nummer (Datenblatt 1712) verwendet werden. Die Verwendung einer Vielzahl der in Satz 1 Nummer 2 Buchstabe a und b und Satz 2 aufgeführten Auswahldaten ist zulässig.
 
@@ -68,6 +89,45 @@ Als zusätzliches Auswahldatum darf unter den Voraussetzungen des § 38 Absatz 1
 
 (1) Bei einem Abruf von Meldedaten in der Personensuche nach § 34a Absatz 2 des Bundesmeldegesetzes stellen die durch die Länder zur Sicherstellung des automatisierten Abrufs von Meldedaten bestimmten Stellen oder die Meldebehörden folgende angeforderte Daten der aufgrund der nach § 4 mitgeteilten Auswahldaten eindeutig festgestellten Person für den Abruf bereit:
 
+| 1. | Familienname | 0101a bis 0105a, |  |
+| --- | --- | --- | --- |
+| 2. | frühere Namen | 0201a bis 0206, |  |
+| 3. | Vornamen unter Kennzeichnung des gebräuchlichen Vornamens | 0301 bis 0305, |  |
+| 4. | Doktorgrad | 0401, |  |
+| 5. | Ordensname, Künstlername | 0501, 0502, |  |
+| 6. | Geburtsdatum und Geburtsort sowie bei Geburt im Ausland auch den Staat | 0601 bis 0606, |  |
+| 7. | Geschlecht | 0701, |  |
+| 8. | derzeitige Staatsangehörigkeiten | 1001 bis 1004, |  |
+| 9. | derzeitige und frühere Anschriften, gekennzeichnet nach Haupt- und Nebenwohnung, bei Zuzug aus dem Ausland den Staat, bei Wegzug in das Ausland die Zuzugsanschrift im Ausland und den Staat | 1200 bis 1213a, 1223, 1232, 1233, |  |
+| 10. | Einzugsdatum, Auszugsdatum, Datum des letzten Wegzugs aus einer Wohnung im Inland sowie Datum des letzten Zuzugs aus dem Ausland | 1301 bis 1314, |  |
+| 11. | zum gesetzlichen Vertreter | 0001, |  |
+|  | a) | Familienname | 0902a, |
+|  | b) | Vornamen | 0904, |
+|  | c) | Doktorgrad | 0905, |
+|  | d) | Anschrift | 0907a, 1200 bis 1212, |
+|  | e) | Geburtsdatum | 0906, |
+|  | f) | Geschlecht | 0917, |
+|  | g) | Sterbedatum | 0915, |
+|  | h) | Datum der Beendigung der gesetzlichen Vertretung | 0916, |
+| 12. | Familienstand, bei Verheirateten oder Lebenspartnern zusätzlich Datum, Ort und Staat der Eheschließung oder der Begründung der Lebenspartnerschaft sowie bei Eheschließung oder Begründung der Lebenspartnerschaft im Ausland auch den Staat | 1401 bis 1409, |  |
+| 13. | zum Ehegatten oder Lebenspartner |  |  |
+|  | a) | Familienname | 1501a, 1517a, |
+|  | b) | Vornamen | 1503, 1519, |
+|  | c) | Geburtsname | 1502b, 1518b, |
+|  | d) | Doktorgrad | 1504, 1520, |
+|  | e) | Geburtsdatum | 1505, 1521, |
+|  | f) | Geschlecht | 1506, 1522, |
+|  | g) | derzeitige Anschriften und Wegzugsanschrift | 1200 bis 1213a, 1508, 1524, |
+|  | h) | Sterbedatum | 1516, 1532, |
+| 14. | zu minderjährigen Kindern |  |  |
+|  | a) | Familienname | 1601a, |
+|  | b) | Vornamen | 1603, |
+|  | c) | Geburtsdatum | 1604, |
+|  | d) | Geschlecht | 1604a, |
+|  | e) | Anschrift im Inland | 1200 bis 1212, |
+|  | f) | Sterbedatum | 1605, |
+| 15. | Sterbedatum und Sterbeort sowie bei Versterben im Ausland auch den Staat | 1901 bis 1905. |  |
+
 Die konkret abzurufenden Daten aus Satz 1 Nummer 1 bis 15 werden durch die abrufende Stelle bestimmt. Zusätzlich zu den durch die abrufende Stelle konkret angeforderten Daten nach Satz 1 werden die folgenden Daten und Hinweise übermittelt:
 
 1. zu den jeweils übermittelten Anschriften die im Melderegister nach § 52 des Bundesmeldegesetzes eingerichteten bedingten Sperrvermerke (DSMeld Datenblatt 1801a),
@@ -84,11 +144,27 @@ Die konkret abzurufenden Daten aus Satz 1 Nummer 1 bis 15 werden durch die abruf
 
 (2) Den in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden dürfen über die in Absatz 1 Satz 1 und 3 genannten Daten und Hinweise hinaus die folgenden Daten übermittelt werden:
 
+| 1. | Ausstellungsbehörde, Ausstellungsdatum, Gültigkeitsdauer, Seriennummer des Personalausweises, des vorläufigen Personalausweises, des Ersatz-Personalausweises oder des anerkannten Passes oder Passersatzpapieres | 1700 bis 1709, |
+| --- | --- | --- |
+| 2. | Tatsachen nach § 3 Absatz 2 Nummer 4 des Bundesmeldegesetzes zu den Pass- und Ausweisdaten | 2301, 2302, |
+| 3. | Daten für waffen- und sprengstoffrechtliche Verfahren nach § 3 Absatz 2 Nummer 7 und 8 des Bundesmeldegesetzes | 2601 bis 2604, 2801, 2802, |
+| 4. | Daten zum Wohnungsgeber nach § 3 Absatz 2 Nummer 10 des Bundesmeldegesetzes | 3001, 3002. |
+
 Der in § 31 Absatz 7 des Geldwäschegesetzes genannten Zentralstelle für Finanztransaktionsuntersuchungen dürfen über die in Absatz 1 Satz 1 und 3 genannten Daten und Hinweise hinaus die Daten nach Satz 1 Nummer 1, 2 und 4 übermittelt werden. Die konkret abzurufenden Daten aus Satz 1 Nummer 1 bis 4 werden durch die abrufende Stelle bestimmt.
 
 ### § 6 — Trefferliste für die Personensuche
 
 (1) Werden bei einem Datenabruf in der Personensuche nach § 34a Absatz 2 des Bundesmeldegesetzes Datensätze unterschiedlicher Personen gefunden, wird von den durch die Länder zur Sicherstellung des automatisierten Abrufs von Meldedaten bestimmten Stellen oder den Meldebehörden eine Trefferliste übermittelt. In der Trefferliste sind die folgenden Daten der gefundenen Personen zu übermitteln:
+
+| 1. | Familienname | 0101a bis 0105a, |
+| --- | --- | --- |
+| 2. | frühere Namen | 0201a, 0203a, |
+| 3. | Vornamen | 0301, 0303, |
+| 4. | Geburtsdatum | 0601, |
+| 5. | derzeitige Anschrift der Hauptwohnung oder alleinigen Wohnung | 1201 bis 1209, 1213a, |
+| 6. | Identifikationsmerkmal nach § 39 Absatz 2 des Bundesmeldegesetzes nach den technischen Vorgaben in Nummer 5 der Anlage. |  |
+
+Zusätzlich zu den Daten nach Satz 2 sind in der Trefferliste die folgenden Hinweise zu übermitteln:
 
 1. die Tatsache, dass die Person im Inland verzogen ist,
 
@@ -104,7 +180,24 @@ Der in § 31 Absatz 7 des Geldwäschegesetzes genannten Zentralstelle für Finan
 
 (1) Für automatisierte Abrufe von Meldedaten in der freien Suche nach § 34a Absatz 3 des Bundesmeldegesetzes sind von der abrufenden Stelle als Auswahldaten nach § 38 Absatz 2 des Bundesmeldegesetzes folgende Daten zu verwenden:
 
+| 1. | Familienname | 0101a, |
+| --- | --- | --- |
+| 2. | frühere Namen | 0201a, 0203a, |
+| 3. | Vornamen unter Kennzeichnung des gebräuchlichen Vornamens | 0301 bis 0303, |
+| 4. | Doktorgrad | 0401, |
+| 5. | Ordensname, Künstlername | 0501, 0502, |
+| 6. | Geburtsdatum und Geburtsort sowie bei Geburt im Ausland auch den Staat | 0601 bis 0603, |
+| 7. | Geschlecht | 0701, |
+| 8. | derzeitige Staatsangehörigkeiten | 1001, |
+| 9. | derzeitige und frühere Anschriften, gekennzeichnet nach Haupt- und Nebenwohnung, bei Zuzug aus dem Ausland den Staat, bei Wegzug in das Ausland die Zuzugsanschrift im Ausland und den Staat | 1200 bis 1213, 1223, 1232, 1233, |
+| 10. | Einzugsdatum, Auszugsdatum | 1301, 1306, |
+| 11. | Familienstand, bei Verheirateten oder Lebenspartnern zusätzlich Datum, Ort und Staat der Eheschließung oder der Begründung der Lebenspartnerschaft sowie bei Eheschließung oder Begründung der Lebenspartnerschaft im Ausland auch den Staat | 1401 bis 1402a, 1408, 1409, |
+| 12. | Sterbedatum und Sterbeort sowie bei Versterben im Ausland auch den Staat | 1901, 1904, 1905. |
+
 (2) Die in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden dürfen über die in Absatz 1 genannten Daten hinaus die folgenden Daten verwenden:
+
+| Daten für waffen- und sprengstoffrechtliche Verfahren nach § 3 Absatz 2 Nummer 7 und 8 des Bundesmeldegesetzes | 2601, 2603, 2801. |
+| --- | --- |
 
 (3) Die abrufende Stelle bestimmt zu den unter Absatz 1 Nummer 1, 2, 3, 5 aufgeführten Daten, ob eine phonetische Suche erfolgen soll. Sofern eine phonetische Suche bestimmt wurde, erfolgt die Suche durch die Auskunft gebende Stelle ausschließlich phonetisch. Die Anwendung von Platzhaltern in der phonetischen Suche ist unzulässig. Die abrufende Stelle bestimmt darüber hinaus in der Suchanfrage, ob das Suchergebnis nur aktuelle, nur inaktuelle oder sowohl aktuelle als auch inaktuelle Daten zur Person oder Anschrift erhalten soll. Für die Auswahl der Aktualität der Anschrift ist als Auswahldatum mindestens die Bezeichnung der Straße anzugeben.
 
@@ -120,6 +213,19 @@ Der in § 31 Absatz 7 des Geldwäschegesetzes genannten Zentralstelle für Finan
 
 (1) Bei einem Abruf von Meldedaten in der freien Suche nach § 34a Absatz 3 des Bundesmeldegesetzes stellen die durch die Länder zur Sicherstellung des automatisierten Abrufs von Meldedaten bestimmten Stellen oder die Meldebehörden folgende angeforderte Daten der aufgrund der nach § 7 mitgeteilten Auswahldaten festgestellten Personen in einer Ergebnisliste bereit:
 
+| 1. | Familienname | 0101a bis 0105a, |
+| --- | --- | --- |
+| 2. | frühere Namen | 0201a, 0203a, |
+| 3. | Vornamen unter Kennzeichnung des gebräuchlichen Vornamens | 0301 bis 0303, |
+| 4. | Doktorgrad | 0401, |
+| 5. | Ordensname, Künstlername | 0501, 0502, |
+| 6. | Geburtsdatum und Geburtsort sowie bei Geburt im Ausland auch den Staat | 0601 bis 0603, |
+| 7. | Geschlecht | 0701, |
+| 8. | derzeitige Staatsangehörigkeiten | 1001, |
+| 9. | Anschrift der derzeitigen Hauptwohnung oder alleinigen Wohnung | 1201 bis 1212, |
+| 10. | Sterbedatum und Sterbeort sowie bei Versterben im Ausland auch den Staat | 1901 bis 1905, |
+| 11. | im Falle der Übermittlung von mehr als einem Datensatz auch das Identifikationsmerkmal nach § 39 Absatz 2 des Bundesmeldegesetzes nach den technischen Vorgaben in Nummer 5 der Anlage. |  |
+
 Die konkret abzurufenden Daten aus Satz 1 Nummer 1 bis 10 werden durch die abrufende Stelle bestimmt. Zusätzlich zu den nach Satz 1 angeforderten Daten sind die folgenden Hinweise zu übermitteln:
 
 1. die Tatsache, dass die Person im Inland verzogen ist,
@@ -133,6 +239,12 @@ Die konkret abzurufenden Daten aus Satz 1 Nummer 1 bis 10 werden durch die abruf
 5. die Tatsache, dass die Daten der Person aus dem Datenbestand nach § 13 Absatz 2 des Bundesmeldegesetzes übermittelt werden.
 
 (2) Den in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden sind über die in Absatz 1 Satz 1 und 3 genannten Daten und Hinweise hinaus die folgenden Daten zu übermitteln:
+
+| 1. | Einzugsdatum | 1301, |
+| --- | --- | --- |
+| 2. | Ausstellungsbehörde und Ausstellungsdatum, Gültigkeitsdauer, Seriennummer des Personalausweises, des vorläufigen Personalausweises, des Ersatz-Personalausweises oder des anerkannten Passes oder Passersatzpapieres | 1700 bis 1709, |
+| 3. | Daten für waffen- und sprengstoffrechtliche Verfahren nach § 3 Absatz 2 Nummer 7 und 8 des Bundesmeldegesetzes | 2601, 2603, 2801, |
+| 4. | Daten zum Wohnungsgeber nach § 3 Absatz 2 Nummer 10 des Bundesmeldegesetzes | 3001, 3002. |
 
 Der in § 31 Absatz 7 des Geldwäschegesetzes genannten Zentralstelle für Finanztransaktionsuntersuchungen sind über die in Absatz 1 Satz 1 und 3 genannten Daten und Hinweise hinaus die Daten nach Satz 1 Nummer 2 und 4 zu übermitteln. Die konkret abzurufenden Daten aus Satz 1 Nummer 1 bis 4 werden durch die abrufende Stelle bestimmt.
 
@@ -162,6 +274,8 @@ Die abrufende Stelle übermittelt bei einem automatisierten Abruf von Meldedaten
 
 6. die Kennung der abrufenden Person oder bei einem maschinellen Abruf die Bezeichnung des Verfahrens.
 
+Die Behörden oder sonstigen öffentlichen Stellen, die keine Behörden nach § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes sind, übermitteln die Daten nach Satz 1 auch zum Zwecke der Protokollierung. Die abrufende und die Auskunft gebende Stelle haben die technischen Vorgaben in Nummer 8 der Anlage sicherzustellen.
+
 ### § 12 — Inkrafttreten, Außerkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2022 in Kraft. Zugleich tritt die Bundesmeldedatenabrufverordnung vom 1. Dezember 2014 (BGBl. I S. 1955), die zuletzt durch Artikel 85 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, außer Kraft.
@@ -172,18 +286,664 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage
 
-1. Zu § 1 Absatz 2 a)Die phonetische Repräsentation eines Namens muss aus der normalisierten Form gebildet werden. Der seitens der durch die Länder zur Sicherstellung des automatisierten Abrufs von Meldedaten bestimmten Stellen oder der von den Meldebehörden eingesetzte Algorithmus muss für den deutschen Sprachraum geeignet sein und auf der „Kölner Phonetik“ basieren. Da es sich hierbei nicht um einen eindeutigen Standard (in Text und/oder Implementierung) handelt, sind unterschiedliche spezifische Implementierungen bei den Auskunft gebenden Stellen möglich.b)Phonetische Codes müssen den gesamten Namen berücksichtigen und dürfen nicht auf eine bestimmte Länge gekürzt werden. Die phonetische Repräsentation eines Namens muss aus der normalisierten Form gebildet werden. Der seitens der durch die Länder zur Sicherstellung des automatisierten Abrufs von Meldedaten bestimmten Stellen oder der von den Meldebehörden eingesetzte Algorithmus muss für den deutschen Sprachraum geeignet sein und auf der „Kölner Phonetik“ basieren. Da es sich hierbei nicht um einen eindeutigen Standard (in Text und/oder Implementierung) handelt, sind unterschiedliche spezifische Implementierungen bei den Auskunft gebenden Stellen möglich. Phonetische Codes müssen den gesamten Namen berücksichtigen und dürfen nicht auf eine bestimmte Länge gekürzt werden.
+(Fundstelle: BGBl. I 2021, 3215 - 3228; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Zu § 1 Absatz 5 Satz 1 In der Personensuche hat die abrufende Stelle stets einen amtlichen Gemeindeschlüssel anzugeben, mit dem ein Wohnort der angefragten Person und damit eine bestimmte Meldebehörde für die Bearbeitung der Anfrage als Auskunft gebende Stelle adressiert werden kann. Die Angabe mehrerer amtlicher Gemeindeschlüssel oder die Nichtangabe des amtlichen Gemeindeschlüssels führen zur Rückweisung der Anfragenachricht. In der Personensuche hat die abrufende Stelle stets einen amtlichen Gemeindeschlüssel anzugeben, mit dem ein Wohnort der angefragten Person und damit eine bestimmte Meldebehörde für die Bearbeitung der Anfrage als Auskunft gebende Stelle adressiert werden kann. Die Angabe mehrerer amtlicher Gemeindeschlüssel oder die Nichtangabe des amtlichen Gemeindeschlüssels führen zur Rückweisung der Anfragenachricht.
+1. Zu § 1 Absatz 2
 
-3. Zu § 1 Absatz 5 Satz 2 In der freien Suche kann in den Datenbeständen einer oder mehrerer Meldebehörden gesucht werden. Der Suchbereich, der durch Festlegung amtlicher Gemeindeschlüssel seitens der abrufenden Stelle bestimmt werden muss, kann sich auf eine Gemeinde, einen Kreis, einen Regierungsbezirk oder ein Bundesland erstrecken. Sofern eine Suche in einem Suchbereich erfolgen soll, der über eine Gemeinde hinausgeht, legt das angefragte Land die Voraussetzungen fest, unter denen eine solche Suche erfolgen kann. Dies kann dazu führen, dass entweder die Suche an den betreffenden Landesbestand zu adressieren ist oder mehrere Nachrichten in Abhängigkeit von der Zahl der betroffenen Meldebehörden erforderlich werden. Nachfolgend ist nach entsprechender Mitteilung durch die Länder informatorisch aufgelistet, wie zum Stichtag 1. Mai 2022 eine Suche über den Datenbestand einer einzelnen Meldebehörde hinaus erfolgen kann:a)Baden-WürttembergIn der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.b)BayernEntsprechend dem Suchbereich, der in der Anfrage übermittelt wird und unter Berücksichtigung der zulässigen Auswahldaten kann eine Suche auch über den Bereich einer einzelnen Meldebehörde hinaus erfolgen.c)BerlinFür die freie Suche im Datenbestand des Landes Berlin erfolgt der Abruf stets aus dem zentralen elektronischen Melderegister, das sämtliche Meldedaten des Landes enthält.d)BrandenburgFür die Suche in den Datenbeständen einer oder mehrerer Meldebehörden im Land Brandenburg kann durch die Möglichkeit der Regionalisierung der Suche entweder eine Gemeinde (Gemeindeschlüssel) oder ein Landkreis/kreisfreie Stadt oder für eine Suche über den gesamten Datenbestand des Landesmelderegisters Brandenburg das Bundesland Brandenburg ausgewählt werden. Die Ergebnisliste enthält die anhand der Auswahldaten ermittelten Datensätze im ausgewählten Suchbereich.e)BremenFür die Suche in den Datenbeständen des Landes Bremen ist sowohl eine gemeindescharfe Suche über den Gemeindeschlüssel als auch eine landesweite Suche über den gesamten Datenbestand des Landesmelderegisters möglich.f)HamburgHamburg ist Einheitsgemeinde, daher ist bereits die jetzige Suche eine Suche über den gesamten Datenbestand.g)HessenIn Hessen wird die über den Datenbestand einer Gemeinde hinausgehende Suche ausschließlich den in § 34 Absatz 4 Satz 1 Bundesmeldegesetz genannten Behörden ermöglicht. Für sonstige öffentliche Stellen gilt, dass die Suche in den Datenbeständen der Meldebehörden der Adressierung der Nachrichten an die betroffene Gemeinde (Gemeindeschlüssel) bedarf. Die regionale Suche in einem Landkreis oder Regierungsbezirk kann nur mittels einzelner Nachrichten der anfragenden Stelle an die betreffenden Gemeinden dieser Region realisiert werden, die hessenweite Suche entsprechend nur durch die Abfrage bei jeder einzelnen Meldebehörde.h)Mecklenburg-VorpommernIn der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.i)NiedersachsenFür die Suche in den Datenbeständen einer oder mehrerer Meldebehörden im Land Niedersachsen kann durch die Möglichkeit der Regionalisierung der Suche entweder eine Gemeinde (Gemeindeschlüssel oder Name) oder ein Landkreis/kreisfreie Stadt oder für eine Suche über den gesamten Datenbestand des Landesmelderegisters das Bundesland Niedersachsen ausgewählt werden. Die Ergebnisliste enthält die anhand der Auswahldaten ermittelten Datensätze im ausgewählten Suchbereich.j)Nordrhein-WestfalenDie Suche in den Datenbeständen der Meldebehörden in Nordrhein-Westfalen bedarf der Adressierung der Nachrichten an die betroffene Gemeinde (Gemeindeschlüssel). Die regionale Suche in einem Landkreis oder Regierungsbezirk wird mittels einzelner Nachrichten der anfragenden Stelle an die betreffenden Gemeinden dieser Region realisiert. Die Ergebnisliste der angefragten Gemeinde enthält die anhand der Auswahldaten ermittelten Datensätze.k)Rheinland-PfalzDie Suche erfolgt entweder gemeindescharf (Gemeindeschlüssel) oder über das Bundesland.l)SaarlandDie Suche einer Behörde erfolgt nach Auswahl einer Gemeinde in dem jeweiligen Datenbestand. Für die in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden besteht ergänzend die Möglichkeit, nach Auswahl der landesweiten Suche im gesamten Meldebestand des Saarlandes suchen zu können. Die Ergebnisliste enthält alle im Saarland ermittelten Datensätze zur Suchanfrage, wobei die maximale Anzahl der anzuzeigenden Datensätze beschränkt ist. Eine weitere Eingrenzung, zum Beispiel auf Landkreisebene, besteht derzeit nicht.m)SachsenÜber die gemeindescharfe Suche hinaus kann auf Ebene des Kreises, des Direktionsbezirks oder des Landes gesucht werden.n)Sachsen-AnhaltIn der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.o)Schleswig-HolsteinIn der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.p)ThüringenIn Thüringen bestehen Suchmöglichkeiten gemeindescharf und über ganz Thüringen ohne Angabe eines konkreten Gemeindeschlüssels unter Verwendung des Suchbereichs in der Anfragenachricht. In der freien Suche kann in den Datenbeständen einer oder mehrerer Meldebehörden gesucht werden. Der Suchbereich, der durch Festlegung amtlicher Gemeindeschlüssel seitens der abrufenden Stelle bestimmt werden muss, kann sich auf eine Gemeinde, einen Kreis, einen Regierungsbezirk oder ein Bundesland erstrecken. Sofern eine Suche in einem Suchbereich erfolgen soll, der über eine Gemeinde hinausgeht, legt das angefragte Land die Voraussetzungen fest, unter denen eine solche Suche erfolgen kann. Dies kann dazu führen, dass entweder die Suche an den betreffenden Landesbestand zu adressieren ist oder mehrere Nachrichten in Abhängigkeit von der Zahl der betroffenen Meldebehörden erforderlich werden. Nachfolgend ist nach entsprechender Mitteilung durch die Länder informatorisch aufgelistet, wie zum Stichtag 1. Mai 2022 eine Suche über den Datenbestand einer einzelnen Meldebehörde hinaus erfolgen kann: Baden-Württemberg In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen. Bayern Entsprechend dem Suchbereich, der in der Anfrage übermittelt wird und unter Berücksichtigung der zulässigen Auswahldaten kann eine Suche auch über den Bereich einer einzelnen Meldebehörde hinaus erfolgen. Berlin Für die freie Suche im Datenbestand des Landes Berlin erfolgt der Abruf stets aus dem zentralen elektronischen Melderegister, das sämtliche Meldedaten des Landes enthält. Brandenburg Für die Suche in den Datenbeständen einer oder mehrerer Meldebehörden im Land Brandenburg kann durch die Möglichkeit der Regionalisierung der Suche entweder eine Gemeinde (Gemeindeschlüssel) oder ein Landkreis/kreisfreie Stadt oder für eine Suche über den gesamten Datenbestand des Landesmelderegisters Brandenburg das Bundesland Brandenburg ausgewählt werden. Die Ergebnisliste enthält die anhand der Auswahldaten ermittelten Datensätze im ausgewählten Suchbereich. Bremen Für die Suche in den Datenbeständen des Landes Bremen ist sowohl eine gemeindescharfe Suche über den Gemeindeschlüssel als auch eine landesweite Suche über den gesamten Datenbestand des Landesmelderegisters möglich. Hamburg Hamburg ist Einheitsgemeinde, daher ist bereits die jetzige Suche eine Suche über den gesamten Datenbestand. Hessen In Hessen wird die über den Datenbestand einer Gemeinde hinausgehende Suche ausschließlich den in § 34 Absatz 4 Satz 1 Bundesmeldegesetz genannten Behörden ermöglicht. Für sonstige öffentliche Stellen gilt, dass die Suche in den Datenbeständen der Meldebehörden der Adressierung der Nachrichten an die betroffene Gemeinde (Gemeindeschlüssel) bedarf. Die regionale Suche in einem Landkreis oder Regierungsbezirk kann nur mittels einzelner Nachrichten der anfragenden Stelle an die betreffenden Gemeinden dieser Region realisiert werden, die hessenweite Suche entsprechend nur durch die Abfrage bei jeder einzelnen Meldebehörde. Mecklenburg-Vorpommern In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen. Niedersachsen Für die Suche in den Datenbeständen einer oder mehrerer Meldebehörden im Land Niedersachsen kann durch die Möglichkeit der Regionalisierung der Suche entweder eine Gemeinde (Gemeindeschlüssel oder Name) oder ein Landkreis/kreisfreie Stadt oder für eine Suche über den gesamten Datenbestand des Landesmelderegisters das Bundesland Niedersachsen ausgewählt werden. Die Ergebnisliste enthält die anhand der Auswahldaten ermittelten Datensätze im ausgewählten Suchbereich. Nordrhein-Westfalen Die Suche in den Datenbeständen der Meldebehörden in Nordrhein-Westfalen bedarf der Adressierung der Nachrichten an die betroffene Gemeinde (Gemeindeschlüssel). Die regionale Suche in einem Landkreis oder Regierungsbezirk wird mittels einzelner Nachrichten der anfragenden Stelle an die betreffenden Gemeinden dieser Region realisiert. Die Ergebnisliste der angefragten Gemeinde enthält die anhand der Auswahldaten ermittelten Datensätze. Rheinland-Pfalz Die Suche erfolgt entweder gemeindescharf (Gemeindeschlüssel) oder über das Bundesland. Saarland Die Suche einer Behörde erfolgt nach Auswahl einer Gemeinde in dem jeweiligen Datenbestand. Für die in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden besteht ergänzend die Möglichkeit, nach Auswahl der landesweiten Suche im gesamten Meldebestand des Saarlandes suchen zu können. Die Ergebnisliste enthält alle im Saarland ermittelten Datensätze zur Suchanfrage, wobei die maximale Anzahl der anzuzeigenden Datensätze beschränkt ist. Eine weitere Eingrenzung, zum Beispiel auf Landkreisebene, besteht derzeit nicht. Sachsen Über die gemeindescharfe Suche hinaus kann auf Ebene des Kreises, des Direktionsbezirks oder des Landes gesucht werden. Sachsen-Anhalt In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen. Schleswig-Holstein In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen. Thüringen In Thüringen bestehen Suchmöglichkeiten gemeindescharf und über ganz Thüringen ohne Angabe eines konkreten Gemeindeschlüssels unter Verwendung des Suchbereichs in der Anfragenachricht.
+a) Die phonetische Repräsentation eines Namens muss aus der normalisierten Form gebildet werden. Der seitens der durch die Länder zur Sicherstellung des automatisierten Abrufs von Meldedaten bestimmten Stellen oder der von den Meldebehörden eingesetzte Algorithmus muss für den deutschen Sprachraum geeignet sein und auf der „Kölner Phonetik“ basieren. Da es sich hierbei nicht um einen eindeutigen Standard (in Text und/oder Implementierung) handelt, sind unterschiedliche spezifische Implementierungen bei den Auskunft gebenden Stellen möglich.
 
-4. Zu § 4a)Normalisierung von Zeichen aa)Alle Auswahldaten nach § 4 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0301 bis 0303, 0201a, 0203a, 0501, 0502, 1205, 0602, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022)1 normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln.bb)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Sœrensen (DSMeld-Blatt 0101a)Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist.SörensenjaSoerensenjaSœrensenjaSorensenneinb)Familiennamen aa)In jeder Suchanfrage muss von der abrufenden Stelle ein vollständiger Familienname in korrekter Reihenfolge als Auswahldatum angegeben sein. Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld 0101a, 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche durch die Auskunft gebende Stelle herangezogen werden.bb)Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum angegebene Familienname exakt mit folgenden Daten der Person im Melderegister übereinstimmt: aaa)dem Familiennamen – unstrukturiert – (DSMeld-Blatt 0101a, 1. oder 2. Periode) oderbbb)dem Geburtsnamen – unstrukturiert – (DSMeld-Blatt 0201a) oderccc)dem Familiennamen vor Änderung – unstrukturiert – (DSMeld-Blatt 0203a) oderddd)dem Ordensnamen (DSMeld-Blatt 0501) odereee)dem Künstlernamen (DSMeld-Blatt 0502).cc)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von NeuenwaldeGrafneinNeuenwaldeneinvon Neuenwalde GrafneinGraf von NeuenwaldejaMüller LüdenscheidtMüllerneinLüdenscheidt MüllerneinMüller Lüdenscheidtjavon NeuenwaldeGraf von NeuenwaldeneinKünstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von ElbaGrafneinGraf ZahlGraf von Neuenwaldeneinc)Vornamen aa)Vornamen werden vor der Normalisierung von Zeichen von der Auskunft gebenden Stelle über vorkommende Leerzeichen separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister nach DSMeld 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung.bb)Beispiele Vornamen im Melderegister (DSMeld-Blatt 0301)Vornamen in den AuswahldatenIm Ergebnis enthalten?Hans Georg ArthurArthurjaGeorgjaHans GeorgjaHans ArthurjaGeorg ArthurjaHans-GeorgneinArthur HansjaHans HeinrichneinAngabe „Name zu Recht nicht vorhanden“neinHans-Georg ArthurArthurjaHans GeorgneinHans ArthurneinHans-GeorgjaArthur HansneinArthur Hans-GeorgjaHans HeinrichneinHans-Georg HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein+Angabe „Name zu Recht nicht vorhanden“jaArthurneinKarl-Heinz ArthurArthurjaKarl HeinzneinKarl ArthurneinKarl-HeinzjaKarlheinzjaArthur KarlneinArthur Karl-HeinzjaKarl HeinrichneinKarl-Heinz HeinrichneinAngabe „Name zu Recht nicht vorhanden“neind)Ordens- und Künstlernamen aa)Sofern ein als Auswahldatum kenntlich gemachter Ordens- oder Künstlername in der Suchanfrage genutzt wird, muss dieser durch die abrufende Stelle vollständig und in korrekter Reihenfolge angegeben werden.bb)In der Personensuche nach § 34a Absatz 2 des Bundesmeldegesetzes darf durch die Auskunft gebende Stelle keine Normalisierung für Ordens- und Künstlernamen erfolgen, die über die Normalisierung von Zeichen hinausgeht.cc)Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.dd)Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum kenntlich gemachte Ordens- oder Künstlername exakt mit folgenden Daten der Person im Melderegister übereinstimmt: aaa)dem Ordensnamen (DSMeld-Blatt 0501) oderbbb)dem Künstlernamen (DSMeld-Blatt 0502)ee)Einfache Beispiele Künstlername im MelderegisterKünstlername in den AuswahldatenIm Ergebnis enthalten?AnnaAnnajaDj AnnaneinNancy MüllerNancyneinMüllerneinNancy MüllerjaMüller NancyneinNancy Michelle Müllerneinff)Beispiel für eine kombinierte SucheAusgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“.Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum.Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung.Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert.In der Personensuche gilt im Vergleich zur freien Suche eine strengere Vorgabe zum Familiennamen. Hier muss der Familienname in den Auswahldaten exakt mit einem der oben genannten Felder (bzw. Feld-Kombinationen) übereinstimmen. Das Auswahldatum „Graf” stimmt jedoch mit dem gespeicherten Künstlernamen „Graf von Elba“ nicht überein.Ergebnis: In der Personensuche erhält man kein Ergebnis.e)Normalisierung von Straßennamen aa)Nach der Normalisierung von Zeichen muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung durch die Auskunft gebende Stelle erfolgen. Es werden abgebildet: aaa)die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,bbb)die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,ccc)die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,ddd)die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“.Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet.bb)Beispiele Straße im Melderegister (DSMeld-Blatt 1205)Normalisierte Form (Melderegister)Straße in den AuswahldatenNormalisierte Form (Auswahldaten)Im Ergebnis enthalten?Lange StraßeLANGESTRASSELange StrasseLANGESTRASSEjaLange Str.LANGESTRASSEjaLangeStrasseLANGESTRASSEjaLange-StrasseLANGESTRASSEjaLanger WegleLANGERWEGLanger WegLANGERWEGjaLange GasseLANGEGASSELange GässleLANGEGASSEjaLange GassleLANGEGASSLEneinKleiner Pl.KLEINERPLATZKleiner PlatzKLEINERPLATZjaPlatz d. RepublikPLATZDREPUBLIKPl. d. RepublikPLDREPUBLIKneinPlatz der RepublikPLATZDERREPUBLIKneine.t.a.-hoffmann- promenadeETAHOFFMANN- PROMENADEeta-hoffmann promenadeETAHOFFMANN PROMENADEjaf)StraßennamenSofern für die in den Auswahldaten angegebene Straße kein passender Straßenname im Melderegister gefunden wird, muss die Auskunft gebende Stelle die Suchanfrage mit einem entsprechenden Hinweis zurückweisen. Die Suche des Straßennamens im Melderegister muss auf Basis des normalisierten Straßennamens erfolgen.g)Hausnummern aa)Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen. Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur aaa)Hausnummer (gemäß DSMeld-Blatt 1206),bbb)Hausnummer – Buchstabe/Zusatzziffern – (gemäß DSMeld-Blatt 1208) und/oderccc)Hausnummer – Teilnummer – (gemäß DSMeld-Blatt 1209)als Auswahldaten eingesetzt werden, müssen daher die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen.bb)Beispiele Hausnummer in den AuswahldatenHausnummer im Melderegister (DSMeld-Blätter 1206, 1208 und 1209)Im Ergebnis enthalten?1717ja17 aja17 1/3ja17 a 1/3ja18nein18 anein17 a17nein17 aja17 1/3nein17 a 1/3ja18nein18 aneinA17nein17 aja17 1/3nein17 a 1/3ja18nein18 ajah)Geburtsdaten aa)Wenn ein Geburtsdatum als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Angaben zum Geburtsdatum in der Suchanfrage einem zu ihnen gespeicherten Geburtsdatum im Melderegister (einschließlich der Perioden zu früheren Geburtsdaten) exakt entsprechen. Dies gilt auch für Geburtsdaten mit fehlenden und unvollständigen Angaben nach DSMeld-Blatt 0601.bb)Beispiele Geburtsdatum in den AuswahldatenGeburtsdatum im Melderegister (DSMeld-Blatt 0601)Im Ergebnis enthalten?0000000017031998nein00031998nein00001998nein00000000ja0000199817031998nein00031998nein00001998ja00000000nein00002001nein0003199817031998nein00031998ja00001998nein00000000nein00002001nein00032001nein1703199817031998ja00031998nein00001998nein00000000nein00002001nein00032001nein17032001neini)Verwendung von AuswahldatenAlle in der Suchanfrage angegebenen Auswahldaten sind für die Suche im Melderegister durch die Auskunft gebende Stelle zu verwenden. Ergebnisse dürfen somit nicht anhand einer Teilmenge der in der Suchanfrage übergebenen Auswahldaten ermittelt werden. Grundsätzlich muss für jedes in einer Suchanfrage enthaltene Auswahldatum in einem bestimmten DSMeld-Feld im Melderegister gesucht werden. Es besteht eine Eins-zu-Eins-Beziehung zwischen einem Auswahldaten-Feld in der Suchanfrage und einem DSMeld-Feld im Melderegister. Darüber hinaus müssen alle weiteren in der Suchanfrage enthaltenen Angaben zur Steuerung der Suche und zum Umfang der Auskunft berücksichtigt werden. Normalisierung von Zeichen aa)Alle Auswahldaten nach § 4 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0301 bis 0303, 0201a, 0203a, 0501, 0502, 1205, 0602, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022)1 normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln.bb)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Sœrensen (DSMeld-Blatt 0101a)Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist.SörensenjaSoerensenjaSœrensenjaSorensennein Alle Auswahldaten nach § 4 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0301 bis 0303, 0201a, 0203a, 0501, 0502, 1205, 0602, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022)1 normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln. Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Sœrensen (DSMeld-Blatt 0101a)Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist.SörensenjaSoerensenjaSœrensenjaSorensennein Familiennamen aa)In jeder Suchanfrage muss von der abrufenden Stelle ein vollständiger Familienname in korrekter Reihenfolge als Auswahldatum angegeben sein. Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld 0101a, 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche durch die Auskunft gebende Stelle herangezogen werden.bb)Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum angegebene Familienname exakt mit folgenden Daten der Person im Melderegister übereinstimmt: aaa)dem Familiennamen – unstrukturiert – (DSMeld-Blatt 0101a, 1. oder 2. Periode) oderbbb)dem Geburtsnamen – unstrukturiert – (DSMeld-Blatt 0201a) oderccc)dem Familiennamen vor Änderung – unstrukturiert – (DSMeld-Blatt 0203a) oderddd)dem Ordensnamen (DSMeld-Blatt 0501) odereee)dem Künstlernamen (DSMeld-Blatt 0502).cc)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von NeuenwaldeGrafneinNeuenwaldeneinvon Neuenwalde GrafneinGraf von NeuenwaldejaMüller LüdenscheidtMüllerneinLüdenscheidt MüllerneinMüller Lüdenscheidtjavon NeuenwaldeGraf von NeuenwaldeneinKünstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von ElbaGrafneinGraf ZahlGraf von Neuenwaldenein In jeder Suchanfrage muss von der abrufenden Stelle ein vollständiger Familienname in korrekter Reihenfolge als Auswahldatum angegeben sein. Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld 0101a, 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche durch die Auskunft gebende Stelle herangezogen werden. Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum angegebene Familienname exakt mit folgenden Daten der Person im Melderegister übereinstimmt: aaa)dem Familiennamen – unstrukturiert – (DSMeld-Blatt 0101a, 1. oder 2. Periode) oderbbb)dem Geburtsnamen – unstrukturiert – (DSMeld-Blatt 0201a) oderccc)dem Familiennamen vor Änderung – unstrukturiert – (DSMeld-Blatt 0203a) oderddd)dem Ordensnamen (DSMeld-Blatt 0501) odereee)dem Künstlernamen (DSMeld-Blatt 0502). dem Familiennamen – unstrukturiert – (DSMeld-Blatt 0101a, 1. oder 2. Periode) oder dem Geburtsnamen – unstrukturiert – (DSMeld-Blatt 0201a) oder dem Familiennamen vor Änderung – unstrukturiert – (DSMeld-Blatt 0203a) oder dem Ordensnamen (DSMeld-Blatt 0501) oder dem Künstlernamen (DSMeld-Blatt 0502). Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von NeuenwaldeGrafneinNeuenwaldeneinvon Neuenwalde GrafneinGraf von NeuenwaldejaMüller LüdenscheidtMüllerneinLüdenscheidt MüllerneinMüller Lüdenscheidtjavon NeuenwaldeGraf von NeuenwaldeneinKünstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von ElbaGrafneinGraf ZahlGraf von Neuenwaldenein Vornamen aa)Vornamen werden vor der Normalisierung von Zeichen von der Auskunft gebenden Stelle über vorkommende Leerzeichen separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister nach DSMeld 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung.bb)Beispiele Vornamen im Melderegister (DSMeld-Blatt 0301)Vornamen in den AuswahldatenIm Ergebnis enthalten?Hans Georg ArthurArthurjaGeorgjaHans GeorgjaHans ArthurjaGeorg ArthurjaHans-GeorgneinArthur HansjaHans HeinrichneinAngabe „Name zu Recht nicht vorhanden“neinHans-Georg ArthurArthurjaHans GeorgneinHans ArthurneinHans-GeorgjaArthur HansneinArthur Hans-GeorgjaHans HeinrichneinHans-Georg HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein+Angabe „Name zu Recht nicht vorhanden“jaArthurneinKarl-Heinz ArthurArthurjaKarl HeinzneinKarl ArthurneinKarl-HeinzjaKarlheinzjaArthur KarlneinArthur Karl-HeinzjaKarl HeinrichneinKarl-Heinz HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein Vornamen werden vor der Normalisierung von Zeichen von der Auskunft gebenden Stelle über vorkommende Leerzeichen separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister nach DSMeld 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung. Beispiele Vornamen im Melderegister (DSMeld-Blatt 0301)Vornamen in den AuswahldatenIm Ergebnis enthalten?Hans Georg ArthurArthurjaGeorgjaHans GeorgjaHans ArthurjaGeorg ArthurjaHans-GeorgneinArthur HansjaHans HeinrichneinAngabe „Name zu Recht nicht vorhanden“neinHans-Georg ArthurArthurjaHans GeorgneinHans ArthurneinHans-GeorgjaArthur HansneinArthur Hans-GeorgjaHans HeinrichneinHans-Georg HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein+Angabe „Name zu Recht nicht vorhanden“jaArthurneinKarl-Heinz ArthurArthurjaKarl HeinzneinKarl ArthurneinKarl-HeinzjaKarlheinzjaArthur KarlneinArthur Karl-HeinzjaKarl HeinrichneinKarl-Heinz HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein Ordens- und Künstlernamen aa)Sofern ein als Auswahldatum kenntlich gemachter Ordens- oder Künstlername in der Suchanfrage genutzt wird, muss dieser durch die abrufende Stelle vollständig und in korrekter Reihenfolge angegeben werden.bb)In der Personensuche nach § 34a Absatz 2 des Bundesmeldegesetzes darf durch die Auskunft gebende Stelle keine Normalisierung für Ordens- und Künstlernamen erfolgen, die über die Normalisierung von Zeichen hinausgeht.cc)Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.dd)Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum kenntlich gemachte Ordens- oder Künstlername exakt mit folgenden Daten der Person im Melderegister übereinstimmt: aaa)dem Ordensnamen (DSMeld-Blatt 0501) oderbbb)dem Künstlernamen (DSMeld-Blatt 0502)ee)Einfache Beispiele Künstlername im MelderegisterKünstlername in den AuswahldatenIm Ergebnis enthalten?AnnaAnnajaDj AnnaneinNancy MüllerNancyneinMüllerneinNancy MüllerjaMüller NancyneinNancy Michelle Müllerneinff)Beispiel für eine kombinierte SucheAusgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“.Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum.Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung.Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert.In der Personensuche gilt im Vergleich zur freien Suche eine strengere Vorgabe zum Familiennamen. Hier muss der Familienname in den Auswahldaten exakt mit einem der oben genannten Felder (bzw. Feld-Kombinationen) übereinstimmen. Das Auswahldatum „Graf” stimmt jedoch mit dem gespeicherten Künstlernamen „Graf von Elba“ nicht überein.Ergebnis: In der Personensuche erhält man kein Ergebnis. Sofern ein als Auswahldatum kenntlich gemachter Ordens- oder Künstlername in der Suchanfrage genutzt wird, muss dieser durch die abrufende Stelle vollständig und in korrekter Reihenfolge angegeben werden. In der Personensuche nach § 34a Absatz 2 des Bundesmeldegesetzes darf durch die Auskunft gebende Stelle keine Normalisierung für Ordens- und Künstlernamen erfolgen, die über die Normalisierung von Zeichen hinausgeht. Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum kenntlich gemachte Ordens- oder Künstlername exakt mit folgenden Daten der Person im Melderegister übereinstimmt: aaa)dem Ordensnamen (DSMeld-Blatt 0501) oderbbb)dem Künstlernamen (DSMeld-Blatt 0502) dem Ordensnamen (DSMeld-Blatt 0501) oder dem Künstlernamen (DSMeld-Blatt 0502) Einfache Beispiele Künstlername im MelderegisterKünstlername in den AuswahldatenIm Ergebnis enthalten?AnnaAnnajaDj AnnaneinNancy MüllerNancyneinMüllerneinNancy MüllerjaMüller NancyneinNancy Michelle Müllernein Beispiel für eine kombinierte Suche Ausgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“. Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum. Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung. Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert. In der Personensuche gilt im Vergleich zur freien Suche eine strengere Vorgabe zum Familiennamen. Hier muss der Familienname in den Auswahldaten exakt mit einem der oben genannten Felder (bzw. Feld-Kombinationen) übereinstimmen. Das Auswahldatum „Graf” stimmt jedoch mit dem gespeicherten Künstlernamen „Graf von Elba“ nicht überein. Ergebnis: In der Personensuche erhält man kein Ergebnis. Normalisierung von Straßennamen aa)Nach der Normalisierung von Zeichen muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung durch die Auskunft gebende Stelle erfolgen. Es werden abgebildet: aaa)die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,bbb)die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,ccc)die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,ddd)die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“.Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet.bb)Beispiele Straße im Melderegister (DSMeld-Blatt 1205)Normalisierte Form (Melderegister)Straße in den AuswahldatenNormalisierte Form (Auswahldaten)Im Ergebnis enthalten?Lange StraßeLANGESTRASSELange StrasseLANGESTRASSEjaLange Str.LANGESTRASSEjaLangeStrasseLANGESTRASSEjaLange-StrasseLANGESTRASSEjaLanger WegleLANGERWEGLanger WegLANGERWEGjaLange GasseLANGEGASSELange GässleLANGEGASSEjaLange GassleLANGEGASSLEneinKleiner Pl.KLEINERPLATZKleiner PlatzKLEINERPLATZjaPlatz d. RepublikPLATZDREPUBLIKPl. d. RepublikPLDREPUBLIKneinPlatz der RepublikPLATZDERREPUBLIKneine.t.a.-hoffmann- promenadeETAHOFFMANN- PROMENADEeta-hoffmann promenadeETAHOFFMANN PROMENADEja Nach der Normalisierung von Zeichen muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung durch die Auskunft gebende Stelle erfolgen. Es werden abgebildet: aaa)die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,bbb)die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,ccc)die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,ddd)die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“. die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“, die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“, die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“, die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“. Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet. Beispiele Straße im Melderegister (DSMeld-Blatt 1205)Normalisierte Form (Melderegister)Straße in den AuswahldatenNormalisierte Form (Auswahldaten)Im Ergebnis enthalten?Lange StraßeLANGESTRASSELange StrasseLANGESTRASSEjaLange Str.LANGESTRASSEjaLangeStrasseLANGESTRASSEjaLange-StrasseLANGESTRASSEjaLanger WegleLANGERWEGLanger WegLANGERWEGjaLange GasseLANGEGASSELange GässleLANGEGASSEjaLange GassleLANGEGASSLEneinKleiner Pl.KLEINERPLATZKleiner PlatzKLEINERPLATZjaPlatz d. RepublikPLATZDREPUBLIKPl. d. RepublikPLDREPUBLIKneinPlatz der RepublikPLATZDERREPUBLIKneine.t.a.-hoffmann- promenadeETAHOFFMANN- PROMENADEeta-hoffmann promenadeETAHOFFMANN PROMENADEja Straßennamen Sofern für die in den Auswahldaten angegebene Straße kein passender Straßenname im Melderegister gefunden wird, muss die Auskunft gebende Stelle die Suchanfrage mit einem entsprechenden Hinweis zurückweisen. Die Suche des Straßennamens im Melderegister muss auf Basis des normalisierten Straßennamens erfolgen. Hausnummern aa)Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen. Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur aaa)Hausnummer (gemäß DSMeld-Blatt 1206),bbb)Hausnummer – Buchstabe/Zusatzziffern – (gemäß DSMeld-Blatt 1208) und/oderccc)Hausnummer – Teilnummer – (gemäß DSMeld-Blatt 1209)als Auswahldaten eingesetzt werden, müssen daher die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen.bb)Beispiele Hausnummer in den AuswahldatenHausnummer im Melderegister (DSMeld-Blätter 1206, 1208 und 1209)Im Ergebnis enthalten?1717ja17 aja17 1/3ja17 a 1/3ja18nein18 anein17 a17nein17 aja17 1/3nein17 a 1/3ja18nein18 aneinA17nein17 aja17 1/3nein17 a 1/3ja18nein18 aja Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen. Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur aaa)Hausnummer (gemäß DSMeld-Blatt 1206),bbb)Hausnummer – Buchstabe/Zusatzziffern – (gemäß DSMeld-Blatt 1208) und/oderccc)Hausnummer – Teilnummer – (gemäß DSMeld-Blatt 1209) Hausnummer (gemäß DSMeld-Blatt 1206), Hausnummer – Buchstabe/Zusatzziffern – (gemäß DSMeld-Blatt 1208) und/oder Hausnummer – Teilnummer – (gemäß DSMeld-Blatt 1209) als Auswahldaten eingesetzt werden, müssen daher die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen. Beispiele Hausnummer in den AuswahldatenHausnummer im Melderegister (DSMeld-Blätter 1206, 1208 und 1209)Im Ergebnis enthalten?1717ja17 aja17 1/3ja17 a 1/3ja18nein18 anein17 a17nein17 aja17 1/3nein17 a 1/3ja18nein18 aneinA17nein17 aja17 1/3nein17 a 1/3ja18nein18 aja Geburtsdaten aa)Wenn ein Geburtsdatum als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Angaben zum Geburtsdatum in der Suchanfrage einem zu ihnen gespeicherten Geburtsdatum im Melderegister (einschließlich der Perioden zu früheren Geburtsdaten) exakt entsprechen. Dies gilt auch für Geburtsdaten mit fehlenden und unvollständigen Angaben nach DSMeld-Blatt 0601.bb)Beispiele Geburtsdatum in den AuswahldatenGeburtsdatum im Melderegister (DSMeld-Blatt 0601)Im Ergebnis enthalten?0000000017031998nein00031998nein00001998nein00000000ja0000199817031998nein00031998nein00001998ja00000000nein00002001nein0003199817031998nein00031998ja00001998nein00000000nein00002001nein00032001nein1703199817031998ja00031998nein00001998nein00000000nein00002001nein00032001nein17032001nein Wenn ein Geburtsdatum als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Angaben zum Geburtsdatum in der Suchanfrage einem zu ihnen gespeicherten Geburtsdatum im Melderegister (einschließlich der Perioden zu früheren Geburtsdaten) exakt entsprechen. Dies gilt auch für Geburtsdaten mit fehlenden und unvollständigen Angaben nach DSMeld-Blatt 0601. Beispiele Geburtsdatum in den AuswahldatenGeburtsdatum im Melderegister (DSMeld-Blatt 0601)Im Ergebnis enthalten?0000000017031998nein00031998nein00001998nein00000000ja0000199817031998nein00031998nein00001998ja00000000nein00002001nein0003199817031998nein00031998ja00001998nein00000000nein00002001nein00032001nein1703199817031998ja00031998nein00001998nein00000000nein00002001nein00032001nein17032001nein Verwendung von Auswahldaten Alle in der Suchanfrage angegebenen Auswahldaten sind für die Suche im Melderegister durch die Auskunft gebende Stelle zu verwenden. Ergebnisse dürfen somit nicht anhand einer Teilmenge der in der Suchanfrage übergebenen Auswahldaten ermittelt werden. Grundsätzlich muss für jedes in einer Suchanfrage enthaltene Auswahldatum in einem bestimmten DSMeld-Feld im Melderegister gesucht werden. Es besteht eine Eins-zu-Eins-Beziehung zwischen einem Auswahldaten-Feld in der Suchanfrage und einem DSMeld-Feld im Melderegister. Darüber hinaus müssen alle weiteren in der Suchanfrage enthaltenen Angaben zur Steuerung der Suche und zum Umfang der Auskunft berücksichtigt werden.
+b) Phonetische Codes müssen den gesamten Namen berücksichtigen und dürfen nicht auf eine bestimmte Länge gekürzt werden.
 
-5. Zu § 6 Absatz 1 Satz 1 Nummer 6, § 8 Absatz 1 Satz 1 Nummer 11 und § 9 (Verwendung des Identifikationsmerkmals nach § 39 Absatz 2 des Bundesmeldegesetzes)a)Das Identifikationsmerkmal nach § 39 Absatz 2 des Bundesmeldegesetzes darf keine Rückschlüsse auf die Daten der dahinterliegenden Person zulassen. Die Identifikationsmerkmale dürfen nicht identisch mit den in § 4 des Bundesmeldegesetzes genannten Ordnungsmerkmalen sein. Um seine Eindeutigkeit sicherzustellen, darf ein Identifikationsmerkmal, mindestens für den Zeitraum der Protokollierung, nicht wiederverwendet werden. Die maximale Länge des Identifikationsmerkmals nach § 39 Absatz 2 des Bundesmeldegesetzes wird auf 500 Zeichen begrenzt. Die abrufenden Stellen und die Auskunft gebenden Stellen müssen sicherstellen, dass Identifikationsmerkmale mit bis zu 500 Zeichen verarbeitet werden können.b)Die abrufende Stelle muss für die Auswahl einer Person aus einer Trefferliste nach § 6 oder Ergebnisliste nach § 8 das übermittelte Identifikationsmerkmal anstelle der fachlichen Personendaten zur Fortführung des Datenabrufs nutzen. Das Identifikationsmerkmal nach § 39 Absatz 2 des Bundesmeldegesetzes darf keine Rückschlüsse auf die Daten der dahinterliegenden Person zulassen. Die Identifikationsmerkmale dürfen nicht identisch mit den in § 4 des Bundesmeldegesetzes genannten Ordnungsmerkmalen sein. Um seine Eindeutigkeit sicherzustellen, darf ein Identifikationsmerkmal, mindestens für den Zeitraum der Protokollierung, nicht wiederverwendet werden. Die maximale Länge des Identifikationsmerkmals nach § 39 Absatz 2 des Bundesmeldegesetzes wird auf 500 Zeichen begrenzt. Die abrufenden Stellen und die Auskunft gebenden Stellen müssen sicherstellen, dass Identifikationsmerkmale mit bis zu 500 Zeichen verarbeitet werden können. Die abrufende Stelle muss für die Auswahl einer Person aus einer Trefferliste nach § 6 oder Ergebnisliste nach § 8 das übermittelte Identifikationsmerkmal anstelle der fachlichen Personendaten zur Fortführung des Datenabrufs nutzen.
+2. Zu § 1 Absatz 5 Satz 1
 
-6. Zu § 7a)Normalisierung von Zeichen aa)Alle Auswahldaten nach § 7 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0201a, 0203a, 0301 bis 0303, 0501, 0502, 0602, 1203, 1204, 1205, 1211, 1212, 1233, 1408, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022) normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln.bb)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Sœrensen (DSMeld-Blatt 0101a)Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist.SörensenjaSoerensenjaSœrensenjaSorensenneinb)Familienname aa)Familiennamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen.bb)Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld-Blatt 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.cc)Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne in den Auswahldaten angegebene Teil des Familiennamens in der Menge der Teile des Familiennamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein.dd)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von NeuenwaldeGrafjaNeuenwaldejavon Neuenwalde GrafjaGraf von NeuenwaldejaGraf vom NeuenwaldeneinNeuenwalde GrafjaMüller LüdenscheidtMüllerjaLüdenscheidt MüllerjaMüller LüdenscheidtjaMüller Lodenbeck Lüdenscheidtneinvon NeuenwaldeGraf von NeuenwaldeneinKünstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Kaiser von MallorcaKaiserjaGraf ZahlGraf von NeuenwaldeneinFamilienname im Melderegister/ Künstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?von Neuenwalde/Graf ZahlGraf von Neuenwaldejac)Vornamen aa)Vornamen werden vor der Normalisierung von Zeichen über vorkommende Leerzeichen von der Auskunft gebenden Stelle separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister gemäß DSMeld-Blatt 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung.bb)Beispiele Vornamen im Melderegister (DSMeld-Blatt 0301)Vornamen in den AuswahldatenIm Ergebnis enthalten?Hans Georg ArthurArthurjaGeorgjaHans GeorgjaHans ArthurjaGeorg ArthurjaHans-GeorgneinArthur HansjaHans HeinrichneinAngabe „Name zu Recht nicht vorhanden“neinHans-Georg ArthurArthurjaHans GeorgneinHans ArthurneinHans-GeorgjaArthur HansneinArthur Hans-GeorgjaHans HeinrichneinHans-Georg HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein+Angabe „Name zu Recht nicht vorhanden“jaArthurneinKarl-Heinz ArthurArthurjaKarl HeinzneinKarl ArthurneinKarl-HeinzjaKarlheinzjaArthur KarlneinArthur Karl-HeinzjaKarl HeinrichneinKarl-Heinz HeinrichneinAngabe „Name zu Recht nicht vorhanden“neind)Ordens- und Künstlernamen aa)Ordens- und Künstlernamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen.bb)Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld-Blatt 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.cc)Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne Teil des in den Auswahldaten kenntlich gemachten Ordens- oder Künstlernamens in der Menge der Teile des Ordens- oder Künstlernamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein.dd)Einfache Beispiele Künstlername im MelderegisterKünstlername in den AuswahldatenIm Ergebnis enthalten?AnnaAnnajaDj AnnaneinNancy MüllerNancyjaMüllerjaNancy MüllerjaMüller NancyjaNancy Michelle Müllerneinee)Beispiel für eine kombinierte SucheAusgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“.Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum.Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung.Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert.In der freien Suche werden Familiennamen separiert, d. h. für alle genannten DSMeld-Felder, inkl. Künstlernamen. „Graf“ ist in der Menge der gespeicherten Künstlernamen („Graf“, „von“, „Elba“) enthalten. Somit ergibt sich für die freie Suche für den Familiennamen eine Übereinstimmung.Ergebnis: In der freien Suche erhält man mit den gegebenen Auswahldaten ein Ergebnis.e)Datumsangaben aa)Wenn eine Datumsangabe als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Datumsangabe in der Suchanfrage dem jeweiligen Eintrag im Melderegister exakt entspricht. Dies gilt auch für Datumsangaben mit fehlenden und unvollständigen Angaben gemäß dem DSMeld.bb)Beispiele Datumsangabe in den AuswahldatenEintrag im MelderegisterIm Ergebnis enthalten?0000000017031998nein00031998nein00001998nein00000000ja0000199817031998nein00031998nein00001998ja00000000nein00002001nein0003199817031998nein00031998ja00001998nein00000000nein00002001nein00032001nein1703199817031998ja00031998nein00001998nein00000000nein00002001nein00032001nein17032001neinf)GeburtsdatenFür Geburtsdaten gilt zusätzlich zu den Festlegungen zu „Datumsangaben“, dass durch die Auskunft gebende Stelle bei der Suche mit Geburtsdaten alle Perioden zu früheren Geburtsdaten einzubeziehen sind.g)Geburtszeitraum aa)Die abrufende Stelle darf statt eines konkreten Geburtsdatums einen Geburtszeitraum als Auswahldatum in der Suchanfrage angeben. Ein Geburtszeitraum wird über ein Beginn-Datum und eine Ende-Datum bestimmt. Geburtszeiträume müssen von der Auskunft gebenden Stelle wie folgt interpretiert werden:In das Suchergebnis dürfen ausschließlich Personen eingehen, für die im Melderegister aaa)ein konkretes Geburtsdatum gespeichert ist, das dem Beginn-Datum entspricht,bbb)ein konkretes Geburtsdatum gespeichert ist, das dem Ende-Datum entspricht,ccc)ein konkretes Geburtsdatum gespeichert ist, das einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht,ddd)ein unvollständiges Geburtsdatum YYYY-MM-00 mit fehlenden Tagesangaben gespeichert ist und der erste Tag des Monats MM dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht odereee)ein unvollständiges Geburtsdatum YYYY-00-00 mit fehlenden Tages- und Monatsangaben gespeichert ist und der erste Tag des Jahres YYYY dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht.bb)Personen mit fehlenden Geburtsdaten (0000-00-00) im Melderegister gehen im Kontext der Suche mit Geburtszeiträumen nicht in das Suchergebnis ein.cc)Beispiele Geburtszeitraum in den AuswahldatenGeburtsdatum im Melderegister (DSMeld-Blatt 0601)Im Ergebnis enthalten?Beginn-Datum: 01.03.1998 Ende-Datum: 31.03.199817031998ja00031998ja00001998nein00000000neinBeginn-Datum: 05.03.1998 Ende-Datum: 31.03.199817031998ja00031998nein00001998nein00000000nein00002001neinBeginn-Datum: 05.03.1997 Ende-Datum: 31.03.199817031998ja00031998ja00001998ja00000000nein00002001neinh)Normalisierung von Straßennamen aa)Nach der Normalisierung von Zeichen durch die Auskunft gebende Stelle muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung erfolgen. Es werden abgebildet: aaa)die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,bbb)die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,ccc)die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,ddd)die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“.Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet.bb)Beispiele Straße im Melderegister (DSMeld-Blatt 1205)Normalisierte Form (Melderegister)Straße in den AuswahldatenNormalisierte Form (Auswahldaten)Im Ergebnis enthalten?Lange StraßeLANGESTRASSELange StrasseLANGESTRASSEjaLange Str.LANGESTRASSEjaLangeStrasseLANGESTRASSEjaLange-StrasseLANGESTRASSEjaLanger WegleLANGERWEGLanger WegLANGERWEGjaLange GasseLANGEGASSELange GässleLANGEGASSEjaLange GassleLANGEGASSLEneinKleiner Pl.KLEINERPLATZKleiner PlatzKLEINERPLATZjaPlatz d. RepublikPLATZDREPUBLIKPl. d. RepublikPLDREPUBLIKneinPlatz der RepublikPLATZDERREPUBLIKneine.t.a.-hoffmann- promenadeETAHOFFMANN PROMENADEeta-hoffmann promenadeETAHOFFMANN PROMENADEjai)Hausnummern aa)Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen.bb)Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur aaa)Hausnummer (nach DSMeld-Blatt 1206),bbb)Hausnummer – Buchstabe/Zusatzziffern – (nach DSMeld-Blatt 1208) und/oderccc)Hausnummer – Teilnummer – (nach DSMeld-Blatt 1209)als Auswahldaten eingesetzt werden, müssen die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen daher eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen.cc)Beispiele Hausnummer in den AuswahldatenHausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209)Im Ergebnis enthalten?1717ja17 aja17 1/3ja17 a 1/3ja18nein18 anein17 a17nein17 aja17 1/3nein17 a 1/3ja18nein18 aneinA17nein17 aja17 1/3nein17 a 1/3ja18nein18 ajaj)Hausnummernbereiche aa)Die abrufende Stelle darf statt einer konkreten Hausnummer (nach den DSMeld-Blättern 1206, 1208 und 1209) einen Hausnummernbereich als Auswahldatum in der Suchanfrage angeben. Ein Hausnummernbereich wird über eine Beginn- und eine End-Angabe für eine Hausnummer bestimmt. Hausnummernbereiche müssen von der Auskunft gebenden Stelle so interpretiert werden, dass in das Suchergebnis ausschließlich Personen eingehen, für die im Melderegister zur Hausnummer nach DSMeld-Blatt 1206 ein Wert gespeichert ist, der sich in dem als Auswahldatum angegebenen Hausnummernbereich befindet. Für die Person dürfen beliebige Werte in den DSMeld-Feldern 1208 und 1209 im Melderegister gespeichert sein.bb)Beispiele Hausnummernbereich in den AuswahldatenHausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209)Im Ergebnis enthalten?Beginn-Angabe: 3 End-Angabe: 123 aja5ja6 aja7 1/3ja10 B 1/5ja12 ajak)Verwendung von AuswahldatenAlle in der Suchanfrage angegebenen Auswahldaten sind für die Suche im Melderegister zu verwenden. Ergebnisse dürfen somit nicht anhand einer Teilmenge der in der Suchanfrage übergebenen Auswahldaten ermittelt werden. Grundsätzlich muss für jedes in einer Suchanfrage enthaltene Auswahldatum in einem bestimmten DSMeld-Feld im Melderegister gesucht werden. Es besteht eine Eins-zu-Eins-Beziehung zwischen einem Auswahldaten-Feld in der Suchanfrage und einem DSMeld-Feld im Melderegister. Darüber hinaus müssen alle weiteren in der Suchanfrage enthaltenen Angaben zur Steuerung der Suche und zum Umfang der Auskunft berücksichtigt werden. Normalisierung von Zeichen aa)Alle Auswahldaten nach § 7 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0201a, 0203a, 0301 bis 0303, 0501, 0502, 0602, 1203, 1204, 1205, 1211, 1212, 1233, 1408, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022) normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln.bb)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Sœrensen (DSMeld-Blatt 0101a)Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist.SörensenjaSoerensenjaSœrensenjaSorensennein Alle Auswahldaten nach § 7 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0201a, 0203a, 0301 bis 0303, 0501, 0502, 0602, 1203, 1204, 1205, 1211, 1212, 1233, 1408, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022) normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln. Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Sœrensen (DSMeld-Blatt 0101a)Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist.SörensenjaSoerensenjaSœrensenjaSorensennein Familienname aa)Familiennamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen.bb)Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld-Blatt 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.cc)Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne in den Auswahldaten angegebene Teil des Familiennamens in der Menge der Teile des Familiennamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein.dd)Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von NeuenwaldeGrafjaNeuenwaldejavon Neuenwalde GrafjaGraf von NeuenwaldejaGraf vom NeuenwaldeneinNeuenwalde GrafjaMüller LüdenscheidtMüllerjaLüdenscheidt MüllerjaMüller LüdenscheidtjaMüller Lodenbeck Lüdenscheidtneinvon NeuenwaldeGraf von NeuenwaldeneinKünstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Kaiser von MallorcaKaiserjaGraf ZahlGraf von NeuenwaldeneinFamilienname im Melderegister/ Künstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?von Neuenwalde/Graf ZahlGraf von Neuenwaldeja Familiennamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen. Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld-Blatt 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne in den Auswahldaten angegebene Teil des Familiennamens in der Menge der Teile des Familiennamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein. Beispiele Familienname im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Graf von NeuenwaldeGrafjaNeuenwaldejavon Neuenwalde GrafjaGraf von NeuenwaldejaGraf vom NeuenwaldeneinNeuenwalde GrafjaMüller LüdenscheidtMüllerjaLüdenscheidt MüllerjaMüller LüdenscheidtjaMüller Lodenbeck Lüdenscheidtneinvon NeuenwaldeGraf von NeuenwaldeneinKünstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?Kaiser von MallorcaKaiserjaGraf ZahlGraf von NeuenwaldeneinFamilienname im Melderegister/ Künstlername im MelderegisterFamilienname in den AuswahldatenIm Ergebnis enthalten?von Neuenwalde/Graf ZahlGraf von Neuenwaldeja Vornamen aa)Vornamen werden vor der Normalisierung von Zeichen über vorkommende Leerzeichen von der Auskunft gebenden Stelle separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister gemäß DSMeld-Blatt 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung.bb)Beispiele Vornamen im Melderegister (DSMeld-Blatt 0301)Vornamen in den AuswahldatenIm Ergebnis enthalten?Hans Georg ArthurArthurjaGeorgjaHans GeorgjaHans ArthurjaGeorg ArthurjaHans-GeorgneinArthur HansjaHans HeinrichneinAngabe „Name zu Recht nicht vorhanden“neinHans-Georg ArthurArthurjaHans GeorgneinHans ArthurneinHans-GeorgjaArthur HansneinArthur Hans-GeorgjaHans HeinrichneinHans-Georg HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein+Angabe „Name zu Recht nicht vorhanden“jaArthurneinKarl-Heinz ArthurArthurjaKarl HeinzneinKarl ArthurneinKarl-HeinzjaKarlheinzjaArthur KarlneinArthur Karl-HeinzjaKarl HeinrichneinKarl-Heinz HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein Vornamen werden vor der Normalisierung von Zeichen über vorkommende Leerzeichen von der Auskunft gebenden Stelle separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister gemäß DSMeld-Blatt 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung. Beispiele Vornamen im Melderegister (DSMeld-Blatt 0301)Vornamen in den AuswahldatenIm Ergebnis enthalten?Hans Georg ArthurArthurjaGeorgjaHans GeorgjaHans ArthurjaGeorg ArthurjaHans-GeorgneinArthur HansjaHans HeinrichneinAngabe „Name zu Recht nicht vorhanden“neinHans-Georg ArthurArthurjaHans GeorgneinHans ArthurneinHans-GeorgjaArthur HansneinArthur Hans-GeorgjaHans HeinrichneinHans-Georg HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein+Angabe „Name zu Recht nicht vorhanden“jaArthurneinKarl-Heinz ArthurArthurjaKarl HeinzneinKarl ArthurneinKarl-HeinzjaKarlheinzjaArthur KarlneinArthur Karl-HeinzjaKarl HeinrichneinKarl-Heinz HeinrichneinAngabe „Name zu Recht nicht vorhanden“nein Ordens- und Künstlernamen aa)Ordens- und Künstlernamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen.bb)Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld-Blatt 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.cc)Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne Teil des in den Auswahldaten kenntlich gemachten Ordens- oder Künstlernamens in der Menge der Teile des Ordens- oder Künstlernamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein.dd)Einfache Beispiele Künstlername im MelderegisterKünstlername in den AuswahldatenIm Ergebnis enthalten?AnnaAnnajaDj AnnaneinNancy MüllerNancyjaMüllerjaNancy MüllerjaMüller NancyjaNancy Michelle Müllerneinee)Beispiel für eine kombinierte SucheAusgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“.Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum.Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung.Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert.In der freien Suche werden Familiennamen separiert, d. h. für alle genannten DSMeld-Felder, inkl. Künstlernamen. „Graf“ ist in der Menge der gespeicherten Künstlernamen („Graf“, „von“, „Elba“) enthalten. Somit ergibt sich für die freie Suche für den Familiennamen eine Übereinstimmung.Ergebnis: In der freien Suche erhält man mit den gegebenen Auswahldaten ein Ergebnis. Ordens- und Künstlernamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen. Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld-Blatt 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne Teil des in den Auswahldaten kenntlich gemachten Ordens- oder Künstlernamens in der Menge der Teile des Ordens- oder Künstlernamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein. Einfache Beispiele Künstlername im MelderegisterKünstlername in den AuswahldatenIm Ergebnis enthalten?AnnaAnnajaDj AnnaneinNancy MüllerNancyjaMüllerjaNancy MüllerjaMüller NancyjaNancy Michelle Müllernein Beispiel für eine kombinierte Suche Ausgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“. Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum. Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung. Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert. In der freien Suche werden Familiennamen separiert, d. h. für alle genannten DSMeld-Felder, inkl. Künstlernamen. „Graf“ ist in der Menge der gespeicherten Künstlernamen („Graf“, „von“, „Elba“) enthalten. Somit ergibt sich für die freie Suche für den Familiennamen eine Übereinstimmung. Ergebnis: In der freien Suche erhält man mit den gegebenen Auswahldaten ein Ergebnis. Datumsangaben aa)Wenn eine Datumsangabe als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Datumsangabe in der Suchanfrage dem jeweiligen Eintrag im Melderegister exakt entspricht. Dies gilt auch für Datumsangaben mit fehlenden und unvollständigen Angaben gemäß dem DSMeld.bb)Beispiele Datumsangabe in den AuswahldatenEintrag im MelderegisterIm Ergebnis enthalten?0000000017031998nein00031998nein00001998nein00000000ja0000199817031998nein00031998nein00001998ja00000000nein00002001nein0003199817031998nein00031998ja00001998nein00000000nein00002001nein00032001nein1703199817031998ja00031998nein00001998nein00000000nein00002001nein00032001nein17032001nein Wenn eine Datumsangabe als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Datumsangabe in der Suchanfrage dem jeweiligen Eintrag im Melderegister exakt entspricht. Dies gilt auch für Datumsangaben mit fehlenden und unvollständigen Angaben gemäß dem DSMeld. Beispiele Datumsangabe in den AuswahldatenEintrag im MelderegisterIm Ergebnis enthalten?0000000017031998nein00031998nein00001998nein00000000ja0000199817031998nein00031998nein00001998ja00000000nein00002001nein0003199817031998nein00031998ja00001998nein00000000nein00002001nein00032001nein1703199817031998ja00031998nein00001998nein00000000nein00002001nein00032001nein17032001nein Geburtsdaten Für Geburtsdaten gilt zusätzlich zu den Festlegungen zu „Datumsangaben“, dass durch die Auskunft gebende Stelle bei der Suche mit Geburtsdaten alle Perioden zu früheren Geburtsdaten einzubeziehen sind. Geburtszeitraum aa)Die abrufende Stelle darf statt eines konkreten Geburtsdatums einen Geburtszeitraum als Auswahldatum in der Suchanfrage angeben. Ein Geburtszeitraum wird über ein Beginn-Datum und eine Ende-Datum bestimmt. Geburtszeiträume müssen von der Auskunft gebenden Stelle wie folgt interpretiert werden:In das Suchergebnis dürfen ausschließlich Personen eingehen, für die im Melderegister aaa)ein konkretes Geburtsdatum gespeichert ist, das dem Beginn-Datum entspricht,bbb)ein konkretes Geburtsdatum gespeichert ist, das dem Ende-Datum entspricht,ccc)ein konkretes Geburtsdatum gespeichert ist, das einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht,ddd)ein unvollständiges Geburtsdatum YYYY-MM-00 mit fehlenden Tagesangaben gespeichert ist und der erste Tag des Monats MM dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht odereee)ein unvollständiges Geburtsdatum YYYY-00-00 mit fehlenden Tages- und Monatsangaben gespeichert ist und der erste Tag des Jahres YYYY dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht.bb)Personen mit fehlenden Geburtsdaten (0000-00-00) im Melderegister gehen im Kontext der Suche mit Geburtszeiträumen nicht in das Suchergebnis ein.cc)Beispiele Geburtszeitraum in den AuswahldatenGeburtsdatum im Melderegister (DSMeld-Blatt 0601)Im Ergebnis enthalten?Beginn-Datum: 01.03.1998 Ende-Datum: 31.03.199817031998ja00031998ja00001998nein00000000neinBeginn-Datum: 05.03.1998 Ende-Datum: 31.03.199817031998ja00031998nein00001998nein00000000nein00002001neinBeginn-Datum: 05.03.1997 Ende-Datum: 31.03.199817031998ja00031998ja00001998ja00000000nein00002001nein Die abrufende Stelle darf statt eines konkreten Geburtsdatums einen Geburtszeitraum als Auswahldatum in der Suchanfrage angeben. Ein Geburtszeitraum wird über ein Beginn-Datum und eine Ende-Datum bestimmt. Geburtszeiträume müssen von der Auskunft gebenden Stelle wie folgt interpretiert werden: In das Suchergebnis dürfen ausschließlich Personen eingehen, für die im Melderegister aaa)ein konkretes Geburtsdatum gespeichert ist, das dem Beginn-Datum entspricht,bbb)ein konkretes Geburtsdatum gespeichert ist, das dem Ende-Datum entspricht,ccc)ein konkretes Geburtsdatum gespeichert ist, das einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht,ddd)ein unvollständiges Geburtsdatum YYYY-MM-00 mit fehlenden Tagesangaben gespeichert ist und der erste Tag des Monats MM dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht odereee)ein unvollständiges Geburtsdatum YYYY-00-00 mit fehlenden Tages- und Monatsangaben gespeichert ist und der erste Tag des Jahres YYYY dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht. ein konkretes Geburtsdatum gespeichert ist, das dem Beginn-Datum entspricht, ein konkretes Geburtsdatum gespeichert ist, das dem Ende-Datum entspricht, ein konkretes Geburtsdatum gespeichert ist, das einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht, ein unvollständiges Geburtsdatum YYYY-MM-00 mit fehlenden Tagesangaben gespeichert ist und der erste Tag des Monats MM dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht oder ein unvollständiges Geburtsdatum YYYY-00-00 mit fehlenden Tages- und Monatsangaben gespeichert ist und der erste Tag des Jahres YYYY dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht. Personen mit fehlenden Geburtsdaten (0000-00-00) im Melderegister gehen im Kontext der Suche mit Geburtszeiträumen nicht in das Suchergebnis ein. Beispiele Geburtszeitraum in den AuswahldatenGeburtsdatum im Melderegister (DSMeld-Blatt 0601)Im Ergebnis enthalten?Beginn-Datum: 01.03.1998 Ende-Datum: 31.03.199817031998ja00031998ja00001998nein00000000neinBeginn-Datum: 05.03.1998 Ende-Datum: 31.03.199817031998ja00031998nein00001998nein00000000nein00002001neinBeginn-Datum: 05.03.1997 Ende-Datum: 31.03.199817031998ja00031998ja00001998ja00000000nein00002001nein Normalisierung von Straßennamen aa)Nach der Normalisierung von Zeichen durch die Auskunft gebende Stelle muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung erfolgen. Es werden abgebildet: aaa)die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,bbb)die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,ccc)die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,ddd)die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“.Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet.bb)Beispiele Straße im Melderegister (DSMeld-Blatt 1205)Normalisierte Form (Melderegister)Straße in den AuswahldatenNormalisierte Form (Auswahldaten)Im Ergebnis enthalten?Lange StraßeLANGESTRASSELange StrasseLANGESTRASSEjaLange Str.LANGESTRASSEjaLangeStrasseLANGESTRASSEjaLange-StrasseLANGESTRASSEjaLanger WegleLANGERWEGLanger WegLANGERWEGjaLange GasseLANGEGASSELange GässleLANGEGASSEjaLange GassleLANGEGASSLEneinKleiner Pl.KLEINERPLATZKleiner PlatzKLEINERPLATZjaPlatz d. RepublikPLATZDREPUBLIKPl. d. RepublikPLDREPUBLIKneinPlatz der RepublikPLATZDERREPUBLIKneine.t.a.-hoffmann- promenadeETAHOFFMANN PROMENADEeta-hoffmann promenadeETAHOFFMANN PROMENADEja Nach der Normalisierung von Zeichen durch die Auskunft gebende Stelle muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung erfolgen. Es werden abgebildet: aaa)die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,bbb)die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,ccc)die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,ddd)die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“. die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“, die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“, die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“, die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“. Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet. Beispiele Straße im Melderegister (DSMeld-Blatt 1205)Normalisierte Form (Melderegister)Straße in den AuswahldatenNormalisierte Form (Auswahldaten)Im Ergebnis enthalten?Lange StraßeLANGESTRASSELange StrasseLANGESTRASSEjaLange Str.LANGESTRASSEjaLangeStrasseLANGESTRASSEjaLange-StrasseLANGESTRASSEjaLanger WegleLANGERWEGLanger WegLANGERWEGjaLange GasseLANGEGASSELange GässleLANGEGASSEjaLange GassleLANGEGASSLEneinKleiner Pl.KLEINERPLATZKleiner PlatzKLEINERPLATZjaPlatz d. RepublikPLATZDREPUBLIKPl. d. RepublikPLDREPUBLIKneinPlatz der RepublikPLATZDERREPUBLIKneine.t.a.-hoffmann- promenadeETAHOFFMANN PROMENADEeta-hoffmann promenadeETAHOFFMANN PROMENADEja Hausnummern aa)Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen.bb)Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur aaa)Hausnummer (nach DSMeld-Blatt 1206),bbb)Hausnummer – Buchstabe/Zusatzziffern – (nach DSMeld-Blatt 1208) und/oderccc)Hausnummer – Teilnummer – (nach DSMeld-Blatt 1209)als Auswahldaten eingesetzt werden, müssen die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen daher eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen.cc)Beispiele Hausnummer in den AuswahldatenHausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209)Im Ergebnis enthalten?1717ja17 aja17 1/3ja17 a 1/3ja18nein18 anein17 a17nein17 aja17 1/3nein17 a 1/3ja18nein18 aneinA17nein17 aja17 1/3nein17 a 1/3ja18nein18 aja Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen. Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur aaa)Hausnummer (nach DSMeld-Blatt 1206),bbb)Hausnummer – Buchstabe/Zusatzziffern – (nach DSMeld-Blatt 1208) und/oderccc)Hausnummer – Teilnummer – (nach DSMeld-Blatt 1209) Hausnummer (nach DSMeld-Blatt 1206), Hausnummer – Buchstabe/Zusatzziffern – (nach DSMeld-Blatt 1208) und/oder Hausnummer – Teilnummer – (nach DSMeld-Blatt 1209) als Auswahldaten eingesetzt werden, müssen die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen daher eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen. Beispiele Hausnummer in den AuswahldatenHausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209)Im Ergebnis enthalten?1717ja17 aja17 1/3ja17 a 1/3ja18nein18 anein17 a17nein17 aja17 1/3nein17 a 1/3ja18nein18 aneinA17nein17 aja17 1/3nein17 a 1/3ja18nein18 aja Hausnummernbereiche aa)Die abrufende Stelle darf statt einer konkreten Hausnummer (nach den DSMeld-Blättern 1206, 1208 und 1209) einen Hausnummernbereich als Auswahldatum in der Suchanfrage angeben. Ein Hausnummernbereich wird über eine Beginn- und eine End-Angabe für eine Hausnummer bestimmt. Hausnummernbereiche müssen von der Auskunft gebenden Stelle so interpretiert werden, dass in das Suchergebnis ausschließlich Personen eingehen, für die im Melderegister zur Hausnummer nach DSMeld-Blatt 1206 ein Wert gespeichert ist, der sich in dem als Auswahldatum angegebenen Hausnummernbereich befindet. Für die Person dürfen beliebige Werte in den DSMeld-Feldern 1208 und 1209 im Melderegister gespeichert sein.bb)Beispiele Hausnummernbereich in den AuswahldatenHausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209)Im Ergebnis enthalten?Beginn-Angabe: 3 End-Angabe: 123 aja5ja6 aja7 1/3ja10 B 1/5ja12 aja Die abrufende Stelle darf statt einer konkreten Hausnummer (nach den DSMeld-Blättern 1206, 1208 und 1209) einen Hausnummernbereich als Auswahldatum in der Suchanfrage angeben. Ein Hausnummernbereich wird über eine Beginn- und eine End-Angabe für eine Hausnummer bestimmt. Hausnummernbereiche müssen von der Auskunft gebenden Stelle so interpretiert werden, dass in das Suchergebnis ausschließlich Personen eingehen, für die im Melderegister zur Hausnummer nach DSMeld-Blatt 1206 ein Wert gespeichert ist, der sich in dem als Auswahldatum angegebenen Hausnummernbereich befindet. Für die Person dürfen beliebige Werte in den DSMeld-Feldern 1208 und 1209 im Melderegister gespeichert sein. Beispiele Hausnummernbereich in den AuswahldatenHausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209)Im Ergebnis enthalten?Beginn-Angabe: 3 End-Angabe: 123 aja5ja6 aja7 1/3ja10 B 1/5ja12 aja Verwendung von Auswahldaten Alle in der Suchanfrage angegebenen Auswahldaten sind für die Suche im Melderegister zu verwenden. Ergebnisse dürfen somit nicht anhand einer Teilmenge der in der Suchanfrage übergebenen Auswahldaten ermittelt werden. Grundsätzlich muss für jedes in einer Suchanfrage enthaltene Auswahldatum in einem bestimmten DSMeld-Feld im Melderegister gesucht werden. Es besteht eine Eins-zu-Eins-Beziehung zwischen einem Auswahldaten-Feld in der Suchanfrage und einem DSMeld-Feld im Melderegister. Darüber hinaus müssen alle weiteren in der Suchanfrage enthaltenen Angaben zur Steuerung der Suche und zum Umfang der Auskunft berücksichtigt werden.
+In der Personensuche hat die abrufende Stelle stets einen amtlichen Gemeindeschlüssel anzugeben, mit dem ein Wohnort der angefragten Person und damit eine bestimmte Meldebehörde für die Bearbeitung der Anfrage als Auskunft gebende Stelle adressiert werden kann. Die Angabe mehrerer amtlicher Gemeindeschlüssel oder die Nichtangabe des amtlichen Gemeindeschlüssels führen zur Rückweisung der Anfragenachricht.
 
-7. Zu § 7 Absatz 7 (Platzhalter)a)Die abrufende Stelle darf die Platzhalterzeichen „?“ und „*“ für alle Auswahldaten zu Namen und Straßenbezeichnungen in der Suchanfrage verwenden. Die Platzhalter müssen von der Auskunft gebenden Stelle so interpretiert werden, dass aa)das ? genau einem beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht,bb)das * 0 bis n beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht, wobei n eine beliebige Anzahl repräsentiert.Die Auswertung von Platzhaltern muss für die folgenden in § 7 Absatz 1 genannten Auswahldaten ermöglicht werden: Blattnummer des DSMeld (Datenblatt) 0101a, 0201a, 0203a, 0301, 0302, 0303, 0501, 0502 und 1205.b)Platzhalterzeichen werden auf die normalisierten Auswahldaten angewandt. Im Kontext von Namensfeldern, für die eine Separierung erfolgt, wird die Suche mit Platzhalterzeichen somit auf die einzelnen, separierten Namen, ohne Berücksichtigung der Reihenfolge der Namen, angewandt. Bestimmte Buchstaben wie beispielsweise „ß“ oder „œ“ werden auf mehr als ein Zeichen in der Normalform abgebildet (bei diesen Beispielen auf „SS“ und „OE“). Die Verwendung eines „?“ führt nur dann zu einer Übereinstimmung, wenn der jeweilige Buchstabe in der Normalform ebenfalls nur auf ein Zeichen abgebildet wird.c)Für die Nutzung von Platzhalterzeichen gilt, dass aa)das Suchkriterium nicht ausschließlich aus einem oder mehreren Platzhalterzeichen bestehen darf (Beispiele: Suchparameter mit den alleinigen Werten „*“, „**“, „*?*“, „??“ usw. sind unzulässig),bb)Platzhalterzeichen im Suchkriterium nicht an erster Stelle auftreten dürfen,cc)Platzhalterzeichen in einem Suchkriterium mehrfach verwendet werden dürfen.d)Beispiele Namen im MelderegisterNamen in den AuswahldatenIm Ergebnis enthalten?Meyer (DSMeld-Blatt 0101a)Me?erjaMe*erjaMeier (DSMeld-Blatt 0101a)Me?erjaMe*erjaMeer (DSMeld-Blatt 0101a)Me?erneinMe*erjaMeier-Müller (DSMeld-Blatt 0101a)Meier?MüllerneinMe*erjaMeiermüller (DSMeld-Blatt 0101a)Meier?MüllerneinMe*erjaMeier Müller (DSMeld-Blatt 0101a)Meier?MüllerneinMe*erjaMe*lerneinHans Georg Arthur (DSMeld-Blatt 0301)Han*ichneinHa*sjaHans G*gjaHans*GeorgneinHans?GeorgneinSœrensen (DSMeld-Blatt 0101a)S*rensenjaS?rensenneinSo?rensenjaHinweis: Technisch ist nicht ermittelbar, ob es sich um ein kombiniertes Zeichen handelt. Die abrufende Stelle darf die Platzhalterzeichen „?“ und „*“ für alle Auswahldaten zu Namen und Straßenbezeichnungen in der Suchanfrage verwenden. Die Platzhalter müssen von der Auskunft gebenden Stelle so interpretiert werden, dass aa)das ? genau einem beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht,bb)das * 0 bis n beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht, wobei n eine beliebige Anzahl repräsentiert. das ? genau einem beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht, das * 0 bis n beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht, wobei n eine beliebige Anzahl repräsentiert. Die Auswertung von Platzhaltern muss für die folgenden in § 7 Absatz 1 genannten Auswahldaten ermöglicht werden: Blattnummer des DSMeld (Datenblatt) 0101a, 0201a, 0203a, 0301, 0302, 0303, 0501, 0502 und 1205. Platzhalterzeichen werden auf die normalisierten Auswahldaten angewandt. Im Kontext von Namensfeldern, für die eine Separierung erfolgt, wird die Suche mit Platzhalterzeichen somit auf die einzelnen, separierten Namen, ohne Berücksichtigung der Reihenfolge der Namen, angewandt. Bestimmte Buchstaben wie beispielsweise „ß“ oder „œ“ werden auf mehr als ein Zeichen in der Normalform abgebildet (bei diesen Beispielen auf „SS“ und „OE“). Die Verwendung eines „?“ führt nur dann zu einer Übereinstimmung, wenn der jeweilige Buchstabe in der Normalform ebenfalls nur auf ein Zeichen abgebildet wird. Für die Nutzung von Platzhalterzeichen gilt, dass aa)das Suchkriterium nicht ausschließlich aus einem oder mehreren Platzhalterzeichen bestehen darf (Beispiele: Suchparameter mit den alleinigen Werten „*“, „**“, „*?*“, „??“ usw. sind unzulässig),bb)Platzhalterzeichen im Suchkriterium nicht an erster Stelle auftreten dürfen,cc)Platzhalterzeichen in einem Suchkriterium mehrfach verwendet werden dürfen. das Suchkriterium nicht ausschließlich aus einem oder mehreren Platzhalterzeichen bestehen darf (Beispiele: Suchparameter mit den alleinigen Werten „*“, „**“, „*?*“, „??“ usw. sind unzulässig), Platzhalterzeichen im Suchkriterium nicht an erster Stelle auftreten dürfen, Platzhalterzeichen in einem Suchkriterium mehrfach verwendet werden dürfen. Beispiele Namen im MelderegisterNamen in den AuswahldatenIm Ergebnis enthalten?Meyer (DSMeld-Blatt 0101a)Me?erjaMe*erjaMeier (DSMeld-Blatt 0101a)Me?erjaMe*erjaMeer (DSMeld-Blatt 0101a)Me?erneinMe*erjaMeier-Müller (DSMeld-Blatt 0101a)Meier?MüllerneinMe*erjaMeiermüller (DSMeld-Blatt 0101a)Meier?MüllerneinMe*erjaMeier Müller (DSMeld-Blatt 0101a)Meier?MüllerneinMe*erjaMe*lerneinHans Georg Arthur (DSMeld-Blatt 0301)Han*ichneinHa*sjaHans G*gjaHans*GeorgneinHans?GeorgneinSœrensen (DSMeld-Blatt 0101a)S*rensenjaS?rensenneinSo?rensenjaHinweis: Technisch ist nicht ermittelbar, ob es sich um ein kombiniertes Zeichen handelt.
+3. Zu § 1 Absatz 5 Satz 2
 
-8. Zu § 11 (Vorgaben zu Feldlängenbegrenzungen) Für die in der Suchanfrage zur abrufenden Stelle enthaltenen Felder a)Aktenzeichen,b)Anlass des Abrufs,c)Anwenderkennung undd)Behördenname Aktenzeichen, Anlass des Abrufs, Anwenderkennung und Behördenname wird jeweils für diese Felder die maximale Länge auf 120 Zeichen begrenzt. Die Auskunft gebende Stelle muss sicherstellen, dass diese Daten mit bis zu 120 Zeichen verarbeitet werden können.
+In der freien Suche kann in den Datenbeständen einer oder mehrerer Meldebehörden gesucht werden. Der Suchbereich, der durch Festlegung amtlicher Gemeindeschlüssel seitens der abrufenden Stelle bestimmt werden muss, kann sich auf eine Gemeinde, einen Kreis, einen Regierungsbezirk oder ein Bundesland erstrecken. Sofern eine Suche in einem Suchbereich erfolgen soll, der über eine Gemeinde hinausgeht, legt das angefragte Land die Voraussetzungen fest, unter denen eine solche Suche erfolgen kann. Dies kann dazu führen, dass entweder die Suche an den betreffenden Landesbestand zu adressieren ist oder mehrere Nachrichten in Abhängigkeit von der Zahl der betroffenen Meldebehörden erforderlich werden. Nachfolgend ist nach entsprechender Mitteilung durch die Länder informatorisch aufgelistet, wie zum Stichtag 1. Mai 2022 eine Suche über den Datenbestand einer einzelnen Meldebehörde hinaus erfolgen kann:
+
+a) Baden-Württemberg
+
+In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.
+
+b) Bayern
+
+Entsprechend dem Suchbereich, der in der Anfrage übermittelt wird und unter Berücksichtigung der zulässigen Auswahldaten kann eine Suche auch über den Bereich einer einzelnen Meldebehörde hinaus erfolgen.
+
+c) Berlin
+
+Für die freie Suche im Datenbestand des Landes Berlin erfolgt der Abruf stets aus dem zentralen elektronischen Melderegister, das sämtliche Meldedaten des Landes enthält.
+
+d) Brandenburg
+
+Für die Suche in den Datenbeständen einer oder mehrerer Meldebehörden im Land Brandenburg kann durch die Möglichkeit der Regionalisierung der Suche entweder eine Gemeinde (Gemeindeschlüssel) oder ein Landkreis/kreisfreie Stadt oder für eine Suche über den gesamten Datenbestand des Landesmelderegisters Brandenburg das Bundesland Brandenburg ausgewählt werden. Die Ergebnisliste enthält die anhand der Auswahldaten ermittelten Datensätze im ausgewählten Suchbereich.
+
+e) Bremen
+
+Für die Suche in den Datenbeständen des Landes Bremen ist sowohl eine gemeindescharfe Suche über den Gemeindeschlüssel als auch eine landesweite Suche über den gesamten Datenbestand des Landesmelderegisters möglich.
+
+f) Hamburg
+
+Hamburg ist Einheitsgemeinde, daher ist bereits die jetzige Suche eine Suche über den gesamten Datenbestand.
+
+g) Hessen
+
+In Hessen wird die über den Datenbestand einer Gemeinde hinausgehende Suche ausschließlich den in § 34 Absatz 4 Satz 1 Bundesmeldegesetz genannten Behörden ermöglicht. Für sonstige öffentliche Stellen gilt, dass die Suche in den Datenbeständen der Meldebehörden der Adressierung der Nachrichten an die betroffene Gemeinde (Gemeindeschlüssel) bedarf. Die regionale Suche in einem Landkreis oder Regierungsbezirk kann nur mittels einzelner Nachrichten der anfragenden Stelle an die betreffenden Gemeinden dieser Region realisiert werden, die hessenweite Suche entsprechend nur durch die Abfrage bei jeder einzelnen Meldebehörde.
+
+h) Mecklenburg-Vorpommern
+
+In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.
+
+i) Niedersachsen
+
+Für die Suche in den Datenbeständen einer oder mehrerer Meldebehörden im Land Niedersachsen kann durch die Möglichkeit der Regionalisierung der Suche entweder eine Gemeinde (Gemeindeschlüssel oder Name) oder ein Landkreis/kreisfreie Stadt oder für eine Suche über den gesamten Datenbestand des Landesmelderegisters das Bundesland Niedersachsen ausgewählt werden. Die Ergebnisliste enthält die anhand der Auswahldaten ermittelten Datensätze im ausgewählten Suchbereich.
+
+j) Nordrhein-Westfalen
+
+Die Suche in den Datenbeständen der Meldebehörden in Nordrhein-Westfalen bedarf der Adressierung der Nachrichten an die betroffene Gemeinde (Gemeindeschlüssel). Die regionale Suche in einem Landkreis oder Regierungsbezirk wird mittels einzelner Nachrichten der anfragenden Stelle an die betreffenden Gemeinden dieser Region realisiert. Die Ergebnisliste der angefragten Gemeinde enthält die anhand der Auswahldaten ermittelten Datensätze.
+
+k) Rheinland-Pfalz
+
+Die Suche erfolgt entweder gemeindescharf (Gemeindeschlüssel) oder über das Bundesland.
+
+l) Saarland
+
+Die Suche einer Behörde erfolgt nach Auswahl einer Gemeinde in dem jeweiligen Datenbestand. Für die in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden besteht ergänzend die Möglichkeit, nach Auswahl der landesweiten Suche im gesamten Meldebestand des Saarlandes suchen zu können. Die Ergebnisliste enthält alle im Saarland ermittelten Datensätze zur Suchanfrage, wobei die maximale Anzahl der anzuzeigenden Datensätze beschränkt ist. Eine weitere Eingrenzung, zum Beispiel auf Landkreisebene, besteht derzeit nicht.
+
+m) Sachsen
+
+Über die gemeindescharfe Suche hinaus kann auf Ebene des Kreises, des Direktionsbezirks oder des Landes gesucht werden.
+
+n) Sachsen-Anhalt
+
+In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.
+
+o) Schleswig-Holstein
+
+In der freien Suche der Behördenauskunft wird für alle Behörden aus anderen Bundesländern nur der Suchbereich einer Meldebehörde (adressiert durch einen Gemeindeschlüssel) zugelassen.
+
+p) Thüringen
+
+In Thüringen bestehen Suchmöglichkeiten gemeindescharf und über ganz Thüringen ohne Angabe eines konkreten Gemeindeschlüssels unter Verwendung des Suchbereichs in der Anfragenachricht.
+
+4. Zu § 4
+
+a) Normalisierung von Zeichen
+
+aa) Alle Auswahldaten nach § 4 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0301 bis 0303, 0201a, 0203a, 0501, 0502, 1205, 0602, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022)¹ normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln.
+
+bb) Beispiele
+
+| Familienname im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Sœrensen (DSMeld-Blatt 0101a) | Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist. |  |
+| Sörensen | ja |  |
+| Soerensen | ja |  |
+| Sœrensen | ja |  |
+| Sorensen | nein |  |
+
+b) Familiennamen
+
+aa) In jeder Suchanfrage muss von der abrufenden Stelle ein vollständiger Familienname in korrekter Reihenfolge als Auswahldatum angegeben sein. Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld 0101a, 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche durch die Auskunft gebende Stelle herangezogen werden.
+
+bb) Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum angegebene Familienname exakt mit folgenden Daten der Person im Melderegister übereinstimmt:
+
+aaa) dem Familiennamen – unstrukturiert – (DSMeld-Blatt 0101a, 1. oder 2. Periode) oder
+
+bbb) dem Geburtsnamen – unstrukturiert – (DSMeld-Blatt 0201a) oder
+
+ccc) dem Familiennamen vor Änderung – unstrukturiert – (DSMeld-Blatt 0203a) oder
+
+ddd) dem Ordensnamen (DSMeld-Blatt 0501) oder
+
+eee) dem Künstlernamen (DSMeld-Blatt 0502).
+
+cc) Beispiele
+
+| Familienname im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Graf von Neuenwalde | Graf | nein |
+| Neuenwalde | nein |  |
+| von Neuenwalde Graf | nein |  |
+| Graf von Neuenwalde | ja |  |
+| Müller Lüdenscheidt | Müller | nein |
+| Lüdenscheidt Müller | nein |  |
+| Müller Lüdenscheidt | ja |  |
+| von Neuenwalde | Graf von Neuenwalde | nein |
+
+| Künstlername im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Graf von Elba | Graf | nein |
+| Graf Zahl | Graf von Neuenwalde | nein |
+
+c) Vornamen
+
+aa) Vornamen werden vor der Normalisierung von Zeichen von der Auskunft gebenden Stelle über vorkommende Leerzeichen separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister nach DSMeld 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung.
+
+bb) Beispiele
+
+| Vornamen im Melderegister (DSMeld-Blatt 0301) | Vornamen in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Hans Georg Arthur | Arthur | ja |
+| Georg | ja |  |
+| Hans Georg | ja |  |
+| Hans Arthur | ja |  |
+| Georg Arthur | ja |  |
+| Hans-Georg | nein |  |
+| Arthur Hans | ja |  |
+| Hans Heinrich | nein |  |
+| Angabe „Name zu Recht nicht vorhanden“ | nein |  |
+| Hans-Georg Arthur | Arthur | ja |
+| Hans Georg | nein |  |
+|  | Hans Arthur | nein |
+| Hans-Georg | ja |  |
+| Arthur Hans | nein |  |
+| Arthur Hans-Georg | ja |  |
+| Hans Heinrich | nein |  |
+| Hans-Georg Heinrich | nein |  |
+| Angabe „Name zu Recht nicht vorhanden“ | nein |  |
+| + | Angabe „Name zu Recht nicht vorhanden“ | ja |
+| Arthur | nein |  |
+| Karl-Heinz Arthur | Arthur | ja |
+| Karl Heinz | nein |  |
+| Karl Arthur | nein |  |
+| Karl-Heinz | ja |  |
+| Karlheinz | ja |  |
+| Arthur Karl | nein |  |
+| Arthur Karl-Heinz | ja |  |
+| Karl Heinrich | nein |  |
+| Karl-Heinz Heinrich | nein |  |
+| Angabe „Name zu Recht nicht vorhanden“ | nein |  |
+
+d) Ordens- und Künstlernamen
+
+aa) Sofern ein als Auswahldatum kenntlich gemachter Ordens- oder Künstlername in der Suchanfrage genutzt wird, muss dieser durch die abrufende Stelle vollständig und in korrekter Reihenfolge angegeben werden.
+
+bb) In der Personensuche nach § 34a Absatz 2 des Bundesmeldegesetzes darf durch die Auskunft gebende Stelle keine Normalisierung für Ordens- und Künstlernamen erfolgen, die über die Normalisierung von Zeichen hinausgeht.
+
+cc) Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.
+
+dd) Eine Person darf nur dann in das Suchergebnis eingehen, wenn der als Auswahldatum kenntlich gemachte Ordens- oder Künstlername exakt mit folgenden Daten der Person im Melderegister übereinstimmt:
+
+aaa) dem Ordensnamen (DSMeld-Blatt 0501) oder
+
+bbb) dem Künstlernamen (DSMeld-Blatt 0502)
+
+ee) Einfache Beispiele
+
+| Künstlername im Melderegister | Künstlername in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Anna | Anna | ja |
+| Dj Anna | nein |  |
+| Nancy Müller | Nancy | nein |
+| Müller | nein |  |
+| Nancy Müller | ja |  |
+|  | Müller Nancy | nein |
+| Nancy Michelle Müller | nein |  |
+
+ff) Beispiel für eine kombinierte Suche
+
+Ausgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“.
+
+Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum.
+
+Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung.
+
+Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert.
+
+In der Personensuche gilt im Vergleich zur freien Suche eine strengere Vorgabe zum Familiennamen. Hier muss der Familienname in den Auswahldaten exakt mit einem der oben genannten Felder (bzw. Feld-Kombinationen) übereinstimmen. Das Auswahldatum „Graf” stimmt jedoch mit dem gespeicherten Künstlernamen „Graf von Elba“ nicht überein.
+
+Ergebnis: In der Personensuche erhält man kein Ergebnis.
+
+e) Normalisierung von Straßennamen
+
+aa) Nach der Normalisierung von Zeichen muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung durch die Auskunft gebende Stelle erfolgen. Es werden abgebildet:
+
+aaa) die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,
+
+bbb) die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,
+
+ccc) die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,
+
+ddd) die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“.
+
+Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet.
+
+bb) Beispiele
+
+| Straße im Melderegister (DSMeld-Blatt 1205) | Normalisierte Form (Melderegister) | Straße in den Auswahldaten | Normalisierte Form (Auswahldaten) | Im Ergebnis enthalten? |
+| --- | --- | --- | --- | --- |
+| Lange Straße | LANGESTRASSE | Lange Strasse | LANGESTRASSE | ja |
+| Lange Str. | LANGESTRASSE | ja |  |  |
+| LangeStrasse | LANGESTRASSE | ja |  |  |
+| Lange-Strasse | LANGESTRASSE | ja |  |  |
+| Langer Wegle | LANGERWEG | Langer Weg | LANGERWEG | ja |
+| Lange Gasse | LANGEGASSE | Lange Gässle | LANGEGASSE | ja |
+| Lange Gassle | LANGEGASSLE | nein |  |  |
+| Kleiner Pl. | KLEINERPLATZ | Kleiner Platz | KLEINERPLATZ | ja |
+| Platz d. Republik | PLATZDREPUBLIK | Pl. d. Republik | PLDREPUBLIK | nein |
+| Platz der Republik | PLATZDERREPUBLIK | nein |  |  |
+| e.t.a.-hoffmann- promenade | ETAHOFFMANN- PROMENADE | eta-hoffmann promenade | ETAHOFFMANN PROMENADE | ja |
+
+f) Straßennamen
+
+Sofern für die in den Auswahldaten angegebene Straße kein passender Straßenname im Melderegister gefunden wird, muss die Auskunft gebende Stelle die Suchanfrage mit einem entsprechenden Hinweis zurückweisen. Die Suche des Straßennamens im Melderegister muss auf Basis des normalisierten Straßennamens erfolgen.
+
+g) Hausnummern
+
+aa) Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen. Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur
+
+aaa) Hausnummer (gemäß DSMeld-Blatt 1206),
+
+bbb) Hausnummer – Buchstabe/Zusatzziffern – (gemäß DSMeld-Blatt 1208) und/oder
+
+ccc) Hausnummer – Teilnummer – (gemäß DSMeld-Blatt 1209)
+
+als Auswahldaten eingesetzt werden, müssen daher die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen.
+
+bb) Beispiele
+
+| Hausnummer in den Auswahldaten | Hausnummer im Melderegister (DSMeld-Blätter 1206, 1208 und 1209) | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| 17 | 17 | ja |
+| 17 a | ja |  |
+| 17 1/3 | ja |  |
+| 17 a 1/3 | ja |  |
+| 18 | nein |  |
+| 18 a | nein |  |
+| 17 a | 17 | nein |
+| 17 a | ja |  |
+| 17 1/3 | nein |  |
+| 17 a 1/3 | ja |  |
+| 18 | nein |  |
+| 18 a | nein |  |
+| A | 17 | nein |
+| 17 a | ja |  |
+| 17 1/3 | nein |  |
+| 17 a 1/3 | ja |  |
+| 18 | nein |  |
+| 18 a | ja |  |
+
+h) Geburtsdaten
+
+aa) Wenn ein Geburtsdatum als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Angaben zum Geburtsdatum in der Suchanfrage einem zu ihnen gespeicherten Geburtsdatum im Melderegister (einschließlich der Perioden zu früheren Geburtsdaten) exakt entsprechen. Dies gilt auch für Geburtsdaten mit fehlenden und unvollständigen Angaben nach DSMeld-Blatt 0601.
+
+bb) Beispiele
+
+| Geburtsdatum in den Auswahldaten | Geburtsdatum im Melderegister (DSMeld-Blatt 0601) | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| 00000000 | 17031998 | nein |
+| 00031998 | nein |  |
+| 00001998 | nein |  |
+| 00000000 | ja |  |
+| 00001998 | 17031998 | nein |
+| 00031998 | nein |  |
+|  | 00001998 | ja |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+| 00031998 | 17031998 | nein |
+| 00031998 | ja |  |
+| 00001998 | nein |  |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+| 00032001 | nein |  |
+| 17031998 | 17031998 | ja |
+| 00031998 | nein |  |
+| 00001998 | nein |  |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+| 00032001 | nein |  |
+| 17032001 | nein |  |
+
+i) Verwendung von Auswahldaten
+
+Alle in der Suchanfrage angegebenen Auswahldaten sind für die Suche im Melderegister durch die Auskunft gebende Stelle zu verwenden. Ergebnisse dürfen somit nicht anhand einer Teilmenge der in der Suchanfrage übergebenen Auswahldaten ermittelt werden. Grundsätzlich muss für jedes in einer Suchanfrage enthaltene Auswahldatum in einem bestimmten DSMeld-Feld im Melderegister gesucht werden. Es besteht eine Eins-zu-Eins-Beziehung zwischen einem Auswahldaten-Feld in der Suchanfrage und einem DSMeld-Feld im Melderegister. Darüber hinaus müssen alle weiteren in der Suchanfrage enthaltenen Angaben zur Steuerung der Suche und zum Umfang der Auskunft berücksichtigt werden.
+
+5. Zu § 6 Absatz 1 Satz 1 Nummer 6, § 8 Absatz 1 Satz 1 Nummer 11 und § 9 (Verwendung des Identifikationsmerkmals nach § 39 Absatz 2 des Bundesmeldegesetzes)
+
+a) Das Identifikationsmerkmal nach § 39 Absatz 2 des Bundesmeldegesetzes darf keine Rückschlüsse auf die Daten der dahinterliegenden Person zulassen. Die Identifikationsmerkmale dürfen nicht identisch mit den in § 4 des Bundesmeldegesetzes genannten Ordnungsmerkmalen sein. Um seine Eindeutigkeit sicherzustellen, darf ein Identifikationsmerkmal, mindestens für den Zeitraum der Protokollierung, nicht wiederverwendet werden. Die maximale Länge des Identifikationsmerkmals nach § 39 Absatz 2 des Bundesmeldegesetzes wird auf 500 Zeichen begrenzt. Die abrufenden Stellen und die Auskunft gebenden Stellen müssen sicherstellen, dass Identifikationsmerkmale mit bis zu 500 Zeichen verarbeitet werden können.
+
+b) Die abrufende Stelle muss für die Auswahl einer Person aus einer Trefferliste nach § 6 oder Ergebnisliste nach § 8 das übermittelte Identifikationsmerkmal anstelle der fachlichen Personendaten zur Fortführung des Datenabrufs nutzen.
+
+6. Zu § 7
+
+a) Normalisierung von Zeichen
+
+aa) Alle Auswahldaten nach § 7 Absatz 1, die Namen (auch Straßen- und Ortsnamen) darstellen (DSMeld 0101a, 0201a, 0203a, 0301 bis 0303, 0501, 0502, 0602, 1203, 1204, 1205, 1211, 1212, 1233, 1408, 1904), müssen von der Auskunft gebenden Stelle auf der Basis der Vorgaben in Tabelle 9 „Abbildung lateinischer Buchstaben auf Grundbuchstaben analog ICAO“ der DIN-Norm 91379 (Ausgabe August 2022) normalisiert werden. Alle Zeichen, die nicht in der Tabelle 9 der DIN-Norm 91379 (Ausgabe August 2022) auf Grundbuchstaben abgebildet werden, sind zu entfernen. Auswahldaten, die nach der Normalisierung keine Zeichen mehr aufweisen, sind als nicht vorhanden zu behandeln.
+
+bb) Beispiele
+
+| Familienname im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Sœrensen (DSMeld-Blatt 0101a) | Hinweis: Im Folgenden wird angenommen, dass die phonetische Suche deaktiviert ist. |  |
+| Sörensen | ja |  |
+|  | Soerensen | ja |
+| Sœrensen | ja |  |
+| Sorensen | nein |  |
+
+b) Familienname
+
+aa) Familiennamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen.
+
+bb) Im Kontext des als Auswahldatum übermittelten Familiennamens müssen alle im Melderegister nach DSMeld-Blatt 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.
+
+cc) Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne in den Auswahldaten angegebene Teil des Familiennamens in der Menge der Teile des Familiennamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein.
+
+dd) Beispiele
+
+| Familienname im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Graf von Neuenwalde | Graf | ja |
+| Neuenwalde | ja |  |
+| von Neuenwalde Graf | ja |  |
+| Graf von Neuenwalde | ja |  |
+| Graf vom Neuenwalde | nein |  |
+| Neuenwalde Graf | ja |  |
+| Müller Lüdenscheidt | Müller | ja |
+| Lüdenscheidt Müller | ja |  |
+| Müller Lüdenscheidt | ja |  |
+| Müller Lodenbeck Lüdenscheidt | nein |  |
+| von Neuenwalde | Graf von Neuenwalde | nein |
+
+| Künstlername im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Kaiser von Mallorca | Kaiser | ja |
+| Graf Zahl | Graf von Neuenwalde | nein |
+
+| Familienname im Melderegister/ Künstlername im Melderegister | Familienname in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| von Neuenwalde/Graf Zahl | Graf von Neuenwalde | ja |
+
+c) Vornamen
+
+aa) Vornamen werden vor der Normalisierung von Zeichen über vorkommende Leerzeichen von der Auskunft gebenden Stelle separiert. Eine Separierung über vorkommende Bindestriche erfolgt nicht. Ein Bindestrich verbindet einzelne Vornamen somit zu einem Namen. Im Kontext der als Auswahldatum übermittelten Vornamen müssen alle im Melderegister gemäß DSMeld-Blatt 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden. Zur erfolgreichen Identifikation muss jeder einzelne in den Auswahldaten angegebene Vorname in der Menge der zur Person im Melderegister gespeicherten Vornamen vorhanden sein. Die Reihenfolge der Vornamen ist ohne Bedeutung.
+
+bb) Beispiele
+
+| Vornamen im Melderegister (DSMeld-Blatt 0301) | Vornamen in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Hans Georg Arthur | Arthur | ja |
+| Georg | ja |  |
+| Hans Georg | ja |  |
+| Hans Arthur | ja |  |
+|  | Georg Arthur | ja |
+| Hans-Georg | nein |  |
+| Arthur Hans | ja |  |
+| Hans Heinrich | nein |  |
+| Angabe „Name zu Recht nicht vorhanden“ | nein |  |
+| Hans-Georg Arthur | Arthur | ja |
+| Hans Georg | nein |  |
+|  | Hans Arthur | nein |
+| Hans-Georg | ja |  |
+| Arthur Hans | nein |  |
+| Arthur Hans-Georg | ja |  |
+| Hans Heinrich | nein |  |
+| Hans-Georg Heinrich | nein |  |
+| Angabe „Name zu Recht nicht vorhanden“ | nein |  |
+| + | Angabe „Name zu Recht nicht vorhanden“ | ja |
+| Arthur | nein |  |
+| Karl-Heinz Arthur | Arthur | ja |
+| Karl Heinz | nein |  |
+| Karl Arthur | nein |  |
+| Karl-Heinz | ja |  |
+| Karlheinz | ja |  |
+| Arthur Karl | nein |  |
+| Arthur Karl-Heinz | ja |  |
+| Karl Heinrich | nein |  |
+| Karl-Heinz Heinrich | nein |  |
+| Angabe „Name zu Recht nicht vorhanden“ | nein |  |
+
+d) Ordens- und Künstlernamen
+
+aa) Ordens- und Künstlernamen müssen von der Auskunft gebenden Stelle vor der Normalisierung von Zeichen über vorkommende Leerzeichen in einzelne Teile separiert werden. Eine Separierung über vorkommende Bindestriche darf nicht erfolgen.
+
+bb) Im Kontext eines als Auswahldatum kenntlich gemachten Ordens- oder Künstlernamens müssen alle im Melderegister nach DSMeld-Blatt 0501 und 0502 gespeicherten Informationen zur Suche herangezogen werden.
+
+cc) Zur erfolgreichen Identifikation einer Person in der Suche muss jeder einzelne Teil des in den Auswahldaten kenntlich gemachten Ordens- oder Künstlernamens in der Menge der Teile des Ordens- oder Künstlernamens, den die Person im Melderegister besitzt, unabhängig von der Reihenfolge der Teile, vorhanden sein.
+
+dd) Einfache Beispiele
+
+| Künstlername im Melderegister | Künstlername in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Anna | Anna | ja |
+| Dj Anna | nein |  |
+| Nancy Müller | Nancy | ja |
+| Müller | ja |  |
+| Nancy Müller | ja |  |
+| Müller Nancy | ja |  |
+| Nancy Michelle Müller | nein |  |
+
+ee) Beispiel für eine kombinierte Suche
+
+Ausgangssituation: Im Melderegister ist ein Datensatz zu Jochen Dreier gespeichert. Für diesen Datensatz ist in DSMeld-Feld 0301 der Wert „Jochen“ gespeichert und in DSMeld-Feld 0502 der Wert „Graf von Elba“.
+
+Die abrufende Stelle sucht mit Vornamen „Jochen“ als Auswahldatum und mit Familiennamen „Graf“ als Auswahldatum.
+
+Bezüglich des Auswahldatums „Jochen“ greift die Vorgabe zu Vornamen, d. h. es wird in den DSMeld-Feldern 0301 (1. oder 2. Periode), 0302, 0303, 0501 und 0502 nach „Jochen“ gesucht. In DSMeld-Feld 0301 ist „Jochen“ gespeichert. Damit ergibt sich bzgl. des Vornamens eine Übereinstimmung.
+
+Bezüglich des Auswahldatums „Graf“ greift die Vorgabe zum Familiennamen, d. h. es wird in den DSMeld-Feldern 0101a (1. oder 2. Periode), 0201a, 0203a, 0501 und 0502 nach „Graf“ gesucht. In Feld 0501 ist „Graf von Elba“ gespeichert.
+
+In der freien Suche werden Familiennamen separiert, d. h. für alle genannten DSMeld-Felder, inkl. Künstlernamen. „Graf“ ist in der Menge der gespeicherten Künstlernamen („Graf“, „von“, „Elba“) enthalten. Somit ergibt sich für die freie Suche für den Familiennamen eine Übereinstimmung.
+
+Ergebnis: In der freien Suche erhält man mit den gegebenen Auswahldaten ein Ergebnis.
+
+e) Datumsangaben
+
+aa) Wenn eine Datumsangabe als Auswahldatum in einer Suchanfrage angegeben wird, dürfen ausschließlich Personen in das Suchergebnis der Auskunft gebenden Stelle eingehen, bei denen die Datumsangabe in der Suchanfrage dem jeweiligen Eintrag im Melderegister exakt entspricht. Dies gilt auch für Datumsangaben mit fehlenden und unvollständigen Angaben gemäß dem DSMeld.
+
+bb) Beispiele
+
+| Datumsangabe in den Auswahldaten | Eintrag im Melderegister | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| 00000000 | 17031998 | nein |
+| 00031998 | nein |  |
+| 00001998 | nein |  |
+| 00000000 | ja |  |
+| 00001998 | 17031998 | nein |
+| 00031998 | nein |  |
+| 00001998 | ja |  |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+| 00031998 | 17031998 | nein |
+| 00031998 | ja |  |
+| 00001998 | nein |  |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+| 00032001 | nein |  |
+| 17031998 | 17031998 | ja |
+| 00031998 | nein |  |
+| 00001998 | nein |  |
+|  | 00000000 | nein |
+| 00002001 | nein |  |
+| 00032001 | nein |  |
+| 17032001 | nein |  |
+
+f) Geburtsdaten
+
+Für Geburtsdaten gilt zusätzlich zu den Festlegungen zu „Datumsangaben“, dass durch die Auskunft gebende Stelle bei der Suche mit Geburtsdaten alle Perioden zu früheren Geburtsdaten einzubeziehen sind.
+
+g) Geburtszeitraum
+
+aa) Die abrufende Stelle darf statt eines konkreten Geburtsdatums einen Geburtszeitraum als Auswahldatum in der Suchanfrage angeben. Ein Geburtszeitraum wird über ein Beginn-Datum und eine Ende-Datum bestimmt. Geburtszeiträume müssen von der Auskunft gebenden Stelle wie folgt interpretiert werden:
+
+In das Suchergebnis dürfen ausschließlich Personen eingehen, für die im Melderegister
+
+aaa) ein konkretes Geburtsdatum gespeichert ist, das dem Beginn-Datum entspricht,
+
+bbb) ein konkretes Geburtsdatum gespeichert ist, das dem Ende-Datum entspricht,
+
+ccc) ein konkretes Geburtsdatum gespeichert ist, das einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht,
+
+ddd) ein unvollständiges Geburtsdatum YYYY-MM-00 mit fehlenden Tagesangaben gespeichert ist und der erste Tag des Monats MM dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht oder
+
+eee) ein unvollständiges Geburtsdatum YYYY-00-00 mit fehlenden Tages- und Monatsangaben gespeichert ist und der erste Tag des Jahres YYYY dem Beginn-Datum des Geburtszeitraums, dem Ende-Datum oder einem Datum zwischen dem Beginn-Datum und dem Ende-Datum entspricht.
+
+bb) Personen mit fehlenden Geburtsdaten (0000-00-00) im Melderegister gehen im Kontext der Suche mit Geburtszeiträumen nicht in das Suchergebnis ein.
+
+cc) Beispiele
+
+| Geburtszeitraum in den Auswahldaten | Geburtsdatum im Melderegister (DSMeld-Blatt 0601) | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Beginn-Datum: 01.03.1998 Ende-Datum: 31.03.1998 | 17031998 | ja |
+| 00031998 | ja |  |
+| 00001998 | nein |  |
+| 00000000 | nein |  |
+| Beginn-Datum: 05.03.1998 Ende-Datum: 31.03.1998 | 17031998 | ja |
+| 00031998 | nein |  |
+| 00001998 | nein |  |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+| Beginn-Datum: 05.03.1997 Ende-Datum: 31.03.1998 | 17031998 | ja |
+| 00031998 | ja |  |
+| 00001998 | ja |  |
+| 00000000 | nein |  |
+| 00002001 | nein |  |
+
+h) Normalisierung von Straßennamen
+
+aa) Nach der Normalisierung von Zeichen durch die Auskunft gebende Stelle muss für Straßennamen (DSMeld-Blatt 1205) eine zusätzliche Normalisierung erfolgen. Es werden abgebildet:
+
+aaa) die Zeichenfolgen „STRASSE“ und „STR“ auf die Zeichenfolge „STRASSE“,
+
+bbb) die Zeichenfolgen „PLATZ“ und „PL“ auf die Zeichenfolge „PLATZ“,
+
+ccc) die Zeichenfolgen „WEG“ und „WEGLE“ auf die Zeichenfolge „WEG“,
+
+ddd) die Zeichenfolgen „GASSE“ und „GAESSLE“ auf die Zeichenfolge „GASSE“.
+
+Die Abbildung erfolgt nur, wenn sich die jeweilige Zeichenfolge am Ende der Zeichenkette befindet.
+
+bb) Beispiele
+
+| Straße im Melderegister (DSMeld-Blatt 1205) | Normalisierte Form (Melderegister) | Straße in den Auswahldaten | Normalisierte Form (Auswahldaten) | Im Ergebnis enthalten? |
+| --- | --- | --- | --- | --- |
+| Lange Straße | LANGESTRASSE | Lange Strasse | LANGESTRASSE | ja |
+| Lange Str. | LANGESTRASSE | ja |  |  |
+| LangeStrasse | LANGESTRASSE | ja |  |  |
+|  |  | Lange-Strasse | LANGESTRASSE | ja |
+| Langer Wegle | LANGERWEG | Langer Weg | LANGERWEG | ja |
+| Lange Gasse | LANGEGASSE | Lange Gässle | LANGEGASSE | ja |
+| Lange Gassle | LANGEGASSLE | nein |  |  |
+| Kleiner Pl. | KLEINERPLATZ | Kleiner Platz | KLEINERPLATZ | ja |
+| Platz d. Republik | PLATZDREPUBLIK | Pl. d. Republik | PLDREPUBLIK | nein |
+| Platz der Republik | PLATZDERREPUBLIK | nein |  |  |
+| e.t.a.-hoffmann- promenade | ETAHOFFMANN PROMENADE | eta-hoffmann promenade | ETAHOFFMANN PROMENADE | ja |
+
+i) Hausnummern
+
+aa) Für Daten zu Hausnummern, die in einer Suchanfrage als Auswahldaten genutzt werden, gelten gegenüber den zuvor beschriebenen, allgemeinen Vorgaben keine Ausnahmen.
+
+bb) Hausnummern werden wie zum Beispiel „12 B“ oder „12 1/3“ in der Praxis als ein Datum angesehen. Wenn in einer Suchanfrage Daten zur
+
+aaa) Hausnummer (nach DSMeld-Blatt 1206),
+
+bbb) Hausnummer – Buchstabe/Zusatzziffern – (nach DSMeld-Blatt 1208) und/oder
+
+ccc) Hausnummer – Teilnummer – (nach DSMeld-Blatt 1209)
+
+als Auswahldaten eingesetzt werden, müssen die im Suchergebnis der Auskunft gebenden Stelle enthaltenen Personen daher eine Anschrift besitzen, die für jedes als Auswahldatum vorliegende Hausnummernfeld einen übereinstimmenden Wert im Melderegister aufweist. Andererseits darf die Anschrift im Bereich der Hausnummernfelder, die nicht als Auswahldatum in der Suchanfrage genutzt wurden, im Melderegister beliebige Werte aufweisen.
+
+cc) Beispiele
+
+| Hausnummer in den Auswahldaten | Hausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209) | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| 17 | 17 | ja |
+| 17 a | ja |  |
+| 17 1/3 | ja |  |
+| 17 a 1/3 | ja |  |
+| 18 | nein |  |
+| 18 a | nein |  |
+| 17 a | 17 | nein |
+| 17 a | ja |  |
+| 17 1/3 | nein |  |
+| 17 a 1/3 | ja |  |
+| 18 | nein |  |
+| 18 a | nein |  |
+| A | 17 | nein |
+| 17 a | ja |  |
+| 17 1/3 | nein |  |
+| 17 a 1/3 | ja |  |
+| 18 | nein |  |
+| 18 a | ja |  |
+
+j) Hausnummernbereiche
+
+aa) Die abrufende Stelle darf statt einer konkreten Hausnummer (nach den DSMeld-Blättern 1206, 1208 und 1209) einen Hausnummernbereich als Auswahldatum in der Suchanfrage angeben. Ein Hausnummernbereich wird über eine Beginn- und eine End-Angabe für eine Hausnummer bestimmt. Hausnummernbereiche müssen von der Auskunft gebenden Stelle so interpretiert werden, dass in das Suchergebnis ausschließlich Personen eingehen, für die im Melderegister zur Hausnummer nach DSMeld-Blatt 1206 ein Wert gespeichert ist, der sich in dem als Auswahldatum angegebenen Hausnummernbereich befindet. Für die Person dürfen beliebige Werte in den DSMeld-Feldern 1208 und 1209 im Melderegister gespeichert sein.
+
+bb) Beispiele
+
+| Hausnummernbereich in den Auswahldaten | Hausnummer im Melderegister (DSMeld-Blatt 1206, 1208 und 1209) | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Beginn-Angabe: 3 End-Angabe: 12 | 3 a | ja |
+| 5 | ja |  |
+| 6 a | ja |  |
+| 7 1/3 | ja |  |
+| 10 B 1/5 | ja |  |
+| 12 a | ja |  |
+
+k) Verwendung von Auswahldaten
+
+Alle in der Suchanfrage angegebenen Auswahldaten sind für die Suche im Melderegister zu verwenden. Ergebnisse dürfen somit nicht anhand einer Teilmenge der in der Suchanfrage übergebenen Auswahldaten ermittelt werden. Grundsätzlich muss für jedes in einer Suchanfrage enthaltene Auswahldatum in einem bestimmten DSMeld-Feld im Melderegister gesucht werden. Es besteht eine Eins-zu-Eins-Beziehung zwischen einem Auswahldaten-Feld in der Suchanfrage und einem DSMeld-Feld im Melderegister. Darüber hinaus müssen alle weiteren in der Suchanfrage enthaltenen Angaben zur Steuerung der Suche und zum Umfang der Auskunft berücksichtigt werden.
+
+7. Zu § 7 Absatz 7 (Platzhalter)
+
+a) Die abrufende Stelle darf die Platzhalterzeichen „?“ und „*“ für alle Auswahldaten zu Namen und Straßenbezeichnungen in der Suchanfrage verwenden. Die Platzhalter müssen von der Auskunft gebenden Stelle so interpretiert werden, dass
+
+aa) das ? genau einem beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht,
+
+bb) das * 0 bis n beliebigen Zeichen, einschließlich Leerzeichen und Sonderzeichen entspricht, wobei n eine beliebige Anzahl repräsentiert.
+
+Die Auswertung von Platzhaltern muss für die folgenden in § 7 Absatz 1 genannten Auswahldaten ermöglicht werden: Blattnummer des DSMeld (Datenblatt) 0101a, 0201a, 0203a, 0301, 0302, 0303, 0501, 0502 und 1205.
+
+b) Platzhalterzeichen werden auf die normalisierten Auswahldaten angewandt. Im Kontext von Namensfeldern, für die eine Separierung erfolgt, wird die Suche mit Platzhalterzeichen somit auf die einzelnen, separierten Namen, ohne Berücksichtigung der Reihenfolge der Namen, angewandt. Bestimmte Buchstaben wie beispielsweise „ß“ oder „œ“ werden auf mehr als ein Zeichen in der Normalform abgebildet (bei diesen Beispielen auf „SS“ und „OE“). Die Verwendung eines „?“ führt nur dann zu einer Übereinstimmung, wenn der jeweilige Buchstabe in der Normalform ebenfalls nur auf ein Zeichen abgebildet wird.
+
+c) Für die Nutzung von Platzhalterzeichen gilt, dass
+
+aa) das Suchkriterium nicht ausschließlich aus einem oder mehreren Platzhalterzeichen bestehen darf (Beispiele: Suchparameter mit den alleinigen Werten „*“, „**“, „*?*“, „??“ usw. sind unzulässig),
+
+bb) Platzhalterzeichen im Suchkriterium nicht an erster Stelle auftreten dürfen,
+
+cc) Platzhalterzeichen in einem Suchkriterium mehrfach verwendet werden dürfen.
+
+d) Beispiele
+
+| Namen im Melderegister | Namen in den Auswahldaten | Im Ergebnis enthalten? |
+| --- | --- | --- |
+| Meyer (DSMeld-Blatt 0101a) | Me?er | ja |
+| Me*er | ja |  |
+| Meier (DSMeld-Blatt 0101a) | Me?er | ja |
+| Me*er | ja |  |
+| Meer (DSMeld-Blatt 0101a) | Me?er | nein |
+| Me*er | ja |  |
+| Meier-Müller (DSMeld-Blatt 0101a) | Meier?Müller | nein |
+| Me*er | ja |  |
+| Meiermüller (DSMeld-Blatt 0101a) | Meier?Müller | nein |
+| Me*er | ja |  |
+| Meier Müller (DSMeld-Blatt 0101a) | Meier?Müller | nein |
+| Me*er | ja |  |
+| Me*ler | nein |  |
+| Hans Georg Arthur (DSMeld-Blatt 0301) | Han*ich | nein |
+| Ha*s | ja |  |
+| Hans G*g | ja |  |
+| Hans*Georg | nein |  |
+| Hans?Georg | nein |  |
+| Sœrensen (DSMeld-Blatt 0101a) | S*rensen | ja |
+| S?rensen | nein |  |
+| So?rensen | ja |  |
+| Hinweis: Technisch ist nicht ermittelbar, ob es sich um ein kombiniertes Zeichen handelt. |  |  |
+
+8. Zu § 11 (Vorgaben zu Feldlängenbegrenzungen)
+
+Für die in der Suchanfrage zur abrufenden Stelle enthaltenen Felder
+
+a) Aktenzeichen,
+
+b) Anlass des Abrufs,
+
+c) Anwenderkennung und
+
+d) Behördenname
+
+wird jeweils für diese Felder die maximale Länge auf 120 Zeichen begrenzt. Die Auskunft gebende Stelle muss sicherstellen, dass diese Daten mit bis zu 120 Zeichen verarbeitet werden können.
+
+DIN-Norm 91379 – „Zeichen und definierte Zeichensequenzen in Unicode für die elektronische Verarbeitung von Namen und den Datenaustausch in Europa“, mit CD-ROM

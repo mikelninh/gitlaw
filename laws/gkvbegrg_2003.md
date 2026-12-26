@@ -1,5 +1,4 @@
-# Gesetz zur Begrenzung der Ausgaben der gesetzlichen
-Krankenversicherung für das Jahr 2003
+# Gesetz zur Begrenzung der Ausgaben der gesetzlichen Krankenversicherung für das Jahr 2003
 
 **Abkürzung:** GKVBegrG 2003
 **Ausfertigungsdatum:** 2002-12-23

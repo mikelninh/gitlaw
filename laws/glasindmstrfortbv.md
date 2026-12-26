@@ -158,33 +158,137 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (1) Der Prüfungsteil „Handlungsspezifische Qualifikationen“ umfasst die Handlungsbereiche „Technik“, „Organisation“ sowie „Führung und Personal“ mit folgenden Qualifikationsschwerpunkten:
 
-1. Der Handlungsbereich „Technik“ enthält die Qualifikationsschwerpunkte: a)Glastechnologie,b)Produktionsprozesse; Glastechnologie, Produktionsprozesse;
+1. Der Handlungsbereich „Technik“ enthält die Qualifikationsschwerpunkte:
 
-2. der Handlungsbereich „Organisation“ enthält die Qualifikationsschwerpunkte: a)Information und Kommunikation,b)Arbeits-, Umwelt- und Gesundheitsschutz,c)Betriebliches Kostenwesen; Information und Kommunikation, Arbeits-, Umwelt- und Gesundheitsschutz, Betriebliches Kostenwesen;
+a) Glastechnologie,
 
-3. der Handlungsbereich „Führung und Personal“ enthält die Qualifikationsschwerpunkte: a)Personalführung und -entwicklung,b)Qualitätsmanagement. Personalführung und -entwicklung, Qualitätsmanagement.
+b) Produktionsprozesse;
+
+2. der Handlungsbereich „Organisation“ enthält die Qualifikationsschwerpunkte:
+
+a) Information und Kommunikation,
+
+b) Arbeits-, Umwelt- und Gesundheitsschutz,
+
+c) Betriebliches Kostenwesen;
+
+3. der Handlungsbereich „Führung und Personal“ enthält die Qualifikationsschwerpunkte:
+
+a) Personalführung und -entwicklung,
+
+b) Qualitätsmanagement.
 
 (2) Es werden drei die Handlungsbereiche integrierende Situationsaufgaben nach den Absätzen 3 bis 5 unter Berücksichtigung der fachrichtungsübergreifenden Basisqualifikationen gestellt. Zwei der Situationsaufgaben sind schriftlich zu lösen, eine Situationsaufgabe ist Gegenstand des situationsbezogenen Fachgesprächs nach Absatz 6. Die Situationsaufgaben sind so zu gestalten, dass alle Qualifikationsschwerpunkte der Handlungsbereiche mindestens einmal thematisiert werden. Die Prüfungsdauer der schriftlichen Situationsaufgaben beträgt jeweils mindestens vier Stunden, insgesamt jedoch nicht mehr als zehn Stunden. Das situationsbezogene Fachgespräch soll für die zu prüfende Person mindestens 30 Minuten und höchstens 45 Minuten dauern. Es sind höchstens 45 Minuten Vorbereitungszeit einzuräumen.
 
 (3) In der Situationsaufgabe aus dem Handlungsbereich „Technik“ soll einer seiner Qualifikationsschwerpunkte den Kern bilden, wobei die Qualifikationsinhalte etwa zur Hälfte aus dem bestimmten Qualifikationsschwerpunkt entnommen werden sollen. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche „Organisation“ sowie „Führung und Personal“ integrativ mitberücksichtigen. Im Einzelnen kann die Situationsaufgabe Qualifikationsinhalte aus dem Handlungsbereich „Technik“ mit den Qualifikationsschwerpunkten nach den folgenden Nummern 1 und 2 umfassen:
 
-1. Im Qualifikationsschwerpunkt „Glastechnologie“ soll die Fähigkeit nachgewiesen werden, Kenntnisse über Struktur und Eigenschaften des Werkstoffes Glas in der Herstellung, Verarbeitung und Veredelung anwenden zu können; dazu gehört, Kenntnisse über den Einfluss der Zusammensetzung auf chemische und physikalische Eigenschaften von Gläsern sowie auf Herstellungs-, Formgebungs-, Verarbeitungs- und Veredelungsverfahren umsetzen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Auswählen der geeigneten Rohstoffe für Gläser mit spezifizierten Eigenschaften,b)Berechnen der Rezeptur und Überwachen der Gemengeherstellung,c)Beurteilen der Schmelz- und Läuterprozesse während der Glasbildung,d)Festlegen und Sicherstellen der Parameter von Verarbeitungs- und Kühlprozessen, abhängig von der Glaszusammensetzung,e)Beurteilen von chemischen und physikalischen Materialeigenschaften entlang der Prozesskette; Auswählen der geeigneten Rohstoffe für Gläser mit spezifizierten Eigenschaften, Berechnen der Rezeptur und Überwachen der Gemengeherstellung, Beurteilen der Schmelz- und Läuterprozesse während der Glasbildung, Festlegen und Sicherstellen der Parameter von Verarbeitungs- und Kühlprozessen, abhängig von der Glaszusammensetzung, Beurteilen von chemischen und physikalischen Materialeigenschaften entlang der Prozesskette;
+1. Im Qualifikationsschwerpunkt „Glastechnologie“ soll die Fähigkeit nachgewiesen werden, Kenntnisse über Struktur und Eigenschaften des Werkstoffes Glas in der Herstellung, Verarbeitung und Veredelung anwenden zu können; dazu gehört, Kenntnisse über den Einfluss der Zusammensetzung auf chemische und physikalische Eigenschaften von Gläsern sowie auf Herstellungs-, Formgebungs-, Verarbeitungs- und Veredelungsverfahren umsetzen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Produktionsprozesse“ soll die Fähigkeit nachgewiesen werden, verfahrenstechnische Prozesse der Glasherstellung, Glasverarbeitung und Glasveredelung planen, steuern und überwachen zu können; dazu gehört, Zusammenhänge sowie Optimierungsmöglichkeiten der Prozesse zu erkennen und im Störungsfall Maßnahmen einzuleiten; weiterhin soll die Fähigkeit nachgewiesen werden, bei Änderungen von Maschinen und Produktionsanlagen sowie bei Veränderungen von Einflussgrößen die Prozessparameter anpassen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Beurteilen von Aufbau, Funktionsprinzip und Einsatzmöglichkeiten von Maschinen, Produktionsanlagen und technischen Hilfseinrichtungen, insbesondere Mess-, Steuer- und Regelungseinrichtungen,b)Mitwirken bei der Auswahl von Maschinen, Produktionsanlagen, technischen Hilfseinrichtungen, insbesondere Mess-, Steuerungs- und Regelungseinrichtungen, Energien sowie Hilfs- und Betriebsstoffen unter Beachtung von technischen und wirtschaftlichen Gegebenheiten,c)Mitwirken beim Aufstellen und in Betrieb nehmen von Anlagen und Einrichtungen unter Beachtung sicherheitstechnischer und anlagenspezifischer Vorschriften,d)Koordinieren und Optimieren des Anlagenbetriebs,e)Erfassen und Beurteilen von Produktionsdaten mit Hilfe von Prozessleitsystemen, Festlegen der Prozessparameter zur Sicherstellung der Prozessstabilität,f)Koordinieren und Überwachen der Lagerung und des innerbetrieblichen Transports von Roh- und Einsatzstoffen, Hilfs- und Betriebsstoffen, Halbzeugen und Produkten,g)Organisieren und Veranlassen von Maßnahmen zur Behebung von Störungen,h)Erfassen, Auswerten und Bewerten von Mengen- und Energiebilanzen sowie Prozessparametern zur Steuerung und Optimierung der Produktionsschritte,i)Koordinieren und Optimieren von Rüstvorgängen,j)Überwachen der Einhaltung von Quantitäts- und Qualitätsvorgaben; Durchführen statistischer Prozesskontrollen,k)Umsetzen von Instandhaltungsvorgaben unter Berücksichtigung der Anlagenverfügbarkeit,l)Erfassen und Bewerten von Schwachstellen, Schäden und Funktionsstörungen sowie Abschätzen und Begründen von Auswirkungen geplanter Eingriffe. Beurteilen von Aufbau, Funktionsprinzip und Einsatzmöglichkeiten von Maschinen, Produktionsanlagen und technischen Hilfseinrichtungen, insbesondere Mess-, Steuer- und Regelungseinrichtungen, Mitwirken bei der Auswahl von Maschinen, Produktionsanlagen, technischen Hilfseinrichtungen, insbesondere Mess-, Steuerungs- und Regelungseinrichtungen, Energien sowie Hilfs- und Betriebsstoffen unter Beachtung von technischen und wirtschaftlichen Gegebenheiten, Mitwirken beim Aufstellen und in Betrieb nehmen von Anlagen und Einrichtungen unter Beachtung sicherheitstechnischer und anlagenspezifischer Vorschriften, Koordinieren und Optimieren des Anlagenbetriebs, Erfassen und Beurteilen von Produktionsdaten mit Hilfe von Prozessleitsystemen, Festlegen der Prozessparameter zur Sicherstellung der Prozessstabilität, Koordinieren und Überwachen der Lagerung und des innerbetrieblichen Transports von Roh- und Einsatzstoffen, Hilfs- und Betriebsstoffen, Halbzeugen und Produkten, Organisieren und Veranlassen von Maßnahmen zur Behebung von Störungen, Erfassen, Auswerten und Bewerten von Mengen- und Energiebilanzen sowie Prozessparametern zur Steuerung und Optimierung der Produktionsschritte, Koordinieren und Optimieren von Rüstvorgängen, Überwachen der Einhaltung von Quantitäts- und Qualitätsvorgaben; Durchführen statistischer Prozesskontrollen, Umsetzen von Instandhaltungsvorgaben unter Berücksichtigung der Anlagenverfügbarkeit, Erfassen und Bewerten von Schwachstellen, Schäden und Funktionsstörungen sowie Abschätzen und Begründen von Auswirkungen geplanter Eingriffe.
+a) Auswählen der geeigneten Rohstoffe für Gläser mit spezifizierten Eigenschaften,
+
+b) Berechnen der Rezeptur und Überwachen der Gemengeherstellung,
+
+c) Beurteilen der Schmelz- und Läuterprozesse während der Glasbildung,
+
+d) Festlegen und Sicherstellen der Parameter von Verarbeitungs- und Kühlprozessen, abhängig von der Glaszusammensetzung,
+
+e) Beurteilen von chemischen und physikalischen Materialeigenschaften entlang der Prozesskette;
+
+2. im Qualifikationsschwerpunkt „Produktionsprozesse“ soll die Fähigkeit nachgewiesen werden, verfahrenstechnische Prozesse der Glasherstellung, Glasverarbeitung und Glasveredelung planen, steuern und überwachen zu können; dazu gehört, Zusammenhänge sowie Optimierungsmöglichkeiten der Prozesse zu erkennen und im Störungsfall Maßnahmen einzuleiten; weiterhin soll die Fähigkeit nachgewiesen werden, bei Änderungen von Maschinen und Produktionsanlagen sowie bei Veränderungen von Einflussgrößen die Prozessparameter anpassen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Beurteilen von Aufbau, Funktionsprinzip und Einsatzmöglichkeiten von Maschinen, Produktionsanlagen und technischen Hilfseinrichtungen, insbesondere Mess-, Steuer- und Regelungseinrichtungen,
+
+b) Mitwirken bei der Auswahl von Maschinen, Produktionsanlagen, technischen Hilfseinrichtungen, insbesondere Mess-, Steuerungs- und Regelungseinrichtungen, Energien sowie Hilfs- und Betriebsstoffen unter Beachtung von technischen und wirtschaftlichen Gegebenheiten,
+
+c) Mitwirken beim Aufstellen und in Betrieb nehmen von Anlagen und Einrichtungen unter Beachtung sicherheitstechnischer und anlagenspezifischer Vorschriften,
+
+d) Koordinieren und Optimieren des Anlagenbetriebs,
+
+e) Erfassen und Beurteilen von Produktionsdaten mit Hilfe von Prozessleitsystemen, Festlegen der Prozessparameter zur Sicherstellung der Prozessstabilität,
+
+f) Koordinieren und Überwachen der Lagerung und des innerbetrieblichen Transports von Roh- und Einsatzstoffen, Hilfs- und Betriebsstoffen, Halbzeugen und Produkten,
+
+g) Organisieren und Veranlassen von Maßnahmen zur Behebung von Störungen,
+
+h) Erfassen, Auswerten und Bewerten von Mengen- und Energiebilanzen sowie Prozessparametern zur Steuerung und Optimierung der Produktionsschritte,
+
+i) Koordinieren und Optimieren von Rüstvorgängen,
+
+j) Überwachen der Einhaltung von Quantitäts- und Qualitätsvorgaben; Durchführen statistischer Prozesskontrollen,
+
+k) Umsetzen von Instandhaltungsvorgaben unter Berücksichtigung der Anlagenverfügbarkeit,
+
+l) Erfassen und Bewerten von Schwachstellen, Schäden und Funktionsstörungen sowie Abschätzen und Begründen von Auswirkungen geplanter Eingriffe.
 
 (4) In der Situationsaufgabe aus dem Handlungsbereich „Organisation“ sollen mindestens zwei seiner Qualifikationsschwerpunkte den Kern bilden, wobei die Qualifikationsinhalte etwa zur Hälfte aus den bestimmten Qualifikationsschwerpunkten entnommen werden sollen. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche „Technik“ sowie „Führung und Personal“ integrativ mitberücksichtigen. Im Einzelnen kann die Situationsaufgabe Qualifikationsinhalte aus dem Handlungsbereich „Organisation“ mit den Qualifikationsschwerpunkten nach den folgenden Nummern 1 bis 3 umfassen:
 
-1. Im Qualifikationsschwerpunkt „Information und Kommunikation“ soll die Fähigkeit nachgewiesen werden, Methoden und Systeme der Information und Kommunikation im Betrieb anwenden zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Einsetzen von Planungs- und Steuerungssystemen zur Produktions-, Mengen-, Kapazitäts- und Terminplanung,b)Vermitteln von Informationen und Anweisungen der Betriebsleitung,c)Durchführen von Unterweisungen und Qualifizierungsmaßnahmen,d)Kommunizieren mit Kunden,e)Schaffen und Sicherstellen von Rahmenbedingungen für eine effiziente Kommunikation in der Gruppe; Einsetzen von Planungs- und Steuerungssystemen zur Produktions-, Mengen-, Kapazitäts- und Terminplanung, Vermitteln von Informationen und Anweisungen der Betriebsleitung, Durchführen von Unterweisungen und Qualifizierungsmaßnahmen, Kommunizieren mit Kunden, Schaffen und Sicherstellen von Rahmenbedingungen für eine effiziente Kommunikation in der Gruppe;
+1. Im Qualifikationsschwerpunkt „Information und Kommunikation“ soll die Fähigkeit nachgewiesen werden, Methoden und Systeme der Information und Kommunikation im Betrieb anwenden zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Arbeits-, Umwelt- und Gesundheitsschutz“ soll die Fähigkeit nachgewiesen werden, im Rahmen gesetzlicher Vorschriften und betrieblicher Vorgaben verantwortlich handeln zu können; dazu gehört, arbeits-, umwelt- und gesundheitsschutzbewusstes Handeln und Verhalten von Mitarbeitern und Mitarbeiterinnen im Betrieb sicherstellen sowie Gefahren vorbeugen, Störungen erkennen und analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einleiten zu können; ferner soll die Fähigkeit nachgewiesen werden, die Vernetzung ökonomischer, ökologischer und sozialer Faktoren berücksichtigen und damit zu einer nachhaltigen Entwicklung beitragen zu können; in diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden: a)Überprüfen und Gewährleisten der Arbeits- und Anlagensicherheit, des Gesundheits- sowie des Umweltschutzes,b)Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Stoffen,c)Erkennen von Schwachstellen im Bereich Arbeits- und Anlagensicherheit, Gesundheits- und Umweltschutz sowie Einleiten vorbeugender Maßnahmen,d)Durchführen von Gefährdungsbeurteilungen zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen,e)Planen und Durchführen von Unterweisungen zur Arbeits- und Anlagensicherheit sowie zum Gesundheits- und Umweltschutz,f)Fördern des verantwortlichen Handelns von Mitarbeitern und Mitarbeiterinnen im Betrieb,g)Gewährleisten des Informationsaustausches über sicherheits- und umweltrelevante Vorgänge; Überprüfen und Gewährleisten der Arbeits- und Anlagensicherheit, des Gesundheits- sowie des Umweltschutzes, Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Stoffen, Erkennen von Schwachstellen im Bereich Arbeits- und Anlagensicherheit, Gesundheits- und Umweltschutz sowie Einleiten vorbeugender Maßnahmen, Durchführen von Gefährdungsbeurteilungen zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen, Planen und Durchführen von Unterweisungen zur Arbeits- und Anlagensicherheit sowie zum Gesundheits- und Umweltschutz, Fördern des verantwortlichen Handelns von Mitarbeitern und Mitarbeiterinnen im Betrieb, Gewährleisten des Informationsaustausches über sicherheits- und umweltrelevante Vorgänge;
+a) Einsetzen von Planungs- und Steuerungssystemen zur Produktions-, Mengen-, Kapazitäts- und Terminplanung,
 
-3. im Qualifikationsschwerpunkt „Betriebliches Kostenwesen“ soll die Fähigkeit nachgewiesen werden, Kostenverantwortung übernehmen zu können; dazu gehört, kostenrelevante Einflussfaktoren hinsichtlich der Entstehung der Kosten, der Entwicklung von Kostenstrukturen, der Kalkulation von Kosten sowie der Kostenplanung beurteilen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Erkennen und Beurteilen von Zusammenhängen des betrieblichen Rechnungswesens, insbesondere Kostenarten-, Kostenstellen-, Kostenträger- und Prozesskostenrechnung sowie Kalkulationsverfahren,b)Ermitteln von Zielgrößen, insbesondere Betriebsergebnis, Deckungsbeitrag und Kennzahlen,c)Durchführen von Kostenkontrollen,d)Einleiten von Maßnahmen zur Kostenbeeinflussung,e)Überwachen und Einhalten des zugeteilten Budgets. Erkennen und Beurteilen von Zusammenhängen des betrieblichen Rechnungswesens, insbesondere Kostenarten-, Kostenstellen-, Kostenträger- und Prozesskostenrechnung sowie Kalkulationsverfahren, Ermitteln von Zielgrößen, insbesondere Betriebsergebnis, Deckungsbeitrag und Kennzahlen, Durchführen von Kostenkontrollen, Einleiten von Maßnahmen zur Kostenbeeinflussung, Überwachen und Einhalten des zugeteilten Budgets.
+b) Vermitteln von Informationen und Anweisungen der Betriebsleitung,
+
+c) Durchführen von Unterweisungen und Qualifizierungsmaßnahmen,
+
+d) Kommunizieren mit Kunden,
+
+e) Schaffen und Sicherstellen von Rahmenbedingungen für eine effiziente Kommunikation in der Gruppe;
+
+2. im Qualifikationsschwerpunkt „Arbeits-, Umwelt- und Gesundheitsschutz“ soll die Fähigkeit nachgewiesen werden, im Rahmen gesetzlicher Vorschriften und betrieblicher Vorgaben verantwortlich handeln zu können; dazu gehört, arbeits-, umwelt- und gesundheitsschutzbewusstes Handeln und Verhalten von Mitarbeitern und Mitarbeiterinnen im Betrieb sicherstellen sowie Gefahren vorbeugen, Störungen erkennen und analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einleiten zu können; ferner soll die Fähigkeit nachgewiesen werden, die Vernetzung ökonomischer, ökologischer und sozialer Faktoren berücksichtigen und damit zu einer nachhaltigen Entwicklung beitragen zu können; in diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Überprüfen und Gewährleisten der Arbeits- und Anlagensicherheit, des Gesundheits- sowie des Umweltschutzes,
+
+b) Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Stoffen,
+
+c) Erkennen von Schwachstellen im Bereich Arbeits- und Anlagensicherheit, Gesundheits- und Umweltschutz sowie Einleiten vorbeugender Maßnahmen,
+
+d) Durchführen von Gefährdungsbeurteilungen zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen,
+
+e) Planen und Durchführen von Unterweisungen zur Arbeits- und Anlagensicherheit sowie zum Gesundheits- und Umweltschutz,
+
+f) Fördern des verantwortlichen Handelns von Mitarbeitern und Mitarbeiterinnen im Betrieb,
+
+g) Gewährleisten des Informationsaustausches über sicherheits- und umweltrelevante Vorgänge;
+
+3. im Qualifikationsschwerpunkt „Betriebliches Kostenwesen“ soll die Fähigkeit nachgewiesen werden, Kostenverantwortung übernehmen zu können; dazu gehört, kostenrelevante Einflussfaktoren hinsichtlich der Entstehung der Kosten, der Entwicklung von Kostenstrukturen, der Kalkulation von Kosten sowie der Kostenplanung beurteilen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Erkennen und Beurteilen von Zusammenhängen des betrieblichen Rechnungswesens, insbesondere Kostenarten-, Kostenstellen-, Kostenträger- und Prozesskostenrechnung sowie Kalkulationsverfahren,
+
+b) Ermitteln von Zielgrößen, insbesondere Betriebsergebnis, Deckungsbeitrag und Kennzahlen,
+
+c) Durchführen von Kostenkontrollen,
+
+d) Einleiten von Maßnahmen zur Kostenbeeinflussung,
+
+e) Überwachen und Einhalten des zugeteilten Budgets.
 
 (5) In der Situationsaufgabe aus dem Handlungsbereich „Führung und Personal“ soll mindestens einer seiner Qualifikationsschwerpunkte den Kern der Situationsaufgabe bilden, wobei die Qualifikationsinhalte etwa zur Hälfte aus dem bestimmten Qualifikationsschwerpunkt entnommen werden sollen. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche „Technik“ sowie „Organisation“ integrativ mitberücksichtigen. Im Einzelnen kann die Situationsaufgabe Qualifikationsinhalte aus dem Handlungsbereich „Führung und Personal“ mit den Qualifikationsschwerpunkten nach den folgenden Nummern 1 und 2 umfassen:
 
-1. Im Qualifikationsschwerpunkt „Personalführung und -entwicklung“ soll die Fähigkeit nachgewiesen werden, Personal einsetzen, führen und beurteilen zu können; dazu gehört, unter Beachtung der Qualifikationsanforderungen des Betriebes geeignete Maßnahmen zur weiteren beruflichen Entwicklung vorschlagen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Ermitteln des qualitativen und quantitativen Personalbedarfs,b)Auswählen und Einsetzen von Mitarbeitern und Mitarbeiterinnen,c)Führen von Mitarbeitern und Mitarbeiterinnen,d)Beurteilen von Mitarbeitern und Mitarbeiterinnen nach vorgegebenen Beurteilungssystemen,e)Durchführen von Mitarbeitergesprächen und Festlegen von Zielvereinbarungen,f)Anfertigen von Stellenbeschreibungen,g)Ergreifen von Maßnahmen zur Qualifizierung der Mitarbeiter und Mitarbeiterinnen; Ermitteln des qualitativen und quantitativen Personalbedarfs, Auswählen und Einsetzen von Mitarbeitern und Mitarbeiterinnen, Führen von Mitarbeitern und Mitarbeiterinnen, Beurteilen von Mitarbeitern und Mitarbeiterinnen nach vorgegebenen Beurteilungssystemen, Durchführen von Mitarbeitergesprächen und Festlegen von Zielvereinbarungen, Anfertigen von Stellenbeschreibungen, Ergreifen von Maßnahmen zur Qualifizierung der Mitarbeiter und Mitarbeiterinnen;
+1. Im Qualifikationsschwerpunkt „Personalführung und -entwicklung“ soll die Fähigkeit nachgewiesen werden, Personal einsetzen, führen und beurteilen zu können; dazu gehört, unter Beachtung der Qualifikationsanforderungen des Betriebes geeignete Maßnahmen zur weiteren beruflichen Entwicklung vorschlagen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Qualitätsmanagement“ soll die Fähigkeit nachgewiesen werden, Methoden und Techniken anzuwenden, um qualitätsbewusst handeln und das Qualitätsmanagement weiter entwickeln zu können; dazu gehört, das Qualitätsbewusstsein der Mitarbeiter und Mitarbeiterinnen zu sichern; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen und die Funktionsfelder,b)Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen,c)Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit,d)kontinuierliches Umsetzen der Qualitätsmanagementziele durch Planen, Sichern und Lenken von qualitätswirksamen Maßnahmen. Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen und die Funktionsfelder, Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen, Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit, kontinuierliches Umsetzen der Qualitätsmanagementziele durch Planen, Sichern und Lenken von qualitätswirksamen Maßnahmen.
+a) Ermitteln des qualitativen und quantitativen Personalbedarfs,
+
+b) Auswählen und Einsetzen von Mitarbeitern und Mitarbeiterinnen,
+
+c) Führen von Mitarbeitern und Mitarbeiterinnen,
+
+d) Beurteilen von Mitarbeitern und Mitarbeiterinnen nach vorgegebenen Beurteilungssystemen,
+
+e) Durchführen von Mitarbeitergesprächen und Festlegen von Zielvereinbarungen,
+
+f) Anfertigen von Stellenbeschreibungen,
+
+g) Ergreifen von Maßnahmen zur Qualifizierung der Mitarbeiter und Mitarbeiterinnen;
+
+2. im Qualifikationsschwerpunkt „Qualitätsmanagement“ soll die Fähigkeit nachgewiesen werden, Methoden und Techniken anzuwenden, um qualitätsbewusst handeln und das Qualitätsmanagement weiter entwickeln zu können; dazu gehört, das Qualitätsbewusstsein der Mitarbeiter und Mitarbeiterinnen zu sichern; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen und die Funktionsfelder,
+
+b) Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen,
+
+c) Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit,
+
+d) kontinuierliches Umsetzen der Qualitätsmanagementziele durch Planen, Sichern und Lenken von qualitätswirksamen Maßnahmen.
 
 (6) Im situationsbezogenen Fachgespräch soll die Fähigkeit nachgewiesen werden, betriebliche Aufgabenstellungen analysieren, strukturieren und einer begründeten Lösung zuführen zu können. Dazu gehört, Lösungsvorschläge unter Einbeziehung von Präsentationstechniken erläutern und erörtern zu können. Das situationsbezogene Fachgespräch hat die gleiche Struktur wie eine schriftliche Situationsaufgabe. Es stellt den Handlungsbereich in den Mittelpunkt, der nicht Kern einer schriftlichen Situationsaufgabe ist und integriert insbesondere die Qualifikationsschwerpunkte, die nicht schriftlich geprüft werden.
 
@@ -258,11 +362,71 @@ Diese Verordnung tritt am 1. Dezember 2013 in Kraft. Gleichzeitig tritt die Vero
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2391 – 2392)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2392 – 2393)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -276,11 +440,21 @@ Diese Verordnung tritt am 1. Dezember 2013 in Kraft. Gleichzeitig tritt die Vero
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils sowieb)Benennung der beiden schriftlichen Situationsaufgaben und des situationsbezogenen Fachgesprächs sowie Bewertung mit Punkten und mit Noten, Benennung dieses Prüfungsteils sowie Benennung der beiden schriftlichen Situationsaufgaben und des situationsbezogenen Fachgesprächs sowie Bewertung mit Punkten und mit Noten,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils sowie
+
+b) Benennung der beiden schriftlichen Situationsaufgaben und des situationsbezogenen Fachgesprächs sowie Bewertung mit Punkten und mit Noten,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

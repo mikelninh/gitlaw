@@ -50,12 +50,144 @@ Diese Verordnung tritt am 1. Juli 1990 in Kraft.
 
 ### Schlußformel
 
+Der Bundesrat hat zugestimmt.
+
+Der Bundesminister für Verkehr
+
 ### Anlage — (zu § 1 Absatz 1b)
 
-1. Flugplätze, an denen Flugverkehrskontrolldienst notwendig ist: Augsburg Berlin Brandenburg Braunschweig-Wolfsburg Bremen Dortmund Dresden Düsseldorf Erfurt-Weimar Frankfurt-Hahn Frankfurt Main Friedrichshafen Hamburg Hamburg-Finkenwerder Hannover Heringsdorf Hof-Plauen Karlsruhe/Baden-Baden Kassel-Calden Köln/Bonn Lahr Leipzig/Halle Lübeck-Blankensee Mannheim City Memmingen Mönchengladbach München Münster/Osnabrück Niederrhein Nürnberg Oberpfaffenhofen Paderborn/Lippstadt Saarbrücken Stuttgart Sylt
+(Fundstelle: BGBl. I 2021, S. 3569; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Flugplätze, an denen Flugplatz-Fluginformationsdienst notwendig ist: Allendorf/Eder Bamberg-Breitenau Bautzen Bayreuth Coburg-Brandensteinsebene Donaueschingen-Villingen Donauwörth HEL Eggenfelden Emden Frankfurt-Egelsbach Giebelstadt Hassfurt-Schweinfurt Kiel-Holtenau Leipzig-Altenburg Airport Magdeburg/City Magdeburg/Cochstedt Mengen-Hohentengen Neubrandenburg Schönhagen Schwäbisch Hall Siegerland Speyer Straubing Strausberg Wilhelmshaven Jadeweser Airport Zweibrücken
+1. Flugplätze, an denen Flugverkehrskontrolldienst notwendig ist:
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet C Abschnitt III
+Augsburg
 
-4. Verordnung über die Erhebung von Gebühren für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug vom 28. September 1989 (BGBl. I S. 1809) jeweils mit folgender Maßgabe: Bei den unter Nummern 3 und 4 genannten Rechtsvorschriften sind Flüge militärischer Luftfahrzeuge der Warschauer Vertragsstaaten denen der NATO-Mitgliedstaaten gebührenrechtlich gleichgestellt.
+Berlin Brandenburg
+
+Braunschweig-Wolfsburg
+
+Bremen
+
+Dortmund
+
+Dresden
+
+Düsseldorf
+
+Erfurt-Weimar
+
+Frankfurt-Hahn
+
+Frankfurt Main
+
+Friedrichshafen
+
+Hamburg
+
+Hamburg-Finkenwerder
+
+Hannover
+
+Heringsdorf
+
+Hof-Plauen
+
+Karlsruhe/Baden-Baden
+
+Kassel-Calden
+
+Köln/Bonn
+
+Lahr
+
+Leipzig/Halle
+
+Lübeck-Blankensee
+
+Mannheim City
+
+Memmingen
+
+Mönchengladbach
+
+München
+
+Münster/Osnabrück
+
+Niederrhein
+
+Nürnberg
+
+Oberpfaffenhofen
+
+Paderborn/Lippstadt
+
+Saarbrücken
+
+Stuttgart
+
+Sylt
+
+2. Flugplätze, an denen Flugplatz-Fluginformationsdienst notwendig ist:
+
+Allendorf/Eder
+
+Bamberg-Breitenau
+
+Bautzen
+
+Bayreuth
+
+Coburg-Brandensteinsebene
+
+Donaueschingen-Villingen
+
+Donauwörth HEL
+
+Eggenfelden
+
+Emden
+
+Frankfurt-Egelsbach
+
+Giebelstadt
+
+Hassfurt-Schweinfurt
+
+Kiel-Holtenau
+
+Leipzig-Altenburg Airport
+
+Magdeburg/City
+
+Magdeburg/Cochstedt
+
+Mengen-Hohentengen
+
+Neubrandenburg
+
+Schönhagen
+
+Schwäbisch Hall
+
+Siegerland
+
+Speyer
+
+Straubing
+
+Strausberg
+
+Wilhelmshaven Jadeweser Airport
+
+Zweibrücken
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet C Abschnitt III (BGBl. II 1990, 889, 1106)
+
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: 1. bis 3. ...
+
+4. Verordnung über die Erhebung von Gebühren für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug vom 28. September 1989 (BGBl. I S. 1809)
+
+jeweils mit folgender Maßgabe:
+
+Bei den unter Nummern 3 und 4 genannten Rechtsvorschriften sind Flüge militärischer Luftfahrzeuge der Warschauer Vertragsstaaten denen der NATO-Mitgliedstaaten gebührenrechtlich gleichgestellt.

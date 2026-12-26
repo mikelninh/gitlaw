@@ -2,7 +2,7 @@
 
 **Abkürzung:** SeeUnterkunftsV 2019
 **Ausfertigungsdatum:** 2019-10-17
-**Stand:** Ersetzt V 9513-38-3 v. 25.7.2013 BAnz AT 30.07.2013 V1 (SeeUnterkunftsV)
+**Hinweis:** Ersetzt V 9513-38-3 v. 25.7.2013 BAnz AT 30.07.2013 V1 (SeeUnterkunftsV)
 
 ---
 
@@ -26,7 +26,25 @@ Diese Verordnung gilt für die Unterkünfte, die Freizeiteinrichtungen und die m
 
 (1) Zu den Unterkünften und Freizeiteinrichtungen im Sinne dieser Verordnung gehören
 
-1. die folgenden Unterkunftsräume: a)Schlaf- und Wohnräume,b)Messen, Pantries und sonstige Aufenthaltsräume,c)Freizeiträume,d)Büroräume,e)Küchen,f)Umkleideräume,g)Toiletten und Waschräume einschließlich der Räume und Einrichtungen zum Waschen, Trocknen und Bügeln der Wäsche (sanitäre Einrichtungen),h)medizinische Räumlichkeiten,i)Gänge in den Bereichen des Schiffs, die der Unterbringung der Besatzungsmitglieder dienen (Verkehrsgänge), Schlaf- und Wohnräume, Messen, Pantries und sonstige Aufenthaltsräume, Freizeiträume, Büroräume, Küchen, Umkleideräume, Toiletten und Waschräume einschließlich der Räume und Einrichtungen zum Waschen, Trocknen und Bügeln der Wäsche (sanitäre Einrichtungen), medizinische Räumlichkeiten, Gänge in den Bereichen des Schiffs, die der Unterbringung der Besatzungsmitglieder dienen (Verkehrsgänge),
+1. die folgenden Unterkunftsräume:
+
+a) Schlaf- und Wohnräume,
+
+b) Messen, Pantries und sonstige Aufenthaltsräume,
+
+c) Freizeiträume,
+
+d) Büroräume,
+
+e) Küchen,
+
+f) Umkleideräume,
+
+g) Toiletten und Waschräume einschließlich der Räume und Einrichtungen zum Waschen, Trocknen und Bügeln der Wäsche (sanitäre Einrichtungen),
+
+h) medizinische Räumlichkeiten,
+
+i) Gänge in den Bereichen des Schiffs, die der Unterbringung der Besatzungsmitglieder dienen (Verkehrsgänge),
 
 2. Freizeitbereiche an Deck,
 
@@ -47,6 +65,8 @@ Diese Verordnung gilt für die Unterkünfte, die Freizeiteinrichtungen und die m
 1. 96 Prozent der Gesamtlänge, gemessen in einer Wasserlinie in Höhe von 85 Prozent der geringsten Seitenhöhe oberhalb der Oberkante des Kiels, oder
 
 2. die Länge von der Vorkante des Vorstevens bis zur Drehachse des Ruderschafts in dieser Wasserlinie.
+
+Bei Schiffen mit Kielfall hat die Wasserlinie, in der diese Länge gemessen wird, parallel zur Konstruktionswasserlinie zu verlaufen.
 
 ### § 3 — Allgemeine Anforderungen an Unterkünfte und Freizeiteinrichtungen
 
@@ -81,6 +101,8 @@ Auf jedem Schiff ist den Besatzungsmitgliedern der Wortlaut dieser Verordnung in
 5. die Anordnung der Einrichtungsgegenstände in Wohn- und Schlafräumen,
 
 6. die Art und Anordnung der Versorgungsanlagen für Belüftung, Beleuchtung, Heizung, Klima und Trinkwasser.
+
+Die Sätze 1 und 2 gelten entsprechend, wenn die Unterkünfte und Freizeiteinrichtungen eines Schiffs wesentlich geändert werden sollen oder wenn ein Schiff von einer ausländischen Flagge zur Bundesflagge wechselt.
 
 (2) Bei der Bauausführung darf von den vorgelegten Plänen nur dann abgewichen werden, wenn die Berufsgenossenschaft der Abweichung zugestimmt hat.
 
@@ -140,6 +162,8 @@ Auf jedem Schiff ist den Besatzungsmitgliedern der Wortlaut dieser Verordnung in
 
 7. gemeinschaftlich genutzte Toiletten und Waschräume in Richtung der Schlafräume.
 
+Die Innenwände und Decken der Unterkunftsräume, mit Ausnahme der Küchen und Toiletten, müssen verkleidet sein.
+
 (3) Offene Decks über den Unterkunftsräumen sind mit einem Belag aus Holz oder einem gleichwertigen Stoff und, soweit die Unterkunftsräume zum dauernden Aufenthalt von Besatzungsmitgliedern bestimmt sind, auch mit einer Trittschallisolierung zu versehen.
 
 (4) Fußböden, Wände und Decken der Unterkunftsräume dürfen keine scharfen Kanten haben. Sie müssen so beschaffen sein, dass sie leicht gereinigt werden können. Die Fußböden müssen rutschfest und feuchtigkeitsundurchlässig sein. Wasser muss abfließen können. Die Oberfläche der Wände und Decken muss hell und wasserfest beschaffen sein.
@@ -162,6 +186,8 @@ Auf jedem Schiff ist den Besatzungsmitgliedern der Wortlaut dieser Verordnung in
 
 2. sind vor den Luftansaugöffnungen von raumlufttechnischen Anlagen widerstandsfähige Insektenfilter anzubringen.
 
+Bei Klimaanlagen kann auf zusätzlichen Insektenschutz verzichtet werden, wenn sie mit einem Reservemotor ausgestattet sind.
+
 ## Unterabschnitt 2: Beleuchtung, Lüftung, Klimatisierung, Heizung, Leitungen
 
 ### § 10 — Beleuchtung
@@ -173,6 +199,8 @@ Auf jedem Schiff ist den Besatzungsmitgliedern der Wortlaut dieser Verordnung in
 2. Spezialschiffen, sowie
 
 3. Fischereifahrzeugen mit einer Länge von weniger als 24 Metern,
+
+wenn diese Räume ausnahmsweise unter der Ladelinie untergebracht werden dürfen.
 
 (2) In den Unterkunftsräumen, Vorratsräumen und Kühlräumen müssen elektrische Anlagen vorhanden sein, mit denen die Räume ausreichend beleuchtet werden. In den Unterkunftsräumen müssen Tische und Schreibpulte zum Lesen und Schreiben ausreichend beleuchtet werden können. Jede Koje muss am Kopfende mit einer Lampe versehen sein, die ein zum Lesen ausreichendes Licht abgibt.
 
@@ -240,6 +268,8 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 
 5. mit zwei Auszubildenden belegt werden, wenn Auszubildende an Bord ausgebildet werden und die Schlafräume mit einem eigenen Bad und einer eigenen Toilette ausgestattet sind.
 
+Die Regelungen zu den Mindestbodenflächen in § 16 Absatz 4 Nummer 1 gelten entsprechend. Die Berufsgenossenschaft kann im Einzelfall Ausnahmen von den Anforderungen nach Nummer 4 zulassen, wenn auf Grund der Größe, der Art oder des beabsichtigten Einsatzzwecks des Fischereifahrzeuges die Belegung mit nicht mehr als einem Offizier nicht umsetzbar ist. Auf Fischereifahrzeugen ist in jedem Schlafraum die Höchstzahl der Besatzungsmitglieder, die darin untergebracht werden dürfen, an leicht sichtbarer Stelle dauerhaft und leserlich anzugeben.
+
 (3) Schlafräume sind nach Möglichkeit mit eigenem Bad und eigener Toilette auszustatten. § 20 Absatz 5 und 6 bleibt unberührt.
 
 (4) Die Schlafräume sind über der Ladelinie mittschiffs oder achtern anzuordnen. Ist in Einzelfällen eine Anordnung nach Satz 1 auf Grund der Größe, des Schiffstyps oder der beabsichtigten Einsatzart des Schiffs nicht möglich, so können Schlafräume auch im Vorschiff, jedoch keinesfalls vor dem Kollisionsschott angeordnet werden. Die Berufsgenossenschaft kann für Fahrgastschiffe, für Spezialschiffe und für Fischereifahrzeuge mit einer Länge von weniger als 24 Metern zulassen, dass die Schlafräume unterhalb der Ladelinie angeordnet werden, wenn Vorkehrungen für ausreichende Beleuchtung und Lüftung getroffen sind und mindestens ein durch Tageslicht erhellter Aufenthaltsraum vorhanden ist. Im Falle des Satzes 3 dürfen Räume nicht unmittelbar unterhalb der für Arbeiten genutzten Gänge angeordnet sein.
@@ -259,6 +289,8 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 2. 5,5 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von 3 000 oder mehr, aber mit einer Bruttoraumzahl von weniger als 10 000,
 
 3. 7 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von 10 000 oder mehr.
+
+Abweichend von Satz 1 darf auf Fischereifahrzeugen die Bodenfläche je Besatzungsmitglied in Schlafräumen, ausschließlich der von Kojen, Spinden, Kommoden und Sitzgelegenheiten eingenommenen Fläche, nicht geringer sein als 2,5 Quadratmeter.
 
 (2) Abweichend von Absatz 1 kann die Berufsgenossenschaft im Einzelfall für Schiffe mit einer Bruttoraumzahl von weniger als 3 000, für Fahrgastschiffe und für Spezialschiffe eine geringere Mindestgröße der Bodenflächen zulassen, um jedem Besatzungsmitglied einen eigenen Schlafraum zu ermöglichen, wenn dadurch die Gesundheit und das Wohlbefinden der Besatzungsmitglieder nicht beeinträchtigt werden.
 
@@ -280,11 +312,15 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 
 3. 10 Quadratmeter auf Schiffen mit einer Bruttoraumzahl von 10 000 oder mehr.
 
+Abweichend von Satz 1 darf auf Fischereifahrzeugen die Bodenfläche der Schlafräume von Besatzungsmitgliedern, die die Aufgaben von Offizieren ausführen und denen neben dem Schlafraum kein gesonderter Wohnraum oder anderer Raum zur Verfügung steht, nicht geringer sein als 6,5 Quadratmeter.
+
 (6) Auf Fahrgastschiffen und Spezialschiffen darf die Bodenfläche der Schlafräume
 
 1. von Besatzungsmitgliedern, die die Aufgaben von Offizieren auf Betriebsebene ausführen, nicht geringer als 7,5 Quadratmeter sein,
 
 2. von Besatzungsmitgliedern, die die Aufgaben von Offizieren auf Führungsebene ausführen, nicht geringer als 8,5 Quadratmeter sein,
+
+wenn diesen Besatzungsmitgliedern neben dem Schlafraum kein gesonderter Wohnraum oder anderer Raum zur Verfügung steht.
 
 (7) Die von den Kojen, Spinden, Kommoden und Sitzgelegenheiten eingenommene Fläche ist in die Berechnung der Bodenfläche einzubeziehen. Auszunehmen sind jedoch kleine oder unregelmäßige Flächen, die den Bewegungsraum nicht wirksam vergrößern und die nicht als Stellraum verwendet werden können.
 
@@ -308,6 +344,8 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 
 2. einer Kommode oder einem entsprechenden Behältnis von mindestens 56 Liter Rauminhalt.
 
+Ist die Kommode in den Kleiderspind integriert, so muss das gemeinsame Mindestvolumen des Kleiderspinds 500 Liter Rauminhalt betragen. Der Spind ist mit einem Fach und einer Verschlussvorrichtung zu versehen, um die Privatsphäre zu gewährleisten. Für Schiffe mit einer Bruttoraumzahl von weniger als 200 und für Fischereifahrzeuge kann die Berufsgenossenschaft im Einzelfall Ausnahmen von den Anforderungen der Sätze 1 bis 3 zulassen, wenn diese Anforderungen baulich nicht umsetzbar sind und das Besatzungsmitglied auf andere Art und Weise die Möglichkeit hat, für die Dauer der Reise seine persönlichen Gegenstände und Kleidungsstücke angemessen zu verstauen.
+
 (7) Jeder Schlafraum ist auszustatten mit
 
 1. einem kleinen Schrank für den Toilettenartikelbedarf der Besatzungsmitglieder,
@@ -325,6 +363,8 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 7. Kleiderhaken und
 
 8. den erforderlichen Sitzgelegenheiten.
+
+Die Fenster der Schlafräume sind mit Vorhängen auszustatten.
 
 (8) Die Einrichtungsgegenstände dürfen keine scharfen Kanten haben. Sie müssen, mit Ausnahme der gepolsterten Teile, aus einem festen, glatten und gegen Korrosion geschützten Werkstoff bestehen.
 
@@ -376,6 +416,8 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 
 5. Einrichtungen zum Aufbewahren des Geschirrs.
 
+Diese Einrichtungen müssen jederzeit zugänglich sein. Sie sollen nach Möglichkeit in einer Pantry zusammengefasst sein.
+
 (6) Den Besatzungsmitgliedern ist geeignetes Essgeschirr und Besteck zur Verfügung zu stellen. Teller, Gläser und andere Messeutensilien müssen aus leicht zu säuberndem Material bestehen.
 
 ## Unterabschnitt 6: Sanitäre Einrichtungen
@@ -393,6 +435,8 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 1. nahe der Brücke, dem Maschinenraum oder dem Maschinenleitstand sowie
 
 2. für das Bedienungs- und Verpflegungspersonal in der Nähe seiner Arbeitsplätze.
+
+Die Berufsgenossenschaft kann im Einzelfall für Schiffe mit einer Bruttoraumzahl von weniger als 3 000 Ausnahmen von Satz 1 zulassen.
 
 (5) Auf Schiffen mit einer Bruttoraumzahl von 5 000 oder mehr ist für jeden Offizier ein an seinen Schlafraum angrenzender Raum mit einer Dusche, einem Waschbecken und einer Toilette vorzusehen. Das Waschbecken kann auch im Schlafraum eingebaut sein.
 
@@ -412,7 +456,13 @@ Leitungen mit gesundheitsgefährlichen Gasen oder Flüssigkeiten oder Leitungen,
 
 2. die Fußböden müssen aus einem dauerhaften Werkstoff hergestellt und leicht zu reinigen sein, feuchtigkeitsfest sein und mit einem angemessenen Abfluss versehen sein,
 
-3. in Toiletten müssen vorhanden sein: a)ein Handwaschbecken sowieb)eine hygienisch einwandfreie Vorrichtung zum Händetrocknen;jede Toilette muss mit einer starken und jederzeit verwendungsbereiten Wasserspülung oder einer anderen Spülung wie einer Luftspülung versehen und einzeln bedienbar sein; die Toilettensitze müssen aus einem nicht saugfähigen Werkstoff hergestellt und leicht zu reinigen sein; Handtücher, Seife und Toilettenpapier hat der Reeder allen Besatzungsmitgliedern zur Verfügung zu stellen, ein Handwaschbecken sowie eine hygienisch einwandfreie Vorrichtung zum Händetrocknen;
+3. in Toiletten müssen vorhanden sein:
+
+a) ein Handwaschbecken sowie
+
+b) eine hygienisch einwandfreie Vorrichtung zum Händetrocknen;
+
+jede Toilette muss mit einer starken und jederzeit verwendungsbereiten Wasserspülung oder einer anderen Spülung wie einer Luftspülung versehen und einzeln bedienbar sein; die Toilettensitze müssen aus einem nicht saugfähigen Werkstoff hergestellt und leicht zu reinigen sein; Handtücher, Seife und Toilettenpapier hat der Reeder allen Besatzungsmitgliedern zur Verfügung zu stellen,
 
 4. befinden sich im gleichen Raum mehrere Toiletten, so müssen sie zum Schutz der Privatsphäre der Nutzer durch Wände ausreichend voneinander abgeschirmt sein,
 
@@ -538,9 +588,19 @@ Ordnungswidrig im Sinne des § 145 Absatz 1 Nummer 18 des Seearbeitsgesetzes han
 
 (3) Ein Schiff, das von einer ausländischen Flagge zur Bundesflagge wechselt, muss,
 
-1. wenn es vor dem 1. August 2013 auf Kiel gelegt worden ist und kein Fischereifahrzeug ist, den folgenden Anforderungen entsprechen: a)den Anforderungen des Übereinkommens Nummer 92 der Internationalen Arbeitsorganisation über die Quartierräume der Besatzung an Bord von Schiffen (Neufassung vom Jahre 1949) vom 18. Juni 1949 (BGBl. 1974 II S. 841, 842),b)den Anforderungen des Übereinkommens Nummer 133 der Internationalen Arbeitsorganisation über die Quartierräume der Besatzung an Bord von Schiffen (zusätzliche Bestimmungen) vom 30. Oktober 1970 (BGBl. 1974 II S. 862, 863) undc)den Anforderungen der §§ 22 bis 24, den Anforderungen des Übereinkommens Nummer 92 der Internationalen Arbeitsorganisation über die Quartierräume der Besatzung an Bord von Schiffen (Neufassung vom Jahre 1949) vom 18. Juni 1949 (BGBl. 1974 II S. 841, 842), den Anforderungen des Übereinkommens Nummer 133 der Internationalen Arbeitsorganisation über die Quartierräume der Besatzung an Bord von Schiffen (zusätzliche Bestimmungen) vom 30. Oktober 1970 (BGBl. 1974 II S. 862, 863) und den Anforderungen der §§ 22 bis 24,
+1. wenn es vor dem 1. August 2013 auf Kiel gelegt worden ist und kein Fischereifahrzeug ist, den folgenden Anforderungen entsprechen:
 
-2. wenn es vor dem 1. August 2013 auf Kiel gelegt worden ist und ein Fischereifahrzeug ist, den folgenden Anforderungen entsprechen: a)den Anforderungen des Übereinkommens Nummer 126 der Internationalen Arbeitsorganisation über die Quartierräume auf Fischereifahrzeugen vom 21. Juni 1966 (BGBl. 1974 II S. 881, 882) undb)den Anforderungen der §§ 22 bis 24, den Anforderungen des Übereinkommens Nummer 126 der Internationalen Arbeitsorganisation über die Quartierräume auf Fischereifahrzeugen vom 21. Juni 1966 (BGBl. 1974 II S. 881, 882) und den Anforderungen der §§ 22 bis 24,
+a) den Anforderungen des Übereinkommens Nummer 92 der Internationalen Arbeitsorganisation über die Quartierräume der Besatzung an Bord von Schiffen (Neufassung vom Jahre 1949) vom 18. Juni 1949 (BGBl. 1974 II S. 841, 842),
+
+b) den Anforderungen des Übereinkommens Nummer 133 der Internationalen Arbeitsorganisation über die Quartierräume der Besatzung an Bord von Schiffen (zusätzliche Bestimmungen) vom 30. Oktober 1970 (BGBl. 1974 II S. 862, 863) und
+
+c) den Anforderungen der §§ 22 bis 24,
+
+2. wenn es vor dem 1. August 2013 auf Kiel gelegt worden ist und ein Fischereifahrzeug ist, den folgenden Anforderungen entsprechen:
+
+a) den Anforderungen des Übereinkommens Nummer 126 der Internationalen Arbeitsorganisation über die Quartierräume auf Fischereifahrzeugen vom 21. Juni 1966 (BGBl. 1974 II S. 881, 882) und
+
+b) den Anforderungen der §§ 22 bis 24,
 
 3. wenn es nach dem 31. Juli 2013 auf Kiel gelegt wird, den Anforderungen dieser Verordnung entsprechen.
 
@@ -548,7 +608,13 @@ Ordnungswidrig im Sinne des § 145 Absatz 1 Nummer 18 des Seearbeitsgesetzes han
 
 Diese Verordnung tritt am 1. November 2019 in Kraft. Gleichzeitig tritt die See-Unterkunftsverordnung vom 25. Juli 2013 (BAnz AT 30.07.2013 V1) außer Kraft.
 
-### Anlage 1 — (zu § 22 Absatz 3)
+### Anlage 1 — (zu § 22 Absatz 3) Apothekenschrank für die Aufbewahrung der medizinischen Ausstattung an Bord
+
+(Fundstelle: BGBl. I 2019, 1463)
+
+[Abbildung: siehe amtliche Fassung]
+
+Erläuterungen:
 
 Aufbau des Apothekenschrankes
 

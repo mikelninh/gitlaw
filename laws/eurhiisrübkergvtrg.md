@@ -32,7 +32,11 @@ Die Polizeibehörden sind zur Stellung von Ersuchen im Sinne des Artikels XI Abs
 
 (1) Ordnungswidrig handelt, wer in Israel vorsätzlich oder fahrlässig eine Zuwiderhandlung im Straßenverkehr begeht, die dort mit Strafe, Geldbuße oder einer sonstigen Sanktion bedroht ist und die unter Berücksichtigung der am Begehungsort geltenden Verkehrsregeln nach deutschem Recht als Ordnungswidrigkeit zu beurteilen wäre, wenn sie im Geltungsbereich dieses Gesetzes begangen worden wäre. Die Verfolgung ist jedoch nur zulässig, wenn
 
-1. der Betroffenea)zur Zeit der Begehung der Zuwiderhandlung Deutscher war oder es danach geworden ist oder b)im Geltungsbereich dieses Gesetzes seinen Wohnsitz oder gewöhnlichen Aufenthalt hat und zur Zeit der Begehung der Zuwiderhandlung Deutscher war oder es danach geworden ist oder im Geltungsbereich dieses Gesetzes seinen Wohnsitz oder gewöhnlichen Aufenthalt hat und
+1. der Betroffene
+
+a) zur Zeit der Begehung der Zuwiderhandlung Deutscher war oder es danach geworden ist oder
+
+b) im Geltungsbereich dieses Gesetzes seinen Wohnsitz oder gewöhnlichen Aufenthalt hat und
 
 2. die zuständige Behörde des Begehungsortes um die Verfolgung ersucht hat.
 

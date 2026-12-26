@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+(Inhalt: Nicht darstellbare Bezeichnungen und Kennzeichen,
+
+Fundstelle: BGBl. I 1980, 1153, bzgl. der einzelnen Änderungen vgl. Fußnote)

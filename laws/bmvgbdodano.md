@@ -1,5 +1,4 @@
-# Anordnung zur Durchführung der Bundesdisziplinarordnung für den
-Geschäftsbereich des Bundesministers der Verteidigung
+# Anordnung zur Durchführung der Bundesdisziplinarordnung für den Geschäftsbereich des Bundesministers der Verteidigung
 
 **Abkürzung:** BMVgBDODAnO
 **Ausfertigungsdatum:** 1968-02-29
@@ -23,3 +22,5 @@ Die Disziplinarbefugnisse der obersten Dienstbehörde im Verfahren gegen Ruhesta
 Diese Anordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister der Verteidigung

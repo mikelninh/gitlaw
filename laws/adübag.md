@@ -8,8 +8,28 @@
 
 ### Inhaltsübersicht
 
-## Abschnitt 1: Begriffsbestimmungen, Zuständigkeiten und
-Verfahren
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Begriffsbestimmungen, Zuständigkeiten und Verfahren |
+| § 1 | Begriffsbestimmungen |
+| § 2 | Sachliche Zuständigkeiten |
+| § 3 | Verfahren |
+| Abschnitt 2 |  |
+|  | Internationale Adoptionsvermittlung im Verhältnis zu anderen Vertragsstaaten |
+| § 4 | Adoptionsbewerbung |
+| § 5 | Aufnahme eines Kindes |
+| § 6 | Einreise und Aufenthalt |
+| § 7 | Bereiterklärung zur Adoption; Verantwortlichkeiten für ein Adoptivpflegekind |
+| Abschnitt 3 |  |
+|  | Bescheinigungen über das Zustandekommen oder die Umwandlung eines Annahmeverhältnisses |
+| § 8 | Bescheinigungen über eine im Inland vollzogene Annahme oder Umwandlung eines Annahmeverhältnisses |
+| § 9 | Überprüfung ausländischer Bescheinigungen über den Vollzug einer Annahme oder die Umwandlung eines Annahmeverhältnisses |
+| Abschnitt 4 |  |
+|  | Zeitlicher Anwendungsbereich |
+| § 10 | Anwendung des Abschnitts 2 |
+| § 11 | Anwendung des Abschnitts 3 |
+
+## Abschnitt 1: Begriffsbestimmungen, Zuständigkeiten und Verfahren
 
 ### § 1 — Begriffsbestimmungen
 
@@ -37,8 +57,7 @@ Verfahren
 
 (2) Das Verfahren der Bundeszentralstelle gilt unbeschadet des Absatzes 1 Satz 2 und 3 als Justizverwaltungsverfahren. In Verfahren nach § 4 Abs. 6 oder § 9 kann dem Antragsteller aufgegeben werden, geeignete Nachweise oder beglaubigte Übersetzungen beizubringen. Die Bundeszentralstelle kann erforderliche Übersetzungen selbst in Auftrag geben; die Höhe der Vergütung für die Übersetzungen richtet sich nach dem Justizvergütungs- und -entschädigungsgesetz.
 
-## Abschnitt 2: Internationale Adoptionsvermittlung im
-Verhältnis zu anderen Vertragsstaaten
+## Abschnitt 2: Internationale Adoptionsvermittlung im Verhältnis zu anderen Vertragsstaaten
 
 ### § 4 — Adoptionsbewerbung
 
@@ -66,7 +85,11 @@ Verhältnis zu anderen Vertragsstaaten
 
 1. die Annahme dem Wohl des Kindes dient und
 
-2. a)mit der Begründung eines Annahmeverhältnisses im Inland zu rechnen ist oder, b)sofern die Annahme im Ausland vollzogen werden soll, diese nicht zu einem Ergebnis führt, das unter Berücksichtigung des Kindeswohls mit wesentlichen Grundsätzen des deutschen Rechts offensichtlich unvereinbar, insbesondere mit den Grundrechten unvereinbar ist. mit der Begründung eines Annahmeverhältnisses im Inland zu rechnen ist oder, sofern die Annahme im Ausland vollzogen werden soll, diese nicht zu einem Ergebnis führt, das unter Berücksichtigung des Kindeswohls mit wesentlichen Grundsätzen des deutschen Rechts offensichtlich unvereinbar, insbesondere mit den Grundrechten unvereinbar ist.
+2. a) mit der Begründung eines Annahmeverhältnisses im Inland zu rechnen ist oder,
+
+b) sofern die Annahme im Ausland vollzogen werden soll, diese nicht zu einem Ergebnis führt, das unter Berücksichtigung des Kindeswohls mit wesentlichen Grundsätzen des deutschen Rechts offensichtlich unvereinbar, insbesondere mit den Grundrechten unvereinbar ist.
+
+Die Auslandsvermittlungsstelle kann vor oder nach Eingang eines Vermittlungsvorschlags einen Meinungsaustausch mit der zentralen Behörde des Heimatstaates aufnehmen. Ein Meinungsaustausch sowie die Billigung oder Ablehnung eines Vermittlungsvorschlags sind mit den jeweils dafür maßgeblichen fachlichen Erwägungen aktenkundig zu machen.
 
 (2) Hat die Auslandsvermittlungsstelle den Vermittlungsvorschlag nach Absatz 1 gebilligt, so setzt sie die Adoptionsbewerber über den Inhalt der ihr aus dem Heimatstaat übermittelten personenbezogenen Daten und Unterlagen über das vorgeschlagene Kind in Kenntnis und berät sie über dessen Annahme. Identität und Aufenthaltsort des Kindes, seiner Eltern und sonstiger Sorgeinhaber soll sie vor Erteilung der Zustimmungen nach Artikel 17 Buchstabe c des Übereinkommens nur offenbaren, soweit die zentrale Behörde des Heimatstaates zustimmt.
 
@@ -86,8 +109,7 @@ Verhältnis zu anderen Vertragsstaaten
 
 (3) Entfällt der in Absatz 1 genannte Aufenthaltszweck, so wird die dem Kind erteilte Aufenthaltserlaubnis als eigenständiges Aufenthaltsrecht befristet verlängert, solange nicht die Voraussetzungen für die Erteilung einer Niederlassungserlaubnis vorliegen oder die zuständige Stelle nach Artikel 21 Abs. 1 Buchstabe c des Übereinkommens die Rückkehr des Kindes in seinen Heimatstaat veranlasst.
 
-### § 7 — Bereiterklärung zur Adoption; Verantwortlichkeiten für ein
-Adoptivpflegekind
+### § 7 — Bereiterklärung zur Adoption; Verantwortlichkeiten für ein Adoptivpflegekind
 
 (1) Die Erklärung der Adoptionsbewerber, dass diese bereit sind, das ihnen vorgeschlagene Kind anzunehmen, ist gegenüber dem Jugendamt abzugeben, in dessen Bereich ein Adoptionsbewerber zur Zeit der Aufforderung nach § 5 Abs. 3 Satz 1 mit Hauptwohnsitz gemeldet ist. Die Erklärung bedarf der öffentlichen Beurkundung. Das Jugendamt übersendet der Auslandsvermittlungsstelle eine beglaubigte Abschrift.
 
@@ -97,20 +119,19 @@ Adoptivpflegekind
 
 2. auch dann aufzuwenden gewesen wären, wenn zu diesem Zeitpunkt ein Annahmeverhältnis zwischen den Adoptionsbewerbern und dem Kind bestanden hätte.
 
+Die Verpflichtung endet, wenn das Kind angenommen wird.
+
 (3) Der Erstattungsanspruch steht der öffentlichen Stelle zu, die die Mittel aufgewandt hat. Erlangt das Jugendamt von der Aufwendung öffentlicher Mittel nach Absatz 2 Kenntnis, so unterrichtet es die in Satz 1 genannte Stelle über den Erstattungsanspruch und erteilt ihr alle für dessen Geltendmachung und Durchsetzung erforderlichen Auskünfte.
 
 (4) Das Jugendamt, auch soweit es als Vormund oder Pfleger des Kindes handelt, ein anderer für das Kind bestellter Vormund oder Pfleger sowie die Adoptionsvermittlungsstelle, die Aufgaben der Adoptionsbegleitung nach § 9 des Adoptionsvermittlungsgesetzes wahrnimmt, unterrichten die Auslandsvermittlungsstelle über die Entwicklung des aufgenommenen Kindes, soweit die Auslandsvermittlungsstelle diese Angaben zur Erfüllung ihre Aufgaben nach den Artikeln 9, 20 und 21 des Übereinkommens benötigt. Bis eine Annahme als Kind ausgesprochen ist, haben das Jugendamt, die Ausländerbehörde, das Vormundschafts- und das Familiengericht die Auslandsvermittlungsstelle außer bei Gefahr im Verzug an allen das aufgenommene Kind betreffenden Verfahren zu beteiligen; eine wegen Gefahr im Verzug unterbliebene Beteiligung ist unverzüglich nachzuholen.
 
-## Abschnitt 3: Bescheinigungen über das Zustandekommen oder
-die Umwandlung eines Annahmeverhältnisses
+## Abschnitt 3: Bescheinigungen über das Zustandekommen oder die Umwandlung eines Annahmeverhältnisses
 
-### § 8 — Bescheinigungen über eine im Inland vollzogene Annahme oder
-Umwandlung eines Annahmeverhältnisses
+### § 8 — Bescheinigungen über eine im Inland vollzogene Annahme oder Umwandlung eines Annahmeverhältnisses
 
 Hat eine zentrale Adoptionsstelle die Zustimmung gemäß Artikel 17 Buchstabe c des Übereinkommens erteilt, so stellt diese auf Antrag desjenigen, der ein rechtliches Interesse hat, die Bescheinigung gemäß Artikel 23 oder Artikel 27 Abs. 2 des Übereinkommens aus. Hat ein Jugendamt oder eine anerkannte Auslandsvermittlungsstelle die Zustimmung erteilt, so ist die zentrale Adoptionsstelle zuständig, zu deren Bereich das Jugendamt gehört oder in deren Bereich die anerkannte Auslandsvermittlungsstelle ihren Sitz hat.
 
-### § 9 — Überprüfung ausländischer Bescheinigungen über den Vollzug einer
-Annahme oder die Umwandlung eines Annahmeverhältnisses
+### § 9 — Überprüfung ausländischer Bescheinigungen über den Vollzug einer Annahme oder die Umwandlung eines Annahmeverhältnisses
 
 Auf Antrag desjenigen, der ein rechtliches Interesse hat, prüft und bestätigt die Bundeszentralstelle die Echtheit einer Bescheinigung über die in einem anderen Vertragsstaat vollzogene Annahme oder Umwandlung eines Annahmeverhältnisses, die Übereinstimmung ihres Inhalts mit Artikel 23 oder Artikel 27 Abs. 2 des Übereinkommens sowie die Zuständigkeit der erteilenden Stelle. Die Bestätigung erbringt Beweis für die in Satz 1 genannten Umstände; der Nachweis ihrer Unrichtigkeit ist zulässig.
 

@@ -2,11 +2,108 @@
 
 **Abkürzung:** ChemG
 **Ausfertigungsdatum:** 1980-09-16
-**Stand:** Neugefasst durch Bek. v. 28.8.2013 I 3498, 3991;
+**Stand:** zuletzt geändert durch Art. 1 G v. 29.3.2026 I Nr. 86
+**Hinweis:** Neugefasst durch Bek. v. 28.8.2013 I 3498, 3991;
 
 ---
 
 ### Inhaltsübersicht
+
+|  | Erster Abschnitt |
+| --- | --- |
+|  | Zweck, Anwendungsbereich und Begriffsbestimmungen |
+| § 1 | Zweck des Gesetzes |
+| § 2 | Anwendungsbereich |
+| § 3 | Begriffsbestimmungen |
+| § 3a | Gefährliche Stoffe und gefährliche Gemische |
+| § 3b | (weggefallen) |
+|  | Zweiter Abschnitt |
+|  | Durchführung der Verordnung (EG) Nr. 1907/2006 und der Verordnung (EG) Nr. 1272/2008 |
+| § 4 | Beteiligte Bundesbehörden |
+| § 5 | Aufgaben der Bundesstelle für Chemikalien |
+| § 6 | Aufgaben der Bewertungsstellen |
+| § 7 | Zusammenarbeit der Bundesstelle für Chemikalien und der anderen beteiligten Bundesoberbehörden |
+| § 8 | Gebührenfreiheit der nationalen Auskunftsstelle |
+| § 9 | Informationsaustausch zwischen Bundes- und Landesbehörden |
+| § 10 | Vorläufige Maßnahmen |
+| § 11 | (weggefallen) |
+| § 12 | (weggefallen) |
+|  | Abschnitt 2a |
+|  | Durchführung der Verordnung (EU) Nr. 528/2012 |
+| § 12a | Beteiligte Bundesbehörden |
+| § 12b | Aufgaben der Bundesstelle für Chemikalien |
+| § 12c | Aufgaben der Bewertungsstellen |
+| § 12d | Zusammenarbeit der Bundesstelle für Chemikalien und der anderen beteiligten Bundesoberbehörden |
+| § 12e | Auskunftsstelle, Unterrichtung der Öffentlichkeit |
+| § 12f | Informationsaustausch zwischen Bundes- und Landesbehörden |
+| § 12g | Anordnungsbefugnisse der Bundesstelle für Chemikalien, vorläufige Maßnahmen |
+| § 12h | Verordnungsermächtigungen |
+|  | Abschnitt 2b |
+|  | Durchführung der Verordnung (EU) 2024/573 |
+| § 12i | Ergänzende Pflichten zu Kapitel III der Verordnung (EU) 2024/573 |
+| § 12j | Ergänzende Pflichten zu Kapitel IV der Verordnung (EU) 2024/573 |
+| § 12k | Ergänzende Pflichten für vorbefüllte Einrichtungen und Erzeugnisse |
+| § 12l | Verordnungsermächtigungen |
+|  | Dritter Abschnitt |
+|  | Einstufung, Kennzeichnung und Verpackung |
+| § 13 | Einstufungs-, Kennzeichnungs- und Verpackungspflichten |
+| § 14 | Ermächtigung zu Einstufungs-, Kennzeichnungs- und Verpackungsvorschriften |
+| § 15 | (weggefallen) |
+| § 15a | (weggefallen) |
+|  | Vierter Abschnitt |
+|  | Mitteilungspflichten |
+| §§ 16 bis 16c | (weggefallen) |
+| § 16d | Mitteilungspflichten bei Gemischen |
+| § 16e | Mitteilungen für die gesundheitliche Notversorgung und für vorbeugende Maßnahmen |
+| § 16f | Informationspflicht der Lieferanten |
+|  | Abschnitt 4a |
+|  | Vergiftungsregister |
+| § 16g | Einrichtung und Führung eines Vergiftungsregisters |
+| § 16h | Beirat |
+| § 16i | Datenerhebung, Datenspeicherung, Datenverwendung und Datenübermittlung durch die Informationszentren für Vergiftungen |
+| § 16j | Datenerhebung, Datenspeicherung, Datenverwendung und Datenübermittlung durch das Bundesinstitut für Risikobewertung |
+| § 16k | Überregionale chemische Bedrohungslage |
+| § 16l | Verordnungsermächtigungen |
+|  | Fünfter Abschnitt |
+|  | Ermächtigung zu Verboten und Beschränkungen sowie zu Maßnahmen zum Schutz von Beschäftigten |
+| § 17 | Verbote und Beschränkungen; Verordnungsermächtigung |
+| § 18 | Giftige Tiere und Pflanzen |
+| § 19 | Maßnahmen zum Schutz von Beschäftigten |
+|  | Sechster Abschnitt |
+|  | Gute Laborpraxis |
+| § 19a | Gute Laborpraxis (GLP) |
+| § 19b | GLP-Bescheinigung |
+| § 19c | Berichterstattung |
+| § 19d | Ergänzende Vorschriften |
+|  | Siebter Abschnitt |
+|  | Allgemeine Vorschriften |
+| § 20 | Antrags- und Mitteilungsunterlagen, Verordnungsermächtigungen |
+| § 20a | (weggefallen) |
+| § 20b | Ausschüsse |
+| § 21 | Überwachung |
+| § 21a | Mitwirkung von Zollstellen |
+| § 22 | Informationspflichten |
+| § 23 | Behördliche Anordnungen |
+| § 23a | Vorübergehende Verbote |
+| § 24 | Vollzug im Bereich der Landesverteidigung |
+| § 25 | Angleichung an Gemeinschaftsrecht oder Unionsrecht |
+| § 25a | Aufwendungen des Auskunftspflichtigen |
+| § 26 | Bußgeldvorschriften, Verordnungsermächtigung |
+| § 27 | Strafvorschriften, Verordnungsermächtigung |
+| § 27a | Unwahre GLP-Erklärungen, Erschleichen der GLP-Bescheinigung |
+| § 27b | Zuwiderhandlungen gegen die Verordnung (EG) Nr. 1907/2006 |
+| § 27c | Zuwiderhandlungen gegen Abgabevorschriften |
+| § 27d | Einziehung |
+|  | Achter Abschnitt |
+|  | Schlussvorschriften |
+| § 28 | Übergangsregelung |
+| § 29 | (Außerkrafttreten) |
+| § 30 | Berlin-Klausel |
+| § 31 | (Inkrafttreten) |
+| Anhang 1 |  |
+| Grundsätze der Guten Laborpraxis (GLP) |  |
+| Anhang 2 |  |
+| GLP-Bescheinigung |  |
 
 ## Erster Abschnitt: Zweck, Anwendungsbereich und Begriffsbestimmungen
 
@@ -40,15 +137,33 @@ Zweck des Gesetzes ist es, den Menschen und die Umwelt vor schädlichen Einwirku
 
 4. Futtermittelzusatzstoffe im Sinne des Artikels 2 Absatz 2 Buchstabe a der Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über Zusatzstoffe zur Verwendung in der Tierernährung (ABl. L 268 vom 18.10.2003, S. 29; L 192 vom 29.5.2004, S. 34; L 98 vom 13.4.2007, S. 29), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist.
 
+Die Vorschriften des Dritten Abschnitts und § 16e gelten jedoch für
+
+1. Lebensmittel, die aufgrund ihrer stofflichen Eigenschaften in unveränderter Form nicht zum unmittelbaren menschlichen Verzehr durch den Endverbraucher im Sinne des Artikels 3 Nummer 18 der Verordnung (EG) Nr. 178/2002 bestimmt sind,
+
+2. Einzelfuttermittel und Mischfuttermittel, die dazu bestimmt sind, in zubereitetem bearbeitetem oder verarbeitetem Zustand verfüttert zu werden, sowie für Futtermittelzusatzstoffe.
+
 (3) Die §§ 16d und 23 Abs. 2 gelten nicht für Stoffe und Gemische,
 
-1. die ausschließlich dazu bestimmt sind, a)als Wirkstoff in zulassungs- oder registrierungspflichtigen Arzneimitteln nach dem Arzneimittelgesetz verwendet zu werden,b)als Wirkstoff in zulassungs- oder registrierungspflichtigen Tierarzneimitteln nach der Verordnung (EU) 2019/6, nach dem Tierarzneimittelgesetz oder nach dem Tiergesundheitsgesetz verwendet zu werden oderc)als Wirkstoff in Medizinprodukten im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 verwendet zu werden oder als Wirkstoff in zulassungs- oder registrierungspflichtigen Arzneimitteln nach dem Arzneimittelgesetz verwendet zu werden, als Wirkstoff in zulassungs- oder registrierungspflichtigen Tierarzneimitteln nach der Verordnung (EU) 2019/6, nach dem Tierarzneimittelgesetz oder nach dem Tiergesundheitsgesetz verwendet zu werden oder als Wirkstoff in Medizinprodukten im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 verwendet zu werden oder
+1. die ausschließlich dazu bestimmt sind,
+
+a) als Wirkstoff in zulassungs- oder registrierungspflichtigen Arzneimitteln nach dem Arzneimittelgesetz verwendet zu werden,
+
+b) als Wirkstoff in zulassungs- oder registrierungspflichtigen Tierarzneimitteln nach der Verordnung (EU) 2019/6, nach dem Tierarzneimittelgesetz oder nach dem Tiergesundheitsgesetz verwendet zu werden oder
+
+c) als Wirkstoff in Medizinprodukten im Sinne von Artikel 2 Nummer 1 der Verordnung (EU) 2017/745 verwendet zu werden oder
 
 2. soweit sie einem Zulassungsverfahren nach pflanzenschutzrechtlichen Regelungen unterliegen.
 
+§ 17 Abs. 1 Nr. 1 und 3 gilt nicht für Stoffe und Gemische nach Satz 1 Nr. 2, soweit entsprechende Regelungen aufgrund des Pflanzenschutzgesetzes getroffen werden können.
+
 (4) Die Vorschriften des Dritten Abschnitts und die §§ 16d, 17 und 23 gelten für das Herstellen, Inverkehrbringen oder Verwenden von Stoffen oder Gemischen nach Anhang I Teil 2 mit Ausnahme der Abschnitte 2.1, 2.8 Typ A und B und des Abschnitts 2.15 Typ A und B der Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006 (ABl. L 353 vom 31.12.2008, S. 1; L 16 vom 20.1.2011, S. 1; L 94 vom 10.4.2015, S. 9), die zuletzt durch die Verordnung (EU) 2017/542 (ABl. L 78 vom 23.3.2017, S. 1) geändert worden ist, in ihrer jeweils geltenden Fassung, und § 3a Absatz 1 Nummer 2 sowie von Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, lediglich insoweit, als es gewerbsmäßig, im Rahmen sonstiger wirtschaftlicher Unternehmungen oder unter Beschäftigung von Arbeitnehmern erfolgt. Satz 1 gilt auch für Einrichtungen. Diese Beschränkung gilt nicht für
 
-1. Regelungen und Anordnungena)über den Verkehr mit Bedarfsgegenständen,b)über die Abfallbeseitigung und Luftreinhaltung, über den Verkehr mit Bedarfsgegenständen, über die Abfallbeseitigung und Luftreinhaltung,
+1. Regelungen und Anordnungen
+
+a) über den Verkehr mit Bedarfsgegenständen,
+
+b) über die Abfallbeseitigung und Luftreinhaltung,
 
 2. umweltgefährliche Stoffe oder Gemische, wenn Maßnahmen zum Schutz der menschlichen Gesundheit getroffen werden, und
 
@@ -70,7 +185,9 @@ Zweck des Gesetzes ist es, den Menschen und die Umwelt vor schädlichen Einwirku
 
 Im Sinne dieses Gesetzes sind
 
-1. Stoff: chemisches Element und seine Verbindungen in natürlicher Form oder gewonnen durch ein Herstellungsverfahren, einschließlich der zur Wahrung seiner Stabilität notwendigen Zusatzstoffe und der durch das angewandte Verfahren bedingten Verunreinigungen, aber mit Ausnahme von Lösungsmitteln, die von dem Stoff ohne Beeinträchtigung seiner Stabilität und ohne Änderung seiner Zusammensetzung abgetrennt werden können;
+1. Stoff:
+
+chemisches Element und seine Verbindungen in natürlicher Form oder gewonnen durch ein Herstellungsverfahren, einschließlich der zur Wahrung seiner Stabilität notwendigen Zusatzstoffe und der durch das angewandte Verfahren bedingten Verunreinigungen, aber mit Ausnahme von Lösungsmitteln, die von dem Stoff ohne Beeinträchtigung seiner Stabilität und ohne Änderung seiner Zusammensetzung abgetrennt werden können;
 
 2. (weggefallen)
 
@@ -78,23 +195,41 @@ Im Sinne dieses Gesetzes sind
 
 3a. (weggefallen)
 
-4. Gemische: Gemische oder Lösungen, die aus zwei oder mehr Stoffen bestehen;
+4. Gemische:
 
-5. Erzeugnis: Gegenstand, der bei der Herstellung eine spezifische Form, Oberfläche oder Gestalt erhält, die in größerem Maße als die chemische Zusammensetzung seine Funktion bestimmt;
+Gemische oder Lösungen, die aus zwei oder mehr Stoffen bestehen;
 
-6. Einstufung: eine Zuordnung zu einem Gefährlichkeitsmerkmal;
+5. Erzeugnis:
 
-7. Hersteller: eine natürliche oder juristische Person oder eine sonstige Personenvereinigung, die einen Stoff, ein Gemisch oder ein Erzeugnis herstellt oder gewinnt oder eine Einrichtung herstellt;
+Gegenstand, der bei der Herstellung eine spezifische Form, Oberfläche oder Gestalt erhält, die in größerem Maße als die chemische Zusammensetzung seine Funktion bestimmt;
 
-8. Einführer: eine natürliche oder juristische Person oder eine sonstige Personenvereinigung, die einen Stoff, ein Gemisch, ein Erzeugnis oder eine Einrichtung in den Geltungsbereich dieses Gesetzes verbringt;
+6. Einstufung:
 
-9. Inverkehrbringen: die Abgabe an Dritte oder die Bereitstellung für Dritte; das Verbringen in den Geltungsbereich dieses Gesetzes gilt als Inverkehrbringen;
+eine Zuordnung zu einem Gefährlichkeitsmerkmal;
 
-10. Verwenden: Gebrauchen, Verbrauchen, Lagern, Aufbewahren, Be- und Verarbeiten, Abfüllen, Umfüllen, Mischen, Entfernen, Freisetzen, Vernichten und innerbetriebliches Befördern;
+7. Hersteller:
 
-11. Biozid-Produkt: ein Biozidprodukt im Sinne des Artikels 3 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1) in der jeweils geltenden Fassung;
+eine natürliche oder juristische Person oder eine sonstige Personenvereinigung, die einen Stoff, ein Gemisch oder ein Erzeugnis herstellt oder gewinnt oder eine Einrichtung herstellt;
 
-12. Biozid-Wirkstoff: Wirkstoff im Sinne des Artikels 3 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 528/2012;
+8. Einführer:
+
+eine natürliche oder juristische Person oder eine sonstige Personenvereinigung, die einen Stoff, ein Gemisch, ein Erzeugnis oder eine Einrichtung in den Geltungsbereich dieses Gesetzes verbringt;
+
+9. Inverkehrbringen:
+
+die Abgabe an Dritte oder die Bereitstellung für Dritte; das Verbringen in den Geltungsbereich dieses Gesetzes gilt als Inverkehrbringen;
+
+10. Verwenden:
+
+Gebrauchen, Verbrauchen, Lagern, Aufbewahren, Be- und Verarbeiten, Abfüllen, Umfüllen, Mischen, Entfernen, Freisetzen, Vernichten und innerbetriebliches Befördern;
+
+11. Biozid-Produkt:
+
+ein Biozidprodukt im Sinne des Artikels 3 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 528/2012 des Europäischen Parlaments und des Rates vom 22. Mai 2012 über die Bereitstellung auf dem Markt und die Verwendung von Biozidprodukten (ABl. L 167 vom 27.6.2012, S. 1) in der jeweils geltenden Fassung;
+
+12. Biozid-Wirkstoff:
+
+Wirkstoff im Sinne des Artikels 3 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 528/2012;
 
 13. Einrichtung: stationäres oder mobiles technisches System, das gefährliche Stoffe oder Gemische enthält oder zu seinem Funktionieren benötigt, insbesondere Kälte- oder Klimaanlagen, Wärmepumpen, Schaltanlagen oder Brandschutzvorrichtungen, oder in dem gefährliche Stoffe oder Gemische hergestellt oder verwendet werden;
 
@@ -102,13 +237,19 @@ Im Sinne dieses Gesetzes sind
 
 15. Vergiftung: Erkrankung, die durch Stoffe als solche, in Gemischen oder in Erzeugnissen hervorgerufen wird.
 
+Bestimmungen der in Satz 1 aufgeführten Begriffe in Verordnungen der Europäischen Gemeinschaft oder der Europäischen Union (EG- oder EU-Verordnungen) bleiben unberührt.
+
 ### § 3a — Gefährliche Stoffe und gefährliche Gemische
 
 (1) Gefährliche Stoffe oder gefährliche Gemische im Sinne dieses Gesetzes sind Stoffe oder Gemische, die
 
 1. die in Anhang I Teil 2 und 3 der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien für physikalische Gefahren oder Gesundheitsgefahren erfüllen oder
 
-2. umweltgefährlich sind, indem sie a)die in Anhang I Teil 4 und 5 der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien für Umweltgefahren und weitere Gefahren erfüllen oderb)selbst oder deren Umwandlungsprodukte sonst geeignet sind, die Beschaffenheit des Naturhaushaltes, von Wasser, Boden oder Luft, Klima, Tieren, Pflanzen oder Mikroorganismen derart zu verändern, dass dadurch sofort oder später Gefahren für die Umwelt herbeigeführt werden können. die in Anhang I Teil 4 und 5 der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien für Umweltgefahren und weitere Gefahren erfüllen oder selbst oder deren Umwandlungsprodukte sonst geeignet sind, die Beschaffenheit des Naturhaushaltes, von Wasser, Boden oder Luft, Klima, Tieren, Pflanzen oder Mikroorganismen derart zu verändern, dass dadurch sofort oder später Gefahren für die Umwelt herbeigeführt werden können.
+2. umweltgefährlich sind, indem sie
+
+a) die in Anhang I Teil 4 und 5 der Verordnung (EG) Nr. 1272/2008 dargelegten Kriterien für Umweltgefahren und weitere Gefahren erfüllen oder
+
+b) selbst oder deren Umwandlungsprodukte sonst geeignet sind, die Beschaffenheit des Naturhaushaltes, von Wasser, Boden oder Luft, Klima, Tieren, Pflanzen oder Mikroorganismen derart zu verändern, dass dadurch sofort oder später Gefahren für die Umwelt herbeigeführt werden können.
 
 (2) Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Vorschriften über die Festlegung der in Absatz 1 genannten Gefährlichkeitsmerkmale zu erlassen.
 
@@ -240,7 +381,11 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 (1) Bei der Durchführung der Verordnung (EU) Nr. 528/2012 gelten insbesondere die folgenden Aufgaben als Mitwirkungsakte nach § 21 Absatz 2 Satz 2:
 
-1. die Aufgaben der bewertenden zuständigen Behörde a)bei der Genehmigung eines Wirkstoffs und bei der Verlängerung und Überprüfung der Genehmigung eines Wirkstoffs nach den Kapiteln II, III und XI der Verordnung (EU) Nr. 528/2012,b)bei der Erteilung und Verlängerung sowie der Aufhebung, Überprüfung und Änderung von Unionszulassungen nach den Kapiteln VIII und IX der Verordnung (EU) Nr. 528/2012, bei der Genehmigung eines Wirkstoffs und bei der Verlängerung und Überprüfung der Genehmigung eines Wirkstoffs nach den Kapiteln II, III und XI der Verordnung (EU) Nr. 528/2012, bei der Erteilung und Verlängerung sowie der Aufhebung, Überprüfung und Änderung von Unionszulassungen nach den Kapiteln VIII und IX der Verordnung (EU) Nr. 528/2012,
+1. die Aufgaben der bewertenden zuständigen Behörde
+
+a) bei der Genehmigung eines Wirkstoffs und bei der Verlängerung und Überprüfung der Genehmigung eines Wirkstoffs nach den Kapiteln II, III und XI der Verordnung (EU) Nr. 528/2012,
+
+b) bei der Erteilung und Verlängerung sowie der Aufhebung, Überprüfung und Änderung von Unionszulassungen nach den Kapiteln VIII und IX der Verordnung (EU) Nr. 528/2012,
 
 2. die Mitwirkung im Rahmen des Arbeitsprogramms zur systematischen Prüfung aller alten Wirkstoffe gemäß Artikel 89 Absatz 1 der Verordnung (EU) Nr. 528/2012,
 
@@ -296,6 +441,20 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 3. nach Artikel 19 Absatz 1 Buchstabe b Ziffer iii der Verordnung (EU) Nr. 528/2012 im Übrigen, auch in Verbindung mit Artikel 19 Absatz 1 Buchstabe e der Verordnung (EU) Nr. 528/2012 hinsichtlich eines Vorschlags zur Festsetzung von Rückstandshöchstgehalten für Lebens- oder Futtermittel, im Einvernehmen mit der Bewertungsstelle Gesundheit und Verbraucherschutz.
 
+Die Bundesstelle für Chemikalien entscheidet ferner im Einvernehmen mit den Bewertungsstellen, soweit deren Zuständigkeitsbereich nach § 12c Absatz 2 bis 4 betroffen ist, über
+
+1. die Erforderlichkeit von Risikominderungsmaßnahmen,
+
+2. das Vorliegen der Zulassungsvoraussetzungen nach Artikel 19 Absatz 5 der Verordnung (EU) Nr. 528/2012,
+
+3. das Ergebnis einer vergleichenden Bewertung nach Artikel 23 der Verordnung (EU) Nr. 528/2012,
+
+4. die Erteilung einer Zulassung nach Artikel 26 Absatz 3 der Verordnung (EU) Nr. 528/2012,
+
+5. Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012, soweit nicht die in § 12a Absatz 3 genannten Behörden zuständig sind, sowie
+
+6. Stellungnahmen und Entscheidungen nach Artikel 56 Absatz 2 Unterabsatz 2 und Absatz 3 der Verordnung (EU) Nr. 528/2012.
+
 (3) Mit Ausnahme der in Absatz 4 genannten Fälle vertritt die Bundesstelle für Chemikalien die Gesamtposition nach außen. Sie zieht Vertreter der anderen beteiligten Bundesoberbehörden zur Unterstützung hinzu, sofern sie es für erforderlich hält oder diese es verlangen.
 
 (4) Entscheidungen der in § 12a Absatz 3 genannten Bundesoberbehörden über Zulassungen nach Artikel 55 Absatz 1 der Verordnung (EU) Nr. 528/2012 werden von der Behörde nach außen vertreten, die jeweils für die Entscheidung verantwortlich ist. Diese Behörde unterrichtet die Bundesstelle für Chemikalien jeweils unverzüglich über den Beginn der betreffenden Entscheidungsverfahren und über die von ihr getroffenen Maßnahmen.
@@ -318,9 +477,31 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 (1) Die Bundesstelle für Chemikalien informiert die zuständigen Landesbehörden insbesondere über
 
-1. die folgenden von ihr getroffenen Entscheidungen oder entgegengenommenen Meldungen: a)Meldungen nach Artikel 17 Absatz 6 Satz 1 und Artikel 27 Absatz 1 Satz 2 der Verordnung (EU) Nr. 528/2012,b)Maßnahmen nach Artikel 27 Absatz 2 Unterabsatz 2 der Verordnung (EU) Nr. 528/2012,c)die Erteilung, Verlängerung oder Aufhebung einer nationalen Zulassung nach Kapitel VI der Verordnung (EU) Nr. 528/2012,d)die Anerkennung einer Zulassung nach Kapitel VII der Verordnung (EU) Nr. 528/2012,e)die Erteilung oder Aufhebung einer Parallelhandelsgenehmigung nach Kapitel X der Verordnung (EU) Nr. 528/2012,f)die Erteilung von Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012,g)die Untersagung von Experimenten oder Versuchen oder die Erteilung von Auflagen nach Artikel 56 Absatz 3 der Verordnung (EU) Nr. 528/2012,h)Anordnungen nach § 12g Absatz 1 Satz 1 und Absatz 3, Meldungen nach Artikel 17 Absatz 6 Satz 1 und Artikel 27 Absatz 1 Satz 2 der Verordnung (EU) Nr. 528/2012, Maßnahmen nach Artikel 27 Absatz 2 Unterabsatz 2 der Verordnung (EU) Nr. 528/2012, die Erteilung, Verlängerung oder Aufhebung einer nationalen Zulassung nach Kapitel VI der Verordnung (EU) Nr. 528/2012, die Anerkennung einer Zulassung nach Kapitel VII der Verordnung (EU) Nr. 528/2012, die Erteilung oder Aufhebung einer Parallelhandelsgenehmigung nach Kapitel X der Verordnung (EU) Nr. 528/2012, die Erteilung von Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012, die Untersagung von Experimenten oder Versuchen oder die Erteilung von Auflagen nach Artikel 56 Absatz 3 der Verordnung (EU) Nr. 528/2012, Anordnungen nach § 12g Absatz 1 Satz 1 und Absatz 3,
+1. die folgenden von ihr getroffenen Entscheidungen oder entgegengenommenen Meldungen:
 
-2. Mitteilungen der Europäischen Chemikalienagentur über die folgenden von dieser oder der Europäischen Kommission getroffenen Entscheidungen oder entgegengenommenen Meldungen: a)die Annahme oder Ablehnung eines Antrags auf Genehmigung oder auf Verlängerung der Genehmigung eines Wirkstoffs sowie das Ergebnis des Genehmigungsverfahrens nach den Kapiteln II und III der Verordnung (EU) Nr. 528/2012,b)die Annahme oder Ablehnung eines Antrags auf Erteilung, Verlängerung oder Aufhebung einer Unionszulassung eines Biozid-Produkts sowie das Ergebnis des Zulassungsverfahrens sowiec)Meldungen nach Artikel 17 Absatz 6 Satz 3 der Verordnung (EU) Nr. 528/2012. die Annahme oder Ablehnung eines Antrags auf Genehmigung oder auf Verlängerung der Genehmigung eines Wirkstoffs sowie das Ergebnis des Genehmigungsverfahrens nach den Kapiteln II und III der Verordnung (EU) Nr. 528/2012, die Annahme oder Ablehnung eines Antrags auf Erteilung, Verlängerung oder Aufhebung einer Unionszulassung eines Biozid-Produkts sowie das Ergebnis des Zulassungsverfahrens sowie Meldungen nach Artikel 17 Absatz 6 Satz 3 der Verordnung (EU) Nr. 528/2012.
+a) Meldungen nach Artikel 17 Absatz 6 Satz 1 und Artikel 27 Absatz 1 Satz 2 der Verordnung (EU) Nr. 528/2012,
+
+b) Maßnahmen nach Artikel 27 Absatz 2 Unterabsatz 2 der Verordnung (EU) Nr. 528/2012,
+
+c) die Erteilung, Verlängerung oder Aufhebung einer nationalen Zulassung nach Kapitel VI der Verordnung (EU) Nr. 528/2012,
+
+d) die Anerkennung einer Zulassung nach Kapitel VII der Verordnung (EU) Nr. 528/2012,
+
+e) die Erteilung oder Aufhebung einer Parallelhandelsgenehmigung nach Kapitel X der Verordnung (EU) Nr. 528/2012,
+
+f) die Erteilung von Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012,
+
+g) die Untersagung von Experimenten oder Versuchen oder die Erteilung von Auflagen nach Artikel 56 Absatz 3 der Verordnung (EU) Nr. 528/2012,
+
+h) Anordnungen nach § 12g Absatz 1 Satz 1 und Absatz 3,
+
+2. Mitteilungen der Europäischen Chemikalienagentur über die folgenden von dieser oder der Europäischen Kommission getroffenen Entscheidungen oder entgegengenommenen Meldungen:
+
+a) die Annahme oder Ablehnung eines Antrags auf Genehmigung oder auf Verlängerung der Genehmigung eines Wirkstoffs sowie das Ergebnis des Genehmigungsverfahrens nach den Kapiteln II und III der Verordnung (EU) Nr. 528/2012,
+
+b) die Annahme oder Ablehnung eines Antrags auf Erteilung, Verlängerung oder Aufhebung einer Unionszulassung eines Biozid-Produkts sowie das Ergebnis des Zulassungsverfahrens sowie
+
+c) Meldungen nach Artikel 17 Absatz 6 Satz 3 der Verordnung (EU) Nr. 528/2012.
 
 (2) Die in § 12a Absatz 3 bezeichneten Bundesoberbehörden unterrichten die zuständigen Landesbehörden über ihre Entscheidungen sowie über Verlängerungsentscheidungen der Kommission nach Artikel 55 Absatz 1 der Verordnung (EU) Nr. 528/2012.
 
@@ -346,13 +527,21 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 ### § 12h — Verordnungsermächtigungen
 
-(1) Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig durch Rechtsverordnung mit Zustimmung des Bundesrates Voraussetzungen, Inhalt und Verfahren der Entscheidungen oder Mitwirkungsakte der in § 12a genannten Bundesoberbehörden
+(1) Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig durch Rechtsverordnung mit Zustimmung des Bundesrates Voraussetzungen, Inhalt und Verfahren der Entscheidungen oder Mitwirkungsakte der in § 12a genannten Bundesoberbehörden im Rahmen der Durchführung der Verordnung (EU) Nr. 528/2012 näher zu regeln, insbesondere zu bestimmen,
 
-1. dass bestimmte Biozid-Produkte a)nicht zulassungsfähig sind oderb)nur für bestimmte Verwendungszwecke, Verwendungsarten oder Einsatzorte, für die Abgabe an bestimmte Verwendergruppen oder unter bestimmten sonstigen Einschränkungen zugelassen werden dürfen, nicht zulassungsfähig sind oder nur für bestimmte Verwendungszwecke, Verwendungsarten oder Einsatzorte, für die Abgabe an bestimmte Verwendergruppen oder unter bestimmten sonstigen Einschränkungen zugelassen werden dürfen,
+1. dass bestimmte Biozid-Produkte
 
-2. dass bestimmte inhaltliche oder verfahrensmäßige Anforderungen einzuhalten sind bei a)der Beantragung und Erteilung von Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012 undb)der Meldung und behördlichen Prüfung von Experimenten und Versuchen nach Artikel 56 der Verordnung (EU) Nr. 528/2012. der Beantragung und Erteilung von Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012 und der Meldung und behördlichen Prüfung von Experimenten und Versuchen nach Artikel 56 der Verordnung (EU) Nr. 528/2012.
+a) nicht zulassungsfähig sind oder
 
-(2) Die Bundesregierung wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Maßnahmen zum nachhaltigen Einsatz von Biozid-
+b) nur für bestimmte Verwendungszwecke, Verwendungsarten oder Einsatzorte, für die Abgabe an bestimmte Verwendergruppen oder unter bestimmten sonstigen Einschränkungen zugelassen werden dürfen,
+
+2. dass bestimmte inhaltliche oder verfahrensmäßige Anforderungen einzuhalten sind bei
+
+a) der Beantragung und Erteilung von Ausnahmezulassungen nach Artikel 55 der Verordnung (EU) Nr. 528/2012 und
+
+b) der Meldung und behördlichen Prüfung von Experimenten und Versuchen nach Artikel 56 der Verordnung (EU) Nr. 528/2012.
+
+(2) Die Bundesregierung wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Maßnahmen zum nachhaltigen Einsatz von Biozid-Produkten festzulegen, insbesondere zu bestimmen,
 
 1. dass Geräte, die zur Verwendung von Biozid-Produkten genutzt werden, bestimmten Kontrollverfahren unterliegen,
 
@@ -370,6 +559,8 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 2. Behälter, die dem Verbot nach Artikel 11 Absatz 1 in Verbindung mit Anhang IV Nummer 1 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 unterliegen, zu lagern oder zu entleeren.
 
+Satz 1 gilt nicht, wenn die betreffenden Handlungen zur Rückgabe oder Entsorgung erfolgen.
+
 (2) Wer Erzeugnisse oder Einrichtungen, die einem Verbot nach Artikel 11 Absatz 1 Unterabsatz 1 in Verbindung mit Anhang IV der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 nicht unterliegen, weil sie bereits vor dem in Anhang IV der Verordnung (EU) 2024/573 genannten Verbotsdatum in Verkehr gebracht wurden, an Dritte abgibt, hat dem Erwerber bei der Lieferung schriftlich oder elektronisch eine Erklärung mit folgenden Angaben zu übermitteln:
 
 1. Name und Anschrift des Abgebenden,
@@ -384,6 +575,8 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 2. von Herstellerkennzeichnungen auf dem Erzeugnis oder der Einrichtung,
 
+offensichtlich ist, dass das erstmalige Inverkehrbringen vor dem Verbotsdatum erfolgte.
+
 (4) Die Erklärung nach Absatz 2 ist vom Abgebenden und vom Erwerber für einen Zeitraum von mindestens fünf Jahren nach Übermittlung aufzubewahren.
 
 (5) Die Vorlage der Erklärung nach Absatz 2 gegenüber der zuständigen Behörde begründet die Vermutung, dass kein Verstoß gegen Artikel 11 Absatz 1 Unterabsatz 3 der Verordnung (EU) 2024/573 vorliegt.
@@ -396,7 +589,13 @@ Die Bundesstelle für Chemikalien erhebt für ihre Tätigkeit als nationale Ausk
 
 1. der Name und die Anschrift des Herstellers oder Einführers,
 
-2. eine Bestätigung, a)dass und für welches Kalenderjahr oder welche Kalenderjahre ihm für die gelieferten Stoffe oder Gemische nach Artikel 17 oder 21 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 eine Quote für das Inverkehrbringen zugeteilt oder übertragen wurde,b)dass für die Stoffe oder Gemische eine konkret anzugebende Ausnahme von der Quotenpflicht für das Inverkehrbringen nach Artikel 16 Absatz 2 oder 4 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 vorliegt oderc)dass die Stoffe oder Gemische bereits vor dem 1. Januar 2015 in den Verkehr gebracht wurden und dass und für welches Kalenderjahr oder welche Kalenderjahre ihm für die gelieferten Stoffe oder Gemische nach Artikel 17 oder 21 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 eine Quote für das Inverkehrbringen zugeteilt oder übertragen wurde, dass für die Stoffe oder Gemische eine konkret anzugebende Ausnahme von der Quotenpflicht für das Inverkehrbringen nach Artikel 16 Absatz 2 oder 4 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 vorliegt oder dass die Stoffe oder Gemische bereits vor dem 1. Januar 2015 in den Verkehr gebracht wurden und
+2. eine Bestätigung,
+
+a) dass und für welches Kalenderjahr oder welche Kalenderjahre ihm für die gelieferten Stoffe oder Gemische nach Artikel 17 oder 21 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 eine Quote für das Inverkehrbringen zugeteilt oder übertragen wurde,
+
+b) dass für die Stoffe oder Gemische eine konkret anzugebende Ausnahme von der Quotenpflicht für das Inverkehrbringen nach Artikel 16 Absatz 2 oder 4 der Verordnung (EU) 2024/573 in der Fassung vom 7. Februar 2024 vorliegt oder
+
+c) dass die Stoffe oder Gemische bereits vor dem 1. Januar 2015 in den Verkehr gebracht wurden und
 
 3. Identifikationsmerkmale, die eine eindeutige Zuordnung der Stoffe, Gemische oder ihrer Behälter zu der Erklärung ermöglichen.
 
@@ -452,7 +651,23 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 2. Berechnungsverfahren vorzuschreiben, nach denen bestimmte Gemische aufgrund der Einstufung derjenigen Stoffe, die in dem Gemisch enthalten sind, einzustufen sind,
 
-3. zu bestimmen, a)wie gefährliche Stoffe und Gemische und dass und wie bestimmte Erzeugnisse, die bestimmte gefährliche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, zu verpacken oder zu kennzeichnen sind, damit bei der vorhersehbaren Verwendung Gefahren für Leben und Gesundheit des Menschen und die Umwelt vermieden werden,b)dass und wie bestimmte Angaben über gefährliche Stoffe und Gemische oder Erzeugnisse, die gefährliche Stoffe und Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, einschließlich Empfehlungen über Vorsichtsmaßnahmen beim Verwenden oder über Sofortmaßnahmen bei Unfällen von demjenigen, der die Stoffe, Gemische oder Erzeugnisse in den Verkehr bringt, insbesondere in Form eines Sicherheitsdatenblattes oder einer Gebrauchsanweisung, mitgeliefert und auf dem neuesten Stand gehalten werden müssen,c)welche Gesichtspunkte der Hersteller oder Einführer bei der Einstufung der Stoffe nach § 13 Absatz 2 mindestens zu beachten hat,d)wer die gefährlichen Stoffe, Gemische oder Erzeugnisse zu verpacken und zu kennzeichnen hat, wenn sie bereits vor Inkrafttreten der die Kennzeichnungs- oder Verpackungspflicht begründenden Rechtsverordnung in den Verkehr gebracht worden sind,e)dass und wie bestimmte Gemische und Erzeugnisse, die bestimmte näher zu bezeichnende gefährliche Stoffe nicht enthalten, zu kennzeichnen sind oder gekennzeichnet werden können,f)dass und von wem die Kennzeichnung bestimmter Stoffe, Gemische oder Erzeugnisse nach dem Inverkehrbringen zu erhalten oder erneut anzubringen ist,g)dass andere als die in § 13 Absatz 2 und 3 genannten Personen für die Einstufung, Kennzeichnung und Verpackung verantwortlich sind undh)dass und wie Einrichtungen zu kennzeichnen sind. wie gefährliche Stoffe und Gemische und dass und wie bestimmte Erzeugnisse, die bestimmte gefährliche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, zu verpacken oder zu kennzeichnen sind, damit bei der vorhersehbaren Verwendung Gefahren für Leben und Gesundheit des Menschen und die Umwelt vermieden werden, dass und wie bestimmte Angaben über gefährliche Stoffe und Gemische oder Erzeugnisse, die gefährliche Stoffe und Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, einschließlich Empfehlungen über Vorsichtsmaßnahmen beim Verwenden oder über Sofortmaßnahmen bei Unfällen von demjenigen, der die Stoffe, Gemische oder Erzeugnisse in den Verkehr bringt, insbesondere in Form eines Sicherheitsdatenblattes oder einer Gebrauchsanweisung, mitgeliefert und auf dem neuesten Stand gehalten werden müssen, welche Gesichtspunkte der Hersteller oder Einführer bei der Einstufung der Stoffe nach § 13 Absatz 2 mindestens zu beachten hat, wer die gefährlichen Stoffe, Gemische oder Erzeugnisse zu verpacken und zu kennzeichnen hat, wenn sie bereits vor Inkrafttreten der die Kennzeichnungs- oder Verpackungspflicht begründenden Rechtsverordnung in den Verkehr gebracht worden sind, dass und wie bestimmte Gemische und Erzeugnisse, die bestimmte näher zu bezeichnende gefährliche Stoffe nicht enthalten, zu kennzeichnen sind oder gekennzeichnet werden können, dass und von wem die Kennzeichnung bestimmter Stoffe, Gemische oder Erzeugnisse nach dem Inverkehrbringen zu erhalten oder erneut anzubringen ist, dass andere als die in § 13 Absatz 2 und 3 genannten Personen für die Einstufung, Kennzeichnung und Verpackung verantwortlich sind und dass und wie Einrichtungen zu kennzeichnen sind.
+3. zu bestimmen,
+
+a) wie gefährliche Stoffe und Gemische und dass und wie bestimmte Erzeugnisse, die bestimmte gefährliche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, zu verpacken oder zu kennzeichnen sind, damit bei der vorhersehbaren Verwendung Gefahren für Leben und Gesundheit des Menschen und die Umwelt vermieden werden,
+
+b) dass und wie bestimmte Angaben über gefährliche Stoffe und Gemische oder Erzeugnisse, die gefährliche Stoffe und Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, einschließlich Empfehlungen über Vorsichtsmaßnahmen beim Verwenden oder über Sofortmaßnahmen bei Unfällen von demjenigen, der die Stoffe, Gemische oder Erzeugnisse in den Verkehr bringt, insbesondere in Form eines Sicherheitsdatenblattes oder einer Gebrauchsanweisung, mitgeliefert und auf dem neuesten Stand gehalten werden müssen,
+
+c) welche Gesichtspunkte der Hersteller oder Einführer bei der Einstufung der Stoffe nach § 13 Absatz 2 mindestens zu beachten hat,
+
+d) wer die gefährlichen Stoffe, Gemische oder Erzeugnisse zu verpacken und zu kennzeichnen hat, wenn sie bereits vor Inkrafttreten der die Kennzeichnungs- oder Verpackungspflicht begründenden Rechtsverordnung in den Verkehr gebracht worden sind,
+
+e) dass und wie bestimmte Gemische und Erzeugnisse, die bestimmte näher zu bezeichnende gefährliche Stoffe nicht enthalten, zu kennzeichnen sind oder gekennzeichnet werden können,
+
+f) dass und von wem die Kennzeichnung bestimmter Stoffe, Gemische oder Erzeugnisse nach dem Inverkehrbringen zu erhalten oder erneut anzubringen ist,
+
+g) dass andere als die in § 13 Absatz 2 und 3 genannten Personen für die Einstufung, Kennzeichnung und Verpackung verantwortlich sind und
+
+h) dass und wie Einrichtungen zu kennzeichnen sind.
 
 (2) In der Rechtsverordnung nach Absatz 1 können auch Ausnahmen von der Pflicht zur Verpackung und Kennzeichnung vorgesehen werden, soweit dadurch der Schutzzweck nach Absatz 1 Nummer 3 Buchstabe a nicht beeinträchtigt wird. In der Rechtsverordnung kann auch bestimmt werden, dass anstelle einer Kennzeichnung die entsprechenden Angaben in anderer geeigneter Weise mitzuliefern sind.
 
@@ -490,6 +705,8 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 7. den Inhalt von Sicherheitsdatenblättern
 
+der Bundesstelle für Chemikalien innerhalb einer angemessenen Frist schriftlich mitzuteilen, wenn Anhaltspunkte, insbesondere ein nach dem Stand der wissenschaftlichen Erkenntnisse begründeter Verdacht dafür vorliegen, dass von diesen Gemischen schädliche Einwirkungen auf den Menschen oder die Umwelt ausgehen.
+
 (2) Die Mitteilungspflicht kann auf bestimmte Angaben über die Zusammensetzung beschränkt, von der hergestellten, eingeführten oder verwendeten Menge abhängig gemacht und auf spätere Änderungen der Zusammensetzung erstreckt werden. In der Rechtsverordnung sind Bestimmungen darüber zu treffen, dass und wie auf Verlangen des Mitteilungspflichtigen die Vertraulichkeit der mitgeteilten Angaben sicherzustellen ist.
 
 ### § 16e — Mitteilungen für die gesundheitliche Notversorgung und für vorbeugende Maßnahmen
@@ -504,6 +721,8 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 2. auf Anforderung des Bundesinstituts für Risikobewertung über Einzelfälle aufgetretener Vergiftungen oder Vergiftungsverdachtsfälle zur Ermittlung von gesundheitsbezogenen Risiken für die Allgemeinheit.
 
+In den Berichten müssen Angaben zur Person des Patienten anonymisiert sein.
+
 (3a) Das Bundesinstitut für Risikobewertung stellt den nach § 21 für die Überwachung zuständigen Landesbehörden aus den bei ihm eingegangenen Mitteilungen nach Anhang VIII der Verordnung (EG) Nr. 1272/2008 folgende Informationen zur Verfügung:
 
 1. die Namen und Kontaktinformationen der Mitteilungspflichtigen,
@@ -517,6 +736,8 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 1. Anfragen medizinischen Inhalts mit der Angabe von vorbeugenden und heilenden Maßnahmen, insbesondere in Notfällen, zu beantworten oder
 
 2. auf Anforderung des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit anhand einer statistischen Analyse den Bedarf an verbesserten Risikomanagementmaßnahmen zu ermitteln.
+
+Die Überwachungsbefugnisse der zuständigen Landesbehörden nach § 21 bleiben unberührt.
 
 (5) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
@@ -548,6 +769,8 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 9. die Anweisung zur sicheren Verwendung des Erzeugnisses oder des komplexen Gegenstandes.
 
+Satz 1 gilt nicht für Erzeugnisse mit militärischer Zweckbestimmung.
+
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates näher zu bestimmen, auf welche Art und Weise und mit welchen Maßgaben die Verpflichtung nach Absatz 1 unter Berücksichtigung der auf Unionsebene entwickelten Vorgaben für die Datenbank zu erfüllen ist.
 
 ## Abschnitt 4a: Vergiftungsregister
@@ -572,9 +795,21 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 3. Auswertung der im Vergiftungsregister gespeicherten Informationen,
 
-4. Übermittlung der wesentlichen Ergebnisse oder Teilergebnisse der Auswertungen nach Nummer 3 in nicht personenbezogener Form a)an die für die Regulierung der jeweiligen Risiken zuständigen Bundesministerien oder deren anstelle des jeweiligen Bundesministeriums zuständigen nachgeordneten Behörden, soweit sich konkrete Anhaltspunkte für gesundheitsbezogene Risiken beim Umgang mit den betroffenen Stoffen, Gemischen oder Erzeugnissen ergeben, undb)auf Anfrage an ausländische staatliche Stellen, soweit sich konkrete Anhaltspunkte für allgemeine gesundheitsbezogene Risiken beim Umgang mit den betreffenden Stoffen, Gemischen oder Erzeugnissen im Zuständigkeitsbereich dieser ausländischen staatlichen Stellen ergeben, an die für die Regulierung der jeweiligen Risiken zuständigen Bundesministerien oder deren anstelle des jeweiligen Bundesministeriums zuständigen nachgeordneten Behörden, soweit sich konkrete Anhaltspunkte für gesundheitsbezogene Risiken beim Umgang mit den betroffenen Stoffen, Gemischen oder Erzeugnissen ergeben, und auf Anfrage an ausländische staatliche Stellen, soweit sich konkrete Anhaltspunkte für allgemeine gesundheitsbezogene Risiken beim Umgang mit den betreffenden Stoffen, Gemischen oder Erzeugnissen im Zuständigkeitsbereich dieser ausländischen staatlichen Stellen ergeben,
+4. Übermittlung der wesentlichen Ergebnisse oder Teilergebnisse der Auswertungen nach Nummer 3 in nicht personenbezogener Form
 
-5. Übermittlung der im Vergiftungsregister gespeicherten Informationen in nicht personenbezogener Form a)an das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz auf Anfrage zur Ermittlung des Bedarfs an verbesserten Risikomanagementmaßnahmen,b)an das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit aa)in allen Fällen von Vergiftungen mit Pflanzenschutzmitteln oder Vergiftungsverdachtsfällen; das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann diese Daten an die Pflanzenschutzdienste der Länder weiterleiten, undbb)in allen übrigen Fällen auf Anfrage, sofern die Informationen zur Abwehr von Gefahren im Bereich der Lebensmittelsicherheit, bei kosmetischen Mitteln oder Bedarfsgegenständen benötigt werden, an das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz auf Anfrage zur Ermittlung des Bedarfs an verbesserten Risikomanagementmaßnahmen, an das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit aa)in allen Fällen von Vergiftungen mit Pflanzenschutzmitteln oder Vergiftungsverdachtsfällen; das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann diese Daten an die Pflanzenschutzdienste der Länder weiterleiten, undbb)in allen übrigen Fällen auf Anfrage, sofern die Informationen zur Abwehr von Gefahren im Bereich der Lebensmittelsicherheit, bei kosmetischen Mitteln oder Bedarfsgegenständen benötigt werden, in allen Fällen von Vergiftungen mit Pflanzenschutzmitteln oder Vergiftungsverdachtsfällen; das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann diese Daten an die Pflanzenschutzdienste der Länder weiterleiten, und in allen übrigen Fällen auf Anfrage, sofern die Informationen zur Abwehr von Gefahren im Bereich der Lebensmittelsicherheit, bei kosmetischen Mitteln oder Bedarfsgegenständen benötigt werden,
+a) an die für die Regulierung der jeweiligen Risiken zuständigen Bundesministerien oder deren anstelle des jeweiligen Bundesministeriums zuständigen nachgeordneten Behörden, soweit sich konkrete Anhaltspunkte für gesundheitsbezogene Risiken beim Umgang mit den betroffenen Stoffen, Gemischen oder Erzeugnissen ergeben, und
+
+b) auf Anfrage an ausländische staatliche Stellen, soweit sich konkrete Anhaltspunkte für allgemeine gesundheitsbezogene Risiken beim Umgang mit den betreffenden Stoffen, Gemischen oder Erzeugnissen im Zuständigkeitsbereich dieser ausländischen staatlichen Stellen ergeben,
+
+5. Übermittlung der im Vergiftungsregister gespeicherten Informationen in nicht personenbezogener Form
+
+a) an das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz auf Anfrage zur Ermittlung des Bedarfs an verbesserten Risikomanagementmaßnahmen,
+
+b) an das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit
+
+aa) in allen Fällen von Vergiftungen mit Pflanzenschutzmitteln oder Vergiftungsverdachtsfällen; das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann diese Daten an die Pflanzenschutzdienste der Länder weiterleiten, und
+
+bb) in allen übrigen Fällen auf Anfrage, sofern die Informationen zur Abwehr von Gefahren im Bereich der Lebensmittelsicherheit, bei kosmetischen Mitteln oder Bedarfsgegenständen benötigt werden,
 
 6. Information der Informationszentren für Vergiftungen über die wesentlichen Ergebnisse der Auswertungen nach Nummer 3 und über neu identifizierte Vergiftungsrisiken jeweils in nicht personenbezogener Form sowie Beratung der Informationszentren für Vergiftungen in den Fällen des § 16k in nicht personenbezogener Form,
 
@@ -604,7 +839,27 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 5. den Namen und die Telefonnummer der betroffenen oder der anfragenden Person,
 
-6. bei einer tatsächlichen oder vermuteten Exposition von Menschen: a)die Anzahl der betroffenen Personen,b)das Alter und Geschlecht der betroffenen Person oder Personen,c)die vollständige Bezeichnung der die Vergiftung oder den Vergiftungsverdacht auslösenden Stoffe, Gemische oder Erzeugnisse oder der sonstigen Quellen,d)bei einem Gemisch, das unter § 16e Absatz 1 fällt, den eindeutigen Rezepturidentifikator, in den übrigen Fällen die für die Beratung relevanten Inhaltsstoffe,e)die Dosis und die Dauer der Exposition, einschließlich des Sicherheitsgrades der Angabe über die Dosis,f)den Aufnahmeweg oder die Aufnahmewege,g)die Umstände der Exposition, insbesondere, ob es sich um eine bestimmungsgemäße Verwendung, eine nichtbestimmungsgemäße Verwendung, eine Selbst- oder Fremdbeibringung handelt,h)bei einem Biozid-Produkt oder einem Pflanzenschutzmittel, die Angabe, ob die Exposition gegenüber einem Konzentrat oder einer zur Anwendung verdünnten Lösung stattfand,i)den Schweregrad der Vergiftung zum Zeitpunkt der Anfrage sowiej)weitere für die tatsächliche oder vermutete Exposition toxikologisch relevante Informationen, einschließlich der Information, ob relevante Vorerkrankungen bestehen, die Anzahl der betroffenen Personen, das Alter und Geschlecht der betroffenen Person oder Personen, die vollständige Bezeichnung der die Vergiftung oder den Vergiftungsverdacht auslösenden Stoffe, Gemische oder Erzeugnisse oder der sonstigen Quellen, bei einem Gemisch, das unter § 16e Absatz 1 fällt, den eindeutigen Rezepturidentifikator, in den übrigen Fällen die für die Beratung relevanten Inhaltsstoffe, die Dosis und die Dauer der Exposition, einschließlich des Sicherheitsgrades der Angabe über die Dosis, den Aufnahmeweg oder die Aufnahmewege, die Umstände der Exposition, insbesondere, ob es sich um eine bestimmungsgemäße Verwendung, eine nichtbestimmungsgemäße Verwendung, eine Selbst- oder Fremdbeibringung handelt, bei einem Biozid-Produkt oder einem Pflanzenschutzmittel, die Angabe, ob die Exposition gegenüber einem Konzentrat oder einer zur Anwendung verdünnten Lösung stattfand, den Schweregrad der Vergiftung zum Zeitpunkt der Anfrage sowie weitere für die tatsächliche oder vermutete Exposition toxikologisch relevante Informationen, einschließlich der Information, ob relevante Vorerkrankungen bestehen,
+6. bei einer tatsächlichen oder vermuteten Exposition von Menschen:
+
+a) die Anzahl der betroffenen Personen,
+
+b) das Alter und Geschlecht der betroffenen Person oder Personen,
+
+c) die vollständige Bezeichnung der die Vergiftung oder den Vergiftungsverdacht auslösenden Stoffe, Gemische oder Erzeugnisse oder der sonstigen Quellen,
+
+d) bei einem Gemisch, das unter § 16e Absatz 1 fällt, den eindeutigen Rezepturidentifikator, in den übrigen Fällen die für die Beratung relevanten Inhaltsstoffe,
+
+e) die Dosis und die Dauer der Exposition, einschließlich des Sicherheitsgrades der Angabe über die Dosis,
+
+f) den Aufnahmeweg oder die Aufnahmewege,
+
+g) die Umstände der Exposition, insbesondere, ob es sich um eine bestimmungsgemäße Verwendung, eine nichtbestimmungsgemäße Verwendung, eine Selbst- oder Fremdbeibringung handelt,
+
+h) bei einem Biozid-Produkt oder einem Pflanzenschutzmittel, die Angabe, ob die Exposition gegenüber einem Konzentrat oder einer zur Anwendung verdünnten Lösung stattfand,
+
+i) den Schweregrad der Vergiftung zum Zeitpunkt der Anfrage sowie
+
+j) weitere für die tatsächliche oder vermutete Exposition toxikologisch relevante Informationen, einschließlich der Information, ob relevante Vorerkrankungen bestehen,
 
 7. bei einer Anfrage, die keine Exposition von Menschen zum Gegenstand hat, die Daten nach Nummer 6 Buchstabe c und g sowie den wesentlichen Inhalt der Anfrage,
 
@@ -624,6 +879,8 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 6. bei allen nicht nur leichten Vergiftungen den Fallausgang.
 
+Bei Anfragen zu Biozid-Produkten und Pflanzenschutzmitteln, die nicht von besonderer Relevanz für den Zweck des Vergiftungsregisters sind, ist die Befugnis des angefragten Informationszentrums für Vergiftungen nach Satz 1 auf die Daten nach Satz 1 Nummer 1 bis 4 beschränkt.
+
 (3) Die Daten nach den Absätzen 1 und 2 sind vertraulich zu behandeln. Das nach Absatz 1 angefragte Informationszentrum für Vergiftungen kann diese Daten für eigene wissenschaftliche Studien und Veröffentlichungen in nicht personenbezogener Form verwenden, soweit nicht der Schutz geistigen Eigentums entgegensteht.
 
 (4) Die Daten nach Absatz 1 Nummer 5 dürfen nur verwendet werden, um bei der anrufenden Person oder den betroffenen Personen ergänzende Informationen zu den nach Absatz 2 mitgeteilten Informationen zu erfragen. Diese Daten sind nach erfolgter Nachfrage, spätestens aber ein halbes Jahr nach dem Tag der Erhebung und Speicherung, bei Speicherung in elektronischer Form automatisiert, zu löschen. Längere Aufbewahrungsfristen aufgrund anderer Vorschriften oder Berufsordnungen bleiben unberührt.
@@ -636,7 +893,11 @@ Die Bundesregierung wird ermächtigt, soweit unionsrechtlich zulässig, durch Re
 
 (1) Das Bundesinstitut für Risikobewertung ist befugt, im Vergiftungsregister zu dem in § 16g Absatz 1 Satz 2 und 3 genannten Zweck die folgenden Daten zu erheben, zu speichern und zu verwenden:
 
-1. Daten, die übermittelt wurden von a)Ärztinnen und Ärzten nach § 16e Absatz 2 Satz 1 oderb)Trägern der gesetzlichen Unfallversicherung nach § 16e Absatz 2 Satz 4 zweiter Halbsatz, Ärztinnen und Ärzten nach § 16e Absatz 2 Satz 1 oder Trägern der gesetzlichen Unfallversicherung nach § 16e Absatz 2 Satz 4 zweiter Halbsatz,
+1. Daten, die übermittelt wurden von
+
+a) Ärztinnen und Ärzten nach § 16e Absatz 2 Satz 1 oder
+
+b) Trägern der gesetzlichen Unfallversicherung nach § 16e Absatz 2 Satz 4 zweiter Halbsatz,
 
 2. Daten nach § 16e Absatz 3 Satz 2 und § 16i Absatz 1 Satz 2 Nummer 1 bis 4, 6 bis 8 und Absatz 2, die durch die Informationszentren für Vergiftungen übermittelt wurden,
 
@@ -674,9 +935,33 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (1) Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zu dem in § 1 genannten Zweck erforderlich und unionsrechtlich zulässig ist,
 
-1. vorzuschreiben, dass bestimmte gefährliche Stoffe, bestimmte gefährliche Gemische oder Erzeugnisse, die einen solchen Stoff oder ein solches Gemisch freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungena)nicht, nur in bestimmter Beschaffenheit oder nur für bestimmte Zwecke hergestellt, in den Verkehr gebracht oder verwendet werden dürfen,b)nur auf bestimmte Art und Weise verwendet werden dürfen oderc)nur unter bestimmten Voraussetzungen angeboten, verkauft, abgegeben oder erworben werden dürfen oder nur bestimmten Personen angeboten, nur an bestimmte Personen verkauft oder abgegeben oder nur von bestimmten Personen erworben werden dürfen, nicht, nur in bestimmter Beschaffenheit oder nur für bestimmte Zwecke hergestellt, in den Verkehr gebracht oder verwendet werden dürfen, nur auf bestimmte Art und Weise verwendet werden dürfen oder nur unter bestimmten Voraussetzungen angeboten, verkauft, abgegeben oder erworben werden dürfen oder nur bestimmten Personen angeboten, nur an bestimmte Personen verkauft oder abgegeben oder nur von bestimmten Personen erworben werden dürfen,
+1. vorzuschreiben, dass bestimmte gefährliche Stoffe, bestimmte gefährliche Gemische oder Erzeugnisse, die einen solchen Stoff oder ein solches Gemisch freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen
 
-2. vorzuschreiben, dass derjenige, der bestimmte gefährliche Stoffe, bestimmte gefährliche Gemische oder Erzeugnisse, die einen solchen Stoff oder ein solches Gemisch freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen herstellt, in den Verkehr bringt oder verwendet, a)dies anzuzeigen hat,b)dazu einer Erlaubnis bedarf,c)bestimmten Anforderungen an seine Zuverlässigkeit und Gesundheit genügen muss oderd)die erforderlichen Fähigkeiten und Kenntnisse nachzuweisen und an Auffrischungskursen teilzunehmen hat, einschließlich insbesondere Regelungen zu treffen über aa)das Verfahren,bb)die Voraussetzungen für die Erteilung von Bescheinigungen,cc)die Zuständigkeit,dd)die Möglichkeit einer Übertragung von Zuständigkeiten und Aufgaben auf andere Körperschaften des öffentlichen Rechts und juristische Personen des Bürgerlichen Rechts oder Personenvereinigungen sowieee)die Geltungsdauer von Nachweisen, dies anzuzeigen hat, dazu einer Erlaubnis bedarf, bestimmten Anforderungen an seine Zuverlässigkeit und Gesundheit genügen muss oder die erforderlichen Fähigkeiten und Kenntnisse nachzuweisen und an Auffrischungskursen teilzunehmen hat, einschließlich insbesondere Regelungen zu treffen über aa)das Verfahren,bb)die Voraussetzungen für die Erteilung von Bescheinigungen,cc)die Zuständigkeit,dd)die Möglichkeit einer Übertragung von Zuständigkeiten und Aufgaben auf andere Körperschaften des öffentlichen Rechts und juristische Personen des Bürgerlichen Rechts oder Personenvereinigungen sowieee)die Geltungsdauer von Nachweisen, das Verfahren, die Voraussetzungen für die Erteilung von Bescheinigungen, die Zuständigkeit, die Möglichkeit einer Übertragung von Zuständigkeiten und Aufgaben auf andere Körperschaften des öffentlichen Rechts und juristische Personen des Bürgerlichen Rechts oder Personenvereinigungen sowie die Geltungsdauer von Nachweisen,
+a) nicht, nur in bestimmter Beschaffenheit oder nur für bestimmte Zwecke hergestellt, in den Verkehr gebracht oder verwendet werden dürfen,
+
+b) nur auf bestimmte Art und Weise verwendet werden dürfen oder
+
+c) nur unter bestimmten Voraussetzungen angeboten, verkauft, abgegeben oder erworben werden dürfen oder nur bestimmten Personen angeboten, nur an bestimmte Personen verkauft oder abgegeben oder nur von bestimmten Personen erworben werden dürfen,
+
+2. vorzuschreiben, dass derjenige, der bestimmte gefährliche Stoffe, bestimmte gefährliche Gemische oder Erzeugnisse, die einen solchen Stoff oder ein solches Gemisch freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen herstellt, in den Verkehr bringt oder verwendet,
+
+a) dies anzuzeigen hat,
+
+b) dazu einer Erlaubnis bedarf,
+
+c) bestimmten Anforderungen an seine Zuverlässigkeit und Gesundheit genügen muss oder
+
+d) die erforderlichen Fähigkeiten und Kenntnisse nachzuweisen und an Auffrischungskursen teilzunehmen hat, einschließlich insbesondere Regelungen zu treffen über
+
+aa) das Verfahren,
+
+bb) die Voraussetzungen für die Erteilung von Bescheinigungen,
+
+cc) die Zuständigkeit,
+
+dd) die Möglichkeit einer Übertragung von Zuständigkeiten und Aufgaben auf andere Körperschaften des öffentlichen Rechts und juristische Personen des Bürgerlichen Rechts oder Personenvereinigungen sowie
+
+ee) die Geltungsdauer von Nachweisen,
 
 3. Herstellungs- oder Verwendungsverfahren zu verbieten, bei denen bestimmte gefährliche Stoffe anfallen.
 
@@ -696,11 +981,25 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (1) Die Bundesregierung wird ermächtigt, soweit es zum Schutz von Leben oder Gesundheit des Menschen unter Berücksichtigung der Belange des Natur- und Tierschutzes erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates vorzuschreiben, dass Exemplare
 
-1. bestimmter giftiger Tierarten a)nicht eingeführt oder nicht gehalten werden dürfen,b)nur eingeführt oder gehalten werden dürfen, wenn geeignete Gegenmittel und Behandlungsempfehlungen vom Einführer oder Tierhalter bereitgehalten werden, oderc)nur eingeführt oder gehalten werden dürfen, wenn dies der zuständigen Behörde zuvor angezeigt wird, nicht eingeführt oder nicht gehalten werden dürfen, nur eingeführt oder gehalten werden dürfen, wenn geeignete Gegenmittel und Behandlungsempfehlungen vom Einführer oder Tierhalter bereitgehalten werden, oder nur eingeführt oder gehalten werden dürfen, wenn dies der zuständigen Behörde zuvor angezeigt wird,
+1. bestimmter giftiger Tierarten
 
-2. bestimmter giftiger Pflanzenarten a)auf bestimmten Flächen nicht angepflanzt oderb)in Katalogen und Warenlisten nur mit einem Hinweis auf ihre Giftigkeit angeboten werden dürfen. auf bestimmten Flächen nicht angepflanzt oder in Katalogen und Warenlisten nur mit einem Hinweis auf ihre Giftigkeit angeboten werden dürfen.
+a) nicht eingeführt oder nicht gehalten werden dürfen,
+
+b) nur eingeführt oder gehalten werden dürfen, wenn geeignete Gegenmittel und Behandlungsempfehlungen vom Einführer oder Tierhalter bereitgehalten werden, oder
+
+c) nur eingeführt oder gehalten werden dürfen, wenn dies der zuständigen Behörde zuvor angezeigt wird,
+
+2. bestimmter giftiger Pflanzenarten
+
+a) auf bestimmten Flächen nicht angepflanzt oder
+
+b) in Katalogen und Warenlisten nur mit einem Hinweis auf ihre Giftigkeit angeboten werden dürfen.
+
+Die Erlaubnis zur Haltung nach Satz 1 Nummer 1 Buchstabe b und c kann mit Auflagen verbunden werden.
 
 (2) Absatz 1 Nummer 1 gilt entsprechend für tote Exemplare giftiger Tierarten oder für Teile von diesen. Absatz 1 Nummer 2 Buchstabe b gilt entsprechend für giftige Samen, giftiges Pflanz- und Vermehrungsgut sowie abgestorbene Exemplare oder Teile giftiger Pflanzenarten.
+
+(3) § 17 Absatz 1 Nummer 1 und 2 Buchstabe c und d gilt entsprechend für die in Absatz 2 Satz 1 genannten Tierkörper oder deren Teile sowie für bestimmte Arten giftiger Samen und abgestorbener Exemplare oder Teile giftiger Pflanzenarten.
 
 ### § 19 — Maßnahmen zum Schutz von Beschäftigten
 
@@ -728,7 +1027,23 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. wie die Arbeitsstätte einschließlich der technischen Anlagen, die technischen Arbeitsmittel und die Arbeitsverfahren beschaffen, eingerichtet sein oder betrieben werden müssen, damit sie dem Stand der Technik, Arbeitsmedizin und Hygiene sowie den gesicherten sicherheitstechnischen, arbeitsmedizinischen, hygienischen und sonstigen arbeitswissenschaftlichen Erkenntnissen entsprechen, die zum Schutz der Beschäftigten zu beachten sind,
 
-4. wie der Betrieb geregelt sein muss, insbesondere a)dass Stoffe und Gemische bezeichnet und wie Gefahrstoffe innerbetrieblich verpackt, gekennzeichnet und erfasst sein müssen, damit die Beschäftigten durch eine ungeeignete Verpackung nicht gefährdet und durch eine Kennzeichnung über die von ihnen ausgehenden Gefahren unterrichtet werden,b)wie das Herstellungs- oder Verwendungsverfahren gestaltet sein muss, damit die Beschäftigten nicht gefährdet und die Grenzwerte oder Richtwerte über die Konzentration gefährlicher Stoffe oder Gemische am Arbeitsplatz nach dem Stand der Technik unterschritten werden,c)welche Vorkehrungen getroffen werden müssen, damit Gefahrstoffe nicht in die Hände Unbefugter gelangen oder sonst abhanden kommen,d)welche persönlichen Schutzausrüstungen zur Verfügung gestellt und von den Beschäftigten bestimmungsgemäß benutzt werden müssen,e)wie die Zahl der Beschäftigten, die Gefahrstoffen ausgesetzt werden, beschränkt und wie die Dauer einer solchen Beschäftigung begrenzt sein muss,f)wie die Beschäftigten sich verhalten müssen, damit sie sich selbst und andere nicht gefährden, und welche Voraussetzungen hierfür zu treffen sind, insbesondere welche Kenntnisse und Fähigkeiten Beschäftigte haben müssen und welche Nachweise hierüber zu erbringen sind,g)unter welchen Umständen Zugangs- und Beschäftigungsbeschränkungen zum Schutz der Beschäftigten vorgesehen werden müssen,h)dass ein Projektleiter für bestimmte Herstellungs- oder Verwendungsverfahren zu bestellen ist, welche Verantwortlichkeiten diesem zuzuweisen sind und welche Sachkunde dieser nachzuweisen hat, dass Stoffe und Gemische bezeichnet und wie Gefahrstoffe innerbetrieblich verpackt, gekennzeichnet und erfasst sein müssen, damit die Beschäftigten durch eine ungeeignete Verpackung nicht gefährdet und durch eine Kennzeichnung über die von ihnen ausgehenden Gefahren unterrichtet werden, wie das Herstellungs- oder Verwendungsverfahren gestaltet sein muss, damit die Beschäftigten nicht gefährdet und die Grenzwerte oder Richtwerte über die Konzentration gefährlicher Stoffe oder Gemische am Arbeitsplatz nach dem Stand der Technik unterschritten werden, welche Vorkehrungen getroffen werden müssen, damit Gefahrstoffe nicht in die Hände Unbefugter gelangen oder sonst abhanden kommen, welche persönlichen Schutzausrüstungen zur Verfügung gestellt und von den Beschäftigten bestimmungsgemäß benutzt werden müssen, wie die Zahl der Beschäftigten, die Gefahrstoffen ausgesetzt werden, beschränkt und wie die Dauer einer solchen Beschäftigung begrenzt sein muss, wie die Beschäftigten sich verhalten müssen, damit sie sich selbst und andere nicht gefährden, und welche Voraussetzungen hierfür zu treffen sind, insbesondere welche Kenntnisse und Fähigkeiten Beschäftigte haben müssen und welche Nachweise hierüber zu erbringen sind, unter welchen Umständen Zugangs- und Beschäftigungsbeschränkungen zum Schutz der Beschäftigten vorgesehen werden müssen, dass ein Projektleiter für bestimmte Herstellungs- oder Verwendungsverfahren zu bestellen ist, welche Verantwortlichkeiten diesem zuzuweisen sind und welche Sachkunde dieser nachzuweisen hat,
+4. wie der Betrieb geregelt sein muss, insbesondere
+
+a) dass Stoffe und Gemische bezeichnet und wie Gefahrstoffe innerbetrieblich verpackt, gekennzeichnet und erfasst sein müssen, damit die Beschäftigten durch eine ungeeignete Verpackung nicht gefährdet und durch eine Kennzeichnung über die von ihnen ausgehenden Gefahren unterrichtet werden,
+
+b) wie das Herstellungs- oder Verwendungsverfahren gestaltet sein muss, damit die Beschäftigten nicht gefährdet und die Grenzwerte oder Richtwerte über die Konzentration gefährlicher Stoffe oder Gemische am Arbeitsplatz nach dem Stand der Technik unterschritten werden,
+
+c) welche Vorkehrungen getroffen werden müssen, damit Gefahrstoffe nicht in die Hände Unbefugter gelangen oder sonst abhanden kommen,
+
+d) welche persönlichen Schutzausrüstungen zur Verfügung gestellt und von den Beschäftigten bestimmungsgemäß benutzt werden müssen,
+
+e) wie die Zahl der Beschäftigten, die Gefahrstoffen ausgesetzt werden, beschränkt und wie die Dauer einer solchen Beschäftigung begrenzt sein muss,
+
+f) wie die Beschäftigten sich verhalten müssen, damit sie sich selbst und andere nicht gefährden, und welche Voraussetzungen hierfür zu treffen sind, insbesondere welche Kenntnisse und Fähigkeiten Beschäftigte haben müssen und welche Nachweise hierüber zu erbringen sind,
+
+g) unter welchen Umständen Zugangs- und Beschäftigungsbeschränkungen zum Schutz der Beschäftigten vorgesehen werden müssen,
+
+h) dass ein Projektleiter für bestimmte Herstellungs- oder Verwendungsverfahren zu bestellen ist, welche Verantwortlichkeiten diesem zuzuweisen sind und welche Sachkunde dieser nachzuweisen hat,
 
 5. wie den Beschäftigten die anzuwendenden Vorschriften in einer tätigkeitsbezogenen Betriebsanweisung dauerhaft zur Kenntnis zu bringen sind und in welchen Zeitabständen anhand der Betriebsanweisung über die auftretenden Gefahren und die erforderlichen Schutzmaßnahmen zu unterweisen ist,
 
@@ -744,7 +1059,15 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 11. dass Arbeiten, bei denen bestimmte gefährliche Stoffe oder Gemische freigesetzt werden können, nur von dafür behördlich anerkannten Betrieben durchgeführt werden dürfen,
 
-12. dass die Beschäftigten gesundheitlich zu überwachen sind, hierüber Aufzeichnungen zu führen sind und zu diesem Zweck a)derjenige, der andere mit der Herstellung oder Verwendung von Gefahrstoffen beschäftigt, insbesondere verpflichtet werden kann, die Beschäftigten ärztlich untersuchen zu lassen,b)die Ärztin oder der Arzt, die oder der mit einer Vorsorgeuntersuchung beauftragt ist, im Zusammenhang mit dem Untersuchungsbefund bestimmte Pflichten zu erfüllen hat, insbesondere hinsichtlich des Inhalts einer von ihr oder ihm auszustellenden Bescheinigung und der Unterrichtung und Beratung über das Ergebnis der Untersuchung,c)die zuständige Behörde entscheidet, wenn Feststellungen der Ärztin oder des Arztes für unzutreffend gehalten werden,d)die in die Aufzeichnung aufzunehmenden Daten dem zuständigen Träger der gesetzlichen Unfallversicherung oder einer von ihm beauftragten Stelle zum Zwecke der Ermittlung arbeitsbedingter Gesundheitsgefahren oder Berufskrankheiten übermittelt werden, derjenige, der andere mit der Herstellung oder Verwendung von Gefahrstoffen beschäftigt, insbesondere verpflichtet werden kann, die Beschäftigten ärztlich untersuchen zu lassen, die Ärztin oder der Arzt, die oder der mit einer Vorsorgeuntersuchung beauftragt ist, im Zusammenhang mit dem Untersuchungsbefund bestimmte Pflichten zu erfüllen hat, insbesondere hinsichtlich des Inhalts einer von ihr oder ihm auszustellenden Bescheinigung und der Unterrichtung und Beratung über das Ergebnis der Untersuchung, die zuständige Behörde entscheidet, wenn Feststellungen der Ärztin oder des Arztes für unzutreffend gehalten werden, die in die Aufzeichnung aufzunehmenden Daten dem zuständigen Träger der gesetzlichen Unfallversicherung oder einer von ihm beauftragten Stelle zum Zwecke der Ermittlung arbeitsbedingter Gesundheitsgefahren oder Berufskrankheiten übermittelt werden,
+12. dass die Beschäftigten gesundheitlich zu überwachen sind, hierüber Aufzeichnungen zu führen sind und zu diesem Zweck
+
+a) derjenige, der andere mit der Herstellung oder Verwendung von Gefahrstoffen beschäftigt, insbesondere verpflichtet werden kann, die Beschäftigten ärztlich untersuchen zu lassen,
+
+b) die Ärztin oder der Arzt, die oder der mit einer Vorsorgeuntersuchung beauftragt ist, im Zusammenhang mit dem Untersuchungsbefund bestimmte Pflichten zu erfüllen hat, insbesondere hinsichtlich des Inhalts einer von ihr oder ihm auszustellenden Bescheinigung und der Unterrichtung und Beratung über das Ergebnis der Untersuchung,
+
+c) die zuständige Behörde entscheidet, wenn Feststellungen der Ärztin oder des Arztes für unzutreffend gehalten werden,
+
+d) die in die Aufzeichnung aufzunehmenden Daten dem zuständigen Träger der gesetzlichen Unfallversicherung oder einer von ihm beauftragten Stelle zum Zwecke der Ermittlung arbeitsbedingter Gesundheitsgefahren oder Berufskrankheiten übermittelt werden,
 
 13. dass der Arbeitgeber dem Betriebs- oder Personalrat Vorgänge mitzuteilen hat, die er erfahren muss, um seine Aufgaben erfüllen zu können,
 
@@ -772,9 +1095,13 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. die schriftliche Erklärung des Prüfleiters, inwieweit die Prüfung nach den Grundsätzen der Guten Laborpraxis durchgeführt worden ist.
 
+Wird der Nachweis nicht erbracht, gelten die Prüfergebnisse als nicht vorgelegt. Der Nachweis gilt als nicht erbracht, wenn eine zuständige Landesbehörde nach § 19b Absatz 3 Satz 2 für die Prüfung festgestellt hat, dass diese nicht den Grundsätzen der Guten Laborpraxis entsprechend durchgeführt wurde.
+
 (3) Bundesbehörden, die Prüfungen nach Absatz 1 durchführen, sind dafür verantwortlich, dass in ihrem Aufgabenbereich die Grundsätze der Guten Laborpraxis eingehalten werden. Für die Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis ist im Falle des Satzes 1 die GLP-Bundesstelle im Bundesinstitut für Risikobewertung zuständig. Erlangt sie davon Kenntnis, dass eine Bundesbehörde bei Prüfungen nach Absatz 1 die Grundsätze der Guten Laborpraxis nicht einhält, so informiert sie deren vorgesetzte Behörde.
 
 (4) Die Aufbewahrungspflicht nach Nummer 10.2 des Anhangs 1 kann durch Übergabe der Unterlagen und schriftliche Vereinbarung mit dem Auftraggeber oder einem Dritten, die der zuständigen Behörde mitzuteilen sind, übertragen werden. Der Inhaber der GLP-Bescheinigung hat sicherzustellen, dass die Anforderungen nach Nummer 10 des Anhangs 1 eingehalten werden.
+
+(5) Die Absätze 1 und 2 sind nicht anzuwenden auf vor dem 1. August 1990 begonnene und bis zum 1. Januar 1995 abgeschlossene Prüfungen, wenn die zuständige Behörde im Einzelfall festgestellt hat, dass die Prüfung auch unter Berücksichtigung der Grundsätze der Guten Laborpraxis noch verwertbar ist.
 
 ### § 19b — GLP-Bescheinigung
 
@@ -810,13 +1137,31 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. Erstellung, Führung und Fortschreibung des Verzeichnisses nach § 19c Absatz 2,
 
-3. fachliche Beratung der Bundesregierung und der Länder, insbesondere bei der Konkretisierung der Anforderungen an a)die Sachkunde und die Zuverlässigkeit der mit der Durchführung der Prüfungen betrauten Personen,b)die Beschaffenheit und die Ausstattung der Prüfeinrichtungen und Prüfstandorte,c)die Laborpraxis, z. B. die Beschaffenheit der Prüfproben, die Durchführung und Qualitätskontrolle der Prüfungen und Phasen von Prüfungen,d)die Gewinnung und Dokumentation von Daten,e)die Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis, die Sachkunde und die Zuverlässigkeit der mit der Durchführung der Prüfungen betrauten Personen, die Beschaffenheit und die Ausstattung der Prüfeinrichtungen und Prüfstandorte, die Laborpraxis, z. B. die Beschaffenheit der Prüfproben, die Durchführung und Qualitätskontrolle der Prüfungen und Phasen von Prüfungen, die Gewinnung und Dokumentation von Daten, die Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis,
+3. fachliche Beratung der Bundesregierung und der Länder, insbesondere bei der Konkretisierung der Anforderungen an
+
+a) die Sachkunde und die Zuverlässigkeit der mit der Durchführung der Prüfungen betrauten Personen,
+
+b) die Beschaffenheit und die Ausstattung der Prüfeinrichtungen und Prüfstandorte,
+
+c) die Laborpraxis, z. B. die Beschaffenheit der Prüfproben, die Durchführung und Qualitätskontrolle der Prüfungen und Phasen von Prüfungen,
+
+d) die Gewinnung und Dokumentation von Daten,
+
+e) die Überwachung der Einhaltung der Grundsätze der Guten Laborpraxis,
 
 4. fachliche Beratung der Bundesregierung im Rahmen von Konsultationsverfahren mit der Europäischen Kommission und anderer Mitgliedstaaten der Europäischen Union,
 
-5. Mitwirkung bei dem Vollzug von Vereinbarungen über die Gute Laborpraxis mit Staaten, die nicht Mitglied der Europäischen Union sind, einschließlich a)der Mitarbeit in Gremien zu diesen Vereinbarungen,b)der Durchführung von Inspektionen, der Teilnahme und Mitarbeit bei solchen Inspektionen im Geltungsbereich dieses Gesetzes und in anderen Staaten, der Mitarbeit in Gremien zu diesen Vereinbarungen, der Durchführung von Inspektionen, der Teilnahme und Mitarbeit bei solchen Inspektionen im Geltungsbereich dieses Gesetzes und in anderen Staaten,
+5. Mitwirkung bei dem Vollzug von Vereinbarungen über die Gute Laborpraxis mit Staaten, die nicht Mitglied der Europäischen Union sind, einschließlich
 
-6. die Weiterleitung von Informationen nach § 19b Absatz 3 a)an die Europäische Kommission gemäß Artikel 5 Absatz 2 der Richtlinie 2004/9/EG,b)zur Durchführung internationaler Vereinbarungen über die Gute Laborpraxis an die OECD und an Staaten, die nicht Mitglied der Europäischen Union sind. an die Europäische Kommission gemäß Artikel 5 Absatz 2 der Richtlinie 2004/9/EG, zur Durchführung internationaler Vereinbarungen über die Gute Laborpraxis an die OECD und an Staaten, die nicht Mitglied der Europäischen Union sind.
+a) der Mitarbeit in Gremien zu diesen Vereinbarungen,
+
+b) der Durchführung von Inspektionen, der Teilnahme und Mitarbeit bei solchen Inspektionen im Geltungsbereich dieses Gesetzes und in anderen Staaten,
+
+6. die Weiterleitung von Informationen nach § 19b Absatz 3
+
+a) an die Europäische Kommission gemäß Artikel 5 Absatz 2 der Richtlinie 2004/9/EG,
+
+b) zur Durchführung internationaler Vereinbarungen über die Gute Laborpraxis an die OECD und an Staaten, die nicht Mitglied der Europäischen Union sind.
 
 (2) Vorbehaltlich des § 19c Absatz 1 gilt für den Austausch von Informationen zwischen der GLP-Bundesstelle im Bundesinstitut für Risikobewertung und den zuständigen Behörden der Länder § 22 Satz 1 und 2 entsprechend. Die GLP-Bundesstelle im Bundesinstitut für Risikobewertung leitet die Informationen über die Nichteinhaltung der GLP-Grundsätze, die sie von ausländischen Staaten in den nach § 19b Absatz 2 einer GLP-Bescheinigung gleichgestellten Fällen erhält, unverzüglich an die zuständigen Bewertungsbehörden weiter.
 
@@ -848,9 +1193,25 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Ausschüsse zu bilden, denen die Aufgabe übertragen werden kann,
 
-1. die Bundesregierung oder die zuständigen Bundesministerien zu beraten, insbesondere a)bei der Entwicklung von Methoden für Prüfnachweise nach diesem Gesetz,b)bei der Erarbeitung von Vorschriften für die Einstufung, Kennzeichnung und Verpackung nach den §§ 14 und 19,c)bei der Benennung von Stoffen und Gemischen, für die eine Mitteilungspflicht nach § 16d begründet werden sollte,d)beim Erlass von Verbots-, Beschränkungs- oder Schutzvorschriften nach § 17, § 18 oder § 19 unde)bei der Weiterentwicklung der Guten Laborpraxis sowie bei der Entwicklung von Methoden für Prüfnachweise nach diesem Gesetz, bei der Erarbeitung von Vorschriften für die Einstufung, Kennzeichnung und Verpackung nach den §§ 14 und 19, bei der Benennung von Stoffen und Gemischen, für die eine Mitteilungspflicht nach § 16d begründet werden sollte, beim Erlass von Verbots-, Beschränkungs- oder Schutzvorschriften nach § 17, § 18 oder § 19 und bei der Weiterentwicklung der Guten Laborpraxis sowie
+1. die Bundesregierung oder die zuständigen Bundesministerien zu beraten, insbesondere
 
-2. a)sicherheitstechnische, arbeitsmedizinische und hygienische Regeln sowie sonstige arbeitswissenschaftliche Erkenntnisse zu ermitteln,b)zum Schutz von Mensch und Umwelt Empfehlungen zu erarbeiten sowiec)für Mensch und Umwelt nicht oder weniger gefährliche Stoffe, Gemische, Erzeugnisse und Verfahren vorzuschlagen, sicherheitstechnische, arbeitsmedizinische und hygienische Regeln sowie sonstige arbeitswissenschaftliche Erkenntnisse zu ermitteln, zum Schutz von Mensch und Umwelt Empfehlungen zu erarbeiten sowie für Mensch und Umwelt nicht oder weniger gefährliche Stoffe, Gemische, Erzeugnisse und Verfahren vorzuschlagen,
+a) bei der Entwicklung von Methoden für Prüfnachweise nach diesem Gesetz,
+
+b) bei der Erarbeitung von Vorschriften für die Einstufung, Kennzeichnung und Verpackung nach den §§ 14 und 19,
+
+c) bei der Benennung von Stoffen und Gemischen, für die eine Mitteilungspflicht nach § 16d begründet werden sollte,
+
+d) beim Erlass von Verbots-, Beschränkungs- oder Schutzvorschriften nach § 17, § 18 oder § 19 und
+
+e) bei der Weiterentwicklung der Guten Laborpraxis sowie
+
+2. a) sicherheitstechnische, arbeitsmedizinische und hygienische Regeln sowie sonstige arbeitswissenschaftliche Erkenntnisse zu ermitteln,
+
+b) zum Schutz von Mensch und Umwelt Empfehlungen zu erarbeiten sowie
+
+c) für Mensch und Umwelt nicht oder weniger gefährliche Stoffe, Gemische, Erzeugnisse und Verfahren vorzuschlagen,
+
+die das zuständige Bundesministerium amtlich bekannt machen kann.
 
 ### § 21 — Überwachung
 
@@ -875,6 +1236,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 3. Arbeitseinrichtungen und Arbeitsschutzmittel zu prüfen,
 
 4. Herstellungs- und Verwendungsverfahren zu untersuchen und insbesondere das Vorhandensein und die Konzentration gefährlicher Stoffe und Gemische festzustellen und zu messen.
+
+Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung können die Maßnahmen nach Satz 1 Nummer 1, 3 und 4 auch in Wohnräumen und zu jeder Tages- und Nachtzeit getroffen werden. Der Auskunftspflichtige hat die Maßnahmen nach Satz 1 Nummer 1, 3 und 4 und Satz 2 zu dulden sowie die mit der Überwachung beauftragten Personen zu unterstützen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, insbesondere ihnen auf Verlangen Räume, Behälter und Behältnisse zu öffnen und die Entnahme von Proben zu ermöglichen. Das Grundrecht des Artikels 13 des Grundgesetzes auf Unverletzlichkeit der Wohnung wird insoweit eingeschränkt.
 
 (5) Der Auskunftspflichtige kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen seiner in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder Ordnungswidrigkeit aussetzen würde.
 
@@ -920,6 +1283,8 @@ Die Bundesstelle für Chemikalien und die zuständigen Landesbehörden unterrich
 
 ### § 24 — Vollzug im Bereich der Landesverteidigung
 
+(1) Im Geschäftsbereich des Bundesministeriums der Verteidigung obliegt der Vollzug des Gesetzes, der auf dieses Gesetz gestützten Rechtsverordnungen und der in § 21 Absatz 2 Satz 1 genannten EG- oder EU-Verordnungen dem Bundesministerium der Verteidigung und den von ihm bestimmten Stellen.
+
 (2) Das Bundesministerium der Verteidigung und das Bundesministerium des Innern können für ihren Geschäftsbereich für bestimmte Stoffe, Gemische, Erzeugnisse und Einrichtungen Ausnahmen von den in Absatz 1 genannten Rechtsvorschriften zulassen, wenn dies im Interesse der Landesverteidigung erforderlich und unionsrechtlich zulässig ist.
 
 ### § 25 — Angleichung an Gemeinschaftsrecht oder Unionsrecht
@@ -960,7 +1325,11 @@ Die dem Auskunftspflichtigen durch die Entnahme von Proben von Stoffen, Gemische
 
 4g. entgegen § 12k Satz 1 eine Einrichtung oder ein Erzeugnis bereitstellt oder abgibt,
 
-5. a)entgegen § 13 Absatz 2 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 1 Nummer 1, 2 oder Nummer 3 Buchstabe c, jeweils auch in Verbindung mit § 14 Absatz 3, einen Stoff oder ein Gemisch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einstuft,b)entgegen § 13 Absatz 3 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 1 Nummer 3 Buchstabe a, d oder Buchstabe e, jeweils auch in Verbindung mit § 14 Absatz 3, einen Stoff oder ein Gemisch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig kennzeichnet oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig verpackt oderc)einer Rechtsverordnung nach § 14 Absatz 1 Nummer 3 Buchstabe a, b, d bis f oder h oder Absatz 2 Satz 2 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, entgegen § 13 Absatz 2 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 1 Nummer 1, 2 oder Nummer 3 Buchstabe c, jeweils auch in Verbindung mit § 14 Absatz 3, einen Stoff oder ein Gemisch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einstuft, entgegen § 13 Absatz 3 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 1 Nummer 3 Buchstabe a, d oder Buchstabe e, jeweils auch in Verbindung mit § 14 Absatz 3, einen Stoff oder ein Gemisch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig kennzeichnet oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig verpackt oder einer Rechtsverordnung nach § 14 Absatz 1 Nummer 3 Buchstabe a, b, d bis f oder h oder Absatz 2 Satz 2 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+5. a) entgegen § 13 Absatz 2 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 1 Nummer 1, 2 oder Nummer 3 Buchstabe c, jeweils auch in Verbindung mit § 14 Absatz 3, einen Stoff oder ein Gemisch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einstuft,
+
+b) entgegen § 13 Absatz 3 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 14 Absatz 1 Nummer 3 Buchstabe a, d oder Buchstabe e, jeweils auch in Verbindung mit § 14 Absatz 3, einen Stoff oder ein Gemisch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig kennzeichnet oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig verpackt oder
+
+c) einer Rechtsverordnung nach § 14 Absatz 1 Nummer 3 Buchstabe a, b, d bis f oder h oder Absatz 2 Satz 2 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 5a. (weggefallen)
 
@@ -970,9 +1339,23 @@ Die dem Auskunftspflichtigen durch die Entnahme von Proben von Stoffen, Gemische
 
 6b. (weggefallen)
 
-7. einer Rechtsverordnung nach a)§ 17 Absatz 1 Nummer 1 Buchstabe b oder Nummer 2 Buchstabe a, c oder d, jeweils auch in Verbindung mit Absatz 3 Satz 1,b)§ 17 Absatz 1 Nummer 1 Buchstabe c, auch in Verbindung mit Absatz 3 Satz 1, oderc)§ 17 Absatz 5zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 17 Absatz 1 Nummer 1 Buchstabe b oder Nummer 2 Buchstabe a, c oder d, jeweils auch in Verbindung mit Absatz 3 Satz 1, § 17 Absatz 1 Nummer 1 Buchstabe c, auch in Verbindung mit Absatz 3 Satz 1, oder § 17 Absatz 5
+7. einer Rechtsverordnung nach
 
-8. einer Rechtsverordnung nach a)§ 18 Absatz 1 über giftige Tiere und Pflanzen,b)§ 19 Absatz 1 in Verbindung mit Absatz 3 über Maßnahmen zum Schutz von Beschäftigtenzuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 18 Absatz 1 über giftige Tiere und Pflanzen, § 19 Absatz 1 in Verbindung mit Absatz 3 über Maßnahmen zum Schutz von Beschäftigten
+a) § 17 Absatz 1 Nummer 1 Buchstabe b oder Nummer 2 Buchstabe a, c oder d, jeweils auch in Verbindung mit Absatz 3 Satz 1,
+
+b) § 17 Absatz 1 Nummer 1 Buchstabe c, auch in Verbindung mit Absatz 3 Satz 1, oder
+
+c) § 17 Absatz 5
+
+zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+8. einer Rechtsverordnung nach
+
+a) § 18 Absatz 1 über giftige Tiere und Pflanzen,
+
+b) § 19 Absatz 1 in Verbindung mit Absatz 3 über Maßnahmen zum Schutz von Beschäftigten
+
+zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 8a. entgegen § 19b Absatz 4 Satz 1, auch in Verbindung mit Satz 2, eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
@@ -980,23 +1363,73 @@ Die dem Auskunftspflichtigen durch die Entnahme von Proben von Stoffen, Gemische
 
 9. entgegen § 21 Absatz 3 eine Auskunft trotz Anmahnung nicht erteilt, entgegen § 21 Absatz 4 Satz 1 Nummer 2 Unterlagen nicht vorlegt oder einer Pflicht nach § 21 Absatz 4 Satz 3 nicht nachkommt,
 
-10. einer vollziehbaren Anordnung a)nach § 23 Absatz 1 oderb)nach § 23 Absatz 2 Satz 3 in Verbindung mit Satz 1zuwiderhandelt oder nach § 23 Absatz 1 oder nach § 23 Absatz 2 Satz 3 in Verbindung mit Satz 1
+10. einer vollziehbaren Anordnung
+
+a) nach § 23 Absatz 1 oder
+
+b) nach § 23 Absatz 2 Satz 3 in Verbindung mit Satz 1
+
+zuwiderhandelt oder
 
 10a. einer Rechtsverordnung nach § 28 Absatz 11 über Zulassungs- oder Meldepflichten für bestimmte Biozid-Produkte zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die
 
-1. inhaltlich einem in Absatz 1 a)Nummer 5 Buchstabe a oder b oderb)Nummer 9bezeichneten Gebot oder Verbot entspricht, Nummer 5 Buchstabe a oder b oder Nummer 9
+1. inhaltlich einem in Absatz 1
 
-2. inhaltlich einer Vorschrift entspricht, zu der die in Absatz 1 a)Nummer 5 Buchstabe c,b)Nummer 6,c)Nummer 7 Buchstabe a,d)Nummer 7 Buchstabe b,e)Nummer 7 Buchstabe c, Nummer 8 Buchstabe a oder Nummer 10a oderf)Nummer 8 Buchstabe bgenannten Vorschriften ermächtigen oder Nummer 5 Buchstabe c, Nummer 6, Nummer 7 Buchstabe a, Nummer 7 Buchstabe b, Nummer 7 Buchstabe c, Nummer 8 Buchstabe a oder Nummer 10a oder Nummer 8 Buchstabe b
+a) Nummer 5 Buchstabe a oder b oder
 
-3. bestimmt, a)dass Informationen oder Dokumente zu gefährlichen Stoffen, zu gefährlichen Gemischen, zu Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder zu Einrichtungen zu erstellen, zu berücksichtigen, aufzubewahren, bereitzuhalten, zu übermitteln, zu aktualisieren, zu bestätigen, aufeinander abzustimmen oder bei staatlichen Stellen oder bei sonstigen Stellen mit hoheitlichen Aufgaben einzuholen sind,b)dass staatliche Stellen oder sonstige Stellen mit hoheitlichen Aufgaben über gefährliche Stoffe, über gefährliche Gemische, über Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder über Einrichtungen zu unterrichten sind,c)dass bei staatlichen Stellen oder bei sonstigen Stellen mit hoheitlichen Aufgaben für die Herstellung, das Inverkehrbringen, die Verwendung oder die Entgegennahme von gefährlichen Stoffen, von gefährlichen Gemischen, von Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder von Einrichtungen eine Registrierung erfolgen muss,d)dass gefährliche Stoffe oder gefährliche Gemische zurückzugewinnen, zu sammeln, zurückzuhalten, aufzuarbeiten, zu recyceln oder zu zerstören sind,e)dass Erzeugnisse, die gefährliche Stoffe oder gefährliche Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen außer Betrieb zu nehmen, zu überprüfen, zu reparieren, auszustatten, aufzuarbeiten, zu warten, zu sammeln, zu recyceln oder zu zerstören sind,f)dass wissenschaftliche Prüfungen oder Versuche mit gefährlichen Stoffen, mit gefährlichen Gemischen oder mit Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, durchzuführen sind,g)dass für gefährliche Stoffe, für gefährliche Gemische, für Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder für Einrichtungen nicht oder nur auf bestimmte Art und Weise geworben werden darf,h)dass gefährliche Stoffe, gefährliche Gemische oder Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen nicht erworben oder nur auf bestimmte Art und Weise hergestellt oder in Verkehr gebracht werden dürfen oderi)dass wissenschaftliche Prüfungen oder Versuche mit gefährlichen Stoffen, mit gefährlichen Gemischen oder mit Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, nicht, nur auf bestimmte Art und Weise oder nur unter bestimmten Voraussetzungen durchgeführt werden dürfen,soweit eine Rechtsverordnung nach Absatz 5 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. dass Informationen oder Dokumente zu gefährlichen Stoffen, zu gefährlichen Gemischen, zu Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder zu Einrichtungen zu erstellen, zu berücksichtigen, aufzubewahren, bereitzuhalten, zu übermitteln, zu aktualisieren, zu bestätigen, aufeinander abzustimmen oder bei staatlichen Stellen oder bei sonstigen Stellen mit hoheitlichen Aufgaben einzuholen sind, dass staatliche Stellen oder sonstige Stellen mit hoheitlichen Aufgaben über gefährliche Stoffe, über gefährliche Gemische, über Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder über Einrichtungen zu unterrichten sind, dass bei staatlichen Stellen oder bei sonstigen Stellen mit hoheitlichen Aufgaben für die Herstellung, das Inverkehrbringen, die Verwendung oder die Entgegennahme von gefährlichen Stoffen, von gefährlichen Gemischen, von Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder von Einrichtungen eine Registrierung erfolgen muss, dass gefährliche Stoffe oder gefährliche Gemische zurückzugewinnen, zu sammeln, zurückzuhalten, aufzuarbeiten, zu recyceln oder zu zerstören sind, dass Erzeugnisse, die gefährliche Stoffe oder gefährliche Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen außer Betrieb zu nehmen, zu überprüfen, zu reparieren, auszustatten, aufzuarbeiten, zu warten, zu sammeln, zu recyceln oder zu zerstören sind, dass wissenschaftliche Prüfungen oder Versuche mit gefährlichen Stoffen, mit gefährlichen Gemischen oder mit Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, durchzuführen sind, dass für gefährliche Stoffe, für gefährliche Gemische, für Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder für Einrichtungen nicht oder nur auf bestimmte Art und Weise geworben werden darf, dass gefährliche Stoffe, gefährliche Gemische oder Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen nicht erworben oder nur auf bestimmte Art und Weise hergestellt oder in Verkehr gebracht werden dürfen oder dass wissenschaftliche Prüfungen oder Versuche mit gefährlichen Stoffen, mit gefährlichen Gemischen oder mit Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, nicht, nur auf bestimmte Art und Weise oder nur unter bestimmten Voraussetzungen durchgeführt werden dürfen,
+b) Nummer 9
+
+bezeichneten Gebot oder Verbot entspricht,
+
+2. inhaltlich einer Vorschrift entspricht, zu der die in Absatz 1
+
+a) Nummer 5 Buchstabe c,
+
+b) Nummer 6,
+
+c) Nummer 7 Buchstabe a,
+
+d) Nummer 7 Buchstabe b,
+
+e) Nummer 7 Buchstabe c, Nummer 8 Buchstabe a oder Nummer 10a oder
+
+f) Nummer 8 Buchstabe b
+
+genannten Vorschriften ermächtigen oder
+
+3. bestimmt,
+
+a) dass Informationen oder Dokumente zu gefährlichen Stoffen, zu gefährlichen Gemischen, zu Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder zu Einrichtungen zu erstellen, zu berücksichtigen, aufzubewahren, bereitzuhalten, zu übermitteln, zu aktualisieren, zu bestätigen, aufeinander abzustimmen oder bei staatlichen Stellen oder bei sonstigen Stellen mit hoheitlichen Aufgaben einzuholen sind,
+
+b) dass staatliche Stellen oder sonstige Stellen mit hoheitlichen Aufgaben über gefährliche Stoffe, über gefährliche Gemische, über Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder über Einrichtungen zu unterrichten sind,
+
+c) dass bei staatlichen Stellen oder bei sonstigen Stellen mit hoheitlichen Aufgaben für die Herstellung, das Inverkehrbringen, die Verwendung oder die Entgegennahme von gefährlichen Stoffen, von gefährlichen Gemischen, von Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder von Einrichtungen eine Registrierung erfolgen muss,
+
+d) dass gefährliche Stoffe oder gefährliche Gemische zurückzugewinnen, zu sammeln, zurückzuhalten, aufzuarbeiten, zu recyceln oder zu zerstören sind,
+
+e) dass Erzeugnisse, die gefährliche Stoffe oder gefährliche Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen außer Betrieb zu nehmen, zu überprüfen, zu reparieren, auszustatten, aufzuarbeiten, zu warten, zu sammeln, zu recyceln oder zu zerstören sind,
+
+f) dass wissenschaftliche Prüfungen oder Versuche mit gefährlichen Stoffen, mit gefährlichen Gemischen oder mit Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, durchzuführen sind,
+
+g) dass für gefährliche Stoffe, für gefährliche Gemische, für Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder für Einrichtungen nicht oder nur auf bestimmte Art und Weise geworben werden darf,
+
+h) dass gefährliche Stoffe, gefährliche Gemische oder Erzeugnisse, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, oder Einrichtungen nicht erworben oder nur auf bestimmte Art und Weise hergestellt oder in Verkehr gebracht werden dürfen oder
+
+i) dass wissenschaftliche Prüfungen oder Versuche mit gefährlichen Stoffen, mit gefährlichen Gemischen oder mit Erzeugnissen, die solche Stoffe oder Gemische freisetzen können, enthalten oder zu ihrem Funktionieren benötigen, nicht, nur auf bestimmte Art und Weise oder nur unter bestimmten Voraussetzungen durchgeführt werden dürfen,
+
+soweit eine Rechtsverordnung nach Absatz 5 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 4a, 4b, 4e und 7 Buchstabe b und des Absatzes 2 Nummer 2 Buchstabe d mit einer Geldbuße bis zu zweihunderttausend Euro, in den Fällen des Absatzes 1 Nummer 4, 4c, 4f, 4g, 5, 6, 7 Buchstabe a, Nummer 8 Buchstabe b und Nummer 10 und des Absatzes 2 Nummer 1 Buchstabe a, Nummer 2 Buchstabe a bis c und f und Nummer 3 Buchstabe c bis i mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
 (4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-1. in den Fällen des Absatzes 1 Nummer 9 in Verbindung mit § 21 Absatz 3 Satz 2 a)die Bundesstelle für Chemikalien für ihren Geschäftsbereich gemäß § 21 Absatz 2 Satz 2 oderb)die in der Rechtsverordnung nach § 21 Absatz 2a bezeichnete Bundesbehörde, soweit ihr die in § 21 Absatz 3 Satz 1 bezeichneten Befugnisse zustehen, die Bundesstelle für Chemikalien für ihren Geschäftsbereich gemäß § 21 Absatz 2 Satz 2 oder die in der Rechtsverordnung nach § 21 Absatz 2a bezeichnete Bundesbehörde, soweit ihr die in § 21 Absatz 3 Satz 1 bezeichneten Befugnisse zustehen,
+1. in den Fällen des Absatzes 1 Nummer 9 in Verbindung mit § 21 Absatz 3 Satz 2
+
+a) die Bundesstelle für Chemikalien für ihren Geschäftsbereich gemäß § 21 Absatz 2 Satz 2 oder
+
+b) die in der Rechtsverordnung nach § 21 Absatz 2a bezeichnete Bundesbehörde, soweit ihr die in § 21 Absatz 3 Satz 1 bezeichneten Befugnisse zustehen,
 
 2. (weggefallen)
 
@@ -1098,6 +1531,40 @@ Gegenstände, auf die sich eine Straftat nach den §§ 27, 27b Absatz 1 bis 4 od
 
 4. für die die Europäische Chemikalienagentur eine Veröffentlichung gemäß Artikel 16 Absatz 4 der Delegierten Verordnung (EU) Nr. 1062/2014 vorgenommen hat.
 
+Für ein Biozid-Produkt nach Satz 1 gelten für das Bereitstellen auf dem Markt und für das Verwenden die folgenden Fristen:
+
+1. zwölf Monate für das Bereitstellen auf dem Markt und 18 Monate für das Verwenden jeweils ab Veröffentlichung des Durchführungsbeschlusses gemäß Artikel 89 Absatz 1 Unterabsatz 3 der Verordnung (EU) Nr. 528/2012 im Amtsblatt der Europäischen Union, mit dem ein in dem Biozid-Produkt enthaltener Biozid-Wirkstoff für die betreffende Produktart nicht genehmigt wurde, es sei denn, in dem Durchführungsbeschluss der Kommission ist etwas anderes bestimmt,
+
+2. 180 Tage für das Bereitstellen auf dem Markt und 365 Tage für das Verwenden jeweils ab dem in der Durchführungsverordnung nach Artikel 89 Absatz 1 Unterabsatz 3 der Verordnung (EU) Nr. 528/2012 festgelegten Zeitpunkt der Genehmigung des Wirkstoffs oder der Wirkstoffe, wenn einer der folgenden Anträge nicht oder nicht innerhalb der Frist von Artikel 89 Absatz 3 der Verordnung (EU) Nr. 528/2012 gestellt wurde:
+
+a) ein Antrag auf Zulassung gemäß Artikel 17 Absatz 2 der Verordnung (EU) Nr. 528/2012 oder
+
+b) ein Antrag auf zeitlich parallele gegenseitige Anerkennung gemäß Artikel 34 der Verordnung (EU) Nr. 528/2012,
+
+3. bis zum Zeitpunkt der Entscheidung über die Zulassung oder die Anerkennung, wenn einer der folgenden Anträge gestellt wurde:
+
+a) ein Antrag auf Zulassung des Biozid-Produkts nach Artikel 89 Absatz 3 Unterabsatz 2 der Verordnung (EU) Nr. 528/2012 oder
+
+b) ein Antrag auf zeitlich parallele gegenseitige Anerkennung des Biozid-Produkts nach Artikel 89 Absatz 3 Unterabsatz 2 der Verordnung (EU) Nr. 528/2012,
+
+4. 180 Tage für das Bereitstellen auf dem Markt und 365 Tage für das Verwenden ab
+
+a) dem Zeitpunkt der Ablehnung eines Antrags auf Zulassung eines bereits auf dem Markt bereitgestellten Biozid-Produkts oder eines Antrags auf zeitlich parallele gegenseitige Anerkennung nach Artikel 89 Absatz 3 Unterabsatz 2 der Verordnung (EU) Nr. 528/2012 oder
+
+b) dem Zeitpunkt, in dem die Zulassung des Biozid-Produkts an Bedingungen geknüpft worden ist, die eine Änderung des Biozid-Produkts erfordern würden,
+
+5. 24 Monate für das Bereitstellen auf dem Markt und 30 Monate für das Verwenden in den Fällen des Artikels 15 Buchstabe a der Delegierten Verordnung (EU) Nr. 1062/2014 jeweils ab dem späteren der folgenden Zeitpunkte:
+
+a) der Notifizierung gemäß Artikel 17 der Delegierten Verordnung (EU) Nr. 1062/2014 oder
+
+b) der Veröffentlichung des Beschlusses oder der Leitlinien gemäß Artikel 15 Buchstabe a der Delegierten Verordnung (EU) Nr. 1062/2014,
+
+6. zwölf Monate für das Bereitstellen auf dem Markt und 18 Monate für das Verwenden in den Fällen des Artikels 15 der Delegierten Verordnung (EU) Nr. 1062/2014 jeweils ab dem Zeitpunkt, in dem die Europäische Chemikalienagentur nach Artikel 19 der Delegierten Verordnung (EU) Nr. 1062/2014 für den betreffenden Wirkstoff die Information veröffentlicht hat, dass sie
+
+a) innerhalb der in Artikel 16 Absatz 5 der Delegierten Verordnung (EU) Nr. 1062/2014 genannten Frist keine Notifizierung erhalten hat oder
+
+b) die Notifizierung gemäß Artikel 17 Absatz 4 oder 5 der Delegierten Verordnung (EU) Nr. 1062/2014 abgelehnt hat.
+
 (9) Im Falle des Absatzes 8 Nummer 3 kann die Bundesstelle für Chemikalien im Rahmen des unionsrechtlich Zulässigen für Bestände des Biozid-Produkts, die bereits vor Erteilung der Zulassung oder parallelen Anerkennung auf dem Markt bereitgestellt wurden und den Maßgaben der Zulassungs- oder Anerkennungsentscheidung oder den auf die Zulassung oder Anerkennung bezogenen Kennzeichnungsvorschriften nicht oder nicht vollständig entsprechen, Aufbrauchfristen für die weitere Bereitstellung auf dem Markt und die weitere Verwendung festlegen.
 
 (10) Soweit in Artikel 91 der Verordnung (EU) Nr. 528/2012 nichts anderes bestimmt ist, sind für Anträge auf Zulassung oder gegenseitige Anerkennung von Biozid-Produkten, die vor dem 1. September 2013 vollständig bei der Zulassungsstelle eingegangen sind, die Vorschriften dieses Gesetzes in der bis zum Inkrafttreten des Gesetzes zur Durchführung der Verordnung (EU) Nr. 528/2012 vom 23. Juli 2013 (BGBl. I S. 2565) geltenden Fassung weiter anzuwenden.
@@ -1110,11 +1577,43 @@ Gegenstände, auf die sich eine Straftat nach den §§ 27, 27b Absatz 1 bis 4 od
 
 2. nur aus Wirkstoffen besteht, die bereits am 1. September 2013 auf dem Markt waren oder in Biozid-Produkten verwendet wurden, oder nur diese Wirkstoffe enthält oder erzeugt.
 
+Für ein Biozid-Produkt nach Satz 1, für das bis zum 1. September 2016 ein Antrag auf Genehmigung bei der zuständigen Behörde für alle Wirkstoffe der Produktart gestellt wurde, gelten für das Bereitstellen auf dem Markt und für das Verwenden die folgenden Fristen:
+
+1. zwölf Monate für das Bereitstellen auf dem Markt und 18 Monate für das Verwenden jeweils ab Veröffentlichung eines Durchführungsbeschlusses gemäß Artikel 9 Absatz 1 Buchstabe b der Verordnung (EU) Nr. 528/2012 im Amtsblatt der Europäischen Union, mit dem ein in dem Biozid-Produkt enthaltener Biozid-Wirkstoff für die betreffende Produktart nicht genehmigt wurde, es sei denn, in dem Durchführungsbeschluss der Kommission ist etwas anderes bestimmt,
+
+2. 180 Tage für das Bereitstellen auf dem Markt und 365 Tage für das Verwenden jeweils ab dem in der Durchführungsverordnung nach Artikel 9 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 528/2012 festgelegten Zeitpunkt der Genehmigung eines Wirkstoffs, wenn einer der folgenden Anträge nicht oder nicht innerhalb der Frist von Artikel 89 Absatz 3 der Verordnung (EU) Nr. 528/2012 gestellt wurde:
+
+a) ein Antrag auf Zulassung des Biozid-Produkts gemäß Artikel 17 Absatz 2 der Verordnung (EU) Nr. 528/2012 oder
+
+b) ein Antrag auf zeitlich parallele gegenseitige Anerkennung gemäß Artikel 34 der Verordnung (EU) Nr. 528/2012,
+
+3. bis zum Zeitpunkt der Entscheidung über die Zulassung oder die Anerkennung, wenn einer der folgenden Anträge gestellt wurde:
+
+a) ein Antrag auf Zulassung des Biozid-Produkts gemäß Artikel 20 der Verordnung (EU) Nr. 528/2012 oder
+
+b) ein Antrag auf zeitlich parallele gegenseitige Anerkennung des Biozid-Produkts nach Artikel 34 der Verordnung (EU) Nr. 528/2012,
+
+4. 180 Tage für das Bereitstellen auf dem Markt und 365 Tage für das Verwenden ab
+
+a) dem Zeitpunkt der Ablehnung eines Antrags auf Zulassung eines bereits in Verkehr gebrachten Biozid-Produkts oder eines Antrags auf zeitlich parallele gegenseitige Anerkennung oder
+
+b) dem Zeitpunkt, in dem die Zulassung des Biozid-Produkts an Bedingungen geknüpft worden ist, die eine Änderung des Biozid-Produkts erfordern würden.
+
+Im Übrigen kann ein Biozid-Produkt nach Satz 1 bis zum 1. September 2017 auf dem Markt bereitgestellt oder verwendet werden.
+
 (12) Auf Gemische im Sinne des Anhangs VIII der Verordnung (EG) Nr. 1272/2008 sind § 16e Absatz 1 und § 26 Absatz 1 Nummer 6a dieses Gesetzes in der bis zum 31. Dezember 2019 geltenden Fassung bis zu den folgenden Zeitpunkten anzuwenden:
 
 1. im Fall des Anhangs VIII Teil A Abschnitt 1.1. und 1.2 bis einschließlich des 31. Dezember 2020 und
 
 2. im Fall des Anhangs VIII Teil A Abschnitt 1.3 bis einschließlich des 31. Dezember 2023.
+
+Satz 1 gilt nicht für Gemische, die nicht in eine der Gefahrenklassen nach Anhang I Abschnitt 3.1 Kategorie 1, 2 und 3, Abschnitt 3.2 Kategorie 1 Unterkategorie 1 A, 1 B und 1 C, Abschnitt 3.4, 3.5, 3.6 und 3.7 der Verordnung (EG) Nr. 1272/2008 einzustufen sind oder die nicht für den Verbraucher bestimmt sind, sofern es sich bei dem Gemisch nicht um ein Biozid-Produkt handelt und sofern für das betreffende Gemisch Folgendes in einer von dem jeweiligen Institut vorgegebenen Form elektronisch übermittelt wurde und für die in § 16e Absatz 4 genannten Zwecke zur Verfügung steht:
+
+1. im Falle von Wasch- und Reinigungsmitteln im Sinne des Wasch- und Reinigungsmittelgesetzes dem Bundesinstitut für Risikobewertung ein jeweils aktuelles Datenblatt nach Anhang VII Abschnitt C der Verordnung (EG) Nr. 648/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 über Detergenzien (ABl. L 104 vom 8.4.2004, S. 1), die zuletzt durch die Verordnung (EU) Nr. 259/2012 (ABl. L 94 vom 30.3.2012, S. 16) geändert worden ist,
+
+2. im Falle sonstiger Gemische dem Institut für Arbeitsschutz der Deutschen Gesetzlichen Unfallversicherung ein jeweils aktuelles Sicherheitsdatenblatt nach Artikel 31 der Verordnung (EG) Nr. 1907/2006.
+
+Mitteilungen nach Satz 2 oder § 28 Absatz 12 dieses Gesetzes in der bis zum 31. Dezember 2019 geltenden Fassung gelten nicht als frühere Informationen im Sinne des Anhangs VIII Teil A Abschnitt 1.4 der Verordnung (EG) Nr. 1272/2008.
 
 (13) § 12j Absatz 2 bis 7 gilt nicht für Stoffe und Gemische, die vom Hersteller oder Einführer oder von demjenigen, der sie aus einem anderen Mitgliedstaat der Europäischen Union bezieht, bereits vor dem 1. August 2021 an einen Dritten abgegeben worden sind.
 
@@ -1126,7 +1625,11 @@ Gegenstände, auf die sich eine Straftat nach den §§ 27, 27b Absatz 1 bis 4 od
 
 ### § 31 — (Inkrafttreten)
 
-### Anhang 1 — (zu § 19a Absatz 1)
+### Anhang 1 — (zu § 19a Absatz 1) Grundsätze der Guten Laborpraxis (GLP)
+
+Abschnitt I
+
+1 Anwendungsbereich
 
 Diese Grundsätze der Guten Laborpraxis finden Anwendung auf die nicht-klinischen Sicherheitsprüfungen von Prüfgegenständen, die in Arzneimitteln, Pflanzenschutzmitteln und Bioziden, kosmetischen Mitteln, Tierarzneimitteln sowie in Lebensmittelzusatzstoffen, Futtermittelzusatzstoffen und Industriechemikalien enthalten sind. Häufig sind diese Prüfgegenstände synthetische chemische Produkte; sie können aber auch natürlichen oder biologischen Ursprungs sein; unter Umständen kann es sich um lebende Organismen handeln. Zweck der Prüfung dieser Prüfgegenstände ist es, Daten über deren Eigenschaften und deren Unbedenklichkeit für die menschliche Gesundheit und die Umwelt zu gewinnen.
 
@@ -1136,35 +1639,223 @@ Diese Grundsätze der Guten Laborpraxis finden Anwendung auf sämtliche nicht-kl
 
 Diese Grundsätze der Guten Laborpraxis finden ebenfalls Anwendung auf Phasen von Prüfungen, die an einem Prüfstandort durchgeführt werden. Prüfstandorte mit eigener Leitung können auf Antrag in das nationale GLP-Überwachungsverfahren aufgenommen werden.
 
-2.1 Gute Laborpraxis (Good Laboratory Practice, GLP) Gute Laborpraxis ist ein Qualitätssicherungssystem, das sich mit dem organisatorischen Ablauf und den Rahmenbedingungen befasst, unter denen nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfungen geplant, durchgeführt und überwacht werden sowie mit der Aufzeichnung, Archivierung und Berichterstattung der Prüfungen.
+2 Begriffsbestimmungen
 
-2.2 Begriffe betreffend die Organisation einer Prüfeinrichtung 1)Prüfeinrichtung umfasst die Personen, Räumlichkeiten und Arbeitseinheiten, die zur Durchführung von nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfungen notwendig sind. Bei Prüfungen, die in Phasen an mehr als einem Standort durchgeführt werden, so genannte Multi-Site-Prüfungen, umfasst der Begriff Prüfeinrichtung sowohl den Standort, an dem der Prüfleiter angesiedelt ist, als auch alle anderen individuellen Prüfstandorte. Die Prüfstandorte können sowohl in ihrer Gesamtheit als auch jeweils einzeln als Prüfeinrichtung definiert werden.2)Prüfstandort ist der Ort, an dem eine oder mehrere Phasen einer Prüfung durchgeführt werden. Unter Phasen von Prüfungen sind hier einzelne Teile, Abschnitte, Schritte oder Stufen von Prüfungen zu verstehen.3)Leitung der Prüfeinrichtung bezeichnet diejenige Person oder Personengruppe, die die Zuständigkeit und formale Verantwortung für die Organisation und das Funktionieren der Prüfeinrichtung gemäß diesen Grundsätzen der Guten Laborpraxis besitzt.4)Leitung eines Prüfstandortes bezeichnet diejenige Person oder Personengruppe, die sicherzustellen hat, dass diejenigen Phasen der Prüfung, für die sie die Verantwortung übernommen hat, nach diesen Grundsätzen der Guten Laborpraxis durchgeführt werden.5)Auftraggeber ist eine natürliche oder juristische Person, die eine nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfung in Auftrag gibt, unterstützt oder einreicht.6)Prüfleiter ist diejenige Person, die für die Gesamtleitung der nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfung verantwortlich ist.7)Örtlicher Versuchsleiter (Principal Investigator) bezeichnet diejenige Person, die, im Falle einer Multi-Site-Prüfung, im Auftrag des Prüfleiters bestimmte Verantwortlichkeiten für die ihr übertragenen Phasen von Prüfungen übernimmt. Die Verantwortung des Prüfleiters für die Gesamtleitung der Prüfung kann nicht an den Örtlichen Versuchsleiter übertragen werden; dies schließt die Genehmigung des Prüfplans sowie seiner Änderungen, die Genehmigung des Abschlussberichtes sowie die Verantwortung für die Einhaltung aller anwendbaren Grundsätze der Guten Laborpraxis ein.8)Qualitätssicherungsprogramm ist ein definiertes System, dessen Personal von der Prüfungsdurchführung unabhängig ist, und das der Leitung der Prüfeinrichtung Gewissheit gibt, dass die Grundsätze der Guten Laborpraxis eingehalten werden.9)Standardarbeitsanweisungen (Standard Operating Procedures, SOPs) sind dokumentierte Verfahrensanweisungen über die Durchführung derjenigen Untersuchungen oder Tätigkeiten, die in der Regel in Prüfplänen oder Prüfrichtlinien nicht in entsprechender Ausführlichkeit beschrieben sind.10)Verzeichnis mit Status aller Prüfungen (Master Schedule) ist eine Zusammenstellung von Informationen, die der Abschätzung der Arbeitsbelastung und der Verfolgung des Ablaufs von Prüfungen in einer Prüfeinrichtung dient. Prüfeinrichtung umfasst die Personen, Räumlichkeiten und Arbeitseinheiten, die zur Durchführung von nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfungen notwendig sind. Bei Prüfungen, die in Phasen an mehr als einem Standort durchgeführt werden, so genannte Multi-Site-Prüfungen, umfasst der Begriff Prüfeinrichtung sowohl den Standort, an dem der Prüfleiter angesiedelt ist, als auch alle anderen individuellen Prüfstandorte. Die Prüfstandorte können sowohl in ihrer Gesamtheit als auch jeweils einzeln als Prüfeinrichtung definiert werden. Prüfstandort ist der Ort, an dem eine oder mehrere Phasen einer Prüfung durchgeführt werden. Unter Phasen von Prüfungen sind hier einzelne Teile, Abschnitte, Schritte oder Stufen von Prüfungen zu verstehen. Leitung der Prüfeinrichtung bezeichnet diejenige Person oder Personengruppe, die die Zuständigkeit und formale Verantwortung für die Organisation und das Funktionieren der Prüfeinrichtung gemäß diesen Grundsätzen der Guten Laborpraxis besitzt. Leitung eines Prüfstandortes bezeichnet diejenige Person oder Personengruppe, die sicherzustellen hat, dass diejenigen Phasen der Prüfung, für die sie die Verantwortung übernommen hat, nach diesen Grundsätzen der Guten Laborpraxis durchgeführt werden. Auftraggeber ist eine natürliche oder juristische Person, die eine nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfung in Auftrag gibt, unterstützt oder einreicht. Prüfleiter ist diejenige Person, die für die Gesamtleitung der nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfung verantwortlich ist. Örtlicher Versuchsleiter (Principal Investigator) bezeichnet diejenige Person, die, im Falle einer Multi-Site-Prüfung, im Auftrag des Prüfleiters bestimmte Verantwortlichkeiten für die ihr übertragenen Phasen von Prüfungen übernimmt. Die Verantwortung des Prüfleiters für die Gesamtleitung der Prüfung kann nicht an den Örtlichen Versuchsleiter übertragen werden; dies schließt die Genehmigung des Prüfplans sowie seiner Änderungen, die Genehmigung des Abschlussberichtes sowie die Verantwortung für die Einhaltung aller anwendbaren Grundsätze der Guten Laborpraxis ein. Qualitätssicherungsprogramm ist ein definiertes System, dessen Personal von der Prüfungsdurchführung unabhängig ist, und das der Leitung der Prüfeinrichtung Gewissheit gibt, dass die Grundsätze der Guten Laborpraxis eingehalten werden. Standardarbeitsanweisungen (Standard Operating Procedures, SOPs) sind dokumentierte Verfahrensanweisungen über die Durchführung derjenigen Untersuchungen oder Tätigkeiten, die in der Regel in Prüfplänen oder Prüfrichtlinien nicht in entsprechender Ausführlichkeit beschrieben sind. Verzeichnis mit Status aller Prüfungen (Master Schedule) ist eine Zusammenstellung von Informationen, die der Abschätzung der Arbeitsbelastung und der Verfolgung des Ablaufs von Prüfungen in einer Prüfeinrichtung dient.
+2.1 Gute Laborpraxis (Good Laboratory Practice, GLP)
 
-2.3 Begriffe betreffend die nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfungen 1)Nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfung, nachstehend mit „Prüfung“ bezeichnet, ist eine Untersuchung oder eine Reihe von Untersuchungen, die mit einem Prüfgegenstand unter Labor- oder Umweltbedingungen durchgeführt wird, um Daten über seine Eigenschaften und über seine Unbedenklichkeit zu gewinnen, mit der Absicht, diese den zuständigen Bewertungsbehörden einzureichen.2)Kurzzeitprüfung ist eine Prüfung von kurzer Dauer, die nach weithin gebräuchlichen Routinemethoden durchgeführt wird.3)Prüfplan ist ein Dokument, das die Ziele und experimentelle Gesamtplanung zur Durchführung der Prüfung beschreibt; es schließt sämtliche Prüfplanänderungen ein.4)Prüfplanänderung ist eine geplante Veränderung des Prüfplans nach Beginn der Prüfung in Form einer Ergänzung.5)Prüfplanabweichung ist ein unbeabsichtigtes Abweichen vom Prüfplan nach Beginn der Prüfung.6)Prüfsystem ist jedes biologische, chemische oder physikalische System – oder eine Kombination daraus –, das bei einer Prüfung verwendet wird.7)Rohdaten sind alle ursprünglichen Aufzeichnungen und Unterlagen der Prüfeinrichtung oder deren überprüfte Kopien, die als Ergebnis der ursprünglichen Beobachtungen oder Tätigkeiten bei einer Prüfung anfallen. Zu den Rohdaten zählen beispielsweise Fotografien, Mikrofilm- oder Mikrofichekopien, computerlesbare Medien, diktierte Beobachtungen, aufgezeichnete Daten von automatisierten Geräten oder irgendwelche anderen Daten auf Speichermedien, die anerkanntermaßen geeignet sind, Informationen über einen, wie im Abschnitt 10 beschrieben, festgelegten Zeitraum sicher zu speichern.8)Proben sind Materialien, die zur Untersuchung, Auswertung oder Aufbewahrung aus dem Prüfsystem entnommen werden.9)Beginn der experimentellen Phase ist der Tag, an dem die ersten prüfungsspezifischen Rohdaten erhoben werden.10)Ende der experimentellen Phase ist der letzte Tag, an dem noch prüfungsspezifische Rohdaten erhoben werden.11)Beginn einer Prüfung ist der Tag, an dem der Prüfleiter den Prüfplan unterschreibt.12)Abschluss einer Prüfung ist der Tag, an dem der Prüfleiter den Abschlussbericht unterschreibt. Nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfung, nachstehend mit „Prüfung“ bezeichnet, ist eine Untersuchung oder eine Reihe von Untersuchungen, die mit einem Prüfgegenstand unter Labor- oder Umweltbedingungen durchgeführt wird, um Daten über seine Eigenschaften und über seine Unbedenklichkeit zu gewinnen, mit der Absicht, diese den zuständigen Bewertungsbehörden einzureichen. Kurzzeitprüfung ist eine Prüfung von kurzer Dauer, die nach weithin gebräuchlichen Routinemethoden durchgeführt wird. Prüfplan ist ein Dokument, das die Ziele und experimentelle Gesamtplanung zur Durchführung der Prüfung beschreibt; es schließt sämtliche Prüfplanänderungen ein. Prüfplanänderung ist eine geplante Veränderung des Prüfplans nach Beginn der Prüfung in Form einer Ergänzung. Prüfplanabweichung ist ein unbeabsichtigtes Abweichen vom Prüfplan nach Beginn der Prüfung. Prüfsystem ist jedes biologische, chemische oder physikalische System – oder eine Kombination daraus –, das bei einer Prüfung verwendet wird. Rohdaten sind alle ursprünglichen Aufzeichnungen und Unterlagen der Prüfeinrichtung oder deren überprüfte Kopien, die als Ergebnis der ursprünglichen Beobachtungen oder Tätigkeiten bei einer Prüfung anfallen. Zu den Rohdaten zählen beispielsweise Fotografien, Mikrofilm- oder Mikrofichekopien, computerlesbare Medien, diktierte Beobachtungen, aufgezeichnete Daten von automatisierten Geräten oder irgendwelche anderen Daten auf Speichermedien, die anerkanntermaßen geeignet sind, Informationen über einen, wie im Abschnitt 10 beschrieben, festgelegten Zeitraum sicher zu speichern. Proben sind Materialien, die zur Untersuchung, Auswertung oder Aufbewahrung aus dem Prüfsystem entnommen werden. Beginn der experimentellen Phase ist der Tag, an dem die ersten prüfungsspezifischen Rohdaten erhoben werden. Ende der experimentellen Phase ist der letzte Tag, an dem noch prüfungsspezifische Rohdaten erhoben werden. Beginn einer Prüfung ist der Tag, an dem der Prüfleiter den Prüfplan unterschreibt. Abschluss einer Prüfung ist der Tag, an dem der Prüfleiter den Abschlussbericht unterschreibt.
+Gute Laborpraxis ist ein Qualitätssicherungssystem, das sich mit dem organisatorischen Ablauf und den Rahmenbedingungen befasst, unter denen nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfungen geplant, durchgeführt und überwacht werden sowie mit der Aufzeichnung, Archivierung und Berichterstattung der Prüfungen.
 
-2.4 Begriffe betreffend den Prüfgegenstand 1)Prüfgegenstand ist ein Objekt, das der Prüfung unterliegt.2)Referenzgegenstand (Vergleichsgegenstand) ist ein Objekt, das zum Vergleich mit dem Prüfgegenstand verwendet wird.3)Charge ist eine bestimmte Menge oder Partie eines Prüf- oder Referenzgegenstandes, die in einem bestimmten Herstellungsgang derart gefertigt wurde, dass einheitliche Eigenschaften zu erwarten sind; sie wird als solche gekennzeichnet.4)Trägerstoff ist ein Stoff, mit dem der Prüf- oder Referenzgegenstand gemischt, dispergiert oder aufgelöst wird, um die Anwendung am Prüfsystem zu erleichtern. Prüfgegenstand ist ein Objekt, das der Prüfung unterliegt. Referenzgegenstand (Vergleichsgegenstand) ist ein Objekt, das zum Vergleich mit dem Prüfgegenstand verwendet wird. Charge ist eine bestimmte Menge oder Partie eines Prüf- oder Referenzgegenstandes, die in einem bestimmten Herstellungsgang derart gefertigt wurde, dass einheitliche Eigenschaften zu erwarten sind; sie wird als solche gekennzeichnet. Trägerstoff ist ein Stoff, mit dem der Prüf- oder Referenzgegenstand gemischt, dispergiert oder aufgelöst wird, um die Anwendung am Prüfsystem zu erleichtern.
+2.2 Begriffe betreffend die Organisation einer Prüfeinrichtung
 
-1.1 Aufgaben der Leitung der Prüfeinrichtung 1)Die Leitung einer jeden Prüfeinrichtung hat sicherzustellen, dass diese Grundsätze der Guten Laborpraxis in ihrer Prüfeinrichtung eingehalten werden.2)Die Leitung hat zumindest a)sicherzustellen, dass eine Erklärung mit Angabe derjenigen Person oder Personengruppe vorliegt, welche die Aufgaben der Leitung der Prüfeinrichtung im Sinne dieser Grundsätze der Guten Laborpraxis wahrnimmt;b)sicherzustellen, dass eine ausreichende Anzahl qualifizierten Personals, geeignete Räumlichkeiten, Ausrüstung und Materialien vorhanden sind, um die rechtzeitige und korrekte Durchführung der Prüfung zu gewährleisten;c)sicherzustellen, dass Aufzeichnungen über Aus-, Fort- und Weiterbildung sowie praktische Erfahrung und die Aufgabenbeschreibung für alle wissenschaftlichen und technischen Mitarbeiter geführt werden;d)sicherzustellen, dass die Mitarbeiter mit den Aufgaben, die sie ausführen sollen, vertraut sind und, falls erforderlich, eine Einführung in diese Aufgaben vorgesehen ist;e)sicherzustellen, dass angemessene und dem Stand der Technik entsprechende Standardarbeitsanweisungen erstellt und befolgt werden, und hat sämtliche ursprüngliche Standardarbeitsanweisungen sowie deren überarbeitete Versionen zu genehmigen;f)sicherzustellen, dass ein Qualitätssicherungsprogramm und das für dessen Umsetzung erforderliche Personal vorhanden ist, sowie sicherzustellen, dass die Wahrnehmung der Qualitätssicherungsaufgaben in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis erfolgt;g)sicherzustellen, dass vor Beginn einer jeden Prüfung ein Prüfleiter mit entsprechender Aus-, Fort- und Weiterbildung sowie praktischer Erfahrung von der Leitung benannt wird. Das Ersetzen eines Prüfleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten;h)sicherzustellen, dass im Falle von Multi-Site-Prüfungen gegebenenfalls ein Örtlicher Versuchsleiter benannt wird, der über eine entsprechende Aus-, Fort- und Weiterbildung sowie praktische Erfahrung verfügt, um die ihm übertragenen Phasen der Prüfung leiten bzw. überwachen zu können. Das Ersetzen eines Örtlichen Versuchsleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten;i)sicherzustellen, dass jeder Prüfplan vom Prüfleiter schriftlich genehmigt wird;j)sicherzustellen, dass der Prüfleiter den genehmigten Prüfplan rechtzeitig dem Qualitätssicherungspersonal zuleitet;k)sicherzustellen, dass eine chronologische Ablage aller Standardarbeitsanweisungen geführt wird;l)sicherzustellen, dass eine verantwortliche Person für die Führung von Archiven bestimmt wird;m)sicherzustellen, dass ein Verzeichnis mit Status aller Prüfungen (Master Schedule) geführt wird;n)sicherzustellen, dass alle Versorgungsgüter in der Prüfeinrichtung den Anforderungen hinsichtlich ihrer Verwendung in der Prüfung genügen;o)sicherzustellen, dass bei Multi-Site-Prüfungen klar definierte Kommunikationswege zwischen Prüfleiter, Örtlichem Versuchsleiter, Qualitätssicherungspersonal und prüfendem Personal existieren;p)sicherzustellen, dass Prüf- und Referenzgegenstände in geeigneter Weise charakterisiert sind;q)Verfahren einzuführen, die sicherstellen, dass computergestützte Systeme für ihre vorgesehene Anwendung geeignet sind und in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis validiert, betrieben und gewartet werden.3)Werden bestimmte Phasen einer Prüfung an einem Prüfstandort durchgeführt, für den eine Leitung benannt wurde, so hat die Leitung dieses Prüfstandortes alle in Absatz 2 genannten Aufgaben mit Ausnahme der Aufgaben in Absatz 2 Buchstabe g, i, j und o zu übernehmen. Die Leitung einer jeden Prüfeinrichtung hat sicherzustellen, dass diese Grundsätze der Guten Laborpraxis in ihrer Prüfeinrichtung eingehalten werden. Die Leitung hat zumindest a)sicherzustellen, dass eine Erklärung mit Angabe derjenigen Person oder Personengruppe vorliegt, welche die Aufgaben der Leitung der Prüfeinrichtung im Sinne dieser Grundsätze der Guten Laborpraxis wahrnimmt;b)sicherzustellen, dass eine ausreichende Anzahl qualifizierten Personals, geeignete Räumlichkeiten, Ausrüstung und Materialien vorhanden sind, um die rechtzeitige und korrekte Durchführung der Prüfung zu gewährleisten;c)sicherzustellen, dass Aufzeichnungen über Aus-, Fort- und Weiterbildung sowie praktische Erfahrung und die Aufgabenbeschreibung für alle wissenschaftlichen und technischen Mitarbeiter geführt werden;d)sicherzustellen, dass die Mitarbeiter mit den Aufgaben, die sie ausführen sollen, vertraut sind und, falls erforderlich, eine Einführung in diese Aufgaben vorgesehen ist;e)sicherzustellen, dass angemessene und dem Stand der Technik entsprechende Standardarbeitsanweisungen erstellt und befolgt werden, und hat sämtliche ursprüngliche Standardarbeitsanweisungen sowie deren überarbeitete Versionen zu genehmigen;f)sicherzustellen, dass ein Qualitätssicherungsprogramm und das für dessen Umsetzung erforderliche Personal vorhanden ist, sowie sicherzustellen, dass die Wahrnehmung der Qualitätssicherungsaufgaben in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis erfolgt;g)sicherzustellen, dass vor Beginn einer jeden Prüfung ein Prüfleiter mit entsprechender Aus-, Fort- und Weiterbildung sowie praktischer Erfahrung von der Leitung benannt wird. Das Ersetzen eines Prüfleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten;h)sicherzustellen, dass im Falle von Multi-Site-Prüfungen gegebenenfalls ein Örtlicher Versuchsleiter benannt wird, der über eine entsprechende Aus-, Fort- und Weiterbildung sowie praktische Erfahrung verfügt, um die ihm übertragenen Phasen der Prüfung leiten bzw. überwachen zu können. Das Ersetzen eines Örtlichen Versuchsleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten;i)sicherzustellen, dass jeder Prüfplan vom Prüfleiter schriftlich genehmigt wird;j)sicherzustellen, dass der Prüfleiter den genehmigten Prüfplan rechtzeitig dem Qualitätssicherungspersonal zuleitet;k)sicherzustellen, dass eine chronologische Ablage aller Standardarbeitsanweisungen geführt wird;l)sicherzustellen, dass eine verantwortliche Person für die Führung von Archiven bestimmt wird;m)sicherzustellen, dass ein Verzeichnis mit Status aller Prüfungen (Master Schedule) geführt wird;n)sicherzustellen, dass alle Versorgungsgüter in der Prüfeinrichtung den Anforderungen hinsichtlich ihrer Verwendung in der Prüfung genügen;o)sicherzustellen, dass bei Multi-Site-Prüfungen klar definierte Kommunikationswege zwischen Prüfleiter, Örtlichem Versuchsleiter, Qualitätssicherungspersonal und prüfendem Personal existieren;p)sicherzustellen, dass Prüf- und Referenzgegenstände in geeigneter Weise charakterisiert sind;q)Verfahren einzuführen, die sicherstellen, dass computergestützte Systeme für ihre vorgesehene Anwendung geeignet sind und in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis validiert, betrieben und gewartet werden. sicherzustellen, dass eine Erklärung mit Angabe derjenigen Person oder Personengruppe vorliegt, welche die Aufgaben der Leitung der Prüfeinrichtung im Sinne dieser Grundsätze der Guten Laborpraxis wahrnimmt; sicherzustellen, dass eine ausreichende Anzahl qualifizierten Personals, geeignete Räumlichkeiten, Ausrüstung und Materialien vorhanden sind, um die rechtzeitige und korrekte Durchführung der Prüfung zu gewährleisten; sicherzustellen, dass Aufzeichnungen über Aus-, Fort- und Weiterbildung sowie praktische Erfahrung und die Aufgabenbeschreibung für alle wissenschaftlichen und technischen Mitarbeiter geführt werden; sicherzustellen, dass die Mitarbeiter mit den Aufgaben, die sie ausführen sollen, vertraut sind und, falls erforderlich, eine Einführung in diese Aufgaben vorgesehen ist; sicherzustellen, dass angemessene und dem Stand der Technik entsprechende Standardarbeitsanweisungen erstellt und befolgt werden, und hat sämtliche ursprüngliche Standardarbeitsanweisungen sowie deren überarbeitete Versionen zu genehmigen; sicherzustellen, dass ein Qualitätssicherungsprogramm und das für dessen Umsetzung erforderliche Personal vorhanden ist, sowie sicherzustellen, dass die Wahrnehmung der Qualitätssicherungsaufgaben in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis erfolgt; sicherzustellen, dass vor Beginn einer jeden Prüfung ein Prüfleiter mit entsprechender Aus-, Fort- und Weiterbildung sowie praktischer Erfahrung von der Leitung benannt wird. Das Ersetzen eines Prüfleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten; sicherzustellen, dass im Falle von Multi-Site-Prüfungen gegebenenfalls ein Örtlicher Versuchsleiter benannt wird, der über eine entsprechende Aus-, Fort- und Weiterbildung sowie praktische Erfahrung verfügt, um die ihm übertragenen Phasen der Prüfung leiten bzw. überwachen zu können. Das Ersetzen eines Örtlichen Versuchsleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten; sicherzustellen, dass jeder Prüfplan vom Prüfleiter schriftlich genehmigt wird; sicherzustellen, dass der Prüfleiter den genehmigten Prüfplan rechtzeitig dem Qualitätssicherungspersonal zuleitet; sicherzustellen, dass eine chronologische Ablage aller Standardarbeitsanweisungen geführt wird; sicherzustellen, dass eine verantwortliche Person für die Führung von Archiven bestimmt wird; sicherzustellen, dass ein Verzeichnis mit Status aller Prüfungen (Master Schedule) geführt wird; sicherzustellen, dass alle Versorgungsgüter in der Prüfeinrichtung den Anforderungen hinsichtlich ihrer Verwendung in der Prüfung genügen; sicherzustellen, dass bei Multi-Site-Prüfungen klar definierte Kommunikationswege zwischen Prüfleiter, Örtlichem Versuchsleiter, Qualitätssicherungspersonal und prüfendem Personal existieren; sicherzustellen, dass Prüf- und Referenzgegenstände in geeigneter Weise charakterisiert sind; Verfahren einzuführen, die sicherstellen, dass computergestützte Systeme für ihre vorgesehene Anwendung geeignet sind und in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis validiert, betrieben und gewartet werden. Werden bestimmte Phasen einer Prüfung an einem Prüfstandort durchgeführt, für den eine Leitung benannt wurde, so hat die Leitung dieses Prüfstandortes alle in Absatz 2 genannten Aufgaben mit Ausnahme der Aufgaben in Absatz 2 Buchstabe g, i, j und o zu übernehmen.
+1) Prüfeinrichtung umfasst die Personen, Räumlichkeiten und Arbeitseinheiten, die zur Durchführung von nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfungen notwendig sind. Bei Prüfungen, die in Phasen an mehr als einem Standort durchgeführt werden, so genannte Multi-Site-Prüfungen, umfasst der Begriff Prüfeinrichtung sowohl den Standort, an dem der Prüfleiter angesiedelt ist, als auch alle anderen individuellen Prüfstandorte. Die Prüfstandorte können sowohl in ihrer Gesamtheit als auch jeweils einzeln als Prüfeinrichtung definiert werden.
 
-1.2 Aufgaben des Prüfleiters 1)Der Prüfleiter ist mit der alleinigen Aufsicht über die Prüfung betraut und trägt die Verantwortung für die Gesamtdurchführung der Prüfung und für den Abschlussbericht.2)Diese Verantwortung schließt mindestens die folgenden Aufgaben ein. Der Prüfleiter hat a)den Prüfplan sowie etwaige Änderungen durch datierte Unterschrift zu genehmigen;b)sicherzustellen, dass das Qualitätssicherungspersonal jeweils rechtzeitig über eine Kopie des Prüfplans sowie etwaiger Änderungen verfügt, und er hat sich während der Durchführung der Prüfung so effektiv wie erforderlich mit dem Qualitätssicherungspersonal zu verständigen;c)sicherzustellen, dass dem prüfenden Personal Prüfpläne und etwaige Änderungen sowie Standardarbeitsanweisungen zur Verfügung stehen;d)sicherzustellen, dass der Prüfplan und der Abschlussbericht einer Multi-Site-Prüfung namentlich die an der Durchführung der Prüfung beteiligten Örtlichen Versuchsleiter und die Prüfeinrichtungen und Prüfstandorte sowie die delegierten Aufgaben beschreiben;e)sicherzustellen, dass die im Prüfplan beschriebenen Verfahren befolgt werden; er hat mögliche Auswirkungen etwaiger Prüfplanabweichungen auf die Qualität und Zuverlässigkeit der Prüfung zu bewerten und zu dokumentieren sowie gegebenenfalls Korrekturmaßnahmen zu veranlassen; etwaige Abweichungen von Standardarbeitsanweisungen bei der Durchführung der Prüfung hat er zu bestätigen;f)sicherzustellen, dass alle gewonnenen Rohdaten lückenlos festgehalten und aufgezeichnet werden;g)sicherzustellen, dass im Verlauf einer Prüfung eingesetzte computergestützte Systeme validiert sind;h)den Abschlussbericht datiert zu unterzeichnen, um damit die Verantwortung für die Zuverlässigkeit der Daten zu übernehmen und anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt;i)sicherzustellen, dass nach Abschluss der Prüfung Prüfplan, Abschlussbericht, Rohdaten und weiteres damit zusammenhängendes Material archiviert werden. Auch bei Abbruch einer Prüfung ist ein Bericht zu erstellen und hinsichtlich der Archivierung entsprechend zu verfahren. Der Prüfleiter ist mit der alleinigen Aufsicht über die Prüfung betraut und trägt die Verantwortung für die Gesamtdurchführung der Prüfung und für den Abschlussbericht. Diese Verantwortung schließt mindestens die folgenden Aufgaben ein. Der Prüfleiter hat a)den Prüfplan sowie etwaige Änderungen durch datierte Unterschrift zu genehmigen;b)sicherzustellen, dass das Qualitätssicherungspersonal jeweils rechtzeitig über eine Kopie des Prüfplans sowie etwaiger Änderungen verfügt, und er hat sich während der Durchführung der Prüfung so effektiv wie erforderlich mit dem Qualitätssicherungspersonal zu verständigen;c)sicherzustellen, dass dem prüfenden Personal Prüfpläne und etwaige Änderungen sowie Standardarbeitsanweisungen zur Verfügung stehen;d)sicherzustellen, dass der Prüfplan und der Abschlussbericht einer Multi-Site-Prüfung namentlich die an der Durchführung der Prüfung beteiligten Örtlichen Versuchsleiter und die Prüfeinrichtungen und Prüfstandorte sowie die delegierten Aufgaben beschreiben;e)sicherzustellen, dass die im Prüfplan beschriebenen Verfahren befolgt werden; er hat mögliche Auswirkungen etwaiger Prüfplanabweichungen auf die Qualität und Zuverlässigkeit der Prüfung zu bewerten und zu dokumentieren sowie gegebenenfalls Korrekturmaßnahmen zu veranlassen; etwaige Abweichungen von Standardarbeitsanweisungen bei der Durchführung der Prüfung hat er zu bestätigen;f)sicherzustellen, dass alle gewonnenen Rohdaten lückenlos festgehalten und aufgezeichnet werden;g)sicherzustellen, dass im Verlauf einer Prüfung eingesetzte computergestützte Systeme validiert sind;h)den Abschlussbericht datiert zu unterzeichnen, um damit die Verantwortung für die Zuverlässigkeit der Daten zu übernehmen und anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt;i)sicherzustellen, dass nach Abschluss der Prüfung Prüfplan, Abschlussbericht, Rohdaten und weiteres damit zusammenhängendes Material archiviert werden. Auch bei Abbruch einer Prüfung ist ein Bericht zu erstellen und hinsichtlich der Archivierung entsprechend zu verfahren. den Prüfplan sowie etwaige Änderungen durch datierte Unterschrift zu genehmigen; sicherzustellen, dass das Qualitätssicherungspersonal jeweils rechtzeitig über eine Kopie des Prüfplans sowie etwaiger Änderungen verfügt, und er hat sich während der Durchführung der Prüfung so effektiv wie erforderlich mit dem Qualitätssicherungspersonal zu verständigen; sicherzustellen, dass dem prüfenden Personal Prüfpläne und etwaige Änderungen sowie Standardarbeitsanweisungen zur Verfügung stehen; sicherzustellen, dass der Prüfplan und der Abschlussbericht einer Multi-Site-Prüfung namentlich die an der Durchführung der Prüfung beteiligten Örtlichen Versuchsleiter und die Prüfeinrichtungen und Prüfstandorte sowie die delegierten Aufgaben beschreiben; sicherzustellen, dass die im Prüfplan beschriebenen Verfahren befolgt werden; er hat mögliche Auswirkungen etwaiger Prüfplanabweichungen auf die Qualität und Zuverlässigkeit der Prüfung zu bewerten und zu dokumentieren sowie gegebenenfalls Korrekturmaßnahmen zu veranlassen; etwaige Abweichungen von Standardarbeitsanweisungen bei der Durchführung der Prüfung hat er zu bestätigen; sicherzustellen, dass alle gewonnenen Rohdaten lückenlos festgehalten und aufgezeichnet werden; sicherzustellen, dass im Verlauf einer Prüfung eingesetzte computergestützte Systeme validiert sind; den Abschlussbericht datiert zu unterzeichnen, um damit die Verantwortung für die Zuverlässigkeit der Daten zu übernehmen und anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt; sicherzustellen, dass nach Abschluss der Prüfung Prüfplan, Abschlussbericht, Rohdaten und weiteres damit zusammenhängendes Material archiviert werden. Auch bei Abbruch einer Prüfung ist ein Bericht zu erstellen und hinsichtlich der Archivierung entsprechend zu verfahren.
+2) Prüfstandort ist der Ort, an dem eine oder mehrere Phasen einer Prüfung durchgeführt werden. Unter Phasen von Prüfungen sind hier einzelne Teile, Abschnitte, Schritte oder Stufen von Prüfungen zu verstehen.
 
-1.3 Aufgaben des Örtlichen Versuchsleiters Der Örtliche Versuchsleiter stellt sicher, dass die an ihn übertragenen Phasen der Prüfung unter Einhaltung der anzuwendenden Grundsätze der Guten Laborpraxis durchgeführt werden.
+3) Leitung der Prüfeinrichtung bezeichnet diejenige Person oder Personengruppe, die die Zuständigkeit und formale Verantwortung für die Organisation und das Funktionieren der Prüfeinrichtung gemäß diesen Grundsätzen der Guten Laborpraxis besitzt.
 
-1.4 Aufgaben des prüfenden Personals 1)Das an der Durchführung einer Prüfung beteiligte Personal muss fundierte Kenntnisse über diejenigen Abschnitte der Grundsätze der Guten Laborpraxis besitzen, die seine Beteiligung an der Prüfung berühren.2)Das prüfende Personal muss direkten Zugriff auf den Prüfplan und auf die seine Beteiligung an der Prüfung betreffenden Standardarbeitsanweisungen besitzen. Die Verantwortlichkeit zur Befolgung der Anweisungen in diesen Dokumenten liegt beim prüfenden Personal. Jegliche Abweichung von den Anweisungen ist zu dokumentieren und sofort dem Prüfleiter und gegebenenfalls dem Örtlichen Versuchsleiter zu melden.3)Das prüfende Personal ist verantwortlich für die unverzügliche und genaue Erfassung von Rohdaten in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis sowie für die Qualität dieser Daten.4)Das prüfende Personal hat Gesundheitsvorkehrungen einzuhalten, um eine Gefährdung für sich selbst auf ein Mindestmaß zu beschränken und die Zuverlässigkeit der Prüfung zu gewährleisten. Es hat relevante, ihm bekannte gesundheitliche oder medizinische Probleme der zuständigen Person mitzuteilen, um eventuell von Arbeiten ausgeschlossen werden zu können, bei denen eine Beeinträchtigung der Prüfung möglich erscheint. Das an der Durchführung einer Prüfung beteiligte Personal muss fundierte Kenntnisse über diejenigen Abschnitte der Grundsätze der Guten Laborpraxis besitzen, die seine Beteiligung an der Prüfung berühren. Das prüfende Personal muss direkten Zugriff auf den Prüfplan und auf die seine Beteiligung an der Prüfung betreffenden Standardarbeitsanweisungen besitzen. Die Verantwortlichkeit zur Befolgung der Anweisungen in diesen Dokumenten liegt beim prüfenden Personal. Jegliche Abweichung von den Anweisungen ist zu dokumentieren und sofort dem Prüfleiter und gegebenenfalls dem Örtlichen Versuchsleiter zu melden. Das prüfende Personal ist verantwortlich für die unverzügliche und genaue Erfassung von Rohdaten in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis sowie für die Qualität dieser Daten. Das prüfende Personal hat Gesundheitsvorkehrungen einzuhalten, um eine Gefährdung für sich selbst auf ein Mindestmaß zu beschränken und die Zuverlässigkeit der Prüfung zu gewährleisten. Es hat relevante, ihm bekannte gesundheitliche oder medizinische Probleme der zuständigen Person mitzuteilen, um eventuell von Arbeiten ausgeschlossen werden zu können, bei denen eine Beeinträchtigung der Prüfung möglich erscheint.
+4) Leitung eines Prüfstandortes bezeichnet diejenige Person oder Personengruppe, die sicherzustellen hat, dass diejenigen Phasen der Prüfung, für die sie die Verantwortung übernommen hat, nach diesen Grundsätzen der Guten Laborpraxis durchgeführt werden.
 
-2.1 Allgemeines 1)Die Prüfeinrichtung muss über ein dokumentiertes Qualitätssicherungsprogramm verfügen, um zu gewährleisten, dass die Prüfungen in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis durchgeführt werden.2)Das Qualitätssicherungsprogramm ist von einer oder mehreren Personen durchzuführen, die von der Leitung bestimmt werden und die ihr unmittelbar verantwortlich sind. Diese Personen müssen mit den Prüfverfahren vertraut sein.3)Diese Personen dürfen nicht an der Durchführung der Prüfung beteiligt sein, deren Qualität zu sichern ist. Die Prüfeinrichtung muss über ein dokumentiertes Qualitätssicherungsprogramm verfügen, um zu gewährleisten, dass die Prüfungen in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis durchgeführt werden. Das Qualitätssicherungsprogramm ist von einer oder mehreren Personen durchzuführen, die von der Leitung bestimmt werden und die ihr unmittelbar verantwortlich sind. Diese Personen müssen mit den Prüfverfahren vertraut sein. Diese Personen dürfen nicht an der Durchführung der Prüfung beteiligt sein, deren Qualität zu sichern ist.
+5) Auftraggeber ist eine natürliche oder juristische Person, die eine nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfung in Auftrag gibt, unterstützt oder einreicht.
 
-2.2 Aufgaben des Qualitätssicherungspersonals Das Qualitätssicherungspersonal hat zumindest a)Kopien aller genehmigten Prüfpläne und Standardarbeitsanweisungen, die in der Prüfeinrichtung benutzt werden, bereitzuhalten und Zugriff auf das aktuelle Verzeichnis mit Status aller Prüfungen (Master Schedule) zu besitzen;b)zu überprüfen, ob der Prüfplan die nach den Grundsätzen der Guten Laborpraxis erforderlichen Informationen enthält. Diese Überprüfung ist zu dokumentieren;c)Inspektionen durchzuführen, um festzustellen, ob alle Prüfungen unter Einhaltung dieser Grundsätze der Guten Laborpraxis durchgeführt werden. Während der Inspektionen soll auch festgestellt werden, ob Prüfpläne und Standardarbeitsanweisungen dem prüfenden Personal direkt zur Verfügung stehen und befolgt werden.Es gibt drei Arten von Inspektionen, die in entsprechenden Standardarbeitsanweisungen zum Qualitätssicherungsprogramm näher zu beschreiben sind: –prüfungsbezogene Inspektionen,–einrichtungsbezogene Inspektionen,–verfahrensbezogene Inspektionen.Aufzeichnungen über diese Inspektionen sind aufzubewahren;d)die Abschlussberichte zu inspizieren und, soweit zutreffend, zu bestätigen, dass Methoden, Verfahren und Beobachtungen korrekt und umfassend beschrieben worden sind und dass die berichteten Ergebnisse die Rohdaten der Prüfungen korrekt und umfassend wiedergeben;e)sofort der Leitung und dem Prüfleiter sowie, gegebenenfalls, dem Örtlichen Versuchsleiter und dessen entsprechender Leitung Inspektionsergebnisse schriftlich zu berichten;f)eine dem Abschlussbericht beizufügende Erklärung abzufassen und zu unterzeichnen, aus der Art und Zeitpunkt der Inspektionen, die inspizierten Phasen der Prüfung sowie die Zeitpunkte, an denen der Leitung und dem Prüfleiter sowie gegebenenfalls einem Örtlichen Versuchsleiter Inspektionsergebnisse berichtet wurden, hervorgehen. Weiterhin dient diese Erklärung als Bestätigung, dass der Abschlussbericht die Rohdaten widerspiegelt. Kopien aller genehmigten Prüfpläne und Standardarbeitsanweisungen, die in der Prüfeinrichtung benutzt werden, bereitzuhalten und Zugriff auf das aktuelle Verzeichnis mit Status aller Prüfungen (Master Schedule) zu besitzen; zu überprüfen, ob der Prüfplan die nach den Grundsätzen der Guten Laborpraxis erforderlichen Informationen enthält. Diese Überprüfung ist zu dokumentieren; Inspektionen durchzuführen, um festzustellen, ob alle Prüfungen unter Einhaltung dieser Grundsätze der Guten Laborpraxis durchgeführt werden. Während der Inspektionen soll auch festgestellt werden, ob Prüfpläne und Standardarbeitsanweisungen dem prüfenden Personal direkt zur Verfügung stehen und befolgt werden. Es gibt drei Arten von Inspektionen, die in entsprechenden Standardarbeitsanweisungen zum Qualitätssicherungsprogramm näher zu beschreiben sind: –prüfungsbezogene Inspektionen,–einrichtungsbezogene Inspektionen,–verfahrensbezogene Inspektionen.Aufzeichnungen über diese Inspektionen sind aufzubewahren; prüfungsbezogene Inspektionen, einrichtungsbezogene Inspektionen, verfahrensbezogene Inspektionen. die Abschlussberichte zu inspizieren und, soweit zutreffend, zu bestätigen, dass Methoden, Verfahren und Beobachtungen korrekt und umfassend beschrieben worden sind und dass die berichteten Ergebnisse die Rohdaten der Prüfungen korrekt und umfassend wiedergeben; sofort der Leitung und dem Prüfleiter sowie, gegebenenfalls, dem Örtlichen Versuchsleiter und dessen entsprechender Leitung Inspektionsergebnisse schriftlich zu berichten; eine dem Abschlussbericht beizufügende Erklärung abzufassen und zu unterzeichnen, aus der Art und Zeitpunkt der Inspektionen, die inspizierten Phasen der Prüfung sowie die Zeitpunkte, an denen der Leitung und dem Prüfleiter sowie gegebenenfalls einem Örtlichen Versuchsleiter Inspektionsergebnisse berichtet wurden, hervorgehen. Weiterhin dient diese Erklärung als Bestätigung, dass der Abschlussbericht die Rohdaten widerspiegelt.
+6) Prüfleiter ist diejenige Person, die für die Gesamtleitung der nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfung verantwortlich ist.
 
-3.1 Allgemeines 1)Die Prüfeinrichtung hat eine zweckentsprechende Größe, Konstruktion und Lage aufzuweisen, um den Anforderungen der Prüfung zu entsprechen und um Störungen, die die Zuverlässigkeit der Prüfung beeinträchtigen könnten, auf ein Mindestmaß zu beschränken.2)Die Prüfeinrichtung muss so angelegt sein, dass die einzelnen Arbeitsabläufe ausreichend voneinander getrennt werden können, um die ordnungsgemäße Durchführung jeder einzelnen Prüfung zu gewährleisten. Die Prüfeinrichtung hat eine zweckentsprechende Größe, Konstruktion und Lage aufzuweisen, um den Anforderungen der Prüfung zu entsprechen und um Störungen, die die Zuverlässigkeit der Prüfung beeinträchtigen könnten, auf ein Mindestmaß zu beschränken. Die Prüfeinrichtung muss so angelegt sein, dass die einzelnen Arbeitsabläufe ausreichend voneinander getrennt werden können, um die ordnungsgemäße Durchführung jeder einzelnen Prüfung zu gewährleisten.
+7) Örtlicher Versuchsleiter (Principal Investigator) bezeichnet diejenige Person, die, im Falle einer Multi-Site-Prüfung, im Auftrag des Prüfleiters bestimmte Verantwortlichkeiten für die ihr übertragenen Phasen von Prüfungen übernimmt. Die Verantwortung des Prüfleiters für die Gesamtleitung der Prüfung kann nicht an den Örtlichen Versuchsleiter übertragen werden; dies schließt die Genehmigung des Prüfplans sowie seiner Änderungen, die Genehmigung des Abschlussberichtes sowie die Verantwortung für die Einhaltung aller anwendbaren Grundsätze der Guten Laborpraxis ein.
 
-3.2 Räumlichkeiten und Einrichtungen für Prüfsysteme 1)Die Prüfeinrichtung muss über eine ausreichende Zahl von Räumen oder Bereichen verfügen, um die getrennte Unterbringung von Prüfsystemen und einzelnen Prüfungen für Stoffe oder Organismen, deren biologische Gefährlichkeit bekannt ist oder angenommen werden kann, zu ermöglichen.2)Geeignete Räume oder Bereiche müssen für die Diagnose, Behandlung und Bekämpfung von Krankheiten zur Verfügung stehen, um zu gewährleisten, dass keine unannehmbare Beeinträchtigung der Prüfsysteme auftritt.3)Für Versorgungsgüter und Ausrüstungsgegenstände müssen Lagerräume oder -bereiche vorhanden sein. Diese Lagerräume oder -bereiche müssen von den Unterbringungsräumen oder -bereichen für Prüfsysteme getrennt sein und angemessenen Schutz vor Ungeziefer, Verunreinigungen und Verderb gewährleisten. Die Prüfeinrichtung muss über eine ausreichende Zahl von Räumen oder Bereichen verfügen, um die getrennte Unterbringung von Prüfsystemen und einzelnen Prüfungen für Stoffe oder Organismen, deren biologische Gefährlichkeit bekannt ist oder angenommen werden kann, zu ermöglichen. Geeignete Räume oder Bereiche müssen für die Diagnose, Behandlung und Bekämpfung von Krankheiten zur Verfügung stehen, um zu gewährleisten, dass keine unannehmbare Beeinträchtigung der Prüfsysteme auftritt. Für Versorgungsgüter und Ausrüstungsgegenstände müssen Lagerräume oder -bereiche vorhanden sein. Diese Lagerräume oder -bereiche müssen von den Unterbringungsräumen oder -bereichen für Prüfsysteme getrennt sein und angemessenen Schutz vor Ungeziefer, Verunreinigungen und Verderb gewährleisten.
+8) Qualitätssicherungsprogramm ist ein definiertes System, dessen Personal von der Prüfungsdurchführung unabhängig ist, und das der Leitung der Prüfeinrichtung Gewissheit gibt, dass die Grundsätze der Guten Laborpraxis eingehalten werden.
 
-3.3 Räumlichkeiten und Einrichtungen für den Umgang mit Prüf- und Referenzgegenständen 1)Um Verunreinigungen und Verwechslungen zu vermeiden, müssen getrennte Räume oder Bereiche für Eingang und Lagerung der Prüf- und Referenzgegenstände und für das Mischen der Prüfgegenstände mit Trägerstoffen vorhanden sein.2)Die Lagerräume oder -bereiche für die Prüfgegenstände müssen von den Räumen oder Bereichen getrennt sein, in denen die Prüfsysteme untergebracht sind. Sie müssen geeignet sein, Identität, Konzentration, Reinheit und Stabilität der Prüfgegenstände zu wahren und die sichere Lagerung gefährlicher Stoffe zu gewährleisten. Um Verunreinigungen und Verwechslungen zu vermeiden, müssen getrennte Räume oder Bereiche für Eingang und Lagerung der Prüf- und Referenzgegenstände und für das Mischen der Prüfgegenstände mit Trägerstoffen vorhanden sein. Die Lagerräume oder -bereiche für die Prüfgegenstände müssen von den Räumen oder Bereichen getrennt sein, in denen die Prüfsysteme untergebracht sind. Sie müssen geeignet sein, Identität, Konzentration, Reinheit und Stabilität der Prüfgegenstände zu wahren und die sichere Lagerung gefährlicher Stoffe zu gewährleisten.
+9) Standardarbeitsanweisungen (Standard Operating Procedures, SOPs) sind dokumentierte Verfahrensanweisungen über die Durchführung derjenigen Untersuchungen oder Tätigkeiten, die in der Regel in Prüfplänen oder Prüfrichtlinien nicht in entsprechender Ausführlichkeit beschrieben sind.
 
-3.4 Räumlichkeiten und Einrichtungen für Archive Räumlichkeiten für Archive müssen für eine sichere Aufbewahrung und Wiederauffindung von Prüfplänen, Rohdaten, Abschlussberichten, Rückstellmustern von Prüf- und Referenzgegenständen und Proben zur Verfügung stehen. Ausstattung und Bedingungen in den Archiven sind so zu gestalten, dass ein vorzeitiger Verderb des Archivgutes verhindert wird.
+10) Verzeichnis mit Status aller Prüfungen (Master Schedule) ist eine Zusammenstellung von Informationen, die der Abschätzung der Arbeitsbelastung und der Verfolgung des Ablaufs von Prüfungen in einer Prüfeinrichtung dient.
 
-3.5 Abfallbeseitigung Abfälle sind so zu handhaben und zu beseitigen, dass die Prüfungen nicht gefährdet werden. Hierzu gehören Vorkehrungen für zweckmäßige Sammlung, Lagerung, Beseitigung, Dekontaminations- und Transportverfahren.
+2.3 Begriffe betreffend die nicht-klinischen gesundheits- und umweltrelevanten Sicherheitsprüfungen
+
+1) Nicht-klinische gesundheits- und umweltrelevante Sicherheitsprüfung, nachstehend mit „Prüfung“ bezeichnet, ist eine Untersuchung oder eine Reihe von Untersuchungen, die mit einem Prüfgegenstand unter Labor- oder Umweltbedingungen durchgeführt wird, um Daten über seine Eigenschaften und über seine Unbedenklichkeit zu gewinnen, mit der Absicht, diese den zuständigen Bewertungsbehörden einzureichen.
+
+2) Kurzzeitprüfung ist eine Prüfung von kurzer Dauer, die nach weithin gebräuchlichen Routinemethoden durchgeführt wird.
+
+3) Prüfplan ist ein Dokument, das die Ziele und experimentelle Gesamtplanung zur Durchführung der Prüfung beschreibt; es schließt sämtliche Prüfplanänderungen ein.
+
+4) Prüfplanänderung ist eine geplante Veränderung des Prüfplans nach Beginn der Prüfung in Form einer Ergänzung.
+
+5) Prüfplanabweichung ist ein unbeabsichtigtes Abweichen vom Prüfplan nach Beginn der Prüfung.
+
+6) Prüfsystem ist jedes biologische, chemische oder physikalische System – oder eine Kombination daraus –, das bei einer Prüfung verwendet wird.
+
+7) Rohdaten sind alle ursprünglichen Aufzeichnungen und Unterlagen der Prüfeinrichtung oder deren überprüfte Kopien, die als Ergebnis der ursprünglichen Beobachtungen oder Tätigkeiten bei einer Prüfung anfallen. Zu den Rohdaten zählen beispielsweise Fotografien, Mikrofilm- oder Mikrofichekopien, computerlesbare Medien, diktierte Beobachtungen, aufgezeichnete Daten von automatisierten Geräten oder irgendwelche anderen Daten auf Speichermedien, die anerkanntermaßen geeignet sind, Informationen über einen, wie im Abschnitt 10 beschrieben, festgelegten Zeitraum sicher zu speichern.
+
+8) Proben sind Materialien, die zur Untersuchung, Auswertung oder Aufbewahrung aus dem Prüfsystem entnommen werden.
+
+9) Beginn der experimentellen Phase ist der Tag, an dem die ersten prüfungsspezifischen Rohdaten erhoben werden.
+
+10) Ende der experimentellen Phase ist der letzte Tag, an dem noch prüfungsspezifische Rohdaten erhoben werden.
+
+11) Beginn einer Prüfung ist der Tag, an dem der Prüfleiter den Prüfplan unterschreibt.
+
+12) Abschluss einer Prüfung ist der Tag, an dem der Prüfleiter den Abschlussbericht unterschreibt.
+
+2.4 Begriffe betreffend den Prüfgegenstand
+
+1) Prüfgegenstand ist ein Objekt, das der Prüfung unterliegt.
+
+2) Referenzgegenstand (Vergleichsgegenstand) ist ein Objekt, das zum Vergleich mit dem Prüfgegenstand verwendet wird.
+
+3) Charge ist eine bestimmte Menge oder Partie eines Prüf- oder Referenzgegenstandes, die in einem bestimmten Herstellungsgang derart gefertigt wurde, dass einheitliche Eigenschaften zu erwarten sind; sie wird als solche gekennzeichnet.
+
+4) Trägerstoff ist ein Stoff, mit dem der Prüf- oder Referenzgegenstand gemischt, dispergiert oder aufgelöst wird, um die Anwendung am Prüfsystem zu erleichtern.
+
+Abschnitt II
+
+Grundsätze der Guten Laborpraxis (GLP)
+
+1 Organisation und Personal der Prüfeinrichtung
+
+1.1 Aufgaben der Leitung der Prüfeinrichtung
+
+1) Die Leitung einer jeden Prüfeinrichtung hat sicherzustellen, dass diese Grundsätze der Guten Laborpraxis in ihrer Prüfeinrichtung eingehalten werden.
+
+2) Die Leitung hat zumindest
+
+a) sicherzustellen, dass eine Erklärung mit Angabe derjenigen Person oder Personengruppe vorliegt, welche die Aufgaben der Leitung der Prüfeinrichtung im Sinne dieser Grundsätze der Guten Laborpraxis wahrnimmt;
+
+b) sicherzustellen, dass eine ausreichende Anzahl qualifizierten Personals, geeignete Räumlichkeiten, Ausrüstung und Materialien vorhanden sind, um die rechtzeitige und korrekte Durchführung der Prüfung zu gewährleisten;
+
+c) sicherzustellen, dass Aufzeichnungen über Aus-, Fort- und Weiterbildung sowie praktische Erfahrung und die Aufgabenbeschreibung für alle wissenschaftlichen und technischen Mitarbeiter geführt werden;
+
+d) sicherzustellen, dass die Mitarbeiter mit den Aufgaben, die sie ausführen sollen, vertraut sind und, falls erforderlich, eine Einführung in diese Aufgaben vorgesehen ist;
+
+e) sicherzustellen, dass angemessene und dem Stand der Technik entsprechende Standardarbeitsanweisungen erstellt und befolgt werden, und hat sämtliche ursprüngliche Standardarbeitsanweisungen sowie deren überarbeitete Versionen zu genehmigen;
+
+f) sicherzustellen, dass ein Qualitätssicherungsprogramm und das für dessen Umsetzung erforderliche Personal vorhanden ist, sowie sicherzustellen, dass die Wahrnehmung der Qualitätssicherungsaufgaben in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis erfolgt;
+
+g) sicherzustellen, dass vor Beginn einer jeden Prüfung ein Prüfleiter mit entsprechender Aus-, Fort- und Weiterbildung sowie praktischer Erfahrung von der Leitung benannt wird. Das Ersetzen eines Prüfleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten;
+
+h) sicherzustellen, dass im Falle von Multi-Site-Prüfungen gegebenenfalls ein Örtlicher Versuchsleiter benannt wird, der über eine entsprechende Aus-, Fort- und Weiterbildung sowie praktische Erfahrung verfügt, um die ihm übertragenen Phasen der Prüfung leiten bzw. überwachen zu können. Das Ersetzen eines Örtlichen Versuchsleiters muss nach festgelegten Verfahren erfolgen und ist schriftlich festzuhalten;
+
+i) sicherzustellen, dass jeder Prüfplan vom Prüfleiter schriftlich genehmigt wird;
+
+j) sicherzustellen, dass der Prüfleiter den genehmigten Prüfplan rechtzeitig dem Qualitätssicherungspersonal zuleitet;
+
+k) sicherzustellen, dass eine chronologische Ablage aller Standardarbeitsanweisungen geführt wird;
+
+l) sicherzustellen, dass eine verantwortliche Person für die Führung von Archiven bestimmt wird;
+
+m) sicherzustellen, dass ein Verzeichnis mit Status aller Prüfungen (Master Schedule) geführt wird;
+
+n) sicherzustellen, dass alle Versorgungsgüter in der Prüfeinrichtung den Anforderungen hinsichtlich ihrer Verwendung in der Prüfung genügen;
+
+o) sicherzustellen, dass bei Multi-Site-Prüfungen klar definierte Kommunikationswege zwischen Prüfleiter, Örtlichem Versuchsleiter, Qualitätssicherungspersonal und prüfendem Personal existieren;
+
+p) sicherzustellen, dass Prüf- und Referenzgegenstände in geeigneter Weise charakterisiert sind;
+
+q) Verfahren einzuführen, die sicherstellen, dass computergestützte Systeme für ihre vorgesehene Anwendung geeignet sind und in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis validiert, betrieben und gewartet werden.
+
+3) Werden bestimmte Phasen einer Prüfung an einem Prüfstandort durchgeführt, für den eine Leitung benannt wurde, so hat die Leitung dieses Prüfstandortes alle in Absatz 2 genannten Aufgaben mit Ausnahme der Aufgaben in Absatz 2 Buchstabe g, i, j und o zu übernehmen.
+
+1.2 Aufgaben des Prüfleiters
+
+1) Der Prüfleiter ist mit der alleinigen Aufsicht über die Prüfung betraut und trägt die Verantwortung für die Gesamtdurchführung der Prüfung und für den Abschlussbericht.
+
+2) Diese Verantwortung schließt mindestens die folgenden Aufgaben ein. Der Prüfleiter hat
+
+a) den Prüfplan sowie etwaige Änderungen durch datierte Unterschrift zu genehmigen;
+
+b) sicherzustellen, dass das Qualitätssicherungspersonal jeweils rechtzeitig über eine Kopie des Prüfplans sowie etwaiger Änderungen verfügt, und er hat sich während der Durchführung der Prüfung so effektiv wie erforderlich mit dem Qualitätssicherungspersonal zu verständigen;
+
+c) sicherzustellen, dass dem prüfenden Personal Prüfpläne und etwaige Änderungen sowie Standardarbeitsanweisungen zur Verfügung stehen;
+
+d) sicherzustellen, dass der Prüfplan und der Abschlussbericht einer Multi-Site-Prüfung namentlich die an der Durchführung der Prüfung beteiligten Örtlichen Versuchsleiter und die Prüfeinrichtungen und Prüfstandorte sowie die delegierten Aufgaben beschreiben;
+
+e) sicherzustellen, dass die im Prüfplan beschriebenen Verfahren befolgt werden; er hat mögliche Auswirkungen etwaiger Prüfplanabweichungen auf die Qualität und Zuverlässigkeit der Prüfung zu bewerten und zu dokumentieren sowie gegebenenfalls Korrekturmaßnahmen zu veranlassen; etwaige Abweichungen von Standardarbeitsanweisungen bei der Durchführung der Prüfung hat er zu bestätigen;
+
+f) sicherzustellen, dass alle gewonnenen Rohdaten lückenlos festgehalten und aufgezeichnet werden;
+
+g) sicherzustellen, dass im Verlauf einer Prüfung eingesetzte computergestützte Systeme validiert sind;
+
+h) den Abschlussbericht datiert zu unterzeichnen, um damit die Verantwortung für die Zuverlässigkeit der Daten zu übernehmen und anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt;
+
+i) sicherzustellen, dass nach Abschluss der Prüfung Prüfplan, Abschlussbericht, Rohdaten und weiteres damit zusammenhängendes Material archiviert werden. Auch bei Abbruch einer Prüfung ist ein Bericht zu erstellen und hinsichtlich der Archivierung entsprechend zu verfahren.
+
+1.3 Aufgaben des Örtlichen Versuchsleiters
+
+Der Örtliche Versuchsleiter stellt sicher, dass die an ihn übertragenen Phasen der Prüfung unter Einhaltung der anzuwendenden Grundsätze der Guten Laborpraxis durchgeführt werden.
+
+1.4 Aufgaben des prüfenden Personals
+
+1) Das an der Durchführung einer Prüfung beteiligte Personal muss fundierte Kenntnisse über diejenigen Abschnitte der Grundsätze der Guten Laborpraxis besitzen, die seine Beteiligung an der Prüfung berühren.
+
+2) Das prüfende Personal muss direkten Zugriff auf den Prüfplan und auf die seine Beteiligung an der Prüfung betreffenden Standardarbeitsanweisungen besitzen. Die Verantwortlichkeit zur Befolgung der Anweisungen in diesen Dokumenten liegt beim prüfenden Personal. Jegliche Abweichung von den Anweisungen ist zu dokumentieren und sofort dem Prüfleiter und gegebenenfalls dem Örtlichen Versuchsleiter zu melden.
+
+3) Das prüfende Personal ist verantwortlich für die unverzügliche und genaue Erfassung von Rohdaten in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis sowie für die Qualität dieser Daten.
+
+4) Das prüfende Personal hat Gesundheitsvorkehrungen einzuhalten, um eine Gefährdung für sich selbst auf ein Mindestmaß zu beschränken und die Zuverlässigkeit der Prüfung zu gewährleisten. Es hat relevante, ihm bekannte gesundheitliche oder medizinische Probleme der zuständigen Person mitzuteilen, um eventuell von Arbeiten ausgeschlossen werden zu können, bei denen eine Beeinträchtigung der Prüfung möglich erscheint.
+
+2 Qualitätssicherungsprogramm
+
+2.1 Allgemeines
+
+1) Die Prüfeinrichtung muss über ein dokumentiertes Qualitätssicherungsprogramm verfügen, um zu gewährleisten, dass die Prüfungen in Übereinstimmung mit diesen Grundsätzen der Guten Laborpraxis durchgeführt werden.
+
+2) Das Qualitätssicherungsprogramm ist von einer oder mehreren Personen durchzuführen, die von der Leitung bestimmt werden und die ihr unmittelbar verantwortlich sind. Diese Personen müssen mit den Prüfverfahren vertraut sein.
+
+3) Diese Personen dürfen nicht an der Durchführung der Prüfung beteiligt sein, deren Qualität zu sichern ist.
+
+2.2 Aufgaben des Qualitätssicherungspersonals
+
+Das Qualitätssicherungspersonal hat zumindest
+
+a) Kopien aller genehmigten Prüfpläne und Standardarbeitsanweisungen, die in der Prüfeinrichtung benutzt werden, bereitzuhalten und Zugriff auf das aktuelle Verzeichnis mit Status aller Prüfungen (Master Schedule) zu besitzen;
+
+b) zu überprüfen, ob der Prüfplan die nach den Grundsätzen der Guten Laborpraxis erforderlichen Informationen enthält. Diese Überprüfung ist zu dokumentieren;
+
+c) Inspektionen durchzuführen, um festzustellen, ob alle Prüfungen unter Einhaltung dieser Grundsätze der Guten Laborpraxis durchgeführt werden. Während der Inspektionen soll auch festgestellt werden, ob Prüfpläne und Standardarbeitsanweisungen dem prüfenden Personal direkt zur Verfügung stehen und befolgt werden.
+
+Es gibt drei Arten von Inspektionen, die in entsprechenden Standardarbeitsanweisungen zum Qualitätssicherungsprogramm näher zu beschreiben sind:
+
+– prüfungsbezogene Inspektionen,
+
+– einrichtungsbezogene Inspektionen,
+
+– verfahrensbezogene Inspektionen.
+
+Aufzeichnungen über diese Inspektionen sind aufzubewahren;
+
+d) die Abschlussberichte zu inspizieren und, soweit zutreffend, zu bestätigen, dass Methoden, Verfahren und Beobachtungen korrekt und umfassend beschrieben worden sind und dass die berichteten Ergebnisse die Rohdaten der Prüfungen korrekt und umfassend wiedergeben;
+
+e) sofort der Leitung und dem Prüfleiter sowie, gegebenenfalls, dem Örtlichen Versuchsleiter und dessen entsprechender Leitung Inspektionsergebnisse schriftlich zu berichten;
+
+f) eine dem Abschlussbericht beizufügende Erklärung abzufassen und zu unterzeichnen, aus der Art und Zeitpunkt der Inspektionen, die inspizierten Phasen der Prüfung sowie die Zeitpunkte, an denen der Leitung und dem Prüfleiter sowie gegebenenfalls einem Örtlichen Versuchsleiter Inspektionsergebnisse berichtet wurden, hervorgehen. Weiterhin dient diese Erklärung als Bestätigung, dass der Abschlussbericht die Rohdaten widerspiegelt.
+
+3 Räumlichkeiten und Einrichtungen
+
+3.1 Allgemeines
+
+1) Die Prüfeinrichtung hat eine zweckentsprechende Größe, Konstruktion und Lage aufzuweisen, um den Anforderungen der Prüfung zu entsprechen und um Störungen, die die Zuverlässigkeit der Prüfung beeinträchtigen könnten, auf ein Mindestmaß zu beschränken.
+
+2) Die Prüfeinrichtung muss so angelegt sein, dass die einzelnen Arbeitsabläufe ausreichend voneinander getrennt werden können, um die ordnungsgemäße Durchführung jeder einzelnen Prüfung zu gewährleisten.
+
+3.2 Räumlichkeiten und Einrichtungen für Prüfsysteme
+
+1) Die Prüfeinrichtung muss über eine ausreichende Zahl von Räumen oder Bereichen verfügen, um die getrennte Unterbringung von Prüfsystemen und einzelnen Prüfungen für Stoffe oder Organismen, deren biologische Gefährlichkeit bekannt ist oder angenommen werden kann, zu ermöglichen.
+
+2) Geeignete Räume oder Bereiche müssen für die Diagnose, Behandlung und Bekämpfung von Krankheiten zur Verfügung stehen, um zu gewährleisten, dass keine unannehmbare Beeinträchtigung der Prüfsysteme auftritt.
+
+3) Für Versorgungsgüter und Ausrüstungsgegenstände müssen Lagerräume oder -bereiche vorhanden sein. Diese Lagerräume oder -bereiche müssen von den Unterbringungsräumen oder -bereichen für Prüfsysteme getrennt sein und angemessenen Schutz vor Ungeziefer, Verunreinigungen und Verderb gewährleisten.
+
+3.3 Räumlichkeiten und Einrichtungen für den Umgang mit Prüf- und Referenzgegenständen
+
+1) Um Verunreinigungen und Verwechslungen zu vermeiden, müssen getrennte Räume oder Bereiche für Eingang und Lagerung der Prüf- und Referenzgegenstände und für das Mischen der Prüfgegenstände mit Trägerstoffen vorhanden sein.
+
+2) Die Lagerräume oder -bereiche für die Prüfgegenstände müssen von den Räumen oder Bereichen getrennt sein, in denen die Prüfsysteme untergebracht sind. Sie müssen geeignet sein, Identität, Konzentration, Reinheit und Stabilität der Prüfgegenstände zu wahren und die sichere Lagerung gefährlicher Stoffe zu gewährleisten.
+
+3.4 Räumlichkeiten und Einrichtungen für Archive
+
+Räumlichkeiten für Archive müssen für eine sichere Aufbewahrung und Wiederauffindung von Prüfplänen, Rohdaten, Abschlussberichten, Rückstellmustern von Prüf- und Referenzgegenständen und Proben zur Verfügung stehen. Ausstattung und Bedingungen in den Archiven sind so zu gestalten, dass ein vorzeitiger Verderb des Archivgutes verhindert wird.
+
+3.5 Abfallbeseitigung
+
+Abfälle sind so zu handhaben und zu beseitigen, dass die Prüfungen nicht gefährdet werden. Hierzu gehören Vorkehrungen für zweckmäßige Sammlung, Lagerung, Beseitigung, Dekontaminations- und Transportverfahren.
+
+4 Geräte, Materialien und Reagenzien
 
 1) Geräte, einschließlich validierter computergestützter Systeme, die zur Gewinnung, Erfassung und Wiedergabe von Daten und zur Kontrolle der für die Prüfung bedeutsamen Umweltbedingungen verwendet werden, sind zweckmäßig unterzubringen und müssen eine geeignete Konstruktion und ausreichende Leistungsfähigkeit aufweisen.
 
@@ -1174,13 +1865,55 @@ Diese Grundsätze der Guten Laborpraxis finden ebenfalls Anwendung auf Phasen vo
 
 4) Chemikalien, Reagenzien und Lösungen sind so zu beschriften, dass Identität (mit Konzentration, falls nötig), Verfallsdatum sowie besondere Lagerungshinweise ersichtlich sind. Informationen zu Herkunft, Herstellungsdatum und Haltbarkeit müssen zur Verfügung stehen. Das Verfallsdatum kann auf Basis einer dokumentierten Bewertung oder Analyse verlängert werden.
 
-5.1 Physikalische und chemische Prüfsysteme 1)Geräte, mit denen physikalische und chemische Daten gewonnen werden, sind zweckmäßig unterzubringen und müssen eine geeignete Konstruktion und ausreichende Leistungsfähigkeit aufweisen.2)Die Sicherstellung der Funktion von physikalischen und chemischen Prüfsystemen muss gewährleistet sein. Geräte, mit denen physikalische und chemische Daten gewonnen werden, sind zweckmäßig unterzubringen und müssen eine geeignete Konstruktion und ausreichende Leistungsfähigkeit aufweisen. Die Sicherstellung der Funktion von physikalischen und chemischen Prüfsystemen muss gewährleistet sein.
+5 Prüfsysteme
 
-5.2 Biologische Prüfsysteme 1)Für die Aufbewahrung, Unterbringung, Handhabung und Pflege von biologischen Prüfsystemen sind geeignete Bedingungen zu schaffen, um die Qualität der Daten zu gewährleisten.2)Neu eingetroffene tierische und pflanzliche Prüfsysteme sind getrennt unterzubringen, bis ihr Gesundheitszustand festgestellt worden ist. Wenn eine ungewöhnliche Sterblichkeit oder Morbidität auftritt, darf diese Lieferung nicht bei Prüfungen benutzt werden. Pflanzliche Prüfsysteme sind gegebenenfalls auf geeignete Weise zu vernichten, tierische Prüfsysteme sind nach den Vorgaben des Tierschutzgesetzes zu behandeln. Bei Beginn der experimentellen Phase der Prüfung müssen die Prüfsysteme frei sein von allen Krankheiten oder Beeinträchtigungen, die den Zweck oder die Durchführung der Prüfung beeinflussen könnten. Prüfsysteme, die im Verlauf der Prüfung erkranken oder verletzt sind, sind, falls notwendig, zu isolieren und zu behandeln, um die Integrität der Prüfung zu gewährleisten. Über Diagnose und Behandlung etwaiger Krankheiten vor oder im Verlauf einer Prüfung sind Aufzeichnungen zu führen.3)Über Herkunft, Ankunftsdatum und Zustand bei der Ankunft der Prüfsysteme müssen Aufzeichnungen geführt werden.4)Biologische Prüfsysteme sind vor der ersten Applikation des Prüf- oder Referenzgegenstandes während eines ausreichenden Zeitraumes an die Umweltbedingungen der Prüfung zu akklimatisieren.5)Alle zur Identifizierung der Prüfsysteme erforderlichen Angaben sind auf deren Käfigen oder Behältern anzubringen. Prüfsystem-Individuen, die im Verlauf der Prüfung aus ihren Käfigen oder Behältnissen entnommen werden, müssen, soweit möglich, geeignete Identifizierungsmerkmale tragen.6)Während des Gebrauchs müssen alle Käfige oder Behälter für Prüfsysteme in angemessenen Abständen gereinigt und keimarm gemacht werden. Materialien, mit denen die Prüfsysteme in Berührung kommen, müssen frei sein von Verunreinigungen in Konzentrationen, die Auswirkungen auf die Prüfung haben könnten. Einstreu für Tiere ist so oft zu wechseln, wie es die gute Tierpflegepraxis erfordert. Die Anwendung von Schädlingsbekämpfungsmitteln ist zu dokumentieren.7)Prüfsysteme für Freilandprüfungen sind so anzulegen, dass eine Beeinflussung der Prüfung durch Sprühnebelabdrift oder früher eingesetzte Pflanzenschutzmittel vermieden wird. Für die Aufbewahrung, Unterbringung, Handhabung und Pflege von biologischen Prüfsystemen sind geeignete Bedingungen zu schaffen, um die Qualität der Daten zu gewährleisten. Neu eingetroffene tierische und pflanzliche Prüfsysteme sind getrennt unterzubringen, bis ihr Gesundheitszustand festgestellt worden ist. Wenn eine ungewöhnliche Sterblichkeit oder Morbidität auftritt, darf diese Lieferung nicht bei Prüfungen benutzt werden. Pflanzliche Prüfsysteme sind gegebenenfalls auf geeignete Weise zu vernichten, tierische Prüfsysteme sind nach den Vorgaben des Tierschutzgesetzes zu behandeln. Bei Beginn der experimentellen Phase der Prüfung müssen die Prüfsysteme frei sein von allen Krankheiten oder Beeinträchtigungen, die den Zweck oder die Durchführung der Prüfung beeinflussen könnten. Prüfsysteme, die im Verlauf der Prüfung erkranken oder verletzt sind, sind, falls notwendig, zu isolieren und zu behandeln, um die Integrität der Prüfung zu gewährleisten. Über Diagnose und Behandlung etwaiger Krankheiten vor oder im Verlauf einer Prüfung sind Aufzeichnungen zu führen. Über Herkunft, Ankunftsdatum und Zustand bei der Ankunft der Prüfsysteme müssen Aufzeichnungen geführt werden. Biologische Prüfsysteme sind vor der ersten Applikation des Prüf- oder Referenzgegenstandes während eines ausreichenden Zeitraumes an die Umweltbedingungen der Prüfung zu akklimatisieren. Alle zur Identifizierung der Prüfsysteme erforderlichen Angaben sind auf deren Käfigen oder Behältern anzubringen. Prüfsystem-Individuen, die im Verlauf der Prüfung aus ihren Käfigen oder Behältnissen entnommen werden, müssen, soweit möglich, geeignete Identifizierungsmerkmale tragen. Während des Gebrauchs müssen alle Käfige oder Behälter für Prüfsysteme in angemessenen Abständen gereinigt und keimarm gemacht werden. Materialien, mit denen die Prüfsysteme in Berührung kommen, müssen frei sein von Verunreinigungen in Konzentrationen, die Auswirkungen auf die Prüfung haben könnten. Einstreu für Tiere ist so oft zu wechseln, wie es die gute Tierpflegepraxis erfordert. Die Anwendung von Schädlingsbekämpfungsmitteln ist zu dokumentieren. Prüfsysteme für Freilandprüfungen sind so anzulegen, dass eine Beeinflussung der Prüfung durch Sprühnebelabdrift oder früher eingesetzte Pflanzenschutzmittel vermieden wird.
+5.1 Physikalische und chemische Prüfsysteme
 
-6.1 Eingang, Handhabung, Entnahme und Lagerung 1)Aufzeichnungen sind zu führen, aus denen die Charakterisierung der Prüf- und Referenzgegenstände, das Eingangsdatum, das Verfallsdatum, die eingegangenen und die bei den Prüfungen verwendeten Mengen ersichtlich sind.2)Handhabungs-, Entnahme- und Lagerungsverfahren sind so festzulegen, dass die Homogenität und Stabilität so weit wie möglich gewährleistet und Verunreinigungen oder Verwechslungen ausgeschlossen sind.3)Auf den Lagerbehältnissen sind Kennzeichnungsangaben, Verfallsdatum und besondere Lagerungshinweise anzubringen. Aufzeichnungen sind zu führen, aus denen die Charakterisierung der Prüf- und Referenzgegenstände, das Eingangsdatum, das Verfallsdatum, die eingegangenen und die bei den Prüfungen verwendeten Mengen ersichtlich sind. Handhabungs-, Entnahme- und Lagerungsverfahren sind so festzulegen, dass die Homogenität und Stabilität so weit wie möglich gewährleistet und Verunreinigungen oder Verwechslungen ausgeschlossen sind. Auf den Lagerbehältnissen sind Kennzeichnungsangaben, Verfallsdatum und besondere Lagerungshinweise anzubringen.
+1) Geräte, mit denen physikalische und chemische Daten gewonnen werden, sind zweckmäßig unterzubringen und müssen eine geeignete Konstruktion und ausreichende Leistungsfähigkeit aufweisen.
 
-6.2 Charakterisierung 1)Jeder Prüf- und Referenzgegenstand ist in geeigneter Weise zu kennzeichnen (z. B. durch Code, Chemical-Abstracts-Register-Nummer (CAS-Nummer), Bezeichnung, biologische Parameter).2)Für jede Prüfung müssen Identität, einschließlich Chargennummer, Reinheit, Zusammensetzung, Konzentration oder sonstige Eigenschaften zur Charakterisierung jeder Charge der Prüf- oder Referenzgegenstände bekannt sein.3)Bei der Lieferung des Prüfgegenstandes durch einen Auftraggeber ist in Zusammenarbeit zwischen Auftraggeber und Prüfeinrichtung ein Verfahren festzulegen, auf welche Weise die Identität des Prüfgegenstandes, der in der Prüfung eingesetzt wird, eindeutig bestätigt wird.4)Die Stabilität der Prüf- und Referenzgegenstände unter Lager- und Prüfbedingungen muss für alle Prüfungen bekannt sein.5)Falls der Prüfgegenstand in einem Trägerstoff verabreicht wird, sind die Homogenität, Konzentration und Stabilität des Prüfgegenstandes in diesem Trägerstoff zu bestimmen. Bei Prüfgegenständen für Freilandprüfungen (z. B. Spritzflüssigkeiten) können diese Parameter durch getrennte Laboruntersuchungen bestimmt werden.6)Für eine eventuelle analytische Absicherung ist von jeder Charge eines Prüfgegenstandes, der in einer Prüfung, mit Ausnahme von Kurzzeitprüfungen, verwendet wird, ein Rückstellmuster aufzubewahren. Jeder Prüf- und Referenzgegenstand ist in geeigneter Weise zu kennzeichnen (z. B. durch Code, Chemical-Abstracts-Register-Nummer (CAS-Nummer), Bezeichnung, biologische Parameter). Für jede Prüfung müssen Identität, einschließlich Chargennummer, Reinheit, Zusammensetzung, Konzentration oder sonstige Eigenschaften zur Charakterisierung jeder Charge der Prüf- oder Referenzgegenstände bekannt sein. Bei der Lieferung des Prüfgegenstandes durch einen Auftraggeber ist in Zusammenarbeit zwischen Auftraggeber und Prüfeinrichtung ein Verfahren festzulegen, auf welche Weise die Identität des Prüfgegenstandes, der in der Prüfung eingesetzt wird, eindeutig bestätigt wird. Die Stabilität der Prüf- und Referenzgegenstände unter Lager- und Prüfbedingungen muss für alle Prüfungen bekannt sein. Falls der Prüfgegenstand in einem Trägerstoff verabreicht wird, sind die Homogenität, Konzentration und Stabilität des Prüfgegenstandes in diesem Trägerstoff zu bestimmen. Bei Prüfgegenständen für Freilandprüfungen (z. B. Spritzflüssigkeiten) können diese Parameter durch getrennte Laboruntersuchungen bestimmt werden. Für eine eventuelle analytische Absicherung ist von jeder Charge eines Prüfgegenstandes, der in einer Prüfung, mit Ausnahme von Kurzzeitprüfungen, verwendet wird, ein Rückstellmuster aufzubewahren.
+2) Die Sicherstellung der Funktion von physikalischen und chemischen Prüfsystemen muss gewährleistet sein.
+
+5.2 Biologische Prüfsysteme
+
+1) Für die Aufbewahrung, Unterbringung, Handhabung und Pflege von biologischen Prüfsystemen sind geeignete Bedingungen zu schaffen, um die Qualität der Daten zu gewährleisten.
+
+2) Neu eingetroffene tierische und pflanzliche Prüfsysteme sind getrennt unterzubringen, bis ihr Gesundheitszustand festgestellt worden ist. Wenn eine ungewöhnliche Sterblichkeit oder Morbidität auftritt, darf diese Lieferung nicht bei Prüfungen benutzt werden. Pflanzliche Prüfsysteme sind gegebenenfalls auf geeignete Weise zu vernichten, tierische Prüfsysteme sind nach den Vorgaben des Tierschutzgesetzes zu behandeln. Bei Beginn der experimentellen Phase der Prüfung müssen die Prüfsysteme frei sein von allen Krankheiten oder Beeinträchtigungen, die den Zweck oder die Durchführung der Prüfung beeinflussen könnten. Prüfsysteme, die im Verlauf der Prüfung erkranken oder verletzt sind, sind, falls notwendig, zu isolieren und zu behandeln, um die Integrität der Prüfung zu gewährleisten. Über Diagnose und Behandlung etwaiger Krankheiten vor oder im Verlauf einer Prüfung sind Aufzeichnungen zu führen.
+
+3) Über Herkunft, Ankunftsdatum und Zustand bei der Ankunft der Prüfsysteme müssen Aufzeichnungen geführt werden.
+
+4) Biologische Prüfsysteme sind vor der ersten Applikation des Prüf- oder Referenzgegenstandes während eines ausreichenden Zeitraumes an die Umweltbedingungen der Prüfung zu akklimatisieren.
+
+5) Alle zur Identifizierung der Prüfsysteme erforderlichen Angaben sind auf deren Käfigen oder Behältern anzubringen. Prüfsystem-Individuen, die im Verlauf der Prüfung aus ihren Käfigen oder Behältnissen entnommen werden, müssen, soweit möglich, geeignete Identifizierungsmerkmale tragen.
+
+6) Während des Gebrauchs müssen alle Käfige oder Behälter für Prüfsysteme in angemessenen Abständen gereinigt und keimarm gemacht werden. Materialien, mit denen die Prüfsysteme in Berührung kommen, müssen frei sein von Verunreinigungen in Konzentrationen, die Auswirkungen auf die Prüfung haben könnten. Einstreu für Tiere ist so oft zu wechseln, wie es die gute Tierpflegepraxis erfordert. Die Anwendung von Schädlingsbekämpfungsmitteln ist zu dokumentieren.
+
+7) Prüfsysteme für Freilandprüfungen sind so anzulegen, dass eine Beeinflussung der Prüfung durch Sprühnebelabdrift oder früher eingesetzte Pflanzenschutzmittel vermieden wird.
+
+6 Prüf- und Referenzgegenstände
+
+6.1 Eingang, Handhabung, Entnahme und Lagerung
+
+1) Aufzeichnungen sind zu führen, aus denen die Charakterisierung der Prüf- und Referenzgegenstände, das Eingangsdatum, das Verfallsdatum, die eingegangenen und die bei den Prüfungen verwendeten Mengen ersichtlich sind.
+
+2) Handhabungs-, Entnahme- und Lagerungsverfahren sind so festzulegen, dass die Homogenität und Stabilität so weit wie möglich gewährleistet und Verunreinigungen oder Verwechslungen ausgeschlossen sind.
+
+3) Auf den Lagerbehältnissen sind Kennzeichnungsangaben, Verfallsdatum und besondere Lagerungshinweise anzubringen.
+
+6.2 Charakterisierung
+
+1) Jeder Prüf- und Referenzgegenstand ist in geeigneter Weise zu kennzeichnen (z. B. durch Code, Chemical-Abstracts-Register-Nummer (CAS-Nummer), Bezeichnung, biologische Parameter).
+
+2) Für jede Prüfung müssen Identität, einschließlich Chargennummer, Reinheit, Zusammensetzung, Konzentration oder sonstige Eigenschaften zur Charakterisierung jeder Charge der Prüf- oder Referenzgegenstände bekannt sein.
+
+3) Bei der Lieferung des Prüfgegenstandes durch einen Auftraggeber ist in Zusammenarbeit zwischen Auftraggeber und Prüfeinrichtung ein Verfahren festzulegen, auf welche Weise die Identität des Prüfgegenstandes, der in der Prüfung eingesetzt wird, eindeutig bestätigt wird.
+
+4) Die Stabilität der Prüf- und Referenzgegenstände unter Lager- und Prüfbedingungen muss für alle Prüfungen bekannt sein.
+
+5) Falls der Prüfgegenstand in einem Trägerstoff verabreicht wird, sind die Homogenität, Konzentration und Stabilität des Prüfgegenstandes in diesem Trägerstoff zu bestimmen. Bei Prüfgegenständen für Freilandprüfungen (z. B. Spritzflüssigkeiten) können diese Parameter durch getrennte Laboruntersuchungen bestimmt werden.
+
+6) Für eine eventuelle analytische Absicherung ist von jeder Charge eines Prüfgegenstandes, der in einer Prüfung, mit Ausnahme von Kurzzeitprüfungen, verwendet wird, ein Rückstellmuster aufzubewahren.
+
+7 Standardarbeitsanweisungen (Standard Operating Procedures, SOPs)
 
 1) Eine Prüfeinrichtung muss über schriftliche Standardarbeitsanweisungen verfügen, die von ihrer Leitung genehmigt und dafür vorgesehen sind, die Qualität und Zuverlässigkeit der im Verlauf der Prüfung in der Prüfeinrichtung gewonnenen Daten zu gewährleisten. Auch die überarbeiteten Versionen der Standardarbeitsanweisungen sind von der Leitung der Prüfeinrichtung zu genehmigen.
 
@@ -1188,27 +1921,224 @@ Diese Grundsätze der Guten Laborpraxis finden ebenfalls Anwendung auf Phasen vo
 
 3) Prüfungsbedingte Abweichungen von Standardarbeitsanweisungen sind zu dokumentieren und vom Prüfleiter und gegebenenfalls vom Örtlichen Versuchsleiter zu bestätigen.
 
-4) Standardarbeitsanweisungen müssen mindestens für folgende Bereiche vorhanden sein, wobei die unter den jeweiligen Überschriften angegebenen Einzelheiten als veranschaulichende Beispiele anzusehen sind: 1.Prüf- und ReferenzgegenständeEingang, Identifizierung, Kennzeichnung, Handhabung, Entnahme und Lagerung.2.Geräte, Materialien und Reagenzien a)GeräteBedienung, Wartung, Reinigung, Kalibrierung;b)Computergestützte SystemeValidierung, Betrieb, Wartung, Sicherheit, kontrollierte Systemänderung (change control) und Datensicherung (back-up);c)Materialien, Reagenzien und LösungenZubereitung und Kennzeichnung.3.Führen von Aufzeichnungen, Berichterstattung, Aufbewahrung und WiederauffindungKodieren der Prüfungen, Datenerhebung, Erstellen von Berichten, Indexierungssysteme, Umgang mit Daten einschließlich Verwendung von computergestützten Systemen.4.Prüfsysteme, soweit für die Prüfung relevant a)Vorbereitung von Räumen und Raumumweltbedingungen für Prüfsysteme;b)Verfahren für Eingang, Umsetzung, ordnungsgemäße Unterbringung, Charakterisierung, Identifizierung und Versorgung der Prüfsysteme;c)Vorbereitung, Beobachtung und Untersuchung der Prüfsysteme vor, während und am Ende der Prüfung;d)Handhabung von Tieren, die im Verlauf der Prüfung moribund oder tot aufgefunden werden;e)Sammlung, Kennzeichnung und Handhabung von Proben einschließlich Sektion und Histopathologie;f)Anlage und Standortwahl von Prüfsystemen auf Prüfflächen.5.QualitätssicherungsverfahrenTätigkeit des Qualitätssicherungspersonals bei der organisatorischen und terminlichen Planung, Durchführung, Dokumentation und Berichterstattung von Inspektionen. Prüf- und Referenzgegenstände Eingang, Identifizierung, Kennzeichnung, Handhabung, Entnahme und Lagerung. Geräte, Materialien und Reagenzien a)GeräteBedienung, Wartung, Reinigung, Kalibrierung;b)Computergestützte SystemeValidierung, Betrieb, Wartung, Sicherheit, kontrollierte Systemänderung (change control) und Datensicherung (back-up);c)Materialien, Reagenzien und LösungenZubereitung und Kennzeichnung. Geräte Bedienung, Wartung, Reinigung, Kalibrierung; Computergestützte Systeme Validierung, Betrieb, Wartung, Sicherheit, kontrollierte Systemänderung (change control) und Datensicherung (back-up); Materialien, Reagenzien und Lösungen Zubereitung und Kennzeichnung. Führen von Aufzeichnungen, Berichterstattung, Aufbewahrung und Wiederauffindung Kodieren der Prüfungen, Datenerhebung, Erstellen von Berichten, Indexierungssysteme, Umgang mit Daten einschließlich Verwendung von computergestützten Systemen. Prüfsysteme, soweit für die Prüfung relevant a)Vorbereitung von Räumen und Raumumweltbedingungen für Prüfsysteme;b)Verfahren für Eingang, Umsetzung, ordnungsgemäße Unterbringung, Charakterisierung, Identifizierung und Versorgung der Prüfsysteme;c)Vorbereitung, Beobachtung und Untersuchung der Prüfsysteme vor, während und am Ende der Prüfung;d)Handhabung von Tieren, die im Verlauf der Prüfung moribund oder tot aufgefunden werden;e)Sammlung, Kennzeichnung und Handhabung von Proben einschließlich Sektion und Histopathologie;f)Anlage und Standortwahl von Prüfsystemen auf Prüfflächen. Vorbereitung von Räumen und Raumumweltbedingungen für Prüfsysteme; Verfahren für Eingang, Umsetzung, ordnungsgemäße Unterbringung, Charakterisierung, Identifizierung und Versorgung der Prüfsysteme; Vorbereitung, Beobachtung und Untersuchung der Prüfsysteme vor, während und am Ende der Prüfung; Handhabung von Tieren, die im Verlauf der Prüfung moribund oder tot aufgefunden werden; Sammlung, Kennzeichnung und Handhabung von Proben einschließlich Sektion und Histopathologie; Anlage und Standortwahl von Prüfsystemen auf Prüfflächen. Qualitätssicherungsverfahren Tätigkeit des Qualitätssicherungspersonals bei der organisatorischen und terminlichen Planung, Durchführung, Dokumentation und Berichterstattung von Inspektionen.
+4) Standardarbeitsanweisungen müssen mindestens für folgende Bereiche vorhanden sein, wobei die unter den jeweiligen Überschriften angegebenen Einzelheiten als veranschaulichende Beispiele anzusehen sind:
 
-8.1 Prüfplan 1)Vor Beginn jeder Prüfung muss ein schriftlicher Prüfplan vorliegen. Der Prüfplan muss vom Prüfleiter durch datierte Unterschrift genehmigt und vom Qualitätssicherungspersonal auf GLP-Konformität gemäß Abschnitt II Nummer 2.2 Buchstabe b überprüft werden.(2a)Prüfplanänderungen müssen begründet und durch datierte Unterschrift des Prüfleiters genehmigt werden und sind gemeinsam mit dem Prüfplan aufzubewahren.(2b)Prüfplanabweichungen müssen vom Prüfleiter und vom zuständigen Örtlichen Versuchsleiter umgehend beschrieben, erläutert, bestätigt und datiert sowie zusammen mit den Rohdaten aufbewahrt werden.(3)Bei Kurzzeitprüfungen kann ein Standard-Prüfplan mit prüfungsspezifischen Ergänzungen benutzt werden. Vor Beginn jeder Prüfung muss ein schriftlicher Prüfplan vorliegen. Der Prüfplan muss vom Prüfleiter durch datierte Unterschrift genehmigt und vom Qualitätssicherungspersonal auf GLP-Konformität gemäß Abschnitt II Nummer 2.2 Buchstabe b überprüft werden. Prüfplanänderungen müssen begründet und durch datierte Unterschrift des Prüfleiters genehmigt werden und sind gemeinsam mit dem Prüfplan aufzubewahren. Prüfplanabweichungen müssen vom Prüfleiter und vom zuständigen Örtlichen Versuchsleiter umgehend beschrieben, erläutert, bestätigt und datiert sowie zusammen mit den Rohdaten aufbewahrt werden. Bei Kurzzeitprüfungen kann ein Standard-Prüfplan mit prüfungsspezifischen Ergänzungen benutzt werden.
+1. Prüf- und Referenzgegenstände
 
-8.2 Inhalt des Prüfplans Der Prüfplan muss mindestens folgende Angaben enthalten: 1)Bezeichnung der Prüfung, der Prüf- und Referenzgegenstände a)beschreibender Titel;b)Erklärung über Art und Zweck der Prüfung;c)Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.);d)zu verwendender Referenzgegenstand.2)Angaben über den Auftraggeber und die Prüfeinrichtung a)Name und Anschrift des Auftraggebers;b)Name und Anschrift der Prüfeinrichtung sowie aller weiteren an der Prüfung beteiligten Prüfeinrichtungen und Prüfstandorte;c)Name und Anschrift des Prüfleiters;d)Name und Anschrift des Örtlichen Versuchsleiters und die Bezeichnung der Phasen der Prüfung, die vom Prüfleiter unter seine Verantwortlichkeit gestellt wurden.3)Termine a)Das Datum der Genehmigung des Prüfplans durch die Unterschrift des Prüfleiters.b)Voraussichtliche Termine für Beginn und Ende der experimentellen Phase der Prüfung.4)PrüfmethodenBezugnahme auf die anzuwendenden OECD-Prüfrichtlinien oder sonstige anzuwendende Prüfrichtlinien oder -methoden.5)Einzelangaben, soweit für die Prüfung relevant a)Begründung für die Wahl des Prüfsystems;b)Charakterisierung des Prüfsystems, wie Tierart, Stamm, Unterstamm, Herkunft, Anzahl, Körpergewichtsbereich, Geschlecht, Alter und sonstige sachdienliche Angaben;c)Applikationsmethode und Begründung für deren Wahl;d)Dosierungen und Konzentrationen, Häufigkeit und Dauer der Applikation;e)Ausführliche Angaben über die experimentelle Gesamtplanung, einschließlich der chronologischen Beschreibung des Prüfablaufs, aller Methoden, Materialien und Bedingungen, sowie Art und Häufigkeit der vorzunehmenden Analysen, Messungen, Beobachtungen und Untersuchungen und die gegebenenfalls anzuwendenden statistischen Verfahren.6)AufzeichnungenListe der aufzubewahrenden Aufzeichnungen. Bezeichnung der Prüfung, der Prüf- und Referenzgegenstände a)beschreibender Titel;b)Erklärung über Art und Zweck der Prüfung;c)Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.);d)zu verwendender Referenzgegenstand. beschreibender Titel; Erklärung über Art und Zweck der Prüfung; Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.); zu verwendender Referenzgegenstand. Angaben über den Auftraggeber und die Prüfeinrichtung a)Name und Anschrift des Auftraggebers;b)Name und Anschrift der Prüfeinrichtung sowie aller weiteren an der Prüfung beteiligten Prüfeinrichtungen und Prüfstandorte;c)Name und Anschrift des Prüfleiters;d)Name und Anschrift des Örtlichen Versuchsleiters und die Bezeichnung der Phasen der Prüfung, die vom Prüfleiter unter seine Verantwortlichkeit gestellt wurden. Name und Anschrift des Auftraggebers; Name und Anschrift der Prüfeinrichtung sowie aller weiteren an der Prüfung beteiligten Prüfeinrichtungen und Prüfstandorte; Name und Anschrift des Prüfleiters; Name und Anschrift des Örtlichen Versuchsleiters und die Bezeichnung der Phasen der Prüfung, die vom Prüfleiter unter seine Verantwortlichkeit gestellt wurden. Termine a)Das Datum der Genehmigung des Prüfplans durch die Unterschrift des Prüfleiters.b)Voraussichtliche Termine für Beginn und Ende der experimentellen Phase der Prüfung. Das Datum der Genehmigung des Prüfplans durch die Unterschrift des Prüfleiters. Voraussichtliche Termine für Beginn und Ende der experimentellen Phase der Prüfung. Prüfmethoden Bezugnahme auf die anzuwendenden OECD-Prüfrichtlinien oder sonstige anzuwendende Prüfrichtlinien oder -methoden. Einzelangaben, soweit für die Prüfung relevant a)Begründung für die Wahl des Prüfsystems;b)Charakterisierung des Prüfsystems, wie Tierart, Stamm, Unterstamm, Herkunft, Anzahl, Körpergewichtsbereich, Geschlecht, Alter und sonstige sachdienliche Angaben;c)Applikationsmethode und Begründung für deren Wahl;d)Dosierungen und Konzentrationen, Häufigkeit und Dauer der Applikation;e)Ausführliche Angaben über die experimentelle Gesamtplanung, einschließlich der chronologischen Beschreibung des Prüfablaufs, aller Methoden, Materialien und Bedingungen, sowie Art und Häufigkeit der vorzunehmenden Analysen, Messungen, Beobachtungen und Untersuchungen und die gegebenenfalls anzuwendenden statistischen Verfahren. Begründung für die Wahl des Prüfsystems; Charakterisierung des Prüfsystems, wie Tierart, Stamm, Unterstamm, Herkunft, Anzahl, Körpergewichtsbereich, Geschlecht, Alter und sonstige sachdienliche Angaben; Applikationsmethode und Begründung für deren Wahl; Dosierungen und Konzentrationen, Häufigkeit und Dauer der Applikation; Ausführliche Angaben über die experimentelle Gesamtplanung, einschließlich der chronologischen Beschreibung des Prüfablaufs, aller Methoden, Materialien und Bedingungen, sowie Art und Häufigkeit der vorzunehmenden Analysen, Messungen, Beobachtungen und Untersuchungen und die gegebenenfalls anzuwendenden statistischen Verfahren. Aufzeichnungen Liste der aufzubewahrenden Aufzeichnungen.
+Eingang, Identifizierung, Kennzeichnung, Handhabung, Entnahme und Lagerung.
 
-8.3 Durchführung der Prüfung 1)Jede Prüfung muss eine unverwechselbare Bezeichnung erhalten. Alle diese Prüfung betreffenden Unterlagen und Materialien müssen diese Bezeichnung aufweisen. Proben aus der Prüfung sind so zu kennzeichnen, dass ihre Herkunft eindeutig nachvollziehbar ist. Eine derartige Kennzeichnung dient der Rückführbarkeit der Probe auf eine bestimmte Prüfung.2)Die Prüfung ist gemäß dem Prüfplan durchzuführen.3)Alle während der Prüfung erhobenen Daten sind durch die erhebende Person unmittelbar, unverzüglich, genau und leserlich aufzuzeichnen. Diese Aufzeichnungen sind datiert zu unterschreiben oder abzuzeichnen.4)Jede Änderung in den Rohdaten ist so vorzunehmen, dass die ursprüngliche Aufzeichnung ersichtlich bleibt; sie ist mit einer Begründung sowie mit Datum und Unterschrift oder Kürzel der die Änderung vornehmenden Person zu versehen.5)Daten, die als direkte Computereingabe entstehen, sind zur Zeit der Dateneingabe durch die dafür verantwortlichen Personen zu kennzeichnen. Computergestützte Systeme müssen so ausgelegt sein, dass jederzeit die Aufzeichnung eines vollständigen audit trails zur Verfügung steht, der sämtliche Datenänderungen anzeigt, ohne die Originaldaten unkenntlich zu machen. Alle Datenänderungen müssen mit der sie ändernden Person verknüpft werden können, z. B. durch die Verwendung von mit Datum und Uhrzeit versehenen (elektronischen) Unterschriften. Änderungen sind zu begründen. Jede Prüfung muss eine unverwechselbare Bezeichnung erhalten. Alle diese Prüfung betreffenden Unterlagen und Materialien müssen diese Bezeichnung aufweisen. Proben aus der Prüfung sind so zu kennzeichnen, dass ihre Herkunft eindeutig nachvollziehbar ist. Eine derartige Kennzeichnung dient der Rückführbarkeit der Probe auf eine bestimmte Prüfung. Die Prüfung ist gemäß dem Prüfplan durchzuführen. Alle während der Prüfung erhobenen Daten sind durch die erhebende Person unmittelbar, unverzüglich, genau und leserlich aufzuzeichnen. Diese Aufzeichnungen sind datiert zu unterschreiben oder abzuzeichnen. Jede Änderung in den Rohdaten ist so vorzunehmen, dass die ursprüngliche Aufzeichnung ersichtlich bleibt; sie ist mit einer Begründung sowie mit Datum und Unterschrift oder Kürzel der die Änderung vornehmenden Person zu versehen. Daten, die als direkte Computereingabe entstehen, sind zur Zeit der Dateneingabe durch die dafür verantwortlichen Personen zu kennzeichnen. Computergestützte Systeme müssen so ausgelegt sein, dass jederzeit die Aufzeichnung eines vollständigen audit trails zur Verfügung steht, der sämtliche Datenänderungen anzeigt, ohne die Originaldaten unkenntlich zu machen. Alle Datenänderungen müssen mit der sie ändernden Person verknüpft werden können, z. B. durch die Verwendung von mit Datum und Uhrzeit versehenen (elektronischen) Unterschriften. Änderungen sind zu begründen.
+2. Geräte, Materialien und Reagenzien
 
-9.1 Allgemeines 1)Für jede Prüfung muss ein Abschlussbericht erstellt werden. Bei Kurzzeitprüfungen kann ein Standard-Abschlussbericht mit prüfungsspezifischen Ergänzungen erstellt werden.2)Jeder Bericht eines an der Prüfung beteiligten Örtlichen Versuchsleiters oder beteiligten Spezialisten ist von diesem datiert zu unterschreiben.3)Der Abschlussbericht muss vom Prüfleiter datiert unterschrieben werden, um die Übernahme der Verantwortung für die Zuverlässigkeit der Daten zu dokumentieren. Des Weiteren ist anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt.4)Korrekturen und Ergänzungen eines Abschlussberichts sind in Form von Nachträgen vorzunehmen. In diesen Nachträgen sind die Gründe für die Korrekturen oder Ergänzungen deutlich darzulegen und vom Prüfleiter datiert zu unterzeichnen.5)Eine Reformatierung des Abschlussberichts zur Erfüllung von Zulassungsbestimmungen einer nationalen Bewertungsbehörde stellt keine Korrektur, Ergänzung oder Änderung des Abschlussberichts im obigen Sinne dar. Für jede Prüfung muss ein Abschlussbericht erstellt werden. Bei Kurzzeitprüfungen kann ein Standard-Abschlussbericht mit prüfungsspezifischen Ergänzungen erstellt werden. Jeder Bericht eines an der Prüfung beteiligten Örtlichen Versuchsleiters oder beteiligten Spezialisten ist von diesem datiert zu unterschreiben. Der Abschlussbericht muss vom Prüfleiter datiert unterschrieben werden, um die Übernahme der Verantwortung für die Zuverlässigkeit der Daten zu dokumentieren. Des Weiteren ist anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt. Korrekturen und Ergänzungen eines Abschlussberichts sind in Form von Nachträgen vorzunehmen. In diesen Nachträgen sind die Gründe für die Korrekturen oder Ergänzungen deutlich darzulegen und vom Prüfleiter datiert zu unterzeichnen. Eine Reformatierung des Abschlussberichts zur Erfüllung von Zulassungsbestimmungen einer nationalen Bewertungsbehörde stellt keine Korrektur, Ergänzung oder Änderung des Abschlussberichts im obigen Sinne dar.
+a) Geräte
 
-9.2 Inhalt des Abschlussberichts Der Abschlussbericht muss mindestens folgende Angaben enthalten: 1)Bezeichnung der Prüfung, der Prüf- und Referenzgegenstände a)beschreibender Titel;b)Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.);c)Bezeichnung des Referenzgegenstandes durch den Namen;d)Charakterisierung des Prüfgegenstandes einschließlich Reinheit, Stabilität und Homogenität.2)Angaben über den Auftraggeber und die Prüfeinrichtung a)Name und Anschrift des Auftraggebers;b)Name und Anschrift aller beteiligten Prüfeinrichtungen und Prüfstandorte;c)Name und Anschrift des Prüfleiters;d)Name und Anschrift des Örtlichen Versuchsleiters sowie die delegierten Phasen der Prüfung, soweit zutreffend;e)Name und Anschrift der Wissenschaftler, die Berichte zum Abschlussbericht beigetragen haben.3)TermineZeitpunkt für Beginn und Ende der experimentellen Phase der Prüfung.4)ErklärungQualitätssicherungserklärung, aus der Art und Zeitpunkt der Inspektionen, die inspizierten Phasen der Prüfung sowie die Zeitpunkte hervorgehen, an denen der Leitung und dem Prüfleiter sowie gegebenenfalls einem Örtlichen Versuchsleiter Inspektionsergebnisse berichtet wurden. Diese Erklärung dient auch als Bestätigung, dass der Abschlussbericht die Rohdaten widerspiegelt.5)Beschreibung von Materialien und Prüfmethoden a)Beschreibung der verwendeten Methoden und Materialien;b)Verweis auf OECD-Prüfrichtlinien oder sonstige Prüfrichtlinien/-methoden.6)Ergebnisse a)Zusammenfassung der Ergebnisse;b)alle im Prüfplan geforderten Informationen und Daten;c)Darlegung der Ergebnisse einschließlich der Berechnungen sowie der Bestimmungen der statistischen Signifikanz;d)Bewertung und Diskussion der Ergebnisse und gegebenenfalls Schlussfolgerungen.7)AufbewahrungAufbewahrungsorte des Prüfplans, der Rückstellmuster von Prüf- und Referenzgegenständen, Proben, Rohdaten und des Abschlussberichts. Bezeichnung der Prüfung, der Prüf- und Referenzgegenstände a)beschreibender Titel;b)Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.);c)Bezeichnung des Referenzgegenstandes durch den Namen;d)Charakterisierung des Prüfgegenstandes einschließlich Reinheit, Stabilität und Homogenität. beschreibender Titel; Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.); Bezeichnung des Referenzgegenstandes durch den Namen; Charakterisierung des Prüfgegenstandes einschließlich Reinheit, Stabilität und Homogenität. Angaben über den Auftraggeber und die Prüfeinrichtung a)Name und Anschrift des Auftraggebers;b)Name und Anschrift aller beteiligten Prüfeinrichtungen und Prüfstandorte;c)Name und Anschrift des Prüfleiters;d)Name und Anschrift des Örtlichen Versuchsleiters sowie die delegierten Phasen der Prüfung, soweit zutreffend;e)Name und Anschrift der Wissenschaftler, die Berichte zum Abschlussbericht beigetragen haben. Name und Anschrift des Auftraggebers; Name und Anschrift aller beteiligten Prüfeinrichtungen und Prüfstandorte; Name und Anschrift des Prüfleiters; Name und Anschrift des Örtlichen Versuchsleiters sowie die delegierten Phasen der Prüfung, soweit zutreffend; Name und Anschrift der Wissenschaftler, die Berichte zum Abschlussbericht beigetragen haben. Termine Zeitpunkt für Beginn und Ende der experimentellen Phase der Prüfung. Erklärung Qualitätssicherungserklärung, aus der Art und Zeitpunkt der Inspektionen, die inspizierten Phasen der Prüfung sowie die Zeitpunkte hervorgehen, an denen der Leitung und dem Prüfleiter sowie gegebenenfalls einem Örtlichen Versuchsleiter Inspektionsergebnisse berichtet wurden. Diese Erklärung dient auch als Bestätigung, dass der Abschlussbericht die Rohdaten widerspiegelt. Beschreibung von Materialien und Prüfmethoden a)Beschreibung der verwendeten Methoden und Materialien;b)Verweis auf OECD-Prüfrichtlinien oder sonstige Prüfrichtlinien/-methoden. Beschreibung der verwendeten Methoden und Materialien; Verweis auf OECD-Prüfrichtlinien oder sonstige Prüfrichtlinien/-methoden. Ergebnisse a)Zusammenfassung der Ergebnisse;b)alle im Prüfplan geforderten Informationen und Daten;c)Darlegung der Ergebnisse einschließlich der Berechnungen sowie der Bestimmungen der statistischen Signifikanz;d)Bewertung und Diskussion der Ergebnisse und gegebenenfalls Schlussfolgerungen. Zusammenfassung der Ergebnisse; alle im Prüfplan geforderten Informationen und Daten; Darlegung der Ergebnisse einschließlich der Berechnungen sowie der Bestimmungen der statistischen Signifikanz; Bewertung und Diskussion der Ergebnisse und gegebenenfalls Schlussfolgerungen. Aufbewahrung Aufbewahrungsorte des Prüfplans, der Rückstellmuster von Prüf- und Referenzgegenständen, Proben, Rohdaten und des Abschlussberichts.
+Bedienung, Wartung, Reinigung, Kalibrierung;
+
+b) Computergestützte Systeme
+
+Validierung, Betrieb, Wartung, Sicherheit, kontrollierte Systemänderung (change control) und Datensicherung (back-up);
+
+c) Materialien, Reagenzien und Lösungen
+
+Zubereitung und Kennzeichnung.
+
+3. Führen von Aufzeichnungen, Berichterstattung, Aufbewahrung und Wiederauffindung
+
+Kodieren der Prüfungen, Datenerhebung, Erstellen von Berichten, Indexierungssysteme, Umgang mit Daten einschließlich Verwendung von computergestützten Systemen.
+
+4. Prüfsysteme, soweit für die Prüfung relevant
+
+a) Vorbereitung von Räumen und Raumumweltbedingungen für Prüfsysteme;
+
+b) Verfahren für Eingang, Umsetzung, ordnungsgemäße Unterbringung, Charakterisierung, Identifizierung und Versorgung der Prüfsysteme;
+
+c) Vorbereitung, Beobachtung und Untersuchung der Prüfsysteme vor, während und am Ende der Prüfung;
+
+d) Handhabung von Tieren, die im Verlauf der Prüfung moribund oder tot aufgefunden werden;
+
+e) Sammlung, Kennzeichnung und Handhabung von Proben einschließlich Sektion und Histopathologie;
+
+f) Anlage und Standortwahl von Prüfsystemen auf Prüfflächen.
+
+5. Qualitätssicherungsverfahren
+
+Tätigkeit des Qualitätssicherungspersonals bei der organisatorischen und terminlichen Planung, Durchführung, Dokumentation und Berichterstattung von Inspektionen.
+
+8 Prüfungsablauf
+
+8.1 Prüfplan
+
+1) Vor Beginn jeder Prüfung muss ein schriftlicher Prüfplan vorliegen. Der Prüfplan muss vom Prüfleiter durch datierte Unterschrift genehmigt und vom Qualitätssicherungspersonal auf GLP-Konformität gemäß Abschnitt II Nummer 2.2 Buchstabe b überprüft werden.
+
+(2a) Prüfplanänderungen müssen begründet und durch datierte Unterschrift des Prüfleiters genehmigt werden und sind gemeinsam mit dem Prüfplan aufzubewahren.
+
+(2b) Prüfplanabweichungen müssen vom Prüfleiter und vom zuständigen Örtlichen Versuchsleiter umgehend beschrieben, erläutert, bestätigt und datiert sowie zusammen mit den Rohdaten aufbewahrt werden.
+
+(3) Bei Kurzzeitprüfungen kann ein Standard-Prüfplan mit prüfungsspezifischen Ergänzungen benutzt werden.
+
+8.2 Inhalt des Prüfplans
+
+Der Prüfplan muss mindestens folgende Angaben enthalten:
+
+1) Bezeichnung der Prüfung, der Prüf- und Referenzgegenstände
+
+a) beschreibender Titel;
+
+b) Erklärung über Art und Zweck der Prüfung;
+
+c) Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.);
+
+d) zu verwendender Referenzgegenstand.
+
+2) Angaben über den Auftraggeber und die Prüfeinrichtung
+
+a) Name und Anschrift des Auftraggebers;
+
+b) Name und Anschrift der Prüfeinrichtung sowie aller weiteren an der Prüfung beteiligten Prüfeinrichtungen und Prüfstandorte;
+
+c) Name und Anschrift des Prüfleiters;
+
+d) Name und Anschrift des Örtlichen Versuchsleiters und die Bezeichnung der Phasen der Prüfung, die vom Prüfleiter unter seine Verantwortlichkeit gestellt wurden.
+
+3) Termine
+
+a) Das Datum der Genehmigung des Prüfplans durch die Unterschrift des Prüfleiters.
+
+b) Voraussichtliche Termine für Beginn und Ende der experimentellen Phase der Prüfung.
+
+4) Prüfmethoden
+
+Bezugnahme auf die anzuwendenden OECD-Prüfrichtlinien oder sonstige anzuwendende Prüfrichtlinien oder -methoden.
+
+5) Einzelangaben, soweit für die Prüfung relevant
+
+a) Begründung für die Wahl des Prüfsystems;
+
+b) Charakterisierung des Prüfsystems, wie Tierart, Stamm, Unterstamm, Herkunft, Anzahl, Körpergewichtsbereich, Geschlecht, Alter und sonstige sachdienliche Angaben;
+
+c) Applikationsmethode und Begründung für deren Wahl;
+
+d) Dosierungen und Konzentrationen, Häufigkeit und Dauer der Applikation;
+
+e) Ausführliche Angaben über die experimentelle Gesamtplanung, einschließlich der chronologischen Beschreibung des Prüfablaufs, aller Methoden, Materialien und Bedingungen, sowie Art und Häufigkeit der vorzunehmenden Analysen, Messungen, Beobachtungen und Untersuchungen und die gegebenenfalls anzuwendenden statistischen Verfahren.
+
+6) Aufzeichnungen
+
+Liste der aufzubewahrenden Aufzeichnungen.
+
+8.3 Durchführung der Prüfung
+
+1) Jede Prüfung muss eine unverwechselbare Bezeichnung erhalten. Alle diese Prüfung betreffenden Unterlagen und Materialien müssen diese Bezeichnung aufweisen. Proben aus der Prüfung sind so zu kennzeichnen, dass ihre Herkunft eindeutig nachvollziehbar ist. Eine derartige Kennzeichnung dient der Rückführbarkeit der Probe auf eine bestimmte Prüfung.
+
+2) Die Prüfung ist gemäß dem Prüfplan durchzuführen.
+
+3) Alle während der Prüfung erhobenen Daten sind durch die erhebende Person unmittelbar, unverzüglich, genau und leserlich aufzuzeichnen. Diese Aufzeichnungen sind datiert zu unterschreiben oder abzuzeichnen.
+
+4) Jede Änderung in den Rohdaten ist so vorzunehmen, dass die ursprüngliche Aufzeichnung ersichtlich bleibt; sie ist mit einer Begründung sowie mit Datum und Unterschrift oder Kürzel der die Änderung vornehmenden Person zu versehen.
+
+5) Daten, die als direkte Computereingabe entstehen, sind zur Zeit der Dateneingabe durch die dafür verantwortlichen Personen zu kennzeichnen. Computergestützte Systeme müssen so ausgelegt sein, dass jederzeit die Aufzeichnung eines vollständigen audit trails zur Verfügung steht, der sämtliche Datenänderungen anzeigt, ohne die Originaldaten unkenntlich zu machen. Alle Datenänderungen müssen mit der sie ändernden Person verknüpft werden können, z. B. durch die Verwendung von mit Datum und Uhrzeit versehenen (elektronischen) Unterschriften. Änderungen sind zu begründen.
+
+9 Bericht über die Prüfergebnisse
+
+9.1 Allgemeines
+
+1) Für jede Prüfung muss ein Abschlussbericht erstellt werden. Bei Kurzzeitprüfungen kann ein Standard-Abschlussbericht mit prüfungsspezifischen Ergänzungen erstellt werden.
+
+2) Jeder Bericht eines an der Prüfung beteiligten Örtlichen Versuchsleiters oder beteiligten Spezialisten ist von diesem datiert zu unterschreiben.
+
+3) Der Abschlussbericht muss vom Prüfleiter datiert unterschrieben werden, um die Übernahme der Verantwortung für die Zuverlässigkeit der Daten zu dokumentieren. Des Weiteren ist anzugeben, inwieweit die Prüfung mit diesen Grundsätzen der Guten Laborpraxis übereinstimmt.
+
+4) Korrekturen und Ergänzungen eines Abschlussberichts sind in Form von Nachträgen vorzunehmen. In diesen Nachträgen sind die Gründe für die Korrekturen oder Ergänzungen deutlich darzulegen und vom Prüfleiter datiert zu unterzeichnen.
+
+5) Eine Reformatierung des Abschlussberichts zur Erfüllung von Zulassungsbestimmungen einer nationalen Bewertungsbehörde stellt keine Korrektur, Ergänzung oder Änderung des Abschlussberichts im obigen Sinne dar.
+
+9.2 Inhalt des Abschlussberichts
+
+Der Abschlussbericht muss mindestens folgende Angaben enthalten:
+
+1) Bezeichnung der Prüfung, der Prüf- und Referenzgegenstände
+
+a) beschreibender Titel;
+
+b) Bezeichnung des Prüfgegenstandes durch Code oder Name (IUPAC, CAS-Nummer, biologische Parameter usw.);
+
+c) Bezeichnung des Referenzgegenstandes durch den Namen;
+
+d) Charakterisierung des Prüfgegenstandes einschließlich Reinheit, Stabilität und Homogenität.
+
+2) Angaben über den Auftraggeber und die Prüfeinrichtung
+
+a) Name und Anschrift des Auftraggebers;
+
+b) Name und Anschrift aller beteiligten Prüfeinrichtungen und Prüfstandorte;
+
+c) Name und Anschrift des Prüfleiters;
+
+d) Name und Anschrift des Örtlichen Versuchsleiters sowie die delegierten Phasen der Prüfung, soweit zutreffend;
+
+e) Name und Anschrift der Wissenschaftler, die Berichte zum Abschlussbericht beigetragen haben.
+
+3) Termine
+
+Zeitpunkt für Beginn und Ende der experimentellen Phase der Prüfung.
+
+4) Erklärung
+
+Qualitätssicherungserklärung, aus der Art und Zeitpunkt der Inspektionen, die inspizierten Phasen der Prüfung sowie die Zeitpunkte hervorgehen, an denen der Leitung und dem Prüfleiter sowie gegebenenfalls einem Örtlichen Versuchsleiter Inspektionsergebnisse berichtet wurden. Diese Erklärung dient auch als Bestätigung, dass der Abschlussbericht die Rohdaten widerspiegelt.
+
+5) Beschreibung von Materialien und Prüfmethoden
+
+a) Beschreibung der verwendeten Methoden und Materialien;
+
+b) Verweis auf OECD-Prüfrichtlinien oder sonstige Prüfrichtlinien/-methoden.
+
+6) Ergebnisse
+
+a) Zusammenfassung der Ergebnisse;
+
+b) alle im Prüfplan geforderten Informationen und Daten;
+
+c) Darlegung der Ergebnisse einschließlich der Berechnungen sowie der Bestimmungen der statistischen Signifikanz;
+
+d) Bewertung und Diskussion der Ergebnisse und gegebenenfalls Schlussfolgerungen.
+
+7) Aufbewahrung
+
+Aufbewahrungsorte des Prüfplans, der Rückstellmuster von Prüf- und Referenzgegenständen, Proben, Rohdaten und des Abschlussberichts.
+
+10 Archivierung und Aufbewahrung von Aufzeichnungen und Materialien
 
 10.1 Zu den Archiven dürfen nur von der Leitung dazu befugte Personen Zutritt haben. Über Entnahme und Rückgabe sind Aufzeichnungen zu führen.
 
-10.2 Folgendes ist 15 Jahre in den Archiven aufzubewahren: a)Prüfplan, Rohdaten, Rückstellmuster von Prüf- und Referenzgegenständen, Proben und Abschlussbericht jeder Prüfung;b)Aufzeichnungen über alle nach dem Qualitätssicherungsprogramm vorgenommenen Inspektionen sowie das Verzeichnis mit Status aller Prüfungen (Master Schedule);c)Aufzeichnungen über die Aus-, Fort- und Weiterbildung sowie praktische Erfahrung des Personals, ferner die Aufgabenbeschreibungen;d)Aufzeichnungen und Berichte über die Wartung und Kalibrierung der Geräte;e)Validierungsunterlagen für computergestützte Systeme;f)chronologische Ablage aller Standardarbeitsanweisungen;g)Aufzeichnungen zur Kontrolle der Umweltbedingungen.Falls für bestimmte prüfungsrelevante Materialien kein Archivierungszeitraum in Satz 1 festgelegt wurde, ist deren Entsorgung zu dokumentieren. Falls Rückstellmuster von Prüf- und Referenzgegenständen vor Ablauf des festgelegten Archivierungszeitraums entsorgt werden, ist dies zu begründen und zu dokumentieren. Rückstellmuster von Prüf- und Referenzgegenständen sowie Proben müssen nur so lange aufbewahrt werden, wie deren Qualität eine Beurteilung zulässt. Prüfplan, Rohdaten, Rückstellmuster von Prüf- und Referenzgegenständen, Proben und Abschlussbericht jeder Prüfung; Aufzeichnungen über alle nach dem Qualitätssicherungsprogramm vorgenommenen Inspektionen sowie das Verzeichnis mit Status aller Prüfungen (Master Schedule); Aufzeichnungen über die Aus-, Fort- und Weiterbildung sowie praktische Erfahrung des Personals, ferner die Aufgabenbeschreibungen; Aufzeichnungen und Berichte über die Wartung und Kalibrierung der Geräte; Validierungsunterlagen für computergestützte Systeme; chronologische Ablage aller Standardarbeitsanweisungen; Aufzeichnungen zur Kontrolle der Umweltbedingungen.
+10.2 Folgendes ist 15 Jahre in den Archiven aufzubewahren:
+
+a) Prüfplan, Rohdaten, Rückstellmuster von Prüf- und Referenzgegenständen, Proben und Abschlussbericht jeder Prüfung;
+
+b) Aufzeichnungen über alle nach dem Qualitätssicherungsprogramm vorgenommenen Inspektionen sowie das Verzeichnis mit Status aller Prüfungen (Master Schedule);
+
+c) Aufzeichnungen über die Aus-, Fort- und Weiterbildung sowie praktische Erfahrung des Personals, ferner die Aufgabenbeschreibungen;
+
+d) Aufzeichnungen und Berichte über die Wartung und Kalibrierung der Geräte;
+
+e) Validierungsunterlagen für computergestützte Systeme;
+
+f) chronologische Ablage aller Standardarbeitsanweisungen;
+
+g) Aufzeichnungen zur Kontrolle der Umweltbedingungen.
+
+Falls für bestimmte prüfungsrelevante Materialien kein Archivierungszeitraum in Satz 1 festgelegt wurde, ist deren Entsorgung zu dokumentieren. Falls Rückstellmuster von Prüf- und Referenzgegenständen vor Ablauf des festgelegten Archivierungszeitraums entsorgt werden, ist dies zu begründen und zu dokumentieren. Rückstellmuster von Prüf- und Referenzgegenständen sowie Proben müssen nur so lange aufbewahrt werden, wie deren Qualität eine Beurteilung zulässt.
 
 10.3 Archiviertes Material ist zu indexieren, um ein ordnungsgemäßes Aufbewahren und Wiederauffinden zu erleichtern.
 
 10.4 Wenn eine Prüfeinrichtung oder ein Vertragsarchiv die Tätigkeit einstellt und keinen Rechtsnachfolger hat, ist das Archiv an die Archive der Auftraggeber der Prüfungen zu überführen.
 
-### Anhang 2 — (zu § 19b Abs. 1)
+### Anhang 2 — (zu § 19b Abs. 1) Landessiegel/Coloured Logo Gute Laborpraxis/Good Laboratory Practice GLP-Bescheinigung/Statement of GLP Compliance (gemäß/according to § 19b Abs. 1 Chemikaliengesetz)
+
+(Fundstelle: BGBl. I 2013, 3532; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Eine GLP-Inspektion zur Überwachung der Einhaltung der GLP-Grundsätze gemäß Chemikaliengesetz bzw. Richtlinie 2004/9/EG wurde durchgeführt in: |  | Assessment of conformity with GLP according to Chemikaliengesetz and Directive 2004/9/EC at: |
+| --- | --- | --- |
+
+□ Prüfeinrichtung/Test facility □ Prüfstandort/Test site
 
 (Unverwechselbare Bezeichnung und Adresse/Unequivocal name and address)
 
@@ -1220,6 +2150,14 @@ Datum der Inspektion/Date of Inspection
 
 (Tag.Monat.Jahr/day.month.year)
 
+| Die/Der genannte Prüfeinrichtung/Prüfstandort befindet sich im nationalen GLP-Überwachungsverfahren und wird regelmäßig auf Einhaltung der GLP-Grundsätze überwacht. |  | The above mentioned test facility/test site is included in the national GLP Compliance Programme and is inspected on a regular basis. |
+| --- | --- | --- |
+| Auf der Grundlage des Inspektionsberichtes wird hiermit bestätigt, dass in dieser Prüfeinrichtung/diesem Prüfstandort die oben genannten Prüfungen unter Einhaltung der GLP-Grundsätze durchgeführt werden können. |  | Based on the inspection report it can be confirmed, that this test facility/test site is able to conduct the aforementioned studies in compliance with the Principles of GLP. |
+
 Unterschrift, Datum/Signature, Date
+
+(Name und Funktion der verantwortlichen Person/ Name and function of responsible person)
+
+(Name und Adresse der GLP-Überwachungsbehörde/ Name and address of the GLP Monitoring Authority)
 
 Die Bescheinigung ist befristet bis zum … [Datum der Befristung]. Sofern vor Ablauf der Befristung der Bescheinigung ein neuer Antrag nach § 19b Absatz 1 Satz 1 ChemG gestellt wird, gilt die Bescheinigung bis zur Entscheidung über den Antrag fort.

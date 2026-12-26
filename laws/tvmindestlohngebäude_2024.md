@@ -1,24 +1,47 @@
-# Rechtsnormen des Tarifvertrags zur Regelung der Mindestlöhne für gewerbliche Arbeitnehmer
+# Rechtsnormen des Tarifvertrags zur Regelung der Mindestlöhne für gewerbliche Arbeitnehmer in der Gebäudereinigung im Gebiet der Bundesrepublik Deutschland (TV Mindestlohn) vom 15. November 2024
 
 **Abkürzung:** TVMindestlohnGebäude 2024
 **Ausfertigungsdatum:** 2025-01-23
-**Stand:** Die zugehörige V v. 23.1.2025 I Nr. 22 (GebäudeArbbV 10) tritt gem. § 2 dieser V am 1.1.2027 außer Kraft
+**Hinweis:** Die zugehörige V v. 23.1.2025 I Nr. 22 (GebäudeArbbV 10) tritt gem. § 2 dieser V am 1.1.2027 außer Kraft
 
 ---
 
 ### § 1 — Geltungsbereich
 
-1. Räumlicher Geltungsbereich Das Gebiet der Bundesrepublik Deutschland.
+1. Räumlicher Geltungsbereich
 
-2. Betrieblicher Geltungsbereich Betriebe, die unter den betrieblichen Geltungsbereich des Rahmentarifvertrages für die gewerblichen Beschäftigten in der Gebäudereinigung (RTV Gebäudereinigung) in der jeweils geltenden Fassung fallen.
+Das Gebiet der Bundesrepublik Deutschland.
 
-3. Persönlicher Geltungsbereich Gewerbliche Arbeitnehmer, die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben, einschließlich derjenigen, die gemäß § 8 des Vierten Buches Sozialgesetzbuch – Gemeinsame Vorschriften für die Sozialversicherung – (SGB IV) eine geringfügige Beschäftigung ausüben.
+2. Betrieblicher Geltungsbereich
+
+Betriebe, die unter den betrieblichen Geltungsbereich des Rahmentarifvertrages für die gewerblichen Beschäftigten in der Gebäudereinigung (RTV Gebäudereinigung) in der jeweils geltenden Fassung fallen.
+
+3. Persönlicher Geltungsbereich
+
+Gewerbliche Arbeitnehmer, die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben, einschließlich derjenigen, die gemäß § 8 des Vierten Buches Sozialgesetzbuch – Gemeinsame Vorschriften für die Sozialversicherung – (SGB IV) eine geringfügige Beschäftigung ausüben.
+
+Sämtliche Personenbezeichnungen gelten gleichermaßen für jedwedes Geschlecht.
+
+Ein Auszug aus dem Rahmentarifvertrag (RTV) ist im Anhang zu dieser Anlage abgedruckt.
 
 ### § 2 — Mindestlöhne
 
 Die Mindestlöhne betragen bundeseinheitlich
 
-1. Zu den Lohngruppen 1 und 6 gehören folgende Tätigkeiten: Lohngruppe 1 Innen- und Unterhaltsreinigungsarbeiten, insbesondere Reinigung, pflegende und schützende Behandlung von Innenbauteilen an Bauwerken aller Art und Verkehrsmitteln, wie z. B. Bussen, Bahnen, Flugzeugen und Schiffen (mit Ausnahme der Reinigung von Autos in Autowaschanlagen und Autohäusern), Gebäudeeinrichtungen, haustechnischen Anlagen, technischen Geräten sowie von Ausstattungen in Räumen, wie z. B. Möbel, Mobiliar und Bodenbelägen aller Art, maschinellen Einrichtungen sowie Beseitigung von Produktionsrückständen; Reinigung von Verkehrs- und Freiflächen einschließlich der Durchführung des Winterdienstes; Innenglasreinigung – soweit diese nicht in typischer Weise mit Glasreinigungstechnik ausgeführt wird – wie z. B. bei Glasreinigung von Mobiliar, Vitrinen und Glastüren (Beseitigung von Griffspuren). Lohngruppe 6 Glas- und Fassadenreinigungsarbeiten, insbesondere Reinigung, pflegende und schützende Behandlung von Glasflächen (mit Ausnahme der Innenraumglasflächen gemäß Lohngruppe 1) und Außenbauteilen an Bauwerken aller Art und Verkehrsmitteln, wie z. B. Bussen, Bahnen, Flugzeugen und Schiffen (mit Ausnahme der Reinigung von Autos in Autowaschanlagen und Autohäusern); Reinigung und Pflege von Verkehrsanlagen (z. B. Verkehrsampeln, Mautanlagen) und Verkehrseinrichtungen (z. B. Verkehrsschilder) sowie von Außenbeleuchtungsanlagen; Gebäudereiniger-Gesellen, die nach Inkrafttreten des Rahmentarifvertrages, gültig ab 1. November 2019 neu eingestellt werden.
+| Lohngruppen | ab 01.01.2025 | ab 01.01.2026 |
+| --- | --- | --- |
+| 1 | 14,25 € | 15,00 € |
+| 6 | 17,65 € | 18,40 € |
+
+1. Zu den Lohngruppen 1 und 6 gehören folgende Tätigkeiten:
+
+Lohngruppe 1
+
+Innen- und Unterhaltsreinigungsarbeiten, insbesondere Reinigung, pflegende und schützende Behandlung von Innenbauteilen an Bauwerken aller Art und Verkehrsmitteln, wie z. B. Bussen, Bahnen, Flugzeugen und Schiffen (mit Ausnahme der Reinigung von Autos in Autowaschanlagen und Autohäusern), Gebäudeeinrichtungen, haustechnischen Anlagen, technischen Geräten sowie von Ausstattungen in Räumen, wie z. B. Möbel, Mobiliar und Bodenbelägen aller Art, maschinellen Einrichtungen sowie Beseitigung von Produktionsrückständen; Reinigung von Verkehrs- und Freiflächen einschließlich der Durchführung des Winterdienstes; Innenglasreinigung – soweit diese nicht in typischer Weise mit Glasreinigungstechnik ausgeführt wird – wie z. B. bei Glasreinigung von Mobiliar, Vitrinen und Glastüren (Beseitigung von Griffspuren).
+
+Lohngruppe 6
+
+Glas- und Fassadenreinigungsarbeiten, insbesondere Reinigung, pflegende und schützende Behandlung von Glasflächen (mit Ausnahme der Innenraumglasflächen gemäß Lohngruppe 1) und Außenbauteilen an Bauwerken aller Art und Verkehrsmitteln, wie z. B. Bussen, Bahnen, Flugzeugen und Schiffen (mit Ausnahme der Reinigung von Autos in Autowaschanlagen und Autohäusern); Reinigung und Pflege von Verkehrsanlagen (z. B. Verkehrsampeln, Mautanlagen) und Verkehrseinrichtungen (z. B. Verkehrsschilder) sowie von Außenbeleuchtungsanlagen; Gebäudereiniger-Gesellen, die nach Inkrafttreten des Rahmentarifvertrages, gültig ab 1. November 2019 neu eingestellt werden.
 
 2. Der Anspruch auf den Mindestlohn der Lohngruppe 1 steht auch den Arbeitnehmern mindestens zu, die gemäß des Rahmentarifvertrages Gebäudereinigung in der jeweils gültigen Fassung aufgrund ihrer Tätigkeiten in die Lohngruppen 2, 3 oder 4, der Anspruch auf den Mindestlohn der Lohngruppe 6 auch denjenigen Arbeitnehmern, die gemäß Rahmentarifvertrag Gebäudereinigung in der jeweils gültigen Fassung aufgrund ihrer Tätigkeiten in die Lohngruppen 7 oder höher, einzugruppieren sind. Höhere Lohnansprüche aufgrund anderer Tarifverträge, betrieblicher oder einzelvertraglicher Vereinbarungen bleiben im Übrigen unberührt.
 
@@ -28,15 +51,27 @@ Die Mindestlöhne betragen bundeseinheitlich
 
 ### § 3 — Geringfügig Beschäftigte der Lohngruppe 1 – Monatslohn
 
-1. Bei geringfügig Beschäftigten (§ 8 Absatz 1 Nummer 1 SGB IV) der Lohngruppe 1 mit einer gleichbleibenden wöchentlichen Arbeitszeit kann unabhängig von der jeweiligen monatlichen Arbeitszeit ein verstetigter Monatslohn gezahlt werden. Der Monatslohn berechnet sich nach der Formel: Stundenlohn x Wochenarbeitszeit : 5 x 261 : 12.
+1. Bei geringfügig Beschäftigten (§ 8 Absatz 1 Nummer 1 SGB IV) der Lohngruppe 1 mit einer gleichbleibenden wöchentlichen Arbeitszeit kann unabhängig von der jeweiligen monatlichen Arbeitszeit ein verstetigter Monatslohn gezahlt werden.
+
+Der Monatslohn berechnet sich nach der Formel:
+
+Stundenlohn x Wochenarbeitszeit : 5 x 261 : 12.
 
 2. Zuschläge für Nacht-, Sonn- und Feiertagsarbeit, zusätzliches Urlaubsgeld, Erschwerniszuschläge sowie sonstige, von der geleisteten Arbeitszeit unabhängige tarifliche, arbeitsvertragliche oder in Betriebsvereinbarungen vereinbarte Ansprüche sind gesondert zu vergüten und in der Lohnabrechnung auszuweisen.
 
 3. In der monatlichen Lohnabrechnung ist die gleichbleibende wöchentliche Arbeitszeit gemäß Ziffer 1 gesondert auszuweisen. Ein Ausweis in der Lohnabrechnung ist auch in den Fällen vorzunehmen, in denen die individuelle Arbeitszeit nach Ziffer 1 ausnahmsweise überschritten wird.
 
-### Anhang — (zur Anlage)
+### Anhang — (zur Anlage) Auszug aus dem Rahmentarifvertrag für die gewerblichen Beschäftigten in der Gebäudereinigung vom 31. Oktober 2019 (RTV Gebäudereinigung), in der nach § 1 Absatz 1 der Verordnung maßgeblichen, am 1. Februar 2025 geltenden Fassung
+
+(Fundstelle: BGBl. 2025 I Nr. 22, S. 5 - 7)
+
+§ 1
+
+Geltungsbereich
 
 […]
+
+II. Betrieblich
 
 Alle Betriebe, die folgende, der Gebäudereinigung zuzurechnenden Tätigkeiten ausüben:
 
@@ -54,13 +89,23 @@ Alle Betriebe, die folgende, der Gebäudereinigung zuzurechnenden Tätigkeiten a
 
 7. Durchführung von Desinfektionsmaßnahmen sowie von Arbeiten der Raumhygiene.
 
+Die Betriebe fallen, soweit von ihnen oder in ihnen Gebäudereinigungsleistungen überwiegend erbracht werden, als Ganzes unter diesen Tarifvertrag. Betriebe im Sinne dieses Tarifvertrages sind auch selbständige Betriebsabteilungen. Als selbständige Betriebsabteilung gilt auch eine Gesamtheit von Arbeitnehmern eines nicht von den Ziffern 1 bis 7 erfassten Betriebes, die außerhalb ihres Betriebes die dort genannten Tätigkeiten ausführt.
+
 […]
+
+§ 4
+
+Arbeitszeitflexibilisierung
 
 1. Durch Betriebsvereinbarung oder, wenn kein Betriebsrat besteht, durch einzelvertragliche Vereinbarung kann für die gewerblich Beschäftigten, die in den Lohngruppen 6 bis 9 eingruppiert sind, vereinbart werden, dass für einen Zeitraum von zwölf zusammenhängenden Monaten (Ausgleichszeitraum) Mehrarbeit oder ausfallende Arbeitszeit durch Verkürzung oder Verlängerung der festgelegten Arbeitszeit an anderen Werktagen ausgeglichen wird. In der Vereinbarung ist zu bestimmen, in welcher Form und mit welcher Ankündigungsfrist die jeweilige werktägliche Arbeitszeit festgelegt wird.
 
 2. Der Arbeitgeber kann innerhalb von zwölf Kalendermonaten 150 Arbeitsstunden vorarbeiten und 30 Arbeitsstunden nacharbeiten lassen (Jahresarbeitszeitkonto).
 
-3. Den Beschäftigten ist bei Anwendung des Jahresarbeitszeitkontos unabhängig von der tatsächlichen monatlichen Arbeitszeit ein gleich bleibender Monatslohn zu zahlen. Dieser berechnet sich nach der Formel: Stundenlohn x Jahresarbeitszeit : 12. Der Monatslohn mindert sich um den Lohn für die Arbeitsstunden, die in Folge von Kurzarbeit, Zeiten ohne Entgeltfortzahlung sowie Zeiten unbezahlter Freistellung ausfallen.
+3. Den Beschäftigten ist bei Anwendung des Jahresarbeitszeitkontos unabhängig von der tatsächlichen monatlichen Arbeitszeit ein gleich bleibender Monatslohn zu zahlen.
+
+Dieser berechnet sich nach der Formel: Stundenlohn x Jahresarbeitszeit : 12.
+
+Der Monatslohn mindert sich um den Lohn für die Arbeitsstunden, die in Folge von Kurzarbeit, Zeiten ohne Entgeltfortzahlung sowie Zeiten unbezahlter Freistellung ausfallen.
 
 4. Für die Beschäftigten wird ein individuelles Ausgleichskonto eingerichtet. Auf diesem Ausgleichskonto ist die Differenz zwischen dem Lohn für die tatsächlich geleisteten Arbeitsstunden und dem nach Ziffer 3 errechneten Monatslohn für jeden Arbeitnehmer gutzuschreiben bzw. zu belasten.
 
@@ -73,6 +118,10 @@ Alle Betriebe, die folgende, der Gebäudereinigung zuzurechnenden Tätigkeiten a
 8. Besteht am Ende des Ausgleichszeitraumes eine Zeitschuld, so ist diese in den nächsten Ausgleichszeitraum zu übertragen und in diesem auszugleichen. Bei Ausscheiden von Beschäftigten sind etwaige Guthaben oder Schulden auszugleichen.
 
 9. Durch den Arbeitgeber ist auf seine Kosten durch geeignete Mittel sicherzustellen, dass das Guthaben jederzeit bestimmungsgemäß ausgezahlt werden kann und die steuerlichen und sozialversicherungsrechtlichen Pflichten erfüllt werden können. Bilanzielle Rückstellungen sowie zwischen Konzernunternehmen (§ 18 Aktiengesetz) begründete Einstandspflichten, wie z. B. Bürgschaften, Patronatserklärungen oder Schuldbeitritte, stellen keine geeigneten Sicherungsmittel dar. Auf Verlangen einer der Tarifvertragsparteien ist dieser gegenüber die Absicherung des Ausgleichskontos nachzuweisen. Erfolgt dieser Nachweis nicht, so ist das Guthaben an die Beschäftigten auszuzahlen; die Vereinbarung über die Arbeitszeitverteilung im Ausgleichszeitraum tritt zu diesem Zeitpunkt außer Kraft.
+
+§ 8
+
+Lohn und Eingruppierung
 
 […]
 
@@ -88,6 +137,8 @@ Alle Betriebe, die folgende, der Gebäudereinigung zuzurechnenden Tätigkeiten a
 
 3.1.4 Tätigkeiten einer höheren Lohngruppe sind im Übrigen entsprechend ihrem zeitlichem Anteil nach der höheren Lohngruppe zu entlohnen.
 
+Lohngruppen
+
 Lohngruppe 1
 
 Innen- und Unterhaltsreinigungsarbeiten, insbesondere Reinigung, pflegende und schützende Behandlung von Innenbauteilen an Bauwerken aller Art und Verkehrsmitteln wie z. B. Bussen, Bahnen, Flugzeugen und Schiffen (mit Ausnahme der Reinigung von Autos in Autowaschanlagen und Autohäusern), Gebäudeeinrichtungen, haustechnischen Anlagen, technischen Geräten sowie von Ausstattungen in Räumen wie z. B. Möbel, Mobiliar und Bodenbelägen aller Art, maschinellen Einrichtungen sowie Beseitigung von Produktionsrückständen; Reinigung von Verkehrs- und Freiflächen einschließlich der Durchführung des Winterdienstes; Innenglasreinigung - soweit diese nicht in typischer Weise mit Glasreinigungstechnik ausgeführt wird - wie z. B. bei Glasreinigung von Mobiliar, Vitrinen und Glastüren (Beseitigung von Griffspuren).
@@ -101,6 +152,8 @@ Lohngruppe 3
 Innen- und Unterhaltsreinigungsarbeiten, die eine zusätzliche, anerkannte Qualifizierung erfordern (Desinfektoren, Strahlenschutz-, Gift- und Umweltschutz-Beauftragte).
 
 Lohngruppe 4
+
+Bauschlussreinigungsarbeiten und Vorarbeitende in der Innen- und Unterhaltsreinigung.
 
 Lohngruppe 5
 
@@ -120,4 +173,10 @@ Gesellinnen und Gesellen mit Ausbildereignungsprüfung, denen die Verantwortung 
 
 Lohngruppe 9
 
+Fachvorarbeitende in der Glas- und Außenreinigung.
+
 […]
+
+Das sind Beschäftigte, die vom Arbeitgeber schriftlich zu Fachvor- bzw. Vorarbeitenden ernannt worden sind.
+
+Das sind Beschäftigte, die vom Arbeitgeber schriftlich zu Fachvor- bzw. Vorarbeitenden ernannt worden sind.

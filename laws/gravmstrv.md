@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Graveur-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Graveur-Handwerk
 
 **Abkürzung:** GravMstrV
 **Ausfertigungsdatum:** 2005-11-16
@@ -80,6 +78,8 @@ a) mit mindestens drei verschiedenen Flachgraviertechniken oder
 
 b) als Reliefgravierarbeit
 
+zu entwerfen, eine Werkstattzeichnung mit dazugehörenden Plänen sowie einen Arbeitsplan zu erstellen, die Arbeiten zu kalkulieren und durchzuführen sowie eine Dokumentation zu erstellen.
+
 (4) Die Entwurfs-, Planungs-, Kalkulations- und Dokumentationsunterlagen werden mit 40 vom Hundert und die durchgeführten Arbeiten mit 60 vom Hundert gewichtet.
 
 ### § 5 — Fachgespräch
@@ -89,6 +89,8 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 ### § 6 — Situationsaufgabe
 
 (1) Die Situationsaufgabe ist auftragsorientiert und vervollständigt den Qualifikationsnachweis für die Meisterprüfung im Graveur-Handwerk. Die Aufgabenstellung erfolgt durch den Meisterprüfungsausschuss.
+
+(2) Als Situationsaufgabe ist die nachstehende Arbeit auszuführen: Fehler oder Mängel an Graveurprodukten oder Störungen an Fertigungseinrichtungen unter Berücksichtigung von Qualität, Zeit, Materialeinsatz und Arbeitsorganisation feststellen, eingrenzen und beheben.
 
 (3) Die Gesamtbewertung der Situationsaufgabe wird aus dem arithmetischen Mittel der Einzelbewertungen nach Absatz 2 gebildet.
 
@@ -114,11 +116,59 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Technik und Gestaltung Der Prüfling soll nachweisen, dass er in der Lage ist, fertigungstechnische und gestalterische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Graveurbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis f aufgeführten Qualifikationen verknüpft werden:a)konzeptionelle und gestalterische Lösungen für Problemstellungen im Bereich der Graviertechnik erarbeiten, bewerten und korrigieren,b)Informationen für den Fertigungsprozess beurteilen, Werkstoffe, Werkzeuge und Maschinen den entsprechenden Fertigungstechniken zuordnen und auswählen,c)Lösungen für Probleme der Wärmebehandlung, insbesondere Härten von Werkstoffen, erarbeiten, bewerten und korrigieren,d)Verfahren zur Oberflächenbehandlung und -gestaltung beschreiben und bewerten sowie Fertigungs- und Gestaltungsprozessen zuordnen,e)die Bedeutung der Stilkunde, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Anfertigung und Instandhaltung von Gravierarbeiten darstellen,f)Freihandzeichnen, Schriftgestaltung und Modellherstellung beherrschen; konzeptionelle und gestalterische Lösungen für Problemstellungen im Bereich der Graviertechnik erarbeiten, bewerten und korrigieren, Informationen für den Fertigungsprozess beurteilen, Werkstoffe, Werkzeuge und Maschinen den entsprechenden Fertigungstechniken zuordnen und auswählen, Lösungen für Probleme der Wärmebehandlung, insbesondere Härten von Werkstoffen, erarbeiten, bewerten und korrigieren, Verfahren zur Oberflächenbehandlung und -gestaltung beschreiben und bewerten sowie Fertigungs- und Gestaltungsprozessen zuordnen, die Bedeutung der Stilkunde, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Anfertigung und Instandhaltung von Gravierarbeiten darstellen, Freihandzeichnen, Schriftgestaltung und Modellherstellung beherrschen;
+1. Technik und Gestaltung
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis g aufgeführten Qualifikationen verknüpft werden:a)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,b)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik sowie gestalterischer Aspekte, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,c)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Serviceleistungen beurteilen,d)technische Unterlagen, insbesondere Skizzen und Zeichnungen, erarbeiten sowie vorgegebene Skizzen und Zeichnungen bewerten und korrigieren,e)auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,f)Unteraufträge vergeben und kontrollieren,g)Daten erfassen und bewerten, Vor- und Nachkalkulation durchführen sowie Prüfergebnisse dokumentieren; Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik sowie gestalterischer Aspekte, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Serviceleistungen beurteilen, technische Unterlagen, insbesondere Skizzen und Zeichnungen, erarbeiten sowie vorgegebene Skizzen und Zeichnungen bewerten und korrigieren, auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Daten erfassen und bewerten, Vor- und Nachkalkulation durchführen sowie Prüfergebnisse dokumentieren;
+Der Prüfling soll nachweisen, dass er in der Lage ist, fertigungstechnische und gestalterische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Graveurbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis f aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,e)betriebliches Qualitätsmanagement planen und darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebliches Qualitätsmanagement planen und darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) konzeptionelle und gestalterische Lösungen für Problemstellungen im Bereich der Graviertechnik erarbeiten, bewerten und korrigieren,
+
+b) Informationen für den Fertigungsprozess beurteilen, Werkstoffe, Werkzeuge und Maschinen den entsprechenden Fertigungstechniken zuordnen und auswählen,
+
+c) Lösungen für Probleme der Wärmebehandlung, insbesondere Härten von Werkstoffen, erarbeiten, bewerten und korrigieren,
+
+d) Verfahren zur Oberflächenbehandlung und -gestaltung beschreiben und bewerten sowie Fertigungs- und Gestaltungsprozessen zuordnen,
+
+e) die Bedeutung der Stilkunde, der Heraldik und der Kunstgeschichte sowie der historischen und zeitgemäßen Formensprache für die Anfertigung und Instandhaltung von Gravierarbeiten darstellen,
+
+f) Freihandzeichnen, Schriftgestaltung und Modellherstellung beherrschen;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis g aufgeführten Qualifikationen verknüpft werden:
+
+a) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+b) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechnik sowie gestalterischer Aspekte, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+c) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Instandhaltung und bei Serviceleistungen beurteilen,
+
+d) technische Unterlagen, insbesondere Skizzen und Zeichnungen, erarbeiten sowie vorgegebene Skizzen und Zeichnungen bewerten und korrigieren,
+
+e) auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,
+
+f) Unteraufträge vergeben und kontrollieren,
+
+g) Daten erfassen und bewerten, Vor- und Nachkalkulation durchführen sowie Prüfergebnisse dokumentieren;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+e) betriebliches Qualitätsmanagement planen und darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** VZOG
 **Ausfertigungsdatum:** 1991-03-22
-**Stand:** Neugefasst durch Bek. v. 29.3.1994 I 709;
+**Stand:** zuletzt geändert Art. 3 G v. 3.7.2009 I 1688
+**Hinweis:** Neugefasst durch Bek. v. 29.3.1994 I 709;
 
 ---
 
@@ -14,7 +15,17 @@
 
 1. der Präsident der Treuhandanstalt oder eine von ihm zu ermächtigende Person in den Fällen, in denen der Treuhandanstalt Eigentum oder Verwaltung übertragen ist,
 
-2. der Oberfinanzpräsident oder eine von ihm zu ermächtigende Person in den übrigen Fällen, namentlich in den Fällen, in denen Vermögenswertea)als Verwaltungsvermögen, b)durch Gesetz gemäß § 1 Abs. 1 Satz 3 des Treuhandgesetzes Gemeinden, Städten oder Landkreisen, c)nach Artikel 22 Abs. 4 des Einigungsvertrages, nach § 1a Abs. 4 sowie nach dem Wohnungsgenossenschafts-Vermögensgesetz, d)nach Artikel 21 Abs. 1 Satz 2 und Artikel 22 Abs. 1 Satz 2 des Einigungsvertrages durch Verwendung für neue oder öffentliche Zwecke als Verwaltungsvermögen, durch Gesetz gemäß § 1 Abs. 1 Satz 3 des Treuhandgesetzes Gemeinden, Städten oder Landkreisen, nach Artikel 22 Abs. 4 des Einigungsvertrages, nach § 1a Abs. 4 sowie nach dem Wohnungsgenossenschafts-Vermögensgesetz, nach Artikel 21 Abs. 1 Satz 2 und Artikel 22 Abs. 1 Satz 2 des Einigungsvertrages durch Verwendung für neue oder öffentliche Zwecke
+2. der Oberfinanzpräsident oder eine von ihm zu ermächtigende Person in den übrigen Fällen, namentlich in den Fällen, in denen Vermögenswerte
+
+a) als Verwaltungsvermögen,
+
+b) durch Gesetz gemäß § 1 Abs. 1 Satz 3 des Treuhandgesetzes Gemeinden, Städten oder Landkreisen,
+
+c) nach Artikel 22 Abs. 4 des Einigungsvertrages, nach § 1a Abs. 4 sowie nach dem Wohnungsgenossenschafts-Vermögensgesetz,
+
+d) nach Artikel 21 Abs. 1 Satz 2 und Artikel 22 Abs. 1 Satz 2 des Einigungsvertrages durch Verwendung für neue oder öffentliche Zwecke
+
+übertragen sind. Sie unterliegen in dieser Eigenschaft nur den allgemeinen Weisungen des Bundesministeriums der Finanzen. Im Falle eines Rechtsstreits über eine Entscheidung der Zuordnungsbehörde richtet sich die Klage gegen den Bund; § 78 Abs. 1 Nr. 1 Halbsatz 2 der Verwaltungsgerichtsordnung bleibt unberührt. Zu Klagen gegen den Bescheid ist auch der Bund befugt. Ist in Gebieten des ehemals komplexen Wohnungsbaus oder Siedlungsbaus auf der Grundlage eines Aufteilungsplans im Sinne des § 2 Abs. 2 Satz 2 und 3 oder eines Zuordnungsplans im Sinne des § 2 Abs. 2a bis 2c mit der Beteiligung der in § 2 Abs. 1 Satz 1 bezeichneten Berechtigten begonnen oder dem Präsidenten der Treuhandanstalt durch den Antragsteller der Beginn der Arbeiten an einem Aufteilungs- oder Zuordnungsplan, der dem Oberfinanzpräsidenten vorgelegt werden soll, angezeigt worden, ist der Oberfinanzpräsident oder eine von ihm ermächtigte Person im Sinne des Satzes 1 zuständig.
 
 (2) Für die Feststellung, welches Vermögen im Sinne des Artikels 22 Abs. 1 Satz 1 des Einigungsvertrages Finanzvermögen in der Treuhandverwaltung des Bundes ist, gilt Absatz 1 Nr. 2 entsprechend. Hat der Bundesminister der Finanzen nach Artikel 22 Abs. 2 des Einigungsvertrages die Verwaltung von Finanzvermögen der Treuhandanstalt übertragen, gilt Absatz 1 Nr. 1 entsprechend.
 
@@ -62,6 +73,8 @@
 
 4. nach Artikel 22 Abs. 4 des Einigungsvertrages oder § 1a Abs. 4 dieses Gesetzes der Kommune zu übertragen gewesen wären,
 
+ist der Vermögenswert dem aus diesen Vorschriften Berechtigten auf Antrag zuzuordnen, wenn die Voraussetzungen der Absätze 2 und 3 vorliegen und der Antrag bis zum Ablauf des 30. Juni 1995 gestellt worden ist. Die Zuordnung erfolgt nach Anhörung des Erwerbers der Anteile durch Zuordnungsbescheid nach den Vorschriften dieses Gesetzes; ergangene Zuordnungsbescheide sind entsprechend zu ändern oder aufzuheben.
+
 (2) Eine Zuordnung nach Absatz 1 ist vorzunehmen, wenn im Vertrag über die Privatisierung des Unternehmens ein Vorbehalt aufgenommen wurde, dass der beanspruchte Gegenstand der Restitution, der Kommunalisierung oder der Übertragung an eine Wohnungsgenossenschaft unterliegen soll. Als Vorbehalt ist jede Vertragsklausel anzusehen, die einen Vorbehalt der Rückgabe oder in ähnlicher Form Vorbehalte enthält. Ein Vorbehalt kann sich auch aus den Umständen des Vertragsschlusses ergeben. Die Vorschriften über den Ausschluss der Kommunalisierung nach § 10 Abs. 1 Satz 1 dieses Gesetzes, der Restitution nach § 11 Abs. 1 Satz 2 dieses Gesetzes oder der Zuordnung auf eine Wohnungsgenossenschaft nach § 1 Abs. 5 und 6 des Wohnungsgenossenschafts-Vermögensgesetzes sind in diesem Fall nicht anwendbar.
 
 (3) Fehlt ein vertraglicher Vorbehalt im Sinne des Absatzes 2, ist eine Zuordnung nach Absatz 1 vorzunehmen, wenn
@@ -91,6 +104,8 @@
 3. die jetzigen Eigentümer der neu gebildeten Grundstücke,
 
 4. die zu löschenden, die auf neue Grundstücke zu übertragenden und die neu einzutragenden Rechte.
+
+Auf Antrag des Berechtigten sind aus den ihm zukommenden Flächen in dem Zuordnungsplan nach seinen Angaben Einzelgrundstücke zu bilden, die ihm dann als Einzelgrundstücke zuzuordnen sind. Der Zuordnungsplan muß nach Form und Inhalt zur Übernahme in das Liegenschaftskataster geeignet sein oder den Erfordernissen des § 8 Abs. 2 des Bodensonderungsgesetzes entsprechen; § 5 Abs. 5 des Bodensonderungsgesetzes gilt sinngemäß. § 18 Abs. 3 und § 20 des Bodensonderungsgesetzes gelten mit der Maßgabe, daß im Falle der ergänzenden Bodenneuordnung allein die Sonderungsbehörde für die Fortschreibung zuständig ist, entsprechend. In einem Zuordnungsbescheid mit Zuordnungsplan in Gebieten des komplexen Wohnungsbaus oder Siedlungsbaus können dingliche Rechte an Grundstücken im Plangebiet und Rechte an einem ein solches Grundstück belastenden Recht aufgehoben, geändert oder neu begründet werden, soweit dies zur Durchführung oder Absicherung der Zuordnung erforderlich ist.
 
 (2c) Ist über eine Zuordnung nach Absatz 2 Satz 3 durch Aufteilungsplan entschieden worden, so erläßt die zuständige Stelle auf Antrag eines Begünstigten einen Bestätigungsbescheid mit einem der Vermögenszuordnung nach dem Aufteilungsplan entsprechenden Zuordnungsplan nach den Absätzen 2a und 2b.
 
@@ -148,8 +163,7 @@
 
 (6) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung die Zuständigkeiten des Präsidenten der Treuhandanstalt und die Zuständigkeiten eines Oberfinanzpräsidenten ganz oder teilweise auf eine andere Behörde des Bundes zu übertragen.
 
-## Abschnitt 2: Verfügungsbefugnis, Förderung von
-Investitionen und kommunalen Vorhaben
+## Abschnitt 2: Verfügungsbefugnis, Förderung von Investitionen und kommunalen Vorhaben
 
 ### § 8 — Verfügungsbefugnis
 
@@ -163,6 +177,8 @@ c) die Treuhandanstalt, wenn als Rechtsträger eine landwirtschaftliche Produkti
 
 d) der Bund in allen übrigen Fällen.
 
+Der Bund wird durch die Bundesanstalt für Immobilienaufgaben vertreten. Das Bundesministerium der Finanzen kann durch Bescheid für einzelne Grundstücke oder durch Allgemeinverfügung für eine Vielzahl von Grundstücken eine andere Behörde des Bundes oder die Treuhandanstalt als Vertreter des Bundes bestimmen. Der Bund überträgt nach Maßgabe der Artikel 21 und 22 des Einigungsvertrages seine Verfügungsbefugnis auf das Land oder die Kommune, in dessen oder deren Gebiet das Grundstück ganz oder überwiegend belegen ist.
+
 (1a) Verfügungen nach Absatz 1 unterliegen nicht den Vorschriften in bezug auf Verfügungen über eigenes Vermögen der verfügungsbefugten Stelle. Im Rahmen der Verfügungsbefugnis dürfen Verpflichtungen vorbehaltlich der Bestimmungen des Bürgerlichen Gesetzbuchs über die Vertretung nur im eigenen Namen eingegangen werden. Wird im Rahmen der Verfügungsbefugnis Besitz an einem Grundstück oder Gebäude vertraglich überlassen, so gilt § 566 des Bürgerlichen Gesetzbuchs entsprechend.
 
 (2) Die Verfügungsbefugnis des Eigentümers oder treuhänderischen Verwalters des betroffenen Grundstücks oder Gebäudes sowie die Rechte Dritter bleiben unberührt. Auf Grund der Verfügungsermächtigung nach Absatz 1 vorgenommene Rechtsgeschäfte gelten als Verfügungen eines Berechtigten.
@@ -172,6 +188,8 @@ d) der Bund in allen übrigen Fällen.
 a) in Ansehung des Grundstücks oder Gebäudes ein Bescheid nach § 2, 4 oder 7 unanfechtbar geworden und
 
 b) eine öffentliche oder öffentlich beglaubigte Urkunde hierüber dem Grundbuchamt vorgelegt worden ist; der Bescheid oder die Urkunde ist unbeschadet einer noch vorzunehmenden Vermessung zu den Grundakten zu nehmen.
+
+§ 878 des Bürgerlichen Gesetzbuchs ist entsprechend anzuwenden. Der Verfügungsbefugte gilt in den Fällen des Satzes 1 weiterhin als befugt, eine Verfügung vorzunehmen, zu deren Vornahme er sich wirksam verpflichtet hat, wenn vor dem in Satz 1 genannten Zeitpunkt die Eintragung einer Vormerkung zur Sicherung dieses Anspruchs bei dem Grundbuchamt beantragt worden ist.
 
 (4) Die auf Grund von Verfügungen nach Absatz 1 Satz 1 veräußerten Grundstücke oder Gebäude sowie das Entgelt sind dem Innenministerium des betreffenden Landes mitzuteilen und von diesem in einer Liste zu erfassen. Die nach Absatz 1 verfügende Stelle ist verpflichtet, zeitgleich zu der Verfügung einen Zuordnungsantrag nach § 1 Abs. 6 zu stellen und den Erlös, mindestens aber den Wert des Vermögensgegenstandes dem aus einem unanfechtbaren Bescheid über die Zuordnung nach den §§ 1 und 2 hervorgehenden Berechtigten auszukehren.
 
@@ -187,8 +205,7 @@ b) eine öffentliche oder öffentlich beglaubigte Urkunde hierüber dem Grundbuc
 
 (2) Wurden Vermögenswerte nach Absatz 1 auf Dritte übertragen, ist der Kommune der Erlös auszukehren. Weitergehende Ansprüche bestehen nicht.
 
-## Abschnitt 3: Inhalt und Umfang des Restitutionsanspruchs der
-öffentlichen Körperschaften
+## Abschnitt 3: Inhalt und Umfang des Restitutionsanspruchs der öffentlichen Körperschaften
 
 ### § 11 — Umfang der Rückübertragung von Vermögenswerten
 
@@ -214,7 +231,17 @@ b) eine öffentliche oder öffentlich beglaubigte Urkunde hierüber dem Grundbuc
 
 (1) Soweit ein Vermögensgegenstand der Restitution unterliegt oder unterliegen kann, die nicht nach § 11 Abs. 1 Nr. 1 bis 3 und 5 ausgeschlossen ist, ist eine Verfügung, eine Bebauung oder eine längerfristige Vermietung oder Verpachtung zulässig, wenn sie zur Durchführung einer erlaubten Maßnahme dient. Erlaubt sind Maßnahmen, wenn sie
 
-1. einem der nachfolgenden Zwecke dienen:a)Sicherung oder Schaffung von Arbeitsplätzen, b)Wiederherstellung oder Schaffung von Wohnraum, c)erforderliche oder von Maßnahmen nach Buchstabe a oder b veranlaßte Infrastrukturmaßnahmen, d)Sanierung eines Unternehmens oder e)Umsetzung eines festgestellten öffentlichen Planungsvorhabens und Sicherung oder Schaffung von Arbeitsplätzen, Wiederherstellung oder Schaffung von Wohnraum, erforderliche oder von Maßnahmen nach Buchstabe a oder b veranlaßte Infrastrukturmaßnahmen, Sanierung eines Unternehmens oder Umsetzung eines festgestellten öffentlichen Planungsvorhabens und
+1. einem der nachfolgenden Zwecke dienen:
+
+a) Sicherung oder Schaffung von Arbeitsplätzen,
+
+b) Wiederherstellung oder Schaffung von Wohnraum,
+
+c) erforderliche oder von Maßnahmen nach Buchstabe a oder b veranlaßte Infrastrukturmaßnahmen,
+
+d) Sanierung eines Unternehmens oder
+
+e) Umsetzung eines festgestellten öffentlichen Planungsvorhabens und
 
 2. die Inanspruchnahme des Vermögenswertes hierfür erforderlich ist.
 

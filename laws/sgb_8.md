@@ -2,11 +2,278 @@
 
 **Abkürzung:** SGB 8
 **Ausfertigungsdatum:** 1990-06-26
-**Stand:** Neugefasst durch Bek. v. 11.9.2012 I 2022;
+**Stand:** zuletzt geändert durch Art. 9 G v. 23.4.2026 I Nr. 111
+**Hinweis:** Neugefasst durch Bek. v. 11.9.2012 I 2022;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Kapitel |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Recht auf Erziehung, Elternverantwortung, Jugendhilfe |
+| § 2 | Aufgaben der Jugendhilfe |
+| § 3 | Freie und öffentliche Jugendhilfe |
+| § 4 | Zusammenarbeit der öffentlichen Jugendhilfe mit der freien Jugendhilfe |
+| § 4a | Selbstorganisierte Zusammenschlüsse zur Selbstvertretung |
+| § 5 | Wunsch- und Wahlrecht |
+| § 6 | Geltungsbereich |
+| § 7 | Begriffsbestimmungen |
+| § 8 | Beteiligung von Kindern und Jugendlichen |
+| § 8a | Schutzauftrag bei Kindeswohlgefährdung |
+| § 8b | Fachliche Beratung und Begleitung zum Schutz von Kindern und Jugendlichen |
+| § 9 | Grundrichtung der Erziehung, Gleichberechtigung von jungen Menschen |
+| § 9a | Ombudsstellen |
+| § 9b | Aufarbeitung |
+| § 10 | Verhältnis zu anderen Leistungen und Verpflichtungen |
+| § 10a | Beratung |
+| § 10b | Verfahrenslotse |
+| Zweites Kapitel |  |
+| Leistungen der Jugendhilfe |  |
+| Erster Abschnitt |  |
+| Jugendarbeit, Jugendsozialarbeit, |  |
+| erzieherischer Kinder- und Jugendschutz |  |
+| § 11 | Jugendarbeit |
+| § 12 | Förderung der Jugendverbände |
+| § 13 | Jugendsozialarbeit |
+| § 13a | Schulsozialarbeit |
+| § 14 | Erzieherischer Kinder- und Jugendschutz |
+| § 15 | Landesrechtsvorbehalt |
+| Zweiter Abschnitt |  |
+| Förderung der Erziehung in der Familie |  |
+| § 16 | Allgemeine Förderung der Erziehung in der Familie |
+| § 17 | Beratung in Fragen der Partnerschaft, Trennung und Scheidung |
+| § 18 | Beratung und Unterstützung bei der Ausübung der Personensorge und des Umgangsrechts |
+| § 19 | Gemeinsame Wohnformen für Mütter/Väter und Kinder |
+| § 20 | Betreuung und Versorgung des Kindes in Notsituationen |
+| § 21 | Unterstützung bei notwendiger Unterbringung zur Erfüllung der Schulpflicht |
+| Dritter Abschnitt |  |
+| Förderung von Kindern |  |
+| in Tageseinrichtungen und in Kindertagespflege |  |
+| § 22 | Grundsätze der Förderung |
+| § 22a | Förderung in Tageseinrichtungen |
+| § 23 | Förderung in Kindertagespflege |
+| § 24 | Anspruch auf Förderung in Tageseinrichtungen und in Kindertagespflege |
+| § 24a | Bericht zum Ausbaustand der ganztägigen Bildungs- und Betreuungsangebote für Grundschulkinder |
+| § 25 | Unterstützung selbst organisierter Förderung von Kindern |
+| § 26 | Landesrechtsvorbehalt |
+| Vierter Abschnitt |  |
+| Hilfe zur Erziehung, |  |
+| Eingliederungshilfe für seelisch behinderte Kinder |  |
+| und Jugendliche, |  |
+| Hilfe für junge Volljährige |  |
+| Erster Unterabschnitt |  |
+| Hilfe zur Erziehung |  |
+| § 27 | Hilfe zur Erziehung |
+| § 28 | Erziehungsberatung |
+| § 29 | Soziale Gruppenarbeit |
+| § 30 | Erziehungsbeistand, Betreuungshelfer |
+| § 31 | Sozialpädagogische Familienhilfe |
+| § 32 | Erziehung in einer Tagesgruppe |
+| § 33 | Vollzeitpflege |
+| § 34 | Heimerziehung, sonstige betreute Wohnform |
+| § 35 | Intensive sozialpädagogische Einzelbetreuung |
+| Zweiter Unterabschnitt |  |
+| Eingliederungshilfe für seelisch behinderte Kinder |  |
+| und Jugendliche |  |
+| § 35a | Eingliederungshilfe für Kinder und Jugendliche mit seelischer Behinderung oder drohender seelischer Behinderung |
+| Dritter Unterabschnitt |  |
+| Gemeinsame Vorschriften für die Hilfe |  |
+| zur Erziehung und die Eingliederungshilfe |  |
+| für seelisch behinderte Kinder und Jugendliche |  |
+| § 36 | Mitwirkung, Hilfeplan |
+| § 36a | Steuerungsverantwortung, Selbstbeschaffung |
+| § 36b | Zusammenarbeit beim Zuständigkeitsübergang |
+| § 37 | Beratung und Unterstützung der Eltern, Zusammenarbeit bei Hilfen außerhalb der eigenen Familie |
+| § 37a | Beratung und Unterstützung der Pflegeperson |
+| § 37b | Sicherung der Rechte von Kindern und Jugendlichen in Familienpflege |
+| § 37c | Ergänzende Bestimmungen zur Hilfeplanung bei Hilfen außerhalb der eigenen Familie |
+| § 38 | Zulässigkeit von Auslandsmaßnahmen |
+| § 39 | Leistungen zum Unterhalt des Kindes oder des Jugendlichen |
+| § 40 | Krankenhilfe |
+| Vierter Unterabschnitt |  |
+| Hilfe für junge Volljährige |  |
+| § 41 | Hilfe für junge Volljährige |
+| § 41a | Nachbetreuung |
+| Drittes Kapitel |  |
+| Andere Aufgaben der Jugendhilfe |  |
+| Erster Abschnitt |  |
+| Vorläufige Maßnahmen |  |
+| zum Schutz von Kindern und Jugendlichen |  |
+| § 42 | Inobhutnahme von Kindern und Jugendlichen |
+| § 42a | Vorläufige Inobhutnahme von ausländischen Kindern und Jugendlichen nach unbegleiteter Einreise |
+| § 42b | Verfahren zur Verteilung unbegleiteter ausländischer Kinder und Jugendlicher |
+| § 42c | Aufnahmequote |
+| § 42d | Übergangsregelung |
+| § 42e | Berichtspflicht |
+| § 42f | Behördliches Verfahren zur Altersfeststellung |
+| Zweiter Abschnitt |  |
+| Schutz von Kindern und Jugendlichen |  |
+| in Familienpflege und in Einrichtungen |  |
+| § 43 | Erlaubnis zur Kindertagespflege |
+| § 44 | Erlaubnis zur Vollzeitpflege |
+| § 45 | Erlaubnis für den Betrieb einer Einrichtung |
+| § 45a | Einrichtung |
+| § 46 | Prüfung vor Ort und nach Aktenlage |
+| § 47 | Melde- und Dokumentationspflichten, Aufbewahrung von Unterlagen |
+| § 48 | Tätigkeitsuntersagung |
+| § 48a | Sonstige betreute Wohnform |
+| § 49 | Landesrechtsvorbehalt |
+| Dritter Abschnitt |  |
+| Mitwirkung in gerichtlichen Verfahren |  |
+| § 50 | Mitwirkung in Verfahren vor den Familiengerichten |
+| § 51 | Beratung und Belehrung in Verfahren zur Annahme als Kind |
+| § 52 | Mitwirkung in Verfahren nach dem Jugendgerichtsgesetz |
+| Vierter Abschnitt |  |
+| Beistandschaft, Pflegschaft und Vormundschaft |  |
+| für Kinder und Jugendliche, Auskunft über |  |
+| Nichtabgabe von Sorgeerklärungen |  |
+| § 52a | Beratung und Unterstützung bei Vaterschaftsfeststellung und Geltendmachung von Unterhaltsansprüchen |
+| § 53 | Mitwirkung bei der Auswahl von Vormündern und Pflegern durch das Familiengericht |
+| § 53a | Beratung und Unterstützung von Vormündern und Pflegern |
+| § 54 | Anerkennung als Vormundschaftsverein |
+| § 55 | Beistandschaft, Pflegschaft und Vormundschaft des Jugendamts |
+| § 56 | Führung der Beistandschaft, der Pflegschaft und der Vormundschaft durch das Jugendamt |
+| § 57 | Mitteilungspflichten des Jugendamts |
+| § 58 | Auskunft über Alleinsorge aus dem Sorgeregister |
+| Fünfter Abschnitt |  |
+| Beurkundung, vollstreckbare Urkunden |  |
+| § 59 | Beurkundung |
+| § 60 | Vollstreckbare Urkunden |
+| Viertes Kapitel |  |
+| Schutz von Sozialdaten |  |
+| § 61 | Anwendungsbereich |
+| § 62 | Datenerhebung |
+| § 63 | Datenspeicherung |
+| § 64 | Datenübermittlung und -nutzung |
+| § 65 | Besonderer Vertrauensschutz in der persönlichen und erzieherischen Hilfe |
+| § 66 | Auskünfte aus dem Ausländerzentralregister |
+| § 67 | (weggefallen) |
+| § 68 | Sozialdaten im Bereich der Beistandschaft, Amtspflegschaft und der Amtsvormundschaft |
+| Fünftes Kapitel |  |
+| Träger der Jugendhilfe, |  |
+| Zusammenarbeit, Gesamtverantwortung |  |
+| Erster Abschnitt |  |
+| Träger der öffentlichen Jugendhilfe |  |
+| § 69 | Träger der öffentlichen Jugendhilfe, Jugendämter, Landesjugendämter |
+| § 70 | Organisation des Jugendamts und des Landesjugendamts |
+| § 71 | Jugendhilfeausschuss, Landesjugendhilfeausschuss |
+| § 72 | Mitarbeiter, Fortbildung |
+| § 72a | Tätigkeitsausschluss einschlägig vorbestrafter Personen |
+| Zweiter Abschnitt |  |
+| Zusammenarbeit mit der freien Jugendhilfe, |  |
+| ehrenamtliche Tätigkeit |  |
+| § 73 | Ehrenamtliche Tätigkeit |
+| § 74 | Förderung der freien Jugendhilfe |
+| § 74a | Finanzierung von Tageseinrichtungen für Kinder |
+| § 75 | Anerkennung als Träger der freien Jugendhilfe |
+| § 76 | Beteiligung anerkannter Träger der freien Jugendhilfe an der Wahrnehmung anderer Aufgaben |
+| § 77 | Vereinbarungen über Kostenübernahme und Qualitätsentwicklung bei ambulanten Leistungen |
+| § 78 | Arbeitsgemeinschaften |
+| Dritter Abschnitt |  |
+| Vereinbarungen über Leistungsangebote, |  |
+| Entgelte und Qualitätsentwicklung |  |
+| § 78a | Anwendungsbereich |
+| § 78b | Voraussetzungen für die Übernahme des Leistungsentgelts |
+| § 78c | Inhalt der Leistungs- und Entgeltvereinbarungen |
+| § 78d | Vereinbarungszeitraum |
+| § 78e | Örtliche Zuständigkeit für den Abschluss von Vereinbarungen |
+| § 78f | Rahmenverträge |
+| § 78g | Schiedsstelle |
+| Vierter Abschnitt |  |
+| Gesamtverantwortung, |  |
+| Jugendhilfeplanung |  |
+| § 79 | Gesamtverantwortung, Grundausstattung |
+| § 79a | Qualitätsentwicklung in der Kinder- und Jugendhilfe |
+| § 80 | Jugendhilfeplanung |
+| § 81 | Strukturelle Zusammenarbeit mit anderen Stellen und öffentlichen Einrichtungen |
+| Sechstes Kapitel |  |
+| Zentrale Aufgaben |  |
+| § 82 | Aufgaben der Länder |
+| § 83 | Aufgaben des Bundes, sachverständige Beratung |
+| § 84 | Jugendbericht |
+| Siebtes Kapitel |  |
+| Zuständigkeit, Kostenerstattung |  |
+| Erster Abschnitt |  |
+| Sachliche Zuständigkeit |  |
+| § 85 | Sachliche Zuständigkeit |
+| Zweiter Abschnitt |  |
+| Örtliche Zuständigkeit |  |
+| Erster Unterabschnitt |  |
+| Örtliche Zuständigkeit für Leistungen |  |
+| § 86 | Örtliche Zuständigkeit für Leistungen an Kinder, Jugendliche und ihre Eltern |
+| § 86a | Örtliche Zuständigkeit für Leistungen an junge Volljährige |
+| § 86b | Örtliche Zuständigkeit für Leistungen in gemeinsamen Wohnformen für Mütter/Väter und Kinder |
+| § 86c | Fortdauernde Leistungsverpflichtung und Fallübergabe bei Zuständigkeitswechsel |
+| § 86d | Verpflichtung zum vorläufigen Tätigwerden |
+| Zweiter Unterabschnitt |  |
+| Örtliche Zuständigkeit für andere Aufgaben |  |
+| § 87 | Örtliche Zuständigkeit für vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen |
+| § 87a | Örtliche Zuständigkeit für Erlaubnis, Meldepflichten und Untersagung |
+| § 87b | Örtliche Zuständigkeit für die Mitwirkung in gerichtlichen Verfahren |
+| § 87c | Örtliche Zuständigkeit für die Beistandschaft, die Pflegschaft, die Vormundschaft und die schriftliche Auskunft nach § 58 |
+| § 87d | Örtliche Zuständigkeit für weitere Aufgaben im Vormundschaftswesen |
+| § 87e | Örtliche Zuständigkeit für Beurkundung und Beglaubigung |
+| Dritter Unterabschnitt |  |
+| Örtliche Zuständigkeit bei Aufenthalt im Ausland |  |
+| § 88 | Örtliche Zuständigkeit bei Aufenthalt im Ausland |
+| Vierter Unterabschnitt |  |
+| Örtliche Zuständigkeit |  |
+| für vorläufige Maßnahmen, |  |
+| Leistungen und die Amtsvormundschaft für |  |
+| unbegleitete ausländische Kinder und Jugendliche |  |
+| § 88a | Örtliche Zuständigkeit für vorläufige Maßnahmen, Leistungen und die Amtsvormundschaft für unbegleitete ausländische Kinder und Jugendliche |
+| Dritter Abschnitt |  |
+| Kostenerstattung |  |
+| § 89 | Kostenerstattung bei fehlendem gewöhnlichen Aufenthalt |
+| § 89a | Kostenerstattung bei fortdauernder Vollzeitpflege |
+| § 89b | Kostenerstattung bei vorläufigen Maßnahmen zum Schutz von Kindern und Jugendlichen |
+| § 89c | Kostenerstattung bei fortdauernder oder vorläufiger Leistungsverpflichtung |
+| § 89d | Kostenerstattung bei Gewährung von Jugendhilfe nach der Einreise |
+| § 89e | Schutz der Einrichtungsorte |
+| § 89f | Umfang der Kostenerstattung |
+| § 89g | Landesrechtsvorbehalt |
+| § 89h | Übergangsvorschrift |
+| Achtes Kapitel |  |
+| Kostenbeteiligung |  |
+| Erster Abschnitt |  |
+| Pauschalierte Kostenbeteiligung |  |
+| § 90 | Pauschalierte Kostenbeteiligung |
+| Zweiter Abschnitt |  |
+| Kostenbeiträge für stationäre und teilstationäre |  |
+| Leistungen sowie vorläufige Maßnahmen |  |
+| § 91 | Anwendungsbereich |
+| § 92 | Ausgestaltung der Heranziehung |
+| § 93 | Berechnung des Einkommens |
+| § 94 | Umfang der Heranziehung |
+| Dritter Abschnitt |  |
+| Überleitung von Ansprüchen |  |
+| § 95 | Überleitung von Ansprüchen |
+| § 96 | (weggefallen) |
+| Vierter Abschnitt |  |
+| Ergänzende Vorschriften |  |
+| § 97 | Feststellung der Sozialleistungen |
+| § 97a | Pflicht zur Auskunft |
+| § 97b | (weggefallen) |
+| § 97c | Erhebung von Gebühren und Auslagen |
+| Neuntes Kapitel |  |
+| Kinder- und Jugendhilfestatistik |  |
+| § 98 | Zweck und Umfang der Erhebung |
+| § 99 | Erhebungsmerkmale |
+| § 100 | Hilfsmerkmale |
+| § 101 | Periodizität und Berichtszeitraum |
+| § 102 | Auskunftspflicht |
+| § 103 | Übermittlung |
+| Zehntes Kapitel |  |
+| Straf- und Bußgeldvorschriften |  |
+| § 104 | Bußgeldvorschriften |
+| § 105 | Strafvorschriften |
+| Elftes Kapitel |  |
+| Übergangs- und Schlussvorschriften |  |
+| § 106 | Einschränkung eines Grundrechts |
+| § 107 | (weggefallen) |
+| § 108 | Übergangsregelung |
 
 ## Erstes Kapitel: Allgemeine Vorschriften
 
@@ -134,7 +401,7 @@
 
 (3) Kind im Sinne des § 1 Absatz 2 ist, wer noch nicht 18 Jahre alt ist.
 
-(4) Werktage im Sinne der §§ 42a bis 42c sind die Wochentage Montag bis Freitag; ausgenommen sind gesetzliche Feiertage.
+(4) Werktage im Sinne des § 24 Absatz 4 und der §§ 42a bis 42c sind die Wochentage Montag bis Freitag; ausgenommen sind gesetzliche Feiertage.
 
 (5) Die Bestimmungen dieses Buches, die sich auf die Annahme als Kind beziehen, gelten nur für Personen, die das 18. Lebensjahr noch nicht vollendet haben.
 
@@ -158,6 +425,8 @@
 
 2. Personen, die gemäß § 4 Absatz 3 des Gesetzes zur Kooperation und Information im Kinderschutz dem Jugendamt Daten übermittelt haben, in geeigneter Weise an der Gefährdungseinschätzung zu beteiligen.
 
+Hält das Jugendamt zur Abwendung der Gefährdung die Gewährung von Hilfen für geeignet und notwendig, so hat es diese den Erziehungsberechtigten anzubieten.
+
 (2) Hält das Jugendamt das Tätigwerden des Familiengerichts für erforderlich, so hat es das Gericht anzurufen; dies gilt auch, wenn die Erziehungsberechtigten nicht bereit oder in der Lage sind, bei der Abschätzung des Gefährdungsrisikos mitzuwirken. Besteht eine dringende Gefahr und kann die Entscheidung des Gerichts nicht abgewartet werden, so ist das Jugendamt verpflichtet, das Kind oder den Jugendlichen in Obhut zu nehmen.
 
 (3) Soweit zur Abwendung der Gefährdung das Tätigwerden anderer Leistungsträger, der Einrichtungen der Gesundheitshilfe oder der Polizei notwendig ist, hat das Jugendamt auf die Inanspruchnahme durch die Erziehungsberechtigten hinzuwirken. Ist ein sofortiges Tätigwerden erforderlich und wirken die Personensorgeberechtigten oder die Erziehungsberechtigten nicht mit, so schaltet das Jugendamt die anderen zur Abwendung der Gefährdung zuständigen Stellen selbst ein.
@@ -169,6 +438,8 @@
 2. bei der Gefährdungseinschätzung eine insoweit erfahrene Fachkraft beratend hinzugezogen wird sowie
 
 3. die Erziehungsberechtigten sowie das Kind oder der Jugendliche in die Gefährdungseinschätzung einbezogen werden, soweit hierdurch der wirksame Schutz des Kindes oder Jugendlichen nicht in Frage gestellt wird.
+
+In den Vereinbarungen sind die Kriterien für die Qualifikation der beratend hinzuzuziehenden insoweit erfahrenen Fachkraft zu regeln, die insbesondere auch den spezifischen Schutzbedürfnissen von Kindern und Jugendlichen mit Behinderungen Rechnung tragen. Daneben ist in die Vereinbarungen insbesondere die Verpflichtung aufzunehmen, dass die Fachkräfte der Träger bei den Erziehungsberechtigten auf die Inanspruchnahme von Hilfen hinwirken, wenn sie diese für erforderlich halten, und das Jugendamt informieren, falls die Gefährdung nicht anders abgewendet werden kann.
 
 (5) In Vereinbarungen mit Kindertagespflegepersonen, die Leistungen nach diesem Buch erbringen, ist sicherzustellen, dass diese bei Bekanntwerden gewichtiger Anhaltspunkte für die Gefährdung eines von ihnen betreuten Kindes eine Gefährdungseinschätzung vornehmen und dabei eine insoweit erfahrene Fachkraft beratend hinzuziehen. Die Erziehungsberechtigten sowie das Kind sind in die Gefährdungseinschätzung einzubeziehen, soweit hierdurch der wirksame Schutz des Kindes nicht in Frage gestellt wird. Absatz 4 Satz 2 und 3 gilt entsprechend.
 
@@ -252,6 +523,8 @@ In den Ländern wird sichergestellt, dass sich junge Menschen und ihre Familien 
 
 7. Hinweise auf andere Beratungsangebote im Sozialraum.
 
+Soweit erforderlich, gehört zur Beratung auch Hilfe bei der Antragstellung, bei der Klärung weiterer zuständiger Leistungsträger, bei der Inanspruchnahme von Leistungen sowie bei der Erfüllung von Mitwirkungspflichten.
+
 (3) Bei minderjährigen Leistungsberechtigten nach § 99 des Neunten Buches nimmt der Träger der öffentlichen Jugendhilfe mit Zustimmung des Personensorgeberechtigten am Gesamtplanverfahren nach § 117 Absatz 6 des Neunten Buches beratend teil.
 
 ### § 10b — Verfahrenslotse
@@ -332,6 +605,8 @@ Das Nähere über Inhalt und Umfang der in diesem Abschnitt geregelten Aufgaben 
 
 3. Angebote der Familienfreizeit und der Familienerholung, insbesondere in belastenden Familiensituationen, die bei Bedarf die erzieherische Betreuung der Kinder einschließen.
 
+Dabei soll die Entwicklung vernetzter, kooperativer, niedrigschwelliger, partizipativer und sozialraumorientierter Angebotsstrukturen unterstützt werden.
+
 (3) Müttern und Vätern sowie schwangeren Frauen und werdenden Vätern sollen Beratung und Hilfe in Fragen der Partnerschaft und des Aufbaus elterlicher Erziehungs- und Beziehungskompetenzen angeboten werden.
 
 (4) Das Nähere über Inhalt und Umfang der Aufgaben regelt das Landesrecht.
@@ -410,6 +685,8 @@ Können Personensorgeberechtigte wegen des mit ihrer beruflichen Tätigkeit verb
 
 3. den Eltern dabei helfen, Erwerbstätigkeit, Kindererziehung und familiäre Pflege besser miteinander vereinbaren zu können.
 
+Hierzu sollen sie die Erziehungsberechtigten einbeziehen und mit dem Träger der öffentlichen Jugendhilfe und anderen Personen, Diensten oder Einrichtungen, die bei der Leistungserbringung für das Kind tätig werden, zusammenarbeiten. Sofern Kinder mit und ohne Behinderung gemeinsam gefördert werden, arbeiten die Tageseinrichtungen für Kinder und Kindertagespflege und der Träger der öffentlichen Jugendhilfe mit anderen beteiligten Rehabilitationsträgern zusammen.
+
 (3) Der Förderungsauftrag umfasst Erziehung, Bildung und Betreuung des Kindes und bezieht sich auf die soziale, emotionale, körperliche und geistige Entwicklung des Kindes. Er schließt die Vermittlung orientierender Werte und Regeln ein. Die Förderung soll sich am Alter und Entwicklungsstand, den sprachlichen und sonstigen Fähigkeiten, der Lebenssituation sowie den Interessen und Bedürfnissen des einzelnen Kindes orientieren und seine ethnische Herkunft berücksichtigen.
 
 (4) Für die Erfüllung des Förderungsauftrags nach Absatz 3 sollen geeignete Maßnahmen zur Gewährleistung der Qualität der Förderung von Kindern in Tageseinrichtungen und in der Kindertagespflege weiterentwickelt werden. Das Nähere regelt das Landesrecht.
@@ -425,6 +702,8 @@ Können Personensorgeberechtigte wegen des mit ihrer beruflichen Tätigkeit verb
 2. mit anderen kinder- und familienbezogenen Institutionen und Initiativen im Gemeinwesen, insbesondere solchen der Familienbildung und -beratung,
 
 3. mit den Schulen, um den Kindern einen guten Übergang in die Schule zu sichern und um die Arbeit mit Schulkindern in Horten und altersgemischten Gruppen zu unterstützen.
+
+Die Erziehungsberechtigten sind an den Entscheidungen in wesentlichen Angelegenheiten der Erziehung, Bildung und Betreuung zu beteiligen.
 
 (3) Das Angebot soll sich pädagogisch und organisatorisch an den Bedürfnissen der Kinder und ihrer Familien orientieren. Werden Einrichtungen in den Ferienzeiten geschlossen, so hat der Träger der öffentlichen Jugendhilfe für die Kinder, die nicht von den Erziehungsberechtigten betreut werden können, eine anderweitige Betreuungsmöglichkeit sicherzustellen.
 
@@ -458,17 +737,27 @@ Können Personensorgeberechtigte wegen des mit ihrer beruflichen Tätigkeit verb
 
 1. diese Leistung für seine Entwicklung zu einer selbstbestimmten, eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeit geboten ist oder
 
-2. die Erziehungsberechtigtena)einer Erwerbstätigkeit nachgehen, eine Erwerbstätigkeit aufnehmen oder Arbeit suchend sind,b)sich in einer beruflichen Bildungsmaßnahme, in der Schulausbildung oder Hochschulausbildung befinden oderc)Leistungen zur Eingliederung in Arbeit im Sinne des Zweiten Buches erhalten. einer Erwerbstätigkeit nachgehen, eine Erwerbstätigkeit aufnehmen oder Arbeit suchend sind, sich in einer beruflichen Bildungsmaßnahme, in der Schulausbildung oder Hochschulausbildung befinden oder Leistungen zur Eingliederung in Arbeit im Sinne des Zweiten Buches erhalten.
+2. die Erziehungsberechtigten
+
+a) einer Erwerbstätigkeit nachgehen, eine Erwerbstätigkeit aufnehmen oder Arbeit suchend sind,
+
+b) sich in einer beruflichen Bildungsmaßnahme, in der Schulausbildung oder Hochschulausbildung befinden oder
+
+c) Leistungen zur Eingliederung in Arbeit im Sinne des Zweiten Buches erhalten.
+
+Lebt das Kind nur mit einem Erziehungsberechtigten zusammen, so tritt diese Person an die Stelle der Erziehungsberechtigten. Der Umfang der täglichen Förderung richtet sich nach dem individuellen Bedarf.
 
 (2) Ein Kind, das das erste Lebensjahr vollendet hat, hat bis zur Vollendung des dritten Lebensjahres Anspruch auf frühkindliche Förderung in einer Tageseinrichtung oder in Kindertagespflege. Absatz 1 Satz 3 gilt entsprechend.
 
 (3) Ein Kind, das das dritte Lebensjahr vollendet hat, hat bis zum Schuleintritt Anspruch auf Förderung in einer Tageseinrichtung. Die Träger der öffentlichen Jugendhilfe haben darauf hinzuwirken, dass für diese Altersgruppe ein bedarfsgerechtes Angebot an Ganztagsplätzen zur Verfügung steht. Das Kind kann bei besonderem Bedarf oder ergänzend auch in Kindertagespflege gefördert werden.
 
-(4) Für Kinder im schulpflichtigen Alter ist ein bedarfsgerechtes Angebot in Tageseinrichtungen vorzuhalten. Absatz 1 Satz 3 und Absatz 3 Satz 3 gelten entsprechend.
+(4) Ein Kind, das im Schuljahr 2026/2027 oder in den folgenden Schuljahren die erste Klassenstufe besucht, hat ab dem Schuleintritt bis zum Beginn der fünften Klassenstufe einen Anspruch auf Förderung in einer Tageseinrichtung. Der Anspruch besteht an Werktagen im Umfang von acht Stunden täglich. Der Anspruch des Kindes auf Förderung in Tageseinrichtungen gilt im zeitlichen Umfang des Unterrichts sowie der Angebote der Ganztagsgrundschulen, einschließlich der offenen Ganztagsgrundschulen, als erfüllt. In den Schulferien gilt der Anspruch auch als erfüllt, sofern Angebote der Jugendarbeit nach § 11 eines öffentlichen Trägers oder eines anerkannten freien Trägers der Jugendhilfe zur Verfügung gestellt werden. Landesrecht kann eine Schließzeit der Einrichtung im Umfang von bis zu vier Wochen im Jahr während der Schulferien regeln. Über den vom Anspruch umfassten zeitlichen Umfang nach Satz 2 hinaus ist ein bedarfsgerechtes Angebot in Tageseinrichtungen vorzuhalten; dieser Umfang der Förderung richtet sich nach dem individuellen Bedarf. Absatz 3 Satz 3 gilt entsprechend.
 
-(5) Die Träger der öffentlichen Jugendhilfe oder die von ihnen beauftragten Stellen sind verpflichtet, Eltern oder Elternteile, die Leistungen nach den Absätzen 1 bis 4 in Anspruch nehmen wollen, über das Platzangebot im örtlichen Einzugsbereich und die pädagogische Konzeption der Einrichtungen zu informieren und sie bei der Auswahl zu beraten. Landesrecht kann bestimmen, dass die erziehungsberechtigten Personen den zuständigen Träger der öffentlichen Jugendhilfe oder die beauftragte Stelle innerhalb einer bestimmten Frist vor der beabsichtigten Inanspruchnahme der Leistung in Kenntnis setzen.
+(5) Für Kinder im schulpflichtigen Alter ist ein bedarfsgerechtes Angebot in Tageseinrichtungen vorzuhalten, sofern ein Anspruch nach Absatz 4 nicht besteht. Absatz 1 Satz 3 und Absatz 3 Satz 3 gelten entsprechend.
 
-(6) Weitergehendes Landesrecht bleibt unberührt.
+(6) Die Träger der öffentlichen Jugendhilfe oder die von ihnen beauftragten Stellen sind verpflichtet, Eltern oder Elternteile, die Leistungen nach den Absätzen 1 bis 5 in Anspruch nehmen wollen, über das Platzangebot im örtlichen Einzugsbereich und die pädagogische Konzeption der Einrichtungen zu informieren und sie bei der Auswahl zu beraten. Landesrecht kann bestimmen, dass die erziehungsberechtigten Personen den zuständigen Träger der öffentlichen Jugendhilfe oder die beauftragte Stelle innerhalb einer bestimmten Frist vor der beabsichtigten Inanspruchnahme der Leistung in Kenntnis setzen.
+
+(7) Weitergehendes Landesrecht bleibt unberührt.
 
 ### § 24a — Bericht zum Ausbaustand der ganztägigen Bildungs- und Betreuungsangebote für Grundschulkinder
 
@@ -530,6 +819,8 @@ Hilfe zur Erziehung in einer Einrichtung über Tag und Nacht (Heimerziehung) ode
 
 3. eine auf längere Zeit angelegte Lebensform bieten und auf ein selbständiges Leben vorbereiten.
 
+Jugendliche sollen in Fragen der Ausbildung und Beschäftigung sowie der allgemeinen Lebensführung beraten und unterstützt werden.
+
 ### § 35 — Intensive sozialpädagogische Einzelbetreuung
 
 Intensive sozialpädagogische Einzelbetreuung soll Jugendlichen gewährt werden, die einer intensiven Unterstützung zur sozialen Integration und zu einer eigenverantwortlichen Lebensführung bedürfen. Die Hilfe ist in der Regel auf längere Zeit angelegt und soll den individuellen Bedürfnissen des Jugendlichen Rechnung tragen.
@@ -544,6 +835,8 @@ Intensive sozialpädagogische Einzelbetreuung soll Jugendlichen gewährt werden,
 
 2. daher ihre Teilhabe am Leben in der Gesellschaft beeinträchtigt ist oder eine solche Beeinträchtigung zu erwarten ist.
 
+Von einer seelischen Behinderung bedroht im Sinne dieser Vorschrift sind Kinder oder Jugendliche, bei denen eine Beeinträchtigung ihrer Teilhabe am Leben in der Gesellschaft nach fachlicher Erkenntnis mit hoher Wahrscheinlichkeit zu erwarten ist. § 27 Absatz 4 gilt entsprechend.
+
 (1a) Hinsichtlich der Abweichung der seelischen Gesundheit nach Absatz 1 Satz 1 Nummer 1 hat der Träger der öffentlichen Jugendhilfe die Stellungnahme
 
 1. eines Arztes für Kinder- und Jugendpsychiatrie und -psychotherapie,
@@ -551,6 +844,8 @@ Intensive sozialpädagogische Einzelbetreuung soll Jugendlichen gewährt werden,
 2. eines Kinder- und Jugendlichenpsychotherapeuten, eines Psychotherapeuten mit einer Weiterbildung für die Behandlung von Kindern und Jugendlichen oder
 
 3. eines Arztes oder eines psychologischen Psychotherapeuten, der über besondere Erfahrungen auf dem Gebiet seelischer Störungen bei Kindern und Jugendlichen verfügt,
+
+einzuholen. Die Stellungnahme ist auf der Grundlage der Internationalen Klassifikation der Krankheiten in der vom Bundesinstitut für Arzneimittel und Medizinprodukte herausgegebenen deutschen Fassung zu erstellen. Dabei ist auch darzulegen, ob die Abweichung Krankheitswert hat oder auf einer Krankheit beruht. Enthält die Stellungnahme auch Ausführungen zu Absatz 1 Satz 1 Nummer 2, so sollen diese vom Träger der öffentlichen Jugendhilfe im Rahmen seiner Entscheidung angemessen berücksichtigt werden. Die Hilfe soll nicht von der Person oder dem Dienst oder der Einrichtung, der die Person angehört, die die Stellungnahme abgibt, erbracht werden.
 
 (2) Die Hilfe wird nach dem Bedarf im Einzelfall
 
@@ -592,7 +887,15 @@ Intensive sozialpädagogische Einzelbetreuung soll Jugendlichen gewährt werden,
 
 2. die Voraussetzungen für die Gewährung der Hilfe vorlagen und
 
-3. die Deckung des Bedarfs a)bis zu einer Entscheidung des Trägers der öffentlichen Jugendhilfe über die Gewährung der Leistung oderb)bis zu einer Entscheidung über ein Rechtsmittel nach einer zu Unrecht abgelehnten Leistungkeinen zeitlichen Aufschub geduldet hat. bis zu einer Entscheidung des Trägers der öffentlichen Jugendhilfe über die Gewährung der Leistung oder bis zu einer Entscheidung über ein Rechtsmittel nach einer zu Unrecht abgelehnten Leistung
+3. die Deckung des Bedarfs
+
+a) bis zu einer Entscheidung des Trägers der öffentlichen Jugendhilfe über die Gewährung der Leistung oder
+
+b) bis zu einer Entscheidung über ein Rechtsmittel nach einer zu Unrecht abgelehnten Leistung
+
+keinen zeitlichen Aufschub geduldet hat.
+
+War es dem Leistungsberechtigten unmöglich, den Träger der öffentlichen Jugendhilfe rechtzeitig über den Hilfebedarf in Kenntnis zu setzen, so hat er dies unverzüglich nach Wegfall des Hinderungsgrundes nachzuholen.
 
 ### § 36b — Zusammenarbeit beim Zuständigkeitsübergang
 
@@ -638,11 +941,23 @@ Die Pflegeperson hat vor der Aufnahme des Kindes oder des Jugendlichen und währ
 
 2. im Anwendungsbereich des Haager Übereinkommens vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Maßnahmen zum Schutz von Kindern die Voraussetzungen des Artikels 33
 
+erfüllt sind.
+
 (2) Der Träger der öffentlichen Jugendhilfe soll vor der Entscheidung über die Gewährung einer Hilfe, die ganz oder teilweise im Ausland erbracht wird,
 
 1. zur Feststellung einer seelischen Störung mit Krankheitswert die Stellungnahme einer in § 35a Absatz 1a Satz 1 genannten Person einholen,
 
-2. sicherstellen, dass der Leistungserbringer a)über eine Betriebserlaubnis nach § 45 für eine Einrichtung im Inland verfügt, in der Hilfe zur Erziehung erbracht wird,b)Gewähr dafür bietet, dass er die Rechtsvorschriften des aufnehmenden Staates einschließlich des Aufenthaltsrechts einhält, insbesondere vor Beginn der Leistungserbringung die in Absatz 1 Satz 2 genannten Maßgaben erfüllt, und mit den Behörden des aufnehmenden Staates sowie den deutschen Vertretungen im Ausland zusammenarbeitet,c)mit der Erbringung der Hilfen nur Fachkräfte nach § 72 Absatz 1 betraut,d)über die Qualität der Maßnahme eine Vereinbarung abschließt; dabei sind die fachlichen Handlungsleitlinien des überörtlichen Trägers anzuwenden,e)Ereignisse oder Entwicklungen, die geeignet sind, das Wohl des Kindes oder Jugendlichen zu beeinträchtigen, dem Träger der öffentlichen Jugendhilfe unverzüglich anzeigt und über eine Betriebserlaubnis nach § 45 für eine Einrichtung im Inland verfügt, in der Hilfe zur Erziehung erbracht wird, Gewähr dafür bietet, dass er die Rechtsvorschriften des aufnehmenden Staates einschließlich des Aufenthaltsrechts einhält, insbesondere vor Beginn der Leistungserbringung die in Absatz 1 Satz 2 genannten Maßgaben erfüllt, und mit den Behörden des aufnehmenden Staates sowie den deutschen Vertretungen im Ausland zusammenarbeitet, mit der Erbringung der Hilfen nur Fachkräfte nach § 72 Absatz 1 betraut, über die Qualität der Maßnahme eine Vereinbarung abschließt; dabei sind die fachlichen Handlungsleitlinien des überörtlichen Trägers anzuwenden, Ereignisse oder Entwicklungen, die geeignet sind, das Wohl des Kindes oder Jugendlichen zu beeinträchtigen, dem Träger der öffentlichen Jugendhilfe unverzüglich anzeigt und
+2. sicherstellen, dass der Leistungserbringer
+
+a) über eine Betriebserlaubnis nach § 45 für eine Einrichtung im Inland verfügt, in der Hilfe zur Erziehung erbracht wird,
+
+b) Gewähr dafür bietet, dass er die Rechtsvorschriften des aufnehmenden Staates einschließlich des Aufenthaltsrechts einhält, insbesondere vor Beginn der Leistungserbringung die in Absatz 1 Satz 2 genannten Maßgaben erfüllt, und mit den Behörden des aufnehmenden Staates sowie den deutschen Vertretungen im Ausland zusammenarbeitet,
+
+c) mit der Erbringung der Hilfen nur Fachkräfte nach § 72 Absatz 1 betraut,
+
+d) über die Qualität der Maßnahme eine Vereinbarung abschließt; dabei sind die fachlichen Handlungsleitlinien des überörtlichen Trägers anzuwenden,
+
+e) Ereignisse oder Entwicklungen, die geeignet sind, das Wohl des Kindes oder Jugendlichen zu beeinträchtigen, dem Träger der öffentlichen Jugendhilfe unverzüglich anzeigt und
 
 3. die Eignung der mit der Leistungserbringung zu betrauenden Einrichtung oder Person an Ort und Stelle überprüfen.
 
@@ -657,6 +972,16 @@ Die Pflegeperson hat vor der Aufnahme des Kindes oder des Jugendlichen und währ
 2. Änderungen der in Nummer 1 bezeichneten Angaben sowie
 
 3. die bevorstehende Beendigung der Leistungserbringung im Ausland
+
+zu melden sowie
+
+4. einen Nachweis zur Erfüllung der aufenthaltsrechtlichen Vorschriften des aufnehmenden Staates und im Anwendungsbereich
+
+a) der Verordnung (EU) 2019/1111 zur Erfüllung der Maßgaben des Artikels 82,
+
+b) des Haager Übereinkommens vom 19. Oktober 1996 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Maßnahmen zum Schutz von Kindern zur Erfüllung der Maßgaben des Artikels 33
+
+zu übermitteln. Die erlaubniserteilende Behörde wirkt auf die unverzügliche Beendigung der Leistungserbringung im Ausland hin, wenn sich aus den Angaben nach Satz 1 ergibt, dass die an die Leistungserbringung im Ausland gestellten gesetzlichen Anforderungen nicht erfüllt sind.
 
 ### § 39 — Leistungen zum Unterhalt des Kindes oder des Jugendlichen
 
@@ -702,17 +1027,25 @@ Wird Hilfe nach den §§ 33 bis 35 oder nach § 35a Absatz 2 Nummer 3 oder 4 gew
 
 1. das Kind oder der Jugendliche um Obhut bittet oder
 
-2. eine dringende Gefahr für das Wohl des Kindes oder des Jugendlichen die Inobhutnahme erfordert und a)die Personensorgeberechtigten nicht widersprechen oderb)eine familiengerichtliche Entscheidung nicht rechtzeitig eingeholt werden kann oder die Personensorgeberechtigten nicht widersprechen oder eine familiengerichtliche Entscheidung nicht rechtzeitig eingeholt werden kann oder
+2. eine dringende Gefahr für das Wohl des Kindes oder des Jugendlichen die Inobhutnahme erfordert und
+
+a) die Personensorgeberechtigten nicht widersprechen oder
+
+b) eine familiengerichtliche Entscheidung nicht rechtzeitig eingeholt werden kann oder
 
 3. ein ausländisches Kind oder ein ausländischer Jugendlicher unbegleitet nach Deutschland kommt und sich weder Personensorge- noch Erziehungsberechtigte im Inland aufhalten.
 
-(2) Das Jugendamt hat während der Inobhutnahme unverzüglich das Kind oder den Jugendlichen umfassend und in einer verständlichen, nachvollziehbaren und wahrnehmbaren Form über diese Maßnahme aufzuklären, die Situation, die zur Inobhutnahme geführt hat, zusammen mit dem Kind oder dem Jugendlichen zu klären und Möglichkeiten der Hilfe und Unterstützung aufzuzeigen. Dem Kind oder dem Jugendlichen ist unverzüglich Gelegenheit zu geben, eine Person seines Vertrauens zu benachrichtigen. Das Jugendamt hat während der Inobhutnahme für das Wohl des Kindes oder des Jugendlichen zu sorgen und dabei den notwendigen Unterhalt und die Krankenhilfe sicherzustellen; § 39 Absatz 4 Satz 2 gilt entsprechend. Das Jugendamt ist während der Inobhutnahme berechtigt, alle Rechtshandlungen vorzunehmen, die zum Wohl des Kindes oder Jugendlichen notwendig sind; der mutmaßliche Wille der Personensorge- oder der Erziehungsberechtigten ist dabei angemessen zu berücksichtigen. Im Fall des Absatzes 1 Satz 1 Nummer 3 gehört zu den Rechtshandlungen nach Satz 4, zu denen das Jugendamt verpflichtet ist, insbesondere die unverzügliche Stellung eines Asylantrags für das Kind oder den Jugendlichen in Fällen, in denen Tatsachen die Annahme rechtfertigen, dass das Kind oder der Jugendliche internationalen Schutz im Sinne des § 1 Absatz 1 Nummer 2 des Asylgesetzes benötigt; dabei ist das Kind oder der Jugendliche zu beteiligen.
+Die Inobhutnahme umfasst die Befugnis, ein Kind oder einen Jugendlichen bei einer geeigneten Person, in einer geeigneten Einrichtung oder in einer sonstigen Wohnform vorläufig unterzubringen; im Fall von Satz 1 Nummer 2 auch ein Kind oder einen Jugendlichen von einer anderen Person wegzunehmen.
+
+(2) Das Jugendamt hat während der Inobhutnahme unverzüglich das Kind oder den Jugendlichen umfassend und in einer verständlichen, nachvollziehbaren und wahrnehmbaren Form über diese Maßnahme aufzuklären, die Situation, die zur Inobhutnahme geführt hat, zusammen mit dem Kind oder dem Jugendlichen zu klären und Möglichkeiten der Hilfe und Unterstützung aufzuzeigen. Dem Kind oder dem Jugendlichen ist unverzüglich Gelegenheit zu geben, eine Person seines Vertrauens zu benachrichtigen. Das Jugendamt hat während der Inobhutnahme für das Wohl des Kindes oder des Jugendlichen zu sorgen und dabei den notwendigen Unterhalt und die Krankenhilfe sicherzustellen; § 39 Absatz 4 Satz 2 gilt entsprechend. Das Jugendamt ist während der Inobhutnahme berechtigt, alle Rechtshandlungen vorzunehmen, die zum Wohl des Kindes oder Jugendlichen notwendig sind; der mutmaßliche Wille der Personensorge- oder der Erziehungsberechtigten ist dabei angemessen zu berücksichtigen. Im Fall des Absatzes 1 Satz 1 Nummer 3 gehört zu den Rechtshandlungen nach Satz 4, zu denen das Jugendamt verpflichtet ist, insbesondere die unverzügliche Einreichung eines Asylantrags für das Kind oder den Jugendlichen in Fällen, in denen Tatsachen die Annahme rechtfertigen, dass das Kind oder der Jugendliche internationalen Schutz im Sinne des § 1 Absatz 1 Nummer 2 des Asylgesetzes benötigt; dabei ist das Kind oder der Jugendliche zu beteiligen.
 
 (3) Das Jugendamt hat im Fall des Absatzes 1 Satz 1 Nummer 1 und 2 die Personensorge- oder Erziehungsberechtigten unverzüglich von der Inobhutnahme zu unterrichten, sie in einer verständlichen, nachvollziehbaren und wahrnehmbaren Form umfassend über diese Maßnahme aufzuklären und mit ihnen das Gefährdungsrisiko abzuschätzen. Widersprechen die Personensorge- oder Erziehungsberechtigten der Inobhutnahme, so hat das Jugendamt unverzüglich
 
 1. das Kind oder den Jugendlichen den Personensorge- oder Erziehungsberechtigten zu übergeben, sofern nach der Einschätzung des Jugendamts eine Gefährdung des Kindeswohls nicht besteht oder die Personensorge- oder Erziehungsberechtigten bereit und in der Lage sind, die Gefährdung abzuwenden oder
 
 2. eine Entscheidung des Familiengerichts über die erforderlichen Maßnahmen zum Wohl des Kindes oder des Jugendlichen herbeizuführen.
+
+Sind die Personensorge- oder Erziehungsberechtigten nicht erreichbar, so gilt Satz 2 Nummer 2 entsprechend. Im Fall des Absatzes 1 Satz 1 Nummer 3 ist unverzüglich die Bestellung eines Vormunds oder Pflegers zu veranlassen. Widersprechen die Personensorgeberechtigten der Inobhutnahme nicht, so ist unverzüglich ein Hilfeplanverfahren zur Gewährung einer Hilfe einzuleiten.
 
 (4) Die Inobhutnahme endet mit
 
@@ -723,8 +1056,6 @@ Wird Hilfe nach den §§ 33 bis 35 oder nach § 35a Absatz 2 Nummer 3 oder 4 gew
 (5) Freiheitsentziehende Maßnahmen im Rahmen der Inobhutnahme sind nur zulässig, wenn und soweit sie erforderlich sind, um eine Gefahr für Leib oder Leben des Kindes oder des Jugendlichen oder eine Gefahr für Leib oder Leben Dritter abzuwenden. Die Freiheitsentziehung ist ohne gerichtliche Entscheidung spätestens mit Ablauf des Tages nach ihrem Beginn zu beenden.
 
 (6) Ist bei der Inobhutnahme die Anwendung unmittelbaren Zwangs erforderlich, so sind die dazu befugten Stellen hinzuzuziehen.
-
-> (+++ § 42 Abs. 2 Satz 2: Zur Anwendung vgl. § 42f Abs. 1 +++)
 
 ### § 42a — Vorläufige Inobhutnahme von ausländischen Kindern und Jugendlichen nach unbegleiteter Einreise
 
@@ -740,7 +1071,9 @@ Wird Hilfe nach den §§ 33 bis 35 oder nach § 35a Absatz 2 Nummer 3 oder 4 gew
 
 4. ob der Gesundheitszustand des Kindes oder des Jugendlichen die Durchführung des Verteilungsverfahrens innerhalb von 14 Werktagen nach Beginn der vorläufigen Inobhutnahme ausschließt; hierzu soll eine ärztliche Stellungnahme eingeholt werden.
 
-(3) Das Jugendamt ist während der vorläufigen Inobhutnahme berechtigt und verpflichtet, alle Rechtshandlungen vorzunehmen, die zum Wohl des Kindes oder des Jugendlichen notwendig sind. Dabei ist das Kind oder der Jugendliche zu beteiligen und der mutmaßliche Wille der Personen- oder der Erziehungsberechtigten angemessen zu berücksichtigen.
+Auf der Grundlage des Ergebnisses der Einschätzung nach Satz 1 entscheidet das Jugendamt über die Anmeldung des Kindes oder des Jugendlichen zur Verteilung oder den Ausschluss der Verteilung.
+
+(3) Das Jugendamt ist während der vorläufigen Inobhutnahme berechtigt und verpflichtet, alle Rechtshandlungen vorzunehmen, die zum Wohl des Kindes oder des Jugendlichen notwendig sind. Dabei ist das Kind oder der Jugendliche zu beteiligen und der mutmaßliche Wille der Personen- oder der Erziehungsberechtigten angemessen zu berücksichtigen. § 55 Absatz 3 und 5 gilt entsprechend.
 
 (3a) Das Jugendamt hat dafür Sorge zu tragen, dass für die in Absatz 1 genannten Kinder oder Jugendlichen unverzüglich erkennungsdienstliche Maßnahmen nach § 49 Absatz 8 und 9 des Aufenthaltsgesetzes durchgeführt werden, wenn Zweifel über die Identität bestehen.
 
@@ -751,6 +1084,8 @@ Wird Hilfe nach den §§ 33 bis 35 oder nach § 35a Absatz 2 Nummer 3 oder 4 gew
 1. die Begleitung des Kindes oder des Jugendlichen und dessen Übergabe durch eine insofern geeignete Person an das für die Inobhutnahme nach § 42 Absatz 1 Satz 1 Nummer 3 zuständige Jugendamt sicherzustellen sowie
 
 2. dem für die Inobhutnahme nach § 42 Absatz 1 Satz 1 Nummer 3 zuständigen Jugendamt unverzüglich die personenbezogenen Daten zu übermitteln, die zur Wahrnehmung der Aufgaben nach § 42 erforderlich sind.
+
+Hält sich eine mit dem Kind oder dem Jugendlichen verwandte Person im Inland oder im Ausland auf, hat das Jugendamt auf eine Zusammenführung des Kindes oder des Jugendlichen mit dieser Person hinzuwirken, wenn dies dem Kindeswohl entspricht. Das Kind oder der Jugendliche ist an der Übergabe und an der Entscheidung über die Familienzusammenführung angemessen zu beteiligen.
 
 (6) Die vorläufige Inobhutnahme endet mit der Übergabe des Kindes oder des Jugendlichen an die Personensorge- oder Erziehungsberechtigten oder an das aufgrund der Zuweisungsentscheidung der zuständigen Landesbehörde nach § 88a Absatz 2 Satz 1 zuständige Jugendamt oder mit der Anzeige nach Absatz 4 Satz 3 über den Ausschluss des Verteilungsverfahrens nach § 42b Absatz 4.
 
@@ -830,6 +1165,8 @@ Die Bundesregierung hat dem Deutschen Bundestag jährlich einen Bericht über di
 
 2. über kindgerechte Räumlichkeiten verfügen.
 
+Sie sollen über vertiefte Kenntnisse hinsichtlich der Anforderungen der Kindertagespflege verfügen, die sie in qualifizierten Lehrgängen erworben oder in anderer Weise nachgewiesen haben. § 72a Absatz 1 und 5 gilt entsprechend.
+
 (3) Die Erlaubnis befugt zur Betreuung von bis zu fünf gleichzeitig anwesenden, fremden Kindern. Im Einzelfall kann die Erlaubnis für eine geringere Zahl von Kindern erteilt werden. Landesrecht kann bestimmen, dass die Erlaubnis zur Betreuung von mehr als fünf gleichzeitig anwesenden, fremden Kindern erteilt werden kann, wenn die Person über eine pädagogische Ausbildung verfügt; in der Pflegestelle dürfen nicht mehr Kinder betreut werden als in einer vergleichbaren Gruppe einer Tageseinrichtung. Die Erlaubnis ist auf fünf Jahre befristet. Sie kann mit einer Nebenbestimmung versehen werden. Die Kindertagespflegeperson hat den Träger der öffentlichen Jugendhilfe über wichtige Ereignisse zu unterrichten, die für die Betreuung des oder der Kinder bedeutsam sind.
 
 (4) Erziehungsberechtigte und Kindertagespflegepersonen haben Anspruch auf Beratung in allen Fragen der Kindertagespflege einschließlich Fragen zur Sicherung des Kindeswohls und zum Schutz vor Gewalt.
@@ -851,6 +1188,8 @@ Die Bundesregierung hat dem Deutschen Bundestag jährlich einen Bericht über di
 5. im Rahmen eines Schüler- oder Jugendaustausches,
 
 6. in Adoptionspflege (§ 1744 des Bürgerlichen Gesetzbuchs)
+
+über Tag und Nacht aufnimmt.
 
 (2) Die Erlaubnis ist zu versagen, wenn das Wohl des Kindes oder des Jugendlichen in der Pflegestelle nicht gewährleistet ist. § 72a Absatz 1 und 5 gilt entsprechend.
 
@@ -877,6 +1216,14 @@ Die Bundesregierung hat dem Deutschen Bundestag jährlich einen Bericht über di
 3. die gesellschaftliche und sprachliche Integration und ein gesundheitsförderliches Lebensumfeld in der Einrichtung unterstützt werden sowie die gesundheitliche Vorsorge und die medizinische Betreuung der Kinder und Jugendlichen nicht erschwert werden sowie
 
 4. zur Sicherung der Rechte und des Wohls von Kindern und Jugendlichen in der Einrichtung die Entwicklung, Anwendung und Überprüfung eines Konzepts zum Schutz vor Gewalt, geeignete Verfahren der Selbstvertretung und Beteiligung sowie der Möglichkeit der Beschwerde in persönlichen Angelegenheiten innerhalb und außerhalb der Einrichtung gewährleistet werden.
+
+Die nach Satz 2 Nummer 1 erforderliche Zuverlässigkeit besitzt ein Träger insbesondere dann nicht, wenn er
+
+1. in der Vergangenheit nachhaltig gegen seine Mitwirkungs- und Meldepflichten nach den §§ 46 und 47 verstoßen hat,
+
+2. Personen entgegen eines behördlichen Beschäftigungsverbotes nach § 48 beschäftigt oder
+
+3. wiederholt gegen behördliche Auflagen verstoßen hat.
 
 (3) Zur Prüfung der Voraussetzungen hat der Träger der Einrichtung mit dem Antrag
 
@@ -906,7 +1253,15 @@ Eine Einrichtung ist eine auf gewisse Dauer und unter der Verantwortung eines Tr
 
 1. die für die Einrichtung benutzten Grundstücke und Räume, soweit diese nicht einem Hausrecht der Bewohner unterliegen, zu betreten und dort Prüfungen und Besichtigungen vorzunehmen sowie
 
-2. mit den Beschäftigten und mit den Kindern und Jugendlichen jeweils Gespräche zu führen, wenn die zuständige Behörde a)das Einverständnis der Personensorgeberechtigten zu den Gesprächen eingeholt hat und diesen eine Beteiligung an den Gesprächen ermöglicht sowieb)den Kindern und Jugendlichen die Hinzuziehung einer von ihnen benannten Vertrauensperson zu Gesprächen ermöglicht und sie auf dieses Recht hingewiesen hat; der Anspruch des Kindes oder Jugendlichen nach § 8 Absatz 3 bleibt unberührt.Die genannten Pflichten bestehen jedoch nicht, wenn durch deren Umsetzung die Sicherung der Rechte und der wirksame Schutz der Kinder und Jugendlichen in der Einrichtung in Frage gestellt würden. das Einverständnis der Personensorgeberechtigten zu den Gesprächen eingeholt hat und diesen eine Beteiligung an den Gesprächen ermöglicht sowie den Kindern und Jugendlichen die Hinzuziehung einer von ihnen benannten Vertrauensperson zu Gesprächen ermöglicht und sie auf dieses Recht hingewiesen hat; der Anspruch des Kindes oder Jugendlichen nach § 8 Absatz 3 bleibt unberührt.
+2. mit den Beschäftigten und mit den Kindern und Jugendlichen jeweils Gespräche zu führen, wenn die zuständige Behörde
+
+a) das Einverständnis der Personensorgeberechtigten zu den Gesprächen eingeholt hat und diesen eine Beteiligung an den Gesprächen ermöglicht sowie
+
+b) den Kindern und Jugendlichen die Hinzuziehung einer von ihnen benannten Vertrauensperson zu Gesprächen ermöglicht und sie auf dieses Recht hingewiesen hat; der Anspruch des Kindes oder Jugendlichen nach § 8 Absatz 3 bleibt unberührt.
+
+Die genannten Pflichten bestehen jedoch nicht, wenn durch deren Umsetzung die Sicherung der Rechte und der wirksame Schutz der Kinder und Jugendlichen in der Einrichtung in Frage gestellt würden.
+
+Zur Abwehr von Gefahren für das Wohl der Kinder und Jugendlichen können die Grundstücke und Räume auch außerhalb der in Satz 1 genannten Zeit und auch, wenn diese zugleich einem Hausrecht der Bewohner unterliegen, betreten und Gespräche mit den Beschäftigten sowie den Kindern und Jugendlichen nach Maßgabe von Satz 1 geführt werden. Der Träger der Einrichtung hat die Maßnahmen nach den Sätzen 1 und 2 zu dulden.
 
 ### § 47 — Melde- und Dokumentationspflichten, Aufbewahrung von Unterlagen
 
@@ -917,6 +1272,8 @@ Eine Einrichtung ist eine auf gewisse Dauer und unter der Verantwortung eines Tr
 2. Ereignisse oder Entwicklungen, die geeignet sind, das Wohl der Kinder und Jugendlichen zu beeinträchtigen, sowie
 
 3. die bevorstehende Schließung der Einrichtung
+
+anzuzeigen. Änderungen der in Nummer 1 bezeichneten Angaben sowie der Konzeption sind der zuständigen Behörde unverzüglich, die Zahl der belegten Plätze ist jährlich einmal zu melden.
 
 (2) Der Träger einer erlaubnispflichtigen Einrichtung hat den Grundsätzen einer ordnungsgemäßen Buch- und Aktenführung entsprechend Aufzeichnungen über den Betrieb der Einrichtung und deren Ergebnisse anzufertigen sowie eine mindestens fünfjährige Aufbewahrung der einrichtungsbezogenen Aufzeichnungen sicherzustellen. Auf Verlangen der Betriebserlaubnisbehörde hat der Träger der Einrichtung den Nachweis der ordnungsgemäßen Buchführung zu erbringen; dies kann insbesondere durch die Bestätigung eines unabhängigen Steuer-, Wirtschafts- oder Buchprüfers erfolgen. Die Dokumentations- und Aufbewahrungspflicht umfasst auch die Unterlagen zu räumlichen, wirtschaftlichen und personellen Voraussetzungen nach § 45 Absatz 2 Satz 2 Nummer 2 sowie zur Belegung der Einrichtung.
 
@@ -960,6 +1317,8 @@ Das Nähere über die in diesem Abschnitt geregelten Aufgaben regelt das Landesr
 
 2. rechtskräftige gerichtliche Entscheidungen, die die elterliche Sorge ganz oder zum Teil der Mutter entziehen oder auf den Vater allein übertragen,
 
+dem nach § 87c Absatz 6 Satz 2 zuständigen Jugendamt zu den in § 58 genannten Zwecken unverzüglich mit. Mitzuteilen sind auch das Geburtsdatum und der Geburtsort des Kindes oder des Jugendlichen sowie der Name, den das Kind oder der Jugendliche zur Zeit der Beurkundung seiner Geburt geführt hat.
+
 ### § 51 — Beratung und Belehrung in Verfahren zur Annahme als Kind
 
 (1) Das Jugendamt hat im Verfahren zur Ersetzung der Einwilligung eines Elternteils in die Annahme nach § 1748 Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs den Elternteil über die Möglichkeit der Ersetzung der Einwilligung zu belehren. Es hat ihn darauf hinzuweisen, dass das Familiengericht die Einwilligung erst nach Ablauf von drei Monaten nach der Belehrung ersetzen darf. Der Belehrung bedarf es nicht, wenn der Elternteil seinen Aufenthaltsort ohne Hinterlassung seiner neuen Anschrift gewechselt hat und der Aufenthaltsort vom Jugendamt während eines Zeitraums von drei Monaten trotz angemessener Nachforschungen nicht ermittelt werden konnte; in diesem Fall beginnt die Frist mit der ersten auf die Belehrung oder auf die Ermittlung des Aufenthaltsorts gerichteten Handlung des Jugendamts. Die Fristen laufen frühestens fünf Monate nach der Geburt des Kindes ab.
@@ -991,6 +1350,8 @@ Das Nähere über die in diesem Abschnitt geregelten Aufgaben regelt das Landesr
 4. die Möglichkeit, eine Beistandschaft zu beantragen, sowie auf die Rechtsfolgen einer solchen Beistandschaft,
 
 5. die Möglichkeit der gemeinsamen elterlichen Sorge.
+
+Das Jugendamt hat der Mutter ein persönliches Gespräch anzubieten. Das Gespräch soll in der Regel in der persönlichen Umgebung der Mutter stattfinden, wenn diese es wünscht.
 
 (2) Das Angebot nach Absatz 1 kann vor der Geburt des Kindes erfolgen, wenn anzunehmen ist, dass seine Eltern bei der Geburt nicht miteinander verheiratet sein werden.
 
@@ -1110,6 +1471,8 @@ Das Nähere über die in diesem Abschnitt geregelten Aufgaben regelt das Landesr
 
 9. eine Erklärung des auf Unterhalt in Anspruch genommenen Elternteils nach § 252 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit aufzunehmen; § 129a der Zivilprozessordnung gilt entsprechend.
 
+Die Zuständigkeit der Notare, anderer Urkundspersonen oder sonstiger Stellen für öffentliche Beurkundungen bleibt unberührt.
+
 (2) Die Urkundsperson soll eine Beurkundung nicht vornehmen, wenn ihr in der betreffenden Angelegenheit die Vertretung eines Beteiligten obliegt.
 
 (3) Das Jugendamt hat geeignete Beamte und Angestellte zur Wahrnehmung der Aufgaben nach Absatz 1 zu ermächtigen. Die Länder können Näheres hinsichtlich der fachlichen Anforderungen an diese Personen regeln.
@@ -1142,7 +1505,15 @@ Aus Urkunden, die eine Verpflichtung nach § 59 Absatz 1 Satz 1 Nummer 3 oder 4 
 
 1. eine gesetzliche Bestimmung dies vorschreibt oder erlaubt oder
 
-2. ihre Erhebung bei der betroffenen Person nicht möglich ist oder die jeweilige Aufgabe ihrer Art nach eine Erhebung bei anderen erfordert, die Kenntnis der Daten aber erforderlich ist für a)die Feststellung der Voraussetzungen oder für die Erfüllung einer Leistung nach diesem Buch oderb)die Feststellung der Voraussetzungen für die Erstattung einer Leistung nach § 50 des Zehnten Buches oderc)die Wahrnehmung einer Aufgabe nach den §§ 42 bis 48a und nach § 52 oderd)die Erfüllung des Schutzauftrags bei Kindeswohlgefährdung nach § 8a oder die Gefährdungsabwendung nach § 4 des Gesetzes zur Kooperation und Information im Kinderschutz oder die Feststellung der Voraussetzungen oder für die Erfüllung einer Leistung nach diesem Buch oder die Feststellung der Voraussetzungen für die Erstattung einer Leistung nach § 50 des Zehnten Buches oder die Wahrnehmung einer Aufgabe nach den §§ 42 bis 48a und nach § 52 oder die Erfüllung des Schutzauftrags bei Kindeswohlgefährdung nach § 8a oder die Gefährdungsabwendung nach § 4 des Gesetzes zur Kooperation und Information im Kinderschutz oder
+2. ihre Erhebung bei der betroffenen Person nicht möglich ist oder die jeweilige Aufgabe ihrer Art nach eine Erhebung bei anderen erfordert, die Kenntnis der Daten aber erforderlich ist für
+
+a) die Feststellung der Voraussetzungen oder für die Erfüllung einer Leistung nach diesem Buch oder
+
+b) die Feststellung der Voraussetzungen für die Erstattung einer Leistung nach § 50 des Zehnten Buches oder
+
+c) die Wahrnehmung einer Aufgabe nach den §§ 42 bis 48a und nach § 52 oder
+
+d) die Erfüllung des Schutzauftrags bei Kindeswohlgefährdung nach § 8a oder die Gefährdungsabwendung nach § 4 des Gesetzes zur Kooperation und Information im Kinderschutz oder
 
 3. die Erhebung bei der betroffenen Person einen unverhältnismäßigen Aufwand erfordern würde und keine Anhaltspunkte dafür bestehen, dass schutzwürdige Interessen der betroffenen Person beeinträchtigt werden oder
 
@@ -1168,6 +1539,8 @@ Aus Urkunden, die eine Verpflichtung nach § 59 Absatz 1 Satz 1 Nummer 3 oder 4 
 
 (2c) Abweichend von Absatz 1 dürfen Sozialdaten übermittelt und verarbeitet werden, soweit dies für die Durchführung einer bestimmten wissenschaftlichen Analyse nach § 79a Absatz 2 erforderlich ist. Personenbezogene Daten sind zu anonymisieren. Die Übermittlung und Verarbeitung erfolgt in pseudonymisierter Form, wenn anonymisierte Daten nicht gleich geeignet zur Aufgabenerfüllung sind und die Aufgabenerfüllung von erheblichem öffentlichem Interesse ist.
 
+(2d) Abweichend von Absatz 1 dürfen das Ergebnis der Altersfeststellung aus dem Verfahren nach § 42f sowie, soweit der Vertreter der betroffenen Person einwilligt, die auf Grundlage von § 42f Absatz 1 Satz 1 erlangten Erkenntnisse dem Bundesamt für Migration und Flüchtlinge auf Ersuchen für die Erfüllung von Aufgaben nach § 5 Absatz 1 des Asylgesetzes übermittelt werden.
+
 (3) Sozialdaten dürfen beim Träger der öffentlichen Jugendhilfe zum Zwecke der Planung im Sinne des § 80 gespeichert oder genutzt werden; sie sind unverzüglich zu anonymisieren.
 
 (4) Erhält ein Träger der öffentlichen Jugendhilfe nach Maßgabe des § 4 Absatz 3 des Gesetzes zur Kooperation und Information im Kinderschutz Informationen und Daten, soll er gegenüber der meldenden Person ausschließlich mitteilen, ob sich die von ihr mitgeteilten gewichtigen Anhaltspunkte für die Gefährdung des Wohls des Kindes oder Jugendlichen bestätigt haben und ob das Jugendamt zur Abwendung der Gefährdung tätig geworden ist und noch tätig ist.
@@ -1189,6 +1562,8 @@ Aus Urkunden, die eine Verpflichtung nach § 59 Absatz 1 Satz 1 Nummer 3 oder 4 
 6. wenn dies für die Durchführung bestimmter wissenschaftlicher Vorhaben zur Erforschung möglicher politisch motivierter Adoptionsvermittlung in der DDR erforderlich ist. Vom Adoptionsverfahren betroffene Personen dürfen nicht kontaktiert werden; § 64 Absatz 2b Satz 1 und 2 gilt entsprechend, oder
 
 7. wenn dies zur Durchführung bestimmter wissenschaftlicher Analysen nach § 79a Absatz 2 erforderlich ist; § 64 Absatz 2c Satz 2 gilt entsprechend.
+
+Der Empfänger darf die Sozialdaten nur zu dem Zweck weitergeben oder übermitteln, zu dem er sie befugt erhalten hat.
 
 (2) § 35 Absatz 3 des Ersten Buches gilt auch, soweit ein behördeninternes Weitergabeverbot nach Absatz 1 besteht.
 
@@ -1226,6 +1601,8 @@ Zur Erfüllung der Aufgaben nach diesem Buch dürfen die öffentlichen Träger d
 
 (4) Mehrere örtliche Träger und mehrere überörtliche Träger können, auch wenn sie verschiedenen Ländern angehören, zur Durchführung einzelner Aufgaben gemeinsame Einrichtungen und Dienste errichten.
 
+> § 69 Abs. 3 idF d. Bek. v. 14.12.2006 I 3134: Niedersachsen - Abweichung durch § 9 Abs. 2 Gesetz zur Ausführung des Kinder- und Jugendhilfegesetzes (KJHGAG ND) idF d. Art. 12 G v. 15.12.2006, GVBl Nds 2006, 597 mWv 1.1.2007 (vgl. BGBl I 2009, 463) § 69 Abs. 3 idF d. Bek. v. 14.12.2006 I 3134: Bremen - Abweichung durch § 1 Abs. 1 u. 2 Erstes Gesetzes zur Ausführung des Achten Buches Sozialgesetzbuch - Gesetz zur Ausführung des Kinder- und Jugendhilfegesetzes im Lande Bremen (BremAGKJHG) idF d. Art. 1 G v. 20.10.2015, Brem.GBl. S. 471 mWv 23.10.2015 (vgl. BGBl I 2016, 2195)
+
 ### § 70 — Organisation des Jugendamts und des Landesjugendamts
 
 (1) Die Aufgaben des Jugendamts werden durch den Jugendhilfeausschuss und durch die Verwaltung des Jugendamts wahrgenommen.
@@ -1233,6 +1610,8 @@ Zur Erfüllung der Aufgaben nach diesem Buch dürfen die öffentlichen Träger d
 (2) Die Geschäfte der laufenden Verwaltung im Bereich der öffentlichen Jugendhilfe werden vom Leiter der Verwaltung der Gebietskörperschaft oder in seinem Auftrag vom Leiter der Verwaltung des Jugendamts im Rahmen der Satzung und der Beschlüsse der Vertretungskörperschaft und des Jugendhilfeausschusses geführt.
 
 (3) Die Aufgaben des Landesjugendamts werden durch den Landesjugendhilfeausschuss und durch die Verwaltung des Landesjugendamts im Rahmen der Satzung und der dem Landesjugendamt zur Verfügung gestellten Mittel wahrgenommen. Die Geschäfte der laufenden Verwaltung werden von dem Leiter der Verwaltung des Landesjugendamts im Rahmen der Satzung und der Beschlüsse des Landesjugendhilfeausschusses geführt.
+
+> § 70 Abs. 1 idF d. Bek. v. 14.12.2006 I 3134: Bremen - Abweichung durch § 2 Abs. 1 Erstes Gesetzes zur Ausführung des Achten Buches Sozialgesetzbuch - Gesetz zur Ausführung des Kinder- und Jugendhilfegesetzes im Lande Bremen (BremAGKJHG) idF d. Art. 1 G v. 20.10.2015, Brem.GBl. S. 471 mWv 23.10.2015 (vgl. BGBl I 2016, 2195) § 70 Abs. 3 idF d. Bek. v. 14.12.2006 I 3134: Bremen - Abweichung durch § 3 Abs. 1 Erstes Gesetzes zur Ausführung des Achten Buches Sozialgesetzbuch - Gesetz zur Ausführung des Kinder- und Jugendhilfegesetzes im Lande Bremen (BremAGKJHG) idF d. Art. 1 G v. 20.10.2015, Brem.GBl. S. 471 mWv 23.10.2015 (vgl. BGBl I 2016, 2195)
 
 ### § 71 — Jugendhilfeausschuss, Landesjugendhilfeausschuss
 
@@ -1284,7 +1663,13 @@ Zur Erfüllung der Aufgaben nach diesem Buch dürfen die öffentlichen Träger d
 
 2. das Datum des Führungszeugnisses und
 
-3. die Information, ob die das Führungszeugnis betreffende Person wegen einer der folgenden Straftaten rechtskräftig verurteilt worden ist: a)wegen einer in Absatz 1 Satz 1 genannten Straftat oderb)wegen einer nicht in Absatz 1 Satz 1 genannten Straftat, die die Person als ungeeignet im Umgang mit Kindern und Jugendlichen erscheinen lässt. wegen einer in Absatz 1 Satz 1 genannten Straftat oder wegen einer nicht in Absatz 1 Satz 1 genannten Straftat, die die Person als ungeeignet im Umgang mit Kindern und Jugendlichen erscheinen lässt.
+3. die Information, ob die das Führungszeugnis betreffende Person wegen einer der folgenden Straftaten rechtskräftig verurteilt worden ist:
+
+a) wegen einer in Absatz 1 Satz 1 genannten Straftat oder
+
+b) wegen einer nicht in Absatz 1 Satz 1 genannten Straftat, die die Person als ungeeignet im Umgang mit Kindern und Jugendlichen erscheinen lässt.
+
+Die Träger der öffentlichen und freien Jugendhilfe dürfen die gespeicherten Daten nur verarbeiten, soweit dies erforderlich ist, um die Eignung einer Person für diejenige Tätigkeit, die Anlass zu der Einsichtnahme in das Führungszeugnis gewesen ist, zu prüfen. Die Daten sind vor dem Zugriff Unbefugter zu schützen. Sie sind unverzüglich zu löschen, wenn die Person eine Tätigkeit nach Absatz 3 Satz 2 oder Absatz 4 Satz 2 nicht ausübt. Die Daten sind spätestens sechs Monate nach der letztmaligen Ausübung einer solchen Tätigkeit zu löschen.
 
 ## Zweiter Abschnitt: Zusammenarbeit mit der freien Jugendhilfe, ehrenamtliche Tätigkeit
 
@@ -1305,6 +1690,8 @@ In der Jugendhilfe ehrenamtlich tätige Personen sollen bei ihrer Tätigkeit ang
 4. eine angemessene Eigenleistung erbringt und
 
 5. die Gewähr für eine den Zielen des Grundgesetzes förderliche Arbeit bietet.
+
+Eine auf Dauer angelegte Förderung setzt in der Regel die Anerkennung als Träger der freien Jugendhilfe nach § 75 voraus.
 
 (2) Soweit von der freien Jugendhilfe Einrichtungen, Dienste und Veranstaltungen geschaffen werden, um die Gewährung von Leistungen nach diesem Buch zu ermöglichen, kann die Förderung von der Bereitschaft abhängig gemacht werden, diese Einrichtungen, Dienste und Veranstaltungen nach Maßgabe der Jugendhilfeplanung und unter Beachtung der in § 9 genannten Grundsätze anzubieten. § 4 Absatz 1 bleibt unberührt.
 
@@ -1364,9 +1751,21 @@ Die Träger der öffentlichen Jugendhilfe sollen die Bildung von Arbeitsgemeinsc
 
 3. Leistungen zur Unterstützung bei notwendiger Unterbringung des Kindes oder Jugendlichen zur Erfüllung der Schulpflicht (§ 21 Satz 2),
 
-4. Hilfe zur Erziehung a)in einer Tagesgruppe (§ 32),b)in einem Heim oder einer sonstigen betreuten Wohnform (§ 34) sowiec)in intensiver sozialpädagogischer Einzelbetreuung (§ 35), sofern sie außerhalb der eigenen Familie erfolgt,d)in sonstiger teilstationärer oder stationärer Form (§ 27), in einer Tagesgruppe (§ 32), in einem Heim oder einer sonstigen betreuten Wohnform (§ 34) sowie in intensiver sozialpädagogischer Einzelbetreuung (§ 35), sofern sie außerhalb der eigenen Familie erfolgt, in sonstiger teilstationärer oder stationärer Form (§ 27),
+4. Hilfe zur Erziehung
 
-5. Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche in a)anderen teilstationären Einrichtungen (§ 35a Absatz 2 Nummer 2 Alternative 2),b)Einrichtungen über Tag und Nacht sowie sonstigen Wohnformen (§ 35a Absatz 2 Nummer 4), anderen teilstationären Einrichtungen (§ 35a Absatz 2 Nummer 2 Alternative 2), Einrichtungen über Tag und Nacht sowie sonstigen Wohnformen (§ 35a Absatz 2 Nummer 4),
+a) in einer Tagesgruppe (§ 32),
+
+b) in einem Heim oder einer sonstigen betreuten Wohnform (§ 34) sowie
+
+c) in intensiver sozialpädagogischer Einzelbetreuung (§ 35), sofern sie außerhalb der eigenen Familie erfolgt,
+
+d) in sonstiger teilstationärer oder stationärer Form (§ 27),
+
+5. Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche in
+
+a) anderen teilstationären Einrichtungen (§ 35a Absatz 2 Nummer 2 Alternative 2),
+
+b) Einrichtungen über Tag und Nacht sowie sonstigen Wohnformen (§ 35a Absatz 2 Nummer 4),
 
 6. Hilfe für junge Volljährige (§ 41), sofern diese den in den Nummern 4 und 5 genannten Leistungen entspricht, sowie
 
@@ -1383,6 +1782,8 @@ Die Träger der öffentlichen Jugendhilfe sollen die Bildung von Arbeitsgemeinsc
 2. differenzierte Entgelte für die Leistungsangebote und die betriebsnotwendigen Investitionen (Entgeltvereinbarung) und
 
 3. Grundsätze und Maßstäbe für die Bewertung der Qualität der Leistungsangebote sowie über geeignete Maßnahmen zu ihrer Gewährleistung (Qualitätsentwicklungsvereinbarung)
+
+abgeschlossen worden sind; dazu zählen auch die Qualitätsmerkmale nach § 79a Absatz 1 Satz 2 und die Mitwirkung an bestimmten wissenschaftlichen Analysen nach § 79a Absatz 2.
 
 (2) Die Vereinbarungen sind mit den Trägern abzuschließen, die unter Berücksichtigung der Grundsätze der Leistungsfähigkeit, Wirtschaftlichkeit und Sparsamkeit zur Erbringung der Leistung geeignet sind. Vereinbarungen über die Erbringung von Auslandsmaßnahmen dürfen nur mit solchen Trägern abgeschlossen werden, die die Maßgaben nach § 38 Absatz 2 Nummer 2 Buchstabe a bis d erfüllen.
 
@@ -1401,6 +1802,8 @@ Die Träger der öffentlichen Jugendhilfe sollen die Bildung von Arbeitsgemeinsc
 4. die Qualifikation des Personals sowie
 
 5. die betriebsnotwendigen Anlagen der Einrichtung
+
+festlegen. In die Vereinbarung ist aufzunehmen, unter welchen Voraussetzungen der Träger der Einrichtung sich zur Erbringung von Leistungen verpflichtet. Der Träger muss gewährleisten, dass die Leistungsangebote zur Erbringung von Leistungen nach § 78a Absatz 1 geeignet sowie ausreichend, zweckmäßig und wirtschaftlich sind.
 
 (2) Die Entgelte müssen leistungsgerecht sein. Grundlage der Entgeltvereinbarung sind die in der Leistungs- und der Qualitätsentwicklungsvereinbarung festgelegten Leistungs- und Qualitätsmerkmale. Eine Erhöhung der Vergütung für Investitionen kann nur dann verlangt werden, wenn der zuständige Träger der öffentlichen Jugendhilfe der Investitionsmaßnahme vorher zugestimmt hat. Förderungen aus öffentlichen Mitteln sind anzurechnen.
 
@@ -1460,6 +1863,8 @@ Die kommunalen Spitzenverbände auf Landesebene schließen mit den Verbänden de
 
 3. eine kontinuierliche Qualitätsentwicklung nach Maßgabe von § 79a erfolgt.
 
+Von den für die Jugendhilfe bereitgestellten Mitteln haben sie einen angemessenen Anteil für die Jugendarbeit zu verwenden.
+
 (3) Die Träger der öffentlichen Jugendhilfe haben für eine ausreichende Ausstattung der Jugendämter und der Landesjugendämter einschließlich der Möglichkeit der Nutzung digitaler Geräte zu sorgen; hierzu gehört auch eine dem Bedarf entsprechende Zahl von Fachkräften. Zur Planung und Bereitstellung einer bedarfsgerechten Personalausstattung ist ein Verfahren zur Personalbemessung zu nutzen.
 
 ### § 79a — Qualitätsentwicklung in der Kinder- und Jugendhilfe
@@ -1473,6 +1878,8 @@ Die kommunalen Spitzenverbände auf Landesebene schließen mit den Verbänden de
 3. den Prozess der Gefährdungseinschätzung nach § 8a,
 
 4. die Zusammenarbeit mit anderen Institutionen
+
+weiterzuentwickeln, anzuwenden und regelmäßig zu überprüfen. Dazu zählen auch Qualitätsmerkmale für den Schutz vor Gewalt und Ausbeutung von Kindern und Jugendlichen bei der Aufgabenwahrnehmung sowie für die inklusive Ausrichtung der Aufgabenwahrnehmung und für die Berücksichtigung der spezifischen Bedürfnisse von jungen Menschen mit Behinderungen sowie für die Sicherung der Rechte von Kindern und Jugendlichen in Einrichtungen und in Familienpflege. Die Träger der öffentlichen Jugendhilfe orientieren sich dabei an den fachlichen Empfehlungen der nach § 85 Absatz 2 zuständigen Behörden, insbesondere zur Entwicklung, Anwendung und Überprüfung von Konzepten zum Schutz vor Gewalt und Ausbeutung, und an bereits angewandten Grundsätzen und Maßstäben für die Bewertung der Qualität sowie Maßnahmen zu ihrer Gewährleistung.
 
 (2) Die Träger der öffentlichen Jugendhilfe sollen bestimmte wissenschaftliche Analysen der Wahrnehmung von Aufgaben nach § 2 durch geeignete Dritte veranlassen, wenn dies erforderlich ist zur Überprüfung und Weiterentwicklung von Grundsätzen und Maßstäben für die Bewertung der Qualität sowie geeigneter Maßnahmen zu ihrer Gewährleistung nach Absatz 1 für den Schutz vor Gewalt und Ausbeutung von Kindern und Jugendlichen. Zur Erfüllung dieser Aufgabe sind die betreffenden Akten bei den Trägern der öffentlichen Jugendhilfe für einen angemessenen Zeitraum aufzubewahren.
 
@@ -1535,6 +1942,8 @@ Die Träger der öffentlichen Jugendhilfe haben mit anderen Stellen und öffentl
 12. Einrichtungen der Ausbildung für Fachkräfte, der Weiterbildung und der Forschung und
 
 13. Einrichtungen, die auf örtlicher Ebene Familien und den sozialen Zusammenhalt zwischen den Generationen stärken (Mehrgenerationenhäuser),
+
+im Rahmen ihrer Aufgaben und Befugnisse zusammenzuarbeiten.
 
 ## Sechstes Kapitel: Zentrale Aufgaben
 
@@ -1752,6 +2161,8 @@ Ist für die örtliche Zuständigkeit nach den §§ 86, 86a oder 86b der tatsäc
 
 2. sich die örtliche Zuständigkeit nach dem tatsächlichen Aufenthalt dieser Person oder nach der Zuweisungsentscheidung der zuständigen Landesbehörde richtet.
 
+Als Tag der Einreise gilt der Tag des Grenzübertritts, sofern dieser amtlich festgestellt wurde, oder der Tag, an dem der Aufenthalt im Inland erstmals festgestellt wurde, andernfalls der Tag der ersten Vorsprache bei einem Jugendamt. Die Erstattungspflicht nach Satz 1 bleibt unberührt, wenn die Person um Asyl nachsucht oder einen Asylantrag stellt.
+
 (2) Ist die Person im Inland geboren, so ist das Land erstattungspflichtig, in dessen Bereich die Person geboren ist.
 
 (3) (weggefallen)
@@ -1794,11 +2205,21 @@ Durch Landesrecht können die Aufgaben des Landes und des überörtlichen Träge
 
 3. der Förderung von Kindern in Tageseinrichtungen und Kindertagespflege nach den §§ 22 bis 24
 
+können Kostenbeiträge festgesetzt werden.
+
 (2) In den Fällen des Absatzes 1 Nummer 1 und 2 kann der Kostenbeitrag auf Antrag ganz oder teilweise erlassen oder ein Teilnahmebeitrag auf Antrag ganz oder teilweise vom Träger der öffentlichen Jugendhilfe übernommen werden, wenn
 
-1. die Belastung a)dem Kind oder dem Jugendlichen und seinen Eltern oderb)dem jungen Volljährigennicht zuzumuten ist und dem Kind oder dem Jugendlichen und seinen Eltern oder dem jungen Volljährigen
+1. die Belastung
+
+a) dem Kind oder dem Jugendlichen und seinen Eltern oder
+
+b) dem jungen Volljährigen
+
+nicht zuzumuten ist und
 
 2. die Förderung für die Entwicklung des jungen Menschen erforderlich ist.
+
+Lebt das Kind oder der Jugendliche nur mit einem Elternteil zusammen, so tritt dieser an die Stelle der Eltern. Für die Feststellung der zumutbaren Belastung gelten die §§ 82 bis 85, 87, 88 und 92 Absatz 1 Satz 1 und Absatz 2 des Zwölften Buches entsprechend, soweit nicht Landesrecht eine andere Regelung trifft. Bei der Einkommensberechnung bleiben das Baukindergeld des Bundes sowie die Eigenheimzulage nach dem Eigenheimzulagengesetz außer Betracht.
 
 (3) Im Fall des Absatzes 1 Nummer 3 sind Kostenbeiträge zu staffeln. Als Kriterien für die Staffelung können insbesondere das Einkommen der Eltern, die Anzahl der kindergeldberechtigten Kinder in der Familie und die tägliche Betreuungszeit des Kindes berücksichtigt werden. Werden die Kostenbeiträge nach dem Einkommen berechnet, bleibt das Baukindergeld des Bundes außer Betracht. Darüber hinaus können weitere Kriterien berücksichtigt werden.
 
@@ -1818,7 +2239,15 @@ Durch Landesrecht können die Aufgaben des Landes und des überörtlichen Träge
 
 4. der Unterstützung bei notwendiger Unterbringung junger Menschen zur Erfüllung der Schulpflicht und zum Abschluss der Schulausbildung (§ 21),
 
-5. der Hilfe zur Erziehung a)in Vollzeitpflege (§ 33),b)in einem Heim oder einer sonstigen betreuten Wohnform (§ 34),c)in intensiver sozialpädagogischer Einzelbetreuung (§ 35), sofern sie außerhalb des Elternhauses erfolgt,d)auf der Grundlage von § 27 in stationärer Form, in Vollzeitpflege (§ 33), in einem Heim oder einer sonstigen betreuten Wohnform (§ 34), in intensiver sozialpädagogischer Einzelbetreuung (§ 35), sofern sie außerhalb des Elternhauses erfolgt, auf der Grundlage von § 27 in stationärer Form,
+5. der Hilfe zur Erziehung
+
+a) in Vollzeitpflege (§ 33),
+
+b) in einem Heim oder einer sonstigen betreuten Wohnform (§ 34),
+
+c) in intensiver sozialpädagogischer Einzelbetreuung (§ 35), sofern sie außerhalb des Elternhauses erfolgt,
+
+d) auf der Grundlage von § 27 in stationärer Form,
 
 6. der Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche durch geeignete Pflegepersonen sowie in Einrichtungen über Tag und Nacht und in sonstigen Wohnformen (§ 35a Absatz 2 Nummer 3 und 4),
 
@@ -1872,6 +2301,8 @@ Durch Landesrecht können die Aufgaben des Landes und des überörtlichen Träge
 
 2. monatliche Leistungen nach § 122 des Dritten Buches bis zu einer Höhe des in § 123 Satz 1 Nummer 2, § 124 Nummer 2 und § 125 des Dritten Buches genannten Betrages.
 
+Kindergeld und Leistungen, die auf Grund öffentlich-rechtlicher Vorschriften zu einem ausdrücklich genannten Zweck erbracht werden, sind nicht als Einkommen zu berücksichtigen.
+
 (2) Von dem Einkommen sind abzusetzen
 
 1. auf das Einkommen gezahlte Steuern und
@@ -1887,6 +2318,8 @@ Durch Landesrecht können die Aufgaben des Landes und des überörtlichen Träge
 2. die mit der Erzielung des Einkommens verbundenen notwendigen Ausgaben,
 
 3. Schuldverpflichtungen.
+
+Die kostenbeitragspflichtige Person muss die Belastungen nachweisen.
 
 (4) Maßgeblich ist das durchschnittliche Monatseinkommen, das die kostenbeitragspflichtige Person in dem Kalenderjahr erzielt hat, welches dem jeweiligen Kalenderjahr der Leistung oder Maßnahme vorangeht. Auf Antrag der kostenbeitragspflichtigen Person wird dieses Einkommen nachträglich durch das durchschnittliche Monatseinkommen ersetzt, welches die Person in dem jeweiligen Kalenderjahr der Leistung oder Maßnahme erzielt hat. Der Antrag kann innerhalb eines Jahres nach Ablauf dieses Kalenderjahres gestellt werden. Macht die kostenbeitragspflichtige Person glaubhaft, dass die Heranziehung zu den Kosten aus dem Einkommen nach Satz 1 in einem bestimmten Zeitraum eine besondere Härte für sie ergäbe, wird vorläufig von den glaubhaft gemachten, dem Zeitraum entsprechenden Monatseinkommen ausgegangen; endgültig ist in diesem Fall das nach Ablauf des Kalenderjahres zu ermittelnde durchschnittliche Monatseinkommen dieses Jahres maßgeblich.
 
@@ -1956,7 +2389,13 @@ Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebüh
 
 3. Personen, die mit öffentlichen Mitteln geförderte Kindertagespflege gemeinsam oder auf Grund einer Erlaubnis nach § 43 Absatz 3 Satz 3 in Pflegestellen durchführen, und die von diesen betreuten Kinder,
 
-4. die Empfänger a)der Hilfe zur Erziehung,b)der Hilfe für junge Volljährige undc)der Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche, der Hilfe zur Erziehung, der Hilfe für junge Volljährige und der Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche,
+4. die Empfänger
+
+a) der Hilfe zur Erziehung,
+
+b) der Hilfe für junge Volljährige und
+
+c) der Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche,
 
 5. Kinder und Jugendliche, zu deren Schutz vorläufige Maßnahmen getroffen worden sind,
 
@@ -1976,17 +2415,61 @@ Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebüh
 
 13. Gefährdungseinschätzungen nach § 8a
 
+als Bundesstatistik durchzuführen.
+
 (2) Zur Verfolgung der gesellschaftlichen Entwicklung im Bereich der elterlichen Sorge sind im Rahmen der Kinder- und Jugendhilfestatistik auch laufende Erhebungen über Sorgeerklärungen durchzuführen.
 
 ### § 99 — Erhebungsmerkmale
 
 (1) Erhebungsmerkmale bei den Erhebungen über Hilfe zur Erziehung nach den §§ 27 bis 35, Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche nach § 35a und Hilfe für junge Volljährige nach § 41 sind
 
-1. im Hinblick auf die Hilfe a)Art des Trägers des Hilfe durchführenden Dienstes oder der Hilfe durchführenden Einrichtung sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit,b)Art der Hilfe,c)Ort der Durchführung der Hilfe,d)Monat und Jahr des Beginns und Endes sowie Fortdauer der Hilfe,e)familienrichterliche Entscheidungen zu Beginn der Hilfe,f)Intensität der Hilfe,g)Hilfe anregende Institutionen oder Personen,h)Gründe für die Hilfegewährung,i)Grund für die Beendigung der Hilfe,j)vorangegangene Gefährdungseinschätzung nach § 8a Absatz 1,k)Einleitung der Hilfe im Anschluss an eine vorläufige Maßnahme zum Schutz von Kindern und Jugendlichen im Fall des § 42 Absatz 1 Satz 1,l)gleichzeitige Inanspruchnahme einer weiteren Hilfe zur Erziehung, Hilfe für junge Volljährige oder Eingliederungshilfe bei einer seelischen Behinderung oder einer drohenden seelischen Behinderung sowie Art des Trägers des Hilfe durchführenden Dienstes oder der Hilfe durchführenden Einrichtung sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit, Art der Hilfe, Ort der Durchführung der Hilfe, Monat und Jahr des Beginns und Endes sowie Fortdauer der Hilfe, familienrichterliche Entscheidungen zu Beginn der Hilfe, Intensität der Hilfe, Hilfe anregende Institutionen oder Personen, Gründe für die Hilfegewährung, Grund für die Beendigung der Hilfe, vorangegangene Gefährdungseinschätzung nach § 8a Absatz 1, Einleitung der Hilfe im Anschluss an eine vorläufige Maßnahme zum Schutz von Kindern und Jugendlichen im Fall des § 42 Absatz 1 Satz 1, gleichzeitige Inanspruchnahme einer weiteren Hilfe zur Erziehung, Hilfe für junge Volljährige oder Eingliederungshilfe bei einer seelischen Behinderung oder einer drohenden seelischen Behinderung sowie
+1. im Hinblick auf die Hilfe
 
-2. im Hinblick auf junge Menschen a)Geschlecht,b)Geburtsmonat und Geburtsjahr,c)Lebenssituation bei Beginn der Hilfe,d)ausländische Herkunft mindestens eines Elternteils,e)Deutsch als in der Familie vorrangig gesprochene Sprache,f)anschließender Aufenthalt,g)nachfolgende Hilfe; Geschlecht, Geburtsmonat und Geburtsjahr, Lebenssituation bei Beginn der Hilfe, ausländische Herkunft mindestens eines Elternteils, Deutsch als in der Familie vorrangig gesprochene Sprache, anschließender Aufenthalt, nachfolgende Hilfe;
+a) Art des Trägers des Hilfe durchführenden Dienstes oder der Hilfe durchführenden Einrichtung sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit,
 
-3. bei sozialpädagogischer Familienhilfe nach § 31 und anderen familienorientierten Hilfen nach § 27 zusätzlich zu den unter den Nummern 1 und 2 genannten Merkmalen a)Geschlecht, Geburtsmonat und Geburtsjahr der in der Familie lebenden jungen Menschen sowieb)Zahl der außerhalb der Familie lebenden Kinder und Jugendlichen; Geschlecht, Geburtsmonat und Geburtsjahr der in der Familie lebenden jungen Menschen sowie Zahl der außerhalb der Familie lebenden Kinder und Jugendlichen;
+b) Art der Hilfe,
+
+c) Ort der Durchführung der Hilfe,
+
+d) Monat und Jahr des Beginns und Endes sowie Fortdauer der Hilfe,
+
+e) familienrichterliche Entscheidungen zu Beginn der Hilfe,
+
+f) Intensität der Hilfe,
+
+g) Hilfe anregende Institutionen oder Personen,
+
+h) Gründe für die Hilfegewährung,
+
+i) Grund für die Beendigung der Hilfe,
+
+j) vorangegangene Gefährdungseinschätzung nach § 8a Absatz 1,
+
+k) Einleitung der Hilfe im Anschluss an eine vorläufige Maßnahme zum Schutz von Kindern und Jugendlichen im Fall des § 42 Absatz 1 Satz 1,
+
+l) gleichzeitige Inanspruchnahme einer weiteren Hilfe zur Erziehung, Hilfe für junge Volljährige oder Eingliederungshilfe bei einer seelischen Behinderung oder einer drohenden seelischen Behinderung sowie
+
+2. im Hinblick auf junge Menschen
+
+a) Geschlecht,
+
+b) Geburtsmonat und Geburtsjahr,
+
+c) Lebenssituation bei Beginn der Hilfe,
+
+d) ausländische Herkunft mindestens eines Elternteils,
+
+e) Deutsch als in der Familie vorrangig gesprochene Sprache,
+
+f) anschließender Aufenthalt,
+
+g) nachfolgende Hilfe;
+
+3. bei sozialpädagogischer Familienhilfe nach § 31 und anderen familienorientierten Hilfen nach § 27 zusätzlich zu den unter den Nummern 1 und 2 genannten Merkmalen
+
+a) Geschlecht, Geburtsmonat und Geburtsjahr der in der Familie lebenden jungen Menschen sowie
+
+b) Zahl der außerhalb der Familie lebenden Kinder und Jugendlichen;
 
 4. für Hilfen außerhalb des Elternhauses nach § 27 Absatz 1, 3 und 4, den §§ 29 und 30, 32 bis 35a und 41 zusätzlich zu den unter den Nummern 1 und 2 genannten Merkmalen der Schulbesuch sowie das Ausbildungsverhältnis.
 
@@ -1998,11 +2481,37 @@ Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebüh
 
 (3) Erhebungsmerkmale bei den Erhebungen über die Annahme als Kind sind
 
-1. angenommene Kinder und Jugendliche, gegliedert a)nach nationaler Adoption und internationaler Adoption nach § 2a des Adoptionsvermittlungsgesetzes,b)nach Geschlecht, Geburtsdatum, Staatsangehörigkeit und Art des Trägers des Adoptionsvermittlungsdienstes, Datum des Adoptionsbeschlusses,c)nach Herkunft des angenommenen Kindes, Art der Unterbringung vor der Adoptionspflege, Geschlecht und Familienstand der Eltern oder des sorgeberechtigten Elternteils oder Tod der Eltern zu Beginn der Adoptionspflege sowie Ersetzung der Einwilligung zur Annahme als Kind,d)zusätzlich bei nationalen Adoptionen nach Datum des Beginns und Endes der Adoptionspflege und bei Unterbringung vor der Adoptionspflege in Pflegefamilien nach Datum des Beginns und Endes dieser Unterbringung sowie bei Annahme durch die vorherige Pflegefamilie nach Datum des Beginns und Endes dieser Unterbringung,e)zusätzlich bei der internationalen Adoption (§ 2a des Adoptionsvermittlungsgesetzes) nach Staatsangehörigkeit vor Ausspruch der Adoption, nach Herkunftsland und gewöhnlichem Aufenthalt vor der Adoption sowie nach Ausspruch der Adoption im Ausland oder Inland,f)nach Staatsangehörigkeit, Geschlecht und Familienstand der oder des Annehmenden sowie nach dem Verwandtschaftsverhältnis zu dem Kind, nach nationaler Adoption und internationaler Adoption nach § 2a des Adoptionsvermittlungsgesetzes, nach Geschlecht, Geburtsdatum, Staatsangehörigkeit und Art des Trägers des Adoptionsvermittlungsdienstes, Datum des Adoptionsbeschlusses, nach Herkunft des angenommenen Kindes, Art der Unterbringung vor der Adoptionspflege, Geschlecht und Familienstand der Eltern oder des sorgeberechtigten Elternteils oder Tod der Eltern zu Beginn der Adoptionspflege sowie Ersetzung der Einwilligung zur Annahme als Kind, zusätzlich bei nationalen Adoptionen nach Datum des Beginns und Endes der Adoptionspflege und bei Unterbringung vor der Adoptionspflege in Pflegefamilien nach Datum des Beginns und Endes dieser Unterbringung sowie bei Annahme durch die vorherige Pflegefamilie nach Datum des Beginns und Endes dieser Unterbringung, zusätzlich bei der internationalen Adoption (§ 2a des Adoptionsvermittlungsgesetzes) nach Staatsangehörigkeit vor Ausspruch der Adoption, nach Herkunftsland und gewöhnlichem Aufenthalt vor der Adoption sowie nach Ausspruch der Adoption im Ausland oder Inland, nach Staatsangehörigkeit, Geschlecht und Familienstand der oder des Annehmenden sowie nach dem Verwandtschaftsverhältnis zu dem Kind,
+1. angenommene Kinder und Jugendliche, gegliedert
 
-2. die Zahl der a)ausgesprochenen und aufgehobenen Annahmen sowie der abgebrochenen Adoptionspflegen, gegliedert nach Art des Trägers des Adoptionsvermittlungsdienstes,b)vorgemerkten Adoptionsbewerber, die zur Annahme als Kind vorgemerkten und in Adoptionspflege untergebrachten Kinder und Jugendlichen zusätzlich nach ihrem Geschlecht, gegliedert nach Art des Trägers des Adoptionsvermittlungsdienstes, ausgesprochenen und aufgehobenen Annahmen sowie der abgebrochenen Adoptionspflegen, gegliedert nach Art des Trägers des Adoptionsvermittlungsdienstes, vorgemerkten Adoptionsbewerber, die zur Annahme als Kind vorgemerkten und in Adoptionspflege untergebrachten Kinder und Jugendlichen zusätzlich nach ihrem Geschlecht, gegliedert nach Art des Trägers des Adoptionsvermittlungsdienstes,
+a) nach nationaler Adoption und internationaler Adoption nach § 2a des Adoptionsvermittlungsgesetzes,
 
-3. bei Anerkennungs- und Wirkungsfeststellung einer ausländischen Adoptionsentscheidung nach § 2 des Adoptionswirkungsgesetzes sowie eines Umwandlungsausspruchs nach § 3 des Adoptionswirkungsgesetzes die Zahl der a)eingeleiteten Verfahren nach den §§ 2 und 3 des Adoptionswirkungsgesetzes,b)beendeten Verfahren nach den §§ 2 und 3 des Adoptionswirkungsgesetzes, die ausländische Adoptionen nach § 2a des Adoptionsvermittlungsgesetzes zum Gegenstand haben, gegliedert nach aa)dem Ergebnis des Verfahrens im Hinblick auf eine erfolgte und nicht erfolgte Vermittlung nach § 2a Absatz 2 des Adoptionsvermittlungsgesetzes,bb)dem Vorliegen einer Bescheinigung nach Artikel 23 des Haager Übereinkommens vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption undcc)der Verfahrensdauer. eingeleiteten Verfahren nach den §§ 2 und 3 des Adoptionswirkungsgesetzes, beendeten Verfahren nach den §§ 2 und 3 des Adoptionswirkungsgesetzes, die ausländische Adoptionen nach § 2a des Adoptionsvermittlungsgesetzes zum Gegenstand haben, gegliedert nach aa)dem Ergebnis des Verfahrens im Hinblick auf eine erfolgte und nicht erfolgte Vermittlung nach § 2a Absatz 2 des Adoptionsvermittlungsgesetzes,bb)dem Vorliegen einer Bescheinigung nach Artikel 23 des Haager Übereinkommens vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption undcc)der Verfahrensdauer. dem Ergebnis des Verfahrens im Hinblick auf eine erfolgte und nicht erfolgte Vermittlung nach § 2a Absatz 2 des Adoptionsvermittlungsgesetzes, dem Vorliegen einer Bescheinigung nach Artikel 23 des Haager Übereinkommens vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption und der Verfahrensdauer.
+b) nach Geschlecht, Geburtsdatum, Staatsangehörigkeit und Art des Trägers des Adoptionsvermittlungsdienstes, Datum des Adoptionsbeschlusses,
+
+c) nach Herkunft des angenommenen Kindes, Art der Unterbringung vor der Adoptionspflege, Geschlecht und Familienstand der Eltern oder des sorgeberechtigten Elternteils oder Tod der Eltern zu Beginn der Adoptionspflege sowie Ersetzung der Einwilligung zur Annahme als Kind,
+
+d) zusätzlich bei nationalen Adoptionen nach Datum des Beginns und Endes der Adoptionspflege und bei Unterbringung vor der Adoptionspflege in Pflegefamilien nach Datum des Beginns und Endes dieser Unterbringung sowie bei Annahme durch die vorherige Pflegefamilie nach Datum des Beginns und Endes dieser Unterbringung,
+
+e) zusätzlich bei der internationalen Adoption (§ 2a des Adoptionsvermittlungsgesetzes) nach Staatsangehörigkeit vor Ausspruch der Adoption, nach Herkunftsland und gewöhnlichem Aufenthalt vor der Adoption sowie nach Ausspruch der Adoption im Ausland oder Inland,
+
+f) nach Staatsangehörigkeit, Geschlecht und Familienstand der oder des Annehmenden sowie nach dem Verwandtschaftsverhältnis zu dem Kind,
+
+2. die Zahl der
+
+a) ausgesprochenen und aufgehobenen Annahmen sowie der abgebrochenen Adoptionspflegen, gegliedert nach Art des Trägers des Adoptionsvermittlungsdienstes,
+
+b) vorgemerkten Adoptionsbewerber, die zur Annahme als Kind vorgemerkten und in Adoptionspflege untergebrachten Kinder und Jugendlichen zusätzlich nach ihrem Geschlecht, gegliedert nach Art des Trägers des Adoptionsvermittlungsdienstes,
+
+3. bei Anerkennungs- und Wirkungsfeststellung einer ausländischen Adoptionsentscheidung nach § 2 des Adoptionswirkungsgesetzes sowie eines Umwandlungsausspruchs nach § 3 des Adoptionswirkungsgesetzes die Zahl der
+
+a) eingeleiteten Verfahren nach den §§ 2 und 3 des Adoptionswirkungsgesetzes,
+
+b) beendeten Verfahren nach den §§ 2 und 3 des Adoptionswirkungsgesetzes, die ausländische Adoptionen nach § 2a des Adoptionsvermittlungsgesetzes zum Gegenstand haben, gegliedert nach
+
+aa) dem Ergebnis des Verfahrens im Hinblick auf eine erfolgte und nicht erfolgte Vermittlung nach § 2a Absatz 2 des Adoptionsvermittlungsgesetzes,
+
+bb) dem Vorliegen einer Bescheinigung nach Artikel 23 des Haager Übereinkommens vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption und
+
+cc) der Verfahrensdauer.
 
 (4) Erhebungsmerkmal bei den Erhebungen über die Amtspflegschaft und die Amtsvormundschaft sowie die Beistandschaft ist die Zahl der Kinder und Jugendlichen unter
 
@@ -2013,6 +2522,8 @@ Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebüh
 3. bestellter Amtspflegschaft sowie
 
 4. Beistandschaft,
+
+gegliedert nach Geschlecht, Art des Tätigwerdens des Jugendamts sowie nach deutscher und ausländischer Staatsangehörigkeit (Deutsche/Ausländer).
 
 (5) Erhebungsmerkmal bei den Erhebungen über
 
@@ -2038,19 +2549,73 @@ Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebüh
 
 4. die elterliche Sorge ganz oder teilweise entzogen und auf das Jugendamt oder einen Dritten als Vormund oder Pfleger übertragen worden ist,
 
+gegliedert nach Geschlecht, Altersgruppen und zusätzlich bei Nummer 4 nach dem Umfang der übertragenen Angelegenheit. Zusätzlich sind die Fälle nach Geschlecht und Altersgruppen zu melden, in denen das Jugendamt insbesondere nach § 8a Absatz 2 Satz 1 oder § 42 Absatz 3 Satz 2 Nummer 2 das Familiengericht anruft, weil es dessen Tätigwerden für erforderlich hält.
+
 (7) Erhebungsmerkmale bei den Erhebungen über Kinder und tätige Personen in Tageseinrichtungen sind
 
-1. die Einrichtungen, gegliedert nach a)der Art und Rechtsform des Trägers sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit sowie besonderen Merkmalen,b)der Zahl der genehmigten Plätze,c)der Art und Anzahl der Gruppen,d)die Anzahl der Kinder insgesamt,e)Anzahl der Schließtage an regulären Öffnungstagen im vorangegangenen Jahr sowief)Öffnungszeiten, der Art und Rechtsform des Trägers sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit sowie besonderen Merkmalen, der Zahl der genehmigten Plätze, der Art und Anzahl der Gruppen, die Anzahl der Kinder insgesamt, Anzahl der Schließtage an regulären Öffnungstagen im vorangegangenen Jahr sowie Öffnungszeiten,
+1. die Einrichtungen, gegliedert nach
 
-2. für jede dort tätige Person a)Geschlecht und Beschäftigungsumfang,b)für das pädagogisch und in der Verwaltung tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung und Arbeitsbereiche einschließlich Gruppenzugehörigkeit, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung, Geschlecht und Beschäftigungsumfang, für das pädagogisch und in der Verwaltung tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung und Arbeitsbereiche einschließlich Gruppenzugehörigkeit, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung,
+a) der Art und Rechtsform des Trägers sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit sowie besonderen Merkmalen,
 
-3. für die dort geförderten Kinder a)Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch und Klassenstufe,b)ausländische Herkunft mindestens eines Elternteils,c)Deutsch als in der Familie vorrangig gesprochene Sprache,d)Betreuungszeit und Mittagsverpflegung,e)Eingliederungshilfe,f)Gruppenzugehörigkeit,g)Monat und Jahr der Aufnahme in der Tageseinrichtung. Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch und Klassenstufe, ausländische Herkunft mindestens eines Elternteils, Deutsch als in der Familie vorrangig gesprochene Sprache, Betreuungszeit und Mittagsverpflegung, Eingliederungshilfe, Gruppenzugehörigkeit, Monat und Jahr der Aufnahme in der Tageseinrichtung.
+b) der Zahl der genehmigten Plätze,
+
+c) der Art und Anzahl der Gruppen,
+
+d) die Anzahl der Kinder insgesamt,
+
+e) Anzahl der Schließtage an regulären Öffnungstagen im vorangegangenen Jahr sowie
+
+f) Öffnungszeiten,
+
+2. für jede dort tätige Person
+
+a) Geschlecht und Beschäftigungsumfang,
+
+b) für das pädagogisch und in der Verwaltung tätige Personal zusätzlich Geburtsmonat und Geburtsjahr, die Art des Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung und Arbeitsbereiche einschließlich Gruppenzugehörigkeit, Monat und Jahr des Beginns der Tätigkeit in der derzeitigen Einrichtung,
+
+3. für die dort geförderten Kinder
+
+a) Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch und Klassenstufe,
+
+b) ausländische Herkunft mindestens eines Elternteils,
+
+c) Deutsch als in der Familie vorrangig gesprochene Sprache,
+
+d) Betreuungszeit und Mittagsverpflegung,
+
+e) Eingliederungshilfe,
+
+f) Gruppenzugehörigkeit,
+
+g) Monat und Jahr der Aufnahme in der Tageseinrichtung.
 
 (7a) Erhebungsmerkmale bei den Erhebungen über Kinder in mit öffentlichen Mitteln geförderter Kindertagespflege sowie die die Kindertagespflege durchführenden Personen sind:
 
-1. für jede tätige Person a)Geschlecht, Geburtsmonat und Geburtsjahr,b)Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung, Geschlecht, Geburtsmonat und Geburtsjahr, Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung,
+1. für jede tätige Person
 
-2. für die dort geförderten Kinder a)Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch,b)ausländische Herkunft mindestens eines Elternteils,c)Deutsch als in der Familie vorrangig gesprochene Sprache,d)Betreuungszeit und Mittagsverpflegung,e)Art und Umfang der öffentlichen Finanzierung und Förderung,f)Eingliederungshilfe,g)Verwandtschaftsverhältnis zur Pflegeperson,h)gleichzeitig bestehende andere Betreuungsarrangements,i)Monat und Jahr der Aufnahme in Kindertagespflege. Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch, ausländische Herkunft mindestens eines Elternteils, Deutsch als in der Familie vorrangig gesprochene Sprache, Betreuungszeit und Mittagsverpflegung, Art und Umfang der öffentlichen Finanzierung und Förderung, Eingliederungshilfe, Verwandtschaftsverhältnis zur Pflegeperson, gleichzeitig bestehende andere Betreuungsarrangements, Monat und Jahr der Aufnahme in Kindertagespflege.
+a) Geschlecht, Geburtsmonat und Geburtsjahr,
+
+b) Art und Umfang der Qualifikation, höchster allgemeinbildender Schulabschluss, höchster beruflicher Ausbildungs- und Hochschulabschluss, Anzahl der betreuten Kinder (Betreuungsverhältnisse am Stichtag) insgesamt und nach dem Ort der Betreuung,
+
+2. für die dort geförderten Kinder
+
+a) Geschlecht, Geburtsmonat und Geburtsjahr sowie Schulbesuch,
+
+b) ausländische Herkunft mindestens eines Elternteils,
+
+c) Deutsch als in der Familie vorrangig gesprochene Sprache,
+
+d) Betreuungszeit und Mittagsverpflegung,
+
+e) Art und Umfang der öffentlichen Finanzierung und Förderung,
+
+f) Eingliederungshilfe,
+
+g) Verwandtschaftsverhältnis zur Pflegeperson,
+
+h) gleichzeitig bestehende andere Betreuungsarrangements,
+
+i) Monat und Jahr der Aufnahme in Kindertagespflege.
 
 (7b) Erhebungsmerkmale bei den Erhebungen über Personen, die mit öffentlichen Mitteln geförderte Kindertagespflege gemeinsam oder auf Grund einer Erlaubnis nach § 43 Absatz 3 Satz 3 durchführen und die von diesen betreuten Kinder sind die Zahl der Kindertagespflegepersonen und die Zahl der von diesen betreuten Kinder jeweils gegliedert nach Pflegestellen.
 
@@ -2076,11 +2641,29 @@ Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebüh
 
 (9) Erhebungsmerkmale bei den Erhebungen über die Träger der Jugendhilfe, die dort tätigen Personen und deren Einrichtungen, soweit diese nicht in Absatz 7 erfasst werden, sind
 
-1. die Träger gegliedert nach a)Art und Rechtsform des Trägers sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit,b)den Betätigungsfeldern nach Aufgabenbereichen,c)deren Personalausstattung sowied)Anzahl der Einrichtungen, Art und Rechtsform des Trägers sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit, den Betätigungsfeldern nach Aufgabenbereichen, deren Personalausstattung sowie Anzahl der Einrichtungen,
+1. die Träger gegliedert nach
 
-2. die Einrichtungen des Trägers mit Betriebserlaubnis nach § 45 und Betreuungsformen nach diesem Gesetz, soweit diese nicht in Absatz 7 erfasst werden, gegliedert nach a)Postleitzahl des Standorts,b)für jede vorhandene Gruppe und jede sonstige Betreuungsform nach diesem Gesetz, die von der Betriebserlaubnis umfasst ist, Angaben über die Art der Unterbringung oder Betreuung, deren Rechtsgrundlagen, Anzahl der genehmigten und belegten Plätze, Anzahl der Sollstellen des Personals und Hauptstelle der Einrichtung, Postleitzahl des Standorts, für jede vorhandene Gruppe und jede sonstige Betreuungsform nach diesem Gesetz, die von der Betriebserlaubnis umfasst ist, Angaben über die Art der Unterbringung oder Betreuung, deren Rechtsgrundlagen, Anzahl der genehmigten und belegten Plätze, Anzahl der Sollstellen des Personals und Hauptstelle der Einrichtung,
+a) Art und Rechtsform des Trägers sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit,
 
-3. für jede im Bereich der Jugendhilfe pädagogisch und in der Verwaltung tätige Person des Trägers a)Geschlecht, Geburtsmonat und Geburtsjahr,b)Art des höchsten Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung, Beschäftigungsumfang und Arbeitsbereiche,c)Bundesland des überwiegenden Einsatzortes. Geschlecht, Geburtsmonat und Geburtsjahr, Art des höchsten Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung, Beschäftigungsumfang und Arbeitsbereiche, Bundesland des überwiegenden Einsatzortes.
+b) den Betätigungsfeldern nach Aufgabenbereichen,
+
+c) deren Personalausstattung sowie
+
+d) Anzahl der Einrichtungen,
+
+2. die Einrichtungen des Trägers mit Betriebserlaubnis nach § 45 und Betreuungsformen nach diesem Gesetz, soweit diese nicht in Absatz 7 erfasst werden, gegliedert nach
+
+a) Postleitzahl des Standorts,
+
+b) für jede vorhandene Gruppe und jede sonstige Betreuungsform nach diesem Gesetz, die von der Betriebserlaubnis umfasst ist, Angaben über die Art der Unterbringung oder Betreuung, deren Rechtsgrundlagen, Anzahl der genehmigten und belegten Plätze, Anzahl der Sollstellen des Personals und Hauptstelle der Einrichtung,
+
+3. für jede im Bereich der Jugendhilfe pädagogisch und in der Verwaltung tätige Person des Trägers
+
+a) Geschlecht, Geburtsmonat und Geburtsjahr,
+
+b) Art des höchsten Berufsausbildungsabschlusses, Stellung im Beruf, Art der Beschäftigung, Beschäftigungsumfang und Arbeitsbereiche,
+
+c) Bundesland des überwiegenden Einsatzortes.
 
 (10) Erhebungsmerkmale bei der Erhebung der Ausgaben und Einnahmen der öffentlichen Jugendhilfe sind
 
@@ -2130,6 +2713,8 @@ Hilfsmerkmale sind
 
 13. § 99 Absatz 9 sind zum 15. Dezember.
 
+zu erteilen.
+
 ### § 102 — Auskunftspflicht
 
 (1) Für die Erhebungen besteht Auskunftspflicht. Die Angaben zu § 100 Nummer 4 sind freiwillig.
@@ -2151,6 +2736,8 @@ Hilfsmerkmale sind
 7. Adoptionsvermittlungsstellen nach § 2 Absatz 3 des Adoptionsvermittlungsgesetzes aufgrund ihrer Tätigkeit nach § 1 des Adoptionsvermittlungsgesetzes sowie anerkannte Auslandsvermittlungsstellen nach § 4 Absatz 2 Satz 3 des Adoptionsvermittlungsgesetzes aufgrund ihrer Tätigkeit nach § 2a Absatz 4 Nummer 2 des Adoptionsvermittlungsgesetzes gemäß § 99 Absatz 3 Nummer 1 sowie gemäß § 99 Absatz 3 Nummer 2a für die Zahl der ausgesprochenen Annahmen und gemäß § 99 Absatz 3 Nummer 2b für die Zahl der vorgemerkten Adoptionsbewerber,
 
 8. die Leiter der Einrichtungen, Behörden und Geschäftsstellen in der Jugendhilfe für die Erhebungen nach § 99 Absatz 7.
+
+Die Auskunftspflichtigen für Erhebungen nach § 99 Absatz 7c werden durch Landesrecht bestimmt.
 
 (3) Zur Durchführung der Erhebungen nach § 99 Absatz 1, 3, 7, 8 und 9 übermitteln die Träger der öffentlichen Jugendhilfe den statistischen Ämtern der Länder auf Anforderung die erforderlichen Anschriften der übrigen Auskunftspflichtigen.
 
@@ -2204,6 +2791,8 @@ Durch § 42 Absatz 5 und § 42a Absatz 1 Satz 2 wird das Grundrecht auf Freiheit
 
 2. bis zum Inkrafttreten von § 10 Absatz 4 Satz 1 und 2 am 1. Januar 2028
 
+die Umsetzung der für die Ausführung dieser Regelungen jeweils notwendigen Maßnahmen in den Ländern. Bei der Untersuchung nach Satz 1 Nummer 1 werden insbesondere auch die Erfahrungen der örtlichen Träger der öffentlichen Jugendhilfe einbezogen, die bereits vor dem 1. Januar 2024 Verfahrenslotsen entsprechend § 10b einsetzen. Bei der Untersuchung nach Satz 1 Nummer 2 findet das Bundesgesetz nach § 10 Absatz 4 Satz 3 ab dem Zeitpunkt seiner Verkündung, die als Bedingung für das Inkrafttreten von § 10 Absatz 4 Satz 1 und 2 spätestens bis zum 1. Januar 2027 erfolgen muss, besondere Berücksichtigung.
+
 (2) Das Bundesministerium für Familie, Senioren, Frauen und Jugend untersucht in den Jahren 2022 bis 2024 die rechtlichen Wirkungen von § 10 Absatz 4 und legt dem Bundestag und dem Bundesrat bis zum 31. Dezember 2024 einen Bericht über das Ergebnis der Untersuchung vor. Dabei sollen insbesondere die gesetzlichen Festlegungen des Achten und Neunten Buches
 
 1. zur Bestimmung des leistungsberechtigten Personenkreises,
@@ -2213,6 +2802,8 @@ Durch § 42 Absatz 5 und § 42a Absatz 1 Satz 2 wird das Grundrecht auf Freiheit
 3. zur Ausgestaltung der Kostenbeteiligung bei diesen Leistungen und
 
 4. zur Ausgestaltung des Verfahrens
+
+untersucht werden mit dem Ziel, den leistungsberechtigten Personenkreis, Art und Umfang der Leistungen sowie den Umfang der Kostenbeteiligung für die hierzu Verpflichteten nach dem am 1. Januar 2023 für die Eingliederungshilfe geltenden Recht beizubehalten, insbesondere einerseits keine Verschlechterungen für leistungsberechtigte oder kostenbeitragspflichtige Personen und andererseits keine Ausweitung des Kreises der Leistungsberechtigten sowie des Leistungsumfangs im Vergleich zur Rechtslage am 1. Januar 2023 herbeizuführen, sowie Hinweise auf die zu bestimmenden Inhalte des Bundesgesetzes nach § 10 Absatz 4 Satz 3 zu geben. In die Untersuchung werden auch mögliche finanzielle Auswirkungen gesetzlicher Gestaltungsoptionen einbezogen.
 
 (3) Soweit das Bundesministerium für Familie, Senioren, Frauen und Jugend Dritte in die Durchführung der Untersuchungen nach den Absätzen 1 und 2 einbezieht, beteiligt es hierzu vorab die Länder.
 

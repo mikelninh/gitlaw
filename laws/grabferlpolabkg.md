@@ -22,6 +22,8 @@ a) die Errichtung zusammenliegender und vorgeschobener Grenzdienststellen einsch
 
 b) die Strecken, auf denen die Bediensteten beider Vertragsparteien in den Verkehrsmitteln während der Fahrt die Grenzabfertigung vornehmen,
 
+erforderlich sind.
+
 ### Art 3
 
 (1) Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.

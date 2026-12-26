@@ -2,12 +2,12 @@
 
 **Abkürzung:** SortSchG 1985
 **Ausfertigungsdatum:** 1985-12-11
-**Stand:** Neugefasst durch Bek. v. 19.12.1997 I 3164;
+**Stand:** Zuletzt geändert durch Art. 100 G v. 10.8.2021 I 3436
+**Hinweis:** Neugefasst durch Bek. v. 19.12.1997 I 3164;
 
 ---
 
-## Abschnitt 1: Voraussetzungen und Inhalt
-des Sortenschutzes
+## Abschnitt 1: Voraussetzungen und Inhalt des Sortenschutzes
 
 ### § 1 — Voraussetzungen des Sortenschutzes
 
@@ -23,6 +23,8 @@ des Sortenschutzes
 
 5. durch eine eintragbare Sortenbezeichnung bezeichnet
 
+ist.
+
 (2) Für eine Sorte, die Gegenstand eines gemeinschaftlichen Sortenschutzes ist, wird ein Sortenschutz nach diesem Gesetz nicht erteilt.
 
 ### § 2 — Begriffsbestimmungen
@@ -31,7 +33,25 @@ Im Sinne dieses Gesetzes sind
 
 1. Arten: Pflanzenarten sowie Zusammenfassungen und Unterteilungen von Pflanzenarten,
 
-1a. Sorte: eine Gesamtheit von Pflanzen oder Pflanzenteilen, soweit aus diesen wieder vollständige Pflanzen gewonnen werden können, innerhalb eines bestimmten Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie den Voraussetzungen für die Erteilung eines Sortenschutzes entspricht,a)durch die sich aus einem bestimmten Genotyp oder einer bestimmten Kombination von Genotypen ergebende Ausprägung der Merkmale definiert, b)von jeder anderen Gesamtheit von Pflanzen oder Pflanzenteilen durch die Ausprägung mindestens eines dieser Merkmale unterschieden und c)hinsichtlich ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen durch die sich aus einem bestimmten Genotyp oder einer bestimmten Kombination von Genotypen ergebende Ausprägung der Merkmale definiert, von jeder anderen Gesamtheit von Pflanzen oder Pflanzenteilen durch die Ausprägung mindestens eines dieser Merkmale unterschieden und hinsichtlich ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen
+1a. Sorte: eine Gesamtheit von Pflanzen oder Pflanzenteilen, soweit aus diesen wieder vollständige Pflanzen gewonnen werden können, innerhalb eines bestimmten Taxons der untersten bekannten Rangstufe, die, unabhängig davon, ob sie den Voraussetzungen für die Erteilung eines Sortenschutzes entspricht,
+
+a) durch die sich aus einem bestimmten Genotyp oder einer bestimmten Kombination von Genotypen ergebende Ausprägung der Merkmale definiert,
+
+b) von jeder anderen Gesamtheit von Pflanzen oder Pflanzenteilen durch die Ausprägung mindestens eines dieser Merkmale unterschieden und
+
+c) hinsichtlich ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen
+
+werden kann,
+
+2. Vermehrungsmaterial: Pflanzen und Pflanzenteile einschließlich Samen, die für die Erzeugung von Pflanzen oder sonst zum Anbau bestimmt sind,
+
+3. Inverkehrbringen: das Anbieten, Vorrätighalten zur Abgabe, Feilhalten und jedes Abgeben an andere,
+
+4. Antragstag: der Tag, an dem der Sortenschutzantrag dem Bundessortenamt zugeht,
+
+5. Vertragsstaat: Staat, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist,
+
+6. Verbandsmitglied: Staat, der oder zwischenstaatliche Organisation, die Mitglied des Internationalen Verbandes zum Schutz von Pflanzenzüchtungen ist.
 
 ### § 3 — Unterscheidbarkeit
 
@@ -73,6 +93,8 @@ Eine Sorte ist beständig, wenn sie in der Ausprägung der für die Unterscheidb
 
 5. zum Zweck des Ausstellens auf einer amtlichen oder amtlich anerkannten Ausstellung im Sinne des Abkommens über Internationale Ausstellungen vom 22. November 1928 (Gesetz vom 5. Mai 1930, RGBl. 1930 II S. 727) oder auf einer von einem Vertragsstaat als gleichwertig anerkannten Ausstellung in seinem Hoheitsgebiet oder eine Abgabe, die auf solche Ausstellungen zurückgeht,
 
+steht der Neuheit nicht entgegen.
+
 (3) Vermehrungsmaterial einer Sorte, das fortlaufend für die Erzeugung einer anderen Sorte verwendet wird, gilt erst dann als abgegeben im Sinne des Absatzes 1, wenn Pflanzen oder Pflanzenteile der anderen Sorte abgegeben worden sind.
 
 ### § 7 — Sortenbezeichnung
@@ -93,11 +115,15 @@ Eine Sorte ist beständig, wenn sie in der Ausprägung der für die Unterscheidb
 
 6. Ärgernis erregen kann.
 
+Das Bundessortenamt macht bekannt, welche Arten es als verwandt im Sinne der Nummer 4 ansieht.
+
 (3) Ist die Sorte bereits
 
 1. in einem anderen Vertragsstaat oder von einem anderen Verbandsmitglied oder
 
 2. in einem anderen Staat, der nach einer vom Bundessortenamt bekanntzumachenden Feststellung in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union Sorten nach Regeln beurteilt, die denen der Richtlinien über die Gemeinsamen Sortenkataloge entsprechen,
+
+in einem amtlichen Verzeichnis von Sorten eingetragen oder ist ihre Eintragung in ein solches Verzeichnis beantragt worden, so ist nur die dort eingetragene oder angegebene Sortenbezeichnung eintragbar. Dies gilt nicht, wenn ein Ausschließungsgrund nach Absatz 2 entgegensteht oder der Antragsteller glaubhaft macht, daß ein Recht eines Dritten entgegensteht.
 
 ### § 8 — Recht auf Sortenschutz
 
@@ -115,7 +141,11 @@ Eine Sorte ist beständig, wenn sie in der Ausprägung der für die Unterscheidb
 
 (1) Vorbehaltlich der §§ 10a und 10b hat der Sortenschutz die Wirkung, daß allein der Sortenschutzinhaber berechtigt ist,
 
-1. Vermehrungsmaterial der geschützten Sortea)zu erzeugen, für Vermehrungszwecke aufzubereiten, in den Verkehr zu bringen, ein- oder auszuführen oder b)zu einem der unter Buchstabe a genannten Zwecke aufzubewahren, zu erzeugen, für Vermehrungszwecke aufzubereiten, in den Verkehr zu bringen, ein- oder auszuführen oder zu einem der unter Buchstabe a genannten Zwecke aufzubewahren,
+1. Vermehrungsmaterial der geschützten Sorte
+
+a) zu erzeugen, für Vermehrungszwecke aufzubereiten, in den Verkehr zu bringen, ein- oder auszuführen oder
+
+b) zu einem der unter Buchstabe a genannten Zwecke aufzubewahren,
 
 2. Handlungen nach Nummer 1 vorzunehmen mit sonstigen Pflanzen oder Pflanzenteilen oder hieraus unmittelbar gewonnenen Erzeugnissen, wenn zu ihrer Erzeugung Vermehrungsmaterial ohne Zustimmung des Sortenschutzinhabers verwendet wurde und der Sortenschutzinhaber keine Gelegenheit hatte, sein Sortenschutzrecht hinsichtlich dieser Verwendung geltend zu machen.
 
@@ -255,6 +285,8 @@ Der Sortenschutz dauert bis zum Ende des fünfundzwanzigsten, bei Hopfen, Kartof
 
 2. Widerspruchsausschüsse für Sortenschutzsachen.
 
+Der Präsident setzt ihre Zahl fest und regelt die Geschäftsverteilung.
+
 (2) Die Prüfabteilungen sind zuständig für die Entscheidung über
 
 1. Sortenschutzanträge,
@@ -285,8 +317,7 @@ Der Sortenschutz dauert bis zum Ende des fünfundzwanzigsten, bei Hopfen, Kartof
 
 (3) Die Widerspruchsausschüsse sind bei Anwesenheit des Vorsitzenden und eines Beisitzers, von denen einer rechtskundig sein muß, sowie eines ehrenamtlichen Beisitzers beschlußfähig.
 
-## Abschnitt 3: Verfahren vor dem
-Bundessortenamt
+## Abschnitt 3: Verfahren vor dem Bundessortenamt
 
 ### § 21 — Förmliches Verwaltungsverfahren
 
@@ -354,6 +385,8 @@ Auf das Verfahren vor den Prüfabteilungen und den Widerspruchsausschüssen sind
 
 2. eine andere Sortenbezeichnung anzugeben, wenn die angegebene Sortenbezeichnung nicht eintragbar ist.
 
+Die §§ 24 und 25 gelten entsprechend.
+
 ### § 27 — Säumnis
 
 (1) Kommt der Antragsteller einer Aufforderung des Bundessortenamtes,
@@ -363,6 +396,8 @@ Auf das Verfahren vor den Prüfabteilungen und den Widerspruchsausschüssen sind
 2. eine Sortenbezeichnung anzugeben oder
 
 3. fällige Prüfungsgebühren zu entrichten,
+
+innerhalb der ihm gesetzten Frist nicht nach, so kann das Bundessortenamt den Sortenschutzantrag zurückweisen, wenn es bei der Fristsetzung auf diese Folge der Säumnis hingewiesen hat.
 
 (2) Entrichtet ein Antragsteller oder Widerspruchsführer die fällige Gebühr für die Entscheidung über einen Sortenschutzantrag oder über einen Widerspruch nicht, so gilt der Antrag als nicht gestellt oder der Widerspruch als nicht erhoben, wenn die Gebühr nicht innerhalb eines Monats entrichtet wird, nachdem das Bundessortenamt die Gebührenentscheidung bekanntgegeben und dabei auf diese Folge der Säumnis hingewiesen hat.
 
@@ -374,7 +409,13 @@ Auf das Verfahren vor den Prüfabteilungen und den Widerspruchsausschüssen sind
 
 2. die festgestellten Ausprägungen der für die Unterscheidbarkeit maßgebenden Merkmale; bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, auch der Hinweis hierauf,
 
-3. der Name und die Anschrifta)des Ursprungszüchters oder Entdeckers, b)des Sortenschutzinhabers, c)der Verfahrensvertreter, des Ursprungszüchters oder Entdeckers, des Sortenschutzinhabers, der Verfahrensvertreter,
+3. der Name und die Anschrift
+
+a) des Ursprungszüchters oder Entdeckers,
+
+b) des Sortenschutzinhabers,
+
+c) der Verfahrensvertreter,
 
 4. der Zeitpunkt des Beginns und der Beendigung des Sortenschutzes sowie der Beendigungsgrund,
 
@@ -394,9 +435,17 @@ Auf das Verfahren vor den Prüfabteilungen und den Widerspruchsausschüssen sind
 
 1. die Sortenschutzrolle,
 
-2. die Unterlagena)nach § 28 Abs. 2 Satz 1, b)eines bekanntgemachten Sortenschutzantrags sowie eines erteilten Sortenschutzes, nach § 28 Abs. 2 Satz 1, eines bekanntgemachten Sortenschutzantrags sowie eines erteilten Sortenschutzes,
+2. die Unterlagen
 
-3. den Anbaua)zur Prüfung einer Sorte, b)zur Nachprüfung des Fortbestehens einer Sorte. zur Prüfung einer Sorte, zur Nachprüfung des Fortbestehens einer Sorte.
+a) nach § 28 Abs. 2 Satz 1,
+
+b) eines bekanntgemachten Sortenschutzantrags sowie eines erteilten Sortenschutzes,
+
+3. den Anbau
+
+a) zur Prüfung einer Sorte,
+
+b) zur Nachprüfung des Fortbestehens einer Sorte.
 
 (2) Bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, sind die Angaben über die Erbkomponenten auf Antrag desjenigen, der den Sortenschutzantrag gestellt hat, von der Einsichtnahme auszuschließen. Der Antrag kann nur bis zur Entscheidung über den Sortenschutzantrag gestellt werden.
 
@@ -413,6 +462,8 @@ Auf das Verfahren vor den Prüfabteilungen und den Widerspruchsausschüssen sind
 4. dem Sortenschutzinhaber durch rechtskräftige Entscheidung die Verwendung der Sortenbezeichnung untersagt worden ist oder
 
 5. einem sonst nach § 14 Abs. 1 zur Verwendung der Sortenbezeichnung Verpflichteten durch rechtskräftige Entscheidung die Verwendung der Sortenbezeichnung untersagt worden ist und der Sortenschutzinhaber als Nebenintervenient am Rechtsstreit beteiligt oder ihm der Streit verkündet war, sofern er nicht durch einen der in § 68 zweiter Halbsatz der Zivilprozeßordnung genannten Umstände an der Wahrnehmung seiner Rechte gehindert war.
+
+Im Falle einer Änderung der Sortenbezeichnung nach Satz 1 Nr. 1 besteht ein Anspruch auf Ausgleich eines Vermögensnachteils nach § 48 Abs. 3 des Verwaltungsverfahrensgesetzes nicht.
 
 (2) Das Bundessortenamt fordert, wenn es das Vorliegen eines Änderungsgrundes nach Absatz 1 feststellt, den Sortenschutzinhaber auf, innerhalb einer bestimmten Frist eine andere Sortenbezeichnung anzugeben. Nach fruchtlosem Ablauf der Frist kann es eine Sortenbezeichnung von Amts wegen festsetzen. Auf Antrag des Sortenschutzinhabers oder eines Dritten setzt das Bundessortenamt eine Sortenbezeichnung fest, wenn der Antragsteller ein berechtigtes Interesse glaubhaft macht. Für die Festsetzung der anderen Sortenbezeichnung und ihre Bekanntmachung gelten die §§ 24, 25 und 28 Abs. 1 Nr. 1 und Abs. 4 entsprechend.
 
@@ -478,6 +529,8 @@ Soweit in den §§ 34 und 35 nichts anderes bestimmt ist, gelten die Vorschrifte
 
 2. die Sortenbezeichnung einer geschützten Sorte oder eine mit ihr verwechselbare Bezeichnung für eine andere Sorte derselben oder einer verwandten Art verwendet,
 
+kann von dem Verletzten auf Beseitigung der Beeinträchtigung und bei Wiederholungsgefahr auf Unterlassung in Anspruch genommen werden. Der Anspruch besteht auch dann, wenn eine Zuwiderhandlung erstmalig droht.
+
 (2) Wer vorsätzlich oder fahrlässig handelt, ist dem Verletzten zum Ersatz des daraus entstehenden Schadens verpflichtet. Bei der Bemessung des Schadensersatzes kann auch der Gewinn, den der Verletzer durch die Verletzung des Rechts erzielt hat, berücksichtigt werden. Der Schadensersatzanspruch kann auch auf der Grundlage des Betrages berechnet werden, den der Verletzer als angemessene Vergütung hätte entrichten müssen, wenn er die Erlaubnis zur Nutzung der Sorte eingeholt hätte.
 
 (3) Der Sortenschutzinhaber kann von demjenigen, der zwischen der Bekanntmachung des Antrags und der Erteilung des Sortenschutzes mit Material, das einem Sortenschutz unterliegt, eine der in § 10 Abs. 1 bezeichneten Handlungen vorgenommen hat, eine angemessene Vergütung fordern.
@@ -505,6 +558,8 @@ Soweit in den §§ 34 und 35 nichts anderes bestimmt ist, gelten die Vorschrifte
 3. für rechtsverletzende Tätigkeiten genutzte Dienstleistungen erbrachte oder
 
 4. nach den Angaben einer in Nummer 1, 2 oder Nummer 3 genannten Person an der Herstellung, Erzeugung oder am Vertrieb solchen Materials beteiligt war,
+
+es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
 
 (3) Der zur Auskunft Verpflichtete hat Angaben zu machen über
 
@@ -618,6 +673,8 @@ Ansprüche aus anderen gesetzlichen Vorschriften bleiben unberührt.
 
 2. Hält der Antragsteller den Antrag aufrecht und legt er eine vollziehbare gerichtliche Entscheidung vor, die die Verwahrung des beschlagnahmten Materials oder eine Verfügungsbeschränkung anordnet, trifft die Zollbehörde die erforderlichen Maßnahmen.
 
+Liegen die Fälle der Nummern 1 oder 2 nicht vor, hebt die Zollbehörde die Beschlagnahme nach Ablauf von zwei Wochen nach Zustellung der Mitteilung an den Antragsteller nach Satz 1 auf; weist der Antragsteller nach, daß die gerichtliche Entscheidung nach Nummer 2 beantragt, ihm aber noch nicht zugegangen ist, wird die Beschlagnahme für längstens zwei weitere Wochen aufrechterhalten.
+
 (5) Erweist sich die Beschlagnahme als von Anfang an ungerechtfertigt und hat der Antragsteller den Antrag nach Absatz 1 in bezug auf das beschlagnahmte Material aufrechterhalten oder sich nicht unverzüglich erklärt (Absatz 4 Satz 2), so ist er verpflichtet, den dem Verfügungsberechtigten durch die Beschlagnahme entstandenen Schaden zu ersetzen.
 
 (6) Der Antrag nach Absatz 1 ist bei der Generalzolldirektion zu stellen und hat Wirkung für ein Jahr, sofern keine kürzere Geltungsdauer beantragt wird; er kann wiederholt werden. Für die mit dem Antrag verbundenen Amtshandlungen werden vom Antragsteller Kosten nach Maßgabe des § 178 der Abgabenordnung erhoben.
@@ -638,6 +695,8 @@ Für das Verfahren nach der Verordnung (EU) Nr. 608/2013 gilt § 40a Absatz 5 un
 
 2. nach dem Sortenschutzgesetz vom 20. Mai 1968 in der jeweils geltenden Fassung erteilt oder beantragt worden ist,
 
+gelten die Vorschriften dieses Gesetzes mit der Maßgabe, daß im Falle der Nummer 1 die Erteilung des Sortenschutzes nach § 31 Abs. 2 nur zurückgenommen werden kann, wenn sich ergibt, daß die Voraussetzungen des § 2 Abs. 2 des Saatgutgesetzes bei Erteilung des Sortenschutzes nicht vorgelegen haben.
+
 (2) Ist für eine Sorte oder ein Verfahren zu ihrer Züchtung vor dem Zeitpunkt, in dem dieses Gesetz auf die sie betreffende Art anwendbar geworden ist, ein Patent erteilt oder angemeldet worden, so kann der Anmelder oder sein Rechtsnachfolger die Patentanmeldung oder der Inhaber des Patents das Patent aufrechterhalten oder für die Sorte die Erteilung des Sortenschutzes beantragen. Beantragt er die Erteilung des Sortenschutzes, so steht ihm der Zeitrang der Patentanmeldung als Zeitvorrang für den Sortenschutzantrag zu; § 23 Abs. 2 Satz 3 gilt entsprechend. Die Dauer des erteilten Sortenschutzes verkürzt sich um die Zahl der vollen Kalenderjahre zwischen der Einreichung der Patentanmeldung und dem Antragstag. Ist die Erteilung des Sortenschutzes unanfechtbar geworden, so können für die Sorte Rechte aus dem Patent oder der Patentanmeldung nicht mehr geltend gemacht werden; ein anhängiges Patenterteilungsverfahren wird nicht fortgeführt.
 
 (3) Ist für eine Sorte ein gemeinschaftlicher Sortenschutz erteilt und durch Verzicht beendet worden, ohne daß die Voraussetzungen einer Nichtigerklärung oder Aufhebung vorlagen, so kann innerhalb von drei Monaten nach Wirksamwerden des Verzichts ein Antrag auf Erteilung eines Sortenschutzes nach diesem Gesetz gestellt werden. Für diesen Antrag steht dem Inhaber des gemeinschaftlichen Sortenschutzes oder seinem Rechtsnachfolger der Zeitrang des Antrags auf Erteilung des gemeinschaftlichen Sortenschutzes als Zeitvorrang für den Sortenschutzantrag nach diesem Gesetz zu. Der Zeitvorrang erlischt, wenn der Antragsteller nicht innerhalb der vorgenannten Frist die Unterlagen über den Antrag auf Erteilung des gemeinschaftlichen Sortenschutzes, seine Erteilung und den Verzicht auf ihn vorlegt. Wird für die Sorte der Sortenschutz nach diesem Gesetz erteilt, so verkürzt sich die Dauer des erteilten Sortenschutzes um die Zahl der vollen Kalenderjahre zwischen der Erteilung des gemeinschaftlichen Sortenschutzes und der Erteilung des Sortenschutzes nach diesem Gesetz.
@@ -650,6 +709,8 @@ Für das Verfahren nach der Verordnung (EU) Nr. 608/2013 gilt § 40a Absatz 5 un
 
 2. im Ausland vier Jahre, bei Rebe (Vitis L.) und Baumarten sechs Jahre,
 
+wenn der Antragstag nicht später als ein Jahr nach dem Inkrafttreten des Artikels 1 des Gesetzes vom 17. Juli 1997 (BGBl. I S. 1854) liegt.
+
 (6) Die Vorschrift des § 10 Abs. 1 ist nicht auf im wesentlichen abgeleitete Sorten anzuwenden, für die bis zum Inkrafttreten des Artikels 1 des Gesetzes vom 17. Juli 1997 (BGBl. I S. 1854) Sortenschutz beantragt oder erteilt worden ist.
 
 (7) Artikel 229 § 6 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche findet mit der Maßgabe entsprechende Anwendung, dass § 37c in der bis zum 1. Januar 2002 geltenden Fassung den Vorschriften des Bürgerlichen Gesetzbuchs über die Verjährung in der bis zum 1. Januar 2002 geltenden Fassung gleichgestellt ist.
@@ -659,3 +720,30 @@ Für das Verfahren nach der Verordnung (EU) Nr. 608/2013 gilt § 40a Absatz 5 un
 (Inkrafttreten)
 
 ### Anlage
+
+Fundstelle des Originaltextes: BGBl. I 1997, 3176
+
+| Arten, von denen Vermehrungsmaterial nachgebaut werden kann: |  |  |
+| --- | --- | --- |
+| 1. | Getreide |  |
+| 1.1 | Avena sativa L. | Hafer |
+| 1.2 | Hordeum vulgare L. sensu lato | Gerste |
+| 1.3 | Secale cereale L. | Roggen |
+| 1.4 | x Triticosecale Wittm. | Triticale |
+| 1.5 | Triticum aestivum L. emend. Fiori et Paol. | Weichweizen |
+| 1.6 | Triticum durum Desf. | Hartweizen |
+| 1.7 | Triticum spelta L. | Spelz |
+| 2. | Futterpflanzen |  |
+| 2.1 | Lupinus luteus L. | Gelbe Lupine |
+| 2.2 | Medicago sativa L. | Blaue Luzerne |
+| 2.3 | Pisum sativum L. (partim) | Futtererbse |
+| 2.4 | Trifolium alexandrinum L. | Alexandriner Klee |
+| 2.5 | Trifolium resupinatum L. | Persischer Klee |
+| 2.6 | Vicia faba L. (partim) | Ackerbohne |
+| 2.7 | Vicia sativa L. | Saatwicke |
+| 3. | Öl- und Faserpflanzen |  |
+| 3.1 | Brassica napus L (partim) | Raps |
+| 3.2 | Brassica rapa L. var. silvestris (Lam.) Briggs | Rübsen |
+| 3.3 | Linum usitatissimum L. | Lein, außer Faserlein |
+| 4. | Kartoffel |  |
+| 4.1 | Solanum tuberosum L. | Kartoffel |

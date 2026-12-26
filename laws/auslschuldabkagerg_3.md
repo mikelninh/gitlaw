@@ -1,5 +1,4 @@
-# Drittes Gesetz zur Ergänzung des Gesetzes zur Ausführung des Abkommens
-vom 27. Februar 1953 über deutsche Auslandsschulden
+# Drittes Gesetz zur Ergänzung des Gesetzes zur Ausführung des Abkommens vom 27. Februar 1953 über deutsche Auslandsschulden
 
 **Abkürzung:** AuslSchuldAbkAGErG 3
 **Ausfertigungsdatum:** 1956-08-23

@@ -26,7 +26,13 @@ Die Parlamentarischen Staatssekretäre werden vom Bundespräsidenten ernannt. De
 
 Die Parlamentarischen Staatssekretäre haben vor dem zuständigen Mitglied der Bundesregierung folgenden Eid zu leisten:
 
+"Ich schwöre, daß ich meine Kraft dem Wohle des deutschen Volkes widmen, seinen Nutzen mehren, Schaden von ihm wenden, das Grundgesetz und die Gesetze des Bundes wahren und verteidigen, meine Pflichten gewissenhaft erfüllen und Gerechtigkeit gegen jedermann üben werde. So wahr mir Gott helfe."
+
+Der Eid kann auch ohne religiöse Beteuerung geleistet werden.
+
 ### § 4
+
+Die Parlamentarischen Staatssekretäre können jederzeit entlassen werden, sie können jederzeit ihre Entlassung verlangen. Der Bundeskanzler schlägt dem Bundespräsidenten die Entlassung im Einvernehmen mit dem zuständigen Bundesminister vor. Das Amtsverhältnis eines Parlamentarischen Staatssekretärs endet mit dem Ende des Amtsverhältnisses, im Falle des Artikels 69 Abs. 3 des Grundgesetzes mit dem Ende der Geschäftsführung des zuständigen Mitgliedes der Bundesregierung. Es endet, wenn er Mitglied des Bundestages ist, auch mit dem Ausscheiden des Parlamentarischen Staatssekretärs aus dem Deutschen Bundestag, nicht jedoch mit dem Ende der Wahlperiode nach Artikel 39 Abs. 1 Satz 2 des Grundgesetzes. § 10 des Bundesministergesetzes in der Fassung der Bekanntmachung vom 27. Juli 1971 (Bundesgesetzbl. I S. 1166), geändert durch das Einführungsgesetz zum Strafgesetzbuch vom 2. März 1974 (Bundesgesetzblatt I S. 469), ist entsprechend anzuwenden.
 
 ### § 5
 

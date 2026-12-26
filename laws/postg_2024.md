@@ -39,9 +39,17 @@
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-1. „am Postverkehr Beteiligte“ natürliche oder juristische Personen, a)die mit einem Anbieter einen Vertrag über Postdienstleistungen schließen oder geschlossen haben oderb)die Postdienstleistungen nutzen, einschließlich der Empfänger und Ersatzempfänger, die mit einem Anbieter einen Vertrag über Postdienstleistungen schließen oder geschlossen haben oder die Postdienstleistungen nutzen, einschließlich der Empfänger und Ersatzempfänger,
+1. „am Postverkehr Beteiligte“ natürliche oder juristische Personen,
 
-2. „Anbieter“ natürliche oder juristische Personen oder rechtsfähige Personengesellschaften, die Postsendungen gewerbsmäßig befördern, sofern sie nicht ausschließlich a)eigene Sendungen befördern; Artikel 2 Nummer 3 der Verordnung (EU) 2018/644 des Europäischen Parlaments und des Rates vom 18. April 2018 über grenzüberschreitende Paketzustelldienste (ABl. L 112 vom 2.5.2018, S. 19) gilt entsprechend;b)Postsendungen transportieren und über eine Erlaubnis nach § 3 Absatz 2 des Güterkraftverkehrsgesetzes oder eine Gemeinschaftslizenz nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs (ABl. L 300 vom 14.11.2009, S. 72), die zuletzt durch die Verordnung (EU) 2020/1055 (ABl. L 249 vom 31.7.2020, S. 17) geändert worden ist, die von einer inländischen Behörde erteilt worden ist, verfügen, eigene Sendungen befördern; Artikel 2 Nummer 3 der Verordnung (EU) 2018/644 des Europäischen Parlaments und des Rates vom 18. April 2018 über grenzüberschreitende Paketzustelldienste (ABl. L 112 vom 2.5.2018, S. 19) gilt entsprechend; Postsendungen transportieren und über eine Erlaubnis nach § 3 Absatz 2 des Güterkraftverkehrsgesetzes oder eine Gemeinschaftslizenz nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs (ABl. L 300 vom 14.11.2009, S. 72), die zuletzt durch die Verordnung (EU) 2020/1055 (ABl. L 249 vom 31.7.2020, S. 17) geändert worden ist, die von einer inländischen Behörde erteilt worden ist, verfügen,
+a) die mit einem Anbieter einen Vertrag über Postdienstleistungen schließen oder geschlossen haben oder
+
+b) die Postdienstleistungen nutzen, einschließlich der Empfänger und Ersatzempfänger,
+
+2. „Anbieter“ natürliche oder juristische Personen oder rechtsfähige Personengesellschaften, die Postsendungen gewerbsmäßig befördern, sofern sie nicht ausschließlich
+
+a) eigene Sendungen befördern; Artikel 2 Nummer 3 der Verordnung (EU) 2018/644 des Europäischen Parlaments und des Rates vom 18. April 2018 über grenzüberschreitende Paketzustelldienste (ABl. L 112 vom 2.5.2018, S. 19) gilt entsprechend;
+
+b) Postsendungen transportieren und über eine Erlaubnis nach § 3 Absatz 2 des Güterkraftverkehrsgesetzes oder eine Gemeinschaftslizenz nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs (ABl. L 300 vom 14.11.2009, S. 72), die zuletzt durch die Verordnung (EU) 2020/1055 (ABl. L 249 vom 31.7.2020, S. 17) geändert worden ist, die von einer inländischen Behörde erteilt worden ist, verfügen,
 
 3. „automatisierte Stationen“ nicht personenbetriebene stationäre Einrichtungen, in denen Postsendungen abgeholt oder eingeliefert werden können,
 
@@ -67,7 +75,15 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 14. „Pakete“ adressierte Sendungen bis 31,5 Kilogramm Gewicht, die Waren mit oder ohne Handelswert enthalten,
 
-15. „Postdienstleistungen“ die gewerbsmäßige Beförderung von a)Briefsendungen,b)Paketen,c)Warensendungen oderd)Büchern, Katalogen, Zeitungen oder Zeitschriften, soweit diese durch Anbieter befördert werden, die Postdienstleistungen über Gegenstände nach Buchstabe a, b oder c erbringen, Briefsendungen, Paketen, Warensendungen oder Büchern, Katalogen, Zeitungen oder Zeitschriften, soweit diese durch Anbieter befördert werden, die Postdienstleistungen über Gegenstände nach Buchstabe a, b oder c erbringen,
+15. „Postdienstleistungen“ die gewerbsmäßige Beförderung von
+
+a) Briefsendungen,
+
+b) Paketen,
+
+c) Warensendungen oder
+
+d) Büchern, Katalogen, Zeitungen oder Zeitschriften, soweit diese durch Anbieter befördert werden, die Postdienstleistungen über Gegenstände nach Buchstabe a, b oder c erbringen,
 
 16. „Postsendung“ ein Gegenstand im Sinne der Nummer 15, auch soweit er geschäftsmäßig befördert wird,
 
@@ -111,11 +127,39 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Die nach § 4 Absatz 4 Nummer 1 erforderliche Zuverlässigkeit liegt in der Regel nicht vor, wenn
 
-1. der Antragsteller oder eine mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragte Person in den letzten fünf Jahren vor Stellung des Antrags nach § 4 Absatz 2 wegen Versuchs oder Vollendung eines Verbrechens im Sinne von § 12 Absatz 1 des Strafgesetzbuches oder einer der nachstehend aufgeführten Straftaten zu einer Freiheitsstrafe, Jugendstrafe, auch wenn deren Verhängung ausgesetzt worden ist, Geldstrafe von mindestens 90 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten erstinstanzlichen Verurteilung fünf Jahre und seit dem Eintritt der Rechtskraft der vorletzten erstinstanzlichen Verurteilung zehn Jahre noch nicht verstrichen sind: a)§§ 15 oder 15a des Arbeitnehmerüberlassungsgesetzes,b)§ 23 des Arbeitszeitgesetzes,c)§§ 10, 10a oder 11 des Schwarzarbeitsbekämpfungsgesetzes,d)§§ 202, 206, 263, 266a oder 267 des Strafgesetzbuches, §§ 15 oder 15a des Arbeitnehmerüberlassungsgesetzes, § 23 des Arbeitszeitgesetzes, §§ 10, 10a oder 11 des Schwarzarbeitsbekämpfungsgesetzes, §§ 202, 206, 263, 266a oder 267 des Strafgesetzbuches,
+1. der Antragsteller oder eine mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragte Person in den letzten fünf Jahren vor Stellung des Antrags nach § 4 Absatz 2 wegen Versuchs oder Vollendung eines Verbrechens im Sinne von § 12 Absatz 1 des Strafgesetzbuches oder einer der nachstehend aufgeführten Straftaten zu einer Freiheitsstrafe, Jugendstrafe, auch wenn deren Verhängung ausgesetzt worden ist, Geldstrafe von mindestens 90 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten erstinstanzlichen Verurteilung fünf Jahre und seit dem Eintritt der Rechtskraft der vorletzten erstinstanzlichen Verurteilung zehn Jahre noch nicht verstrichen sind:
 
-2. gegen den Antragsteller oder eine mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragte Person in den letzten fünf Jahren vor Stellung des Antrags nach § 4 Absatz 2 bei Antragstellern mit bis zu zehn Beschäftigten mindestens zwei, bei Antragstellern mit bis zu 250 Beschäftigten mindestens zehn, bei Antragstellern mit bis zu 500 Beschäftigten mindestens 20 und bei Antragstellern mit mehr als 500 Beschäftigten mindestens 25 unanfechtbare Bußgeldentscheidungen wegen einer der nachstehend aufgeführten Ordnungswidrigkeiten in Höhe von jeweils mindestens 1 500 Euro ergangen sind: a)§ 23 des Arbeitnehmerentsendegesetzes,b)§ 16 des Arbeitnehmerüberlassungsgesetzes,c)§ 25 des Arbeitsschutzgesetzes,d)§ 22 Absatz 1 Nummer 1 bis 7, 9 oder 10 des Arbeitszeitgesetzes,e)§ 21 des Mindestlohngesetzes,f)§ 8 Absatz 1 Nummer 2, Absatz 2 bis 4 des Schwarzarbeitsbekämpfungsgesetzes,g)§ 404 Absatz 1 oder Absatz 2 Nummer 4 des Dritten Buches Sozialgesetzbuch,h)§ 209 Absatz 1 Nummer 1 bis 7, 8, 9 oder Absatz 2 des Siebten Buches Sozialgesetzbuch,i)§ 111 dieses Gesetzes, § 23 des Arbeitnehmerentsendegesetzes, § 16 des Arbeitnehmerüberlassungsgesetzes, § 25 des Arbeitsschutzgesetzes, § 22 Absatz 1 Nummer 1 bis 7, 9 oder 10 des Arbeitszeitgesetzes, § 21 des Mindestlohngesetzes, § 8 Absatz 1 Nummer 2, Absatz 2 bis 4 des Schwarzarbeitsbekämpfungsgesetzes, § 404 Absatz 1 oder Absatz 2 Nummer 4 des Dritten Buches Sozialgesetzbuch, § 209 Absatz 1 Nummer 1 bis 7, 8, 9 oder Absatz 2 des Siebten Buches Sozialgesetzbuch, § 111 dieses Gesetzes,
+a) §§ 15 oder 15a des Arbeitnehmerüberlassungsgesetzes,
+
+b) § 23 des Arbeitszeitgesetzes,
+
+c) §§ 10, 10a oder 11 des Schwarzarbeitsbekämpfungsgesetzes,
+
+d) §§ 202, 206, 263, 266a oder 267 des Strafgesetzbuches,
+
+2. gegen den Antragsteller oder eine mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragte Person in den letzten fünf Jahren vor Stellung des Antrags nach § 4 Absatz 2 bei Antragstellern mit bis zu zehn Beschäftigten mindestens zwei, bei Antragstellern mit bis zu 250 Beschäftigten mindestens zehn, bei Antragstellern mit bis zu 500 Beschäftigten mindestens 20 und bei Antragstellern mit mehr als 500 Beschäftigten mindestens 25 unanfechtbare Bußgeldentscheidungen wegen einer der nachstehend aufgeführten Ordnungswidrigkeiten in Höhe von jeweils mindestens 1 500 Euro ergangen sind:
+
+a) § 23 des Arbeitnehmerentsendegesetzes,
+
+b) § 16 des Arbeitnehmerüberlassungsgesetzes,
+
+c) § 25 des Arbeitsschutzgesetzes,
+
+d) § 22 Absatz 1 Nummer 1 bis 7, 9 oder 10 des Arbeitszeitgesetzes,
+
+e) § 21 des Mindestlohngesetzes,
+
+f) § 8 Absatz 1 Nummer 2, Absatz 2 bis 4 des Schwarzarbeitsbekämpfungsgesetzes,
+
+g) § 404 Absatz 1 oder Absatz 2 Nummer 4 des Dritten Buches Sozialgesetzbuch,
+
+h) § 209 Absatz 1 Nummer 1 bis 7, 8, 9 oder Absatz 2 des Siebten Buches Sozialgesetzbuch,
+
+i) § 111 dieses Gesetzes,
 
 3. der Antragsteller oder eine mit der Leitung des Betriebs oder einer Zweigniederlassung beauftragte Person in den letzten fünf Jahren vor Stellung des Antrags nach § 4 Absatz 2 schwerwiegend oder wiederholt gegen Vorgaben dieses Gesetzes verstoßen hat und die Verstöße durch bestandskräftige Entscheidungen der Bundesnetzagentur festgestellt sind.
+
+Im Einzelfall kann auch eine Gesamtabwägung von Umständen, die nicht in Satz 1 genannt sind und denen in ihrer Gesamtheit ein vergleichbares Gewicht wie den in Satz 1 genannten Umständen zuzumessen ist, die Annahme rechtfertigen, dass der Antragsteller nicht über die erforderliche Zuverlässigkeit verfügt.
 
 (2) Die nach § 4 Absatz 4 Nummer 2 erforderliche Leistungsfähigkeit besitzt, wer über die für die Erbringung der jeweiligen Postdienstleistungen erforderlichen Finanz- und Produktionsmittel sowie das dafür erforderliche Personal dauerhaft verfügt und die Gewähr für eine postrechtskonforme Erbringung der jeweiligen Postdienstleistungen bietet. Neben den für das jeweilige Geschäftsmodell ausreichenden Finanzmitteln haben die für die Postbeförderung erforderlichen Betriebsstätten und Fahrzeuge sowie eine für die beabsichtigte Tätigkeit ausreichende Anzahl von Beschäftigten zur Verfügung zu stehen, insbesondere um im Falle des § 73 Absatz 2 eine rechtskonforme Beförderung von Paketen über 20 Kilogramm Gewicht sicherzustellen.
 
@@ -125,13 +169,37 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Im Rahmen der Antragstellung nach § 4 Absatz 2 sind die folgenden Informationen zu übermitteln:
 
-1. Angaben zu natürlichen Personen; auch zu den mit der Leitung des Betriebs oder einer Zweigniederlassung zu beauftragenden Personen; bei Antragstellung für eine juristische Person Angaben zur Person jedes gesetzlichen Vertreters, bei Personengesellschaften Angaben zu jedem zur Geschäftsführung berufenen Gesellschafter: a)Familienname, Geburtsname, frühere Namen, Vornamen,b)Geburtsdatum, Geburtsort, Geburtsstaat,c)Staatsangehörigkeiten,d)Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Staat,e)Telefonnummer, E-Mail-Adresse,f)Betriebsanschrift sowie Anschrift von Zweigniederlassungen und unselbstständigen Zweigstellen jeweils bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Staat, Familienname, Geburtsname, frühere Namen, Vornamen, Geburtsdatum, Geburtsort, Geburtsstaat, Staatsangehörigkeiten, Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Staat, Telefonnummer, E-Mail-Adresse, Betriebsanschrift sowie Anschrift von Zweigniederlassungen und unselbstständigen Zweigstellen jeweils bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Staat,
+1. Angaben zu natürlichen Personen; auch zu den mit der Leitung des Betriebs oder einer Zweigniederlassung zu beauftragenden Personen; bei Antragstellung für eine juristische Person Angaben zur Person jedes gesetzlichen Vertreters, bei Personengesellschaften Angaben zu jedem zur Geschäftsführung berufenen Gesellschafter:
 
-2. Angaben zu juristischen Personen: a)Name und Rechtsform des Unternehmens,b)nach Maßgabe der Nummer 1 die persönlichen Daten der zur Vertretung berufenen Person oder Personen,c)Eintrag im Handels-, Gesellschafts-, Genossenschafts- oder Vereinsregister, Registergericht sowie Nummer der Eintragung,d)Anschrift der Hauptniederlassung und sonstiger Betriebsstätten unter Angabe von Straße, Hausnummer, Postleitzahl, Ort, Staat,e)Telefonnummer, E-Mail-Adresse, Name und Rechtsform des Unternehmens, nach Maßgabe der Nummer 1 die persönlichen Daten der zur Vertretung berufenen Person oder Personen, Eintrag im Handels-, Gesellschafts-, Genossenschafts- oder Vereinsregister, Registergericht sowie Nummer der Eintragung, Anschrift der Hauptniederlassung und sonstiger Betriebsstätten unter Angabe von Straße, Hausnummer, Postleitzahl, Ort, Staat, Telefonnummer, E-Mail-Adresse,
+a) Familienname, Geburtsname, frühere Namen, Vornamen,
+
+b) Geburtsdatum, Geburtsort, Geburtsstaat,
+
+c) Staatsangehörigkeiten,
+
+d) Meldeanschrift bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Staat,
+
+e) Telefonnummer, E-Mail-Adresse,
+
+f) Betriebsanschrift sowie Anschrift von Zweigniederlassungen und unselbstständigen Zweigstellen jeweils bestehend aus Straße, Hausnummer, Postleitzahl, Ort, Staat,
+
+2. Angaben zu juristischen Personen:
+
+a) Name und Rechtsform des Unternehmens,
+
+b) nach Maßgabe der Nummer 1 die persönlichen Daten der zur Vertretung berufenen Person oder Personen,
+
+c) Eintrag im Handels-, Gesellschafts-, Genossenschafts- oder Vereinsregister, Registergericht sowie Nummer der Eintragung,
+
+d) Anschrift der Hauptniederlassung und sonstiger Betriebsstätten unter Angabe von Straße, Hausnummer, Postleitzahl, Ort, Staat,
+
+e) Telefonnummer, E-Mail-Adresse,
 
 3. Angaben zur Art und zum Gebiet der Tätigkeit,
 
 4. Angaben zu Personen oder Unternehmen, in deren Auftrag die Tätigkeit erfolgt.
+
+Änderungen der in Satz 1 genannten Informationen sind der Bundesnetzagentur unverzüglich mitzuteilen.
 
 (2) Neben den Informationen nach Absatz 1 sind mit dem Antrag nach § 4 Absatz 2 die folgenden Informationen und Nachweise zu übermitteln:
 
@@ -143,6 +211,12 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 4. eine Erklärung über anhängige Straf- und Ermittlungsverfahren, bei juristischen Personen aller gesetzlichen Vertreter, bei Personengesellschaften jedes zur Geschäftsführung berufenen Gesellschafters.
 
+Darüber hinaus hat der Antragsteller mit dem Antrag nach § 4 Absatz 2 Angaben zu machen, zu
+
+1. Produktionsmitteln, insbesondere Fahrzeugen, und
+
+2. der Anzahl der Beschäftigten und den wesentlichen Vertragsbedingungen der Arbeitsverhältnisse, insbesondere zu Arbeitsentgelt und Arbeitszeit.
+
 (3) Zudem ist der Bundesnetzagentur ein Führungszeugnis zur Vorlage bei einer Behörde nach § 30 Absatz 5 des Bundeszentralregistergesetzes für die natürliche Person oder bei juristischen Personen für alle gesetzlichen Vertreter oder zur Geschäftsführung berufenen Gesellschafter oder eine entsprechende Unterlage aus dem Ausland vorzulegen.
 
 (4) Die Absätze 2 und 3 gelten nicht für Antragsteller, die gegenüber der Bundesnetzagentur nachweisen, dass sie über eine der folgenden Berechtigungen verfügen:
@@ -150,6 +224,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 1. eine Erlaubnis nach § 3 Absatz 2 des Güterkraftverkehrsgesetzes oder
 
 2. eine Gemeinschaftslizenz nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs (ABl. L 300 vom 14.11.2009, S. 72), die zuletzt durch die Verordnung (EU) 2020/1055 (ABl. L 249 vom 31.7.2020, S. 17) geändert worden ist, und die von einer inländischen Behörde erteilt worden ist.
+
+Absatz 2 Satz 1 und Absatz 3 gelten nicht für Antragsteller, die gegenüber der Bundesnetzagentur nachweisen, dass sie über einen Zuverlässigkeitsnachweis einer akkreditierten Stelle nach § 9 Absatz 1 verfügen, der nicht älter ist als zwölf Monate.
 
 (5) Antragsteller, die ihren Sitz nicht in Deutschland haben, haben der Bundesnetzagentur Unterlagen und Informationen vorzulegen, die den in Absatz 2 Satz 1 Nummer 1 bis 5 aufgeführten entsprechen. Absatz 4 bleibt unberührt.
 
@@ -189,6 +265,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 3. welche Anforderungen an die Kontrollen nach Absatz 4 zu stellen sind, insbesondere im Hinblick auf deren Häufigkeit, die vom beauftragten Anbieter vorzulegenden Nachweise sowie die durch den beauftragenden Anbieter vorzunehmende Plausibilisierung.
 
+Dabei ist sicherzustellen, dass die in der Rechtsverordnung festgelegten Vorgaben mit den Anforderungen anderer Gesetze, die eine Überprüfung von beauftragten Anbietern vorsehen, in Einklang stehen.
+
 (6) Auf Anforderung der Bundesnetzagentur haben nach den Absätzen 1 und 2 Verpflichtete Nachweise über die Durchführung und die Ergebnisse der Überprüfungen zu übermitteln.
 
 (7) Die Norm DIN EN ISO/IEC 17065, Ausgabe Januar 2013, ist bei der Beuth-Verlag GmbH, Berlin und Köln, erschienen und dort zu beziehen. Sie ist beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
@@ -204,6 +282,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 2. den Betreiber der Einrichtung in Form der in § 6 Absatz 1 Nummer 1 Buchstabe a, d und e genannten Informationen; bei juristischen Personen in Form der in § 6 Absatz 1 Nummer 2 Buchstabe a, b, d und e genannten Informationen, wobei § 6 Absatz 1 Nummer 2 Buchstabe b mit der Maßgabe zur Anwendung kommt, dass nur die Informationen nach § 6 Absatz 1 Nummer 1 Buchstabe a, d und e in Bezug genommen werden,
 
 3. die Art der Einrichtung.
+
+Betreiben Anbieter Filialen oder automatisierte Stationen im Auftrag eines anderen Anbieters, so sind die Informationen nach Satz 1 ausschließlich durch den Anbieter zu übermitteln, in dessen Auftrag die Filiale oder die automatisierte Station betrieben wird.
 
 (2) Die Bundesnetzagentur legt durch Allgemeinverfügung fest, in welcher Form und in welchem technischen Format die Informationen zu übermitteln sind.
 
@@ -235,6 +315,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 4. Inhalt, Art, Form und Umfang der Veröffentlichung oder Weitergabe der Daten an Verbraucher und andere Nutzer durch die Anbieter von Informationsdiensten nach Absatz 4.
 
+Das Bundesministerium für Wirtschaft und Klimaschutz kann die Ermächtigung nach Satz 1 durch Rechtsverordnung auf die Bundesnetzagentur übertragen.
+
 ### § 12 — Zustellung von Briefsendungen
 
 (1) Anbieter haben Briefsendungen an der in der Anschrift genannten Adresse durch Einwurf in eine für den Empfänger bestimmte und ausreichend aufnahmefähige Vorrichtung für den Empfang von Briefsendungen oder durch Aushändigung an den Empfänger zuzustellen. Ist eine Zustellung nach Satz 1 nicht möglich, ist die Sendung nach Möglichkeit einem Ersatzempfänger auszuhändigen, soweit keine gegenteilige Weisung des Absenders oder des Empfängers vorliegt.
@@ -258,6 +340,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 2. an eine anbieterneutrale automatisierte Station zum Empfang von Paketen, für deren Nutzung dem Anbieter keine zusätzlichen Kosten entstehen, oder
 
 3. auf eine andere Art, etwa durch Ablage an einem bestimmten Ort oder durch Aushändigung an eine bestimmte Person,
+
+zu erfolgen, wenn in den Fällen der Nummern 1 und 2 eine entsprechende Weisung des Empfängers vorliegt oder im Falle der Nummer 3 eine entsprechende Vereinbarung zwischen Empfänger und Anbieter getroffen wurde. Kann eine Zustellung nach Satz 1 aus vom Anbieter nicht zu vertretenden Gründen nicht erfolgen, kann das Paket nach Absatz 1 zugestellt werden.
 
 (3) Kann ein Paket nicht nach Absatz 1 oder 2 zugestellt oder zur Abholung bereitgestellt werden und erfolgt kein weiterer Zustellversuch, hat der Anbieter den Empfänger über den erfolglosen Zustellversuch zu unterrichten und zur Abholung des Pakets am nächstgelegenen Hinterlegungsort aufzufordern. Der Anbieter hat die Sendung am Hinterlegungsort mindestens sieben Werktage zur Abholung bereitzuhalten. Der Anbieter muss dem Empfänger dabei die Möglichkeit einräumen, der Hinterlegung in eine automatisierte Station, die nur mit eigenen technischen Geräten des Empfängers genutzt werden kann, für diesen Einzelfall oder dauerhaft zu widersprechen; die Unterrichtung nach Satz 1 muss über das Widerspruchsrecht informieren und die Kontaktdaten des Anbieters zu dessen Ausübung enthalten. Pakete, die zur Abholung bereitgestellt und nicht abgeholt wurden, sind an den Absender zurückzusenden, es sei denn, der Absender hat mit dem Anbieter etwas anderes vereinbart. Satz 4 gilt auch für Pakete, die endgültig nicht zustellbar sind.
 
@@ -285,6 +369,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 5. die nach § 26 Absatz 2 oder 3 verpflichtet worden sind.
 
+Die Verpflichtung nach Satz 1 Nummer 2 bis 5 kann sich auf einzelne der in § 16 Absatz 1 Satz 1 Nummer 1 bis 4 genannten Bereiche des Universaldienstes beschränken.
+
 (3) Beabsichtigt ein Universaldienstanbieter, Universaldienstleistungen, zu deren Erbringung er nach Absatz 2 Satz 1 Nummer 1 bis 3 verpflichtet ist, künftig nicht mehr, nicht mehr in vollem Umfang oder zu ungünstigeren Bedingungen als in diesem Abschnitt vorgesehen zu erbringen, so hat er dies der Bundesnetzagentur sechs Monate vor Beginn der Dienstleistungseinschränkung mitzuteilen.
 
 (4) Kunden haben gegen einen Universaldienstanbieter im Rahmen der Gesetze und der Allgemeinen Geschäftsbedingungen einen Anspruch auf Erbringung der Universaldienstleistungen. Universaldienstanbieter haben Universaldienstleistungen allen Nachfragern zu gleichen Bedingungen zur Verfügung zu stellen, es sei denn, unterschiedliche Bedingungen sind sachlich gerechtfertigt.
@@ -301,13 +387,27 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 4. die förmliche Zustellung von Schriftstücken nach den Vorschriften der Prozessordnungen und der Gesetze, die die Verwaltungszustellung regeln.
 
+Universaldienstleistungen nach Satz 1 Nummer 1 und 2 umfassen auch die Sendungsformen Einschreib- und Wertsendung. Universaldienstanbieter haben den Nutzern Informationen zur Sendungsverfolgung zur Verfügung zu stellen, soweit sie dem Universaldienstanbieter vorliegen.
+
 (2) Keine Universaldienstleistungen sind die Beförderung von
 
 1. Briefsendungen, die im Einzelsendungstarif zu im Vergleich zur Standardleistung höherwertigen Qualitätsvorgaben befördert werden, mit Ausnahme von Briefsendungen nach § 18 Absatz 4,
 
 2. Paketsendungen, die zu vom Einzelsendungstarif abweichenden Entgelten für bestimmte Kundengruppen, insbesondere für Geschäftskunden und Massenversender, befördert werden, sowie
 
-3. Sendungen, a)die zu individuell vereinbarten Bedingungen befördert werden,b)die werblichen Zwecken dienen und zu einem besonderen Entgelt befördert werden,c)die wegen ihres Inhalts oder ihrer Maße einer besonderen betrieblichen Behandlung bedürfen,d)durch deren Inhalt oder äußere Beschaffenheit Personen verletzt oder Sachschäden verursacht werden können,e)deren Inhalt, äußere Gestaltung oder Beförderung gegen strafrechtliche Bestimmungen verstößt oderf)deren äußere Gestaltung rassistisch ist oder Diskriminierungen aufgrund von Geschlecht, ethnischer Herkunft, Staatsangehörigkeit, Religion oder Glauben, Behinderung, Alter oder sexueller Orientierung aufweist. die zu individuell vereinbarten Bedingungen befördert werden, die werblichen Zwecken dienen und zu einem besonderen Entgelt befördert werden, die wegen ihres Inhalts oder ihrer Maße einer besonderen betrieblichen Behandlung bedürfen, durch deren Inhalt oder äußere Beschaffenheit Personen verletzt oder Sachschäden verursacht werden können, deren Inhalt, äußere Gestaltung oder Beförderung gegen strafrechtliche Bestimmungen verstößt oder deren äußere Gestaltung rassistisch ist oder Diskriminierungen aufgrund von Geschlecht, ethnischer Herkunft, Staatsangehörigkeit, Religion oder Glauben, Behinderung, Alter oder sexueller Orientierung aufweist.
+3. Sendungen,
+
+a) die zu individuell vereinbarten Bedingungen befördert werden,
+
+b) die werblichen Zwecken dienen und zu einem besonderen Entgelt befördert werden,
+
+c) die wegen ihres Inhalts oder ihrer Maße einer besonderen betrieblichen Behandlung bedürfen,
+
+d) durch deren Inhalt oder äußere Beschaffenheit Personen verletzt oder Sachschäden verursacht werden können,
+
+e) deren Inhalt, äußere Gestaltung oder Beförderung gegen strafrechtliche Bestimmungen verstößt oder
+
+f) deren äußere Gestaltung rassistisch ist oder Diskriminierungen aufgrund von Geschlecht, ethnischer Herkunft, Staatsangehörigkeit, Religion oder Glauben, Behinderung, Alter oder sexueller Orientierung aufweist.
 
 (3) Universaldienstanbieter, die Universaldienstleistungen nach Absatz 1 Nummer 1 erbringen, haben Briefsendungen
 
@@ -333,6 +433,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 3. die flächendeckend angemessene und ausreichende Verfügbarkeit von Universaldienstfilialen, insbesondere im ländlichen Raum.
 
+Nach Ablauf von zwei Jahren ab Zulassung einer automatisierten Station im Einzelfall überprüft die Bundesnetzagentur die getroffene Zulassungsentscheidung, wenn die betroffene Gebietskörperschaft dies beantragt und im Antrag glaubhaft macht, dass die Voraussetzungen der Sätze 1 und 2 nicht mehr vorliegen. Durch Allgemeinverfügung kann die Bundesnetzagentur nach Anhörung der betroffenen Kreise, insbesondere der kommunalen Spitzenverbände, die näheren Voraussetzungen festlegen, unter denen sie automatisierte Stationen nach Satz 1 zulässt. Sie kann insbesondere die Vorgaben der Sätze 1 und 2 konkretisieren.
+
 (3) Postbriefkästen müssen so ausreichend vorhanden sein, dass die Kunden in zusammenhängend bebauten Wohngebieten in der Regel nicht mehr als 1 000 Meter zurückzulegen haben, um einen Postbriefkasten zu erreichen. Sie sind jeden Werktag sowie bedarfsgerecht jeden Sonn- und Feiertag zu leeren. Dabei sind die Leerungszeiten an den Bedürfnissen des Wirtschaftslebens, insbesondere der Verbraucher, zu orientieren. Die Leerungszeiten sind auf den Postbriefkästen anzugeben.
 
 (4) Die Bundesnetzagentur kann die unbestimmten Begriffe
@@ -342,6 +444,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 2. bedarfsgerecht im Sinne von Absatz 3 Satz 2 sowie
 
 3. Bedürfnisse des Wirtschaftslebens, insbesondere der Verbraucher, im Sinne von Absatz 3 Satz 3
+
+nach Anhörung der betroffenen Kreise und im Benehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz und mit dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz durch Allgemeinverfügung konkretisieren. Sie berücksichtigt dabei die Interessen verschiedener Nutzergruppen.
 
 (5) Im Einvernehmen mit der betroffenen kommunalen Gebietskörperschaft kann im Einzelfall von den Vorgaben des Absatzes 1 Satz 3 bis 5 und des Absatzes 3 Satz 1 abgewichen werden, wenn dies den Bedürfnissen der Nutzerinnen und Nutzer vor Ort entspricht.
 
@@ -354,6 +458,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 1. inländischen Briefsendungen und
 
 2. inländischen Paketen
+
+im Jahresdurchschnitt jeweils mindestens 95 Prozent an dem dritten auf den Einlieferungstag folgenden Werktag und 99 Prozent an dem vierten auf den Einlieferungstag folgenden Werktag zustellen.
 
 (2) Im grenzüberschreitenden Brief- und Paketverkehr mit Mitgliedstaaten der Europäischen Union gelten die in Anhang II der Richtlinie 97/67/EG des Europäischen Parlaments und des Rates von 15. Dezember 1997 über gemeinsame Vorschriften für die Entwicklung des Binnenmarktes der Postdienste der Gemeinschaft und die Verbesserung der Dienstequalität (ABl. L 15 vom 21.1.1998, S. 14), die zuletzt durch die Richtlinie 2008/6/EG des Europäischen Parlaments und des Rates vom 20. Februar 2008 (ABl. L 52 vom 27.2.2008, S. 3) geändert worden ist, festgelegten Qualitätsmerkmale. Wird Anhang II der Richtlinie 97/67/EG geändert, so gelten die Qualitätsmerkmale in der geänderten Fassung ab dem ersten Tag des dritten auf die Veröffentlichung der Änderung folgenden Monats.
 
@@ -385,6 +491,8 @@ Die Zustellung hat werktäglich zu erfolgen.
 
 (1) Stellt die Bundesnetzagentur fest, dass ein Universaldienstanbieter seine Verpflichtungen nach diesem Abschnitt andauernd, wiederholt oder schwerwiegend nicht erfüllt, kann die Bundesnetzagentur nach Anhörung die erforderlichen Maßnahmen anordnen, um die Einhaltung der Vorgaben dieses Kapitels sicherzustellen. Sie kann insbesondere in den Fällen des § 17 Absatz 1 Satz 3 bis 6 den Betrieb einer Universaldienstfiliale oder einer automatisierten Station anordnen, soweit der Universaldienstanbieter nicht nachweist, dass im Einvernehmen mit der kommunalen Gebietskörperschaft von den Vorgaben des § 17 Absatz 1 Satz 3 bis 5 abgewichen wurde. Dem betroffenen Anbieter ist eine angemessene Frist zur Umsetzung der Anordnung zu setzen. Die Bundesnetzagentur hat beim Erlass von Maßnahmen nach Satz 1 die jeweilige Versorgungssituation sowie die Nachfrage nach Universaldienstleistungen zu berücksichtigen.
 
+(2) Zur Durchsetzung von Anordnungen nach Absatz 1 Satz 1 kann nach Maßgabe des Verwaltungs-Vollstreckungsgesetzes ein Zwangsgeld von bis zu 10 Millionen Euro festgesetzt werden. Das Zwangsgeld kann mehrfach festgesetzt werden.
+
 > § 22 Abs. 2 Satz 1 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "Verwaltungsvollstreckungsgesetzes" durch die amtliche Bezeichnung "Verwaltungs-Vollstreckungsgesetzes" ersetzt
 
 ### § 23 — Erprobung neuer Modelle der Postversorgung
@@ -411,6 +519,8 @@ Die Zustellung hat werktäglich zu erfolgen.
 
 4. konkrete Vorschläge zur bedarfsgerechten Anpassung der gesetzlichen Vorgaben dieses Abschnitts sowie des Abschnitts 3.
 
+Anbieter von Universaldienstleistungen sind verpflichtet, dem Bundesministerium für Wirtschaft und Klimaschutz und der Bundesnetzagentur die für die Untersuchung nach Nummer 1 relevanten Kostendaten aufzubereiten; die Regelung des § 52 Absatz 1 und 3 gilt entsprechend.
+
 (2) Die Bundesregierung unterbreitet den gesetzgebenden Körperschaften auf Grundlage des Berichts des Bundesministeriums für Wirtschaft und Klimaschutz nach Absatz 1 Satz 1 binnen sechs Monaten nach dessen Vorlage konkrete Vorschläge zur bedarfsgerechten Anpassung der gesetzlichen Vorgaben dieses Abschnitts sowie des Abschnitts 3.
 
 ### § 25 — Harmonisierung technischer Normen
@@ -432,6 +542,8 @@ Universaldienstanbieter haben die im Amtsblatt der Europäischen Gemeinschaften 
 2. die Art und den Umfang der von den Unternehmen bisher am Markt angebotenen Postdienstleistungen und
 
 3. die Art und den Umfang der von den Unternehmen betriebenen Infrastruktureinrichtungen.
+
+Eine solche Verpflichtung darf die verpflichteten Unternehmen im Verhältnis zu anderen Unternehmen nicht unbillig benachteiligen.
 
 (4) Unternehmen, die zur Erbringung von Universaldienstleistungen nach Absatz 2 oder 3 oder nach § 27 Absatz 2 herangezogen werden, sowie andere Universaldienstanbieter nach § 15 Absatz 2 können durch die Bundesnetzagentur zur Zusammenarbeit verpflichtet werden, soweit dies erforderlich ist, um eine flächendeckend angemessene und ausreichende Versorgung mit Postdienstleistungen zu erschwinglichen Preisen nach § 16 Absatz 1 sicherzustellen. § 57 gilt entsprechend. Die Bundesnetzagentur kann die Bedingungen der Zusammenarbeit entsprechend § 57 Absatz 3 auch dann festlegen und ihre Rechtsverbindlichkeit anordnen, wenn die verpflichteten Unternehmen keine Verhandlungen aufnehmen oder im Falle einer Nichteinigung davon absehen, die Bundesnetzagentur anzurufen.
 
@@ -489,6 +601,8 @@ Ist eine Verpflichtung zur Erbringung einer Universaldienstleistung nach § 26 A
 
 5. der Preis des Produkts.
 
+Informationspflichten, die sich aus anderen Gesetzen oder aufgrund von Gesetzen erlassenen anderen Rechtsvorschriften ergeben, bleiben unberührt.
+
 (2) Die Bundesnetzagentur kann durch Allgemeinverfügung Vorgaben für die Erfüllung der Informationspflicht nach Absatz 1 machen.
 
 ### § 32 — Nachforschung
@@ -539,6 +653,8 @@ Die Bundesnetzagentur legt unter Berücksichtigung der Ziele des § 2 Absatz 2 N
 
 2. welches oder welche Unternehmen auf diesen Postmärkten über eine marktbeherrschende Stellung verfügen.
 
+Sie berücksichtigt bei der Marktanalyse den Einfluss von auf benachbarten Märkten erbrachten Dienstleistungen, insbesondere der Bereiche Kommunikation, Transport und Logistik, auf die nach § 36 festgelegten Postmärkte.
+
 (2) Für eine Regulierung nach diesem Kapitel kommen nach § 36 festgelegte Postmärkte in Betracht, es sei denn, die Bundesnetzagentur stellt fest, dass
 
 1. der Markt nicht oder nicht mehr durch beträchtliche und anhaltende strukturelle oder rechtliche Marktzutrittsschranken gekennzeichnet ist,
@@ -575,6 +691,8 @@ Sofern der Bundesnetzagentur nicht vorher Tatsachen bekannt werden, die die Anna
 
 3. einzelnen Nachfragern Vorteile gegenüber anderen Nachfragern vergleichbarer Postdienstleistungen einräumen.
 
+Abweichend von Satz 2 liegt ein Missbrauch nicht vor, wenn für die zugrunde liegenden Umstände ein sachlich gerechtfertigter Grund nachgewiesen wird.
+
 (2) Bei der Beurteilung von Entgelten nach Absatz 1 Satz 2 Nummer 1 sind insbesondere
 
 1. die Kosten für die Einhaltung der wesentlichen Arbeitsbedingungen im Postsektor,
@@ -582,6 +700,8 @@ Sofern der Bundesnetzagentur nicht vorher Tatsachen bekannt werden, die die Anna
 2. die Kosten für die Gewährleistung der flächendeckenden Versorgung mit Postdienstleistungen nach Kapitel 3 Abschnitt 2 und
 
 3. die Kosten aus der Übernahme von Versorgungslasten für die Beschäftigten, die aus der Rechtsnachfolge der Deutschen Bundespost entstanden sind,
+
+angemessen zu berücksichtigen.
 
 (3) Ein Missbrauch im Sinne des Absatzes 1 Satz 2 Nummer 2 wird vermutet, wenn
 
@@ -643,6 +763,8 @@ Sofern der Bundesnetzagentur nicht vorher Tatsachen bekannt werden, die die Anna
 
 2. nicht offenkundig gegen die Anforderungen des § 39 Absatz 1 Satz 2 Nummer 2 und 3 verstoßen.
 
+Die Bundesnetzagentur kann einen Entgeltantrag ablehnen, wenn das Unternehmen die erforderlichen Unterlagen nach Absatz 3 Satz 1 nicht oder nicht vollständig vorlegt und die fehlenden Informationen nicht aus anderen, der Bundesnetzagentur zur Verfügung stehenden Erkenntnisquellen gewonnen werden können. Nicht bereits mit dem Antrag vorgelegte Unterlagen werden nur berücksichtigt, wenn dadurch die Einhaltung der Verfahrensfrist nicht gefährdet wird. Sofern von der Bundesnetzagentur während des Verfahrens zusätzliche Unterlagen und Auskünfte angefordert werden, müssen diese nur dann berücksichtigt werden, wenn sie innerhalb der von der Bundesnetzagentur gesetzten Frist vorgelegt werden.
+
 (6) Die Genehmigung kann mit den in § 36 Absatz 2 des Verwaltungsverfahrensgesetzes genannten Nebenbestimmungen versehen werden. Die Bundesnetzagentur soll die Genehmigung befristen.
 
 (7) Beinhalten Entgeltgenehmigungen die vollständige oder teilweise Genehmigung eines vertraglich bereits vereinbarten Entgelts, so wirken sie zurück auf den Zeitpunkt der erstmaligen Leistungsbereitstellung durch das marktbeherrschende Unternehmen.
@@ -664,6 +786,8 @@ Sofern der Bundesnetzagentur nicht vorher Tatsachen bekannt werden, die die Anna
 2. die Kosten für die Gewährleistung der flächendeckenden Versorgung mit Postdienstleistungen nach Kapitel 3 Abschnitt 2 und
 
 3. die Kosten aus der Übernahme von Versorgungslasten für die Beschäftigten, die aus der Rechtsnachfolge der Deutschen Bundespost entstanden sind,
+
+angemessen zu berücksichtigen.
 
 (5) Aufwendungen nach Absatz 4 sind den Dienstleistungen verursachungsgerecht zuzuordnen. Können die Aufwendungen bei einer verursachungsgerechten Zuordnung aufgrund der Marktgegebenheiten nicht getragen werden, ohne dass die Wettbewerbsfähigkeit der Dienstleistungen beeinträchtigt wird, können sie abweichend von Satz 1 anderen Dienstleistungen zugeordnet werden, soweit die anderen Dienstleistungen diese Aufwendungen zusätzlich zu den Aufwendungen nach Satz 1 tragen können (Tragfähigkeit). Dabei können Aufwendungen nach Absatz 4 Satz 2 Nummer 2 nur anderen Universaldienstleistungen im Sinne von § 16 zugeordnet werden. Weitere Aufwendungen nach Absatz 4 können anderen Dienstleistungen nur dann nach Satz 2 zugeordnet werden, wenn zwischen den Aufwendungen und den Dienstleistungen ein konkreter Zurechnungszusammenhang besteht. Ein Zurechnungszusammenhang besteht insbesondere dann, wenn bei der Beförderung der Sendungen Einrichtungen oder Personal gemeinsam genutzt werden.
 
@@ -759,6 +883,8 @@ Sofern der Bundesnetzagentur nicht vorher Tatsachen bekannt werden, die die Anna
 
 2. ein besonderes Interesse an der vorherigen Überprüfung der Entgelte geltend gemacht wird.
 
+Mit der Anzeige sind entgeltbegründende Unterlagen und Informationen vorzulegen, die einen sachkundigen Dritten in die Lage versetzen, eine Überprüfung im Sinne des Absatzes 2 durchzuführen.
+
 (2) Die Bundesnetzagentur untersagt innerhalb von vier Wochen nach Zugang der Anzeige die Erhebung des Entgelts bis zum Abschluss ihrer Prüfungen, wenn es überwiegend wahrscheinlich scheint, dass die geplante Entgeltmaßnahme nicht mit § 39 vereinbar ist.
 
 (3) Entgelte und Entgeltmaßnahmen eines marktbeherrschenden Unternehmens, die nicht nach Absatz 1 angezeigt wurden, sind der Bundesnetzagentur unmittelbar nach Vertragsschluss zur Kenntnis zu geben.
@@ -801,6 +927,8 @@ Sofern der Bundesnetzagentur nicht vorher Tatsachen bekannt werden, die die Anna
 
 (3) Die nach den Vorgaben des Absatzes 1 Satz 2 aufbereiteten Kostenrechnungsunterlagen, einschließlich sämtlicher damit zusammenhängender Informationen und Dokumente, sind der Bundesnetzagentur regelmäßig bis zum 30. Juni des auf das abgeschlossene Geschäftsjahr folgenden Jahres vorzulegen. Die Bundesnetzagentur prüft die Konformität der übermittelten Daten mit den Anforderungen des Absatzes 1 sowie des Kostenrechnungssystems mit allgemein anerkannten betriebswirtschaftlichen Grundsätzen und veröffentlicht das Prüfergebnis.
 
+> (+++ § 52 Abs. 1 und 3: Zur Geltung vgl. § 24 Abs. 1 +++) (+++ § 52 Abs. 2: Zur Geltung vgl. § 51 Abs. 2 +++)
+
 ### § 53 — Veröffentlichungen
 
 Die Bundesnetzagentur veröffentlicht beantragte, genehmigte und angeordnete Entgelte.
@@ -817,6 +945,8 @@ Die Bundesnetzagentur veröffentlicht beantragte, genehmigte und angeordnete Ent
 
 2. Zugang zu den bei ihm vorhandenen Informationen über Adressänderungen zu gewähren,
 
+es sei denn, dies ist sachlich nicht gerechtfertigt.
+
 (3) Ein Unternehmen, das auf einem Markt für Briefdienstleistungen marktbeherrschend ist, hat im Bereich der Beförderung von Warensendungen im Sinne des § 3 Nummer 20 Teile der von ihm erbrachten Beförderungsleistung gesondert anzubieten, soweit ihm dies wirtschaftlich zumutbar ist. Der Zugangsanspruch besteht nur gegenüber anderen Anbietern von Briefdienstleistungen und nur, wenn
 
 1. das nachfragende Unternehmen nicht marktbeherrschend ist,
@@ -824,6 +954,8 @@ Die Bundesnetzagentur veröffentlicht beantragte, genehmigte und angeordnete Ent
 2. das nachfragende Unternehmen Postdienstleistungen nach § 3 Nummer 15 Buchstabe a zumindest teilweise über eine eigene Zustellinfrastruktur erbringt und
 
 3. ohne den Zugangsanspruch Wettbewerb auf demselben oder einem anderen Markt unverhältnismäßig behindert würde.
+
+Der marktbeherrschende Anbieter darf die Teilleistung nur verweigern, wenn er nachweist, dass durch sie die Funktionsfähigkeit seiner Einrichtungen oder die Betriebssicherheit gefährdet würde, oder im Einzelfall die vorhandenen Kapazitäten für die nachgefragte Leistung erschöpft sind. Sieht der marktbeherrschende Anbieter die Gefahr, dass durch ein Zugangsbegehren eines Anbieters die Vorgaben des Satzes 2 umgangen werden könnten, ist er berechtigt, den Abschluss einer Zugangsvereinbarung abzulehnen. § 57 bleibt unberührt.
 
 (4) Ein Unternehmen, das auf einem Markt für Briefdienstleistungen marktbeherrschend ist, hat im Bereich der Beförderung von Zeitungen und Zeitschriften im Sinne des § 3 Nummer 15 Buchstabe d Teile der von ihm erbrachten Beförderungsleistung gesondert anzubieten, soweit ihm dies wirtschaftlich zumutbar ist. Absatz 1 Satz 2 und 3 gilt entsprechend.
 
@@ -846,6 +978,8 @@ Die Bundesnetzagentur veröffentlicht beantragte, genehmigte und angeordnete Ent
 2. in welchem Umfang, in welcher Form und zu welchem Zeitpunkt Informationen nach Absatz 3 Satz 2 und
 
 3. in welchem Umfang, in welcher Form und zu welchem Zeitpunkt Zugangsvereinbarungen nach Absatz 4
+
+zur Verfügung zu stellen beziehungsweise vorzulegen sind.
 
 ### § 56 — Schlichtung durch die Bundesnetzagentur
 
@@ -893,6 +1027,8 @@ Kommt eine Vereinbarung nach § 55 Absatz 1 nicht innerhalb von drei Monaten nac
 
 3. soweit der wirtschaftliche Vorteil durch Schadensersatzleistungen, durch die Festsetzung der Geldbuße, die Anordnung der Einziehung von Taterträgen oder Rückerstattung ausgeglichen ist.
 
+Soweit das Unternehmen Leistungen nach Satz 1 Nummer 3 erst nach der Vorteilsabschöpfung erbringt, ist der abgeführte Geldbetrag in Höhe der nachgewiesenen Zahlungen an das Unternehmen zurückzuerstatten.
+
 (3) § 34 Absatz 3 bis 5 des Gesetzes gegen Wettbewerbsbeschränkungen gilt entsprechend, § 34 Absatz 4 des Gesetzes gegen Wettbewerbsbeschränkungen gilt mit der Maßgabe, dass sich die Vermutung in dessen Satz 1 auf Verstöße nach Absatz 1 bezieht.
 
 ## Abschnitt 1: Förmliche Zustellung
@@ -906,6 +1042,8 @@ Ein Anbieter, der
 2. zur Erbringung von Universaldienstleistungen nach § 16 Absatz 1 Satz 1 Nummer 4 verpflichtet ist oder
 
 3. als Anbieter von förmlichen Zustellungen in das Verzeichnis nach § 4 Absatz 1 eingetragen ist,
+
+ist verpflichtet, Schriftstücke unabhängig von ihrem Gewicht nach den Vorschriften der Prozessordnungen und der Gesetze, die die Verwaltungszustellung regeln, förmlich zuzustellen. Im Umfang dieser Verpflichtung ist der Anbieter mit Hoheitsbefugnissen ausgestattet (beliehener Unternehmer).
 
 ### § 62 — Entgelte für förmliche Zustellungen
 
@@ -935,6 +1073,8 @@ Für Schäden, die durch eine Pflichtverletzung bei der Durchführung der förml
 
 4. körperliche Gefahren abzuwenden, die von einer Postsendung für Personen und Sachen ausgehen.
 
+Die Auslieferung von Postsendungen an Ersatzempfänger im Rahmen der vertraglichen Vereinbarung mit dem Absender ist zulässig.
+
 (5) Ein nach Absatz 2 Verpflichteter hat der zuständigen Strafverfolgungsbehörde eine Postsendung, über deren Inhalt er sich nach Absatz 4 Satz 1 Kenntnis verschafft hat, unverzüglich zur Nachprüfung vorzulegen, wenn zureichende tatsächliche Anhaltspunkte dafür bestehen, dass mit der Postsendung eine strafbare Handlung nach
 
 1. den §§ 29 bis 30b des Betäubungsmittelgesetzes in der Fassung der Bekanntmachung vom 1. März 1994 (BGBl. I S. 358), das zuletzt durch Artikel 2 des Gesetzes vom 26. Juli 2023 (BGBl. 2023 I Nr. 204) geändert worden ist,
@@ -958,6 +1098,8 @@ Für Schäden, die durch eine Pflichtverletzung bei der Durchführung der förml
 10. § 34 des Konsumcannabisgesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 109) oder
 
 11. § 25 des Medizinal-Cannabisgesetzes vom 27. März 2024 (BGBl. 2024 I Nr. 109)
+
+in der jeweils geltenden Fassung begangen wird. Das Postgeheimnis nach Artikel 10 des Grundgesetzes wird insoweit eingeschränkt.
 
 (6) Mitteilungen über den Postverkehr einer Person sind zulässig, soweit sie erforderlich sind, um Ansprüche gegen diese Person gerichtlich oder außergerichtlich geltend zu machen, die im Zusammenhang mit der Erbringung einer Postdienstleistung entstanden sind, oder um die Verfolgung von Straftaten zu ermöglichen, die beim Postverkehr zum Schaden eines Postunternehmens begangen wurden.
 
@@ -1037,9 +1179,13 @@ Diensteanbieter dürfen personenbezogene Daten auch in den Fällen verarbeiten, 
 
 2. Pakete, deren Einzelgewicht 20 Kilogramm übersteigt, mit einem gut sichtbaren und einfach verständlichen Hinweis auf das hohe Gewicht, der sich deutlich vom Hinweis nach Nummer 1 unterscheidet,
 
+gekennzeichnet sind, bevor diese den Bereich der Zustellung erreichen.
+
 (2) Anbieter sind verpflichtet, Pakete, deren Einzelgewicht 20 Kilogramm übersteigt, durch zwei Personen zustellen zu lassen, es sei denn, einer einzelnen Person steht für die Zustellung ein geeignetes technisches Hilfsmittel zur Verfügung. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Kriterien für die Geeignetheit des Hilfsmittels zu bestimmen. Die Rechtsverordnung bedarf der Zustimmung des Deutschen Bundestages. Die Zuleitung soll bis zum 31. Dezember 2024 erfolgen.
 
 (3) Anbieter haben Personen, die sie im Bereich der Zustellung von Paketen tätig werden lassen, hinsichtlich der Kennzeichnungen nach Absatz 1 und deren Bedeutung sowie der Zustellvorgabe nach Absatz 2 zu unterweisen und die Unterweisung zu dokumentieren.
+
+> (+++ § 73 Abs. 1: Zur Anwendung vgl. § § 112 Abs. 10 +++) (+++ § 73 Abs. 2: Zur Anwendung vgl. § 112 Abs. 10 +++)
 
 ### § 74 — Beschwerdestelle
 
@@ -1079,6 +1225,8 @@ Diensteanbieter dürfen personenbezogene Daten auch in den Fällen verarbeiten, 
 
 3. welche europäischen oder internationalen Standards nach Absatz 2 Satz 4 anzuwenden sind.
 
+Beim Erlass der Rechtsverordnung berücksichtigt das Bundesministerium für Wirtschaft und Klimaschutz die Anforderungen anderer nationaler und europäischer Vorgaben, die Anbieter zur Erfassung von Treibhausgasemissionen verpflichten. In der Rechtsverordnung ist sicherzustellen, dass Anbieter die aufgrund solcher Vorgaben erhobenen Daten für die Ermittlung und Zurverfügungstellung nach Absatz 2 Satz 2 nutzen können, soweit sie den Anforderungen nach Satz 1 entsprechen. Um den Aufwand für Anbieter gering zu halten, soll in der Rechtsverordnung die Erfassung in pauschalierter Form erlaubt werden, soweit dies unter Berücksichtigung der nach Absatz 2 Satz 4 anzuwendenden und nach Satz 1 Nummer 3 festzulegenden Standards möglich ist. Das Bundesministerium für Wirtschaft und Klimaschutz kann die Ermächtigung nach Satz 1 durch Rechtsverordnung auf die Bundesnetzagentur übertragen.
+
 (4) Anbieter von Paketdienstleistungen können im Geschäftsverkehr ein Umweltzeichen verwenden, das die Anbieter auf Grundlage der nach Absatz 2 ermittelten Daten für die Beförderung von Paketen nach der Intensität ihrer Treibhausgasemissionen bezogen auf die insgesamt erbrachte Leistung für die Beförderung von Paketen klassifiziert. Durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, legt das Bundesministerium für Wirtschaft und Klimaschutz die Grundsätze, das Verfahren und nähere Einzelheiten zur Verwendung des Umweltzeichens nach Satz 1 einschließlich wirksamer Bußgeldvorschriften für Missbrauch des Umweltzeichens fest.
 
 (5) Anbieter, die nicht unter Absatz 1 Satz 1 fallen, können freiwillig an der Datenerhebung nach Absatz 2 teilnehmen.
@@ -1102,6 +1250,8 @@ Die Bundesnetzagentur führt mit den Unternehmen nach § 76 Absatz 1 Satz 1 eine
 3. Kontakte zwischen potenziellen Kooperationspartnern und weiteren Beteiligten vermitteln und
 
 4. interessierte Anbieter über bereits existierende Kooperationsmodelle und Förderprogramme informieren.
+
+Soweit es für eine effektive Unterstützung von Kooperationen erforderlich ist, kann die Bundesnetzagentur mit kommunalen Gebietskörperschaften, Gemeinde- und Branchenverbänden und Anbietern sowie mit anderen Wirtschaftsteilnehmern und Institutionen zusammenarbeiten.
 
 (3) Im Rahmen ihrer Unterstützung nach den Absätzen 1 und 2 hat die Bundesnetzagentur potenzielle Kooperationspartner auf die Geltung des allgemeinen Wettbewerbsrechts hinzuweisen. Die Bundesnetzagentur informiert das Bundesministerium für Wirtschaft und Klimaschutz in regelmäßigen Abständen über ihre Aktivitäten auf Grundlage dieser Vorschrift.
 
@@ -1154,6 +1304,8 @@ Die Bundesnetzagentur kann zur Vorbereitung ihrer Entscheidungen oder zur Beguta
 2. in den Fällen des § 41 Absatz 1 und
 
 3. über den Erlass von Maßnahmen nach § 39 Absatz 1 und 3 in Verbindung mit § 49 Absatz 1 bis 3, nach § 51 Absatz 1, 2, 4 und 6 und nach § 52 in den Fällen des § 41 Absatz 1, in denen die Gefahr der Marktmachtübertragung von einem Markt ausgeht, der kein Postmarkt im Sinne des § 36 ist.
+
+In allen anderen Fällen, in denen die Bundesnetzagentur Entscheidungen nach Kapitel 5 oder 6 dieses Gesetzes trifft, gibt sie dem Bundeskartellamt rechtzeitig vor Abschluss des Verfahrens Gelegenheit zur Stellungnahme.
 
 (2) Führt das Bundeskartellamt im Postsektor Verfahren mit Bezug zum Postsektor nach den §§ 19, 19a Absatz 2 und § 20 Absatz 1 und 2 des Gesetzes gegen Wettbewerbsbeschränkungen, nach Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union oder nach § 40 Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen, gibt es der Bundesnetzagentur rechtzeitig vor Abschluss des Verfahrens Gelegenheit zur Stellungnahme.
 
@@ -1213,6 +1365,8 @@ Die Bundesnetzagentur stellt der Europäischen Kommission auf deren begründeten
 
 10. die Kontrolle der Erfüllung der Verpflichtungen im Rahmen der Notfallvorsorge nach Kapitel 12.
 
+Das Auskunftsrecht nach Satz 1 zu den in Satz 2 Nummer 1 und 2 genannten Zwecken besteht auch gegenüber am Postverkehr Beteiligten. Das Auskunftsrecht nach Satz 1 zu den in Satz 2 Nummer 6, 7 und 9 genannten Zwecken besteht auch gegenüber am Postverkehr Beteiligten sowie gegenüber Unternehmen, die Dienstleistungen nach § 37 Absatz 1 Satz 2 erbringen. Die Auskunftsrechte nach den Sätzen 3 und 4 gegenüber am Postverkehr Beteiligten gelten nicht gegenüber Verbrauchern im Sinne des § 13 des Bürgerlichen Gesetzbuchs.
+
 (2) Die Bundesnetzagentur ordnet die Maßnahmen nach Absatz 1 durch Verfügung an. In der Verfügung sind die Rechtsgrundlagen, der Gegenstand und der Zweck des Auskunftsverlangens oder der Prüfung anzugeben. Ein Auskunftsverlangen kann dabei mehrere Zwecke umfassen. Für die Erteilung der Auskunft ist eine angemessene Frist zu bestimmen. Die Übermittlung der angeforderten Auskünfte oder Informationen erfolgt elektronisch und in einem weiterverarbeitungsfähigen Format, das die Bundesnetzagentur vorgibt.
 
 ### § 91 — Auskunftserteilung
@@ -1224,6 +1378,8 @@ Die Bundesnetzagentur stellt der Europäischen Kommission auf deren begründeten
 2. die geschäftlichen Unterlagen nach § 90 Absatz 1 vorzulegen und
 
 3. die Prüfung dieser geschäftlichen Unterlagen sowie das Betreten von Geschäftsräumen und -grundstücken während der üblichen Betriebs- oder Geschäftszeiten zu dulden.
+
+Bei juristischen Personen, Gesellschaften oder nicht rechtsfähigen Vereinen gelten die Verpflichtungen nach Satz 1 für die nach Gesetz oder Satzung berufenen Personen.
 
 (2) Bedienstete der Bundesnetzagentur dürfen die Büro- und Geschäftsräume der Unternehmen und Vereinigungen von Unternehmen während der üblichen Betriebs- oder Geschäftszeiten zum Zwecke der Vornahme von Prüfungen betreten.
 
@@ -1289,7 +1445,15 @@ Entscheidungen der Bundesnetzagentur, die durch Allgemeinverfügung getroffen we
 
 1. die vollständige Entscheidung auf der Internetseite der Bundesnetzagentur veröffentlicht wird und
 
-2. Folgendes im Amtsblatt der Bundesnetzagentur bekannt gemacht wird: a)der verfügende Teil der Allgemeinverfügung,b)die Rechtsbehelfsbelehrung undc)ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der Internetseite der Bundesnetzagentur. der verfügende Teil der Allgemeinverfügung, die Rechtsbehelfsbelehrung und ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der Internetseite der Bundesnetzagentur.
+2. Folgendes im Amtsblatt der Bundesnetzagentur bekannt gemacht wird:
+
+a) der verfügende Teil der Allgemeinverfügung,
+
+b) die Rechtsbehelfsbelehrung und
+
+c) ein Hinweis auf die Veröffentlichung der vollständigen Entscheidung auf der Internetseite der Bundesnetzagentur.
+
+Die Allgemeinverfügung gilt zwei Wochen nach der Bekanntmachung im Amtsblatt der Bundesnetzagentur als bekannt gegeben; hierauf ist in der Bekanntmachung hinzuweisen. § 41 Absatz 4 Satz 4 des Verwaltungsverfahrensgesetzes gilt entsprechend.
 
 > (+++ § 97: Zur Geltung vgl. § 102 Abs. 2 +++)
 
@@ -1339,6 +1503,8 @@ Entscheidungen der Bundesnetzagentur, die durch Allgemeinverfügung getroffen we
 
 3. der Beteiligte über die Folgen einer Fristversäumung belehrt worden ist.
 
+Der Entschuldigungsgrund ist auf Verlangen der Beschlusskammer glaubhaft zu machen.
+
 ### § 101 — Betriebs- und Geschäftsgeheimnisse
 
 Unverzüglich nach der Vorlage von Unterlagen im Rahmen des Beschlusskammerverfahrens haben alle Beteiligten diejenigen Teile zu kennzeichnen, die Betriebs- oder Geschäftsgeheimnisse enthalten. In diesem Fall müssen sie zusätzlich eine Fassung vorlegen, die aus ihrer Sicht ohne Preisgabe von Betriebs- und/oder Geschäftsgeheimnissen eingesehen werden kann. Hält die Beschlusskammer die Kennzeichnung der Unterlagen als Betriebs- oder Geschäftsgeheimnisse für unberechtigt, so muss sie vor der Entscheidung über die Gewährung von Einsichtnahme an Dritte die vorlegenden Personen hören.
@@ -1364,6 +1530,8 @@ Unverzüglich nach der Vorlage von Unterlagen im Rahmen des Beschlusskammerverfa
 1. die Beschwerde gegen die Nichtzulassung der Revision nach § 135 in Verbindung mit § 133 der Verwaltungsgerichtsordnung und
 
 2. die Beschwerde gegen die Beschlüsse über den Rechtsweg entsprechend § 17a Absatz 2 und 3 des Gerichtsverfassungsgesetzes.
+
+Auf die Beschwerde gegen die Beschlüsse über den Rechtsweg findet § 17a Absatz 4 Satz 4 bis 6 des Gerichtsverfassungsgesetzes entsprechende Anwendung.
 
 (4) § 99 der Verwaltungsgerichtsordnung findet mit der Maßgabe Anwendung, dass an die Stelle der obersten Aufsichtsbehörde die Bundesnetzagentur tritt.
 
@@ -1393,6 +1561,8 @@ Die nach § 105 Absatz 2 Verpflichteten haben folgende von ihnen erbrachte Postd
 
 3. förmliche Zustellungen.
 
+Die nach § 105 Absatz 2 Verpflichteten haben die für diese Postdienstleistungen erforderlichen Netzzugangspunkte in angemessenem Umfang aufrechtzuerhalten und angemessene Laufzeiten und Zustellfrequenzen zu gewährleisten.
+
 ### § 107 — Postbevorrechtigung
 
 (1) Die nach § 105 Absatz 2 Verpflichteten haben Postdienstleistungen nach § 106 Satz 1 für Postbevorrechtigte vorrangig zu erbringen.
@@ -1414,6 +1584,8 @@ Die nach § 105 Absatz 2 Verpflichteten haben folgende von ihnen erbrachte Postd
 7. Hilfs- und Rettungsdienste,
 
 8. Postkunden, denen von einer Behörde nach Nummer 2 oder einer Dienststelle der Bundeswehr nach Nummer 4 eine Bescheinigung darüber ausgestellt wurde, dass sie lebens- oder verteidigungswichtige Aufgaben zu erfüllen haben und hierzu auf Postdienstleistungen nach § 106 Satz 1 angewiesen sind.
+
+Die Bescheinigung nach Satz 1 Nummer 8 verliert ihre Gültigkeit zehn Jahre nach Ausstellungsdatum, sofern auf der Bescheinigung nicht eine kürzere Geltungsdauer vermerkt ist.
 
 (3) Postbevorrechtigte haben Sendungen, die vorrangig befördert werden sollen, als Vorrangpost entsprechend den Vorgaben des in Anspruch genommenen Unternehmens zu kennzeichnen. Die Postbevorrechtigung ist bei der Einlieferung der Sendungen nachzuweisen; dazu haben Postbevorrechtigte nach Absatz 2 Satz 1 Nummer 8 die ihnen ausgestellte Bescheinigung vorzulegen.
 
@@ -1445,7 +1617,15 @@ Die nach § 105 Absatz 2 Verpflichteten haben die von der Bundeswehr betriebene 
 
 2. entgegen § 4 Absatz 1 Satz 3 einen anderen Anbieter beauftragt,
 
-3. entgegen a)§ 4 Absatz 6 Satz 1 oder § 6 Absatz 1 Satz 2,b)§ 15 Absatz 3 oderc)§ 30 Satz 1eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, § 4 Absatz 6 Satz 1 oder § 6 Absatz 1 Satz 2, § 15 Absatz 3 oder § 30 Satz 1
+3. entgegen
+
+a) § 4 Absatz 6 Satz 1 oder § 6 Absatz 1 Satz 2,
+
+b) § 15 Absatz 3 oder
+
+c) § 30 Satz 1
+
+eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 4. entgegen § 9 Absatz 1, auch in Verbindung mit § 9 Absatz 2 Satz 1, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 9 Absatz 5 Satz 1, einen beauftragten Anbieter nicht, nicht richtig oder nicht rechtzeitig überprüft und nicht, nicht richtig oder nicht rechtzeitig überprüfen lässt,
 
@@ -1453,13 +1633,25 @@ Die nach § 105 Absatz 2 Verpflichteten haben die von der Bundeswehr betriebene 
 
 6. entgegen § 9 Absatz 4 Satz 2, § 10 Absatz 1 Satz 1 oder § 87 Satz 2 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
-7. einen Anbieter mit der Erbringung von Postdienstleistungen beauftragt, von dem er weiß oder fahrlässig nicht weiß, dass dieser bei der Erfüllung des Auftrags a)die in § 9 Absatz 4 genannten gesetzlichen Vorgaben nicht einhält oderb)einen weiteren Anbieter einsetzt oder zulässt, dass ein weiterer Anbieter tätig wird, der gegen die in § 9 Absatz 4 genannten gesetzlichen Vorgaben verstößt, die in § 9 Absatz 4 genannten gesetzlichen Vorgaben nicht einhält oder einen weiteren Anbieter einsetzt oder zulässt, dass ein weiterer Anbieter tätig wird, der gegen die in § 9 Absatz 4 genannten gesetzlichen Vorgaben verstößt,
+7. einen Anbieter mit der Erbringung von Postdienstleistungen beauftragt, von dem er weiß oder fahrlässig nicht weiß, dass dieser bei der Erfüllung des Auftrags
+
+a) die in § 9 Absatz 4 genannten gesetzlichen Vorgaben nicht einhält oder
+
+b) einen weiteren Anbieter einsetzt oder zulässt, dass ein weiterer Anbieter tätig wird, der gegen die in § 9 Absatz 4 genannten gesetzlichen Vorgaben verstößt,
 
 8. entgegen § 9 Absatz 6 einen Nachweis nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
 9. entgegen § 18 Absatz 1 Briefsendungen oder Pakete nicht oder nicht rechtzeitig zustellt,
 
-10. einer vollziehbaren Anordnung nach a)§ 22 Absatz 1 Satz 2,b)§ 26 Absatz 4 Satz 1, § 49 Absatz 2 oder Absatz 4 Satz 3, jeweils auch in Verbindung mit § 49 Absatz 5, nach § 51 Absatz 1, auch in Verbindung mit § 51 Absatz 3, nach § 57 Absatz 3, auch in Verbindung mit § 26 Absatz 4 Satz 3, oder nach § 58 Absatz 3 Satz 2 oderc)§ 66 Absatz 1 Satz 2 oder Satz 3zuwiderhandelt, § 22 Absatz 1 Satz 2, § 26 Absatz 4 Satz 1, § 49 Absatz 2 oder Absatz 4 Satz 3, jeweils auch in Verbindung mit § 49 Absatz 5, nach § 51 Absatz 1, auch in Verbindung mit § 51 Absatz 3, nach § 57 Absatz 3, auch in Verbindung mit § 26 Absatz 4 Satz 3, oder nach § 58 Absatz 3 Satz 2 oder § 66 Absatz 1 Satz 2 oder Satz 3
+10. einer vollziehbaren Anordnung nach
+
+a) § 22 Absatz 1 Satz 2,
+
+b) § 26 Absatz 4 Satz 1, § 49 Absatz 2 oder Absatz 4 Satz 3, jeweils auch in Verbindung mit § 49 Absatz 5, nach § 51 Absatz 1, auch in Verbindung mit § 51 Absatz 3, nach § 57 Absatz 3, auch in Verbindung mit § 26 Absatz 4 Satz 3, oder nach § 58 Absatz 3 Satz 2 oder
+
+c) § 66 Absatz 1 Satz 2 oder Satz 3
+
+zuwiderhandelt,
 
 11. ohne Genehmigung nach § 40 Absatz 1 oder § 62 Satz 3 ein Entgelt erhebt,
 

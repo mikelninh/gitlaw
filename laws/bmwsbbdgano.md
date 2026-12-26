@@ -13,6 +13,8 @@ Das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen erlässt
 
 – nach § 127 Absatz 3 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 1 des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 247) geändert worden ist,
 
+die folgende Anordnung:
+
 ### I. — Übertragung von Disziplinarbefugnissen
 
 Der Präsidentin/dem Präsidenten des Bundesamtes für Bauwesen und Raumordnung werden für die ihr oder ihm nachgeordneten Beamtinnen und Beamten folgende Befugnisse übertragen:

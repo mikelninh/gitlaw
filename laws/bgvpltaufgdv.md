@@ -33,6 +33,8 @@ Soweit in dieser Verordnung nichts anderes bestimmt ist, obliegt die Durchführu
 
 3. Prävention und Arbeitsschutz für die bei den Mitgliedsunternehmen beschäftigten Personen.
 
+Soweit eine Zuordnung nicht oder nur mit einem unverhältnismäßig großen Aufwand möglich ist, werden die Personal- und Sachkosten nach dem gleichen Verhältnis wie die den Aufgabenbereichen direkt zurechenbaren Beschäftigten der Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation aufgeteilt. In den Fällen des Satzes 2 werden die Personal- und Sachkosten für den Aufgabenbereich Prävention und Arbeitsschutz anschließend nach dem gleichen Zahlenverhältnis den Aufgabenbereichen Gesetzliche Unfallversicherung und Unfallfürsorge zugeordnet, in dem die bei den Mitgliedsunternehmen im vorangegangenen Kalenderjahr beschäftigten Arbeitnehmer und Beamten zueinander stehen; dabei sind die bei den Mitgliedsunternehmen beschäftigten Beamtinnen und Beamten, soweit sie ohne Dienstbezüge beurlaubt sind, den sozialversicherungsrechtlich Versicherten zuzurechnen.
+
 (4) Die Ausgaben für die Prävention sind auf die Aufgabenbereiche Gesetzliche Unfallversicherung und Unfallfürsorge nach dem gleichen Zahlenverhältnis zuzuordnen, in dem die bei den Mitgliedsunternehmen im vorangegangenen Kalenderjahr beschäftigten Arbeitnehmer und Beamten zueinander stehen; dabei sind die bei den Mitgliedsunternehmen beschäftigten Beamtinnen und Beamten, soweit sie ohne Dienstbezüge beurlaubt sind, den sozialversicherungsrechtlich Versicherten zuzurechnen.
 
 ### § 3 — Kostenerstattung für die übertragenen Aufgaben

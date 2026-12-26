@@ -28,11 +28,17 @@ Auf Grund des § 16 Absatz 5 Nummer 2 und 3 des Mindestlohngesetzes vom 11. Augu
 
 (1) Abweichend von der Meldepflicht nach § 16 Absatz 1 Satz 1 und 2 des Mindestlohngesetzes und § 18 Absatz 1 Satz 1 und 2 des Arbeitnehmer-Entsendegesetzes ist in den Fällen, in denen ein Arbeitgeber mit Sitz im Ausland Arbeitnehmerinnen und Arbeitnehmer
 
-1. an einem Beschäftigungsort a)zumindest teilweise vor 6 Uhr oder nach 22 Uhr oderb)in Schichtarbeit, zumindest teilweise vor 6 Uhr oder nach 22 Uhr oder in Schichtarbeit,
+1. an einem Beschäftigungsort
+
+a) zumindest teilweise vor 6 Uhr oder nach 22 Uhr oder
+
+b) in Schichtarbeit,
 
 2. an mehreren Beschäftigungsorten am selben Tag oder
 
 3. in ausschließlich mobiler Tätigkeit
+
+beschäftigt, eine Einsatzplanung vorzulegen.
 
 (2) In den Fällen des Absatzes 1 Nummer 1 und 2 hat der Arbeitgeber in der Einsatzplanung folgende Angaben zu machen:
 
@@ -52,6 +58,8 @@ Auf Grund des § 16 Absatz 5 Nummer 2 und 3 des Mindestlohngesetzes vom 11. Augu
 
 8. den Familiennamen, den Vornamen oder die Firma sowie die Anschrift der Auftraggeber.
 
+Die Einsatzplanung kann einen Zeitraum von bis zu drei Monaten umfassen.
+
 (3) In den Fällen des Absatzes 1 Nummer 3 hat der Arbeitgeber in der Einsatzplanung folgende Angaben zu machen:
 
 1. den Familiennamen, den Vornamen, das Geburtsdatum, die Staatsangehörigkeit und die Kontaktdaten der von ihm voraussichtlich eingesetzten Arbeitnehmerinnen und Arbeitnehmer unter Angabe der voraussichtlichen Anzahl der Einsätze in Deutschland während des angemeldeten Beschäftigungszeitraums,
@@ -66,9 +74,13 @@ Auf Grund des § 16 Absatz 5 Nummer 2 und 3 des Mindestlohngesetzes vom 11. Augu
 
 6. den Familiennamen, den Vornamen oder die Firma sowie die Anschrift der Auftraggeber.
 
+Die Einsatzplanung kann je nach Auftragssicherheit einen Zeitraum von bis zu sechs Monaten umfassen. Sofern die Unterlagen im Ausland bereitgehalten werden, ist der Einsatzplanung eine Versicherung beizufügen, dass die Unterlagen auf Anforderung der Behörden der Zollverwaltung für die Prüfung in deutscher Sprache im Inland bereitgestellt werden. Diesen Unterlagen sind auch Angaben zu den im gemeldeten Zeitraum tatsächlich erbrachten Werk- oder Dienstleistungen sowie den jeweiligen Auftraggebern beizufügen.
+
 (4) Bei einer ausschließlich mobilen Tätigkeit im Sinne des Absatzes 1 Nummer 3 handelt es sich um eine Tätigkeit, die nicht an Beschäftigungsorte gebunden ist. Eine ausschließlich mobile Tätigkeit liegt insbesondere bei der Zustellung von Briefen, Paketen und Druckerzeugnissen, der Abfallsammlung, der Straßenreinigung, dem Winterdienst, dem Gütertransport und der Personenbeförderung vor. Das Erbringen ambulanter Pflegeleistungen wird einer ausschließlich mobilen Tätigkeit gleichgestellt. Abweichend von Satz 2 gelten die Beförderung von Gütern oder Personen im Straßenverkehrssektor für Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums, die eine Entsendung im Sinne des Abschnitts 9 Unterabschnitt 2 des Arbeitnehmer-Entsendegesetzes darstellen, nicht als ausschließlich mobile Tätigkeit im Sinne des Absatzes 1 Nummer 3.
 
 (5) Bei einer ausschließlich mobilen Tätigkeit im Sinne des Absatzes 1 Nummer 3 handelt es sich um eine Tätigkeit, die nicht an Beschäftigungsorte gebunden ist. Eine ausschließlich mobile Tätigkeit liegt insbesondere bei der Zustellung von Briefen, Paketen und Druckerzeugnissen, der Abfallsammlung, der Straßenreinigung, dem Winterdienst, dem Gütertransport und der Personenbeförderung vor. Das Erbringen ambulanter Pflegeleistungen wird einer ausschließlich mobilen Tätigkeit gleichgestellt. Abweichend von Satz 2 gelten die Beförderung von Gütern oder Personen im Straßenverkehrssektor für Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums, die eine Entsendung im Sinne des Abschnitts 9 Unterabschnitt 2 des Arbeitnehmer-Entsendegesetzes darstellen, nicht als ausschließlich mobile Tätigkeit im Sinne des Absatzes 1 Nummer 3.
+
+> (+++ Die Regelung zum gespaltenen Inkrafttreten der Änderungsanweisung aus Art. 19 Abs. 6 in Art. 23 Abs. 3 G v. 22.12.2025 I Nr. 369 ist wegen textlicher Unstimmigkeit nicht ausführbar +++) § 2 Abs. 2 Nr. 4 u. Abs. 3 Satz 1 Nr. 3 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde jeweils das Wort "Mindestlohngesetztes" durch das Wort "Mindestlohngesetzes" ersetzt
 
 ### § 3 — Änderungsmeldung
 

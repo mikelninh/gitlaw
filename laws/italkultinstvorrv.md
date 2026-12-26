@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Befreiungen an die
-italienischen Kulturinstitute
+# Verordnung über die Gewährung von Vorrechten und Befreiungen an die italienischen Kulturinstitute
 
 **Abkürzung:** ItalKultInstVorRV
 **Ausfertigungsdatum:** 1965-05-28

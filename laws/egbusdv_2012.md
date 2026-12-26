@@ -100,11 +100,25 @@ Die nach § 2 Absatz 2 zuständige Behörde hat vor ihrer Entscheidung in folgen
 
 2. Verstöße und deren Ahndung nach Anhang 7 Artikel 12 Absatz 1 des Abkommens EG/Schweiz der zuständigen Behörde der Vertragspartei auf deren Ersuchen
 
+mitzuteilen.
+
 ### § 7 — Maßnahmen der Kontrolle
 
 Kontrollberechtigte können die Fortsetzung der Fahrt untersagen, wenn
 
-1. der Fahrzeugführer oder die Fahrzeugführerina)entgegen Artikel 4 Absatz 3 Satz 2 der Verordnung (EG) Nr. 1073/2009 eine beglaubigte Kopie der Gemeinschaftslizenz oder entgegen Anhang 7 Artikel 11 Absatz 1 Unterabsatz 1 des Abkommens EG/Schweiz eine beglaubigte Kopie der entsprechenden schweizerischen Lizenz,b)entgegen Artikel 20 Satz 1 des Interbus-Übereinkommens eine amtlich beglaubigte Kopie der Erlaubnis zur Beförderung von Fahrgästen im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen,c)entgegen Artikel 19 Absatz 1 der Verordnung (EG) Nr. 1073/2009 in Verbindung mit deren Artikel 12 Absatz 1 und 6 und Artikel 17 Absatz 1 und 4, Artikel 2 Absatz 3 Satz 1 und Artikel 8 Absatz 2 der Verordnung (EG) Nr. 2121/98, Anhang 7 Artikel 11 Absatz 1 Unterabsatz 1 und 3 des Abkommens EG/Schweiz oder Artikel 18, auch in Verbindung mit Artikel 12 Absatz 2 des Interbus-Übereinkommens, die Genehmigung oder eine beglaubigte Abschrift der Genehmigung, das Kontrollpapier (Fahrtenblatt) oder den Vertrag oder eine beglaubigte Kopie des Vertrages,d)entgegen Artikel 6 Absatz 6 der Verordnung (EG) Nr. 1073/2009 oder Anhang 7 Artikel 2 Absatz 6 des Abkommens EG/Schweiz eine Kopie der Genehmigung, eine Kopie des Vertrages oder ein gleichwertiges Dokument oder eine beglaubigte Kopie der Gemeinschaftslizenz für Verkehrsunternehmen der Gemeinschaft oder der entsprechenden schweizerischen Lizenz für schweizerische Verkehrsunternehmen, odere)entgegen Artikel 9 Absatz 3 der Verordnung (EG) Nr. 2121/98 oder Anhang 7 Artikel 11 Absatz 1 Unterabsatz 2 des Abkommens EG/Schweiz die Bescheinigung für den Werkverkehr oder eine beglaubigte Kopie der Bescheinigungnicht zur Prüfung vorlegen, entgegen Artikel 4 Absatz 3 Satz 2 der Verordnung (EG) Nr. 1073/2009 eine beglaubigte Kopie der Gemeinschaftslizenz oder entgegen Anhang 7 Artikel 11 Absatz 1 Unterabsatz 1 des Abkommens EG/Schweiz eine beglaubigte Kopie der entsprechenden schweizerischen Lizenz, entgegen Artikel 20 Satz 1 des Interbus-Übereinkommens eine amtlich beglaubigte Kopie der Erlaubnis zur Beförderung von Fahrgästen im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen, entgegen Artikel 19 Absatz 1 der Verordnung (EG) Nr. 1073/2009 in Verbindung mit deren Artikel 12 Absatz 1 und 6 und Artikel 17 Absatz 1 und 4, Artikel 2 Absatz 3 Satz 1 und Artikel 8 Absatz 2 der Verordnung (EG) Nr. 2121/98, Anhang 7 Artikel 11 Absatz 1 Unterabsatz 1 und 3 des Abkommens EG/Schweiz oder Artikel 18, auch in Verbindung mit Artikel 12 Absatz 2 des Interbus-Übereinkommens, die Genehmigung oder eine beglaubigte Abschrift der Genehmigung, das Kontrollpapier (Fahrtenblatt) oder den Vertrag oder eine beglaubigte Kopie des Vertrages, entgegen Artikel 6 Absatz 6 der Verordnung (EG) Nr. 1073/2009 oder Anhang 7 Artikel 2 Absatz 6 des Abkommens EG/Schweiz eine Kopie der Genehmigung, eine Kopie des Vertrages oder ein gleichwertiges Dokument oder eine beglaubigte Kopie der Gemeinschaftslizenz für Verkehrsunternehmen der Gemeinschaft oder der entsprechenden schweizerischen Lizenz für schweizerische Verkehrsunternehmen, oder entgegen Artikel 9 Absatz 3 der Verordnung (EG) Nr. 2121/98 oder Anhang 7 Artikel 11 Absatz 1 Unterabsatz 2 des Abkommens EG/Schweiz die Bescheinigung für den Werkverkehr oder eine beglaubigte Kopie der Bescheinigung
+1. der Fahrzeugführer oder die Fahrzeugführerin
+
+a) entgegen Artikel 4 Absatz 3 Satz 2 der Verordnung (EG) Nr. 1073/2009 eine beglaubigte Kopie der Gemeinschaftslizenz oder entgegen Anhang 7 Artikel 11 Absatz 1 Unterabsatz 1 des Abkommens EG/Schweiz eine beglaubigte Kopie der entsprechenden schweizerischen Lizenz,
+
+b) entgegen Artikel 20 Satz 1 des Interbus-Übereinkommens eine amtlich beglaubigte Kopie der Erlaubnis zur Beförderung von Fahrgästen im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen,
+
+c) entgegen Artikel 19 Absatz 1 der Verordnung (EG) Nr. 1073/2009 in Verbindung mit deren Artikel 12 Absatz 1 und 6 und Artikel 17 Absatz 1 und 4, Artikel 2 Absatz 3 Satz 1 und Artikel 8 Absatz 2 der Verordnung (EG) Nr. 2121/98, Anhang 7 Artikel 11 Absatz 1 Unterabsatz 1 und 3 des Abkommens EG/Schweiz oder Artikel 18, auch in Verbindung mit Artikel 12 Absatz 2 des Interbus-Übereinkommens, die Genehmigung oder eine beglaubigte Abschrift der Genehmigung, das Kontrollpapier (Fahrtenblatt) oder den Vertrag oder eine beglaubigte Kopie des Vertrages,
+
+d) entgegen Artikel 6 Absatz 6 der Verordnung (EG) Nr. 1073/2009 oder Anhang 7 Artikel 2 Absatz 6 des Abkommens EG/Schweiz eine Kopie der Genehmigung, eine Kopie des Vertrages oder ein gleichwertiges Dokument oder eine beglaubigte Kopie der Gemeinschaftslizenz für Verkehrsunternehmen der Gemeinschaft oder der entsprechenden schweizerischen Lizenz für schweizerische Verkehrsunternehmen, oder
+
+e) entgegen Artikel 9 Absatz 3 der Verordnung (EG) Nr. 2121/98 oder Anhang 7 Artikel 11 Absatz 1 Unterabsatz 2 des Abkommens EG/Schweiz die Bescheinigung für den Werkverkehr oder eine beglaubigte Kopie der Bescheinigung
+
+nicht zur Prüfung vorlegen,
 
 2. eine Beförderung durchgeführt wird, die nicht den Bestimmungen der Genehmigung oder nicht dem Inhalt des Fahrtenblattes, des Vertrages oder der Bescheinigung entspricht,
 
@@ -132,7 +146,15 @@ Kontrollberechtigte können die Fortsetzung der Fahrt untersagen, wenn
 
 (3) Ordnungswidrig im Sinne des § 61 Absatz 1 Nummer 5 Buchstabe b des Personenbeförderungsgesetzes handelt, wer gegen die Verordnung (EG) Nr. 1073/2009 verstößt, indem er vorsätzlich oder fahrlässig
 
-1. als Unternehmera)entgegen Artikel 6 Absatz 6 Unterabsatz 2 nicht dafür sorgt, dass in den zusätzlich eingesetzten Fahrzeugen ein dort genanntes Dokument mitgeführt wird,b)entgegen Artikel 11 Absatz 1 eine Maßnahme zur Sicherstellung der Verkehrsbedienung nicht trifft oderc)ohne Bescheinigung nach Artikel 5 Absatz 5 Satz 1 Werkverkehr betreibtoder entgegen Artikel 6 Absatz 6 Unterabsatz 2 nicht dafür sorgt, dass in den zusätzlich eingesetzten Fahrzeugen ein dort genanntes Dokument mitgeführt wird, entgegen Artikel 11 Absatz 1 eine Maßnahme zur Sicherstellung der Verkehrsbedienung nicht trifft oder ohne Bescheinigung nach Artikel 5 Absatz 5 Satz 1 Werkverkehr betreibt
+1. als Unternehmer
+
+a) entgegen Artikel 6 Absatz 6 Unterabsatz 2 nicht dafür sorgt, dass in den zusätzlich eingesetzten Fahrzeugen ein dort genanntes Dokument mitgeführt wird,
+
+b) entgegen Artikel 11 Absatz 1 eine Maßnahme zur Sicherstellung der Verkehrsbedienung nicht trifft oder
+
+c) ohne Bescheinigung nach Artikel 5 Absatz 5 Satz 1 Werkverkehr betreibt
+
+oder
 
 2. als Fahrzeugführer entgegen Artikel 4 Absatz 3 Satz 2, Artikel 12 Absatz 1, Artikel 17 Absatz 1 oder Artikel 19 Absatz 1, auch in Verbindung mit Artikel 12 Absatz 6 oder Artikel 17 Absatz 4 eine beglaubigte Kopie der Gemeinschaftslizenz, ein Fahrtenblatt, eine Genehmigung oder ein Kontrollpapier nicht mitführt oder einem Kontrollberechtigten nicht oder nicht rechtzeitig vorzeigt.
 
@@ -140,7 +162,11 @@ Kontrollberechtigte können die Fortsetzung der Fahrt untersagen, wenn
 
 1. als Unternehmer entgegen Artikel 2 Absatz 2 Satz 1 ein Fahrtenblatt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausfüllt oder
 
-2. als Fahrzeugführera)entgegen Artikel 8 Absatz 2 ein dort genanntes Dokument nicht mitführt oderb)entgegen Artikel 9 Absatz 3 ein dort genanntes Dokument nicht mitführt oder einem Kontrollberechtigten nicht oder nicht rechtzeitig vorzeigt. entgegen Artikel 8 Absatz 2 ein dort genanntes Dokument nicht mitführt oder entgegen Artikel 9 Absatz 3 ein dort genanntes Dokument nicht mitführt oder einem Kontrollberechtigten nicht oder nicht rechtzeitig vorzeigt.
+2. als Fahrzeugführer
+
+a) entgegen Artikel 8 Absatz 2 ein dort genanntes Dokument nicht mitführt oder
+
+b) entgegen Artikel 9 Absatz 3 ein dort genanntes Dokument nicht mitführt oder einem Kontrollberechtigten nicht oder nicht rechtzeitig vorzeigt.
 
 (5) Ordnungswidrig im Sinne des § 61 Absatz 1 Nummer 5 Buchstabe a des Personenbeförderungsgesetzes handelt, wer gegen das Abkommen zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Güter- und Personenverkehr auf Schiene und Straße (ABl. L 114 vom 30.4.2002, S. 91) verstößt, indem er vorsätzlich oder fahrlässig als Unternehmer
 
@@ -160,9 +186,17 @@ Kontrollberechtigte können die Fortsetzung der Fahrt untersagen, wenn
 
 (7) Ordnungswidrig im Sinne des § 61 Absatz 1 Nummer 5 Buchstabe b des Personenbeförderungsgesetzes handelt, wer gegen das Übereinkommen über die Personenbeförderung im grenzüberschreitenden Gelegenheitsverkehr mit Omnibussen (Interbus-Übereinkommen) (ABl. L 321 vom 26.11.2002, S. 13) verstößt, indem er vorsätzlich oder fahrlässig
 
-1. als Unternehmera)ohne Genehmigung nach Artikel 7 Absatz 1 Gelegenheitsverkehr betreibt,b)entgegen Artikel 13 Absatz 1 in Verbindung mit Artikel 11 Absatz 1 Satz 2 ein Fahrtenblatt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausfüllt oderc)entgegen Anhang 2 Artikel 1, 2 oder 3 einen Omnibus einsetzt, der den dort genannten Anforderungen nicht entspricht, oder ohne Genehmigung nach Artikel 7 Absatz 1 Gelegenheitsverkehr betreibt, entgegen Artikel 13 Absatz 1 in Verbindung mit Artikel 11 Absatz 1 Satz 2 ein Fahrtenblatt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausfüllt oder entgegen Anhang 2 Artikel 1, 2 oder 3 einen Omnibus einsetzt, der den dort genannten Anforderungen nicht entspricht, oder
+1. als Unternehmer
 
-2. als Fahrzeugführer entgegen Artikel 18 in Verbindung mit Artikel 12 Absatz 2 oder Artikel 20 Unterabsatz 1 oder Anhang 2 Artikel 7 Absatz 1 Satz 1 oder Absatz 2 ein dort genanntes Dokument nicht mitführt oder einem Kontrollberechtigten nicht oder nicht rechtzeitig vorlegt.
+a) ohne Genehmigung nach Artikel 7 Absatz 1 Gelegenheitsverkehr betreibt,
+
+b) entgegen Artikel 13 Absatz 1 in Verbindung mit Artikel 11 Absatz 1 Satz 2 ein Fahrtenblatt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausfüllt oder
+
+c) entgegen Anhang 2 Artikel 1, 2 oder 3 einen Omnibus einsetzt, der den dort genannten Anforderungen nicht entspricht, oder
+
+2. als Fahrzeugführer
+
+entgegen Artikel 18 in Verbindung mit Artikel 12 Absatz 2 oder Artikel 20 Unterabsatz 1 oder Anhang 2 Artikel 7 Absatz 1 Satz 1 oder Absatz 2 ein dort genanntes Dokument nicht mitführt oder einem Kontrollberechtigten nicht oder nicht rechtzeitig vorlegt.
 
 ### § 9 — Inkrafttreten, Außerkrafttreten
 

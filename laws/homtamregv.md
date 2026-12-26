@@ -7,7 +7,13 @@
 
 ### § 1 — Verfahren zur Registrierung homöopathischer Tierarzneimittel
 
+(1) Ein Antrag auf Registrierung eines homöopathischen Tierarzneimittels ist elektronisch bei der zuständigen Bundesoberbehörde zu stellen. Von der zuständigen Bundesoberbehörde zur Verfügung gestellte Formate sind zu verwenden und von ihr vorgegebene Strukturen für die mit dem Antrag auf Registrierung vorzulegenden Angaben und Unterlagen nach Artikel 87 Absatz 1 der Verordnung (EU) 2019/6 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG (ABl. L 4 vom 7.1.2019, S. 43; L 163 vom 20.6.2019, S. 112; L 326 vom 8.10.2020, S. 15; L 241 vom 8.7.2021, S. 17) sind zu beachten.
+
+(2) Die Antragstellerin oder der Antragsteller kann den Antrag auf Registrierung und die in Artikel 87 Absatz 1 der Verordnung (EU) 2019/6 bezeichneten Unterlagen in englischer Sprache einreichen. Die Angaben, die in der Kennzeichnung und der Packungsbeilage enthalten sein sollen, sind in deutscher Sprache einzureichen. Wenn die Angaben zusätzlich in weiteren Amtssprachen von Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraums eingereicht werden, hat die Antragstellerin oder der Antragsteller sicherzustellen, dass in der verwendeten Sprache die mit den nach Satz 2 verlangten Angaben übereinstimmenden Angaben gemacht werden.
+
 (3) Die Antragstellerin oder der Antragsteller hat Änderungen in Bezug auf die im Antrag gemachten Angaben oder auf die dem Antrag beigefügten Unterlagen der zuständigen Bundesoberbehörde unter Beifügung entsprechender Unterlagen unverzüglich anzuzeigen.
+
+(4) Wenn die mit dem Antrag eingereichten Unterlagen nicht vollständig oder sonst unzureichend sind, hat die zuständige Bundesoberbehörde die Antragstellerin oder den Antragsteller unter Angabe von Gründen zu benachrichtigen. Die Behörde gibt dabei Gelegenheit, Mängel innerhalb einer angemessenen Frist auszuräumen. Im Fall der Sätze 1 und 2 ist die Frist nach Artikel 87 Absatz 4 der Verordnung (EU) 2019/6 ab dem Zugang der Benachrichtigung bis zur Vorlage der zusätzlichen Informationen oder bis zum Ablauf der gesetzten Frist gehemmt.
 
 (5) Die zuständige Bundesoberbehörde hat den Antrag abzulehnen, wenn
 
@@ -47,6 +53,10 @@
 
 2. Änderung von Angaben, die nach § 13 Absatz 3 Satz 1 Nummer 1 bis 3 des Tierarzneimittelgesetzes auf der Primärverpackung und der äußeren Umhüllung oder nach § 13 Absatz 5 des Tierarzneimittelgesetzes in der Packungsbeilage zu machen sind.
 
+Die Änderungen müssen nicht angezeigt werden, sofern die Registrierung geändert werden muss oder eine neue Registrierung erforderlich ist.
+
+(2) Die Anzeige nach Absatz 1 Satz 1 Nummer 1 erfolgt, indem die Änderung in der Produktdatenbank nach Artikel 55 der Verordnung (EU) 2019/6 erfasst wird, gegebenenfalls einschließlich der Kennzeichnung und der Packungsbeilage in den Sprachen entsprechend Artikel 7 der Verordnung (EU) 2019/6. Die Anzeige nach Absatz 1 Satz 1 Nummer 2 und 3 erfolgt unter Beifügung entsprechender Unterlagen elektronisch bei der zuständigen Bundesoberbehörde. Artikel 61 Absatz 2 Satz 1 und Absatz 3 der Verordnung (EU) 2019/6 gilt entsprechend.
+
 ### § 4 — Änderung der Registrierung
 
 (1) Bei folgenden Änderungen muss die Registrierung geändert werden:
@@ -66,6 +76,8 @@
 7. Änderung der Packungsgröße oder
 
 8. Änderung in Bezug auf zusätzliche Angaben nach § 13 Absatz 4 des Tierarzneimittelgesetzes.
+
+(2) Die Änderung der Registrierung bedarf des Antrags durch die Inhaberin oder den Inhaber der Registrierung bei der zuständigen Bundesoberbehörde. Für den Antrag gelten Artikel 62 Absatz 2, Artikel 63, 64, 66 Absatz 1 und 2 sowie Artikel 68 der Verordnung (EU) 2019/6 entsprechend.
 
 ### § 5 — Neue Registrierung
 

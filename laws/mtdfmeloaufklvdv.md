@@ -3,6 +3,7 @@
 **Abkürzung:** MtDFmEloAufklVDV
 **Ausfertigungsdatum:** 2021-01-14
 **Stand:** Geändert durch Art. 2 Abs. 27 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-7-14-1 v. 20.2.2002 I 935 (LAP-mDFm/EloAufklBundV)
 
 ---
 
@@ -202,7 +203,11 @@ Das Auswahlverfahren besteht aus einem schriftlichen und einem mündlichen Teil.
 
 2. nach amtsärztlichem Gutachten die gesundheitlichen Anforderungen des mittleren technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung erfüllt,
 
-3. als Bewerberin oder Bewerber für den Geschäftsbereich des Bundesministeriums der Verteidigung a)erklärt, auch für Einsätze und Übungen außerhalb des Bundesgebiets zur Verfügung zu stehen, sowieb)mindestens einer erweiterten Sicherheitsüberprüfung unterzogen worden ist und für wen eine erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen mindestens eingeleitet worden ist, erklärt, auch für Einsätze und Übungen außerhalb des Bundesgebiets zur Verfügung zu stehen, sowie mindestens einer erweiterten Sicherheitsüberprüfung unterzogen worden ist und für wen eine erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen mindestens eingeleitet worden ist,
+3. als Bewerberin oder Bewerber für den Geschäftsbereich des Bundesministeriums der Verteidigung
+
+a) erklärt, auch für Einsätze und Übungen außerhalb des Bundesgebiets zur Verfügung zu stehen, sowie
+
+b) mindestens einer erweiterten Sicherheitsüberprüfung unterzogen worden ist und für wen eine erweiterte Sicherheitsüberprüfung mit Sicherheitsermittlungen mindestens eingeleitet worden ist,
 
 4. als Bewerberin oder Bewerber für den Bundesnachrichtendienst einer erweiterten Sicherheitsüberprüfung mit Sicherheitsermittlungen unterzogen worden ist.
 
@@ -480,6 +485,8 @@ Die Anwärterinnen und Anwärter werden vertraut gemacht mit
 
 3. den Aufgabenschwerpunkten ihrer künftigen Laufbahn.
 
+Die Anwärterinnen und Anwärter vertiefen die in der bisherigen fachtheoretischen Ausbildung erworbenen Kenntnisse und Kompetenzen und lernen, sie in der Praxis anzuwenden.
+
 (2) Die praktische Ausbildung vermittelt insbesondere praxisorientierte Kenntnisse, Fertigkeiten und Fähigkeiten zu den allgemeinen Grundlagen der Fernmelde- und Elektronischen Aufklärung des Bundes. Die Anwärterinnen und Anwärter sollen die Fähigkeit zur Kommunikation und Kooperation, insbesondere zur Teamarbeit für die sachgerechte Wahrnehmung ihrer künftigen dienstlichen Aufgaben im nationalen und internationalen Bereich, erlangen. Die praktische Ausbildung fördert und fordert selbstständiges und eigenverantwortliches Arbeiten sowie adressatengerechtes Verhalten.
 
 (3) Die praktische Ausbildung wird an Ausbildungsstationen der Bundeswehr oder des Bundesnachrichtendienstes durchgeführt (§ 21 Absatz 2).
@@ -516,13 +523,29 @@ Die Anwärterinnen und Anwärter werden vertraut gemacht mit
 
 Während der fachtheoretischen Ausbildung haben die Anwärterinnen und Anwärter folgende Leistungsnachweise zu erbringen:
 
-1. in den Lehrgängen „Grundlagen der Fernmelde- und Elektronischen Aufklärung“, „Fachtechnische Grundlagen der Fernmelde- und Elektronischen Aufklärung I und II“ sowie „Technische Aufklärung“ jeweils a)eine Klausur undb)ein weiterer schriftlicher oder mündlicher Leistungstest, eine Klausur und ein weiterer schriftlicher oder mündlicher Leistungstest,
+1. in den Lehrgängen „Grundlagen der Fernmelde- und Elektronischen Aufklärung“, „Fachtechnische Grundlagen der Fernmelde- und Elektronischen Aufklärung I und II“ sowie „Technische Aufklärung“ jeweils
 
-2. im Lehrgang „Elektronische Kampfführung – Grundlagen der Sprechfunkaufklärung“ a)drei schriftliche Leistungstests sowieb)zwei Leistungstests, die mündlich oder praktisch erbracht werden können, drei schriftliche Leistungstests sowie zwei Leistungstests, die mündlich oder praktisch erbracht werden können,
+a) eine Klausur und
 
-3. im Lehrgang „Elektronische Kampfführung – Grundlagen der elektronischen Aufklärung“ a)drei schriftliche Leistungstests undb)zwei praktische Leistungstests, drei schriftliche Leistungstests und zwei praktische Leistungstests,
+b) ein weiterer schriftlicher oder mündlicher Leistungstest,
 
-4. im Lehrgang „Elektronische Kampfführung – Grundlagen der Tastfunkaufklärung“ a)einen schriftlichen Leistungstest undb)zwei praktische Leistungstests an einem computergestützten Arbeitsplatz für die Aufnahme von Tastfunksignalen; die Leistungstests können in der jeweils vorgegebenen Zeit zweimal durchgeführt werden, die bessere Leistung wird gewertet, einen schriftlichen Leistungstest und zwei praktische Leistungstests an einem computergestützten Arbeitsplatz für die Aufnahme von Tastfunksignalen; die Leistungstests können in der jeweils vorgegebenen Zeit zweimal durchgeführt werden, die bessere Leistung wird gewertet,
+2. im Lehrgang „Elektronische Kampfführung – Grundlagen der Sprechfunkaufklärung“
+
+a) drei schriftliche Leistungstests sowie
+
+b) zwei Leistungstests, die mündlich oder praktisch erbracht werden können,
+
+3. im Lehrgang „Elektronische Kampfführung – Grundlagen der elektronischen Aufklärung“
+
+a) drei schriftliche Leistungstests und
+
+b) zwei praktische Leistungstests,
+
+4. im Lehrgang „Elektronische Kampfführung – Grundlagen der Tastfunkaufklärung“
+
+a) einen schriftlichen Leistungstest und
+
+b) zwei praktische Leistungstests an einem computergestützten Arbeitsplatz für die Aufnahme von Tastfunksignalen; die Leistungstests können in der jeweils vorgegebenen Zeit zweimal durchgeführt werden, die bessere Leistung wird gewertet,
 
 5. im Lehrgang „Grundlagen der Auswertung der Fernmeldeaufklärung“ fünf schriftliche oder praktische Leistungstests und
 
@@ -646,9 +669,17 @@ Die Laufbahnprüfung besteht aus
 
 (1) Mitglieder einer Prüfungskommission für die Bewertung der schriftlichen Prüfung sind
 
-1. im Prüfungsgebiet „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung“ a)eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender undb)mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender, eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender,
+1. im Prüfungsgebiet „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung“
 
-2. in den übrigen Prüfungsgebieten a)jeweils eine Beamtin oder ein Beamter des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Vorsitzende oder Vorsitzender undb)jeweils mindestens eine Beamtin oder ein Beamter des gehobenen oder des mittleren technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender. jeweils eine Beamtin oder ein Beamter des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Vorsitzende oder Vorsitzender und jeweils mindestens eine Beamtin oder ein Beamter des gehobenen oder des mittleren technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender.
+a) eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und
+
+b) mindestens eine Beamtin oder ein Beamter des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender,
+
+2. in den übrigen Prüfungsgebieten
+
+a) jeweils eine Beamtin oder ein Beamter des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Vorsitzende oder Vorsitzender und
+
+b) jeweils mindestens eine Beamtin oder ein Beamter des gehobenen oder des mittleren technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender.
 
 (2) Mitglieder einer Prüfungskommission für die mündliche Prüfung sind
 
@@ -659,6 +690,8 @@ Die Laufbahnprüfung besteht aus
 3. eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes oder des gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender und
 
 4. eine Beamtin oder ein Beamter des mittleren technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung als Beisitzende oder Beisitzender.
+
+Wird mit dem Vorsitz der mündlichen Prüfung eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes beauftragt, tritt an die Stelle der oder des Beisitzenden nach Satz 1 Nummer 3 eine weitere Beamtin oder ein weiterer Beamter des gehobenen technischen Verwaltungsdienstes des Bundes im Verwendungsbereich Fernmelde- und Elektronische Aufklärung.
 
 (3) Arbeitnehmerinnen und Arbeitnehmer sowie Soldatinnen und Soldaten können als Mitglieder der Prüfungskommissionen bestellt werden, wenn sie über die erforderlichen Fähigkeiten und Kenntnisse verfügen und nach ihrer Persönlichkeit geeignet sind.
 
@@ -703,6 +736,8 @@ Die Laufbahnprüfung besteht aus
 1. einer Klausur mit Aufgaben aus dem Lehrinhalt des Lehrgangs „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst im Verwendungsbereich Fernmelde- und Elektronische Aufklärung“ (§ 35),
 
 2. drei Klausuren mit Aufgaben aus den Lehrinhalten der Lehrgänge nach den §§ 25 bis 30 und den §§ 32 bis 34.
+
+Bei den Klausuren nach Satz 1 Nummer 2 ist die Zusammenfassung von Lehrinhalten aus mehreren Lehrgängen in einer Klausur zulässig.
 
 (3) Die Aufgabe für die Klausur im Prüfungsgebiet aus dem Lehrinhalt des Lehrgangs „Rechtsgrundlagen in der Praxis für den mittleren technischen Verwaltungsdienst im Verwendungsbereich Fernmelde- und Elektronische Aufklärung“ bestimmt das Prüfungsamt auf Vorschlag des Bildungszentrums der Bundeswehr. Die Aufgaben für die übrigen drei Klausuren bestimmt das Prüfungsamt auf Vorschlag der Schule Strategische Aufklärung der Bundeswehr und der Schule des Bundesnachrichtendienstes.
 
@@ -794,11 +829,34 @@ Die Laufbahnprüfung besteht aus
 
 3. die Laufbahnprüfung für nicht bestanden erklären.
 
+Die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
+
 (4) Wird eine Täuschung erst nach Abschluss der mündlichen Prüfung bekannt oder kann sie erst nach Abschluss der mündlichen Prüfung nachgewiesen werden, so kann das Prüfungsamt nach Anhörung der Einstellungsbehörde die Prüfung innerhalb von fünf Jahren nach dem Tag der mündlichen Prüfung für nicht bestanden erklären. Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (5) Die Betroffenen sind vor der Entscheidung nach den Absätzen 2 bis 4 anzuhören.
 
 ### § 66 — Bewertung der Leistungen
+
+(1) Die Leistungen werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Leistungspunkte an der erreichbaren Leistungspunktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 0,00 bis 12,49 | 0 |  |  |
 
 (2) Schriftliche Leistungen werden mit Leistungspunkten bewertet. Bei der Bewertung sind neben der fachlichen Leistung die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen angemessen zu berücksichtigen.
 
@@ -831,6 +889,8 @@ Die Laufbahnprüfung besteht aus
 3. die Durchschnittsrangpunktzahl der schriftlichen Prüfung mit 40 Prozent und
 
 4. die Durchschnittsrangpunktzahl der mündlichen Prüfung mit 20 Prozent.
+
+Für die Festsetzung der Abschlussnote wird die Rangpunktzahl der Laufbahnprüfung kaufmännisch auf eine ganze Zahl gerundet, sofern die Rangpunktzahl mehr als fünf beträgt.
 
 (4) Die oder der Vorsitzende der Prüfungskommission teilt den Anwärterinnen und Anwärtern, die die Laufbahnprüfung bestanden haben, die erreichten Rangpunkte mit und erläutert sie auf Wunsch kurz mündlich.
 
@@ -885,6 +945,8 @@ Die Laufbahnprüfung besteht aus
 ## Abschnitt 6: Schlussvorschriften
 
 ### § 72 — Übergangsvorschrift
+
+Für Anwärterinnen und Anwärter, die bis zum 29. Februar 2020 mit dem Vorbereitungsdienst für den mittleren Dienst der Fernmelde- und Elektronischen Aufklärung des Bundes begonnen haben, ist die Verordnung über die Laufbahn, Ausbildung und Prüfung für den mittleren Dienst der Fernmelde- und Elektronischen Aufklärung des Bundes vom 20. Februar 2002 (BGBl. I S. 935), die zuletzt durch Artikel 19 des Gesetzes vom 29. März 2017 (BGBl. I S. 626) geändert worden ist, weiter anzuwenden.
 
 ### § 73 — Inkrafttreten, Außerkrafttreten
 

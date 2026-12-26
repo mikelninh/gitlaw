@@ -2,7 +2,7 @@
 
 **Abkürzung:** BußAktÜbV
 **Ausfertigungsdatum:** 2020-04-06
-**Stand:** Geändert durch Art. 41 G v. 12.7.2024 I Nr. 234
+**Hinweis:** Geändert durch Art. 41 G v. 12.7.2024 I Nr. 234
 
 ---
 

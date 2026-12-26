@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von liegenschaftsbezogenen Aufgaben und
-Liegenschaftsgesellschaften der Treuhandanstalt
+# Verordnung zur Übertragung von liegenschaftsbezogenen Aufgaben und Liegenschaftsgesellschaften der Treuhandanstalt
 
 **Abkürzung:** TreuhLÜV
 **Ausfertigungsdatum:** 1994-12-20
@@ -37,4 +36,38 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 2 Abs. 2)
 
+Fundstelle des Originaltextes: BGBl. I 1994, 3909; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+| Firma | Sitz | Handelsregister-Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| Gewerbepark Grimma Immobilien GmbH | Grimma | HRB 9889 | Leipzig |
+| Glasring Thüringen AG | Ilmenau | HRB 150 | Suhl |
+| Grundstücks- und Gebäudeverwertungsgesellschaft mbH | Suhl | HRB 473 | Meiningen |
+| Grundstücksverwaltungsgesellschaft Markendorf mbH | Frankfurt/ Oder | HRB 2619 | Frankfurt/Oder |
+| Immobiliengesellschaft Kiremun mbH | Chemnitz | HRB 1267 | Chemnitz |
+| JUS Immobilien GmbH | Suhl | HRB 2190 | Meiningen |
+| Lausitzer Braunkohle Wohnungsgesellschaft mbH | Senftenberg | HRB 1981 | Cottbus |
+| Markendorf Verwaltungsgesellschaft mbH | Frankfurt/ Oder | HRB 133 | Frankfurt/Oder |
+| Montan Wohnungsgesellschaft mbH | Rötha | HRB 5695 | Leipzig |
+| Service Berlin-Markgrafendamm GmbH | Berlin | HRB 37006 | Berlin-Charlottenburg |
+
 ### Anlage 2 — (zu § 2 Abs. 3)
+
+Fundstelle des Originaltextes: BGBl. I 1996, 889
+
+| Firma | Sitz | Handelsregister Nummer | Amtsgericht |
+| --- | --- | --- | --- |
+| Elektro-Physikalische Werke Aktiengesellschaft | Neuruppin | HRB 36 | Neuruppin |
+| Elektroinstallation Verwaltungsgesellschaft mbH | Sondershausen | HRB 114 | Mühlhausen |
+| Fryensteiner Chaussee Immobilienverwaltungsgesellschaft mbH | Pritzwalk | HRB 26 | Neuruppin |
+| GeoPark Verwaltungsgesellschaft m.b.H. Freiberg/Sa. | Freiberg | HRB 9032 | Chemnitz |
+| Gut Tierproduktion GmbH Satzkorn | Satzkorn | HRB 6543 | Potsdam |
+| Interim-Immobilien Verwertungsgesellschaft mbH | Rostock | HRB 4324 | Rostock |
+| "LIPSIA" Gesellschaft für Industrie- und Gewerbedienstleistungen mbH | Köthen | HRB 2154 | Dessau |
+| Norddeutsches Lederwerk GmbH Neustadt-Glewe | Neustadt-Glewe | HRB 193 | Schwerin |
+| Simson Fahrzeug GmbH | Suhl | HRB 172 | Meinigen |
+| Staßfurter Immobilienverwertungs- und Produktionsgesellschaft mbH | Staßfurt | HRB 7571 | Magdeburg |
+| Trabergestüte und Trabrennbahn GmbH | Berlin | HRB 37179 | Charlottenburg |
+| Universal-Handelsgesellschaft mbH Magdeburg | Magdeburg | HRB 440 | Magdeburg |
+| Vermögensverwaltung INGAN GmbH Ingenieurbetrieb für Industrieanlagen zu Berlin | Berlin | HRB 34331 | Charlottenburg |
+| Wirkbau-Textilmaschinen-GmbH | Chemnitz | HRB 1039 | Chemnitz |

@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Beethoven-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Beethoven-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1971-08
 **Ausfertigungsdatum:** 1971-08-20
@@ -16,11 +15,15 @@ Deutschen Mark (Beethoven-Gedenkmünze)
 
 (4) Die Wertseite zeigt in der Mitte den Bundesadler und unterhalb des Schwanzes und der Krallen die durch die Wertziffer 5 geteilte Jahreszahl 1970. Das Münzzeichen F der Staatlichen Münze Stuttgart ist in dem Bogen der Wertziffer 5 untergebracht.
 
-(5) Die Umschrift lautet: BUNDESREPUBLIK DEUTSCHLAND 5 DEUTSCHE MARK.
+(5) Die Umschrift lautet: BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK.
 
 (6) Die Bildseite zeigt das Kopfbild Ludwig van Beethovens mit der Umschrift: LUDWIG VAN BEETHOVEN . 1770-1827.
 
 (7) Der glatte Münzrand ist mit der vertieften Inschrift versehen:
+
+ALLE MENSCHEN WERDEN BRÜDER.
 
 (8) Zwischen dem Anfang und dem Ende der Inschrift ist ein Ornament eingeprägt.
 
@@ -30,4 +33,10 @@ Deutschen Mark (Beethoven-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft und Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1971, 1349

@@ -1,7 +1,4 @@
-# Gesetz zu dem Abkommen vom 29. Juli 1992 zwischen der Bundesrepublik
-Deutschland und der Republik Polen über den Autobahnzusammenschluß und den Bau
-von Grenzabfertigungsanlagen für den neuen Grenzübergang im Raum Görlitz und
-Zgorzelec
+# Gesetz zu dem Abkommen vom 29. Juli 1992 zwischen der Bundesrepublik Deutschland und der Republik Polen über den Autobahnzusammenschluß und den Bau von Grenzabfertigungsanlagen für den neuen Grenzübergang im Raum Görlitz und Zgorzelec
 
 **Abkürzung:** AutGAAPolAbkG
 **Ausfertigungsdatum:** 1994-01-07

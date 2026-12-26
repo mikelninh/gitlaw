@@ -2,7 +2,7 @@
 
 **Abkürzung:** MolkMeistPrV 2021
 **Ausfertigungsdatum:** 2021-09-07
-**Stand:** Ersetzt V 806-21-9-10 v. 27.5.1994 I 1195 (MolkMeistPrV)
+**Hinweis:** Ersetzt V 806-21-9-10 v. 27.5.1994 I 1195 (MolkMeistPrV)
 
 ---
 
@@ -32,13 +32,81 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und Absatz 3 Nummer 1 un
 
 3. Personal und Qualifizierung.
 
+Den Qualifizierungsbereichen sind die in Absatz 2 genannten Fach- und Führungsfunktionen zugeordnet. Durch die Prüfung ist festzustellen, ob die zu prüfende Person in der Lage ist, diese Fach- und Führungsfunktionen in unterschiedlich strukturierten Unternehmen der Molkereiwirtschaft und in Behörden und Einrichtungen der Lebensmittelüberwachung zu übernehmen, in denen zu verantwortende Leitungsprozesse eigenständig gesteuert werden, eigenständig ausgeführt werden und dafür Mitarbeiter und Mitarbeiterinnen geführt werden. Der Molkereimeister oder die Molkereimeisterin soll auch die in Satz 3 bezeichneten Unternehmen, Behörden und Einrichtungen oder Teile von ihnen eigenverantwortlich führen sowie auf sich verändernde Anforderungen und Rahmenbedingungen reagieren können. Des Weiteren ist in der Prüfung festzustellen, ob die zu prüfende Person in der Lage ist, die Berufsausbildung im Beruf Milchtechnologe und Milchtechnologin durchzuführen.
+
 (2) Die Qualifizierungsbereiche umfassen die im Folgenden zugeordneten Fach- und Führungsfunktionen:
 
-1. Qualifizierungsbereich Milchtechnologie und Molkereiwirtschaft: a)Planen, Organisieren und Überwachen des Betriebsablaufs, der Be- und Verarbeitung von Milch sowie der Herstellung von Milchprodukten,b)Überwachen und Steuern von Produktionsverfahren und Prozessen unter Berücksichtigung der chemischen, physikalischen und mikrobiologischen Eigenschaften von Milch und Milchprodukten,c)Beurteilen der Qualität der Roh-, Zusatz- und Hilfsstoffe in der Be- und Verarbeitung von Milch,d)Entwickeln, Umsetzen und Kontrollieren betrieblicher Qualitätsmanagementsysteme und Hygienekonzepte,e)Beurteilen und Ausrichten der milchwirtschaftlichen Produktion an Nachhaltigkeitsaspekten, insbesondere in Bezug auf Wasser, Abwasser und Energiebedarf,f)Durchführen, Kontrollieren und Bewerten der betrieblichen Maßnahmen und Arbeiten unter Beachtung der Anforderungen des Arbeitsschutzes und der Unfallverhütung,g)Umsetzen der Anforderungen des Verbraucherschutzes und der Lebensmittelsicherheit,h)Entwickeln und Optimieren von Produkten und deren Einführung in Produktionsprozesse,i)Nutzen von Möglichkeiten der Digitalisierung in betrieblichen Abläufen; Planen, Organisieren und Überwachen des Betriebsablaufs, der Be- und Verarbeitung von Milch sowie der Herstellung von Milchprodukten, Überwachen und Steuern von Produktionsverfahren und Prozessen unter Berücksichtigung der chemischen, physikalischen und mikrobiologischen Eigenschaften von Milch und Milchprodukten, Beurteilen der Qualität der Roh-, Zusatz- und Hilfsstoffe in der Be- und Verarbeitung von Milch, Entwickeln, Umsetzen und Kontrollieren betrieblicher Qualitätsmanagementsysteme und Hygienekonzepte, Beurteilen und Ausrichten der milchwirtschaftlichen Produktion an Nachhaltigkeitsaspekten, insbesondere in Bezug auf Wasser, Abwasser und Energiebedarf, Durchführen, Kontrollieren und Bewerten der betrieblichen Maßnahmen und Arbeiten unter Beachtung der Anforderungen des Arbeitsschutzes und der Unfallverhütung, Umsetzen der Anforderungen des Verbraucherschutzes und der Lebensmittelsicherheit, Entwickeln und Optimieren von Produkten und deren Einführung in Produktionsprozesse, Nutzen von Möglichkeiten der Digitalisierung in betrieblichen Abläufen;
+1. Qualifizierungsbereich Milchtechnologie und Molkereiwirtschaft:
 
-2. Qualifizierungsbereich Betriebswirtschaft: a)Analysieren, Planen und Beurteilen von betrieblichen Abläufen und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,b)Anwenden der kaufmännischen Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen sowie beim Arbeitskräfte-, Material- und Maschineneinsatz,c)Vermarkten von Produkten und Dienstleistungen, Umsetzen von Marketingkonzepten,d)Durchführen der ökonomischen Kontrolle und Steuerung der Betriebsteile und des Unternehmens,e)Planen, Kalkulieren und Beurteilen von Investitionen,f)Zusammenarbeiten mit Verbänden, Behörden und Institutionen sowie mit Marktteilnehmern und anderen Betrieben,g)Nutzen der Möglichkeiten von Information, Beratung und Förderung,h)Umsetzen von Vorschriften zum Datenschutz und zur Datensicherheit,i)Prüfen und Umsetzen der Möglichkeiten der Digitalisierung betriebswirtschaftlicher Prozesse,j)Planen, Umsetzen und Beurteilen von Maßnahmen des Qualitätsmanagements,k)Planen und Steuern von Betriebsentwicklung, Finanzierung und Liquidität; Analysieren, Planen und Beurteilen von betrieblichen Abläufen und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit, Anwenden der kaufmännischen Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen sowie beim Arbeitskräfte-, Material- und Maschineneinsatz, Vermarkten von Produkten und Dienstleistungen, Umsetzen von Marketingkonzepten, Durchführen der ökonomischen Kontrolle und Steuerung der Betriebsteile und des Unternehmens, Planen, Kalkulieren und Beurteilen von Investitionen, Zusammenarbeiten mit Verbänden, Behörden und Institutionen sowie mit Marktteilnehmern und anderen Betrieben, Nutzen der Möglichkeiten von Information, Beratung und Förderung, Umsetzen von Vorschriften zum Datenschutz und zur Datensicherheit, Prüfen und Umsetzen der Möglichkeiten der Digitalisierung betriebswirtschaftlicher Prozesse, Planen, Umsetzen und Beurteilen von Maßnahmen des Qualitätsmanagements, Planen und Steuern von Betriebsentwicklung, Finanzierung und Liquidität;
+a) Planen, Organisieren und Überwachen des Betriebsablaufs, der Be- und Verarbeitung von Milch sowie der Herstellung von Milchprodukten,
 
-3. Qualifizierungsbereich Personal und Qualifizierung: a)Prüfen der betrieblichen und der persönlichen Ausbildungsvoraussetzungen,b)Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,c)Auswählen und Einstellen von Auszubildenden,d)Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,e)Hinführen der Auszubildenden zu selbständigem Handeln,f)Vorbereiten auf Prüfungen,g)Informieren und Beraten über Fortbildungsmöglichkeiten,h)Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,i)Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,j)Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,k)kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen,l)Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen undm)Beachten von Vorschriften zum Datenschutz und zur Datensicherheit. Prüfen der betrieblichen und der persönlichen Ausbildungsvoraussetzungen, Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung, Auswählen und Einstellen von Auszubildenden, Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten, Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten, Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen, Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung, Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen, kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen, Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen und Beachten von Vorschriften zum Datenschutz und zur Datensicherheit.
+b) Überwachen und Steuern von Produktionsverfahren und Prozessen unter Berücksichtigung der chemischen, physikalischen und mikrobiologischen Eigenschaften von Milch und Milchprodukten,
+
+c) Beurteilen der Qualität der Roh-, Zusatz- und Hilfsstoffe in der Be- und Verarbeitung von Milch,
+
+d) Entwickeln, Umsetzen und Kontrollieren betrieblicher Qualitätsmanagementsysteme und Hygienekonzepte,
+
+e) Beurteilen und Ausrichten der milchwirtschaftlichen Produktion an Nachhaltigkeitsaspekten, insbesondere in Bezug auf Wasser, Abwasser und Energiebedarf,
+
+f) Durchführen, Kontrollieren und Bewerten der betrieblichen Maßnahmen und Arbeiten unter Beachtung der Anforderungen des Arbeitsschutzes und der Unfallverhütung,
+
+g) Umsetzen der Anforderungen des Verbraucherschutzes und der Lebensmittelsicherheit,
+
+h) Entwickeln und Optimieren von Produkten und deren Einführung in Produktionsprozesse,
+
+i) Nutzen von Möglichkeiten der Digitalisierung in betrieblichen Abläufen;
+
+2. Qualifizierungsbereich Betriebswirtschaft:
+
+a) Analysieren, Planen und Beurteilen von betrieblichen Abläufen und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten unter Beachtung rechtlicher Erfordernisse sowie der Prinzipien der Nachhaltigkeit,
+
+b) Anwenden der kaufmännischen Disposition beim Beschaffen von Betriebsmitteln und Dienstleistungen sowie beim Arbeitskräfte-, Material- und Maschineneinsatz,
+
+c) Vermarkten von Produkten und Dienstleistungen, Umsetzen von Marketingkonzepten,
+
+d) Durchführen der ökonomischen Kontrolle und Steuerung der Betriebsteile und des Unternehmens,
+
+e) Planen, Kalkulieren und Beurteilen von Investitionen,
+
+f) Zusammenarbeiten mit Verbänden, Behörden und Institutionen sowie mit Marktteilnehmern und anderen Betrieben,
+
+g) Nutzen der Möglichkeiten von Information, Beratung und Förderung,
+
+h) Umsetzen von Vorschriften zum Datenschutz und zur Datensicherheit,
+
+i) Prüfen und Umsetzen der Möglichkeiten der Digitalisierung betriebswirtschaftlicher Prozesse,
+
+j) Planen, Umsetzen und Beurteilen von Maßnahmen des Qualitätsmanagements,
+
+k) Planen und Steuern von Betriebsentwicklung, Finanzierung und Liquidität;
+
+3. Qualifizierungsbereich Personal und Qualifizierung:
+
+a) Prüfen der betrieblichen und der persönlichen Ausbildungsvoraussetzungen,
+
+b) Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend den Vorgaben der Ausbildungsordnung,
+
+c) Auswählen und Einstellen von Auszubildenden,
+
+d) Durchführen der Ausbildung unter Anwendung geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten,
+
+e) Hinführen der Auszubildenden zu selbständigem Handeln,
+
+f) Vorbereiten auf Prüfungen,
+
+g) Informieren und Beraten über Fortbildungsmöglichkeiten,
+
+h) Auswählen und Einstellen von Mitarbeitern und Mitarbeiterinnen,
+
+i) Übertragen von Aufgaben auf Mitarbeiter und Mitarbeiterinnen entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung,
+
+j) Anleiten und Kontrollieren von Mitarbeitern und Mitarbeiterinnen in Arbeitsprozessen,
+
+k) kooperatives Führen sowie Fördern und Motivieren von Mitarbeitern und Mitarbeiterinnen,
+
+l) Unterstützen der beruflichen Weiterbildung von Mitarbeitern und Mitarbeiterinnen und
+
+m) Beachten von Vorschriften zum Datenschutz und zur Datensicherheit.
 
 (3) Für den Erwerb der Fertigkeiten, Kenntnisse und Fähigkeiten, die den Fach- und Führungsfunktionen nach Absatz 2 zugrunde liegen, bedarf es in der Regel eines Lernumfangs von insgesamt mindestens 1 200 Stunden. Der Lerninhalt bestimmt sich nach den Anforderungen der jeweiligen Prüfungsteile nach § 4 in Verbindung mit den Anforderungen und Prüfungsinhalten nach den §§ 6, 10 und 14.
 
@@ -103,6 +171,8 @@ Für die Bewertung der Leistungen in der Prüfung ist der in Anlage 1 dargestell
 13. Produkte zu entwickeln und diese zu implementieren sowie
 
 14. Möglichkeiten der Digitalisierung zu nutzen.
+
+Die zu prüfende Person hat bei der Durchführung der Tätigkeiten nach Satz 1 außerdem nachzuweisen, dass sie in der Lage ist, den Einsatz von Arbeitskräften, Maschinen, Anlagen, Roh-, Zusatz- und Hilfsstoffen zu planen, zu organisieren, durchzuführen, zu kontrollieren und zu beurteilen.
 
 (2) Bei der Prüfung soll die zu prüfende Person auch zeigen, dass sie die Tätigkeiten nach Absatz 1 unter Beachtung der Erfordernisse des Gesundheits- und Verbraucherschutzes und der Nachhaltigkeit, der Anforderungen des Marktes und berufsbezogener Rechtsvorschriften als Führungskraft ausüben kann.
 
@@ -368,11 +438,19 @@ Die Prüfung besteht aus
 
 (2) Die Note des Prüfungsteils „Prozess- und Verfahrenstechnik“ errechnet sich aus den Noten der Prüfungsbestandteile Arbeitsprojekt (§ 8) und schriftliche Prüfung (§ 9) nach folgender Formel:
 
+[Abbildung: siehe amtliche Fassung]
+
 (3) Die Note des Prüfungsteils „Betriebs- und Unternehmensführung“ errechnet sich aus den Noten der Prüfungsbestandteile betriebswirtschaftliche Situationsanalyse (§ 12) und schriftliche Prüfung (§ 13) nach folgender Formel:
+
+[Abbildung: siehe amtliche Fassung]
 
 (4) Im Prüfungsteil „Berufsausbildung und Mitarbeiterführung“ ist zunächst eine Note für die Bewertung des Abschnitts „Berufsausbildung“ aus der Note der praktischen Prüfung (§ 16) und der Note der schriftlichen Prüfung (§ 17) nach folgender Formel zu bilden:
 
+[Abbildung: siehe amtliche Fassung]
+
 Anschließend ist für die Bewertung des Prüfungsteils „Berufsausbildung und Mitarbeiterführung“ eine Note aus der gerundeten Note des Abschnitts „Berufsausbildung“ nach Satz 1 und der Note der Fallstudie (§ 18) nach folgender Formel zu bilden:
+
+[Abbildung: siehe amtliche Fassung]
 
 (5) Die Bewertung der Gesamtleistung in der Prüfung ist mit einer Note vorzunehmen. Die Note der Gesamtleistung der Prüfung ist das kaufmännisch auf eine Nachkommastelle gerundete arithmetische Mittel aus den Noten der einzelnen Prüfungsteile. Dieser Note wird nach Anlage 1 eine Note in Worten zugeordnet.
 
@@ -401,6 +479,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 2. jeden Prüfungsbestandteil nach den §§ 7, 11 und 15 sowie
 
 3. die Gesamtleistung.
+
+Jede Befreiung nach § 20 ist mit Ort, Datum und der Bezeichnung des Prüfungsgremiums der vergleichbaren Prüfung anzugeben.
 
 (3) Die Zeugnisse können zusätzliche nicht amtliche Bemerkungen zur Information (Bemerkungen) enthalten, insbesondere
 
@@ -440,9 +520,27 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Anforderungen in der Meisterprüfung für den Beruf Molkereifachmann/Molkereifachfrau vom 27. Mai 1994 (BGBl. I S. 1195), die zuletzt durch Artikel 7 der Verordnung vom 21. Mai 2014 (BGBl. I S. 548; 2016 I S. 338) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 5, 19 Absatz 1, §§ 21, 22 Absatz 2, § 23 Absatz 1 und § 24 Absatz 2)
+### Anlage 1 — (zu den §§ 5, 19 Absatz 1, §§ 21, 22 Absatz 2, § 23 Absatz 1 und § 24 Absatz 2) Bewertungsmaßstab für die Leistungen
 
-### Anlage 2 — (zu § 22)
+(Fundstelle: BGBl. I 2021, 4212)
+
+Für die Bewertung der Leistungen in der Prüfung, den Prüfungsteilen und den Prüfungsbestandteilen ist der folgende Bewertungsmaßstab anzuwenden:
+
+| Benotung | Definition des Leistungsniveaus der beruflichen Handlungsfähigkeit |  |
+| --- | --- | --- |
+| Note als Dezimalzahl | Note in Worten |  |
+| 1,0 bis 1,4 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 1,5 bis 2,4 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 2,5 bis 3,4 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 3,5 bis 4,4 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,5 bis 5,4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass notwendige Grundlagen für die berufliche Handlungsfähigkeit vorhanden sind |
+| 5,5 bis 6,0 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundlagen für die berufliche Handlungsfähigkeit fehlen |
+
+### Anlage 2 — (zu § 22) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2021, 4213)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -455,6 +553,8 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

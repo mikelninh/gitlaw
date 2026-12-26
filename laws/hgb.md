@@ -2,7 +2,8 @@
 
 **Abkürzung:** HGB
 **Ausfertigungsdatum:** 1897-05-10
-**Stand:** Zuletzt geändert durch Art. 4 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 361
+**Hinweis:** Mittelbare Änderung durch Art. 59 Nr. 1 G v. 4.2.2026 I Nr. 33 ist berücksichtigt
 
 ---
 
@@ -98,9 +99,13 @@ Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum 
 
 3. die Daten nach Absatz 2 Nummer 13 durch die Bundesanstalt für Finanzdienstleistungsaufsicht.
 
+Die Landesjustizverwaltungen übermitteln die Daten nach Absatz 2 Nummer 1 bis 3, 11 und 12 zum Unternehmensregister, soweit die Übermittlung für die Eröffnung eines Zugangs zu den Originaldaten über die Internetseite des Unternehmensregisters erforderlich ist. Die das Unternehmensregister führende Stelle stellt dem Betreiber des Bundesanzeigers die nach Satz 2 von den Landesjustizverwaltungen übermittelten Daten zur Verfügung, soweit dies für die Erfüllung der Aufgabe der Zuordnung von Einreichungen beim Betreiber des Bundesanzeigers nach Absatz 2 Nummer 5 bis 8 erforderlich ist. Die Daten dürfen vom Betreiber des Bundesanzeigers nur für diese Zwecke verwendet werden. Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht die Übermittlung der Veröffentlichungen und der sonstigen der Öffentlichkeit zur Verfügung gestellten Informationen nach den §§ 5, 26 Absatz 1 und 2, § 40 Absatz 1, den §§ 41, 46 Absatz 2, den §§ 50, 51 Absatz 2, § 114 Absatz 1 bis § 116 Absatz 2, den §§ 117, 118 Absatz 4 und § 127 des Wertpapierhandelsgesetzes an das Unternehmensregister zur Einstellung und kann Anordnungen treffen, die zu ihrer Durchsetzung geeignet und erforderlich sind. Die Bundesanstalt kann die gebotene Übermittlung der in Satz 5 genannten Veröffentlichungen, der Öffentlichkeit zur Verfügung gestellten Informationen und Mitteilung auf Kosten des Pflichtigen vornehmen, wenn die Übermittlungspflicht nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise erfüllt wird. Für die Überwachungstätigkeit der Bundesanstalt gelten § 6 Absatz 3 Satz 1 und 3, Absatz 15 und 16, die §§ 13, 18 und 21 des Wertpapierhandelsgesetzes entsprechend.
+
 (4) Die Führung des Unternehmensregisters schließt die Erteilung von Ausdrucken sowie die Beglaubigung entsprechend § 9 Abs. 3 und 4 hinsichtlich der im Unternehmensregister eingestellten Unterlagen der Rechnungslegung und Unternehmensberichte im Sinn des Absatzes 2 Nr. 4 ein.
 
 (5) Die Führung des Unternehmensregisters schließt auch den Informationsaustausch nach § 9c ein.
+
+> (+++ § 8b: Zur Anwendung vgl. Art. 75 Abs. 3 HGBEG +++) (+++ § 8b Abs. 3 Satz 1 Nr. 1: Zur Anwendung vgl. § 45 Abs. 4 KAGB +++) (+++ § 8b Abs. 2 Nr. 9: IdF d. Art. 5 Nr. 1 Buchst. a G v. 5.1.2007 I 10 mWv 20.1.2007 (aufgrund offensichtlicher Unrichtigkeit wurde am Ende der Nummer das Komma durch ein Semikolon ersetzt), d. Art. 8 Nr. 1 Buchst. a G v. 20.11.2015 I 2029 mWv 26.11.2015, d. Art. 16 Abs. 3 G v. 30.6.2016 I 1514 mWv 2.7.2016, d. Art. 24 Abs. 6 Nr. 1 Buchst. a G v. 23.6.2017 I 1693 mWv 3.1.2018 u. d. Art. 1 Nr. 1 Buchst. a DBuchst. cc G v. 5.7.2021 I 3338 mWv 1.8.2022 +++)
 
 ### § 9 — Einsichtnahme in das Handelsregister und das Unternehmensregister
 
@@ -138,6 +143,8 @@ Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum 
 
 5. eine Verschmelzungs-, Spaltungs- oder Formwechselbescheinigung nach § 316 Absatz 1 Satz 4, § 329 Satz 3 oder § 343 Absatz 1 Satz 4 des Umwandlungsgesetzes.
 
+Hierzu übermitteln die Landesjustizverwaltungen die Daten des Handelsregisters und die das Unternehmensregister führende Stelle übermittelt die Daten der Rechnungslegungsunterlagen jeweils an die zentrale Europäische Plattform nach Artikel 22 Absatz 1 der Richtlinie (EU) 2017/1132 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über bestimmte Aspekte des Gesellschaftsrechts (ABl. L 169 vom 30.6.2017, S. 46), die zuletzt durch die Richtlinie (EU) 2019/2121 (ABl. L 321 vom 12.12.2019, S. 1; L 20 vom 24.1.2020, S. 24) geändert worden ist, soweit die Übermittlung für die Eröffnung eines Zugangs zu den Originaldaten über den Suchdienst auf der Internetseite des Europäischen Justizportals erforderlich ist. Die Zugänglichmachung der Informationen und Unterlagen über das Europäische Justizportal erfolgt nach Maßgabe der Bestimmungen der Durchführungsverordnung (EU) 2021/1042 der Kommission vom 18. Juni 2021 mit Durchführungsbestimmungen zur Richtlinie (EU) 2017/1132 des Europäischen Parlaments und des Rates in Bezug auf technische Spezifikationen und Verfahren für das System der Registervernetzung und zur Aufhebung der Durchführungsverordnung (EU) 2020/2244 der Kommission (ABl. L 225 vom 25.6.2021, S. 7).
+
 (2) Das Registergericht, bei dem das Registerblatt einer Kapitalgesellschaft oder Zweigniederlassung einer Kapitalgesellschaft im Sinne des Absatzes 1 Satz 1 geführt wird, nimmt am Informationsaustausch zwischen den Registern über die zentrale Europäische Plattform teil. Den Kapitalgesellschaften und Zweigniederlassungen von Kapitalgesellschaften im Sinne des Absatzes 1 Satz 1 ist zu diesem Zweck eine einheitliche europäische Kennung zuzuordnen. Das Registergericht übermittelt nach Maßgabe der folgenden Absätze an die zentrale Europäische Plattform die Informationen und Unterlagen über
 
 1. die Eintragung der Eröffnung, Einstellung oder Aufhebung eines Insolvenzverfahrens über das Vermögen der Gesellschaft,
@@ -150,7 +157,19 @@ Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum 
 
 5. die Eintragung der Errichtung der Zweigniederlassung und die Eintragung der Aufhebung der Zweigniederlassung sowie
 
-6. die Änderung folgender Daten der Gesellschaft oder der Zweigniederlassung: a)der Firma der Gesellschaft oder der Zweigniederlassung,b)des Sitzes der Gesellschaft oder der Geschäftsanschrift der Zweigniederlassung,c)der Rechtsform der Gesellschaft,d)der Eintragungsnummer der Gesellschaft oder der Zweigniederlassung,e)der Personen, die als gesetzlich vorgesehenes Gesellschaftsorgan oder als Mitglieder eines solchen Organs befugt sind, die Gesellschaft gerichtlich und außergerichtlich zu vertreten, oder die an der Verwaltung, Beaufsichtigung oder Kontrolle der Gesellschaft teilnehmen. der Firma der Gesellschaft oder der Zweigniederlassung, des Sitzes der Gesellschaft oder der Geschäftsanschrift der Zweigniederlassung, der Rechtsform der Gesellschaft, der Eintragungsnummer der Gesellschaft oder der Zweigniederlassung, der Personen, die als gesetzlich vorgesehenes Gesellschaftsorgan oder als Mitglieder eines solchen Organs befugt sind, die Gesellschaft gerichtlich und außergerichtlich zu vertreten, oder die an der Verwaltung, Beaufsichtigung oder Kontrolle der Gesellschaft teilnehmen.
+6. die Änderung folgender Daten der Gesellschaft oder der Zweigniederlassung:
+
+a) der Firma der Gesellschaft oder der Zweigniederlassung,
+
+b) des Sitzes der Gesellschaft oder der Geschäftsanschrift der Zweigniederlassung,
+
+c) der Rechtsform der Gesellschaft,
+
+d) der Eintragungsnummer der Gesellschaft oder der Zweigniederlassung,
+
+e) der Personen, die als gesetzlich vorgesehenes Gesellschaftsorgan oder als Mitglieder eines solchen Organs befugt sind, die Gesellschaft gerichtlich und außergerichtlich zu vertreten, oder die an der Verwaltung, Beaufsichtigung oder Kontrolle der Gesellschaft teilnehmen.
+
+Die Übermittlung der Informationen und Unterlagen erfolgt nach Maßgabe der Bestimmungen der Durchführungsverordnung (EU) 2021/1042.
 
 (3) Die Landesjustizverwaltungen bestimmen das elektronische Informations- und Kommunikationssystem, über das die Daten aus dem Handelsregister zugänglich gemacht (Absatz 1) und im Rahmen des Informationsaustauschs zwischen den Registern übermittelt und empfangen werden (Absatz 2), und sie sind, vorbehaltlich der Zuständigkeit der das Unternehmensregister führenden Stelle nach Absatz 1 Satz 2, für die Abwicklung des Datenverkehrs nach den Absätzen 1 und 2 zuständig. § 9 Absatz 1 Satz 3 bis 5 gilt entsprechend.
 
@@ -164,15 +183,23 @@ Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum 
 
 2. als Mitglied des Vorstands einer Aktiengesellschaft gemäß § 76 Absatz 3 Satz 2 Nummer 2 und 3 des Aktiengesetzes.
 
+Auf Anfrage eines Registergerichts führt die zuständige Stelle ein Ersuchen nach Artikel 13i der Richtlinie (EU) 2017/1132 gegenüber anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum durch und leitet die erhaltenen Antworten an das anfragende Registergericht weiter.
+
 (2) Die zuständige Stelle erhält zum Zweck der Beantwortung eines Ersuchens die für die Beantwortung erforderliche Auskunft aus dem Bundeszentralregister nach § 57a Absatz 4 des Bundeszentralregistergesetzes und aus dem Gewerbezentralregister nach § 150c Absatz 3 der Gewerbeordnung.
 
 (3) Die Beantwortung und die Durchführung eines Ersuchens erfolgen gemäß den Bestimmungen der Durchführungsverordnung (EU) 2020/2244 sowie einer nach Absatz 6 erlassenen Verordnung.
 
 (4) Die Beantwortung eines Ersuchens ist beschränkt auf die Angabe gemäß Artikel 13i Absatz 4 Satz 1 der Richtlinie (EU) 2017/1132,
 
-1. ob die betroffene Person disqualifiziert ist a)gemäß § 6 Absatz 2 Satz 2 Nummer 2 und 3 des Gesetzes über die Gesellschaften mit beschränkter Haftung als Geschäftsführer einer Gesellschaft mit beschränkter Haftung oderb)gemäß § 76 Absatz 3 Satz 2 Nummer 2 und 3 des Aktiengesetzes als Mitglied des Vorstands einer Aktiengesellschaft oder gemäß § 6 Absatz 2 Satz 2 Nummer 2 und 3 des Gesetzes über die Gesellschaften mit beschränkter Haftung als Geschäftsführer einer Gesellschaft mit beschränkter Haftung oder gemäß § 76 Absatz 3 Satz 2 Nummer 2 und 3 des Aktiengesetzes als Mitglied des Vorstands einer Aktiengesellschaft oder
+1. ob die betroffene Person disqualifiziert ist
+
+a) gemäß § 6 Absatz 2 Satz 2 Nummer 2 und 3 des Gesetzes über die Gesellschaften mit beschränkter Haftung als Geschäftsführer einer Gesellschaft mit beschränkter Haftung oder
+
+b) gemäß § 76 Absatz 3 Satz 2 Nummer 2 und 3 des Aktiengesetzes als Mitglied des Vorstands einer Aktiengesellschaft oder
 
 2. ob entsprechende Informationen im Bundeszentralregister oder Gewerbezentralregister enthalten sind.
+
+Weitergehende Informationen über eine Disqualifikation der betroffenen Person werden durch die das Unternehmensregister führende Stelle über die zentrale Europäische Plattform nicht übermittelt.
 
 (5) Die zuständige Stelle darf die von einem ersuchenden Mitgliedstaat, von einem Registergericht oder nach Absatz 2 übermittelten personenbezogenen Daten der betroffenen Personen für die Zwecke der Beantwortung und der Durchführung eines Ersuchens verarbeiten. Die personenbezogenen Daten der betroffenen Personen sind von der zuständigen Stelle unverzüglich zu löschen, sobald und soweit diese nicht mehr für die Beantwortung oder die Durchführung des Ersuchens erforderlich sind.
 
@@ -187,6 +214,18 @@ Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum 
 4. die Prüfung der vom Bundeszentralregister oder vom Gewerbezentralregister erhaltenen Daten im Hinblick auf die Erfüllung der Voraussetzungen einer Disqualifikation gemäß § 6 Absatz 2 Satz 2 Nummer 2 und 3 des Gesetzes über die Gesellschaften mit beschränkter Haftung oder gemäß § 76 Absatz 3 Satz 2 Nummer 2 und 3 des Aktiengesetzes,
 
 5. die Voraussetzungen, Formalien, Fristen und Inhalte der Durchführung der Ersuchen.
+
+### § 9d — Sammelstelle für das zentrale europäische Zugangsportal; Verordnungsermächtigung
+
+(1) Die das Unternehmensregister führende Stelle ist Sammelstelle im Sinne des Artikels 2 Nummer 2 der Verordnung (EU) 2023/2859 des Europäischen Parlaments und des Rates vom 13. Dezember 2023 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen (ABl. L,2023/2859, 20.12.2023; L, 2024/90097, 12.2.2024), die durch die Richtlinie (EU) 2024/1760 (L, 2024/1760, 5.7.2024) geändert worden ist, für Informationen nach
+
+1. § 325 Absatz 1, soweit sie nach § 325 Absatz 1 Satz 3 an das zentrale europäische Zugangsportal zu übermitteln sind,
+
+2. § 5 Absatz 1, § 40 Absatz 1, § 41 Absatz 1, § 46 Absatz 2, § 50 Absatz 1, § 51 Absatz 2, § 114 Absatz 1, § 115 Absatz 1 und § 116 Absatz 1 des Wertpapierhandelsgesetzes und
+
+3. Artikel 17 Absatz 1 sowie Artikel 19 Absatz 1 der Verordnung (EU) Nr. 596/2014, sofern die Information durch einen Inlandsemittenten (§ 2 Absatz 14 des Wertpapierhandelsgesetzes) veröffentlicht wird.
+
+(2) In Bezug auf Informationen, die an die das Unternehmensregister führende Stelle als Sammelstelle zu übermitteln sind, kann das Bundesministerium der Justiz im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu Art, Zeitpunkt und Form der Übermittlung festlegen. Dies umfasst insbesondere die zu verwendenden Dateiformate, anzugebende Metadaten sowie Vorgaben zur Identifizierung und Authentifizierung.
 
 ### § 10 — Bekanntmachung der Eintragungen; Registerbekanntmachungen
 
@@ -210,8 +249,7 @@ Durch die Vorschriften des öffentlichen Rechtes, nach welchen die Befugnis zum 
 
 (3) Das Widerspruchsrecht gemäß Artikel 21 der Verordnung (EU) 2016/679 findet in Bezug auf die im Handelsregister, in Registerbekanntmachungen oder in zum Handelsregister einzureichenden Dokumenten enthaltenen personenbezogenen Daten keine Anwendung.
 
-### § 11 — Offenlegung in der Amtssprache eines Mitgliedstaats der Europäischen 
-Union
+### § 11 — Offenlegung in der Amtssprache eines Mitgliedstaats der Europäischen Union
 
 (1) Die zum Handelsregister einzureichenden Dokumente sowie der Inhalt einer Eintragung können zusätzlich in jeder Amtssprache eines Mitgliedstaats der Europäischen Union übermittelt werden. Auf die Übersetzungen ist in geeigneter Weise hinzuweisen. § 9 ist entsprechend anwendbar.
 
@@ -515,8 +553,7 @@ Jeder Kaufmann ist verpflichtet, seine Firma, den Ort und die inländische Gesch
 
 ### (XXXX) §§ 38 bis 47b — (weggefallen)
 
-## Fünfter Abschnitt: Prokura und
-Handlungsvollmacht
+## Fünfter Abschnitt: Prokura und Handlungsvollmacht
 
 ### § 48
 
@@ -586,8 +623,7 @@ Der Handlungsbevollmächtigte hat sich bei der Zeichnung jedes eine Prokura ande
 
 Der Handlungsbevollmächtigte kann ohne Zustimmung des Inhabers des Handelsgeschäfts seine Handlungsvollmacht auf einen anderen nicht übertragen.
 
-## Sechster Abschnitt: Handlungsgehilfen und
-Handlungslehrlinge
+## Sechster Abschnitt: Handlungsgehilfen und Handlungslehrlinge
 
 ### § 59
 
@@ -761,6 +797,8 @@ Jeder Teil kann verlangen, daß der Inhalt des Vertrages sowie spätere Vereinba
 
 2. vor Beendigung des Vertragsverhältnisses das Angebot des Dritten zum Abschluß eines Geschäfts, für das der Handelsvertreter nach Absatz 1 Satz 1 oder Absatz 2 Satz 1 Anspruch auf Provision hat, dem Handelsvertreter oder dem Unternehmer zugegangen ist.
 
+Der Anspruch auf Provision nach Satz 1 steht dem nachfolgenden Handelsvertreter anteilig zu, wenn wegen besonderer Umstände eine Teilung der Provision der Billigkeit entspricht.
+
 (4) Neben dem Anspruch auf Provision für abgeschlossene Geschäfte hat der Handelsvertreter Anspruch auf Inkassoprovision für die von ihm auftragsgemäß eingezogenen Beträge.
 
 ### § 87a
@@ -823,11 +861,13 @@ Der Handelsvertreter kann den Ersatz seiner im regelmäßigen Geschäftsbetrieb 
 
 ### § 89b
 
-(1) Der
+(1) Der Handelvertreter kann von dem Unternehmer nach Beendigung des Vertragsverhältnisses einen angemessenen Ausgleich verlangen, wenn und soweit
 
 1. der Unternehmer aus der Geschäftsverbindung mit neuen Kunden, die der Handelsvertreter geworben hat, auch nach Beendigung des Vertragsverhältnisses erhebliche Vorteile hat und
 
 2. die Zahlung eines Ausgleichs unter Berücksichtigung aller Umstände, insbesondere der dem Handelsvertreter aus Geschäften mit diesen Kunden entgehenden Provisionen, der Billigkeit entspricht.
+
+Der Werbung eines neuen Kunden steht es gleich, wenn der Handelsvertreter die Geschäftsverbindung mit einem Kunden so wesentlich erweitert hat, daß dies wirtschaftlich der Werbung eines neuen Kunden entspricht.
 
 (2) Der Ausgleich beträgt höchstens eine nach dem Durchschnitt der letzten fünf Jahre der Tätigkeit des Handelsvertreters berechnete Jahresprovision oder sonstige Jahresvergütung; bei kürzerer Dauer des Vertragsverhältnisses ist der Durchschnitt während der Dauer der Tätigkeit maßgebend.
 
@@ -999,9 +1039,19 @@ Auf Personen, welche die Vermittlung von Warengeschäften im Kleinverkehre besor
 
 (2) Die Anmeldung muss enthalten:
 
-1. folgende Angaben zur Gesellschaft: a)die Firma,b)den Sitz undc)die Geschäftsanschrift in einem Mitgliedstaat der Europäischen Union; die Firma, den Sitz und die Geschäftsanschrift in einem Mitgliedstaat der Europäischen Union;
+1. folgende Angaben zur Gesellschaft:
 
-2. folgende Angaben zu jedem Gesellschafter: a)wenn der Gesellschafter eine natürliche Person ist: dessen Namen, Vornamen, Geburtsdatum und Wohnort;b)wenn der Gesellschafter eine juristische Person oder rechtsfähige Personengesellschaft ist: deren Firma oder Namen, Rechtsform, Sitz und, soweit gesetzlich vorgesehen, zuständiges Register und Registernummer; wenn der Gesellschafter eine natürliche Person ist: dessen Namen, Vornamen, Geburtsdatum und Wohnort; wenn der Gesellschafter eine juristische Person oder rechtsfähige Personengesellschaft ist: deren Firma oder Namen, Rechtsform, Sitz und, soweit gesetzlich vorgesehen, zuständiges Register und Registernummer;
+a) die Firma,
+
+b) den Sitz und
+
+c) die Geschäftsanschrift in einem Mitgliedstaat der Europäischen Union;
+
+2. folgende Angaben zu jedem Gesellschafter:
+
+a) wenn der Gesellschafter eine natürliche Person ist: dessen Namen, Vornamen, Geburtsdatum und Wohnort;
+
+b) wenn der Gesellschafter eine juristische Person oder rechtsfähige Personengesellschaft ist: deren Firma oder Namen, Rechtsform, Sitz und, soweit gesetzlich vorgesehen, zuständiges Register und Registernummer;
 
 3. die Angabe der Vertretungsbefugnis der Gesellschafter;
 
@@ -1016,6 +1066,8 @@ Auf Personen, welche die Vermittlung von Warengeschäften im Kleinverkehre besor
 2. der Statuswechselvermerk in das andere Register eingetragen wurde und
 
 3. das für die Führung des anderen Registers zuständige Gericht das Verfahren an das für die Führung des Handelsregisters zuständige Gericht abgegeben hat.
+
+§ 707c Absatz 2 des Bürgerlichen Gesetzbuchs ist entsprechend anzuwenden. Absatz 2 bleibt im Übrigen unberührt.
 
 (5) Die Eintragung der Gesellschaft hat im Fall des Absatzes 4 die Angabe des für die Führung des Gesellschafts- oder des Partnerschaftsregisters zuständigen Gerichts, den Namen und die Registernummer, unter der die Gesellschaft bislang eingetragen ist, zu enthalten. Das Gericht teilt dem Gericht, das das Verfahren abgegeben hat, von Amts wegen den Tag der Eintragung der Gesellschaft in das Handelsregister und die neue Registernummer mit. Die Ablehnung der Eintragung teilt das Gericht von Amts wegen dem Gericht, das das Verfahren abgegeben hat, mit, sobald die Entscheidung rechtskräftig geworden ist.
 
@@ -1056,6 +1108,8 @@ Von den Vorschriften dieses Titels kann durch den Gesellschaftsvertrag abgewiche
 1. durch seinen Inhalt Rechtsvorschriften verletzt, auf deren Einhaltung die Gesellschafter nicht verzichten können, oder
 
 2. nach einer Anfechtungsklage durch Urteil rechtskräftig für nichtig erklärt worden ist.
+
+Die Nichtigkeit eines Beschlusses der Gesellschafter kann auch auf andere Weise als durch Klage auf Feststellung der Nichtigkeit (Nichtigkeitsklage) geltend gemacht werden.
 
 ### § 111 — Anfechtungsbefugnis; Rechtsschutzbedürfnis
 
@@ -1249,15 +1303,17 @@ Wer in eine bestehende Gesellschaft eintritt, haftet gleich den anderen Gesellsc
 
 (6) Eine Vereinbarung im Gesellschaftsvertrag, welche das Kündigungsrecht nach den Absätzen 2 und 4 ausschließt oder diesen Vorschriften zuwider beschränkt, ist unwirksam.
 
+> (+++ § 132: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++) (+++ § 132: Zur Anwendung vgl. § 234 +++)
+
 ### § 133 — Kündigung der Mitgliedschaft durch einen Privatgläubiger des Gesellschafters
 
 Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht wurde, aufgrund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung des Anteils des Gesellschafters an der Gesellschaft erwirkt, kann er dessen Mitgliedschaft gegenüber der Gesellschaft unter Einhaltung einer Frist von sechs Monaten zum Ablauf des Geschäftsjahrs kündigen.
 
+> (+++ § 133: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++) (+++ § 133 Abs. 2: Zur Anwendung vgl. § 161 Abs. 1 Satz 3 KAGB +++) (+++ § 133: Zur Anwendung vgl. § 234 +++)
+
 ### § 134 — Gerichtliche Entscheidung über Ausschließungsklage
 
 Tritt in der Person eines Gesellschafters ein wichtiger Grund ein, kann auf Antrag der anderen Gesellschafter seine Ausschließung aus der Gesellschaft durch gerichtliche Entscheidung ausgesprochen werden, sofern im Gesellschaftsvertrag nichts anderes vereinbart ist. Ein wichtiger Grund liegt insbesondere vor, wenn der Gesellschafter eine ihm nach dem Gesellschaftsvertrag obliegende wesentliche Verpflichtung vorsätzlich oder grob fahrlässig verletzt hat oder wenn ihm die Erfüllung einer solchen Verpflichtung unmöglich wird. Der Klage steht nicht entgegen, dass nach der Ausschließung nur ein Gesellschafter verbleibt.
-
-> (+++ § 133: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++)
 
 ### § 135 — Ansprüche des ausgeschiedenen Gesellschafters
 
@@ -1266,8 +1322,6 @@ Tritt in der Person eines Gesellschafters ein wichtiger Grund ein, kann auf Antr
 (2) Im Fall des § 134 ist für die Ermittlung des Abfindungsanspruchs die Vermögenslage der Gesellschaft in dem Zeitpunkt maßgebend, in welchem die Ausschließungsklage erhoben ist.
 
 (3) Der Wert des Gesellschaftsanteils ist, soweit erforderlich, im Wege der Schätzung zu ermitteln.
-
-> (+++ § 135: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++)
 
 ### § 136 — Haftung des ausgeschiedenen Gesellschafters für Fehlbetrag
 
@@ -1282,6 +1336,8 @@ Reicht der Wert des Gesellschaftsvermögens zur Deckung der Verbindlichkeiten de
 1. daraus Ansprüche gegen ihn in einer in § 197 Absatz 1 Nummer 3 bis 5 des Bürgerlichen Gesetzbuchs bezeichneten Art festgestellt sind oder
 
 2. eine gerichtliche oder behördliche Vollstreckungshandlung vorgenommen oder beantragt wird; bei öffentlich-rechtlichen Verbindlichkeiten genügt der Erlass eines Verwaltungsakts.
+
+Ist die Verbindlichkeit auf Schadensersatz gerichtet, haftet der ausgeschiedene Gesellschafter nach Satz 1 nur, wenn auch die zum Schadensersatz führende Verletzung vertraglicher oder gesetzlicher Pflichten vor dem Ausscheiden des Gesellschafters eingetreten ist. Die Frist beginnt, sobald der Gläubiger von dem Ausscheiden des Gesellschafters Kenntnis erlangt hat oder das Ausscheiden des Gesellschafters im Handelsregister eingetragen worden ist. Die §§ 204, 206, 210, 211 und 212 Absatz 2 und 3 des Bürgerlichen Gesetzbuchs sind entsprechend anzuwenden.
 
 (2) Einer Feststellung in einer in § 197 Absatz 1 Nummer 3 bis 5 des Bürgerlichen Gesetzbuchs bezeichneten Art bedarf es nicht, soweit der Gesellschafter den Anspruch schriftlich anerkannt hat.
 
@@ -1306,6 +1362,8 @@ Reicht der Wert des Gesellschaftsvermögens zur Deckung der Verbindlichkeiten de
 1. mit der Rechtskraft des Beschlusses, durch den die Eröffnung des Insolvenzverfahrens mangels Masse abgelehnt worden ist;
 
 2. durch die Löschung wegen Vermögenslosigkeit nach § 394 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit.
+
+Dies gilt nicht, wenn zu den persönlich haftenden Gesellschaftern eine andere rechtsfähige Personengesellschaft gehört, bei der mindestens ein persönlich haftender Gesellschafter eine natürliche Person ist.
 
 (3) Im Gesellschaftsvertrag können weitere Auflösungsgründe vereinbart werden.
 
@@ -1549,6 +1607,8 @@ Beim Tod eines Kommanditisten wird die Gesellschaft mangels abweichender vertrag
 
 2. die Voraussetzungen für die Eröffnung des Insolvenzverfahrens über das Vermögen der Kommanditgesellschaft erfüllt sind und ein Antrag auf die Eröffnung des Insolvenzverfahrens gestellt ist.
 
+Wird im Falle des Satzes 1 Nummer 2 der Antrag auf Eröffnung des Insolvenzverfahrens mangels Masse abgewiesen, treten die Wirkungen des § 130 Absatz 1 Nummer 3 mit dem Eintritt der Rechtskraft der Abweisungsentscheidung ein.
+
 ### (XXXX) §§ 180 bis 229 — (weggefallen)
 
 ## Dritter Abschnitt: Stille Gesellschaft
@@ -1787,10 +1847,9 @@ Soweit es den Grundsätzen ordnungsmäßiger Buchführung entspricht, kann für 
 
 Auf fremde Währung lautende Vermögensgegenstände und Verbindlichkeiten sind zum Devisenkassamittelkurs am Abschlussstichtag umzurechnen. Bei einer Restlaufzeit von einem Jahr oder weniger sind § 253 Abs. 1 Satz 1 und § 252 Abs. 1 Nr. 4 Halbsatz 2 nicht anzuwenden.
 
-## Dritter Unterabschnitt: Aufbewahrung und
-Vorlage
+## Dritter Unterabschnitt: Aufbewahrung und Vorlage
 
-### § 257 — Aufbewahrung von Unterlagen
+### § 257 — Aufbewahrung von Unterlagen Aufbewahrungsfristen
 
 (1) Jeder Kaufmann ist verpflichtet, die folgenden Unterlagen geordnet aufzubewahren:
 
@@ -1810,6 +1869,8 @@ Vorlage
 
 2. während der Dauer der Aufbewahrungsfrist verfügbar sind und jederzeit innerhalb angemessener Frist lesbar gemacht werden können.
 
+Sind Unterlagen auf Grund des § 239 Abs. 4 Satz 1 auf Datenträgern hergestellt worden, können statt des Datenträgers die Daten auch ausgedruckt aufbewahrt werden; die ausgedruckten Unterlagen können auch nach Satz 1 aufbewahrt werden.
+
 (4) Die in Absatz 1 Nummer 1 aufgeführten Unterlagen sind zehn Jahre, die in Absatz 1 Nummer 4 aufgeführten Unterlagen acht Jahre und die sonstigen in Absatz 1 aufgeführten Unterlagen sechs Jahre aufzubewahren. Abweichend von Satz 1 sind bei Personen oder Gesellschaften, die
 
 1. Institute im Sinne des § 1 Absatz 1b des Kreditwesengesetzes sind, einschließlich Zweigstellen nach § 53 des Kreditwesengesetzes,
@@ -1818,11 +1879,13 @@ Vorlage
 
 3. Wertpapierinstitute im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes sind,
 
+die in Absatz 1 Nummer 4 aufgeführten Unterlagen zehn Jahre aufzubewahren.
+
 (5) Die Aufbewahrungsfrist beginnt mit dem Schluß des Kalenderjahrs, in dem die letzte Eintragung in das Handelsbuch gemacht, das Inventar aufgestellt, die Eröffnungsbilanz oder der Jahresabschluß festgestellt, der Einzelabschluss nach § 325 Abs. 2a oder der Konzernabschluß aufgestellt, der Handelsbrief empfangen oder abgesandt worden oder der Buchungsbeleg entstanden ist.
 
-> (+++ § 257: Zur Anwendung vgl. Art. 95 HGBEG +++)
+> (+++ § 257: Zur Anwendung vgl. Art. 95 HGBEG +++) (+++ § 257 Abs. 3 u. 5: Zur Geltung vgl. § 25a Abs. 1 Satz 6 Nr. 2 KredWG +++)
 
-### § 258 — Vorlegung im
+### § 258 — Vorlegung im Rechtsstreit
 
 (1) Im Laufe eines Rechtsstreits kann das Gericht auf Antrag oder von Amts wegen die Vorlegung der Handelsbücher einer Partei anordnen.
 
@@ -1862,6 +1925,8 @@ Unberührt bleiben bei Unternehmen ohne eigene Rechtspersönlichkeit einer Gemei
 
 3. im Falle einer Aktiengesellschaft die in § 160 Absatz 3 Satz 2 des Aktiengesetzes genannten Angaben
 
+unter der Bilanz angeben.
+
 (1a) In dem Jahresabschluss sind die Firma, der Sitz, das Registergericht und die Nummer, unter der die Gesellschaft in das Handelsregister eingetragen ist, anzugeben. Befindet sich die Gesellschaft in Liquidation oder Abwicklung, ist auch diese Tatsache anzugeben.
 
 (2) Der Jahresabschluß der Kapitalgesellschaft hat unter Beachtung der Grundsätze ordnungsmäßiger Buchführung ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage der Kapitalgesellschaft zu vermitteln. Führen besondere Umstände dazu, daß der Jahresabschluß ein den tatsächlichen Verhältnissen entsprechendes Bild im Sinne des Satzes 1 nicht vermittelt, so sind im Anhang zusätzliche Angaben zu machen. Die Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft, die als Inlandsemittent (§ 2 Absatz 14 des Wertpapierhandelsgesetzes) Wertpapiere (§ 2 Absatz 1 des Wertpapierhandelsgesetzes) begibt und keine Kapitalgesellschaft im Sinne des § 327a ist, haben in einer dem Jahresabschluss beizufügenden schriftlichen Erklärung zu versichern, dass der Jahresabschluss nach bestem Wissen ein den tatsächlichen Verhältnissen entsprechendes Bild im Sinne des Satzes 1 vermittelt oder der Anhang Angaben nach Satz 2 enthält. Macht eine Kleinstkapitalgesellschaft von der Erleichterung nach Absatz 1 Satz 5 Gebrauch, sind nach Satz 2 erforderliche zusätzliche Angaben unter der Bilanz zu machen. Es wird vermutet, dass ein unter Berücksichtigung der Erleichterungen für Kleinstkapitalgesellschaften aufgestellter Jahresabschluss den Erfordernissen des Satzes 1 entspricht.
@@ -1872,16 +1937,33 @@ Unberührt bleiben bei Unternehmen ohne eigene Rechtspersönlichkeit einer Gemei
 
 2. das Mutterunternehmen hat sich bereit erklärt, für die von dem Tochterunternehmen bis zum Abschlussstichtag eingegangenen Verpflichtungen im folgenden Geschäftsjahr einzustehen;
 
-3. der Konzernabschluss und der Konzernlagebericht des Mutterunternehmens sind nach den Rechtsvorschriften des Staates, in dem das Mutterunternehmen seinen Sitz hat, und im Einklang mit folgenden Richtlinien aufgestellt und geprüft worden: a)Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19), die zuletzt durch die Richtlinie (EU) 2021/2101 (ABl. L 429 vom 1.12.2021, S. 1) geändert worden ist,b)Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 84/253/EWG des Rates (ABl. L 157 vom 9.6.2006, S. 87), die zuletzt durch die Richtlinie 2014/56/EU (ABl. L 158 vom 27.5.2014, S. 196) geändert worden ist; Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19), die zuletzt durch die Richtlinie (EU) 2021/2101 (ABl. L 429 vom 1.12.2021, S. 1) geändert worden ist, Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 84/253/EWG des Rates (ABl. L 157 vom 9.6.2006, S. 87), die zuletzt durch die Richtlinie 2014/56/EU (ABl. L 158 vom 27.5.2014, S. 196) geändert worden ist;
+3. der Konzernabschluss und der Konzernlagebericht des Mutterunternehmens sind nach den Rechtsvorschriften des Staates, in dem das Mutterunternehmen seinen Sitz hat, und im Einklang mit folgenden Richtlinien aufgestellt und geprüft worden:
+
+a) Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19), die zuletzt durch die Richtlinie (EU) 2021/2101 (ABl. L 429 vom 1.12.2021, S. 1) geändert worden ist,
+
+b) Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 84/253/EWG des Rates (ABl. L 157 vom 9.6.2006, S. 87), die zuletzt durch die Richtlinie 2014/56/EU (ABl. L 158 vom 27.5.2014, S. 196) geändert worden ist;
 
 4. die Befreiung des Tochterunternehmens ist im Anhang des Konzernabschlusses des Mutterunternehmens angegeben und
 
-5. für das Tochterunternehmen sind nach § 325 Absatz 1 bis 1b offengelegt worden: a)der Beschluss nach Nummer 1,b)die Erklärung nach Nummer 2,c)der Konzernabschluss,d)der Konzernlagebericht unde)der Bestätigungsvermerk zum Konzernabschluss und Konzernlagebericht des Mutterunternehmens nach Nummer 3. der Beschluss nach Nummer 1, die Erklärung nach Nummer 2, der Konzernabschluss, der Konzernlagebericht und der Bestätigungsvermerk zum Konzernabschluss und Konzernlagebericht des Mutterunternehmens nach Nummer 3.
+5. für das Tochterunternehmen sind nach § 325 Absatz 1 bis 1b offengelegt worden:
+
+a) der Beschluss nach Nummer 1,
+
+b) die Erklärung nach Nummer 2,
+
+c) der Konzernabschluss,
+
+d) der Konzernlagebericht und
+
+e) der Bestätigungsvermerk zum Konzernabschluss und Konzernlagebericht des Mutterunternehmens nach Nummer 3.
+
+Hat bereits das Mutterunternehmen einzelne oder alle der in Satz 1 Nummer 5 bezeichneten Unterlagen offengelegt, braucht das Tochterunternehmen die betreffenden Unterlagen nicht erneut offenzulegen, wenn sie im Unternehmensregister unter dem Tochterunternehmen auffindbar sind; § 326 Absatz 2 ist auf diese Offenlegung nicht anzuwenden. Satz 2 gilt nur dann, wenn das Mutterunternehmen die betreffende Unterlage in deutscher oder in englischer Sprache offengelegt hat oder das Tochterunternehmen zusätzlich eine beglaubigte Übersetzung dieser Unterlage in deutscher Sprache nach § 325 Absatz 1 bis 1b offenlegt.
 
 (4) Absatz 3 ist nicht anzuwenden, wenn eine Kapitalgesellschaft das Tochterunternehmen eines Mutterunternehmens ist, das einen Konzernabschluss nach den Vorschriften des Publizitätsgesetzes aufgestellt hat, und wenn in diesem Konzernabschluss von dem Wahlrecht des § 13 Absatz 3 Satz 1 des Publizitätsgesetzes Gebrauch gemacht worden ist; § 314 Absatz 3 bleibt unberührt.
 
-### § 264a — Anwendung auf bestimmte offene Handelsgesellschaften und
-Kommanditgesellschaften
+> (+++ § 264: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++) (+++ § 264 Abs. 1 Satz 4, Abs. 3 u. 4: Zur Anwendung vgl. § 46 Satz 2 KAGB u. § 135 Abs. 2 Satz 2 KAGB +++)
+
+### § 264a — Anwendung auf bestimmte offene Handelsgesellschaften und Kommanditgesellschaften
 
 (1) Die Vorschriften des Ersten bis Fünften Unterabschnitts des Zweiten Abschnitts sind auch anzuwenden auf offene Handelsgesellschaften und Kommanditgesellschaften, bei denen nicht wenigstens ein persönlich haftender Gesellschafter
 
@@ -1889,13 +1971,19 @@ Kommanditgesellschaften
 
 2. eine offene Handelsgesellschaft, Kommanditgesellschaft oder andere Personengesellschaft mit einer natürlichen Person als persönlich haftendem Gesellschafter
 
+ist oder sich die Verbindung von Gesellschaften in dieser Art fortsetzt.
+
 (2) In den Vorschriften dieses Abschnitts gelten als gesetzliche Vertreter einer offenen Handelsgesellschaft und Kommanditgesellschaft nach Absatz 1 die Mitglieder des vertretungsberechtigten Organs der vertretungsberechtigten Gesellschaften.
 
 ### § 264b — Befreiung der offenen Handelsgesellschaften und Kommanditgesellschaften im Sinne des § 264a von der Anwendung der Vorschriften dieses Abschnitts
 
 Eine Personenhandelsgesellschaft im Sinne des § 264a Absatz 1, die nicht im Sinne des § 264d kapitalmarktorientiert ist, ist von der Verpflichtung befreit, einen Jahresabschluss und einen Lagebericht nach den Vorschriften dieses Abschnitts aufzustellen, prüfen zu lassen und offenzulegen, wenn alle folgenden Voraussetzungen erfüllt sind:
 
-1. die betreffende Gesellschaft ist einbezogen in den Konzernabschluss und in den Konzernlagebericht a)eines persönlich haftenden Gesellschafters der betreffenden Gesellschaft oderb)eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, wenn in diesen Konzernabschluss eine größere Gesamtheit von Unternehmen einbezogen ist; eines persönlich haftenden Gesellschafters der betreffenden Gesellschaft oder eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, wenn in diesen Konzernabschluss eine größere Gesamtheit von Unternehmen einbezogen ist;
+1. die betreffende Gesellschaft ist einbezogen in den Konzernabschluss und in den Konzernlagebericht
+
+a) eines persönlich haftenden Gesellschafters der betreffenden Gesellschaft oder
+
+b) eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, wenn in diesen Konzernabschluss eine größere Gesamtheit von Unternehmen einbezogen ist;
 
 2. die in § 264 Absatz 3 Satz 1 Nummer 3 genannte Voraussetzung ist erfüllt;
 
@@ -1918,6 +2006,8 @@ II. Rücklagen
 III. Gewinnvortrag/Verlustvortrag
 
 IV. Jahresüberschuss/Jahresfehlbetrag.
+
+Anstelle des Postens "Gezeichnetes Kapital" sind die Kapitalanteile der persönlich haftenden Gesellschafter auszuweisen; sie dürfen auch zusammengefasst ausgewiesen werden. Der auf den Kapitalanteil eines persönlich haftenden Gesellschafters für das Geschäftsjahr entfallende Verlust ist von dem Kapitalanteil abzuschreiben. Soweit der Verlust den Kapitalanteil übersteigt, ist er auf der Aktivseite unter der Bezeichnung "Einzahlungsverpflichtungen persönlich haftender Gesellschafter" unter den Forderungen gesondert auszuweisen, soweit eine Zahlungsverpflichtung besteht. Besteht keine Zahlungsverpflichtung, so ist der Betrag als "Nicht durch Vermögenseinlagen gedeckter Verlustanteil persönlich haftender Gesellschafter" zu bezeichnen und gemäß § 268 Abs. 3 auszuweisen. Die Sätze 2 bis 5 sind auf die Einlagen von Kommanditisten entsprechend anzuwenden, wobei diese insgesamt gesondert gegenüber den Kapitalanteilen der persönlich haftenden Gesellschafter auszuweisen sind. Eine Forderung darf jedoch nur ausgewiesen werden, soweit eine Einzahlungsverpflichtung besteht; dasselbe gilt, wenn ein Kommanditist Gewinnanteile entnimmt, während sein Kapitalanteil durch Verlust unter den Betrag der geleisteten Einlage herabgemindert ist, oder soweit durch die Entnahme der Kapitalanteil unter den bezeichneten Betrag herabgemindert wird. Als Rücklagen sind nur solche Beträge auszuweisen, die auf Grund einer gesellschaftsrechtlichen Vereinbarung gebildet worden sind. Im Anhang ist der Betrag der im Handelsregister gemäß § 172 Abs. 1 eingetragenen Haftsummen anzugeben, soweit diese nicht geleistet sind.
 
 (3) Das sonstige Vermögen der Gesellschafter (Privatvermögen) darf nicht in die Bilanz und die auf das Privatvermögen entfallenden Aufwendungen und Erträge dürfen nicht in die Gewinn- und Verlustrechnung aufgenommen werden. In der Gewinn- und Verlustrechnung darf jedoch nach dem Posten "Jahresüberschuss/Jahresfehlbetrag" ein dem Steuersatz der Komplementärgesellschaft entsprechender Steueraufwand der Gesellschafter offen abgesetzt oder hinzugerechnet werden.
 
@@ -1945,7 +2035,9 @@ Eine Kapitalgesellschaft ist kapitalmarktorientiert, wenn sie einen organisierte
 
 (7) Die mit arabischen Zahlen versehenen Posten der Bilanz und der Gewinn- und Verlustrechnung können, wenn nicht besondere Formblätter vorgeschrieben sind, zusammengefaßt ausgewiesen werden, wenn
 
-1. sie einen Betrag enthalten, der für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs. 2 nicht erheblich ist, oder
+1. sie einen Betrag enthalten, der für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes im Sinne des § 264 Abs. 2 nicht erheblich ist,
+
+oder
 
 2. dadurch die Klarheit der Darstellung vergrößert wird; in diesem Falle müssen die zusammengefaßten Posten jedoch im Anhang gesondert ausgewiesen werden.
 
@@ -1961,9 +2053,71 @@ Eine Kapitalgesellschaft ist kapitalmarktorientiert, wenn sie einen organisierte
 
 (2) Aktivseite
 
-A. Anlagevermögen:I.Immaterielle Vermögensgegenstände:1.Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte;2.entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten;3.Geschäfts- oder Firmenwert;4.geleistete Anzahlungen;II.Sachanlagen:1.Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken;2.technische Anlagen und Maschinen;3.andere Anlagen, Betriebs- und Geschäftsausstattung;4.geleistete Anzahlungen und Anlagen im Bau;III.Finanzanlagen:1.Anteile an verbundenen Unternehmen;2.Ausleihungen an verbundene Unternehmen;3.Beteiligungen;4.Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht;5.Wertpapiere des Anlagevermögens;6.sonstige Ausleihungen. Immaterielle Vermögensgegenstände:1.Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte;2.entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten;3.Geschäfts- oder Firmenwert;4.geleistete Anzahlungen; Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte; entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten; Geschäfts- oder Firmenwert; geleistete Anzahlungen; Sachanlagen:1.Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken;2.technische Anlagen und Maschinen;3.andere Anlagen, Betriebs- und Geschäftsausstattung;4.geleistete Anzahlungen und Anlagen im Bau; Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken; technische Anlagen und Maschinen; andere Anlagen, Betriebs- und Geschäftsausstattung; geleistete Anzahlungen und Anlagen im Bau; Finanzanlagen:1.Anteile an verbundenen Unternehmen;2.Ausleihungen an verbundene Unternehmen;3.Beteiligungen;4.Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht;5.Wertpapiere des Anlagevermögens;6.sonstige Ausleihungen. Anteile an verbundenen Unternehmen; Ausleihungen an verbundene Unternehmen; Beteiligungen; Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht; Wertpapiere des Anlagevermögens; sonstige Ausleihungen.
+A. Anlagevermögen:
 
-B. Umlaufvermögen:I.Vorräte:1.Roh-, Hilfs- und Betriebsstoffe;2.unfertige Erzeugnisse, unfertige Leistungen;3.fertige Erzeugnisse und Waren;4.geleistete Anzahlungen;II.Forderungen und sonstige Vermögensgegenstände:1.Forderungen aus Lieferungen und Leistungen;2.Forderungen gegen verbundene Unternehmen;3.Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht;4.sonstige Vermögensgegenstände;III.Wertpapiere:1.Anteile an verbundenen Unternehmen;2.sonstige Wertpapiere;IV.Kassenbestand, Bundesbankguthaben, Guthaben bei Kreditinstituten und Schecks. Vorräte:1.Roh-, Hilfs- und Betriebsstoffe;2.unfertige Erzeugnisse, unfertige Leistungen;3.fertige Erzeugnisse und Waren;4.geleistete Anzahlungen; Roh-, Hilfs- und Betriebsstoffe; unfertige Erzeugnisse, unfertige Leistungen; fertige Erzeugnisse und Waren; geleistete Anzahlungen; Forderungen und sonstige Vermögensgegenstände:1.Forderungen aus Lieferungen und Leistungen;2.Forderungen gegen verbundene Unternehmen;3.Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht;4.sonstige Vermögensgegenstände; Forderungen aus Lieferungen und Leistungen; Forderungen gegen verbundene Unternehmen; Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht; sonstige Vermögensgegenstände; Wertpapiere:1.Anteile an verbundenen Unternehmen;2.sonstige Wertpapiere; Anteile an verbundenen Unternehmen; sonstige Wertpapiere; Kassenbestand, Bundesbankguthaben, Guthaben bei Kreditinstituten und Schecks.
+I. Immaterielle Vermögensgegenstände:
+
+1. Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte;
+
+2. entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten;
+
+3. Geschäfts- oder Firmenwert;
+
+4. geleistete Anzahlungen;
+
+II. Sachanlagen:
+
+1. Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken;
+
+2. technische Anlagen und Maschinen;
+
+3. andere Anlagen, Betriebs- und Geschäftsausstattung;
+
+4. geleistete Anzahlungen und Anlagen im Bau;
+
+III. Finanzanlagen:
+
+1. Anteile an verbundenen Unternehmen;
+
+2. Ausleihungen an verbundene Unternehmen;
+
+3. Beteiligungen;
+
+4. Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
+
+5. Wertpapiere des Anlagevermögens;
+
+6. sonstige Ausleihungen.
+
+B. Umlaufvermögen:
+
+I. Vorräte:
+
+1. Roh-, Hilfs- und Betriebsstoffe;
+
+2. unfertige Erzeugnisse, unfertige Leistungen;
+
+3. fertige Erzeugnisse und Waren;
+
+4. geleistete Anzahlungen;
+
+II. Forderungen und sonstige Vermögensgegenstände:
+
+1. Forderungen aus Lieferungen und Leistungen;
+
+2. Forderungen gegen verbundene Unternehmen;
+
+3. Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
+
+4. sonstige Vermögensgegenstände;
+
+III. Wertpapiere:
+
+1. Anteile an verbundenen Unternehmen;
+
+2. sonstige Wertpapiere;
+
+IV. Kassenbestand, Bundesbankguthaben, Guthaben bei Kreditinstituten und Schecks.
 
 C. Rechnungsabgrenzungsposten.
 
@@ -1973,11 +2127,57 @@ E. Aktiver Unterschiedsbetrag aus der Vermögensverrechnung.
 
 (3) Passivseite
 
-A. Eigenkapital:I.Gezeichnetes Kapital;II.Kapitalrücklage;III.Gewinnrücklagen:1.gesetzliche Rücklage;2.Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen;3.satzungsmäßige Rücklagen;4.andere Gewinnrücklagen;IV.Gewinnvortrag/Verlustvortrag;V.Jahresüberschuß/Jahresfehlbetrag. Gezeichnetes Kapital; Kapitalrücklage; Gewinnrücklagen:1.gesetzliche Rücklage;2.Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen;3.satzungsmäßige Rücklagen;4.andere Gewinnrücklagen; gesetzliche Rücklage; Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen; satzungsmäßige Rücklagen; andere Gewinnrücklagen; Gewinnvortrag/Verlustvortrag; Jahresüberschuß/Jahresfehlbetrag.
+A. Eigenkapital:
 
-B. Rückstellungen:1.Rückstellungen für Pensionen und ähnliche Verpflichtungen;2.Steuerrückstellungen;3.sonstige Rückstellungen. Rückstellungen für Pensionen und ähnliche Verpflichtungen; Steuerrückstellungen; sonstige Rückstellungen.
+I. Gezeichnetes Kapital;
 
-C. Verbindlichkeiten:1.Anleihen,davon konvertibel;2.Verbindlichkeiten gegenüber Kreditinstituten;3.erhaltene Anzahlungen auf Bestellungen;4.Verbindlichkeiten aus Lieferungen und Leistungen;5.Verbindlichkeiten aus der Annahme gezogener Wechsel und der Ausstellung eigener Wechsel;6.Verbindlichkeiten gegenüber verbundenen Unternehmen;7.Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht;8.sonstige Verbindlichkeiten,davon aus Steuern,davon im Rahmen der sozialen Sicherheit. Anleihen, davon konvertibel; Verbindlichkeiten gegenüber Kreditinstituten; erhaltene Anzahlungen auf Bestellungen; Verbindlichkeiten aus Lieferungen und Leistungen; Verbindlichkeiten aus der Annahme gezogener Wechsel und der Ausstellung eigener Wechsel; Verbindlichkeiten gegenüber verbundenen Unternehmen; Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht; sonstige Verbindlichkeiten, davon aus Steuern, davon im Rahmen der sozialen Sicherheit.
+II. Kapitalrücklage;
+
+III. Gewinnrücklagen:
+
+1. gesetzliche Rücklage;
+
+2. Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen;
+
+3. satzungsmäßige Rücklagen;
+
+4. andere Gewinnrücklagen;
+
+IV. Gewinnvortrag/Verlustvortrag;
+
+V. Jahresüberschuß/Jahresfehlbetrag.
+
+B. Rückstellungen:
+
+1. Rückstellungen für Pensionen und ähnliche Verpflichtungen;
+
+2. Steuerrückstellungen;
+
+3. sonstige Rückstellungen.
+
+C. Verbindlichkeiten:
+
+1. Anleihen,
+
+davon konvertibel;
+
+2. Verbindlichkeiten gegenüber Kreditinstituten;
+
+3. erhaltene Anzahlungen auf Bestellungen;
+
+4. Verbindlichkeiten aus Lieferungen und Leistungen;
+
+5. Verbindlichkeiten aus der Annahme gezogener Wechsel und der Ausstellung eigener Wechsel;
+
+6. Verbindlichkeiten gegenüber verbundenen Unternehmen;
+
+7. Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
+
+8. sonstige Verbindlichkeiten,
+
+davon aus Steuern,
+
+davon im Rahmen der sozialen Sicherheit.
 
 D. Rechnungsabgrenzungsposten.
 
@@ -2023,6 +2223,8 @@ E. Passive latente Steuern.
 
 3. im Jahresdurchschnitt zehn Arbeitnehmer.
 
+§ 267 Absatz 4 bis 6 gilt entsprechend.
+
 (2) Die in diesem Gesetz für kleine Kapitalgesellschaften (§ 267 Absatz 1) vorgesehenen besonderen Regelungen gelten für Kleinstkapitalgesellschaften entsprechend, soweit nichts anderes geregelt ist.
 
 (3) Keine Kleinstkapitalgesellschaften sind:
@@ -2033,7 +2235,9 @@ E. Passive latente Steuern.
 
 3. Unternehmen, deren einziger Zweck darin besteht, Beteiligungen an anderen Unternehmen zu erwerben sowie die Verwaltung und Verwertung dieser Beteiligungen wahrzunehmen, ohne dass sie unmittelbar oder mittelbar in die Verwaltung dieser Unternehmen eingreifen, wobei die Ausübung der ihnen als Aktionär oder Gesellschafter zustehenden Rechte außer Betracht bleibt.
 
-### § 268 — Vorschriften zu einzelnen Posten der Bilanz
+> (+++ § 267a Abs. 1: Zur Anwendung vgl. Art. 75 Abs. 2 HGBEG +++) (+++ § 267a Abs. 3: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
+
+### § 268 — Vorschriften zu einzelnen Posten der Bilanz Bilanzvermerke
 
 (1) Die Bilanz darf auch unter Berücksichtigung der vollständigen oder teilweisen Verwendung des Jahresergebnisses aufgestellt werden. Wird die Bilanz unter Berücksichtigung der teilweisen Verwendung des Jahresergebnisses aufgestellt, so tritt an die Stelle der Posten "Jahresüberschuß/Jahresfehlbetrag" und "Gewinnvortrag/Verlustvortrag" der Posten "Bilanzgewinn/Bilanzverlust"; ein vorhandener Gewinn- oder Verlustvortrag ist in den Posten "Bilanzgewinn/Bilanzverlust" einzubeziehen und in der Bilanz gesondert anzugeben. Die Angabe kann auch im Anhang gemacht werden.
 
@@ -2147,23 +2351,45 @@ Kleine Kapitalgesellschaften sind von der Anwendung der folgenden Vorschriften b
 
 4. sonstige betriebliche Erträge
 
-5. Materialaufwand:a)Aufwendungen für Roh-, Hilfs- und Betriebsstoffe und für bezogene Warenb)Aufwendungen für bezogene Leistungen Aufwendungen für Roh-, Hilfs- und Betriebsstoffe und für bezogene Waren Aufwendungen für bezogene Leistungen
+5. Materialaufwand:
 
-6. Personalaufwand:a)Löhne und Gehälterb)soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung,davon für Altersversorgung Löhne und Gehälter soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung, davon für Altersversorgung
+a) Aufwendungen für Roh-, Hilfs- und Betriebsstoffe und für bezogene Waren
 
-7. Abschreibungen:a)auf immaterielle Vermögensgegenstände des Anlagevermögens und Sachanlagenb)auf Vermögensgegenstände des Umlaufvermögens, soweit diese die in der Kapitalgesellschaft üblichen Abschreibungen überschreiten auf immaterielle Vermögensgegenstände des Anlagevermögens und Sachanlagen auf Vermögensgegenstände des Umlaufvermögens, soweit diese die in der Kapitalgesellschaft üblichen Abschreibungen überschreiten
+b) Aufwendungen für bezogene Leistungen
+
+6. Personalaufwand:
+
+a) Löhne und Gehälter
+
+b) soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung,
+
+davon für Altersversorgung
+
+7. Abschreibungen:
+
+a) auf immaterielle Vermögensgegenstände des Anlagevermögens und Sachanlagen
+
+b) auf Vermögensgegenstände des Umlaufvermögens, soweit diese die in der Kapitalgesellschaft üblichen Abschreibungen überschreiten
 
 8. sonstige betriebliche Aufwendungen
 
-9. Erträge aus Beteiligungen, davon aus verbundenen Unternehmen
+9. Erträge aus Beteiligungen,
 
-10. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens, davon aus verbundenen Unternehmen
+davon aus verbundenen Unternehmen
 
-11. sonstige Zinsen und ähnliche Erträge, davon aus verbundenen Unternehmen
+10. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens,
+
+davon aus verbundenen Unternehmen
+
+11. sonstige Zinsen und ähnliche Erträge,
+
+davon aus verbundenen Unternehmen
 
 12. Abschreibungen auf Finanzanlagen und auf Wertpapiere des Umlaufvermögens
 
-13. Zinsen und ähnliche Aufwendungen, davon an verbundene Unternehmen
+13. Zinsen und ähnliche Aufwendungen,
+
+davon an verbundene Unternehmen
 
 14. Steuern vom Einkommen und vom Ertrag
 
@@ -2189,15 +2415,23 @@ Kleine Kapitalgesellschaften sind von der Anwendung der folgenden Vorschriften b
 
 7. sonstige betriebliche Aufwendungen
 
-8. Erträge aus Beteiligungen, davon aus verbundenen Unternehmen
+8. Erträge aus Beteiligungen,
 
-9. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens, davon aus verbundenen Unternehmen
+davon aus verbundenen Unternehmen
 
-10. sonstige Zinsen und ähnliche Erträge, davon aus verbundenen Unternehmen
+9. Erträge aus anderen Wertpapieren und Ausleihungen des Finanzanlagevermögens,
+
+davon aus verbundenen Unternehmen
+
+10. sonstige Zinsen und ähnliche Erträge,
+
+davon aus verbundenen Unternehmen
 
 11. Abschreibungen auf Finanzanlagen und auf Wertpapiere des Umlaufvermögens
 
-12. Zinsen und ähnliche Aufwendungen, davon an verbundene Unternehmen
+12. Zinsen und ähnliche Aufwendungen,
+
+davon an verbundene Unternehmen
 
 13. Steuern vom Einkommen und vom Ertrag
 
@@ -2247,6 +2481,8 @@ Kleine und mittelgroße Kapitalgesellschaften (§ 267 Abs. 1, 2) dürfen die Pos
 
 (5) Erträge aus der Abzinsung sind in der Gewinn- und Verlustrechnung gesondert unter dem Posten „Sonstige Zinsen und ähnliche Erträge“ und Aufwendungen gesondert unter dem Posten „Zinsen und ähnliche Aufwendungen“ auszuweisen. Erträge aus der Währungsumrechnung sind in der Gewinn- und Verlustrechnung gesondert unter dem Posten „Sonstige betriebliche Erträge“ und Aufwendungen aus der Währungsumrechnung gesondert unter dem Posten „Sonstige betriebliche Aufwendungen“ auszuweisen.
 
+> (+++ § 277 Abs. 1: Zur Anwendung vgl. Art. 75 Abs. 2 HGBEG +++) (+++ § 277 Abs. 3 u. 4: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
+
 ### § 278 — (weggefallen)
 
 > (+++ § 278: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
@@ -2279,13 +2515,19 @@ Kleine und mittelgroße Kapitalgesellschaften (§ 267 Abs. 1, 2) dürfen die Pos
 
 3. Änderungen in den Abschreibungen in ihrer gesamten Höhe im Zusammenhang mit Zu- und Abgängen sowie Umbuchungen im Laufe des Geschäftsjahrs.
 
+Sind in die Herstellungskosten Zinsen für Fremdkapital einbezogen worden, ist für jeden Posten des Anlagevermögens anzugeben, welcher Betrag an Zinsen im Geschäftsjahr aktiviert worden ist.
+
 > (+++ § 284: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
 ### § 285 — Sonstige Pflichtangaben
 
 Ferner sind im Anhang anzugeben:
 
-1. zu den in der Bilanz ausgewiesenen Verbindlichkeitena)der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren,b)der Gesamtbetrag der Verbindlichkeiten, die durch Pfandrechte oder ähnliche Rechte gesichert sind, unter Angabe von Art und Form der Sicherheiten; der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren, der Gesamtbetrag der Verbindlichkeiten, die durch Pfandrechte oder ähnliche Rechte gesichert sind, unter Angabe von Art und Form der Sicherheiten;
+1. zu den in der Bilanz ausgewiesenen Verbindlichkeiten
+
+a) der Gesamtbetrag der Verbindlichkeiten mit einer Restlaufzeit von mehr als fünf Jahren,
+
+b) der Gesamtbetrag der Verbindlichkeiten, die durch Pfandrechte oder ähnliche Rechte gesichert sind, unter Angabe von Art und Form der Sicherheiten;
 
 2. die Aufgliederung der in Nummer 1 verlangten Angaben für jeden Posten der Verbindlichkeiten nach dem vorgeschriebenen Gliederungsschema;
 
@@ -2301,9 +2543,19 @@ Ferner sind im Anhang anzugeben:
 
 7. die durchschnittliche Zahl der während des Geschäftsjahrs beschäftigten Arbeitnehmer getrennt nach Gruppen;
 
-8. bei Anwendung des Umsatzkostenverfahrens (§ 275 Abs. 3)a)der Materialaufwand des Geschäftsjahrs, gegliedert nach § 275 Abs. 2 Nr. 5,b)der Personalaufwand des Geschäftsjahrs, gegliedert nach § 275 Abs. 2 Nr. 6; der Materialaufwand des Geschäftsjahrs, gegliedert nach § 275 Abs. 2 Nr. 5, der Personalaufwand des Geschäftsjahrs, gegliedert nach § 275 Abs. 2 Nr. 6;
+8. bei Anwendung des Umsatzkostenverfahrens (§ 275 Abs. 3)
 
-9. für die Mitglieder des Geschäftsführungsorgans, eines Aufsichtsrats, eines Beirats oder einer ähnlichen Einrichtung jeweils für jede Personengruppea)die für die Tätigkeit im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Bezugsrechte und sonstige aktienbasierte Vergütungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Jahresabschluss angegeben worden sind. Bezugsrechte und sonstige aktienbasierte Vergütungen sind mit ihrer Anzahl und dem beizulegenden Zeitwert zum Zeitpunkt ihrer Gewährung anzugeben; spätere Wertveränderungen, die auf einer Änderung der Ausübungsbedingungen beruhen, sind zu berücksichtigen;b)die Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen. Buchstabe a Satz 2 und 3 ist entsprechend anzuwenden. Ferner ist der Betrag der für diese Personengruppe gebildeten Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen und der Betrag der für diese Verpflichtungen nicht gebildeten Rückstellungen anzugeben;c)die gewährten Vorschüsse und Kredite unter Angabe der Zinssätze, der wesentlichen Bedingungen und der gegebenenfalls im Geschäftsjahr zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse; die für die Tätigkeit im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Bezugsrechte und sonstige aktienbasierte Vergütungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Jahresabschluss angegeben worden sind. Bezugsrechte und sonstige aktienbasierte Vergütungen sind mit ihrer Anzahl und dem beizulegenden Zeitwert zum Zeitpunkt ihrer Gewährung anzugeben; spätere Wertveränderungen, die auf einer Änderung der Ausübungsbedingungen beruhen, sind zu berücksichtigen; die Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen. Buchstabe a Satz 2 und 3 ist entsprechend anzuwenden. Ferner ist der Betrag der für diese Personengruppe gebildeten Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen und der Betrag der für diese Verpflichtungen nicht gebildeten Rückstellungen anzugeben; die gewährten Vorschüsse und Kredite unter Angabe der Zinssätze, der wesentlichen Bedingungen und der gegebenenfalls im Geschäftsjahr zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
+a) der Materialaufwand des Geschäftsjahrs, gegliedert nach § 275 Abs. 2 Nr. 5,
+
+b) der Personalaufwand des Geschäftsjahrs, gegliedert nach § 275 Abs. 2 Nr. 6;
+
+9. für die Mitglieder des Geschäftsführungsorgans, eines Aufsichtsrats, eines Beirats oder einer ähnlichen Einrichtung jeweils für jede Personengruppe
+
+a) die für die Tätigkeit im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Bezugsrechte und sonstige aktienbasierte Vergütungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Jahresabschluss angegeben worden sind. Bezugsrechte und sonstige aktienbasierte Vergütungen sind mit ihrer Anzahl und dem beizulegenden Zeitwert zum Zeitpunkt ihrer Gewährung anzugeben; spätere Wertveränderungen, die auf einer Änderung der Ausübungsbedingungen beruhen, sind zu berücksichtigen;
+
+b) die Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen. Buchstabe a Satz 2 und 3 ist entsprechend anzuwenden. Ferner ist der Betrag der für diese Personengruppe gebildeten Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen und der Betrag der für diese Verpflichtungen nicht gebildeten Rückstellungen anzugeben;
+
+c) die gewährten Vorschüsse und Kredite unter Angabe der Zinssätze, der wesentlichen Bedingungen und der gegebenenfalls im Geschäftsjahr zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
 
 10. alle Mitglieder des Geschäftsführungsorgans und eines Aufsichtsrats, auch wenn sie im Geschäftsjahr oder später ausgeschieden sind, mit dem Familiennamen und mindestens einem ausgeschriebenen Vornamen, einschließlich des ausgeübten Berufs und bei börsennotierten Gesellschaften auch der Mitgliedschaft in Aufsichtsräten und anderen Kontrollgremien im Sinne des § 125 Abs. 1 Satz 5 des Aktiengesetzes. Der Vorsitzende eines Aufsichtsrats, seine Stellvertreter und ein etwaiger Vorsitzender des Geschäftsführungsorgans sind als solche zu bezeichnen;
 
@@ -2327,19 +2579,53 @@ Ferner sind im Anhang anzugeben:
 
 16. dass die nach § 161 des Aktiengesetzes vorgeschriebene Erklärung abgegeben und wo sie öffentlich zugänglich gemacht worden ist;
 
-17. das von dem Abschlussprüfer für das Geschäftsjahr berechnete Gesamthonorar, aufgeschlüsselt in das Honorar für a)die Abschlussprüfungsleistungen,b)andere Bestätigungsleistungen,c)Steuerberatungsleistungen,d)sonstige Leistungen,soweit die Angaben nicht in einem das Unternehmen einbeziehenden Konzernabschluss enthalten sind; die Abschlussprüfungsleistungen, andere Bestätigungsleistungen, Steuerberatungsleistungen, sonstige Leistungen,
+17. das von dem Abschlussprüfer für das Geschäftsjahr berechnete Gesamthonorar, aufgeschlüsselt in das Honorar für
 
-18. für zu den Finanzanlagen (§ 266 Abs. 2 A. III.) gehörende Finanzinstrumente, die über ihrem beizulegenden Zeitwert ausgewiesen werden, da eine außerplanmäßige Abschreibung nach § 253 Absatz 3 Satz 6 unterblieben ist, a)der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowieb)die Gründe für das Unterlassen der Abschreibung einschließlich der Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist; der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowie die Gründe für das Unterlassen der Abschreibung einschließlich der Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist;
+a) die Abschlussprüfungsleistungen,
 
-19. für jede Kategorie nicht zum beizulegenden Zeitwert bilanzierter derivativer Finanzinstrumente a)deren Art und Umfang,b)deren beizulegender Zeitwert, soweit er sich nach § 255 Abs. 4 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode,c)deren Buchwert und der Bilanzposten, in welchem der Buchwert, soweit vorhanden, erfasst ist, sowied)die Gründe dafür, warum der beizulegende Zeitwert nicht bestimmt werden kann; deren Art und Umfang, deren beizulegender Zeitwert, soweit er sich nach § 255 Abs. 4 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode, deren Buchwert und der Bilanzposten, in welchem der Buchwert, soweit vorhanden, erfasst ist, sowie die Gründe dafür, warum der beizulegende Zeitwert nicht bestimmt werden kann;
+b) andere Bestätigungsleistungen,
 
-20. für mit dem beizulegenden Zeitwert bewertete Finanzinstrumente a)die grundlegenden Annahmen, die der Bestimmung des beizulegenden Zeitwertes mit Hilfe allgemein anerkannter Bewertungsmethoden zugrunde gelegt wurden, sowieb)Umfang und Art jeder Kategorie derivativer Finanzinstrumente einschließlich der wesentlichen Bedingungen, welche die Höhe, den Zeitpunkt und die Sicherheit künftiger Zahlungsströme beeinflussen können; die grundlegenden Annahmen, die der Bestimmung des beizulegenden Zeitwertes mit Hilfe allgemein anerkannter Bewertungsmethoden zugrunde gelegt wurden, sowie Umfang und Art jeder Kategorie derivativer Finanzinstrumente einschließlich der wesentlichen Bedingungen, welche die Höhe, den Zeitpunkt und die Sicherheit künftiger Zahlungsströme beeinflussen können;
+c) Steuerberatungsleistungen,
+
+d) sonstige Leistungen,
+
+soweit die Angaben nicht in einem das Unternehmen einbeziehenden Konzernabschluss enthalten sind;
+
+18. für zu den Finanzanlagen (§ 266 Abs. 2 A. III.) gehörende Finanzinstrumente, die über ihrem beizulegenden Zeitwert ausgewiesen werden, da eine außerplanmäßige Abschreibung nach § 253 Absatz 3 Satz 6 unterblieben ist,
+
+a) der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowie
+
+b) die Gründe für das Unterlassen der Abschreibung einschließlich der Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist;
+
+19. für jede Kategorie nicht zum beizulegenden Zeitwert bilanzierter derivativer Finanzinstrumente
+
+a) deren Art und Umfang,
+
+b) deren beizulegender Zeitwert, soweit er sich nach § 255 Abs. 4 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode,
+
+c) deren Buchwert und der Bilanzposten, in welchem der Buchwert, soweit vorhanden, erfasst ist, sowie
+
+d) die Gründe dafür, warum der beizulegende Zeitwert nicht bestimmt werden kann;
+
+20. für mit dem beizulegenden Zeitwert bewertete Finanzinstrumente
+
+a) die grundlegenden Annahmen, die der Bestimmung des beizulegenden Zeitwertes mit Hilfe allgemein anerkannter Bewertungsmethoden zugrunde gelegt wurden, sowie
+
+b) Umfang und Art jeder Kategorie derivativer Finanzinstrumente einschließlich der wesentlichen Bedingungen, welche die Höhe, den Zeitpunkt und die Sicherheit künftiger Zahlungsströme beeinflussen können;
 
 21. zumindest die nicht zu marktüblichen Bedingungen zustande gekommenen Geschäfte, soweit sie wesentlich sind, mit nahe stehenden Unternehmen und Personen, einschließlich Angaben zur Art der Beziehung, zum Wert der Geschäfte sowie weiterer Angaben, die für die Beurteilung der Finanzlage notwendig sind; ausgenommen sind Geschäfte mit und zwischen mittel- oder unmittelbar in 100-prozentigem Anteilsbesitz stehenden in einen Konzernabschluss einbezogenen Unternehmen; Angaben über Geschäfte können nach Geschäftsarten zusammengefasst werden, sofern die getrennte Angabe für die Beurteilung der Auswirkungen auf die Finanzlage nicht notwendig ist;
 
 22. im Fall der Aktivierung nach § 248 Abs. 2 der Gesamtbetrag der Forschungs- und Entwicklungskosten des Geschäftsjahrs sowie der davon auf die selbst geschaffenen immateriellen Vermögensgegenstände des Anlagevermögens entfallende Betrag;
 
-23. bei Anwendung des § 254, a)mit welchem Betrag jeweils Vermögensgegenstände, Schulden, schwebende Geschäfte und mit hoher Wahrscheinlichkeit erwartete Transaktionen zur Absicherung welcher Risiken in welche Arten von Bewertungseinheiten einbezogen sind sowie die Höhe der mit Bewertungseinheiten abgesicherten Risiken,b)für die jeweils abgesicherten Risiken, warum, in welchem Umfang und für welchen Zeitraum sich die gegenläufigen Wertänderungen oder Zahlungsströme künftig voraussichtlich ausgleichen einschließlich der Methode der Ermittlung,c)eine Erläuterung der mit hoher Wahrscheinlichkeit erwarteten Transaktionen, die in Bewertungseinheiten einbezogen wurden,soweit die Angaben nicht im Lagebericht gemacht werden; mit welchem Betrag jeweils Vermögensgegenstände, Schulden, schwebende Geschäfte und mit hoher Wahrscheinlichkeit erwartete Transaktionen zur Absicherung welcher Risiken in welche Arten von Bewertungseinheiten einbezogen sind sowie die Höhe der mit Bewertungseinheiten abgesicherten Risiken, für die jeweils abgesicherten Risiken, warum, in welchem Umfang und für welchen Zeitraum sich die gegenläufigen Wertänderungen oder Zahlungsströme künftig voraussichtlich ausgleichen einschließlich der Methode der Ermittlung, eine Erläuterung der mit hoher Wahrscheinlichkeit erwarteten Transaktionen, die in Bewertungseinheiten einbezogen wurden,
+23. bei Anwendung des § 254,
+
+a) mit welchem Betrag jeweils Vermögensgegenstände, Schulden, schwebende Geschäfte und mit hoher Wahrscheinlichkeit erwartete Transaktionen zur Absicherung welcher Risiken in welche Arten von Bewertungseinheiten einbezogen sind sowie die Höhe der mit Bewertungseinheiten abgesicherten Risiken,
+
+b) für die jeweils abgesicherten Risiken, warum, in welchem Umfang und für welchen Zeitraum sich die gegenläufigen Wertänderungen oder Zahlungsströme künftig voraussichtlich ausgleichen einschließlich der Methode der Ermittlung,
+
+c) eine Erläuterung der mit hoher Wahrscheinlichkeit erwarteten Transaktionen, die in Bewertungseinheiten einbezogen wurden,
+
+soweit die Angaben nicht im Lagebericht gemacht werden;
 
 24. zu den Rückstellungen für Pensionen und ähnliche Verpflichtungen das angewandte versicherungsmathematische Berechnungsverfahren sowie die grundlegenden Annahmen der Berechnung, wie Zinssatz, erwartete Lohn- und Gehaltssteigerungen und zugrunde gelegte Sterbetafeln;
 
@@ -2379,6 +2665,8 @@ Ferner sind im Anhang anzugeben:
 
 2. nach vernünftiger kaufmännischer Beurteilung geeignet sind, der Kapitalgesellschaft oder dem anderen Unternehmen einen erheblichen Nachteil zuzufügen.
 
+Die Angabe des Eigenkapitals und des Jahresergebnisses kann unterbleiben, wenn das Unternehmen, über das zu berichten ist, seinen Jahresabschluß nicht offenzulegen hat und die berichtende Kapitalgesellschaft keinen beherrschenden Einfluss auf das betreffende Unternehmen ausüben kann. Satz 1 Nr. 2 ist nicht anzuwenden, wenn die Kapitalgesellschaft oder eines ihrer Tochterunternehmen (§ 290 Abs. 1 und 2) am Abschlussstichtag kapitalmarktorientiert im Sinn des § 264d ist. Im Übrigen ist die Anwendung der Ausnahmeregelung nach Satz 1 Nr. 2 im Anhang anzugeben.
+
 (4) Bei Gesellschaften, die keine börsennotierten Aktiengesellschaften sind, können die in § 285 Nr. 9 Buchstabe a und b verlangten Angaben über die Gesamtbezüge der dort bezeichneten Personen unterbleiben, wenn sich anhand dieser Angaben die Bezüge eines Mitglieds dieser Organe feststellen lassen.
 
 (5) (weggefallen)
@@ -2409,13 +2697,19 @@ Ferner sind im Anhang anzugeben:
 
 (2) Im Lagebericht ist auch einzugehen auf:
 
-1. a)die Risikomanagementziele und -methoden der Gesellschaft einschließlich ihrer Methoden zur Absicherung aller wichtigen Arten von Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften erfasst werden, sowieb)die Preisänderungs-, Ausfall- und Liquiditätsrisiken sowie die Risiken aus Zahlungsstromschwankungen, denen die Gesellschaft ausgesetzt ist, die Risikomanagementziele und -methoden der Gesellschaft einschließlich ihrer Methoden zur Absicherung aller wichtigen Arten von Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften erfasst werden, sowie die Preisänderungs-, Ausfall- und Liquiditätsrisiken sowie die Risiken aus Zahlungsstromschwankungen, denen die Gesellschaft ausgesetzt ist, jeweils in Bezug auf die Verwendung von Finanzinstrumenten durch die Gesellschaft und sofern dies für die Beurteilung der Lage oder der voraussichtlichen Entwicklung von Belang ist;
+1. a) die Risikomanagementziele und -methoden der Gesellschaft einschließlich ihrer Methoden zur Absicherung aller wichtigen Arten von Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften erfasst werden, sowie
+
+b) die Preisänderungs-, Ausfall- und Liquiditätsrisiken sowie die Risiken aus Zahlungsstromschwankungen, denen die Gesellschaft ausgesetzt ist,
+
+jeweils in Bezug auf die Verwendung von Finanzinstrumenten durch die Gesellschaft und sofern dies für die Beurteilung der Lage oder der voraussichtlichen Entwicklung von Belang ist;
 
 2. den Bereich Forschung und Entwicklung sowie
 
 3. bestehende Zweigniederlassungen der Gesellschaft.
 
 4. (weggefallen)
+
+Sind im Anhang Angaben nach § 160 Absatz 1 Nummer 2 des Aktiengesetzes zu machen, ist im Lagebericht darauf zu verweisen.
 
 (3) Bei einer großen Kapitalgesellschaft (§ 267 Abs. 3) gilt Absatz 1 Satz 3 entsprechend für nichtfinanzielle Leistungsindikatoren, wie Informationen über Umwelt- und Arbeitnehmerbelange, soweit sie für das Verständnis des Geschäftsverlaufs oder der Lage von Bedeutung sind.
 
@@ -2445,6 +2739,8 @@ Aktiengesellschaften und Kommanditgesellschaften auf Aktien, die einen organisie
 
 9. Entschädigungsvereinbarungen der Gesellschaft, die für den Fall eines Übernahmeangebots mit den Mitgliedern des Vorstands oder mit Arbeitnehmern getroffen sind.
 
+Die Angaben nach Satz 1 Nummer 1, 3 und 9 können unterbleiben, soweit sie im Anhang zu machen sind. Sind Angaben nach Satz 1 im Anhang zu machen, ist im Lagebericht darauf zu verweisen. Die Angaben nach Satz 1 Nummer 8 können unterbleiben, soweit sie geeignet sind, der Gesellschaft einen erheblichen Nachteil zuzufügen; die Angabepflicht nach anderen gesetzlichen Vorschriften bleibt unberührt.
+
 ### § 289b — Pflicht zur nichtfinanziellen Erklärung; Befreiungen
 
 (1) Eine Kapitalgesellschaft hat ihren Lagebericht um eine nichtfinanzielle Erklärung zu erweitern, wenn sie die folgenden Merkmale erfüllt:
@@ -2455,17 +2751,27 @@ Aktiengesellschaften und Kommanditgesellschaften auf Aktien, die einen organisie
 
 3. die Kapitalgesellschaft hat im Jahresdurchschnitt mehr als 500 Arbeitnehmer beschäftigt.
 
+§ 267 Absatz 4 bis 5 ist entsprechend anzuwenden. Wenn die nichtfinanzielle Erklärung einen besonderen Abschnitt des Lageberichts bildet, darf die Kapitalgesellschaft auf die an anderer Stelle im Lagebericht enthaltenen nichtfinanziellen Angaben verweisen.
+
 (2) Eine Kapitalgesellschaft im Sinne des Absatzes 1 ist unbeschadet anderer Befreiungsvorschriften von der Pflicht zur Erweiterung des Lageberichts um eine nichtfinanzielle Erklärung befreit, wenn
 
 1. die Kapitalgesellschaft in den Konzernlagebericht eines Mutterunternehmens einbezogen ist und
 
 2. der Konzernlagebericht nach Nummer 1 nach Maßgabe des nationalen Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU aufgestellt wird und eine nichtfinanzielle Konzernerklärung enthält.
 
+Satz 1 gilt entsprechend, wenn das Mutterunternehmen im Sinne von Satz 1 einen gesonderten nichtfinanziellen Konzernbericht nach § 315b Absatz 3 oder nach Maßgabe des nationalen Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU erstellt und öffentlich zugänglich macht. Ist eine Kapitalgesellschaft nach Satz 1 oder 2 von der Pflicht zur Erstellung einer nichtfinanziellen Erklärung befreit, hat sie dies in ihrem Lagebericht mit einer Erläuterung anzugeben, welches Mutterunternehmen den Konzernlagebericht oder den gesonderten nichtfinanziellen Konzernbericht öffentlich zugänglich macht und wo der Bericht in deutscher oder englischer Sprache offengelegt oder veröffentlicht ist.
+
 (3) Eine Kapitalgesellschaft im Sinne des Absatzes 1 ist auch dann von der Pflicht zur Erweiterung des Lageberichts um eine nichtfinanzielle Erklärung befreit, wenn die Kapitalgesellschaft für dasselbe Geschäftsjahr einen gesonderten nichtfinanziellen Bericht außerhalb des Lageberichts erstellt und folgende Voraussetzungen erfüllt sind:
 
 1. der gesonderte nichtfinanzielle Bericht erfüllt zumindest die inhaltlichen Vorgaben nach § 289c und
 
-2. die Kapitalgesellschaft macht den gesonderten nichtfinanziellen Bericht öffentlich zugänglich durch a)Offenlegung zusammen mit dem Lagebericht nach § 325 oderb)Veröffentlichung auf der Internetseite der Kapitalgesellschaft spätestens vier Monate nach dem Abschlussstichtag und mindestens für zehn Jahre, sofern der Lagebericht auf diese Veröffentlichung unter Angabe der Internetseite Bezug nimmt. Offenlegung zusammen mit dem Lagebericht nach § 325 oder Veröffentlichung auf der Internetseite der Kapitalgesellschaft spätestens vier Monate nach dem Abschlussstichtag und mindestens für zehn Jahre, sofern der Lagebericht auf diese Veröffentlichung unter Angabe der Internetseite Bezug nimmt.
+2. die Kapitalgesellschaft macht den gesonderten nichtfinanziellen Bericht öffentlich zugänglich durch
+
+a) Offenlegung zusammen mit dem Lagebericht nach § 325 oder
+
+b) Veröffentlichung auf der Internetseite der Kapitalgesellschaft spätestens vier Monate nach dem Abschlussstichtag und mindestens für zehn Jahre, sofern der Lagebericht auf diese Veröffentlichung unter Angabe der Internetseite Bezug nimmt.
+
+Absatz 1 Satz 3 und die §§ 289d und 289e sind auf den gesonderten nichtfinanziellen Bericht entsprechend anzuwenden.
 
 (4) Ist die nichtfinanzielle Erklärung oder der gesonderte nichtfinanzielle Bericht inhaltlich überprüft worden, ist auch die Beurteilung des Prüfungsergebnisses in gleicher Weise wie die nichtfinanzielle Erklärung oder der gesonderte nichtfinanzielle Bericht öffentlich zugänglich zu machen.
 
@@ -2581,7 +2887,15 @@ Die Kapitalgesellschaft kann für die Erstellung der nichtfinanziellen Erklärun
 
 3. der befreiende Konzernlagebericht nach dem auf das Mutterunternehmen anwendbaren Recht im Einklang mit der Richtlinie 2013/34/EU aufgestellt und im Einklang mit der Richtlinie 2006/43/EG geprüft worden ist,
 
-4. der Anhang des Jahresabschlusses des zu befreienden Unternehmens folgende Angaben enthält:a)Name und Sitz des Mutterunternehmens, das den befreienden Konzernabschluß und Konzernlagebericht aufstellt,b)einen Hinweis auf die Befreiung von der Verpflichtung, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, undc)eine Erläuterung der im befreienden Konzernabschluß vom deutschen Recht abweichend angewandten Bilanzierungs-, Bewertungs- und Konsolidierungsmethoden. Name und Sitz des Mutterunternehmens, das den befreienden Konzernabschluß und Konzernlagebericht aufstellt, einen Hinweis auf die Befreiung von der Verpflichtung, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, und eine Erläuterung der im befreienden Konzernabschluß vom deutschen Recht abweichend angewandten Bilanzierungs-, Bewertungs- und Konsolidierungsmethoden.
+4. der Anhang des Jahresabschlusses des zu befreienden Unternehmens folgende Angaben enthält:
+
+a) Name und Sitz des Mutterunternehmens, das den befreienden Konzernabschluß und Konzernlagebericht aufstellt,
+
+b) einen Hinweis auf die Befreiung von der Verpflichtung, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, und
+
+c) eine Erläuterung der im befreienden Konzernabschluß vom deutschen Recht abweichend angewandten Bilanzierungs-, Bewertungs- und Konsolidierungsmethoden.
+
+Satz 1 gilt für Kreditinstitute und Versicherungsunternehmen entsprechend; unbeschadet der übrigen Voraussetzungen in Satz 1 hat die Aufstellung des befreienden Konzernabschlusses und des befreienden Konzernlageberichts bei Kreditinstituten im Einklang mit der Richtlinie 86/635/EWG des Rates vom 8. Dezember 1986 über den Jahresabschluß und den konsolidierten Abschluß von Banken und anderen Finanzinstituten (ABl. L 372 vom 31.12.1986, S. 1; L 316 vom 23.11.1988, S. 51), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, und bei Versicherungsunternehmen im Einklang mit der Richtlinie 91/674/EWG des Rates vom 19. Dezember 1991 über den Jahresabschluß und den konsolidierten Abschluß von Versicherungsunternehmen (ABl. L 374 vom 31.12.1991, S. 7), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, zu erfolgen.
 
 (3) Die Befreiung nach Absatz 1 kann trotz Vorliegens der Voraussetzungen nach Absatz 2 von einem Mutterunternehmen nicht in Anspruch genommen werden, wenn
 
@@ -2595,7 +2909,15 @@ Die Kapitalgesellschaft kann für die Erstellung der nichtfinanziellen Erklärun
 
 (1) Ein Mutterunternehmen, das zugleich Tochterunternehmen eines Mutterunternehmens mit Sitz in einem Staat ist, der nicht Mitglied der Europäischen Union und auch nicht Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, braucht einen Konzernabschluss und einen Konzernlagebericht nicht aufzustellen, wenn dieses andere Mutterunternehmen einen dem § 291 Absatz 2 Nummer 1 entsprechenden Konzernabschluss (befreiender Konzernabschluss) und Konzernlagebericht (befreiender Konzernlagebericht) aufstellt sowie außerdem alle folgenden Voraussetzungen erfüllt sind:
 
-1. der befreiende Konzernabschluss wird wie folgt aufgestellt: a)nach Maßgabe des Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU,b)im Einklang mit den in § 315e Absatz 1 bezeichneten internationalen Rechnungslegungsstandards,c)derart, dass er einem nach den in Buchstabe a bezeichneten Vorgaben erstellten Konzernabschluss gleichwertig ist, oderd)derart, dass er internationalen Rechnungslegungsstandards entspricht, die gemäß der Verordnung (EG) Nr. 1569/2007 der Kommission vom 21. Dezember 2007 über die Einrichtung eines Mechanismus zur Festlegung der Gleichwertigkeit der von Drittstaatemittenten angewandten Rechnungslegungsgrundsätze gemäß den Richtlinien 2003/71/EG und 2004/109/EG des Europäischen Parlaments und des Rates (ABl. L 340 vom 22.12.2007, S. 66), die durch die Delegierte Verordnung (EU) Nr. 310/2012 (ABl. L 103 vom 13.4.2012, S. 11) geändert worden ist, in ihrer jeweils geltenden Fassung festgelegt wurden; nach Maßgabe des Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU, im Einklang mit den in § 315e Absatz 1 bezeichneten internationalen Rechnungslegungsstandards, derart, dass er einem nach den in Buchstabe a bezeichneten Vorgaben erstellten Konzernabschluss gleichwertig ist, oder derart, dass er internationalen Rechnungslegungsstandards entspricht, die gemäß der Verordnung (EG) Nr. 1569/2007 der Kommission vom 21. Dezember 2007 über die Einrichtung eines Mechanismus zur Festlegung der Gleichwertigkeit der von Drittstaatemittenten angewandten Rechnungslegungsgrundsätze gemäß den Richtlinien 2003/71/EG und 2004/109/EG des Europäischen Parlaments und des Rates (ABl. L 340 vom 22.12.2007, S. 66), die durch die Delegierte Verordnung (EU) Nr. 310/2012 (ABl. L 103 vom 13.4.2012, S. 11) geändert worden ist, in ihrer jeweils geltenden Fassung festgelegt wurden;
+1. der befreiende Konzernabschluss wird wie folgt aufgestellt:
+
+a) nach Maßgabe des Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU,
+
+b) im Einklang mit den in § 315e Absatz 1 bezeichneten internationalen Rechnungslegungsstandards,
+
+c) derart, dass er einem nach den in Buchstabe a bezeichneten Vorgaben erstellten Konzernabschluss gleichwertig ist, oder
+
+d) derart, dass er internationalen Rechnungslegungsstandards entspricht, die gemäß der Verordnung (EG) Nr. 1569/2007 der Kommission vom 21. Dezember 2007 über die Einrichtung eines Mechanismus zur Festlegung der Gleichwertigkeit der von Drittstaatemittenten angewandten Rechnungslegungsgrundsätze gemäß den Richtlinien 2003/71/EG und 2004/109/EG des Europäischen Parlaments und des Rates (ABl. L 340 vom 22.12.2007, S. 66), die durch die Delegierte Verordnung (EU) Nr. 310/2012 (ABl. L 103 vom 13.4.2012, S. 11) geändert worden ist, in ihrer jeweils geltenden Fassung festgelegt wurden;
 
 2. der befreiende Konzernlagebericht wird nach Maßgabe der in Nummer 1 Buchstabe a genannten Vorgaben aufgestellt oder ist einem nach diesen Vorgaben aufgestellten Konzernlagebericht gleichwertig;
 
@@ -2611,6 +2933,8 @@ Die Kapitalgesellschaft kann für die Erstellung der nichtfinanziellen Erklärun
 
 2. mit einer Mindeststückelung zu je 50 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind und diese Schuldtitel vor dem 31. Dezember 2010 begeben worden sind.
 
+Im Falle des Satzes 2 ist mit dem Bestätigungsvermerk nach Absatz 1 Nummer 4 auch eine Bescheinigung der Wirtschaftsprüferkammer gemäß § 134 Absatz 2a der Wirtschaftsprüferordnung über die Eintragung des Abschlussprüfers oder eine Bestätigung der Wirtschaftsprüferkammer gemäß § 134 Absatz 4 Satz 8 der Wirtschaftsprüferordnung über die Befreiung von der Eintragungsverpflichtung offenzulegen.
+
 > (+++ § 292: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
 ### § 292a — (weggefallen)
@@ -2619,9 +2943,25 @@ Die Kapitalgesellschaft kann für die Erstellung der nichtfinanziellen Erklärun
 
 (1) Ein Mutterunternehmen ist von der Pflicht, einen Konzernabschluß und einen Konzernlagebericht aufzustellen, befreit, wenn
 
-1. am Abschlußstichtag seines Jahresabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:a)Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 30 000 000 Euro.b)Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 60 000 000 Euro.c)Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt;oder Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 30 000 000 Euro. Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 60 000 000 Euro. Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt; oder
+1. am Abschlußstichtag seines Jahresabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:
 
-2. am Abschlußstichtag eines von ihm aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:a)Die Bilanzsumme übersteigt nicht 25 000 000 Euro.b)Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 50 000 000 Euro.c)Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt. Die Bilanzsumme übersteigt nicht 25 000 000 Euro. Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 50 000 000 Euro. Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt.
+a) Die Bilanzsummen in den Bilanzen des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen insgesamt nicht 30 000 000 Euro.
+
+b) Die Umsatzerlöse des Mutterunternehmens und der Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, übersteigen in den zwölf Monaten vor dem Abschlußstichtag insgesamt nicht 60 000 000 Euro.
+
+c) Das Mutterunternehmen und die Tochterunternehmen, die in den Konzernabschluß einzubeziehen wären, haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt;
+
+oder
+
+2. am Abschlußstichtag eines von ihm aufzustellenden Konzernabschlusses und am vorhergehenden Abschlußstichtag mindestens zwei der drei nachstehenden Merkmale zutreffen:
+
+a) Die Bilanzsumme übersteigt nicht 25 000 000 Euro.
+
+b) Die Umsatzerlöse in den zwölf Monaten vor dem Abschlußstichtag übersteigen nicht 50 000 000 Euro.
+
+c) Das Mutterunternehmen und die in den Konzernabschluß einbezogenen Tochterunternehmen haben in den zwölf Monaten vor dem Abschlußstichtag im Jahresdurchschnitt nicht mehr als 250 Arbeitnehmer beschäftigt.
+
+Auf die Ermittlung der durchschnittlichen Zahl der Arbeitnehmer ist § 267 Abs. 5 anzuwenden.
 
 (2) Auf die Ermittlung der Bilanzsumme ist § 267 Absatz 4a entsprechend anzuwenden.
 
@@ -2663,8 +3003,7 @@ Die Kapitalgesellschaft kann für die Erstellung der nichtfinanziellen Erklärun
 
 > (+++ § 296: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
-## Dritter Titel: Inhalt und Form des
-Konzernabschlusses
+## Dritter Titel: Inhalt und Form des Konzernabschlusses
 
 ### § 297 — Inhalt
 
@@ -2678,7 +3017,7 @@ Konzernabschlusses
 
 > (+++ § 297: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
-### § 298 — Anzuwendende Vorschriften
+### § 298 — Anzuwendende Vorschriften Erleichterungen
 
 (1) Auf den Konzernabschluß sind, soweit seine Eigenart keine Abweichung bedingt oder in den folgenden Vorschriften nichts anderes bestimmt ist, die §§ 244 bis 256a, 264c, 265, 266, 268 Absatz 1 bis 7, die §§ 270, 271, 272 Absatz 1 bis 4, die §§ 274, 275 und 277 über den Jahresabschluß und die für die Rechtsform und den Geschäftszweig der in den Konzernabschluß einbezogenen Unternehmen mit Sitz im Geltungsbereich dieses Gesetzes geltenden Vorschriften, soweit sie für große Kapitalgesellschaften gelten, entsprechend anzuwenden.
 
@@ -2696,7 +3035,7 @@ Konzernabschlusses
 
 ## Vierter Titel: Vollkonsolidierung
 
-### § 300 — Konsolidierungsgrundsätze
+### § 300 — Konsolidierungsgrundsätze Vollständigkeitsgebot
 
 (1) In dem Konzernabschluß ist der Jahresabschluß des Mutterunternehmens mit den Jahresabschlüssen der Tochterunternehmen zusammenzufassen. An die Stelle der dem Mutterunternehmen gehörenden Anteile an den einbezogenen Tochterunternehmen treten die Vermögensgegenstände, Schulden, Rechnungsabgrenzungsposten und Sonderposten der Tochterunternehmen, soweit sie nach dem Recht des Mutterunternehmens bilanzierungsfähig sind und die Eigenart des Konzernabschlusses keine Abweichungen bedingt oder in den folgenden Vorschriften nichts anderes bestimmt ist.
 
@@ -2858,7 +3197,13 @@ Die Aktiv- und Passivposten einer auf fremde Währung lautenden Bilanz sind, mit
 
 5. (weggefallen)
 
-6. für die Mitglieder des Geschäftsführungsorgans, eines Aufsichtsrats, eines Beirats oder einer ähnlichen Einrichtung des Mutterunternehmens, jeweils für jede Personengruppe:a)die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Bezugsrechte und sonstige aktienbasierte Vergütungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Konzernabschluss angegeben worden sind. Bezugsrechte und sonstige aktienbasierte Vergütungen sind mit ihrer Anzahl und dem beizulegenden Zeitwert zum Zeitpunkt ihrer Gewährung anzugeben; spätere Wertveränderungen, die auf einer Änderung der Ausübungsbedingungen beruhen, sind zu berücksichtigen;b)die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen gewährten Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; Buchstabe a Satz 2 und 3 ist entsprechend anzuwenden. Ferner ist der Betrag der für diese Personengruppe gebildeten Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen und der Betrag der für diese Verpflichtungen nicht gebildeten Rückstellungen anzugeben;c)die vom Mutterunternehmen und den Tochterunternehmen gewährten Vorschüsse und Kredite unter Angabe der gegebenenfalls im Geschäftsjahr zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse; die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Bezugsrechte und sonstige aktienbasierte Vergütungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Konzernabschluss angegeben worden sind. Bezugsrechte und sonstige aktienbasierte Vergütungen sind mit ihrer Anzahl und dem beizulegenden Zeitwert zum Zeitpunkt ihrer Gewährung anzugeben; spätere Wertveränderungen, die auf einer Änderung der Ausübungsbedingungen beruhen, sind zu berücksichtigen; die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen gewährten Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; Buchstabe a Satz 2 und 3 ist entsprechend anzuwenden. Ferner ist der Betrag der für diese Personengruppe gebildeten Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen und der Betrag der für diese Verpflichtungen nicht gebildeten Rückstellungen anzugeben; die vom Mutterunternehmen und den Tochterunternehmen gewährten Vorschüsse und Kredite unter Angabe der gegebenenfalls im Geschäftsjahr zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
+6. für die Mitglieder des Geschäftsführungsorgans, eines Aufsichtsrats, eines Beirats oder einer ähnlichen Einrichtung des Mutterunternehmens, jeweils für jede Personengruppe:
+
+a) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen im Geschäftsjahr gewährten Gesamtbezüge (Gehälter, Gewinnbeteiligungen, Bezugsrechte und sonstige aktienbasierte Vergütungen, Aufwandsentschädigungen, Versicherungsentgelte, Provisionen und Nebenleistungen jeder Art). In die Gesamtbezüge sind auch Bezüge einzurechnen, die nicht ausgezahlt, sondern in Ansprüche anderer Art umgewandelt oder zur Erhöhung anderer Ansprüche verwendet werden. Außer den Bezügen für das Geschäftsjahr sind die weiteren Bezüge anzugeben, die im Geschäftsjahr gewährt, bisher aber in keinem Konzernabschluss angegeben worden sind. Bezugsrechte und sonstige aktienbasierte Vergütungen sind mit ihrer Anzahl und dem beizulegenden Zeitwert zum Zeitpunkt ihrer Gewährung anzugeben; spätere Wertveränderungen, die auf einer Änderung der Ausübungsbedingungen beruhen, sind zu berücksichtigen;
+
+b) die für die Wahrnehmung ihrer Aufgaben im Mutterunternehmen und den Tochterunternehmen gewährten Gesamtbezüge (Abfindungen, Ruhegehälter, Hinterbliebenenbezüge und Leistungen verwandter Art) der früheren Mitglieder der bezeichneten Organe und ihrer Hinterbliebenen; Buchstabe a Satz 2 und 3 ist entsprechend anzuwenden. Ferner ist der Betrag der für diese Personengruppe gebildeten Rückstellungen für laufende Pensionen und Anwartschaften auf Pensionen und der Betrag der für diese Verpflichtungen nicht gebildeten Rückstellungen anzugeben;
+
+c) die vom Mutterunternehmen und den Tochterunternehmen gewährten Vorschüsse und Kredite unter Angabe der gegebenenfalls im Geschäftsjahr zurückgezahlten oder erlassenen Beträge sowie die zugunsten dieser Personen eingegangenen Haftungsverhältnisse;
 
 7. der Bestand an Anteilen an dem Mutterunternehmen, die das Mutterunternehmen oder ein Tochterunternehmen oder ein anderer für Rechnung eines in den Konzernabschluß einbezogenen Unternehmens erworben oder als Pfand genommen hat; dabei sind die Zahl und der Nennbetrag oder rechnerische Wert dieser Anteile sowie deren Anteil am Kapital anzugeben;
 
@@ -2868,19 +3213,51 @@ Die Aktiv- und Passivposten einer auf fremde Währung lautenden Bilanz sind, mit
 
 8. für jedes in den Konzernabschluss einbezogene börsennotierte Unternehmen, dass die nach § 161 des Aktiengesetzes vorgeschriebene Erklärung abgegeben und wo sie öffentlich zugänglich gemacht worden ist;
 
-9. das von dem Abschlussprüfer des Konzernabschlusses für das Geschäftsjahr berechnete Gesamthonorar, aufgeschlüsselt in das Honorar für a)die Abschlussprüfungsleistungen,b)andere Bestätigungsleistungen,c)Steuerberatungsleistungen,d)sonstige Leistungen; die Abschlussprüfungsleistungen, andere Bestätigungsleistungen, Steuerberatungsleistungen, sonstige Leistungen;
+9. das von dem Abschlussprüfer des Konzernabschlusses für das Geschäftsjahr berechnete Gesamthonorar, aufgeschlüsselt in das Honorar für
 
-10. für zu den Finanzanlagen (§ 266 Abs. 2 A. III.) gehörende Finanzinstrumente, die in der Konzernbilanz über ihrem beizulegenden Zeitwert ausgewiesen werden, da eine außerplanmäßige Abschreibung gemäß § 253 Absatz 3 Satz 6 unterblieben ist, a)der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowieb)die Gründe für das Unterlassen der Abschreibung einschließlich der Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist; der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowie die Gründe für das Unterlassen der Abschreibung einschließlich der Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist;
+a) die Abschlussprüfungsleistungen,
 
-11. für jede Kategorie nicht zum beizulegenden Zeitwert bilanzierter derivativer Finanzinstrumente a)deren Art und Umfang,b)deren beizulegender Zeitwert, soweit er sich nach § 255 Abs. 4 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode,c)deren Buchwert und der Bilanzposten, in welchem der Buchwert, soweit vorhanden, erfasst ist, sowied)die Gründe dafür, warum der beizulegende Zeitwert nicht bestimmt werden kann; deren Art und Umfang, deren beizulegender Zeitwert, soweit er sich nach § 255 Abs. 4 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode, deren Buchwert und der Bilanzposten, in welchem der Buchwert, soweit vorhanden, erfasst ist, sowie die Gründe dafür, warum der beizulegende Zeitwert nicht bestimmt werden kann;
+b) andere Bestätigungsleistungen,
 
-12. für mit dem beizulegenden Zeitwert bewertete Finanzinstrumente a)die grundlegenden Annahmen, die der Bestimmung des beizulegenden Zeitwertes mit Hilfe allgemein anerkannter Bewertungsmethoden zugrunde gelegt wurden, sowieb)Umfang und Art jeder Kategorie derivativer Finanzinstrumente einschließlich der wesentlichen Bedingungen, welche die Höhe, den Zeitpunkt und die Sicherheit künftiger Zahlungsströme beeinflussen können; die grundlegenden Annahmen, die der Bestimmung des beizulegenden Zeitwertes mit Hilfe allgemein anerkannter Bewertungsmethoden zugrunde gelegt wurden, sowie Umfang und Art jeder Kategorie derivativer Finanzinstrumente einschließlich der wesentlichen Bedingungen, welche die Höhe, den Zeitpunkt und die Sicherheit künftiger Zahlungsströme beeinflussen können;
+c) Steuerberatungsleistungen,
+
+d) sonstige Leistungen;
+
+10. für zu den Finanzanlagen (§ 266 Abs. 2 A. III.) gehörende Finanzinstrumente, die in der Konzernbilanz über ihrem beizulegenden Zeitwert ausgewiesen werden, da eine außerplanmäßige Abschreibung gemäß § 253 Absatz 3 Satz 6 unterblieben ist,
+
+a) der Buchwert und der beizulegende Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowie
+
+b) die Gründe für das Unterlassen der Abschreibung einschließlich der Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist;
+
+11. für jede Kategorie nicht zum beizulegenden Zeitwert bilanzierter derivativer Finanzinstrumente
+
+a) deren Art und Umfang,
+
+b) deren beizulegender Zeitwert, soweit er sich nach § 255 Abs. 4 verlässlich ermitteln lässt, unter Angabe der angewandten Bewertungsmethode,
+
+c) deren Buchwert und der Bilanzposten, in welchem der Buchwert, soweit vorhanden, erfasst ist, sowie
+
+d) die Gründe dafür, warum der beizulegende Zeitwert nicht bestimmt werden kann;
+
+12. für mit dem beizulegenden Zeitwert bewertete Finanzinstrumente
+
+a) die grundlegenden Annahmen, die der Bestimmung des beizulegenden Zeitwertes mit Hilfe allgemein anerkannter Bewertungsmethoden zugrunde gelegt wurden, sowie
+
+b) Umfang und Art jeder Kategorie derivativer Finanzinstrumente einschließlich der wesentlichen Bedingungen, welche die Höhe, den Zeitpunkt und die Sicherheit künftiger Zahlungsströme beeinflussen können;
 
 13. zumindest die nicht zu marktüblichen Bedingungen zustande gekommenen Geschäfte des Mutterunternehmens und seiner Tochterunternehmen, soweit sie wesentlich sind, mit nahe stehenden Unternehmen und Personen, einschließlich Angaben zur Art der Beziehung, zum Wert der Geschäfte sowie weiterer Angaben, die für die Beurteilung der Finanzlage des Konzerns notwendig sind; ausgenommen sind Geschäfte zwischen in einen Konzernabschluss einbezogenen nahestehenden Unternehmen, wenn diese Geschäfte bei der Konsolidierung weggelassen werden; Angaben über Geschäfte können nach Geschäftsarten zusammengefasst werden, sofern die getrennte Angabe für die Beurteilung der Auswirkungen auf die Finanzlage des Konzerns nicht notwendig ist;
 
 14. im Fall der Aktivierung nach § 248 Abs. 2 der Gesamtbetrag der Forschungs- und Entwicklungskosten des Geschäftsjahres der in den Konzernabschluss einbezogenen Unternehmen sowie der davon auf die selbst geschaffenen immateriellen Vermögensgegenstände des Anlagevermögens entfallende Betrag;
 
-15. bei Anwendung des § 254 im Konzernabschluss, a)mit welchem Betrag jeweils Vermögensgegenstände, Schulden, schwebende Geschäfte und mit hoher Wahrscheinlichkeit erwartete Transaktionen zur Absicherung welcher Risiken in welche Arten von Bewertungseinheiten einbezogen sind sowie die Höhe der mit Bewertungseinheiten abgesicherten Risiken;b)für die jeweils abgesicherten Risiken, warum, in welchem Umfang und für welchen Zeitraum sich die gegenläufigen Wertänderungen oder Zahlungsströme künftig voraussichtlich ausgleichen einschließlich der Methode der Ermittlung;c)eine Erläuterung der mit hoher Wahrscheinlichkeit erwarteten Transaktionen, die in Bewertungseinheiten einbezogen wurden,soweit die Angaben nicht im Konzernlagebericht gemacht werden; mit welchem Betrag jeweils Vermögensgegenstände, Schulden, schwebende Geschäfte und mit hoher Wahrscheinlichkeit erwartete Transaktionen zur Absicherung welcher Risiken in welche Arten von Bewertungseinheiten einbezogen sind sowie die Höhe der mit Bewertungseinheiten abgesicherten Risiken; für die jeweils abgesicherten Risiken, warum, in welchem Umfang und für welchen Zeitraum sich die gegenläufigen Wertänderungen oder Zahlungsströme künftig voraussichtlich ausgleichen einschließlich der Methode der Ermittlung; eine Erläuterung der mit hoher Wahrscheinlichkeit erwarteten Transaktionen, die in Bewertungseinheiten einbezogen wurden,
+15. bei Anwendung des § 254 im Konzernabschluss,
+
+a) mit welchem Betrag jeweils Vermögensgegenstände, Schulden, schwebende Geschäfte und mit hoher Wahrscheinlichkeit erwartete Transaktionen zur Absicherung welcher Risiken in welche Arten von Bewertungseinheiten einbezogen sind sowie die Höhe der mit Bewertungseinheiten abgesicherten Risiken;
+
+b) für die jeweils abgesicherten Risiken, warum, in welchem Umfang und für welchen Zeitraum sich die gegenläufigen Wertänderungen oder Zahlungsströme künftig voraussichtlich ausgleichen einschließlich der Methode der Ermittlung;
+
+c) eine Erläuterung der mit hoher Wahrscheinlichkeit erwarteten Transaktionen, die in Bewertungseinheiten einbezogen wurden,
+
+soweit die Angaben nicht im Konzernlagebericht gemacht werden;
 
 16. zu den in der Konzernbilanz ausgewiesenen Rückstellungen für Pensionen und ähnliche Verpflichtungen das angewandte versicherungsmathematische Berechnungsverfahren sowie die grundlegenden Annahmen der Berechnung, wie Zinssatz, erwartete Lohn- und Gehaltssteigerungen und zugrunde gelegte Sterbetafeln;
 
@@ -2920,11 +3297,17 @@ Die Aktiv- und Passivposten einer auf fremde Währung lautenden Bilanz sind, mit
 
 (2) Im Konzernlagebericht ist auch einzugehen auf:
 
-1. a)die Risikomanagementziele und -methoden des Konzerns einschließlich seiner Methoden zur Absicherung aller wichtigen Arten von Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften erfasst werden, sowieb)die Preisänderungs-, Ausfall- und Liquiditätsrisiken sowie die Risiken aus Zahlungsstromschwankungen, denen der Konzern ausgesetzt ist, die Risikomanagementziele und -methoden des Konzerns einschließlich seiner Methoden zur Absicherung aller wichtigen Arten von Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften erfasst werden, sowie die Preisänderungs-, Ausfall- und Liquiditätsrisiken sowie die Risiken aus Zahlungsstromschwankungen, denen der Konzern ausgesetzt ist, jeweils in Bezug auf die Verwendung von Finanzinstrumenten durch den Konzern und sofern dies für die Beurteilung der Lage oder der voraussichtlichen Entwicklung von Belang ist;
+1. a) die Risikomanagementziele und -methoden des Konzerns einschließlich seiner Methoden zur Absicherung aller wichtigen Arten von Transaktionen, die im Rahmen der Bilanzierung von Sicherungsgeschäften erfasst werden, sowie
+
+b) die Preisänderungs-, Ausfall- und Liquiditätsrisiken sowie die Risiken aus Zahlungsstromschwankungen, denen der Konzern ausgesetzt ist,
+
+jeweils in Bezug auf die Verwendung von Finanzinstrumenten durch den Konzern und sofern dies für die Beurteilung der Lage oder der voraussichtlichen Entwicklung von Belang ist;
 
 2. den Bereich Forschung und Entwicklung des Konzerns und
 
 3. für das Verständnis der Lage des Konzerns wesentliche Zweigniederlassungen der insgesamt in den Konzernabschluss einbezogenen Unternehmen.
+
+Ist das Mutterunternehmen eine Aktiengesellschaft, hat es im Konzernlagebericht auf die nach § 160 Absatz 1 Nummer 2 des Aktiengesetzes im Anhang zu machenden Angaben zu verweisen.
 
 (3) Absatz 1 Satz 3 gilt entsprechend für nichtfinanzielle Leistungsindikatoren, wie Informationen über Umwelt- und Arbeitnehmerbelange, soweit sie für das Verständnis des Geschäftsverlaufs oder der Lage des Konzerns von Bedeutung sind.
 
@@ -2956,13 +3339,21 @@ Mutterunternehmen (§ 290), die einen organisierten Markt im Sinne des § 2 Absa
 
 9. Entschädigungsvereinbarungen des Mutterunternehmens, die für den Fall eines Übernahmeangebots mit den Mitgliedern des Vorstands oder mit Arbeitnehmern getroffen sind.
 
+Die Angaben nach Satz 1 Nummer 1, 3 und 9 können unterbleiben, soweit sie im Konzernanhang zu machen sind. Sind Angaben nach Satz 1 im Konzernanhang zu machen, ist im Konzernlagebericht darauf zu verweisen. Die Angaben nach Satz 1 Nummer 8 können unterbleiben, soweit sie geeignet sind, dem Mutterunternehmen einen erheblichen Nachteil zuzufügen; die Angabepflicht nach anderen gesetzlichen Vorschriften bleibt unberührt.
+
 ### § 315b — Pflicht zur nichtfinanziellen Konzernerklärung; Befreiungen
 
 (1) Eine Kapitalgesellschaft, die Mutterunternehmen (§ 290) ist, hat ihren Konzernlagebericht um eine nichtfinanzielle Konzernerklärung zu erweitern, wenn die folgenden Merkmale erfüllt sind:
 
 1. die Kapitalgesellschaft ist kapitalmarktorientiert im Sinne des § 264d,
 
-2. für die in den Konzernabschluss einzubeziehenden Unternehmen gilt: a)sie erfüllen die in § 293 Absatz 1 Satz 1 Nummer 1 oder 2 geregelten Voraussetzungen für eine größenabhängige Befreiung nicht undb)bei ihnen sind insgesamt im Jahresdurchschnitt mehr als 500 Arbeitnehmer beschäftigt. sie erfüllen die in § 293 Absatz 1 Satz 1 Nummer 1 oder 2 geregelten Voraussetzungen für eine größenabhängige Befreiung nicht und bei ihnen sind insgesamt im Jahresdurchschnitt mehr als 500 Arbeitnehmer beschäftigt.
+2. für die in den Konzernabschluss einzubeziehenden Unternehmen gilt:
+
+a) sie erfüllen die in § 293 Absatz 1 Satz 1 Nummer 1 oder 2 geregelten Voraussetzungen für eine größenabhängige Befreiung nicht und
+
+b) bei ihnen sind insgesamt im Jahresdurchschnitt mehr als 500 Arbeitnehmer beschäftigt.
+
+§ 267 Absatz 4 bis 5 sowie § 298 Absatz 2 sind entsprechend anzuwenden. Wenn die nichtfinanzielle Konzernerklärung einen besonderen Abschnitt des Konzernlageberichts bildet, darf die Kapitalgesellschaft auf die an anderer Stelle im Konzernlagebericht enthaltenen nichtfinanziellen Angaben verweisen.
 
 (2) Ein Mutterunternehmen im Sinne des Absatzes 1 ist unbeschadet anderer Befreiungsvorschriften von der Pflicht zur Erweiterung des Konzernlageberichts um eine nichtfinanzielle Konzernerklärung befreit, wenn
 
@@ -2970,11 +3361,19 @@ Mutterunternehmen (§ 290), die einen organisierten Markt im Sinne des § 2 Absa
 
 2. der Konzernlagebericht nach Nummer 1 nach Maßgabe des nationalen Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU aufgestellt wird und eine nichtfinanzielle Konzernerklärung enthält.
 
+Satz 1 gilt entsprechend, wenn das andere Mutterunternehmen im Sinne des Satzes 1 einen gesonderten nichtfinanziellen Konzernbericht nach Absatz 3 oder nach Maßgabe des nationalen Rechts eines Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU erstellt und öffentlich zugänglich macht. Ist ein Mutterunternehmen nach Satz 1 oder 2 von der Pflicht zur Erstellung einer nichtfinanziellen Konzernerklärung befreit, hat es dies in seinem Konzernlagebericht mit der Erläuterung anzugeben, welches andere Mutterunternehmen den Konzernlagebericht oder den gesonderten nichtfinanziellen Konzernbericht öffentlich zugänglich macht und wo der Bericht in deutscher oder englischer Sprache offengelegt oder veröffentlicht ist.
+
 (3) Ein Mutterunternehmen im Sinne des Absatzes 1 ist auch dann von der Pflicht zur Erweiterung des Konzernlageberichts um eine nichtfinanzielle Konzernerklärung befreit, wenn das Mutterunternehmen für dasselbe Geschäftsjahr einen gesonderten nichtfinanziellen Konzernbericht außerhalb des Konzernlageberichts erstellt und folgende Voraussetzungen erfüllt:
 
 1. der gesonderte nichtfinanzielle Konzernbericht erfüllt zumindest die inhaltlichen Vorgaben nach § 315c in Verbindung mit § 289c und
 
-2. das Mutterunternehmen macht den gesonderten nichtfinanziellen Konzernbericht öffentlich zugänglich durch a)Offenlegung zusammen mit dem Konzernlagebericht nach § 325 oderb)Veröffentlichung auf der Internetseite des Mutterunternehmens spätestens vier Monate nach dem Abschlussstichtag und mindestens für zehn Jahre, sofern der Konzernlagebericht auf diese Veröffentlichung unter Angabe der Internetseite Bezug nimmt. Offenlegung zusammen mit dem Konzernlagebericht nach § 325 oder Veröffentlichung auf der Internetseite des Mutterunternehmens spätestens vier Monate nach dem Abschlussstichtag und mindestens für zehn Jahre, sofern der Konzernlagebericht auf diese Veröffentlichung unter Angabe der Internetseite Bezug nimmt.
+2. das Mutterunternehmen macht den gesonderten nichtfinanziellen Konzernbericht öffentlich zugänglich durch
+
+a) Offenlegung zusammen mit dem Konzernlagebericht nach § 325 oder
+
+b) Veröffentlichung auf der Internetseite des Mutterunternehmens spätestens vier Monate nach dem Abschlussstichtag und mindestens für zehn Jahre, sofern der Konzernlagebericht auf diese Veröffentlichung unter Angabe der Internetseite Bezug nimmt.
+
+Absatz 1 Satz 3, die §§ 289d und 289e sowie § 298 Absatz 2 sind auf den gesonderten nichtfinanziellen Konzernbericht entsprechend anzuwenden.
 
 (4) Ist die nichtfinanzielle Konzernerklärung oder der gesonderte nichtfinanzielle Konzernbericht inhaltlich überprüft worden, ist auch die Beurteilung des Prüfungsergebnisses in gleicher Weise wie die nichtfinanzielle Konzernerklärung oder der gesonderte nichtfinanzielle Konzernbericht öffentlich zugänglich zu machen.
 
@@ -2990,8 +3389,7 @@ Mutterunternehmen (§ 290), die einen organisierten Markt im Sinne des § 2 Absa
 
 Ein Mutterunternehmen, das eine Gesellschaft im Sinne des § 289f Absatz 1 oder Absatz 3 ist, hat für den Konzern eine Erklärung zur Unternehmensführung zu erstellen und als gesonderten Abschnitt in den Konzernlagebericht aufzunehmen. § 289f ist entsprechend anzuwenden.
 
-## Zehnter Titel: Konzernabschluss nach
-internationalen Rechnungslegungsstandards
+## Zehnter Titel: Konzernabschluss nach internationalen Rechnungslegungsstandards
 
 ### § 315e
 
@@ -3049,6 +3447,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 ### § 318 — Bestellung und Abberufung des Abschlußprüfers
 
+(1) Der Abschlußprüfer des Jahresabschlusses wird von den Gesellschaftern gewählt; den Abschlußprüfer des Konzernabschlusses wählen die Gesellschafter des Mutterunternehmens. Bei Gesellschaften mit beschränkter Haftung und bei offenen Handelsgesellschaften und Kommanditgesellschaften im Sinne des § 264a Abs. 1 kann der Gesellschaftsvertrag etwas anderes bestimmen. Der Abschlußprüfer soll jeweils vor Ablauf des Geschäftsjahrs gewählt werden, auf das sich seine Prüfungstätigkeit erstreckt. Die gesetzlichen Vertreter, bei Zuständigkeit des Aufsichtsrats dieser, haben unverzüglich nach der Wahl den Prüfungsauftrag zu erteilen. Der Prüfungsauftrag kann nur widerrufen werden, wenn nach Absatz 3 ein anderer Prüfer bestellt worden ist.
+
 (1a) Eine Vereinbarung, die die Wahlmöglichkeiten nach Absatz 1 auf bestimmte Kategorien oder Listen von Prüfern oder Prüfungsgesellschaften beschränkt, ist nichtig.
 
 (2) Als Abschlußprüfer des Konzernabschlusses gilt, wenn kein anderer Prüfer bestellt wird, der Prüfer als bestellt, der für die Prüfung des in den Konzernabschluß einbezogenen Jahresabschlusses des Mutterunternehmens bestellt worden ist. Erfolgt die Einbeziehung auf Grund eines Zwischenabschlusses, so gilt, wenn kein anderer Prüfer bestellt wird, der Prüfer als bestellt, der für die Prüfung des letzten vor dem Konzernabschlußstichtag aufgestellten Jahresabschlusses des Mutterunternehmens bestellt worden ist.
@@ -3058,6 +3458,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 1. dies aus einem in der Person des gewählten Prüfers liegenden Grund geboten erscheint, insbesondere, wenn ein Ausschlussgrund nach § 319 Absatz 2 bis 5 oder nach § 319b besteht oder ein Verstoß gegen Artikel 5 Absatz 4 Unterabsatz 1 Satz 1 oder Absatz 5 Unterabsatz 2 Satz 2 der Verordnung (EU) Nr. 537/2014 vorliegt, oder
 
 2. die Vorschriften zur Bestellung des Prüfers nach Artikel 16 der Verordnung (EU) Nr. 537/2014 oder die Vorschriften zur Laufzeit des Prüfungsmandats nach Artikel 17 der Verordnung (EU) Nr. 537/2014 nicht eingehalten worden sind.
+
+Der Antrag ist binnen zwei Wochen nach dem Tag der Wahl des Abschlussprüfers zu stellen; Aktionäre können den Antrag nur stellen, wenn sie gegen die Wahl des Abschlussprüfers bei der Beschlussfassung Widerspruch erklärt haben. Wird ein Grund zur Bestellung eines anderen Abschlussprüfers als des gewählten Prüfers erst nach dessen Wahl bekannt oder tritt ein solcher Grund erst nach dessen Wahl ein, ist der Antrag binnen zwei Wochen nach dem Tag zu stellen, an dem der Antragsberechtigte Kenntnis von den antragsbegründenden Umständen erlangt hat oder ohne grobe Fahrlässigkeit hätte erlangen müssen. Stellen Aktionäre den Antrag, so haben sie glaubhaft zu machen, dass sie seit mindestens drei Monaten vor dem Tag der Wahl des Abschlussprüfers Inhaber der Aktien sind. Zur Glaubhaftmachung genügt eine eidesstattliche Versicherung vor einem Notar. Unterliegt die Gesellschaft einer staatlichen Aufsicht, so kann auch die Aufsichtsbehörde den Antrag stellen. Der Antrag kann nach Erteilung des Bestätigungsvermerks, im Fall einer Nachtragsprüfung nach § 316 Abs. 3 nach Ergänzung des Bestätigungsvermerks nicht mehr gestellt werden. Gegen die Entscheidung ist die Beschwerde zulässig.
 
 (4) Ist der Abschlußprüfer bis zum Ablauf des Geschäftsjahrs nicht gewählt worden, so hat das Gericht auf Antrag der gesetzlichen Vertreter, des Aufsichtsrats oder eines Gesellschafters den Abschlußprüfer zu bestellen. Gleiches gilt, wenn ein gewählter Abschlußprüfer die Annahme des Prüfungsauftrags abgelehnt hat, weggefallen ist oder am rechtzeitigen Abschluß der Prüfung verhindert ist und ein anderer Abschlußprüfer nicht gewählt worden ist. Die gesetzlichen Vertreter sind verpflichtet, den Antrag zu stellen. Gegen die Entscheidung des Gerichts findet die Beschwerde statt; die Bestellung des Abschlußprüfers ist unanfechtbar.
 
@@ -3083,11 +3485,23 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 2. gesetzlicher Vertreter, Mitglied des Aufsichtsrats oder Arbeitnehmer der zu prüfenden Kapitalgesellschaft oder eines Unternehmens ist, das mit der zu prüfenden Kapitalgesellschaft verbunden ist oder von dieser mehr als zwanzig vom Hundert der Anteile besitzt;
 
-3. über die Prüfungstätigkeit hinaus bei der zu prüfenden oder für die zu prüfende Kapitalgesellschaft in dem zu prüfenden Geschäftsjahr oder bis zur Erteilung des Bestätigungsvermerksa)bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses mitgewirkt hat,b)bei der Durchführung der internen Revision in verantwortlicher Position mitgewirkt hat,c)Unternehmensleitungs- oder Finanzdienstleistungen erbracht hat oderd)eigenständige versicherungsmathematische oder Bewertungsleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken, bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses mitgewirkt hat, bei der Durchführung der internen Revision in verantwortlicher Position mitgewirkt hat, Unternehmensleitungs- oder Finanzdienstleistungen erbracht hat oder eigenständige versicherungsmathematische oder Bewertungsleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken, sofern diese Tätigkeiten nicht von untergeordneter Bedeutung sind; dies gilt auch, wenn eine dieser Tätigkeiten von einem Unternehmen für die zu prüfende Kapitalgesellschaft ausgeübt wird, bei dem der Wirtschaftsprüfer oder vereidigte Buchprüfer gesetzlicher Vertreter, Arbeitnehmer, Mitglied des Aufsichtsrats oder Gesellschafter, der mehr als zwanzig vom Hundert der den Gesellschaftern zustehenden Stimmrechte besitzt, ist;
+3. über die Prüfungstätigkeit hinaus bei der zu prüfenden oder für die zu prüfende Kapitalgesellschaft in dem zu prüfenden Geschäftsjahr oder bis zur Erteilung des Bestätigungsvermerks
+
+a) bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses mitgewirkt hat,
+
+b) bei der Durchführung der internen Revision in verantwortlicher Position mitgewirkt hat,
+
+c) Unternehmensleitungs- oder Finanzdienstleistungen erbracht hat oder
+
+d) eigenständige versicherungsmathematische oder Bewertungsleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken,
+
+sofern diese Tätigkeiten nicht von untergeordneter Bedeutung sind; dies gilt auch, wenn eine dieser Tätigkeiten von einem Unternehmen für die zu prüfende Kapitalgesellschaft ausgeübt wird, bei dem der Wirtschaftsprüfer oder vereidigte Buchprüfer gesetzlicher Vertreter, Arbeitnehmer, Mitglied des Aufsichtsrats oder Gesellschafter, der mehr als zwanzig vom Hundert der den Gesellschaftern zustehenden Stimmrechte besitzt, ist;
 
 4. bei der Prüfung eine Person beschäftigt, die nach den Nummern 1 bis 3 nicht Abschlussprüfer sein darf;
 
 5. in den letzten fünf Jahren jeweils mehr als dreißig vom Hundert der Gesamteinnahmen aus seiner beruflichen Tätigkeit von der zu prüfenden Kapitalgesellschaft und von Unternehmen, an denen die zu prüfende Kapitalgesellschaft mehr als zwanzig vom Hundert der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist; zur Vermeidung von Härtefällen kann die Wirtschaftsprüferkammer befristete Ausnahmegenehmigungen erteilen.
+
+Dies gilt auch, wenn der Ehegatte oder der Lebenspartner einen Ausschlussgrund nach Satz 1 Nr. 1, 2 oder 3 erfüllt.
 
 (4) Wirtschaftsprüfungsgesellschaften und Buchprüfungsgesellschaften sind von der Abschlussprüfung ausgeschlossen, wenn sie selbst, einer ihrer gesetzlichen Vertreter, ein Gesellschafter, der mehr als zwanzig vom Hundert der den Gesellschaftern zustehenden Stimmrechte besitzt, ein verbundenes Unternehmen, ein bei der Prüfung in verantwortlicher Position beschäftigter Gesellschafter oder eine andere von ihr beschäftigte Person, die das Ergebnis der Prüfung beeinflussen kann, nach Absatz 2 oder Absatz 3 ausgeschlossen sind. Satz 1 gilt auch, wenn ein Mitglied des Aufsichtsrats nach Absatz 3 Satz 1 Nr. 2 ausgeschlossen ist oder wenn mehrere Gesellschafter, die zusammen mehr als zwanzig vom Hundert der den Gesellschaftern zustehenden Stimmrechte besitzen, jeweils einzeln oder zusammen nach Absatz 2 oder Absatz 3 ausgeschlossen sind.
 
@@ -3159,6 +3573,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 4. der Bestätigungsvermerk deshalb versagt wird, weil der Abschlussprüfer nicht in der Lage ist, ein Prüfungsurteil abzugeben.
 
+Die Beurteilung des Prüfungsergebnisses soll allgemein verständlich und problemorientiert unter Berücksichtigung des Umstandes erfolgen, dass die gesetzlichen Vertreter den Abschluss zu verantworten haben. Auf Risiken, die den Fortbestand der Kapitalgesellschaft oder eines Konzernunternehmens gefährden, ist gesondert einzugehen. Auf Risiken, die den Fortbestand eines Tochterunternehmens gefährden, braucht im Bestätigungsvermerk zum Konzernabschluss des Mutterunternehmens nicht eingegangen zu werden, wenn das Tochterunternehmen für die Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der Vermögens-, Finanz- und Ertragslage des Konzerns nur von untergeordneter Bedeutung ist.
+
 (3) In einem uneingeschränkten Bestätigungsvermerk (Absatz 2 Satz 1 Nr. 1) hat der Abschlussprüfer zu erklären, dass die von ihm nach § 317 durchgeführte Prüfung zu keinen Einwendungen geführt hat und dass der von den gesetzlichen Vertretern der Gesellschaft aufgestellte Jahres- oder Konzernabschluss aufgrund der bei der Prüfung gewonnenen Erkenntnisse des Abschlussprüfers nach seiner Beurteilung den gesetzlichen Vorschriften entspricht und unter Beachtung der Grundsätze ordnungsmäßiger Buchführung oder sonstiger maßgeblicher Rechnungslegungsgrundsätze ein den tatsächlichen Verhältnissen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage der Kapitalgesellschaft oder des Konzerns vermittelt. Der Abschlussprüfer kann zusätzlich einen Hinweis auf Umstände aufnehmen, auf die er in besonderer Weise aufmerksam macht, ohne den Bestätigungsvermerk einzuschränken.
 
 (4) Sind Einwendungen zu erheben, so hat der Abschlussprüfer seine Erklärung nach Absatz 3 Satz 1 einzuschränken (Absatz 2 Satz 1 Nr. 2) oder zu versagen (Absatz 2 Satz 1 Nr. 3). Die Versagung ist in den Vermerk, der nicht mehr als Bestätigungsvermerk zu bezeichnen ist, aufzunehmen. Die Einschränkung oder Versagung ist zu begründen; Absatz 3 Satz 2 findet Anwendung. Ein eingeschränkter Bestätigungsvermerk darf nur erteilt werden, wenn der geprüfte Abschluss unter Beachtung der vom Abschlussprüfer vorgenommenen, in ihrer Tragweite erkennbaren Einschränkung ein den tatsächlichen Verhältnissen im Wesentlichen entsprechendes Bild der Vermögens-, Finanz- und Ertragslage vermittelt.
@@ -3191,6 +3607,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 3. bei Kapitalgesellschaften, die nicht in den Nummern 1 und 2 genannt sind: auf eine Million fünfhunderttausend Euro.
 
+Dies gilt nicht für Personen, die vorsätzlich gehandelt haben, und für den Abschlussprüfer einer Kapitalgesellschaft nach Satz 1 Nummer 1, der grob fahrlässig gehandelt hat. Die Ersatzpflicht des Abschlussprüfers einer Kapitalgesellschaft nach Satz 1 Nummer 2, der grob fahrlässig gehandelt hat, ist abweichend von Satz 1 Nummer 2 auf zweiunddreißig Millionen Euro für eine Prüfung beschränkt. Die Ersatzpflicht des Abschlussprüfers einer Kapitalgesellschaft nach Satz 1 Nummer 3, der grob fahrlässig gehandelt hat, ist abweichend von Satz 1 Nummer 3 auf zwölf Millionen Euro für eine Prüfung beschränkt. Die Haftungshöchstgrenzen nach den Sätzen 1, 3 und 4 gelten auch, wenn an der Prüfung mehrere Personen beteiligt gewesen oder mehrere zum Ersatz verpflichtende Handlungen begangen worden sind, und ohne Rücksicht darauf, ob andere Beteiligte vorsätzlich oder grob fahrlässig gehandelt haben.
+
 (3) Die Verpflichtung zur Verschwiegenheit besteht, wenn eine Prüfungsgesellschaft Abschlußprüfer ist, auch gegenüber dem Aufsichtsrat und den Mitgliedern des Aufsichtsrats der Prüfungsgesellschaft.
 
 (4) Die Ersatzpflicht nach diesen Vorschriften kann durch Vertrag weder ausgeschlossen noch beschränkt werden.
@@ -3208,6 +3626,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 2. die Kreditinstitute im Sinne des § 340 Absatz 1 sind und einen organisierten Markt im Sinne des § 2 Absatz 11 des Wertpapierhandelsgesetzes nur durch die Ausgabe von Schuldtiteln im Sinne des § 2 Absatz 1 Nummer 3 Buchstabe a des Wertpapierhandelsgesetzes in Anspruch nehmen, wenn deren Nominalwert 100 Millionen Euro nicht übersteigt und keine Verpflichtung zur Veröffentlichung eines Prospekts nach der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12), die zuletzt durch die Verordnung (EU) 2019/2146 (ABl. L 325 vom 16.12.2019, S. 43) geändert worden ist, besteht;
 
 3. die Investmentvermögen im Sinne des § 1 Absatz 1 des Kapitalanlagegesetzbuchs sind.
+
+Im Fall des Satzes 2 Nummer 1 ist im Anhang darzulegen, weshalb ein Prüfungsausschuss nicht eingerichtet wird.
 
 (2) Die Mitglieder des Prüfungsausschusses sind von den Gesellschaftern zu wählen. Die Mehrheit der Mitglieder, darunter der Vorsitzende, muss unabhängig sein; im Übrigen ist § 100 Absatz 5 des Aktiengesetzes entsprechend anzuwenden. Der Vorsitzende des Prüfungsausschusses darf nicht mit der Geschäftsführung betraut sein. § 107 Absatz 3 Satz 8, § 124 Abs. 3 Satz 2 und § 171 Abs. 1 Satz 2 und 3 des Aktiengesetzes sind entsprechend anzuwenden. Der Prüfungsausschuss hat den Gesellschaftern einen Vorschlag für die Wahl des Abschlussprüfers zu machen, wenn die Kapitalgesellschaft keinen Aufsichts- oder Verwaltungsrat hat oder wenn der Aufsichts- oder Verwaltungsrat für den Vorschlag nicht zuständig ist.
 
@@ -3229,6 +3649,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 2. den Bericht des Aufsichtsrats und die nach § 161 des Aktiengesetzes vorgeschriebene Erklärung.
 
+Die Unterlagen sind der das Unternehmensregister führenden Stelle elektronisch zur Einstellung in das Unternehmensregister zu übermitteln. Bei einer Kapitalgesellschaft, die als Inlandsemittent (§ 2 Absatz 14 des Wertpapierhandelsgesetzes) Wertpapiere (§ 2 Absatz 1 des Wertpapierhandelsgesetzes) begibt und keine Kapitalgesellschaft im Sinne des § 327a ist, sind die Unterlagen der das Unternehmensregister führenden Stelle mit der Übermittlung nach Satz 2 auch zur Weiterleitung an das zentrale europäische Zugangsportal zu übermitteln.
+
 (1a) Die Unterlagen nach Absatz 1 Satz 1 sind spätestens ein Jahr nach dem Abschlussstichtag des Geschäftsjahrs zu übermitteln, auf das sie sich beziehen. Liegen die Unterlagen nach Absatz 1 Satz 1 Nummer 2 nicht innerhalb der Frist vor, sind sie unverzüglich nach ihrem Vorliegen nach Absatz 1 offenzulegen.
 
 (1b) Wird der Jahresabschluss oder der Lagebericht geändert, so ist auch die Änderung nach Absatz 1 Satz 1 offenzulegen. Ist im Jahresabschluss nur der Vorschlag für die Ergebnisverwendung enthalten, ist der Beschluss über die Ergebnisverwendung nach seinem Vorliegen nach Absatz 1 Satz 1 offenzulegen.
@@ -3245,15 +3667,17 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 3. der Jahresabschluss mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung in deutscher Sprache nach Maßgabe des Absatzes 1a Satz 1 und des Absatzes 4 der das Unternehmensregister führenden Stelle elektronisch zur Einstellung in das Unternehmensregister durch dauerhafte Hinterlegung übermittelt wird.
 
-(3) Die Absätze 1 bis 1b Satz 1 und Absatz 4 Satz 1 gelten entsprechend für die Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft, die einen Konzernabschluss und einen Konzernlagebericht aufzustellen haben.
+(3) Die Absätze 1 bis 1b Satz 1 und Absatz 4 gelten entsprechend für die Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft, die einen Konzernabschluss und einen Konzernlagebericht aufzustellen haben.
 
 (3a) Wird der Konzernabschluss zusammen mit dem Jahresabschluss des Mutterunternehmens oder mit einem von diesem aufgestellten Einzelabschluss nach Absatz 2a offengelegt, können die Vermerke des Abschlussprüfers nach § 322 zu beiden Abschlüssen zusammengefasst werden; in diesem Fall können auch die jeweiligen Prüfungsberichte zusammengefasst werden.
 
-(4) Bei einer Kapitalgesellschaft im Sinn des § 264d beträgt die Frist nach Absatz 1a Satz 1 längstens vier Monate. Für die Wahrung der Fristen nach Satz 1 und Absatz 1a Satz 1 ist der Zeitpunkt der Übermittlung der Unterlagen maßgebend.
+(4) Bei einer Kapitalgesellschaft im Sinn des § 264d beträgt die Frist nach Absatz 1a Satz 1 längstens vier Monate. Für die Wahrung der Fristen nach Satz 1 und Absatz 1a Satz 1 ist der Zeitpunkt der Übermittlung der Unterlagen maßgebend. Eine Kapitalgesellschaft im Sinne des § 264d hat die Unterlagen nach Absatz 1 Satz 1 gleichzeitig mit ihrer öffentlichen Zugänglichmachung im Internet im Sinne des § 114 Absatz 1 Satz 2 des Wertpapierhandelsgesetzes nach Absatz 1 Satz 2 zu übermitteln.
 
 (5) Auf Gesetz, Gesellschaftsvertrag oder Satzung beruhende Pflichten der Gesellschaft, den Jahresabschluss, den Einzelabschluss nach Absatz 2a, den Lagebericht, den Konzernabschluss oder den Konzernlagebericht in anderer Weise bekannt zu machen, einzureichen oder Personen zugänglich zu machen, bleiben unberührt.
 
 (6) Die §§ 11 und 12 Absatz 2 gelten entsprechend für die Unterlagen, die an die das Unternehmensregister führende Stelle zur Einstellung in das Unternehmensregister zu übermitteln sind; § 325a Absatz 1 Satz 5 und § 340l Absatz 2 Satz 6 bleiben unberührt.
+
+> (+++ § 325: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++) (+++ § 325 Abs. 1 Satz 1 u. 7, Abs. 2 bis 2b, 5 u. 6: Zur Anwendung vgl. § 160 Abs. 1 KAGB +++)
 
 ### § 325a — Zweigniederlassungen von Kapitalgesellschaften mit Sitz im Ausland
 
@@ -3264,6 +3688,8 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 2. in einer von dem Register der Hauptniederlassung beglaubigten Abschrift oder,
 
 3. wenn eine dem Register vergleichbare Einrichtung nicht vorhanden oder diese nicht zur Beglaubigung befugt ist, in einer von einem Wirtschaftsprüfer bescheinigten Abschrift, verbunden mit der Erklärung, dass entweder eine dem Register vergleichbare Einrichtung nicht vorhanden oder diese nicht zur Beglaubigung befugt ist,
+
+übermittelt werden; von der Beglaubigung des Registers ist eine beglaubigte Übersetzung in deutscher Sprache zu übermitteln.
 
 (2) Diese Vorschrift gilt nicht für Zweigniederlassungen, die von Kreditinstituten im Sinne des § 340 oder von Versicherungsunternehmen im Sinne des § 341 errichtet werden.
 
@@ -3283,13 +3709,53 @@ Auf die Abschlussprüfung bei Kapitalgesellschaften, die Unternehmen von öffent
 
 Auf mittelgroße Kapitalgesellschaften (§ 267 Abs. 2) ist § 325 Abs. 1 mit der Maßgabe anzuwenden, daß die Mitglieder des vertretungsberechtigten Organs
 
-1. die Bilanz nur in der für kleine Kapitalgesellschaften nach § 266 Abs. 1 Satz 3 vorgeschriebenen Form der das Unternehmensregister führenden Stelle übermitteln müssen. In der Bilanz oder im Anhang sind jedoch die folgenden Posten des § 266 Abs. 2 und 3 zusätzlich gesondert anzugeben: Auf der AktivseiteA I 1Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte;A I 2Geschäfts- oder Firmenwert;A II 1Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken;A II 2technische Anlagen und Maschinen;A II 3andere Anlagen, Betriebs- und Geschäftsausstattung;A II 4geleistete Anzahlungen und Anlagen im Bau;A III 1Anteile an verbundenen Unternehmen;A III 2Ausleihungen an verbundene Unternehmen;A III 3Beteiligungen;A III 4Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht;B II 2Forderungen gegen verbundene Unternehmen;B II 3Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht;B III 1Anteile an verbundenen Unternehmen. A I 1Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte;A I 2Geschäfts- oder Firmenwert;A II 1Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken;A II 2technische Anlagen und Maschinen;A II 3andere Anlagen, Betriebs- und Geschäftsausstattung;A II 4geleistete Anzahlungen und Anlagen im Bau;A III 1Anteile an verbundenen Unternehmen;A III 2Ausleihungen an verbundene Unternehmen;A III 3Beteiligungen;A III 4Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht;B II 2Forderungen gegen verbundene Unternehmen;B II 3Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht;B III 1Anteile an verbundenen Unternehmen. Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte; Geschäfts- oder Firmenwert; Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken; technische Anlagen und Maschinen; andere Anlagen, Betriebs- und Geschäftsausstattung; geleistete Anzahlungen und Anlagen im Bau; Anteile an verbundenen Unternehmen; Ausleihungen an verbundene Unternehmen; Beteiligungen; Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht; Forderungen gegen verbundene Unternehmen; Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht; Anteile an verbundenen Unternehmen. Auf der PassivseiteC 1Anleihen,davon konvertibel;C 2Verbindlichkeiten gegenüber Kreditinstituten;C 6Verbindlichkeiten gegenüber verbundenen Unternehmen;C 7Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht; C 1Anleihen,davon konvertibel;C 2Verbindlichkeiten gegenüber Kreditinstituten;C 6Verbindlichkeiten gegenüber verbundenen Unternehmen;C 7Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht; Anleihen, davon konvertibel; Verbindlichkeiten gegenüber Kreditinstituten; Verbindlichkeiten gegenüber verbundenen Unternehmen; Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
+1. die Bilanz nur in der für kleine Kapitalgesellschaften nach § 266 Abs. 1 Satz 3 vorgeschriebenen Form der das Unternehmensregister führenden Stelle übermitteln müssen. In der Bilanz oder im Anhang sind jedoch die folgenden Posten des § 266 Abs. 2 und 3 zusätzlich gesondert anzugeben:
+
+Auf der Aktivseite
+
+A I 1 Selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte;
+
+A I 2 Geschäfts- oder Firmenwert;
+
+A II 1 Grundstücke, grundstücksgleiche Rechte und Bauten einschließlich der Bauten auf fremden Grundstücken;
+
+A II 2 technische Anlagen und Maschinen;
+
+A II 3 andere Anlagen, Betriebs- und Geschäftsausstattung;
+
+A II 4 geleistete Anzahlungen und Anlagen im Bau;
+
+A III 1 Anteile an verbundenen Unternehmen;
+
+A III 2 Ausleihungen an verbundene Unternehmen;
+
+A III 3 Beteiligungen;
+
+A III 4 Ausleihungen an Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
+
+B II 2 Forderungen gegen verbundene Unternehmen;
+
+B II 3 Forderungen gegen Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
+
+B III 1 Anteile an verbundenen Unternehmen.
+
+Auf der Passivseite
+
+C 1 Anleihen,
+
+davon konvertibel;
+
+C 2 Verbindlichkeiten gegenüber Kreditinstituten;
+
+C 6 Verbindlichkeiten gegenüber verbundenen Unternehmen;
+
+C 7 Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht;
 
 2. den Anhang ohne die Angaben nach § 285 Nr. 2 und 8 Buchstabe a, Nr. 12 der das Unternehmensregister führenden Stelle übermitteln dürfen.
 
 ### § 327a — Erleichterung für bestimmte kapitalmarktorientierte Kapitalgesellschaften
 
-§ 325 Abs. 4 Satz 1 ist auf eine Kapitalgesellschaft nicht anzuwenden, wenn sie ausschließlich zum Handel an einem organisierten Markt zugelassene Schuldtitel im Sinn des § 2 Absatz 1 Nummer 3 des Wertpapierhandelsgesetzes mit einer Mindeststückelung von 100 000 Euro oder dem am Ausgabetag entsprechenden Gegenwert einer anderen Währung begibt.
+§ 325 Absatz 4 Satz 1 und 3 sind auf eine Kapitalgesellschaft nicht anzuwenden, wenn sie ausschließlich zum Handel an einem organisierten Markt zugelassene Schuldtitel im Sinne des § 2 Absatz 1 Nummer 3 des Wertpapierhandelsgesetzes mit einer Mindeststückelung von 100 000 Euro oder dem am Ausgabetag entsprechenden Gegenwert einer anderen Währung begibt.
 
 ### § 328 — Form, Format und Inhalt der Unterlagen bei der Offenlegung, Veröffentlichung und Vervielfältigung
 
@@ -3313,7 +3779,7 @@ Auf mittelgroße Kapitalgesellschaften (§ 267 Abs. 2) ist § 325 Abs. 1 mit der
 
 ### § 329 — Prüfungs- und Unterrichtungspflicht der das Unternehmensregister führenden Stelle
 
-(1) Die das Unternehmensregister führende Stelle prüft, ob die zu übermittelnden Unterlagen fristgemäß und vollzählig übermittelt worden sind. Soweit dies für die Erfüllung der Aufgaben nach Satz 1 erforderlich ist, darf die das Unternehmensregister führende Stelle die von den Landesjustizverwaltungen nach § 8b Absatz 3 Satz 2 übermittelten Daten verwenden.
+(1) Die das Unternehmensregister führende Stelle prüft, ob die zu übermittelnden Unterlagen fristgemäß und vollzählig übermittelt worden sind. Bei einer Kapitalgesellschaft, die als Inlandsemittent (§ 2 Absatz 14 des Wertpapierhandelsgesetzes) Wertpapiere (§ 2 Absatz 1 des Wertpapierhandelsgesetzes) begibt und keine Kapitalgesellschaft im Sinne des § 327a ist, erfolgt die Prüfung nach der Weiterleitung an das zentrale europäische Zugangsportal. Soweit dies für die Erfüllung der Aufgaben nach Satz 1 erforderlich ist, darf die das Unternehmensregister führende Stelle die von den Landesjustizverwaltungen nach § 8b Absatz 3 Satz 2 übermittelten Daten verwenden.
 
 (2) Gibt die Prüfung Anlass zu der Annahme, dass von der Größe der Kapitalgesellschaft abhängige Erleichterungen oder die Erleichterung nach § 327a nicht hätten in Anspruch genommen werden dürfen, kann die das Unternehmensregister führende Stelle von der Kapitalgesellschaft innerhalb einer angemessenen Frist die Mitteilung der Umsatzerlöse (§ 277 Abs. 1) und der durchschnittlichen Zahl der Arbeitnehmer (§ 267 Abs. 5) oder Angaben zur Eigenschaft als Kapitalgesellschaft im Sinn des § 327a verlangen. Unterlässt die Kapitalgesellschaft die fristgemäße Mitteilung, gelten die Erleichterungen als zu Unrecht in Anspruch genommen.
 
@@ -3338,6 +3804,8 @@ Auf mittelgroße Kapitalgesellschaften (§ 267 Abs. 2) ist § 325 Abs. 1 mit der
 3. auf Wertpapierinstitute im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes, soweit sie nach dessen § 3 von der Anwendung nicht ausgenommen sind, sowie
 
 4. auf Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes.
+
+Satz 1 ist auch auf Zweigstellen von Unternehmen mit Sitz in einem Staat anzuwenden, der nicht Mitglied der Europäischen Gemeinschaft und auch nicht Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, sofern die Zweigstelle nach § 53 Abs. 1 des Gesetzes über das Kreditwesen als Kreditinstitut oder als Finanzinstitut gilt. Die Rechtsverordnung bedarf nicht der Zustimmung des Bundesrates; sie ist im Einvernehmen mit dem Bundesministerium der Finanzen und im Benehmen mit der Deutschen Bundesbank zu erlassen. In die Rechtsverordnung nach Satz 1 können auch nähere Bestimmungen über die Aufstellung des Jahresabschlusses und des Konzernabschlusses im Rahmen der vorgeschriebenen Formblätter für die Gliederung des Jahresabschlusses und des Konzernabschlusses sowie des Zwischenabschlusses gemäß § 340a Abs. 3 und des Konzernzwischenabschlusses gemäß § 340i Abs. 4 aufgenommen werden, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt für Finanzdienstleistungsaufsicht oder der Deutschen Bundesbank erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung der von den Kreditinstituten und Finanzdienstleistungsinstituten durchgeführten Bankgeschäfte und erbrachten Finanzdienstleistungen sowie der von Wertpapierinstituten erbrachten Wertpapierdienstleistungen zu erhalten.
 
 (3) Absatz 1 ist auf Versicherungsunternehmen nach Maßgabe der Sätze 3 und 4 ungeachtet ihrer Rechtsform anzuwenden. Satz 1 ist auch auf Niederlassungen im Geltungsbereich dieses Gesetzes von Versicherungsunternehmen mit Sitz in einem anderen Staat anzuwenden, wenn sie zum Betrieb des Direktversicherungsgeschäfts der Erlaubnis durch die deutsche Versicherungsaufsichtsbehörde bedürfen. Die Rechtsverordnung bedarf der Zustimmung des Bundesrates und ist im Einvernehmen mit dem Bundesministerium der Finanzen zu erlassen. In die Rechtsverordnung nach Satz 1 können auch nähere Bestimmungen über die Aufstellung des Jahresabschlusses und des Konzernabschlusses im Rahmen der vorgeschriebenen Formblätter für die Gliederung des Jahresabschlusses und des Konzernabschlusses sowie Vorschriften über den Ansatz und die Bewertung von versicherungstechnischen Rückstellungen, insbesondere die Näherungsverfahren, aufgenommen werden. Die Zustimmung des Bundesrates ist nicht erforderlich, soweit die Verordnung ausschließlich dem Zweck dient, Abweichungen nach Absatz 1 Satz 4 und 5 zu gestatten.
 
@@ -3364,6 +3832,8 @@ Auf mittelgroße Kapitalgesellschaften (§ 267 Abs. 2) ist § 325 Abs. 1 mit der
 4. als Mitglied des vertretungsberechtigten Organs einer Kapitalgesellschaft oder als Mitglied des vertretungsberechtigten Organs oder als vertretungsberechtigter Gesellschafter eines ihrer Tochterunternehmen (§ 290 Abs. 1, 2) in Aufklärungen oder Nachweisen, die nach § 320 einem Abschlußprüfer der Kapitalgesellschaft, eines verbundenen Unternehmens oder des Konzerns zu geben sind, unrichtige Angaben macht oder die Verhältnisse der Kapitalgesellschaft, eines Tochterunternehmens oder des Konzerns unrichtig wiedergibt oder verschleiert.
 
 (2) Handelt der Täter in den Fällen des Absatzes 1 Nummer 1a oder 3 leichtfertig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
+
+> (+++ § 331: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++) (+++ § 331 Nr. 3 u. 3a: Zur erstmaligen Anwendung vgl. HGBEG Art. 62 +++)
 
 ### § 331a — Unrichtige Versicherung
 
@@ -3399,9 +3869,29 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 (1) Ordnungswidrig handelt, wer als Mitglied des vertretungsberechtigten Organs oder des Aufsichtsrats einer Kapitalgesellschaft
 
-1. bei der Aufstellung oder Feststellung des Jahresabschlusses einer Vorschrifta)des § 243 Abs. 1 oder 2, der §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder 2, des § 251 oder des § 264 Absatz 1a oder Absatz 2 über Form oder Inhalt,b)des § 253 Absatz 1 Satz 1, 2, 3, 4, 5 oder Satz 6, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder 5, des § 254 oder des § 256a über die Bewertung,c)des § 265 Abs. 2, 3, 4 oder 6, der §§ 266, 268 Absatz 3, 4, 5, 6 oder Absatz 7, der §§ 272, 274, 275 oder des § 277 über die Gliederung oderd)des § 284 oder des § 285 über die in der Bilanz, unter der Bilanz oder im Anhang zu machenden Angaben, des § 243 Abs. 1 oder 2, der §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder 2, des § 251 oder des § 264 Absatz 1a oder Absatz 2 über Form oder Inhalt, des § 253 Absatz 1 Satz 1, 2, 3, 4, 5 oder Satz 6, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder 5, des § 254 oder des § 256a über die Bewertung, des § 265 Abs. 2, 3, 4 oder 6, der §§ 266, 268 Absatz 3, 4, 5, 6 oder Absatz 7, der §§ 272, 274, 275 oder des § 277 über die Gliederung oder des § 284 oder des § 285 über die in der Bilanz, unter der Bilanz oder im Anhang zu machenden Angaben,
+1. bei der Aufstellung oder Feststellung des Jahresabschlusses einer Vorschrift
 
-2. bei der Aufstellung des Konzernabschlusses einer Vorschrifta)des § 294 Abs. 1 über den Konsolidierungskreis,b)des § 297 Absatz 1a, 2 oder 3 oder des § 298 Abs. 1 in Verbindung mit den §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, dem § 250 Abs. 1 oder dem § 251 über Inhalt oder Form,c)des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,d)des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung,e)des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oderf)des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 über die im Konzernanhang zu machenden Angaben, des § 294 Abs. 1 über den Konsolidierungskreis, des § 297 Absatz 1a, 2 oder 3 oder des § 298 Abs. 1 in Verbindung mit den §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, dem § 250 Abs. 1 oder dem § 251 über Inhalt oder Form, des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot, des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung, des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oder des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 über die im Konzernanhang zu machenden Angaben,
+a) des § 243 Abs. 1 oder 2, der §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder 2, des § 251 oder des § 264 Absatz 1a oder Absatz 2 über Form oder Inhalt,
+
+b) des § 253 Absatz 1 Satz 1, 2, 3, 4, 5 oder Satz 6, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder 5, des § 254 oder des § 256a über die Bewertung,
+
+c) des § 265 Abs. 2, 3, 4 oder 6, der §§ 266, 268 Absatz 3, 4, 5, 6 oder Absatz 7, der §§ 272, 274, 275 oder des § 277 über die Gliederung oder
+
+d) des § 284 oder des § 285 über die in der Bilanz, unter der Bilanz oder im Anhang zu machenden Angaben,
+
+2. bei der Aufstellung des Konzernabschlusses einer Vorschrift
+
+a) des § 294 Abs. 1 über den Konsolidierungskreis,
+
+b) des § 297 Absatz 1a, 2 oder 3 oder des § 298 Abs. 1 in Verbindung mit den §§ 244, 245, 246, 247, 248, 249 Abs. 1 Satz 1 oder Abs. 2, dem § 250 Abs. 1 oder dem § 251 über Inhalt oder Form,
+
+c) des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,
+
+d) des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung,
+
+e) des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oder
+
+f) des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 über die im Konzernanhang zu machenden Angaben,
 
 3. bei der Aufstellung des Lageberichts oder der Erstellung eines gesonderten nichtfinanziellen Berichts einer Vorschrift der §§ 289 bis 289b Absatz 1, §§ 289c, 289d, 289e Absatz 2, auch in Verbindung mit § 289b Absatz 2 oder 3, oder des § 289f über den Inhalt des Lageberichts oder des gesonderten nichtfinanziellen Berichts,
 
@@ -3413,11 +3903,21 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 6. einer auf Grund des § 330 Abs. 1 Satz 1 erlassenen Rechtsverordnung, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
+zuwiderhandelt. In den Fällen des Satzes 1 Nummer 3 und 3a wird eine Zuwiderhandlung gegen eine Vorschrift des § 289f Absatz 2 Nummer 4, auch in Verbindung mit Absatz 3 oder 4, nicht dadurch ausgeschlossen, dass die Festlegungen oder Begründungen nach § 76 Absatz 4 oder § 111 Absatz 5 des Aktiengesetzes oder nach § 36 oder § 52 Absatz 2 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung ganz oder zum Teil unterblieben sind. In den Fällen des Satzes 1 Nummer 4 wird eine Zuwiderhandlung gegen eine Vorschrift des § 315d in Verbindung mit § 289f Absatz 2 Nummer 4 nicht dadurch ausgeschlossen, dass die Festlegungen oder Begründungen nach § 76 Absatz 4 oder § 111 Absatz 5 des Aktiengesetzes ganz oder zum Teil unterblieben sind.
+
 (2) Ordnungswidrig handelt, wer einen Bestätigungsvermerk nach § 322 Absatz 1 erteilt zu dem Abschluss
 
 1. einer Kapitalgesellschaft, die ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 ist, oder
 
 2. einer Kapitalgesellschaft, die nicht in Nummer 1 genannt ist,
+
+obwohl nach § 319 Absatz 2 oder 3, jeweils auch in Verbindung mit Absatz 5, oder nach § 319b Absatz 1 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 2, er oder nach § 319 Absatz 4 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 5, oder nach § 319b Absatz 1 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 2, die Wirtschaftsprüfungsgesellschaft oder die Buchführungsgesellschaft, für die er tätig wird, nicht Abschlussprüfer sein darf. Ordnungswidrig handelt auch, wer einen Bestätigungsvermerk nach § 322 Absatz 1 erteilt zu dem Abschluss einer Kapitalgesellschaft, die ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 ist, obwohl
+
+1. er oder die Prüfungsgesellschaft, für die er tätig wird, oder ein Mitglied des Netzwerks, dem er oder die Prüfungsgesellschaft, für die er tätig wird, angehört, einer Vorschrift des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder Absatz 5 Unterabsatz 2 Satz 2 der Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77; L 170 vom 11.6.2014, S. 66) zuwiderhandelt oder
+
+2. er oder die Prüfungsgesellschaft, für die er tätig wird, nach Artikel 17 Absatz 3 der Verordnung (EU) Nr. 537/2014 die Abschlussprüfung nicht durchführen darf.
+
+Abschluss im Sinne der Sätze 1 und 2 ist ein Jahresabschluss, ein Einzelabschluss nach § 325 Absatz 2a oder ein Konzernabschluss, der aufgrund gesetzlicher Vorschriften zu prüfen ist.
 
 (2a) Ordnungswidrig handelt, wer als Mitglied eines nach § 324 Absatz 1 Satz 1 eingerichteten Prüfungsausschusses einer Kapitalgesellschaft
 
@@ -3441,17 +3941,25 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 3. das Zweifache des aus der Ordnungswidrigkeit gezogenen wirtschaftlichen Vorteils, wobei der wirtschaftliche Vorteil erzielte Gewinne und vermiedene Verluste umfasst und geschätzt werden kann.
 
+In den Fällen des Absatzes 3 Satz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 oder Satz 2 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
+
 (3b) Gesamtumsatz im Sinne des Absatzes 3a Satz 1 Nummer 2 ist
 
 1. im Falle von Kapitalgesellschaften, die ihren Jahresabschluss nach den handelsrechtlichen Vorschriften oder dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU aufstellen, der Betrag der Umsatzerlöse nach § 277 Absatz 1 oder der Betrag der Nettoumsatzerlöse nach Maßgabe des auf die Gesellschaft anwendbaren nationalen Rechts im Einklang mit Artikel 2 Nummer 5 der Richtlinie 2013/34/EU,
 
 2. in allen Fällen, die nicht in Nummer 1 genannt sind, der Betrag der Umsatzerlöse, der sich bei Anwendung der Rechnungslegungsgrundsätze ergibt, die nach dem jeweiligen nationalen Recht für die Aufstellung des Jahresabschlusses der Kapitalgesellschaft gelten.
 
+Handelt es sich bei der Kapitalgesellschaft um ein Mutterunternehmen oder um ein Tochterunternehmen im Sinne des § 290, ist anstelle des Gesamtumsatzes der Kapitalgesellschaft der Gesamtumsatz im Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Ist ein Jahres- oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.
+
 (4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
 
 1. die Bundesanstalt für Finanzdienstleistungsaufsicht in den Fällen des Absatzes 1 bei Kapitalgesellschaften, die kapitalmarktorientiert im Sinne des § 264d oder Institute nach § 37 Absatz 1 Satz 1 des Kryptomärkteaufsichtsgesetzes sind,
 
-2. das Bundesamt für Justiz a)in den Fällen des Absatzes 1, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Verwaltungsbehörde ist, undb)in den Fällen des Absatzes 2a, in den Fällen des Absatzes 1, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Verwaltungsbehörde ist, und in den Fällen des Absatzes 2a,
+2. das Bundesamt für Justiz
+
+a) in den Fällen des Absatzes 1, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Verwaltungsbehörde ist, und
+
+b) in den Fällen des Absatzes 2a,
 
 3. die Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle in den Fällen des Absatzes 2.
 
@@ -3481,6 +3989,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 2. § 325a über die Pflicht zur Offenlegung der Rechnungslegungsunterlagen der Hauptniederlassung
 
+nicht befolgen, ist wegen des pflichtwidrigen Unterlassens der rechtzeitigen Offenlegung vom Bundesamt für Justiz (Bundesamt) ein Ordnungsgeldverfahren nach den Absätzen 2 bis 6 durchzuführen; im Fall der Nummer 2 treten die in § 13e Absatz 2 Satz 5 Nummer 3 genannten angemeldeten Personen, sobald sie angemeldet sind, an die Stelle der Mitglieder des vertretungsberechtigten Organs der Kapitalgesellschaft. Das Ordnungsgeldverfahren kann auch gegen die Kapitalgesellschaft durchgeführt werden, für die die Mitglieder des vertretungsberechtigten Organs die in Satz 1 Nr. 1 und 2 genannten Pflichten zu erfüllen haben. Dem Verfahren steht nicht entgegen, dass eine der Offenlegung vorausgehende Pflicht, insbesondere die Aufstellung des Jahres- oder Konzernabschlusses oder die unverzügliche Erteilung des Prüfauftrags, noch nicht erfüllt ist. Das Ordnungsgeld beträgt mindestens zweitausendfünfhundert und höchstens fünfundzwanzigtausend Euro. Eingenommene Ordnungsgelder fließen dem Bundesamt zu.
+
 (1a) Ist die Kapitalgesellschaft kapitalmarktorientiert im Sinne des § 264d, beträgt das Ordnungsgeld höchstens den höheren der folgenden Beträge:
 
 1. zehn Millionen Euro,
@@ -3489,15 +3999,23 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 3. das Zweifache des aus der unterlassenen Offenlegung gezogenen wirtschaftlichen Vorteils; der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
 
+Wird das Ordnungsgeld einem Mitglied des gesetzlichen Vertretungsorgans der Kapitalgesellschaft angedroht, beträgt das Ordnungsgeld abweichend von Satz 1 höchstens den höheren der folgenden Beträge:
+
+1. zwei Millionen Euro oder
+
+2. das Zweifache des aus der unterlassenen Offenlegung gezogenen Vorteils; der wirtschaftliche Vorteil umfasst erzielte Gewinne und vermiedene Verluste und kann geschätzt werden.
+
 (1b) Gesamtumsatz im Sinne des Absatzes 1a Satz 1 Nummer 2 ist
 
 1. im Falle von Kapitalgesellschaften, die ihren Jahresabschluss nach den handelsrechtlichen Vorschriften oder dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 2013/34/EU aufstellen, der Betrag der Umsatzerlöse nach § 277 Absatz 1 oder der Betrag der Nettoumsatzerlöse nach Maßgabe des auf die Gesellschaft anwendbaren nationalen Rechts im Einklang mit Artikel 2 Nummer 5 der Richtlinie 2013/34/EU,
 
 2. in allen Fällen, die nicht in Nummer 1 genannt sind, der Betrag der Umsatzerlöse, der sich bei Anwendung der Rechnungslegungsgrundsätze ergibt, die nach dem jeweiligen nationalen Recht für die Aufstellung des Jahresabschlusses der Kapitalgesellschaft gelten.
 
+Handelt es sich bei der Kapitalgesellschaft um ein Mutterunternehmen oder um ein Tochterunternehmen im Sinne von § 290, ist anstelle des Gesamtumsatzes der Kapitalgesellschaft der Gesamtumsatz im Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Ist ein Jahresabschluss oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.
+
 (1c) Soweit dem Bundesamt Ermessen bei der Höhe eines Ordnungsgeldes zusteht, hat es auch frühere Verstöße der betroffenen Person zu berücksichtigen.
 
-(1d) Das Bundesamt unterrichtet die Bundesanstalt für Finanzdienstleistungsaufsicht unverzüglich über jedes Ordnungsgeld, das gemäß Absatz 1 gegen eine Kapitalgesellschaft im Sinne des § 264d oder gegen ein Mitglied ihrer Vertretungsorgane festgesetzt wird. Wird gegen eine solche Ordnungsgeldfestsetzung Beschwerde eingelegt, unterrichtet das Bundesamt die Bundesanstalt für Finanzdienstleistungsaufsicht über diesen Umstand sowie über den Ausgang des Beschwerdeverfahrens.
+(1d) Das Bundesamt unterrichtet die Bundesanstalt für Finanzdienstleistungsaufsicht unverzüglich über jedes Ordnungsgeld, das gemäß Absatz 1 gegen eine Kapitalgesellschaft im Sinne des § 264d oder gegen ein Mitglied ihrer Vertretungsorgane festgesetzt wird. Wird gegen eine solche Ordnungsgeldfestsetzung Beschwerde eingelegt, unterrichtet das Bundesamt die Bundesanstalt für Finanzdienstleistungsaufsicht über diesen Umstand sowie über den Ausgang des Beschwerdeverfahrens. Für die Unterrichtung der Bundesanstalt nach Satz 1 gilt § 24b Absatz 2 des Wertpapierhandelsgesetzes entsprechend.
 
 (2) Auf das Verfahren sind die §§ 15 bis 19 Absatz 1 und 3, § 40 Abs. 1, § 388 Abs. 1, § 389 Abs. 3, § 390 Abs. 2 bis 6 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie im Übrigen § 11 Nr. 1 und 2, § 12 Abs. 1 Nr. 1 bis 3, Abs. 2 und 3, §§ 14, 15, 20 Abs. 1 und 3, § 21 Abs. 1, §§ 23 und 26 des Verwaltungsverfahrensgesetzes nach Maßgabe der nachfolgenden Absätze entsprechend anzuwenden. Das Ordnungsgeldverfahren ist ein Justizverwaltungsverfahren. Zur Vertretung der Beteiligten sind auch befugt
 
@@ -3513,11 +4031,19 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 (2a) Die Akten einschließlich der Verfahrensakten in der Zwangsvollstreckung werden elektronisch geführt. Auf die elektronische Aktenführung und die elektronische Kommunikation ist § 110c des Gesetzes über Ordnungswidrigkeiten entsprechend anzuwenden, jedoch dessen Satz 1
 
-1. nicht in Verbindung mit dessen Satz 2 und § 32b der Strafprozessordnung auf a)die Androhung eines Ordnungsgeldes nach Absatz 3 Satz 1,b)die Kostenentscheidung nach Absatz 3 Satz 2 undc)den Erlass von Zwischenverfügungen; die Androhung eines Ordnungsgeldes nach Absatz 3 Satz 1, die Kostenentscheidung nach Absatz 3 Satz 2 und den Erlass von Zwischenverfügungen;
+1. nicht in Verbindung mit dessen Satz 2 und § 32b der Strafprozessordnung auf
+
+a) die Androhung eines Ordnungsgeldes nach Absatz 3 Satz 1,
+
+b) die Kostenentscheidung nach Absatz 3 Satz 2 und
+
+c) den Erlass von Zwischenverfügungen;
 
 2. nicht in Verbindung mit den §§ 32d und 32e Absatz 3 Satz 1 und 2 der Strafprozessordnung auf das Verfahren insgesamt sowie
 
 3. einschließlich dessen Sätze 2 und 3 nicht auf die Beitreibung nach dem Justizbeitreibungsgesetz.
+
+Satz 2 gilt entsprechend auch für Verfügungen im Sinne der Absätze 3 und 4, die automatisiert erlassen werden können.
 
 (3) Den in Absatz 1 Satz 1 und 2 bezeichneten Beteiligten ist unter Androhung eines Ordnungsgeldes in bestimmter Höhe aufzugeben, innerhalb einer Frist von sechs Wochen vom Zugang der Androhung an ihrer gesetzlichen Verpflichtung nachzukommen oder die Unterlassung mittels Einspruchs gegen die Verfügung zu rechtfertigen. Mit der Androhung des Ordnungsgeldes sind den Beteiligten zugleich die Kosten des Verfahrens aufzuerlegen. Der Einspruch kann auf Einwendungen gegen die Entscheidung über die Kosten beschränkt werden. Der Einspruch gegen die Androhung des Ordnungsgeldes und gegen die Entscheidung über die Kosten hat keine aufschiebende Wirkung. Führt der Einspruch zu einer Einstellung des Verfahrens, ist zugleich auch die Kostenentscheidung nach Satz 2 aufzuheben.
 
@@ -3530,6 +4056,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 3. auf einen Betrag von 2 500 Euro, wenn ein höheres Ordnungsgeld angedroht worden ist und die Voraussetzungen der Nummern 1 und 2 nicht vorliegen, oder
 
 4. jeweils auf einen geringeren Betrag, wenn die Beteiligten die Sechswochenfrist nur geringfügig überschritten haben.
+
+Bei der Herabsetzung sind nur Umstände zu berücksichtigen, die vor der Entscheidung des Bundesamtes eingetreten sind.
 
 (5) Waren die Beteiligten unverschuldet gehindert, in der Sechswochenfrist nach Absatz 4 Einspruch einzulegen oder ihrer gesetzlichen Verpflichtung nachzukommen, hat ihnen das Bundesamt auf Antrag Wiedereinsetzung in den vorigen Stand zu gewähren. Das Verschulden eines Vertreters ist der vertretenen Person zuzurechnen. Ein Fehlen des Verschuldens wird vermutet, wenn eine Rechtsbehelfsbelehrung unterblieben ist oder fehlerhaft ist. Der Antrag auf Wiedereinsetzung ist binnen zwei Wochen nach Wegfall des Hindernisses schriftlich beim Bundesamt zu stellen. Die Tatsachen zur Begründung des Antrags sind bei der Antragstellung oder im Verfahren über den Antrag glaubhaft zu machen. Die versäumte Handlung ist spätestens sechs Wochen nach Wegfall des Hindernisses nachzuholen. Ist innerhalb eines Jahres seit dem Ablauf der Sechswochenfrist nach Absatz 4 weder Wiedereinsetzung beantragt noch die versäumte Handlung nachgeholt worden, kann Wiedereinsetzung nicht mehr gewährt werden. Die Wiedereinsetzung ist nicht anfechtbar; § 335a Absatz 3 Satz 4 bleibt unberührt. Haben die Beteiligten Wiedereinsetzung nicht beantragt oder ist die Ablehnung des Wiedereinsetzungsantrags bestandskräftig geworden, können sich die Beteiligten mit der Beschwerde nicht mehr darauf berufen, dass sie unverschuldet gehindert waren, in der Sechswochenfrist Einspruch einzulegen oder ihrer gesetzlichen Verpflichtung nachzukommen.
 
@@ -3547,13 +4075,23 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 4. die Standards für die Einsicht in elektronische Akten vorgeben,
 
-5. elektronische Formulare einführen und a)bestimmen, dass die in den Formularen enthaltenen Angaben ganz oder teilweise in strukturierter maschinenlesbarer Form zu übermitteln sind,b)eine Kommunikationsplattform vorgeben, auf der die Formulare im Internet zur Nutzung bereitzustellen sind, undc)bestimmen, dass eine Identifikation des Formularverwenders abweichend von Absatz 2a in Verbindung mit § 110c des Gesetzes über Ordnungswidrigkeiten und § 32a Absatz 3 der Strafprozessordnung durch Nutzung des elektronischen Identitätsnachweises nach § 18 des Personalausweisgesetzes, § 12 des eID-Karte-Gesetzes oder § 78 Absatz 5 des Aufenthaltsgesetzes erfolgen kann, bestimmen, dass die in den Formularen enthaltenen Angaben ganz oder teilweise in strukturierter maschinenlesbarer Form zu übermitteln sind, eine Kommunikationsplattform vorgeben, auf der die Formulare im Internet zur Nutzung bereitzustellen sind, und bestimmen, dass eine Identifikation des Formularverwenders abweichend von Absatz 2a in Verbindung mit § 110c des Gesetzes über Ordnungswidrigkeiten und § 32a Absatz 3 der Strafprozessordnung durch Nutzung des elektronischen Identitätsnachweises nach § 18 des Personalausweisgesetzes, § 12 des eID-Karte-Gesetzes oder § 78 Absatz 5 des Aufenthaltsgesetzes erfolgen kann,
+5. elektronische Formulare einführen und
+
+a) bestimmen, dass die in den Formularen enthaltenen Angaben ganz oder teilweise in strukturierter maschinenlesbarer Form zu übermitteln sind,
+
+b) eine Kommunikationsplattform vorgeben, auf der die Formulare im Internet zur Nutzung bereitzustellen sind, und
+
+c) bestimmen, dass eine Identifikation des Formularverwenders abweichend von Absatz 2a in Verbindung mit § 110c des Gesetzes über Ordnungswidrigkeiten und § 32a Absatz 3 der Strafprozessordnung durch Nutzung des elektronischen Identitätsnachweises nach § 18 des Personalausweisgesetzes, § 12 des eID-Karte-Gesetzes oder § 78 Absatz 5 des Aufenthaltsgesetzes erfolgen kann,
 
 6. Formanforderungen und weitere Einzelheiten für den automatisierten Erlass von Entscheidungen festlegen,
 
 7. die Einreichung elektronischer Dokumente, abweichend von Absatz 2a in Verbindung mit § 110c des Gesetzes über Ordnungswidrigkeiten und § 32a der Strafprozessordnung, erst zum 1. Januar des Jahres 2019 oder 2020 zulassen und
 
 8. die Weiterführung der Akten in der bisherigen elektronischen Form bis zu einem bestimmten Zeitpunkt vor dem 1. Januar 2026 gestatten.
+
+Das Bundesministerium der Justiz kann die Ermächtigungen des Satzes 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesamt für Justiz übertragen.
+
+> (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Verschiebung d. Inkrafttretens zum 1.11.2020) ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++) (+++ § 335: Zur Anwendung vgl. § 160 Abs. 1 KAGB +++) (+++ § 335 Abs. 5 Satz 11 und 12: Zur Anwendung vgl. Art. 66 Abs. 6 HGBEG +++) (+++ § 335 Abs. 5 Satz 11 und 12: Zum Außerkrafttreten vgl. Art. 66 Abs. 6 HGBEG +++)
 
 ### § 335a — Beschwerde gegen die Festsetzung von Ordnungsgeld; Rechtsbeschwerde; Verordnungsermächtigung
 
@@ -3569,6 +4107,8 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer als
 
 2. § 110a Absatz 2 Satz 1 und § 134 Satz 1 des Gesetzes über Ordnungswidrigkeiten mit der Maßgabe, dass die Landesregierung des Landes, in dem das Bundesamt seinen Sitz hat, die Rechtsverordnung erlässt und die Ermächtigungen durch Rechtsverordnung auf die Landesjustizverwaltung übertragen kann.
 
+> (+++ § 335a: Zur Anwendung vgl. § 45 Abs. 3 Satz 3, § 123 Abs. 1 Satz 2 u. § 160 Abs. 1 KAGB +++) (+++ § 335a Abs. 3: Zur erstmaligen Anwendung vgl. Art. 70 Abs. 3 Satz 2 HGBEG +++)
+
 ## Dritter Titel: Gemeinsame Vorschriften für Straf-, Bußgeld- und Ordnungsgeldverfahren
 
 ### § 335b — Anwendung der Straf- und Bußgeld- sowie der Ordnungsgeldvorschriften auf bestimmte offene Handelsgesellschaften und Kommanditgesellschaften
@@ -3583,8 +4123,7 @@ Die Strafvorschriften der §§ 331 bis 333a, die Bußgeldvorschrift des § 334 s
 
 (2) In Strafverfahren, die eine Straftat nach den §§ 332, 333 oder § 333a zum Gegenstand haben, übermittelt die Staatsanwaltschaft im Falle der Erhebung der öffentlichen Klage der Abschlussprüferaufsichtsstelle die das Verfahren abschließende Entscheidung. Ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln.
 
-## Dritter Abschnitt: Ergänzende Vorschriften
-für eingetragene Genossenschaften
+## Dritter Abschnitt: Ergänzende Vorschriften für eingetragene Genossenschaften
 
 ### § 336 — Pflicht zur Aufstellung von Jahresabschluß und Lagebericht
 
@@ -3597,6 +4136,8 @@ für eingetragene Genossenschaften
 2. die §§ 265 bis 289e, mit Ausnahme von § 277 Absatz 3 Satz 1 und § 285 Nummer 17,
 
 3. § 289f Absatz 4 nach Maßgabe des § 9 Absatz 3 und 4 des Genossenschaftsgesetzes.
+
+Sonstige Vorschriften, die durch den Geschäftszweig bedingt sind, bleiben unberührt. Genossenschaften, die die Merkmale für Kleinstkapitalgesellschaften nach § 267a Absatz 1 erfüllen (Kleinstgenossenschaften), dürfen auch die Erleichterungen für Kleinstkapitalgesellschaften nach näherer Maßgabe des § 337 Absatz 4 und § 338 Absatz 4 anwenden.
 
 (3) § 330 Abs. 1 über den Erlaß von Rechtsverordnungen ist entsprechend anzuwenden.
 
@@ -3619,6 +4160,8 @@ für eingetragene Genossenschaften
 2. die Beträge, die aus dem Jahresüberschuß des Geschäftsjahrs eingestellt werden;
 
 3. die Beträge, die für das Geschäftsjahr entnommen werden.
+
+(4) Kleinstgenossenschaften, die von der Erleichterung für Kleinstkapitalgesellschaften nach § 266 Absatz 1 Satz 4 Gebrauch machen, haben den Betrag der Geschäftsguthaben der Mitglieder sowie die gesetzliche Rücklage in der Bilanz im Passivposten A Eigenkapital wie folgt auszuweisen: Davon: Geschäftsguthaben der Mitglieder gesetzliche Rücklage.
 
 > (+++ § 337: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
@@ -3670,8 +4213,7 @@ für eingetragene Genossenschaften
 
 > (+++ § 340: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
-## Zweiter Titel: Jahresabschluß, Lagebericht,
-Zwischenabschluß
+## Zweiter Titel: Jahresabschluß, Lagebericht, Zwischenabschluß
 
 ### § 340a — Anzuwendende Vorschriften
 
@@ -3739,6 +4281,8 @@ Die Forderungen und Verbindlichkeiten sind im Anhang nach der Fristigkeit zu gli
 
 4. soweit er 50 vom Hundert des Durchschnitts der letzten fünf jährlichen Nettoerträge des Handelsbestands übersteigt.
 
+Auflösungen, die nach Satz 2 erfolgen, sind im Anhang anzugeben und zu erläutern.
+
 > (+++ § 340e: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
 
 ### § 340f — Vorsorge für allgemeine Bankrisiken
@@ -3763,8 +4307,7 @@ Die Forderungen und Verbindlichkeiten sind im Anhang nach der Fristigkeit zu gli
 
 § 256a gilt mit der Maßgabe, dass Erträge, die sich aus der Währungsumrechnung ergeben, in der Gewinn- und Verlustrechnung zu berücksichtigen sind, soweit die Vermögensgegenstände, Schulden oder Termingeschäfte durch Vermögensgegenstände, Schulden oder andere Termingeschäfte in derselben Währung besonders gedeckt sind.
 
-## Fünfter Titel: Konzernabschluß, Konzernlagebericht,
-Konzernzwischenabschluß
+## Fünfter Titel: Konzernabschluß, Konzernlagebericht, Konzernzwischenabschluß
 
 ### § 340i — Pflicht zur Aufstellung
 
@@ -3781,6 +4324,8 @@ Konzernzwischenabschluß
 1. sie erfüllen die in § 293 Absatz 1 Satz 1 Nummer 1 oder 2 geregelten Voraussetzungen für eine größenabhängige Befreiung nicht und
 
 2. bei ihnen sind insgesamt im Jahresdurchschnitt mehr als 500 Arbeitnehmer beschäftigt.
+
+§ 267 Absatz 4 bis 5, § 298 Absatz 2, § 315b Absatz 2 bis 4 und § 315c sind entsprechend anzuwenden. Wenn die nichtfinanzielle Konzernerklärung einen besonderen Abschnitt des Konzernlageberichts bildet, darf das Kreditinstitut auf die an anderer Stelle im Konzernlagebericht enthaltenen nichtfinanziellen Angaben verweisen.
 
 (6) Ein Kreditinstitut, das nach Absatz 1 in Verbindung mit § 315d eine Konzernerklärung zur Unternehmensführung zu erstellen hat, hat darin Angaben nach § 315d in Verbindung mit § 289f Absatz 2 Nummer 6 aufzunehmen, wenn die in den Konzernabschluss einzubeziehenden Unternehmen die in § 293 Absatz 1 Satz 1 Nummer 1 oder 2 geregelten Voraussetzungen für eine Befreiung nicht erfüllen.
 
@@ -3806,6 +4351,8 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 
 (5) Kreditinstitute, die Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 2 sind und keinen Aufsichts- oder Verwaltungsrat haben, der die Voraussetzungen des § 100 Absatz 5 des Aktiengesetzes erfüllen muss, haben § 324 anzuwenden, auch wenn sie nicht in der Rechtsform einer Kapitalgesellschaft oder einer Personenhandelsgesellschaft im Sinne des § 264a Absatz 1 betrieben werden. Dies gilt für Sparkassen im Sinn des Absatzes 3 sowie sonstige landesrechtliche öffentlich-rechtliche Kreditinstitute nur, soweit das Landesrecht nichts anderes vorsieht. § 36 Absatz 4 und § 53 Absatz 3 des Genossenschaftsgesetzes bleiben unberührt. § 324 Absatz 3 Satz 1 ist nicht anwendbar auf Kreditinstitute in der Rechtsform der Genossenschaft, auf Sparkassen und auf sonstige landesrechtliche öffentlich-rechtliche Kreditinstitute.
 
+> (+++ § 340k: Zur Geltung vgl. § 53ch Abs. 2 Satz 2 KredWG +++)
+
 ## Siebenter Titel: Offenlegung
 
 ### § 340l
@@ -3817,6 +4364,16 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 1. mit einer Mindeststückelung zu je 100 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind oder
 
 2. mit einer Mindeststückelung zu je 50 000 Euro oder einem entsprechenden Betrag anderer Währung an einer inländischen Börse zum Handel am regulierten Markt zugelassen sind und diese Schuldtitel vor dem 31. Dezember 2010 begeben worden sind.
+
+Zweigniederlassungen im Geltungsbereich dieses Gesetzes von Unternehmen mit Sitz in einem Staat, der nicht Mitglied der Europäischen Gemeinschaft und auch nicht Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ist, brauchen auf ihre eigene Geschäftstätigkeit bezogene gesonderte Rechnungslegungsunterlagen nach Absatz 1 Satz 1 nicht offenzulegen, sofern die nach den Sätzen 1 und 2 offenzulegenden Unterlagen nach einem an die Richtlinie 86/635/EWG angepaßten Recht aufgestellt und geprüft worden oder den nach einem dieser Rechte aufgestellten Unterlagen gleichwertig sind. Die Unterlagen sind in deutscher Sprache zu übermitteln. Soweit dies nicht die Amtssprache am Sitz der Hauptniederlassung ist, können die Unterlagen der Hauptniederlassung auch
+
+1. in englischer Sprache oder
+
+2. in einer von dem Register der Hauptniederlassung beglaubigten Abschrift oder,
+
+3. wenn eine dem Register vergleichbare Einrichtung nicht vorhanden oder diese nicht zur Beglaubigung befugt ist, in einer von einem Wirtschaftsprüfer bescheinigten Abschrift, verbunden mit der Erklärung, dass entweder eine dem Register vergleichbare Einrichtung nicht vorhanden oder diese nicht zur Beglaubigung befugt ist,
+
+übermittelt werden; von der Beglaubigung des Registers ist eine beglaubigte Übersetzung in deutscher Sprache zu übermitteln.
 
 (3) § 339 ist auf Kreditinstitute, die Genossenschaften sind, nicht anzuwenden.
 
@@ -3862,9 +4419,29 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 
 (1) Ordnungswidrig handelt, wer als Geschäftsleiter im Sinne des § 1 Absatz 2 oder des § 53 Absatz 2 Nummer 1 des Kreditwesengesetzes eines Kreditinstituts oder Finanzdienstleistungsinstituts im Sinne des § 340 Absatz 4 Satz 1 oder als Geschäftsleiter im Sinne des § 2 Absatz 36 des Wertpapierinstitutsgesetzes eines Wertpapierinstituts im Sinne des § 340 Absatz 4a Satz 1 oder als Geschäftsleiter im Sinne des § 1 Absatz 8 Satz 1 und 2 des Zahlungsdiensteaufsichtsgesetzes eines Instituts im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes oder als Inhaber eines in der Rechtsform des Einzelkaufmanns betriebenen Finanzdienstleistungsinstituts im Sinne des § 340 Absatz 4 Satz 1 oder Wertpapierinstituts im Sinne des § 340 Absatz 4a Satz 1 oder als Mitglied des Aufsichtsrats eines der vorgenannten Unternehmen
 
-1. bei der Aufstellung oder Feststellung des Jahresabschlusses oder bei der Aufstellung des Zwischenabschlusses gemäß § 340a Abs. 3 einer Vorschrifta)des § 243 Abs. 1 oder 2, der §§ 244, 245, 246 Abs. 1 oder 2, dieser in Verbindung mit § 340a Abs. 2 Satz 3, des § 246 Abs. 3 Satz 1, des § 247 Abs. 2 oder 3, der §§ 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2, des § 264 Absatz 1a oder Absatz 2, des § 340b Abs. 4 oder 5 oder des § 340c Abs. 1 über Form oder Inhalt,b)des § 253 Abs. 1 Satz 1, 2, 3 oder 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder 5, der §§ 254, 256a, 340e Abs. 1 Satz 1 oder 2, Abs. 3 Satz 1, 2, 3 oder 4 Halbsatz 2, Abs. 4 Satz 1 oder 2, des § 340f Abs. 1 Satz 2 oder des § 340g Abs. 2 über die Bewertung,c)des § 265 Abs. 2, 3 oder 4, des § 268 Abs. 3 oder 6, der §§ 272, 274 oder des § 277 Abs. 3 Satz 2 über die Gliederung,d)des § 284 Absatz 1, 2 Nummer 1, 2 oder Nummer 4, Absatz 3 oder des § 285 Nummer 3, 3a, 7, 9 Buchstabe a oder Buchstabe b, Nummer 10 bis 11b, 13 bis 15a, 16 bis 26, 28 bis 33 oder Nummer 34 über die im Anhang zu machenden Angaben, des § 243 Abs. 1 oder 2, der §§ 244, 245, 246 Abs. 1 oder 2, dieser in Verbindung mit § 340a Abs. 2 Satz 3, des § 246 Abs. 3 Satz 1, des § 247 Abs. 2 oder 3, der §§ 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2, des § 264 Absatz 1a oder Absatz 2, des § 340b Abs. 4 oder 5 oder des § 340c Abs. 1 über Form oder Inhalt, des § 253 Abs. 1 Satz 1, 2, 3 oder 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder 5, der §§ 254, 256a, 340e Abs. 1 Satz 1 oder 2, Abs. 3 Satz 1, 2, 3 oder 4 Halbsatz 2, Abs. 4 Satz 1 oder 2, des § 340f Abs. 1 Satz 2 oder des § 340g Abs. 2 über die Bewertung, des § 265 Abs. 2, 3 oder 4, des § 268 Abs. 3 oder 6, der §§ 272, 274 oder des § 277 Abs. 3 Satz 2 über die Gliederung, des § 284 Absatz 1, 2 Nummer 1, 2 oder Nummer 4, Absatz 3 oder des § 285 Nummer 3, 3a, 7, 9 Buchstabe a oder Buchstabe b, Nummer 10 bis 11b, 13 bis 15a, 16 bis 26, 28 bis 33 oder Nummer 34 über die im Anhang zu machenden Angaben,
+1. bei der Aufstellung oder Feststellung des Jahresabschlusses oder bei der Aufstellung des Zwischenabschlusses gemäß § 340a Abs. 3 einer Vorschrift
 
-2. bei der Aufstellung des Konzernabschlusses oder des Konzernzwischenabschlusses gemäß § 340i Abs. 4 einer Vorschrifta)des § 294 Abs. 1 über den Konsolidierungskreis,b)des § 297 Absatz 1a, 2 oder Absatz 3 oder des § 340i Abs. 2 Satz 1 in Verbindung mit einer der in Nummer 1 Buchstabe a bezeichneten Vorschriften über Form oder Inhalt,c)des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,d)des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung,e)des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oderf)des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 über die im Konzernanhang zu machenden Angaben, des § 294 Abs. 1 über den Konsolidierungskreis, des § 297 Absatz 1a, 2 oder Absatz 3 oder des § 340i Abs. 2 Satz 1 in Verbindung mit einer der in Nummer 1 Buchstabe a bezeichneten Vorschriften über Form oder Inhalt, des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot, des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung, des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oder des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 über die im Konzernanhang zu machenden Angaben,
+a) des § 243 Abs. 1 oder 2, der §§ 244, 245, 246 Abs. 1 oder 2, dieser in Verbindung mit § 340a Abs. 2 Satz 3, des § 246 Abs. 3 Satz 1, des § 247 Abs. 2 oder 3, der §§ 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2, des § 264 Absatz 1a oder Absatz 2, des § 340b Abs. 4 oder 5 oder des § 340c Abs. 1 über Form oder Inhalt,
+
+b) des § 253 Abs. 1 Satz 1, 2, 3 oder 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4 oder 5, der §§ 254, 256a, 340e Abs. 1 Satz 1 oder 2, Abs. 3 Satz 1, 2, 3 oder 4 Halbsatz 2, Abs. 4 Satz 1 oder 2, des § 340f Abs. 1 Satz 2 oder des § 340g Abs. 2 über die Bewertung,
+
+c) des § 265 Abs. 2, 3 oder 4, des § 268 Abs. 3 oder 6, der §§ 272, 274 oder des § 277 Abs. 3 Satz 2 über die Gliederung,
+
+d) des § 284 Absatz 1, 2 Nummer 1, 2 oder Nummer 4, Absatz 3 oder des § 285 Nummer 3, 3a, 7, 9 Buchstabe a oder Buchstabe b, Nummer 10 bis 11b, 13 bis 15a, 16 bis 26, 28 bis 33 oder Nummer 34 über die im Anhang zu machenden Angaben,
+
+2. bei der Aufstellung des Konzernabschlusses oder des Konzernzwischenabschlusses gemäß § 340i Abs. 4 einer Vorschrift
+
+a) des § 294 Abs. 1 über den Konsolidierungskreis,
+
+b) des § 297 Absatz 1a, 2 oder Absatz 3 oder des § 340i Abs. 2 Satz 1 in Verbindung mit einer der in Nummer 1 Buchstabe a bezeichneten Vorschriften über Form oder Inhalt,
+
+c) des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,
+
+d) des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung,
+
+e) des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oder
+
+f) des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 über die im Konzernanhang zu machenden Angaben,
 
 3. bei der Aufstellung des Lageberichts oder der Erstellung eines gesonderten nichtfinanziellen Berichts einer Vorschrift des § 289 oder des § 289a, des § 289f, auch in Verbindung mit § 340a Absatz 1b, oder des § 340a Absatz 1a, auch in Verbindung mit § 289b Absatz 2 oder 3 oder mit den §§ 289c, 289d oder § 289e Absatz 2, über den Inhalt des Lageberichts oder des gesonderten nichtfinanziellen Berichts,
 
@@ -3874,15 +4451,31 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 
 6. einer auf Grund des § 330 Abs. 2 in Verbindung mit Abs. 1 Satz 1 erlassenen Rechtsverordnung, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
+zuwiderhandelt. In den Fällen des Satzes 1 Nummer 3 wird eine Zuwiderhandlung gegen eine Vorschrift des § 289f Absatz 2 Nummer 4, auch in Verbindung mit Absatz 3 oder 4 Satz 1, nicht dadurch ausgeschlossen, dass die Festlegungen oder Begründungen nach § 76 Absatz 4 oder § 111 Absatz 5 des Aktiengesetzes, nach § 36 oder § 52 Absatz 2 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung oder nach § 9 Absatz 3 oder 4 des Genossenschaftsgesetzes ganz oder zum Teil unterblieben sind. In den Fällen des Satzes 1 Nummer 4 wird eine Zuwiderhandlung gegen eine Vorschrift des § 315d in Verbindung mit § 289f Absatz 2 Nummer 4 nicht dadurch ausgeschlossen, dass die Festlegungen oder Begründungen nach § 76 Absatz 4 oder § 111 Absatz 5 des Aktiengesetzes ganz oder zum Teil unterblieben sind.
+
 (2) Ordnungswidrig handelt, wer einen Bestätigungsvermerk nach § 322 Absatz 1 erteilt zu dem Abschluss
 
 1. eines Instituts, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 2 ist, oder
 
 2. eines Instituts, das nicht in Nummer 1 genannt ist,
 
+obwohl nach § 319 Absatz 2 oder 3, jeweils auch in Verbindung mit Absatz 5, oder nach § 319b Absatz 1 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 2, er, nach § 319 Absatz 4 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 5, oder nach § 319b Absatz 1 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 2, die Wirtschaftsprüfungsgesellschaft oder die Buchführungsgesellschaft, für die er tätig wird, oder nach § 340k Absatz 2 Satz 1 und 2 oder Absatz 3 Satz 2 erster Halbsatz der Prüfungsverband oder die Prüfungsstelle, für den oder für die er tätig wird, nicht Abschlussprüfer sein darf. Ordnungswidrig handelt auch, wer einen Bestätigungsvermerk nach § 322 Absatz 1 erteilt zu dem Abschluss eines Instituts, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 2 ist, obwohl
+
+1. er oder die Prüfungsgesellschaft, für die er tätig wird, oder ein Mitglied des Netzwerks, dem er oder die Prüfungsgesellschaft, für die er tätig wird, angehört, einer Vorschrift des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder Absatz 5 Unterabsatz 2 Satz 2 der Verordnung (EU) Nr. 537/2014 zuwiderhandelt oder
+
+2. er oder die Prüfungsgesellschaft, für die er tätig wird, nach Artikel 17 Absatz 3 der Verordnung (EU) Nr. 537/2014 die Abschlussprüfung nicht durchführen darf.
+
+Abschluss im Sinne der Sätze 1 und 2 ist ein Jahresabschluss, ein Einzelabschluss nach § 325 Absatz 2a oder ein Konzernabschluss, der aufgrund gesetzlicher Vorschriften zu prüfen ist. Institut im Sinne der Sätze 1 und 2 ist ein Kreditinstitut im Sinne des § 340 Absatz 1 Satz 1, ein Finanzdienstleistungsinstitut im Sinne des § 340 Absatz 4 Satz 1, ein Wertpapierinstitut im Sinne des § 340 Absatz 4a Satz 1 oder ein Institut im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes.
+
 (2a) Ordnungswidrig handelt, wer
 
-1. als Mitglied eines nach § 324 Absatz 1 Satz 1, auch in Verbindung mit § 340k Absatz 5 Satz 1, eingerichteten Prüfungsausschusses eines Instituts im Sinne des Absatzes 2 Satz 4, das keine Sparkasse ist, a)die Unabhängigkeit des Abschlussprüfers oder der Prüfungsgesellschaft nicht nach Maßgabe des Artikels 4 Absatz 3 Unterabsatz 2, des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder des Artikels 6 Absatz 2 der Verordnung (EU) Nr. 537/2014 überwacht,b)eine Empfehlung für die Bestellung eines Abschlussprüfers oder einer Prüfungsgesellschaft vorlegt, die den Anforderungen nach Artikel 16 Absatz 2 Unterabsatz 2 oder 3 der Verordnung (EU) Nr. 537/2014 nicht entspricht oder der ein Auswahlverfahren nach Artikel 16 Absatz 3 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 nicht vorangegangen ist, oderc)den Gesellschaftern oder der sonst für die Bestellung des Abschlussprüfers zuständigen Stelle einen Vorschlag für die Bestellung eines Abschlussprüfers oder einer Prüfungsgesellschaft vorlegt, der den Anforderungen nach Artikel 16 Absatz 5 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 nicht entspricht, oder die Unabhängigkeit des Abschlussprüfers oder der Prüfungsgesellschaft nicht nach Maßgabe des Artikels 4 Absatz 3 Unterabsatz 2, des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder des Artikels 6 Absatz 2 der Verordnung (EU) Nr. 537/2014 überwacht, eine Empfehlung für die Bestellung eines Abschlussprüfers oder einer Prüfungsgesellschaft vorlegt, die den Anforderungen nach Artikel 16 Absatz 2 Unterabsatz 2 oder 3 der Verordnung (EU) Nr. 537/2014 nicht entspricht oder der ein Auswahlverfahren nach Artikel 16 Absatz 3 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 nicht vorangegangen ist, oder den Gesellschaftern oder der sonst für die Bestellung des Abschlussprüfers zuständigen Stelle einen Vorschlag für die Bestellung eines Abschlussprüfers oder einer Prüfungsgesellschaft vorlegt, der den Anforderungen nach Artikel 16 Absatz 5 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 nicht entspricht, oder
+1. als Mitglied eines nach § 324 Absatz 1 Satz 1, auch in Verbindung mit § 340k Absatz 5 Satz 1, eingerichteten Prüfungsausschusses eines Instituts im Sinne des Absatzes 2 Satz 4, das keine Sparkasse ist,
+
+a) die Unabhängigkeit des Abschlussprüfers oder der Prüfungsgesellschaft nicht nach Maßgabe des Artikels 4 Absatz 3 Unterabsatz 2, des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder des Artikels 6 Absatz 2 der Verordnung (EU) Nr. 537/2014 überwacht,
+
+b) eine Empfehlung für die Bestellung eines Abschlussprüfers oder einer Prüfungsgesellschaft vorlegt, die den Anforderungen nach Artikel 16 Absatz 2 Unterabsatz 2 oder 3 der Verordnung (EU) Nr. 537/2014 nicht entspricht oder der ein Auswahlverfahren nach Artikel 16 Absatz 3 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 nicht vorangegangen ist, oder
+
+c) den Gesellschaftern oder der sonst für die Bestellung des Abschlussprüfers zuständigen Stelle einen Vorschlag für die Bestellung eines Abschlussprüfers oder einer Prüfungsgesellschaft vorlegt, der den Anforderungen nach Artikel 16 Absatz 5 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 nicht entspricht, oder
 
 2. als Mitglied eines nach § 340k Absatz 5 in Verbindung mit § 324 Absatz 1 Satz 1 eingerichteten Prüfungsausschusses eines Instituts im Sinne des Absatzes 2 Satz 4, das eine Sparkasse ist, die Unabhängigkeit der in § 340k Absatz 3 Satz 2 zweiter Halbsatz genannten Personen nicht nach Maßgabe des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 der Verordnung (EU) Nr. 537/2014 in Verbindung mit § 340k Absatz 3 Satz 2 oder nach Maßgabe des Artikels 6 Absatz 2 der Verordnung (EU) Nr. 537/2014 überwacht.
 
@@ -3900,11 +4493,15 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 
 3. das Zweifache des aus der Ordnungswidrigkeit gezogenen wirtschaftlichen Vorteils, wobei der wirtschaftliche Vorteil erzielte Gewinne und vermiedene Verluste umfasst und geschätzt werden kann.
 
+In den Fällen des Absatzes 3 Satz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 oder Satz 2 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
+
 (3b) Gesamtumsatz im Sinne des Absatzes 3a Satz 1 Nummer 2 ist
 
 1. im Falle von Kreditinstituten, die ihren Jahresabschluss nach den handelsrechtlichen Vorschriften oder dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 86/635/EWG des Rates vom 8. Dezember 1986 über den Jahresabschluß und den konsolidierten Abschluß von Banken und anderen Finanzinstituten (ABl. L 372 vom 31.12.1986, S. 1; L 316 vom 23.11.1988, S. 51), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, aufstellen, der Gesamtbetrag derjenigen Posten, die nach den auf das Kreditinstitut anwendbaren handelsrechtlichen Vorschriften oder nach dem auf das Kreditinstitut anwendbaren nationalen Recht den in Artikel 27 Nummer 1, 3, 4, 6 und 7 oder Artikel 28 Buchstabe B Nummer 1 bis 4 und 7 der Richtlinie 86/635/EWG genannten Posten entsprechen,
 
 2. in Fällen, die nicht in Nummer 1 genannt sind, der Betrag der Umsatzerlöse, der sich bei Anwendung der Rechnungslegungsgrundsätze ergibt, die nach dem jeweiligen nationalen Recht für die Aufstellung des Jahresabschlusses des Unternehmens gelten.
+
+Handelt es sich bei dem Kreditinstitut um ein Mutterunternehmen oder um ein Tochterunternehmen im Sinne des § 290, ist anstelle des Gesamtumsatzes des Kreditinstituts der jeweilige Gesamtbetrag im Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Ist ein Jahres- oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.
 
 (4) Verwaltungsbehörde im Sinn des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen der Absätze 1 und 2a die Bundesanstalt für Finanzdienstleistungsaufsicht, in den Fällen des Absatzes 2 die Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle.
 
@@ -3919,6 +4516,8 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 1. als Geschäftsleiter im Sinne des § 1 Absatz 2 des Kreditwesengesetzes eines Kreditinstituts oder Finanzdienstleistungsinstituts im Sinne des § 340 Absatz 4 Satz 1 oder als Geschäftsleiter im Sinne des § 2 Absatz 36 des Wertpapierinstitutsgesetzes eines Wertpapierinstituts im Sinne des § 340 Absatz 4a Satz 1 oder als Geschäftsleiter im Sinne des § 1 Absatz 8 Satz 1 und 2 des Zahlungsdiensteaufsichtsgesetzes eines Instituts im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes oder als Inhaber eines in der Rechtsform des Einzelkaufmanns betriebenen Finanzdienstleistungsinstituts im Sinne des § 340 Absatz 4 Satz 1 oder Wertpapierinstituts im Sinne des § 340 Absatz 4a Satz 1 den § 340l Absatz 1 Satz 1 in Verbindung mit § 325 Absatz 1 Satz 2 und Absatz 1a bis 5 über die Pflicht zur Offenlegung des Jahresabschlusses, des Lageberichts, des Konzernabschlusses, des Konzernlageberichts und anderer Unterlagen der Rechnungslegung oder
 
 2. als Geschäftsleiter von Zweigniederlassungen im Sinn des § 53 Abs. 1 des Kreditwesengesetzes § 340l Abs. 1 oder Abs. 2 über die Offenlegung der Rechnungslegungsunterlagen
+
+nicht befolgen, sind hierzu vom Bundesamt für Justiz durch Festsetzung von Ordnungsgeld anzuhalten.
 
 (2) Die §§ 335 bis 335b sind mit der Maßgabe entsprechend anzuwenden, dass Gesamtumsatz im Sinne des § 335 Absatz 1a Satz 1 Nummer 2 Folgendes ist:
 
@@ -3984,8 +4583,7 @@ Bezieht ein Kreditinstitut ein Tochterunternehmen, das Kreditinstitut ist, nach 
 
 Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungsverträgen, bei denen das Anlagerisiko vom Versicherungsnehmer getragen wird, sind mit dem Zeitwert unter Berücksichtigung des Grundsatzes der Vorsicht zu bewerten; die §§ 341b, 341c sind nicht anzuwenden.
 
-## Vierter Titel: Versicherungstechnische
-Rückstellungen
+## Vierter Titel: Versicherungstechnische Rückstellungen
 
 ### § 341e — Allgemeine Bilanzierungsgrundsätze
 
@@ -4059,6 +4657,8 @@ Rückstellungen
 
 2. bei ihnen sind insgesamt im Jahresdurchschnitt mehr als 500 Arbeitnehmer beschäftigt.
 
+§ 267 Absatz 4 bis 5, § 298 Absatz 2, § 315b Absatz 2 bis 4 und § 315c sind entsprechend anzuwenden. Wenn die nichtfinanzielle Erklärung einen besonderen Abschnitt des Konzernlageberichts bildet, darf das Versicherungsunternehmen auf die an anderer Stelle im Konzernlagebericht enthaltenen nichtfinanziellen Angaben verweisen.
+
 (5) Ein Versicherungsunternehmen, das nach Absatz 1 in Verbindung mit § 315d eine Konzernerklärung zur Unternehmensführung zu erstellen hat, hat darin Angaben nach § 315d in Verbindung mit § 289f Absatz 2 Nummer 6 aufzunehmen, wenn die in den Konzernabschluss einzubeziehenden Unternehmen die in § 293 Absatz 1 Satz 1 Nummer 1 oder 2 geregelten Voraussetzungen für eine Befreiung nicht erfüllen.
 
 > (+++ § 341j: Zur Anwendung vgl. Art. 75 Abs. 1 HGBEG +++)
@@ -4107,9 +4707,29 @@ Rückstellungen
 
 (1) Ordnungswidrig handelt, wer als Mitglied des vertretungsberechtigten Organs oder des Aufsichtsrats eines Versicherungsunternehmens oder eines Pensionsfonds oder als Hauptbevollmächtigter (§ 68 Absatz 2 des Versicherungsaufsichtsgesetzes)
 
-1. bei der Aufstellung oder Feststellung des Jahresabschlusses einer Vorschrifta)des § 243 Abs. 1 oder 2, der §§ 244, 245, 246 Abs. 1 oder 2, dieser in Verbindung mit § 341a Abs. 2 Satz 3, des § 246 Abs. 3 Satz 1, des § 247 Abs. 3, der §§ 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2, des § 264 Absatz 1a oder Absatz 2, des § 341e Abs. 1 oder 2 oder der §§ 341f, 341g oder 341h über Form oder Inhalt,b)des § 253 Abs. 1 Satz 1, 2, 3 oder Satz 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4, 5, der §§ 254, 256a, 341b Abs. 1 Satz 1 oder des § 341d über die Bewertung,c)des § 265 Abs. 2, 3 oder 4, des § 268 Abs. 3 oder 6, der §§ 272, 274 oder des § 277 Abs. 3 Satz 2 über die Gliederung,d)der §§ 284, 285 Nr. 1, 2 oder Nr. 3, auch in Verbindung mit § 341a Absatz 2 Satz 4, oder des § 285 Nummer 3a, 7, 9 bis 14a, 15a, 16 bis 33 oder Nummer 34 über die im Anhang zu machenden Angaben, des § 243 Abs. 1 oder 2, der §§ 244, 245, 246 Abs. 1 oder 2, dieser in Verbindung mit § 341a Abs. 2 Satz 3, des § 246 Abs. 3 Satz 1, des § 247 Abs. 3, der §§ 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2, des § 264 Absatz 1a oder Absatz 2, des § 341e Abs. 1 oder 2 oder der §§ 341f, 341g oder 341h über Form oder Inhalt, des § 253 Abs. 1 Satz 1, 2, 3 oder Satz 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4, 5, der §§ 254, 256a, 341b Abs. 1 Satz 1 oder des § 341d über die Bewertung, des § 265 Abs. 2, 3 oder 4, des § 268 Abs. 3 oder 6, der §§ 272, 274 oder des § 277 Abs. 3 Satz 2 über die Gliederung, der §§ 284, 285 Nr. 1, 2 oder Nr. 3, auch in Verbindung mit § 341a Absatz 2 Satz 4, oder des § 285 Nummer 3a, 7, 9 bis 14a, 15a, 16 bis 33 oder Nummer 34 über die im Anhang zu machenden Angaben,
+1. bei der Aufstellung oder Feststellung des Jahresabschlusses einer Vorschrift
 
-2. bei der Aufstellung des Konzernabschlusses einer Vorschrifta)des § 294 Abs. 1 über den Konsolidierungskreis,b)des § 297 Absatz 1a, 2 oder Absatz 3 oder des § 341j Abs. 1 Satz 1 in Verbindung mit einer der in Nummer 1 Buchstabe a bezeichneten Vorschriften über Form oder Inhalt,c)des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,d)des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung,e)des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oderf)des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 in Verbindung mit § 341j Abs. 1 Satz 2 oder 3 über die im Konzernanhang zu machenden Angaben, des § 294 Abs. 1 über den Konsolidierungskreis, des § 297 Absatz 1a, 2 oder Absatz 3 oder des § 341j Abs. 1 Satz 1 in Verbindung mit einer der in Nummer 1 Buchstabe a bezeichneten Vorschriften über Form oder Inhalt, des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot, des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung, des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oder des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 in Verbindung mit § 341j Abs. 1 Satz 2 oder 3 über die im Konzernanhang zu machenden Angaben,
+a) des § 243 Abs. 1 oder 2, der §§ 244, 245, 246 Abs. 1 oder 2, dieser in Verbindung mit § 341a Abs. 2 Satz 3, des § 246 Abs. 3 Satz 1, des § 247 Abs. 3, der §§ 248, 249 Abs. 1 Satz 1 oder Abs. 2, des § 250 Abs. 1 oder Abs. 2, des § 264 Absatz 1a oder Absatz 2, des § 341e Abs. 1 oder 2 oder der §§ 341f, 341g oder 341h über Form oder Inhalt,
+
+b) des § 253 Abs. 1 Satz 1, 2, 3 oder Satz 4, Abs. 2 Satz 1, auch in Verbindung mit Satz 2, Absatz 3 Satz 1, 2, 3, 4 oder Satz 5, Abs. 4, 5, der §§ 254, 256a, 341b Abs. 1 Satz 1 oder des § 341d über die Bewertung,
+
+c) des § 265 Abs. 2, 3 oder 4, des § 268 Abs. 3 oder 6, der §§ 272, 274 oder des § 277 Abs. 3 Satz 2 über die Gliederung,
+
+d) der §§ 284, 285 Nr. 1, 2 oder Nr. 3, auch in Verbindung mit § 341a Absatz 2 Satz 4, oder des § 285 Nummer 3a, 7, 9 bis 14a, 15a, 16 bis 33 oder Nummer 34 über die im Anhang zu machenden Angaben,
+
+2. bei der Aufstellung des Konzernabschlusses einer Vorschrift
+
+a) des § 294 Abs. 1 über den Konsolidierungskreis,
+
+b) des § 297 Absatz 1a, 2 oder Absatz 3 oder des § 341j Abs. 1 Satz 1 in Verbindung mit einer der in Nummer 1 Buchstabe a bezeichneten Vorschriften über Form oder Inhalt,
+
+c) des § 300 über die Konsolidierungsgrundsätze oder das Vollständigkeitsgebot,
+
+d) des § 308 Abs. 1 Satz 1 in Verbindung mit den in Nummer 1 Buchstabe b bezeichneten Vorschriften, des § 308 Abs. 2 oder des § 308a über die Bewertung,
+
+e) des § 311 Abs. 1 Satz 1 in Verbindung mit § 312 über die Behandlung assoziierter Unternehmen oder
+
+f) des § 308 Abs. 1 Satz 3, des § 313 oder des § 314 in Verbindung mit § 341j Abs. 1 Satz 2 oder 3 über die im Konzernanhang zu machenden Angaben,
 
 3. bei der Aufstellung des Lageberichts oder der Erstellung eines gesonderten nichtfinanziellen Berichts einer Vorschrift des § 289 oder des § 289a, des § 289f, auch in Verbindung mit § 341a Absatz 1b, oder des § 341a Absatz 1a, auch in Verbindung mit § 289b Absatz 2 oder 3 oder mit den §§ 289c, 289d oder § 289e Absatz 2, über den Inhalt des Lageberichts oder des gesonderten nichtfinanziellen Berichts,
 
@@ -4119,11 +4739,21 @@ Rückstellungen
 
 6. einer auf Grund des § 330 Abs. 3 und 4 in Verbindung mit Abs. 1 Satz 1 erlassenen Rechtsverordnung, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
+zuwiderhandelt. In den Fällen des Satzes 1 Nummer 3 wird eine Zuwiderhandlung gegen eine Vorschrift des § 289f Absatz 2 Nummer 4, auch in Verbindung mit Absatz 4 Satz 1, nicht dadurch ausgeschlossen, dass die Festlegungen oder Begründungen nach § 76 Absatz 4 des Aktiengesetzes, auch in Verbindung mit § 188 Absatz 1 Satz 2 des Versicherungsaufsichtsgesetzes, oder nach § 111 Absatz 5 des Aktiengesetzes, auch in Verbindung mit § 189 Absatz 3 Satz 1 des Versicherungsaufsichtsgesetzes, ganz oder zum Teil unterblieben sind. In den Fällen des Satzes 1 Nummer 4 wird eine Zuwiderhandlung gegen eine Vorschrift des § 315d in Verbindung mit § 289f Absatz 2 Nummer 4 nicht dadurch ausgeschlossen, dass die Festlegungen oder Begründungen nach § 76 Absatz 4 oder § 111 Absatz 5 des Aktiengesetzes ganz oder zum Teil unterblieben sind.
+
 (2) Ordnungswidrig handelt, wer einen Bestätigungsvermerk nach § 322 Absatz 1 erteilt zu dem Abschluss
 
 1. eines Versicherungsunternehmens, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 3 ist, oder
 
 2. eines Versicherungsunternehmens, das nicht in Nummer 1 genannt ist,
+
+obwohl nach § 319 Absatz 2 oder 3, jeweils auch in Verbindung mit Absatz 5, oder nach § 319b Absatz 1 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 2, er oder nach § 319 Absatz 4 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 5, oder nach § 319b Absatz 1 Satz 1 oder 2, jeweils auch in Verbindung mit Absatz 2, die Wirtschaftsprüfungsgesellschaft oder die Buchführungsgesellschaft, für die er tätig wird, nicht Abschlussprüfer sein darf. Ordnungswidrig handelt auch, wer einen Bestätigungsvermerk nach § 322 Absatz 1 erteilt zu dem Abschluss eines Versicherungsunternehmens, das ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 3 ist, obwohl
+
+1. er oder die Prüfungsgesellschaft, für die er tätig wird, oder ein Mitglied des Netzwerks, dem er oder die Prüfungsgesellschaft, für die er tätig wird, angehört, einer Vorschrift des Artikels 5 Absatz 4 Unterabsatz 1 Satz 1 oder Absatz 5 Unterabsatz 2 Satz 2 der Verordnung (EU) Nr. 537/2014 zuwiderhandelt oder
+
+2. er oder die Prüfungsgesellschaft, für die er tätig wird, nach Artikel 17 Absatz 3 der Verordnung (EU) Nr. 537/2014 die Abschlussprüfung nicht durchführen darf.
+
+Abschluss im Sinne der Sätze 1 und 2 ist ein Jahresabschluss, ein Einzelabschluss nach § 325 Absatz 2a oder ein Konzernabschluss, der aufgrund gesetzlicher Vorschriften zu prüfen ist.
 
 (2a) Ordnungswidrig handelt, wer als Mitglied eines nach § 324 Absatz 1 Satz 1, auch in Verbindung mit § 341k Absatz 3 Satz 1, eingerichteten Prüfungsausschusses eines Versicherungsunternehmens
 
@@ -4147,11 +4777,15 @@ Rückstellungen
 
 3. das Zweifache des aus der Ordnungswidrigkeit gezogenen wirtschaftlichen Vorteils, wobei der wirtschaftliche Vorteil erzielte Gewinne und vermiedene Verluste umfasst und geschätzt werden kann.
 
+In den Fällen des Absatzes 3 Satz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 oder Satz 2 ist § 30 Absatz 2 Satz 3 des Gesetzes über Ordnungswidrigkeiten anzuwenden.
+
 (3b) Gesamtumsatz im Sinne des Absatzes 3a Satz 1 Nummer 2 ist
 
 1. im Falle von Versicherungsunternehmen, die ihren Jahresabschluss nach den handelsrechtlichen Vorschriften oder dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum im Einklang mit der Richtlinie 91/674/EWG des Rates vom 19. Dezember 1991 über den Jahresabschluß und den konsolidierten Abschluß von Versicherungsunternehmen (ABl. L 374 vom 31.12.1991, S. 7), die zuletzt durch die Richtlinie 2006/46/EG (ABl. L 224 vom 16.8.2006, S. 1) geändert worden ist, aufstellen, der Betrag der gebuchten Bruttobeiträge nach Maßgabe der handelsrechtlichen Vorschriften oder des auf das Versicherungsunternehmen anwendbaren nationalen Rechts im Einklang mit Artikel 35 der Richtlinie 91/674/EWG,
 
 2. in Fällen, die nicht in Nummer 1 genannt sind, der Betrag der Umsatzerlöse, der sich bei Anwendung der Rechnungslegungsgrundsätze ergibt, die nach dem jeweiligen nationalen Recht für die Aufstellung des Jahresabschlusses des Versicherungsunternehmens gelten.
+
+Handelt es sich bei dem Versicherungsunternehmen um ein Mutterunternehmen oder um ein Tochterunternehmen im Sinne des § 290, ist anstelle des Gesamtumsatzes des Versicherungsunternehmens der jeweilige Gesamtbetrag im Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Ist ein Jahres- oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.
 
 (4) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen der Absätze 1 und 2a die Bundesanstalt für Finanzdienstleistungsaufsicht für die ihrer Aufsicht unterliegenden Versicherungsunternehmen und Pensionsfonds. Unterliegt ein Versicherungsunternehmen und Pensionsfonds der Aufsicht einer Landesbehörde, so ist diese in den Fällen der Absätze 1 und 2a zuständig. In den Fällen des Absatzes 2 ist die Abschlussprüferaufsichtsstelle beim Bundesamt für Wirtschaft und Ausfuhrkontrolle zuständig.
 
@@ -4164,6 +4798,8 @@ Rückstellungen
 1. als Mitglieder des vertretungsberechtigten Organs eines Versicherungsunternehmens oder eines Pensionsfonds § 341l in Verbindung mit § 325 über die Pflicht zur Offenlegung des Jahresabschlusses, des Lageberichts, des Konzernabschlusses, des Konzernlageberichts und anderer Unterlagen der Rechnungslegung oder
 
 2. als Hauptbevollmächtigter (§ 68 Absatz 2 des Versicherungsaufsichtsgesetzes) § 341l Abs. 1 über die Offenlegung der Rechnungslegungsunterlagen
+
+nicht befolgen, sind hierzu vom Bundesamt für Justiz durch Festsetzung von Ordnungsgeld anzuhalten.
 
 (2) Die §§ 335 bis 335b sind mit der Maßgabe entsprechend anzuwenden, dass Gesamtumsatz im Sinne des § 335 Absatz 1a Satz 1 Nummer 2 Folgendes ist:
 
@@ -4191,11 +4827,29 @@ Im Sinne dieses Unterabschnitts sind
 
 2. Kapitalgesellschaften, die Holzeinschlag in Primärwäldern betreiben: Kapitalgesellschaften, die auf den in Anhang I Abschnitt A Abteilung 02 Gruppe 02.2 der Verordnung (EG) Nr. 1893/2006 aufgeführten Gebieten in natürlich regenerierten Wäldern mit einheimischen Arten, in denen es keine deutlich sichtbaren Anzeichen für menschliche Eingriffe gibt und die ökologischen Prozesse nicht wesentlich gestört sind, tätig sind;
 
-3. Zahlungen: als Geldleistung oder Sachleistung entrichtete Beträge im Zusammenhang mit Tätigkeiten in der mineralgewinnenden Industrie oder dem Betrieb des Holzeinschlags in Primärwäldern, wenn sie auf einem der nachfolgend bezeichneten Gründe beruhen: a)Produktionszahlungsansprüche,b)Steuern, die auf die Erträge, die Produktion oder die Gewinne von Kapitalgesellschaften erhoben werden; ausgenommen sind Verbrauchsteuern, Umsatzsteuern, Mehrwertsteuern sowie Lohnsteuern der in Kapitalgesellschaften beschäftigten Arbeitnehmer und vergleichbare Steuern,c)Nutzungsentgelte,d)Dividenden und andere Gewinnausschüttungen aus Gesellschaftsanteilen,e)Unterzeichnungs-, Entdeckungs- und Produktionsboni,f)Lizenz-, Miet- und Zugangsgebühren sowie sonstige Gegenleistungen für Lizenzen oder Konzessionen sowieg)Zahlungen für die Verbesserung der Infrastruktur; Produktionszahlungsansprüche, Steuern, die auf die Erträge, die Produktion oder die Gewinne von Kapitalgesellschaften erhoben werden; ausgenommen sind Verbrauchsteuern, Umsatzsteuern, Mehrwertsteuern sowie Lohnsteuern der in Kapitalgesellschaften beschäftigten Arbeitnehmer und vergleichbare Steuern, Nutzungsentgelte, Dividenden und andere Gewinnausschüttungen aus Gesellschaftsanteilen, Unterzeichnungs-, Entdeckungs- und Produktionsboni, Lizenz-, Miet- und Zugangsgebühren sowie sonstige Gegenleistungen für Lizenzen oder Konzessionen sowie Zahlungen für die Verbesserung der Infrastruktur;
+3. Zahlungen: als Geldleistung oder Sachleistung entrichtete Beträge im Zusammenhang mit Tätigkeiten in der mineralgewinnenden Industrie oder dem Betrieb des Holzeinschlags in Primärwäldern, wenn sie auf einem der nachfolgend bezeichneten Gründe beruhen:
+
+a) Produktionszahlungsansprüche,
+
+b) Steuern, die auf die Erträge, die Produktion oder die Gewinne von Kapitalgesellschaften erhoben werden; ausgenommen sind Verbrauchsteuern, Umsatzsteuern, Mehrwertsteuern sowie Lohnsteuern der in Kapitalgesellschaften beschäftigten Arbeitnehmer und vergleichbare Steuern,
+
+c) Nutzungsentgelte,
+
+d) Dividenden und andere Gewinnausschüttungen aus Gesellschaftsanteilen,
+
+e) Unterzeichnungs-, Entdeckungs- und Produktionsboni,
+
+f) Lizenz-, Miet- und Zugangsgebühren sowie sonstige Gegenleistungen für Lizenzen oder Konzessionen sowie
+
+g) Zahlungen für die Verbesserung der Infrastruktur;
 
 4. staatliche Stellen: nationale, regionale oder lokale Behörden eines Mitgliedstaats der Europäischen Union, eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder eines Drittstaats einschließlich der von einer Behörde kontrollierten Abteilungen oder Agenturen sowie Unternehmen, auf die eine dieser Behörden im Sinne von § 290 beherrschenden Einfluss ausüben kann;
 
-5. Projekte: die Zusammenfassung operativer Tätigkeiten, die die Grundlage für Zahlungsverpflichtungen gegenüber einer staatlichen Stelle bilden und sich richten nach a)einem Vertrag, einer Lizenz, einem Mietvertrag, einer Konzession oder einer ähnlichen rechtlichen Vereinbarung oderb)einer Gesamtheit von operativ und geografisch verbundenen Verträgen, Lizenzen, Mietverträgen oder Konzessionen oder damit verbundenen Vereinbarungen mit einer staatlichen Stelle, die im Wesentlichen ähnliche Bedingungen vorsehen; einem Vertrag, einer Lizenz, einem Mietvertrag, einer Konzession oder einer ähnlichen rechtlichen Vereinbarung oder einer Gesamtheit von operativ und geografisch verbundenen Verträgen, Lizenzen, Mietverträgen oder Konzessionen oder damit verbundenen Vereinbarungen mit einer staatlichen Stelle, die im Wesentlichen ähnliche Bedingungen vorsehen;
+5. Projekte: die Zusammenfassung operativer Tätigkeiten, die die Grundlage für Zahlungsverpflichtungen gegenüber einer staatlichen Stelle bilden und sich richten nach
+
+a) einem Vertrag, einer Lizenz, einem Mietvertrag, einer Konzession oder einer ähnlichen rechtlichen Vereinbarung oder
+
+b) einer Gesamtheit von operativ und geografisch verbundenen Verträgen, Lizenzen, Mietverträgen oder Konzessionen oder damit verbundenen Vereinbarungen mit einer staatlichen Stelle, die im Wesentlichen ähnliche Bedingungen vorsehen;
 
 6. Zahlungsberichte: Berichte über Zahlungen von Kapitalgesellschaften an staatliche Stellen im Zusammenhang mit ihrer Tätigkeit in der mineralgewinnenden Industrie oder mit dem Betrieb des Holzeinschlags in Primärwäldern;
 
@@ -4325,13 +4979,21 @@ Im Sinne dieses Unterabschnitts sind
 
 2. oberste Mutterunternehmen sind und sie oder ein verbundenes Unternehmen eine Niederlassung, eine feste Geschäftseinrichtung oder eine dauerhafte Geschäftstätigkeit in mindestens einem anderen Staat haben oder
 
-3. Tochterunternehmen von obersten Mutterunternehmen mit Sitz in einem Drittstaat sind und a)mittelgroß oder groß im Sinne des § 267 Absatz 2 bis 4 sind oderb)ausschließlich dem Zweck dienen, die Berichtspflichten nach diesem Unterabschnitt zu umgehen. mittelgroß oder groß im Sinne des § 267 Absatz 2 bis 4 sind oder ausschließlich dem Zweck dienen, die Berichtspflichten nach diesem Unterabschnitt zu umgehen.
+3. Tochterunternehmen von obersten Mutterunternehmen mit Sitz in einem Drittstaat sind und
+
+a) mittelgroß oder groß im Sinne des § 267 Absatz 2 bis 4 sind oder
+
+b) ausschließlich dem Zweck dienen, die Berichtspflichten nach diesem Unterabschnitt zu umgehen.
 
 (2) Dieser Unterabschnitt ist ferner anzuwenden auf Kapitalgesellschaften mit Sitz in einem Drittstaat, die
 
 1. unverbundene Unternehmen sind oder verbundene Unternehmen sind, wenn das oberste Mutterunternehmen seinen Sitz in einem Drittstaat hat, und
 
-2. eine Zweigniederlassung im Inland haben, a)deren Umsatzerlöse im Sinne des § 342b Absatz 4 in mindestens zwei aufeinander folgenden Geschäftsjahren jeweils 12 Millionen Euro übersteigen und diesen Betrag danach in zwei aufeinander folgenden Geschäftsjahren jeweils nicht unterschreiten oderb)die ausschließlich dem Zweck dient, die Berichtspflichten nach diesem Unterabschnitt zu umgehen. deren Umsatzerlöse im Sinne des § 342b Absatz 4 in mindestens zwei aufeinander folgenden Geschäftsjahren jeweils 12 Millionen Euro übersteigen und diesen Betrag danach in zwei aufeinander folgenden Geschäftsjahren jeweils nicht unterschreiten oder die ausschließlich dem Zweck dient, die Berichtspflichten nach diesem Unterabschnitt zu umgehen.
+2. eine Zweigniederlassung im Inland haben,
+
+a) deren Umsatzerlöse im Sinne des § 342b Absatz 4 in mindestens zwei aufeinander folgenden Geschäftsjahren jeweils 12 Millionen Euro übersteigen und diesen Betrag danach in zwei aufeinander folgenden Geschäftsjahren jeweils nicht unterschreiten oder
+
+b) die ausschließlich dem Zweck dient, die Berichtspflichten nach diesem Unterabschnitt zu umgehen.
 
 ### § 342a — Begriffsbestimmungen
 
@@ -4359,6 +5021,8 @@ Im Sinne dieses Unterabschnitts sind
 
 2. § 342k Absatz 1 und § 342l
 
+zu erstellen, wenn die in den Jahresabschlüssen der Gesellschaft ausgewiesenen Umsatzerlöse in mindestens zwei aufeinander folgenden Geschäftsjahren jeweils 750 Millionen Euro übersteigen.
+
 (2) Die Mitglieder des vertretungsberechtigten Organs einer Gesellschaft im Sinne des § 342 Absatz 1 Nummer 1 sind von der Pflicht nach Absatz 1 befreit, wenn die Gesellschaft ein CRR-Kreditinstitut im Sinne des § 1 Absatz 3d Satz 1 des Kreditwesengesetzes oder ein Großes Wertpapierinstitut im Sinne des § 2 Absatz 18 des Wertpapierinstitutsgesetzes ist und für den Berichtszeitraum die nach § 26a Absatz 1 Satz 2 des Kreditwesengesetzes erforderlichen Angaben offengelegt hat.
 
 (3) Die Pflicht nach Absatz 1 erlischt, wenn die in den Jahresabschlüssen ausgewiesenen Umsatzerlöse in zwei aufeinander folgenden Geschäftsjahren jeweils 750 Millionen Euro unterschreiten.
@@ -4379,6 +5043,8 @@ Im Sinne dieses Unterabschnitts sind
 
 2. § 342k Absatz 1 und § 342l
 
+zu erstellen, wenn die in den Konzernabschlüssen der Gesellschaft ausgewiesenen Konzernumsatzerlöse in mindestens zwei aufeinander folgenden Geschäftsjahren jeweils 750 Millionen Euro übersteigen.
+
 (2) Die Mitglieder des vertretungsberechtigten Organs einer Gesellschaft im Sinne des § 342 Absatz 1 Nummer 2 sind von der Pflicht nach Absatz 1 befreit, wenn die Gesellschaft ein CRR-Kreditinstitut im Sinne des § 1 Absatz 3d Satz 1 des Kreditwesengesetzes oder ein Großes Wertpapierinstitut im Sinne des § 2 Absatz 18 des Wertpapierinstitutsgesetzes ist und für den Berichtszeitraum unter Einbeziehung sämtlicher in den Konzernabschluss der Gesellschaft einbezogenen Unternehmen die nach § 26a Absatz 1 Satz 2 des Kreditwesengesetzes erforderlichen Angaben offengelegt hat.
 
 (3) Die Pflicht nach Absatz 1 erlischt, wenn die in den Konzernabschlüssen ausgewiesenen Konzernumsatzerlöse in zwei aufeinander folgenden Geschäftsjahren jeweils 750 Millionen Euro unterschreiten.
@@ -4397,7 +5063,13 @@ Im Sinne dieses Unterabschnitts sind
 
 1. eine Erklärung darüber, dass das oberste Mutterunternehmen einen Ertragsteuerinformationsbericht nicht zur Verfügung gestellt hat oder dass der zur Verfügung gestellte Bericht nicht den gesetzlichen Vorgaben entspricht, sowie
 
-2. einen Ertragsteuerinformationsbericht gemäß a)§ 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 1 und § 342k Absatz 2 sowieb)§ 342k Absatz 1 und § 342lmit denjenigen Angaben, über die die Gesellschaft verfügt und die sie beschaffen kann. § 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 1 und § 342k Absatz 2 sowie § 342k Absatz 1 und § 342l
+2. einen Ertragsteuerinformationsbericht gemäß
+
+a) § 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 1 und § 342k Absatz 2 sowie
+
+b) § 342k Absatz 1 und § 342l
+
+mit denjenigen Angaben, über die die Gesellschaft verfügt und die sie beschaffen kann.
 
 (3) Die Mitglieder des vertretungsberechtigten Organs einer Gesellschaft im Sinne des § 342 Absatz 1 Nummer 3 sind von den Pflichten nach den Absätzen 1 und 2 befreit, wenn das oberste Mutterunternehmen einen Ertragsteuerinformationsbericht gemäß § 342g Nummer 2, den §§ 342h, 342i und 342j Absatz 3 sowie den §§ 342k und 342l erstellt hat, der
 
@@ -4419,7 +5091,13 @@ Im Sinne dieses Unterabschnitts sind
 
 1. eine Erklärung darüber, dass die Hauptniederlassung einen Ertragsteuerinformationsbericht nicht zur Verfügung gestellt hat oder dass der zur Verfügung gestellte Bericht nicht den gesetzlichen Vorgaben entspricht, sowie
 
-2. einen Ertragsteuerinformationsbericht gemäß a)§ 342g Nummer 1, § 342h Absatz 1 Nummer 1 bis 3 und Absatz 2 bis 5, den §§ 342i, 342j Absatz 2 und § 342k Absatz 2 sowieb)§ 342k Absatz 1 und § 342lmit denjenigen Angaben, über die sie verfügen und die sie beschaffen können. § 342g Nummer 1, § 342h Absatz 1 Nummer 1 bis 3 und Absatz 2 bis 5, den §§ 342i, 342j Absatz 2 und § 342k Absatz 2 sowie § 342k Absatz 1 und § 342l
+2. einen Ertragsteuerinformationsbericht gemäß
+
+a) § 342g Nummer 1, § 342h Absatz 1 Nummer 1 bis 3 und Absatz 2 bis 5, den §§ 342i, 342j Absatz 2 und § 342k Absatz 2 sowie
+
+b) § 342k Absatz 1 und § 342l
+
+mit denjenigen Angaben, über die sie verfügen und die sie beschaffen können.
 
 (3) Die nach den Absätzen 1 und 2 Verpflichteten sind von den dort genannten Pflichten befreit, wenn die Kapitalgesellschaft einen Ertragsteuerinformationsbericht gemäß § 342g Nummer 1, § 342h Absatz 1 Nummer 1 bis 3 und Absatz 2 bis 5, den §§ 342i und 342j Absatz 2 sowie den §§ 342k und 342l erstellt hat, der
 
@@ -4445,7 +5123,13 @@ Im Sinne dieses Unterabschnitts sind
 
 1. eine Erklärung darüber, dass das oberste Mutterunternehmen einen Ertragsteuerinformationsbericht nicht zur Verfügung gestellt hat oder dass der zur Verfügung gestellte Bericht nicht den gesetzlichen Vorgaben entspricht, sowie
 
-2. einen Ertragsteuerinformationsbericht gemäß a)§ 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 3 und § 342k Absatz 2 sowieb)§ 342k Absatz 1 und § 342lmit denjenigen Angaben, über die sie verfügen und die sie beschaffen können. § 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 3 und § 342k Absatz 2 sowie § 342k Absatz 1 und § 342l
+2. einen Ertragsteuerinformationsbericht gemäß
+
+a) § 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 3 und § 342k Absatz 2 sowie
+
+b) § 342k Absatz 1 und § 342l
+
+mit denjenigen Angaben, über die sie verfügen und die sie beschaffen können.
 
 (3) Die nach den Absätzen 1 und 2 Verpflichteten sind von den dort genannten Pflichten befreit, wenn das oberste Mutterunternehmen einen Ertragsteuerinformationsbericht gemäß § 342g Nummer 2, den §§ 342h, 342i, 342j Absatz 3 sowie den §§ 342k und 342l erstellt hat, der
 
@@ -4479,7 +5163,11 @@ In den Ertragsteuerinformationsbericht sind einzubeziehen:
 
 3. die verwendete Währung;
 
-4. in den Fällen der §§ 342c, 342d und 342f die Namen aller Tochterunternehmen, die in den für den Berichtszeitraum aufgestellten Konzernabschluss des obersten Mutterunternehmens einbezogen sind und ihren Sitz in folgenden Gebieten haben: a)in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oderb)in Steuerhoheitsgebieten, die am 1. März des Berichtszeitraums in den Anhängen I und II der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke (ABl. C 103 vom 3.3.2022, S. 1) in der jeweils geltenden Fassung aufgeführt sind. in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in Steuerhoheitsgebieten, die am 1. März des Berichtszeitraums in den Anhängen I und II der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke (ABl. C 103 vom 3.3.2022, S. 1) in der jeweils geltenden Fassung aufgeführt sind.
+4. in den Fällen der §§ 342c, 342d und 342f die Namen aller Tochterunternehmen, die in den für den Berichtszeitraum aufgestellten Konzernabschluss des obersten Mutterunternehmens einbezogen sind und ihren Sitz in folgenden Gebieten haben:
+
+a) in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder
+
+b) in Steuerhoheitsgebieten, die am 1. März des Berichtszeitraums in den Anhängen I und II der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke (ABl. C 103 vom 3.3.2022, S. 1) in der jeweils geltenden Fassung aufgeführt sind.
 
 (2) Im Ertragsteuerinformationsbericht sind ferner zu dem oder den einzubeziehenden Unternehmen nach Maßgabe des § 342i anzugeben:
 
@@ -4501,7 +5189,11 @@ In den Ertragsteuerinformationsbericht sind einzubeziehen:
 
 1. die Zahl der Arbeitnehmer nach Absatz 2 Nummer 2 ist in Vollzeitäquivalenten anzugeben;
 
-2. die Erträge nach Absatz 2 Nummer 3 umfassen a)bei Unternehmen, die ihren Jahresabschluss für den Berichtszeitraum nach Maßgabe des jeweiligen nationalen Rechts im Einklang mit der Richtlinie 2013/34/EU aufstellen, diejenigen Posten nach nationalem Recht, die den Posten 1, 4, 9 bis 11 in Anhang V oder den Posten 1, 6 bis 9 in Anhang VI der Richtlinie 2013/34/EU entsprechen, wobei jeweils von verbundenen Unternehmen erhaltene Dividenden nicht berücksichtigt werden dürfen, oderb)bei allen anderen Unternehmen diejenigen Erträge, welche sich bei Anwendung der Rechnungslegungsgrundsätze ergeben, auf deren Grundlage der Jahresabschluss für den Berichtszeitraum aufgestellt wird, wobei Erträge aus Wertanpassungen und von verbundenen Unternehmen erhaltene Dividenden nicht berücksichtigt werden dürfen; bei Unternehmen, die ihren Jahresabschluss für den Berichtszeitraum nach Maßgabe des jeweiligen nationalen Rechts im Einklang mit der Richtlinie 2013/34/EU aufstellen, diejenigen Posten nach nationalem Recht, die den Posten 1, 4, 9 bis 11 in Anhang V oder den Posten 1, 6 bis 9 in Anhang VI der Richtlinie 2013/34/EU entsprechen, wobei jeweils von verbundenen Unternehmen erhaltene Dividenden nicht berücksichtigt werden dürfen, oder bei allen anderen Unternehmen diejenigen Erträge, welche sich bei Anwendung der Rechnungslegungsgrundsätze ergeben, auf deren Grundlage der Jahresabschluss für den Berichtszeitraum aufgestellt wird, wobei Erträge aus Wertanpassungen und von verbundenen Unternehmen erhaltene Dividenden nicht berücksichtigt werden dürfen;
+2. die Erträge nach Absatz 2 Nummer 3 umfassen
+
+a) bei Unternehmen, die ihren Jahresabschluss für den Berichtszeitraum nach Maßgabe des jeweiligen nationalen Rechts im Einklang mit der Richtlinie 2013/34/EU aufstellen, diejenigen Posten nach nationalem Recht, die den Posten 1, 4, 9 bis 11 in Anhang V oder den Posten 1, 6 bis 9 in Anhang VI der Richtlinie 2013/34/EU entsprechen, wobei jeweils von verbundenen Unternehmen erhaltene Dividenden nicht berücksichtigt werden dürfen, oder
+
+b) bei allen anderen Unternehmen diejenigen Erträge, welche sich bei Anwendung der Rechnungslegungsgrundsätze ergeben, auf deren Grundlage der Jahresabschluss für den Berichtszeitraum aufgestellt wird, wobei Erträge aus Wertanpassungen und von verbundenen Unternehmen erhaltene Dividenden nicht berücksichtigt werden dürfen;
 
 3. der Gewinn oder Verlust vor Ertragsteuern nach Absatz 2 Nummer 4 ist in Anwendung der Rechnungslegungsgrundsätze zu bestimmen, auf deren Grundlage der Jahresabschluss für den Berichtszeitraum aufgestellt wird;
 
@@ -4524,6 +5216,8 @@ In den Ertragsteuerinformationsbericht sind einzubeziehen:
 2. für jedes Steuerhoheitsgebiet, das im Berichtszeitraum am 1. März in Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt war;
 
 3. für jedes Steuerhoheitsgebiet, das im Berichtszeitraum und in dem diesem unmittelbar vorausgehenden Geschäftsjahr jeweils am 1. März in Anhang II der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt war.
+
+Für andere Steuerhoheitsgebiete sind die Angaben nach § 342h Absatz 2 zusammengefasst auszuweisen.
 
 (2) Die Angaben sind demjenigen Steuerhoheitsgebiet zuzuordnen, in dem die Niederlassung oder feste Geschäftseinrichtung belegen ist oder die dauerhafte Geschäftstätigkeit besteht, auf die sich die Angaben jeweils beziehen, vorausgesetzt, die Niederlassung, feste Geschäftseinrichtung oder dauerhafte Geschäftstätigkeit kann im betreffenden Steuerhoheitsgebiet der Ertragsteuer unterliegen. Angaben zu einbehaltenen Gewinnen sind stets dem Steuerhoheitsgebiet zuzuordnen, in dem die Hauptniederlassung belegen ist. Unterliegen mehrere verbundene Unternehmen in einem Steuerhoheitsgebiet der Ertragsteuer, so sind die nach den Sätzen 1 und 2 diesem Steuerhoheitsgebiet jeweils zuzuordnenden Angaben für das Steuerhoheitsgebiet zusammenzufassen. Angaben zu einer Niederlassung, festen Geschäftseinrichtung oder dauerhaften Geschäftstätigkeit dürfen nicht mehr als einem Steuerhoheitsgebiet zugeordnet werden.
 
@@ -4573,7 +5267,11 @@ In den Ertragsteuerinformationsbericht sind einzubeziehen:
 
 1. ihre Pflicht zur Offenlegung gemäß § 342m Absatz 1 erfüllt haben und
 
-2. auf der Internetseite der Gesellschaft für mindestens fünf Jahre den Hinweis veröffentlichen, dass a)der Ertragsteuerinformationsbericht über die Internetseite des Unternehmensregisters kostenlos zugänglich ist undb)die Pflicht zur Veröffentlichung des Ertragsteuerinformationsberichts auf der Internetseite der Gesellschaft deshalb entfällt. der Ertragsteuerinformationsbericht über die Internetseite des Unternehmensregisters kostenlos zugänglich ist und die Pflicht zur Veröffentlichung des Ertragsteuerinformationsberichts auf der Internetseite der Gesellschaft deshalb entfällt.
+2. auf der Internetseite der Gesellschaft für mindestens fünf Jahre den Hinweis veröffentlichen, dass
+
+a) der Ertragsteuerinformationsbericht über die Internetseite des Unternehmensregisters kostenlos zugänglich ist und
+
+b) die Pflicht zur Veröffentlichung des Ertragsteuerinformationsberichts auf der Internetseite der Gesellschaft deshalb entfällt.
 
 (2) Die Mitglieder des vertretungsberechtigten Organs einer Gesellschaft im Sinne des § 342 Absatz 1 Nummer 3, die der Pflicht nach § 342d Absatz 1 unterliegen, haben für die Gesellschaft spätestens ein Jahr nach dem Ende des Berichtszeitraums für mindestens fünf Jahre Folgendes kostenlos und in deutscher Sprache auf der Internetseite der Gesellschaft oder der eines verbundenen Unternehmens zu veröffentlichen:
 
@@ -4581,11 +5279,15 @@ In den Ertragsteuerinformationsbericht sind einzubeziehen:
 
 2. im Falle des § 342m Absatz 2 Satz 2 die Erklärung und den Ertragsteuerinformationsbericht, die beziehungsweise den die Gesellschaft erstellt hat.
 
+Absatz 1 Satz 2 ist entsprechend anzuwenden.
+
 (3) Die in § 13e Absatz 2 Satz 5 Nummer 3 genannten angemeldeten Personen oder, wenn solche nicht vorhanden sind, die Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft im Sinne des § 342 Absatz 2, die der Pflicht nach § 342e Absatz 1 oder § 342f Absatz 1 unterliegen, haben für die Kapitalgesellschaft spätestens ein Jahr nach dem Ende des Berichtszeitraums für mindestens fünf Jahre Folgendes kostenlos und in deutscher Sprache auf der Internetseite der Kapitalgesellschaft oder gegebenenfalls derjenigen eines verbundenen Unternehmens zu veröffentlichen:
 
 1. im Falle des § 342m Absatz 3 Satz 1 den Ertragsteuerinformationsbericht, den die Hauptniederlassung oder das oberste Mutterunternehmen zur Verfügung gestellt hat, oder
 
 2. im Falle des § 342m Absatz 3 Satz 2 die Erklärung und den Ertragsteuerinformationsbericht, die beziehungsweise den sie für die Kapitalgesellschaft erstellt haben.
+
+Absatz 1 Satz 2 ist entsprechend anzuwenden.
 
 ## Fünfter Titel: Bußgeldvorschriften; Ordnungsgelder
 
@@ -4609,6 +5311,8 @@ Das Bundesamt für Justiz hat ein Ordnungsgeldverfahren durchzuführen gegen
 
 2. die Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft im Sinne des § 342 Absatz 2, die § 342m Absatz 3 hinsichtlich der Pflicht zur Offenlegung des Ertragsteuerinformationsberichts oder der Erklärung nach § 342e Absatz 2 Nummer 1 oder § 342f Absatz 2 Nummer 1 nicht befolgen.
 
+Im Falle des Satzes 1 Nummer 2 treten die in § 13e Absatz 2 Satz 5 Nummer 3 genannten angemeldeten Personen, sobald sie angemeldet sind, an die Stelle der Mitglieder des vertretungsberechtigten Organs der Kapitalgesellschaft. Das Ordnungsgeldverfahren kann im Falle des Satzes 1 Nummer 1 auch gegen die Gesellschaft im Sinne des § 342 Absatz 1 und im Falle des Satzes 1 Nummer 2 auch gegen die Kapitalgesellschaft im Sinne des § 342 Absatz 2 durchgeführt werden. § 335 Absatz 1 Satz 3 bis 5 und Absatz 1c bis 7 sowie die §§ 335a und 335b sind mit der Maßgabe entsprechend anzuwenden, dass das Ordnungsgeld höchstens zweihundertfünfzigtausend Euro beträgt.
+
 ## Fünfter Abschnitt: Privates Rechnungslegungsgremium; Rechnungslegungsbeirat
 
 ### § 342q — Privates Rechnungslegungsgremium
@@ -4622,6 +5326,8 @@ Das Bundesamt für Justiz hat ein Ordnungsgeldverfahren durchzuführen gegen
 3. Vertretung der Bundesrepublik Deutschland in internationalen Standardisierungsgremien und
 
 4. Erarbeitung von Interpretationen der internationalen Rechnungslegungsstandards im Sinn des § 315e Absatz 1.
+
+Es darf jedoch nur eine solche Einrichtung anerkannt werden, die aufgrund ihrer Satzung gewährleistet, daß die Empfehlungen und Interpretationen unabhängig und ausschließlich von Rechnungslegern in einem Verfahren entwickelt und beschlossen werden, das die fachlich interessierte Öffentlichkeit einbezieht. Soweit Unternehmen oder Organisationen von Rechnungslegern Mitglied einer solchen Einrichtung sind, dürfen die Mitgliedschaftsrechte nur von Rechnungslegern ausgeübt werden.
 
 (2) Die Beachtung der die Konzernrechnungslegung betreffenden Grundsätze ordnungsmäßiger Buchführung wird vermutet, soweit vom Bundesministerium der Justiz bekanntgemachte Empfehlungen einer nach Absatz 1 Satz 1 anerkannten Einrichtung beachtet worden sind.
 
@@ -5055,6 +5761,8 @@ Die Vorschriften der §§ 397 und 398 finden auch im Falle der Ausführung der K
 
 2. die Beförderung zum Betrieb eines gewerblichen Unternehmens gehört.
 
+Erfordert das Unternehmen nach Art oder Umfang einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb nicht und ist die Firma des Unternehmens auch nicht nach § 2 in das Handelsregister eingetragen, so sind in Ansehung des Frachtgeschäfts auch insoweit die Vorschriften des Ersten Abschnitts des Vierten Buches ergänzend anzuwenden; dies gilt jedoch nicht für die §§ 348 bis 350.
+
 ### § 408 — Frachtbrief. Verordnungsermächtigung
 
 (1) Der Frachtführer kann die Ausstellung eines Frachtbriefs mit folgenden Angaben verlangen:
@@ -5082,6 +5790,8 @@ Die Vorschriften der §§ 397 und 398 finden auch im Falle der Ausführung der K
 11. Weisungen für die Zoll- und sonstige amtliche Behandlung des Gutes;
 
 12. eine Vereinbarung über die Beförderung in offenem, nicht mit Planen gedecktem Fahrzeug oder auf Deck.
+
+In den Frachtbrief können weitere Angaben eingetragen werden, die die Parteien für zweckmäßig halten.
 
 (2) Der Frachtbrief wird in drei Originalausfertigungen ausgestellt, die vom Absender unterzeichnet werden. Der Absender kann verlangen, daß auch der Frachtführer den Frachtbrief unterzeichnet. Nachbildungen der eigenhändigen Unterschriften durch Druck oder Stempel genügen. Eine Ausfertigung ist für den Absender bestimmt, eine begleitet das Gut, eine behält der Frachtführer.
 
@@ -5150,6 +5860,8 @@ Der Absender hat das Gut, soweit dessen Natur unter Berücksichtigung der verein
 1. die vereinbarte Fracht, das etwaige Standgeld sowie zu ersetzende Aufwendungen unter Anrechnung dessen, was er infolge der Aufhebung des Vertrages an Aufwendungen erspart oder anderweitig erwirbt oder zu erwerben böswillig unterläßt, oder
 
 2. ein Drittel der vereinbarten Fracht (Fautfracht)
+
+verlangen. Beruht die Kündigung auf Gründen, die dem Risikobereich des Frachtführers zuzurechnen sind, so entfällt der Anspruch auf Fautfracht nach Satz 1 Nr. 2; in diesem Falle entfällt auch der Anspruch nach Satz 1 Nr. 1, soweit die Beförderung für den Absender nicht von Interesse ist.
 
 (3) Wurde vor der Kündigung bereits Gut verladen, so kann der Frachtführer auf Kosten des Absenders Maßnahmen entsprechend § 419 Abs. 3 Satz 2 bis 4 ergreifen oder vom Absender verlangen, daß dieser das Gut unverzüglich entlädt. Der Frachtführer braucht das Entladen des Gutes nur zu dulden, soweit dies ohne Nachteile für seinen Betrieb und ohne Schäden für die Absender oder Empfänger anderer Sendungen möglich ist. Beruht die Kündigung auf Gründen, die dem Risikobereich des Frachtführers zuzurechnen sind, so ist abweichend von den Sätzen 1 und 2 der Frachtführer verpflichtet, das Gut, das bereits verladen wurde, unverzüglich auf eigene Kosten zu entladen.
 
@@ -5321,6 +6033,8 @@ Haftet der Frachtführer wegen der Verletzung einer mit der Ausführung der Bef�
 
 3. das Gut vor Übernahme zur Beförderung dem Dritten oder einer Person, die von diesem ihr Recht zum Besitz ableitet, abhanden gekommen ist.
 
+Satz 2 Nummer 1 gilt jedoch nicht für eine nach § 449 zulässige Vereinbarung über die Begrenzung der vom Frachtführer zu leistenden Entschädigung wegen Verlust oder Beschädigung des Gutes auf einen niedrigeren als den gesetzlich vorgesehenen Betrag, wenn dieser den Betrag von 2 Rechnungseinheiten nicht unterschreitet.
+
 ### § 435 — Wegfall der Haftungsbefreiungen und -begrenzungen
 
 Die in diesem Unterabschnitt und im Frachtvertrag vorgesehenen Haftungsbefreiungen und Haftungsbegrenzungen gelten nicht, wenn der Schaden auf eine Handlung oder Unterlassung zurückzuführen ist, die der Frachtführer oder eine in § 428 genannte Person vorsätzlich oder leichtfertig und in dem Bewußtsein, daß ein Schaden mit Wahrscheinlichkeit eintreten werde, begangen hat.
@@ -5441,6 +6155,8 @@ Die Begebung des Ladescheins an den darin benannten Empfänger hat, sofern der F
 
 2. für den Verwender der vorformulierten Vertragsbedingungen ungünstiger ist als der in § 431 Absatz 1 und 2 vorgesehene Betrag.
 
+Ferner kann abweichend von Absatz 1 durch vorformulierte Vertragsbedingungen die vom Absender nach § 414 zu leistende Entschädigung der Höhe nach beschränkt werden.
+
 (3) Ist der Absender ein Verbraucher, so kann in keinem Fall zu seinem Nachteil von den in Absatz 1 Satz 1 genannten Vorschriften abgewichen werden, es sei denn, der Frachtvertrag hat die Beförderung von Briefen oder briefähnlichen Sendungen zum Gegenstand.
 
 (4) Unterliegt der Frachtvertrag ausländischem Recht, so sind die Absätze 1 bis 3 gleichwohl anzuwenden, wenn nach dem Vertrag sowohl der Ort der Übernahme als auch der Ort der Ablieferung des Gutes im Inland liegen.
@@ -5465,8 +6181,7 @@ Hat der Frachtvertrag die Beförderung von Umzugsgut zum Gegenstand, so sind auf
 
 (2) Ist der Absender ein Verbraucher, so zählt zu den Pflichten des Frachtführers ferner die Ausführung sonstiger auf den Umzug bezogener Leistungen wie die Verpackung und Kennzeichnung des Umzugsgutes.
 
-### § 451b — Frachtbrief. Gefährliches Gut. Begleitpapiere.
-Mitteilungs- und Auskunftspflichten
+### § 451b — Frachtbrief. Gefährliches Gut. Begleitpapiere. Mitteilungs- und Auskunftspflichten
 
 (1) Abweichend von § 408 ist der Absender nicht verpflichtet, einen Frachtbrief auszustellen.
 
@@ -5518,6 +6233,8 @@ Ist der Absender ein Verbraucher, so kann sich der Frachtführer oder eine in §
 
 2. auf § 451f in Verbindung mit § 438 nicht berufen, soweit der Frachtführer es unterläßt, den Empfänger spätestens bei der Ablieferung des Gutes über die Form und Frist der Schadensanzeige sowie die Rechtsfolgen bei Unterlassen der Schadensanzeige zu unterrichten.
 
+Die Unterrichtung nach Satz 1 Nr. 1 muß in drucktechnisch deutlicher Gestaltung besonders hervorgehoben sein.
+
 ### § 451h — Abweichende Vereinbarungen
 
 (1) Ist der Absender ein Verbraucher, so kann von den die Haftung des Frachtführers und des Absenders regelnden Vorschriften dieses Unterabschnitts sowie den danach auf den Umzugsvertrag anzuwendenden Vorschriften des Ersten Unterabschnitts nicht zum Nachteil des Absenders abgewichen werden.
@@ -5526,8 +6243,7 @@ Ist der Absender ein Verbraucher, so kann sich der Frachtführer oder eine in §
 
 (3) Unterliegt der Umzugsvertrag ausländischem Recht, so sind die Absätze 1 und 2 gleichwohl anzuwenden, wenn nach dem Vertrag der Ort der Übernahme und der Ort der Ablieferung des Gutes im Inland liegen.
 
-## Dritter Unterabschnitt: Beförderung mit
-verschiedenartigen Beförderungsmitteln
+## Dritter Unterabschnitt: Beförderung mit verschiedenartigen Beförderungsmitteln
 
 ### § 452 — Frachtvertrag über eine Beförderung mit verschiedenartigen Beförderungsmitteln
 
@@ -5543,8 +6259,7 @@ Steht fest, daß der Verlust, die Beschädigung oder das Ereignis, das zu einer 
 
 (2) Für den Beginn der Verjährung des Anspruchs wegen Verlust, Beschädigung oder Überschreitung der Lieferfrist ist, wenn auf den Ablieferungszeitpunkt abzustellen ist, der Zeitpunkt der Ablieferung an den Empfänger maßgebend. Der Anspruch verjährt auch bei bekanntem Schadensort frühestens nach Maßgabe des § 439.
 
-### § 452c — Umzugsvertrag über eine Beförderung mit verschiedenartigen
-Beförderungsmitteln
+### § 452c — Umzugsvertrag über eine Beförderung mit verschiedenartigen Beförderungsmitteln
 
 Hat der Frachtvertrag die Beförderung von Umzugsgut mit verschiedenartigen Beförderungsmitteln zum Gegenstand, so sind auf den Vertrag die Vorschriften des Zweiten Unterabschnitts anzuwenden. § 452a ist nur anzuwenden, soweit für die Teilstrecke, auf der der Schaden eingetreten ist, Bestimmungen eines für die Bundesrepublik Deutschland verbindlichen internationalen Übereinkommens gelten.
 
@@ -5557,6 +6272,8 @@ Hat der Frachtvertrag die Beförderung von Umzugsgut mit verschiedenartigen Bef�
 1. unabhängig davon, auf welcher Teilstrecke der Schaden eintreten wird, oder
 
 2. für den Fall des Schadenseintritts auf einer in der Vereinbarung genannten Teilstrecke
+
+nach den Vorschriften des Ersten Unterabschnitts bestimmt.
 
 (3) Vereinbarungen, die die Anwendung der für eine Teilstrecke zwingend geltenden Bestimmungen eines für die Bundesrepublik Deutschland verbindlichen internationalen Übereinkommens ausschließen, sind unwirksam.
 
@@ -5599,6 +6316,8 @@ Hat der Frachtvertrag die Beförderung von Umzugsgut mit verschiedenartigen Bef�
 2. Unterlassen der Mitteilung über die Gefährlichkeit des Gutes oder
 
 3. Fehlen, Unvollständigkeit oder Unrichtigkeit der Urkunden oder Auskünfte, die für eine amtliche Behandlung des Gutes erforderlich sind.
+
+§ 414 Absatz 2 ist entsprechend anzuwenden.
 
 (3) Ist der Versender ein Verbraucher, so hat er dem Spediteur Schäden und Aufwendungen nach Absatz 2 nur zu ersetzen, soweit ihn ein Verschulden trifft.
 
@@ -5660,6 +6379,8 @@ Der Spediteur hat für alle Forderungen aus dem Speditionsvertrag ein Pfandrecht
 
 2. für den Verwender der vorformulierten Vertragsbedingungen ungünstiger ist als der in § 431 Absatz 1 und 2 vorgesehene Betrag.
 
+Ferner kann durch vorformulierte Vertragsbedingungen die vom Versender nach § 455 Absatz 2 oder 3 zu leistende Entschädigung der Höhe nach beschränkt werden.
+
 (3) Von § 458 Satz 2, § 459 Satz 1 und § 460 Absatz 2 Satz 1 kann nur insoweit durch vertragliche Vereinbarung abgewichen werden, als die darin in Bezug genommenen Vorschriften abweichende Vereinbarungen zulassen.
 
 (4) Ist der Versender ein Verbraucher, so kann in keinem Fall zu seinem Nachteil von den in Absatz 1 genannten Vorschriften abgewichen werden, es sei denn, der Speditionsvertrag hat die Beförderung von Briefen oder briefähnlichen Sendungen zum Gegenstand.
@@ -5686,6 +6407,8 @@ Der Spediteur hat für alle Forderungen aus dem Speditionsvertrag ein Pfandrecht
 
 2. der Einlagerer lediglich verpflichtet, den Lagerhalter über die von dem Gut ausgehende Gefahr allgemein zu unterrichten; die Unterrichtung bedarf keiner Form.
 
+Der Lagerhalter hat in diesem Falle den Einlagerer über dessen Pflicht nach Satz 1 Nr. 2 sowie über die von ihm zu beachtenden Verwaltungsvorschriften über eine amtliche Behandlung des Gutes zu unterrichten.
+
 (3) Der Einlagerer hat, auch wenn ihn kein Verschulden trifft, dem Lagerhalter Schäden und Aufwendungen zu ersetzen, die verursacht werden durch
 
 1. ungenügende Verpackung oder Kennzeichnung,
@@ -5693,6 +6416,8 @@ Der Spediteur hat für alle Forderungen aus dem Speditionsvertrag ein Pfandrecht
 2. Unterlassen der Mitteilung über die Gefährlichkeit des Gutes oder
 
 3. Fehlen, Unvollständigkeit oder Unrichtigkeit der Urkunden oder Auskünfte, die für eine amtliche Behandlung des Gutes erforderlich sind.
+
+§ 414 Absatz 2 ist entsprechend anzuwenden.
 
 (4) Ist der Einlagerer ein Verbraucher, so hat er dem Lagerhalter Schäden und Aufwendungen nach Absatz 3 nur zu ersetzen, soweit ihn ein Verschulden trifft.
 
@@ -5898,6 +6623,8 @@ Der Verfrachter hat dafür zu sorgen, dass das Schiff in seetüchtigem Stand, ge
 
 4. Fehlen, Unvollständigkeit oder Unrichtigkeit der in § 487 Absatz 1 genannten Urkunden oder Auskünfte.
 
+Der Befrachter ist jedoch von seiner Haftung befreit, wenn er die Pflichtverletzung nicht zu vertreten hat.
+
 (2) Macht der in § 482 Absatz 2 genannte Dritte unrichtige oder unvollständige Angaben bei der Abladung oder unterlässt er es, den Verfrachter über die Gefährlichkeit des Gutes zu unterrichten, so kann der Verfrachter auch von diesem Ersatz der hierdurch verursachten Schäden und Aufwendungen verlangen. Dies gilt nicht, wenn der Dritte die Pflichtverletzung nicht zu vertreten hat.
 
 (3) Wird ein Konnossement ausgestellt, so haben der Befrachter und der Ablader (§ 513 Absatz 2), auch wenn sie kein Verschulden trifft, dem Verfrachter Schäden und Aufwendungen zu ersetzen, die verursacht werden durch
@@ -5905,6 +6632,8 @@ Der Verfrachter hat dafür zu sorgen, dass das Schiff in seetüchtigem Stand, ge
 1. Unrichtigkeit oder Unvollständigkeit der in das Konnossement aufgenommenen Angaben nach § 515 Absatz 1 Nummer 8 über Maß, Zahl oder Gewicht sowie über Merkzeichen des Gutes oder
 
 2. Unterlassen der Mitteilung über die Gefährlichkeit des Gutes.
+
+Jeder von ihnen haftet jedoch dem Verfrachter nur für die Schäden und Aufwendungen, die aus der Unrichtigkeit oder Unvollständigkeit seiner jeweiligen Angaben entstehen.
 
 (4) Hat bei der Verursachung der Schäden oder Aufwendungen ein Verhalten des Verfrachters mitgewirkt, so hängen die Verpflichtung des Befrachters und des Abladers nach Absatz 3 zum Ersatz sowie der Umfang des zu leistenden Ersatzes davon ab, inwieweit dieses Verhalten zu den Schäden und Aufwendungen beigetragen hat.
 
@@ -5919,6 +6648,8 @@ Der Verfrachter hat dafür zu sorgen, dass das Schiff in seetüchtigem Stand, ge
 1. die vereinbarte Fracht sowie zu ersetzende Aufwendungen unter Anrechnung dessen, was der Verfrachter infolge der Aufhebung des Vertrags an Aufwendungen erspart oder anderweitig erwirbt oder zu erwerben böswillig unterlässt, oder
 
 2. ein Drittel der vereinbarten Fracht (Fautfracht).
+
+Beruht die Kündigung auf Gründen, die dem Risikobereich des Verfrachters zuzurechnen sind, so entfällt der Anspruch auf Fautfracht nach Satz 1 Nummer 2; in diesem Falle entfällt auch der Anspruch nach Satz 1 Nummer 1, soweit die Beförderung für den Befrachter nicht von Interesse ist.
 
 (3) Wurde vor der Kündigung bereits Gut verladen, so kann der Verfrachter auf Kosten des Befrachters Maßnahmen entsprechend § 492 Absatz 3 Satz 2 bis 4 ergreifen. Beruht die Kündigung auf Gründen, die dem Risikobereich des Verfrachters zuzurechnen sind, so sind abweichend von Satz 1 die Kosten vom Verfrachter zu tragen.
 
@@ -6032,6 +6763,8 @@ Bestehen an demselben Gut mehrere nach den §§ 397, 440, 464, 475b und 495 begr
 
 9. Bergungsmaßnahmen auf Seegewässern.
 
+Satz 1 gilt nicht, wenn der Schaden durch die Sorgfalt eines ordentlichen Verfrachters hätte abgewendet werden können.
+
 (2) Ist nach den Umständen des Falles wahrscheinlich, dass der Verlust oder die Beschädigung auf einem der in Absatz 1 Satz 1 aufgeführten Umstände beruht, so wird vermutet, dass der Schaden auf diesem Umstand beruht. Satz 1 gilt nicht, wenn das Gut mit einem seeuntüchtigen oder ladungsuntüchtigen Schiff befördert wurde.
 
 (3) Ist der Verfrachter nach dem Stückgutfrachtvertrag verpflichtet, das Gut gegen die Einwirkung von Hitze, Kälte, Temperaturschwankungen, Luftfeuchtigkeit, Erschütterungen oder ähnlichen Einflüssen besonders zu schützen, so kann er sich auf Absatz 1 Satz 1 Nummer 6 nur berufen, wenn er alle ihm nach den Umständen obliegenden Maßnahmen, insbesondere hinsichtlich der Auswahl, Instandhaltung und Verwendung besonderer Einrichtungen, getroffen und besondere Weisungen beachtet hat.
@@ -6085,6 +6818,8 @@ Die in diesem Untertitel genannte Rechnungseinheit ist das Sonderziehungsrecht d
 2. der Dritte der Beförderung nicht zugestimmt hat und der Verfrachter die fehlende Befugnis des Befrachters, das Gut zu versenden, kannte oder infolge grober Fahrlässigkeit nicht kannte oder
 
 3. das Gut dem Dritten oder einer Person, die von diesem ihr Recht zum Besitz ableitet, vor Übernahme zur Beförderung abhanden gekommen ist.
+
+Satz 2 Nummer 1 gilt jedoch nicht für eine nach § 512 Absatz 2 Nummer 1 zulässige Vereinbarung über die Haftung des Verfrachters für einen Schaden, der durch ein Verhalten bei der Führung oder der sonstigen Bedienung des Schiffes oder durch Feuer oder Explosion an Bord des Schiffes entstanden ist.
 
 ### § 507 — Wegfall der Haftungsbefreiungen und -begrenzungen
 
@@ -6346,13 +7081,19 @@ Eine Bestimmung im Konnossement, die von den Haftungsvorschriften in den §§ 49
 
 2. unmittelbar anwendbare Regelungen in völkerrechtlichen Übereinkünften.
 
+Die Haftungsvorschriften dieses Unterabschnitts gelten ferner nicht, wenn der Schaden auf einem von einer Kernanlage ausgehenden nuklearen Ereignis beruht und der Inhaber der Kernanlage nach den Vorschriften des Übereinkommens vom 29. Juli 1960 über die Haftung gegenüber Dritten auf dem Gebiet der Kernenergie in der Fassung der Bekanntmachung vom 5. Februar 1976 (BGBl. 1976 II S. 310, 311) und des Protokolls vom 16. November 1982 (BGBl. 1985 II S. 690) oder des Atomgesetzes haftet.
+
 ### § 537 — Begriffsbestimmungen
 
 Im Sinne dieses Unterabschnitts ist
 
 1. ein Beförderer eine Person, die einen Vertrag über die Beförderung eines Fahrgasts über See (Personenbeförderungsvertrag) schließt;
 
-2. ein Fahrgast eine Person, die a)auf Grund eines Personenbeförderungsvertrags befördert wird oderb)mit Zustimmung des Beförderers ein Fahrzeug oder lebende Tiere, die auf Grund eines Seefrachtvertrags befördert werden, begleitet; auf Grund eines Personenbeförderungsvertrags befördert wird oder mit Zustimmung des Beförderers ein Fahrzeug oder lebende Tiere, die auf Grund eines Seefrachtvertrags befördert werden, begleitet;
+2. ein Fahrgast eine Person, die
+
+a) auf Grund eines Personenbeförderungsvertrags befördert wird oder
+
+b) mit Zustimmung des Beförderers ein Fahrzeug oder lebende Tiere, die auf Grund eines Seefrachtvertrags befördert werden, begleitet;
 
 3. Gepäck jeder Gegenstand, der auf Grund eines Personenbeförderungsvertrags befördert wird, ausgenommen lebende Tiere;
 
@@ -6360,7 +7101,13 @@ Im Sinne dieses Unterabschnitts ist
 
 5. ein Schifffahrtsereignis ein Schiffbruch, ein Kentern, ein Zusammenstoß oder eine Strandung des Schiffes, eine Explosion oder ein Feuer im Schiff oder ein Mangel des Schiffes;
 
-6. ein Mangel des Schiffes eine Funktionsstörung, ein Versagen oder eine Nichteinhaltung von anwendbaren Sicherheitsvorschriften in Bezug auf einen Teil des Schiffes oder seiner Ausrüstung, wenn dieser Teil oder diese Ausrüstung verwendet wird a)für das Verlassen des Schiffes, die Evakuierung oder die Ein- und Ausschiffung der Fahrgäste,b)für den Schiffsantrieb, die Ruderanlage, die sichere Schiffsführung, das Festmachen, das Ankern, das Anlaufen oder Verlassen des Liege- oder Ankerplatzes oder die Lecksicherung nach Wassereinbruch oderc)für das Aussetzen von Rettungsmitteln. für das Verlassen des Schiffes, die Evakuierung oder die Ein- und Ausschiffung der Fahrgäste, für den Schiffsantrieb, die Ruderanlage, die sichere Schiffsführung, das Festmachen, das Ankern, das Anlaufen oder Verlassen des Liege- oder Ankerplatzes oder die Lecksicherung nach Wassereinbruch oder für das Aussetzen von Rettungsmitteln.
+6. ein Mangel des Schiffes eine Funktionsstörung, ein Versagen oder eine Nichteinhaltung von anwendbaren Sicherheitsvorschriften in Bezug auf einen Teil des Schiffes oder seiner Ausrüstung, wenn dieser Teil oder diese Ausrüstung verwendet wird
+
+a) für das Verlassen des Schiffes, die Evakuierung oder die Ein- und Ausschiffung der Fahrgäste,
+
+b) für den Schiffsantrieb, die Ruderanlage, die sichere Schiffsführung, das Festmachen, das Ankern, das Anlaufen oder Verlassen des Liege- oder Ankerplatzes oder die Lecksicherung nach Wassereinbruch oder
+
+c) für das Aussetzen von Rettungsmitteln.
 
 ### § 538 — Haftung des Beförderers für Personenschäden
 
@@ -6378,6 +7125,8 @@ Im Sinne dieses Unterabschnitts ist
 
 2. den Zeitraum, in dem der Fahrgast auf dem Wasserweg vom Land auf das Schiff oder umgekehrt befördert wird, wenn die Kosten dieser Beförderung im Beförderungsentgelt inbegriffen sind oder wenn das für diese zusätzliche Beförderung benutzte Wasserfahrzeug dem Fahrgast vom Beförderer zur Verfügung gestellt worden ist.
 
+Nicht erfasst ist der Zeitraum, in dem sich der Fahrgast in einer Hafenstation, auf einem Kai oder in oder auf einer anderen Hafenanlage befindet.
+
 ### § 539 — Haftung des Beförderers für Gepäck- und Verspätungsschäden
 
 (1) Der Beförderer haftet für den Schaden, der durch Verlust oder Beschädigung von Kabinengepäck oder von anderem Gepäck entsteht, wenn das den Schaden verursachende Ereignis während der Beförderung eingetreten ist und auf einem Verschulden des Beförderers beruht. Bei Verlust oder Beschädigung von Kabinengepäck auf Grund eines Schifffahrtsereignisses und bei Verlust oder Beschädigung anderen Gepäcks wird das Verschulden vermutet.
@@ -6388,7 +7137,13 @@ Im Sinne dieses Unterabschnitts ist
 
 (4) Die Beförderung im Sinne des Absatzes 1 umfasst folgende Zeiträume:
 
-1. hinsichtlich des Kabinengepäcks mit Ausnahme des Gepäcks, das der Fahrgast in oder auf seinem Fahrzeug hat, a)den Zeitraum, in dem sich das Kabinengepäck an Bord des Schiffes befindet, einschließlich des Zeitraums, in dem das Kabinengepäck ein- und ausgeschifft wird,b)den Zeitraum, in dem das Kabinengepäck auf dem Wasserweg vom Land auf das Schiff oder umgekehrt befördert wird, wenn die Kosten dieser Beförderung im Beförderungspreis inbegriffen sind oder wenn das für diese zusätzliche Beförderung benutzte Wasserfahrzeug dem Fahrgast vom Beförderer zur Verfügung gestellt worden ist, sowiec)den Zeitraum, in dem sich der Fahrgast in einer Hafenstation, auf einem Kai oder in oder auf einer anderen Hafenanlage befindet, wenn das Kabinengepäck von dem Beförderer oder seinen Bediensteten oder Beauftragten übernommen und dem Fahrgast nicht wieder ausgehändigt worden ist; den Zeitraum, in dem sich das Kabinengepäck an Bord des Schiffes befindet, einschließlich des Zeitraums, in dem das Kabinengepäck ein- und ausgeschifft wird, den Zeitraum, in dem das Kabinengepäck auf dem Wasserweg vom Land auf das Schiff oder umgekehrt befördert wird, wenn die Kosten dieser Beförderung im Beförderungspreis inbegriffen sind oder wenn das für diese zusätzliche Beförderung benutzte Wasserfahrzeug dem Fahrgast vom Beförderer zur Verfügung gestellt worden ist, sowie den Zeitraum, in dem sich der Fahrgast in einer Hafenstation, auf einem Kai oder in oder auf einer anderen Hafenanlage befindet, wenn das Kabinengepäck von dem Beförderer oder seinen Bediensteten oder Beauftragten übernommen und dem Fahrgast nicht wieder ausgehändigt worden ist;
+1. hinsichtlich des Kabinengepäcks mit Ausnahme des Gepäcks, das der Fahrgast in oder auf seinem Fahrzeug hat,
+
+a) den Zeitraum, in dem sich das Kabinengepäck an Bord des Schiffes befindet, einschließlich des Zeitraums, in dem das Kabinengepäck ein- und ausgeschifft wird,
+
+b) den Zeitraum, in dem das Kabinengepäck auf dem Wasserweg vom Land auf das Schiff oder umgekehrt befördert wird, wenn die Kosten dieser Beförderung im Beförderungspreis inbegriffen sind oder wenn das für diese zusätzliche Beförderung benutzte Wasserfahrzeug dem Fahrgast vom Beförderer zur Verfügung gestellt worden ist, sowie
+
+c) den Zeitraum, in dem sich der Fahrgast in einer Hafenstation, auf einem Kai oder in oder auf einer anderen Hafenanlage befindet, wenn das Kabinengepäck von dem Beförderer oder seinen Bediensteten oder Beauftragten übernommen und dem Fahrgast nicht wieder ausgehändigt worden ist;
 
 2. hinsichtlich anderen Gepäcks als des in Nummer 1 genannten Kabinengepäcks den Zeitraum von der Übernahme durch den Beförderer an Land oder an Bord bis zur Wiederaushändigung.
 
@@ -6411,6 +7166,8 @@ Der Beförderer hat ein Verschulden seiner Leute und der Schiffsbesatzung in gle
 4. Anschlägen von Terroristen oder Personen, die die Anschläge böswillig oder aus politischen Beweggründen begehen, und Maßnahmen, die zur Verhinderung oder Bekämpfung solcher Anschläge ergriffen werden,
 
 5. Einziehung und Enteignung.
+
+(3) Bei Tod oder Körperverletzung mehrerer Fahrgäste tritt bei Anwendung des Absatzes 2 an die Stelle des darin genannten Betrages von 250 000 Rechnungseinheiten je Fahrgast und Schadensereignis der Betrag von 340 Millionen Rechnungseinheiten je Schiff und Schadensereignis, wenn dieser Betrag niedriger ist und unter den Geschädigten im Verhältnis der Höhe ihrer Ansprüche und in Form einer einmaligen Zahlung oder in Form von Teilzahlungen aufgeteilt werden kann.
 
 ### § 542 — Haftungshöchstbetrag bei Gepäck- und Verspätungsschäden
 
@@ -6976,6 +7733,8 @@ Treffen vertragliche Schadensersatzansprüche, die den Vorschriften dieses Absch
 
 2. Ansprüche auf Erstattung der Kosten für die Beseitigung, Vernichtung oder Unschädlichmachung der Ladung des Schiffes.
 
+Die in Satz 1 angeführten Ansprüche unterliegen jedoch nicht der Haftungsbeschränkung, soweit sie ein mit dem Haftpflichtigen vertraglich vereinbartes Entgelt betreffen.
+
 (2) Der Haftungshöchstbetrag nach Absatz 1 errechnet sich nach Artikel 6 Absatz 1 Buchstabe b des Haftungsbeschränkungsübereinkommens. Der Haftungshöchstbetrag gilt für die Gesamtheit der in Absatz 1 bezeichneten Ansprüche, die aus demselben Ereignis gegen Personen entstanden sind, die dem gleichen Personenkreis im Sinne des Artikels 9 Absatz 1 Buchstabe a, b oder c des Haftungsbeschränkungsübereinkommens angehören. Er steht ausschließlich zur Befriedigung der in Absatz 1 bezeichneten Ansprüche zur Verfügung; Artikel 6 Absatz 2 und 3 des Haftungsbeschränkungsübereinkommens ist nicht anzuwenden.
 
 ### § 613 — Haftungsbeschränkung für kleine Schiffe
@@ -7003,6 +7762,8 @@ Unbeschadet des Rechts nach Artikel 6 Absatz 2 des Haftungsbeschränkungsüberei
 1. der Schaden auf eine Handlung oder Unterlassung eines Mitglieds des zur Vertretung berechtigten Organs oder eines zur Vertretung berechtigten Gesellschafters zurückzuführen ist und
 
 2. durch eine solche Handlung oder Unterlassung die Beschränkung der Haftung nach Artikel 4 des Haftungsbeschränkungsübereinkommens (§ 611 Absatz 1 Satz 1) oder nach Artikel V Absatz 2 des Haftungsübereinkommens von 1992 (§ 611 Absatz 2) ausgeschlossen ist.
+
+Gleiches gilt, wenn der Schuldner ein Mitreeder ist und der Schaden auf eine Handlung oder Unterlassung des Korrespondentreeders zurückzuführen ist.
 
 (2) Ist der Schuldner eine Personenhandelsgesellschaft, so kann jeder Gesellschafter seine persönliche Haftung für Ansprüche beschränken, für welche auch die Gesellschaft ihre Haftung beschränken kann.
 

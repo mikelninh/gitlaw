@@ -16,6 +16,8 @@ Der Präsident des Bundestages bestimmt Ort und Zeit des Zusammentrittes der Bun
 
 (1) Die Bundesregierung stellt rechtzeitig fest, wieviel Mitglieder die einzelnen Landtage zur Bundesversammlung zu wählen haben. Dabei sind die gesetzliche Mitgliederzahl des Bundestages im Zeitpunkt der Beschlußfassung der Bundesregierung und das Verhältnis der letzten amtlichen Bevölkerungszahlen der Länder zugrunde zu legen. Bei Ermittlung der Bevölkerungszahlen bleiben Ausländer (§ 2 Abs. 1 des Aufenthaltsgesetzes) unberücksichtigt. Die Bundesregierung macht die Zahl der von den einzelnen Landtagen zu wählenden Mitglieder im Bundesgesetzblatt bekannt.
 
+(2) Die Landtage haben die Wahl unverzüglich vorzunehmen. Besteht am Tage der Bekanntmachung nach Absatz 1 Satz 3 kein Landtag oder hat ein Landtag vor Ablauf seiner Wahlperiode die Wahl nicht mehr vorgenommen, so wählt der neue Landtag die Mitglieder. Kann der neue Landtag die Wahl nicht mehr rechtzeitig vornehmen, so tritt an seine Stelle der Ausschuß, der verfassungsgemäß die Rechte des Landtages gegenüber der Regierung bis zum Zusammentritt des neuen Landtages wahrnimmt, oder ein vom Landtag für die Wahl der Mitglieder der Bundesversammlung gebildeter Ausschuß. Kommt eine rechtzeitige Wahl nicht zustande, so bleiben die auf das Land entfallenden Sitze unbesetzt.
+
 > § 2 Abs. 2 Satz 2 Kursivdruck: Jetzt Abs. 1 Satz 4 gem. Art. 2 Nr. 2 G v. 24.6.1975 I 1593
 
 ### § 3

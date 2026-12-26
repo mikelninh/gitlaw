@@ -1,5 +1,4 @@
-# Verordnung über das Verfahren zur Festsetzung von Entschädigung und
-Härteausgleich nach dem Energiesicherungsgesetz
+# Verordnung über das Verfahren zur Festsetzung von Entschädigung und Härteausgleich nach dem Energiesicherungsgesetz
 
 **Abkürzung:** EnSiGEntschV
 **Ausfertigungsdatum:** 1974-09-16

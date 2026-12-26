@@ -1,5 +1,4 @@
-# Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur
-Parlamentarischen Versammlung des Europarates
+# Gesetz über die Wahl der Vertreter der Bundesrepublik Deutschland zur Parlamentarischen Versammlung des Europarates
 
 **Abkürzung:** EuRatWahlG 1990
 **Ausfertigungsdatum:** 1990-12-06

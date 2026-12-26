@@ -8,6 +8,34 @@
 
 ### Inhaltsübersicht
 
+| TEIL I |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Beitritt und Zustimmung | Artikel 1 und 2 |  |  |
+| TEIL II |  |  |  |  |
+|  | Ausführungsbestimmungen |  |  |  |
+|  |  | Kapitel 1 |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel VII Abs. 5 und 6 des NATO-Truppenstatuts und zu Artikel 19 und 75 des Zusatzabkommens | Artikel 3, 4 und 4a (§§ 1 bis 4) |
+|  |  | Kapitel 1a |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel 3 des Zusatzabkommens | Artikel 4b |
+|  |  | Kapitel 2 |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel 32 und 35 des Zusatzabkommens | Artikel 4c und 5 |
+|  |  | Kapitel 3 |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel 41 des Zusatzabkommens | Artikel 6 bis 15 |
+|  |  | Kapitel 4 |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel 45 des Zusatzabkommens | Artikel 16 und 17 |
+|  |  | Kapitel 5 |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel 48 Abs. 2 des Zusatzabkommens | Artikel 18 bis 21 |
+|  |  | Kapitel 5a |  |  |
+|  |  |  | Ausführungsbestimmungen und Übergangsregelungen zu Artikel 49, 53 und 53A des Zusatzabkommens | Artikel 21a bis 21c |
+|  |  | Kapitel 6 |  |  |
+|  |  |  | Ausführungsbestimmungen zu Artikel 57 Abs. 4 Buchstabe b des Zusatzabkommens | Artikel 22 und 23 |
+|  |  | Kapitel 7 |  |  |
+|  |  |  | (aufgehoben) | Artikel 24 |
+|  |  | Kapitel 8 |  |  |
+|  |  |  | Prozeßstandschaft | Artikel 25 |
+| TEIL III |  |  |  |  |
+|  | Inkrafttreten | Artikel 26 |  |  |
+
 ## Teil I: Beitritt und Zustimmung
 
 
@@ -92,8 +120,7 @@ Unbeschränkte Auskünfte aus dem Zentralregister gemäß § 41 des Bundeszentra
 
 2. an sicherheitsempfindlichen Stellen von verteidigungswichtigen Einrichtungen beschäftigt sind oder beschäftigt werden sollen.
 
-## Kapitel 2: Ausführungsbestimmungen zu Artikel 32 und
-35 des Zusatzabkommens
+## Kapitel 2: Ausführungsbestimmungen zu Artikel 32 und 35 des Zusatzabkommens
 
 
 (1) Bei Zustellungen an Angehörige von Mitgliedern einer Truppe oder eines zivilen Gefolges müssen in der in Artikel 32 Abs. 2 des Zusatzabkommens vorgesehenen schriftlichen Anzeige bezeichnet werden
@@ -108,6 +135,8 @@ Unbeschränkte Auskünfte aus dem Zentralregister gemäß § 41 des Bundeszentra
 
 5. bei der Zustellung einer Aufforderung nach § 276 Abs. 1 Satz 1, Abs. 2 der Zivilprozessordnung der Inhalt der Aufforderung und die vorgeschriebene Belehrung.
 
+Ist erkennbar, daß überwiegende schutzwürdige Interessen des Angehörigen der Übermittlung dieser Angaben entgegenstehen oder der Angehörige einer Unterstützung durch die Militärbehörden nicht bedarf, wird die Verbindungsstelle lediglich über die Tatsache der Zustellung unter Benennung des Zustellungsadressaten und des Gerichts oder der Behörde unterrichtet, welche die Zustellung veranlaßt hat.
+
 (2) Die Unterrichtung der Verbindungsstelle durch ein deutsches Gericht oder eine deutsche Behörde nach Artikel 32 Abs. 3 des Zusatzabkommens setzt voraus, daß der Zustellungsadressat und alle anderen Verfahrensbeteiligten zuvor schriftlich oder in der mündlichen Verhandlung über das ihnen zustehende Widerspruchsrecht belehrt worden sind und ihnen eine Frist von mindestens zwei Wochen zur Ausübung dieses Rechts eingeräumt worden ist. Belehrung und Fristsetzung sind bereits vor Erlaß eines Urteils zulässig. Die Verbindungsstelle wird durch Übersendung einer Abschrift des Urteils oder der Rechtsmittelschrift unterrichtet. Hat ein Verfahrensbeteiligter sich nur mit einer eingeschränkten Information der Verbindungsstelle einverstanden erklärt oder stehen überwiegende Interessen einer Person oder öffentliche Belange der Übersendung einer Abschrift entgegen, beschränkt sich die Unterrichtung auf die in Absatz 1 Satz 1 genannten Angaben.
 
 
@@ -117,8 +146,7 @@ Unbeschränkte Auskünfte aus dem Zentralregister gemäß § 41 des Bundeszentra
 
 (3) Bei der Zwangsvollstreckung wegen öffentlich-rechtlicher Geldforderungen geht das Ersuchen in den Fällen des Artikels 35 des Zusatzabkommens von der zuständigen Vollstreckungsbehörde aus. Auf das weitere Verfahren finden in den Fällen des Artikels 35 Buchstabe a des Zusatzabkommens die Vorschriften des in Betracht kommenden Verwaltungszwangsverfahrens über die Pfändung und Einziehung von Forderungen entsprechend Anwendung.
 
-## Kapitel 3: Ausführungsbestimmungen zu Art
-41 des Zusatzabkommens
+## Kapitel 3: Ausführungsbestimmungen zu Art 41 des Zusatzabkommens
 
 
 (1) Ansprüche der in Artikel VIII Abs. 5 des NATO-Truppenstatuts genannten Art gegen die Entsendestaaten sind zur Vermeidung des Ausschlusses bei der zuständigen deutschen Behörde innerhalb einer Frist von drei Monaten von dem Zeitpunkt an geltend zu machen, in dem der Geschädigte von dem Schaden und von Umständen Kenntnis erlangt hat, aus denen sich ergibt, daß eine Truppe oder ein ziviles Gefolge für den Schaden rechtlich verantwortlich ist oder daß ein Mitglied oder ein Bediensteter einer Truppe oder eines zivilen Gefolges den Schaden verursacht hat.
@@ -186,20 +214,23 @@ Für Anträge, die einen Anspruch auf Ersatzleistung wegen Manöverschäden (§ 
 
 -
 
-## Kapitel 4: Ausführungsbestimmungen zu Art
-45 des Zusatzabkommens
+## Kapitel 4: Ausführungsbestimmungen zu Art 45 des Zusatzabkommens
 
 
 -
 
-## Kapitel 5: Ausführungsbestimmungen zu
-Art 48 Abs. 2 des Zusatzabkommens
+## Kapitel 5: Ausführungsbestimmungen zu Art 48 Abs. 2 des Zusatzabkommens
 
 
 Für Liegenschaften, die nach Artikel 48 Abs. 2 des Zusatzabkommens einer Truppe oder einem zivilen Gefolge weiter zu überlassen sind, gelten die Artikel 19 bis 21.
 
 
 Soweit nicht § 64 Abs. 3 Satz 1 des Landbeschaffungsgesetzes in der Fassung des Artikels 1 Nr. 4 des Gesetzes zur Änderung von Vorschriften auf dem Gebiet der Landbeschaffung (Viertes Änderungsgesetz LBG) vom 29. November 1966 (Bundesgesetzbl. I S. 653) Anwendung findet, gilt die fortdauernde Inanspruchnahme bis zum 31. Dezember 1968 als vorzeitige Besitzeinweisung im Sinne des § 38 des Landbeschaffungsgesetzes. Kann in einem Einzelfall bis zu diesem Zeitpunkt die Enteignung nicht durchgeführt werden und besteht der Bedarf für Verteidigungszwecke, insbesondere wegen der Verpflichtungen des Bundes aus Artikel 48 des Zusatzabkommens zum NATO-Truppenstatut fort, so hat die Enteignungsbehörde auf schriftlichen Antrag der zuständigen Behörde, der zwei Monate vorher eingegangen sein soll, die Besitzeinweisung durch Beschluß in dem notwendigen Umfang aufrechtzuerhalten. Ergeht ein solcher Beschluß, so kann der Eigentümer die unverzügliche Durchführung der Enteignung beantragen. Über diesen Antrag ist binnen sechs Monaten zu entscheiden. Die Besitzeinweisung steht dem Angebot der Besitzübertragung im Sinne des § 50 des Landbeschaffungsgesetzes hinsichtlich der sofortigen Fälligkeit der Anerkenntnisbeträge gleich. Die Besitzeinweisung ist aufzuheben, wenn der Bedarf für Verteidigungszwecke fortfällt. § 64 Abs. 3 Satz 2 und 3 und Abs. 4 des Landbeschaffungsgesetzes gelten entsprechend.
+
+
+Die Beschaffung nicht Wohnzwecken dienender Liegenschaften, die nach § 85 Abs. 1 des Bundesleistungsgesetzes angefordert wurden, regelt sich nach den Vorschriften des Landbeschaffungsgesetzes. Artikel 19 findet Anwendung.
+
+> Art. 20 Kursivdruck: § 85 Abs. 1 jetzt § 89 Abs. 1 BLG 54-1
 
 
 Das Enteignungsverfahren wird von den Ländern im Auftrag des Bundes durchgeführt.
@@ -227,8 +258,7 @@ Auf Vorhaben der Entsendestaaten finden § 37 des Baugesetzbuches und § 29a Abs
 
 (2) Die zuständige Bundesbehörde unterrichtet die Behörden der Truppe unverzüglich über rechtsverbindliche Entscheidungen, die diese zu befolgen haben. Hiervon gibt sie den Verfahrensbeteiligten Kenntnis.
 
-## Kapitel 6: Ausführungsbestimmungen zu Art 57
-Abs. 4 Buchstabe b des Zusatzabkommens
+## Kapitel 6: Ausführungsbestimmungen zu Art 57 Abs. 4 Buchstabe b des Zusatzabkommens
 
 
 (1) Kommt eine Vereinbarung über die Einbeziehung einer Straße in das gemäß Artikel 57 Abs. 4 Buchstabe b des Zusatzabkommens zu vereinbarende Straßennetz mit den örtlich zuständigen Behörden nicht zustande, so kann die zuständige oberste Landesbehörde die Zustimmung der örtlich zuständigen Behörden ersetzen. Hierbei sind die für die öffentliche Sicherheit und Ordnung, den Schutz und die Unterhaltung der Straße erforderlichen Bedingungen festzulegen.
@@ -238,11 +268,7 @@ Abs. 4 Buchstabe b des Zusatzabkommens
 
 Ist eine Straße, deren Baulastträger nicht der Bund ist, in das gemäß Artikel 57 Abs. 4 Buchstabe b des Zusatzabkommens zu vereinbarende Straßennetz einbezogen worden und ist wegen des Verkehrs mit Kraftfahrzeugen und Kraftfahrzeuganhängern, deren Abmessungen, Achslast, Gesamtgewicht oder Anzahl (Kolonnenverkehr) die nach dem deutschen Straßenverkehrsrecht geltenden Begrenzungen überschreiten, ein Ausbau oder ein erhöhter Aufwand für die Unterhaltung der Straße erforderlich, so erstattet der Bund dem Träger der Straßenbaulast die hierdurch entstehenden notwendigen Mehrkosten, sofern das Bundesministerium für Verkehr und digitale Infrastruktur oder die von ihm bestimmten Stellen der Einbeziehung zugestimmt haben. Dabei ist die Ersparnis von Aufwendungen zu berücksichtigen.
 
-## Kapitel 7: Ausführungsbestimmungen zu dem
-Abkommen vom 3. August 1959 zwischen der Bundesrepublik
-Deutschland, Kanada und dem Vereinigten Königreich Großbritannien
-und Nordirland über die Durchführung von Manövern und anderen
-Übungen im Raume Soltau-Lüneburg
+## Kapitel 7: Ausführungsbestimmungen zu dem Abkommen vom 3. August 1959 zwischen der Bundesrepublik Deutschland, Kanada und dem Vereinigten Königreich Großbritannien und Nordirland über die Durchführung von Manövern und anderen Übungen im Raume Soltau-Lüneburg
 
 
 -

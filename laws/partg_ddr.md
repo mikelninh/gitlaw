@@ -31,3 +31,5 @@ b) insbesondere ist eine Vermögensübersicht nach dem Stand vom 7. Oktober 1989
 ### (XXXX) §§ 21 bis 24 — (weggefallen)
 
 ### Schlußformel
+
+Der amtierende Vorsitzende des Staatsrates der Deutschen Demokratischen Republik

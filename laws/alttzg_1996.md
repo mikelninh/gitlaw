@@ -2,7 +2,7 @@
 
 **Abkürzung:** AltTZG 1996
 **Ausfertigungsdatum:** 1996-07-23
-**Stand:** Zuletzt geändert durch Art. 12 Abs. 16 G v. 16.12.2022 I 2328
+**Stand:** Zuletzt geändert durch Art. 11 Abs. 10 G v. 16.4.2026 I Nr. 107
 
 ---
 
@@ -22,7 +22,7 @@
 
 2. nach dem 14. Februar 1996 auf Grund einer Vereinbarung mit ihrem Arbeitgeber, die sich zumindest auf die Zeit erstrecken muß, bis eine Rente wegen Alters beansprucht werden kann, ihre Arbeitszeit auf die Hälfte der bisherigen wöchentlichen Arbeitszeit vermindert haben, und versicherungspflichtig beschäftigt im Sinne des Dritten Buches Sozialgesetzbuch sind (Altersteilzeitarbeit) und
 
-3. innerhalb der letzten fünf Jahre vor Beginn der Altersteilzeitarbeit mindestens 1 080 Kalendertage in einer versicherungspflichtigen Beschäftigung nach dem Dritten Buch Sozialgesetzbuch oder nach den Vorschriften eines Mitgliedstaates der Europäischen Union, eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz gestanden haben. Zeiten mit Anspruch auf Arbeitslosengeld oder Arbeitslosenhilfe, Zeiten des Bezuges von Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch sowie Zeiten, in denen Versicherungspflicht nach § 26 Abs. 2 des Dritten Buches Sozialgesetzbuch bestand, stehen der versicherungspflichtigen Beschäftigung gleich.
+3. innerhalb der letzten fünf Jahre vor Beginn der Altersteilzeitarbeit mindestens 1 080 Kalendertage in einer versicherungspflichtigen Beschäftigung nach dem Dritten Buch Sozialgesetzbuch oder nach den Vorschriften eines Mitgliedstaates der Europäischen Union, eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz gestanden haben. Zeiten mit Anspruch auf Arbeitslosengeld oder Arbeitslosenhilfe, Zeiten des Bezuges von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch sowie Zeiten, in denen Versicherungspflicht nach § 26 Abs. 2 des Dritten Buches Sozialgesetzbuch bestand, stehen der versicherungspflichtigen Beschäftigung gleich.
 
 (2) Sieht die Vereinbarung über die Altersteilzeitarbeit unterschiedliche wöchentliche Arbeitszeiten oder eine unterschiedliche Verteilung der wöchentlichen Arbeitszeit vor, ist die Voraussetzung nach Absatz 1 Nr. 2 auch erfüllt, wenn
 
@@ -30,15 +30,29 @@
 
 2. das Arbeitsentgelt für die Altersteilzeitarbeit sowie der Aufstockungsbetrag nach § 3 Abs. 1 Nr. 1 Buchstabe a fortlaufend gezahlt werden.
 
+Im Geltungsbereich eines Tarifvertrages nach Satz 1 Nr. 1 kann die tarifvertragliche Regelung im Betrieb eines nicht tarifgebundenen Arbeitgebers durch Betriebsvereinbarung oder, wenn ein Betriebsrat nicht besteht, durch schriftliche Vereinbarung zwischen dem Arbeitgeber und dem Arbeitnehmer übernommen werden. Können auf Grund eines solchen Tarifvertrages abweichende Regelungen in einer Betriebsvereinbarung getroffen werden, kann auch in Betrieben eines nicht tarifgebundenen Arbeitgebers davon Gebrauch gemacht werden. Satz 1 Nr. 1, 2. Alternative gilt entsprechend. In einem Bereich, in dem tarifvertragliche Regelungen zur Verteilung der Arbeitszeit nicht getroffen sind oder üblicherweise nicht getroffen werden, kann eine Regelung im Sinne des Satzes 1 Nr. 1, 2. Alternative auch durch Betriebsvereinbarung oder, wenn ein Betriebsrat nicht besteht, durch schriftliche Vereinbarung zwischen Arbeitgeber und Arbeitnehmer getroffen werden.
+
 (3) Sieht die Vereinbarung über die Altersteilzeitarbeit unterschiedliche wöchentliche Arbeitszeiten oder eine unterschiedliche Verteilung der wöchentlichen Arbeitszeit über einen Zeitraum von mehr als sechs Jahren vor, ist die Voraussetzung nach Absatz 1 Nr. 2 auch erfüllt, wenn die wöchentliche Arbeitszeit im Durchschnitt eines Zeitraums von sechs Jahren, der innerhalb des Gesamtzeitraums der vereinbarten Altersteilzeitarbeit liegt, die Hälfte der bisherigen wöchentlichen Arbeitszeit nicht überschreitet, der Arbeitnehmer versicherungspflichtig beschäftigt im Sinne des Dritten Buches Sozialgesetzbuch ist und die weiteren Voraussetzungen des Absatzes 2 vorliegen. Die Leistungen nach § 3 Abs. 1 Nr. 1 sind nur in dem in Satz 1 genannten Zeitraum von sechs Jahren zu erbringen.
 
 ### § 3 — Anspruchsvoraussetzungen
 
 (1) Der Anspruch auf die Leistungen nach § 4 setzt voraus, daß
 
-1. der Arbeitgeber auf Grund eines Tarifvertrages, einer Regelung der Kirchen und der öffentlich-rechtlichen Religionsgesellschaften, einer Betriebsvereinbarung oder einer Vereinbarung mit dem Arbeitnehmera)das Regelarbeitsentgelt für die Altersteilzeitarbeit um mindestens 20 vom Hundert aufgestockt hat, wobei die Aufstockung auch weitere Entgeltbestandteile umfassen kann, undb)für den Arbeitnehmer zusätzlich Beiträge zur gesetzlichen Rentenversicherung mindestens in Höhe des Beitrags entrichtet hat, der auf 80 vom Hundert des Regelarbeitsentgelts für die Altersteilzeitarbeit, begrenzt auf den Unterschiedsbetrag zwischen 90 vom Hundert der monatlichen Beitragsbemessungsgrenze und dem Regelarbeitsentgelt, entfällt, höchstens bis zur Beitragsbemessungsgrenze, sowie das Regelarbeitsentgelt für die Altersteilzeitarbeit um mindestens 20 vom Hundert aufgestockt hat, wobei die Aufstockung auch weitere Entgeltbestandteile umfassen kann, und für den Arbeitnehmer zusätzlich Beiträge zur gesetzlichen Rentenversicherung mindestens in Höhe des Beitrags entrichtet hat, der auf 80 vom Hundert des Regelarbeitsentgelts für die Altersteilzeitarbeit, begrenzt auf den Unterschiedsbetrag zwischen 90 vom Hundert der monatlichen Beitragsbemessungsgrenze und dem Regelarbeitsentgelt, entfällt, höchstens bis zur Beitragsbemessungsgrenze, sowie
+1. der Arbeitgeber auf Grund eines Tarifvertrages, einer Regelung der Kirchen und der öffentlich-rechtlichen Religionsgesellschaften, einer Betriebsvereinbarung oder einer Vereinbarung mit dem Arbeitnehmer
 
-2. der Arbeitgeber aus Anlass des Übergangs des Arbeitnehmers in die Altersteilzeitarbeita)einen bei einer Agentur für Arbeit arbeitslos gemeldeten Arbeitnehmer, einen Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch oder einen Arbeitnehmer nach Abschluss der Ausbildung auf dem freigemachten oder auf einem in diesem Zusammenhang durch Umsetzung frei gewordenen Arbeitsplatz versicherungspflichtig im Sinne des Dritten Buches Sozialgesetzbuch beschäftigt; bei Arbeitgebern, die in der Regel nicht mehr als 50 Arbeitnehmer beschäftigen, wird unwiderleglich vermutet, dass der Arbeitnehmer auf dem freigemachten oder auf einem in diesem Zusammenhang durch Umsetzung frei gewordenen Arbeitsplatz beschäftigt wird, oderb)einen Auszubildenden versicherungspflichtig im Sinne des Dritten Buches Sozialgesetzbuch beschäftigt, wenn der Arbeitgeber in der Regel nicht mehr als 50 Arbeitnehmer beschäftigt einen bei einer Agentur für Arbeit arbeitslos gemeldeten Arbeitnehmer, einen Bezieher von Bürgergeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch oder einen Arbeitnehmer nach Abschluss der Ausbildung auf dem freigemachten oder auf einem in diesem Zusammenhang durch Umsetzung frei gewordenen Arbeitsplatz versicherungspflichtig im Sinne des Dritten Buches Sozialgesetzbuch beschäftigt; bei Arbeitgebern, die in der Regel nicht mehr als 50 Arbeitnehmer beschäftigen, wird unwiderleglich vermutet, dass der Arbeitnehmer auf dem freigemachten oder auf einem in diesem Zusammenhang durch Umsetzung frei gewordenen Arbeitsplatz beschäftigt wird, oder einen Auszubildenden versicherungspflichtig im Sinne des Dritten Buches Sozialgesetzbuch beschäftigt, wenn der Arbeitgeber in der Regel nicht mehr als 50 Arbeitnehmer beschäftigt
+a) das Regelarbeitsentgelt für die Altersteilzeitarbeit um mindestens 20 vom Hundert aufgestockt hat, wobei die Aufstockung auch weitere Entgeltbestandteile umfassen kann, und
+
+b) für den Arbeitnehmer zusätzlich Beiträge zur gesetzlichen Rentenversicherung mindestens in Höhe des Beitrags entrichtet hat, der auf 80 vom Hundert des Regelarbeitsentgelts für die Altersteilzeitarbeit, begrenzt auf den Unterschiedsbetrag zwischen 90 vom Hundert der monatlichen Beitragsbemessungsgrenze und dem Regelarbeitsentgelt, entfällt, höchstens bis zur Beitragsbemessungsgrenze, sowie
+
+2. der Arbeitgeber aus Anlass des Übergangs des Arbeitnehmers in die Altersteilzeitarbeit
+
+a) einen bei einer Agentur für Arbeit arbeitslos gemeldeten Arbeitnehmer, einen Bezieher von Grundsicherungsgeld nach § 19 Absatz 1 Satz 1 des Zweiten Buches Sozialgesetzbuch oder einen Arbeitnehmer nach Abschluss der Ausbildung auf dem freigemachten oder auf einem in diesem Zusammenhang durch Umsetzung frei gewordenen Arbeitsplatz versicherungspflichtig im Sinne des Dritten Buches Sozialgesetzbuch beschäftigt; bei Arbeitgebern, die in der Regel nicht mehr als 50 Arbeitnehmer beschäftigen, wird unwiderleglich vermutet, dass der Arbeitnehmer auf dem freigemachten oder auf einem in diesem Zusammenhang durch Umsetzung frei gewordenen Arbeitsplatz beschäftigt wird, oder
+
+b) einen Auszubildenden versicherungspflichtig im Sinne des Dritten Buches Sozialgesetzbuch beschäftigt, wenn der Arbeitgeber in der Regel nicht mehr als 50 Arbeitnehmer beschäftigt
+
+und
+
+3. die freie Entscheidung des Arbeitgebers bei einer über fünf vom Hundert der Arbeitnehmer des Betriebes hinausgehenden Inanspruchnahme sichergestellt ist oder eine Ausgleichskasse der Arbeitgeber oder eine gemeinsame Einrichtung der Tarifvertragsparteien besteht, wobei beide Voraussetzungen in Tarifverträgen verbunden werden können.
 
 (1a) Die Voraussetzungen des Absatzes 1 Nr. 1 Buchstabe a sind auch erfüllt, wenn Bestandteile des Arbeitsentgelts, die für den Zeitraum der vereinbarten Altersteilzeitarbeit nicht vermindert worden sind, bei der Aufstockung außer Betracht bleiben.
 
@@ -142,6 +156,8 @@
 
 2. der Mitteilungspflicht nach Absatz 1 nicht nachgekommen ist.
 
+Die zu erstattende Leistung ist durch schriftlichen Verwaltungsakt festzusetzen. Eine Erstattung durch den Arbeitgeber kommt insoweit nicht in Betracht.
+
 ### § 12 — Verfahren
 
 (1) Die Agentur für Arbeit entscheidet auf Antrag des Arbeitgebers, ob die Voraussetzungen für die Erbringung von Leistungen nach § 4 vorliegen. Der Antrag wirkt vom Zeitpunkt des Vorliegens der Anspruchsvoraussetzungen, wenn er innerhalb von drei Monaten nach deren Vorliegen gestellt wird, andernfalls wirkt er vom Beginn des Monats der Antragstellung. In den Fällen des § 3 Abs. 3 kann die Agentur für Arbeit auch vorab entscheiden, ob die Voraussetzungen des § 2 vorliegen. Mit dem Antrag sind die Namen, Anschriften und Versicherungsnummern der Arbeitnehmer mitzuteilen, für die Leistungen beantragt werden. Zuständig ist die Agentur für Arbeit, in deren Bezirk der Betrieb liegt, in dem der Arbeitnehmer beschäftigt ist. Die Bundesagentur erklärt eine andere Agentur für Arbeit für zuständig, wenn der Arbeitgeber dafür ein berechtigtes Interesse glaubhaft macht.
@@ -182,33 +198,27 @@ Die §§ 315 und 319 des Dritten Buches und das Zweite Kapitel des Zehnten Buche
 
 Haben die Voraussetzungen für die Erbringung von Leistungen nach § 4 vor dem 1. April 1997 vorgelegen, erbringt die Bundesagentur die Leistungen nach § 4 auch dann, wenn die Voraussetzungen des § 2 Abs. 1 Nr. 2 und Abs. 2 Nr. 1 in der bis zum 31. März 1997 geltenden Fassung vorliegen.
 
-### § 15b — Übergangsregelung nach dem Gesetz zur Reform der
-gesetzlichen Rentenversicherung
+### § 15b — Übergangsregelung nach dem Gesetz zur Reform der gesetzlichen Rentenversicherung
 
 Abweichend von § 5 Abs. 1 Nr. 2 erlischt der Anspruch auf die Leistungen nach § 4 nicht, wenn mit der Altersteilzeit vor dem 1. Juli 1998 begonnen worden ist und Anspruch auf eine ungeminderte Rente wegen Alters besteht, weil 45 Jahre mit Pflichtbeiträgen für eine versicherte Beschäftigung oder Tätigkeit vorliegen.
 
-### § 15c — Übergangsregelung nach dem Gesetz zur
-Fortentwicklung der Altersteilzeit
+### § 15c — Übergangsregelung nach dem Gesetz zur Fortentwicklung der Altersteilzeit
 
 Ist eine Vereinbarung über Altersteilzeitarbeit vor dem 1. Januar 2000 abgeschlossen worden, erbringt die Bundesagentur die Leistungen nach § 4 auch dann, wenn die Voraussetzungen des § 2 Abs. 1 Nr. 2 und 3 in der bis zum 1. Januar 2000 geltenden Fassung vorliegen.
 
-### § 15d — Übergangsregelung zum Zweiten Gesetz zur Fortentwicklung
-der Altersteilzeit
+### § 15d — Übergangsregelung zum Zweiten Gesetz zur Fortentwicklung der Altersteilzeit
 
 Ist eine Vereinbarung über Altersteilzeitarbeit vor dem 1. Juli 2000 abgeschlossen worden, gelten § 5 Abs. 2 Satz 2 und § 6 Abs. 2 Satz 2 in der bis zum 1. Juli 2000 geltenden Fassung. Sollen bei einer Vereinbarung nach Satz 1 Leistungen nach § 4 für einen Zeitraum von länger als fünf Jahren beansprucht werden, gilt § 5 Abs. 2 Satz 2 in der ab dem 1. Juli 2000 geltenden Fassung.
 
-### § 15e — Übergangsregelung nach dem Gesetz zur Reform der
-Renten wegen verminderter Erwerbsfähigkeit
+### § 15e — Übergangsregelung nach dem Gesetz zur Reform der Renten wegen verminderter Erwerbsfähigkeit
 
 Abweichend von § 5 Abs. 1 Nr. 2 erlischt der Anspruch auf die Leistungen nach § 4 nicht, wenn mit der Altersteilzeit vor dem 17. November 2000 begonnen worden ist und Anspruch auf eine ungeminderte Rente wegen Alters besteht, weil die Voraussetzungen nach § 236a Satz 5 Nr. 1 des Sechsten Buches Sozialgesetzbuch vorliegen.
 
-### § 15f — Übergangsregelung nach dem Zweiten Gesetz für moderne Dienstleistungen
-am Arbeitsmarkt
+### § 15f — Übergangsregelung nach dem Zweiten Gesetz für moderne Dienstleistungen am Arbeitsmarkt
 
 Wurde mit der Altersteilzeit vor dem 1. April 2003 begonnen, gelten Arbeitnehmer, die bis zu diesem Zeitpunkt in einer versicherungspflichtigen Beschäftigung nach dem Dritten Buch Sozialgesetzbuch gestanden haben, auch nach dem 1. April 2003 als versicherungspflichtig beschäftigt, wenn sie die bis zum 31. März 2003 geltenden Voraussetzungen für das Vorliegen einer versicherungspflichtigen Beschäftigung weiterhin erfüllen.
 
-### § 15g — Übergangsregelung zum Dritten Gesetz für moderne Dienstleistungen am
-Arbeitsmarkt
+### § 15g — Übergangsregelung zum Dritten Gesetz für moderne Dienstleistungen am Arbeitsmarkt
 
 Wurde mit der Altersteilzeitarbeit vor dem 1. Juli 2004 begonnen, sind die Vorschriften in der bis zum 30. Juni 2004 geltenden Fassung mit Ausnahme des § 15 weiterhin anzuwenden. Auf Antrag des Arbeitgebers erbringt die Bundesagentur abweichend von Satz 1 Leistungen nach § 4 in der ab dem 1. Juli 2004 geltenden Fassung, wenn die hierfür ab dem 1. Juli 2004 maßgebenden Voraussetzungen erfüllt sind.
 
@@ -229,6 +239,8 @@ Erhöht sich durch eine Anpassung des Mindestlohnes die Geringfügigkeitsgrenze 
 2. sie die Voraussetzungen für eine versicherungspflichtige Beschäftigung nach der Anhebung des Mindestlohnes nicht mehr erfüllt und
 
 3. die am Tag vor dem Inkrafttreten der Anhebung des Mindestlohnes geltenden Voraussetzungen für eine versicherungspflichtige Beschäftigung weiterhin vorliegen.
+
+Mindestlohn ist der Mindestlohn nach § 1 Absatz 2 Satz 1 des Mindestlohngesetzes in Verbindung mit der auf der Grundlage des § 11 Absatz 1 Satz 1 des Mindestlohngesetzes jeweils erlassenen Verordnung.
 
 ### § 16 — Befristung der Förderungsfähigkeit
 

@@ -44,41 +44,77 @@ Dieses Gesetz dient der Gewährleistung einer umweltverträglichen dauerhaften S
 
 Für dieses Gesetz gelten die folgenden Begriffsbestimmungen:
 
-1. dauerhafte Speicherung Injektion und behälterlose Lagerung von Kohlendioxid und Nebenbestandteilen des Kohlendioxidstroms in tiefen unterirdischen Gesteinsschichten mit dem Ziel, auf unbegrenzte Zeit eine Leckage zu verhindern;
+1. dauerhafte Speicherung
 
-2. erhebliche Unregelmäßigkeit jede Unregelmäßigkeit bei den Injektions- oder Speichervorgängen oder in Bezug auf den Zustand des Speicherkomplexes als solchen oder beim Transport von Kohlendioxid, die mit einem Leckagerisiko oder einem Risiko für Mensch oder Umwelt behaftet ist;
+Injektion und behälterlose Lagerung von Kohlendioxid und Nebenbestandteilen des Kohlendioxidstroms in tiefen unterirdischen Gesteinsschichten mit dem Ziel, auf unbegrenzte Zeit eine Leckage zu verhindern;
 
-3. Forschungsspeicher Speichervorhaben zur Erforschung, Entwicklung und Erprobung neuer Materialien, Produkte und Verfahren, in die insgesamt weniger als 100 000 Tonnen Kohlendioxid injiziert werden;
+2. erhebliche Unregelmäßigkeit
 
-4. Gesteinsschichten abgrenzbare Bereiche im geologischen Untergrund, die aus einer oder mehreren Gesteinsarten zusammengesetzt sind;
+jede Unregelmäßigkeit bei den Injektions- oder Speichervorgängen oder in Bezug auf den Zustand des Speicherkomplexes als solchen oder beim Transport von Kohlendioxid, die mit einem Leckagerisiko oder einem Risiko für Mensch oder Umwelt behaftet ist;
 
-5. hydraulische Einheit räumlich abgegrenzter Bereich, der aus einer oder mehreren Gesteinsschichten besteht und dessen Porenraum hydraulisch verbunden ist;
+3. Forschungsspeicher
 
-6. Kohlendioxidleitungen dem Transport des Kohlendioxidstroms dienende Leitungen, einschließlich der dem Leitungsbetrieb dienenden Anlagen, insbesondere Verdichter-, Druckerhöhungs-, Entspannungs-, Regel- und Messanlagen;
+Speichervorhaben zur Erforschung, Entwicklung und Erprobung neuer Materialien, Produkte und Verfahren, in die insgesamt weniger als 100 000 Tonnen Kohlendioxid injiziert werden;
 
-6a. Kohlendioxidleitungsnetz ein Netz von Kohlendioxidleitungen, das dem Abtransport von Kohlendioxid oder der Versorgung mit Kohlendioxid dient oder für beide Zwecke gemischt genutzt wird und das von der Dimensionierung nicht von vornherein nur auf die Verwendung durch bestimmte, schon bei der Netzerrichtung feststehende oder bestimmbare Kunden ausgelegt ist, sondern grundsätzlich für die Verwendung durch jeden Kunden offensteht; es umfasst dabei neben Kohlendioxidleitungen, unabhängig von deren Durchmesser, auch alle dem Leitungsbetrieb dienenden Einrichtungen;
+4. Gesteinsschichten
 
-7. Kohlendioxidspeicher zum Zweck der dauerhaften Speicherung räumlich abgegrenzter Bereich, der aus einer oder mehreren Gesteinsschichten besteht, sowie die hierfür erforderlichen unter- und oberirdischen Einrichtungen ab Anlieferung des Kohlendioxidstroms an der Injektionsanlage;
+abgrenzbare Bereiche im geologischen Untergrund, die aus einer oder mehreren Gesteinsarten zusammengesetzt sind;
 
-8. Kohlendioxidstrom die Gesamtheit der aus Abscheidung und Transport von Kohlendioxid stammenden Stoffe;
+5. hydraulische Einheit
 
-9. Langzeitsicherheit ein Zustand, der gewährleistet, dass das gespeicherte Kohlendioxid und die gespeicherten Nebenbestandteile des Kohlendioxidstroms unter Berücksichtigung der erforderlichen Vorsorge gegen Beeinträchtigungen von Mensch und Umwelt vollständig und dauerhaft in dem Kohlendioxidspeicher zurückgehalten werden;
+räumlich abgegrenzter Bereich, der aus einer oder mehreren Gesteinsschichten besteht und dessen Porenraum hydraulisch verbunden ist;
 
-10. Leckage der Austritt von Kohlendioxid oder von Nebenbestandteilen des Kohlendioxidstroms aus dem Speicherkomplex oder während des Transports von Kohlendioxid;
+6. Kohlendioxidleitungen
 
-11. Migration Ausbreitung von Kohlendioxid oder von Nebenbestandteilen des Kohlendioxidstroms innerhalb des Speicherkomplexes;
+dem Transport des Kohlendioxidstroms dienende Leitungen, einschließlich der dem Leitungsbetrieb dienenden Anlagen, insbesondere Verdichter-, Druckerhöhungs-, Entspannungs-, Regel- und Messanlagen;
 
-12. Speicherkomplex Kohlendioxidspeicher sowie die umliegenden Gesteinsschichten oder Teile davon, soweit diese als natürliche zweite Ausbreitungsbarriere die allgemeine Integrität und die Sicherheit des Kohlendioxidspeichers beeinflussen;
+6a. Kohlendioxidleitungsnetz
 
-13. Stilllegung das Einstellen der Injektion von Kohlendioxid und Nebenbestandteilen des Kohlendioxidstroms, die Beseitigung der dafür erforderlichen Einrichtungen und die dauerhafte Versiegelung des Kohlendioxidspeichers;
+ein Netz von Kohlendioxidleitungen, das dem Abtransport von Kohlendioxid oder der Versorgung mit Kohlendioxid dient oder für beide Zwecke gemischt genutzt wird und das von der Dimensionierung nicht von vornherein nur auf die Verwendung durch bestimmte, schon bei der Netzerrichtung feststehende oder bestimmbare Kunden ausgelegt ist, sondern grundsätzlich für die Verwendung durch jeden Kunden offensteht; es umfasst dabei neben Kohlendioxidleitungen, unabhängig von deren Durchmesser, auch alle dem Leitungsbetrieb dienenden Einrichtungen;
 
-14. Umwelt Tiere, Pflanzen, die biologische Vielfalt, der Boden, Gewässer, die Luft, das Klima und die Landschaft sowie Kultur- und sonstige Sachgüter (Umweltgüter) einschließlich der Wechselwirkungen zwischen diesen Umweltgütern sowie zwischen diesen Umweltgütern und Menschen;
+7. Kohlendioxidspeicher
 
-15. Untersuchung Tätigkeit, die auf die Entdeckung von zur dauerhaften Speicherung geeigneten Gesteinsschichten gerichtet ist, die Erhebung von Daten, die Charakterisierung solcher Gesteinsschichten im Hinblick auf ihre tatsächliche Eignung zur dauerhaften Speicherung sowie die Errichtung und der Betrieb der dafür erforderlichen Einrichtungen;
+zum Zweck der dauerhaften Speicherung räumlich abgegrenzter Bereich, der aus einer oder mehreren Gesteinsschichten besteht, sowie die hierfür erforderlichen unter- und oberirdischen Einrichtungen ab Anlieferung des Kohlendioxidstroms an der Injektionsanlage;
 
-16. Untersuchungsfeld Ausschnitt aus dem Erdkörper, der von geraden Linien an der Erdoberfläche, von lotrechten Ebenen und in der Tiefe begrenzt ist, soweit nicht die Grenzen des Geltungsbereichs dieses Gesetzes einen anderen Verlauf erfordern;
+8. Kohlendioxidstrom
 
-17. wesentliche Änderung eine Veränderung von Kohlendioxidspeichern oder eine Veränderung des Betriebs von Kohlendioxidspeichern, die zusätzliche erhebliche nachteilige oder andere erhebliche nachteilige Auswirkungen auf Menschen oder die Umwelt haben kann.
+die Gesamtheit der aus Abscheidung und Transport von Kohlendioxid stammenden Stoffe;
+
+9. Langzeitsicherheit
+
+ein Zustand, der gewährleistet, dass das gespeicherte Kohlendioxid und die gespeicherten Nebenbestandteile des Kohlendioxidstroms unter Berücksichtigung der erforderlichen Vorsorge gegen Beeinträchtigungen von Mensch und Umwelt vollständig und dauerhaft in dem Kohlendioxidspeicher zurückgehalten werden;
+
+10. Leckage
+
+der Austritt von Kohlendioxid oder von Nebenbestandteilen des Kohlendioxidstroms aus dem Speicherkomplex oder während des Transports von Kohlendioxid;
+
+11. Migration
+
+Ausbreitung von Kohlendioxid oder von Nebenbestandteilen des Kohlendioxidstroms innerhalb des Speicherkomplexes;
+
+12. Speicherkomplex
+
+Kohlendioxidspeicher sowie die umliegenden Gesteinsschichten oder Teile davon, soweit diese als natürliche zweite Ausbreitungsbarriere die allgemeine Integrität und die Sicherheit des Kohlendioxidspeichers beeinflussen;
+
+13. Stilllegung
+
+das Einstellen der Injektion von Kohlendioxid und Nebenbestandteilen des Kohlendioxidstroms, die Beseitigung der dafür erforderlichen Einrichtungen und die dauerhafte Versiegelung des Kohlendioxidspeichers;
+
+14. Umwelt
+
+Tiere, Pflanzen, die biologische Vielfalt, der Boden, Gewässer, die Luft, das Klima und die Landschaft sowie Kultur- und sonstige Sachgüter (Umweltgüter) einschließlich der Wechselwirkungen zwischen diesen Umweltgütern sowie zwischen diesen Umweltgütern und Menschen;
+
+15. Untersuchung
+
+Tätigkeit, die auf die Entdeckung von zur dauerhaften Speicherung geeigneten Gesteinsschichten gerichtet ist, die Erhebung von Daten, die Charakterisierung solcher Gesteinsschichten im Hinblick auf ihre tatsächliche Eignung zur dauerhaften Speicherung sowie die Errichtung und der Betrieb der dafür erforderlichen Einrichtungen;
+
+16. Untersuchungsfeld
+
+Ausschnitt aus dem Erdkörper, der von geraden Linien an der Erdoberfläche, von lotrechten Ebenen und in der Tiefe begrenzt ist, soweit nicht die Grenzen des Geltungsbereichs dieses Gesetzes einen anderen Verlauf erfordern;
+
+17. wesentliche Änderung
+
+eine Veränderung von Kohlendioxidspeichern oder eine Veränderung des Betriebs von Kohlendioxidspeichern, die zusätzliche erhebliche nachteilige oder andere erhebliche nachteilige Auswirkungen auf Menschen oder die Umwelt haben kann.
 
 ## Kapitel 2: Transport
 
@@ -138,7 +174,11 @@ Dienen die Errichtung und der Betrieb sowie die Änderung einer Kohlendioxidleit
 
 Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. nähere Vorschriften festzulegen über a)die von der Pflicht zur Durchführung eines Planfeststellungsverfahrens ausgenommenen Anlagen nach § 4 Absatz 3 Satz 1,b)Einzelheiten des in § 4a geregelten Planfeststellungsverfahrens sowie Plangenehmigungsverfahrens, die von der Pflicht zur Durchführung eines Planfeststellungsverfahrens ausgenommenen Anlagen nach § 4 Absatz 3 Satz 1, Einzelheiten des in § 4a geregelten Planfeststellungsverfahrens sowie Plangenehmigungsverfahrens,
+1. nähere Vorschriften festzulegen über
+
+a) die von der Pflicht zur Durchführung eines Planfeststellungsverfahrens ausgenommenen Anlagen nach § 4 Absatz 3 Satz 1,
+
+b) Einzelheiten des in § 4a geregelten Planfeststellungsverfahrens sowie Plangenehmigungsverfahrens,
 
 2. Einzelheiten zu den in § 4a Absatz 3 Satz 1 geregelten Vorarbeiten, Veränderungssperren, Vorkaufsrechten, vorzeitigen Besitzeinweisungen und der Zulassung des vorzeitigen Baubeginns festzulegen;
 
@@ -146,7 +186,15 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einverneh
 
 4. Anforderungen an die technische Sicherheit von Kohlendioxidleitungen, ihre Errichtung und ihren Betrieb festzulegen,
 
-5. das Verfahren zur Sicherstellung der Anforderungen nach den Nummern 3 und 4 zu regeln, insbesondere zu bestimmen, a)dass und wo die Errichtung von Kohlendioxidleitungen, ihre Inbetriebnahme, die Vornahme von Änderungen oder Erweiterungen und sonstige die Kohlendioxidleitungen betreffende Umstände angezeigt werden müssen,b)dass der Anzeige nach Buchstabe a bestimmte Nachweise beigefügt werden müssen,c)dass mit der Errichtung und dem Betrieb von Kohlendioxidleitungen erst nach Ablauf bestimmter Registrierungen, Prüfungen oder Prüffristen begonnen werden darf undd)unter welchen Voraussetzungen schriftliche und elektronische Nachweisdokumente gültig sind; dass und wo die Errichtung von Kohlendioxidleitungen, ihre Inbetriebnahme, die Vornahme von Änderungen oder Erweiterungen und sonstige die Kohlendioxidleitungen betreffende Umstände angezeigt werden müssen, dass der Anzeige nach Buchstabe a bestimmte Nachweise beigefügt werden müssen, dass mit der Errichtung und dem Betrieb von Kohlendioxidleitungen erst nach Ablauf bestimmter Registrierungen, Prüfungen oder Prüffristen begonnen werden darf und unter welchen Voraussetzungen schriftliche und elektronische Nachweisdokumente gültig sind;
+5. das Verfahren zur Sicherstellung der Anforderungen nach den Nummern 3 und 4 zu regeln, insbesondere zu bestimmen,
+
+a) dass und wo die Errichtung von Kohlendioxidleitungen, ihre Inbetriebnahme, die Vornahme von Änderungen oder Erweiterungen und sonstige die Kohlendioxidleitungen betreffende Umstände angezeigt werden müssen,
+
+b) dass der Anzeige nach Buchstabe a bestimmte Nachweise beigefügt werden müssen,
+
+c) dass mit der Errichtung und dem Betrieb von Kohlendioxidleitungen erst nach Ablauf bestimmter Registrierungen, Prüfungen oder Prüffristen begonnen werden darf und
+
+d) unter welchen Voraussetzungen schriftliche und elektronische Nachweisdokumente gültig sind;
 
 6. Prüfungen vor Errichtung und Inbetriebnahme und Überprüfungen der Kohlendioxidleitungen vorzusehen und festzulegen, dass diese Prüfungen und Überprüfungen durch behördlich anerkannte Sachverständige zu erfolgen haben;
 
@@ -191,6 +239,8 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einverneh
 1. ob der Standort geeignet ist, Kohlendioxid nachhaltig, sicher und dauerhaft zu injizieren, und
 
 2. ob Transportinfrastruktur und -mittel, die für den sicheren Transport von Kohlendioxid zum Standort geeignet sind, verfügbar oder erforderlich sind.
+
+Soweit verfügbar, sind als sonstige Daten nach Satz 1 auch wirtschaftliche Einschätzungen der entsprechenden Kosten für die Ermöglichung der Injektion von Kohlendioxid an dem Standort öffentlich zugänglich zu machen. Die Sätze 1 und 2 gelten nicht, wenn die natürliche oder juristische Person nach Satz 1 eine Explorationsgenehmigung gemäß Artikel 3 Nummer 9 der Richtlinie 2009/31/EG beantragt hat. Die Übermittlungs- und Bereitstellungspflichten nach dem Geologiedatengesetz vom 19. Juni 2020 (BGBl. I S. 1387) bleiben davon unberührt.
 
 ### § 6 — Register; Verordnungsermächtigung; Bericht an die Kommission
 
@@ -238,15 +288,33 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einverneh
 
 3. Beeinträchtigungen von Bodenschätzen oder vorhandenen Nutzungsmöglichkeiten des Untergrundes, deren Schutz jeweils auch im öffentlichen Interesse liegt, insbesondere eine Beeinträchtigung der Speicherung von Wärme, sowie Beeinträchtigungen von bergrechtlichen Genehmigungen und wasserrechtlichen Zulassungen ausgeschlossen sind,
 
-4. keine Tatsachen vorliegen, die die Annahme rechtfertigen, dass a)der Antragsteller, bei juristischen Personen und rechtsfähigen Personengesellschaften eine der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit nicht besitzt,b)eine der zur Leitung oder Beaufsichtigung der Untersuchung bestellten Personen die erforderliche Zuverlässigkeit oder Fachkunde nicht besitzt oderc)der Antragsteller, bei juristischen Personen und rechtsfähigen Personengesellschaften die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigte Person, die erforderliche Fachkunde nicht besitzt, falls keine unter Buchstabe b fallende Person bestellt ist, der Antragsteller, bei juristischen Personen und rechtsfähigen Personengesellschaften eine der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit nicht besitzt, eine der zur Leitung oder Beaufsichtigung der Untersuchung bestellten Personen die erforderliche Zuverlässigkeit oder Fachkunde nicht besitzt oder der Antragsteller, bei juristischen Personen und rechtsfähigen Personengesellschaften die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigte Person, die erforderliche Fachkunde nicht besitzt, falls keine unter Buchstabe b fallende Person bestellt ist,
+4. keine Tatsachen vorliegen, die die Annahme rechtfertigen, dass
+
+a) der Antragsteller, bei juristischen Personen und rechtsfähigen Personengesellschaften eine der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigten Personen, die erforderliche Zuverlässigkeit nicht besitzt,
+
+b) eine der zur Leitung oder Beaufsichtigung der Untersuchung bestellten Personen die erforderliche Zuverlässigkeit oder Fachkunde nicht besitzt oder
+
+c) der Antragsteller, bei juristischen Personen und rechtsfähigen Personengesellschaften die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung berechtigte Person, die erforderliche Fachkunde nicht besitzt, falls keine unter Buchstabe b fallende Person bestellt ist,
 
 5. die erforderlichen Vorkehrungen zum Schutz von Leben, Gesundheit und Sachgütern Beschäftigter und Dritter getroffen werden,
 
-6. im Interesse der Allgemeinheit und der Nachbarschaft gewährleistet ist, dass a)die betroffenen Umweltgüter geschützt und, soweit dies nicht möglich ist, ordnungsgemäß wiederhergestellt werden undb)Abfälle vermieden sowie entstehende Abfälle ordnungsgemäß und schadlos verwertet oder beseitigt werdenund wenn entsprechende Vorkehrungen getroffen worden sind, die betroffenen Umweltgüter geschützt und, soweit dies nicht möglich ist, ordnungsgemäß wiederhergestellt werden und Abfälle vermieden sowie entstehende Abfälle ordnungsgemäß und schadlos verwertet oder beseitigt werden
+6. im Interesse der Allgemeinheit und der Nachbarschaft gewährleistet ist, dass
 
-7. im Bereich des Küstenmeeres, der ausschließlichen Wirtschaftszone und des Festlandsockels a)die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt und die Meeresumwelt nicht gefährdet wird undb)das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen nicht mehr als nach den Umständen unvermeidbar und der Fischfang sowie die Aquakultur nicht unangemessen beeinträchtigt werden, die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt und die Meeresumwelt nicht gefährdet wird und das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen nicht mehr als nach den Umständen unvermeidbar und der Fischfang sowie die Aquakultur nicht unangemessen beeinträchtigt werden,
+a) die betroffenen Umweltgüter geschützt und, soweit dies nicht möglich ist, ordnungsgemäß wiederhergestellt werden und
+
+b) Abfälle vermieden sowie entstehende Abfälle ordnungsgemäß und schadlos verwertet oder beseitigt werden
+
+und wenn entsprechende Vorkehrungen getroffen worden sind,
+
+7. im Bereich des Küstenmeeres, der ausschließlichen Wirtschaftszone und des Festlandsockels
+
+a) die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt und die Meeresumwelt nicht gefährdet wird und
+
+b) das Legen, die Unterhaltung und der Betrieb von Unterwasserkabeln und Rohrleitungen sowie ozeanographische oder sonstige wissenschaftliche Forschungen nicht mehr als nach den Umständen unvermeidbar und der Fischfang sowie die Aquakultur nicht unangemessen beeinträchtigt werden,
 
 8. andere öffentlich-rechtliche Vorschriften oder überwiegende öffentliche Interessen nicht entgegenstehen.
+
+Satz 2 Nummer 4 Buchstabe b und c, Nummer 5 und 6 gilt nicht für Untersuchungen, bei denen weder Vertiefungen in der Oberfläche angelegt noch Verfahren angewendet werden, bei denen maschinelle Kraft angewendet wird oder unter Tage oder mit explosionsgefährlichen oder zum Sprengen bestimmten explosionsfähigen Stoffen gearbeitet wird. Die Genehmigung nach Satz 1 bedarf des Einvernehmens des Bundesamts für Seeschifffahrt und Hydrographie sowie der Generaldirektion Wasserstraßen und Schifffahrt.
 
 (2) Die Untersuchung ist so durchzuführen, dass die Anforderungen nach Absatz 1 Satz 2 Nummer 3 bis 8 erfüllt werden. Sie umfasst Eingriffe in den Untergrund wie Bohrungen, mit denen geologische Daten über die Schichtung in dem potenziellen Speicherkomplex erhoben werden sollen, und gegebenenfalls die Durchführung von Injektionstests zur Charakterisierung des Kohlendioxidspeichers.
 
@@ -291,6 +359,8 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einverneh
 1. die Zustimmung des Grundstückseigentümers und der sonstigen Nutzungsberechtigten und,
 
 2. wenn das Grundstück durch Gesetz oder auf Grund Gesetzes einem öffentlichen Zweck gewidmet ist, auch die Zustimmung der für die Wahrung dieses Zwecks zuständigen Behörde
+
+einzuholen. § 905 Satz 2 des Bürgerlichen Gesetzbuchs bleibt unberührt.
 
 (2) Der Untersuchungsberechtigte hat nach Abschluss der Untersuchungsarbeiten den früheren Zustand fremder Grundstücke unverzüglich wiederherzustellen, es sei denn, dass die Aufrechterhaltung der Einwirkungen auf die Grundstücke nach Entscheidung der zuständigen Behörde für die spätere Kohlendioxidspeicherung erforderlich ist oder die zuständige Behörde zur ordnungsgemäßen Wiederherstellung der betroffenen Umweltgüter oder zur Wiedernutzbarmachung der Oberfläche eine Abweichung von dem früheren Zustand angeordnet hat.
 
@@ -378,9 +448,25 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einverneh
 
 8. der Bau und der Betrieb des Kohlendioxidspeichers die Errichtung oder den Betrieb einer Windenergieanlage auf See nach § 3 Nummer 11 des Windenergie-auf-See-Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258, 2310), das zuletzt durch Artikel 44 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, einer Offshore-Anbindungsleitung nach § 3 Nummer 5 des Windenergie-auf-See-Gesetzes, einer sonstigen Energiegewinnungsanlage nach § 3 Nummer 7 des Windenergie-auf-See-Gesetzes, zur Erzeugung von Wasserstoff sowie einer Anlage zur Übertragung von Wasserstoff aus sonstigen Energiegewinnungsanlagen nicht wesentlich beeinträchtigt,
 
-9. im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels a)die Errichtung und der Betrieb von Anlagen, die der Injektion des Kohlendioxids dienen, über oder auf der Wasseroberfläche sowie im Bereich der Wassersäule nicht in einem zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, geschützten Meeresgebiet oder in einem Abstand von weniger als 8 Kilometern dazu vorgesehen sind,b)die Stelle am Meeresboden, an der das Kohlendioxid in den tieferen geologischen Untergrund injiziert werden soll, sich nicht in einem zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes geschützten Meeresgebiet oder in einem Abstand von weniger als 8 Kilometern dazu befindet,c)die für die Speicherung vorgesehenen Gesteinsschichten sich nicht unterhalb eines zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes geschützten Meeresgebiets befinden,d)Rammungen und lärmintensive seismische Untersuchungen beim Bau und Betrieb des Kohlendioxidspeichers einschließlich dessen Überwachung in der sensiblen Zeit von Mai bis August nicht im Hauptkonzentrationsgebiet des Schweinswals nach Abbildung 15 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vom 19. August 2021 (BGBl. I S. 3886) oder in einem Abstand von weniger als 8 Kilometern dazu durchgeführt werden,e)die Errichtung und der Betrieb von Anlagen, die der Injektion des Kohlendioxids dienen, über oder auf der Wasseroberfläche sowie im Bereich der Wassersäule nicht in der für einen Ausschluss von Anlagen über der Wasseroberfläche markierten Fläche nach Abbildung 16 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vorgesehen sind und die Stelle am Meeresboden, an der das Kohlendioxid in den tieferen geologischen Untergrund injiziert werden soll, sich nicht in diesem Gebiet befindet,f)die für die Speicherung vorgesehenen Gesteinsschichten sich zu einem Anteil von mindestens drei Vierteln im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels befinden sowie die Injektion von Kohlendioxid nur in diesen Gebieten stattfindet,g)keine Beeinträchtigungen der Sicherheit und Leichtigkeit des Schiffsverkehrs zu besorgen sind, die nicht durch Bedingungen und Auflagen ausgeglichen werden können und die Errichtung und der Betrieb von Anlagen, die der Injektion des Kohlendioxids dienen, über oder auf der Wasseroberfläche sowie im Bereich der Wassersäule nicht in einem zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, geschützten Meeresgebiet oder in einem Abstand von weniger als 8 Kilometern dazu vorgesehen sind, die Stelle am Meeresboden, an der das Kohlendioxid in den tieferen geologischen Untergrund injiziert werden soll, sich nicht in einem zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes geschützten Meeresgebiet oder in einem Abstand von weniger als 8 Kilometern dazu befindet, die für die Speicherung vorgesehenen Gesteinsschichten sich nicht unterhalb eines zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes geschützten Meeresgebiets befinden, Rammungen und lärmintensive seismische Untersuchungen beim Bau und Betrieb des Kohlendioxidspeichers einschließlich dessen Überwachung in der sensiblen Zeit von Mai bis August nicht im Hauptkonzentrationsgebiet des Schweinswals nach Abbildung 15 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vom 19. August 2021 (BGBl. I S. 3886) oder in einem Abstand von weniger als 8 Kilometern dazu durchgeführt werden, die Errichtung und der Betrieb von Anlagen, die der Injektion des Kohlendioxids dienen, über oder auf der Wasseroberfläche sowie im Bereich der Wassersäule nicht in der für einen Ausschluss von Anlagen über der Wasseroberfläche markierten Fläche nach Abbildung 16 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vorgesehen sind und die Stelle am Meeresboden, an der das Kohlendioxid in den tieferen geologischen Untergrund injiziert werden soll, sich nicht in diesem Gebiet befindet, die für die Speicherung vorgesehenen Gesteinsschichten sich zu einem Anteil von mindestens drei Vierteln im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels befinden sowie die Injektion von Kohlendioxid nur in diesen Gebieten stattfindet, keine Beeinträchtigungen der Sicherheit und Leichtigkeit des Schiffsverkehrs zu besorgen sind, die nicht durch Bedingungen und Auflagen ausgeglichen werden können und
+9. im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels
+
+a) die Errichtung und der Betrieb von Anlagen, die der Injektion des Kohlendioxids dienen, über oder auf der Wasseroberfläche sowie im Bereich der Wassersäule nicht in einem zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes vom 29. Juli 2009 (BGBl. I S. 2542), das zuletzt durch Artikel 48 des Gesetzes vom 23. Oktober 2024 (BGBl. 2024 I Nr. 323) geändert worden ist, geschützten Meeresgebiet oder in einem Abstand von weniger als 8 Kilometern dazu vorgesehen sind,
+
+b) die Stelle am Meeresboden, an der das Kohlendioxid in den tieferen geologischen Untergrund injiziert werden soll, sich nicht in einem zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes geschützten Meeresgebiet oder in einem Abstand von weniger als 8 Kilometern dazu befindet,
+
+c) die für die Speicherung vorgesehenen Gesteinsschichten sich nicht unterhalb eines zum 31. Dezember 2023 nach § 57 Absatz 2 des Bundesnaturschutzgesetzes geschützten Meeresgebiets befinden,
+
+d) Rammungen und lärmintensive seismische Untersuchungen beim Bau und Betrieb des Kohlendioxidspeichers einschließlich dessen Überwachung in der sensiblen Zeit von Mai bis August nicht im Hauptkonzentrationsgebiet des Schweinswals nach Abbildung 15 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vom 19. August 2021 (BGBl. I S. 3886) oder in einem Abstand von weniger als 8 Kilometern dazu durchgeführt werden,
+
+e) die Errichtung und der Betrieb von Anlagen, die der Injektion des Kohlendioxids dienen, über oder auf der Wasseroberfläche sowie im Bereich der Wassersäule nicht in der für einen Ausschluss von Anlagen über der Wasseroberfläche markierten Fläche nach Abbildung 16 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vorgesehen sind und die Stelle am Meeresboden, an der das Kohlendioxid in den tieferen geologischen Untergrund injiziert werden soll, sich nicht in diesem Gebiet befindet,
+
+f) die für die Speicherung vorgesehenen Gesteinsschichten sich zu einem Anteil von mindestens drei Vierteln im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels befinden sowie die Injektion von Kohlendioxid nur in diesen Gebieten stattfindet,
+
+g) keine Beeinträchtigungen der Sicherheit und Leichtigkeit des Schiffsverkehrs zu besorgen sind, die nicht durch Bedingungen und Auflagen ausgeglichen werden können und
 
 10. sonstige öffentlich-rechtliche Vorschriften nicht entgegenstehen.
+
+Die sich aus § 7 Absatz 1 Satz 2 Nummer 1 und 3 bis 7 ergebenden Voraussetzungen gelten entsprechend. Der in Satz 1 Nummer 9 Buchstabe a und b vorgesehene Mindestabstand von 8 Kilometern sowie Satz 1 Nummer 9 Buchstabe c gelten nicht, wenn durch eine Rechtsverordnung nach § 25 Absatz 3 festgestellt wird, dass unter Zugrundelegung des Ergebnisses der Evaluierung nach § 44, insbesondere der Bewertung nach § 44 Absatz 2 Nummer 3a, die nach diesem Gesetz zur Verfügung stehenden Speicherkapazitäten nicht ausreichend sind und daher im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels auszuweiten sind. Bei der Planfeststellung und der Plangenehmigung sind Ziele der Raumordnung und des Flächenentwicklungsplans nach dem Windenergie-auf-See-Gesetz zu beachten sowie Grundsätze und sonstige Erfordernisse der Raumordnung zu berücksichtigen. Bei der Entscheidung sind im Rahmen der Genehmigungsvoraussetzungen und der Abwägung die Ergebnisse der Umweltverträglichkeitsprüfung nach § 25 des Gesetzes über die Umweltverträglichkeitsprüfung im Hinblick auf eine wirksame Umweltvorsorge zu berücksichtigen. Auf die Belange der Land- und Forstwirtschaft sowie der Fischerei und Aquakulturwirtschaft ist Rücksicht zu nehmen. Die Planfeststellung nach Satz 1 bedarf des Einvernehmens des Bundesamts für Seeschifffahrt und Hydrographie sowie der Generaldirektion Wasserstraßen und Schifffahrt. Das Bundesamt für Naturschutz ist zu beteiligen. Soweit die Planfeststellung nach Satz 1 das Vorbehaltsgebiet Schweinswale nach Abbildung 15 im Anhang der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee vom 19. August 2021 (BGBl. I S. 3886) betrifft, bedarf es des Einvernehmens des Bundesamtes für Naturschutz.
 
 (2) Der Planfeststellungsbeschluss oder die Plangenehmigung muss insbesondere enthalten:
 
@@ -435,6 +521,8 @@ Der Grundstückseigentümer und sonstige Nutzungsberechtigte haben nach Maßgabe
 2. sichergestellt ist, dass nach der Stilllegung und während der Nachsorge die Voraussetzungen des § 13 Absatz 1 Satz 1 Nummer 2 bis 4 erfüllt werden, sowie
 
 3. sonstige öffentlich-rechtliche Belange nicht entgegenstehen.
+
+Die Behörde kann erforderliche Anordnungen treffen, um die Genehmigungsfähigkeit der Stilllegung herzustellen.
 
 (4) In allen Fällen, in denen der Betreiber nach den Vorschriften dieses Gesetzes, einer auf Grund dieses Gesetzes erlassenen Rechtsvorschrift oder auf Grund einer behördlichen Entscheidung zur Stilllegung verpflichtet ist, hat er die Injektion von Kohlendioxid unverzüglich einzustellen. Er hat der zuständigen Behörde unaufgefordert und unverzüglich einen Antrag auf Genehmigung der Stilllegung und die Unterlagen nach Absatz 2 zu übermitteln.
 
@@ -542,11 +630,13 @@ Der Betreiber ist verpflichtet, den Sicherheitsnachweis auf Grundlage der Charak
 
 10. welches Verfahren zur Führung und Vorlage der Nachweise nach § 24 Absatz 2 und 3 einzuhalten ist.
 
+Hinsichtlich der Anforderungen in Satz 1 Nummer 1, 3, 4 und 6 kann auf öffentlich zugängliche Bekanntmachungen sachverständiger Stellen verwiesen werden; hierbei ist in der Rechtsverordnung das Datum der Bekanntmachung anzugeben und die Bezugsquelle genau zu bezeichnen. Die Regelung von Sicherheitszonen nach Satz 1 Nummer 5 lässt Regelungen über Sicherheitszonen auf Grund von anderen Gesetzen unberührt.
+
 (2) Auf Grund von Absatz 1 erlassene Rechtsverordnungen sind regelmäßig daraufhin zu überprüfen, inwieweit die einschlägigen Vorschriften dem Vorsorgestandard nach § 13 Absatz 1 Satz 1 Nummer 4 entsprechen; die Rechtsverordnungen sind gegebenenfalls anzupassen.
 
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundestages und Bundesrates zu bestimmen, dass die Flächen zur dauerhaften Speicherung von Kohlendioxid im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels bei Vorliegen der Voraussetzungen nach § 13 Absatz 1 Satz 3 ausgeweitet werden.
 
-(4) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates in Bezug auf einen nach Artikel 23 Absatz 3 der Verordnung (EU)
+(4) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates in Bezug auf einen nach Artikel 23 Absatz 3 der Verordnung (EU) 2024/1735 durch die Europäische Kommission festgelegten Beitrag zu dem Ziel der jährlichen Kohlendioxid-Injektionskapazität auf Ebene der Europäischen Union durch natürliche oder juristische Personen, die im Geltungsbereich dieses Gesetzes Inhaber einer Genehmigung im Sinne des Artikels 1 Nummer 3 der Richtlinie 94/22/EG sind oder waren,
 
 1. zu bestimmen, dass der Beitrag bestimmten Anforderungen genügen muss, damit ein Verstoß nach Artikel 23 Absatz 13 der Verordnung (EU) 2024/1735 nicht gegeben ist, insbesondere das Nähere hinsichtlich der Art und Weise der Erfüllung des Beitrags und der für die Erfüllung nachzuweisenden Fortschritte festzulegen,
 
@@ -572,6 +662,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 
 3. wenn es auf Grund des Standes der Technik oder auf Grund neuer wissenschaftlicher Erkenntnisse, welche für Mensch und Umwelt bedeutsam sind, geboten erscheint.
 
+Unabhängig von Satz 1 hat eine solche Überprüfung mindestens im Abstand von fünf Jahren zu erfolgen.
+
 ### § 28 — Aufsicht
 
 (1) Die zuständige Behörde hat die Errichtung, den Betrieb, die Stilllegung und die Nachsorge von Kohlendioxidspeichern sowie Untersuchungsarbeiten nach diesem Gesetz zu überwachen. Sie hat insbesondere darüber zu wachen, dass nicht gegen die Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen, gegen die hierauf beruhenden Anordnungen und Verfügungen und gegen die Untersuchungsgenehmigung, den Planfeststellungsbeschluss oder die Plangenehmigung verstoßen wird und dass nachträgliche Auflagen eingehalten werden.
@@ -581,6 +673,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 1. Orte, an denen sich Anlagen, Geräte oder Einrichtungen befinden, die der Errichtung oder dem Betrieb von Kohlendioxidspeichern oder der Untersuchung nach diesem Gesetz dienen oder von denen den Umständen nach anzunehmen ist, dass sie hierfür bestimmt sind, sowie
 
 2. Grundstücke, auf denen sich Erkenntnisse über die Einhaltung der Vorschriften dieses Gesetzes gewinnen lassen.
+
+Sie können hierbei von den verantwortlichen oder dort beschäftigten Personen die erforderlichen Auskünfte verlangen. Im Übrigen gilt § 7 Absatz 4 und 5 des Gesetzes über überwachungsbedürftige Anlagen entsprechend. Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung dürfen auch Betriebs- und Geschäftsräume außerhalb der üblichen Geschäftszeiten sowie Wohnungen betreten und dort die erforderlichen Prüfungen vorgenommen werden. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird durch Satz 4 eingeschränkt. Für die zur Auskunft verpflichtete Person gilt § 55 der Strafprozessordnung entsprechend.
 
 (3) Die zuständige Behörde führt regelmäßige Kontrollen der Kohlendioxidspeicher einschließlich der zugehörigen Anlagen und Einrichtungen durch, um Auswirkungen auf Mensch und Umwelt und die Einhaltung der Vorschriften dieses Gesetzes, der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen, hierauf beruhenden Anordnungen und Verfügungen sowie die Einhaltung der Untersuchungsgenehmigung, des Planfeststellungsbeschlusses oder der Plangenehmigung und nachträglicher Auflagen zu überwachen. Die Kontrollen finden mindestens einmal jährlich statt. Zusätzliche Kontrollen sind durchzuführen, wenn
 
@@ -598,6 +692,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 
 4. dass und welche Maßnahmen zur Erfüllung der Voraussetzungen nach § 31 Absatz 2 durchzuführen sind.
 
+Sind Leckagen zu besorgen oder erhebliche Unregelmäßigkeiten aufgetreten, so hat die zuständige Behörde geeignete Anordnungen zur Verhütung oder zur Beseitigung zu treffen.
+
 (5) Widerspruch und Anfechtungsklage gegen Anordnungen nach Absatz 4 haben keine aufschiebende Wirkung. Kommt der Betreiber Anordnungen nach Absatz 4 Satz 3 innerhalb einer von der zuständigen Behörde gesetzten angemessenen Frist nicht nach, so wird die notwendige Maßnahme auf Kosten des Betreibers durch die Behörde selbst oder durch die Beauftragung eines anderen vorgenommen.
 
 (6) Im Anschluss an eine Kontrolle nach Absatz 3 erstellt die zuständige Behörde einen Bericht über
@@ -607,6 +703,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 2. die Einhaltung der Vorschriften dieses Gesetzes, der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen, hierauf beruhenden Anordnungen und Verfügungen, die Einhaltung der Untersuchungsgenehmigung, des Planfeststellungsbeschlusses oder der Plangenehmigung und nachträglicher Auflagen sowie
 
 3. die Bewertung, ob weitere Maßnahmen erforderlich sind.
+
+Der Bericht wird dem Betreiber übermittelt und innerhalb von zwei Monaten nach Abschluss der Kontrolle von der zuständigen Behörde nach den Rechtsvorschriften der Länder über die Verbreitung von Umweltinformationen zugänglich gemacht.
 
 (7) Weitergehende Befugnisse nach anderen Rechtsvorschriften bleiben unberührt.
 
@@ -634,6 +732,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 
 4. der sich aus den §§ 5, 6 und 9 des Umweltschadensgesetzes ergebenden Pflichten
 
+Vorsorge (Deckungsvorsorge) bis zum Zeitpunkt der Übertragung der Verantwortung nach § 31 zu treffen.
+
 (2) Die zuständige Behörde setzt die Art und die Höhe der Deckungsvorsorge, die jeweiligen Nachweise hierüber sowie den Zeitpunkt, zu dem die Deckungsvorsorge zu treffen ist, fest. Die Festsetzung muss gewährleisten, dass die Deckungsvorsorge immer in der festgesetzten Art und Höhe zur Verfügung steht sowie unverzüglich zur Erfüllung der Verpflichtungen nach Absatz 1, auch in den Fällen des § 16 Absatz 2 und 3 sowie des § 31 Absatz 2 Satz 3, herangezogen werden kann. Bei der Bemessung der Deckungsvorsorge zur Erfüllung der Pflichten und Ansprüche nach Absatz 1 Nummer 1, 2 und 4 sind gegebenenfalls zu besorgende erhebliche Unregelmäßigkeiten zu berücksichtigen. Maßstab für die Deckungsvorsorge zur Erfüllung der Pflichten nach Absatz 1 Nummer 3 ist die für das jeweils nächste Betriebsjahr prognostizierte Speichermenge; hierbei ist die Risikoprognose für etwaige Leckagen zu berücksichtigen. Die Deckungsvorsorge ist von der zuständigen Behörde jährlich anzupassen.
 
 (3) Die Deckungsvorsorge kann erbracht werden durch
@@ -641,6 +741,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 1. eine Haftpflichtversicherung bei einem im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugten Versicherungsunternehmen oder
 
 2. die Leistung von Sicherheiten nach § 232 des Bürgerlichen Gesetzbuchs, die Stellung eines tauglichen Bürgen nach § 239 des Bürgerlichen Gesetzbuchs oder ein anderes gleichwertiges Sicherungsmittel.
+
+Die zuständige Behörde kann bestimmen und zulassen, dass die Vorsorgemaßnahmen verbunden werden, soweit die Wirksamkeit und die Übersichtlichkeit der Deckungsvorsorge nicht beeinträchtigt werden. Der Betreiber ist verpflichtet, der Behörde die Deckungsvorsorge auf Verlangen, mindestens jedoch jährlich, nachzuweisen.
 
 (4) Für den Nachsorgebeitrag nach § 31 Absatz 2 Satz 1 sind im Rahmen der Deckungsvorsorge nach Absatz 1 3 Prozent des durchschnittlichen Wertes der Anzahl der Berechtigungen nach § 3 Nummer 3 des Treibhausgas-Emissionshandelsgesetzes, die der im Betriebsjahr gespeicherten Menge Kohlendioxid entspricht, jeweils zum Jahresende bei der zuständigen Behörde als Sicherheit in Geld zu leisten. Das geleistete Geld ist nach Maßgabe des § 1841 Absatz 2 und des § 1842 des Bürgerlichen Gesetzbuchs verzinslich anzulegen; die Zinsen werden zusätzlich zum Betrag nach Satz 1 Teil der Sicherheit. Das Geld steht für die Erfüllung der anderen in Absatz 1 genannten Pflichten und Ansprüche nachrangig zur Verfügung und ist vom Betreiber unverzüglich zu ersetzen, soweit es in Anspruch genommen wird.
 
@@ -659,6 +761,8 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 3. das Nichtvorhandensein von Leckagen oder erheblichen Unregelmäßigkeiten und
 
 4. die zukünftige Langfriststabilität des Kohlendioxidspeichers.
+
+Für den Nachweis sind alle Erkenntnisse über das Verhalten des Kohlendioxids im Kohlendioxidspeicher, die während der Überwachung nach der Stilllegung gewonnen wurden, und alle bisherigen Leckagen und erheblichen Unregelmäßigkeiten zu berücksichtigen. Im Fall von § 16 Absatz 2 ist Satz 1 mit der Maßgabe anzuwenden, dass der Langzeitsicherheitsnachweis auf Kosten des Betreibers durch die Behörde selbst oder durch Beauftragung eines anderen beigebracht wird. Dies gilt auch bei einer Übertragung nach Absatz 2 Satz 3, sofern der Betreiber den Langzeitsicherheitsnachweis nicht innerhalb der von der zuständigen Behörde gesetzten Frist erbringt.
 
 (4) Der Nachsorgebeitrag entspricht der Höhe des nach § 30 Absatz 4 Satz 1 zu leistenden Betrages zuzüglich der darauf angefallenen Zinserträge. Der Beitrag muss mindestens die vorhersehbaren Aufwendungen der Überwachung während eines Zeitraums von 30 Jahren nach Übertragung der Verantwortung decken. Der zu zahlende Nachsorgebeitrag wird mit der Sicherheit nach § 30 Absatz 4 verrechnet. Die Länder können einzeln oder gemeinsam ein System zur finanziellen Absicherung der nach Absatz 1 übertragenen Pflichten errichten.
 
@@ -696,11 +800,19 @@ Die zuständige Behörde hat zu prüfen, ob die Aufnahme, Änderung oder Ergänz
 
 2. die den Anschluss oder den Zugang beantragende Partei die Kosten dieser Maßnahmen übernimmt und
 
+diese Maßnahmen die Sicherheit des Kohlendioxidtransports und der Kohlendioxidspeicherung nicht beeinträchtigen.
+
 (4) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
 1. Vorschriften zu erlassen über die technischen und wirtschaftlichen Bedingungen für den Anschluss und den Zugang nach Absatz 1,
 
 2. zu regeln, in welchen Fällen, unter welchen Voraussetzungen und in welchem Verfahren die Bundesnetzagentur die auf Grund von Nummer 1 bestimmten Bedingungen festlegen kann oder auf Antrag des Betreibers des Kohlendioxidleitungsnetzes oder des Kohlendioxidspeichers genehmigen kann.
+
+(5) Abweichend von Absatz 1 sind Betreiber von Kohlendioxidleitungsnetzen und Kohlendioxidspeichern verpflichtet, Unternehmen den Anschluss an ihr Kohlendioxidleitungsnetz und ihre Kohlendioxidspeicher sowie den Zugang zu denselben zu verweigern, wenn das aufzunehmende Kohlendioxid durch die Verbrennung von Kohle in einer Anlage und Verbrennungseinheit zur Energieerzeugung nach Anhang 1 Teil 2 Nummer 1 bis 4 des Treibhausgas-Emissionshandelsgesetzes und im räumlichen Geltungsbereich des Treibhausgas-Emissionshandelsgesetzes entstanden ist. Der Nachweis über das Nichtvorliegen des Ausschlussgrundes nach Satz 1 ist von dem Anlagenbetreiber zu erbringen, der den Anschluss an das Kohlendioxidleitungsnetz oder den Zugang zu dem Kohlendioxidspeicher begehrt. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates folgende Einzelheiten zu regeln:
+
+1. die Bestimmung von Anlagen nach Satz 1 sowie
+
+2. das Verfahren der Nachweiserbringung nach Satz 2.
 
 ### § 34 — Befugnisse der Bundesnetzagentur; Verordnungsermächtigung
 
@@ -764,6 +876,8 @@ Für Forschungsspeicher und die Untersuchung des Untergrundes auf seine Eignung 
 
 3. die Sicherheit der Injektionsanlagen
 
+ist und soweit dieser Zweck anders nicht erreicht werden kann. Eine Befreiung ist nur zulässig, wenn Gefahren für Mensch und Umwelt nicht hervorgerufen werden können.
+
 ### § 38 — Anwendung von Vorschriften
 
 (1) § 11 Absatz 1 und 2, die §§ 14, 15, 19 Satz 4, § 20 Absatz 1 Satz 2 sowie § 30 Absatz 1 Nummer 3 finden für Forschungsspeicher und die Untersuchung des Untergrundes auf seine Eignung zur Errichtung von Forschungsspeichern keine Anwendung.
@@ -792,6 +906,8 @@ Für Forschungsspeicher und die Untersuchung des Untergrundes auf seine Eignung 
 
 4. Vorhaben für die Errichtung, den Betrieb oder die wesentliche Änderung eines Forschungsspeichers nach § 37.
 
+Satz 1 findet auch Anwendung auf Streitigkeiten über Zulassungen des vorzeitigen Baubeginns, die sich auf die in Satz 1 genannten Anlagen und auf für deren Betrieb notwendige Anlagen oder Leitungen beziehen.
+
 (2) Für Streitigkeiten nach Absatz 1, die Tätigkeiten oder Vorhaben im Bereich der ausschließlichen Wirtschaftszone und des Festlandsockels zum Gegenstand haben, ist das Gericht örtlich zuständig, in dessen Bezirk die zuständige Behörde ihren Sitz hat.
 
 ### § 40 — Wissensaustausch; Verordnungsermächtigung
@@ -807,6 +923,8 @@ Für Forschungsspeicher und die Untersuchung des Untergrundes auf seine Eignung 
 4. über die jeweiligen Speicherpotenziale und
 
 5. über geplante Forschungs-, Entwicklungs- und Erprobungsvorhaben
+
+den in Satz 1 genannten Personen und Einrichtungen zur Verfügung gestellt.
 
 (2) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Inhalte des Wissensaustausches und die Daten, die für den Zweck des Wissensaustausches sowie für die Erstellung des Evaluierungsberichtes nach § 44 erforderlich sind, zu bestimmen sowie das Verfahren für den Wissensaustausch zu regeln. Hierbei ist die mögliche Betroffenheit von Betriebs- und Geschäftsgeheimnissen zu berücksichtigen.
 
@@ -828,7 +946,13 @@ Die Entscheidung über die Einführung landesrechtlicher Abgaben im Zusammenhang
 
 1. ohne festgestellten oder genehmigten Plan nach § 4 Absatz 1 Satz 1, auch in Verbindung mit Absatz 5 eine Kohlendioxidleitung errichtet, betreibt oder ändert,
 
-2. einer vollziehbaren Auflage nach a)§ 4a Absatz 4 oderb)§ 9 Absatz 1 Satz 1 oder § 13 Absatz 3 zuwiderhandelt, § 4a Absatz 4 oder § 9 Absatz 1 Satz 1 oder § 13 Absatz 3
+2. einer vollziehbaren Auflage nach
+
+a) § 4a Absatz 4 oder
+
+b) § 9 Absatz 1 Satz 1 oder § 13 Absatz 3
+
+zuwiderhandelt,
 
 3. ohne Genehmigung nach § 7 Absatz 1 Satz 1 den Untergrund untersucht,
 
@@ -840,7 +964,11 @@ Die Entscheidung über die Einführung landesrechtlicher Abgaben im Zusammenhang
 
 7. einer vollziehbaren Anordnung nach § 17 Absatz 3 Satz 2 zuwiderhandelt,
 
-8. entgegen a)§ 17 Absatz 4 Satz 1 die Injektion von Kohlendioxid nicht oder nicht rechtzeitig einstellt oderb)§ 17 Absatz 4 Satz 1 einen Antrag oder eine Unterlage nicht oder nicht rechtzeitig übermittelt, § 17 Absatz 4 Satz 1 die Injektion von Kohlendioxid nicht oder nicht rechtzeitig einstellt oder § 17 Absatz 4 Satz 1 einen Antrag oder eine Unterlage nicht oder nicht rechtzeitig übermittelt,
+8. entgegen
+
+a) § 17 Absatz 4 Satz 1 die Injektion von Kohlendioxid nicht oder nicht rechtzeitig einstellt oder
+
+b) § 17 Absatz 4 Satz 1 einen Antrag oder eine Unterlage nicht oder nicht rechtzeitig übermittelt,
 
 9. entgegen § 22 Absatz 1 oder 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 1 Satz 1 Nummer 4, die Überwachung nicht, nicht richtig oder nicht vollständig durchführt,
 
@@ -852,11 +980,21 @@ Die Entscheidung über die Einführung landesrechtlicher Abgaben im Zusammenhang
 
 13. entgegen § 24 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 1 Nummer 9, einen Kohlendioxidstrom annimmt oder in einen Kohlendioxidspeicher injiziert,
 
-14. entgegen § 24 Absatz 2 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 1 Nummer 10, a)den Kohlendioxidstrom nicht überwacht oderb)einen Nachweis nicht oder nicht rechtzeitig erbringt, den Kohlendioxidstrom nicht überwacht oder einen Nachweis nicht oder nicht rechtzeitig erbringt,
+14. entgegen § 24 Absatz 2 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 1 Nummer 10,
+
+a) den Kohlendioxidstrom nicht überwacht oder
+
+b) einen Nachweis nicht oder nicht rechtzeitig erbringt,
 
 15. entgegen § 24 Absatz 3, auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 1 Nummer 10, ein Betriebstagebuch nicht, nicht richtig oder nicht vollständig führt,
 
-16. einer vollziehbaren Anordnung nach a)§ 28 Absatz 2 Satz 2 oderb)§ 28 Absatz 4 Satz 1, 3 oder 4zuwiderhandelt, § 28 Absatz 2 Satz 2 oder § 28 Absatz 4 Satz 1, 3 oder 4
+16. einer vollziehbaren Anordnung nach
+
+a) § 28 Absatz 2 Satz 2 oder
+
+b) § 28 Absatz 4 Satz 1, 3 oder 4
+
+zuwiderhandelt,
 
 16a. einer vollziehbaren Anordnung nach § 30 Absatz 2 Satz 1 oder 5, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 32 Absatz 1 Nummer 1, 2 oder 3, zuwiderhandelt,
 
@@ -866,9 +1004,21 @@ Die Entscheidung über die Einführung landesrechtlicher Abgaben im Zusammenhang
 
 16d. entgegen § 33 Absatz 5 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Satz 3 Nummer 1, einen dort genannten Anschluss oder Zugang nicht verweigert,
 
-17. ohne Genehmigung nach § 37 Absatz 1 Satz 1 a)einen Forschungsspeicher errichtet, betreibt oder wesentlich ändert oderb)den Forschungszweck ändert oder einen Forschungsspeicher errichtet, betreibt oder wesentlich ändert oder den Forschungszweck ändert oder
+17. ohne Genehmigung nach § 37 Absatz 1 Satz 1
 
-18. einer Rechtsverordnung nach a)§ 4c Nummer 3, 4, 5 Buchstabe c, Nummer 6 oder 7 oder § 33 Absatz 4,b)§ 4c Nummer 5 Buchstabe a oder b, Nummer 8, 9 oder 10 oderc)§ 25 Absatz 1 Satz 1 Nummer 1 bis 3, 5, 6 oder 7oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. § 4c Nummer 3, 4, 5 Buchstabe c, Nummer 6 oder 7 oder § 33 Absatz 4, § 4c Nummer 5 Buchstabe a oder b, Nummer 8, 9 oder 10 oder § 25 Absatz 1 Satz 1 Nummer 1 bis 3, 5, 6 oder 7
+a) einen Forschungsspeicher errichtet, betreibt oder wesentlich ändert oder
+
+b) den Forschungszweck ändert oder
+
+18. einer Rechtsverordnung nach
+
+a) § 4c Nummer 3, 4, 5 Buchstabe c, Nummer 6 oder 7 oder § 33 Absatz 4,
+
+b) § 4c Nummer 5 Buchstabe a oder b, Nummer 8, 9 oder 10 oder
+
+c) § 25 Absatz 1 Satz 1 Nummer 1 bis 3, 5, 6 oder 7
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Bußgeldvorschriften des Absatzes 1 Nummer 2 Buchstabe b, Nummer 3, 6 bis 11, 13 bis 16c und 18 Buchstabe c gelten auch für Forschungsspeicher im Sinne des § 36.
 
@@ -877,6 +1027,8 @@ Die Entscheidung über die Einführung landesrechtlicher Abgaben im Zusammenhang
 1. des Absatzes 1 Nummer 2 Buchstabe b, Nummer 3, 6, 7, 8 Buchstabe a, Nummer 9, 13, 14 Buchstabe a, Nummer 16 Buchstabe b, Nummer 16a, 16c und 18 Buchstabe c, jeweils auch in Verbindung mit Absatz 2, und
 
 2. des Absatzes 1 Nummer 1, 2 Buchstabe a, Nummer 5, 12, 16d, 17 Buchstabe a und Nummer 18 Buchstabe a
+
+mit einer Geldbuße bis zu hunderttausend Euro geahndet werden. In den übrigen Fällen kann die Ordnungswidrigkeit mit einer Geldbuße bis zu zwanzigtausend Euro geahndet werden.
 
 ### § 44 — Evaluierungsbericht
 
@@ -918,41 +1070,169 @@ Die Entscheidung über die Einführung landesrechtlicher Abgaben im Zusammenhang
 
 Soweit in § 4 Absatz 2 Satz 3 und § 11 Absatz 1a Satz 3 nichts anderes bestimmt ist, kann von den in diesem Gesetz und auf Grund dieses Gesetzes getroffenen Regelungen des Verwaltungsverfahrens durch Landesrecht nicht abgewichen werden.
 
-### Anlage 1 — (zu § 5 Absatz 3 Satz 2, § 7 Absatz 1 Satz 2 Nummer 2, Absatz 3 Satz 1, § 22 Absatz 2 Nummer 1)
+### Anlage 1 — (zu § 5 Absatz 3 Satz 2, § 7 Absatz 1 Satz 2 Nummer 2, Absatz 3 Satz 1, § 22 Absatz 2 Nummer 1) Kriterien für die Charakterisierung und Bewertung der potenziellen Kohlendioxidspeicher und der potenziellen Speicherkomplexe sowie ihrer Umgebung
+
+(Fundstelle: BGBl. I 2012, 1746 - 1748; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Kriterien für die Charakterisierung und Bewertung der potenziellen Kohlendioxidspeicher und der potenziellen Speicherkomplexe sowie ihrer Umgebung
+
+Teil 1
 
 Die Charakterisierung und Bewertung von potenziellen Kohlendioxidspeichern und potenziellen Speicherkomplexen wird in drei Stufen nach zum Zeitpunkt der Bewertung bewährten Verfahren und nach den folgenden Kriterien vorgenommen. Abweichungen von einem oder mehreren dieser Kriterien können von der zuständigen Behörde genehmigt werden, sofern der Betreiber nachgewiesen hat, dass dadurch die Aussagekraft der Charakterisierung und Bewertung in Bezug auf die Auswahlentscheidungen nach § 7 Absatz 3 nicht beeinträchtigt wird.
 
 1. Datenerhebung (Stufe 1)
 
-1.1 Es sind die erforderlichen Daten zu erheben, um für den Kohlendioxidspeicher und den Speicherkomplex ein volumetrisches und statisches dreidimensionales Erdmodell (3-D-Erdmodell) zu erstellen, welches das Deckgestein und die umgebenden Gesteinsschichten einschließlich der hydraulisch verbundenen Gebiete umfasst. Dieses Datenmaterial muss mindestens die folgenden Daten zur spezifischen Charakteristik des Speicherkomplexes einschließen: a)Geologie und Geophysik;b)Hydrogeologie, insbesondere nutzbares Grundwasser;c)Speichereigenschaften und vorgesehene Art und Weise der ingenieurtechnischen Speichererschließung, einschließlich volumetrischer Berechnungen des Porenvolumens für die Kohlendioxidinjektion und der endgültigen Speicherkapazität;d)Geochemie (Lösungsgeschwindigkeit, Mineralisierungsgeschwindigkeit);e)Geomechanik und weitere Gesteinseigenschaften (Durchlässigkeit, Riss- und Sperrdrücke);f)Seismik;g)Vorhandensein und Zustand natürlicher und anthropogener Wege, einschließlich Brunnen und Bohrlöcher, die als mögliche Leckagewege dienen könnten. Geologie und Geophysik; Hydrogeologie, insbesondere nutzbares Grundwasser; Speichereigenschaften und vorgesehene Art und Weise der ingenieurtechnischen Speichererschließung, einschließlich volumetrischer Berechnungen des Porenvolumens für die Kohlendioxidinjektion und der endgültigen Speicherkapazität; Geochemie (Lösungsgeschwindigkeit, Mineralisierungsgeschwindigkeit); Geomechanik und weitere Gesteinseigenschaften (Durchlässigkeit, Riss- und Sperrdrücke); Seismik; Vorhandensein und Zustand natürlicher und anthropogener Wege, einschließlich Brunnen und Bohrlöcher, die als mögliche Leckagewege dienen könnten.
+1.1 Es sind die erforderlichen Daten zu erheben, um für den Kohlendioxidspeicher und den Speicherkomplex ein volumetrisches und statisches dreidimensionales Erdmodell (3-D-Erdmodell) zu erstellen, welches das Deckgestein und die umgebenden Gesteinsschichten einschließlich der hydraulisch verbundenen Gebiete umfasst. Dieses Datenmaterial muss mindestens die folgenden Daten zur spezifischen Charakteristik des Speicherkomplexes einschließen:
 
-1.2 Die folgenden Merkmale der Umgebung des Speicherkomplexes sind zu dokumentieren: a)den Speicherkomplex umgebende Gesteinsschichten, die durch die Speicherung von Kohlendioxid in dem Kohlendioxidspeicher beeinträchtigt werden könnten;b)Bevölkerungsverteilung, Topografie und Infrastrukturen in dem Gebiet über dem Kohlendioxidspeicher;c)Nähe zu wertvollen Umweltgütern und Rohstoffen, insbesondere zu Gebieten, die nach den §§ 22 und 57 Absatz 2 des Bundesnaturschutzgesetzes zu geschützten Teilen von Natur und Landschaft erklärt wurden, sowie zu Natura-2000-Gebieten, zu Trinkwasserschutzgebieten, zu für die Trink- und Thermalwassernutzung geeignetem Grundwasser und zu Kohlenwasserstoffen;d)Tätigkeiten im Umfeld des Speicherkomplexes und mögliche Wechselwirkungen der Kohlendioxidspeicherung mit diesen Tätigkeiten, beispielsweise Exploration, Produktion und Untergrundspeicherung von Kohlenwasserstoffen, potenzielle geothermische Nutzung von Gesteinsschichten und Nutzung von Grundwasservorkommen;e)Entfernung zu den potenziellen industriellen Kohlendioxidquellen, einschließlich Schätzungen der Gesamtmenge an Kohlendioxid, die potenziell unter wirtschaftlich tragbaren Bedingungen für die Speicherung verfügbar ist, sowie die Verfügbarkeit angemessener Transportnetze. den Speicherkomplex umgebende Gesteinsschichten, die durch die Speicherung von Kohlendioxid in dem Kohlendioxidspeicher beeinträchtigt werden könnten; Bevölkerungsverteilung, Topografie und Infrastrukturen in dem Gebiet über dem Kohlendioxidspeicher; Nähe zu wertvollen Umweltgütern und Rohstoffen, insbesondere zu Gebieten, die nach den §§ 22 und 57 Absatz 2 des Bundesnaturschutzgesetzes zu geschützten Teilen von Natur und Landschaft erklärt wurden, sowie zu Natura-2000-Gebieten, zu Trinkwasserschutzgebieten, zu für die Trink- und Thermalwassernutzung geeignetem Grundwasser und zu Kohlenwasserstoffen; Tätigkeiten im Umfeld des Speicherkomplexes und mögliche Wechselwirkungen der Kohlendioxidspeicherung mit diesen Tätigkeiten, beispielsweise Exploration, Produktion und Untergrundspeicherung von Kohlenwasserstoffen, potenzielle geothermische Nutzung von Gesteinsschichten und Nutzung von Grundwasservorkommen; Entfernung zu den potenziellen industriellen Kohlendioxidquellen, einschließlich Schätzungen der Gesamtmenge an Kohlendioxid, die potenziell unter wirtschaftlich tragbaren Bedingungen für die Speicherung verfügbar ist, sowie die Verfügbarkeit angemessener Transportnetze.
+a) Geologie und Geophysik;
 
-2. Erstellung eines 3-D-Erdmodells (Stufe 2) Mit den in Stufe 1 erhobenen Daten wird mit Hilfe von computergestützten Reservoirsimulatoren ein 3-D-Erdmodell des geplanten Speicherkomplexes oder eine Reihe solcher Modelle erstellt. Dieses Modell oder diese Modelle umfassen auch das Deckgestein und die hydraulisch verbundenen Gebiete mit den entsprechenden Fluiden. Die 3-D-Erdmodelle charakterisieren den Speicherkomplex in Bezug auf a)die strukturgeologischen Verhältnisse und die Rückhaltemechanismen;b)geomechanische, geochemische und strömungstechnische Eigenschaften des Reservoirs und der Gesteinsschichten, die über dem Kohlendioxidspeicher liegen und diesen umgeben (Deckgestein, abdichtende und durchlässige Gesteine, geologische Barriere);c)Bruchsysteme und das Vorhandensein anthropogener Pfade;d)die räumliche Ausdehnung des Speicherkomplexes;e)das Porenraumvolumen einschließlich Porositätsverteilung;f)die Zusammensetzung und Eigenschaften vorhandener Formationsfluide;g)jedes andere relevante Merkmal.Zur Bewertung der Unsicherheit, mit der jeder zur Modellierung herangezogene Parameter behaftet ist, werden für jeden Parameter eine Reihe von Szenarien aufgestellt und die geeigneten Vertrauensgrenzen ermittelt. Außerdem wird bewertet, inwiefern das Modell selbst mit Unsicherheit behaftet ist. die strukturgeologischen Verhältnisse und die Rückhaltemechanismen; geomechanische, geochemische und strömungstechnische Eigenschaften des Reservoirs und der Gesteinsschichten, die über dem Kohlendioxidspeicher liegen und diesen umgeben (Deckgestein, abdichtende und durchlässige Gesteine, geologische Barriere); Bruchsysteme und das Vorhandensein anthropogener Pfade; die räumliche Ausdehnung des Speicherkomplexes; das Porenraumvolumen einschließlich Porositätsverteilung; die Zusammensetzung und Eigenschaften vorhandener Formationsfluide; jedes andere relevante Merkmal.
+b) Hydrogeologie, insbesondere nutzbares Grundwasser;
 
-3. Charakterisierung des dynamischen Speicherverhaltens, Charakterisierung der Sensibilität, Risikobewertung (Stufe 3) Die Charakterisierungen und Bewertungen stützen sich auf eine dynamische Modellierung. Diese umfasst mehrere Zeitschrittsimulationen der Injektion von Kohlendioxid in den Kohlendioxidspeicher. Basis der dynamischen Modellierung sind die in Stufe 2 erstellten 3-D-Erdmodelle des Speicherkomplexes.
+c) Speichereigenschaften und vorgesehene Art und Weise der ingenieurtechnischen Speichererschließung, einschließlich volumetrischer Berechnungen des Porenvolumens für die Kohlendioxidinjektion und der endgültigen Speicherkapazität;
+
+d) Geochemie (Lösungsgeschwindigkeit, Mineralisierungsgeschwindigkeit);
+
+e) Geomechanik und weitere Gesteinseigenschaften (Durchlässigkeit, Riss- und Sperrdrücke);
+
+f) Seismik;
+
+g) Vorhandensein und Zustand natürlicher und anthropogener Wege, einschließlich Brunnen und Bohrlöcher, die als mögliche Leckagewege dienen könnten.
+
+1.2 Die folgenden Merkmale der Umgebung des Speicherkomplexes sind zu dokumentieren:
+
+a) den Speicherkomplex umgebende Gesteinsschichten, die durch die Speicherung von Kohlendioxid in dem Kohlendioxidspeicher beeinträchtigt werden könnten;
+
+b) Bevölkerungsverteilung, Topografie und Infrastrukturen in dem Gebiet über dem Kohlendioxidspeicher;
+
+c) Nähe zu wertvollen Umweltgütern und Rohstoffen, insbesondere zu Gebieten, die nach den §§ 22 und 57 Absatz 2 des Bundesnaturschutzgesetzes zu geschützten Teilen von Natur und Landschaft erklärt wurden, sowie zu Natura-2000-Gebieten, zu Trinkwasserschutzgebieten, zu für die Trink- und Thermalwassernutzung geeignetem Grundwasser und zu Kohlenwasserstoffen;
+
+d) Tätigkeiten im Umfeld des Speicherkomplexes und mögliche Wechselwirkungen der Kohlendioxidspeicherung mit diesen Tätigkeiten, beispielsweise Exploration, Produktion und Untergrundspeicherung von Kohlenwasserstoffen, potenzielle geothermische Nutzung von Gesteinsschichten und Nutzung von Grundwasservorkommen;
+
+e) Entfernung zu den potenziellen industriellen Kohlendioxidquellen, einschließlich Schätzungen der Gesamtmenge an Kohlendioxid, die potenziell unter wirtschaftlich tragbaren Bedingungen für die Speicherung verfügbar ist, sowie die Verfügbarkeit angemessener Transportnetze.
+
+2. Erstellung eines 3-D-Erdmodells (Stufe 2)
+
+Mit den in Stufe 1 erhobenen Daten wird mit Hilfe von computergestützten Reservoirsimulatoren ein 3-D-Erdmodell des geplanten Speicherkomplexes oder eine Reihe solcher Modelle erstellt. Dieses Modell oder diese Modelle umfassen auch das Deckgestein und die hydraulisch verbundenen Gebiete mit den entsprechenden Fluiden. Die 3-D-Erdmodelle charakterisieren den Speicherkomplex in Bezug auf
+
+a) die strukturgeologischen Verhältnisse und die Rückhaltemechanismen;
+
+b) geomechanische, geochemische und strömungstechnische Eigenschaften des Reservoirs und der Gesteinsschichten, die über dem Kohlendioxidspeicher liegen und diesen umgeben (Deckgestein, abdichtende und durchlässige Gesteine, geologische Barriere);
+
+c) Bruchsysteme und das Vorhandensein anthropogener Pfade;
+
+d) die räumliche Ausdehnung des Speicherkomplexes;
+
+e) das Porenraumvolumen einschließlich Porositätsverteilung;
+
+f) die Zusammensetzung und Eigenschaften vorhandener Formationsfluide;
+
+g) jedes andere relevante Merkmal.
+
+Zur Bewertung der Unsicherheit, mit der jeder zur Modellierung herangezogene Parameter behaftet ist, werden für jeden Parameter eine Reihe von Szenarien aufgestellt und die geeigneten Vertrauensgrenzen ermittelt. Außerdem wird bewertet, inwiefern das Modell selbst mit Unsicherheit behaftet ist.
+
+3. Charakterisierung des dynamischen Speicherverhaltens, Charakterisierung der Sensibilität, Risikobewertung (Stufe 3)
+
+Die Charakterisierungen und Bewertungen stützen sich auf eine dynamische Modellierung. Diese umfasst mehrere Zeitschrittsimulationen der Injektion von Kohlendioxid in den Kohlendioxidspeicher. Basis der dynamischen Modellierung sind die in Stufe 2 erstellten 3-D-Erdmodelle des Speicherkomplexes.
 
 3.1 Charakterisierung des dynamischen Speicherverhaltens (Stufe 3.1)
 
-3.1.1 Es sind mindestens folgende Faktoren zu beachten: a)mögliche Injektionsraten und Eigenschaften des Kohlendioxidstroms;b)die Wirksamkeit von gekoppelter Verfahrensmodellierung, also die Art und Weise, wie mehrere Einzelwirkungen in dem Simulator oder den Simulatoren miteinander gekoppelt sind;c)reaktive Prozesse, also die Art und Weise, wie im Modell Reaktionen des injizierten Kohlendioxids mit den an Ort und Stelle vorhandenen Mineralen berücksichtigt werden;d)der verwendete Reservoirsimulator (multiple Simulationen können erforderlich sein, um bestimmte Ergebnisse zu bestätigen);e)kurz- und langfristige Simulationen, um den Verbleib des Kohlendioxids und dessen Verhalten, einschließlich seiner Lösungsgeschwindigkeit in Wasser und der verdrängten Formationsfluide, über Jahrzehnte, Jahrhunderte und Jahrtausende zu ermitteln. mögliche Injektionsraten und Eigenschaften des Kohlendioxidstroms; die Wirksamkeit von gekoppelter Verfahrensmodellierung, also die Art und Weise, wie mehrere Einzelwirkungen in dem Simulator oder den Simulatoren miteinander gekoppelt sind; reaktive Prozesse, also die Art und Weise, wie im Modell Reaktionen des injizierten Kohlendioxids mit den an Ort und Stelle vorhandenen Mineralen berücksichtigt werden; der verwendete Reservoirsimulator (multiple Simulationen können erforderlich sein, um bestimmte Ergebnisse zu bestätigen); kurz- und langfristige Simulationen, um den Verbleib des Kohlendioxids und dessen Verhalten, einschließlich seiner Lösungsgeschwindigkeit in Wasser und der verdrängten Formationsfluide, über Jahrzehnte, Jahrhunderte und Jahrtausende zu ermitteln.
+3.1.1 Es sind mindestens folgende Faktoren zu beachten:
 
-3.1.2 Die dynamische Modellierung liefert Erkenntnisse über a)Druck und Temperatur in der Speicherformation als Funktion der Injektionsrate und der gespeicherten Menge an Kohlendioxid im Zeitablauf;b)die räumliche und vertikale Verbreitung des Kohlendioxids im Lauf der Zeit;c)das Verhalten des Kohlendioxids im Kohlendioxidspeicher einschließlich des durch Druck und Temperatur bedingten Phasenverhaltens;d)die Kohlendioxidrückhaltemechanismen und Kohlendioxidrückhalteraten einschließlich seitlicher und vertikaler Abdichtungen und Barrieren sowie möglicher Überlaufpunkte;e)sekundäre Kohlendioxideinschlusssysteme in dem Speicherkomplex und dessen Umgebung;f)Speicherkapazität und Druckgradienten in dem Kohlendioxidspeicher;g)das Risiko der Bildung von Rissen im Kohlendioxidspeicher und im Speicherkomplex, insbesondere in den abdichtenden Gesteinsschichten;h)das Risiko des Eintritts von Kohlendioxid in die abdichtenden Deckgesteine;i)das Risiko von Leckagen aus dem Kohlendioxidspeicher, beispielsweise durch unsachgemäß stillgelegte oder unsachgemäß abgedichtete Bohrlöcher;j)die möglichen Kohlendioxidmigrationsraten;k)Rissverschlusswahrscheinlichkeit und Rissverschlussgeschwindigkeit;l)mögliche Veränderungen der chemischen Zusammensetzung der im Kohlendioxidspeicher enthaltenen Formationswässer und chemische Reaktionen, beispielsweise Änderung des pH-Werts oder Mineralisierung, sowie Einbeziehung der Veränderungen und Reaktionen in die reaktive Modellierung zur Folgenabschätzung insbesondere in Bezug auf die Sicherheit von Bohrlochverschlüssen;m)Verdrängung der ursprünglich vorhandenen Formationsfluide;n)mögliche verstärkte seismische Aktivität und mögliche Hebungen der darüberliegenden geologischen Schichten und der Oberfläche. Druck und Temperatur in der Speicherformation als Funktion der Injektionsrate und der gespeicherten Menge an Kohlendioxid im Zeitablauf; die räumliche und vertikale Verbreitung des Kohlendioxids im Lauf der Zeit; das Verhalten des Kohlendioxids im Kohlendioxidspeicher einschließlich des durch Druck und Temperatur bedingten Phasenverhaltens; die Kohlendioxidrückhaltemechanismen und Kohlendioxidrückhalteraten einschließlich seitlicher und vertikaler Abdichtungen und Barrieren sowie möglicher Überlaufpunkte; sekundäre Kohlendioxideinschlusssysteme in dem Speicherkomplex und dessen Umgebung; Speicherkapazität und Druckgradienten in dem Kohlendioxidspeicher; das Risiko der Bildung von Rissen im Kohlendioxidspeicher und im Speicherkomplex, insbesondere in den abdichtenden Gesteinsschichten; das Risiko des Eintritts von Kohlendioxid in die abdichtenden Deckgesteine; das Risiko von Leckagen aus dem Kohlendioxidspeicher, beispielsweise durch unsachgemäß stillgelegte oder unsachgemäß abgedichtete Bohrlöcher; die möglichen Kohlendioxidmigrationsraten; Rissverschlusswahrscheinlichkeit und Rissverschlussgeschwindigkeit; mögliche Veränderungen der chemischen Zusammensetzung der im Kohlendioxidspeicher enthaltenen Formationswässer und chemische Reaktionen, beispielsweise Änderung des pH-Werts oder Mineralisierung, sowie Einbeziehung der Veränderungen und Reaktionen in die reaktive Modellierung zur Folgenabschätzung insbesondere in Bezug auf die Sicherheit von Bohrlochverschlüssen; Verdrängung der ursprünglich vorhandenen Formationsfluide; mögliche verstärkte seismische Aktivität und mögliche Hebungen der darüberliegenden geologischen Schichten und der Oberfläche.
+a) mögliche Injektionsraten und Eigenschaften des Kohlendioxidstroms;
 
-3.2 Charakterisierung der Sensibilität (Stufe 3.2) Durch multiple Simulationen wird ermittelt, wie sensibel die Bewertung auf unterschiedliche Annahmen bei bestimmten Parametern reagiert. Die Simulationen stützen sich auf verschiedene Parameterwerte in dem 3-D-Erdmodell oder in den 3-D-Erdmodellen und unterschiedliche Ratenfunktionen und Annahmen bei der dynamischen Modellierung. Eine signifikante Sensibilität wird bei der Risikobewertung berücksichtigt.
+b) die Wirksamkeit von gekoppelter Verfahrensmodellierung, also die Art und Weise, wie mehrere Einzelwirkungen in dem Simulator oder den Simulatoren miteinander gekoppelt sind;
 
-3.3 Risikobewertung (Stufe 3.3) Die Risikobewertung umfasst unter anderem Folgendes:
+c) reaktive Prozesse, also die Art und Weise, wie im Modell Reaktionen des injizierten Kohlendioxids mit den an Ort und Stelle vorhandenen Mineralen berücksichtigt werden;
 
-3.3.1 Charakterisierung der Gefahren Die Gefahren werden charakterisiert, indem das Potenzial des Speicherkomplexes für Leckagen durch die vorstehend beschriebene dynamische Modellierung und die Charakterisierung der Sicherheit bestimmt wird. Dabei werden unter anderem folgende Aspekte berücksichtigt: a)potenzielle Leckagewege;b)der potenzielle Umfang von möglichen Leckagen bei ermittelten Leckagewegen (Strömungsraten);c)kritische Parameter, die das Leckagepotenzial beeinflussen, beispielsweise maximaler Druck im Kohlendioxidspeicher, maximale Injektionsrate, Temperatur, Sensibilität für unterschiedliche Annahmen in dem 3-D-Erdmodell oder in den 3-D-Erdmodellen, Qualität der geologischen Barriere;d)Sekundärwirkungen der Kohlendioxidspeicherung einschließlich der Verdrängung von Formationswässern und der Bildung neuer Stoffe durch die Kohlendioxidspeicherung im Speicherkomplex;e)Risiken für das nutzbare Grundwasser, insbesondere für die Trinkwasservorkommen;f)jeder andere Faktor, von dem eine Gefahr für die Gesundheit des Menschen oder für die Umwelt ausgehen könnte, beispielsweise durch anthropogene Eingriffe und mögliche Rückwirkungen auf die Umgebung.Die Risikocharakterisierung schließt die gesamte Bandbreite potenzieller Betriebsbedingungen ein, so dass die Sicherheit des Speicherkomplexes getestet und beurteilt werden kann. potenzielle Leckagewege; der potenzielle Umfang von möglichen Leckagen bei ermittelten Leckagewegen (Strömungsraten); kritische Parameter, die das Leckagepotenzial beeinflussen, beispielsweise maximaler Druck im Kohlendioxidspeicher, maximale Injektionsrate, Temperatur, Sensibilität für unterschiedliche Annahmen in dem 3-D-Erdmodell oder in den 3-D-Erdmodellen, Qualität der geologischen Barriere; Sekundärwirkungen der Kohlendioxidspeicherung einschließlich der Verdrängung von Formationswässern und der Bildung neuer Stoffe durch die Kohlendioxidspeicherung im Speicherkomplex; Risiken für das nutzbare Grundwasser, insbesondere für die Trinkwasservorkommen; jeder andere Faktor, von dem eine Gefahr für die Gesundheit des Menschen oder für die Umwelt ausgehen könnte, beispielsweise durch anthropogene Eingriffe und mögliche Rückwirkungen auf die Umgebung.
+d) der verwendete Reservoirsimulator (multiple Simulationen können erforderlich sein, um bestimmte Ergebnisse zu bestätigen);
 
-3.3.2 Bewertung der Gefährdung Die Gefährdung wird bewertet ausgehend von den Umweltmerkmalen sowie der Verteilung und den Aktivitäten der über dem Speicherkomplex lebenden Bevölkerung sowie vom möglichen Verhalten und Verbleib von Kohlendioxid, das über die nach Nummer 3.3.1 ermittelten potenziellen Leckagewege austritt.
+e) kurz- und langfristige Simulationen, um den Verbleib des Kohlendioxids und dessen Verhalten, einschließlich seiner Lösungsgeschwindigkeit in Wasser und der verdrängten Formationsfluide, über Jahrzehnte, Jahrhunderte und Jahrtausende zu ermitteln.
 
-3.3.3 Folgenabschätzung Die Folgen werden abgeschätzt ausgehend von der Sensibilität bestimmter Arten, Gemeinschaften oder Lebensräume im Zusammenhang mit den nach Nummer 3.3.1 ermittelten möglichen Leckagen. Gegebenenfalls schließt dies die Folgen der Einwirkung höherer Kohlendioxidkonzentrationen auf die Biosphäre, einschließlich Böden, Meeressedimente und Meeresgewässer, mit ein, beispielsweise Sauerstoffmangel und verringerter pH-Wert des Wassers. Die Folgenabschätzung umfasst darüber hinaus eine Bewertung der Auswirkungen anderer Stoffe, die bei Leckagen aus dem Speicherkomplex austreten können (im Injektionsstrom enthaltene Verunreinigungen oder im Zuge der Kohlendioxidspeicherung entstandene neue Stoffe). Diese Auswirkungen werden im Hinblick auf verschiedene zeitliche und räumliche Größenordnungen und in Verbindung mit Leckagen von unterschiedlichem Umfang betrachtet.
+3.1.2 Die dynamische Modellierung liefert Erkenntnisse über
 
-3.3.4 Risikocharakterisierung Die Risikocharakterisierung besteht aus einer Bewertung der kurz- und langfristigen Sicherheit des Kohlendioxidspeichers, einschließlich einer Bewertung des Leckagerisikos unter den vorgeschlagenen Nutzungsbedingungen, und der schlimmsten möglichen Umwelt- und Gesundheitsfolgen. Die Risikocharakterisierung stützt sich auf eine Bewertung der Gefahren und der Gefährdung und auf eine Folgenabschätzung. Sie umfasst eine Bewertung der Unsicherheitsquellen, die während der einzelnen Stufen der Charakterisierung und Bewertung des Kohlendioxidspeichers ermittelt wurden, sowie, im Rahmen des Möglichen, eine Darstellung der Möglichkeiten zur Verringerung der Unsicherheit.
+a) Druck und Temperatur in der Speicherformation als Funktion der Injektionsrate und der gespeicherten Menge an Kohlendioxid im Zeitablauf;
+
+b) die räumliche und vertikale Verbreitung des Kohlendioxids im Lauf der Zeit;
+
+c) das Verhalten des Kohlendioxids im Kohlendioxidspeicher einschließlich des durch Druck und Temperatur bedingten Phasenverhaltens;
+
+d) die Kohlendioxidrückhaltemechanismen und Kohlendioxidrückhalteraten einschließlich seitlicher und vertikaler Abdichtungen und Barrieren sowie möglicher Überlaufpunkte;
+
+e) sekundäre Kohlendioxideinschlusssysteme in dem Speicherkomplex und dessen Umgebung;
+
+f) Speicherkapazität und Druckgradienten in dem Kohlendioxidspeicher;
+
+g) das Risiko der Bildung von Rissen im Kohlendioxidspeicher und im Speicherkomplex, insbesondere in den abdichtenden Gesteinsschichten;
+
+h) das Risiko des Eintritts von Kohlendioxid in die abdichtenden Deckgesteine;
+
+i) das Risiko von Leckagen aus dem Kohlendioxidspeicher, beispielsweise durch unsachgemäß stillgelegte oder unsachgemäß abgedichtete Bohrlöcher;
+
+j) die möglichen Kohlendioxidmigrationsraten;
+
+k) Rissverschlusswahrscheinlichkeit und Rissverschlussgeschwindigkeit;
+
+l) mögliche Veränderungen der chemischen Zusammensetzung der im Kohlendioxidspeicher enthaltenen Formationswässer und chemische Reaktionen, beispielsweise Änderung des pH-Werts oder Mineralisierung, sowie Einbeziehung der Veränderungen und Reaktionen in die reaktive Modellierung zur Folgenabschätzung insbesondere in Bezug auf die Sicherheit von Bohrlochverschlüssen;
+
+m) Verdrängung der ursprünglich vorhandenen Formationsfluide;
+
+n) mögliche verstärkte seismische Aktivität und mögliche Hebungen der darüberliegenden geologischen Schichten und der Oberfläche.
+
+3.2 Charakterisierung der Sensibilität (Stufe 3.2)
+
+Durch multiple Simulationen wird ermittelt, wie sensibel die Bewertung auf unterschiedliche Annahmen bei bestimmten Parametern reagiert. Die Simulationen stützen sich auf verschiedene Parameterwerte in dem 3-D-Erdmodell oder in den 3-D-Erdmodellen und unterschiedliche Ratenfunktionen und Annahmen bei der dynamischen Modellierung. Eine signifikante Sensibilität wird bei der Risikobewertung berücksichtigt.
+
+3.3 Risikobewertung (Stufe 3.3)
+
+Die Risikobewertung umfasst unter anderem Folgendes:
+
+3.3.1 Charakterisierung der Gefahren
+
+Die Gefahren werden charakterisiert, indem das Potenzial des Speicherkomplexes für Leckagen durch die vorstehend beschriebene dynamische Modellierung und die Charakterisierung der Sicherheit bestimmt wird. Dabei werden unter anderem folgende Aspekte berücksichtigt:
+
+a) potenzielle Leckagewege;
+
+b) der potenzielle Umfang von möglichen Leckagen bei ermittelten Leckagewegen (Strömungsraten);
+
+c) kritische Parameter, die das Leckagepotenzial beeinflussen, beispielsweise maximaler Druck im Kohlendioxidspeicher, maximale Injektionsrate, Temperatur, Sensibilität für unterschiedliche Annahmen in dem 3-D-Erdmodell oder in den 3-D-Erdmodellen, Qualität der geologischen Barriere;
+
+d) Sekundärwirkungen der Kohlendioxidspeicherung einschließlich der Verdrängung von Formationswässern und der Bildung neuer Stoffe durch die Kohlendioxidspeicherung im Speicherkomplex;
+
+e) Risiken für das nutzbare Grundwasser, insbesondere für die Trinkwasservorkommen;
+
+f) jeder andere Faktor, von dem eine Gefahr für die Gesundheit des Menschen oder für die Umwelt ausgehen könnte, beispielsweise durch anthropogene Eingriffe und mögliche Rückwirkungen auf die Umgebung.
+
+Die Risikocharakterisierung schließt die gesamte Bandbreite potenzieller Betriebsbedingungen ein, so dass die Sicherheit des Speicherkomplexes getestet und beurteilt werden kann.
+
+3.3.2 Bewertung der Gefährdung
+
+Die Gefährdung wird bewertet ausgehend von den Umweltmerkmalen sowie der Verteilung und den Aktivitäten der über dem Speicherkomplex lebenden Bevölkerung sowie vom möglichen Verhalten und Verbleib von Kohlendioxid, das über die nach Nummer 3.3.1 ermittelten potenziellen Leckagewege austritt.
+
+3.3.3 Folgenabschätzung
+
+Die Folgen werden abgeschätzt ausgehend von der Sensibilität bestimmter Arten, Gemeinschaften oder Lebensräume im Zusammenhang mit den nach Nummer 3.3.1 ermittelten möglichen Leckagen. Gegebenenfalls schließt dies die Folgen der Einwirkung höherer Kohlendioxidkonzentrationen auf die Biosphäre, einschließlich Böden, Meeressedimente und Meeresgewässer, mit ein, beispielsweise Sauerstoffmangel und verringerter pH-Wert des Wassers. Die Folgenabschätzung umfasst darüber hinaus eine Bewertung der Auswirkungen anderer Stoffe, die bei Leckagen aus dem Speicherkomplex austreten können (im Injektionsstrom enthaltene Verunreinigungen oder im Zuge der Kohlendioxidspeicherung entstandene neue Stoffe). Diese Auswirkungen werden im Hinblick auf verschiedene zeitliche und räumliche Größenordnungen und in Verbindung mit Leckagen von unterschiedlichem Umfang betrachtet.
+
+3.3.4 Risikocharakterisierung
+
+Die Risikocharakterisierung besteht aus einer Bewertung der kurz- und langfristigen Sicherheit des Kohlendioxidspeichers, einschließlich einer Bewertung des Leckagerisikos unter den vorgeschlagenen Nutzungsbedingungen, und der schlimmsten möglichen Umwelt- und Gesundheitsfolgen. Die Risikocharakterisierung stützt sich auf eine Bewertung der Gefahren und der Gefährdung und auf eine Folgenabschätzung. Sie umfasst eine Bewertung der Unsicherheitsquellen, die während der einzelnen Stufen der Charakterisierung und Bewertung des Kohlendioxidspeichers ermittelt wurden, sowie, im Rahmen des Möglichen, eine Darstellung der Möglichkeiten zur Verringerung der Unsicherheit.
+
+Teil 2
 
 Bei der Erarbeitung der erforderlichen naturschutzfachlichen Grundlagen für die Bewertung nach § 5 geht das Bundesamt für Naturschutz insbesondere auf folgende Punkte ein:
 
-1. naturschutzfachliche Aspekte hinsichtlich a)einer räumlichen Analyse einschließlich Eignungsräume, Sensitivitätsräume, Tabuzonen und Puffer,b)möglicher Auswirkungen von seismischen Untersuchungen bei Erkundung, Errichtung, Betrieb und Überwachung,c)möglicher Schallminderungsmaßnahmen bei seismischen Untersuchungen bei Erkundung, Errichtung, Betrieb und Überwachung,d)möglicher Auswirkungen von Rammarbeiten bei der Errichtung von Infrastruktur, insbesondere von Plattformen, zur Injektion von Kohlendioxid und Überwachung,e)möglicher Schallminderungsmaßnahmen für Rammarbeiten bei der Errichtung von Infrastruktur, insbesondere von Plattformen, zur Injektion von Kohlendioxid undf)möglicher Auswirkungen und Minderungs- oder Vermeidungsmaßnahmen von (Unterwasser‑)Lärm und Vibrationen während des Betriebs, insbesondere Betriebsgeräuschen bei der Injektion von Kohlendioxid, einschließlich Transport; einer räumlichen Analyse einschließlich Eignungsräume, Sensitivitätsräume, Tabuzonen und Puffer, möglicher Auswirkungen von seismischen Untersuchungen bei Erkundung, Errichtung, Betrieb und Überwachung, möglicher Schallminderungsmaßnahmen bei seismischen Untersuchungen bei Erkundung, Errichtung, Betrieb und Überwachung, möglicher Auswirkungen von Rammarbeiten bei der Errichtung von Infrastruktur, insbesondere von Plattformen, zur Injektion von Kohlendioxid und Überwachung, möglicher Schallminderungsmaßnahmen für Rammarbeiten bei der Errichtung von Infrastruktur, insbesondere von Plattformen, zur Injektion von Kohlendioxid und möglicher Auswirkungen und Minderungs- oder Vermeidungsmaßnahmen von (Unterwasser‑)Lärm und Vibrationen während des Betriebs, insbesondere Betriebsgeräuschen bei der Injektion von Kohlendioxid, einschließlich Transport;
+1. naturschutzfachliche Aspekte hinsichtlich
+
+a) einer räumlichen Analyse einschließlich Eignungsräume, Sensitivitätsräume, Tabuzonen und Puffer,
+
+b) möglicher Auswirkungen von seismischen Untersuchungen bei Erkundung, Errichtung, Betrieb und Überwachung,
+
+c) möglicher Schallminderungsmaßnahmen bei seismischen Untersuchungen bei Erkundung, Errichtung, Betrieb und Überwachung,
+
+d) möglicher Auswirkungen von Rammarbeiten bei der Errichtung von Infrastruktur, insbesondere von Plattformen, zur Injektion von Kohlendioxid und Überwachung,
+
+e) möglicher Schallminderungsmaßnahmen für Rammarbeiten bei der Errichtung von Infrastruktur, insbesondere von Plattformen, zur Injektion von Kohlendioxid und
+
+f) möglicher Auswirkungen und Minderungs- oder Vermeidungsmaßnahmen von (Unterwasser‑)Lärm und Vibrationen während des Betriebs, insbesondere Betriebsgeräuschen bei der Injektion von Kohlendioxid, einschließlich Transport;
 
 2. mögliche visuelle Scheuchwirkungen auf Seevögel durch Erkundung, Errichtung, Betrieb einschließlich Transport;
 
@@ -960,19 +1240,59 @@ Bei der Erarbeitung der erforderlichen naturschutzfachlichen Grundlagen für die
 
 4. mögliche Auswirkungen auf Biotope, insbesondere gesetzlich geschützte Biotope oder FFH-Lebensraumtypen, durch Flächeninanspruchnahme, Eintrag von Wärme und elektromagnetischen Feldern;
 
-5. mögliche Vermeidungs- und Minderungsmaßnahmen zum Schutz von Arten und Biotopen, insbesondere gesetzlich geschützten Biotopen oder FFH-Lebensräumen, durch a)bodenschonende Verfahren bei der Verlegung von Pipelines und Versorgungsleitungen für Strom und Daten,b)Minderung von Wärmeeintrag, insbesondere zur Einhaltung des 2K-Werts,c)Minderung von elektromagnetischen Feldern, insbesondere bei Versorgungsleitungen (Strom- und Datenkabel) zu Plattformen,d)Nulleinleitung bei Bohrungen, insbesondere im Hinblick auf Bohrkleinmanagement, PLONOR-Listen, ölbasierte Spülungen in geschlossenen Kreisläufen und Entsorgung des Bohrkleins an Land,e)Einsatz von Bohrloch-Kontrollverrichtungen („Blow-Out-Preventer“) zur Vermeidung von unkontrollierten Austritten an der Bohrung oder Injektionsstelle. bodenschonende Verfahren bei der Verlegung von Pipelines und Versorgungsleitungen für Strom und Daten, Minderung von Wärmeeintrag, insbesondere zur Einhaltung des 2K-Werts, Minderung von elektromagnetischen Feldern, insbesondere bei Versorgungsleitungen (Strom- und Datenkabel) zu Plattformen, Nulleinleitung bei Bohrungen, insbesondere im Hinblick auf Bohrkleinmanagement, PLONOR-Listen, ölbasierte Spülungen in geschlossenen Kreisläufen und Entsorgung des Bohrkleins an Land, Einsatz von Bohrloch-Kontrollverrichtungen („Blow-Out-Preventer“) zur Vermeidung von unkontrollierten Austritten an der Bohrung oder Injektionsstelle.
+5. mögliche Vermeidungs- und Minderungsmaßnahmen zum Schutz von Arten und Biotopen, insbesondere gesetzlich geschützten Biotopen oder FFH-Lebensräumen, durch
 
-### Anlage 2 — (zu § 17 Absatz 2 Satz 2 und § 20 Absatz 1 Satz 1 und Absatz 2 Satz 1)
+a) bodenschonende Verfahren bei der Verlegung von Pipelines und Versorgungsleitungen für Strom und Daten,
 
-1. Aufstellung und Aktualisierung des Überwachungskonzepts Das in § 20 Absatz 1 genannte Überwachungskonzept wird unter Zugrundelegung der nach Anlage 1 Stufe 3 durchgeführten Risikobewertung aufgestellt und aktualisiert, um der Eigenüberwachung nach § 22 nachzukommen. Das Konzept umfasst Folgendes:
+b) Minderung von Wärmeeintrag, insbesondere zur Einhaltung des 2K-Werts,
+
+c) Minderung von elektromagnetischen Feldern, insbesondere bei Versorgungsleitungen (Strom- und Datenkabel) zu Plattformen,
+
+d) Nulleinleitung bei Bohrungen, insbesondere im Hinblick auf Bohrkleinmanagement, PLONOR-Listen, ölbasierte Spülungen in geschlossenen Kreisläufen und Entsorgung des Bohrkleins an Land,
+
+e) Einsatz von Bohrloch-Kontrollverrichtungen („Blow-Out-Preventer“) zur Vermeidung von unkontrollierten Austritten an der Bohrung oder Injektionsstelle.
+
+### Anlage 2 — (zu § 17 Absatz 2 Satz 2 und § 20 Absatz 1 Satz 1 und Absatz 2 Satz 1) Kriterien für die Aufstellung und Aktualisierung des Überwachungskonzepts und für die Nachsorge
+
+(Fundstelle: BGBl. I 2012, 1749 - 1750)
+
+1. Aufstellung und Aktualisierung des Überwachungskonzepts
+
+Das in § 20 Absatz 1 genannte Überwachungskonzept wird unter Zugrundelegung der nach Anlage 1 Stufe 3 durchgeführten Risikobewertung aufgestellt und aktualisiert, um der Eigenüberwachung nach § 22 nachzukommen. Das Konzept umfasst Folgendes:
 
 1.1 Aufstellung des Überwachungskonzepts
 
-1.1.1 Das Überwachungskonzept regelt die Überwachung in den wesentlichen Projektphasen einschließlich Projektbeginn, Betrieb und Nachsorge. Für jede Phase ist Folgendes in das Konzept aufzunehmen und zu spezifizieren: a)überwachte Parameter;b)eingesetzte Überwachungstechnologie und Begründung dieser Auswahl;c)Überwachungsstandorte und Begründung dieser Auswahl;d)Durchführungshäufigkeit und Begründung dieser Festlegung. überwachte Parameter; eingesetzte Überwachungstechnologie und Begründung dieser Auswahl; Überwachungsstandorte und Begründung dieser Auswahl; Durchführungshäufigkeit und Begründung dieser Festlegung.
+1.1.1 Das Überwachungskonzept regelt die Überwachung in den wesentlichen Projektphasen einschließlich Projektbeginn, Betrieb und Nachsorge. Für jede Phase ist Folgendes in das Konzept aufzunehmen und zu spezifizieren:
 
-1.1.2 Es wird festgestellt, welche Parameter zu überwachen sind, damit die Überwachung ihren Zweck erfüllt. Das Überwachungskonzept sieht in jedem Fall vor, folgende Aspekte ständig oder in regelmäßigen Abständen zu überwachen: a)diffuse Emissionen von Kohlendioxid bei der Injektion;b)den volumetrischen Kohlendioxidfluss an den Bohrlochköpfen;c)Druck und Temperatur des Kohlendioxids an den Bohrlochköpfen zur Bestimmung des Massenflusses;d)chemische Analyse des Kohlendioxidstroms;e)Temperatur und Druck im Kohlendioxidspeicher zur Bestimmung des Verhaltens und des chemisch-physikalischen Zustands des Kohlendioxids;f)chemische und physikalische Eigenschaften des Grundwassers. diffuse Emissionen von Kohlendioxid bei der Injektion; den volumetrischen Kohlendioxidfluss an den Bohrlochköpfen; Druck und Temperatur des Kohlendioxids an den Bohrlochköpfen zur Bestimmung des Massenflusses; chemische Analyse des Kohlendioxidstroms; Temperatur und Druck im Kohlendioxidspeicher zur Bestimmung des Verhaltens und des chemisch-physikalischen Zustands des Kohlendioxids; chemische und physikalische Eigenschaften des Grundwassers.
+a) überwachte Parameter;
 
-1.1.3 Die Wahl der Überwachungsmethode beruht auf den besten zum Planungszeitpunkt verfügbaren Verfahren. Von den folgenden Technologien ist gegebenenfalls Gebrauch zu machen: a)Technologien, die das Vorhandensein, den genauen Ort und die Migrationswege von Kohlendioxid im Untergrund und an der Oberfläche erfassen;b)Technologien, die Daten über das Druck- und Volumenverhalten sowie über die räumliche und vertikale Sättigungsverteilung des Kohlendioxids im Speicherkomplex liefern und mit denen sich die numerischen 3-D-Simulationen an den nach Anlage 1 erstellten 3-D-Erdmodellen des Speicherkomplexes verfeinern lassen;c)Technologien, die sich weiträumig einsetzen lassen, damit bei erheblichen Unregelmäßigkeiten oder bei Migration von Kohlendioxid aus dem Kohlendioxidspeicher überall innerhalb der räumlichen Grenzen des gesamten Speicherkomplexes und außerhalb davon Daten über zuvor nicht erkannte potenzielle Leckagewege erfasst werden. Technologien, die das Vorhandensein, den genauen Ort und die Migrationswege von Kohlendioxid im Untergrund und an der Oberfläche erfassen; Technologien, die Daten über das Druck- und Volumenverhalten sowie über die räumliche und vertikale Sättigungsverteilung des Kohlendioxids im Speicherkomplex liefern und mit denen sich die numerischen 3-D-Simulationen an den nach Anlage 1 erstellten 3-D-Erdmodellen des Speicherkomplexes verfeinern lassen; Technologien, die sich weiträumig einsetzen lassen, damit bei erheblichen Unregelmäßigkeiten oder bei Migration von Kohlendioxid aus dem Kohlendioxidspeicher überall innerhalb der räumlichen Grenzen des gesamten Speicherkomplexes und außerhalb davon Daten über zuvor nicht erkannte potenzielle Leckagewege erfasst werden.
+b) eingesetzte Überwachungstechnologie und Begründung dieser Auswahl;
+
+c) Überwachungsstandorte und Begründung dieser Auswahl;
+
+d) Durchführungshäufigkeit und Begründung dieser Festlegung.
+
+1.1.2 Es wird festgestellt, welche Parameter zu überwachen sind, damit die Überwachung ihren Zweck erfüllt. Das Überwachungskonzept sieht in jedem Fall vor, folgende Aspekte ständig oder in regelmäßigen Abständen zu überwachen:
+
+a) diffuse Emissionen von Kohlendioxid bei der Injektion;
+
+b) den volumetrischen Kohlendioxidfluss an den Bohrlochköpfen;
+
+c) Druck und Temperatur des Kohlendioxids an den Bohrlochköpfen zur Bestimmung des Massenflusses;
+
+d) chemische Analyse des Kohlendioxidstroms;
+
+e) Temperatur und Druck im Kohlendioxidspeicher zur Bestimmung des Verhaltens und des chemisch-physikalischen Zustands des Kohlendioxids;
+
+f) chemische und physikalische Eigenschaften des Grundwassers.
+
+1.1.3 Die Wahl der Überwachungsmethode beruht auf den besten zum Planungszeitpunkt verfügbaren Verfahren. Von den folgenden Technologien ist gegebenenfalls Gebrauch zu machen:
+
+a) Technologien, die das Vorhandensein, den genauen Ort und die Migrationswege von Kohlendioxid im Untergrund und an der Oberfläche erfassen;
+
+b) Technologien, die Daten über das Druck- und Volumenverhalten sowie über die räumliche und vertikale Sättigungsverteilung des Kohlendioxids im Speicherkomplex liefern und mit denen sich die numerischen 3-D-Simulationen an den nach Anlage 1 erstellten 3-D-Erdmodellen des Speicherkomplexes verfeinern lassen;
+
+c) Technologien, die sich weiträumig einsetzen lassen, damit bei erheblichen Unregelmäßigkeiten oder bei Migration von Kohlendioxid aus dem Kohlendioxidspeicher überall innerhalb der räumlichen Grenzen des gesamten Speicherkomplexes und außerhalb davon Daten über zuvor nicht erkannte potenzielle Leckagewege erfasst werden.
 
 1.2 Aktualisierung des Überwachungskonzepts
 
@@ -984,4 +1304,6 @@ Bei der Erarbeitung der erforderlichen naturschutzfachlichen Grundlagen für die
 
 1.2.4 Werden als Ergebnis des Vergleichs historischer Daten mit den Ergebnissen des angepassten 3-D-Erdmodells bislang nicht berücksichtigte Kohlendioxidquellen sowie Strömungswege und Migrationsraten des Kohlendioxids oder signifikante Abweichungen von früheren Bewertungen ermittelt, so wird das Überwachungskonzept entsprechend aktualisiert.
 
-2. Nachsorgeüberwachung Die Nachsorgeüberwachung stützt sich auf die Daten, die im Laufe der Durchführung des Überwachungskonzepts gemäß § 20 Absatz 1 erhoben worden und in die entsprechenden Modellierungen eingegangen sind. Sie dient insbesondere dazu, die Daten bereitzustellen, die für die Übertragung der Verantwortung nach § 31 erforderlich sind.
+2. Nachsorgeüberwachung
+
+Die Nachsorgeüberwachung stützt sich auf die Daten, die im Laufe der Durchführung des Überwachungskonzepts gemäß § 20 Absatz 1 erhoben worden und in die entsprechenden Modellierungen eingegangen sind. Sie dient insbesondere dazu, die Daten bereitzustellen, die für die Übertragung der Verantwortung nach § 31 erforderlich sind.

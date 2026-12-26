@@ -23,6 +23,10 @@ Die Ausbildung dauert drei Jahre.
 
 (2) Die Berufsausbildung zum Pflanzentechnologen und zur Pflanzentechnologin gliedert sich wie folgt:
 
+Abschnitt A
+
+Berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten:
+
 1. Kulturpflanzen zu Versuchs- und Vermehrungszwecken anbauen, pflegen und ernten,
 
 2. Versuche und Untersuchungsreihen planen, durchführen und dokumentieren,
@@ -38,6 +42,38 @@ Die Ausbildung dauert drei Jahre.
 7. Qualitätssicherungssysteme anwenden,
 
 8. Informations- und Kommunikationstechniken anwenden;
+
+die vorstehenden Fertigkeiten, Kenntnisse und Fähigkeiten sind prozessbezogen in mindestens zwei der folgenden Einsatzgebiete zu vermitteln:
+
+1. Feldversuchswesen,
+
+2. Gewächshaus,
+
+3. Kulturlabor,
+
+4. Pflanzenschutzversuchswesen,
+
+5. Saatgutwesen,
+
+6. Untersuchungslabor,
+
+7. Zuchtgarten;
+
+die vorstehenden Einsatzgebiete werden vom Ausbildungsbetrieb festgelegt; eine ausschließliche Kombination der beiden Einsatzgebiete Saatgutwesen und Untersuchungslabor ist nicht möglich; andere Einsatzgebiete sind zulässig, wenn in ihnen die Fertigkeiten, Kenntnisse und Fähigkeiten nach diesem Abschnitt vermittelt werden;
+
+Abschnitt B
+
+Integrative Fertigkeiten, Kenntnisse und Fähigkeiten:
+
+1. Aufbau und Organisation des Ausbildungsbetriebes,
+
+2. Berufsbildung, Arbeits- und Tarifrecht,
+
+3. Sicherheit und Gesundheitsschutz bei der Arbeit,
+
+4. Umweltschutz,
+
+5. Naturschutz, ökologische Zusammenhänge, Nachhaltigkeit.
 
 ### § 4 — Durchführung der Berufsausbildung
 
@@ -59,9 +95,23 @@ Die Ausbildung dauert drei Jahre.
 
 2. Pflanzenbau
 
+statt.
+
 (4) Für den Prüfungsbereich Pflanzenvermehrung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Substrate auswählen,b)Qualität von Pflanzenmaterial zur Vermehrung beurteilen,c)Pflanzenmaterial in Kultur nehmen,d)Pflegemaßnahmen durchführen,e)Daten erfassen und dokumentieren Substrate auswählen, Qualität von Pflanzenmaterial zur Vermehrung beurteilen, Pflanzenmaterial in Kultur nehmen, Pflegemaßnahmen durchführen, Daten erfassen und dokumentieren und dabei Kontaminationen vermeiden, Arbeitsschritte festlegen, Geräte, Maschinen und Arbeitsstoffe auswählen und einsetzen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen und seine Vorgehensweise begründen kann;
+1. Der Prüfling soll nachweisen, dass er
+
+a) Substrate auswählen,
+
+b) Qualität von Pflanzenmaterial zur Vermehrung beurteilen,
+
+c) Pflanzenmaterial in Kultur nehmen,
+
+d) Pflegemaßnahmen durchführen,
+
+e) Daten erfassen und dokumentieren
+
+und dabei Kontaminationen vermeiden, Arbeitsschritte festlegen, Geräte, Maschinen und Arbeitsstoffe auswählen und einsetzen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsprobe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung sind höchstens zwei der nach § 3 Absatz 2 Abschnitt A festgelegten Einsatzgebiete zu Grunde zu legen;
 
@@ -69,7 +119,13 @@ Die Ausbildung dauert drei Jahre.
 
 (5) Für den Prüfungsbereich Pflanzenbau bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Verfahren zum Anbau, zur Pflege und zur Ernte von Kulturpflanzen darstellen,b)Maßnahmen zum Anbau, zur Pflege und zur Ernte von Kulturpflanzen planen Verfahren zum Anbau, zur Pflege und zur Ernte von Kulturpflanzen darstellen, Maßnahmen zum Anbau, zur Pflege und zur Ernte von Kulturpflanzen planen und dabei Arbeitsschritte festlegen, fachspezifische Berechnungen durchführen, den Einsatz von Geräten, Maschinen und Arbeitsstoffen planen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz und zur Nachhaltigkeit berücksichtigen und die wesentlichen fachlichen Zusammenhänge aufzeigen kann;
+1. Der Prüfling soll nachweisen, dass er
+
+a) Verfahren zum Anbau, zur Pflege und zur Ernte von Kulturpflanzen darstellen,
+
+b) Maßnahmen zum Anbau, zur Pflege und zur Ernte von Kulturpflanzen planen
+
+und dabei Arbeitsschritte festlegen, fachspezifische Berechnungen durchführen, den Einsatz von Geräten, Maschinen und Arbeitsstoffen planen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz und zur Nachhaltigkeit berücksichtigen und die wesentlichen fachlichen Zusammenhänge aufzeigen kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -93,7 +149,21 @@ Die Ausbildung dauert drei Jahre.
 
 (4) Für den Prüfungsbereich Versuchsdurchführung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Versuchspläne umsetzen,b)Pflanzenmaterial in Versuchen und Untersuchungsreihen einsetzen,c)Probennahmen durchführen,d)Maßnahmen zur Verhütung von Pflanzenschäden ergreifen,e)Daten erheben und dokumentieren,f)Ergebnisse darstellenund dabei Vorgaben, insbesondere zur Sicherung der statistischen Auswertbarkeit, beachten, fachspezifische Berechnungen durchführen, Arbeitsabläufe festlegen, Geräte, Maschinen und Arbeitsstoffe auswählen und einsetzen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen und seine Vorgehensweise begründen kann; Versuchspläne umsetzen, Pflanzenmaterial in Versuchen und Untersuchungsreihen einsetzen, Probennahmen durchführen, Maßnahmen zur Verhütung von Pflanzenschäden ergreifen, Daten erheben und dokumentieren, Ergebnisse darstellen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Versuchspläne umsetzen,
+
+b) Pflanzenmaterial in Versuchen und Untersuchungsreihen einsetzen,
+
+c) Probennahmen durchführen,
+
+d) Maßnahmen zur Verhütung von Pflanzenschäden ergreifen,
+
+e) Daten erheben und dokumentieren,
+
+f) Ergebnisse darstellen
+
+und dabei Vorgaben, insbesondere zur Sicherung der statistischen Auswertbarkeit, beachten, fachspezifische Berechnungen durchführen, Arbeitsabläufe festlegen, Geräte, Maschinen und Arbeitsstoffe auswählen und einsetzen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung sind höchstens zwei der nach § 3 Absatz 2 Abschnitt A festgelegten Einsatzgebiete zu Grunde zu legen;
 
@@ -101,7 +171,17 @@ Die Ausbildung dauert drei Jahre.
 
 (5) Für den Prüfungsbereich Kultursteuerung bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Pflanzenmaterial hinsichtlich des Entwicklungsstandes beurteilen,b)Wachstumsfaktoren von Pflanzen entsprechend vorgegebener Kulturziele beeinflussen,c)Pflanzenentwicklung und Pflanzenwachstum steuern,d)Schaderreger erkennen und Maßnahmen ergreifenund dabei Kontaminationen vermeiden, Arbeitsabläufe festlegen, Geräte, Maschinen und Arbeitsstoffe auswählen und einsetzen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen und seine Vorgehensweise begründen kann; Pflanzenmaterial hinsichtlich des Entwicklungsstandes beurteilen, Wachstumsfaktoren von Pflanzen entsprechend vorgegebener Kulturziele beeinflussen, Pflanzenentwicklung und Pflanzenwachstum steuern, Schaderreger erkennen und Maßnahmen ergreifen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Pflanzenmaterial hinsichtlich des Entwicklungsstandes beurteilen,
+
+b) Wachstumsfaktoren von Pflanzen entsprechend vorgegebener Kulturziele beeinflussen,
+
+c) Pflanzenentwicklung und Pflanzenwachstum steuern,
+
+d) Schaderreger erkennen und Maßnahmen ergreifen
+
+und dabei Kontaminationen vermeiden, Arbeitsabläufe festlegen, Geräte, Maschinen und Arbeitsstoffe auswählen und einsetzen, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, zur Qualitätssicherung und Wirtschaftlichkeit sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll eine Arbeitsaufgabe durchführen und hierüber ein auftragsbezogenes Fachgespräch führen; bei der Aufgabenstellung sind höchstens zwei der nach § 3 Absatz 2 Abschnitt A festgelegten Einsatzgebiete zu Grunde zu legen;
 
@@ -109,7 +189,13 @@ Die Ausbildung dauert drei Jahre.
 
 (6) Für den Prüfungsbereich Züchtungsverfahren bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Züchtungsmethoden unter Berücksichtigung ihrer biologischen Grundlagen darstellen,b)Vermehrungs- und Regenerationsverfahren auswählenund dabei verfahrensspezifische fachliche Hintergründe und Zusammenhänge aufzeigen, fachspezifische Berechnungen durchführen, berufsspezifische Vorschriften, insbesondere zum Sorten- und Saatgutrecht, berücksichtigen, Arbeitsabläufe festlegen, Maßnahmen zur Qualitätssicherung sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen, die Bedeutung von genetischen Ressourcen darstellen und seine Vorgehensweise begründen kann; Züchtungsmethoden unter Berücksichtigung ihrer biologischen Grundlagen darstellen, Vermehrungs- und Regenerationsverfahren auswählen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Züchtungsmethoden unter Berücksichtigung ihrer biologischen Grundlagen darstellen,
+
+b) Vermehrungs- und Regenerationsverfahren auswählen
+
+und dabei verfahrensspezifische fachliche Hintergründe und Zusammenhänge aufzeigen, fachspezifische Berechnungen durchführen, berufsspezifische Vorschriften, insbesondere zum Sorten- und Saatgutrecht, berücksichtigen, Arbeitsabläufe festlegen, Maßnahmen zur Qualitätssicherung sowie zum Umweltschutz und zur Nachhaltigkeit ergreifen, die Bedeutung von genetischen Ressourcen darstellen und seine Vorgehensweise begründen kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -125,13 +211,25 @@ Die Ausbildung dauert drei Jahre.
 
 (8) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Prüfungsbereich Versuchsdurchführung30 Prozent,
+1.
 
-2. Prüfungsbereich Kultursteuerung30 Prozent,
+| Prüfungsbereich Versuchsdurchführung | 30 Prozent, |
+| --- | --- |
 
-3. Prüfungsbereich Züchtungsverfahren30 Prozent,
+2.
 
-4. Prüfungsbereich Wirtschafts- und Sozialkunde10 Prozent.
+| Prüfungsbereich Kultursteuerung | 30 Prozent, |
+| --- | --- |
+
+3.
+
+| Prüfungsbereich Züchtungsverfahren | 30 Prozent, |
+| --- | --- |
+
+4.
+
+| Prüfungsbereich Wirtschafts- und Sozialkunde | 10 Prozent. |
+| --- | --- |
 
 (9) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
@@ -140,6 +238,8 @@ Die Ausbildung dauert drei Jahre.
 2. in mindestens drei Prüfungsbereichen mit mindestens „ausreichend“,
 
 3. in keinem Prüfungsbereich mit „ungenügend“
+
+bewertet worden sind.
 
 (10) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2:1 zu gewichten.
 
@@ -151,18 +251,41 @@ Berufsausbildungsverhältnisse, die bei Inkrafttreten dieser Verordnung bestehen
 
 Diese Verordnung tritt am 1. August 2013 in Kraft.
 
-### Anlage — (zu § 3 Absatz 1)
+### Anlage — (zu § 3 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Pflanzentechnologen und zur Pflanzentechnologin
 
-a) Kultursubstrate hinsichtlich der Eignung für die Durchführung von Versuchen und Vermehrung beurteilen, auswählen und vorbereiten
+(Fundstelle: BGBl. I 2013, 485 – 487)
 
-b) Versuchs- und Vermehrungsmaterial vorbereiten und einsetzen
+Abschnitt A: Berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
 
-c) Pflanzenmaterial ausbringen, pflegen und ernten
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Kulturpflanzen zu Versuchs- und Vermehrungszwecken anbauen, pflegen und ernten (§ 3 Absatz 2 Abschnitt A Nummer 1) | a) Kultursubstrate hinsichtlich der Eignung für die Durchführung von Versuchen und Vermehrung beurteilen, auswählen und vorbereiten b) Versuchs- und Vermehrungsmaterial vorbereiten und einsetzen c) Pflanzenmaterial ausbringen, pflegen und ernten | 30 |  |
+|  |  | d) Wachstumsfaktoren von Pflanzen nach Versuchs- und Vermehrungszielen beeinflussen e) Maßnahmen des integrierten Pflanzenschutzes anwenden |  | 10 |
+| 2 | Versuche und Untersuchungsreihen planen, durchführen und dokumentieren (§ 3 Absatz 2 Abschnitt A Nummer 2) | a) Merkmalsausprägungen von Pflanzenmaterial erheben und bonitieren b) Berechnungen zur Vorbereitung und Umsetzung von Versuchen und Untersuchungsreihen durchführen c) Versuchs- und Untersuchungsdaten erfassen und dokumentieren | 10 |  |
+|  |  | d) Vorgaben und Pläne bei Versuchen und Untersuchungsreihen umsetzen, insbesondere in Bezug auf statistische Auswertungen e) Versuche und Untersuchungsreihen planen und durchführen f) Versuche und Untersuchungsreihen dokumentieren und Daten aufbereiten g) Pflanzenmaterial nach Vorgabe selektieren |  | 15 |
+| 3 | Züchtungs- und Vermehrungsverfahren anwenden (§ 3 Absatz 2 Abschnitt A Nummer 3) | a) verfahrensspezifische Methoden zur Vermeidung von Kontaminationen anwenden b) sortenfähiges Material prüfen | 10 |  |
+|  | c) Verfahren zur Sortenentwicklung anwenden, dabei geeignete Züchtungs- und Vermehrungsverfahren durchführen d) Vorgaben des Sortenrechtes umsetzen e) Bedeutung von genetischer Vielfalt und Genbanken für die Pflanzenzüchtung darstellen |  | 10 |  |
+| 4 | Maschinen und Geräte einsetzen, pflegen und warten; Arbeitsstoffe einsetzen (§ 3 Absatz 2 Abschnitt A Nummer 4) | a) Maschinen, Geräte und technische Anlagen bedienen sowie Schutzmaßnahmen beachten b) Arbeits- und Betriebsstoffe sowie Chemikalien annehmen, kennzeichnen, lagern, transportieren und einsetzen | 10 |  |
+|  | c) Maschinen, Geräte und technische Anlagen reinigen, pflegen und prüfen sowie Störungen feststellen und Maßnahmen zu deren Beseitigung ergreifen d) Wartung von Maschinen, Geräten und technischen Anlagen veranlassen |  | 10 |  |
+| 5 | Probennahme und -analyse durchführen (§ 3 Absatz 2 Abschnitt A Nummer 5) | a) Probennahme unter Berücksichtigung von versuchs- und analysespezifischen Vorgaben durchführen b) Methoden der Probenkonservierung und -lagerung anwenden c) Proben zur Untersuchung vorbereiten | 8 |  |
+| d) Analyseverfahren anwenden |  | 10 |  |  |
+| 6 | Vorbereiten von Arbeitsabläufen, Arbeiten im Team, Organisation (§ 3 Absatz 2 Abschnitt A Nummer 6) | a) Arbeitsaufträge entgegennehmen und prüfen, Arbeitsschritte planen, festlegen und dokumentieren b) Arbeitsschritte innerbetrieblich abstimmen | 4 |  |
+|  | c) Arbeitsabläufe eigenständig und im Team planen und umsetzen d) Arbeitsergebnisse dokumentieren, kontrollieren und bewerten e) Konflikte im Team lösen |  | 9 |  |
+| 7 | Qualitätssicherungssysteme anwenden (§ 3 Absatz 2 Abschnitt A Nummer 7) | a) Ziele, Aufgaben und Aufbau von Qualitätsmanagementsystemen erläutern | 2 |  |
+|  | b) betriebliche Qualitätssicherungssysteme anwenden, insbesondere Qualität sichernde Vorbeuge- und Korrekturmaßnahmen einleiten und durchführen c) Qualitätsstandards anwenden, Umsetzung überprüfen und beurteilen |  | 8 |  |
+| 8 | Informations- und Kommunikations techniken anwenden (§ 3 Absatz 2 Abschnitt A Nummer 8) | a) Informationen beschaffen, auswerten und einordnen b) betriebliche Kommunikations- und Informationssysteme nutzen, insbesondere arbeitsplatzspezifische Software anwenden c) Daten erfassen, Regeln zum Datenschutz und zur Datensicherheit beachten | 4 |  |
+| d) Daten sichern und pflegen e) Sachverhalte darstellen und Gespräche situationsgerecht führen f) berufsspezifische Fachbegriffe anwenden |  | 6 |  |  |
 
-a) Aufbau und Aufgaben des ausbildenden Betriebes erläutern
+Abschnitt B: Integrative Fertigkeiten, Kenntnisse und Fähigkeiten
 
-b) Grundfunktionen des ausbildenden Betriebes, wie Beschaffung, Fertigung, Absatz und Verwaltung erklären
-
-c) Beziehungen des ausbildenden Betriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen
-
-d) Grundlagen, Aufgabe und Arbeitsweise der betriebsverfassungs- und personalvertretungsrechtlichen Organe des ausbildenden Betriebes beschreiben
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Aufbau und Organisation des Ausbildungsbetriebes (§ 3 Absatz 2 Abschnitt B Nummer 1) | a) Aufbau und Aufgaben des ausbildenden Betriebes erläutern b) Grundfunktionen des ausbildenden Betriebes, wie Beschaffung, Fertigung, Absatz und Verwaltung erklären c) Beziehungen des ausbildenden Betriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgabe und Arbeitsweise der betriebsverfassungs- und personalvertretungsrechtlichen Organe des ausbildenden Betriebes beschreiben |  |  |
+| 2 | Berufsbildung, Arbeits- und Tarifrecht (§ 3 Absatz 2 Abschnitt B Nummer 2) | a) Bedeutung des Ausbildungsvertrages, insbesondere Abschluss, Dauer und Beendigung, erklären b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den ausbildenden Betrieb geltenden Tarifverträge nennen |  |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 3 Absatz 2 Abschnitt B Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zu ihrer Vermeidung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden; Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen | während der gesamten Ausbildung zu vermitteln |  |
+| 4 | Umweltschutz (§ 3 Absatz 2 Abschnitt B Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden, Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |  |
+| 5 | Naturschutz, ökologische Zusammenhänge, Nachhaltigkeit (§ 3 Absatz 2 Abschnitt B Nummer 5) | a) Einflüsse und Auswirkungen von Pflanzenanbau auf das Ökosystem darstellen b) Maßnahmen zur Erhaltung genetischer Ressourcen darstellen |  |  |

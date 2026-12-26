@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Flagge des Weltpostvereins
+
+Fundstelle: BGBl. I 1973, 323)
+
+[Abbildung: siehe amtliche Fassung]

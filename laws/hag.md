@@ -26,6 +26,8 @@ c) andere im Lohnauftrag arbeitende Gewerbetreibende, die infolge ihrer wirtscha
 
 d) Zwischenmeister (§ 2 Abs. 3).
 
+Für die Feststellung der Schutzbedürftigkeit ist das Ausmaß der wirtschaftlichen Abhängigkeit maßgebend. Dabei sind insbesondere die Zahl der fremden Hilfskräfte, die Abhängigkeit von einem oder mehreren Auftraggebern, die Möglichkeiten des unmittelbaren Zugangs zum Absatzmarkt, die Höhe und die Art der Eigeninvestitionen sowie der Umsatz zu berücksichtigen.
+
 (3) Die Gleichstellung erstreckt sich, wenn in ihr nichts anderes bestimmt ist, auf die allgemeinen Schutzvorschriften und die Vorschriften über die Entgeltregelung, den Entgeltschutz und die Auskunftspflicht über Entgelte (Dritter, Sechster, Siebenter und Achter Abschnitt). Die Gleichstellung kann auf einzelne dieser Vorschriften beschränkt oder auf weitere Vorschriften des Gesetzes ausgedehnt werden. Sie kann für bestimmte Personengruppen oder Gewerbezweige oder Beschäftigungsarten allgemein oder räumlich begrenzt ergehen; auch bestimmte einzelne Personen können gleichgestellt werden.
 
 (4) Die Gleichstellung erfolgt durch widerrufliche Entscheidung des zuständigen Heimarbeitsausschusses (§ 4) nach Anhörung der Beteiligten. Sie ist vom Vorsitzenden zu unterschreiben und bedarf der Zustimmung der zuständigen Arbeitsbehörde (§ 3 Abs. 1) und der Veröffentlichung im Wortlaut an der von der zuständigen Arbeitsbehörde bestimmten Stelle. Sie tritt am Tag nach der Veröffentlichung in Kraft, wenn in ihr nicht ein anderer Zeitpunkt bestimmt ist. Die Veröffentlichung kann unterbleiben, wenn die Gleichstellung nur bestimmte einzelne Personen betrifft; in diesem Fall ist in der Gleichstellung der Zeitpunkt ihres Inkrafttretens festzusetzen.
@@ -54,8 +56,7 @@ c) Mündel, Betreute und Pflegekinder des in Heimarbeit Beschäftigten oder nach
 
 (6) Fremde Hilfskraft im Sinne dieses Gesetzes ist, wer als Arbeitnehmer eines Hausgewerbetreibenden oder nach § 1 Abs. 2 Buchstaben b und c Gleichgestellten in deren Arbeitsstätte beschäftigt ist.
 
-## Zweiter Abschnitt: Zuständige Arbeitsbehörde,
-Heimarbeitsausschüsse
+## Zweiter Abschnitt: Zuständige Arbeitsbehörde, Heimarbeitsausschüsse
 
 ### § 3 — Zuständige Arbeitsbehörde
 
@@ -135,8 +136,7 @@ Wer Heimarbeit ausgibt oder abnimmt, hat dafür zu sorgen, daß unnötige Zeitve
 
 (4) Aus wichtigen Gründen, insbesondere wenn nach Auskunft der Agentur für Arbeit geeignete unbeschäftigte Heimarbeiter und Hausgewerbetreibende nicht oder nicht in ausreichender Zahl vorhanden sind oder wenn besondere persönliche Verhältnisse eines in Heimarbeit Beschäftigten es rechtfertigen, kann der Vorsitzende des Heimarbeitsausschusses einem Auftraggeber die Ausgabe größerer Arbeitsmengen auf einen Entgeltbeleg gestatten. Die Erlaubnis kann jeweils nur für einen bestimmten Zeitraum, der sechs Monate nicht überschreiten darf, erteilt werden.
 
-## Fünfter Abschnitt: Gefahrenschutz (Arbeitsschutz
-und öffentlicher Gesundheitsschutz)
+## Fünfter Abschnitt: Gefahrenschutz (Arbeitsschutz und öffentlicher Gesundheitsschutz)
 
 ### § 12 — Grundsätze des Gefahrenschutzes
 
@@ -180,8 +180,7 @@ Das Gewerbeaufsichtsamt kann in Einzelfällen anordnen, welche Maßnahmen zur Du
 
 (2) Entgeltregelungen im Sinne dieses Gesetzes sind Tarifverträge, bindende Festsetzungen von Entgelten und sonstigen Vertragsbedingungen (§ 19) und von Mindestarbeitsbedingungen für fremde Hilfskräfte (§ 22).
 
-### § 18 — Aufgaben des Heimarbeitsausschusses auf dem Gebiet der
-Entgeltregelung
+### § 18 — Aufgaben des Heimarbeitsausschusses auf dem Gebiet der Entgeltregelung
 
 Der Heimarbeitsausschuß hat die Aufgaben:
 
@@ -207,8 +206,7 @@ c) bindende Festsetzungen für Entgelte und sonstige Vertragsbedingungen nach Ma
 
 Die Entgelte für Heimarbeit sind in der Regel als Stückentgelte, und zwar möglichst auf der Grundlage von Stückzeiten zu regeln. Ist dieses nicht möglich, so sind Zeitentgelte festzusetzen, die der Stückentgeltberechnung im Einzelfall zugrunde gelegt werden können.
 
-### § 21 — Entgeltregelung für Zwischenmeister, Mithaftung des
-Auftraggebers
+### § 21 — Entgeltregelung für Zwischenmeister, Mithaftung des Auftraggebers
 
 (1) Für Zwischenmeister, die nach § 1 Abs. 2 Buchstabe d den in Heimarbeit Beschäftigten gleichgestellt sind, können im Verhältnis zu ihren Auftraggebern durch Entgeltregelungen gemäß den §§ 17 bis 19 Zuschläge festgelegt werden.
 
@@ -250,8 +248,7 @@ Das Land, vertreten durch die oberste Arbeitsbehörde oder die von ihr bestimmte
 
 Für das Entgelt, das den in Heimarbeit Beschäftigten oder den Gleichgestellten gewährt wird, gelten die Vorschriften über den Pfändungsschutz für Vergütungen, die auf Grund eines Arbeits- oder Dienstverhältnisses geschuldet werden, entsprechend.
 
-## Achter Abschnitt: Auskunfts- und Aufklärungspflicht
-über Entgelte
+## Achter Abschnitt: Auskunfts- und Aufklärungspflicht über Entgelte
 
 ### § 28
 
@@ -315,6 +312,8 @@ Die Oberste Arbeitsbehörde des Landes oder die von ihr bestimmte Stelle kann ei
 
 3. der Aufforderung der Obersten Arbeitsbehörde des Landes oder der von ihr bestimmten Stelle zur Nachzahlung von Minderbeträgen (§ 24) wiederholt nicht nachgekommen ist oder die Minderbeträge nach Aufforderung zwar nachgezahlt, jedoch weiter zu niedrige Entgelte gezahlt hat,
 
+die Aus- und Weitergabe von Heimarbeit verbieten.
+
 ## Elfter Abschnitt: Straftaten und Ordnungswidrigkeiten
 
 ### § 31 — Ausgabe verbotener Heimarbeit
@@ -330,6 +329,8 @@ Die Oberste Arbeitsbehörde des Landes oder die von ihr bestimmte Stelle kann ei
 1. einer zur Durchführung des Gefahrenschutzes erlassenen Rechtsvorschrift (§§ 13, 14 Abs. 1, 3, § 34 Abs. 2 Satz 2), soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder
 
 2. einer vollziehbaren Verfügung nach § 14 Abs. 2 oder § 16a
+
+zuwiderhandelt. Die in Satz 1 Nr. 1 vorgeschriebene Verweisung ist nicht erforderlich, soweit die dort genannten Rechtsvorschriften vor Inkrafttreten dieses Gesetzes erlassen sind.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
@@ -357,7 +358,7 @@ Die Oberste Arbeitsbehörde des Landes oder die von ihr bestimmte Stelle kann ei
 
 ### § 33 — Durchführungsvorschriften
 
-(1) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, mit Zustimmung des Bundesrates und nach Anhörung der Spitzenverbände der Gewerkschaften und der
+(1) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, mit Zustimmung des Bundesrates und nach Anhörung der Spitzenverbände der Gewerkschaften und der Vereinigungen der Arbeitgeber die zur Durchführung dieses Gesetzes erforderlichen Rechtsverordnungen zu erlassen über
 
 a) das Verfahren bei der Gleichstellung (§ 1 Abs. 2 bis 5);
 
@@ -372,6 +373,8 @@ d) Form, Inhalt, Ausgabe und Aufbewahrung von Entgeltbelegen (§ 9).
 > § 33 Abs. 1 Eingangssatz Kursivdruck: Lautet richtig "Vereinigung"
 
 ### § 34 — Inkrafttreten
+
+(1) Das Gesetz tritt einen Monat nach seiner Verkündung, der § 33 am Tag nach der Verkündung in Kraft.
 
 (2) Mit dem Inkrafttreten dieses Gesetzes treten das Gesetz über die Heimarbeit in der Fassung der Bekanntmachung vom 30. Oktober 1939 (Reichsgesetzbl. I S. 2145) und die Verordnung zur Durchführung des Gesetzes über die Heimarbeit vom 30. Oktober 1939 (Reichsgesetzbl. I S. 2152) außer Kraft. Die auf Grund der bisherigen gesetzlichen Vorschriften zur Durchführung des Gefahrenschutzes erlassenen Verordnungen bleiben mit der Maßgabe in Kraft, daß anstelle der in ihnen erwähnten Vorschriften des Gesetzes über die Heimarbeit in der Fassung vom 30. Oktober 1939 und des Hausarbeitgesetzes in der Fassung vom 30. Juni 1923 (Reichsgesetzbl. S. 472/730) die entsprechenden Vorschriften dieses Gesetzes treten.
 

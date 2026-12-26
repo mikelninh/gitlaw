@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 23. Juni 1979 zur Erhaltung der
-wandernden wildlebenden Tierarten
+# Gesetz zu dem Übereinkommen vom 23. Juni 1979 zur Erhaltung der wandernden wildlebenden Tierarten
 
 **Abkürzung:** WildTArtÜbkG
 **Ausfertigungsdatum:** 1984-06-29
@@ -28,6 +27,8 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird erm�
 3. die Entnahme aus der Natur dazu dient, den Lebensunterhalt traditioneller Nutzer einer solchen Art zu befriedigen oder
 
 4. außerordentliche Umstände es erfordern.
+
+Die Ausnahmen sind räumlich und zeitlich zu beschränken und dürfen die Erhaltung der betreffenden Art nicht gefährden.
 
 (3) Im Sinne dieses Gesetzes bedeutet "der Natur entnehmen": entnehmen, jagen, fischen, fangen, beunruhigen, töten oder jeder derartige Versuch.
 

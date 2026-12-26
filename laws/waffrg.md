@@ -2,7 +2,8 @@
 
 **Abkürzung:** WaffRG
 **Ausfertigungsdatum:** 2020-02-17
-**Stand:** Ersetzt G 7133-5 v. 25.6.2012 I 1366 (NWRG)
+**Stand:** Geändert durch Art. 8 G v. 2.7.2026 I Nr. 198
+**Hinweis:** Ersetzt G 7133-5 v. 25.6.2012 I 1366 (NWRG)
 
 ---
 
@@ -38,9 +39,47 @@
 
 (4) Waffenrechtliche Erlaubnisse im Sinne dieses Gesetzes sind:
 
-1. Erlaubnisse, die zum Erwerb und Besitz von Waffen berechtigen, nach: a)§ 10 Absatz 1 Satz 1 des Waffengesetzes,b)§ 10 Absatz 2 Satz 1 des Waffengesetzes,c)§ 10 Absatz 2 Satz 2 des Waffengesetzes,d)§ 21 Absatz 1 Satz 1 des Waffengesetzes,e)§ 26 Absatz 1 des Waffengesetzes,f)§ 27 Absatz 1 Satz 3 des Waffengesetzes,g)§ 32 Absatz 6 des Waffengesetzes sowieh)§ 40 Absatz 4 Satz 1 des Waffengesetzes, § 10 Absatz 1 Satz 1 des Waffengesetzes, § 10 Absatz 2 Satz 1 des Waffengesetzes, § 10 Absatz 2 Satz 2 des Waffengesetzes, § 21 Absatz 1 Satz 1 des Waffengesetzes, § 26 Absatz 1 des Waffengesetzes, § 27 Absatz 1 Satz 3 des Waffengesetzes, § 32 Absatz 6 des Waffengesetzes sowie § 40 Absatz 4 Satz 1 des Waffengesetzes,
+1. Erlaubnisse, die zum Erwerb und Besitz von Waffen berechtigen, nach:
 
-2. sonstige waffenrechtliche Erlaubnisse nach: a)§ 10 Absatz 3 des Waffengesetzes,b)§ 10 Absatz 4 Satz 1 des Waffengesetzes,c)§ 10 Absatz 4 Satz 4 des Waffengesetzes,d)§ 10 Absatz 5 oder § 16 Absatz 3 des Waffengesetzes,e)§ 11 Absatz 1 des Waffengesetzes,f)§ 21a des Waffengesetzes,g)§ 27 Absatz 1 Satz 1 Nummer 1 des Waffengesetzes,h)§ 29 Absatz 1 und 2 des Waffengesetzes,i)§ 30 des Waffengesetzes,j)§ 32 Absatz 1 des Waffengesetzes,k)§ 42 Absatz 2 des Waffengesetzes sowie § 10 Absatz 3 des Waffengesetzes, § 10 Absatz 4 Satz 1 des Waffengesetzes, § 10 Absatz 4 Satz 4 des Waffengesetzes, § 10 Absatz 5 oder § 16 Absatz 3 des Waffengesetzes, § 11 Absatz 1 des Waffengesetzes, § 21a des Waffengesetzes, § 27 Absatz 1 Satz 1 Nummer 1 des Waffengesetzes, § 29 Absatz 1 und 2 des Waffengesetzes, § 30 des Waffengesetzes, § 32 Absatz 1 des Waffengesetzes, § 42 Absatz 2 des Waffengesetzes sowie
+a) § 10 Absatz 1 Satz 1 des Waffengesetzes,
+
+b) § 10 Absatz 2 Satz 1 des Waffengesetzes,
+
+c) § 10 Absatz 2 Satz 2 des Waffengesetzes,
+
+d) § 21 Absatz 1 Satz 1 des Waffengesetzes,
+
+e) § 26 Absatz 1 des Waffengesetzes,
+
+f) § 27 Absatz 1 Satz 3 des Waffengesetzes,
+
+g) § 32 Absatz 6 des Waffengesetzes sowie
+
+h) § 40 Absatz 4 Satz 1 des Waffengesetzes,
+
+2. sonstige waffenrechtliche Erlaubnisse nach:
+
+a) § 10 Absatz 3 des Waffengesetzes,
+
+b) § 10 Absatz 4 Satz 1 des Waffengesetzes,
+
+c) § 10 Absatz 4 Satz 4 des Waffengesetzes,
+
+d) § 10 Absatz 5 oder § 16 Absatz 3 des Waffengesetzes,
+
+e) § 11 Absatz 1 des Waffengesetzes,
+
+f) § 21a des Waffengesetzes,
+
+g) § 27 Absatz 1 Satz 1 Nummer 1 des Waffengesetzes,
+
+h) § 29 Absatz 1 und 2 des Waffengesetzes,
+
+i) § 30 des Waffengesetzes,
+
+j) § 32 Absatz 1 des Waffengesetzes,
+
+k) § 42 Absatz 2 des Waffengesetzes sowie
 
 3. die Anerkennung nach § 3 Absatz 2 der Allgemeinen Waffengesetz-Verordnung,
 
@@ -82,13 +121,47 @@ Die Verarbeitung von Daten im Waffenregister setzt voraus, dass
 
 2. eine Person nach § 28 Absatz 3 Satz 1 des Waffengesetzes benannt wird,
 
-3. die Waffenbehörde eine waffenrechtliche Erlaubnis a)erteilt,b)nach § 10 Absatz 4 Satz 2, § 21 Absatz 5 Satz 2 oder § 32 Absatz 6 des Waffengesetzes verlängert oderc)versagt, sofern die Versagung erfolgt auf Grund von aa)§ 4 Absatz 1 Nummer 2 in Verbindung mit § 5 Absatz 1 Nummer 2 oder mit Absatz 2 Nummer 2, 3 oder Nummer 4 des Waffengesetzes oderbb)§ 4 Absatz 1 Nummer 2 in Verbindung mit § 6 Absatz 1 Satz 1 und 2 des Waffengesetzes, erteilt, nach § 10 Absatz 4 Satz 2, § 21 Absatz 5 Satz 2 oder § 32 Absatz 6 des Waffengesetzes verlängert oder versagt, sofern die Versagung erfolgt auf Grund von aa)§ 4 Absatz 1 Nummer 2 in Verbindung mit § 5 Absatz 1 Nummer 2 oder mit Absatz 2 Nummer 2, 3 oder Nummer 4 des Waffengesetzes oderbb)§ 4 Absatz 1 Nummer 2 in Verbindung mit § 6 Absatz 1 Satz 1 und 2 des Waffengesetzes, § 4 Absatz 1 Nummer 2 in Verbindung mit § 5 Absatz 1 Nummer 2 oder mit Absatz 2 Nummer 2, 3 oder Nummer 4 des Waffengesetzes oder § 4 Absatz 1 Nummer 2 in Verbindung mit § 6 Absatz 1 Satz 1 und 2 des Waffengesetzes,
+3. die Waffenbehörde eine waffenrechtliche Erlaubnis
 
-4. die Waffenbehörde eines der folgenden Verbote erteilt: a)ein Besitz- und Erwerbsverbot nach § 41 Absatz 1 des Waffengesetzes,b)ein Besitzverbot nach § 41 Absatz 2 des Waffengesetzes oderc)ein Besitz- und Erwerbsverbot nach § 41 Absatz 1 und 2 des Waffengesetzes, ein Besitz- und Erwerbsverbot nach § 41 Absatz 1 des Waffengesetzes, ein Besitzverbot nach § 41 Absatz 2 des Waffengesetzes oder ein Besitz- und Erwerbsverbot nach § 41 Absatz 1 und 2 des Waffengesetzes,
+a) erteilt,
 
-5. die waffenrechtliche Erlaubnis sich erledigt durch a)Rücknahme,b)Widerruf,c)Zeitablauf,d)Erklärung eines Verzichts während oder außerhalb eines eingeleiteten Widerrufs- oder Rücknahmeverfahrens,e)anderweitige Aufhebung oderf)auf andere Weise, Rücknahme, Widerruf, Zeitablauf, Erklärung eines Verzichts während oder außerhalb eines eingeleiteten Widerrufs- oder Rücknahmeverfahrens, anderweitige Aufhebung oder auf andere Weise,
+b) nach § 10 Absatz 4 Satz 2, § 21 Absatz 5 Satz 2 oder § 32 Absatz 6 des Waffengesetzes verlängert oder
 
-6. die Waffenbehörde a)Beschränkungen erlässt,b)Nebenbestimmungen erlässt oderc)Anordnungen erlässt, Beschränkungen erlässt, Nebenbestimmungen erlässt oder Anordnungen erlässt,
+c) versagt, sofern die Versagung erfolgt auf Grund von
+
+aa) § 4 Absatz 1 Nummer 2 in Verbindung mit § 5 Absatz 1 Nummer 2 oder mit Absatz 2 Nummer 2, 3 oder Nummer 4 des Waffengesetzes oder
+
+bb) § 4 Absatz 1 Nummer 2 in Verbindung mit § 6 Absatz 1 Satz 1 und 2 des Waffengesetzes,
+
+4. die Waffenbehörde eines der folgenden Verbote erteilt:
+
+a) ein Besitz- und Erwerbsverbot nach § 41 Absatz 1 des Waffengesetzes,
+
+b) ein Besitzverbot nach § 41 Absatz 2 des Waffengesetzes oder
+
+c) ein Besitz- und Erwerbsverbot nach § 41 Absatz 1 und 2 des Waffengesetzes,
+
+5. die waffenrechtliche Erlaubnis sich erledigt durch
+
+a) Rücknahme,
+
+b) Widerruf,
+
+c) Zeitablauf,
+
+d) Erklärung eines Verzichts während oder außerhalb eines eingeleiteten Widerrufs- oder Rücknahmeverfahrens,
+
+e) anderweitige Aufhebung oder
+
+f) auf andere Weise,
+
+6. die Waffenbehörde
+
+a) Beschränkungen erlässt,
+
+b) Nebenbestimmungen erlässt oder
+
+c) Anordnungen erlässt,
 
 7. gegenüber der Waffenbehörde eine Anzeige nach den §§ 37, 37a, 37b, 37c Absatz 1 oder § 37d des Waffengesetzes erfolgt,
 
@@ -102,17 +175,69 @@ Die Verarbeitung von Daten im Waffenregister setzt voraus, dass
 
 1. der Anlass und das Datum der Verarbeitung nach § 5,
 
-2. zu einer natürlichen Person folgende Grunddaten (Grunddaten der Person): a)Nachname,b)frühere Namen,c)Geburtsname,d)Vornamen,e)Doktorgrad,f)Geburtsdatum und Geburtsort,g)Geschlecht,h)jede Staatsangehörigkeit,i)Todesdatum sowiej)Straße, Hausnummer, Postleitzahl und Ort sowie bei einer ausländischen Adresse der betreffende Staat (Anschrift), Nachname, frühere Namen, Geburtsname, Vornamen, Doktorgrad, Geburtsdatum und Geburtsort, Geschlecht, jede Staatsangehörigkeit, Todesdatum sowie Straße, Hausnummer, Postleitzahl und Ort sowie bei einer ausländischen Adresse der betreffende Staat (Anschrift),
+2. zu einer natürlichen Person folgende Grunddaten (Grunddaten der Person):
 
-3. zu einem Kaufmann, einer juristischen Person oder einer Personenvereinigung folgende Grunddaten (Grunddaten der Kaufleute, juristischen Personen und Personenvereinigungen): a)Namen oder Firma,b)frühere Namen oder Firma,c)Anschrift undd)bei Handelsgesellschaften und Vereinen den Gegenstand des Unternehmens oder des Vereins, Namen oder Firma, frühere Namen oder Firma, Anschrift und bei Handelsgesellschaften und Vereinen den Gegenstand des Unternehmens oder des Vereins,
+a) Nachname,
 
-4. zu Waffen folgende Grunddaten (Grunddaten der Waffe): a)Herstellerbezeichnung,b)Modellbezeichnung,c)Kaliber- oder Munitionsbezeichnung,d)Seriennummer,e)Jahr der Fertigstellung,f)Jahr des Verbringens in den Geltungsbereich des Waffengesetzes,g)Kategorie nach Anlage 1 Abschnitt 3 zum Waffengesetz undh)Art der Waffe, Herstellerbezeichnung, Modellbezeichnung, Kaliber- oder Munitionsbezeichnung, Seriennummer, Jahr der Fertigstellung, Jahr des Verbringens in den Geltungsbereich des Waffengesetzes, Kategorie nach Anlage 1 Abschnitt 3 zum Waffengesetz und Art der Waffe,
+b) frühere Namen,
+
+c) Geburtsname,
+
+d) Vornamen,
+
+e) Doktorgrad,
+
+f) Geburtsdatum und Geburtsort,
+
+g) Geschlecht,
+
+h) jede Staatsangehörigkeit,
+
+i) Todesdatum sowie
+
+j) Straße, Hausnummer, Postleitzahl und Ort sowie bei einer ausländischen Adresse der betreffende Staat (Anschrift),
+
+3. zu einem Kaufmann, einer juristischen Person oder einer Personenvereinigung folgende Grunddaten (Grunddaten der Kaufleute, juristischen Personen und Personenvereinigungen):
+
+a) Namen oder Firma,
+
+b) frühere Namen oder Firma,
+
+c) Anschrift und
+
+d) bei Handelsgesellschaften und Vereinen den Gegenstand des Unternehmens oder des Vereins,
+
+4. zu Waffen folgende Grunddaten (Grunddaten der Waffe):
+
+a) Herstellerbezeichnung,
+
+b) Modellbezeichnung,
+
+c) Kaliber- oder Munitionsbezeichnung,
+
+d) Seriennummer,
+
+e) Jahr der Fertigstellung,
+
+f) Jahr des Verbringens in den Geltungsbereich des Waffengesetzes,
+
+g) Kategorie nach Anlage 1 Abschnitt 3 zum Waffengesetz und
+
+h) Art der Waffe,
 
 5. zu wesentlichen Teilen neben den Angaben nach Nummer 4 auch die Bezeichnung des wesentlichen Teils (Grunddaten des wesentlichen Teils),
 
 6. die Bedürfnisse für den Umgang mit der Waffe im Sinne des Waffengesetzes,
 
-7. Verknüpfungen aus Daten nach den Nummern 1 bis 5, wenn von dem Anlass der Speicherung mehrere Personen betroffen sind; das ist insbesondere der Fall, wenn a)Angaben verschiedener Waffenbehörden zu derselben Person, derselben Waffe oder derselben waffenrechtlichen Erlaubnis im Waffenregister gespeichert sind,b)mehrere Personen Inhaber einer waffenrechtlichen Erlaubnis sind (§ 10 Absatz 2 Satz 1 des Waffengesetzes),c)eine verantwortliche Person nach § 10 Absatz 2 Satz 2 bis 5 des Waffengesetzes benannt ist oderd)eine Person nach § 28 Absatz 3 Satz 1 oder § 28a Absatz 1 Satz 3 Nummer 2 des Waffengesetzes benannt ist. Angaben verschiedener Waffenbehörden zu derselben Person, derselben Waffe oder derselben waffenrechtlichen Erlaubnis im Waffenregister gespeichert sind, mehrere Personen Inhaber einer waffenrechtlichen Erlaubnis sind (§ 10 Absatz 2 Satz 1 des Waffengesetzes), eine verantwortliche Person nach § 10 Absatz 2 Satz 2 bis 5 des Waffengesetzes benannt ist oder eine Person nach § 28 Absatz 3 Satz 1 oder § 28a Absatz 1 Satz 3 Nummer 2 des Waffengesetzes benannt ist.
+7. Verknüpfungen aus Daten nach den Nummern 1 bis 5, wenn von dem Anlass der Speicherung mehrere Personen betroffen sind; das ist insbesondere der Fall, wenn
+
+a) Angaben verschiedener Waffenbehörden zu derselben Person, derselben Waffe oder derselben waffenrechtlichen Erlaubnis im Waffenregister gespeichert sind,
+
+b) mehrere Personen Inhaber einer waffenrechtlichen Erlaubnis sind (§ 10 Absatz 2 Satz 1 des Waffengesetzes),
+
+c) eine verantwortliche Person nach § 10 Absatz 2 Satz 2 bis 5 des Waffengesetzes benannt ist oder
+
+d) eine Person nach § 28 Absatz 3 Satz 1 oder § 28a Absatz 1 Satz 3 Nummer 2 des Waffengesetzes benannt ist.
 
 (2) Zu den nach Absatz 1 gespeicherten Daten werden jeweils gespeichert
 
@@ -210,6 +335,8 @@ Verändert eine Waffenbehörde durch eine Datenübermittlung an die Registerbeh�
 
 3. zur Sicherstellung eines ordnungsgemäßen Betriebs des Registers.
 
+Die Registerbehörde hat zu gewährleisten, dass die Protokolldaten vor einer zweckfremden Verarbeitung und vor sonstigem Missbrauch geschützt sind.
+
 (4) Die Protokolldaten sind für mindestens zwölf Monate zu speichern. Sie sind nach 18 Monaten zu löschen. Dies gilt nicht, soweit sie für ein bereits eingeleitetes Kontrollverfahren benötigt werden.
 
 > (+++ § 12 Abs. 2 bis 4: Zur Geltung vgl. § 25 Abs. 2 +++)
@@ -223,6 +350,8 @@ Richten folgende öffentliche Stellen zu den genannten Datenverarbeitungszwecken
 1. die für den Vollzug des Waffenrechts zuständigen Waffenbehörden zur Erfüllung ihrer Aufgaben,
 
 2. die Gerichte und Strafverfolgungsbehörden einschließlich der Vollstreckungsbehörden zur Erfüllung der Strafrechtspflege,
+
+2a. die Familiengerichte in Gewaltschutz- und Kindschaftssachen zur Durchführung einer Gefährdungsanalyse,
 
 3. die zur Ahndung von Ordnungswidrigkeiten zuständigen Behörden zur Durchführung von Ordnungswidrigkeitsverfahren,
 
@@ -256,11 +385,27 @@ Ein Übermittlungsersuchen an die Registerbehörde ist schriftlich oder elektron
 
 (2) Liegt der ersuchenden Stelle keine der Ordnungsnummern vor, sind in dem Übermittlungsersuchen mindestens folgende Daten anzugeben:
 
-1. von der betroffenen natürlichen Person a)Nachname oder Vorname undb)entweder Wohnort, Postleitzahl des Wohnortes, Geburtsdatum oder Geburtsort,oder Nachname oder Vorname und entweder Wohnort, Postleitzahl des Wohnortes, Geburtsdatum oder Geburtsort, oder
+1. von der betroffenen natürlichen Person
 
-2. von dem betroffenen Kaufmann oder der betroffenen juristischen Person oder der Personenvereinigung a)Name oder Firma undb)entweder derzeitiger Sitz oder Postleitzahl der Niederlassung,oder Name oder Firma und entweder derzeitiger Sitz oder Postleitzahl der Niederlassung, oder
+a) Nachname oder Vorname und
 
-3. von der betroffenen Waffe a)Seriennummer der Waffe oderb)für den Fall, dass die vollständige Seriennummer nicht vorliegt, ein Bestandteil der Seriennummer und mindestens zwei weitere Grunddaten der Waffe. Seriennummer der Waffe oder für den Fall, dass die vollständige Seriennummer nicht vorliegt, ein Bestandteil der Seriennummer und mindestens zwei weitere Grunddaten der Waffe.
+b) entweder Wohnort, Postleitzahl des Wohnortes, Geburtsdatum oder Geburtsort,
+
+oder
+
+2. von dem betroffenen Kaufmann oder der betroffenen juristischen Person oder der Personenvereinigung
+
+a) Name oder Firma und
+
+b) entweder derzeitiger Sitz oder Postleitzahl der Niederlassung,
+
+oder
+
+3. von der betroffenen Waffe
+
+a) Seriennummer der Waffe oder
+
+b) für den Fall, dass die vollständige Seriennummer nicht vorliegt, ein Bestandteil der Seriennummer und mindestens zwei weitere Grunddaten der Waffe.
 
 (3) Sind der ersuchenden Stelle Grunddaten über Absatz 2 hinaus bekannt, hat sie diese zusätzlich anzugeben.
 
@@ -280,13 +425,35 @@ Ein Übermittlungsersuchen an die Registerbehörde ist schriftlich oder elektron
 
 (3) Kann die Registerbehörde die in einem Übermittlungsersuchen angegebenen Daten nicht eindeutig den im Waffenregister gespeicherten Daten zuordnen, übermittelt die Registerbehörde an die ersuchende Stelle zur Identitätsprüfung und -feststellung die erforderlichen Daten:
 
-1. in einem Übermittlungsersuchen, in dem die Daten der betroffenen natürlichen Personen angegeben sind: a)die Grunddaten ähnlicher natürlicher Personen sowieb)die zu diesen Grunddaten vergebenen Ordnungsnummern, die Grunddaten ähnlicher natürlicher Personen sowie die zu diesen Grunddaten vergebenen Ordnungsnummern,
+1. in einem Übermittlungsersuchen, in dem die Daten der betroffenen natürlichen Personen angegeben sind:
 
-2. in einem Übermittlungsersuchen, in dem die Daten der Kaufleute, juristischen Personen und Personenvereinigungen angegeben sind: a)die Grunddaten ähnlicher Kaufleute, juristischer Personen und Personenvereinigungen sowieb)die zu diesen Grunddaten vergebenen Ordnungsnummern, die Grunddaten ähnlicher Kaufleute, juristischer Personen und Personenvereinigungen sowie die zu diesen Grunddaten vergebenen Ordnungsnummern,
+a) die Grunddaten ähnlicher natürlicher Personen sowie
 
-3. in einem Übermittlungsersuchen, in dem die Daten der Waffen angegeben sind: a)die Grunddaten ähnlicher Waffen,b)die zu diesen Grunddaten vergebenen Ordnungsnummern sowiec)den Ort des gegenwärtigen Hauptwohnsitzes oder der gegenwärtigen Niederlassung der betroffenen Person, der Kaufleute, der juristischen Personen oder der Personenvereinigungen, die Grunddaten ähnlicher Waffen, die zu diesen Grunddaten vergebenen Ordnungsnummern sowie den Ort des gegenwärtigen Hauptwohnsitzes oder der gegenwärtigen Niederlassung der betroffenen Person, der Kaufleute, der juristischen Personen oder der Personenvereinigungen,
+b) die zu diesen Grunddaten vergebenen Ordnungsnummern,
 
-4. in einem Übermittlungsersuchen nach § 15 Absatz 4: die Seriennummer der Waffe und a)die Grunddaten ähnlicher natürlicher Personen und die dazu vergebenen Ordnungsnummern oderb)die Grunddaten ähnlicher Kaufleute, juristischer Personen und Personenvereinigungen und die dazu vergebenen Ordnungsnummern. die Grunddaten ähnlicher natürlicher Personen und die dazu vergebenen Ordnungsnummern oder die Grunddaten ähnlicher Kaufleute, juristischer Personen und Personenvereinigungen und die dazu vergebenen Ordnungsnummern.
+2. in einem Übermittlungsersuchen, in dem die Daten der Kaufleute, juristischen Personen und Personenvereinigungen angegeben sind:
+
+a) die Grunddaten ähnlicher Kaufleute, juristischer Personen und Personenvereinigungen sowie
+
+b) die zu diesen Grunddaten vergebenen Ordnungsnummern,
+
+3. in einem Übermittlungsersuchen, in dem die Daten der Waffen angegeben sind:
+
+a) die Grunddaten ähnlicher Waffen,
+
+b) die zu diesen Grunddaten vergebenen Ordnungsnummern sowie
+
+c) den Ort des gegenwärtigen Hauptwohnsitzes oder der gegenwärtigen Niederlassung der betroffenen Person, der Kaufleute, der juristischen Personen oder der Personenvereinigungen,
+
+4. in einem Übermittlungsersuchen nach § 15 Absatz 4:
+
+die Seriennummer der Waffe und
+
+a) die Grunddaten ähnlicher natürlicher Personen und die dazu vergebenen Ordnungsnummern oder
+
+b) die Grunddaten ähnlicher Kaufleute, juristischer Personen und Personenvereinigungen und die dazu vergebenen Ordnungsnummern.
+
+In jedem Fall von Satz 1 teilt die Registerbehörde der ersuchenden Stelle die Bezeichnung und die Anschrift der Waffenbehörde oder der Waffenbehörden mit, denen die Daten im Waffenregister zugeordnet sind.
 
 (4) Die Registerbehörde übermittelt die Daten schriftlich oder elektronisch an die ersuchende Stelle.
 
@@ -296,11 +463,27 @@ Ein Übermittlungsersuchen an die Registerbehörde ist schriftlich oder elektron
 
 (1) Die Angabe der Anschrift in einem Übermittlungsersuchen ist ausreichend bei einem Ersuchen
 
-1. der Polizeien des Bundes und der Länder, wenn dies im Einzelfall erforderlich ist zur Abwehr einer konkreten Gefahr für a)Leib, Leben oder Freiheit einer Person oderb)den Bestand oder die Sicherheit des Bundes oder eines Landes, Leib, Leben oder Freiheit einer Person oder den Bestand oder die Sicherheit des Bundes oder eines Landes,
+1. der Polizeien des Bundes und der Länder, wenn dies im Einzelfall erforderlich ist zur Abwehr einer konkreten Gefahr für
 
-2. der Verfassungsschutzbehörden des Bundes und der Länder, wenn dies im Einzelfall erforderlich ist zur Aufklärung a)von Tätigkeiten nach § 3 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes,b)von Bestrebungen nach § 3 Absatz 1 Nummer 3 des Bundesverfassungsschutzgesetzes oderc)von Bestrebungen nach § 3 Absatz 1 Nummer 1 oder Nummer 4 des Bundesverfassungsschutzgesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten, von Tätigkeiten nach § 3 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes, von Bestrebungen nach § 3 Absatz 1 Nummer 3 des Bundesverfassungsschutzgesetzes oder von Bestrebungen nach § 3 Absatz 1 Nummer 1 oder Nummer 4 des Bundesverfassungsschutzgesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
+a) Leib, Leben oder Freiheit einer Person oder
 
-3. des Militärischen Abschirmdienstes, wenn dies im Einzelfall erforderlich ist zur Aufklärung a)von Tätigkeiten nach § 1 Absatz 1 Satz 1 Nummer 2 des MAD-Gesetzes oderb)von Bestrebungen nach § 1 Absatz 1 Satz 1 Nummer 1 oder Satz 2 des MAD-Gesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten, von Tätigkeiten nach § 1 Absatz 1 Satz 1 Nummer 2 des MAD-Gesetzes oder von Bestrebungen nach § 1 Absatz 1 Satz 1 Nummer 1 oder Satz 2 des MAD-Gesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten, oder
+b) den Bestand oder die Sicherheit des Bundes oder eines Landes,
+
+2. der Verfassungsschutzbehörden des Bundes und der Länder, wenn dies im Einzelfall erforderlich ist zur Aufklärung
+
+a) von Tätigkeiten nach § 3 Absatz 1 Nummer 2 des Bundesverfassungsschutzgesetzes,
+
+b) von Bestrebungen nach § 3 Absatz 1 Nummer 3 des Bundesverfassungsschutzgesetzes oder
+
+c) von Bestrebungen nach § 3 Absatz 1 Nummer 1 oder Nummer 4 des Bundesverfassungsschutzgesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
+
+3. des Militärischen Abschirmdienstes, wenn dies im Einzelfall erforderlich ist zur Aufklärung
+
+a) von Tätigkeiten nach § 1 Absatz 1 Satz 1 Nummer 2 des MAD-Gesetzes oder
+
+b) von Bestrebungen nach § 1 Absatz 1 Satz 1 Nummer 1 oder Satz 2 des MAD-Gesetzes, sofern diese aufzuklärende Bestrebung darauf gerichtet ist, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
+
+oder
 
 4. des Bundesnachrichtendienstes, wenn dies im Einzelfall erforderlich ist zur Aufgabenerfüllung nach § 1 Absatz 2 Satz 1 des BND-Gesetzes, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten.
 
@@ -318,7 +501,21 @@ Die ersuchende Stelle trägt die Verantwortung für die Zulässigkeit des Überm
 
 In einem Übermittlungsersuchen kann um die Übermittlung mehrerer Daten ersucht werden, die nicht mit jeweils allen nach § 15 Absatz 2 erforderlichen Angaben bezeichnet sind (Gruppenauskunft), wenn
 
-1. dies im Einzelfall erforderlich ist a)bei einem Ersuchen der Polizeien des Bundes und der Länder aa)zur Abwehr einer konkreten Gefahr für in § 17 Absatz 1 Nummer 1 genannten Rechtsgüter,bb)zur Abwehr einer konkreten Gefahr für bedeutende Sach- oder Vermögenswerte odercc)für Zwecke der Strafrechtspflege,b)bei einem Ersuchen der Verfassungsschutzbehörden des Bundes und der Länder zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne des § 17 Absatz 1 Nummer 2,c)bei einem Ersuchen des Militärischen Abschirmdienstes zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne von § 17 Absatz 1 Nummer 3 oderd)bei einem Ersuchen des Bundesnachrichtendienstes zur Aufgabenerfüllung nach § 1 Absatz 2 Satz 1 des BND-Gesetzes, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten, bei einem Ersuchen der Polizeien des Bundes und der Länder aa)zur Abwehr einer konkreten Gefahr für in § 17 Absatz 1 Nummer 1 genannten Rechtsgüter,bb)zur Abwehr einer konkreten Gefahr für bedeutende Sach- oder Vermögenswerte odercc)für Zwecke der Strafrechtspflege, zur Abwehr einer konkreten Gefahr für in § 17 Absatz 1 Nummer 1 genannten Rechtsgüter, zur Abwehr einer konkreten Gefahr für bedeutende Sach- oder Vermögenswerte oder für Zwecke der Strafrechtspflege, bei einem Ersuchen der Verfassungsschutzbehörden des Bundes und der Länder zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne des § 17 Absatz 1 Nummer 2, bei einem Ersuchen des Militärischen Abschirmdienstes zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne von § 17 Absatz 1 Nummer 3 oder bei einem Ersuchen des Bundesnachrichtendienstes zur Aufgabenerfüllung nach § 1 Absatz 2 Satz 1 des BND-Gesetzes, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
+1. dies im Einzelfall erforderlich ist
+
+a) bei einem Ersuchen der Polizeien des Bundes und der Länder
+
+aa) zur Abwehr einer konkreten Gefahr für in § 17 Absatz 1 Nummer 1 genannten Rechtsgüter,
+
+bb) zur Abwehr einer konkreten Gefahr für bedeutende Sach- oder Vermögenswerte oder
+
+cc) für Zwecke der Strafrechtspflege,
+
+b) bei einem Ersuchen der Verfassungsschutzbehörden des Bundes und der Länder zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne des § 17 Absatz 1 Nummer 2,
+
+c) bei einem Ersuchen des Militärischen Abschirmdienstes zur Aufklärung von Tätigkeiten und Bestrebungen im Sinne von § 17 Absatz 1 Nummer 3 oder
+
+d) bei einem Ersuchen des Bundesnachrichtendienstes zur Aufgabenerfüllung nach § 1 Absatz 2 Satz 1 des BND-Gesetzes, sofern das Aufklärungsobjekt darauf abzielt, Gewalt anzuwenden oder Gewaltanwendung vorzubereiten,
 
 2. die Daten nicht auf andere Weise, nur mit unverhältnismäßigem Aufwand oder nicht rechtzeitig erlangt werden können,
 
@@ -370,6 +567,8 @@ Die Stellen, die berechtigt sind, ein Übermittlungsersuchen an die Registerbeh�
 
 4. die Fachliche Leitstelle Nationales Waffenregister.
 
+Die Geschäftsstatistik ist auf den Zuständigkeitsbereich der ersuchenden Stelle zu begrenzen. Die Bundesgeschäftsstatistik kann auf Antrag an jede nach Satz 1 berechtigte Stelle übermittelt werden.
+
 (2) Die Registerbehörde stellt im Einvernehmen mit den Ländern Teile der Geschäftsstatistiken des Bundes und der Länder mindestens quartalsweise auf geeignete Weise öffentlich bereit.
 
 (3) Die Registerbehörde kann auf Antrag Einzelauswertungen an die in Absatz 1 Satz 1 genannten Stellen übermitteln. Absatz 1 Satz 2 gilt entsprechend.
@@ -387,6 +586,8 @@ Die Stellen, die berechtigt sind, ein Übermittlungsersuchen an die Registerbeh�
 4. die übermittelten Daten und
 
 5. der Anlass und Zweck der Übermittlung.
+
+Im Fall einer Gruppenauskunft sind zusätzlich die im Übermittlungsersuchen angegebenen gemeinsamen Merkmale und die Anzahl der Treffer zu protokollieren.
 
 (2) § 12 Absatz 2 bis 4 gilt entsprechend.
 
@@ -416,7 +617,11 @@ Die Verarbeitung personenbezogener Daten durch die ersuchende oder abrufende Ste
 
 1. § 5 Nummer 1 und 2: unverzüglich nach Erteilung der waffenrechtlichen Erlaubnis oder Zustimmung, Rücknahme des Antrages oder der Benennung oder Eintritt der Unanfechtbarkeit der Versagung,
 
-2. § 5 Nummer 3 Buchstabe a und b, Nummer 5 sowie Nummer 6 in Verbindung mit a)§ 2 Absatz 4 Nummer 2 Buchstabe a bis g und k sowie Nummer 3: 20 Jahre nach Erledigung der Erlaubnis,b)§ 2 Absatz 4 Nummer 2 Buchstabe h bis j: 30 Jahre nach Erteilung, § 2 Absatz 4 Nummer 2 Buchstabe a bis g und k sowie Nummer 3: 20 Jahre nach Erledigung der Erlaubnis, § 2 Absatz 4 Nummer 2 Buchstabe h bis j: 30 Jahre nach Erteilung,
+2. § 5 Nummer 3 Buchstabe a und b, Nummer 5 sowie Nummer 6 in Verbindung mit
+
+a) § 2 Absatz 4 Nummer 2 Buchstabe a bis g und k sowie Nummer 3: 20 Jahre nach Erledigung der Erlaubnis,
+
+b) § 2 Absatz 4 Nummer 2 Buchstabe h bis j: 30 Jahre nach Erteilung,
 
 3. § 5 Nummer 3 Buchstabe c: nach Ablauf von zehn Jahren und
 

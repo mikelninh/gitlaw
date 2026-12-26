@@ -1,6 +1,4 @@
-# Verordnung über die modifizierte Anwendung von Vorschriften des
-Arbeitsschutzgesetzes für bestimmte Tätigkeiten im öffentlichen Dienst des
-Bundes im Geschäftsbereich des Bundesministeriums der Verteidigung
+# Verordnung über die modifizierte Anwendung von Vorschriften des Arbeitsschutzgesetzes für bestimmte Tätigkeiten im öffentlichen Dienst des Bundes im Geschäftsbereich des Bundesministeriums der Verteidigung
 
 **Abkürzung:** BMVg-ArbSchGAnwV
 **Ausfertigungsdatum:** 2002-06-03
@@ -29,8 +27,9 @@ Tätigkeiten im Sinne dieser Verordnung üben Beschäftigte in Dienststellen der
 
 3. als Einsatzvorbereitungstätigkeiten bei allen auf den Einsatz- und die Einsatzunterstützung bezogenen, diesen vorausgehenden Handlungen, insbesondere Übungen und Ausbildungen,
 
-### § 4 — Voraussetzungen für ein Abweichen von Vorschriften des
-Arbeitsschutzgesetzes
+aus.
+
+### § 4 — Voraussetzungen für ein Abweichen von Vorschriften des Arbeitsschutzgesetzes
 
 (1) Soweit öffentliche Belange dies zwingend erfordern, insbesondere zur Aufrechterhaltung oder Wiederherstellung der äußeren Sicherheit der Bundesrepublik Deutschland, kann bei Tätigkeiten nach § 3 ganz oder zum Teil von Vorschriften des Arbeitsschutzgesetzes abgewichen werden. Ein Abweichen ist nur so lange gestattet, wie diese Voraussetzung gegeben ist.
 

@@ -32,6 +32,8 @@ Die Meisterprüfung im zulassungspflichtigen Orthopädieschuhmacher-Handwerk umf
 
 3. die Ausbildung durchzuführen und
 
+seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
+
 (2) Im Orthopädieschuhmacher-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten und Kenntnisse als ganzheitliche Qualifikationen zu berücksichtigen:
 
 1. Kundenwünsche ermitteln, insbesondere unter Berücksichtigung ärztlicher Verordnungen, Kunden beraten, Serviceleistungen anbieten, Auftragsverhandlungen führen und Auftragsziele festlegen, Leistungen kalkulieren und Angebote erstellen, Verträge schließen,
@@ -124,13 +126,77 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (2) In jedem der folgenden Handlungsfelder ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Orthopädieschuhtechnik Der Prüfling soll nachweisen, dass er in der Lage ist, orthopädieschuhtechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden: a)Volumen chemischer Werk- und Hilfsstoffe berechnen,b)Konstruktionszeichnungen, insbesondere für Schaftmodelle nach verschiedenen Systemen, Modell- und Profilzeichnungen anfertigen, bewerten und korrigieren,c)Wirkungsweisen orthopädieschuhtechnischer Hilfsmittel beschreiben,d)vorgegebene podologische Befunde in orthopädieschuhtechnische Versorgungsvorschläge umsetzen,e)besondere Anforderungen an Materialien in der Orthopädieschuhtechnik verwendungsbezogen beschreiben und begründen; Volumen chemischer Werk- und Hilfsstoffe berechnen, Konstruktionszeichnungen, insbesondere für Schaftmodelle nach verschiedenen Systemen, Modell- und Profilzeichnungen anfertigen, bewerten und korrigieren, Wirkungsweisen orthopädieschuhtechnischer Hilfsmittel beschreiben, vorgegebene podologische Befunde in orthopädieschuhtechnische Versorgungsvorschläge umsetzen, besondere Anforderungen an Materialien in der Orthopädieschuhtechnik verwendungsbezogen beschreiben und begründen;
+1. Orthopädieschuhtechnik
 
-2. Orthopädieschuhtechnische Versorgung Der Prüfling soll nachweisen, dass er in der Lage ist, medizinische Grundlagen bei der orthopädieschuhtechnischen Versorgung umzusetzen und anzuwenden. Bei der Aufgabenstellung sollen jeweils mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden: a)den anatomischen, physiologischen und pathologischen Zustand der Stütz- und Bewegungsorgane für die orthopädieschuhtechnische Versorgung bewerten, Maßnahmen vorschlagen und begründen,b)orthopädieschuhtechnische Maßsysteme, insbesondere Tritt- und Spurmessung sowie elektronische Druckmessung beschreiben, unterschiedlichen Zwecken zuordnen und die Zuordnung begründen,c)Beinlängen- und Fußlängendifferenzen unter Berücksichtigung der aktiven und passiven Bewegungsorgane ermitteln,d)Bedeutung der Biomechanik bei der orthopädieschuhtechnischen Versorgung beschreiben,e)Konzepte zur Beratung von Kunden entwickeln, insbesondere unter Berücksichtigung unterschiedlicher medizinischer Indikationen; den anatomischen, physiologischen und pathologischen Zustand der Stütz- und Bewegungsorgane für die orthopädieschuhtechnische Versorgung bewerten, Maßnahmen vorschlagen und begründen, orthopädieschuhtechnische Maßsysteme, insbesondere Tritt- und Spurmessung sowie elektronische Druckmessung beschreiben, unterschiedlichen Zwecken zuordnen und die Zuordnung begründen, Beinlängen- und Fußlängendifferenzen unter Berücksichtigung der aktiven und passiven Bewegungsorgane ermitteln, Bedeutung der Biomechanik bei der orthopädieschuhtechnischen Versorgung beschreiben, Konzepte zur Beratung von Kunden entwickeln, insbesondere unter Berücksichtigung unterschiedlicher medizinischer Indikationen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, orthopädieschuhtechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden:
 
-3. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechniken sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, Instandhaltung und bei Dienstleistungen beurteilen,e)Arbeitspläne, Skizzen und technische Zeichnungen erarbeiten,f)Unteraufträge vergeben und kontrollieren,g)auftragsbezogenen Einsatz von Werkstoffen, Werkzeugen, Maschinen und Einrichtungen bestimmen und begründen; Instandhaltungsmaßnahmen von Werkzeugen, Maschinen und Einrichtungen beschreiben,h)Abrechnungssysteme darstellen sowie Abrechnungen durchführen, bewerten und korrigieren,i)Daten nach rechtlichen Vorschriften dokumentieren,j)Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechniken sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, Instandhaltung und bei Dienstleistungen beurteilen, Arbeitspläne, Skizzen und technische Zeichnungen erarbeiten, Unteraufträge vergeben und kontrollieren, auftragsbezogenen Einsatz von Werkstoffen, Werkzeugen, Maschinen und Einrichtungen bestimmen und begründen; Instandhaltungsmaßnahmen von Werkzeugen, Maschinen und Einrichtungen beschreiben, Abrechnungssysteme darstellen sowie Abrechnungen durchführen, bewerten und korrigieren, Daten nach rechtlichen Vorschriften dokumentieren, Vor- und Nachkalkulation durchführen;
+a) Volumen chemischer Werk- und Hilfsstoffe berechnen,
 
-4. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+b) Konstruktionszeichnungen, insbesondere für Schaftmodelle nach verschiedenen Systemen, Modell- und Profilzeichnungen anfertigen, bewerten und korrigieren,
+
+c) Wirkungsweisen orthopädieschuhtechnischer Hilfsmittel beschreiben,
+
+d) vorgegebene podologische Befunde in orthopädieschuhtechnische Versorgungsvorschläge umsetzen,
+
+e) besondere Anforderungen an Materialien in der Orthopädieschuhtechnik verwendungsbezogen beschreiben und begründen;
+
+2. Orthopädieschuhtechnische Versorgung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, medizinische Grundlagen bei der orthopädieschuhtechnischen Versorgung umzusetzen und anzuwenden. Bei der Aufgabenstellung sollen jeweils mehrere der unter den Buchstaben a bis e aufgeführten Qualifikationen verknüpft werden:
+
+a) den anatomischen, physiologischen und pathologischen Zustand der Stütz- und Bewegungsorgane für die orthopädieschuhtechnische Versorgung bewerten, Maßnahmen vorschlagen und begründen,
+
+b) orthopädieschuhtechnische Maßsysteme, insbesondere Tritt- und Spurmessung sowie elektronische Druckmessung beschreiben, unterschiedlichen Zwecken zuordnen und die Zuordnung begründen,
+
+c) Beinlängen- und Fußlängendifferenzen unter Berücksichtigung der aktiven und passiven Bewegungsorgane ermitteln,
+
+d) Bedeutung der Biomechanik bei der orthopädieschuhtechnischen Versorgung beschreiben,
+
+e) Konzepte zur Beratung von Kunden entwickeln, insbesondere unter Berücksichtigung unterschiedlicher medizinischer Indikationen;
+
+3. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechniken sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung, Instandhaltung und bei Dienstleistungen beurteilen,
+
+e) Arbeitspläne, Skizzen und technische Zeichnungen erarbeiten,
+
+f) Unteraufträge vergeben und kontrollieren,
+
+g) auftragsbezogenen Einsatz von Werkstoffen, Werkzeugen, Maschinen und Einrichtungen bestimmen und begründen; Instandhaltungsmaßnahmen von Werkzeugen, Maschinen und Einrichtungen beschreiben,
+
+h) Abrechnungssysteme darstellen sowie Abrechnungen durchführen, bewerten und korrigieren,
+
+i) Daten nach rechtlichen Vorschriften dokumentieren,
+
+j) Vor- und Nachkalkulation durchführen;
+
+4. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (3) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

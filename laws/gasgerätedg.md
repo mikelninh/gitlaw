@@ -2,7 +2,7 @@
 
 **Abkürzung:** GasgeräteDG
 **Ausfertigungsdatum:** 2019-04-18
-**Stand:** Geändert durch Art. 30 G v. 27.7.2021 I 3146
+**Stand:** Zuletzt geändert durch Art. 1 G v. 12.5.2026 I Nr. 140
 
 ---
 

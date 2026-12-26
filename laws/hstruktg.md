@@ -73,8 +73,7 @@ Bei der Anwendung der §§ 17 und 18 des Bundespolizeibeamtengesetzes gilt Artik
 
 Für die bei Inkrafttreten dieses Gesetzes vorhandenen Versorgungsempfänger bleibt der Ruhegehaltssatz unberührt.
 
-## Art 8: Gesetz über die Bundesanstalt für
-Flugsicherung
+## Art 8: Gesetz über die Bundesanstalt für Flugsicherung
 
 ### § 1
 
@@ -130,9 +129,7 @@ Für die in Artikel 9 § 2 bestimmten Berufssoldaten gilt § 26 Abs. 2 des Solda
 
 Die §§ 1 bis 6 gelten nicht im Land Berlin.
 
-## Art 17: Reichsversicherungsordnung,
-Angestelltenversicherungsgesetz, Reichsknappschaftsgesetz,
-Gesetz über die Krankenversicherung der Landwirte
+## Art 17: Reichsversicherungsordnung, Angestelltenversicherungsgesetz, Reichsknappschaftsgesetz, Gesetz über die Krankenversicherung der Landwirte
 
 ### (XXXX) §§ 1 bis 4
 
@@ -154,8 +151,7 @@ Gesetz über die Krankenversicherung der Landwirte
 
 Für laufende Leistungen, die bei Inkrafttreten dieses Gesetzes nach den §§ 31 bis 35 des Bundessozialhilfegesetzes gewährt werden, gilt § 141 des Bundessozialhilfegesetzes entsprechend.
 
-## Art 23: Kohlerechtliche Vorschriften über
-Abfindungsgeld
+## Art 23: Kohlerechtliche Vorschriften über Abfindungsgeld
 
 ### § 1
 
@@ -168,6 +164,8 @@ Abfindungsgeld
 1. deren Arbeitsverhältnis vor dem 1. Oktober 1975 gekündigt worden ist oder vor dem 1. Januar 1976 endet oder
 
 2. die aus Anlaß einer Stillegungsmaßnahme entlassen werden, die vor dem 1. Oktober 1975 begonnen worden ist.
+
+Eine Stillegungsmaßnahme gilt als begonnen, wenn auf Grund eines von dem Arbeitgeber gefaßten Stillegungsbeschlusses wesentliche, auf die Durchführung dieses Beschlusses gerichtete Maßnahmen rechtlicher, technischer oder organisatorischer Art getroffen worden sind.
 
 ## Art 24: Bundesversorgungsgesetz
 
@@ -196,7 +194,15 @@ Abweichend von § 1 treten in Kraft:
 
 1. Artikel 14 Nr. 2 mit Wirkung vom 1. Juli 1975,
 
-2. Artikel 18a)§ 1 Nr. 1 Buchstabe a, Nr. 3 und 10 sowie § 2 mit der Maßgabe, daß die darin bestimmten Änderungen bei der Berechnung der Förderungsbeträge für alle Bewilligungszeiträume zu berücksichtigen sind, die nach dem 31. Dezember 1975 beginnen, b)§ 1 Nr. 1 Buchstabe b nur für Auszubildende, die die andere Ausbildung (§ 7 Abs. 3 Bundesausbildungsförderungsgesetz) nach dem 31. März 1976 beginnen, c)§ 1 Nr. 7 mit Wirkung vom 1. August 1975, d)§ 1 Nr. 1 Buchstabe c sowie § 1 Nr. 2, 5, 6 und 8 am 1. April 1976, § 1 Nr. 1 Buchstabe a, Nr. 3 und 10 sowie § 2 mit der Maßgabe, daß die darin bestimmten Änderungen bei der Berechnung der Förderungsbeträge für alle Bewilligungszeiträume zu berücksichtigen sind, die nach dem 31. Dezember 1975 beginnen, § 1 Nr. 1 Buchstabe b nur für Auszubildende, die die andere Ausbildung (§ 7 Abs. 3 Bundesausbildungsförderungsgesetz) nach dem 31. März 1976 beginnen, § 1 Nr. 7 mit Wirkung vom 1. August 1975, § 1 Nr. 1 Buchstabe c sowie § 1 Nr. 2, 5, 6 und 8 am 1. April 1976,
+2. Artikel 18
+
+a) § 1 Nr. 1 Buchstabe a, Nr. 3 und 10 sowie § 2 mit der Maßgabe, daß die darin bestimmten Änderungen bei der Berechnung der Förderungsbeträge für alle Bewilligungszeiträume zu berücksichtigen sind, die nach dem 31. Dezember 1975 beginnen,
+
+b) § 1 Nr. 1 Buchstabe b nur für Auszubildende, die die andere Ausbildung (§ 7 Abs. 3 Bundesausbildungsförderungsgesetz) nach dem 31. März 1976 beginnen,
+
+c) § 1 Nr. 7 mit Wirkung vom 1. August 1975,
+
+d) § 1 Nr. 1 Buchstabe c sowie § 1 Nr. 2, 5, 6 und 8 am 1. April 1976,
 
 3. Artikel 20 und Artikel 21 am 1. Dezember 1975,
 

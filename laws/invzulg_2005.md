@@ -2,7 +2,7 @@
 
 **Abkürzung:** InvZulG 2005
 **Ausfertigungsdatum:** 2004-03-17
-**Stand:** Neugefasst durch Bek. v. 30.9.2005 I 2961
+**Hinweis:** Neugefasst durch Bek. v. 30.9.2005 I 2961; Das G ist gem. § 10 iVm Bek. v. 6.4.2005 I 1059 u. v. 19.8.2005 I 2514 mWv 24.1.2005 in Kraft getreten
 
 ---
 
@@ -21,6 +21,28 @@
 2. in einer Betriebsstätte eines Betriebs des verarbeitenden Gewerbes oder eines Betriebs der produktionsnahen Dienstleistungen im Fördergebiet verbleiben,
 
 3. in jedem Jahr zu nicht mehr als 10 vom Hundert privat genutzt werden
+
+und soweit es sich um Erstinvestitionen im Sinne des Absatzes 3 handelt. Wird ein nach Satz 1 begünstigtes Wirtschaftsgut von einem Betrieb, der nicht zum verarbeitenden Gewerbe oder den produktionsnahen Dienstleistungen gehört, zur Nutzung überlassen, hat der Anspruchsberechtigte durch eine Bescheinigung der zuständigen Bewilligungsbehörde für die Gewährung von Investitionszuschüssen im Rahmen der Gemeinschaftsaufgabe "Verbesserung der regionalen Wirtschaftsstruktur für die gewerbliche Wirtschaft" nachzuweisen, dass die Investitionszulage in vollem Umfang auf das Nutzungsentgelt angerechnet worden ist. Als eine Privatnutzung im Sinne des Satzes 1 Nr. 3 gilt auch die Verwendung von Wirtschaftsgütern, die zu einer verdeckten Gewinnausschüttung nach § 8 Abs. 3 des Körperschaftsteuergesetzes führt. Ersetzt der Anspruchsberechtigte ein begünstigtes bewegliches Wirtschaftsgut vor Ablauf des Fünfjahreszeitraums durch ein mindestens gleichwertiges neues abnutzbares bewegliches Wirtschaftsgut, ist Satz 1 Nr. 1 bis 3 mit der Maßgabe anzuwenden, dass für die verbleibende Zeit des Fünfjahreszeitraums das Ersatzwirtschaftsgut an die Stelle des begünstigten beweglichen Wirtschaftsguts tritt. Nicht begünstigt sind geringwertige Wirtschaftsgüter im Sinne des § 6 Abs. 2 des Einkommensteuergesetzes, Luftfahrzeuge und Personenkraftwagen. Beträgt die betriebsgewöhnliche Nutzungsdauer des begünstigten beweglichen Wirtschaftsguts weniger als fünf Jahre, tritt diese Nutzungsdauer an die Stelle des Zeitraums von fünf Jahren. Betriebe der produktionsnahen Dienstleistungen sind die folgenden Betriebe:
+
+a) Betriebe der Datenverarbeitung und Datenbanken,
+
+b) Betriebe der Forschung und Entwicklung,
+
+c) Betriebe der Markt- und Meinungsforschung,
+
+d) Ingenieurbüros für bautechnische Gesamtplanung,
+
+e) Ingenieurbüros für technische Fachplanung,
+
+f) Büros für Industrie-Design,
+
+g) Betriebe der technischen, physikalischen und chemischen Untersuchung,
+
+h) Betriebe der Werbung und
+
+i) Betriebe des fotografischen Gewerbes.
+
+Hat ein Betrieb Betriebsstätten im Fördergebiet und außerhalb des Fördergebiets, gelten für die Einordnung des Betriebs in das verarbeitende Gewerbe oder in die produktionsnahen Dienstleistungen die gesamten Betriebsstätten im Fördergebiet als ein Betrieb. Satz 1 gilt nur, soweit in den sensiblen Sektoren, die in der Anlage 1 zu diesem Gesetz aufgeführt sind, die Förderfähigkeit nicht ausgeschlossen ist. Das Bundesministerium der Finanzen wird ermächtigt, zur Durchführung der von den Organen der Europäischen Gemeinschaften erlassenen Rechtsvorschriften die Liste der sensiblen Sektoren im Sinne des Satzes 9 (Anlage 1 zu diesem Gesetz), in denen die Europäische Kommission die Förderfähigkeit ganz oder teilweise ausgeschlossen hat, durch Rechtsverordnung mit Zustimmung des Bundesrates anzupassen.
 
 (2) Begünstigte Investitionen sind die Anschaffung neuer Gebäude, Eigentumswohnungen, im Teileigentum stehender Räume und anderer Gebäudeteile, die selbständige unbewegliche Wirtschaftsgüter sind (Gebäude), bis zum Ende des Jahres der Fertigstellung sowie die Herstellung neuer Gebäude, soweit die Gebäude mindestens fünf Jahre nach ihrer Anschaffung oder Herstellung in einem Betrieb des verarbeitenden Gewerbes oder in einem Betrieb der produktionsnahen Dienstleistungen im Sinne des Absatzes 1 verwendet werden und soweit es sich um Erstinvestitionen handelt. Im Fall der Anschaffung kann Satz 1 nur angewendet werden, wenn kein anderer Anspruchsberechtigter für das Gebäude Investitionszulage in Anspruch nimmt. Absatz 1 Satz 9 gilt entsprechend.
 
@@ -44,6 +66,8 @@
 
 2. 15 vom Hundert der Bemessungsgrundlage, wenn es sich um Investitionen in Betriebsstätten im Randgebiet nach der Anlage 2 zu diesem Gesetz handelt.
 
+Bei Investitionen, auf die der multisektorale Regionalbeihilferahmen für große Investitionsvorhaben vom 13. Februar 2002 (ABl. EG Nr. C 70 S. 8), geändert durch die Mitteilung der Kommission vom 1. November 2003 (ABl. EU Nr. C 263 S. 3), anzuwenden ist, ist Satz 1 nur insoweit anzuwenden, als der jeweils beihilferechtlich geltende Regionalförderhöchstsatz durch die Gewährung von Investitionszulagen nicht überschritten wird.
+
 (7) Die Investitionszulage erhöht sich vorbehaltlich des Satzes 2 für den Teil der Bemessungsgrundlage, der auf Investitionen im Sinne des Absatzes 1 entfällt, wenn die beweglichen Wirtschaftsgüter während des Fünfjahreszeitraums in einem begünstigten Betrieb verbleiben, der zusätzlich die Begriffsdefinition für kleine und mittlere Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), erfüllt, auf
 
 1. 25 vom Hundert der Bemessungsgrundlage,
@@ -51,6 +75,8 @@
 2. 27,5 vom Hundert der Bemessungsgrundlage, wenn es sich um Investitionen in Betriebsstätten im Randgebiet nach der Anlage 2 zu diesem Gesetz handelt,
 
 3. 20 vom Hundert der Bemessungsgrundlage bei Investitionen in Betriebsstätten im Land Berlin und in Gemeinden des Landes Brandenburg, die zur Arbeitsmarktregion Berlin nach der Anlage 3 zu diesem Gesetz gehören.
+
+Absatz 6 Satz 2 gilt entsprechend.
 
 ### § 3 — Antrag auf Investitionszulage
 
@@ -68,9 +94,19 @@ Werden die in einem Betrieb im Sinne des § 2 erzielten Einkünfte nach § 180 A
 
 (2) Die Investitionszulage ist nach Ablauf des Wirtschaftsjahrs oder Kalenderjahrs festzusetzen. Die Investitionszulage für Investitionen, die zu einem großen Investitionsvorhaben gehören, das die Anmeldungsvoraussetzungen des multisektoralen Regionalbeihilferahmens für große Investitionsvorhaben vom 16. Dezember 1997 (ABl. EG 1998 Nr. C 107 S. 7), zuletzt geändert durch die Mitteilung der Kommission an die Mitgliedstaaten vom 11. August 2001 (ABl. EG Nr. C 226 S. 16), erfüllt, ist erst festzusetzen, wenn die Europäische Kommission die höchstzulässige Beihilfeintensität festgelegt hat. Die Investitionszulage für Investitionen, die zu einem Investitionsvorhaben gehören, das die Anmeldungsvoraussetzungen des multisektoralen Regionalbeihilferahmens für große Investitionsvorhaben vom 13. Februar 2002 (ABl. EG Nr. C 70 S. 8), geändert durch die Mitteilung der Kommission vom 1. November 2003 (ABl. EU Nr. C 263 S. 3), erfüllt, ist in den Fällen, in denen hiernach eine Einzelnotifizierung vorgeschrieben ist, erst nach Genehmigung durch die Europäische Kommission festzusetzen. Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Einzelnotifizierungspflichten zu regeln, die sich aus den von den Organen der Europäischen Gemeinschaften erlassenen Rechtsvorschriften ergeben. Die Investitionszulage ist der Europäischen Kommission zur Genehmigung vorzulegen und erst nach deren Genehmigung festzusetzen, wenn sie für Unternehmen bestimmt ist, die
 
-1. a)keine kleinen und mittleren Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), sind und b)als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 8. Juli 1999 (ABl. EG Nr. C 288 S. 2, 2000 Nr. C 121 S. 29) erhalten haben keine kleinen und mittleren Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), sind und als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 8. Juli 1999 (ABl. EG Nr. C 288 S. 2, 2000 Nr. C 121 S. 29) erhalten haben oder
+1. a) keine kleinen und mittleren Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), sind und
 
-2. a)keine kleinen Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), sind und b)als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 1. Oktober 2004 (ABl. EU Nr. C 244 S. 2) erhalten haben keine kleinen Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), sind und als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 1. Oktober 2004 (ABl. EU Nr. C 244 S. 2) erhalten haben
+b) als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 8. Juli 1999 (ABl. EG Nr. C 288 S. 2, 2000 Nr. C 121 S. 29) erhalten haben
+
+oder
+
+2. a) keine kleinen Unternehmen im Sinne der Empfehlung der Europäischen Kommission vom 3. April 1996 betreffend die Definition der kleinen und mittleren Unternehmen (ABl. EG Nr. L 107 S. 4), ersetzt durch die Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36), sind und
+
+b) als Unternehmen in Schwierigkeiten Umstrukturierungsbeihilfen im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" vom 1. Oktober 2004 (ABl. EU Nr. C 244 S. 2) erhalten haben
+
+und
+
+3. sich in der Umstrukturierungsphase befinden. Die Umstrukturierungsphase beginnt mit der Genehmigung des Umstrukturierungsplans im Sinne der "Leitlinien der Gemeinschaft für staatliche Beihilfen zur Rettung und Umstrukturierung von Unternehmen in Schwierigkeiten" und endet mit der vollständigen Durchführung des Umstrukturierungsplans.
 
 (3) Die Investitionszulage ist innerhalb eines Monats nach Bekanntgabe des Bescheids aus den Einnahmen an Einkommensteuer oder Körperschaftsteuer auszuzahlen.
 
@@ -96,6 +132,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, den Wortlaut dieses Gesetze
 
 ### Anlage 1 — (zu § 2 Abs. 1 Satz 9)
 
+Fundstelle des Originaltextes: BGBl I 2005, 2965
+
 Sensible Sektoren sind:
 
 1. Stahlindustrie (Multisektoraler Regionalbeihilferahmen vom 13. Februar 2002, geändert durch Mitteilung der Kommission vom 1. November 2003, ABl. EU Nr. C 263 S. 3, in Verbindung mit Anhang B),
@@ -114,4 +152,12 @@ Sensible Sektoren sind:
 
 ### Anlage 2 — (zu § 2 Abs. 6 Satz 1 Nr. 2 und Abs. 7 Satz 1 Nr. 2)
 
+Fundstelle des Originaltextes: BGBl I 2005, 2965
+
+Randgebiet sind nach dem Gebietsstand vom 1. Januar 2002 die folgenden Landkreise und kreisfreien Städte: Im Land Mecklenburg-Vorpommern: Landkreis Ostvorpommern, Landkreis Uecker-Randow, kreisfreie Stadt Greifswald, Landkreis Rügen, Landkreis Nordvorpommern, kreisfreie Stadt Stralsund, im Land Brandenburg: Landkreis Uckermark, Landkreis Spree-Neiße, kreisfreie Stadt Frankfurt (Oder), kreisfreie Stadt Cottbus, Landkreis Barnim soweit nicht Arbeitsmarktregion Berlin, Landkreis Märkisch-Oderland soweit nicht Arbeitsmarktregion Berlin, Landkreis Oder-Spree soweit nicht Arbeitsmarktregion Berlin, im Freistaat Sachsen: kreisfreie Stadt Görlitz, Landkreis Niederschlesischer Oberlausitzkreis, Landkreis Löbau-Zittau, Landkreis Kamenz, Landkreis Bautzen, kreisfreie Stadt Hoyerswerda, Landkreis Vogtlandkreis, kreisfreie Stadt Plauen, Landkreis Aue-Schwarzenberg, Landkreis Annaberg, Landkreis Mittlerer Erzgebirgskreis, Landkreis Freiberg, Landkreis Weißeritzkreis, Landkreis Sächsische Schweiz, Landkreis Zwickauer Land, kreisfreie Stadt Zwickau, Landkreis Stollberg, kreisfreie Stadt Chemnitz, Landkreis Mittweida, Landkreis Meißen, kreisfreie Stadt Dresden, im Freistaat Thüringen: Landkreis Saale-Orla-Kreis, Landkreis Greiz.
+
 ### Anlage 3 — (zu § 2 Abs. 7 Satz 1 Nr. 3)
+
+Fundstelle des Originaltextes: BGBl I 2005, 2966
+
+Die Arbeitsmarktregion Berlin sind nach dem Gebietsstand vom 1. Januar 2002 das Land Berlin und die folgenden Gemeinden und Städte des Landes Brandenburg: Im Landkreis Barnim: Ahrensfelde, Basdorf, Stadt Bernau, Blumberg, Eiche, Hirschfelde, Klosterfelde, Krummensee, Lanke, Lindenberg, Mehrow, Prenden, Rüdnitz, Schönerlinde, Schönfeld, Schönow, Schönwalde, Schwanebeck, Seefeld, Stolzenhagen (Amt Wandlitz), Tiefensee, Wandlitz, Stadt Werneuchen, Willmersdorf, Zepernick, im Landkreis Dahme-Spreewald: Bestensee, Bindow, Blossin, Brusendorf, Dannenreich, Diepensee, Dolgenbrodt, Eichwalde, Friedersdorf, Gallun, Gräbendorf, Großziethen, Gussow, Kablow, Kiekebusch, Kolberg, Stadt Königs Wusterhausen, Stadt Mittenwalde, Motzen, Niederlehme, Pätz, Prieros, Ragow, Schenkendorf, Schönefeld, Schulzendorf, Selchow, Senzig, Streganz, Telz, Töpchin, Waltersdorf (Amt Schönefeld), Waßmannsdorf, Wernsdorf, Wildau, Wolzig, Zeesen, Zernsdorf, Zeuthen, im Landkreis Havelland: Berge, Bergerdamm, Börnicke, Bredow, Brieselang, Dallgow-Döberitz, Etzin, Falkenrehde, Stadt Falkensee, Groß Behnitz, Grünefeld, Stadt Ketzin, Kienberg, Klein Behnitz, Lietzow, Markee, Stadt Nauen, Paaren im Glien, Pausin, Perwenitz, Retzow, Ribbeck, Schönwalde, Selbelang, Tietzow, Tremmen, Wachow, Wansdorf, Wustermark, Zachow, Zeestow, im Landkreis Märkisch-Oderland: Stadt Altlandsberg, Dahlwitz-Hoppegarten, Fredersdorf-Vogelsdorf, Hennickendorf, Herzfelde, Hönow, Lichtenow, Münchehofe, Neuenhagen bei Berlin, Petershagen/Eggersdorf, Rüdersdorf bei Berlin, im Landkreis Oberhavel: Birkenwerder, Freienhagen, Friedrichsthal, Germendorf, Glienicke/Nordbahn, Stadt Hennigsdorf, Hohen Neuendorf, Stadt Kremmen, Leegebruch, Lehnitz, Malz, Mühlenbeck, Nassenheide, Oberkrämer, Stadt Oranienburg, Schildow, Schmachtenhagen, Schönfließ, Stolpe, Stadt Velten, Wensickendorf, Zehlendorf, Zühlsdorf, im Landkreis Oder-Spree: Stadt Erkner, Gosen, Grünheide (Mark), Hangelsberg, Markgrafpieske, Mönchwinkel, Neu Zittau, Rauen, Schöneiche bei Berlin, Spreeau, Spreenhagen, Woltersdorf, kreisfreie Stadt Potsdam, im Landkreis Potsdam-Mittelmark: Stadt Beelitz, Bergholz-Rehbrücke, Bochow, Deetz, Derwitz, Fahlhorst, Fahrland, Fresdorf, Golm, Groß Glienicke, Groß Kreutz, Kleinmachnow, Krielow, Langerwisch, Marquardt, Michendorf, Neu Fahrland, Nudow, Philippsthal, Plötzin, Saarmund, Satzkorn, Schmergow, Schwielowsee, Seddiner See, Seeburg, Stahnsdorf, Stücken, Stadt Teltow, Töplitz, Tremsdorf, Uetz-Paaren, Stadt Werder (Havel), Wildenbruch, Wilhelmshorst, im Landkreis Teltow-Fläming: Blankenfelde, Dahlewitz, Glienick, Groß Kienitz, Groß Machnow, Groß Schulzendorf, Großbeeren, Jühnsdorf, Kallinchen, Lüdersdorf, Stadt Ludwigsfelde, Mahlow, Nächst Neuendorf, Nunsdorf, Rangsdorf, Schöneiche, Schönhagen, Thyrow, Stadt Trebbin, Stadt Zossen.

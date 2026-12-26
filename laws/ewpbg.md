@@ -3,6 +3,7 @@
 **Abkürzung:** EWPBG
 **Ausfertigungsdatum:** 2022-12-20
 **Stand:** Zuletzt geändert durch Art. 20 G v. 18.12.2025 I Nr. 347
+**Hinweis:** Das G ist gem. Art. 15 Abs. 1 G v. 20.12.2022 I 2560 iVm Bek. v. 28.12.2022 I 2894 mWv 24.12.2022 in Kraft getreten
 
 ---
 
@@ -18,45 +19,105 @@
 
 2. nach dem 28. Februar 2023 von mit leitungsgebundenem Erdgas belieferten Letztverbrauchern und Kunden von Wärme, für die Entlastungen nach den §§ 3 und 11 vorgesehen sind,
 
+und vor dem 1. Januar 2024 im Bundesgebiet verbraucht wurde.
+
 (2) Die Bundesregierung kann durch Rechtsverordnung nach § 39 Absatz 1 den zeitlichen Anwendungsbereich von Teil 2 Kapitel 1 und 2 bis zum Ablauf des 30. April 2024 verlängern.
 
 ### § 2 — Begriffsbestimmungen
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-1. Beauftragter eine vom Bundesministerium für Wirtschaft und Energie zu bestellende und bekannt zu machende, mit den ihr durch dieses Gesetz zugewiesenen Aufgaben betraute juristische Person des Privatrechts;
+1. Beauftragter
 
-2. durchschnittliche Beschaffungskosten der Betrag in Cent pro Kilowattstunde, der sich für einen Letztverbraucher aus der Summe der Gesamtbezugskosten aller Liefervereinbarungen im Sinne von § 7 Absatz 1 für einen Liefermonat geteilt durch die insgesamt vom Letztverbraucher in dem betreffenden Kalendermonat über alle Entnahmestellen verbrauchten Kilowattstunden ergibt; soweit der Letztverbraucher Finanzkontrakte ohne Lieferverpflichtung zur Absicherung seiner durchschnittlichen Beschaffungskosten abgeschlossen hat, sind diese bei der Ermittlung der Beschaffungskosten zu berücksichtigen; dabei sind auch solche Geschäfte zu berücksichtigen, die durch Gegengeschäfte aufgehoben werden;
+eine vom Bundesministerium für Wirtschaft und Energie zu bestellende und bekannt zu machende, mit den ihr durch dieses Gesetz zugewiesenen Aufgaben betraute juristische Person des Privatrechts;
 
-3. energieintensive Letztverbraucher oder Kunden Letztverbraucher oder Kunden, deren Energiebeschaffungskosten einschließlich der Beschaffungskosten für andere Energieerzeugnisse als Erdgas, Wärme und Strom sich nach ihren Geschäftsberichten a)für das Kalenderjahr 2021 auf mindestens 3 Prozent des Produktionswertes oder des Umsatzes belaufen oderb)für das erste Halbjahr des Kalenderjahres 2022 auf mindestens 6 Prozent des Produktionswertes oder des Umsatzes belaufen; für das Kalenderjahr 2021 auf mindestens 3 Prozent des Produktionswertes oder des Umsatzes belaufen oder für das erste Halbjahr des Kalenderjahres 2022 auf mindestens 6 Prozent des Produktionswertes oder des Umsatzes belaufen;
+2. durchschnittliche Beschaffungskosten
 
-4. Entlastungssumme die Summe aller staatlichen Beihilfen für Mehrkosten aufgrund des außergewöhnlich starken Anstiegs der Preise für Strom, Erdgas und Wärme, die vor dem 1. Januar 2024 gewährt und aufgrund des Befristeten Krisenrahmens für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 28. Oktober 2022 (ABl. C 426 vom 9.11.2022, S. 1) von der Europäischen Kommission genehmigt worden sind oder unter die von der Europäischen Kommission genehmigte Regelung zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft in Folge der Aggression Russlands gegen die Ukraine („BKR-Bundesregelung Kleinbeihilfen 2022“), BAnz AT 27.04.2022 B2, in der jeweils geltenden Fassung fallen; zu diesen Maßnahmen gehören insbesonderea)Entlastungsbeträge nach den Teilen 2 und 3a,b)Entlastungsbeträge nach dem Erdgas-Wärme-Soforthilfegesetz,c)Entlastungsbeträge nach dem Strompreisbremsegesetz,d)Beihilfen nach der Regelung des Bundesministeriums für Wirtschaft und Energie zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage der BKR-Bundesregelung Kleinbeihilfen 2022,e)Billigkeitsleistungen nach der Richtlinie des Bundesministeriums für Wirtschaft und Energie über die Gewährung von Billigkeitsleistungen zur temporären Kostendämpfung des Erdgas- und Strompreisanstiegs („Energiekostendämpfungsprogramm“) vom 12. Juli 2022 (BAnz AT 15.07.2022 B2) in der jeweils geltenden Fassung undf)alle weiteren Maßnahmen, die durch Bund, Länder oder Kommunen oder auf Grund einer Regelung des Bundes, eines Landes oder einer Kommune zu dem in dieser Nummer genannten Zweck gewährt worden sind; Entlastungsbeträge nach den Teilen 2 und 3a, Entlastungsbeträge nach dem Erdgas-Wärme-Soforthilfegesetz, Entlastungsbeträge nach dem Strompreisbremsegesetz, Beihilfen nach der Regelung des Bundesministeriums für Wirtschaft und Energie zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage der BKR-Bundesregelung Kleinbeihilfen 2022, Billigkeitsleistungen nach der Richtlinie des Bundesministeriums für Wirtschaft und Energie über die Gewährung von Billigkeitsleistungen zur temporären Kostendämpfung des Erdgas- und Strompreisanstiegs („Energiekostendämpfungsprogramm“) vom 12. Juli 2022 (BAnz AT 15.07.2022 B2) in der jeweils geltenden Fassung und alle weiteren Maßnahmen, die durch Bund, Länder oder Kommunen oder auf Grund einer Regelung des Bundes, eines Landes oder einer Kommune zu dem in dieser Nummer genannten Zweck gewährt worden sind;
+der Betrag in Cent pro Kilowattstunde, der sich für einen Letztverbraucher aus der Summe der Gesamtbezugskosten aller Liefervereinbarungen im Sinne von § 7 Absatz 1 für einen Liefermonat geteilt durch die insgesamt vom Letztverbraucher in dem betreffenden Kalendermonat über alle Entnahmestellen verbrauchten Kilowattstunden ergibt; soweit der Letztverbraucher Finanzkontrakte ohne Lieferverpflichtung zur Absicherung seiner durchschnittlichen Beschaffungskosten abgeschlossen hat, sind diese bei der Ermittlung der Beschaffungskosten zu berücksichtigen; dabei sind auch solche Geschäfte zu berücksichtigen, die durch Gegengeschäfte aufgehoben werden;
 
-5. Erdgaslieferant natürliche und juristische Personen, deren Geschäftstätigkeit ganz oder teilweise auf den Vertrieb von leitungsgebundenem Erdgas zum Zweck der Belieferung von Letztverbrauchern ausgerichtet ist;
+3. energieintensive Letztverbraucher oder Kunden
 
-6. krisenbedingte Energiemehrkosten die Energiemehrkosten nach dem 31. Januar 2022 und vor dem 1. Januar 2024 gegenüber den Referenzenergiekosten nach dem 31. Dezember 2020 und vor dem 1. Januar 2022 nach Anlage 1, die die Grundlage zur Errechnung des beihilferechtlich zulässigen Höchstwertes bilden, wobei, sofern für das Kalenderjahr 2021 keine Referenzenergiekosten 2021 mangels Verbrauch in diesem Zeitraum verfügbar sind, auf den jeweils einschlägigen Referenzenergiepreis nach § 9 Absatz 3 oder § 16 Absatz 3 abzustellen ist;
+Letztverbraucher oder Kunden, deren Energiebeschaffungskosten einschließlich der Beschaffungskosten für andere Energieerzeugnisse als Erdgas, Wärme und Strom sich nach ihren Geschäftsberichten
 
-7. Kunde der Vertragspartner eines Wärmeversorgungsunternehmens im Rahmen eines Wärmeliefervertrags, der die gelieferte Wärme zu eigenen Zwecken verbraucht oder seinem Mieter oder Pächter zur Nutzung zur Verfügung stellt;
+a) für das Kalenderjahr 2021 auf mindestens 3 Prozent des Produktionswertes oder des Umsatzes belaufen oder
 
-8. Letztverbraucher Letztverbraucher im Sinne des § 3 Nummer 70 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 3 des Gesetzes vom 8. Oktober 2022 (BGBl. I S. 1726) geändert worden ist;
+b) für das erste Halbjahr des Kalenderjahres 2022 auf mindestens 6 Prozent des Produktionswertes oder des Umsatzes belaufen;
 
-9. Lieferant Erdgaslieferant und Wärmeversorgungsunternehmen;
+4. Entlastungssumme
 
-10. Netzentnahme die Entnahme von leitungsgebundenem Erdgas oder Wärme aus einem Netz mit Ausnahme der Entnahme der jeweils nachgelagerten Netzebene;
+die Summe aller staatlichen Beihilfen für Mehrkosten aufgrund des außergewöhnlich starken Anstiegs der Preise für Strom, Erdgas und Wärme, die vor dem 1. Januar 2024 gewährt und aufgrund des Befristeten Krisenrahmens für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 28. Oktober 2022 (ABl. C 426 vom 9.11.2022, S. 1) von der Europäischen Kommission genehmigt worden sind oder unter die von der Europäischen Kommission genehmigte Regelung zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft in Folge der Aggression Russlands gegen die Ukraine („BKR-Bundesregelung Kleinbeihilfen 2022“), BAnz AT 27.04.2022 B2, in der jeweils geltenden Fassung fallen; zu diesen Maßnahmen gehören insbesondere
 
-11. Prüfbehörde die in der Rechtsverordnung nach § 48 Absatz 1 Nummer 1 des Strompreisbremsegesetzes bestimmte Behörde oder die jeweilige nach § 48a des Strompreisbremsegesetzes beliehene juristische Person des Privatrechts;
+a) Entlastungsbeträge nach den Teilen 2 und 3a,
 
-12. Prüfer ein Wirtschaftsprüfer, eine Wirtschaftsprüfungsgesellschaft, ein genossenschaftlicher Prüfungsverband, ein vereidigter Buchprüfer oder eine Buchprüfungsgesellschaft;
+b) Entlastungsbeträge nach dem Erdgas-Wärme-Soforthilfegesetz,
 
-13. Unternehmen jeder Rechtsträger, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb unter Beteiligung am allgemeinen wirtschaftlichen Verkehr betreibt;
+c) Entlastungsbeträge nach dem Strompreisbremsegesetz,
 
-14. Unternehmen, das im Fischerei- und Aquakultursektor tätig ist jedes Unternehmen, dessen Tätigkeit die Erzeugung oder Verarbeitung und Vermarktung von Erzeugnissen der Fischerei oder der Aquakultur beinhaltet; dabei sind a)Erzeugnisse der Aquakulturaquatische Organismen in jeder Phase ihres Lebenszyklus, die aus Aquakulturanlagen stammen, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates undb)Erzeugnisse der Fischereiaquatische Organismen, die eingesammelt oder gefangen werden, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates; Erzeugnisse der Aquakultur aquatische Organismen in jeder Phase ihres Lebenszyklus, die aus Aquakulturanlagen stammen, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates und Erzeugnisse der Fischerei aquatische Organismen, die eingesammelt oder gefangen werden, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates;
+d) Beihilfen nach der Regelung des Bundesministeriums für Wirtschaft und Energie zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage der BKR-Bundesregelung Kleinbeihilfen 2022,
 
-15. Unternehmen, das in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig ist jedes Unternehmen, dessen Tätigkeit in der Erzeugung von in Anhang I des Vertrags über die Arbeitsweise der Europäischen Union aufgeführten Erzeugnissen des Bodens und der Viehzucht, ohne weitere Vorgänge, die die Beschaffenheit solcher Erzeugnisse verändern, besteht;
+e) Billigkeitsleistungen nach der Richtlinie des Bundesministeriums für Wirtschaft und Energie über die Gewährung von Billigkeitsleistungen zur temporären Kostendämpfung des Erdgas- und Strompreisanstiegs („Energiekostendämpfungsprogramm“) vom 12. Juli 2022 (BAnz AT 15.07.2022 B2) in der jeweils geltenden Fassung und
 
-16. verbundene Unternehmen Unternehmen, die zueinander in einer der in Artikel 3 Absatz 3 des Anhangs I der Verordnung (EU) Nr. 651/2014 der Europäischen Kommission vom 17. Juni 2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union (ABl. L 187 vom 26.6.2014, S. 1), die zuletzt durch die Verordnung (EU) 2021/1237 (ABl. L 270 vom 29.7.2021, S. 39) geändert worden ist, genannten Beziehung stehen;
+f) alle weiteren Maßnahmen, die durch Bund, Länder oder Kommunen oder auf Grund einer Regelung des Bundes, eines Landes oder einer Kommune zu dem in dieser Nummer genannten Zweck gewährt worden sind;
 
-17. Wärmeversorgungsunternehmen Unternehmen, das gewerblich Wärme an einen Kunden liefert.
+5. Erdgaslieferant
+
+natürliche und juristische Personen, deren Geschäftstätigkeit ganz oder teilweise auf den Vertrieb von leitungsgebundenem Erdgas zum Zweck der Belieferung von Letztverbrauchern ausgerichtet ist;
+
+6. krisenbedingte Energiemehrkosten
+
+die Energiemehrkosten nach dem 31. Januar 2022 und vor dem 1. Januar 2024 gegenüber den Referenzenergiekosten nach dem 31. Dezember 2020 und vor dem 1. Januar 2022 nach Anlage 1, die die Grundlage zur Errechnung des beihilferechtlich zulässigen Höchstwertes bilden, wobei, sofern für das Kalenderjahr 2021 keine Referenzenergiekosten 2021 mangels Verbrauch in diesem Zeitraum verfügbar sind, auf den jeweils einschlägigen Referenzenergiepreis nach § 9 Absatz 3 oder § 16 Absatz 3 abzustellen ist;
+
+7. Kunde
+
+der Vertragspartner eines Wärmeversorgungsunternehmens im Rahmen eines Wärmeliefervertrags, der die gelieferte Wärme zu eigenen Zwecken verbraucht oder seinem Mieter oder Pächter zur Nutzung zur Verfügung stellt;
+
+8. Letztverbraucher
+
+Letztverbraucher im Sinne des § 3 Nummer 70 des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 3 des Gesetzes vom 8. Oktober 2022 (BGBl. I S. 1726) geändert worden ist;
+
+9. Lieferant
+
+Erdgaslieferant und Wärmeversorgungsunternehmen;
+
+10. Netzentnahme
+
+die Entnahme von leitungsgebundenem Erdgas oder Wärme aus einem Netz mit Ausnahme der Entnahme der jeweils nachgelagerten Netzebene;
+
+11. Prüfbehörde
+
+die in der Rechtsverordnung nach § 48 Absatz 1 Nummer 1 des Strompreisbremsegesetzes bestimmte Behörde oder die jeweilige nach § 48a des Strompreisbremsegesetzes beliehene juristische Person des Privatrechts;
+
+12. Prüfer
+
+ein Wirtschaftsprüfer, eine Wirtschaftsprüfungsgesellschaft, ein genossenschaftlicher Prüfungsverband, ein vereidigter Buchprüfer oder eine Buchprüfungsgesellschaft;
+
+13. Unternehmen
+
+jeder Rechtsträger, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb unter Beteiligung am allgemeinen wirtschaftlichen Verkehr betreibt;
+
+14. Unternehmen, das im Fischerei- und Aquakultursektor tätig ist
+
+jedes Unternehmen, dessen Tätigkeit die Erzeugung oder Verarbeitung und Vermarktung von Erzeugnissen der Fischerei oder der Aquakultur beinhaltet; dabei sind
+
+a) Erzeugnisse der Aquakultur
+
+aquatische Organismen in jeder Phase ihres Lebenszyklus, die aus Aquakulturanlagen stammen, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates und
+
+b) Erzeugnisse der Fischerei
+
+aquatische Organismen, die eingesammelt oder gefangen werden, oder davon abgeleitete Erzeugnisse gemäß Anhang I der Verordnung (EU) Nr. 1379/2013 des Europäischen Parlaments und des Rates vom 11. Dezember 2013 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur, zur Änderung der Verordnungen (EG) Nr. 1184/2006 und (EG) Nr. 1224/2009 des Rates und zur Aufhebung der Verordnung (EG) Nr. 104/2000 des Rates;
+
+15. Unternehmen, das in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig ist
+
+jedes Unternehmen, dessen Tätigkeit in der Erzeugung von in Anhang I des Vertrags über die Arbeitsweise der Europäischen Union aufgeführten Erzeugnissen des Bodens und der Viehzucht, ohne weitere Vorgänge, die die Beschaffenheit solcher Erzeugnisse verändern, besteht;
+
+16. verbundene Unternehmen
+
+Unternehmen, die zueinander in einer der in Artikel 3 Absatz 3 des Anhangs I der Verordnung (EU) Nr. 651/2014 der Europäischen Kommission vom 17. Juni 2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrages über die Arbeitsweise der Europäischen Union (ABl. L 187 vom 26.6.2014, S. 1), die zuletzt durch die Verordnung (EU) 2021/1237 (ABl. L 270 vom 29.7.2021, S. 39) geändert worden ist, genannten Beziehung stehen;
+
+17. Wärmeversorgungsunternehmen
+
+Unternehmen, das gewerblich Wärme an einen Kunden liefert.
 
 ## Kapitel 1: Entlastung der mit leitungsgebundenem Erdgas belieferten Letztverbraucher
 
@@ -71,6 +132,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 3. er eine zugelassene Pflege-, Vorsorge- oder Rehabilitationseinrichtung oder Kindertagesstätte, eine andere Einrichtung der Kinder- und Jugendhilfe oder Altenhilfe ist, die im Aufgabenbereich des Sozialgesetzbuches soziale Leistungen erbringt oder
 
 4. er eine Einrichtung der medizinischen Rehabilitation, eine Einrichtung der beruflichen Rehabilitation, eine Werkstatt für Menschen mit Behinderungen oder ein anderer Leistungsanbieter oder Leistungserbringer der Eingliederungshilfe nach Teil 2 des Neunten Buches Sozialgesetzbuch vom 23. Dezember 2016 (BGBl. I S. 3234), das zuletzt durch Artikel 13 des Gesetzes vom 24. Juni 2022 (BGBl. I S. 959) geändert worden ist, ist.
+
+Die Verpflichtungen nach den Sätzen 1 und 2 bestehen nicht, sofern der Letztverbraucher ein zugelassenes Krankenhaus ist. Ferner besteht die Verpflichtung nach den Sätzen 1 und 2 nicht, soweit der Letztverbraucher leitungsgebundenes Erdgas für den kommerziellen Betrieb von Strom- und Wärmeerzeugungsanlagen bezieht. Letztverbraucher, die eine Anlage zur Kraft-Wärme-Kopplung nach § 2 Nummer 13 und 14 des Kraft-Wärme-Kopplungsgesetzes betreiben, sind von Satz 5 ausgenommen. Die Entlastung von Letztverbrauchern, denen gegenüber die Verpflichtungen nach den Sätzen 1 und 2 nicht bestehen, erfolgt nach Maßgabe der §§ 6 und 7.
 
 (2) Ein Letztverbraucher, der im Wege einer registrierenden Leistungsmessung mit leitungsgebundenem Erdgas beliefert wird und gegenüber dem nach Absatz 1 Satz 3 eine Verpflichtung des Erdgaslieferanten besteht, muss seinem Erdgaslieferanten zur Klärung seiner Anspruchsberechtigung nach Absatz 1 in Textform mitteilen, dass die Voraussetzungen hierfür vorliegen. Eine Mitteilung nach Satz 1 ist entbehrlich, wenn ein Letztverbraucher seinem Erdgaslieferanten bereits eine Mitteilung nach § 2 Absatz 1 Satz 5 des Erdgas-Wärme-Soforthilfegesetzes gemacht hat. Wechselt ein Letztverbraucher den Erdgaslieferanten, hat er seinem neuen Erdgaslieferanten unverzüglich nach Vertragsschluss unter Vorlage geeigneter Unterlagen die Voraussetzungen für eine Anspruchsberechtigung nach Absatz 1 mitzuteilen.
 
@@ -88,7 +151,17 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 1. für Entnahmestellen, die der Erzeugung, Umwandlung oder Verteilung von Energie dienen, soweit die Entlastungssumme des Unternehmens über 2 Millionen Euro liegt, oder
 
-2. wenn und solange die Europäische Union gegen sie Sanktionen verhängt hat; dies bezieht sich auf a)Personen, Organisationen oder Einrichtungen, die in den Rechtsakten der Europäischen Union, mit denen diese Sanktionen verhängt wurden, ausdrücklich genannt sind,b)Unternehmen, die im Eigentum oder unter der Kontrolle von Personen, Organisationen oder Einrichtungen stehen, gegen die die Europäische Union Sanktionen verhängt hat, undc)Unternehmen, die in Wirtschaftszweigen tätig sind, gegen die die Europäische Union Sanktionen verhängt hat, soweit Beihilfen die Ziele der betreffenden Sanktionen untergraben würden. Personen, Organisationen oder Einrichtungen, die in den Rechtsakten der Europäischen Union, mit denen diese Sanktionen verhängt wurden, ausdrücklich genannt sind, Unternehmen, die im Eigentum oder unter der Kontrolle von Personen, Organisationen oder Einrichtungen stehen, gegen die die Europäische Union Sanktionen verhängt hat, und Unternehmen, die in Wirtschaftszweigen tätig sind, gegen die die Europäische Union Sanktionen verhängt hat, soweit Beihilfen die Ziele der betreffenden Sanktionen untergraben würden.
+2. wenn und solange die Europäische Union gegen sie Sanktionen verhängt hat; dies bezieht sich auf
+
+a) Personen, Organisationen oder Einrichtungen, die in den Rechtsakten der Europäischen Union, mit denen diese Sanktionen verhängt wurden, ausdrücklich genannt sind,
+
+b) Unternehmen, die im Eigentum oder unter der Kontrolle von Personen, Organisationen oder Einrichtungen stehen, gegen die die Europäische Union Sanktionen verhängt hat, und
+
+c) Unternehmen, die in Wirtschaftszweigen tätig sind, gegen die die Europäische Union Sanktionen verhängt hat, soweit Beihilfen die Ziele der betreffenden Sanktionen untergraben würden.
+
+Wenn ein Letztverbraucher die Voraussetzungen nach Satz 1 Nummer 1 oder 2 erfüllt, muss er dies seinem Erdgaslieferanten unverzüglich vor der Inanspruchnahme eines Entlastungsbetrags mitteilen. Satz 1 Nummer 1 ist nicht anzuwenden auf Entnahmestellen, die dem Betrieb einer Anlage zur Kraft-Wärme-Kopplung nach § 2 Nummer 13 und 14 des Kraft-Wärme-Kopplungsgesetzes dienen und leitungsgebundenes Erdgas nicht ausschließlich für den kommerziellen Betrieb dieser Anlage verwenden.
+
+> (+++ § 3 Abs. 3 bis 5: Zur Anwendung vgl. § 6 Abs. 2 +++) (+++ § 3 Abs. 5: Zur Anwendung vgl. § 7 Abs. 4, § 11 Abs. 6, § 14 Abs. 3 +++)
 
 ### § 4 — Vorgaben zur Gestaltung von Erdgaslieferverträgen; Informationspflichten der Erdgaslieferanten
 
@@ -99,6 +172,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 2. die Änderung des Grundpreises vor dem 1. Dezember 2022 gegenüber dem Letztverbraucher angekündigt worden ist, oder
 
 3. eine Absenkung des Grundpreises erfolgt, sofern der Grundpreis nach der Absenkung den Betrag von 60 Euro im Jahr oder von 5 Euro im Monat pro Entnahmestelle des Letztverbrauchers nicht unterschreitet.
+
+Eine Vereinbarung über den Grundpreis ist unwirksam, soweit darin ein anderer Grundpreis vereinbart wurde, als nach den Sätzen 1 und 2 vereinbart werden durfte.
 
 (2) Der Erdgaslieferant darf im Zusammenhang mit einem Vertrag über die Belieferung eines Letztverbrauchers mit leitungsgebundenem Erdgas, den er im Zeitraum vom 24. Dezember 2022 bis zum Ablauf des zeitlichen Anwendungsbereichs dieses Gesetzes nach § 1 mit einem Letztverbraucher schließt und zumindest zeitweise einen Arbeitspreis über dem Referenzpreis nach § 9 Absatz 3 vorsieht, weder unmittelbare noch mittelbare Vergünstigungen oder Zugaben gewähren, die insgesamt einen Wert von 50 Euro oder, sofern eine Zugabe der Energieeinsparung oder der Erhöhung der Energieeffizienz dient, 100 Euro pro Entnahmestelle des Letztverbrauchers, die der Erdgastlieferant beliefert, überschreiten. Eine mittelbare Vergünstigung liegt auch vor, wenn eine Vergünstigung oder Zugabe von einem Dritten, insbesondere von dem Betreiber eines Vergleichsinstruments gewährt wird. Ein Zuwiderhandeln stellt einen Rechtsbruch im Sinne des § 3a des Gesetzes gegen den unlauteren Wettbewerb dar.
 
@@ -132,6 +207,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 6. eine vom Letztverbraucher selbst veranlasste Zahlung im Zuge der nächsten Rechnung nach den §§ 40 bis 40c des Energiewirtschaftsgesetzes verrechnet.
 
+Ist vertraglich keine Abschlagszahlung oder Vorauszahlung vereinbart, ist der auf den Monat Januar oder Februar 2023 entfallende Entlastungsbetrag mit der nächsten Rechnung nach den §§ 40 bis 40c des Energiewirtschaftsgesetzes auszugleichen.
+
 ### § 6 — Entlastung weiterer, mit leitungsgebundenem Erdgas belieferter Letztverbraucher
 
 (1) Jeder Erdgaslieferant ist verpflichtet, dem von ihm am ersten Tag eines Kalendermonats mit leitungsgebundenem Erdgas belieferten, in Satz 4 bezeichneten Letztverbraucher, dem gegenüber er nicht bereits nach § 3 zur Entlastung verpflichtet ist, im Zeitraum vom 1. Januar 2023 bis zum Ablauf des zeitlichen Anwendungsbereichs dieses Gesetzes nach § 1 für jeden Kalendermonat einen nach § 8 ermittelten Entlastungsbetrag gutzuschreiben. Endet oder beginnt die Belieferung eines Letztverbrauchers mit leitungsgebundenem Erdgas während eines Kalendermonats, hat der jeweilige Erdgaslieferant dem Letztverbraucher den Entlastungsbetrag für diesen Kalendermonat anteilig gutzuschreiben und in der nächsten Rechnung zu berücksichtigen. Der Erdgaslieferant hat den Entlastungsbetrag in der Rechnung transparent als Kostenentlastung auszuweisen. Die Verpflichtung nach den Sätzen 1 bis 3 besteht gegenüber mit leitungsgebundenem Erdgas belieferten Entnahmestellen von Letztverbrauchern,
@@ -139,6 +216,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 1. wenn deren Jahresverbrauch mehr als 1 500 000 Kilowattstunden beträgt und sie keinen Anspruch auf eine Entlastung nach § 3 Absatz 1 haben oder
 
 2. die ein zugelassenes Krankenhaus sind.
+
+Die Verpflichtung nach den Sätzen 1 bis 3 besteht nicht, soweit der Letztverbraucher leitungsgebundenes Erdgas für den kommerziellen Betrieb von Strom- und Wärmeerzeugungsanlagen bezieht. Letztverbraucher, die eine Anlage zur Kraft-Wärme-Kopplung nach § 2 Nummer 13 und 14 des Kraft-Wärme-Kopplungsgesetzes betreiben, sind von Satz 5 ausgenommen.
 
 (2) § 3 Absatz 3 bis 5 ist entsprechend anzuwenden.
 
@@ -157,6 +236,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 (6) § 27 ist mit der Maßgabe entsprechend anzuwenden, dass ab dem 3. August 2023 anstelle des Lieferanten dem Letztverbraucher der Missbrauch verboten ist und in § 27 Absatz 1 Satz 2 anstelle der Arbeitspreise auf die Brutto-Beschaffungskosten abzustellen ist.
 
 ### § 8 — Ermittlung des Entlastungsbetrags für leitungsgebundenes Erdgas
+
+(1) Der monatliche Entlastungsbetrag ergibt sich für jede Entnahmestelle als Produkt aus dem Differenzbetrag nach § 9 und dem Entlastungskontingent nach § 10, gedeckelt durch die jeweils geltende Höchstgrenze nach § 18, und sodann geteilt durch zwölf. Wird der Letztverbraucher über mehrere Entnahmestellen beliefert, kann der Entlastungsbetrag von dem Letztverbraucher durch Erklärung gegenüber dem Lieferanten anteilig auf seine Entnahmestellen verteilt werden.
 
 (2) Der Entlastungsbetrag ist unter dem Vorbehalt der Rückforderung zu gewähren. Der Vorbehalt ist mit der Wertstellung des Ausgleichs der Abrechnung für das Kalenderjahr 2023 nach § 20 erfüllt. Abweichend von Satz 2 besteht in den Fällen des § 29 Absatz 1 Satz 2 der Vorbehalt einer Rückforderung nach § 29 Absatz 4 fort.
 
@@ -200,6 +281,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 3. KWK-Nettostromerzeugung, die an Dritte veräußert und nicht für eigene Zwecke verwendet wird, wobei das Produkt aus dem Anteil der KWK-Nettostromerzeugung, die veräußert wird, an der gesamten KWK-Nettostromerzeugung und der Gasmenge maßgeblich ist, die nach Einhaltung der allgemein anerkannten Regeln der Technik auf die KWK-Nettostromerzeugung entfällt.
 
+Die Einhaltung der allgemein anerkannten Regeln der Technik wird vermutet, wenn die Berechnung nach den Grundlagen und Rechenmethoden der Nummern 4 bis 6 und 8 des Arbeitsblattes FW 308 „Zertifizierung von KWK-Anlagen – Ermittlung des KWK-Stromes“ des AGFW/Energieeffizienzverband für Wärme, Kälte und KWK e. V. (Bundesanzeiger vom 19. Oktober 2015, Nichtamtlicher Teil, Institutionelle Veröffentlichungen) erstellt wurde. Ein Letztverbraucher im Sinne von Satz 1 ist verpflichtet, seinen Lieferanten über die Mengen nach Satz 1 in Textform bis zum 31. Mai 2023 oder, falls leitungsgebundenes Erdgas zum Betrieb einer KWK-Anlage nach § 2 Nummer 13 und 14 des Kraft-Wärme-Kopplungsgesetzes erstmals danach bezogen wird oder die erforderlichen Informationen erst danach vorliegen, unverzüglich hierüber zu informieren. Abweichend von Satz 3 ist ein Letztverbraucher im Sinne des § 7 Absatz 2 Satz 3 verpflichtet, anstelle seines Lieferanten seinen Messstellenbetreiber zu informieren. Sofern Letztverbraucher die Pflicht nach den Sätzen 3 oder 4 noch nicht erfüllt haben, beträgt die nach den Absätzen 1 bis 3 zugrunde zu legende Jahresverbrauchsmenge des bezogenen leitungsgebundenen Erdgases null. Wird die Pflicht nach den Sätzen 3 oder 4 fristgerecht erfüllt, so ist die vorläufige Reduktion der Jahresverbrauchsmenge nach Satz 5 rückwirkend zu korrigieren. Wird die Pflicht nach den Sätzen 3 oder 4 erst nach Fristablauf erfüllt, so ist die vorläufige Reduktion der Jahresverbrauchsmenge nach Satz 5 nur hinsichtlich zukünftiger Kalendermonate zu korrigieren, dabei bleibt für vergangene und bereits begonnene Kalendermonate die vorläufige Reduktion der Jahresverbrauchsmenge nach Satz 5 bestehen.
+
 ## Kapitel 2: Entlastung der Kunden von Wärmeversorgungsunternehmen
 
 ### § 11 — Entlastung mit Wärme belieferter Kunden
@@ -213,6 +296,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 3. der eine zugelassene Pflege-, Vorsorge- oder Rehabilitationseinrichtung oder Kindertagesstätte und andere Einrichtung der Kinder- und Jugendhilfe ist, die im Aufgabenbereich des Sozialgesetzbuches soziale Leistungen erbringt oder
 
 4. der eine Einrichtung der medizinischen Rehabilitation, eine Einrichtung der beruflichen Rehabilitation, eine Werkstatt für Menschen mit Behinderungen oder ein anderer Leistungsanbieter oder Leistungserbringer der Eingliederungshilfe nach Teil 2 des Neunten Buches Sozialgesetzbuch ist.
+
+Die Verpflichtung nach den Sätzen 1 bis 3 besteht nicht, sofern der Kunde ein zugelassenes Krankenhaus ist.
 
 (2) Zusätzlich zur Entlastung nach Absatz 1 ist das Wärmeversorgungsunternehmen verpflichtet, dem Kunden einen einmaligen Entlastungsbetrag gutzuschreiben, der nach § 13 ermittelt wird.
 
@@ -243,6 +328,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 3. dem Kunden vor dem 1. Dezember 2022 angekündigt worden ist, oder
 
 4. eine Absenkung des Grundpreises bewirkt, sofern der Grundpreis nach der Absenkung den Nettobetrag von 96 Euro im Jahr oder von 8 Euro im Monat pro Entnahmestelle nicht unterschreitet.
+
+Eine Vereinbarung über den Grundpreis ist unwirksam, soweit darin ein anderer Grundpreis vereinbart wurde, als nach den Sätzen 1 und 2 vereinbart werden durfte.
 
 (2) Das Wärmeversorgungsunternehmen darf im Zusammenhang mit einem Vertrag über die Belieferung eines Kunden mit Wärme, den es im Zeitraum vom 24. Dezember 2022 bis zum Ablauf des zeitlichen Anwendungsbereichs dieses Gesetzes nach § 1 mit einem Kunden schließt und der zumindest zeitweise einen Arbeitspreis über dem Referenzpreis nach § 16 Absatz 3 vorsieht, weder unmittelbare noch mittelbare Vergünstigungen oder Zugaben gewähren, die insgesamt einen Wert von 50 Euro oder, sofern eine Zugabe der Energieeinsparung oder der Erhöhung der Energieeffizienz dient, 100 Euro pro Entnahmestelle des Kunden überschreiten. Eine mittelbare Vergünstigung liegt auch vor, wenn eine Vergünstigung oder Zugabe durch einen Dritten, insbesondere von dem Betreiber eines Vergleichsinstruments, gewährt wird. Ein Zuwiderhandeln stellt einen Rechtsbruch im Sinne des § 3a des Gesetzes gegen den unlauteren Wettbewerb dar.
 
@@ -326,15 +413,51 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Wenn der Letztverbraucher oder der Kunde ein Unternehmen ist, darf die Entlastungssumme für sämtliche Entnahmestellen des Letztverbrauchers oder Kunden sowie der mit ihnen verbundenen Unternehmen vor Abzug von Steuern und sonstigen Abgaben insgesamt nicht übersteigen:
 
-1. bei Letztverbrauchern oder Kunden, deren besondere Betroffenheit von den hohen Energiepreisen von der Prüfbehörde nach § 19 Absatz 1 Nummer 1 Buchstabe a festgestellt wurde, a)150 Millionen Euro bei Letztverbrauchern oder Kunden, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind und einer Branche nach Anlage 2 zuzuordnen sind,b)50 Millionen Euro bei Letztverbrauchern oder Kunden, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind, oderc)100 Millionen Euro; 150 Millionen Euro bei Letztverbrauchern oder Kunden, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind und einer Branche nach Anlage 2 zuzuordnen sind, 50 Millionen Euro bei Letztverbrauchern oder Kunden, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind, oder 100 Millionen Euro;
+1. bei Letztverbrauchern oder Kunden, deren besondere Betroffenheit von den hohen Energiepreisen von der Prüfbehörde nach § 19 Absatz 1 Nummer 1 Buchstabe a festgestellt wurde,
 
-2. bei sonstigen Letztverbrauchern oder Kunden, die nicht unter Nummer 1 fallen, a)4 Millionen Euro oderb)2 Millionen Euro. 4 Millionen Euro oder 2 Millionen Euro.
+a) 150 Millionen Euro bei Letztverbrauchern oder Kunden, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind und einer Branche nach Anlage 2 zuzuordnen sind,
+
+b) 50 Millionen Euro bei Letztverbrauchern oder Kunden, für die durch die Prüfbehörde zudem festgestellt wurde, dass sie energieintensiv sind, oder
+
+c) 100 Millionen Euro;
+
+2. bei sonstigen Letztverbrauchern oder Kunden, die nicht unter Nummer 1 fallen,
+
+a) 4 Millionen Euro oder
+
+b) 2 Millionen Euro.
+
+In den Fällen von Satz 1 Nummer 2 Buchstabe b ist anstelle des Wertes von 2 Millionen Euro anzusetzen
+
+1. bei Unternehmen, die in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig sind, der Betrag von 250 000 Euro und
+
+2. bei Unternehmen, die im Fischerei- und Aquakultursektor tätig sind, der Betrag von 300 000 Euro.
+
+Bei Letztverbrauchern oder Kunden, die Teil von verbundenen Unternehmen sind, muss jeder Letztverbraucher oder Kunde im Unternehmensverbund insgesamt die höchste einschlägige Höchstgrenze nach den Sätzen 1 und 2 anteilig einhalten, wobei bei jeweils unterschiedlichen einschlägigen Höchstgrenzen
+
+1. für sämtliche Letztverbraucher oder Kunden, die selbst die Kriterien einer höheren Höchstgrenze erfüllen, diese Höchstgrenze untereinander anteilig aufgeteilt wird und
+
+2. für sämtliche Letztverbraucher oder Kunden, für die eine niedrigere Höchstgrenze gilt, diese niedrigere Höchstgrenze von der höchsten Höchstgrenze nach Nummer 1 abgezogen wird.
 
 (2) Die Entlastungssumme
 
-1. darf nicht übersteigen a)in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe a 80 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden,b)in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe b 65 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden,c)in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe c 40 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden,d)in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe a 50 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden unde)in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe b oder Satz 2 bis zu 100 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden und in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe a 80 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden, in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe b 65 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden, in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe c 40 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden, in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe a 50 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden und in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe b oder Satz 2 bis zu 100 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden und
+1. darf nicht übersteigen
 
-2. darf in den Fällen des Absatzes 1 Satz 1 Nummer 1 nicht dazu führen, dass das EBITDA des Letztverbrauchers oder Kunden im Entlastungszeitraum a)mehr als 70 Prozent des EBITDA in dem den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 beträgt oderb)den Wert null übersteigt, wenn das EBITDA in dem den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 negativ war. mehr als 70 Prozent des EBITDA in dem den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 beträgt oder den Wert null übersteigt, wenn das EBITDA in dem den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 negativ war.
+a) in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe a 80 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden,
+
+b) in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe b 65 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden,
+
+c) in den Fällen von Absatz 1 Satz 1 Nummer 1 Buchstabe c 40 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden,
+
+d) in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe a 50 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden und
+
+e) in den Fällen von Absatz 1 Satz 1 Nummer 2 Buchstabe b oder Satz 2 bis zu 100 Prozent der krisenbedingten Energiemehrkosten des Letztverbrauchers oder Kunden und
+
+2. darf in den Fällen des Absatzes 1 Satz 1 Nummer 1 nicht dazu führen, dass das EBITDA des Letztverbrauchers oder Kunden im Entlastungszeitraum
+
+a) mehr als 70 Prozent des EBITDA in dem den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 beträgt oder
+
+b) den Wert null übersteigt, wenn das EBITDA in dem den Kalendermonaten entsprechenden Zeitraum des Kalenderjahres 2021 negativ war.
 
 (3) Wenn ein Letztverbraucher oder Kunde in den Fällen von Absatz 1 Satz 2 auch in anderen als den dort genannten wirtschaftlichen Sektoren tätig ist, sind die krisenbedingten Energiemehrkosten von dem Letztverbraucher für jeden Sektor getrennt zu dokumentieren und ist die jeweils einschlägige Höchstgrenze für jeden dieser Sektoren einzuhalten, wobei insgesamt die Höchstgrenze nach Absatz 1 Satz 1 Nummer 2 Buchstabe b nicht überschritten werden darf. Wenn der Letztverbraucher oder Kunde ausschließlich in den wirtschaftlichen Sektoren nach Absatz 1 Satz 2 tätig ist, darf der Höchstbetrag von 300 000 Euro nicht überschritten werden.
 
@@ -346,9 +469,19 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (5) Die für die jeweilige Entnahmestelle pro Kalendermonat anzuwendende absolute Höchstgrenze nach Absatz 1
 
-1. beträgt 150 000 Euro, solange a)keine Selbsterklärung des Letztverbrauchers oder des Kunden nach § 22 Absatz 1 Satz 1 Nummer 1 vorliegt undb)kein Fall des Satzes 2 vorliegt, und keine Selbsterklärung des Letztverbrauchers oder des Kunden nach § 22 Absatz 1 Satz 1 Nummer 1 vorliegt und kein Fall des Satzes 2 vorliegt, und
+1. beträgt 150 000 Euro, solange
 
-2. ergibt sich aus der Selbsterklärung nach a)§ 22 Absatz 1 Satz 1 Nummer 1 oder Absatz 4 ab dem ersten Tag des auf den Eingang der Selbsterklärung beim Lieferanten folgenden Kalendermonats bis zur Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 oderb)§ 22 Absatz 1 Satz 1 Nummer 2, sobald diese vorliegt. § 22 Absatz 1 Satz 1 Nummer 1 oder Absatz 4 ab dem ersten Tag des auf den Eingang der Selbsterklärung beim Lieferanten folgenden Kalendermonats bis zur Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 oder § 22 Absatz 1 Satz 1 Nummer 2, sobald diese vorliegt.
+a) keine Selbsterklärung des Letztverbrauchers oder des Kunden nach § 22 Absatz 1 Satz 1 Nummer 1 vorliegt und
+
+b) kein Fall des Satzes 2 vorliegt, und
+
+2. ergibt sich aus der Selbsterklärung nach
+
+a) § 22 Absatz 1 Satz 1 Nummer 1 oder Absatz 4 ab dem ersten Tag des auf den Eingang der Selbsterklärung beim Lieferanten folgenden Kalendermonats bis zur Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 oder
+
+b) § 22 Absatz 1 Satz 1 Nummer 2, sobald diese vorliegt.
+
+Die für die jeweilige Entnahmestelle pro Kalendermonat anzuwendende Höchstgrenze beträgt null, wenn ein Letztverbraucher oder ein Kunde für diese Entnahmestelle zwar eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 1, aber bis zum 31. Mai 2024 keine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 abgegeben hat.
 
 (6) Die Prüfbehörde stellt eine Mustervorlage für die Berechnung des EBITDA auf ihrer Internetseite zur Verfügung.
 
@@ -368,7 +501,13 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Auf Antrag stellt die Prüfbehörde netzentnahmestellenbezogen für Strom und entnahmestellenbezogen für leitungsgebundenes Erdgas und Wärme für sämtliche Netzentnahme- und Entnahmestellen eines Letztverbrauchers oder Kunden und der mit ihnen jeweils verbundenen Unternehmen fest:
 
-1. dass ein Letztverbraucher oder Kunde a)nach § 9 Absatz 4 des Strompreisbremsegesetzes oder § 18 Absatz 4 dieses Gesetzes besonders betroffen von hohen Energiepreisen ist,b)nach § 2 Nummer 7 des Strompreisbremsegesetzes oder § 2 Nummer 3 dieses Gesetzes energieintensiv ist undc)einer Branche nach Anlage 2 zuzuordnen ist, nach § 9 Absatz 4 des Strompreisbremsegesetzes oder § 18 Absatz 4 dieses Gesetzes besonders betroffen von hohen Energiepreisen ist, nach § 2 Nummer 7 des Strompreisbremsegesetzes oder § 2 Nummer 3 dieses Gesetzes energieintensiv ist und einer Branche nach Anlage 2 zuzuordnen ist,
+1. dass ein Letztverbraucher oder Kunde
+
+a) nach § 9 Absatz 4 des Strompreisbremsegesetzes oder § 18 Absatz 4 dieses Gesetzes besonders betroffen von hohen Energiepreisen ist,
+
+b) nach § 2 Nummer 7 des Strompreisbremsegesetzes oder § 2 Nummer 3 dieses Gesetzes energieintensiv ist und
+
+c) einer Branche nach Anlage 2 zuzuordnen ist,
 
 2. die für den Letztverbraucher oder Kunden und etwaige verbundene Unternehmen anzuwendende Höchstgrenze nach § 9 Absatz 1 des Strompreisbremsegesetzes oder § 18 Absatz 1 dieses Gesetzes (absolute Höchstgrenze),
 
@@ -378,11 +517,41 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 1. die besondere Betroffenheit des Letztverbrauchers oder Kunden von hohen Energiepreisen nach § 9 Absatz 4 des Strompreisbremsegesetzes oder § 18 Absatz 4 dieses Gesetzes durch die Vorlage des EBITDA des jeweiligen Letztverbrauchers oder Kunden für das Kalenderjahr 2021 und des EBITDA für den Zeitraum nach dem 31. Januar 2022 und vor dem 1. Januar 2024 aus dem geprüften Jahresabschluss des jeweiligen Letztverbrauchers oder Kunden,
 
-2. die Energieintensität des jeweiligen Letztverbrauchers oder Kunden nach § 2 Nummer 7 des Strompreisbremsegesetzes oder § 2 Nummer 3 dieses Gesetzes durch a)Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen im Kalenderjahr 2021 und im ersten Halbjahr des Kalenderjahres 2022,b)Vorlage eines Prüfvermerks eines Prüfers zu den aus dem Netz jeweils bezogenen und selbst verbrauchten sowie weitergeleiteten Energiemengen, aufgeschlüsselt nach Entnahmestelle, Energieträger und Preis,c)Vorlage des Geschäftsberichtes,d)Vorlage des geprüften Jahresabschlusses für das letzte abgeschlossene Geschäftsjahr unde)den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder des Kunden undbb)Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a, Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen im Kalenderjahr 2021 und im ersten Halbjahr des Kalenderjahres 2022, Vorlage eines Prüfvermerks eines Prüfers zu den aus dem Netz jeweils bezogenen und selbst verbrauchten sowie weitergeleiteten Energiemengen, aufgeschlüsselt nach Entnahmestelle, Energieträger und Preis, Vorlage des Geschäftsberichtes, Vorlage des geprüften Jahresabschlusses für das letzte abgeschlossene Geschäftsjahr und den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder des Kunden undbb)Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a, den Energiebeschaffungskosten des Letztverbrauchers oder des Kunden und Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a,
+2. die Energieintensität des jeweiligen Letztverbrauchers oder Kunden nach § 2 Nummer 7 des Strompreisbremsegesetzes oder § 2 Nummer 3 dieses Gesetzes durch
 
-3. die Zugehörigkeit des jeweiligen Letztverbrauchers oder Kunden zu einer Branche nach Anlage 2 durch a)die Klassifizierung des Letztverbrauchers oder Kunden durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich die Prüfbehörde von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Letztverbrauchers oder Kunden und seiner Betriebsstätten übermitteln lassen kann, undb)den Prüfvermerk eines Prüfers mit Angaben zum Betriebszweck und zur Betriebstätigkeit des Letztverbrauchers oder Kunden, die Klassifizierung des Letztverbrauchers oder Kunden durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich die Prüfbehörde von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Letztverbrauchers oder Kunden und seiner Betriebsstätten übermitteln lassen kann, und den Prüfvermerk eines Prüfers mit Angaben zum Betriebszweck und zur Betriebstätigkeit des Letztverbrauchers oder Kunden,
+a) Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen im Kalenderjahr 2021 und im ersten Halbjahr des Kalenderjahres 2022,
 
-4. für die auf den jeweiligen Letztverbraucher oder Kunden anzuwendende relative Höchstgrenze, einschließlich der anzusetzenden entlastungsfähigen krisenbedingten Energiemehrkosten des jeweiligen Letztverbrauchers oder Kunden, durch a)Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen aa)im Kalenderjahr 2021 undbb)im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 undb)den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder Kunden undbb)Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und den durchschnittlichen Kosten nach Buchstabe a. Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen aa)im Kalenderjahr 2021 undbb)im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 und im Kalenderjahr 2021 und im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 und den Prüfvermerk eines Prüfers zu aa)den Energiebeschaffungskosten des Letztverbrauchers oder Kunden undbb)Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und den durchschnittlichen Kosten nach Buchstabe a. den Energiebeschaffungskosten des Letztverbrauchers oder Kunden und Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und den durchschnittlichen Kosten nach Buchstabe a.
+b) Vorlage eines Prüfvermerks eines Prüfers zu den aus dem Netz jeweils bezogenen und selbst verbrauchten sowie weitergeleiteten Energiemengen, aufgeschlüsselt nach Entnahmestelle, Energieträger und Preis,
+
+c) Vorlage des Geschäftsberichtes,
+
+d) Vorlage des geprüften Jahresabschlusses für das letzte abgeschlossene Geschäftsjahr und
+
+e) den Prüfvermerk eines Prüfers zu
+
+aa) den Energiebeschaffungskosten des Letztverbrauchers oder des Kunden und
+
+bb) Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und zu den durchschnittlichen Kosten nach Buchstabe a,
+
+3. die Zugehörigkeit des jeweiligen Letztverbrauchers oder Kunden zu einer Branche nach Anlage 2 durch
+
+a) die Klassifizierung des Letztverbrauchers oder Kunden durch die statistischen Ämter der Länder in Anwendung der Klassifikation der Wirtschaftszweige des Statistischen Bundesamtes, Ausgabe 2008, und die Einwilligung des Unternehmens, dass sich die Prüfbehörde von den statistischen Ämtern der Länder die Klassifizierung des bei ihnen registrierten Letztverbrauchers oder Kunden und seiner Betriebsstätten übermitteln lassen kann, und
+
+b) den Prüfvermerk eines Prüfers mit Angaben zum Betriebszweck und zur Betriebstätigkeit des Letztverbrauchers oder Kunden,
+
+4. für die auf den jeweiligen Letztverbraucher oder Kunden anzuwendende relative Höchstgrenze, einschließlich der anzusetzenden entlastungsfähigen krisenbedingten Energiemehrkosten des jeweiligen Letztverbrauchers oder Kunden, durch
+
+a) Vorlage der Energielieferverträge und der Energierechnungen für Energielieferungen
+
+aa) im Kalenderjahr 2021 und
+
+bb) im Zeitraum zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 und
+
+b) den Prüfvermerk eines Prüfers zu
+
+aa) den Energiebeschaffungskosten des Letztverbrauchers oder Kunden und
+
+bb) Angaben zu Strommengen, Mengen leitungsgebundenen Erdgases oder Wärmemengen und den durchschnittlichen Kosten nach Buchstabe a.
 
 (3) Dem Antrag ist eine Liste der Netzentnahmestellen des Letztverbrauchers von Strom und der Entnahmestellen für leitungsgebundenes Erdgas und für Wärme des Letztverbrauchers oder Kunden sowie eine Liste sämtlicher mit dem Letztverbraucher oder Kunden verbundener Unternehmen und deren Netzentnahmestellen für Strom oder Entnahmestellen für leitungsgebundenes Erdgas oder Wärme beizufügen.
 
@@ -424,6 +593,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 6. im Fall des § 15 Absatz 2 den Anteil der direkt aus Erdgas oder Strom erzeugten Wärme an der Wärmelieferung in den jeweiligen Entlastungsperioden.
 
+Rechnet der Lieferant gegenüber dem Letztverbraucher oder Kunden nicht auf Jahresbasis ab, sondern in kürzeren Zeitintervallen, ist der Lieferant verpflichtet, dem Letztverbraucher oder Kunden nach Ablauf von zwölf Monaten eine Aufstellung nach Satz 1 zur Verfügung zu stellen.
+
 (1a) Der Lieferant und im Fall eines Letztverbrauchers nach § 7 der Beauftragte hat gegen den Letztverbraucher oder Kunden einen Anspruch auf Rückzahlung des dem Letztverbraucher oder Kunden gewährten Entlastungsbetrages, soweit dieser Betrag die im Bescheid nach § 19 festgestellte absolute oder relative Höchstgrenze überschreitet. Der Lieferant muss den Anspruch nach Satz 1 bis zum Ablauf des 30. Juni 2024 geltend machen, es sei denn, der Anspruch ist bereits durch oder aufgrund der Rechtsverordnung nach § 48 Absatz 1 Nummer 4a des Strompreisbremsegesetzes auf die Prüfbehörde oder den Bund übergegangen.
 
 (2) Ein Lieferant, der einen Letztverbraucher oder Kunden an einer Netzentnahmestelle am 31. Dezember 2023 beliefert hat, muss unverzüglich nach der Mitteilung des Letztverbrauchers oder Kunden nach § 22 Absatz 1 Nummer 2 oder einer nach § 22 Absatz 2 erforderlichen, jedoch nicht fristgerecht erfolgten Mitteilung, spätestens aber bis zum Ablauf des 30. Juni 2024 dem Letztverbraucher oder Kunden eine Endabrechnung über die gewährten Entlastungsbeträge verbunden mit einer Auflistung etwaiger Rückforderungsansprüche nach diesem Gesetz oder nach dem Strompreisbremsegesetz zukommen lassen, die netzentnahmestellenbezogen
@@ -432,7 +603,25 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 2. im Fall eines Lieferantenwechsels im Kalenderjahr 2023 die dem Letztverbraucher oder dem Kunden an der betreffenden Entnahmestelle insgesamt gewährten Entlastungsbeträge und das insgesamt gewährte Entlastungskontingent im Kalenderjahr 2023, absolut sowie als Prozentsatz in Relation zu dem nach § 10 und § 17 insgesamt zustehenden Entlastungskontingent, enthält und
 
-3. sicherstellt, dass a)das dem Letztverbraucher oder Kunden tatsächlich gewährte Entlastungskontingent die relativen Höchstgrenzen des § 18 Absatz 2 nicht überschreitet undb)bei Letztverbrauchern oder Kunden, die aa)bis zum 31. März 2024 keine Selbsterklärung nach § 22 Absatz 2 oder eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher oder Kunden von dem Lieferanten gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten,bb)eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher oder Kunden aaa)gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet undbbb)von dem Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die relative Höchstgrenze des § 18 Absatz 2 Nummer 1 Buchstabe d nicht überschreiten odercc)eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher oder Kunden aaa)gewährte Entlastungssumme die in dem Bescheid nach § 20 ausgewiesenen absoluten Höchstgrenzen nach § 18 Absatz 1 in Umsetzung der Vorgaben des Bescheids nicht überschreitet undbbb)vom Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die in dem Bescheid nach § 19 ausgewiesenen relativen Höchstgrenzen nach § 18 Absatz 2 nicht überschreiten. das dem Letztverbraucher oder Kunden tatsächlich gewährte Entlastungskontingent die relativen Höchstgrenzen des § 18 Absatz 2 nicht überschreitet und bei Letztverbrauchern oder Kunden, die aa)bis zum 31. März 2024 keine Selbsterklärung nach § 22 Absatz 2 oder eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher oder Kunden von dem Lieferanten gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten,bb)eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher oder Kunden aaa)gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet undbbb)von dem Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die relative Höchstgrenze des § 18 Absatz 2 Nummer 1 Buchstabe d nicht überschreiten odercc)eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher oder Kunden aaa)gewährte Entlastungssumme die in dem Bescheid nach § 20 ausgewiesenen absoluten Höchstgrenzen nach § 18 Absatz 1 in Umsetzung der Vorgaben des Bescheids nicht überschreitet undbbb)vom Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die in dem Bescheid nach § 19 ausgewiesenen relativen Höchstgrenzen nach § 18 Absatz 2 nicht überschreiten. bis zum 31. März 2024 keine Selbsterklärung nach § 22 Absatz 2 oder eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher oder Kunden von dem Lieferanten gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten, eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher oder Kunden aaa)gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet undbbb)von dem Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die relative Höchstgrenze des § 18 Absatz 2 Nummer 1 Buchstabe d nicht überschreiten oder gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet und von dem Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die relative Höchstgrenze des § 18 Absatz 2 Nummer 1 Buchstabe d nicht überschreiten oder eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher oder Kunden aaa)gewährte Entlastungssumme die in dem Bescheid nach § 20 ausgewiesenen absoluten Höchstgrenzen nach § 18 Absatz 1 in Umsetzung der Vorgaben des Bescheids nicht überschreitet undbbb)vom Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die in dem Bescheid nach § 19 ausgewiesenen relativen Höchstgrenzen nach § 18 Absatz 2 nicht überschreiten. gewährte Entlastungssumme die in dem Bescheid nach § 20 ausgewiesenen absoluten Höchstgrenzen nach § 18 Absatz 1 in Umsetzung der Vorgaben des Bescheids nicht überschreitet und vom Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die in dem Bescheid nach § 19 ausgewiesenen relativen Höchstgrenzen nach § 18 Absatz 2 nicht überschreiten.
+3. sicherstellt, dass
+
+a) das dem Letztverbraucher oder Kunden tatsächlich gewährte Entlastungskontingent die relativen Höchstgrenzen des § 18 Absatz 2 nicht überschreitet und
+
+b) bei Letztverbrauchern oder Kunden, die
+
+aa) bis zum 31. März 2024 keine Selbsterklärung nach § 22 Absatz 2 oder eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe d abgegeben haben, die dem Letztverbraucher oder Kunden von dem Lieferanten gewährten Entlastungsbeträge in Summe den Wert von 2 Millionen Euro nicht überschreiten,
+
+bb) eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe c abgegeben haben, die dem Letztverbraucher oder Kunden
+
+aaa) gewährte Entlastungssumme den Betrag von 4 Millionen Euro in Umsetzung des Prüfvermerks des Prüfers nicht überschreitet und
+
+bbb) von dem Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die relative Höchstgrenze des § 18 Absatz 2 Nummer 1 Buchstabe d nicht überschreiten oder
+
+cc) eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe b abgegeben haben, die dem Letztverbraucher oder Kunden
+
+aaa) gewährte Entlastungssumme die in dem Bescheid nach § 20 ausgewiesenen absoluten Höchstgrenzen nach § 18 Absatz 1 in Umsetzung der Vorgaben des Bescheids nicht überschreitet und
+
+bbb) vom Lieferanten gewährten Entlastungsbeträge an der betreffenden Entnahmestelle die in dem Bescheid nach § 19 ausgewiesenen relativen Höchstgrenzen nach § 18 Absatz 2 nicht überschreiten.
 
 (3) Ein Lieferant muss für eine Entnahmestelle gewährte Entlastungsbeträge unverzüglich und vollständig bis spätestens 30. Juni 2024 zurückfordern, wenn der Letztverbraucher oder Kunde für diese Entnahmestelle eine Mitteilung nach § 22 Absatz 1 Satz 1 Nummer 1 abgegeben hat, aber bis zum 31. Mai 2024 keine Mitteilung nach § 22 Absatz 1 Satz 1 Nummer 2 abgegeben hat.
 
@@ -450,13 +639,43 @@ Der Letztverbraucher oder der Kunde sowie der Lieferant müssen
 
 (1) Ein Letztverbraucher oder Kunde, der ein Unternehmen ist und dessen Entlastungsbetrag an sämtlichen Entnahmestellen einen Betrag von 150 000 Euro in einem Monat übersteigt, muss seinem Lieferanten mitteilen:
 
-1. bis zum 31. März 2023 oder, sofern ihm die jeweiligen Informationen erst zu einem späteren Zeitpunkt vorliegen, unverzüglich a)welche Höchstgrenze nach § 18 (absolute und relative Höchstgrenze) voraussichtlich auf den Letztverbraucher oder Kunden einschließlich etwaiger verbundener Unternehmen Anwendung finden wird,b)welcher Anteil von den Höchstgrenzen nach Buchstabe a vorläufig auf das mit diesem Lieferanten bestehende Lieferverhältnis Anwendung finden soll (individuelle Höchstgrenze) undc)welcher Anteil von der individuellen Höchstgrenze vorläufig auf die von diesem Lieferanten belieferten Entnahmestellen pro Kalendermonat entfallen soll, welche Höchstgrenze nach § 18 (absolute und relative Höchstgrenze) voraussichtlich auf den Letztverbraucher oder Kunden einschließlich etwaiger verbundener Unternehmen Anwendung finden wird, welcher Anteil von den Höchstgrenzen nach Buchstabe a vorläufig auf das mit diesem Lieferanten bestehende Lieferverhältnis Anwendung finden soll (individuelle Höchstgrenze) und welcher Anteil von der individuellen Höchstgrenze vorläufig auf die von diesem Lieferanten belieferten Entnahmestellen pro Kalendermonat entfallen soll,
+1. bis zum 31. März 2023 oder, sofern ihm die jeweiligen Informationen erst zu einem späteren Zeitpunkt vorliegen, unverzüglich
 
-2. im Fall des § 19 Absatz 11 Satz 1 einen Monat nach Bekanntgabe des Bescheides nach § 19 Absatz 9 Satz 1, andernfalls unverzüglich nach dem 31. Dezember 2023 und spätestens bis zum 31. Mai 2024 a)die tatsächlich anzuwendende absolute Höchstgrenze nach § 18 Absatz 1,b)wenn die tatsächlich anzuwendende Höchstgrenze nach Buchstabe a eine der Höchstgrenzen nach § 18 Absatz 1 Satz 1 Nummer 1 benennt, den Bescheid der Prüfbehörde nach § 19,c)wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a benennt, den Prüfvermerk eines Prüfers, der aa)die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers oder Kunden ausweist,bb)bestätigt, dass nicht überschritten wurde: aaa)die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a oderbbb)die relative Höchstgrenze nach § 18 Absatz 2 Nummer 1 Buchstabe d,cc)für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Doppelbuchstabe bb sichergestellt wird undd)wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe b benennt, die Bestätigung, dass die von dem Letztverbraucher einschließlich etwaiger verbundener Unternehmen insgesamt erhaltene Entlastungssumme den Betrag von 2 Millionen Euro nicht überschritten hat.Für die Prüfung nach Satz 1 Nummer 2 Buchstabe c sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuchs entsprechend anzuwenden. die tatsächlich anzuwendende absolute Höchstgrenze nach § 18 Absatz 1, wenn die tatsächlich anzuwendende Höchstgrenze nach Buchstabe a eine der Höchstgrenzen nach § 18 Absatz 1 Satz 1 Nummer 1 benennt, den Bescheid der Prüfbehörde nach § 19, wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a benennt, den Prüfvermerk eines Prüfers, der aa)die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers oder Kunden ausweist,bb)bestätigt, dass nicht überschritten wurde: aaa)die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a oderbbb)die relative Höchstgrenze nach § 18 Absatz 2 Nummer 1 Buchstabe d,cc)für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Doppelbuchstabe bb sichergestellt wird und die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers oder Kunden ausweist, bestätigt, dass nicht überschritten wurde: aaa)die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a oderbbb)die relative Höchstgrenze nach § 18 Absatz 2 Nummer 1 Buchstabe d, die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a oder die relative Höchstgrenze nach § 18 Absatz 2 Nummer 1 Buchstabe d, für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Doppelbuchstabe bb sichergestellt wird und wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe b benennt, die Bestätigung, dass die von dem Letztverbraucher einschließlich etwaiger verbundener Unternehmen insgesamt erhaltene Entlastungssumme den Betrag von 2 Millionen Euro nicht überschritten hat.
+a) welche Höchstgrenze nach § 18 (absolute und relative Höchstgrenze) voraussichtlich auf den Letztverbraucher oder Kunden einschließlich etwaiger verbundener Unternehmen Anwendung finden wird,
+
+b) welcher Anteil von den Höchstgrenzen nach Buchstabe a vorläufig auf das mit diesem Lieferanten bestehende Lieferverhältnis Anwendung finden soll (individuelle Höchstgrenze) und
+
+c) welcher Anteil von der individuellen Höchstgrenze vorläufig auf die von diesem Lieferanten belieferten Entnahmestellen pro Kalendermonat entfallen soll,
+
+2. im Fall des § 19 Absatz 11 Satz 1 einen Monat nach Bekanntgabe des Bescheides nach § 19 Absatz 9 Satz 1, andernfalls unverzüglich nach dem 31. Dezember 2023 und spätestens bis zum 31. Mai 2024
+
+a) die tatsächlich anzuwendende absolute Höchstgrenze nach § 18 Absatz 1,
+
+b) wenn die tatsächlich anzuwendende Höchstgrenze nach Buchstabe a eine der Höchstgrenzen nach § 18 Absatz 1 Satz 1 Nummer 1 benennt, den Bescheid der Prüfbehörde nach § 19,
+
+c) wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a benennt, den Prüfvermerk eines Prüfers, der
+
+aa) die nach Anlage 1 ermittelten krisenbedingten Mehrkosten des Letztverbrauchers oder Kunden ausweist,
+
+bb) bestätigt, dass nicht überschritten wurde:
+
+aaa) die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe a oder
+
+bbb) die relative Höchstgrenze nach § 18 Absatz 2 Nummer 1 Buchstabe d,
+
+cc) für jedes Energielieferverhältnis die auszugleichenden Fehlbeträge ausweist, mit denen eine Einhaltung der Höchstgrenzen nach Doppelbuchstabe bb sichergestellt wird und
+
+d) wenn die endgültig anzuwendende Höchstgrenze nach Buchstabe a die absolute Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe b benennt, die Bestätigung, dass die von dem Letztverbraucher einschließlich etwaiger verbundener Unternehmen insgesamt erhaltene Entlastungssumme den Betrag von 2 Millionen Euro nicht überschritten hat.
+
+Für die Prüfung nach Satz 1 Nummer 2 Buchstabe c sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuchs entsprechend anzuwenden.
 
 (2) Ein Letztverbraucher oder Kunde, der ein Unternehmen ist und bei dem die ihm, einschließlich verbundener Unternehmen, gewährte Entlastungssumme einen Betrag von 2 Millionen Euro überschreitet, ist verpflichtet, dies seinem Lieferanten und der Prüfbehörde unverzüglich nach Kenntnis mitzuteilen. Der Prüfbehörde sind gleichzeitig mitzuteilen:
 
-1. eine Liste aller verbundenen Unternehmen sowie deren Entnahmestellen, aufgeschlüsselt nach a)dem die jeweilige Entnahmestelle beliefernden Lieferanten undb)dem an der jeweiligen Entnahmestelle nach diesem Gesetz erhaltenen Entlastungsbetrag sowie dem die jeweilige Entnahmestelle beliefernden Lieferanten und dem an der jeweiligen Entnahmestelle nach diesem Gesetz erhaltenen Entlastungsbetrag sowie
+1. eine Liste aller verbundenen Unternehmen sowie deren Entnahmestellen, aufgeschlüsselt nach
+
+a) dem die jeweilige Entnahmestelle beliefernden Lieferanten und
+
+b) dem an der jeweiligen Entnahmestelle nach diesem Gesetz erhaltenen Entlastungsbetrag sowie
 
 2. die sonstigen von der Unternehmensgruppe erhaltenen Geldbeträge aus Entlastungsmaßnahmen im Sinne des § 2 Nummer 4 und deren Summen.
 
@@ -478,6 +697,8 @@ Der Letztverbraucher oder der Kunde sowie der Lieferant müssen
 
 6. den Hauptwirtschaftszweig, in dem der Letztverbraucher tätig ist, auf Ebene der NACE-Gruppe nach der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik (ABl. L 393 vom 30.12.2006, S. 1) in der jeweils geltenden Fassung.
 
+Wenn der Letztverbraucher oder Kunde ein Unternehmen ist, das in der Primärproduktion landwirtschaftlicher Erzeugnisse oder im Fischerei- und Aquakultursektor tätig ist, ist Absatz 5 Satz 1 mit der Maßgabe entsprechend anzuwenden, dass die Mitteilungspflicht bereits dann besteht, wenn die Entlastungsbeträge an sämtlichen Entnahmestellen des Letztverbrauchers oder Kunden einen Betrag von 10 000 Euro übersteigen.
+
 (6) Ein Letztverbraucher oder Kunde, dessen Entlastungsbeträge an sämtlichen Entnahmestellen in Summe 50 Millionen Euro übersteigen, muss der Prüfbehörde bis zum 31. Dezember 2024 einen Plan vorlegen, der darlegt, welche Maßnahmen zur Verbesserung des Umweltschutzes oder der Versorgungssicherheit der Letztverbraucher oder Kunde ergreifen will, insbesondere
 
 1. einen Teil seines Energiebedarfs durch erneuerbare Energien decken will,
@@ -498,9 +719,23 @@ Der Letztverbraucher oder der Kunde sowie der Lieferant müssen
 
 Ein Lieferant ist verpflichtet, mitzuteilen:
 
-1. der Prüfbehörde a)auf Verlangen letztverbraucher- und entnahmestellenbezogen die Endabrechnung sowie die vorgenommenen Mengenkorrekturen gemäß § 10 Absatz 4 für Letztverbraucher, die einen Anspruch nach § 6 Absatz 1 Satz 4 Nummer 2 oder § 7 Absatz 2 Satz 3 haben, sowieb)sämtliche Letztverbraucher oder Kunden mit Name und Anschrift, aa)deren Vorbehalt der Rückforderung der Lieferant nach § 8 Absatz 2 Satz 2 oder § 15 Absatz 3 Satz 2 erfüllt hat oderbb)denen der Lieferant insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat, und auf Verlangen letztverbraucher- und entnahmestellenbezogen die Endabrechnung sowie die vorgenommenen Mengenkorrekturen gemäß § 10 Absatz 4 für Letztverbraucher, die einen Anspruch nach § 6 Absatz 1 Satz 4 Nummer 2 oder § 7 Absatz 2 Satz 3 haben, sowie sämtliche Letztverbraucher oder Kunden mit Name und Anschrift, aa)deren Vorbehalt der Rückforderung der Lieferant nach § 8 Absatz 2 Satz 2 oder § 15 Absatz 3 Satz 2 erfüllt hat oderbb)denen der Lieferant insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat, und deren Vorbehalt der Rückforderung der Lieferant nach § 8 Absatz 2 Satz 2 oder § 15 Absatz 3 Satz 2 erfüllt hat oder denen der Lieferant insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat, und
+1. der Prüfbehörde
 
-2. bei einem Lieferantenwechsel dem neuen Lieferanten unverzüglich, spätestens innerhalb von sechs Wochen nach Beendigung des Energielieferungsverhältnisses, a)das bislang an der Entnahmestelle gewährte Entlastungskontingent, absolut sowie als Prozentsatz in Relation zu dem nach § 10 oder § 17 insgesamt zustehenden Entlastungskontingent,b)den Referenzpreis, der dem Entlastungskontingent zugrunde liegt, und die Angabe, auf welcher Basis dieser gebildet wurde, sowiec)die Höhe der Entlastungsbeträge, die dem Letztverbraucher oder Kunden im Abrechnungszeitraum gewährt worden sind. das bislang an der Entnahmestelle gewährte Entlastungskontingent, absolut sowie als Prozentsatz in Relation zu dem nach § 10 oder § 17 insgesamt zustehenden Entlastungskontingent, den Referenzpreis, der dem Entlastungskontingent zugrunde liegt, und die Angabe, auf welcher Basis dieser gebildet wurde, sowie die Höhe der Entlastungsbeträge, die dem Letztverbraucher oder Kunden im Abrechnungszeitraum gewährt worden sind.
+a) auf Verlangen letztverbraucher- und entnahmestellenbezogen die Endabrechnung sowie die vorgenommenen Mengenkorrekturen gemäß § 10 Absatz 4 für Letztverbraucher, die einen Anspruch nach § 6 Absatz 1 Satz 4 Nummer 2 oder § 7 Absatz 2 Satz 3 haben, sowie
+
+b) sämtliche Letztverbraucher oder Kunden mit Name und Anschrift,
+
+aa) deren Vorbehalt der Rückforderung der Lieferant nach § 8 Absatz 2 Satz 2 oder § 15 Absatz 3 Satz 2 erfüllt hat oder
+
+bb) denen der Lieferant insgesamt Entlastungsbeträge von mehr als 1 Million Euro gewährt hat, und
+
+2. bei einem Lieferantenwechsel dem neuen Lieferanten unverzüglich, spätestens innerhalb von sechs Wochen nach Beendigung des Energielieferungsverhältnisses,
+
+a) das bislang an der Entnahmestelle gewährte Entlastungskontingent, absolut sowie als Prozentsatz in Relation zu dem nach § 10 oder § 17 insgesamt zustehenden Entlastungskontingent,
+
+b) den Referenzpreis, der dem Entlastungskontingent zugrunde liegt, und die Angabe, auf welcher Basis dieser gebildet wurde, sowie
+
+c) die Höhe der Entlastungsbeträge, die dem Letztverbraucher oder Kunden im Abrechnungszeitraum gewährt worden sind.
 
 ### § 24 — Lieferantenwechsel
 
@@ -514,7 +749,13 @@ Bei einem Lieferantenwechsel im Kalenderjahr 2023 dürfen dem Letztverbraucher o
 
 (3) Die Prüfbehörde hat die Aufgabe zu überwachen, dass
 
-1. die Lieferanten ordnungsgemäß nach den Vorgaben dieses Gesetzes a)die nach Teil 2 dieses Gesetzes vorgesehenen Entlastungen berechnen, gewähren und endabrechnen, dabei insbesondere die Höchstgrenzen nach § 18 einhalten sowie etwaige Rückforderungen im Rahmen der Jahresendabrechnung nach § 20 erheben,b)ihren Mitteilungspflichten nach § 23 nachkommen undc)ihren sonstigen Pflichten nach diesem Gesetz nachkommen, die nach Teil 2 dieses Gesetzes vorgesehenen Entlastungen berechnen, gewähren und endabrechnen, dabei insbesondere die Höchstgrenzen nach § 18 einhalten sowie etwaige Rückforderungen im Rahmen der Jahresendabrechnung nach § 20 erheben, ihren Mitteilungspflichten nach § 23 nachkommen und ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
+1. die Lieferanten ordnungsgemäß nach den Vorgaben dieses Gesetzes
+
+a) die nach Teil 2 dieses Gesetzes vorgesehenen Entlastungen berechnen, gewähren und endabrechnen, dabei insbesondere die Höchstgrenzen nach § 18 einhalten sowie etwaige Rückforderungen im Rahmen der Jahresendabrechnung nach § 20 erheben,
+
+b) ihren Mitteilungspflichten nach § 23 nachkommen und
+
+c) ihren sonstigen Pflichten nach diesem Gesetz nachkommen,
 
 2. die Letztverbraucher nach § 7 ordnungsgemäß den Entlastungsbetrag nach § 7 berechnen und endabrechnen, dabei insbesondere die Höchstgrenzen nach § 18 einhalten sowie etwaig zu viel erhaltene Entlastungsbeträge zurückzahlen.
 
@@ -531,6 +772,8 @@ Bei einem Lieferantenwechsel im Kalenderjahr 2023 dürfen dem Letztverbraucher o
 1. die Vorauszahlungen des Mieters für Betriebskosten aufgrund der steigenden Kosten für leitungsgebundenes Erdgas und Wärme seit dem 1. Januar 2022 erhöht wurden oder
 
 2. seit dem 1. Januar 2022 Betriebskostenvorauszahlungen für leitungsgebundenes Erdgas und Wärme erstmalig vereinbart wurden,
+
+passt der Vermieter nach dem Zugang der Informationen nach § 3 Absatz 3 Satz 3 oder § 11 Absatz 4 Satz 1 unverzüglich die Betriebskostenvorauszahlungen auf eine angemessene Höhe an. Die Anpassung kann entfallen, wenn die Betriebskostenvorauszahlungen lediglich um einen Betrag von weniger als 10 Prozent der bisher vereinbarten Betriebskostenvorauszahlungen anzupassen wären. Nimmt der Vermieter bis zum 1. April 2023 die jährliche Abrechnung der Betriebskosten für die vergangene Abrechnungsperiode vor, so kann die Anpassung in unmittelbarem Zusammenhang mit dieser Abrechnung erfolgen.
 
 (3) Der Vermieter unterrichtet den Mieter unverzüglich nach Zugang der Informationen nach § 3 Absatz 3 Satz 3 oder § 11 Absatz 4 Satz 1 in Textform über Ursprung, Höhe und Laufzeit der Entlastung sowie über deren Berücksichtigung in der Betriebskostenabrechnung. Ist der Vermieter zur Anpassung der Betriebskostenvorauszahlungen nach Absatz 2 verpflichtet, unterrichtet er den Mieter auch über den neuen Vorauszahlungsbetrag.
 
@@ -554,11 +797,15 @@ Bei einem Lieferantenwechsel im Kalenderjahr 2023 dürfen dem Letztverbraucher o
 
 2. vom Lieferanten im regulatorischen Sinne nicht beeinflussbaren Preis- und Kostenbestandteilen.
 
+Eine sachliche Rechtfertigung scheidet aus, soweit ein Anstieg der Beschaffungskosten ursächlich auf einer Veräußerung vor dem 25. November 2022 beschaffter Energiemengen und teurerer Wiederbeschaffung beruht. Für Wärmeversorgungsunternehmen kann sich eine sachliche Rechtfertigung insbesondere durch die Anwendung einer Preisanpassungsklausel ergeben, welche bereits am 30. September 2022 bestanden hat und den Vorgaben des § 24 der Verordnung über Allgemeine Bedingungen für die Versorgung mit Fernwärme entspricht.
+
 (2) Das Bundeskartellamt kann einen Lieferanten, der seine Verhaltensmöglichkeiten zur Erzielung von Erstattungs- und Vorauszahlungsansprüchen im Sinne des Absatzes 1 missbräuchlich ausnutzt, verpflichten, sein missbräuchliches Handeln abzustellen. Es kann dem Lieferanten alle Maßnahmen aufgeben, die erforderlich sind, um das missbräuchliche Handeln wirksam abzustellen. Es kann insbesondere
 
 1. anordnen, dass die Erstattungen und Vorauszahlungen nach den §§ 31 und 32 von dem Lieferanten ganz oder teilweise an die Bundesrepublik Deutschland zurückzuerstatten sind sowie
 
 2. die Abschöpfung sonstiger wirtschaftlicher Vorteile des Lieferanten anordnen und dem Lieferanten die Zahlung des entsprechenden Geldbetrags auferlegen.
+
+Die Höhe des Rückerstattungsbetrags und des wirtschaftlichen Vorteils kann geschätzt werden. Der abzuführende Geldbetrag ist zahlenmäßig zu bestimmen. Eine Weitergabe wirtschaftlicher Vorteile des Lieferanten an Letztverbraucher, Kunden oder Dritte bleibt außer Betracht. Maßnahmen des Bundeskartellamts nach Absatz 2 sind als individuell zurechenbare öffentlich-rechtliche Leistungen gebührenpflichtig; die Höhe der Gebühr, mit der die Kosten, die mit der individuell zurechenbaren Leistung verbunden sind, gedeckt werden sollen, darf 50 000 Euro nicht übersteigen. Die §§ 32b, 50e, 50f, 86a, 91, 92, 94, 95 sowie die Vorschriften des Kapitels 3 des Teils 2 und des Kapitels 1 des Teils 3 des Gesetzes gegen Wettbewerbsbeschränkungen gelten entsprechend. Dies gilt auch für die von ihnen in Bezug genommenen und auf sie verweisenden Vorschriften. §§ 59, 59a und 59b des Gesetzes gegen Wettbewerbsbeschränkungen sind mit der Maßgabe anzuwenden, dass das Auskunftsverlangen einen gegen konkrete Lieferanten gerichteten Anfangsverdacht eines missbräuchlichen Verhaltens nicht voraussetzt. Das Bundeskartellamt und die in § 2 Nummer 1 und 11 benannten Stellen können zur Erfüllung ihrer Aufgaben nach diesem Gesetz in entsprechender Anwendung von § 50f Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen Informationen austauschen. Rechtsbehelfe gegen die Abstellungsverfügungen nach Satz 2 oder die Anordnungen nach Satz 3 Nummer 1 haben keine aufschiebende Wirkung.
 
 (3) Die Vorschriften des Gesetzes gegen Wettbewerbsbeschränkungen bleiben anwendbar. Die Aufgaben und Zuständigkeiten der Kartellbehörden bleiben unberührt.
 
@@ -571,6 +818,8 @@ Unpfändbar sind
 2. Ansprüche der Kunden auf Gutschrift des Entlastungsbetrags nach den §§ 11 und 13 und
 
 3. Ansprüche der Mieter und Wohnungseigentümer auf Weitergabe der Entlastung im Rahmen der Heizkostenabrechnung oder Jahresabrechnung nach § 26.
+
+Eine Saldierung durch Lieferanten, Gemeinschaften der Wohnungseigentümer und Vermieter im Rahmen der jeweiligen Kostenabrechnungen mit den in Satz 1 genannten Ansprüchen ist zulässig.
 
 ### § 29 — Arbeitsplatzerhaltungspflicht
 
@@ -586,6 +835,8 @@ Unpfändbar sind
 
 2. die Erklärungen nach Absatz 1 Satz 2.
 
+Erfolgt bis zum 31. Juli 2023 kein Nachweis, haben Letztverbraucher oder Kunden nur einen Anspruch auf Gesamtentlastung nach diesem Gesetz und dem Strompreisbremsegesetz in Höhe von bis zu 2 Millionen Euro. Übersteigende Entlastungsbeträge sind zu erstatten. Die Prüfbehörde hat übersteigende Entlastungsbeträge im Fall von Satz 2 zurückzufordern. Die Rückzahlungsbeträge sind entsprechend § 49a Absatz 3 Satz 1 des Verwaltungsverfahrensgesetzes zu verzinsen.
+
 (3) Im Rahmen des Abschlussberichts legt der Letztverbraucher oder Kunde, der unter Absatz 1 Satz 2 fällt, der Prüfbehörde einen durch einen Prüfer testierten Nachweis vor, der die Arbeitsplatzentwicklung darstellt. Im Fall eines Arbeitsplatzabbaus sind die Gründe dafür darzulegen. Sollte der Letztverbraucher Investitionen nach Absatz 4 Satz 2 Nummer 3 getätigt haben, ist ein entsprechender Investitionsplan dem Abschlussbericht beizufügen.
 
 (4) Die Prüfbehörde soll nach pflichtgemäßem Ermessen die gewährte Entlastung, die 2 Millionen Euro übersteigt, ganz oder teilweise zurückfordern, wenn der Letztverbraucher oder Kunde die Mindestverpflichtung nach Absatz 1 Satz 2 nicht erfüllt. Dabei berücksichtigt die Prüfbehörde insbesondere folgende Grundsätze:
@@ -597,6 +848,8 @@ Unpfändbar sind
 3. Eine Unterschreitung der vereinbarten oder zugesicherten Zahl an zu erhaltenen Arbeitsplatz-Vollzeitäquivalenten um bis zu 50 Prozent kann durch Investitionen in Höhe von mindestens 50 Prozent der Summe des nach diesem Gesetz, dem Strompreisbremsegesetz und nach dem Energiekostendämpfungsprogramm insgesamt erhaltenen Förderbetrags ausgeglichen werden. Dabei soll die Höhe der Investition zu einem Anstieg der Investitionsquote des Letztverbrauchers um mindestens 20 Prozent im Zeitraum der Jahre 2023 bis 2026 gegenüber dem Zeitraum der Jahre 2019 bis 2021 beitragen. Die Investition soll eine der Anforderungen nach Randnummer 33 des Befristeten Krisenrahmens für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine der Europäischen Kommission vom 28. Oktober 2022 erfüllen oder einen wesentlichen Beitrag zur Erfüllung der Ziele leisten, die in Artikel 9 der Verordnung (EU) 2020/852 des Europäischen Parlaments und des Rates vom 18. Juni 2020 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088 (ABl. L 198 vom 22.6.2020, S. 13; L 156 vom 9.6.2022, S. 159), die zuletzt durch die Delegierte Verordnung (EU) 2021/2178 (ABl. L 443 vom 10.12.2021, S. 9) geändert worden ist, genannt sind.
 
 4. Die wirtschaftliche Situation des Letztverbrauchers und seines Wirtschaftszweiges ist bei der Entscheidung zu beachten.
+
+Die Rückzahlungsbeträge sind entsprechend § 49a Absatz 3 Satz 1 des Verwaltungsverfahrensgesetzes zu verzinsen, die Prüfbehörde kann von der Geltendmachung des Zinsanspruchs entsprechend § 49a Absatz 3 Satz 2 des Verwaltungsverfahrensgesetzes absehen.
 
 ### § 29a — Boni- und Dividendenverbot
 
@@ -616,7 +869,11 @@ Unpfändbar sind
 
 (8) Im Sinne dieses Paragraphen ist oder sind
 
-1. „Unternehmen“ a)Unternehmen nach § 2 Nummer 13, soweit sie selbst eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen,b)verbundene Unternehmen nach § 2 Nummer 16 einschließlich der Muttergesellschaft, soweit die von ihnen nach § 2 Nummer 16 beherrschten oder gehaltenen Unternehmen insgesamt eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen; Unternehmen nach § 2 Nummer 13, soweit sie selbst eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen, verbundene Unternehmen nach § 2 Nummer 16 einschließlich der Muttergesellschaft, soweit die von ihnen nach § 2 Nummer 16 beherrschten oder gehaltenen Unternehmen insgesamt eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen;
+1. „Unternehmen“
+
+a) Unternehmen nach § 2 Nummer 13, soweit sie selbst eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen,
+
+b) verbundene Unternehmen nach § 2 Nummer 16 einschließlich der Muttergesellschaft, soweit die von ihnen nach § 2 Nummer 16 beherrschten oder gehaltenen Unternehmen insgesamt eine Entlastungssumme von mehr als 25 Millionen Euro oder 50 Millionen Euro beziehen;
 
 2. „gewähren“, das Versprechen, das Auszahlen, das Begründen, auch in bedingter oder sonstiger Form, und das Inaussichtstellen.
 
@@ -644,11 +901,15 @@ Ein Lieferant, der zu Entlastungen nach den §§ 3, 5, 6, 11, 13 und 14 verpflic
 
 2. einem Viertel der Summe der Entlastungskontingente nach § 10 Absatz 1 Satz 2 Nummer 1 für diese Letztverbraucher.
 
+Im ersten Kalendervierteljahr 2023 schließt der Vorauszahlungsanspruch nach Absatz 1 zusätzlich zu den nach § 3 zu gewährenden Entlastungen die nach § 5 zu gewährenden Entlastungen mit ein. Satz 1 ist insofern mit der Maßgabe entsprechend anzuwenden, dass anstelle des zum Beginn des Vorauszahlungszeitraums geltenden Arbeitspreises der am 1. März 2023 geltende Arbeitspreis heranzuziehen ist. Für das zweite Kalendervierteljahr des Jahres 2024 tritt in Satz 1 Nummer 2 ein Zwölftel an die Stelle eines Viertels.
+
 (3) Für nach § 6 zu gewährende Entlastungen entspricht der Anspruch dem Produkt aus
 
 1. dem mengengewichteten Durchschnitt der für diese Entnahmestellen zu Beginn des Vorauszahlungszeitraums geltenden Differenzbeträge nach § 9 Absatz 2 in Verbindung mit § 9 Absatz 3 Nummer 2 und
 
 2. einem Viertel der Summe der Entlastungskontingente nach § 10 Absatz 1 Satz 2 Nummer 2 für diese Letztverbraucher.
+
+Bei der Berechnung nach Satz 1 Nummer 2 sind für Letztverbraucher, die dem Erdgaslieferanten eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 1 oder 2 übermittelt haben, Entlastungskontingente nur insoweit aufzunehmen, als bei Berücksichtigung des Entlastungskontingents die anteilige individuelle Höchstgrenze nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe a nicht überschritten wird. Für das zweite Kalendervierteljahr des Jahres 2024 tritt in Satz 1 Nummer 2 ein Zwölftel an die Stelle eines Viertels.
 
 (4) Für nach § 11 zu gewährende Entlastungen entspricht der Anspruch dem Produkt aus
 
@@ -656,17 +917,23 @@ Ein Lieferant, der zu Entlastungen nach den §§ 3, 5, 6, 11, 13 und 14 verpflic
 
 2. einem Viertel der Summe des Entlastungskontingents nach § 17 Absatz 1 Satz 2 Nummer 1 für diese Kunden.
 
+Im ersten Kalendervierteljahr 2023 schließt der Vorauszahlungsanspruch nach Absatz 1 zusätzlich zu den nach § 11 zu gewährenden Entlastungen die nach § 13 zu gewährenden Entlastungen mit ein. Satz 1 ist insofern mit der Maßgabe entsprechend anzuwenden, dass anstelle des zum Beginn des Vorauszahlungszeitraums geltenden Arbeitspreises der am 1. März 2023 geltende Arbeitspreis heranzuziehen ist. Für das zweite Kalendervierteljahr des Jahres 2024 tritt in Satz 1 Nummer 2 ein Zwölftel an die Stelle eines Viertels.
+
 (5) Für nach § 14 Absatz 1 zu gewährende Entlastungen entspricht der Anspruch dem Produkt aus
 
 1. dem mengengewichteten Durchschnitt der für diese Kunden zum Beginn des Vorauszahlungszeitraums geltenden Differenzbeträge nach § 16 Absatz 2 in Verbindung mit § 16 Absatz 3 Nummer 2 und
 
 2. einem Viertel der Summe des Entlastungskontingents nach § 17 Absatz 1 Satz 2 Nummer 2 für diese Kunden.
 
+Bei der Berechnung nach Satz 1 Nummer 2 sind für Kunden, die dem Wärmeversorgungsunternehmen eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 1 oder 2 übermittelt haben, Entlastungskontingente insoweit aufzunehmen, als bei Berücksichtigung des Entlastungskontingents die anteilige individuelle Höchstgrenze nach § 22 Absatz 1 Satz 1 Nummer 1 Buchstabe c überschritten wird. Für das zweite Kalendervierteljahr des Jahres 2024 tritt in Satz 1 Nummer 2 ein Zwölftel an die Stelle eines Viertels.
+
 (6) Für nach § 14 Absatz 2 zu gewährende Entlastungen entspricht der Anspruch dem Produkt aus
 
 1. der mengengewichteten Differenz der für diese Kunden zum Beginn des Vorauszahlungszeitraums geltenden Differenzbeträge nach § 16 Absatz 2 in Verbindung mit § 16 Absatz 3 Nummer 3 und
 
 2. einem Viertel der Summe des Entlastungskontingents nach § 17 Absatz 1 Satz 2 Nummer 3 für diese Kunden.
+
+Bei der Berechnung nach Satz 1 Nummer 2 sind für Kunden, die dem Wärmeversorgungsunternehmen eine Selbsterklärung nach § 22 Absatz 1 Satz 1 Nummer 1 oder 2 übermittelt haben, Entlastungskontingente nur insoweit aufzunehmen, als bei Berücksichtigung des Entlastungskontingents die anteilige individuelle Höchstgrenze nach § 22 Absatz 1 Satz 1 Nummer 1 Buchstabe c oder die tatsächlich anzuwendende Höchstgrenze nach § 22 Absatz 1 Satz 1 Nummer 2 Buchstabe a nicht überschritten wird. Für das zweite Kalendervierteljahr des Jahres 2024 tritt in Satz 1 Nummer 2 ein Zwölftel an die Stelle eines Viertels.
 
 ### § 33 — Antragsverfahren für den Vorauszahlungsanspruch
 
@@ -683,6 +950,8 @@ Ein Lieferant, der zu Entlastungen nach den §§ 3, 5, 6, 11, 13 und 14 verpflic
 4. die Summe der dem Antrag zugrunde liegenden Entlastungskontingente und die Gesamtzahl von Kunden und Letztverbrauchern sowie die Jahresliefermenge und die Gesamtzahl von Kunden und Letztverbrauchern im Jahr 2021, jeweils getrennt nach leitungsgebundenem Erdgas und Wärme, und
 
 5. die Anzahl der Unternehmen, auf die die Bestimmungen einer nach § 39 Absatz 2 erlassenen Rechtsverordnung anzuwenden sind.
+
+Für die Bestimmung der nach § 32 Absatz 2 bis 6 zur Anspruchsberechnung zu berücksichtigenden Kunden und Letztverbraucher sowie Arbeitspreise kann der Lieferant auf einen bis zu einem Monat vor Beginn des Vorauszahlungszeitraums liegenden einheitlichen Zeitpunkt zurückgreifen. Soweit die Möglichkeit nach Satz 2 in Anspruch genommen wird, ist im Prüfantrag auch der von dem Lieferanten herangezogene Zeitpunkt zu benennen. Der Lieferant hat dem Beauftragten auf Aufforderung weitere für die Prüfung nach Absatz 4 benötigte Auskünfte, darunter Kundenlisten, zu erteilen.
 
 (3) Der Prüfantrag ist bis zum Ende des zweiten Monats des Vorauszahlungszeitraums bei einem elektronischen Portal zu stellen, das dem Beauftragten vom Bundesministerium für Wirtschaft und Energie zur Verfügung gestellt wird. Der Beauftragte kann die in Satz 1 genannte Frist in begründeten Fällen auf Antrag verlängern.
 
@@ -740,7 +1009,11 @@ Der Bundesrechnungshof ist
 
 (1) Ein Letztverbraucher, der im Wege der registrierenden Leistungsmessung mit leitungsgebundenem Erdgas beliefert wird, oder ein mit Wärme belieferter Kunde, der die Voraussetzungen des § 14 Absatz 1 oder Absatz 2 erfüllt, kann bei der Prüfbehörde einen Antrag auf Gewährung eines zusätzlichen Entlastungsbetrags stellen, wenn
 
-1. er nachweist, dass er für einen Zeitraum im Kalenderjahr 2021 a)Corona-Überbrückungshilfen für kleine und mittelständische Unternehmen, Soloselbständige und Angehörige der freien Berufe, die infolge der Corona-Krise erhebliche Umsatzausfälle erlitten haben, oder Mittel aus dem Fonds „Aufbauhilfe 2021“ durch ein Land erhalten hat, oder,b)Versicherungsleistungen erhalten hat, die einem Erhalt von Mitteln aus dem Fonds „Aufbauhilfe 2021“ nach Buchstabe a entgegenstehen, Corona-Überbrückungshilfen für kleine und mittelständische Unternehmen, Soloselbständige und Angehörige der freien Berufe, die infolge der Corona-Krise erhebliche Umsatzausfälle erlitten haben, oder Mittel aus dem Fonds „Aufbauhilfe 2021“ durch ein Land erhalten hat, oder, Versicherungsleistungen erhalten hat, die einem Erhalt von Mitteln aus dem Fonds „Aufbauhilfe 2021“ nach Buchstabe a entgegenstehen,
+1. er nachweist, dass er für einen Zeitraum im Kalenderjahr 2021
+
+a) Corona-Überbrückungshilfen für kleine und mittelständische Unternehmen, Soloselbständige und Angehörige der freien Berufe, die infolge der Corona-Krise erhebliche Umsatzausfälle erlitten haben, oder Mittel aus dem Fonds „Aufbauhilfe 2021“ durch ein Land erhalten hat, oder,
+
+b) Versicherungsleistungen erhalten hat, die einem Erhalt von Mitteln aus dem Fonds „Aufbauhilfe 2021“ nach Buchstabe a entgegenstehen,
 
 2. er nachweist, dass sein Verbrauch von leitungsgebundenem Erdgas oder von Wärme, der von dem zuständigen Messstellenbetreiber oder dem Wärmeversorgungsunternehmen an seinen Entnahmestellen für den Zeitraum des Kalenderjahres 2021 gemessen wurde, um jeweils mindestens 40 Prozent niedriger war, als sein Verbrauch von leitungsgebundenem Erdgas oder von Wärme, der für den Zeitraum des Kalenderjahres 2019 gemessen wurde,
 
@@ -749,6 +1022,8 @@ Der Bundesrechnungshof ist
 4. sein zusätzlicher Entlastungsbetrag nach Absatz 2 den Betrag von 10 000 Euro überschreitet und
 
 5. im Rahmen der Gewährung des zusätzlichen Entlastungsbetrages die Vorgaben der Regelung zur vorübergehenden Gewährung geringfügiger Beihilfen im Geltungsbereich der Bundesrepublik Deutschland auf der Grundlage des Befristeten Krisenrahmens der Europäischen Kommission für staatliche Beihilfen zur Stützung der Wirtschaft infolge der Aggression Russlands gegen die Ukraine vom 23. November 2022 (BAnz AT 06.12.2022 B1) in der zum Zeitpunkt der Antragstellung jeweils geltenden Fassung eingehalten werden.
+
+Der Nachweis der Voraussetzungen nach Satz 1 Nummer 1 hat bei Antragstellung durch Vorlage eines bestandskräftigen Bescheides der zuständigen Landesbehörde bei der Prüfbehörde zu erfolgen. Soweit der Bescheid noch nicht in Bestandskraft erwachsen ist, genügt die Vorlage des Bescheides.
 
 (2) Der zusätzliche Entlastungsbetrag nach Absatz 1 wird für leitungsgebundenes Erdgas und Wärme getrennt ermittelt, soweit die Voraussetzungen nach Absatz 1 für den betreffenden Energieträger jeweils vorliegen. Der zusätzliche Entlastungsbetrag ergibt sich als Produkt aus der originären Entlastungssumme nach Satz 3, der Höhe des Ausgleichfaktors nach Satz 4 und dem Anpassungsfaktor nach Satz 5. Die originäre Entlastungssumme ist die Summe der dem Letztverbraucher oder Kunden bis zum Ablauf des 31. August 2023 durch den Lieferanten an allen seinen Entnahmestellen nach diesem Gesetz gewährten Entlastungsbeträge. Der Ausgleichfaktor beträgt 1,5. Der Anpassungsfaktor entspricht der Differenz, die sich rechnerisch ergibt, wenn der an allen Entnahmestellen des Letztverbrauchers oder des Kunden gemessene Verbrauch im Kalenderjahr 2019 durch den an allen diesen Entnahmestellen gemessenen Verbrauch im Kalenderjahr 2021 dividiert wird und sodann von dem sich hieraus ergebenden Quotienten der Wert 1 abgezogen wird.
 
@@ -770,7 +1045,11 @@ Der Bundesrechnungshof ist
 
 7. die Erklärung, dass die Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe b auch unter Berücksichtigung der zusätzlichen Entlastungssumme voraussichtlich nicht überschritten wird; an die Stelle der Höchstgrenze nach § 18 Absatz 1 Satz 1 Nummer 2 Buchstabe b tritt die Höchstgrenze nach § 18 Absatz 1 Satz 2 Nummer 1, sofern das Unternehmen in der Primärproduktion landwirtschaftlicher Erzeugnisse tätig ist, sowie die Höchstgrenze nach § 18 Absatz 1 Satz 2 Nummer 2, sofern das Unternehmen im Fischerei- oder Aquakultursektor tätig ist,
 
-8. eine Liste aller mit dem Antragsteller verbundenen Unternehmen sowie deren Entnahmestellen, aufgeschlüsselt nach a)dem die jeweiligen Entnahmestellen beliefernden Lieferanten undb)dem an der jeweiligen Entnahmestelle nach diesem Gesetz bis zum Ablauf des 31. August 2023 erhaltenen Entlastungsbetrag, und dem die jeweiligen Entnahmestellen beliefernden Lieferanten und dem an der jeweiligen Entnahmestelle nach diesem Gesetz bis zum Ablauf des 31. August 2023 erhaltenen Entlastungsbetrag, und
+8. eine Liste aller mit dem Antragsteller verbundenen Unternehmen sowie deren Entnahmestellen, aufgeschlüsselt nach
+
+a) dem die jeweiligen Entnahmestellen beliefernden Lieferanten und
+
+b) dem an der jeweiligen Entnahmestelle nach diesem Gesetz bis zum Ablauf des 31. August 2023 erhaltenen Entlastungsbetrag, und
 
 9. die sonstigen von der Unternehmensgruppe des Antragstellers erhaltenen Geldbeträge bis zum Ablauf des 31. August 2023 aus Entlastungsmaßnahmen im Sinne des § 2 Nummer 4 und deren Summen.
 
@@ -814,6 +1093,8 @@ Der Bundesrechnungshof ist
 
 3. zehn Millionen Euro kann abweichend von Absatz 2 Nummer 3 eine Ordnungswidrigkeit nach Absatz 1 Nummer 2 mit einer Geldbuße bis zu 1 Prozent
 
+des in dem der Behördenentscheidung vorausgegangenen Geschäftsjahres erzielten Gesamtumsatzes geahndet werden. Bei der Ermittlung des Gesamtumsatzes ist der weltweite Umsatz aller natürlichen und juristischen Personen sowie Personenvereinigungen zugrunde zu legen, die als wirtschaftliche Einheit operieren. Die Höhe des Gesamtumsatzes kann geschätzt werden.
+
 (4) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist in den Fällen des Absatzes 1 Nummer 3 und 5 die Prüfbehörde oder die durch Rechtsverordnung nach § 48 Absatz 1 Nummer 1a des Strompreisbremsegesetzes hierfür bestimmte Bundesbehörde und in den übrigen Fällen des Absatzes 1 das Bundeskartellamt.
 
 (5) Die Verfolgung von Ordnungswidrigkeiten nach Absatz 1 Nummer 1, 2 und 4 verjährt in fünf Jahren. Für das Verfahren gelten die Regelungen in den §§ 81b und 81f, die Vorschriften des Abschnitts 3 des Kapitels 2 des Teils 3, die §§ 86a, 91, 92, 94 und 95 des Gesetzes gegen Wettbewerbsbeschränkungen entsprechend. Dies gilt auch für die von ihnen in Bezug genommenen Vorschriften.
@@ -850,6 +1131,100 @@ Der Bundesrechnungshof ist
 
 Das Bundesministerium für Wirtschaft und Energie evaluiert dieses Gesetz bis zum 31. Dezember 2025. Unbeschadet von Satz 1 kann es die Entlastungen nach Teil 2 und die Erstattung nach Teil 3 bereits bis zum 30. Juni 2023 evaluieren und ist dazu verpflichtet, wenn der Bundestag dies fordert. Das Bundesministerium für Wirtschaft und Energie übersendet dem Bundestag das Ergebnis der Evaluierung nach den Sätzen 1 und 2.
 
-### Anlage 1 — (zu § 2 Nummer 6)
+### Anlage 1 — (zu § 2 Nummer 6) Krisenbedingte Energiemehrkosten
 
-### Anlage 2 — (zu § 18)
+(Fundstelle: BGBl. I 2022, 2584)
+
+| 1. | Begriffsbestimmungen |
+| --- | --- |
+|  | Im Sinne dieser Anlage ist oder sind |
+|  | „kMk(g)“ die gesamten krisenbedingten Energiemehrkosten eines Letztverbrauchers oder Kunden im gesamten Entlastungszeitraum |
+|  | „kMk(m)“ die krisenbedingten Energiemehrkosten eines Unternehmens für den monatlichen Entlastungszeitraum |
+|  | „t(m)“ der monatliche Entlastungszeitraum als ein Zeitraum von einem Kalendermonat zwischen dem 1. Februar 2022 und dem 31. Dezember 2023, in dem der Letztverbraucher oder Kunde auszugleichende Fehlbeträge aufweist und mitgeteilt hat |
+|  | „t(g)“ der gesamte zusammenhängende Entlastungsbetragszeitraum der Kalendermonate zwischen dem 1. Februar 2022 und dem 31. Dezember 2023, in denen der Letztverbraucher oder Kunde zuerst und zuletzt auszugleichende Fehlbeträge aufweist und mitgeteilt hat |
+|  | „ref(g)“ der Referenzzeitraum der Zeitraum zwischen dem 1. Januar 2021 und dem 31. Dezember 2021 |
+|  | „ref(m)“ der monatliche Referenzzeitraum als ein Kalendermonat in dem Zeitraum zwischen dem 1. Januar 2021 und dem 31. Dezember 2021 |
+|  | „p(t(m))“ der durchschnittliche Preis des Letztverbrauchers oder Kunden pro verbrauchter Energieträgereinheit im monatlichen Entlastungsbetragszeitraum in Cent/Energieträgereinheit |
+|  | „p(ref(m))“ der durchschnittliche Preis des Letztverbrauchers oder Kunden pro verbrauchter Energieträgereinheit im jeweiligen dem p(t(m)) entsprechenden monatlichen Referenzzeitraum in Cent/Energieträgereinheit |
+|  | „q(ref(m))“ die von externen Anbietern gelieferte und vom Letztverbraucher oder Kunden selbst verbrauchte monatliche Menge des jeweiligen Energieträgers im jeweils berücksichtigten Referenzmonat aus dem Jahr 2021, wobei die Referenzmonate aus dem Jahr 2021 jeweils für die entsprechenden Monate aus den Jahren 2022 und 2023 benutzt werden und ab dem Monat September 2022 der Wert auf 70 Prozent zu begrenzen ist |
+| 2. | Berechnung der krisenbedingten Mehrkosten |
+|  | Die krisenbedingten Energiemehrkosten werden zwischen dem 1. Februar 2022 und dem 31. Dezember 2023 für jeden Kalendermonat in diesem Zeitraum für jeden Energieträger nach folgender Formel berechnet: |
+|  | Februar 2022 – August 2022: kMk(m) = ((p(t(m)) – p(ref(m) * 1,5)) * q(ref)(m)) |
+|  | September 2022 – Dezember 2023: kMk(m) = ((p(t(m)) – p(ref(m) * 1,5)) * (q(ref)(m) * 0,7)) |
+|  | Zur Bestimmung der krisenbedingten Energiemehrkosten im Sinne des § 2 Nummer 6 sind sodann die nach vorstehender Vorgabe ermittelten monatlichen krisenbedingten Energiemehrkosten für jeden Energieträger zu addieren, wobei nur solche Monate addiert werden, in denen (p(t(m)) – p(ref(m)) x 1,5 > 0): |
+|  | kMk(g) = kMk(m Feb. 22) + kMk(m März 22) + […] + kMk(m Dez. 23) |
+
+Vom Empfänger/Adressaten zum Beispiel anhand der betreffenden Rechnung nachzuweisen. Es zählt nur der Energieverbrauch der Endnutzer ohne Verkauf und Eigenproduktion. Der Energieverbrauch des Energiesektors selbst und Verluste bei der Umwandlung und Verteilung von Energie werden nicht einbezogen.
+
+### Anlage 2 — (zu § 18) Besonders von hohen Energiepreisen betroffene Sektoren und Teilsektoren
+
+(Fundstelle: BGBl. I 2022, 2585 - 2586)
+
+|  | WZ-2008-Code | Beschreibung |
+| --- | --- | --- |
+| 1 | 0510 | Steinkohlenbergbau |
+| 2 | 0610 | Gewinnung von Erdöl |
+| 3 | 0710 | Eisenerzbergbau |
+| 4 | 0729 | Sonstiger NE-Metallerzbergbau |
+| 5 | 0891 | Bergbau auf chemische und Düngemittelminerale |
+| 6 | 0893 | Gewinnung von Salz |
+| 7 | 0899 | Gewinnung von Steinen und Erden a. n. g. |
+| 8 | 1041 | Herstellung von Ölen und Fetten (ohne Margarine u. ä. Nahrungsfette) |
+| 9 | 1062 | Herstellung von Stärke und Stärkeerzeugnissen |
+| 10 | 1081 | Herstellung von Zucker |
+| 11 | 1106 | Herstellung von Malz |
+| 12 | 1310 | Spinnstoffaufbereitung und Spinnerei |
+| 13 | 1330 | Veredlung von Textilien und Bekleidung |
+| 14 | 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
+| 15 | 1411 | Herstellung von Lederbekleidung |
+| 16 | 1621 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
+| 17 | 1711 | Herstellung von Holz- und Zellstoff |
+| 18 | 1712 | Herstellung von Papier, Karton und Pappe |
+| 19 | 1910 | Kokerei |
+| 20 | 1920 | Mineralölverarbeitung |
+| 21 | 2011 | Herstellung von Industriegasen |
+| 22 | 2012 | Herstellung von Farbstoffen und Pigmenten |
+| 23 | 2013 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
+| 24 | 2014 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien |
+| 25 | 2015 | Herstellung von Düngemitteln und Stickstoffverbindungen |
+| 26 | 2016 | Herstellung von Kunststoffen in Primärformen |
+| 27 | 2017 | Herstellung von synthetischem Kautschuk in Primärformen |
+| 28 | 2060 | Herstellung von Chemiefasern |
+| 29 | 2110 | Herstellung von pharmazeutischen Grundstoffen |
+| 30 | 2311 | Herstellung von Flachglas |
+| 31 | 2313 | Herstellung von Hohlglas |
+| 32 | 2314 | Herstellung von Glasfasern und Waren daraus |
+| 33 | 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+| 34 | 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
+| 35 | 2331 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
+| 36 | 2332 | Herstellung von Ziegeln und sonstiger Baukeramik |
+| 37 | 2341 | Herstellung von keramischen Haushaltswaren und Ziergegenständen |
+| 38 | 2342 | Herstellung von Sanitärkeramik |
+| 39 | 2351 | Herstellung von Zement |
+| 40 | 2352 | Herstellung von Kalk und gebranntem Gips |
+| 41 | 2399 | Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. |
+| 42 | 2410 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
+| 43 | 2420 | Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl |
+| 44 | 2431 | Herstellung von Blankstahl |
+| 45 | 2442 | Erzeugung und erste Bearbeitung von Aluminium |
+| 46 | 2443 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
+| 47 | 2444 | Erzeugung und erste Bearbeitung von Kupfer |
+| 48 | 2445 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen |
+| 49 | 2446 | Aufbereitung von Kernbrennstoffen |
+| 50 | 2451 | Eisengießereien |
+
+|  | PRODCOM-Code | Beschreibung |
+| --- | --- | --- |
+| 1 | 81221 | Kaolin und anderer kaolinhaltiger Ton und Lehm, roh oder gebrannt |
+| 2 | 10311130 | Verarbeitete Kartoffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren (auch ganz oder teilweise in Öl gegart und dann gefroren) |
+| 3 | 10311300 | Mehl, Grieß, Flocken, Granulat und Pellets aus getrockneten Kartoffeln |
+| 4 | 10391725 | Tomatenmark, konzentriert |
+| 5 | 105122 | Vollmilch- und Rahmpulver |
+| 6 | 105121 | Magermilch- und Rahmpulver |
+| 7 | 105153 | Casein |
+| 8 | 105154 | Lactose und Lactosesirup |
+| 9 | 10515530 | Molke, auch modifiziert, in Form von Pulver und Granulat oder in anderer fester Form; auch konzentriert oder gesüßt |
+| 10 | 10891334 | Backhefen |
+| 11 | 20302150 | Schmelzglasuren und andere verglasbare Massen, Engoben und ähnliche Zubereitungen für die Keramik-, Emaillier- oder Glasindustrie |
+| 12 | 20302170 | Flüssige Glanzmittel und ähnliche Zubereitungen; Glasfritte und anderes Glas in Form von Pulver, Granalien, Schuppen oder Flocken |
+| 13 | 25501134 | Eisenhaltige Freiformschmiedestücke für Maschinenwellen, Kurbelwellen, Nockenwellen und Kurbeln |

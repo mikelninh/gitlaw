@@ -1,5 +1,4 @@
-# Gesetz zu den Änderungen vom 1. September 1995 des Übereinkommens
-über die Internationale Fernmeldesatellitenorganisation "INTELSAT"
+# Gesetz zu den Änderungen vom 1. September 1995 des Übereinkommens über die Internationale Fernmeldesatellitenorganisation "INTELSAT"
 
 **Abkürzung:** INTELSATÜbkÄndG
 **Ausfertigungsdatum:** 1998-08-13

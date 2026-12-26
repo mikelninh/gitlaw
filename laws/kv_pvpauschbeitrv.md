@@ -18,6 +18,8 @@ Auf Grund
 
 - des § 57 Abs. 1 des Elften Buches Sozialgesetzbuch - Soziale Pflegeversicherung - (Artikel 1 des Gesetzes vom 26. Mai 1994, BGBl. I S. 1014) in Verbindung mit § 244 Abs. 2 und 3 des Fünften Buches Sozialgesetzbuch
 
+verordnet das Bundesministerium für Gesundheit im Einvernehmen mit dem Bundesministerium des Innern, dem Bundesministerium der Finanzen, dem Bundesministerium der Verteidigung, dem Bundesministerium für Familie, Senioren, Frauen und Jugend sowie dem Bundesministerium für Arbeit und Sozialordnung:
+
 ### § 1 — Allgemeines
 
 Die Beiträge zur gesetzlichen Krankenversicherung und zur sozialen Pflegeversicherung werden für Personen, deren Mitgliedschaft während des Wehrdienstes oder Zivildienstes fortbesteht (Dienstleistende), pauschal berechnet.
@@ -26,9 +28,13 @@ Die Beiträge zur gesetzlichen Krankenversicherung und zur sozialen Pflegeversic
 
 Die pauschalen Beiträge werden kalenderjährlich wie folgt berechnet:
 
-1. Beiträge zur gesetzlichen Krankenversicherung: Ein Zehntel des Produkts aus jährlicher Beitragsbemessungsgrundlage, allgemeinem Beitragssatz und Zahl der Diensttage wird durch 365 (in Schaltjahren 366) geteilt.
+1. Beiträge zur gesetzlichen Krankenversicherung:
 
-2. Beiträge zur sozialen Pflegeversicherung: Ein Zehntel des Produkts aus jährlicher Beitragsbemessungsgrundlage, Beitragssatz und Zahl der Diensttage wird durch 365 (in Schaltjahren 366) geteilt.
+Ein Zehntel des Produkts aus jährlicher Beitragsbemessungsgrundlage, allgemeinem Beitragssatz und Zahl der Diensttage wird durch 365 (in Schaltjahren 366) geteilt.
+
+2. Beiträge zur sozialen Pflegeversicherung:
+
+Ein Zehntel des Produkts aus jährlicher Beitragsbemessungsgrundlage, Beitragssatz und Zahl der Diensttage wird durch 365 (in Schaltjahren 366) geteilt.
 
 ### § 3 — Berechnungsgrundlagen
 

@@ -20,7 +20,21 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 1. Cannabis zu medizinischen Zwecken: Pflanzen, Blüten und sonstige Pflanzenteile der zur Gattung Cannabis gehörenden Pflanzen, die aus einem Anbau stammen, der zu medizinischen Zwecken unter staatlicher Kontrolle gemäß den Artikeln 23 und 28 Absatz 1 des Einheits-Übereinkommens von 1961 über Suchtstoffe vom 30. März 1961 (BGBl. 1973 II S. 1354) erfolgt, sowie Delta-9-Tetrahydrocannabinol einschließlich Dronabinol und Zubereitungen aller vorgenannten Stoffe;
 
-2. Cannabis zu medizinisch-wissenschaftlichen Zwecken: Cannabis zu medizinischen Zwecken nach Nummer 1 mit wissenschaftlicher Zweckbestimmung, das abgesonderte Harz der Cannabispflanze aus einem erlaubten Anbau nach § 4 mit wissenschaftlicher Zweckbestimmung, folgende Tetrahydrocannabinole und ihre stereochemischen Varianten a)Delta-6a(10a)-Tetrahydrocannabinol, chemischer Name: 6,6,9-Trimethyl-3-pentyl-7,8,9,10-tetrahydro-6H-benzo[c]chromen-1-ol,b)Delta-6a-Tetrahydrocannabinol, chemischer Name: (9R,10aR)-6,6,9-Trimethyl-3-pentyl-8,9,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol,c)Delta-7-Tetrahydrocannabinol, chemischer Name: (6aR,9R,10aR)-6,6,9-Trimethyl-3-pentyl-6a,9,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol,d)Delta-8-Tetrahydrocannabinol, chemischer Name: (6aR,10aR)-6,6,9-Trimethyl-3-pentyl-6a,7,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol,e)Delta-10-Tetrahydrocannabinol, chemischer Name: (6aR)-6,6,9-Trimethyl-3-pentyl-6a,7,8,9-tetrahydro-6H-benzo[c]chromen-1-ol,f)Delta-9(11)-Tetrahydrocannabinol, chemischer Name: (6aR,10aR)-6,6-Dimethyl-9-methylen-3-pentyl-6a,7,8,9,10,10a-hexahydro-6H-benzo[c]chromen-1-ol,sowie die Zubereitungen aller vorgenannten Stoffe mit wissenschaftlicher Zweckbestimmung; Delta-6a(10a)-Tetrahydrocannabinol, chemischer Name: 6,6,9-Trimethyl-3-pentyl-7,8,9,10-tetrahydro-6H-benzo[c]chromen-1-ol, Delta-6a-Tetrahydrocannabinol, chemischer Name: (9R,10aR)-6,6,9-Trimethyl-3-pentyl-8,9,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol, Delta-7-Tetrahydrocannabinol, chemischer Name: (6aR,9R,10aR)-6,6,9-Trimethyl-3-pentyl-6a,9,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol, Delta-8-Tetrahydrocannabinol, chemischer Name: (6aR,10aR)-6,6,9-Trimethyl-3-pentyl-6a,7,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol, Delta-10-Tetrahydrocannabinol, chemischer Name: (6aR)-6,6,9-Trimethyl-3-pentyl-6a,7,8,9-tetrahydro-6H-benzo[c]chromen-1-ol, Delta-9(11)-Tetrahydrocannabinol, chemischer Name: (6aR,10aR)-6,6-Dimethyl-9-methylen-3-pentyl-6a,7,8,9,10,10a-hexahydro-6H-benzo[c]chromen-1-ol,
+2. Cannabis zu medizinisch-wissenschaftlichen Zwecken: Cannabis zu medizinischen Zwecken nach Nummer 1 mit wissenschaftlicher Zweckbestimmung, das abgesonderte Harz der Cannabispflanze aus einem erlaubten Anbau nach § 4 mit wissenschaftlicher Zweckbestimmung, folgende Tetrahydrocannabinole und ihre stereochemischen Varianten
+
+a) Delta-6a(10a)-Tetrahydrocannabinol, chemischer Name: 6,6,9-Trimethyl-3-pentyl-7,8,9,10-tetrahydro-6H-benzo[c]chromen-1-ol,
+
+b) Delta-6a-Tetrahydrocannabinol, chemischer Name: (9R,10aR)-6,6,9-Trimethyl-3-pentyl-8,9,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol,
+
+c) Delta-7-Tetrahydrocannabinol, chemischer Name: (6aR,9R,10aR)-6,6,9-Trimethyl-3-pentyl-6a,9,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol,
+
+d) Delta-8-Tetrahydrocannabinol, chemischer Name: (6aR,10aR)-6,6,9-Trimethyl-3-pentyl-6a,7,10,10a-tetrahydro-6H-benzo[c]chromen-1-ol,
+
+e) Delta-10-Tetrahydrocannabinol, chemischer Name: (6aR)-6,6,9-Trimethyl-3-pentyl-6a,7,8,9-tetrahydro-6H-benzo[c]chromen-1-ol,
+
+f) Delta-9(11)-Tetrahydrocannabinol, chemischer Name: (6aR,10aR)-6,6-Dimethyl-9-methylen-3-pentyl-6a,7,8,9,10,10a-hexahydro-6H-benzo[c]chromen-1-ol,
+
+sowie die Zubereitungen aller vorgenannten Stoffe mit wissenschaftlicher Zweckbestimmung;
 
 3. Zubereitung: ein Stoffgemisch oder die Lösung eines oder mehrerer Stoffe außer den natürlich vorkommenden Stoffgemischen und Lösungen, unabhängig von dem Aggregatzustand des Stoffgemischs oder der Lösung;
 
@@ -28,7 +42,13 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 5. verantwortliche Person: eine Person, die in einer Betriebsstätte oder mehreren Betriebsstätten für die Einhaltung der Vorschriften der §§ 4 bis 16 und der Anordnungen der Überwachungsbehörden nach den §§ 17 bis 23 verantwortlich ist;
 
-6. internationale Suchtstoffübereinkommen: a)das Einheits-Übereinkommen von 1961 über Suchtstoffe vom 30. März 1961 (BGBl. 1973 II S. 1354),b)das Übereinkommen von 1971 über psychotrope Stoffe vom 21. Februar 1971 (BGBl. 1976 II S. 1478) undc)das Übereinkommen der Vereinten Nationen vom 20. Dezember 1988 gegen den unerlaubten Verkehr mit Suchtstoffen und psychotropen Stoffen (BGBl. 1993 II S. 1137). das Einheits-Übereinkommen von 1961 über Suchtstoffe vom 30. März 1961 (BGBl. 1973 II S. 1354), das Übereinkommen von 1971 über psychotrope Stoffe vom 21. Februar 1971 (BGBl. 1976 II S. 1478) und das Übereinkommen der Vereinten Nationen vom 20. Dezember 1988 gegen den unerlaubten Verkehr mit Suchtstoffen und psychotropen Stoffen (BGBl. 1993 II S. 1137).
+6. internationale Suchtstoffübereinkommen:
+
+a) das Einheits-Übereinkommen von 1961 über Suchtstoffe vom 30. März 1961 (BGBl. 1973 II S. 1354),
+
+b) das Übereinkommen von 1971 über psychotrope Stoffe vom 21. Februar 1971 (BGBl. 1976 II S. 1478) und
+
+c) das Übereinkommen der Vereinten Nationen vom 20. Dezember 1988 gegen den unerlaubten Verkehr mit Suchtstoffen und psychotropen Stoffen (BGBl. 1993 II S. 1137).
 
 ## Kapitel 2: Verschreibung und Abgabe
 
@@ -52,13 +72,21 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Einer Erlaubnis nach § 4 bedarf nicht, wer
 
-1. im Rahmen des Betriebs einer Apotheke a)Cannabis zu medizinischen Zwecken herstellt, erwirbt, auf Grund einer ärztlichen Verschreibung nach § 3 abgibt, an eine andere Apotheke weitergibt, an Inhaber einer Erlaubnis zum Erwerb von Cannabis zu medizinischen Zwecken zurückgibt oder an die Nachfolgerin oder den Nachfolger als Inhaber einer Erlaubnis zum Betrieb der Apotheke weitergibt oderb)Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken zur Untersuchung, zur Weiterleitung an eine zur Untersuchung von Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken berechtigte Stelle oder zur Vernichtung entgegennimmt, Cannabis zu medizinischen Zwecken herstellt, erwirbt, auf Grund einer ärztlichen Verschreibung nach § 3 abgibt, an eine andere Apotheke weitergibt, an Inhaber einer Erlaubnis zum Erwerb von Cannabis zu medizinischen Zwecken zurückgibt oder an die Nachfolgerin oder den Nachfolger als Inhaber einer Erlaubnis zum Betrieb der Apotheke weitergibt oder Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken zur Untersuchung, zur Weiterleitung an eine zur Untersuchung von Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken berechtigte Stelle oder zur Vernichtung entgegennimmt,
+1. im Rahmen des Betriebs einer Apotheke
+
+a) Cannabis zu medizinischen Zwecken herstellt, erwirbt, auf Grund einer ärztlichen Verschreibung nach § 3 abgibt, an eine andere Apotheke weitergibt, an Inhaber einer Erlaubnis zum Erwerb von Cannabis zu medizinischen Zwecken zurückgibt oder an die Nachfolgerin oder den Nachfolger als Inhaber einer Erlaubnis zum Betrieb der Apotheke weitergibt oder
+
+b) Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken zur Untersuchung, zur Weiterleitung an eine zur Untersuchung von Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken berechtigte Stelle oder zur Vernichtung entgegennimmt,
 
 2. Cannabis zu medizinischen Zwecken auf Grund ärztlicher Verschreibung nach § 3 erwirbt,
 
 3. Cannabis zu medizinischen Zwecken auf Grund ärztlicher Verschreibung nach § 3 erworben hat und als Reisebedarf einführt oder ausführt,
 
-4. gewerbsmäßig a)an der Beförderung von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken zwischen befugten Teilnehmerinnen und Teilnehmern am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken beteiligt ist oder die Lagerung und Aufbewahrung von Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken im Zusammenhang mit einer solchen Beförderung oder für eine befugte Teilnehmerin oder einen befugten Teilnehmer am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken übernimmt oderb)die Versendung von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken zwischen befugten Teilnehmerinnen und Teilnehmern am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken durch andere besorgt oder vermittelt oder an der Beförderung von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken zwischen befugten Teilnehmerinnen und Teilnehmern am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken beteiligt ist oder die Lagerung und Aufbewahrung von Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken im Zusammenhang mit einer solchen Beförderung oder für eine befugte Teilnehmerin oder einen befugten Teilnehmer am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken übernimmt oder die Versendung von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken zwischen befugten Teilnehmerinnen und Teilnehmern am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken durch andere besorgt oder vermittelt oder
+4. gewerbsmäßig
+
+a) an der Beförderung von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken zwischen befugten Teilnehmerinnen und Teilnehmern am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken beteiligt ist oder die Lagerung und Aufbewahrung von Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken im Zusammenhang mit einer solchen Beförderung oder für eine befugte Teilnehmerin oder einen befugten Teilnehmer am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken übernimmt oder
+
+b) die Versendung von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken zwischen befugten Teilnehmerinnen und Teilnehmern am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken durch andere besorgt oder vermittelt oder
 
 5. Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken als Probandin oder Proband oder Patientin oder Patient im Rahmen einer klinischen Prüfung oder in Härtefällen nach § 21 Absatz 2 Nummer 3 des Arzneimittelgesetzes in Verbindung mit Artikel 83 der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen Arzneimittel-Agentur (ABl. L 136 vom 30.4.2004, S. 1), die zuletzt durch die Verordnung (EU) 2019/5 (ABl. L 4 vom 7.1.2019, S. 24) geändert worden ist, erwirbt.
 
@@ -120,7 +148,11 @@ Die Erlaubnis nach § 4 muss insbesondere regeln:
 
 3. die verantwortliche Person nicht die erforderliche Sachkenntnis hat oder die ihr obliegenden Verpflichtungen nicht ständig erfüllen kann,
 
-4. Tatsachen vorliegen, aus denen sich Bedenken ergeben a)gegen die Zuverlässigkeit der verantwortlichen Person, der antragstellenden Person oder ihrer gesetzlichen Vertreterin oder ihres gesetzlichen Vertreters oderb)bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen gegen die Zuverlässigkeit der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten, gegen die Zuverlässigkeit der verantwortlichen Person, der antragstellenden Person oder ihrer gesetzlichen Vertreterin oder ihres gesetzlichen Vertreters oder bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen gegen die Zuverlässigkeit der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten,
+4. Tatsachen vorliegen, aus denen sich Bedenken ergeben
+
+a) gegen die Zuverlässigkeit der verantwortlichen Person, der antragstellenden Person oder ihrer gesetzlichen Vertreterin oder ihres gesetzlichen Vertreters oder
+
+b) bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen gegen die Zuverlässigkeit der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten,
 
 5. Tatsachen vorliegen, die den Verdacht begründen, dass das Cannabis zu medizinischen Zwecken oder das Cannabis zu medizinisch-wissenschaftlichen Zwecken bei der Versendung in eine Postsendung eingelegt werden soll, obwohl diese Versendung durch den Weltpostvertrag oder ein Abkommen des Weltpostvereins verboten ist, oder
 
@@ -162,6 +194,8 @@ Die Durchfuhr von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizin
 
 2. ohne, dass das durchzuführende Cannabis zu medizinischen Zwecken oder das durchzuführende Cannabis zu medizinisch-wissenschaftlichen Zwecken während des Verbringens der durchführenden oder einer anderen dritten Person tatsächlich zur Verfügung steht.
 
+Während der Durchfuhr darf das durchzuführende Cannabis zu medizinischen Zwecken oder das durchzuführende Cannabis zu medizinisch-wissenschaftlichen Zwecken keiner Behandlung unterzogen werden, die geeignet ist, die Beschaffenheit, die Kennzeichnung, die Verpackung oder die Markierungen zu verändern.
+
 ### § 14 — Geltung der Betäubungsmittel-Außenhandelsverordnung
 
 Auf das Verfahren über die Erteilung einer Genehmigung nach § 12 und die Einfuhr, Ausfuhr und Durchfuhr von Cannabis zu medizinischen Zwecken oder von Cannabis zu medizinisch-wissenschaftlichen Zwecken finden die Vorschriften der Betäubungsmittel-Außenhandelsverordnung vom 16. Dezember 1981 (BGBl. I S. 1420), die zuletzt durch Artikel 2 des Gesetzes vom 6. März 2017 (BGBl. I S. 403) geändert worden ist, mit der Maßgabe entsprechende Anwendung, dass § 15 Absatz 1 Nummer 2 der Betäubungsmittel-Außenhandelsverordnung auch auf Cannabis zu medizinischen Zwecken in Form von getrockneten Blüten Anwendung findet.
@@ -200,6 +234,8 @@ Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftliche
 
 4. am Ende des jeweiligen Kalenderjahres als Bestand vorhanden war.
 
+Die Meldungen sind dem Bundesinstitut für Arzneimittel und Medizinprodukte jeweils bis zum 31. Januar für das vergangene Kalenderjahr elektronisch zu übermitteln. Dabei sind die Formvorgaben des Bundesinstituts für Arzneimittel und Medizinprodukte zu beachten.
+
 (4) Die in den Aufzeichnungen nach Absatz 1 und den Meldungen nach Absatz 3 anzugebenden Mengen sind
 
 1. bei Stoffen und nicht abgeteilten Zubereitungen die Gewichtsmenge und
@@ -224,7 +260,13 @@ Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftliche
 
 3. geschäftlich genutzte Grundstücke, Gebäude, Gebäudeteile und Einrichtungen, in denen der Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken erfolgt, zu den üblichen Geschäfts- und Betriebszeiten zu betreten, um die Einhaltung der Vorgaben dieses Gesetzes zu prüfen,
 
-4. soweit es zur Verhütung dringender Gefahren für die Sicherheit oder Kontrolle des Verkehrs mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken geboten ist, vorläufig a)die weitere Teilnahme am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken ganz oder teilweise zu untersagen undb)die Bestände an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken unter amtlichen Verschluss zu nehmen. die weitere Teilnahme am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken ganz oder teilweise zu untersagen und die Bestände an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken unter amtlichen Verschluss zu nehmen.
+4. soweit es zur Verhütung dringender Gefahren für die Sicherheit oder Kontrolle des Verkehrs mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken geboten ist, vorläufig
+
+a) die weitere Teilnahme am Verkehr mit Cannabis zu medizinischen Zwecken oder mit Cannabis zu medizinisch-wissenschaftlichen Zwecken ganz oder teilweise zu untersagen und
+
+b) die Bestände an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken unter amtlichen Verschluss zu nehmen.
+
+Über eine vorläufige Anordnung nach Satz 1 Nummer 4 hat die zuständige Behörde innerhalb von einem Monat nach Erlass der vorläufigen Anordnung endgültig zu entscheiden.
 
 (2) Das Bundesministerium der Finanzen und die von ihm bestimmten Zollstellen wirken bei der Überwachung der Einfuhr, Ausfuhr und Durchfuhr von Cannabis zu medizinischen Zwecken und von Cannabis zu medizinisch-wissenschaftlichen Zwecken mit.
 
@@ -286,7 +328,23 @@ Die zuständigen Behörden der Länder wirken bei der Erstellung des Jahresberic
 
 2. entgegen § 3 Absatz 1 Cannabis zu medizinischen Zwecken verschreibt, entgegen § 3 Absatz 2 Cannabis zu medizinischen Zwecken ohne ärztliche Verschreibung abgibt oder entgegen § 3 Absatz 1 oder Absatz 3 Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken verabreicht oder einem anderen zum unmittelbaren Verbrauch überlässt,
 
-3. ohne Erlaubnis nach § 4 und ohne nach den §§ 5 oder 22 von der Erlaubnispflicht ausgenommen zu sein, Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken a)anbaut,b)herstellt,c)einführt oder ausführt,d)abgibt,e)sonst in den Verkehr bringt,f)sich verschafft,g)erwirbt oderh)mit Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken Handel treibt, anbaut, herstellt, einführt oder ausführt, abgibt, sonst in den Verkehr bringt, sich verschafft, erwirbt oder mit Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken Handel treibt,
+3. ohne Erlaubnis nach § 4 und ohne nach den §§ 5 oder 22 von der Erlaubnispflicht ausgenommen zu sein, Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken
+
+a) anbaut,
+
+b) herstellt,
+
+c) einführt oder ausführt,
+
+d) abgibt,
+
+e) sonst in den Verkehr bringt,
+
+f) sich verschafft,
+
+g) erwirbt oder
+
+h) mit Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken Handel treibt,
 
 4. Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken besitzt, ohne zugleich im Besitz einer Erlaubnis nach § 4 für den Erwerb oder ohne nach § 5 oder § 22 von der Erlaubnispflicht ausgenommen zu sein, oder
 
@@ -294,9 +352,17 @@ Die zuständigen Behörden der Länder wirken bei der Erstellung des Jahresberic
 
 (2) Absatz 1 Nummer 3 Buchstabe a und g und Nummer 4 findet keine Anwendung in den Fällen, in denen der Täter
 
-1. nicht mehr als die folgenden Mengen an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken, jeweils bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial bezogen auf das Gewicht nach dem Trocknen, besitzt: a)30 Gramm an einem Ort, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, oderb)insgesamt 60 Gramm, 30 Gramm an einem Ort, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, oder insgesamt 60 Gramm,
+1. nicht mehr als die folgenden Mengen an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken, jeweils bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial bezogen auf das Gewicht nach dem Trocknen, besitzt:
 
-2. nicht mehr als die folgenden Mengen an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken erwirbt: a)25 Gramm am Tag,b)50 Gramm im Kalendermonat oder 25 Gramm am Tag, 50 Gramm im Kalendermonat oder
+a) 30 Gramm an einem Ort, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, oder
+
+b) insgesamt 60 Gramm,
+
+2. nicht mehr als die folgenden Mengen an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken erwirbt:
+
+a) 25 Gramm am Tag,
+
+b) 50 Gramm im Kalendermonat oder
 
 3. nicht mehr als drei lebende Cannabispflanzen gleichzeitig anbaut.
 
@@ -308,7 +374,11 @@ Die zuständigen Behörden der Länder wirken bei der Erstellung des Jahresberic
 
 2. durch eine der in Absatz 1 Nummer 1, 2, 3 Buchstabe a bis e oder Buchstabe h bezeichneten Handlungen die Gesundheit mehrerer Menschen gefährdet,
 
-3. als Person über 21 Jahre a)eine in Absatz 1 Nummer 2 oder Nummer 3 Buchstabe d genannte Handlung begeht und dabei Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken an ein Kind oder einen Jugendlichen abgibt, zum unmittelbaren Verbrauch überlässt oder verabreicht oderb)ein Kind oder einen Jugendlichen bestimmt, eine in Absatz 1 Nummer 3 Buchstabe a, f oder Buchstabe g genannte Handlung zu begehen oder zu fördern, oder eine in Absatz 1 Nummer 2 oder Nummer 3 Buchstabe d genannte Handlung begeht und dabei Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken an ein Kind oder einen Jugendlichen abgibt, zum unmittelbaren Verbrauch überlässt oder verabreicht oder ein Kind oder einen Jugendlichen bestimmt, eine in Absatz 1 Nummer 3 Buchstabe a, f oder Buchstabe g genannte Handlung zu begehen oder zu fördern, oder
+3. als Person über 21 Jahre
+
+a) eine in Absatz 1 Nummer 2 oder Nummer 3 Buchstabe d genannte Handlung begeht und dabei Cannabis zu medizinischen Zwecken oder Cannabis zu medizinisch-wissenschaftlichen Zwecken an ein Kind oder einen Jugendlichen abgibt, zum unmittelbaren Verbrauch überlässt oder verabreicht oder
+
+b) ein Kind oder einen Jugendlichen bestimmt, eine in Absatz 1 Nummer 3 Buchstabe a, f oder Buchstabe g genannte Handlung zu begehen oder zu fördern, oder
 
 4. eine Straftat nach Absatz 1 begeht und sich die Handlung auf eine nicht geringe Menge bezieht.
 
@@ -332,6 +402,8 @@ Das Gericht kann die Strafe nach § 49 Absatz 1 des Strafgesetzbuches mildern od
 
 2. freiwillig sein Wissen so rechtzeitig einer Dienststelle offenbart, dass eine Straftat nach § 25 Absatz 4 oder Absatz 5, die mit seiner Tat in Zusammenhang steht und von deren Planung er weiß, noch verhindert werden kann.
 
+War der Täter an der Tat beteiligt, muss sich sein Beitrag zur Aufklärung nach Satz 1 Nummer 1 über den eigenen Tatbeitrag hinaus erstrecken. § 46b Absatz 2 und 3 des Strafgesetzbuches gilt entsprechend.
+
 ### § 26a — Absehen von Verfolgung
 
 (1) Hat das Verfahren ein Vergehen nach § 25 Absatz 1, 3 oder Absatz 6 zum Gegenstand, so kann die Staatsanwaltschaft von der Verfolgung absehen, wenn die Schuld des Täters als gering anzusehen wäre, kein öffentliches Interesse an der Strafverfolgung besteht und der Täter das Cannabis zu medizinischen Zwecken oder das Cannabis zu medizinisch-wissenschaftlichen Zwecken lediglich zum Eigenverbrauch in geringer Menge anbaut, herstellt, einführt, ausführt, durchführt, erwirbt, sich in sonstiger Weise verschafft oder besitzt.
@@ -344,7 +416,11 @@ Das Gericht kann die Strafe nach § 49 Absatz 1 des Strafgesetzbuches mildern od
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. mehr als die und bis zu den folgenden Mengen an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken, jeweils bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial bezogen auf das Gewicht nach dem Trocknen, besitzt, ohne zugleich im Besitz einer Erlaubnis nach § 4 für den Erwerb oder nach § 5 oder § 22 von der Erlaubnispflicht ausgenommen zu sein: a)mehr als 25 Gramm und bis zu 30 Gramm an einem Ort, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, oderb)insgesamt mehr als 50 Gramm und bis zu 60 Gramm, mehr als 25 Gramm und bis zu 30 Gramm an einem Ort, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, oder insgesamt mehr als 50 Gramm und bis zu 60 Gramm,
+1. mehr als die und bis zu den folgenden Mengen an Cannabis zu medizinischen Zwecken oder an Cannabis zu medizinisch-wissenschaftlichen Zwecken, jeweils bei Blüten, blütennahen Blättern oder sonstigem Pflanzenmaterial bezogen auf das Gewicht nach dem Trocknen, besitzt, ohne zugleich im Besitz einer Erlaubnis nach § 4 für den Erwerb oder nach § 5 oder § 22 von der Erlaubnispflicht ausgenommen zu sein:
+
+a) mehr als 25 Gramm und bis zu 30 Gramm an einem Ort, der nicht sein Wohnsitz oder sein gewöhnlicher Aufenthalt ist, oder
+
+b) insgesamt mehr als 50 Gramm und bis zu 60 Gramm,
 
 2. entgegen § 8 Absatz 1 eine Mitteilung nicht richtig, nicht vollständig oder nicht unverzüglich macht,
 

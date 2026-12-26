@@ -18,6 +18,8 @@ Auf Grund des § 44 Abs. 1 Nr. 1 Buchstabe b des Lebensmittel- und Bedarfsgegens
 
 2. für sonstige Bestimmungen über ein Prüflaboratorium, das die Anforderungen nach § 2 Absatz 2 Nummer 1 der Tabakerzeugnisverordnung erfüllt,
 
+verfügen, das zur sachgerechten Durchführung der Untersuchung derartiger Proben geeignet ist.
+
 (2) Für die Akkreditierung der Prüflaboratorien nach Absatz 1 ist die Akkreditierungsstelle im Sinne des § 1 Absatz 1 Satz 1 des Akkreditierungsstellengesetzes zuständig.
 
 (3) Die Akkreditierung eines Prüflaboratoriums durch die nationale Akkreditierungsstelle eines anderen Mitgliedstaates oder eines Drittstaates ist anzuerkennen, soweit

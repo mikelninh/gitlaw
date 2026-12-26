@@ -2,7 +2,8 @@
 
 **Abkürzung:** KraftStDV 2017
 **Ausfertigungsdatum:** 2017-07-12
-**Stand:** Ersetzt V 611-17-2 v. 2.7.1979 I 901 (KraftStDV 1979)
+**Stand:** Zuletzt geändert durch Art. 3 V v. 20.7.2023 I Nr. 199
+**Hinweis:** Ersetzt V 611-17-2 v. 2.7.1979 I 901 (KraftStDV 1979)
 
 ---
 
@@ -20,7 +21,11 @@ Auf Grund des § 15 Absatz 1 des Kraftfahrzeugsteuergesetzes, der zuletzt durch 
 
 1. für inländische Fahrzeuge und für besondere Kennzeichen nach § 1 Absatz 1 Nummer 4 des Gesetzes das Hauptzollamt, in dessen Bezirk die nach § 75 der Fahrzeug-Zulassungsverordnung örtlich zuständige Zulassungsbehörde ihren Sitz hat;
 
-2. für ausländische Fahrzeuge a)zur steuerlichen Abfertigung beim Eingang in das Inland das Hauptzollamt, in dessen Bezirk die Hoheitsgrenze mit dem Fahrzeug überschritten wird,b)in den übrigen Fällen das Hauptzollamt, das zuerst mit der Sache befasst wird; zur steuerlichen Abfertigung beim Eingang in das Inland das Hauptzollamt, in dessen Bezirk die Hoheitsgrenze mit dem Fahrzeug überschritten wird, in den übrigen Fällen das Hauptzollamt, das zuerst mit der Sache befasst wird;
+2. für ausländische Fahrzeuge
+
+a) zur steuerlichen Abfertigung beim Eingang in das Inland das Hauptzollamt, in dessen Bezirk die Hoheitsgrenze mit dem Fahrzeug überschritten wird,
+
+b) in den übrigen Fällen das Hauptzollamt, das zuerst mit der Sache befasst wird;
 
 3. für widerrechtlich benutzte Fahrzeuge das Hauptzollamt, das zuerst mit der Sache befasst wird oder bei Einhaltung der verkehrsrechtlich vorgeschriebenen Zulassung nach Nummer 1 zuständig wäre.
 
@@ -68,7 +73,39 @@ Das Bundesamt für Logistik und Mobilität überwacht die Einhaltung der kraftfa
 
 2. die Mitteilung der in § 63 Absatz 1 der Fahrzeug-Zulassungsverordnung bezeichneten Daten sowie
 
-3. die Mitteilung folgender Daten: a)wenn eine schriftliche Ermächtigung zum Einzug der Kraftfahrzeugsteuer nach § 13 Absatz 1 Nummer 1 des Gesetzes erteilt wird, den für den Einzug der Kraftfahrzeugsteuer von einem Konto erforderlichen Datensatz,b)wenn das Kennzeichen geändert wird, das neue und das bisherige Kennzeichen sowie die übrigen für die Besteuerung notwendigen Angaben,c)wenn der Standort des Fahrzeugs verlegt wird, die neue Anschrift des Halters,d)wenn einem Kraftfahrzeuganhänger in den Fällen des § 10 Absatz 1 des Gesetzes aa)erstmals ein grünes Kennzeichen zugeteilt wird: das Kennzeichen und den Tag der Zuteilung,bb)anstelle eines grünen Kennzeichens ein Kennzeichen mit schwarzer Beschriftung auf weißem Grund zugeteilt wird: das Kennzeichen und den Tag der Zuteilung,e)wenn für einen zum Verkehr zugelassenen Personenkraftwagen in der Zulassungsbescheinigung Teil I (Fahrzeugschein) aa)die nachträgliche Anerkennung als schadstoffarm vermerkt wird, den Tag der Anerkennung als schadstoffarm,bb)der Vermerk „schadstoffarm“ gelöscht wird, den Tag der Löschung,cc)die Anerkennung als besonders partikelreduziert gelöscht wird, den Tag der Löschung,f)wenn ein zum Verkehr zugelassenes Fahrzeug mit einer Abgasreinigungsanlage ausgestattet wird oder diese geändert oder ausgebaut wird, aa)die Art der Anlage,bb)die Änderung oder den Ausbau der Anlage,cc)die durch die Ausstattung, Änderung oder den Ausbau der Anlage erreichte Emissionsklasse unddd)den Tag der nach dem Gesetz maßgeblichen Feststellung durch die Zulassungsbehörde undg)wenn ein Personenkraftwagen oder ein leichtes Nutzfahrzeug zum Verkehr zugelassen wird, die Kohlendioxidemissionen in Gramm je Kilometer nach Maßgabe des Gesetzes. wenn eine schriftliche Ermächtigung zum Einzug der Kraftfahrzeugsteuer nach § 13 Absatz 1 Nummer 1 des Gesetzes erteilt wird, den für den Einzug der Kraftfahrzeugsteuer von einem Konto erforderlichen Datensatz, wenn das Kennzeichen geändert wird, das neue und das bisherige Kennzeichen sowie die übrigen für die Besteuerung notwendigen Angaben, wenn der Standort des Fahrzeugs verlegt wird, die neue Anschrift des Halters, wenn einem Kraftfahrzeuganhänger in den Fällen des § 10 Absatz 1 des Gesetzes aa)erstmals ein grünes Kennzeichen zugeteilt wird: das Kennzeichen und den Tag der Zuteilung,bb)anstelle eines grünen Kennzeichens ein Kennzeichen mit schwarzer Beschriftung auf weißem Grund zugeteilt wird: das Kennzeichen und den Tag der Zuteilung, erstmals ein grünes Kennzeichen zugeteilt wird: das Kennzeichen und den Tag der Zuteilung, anstelle eines grünen Kennzeichens ein Kennzeichen mit schwarzer Beschriftung auf weißem Grund zugeteilt wird: das Kennzeichen und den Tag der Zuteilung, wenn für einen zum Verkehr zugelassenen Personenkraftwagen in der Zulassungsbescheinigung Teil I (Fahrzeugschein) aa)die nachträgliche Anerkennung als schadstoffarm vermerkt wird, den Tag der Anerkennung als schadstoffarm,bb)der Vermerk „schadstoffarm“ gelöscht wird, den Tag der Löschung,cc)die Anerkennung als besonders partikelreduziert gelöscht wird, den Tag der Löschung, die nachträgliche Anerkennung als schadstoffarm vermerkt wird, den Tag der Anerkennung als schadstoffarm, der Vermerk „schadstoffarm“ gelöscht wird, den Tag der Löschung, die Anerkennung als besonders partikelreduziert gelöscht wird, den Tag der Löschung, wenn ein zum Verkehr zugelassenes Fahrzeug mit einer Abgasreinigungsanlage ausgestattet wird oder diese geändert oder ausgebaut wird, aa)die Art der Anlage,bb)die Änderung oder den Ausbau der Anlage,cc)die durch die Ausstattung, Änderung oder den Ausbau der Anlage erreichte Emissionsklasse unddd)den Tag der nach dem Gesetz maßgeblichen Feststellung durch die Zulassungsbehörde und die Art der Anlage, die Änderung oder den Ausbau der Anlage, die durch die Ausstattung, Änderung oder den Ausbau der Anlage erreichte Emissionsklasse und den Tag der nach dem Gesetz maßgeblichen Feststellung durch die Zulassungsbehörde und wenn ein Personenkraftwagen oder ein leichtes Nutzfahrzeug zum Verkehr zugelassen wird, die Kohlendioxidemissionen in Gramm je Kilometer nach Maßgabe des Gesetzes.
+3. die Mitteilung folgender Daten:
+
+a) wenn eine schriftliche Ermächtigung zum Einzug der Kraftfahrzeugsteuer nach § 13 Absatz 1 Nummer 1 des Gesetzes erteilt wird, den für den Einzug der Kraftfahrzeugsteuer von einem Konto erforderlichen Datensatz,
+
+b) wenn das Kennzeichen geändert wird, das neue und das bisherige Kennzeichen sowie die übrigen für die Besteuerung notwendigen Angaben,
+
+c) wenn der Standort des Fahrzeugs verlegt wird, die neue Anschrift des Halters,
+
+d) wenn einem Kraftfahrzeuganhänger in den Fällen des § 10 Absatz 1 des Gesetzes
+
+aa) erstmals ein grünes Kennzeichen zugeteilt wird: das Kennzeichen und den Tag der Zuteilung,
+
+bb) anstelle eines grünen Kennzeichens ein Kennzeichen mit schwarzer Beschriftung auf weißem Grund zugeteilt wird: das Kennzeichen und den Tag der Zuteilung,
+
+e) wenn für einen zum Verkehr zugelassenen Personenkraftwagen in der Zulassungsbescheinigung Teil I (Fahrzeugschein)
+
+aa) die nachträgliche Anerkennung als schadstoffarm vermerkt wird, den Tag der Anerkennung als schadstoffarm,
+
+bb) der Vermerk „schadstoffarm“ gelöscht wird, den Tag der Löschung,
+
+cc) die Anerkennung als besonders partikelreduziert gelöscht wird, den Tag der Löschung,
+
+f) wenn ein zum Verkehr zugelassenes Fahrzeug mit einer Abgasreinigungsanlage ausgestattet wird oder diese geändert oder ausgebaut wird,
+
+aa) die Art der Anlage,
+
+bb) die Änderung oder den Ausbau der Anlage,
+
+cc) die durch die Ausstattung, Änderung oder den Ausbau der Anlage erreichte Emissionsklasse und
+
+dd) den Tag der nach dem Gesetz maßgeblichen Feststellung durch die Zulassungsbehörde und
+
+g) wenn ein Personenkraftwagen oder ein leichtes Nutzfahrzeug zum Verkehr zugelassen wird, die Kohlendioxidemissionen in Gramm je Kilometer nach Maßgabe des Gesetzes.
 
 (3) Die Steuererklärung nach Absatz 2 Nummer 1 und die sonstigen für das Besteuerungsverfahren erforderlichen Mitteilungen können mit Hilfe elektronischer Datenträger oder durch Datenfernübertragung gemäß den §§ 87a bis 87d und 93c der Abgabenordnung dem zuständigen Hauptzollamt oder der dafür bestimmten Datenverarbeitungsstelle übermittelt werden. Voraussetzung ist, dass die Richtigkeit und Vollständigkeit der Datenübermittlung sichergestellt ist.
 
@@ -113,6 +150,8 @@ Der Steuerschuldner hat eine Steuererklärung nach amtlich vorgeschriebenem Vord
 1. am deutschen Teil der Grenze der Europäischen Union bei der Zollstelle, die für die amtliche Abfertigung zuständig ist, oder
 
 2. im Straßenverkehr innerhalb der Europäischen Union bei der Zollstelle, die von der Generalzolldirektion hierzu bestimmt ist.
+
+In den Fällen des Satzes 1 Nummer 2 kann die Steuererklärung vor dem Eingang des Fahrzeugs in das Inland auch auf dem Postweg abgegeben werden; in diesem Fall ist die Steuer gleichzeitig mit der Abgabe der Steuererklärung zu entrichten.
 
 > (+++ § 10: zur Anwendung vgl. § 12 Abs. 2 +++)
 

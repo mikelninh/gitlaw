@@ -2,7 +2,8 @@
 
 **Abkürzung:** PBefG
 **Ausfertigungsdatum:** 1961-03-21
-**Stand:** Neugefasst durch Bek. v. 8.8.1990 I 1690;
+**Stand:** zuletzt geändert durch Art. 3 Abs. 2 G v. 15.5.2026 I Nr. 148
+**Hinweis:** Neugefasst durch Bek. v. 8.8.1990 I 1690;; Änderung durch Art. 15 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -16,9 +17,15 @@
 
 (2) Diesem Gesetz unterliegen nicht Beförderungen
 
-1. mit Personenkraftwagen, wenn a)die Beförderung unentgeltlich erfolgt oderb)das Gesamtentgelt je Kilometer zurückgelegter Strecke den in § 5 Absatz 2 Satz 1 des Bundesreisekostengesetzes genannten Betrag nicht übersteigt; die Beförderung unentgeltlich erfolgt oder das Gesamtentgelt je Kilometer zurückgelegter Strecke den in § 5 Absatz 2 Satz 1 des Bundesreisekostengesetzes genannten Betrag nicht übersteigt;
+1. mit Personenkraftwagen, wenn
+
+a) die Beförderung unentgeltlich erfolgt oder
+
+b) das Gesamtentgelt je Kilometer zurückgelegter Strecke den in § 5 Absatz 2 Satz 1 des Bundesreisekostengesetzes genannten Betrag nicht übersteigt;
 
 2. mit Krankenkraftwagen, wenn damit kranke, verletzte oder sonstige hilfsbedürftige Personen befördert werden, die während der Fahrt einer medizinisch fachlichen Betreuung oder der besonderen Einrichtung des Krankenkraftwagens bedürfen oder bei denen solches auf Grund ihres Zustandes zu erwarten ist.
+
+Satz 1 Nummer 1 gilt auch, wenn die Beförderungen geschäftsmäßig sind.
 
 (3) Den Vorschriften dieses Gesetzes unterliegt außerdem die Vermittlung von Beförderungen gemäß Absatz 1. Vermittlung im Sinne von Satz 1 ist die Tätigkeit von Betreibern von Mobilitätsplattformen, deren Hauptgeschäftszweck auf den Abschluss eines Vertrages über eine gemäß § 2 genehmigungspflichtige Beförderung ausgerichtet ist, und die nicht selbst Beförderer nach Absatz 1 Satz 1 sind.
 
@@ -37,6 +44,8 @@ Bei Anwendung dieses Gesetzes sind die Ziele des Klimaschutzes und der Nachhalti
 3. mit Kraftfahrzeugen im Linienverkehr (§§ 42, 42a, 43 und 44) oder
 
 4. mit Kraftfahrzeugen im Gelegenheitsverkehr (§ 46)
+
+Personen befördert, muß im Besitz einer Genehmigung sein. Er ist Unternehmer im Sinne dieses Gesetzes.
 
 (1a) Wer als Nachunternehmer im Auftrag des Unternehmers eine entgeltliche Beförderung von Personen mit Kraftomnibussen durchführt, muss eine Genehmigung nach diesem Gesetz besitzen, die die eingesetzten Fahrzeuge umfasst. Dies gilt nicht, wenn die Voraussetzungen nach Artikel 1 Absatz 4 Buchstabe b oder c der Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates (ABl. L 300 vom 14.11.2009, S. 51), die zuletzt durch die Verordnung (EU) Nr. 517/2013 (ABl. L 158 vom 10.6.2013, S. 1) geändert worden ist, erfüllt sind oder der Nachunternehmer ausschließlich innerstaatliche Beförderungen im Sinne des Artikels 1 Absatz 5 der Verordnung (EG) Nr. 1071/2009 durchführt.
 
@@ -74,9 +83,21 @@ Bei Anwendung dieses Gesetzes sind die Ziele des Klimaschutzes und der Nachhalti
 
 (1) Der Unternehmer und der Vermittler sind verpflichtet, die folgenden statischen und dynamischen Daten sowie die entsprechenden Metadaten, die im Zusammenhang mit der Beförderung von Personen im Linienverkehr nach den §§ 42, 42a und 44 sowie im Gelegenheitsverkehr nach den §§ 47, 49 und 50 entstehen, nach Maßgabe der nach § 57 Absatz 1 Nummer 12 zu erlassenden Rechtsverordnung über den Nationalen Zugangspunkt nach § 2 Nummer 11 des Intelligente Verkehrssysteme Gesetzes vom 11. Juni 2013 (BGBl. I S. 1553), das zuletzt durch Artikel 1 des Gesetzes vom 17. Juni 2017 (BGBl. I S. 2690) geändert worden ist, bereitzustellen:
 
-1. Daten im Zusammenhang mit der Beförderung von Personen im Linienverkehr: a)Name und Kontaktdaten des Anbieters, Fahrpläne, Routen, Preise oder Tarifstruktur, Buchungs- und Bezahlmöglichkeiten sowie Daten zur Barrierefreiheit und zum Umweltstandard der eingesetzten Fahrzeuge;b)Ausfälle, Störungen sowie Verspätungen und die voraussichtliche Abfahrts- und Ankunftszeit sowie die tatsächliche oder prognostizierte Auslastung des Verkehrsmittels;c)Bahnhöfe, Haltestellen und andere Zugangsknoten sowie Daten zu deren Barrierefreiheit; hierunter fallen auch Daten zur vorhandenen Infrastruktur an den Zugangsknoten wie Plattformen, Verkaufsstellen, Treppenhäuser, Rolltreppen und Aufzügen sowied)aktueller Betriebsstatus der unter Buchstabe c genannten Zugangsknoten und der dort vorhandenen Infrastruktur; Name und Kontaktdaten des Anbieters, Fahrpläne, Routen, Preise oder Tarifstruktur, Buchungs- und Bezahlmöglichkeiten sowie Daten zur Barrierefreiheit und zum Umweltstandard der eingesetzten Fahrzeuge; Ausfälle, Störungen sowie Verspätungen und die voraussichtliche Abfahrts- und Ankunftszeit sowie die tatsächliche oder prognostizierte Auslastung des Verkehrsmittels; Bahnhöfe, Haltestellen und andere Zugangsknoten sowie Daten zu deren Barrierefreiheit; hierunter fallen auch Daten zur vorhandenen Infrastruktur an den Zugangsknoten wie Plattformen, Verkaufsstellen, Treppenhäuser, Rolltreppen und Aufzügen sowie aktueller Betriebsstatus der unter Buchstabe c genannten Zugangsknoten und der dort vorhandenen Infrastruktur;
+1. Daten im Zusammenhang mit der Beförderung von Personen im Linienverkehr:
 
-2. Daten im Zusammenhang mit der Beförderung von Personen im Gelegenheitsverkehr: a)Name und Kontaktdaten des Anbieters, Bediengebiet und -zeiten, Standorte und Stationen einschließlich ihrer Anzahl, Preise, Buchungs- und Bezahlmöglichkeiten, Daten zur Barrierefreiheit sowie zum Umweltstandard der eingesetzten Fahrzeuge;b)Daten zur Verfügbarkeit von Fahrzeugen an Stationen und im Verkehr inklusive deren Auslastung in Echtzeit sowie Daten zu den tatsächlich abgerechneten Kosten. Name und Kontaktdaten des Anbieters, Bediengebiet und -zeiten, Standorte und Stationen einschließlich ihrer Anzahl, Preise, Buchungs- und Bezahlmöglichkeiten, Daten zur Barrierefreiheit sowie zum Umweltstandard der eingesetzten Fahrzeuge; Daten zur Verfügbarkeit von Fahrzeugen an Stationen und im Verkehr inklusive deren Auslastung in Echtzeit sowie Daten zu den tatsächlich abgerechneten Kosten.
+a) Name und Kontaktdaten des Anbieters, Fahrpläne, Routen, Preise oder Tarifstruktur, Buchungs- und Bezahlmöglichkeiten sowie Daten zur Barrierefreiheit und zum Umweltstandard der eingesetzten Fahrzeuge;
+
+b) Ausfälle, Störungen sowie Verspätungen und die voraussichtliche Abfahrts- und Ankunftszeit sowie die tatsächliche oder prognostizierte Auslastung des Verkehrsmittels;
+
+c) Bahnhöfe, Haltestellen und andere Zugangsknoten sowie Daten zu deren Barrierefreiheit; hierunter fallen auch Daten zur vorhandenen Infrastruktur an den Zugangsknoten wie Plattformen, Verkaufsstellen, Treppenhäuser, Rolltreppen und Aufzügen sowie
+
+d) aktueller Betriebsstatus der unter Buchstabe c genannten Zugangsknoten und der dort vorhandenen Infrastruktur;
+
+2. Daten im Zusammenhang mit der Beförderung von Personen im Gelegenheitsverkehr:
+
+a) Name und Kontaktdaten des Anbieters, Bediengebiet und -zeiten, Standorte und Stationen einschließlich ihrer Anzahl, Preise, Buchungs- und Bezahlmöglichkeiten, Daten zur Barrierefreiheit sowie zum Umweltstandard der eingesetzten Fahrzeuge;
+
+b) Daten zur Verfügbarkeit von Fahrzeugen an Stationen und im Verkehr inklusive deren Auslastung in Echtzeit sowie Daten zu den tatsächlich abgerechneten Kosten.
 
 (2) Die Bereitstellung der in Absatz 1 Nummer 1 Buchstabe a und c sowie in Nummer 2 Buchstabe a genannten Daten hat einmalig, die Bereitstellung der in Absatz 1 Nummer 1 Buchstabe b und d und Nummer 2 Buchstabe b genannten Daten hat fortlaufend in Echtzeit zu erfolgen. Die Daten sind in einem maschinenlesbaren Format bereitzustellen. Näheres bestimmt die nach § 57 Absatz 1 Nummer 12 zu erlassende Rechtsverordnung. Unternehmer und Vermittler müssen die in Absatz 1 Nummer 1 Buchstabe a und c und Nummer 2 Buchstabe a genannten Daten aktualisieren, soweit sich in ihrem Geschäftsbetrieb Änderungen ergeben.
 
@@ -106,6 +127,8 @@ Bei Anwendung dieses Gesetzes sind die Ziele des Klimaschutzes und der Nachhalti
 
 2. den Ländern und Kommunen für hoheitliche Zwecke, wie etwa die Verkehrslenkung oder den Klimaschutz,
 
+wenn die Daten zur Erreichung dieser Zwecke erforderlich sind. Die Bundesministerien dürfen die nach Satz 1 erhaltenen Daten auch Dritten zur Durchführung wissenschaftlicher Studien zur Verfügung stellen, wenn die Dritten ihnen gegenüber die Fachkunde nachgewiesen und die vertrauliche Behandlung der Daten zugesichert haben.
+
 (3) Behörden nach § 8 Absatz 3 sowie §§ 11 und 29 sind befugt,
 
 1. Daten nach § 3a Absatz 1 Nummer 1 Buchstabe a und c sowie Nummer 2 Buchstabe a zu erheben, zu speichern und zu verwenden, soweit dies zur Überprüfung von Maßgaben nach den §§ 40, 41, 49 Absatz 4, § 50 Absatz 3 und 4 sowie §§ 51 und 51a erforderlich ist, und
@@ -128,9 +151,15 @@ Bei Anwendung dieses Gesetzes sind die Ziele des Klimaschutzes und der Nachhalti
 
 (1) Der Nationale Zugangspunkt und Behörden nach § 8 Absatz 3 sowie §§ 11 und 29 haben personenbezogene Daten unverzüglich zu löschen, wenn sie für die in § 3b Absatz 1 oder 3 genannten Zwecke nicht mehr erforderlich sind, spätestens jedoch
 
-1. sobald der jeweilige Empfänger a)im Fall von Adressdaten des Unternehmers Kenntnis über den Widerruf, die Rücknahme oder das Erlöschen der Genehmigung oder über den Ablauf der Geltungsdauer erlangt hat,b)im Fall von Adressdaten des Vermittlers Kenntnis über die Geschäftsaufgabe erlangt hat und im Fall von Adressdaten des Unternehmers Kenntnis über den Widerruf, die Rücknahme oder das Erlöschen der Genehmigung oder über den Ablauf der Geltungsdauer erlangt hat, im Fall von Adressdaten des Vermittlers Kenntnis über die Geschäftsaufgabe erlangt hat und
+1. sobald der jeweilige Empfänger
+
+a) im Fall von Adressdaten des Unternehmers Kenntnis über den Widerruf, die Rücknahme oder das Erlöschen der Genehmigung oder über den Ablauf der Geltungsdauer erlangt hat,
+
+b) im Fall von Adressdaten des Vermittlers Kenntnis über die Geschäftsaufgabe erlangt hat und
 
 2. im Fall von Daten nach § 3a Absatz 1 Nummer 2 Buchstabe b, soweit die Daten nicht durch Überschreiben gelöscht wurden, drei Monate nach deren Übermittlung.
+
+Der Nationale Zugangspunkt hat dynamische Daten nach § 3a Absatz 1 Nummer 2 Buchstabe b, bei denen er davon Kenntnis erlangt, dass auf Grund der besonderen Umstände des Einzelfalls die Gefahr besteht, dass mit diesen Daten Bewegungen und Standorte individualisierbarer Personen nachvollzogen werden können und diese Personen nicht in die Übermittlung eingewilligt haben, unverzüglich zu löschen.
 
 (2) Erbringer bedarfsgesteuerter Mobilitätsdienstleistungen oder multimodaler Reiseinformationsdienste für Endnutzer nach Artikel 2 Nummer 12 der Delegierten Verordnung (EU) 2017/1926 haben personenbezogene Daten unverzüglich zu löschen, wenn sie für die in § 3b Absatz 4 genannten Zwecke nicht mehr erforderlich sind, spätestens jedoch wenn
 
@@ -157,6 +186,8 @@ Bei Anwendung dieses Gesetzes sind die Ziele des Klimaschutzes und der Nachhalti
 1. den Verkehrsraum öffentlicher Straßen benutzen und sich mit ihren baulichen und betrieblichen Einrichtungen sowie in ihrer Betriebsweise der Eigenart des Straßenverkehrs anpassen oder
 
 2. einen besonderen Bahnkörper haben und in der Betriebsweise den unter Nummer 1 bezeichneten Bahnen gleichen oder ähneln
+
+und ausschließlich oder überwiegend der Beförderung von Personen im Orts- oder Nachbarschaftsbereich dienen.
 
 (2) Als Straßenbahnen gelten auch Bahnen, die als Hoch- und Untergrundbahnen, Schwebebahnen oder ähnliche Bahnen besonderer Bauart angelegt sind oder angelegt werden, ausschließlich oder überwiegend der Beförderung von Personen im Orts- oder Nachbarschaftsbereich dienen und nicht Bergbahnen oder Seilbahnen sind.
 
@@ -224,7 +255,7 @@ Die Verpflichtungen des Unternehmers nach diesem Gesetz werden durch rechtsgesch
 
 (1) Ein wettbewerbliches Vergabeverfahren nach Artikel 5 Absatz 3 der Verordnung (EG) Nr. 1370/2007 muss die Anforderungen nach den Absätzen 2 bis 7 erfüllen.
 
-(2) Die Bekanntmachung über das vorgesehene wettbewerbliche Vergabeverfahren muss allen in Betracht kommenden Bietern zugänglich sein. Sie kann auf der Internetseite www.bund.de veröffentlicht werden. Die Bekanntmachung muss alle für die Teilnahme an dem Vergabeverfahren erforderlichen Informationen enthalten, insbesondere Informationen über
+(2) Die Bekanntmachung über das vorgesehene wettbewerbliche Vergabeverfahren muss allen in Betracht kommenden Bietern zugänglich sein. Sie soll auf der Internetseite oeffentlichevergabe.de veröffentlicht werden. Die Bekanntmachung muss alle für die Teilnahme an dem Vergabeverfahren erforderlichen Informationen enthalten, insbesondere Informationen über
 
 1. den vorgesehenen Ablauf des wettbewerblichen Vergabeverfahrens,
 
@@ -234,9 +265,9 @@ Die Verpflichtungen des Unternehmers nach diesem Gesetz werden durch rechtsgesch
 
 4. Zuschlagskriterien einschließlich deren vorgesehener Gewichtung.
 
-(3) Die Dienstleistungen sind eindeutig und umfassend zu beschreiben, sodass alle in Betracht kommenden Bieter die Beschreibung im gleichen Sinne verstehen müssen und miteinander vergleichbare Angebote zu erwarten sind. Fristen sind unter Berücksichtigung der Komplexität der Dienstleistungen angemessen zu setzen.
+(3) Die Dienstleistungen sind so eindeutig wie möglich zu beschreiben, sodass alle in Betracht kommenden Bieter die Beschreibung im gleichen Sinne verstehen müssen und miteinander vergleichbare Angebote zu erwarten sind. Fristen sind unter Berücksichtigung der Komplexität der Dienstleistungen angemessen zu setzen.
 
-(4) Die Teilnehmer an dem wettbewerblichen Vergabeverfahren sind gleich zu behandeln. Der Zuschlag ist auf das unter Berücksichtigung aller Umstände wirtschaftlichste Angebot zu erteilen.
+(4) Die Teilnehmer an dem wettbewerblichen Vergabeverfahren sind gleich zu behandeln, es sei denn, eine Ungleichbehandlung ist unionsrechtlich oder auf Grund eines Bundesgesetzes geboten oder gestattet. Der Zuschlag ist auf das unter Berücksichtigung aller Umstände wirtschaftlichste Angebot zu erteilen.
 
 (5) Werden Unteraufträge zugelassen, kann vorgegeben werden, dass die Übertragung von Unteraufträgen nach wettbewerblichen Grundsätzen vorzunehmen ist.
 
@@ -290,15 +321,53 @@ Entstehen Zweifel darüber, ob eine Personenbeförderung den Vorschriften dieses
 
 (1) Der Antrag auf Erteilung der Genehmigung soll enthalten
 
-1. in allen Fällena)Namen sowie Wohn- und Betriebssitz des Antragstellers, bei natürlichen Personen außerdem Geburtstag und Geburtsort,b)Angaben darüber, ob der Antragsteller bereits eine Genehmigung für eine Verkehrsart besitzt oder besessen hat,c)eine Darstellung der Maßnahmen zur Erreichung des Ziels der vollständigen Barrierefreiheit des beantragten Verkehrs entsprechend den Aussagen im Nahverkehrsplan (§ 8 Absatz 3 Satz 3),d)Beginn und Ende der beantragten Geltungsdauer,e)gegebenenfalls den Nachweis über einen öffentlichen Dienstleistungsauftrag im Sinne von Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1370/2007; Namen sowie Wohn- und Betriebssitz des Antragstellers, bei natürlichen Personen außerdem Geburtstag und Geburtsort, Angaben darüber, ob der Antragsteller bereits eine Genehmigung für eine Verkehrsart besitzt oder besessen hat, eine Darstellung der Maßnahmen zur Erreichung des Ziels der vollständigen Barrierefreiheit des beantragten Verkehrs entsprechend den Aussagen im Nahverkehrsplan (§ 8 Absatz 3 Satz 3), Beginn und Ende der beantragten Geltungsdauer, gegebenenfalls den Nachweis über einen öffentlichen Dienstleistungsauftrag im Sinne von Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1370/2007;
+1. in allen Fällen
 
-2. bei einem Straßenbahn- oder Obusverkehra)eine Übersichtskarte, in der die beantragte Strecke mit Haltestellen und alle in dem Verkehrsgebiet bereits vorhandenen Schienenbahnen, Obuslinien, Kraftfahrzeuglinien und Schiffahrtslinien, letztere soweit sie dem Berufsverkehr dienen, eingezeichnet sind,b)Beförderungsentgelte und Fahrplan,c)auf Verlangen der Genehmigungsbehörde einen Bauplan mit Kostenanschlag sowie Beschreibung der Anlage, Angaben über die höchste und tiefste Lage des Fahrdrahts, Längs- und Querschnitte sowie Pläne für notwendige Änderungen an öffentlichen Straßen, Beschreibung der Fahrzeuge einschließlich der Schaltpläne und der Betriebsweise; eine Übersichtskarte, in der die beantragte Strecke mit Haltestellen und alle in dem Verkehrsgebiet bereits vorhandenen Schienenbahnen, Obuslinien, Kraftfahrzeuglinien und Schiffahrtslinien, letztere soweit sie dem Berufsverkehr dienen, eingezeichnet sind, Beförderungsentgelte und Fahrplan, auf Verlangen der Genehmigungsbehörde einen Bauplan mit Kostenanschlag sowie Beschreibung der Anlage, Angaben über die höchste und tiefste Lage des Fahrdrahts, Längs- und Querschnitte sowie Pläne für notwendige Änderungen an öffentlichen Straßen, Beschreibung der Fahrzeuge einschließlich der Schaltpläne und der Betriebsweise;
+a) Namen sowie Wohn- und Betriebssitz des Antragstellers, bei natürlichen Personen außerdem Geburtstag und Geburtsort,
 
-3. bei einem Linienverkehr mit Kraftfahrzeugena)eine Übersichtskarte in der unter Nummer 2 Buchstabe a beschriebenen Form,b)die Länge der Linie, bei Unterwegsbedienung auch der Teilstrecken, in Kilometern,c)Angaben über die Zahl, die Art und das Fassungsvermögen (Sitz- und Stehplätze) der zu verwendenden Fahrzeuge,d)Beförderungsentgelte und Fahrplan; eine Übersichtskarte in der unter Nummer 2 Buchstabe a beschriebenen Form, die Länge der Linie, bei Unterwegsbedienung auch der Teilstrecken, in Kilometern, Angaben über die Zahl, die Art und das Fassungsvermögen (Sitz- und Stehplätze) der zu verwendenden Fahrzeuge, Beförderungsentgelte und Fahrplan;
+b) Angaben darüber, ob der Antragsteller bereits eine Genehmigung für eine Verkehrsart besitzt oder besessen hat,
 
-3a. bei einem Linienbedarfsverkehr mit Kraftfahrzeugen abweichend von Nummer 3 a)eine Übersichtskarte, in der das beantragte Gebiet und alle in dem Gebiet bereits vorhandenen Verkehre entsprechend den Vorgaben in Nummer 2 Buchstabe a eingezeichnet sind,b)Angaben über die Anzahl, die Art und das Fassungsvermögen der zu verwendenden Fahrzeuge undc)Beförderungsentgelte und Bedienzeiten; eine Übersichtskarte, in der das beantragte Gebiet und alle in dem Gebiet bereits vorhandenen Verkehre entsprechend den Vorgaben in Nummer 2 Buchstabe a eingezeichnet sind, Angaben über die Anzahl, die Art und das Fassungsvermögen der zu verwendenden Fahrzeuge und Beförderungsentgelte und Bedienzeiten;
+c) eine Darstellung der Maßnahmen zur Erreichung des Ziels der vollständigen Barrierefreiheit des beantragten Verkehrs entsprechend den Aussagen im Nahverkehrsplan (§ 8 Absatz 3 Satz 3),
 
-4. bei einem Gelegenheitsverkehr mit Kraftfahrzeugena)Verkehrsform des Gelegenheitsverkehrs (§ 46),b)Angaben über die Zahl, die Art und das Fassungsvermögen (Sitzplätze) der zu verwendenden Fahrzeuge,c)und ergänzend bei einem gebündelten Bedarfsverkehr eine Übersichtskarte, in der das Gebiet, in dem der Verkehr durchgeführt werden soll, eingezeichnet ist. Verkehrsform des Gelegenheitsverkehrs (§ 46), Angaben über die Zahl, die Art und das Fassungsvermögen (Sitzplätze) der zu verwendenden Fahrzeuge, und ergänzend bei einem gebündelten Bedarfsverkehr eine Übersichtskarte, in der das Gebiet, in dem der Verkehr durchgeführt werden soll, eingezeichnet ist.
+d) Beginn und Ende der beantragten Geltungsdauer,
+
+e) gegebenenfalls den Nachweis über einen öffentlichen Dienstleistungsauftrag im Sinne von Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1370/2007;
+
+2. bei einem Straßenbahn- oder Obusverkehr
+
+a) eine Übersichtskarte, in der die beantragte Strecke mit Haltestellen und alle in dem Verkehrsgebiet bereits vorhandenen Schienenbahnen, Obuslinien, Kraftfahrzeuglinien und Schiffahrtslinien, letztere soweit sie dem Berufsverkehr dienen, eingezeichnet sind,
+
+b) Beförderungsentgelte und Fahrplan,
+
+c) auf Verlangen der Genehmigungsbehörde einen Bauplan mit Kostenanschlag sowie Beschreibung der Anlage, Angaben über die höchste und tiefste Lage des Fahrdrahts, Längs- und Querschnitte sowie Pläne für notwendige Änderungen an öffentlichen Straßen, Beschreibung der Fahrzeuge einschließlich der Schaltpläne und der Betriebsweise;
+
+3. bei einem Linienverkehr mit Kraftfahrzeugen
+
+a) eine Übersichtskarte in der unter Nummer 2 Buchstabe a beschriebenen Form,
+
+b) die Länge der Linie, bei Unterwegsbedienung auch der Teilstrecken, in Kilometern,
+
+c) Angaben über die Zahl, die Art und das Fassungsvermögen (Sitz- und Stehplätze) der zu verwendenden Fahrzeuge,
+
+d) Beförderungsentgelte und Fahrplan;
+
+3a. bei einem Linienbedarfsverkehr mit Kraftfahrzeugen abweichend von Nummer 3
+
+a) eine Übersichtskarte, in der das beantragte Gebiet und alle in dem Gebiet bereits vorhandenen Verkehre entsprechend den Vorgaben in Nummer 2 Buchstabe a eingezeichnet sind,
+
+b) Angaben über die Anzahl, die Art und das Fassungsvermögen der zu verwendenden Fahrzeuge und
+
+c) Beförderungsentgelte und Bedienzeiten;
+
+4. bei einem Gelegenheitsverkehr mit Kraftfahrzeugen
+
+a) Verkehrsform des Gelegenheitsverkehrs (§ 46),
+
+b) Angaben über die Zahl, die Art und das Fassungsvermögen (Sitzplätze) der zu verwendenden Fahrzeuge,
+
+c) und ergänzend bei einem gebündelten Bedarfsverkehr eine Übersichtskarte, in der das Gebiet, in dem der Verkehr durchgeführt werden soll, eingezeichnet ist.
+
+Bei einem Personenfernverkehr (§ 42a Satz 1) genügt abweichend von Satz 1 Nummer 3 Buchstabe a eine Übersichtskarte, in der die beantragte Strecke mit Haltestellen eingezeichnet ist und abweichend von Satz 1 Nummer 3 Buchstabe d der Fahrplan. Der Antrag auf Erteilung der Genehmigung sowie die dafür notwendigen Dokumente können in elektronischer Form eingereicht werden.
 
 (1a) Um bestimmte Standards des beantragten Verkehrs verbindlich zuzusichern, kann der Antragsteller dem Genehmigungsantrag weitere Bestandteile hinzufügen, die als verbindliche Zusicherungen zu bezeichnen sind.
 
@@ -328,6 +397,8 @@ Entstehen Zweifel darüber, ob eine Personenbeförderung den Vorschriften dieses
 
 4. der Antragsteller und die von ihm mit der Durchführung von Verkehrsleistungen beauftragten Unternehmer ihren Betriebssitz oder ihre Niederlassung im Sinne des Handelsrechts im Inland haben.
 
+Die fachliche Eignung nach Satz 1 Nr. 3 wird durch eine angemessene Tätigkeit in einem Unternehmen des Straßenpersonenverkehrs oder durch Ablegung einer Prüfung nachgewiesen.
+
 (1a) Abweichend von Absatz 1 darf beim Verkehr mit Kraftomnibussen die Genehmigung nur erteilt werden, wenn die Anforderungen nach Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates (ABl. L 300 vom 14.11.2009, S. 51) erfüllt sind.
 
 (2) Beim Straßenbahn-, Obusverkehr und Linienverkehr mit Kraftfahrzeugen ist die Genehmigung zu versagen, wenn
@@ -336,7 +407,17 @@ Entstehen Zweifel darüber, ob eine Personenbeförderung den Vorschriften dieses
 
 2. der beantragte Verkehr ein ausschließliches Recht im Sinne von Artikel 2 Buchstabe f der Verordnung (EG) Nr. 1370/2007 verletzt, das von der zuständigen Behörde nach § 8a Absatz 1 in einem öffentlichen Dienstleistungsauftrag nach Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1370/2007 unter Beachtung der in § 8a Absatz 8 genannten Voraussetzungen gewährt wurde,
 
-3. durch den beantragten Verkehr die öffentlichen Verkehrsinteressen beeinträchtigt werden, insbesonderea)der Verkehr mit den vorhandenen Verkehrsmitteln befriedigend bedient werden kann,b)der beantragte Verkehr ohne eine wesentliche Verbesserung der Verkehrsbedienung Verkehrsaufgaben wahrnehmen soll, die vorhandene Unternehmen oder Eisenbahnen bereits wahrnehmen,c)die für die Bedienung dieses Verkehrs vorhandenen Unternehmen oder Eisenbahnen bereit sind, die notwendige Ausgestaltung des Verkehrs innerhalb einer von der Genehmigungsbehörde festzusetzenden Frist und, soweit es sich um öffentlichen Personennahverkehr handelt, unter den Voraussetzungen des § 8 Absatz 3 selbst durchzuführen oderd)der beantragte Verkehr einzelne ertragreiche Linien oder ein Teilnetz aus einem vorhandenen Verkehrsnetz oder aus einem im Nahverkehrsplan im Sinne des § 8 Absatz 3 festgelegten Linienbündel herauslösen würde. der Verkehr mit den vorhandenen Verkehrsmitteln befriedigend bedient werden kann, der beantragte Verkehr ohne eine wesentliche Verbesserung der Verkehrsbedienung Verkehrsaufgaben wahrnehmen soll, die vorhandene Unternehmen oder Eisenbahnen bereits wahrnehmen, die für die Bedienung dieses Verkehrs vorhandenen Unternehmen oder Eisenbahnen bereit sind, die notwendige Ausgestaltung des Verkehrs innerhalb einer von der Genehmigungsbehörde festzusetzenden Frist und, soweit es sich um öffentlichen Personennahverkehr handelt, unter den Voraussetzungen des § 8 Absatz 3 selbst durchzuführen oder der beantragte Verkehr einzelne ertragreiche Linien oder ein Teilnetz aus einem vorhandenen Verkehrsnetz oder aus einem im Nahverkehrsplan im Sinne des § 8 Absatz 3 festgelegten Linienbündel herauslösen würde.
+3. durch den beantragten Verkehr die öffentlichen Verkehrsinteressen beeinträchtigt werden, insbesondere
+
+a) der Verkehr mit den vorhandenen Verkehrsmitteln befriedigend bedient werden kann,
+
+b) der beantragte Verkehr ohne eine wesentliche Verbesserung der Verkehrsbedienung Verkehrsaufgaben wahrnehmen soll, die vorhandene Unternehmen oder Eisenbahnen bereits wahrnehmen,
+
+c) die für die Bedienung dieses Verkehrs vorhandenen Unternehmen oder Eisenbahnen bereit sind, die notwendige Ausgestaltung des Verkehrs innerhalb einer von der Genehmigungsbehörde festzusetzenden Frist und, soweit es sich um öffentlichen Personennahverkehr handelt, unter den Voraussetzungen des § 8 Absatz 3 selbst durchzuführen oder
+
+d) der beantragte Verkehr einzelne ertragreiche Linien oder ein Teilnetz aus einem vorhandenen Verkehrsnetz oder aus einem im Nahverkehrsplan im Sinne des § 8 Absatz 3 festgelegten Linienbündel herauslösen würde.
+
+Satz 1 Nummer 2 und 3 gilt nicht für den Personenfernverkehr (§ 42a Satz 1).
 
 (2a) Im öffentlichen Personennahverkehr kann die Genehmigung versagt werden, wenn der beantragte Verkehr mit einem Nahverkehrsplan im Sinne des § 8 Absatz 3 nicht in Einklang steht. Die Genehmigung ist zu versagen, wenn ein in der Frist nach § 12 Absatz 6 gestellter Antrag die in der Vorabbekanntmachung beschriebenen Anforderungen nicht erfüllt oder sich nur auf Teilleistungen bezieht, es sei denn, die zuständige Behörde erteilt gegenüber der Genehmigungsbehörde ihr Einvernehmen zu den beantragten Abweichungen. Die Genehmigung ist zu erteilen, wenn der beantragte und in seinen Bestandteilen verbindlich zugesicherte Verkehr mindestens dem bisherigen Verkehrsangebot entspricht und darüber hinaus von den in der Vorabbekanntmachung beschriebenen weitergehenden Anforderungen zur Sicherstellung der ausreichenden Verkehrsbedienung nur unwesentlich abweicht. Als wesentlich gelten grundsätzlich Abweichungen von Anforderungen zu Linienweg und Haltestellen, zu Bedienungshäufigkeit und Bedienungszeitraum, zur Abstimmung der Fahrpläne und zur Barrierefreiheit. Das Gleiche gilt für Anforderungen zur Anwendung verbundener Beförderungstarife und Beförderungsbedingungen, für die ein Ausgleich nach der Verordnung (EG) Nr. 1370/2007 gezahlt werden soll. Sofern diese Abweichungen Anforderungen betreffen, die über das bisherige Verkehrsangebot hinausgehen, sind sie nur dann wesentlich, wenn der Unternehmer, der diesen Verkehr bisher betrieben hat, hierzu angehört wurde und diese Anforderungen für die ausreichende Verkehrsbedienung erforderlich sind.
 
@@ -356,6 +437,8 @@ Entstehen Zweifel darüber, ob eine Personenbeförderung den Vorschriften dieses
 
 4. die Anzahl und Ursachen der Geschäftsaufgaben.
 
+Zur Feststellung der Auswirkungen früher erteilter Genehmigungen auf die öffentlichen Verkehrsinteressen soll die Genehmigungsbehörde vor der Entscheidung über neue Anträge einen Beobachtungszeitraum einschalten. Der Beobachtungszeitraum soll höchstens ein Jahr seit der letzten Erteilung einer Genehmigung betragen.
+
 (5) Bei der Erteilung der Genehmigungen für den Taxenverkehr sind Neubewerber und vorhandene Unternehmer angemessen zu berücksichtigen. Innerhalb der Gruppen sollen die Antragsteller nach der zeitlichen Reihenfolge des Eingangs der Anträge berücksichtigt werden. Ein Antragsteller wird unabhängig vom Zeitpunkt der Antragstellung nachrangig behandelt, wenn er
 
 1. das Taxengewerbe nicht als Hauptbeschäftigung zu betreiben beabsichtigt,
@@ -363,6 +446,8 @@ Entstehen Zweifel darüber, ob eine Personenbeförderung den Vorschriften dieses
 2. sein Unternehmen nicht als Hauptbeschäftigung betrieben hat oder innerhalb der letzten acht Jahre ganz oder teilweise veräußert oder verpachtet hat oder
 
 3. seiner Betriebspflicht nicht ordnungsgemäß nachgekommen ist.
+
+Einem Antragsteller darf jeweils nur eine Genehmigung erteilt werden, sofern nicht mehr Genehmigungen erteilt werden können, als Antragsteller vorhanden sind. Die Genehmigung ist Neubewerbern für die Dauer von zwei Jahren zu erteilen; die aus der Genehmigung erwachsenden Rechte und Pflichten dürfen während dieses Zeitraums nicht übertragen werden.
 
 (5a) Bei einem gebündelten Bedarfsverkehr kann die Genehmigung versagt werden, wenn die öffentlichen Verkehrsinteressen dadurch beeinträchtigt werden, dass durch die Ausübung des beantragten Verkehrs die Verkehrseffizienz im beantragten Bediengebiet nicht mehr sichergestellt ist. Hierbei sind für den Bezirk der Genehmigungsbehörde von dieser zu berücksichtigen:
 
@@ -385,6 +470,8 @@ Entstehen Zweifel darüber, ob eine Personenbeförderung den Vorschriften dieses
 2. die Stellungnahmen der im Einzugsbereich des beantragten Verkehrs liegenden Gemeinden, bei kreisangehörigen Gemeinden auch der Landkreise, der Aufgabenträger und der Verbundorganisationen, soweit diese Aufgaben für die Aufgabenträger oder Unternehmer wahrnehmen, der örtlich zuständigen Träger der Straßenbaulast, der nach Landesrecht zuständigen Planungsbehörden und der für Gewerbeaufsicht zuständigen Behörden sowie anderer Behörden, deren Aufgaben durch den Antrag berührt werden, einzuholen;
 
 3. die Industrie- und Handelskammern, die betroffenen Fachgewerkschaften und die Fachverbände der Verkehrtreibenden gutachtlich zu hören; sie kann auch weitere Stellen hören.
+
+Bei einem Antrag auf Erteilung einer Genehmigung für einen eigenwirtschaftlichen Verkehr mit Straßenbahnen, Obussen oder Kraftfahrzeugen im Linienverkehr ist das Anhörungsverfahren erst nach dem Ablauf der Antragsfrist in § 12 Absatz 5 oder 6 durchzuführen.
 
 (2) Vor der Entscheidung über den Antrag auf Erteilung einer Genehmigung für die Beförderung von Personen mit Kraftfahrzeugen im Gelegenheitsverkehr hat die Genehmigungsbehörde die Gemeinde, in deren Gebiet der Betriebssitz des Unternehmens liegt, die nach Landesrecht für die Gewerbeaufsicht zuständige Behörde, die Industrie- und Handelskammer, die Fachgewerkschaften und Verkehrsverbände gutachtlich zu hören. Sie kann auch weitere Stellen hören.
 
@@ -530,6 +617,8 @@ Der Unternehmer ist zur Beförderung verpflichtet, wenn
 
 3. bei Verkehren nach § 8a Absatz 1 Satz 2 in Verbindung mit Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1370/2007 nach Feststellung der zuständigen Behörde kein wirksamer öffentlicher Dienstleistungsauftrag mehr besteht.
 
+Die erforderliche Zuverlässigkeit des Unternehmers ist insbesondere nicht mehr gegeben, wenn in seinem Verkehrsunternehmen trotz schriftlicher Mahnung die der Verkehrssicherheit dienenden Vorschriften nicht befolgt werden oder den Verpflichtungen zuwidergehandelt wird, die dem Unternehmer nach diesem Gesetz oder nach den auf Grund dieses Gesetzes erlassenen Rechtsvorschriften obliegen.
+
 (2) Die Genehmigungsbehörde kann die Genehmigung widerrufen, wenn die Voraussetzungen des § 13 Absatz 1 Satz 1 Nummer 4 nicht mehr vorliegen oder der Unternehmer die ihm gesetzlich obliegenden arbeitsrechtlichen, sozialrechtlichen oder die sich aus seinem Unternehmen ergebenden steuerrechtlichen Verpflichtungen wiederholt nicht erfüllt oder in schwerwiegender Weise dagegen verstoßen hat.
 
 (3) Auf Verlangen der Genehmigungsbehörde hat der Unternehmer den Nachweis zu führen, dass die Voraussetzungen des § 13 Absatz 1 Satz 1 Nummer 4 vorliegen und die sonst in Absatz 2 bezeichneten Verpflichtungen erfüllt werden. Die Finanzbehörden dürfen den Genehmigungsbehörden Mitteilung über die wiederholte Nichterfüllung der sich aus dem Unternehmen ergebenden steuerrechtlichen Verpflichtungen oder die Abgabe der Vermögensauskunft nach § 284 der Abgabenordnung machen.
@@ -546,11 +635,17 @@ Rechtfertigen Tatsachen die Annahme, dass beim Verkehr mit Kraftomnibussen der U
 
 2. der Betroffene eine Prüfung nach Artikel 14 Absatz 1 Unterabsatz 2 der Verordnung (EG) Nr. 1071/2009 in der Fassung vom 15. Juli 2020 bestanden hat.
 
+Die Wiederaufnahme der Führung von Personenkraftverkehrsgeschäften kann nicht vor Ablauf eines Jahres nach Bestandskraft der Untersagungsverfügung gestattet werden.
+
 ### § 26 — Erlöschen der Genehmigung
 
 Die Genehmigung erlischt
 
-1. bei einem Straßenbahn-, Obusverkehr oder Linienverkehr mit Kraftfahrzeugen sowie einem Taxenverkehr, wenn der Unternehmera)den Betrieb nicht innerhalb der ihm von der Genehmigungsbehörde gesetzten Frist aufgenommen hat oderb)von der Verpflichtung zur Aufrechterhaltung des gesamten ihm genehmigten Verkehrs dauernd entbunden wird, den Betrieb nicht innerhalb der ihm von der Genehmigungsbehörde gesetzten Frist aufgenommen hat oder von der Verpflichtung zur Aufrechterhaltung des gesamten ihm genehmigten Verkehrs dauernd entbunden wird,
+1. bei einem Straßenbahn-, Obusverkehr oder Linienverkehr mit Kraftfahrzeugen sowie einem Taxenverkehr, wenn der Unternehmer
+
+a) den Betrieb nicht innerhalb der ihm von der Genehmigungsbehörde gesetzten Frist aufgenommen hat oder
+
+b) von der Verpflichtung zur Aufrechterhaltung des gesamten ihm genehmigten Verkehrs dauernd entbunden wird,
 
 2. beim Taxenverkehr, wenn der Unternehmer seinen Betriebssitz in eine andere Gemeinde verlegt.
 
@@ -564,101 +659,83 @@ Das Verwaltungszwangsverfahren richtet sich, soweit dieses Gesetz von Behörden 
 
 (1) Betriebsanlagen für Straßenbahnen dürfen nur gebaut oder geändert werden, wenn der Plan vorher festgestellt ist. Bei der Planfeststellung sind die von dem Vorhaben berührten öffentlichen und privaten Belange einschließlich der Umweltverträglichkeit im Rahmen der Abwägung zu berücksichtigen. Für das Planfeststellungsverfahren gelten die §§ 72 bis 78 des Verwaltungsverfahrensgesetzes nach Maßgabe dieses Gesetzes. Die Maßgaben gelten entsprechend, soweit das Planfeststellungsverfahren landesrechtlich durch ein Verwaltungsverfahrensgesetz geregelt ist. Wird eine bestehende Betriebsanlage einer Straßenbahn erneuert, liegt nur dann eine Änderung im Sinne von Satz 1 vor, wenn der Grundriss oder der Aufriss der Betriebsanlage oder beides wesentlich geändert wird.
 
-(1a) Für folgende Einzelmaßnahmen, die den Bau oder die Änderung von Betriebsanlagen für Straßenbahnen vorsehen, bedarf es keiner vorherigen Planfeststellung oder Plangenehmigung, sofern keine Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung besteht:
+(1a) Für folgende Einzelmaßnahmen, die den Bau oder die Änderung von Betriebsanlagen einer Straßenbahn vorsehen, bedarf es keiner vorherigen Planfeststellung oder Plangenehmigung, sofern keine Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung besteht:
 
-1. Ausstattung einer Bahnstrecke mit einer Oberleitung,
+1. die Ausstattung einer bestehenden Straßenbahnstrecke mit Anlagen für den elektrischen Straßenbahnbetrieb, ausgenommen Bahnstromfernleitungen, einschließlich dafür notwendiger räumlich begrenzter baulicher Anpassungen, insbesondere von Tunneln mit geringer Länge oder von Kreuzungsbauwerken,
 
 2. die im Rahmen der Digitalisierung einer Straßenbahnstrecke erforderlichen Baumaßnahmen,
 
-3. der barrierefreie Umbau, die Erhöhung oder Verlängerung von Bahnsteigen und
+3. der Neubau oder die Änderung einschließlich des barrierefreien Umbaus von Bahnsteigen sowie dafür notwendige bauliche Anpassungen an sonstigen Betriebsanlagen der Straßenbahn; dies gilt nicht für den ersatzlosen Teil- oder vollständigen Rückbau eines Bahnsteigs,
 
-4. die Errichtung von Schallschutzwänden zur Lärmsanierung.
+4. die Errichtung und Änderung von Lärmschutzwänden,
 
-(2) Abweichend von § 74 Absatz 6 Satz 1 Nummer 3 des Verwaltungsverfahrensgesetzes kann für ein Vorhaben, für das nach dem Gesetz über die Umweltverträglichkeitsprüfung eine Umweltverträglichkeitsprüfung durchzuführen ist, an Stelle eines Planfeststellungsbeschlusses eine Plangenehmigung erteilt werden. § 29 Absatz 1a Satz 1 gilt entsprechend. Im Übrigen findet das Gesetz über die Umweltverträglichkeitsprüfung mit Ausnahme des § 21 Absatz 3 Anwendung.
+5. die Herstellung von Überleitstellen für Gleiswechselbetriebe,
 
-(3) Bebauungspläne nach § 9 des Baugesetzbuches ersetzen die Planfeststellung nach Absatz 1 und die Plangenehmigung nach § 74 Absatz 6 des Verwaltungsverfahrensgesetzes, sofern darin Betriebsanlagen für Straßenbahnen ausgewiesen sind. Ist eine Ergänzung der Betriebsanlagen notwendig, ein Bebauungsplan unvollständig oder soll von Festsetzungen des Bebauungsplanes abgewichen werden, ist insoweit die Planfeststellung durchzuführen. Es gelten die §§ 40 und 43 Abs. 1, 2, 4 und 5 sowie § 44 Abs. 1 bis 4 des Baugesetzbuches. § 29 Abs. 3 ist nicht anzuwenden.
+6. der Bau und die Änderung von technischen Sicherungen von Bahnübergängen,
 
-(3a) Ist das Planfeststellungsverfahren eingeleitet, kann die Planfeststellungsbehörde nach Anhörung der betroffenen Gemeinde eine vorläufige Anordnung erlassen, in der vorbereitende Maßnahmen oder Teilmaßnahmen zum Bau oder zur Änderung festgesetzt werden,
+7. der Bau, die Änderung einschließlich Rückbau von Durchlässen,
 
-1. soweit es sich um reversible Maßnahmen handelt,
+8. Hang- und Felssicherungsmaßnahmen entlang der Schienenwege,
 
-2. wenn an dem vorzeitigen Beginn ein öffentliches Interesse besteht,
+9. die Errichtung von Anlagen der Leit- und Sicherungstechnik, insbesondere Signalen,
 
-3. wenn mit einer Entscheidung zugunsten des Unternehmers gerechnet werden kann und
+10. die Errichtung von Kreuzungsgleisen, Überholgleisen und Rangiergleisen, inklusive dadurch notwendiger, räumlich begrenzter baulicher Anpassungen an sonstigen Straßenbahnbetriebsanlagen.
 
-4. wenn die nach § 74 Absatz 2 des Verwaltungsverfahrensgesetzes zu berücksichtigenden Interessen gewahrt werden.
+Soweit die Realisierung der in Satz 1 genannten Einzelmaßnahmen zwingend eine geringfügige Gleislageanpassung erfordert, gilt diese als von der Einzelmaßnahme mit umfasst. Die jeweiligen Einzelmaßnahmen und hierfür erforderliche Baustelleneinrichtungsflächen erfordern keine weitere baurechtliche Zulassung; im Übrigen bleiben landesrechtliche Regelungen unberührt. Soweit bauliche Anpassungen an Straßenbahnbetriebsanlagen, für die in Satz 1 genannten Einzelmaßnahmen erforderlich oder notwendig werden, obliegt die Beurteilung dessen dem Unternehmer. Werden durch das Vorhaben private oder öffentliche Belange einschließlich der Belange der Umwelt berührt, kann der Unternehmer die Feststellung des Planes nach Absatz 1 Satz 1 beantragen. Ungeachtet dessen hat sich der Unternehmer vor Durchführung einer Einzelmaßnahme im Sinne des Satzes 1 Nummer 1 und 2 durch das Bundesamt für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr bestätigen zu lassen, dass keine militärischen Belange entgegenstehen. Kann für das Vorhaben die Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung bestehen, hat der Unternehmer bei der Planfeststellungsbehörde den Antrag nach § 5 Absatz 1 Satz 2 Nummer 1 des Gesetzes über die Umweltverträglichkeitsprüfung zu stellen. Satz 1 Nummer 1 und 2 ist nur anzuwenden, wenn die zuständige Behörde feststellt, dass Vorgaben über die Errichtung und über wesentliche Änderungen von Anlagen eingehalten sind, die in einer elektrische, magnetische oder elektromagnetische Felder betreffenden und auf Grund von § 23 Absatz 1 Satz 1 Nummer 1, 2 und 4 in Verbindung mit § 48b des Bundes-Immissionsschutzgesetzes in der jeweils geltenden Fassung erlassenen Rechtsverordnung enthalten sind.
 
-In der vorläufigen Anordnung sind die Auflagen zur Sicherung der nach Satz 1 Nummer 4 zu wahrenden Interessen und der Umfang der vorläufig zulässigen Maßnahmen festzulegen. Sie ist den anliegenden Gemeinden sowie den Beteiligten zuzustellen oder öffentlich bekannt zu machen. Sie ersetzt nicht die Planfeststellung. § 32 bleibt unberührt. Soweit die vorbereitenden Maßnahmen oder Teilmaßnahmen zum Bau oder zur Änderung durch die Planfeststellung für unzulässig erklärt sind, ordnet die Planfeststellungsbehörde gegenüber dem Unternehmer an, den früheren Zustand wiederherzustellen. Dies gilt auch, wenn der Antrag auf Planfeststellung zurückgenommen wurde. Der Betroffene ist durch den Unternehmer zu entschädigen, soweit die Wiederherstellung des früheren Zustandes nicht möglich oder mit unverhältnismäßig hohem Aufwand verbunden oder ein Schaden eingetreten ist, der durch die Wiederherstellung des früheren Zustandes nicht ausgeglichen wird. Rechtsbehelfe gegen die vorläufige Anordnung haben keine aufschiebende Wirkung; ein Vorverfahren findet nicht statt.
+(2) (weggefallen)
 
-(4) Eine Genehmigung nach § 9 Abs. 1 Nr. 1 darf nur erteilt werden vorbehaltlich einer nach den Absätzen 1 bis 3 erforderlichen Planfeststellung oder einer Plangenehmigung oder vorbehaltlich einer nach § 74 Absatz 7 Nummer 2 des Verwaltungsverfahrensgesetzes getroffenen Vereinbarung. Das Planfeststellungsverfahren kann gleichzeitig mit dem Genehmigungsverfahren durchgeführt werden.
+(3) Bebauungspläne nach § 9 des Baugesetzbuches ersetzen die Planfeststellung nach Absatz 1 und die Plangenehmigung nach § 74a des Verwaltungsverfahrensgesetztes, sofern darin Betriebsanlagen für Straßenbahnen ausgewiesen sind. Ist eine Ergänzung der Betriebsanlagen notwendig, ein Bebauungsplan unvollständig oder soll von Festsetzungen des Bebauungsplanes abgewichen werden, ist insoweit die Planfeststellung durchzuführen. Es gelten die §§ 40 und 43 Abs. 1, 2, 4 und 5 sowie § 44 Abs. 1 bis 4 des Baugesetzbuches. § 29 Abs. 3 ist nicht anzuwenden.
+
+(3a) Ist das Planfeststellungsverfahren oder das Plangenehmigungsverfahren eingeleitet, kann die Planfeststellungsbehörde nach Anhörung der betroffenen Gemeinde eine vorläufige Anordnung erlassen, in der vorbereitende Maßnahmen oder Teilmaßnahmen zum Bau oder zur Änderung festgesetzt werden, wenn
+
+1. an dem vorzeitigen Beginn ein öffentliches Interesse besteht und
+
+2. die nach § 74 Absatz 2 des Verwaltungsverfahrensgesetzes zu berücksichtigenden Interessen gewahrt werden.
+
+In der vorläufigen Anordnung sind die Auflagen zur Sicherung dieser Interessen und der Umfang der vorläufig zulässigen Maßnahmen festzulegen. Sie ist den betroffenen Gemeinden sowie den Beteiligten zuzustellen oder ihr Inhalt ist öffentlich bekannt zu machen. Im Fall der Bekanntmachung im Internet gilt die vorläufige Anordnung zwei Wochen nach der elektronischen Veröffentlichung als bekannt gegeben; hierauf ist bei der Veröffentlichung hinzuweisen. Die vorläufige Anordnung ersetzt nicht die Planfeststellung. § 32 bleibt unberührt. Soweit die vorbereitenden Maßnahmen oder Teilmaßnahmen zum Bau oder zur Änderung durch die Planfeststellung für unzulässig erklärt sind, ordnet die Planfeststellungsbehörde gegenüber dem Unternehmer an, einen mit dem früheren Zustand im Wesentlichen gleichartigen Zustand herzustellen. Dies gilt auch, wenn der Antrag auf Planfeststellung zurückgenommen wurde. Der Betroffene ist durch den Unternehmer zu entschädigen, soweit ein Schaden eingetreten ist, der durch die Herstellung des mit dem früheren Zustand im Wesentlichen gleichartigen Zustands nicht ausgeglichen wird. Rechtsbehelfe gegen die vorläufige Anordnung haben keine aufschiebende Wirkung; ein Vorverfahren findet nicht statt. § 29 Absatz 5 Satz 3 bis 5 und Absatz 6 gelten entsprechend.
+
+(4) Eine Genehmigung nach § 9 Abs. 1 Nr. 1 darf nur erteilt werden vorbehaltlich einer nach den Absätzen 1 bis 3 erforderlichen Planfeststellung oder einer Plangenehmigung oder vorbehaltlich einer nach § 74b Satz 2 Nummer 2 des Verwaltungsverfahrensgesetzes getroffenen Vereinbarung. Das Planfeststellungsverfahren kann gleichzeitig mit dem Genehmigungsverfahren durchgeführt werden.
 
 (5) Unterhaltungsmaßnahmen bedürfen keiner vorherigen Planfeststellung oder Plangenehmigung. Unterhaltungsmaßnahmen sind Arbeiten zur Erhaltung oder Wiederherstellung der Funktionstätigkeit einer bestehenden Betriebsanlage einschließlich der Anpassung an geltendes Recht oder die anerkannten Regeln der Technik.
 
 ### § 28a — Veränderungssperre, Vorkaufsrecht
 
-(1) Sobald der Plan ausgelegt oder andere Gelegenheit gegeben ist, den Plan einzusehen, dürfen auf den vom Plan betroffenen Flächen bis zu ihrer Inanspruchnahme wesentlich wertsteigernde oder die geplanten Baumaßnahmen erheblich erschwerende Veränderungen nicht vorgenommen werden (Veränderungssperre). Veränderungen, die in rechtlich zulässiger Weise vorher begonnen worden sind, Unterhaltungsarbeiten und die Fortführung einer bisher ausgeübten Nutzung werden davon nicht berührt. Unzulässige Veränderungen bleiben bei der Anordnung von Vorkehrungen und Anlagen und im Entschädigungsverfahren unberücksichtigt.
+(1) Mit Beginn der Auslegung der Pläne im Internet oder von dem Zeitpunkt an, zu dem den Betroffenen Gelegenheit gegeben wird, den Plan einzusehen (§ 73 Absatz 1 des Verwaltungsverfahrensgesetzes), dürfen auf den vom Plan betroffenen Flächen bis zu ihrer Inanspruchnahme wesentlich wertsteigernde oder die geplanten Baumaßnahmen erheblich erschwerende Veränderungen nicht vorgenommen werden (Veränderungssperre). Veränderungen, die in rechtlich zulässiger Weise vorher begonnen worden sind, Unterhaltungsarbeiten und die Fortführung einer bisher ausgeübten Nutzung werden davon nicht berührt. Unzulässige Veränderungen bleiben bei der Anordnung von Vorkehrungen und Anlagen und im Entschädigungsverfahren unberücksichtigt.
 
 (2) Dauert die Veränderungssperre über vier Jahre, können die Eigentümer für die dadurch entstandenen Vermögensnachteile Entschädigung verlangen.
 
 (3) In den Fällen des Absatzes 1 Satz 1 steht dem Unternehmer an den betroffenen Flächen ein Vorkaufsrecht zu.
 
-### § 28b — Projektmanager
-
-Die Anhörungsbehörde kann einen Dritten mit der Vorbereitung und Durchführung von Verfahrensschritten, insbesondere
-
-1. der Erstellung von Verfahrensleitplänen unter Bestimmung von Verfahrensabschnitten und Zwischenterminen,
-
-2. der Fristenkontrolle,
-
-3. der Koordinierung von erforderlichen Sachverständigengutachten,
-
-4. dem Entwurf eines Anhörungsberichts,
-
-5. der ersten Auswertung der eingereichten Stellungnahmen,
-
-6. der organisatorischen Vorbereitung eines Erörterungstermins und
-
-7. der Leitung eines Erörterungstermins
-
-### § 28c — Veröffentlichung im Internet
-
-Wird der Plan nicht nach § 27a Absatz 1 des Verwaltungsverfahrensgesetzes oder § 20 des Gesetzes über die Umweltverträglichkeitsprüfung zugänglich gemacht, ist dieser vom Unternehmer zur Bürgerinformation über das Internet zugänglich zu machen. § 23 des Gesetzes über die Umweltverträglichkeitsprüfung gilt entsprechend. Maßgeblich ist der Inhalt des im Rahmen des Genehmigungsverfahrens zur Einsicht ausgelegten Plans. Hierauf ist bei der Zugänglichmachung hinzuweisen.
-
 ### § 29 — Planfeststellungsbehörde
 
-(1) Planfeststellungsbehörde ist die Genehmigungsbehörde nach § 11. Diese stellt den Plan nach § 28 Absatz 1 fest, erteilt die Plangenehmigung nach § 28 Absatz 2 und § 74 Absatz 6 des Verwaltungsverfahrensgesetzes oder trifft die Entscheidung nach § 74 Absatz 7 des Verwaltungsverfahrensgesetzes.
+(1) Planfeststellungsbehörde ist die Genehmigungsbehörde nach § 11. Diese stellt den Plan nach § 28 Absatz 1 fest, erteilt die Plangenehmigung nach § 74a des Verwaltungsverfahrensgesetzes oder trifft die Entscheidung nach § 74b des Verwaltungsverfahrensgesetzes.
 
-(1a) Für das Anhörungsverfahren gilt § 73 des Verwaltungsverfahrensgesetzes mit folgenden Maßgaben:
-
-1. Die Anhörungsbehörde kann von einer Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung absehen. Findet keine Erörterung statt, so hat die Anhörungsbehörde ihre Stellungnahme innerhalb von sechs Wochen nach Ablauf der Einwendungsfrist abzugeben und zusammen mit den sonstigen in § 73 Absatz 9 des Verwaltungsverfahrensgesetzes aufgeführten Unterlagen der Planfeststellungsbehörde zuzuleiten.
-
-2. Soll ein ausgelegter Plan geändert werden, so kann im Regelfall von der Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden.
+(1a) (weggefallen)
 
 (2) Werden Einwendungen gegen den Plan mit der Begründung erhoben, daß öffentliche Interessen im Bereich von Bundesbehörden oder von Behörden, die im Auftrag des Bundes tätig werden, beeinträchtigt werden und kommt eine Einigung zwischen der Planfeststellungsbehörde und den genannten Behörden nicht zustande, entscheidet die Planfeststellungsbehörde im Benehmen mit dem Bundesministerium für Verkehr.
 
 (3) Kommt eine Einigung über Einwendungen nichtbundeseigener Eisenbahnen oder von Bergbahnunternehmen nicht zustande, hat die Planfeststellungsbehörde die Entscheidung der von der Landesregierung bestimmten Behörde einzuholen und der Planfeststellung zugrunde zu legen.
 
-(4) Für die Rechtswirkungen der Planfeststellung und Plangenehmigung gilt § 75 des Verwaltungsverfahrensgesetzes mit folgenden Maßgaben:
+(4) Für die Planergänzung und das ergänzende Verfahren im Sinne des § 75 Absatz 2 Satz 2 des Verwaltungsverfahrensgesetzes und für die Planänderung vor Fertigstellung des Vorhabens gilt § 76 des Verwaltungsverfahrensgesetzes mit der Maßgabe, dass im Fall des § 76 Absatz 1 des Verwaltungsverfahrensgesetzes von einer Erörterung oder deren Ersatz durch digitale Formate im Sinne des § 73b des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden kann. Im Übrigen gelten für das neue Verfahren die Vorschriften dieses Gesetzes.
 
-1. Wird mit der Durchführung des Plans nicht innerhalb von fünf Jahren nach Eintritt der Unanfechtbarkeit begonnen, so tritt er außer Kraft, es sei denn, er wird vorher auf Antrag des Unternehmers von der Planfeststellungsbehörde um höchstens fünf Jahre verlängert.
+(5) Vor Erhebung einer verwaltungsgerichtlichen Klage gegen einen Planfeststellungsbeschluß oder gegen eine Plangenehmigung für den Bau oder die Änderung von Betriebsanlagen für Straßenbahnen bedarf es keiner Nachprüfung in einem Vorverfahren. Die Anfechtungsklage gegen einen Planfeststellungsbeschluß oder eine Plangenehmigung für den Bau oder die Änderung von Betriebsanlagen für Straßenbahnen hat keine aufschiebende Wirkung. Der Antrag auf Anordnung der aufschiebenden Wirkung der Anfechtungsklage gegen einen Planfeststellungsbeschluß oder eine Plangenehmigung nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung kann nur innerhalb eines Monats nach Zustellung des Planfeststellungsbeschlusses oder der Plangenehmigung gestellt und begründet werden. Treten später Tatsachen ein, die die Anordnung der aufschiebenden Wirkung rechtfertigen, so kann der durch den Planfeststellungsbeschluß oder die Plangenehmigung Beschwerte einen hierauf gestützten Antrag nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung innerhalb einer Frist von einem Monat stellen. Die Frist beginnt in dem Zeitpunkt, in dem der Beschwerte von den Tatsachen Kenntnis erlangt.
 
-2. Vor der Entscheidung nach Nummer 1 ist eine auf den Antrag begrenzte Anhörung nach dem für die Planfeststellung oder für die Plangenehmigung vorgeschriebenen Verfahren durchzuführen.
+(5a) Der gesetzliche Sofortvollzug kann mit der Begründung, dass sich der Baubeginn verzögert, nur dann von der Planfeststellungsbehörde oder dem Gericht ausgesetzt werden, wenn sich der Baubeginn um mindestens vier Jahre verzögert. Der gesetzliche Sofortvollzug kann nicht mit der Begründung, dass noch keine Haushaltsmittel für das Vorhaben bereitgestellt wurden oder dies nicht absehbar ist, von der Planfeststellungsbehörde oder dem Gericht ausgesetzt werden.
 
-3. Für die Zustellung und Auslegung sowie die Anfechtung der Entscheidung über die Verlängerung sind die Bestimmungen über den Planfeststellungsbeschluss entsprechend anzuwenden.
+(6) Der Kläger hat innerhalb einer Frist von zehn Wochen ab Klageerhebung die zur Begründung seiner Klage dienenden Tatsachen und Beweismittel anzugeben. Erklärungen und Beweismittel, die erst nach Ablauf dieser Frist vorgebracht werden, sind nur zuzulassen, wenn der Kläger die Verspätung genügend entschuldigt. Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 2 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Klägers zu ermitteln. Die Frist kann durch den Vorsitzenden oder den Berichterstatter auf Antrag verlängert werden, wenn der Kläger in dem Verfahren, in dem die angefochtene Entscheidung ergangen ist, keine Möglichkeit der Beteiligung hatte. Die Sätze 1 bis 5 gelten entsprechend für Fälle, in denen das gerichtliche Verfahren zur Durchführung eines Planergänzungs- oder Planänderungsverfahrens ausgesetzt wurde und später fortgesetzt wird; die Frist läuft ab Fortsetzung des gerichtlichen Verfahrens. § 6 des Umwelt-Rechtsbehelfsgesetzes ist nicht anzuwenden.
 
-4. Wird eine Planergänzung oder ein ergänzendes Verfahren nach § 75 Absatz 1a Satz 2 des Verwaltungsverfahrensgesetzes erforderlich und unverzüglich betrieben, bleibt die Durchführung des Vorhabens insoweit zulässig, als es von der Planergänzung oder dem Ergebnis des ergänzenden Verfahrens offensichtlich nicht berührt ist.
+### § 29a — Anhörungsverfahren
 
-(5) Für die Planergänzung und das ergänzende Verfahren im Sinne des § 75 Absatz 1a Satz 2 des Verwaltungsverfahrensgesetzes und für die Planänderung vor Fertigstellung des Vorhabens gilt § 76 des Verwaltungsverfahrensgesetzes mit der Maßgabe, dass im Falle des § 76 Absatz 1 des Verwaltungsverfahrensgesetzes von einer Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden kann. Im Übrigen gelten für das neue Verfahren die Vorschriften dieses Gesetzes.
+(1) Für das Anhörungsverfahren und das Beteiligungsverfahren gelten die §§ 27a, 27b, 27c und 72 bis 73c des Verwaltungsverfahrensgesetztes und die §§ 17 bis 19 sowie 21 des Gesetzes über die Umweltverträglichkeitsprüfung nach Maßgabe des Absatzes 2.
 
-(6) Vor Erhebung einer verwaltungsgerichtlichen Klage gegen einen Planfeststellungsbeschluß oder gegen eine Plangenehmigung für den Bau oder die Änderung von Betriebsanlagen für Straßenbahnen bedarf es keiner Nachprüfung in einem Vorverfahren. Die Anfechtungsklage gegen einen Planfeststellungsbeschluß oder eine Plangenehmigung für den Bau oder die Änderung von Betriebsanlagen für Straßenbahnen hat keine aufschiebende Wirkung. Der Antrag auf Anordnung der aufschiebenden Wirkung der Anfechtungsklage gegen einen Planfeststellungsbeschluß oder eine Plangenehmigung nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung kann nur innerhalb eines Monats nach Zustellung des Planfeststellungsbeschlusses oder der Plangenehmigung gestellt und begründet werden. Treten später Tatsachen ein, die die Anordnung der aufschiebenden Wirkung rechtfertigen, so kann der durch den Planfeststellungsbeschluß oder die Plangenehmigung Beschwerte einen hierauf gestützten Antrag nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung innerhalb einer Frist von einem Monat stellen. Die Frist beginnt in dem Zeitpunkt, in dem der Beschwerte von den Tatsachen Kenntnis erlangt.
+(2) Die Anhörungsbehörde kann auf eine Erörterung nach § 73b des Verwaltungsverfahrensgesetzes und § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten. Soll ein ausgelegter Plan geändert werden, so soll von der Erörterung im Sinne des § 73c Absatz 2 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung abgesehen werden.
 
-(7) Der Kläger hat innerhalb einer Frist von zehn Wochen ab Klageerhebung die zur Begründung seiner Klage dienenden Tatsachen und Beweismittel anzugeben. Erklärungen und Beweismittel, die erst nach Ablauf dieser Frist vorgebracht werden, sind nur zuzulassen, wenn der Kläger die Verspätung genügend entschuldigt. Der Entschuldigungsgrund ist auf Verlangen des Gerichts glaubhaft zu machen. Satz 2 gilt nicht, wenn es mit geringem Aufwand möglich ist, den Sachverhalt auch ohne Mitwirkung des Klägers zu ermitteln. Die Frist nach Satz 1 kann durch den Vorsitzenden oder den Berichterstatter auf Antrag verlängert werden, wenn der Kläger in dem Verfahren, in dem die angefochtene Entscheidung ergangen ist, keine Möglichkeit der Beteiligung hatte. § 6 des Umwelt-Rechtsbehelfsgesetzes ist nicht anzuwenden.
-
-(8) (weggefallen)
-
-### § 29a — Vorzeitige Besitzeinweisung
+### § 29b — Vorzeitige Besitzeinweisung
 
 (1) Ist der sofortige Beginn von Bauarbeiten geboten und weigert sich der Eigentümer oder Besitzer, den Besitz eines für den Bau oder die Änderung einer Betriebsanlage für Straßenbahnen benötigten Grundstücks durch Vereinbarung unter Vorbehalt aller Entschädigungsansprüche zu überlassen, so hat die Enteignungsbehörde den Unternehmer auf Antrag nach Feststellung des Planes oder Erteilung der Plangenehmigung in den Besitz einzuweisen. Der Planfeststellungsbeschluß oder die Plangenehmigung müssen vollziehbar sein. Weiterer Voraussetzungen bedarf es nicht.
+
+(1a) Der Unternehmer kann verlangen, dass bereits nach Ablauf der Einwendungsfrist nach § 73 Absatz 2 des Verwaltungsverfahrensgesetzes das Verfahren zur vorzeitigen Besitzeinweisung in das Grundstück eines Dritten durchgeführt wird. In diesem Fall ist der nach dem Verfahrensstand zu erwartende Planfeststellungsbeschluss oder die zu erwartende Plangenehmigung dem Verfahren zur vorzeitigen Besitzeinweisung zugrunde zu legen. Der Besitzeinweisungsbeschluss ist mit der aufschiebenden Bedingung zu verbinden, dass sein Ergebnis durch den Planfeststellungsbeschluss oder die Plangenehmigung bestätigt wird. Wird das Ergebnis des Besitzeinweisungsbeschlusses durch den Planfeststellungsbeschluss oder die Plangenehmigung nicht bestätigt, ist ein neuer Besitzeinweisungsbeschluss auf der Grundlage des ergangenen Planfeststellungsbeschlusses oder der ergangenen Plangenehmigung herbeizuführen.
 
 (2) Die Enteignungsbehörde hat spätestens sechs Wochen nach Eingang des Antrags auf Besitzeinweisung mit den Beteiligten mündlich zu verhandeln. Hierzu sind der Unternehmer und die Betroffenen zu laden. Dabei ist den Betroffenen der Antrag auf Besitzeinweisung mitzuteilen. Die Ladungsfrist beträgt drei Wochen. Mit der Ladung sind die Betroffenen aufzufordern, etwaige Einwendungen gegen den Antrag vor der mündlichen Verhandlung bei der Enteignungsbehörde einzureichen. Sie sind außerdem darauf hinzuweisen, daß auch bei Nichterscheinen über den Antrag auf Besitzeinweisung und andere im Verfahren zu erledigende Anträge entschieden werden kann.
 
@@ -708,15 +785,19 @@ Soweit der Unternehmer nach § 28 Absatz 3a oder auf Grund eines Planfeststellun
 
 (1) Eigentümer oder sonstige Nutzungsberechtigte haben
 
-1. Vermessungen, Boden- und Grundwasseruntersuchungen einschließlich der vorübergehenden Anbringung von Markierungszeichen und sonstigen Vorarbeiten, die zur Planung von Betriebsanlagen und Straßenbahnen notwendig sind, zu dulden, wenn die Genehmigungsbehörde diesen Arbeiten zustimmt,
+1. Kampfmittelräumungen, archäologische Untersuchungen und Bergungen sowie Vermessungen, Boden- und Grundwasseruntersuchungen einschließlich der vorübergehenden Anbringung von Markierungszeichen und sonstiger Vorarbeiten, die zur Planung und Baudurchführung von Betriebsanlagen und Straßenbahnen notwendig sind, zu dulden, wenn die Genehmigungsbehörde diesen Arbeiten zustimmt,
 
-2. das Anbringen oder Errichten von Haltevorrichtungen für elektrische Leitungen, von Signalen und Haltestellenzeichen durch den Unternehmer oder von ihm Beauftragte zu dulden. Arbeits-, Betriebs- oder Geschäftsräume dürfen vom Unternehmer oder von ihm Beauftragte nur während der jeweiligen Arbeits- oder Geschäftsstunden, Wohnungen nur mit Zustimmung des Wohnungsinhabers betreten werden. Die Absicht, Vorarbeiten durchzuführen, ist dem Eigentümer oder sonstigen Nutzungsberechtigten mindestens 2 Wochen vorher unmittelbar und in den Gemeinden, in deren Gebiet Vorarbeiten durchgeführt werden sollen, ortsüblich bekanntzugeben.
+2. das Anbringen oder Errichten von Haltevorrichtungen für elektronische Leitungen, von Signalen und Haltestellenzeichen durch den Unternehmer oder von ihm Beauftragte zu dulden.
 
-(2) Die Zustimmung der Genehmigungsbehörde zu den Vorarbeiten begründet keinen Anspruch auf Erteilung der Genehmigung nach § 9 Abs. 1 Nr. 1.
+Arbeits-, Betriebs- oder Geschäftsräume dürfen vom Unternehmer oder von dem von ihm Beauftragten nur während der jeweiligen Arbeits- oder Geschäftsstunden, Wohnungen nur mit Zustimmung des Wohnungsinhabers betreten werden.
 
-(3) Über eine Verpflichtung zur Duldung der in Absatz 1 Nr. 2 bezeichneten technischen Einrichtungen ist beim Bau neuer Betriebsanlagen für Straßenbahnen im Planfeststellungsverfahren zu entscheiden. Im übrigen entscheidet die Genehmigungsbehörde.
+(2) Die Absicht, Vorarbeiten im Sinne des Satzes 1 durchzuführen, ist dem Eigentümer oder sonstigen Nutzungsberechtigten mindestens zwei Wochen vorher unmittelbar oder öffentlich bekannt zu geben.
 
-(4) Für Schäden, die durch Vorarbeiten, das Anbringen, Errichten oder Entfernen technischer Einrichtungen verursacht worden sind, hat der Unternehmer Entschädigung zu leisten. § 31 Abs. 5 gilt entsprechend. Für die Geltendmachung von Entschädigungsansprüchen ist der ordentliche Rechtsweg gegeben.
+(3) Die Zustimmung der Genehmigungsbehörde zu den Vorarbeiten begründet keinen Anspruch auf Erteilung der Genehmigung nach § 9 Abs. 1 Nr. 1.
+
+(4) Über eine Verpflichtung zur Duldung der in Absatz 1 Nr. 2 bezeichneten technischen Einrichtungen ist beim Bau neuer Betriebsanlagen für Straßenbahnen im Planfeststellungsverfahren zu entscheiden. Im übrigen entscheidet die Genehmigungsbehörde.
+
+(5) Für Schäden, die durch Vorarbeiten, das Anbringen, Errichten oder Entfernen technischer Einrichtungen verursacht worden sind, hat der Unternehmer Entschädigung zu leisten. § 31 Abs. 5 gilt entsprechend. Für die Geltendmachung von Entschädigungsansprüchen ist der ordentliche Rechtsweg gegeben.
 
 ### (XXXX) §§ 33 bis 35 — (weggefallen)
 
@@ -792,11 +873,23 @@ Personenfernverkehr ist der Linienverkehr mit Kraftfahrzeugen, der nicht zum öf
 
 2. zwischen diesen Haltestellen Schienenpersonennahverkehr mit einer Reisezeit bis zu einer Stunde betrieben wird.
 
+In der Genehmigung sind auf Antrag für einzelne Teilstrecken Ausnahmen zu gewähren, wenn
+
+1. kein ausreichendes Nahverkehrsangebot besteht oder
+
+2. das Fahrgastpotenzial der vorhandenen Verkehrsangebote nur unerheblich beeinträchtigt wird.
+
 ### § 42b — Technische Anforderungen
 
 Im innerdeutschen Personenfernverkehr dürfen nur Kraftomnibusse eingesetzt werden, die
 
-1. einer der folgenden Vorschriften entsprechen: a)Anhang VII zu der Richtlinie 2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 2001 über besondere Vorschriften für Fahrzeuge zur Personenbeförderung mit mehr als acht Sitzplätzen außer dem Fahrersitz und zur Änderung der Richtlinien 70/156/EWG und 97/27/EG (ABl. L 42 vom 13.2.2002, S. 1; L 125 vom 21.5.2003, S. 14) in der jeweils zum Zeitpunkt der Erstzulassung des jeweiligen Kraftomnibusses geltenden Fassung oderb)Anhang 8 der Regelung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen (UN/ECE) – Einheitliche Bedingungen für die Genehmigung von Fahrzeugen der Klassen M2 oder M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale (ABl. L 255 vom 29.9.2010, S. 1) in der jeweils zum Zeitpunkt der Erstzulassung des jeweiligen Kraftomnibusses geltenden Fassung und Anhang VII zu der Richtlinie 2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 2001 über besondere Vorschriften für Fahrzeuge zur Personenbeförderung mit mehr als acht Sitzplätzen außer dem Fahrersitz und zur Änderung der Richtlinien 70/156/EWG und 97/27/EG (ABl. L 42 vom 13.2.2002, S. 1; L 125 vom 21.5.2003, S. 14) in der jeweils zum Zeitpunkt der Erstzulassung des jeweiligen Kraftomnibusses geltenden Fassung oder Anhang 8 der Regelung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen (UN/ECE) – Einheitliche Bedingungen für die Genehmigung von Fahrzeugen der Klassen M2 oder M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale (ABl. L 255 vom 29.9.2010, S. 1) in der jeweils zum Zeitpunkt der Erstzulassung des jeweiligen Kraftomnibusses geltenden Fassung
+1. einer der folgenden Vorschriften entsprechen:
+
+a) Anhang VII zu der Richtlinie 2001/85/EG des Europäischen Parlaments und des Rates vom 20. November 2001 über besondere Vorschriften für Fahrzeuge zur Personenbeförderung mit mehr als acht Sitzplätzen außer dem Fahrersitz und zur Änderung der Richtlinien 70/156/EWG und 97/27/EG (ABl. L 42 vom 13.2.2002, S. 1; L 125 vom 21.5.2003, S. 14) in der jeweils zum Zeitpunkt der Erstzulassung des jeweiligen Kraftomnibusses geltenden Fassung oder
+
+b) Anhang 8 der Regelung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen (UN/ECE) – Einheitliche Bedingungen für die Genehmigung von Fahrzeugen der Klassen M2 oder M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale (ABl. L 255 vom 29.9.2010, S. 1) in der jeweils zum Zeitpunkt der Erstzulassung des jeweiligen Kraftomnibusses geltenden Fassung
+
+und
 
 2. mit mindestens zwei Stellplätzen für Rollstuhlnutzer ausgerüstet sind.
 
@@ -811,6 +904,8 @@ Als Linienverkehr gilt, unabhängig davon, wer den Ablauf der Fahrten bestimmt, 
 3. Personen zum Besuch von Märkten (Marktfahrten),
 
 4. Theaterbesuchern
+
+dient. Die Regelmäßigkeit wird nicht dadurch ausgeschlossen, daß der Ablauf der Fahrten wechselnden Bedürfnissen der Beteiligten angepaßt wird.
 
 ### § 44 — Linienbedarfsverkehr
 
@@ -914,6 +1009,8 @@ Als Linienverkehr gemäß § 42, der öffentlicher Personennahverkehr gemäß §
 
 2. die zulässige Anzahl von Abstellorten.
 
+> § 49 Abs. 4 Satz 3: Nach Maßgabe der Entscheidungsformel mit dem GG vereinbar, BVerfGE v. 14.11.1989; 1990 I 108 - 1 BvL 14/85, 1 BvR 1276/84 - § 49 Abs. 4 Satz 4: Nach Maßgabe der Entscheidungsformel mit dem GG vereinbar, BVerfGE v. 14.11.1989; 1990 I 108 - 1 BvL 14/85, 1 BvR 1276/84 - § 49 Abs. 4 Satz 5: Nach Maßgabe der Entscheidungsformel mit dem GG vereinbar, BVerfGE v. 8.11.1983; 1984 I 105 - 1 BvL 8/81 -
+
 ### § 50 — Gebündelter Bedarfsverkehr
 
 (1) Gebündelter Bedarfsverkehr ist die Beförderung von Personen mit Personenkraftwagen, bei der mehrere Beförderungsaufträge entlang ähnlicher Wegstrecken gebündelt ausgeführt werden. Der Unternehmer darf die Aufträge ausschließlich auf vorherige Bestellung ausführen. Die Genehmigungsbehörde kann, soweit öffentliche Verkehrsinteressen dies erfordern, bestimmen, dass Fahrzeuge des gebündelten Bedarfsverkehrs nach Ausführung der Beförderungsaufträge unverzüglich zum Betriebssitz oder zu einem anderen geeigneten Abstellort zurückkehren müssen, es sei denn, die Fahrer haben vor oder während der Fahrt neue Beförderungsaufträge erhalten. Die Annahme, die Vermittlung und die Ausführung von Beförderungsaufträgen, das Bereithalten gebündelter Bedarfsverkehre sowie Werbung für gebündelte Bedarfsverkehre dürfen weder allein noch in ihrer Verbindung geeignet sein, zur Verwechslung mit dem Taxen- oder dem Mietwagenverkehr zu führen. Den Taxen und Mietwagen vorbehaltene Zeichen und Merkmale dürfen für den gebündelten Bedarfsverkehr nicht verwendet werden. Die §§ 21 und 22 sind nicht anzuwenden.
@@ -934,6 +1031,8 @@ Als Linienverkehr gemäß § 42, der öffentlicher Personennahverkehr gemäß §
 
 5. Emissionsstandards von Fahrzeugen und den Einsatz lokal emissionsfreier Fahrzeuge.
 
+Die Genehmigungsbehörde kann unter den Voraussetzungen des Satzes 1 darüber hinaus Vorgaben zu Sozialstandards, wie zum Beispiel Regelungen zu Arbeitszeiten, Entlohnung und Pausen, im gebündelten Bedarfsverkehr festlegen.
+
 ### § 51 — Beförderungsentgelte und -bedingungen im Taxenverkehr
 
 (1) Die Landesregierung wird ermächtigt, durch Rechtsverordnung Beförderungsentgelte und -bedingungen für den Taxenverkehr festzusetzen. Die Rechtsverordnung kann insbesondere Regelungen vorsehen über
@@ -949,6 +1048,8 @@ Als Linienverkehr gemäß § 42, der öffentlicher Personennahverkehr gemäß §
 5. die Zahlungsweise und
 
 6. die Zulässigkeit von Sondervereinbarungen für den Pflichtfahrbereich.
+
+Die Landesregierung kann die Ermächtigung durch Rechtsverordnung übertragen. Für Fahrten auf vorherige Bestellung können Festpreise bestimmt oder Regelungen über Mindest- und Höchstpreise getroffen werden, innerhalb derer das Beförderungsentgelt vor Fahrtantritt frei zu vereinbaren ist.
 
 (2) Sondervereinbarungen für den Pflichtfahrbereich sind nur zulässig, wenn
 
@@ -1028,6 +1129,8 @@ Als Linienverkehr gemäß § 42, der öffentlicher Personennahverkehr gemäß §
 
 2. von dem Unternehmer und den im Geschäftsbetrieb tätigen Personen Auskunft verlangen. Der zur Erteilung der Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
+Zu den in Satz 1 genannten Zwecken dürfen die dem Geschäftsbetrieb dienenden Grundstücke und Räume innerhalb der üblichen Geschäfts- und Arbeitsstunden betreten werden. Der Unternehmer und die im Geschäftsbetrieb tätigen Personen haben den Beauftragten der Genehmigungsbehörde bei den Ermittlungen die erforderlichen Hilfsmittel zu stellen und die nötigen Hilfsdienste zu leisten.
+
 (2) Die Regelungen des Absatzes 1 gelten entsprechend auch für die nach § 45a Abs. 2 zur Festlegung der Kostensätze befugte Behörde.
 
 ### § 54b — Risikoeinstufung
@@ -1042,7 +1145,7 @@ In der Verkehrsunternehmensdatei nach § 15 des Güterkraftverkehrsgesetzes werd
 
 ### § 55 — Vorverfahren bei der Anfechtung von Verwaltungsakten
 
-Eines Vorverfahrens bedarf es auch, wenn ein Verwaltungsakt angefochten wird, den eine oberste Landesverkehrsbehörde oder das Bundesministerium für Verkehr erlassen hat. § 28 Absatz 3a Satz 9 und § 29 Absatz 6 Satz 1 bleiben unberührt.
+Eines Vorverfahrens bedarf es auch, wenn ein Verwaltungsakt angefochten wird, den eine oberste Landesverkehrsbehörde oder das Bundesministerium für Verkehr erlassen hat. § 28 Absatz 3a Satz 10 und § 29 Absatz 5 Satz 1 bleiben unberührt.
 
 ### § 56 — Gebühren
 
@@ -1054,9 +1157,17 @@ Für die Amtshandlungen nach diesem Gesetz und den auf diesem Gesetz beruhenden 
 
 (1) Das Bundesministerium für Verkehr erläßt mit Zustimmung des Bundesrates durch Rechtsverordnung die zur Durchführung dieses Gesetzes, internationaler Abkommen sowie der Verordnungen des Rates oder der Kommission der Europäischen Gemeinschaften erforderlichen Vorschriften
 
-1. über Straßenbahnen und Obusse; diese regelna)Anforderungen an den Bau und die Einrichtungen der Betriebsanlagen und Fahrzeuge sowie deren Betriebsweise,b)die Sicherheit und Ordnung des Betriebs sowie den Schutz der Betriebsanlagen und Fahrzeuge gegen Schäden und Störungen; Anforderungen an den Bau und die Einrichtungen der Betriebsanlagen und Fahrzeuge sowie deren Betriebsweise, die Sicherheit und Ordnung des Betriebs sowie den Schutz der Betriebsanlagen und Fahrzeuge gegen Schäden und Störungen;
+1. über Straßenbahnen und Obusse; diese regeln
 
-2. über den Betrieb von Kraftfahrunternehmen im Personenverkehr; diese regelna)Anforderungen an den Bau und die Einrichtungen der in diesen Unternehmen verwendeten Fahrzeuge,b)die Sicherheit und Ordnung des Betriebs; Anforderungen an den Bau und die Einrichtungen der in diesen Unternehmen verwendeten Fahrzeuge, die Sicherheit und Ordnung des Betriebs;
+a) Anforderungen an den Bau und die Einrichtungen der Betriebsanlagen und Fahrzeuge sowie deren Betriebsweise,
+
+b) die Sicherheit und Ordnung des Betriebs sowie den Schutz der Betriebsanlagen und Fahrzeuge gegen Schäden und Störungen;
+
+2. über den Betrieb von Kraftfahrunternehmen im Personenverkehr; diese regeln
+
+a) Anforderungen an den Bau und die Einrichtungen der in diesen Unternehmen verwendeten Fahrzeuge,
+
+b) die Sicherheit und Ordnung des Betriebs;
 
 3. über Anforderungen an die Befähigung, Eignung und das Verhalten der Betriebsbediensteten und über die Bestellung, Bestätigung und Prüfung von Betriebsleitern sowie deren Aufgaben und Befugnisse;
 
@@ -1076,7 +1187,21 @@ Für die Amtshandlungen nach diesem Gesetz und den auf diesem Gesetz beruhenden 
 
 11. zur Bezeichnung der Tatbestände, die als Ordnungswidrigkeit nach § 61 Abs. 1 Nr. 5 geahndet werden können;
 
-12. über die in § 3a genannte Verpflichtung zur Bereitstellung dort genannter Daten durch den Unternehmer und den Vermittler sowie zu deren Verwendung hinsichtlich a)Art und Inhalt der bereitzustellenden Daten und Datenformate,b)Art und Weise der Erfüllung,c)technischen Anforderungen und Interoperabilität,d)Zulassung von Dritten zur Bereitstellung und Nutzung des Nationalen Zugangspunktes,e)Nutzungsbedingungen undf)Regelungen zur Weiterverwendung der Daten durch Dritte zur Bereitstellung multimodaler Mobilitäts- und Reiseinformationsdienstenäher auszugestalten. Hierbei ist das Bundesamt für Sicherheit in der Informationstechnik anzuhören, soweit die Sicherheit informationstechnischer Systeme betroffen ist. Art und Inhalt der bereitzustellenden Daten und Datenformate, Art und Weise der Erfüllung, technischen Anforderungen und Interoperabilität, Zulassung von Dritten zur Bereitstellung und Nutzung des Nationalen Zugangspunktes, Nutzungsbedingungen und Regelungen zur Weiterverwendung der Daten durch Dritte zur Bereitstellung multimodaler Mobilitäts- und Reiseinformationsdienste
+12. über die in § 3a genannte Verpflichtung zur Bereitstellung dort genannter Daten durch den Unternehmer und den Vermittler sowie zu deren Verwendung hinsichtlich
+
+a) Art und Inhalt der bereitzustellenden Daten und Datenformate,
+
+b) Art und Weise der Erfüllung,
+
+c) technischen Anforderungen und Interoperabilität,
+
+d) Zulassung von Dritten zur Bereitstellung und Nutzung des Nationalen Zugangspunktes,
+
+e) Nutzungsbedingungen und
+
+f) Regelungen zur Weiterverwendung der Daten durch Dritte zur Bereitstellung multimodaler Mobilitäts- und Reiseinformationsdienste
+
+näher auszugestalten. Hierbei ist das Bundesamt für Sicherheit in der Informationstechnik anzuhören, soweit die Sicherheit informationstechnischer Systeme betroffen ist.
 
 (2) Rechtsverordnungen nach Absatz 1 Nr. 1 können auch Vorschriften zum Schutz vor schädlichen Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes enthalten; dabei können Immissionsgrenzwerte unter Berücksichtigung der technischen Entwicklung auch für einen Zeitpunkt nach Inkrafttreten der Rechtsverordnung festgesetzt werden. Vorschriften nach Satz 1 werden vom Bundesministerium für Verkehr und vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit erlassen. Die Ermächtigung nach Satz 1 gilt nicht, soweit § 43 des Bundes-Immissionsschutzgesetzes Anwendung findet.
 
@@ -1106,7 +1231,25 @@ Die zur Durchführung dieses Gesetzes erforderlichen Allgemeinen Verwaltungsvors
 
 2. einen Verkehr mit Straßenbahnen, Obussen oder einen Linienverkehr mit Kraftfahrzeugen betreibt, ohne daß die nach diesem Gesetz vorgeschriebene Zustimmung zu den Beförderungsentgelten oder Fahrplänen durch die Genehmigungsbehörde erteilt ist;
 
-3. den Vorschriften dieses Gesetzes übera)die Mitteilungspflicht bei Betriebsstörungen im Verkehr, die den vorübergehenden Einsatz von Kraftfahrzeugen zur Folge haben (§ 2 Abs. 5 Satz 2),b)das Mitführen und Aushändigen von Urkunden (§ 17 Abs. 4, § 20 Abs. 4),c)die Einhaltung der Beförderungspflicht (§ 22) oder der Beförderungsentgelte (§ 39 Abs. 3, § 41 Abs. 3, § 45 Abs. 2, § 51),d)die Bekanntmachung der Beförderungsentgelte, der Besonderen Beförderungsbedingungen und der gültigen Fahrpläne (§ 39 Abs. 7, § 40 Abs. 4, § 41 Abs. 3, § 45 Abs. 3),e)die technischen Anforderungen für Kraftomnibusse, die im innerdeutschen Personenfernverkehr eingesetzt werden (§ 42b),f)den Verkehr mit Taxen (§ 47 Abs. 2 Satz 1 oder Abs. 5),g)Ausflugsfahrten und Ferienziel-Reisen (§ 48 Abs. 1 bis 3) oderh)den Verkehr mit Mietomnibussen und Mietwagen (§ 49 Abs. 2 Satz 2 und Abs. 4) die Mitteilungspflicht bei Betriebsstörungen im Verkehr, die den vorübergehenden Einsatz von Kraftfahrzeugen zur Folge haben (§ 2 Abs. 5 Satz 2), das Mitführen und Aushändigen von Urkunden (§ 17 Abs. 4, § 20 Abs. 4), die Einhaltung der Beförderungspflicht (§ 22) oder der Beförderungsentgelte (§ 39 Abs. 3, § 41 Abs. 3, § 45 Abs. 2, § 51), die Bekanntmachung der Beförderungsentgelte, der Besonderen Beförderungsbedingungen und der gültigen Fahrpläne (§ 39 Abs. 7, § 40 Abs. 4, § 41 Abs. 3, § 45 Abs. 3), die technischen Anforderungen für Kraftomnibusse, die im innerdeutschen Personenfernverkehr eingesetzt werden (§ 42b), den Verkehr mit Taxen (§ 47 Abs. 2 Satz 1 oder Abs. 5), Ausflugsfahrten und Ferienziel-Reisen (§ 48 Abs. 1 bis 3) oder den Verkehr mit Mietomnibussen und Mietwagen (§ 49 Abs. 2 Satz 2 und Abs. 4) zuwiderhandelt;
+3. den Vorschriften dieses Gesetzes über
+
+a) die Mitteilungspflicht bei Betriebsstörungen im Verkehr, die den vorübergehenden Einsatz von Kraftfahrzeugen zur Folge haben (§ 2 Abs. 5 Satz 2),
+
+b) das Mitführen und Aushändigen von Urkunden (§ 17 Abs. 4, § 20 Abs. 4),
+
+c) die Einhaltung der Beförderungspflicht (§ 22) oder der Beförderungsentgelte (§ 39 Abs. 3, § 41 Abs. 3, § 45 Abs. 2, § 51),
+
+d) die Bekanntmachung der Beförderungsentgelte, der Besonderen Beförderungsbedingungen und der gültigen Fahrpläne (§ 39 Abs. 7, § 40 Abs. 4, § 41 Abs. 3, § 45 Abs. 3),
+
+e) die technischen Anforderungen für Kraftomnibusse, die im innerdeutschen Personenfernverkehr eingesetzt werden (§ 42b),
+
+f) den Verkehr mit Taxen (§ 47 Abs. 2 Satz 1 oder Abs. 5),
+
+g) Ausflugsfahrten und Ferienziel-Reisen (§ 48 Abs. 1 bis 3) oder
+
+h) den Verkehr mit Mietomnibussen und Mietwagen (§ 49 Abs. 2 Satz 2 und Abs. 4)
+
+zuwiderhandelt;
 
 3a. entgegen § 54 Absatz 2 Satz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
@@ -1114,7 +1257,13 @@ Die zur Durchführung dieses Gesetzes erforderlichen Allgemeinen Verwaltungsvors
 
 4. einer Rechtsvorschrift oder vollziehbaren schriftlichen Verfügung zuwiderhandelt, die auf Grund dieses Gesetzes oder auf Grund von Rechtsvorschriften, die auf diesem Gesetz beruhen, erlassen worden ist, soweit die Rechtsvorschrift und die vollziehbare schriftliche Verfügung ausdrücklich auf diese Vorschrift verweisen oder
 
-5. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft zuwiderhandelt, die inhaltlich einem ina)Nummer 1 oderb)Nummer 2, 3 oder 3b Nummer 1 oder Nummer 2, 3 oder 3b bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach § 57 Abs. 1 Nr. 11 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+5. einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft zuwiderhandelt, die inhaltlich einem in
+
+a) Nummer 1 oder
+
+b) Nummer 2, 3 oder 3b
+
+bezeichneten Gebot oder Verbot entspricht, soweit eine Rechtsverordnung nach § 57 Abs. 1 Nr. 11 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1 und 5 Buchstabe a mit einer Geldbuße bis zu zwanzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
@@ -1131,6 +1280,8 @@ Die zur Durchführung dieses Gesetzes erforderlichen Allgemeinen Verwaltungsvors
 (2) Soweit dies nachweislich aus technischen oder wirtschaftlichen Gründen unumgänglich ist, können die Länder den in § 8 Absatz 3 Satz 3 genannten Zeitpunkt abweichend festlegen sowie Ausnahmetatbestände bestimmen, die eine Einschränkung der Barrierefreiheit rechtfertigen.
 
 (3) § 42b gilt ab dem 1. Januar 2016 für Kraftomnibusse, die erstmals zum Verkehr zugelassen werden und nach Ablauf des 31. Dezember 2019 für alle Kraftomnibusse.
+
+(4) Für vor dem 29. Juli 2026 und bis einschließlich 31. Dezember 2028 eingeleitete Planfeststellungs- oder Plangenehmigungsverfahren kann die Planfeststellungsbehörde auf alle oder einzelne Verfahrensschritte das Verwaltungsverfahrensgesetz in der Fassung der Bekanntmachung vom 23. Januar 2003 (BGBl. S. 102), das zuletzt durch Artikel 24 Absatz 3 des Gesetzes vom 25. Juni 2021 (BGBl. I S. 2154) geändert worden ist, nach Maßgabe dieses Gesetzes in der bis einschließlich 28. Juli 2026 geltenden Fassung anwenden. Satz 1 gilt entsprechend, soweit das Verfahren landesrechtlich durch ein Verwaltungsverfahrensgesetz geregelt ist. Die Sätze 1 und 2 gelten entsprechend, wenn das Gesetz über die Umweltverträglichkeitsprüfung anzuwenden ist und auf das Verwaltungsverfahrensgesetz verweist.
 
 ### § 63 — Ausschluss abweichenden Landesrechts
 
@@ -1157,6 +1308,8 @@ Von folgenden Regelungen des Verwaltungsverfahrens kann durch Landesrecht nicht 
 4. des Pflichtversicherungsgesetzes und
 
 5. des Auslandsfahrzeug-Pflichtversicherungsgesetzes
+
+nicht berührt, soweit sich nicht aus § 23 etwas anderes ergibt.
 
 (2) Die Vorschriften des Gesetzes über Maßnahmen zur Aufrechterhaltung des Betriebs von Bahnunternehmen des öffentlichen Verkehrs vom 7. März 1934 (RGBl. II S. 91) in der Fassung des § 9 Abs. 4 des Allgemeinen Eisenbahngesetzes vom 29. März 1951 (BGBl. I S. 225) sind auf Straßenbahnen und auf Obusunternehmen mit der Maßgabe entsprechend anzuwenden, daß zuständige Aufsichtsbehörde im Sinne des vorgenannten Gesetzes die von der Landesregierung bestimmte Genehmigungsbehörde ist, und daß, wenn eine Straßenbahn oder ein Obusunternehmen das Gebiet mehrerer Länder berührt, die von der Landesregierung bestimmte Genehmigungsbehörde ihre Entscheidung im Einvernehmen mit der von der Landesregierung des mitbeteiligten Landes bestimmten Genehmigungsbehörde trifft.
 
@@ -1190,8 +1343,18 @@ Vorschriften, mit denen nachfolgende Richtlinien umgesetzt werden, gelten nicht 
 
 (1) Das Bundesministerium für Verkehr legt mit Ablauf von fünf Jahren nach Inkrafttreten des Gesetzes zur Modernisierung des Personenbeförderungsrechts vom 16. April 2021 (BGBl. I S. 822) dem Deutschen Bundestag einen Bericht in nichtpersonenbezogener Form vor:
 
-1. zur Umsetzung der nach § 57 Absatz 1 Nummer 12 erlassenen Verordnung, insbesondere a)zur Vollständigkeit und Zugänglichkeit der nach § 3a bereitzustellenden Daten, auch im Hinblick auf die regelmäßige Öffnung von Schnittstellen zur Verknüpfung von Informationssystemen;b)zur Anzahl der Dienstleistungsangebote, die sich nach der umfassenden Bereitstellung von Mobilitätsdaten entwickelt haben oder sich in der Entwicklung befinden;c)zu Marktbarrieren im Hinblick auf die Weiterverwendungsmöglichkeit von Daten nach § 3b undd)zu Vorschlägen hinsichtlich der Verbesserung der Nutzung von Daten; zur Vollständigkeit und Zugänglichkeit der nach § 3a bereitzustellenden Daten, auch im Hinblick auf die regelmäßige Öffnung von Schnittstellen zur Verknüpfung von Informationssystemen; zur Anzahl der Dienstleistungsangebote, die sich nach der umfassenden Bereitstellung von Mobilitätsdaten entwickelt haben oder sich in der Entwicklung befinden; zu Marktbarrieren im Hinblick auf die Weiterverwendungsmöglichkeit von Daten nach § 3b und zu Vorschlägen hinsichtlich der Verbesserung der Nutzung von Daten;
+1. zur Umsetzung der nach § 57 Absatz 1 Nummer 12 erlassenen Verordnung, insbesondere
+
+a) zur Vollständigkeit und Zugänglichkeit der nach § 3a bereitzustellenden Daten, auch im Hinblick auf die regelmäßige Öffnung von Schnittstellen zur Verknüpfung von Informationssystemen;
+
+b) zur Anzahl der Dienstleistungsangebote, die sich nach der umfassenden Bereitstellung von Mobilitätsdaten entwickelt haben oder sich in der Entwicklung befinden;
+
+c) zu Marktbarrieren im Hinblick auf die Weiterverwendungsmöglichkeit von Daten nach § 3b und
+
+d) zu Vorschlägen hinsichtlich der Verbesserung der Nutzung von Daten;
 
 2. zur Umsetzung der in § 64c Absatz 1 und 2 niedergelegten Vorgaben und deren Wirksamkeit.
+
+Das Bundesministerium für Verkehr kann insbesondere Vorschläge zur Verbesserung der Nutzung der Daten unterbreiten. Den Ländern, Kommunen, den Verbraucherschutzverbänden, Verbänden für Menschen mit Behinderungen, dem oder der Beauftragten der Bundesregierung für Menschen mit Behinderungen, dem oder der Bundesbeauftragten für den Datenschutz und die Informationsfreiheit sowie den betroffenen Wirtschaftskreisen wird Gelegenheit zur Stellungnahme gegeben.
 
 (2) Die Bundesregierung legt mit Ablauf von fünf Jahren nach Inkrafttreten des Gesetzes zur Modernisierung des Personenbeförderungsrechts vom 16. April 2021 (BGBl. I S. 822) dem Deutschen Bundestag einen Bericht in nichtpersonenbezogener Form zu den mit der Einführung der neuen Verkehrsformen verfolgten Zielen und deren Auswirkungen auf Klimaschutz und Nachhaltigkeit vor. Absatz 1 Satz 2 gilt entsprechend.

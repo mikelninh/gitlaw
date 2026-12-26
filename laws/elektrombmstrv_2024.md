@@ -2,7 +2,7 @@
 
 **Abkürzung:** ElektroMbMstrV 2024
 **Ausfertigungsdatum:** 2024-02-21
-**Stand:** ersetzt V 7110-3-149 v. 17.6.2002 I 2325 (ElektroMbMstrV)
+**Hinweis:** ersetzt V 7110-3-149 v. 17.6.2002 I 2325 (ElektroMbMstrV)
 
 ---
 
@@ -22,7 +22,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Elektromaschinenbauer-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen sowie sozialen Nachhaltigkeit sowiei)technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen sowie sozialen Nachhaltigkeit sowie technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Elektromaschinenbauer-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen sowie sozialen Nachhaltigkeit sowie
+
+i) technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsausstattung und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -34,9 +52,45 @@ In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat
 
 6. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren sowie überwachen,
 
-7. Leistungen im Elektromaschinenbauer-Handwerk bei Kundinnen und Kunden sowie in der Werkstatt erbringen, insbesondere a)drehende mechanische Maschinen sowie drehende elektrische Maschinen sowie elektronische Geräte und ruhende elektrische Maschinen planen, montieren, installieren, prüfen sowie in Betrieb nehmen,b)Antriebssysteme, Energieerzeugungssysteme sowie Energiespeichersysteme entwickeln, planen, herstellen, programmieren, parametrieren, errichten sowie einrichten,c)bestehende Antriebssysteme, bestehende Energieerzeugungssysteme und bestehende Energiespeichersysteme prüfen, Maßnahmen zur Instandhaltung durchführen sowie in Betrieb nehmen sowied)bestehende Maschinen, bestehende Geräte sowie bestehende ausrüstungstechnische Anlagen warten, instand setzen sowie verbessern, drehende mechanische Maschinen sowie drehende elektrische Maschinen sowie elektronische Geräte und ruhende elektrische Maschinen planen, montieren, installieren, prüfen sowie in Betrieb nehmen, Antriebssysteme, Energieerzeugungssysteme sowie Energiespeichersysteme entwickeln, planen, herstellen, programmieren, parametrieren, errichten sowie einrichten, bestehende Antriebssysteme, bestehende Energieerzeugungssysteme und bestehende Energiespeichersysteme prüfen, Maßnahmen zur Instandhaltung durchführen sowie in Betrieb nehmen sowie bestehende Maschinen, bestehende Geräte sowie bestehende ausrüstungstechnische Anlagen warten, instand setzen sowie verbessern,
+7. Leistungen im Elektromaschinenbauer-Handwerk bei Kundinnen und Kunden sowie in der Werkstatt erbringen, insbesondere
 
-8. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)Ablaufprozessplanung zur Herstellung sowie zur Instandhaltung,b)Digitaltechnik, Datentechnik oder Netzwerktechnik sowie Schnittstellen in informationstechnischen Systemen,c)Leitungstechnik sowie Verteilungstechnik für elektrische Energie,d)Messtechnik, Steuerungstechnik sowie Regelungstechnik,e)mechanische Antriebstechnik, hydraulische Antriebstechnik sowie pneumatische Antriebstechnik,f)Schweißtechnik sowie Verfahrenstechnik,g)Automatisierungstechnik,h)Techniken zur rationellen Energieanwendung,i)Verfahren zur Berechnung von Wicklungssystemen sowie Dimensionierung von Maschinen und Anlagen,j)Lagerungsverfahren von Maschinen,k)die berufsbezogenen Rechtsvorschriften und technischen Normen,l)die allgemein anerkannten Regeln der Technik,m)das einzusetzende Personal sowie die Materialien, Arbeitsmittel oder Betriebsmittel sowien)die Möglichkeiten zum Einsatz von Auszubildenden, Ablaufprozessplanung zur Herstellung sowie zur Instandhaltung, Digitaltechnik, Datentechnik oder Netzwerktechnik sowie Schnittstellen in informationstechnischen Systemen, Leitungstechnik sowie Verteilungstechnik für elektrische Energie, Messtechnik, Steuerungstechnik sowie Regelungstechnik, mechanische Antriebstechnik, hydraulische Antriebstechnik sowie pneumatische Antriebstechnik, Schweißtechnik sowie Verfahrenstechnik, Automatisierungstechnik, Techniken zur rationellen Energieanwendung, Verfahren zur Berechnung von Wicklungssystemen sowie Dimensionierung von Maschinen und Anlagen, Lagerungsverfahren von Maschinen, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, Arbeitsmittel oder Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) drehende mechanische Maschinen sowie drehende elektrische Maschinen sowie elektronische Geräte und ruhende elektrische Maschinen planen, montieren, installieren, prüfen sowie in Betrieb nehmen,
+
+b) Antriebssysteme, Energieerzeugungssysteme sowie Energiespeichersysteme entwickeln, planen, herstellen, programmieren, parametrieren, errichten sowie einrichten,
+
+c) bestehende Antriebssysteme, bestehende Energieerzeugungssysteme und bestehende Energiespeichersysteme prüfen, Maßnahmen zur Instandhaltung durchführen sowie in Betrieb nehmen sowie
+
+d) bestehende Maschinen, bestehende Geräte sowie bestehende ausrüstungstechnische Anlagen warten, instand setzen sowie verbessern,
+
+8. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) Ablaufprozessplanung zur Herstellung sowie zur Instandhaltung,
+
+b) Digitaltechnik, Datentechnik oder Netzwerktechnik sowie Schnittstellen in informationstechnischen Systemen,
+
+c) Leitungstechnik sowie Verteilungstechnik für elektrische Energie,
+
+d) Messtechnik, Steuerungstechnik sowie Regelungstechnik,
+
+e) mechanische Antriebstechnik, hydraulische Antriebstechnik sowie pneumatische Antriebstechnik,
+
+f) Schweißtechnik sowie Verfahrenstechnik,
+
+g) Automatisierungstechnik,
+
+h) Techniken zur rationellen Energieanwendung,
+
+i) Verfahren zur Berechnung von Wicklungssystemen sowie Dimensionierung von Maschinen und Anlagen,
+
+j) Lagerungsverfahren von Maschinen,
+
+k) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+l) die allgemein anerkannten Regeln der Technik,
+
+m) das einzusetzende Personal sowie die Materialien, Arbeitsmittel oder Betriebsmittel sowie
+
+n) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 9. Dokumentationen über die Herstellung und Instandhaltung von Maschinen, Geräten sowie Anlagen, insbesondere unter Berücksichtigung von eingesetztem Personal und verwendeten Materialien sowie unter Einsatz von Informations- und Kommunikationstechnologien, anfertigen, bewerten und korrigieren,
 
@@ -49,6 +103,8 @@ In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat
 13. erbrachte Leistungen kontrollieren, Mängel beseitigen, Leistungen dokumentieren und übergeben sowie Nachkalkulationen durchführen, Auftragsabwicklung auswerten und Abnahmeprotokolle erstellen sowie
 
 14. Motoren, Geräte, Maschinen sowie Anlagen und Anlagenkomponenten zerlegen, unter Berücksichtigung von rechtlichen Vorschriften und Nachhaltigkeitsgesichtspunkten einer umweltschonenden Wiederverwertung oder Entsorgung zuführen.
+
+Dokumentationen im Sinne des Satzes 2 Nummer 7 bestehen aus technischen Zeichnungen, Wickelschaltbildern, Stromlaufplänen, Prüfergebnissen sowie einer Benutzerdokumentation.
 
 ### § 4 — Ziel und Gliederung der Prüfung in Teil I
 
@@ -104,9 +160,25 @@ In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat
 
 (2) Die Situationsaufgabe wird nach Maßgabe der Vorschriften der Meisterprüfungsverfahrensverordnung festgelegt. Als Bestandteil der Situationsaufgabe hat der Prüfling folgende Prüfungsleistungen zu erbringen:
 
-1. im Bereich Elektrotechnik a)eine Fehler- und Störungssuche an einer elektrischen Anlage durchführen und die Ergebnisse der Überprüfung dokumentieren,b)auf Grundlage der Tätigkeiten nach Buchstabe a Fehler und Störungen an der elektrischen Anlage beseitigen,c)eine elektrische Anlage in Betrieb nehmen sowied)sicherheitstechnische Überprüfungen und Messungen an einer elektrischen Anlage durchführen und protokollieren sowie Ergebnisse beurteilen und eine Fehler- und Störungssuche an einer elektrischen Anlage durchführen und die Ergebnisse der Überprüfung dokumentieren, auf Grundlage der Tätigkeiten nach Buchstabe a Fehler und Störungen an der elektrischen Anlage beseitigen, eine elektrische Anlage in Betrieb nehmen sowie sicherheitstechnische Überprüfungen und Messungen an einer elektrischen Anlage durchführen und protokollieren sowie Ergebnisse beurteilen und
+1. im Bereich Elektrotechnik
 
-2. im Bereich Automatisierungstechnik a)eine Fehler- und Störungssuche an einer automatisierten Anlage durchführen und die Ergebnisse der Überprüfung dokumentieren,b)auf Grundlage der Tätigkeiten nach Buchstabe a Fehler und Störungen an der automatisierten Anlage beseitigen,c)eine automatisierte Anlage in Betrieb nehmen sowied)die sicherheitstechnischen Überprüfungen und Messungen an einer automatisierten Anlage durchführen und protokollieren sowie die Ergebnisse beurteilen. eine Fehler- und Störungssuche an einer automatisierten Anlage durchführen und die Ergebnisse der Überprüfung dokumentieren, auf Grundlage der Tätigkeiten nach Buchstabe a Fehler und Störungen an der automatisierten Anlage beseitigen, eine automatisierte Anlage in Betrieb nehmen sowie die sicherheitstechnischen Überprüfungen und Messungen an einer automatisierten Anlage durchführen und protokollieren sowie die Ergebnisse beurteilen.
+a) eine Fehler- und Störungssuche an einer elektrischen Anlage durchführen und die Ergebnisse der Überprüfung dokumentieren,
+
+b) auf Grundlage der Tätigkeiten nach Buchstabe a Fehler und Störungen an der elektrischen Anlage beseitigen,
+
+c) eine elektrische Anlage in Betrieb nehmen sowie
+
+d) sicherheitstechnische Überprüfungen und Messungen an einer elektrischen Anlage durchführen und protokollieren sowie Ergebnisse beurteilen und
+
+2. im Bereich Automatisierungstechnik
+
+a) eine Fehler- und Störungssuche an einer automatisierten Anlage durchführen und die Ergebnisse der Überprüfung dokumentieren,
+
+b) auf Grundlage der Tätigkeiten nach Buchstabe a Fehler und Störungen an der automatisierten Anlage beseitigen,
+
+c) eine automatisierte Anlage in Betrieb nehmen sowie
+
+d) die sicherheitstechnischen Überprüfungen und Messungen an einer automatisierten Anlage durchführen und protokollieren sowie die Ergebnisse beurteilen.
 
 (3) Für die Bearbeitung der Situationsaufgabe stehen dem Prüfling insgesamt 8 Stunden zur Verfügung.
 
@@ -144,11 +216,51 @@ In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Elektromaschinenbauer-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,b)Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,c)Messverfahren sowie Analyseverfahren und Prüfwerkzeuge zur Durchführung von Eingangsprüfungen von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen bei Kundinnen und Kunden sowie in der Werkstatt erläutern und bewerten,d)Messergebnisse auswerten, Fehler an den Systemen und veränderte Rahmenbedingungen erkennen und protokollieren,e)Dokumentationen nach § 3 Satz 3 sowie systembezogene Anwendungssoftware analysieren und auswerten sowief)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten, Messverfahren sowie Analyseverfahren und Prüfwerkzeuge zur Durchführung von Eingangsprüfungen von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen bei Kundinnen und Kunden sowie in der Werkstatt erläutern und bewerten, Messergebnisse auswerten, Fehler an den Systemen und veränderte Rahmenbedingungen erkennen und protokollieren, Dokumentationen nach § 3 Satz 3 sowie systembezogene Anwendungssoftware analysieren und auswerten sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten, auch unter Einsatz digitaler Technologien, entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Komponenten und Materialien, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,c)Aufbau, Leistung und Kapazitäten von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen planen und berechnen,d)Maßnahmen zur Instandhaltung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen entwickeln,e)Dokumentationen zum Aufbau und zur Instandhaltung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen anfertigen, bewerten und korrigieren,f)für die Angebotserstellung technische Berechnungen durchführen,g)notwendige logistische Maßnahmen sowie Einlagerungsverfahren anlassbezogen berücksichtigen,h)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowiei)Vorteile sowie Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkten sowie Gesichtspunkte der Energieeffizienz, der Nachhaltigkeit und des Umweltschutzes erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Komponenten und Materialien, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten, Aufbau, Leistung und Kapazitäten von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen planen und berechnen, Maßnahmen zur Instandhaltung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen entwickeln, Dokumentationen zum Aufbau und zur Instandhaltung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen anfertigen, bewerten und korrigieren, für die Angebotserstellung technische Berechnungen durchführen, notwendige logistische Maßnahmen sowie Einlagerungsverfahren anlassbezogen berücksichtigen, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie Vorteile sowie Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkten sowie Gesichtspunkte der Energieeffizienz, der Nachhaltigkeit und des Umweltschutzes erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personalkosten, Materialkosten, Maschinenkosten sowie Messgerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Angebotspakete erstellen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen sowiee)Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren. Personalkosten, Materialkosten, Maschinenkosten sowie Messgerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Angebotspakete erstellen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen sowie Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen oder Angebotsanfragen öffentlicher oder privater Auftraggeber analysieren und bewerten,
+
+c) Messverfahren sowie Analyseverfahren und Prüfwerkzeuge zur Durchführung von Eingangsprüfungen von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen bei Kundinnen und Kunden sowie in der Werkstatt erläutern und bewerten,
+
+d) Messergebnisse auswerten, Fehler an den Systemen und veränderte Rahmenbedingungen erkennen und protokollieren,
+
+e) Dokumentationen nach § 3 Satz 3 sowie systembezogene Anwendungssoftware analysieren und auswerten sowie
+
+f) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten, auch unter Einsatz digitaler Technologien, entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Komponenten und Materialien, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Aufbau, Leistung und Kapazitäten von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen planen und berechnen,
+
+d) Maßnahmen zur Instandhaltung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen entwickeln,
+
+e) Dokumentationen zum Aufbau und zur Instandhaltung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen anfertigen, bewerten und korrigieren,
+
+f) für die Angebotserstellung technische Berechnungen durchführen,
+
+g) notwendige logistische Maßnahmen sowie Einlagerungsverfahren anlassbezogen berücksichtigen,
+
+h) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen sowie hierauf eingehende Angebote bewerten sowie
+
+i) Vorteile sowie Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkten sowie Gesichtspunkte der Energieeffizienz, der Nachhaltigkeit und des Umweltschutzes erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personalkosten, Materialkosten, Maschinenkosten sowie Messgerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen, Angebotspakete erstellen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen sowie
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 11 — Handlungsfeld „Leistungen eines Betriebs im Elektromaschinenbauer-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -156,11 +268,59 @@ In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Elektromaschinenbauer-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen bei Kundinnen und Kunden sowie in der Werkstatt, auch unter Einsatz digitaler Technologien, vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung sowie der Arbeitsorganisation erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Verfahren den Einsatz von Personal, Material und Geräten, Maschinen oder Werkzeugen planen,b)mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,c)Handhabungshinweise von Geräten, Maschinen oder Werkzeugen sowie Produktinformationen leistungsbezogen auswerten und erläutern,d)technische Arbeitspläne, Skizzen oder Fertigungszeichnungen erstellen, bewerten und korrigieren,e)technische Detailberechnungen durchführen,f)logistische Maßnahmen, Transportwege und Einlagerung planen,g)Vorgaben zur Prüfung an Maschinen und Prüfpläne erarbeiten sowieh)auftragsbezogene Vorgaben zum Programmieren systembezogener Anwendungssoftware und zum Parametrieren erarbeiten und festlegen, Methoden der Arbeitsplanung sowie der Arbeitsorganisation erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Verfahren den Einsatz von Personal, Material und Geräten, Maschinen oder Werkzeugen planen, mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln, Handhabungshinweise von Geräten, Maschinen oder Werkzeugen sowie Produktinformationen leistungsbezogen auswerten und erläutern, technische Arbeitspläne, Skizzen oder Fertigungszeichnungen erstellen, bewerten und korrigieren, technische Detailberechnungen durchführen, logistische Maßnahmen, Transportwege und Einlagerung planen, Vorgaben zur Prüfung an Maschinen und Prüfpläne erarbeiten sowie auftragsbezogene Vorgaben zum Programmieren systembezogener Anwendungssoftware und zum Parametrieren erarbeiten und festlegen,
+1. die Erbringung der Leistungen bei Kundinnen und Kunden sowie in der Werkstatt, auch unter Einsatz digitaler Technologien, vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,c)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,d)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Materialien und Komponenten erläutern und begründen sowiee)Dokumentationen nach § 3 Satz 3 erstellen, bewerten und korrigieren,f)Vorgehen zum Einstellen von Parametern erläutern und dokumentieren sowieg)systembezogene Anwendungssoftware programmieren sowie berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Materialien und Komponenten erläutern und begründen sowie Dokumentationen nach § 3 Satz 3 erstellen, bewerten und korrigieren, Vorgehen zum Einstellen von Parametern erläutern und dokumentieren sowie systembezogene Anwendungssoftware programmieren sowie
+a) Methoden der Arbeitsplanung sowie der Arbeitsorganisation erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Verfahren den Einsatz von Personal, Material und Geräten, Maschinen oder Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Vorgehensweise zur Durchführung von Prüfungen anhand von Prüfvorgaben und Prüfplänen erläutern, Prüfergebnisse sowie Messergebnisse bewerten und daraus Konsequenzen ableiten,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, die Einhaltung von Sicherheitshinweisen, Instandhaltungsintervalle sowie Pflege und Wartung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen erläutern,e)Vorgehensweise bei der Übergabe von Dokumentationen nach § 3 Satz 3 oder systembezogener Anwendungssoftware erläutern,f)Serviceleistungen anlässlich der Übergabe, insbesondere zu empfohlenen Instandhaltungsintervallen, erläutern und bewerten,g)Leistungen abrechnen,h)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten sowiei)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Vorgehensweise zur Durchführung von Prüfungen anhand von Prüfvorgaben und Prüfplänen erläutern, Prüfergebnisse sowie Messergebnisse bewerten und daraus Konsequenzen ableiten, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, die Einhaltung von Sicherheitshinweisen, Instandhaltungsintervalle sowie Pflege und Wartung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen erläutern, Vorgehensweise bei der Übergabe von Dokumentationen nach § 3 Satz 3 oder systembezogener Anwendungssoftware erläutern, Serviceleistungen anlässlich der Übergabe, insbesondere zu empfohlenen Instandhaltungsintervallen, erläutern und bewerten, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten sowie Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen.
+b) mögliche Störungen bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln,
+
+c) Handhabungshinweise von Geräten, Maschinen oder Werkzeugen sowie Produktinformationen leistungsbezogen auswerten und erläutern,
+
+d) technische Arbeitspläne, Skizzen oder Fertigungszeichnungen erstellen, bewerten und korrigieren,
+
+e) technische Detailberechnungen durchführen,
+
+f) logistische Maßnahmen, Transportwege und Einlagerung planen,
+
+g) Vorgaben zur Prüfung an Maschinen und Prüfpläne erarbeiten sowie
+
+h) auftragsbezogene Vorgaben zum Programmieren systembezogener Anwendungssoftware und zum Parametrieren erarbeiten und festlegen,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,
+
+c) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+d) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Materialien und Komponenten erläutern und begründen sowie
+
+e) Dokumentationen nach § 3 Satz 3 erstellen, bewerten und korrigieren,
+
+f) Vorgehen zum Einstellen von Parametern erläutern und dokumentieren sowie
+
+g) systembezogene Anwendungssoftware programmieren sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Vorgehensweise zur Durchführung von Prüfungen anhand von Prüfvorgaben und Prüfplänen erläutern, Prüfergebnisse sowie Messergebnisse bewerten und daraus Konsequenzen ableiten,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung, die Einhaltung von Sicherheitshinweisen, Instandhaltungsintervalle sowie Pflege und Wartung von Antriebssystemen, Energieerzeugungssystemen sowie Energiespeichersystemen erläutern,
+
+e) Vorgehensweise bei der Übergabe von Dokumentationen nach § 3 Satz 3 oder systembezogener Anwendungssoftware erläutern,
+
+f) Serviceleistungen anlässlich der Übergabe, insbesondere zu empfohlenen Instandhaltungsintervallen, erläutern und bewerten,
+
+g) Leistungen abrechnen,
+
+h) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten sowie
+
+i) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen.
 
 ### § 12 — Handlungsfeld „Einen Betrieb im Elektromaschinenbauer-Handwerk führen und organisieren“
 
@@ -168,15 +328,81 @@ In den Teilen I und II der Meisterprüfung im Elektromaschinenbauer-Handwerk hat
 
 (2) Das Handlungsfeld „Einen Betrieb im Elektromaschinenbauer-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten,e)Stundenverrechnungssätze berechnen, überprüfen und anpassen,f)Einsatzpauschalen für Maschinen, Geräte, Messgeräte oder Fahrzeuge ermitteln sowieg)Materialzuschläge kalkulieren, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten, Stundenverrechnungssätze berechnen, überprüfen und anpassen, Einsatzpauschalen für Maschinen, Geräte, Messgeräte oder Fahrzeuge ermitteln sowie Materialzuschläge kalkulieren,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit von verwendeten Materialien, Produktionsmitteln, Produkten oder Komponenten erläutern, aa)aus Haftungsgründen,bb)für Regressfragen von Kundinnen und Kunden,cc)für Rückrufe gegenüber Kundinnen und Kunden sowiedd)für die Entsorgung, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit von verwendeten Materialien, Produktionsmitteln, Produkten oder Komponenten erläutern, aa)aus Haftungsgründen,bb)für Regressfragen von Kundinnen und Kunden,cc)für Rückrufe gegenüber Kundinnen und Kunden sowiedd)für die Entsorgung, aus Haftungsgründen, für Regressfragen von Kundinnen und Kunden, für Rückrufe gegenüber Kundinnen und Kunden sowie für die Entsorgung,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln,e)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Elektromaschinenbauer-Handwerk, planen sowief)Maßnahmen zur Gewinnung und Bindung von Auszubildenden und Mitarbeitenden erläutern sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln, Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Elektromaschinenbauer-Handwerk, planen sowie Maßnahmen zur Gewinnung und Bindung von Auszubildenden und Mitarbeitenden erläutern sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes, des Lagers, der Werkstatt sowie der Fahrzeuge, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung, des Explosionsschutzes sowie ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen, Fahrzeugen und Gebäuden, auch mit digitaler Unterstützung, planen,e)Betriebsabläufe unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen planen und verbessern,f)logistische Abläufe für den Transport von Geräten, Maschinen, Produkten und Anlagen planen sowieg)Möglichkeiten zur Gewinnung, Nutzung und Einsparung von Energie darstellen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebes, des Lagers, der Werkstatt sowie der Fahrzeuge, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung, des Explosionsschutzes sowie ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen, Fahrzeugen und Gebäuden, auch mit digitaler Unterstützung, planen, Betriebsabläufe unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen planen und verbessern, logistische Abläufe für den Transport von Geräten, Maschinen, Produkten und Anlagen planen sowie Möglichkeiten zur Gewinnung, Nutzung und Einsparung von Energie darstellen.
+d) Maßnahmen zur Effizienzsteigerung ableiten,
+
+e) Stundenverrechnungssätze berechnen, überprüfen und anpassen,
+
+f) Einsatzpauschalen für Maschinen, Geräte, Messgeräte oder Fahrzeuge ermitteln sowie
+
+g) Materialzuschläge kalkulieren,
+
+2. Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung sowie zur Kundenpflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege, auch informations- und kommunikationsgestützte, ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit von verwendeten Materialien, Produktionsmitteln, Produkten oder Komponenten erläutern,
+
+aa) aus Haftungsgründen,
+
+bb) für Regressfragen von Kundinnen und Kunden,
+
+cc) für Rückrufe gegenüber Kundinnen und Kunden sowie
+
+dd) für die Entsorgung,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln,
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Elektromaschinenbauer-Handwerk, planen sowie
+
+f) Maßnahmen zur Gewinnung und Bindung von Auszubildenden und Mitarbeitenden erläutern sowie
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes, des Lagers, der Werkstatt sowie der Fahrzeuge, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung, des Explosionsschutzes sowie ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen, Fahrzeugen und Gebäuden, auch mit digitaler Unterstützung, planen,
+
+e) Betriebsabläufe unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen und Fahrzeugen planen und verbessern,
+
+f) logistische Abläufe für den Transport von Geräten, Maschinen, Produkten und Anlagen planen sowie
+
+g) Möglichkeiten zur Gewinnung, Nutzung und Einsparung von Energie darstellen.
 
 ### § 13 — Gewichtung, Bestehen der Prüfung in Teil II
 

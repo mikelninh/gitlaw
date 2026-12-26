@@ -1,5 +1,4 @@
-# Gesetz zu der Konvention vom 14. Mai 1954 zum Schutz von Kulturgut bei
-bewaffneten Konflikten
+# Gesetz zu der Konvention vom 14. Mai 1954 zum Schutz von Kulturgut bei bewaffneten Konflikten
 
 **Abkürzung:** KultgSchKonvG
 **Ausfertigungsdatum:** 1967-04-11

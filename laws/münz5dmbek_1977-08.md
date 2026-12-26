@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Kleist-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Kleist-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1977-08
 **Ausfertigungsdatum:** 1977-08-10
@@ -18,9 +17,21 @@ Deutschen Mark (Kleist-Gedenkmünze)
 
 (5) Die Bildseite zeigt im Zeitstil um 1800 das Portrait des großen Dramatikers und Prosadichters sowie die Umschrift
 
+". HEINRICH . VON . KLEIST . 1777-1811".
+
+(6) Die Wertseite trägt einen Adler und die Umschrift
+
+"BUNDESREPUBLIK . DEUTSCHLAND .
+
+5 DEUTSCHE . MARK . 1977".
+
 (7) Das Münzzeichen "G" der Staatlichen Münze Karlsruhe befindet sich unterhalb der Schwanzspitze des Adlers über der Wertziffer 5.
 
 (8) Der glatte Münzrand enthält die vertiefte Inschrift
+
+"FRIEDEN IST DIE BEDINGUNG
+
+DOCH VON ALLEM GLÜCK".
 
 (9) Zwischen Ende und Anfang der Randschrift ist ein waagerecht liegender Strich eingeprägt.
 
@@ -28,4 +39,10 @@ Deutschen Mark (Kleist-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1977, 1681

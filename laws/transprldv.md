@@ -10,37 +10,37 @@
 
 Das Bundesministerium der Finanzen verordnet
 
-–
+– auf Grund des § 22 Abs. 5, des § 23 Abs. 6 Nr. 2, des § 29a Abs. 4, des § 30f Abs. 3 und des § 37z Abs. 4 Satz 4 des Wertpapierhandelsgesetzes, von denen § 22 Abs. 5 durch Artikel 1 Nr. 11 Buchstabe e, § 23 Abs. 6 Nr. 2 durch Artikel 1 Nr. 12, § 29a Abs. 4 durch Artikel 1 Nr. 17, § 30f Abs. 3 durch Artikel 1 Nr. 19 und § 37z Abs. 4 Satz 4 durch Artikel 1 Nr. 24 des Gesetzes vom 5. Januar 2007 (BGBl. I S. 10) eingefügt worden ist,
 
-–
+– auf Grund des § 37w Abs. 6 Nr. 1 des Wertpapierhandelsgesetzes, der durch Artikel 1 Nr. 24 des Gesetzes vom 5. Januar 2007 (BGBl. I S. 10) eingefügt worden ist, im Einvernehmen mit dem Bundesministerium der Justiz,
 
-–
+– auf Grund des § 30 Abs. 4 des Wertpapiererwerbs- und Übernahmegesetzes, der durch Artikel 10 Nr. 2 Buchstabe b des Gesetzes vom 5. Januar 2007 (BGBl. I S. 10) eingefügt worden ist, sowie
 
-–
+– auf Grund des § 32 Abs. 5 Nr. 1 und 2 des Investmentgesetzes, der durch Artikel 7 Nr. 3 Buchstabe b des Gesetzes vom 5. Januar 2007 (BGBl. I S. 10) eingefügt worden ist:
 
 ### § 1 — Anwendungsbereich
 
 Diese Verordnung regelt
 
-1.
+1. Umstände, unter denen im Sinne des § 35 Absatz 2 Satz 1 des Wertpapierhandelsgesetzes eine Unabhängigkeit des Wertpapierdienstleistungsunternehmens vom Meldepflichtigen gegeben ist,
 
-2.
+2. Pflichten des Market Makers im Zusammenhang mit einer Nichtberücksichtigung seiner Stimmrechte nach § 36 Absatz 5 des Wertpapierhandelsgesetzes,
 
-3.
+3. den Inhalt des Halbjahresfinanzberichts, den ein Inlandsemittent nach § 115 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes der Öffentlichkeit zur Verfügung zu stellen hat,
 
-4.
+4. Umstände, unter denen im Sinne des § 30 Abs. 3 des Wertpapiererwerbs- und Übernahmegesetzes eine Unabhängigkeit des Wertpapierdienstleistungsunternehmens vom Bieter gegeben ist,
 
-5.
+5. Umstände, unter denen im Sinne des § 35 Absatz 3 Nummer 1 des Wertpapierhandelsgesetzes eine Unabhängigkeit der Kapitalverwaltungsgesellschaft oder der EU-Verwaltungsgesellschaft vom Mutterunternehmen gegeben ist, sowie
 
-6.
+6. die Gleichwertigkeit der Regeln eines Drittstaates zu den Anforderungen des § 35 Absatz 4, des § 40 Absatz 1, der §§ 41, 48, 49 und 50 Absatz 1 Satz 1 Nummer 1 und 2 sowie der §§ 114 bis 117 des Wertpapierhandelsgesetzes.
 
 ### § 2 — Anforderungen an die Unabhängigkeit der Stimmrechtsausübung eines Wertpapierdienstleistungsunternehmens vom Meldepflichtigen
 
 (1) Ein Wertpapierdienstleistungsunternehmen übt die Stimmrechte im Sinne des § 35 Absatz 2 Nummer 1 des Wertpapierhandelsgesetzes unabhängig vom Meldepflichtigen aus, wenn
 
-1.
+1. das Mutterunternehmen oder ein anderes Tochterunternehmen des Mutterunternehmens nicht durch unmittelbare oder mittelbare Weisungen oder in anderer Weise auf die Ausübung der Stimmrechte aus den Aktien, die von dem Wertpapierdienstleistungsunternehmen verwaltet werden, einwirken darf und
 
-2.
+2. das Wertpapierdienstleistungsunternehmen die Stimmrechte aus den von ihm verwalteten Aktien frei und unabhängig von dem Mutterunternehmen und den anderen Tochterunternehmen des Mutterunternehmens ausübt.
 
 (2) Eine unmittelbare Weisung im Sinne des Absatzes 1 Nr. 1 ist jede auf einen bestimmten Fall bezogene Weisung zur Stimmrechtsausübung durch das Wertpapierdienstleistungsunternehmen. Eine mittelbare Weisung im Sinne des Absatzes 1 Nr. 1 ist jede allgemeine oder besondere Weisung, durch die der Entscheidungsspielraum des Wertpapierdienstleistungsunternehmens in Bezug auf die Stimmrechtsausübung eingeschränkt wird, um bestimmten Geschäftsinteressen des Mutterunternehmens oder eines anderen Tochterunternehmens des Mutterunternehmens Rechnung zu tragen.
 
@@ -52,11 +52,13 @@ Diese Verordnung regelt
 
 (2) Eine Erklärung nach § 35 Absatz 2 Nummer 4 des Wertpapierhandelsgesetzes ist hinsichtlich der von dem Wertpapierdienstleistungsunternehmen gehaltenen Instrumente im Sinne des § 25 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes nicht erforderlich.
 
-(3) Das Mutterunternehmen hat der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) auf deren Verlangen nachzuweisen, dass Satz 1 Nr. 1 setzt voraus, dass das Mutterunternehmen und das Wertpapierdienstleistungsunternehmen zumindest schriftliche Strategien und Verfahren festgelegt haben, die dazu bestimmt sind, den Informationsaustausch zwischen dem Mutterunternehmen und dem Wertpapierdienstleistungsunternehmen in Bezug auf die Stimmrechtsausübung zu verhindern. Ist das Mutterunternehmen seinerseits Kunde des Wertpapierdienstleistungsunternehmens oder hält er Anteile an einer von diesem verwalteten Beteiligung, hat er der Bundesanstalt auf deren Verlangen auch nachzuweisen, dass ein klares schriftliches Mandat besteht, das eine unabhängige Kundenbeziehung zwischen ihm und dem Wertpapierdienstleistungsunternehmen vorsieht.
+(3) Das Mutterunternehmen hat der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) auf deren Verlangen nachzuweisen, dass
 
-1.
+1. die Stimmrechte auf Grund seiner eigenen Organisationsstrukturen sowie derjenigen des Wertpapierdienstleistungsunternehmens von ihm unabhängig ausgeübt werden und
 
-2.
+2. die Personen, die über die Stimmrechtsausübung entscheiden, unabhängig handeln.
+
+Satz 1 Nr. 1 setzt voraus, dass das Mutterunternehmen und das Wertpapierdienstleistungsunternehmen zumindest schriftliche Strategien und Verfahren festgelegt haben, die dazu bestimmt sind, den Informationsaustausch zwischen dem Mutterunternehmen und dem Wertpapierdienstleistungsunternehmen in Bezug auf die Stimmrechtsausübung zu verhindern. Ist das Mutterunternehmen seinerseits Kunde des Wertpapierdienstleistungsunternehmens oder hält er Anteile an einer von diesem verwalteten Beteiligung, hat er der Bundesanstalt auf deren Verlangen auch nachzuweisen, dass ein klares schriftliches Mandat besteht, das eine unabhängige Kundenbeziehung zwischen ihm und dem Wertpapierdienstleistungsunternehmen vorsieht.
 
 (4) Für Verwaltungsgesellschaften und Mutterunternehmen im Sinne von § 22a Absatz 3 gelten die Absätze 1 bis 3 entsprechend.
 
@@ -74,11 +76,11 @@ Die Regeln eines Drittstaates gelten als gleichwertig im Sinne des § 46 Absatz 
 
 Die Regeln eines Drittstaates gelten als gleichwertig im Sinne des § 46 Absatz 1 des Wertpapierhandelsgesetzes zu den Anforderungen des § 40 Absatz 1 Satz 2 des Wertpapierhandelsgesetzes, wenn seine Rechtsvorschriften in Bezug auf eigene Aktien vorschreiben, dass, soweit ein Emittent, der seinen Sitz in diesem Drittstaat hat,
 
-1.
+1. höchstens 5 Prozent seiner eigenen mit Stimmrechten verbundenen Aktien halten darf, er das Erreichen oder Überschreiten dieser Schwelle mitzuteilen hat,
 
-2.
+2. höchstens 5 bis 10 Prozent seiner eigenen mit Stimmrechten verbundenen Aktien halten darf, er das Erreichen oder Überschreiten der Schwelle von 5 Prozent oder der jeweiligen Höchstschwelle des Drittstaates mitzuteilen hat, oder
 
-3.
+3. mehr als 10 Prozent seiner eigenen mit Stimmrechten verbundenen Aktien halten darf, er das Erreichen oder Überschreiten der Schwellen von 5 und 10 Prozent mitzuteilen hat.
 
 ### § 7 — Gleichwertigkeit der Anforderungen an die Veröffentlichungspflichten des Emittenten in Bezug auf die Gesamtzahl der Stimmrechte
 
@@ -88,9 +90,9 @@ Die Regeln eines Drittstaates gelten als gleichwertig im Sinne des § 46 Absatz 
 
 (1) Die Regeln eines Drittstaates gelten als gleichwertig im Sinne des § 35 Absatz 4 des Wertpapierhandelsgesetzes zu den jeweiligen Anforderungen des § 35 Absatz 2 und 3 des Wertpapierhandelsgesetzes, wenn seine Rechtsvorschriften vorschreiben, dass ein Unternehmen im Sinne des § 35 Absatz 2 oder Absatz 3 des Wertpapierhandelsgesetzes
 
-1.
+1. die Stimmrechte aus von ihm verwalteten Vermögenswerten in jedem Fall frei und unabhängig vom Mutterunternehmen oder einem anderen Tochterunternehmen des Mutterunternehmens ausübt und
 
-2.
+2. bei Interessenkonflikten die Interessen des Mutterunternehmens oder eines anderen Tochterunternehmens des Mutterunternehmens nicht beachten muss.
 
 (2) § 35 Absatz 4 des Wertpapierhandelsgesetzes gilt nur, wenn das Mutterunternehmen der Bundesanstalt gegenüber eine Mitteilung im Sinne des § 35 Absatz 2 Nummer 3 oder Absatz 3 Nummer 3 des Wertpapierhandelsgesetzes abgibt und erklärt, dass die Voraussetzungen des Absatzes 1 in Bezug auf alle betroffenen Unternehmen erfüllt sind. § 3 Absatz 2 bis 4 gilt entsprechend.
 
@@ -102,21 +104,21 @@ Die Regeln eines Drittstaates gelten als gleichwertig im Sinne des § 51 Absatz 
 
 Sind auf den verkürzten Abschluss nicht die in § 315e Absatz 1 des Handelsgesetzbuchs bezeichneten internationalen Rechnungslegungsstandards anzuwenden, sind die folgenden Bestimmungen einzuhalten:
 
-1.
+1. In der verkürzten Bilanz und in der verkürzten Gewinn- und Verlustrechnung sind die Überschriften und Zwischensummen auszuweisen, die in dem zuletzt veröffentlichten Jahresabschluss des Unternehmens enthalten sind. Zusätzliche Posten sind einzufügen, wenn ohne sie der verkürzte Abschluss ein irreführendes Bild der Vermögens-, Finanz- und Ertragslage des Unternehmens vermitteln würde. Als vergleichende Informationen hat der verkürzte Abschluss zusätzlich zu enthalten
 
-a)
+a) eine verkürzte Bilanz für den Schluss des vorhergehenden Geschäftsjahrs sowie
 
-b)
+b) im Rahmen der verkürzten Gewinn- und Verlustrechnung vergleichende Angaben über die ersten sechs Monate des vorhergehenden Geschäftsjahrs.
 
-2.
+2. Die Angaben im Anhang haben die Vergleichbarkeit des verkürzten Abschlusses mit dem Jahresabschluss zu gewährleisten und die Beurteilung der wesentlichen Änderungen und Entwicklungen der einzelnen Posten in der verkürzten Bilanz und der verkürzten Gewinn- und Verlustrechnung in dem Berichtszeitraum zu ermöglichen.
 
 ### § 11 — Wesentliche Geschäfte mit nahe stehenden Unternehmen und Personen
 
 (1) Ein Unternehmen, das als Inlandsemittent Aktien begibt und gesetzlich zur Aufstellung eines Konzernabschlusses verpflichtet ist, hat im Zwischenlagebericht oder im Anhang des Halbjahresfinanzberichts anzugeben
 
-1.
+1. Geschäfte mit nahe stehenden Unternehmen und Personen, die in den ersten sechs Monaten des laufenden Geschäftsjahrs abgeschlossen wurden und die die Finanzlage oder das Geschäftsergebnis des Unternehmens in diesem Zeitraum wesentlich beeinflusst haben, sowie
 
-2.
+2. Änderungen der Geschäfte mit nahe stehenden Unternehmen und Personen, die für das vorhergehende Geschäftsjahr angegeben wurden und die Finanzlage oder das Geschäftsergebnis des Unternehmens in den ersten sechs Monaten des laufenden Geschäftsjahrs wesentlich beeinflusst haben könnten.
 
 (2) Ein Unternehmen, das als Inlandsemittent Aktien begibt und nicht gesetzlich zur Aufstellung eines Konzernabschlusses verpflichtet ist, hat zumindest wesentliche nicht zu marktüblichen Bedingungen zustande gekommene Geschäfte mit nahe stehenden Unternehmen und Personen anzugeben, einschließlich Angaben zur Art der Beziehung, zum Wert der Geschäfte sowie weiterer Angaben, die für die Beurteilung der Finanzlage notwendig sind; ausgenommen sind Geschäfte innerhalb eines Konzerns zwischen mittel- oder unmittelbar in hundertprozentigem Anteilsbesitz stehenden konzernangehörigen Unternehmen (gruppeninterne Transaktionen). Angaben über Geschäfte können nach Geschäftsarten zusammengefasst werden, sofern die getrennte Angabe für die Beurteilung der Auswirkungen auf die Finanzlage nicht notwendig ist.
 
@@ -128,11 +130,11 @@ Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des �
 
 Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des § 115 Absatz 2 Nummer 2 und Absatz 4 des Wertpapierhandelsgesetzes, wenn seine Rechtsvorschriften vorschreiben, dass ein Emittent einen Zwischenlagebericht, der die folgenden Angaben enthält, erstellt:
 
-1.
+1. eine Darstellung des Berichtszeitraums;
 
-2.
+2. Angaben zur wahrscheinlichen künftigen Entwicklung des Unternehmens in den dem Berichtszeitraum folgenden sechs Monaten des Geschäftsjahrs;
 
-3.
+3. bei Emittenten von Aktien Angaben zu wesentlichen Geschäften mit nahe stehenden Unternehmen und Personen, wenn sie nicht kontinuierlich veröffentlicht werden.
 
 ### § 14 — Gleichwertigkeit der Anforderungen an die Verantwortlichkeit
 
@@ -142,11 +144,13 @@ Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des �
 
 ### § 16 — Gleichwertigkeit der Anforderungen bei einem Konzernabschluss
 
-Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des § 117 Nummer 1 des Wertpapierhandelsgesetzes, wenn seine Rechtsvorschriften unter Verzicht auf einen Jahresabschluss des Emittenten vorschreiben, dass ein Emittent mit Sitz in dem Drittstaat einen Konzernabschluss erstellt, der die folgenden Angaben enthält: Auf Verlangen hat ein Emittent der zuständigen Behörde zusätzliche geprüfte Angaben zu übermitteln, die Aufschluss über seinen Jahresabschluss geben und die Angaben gemäß Satz 1 erläutern. Diese zusätzlichen Angaben können auf der Grundlage der Rechnungslegungsgrundsätze des Drittstaates erfolgen.
+Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des § 117 Nummer 1 des Wertpapierhandelsgesetzes, wenn seine Rechtsvorschriften unter Verzicht auf einen Jahresabschluss des Emittenten vorschreiben, dass ein Emittent mit Sitz in dem Drittstaat einen Konzernabschluss erstellt, der die folgenden Angaben enthält:
 
-1.
+1. bei Emittenten von Aktien die Berechnung der Dividende und die Möglichkeit ihrer Auszahlung;
 
-2.
+2. die Angabe der Anforderungen an Mindestkapital und Liquidität.
+
+Auf Verlangen hat ein Emittent der zuständigen Behörde zusätzliche geprüfte Angaben zu übermitteln, die Aufschluss über seinen Jahresabschluss geben und die Angaben gemäß Satz 1 erläutern. Diese zusätzlichen Angaben können auf der Grundlage der Rechnungslegungsgrundsätze des Drittstaates erfolgen.
 
 ### § 17 — Gleichwertigkeit der Anforderungen an den Jahresabschluss
 
@@ -156,9 +160,9 @@ Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des �
 
 (1) Ein Wertpapierdienstleistungsunternehmen übt die Stimmrechte im Sinne des § 30 Absatz 3 Satz 1 Nummer 1 des Wertpapiererwerbs- und Übernahmegesetzes unabhängig vom Bieter aus, wenn
 
-1.
+1. der Bieter oder ein anderes Tochterunternehmen des Bieters nicht durch unmittelbare oder mittelbare Weisungen oder in anderer Weise auf die Ausübung der Stimmrechte aus den Aktien, die von dem Wertpapierdienstleistungsunternehmen verwaltet werden, einwirken darf und
 
-2.
+2. das Wertpapierdienstleistungsunternehmen die Stimmrechte aus den von ihm verwalteten Aktien frei und unabhängig von dem Bieter und den anderen Tochterunternehmen des Bieters ausübt.
 
 (2) Eine unmittelbare Weisung im Sinne des Absatzes 1 Nr. 1 ist jede auf einen bestimmten Fall bezogene Weisung zur Stimmrechtsausübung durch das Wertpapierdienstleistungsunternehmen. Eine mittelbare Weisung im Sinne des Absatzes 1 Nr. 1 ist jede allgemeine oder besondere Weisung, durch die der Entscheidungsspielraum des Wertpapierdienstleistungsunternehmens in Bezug auf die Stimmrechtsausübung eingeschränkt wird, um bestimmten Geschäftsinteressen des Bieters oder eines anderen Tochterunternehmens des Bieters Rechnung zu tragen.
 
@@ -168,11 +172,13 @@ Die Regeln eines Drittstaates gelten als gleichwertig zu den Anforderungen des �
 
 (2) Eine Erklärung nach § 30 Abs. 3 Satz 1 Nr. 4 des Wertpapiererwerbs- und Übernahmegesetzes ist hinsichtlich der vom Wertpapierdienstleistungsunternehmen gehaltenen Instrumente im Sinne des § 38 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes nicht erforderlich.
 
-(3) Der Bieter hat der Bundesanstalt auf deren Verlangen nachzuweisen, dass Satz 1 Nr. 1 setzt voraus, dass der Bieter und das Wertpapierdienstleistungsunternehmen zumindest schriftliche Strategien und Verfahren festgelegt haben, die dazu bestimmt sind, den Informationsaustausch zwischen dem Bieter und dem Wertpapierdienstleistungsunternehmen in Bezug auf die Stimmrechtsausübung zu verhindern. Ist der Bieter seinerseits Kunde des Wertpapierdienstleistungsunternehmens oder hält er Anteile an einer von diesem verwalteten Beteiligung, hat er der Bundesanstalt auf deren Verlangen auch nachzuweisen, dass ein klares schriftliches Mandat besteht, das eine unabhängige Kundenbeziehung zwischen ihm und dem Wertpapierdienstleistungsunternehmen vorsieht.
+(3) Der Bieter hat der Bundesanstalt auf deren Verlangen nachzuweisen, dass
 
-1.
+1. die Stimmrechte auf Grund seiner eigenen Organisationsstrukturen sowie derjenigen des Wertpapierdienstleistungsunternehmens von ihm unabhängig ausgeübt werden und
 
-2.
+2. die Personen, die über die Stimmrechtsausübung entscheiden, unabhängig handeln.
+
+Satz 1 Nr. 1 setzt voraus, dass der Bieter und das Wertpapierdienstleistungsunternehmen zumindest schriftliche Strategien und Verfahren festgelegt haben, die dazu bestimmt sind, den Informationsaustausch zwischen dem Bieter und dem Wertpapierdienstleistungsunternehmen in Bezug auf die Stimmrechtsausübung zu verhindern. Ist der Bieter seinerseits Kunde des Wertpapierdienstleistungsunternehmens oder hält er Anteile an einer von diesem verwalteten Beteiligung, hat er der Bundesanstalt auf deren Verlangen auch nachzuweisen, dass ein klares schriftliches Mandat besteht, das eine unabhängige Kundenbeziehung zwischen ihm und dem Wertpapierdienstleistungsunternehmen vorsieht.
 
 ### (XXXX) §§ 20 bis 22 — (weggefallen)
 

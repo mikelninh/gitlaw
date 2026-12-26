@@ -16,3 +16,13 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+(Fundstelle: BGBl. I 1968, 976 - 979)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]

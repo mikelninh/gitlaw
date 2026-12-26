@@ -60,6 +60,8 @@ Bestimmungen in Anleihebedingungen können während der Laufzeit der Anleihe dur
 
 10. der Änderung oder Aufhebung von Nebenbestimmungen der Schuldverschreibungen.
 
+Die Anleihebedingungen können die Möglichkeit von Gläubigerbeschlüssen auf einzeln benannte Maßnahmen beschränken oder einzeln benannte Maßnahmen von dieser Möglichkeit ausnehmen.
+
 (4) Die Gläubiger entscheiden mit der einfachen Mehrheit der an der Abstimmung teilnehmenden Stimmrechte. Beschlüsse, durch welche der wesentliche Inhalt der Anleihebedingungen geändert wird, insbesondere in den Fällen des Absatzes 3 Nummer 1 bis 9, bedürfen zu ihrer Wirksamkeit einer Mehrheit von mindestens 75 Prozent der teilnehmenden Stimmrechte (qualifizierte Mehrheit). Die Anleihebedingungen können für einzelne oder alle Maßnahmen eine höhere Mehrheit vorschreiben.
 
 (5) Ist in Anleihebedingungen bestimmt, dass die Kündigung von ausstehenden Schuldverschreibungen nur von mehreren Gläubigern und einheitlich erklärt werden kann, darf der für die Kündigung erforderliche Mindestanteil der ausstehenden Schuldverschreibungen nicht mehr als 25 Prozent betragen. Die Wirkung einer solchen Kündigung entfällt, wenn die Gläubiger dies binnen drei Monaten mit Mehrheit beschließen. Für den Beschluss über die Unwirksamkeit der Kündigung genügt die einfache Mehrheit der Stimmrechte, es müssen aber in jedem Fall mehr Gläubiger zustimmen als gekündigt haben.
@@ -85,6 +87,8 @@ Bestimmungen in Anleihebedingungen können während der Laufzeit der Anleihe dur
 3. Finanzgläubiger des Schuldners oder eines mit diesem verbundenen Unternehmens mit einer Forderung in Höhe von mindestens 20 Prozent der ausstehenden Anleihe oder Organmitglied, Angestellter oder sonstiger Mitarbeiter dieses Finanzgläubigers ist oder
 
 4. auf Grund einer besonderen persönlichen Beziehung zu den in den Nummern 1 bis 3 aufgeführten Personen unter deren bestimmendem Einfluss steht,
+
+muss den Gläubigern vor ihrer Bestellung zum gemeinsamen Vertreter die maßgeblichen Umstände offenlegen. Der gemeinsame Vertreter hat die Gläubiger unverzüglich in geeigneter Form darüber zu unterrichten, wenn in seiner Person solche Umstände nach der Bestellung eintreten.
 
 (2) Der gemeinsame Vertreter hat die Aufgaben und Befugnisse, welche ihm durch Gesetz oder von den Gläubigern durch Mehrheitsbeschluss eingeräumt wurden. Er hat die Weisungen der Gläubiger zu befolgen. Soweit er zur Geltendmachung von Rechten der Gläubiger ermächtigt ist, sind die einzelnen Gläubiger zur selbständigen Geltendmachung dieser Rechte nicht befugt, es sei denn, der Mehrheitsbeschluss sieht dies ausdrücklich vor. Über seine Tätigkeit hat der gemeinsame Vertreter den Gläubigern zu berichten.
 

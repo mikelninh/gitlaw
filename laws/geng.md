@@ -2,11 +2,233 @@
 
 **Abkürzung:** GenG
 **Ausfertigungsdatum:** 1889-05-01
-**Stand:** Neugefasst durch Bek. v. 16.10.2006 I 2230;
+**Stand:** zuletzt geändert durch Art. 22 G v. 23.10.2024 I Nr. 323
+**Hinweis:** Neugefasst durch Bek. v. 16.10.2006 I 2230;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+| Errichtung der Genossenschaft |  |
+| § 1 | Wesen der Genossenschaft |
+| § 2 | Haftung für Verbindlichkeiten |
+| § 3 | Firma der Genossenschaft |
+| § 4 | Mindestzahl der Mitglieder |
+| § 5 | Form der Satzung |
+| § 6 | Mindestinhalt der Satzung |
+| § 7 | Weiterer zwingender Satzungsinhalt |
+| § 7a | Mehrere Geschäftsanteile; Sacheinlagen |
+| § 8 | Satzungsvorbehalt für einzelne Bestimmungen |
+| § 8a | Mindestkapital |
+| § 9 | Vorstand; Aufsichtsrat |
+| § 10 | Genossenschaftsregister |
+| § 11 | Anmeldung der Genossenschaft |
+| § 11a | Prüfung durch das Gericht |
+| § 12 | Veröffentlichung der Satzung |
+| § 13 | Rechtszustand vor der Eintragung |
+| § 14 | Errichtung einer Zweigniederlassung |
+| § 14a | (weggefallen) |
+| § 15 | Erwerb der Mitgliedschaft |
+| § 15a | Inhalt der Beitrittserklärung |
+| § 15b | Beteiligung mit weiteren Geschäftsanteilen |
+| § 16 | Änderung der Satzung |
+| Abschnitt 2 |  |
+| Rechtsverhältnisse der Genossenschaft und ihrer Mitglieder |  |
+| § 17 | Juristische Person; Formkaufmann |
+| § 18 | Rechtsverhältnis zwischen Genossenschaft und Mitgliedern |
+| § 19 | Gewinn- und Verlustverteilung |
+| § 20 | Ausschluss der Gewinnverteilung |
+| § 21 | Verbot der Verzinsung der Geschäftsguthaben |
+| § 21a | Ausnahmen vom Verbot der Verzinsung |
+| § 21b | Mitgliederdarlehen |
+| § 22 | Herabsetzung des Geschäftsanteils; Verbot der Auszahlung des Geschäftsguthabens |
+| § 22a | Nachschusspflicht |
+| § 22b | Zerlegung des Geschäftsanteils |
+| § 23 | Haftung der Mitglieder |
+| Abschnitt 3 |  |
+| Verfassung der Genossenschaft |  |
+| § 24 | Vorstand |
+| § 25 | Vertretung, Zeichnung durch Vorstandsmitglieder |
+| § 25a | Angaben auf Geschäftsbriefen |
+| § 26 | Vertretungsbefugnis des Vorstands |
+| § 27 | Beschränkung der Vertretungsbefugnis |
+| § 28 | Änderung des Vorstands und der Vertretungsbefugnis |
+| § 29 | Publizität des Genossenschaftsregisters |
+| § 30 | Mitgliederliste |
+| § 31 | Einsicht in die Mitgliederliste |
+| § 32 | Vorlage der Mitgliederliste beim Gericht |
+| § 33 | Buchführung; Jahresabschluss und Lagebericht |
+| §§ 33a bis 33i | (weggefallen) |
+| § 34 | Sorgfaltspflicht und Verantwortlichkeit der Vorstandsmitglieder |
+| § 35 | Stellvertreter von Vorstandsmitgliedern |
+| § 36 | Aufsichtsrat |
+| § 37 | Unvereinbarkeit von Ämtern |
+| § 38 | Aufgaben des Aufsichtsrats |
+| § 39 | Vertretungsbefugnis des Aufsichtsrats |
+| § 40 | Vorläufige Amtsenthebung von Vorstandsmitgliedern |
+| § 41 | Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder |
+| § 42 | Prokura; Handlungsvollmacht |
+| § 43 | Generalversammlung; Stimmrecht der Mitglieder |
+| § 43a | Vertreterversammlung |
+| § 43b | Formen der Generalversammlung |
+| § 44 | Einberufung der Generalversammlung |
+| § 45 | Einberufung auf Verlangen einer Minderheit |
+| § 46 | Form und Frist der Einberufung |
+| § 47 | Niederschrift |
+| § 48 | Zuständigkeit der Generalversammlung |
+| § 49 | Beschränkungen für Kredite |
+| § 50 | Bestimmung der Einzahlungen auf den Geschäftsanteil |
+| § 51 | Anfechtung von Beschlüssen der Generalversammlung |
+| § 52 | (weggefallen) |
+| Abschnitt 4 |  |
+| Prüfung und Prüfungsverbände |  |
+| § 53 | Pflichtprüfung |
+| § 53a | Vereinfachte Prüfung; Verordnungsermächtigung |
+| § 54 | Pflichtmitgliedschaft im Prüfungsverband |
+| § 54a | Wechsel des Prüfungsverbandes |
+| § 55 | Prüfung durch den Verband |
+| § 56 | Ruhen des Prüfungsrechts des Verbandes |
+| § 57 | Prüfungsverfahren |
+| § 57a | Prüfungsbegleitende Qualitätssicherung |
+| § 58 | Prüfungsbericht |
+| § 59 | Befassung der Generalversammlung |
+| § 60 | Einberufungsrecht des Prüfungsverbandes |
+| § 61 | Vergütung des Prüfungsverbandes |
+| § 62 | Verantwortlichkeit der Prüfungsorgane |
+| § 63 | Zuständigkeit für Verleihung des Prüfungsrechts |
+| § 63a | Verleihung des Prüfungsrechts |
+| § 63b | Rechtsform, Mitglieder und Zweck des Prüfungsverbandes |
+| § 63c | Satzung des Prüfungsverbandes |
+| § 63d | Einreichungen bei Gericht |
+| § 63e | Qualitätskontrolle für Prüfungsverbände |
+| § 63f | Prüfer für Qualitätskontrolle |
+| § 63g | Durchführung der Qualitätskontrolle |
+| § 63h | Inspektionen |
+| § 64 | Staatsaufsicht |
+| § 64a | Entziehung des Prüfungsrechts |
+| § 64b | Bestellung eines Prüfungsverbandes |
+| § 64c | Prüfung aufgelöster Genossenschaften |
+| Abschnitt 5 |  |
+| Beendigung der Mitgliedschaft |  |
+| § 65 | Kündigung des Mitglieds |
+| § 66 | Kündigung durch Gläubiger |
+| § 66a | Kündigung im Insolvenzverfahren |
+| § 67 | Beendigung der Mitgliedschaft wegen Aufgabe des Wohnsitzes |
+| § 67a | Außerordentliches Kündigungsrecht |
+| § 67b | Kündigung einzelner Geschäftsanteile |
+| § 67c | Kündigungsausschluss bei Wohnungsgenossenschaften |
+| § 68 | Ausschluss eines Mitglieds |
+| § 69 | Eintragung in die Mitgliederliste |
+| §§ 70 bis 72 | (weggefallen) |
+| § 73 | Auseinandersetzung mit ausgeschiedenem Mitglied |
+| § 74 | (weggefallen) |
+| § 75 | Fortdauer der Mitgliedschaft bei Auflösung der Genossenschaft |
+| § 76 | Übertragung des Geschäftsguthabens |
+| § 77 | Tod des Mitglieds |
+| § 77a | Auflösung oder Erlöschen einer juristischen Person oder Personengesellschaft |
+| Abschnitt 6 |  |
+| Auflösung und Nichtigkeit der Genossenschaft |  |
+| § 78 | Auflösung durch Beschluss der Generalversammlung |
+| §§ 78a und 78b | (weggefallen) |
+| § 79 | Auflösung durch Zeitablauf |
+| § 79a | Fortsetzung der aufgelösten Genossenschaft |
+| § 80 | Auflösung durch das Gericht |
+| § 81 | Auflösung auf Antrag der obersten Landesbehörde |
+| § 81a | Auflösung bei Insolvenz |
+| § 82 | Eintragung der Auflösung |
+| § 83 | Bestellung und Abberufung der Liquidatoren |
+| § 84 | Anmeldung durch Liquidatoren |
+| § 85 | Zeichnung der Liquidatoren |
+| § 86 | Publizität des Genossenschaftsregisters |
+| § 87 | Rechtsverhältnisse im Liquidationsstadium |
+| § 87a | Zahlungspflichten bei Überschuldung |
+| § 87b | Verbot der Erhöhung von Geschäftsanteil oder Haftsumme |
+| § 88 | Aufgaben der Liquidatoren |
+| § 88a | Abtretbarkeit der Ansprüche auf rückständige Einzahlungen und anteilige Fehlbeträge |
+| § 89 | Rechte und Pflichten der Liquidatoren |
+| § 90 | Voraussetzung für Vermögensverteilung |
+| § 91 | Verteilung des Vermögens |
+| § 92 | Unverteilbares Reinvermögen |
+| § 93 | Aufbewahrung von Unterlagen |
+| §§ 93a bis 93s | (weggefallen) |
+| § 94 | Klage auf Nichtigerklärung |
+| § 95 | Nichtigkeitsgründe; Heilung von Mängeln |
+| § 96 | Verfahren bei Nichtigkeitsklage |
+| § 97 | Wirkung der Eintragung der Nichtigkeit |
+| Abschnitt 7 |  |
+| Insolvenzverfahren; Nachschusspflicht der Mitglieder |  |
+| § 98 | Eröffnung des Insolvenzverfahrens |
+| § 99 | (weggefallen) |
+| § 100 | (weggefallen) |
+| § 101 | Wirkung der Eröffnung des Insolvenzverfahrens |
+| § 102 | Eintragung der Eröffnung des Insolvenzverfahrens |
+| §§ 103 und 104 | (weggefallen) |
+| § 105 | Nachschusspflicht der Mitglieder |
+| § 106 | Vorschussberechnung |
+| § 107 | Gerichtliche Erklärung über die Vorschussberechnung |
+| § 108 | Erklärungstermin |
+| § 108a | Abtretbarkeit von Ansprüchen der Genossenschaft |
+| § 109 | Einziehung der Vorschüsse |
+| § 110 | Hinterlegung oder Anlage der Vorschüsse |
+| § 111 | Anfechtungsklage |
+| § 112 | Verfahren bei Anfechtungsklage |
+| § 112a | Vergleich über Nachschüsse |
+| § 113 | Zusatzberechnung |
+| § 114 | Nachschussberechnung |
+| § 115 | Nachtragsverteilung |
+| § 115a | Abschlagsverteilung der Nachschüsse |
+| § 115b | Nachschusspflicht ausgeschiedener Mitglieder |
+| § 115c | Beitragspflicht ausgeschiedener Mitglieder |
+| § 115d | Einziehung und Erstattung von Nachschüssen |
+| § 115e | Eigenverwaltung |
+| § 116 | Insolvenzplan |
+| § 117 | Fortsetzung der Genossenschaft |
+| § 118 | Kündigung bei Fortsetzung der Genossenschaft |
+| Abschnitt 8 |  |
+| Haftsumme |  |
+| § 119 | Bestimmung der Haftsumme |
+| § 120 | Herabsetzung der Haftsumme |
+| § 121 | Haftsumme bei mehreren Geschäftsanteilen |
+| §§ 122 bis 145 | (weggefallen) |
+| Abschnitt 9 |  |
+| Straf- und Bußgeldvorschriften |  |
+| § 146 | (weggefallen) |
+| § 147 | Falsche Angaben oder unrichtige Darstellung |
+| § 148 | Pflichtverletzung bei Verlust |
+| § 149 | (weggefallen) |
+| § 150 | Verletzung der Berichtspflicht |
+| § 151 | Verletzung der Geheimhaltungspflicht |
+| § 151a | Verletzung der Pflichten bei Abschlussprüfungen |
+| § 152 | Bußgeldvorschriften |
+| § 153 | Mitteilungen an die Abschlussprüferaufsichtsstelle |
+| § 154 | (weggefallen) |
+| Abschnitt 10 |  |
+| Schlussvorschriften |  |
+| § 155 | Altregister im Beitrittsgebiet |
+| § 156 | Anwendbarkeit von Vorschriften über das Handelsregister; Bekanntmachung von Eintragungen, Registerbekanntmachungen |
+| § 157 | Anmeldungen zum Genossenschaftsregister |
+| § 158 | Ersatzweise Bekanntmachung |
+| § 159 | (weggefallen) |
+| § 160 | Zwangsgeldverfahren |
+| § 161 | (weggefallen) |
+| § 162 | Übergangsvorschrift für Wohnungsunternehmen |
+| § 163 | (weggefallen) |
+| § 164 | Übergangsregelung zur Beschränkung der Jahresabschlussprüfung |
+| § 165 | (weggefallen) |
+| § 166 | Übergangsregelung zum Berufsaufsichtsreformgesetz |
+| § 167 | Übergangsvorschrift zum Bilanzrechtsmodernisierungsgesetz |
+| § 168 | Übergangsvorschrift zu dem Gesetz für die gleichberechtigte Teilhabe von Frauen und Männern an Führungspositionen in der Privatwirtschaft und im öffentlichen Dienst |
+| § 169 | Übergangsvorschrift zum Abschlussprüfungsreformgesetz |
+| § 170 | Übergangsregelung zum CSR-Richtlinie-Umsetzungsgesetz |
+| § 171 | Übergangsvorschrift zur Einführung der vereinfachten Prüfung |
+| § 172 | Übergangsvorschrift zum Gesetz zur weiteren Umsetzung der Transparenzrichtlinie-Änderungsrichtlinie im Hinblick auf ein einheitliches elektronisches Format für Jahresfinanzberichte |
+| § 173 | Übergangsvorschrift zum Finanzmarktintegritätsstärkungsgesetz |
+| § 174 | Übergangsvorschrift zum Gesetz zur Ergänzung und Änderung der Regelungen für die gleichberechtigte Teilhabe von Frauen an Führungspositionen in der Privatwirtschaft und im öffentlichen Dienst |
+| § 175 | Übergangsvorschrift zum Gesetz zur Umsetzung der Digitalisierungsrichtlinie |
+| § 176 | Übergangsvorschrift zum Zweiten Gesetz zur Änderung des DWD-Gesetzes sowie zur Änderung handelsrechtlicher Vorschriften |
+| § 177 | Übergangsvorschrift zum Vierten Bürokratieentlastungsgesetz |
 
 ## Abschnitt 1: Errichtung der Genossenschaft
 
@@ -19,6 +241,8 @@
 1. der Förderung des Erwerbes oder der Wirtschaft der Mitglieder der Genossenschaft oder deren sozialer oder kultureller Belange oder,
 
 2. ohne den alleinigen oder überwiegenden Zweck der Genossenschaft zu bilden, gemeinnützigen Bestrebungen der Genossenschaft
+
+zu dienen bestimmt ist.
 
 ### § 2 — Haftung für Verbindlichkeiten
 
@@ -110,7 +334,11 @@ Die Satzung muss ferner bestimmen:
 
 (2) Der Anmeldung sind beizufügen:
 
-1. die Satzung, die a)von mindestens drei Mitgliedern unterzeichnet sein muss oderb)verbunden sein muss mit einer Versicherung des Vorstands, dass die eingereichte Satzung der von der Gründungsversammlung beschlossenen Satzung entspricht, sowie der Erklärung von mindestens drei Personen in Textform, dass sie in der Gründungsversammlung Mitglied der Genossenschaft geworden sind; von mindestens drei Mitgliedern unterzeichnet sein muss oder verbunden sein muss mit einer Versicherung des Vorstands, dass die eingereichte Satzung der von der Gründungsversammlung beschlossenen Satzung entspricht, sowie der Erklärung von mindestens drei Personen in Textform, dass sie in der Gründungsversammlung Mitglied der Genossenschaft geworden sind;
+1. die Satzung, die
+
+a) von mindestens drei Mitgliedern unterzeichnet sein muss oder
+
+b) verbunden sein muss mit einer Versicherung des Vorstands, dass die eingereichte Satzung der von der Gründungsversammlung beschlossenen Satzung entspricht, sowie der Erklärung von mindestens drei Personen in Textform, dass sie in der Gründungsversammlung Mitglied der Genossenschaft geworden sind;
 
 2. eine Abschrift der Urkunden über die Bestellung des Vorstands und des Aufsichtsrats;
 
@@ -202,6 +430,8 @@ Die Beitrittserklärung muss die ausdrückliche Verpflichtung des Mitglieds enth
 
 11. Einführung der Möglichkeit nach § 8 Abs. 2 Satz 1 und 2, investierende Mitglieder zuzulassen.
 
+Die Satzung kann eine größere Mehrheit und weitere Erfordernisse bestimmen.
+
 (3) Zu einer Änderung der Satzung, durch die eine Verpflichtung der Mitglieder zur Inanspruchnahme von Einrichtungen oder anderen Leistungen der Genossenschaft oder zur Leistung von Sachen oder Diensten eingeführt oder erweitert wird, bedarf es einer Mehrheit, die mindestens neun Zehntel der abgegebenen Stimmen umfasst. Zu einer Änderung der Satzung, durch die eine Verpflichtung der Mitglieder zur Zahlung laufender Beiträge für Leistungen, welche die Genossenschaft den Mitgliedern erbringt oder zur Verfügung stellt, eingeführt oder erweitert wird, bedarf es einer Mehrheit von mindestens drei Vierteln der abgegebenen Stimmen. Die Satzung kann eine größere Mehrheit und weitere Erfordernisse bestimmen.
 
 (4) Zu sonstigen Änderungen der Satzung bedarf es einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfasst, sofern nicht die Satzung andere Erfordernisse aufstellt.
@@ -210,8 +440,7 @@ Die Beitrittserklärung muss die ausdrückliche Verpflichtung des Mitglieds enth
 
 (6) Der Beschluss hat keine rechtliche Wirkung, bevor er in das Genossenschaftsregister des Sitzes der Genossenschaft eingetragen ist.
 
-## Abschnitt 2: Rechtsverhältnisse der
-Genossenschaft und ihrer Mitglieder
+## Abschnitt 2: Rechtsverhältnisse der Genossenschaft und ihrer Mitglieder
 
 ### § 17 — Juristische Person; Formkaufmann
 
@@ -255,7 +484,11 @@ Die Satzung kann bestimmen, dass der Gewinn nicht verteilt, sondern der gesetzli
 
 3. der Gesamtbetrag sämtlicher von Genossenschaftsmitgliedern zu dem in Nummer 1 genannten Zweck gewährten Darlehen 2,5 Millionen Euro nicht übersteigt und
 
-4. der vereinbarte jährliche Sollzinssatz den höheren der folgenden beiden Werte nicht übersteigt: a)1,5 Prozent,b)die marktübliche Emissionsrendite für Anlagen am Kapitalmarkt in Hypothekenpfandbriefen mit gleicher Laufzeit. 1,5 Prozent, die marktübliche Emissionsrendite für Anlagen am Kapitalmarkt in Hypothekenpfandbriefen mit gleicher Laufzeit.
+4. der vereinbarte jährliche Sollzinssatz den höheren der folgenden beiden Werte nicht übersteigt:
+
+a) 1,5 Prozent,
+
+b) die marktübliche Emissionsrendite für Anlagen am Kapitalmarkt in Hypothekenpfandbriefen mit gleicher Laufzeit.
 
 (2) Der Vorstand der Genossenschaft hat dafür zu sorgen, dass den Mitgliedern der Genossenschaft vor Vertragsschluss die wesentlichen Informationen über das Investitionsvorhaben sowie mögliche Risiken aus der Darlehensgewährung zur Verfügung gestellt werden.
 
@@ -362,6 +595,8 @@ Jede Änderung des Vorstands oder der Vertretungsbefugnis eines Vorstandsmitglie
 2. Zahl der von ihm übernommenen weiteren Geschäftsanteile,
 
 3. Ausscheiden aus der Genossenschaft.
+
+Die Satzung kann regeln, mit welchen weiteren erforderlichen Angaben jedes Mitglied eingetragen wird. Der Zeitpunkt, zu dem der Beitritt, eine Veränderung der Zahl weiterer Geschäftsanteile oder das Ausscheiden wirksam wird oder geworden ist, ist anzugeben.
 
 (3) Die Unterlagen, aufgrund deren die Eintragung des Beitritts, der Veränderung der Zahl weiterer Geschäftsanteile oder des Ausscheidens in die Mitgliederliste erfolgt, sind drei Jahre aufzubewahren. Die Frist beginnt mit dem Schluss des Kalenderjahres, in dem das Mitglied aus der Genossenschaft ausgeschieden ist. Im Übrigen gelten für die Aufbewahrung der Unterlagen die Regelungen für Handelsbriefe in § 257 des Handelsgesetzbuchs.
 
@@ -481,6 +716,8 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 
 3. Auf Genossenschaften, deren Mitglieder ausschließlich oder überwiegend eingetragene Genossenschaften sind, sind die Nummern 1 und 2 nicht anzuwenden. Die Satzung dieser Genossenschaften kann das Stimmrecht der Mitglieder nach der Höhe ihrer Geschäftsguthaben oder einem anderen Maßstab abstufen.
 
+Zur Aufhebung oder Änderung der Bestimmungen der Satzung über Mehrstimmrechte bedarf es nicht der Zustimmung der betroffenen Mitglieder.
+
 (4) Das Mitglied soll sein Stimmrecht persönlich ausüben. Das Stimmrecht geschäftsunfähiger oder in der Geschäftsfähigkeit beschränkter natürlicher Personen sowie das Stimmrecht von juristischen Personen wird durch ihre gesetzlichen Vertreter, das Stimmrecht von rechtsfähigen Personengesellschaften durch deren vertretungsbefugte Gesellschafter ausgeübt.
 
 (5) Das Mitglied oder sein gesetzlicher Vertreter können Stimmvollmacht erteilen. Für die Vollmacht ist die Textform erforderlich; die Satzung kann für die Vollmacht die Schriftform vorschreiben. Ein Bevollmächtigter kann nicht mehr als zwei Mitglieder vertreten. Die Satzung kann persönliche Voraussetzungen für Bevollmächtigte aufstellen, insbesondere die Bevollmächtigung von Personen ausschließen, die sich geschäftsmäßig zur Ausübung des Stimmrechts erbieten.
@@ -503,6 +740,8 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 
 2. die Amtszeit der Vertreter.
 
+Eine Zahl von 150 Mitgliedern ist in jedem Fall ausreichend, um einen Wahlvorschlag einreichen zu können. Nähere Bestimmungen über das Wahlverfahren einschließlich der Feststellung des Wahlergebnisses können in einer Wahlordnung getroffen werden, die vom Vorstand und Aufsichtsrat auf Grund übereinstimmender Beschlüsse erlassen wird. Sie bedarf der Zustimmung der Generalversammlung.
+
 (5) Fällt ein Vertreter vor Ablauf der Amtszeit weg, muss ein Ersatzvertreter an seine Stelle treten. Seine Amtszeit erlischt spätestens mit Ablauf der Amtszeit des weggefallenen Vertreters. Auf die Wahl des Ersatzvertreters sind die für den Vertreter geltenden Vorschriften anzuwenden.
 
 (6) Eine Liste mit den Namen sowie den Anschriften, Telefonnummern oder E-Mail-Adressen der gewählten Vertreter und Ersatzvertreter ist zur Einsichtnahme für die Mitglieder mindestens zwei Wochen lang in den Geschäftsräumen der Genossenschaft und ihren Niederlassungen auszulegen oder bis zum Ende der Amtszeit der Vertreter auf der Internetseite der Genossenschaft zugänglich zu machen. Die Auslegung oder die Zugänglichkeit im Internet ist in einem öffentlichen Blatt bekannt zu machen. Die Frist für die Auslegung oder Zugänglichmachung beginnt mit der Bekanntmachung. Jedes Mitglied kann jederzeit eine Abschrift der Liste der Vertreter und Ersatzvertreter verlangen; hierauf ist in der Bekanntmachung nach Satz 2 hinzuweisen.
@@ -519,7 +758,15 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 
 3. als hybride Versammlung, an der die Mitglieder wahlweise am Ort der Versammlung physisch anwesend oder ohne physische Anwesenheit an diesem Ort teilnehmen können,
 
-4. als Versammlung im gestreckten Verfahren, aufgespalten in a)eine Erörterungsphase, die abgehalten wird aa)als virtuelle Versammlung oderbb)als hybride Versammlung undb)eine zeitlich nachgelagerte Abstimmungsphase. eine Erörterungsphase, die abgehalten wird aa)als virtuelle Versammlung oderbb)als hybride Versammlung und als virtuelle Versammlung oder als hybride Versammlung und eine zeitlich nachgelagerte Abstimmungsphase.
+4. als Versammlung im gestreckten Verfahren, aufgespalten in
+
+a) eine Erörterungsphase, die abgehalten wird
+
+aa) als virtuelle Versammlung oder
+
+bb) als hybride Versammlung und
+
+b) eine zeitlich nachgelagerte Abstimmungsphase.
 
 (2) Bei einer Präsenzversammlung können Beschlüsse der Mitglieder auch schriftlich oder im Wege der elektronischen Kommunikation gefasst werden; Absatz 6 gilt entsprechend. Ferner kann die Satzung vorsehen, dass
 
@@ -533,6 +780,8 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 
 2. alle teilnehmenden Mitglieder ihre Rede-, Antrags-, Auskunfts- und Stimmrechte schriftlich oder im Wege der elektronischen Kommunikation ausüben können.
 
+Die Satzung kann die Einzelheiten dazu regeln, wie die Rede-, Antrags-, Auskunfts- und Stimmrechte schriftlich oder im Wege der elektronischen Kommunikation ausgeübt werden können.
+
 (4) Bei einer hybriden Versammlung muss sichergestellt sein, dass
 
 1. der gesamte Versammlungsverlauf allen teilnehmenden Mitgliedern im Wege der elektronischen Kommunikation mitgeteilt wird,
@@ -540,6 +789,8 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 2. die Mitglieder, die ohne physische Anwesenheit am Ort der Versammlung teilnehmen, ihre Rede-, Antrags-, Auskunfts- und Stimmrechte im Wege der elektronischen Kommunikation ausüben können und
 
 3. der Vorstand und der Aufsichtsrat durch physisch am Ort der Versammlung anwesende Mitglieder vertreten sind.
+
+Die Satzung kann die Einzelheiten dazu regeln, wie die Rede-, Antrags-, Auskunfts- und Stimmrechte im Wege der elektronischen Kommunikation ausgeübt werden können.
 
 (5) Bei einer Versammlung im gestreckten Verfahren muss sichergestellt sein, dass
 
@@ -549,11 +800,15 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 
 3. während der Abstimmungsphase alle Mitglieder ihre Stimmrechte schriftlich oder im Wege der elektronischen Kommunikation ausüben können.
 
+Die Satzung kann die Einzelheiten dazu regeln, wie die Stimmrechte nach Satz 1 Nummer 3 ausgeübt werden können.
+
 (6) Vorbehaltlich einer Satzungsbestimmung nach Satz 3 entscheiden Vorstand und Aufsichtsrat gemeinsam nach pflichtgemäßem Ermessen unter Berücksichtigung der Interessen der Mitglieder über die Form
 
 1. der Versammlung nach Absatz 1 und
 
 2. der Erörterungsphase nach Absatz 1 Nummer 4 Buchstabe a und b, falls eine Entscheidung für eine Versammlung im gestreckten Verfahren getroffen wurde.
+
+Hat die Genossenschaft keinen Aufsichtsrat, entscheidet der Vorstand gemeinsam mit einem von der Generalversammlung aus ihrer Mitte gewählten Bevollmächtigten. Können sich Vorstand und Aufsichtsrat oder Vorstand und der Bevollmächtigte nach Satz 2 nicht nach Satz 1 auf eine Form einigen oder kommt eine Entscheidung aus sonstigen Gründen nicht zustande, ist eine Präsenzversammlung abzuhalten. Die Satzung kann eine in Absatz 1 bestimmte Form der Versammlung festlegen oder das Auswahlermessen nach Satz 1 beschränken. Die Abhaltung einer Präsenzversammlung kann nach Satz 4 nicht ausgeschlossen werden.
 
 (7) Mitglieder, die an einer Versammlung nach Absatz 1 Nummer 2 bis 4 schriftlich oder im Wege der elektronischen Kommunikation teilgenommen haben, gelten als erschienen.
 
@@ -582,6 +837,8 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gil
 3. im Fall von § 43b Absatz 1 Nummer 4 zusätzlich die Form der Erörterungsphase und
 
 4. im Fall von § 43b Absatz 1 Nummer 2 bis 4 die erforderlichen Angaben zur Nutzung der schriftlichen oder elektronischen Kommunikation.
+
+Die Tagesordnung einer Vertreterversammlung ist allen Mitgliedern durch Veröffentlichung in den Genossenschaftsblättern oder im Internet unter der Adresse der Genossenschaft oder durch unmittelbare Benachrichtigung in Textform bekannt zu machen.
 
 (2) Über Gegenstände, deren Verhandlung nicht in der durch die Satzung oder nach § 45 Abs. 3 vorgesehenen Weise mindestens eine Woche vor der Generalversammlung angekündigt ist, können Beschlüsse nicht gefasst werden. Dies gilt nicht, wenn sämtliche Mitglieder erschienen sind oder es sich um Beschlüsse über die Leitung der Versammlung oder um Anträge auf Einberufung einer außerordentlichen Generalversammlung handelt.
 
@@ -665,6 +922,8 @@ Soweit die Satzung die Mitglieder zu Einzahlungen auf den Geschäftsanteil verpf
 
 6. sofern die Genossenschaft im Prüfungszeitraum ihren Mitgliedern Vermögensanlagen nach § 2 Absatz 1 Nummer 1a des Vermögensanlagengesetzes vom 6. Dezember 2011 (BGBl. I S. 2481), das zuletzt durch Artikel 4 Absatz 54 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung angeboten hat, eine Erklärung des Vorstands, dass und auf welche Weise den Mitgliedern die nach § 2 Absatz 2 Satz 2 des Vermögensanlagengesetzes erforderlichen Informationen zur Verfügung gestellt wurden.
 
+Die Unterlagen sind innerhalb von zwei Monaten nach Aufforderung durch den Prüfungsverband in Textform einzureichen. In der Aufforderung hat der Prüfungsverband den maßgeblichen Prüfungszeitraum zu bezeichnen.
+
 (3) Werden die erforderlichen Unterlagen nicht oder nicht vollständig eingereicht, hat der Prüfungsverband das Recht, eine vollständige Prüfung nach § 53 Absatz 1 Satz 1 vorzunehmen. Die Generalversammlung kann jederzeit eine solche vollständige Prüfung beschließen. Die erstmalige Pflichtprüfung einer Genossenschaft ist stets eine vollständige Prüfung.
 
 (4) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie, durch Rechtsverordnung mit Zustimmung des Bundesrates für die vereinfachte Prüfung zu bestimmen, dass abweichend von Absatz 2 dem Prüfungsverband von der Genossenschaft weitere Unterlagen einzureichen sind. Dabei kann nach der Branchenzugehörigkeit der Genossenschaft unterschieden werden.
@@ -689,7 +948,19 @@ Die Genossenschaft muss einem Verband angehören, dem das Prüfungsrecht verlieh
 
 2. Mitglied des Vorstands oder Aufsichtsrats oder Arbeitnehmer der zu prüfenden Genossenschaft ist;
 
-3. über die Prüfungstätigkeit hinaus bei der zu prüfenden Genossenschaft oder für diese in dem zu prüfenden Geschäftsjahr oder bis zur Erteilung des Bestätigungsvermerksa)bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses mitgewirkt hat,b)bei der Durchführung der internen Revision in verantwortlicher Position mitgewirkt hat,c)Unternehmensleitungs- oder Finanzdienstleistungen erbracht hat oderd)eigenständige versicherungsmathematische oder Bewertungsleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken, bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses mitgewirkt hat, bei der Durchführung der internen Revision in verantwortlicher Position mitgewirkt hat, Unternehmensleitungs- oder Finanzdienstleistungen erbracht hat oder eigenständige versicherungsmathematische oder Bewertungsleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken, sofern diese Tätigkeiten nicht von untergeordneter Bedeutung sind; dies gilt auch, wenn eine dieser Tätigkeiten von einem Unternehmen für die zu prüfende Genossenschaft ausgeübt wird, bei dem der gesetzliche Vertreter des Verbandes oder die vom Verband beschäftigte Person als gesetzlicher Vertreter, Arbeitnehmer, Mitglied des Aufsichtsrats oder Gesellschafter, der mehr als 20 Prozent der den Gesellschaftern zustehenden Stimmrechte besitzt, diese Tätigkeit ausübt oder deren Ergebnis beeinflussen kann.
+3. über die Prüfungstätigkeit hinaus bei der zu prüfenden Genossenschaft oder für diese in dem zu prüfenden Geschäftsjahr oder bis zur Erteilung des Bestätigungsvermerks
+
+a) bei der Führung der Bücher oder der Aufstellung des zu prüfenden Jahresabschlusses mitgewirkt hat,
+
+b) bei der Durchführung der internen Revision in verantwortlicher Position mitgewirkt hat,
+
+c) Unternehmensleitungs- oder Finanzdienstleistungen erbracht hat oder
+
+d) eigenständige versicherungsmathematische oder Bewertungsleistungen erbracht hat, die sich auf den zu prüfenden Jahresabschluss nicht nur unwesentlich auswirken,
+
+sofern diese Tätigkeiten nicht von untergeordneter Bedeutung sind; dies gilt auch, wenn eine dieser Tätigkeiten von einem Unternehmen für die zu prüfende Genossenschaft ausgeübt wird, bei dem der gesetzliche Vertreter des Verbandes oder die vom Verband beschäftigte Person als gesetzlicher Vertreter, Arbeitnehmer, Mitglied des Aufsichtsrats oder Gesellschafter, der mehr als 20 Prozent der den Gesellschaftern zustehenden Stimmrechte besitzt, diese Tätigkeit ausübt oder deren Ergebnis beeinflussen kann.
+
+Satz 2 Nr. 2 ist auf Mitglieder des Aufsichtsorgans des Verbandes nicht anzuwenden, sofern sichergestellt ist, dass der Prüfer die Prüfung unabhängig von den Weisungen durch das Aufsichtsorgan durchführen kann. Die Sätze 2 und 3 gelten auch, wenn der Ehegatte oder der Lebenspartner einen Ausschlussgrund erfüllt. Ist die zu prüfende Genossenschaft ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 1 oder 2 des Handelsgesetzbuchs, ist über die in den Sätzen 1 bis 4 genannten Gründe hinaus Artikel 5 Absatz 1, 4 Unterabsatz 1 und Absatz 5 der Verordnung (EU) Nr. 537/2014 auf die in Satz 1 genannten Vertreter und Personen des Verbandes entsprechend anzuwenden; auf den Verband findet Artikel 5 der Verordnung (EU) Nr. 537/2014 keine Anwendung.
 
 (2a) Artikel 4 Absatz 3 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 findet auf alle in Absatz 2 Satz 1 genannten Vertreter und Personen des Verbandes entsprechende Anwendung; auf den Verband findet Artikel 4 Absatz 2 und 3 Unterabsatz 1 der Verordnung (EU) Nr. 537/2014 keine Anwendung. Artikel 4 Absatz 3 Unterabsatz 2 der Verordnung (EU) Nr. 537/2014 findet keine Anwendung.
 
@@ -831,6 +1102,8 @@ Der Verband hat den Registergerichten, in deren Bezirk die ihm angehörenden Gen
 
 3. der Prüfungsverband nach § 40a Absatz 1 Satz 1 der Wirtschaftsprüferordnung eingetragen ist.
 
+Wird einem Prüfungsverband der Auftrag zur Durchführung einer Qualitätskontrolle erteilt, so muss der für die Qualitätskontrolle verantwortliche Wirtschaftsprüfer die Voraussetzungen des Satzes 1 Nr. 2 erfüllen.
+
 (3) § 57a Absatz 3a Satz 1 und Absatz 4 der Wirtschaftsprüferordnung ist entsprechend anzuwenden.
 
 ### § 63g — Durchführung der Qualitätskontrolle
@@ -858,6 +1131,8 @@ Führt ein Prüfungsverband die gesetzlich vorgeschriebene Abschlussprüfung bei
 3. an der Mitgliederversammlung des Verbandes durch einen Beauftragten teilzunehmen,
 
 4. bei Bedarf Untersuchungen bei dem Verband durchzuführen und hierzu Dritte heranzuziehen.
+
+Die mit der Durchführung von Aufsichtsmaßnahmen betrauten Personen und die mit Untersuchungen beauftragten Dritten sind berechtigt, die Geschäftsräume des Verbandes während der Geschäfts- und Arbeitszeiten zu betreten, um Untersuchungen vorzunehmen oder sonst Feststellungen zu treffen, die zur Ausübung der Aufsicht erforderlich sind. Bei einem Verband, der nur solche Genossenschaften prüft, die nicht unter § 53 Absatz 2 Satz 1 fallen, hat die Aufsichtsbehörde mindestens alle zehn Jahre eine Untersuchung nach Satz 2 Nummer 4 durchzuführen, es sei denn, der Verband weist die freiwillige Durchführung einer Qualitätskontrolle oder einer anderen geeigneten Organisationsuntersuchung nach.
 
 (3) Für Amtshandlungen nach dieser Vorschrift kann die zuständige Behörde zur Deckung des Verwaltungsaufwands Kosten (Gebühren und Auslagen) erheben. Die Landesregierungen werden ermächtigt, durch Verordnung die Gebührentatbestände sowie die Gebührenhöhe festzulegen. Sie können die Ermächtigung auf die zuständigen obersten Landesbehörden übertragen. Die Kosten, die der Aufsichtsbehörde durch eine nach Absatz 2 Satz 2 Nummer 4 vorgenommene Untersuchung entstehen, sind ihr von dem betroffenen Verband gesondert zu erstatten und auf Verlangen vorzuschießen.
 
@@ -908,6 +1183,8 @@ Ist nach der Satzung die Mitgliedschaft an den Wohnsitz innerhalb eines bestimmt
 1. jedes in der Generalversammlung erschienene Mitglied, wenn es gegen den Beschluss Widerspruch zur Niederschrift erklärt hat oder wenn die Aufnahme seines Widerspruchs in die Niederschrift verweigert worden ist;
 
 2. jedes in der Generalversammlung nicht erschienene Mitglied, wenn es zu der Generalversammlung zu Unrecht nicht zugelassen worden ist oder die Versammlung nicht ordnungsgemäß einberufen oder der Gegenstand der Beschlussfassung nicht ordnungsgemäß angekündigt worden ist.
+
+Hat eine Vertreterversammlung die Änderung der Satzung beschlossen, kann jedes Mitglied kündigen; für die Vertreter gilt Satz 1.
 
 (2) Die Kündigung bedarf der Textform; die Satzung kann für die Kündigung die Schriftform vorschreiben. Sie kann nur innerhalb eines Monats zum Schluss des Geschäftsjahres erklärt werden. Die Frist beginnt in den Fällen des Absatzes 1 Satz 1 Nr. 1 mit der Beschlussfassung, in den Fällen des Absatzes 1 Satz 1 Nr. 2 mit der Erlangung der Kenntnis von der Beschlussfassung. Ist der Zeitpunkt der Kenntniserlangung streitig, trägt die Genossenschaft die Beweislast. Im Falle der Kündigung wirkt die Änderung der Satzung weder für noch gegen das Mitglied.
 
@@ -979,13 +1256,11 @@ Wird die Genossenschaft binnen sechs Monaten nach Beendigung der Mitgliedschaft 
 
 (4) Bei Beendigung der Mitgliedschaft des Erben gelten die §§ 73 und 75, im Falle der Fortsetzung der Mitgliedschaft gilt § 76 Abs. 4 entsprechend.
 
-### § 77a — Auflösung oder Erlöschen einer juristischen Person
-oder Personengesellschaft
+### § 77a — Auflösung oder Erlöschen einer juristischen Person oder Personengesellschaft
 
 Wird eine juristische Person oder eine Personengesellschaft aufgelöst oder erlischt sie, so endet die Mitgliedschaft mit dem Abschluss des Geschäftsjahres, in dem die Auflösung oder das Erlöschen wirksam geworden ist. Im Falle der Gesamtrechtsnachfolge wird die Mitgliedschaft bis zum Schluss des Geschäftsjahres durch den Gesamtrechtsnachfolger fortgesetzt. Die Beendigung der Mitgliedschaft ist unverzüglich in die Mitgliederliste einzutragen; das Mitglied oder der Gesamtrechtsnachfolger ist hiervon unverzüglich zu benachrichtigen.
 
-## Abschnitt 6: Auflösung und Nichtigkeit
-der Genossenschaft
+## Abschnitt 6: Auflösung und Nichtigkeit der Genossenschaft
 
 ### § 78 — Auflösung durch Beschluss der Generalversammlung
 
@@ -1101,8 +1376,7 @@ Nach Auflösung der Genossenschaft können weder der Geschäftsanteil noch die H
 
 Die Liquidatoren haben die laufenden Geschäfte zu beendigen, die Verpflichtungen der aufgelösten Genossenschaft zu erfüllen, die Forderungen derselben einzuziehen und das Vermögen der Genossenschaft in Geld umzusetzen; sie haben die Genossenschaft gerichtlich und außergerichtlich zu vertreten. Zur Beendigung schwebender Geschäfte können die Liquidatoren auch neue Geschäfte eingehen.
 
-### § 88a — Abtretbarkeit der Ansprüche auf rückständige Einzahlungen
-und anteilige Fehlbeträge
+### § 88a — Abtretbarkeit der Ansprüche auf rückständige Einzahlungen und anteilige Fehlbeträge
 
 (1) Die Liquidatoren können den Anspruch der Genossenschaft auf rückständige Einzahlungen auf den Geschäftsanteil und den Anspruch auf anteilige Fehlbeträge nach § 73 Abs. 2 Satz 4 mit Zustimmung des Prüfungsverbandes abtreten.
 
@@ -1162,8 +1436,7 @@ Das Verfahren über die Klage auf Nichtigkeitserklärung und die Wirkungen des U
 
 (3) Soweit die Mitglieder eine Haftung für die Verbindlichkeiten der Genossenschaft übernommen haben, sind sie verpflichtet, die zur Befriedigung der Gläubiger erforderlichen Beträge nach Maßgabe der Vorschriften des Abschnitts 7 zu leisten.
 
-## Abschnitt 7: Insolvenzverfahren;
-Nachschusspflicht der Mitglieder
+## Abschnitt 7: Insolvenzverfahren; Nachschusspflicht der Mitglieder
 
 ### § 98 — Eröffnung des Insolvenzverfahrens
 
@@ -1383,6 +1656,8 @@ Die Vorschriften der Insolvenzordnung über den Insolvenzplan sind mit folgenden
 
 2. jedes in der Generalversammlung nicht erschienene Mitglied, wenn es zu der Generalversammlung zu Unrecht nicht zugelassen worden ist oder die Versammlung nicht ordnungsgemäß einberufen oder der Gegenstand der Beschlussfassung nicht ordnungsgemäß angekündigt worden ist.
 
+Hat eine Vertreterversammlung die Fortsetzung der Genossenschaft beschlossen, kann jedes Mitglied kündigen; für die Vertreter gilt Satz 1.
+
 (2) Die Kündigung bedarf der Textform; die Satzung kann für die Kündigung die Schriftform vorschreiben. Sie kann nur innerhalb eines Monats zum Schluss des Geschäftsjahres erklärt werden. Die Frist beginnt in den Fällen des Absatzes 1 Satz 1 Nr. 1 mit der Beschlussfassung, in den Fällen des Absatzes 1 Satz 1 Nr. 2 mit der Erlangung der Kenntnis von der Beschlussfassung. Ist der Zeitpunkt der Kenntniserlangung streitig, trägt die Genossenschaft die Beweislast. Im Fall der Kündigung wirkt der Beschluss über die Fortsetzung der Genossenschaft weder für noch gegen das Mitglied.
 
 (3) Der Zeitpunkt der Beendigung der Mitgliedschaft ist unverzüglich in die Mitgliederliste einzutragen; das Mitglied ist hiervon unverzüglich zu benachrichtigen.
@@ -1448,6 +1723,8 @@ Ist ein Mitglied mit mehr als einem Geschäftsanteil beteiligt, so erhöht sich 
 1. Mitglied des Vorstands oder des Aufsichtsrats oder Liquidator oder
 
 2. Prüfer oder Gehilfe eines Prüfers
+
+bekannt geworden ist, unbefugt offenbart, im Falle der Nummer 2 jedoch nur, wenn die Tat nicht in § 340m in Verbindung mit § 333 des Handelsgesetzbuchs mit Strafe bedroht ist.
 
 (2) Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe. Ebenso wird bestraft, wer ein Geheimnis der in Absatz 1 bezeichneten Art, namentlich ein Betriebs- oder Geschäftsgeheimnis, das ihm unter den Voraussetzungen des Absatzes 1 bekannt geworden ist, unbefugt verwertet.
 
@@ -1586,5 +1863,7 @@ Die Größenmerkmale des § 267a Absatz 1 Satz 1 des Handelsgesetzbuchs in der a
 2. eine Vollmachtserteilung nach § 15 Absatz 1 Satz 3 oder § 43 Absatz 5,
 
 3. eine Kündigungserklärung nach § 65 Absatz 1, den §§ 67, 67a Absatz 2, nach § 67b oder § 118 Absatz 2 Satz 1
+
+auch in Textform zulässig sind, auch wenn die Satzung die Schriftform vorsieht. Dies gilt nicht, wenn die Satzung die Wirksamkeit der Textform ausdrücklich ausschließt.
 
 (2) Der Vorstand kann mit Zustimmung des Aufsichtsrats oder, wenn die Genossenschaft keinen Aufsichtsrat hat, mit Zustimmung eines von der Generalversammlung aus ihrer Mitte gewählten Bevollmächtigten beschließen, dass bis zum 31. Dezember 2029 für die Übertragung des Geschäftsguthabens nach § 76 Absatz 1 Satz 1 eine schriftliche Vereinbarung erforderlich ist, soweit nicht die Satzung die Textform vorsieht. Weitere Voraussetzungen gemäß § 76 Absatz 2 bleiben unberührt.

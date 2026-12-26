@@ -19,7 +19,7 @@ Das Bundesministerium für Jugend, Familie, Frauen und Gesundheit führt künfti
 
 ### IV.
 
-Das Bundesministerium für innerdeutsche Beziehungen wird aufgelöst.
+Das Bundesministerium für innerdeutsche Beziehungen wird aufgelöst. Die personellen und sachlichen Mittel des Ministeriums werden wie folgt übertragen:
 
 - auf das Bundesministerium für Familie und Senioren die Unterabteilung Z A;
 

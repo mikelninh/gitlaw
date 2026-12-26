@@ -1,5 +1,4 @@
-# Gesetz zur Aufhebung des Heimkehrergesetzes und zur Änderung anderer
-Vorschriften
+# Gesetz zur Aufhebung des Heimkehrergesetzes und zur Änderung anderer Vorschriften
 
 **Abkürzung:** HkGAufhuaÄndG
 **Ausfertigungsdatum:** 1991-12-20

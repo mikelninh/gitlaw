@@ -27,13 +27,23 @@
 
 3. „Streitigkeiten“: rechtliche Meinungsunterschiede, die durch die Auslegung und Anwendung von Abkommen und Übereinkommen entstehen; ein Gegenstand dieser Streitigkeiten ist eine Streitfrage;
 
-4. „Doppelbesteuerung“: die Erhebung von Steuern, die unter ein Abkommen oder Übereinkommen fallen, durch die Bundesrepublik Deutschland und einen oder mehrere andere Mitgliedstaaten in Bezug auf dasselbe steuerpflichtige Einkommen oder Vermögen, wenn die Erhebung a)zu einer zusätzlichen Steuerbelastung führt,b)zu einer Erhöhung der Steuerverbindlichkeiten führt oderc)zu der Streichung oder Verringerung von Verlusten führt, die zur Verrechnung mit steuerpflichtigen Gewinnen hätten genutzt werden können; zu einer zusätzlichen Steuerbelastung führt, zu einer Erhöhung der Steuerverbindlichkeiten führt oder zu der Streichung oder Verringerung von Verlusten führt, die zur Verrechnung mit steuerpflichtigen Gewinnen hätten genutzt werden können;
+4. „Doppelbesteuerung“: die Erhebung von Steuern, die unter ein Abkommen oder Übereinkommen fallen, durch die Bundesrepublik Deutschland und einen oder mehrere andere Mitgliedstaaten in Bezug auf dasselbe steuerpflichtige Einkommen oder Vermögen, wenn die Erhebung
+
+a) zu einer zusätzlichen Steuerbelastung führt,
+
+b) zu einer Erhöhung der Steuerverbindlichkeiten führt oder
+
+c) zu der Streichung oder Verringerung von Verlusten führt, die zur Verrechnung mit steuerpflichtigen Gewinnen hätten genutzt werden können;
 
 5. „zuständige Behörde der Bundesrepublik Deutschland“: das Bundesministerium der Finanzen oder die Behörde, an die das Bundesministerium der Finanzen seine Befugnisse delegiert hat; für die Zwecke dieses Gesetzes wird das Bundeszentralamt für Steuern mit der Wahrnehmung der Aufgaben des Bundesministeriums der Finanzen beauftragt; „zuständige Behörde eines anderen Mitgliedstaats“ ist die Behörde, die als solche von dem betreffenden Mitgliedstaat benannt worden ist;
 
 6. „zuständiges Gericht der Bundesrepublik Deutschland“: das Finanzgericht, das nach der Finanzgerichtsordnung für Klagen gegen das Bundeszentralamt für Steuern örtlich oder aufgrund einer Bestimmung des Bundesfinanzhofs zuständig ist; „zuständiges Gericht eines anderen Mitgliedstaats“ ist das Gericht oder eine andere Stelle, die als solche von dem betreffenden Mitgliedstaat benannt wurde;
 
-7. „betroffene Person“: eine Person, die a)nach einem Abkommen zwischen der Bundesrepublik Deutschland mit einem anderen betroffenen Mitgliedstaat ansässig ist oder für Zwecke eines Übereinkommens ein Unternehmen eines Vertragsstaats ist undb)deren Besteuerung von der Streitfrage nach demselben Abkommen oder Übereinkommen unmittelbar betroffen ist. nach einem Abkommen zwischen der Bundesrepublik Deutschland mit einem anderen betroffenen Mitgliedstaat ansässig ist oder für Zwecke eines Übereinkommens ein Unternehmen eines Vertragsstaats ist und deren Besteuerung von der Streitfrage nach demselben Abkommen oder Übereinkommen unmittelbar betroffen ist.
+7. „betroffene Person“: eine Person, die
+
+a) nach einem Abkommen zwischen der Bundesrepublik Deutschland mit einem anderen betroffenen Mitgliedstaat ansässig ist oder für Zwecke eines Übereinkommens ein Unternehmen eines Vertragsstaats ist und
+
+b) deren Besteuerung von der Streitfrage nach demselben Abkommen oder Übereinkommen unmittelbar betroffen ist.
 
 (2) Jeder für die Zwecke dieses Gesetzes nicht definierte Begriff hat, wenn der Zusammenhang nichts anderes erfordert, die Bedeutung, die ihm nach dem jeweiligen Abkommen oder Übereinkommen zwischen der Bundesrepublik Deutschland und dem oder den betroffenen Mitgliedstaaten im Zeitpunkt des Eingangs der ersten Mitteilung der Maßnahme an die betroffene Person zukommt, die im Ergebnis zu einer Streitfrage geführt hat oder führen wird. In Ermangelung einer Begriffsbestimmung in einem solchen Abkommen oder Übereinkommen haben nicht definierte Begriffe die Bedeutung, die ihnen zum jeweiligen Zeitpunkt nach dem Recht des betroffenen Mitgliedstaats für die Zwecke der Steuern zukam, für die das genannte Abkommen oder Übereinkommen gilt, wobei jede Bedeutung nach dem geltenden Steuerrecht des genannten Mitgliedstaats Vorrang vor einer Bedeutung hat, die der Begriff nach anderen Gesetzen des genannten Mitgliedstaats hat.
 
@@ -63,7 +73,13 @@ Die Streitbeilegungsbeschwerde hat zu enthalten:
 
 3. die von der Streitfrage berührten Besteuerungszeiträume;
 
-4. genaue Angaben zu den maßgeblichen Tatsachen und Umständen des Falls mit Kopien aller Belege und Nachweisen a)einschließlich genauer Angaben zur Struktur der maßgeblichen Transaktionen und zu den Beziehungen zwischen der betroffenen Person und den anderen an den maßgeblichen Transaktionen beteiligten Parteien einschließlich aller Fakten, die in gutem Glauben in einer für beide Seiten verbindlichen Vereinbarung zwischen der betroffenen Person und der Finanzverwaltung festgelegt wurden, soweit vorhanden,b)im Einzelnen zur Art und zum Zeitpunkt der Maßnahmen, die im Ergebnis zu einer Streitfrage geführt haben oder führen werden, einschließlich genauer Angaben zu demselben im anderen Mitgliedstaat erzielten Einkommen und zur Einbeziehung dieses Einkommens in das steuerpflichtige Einkommen im anderen Mitgliedstaat sowie genauer Angaben zu Steuern, die auf das Einkommen im anderen Mitgliedstaat erhoben wurden oder noch erhoben werden, undc)zu den entsprechenden Beträgen in den Währungen der betroffenen Mitgliedstaaten; einschließlich genauer Angaben zur Struktur der maßgeblichen Transaktionen und zu den Beziehungen zwischen der betroffenen Person und den anderen an den maßgeblichen Transaktionen beteiligten Parteien einschließlich aller Fakten, die in gutem Glauben in einer für beide Seiten verbindlichen Vereinbarung zwischen der betroffenen Person und der Finanzverwaltung festgelegt wurden, soweit vorhanden, im Einzelnen zur Art und zum Zeitpunkt der Maßnahmen, die im Ergebnis zu einer Streitfrage geführt haben oder führen werden, einschließlich genauer Angaben zu demselben im anderen Mitgliedstaat erzielten Einkommen und zur Einbeziehung dieses Einkommens in das steuerpflichtige Einkommen im anderen Mitgliedstaat sowie genauer Angaben zu Steuern, die auf das Einkommen im anderen Mitgliedstaat erhoben wurden oder noch erhoben werden, und zu den entsprechenden Beträgen in den Währungen der betroffenen Mitgliedstaaten;
+4. genaue Angaben zu den maßgeblichen Tatsachen und Umständen des Falls mit Kopien aller Belege und Nachweisen
+
+a) einschließlich genauer Angaben zur Struktur der maßgeblichen Transaktionen und zu den Beziehungen zwischen der betroffenen Person und den anderen an den maßgeblichen Transaktionen beteiligten Parteien einschließlich aller Fakten, die in gutem Glauben in einer für beide Seiten verbindlichen Vereinbarung zwischen der betroffenen Person und der Finanzverwaltung festgelegt wurden, soweit vorhanden,
+
+b) im Einzelnen zur Art und zum Zeitpunkt der Maßnahmen, die im Ergebnis zu einer Streitfrage geführt haben oder führen werden, einschließlich genauer Angaben zu demselben im anderen Mitgliedstaat erzielten Einkommen und zur Einbeziehung dieses Einkommens in das steuerpflichtige Einkommen im anderen Mitgliedstaat sowie genauer Angaben zu Steuern, die auf das Einkommen im anderen Mitgliedstaat erhoben wurden oder noch erhoben werden, und
+
+c) zu den entsprechenden Beträgen in den Währungen der betroffenen Mitgliedstaaten;
 
 5. Verweis auf die anzuwendenden nationalen Vorschriften und Abkommen oder Übereinkommen; ist mehr als ein Abkommen oder Übereinkommen anwendbar, ist anzugeben, welches Abkommen oder Übereinkommen in Bezug auf die maßgebliche Streitfrage ausgelegt wird;
 
@@ -73,7 +89,13 @@ Die Streitbeilegungsbeschwerde hat zu enthalten:
 
 8. eine Erklärung der betroffenen Person, in der diese sich verpflichtet, alle angemessenen Anfragen einer zuständigen Behörde der betroffenen Mitgliedstaaten vollständig und umgehend zu beantworten und auf Anfrage den zuständigen Behörden alle angeforderten Unterlagen und Nachweise zu übermitteln;
 
-9. Kopien der folgenden Unterlagen, soweit vorhanden: a)der Entscheidung über die Steuerveranlagung in Form eines Steuerbescheids,b)der Steuerprüfungsberichte oder anderer vergleichbarer Unterlagen, die im Ergebnis zu der Streitfrage geführt haben oder führen werden, sowiec)Kopien aller sonstigen von den Finanzbehörden erstellten Unterlagen im Zusammenhang mit der Streitfrage; der Entscheidung über die Steuerveranlagung in Form eines Steuerbescheids, der Steuerprüfungsberichte oder anderer vergleichbarer Unterlagen, die im Ergebnis zu der Streitfrage geführt haben oder führen werden, sowie Kopien aller sonstigen von den Finanzbehörden erstellten Unterlagen im Zusammenhang mit der Streitfrage;
+9. Kopien der folgenden Unterlagen, soweit vorhanden:
+
+a) der Entscheidung über die Steuerveranlagung in Form eines Steuerbescheids,
+
+b) der Steuerprüfungsberichte oder anderer vergleichbarer Unterlagen, die im Ergebnis zu der Streitfrage geführt haben oder führen werden, sowie
+
+c) Kopien aller sonstigen von den Finanzbehörden erstellten Unterlagen im Zusammenhang mit der Streitfrage;
 
 10. soweit vorhanden, Angaben zu von der betroffenen Person beantragten Verständigungsverfahren oder Schiedsverfahren über dieselbe Streitfrage und denselben Besteuerungszeitraum mit Kopien aller Belege;
 
@@ -116,6 +138,8 @@ Die Streitbeilegungsbeschwerde hat zu enthalten:
 3. keine Streitfrage der betroffenen Person, welche die Streitbeilegungsbeschwerde eingereicht hat, vorliegt oder
 
 4. die Streitbeilegungsbeschwerde nicht innerhalb der Frist nach § 4 Absatz 3 eingereicht wurde.
+
+Weist die zuständige Behörde der Bundesrepublik Deutschland die Streitbeilegungsbeschwerde zurück, so hat sie bei der Mitteilung an die betroffene Person nach Absatz 2 auch die Gründe für die Zurückweisung anzugeben.
 
 (4) Hat die zuständige Behörde der Bundesrepublik Deutschland mit Ablauf der in Absatz 1 genannten Frist keine Entscheidung über die Zulassung oder Zurückweisung der Streitbeilegungsbeschwerde getroffen, so gilt die Streitbeilegungsbeschwerde als zugelassen.
 
@@ -251,6 +275,8 @@ Sofern die zuständige Behörde der Bundesrepublik Deutschland es für erforderl
 
 7. die Art des Schiedsverfahrens.
 
+Die zuständige Behörde der Bundesrepublik Deutschland soll dabei die von der Kommission erstellten Musterformulare verwenden.
+
 (3) Die zuständige Behörde der Bundesrepublik Deutschland übermittelt der betroffenen Person die Informationen, die nach Absatz 2 veröffentlicht werden sollen. Spätestens 60 Tage, gerechnet ab dem Tag, der auf den Tag folgt, an dem die Informationen nach Satz 1 der betroffenen Person bekannt gegeben wurden, kann die betroffene Person bei der zuständigen Behörde der Bundesrepublik Deutschland und den zuständigen Behörden der anderen betroffenen Mitgliedstaaten beantragen, keine Informationen hinsichtlich Handels-, Geschäfts-, Gewerbe- oder Berufsgeheimnissen oder Geschäftsverfahren oder Informationen, die der öffentlichen Ordnung zuwiderlaufen, zu veröffentlichen.
 
 (4) Die zuständige Behörde der Bundesrepublik Deutschland übermittelt der Europäischen Kommission unverzüglich nachdem der Umfang der Veröffentlichung nach den vorstehenden Absätzen abgestimmt wurde, die zu veröffentlichenden Informationen.
@@ -264,6 +290,8 @@ Sofern die zuständige Behörde der Bundesrepublik Deutschland es für erforderl
 2. dieser Verstoß mit Freiheitsstrafe, Geldstrafe oder Geldbuße geahndet worden ist und
 
 3. dieser Verstoß im Zusammenhang mit der Streitfrage steht.
+
+Ist ein Straf- oder Bußgeldverfahren anhängig, kann die zuständige Behörde der Bundesrepublik Deutschland ein Streitbeilegungsverfahren nach diesem Gesetz ab dem Zeitpunkt der Zulassung der Streitbeilegungsbeschwerde bis zur rechtskräftigen Beendigung des Straf- oder Bußgeldverfahrens aussetzen.
 
 (2) Abweichend von § 17 Absatz 1 Satz 1 kann die zuständige Behörde der Bundesrepublik Deutschland den Antrag auf Einsetzung eines Beratenden Ausschusses im Einzelfall ablehnen, wenn es bei einer Streitfrage nicht um eine Frage der Doppelbesteuerung geht. In diesem Fall informiert die zuständige Behörde der Bundesrepublik Deutschland unverzüglich die betroffene Person und die zuständigen Behörden der anderen betroffenen Mitgliedstaaten.
 
@@ -282,6 +310,8 @@ Der Beratende Ausschuss setzt sich zusammen aus
 2. jeweils einem Vertreter der zuständigen Behörde jedes betroffenen Mitgliedstaats und
 
 3. jeweils einer unabhängigen Person, die von der zuständigen Behörde eines jeden betroffenen Mitgliedstaats aus der in § 26 genannten Liste ausgewählt wird.
+
+Kommen die zuständigen Behörden überein, so kann die Zahl der Personen nach den Nummern 2 und 3 auf zwei Vertreter oder unabhängige Personen für jede zuständige Behörde der betroffenen Mitgliedstaaten erhöht werden.
 
 ### § 22 — Einsetzungsfrist
 
@@ -332,6 +362,8 @@ Geht bei der zuständigen Behörde der Bundesrepublik Deutschland ein Antrag nac
 3. die betreffende Person bietet keine hinreichende Gewähr für Unbefangenheit in dem zu schlichtenden Streitfall oder den zu schlichtenden Streitfällen;
 
 4. die betreffende Person ist Angestellte eines Unternehmens der Steuerberatung oder erteilt auf andere Weise berufsmäßig Steuerberatung oder befand sich zu irgendeinem Zeitpunkt während der letzten drei Jahre vor der Benennung in einer solchen Situation.
+
+Die zuständige Behörde der Bundesrepublik Deutschland kann mit den zuständigen Behörden der anderen betroffenen Mitgliedstaaten bis zur Einsetzung des Beratenden Ausschusses weitere Gründe für die Ablehnung der Benennung von unabhängigen Personen für den Beratenden Ausschuss vereinbaren.
 
 (2) Die zuständige Behörde der Bundesrepublik Deutschland kann verlangen, dass eine unabhängige Person, die nicht nach § 24 Absatz 2 und 3 gerichtlich benannt worden ist, oder ihre Stellvertreter etwaige Interessen, Beziehungen oder alle sonstigen Angelegenheiten offenlegt, welche die Unabhängigkeit oder Unparteilichkeit dieser Person im Verfahren beeinträchtigen oder den begründeten Anschein von Befangenheit erwecken könnten.
 
@@ -389,6 +421,8 @@ Geht bei der zuständigen Behörde der Bundesrepublik Deutschland ein Antrag nac
 
 2. ein Unternehmen ist, das nicht ein großes Unternehmen im Sinne des Artikels 3 Absatz 4 der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19) und nicht Teil einer großen Gruppe im Sinne des Artikels 3 Absatz 7 der genannten Richtlinie 2013/34/EU ist,
 
+kann die Streitbeilegungsbeschwerde, die Antwort auf ein Ersuchen um zusätzliche Informationen, die Rücknahme oder den Antrag nach den §§ 4, 7 oder 11 (Benachrichtigungen) abweichend von diesen Bestimmungen nur bei der zuständigen Behörde des Mitgliedstaats einreichen, in dem die betroffene Person ansässig ist.
+
 (2) Die zuständige Behörde der Bundesrepublik Deutschland teilt den zuständigen Behörden der anderen betroffenen Mitgliedstaaten gleichzeitig und innerhalb von zwei Monaten nach Eingang von Benachrichtigungen deren Inhalt mit.
 
 (3) Sobald eine solche Mitteilung erfolgt ist, gilt eine Benachrichtigung nach Absatz 1 mit dem Ablauf des Tages, an dem die Mitteilung abgesendet wurde, als an alle betroffenen Mitgliedstaaten übermittelt.
@@ -434,6 +468,8 @@ Geht bei der zuständigen Behörde der Bundesrepublik Deutschland ein Antrag nac
 1. wenn sie eine Streitbeilegungsbeschwerde nach § 11 zurückgenommen hat oder
 
 2. wenn der Beratende Ausschuss die Zurückweisung der Streitbeilegungsbeschwerde nach § 10 bestätigt hat,
+
+soweit die zuständige Behörde der Bundesrepublik Deutschland und die zuständigen Behörden der anderen betroffenen Mitgliedstaaten der Kostentragung durch die betroffene Person nach den Nummern 1 und 2 zustimmen.
 
 ### § 32 — Schutz von Informationen und Geheimnissen
 

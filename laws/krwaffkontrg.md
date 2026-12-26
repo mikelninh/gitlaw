@@ -2,11 +2,66 @@
 
 **Abkürzung:** KrWaffKontrG
 **Ausfertigungsdatum:** 1961-04-20
-**Stand:** Neugefasst durch Bek. v. 22.11.1990 I 2506;
+**Stand:** zuletzt geändert durch Art. 1 V v. 19.2.2025 I Nr. 47
+**Hinweis:** Neugefasst durch Bek. v. 22.11.1990 I 2506;
 
 ---
 
 ### Inhaltsübersicht
+
+|  | Erster Abschnitt |  |  |
+| --- | --- | --- | --- |
+| EUR Genehmigungsvorschriften |  |  |  |
+|  |  | Begriffsbestimmung | § 1 |
+|  |  | Herstellung und Inverkehrbringen | § 2 |
+|  |  | Beförderung innerhalb des Bundesgebietes | § 3 |
+|  |  | Beförderung außerhalb des Bundesgebietes | § 4 |
+|  |  | Auslandsgeschäfte | § 4a |
+|  |  | Befreiungen | § 5 |
+|  |  | Versagung der Genehmigung | § 6 |
+|  |  | Widerruf der Genehmigung | § 7 |
+|  |  | Erteilung und Widerruf der Allgemeinen Genehmigung | § 8 |
+|  |  | Entschädigung im Falle des Widerrufs | § 9 |
+|  |  | Inhalt und Form der Genehmigung | § 10 |
+|  |  | Genehmigungsbehörden | § 11 |
+|  |  | Übermittlung von Informationen | § 11a |
+|  | Zweiter Abschnitt |  |  |
+| Überwachungs- und Ausnahmevorschriften |  |  |  |
+|  |  | Pflichten im Verkehr mit Kriegswaffen | § 12 |
+|  |  | Sicherstellung und Einziehung | § 13 |
+|  |  | Umgang mit unbrauchbar gemachten Kriegswaffen | § 13a |
+|  |  | Überwachungsbehörden | § 14 |
+|  |  | Bundeswehr und andere Organe | § 15 |
+|  | Dritter Abschnitt |  |  |
+| Besondere Vorschriften für Atomwaffen |  |  |  |
+|  |  | Nukleare Aufgaben im Nordatlantischen Bündnis | § 16 |
+|  |  | Verbot von Atomwaffen | § 17 |
+|  | Vierter Abschnitt |  |  |
+| Besondere Vorschriften für biologische und chemische Waffen sowie für Antipersonenminen und Streumunition |  |  |  |
+|  |  | Verbot von biologischen und chemischen Waffen | § 18 |
+|  |  | Verbot von Antipersonenminen und Streumunition | § 18a |
+|  | Fünfter Abschnitt |  |  |
+| Straf- und Bußgeldvorschriften |  |  |  |
+|  |  | Strafvorschriften gegen Atomwaffen | § 19 |
+|  |  | Strafvorschriften gegen biologische und chemische Waffen | § 20 |
+|  |  | Strafvorschriften gegen Antipersonenminen und Streumunition | § 20a |
+|  |  | Taten außerhalb des Geltungsbereichs dieses Gesetzes | § 21 |
+|  |  | Ausnahmen | § 22 |
+|  |  | Sonstige Strafvorschriften | § 22a |
+|  |  | Verletzungen von Ordnungsvorschriften | § 22b |
+|  |  | Verwaltungsbehörden | § 23 |
+|  |  | Einziehung | § 24 |
+|  |  | (weggefallen) | § 25 |
+|  | Sechster Abschnitt |  |  |
+| Übergangs- und Schlußvorschriften |  |  |  |
+|  |  | Vor Inkrafttreten des Gesetzes erteilte Genehmigungen | § 26 |
+|  |  | Anzeige der Ausübung der tatsächlichen Gewalt | § 26a |
+|  |  | Übergangsregelungen für das in Artikel 3 des Einigungsvertrages genannte Gebiet | § 26b |
+|  |  | Zwischenstaatliche Verträge | § 27 |
+|  |  | (Berlin-Klausel) | § 28 |
+|  |  | (Inkrafttreten) | § 29 |
+|  | Anlage |  |  |
+| Kriegswaffenliste |  |  |  |
 
 ## Erster Abschnitt: Genehmigungsvorschriften
 
@@ -84,7 +139,13 @@
 
 1. Grund zu der Annahme besteht, daß ihre Erteilung dem Interesse der Bundesrepublik an der Aufrechterhaltung guter Beziehungen zu anderen Ländern zuwiderlaufen würde,
 
-2. a)der Antragsteller, sein gesetzlicher Vertreter, bei juristischen Personen das vertretungsberechtigte Organ oder ein Mitglied eines solchen Organs, bei Personenhandelsgesellschaften ein vertretungsberechtigter Gesellschafter, sowie der Leiter eines Betriebes oder eines Betriebsteiles des Antragstellers, b)derjenige, der Kriegswaffen befördert, c)derjenige, der die tatsächliche Gewalt über Kriegswaffen dem Beförderer überläßt oder von ihm erwirbt, der Antragsteller, sein gesetzlicher Vertreter, bei juristischen Personen das vertretungsberechtigte Organ oder ein Mitglied eines solchen Organs, bei Personenhandelsgesellschaften ein vertretungsberechtigter Gesellschafter, sowie der Leiter eines Betriebes oder eines Betriebsteiles des Antragstellers, derjenige, der Kriegswaffen befördert, derjenige, der die tatsächliche Gewalt über Kriegswaffen dem Beförderer überläßt oder von ihm erwirbt, nicht Deutscher im Sinne des Artikels 116 des Grundgesetzes ist oder den Wohnsitz oder gewöhnlichen Aufenthalt außerhalb des Bundesgebietes hat,
+2. a) der Antragsteller, sein gesetzlicher Vertreter, bei juristischen Personen das vertretungsberechtigte Organ oder ein Mitglied eines solchen Organs, bei Personenhandelsgesellschaften ein vertretungsberechtigter Gesellschafter, sowie der Leiter eines Betriebes oder eines Betriebsteiles des Antragstellers,
+
+b) derjenige, der Kriegswaffen befördert,
+
+c) derjenige, der die tatsächliche Gewalt über Kriegswaffen dem Beförderer überläßt oder von ihm erwirbt,
+
+nicht Deutscher im Sinne des Artikels 116 des Grundgesetzes ist oder den Wohnsitz oder gewöhnlichen Aufenthalt außerhalb des Bundesgebietes hat,
 
 3. eine im Zusammenhang mit der genehmigungsbedürftigen Handlung nach anderen Vorschriften erforderliche Genehmigung nicht nachgewiesen wird.
 
@@ -152,6 +213,8 @@
 
 4. für alle übrigen Bereiche auf das Bundesministerium für Wirtschaft und Energie
 
+zu übertragen.
+
 (3) Die Befugnis zur Erteilung und zum Widerruf der Genehmigung in den Fällen des § 4 Abs. 1 kann durch Rechtsverordnung, die der Zustimmung des Bundesrates nicht bedarf, auf das Bundesministerium für Verkehr und digitale Infrastruktur übertragen werden, der diese Befugnis im Einvernehmen mit dem Auswärtigen Amt ausübt.
 
 (4) Die Bundesregierung wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die erforderlichen Vorschriften zur näheren Regelung des Genehmigungsverfahrens zu erlassen.
@@ -166,8 +229,7 @@
 
 (3) Die Empfänger dürfen die nach den Absätzen 1 und 2 übermittelten Informationen, einschließlich personenbezogener Daten, nur für die Zwecke verwenden, für die sie übermittelt wurden oder soweit es zur Verfolgung von Straftaten oder Ordnungswidrigkeiten nach diesem Gesetz, einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung, nach dem Außenwirtschaftsgesetz oder einer auf Grund des Außenwirtschaftsgesetzes erlassenen Rechtsverordnung erforderlich ist.
 
-## Zweiter Abschnitt: Überwachungs- und
-Ausnahmevorschriften
+## Zweiter Abschnitt: Überwachungs- und Ausnahmevorschriften
 
 ### § 12 — Pflichten im Verkehr mit Kriegswaffen
 
@@ -194,6 +256,8 @@ Ausnahmevorschriften
 3. die tatsächliche Gewalt über Kriegswaffen verliert,
 
 4. Kenntnis vom Verbleib einer Kriegswaffe erlangt, über die niemand die tatsächliche Gewalt ausübt,
+
+hat dies der zuständigen Überwachungsbehörde oder einer für die Aufrechterhaltung der öffentlichen Sicherheit zuständigen Behörde oder Dienststelle unverzüglich anzuzeigen. Im Falle der Nummer 1 hat der Erwerber der tatsächlichen Gewalt über die Kriegswaffen innerhalb einer von der Überwachungsbehörde zu bestimmenden Frist die Kriegswaffen unbrauchbar zu machen oder einem zu ihrem Erwerb Berechtigten zu überlassen und dies der Überwachungsbehörde nachzuweisen. Die Überwachungsbehörde kann auf Antrag Ausnahmen von Satz 2 zulassen, wenn ein öffentliches Interesse besteht. Die Ausnahmen können befristet und mit Bedingungen und Auflagen verbunden werden. Nachträgliche Befristungen und Auflagen sind jederzeit zulässig.
 
 (7) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
@@ -237,6 +301,8 @@ Der Umgang mit unbrauchbar gemachten Kriegswaffen kann durch Rechtsverordnung de
 
 2. in den Fällen des § 4 das Bundesministerium für Verkehr und digitale Infrastruktur
 
+zuständig.
+
 (2) Für die Überwachung der Einfuhr, Ausfuhr und Durchfuhr sowie des sonstigen Verbringens von Kriegswaffen in das Bundesgebiet oder aus dem Bundesgebiet (§ 3 Abs. 3 und 4) sind das Bundesministerium der Finanzen und die von ihm bestimmten Zolldienststellen zuständig.
 
 (3) Die Überwachungsbehörden (Absatz 1 und 2) können zur Erfüllung ihrer Aufgaben, insbesondere zur Überwachung der Bestände an Kriegswaffen und deren Veränderungen,
@@ -271,6 +337,8 @@ Der Umgang mit unbrauchbar gemachten Kriegswaffen kann durch Rechtsverordnung de
 
 3. für die Beförderung von Kriegswaffen in den Fällen des § 3 Abs. 2.
 
+§ 12 findet insoweit keine Anwendung.
+
 (3) § 4a gilt nicht für Behörden oder Dienststellen im Rahmen ihrer amtlichen Tätigkeit.
 
 ## Dritter Abschnitt: Besondere Vorschriften für Atomwaffen
@@ -294,6 +362,8 @@ Die Vorschriften dieses Abschnitts und die Strafvorschriften der §§ 19 bis 21 
 1. Waffen aller Art, die Kernbrennstoffe oder radioaktive Isotope enthalten oder eigens dazu bestimmt sind, solche aufzunehmen oder zu verwenden, und Massenzerstörungen, Massenschäden oder Massenvergiftungen hervorrufen können
 
 2. Teile, Vorrichtungen, Baugruppen oder Substanzen, die eigens für eine in Nummer 1 genannte Waffe bestimmt sind.
+
+Für die Begriffsbestimmung der Atomwaffen gelten außerdem Satz 2 der Einleitung und Abschnitt I Buchstabe c der Anlage II zum Protokoll Nr. III des revidierten Brüsseler Vertrages vom 23. Oktober 1954.
 
 ## Vierter Abschnitt: Besondere Vorschriften für biologische und chemische Waffen sowie für Antipersonenminen und Streumunition
 
@@ -337,7 +407,15 @@ Es ist verboten,
 
 1. eine in Absatz 1 bezeichnete Handlung gewerbsmäßig oder als Mitglied einer Bande, die sich zur fortgesetzten Begehung solcher Straftaten verbunden hat, unter Mitwirkung eines anderen Bandenmitglieds begeht oder
 
-2. durch eine im Absatz 1 bezeichnete Handlunga)die Sicherheit der Bundesrepublik Deutschland, b)das friedliche Zusammenleben der Völker oder c)die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich die Sicherheit der Bundesrepublik Deutschland, das friedliche Zusammenleben der Völker oder die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich gefährdet.
+2. durch eine im Absatz 1 bezeichnete Handlung
+
+a) die Sicherheit der Bundesrepublik Deutschland,
+
+b) das friedliche Zusammenleben der Völker oder
+
+c) die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich
+
+gefährdet.
 
 (3) In minder schweren Fällen
 
@@ -353,11 +431,15 @@ Es ist verboten,
 
 2. des Absatzes 2 Nr. 2 in Verbindung mit Absatz 1 Nr. 1 fahrlässig oder in Verbindung mit Absatz 1 Nr. 1a oder 2 leichtfertig handelt und die Gefahr fahrlässig verursacht,
 
+wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
+
 (6) Die Absätze 1 bis 5 gelten nicht für eine Handlung, die
 
 1. zur Vernichtung von Atomwaffen durch die dafür zuständigen Stellen oder
 
 2. zum Schutz gegen Wirkungen von Atomwaffen oder zur Abwehr dieser Wirkungen
+
+geeignet und bestimmt ist.
 
 ### § 20 — Strafvorschriften gegen biologische und chemische Waffen
 
@@ -378,6 +460,8 @@ Es ist verboten,
 1. zur Vernichtung von chemischen Waffen durch die dafür zuständigen Stellen oder
 
 2. zum Schutz gegen Wirkungen von biologischen oder chemischen Waffen oder zur Abwehr dieser Wirkungen
+
+geeignet und bestimmt ist.
 
 ### § 20a — Strafvorschriften gegen Antipersonenminen und Streumunition
 
@@ -425,7 +509,13 @@ Die §§ 18, 20 und 21 gelten nicht für eine auf chemische Waffen bezogene dien
 
 5. mit Seeschiffen, welche die Bundesflagge führen, oder mit Luftfahrzeugen, die in die Luftfahrzeugrolle der Bundesrepublik Deutschland eingetragen sind, absichtlich oder wissentlich Kriegswaffen ohne Genehmigung nach § 4 befördert, die außerhalb des Bundesgebietes ein- und ausgeladen und durch das Bundesgebiet nicht durchgeführt werden,
 
-6. über Kriegswaffen sonst die tatsächliche Gewalt ausübt, ohne daßa)der Erwerb der tatsächlichen Gewalt auf einer Genehmigung nach diesem Gesetz beruht oderb)eine Anzeige nach § 12 Abs. 6 Nr. 1 oder § 26a erstattet worden ist, der Erwerb der tatsächlichen Gewalt auf einer Genehmigung nach diesem Gesetz beruht oder eine Anzeige nach § 12 Abs. 6 Nr. 1 oder § 26a erstattet worden ist, oder
+6. über Kriegswaffen sonst die tatsächliche Gewalt ausübt, ohne daß
+
+a) der Erwerb der tatsächlichen Gewalt auf einer Genehmigung nach diesem Gesetz beruht oder
+
+b) eine Anzeige nach § 12 Abs. 6 Nr. 1 oder § 26a erstattet worden ist,
+
+oder
 
 7. einen Vertrag über den Erwerb oder das Überlassen ohne Genehmigung nach § 4a Abs. 1 vermittelt oder eine Gelegenheit hierzu nachweist oder einen Vertrag ohne Genehmigung nach § 4a Abs. 2 abschließt.
 
@@ -511,15 +601,287 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 (Inkrafttreten)
 
-### Anlage — (zu § 1 Abs. 1)
+### Anlage — (zu § 1 Abs. 1) Kriegswaffenliste
+
+Fundstelle des Originaltextes: BGBl. I 1990, 2515 - 2519; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Teil A
+
+Kriegswaffen, auf deren Herstellung die Bundesrepublik Deutschland verzichtet hat (Atomwaffen, biologische und chemische Waffen)
+
+Von der Begriffsbestimmung der Waffen ausgenommen sind alle Vorrichtungen, Teile, Geräte, Einrichtungen, Substanzen und Organismen, die zivilen Zwecken oder der wissenschaftlichen, medizinischen oder industriellen Forschung auf den Gebieten der reinen und angewandten Wissenschaft dienen. Ausgenommen sind auch die Substanzen und Organismen der Nummern 3 und 5, soweit sie zu Vorbeugungs-, Schutz- oder Nachweiszwecken dienen.
+
+-----
+
+1) Für die unter Nummer 3 Buchstabe b genannten biologischen Agenzien sind im Falle ihrer zivilen Verwendung die Ausfuhrbeschränkungen auf Grund
+
+- der Verordnung (EG) Nr. 3381/94 des Rates vom 19. Dezember 1994 über eine Gemeinschaftsregelung der Ausfuhrkontrolle von Gütern mit doppeltem Verwendungszweck (ABl. EG Nr. L 367 S. 1) in Verbindung mit dem Beschluß des Rates vom 19. Dezember 1994 über die vom Rat gemäß Artikel J.3 des Vertrages über die Europäische Union angenommene gemeinsame Aktion zur Ausfuhrkontrolle von Gütern mit doppeltem Verwendungszweck (ABl. EG Nr. L 367 S. 8) sowie
+
+- der Regelungen der Außenwirtschaftsverordnung, insbesondere der §§ 5 und 7 Abs. 4,
+
+zu beachten.
+
+Für Ricin und Saxitoxin (Nummer 3.1 Buchstabe d und Nummern 4 und 5) gelten zusätzlich die Beschränkungen, Meldepflichten und Inspektionsvorschriften des Ausführungsgesetzes zum Chemiewaffenübereinkommen vom 2. August 1994 (BGBl. I S. 1954) und der Ausführungsverordnung zum Chemiewaffenübereinkommen vom 20. November 1996 (BGBl. I S. 1794).
+
+I. Atomwaffen
 
 1. Waffen aller Art, die Kernbrennstoffe oder radioaktive Isotope enthalten oder eigens dazu bestimmt sind, solche aufzunehmen oder zu verwenden, und Massenzerstörungen, Massenschäden oder Massenvergiftungen hervorrufen können
 
 2. Teile, Vorrichtungen, Baugruppen oder Substanzen, die eigens für eine in Nummer 1 genannte Waffe bestimmt sind oder die für sie wesentlich sind, soweit keine atomrechtlichen Genehmigungen erteilt sind
 
-3. Biologische Kampfmittela)schädliche Insekten und deren toxische Produkte;b)biologische Agenzien (Mikroorganismen, Viren, Pilze sowie Toxine); insbesondere:3.1human- und tierpathogene Erreger sowie Toxinea)Viren wie folgt:1.Chikungunya-Virus,2.Haemorrhagisches Kongo-Krim-Fieber-Virus,3.Dengue-Fiebervirus,4.Eastern Equine Enzephalitis-Virus,5.Ebola-Virus,6.Hantaan-Virus,7.Junin-Virus,8.Lassa-Virus,9.Lymphozytäre Choriomeningitis-Virus,10.Machupo-Virus,11.Marburg-Virus,12.Affenpockenvirus,13.Rift-Valley-Fieber-Virus,14.Zeckenenzephalitis-Virus (Virus der russischen Frühjahr-/Sommerenzephalitis),15.Variola-Virus,16.Venezuelan Equine Enzephalitis-Virus,17.Western Equine Enzephalitis-Virus,18.Whitepox-Virus,19.Gelbfieber-Virus,20.Japan-B-Enzephalitis-Virus;b)Rickettsiae wie folgt:1.Coxiella burnetii,2.Bartonella quintana (Rochalimaea quintana, Rickettsia quintana),3.Rickettsia prowazekii,4.Rickettsia rickettsii;c)Bakterien wie folgt:1.Bacillus anthracis,2.Brucella abortus,3.Brucella melitensis,4.Brucella suis,5.Chlamydia psittaci,6.Clostridium botulinum,7.Francisella tularensis,8.Burkholderia mallei (Pseudomonas mallei),9.Burkholderia pseudomallei (Pseudomonas pseudomallei),10.Salmonella typhi,11.Shigella dysenteriae,12.Vibrio cholerae,13.Yersinia pestis;d)Toxine wie folgt:1.Clostridium-botulinum-Toxine,2.Clostridium-perfringens-Toxine,3.Conotoxin,4.Ricin,5.Saxitoxin,6.Shiga-Toxin,7.Staphylococcus-aureus-Toxine,8.Tetrodotoxin,9.Verotoxin,10.Microxystin (Cyanoginosin);3.2tierpathogene Erregera)Viren wie folgt:1.Afrikanisches Schweinepest-Virus,2.Aviäre Influenza Viren wie folgt:a)uncharakterisiert oderb)Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:aa)Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oderbb)Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist,3.Bluetongue-Virus,4.Maul- und Klauenseuche-Virus,5.Ziegenpockenvirus,6.Aujeszky-Virus,7.Schweinepest-Virus (Hog cholera-Virus),8.Lyssa-Virus,9.Newcastle-Virus,10.Virus der Pest der kleinen Wiederkäuer,11.Schweine-Entero-Virus vom Typ 9 (Virus der vesikulären Schweinekrankheit),12.Rinderpest-Virus,13.Schafpocken-Virus,14.Teschen-Virus,15.Vesikuläre Stomatitis-Virus;b)Bakterien wie folgt:Mycoplasma mycoides;3.3pflanzenpathogene Erregera)Bakterien wie folgt:1.Xanthomonas albilineans,2.Xanthomonas campestris pv. citri einschließlich darauf zurückzuführender Stämme wie Xanthomonas campestris pv. citri Typen A, B, C, D, E oder anders klassifizierte wie Xanthomonas citri, Xanthomonas campestris pv. aurantifolia oder Xanthomonas pv. campestris pv. citromelo;b)Pilze wie folgt:1.Colletotrichum coffeanum var. virulans (Colletotrichum kahawae),2.Cochliobolus miyabeanus (Helminthosporium oryzae),3.Micricyclus ulei (syn. Dothidella ulei),4.Puccina graminis (syn. Puccina graminis f. sp. tritici),5.Puccina striiformis (syn. Puccina glumarum),6.Magnaporthe grisea (Pyricularia grisea/Pyricularia oryzae);3.4genetisch modifizierte Mikroorganismen wie folgt:a)genetisch modifizierte Mikroorganismen oder genetische Elemente, die Nukleinsäuresequenzen enthalten, welche mit der Pathogenität der in Unternummer 3.1 Buchstabe a, b oder c oder Unternummer 3.2 oder 3.3 genannten Organismen assoziiert sind,b)genetisch modifizierte Mikroorganismen oder genetische Elemente, die eine Nukleinsäuresequenz-Kodierung für eines der in Unternummer 3.1 Buchstabe d genannten Toxine enthalten. schädliche Insekten und deren toxische Produkte; biologische Agenzien (Mikroorganismen, Viren, Pilze sowie Toxine); insbesondere:3.1human- und tierpathogene Erreger sowie Toxinea)Viren wie folgt:1.Chikungunya-Virus,2.Haemorrhagisches Kongo-Krim-Fieber-Virus,3.Dengue-Fiebervirus,4.Eastern Equine Enzephalitis-Virus,5.Ebola-Virus,6.Hantaan-Virus,7.Junin-Virus,8.Lassa-Virus,9.Lymphozytäre Choriomeningitis-Virus,10.Machupo-Virus,11.Marburg-Virus,12.Affenpockenvirus,13.Rift-Valley-Fieber-Virus,14.Zeckenenzephalitis-Virus (Virus der russischen Frühjahr-/Sommerenzephalitis),15.Variola-Virus,16.Venezuelan Equine Enzephalitis-Virus,17.Western Equine Enzephalitis-Virus,18.Whitepox-Virus,19.Gelbfieber-Virus,20.Japan-B-Enzephalitis-Virus;b)Rickettsiae wie folgt:1.Coxiella burnetii,2.Bartonella quintana (Rochalimaea quintana, Rickettsia quintana),3.Rickettsia prowazekii,4.Rickettsia rickettsii;c)Bakterien wie folgt:1.Bacillus anthracis,2.Brucella abortus,3.Brucella melitensis,4.Brucella suis,5.Chlamydia psittaci,6.Clostridium botulinum,7.Francisella tularensis,8.Burkholderia mallei (Pseudomonas mallei),9.Burkholderia pseudomallei (Pseudomonas pseudomallei),10.Salmonella typhi,11.Shigella dysenteriae,12.Vibrio cholerae,13.Yersinia pestis;d)Toxine wie folgt:1.Clostridium-botulinum-Toxine,2.Clostridium-perfringens-Toxine,3.Conotoxin,4.Ricin,5.Saxitoxin,6.Shiga-Toxin,7.Staphylococcus-aureus-Toxine,8.Tetrodotoxin,9.Verotoxin,10.Microxystin (Cyanoginosin);3.2tierpathogene Erregera)Viren wie folgt:1.Afrikanisches Schweinepest-Virus,2.Aviäre Influenza Viren wie folgt:a)uncharakterisiert oderb)Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:aa)Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oderbb)Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist,3.Bluetongue-Virus,4.Maul- und Klauenseuche-Virus,5.Ziegenpockenvirus,6.Aujeszky-Virus,7.Schweinepest-Virus (Hog cholera-Virus),8.Lyssa-Virus,9.Newcastle-Virus,10.Virus der Pest der kleinen Wiederkäuer,11.Schweine-Entero-Virus vom Typ 9 (Virus der vesikulären Schweinekrankheit),12.Rinderpest-Virus,13.Schafpocken-Virus,14.Teschen-Virus,15.Vesikuläre Stomatitis-Virus;b)Bakterien wie folgt:Mycoplasma mycoides;3.3pflanzenpathogene Erregera)Bakterien wie folgt:1.Xanthomonas albilineans,2.Xanthomonas campestris pv. citri einschließlich darauf zurückzuführender Stämme wie Xanthomonas campestris pv. citri Typen A, B, C, D, E oder anders klassifizierte wie Xanthomonas citri, Xanthomonas campestris pv. aurantifolia oder Xanthomonas pv. campestris pv. citromelo;b)Pilze wie folgt:1.Colletotrichum coffeanum var. virulans (Colletotrichum kahawae),2.Cochliobolus miyabeanus (Helminthosporium oryzae),3.Micricyclus ulei (syn. Dothidella ulei),4.Puccina graminis (syn. Puccina graminis f. sp. tritici),5.Puccina striiformis (syn. Puccina glumarum),6.Magnaporthe grisea (Pyricularia grisea/Pyricularia oryzae);3.4genetisch modifizierte Mikroorganismen wie folgt:a)genetisch modifizierte Mikroorganismen oder genetische Elemente, die Nukleinsäuresequenzen enthalten, welche mit der Pathogenität der in Unternummer 3.1 Buchstabe a, b oder c oder Unternummer 3.2 oder 3.3 genannten Organismen assoziiert sind,b)genetisch modifizierte Mikroorganismen oder genetische Elemente, die eine Nukleinsäuresequenz-Kodierung für eines der in Unternummer 3.1 Buchstabe d genannten Toxine enthalten. human- und tierpathogene Erreger sowie Toxinea)Viren wie folgt:1.Chikungunya-Virus,2.Haemorrhagisches Kongo-Krim-Fieber-Virus,3.Dengue-Fiebervirus,4.Eastern Equine Enzephalitis-Virus,5.Ebola-Virus,6.Hantaan-Virus,7.Junin-Virus,8.Lassa-Virus,9.Lymphozytäre Choriomeningitis-Virus,10.Machupo-Virus,11.Marburg-Virus,12.Affenpockenvirus,13.Rift-Valley-Fieber-Virus,14.Zeckenenzephalitis-Virus (Virus der russischen Frühjahr-/Sommerenzephalitis),15.Variola-Virus,16.Venezuelan Equine Enzephalitis-Virus,17.Western Equine Enzephalitis-Virus,18.Whitepox-Virus,19.Gelbfieber-Virus,20.Japan-B-Enzephalitis-Virus;b)Rickettsiae wie folgt:1.Coxiella burnetii,2.Bartonella quintana (Rochalimaea quintana, Rickettsia quintana),3.Rickettsia prowazekii,4.Rickettsia rickettsii;c)Bakterien wie folgt:1.Bacillus anthracis,2.Brucella abortus,3.Brucella melitensis,4.Brucella suis,5.Chlamydia psittaci,6.Clostridium botulinum,7.Francisella tularensis,8.Burkholderia mallei (Pseudomonas mallei),9.Burkholderia pseudomallei (Pseudomonas pseudomallei),10.Salmonella typhi,11.Shigella dysenteriae,12.Vibrio cholerae,13.Yersinia pestis;d)Toxine wie folgt:1.Clostridium-botulinum-Toxine,2.Clostridium-perfringens-Toxine,3.Conotoxin,4.Ricin,5.Saxitoxin,6.Shiga-Toxin,7.Staphylococcus-aureus-Toxine,8.Tetrodotoxin,9.Verotoxin,10.Microxystin (Cyanoginosin); Viren wie folgt:1.Chikungunya-Virus,2.Haemorrhagisches Kongo-Krim-Fieber-Virus,3.Dengue-Fiebervirus,4.Eastern Equine Enzephalitis-Virus,5.Ebola-Virus,6.Hantaan-Virus,7.Junin-Virus,8.Lassa-Virus,9.Lymphozytäre Choriomeningitis-Virus,10.Machupo-Virus,11.Marburg-Virus,12.Affenpockenvirus,13.Rift-Valley-Fieber-Virus,14.Zeckenenzephalitis-Virus (Virus der russischen Frühjahr-/Sommerenzephalitis),15.Variola-Virus,16.Venezuelan Equine Enzephalitis-Virus,17.Western Equine Enzephalitis-Virus,18.Whitepox-Virus,19.Gelbfieber-Virus,20.Japan-B-Enzephalitis-Virus; Chikungunya-Virus, Haemorrhagisches Kongo-Krim-Fieber-Virus, Dengue-Fiebervirus, Eastern Equine Enzephalitis-Virus, Ebola-Virus, Hantaan-Virus, Junin-Virus, Lassa-Virus, Lymphozytäre Choriomeningitis-Virus, Machupo-Virus, Marburg-Virus, Affenpockenvirus, Rift-Valley-Fieber-Virus, Zeckenenzephalitis-Virus (Virus der russischen Frühjahr-/Sommerenzephalitis), Variola-Virus, Venezuelan Equine Enzephalitis-Virus, Western Equine Enzephalitis-Virus, Whitepox-Virus, Gelbfieber-Virus, Japan-B-Enzephalitis-Virus; Rickettsiae wie folgt:1.Coxiella burnetii,2.Bartonella quintana (Rochalimaea quintana, Rickettsia quintana),3.Rickettsia prowazekii,4.Rickettsia rickettsii; Coxiella burnetii, Bartonella quintana (Rochalimaea quintana, Rickettsia quintana), Rickettsia prowazekii, Rickettsia rickettsii; Bakterien wie folgt:1.Bacillus anthracis,2.Brucella abortus,3.Brucella melitensis,4.Brucella suis,5.Chlamydia psittaci,6.Clostridium botulinum,7.Francisella tularensis,8.Burkholderia mallei (Pseudomonas mallei),9.Burkholderia pseudomallei (Pseudomonas pseudomallei),10.Salmonella typhi,11.Shigella dysenteriae,12.Vibrio cholerae,13.Yersinia pestis; Bacillus anthracis, Brucella abortus, Brucella melitensis, Brucella suis, Chlamydia psittaci, Clostridium botulinum, Francisella tularensis, Burkholderia mallei (Pseudomonas mallei), Burkholderia pseudomallei (Pseudomonas pseudomallei), Salmonella typhi, Shigella dysenteriae, Vibrio cholerae, Yersinia pestis; Toxine wie folgt:1.Clostridium-botulinum-Toxine,2.Clostridium-perfringens-Toxine,3.Conotoxin,4.Ricin,5.Saxitoxin,6.Shiga-Toxin,7.Staphylococcus-aureus-Toxine,8.Tetrodotoxin,9.Verotoxin,10.Microxystin (Cyanoginosin); Clostridium-botulinum-Toxine, Clostridium-perfringens-Toxine, Conotoxin, Ricin, Saxitoxin, Shiga-Toxin, Staphylococcus-aureus-Toxine, Tetrodotoxin, Verotoxin, Microxystin (Cyanoginosin); tierpathogene Erregera)Viren wie folgt:1.Afrikanisches Schweinepest-Virus,2.Aviäre Influenza Viren wie folgt:a)uncharakterisiert oderb)Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:aa)Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oderbb)Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist,3.Bluetongue-Virus,4.Maul- und Klauenseuche-Virus,5.Ziegenpockenvirus,6.Aujeszky-Virus,7.Schweinepest-Virus (Hog cholera-Virus),8.Lyssa-Virus,9.Newcastle-Virus,10.Virus der Pest der kleinen Wiederkäuer,11.Schweine-Entero-Virus vom Typ 9 (Virus der vesikulären Schweinekrankheit),12.Rinderpest-Virus,13.Schafpocken-Virus,14.Teschen-Virus,15.Vesikuläre Stomatitis-Virus;b)Bakterien wie folgt:Mycoplasma mycoides; Viren wie folgt:1.Afrikanisches Schweinepest-Virus,2.Aviäre Influenza Viren wie folgt:a)uncharakterisiert oderb)Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:aa)Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oderbb)Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist,3.Bluetongue-Virus,4.Maul- und Klauenseuche-Virus,5.Ziegenpockenvirus,6.Aujeszky-Virus,7.Schweinepest-Virus (Hog cholera-Virus),8.Lyssa-Virus,9.Newcastle-Virus,10.Virus der Pest der kleinen Wiederkäuer,11.Schweine-Entero-Virus vom Typ 9 (Virus der vesikulären Schweinekrankheit),12.Rinderpest-Virus,13.Schafpocken-Virus,14.Teschen-Virus,15.Vesikuläre Stomatitis-Virus; Afrikanisches Schweinepest-Virus, Aviäre Influenza Viren wie folgt:a)uncharakterisiert oderb)Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:aa)Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oderbb)Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist, uncharakterisiert oder Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:aa)Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oderbb)Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist, Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oder Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist, Bluetongue-Virus, Maul- und Klauenseuche-Virus, Ziegenpockenvirus, Aujeszky-Virus, Schweinepest-Virus (Hog cholera-Virus), Lyssa-Virus, Newcastle-Virus, Virus der Pest der kleinen Wiederkäuer, Schweine-Entero-Virus vom Typ 9 (Virus der vesikulären Schweinekrankheit), Rinderpest-Virus, Schafpocken-Virus, Teschen-Virus, Vesikuläre Stomatitis-Virus; Bakterien wie folgt: Mycoplasma mycoides; pflanzenpathogene Erregera)Bakterien wie folgt:1.Xanthomonas albilineans,2.Xanthomonas campestris pv. citri einschließlich darauf zurückzuführender Stämme wie Xanthomonas campestris pv. citri Typen A, B, C, D, E oder anders klassifizierte wie Xanthomonas citri, Xanthomonas campestris pv. aurantifolia oder Xanthomonas pv. campestris pv. citromelo;b)Pilze wie folgt:1.Colletotrichum coffeanum var. virulans (Colletotrichum kahawae),2.Cochliobolus miyabeanus (Helminthosporium oryzae),3.Micricyclus ulei (syn. Dothidella ulei),4.Puccina graminis (syn. Puccina graminis f. sp. tritici),5.Puccina striiformis (syn. Puccina glumarum),6.Magnaporthe grisea (Pyricularia grisea/Pyricularia oryzae); Bakterien wie folgt:1.Xanthomonas albilineans,2.Xanthomonas campestris pv. citri einschließlich darauf zurückzuführender Stämme wie Xanthomonas campestris pv. citri Typen A, B, C, D, E oder anders klassifizierte wie Xanthomonas citri, Xanthomonas campestris pv. aurantifolia oder Xanthomonas pv. campestris pv. citromelo; Xanthomonas albilineans, Xanthomonas campestris pv. citri einschließlich darauf zurückzuführender Stämme wie Xanthomonas campestris pv. citri Typen A, B, C, D, E oder anders klassifizierte wie Xanthomonas citri, Xanthomonas campestris pv. aurantifolia oder Xanthomonas pv. campestris pv. citromelo; Pilze wie folgt:1.Colletotrichum coffeanum var. virulans (Colletotrichum kahawae),2.Cochliobolus miyabeanus (Helminthosporium oryzae),3.Micricyclus ulei (syn. Dothidella ulei),4.Puccina graminis (syn. Puccina graminis f. sp. tritici),5.Puccina striiformis (syn. Puccina glumarum),6.Magnaporthe grisea (Pyricularia grisea/Pyricularia oryzae); Colletotrichum coffeanum var. virulans (Colletotrichum kahawae), Cochliobolus miyabeanus (Helminthosporium oryzae), Micricyclus ulei (syn. Dothidella ulei), Puccina graminis (syn. Puccina graminis f. sp. tritici), Puccina striiformis (syn. Puccina glumarum), Magnaporthe grisea (Pyricularia grisea/Pyricularia oryzae); genetisch modifizierte Mikroorganismen wie folgt:a)genetisch modifizierte Mikroorganismen oder genetische Elemente, die Nukleinsäuresequenzen enthalten, welche mit der Pathogenität der in Unternummer 3.1 Buchstabe a, b oder c oder Unternummer 3.2 oder 3.3 genannten Organismen assoziiert sind,b)genetisch modifizierte Mikroorganismen oder genetische Elemente, die eine Nukleinsäuresequenz-Kodierung für eines der in Unternummer 3.1 Buchstabe d genannten Toxine enthalten. genetisch modifizierte Mikroorganismen oder genetische Elemente, die Nukleinsäuresequenzen enthalten, welche mit der Pathogenität der in Unternummer 3.1 Buchstabe a, b oder c oder Unternummer 3.2 oder 3.3 genannten Organismen assoziiert sind, genetisch modifizierte Mikroorganismen oder genetische Elemente, die eine Nukleinsäuresequenz-Kodierung für eines der in Unternummer 3.1 Buchstabe d genannten Toxine enthalten.
+Begriffsbestimmung: Als Kernbrennstoff gilt Plutonium, Uran 233, Uran 235 (einschließlich Uran 235, welches in Uran enthalten ist, das mit mehr als 2,1 Gewichtsprozent Uran 235 angereichert wurde) sowie jede andere Substanz, welche geeignet ist, beträchtliche Mengen Atomenergie durch Kernspaltung oder -vereinigung oder eine andere Kernreaktion der Substanz freizumachen. Die vorstehenden Substanzen werden als Kernbrennstoff angesehen, einerlei in welchem chemischen oder physikalischen Zustand sie sich befinden.
+
+II. Biologische Waffen
+
+3. Biologische Kampfmittel
+
+a) schädliche Insekten und deren toxische Produkte;
+
+b) biologische Agenzien (Mikroorganismen, Viren, Pilze sowie Toxine); insbesondere:
+
+3.1 human- und tierpathogene Erreger sowie Toxine
+
+a) Viren wie folgt:
+
+1. Chikungunya-Virus,
+
+2. Haemorrhagisches Kongo-Krim-Fieber-Virus,
+
+3. Dengue-Fiebervirus,
+
+4. Eastern Equine Enzephalitis-Virus,
+
+5. Ebola-Virus,
+
+6. Hantaan-Virus,
+
+7. Junin-Virus,
+
+8. Lassa-Virus,
+
+9. Lymphozytäre Choriomeningitis-Virus,
+
+10. Machupo-Virus,
+
+11. Marburg-Virus,
+
+12. Affenpockenvirus,
+
+13. Rift-Valley-Fieber-Virus,
+
+14. Zeckenenzephalitis-Virus (Virus der russischen Frühjahr-/Sommerenzephalitis),
+
+15. Variola-Virus,
+
+16. Venezuelan Equine Enzephalitis-Virus,
+
+17. Western Equine Enzephalitis-Virus,
+
+18. Whitepox-Virus,
+
+19. Gelbfieber-Virus,
+
+20. Japan-B-Enzephalitis-Virus;
+
+b) Rickettsiae wie folgt:
+
+1. Coxiella burnetii,
+
+2. Bartonella quintana (Rochalimaea quintana, Rickettsia quintana),
+
+3. Rickettsia prowazekii,
+
+4. Rickettsia rickettsii;
+
+c) Bakterien wie folgt:
+
+1. Bacillus anthracis,
+
+2. Brucella abortus,
+
+3. Brucella melitensis,
+
+4. Brucella suis,
+
+5. Chlamydia psittaci,
+
+6. Clostridium botulinum,
+
+7. Francisella tularensis,
+
+8. Burkholderia mallei (Pseudomonas mallei),
+
+9. Burkholderia pseudomallei (Pseudomonas pseudomallei),
+
+10. Salmonella typhi,
+
+11. Shigella dysenteriae,
+
+12. Vibrio cholerae,
+
+13. Yersinia pestis;
+
+d) Toxine wie folgt:
+
+1. Clostridium-botulinum-Toxine,
+
+2. Clostridium-perfringens-Toxine,
+
+3. Conotoxin,
+
+4. Ricin,
+
+5. Saxitoxin,
+
+6. Shiga-Toxin,
+
+7. Staphylococcus-aureus-Toxine,
+
+8. Tetrodotoxin,
+
+9. Verotoxin,
+
+10. Microxystin (Cyanoginosin);
+
+3.2 tierpathogene Erreger
+
+a) Viren wie folgt:
+
+1. Afrikanisches Schweinepest-Virus,
+
+2. Aviäre Influenza Viren wie folgt:
+
+a) uncharakterisiert oder
+
+b) Viren mit hoher Pathogenität gemäß Richtlinie 92/40/EWG des Rates vom 19. Juni 1992 mit Gemeinschaftsmaßnahmen zur Bekämpfung der Geflügelpest (ABl. EG Nr. L 167 S. 1) wie folgt:
+
+aa) Typ-A-Viren mit einem IVPI (intravenöser Pathogenitätsindex) in 6 Wochen alten Hühnern größer als 1,2 oder
+
+bb) Typ-A-Viren vom Subtyp H5 oder H7, für welche die Nukleotid-Sequenzierung an der Spaltstelle für Hämagglutinin multiple basische Aminosäuren aufweist,
+
+3. Bluetongue-Virus,
+
+4. Maul- und Klauenseuche-Virus,
+
+5. Ziegenpockenvirus,
+
+6. Aujeszky-Virus,
+
+7. Schweinepest-Virus (Hog cholera-Virus),
+
+8. Lyssa-Virus,
+
+9. Newcastle-Virus,
+
+10. Virus der Pest der kleinen Wiederkäuer,
+
+11. Schweine-Entero-Virus vom Typ 9 (Virus der vesikulären Schweinekrankheit),
+
+12. Rinderpest-Virus,
+
+13. Schafpocken-Virus,
+
+14. Teschen-Virus,
+
+15. Vesikuläre Stomatitis-Virus;
+
+b) Bakterien wie folgt:
+
+Mycoplasma mycoides;
+
+3.3 pflanzenpathogene Erreger
+
+a) Bakterien wie folgt:
+
+1. Xanthomonas albilineans,
+
+2. Xanthomonas campestris pv. citri einschließlich darauf zurückzuführender Stämme wie Xanthomonas campestris pv. citri Typen A, B, C, D, E oder anders klassifizierte wie Xanthomonas citri, Xanthomonas campestris pv. aurantifolia oder Xanthomonas pv. campestris pv. citromelo;
+
+b) Pilze wie folgt:
+
+1. Colletotrichum coffeanum var. virulans (Colletotrichum kahawae),
+
+2. Cochliobolus miyabeanus (Helminthosporium oryzae),
+
+3. Micricyclus ulei (syn. Dothidella ulei),
+
+4. Puccina graminis (syn. Puccina graminis f. sp. tritici),
+
+5. Puccina striiformis (syn. Puccina glumarum),
+
+6. Magnaporthe grisea (Pyricularia grisea/Pyricularia oryzae);
+
+3.4 genetisch modifizierte Mikroorganismen wie folgt:
+
+a) genetisch modifizierte Mikroorganismen oder genetische Elemente, die Nukleinsäuresequenzen enthalten, welche mit der Pathogenität der in Unternummer 3.1 Buchstabe a, b oder c oder Unternummer 3.2 oder 3.3 genannten Organismen assoziiert sind,
+
+b) genetisch modifizierte Mikroorganismen oder genetische Elemente, die eine Nukleinsäuresequenz-Kodierung für eines der in Unternummer 3.1 Buchstabe d genannten Toxine enthalten.
 
 4. Einrichtungen oder Geräte, die eigens dazu bestimmt sind, die in Nummer 3 genannten biologischen Kampfmittel für militärische Zwecke zu verwenden, sowie Teile oder Baugruppen, die eigens zur Verwendung in einer solchen Waffe bestimmt sind.
+
+III. Chemische Waffen
+
+| 5. | A. | Toxische Chemikalien (Registriernummer nach Chemical Abstracts Service; CAS-Nummer) |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | a) | O-Alkyl(<=C(tief)10 einschließlich Cycloalkyl)-alkyl-(Me, Et, n-Pr oder I-Pr)-phosphonofluoride, zum Beispiel: |  |
+|  |  |  | Sarin: |  |
+|  |  |  | O-Isopropylmethyl-phosphonofluorid | (107-44-8), |
+|  |  |  | Soman: |  |
+|  |  |  | O-Pinakolylmethyl-phosphonofluorid | (96-64-0), |
+|  |  | b) | O-Alkyl(<=C(tief)10 einschließlich Cycloalkyl)-N,N-dialkyl (Me, Et, n-Pr oder i-Pr)-phosphoramidocyanide, zum Beispiel: |  |
+|  |  |  | Tabun: |  |
+|  |  |  | O-Ethyl-N,N-dimethyl-phosphoramidocyanid | (77-81-6), |
+|  |  | c) | O-Alkyl(H oder <=C(tief)10 einschließlich Cycloalkyl)-S-2-dialkyl(Me, Et, n-Pr oder i-Pr)-aminoethylalkyl (Me, Et, n-Pr oder i-Pr)-phosphonothiolate sowie entsprechende alkylierte und protonierte Salze, zum Beispiel: |  |
+|  |  |  | VX: |  |
+|  |  |  | O-Ethyl-S-2-diisopropylaminoethylmethyl-phosphonothiolat | (50782-69-9), |
+|  |  | d) | Schwefelloste: |  |
+|  |  |  | 2-Chlorethylchlormethylsulfid | (2625-76-5), |
+|  |  |  | Senfgas: |  |
+|  |  |  | Bis-(2-chlorethyl)-sulfid | (505-60-2), |
+|  |  |  | Bis-(2-chlorethylthio)-methan | (63869-13-6), |
+|  |  |  | Sesqui-Yperit (Q): |  |
+|  |  |  | 1,2-Bis-(2-chlorethylthio)-ethan | (3563-36-8), |
+|  |  |  | 1,3-Bis-(2-chlorethylthio)-n-propan | (63905-10-2), |
+|  |  |  | 1,4-Bis-(2-chlorethylthio)-n-butan | (142868-93-7), |
+|  |  |  | 1,5-Bis-(2-chlorethylthio)-n-pentan | (142868-94-8), |
+|  |  |  | Bis-(2-chlorethylthiomethyl)-ether | (63918-90-1), |
+|  |  |  | O-Lost: |  |
+|  |  |  | Bis-(2-chlorethylthioethyl)-ether | (63918-89-8), |
+|  |  | e) | Lewisite: |  |
+|  |  |  | Lewisit 1: |  |
+|  |  |  | 2-Chlorvinyldichlorarsin | (541-25-3), |
+|  |  |  | Lewisit 2: |  |
+|  |  |  | Bis-(2-chlorvinyl)-chlorarsin | (40334-69-8), |
+|  |  |  | Lewisit 3: |  |
+|  |  |  | Tris-(2-chlorvinyl)-arsin | (40334-70-1), |
+|  |  | f) | Stickstoffloste: |  |
+|  |  |  | HN1: |  |
+|  |  |  | Bis-(2-chlorethyl)-ethylamin | (538-07-8), |
+|  |  |  | HN2: |  |
+|  |  |  | Bis-(2-chlorethyl)-methylamin | (51-75-2), |
+|  |  |  | HN3: |  |
+|  |  |  | Tris-(2-chlorethyl)-amin | (555-77-1), |
+|  |  | g) | BZ: |  |
+|  |  |  | 3-Chinuclidinylbenzilat | (6581-06-2). |
+|  | B. | Ausgangsstoffe |  |  |
+|  |  | a) | Alkyl(Me, Et, n-Pr oder i-Pr)-phosphonsäuredifluoride, zum Beispiel: |  |
+|  |  |  | DF: |  |
+|  |  |  | Methylphosphonsäuredifluorid | (676-99-3), |
+|  |  | b) | O-Alkyl(H oder <=C(tief)10 einschließlich Cycloalkyl)-O-2-Dialkyl (Me, Et, n-Pr oder i-Pr)-aminoethylalkyl (Me, Et, n-Pr oder i-Pr)-phosphonite und entsprechende alkylierte und protonierte Salze, zum Beispiel: |  |
+|  |  |  | QL: |  |
+|  |  |  | O-Ethyl-O-2-diisopropylaminoethylmethyl-phosphonit | (57856-11-8), |
+|  |  | c) | Chlor-Sarin: |  |
+|  |  |  | O-Isopropylmethylphosphonochlorid | (1445-76-7), |
+|  |  | d) | Chlor-Soman: |  |
+|  |  |  | O-Pinakolylmethylphosphonochlorid | (7040-57-5). |
+
+6. Einrichtungen oder Geräte, die eigens dazu bestimmt sind, die in Nummer 5 genannten chemischen Kampfstoffe für militärische Zwecke zu verwenden, sowie Teile oder Baugruppen, die eigens zur Verwendung in einer solchen Waffe bestimmt sind.
+
+Teil B
+
+Sonstige Kriegswaffen
+
+I. Flugkörper
 
 7. Lenkflugkörper
 
@@ -533,13 +895,29 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 12. Triebwerke für die Waffen der Nummern 7 bis 9
 
-13. Kampfflugzeuge, wenn sie mindestens eines der folgenden Merkmale besitzen:1.integriertes Waffensystem, das insbesondere über Zielauffassung, Feuerleitung und entsprechende Schnittstellen zur Avionik verfügt,2.integrierte elektronische Kampfmittel,3.integriertes elektronisches Kampfführungssystem integriertes Waffensystem, das insbesondere über Zielauffassung, Feuerleitung und entsprechende Schnittstellen zur Avionik verfügt, integrierte elektronische Kampfmittel, integriertes elektronisches Kampfführungssystem
+II. Kampfflugzeuge und -hubschrauber
 
-14. Kampfhubschrauber, wenn sie mindestens eines der folgenden Merkmale besitzen:1.integriertes Waffensystem, das insbesondere über Zielauffassung, Feuerleitung und entsprechende Schnittstellen zur Avionik verfügt,2.integrierte elektronische Kampfmittel,3.integriertes elektronisches Kampfführungssystem integriertes Waffensystem, das insbesondere über Zielauffassung, Feuerleitung und entsprechende Schnittstellen zur Avionik verfügt, integrierte elektronische Kampfmittel, integriertes elektronisches Kampfführungssystem
+13. Kampfflugzeuge, wenn sie mindestens eines der folgenden Merkmale besitzen:
+
+1. integriertes Waffensystem, das insbesondere über Zielauffassung, Feuerleitung und entsprechende Schnittstellen zur Avionik verfügt,
+
+2. integrierte elektronische Kampfmittel,
+
+3. integriertes elektronisches Kampfführungssystem
+
+14. Kampfhubschrauber, wenn sie mindestens eines der folgenden Merkmale besitzen:
+
+1. integriertes Waffensystem, das insbesondere über Zielauffassung, Feuerleitung und entsprechende Schnittstellen zur Avionik verfügt,
+
+2. integrierte elektronische Kampfmittel,
+
+3. integriertes elektronisches Kampfführungssystem
 
 15. Zellen für die Waffen der Nummern 13 und 14
 
 16. Strahl-, Propellerturbinen- und Raketentriebwerke für die Waffen der Nummer 13
+
+III. Kriegsschiffe und schwimmende Unterstützungsfahrzeuge
 
 17. Kriegsschiffe einschließlich solcher, die für die Ausbildung verwendet werden
 
@@ -555,6 +933,8 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 23. Rümpfe für die Waffen der Nummern 17 bis 22
 
+IV. Kampffahrzeuge
+
 24. Kampfpanzer
 
 25. sonstige gepanzerte Kampffahrzeuge einschließlich der gepanzerten kampfunterstützenden Fahrzeuge
@@ -565,7 +945,15 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 28. Türme für Kampfpanzer
 
-29. a)Maschinengewehre, ausgenommen solche mit Wasserkühlung,b)Maschinenpistolen, ausgenommen solche, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind,c)vollautomatische Gewehre, ausgenommen solche, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind,d)halbautomatische Gewehre mit Ausnahme derjenigen, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind, und der Jagd- und Sportgewehre Maschinengewehre, ausgenommen solche mit Wasserkühlung, Maschinenpistolen, ausgenommen solche, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind, vollautomatische Gewehre, ausgenommen solche, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind, halbautomatische Gewehre mit Ausnahme derjenigen, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind, und der Jagd- und Sportgewehre
+V. Rohrwaffen
+
+29. a) Maschinengewehre, ausgenommen solche mit Wasserkühlung,
+
+b) Maschinenpistolen, ausgenommen solche, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind,
+
+c) vollautomatische Gewehre, ausgenommen solche, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind,
+
+d) halbautomatische Gewehre mit Ausnahme derjenigen, die als Modell vor dem 2. September 1945 bei einer militärischen Streitkraft eingeführt worden sind, und der Jagd- und Sportgewehre
 
 30. Granatmaschinenwaffen, Granatgewehre, Granatpistolen
 
@@ -581,11 +969,15 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 36. Trommeln für Maschinenkanonen
 
+VI. Leichte Panzerabwehrwaffen, Flammenwerfer, Minenleg- und Minenwurfsysteme
+
 37. rückstoßarme, ungelenkte, tragbare Panzerabwehrwaffen
 
 38. Flammenwerfer
 
 39. Minenleg- und Minenwurfsysteme für Landminen
+
+VII. Torpedos, Minen, Bomben, eigenständige Munition
 
 40. Torpedos
 
@@ -601,13 +993,23 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 46. Handgranaten
 
-47. Pioniersprengkörper, sprengtechnische Minenräummittel sowie Hohl- und Haftladungen, ausgenommen solche Hohl- und Haftladungen,a)für die nach § 5 Absatz 1 Nummer 1 des Sprengstoffgesetzes ein Konformitätsnachweis vorliegt und die mit der CE-Kennzeichnung nach § 5 Absatz 1 Nummer 2 des Sprengstoffgesetzes versehen sind oderb)die eine Nettoexplosivstoffmasse von nicht mehr als 40 Gramm aufweisen für die nach § 5 Absatz 1 Nummer 1 des Sprengstoffgesetzes ein Konformitätsnachweis vorliegt und die mit der CE-Kennzeichnung nach § 5 Absatz 1 Nummer 2 des Sprengstoffgesetzes versehen sind oder die eine Nettoexplosivstoffmasse von nicht mehr als 40 Gramm aufweisen
+47. Pioniersprengkörper, sprengtechnische Minenräummittel sowie Hohl- und Haftladungen, ausgenommen solche Hohl- und Haftladungen,
+
+a) für die nach § 5 Absatz 1 Nummer 1 des Sprengstoffgesetzes ein Konformitätsnachweis vorliegt und die mit der CE-Kennzeichnung nach § 5 Absatz 1 Nummer 2 des Sprengstoffgesetzes versehen sind oder
+
+b) die eine Nettoexplosivstoffmasse von nicht mehr als 40 Gramm aufweisen
 
 48. Sprengladungen für die Waffen der Nummer 43
 
+VIII. Sonstige Munition
+
 49. Munition für die Waffen der Nummern 31 und 32
 
-50. Munition für die Waffen der Nummer 29, ausgenommen Patronenmunition mit Vollmantelweichkerngeschoss, sofern1.das Geschoss keine Zusätze, insbesondere keinen Lichtspur-, Brand- oder Sprengsatz, enthält und2.Patronenmunition gleichen Kalibers für Jagd- oder Sportzwecke verwendet wird das Geschoss keine Zusätze, insbesondere keinen Lichtspur-, Brand- oder Sprengsatz, enthält und Patronenmunition gleichen Kalibers für Jagd- oder Sportzwecke verwendet wird
+50. Munition für die Waffen der Nummer 29, ausgenommen Patronenmunition mit Vollmantelweichkerngeschoss, sofern
+
+1. das Geschoss keine Zusätze, insbesondere keinen Lichtspur-, Brand- oder Sprengsatz, enthält und
+
+2. Patronenmunition gleichen Kalibers für Jagd- oder Sportzwecke verwendet wird
 
 51. Munition für die Waffen der Nummer 30
 
@@ -619,6 +1021,8 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 55. Treibladungen für die Waffen der Nummern 49 und 52
 
+IX. Sonstige wesentliche Bestandteile
+
 56. Gefechtsköpfe für die Waffen der Nummern 7 bis 9 und 40
 
 57. Zünder für die Waffen der Nummern 7 bis 9, 40, 43, 44, 46, 47, ausgenommen solche, für die nach § 5 Absatz 1 Nummer 1 des Sprengstoffgesetzes ein Konformitätsnachweis vorliegt und die mit der CE-Kennzeichnung nach § 5 Absatz 1 Nummer 2 des Sprengstoffgesetzes versehen sind, 49, 51 bis 53 und 59
@@ -629,6 +1033,10 @@ In einer Besonderen Gebührenverordnung des Bundesministeriums für Wirtschaft u
 
 60. Submunition ohne Zünder für die Waffen der Nummern 7 bis 9, 44, 49 und 61
 
+X. Dispenser
+
 61. Dispenser zur systematischen Verteilung von Submunition
+
+XI. Laserwaffen
 
 62. Laserwaffen, besonders dafür konstruiert, dauerhafte Erblindung zu verursachen.

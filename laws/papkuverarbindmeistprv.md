@@ -148,6 +148,10 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 
 (7) Die Bearbeitungsdauer für die schriftlichen Aufgaben in den in Absatz 1 genannten Prüfungsbereichen soll insgesamt höchstens acht Stunden betragen, für jeden Prüfungsbereich mindestens 90 Minuten.
 
+(8) Wurden in nicht mehr als zwei Prüfungsleistungen der in Absatz 1 genannten Prüfungsbereiche mangelhafte Prüfungsleistungen erbracht, ist in diesen Prüfungsbereichen eine mündliche Ergänzungsprüfung anzubieten. Bei einer oder mehreren ungenügenden Prüfungsleistungen besteht diese Möglichkeit nicht. Die Ergänzungsprüfung soll für jeden Prüfungsbereich und für die zu prüfende Person in der Regel nicht länger als 20 Minuten dauern. Die Bewertung der schriftlichen Prüfungsleistung und die der mündlichen Ergänzungsprüfung werden zu einer Prüfungsleistung zusammengefasst. Dabei wird die Bewertung der schriftlichen Prüfungsleistung doppelt gewichtet.
+
+> (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++) § 4 Abs. 8 Satz 3 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde von der Änderungsanweisung insoweit abgewichen, dass anstelle der Wörter "je Prüfungsbereich und Prüfungsteilnehmer" die Wörter "je Prüfungsbereich und Prüfungsteilnehmer oder Prüfungsteilnehmerin" durch die Wörter "für jeden Prüfungsbereich und für die zu prüfende Person" ersetzt wurden
+
 ### § 5 — Handlungsspezifische Qualifikationen
 
 (1) Der Prüfungsteil „Handlungsspezifische Qualifikationen“ umfasst die Handlungsbereiche:
@@ -314,6 +318,16 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 
 5. Hartpapierwaren und Kombidosen.
 
+Im Rahmen des bestimmten Qualifikationsschwerpunktes können folgende Qualifikationsinhalte geprüft werden:
+
+1. Planen und Organisieren des Einsatzes der Produktionsfaktoren;
+
+2. Optimieren des Einsatzes von Roh- und Hilfsstoffen unter Beachtung von Substitutionsmöglichkeiten;
+
+3. Überwachen, Steuern und Optimieren des Produktionsprozesses unter Berücksichtigung von Qualität und Kosten;
+
+4. Ergreifen von Maßnahmen zur Kosten- und Leistungsbeeinflussung.
+
 (13) In den Handlungsbereichen „Technologie der Papier- und Kunststoffverarbeitung“ und „Führung und Organisation“ ist unter Berücksichtigung der fachrichtungsübergreifenden Basisqualifikationen in Form von je einer schriftlichen Situationsaufgabe zu prüfen. Die Situationsaufgaben sind so zu gestalten, dass die Qualifikationsschwerpunkte aus den jeweiligen Handlungsbereichen nach Absatz 1 Nr. 1 und 2 mindestens einmal thematisiert werden. Kern der Situationsaufgabe im Handlungsbereich „Technologie der Papier- und Kunststoffverarbeitung“ sind mit etwa zwei Dritteln die Qualifikationsschwerpunkte dieses Handlungsbereiches. Qualifikationsschwerpunkte des Handlungsbereiches „Führung und Organisation“ sind mit etwa einem Drittel integrativ einzubeziehen. Kern der Situationsaufgabe im Handlungsbereich „Führung und Organisation“ sind mit etwa zwei Dritteln die Qualifikationsschwerpunkte dieses Handlungsbereichs. Qualifikationsschwerpunkte des Handlungsbereichs „Technologie der Papier- und Kunststoffverarbeitung“ sind mit etwa einem Drittel integrativ einzubeziehen. Die Prüfungsdauer für die Bearbeitung der Situationsaufgaben beträgt jeweils mindestens drei Stunden, insgesamt jedoch nicht mehr als acht Stunden.
 
 (14) Im Handlungsbereich „Spezialisierungsgebiete“ ist in Form einer komplexen praxisbezogenen Aufgabenstellung, für die schriftliche Präsentationsunterlagen anzufertigen sind, und einer mündlichen Präsentation dieser Unterlagen einschließlich eines Fachgesprächs zu prüfen. Die Aufgabenstellung kann alle Qualifikationsinhalte nach den Absätzen 3 und 4 sowie 6 bis 12 umfassen. Mit den Präsentationsunterlagen und in der mündlichen Präsentation soll die Fähigkeit nachgewiesen werden, die Aufgabenstellung erfassen, darstellen, beurteilen und lösen zu können. Im Fachgespräch sollen weiterführende Fragestellungen dazu beantwortet werden können. Der Umfang der schriftlichen Präsentationsunterlagen soll höchstens 20 Seiten betragen. Als Bearbeitungszeit für die Erstellung der Präsentationsunterlagen stehen der zu prüfenden Person höchstens 30 aufeinander folgende Kalendertage zur Verfügung. Die Präsentationsunterlagen sind dem Prüfungsausschuss mindestens 21 Kalendertage vor der Präsentation zur Verfügung zu stellen. Die Form der Präsentation und der Einsatz angemessener Präsentationstechniken stehen der zu prüfenden Person frei. Die Prüfungszeit für die Präsentation und das Fachgespräch beträgt insgesamt höchstens 45 Minuten. Die Präsentation soll nicht länger als 15 Minuten dauern. Die einzelnen Prüfungsgebiete der praxisbezogenen Aufgabenstellung sind wie folgt zu gewichten:
@@ -344,7 +358,23 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. die beiden Situationsaufgaben nach § 5 Absatz 13,
 
-2. im Handlungsbereich „Spezialisierungsgebiete“ nach § 5 Absatz 14 a)die schriftlichen Präsentationsunterlagen,b)die mündliche Präsentation undc)das Fachgespräch. die schriftlichen Präsentationsunterlagen, die mündliche Präsentation und das Fachgespräch.
+2. im Handlungsbereich „Spezialisierungsgebiete“ nach § 5 Absatz 14
+
+a) die schriftlichen Präsentationsunterlagen,
+
+b) die mündliche Präsentation und
+
+c) das Fachgespräch.
+
+Aus den einzelnen Bewertungen der schriftlichen Präsentationsunterlagen, der mündlichen Präsentation und des Fachgesprächs ist als zusammengefasste Bewertung das gewichtete arithmetische Mittel zu berechnen. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung der schriftlichen Präsentationsunterlagen mit 20 Prozent,
+
+2. die Bewertung der mündlichen Präsentation mit 30 Prozent und
+
+3. die Bewertung des Fachgesprächs mit 50 Prozent.
+
+Aus den Bewertungen für die beiden Situationsaufgaben nach § 5 Absatz 13 und der zusammengefassten Bewertung ist als Bewertung des Prüfungsteils „Handlungsspezifische Qualifikationen“ das arithmetische Mittel zu berechnen.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -354,7 +384,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Prüfungsbereich des Prüfungsteils „Fachrichtungsübergreifende Basisqualifikationen“,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)in jeder der beiden Situationsaufgaben nach § 5 Absatz 13 undb)in der zusammengefassten Bewertung nach § 5 Absatz 14. in jeder der beiden Situationsaufgaben nach § 5 Absatz 13 und in der zusammengefassten Bewertung nach § 5 Absatz 14.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) in jeder der beiden Situationsaufgaben nach § 5 Absatz 13 und
+
+b) in der zusammengefassten Bewertung nach § 5 Absatz 14.
 
 (2) Ist die Prüfung bestanden, so werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
@@ -371,6 +405,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Bewertung für den Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ mit 25 Prozent,
 
 2. die Bewertung für den Prüfungsteil „Handlungsspezifische Qualifikationen“ mit 75 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -408,11 +444,71 @@ Diese Verordnung tritt am 1. Februar 2008 in Kraft. Gleichzeitig tritt die Veror
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2293 – 2294)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2294 – 2295)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -426,11 +522,27 @@ Diese Verordnung tritt am 1. Februar 2008 in Kraft. Gleichzeitig tritt die Veror
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Punkten und Note sowieb)Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten und Note, Benennung dieses Prüfungsteils und Bewertung mit Punkten und Note sowie Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten und Note,
+1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils,b)Benennung der Situationsaufgabe im Handlungsbereich „Technologie der Papier- und Kunststoffverarbeitung“ und Bewertung mit Punkten und Note,c)Benennung der Situationsaufgabe im Handlungsbereich „Führung und Organisation“ und Bewertung mit Punkten und Note,d)Benennung der Aufgabenstellung im Handlungsbereich „Spezialisierungsgebiete“ und Bewertung mit Punkten und Note sowiee)Benennung des Wahlqualifikationsschwerpunkts, Benennung dieses Prüfungsteils, Benennung der Situationsaufgabe im Handlungsbereich „Technologie der Papier- und Kunststoffverarbeitung“ und Bewertung mit Punkten und Note, Benennung der Situationsaufgabe im Handlungsbereich „Führung und Organisation“ und Bewertung mit Punkten und Note, Benennung der Aufgabenstellung im Handlungsbereich „Spezialisierungsgebiete“ und Bewertung mit Punkten und Note sowie Benennung des Wahlqualifikationsschwerpunkts,
+a) Benennung dieses Prüfungsteils und Bewertung mit Punkten und Note sowie
+
+b) Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten und Note,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils,
+
+b) Benennung der Situationsaufgabe im Handlungsbereich „Technologie der Papier- und Kunststoffverarbeitung“ und Bewertung mit Punkten und Note,
+
+c) Benennung der Situationsaufgabe im Handlungsbereich „Führung und Organisation“ und Bewertung mit Punkten und Note,
+
+d) Benennung der Aufgabenstellung im Handlungsbereich „Spezialisierungsgebiete“ und Bewertung mit Punkten und Note sowie
+
+e) Benennung des Wahlqualifikationsschwerpunkts,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

@@ -1,8 +1,4 @@
-# Anordnung des Präsidenten des Bundeseisenbahnvermögens über die
-Ernennung und Entlassung von Beamtinnen und Beamten, über die Übertragung von
-Befugnissen, die Regelung von Zuständigkeiten im Widerspruchsverfahren und die
-Vertretung bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des
-Bundeseisenbahnvermögens
+# Anordnung des Präsidenten des Bundeseisenbahnvermögens über die Ernennung und Entlassung von Beamtinnen und Beamten, über die Übertragung von Befugnissen, die Regelung von Zuständigkeiten im Widerspruchsverfahren und die Vertretung bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundeseisenbahnvermögens
 
 **Abkürzung:** DelegationsAnO BEV
 **Ausfertigungsdatum:** 2005-08-24
@@ -13,8 +9,7 @@ Bundeseisenbahnvermögens
 
 Nach Abschnitt A. I. b) der Delegationsanordnung BMVBW vom 6. Februar 2002 (BGBl. I S. 746), die zuletzt durch die Anordnung vom 10. Januar 2003 (BGBl. I S. 127) geändert worden ist, übertrage ich die Ausübung des Rechtes zur Ernennung und Entlassung der Beamtinnen und Beamten bis zur Besoldungsgruppe A 13 (gehobener Dienst) und der entsprechenden Beamtinnen und Beamten bis zur Anstellung auf die Leiterinnen und Leiter der Dienststellen des Bundeseisenbahnvermögens.
 
-### II. — Übertragung von Befugnissen nach dem Bundesbeamtengesetz und der
-Bundesnebentätigkeitsverordnung
+### II. — Übertragung von Befugnissen nach dem Bundesbeamtengesetz und der Bundesnebentätigkeitsverordnung
 
 Ich übertrage den Dienststellen des Bundeseisenbahnvermögens die Befugnis,
 
@@ -36,12 +31,17 @@ Ich übertrage den Dienststellen des Bundeseisenbahnvermögens die Befugnis,
 
 Ich übertrage den Leiterinnen und Leitern der Dienststellen des Bundeseisenbahnvermögens
 
-1. gegenüber den Beamtinnen und Beamten des einfachen, mittleren und gehobenen Dienstes,a)nach § 33 Abs. 3 Nr. 1 des Bundesdisziplinargesetzes die Befugnis, die Kürzung der Dienstbezüge bis zum Höchstmaß festzusetzen, b)nach § 34 Abs. 2 des Bundesdisziplinargesetzes die Befugnis, Disziplinarklage zu erheben, c)nach § 42 Abs. 1 des Bundesdisziplinargesetzes die Zuständigkeit zum Erlass von Widerspruchsbescheiden, nach § 33 Abs. 3 Nr. 1 des Bundesdisziplinargesetzes die Befugnis, die Kürzung der Dienstbezüge bis zum Höchstmaß festzusetzen, nach § 34 Abs. 2 des Bundesdisziplinargesetzes die Befugnis, Disziplinarklage zu erheben, nach § 42 Abs. 1 des Bundesdisziplinargesetzes die Zuständigkeit zum Erlass von Widerspruchsbescheiden,
+1. gegenüber den Beamtinnen und Beamten des einfachen, mittleren und gehobenen Dienstes,
+
+a) nach § 33 Abs. 3 Nr. 1 des Bundesdisziplinargesetzes die Befugnis, die Kürzung der Dienstbezüge bis zum Höchstmaß festzusetzen,
+
+b) nach § 34 Abs. 2 des Bundesdisziplinargesetzes die Befugnis, Disziplinarklage zu erheben,
+
+c) nach § 42 Abs. 1 des Bundesdisziplinargesetzes die Zuständigkeit zum Erlass von Widerspruchsbescheiden,
 
 2. die Ausübung der Disziplinarbefugnisse gegenüber den Ruhestandsbeamtinnen und Ruhestandsbeamten des einfachen, mittleren und gehobenen Dienstes nach § 84 Satz 1 des Bundesdisziplinargesetzes.
 
-### IV. — Übertragung von Befugnissen nach dem Bundesbesoldungsgesetz und
-ergänzender Bestimmungen
+### IV. — Übertragung von Befugnissen nach dem Bundesbesoldungsgesetz und ergänzender Bestimmungen
 
 (1) Ich übertrage den Leiterinnen und Leitern der Dienststellen des Bundeseisenbahnvermögens die Befugnis,
 
@@ -61,8 +61,7 @@ ergänzender Bestimmungen
 
 (4) Ich übertrage der Dienststelle Südwest des Bundeseisenbahnvermögens die Befugnis, nach Nummer 57.1.15 der Allgemeinen Verwaltungsvorschrift zum Bundesbesoldungsgesetz in Mietzuschussangelegenheiten von Beamtinnen und Beamten, die wegen ihrer Tätigkeit im Grenzverkehr ihren dienstlichen Wohnsitz in einem ausländischen Ort in Grenznähe haben (§ 52 Abs. 3 des Bundesbesoldungsgesetzes), zu entscheiden.
 
-### V. — Übertragung von Befugnissen nach dem Bundesreisekostengesetz,
-Bundesumzugskostengesetz und anderen Vorschriften
+### V. — Übertragung von Befugnissen nach dem Bundesreisekostengesetz, Bundesumzugskostengesetz und anderen Vorschriften
 
 Ich ermächtige die Dienststellen des Bundeseisenbahnvermögens,
 
@@ -74,14 +73,45 @@ Ich ermächtige die Dienststellen des Bundeseisenbahnvermögens,
 
 4. nach § 1 Abs. 2 der Auslandsreisekostenverordnung nach Maßgabe der hierzu erlassenen Bestimmungen Auslandsdienstreisen anzuordnen oder zu genehmigen.
 
-### VI. — Übertragung von Befugnissen nach dem Beamtenversorgungsgesetz
-(BeamtVG) und ergänzenden Vorschriften
+Die Gewährung von Trennungsgeld nach der Trennungsgeldverordnung obliegt den Dienststellen des Bundeseisenbahnvermögens.
+
+### VI. — Übertragung von Befugnissen nach dem Beamtenversorgungsgesetz (BeamtVG) und ergänzenden Vorschriften
 
 (1) Ich übertrage
 
-1. den Dienststellen Mitte, Nord (zugleich auch für den Bereich der Dienststelle Ost), Süd, Südwest und West des Bundeseisenbahnvermögens je für die ihnen zugeordneten Beamtinnen und Beamten sowie Ruhestandsbeamtinnen und Ruhestandsbeamten oder früheren Beamtinnen und früheren Beamten mit Versorgungsbezügena)meine Befugnisse nach § 49 Abs. 1 Satz 1 und Abs. 6 des Beamtenversorgungsgesetzes, soweit nicht in dieser Anordnung etwas anderes bestimmt ist, b)meine Befugnisse nach § 62 Abs. 3 des Beamtenversorgungsgesetzes, c)die Aufgaben des Versorgungsträgers nachaa)dem Gesetz zur Regelung von Härten im Versorgungsausgleich, bb)Artikel 4 des Gesetzes über weitere Maßnahmen auf dem Gebiet des Versorgungsausgleichs, cc)§ 53b Abs. 2 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, d)die Zuständigkeit zur Erstattung von Aufwendungen der Versicherungsträger nach Maßgabe der Versorgungsausgleichs-Erstattungsverordnung, e)die Zuständigkeit für alle sonstigen beamtenversorgungsrechtlichen Entscheidungen und Maßnahmen, soweit nicht durch Rechtsvorschrift oder diese Anordnung eine andere Zuständigkeit festgelegt wird, f)die Befugnis nach § 52 Abs. 2 Satz 3 des Beamtenversorgungsgesetzes, bei Beträgen bis 1.000 Euro von der Rückforderung aus Billigkeitsgründen ganz oder teilweise abzusehen; insoweit erteile ich allgemein meine Zustimmung, meine Befugnisse nach § 49 Abs. 1 Satz 1 und Abs. 6 des Beamtenversorgungsgesetzes, soweit nicht in dieser Anordnung etwas anderes bestimmt ist, meine Befugnisse nach § 62 Abs. 3 des Beamtenversorgungsgesetzes, die Aufgaben des Versorgungsträgers nachaa)dem Gesetz zur Regelung von Härten im Versorgungsausgleich, bb)Artikel 4 des Gesetzes über weitere Maßnahmen auf dem Gebiet des Versorgungsausgleichs, cc)§ 53b Abs. 2 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, dem Gesetz zur Regelung von Härten im Versorgungsausgleich, Artikel 4 des Gesetzes über weitere Maßnahmen auf dem Gebiet des Versorgungsausgleichs, § 53b Abs. 2 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, die Zuständigkeit zur Erstattung von Aufwendungen der Versicherungsträger nach Maßgabe der Versorgungsausgleichs-Erstattungsverordnung, die Zuständigkeit für alle sonstigen beamtenversorgungsrechtlichen Entscheidungen und Maßnahmen, soweit nicht durch Rechtsvorschrift oder diese Anordnung eine andere Zuständigkeit festgelegt wird, die Befugnis nach § 52 Abs. 2 Satz 3 des Beamtenversorgungsgesetzes, bei Beträgen bis 1.000 Euro von der Rückforderung aus Billigkeitsgründen ganz oder teilweise abzusehen; insoweit erteile ich allgemein meine Zustimmung,
+1. den Dienststellen Mitte, Nord (zugleich auch für den Bereich der Dienststelle Ost), Süd, Südwest und West des Bundeseisenbahnvermögens je für die ihnen zugeordneten Beamtinnen und Beamten sowie Ruhestandsbeamtinnen und Ruhestandsbeamten oder früheren Beamtinnen und früheren Beamten mit Versorgungsbezügen
 
-2. der Dienststelle Ost des Bundeseisenbahnvermögens die Zuständigkeita)für die Anerkennung von Dienstunfällen nach § 45 Abs. 3 Satz 2 des Beamtenversorgungsgesetzes und die Klärung der Frage, ob der Unfall vorsätzlich herbeigeführt worden ist, sowie für Entscheidungen nach § 44 Abs. 2 Satz 1 des Beamtenversorgungsgesetzes, b)für die Bewilligung von Unfallfürsorgeleistungen nach den §§ 32 bis 35 und §§ 43, 43a des Beamtenversorgungsgesetzes, c)für die Anordnung einer Untersuchung durch einen von ihr bestimmten Arzt zur Neufestsetzung des Unfallausgleichs nach § 35 Abs. 3 Satz 2 des Beamtenversorgungsgesetzes, d)für die Anordnung einer Untersuchung durch einen von ihr bestimmten Arzt zur Nachprüfung des Grades der Minderung der Erwerbsfähigkeit nach § 38 Abs. 6 Satz 2 des Beamtenversorgungsgesetzes, e)für die Gewährung einer Billigkeitszuwendung nach den "Richtlinien für Billigkeitszuwendungen bei Sachschäden, die im Dienst entstanden sind", f)für die Erstattung von Sachschäden in den Fällen, in denen ein gesetzlicher Erstattungsanspruch besteht. für die Anerkennung von Dienstunfällen nach § 45 Abs. 3 Satz 2 des Beamtenversorgungsgesetzes und die Klärung der Frage, ob der Unfall vorsätzlich herbeigeführt worden ist, sowie für Entscheidungen nach § 44 Abs. 2 Satz 1 des Beamtenversorgungsgesetzes, für die Bewilligung von Unfallfürsorgeleistungen nach den §§ 32 bis 35 und §§ 43, 43a des Beamtenversorgungsgesetzes, für die Anordnung einer Untersuchung durch einen von ihr bestimmten Arzt zur Neufestsetzung des Unfallausgleichs nach § 35 Abs. 3 Satz 2 des Beamtenversorgungsgesetzes, für die Anordnung einer Untersuchung durch einen von ihr bestimmten Arzt zur Nachprüfung des Grades der Minderung der Erwerbsfähigkeit nach § 38 Abs. 6 Satz 2 des Beamtenversorgungsgesetzes, für die Gewährung einer Billigkeitszuwendung nach den "Richtlinien für Billigkeitszuwendungen bei Sachschäden, die im Dienst entstanden sind", für die Erstattung von Sachschäden in den Fällen, in denen ein gesetzlicher Erstattungsanspruch besteht.
+a) meine Befugnisse nach § 49 Abs. 1 Satz 1 und Abs. 6 des Beamtenversorgungsgesetzes, soweit nicht in dieser Anordnung etwas anderes bestimmt ist,
+
+b) meine Befugnisse nach § 62 Abs. 3 des Beamtenversorgungsgesetzes,
+
+c) die Aufgaben des Versorgungsträgers nach
+
+aa) dem Gesetz zur Regelung von Härten im Versorgungsausgleich,
+
+bb) Artikel 4 des Gesetzes über weitere Maßnahmen auf dem Gebiet des Versorgungsausgleichs,
+
+cc) § 53b Abs. 2 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+d) die Zuständigkeit zur Erstattung von Aufwendungen der Versicherungsträger nach Maßgabe der Versorgungsausgleichs-Erstattungsverordnung,
+
+e) die Zuständigkeit für alle sonstigen beamtenversorgungsrechtlichen Entscheidungen und Maßnahmen, soweit nicht durch Rechtsvorschrift oder diese Anordnung eine andere Zuständigkeit festgelegt wird,
+
+f) die Befugnis nach § 52 Abs. 2 Satz 3 des Beamtenversorgungsgesetzes, bei Beträgen bis 1.000 Euro von der Rückforderung aus Billigkeitsgründen ganz oder teilweise abzusehen; insoweit erteile ich allgemein meine Zustimmung,
+
+2. der Dienststelle Ost des Bundeseisenbahnvermögens die Zuständigkeit
+
+a) für die Anerkennung von Dienstunfällen nach § 45 Abs. 3 Satz 2 des Beamtenversorgungsgesetzes und die Klärung der Frage, ob der Unfall vorsätzlich herbeigeführt worden ist, sowie für Entscheidungen nach § 44 Abs. 2 Satz 1 des Beamtenversorgungsgesetzes,
+
+b) für die Bewilligung von Unfallfürsorgeleistungen nach den §§ 32 bis 35 und §§ 43, 43a des Beamtenversorgungsgesetzes,
+
+c) für die Anordnung einer Untersuchung durch einen von ihr bestimmten Arzt zur Neufestsetzung des Unfallausgleichs nach § 35 Abs. 3 Satz 2 des Beamtenversorgungsgesetzes,
+
+d) für die Anordnung einer Untersuchung durch einen von ihr bestimmten Arzt zur Nachprüfung des Grades der Minderung der Erwerbsfähigkeit nach § 38 Abs. 6 Satz 2 des Beamtenversorgungsgesetzes,
+
+e) für die Gewährung einer Billigkeitszuwendung nach den "Richtlinien für Billigkeitszuwendungen bei Sachschäden, die im Dienst entstanden sind",
+
+f) für die Erstattung von Sachschäden in den Fällen, in denen ein gesetzlicher Erstattungsanspruch besteht.
 
 (2) Ich behalte mir vor,
 
@@ -111,8 +141,7 @@ Ich übertrage den Dienststellen des Bundeseisenbahnvermögens die Befugnis,
 
 9. nach dem Rundschreiben des Bundesministeriums des Innern vom 29. November 1999 - DI 3-211 481/1 - über die Gewährung von Rechtsschutz in Strafsachen für Bundesbedienstete über die Gewährung von Rechtsschutz für die Beamtinnen und Beamten des einfachen, mittleren und gehobenen Dienstes und vergleichbare Arbeitnehmerinnen und Arbeitnehmer zu entscheiden.
 
-### VIII. — Regelung von Zuständigkeiten in Widerspruchsverfahren in
-Beamtenangelegenheiten
+### VIII. — Regelung von Zuständigkeiten in Widerspruchsverfahren in Beamtenangelegenheiten
 
 Ich übertrage den Leiterinnen und Leitern der Dienststellen des Bundeseisenbahnvermögens die Befugnis, nach § 172 des Bundesbeamtengesetzes in Verbindung mit § 126 Abs. 3 Nr. 2 des Beamtenrechtsrahmengesetzes über den Widerspruch von Beamtinnen und Beamten, Ruhestandsbeamtinnen und Ruhestandsbeamten, der früheren Beamtinnen und früheren Beamten oder von Hinterbliebenen gegen den Erlass oder die Ablehnung eines Verwaltungsaktes zu entscheiden, soweit sie oder Stellen der privatisierten Unternehmen im Bahnreformbereich zum Erlass oder zur Ablehnung des Verwaltungsaktes zuständig waren.
 

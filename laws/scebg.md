@@ -8,6 +8,90 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Zielsetzung des Gesetzes |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Geltungsbereich |
+| Teil 2 |  |
+| Beteiligung der Arbeitnehmer in einer Europäischen Genossenschaft, die durch mindestens zwei juristische Personen oder durch Umwandlung gegründet wird |  |
+| Kapitel 1 |  |
+| Bildung und Zusammensetzung des besonderen Verhandlungsgremiums |  |
+| § 4 | Information der Leitungen |
+| § 5 | Zusammensetzung des besonderen Verhandlungsgremiums |
+| § 6 | Persönliche Voraussetzungen der auf das Inland entfallenden Mitglieder des besonderen Verhandlungsgremiums |
+| § 7 | Verteilung der auf das Inland entfallenden Sitze des besonderen Verhandlungsgremiums |
+| Kapitel 2 |  |
+| Wahlgremium |  |
+| § 8 | Zusammensetzung des Wahlgremiums; Urwahl |
+| § 9 | Einberufung des Wahlgremiums |
+| § 10 | Wahl der Mitglieder des besonderen Verhandlungsgremiums |
+| Kapitel 3 |  |
+| Verhandlungsverfahren |  |
+| § 11 | Information über die Mitglieder des besonderen Verhandlungsgremiums |
+| § 12 | Sitzungen, Geschäftsordnung |
+| § 13 | Zusammenarbeit zwischen besonderem Verhandlungsgremium und Leitungen |
+| § 14 | Sachverständige und Vertreter von geeigneten außenstehenden Organisationen |
+| § 15 | Beschlussfassung im besonderen Verhandlungsgremium |
+| § 16 | Nichtaufnahme oder Abbruch der Verhandlungen |
+| § 17 | Niederschrift |
+| § 18 | Wiederaufnahme der Verhandlungen |
+| § 19 | Kosten des besonderen Verhandlungsgremiums |
+| § 20 | Dauer der Verhandlungen |
+| Kapitel 4 |  |
+| Beteiligung der Arbeitnehmer kraft Vereinbarung |  |
+| § 21 | Inhalt der Vereinbarung |
+| Kapitel 5 |  |
+| Beteiligung der Arbeitnehmer kraft Gesetzes |  |
+| Abschnitt 1 |  |
+| SCE-Betriebsrat kraft Gesetzes |  |
+| Unterabschnitt 1 |  |
+| Bildung und Geschäftsführung |  |
+| § 22 | Voraussetzung |
+| § 23 | Errichtung des SCE-Betriebsrats |
+| § 24 | Sitzungen und Beschlüsse |
+| § 25 | Prüfung der Zusammensetzung des SCE-Betriebsrats |
+| § 26 | Beschluss zur Aufnahme von Neuverhandlungen |
+| Unterabschnitt 2 |  |
+| Aufgaben |  |
+| § 27 | Zuständigkeiten des SCE-Betriebsrats |
+| § 28 | Jährliche Unterrichtung und Anhörung |
+| § 29 | Unterrichtung und Anhörung über außergewöhnliche Umstände |
+| § 30 | Information durch den SCE-Betriebsrat |
+| Unterabschnitt 3 |  |
+| Freistellung und Kosten |  |
+| § 31 | Fortbildung |
+| § 32 | Sachverständige |
+| § 33 | Kosten und Sachaufwand |
+| Abschnitt 2 |  |
+| Mitbestimmung kraft Gesetzes |  |
+| § 34 | Besondere Voraussetzungen |
+| § 35 | Umfang der Mitbestimmung |
+| § 36 | Sitzverteilung und Bestellung |
+| § 37 | Abberufung und Anfechtung |
+| § 38 | Rechtsstellung; Innere Ordnung |
+| Abschnitt 3 |  |
+| Tendenzschutz |  |
+| § 39 | Tendenzunternehmen |
+| Teil 3 |  |
+| Beteiligung der Arbeitnehmer in einer Europäischen Genossenschaft, an deren Gründung natürliche Personen beteiligt sind |  |
+| § 40 | Gründung einer Europäischen Genossenschaft durch mindestens zwei juristische Personen zusammen mit natürlichen Personen |
+| § 41 | Gründung einer Europäischen Genossenschaft durch ausschließlich natürliche Personen oder durch nur eine juristische Person zusammen mit natürlichen Personen |
+| Teil 4 |  |
+| Grundsätze der Zusammenarbeit und Schutzbestimmungen |  |
+| § 42 | Vertrauensvolle Zusammenarbeit |
+| § 43 | Geheimhaltung; Vertraulichkeit |
+| § 44 | Schutz der Arbeitnehmervertreter |
+| § 45 | Missbrauchsverbot |
+| § 46 | Errichtungs- und Tätigkeitsschutz |
+| Teil 5 |  |
+| Straf- und Bußgeldvorschriften; Schlussbestimmung |  |
+| § 47 | Strafvorschriften |
+| § 48 | Bußgeldvorschriften |
+| § 49 | Geltung nationalen Rechts |
+| § 50 | Sonderregelung aus Anlass der COVID-19-Pandemie |
+
 ## Teil 1: Allgemeine Vorschriften
 
 ### § 1 — Zielsetzung des Gesetzes
@@ -56,8 +140,7 @@
 
 (2) Mitgliedstaaten im Sinn dieses Gesetzes sind die Mitgliedstaaten der Europäischen Union und die anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum.
 
-## Kapitel 1: Bildung und Zusammensetzung des besonderen 
-Verhandlungsgremiums
+## Kapitel 1: Bildung und Zusammensetzung des besonderen Verhandlungsgremiums
 
 ### § 4 — Information der Leitungen
 
@@ -87,8 +170,7 @@ Verhandlungsgremiums
 
 (5) Treten während der Tätigkeitsdauer des besonderen Verhandlungsgremiums solche Änderungen in der Struktur oder Arbeitnehmerzahl der beteiligten juristischen Personen, der betroffenen Tochtergesellschaften oder der betroffenen Betriebe ein, dass sich die konkrete Zusammensetzung des besonderen Verhandlungsgremiums ändern würde, so ist das besondere Verhandlungsgremium entsprechend neu zusammenzusetzen. Über solche Änderungen haben die zuständigen Leitungen unverzüglich das besondere Verhandlungsgremium zu informieren. § 4 gilt entsprechend.
 
-### § 6 — Persönliche Voraussetzungen der auf das Inland entfallenden
-Mitglieder des besonderen Verhandlungsgremiums
+### § 6 — Persönliche Voraussetzungen der auf das Inland entfallenden Mitglieder des besonderen Verhandlungsgremiums
 
 (1) Die persönlichen Voraussetzungen der Mitglieder des besonderen Verhandlungsgremiums richten sich nach den jeweiligen Bestimmungen der Mitgliedstaaten, in denen sie gewählt oder bestellt werden.
 
@@ -98,8 +180,7 @@ Mitglieder des besonderen Verhandlungsgremiums
 
 (4) Gehören dem besonderen Verhandlungsgremium mehr als sechs Mitglieder aus dem Inland an, ist mindestens jedes siebte Mitglied ein leitender Angestellter.
 
-### § 7 — Verteilung der auf das Inland entfallenden Sitze des besonderen
-Verhandlungsgremiums
+### § 7 — Verteilung der auf das Inland entfallenden Sitze des besonderen Verhandlungsgremiums
 
 (1) Die Wahl oder Bestellung der Mitglieder des besonderen Verhandlungsgremiums nach § 5 erfolgt nach den jeweiligen Bestimmungen der Mitgliedstaaten.
 
@@ -169,8 +250,7 @@ Verhandlungsgremiums
 
 (2) Die Leitungen haben dem besonderen Verhandlungsgremium rechtzeitig alle erforderlichen Auskünfte zu erteilen und die erforderlichen Unterlagen zur Verfügung zu stellen. Das besondere Verhandlungsgremium ist insbesondere über das Gründungsvorhaben und den Verlauf des Verfahrens bis zur Eintragung der Europäischen Genossenschaft zu unterrichten. Zeitpunkt, Häufigkeit und Ort der Verhandlungen werden zwischen den Leitungen und dem besonderen Verhandlungsgremium einvernehmlich festgelegt.
 
-### § 14 — Sachverständige und Vertreter von geeigneten außenstehenden
-Organisationen
+### § 14 — Sachverständige und Vertreter von geeigneten außenstehenden Organisationen
 
 (1) Das besondere Verhandlungsgremium kann bei den Verhandlungen Sachverständige seiner Wahl, zu denen auch Vertreter von einschlägigen Gewerkschaftsorganisationen auf Gemeinschaftsebene zählen können, hinzuziehen, um sich von ihnen bei seiner Arbeit unterstützen zu lassen. Diese Sachverständigen können, wenn das besondere Verhandlungsgremium es wünscht, an den Verhandlungen in beratender Funktion teilnehmen.
 
@@ -213,6 +293,8 @@ In eine Niederschrift, die vom Vorsitzenden und einem weiteren Mitglied des beso
 2. ein Beschluss über die Nichtaufnahme oder den Abbruch der Verhandlungen nach § 16 Abs. 1 und
 
 3. die jeweiligen Mehrheiten, mit denen die Beschlüsse gefasst worden sind.
+
+Eine Abschrift der Niederschrift ist den Leitungen zu übermitteln.
 
 ### § 18 — Wiederaufnahme der Verhandlungen
 
@@ -390,9 +472,17 @@ Die durch die Bildung und Tätigkeit des SCE-Betriebsrats und des geschäftsfüh
 
 1. im Fall einer durch Umwandlung gegründeten Europäischen Genossenschaft, wenn in der Genossenschaft vor der Umwandlung Bestimmungen über die Mitbestimmung der Arbeitnehmer im Aufsichts- oder Verwaltungsorgan galten,
 
-2. im Fall einer durch Verschmelzung gegründeten Europäischen Genossenschaft, wenna)vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten Genossenschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 25 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten oder b)vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten Genossenschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 25 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst, vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten Genossenschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 25 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten oder vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten Genossenschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 25 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst,
+2. im Fall einer durch Verschmelzung gegründeten Europäischen Genossenschaft, wenn
 
-3. im Fall einer auf andere Weise gegründeten Europäischen Genossenschaft, wenna)vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten juristischen Personen eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 50 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten oder b)vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten juristischen Personen eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 50 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst. vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten juristischen Personen eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 50 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten oder vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten juristischen Personen eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 50 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst.
+a) vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten Genossenschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 25 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten oder
+
+b) vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten Genossenschaften eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 25 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst,
+
+3. im Fall einer auf andere Weise gegründeten Europäischen Genossenschaft, wenn
+
+a) vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten juristischen Personen eine oder mehrere Formen der Mitbestimmung bestanden und sich auf mindestens 50 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten oder
+
+b) vor der Eintragung der Europäischen Genossenschaft in einer oder mehreren der beteiligten juristischen Personen eine oder mehrere Formen der Mitbestimmung bestanden und sich auf weniger als 50 Prozent der Gesamtzahl der bei ihnen und den betroffenen Tochtergesellschaften beschäftigten Arbeitnehmer erstreckten und das besondere Verhandlungsgremium einen entsprechenden Beschluss fasst.
 
 (2) Bestand in den Fällen des Absatzes 1 Nr. 2 und 3 mehr als eine Form der Mitbestimmung im Sinn des § 2 Abs. 12 in den verschiedenen beteiligten juristischen Personen, entscheidet das besondere Verhandlungsgremium, welche von ihnen in der Europäischen Genossenschaft eingeführt wird. Wenn das besondere Verhandlungsgremium keinen solchen Beschluss fasst und eine inländische juristische Person, deren Arbeitnehmern Mitbestimmungsrechte zustehen, an der Gründung der Europäischen Genossenschaft beteiligt ist, ist die Mitbestimmung nach § 2 Abs. 12 Nr. 1 maßgeblich. Ist keine inländische juristische Person, deren Arbeitnehmern Mitbestimmungsrechte zustehen, beteiligt, findet die Form der Mitbestimmung nach § 2 Abs. 12 Anwendung, die sich auf die höchste Zahl der in den beteiligten juristischen Personen beschäftigten Arbeitnehmer erstreckt.
 
@@ -426,6 +516,8 @@ Die durch die Bildung und Tätigkeit des SCE-Betriebsrats und des geschäftsfüh
 
 4. für ein Mitglied nach § 6 Abs. 4 der Sprecherausschuss, der das Mitglied vorgeschlagen hat.
 
+Für das Abberufungsverfahren gelten die §§ 8 bis 10 entsprechend mit der Maßgabe, dass an die Stelle der beteiligten juristischen Personen, betroffenen Tochtergesellschaften und betroffenen Betriebe die Europäische Genossenschaft, ihre Tochtergesellschaften und ihre Betriebe treten; abweichend von § 8 Abs. 5 und § 10 Abs. 1 Satz 3 bedarf der Beschluss einer Mehrheit von drei Vierteln der abgegebenen Stimmen. Die Arbeitnehmervertreter sind von der Generalversammlung der Europäischen Genossenschaft abzuberufen.
+
 (2) Die Wahl eines Mitglieds oder eines Ersatzmitglieds der Arbeitnehmer aus dem Inland im Aufsichts- oder Verwaltungsorgan der Europäischen Genossenschaft kann angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, dass durch den Verstoß das Wahlergebnis nicht geändert oder beeinflusst werden konnte. Zur Anfechtung berechtigt sind die in Absatz 1 Satz 2 Genannten, der SCE-Betriebsrat und die Leitung der Europäischen Genossenschaft. Die Klage muss innerhalb eines Monats nach dem Bestellungsbeschluss der Generalversammlung erhoben werden.
 
 ### § 38 — Rechtsstellung; Innere Ordnung
@@ -446,19 +538,17 @@ Die durch die Bildung und Tätigkeit des SCE-Betriebsrats und des geschäftsfüh
 
 2. Zwecken der Berichterstattung oder Meinungsäußerung, auf die Artikel 5 Abs. 1 Satz 2 des Grundgesetzes anzuwenden ist,
 
+dient, findet Abschnitt 2 keine Anwendung.
+
 (2) Eine Unterrichtung und Anhörung beschränkt sich auf die Gegenstände des § 28 Abs. 2 Nr. 5 bis 10 und des § 29 und erfolgt nur über den Ausgleich oder die Milderung der wirtschaftlichen Nachteile, die den Arbeitnehmern infolge der Unternehmens- oder Betriebsänderung entstehen.
 
-## Teil 3: Beteiligung der Arbeitnehmer in einer Europäischen 
-Genossenschaft, an deren Gründung natürliche Personen beteiligt sind
+## Teil 3: Beteiligung der Arbeitnehmer in einer Europäischen Genossenschaft, an deren Gründung natürliche Personen beteiligt sind
 
-### § 40 — Gründung einer Europäischen Genossenschaft durch mindestens zwei
-juristische Personen zusammen mit natürlichen Personen
+### § 40 — Gründung einer Europäischen Genossenschaft durch mindestens zwei juristische Personen zusammen mit natürlichen Personen
 
 Erfolgt die Gründung einer Europäischen Genossenschaft durch mindestens zwei juristische Personen zusammen mit natürlichen Personen, finden die §§ 1 bis 39 entsprechende Anwendung.
 
-### § 41 — Gründung einer Europäischen Genossenschaft durch ausschließlich
-natürliche Personen oder durch nur eine juristische Person zusammen mit
-natürlichen Personen
+### § 41 — Gründung einer Europäischen Genossenschaft durch ausschließlich natürliche Personen oder durch nur eine juristische Person zusammen mit natürlichen Personen
 
 (1) Wird eine Europäische Genossenschaft ausschließlich von natürlichen Personen oder von nur einer juristischen Person zusammen mit natürlichen Personen gegründet und sind bei den beteiligten natürlichen Personen und in der beteiligten juristischen Person sowie den betroffenen Tochtergesellschaften und betroffenen Betrieben vor der Gründung insgesamt mindestens 50 Arbeitnehmer beschäftigt, die aus mehreren Mitgliedstaaten kommen, finden die §§ 1 bis 39 entsprechende Anwendung.
 
@@ -468,11 +558,15 @@ natürlichen Personen
 
 2. auf inländische Tochtergesellschaften und Betriebe einer Europäischen Genossenschaft die entsprechenden inländischen Regelungen
 
+Anwendung.
+
 (3) Auf eine nach Absatz 2 gegründete Europäische Genossenschaft finden die §§ 1 bis 39 entsprechende Anwendung, wenn
 
 1. mindestens ein Drittel der Gesamtzahl der Arbeitnehmer der Europäischen Genossenschaft, ihrer Tochtergesellschaften und ihrer Betriebe, die aus mehreren Mitgliedstaaten kommen, einen entsprechenden Antrag stellt oder
 
 2. in der Europäischen Genossenschaft, ihren Tochtergesellschaften und ihren Betrieben die Gesamtzahl von 50 Arbeitnehmern, die aus mehreren Mitgliedstaaten kommen, erreicht oder überschritten wird.
+
+In diesen Fällen erfolgt die entsprechende Anwendung mit der Maßgabe, dass an die Stelle der beteiligten juristischen Personen, betroffenen Tochtergesellschaften und betroffenen Betriebe die Europäische Genossenschaft, ihre Tochtergesellschaften und ihre Betriebe treten.
 
 (4) Wird der Sitz einer Europäischen Genossenschaft, in der Bestimmungen über die Mitbestimmung der Arbeitnehmer im Aufsichts- oder Verwaltungsorgan gelten, von einem Mitgliedstaat in einen anderen verlegt, ist den Arbeitnehmern nach der Sitzverlegung mindestens dasselbe Niveau an Mitbestimmungsrechten zu gewährleisten.
 
@@ -525,6 +619,8 @@ Bei der Wahrnehmung ihrer Aufgaben genießen die
 3. Arbeitnehmervertreter, die in sonstiger Weise bei einem Verfahren zur Unterrichtung und Anhörung mitwirken, und
 
 4. Arbeitnehmervertreter im Aufsichts- oder Verwaltungsorgan der Europäischen Genossenschaft,
+
+die Beschäftigte der Europäischen Genossenschaft, ihrer Tochtergesellschaften oder ihrer Betriebe oder einer der beteiligten juristischen Personen, betroffenen Tochtergesellschaften oder betroffenen Betriebe sind, den gleichen Schutz und die gleichen Sicherheiten wie die Arbeitnehmervertreter nach den Gesetzen und Gepflogenheiten des Mitgliedstaats, in dem sie beschäftigt sind. Dies gilt insbesondere für den Kündigungsschutz, die Teilnahme an den Sitzungen der jeweiligen in Satz 1 genannten Gremien und die Entgeltfortzahlung.
 
 ### § 45 — Missbrauchsverbot
 

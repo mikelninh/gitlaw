@@ -3,6 +3,7 @@
 **Abkürzung:** MBPolVDVDV
 **Ausfertigungsdatum:** 2020-03-06
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 7 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-6-20 v. 19.12.2001 I 3882 (AP-mDBGSV)
 
 ---
 
@@ -54,6 +55,8 @@ Der Vorbereitungsdienst hat insbesondere zum Ziel,
 
 2. zwei Beamtinnen oder zwei Beamten, die mindestens ein Amt der Besoldungsgruppe A 8 innehaben.
 
+Höchstens ein Mitglied der Auswahlkommission kann eine vergleichbare Arbeitnehmerin oder ein vergleichbarer Arbeitnehmer sein. Der Beamtin oder dem Beamten nach Satz 1 Nummer 1 muss laufbahnrechtlich ein Amt der Besoldungsgruppe A 13 (gehobener Dienst) verliehen werden können. Mindestens zwei Mitglieder der Auswahlkommission sollen dem Polizeivollzugsdienst in der Bundespolizei angehören.
+
 (3) Die Mitglieder der Auswahlkommission werden auf Vorschlag der Bundespolizeiakademie vom Bundespolizeipräsidium bestellt. Die Bestellung erfolgt für vier Jahre. Wiederbestellung ist zulässig.
 
 (4) Die Mitglieder der Auswahlkommission sind bei ihren Entscheidungen unabhängig und nicht weisungsgebunden.
@@ -82,7 +85,13 @@ Das Auswahlverfahren besteht aus den folgenden Teilen:
 
 4. die Mindestanforderungen für die einzelnen sportlichen Leistungstests der Prüfung der körperlichen Leistungsfähigkeit sowie
 
-5. die jeweilige Mindestpunktzahl, die erforderlich ist a)für das Bestehen eines einzelnen Teilabschnitts des schriftlichen oder des mündlichen Teils,b)für das Bestehen der Prüfung der körperlichen Leistungsfähigkeit undc)für das Bestehen des gesamten Auswahlverfahrens. für das Bestehen eines einzelnen Teilabschnitts des schriftlichen oder des mündlichen Teils, für das Bestehen der Prüfung der körperlichen Leistungsfähigkeit und für das Bestehen des gesamten Auswahlverfahrens.
+5. die jeweilige Mindestpunktzahl, die erforderlich ist
+
+a) für das Bestehen eines einzelnen Teilabschnitts des schriftlichen oder des mündlichen Teils,
+
+b) für das Bestehen der Prüfung der körperlichen Leistungsfähigkeit und
+
+c) für das Bestehen des gesamten Auswahlverfahrens.
 
 (2) Die Festlegungen können vor dem Beginn des Auswahlverfahrens oder vor jedem Teil erfolgen.
 
@@ -190,6 +199,28 @@ Das Auswahlverfahren besteht aus den folgenden Teilen:
 
 ### § 16 — Bewertung
 
+(1) Eine Leistung, die in der Ausbildung, in der Zwischenprüfung oder in der Laufbahnprüfung erbracht wird, ist wie folgt zu bewerten:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte oder Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 93,70 bis 100,00 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 87,50 bis 93,69 | 14 |  |  |
+| 3 | 83,40 bis 87,49 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 79,20 bis 83,39 | 12 |  |  |
+| 5 | 75,00 bis 79,19 | 11 |  |  |
+| 6 | 70,90 bis 74,99 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 66,70 bis 70,89 | 9 |  |  |
+| 8 | 62,50 bis 66,69 | 8 |  |  |
+| 9 | 58,40 bis 62,49 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 54,20 bis 58,39 | 6 |  |  |
+| 11 | 50,00 bis 54,19 | 5 |  |  |
+| 12 | 41,70 bis 49,99 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 33,40 bis 41,69 | 3 |  |  |
+| 14 | 25,00 bis 33,39 | 2 |  |  |
+| 15 | 12,50 bis 24,99 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 0,00 bis 12,49 | 0 |  |  |
+
 (2) Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt.
 
 (3) Wenn eine Leistung von mehr als einer oder einem Prüfenden bewertet wird oder wenn die Bewertungen mehrerer Leistungen zu einer Bewertung zusammengefasst werden, wird als Bewertung eine Rangpunktzahl berechnet.
@@ -252,9 +283,33 @@ Die Bundespolizeiakademie bestimmt die Zeiten des Erholungsurlaubs.
 
 (2) Die Grundausbildung umfasst
 
-1. die theoretische Ausbildung in den Fächern a)Staats- und Verfassungsrecht, politische Bildung,b)Einsatzrecht, Verkehrsrecht,c)Recht des öffentlichen Dienstes,d)Führungslehre und Psychologie,e)Einsatzlehre, Polizeidienstkunde, Verkehrslehre,f)Kriminalistik,g)Deutsch undh)Englisch, Staats- und Verfassungsrecht, politische Bildung, Einsatzrecht, Verkehrsrecht, Recht des öffentlichen Dienstes, Führungslehre und Psychologie, Einsatzlehre, Polizeidienstkunde, Verkehrslehre, Kriminalistik, Deutsch und Englisch,
+1. die theoretische Ausbildung in den Fächern
 
-2. die praktische Ausbildung in den Fächern a)Einsatzausbildung,b)Polizeitraining,c)Polizeitechnik undd)polizeispezifische Erste Hilfe sowie Einsatzausbildung, Polizeitraining, Polizeitechnik und polizeispezifische Erste Hilfe sowie
+a) Staats- und Verfassungsrecht, politische Bildung,
+
+b) Einsatzrecht, Verkehrsrecht,
+
+c) Recht des öffentlichen Dienstes,
+
+d) Führungslehre und Psychologie,
+
+e) Einsatzlehre, Polizeidienstkunde, Verkehrslehre,
+
+f) Kriminalistik,
+
+g) Deutsch und
+
+h) Englisch,
+
+2. die praktische Ausbildung in den Fächern
+
+a) Einsatzausbildung,
+
+b) Polizeitraining,
+
+c) Polizeitechnik und
+
+d) polizeispezifische Erste Hilfe sowie
 
 3. Berufsethik.
 
@@ -276,9 +331,31 @@ Die Bundespolizeiakademie bestimmt die Zeiten des Erholungsurlaubs.
 
 (2) Die weitere Ausbildung umfasst
 
-1. in der theoretischen Ausbildung die Fächer a)Staats- und Verfassungsrecht, politische Bildung,b)Einsatzrecht, Verkehrsrecht,c)Recht des öffentlichen Dienstes,d)Führungslehre und Psychologie,e)Einsatzlehre, Polizeidienstkunde, Verkehrslehre,f)Kriminalistik,g)Deutsch undh)Englisch, Staats- und Verfassungsrecht, politische Bildung, Einsatzrecht, Verkehrsrecht, Recht des öffentlichen Dienstes, Führungslehre und Psychologie, Einsatzlehre, Polizeidienstkunde, Verkehrslehre, Kriminalistik, Deutsch und Englisch,
+1. in der theoretischen Ausbildung die Fächer
 
-2. in der praktischen Ausbildung die Fächer a)Einsatzausbildung,b)Polizeitraining undc)Polizeitechnik, Einsatzausbildung, Polizeitraining und Polizeitechnik,
+a) Staats- und Verfassungsrecht, politische Bildung,
+
+b) Einsatzrecht, Verkehrsrecht,
+
+c) Recht des öffentlichen Dienstes,
+
+d) Führungslehre und Psychologie,
+
+e) Einsatzlehre, Polizeidienstkunde, Verkehrslehre,
+
+f) Kriminalistik,
+
+g) Deutsch und
+
+h) Englisch,
+
+2. in der praktischen Ausbildung die Fächer
+
+a) Einsatzausbildung,
+
+b) Polizeitraining und
+
+c) Polizeitechnik,
 
 3. praktische Verwendungen in den Einsatzdienststellen der Bundespolizei sowie
 
@@ -304,7 +381,21 @@ Die Bundespolizeiakademie bestimmt die Zeiten des Erholungsurlaubs.
 
 (2) Der Laufbahnlehrgang umfasst
 
-1. in der theoretischen Ausbildung die Fächer a)Staats- und Verfassungsrecht, politische Bildung,b)Einsatzrecht, Verkehrsrecht,c)Recht des öffentlichen Dienstes,d)Führungslehre und Psychologie,e)Einsatzlehre, Polizeidienstkunde, Verkehrslehre,f)Kriminalistik undg)Englisch sowie Staats- und Verfassungsrecht, politische Bildung, Einsatzrecht, Verkehrsrecht, Recht des öffentlichen Dienstes, Führungslehre und Psychologie, Einsatzlehre, Polizeidienstkunde, Verkehrslehre, Kriminalistik und Englisch sowie
+1. in der theoretischen Ausbildung die Fächer
+
+a) Staats- und Verfassungsrecht, politische Bildung,
+
+b) Einsatzrecht, Verkehrsrecht,
+
+c) Recht des öffentlichen Dienstes,
+
+d) Führungslehre und Psychologie,
+
+e) Einsatzlehre, Polizeidienstkunde, Verkehrslehre,
+
+f) Kriminalistik und
+
+g) Englisch sowie
 
 2. in der praktischen Ausbildung das Fach Polizeitraining.
 
@@ -376,6 +467,8 @@ Für die Organisation und Durchführung der Zwischenprüfung ist das Prüfungsam
 
 3. einer Beamtin oder einem Beamten, die oder der mindestens ein Amt der Besoldungsgruppe A 9 innehat, als Prüfender oder Prüfendem.
 
+Zu Mitgliedern einer Prüfungskommission können auch Tarifbeschäftigte bestellt werden, sofern sie über eine entsprechende Qualifikation verfügen.
+
 (2) Mindestens vier Mitglieder einer Prüfungskommission sollen dem Polizeivollzugsdienst in der Bundespolizei angehören.
 
 (3) Die fachlichen Anforderungen an die Mitglieder der Prüfungskommissionen bestimmt das Prüfungsamt.
@@ -399,6 +492,8 @@ Die Zwischenprüfung besteht aus
 2. einer mündlichen Prüfung und
 
 3. einer praktischen Prüfung.
+
+Die Bundespolizeiakademie kann mit Zustimmung des Bundespolizeipräsidiums festlegen, dass bis zum 31. Dezember 2024 in der Zwischenprüfung die praktische Prüfung entfällt.
 
 ### § 34 — Gegenstand und Durchführung der schriftlichen Prüfung
 
@@ -448,19 +543,33 @@ Die schriftliche Prüfung der Zwischenprüfung hat bestanden, wer in mindestens 
 
 1. die schriftliche Prüfung der Zwischenprüfung bestanden hat und
 
-2. in der Grundausbildung in den Fächern Polizeitraining und polizeispezifische Erste Hilfe a)jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oderb)die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird. jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+2. in der Grundausbildung in den Fächern Polizeitraining und polizeispezifische Erste Hilfe
+
+a) jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder
+
+b) die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
 
 (1a) Ist festgelegt worden, dass die praktische Prüfung der Zwischenprüfung entfällt, so ist zur mündlichen Prüfung der Zwischenprüfung zugelassen, wer
 
 1. die schriftliche Prüfung der Zwischenprüfung bestanden hat und
 
-2. in der Grundausbildung in den Fächern Polizeitraining und polizeispezifische Erste Hilfe a)jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oderb)die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird. jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+2. in der Grundausbildung in den Fächern Polizeitraining und polizeispezifische Erste Hilfe
+
+a) jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder
+
+b) die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
 
 (1b) Ist festgelegt worden, dass in der Grundausbildung nur im Fach Polizeitraining oder nur im Fach polizeispezifische Erste Hilfe ein Leistungstest durchzuführen ist oder mehrere Leistungstests durchzuführen sind, so ist zur mündlichen und zur praktischen Prüfung der Zwischenprüfung zugelassen, wer
 
 1. die schriftliche Prüfung der Zwischenprüfung bestanden hat und
 
-2. in dem Fach, in dem ein Leistungstest durchgeführt worden ist oder mehrere Leistungstests durchgeführt worden sind, a)eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oderb)die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird. eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+2. in dem Fach, in dem ein Leistungstest durchgeführt worden ist oder mehrere Leistungstests durchgeführt worden sind,
+
+a) eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder
+
+b) die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+
+Die Bundespolizeiakademie entscheidet mit Zustimmung des Bundespolizeipräsidiums, ob neben den in Satz 1 genannten Voraussetzungen weitere Zulassungsvoraussetzungen gefordert werden. Die Sätze 1 und 2 gelten auch für den Fall, dass festgelegt worden ist, dass die Zwischenprüfung nur aus einer schriftlichen und einer mündlichen Prüfung besteht.
 
 (1c) Ist festgelegt worden, dass in der Grundausbildung weder im Fach Polizeitraining noch im Fach polizeispezifische Erste Hilfe ein Leistungstest durchzuführen ist, so entscheidet die Bundespolizeiakademie mit Zustimmung des Bundespolizeipräsidiums, ob für die Zulassung zur mündlichen und zur praktischen Prüfung der Zwischenprüfung neben dem Bestehen der schriftlichen Prüfung der Zwischenprüfung weitere Zulassungsvoraussetzungen gefordert werden. Satz 1 gilt auch für den Fall, dass festgelegt worden ist, dass die Zwischenprüfung nur aus einer schriftlichen und einer mündlichen Prüfung besteht.
 
@@ -548,6 +657,8 @@ Die praktische Prüfung der Zwischenprüfung ist bestanden, wenn die Rangpunktza
 
 6. eine Vertreterin oder ein Vertreter des Bundespolizeipräsidiums.
 
+Anderen Personen kann das Prüfungsamt die Anwesenheit in der mündlichen Prüfung allgemein oder im Einzelfall gestatten. Diese anderen Personen dürfen während der mündlichen Prüfung keinerlei Aufzeichnungen machen.
+
 (3) Bei den Beratungen der Prüfungskommission dürfen neben den Mitgliedern der Prüfungskommission nur Angehörige des Prüfungsamts und die Protokollführerin oder der Protokollführer anwesend sein.
 
 ### § 44 — Bestehen der mündlichen Prüfung
@@ -584,7 +695,13 @@ Die mündliche Prüfung der Zwischenprüfung ist bestanden, wenn die Rangpunktza
 
 (2a) Ist festgelegt worden, dass die Zwischenprüfung nur aus einer schriftlichen und einer mündlichen Prüfung besteht, so ist die Rangpunktzahl der Zwischenprüfung der Quotient aus
 
-1. der Summe aus a)der 40-fachen Ausbildungsabschnittsrangpunktzahl der Grundausbildung,b)der 7,5-fachen Rangpunktzahl für jede der vier Klausuren der schriftlichen Prüfung,c)der 15-fachen Rangpunktzahl der mündlichen Prüfung sowie der 40-fachen Ausbildungsabschnittsrangpunktzahl der Grundausbildung, der 7,5-fachen Rangpunktzahl für jede der vier Klausuren der schriftlichen Prüfung, der 15-fachen Rangpunktzahl der mündlichen Prüfung sowie
+1. der Summe aus
+
+a) der 40-fachen Ausbildungsabschnittsrangpunktzahl der Grundausbildung,
+
+b) der 7,5-fachen Rangpunktzahl für jede der vier Klausuren der schriftlichen Prüfung,
+
+c) der 15-fachen Rangpunktzahl der mündlichen Prüfung sowie
 
 2. der Zahl 85.
 
@@ -651,6 +768,8 @@ Für die Organisation und Durchführung der Laufbahnprüfung ist das Prüfungsam
 3. einer Beamtin oder einem Beamten mindestens des gehobenen Dienstes als Prüfender oder Prüfendem und
 
 4. einer Beamtin oder einem Beamten, die oder der mindestens ein Amt der Besoldungsgruppe A 9 innehat, als Prüfender oder Prüfendem.
+
+Soweit nicht genügend Beamtinnen oder Beamte des höheren Dienstes zur Verfügung stehen, können auch Beamtinnen oder Beamte, die ein Amt der Besoldungsgruppe A 13 (gehobener Dienst) innehaben, zu Vorsitzenden bestellt werden. Zu Mitgliedern einer Prüfungskommission können auch Tarifbeschäftigte bestellt werden, sofern sie über eine entsprechende Qualifikation verfügen.
 
 (2) Mindestens vier Mitglieder einer Prüfungskommission sollen dem Polizeivollzugsdienst in der Bundespolizei angehören.
 
@@ -726,13 +845,23 @@ Die schriftliche Prüfung der Laufbahnprüfung hat bestanden, wer in mindestens 
 
 1. die schriftliche Prüfung der Laufbahnprüfung bestanden hat,
 
-2. in der weiteren Ausbildung in den Fächern Einsatzausbildung und Polizeitraining a)jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oderb)die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird. jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+2. in der weiteren Ausbildung in den Fächern Einsatzausbildung und Polizeitraining
+
+a) jeweils eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder
+
+b) die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
 
 (1a) Ist festgelegt worden, dass während der weiteren Ausbildung nur im Fach Einsatzausbildung oder nur im Fach Polizeitraining ein Leistungstest durchzuführen ist oder mehrere Leistungstests durchzuführen sind, so ist zur mündlichen Prüfung der Laufbahnprüfung zugelassen, wer
 
 1. die schriftliche Prüfung der Laufbahnprüfung bestanden hat und
 
-2. von den beiden Fächern Einsatzausbildung und Polizeitraining nur in dem Fach, in dem ein Leistungstest durchgeführt worden ist oder mehrere Leistungstests durchgeführt worden sind, a)eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oderb)die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird. eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+2. von den beiden Fächern Einsatzausbildung und Polizeitraining nur in dem Fach, in dem ein Leistungstest durchgeführt worden ist oder mehrere Leistungstests durchgeführt worden sind,
+
+a) eine Fachrangpunktzahl von mindestens 5,00 erreicht hat oder
+
+b) die Mindestanforderungen erfüllt hat, falls die Bewertung in der Weise erfolgt, dass nur das Erfüllen oder Nichterfüllen der Mindestanforderungen festgestellt wird.
+
+Die Bundespolizeiakademie entscheidet mit Zustimmung des Bundespolizeipräsidiums, ob neben den in Satz 1 genannten Voraussetzungen weitere Zulassungsvoraussetzungen gefordert werden.
 
 (1b) Ist festgelegt worden, dass während der weiteren Ausbildung weder im Fach Einsatzausbildung noch im Fach Polizeitraining ein Leistungstest durchzuführen ist, so ist zur mündlichen Prüfung der Laufbahnprüfung zugelassen, wer die schriftliche Prüfung der Laufbahnprüfung bestanden hat. Die Bundespolizeiakademie entscheidet mit Zustimmung des Bundespolizeipräsidiums, ob neben der in Satz 1 genannten Voraussetzung weitere Zulassungsvoraussetzungen gefordert werden.
 
@@ -794,6 +923,8 @@ Die schriftliche Prüfung der Laufbahnprüfung hat bestanden, wer in mindestens 
 
 6. eine Vertreterin oder ein Vertreter des Bundespolizeipräsidiums.
 
+Anderen Personen kann das Prüfungsamt die Anwesenheit in der mündlichen Prüfung allgemein oder im Einzelfall gestatten. Diese anderen Personen dürfen während der mündlichen Prüfung keinerlei Aufzeichnungen machen.
+
 (3) Bei den Beratungen der Prüfungskommission dürfen neben den Mitgliedern der Prüfungskommission nur Angehörige des Prüfungsamts und die Protokollführerin oder der Protokollführer anwesend sein.
 
 ### § 62 — Bestehen der mündlichen Prüfung
@@ -812,15 +943,30 @@ Die mündliche Prüfung der Laufbahnprüfung ist bestanden, wenn die Rangpunktza
 
 (2) Bei der Berechnung der Rangpunktzahl der Laufbahnprüfung wird wie folgt gewichtet:
 
-1. die ungerundeteRangpunktzahl der Zwischenprüfungmit 5 Prozent,
+1.
 
-2. die Ausbildungsabschnitts-rangpunktzahl derweiteren Ausbildungmit 18 Prozent,
+| die ungerundete Rangpunktzahl der Zwischenprüfung | mit 5 Prozent, |
+| --- | --- |
 
-3. die Ausbildungsabschnitts-rangpunktzahl desLaufbahnlehrgangsmit 10 Prozent,
+2.
 
-4. die Rangpunkte dervier Klausuren der Laufbahnprüfungmit jeweils 10 Prozent und
+| die Ausbildungsabschnitts- rangpunktzahl der weiteren Ausbildung | mit 18 Prozent, |
+| --- | --- |
 
-5. die Rangpunktzahl dermündlichen Prüfung der Laufbahnprüfungmit 27 Prozent.
+3.
+
+| die Ausbildungsabschnitts- rangpunktzahl des Laufbahnlehrgangs | mit 10 Prozent, |
+| --- | --- |
+
+4.
+
+| die Rangpunkte der vier Klausuren der Laufbahnprüfung | mit jeweils 10 Prozent und |
+| --- | --- |
+
+5.
+
+| die Rangpunktzahl der mündlichen Prüfung der Laufbahnprüfung | mit 27 Prozent. |
+| --- | --- |
 
 (3) Ist die Laufbahnprüfung bestanden, so wird die Rangpunktzahl der Laufbahnprüfung kaufmännisch auf eine ganze Zahl gerundet. Der gerundeten Rangpunktzahl wird die entsprechende Note zugeordnet. Die zugeordnete Note ist die Abschlussnote.
 
@@ -915,6 +1061,8 @@ Die mündliche Prüfung der Laufbahnprüfung ist bestanden, wenn die Rangpunktza
 1. nach Beendigung der Zwischenprüfung die Aktenteile, die die Zwischenprüfung betreffen, und
 
 2. nach Beendigung der Laufbahnprüfung die gesamte Prüfungsakte.
+
+Die Einsichtnahme wird in der Prüfungsakte vermerkt.
 
 ### § 70 — Zuständigkeit für die Entscheidung über Widersprüche
 

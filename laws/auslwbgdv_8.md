@@ -1,5 +1,4 @@
-# Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche
-Auslandsbonds (Verlängerung der Anmeldefrist)
+# Achte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Verlängerung der Anmeldefrist)
 
 **Abkürzung:** AuslWBGDV 8
 **Ausfertigungsdatum:** 1954-08-16
@@ -11,6 +10,8 @@ Auslandsbonds (Verlängerung der Anmeldefrist)
 Auf Grund des § 21 Abs. 2 in Verbindung mit § 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:
 
 ### § 1 — Verlängerung der Anmeldefrist
+
+Die in § 21 Abs. 1 Satz 1 des Gesetzes bezeichnete Frist wird für die bei Inkrafttreten dieser Verordnung im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 des Gesetzes, ergänzt durch § 1 der Ersten Durchführungsverordnung vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 -) aufgeführten Arten von Auslandsbonds um ein Jahr verlängert.
 
 ### § 2 — Land Berlin
 

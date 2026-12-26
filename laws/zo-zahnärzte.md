@@ -22,6 +22,8 @@ a) die zugelassenen Zahnärzte,
 
 b) Zahnärzte, die die Voraussetzungen des § 3 erfüllen und ihre Eintragung nach § 4 beantragt haben.
 
+(3) Diese Verordnung gilt für medizinische Versorgungszentren und die dort und bei Vertragszahnärzten angestellten Zahnärzte entsprechend.
+
 ### § 2
 
 (1) Das Zahnarztregister muß die Angaben über die Person und die berufliche Tätigkeit des Zahnarztes enthalten, die für die Zulassung von Bedeutung sind.
@@ -110,8 +112,7 @@ d) die Voraussetzungen nach § 3 Abs. 2 Buchstabe b auf Grund falscher Angaben d
 
 (3) Die Kassenzahnärztliche Bundesvereinigung teilt Tatsachen, die für das Zahnarztregister von Bedeutung sind, der zuständigen Kassenzahnärztlichen Vereinigung unverzüglich mit.
 
-## Abschnitt II: Bildung und Abgrenzung der
-Zulassungsbezirke
+## Abschnitt II: Bildung und Abgrenzung der Zulassungsbezirke
 
 ### § 11
 
@@ -142,6 +143,8 @@ Zulassungsbezirke
 - Umfang und Art der Nachfrage nach vertragszahnärztlichen Leistungen, ihre Deckung sowie ihre räumliche Zuordnung im Rahmen der vertragszahnärztlichen Versorgung,
 
 - für die vertragszahnärztliche Versorgung bedeutsame Verkehrsverbindungen.
+
+Ist es aufgrund regionaler Besonderheiten für eine bedarfsgerechte Versorgung erforderlich, von den Richtlinien des Gemeinsamen Bundesausschusses abzuweichen, sind die Abweichungen zu kennzeichnen und die Besonderheiten darzustellen. Sieht das Landesrecht die Einrichtung eines gemeinsamen Landesgremiums nach § 90a des Fünften Buches Sozialgesetzbuch vor und sollen dessen Empfehlungen berücksichtigt werden, sind die sich daraus ergebenden Besonderheiten ebenfalls darzustellen.
 
 (4) Der Bedarfsplan bildet auch die Grundlage für die Beratung von Zahnärzten, die zur Teilnahme an der vertragszahnärztlichen Versorgung bereit sind. Die Kassenzahnärztlichen Vereinigungen sollen darauf hinwirken, daß die Zahnärzte bei der Wahl ihres Vertragszahnarztsitzes auf die sich aus den Bedarfsplänen ergebenden Versorgungsbedürfnisse Rücksicht nehmen.
 
@@ -267,6 +270,8 @@ Ungeeignet für die Ausübung der vertragszahnärztlichen Tätigkeit ist ein Zah
 
 2. die ordnungsgemäße Versorgung der Versicherten am Ort des Vertragszahnarztsitzes nicht beeinträchtigt wird; geringfügige Beeinträchtigungen für die Versorgung am Ort des Vertragszahnarztsitzes sind unbeachtlich, wenn sie durch die Verbesserung der Versorgung an dem weiteren Ort aufgewogen werden.
 
+Es ist nicht erforderlich, dass die an weiteren Orten angebotenen Leistungen in ähnlicher Weise auch am Vertragszahnarztsitz angeboten werden oder dass das Fachgebiet eines in der Zweigpraxis tätigen Zahnarztes auch am Vertragszahnarztsitz vertreten ist. Ausnahmen zu den in Satz 2 genannten Grundsätzen können im Bundesmantelvertrag geregelt werden. Eine Verbesserung der Versorgung nach Satz 1 Nummer 1 kann auch darin bestehen, dass eine bestehende Praxis am ursprünglichen Vertragszahnarztsitz als Zweigpraxis weitergeführt wird. Regelungen zur Verteilung der Tätigkeit zwischen dem Vertragszahnarztsitz und weiteren Orten sowie zu Mindest- und Höchstzeiten gelten bei medizinischen Versorgungszentren nicht für den einzelnen in dem medizinischen Versorgungszentrum tätigen Zahnarzt. Sofern die weiteren Orte im Bezirk der Kassenzahnärztlichen Vereinigung liegen, in der der Vertragszahnarzt Mitglied ist, hat er bei Vorliegen der Voraussetzungen nach Satz 1 Anspruch auf vorherige Genehmigung durch seine Kassenzahnärztliche Vereinigung. Sofern die weiteren Orte außerhalb des Bezirks seiner Kassenzahnärztlichen Vereinigung liegen, hat der Vertragszahnarzt bei Vorliegen der Voraussetzungen nach Satz 1 Anspruch auf Ermächtigung durch den Zulassungsausschuss, in dessen Bezirk er die Tätigkeit aufnehmen will; der Zulassungsausschuss, in dessen Bezirk er seinen Vertragszahnarztsitz hat, sowie die beteiligten Kassenzahnärztlichen Vereinigungen sind vor der Beschlussfassung anzuhören. Der nach Satz 7 ermächtigte Vertragszahnarzt kann die für die Tätigkeit an seinem Vertragszahnarztsitz angestellten Zahnärzte auch im Rahmen seiner Tätigkeit an dem weiteren Ort beschäftigen. Er kann außerdem Zahnärzte für die Tätigkeit an dem weiteren Ort nach Maßgabe der Vorschriften anstellen, die für ihn als Vertragszahnarzt gelten würden, wenn er an dem weiteren Ort zugelassen wäre. Zuständig für die Genehmigung der Anstellung nach Satz 9 ist der für die Erteilung der Ermächtigung nach Satz 7 zuständige Zulassungsausschuss. Keiner Genehmigung bedarf die Tätigkeit eines Vertragszahnarztes an einem der anderen Vertragszahnarztsitze eines Mitglieds der überörtlichen Berufsausübungsgemeinschaft nach § 33 Abs. 2, der er angehört.
+
 (4) Die Genehmigung und die Ermächtigung zur Aufnahme weiterer vertragszahnärztlicher Tätigkeiten nach Absatz 3 können mit Nebenbestimmungen erteilt werden, wenn dies zur Sicherung der Erfüllung der Versorgungspflicht des Vertragszahnarztes am Vertragszahnarztsitz und an den weiteren Orten unter Berücksichtigung der Mitwirkung angestellter Zahnärzte erforderlich ist. Das Nähere hierzu ist einheitlich in den Bundesmantelverträgen zu regeln.
 
 (5) Erbringt der Vertragszahnarzt spezielle Untersuchungs- und Behandlungsleistungen an weiteren Orten in räumlicher Nähe zum Vertragszahnarztsitz (ausgelagerte Praxisräume), hat er Ort und Zeitpunkt der Aufnahme der Tätigkeit seiner Kassenzahnärztlichen Vereinigung unverzüglich anzuzeigen.
@@ -281,8 +286,7 @@ Ungeeignet für die Ausübung der vertragszahnärztlichen Tätigkeit ist ein Zah
 
 (weggefallen)
 
-## Abschnitt VII: Ruhen, Entziehung und Ende der
-Zulassung
+## Abschnitt VII: Ruhen, Entziehung und Ende der Zulassung
 
 ### § 26
 
@@ -291,6 +295,8 @@ Zulassung
 1. die Voraussetzungen des § 95 Absatz 5 des Fünften Buches Sozialgesetzbuch erfüllt sind und Gründe der Sicherstellung der vertragzahnsärztlichen Versorgung nicht entgegenstehen oder
 
 2. die Voraussetzungen des § 95e Absatz 4 des Fünften Buches Sozialgesetzbuch erfüllt sind.
+
+In den Fällen des Satzes 1 Nummer 1 kann auch das Ruhen der Hälfte der Zulassung angeordnet werden. In dem Beschluss nach Satz 1 Nummer 2 ist der Zeitpunkt des Ablaufs der Frist nach § 95e Absatz 4 Satz 7 des Fünften Buches Sozialgesetzbuch festzusetzen.
 
 (2) Tatsachen, die das Ruhen der Zulassung bedingen können, haben der Vertragszahnarzt, die Kassenzahnärztliche Vereinigung, die Krankenkassen und die Landesverbände der Krankenkassen dem Zulassungsausschuß mitzuteilen.
 
@@ -346,8 +352,7 @@ Der Zulassungsausschuß hat von Amts wegen über die vollständige oder hälftig
 
 (3) § 31 Abs. 7 bis 10 gilt entsprechend.
 
-## Abschnitt IX: Vertreter, Assistenten, angestellte Zahnärzte
-und Berufsausübungsgemeinschaft
+## Abschnitt IX: Vertreter, Assistenten, angestellte Zahnärzte und Berufsausübungsgemeinschaft
 
 ### § 32
 
@@ -360,6 +365,8 @@ und Berufsausübungsgemeinschaft
 2. während Zeiten der Erziehung von Kindern bis zu einer Dauer von 36 Monaten, wobei dieser Zeitraum nicht zusammenhängend genommen werden muss,
 
 3. während der Pflege eines pflegebedürftigen nahen Angehörigen in häuslicher Umgebung bis zu einer Dauer von sechs Monaten.
+
+Die Kassenzahnärztliche Vereinigung kann die genannten Zeiträume verlängern. Die Dauer der Beschäftigung ist zu befristen. Die Genehmigung ist zu widerrufen, wenn die Beschäftigung eines Vertreters oder Assistenten nicht mehr begründet ist; sie kann widerrufen werden, wenn in der Person des Vertreters oder Assistenten Gründe liegen, welche beim Vertragszahnarzt zur Entziehung der Zulassung führen können.
 
 (3) Die Beschäftigung eines Assistenten darf nicht der Vergrößerung der Kassenpraxis oder der Aufrechterhaltung eines übergroßen Praxisumfangs dienen.
 
@@ -429,11 +436,15 @@ Der ermächtigte Zahnarzt hat die in dem Ermächtigungsbeschluß bestimmte vertr
 
 (1) Der Zulassungsausschuß beschließt in Sitzungen. Sitzungen sind im Regelfall als Präsenzsitzungen bei persönlicher Anwesenheit aller Sitzungsteilnehmer im Sitzungszimmer durchzuführen; unter den Voraussetzungen der Absätze 3 und 4 können sie mittels Videotechnik durchgeführt werden. Zu den Sitzungen lädt der Vorsitzende unter Angabe der Tagesordnung ein.
 
+(2) In den Fällen des § 140f Abs. 3 des Fünften Buches Sozialgesetzbuch sind die Patientenvertreterinnen und -vertreter und in den Fällen des § 96 Absatz 2a des Fünften Buches Sozialgesetzbuch ist die für die Sozialversicherung zuständige oberste Landesbehörde zur Wahrnehmung ihres Mitberatungsrechts unter Einhaltung einer Frist von zwei Wochen unter Angabe der Tagesordnung zu laden. Soll die Wahrnehmung des Mitberatungsrechts im Rahmen einer Sitzung mittels Videotechnik nach Absatz 4 erfolgen, sind sie in der Ladung oder im Fall einer späteren Entscheidung für diese Sitzungsform unverzüglich über den Ablauf und die technischen Voraussetzungen zu informieren.
+
 (3) Abweichend von Absatz 1 kann eine Sitzung aus Gründen des Gesundheitsschutzes oder aus anderen gewichtigen Gründen auch ohne die persönliche Anwesenheit aller Sitzungsteilnehmer im Sitzungszimmer mittels Videotechnik durchgeführt werden. Hierüber entscheidet der Zulassungsausschuss nach pflichtgemäßem Ermessen. Dabei entscheidet er auch, ob die Sitzung durchgeführt werden soll
 
 1. als kombinierte Präsenz- und Videositzung, an der sowohl Personen im Sitzungszimmer als auch mittels Videotechnik zugeschaltete Personen teilnehmen, oder
 
 2. als Videokonferenz, an der nur mittels Videotechnik zugeschaltete Personen teilnehmen.
+
+Die Entscheidung kann nur einstimmig getroffen werden. Der Zulassungsausschuss kann die Entscheidung ohne Präsenzsitzung in einer Video- oder Telefonkonferenz treffen. Die Gründe nach Satz 1 und die Bestätigung der Einstimmigkeit der Beschlussfassung durch den Vorsitzenden sind schriftlich zu dokumentieren und der Niederschrift nach § 42 beizufügen. Die Entscheidung nach den Sätzen 2 und 3 ist nicht isoliert anfechtbar. Wird eine Sitzung mittels Videotechnik durchgeführt, so ist sie über die gesamte Sitzungsdauer zeitgleich in Bild und Ton an alle Orte, an denen sich die Mitglieder oder Beteiligten aufhalten, zu übertragen. Es ist sicherzustellen, dass Dritte vom Inhalt der Sitzung keine Kenntnis nehmen können. Eine Aufzeichnung der Übertragung ist unzulässig.
 
 (4) Hat der Zulassungsausschuss gemäß Absatz 3 Satz 2 entschieden, eine Sitzung, bei der die Patientenvertreterinnen und -vertreter oder die für die Sozialversicherung zuständige oberste Landesbehörde ein Mitberatungsrecht haben, mittels Videotechnik durchzuführen, so können diese ihr Mitberatungsrecht wahrnehmen, indem sie mittels Videotechnik an der Sitzung teilnehmen.
 
@@ -485,8 +496,7 @@ Die Sitzung ist nicht öffentlich. Sie beginnt nach dem Aufruf der Sache mit der
 
 Die Akten des Zulassungsausschusses sind fünf Jahre, Niederschriften und Urschriften von Beschlüssen zwanzig Jahre aufzubewahren.
 
-## 2.: Berufungsausschuß für Zahnärzte
-(Widerspruchsverfahren)
+## 2.: Berufungsausschuß für Zahnärzte (Widerspruchsverfahren)
 
 ### § 44
 
@@ -503,6 +513,25 @@ Der Widerspruch ist schriftlich oder zur Niederschrift der Geschäftsstelle des 
 ## Abschnitt XII: Gebühren
 
 ### § 46
+
+(1) Für das Verfahren werden nachstehende Gebühren erhoben:
+
+| a) | bei Antrag auf Eintragung des Zahnarztes in das Zahnarztregister ................. | 100 Euro |
+| --- | --- | --- |
+| b) | bei Antrag des Zahnarztes oder des medizinischen Versorgungszentrums auf Zulassung ................ | 100 Euro |
+| c) | bei sonstigen Anträgen, mit denen der Zahnarzt, das medizinische Versorgungszentrum oder die sonstige zahnärztlich geleitete Einrichtung die Beschlußfassung des Zulassungsausschusses anstrebt ... | 120 Euro |
+| d) | bei Einlegung eines Widerspruchs, durch den der Zahnarzt, das medizinische Versorgungszentrum oder die sonstige zahnärztlich geleitete Einrichtung die Änderung eines Verwaltungsaktes anstrebt ... | 200 Euro. |
+
+Die Gebühren sind mit der Stellung des Antrags oder der Einlegung des Widerspruchs fällig. Wird einem Widerspruch ganz oder teilweise stattgegeben, so wird die nach Buchstabe d entrichtete Gebühr zurückgezahlt.
+
+(2) Außer der Gebühr nach Absatz 1 werden als Verwaltungsgebühren erhoben:
+
+| a) | nach unanfechtbar gewordener Zulassung .......... | 400 Euro |
+| --- | --- | --- |
+| b) | nach erfolgter Eintragung einer auf § 31 Abs. 1 bis 3 oder § 31a Abs. 1beruhenden Ermächtigung in das Verzeichnis nach § 31 Abs. 10 .......... | 400 Euro |
+| c) | nach erfolgter Genehmigung der Anstellung eines Zahnarztes bei einem Vertragszahnarzt oder in einem medizinischen Versorgungszentrum nach § 95 Abs. 2 des Fünften Buches Sozialgesetzbuch .......... | 400 Euro |
+| d) | nach erfolgter Eintragung einer auf § 32b Abs. 2 beruhenden Genehmigung in das Verzeichnis nach § 32b Abs. 4 .......... | 400 Euro |
+| e) | nach Beschluss des Ruhens einer Zulassung nach § 26 Absatz 1 Satz 1 Nummer 2 .......... | 400 Euro. |
 
 (3) Es sind zu zahlen
 
@@ -542,8 +571,34 @@ Bei Fachzahnärzten für Kieferorthopädie, die bis zum 1. Juli 1976 den Antrag 
 
 ### Schlußformel
 
+Der Bundesminister für Arbeit
+
 ### Anlage — (zu § 2 Abs. 2)
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet G Abschnitt III
+(Fundstelle: BGBl. I 1988, 2576)
 
-3. Zulassungsverordnung für Kassenzahnärzte in der im Bundesgesetzblatt Teil III, Gliederungsnummer 8230-26, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 19 des Gesetzes vom 20. Dezember 1988 (BGBl. I S. 2477), mit folgenden Maßgaben: Die §§ 3, 25, 31 Abs. 9 und § 34 finden mit folgenden Maßgaben Anwendung:a)Für Zahnärzte, die bei Inkrafttreten dieses Gesetzes in dem in Artikel 3 des Vertrages genannten Gebiet bereits zwei Jahre zahnärztlich tätig sind, gilt das Erfordernis des § 3 Abs. 2 Buchstabe b nicht.b)Die Vorschriften der §§ 25, 31 Abs. 9 gelten bis zum 31. Dezember 1995 nicht für die Zulassung oder Ermächtigung von Zahnärzten der Jahrgänge 1941 und älter, wenn diese am 1. Januar 1990 ihren ständigen Wohnsitz in dem in Artikel 3 des Vertrages genannten Gebiet hatten.c)Der Zulassungsausschuß nach § 34 besteht in dem in Artikel 3 des Vertrages genannten Gebiet bis zum 31. Dezember 1995 aus drei Vertretern der Krankenkassen und drei Vertretern der Zahnärzte. Vertreter der Zahnärzte sind ein Kassenzahnarzt, ein Zahnarzt, der in einer Einrichtung nach § 311 Abs. 2 beschäftigt ist, sowie ein außerordentliches Mitglied der Kassenzahnärztlichen Vereinigung. Für Zahnärzte, die bei Inkrafttreten dieses Gesetzes in dem in Artikel 3 des Vertrages genannten Gebiet bereits zwei Jahre zahnärztlich tätig sind, gilt das Erfordernis des § 3 Abs. 2 Buchstabe b nicht. Die Vorschriften der §§ 25, 31 Abs. 9 gelten bis zum 31. Dezember 1995 nicht für die Zulassung oder Ermächtigung von Zahnärzten der Jahrgänge 1941 und älter, wenn diese am 1. Januar 1990 ihren ständigen Wohnsitz in dem in Artikel 3 des Vertrages genannten Gebiet hatten. Der Zulassungsausschuß nach § 34 besteht in dem in Artikel 3 des Vertrages genannten Gebiet bis zum 31. Dezember 1995 aus drei Vertretern der Krankenkassen und drei Vertretern der Zahnärzte. Vertreter der Zahnärzte sind ein Kassenzahnarzt, ein Zahnarzt, der in einer Einrichtung nach § 311 Abs. 2 beschäftigt ist, sowie ein außerordentliches Mitglied der Kassenzahnärztlichen Vereinigung.
+Muster für das Zahnarztregister
+
+Das Zahnarztregister hat folgende Angaben zu enthalten:
+
+1. Laufende Nummer ........................................................... 2. Name und Titel ............................................................ 3. Vorname ................................................................... 4. Wohnort ................................................................... 5. Geburtsdatum und -ort ..................................................... 6. a) Wohnungsanschrift ..................................................... b) Praxisanschrift ........................................................ 7. Staatsangehörigkeit ....................................................... 8. Fremdsprachenkenntnisse ................................................... 9. Datum des Staatsexamens ................................................... 10. Datum der Approbation ..................................................... 11. Datum der Promotion ....................................................... 12. Niedergelassen ab ......................................................... 13. Ausübung sonstiger zahnärztlicher Tätigkeit ............................... 14. Eingetragen am ............................................................ 15. Zugelassen am ............................................................. 16. Zulassung beendet am ...................................................... 17. Zulassung ruht seit ....................................................... 18. Zulassung entzogen am ..................................................... 19. Approbation entzogen am ................................................... 20. Approbation ruht seit ..................................................... 21. Verhängung eines Berufsverbots am ......................................... 22. Im Zahnarztregister gestrichen am ......................................... 23. Bemerkungen ...............................................................
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet G Abschnitt III (BGBl. II 1990, 889, 1056) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
+
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+3. Zulassungsverordnung für Kassenzahnärzte in der im Bundesgesetzblatt Teil III, Gliederungsnummer 8230-26, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 19 des Gesetzes vom 20. Dezember 1988 (BGBl. I S. 2477),
+
+mit folgenden Maßgaben:
+
+Die §§ 3, 25, 31 Abs. 9 und § 34 finden mit folgenden Maßgaben Anwendung:
+
+a) Für Zahnärzte, die bei Inkrafttreten dieses Gesetzes in dem in Artikel 3 des Vertrages genannten Gebiet bereits zwei Jahre zahnärztlich tätig sind, gilt das Erfordernis des § 3 Abs. 2 Buchstabe b nicht.
+
+b) Die Vorschriften der §§ 25, 31 Abs. 9 gelten bis zum 31. Dezember 1995 nicht für die Zulassung oder Ermächtigung von Zahnärzten der Jahrgänge 1941 und älter, wenn diese am 1. Januar 1990 ihren ständigen Wohnsitz in dem in Artikel 3 des Vertrages genannten Gebiet hatten.
+
+c) Der Zulassungsausschuß nach § 34 besteht in dem in Artikel 3 des Vertrages genannten Gebiet bis zum 31. Dezember 1995 aus drei Vertretern der Krankenkassen und drei Vertretern der Zahnärzte. Vertreter der Zahnärzte sind ein Kassenzahnarzt, ein Zahnarzt, der in einer Einrichtung nach § 311 Abs. 2 beschäftigt ist, sowie ein außerordentliches Mitglied der Kassenzahnärztlichen Vereinigung.
+
+...
+
+11. Die Nummern 2, 3 und 4 treten am 1. Januar 1991 in Kraft.

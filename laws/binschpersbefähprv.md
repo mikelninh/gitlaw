@@ -24,6 +24,8 @@ Diese Prüfungsverordnung regelt das Prüfungsverfahren zum Erwerb eines Unionsp
 
 3. Fahren unter Radar.
 
+Außerdem wird in der Prüfungsverordnung das Prüfungsverfahren zum Erwerb von Schifferzeugnissen geregelt.
+
 ### § 2 — Prüfungskommission
 
 (1) Die nach § 65 in Verbindung mit § 4 der Binnenschiffspersonalverordnung zuständige Behörde (Prüfungsbehörde) bildet eine oder mehrere Prüfungskommissionen nach Maßgabe des § 68 der Binnenschiffspersonalverordnung.
@@ -35,6 +37,8 @@ Diese Prüfungsverordnung regelt das Prüfungsverfahren zum Erwerb eines Unionsp
 (1) Eine schriftliche oder digitale Prüfung findet im Antwort-Wahl-Verfahren statt, bei der die für das Bestehen der Prüfung erforderliche Leistung ausschließlich durch Markieren vorgegebener Antworten erbracht wird.
 
 (2) Bei einer schriftlichen Prüfung werden papiergebundene Fragebögen ausgegeben. Bei einer digitalen Prüfung werden die Antwort-Wahl-Fragen am Bildschirm angezeigt. Schriftliche Arbeiten sind mit dem Namen der zu prüfenden Person und dem Datum der Prüfung zu versehen. Bei einer digitalen Prüfung sind die Eingaben der an der Prüfung teilnehmenden Person elektronisch zuzuordnen.
+
+(3) Die Schiffsführerprüfung für das Unionspatent besteht aus einer theoretischen Prüfung und einer praktischen Prüfung mit den Teilen Reiseplanung und Reisedurchführung. Im Falle des § 38 Absatz 4 der Binnenschiffspersonalverordnung bildet die Prüfung der zusätzlichen Anforderungen (Zusatzmodul) einen weiteren zusätzlichen theoretischen und praktischen Prüfungsteil. Der Prüfungsteil Reisedurchführung kann nur abgelegt werden, wenn die theoretische Prüfung und der Prüfungsteil Reiseplanung und soweit erforderlich das Zusatzmodul erfolgreich bestanden wurden.
 
 (4) Die Schiffsführerprüfung für ein Schifferzeugnis besteht aus einer theoretischen und einer praktischen Prüfung. Die praktische Prüfung entfällt in den Fällen des § 40 Absatz 4 der Binnenschiffspersonalverordnung. Die praktische Prüfung soll nur abgelegt werden, wenn zuvor die theoretische Prüfung bestanden wurde.
 
@@ -68,9 +72,25 @@ Unbeschadet des Satzes 2 darf die Prüfungsbehörde die Aufgaben- und Fragestell
 
 (3) Dem Antrag sind folgende Unterlagen beizufügen:
 
-1. Für den Erwerb des Unionsbefähigungszeugnisses Schiffsführer und den Erwerb eines Schifferzeugnisses: a)Ärztliches Zeugnis nach Anlage 5 der Binnenschiffspersonalverordnung,b)Kopie oder Scan des Sprechfunkzeugnisses soweit erforderlich nach § 37 oder § 39 der Binnenschiffspersonalverordnung,c)Kopie oder Scan des Fahrzeitennachweises nach § 26 der Binnenschiffspersonalverordnung,d)Lichtbild, im Falle einer elektronischen Einreichung des Antrages im JPG-Dateiformat mit mindestens 532 x 413 Pixel,e)den Antrag auf Nachteilsausgleich begründende Unterlagen, insbesondere ein ärztliches Attest. Ärztliches Zeugnis nach Anlage 5 der Binnenschiffspersonalverordnung, Kopie oder Scan des Sprechfunkzeugnisses soweit erforderlich nach § 37 oder § 39 der Binnenschiffspersonalverordnung, Kopie oder Scan des Fahrzeitennachweises nach § 26 der Binnenschiffspersonalverordnung, Lichtbild, im Falle einer elektronischen Einreichung des Antrages im JPG-Dateiformat mit mindestens 532 x 413 Pixel, den Antrag auf Nachteilsausgleich begründende Unterlagen, insbesondere ein ärztliches Attest.
+1. Für den Erwerb des Unionsbefähigungszeugnisses Schiffsführer und den Erwerb eines Schifferzeugnisses:
 
-2. Für die Prüfungen zum Erwerb der besonderen Berechtigungen: a)Kopie oder Scan des Unionspatentes oder des Schifferzeugnisses undb)für Risikostrecken eine Kopie oder einen Scan des Nachweises der Streckenfahrten nach den §§ 26 und 42 der Binnenschiffspersonalverordnung. Kopie oder Scan des Unionspatentes oder des Schifferzeugnisses und für Risikostrecken eine Kopie oder einen Scan des Nachweises der Streckenfahrten nach den §§ 26 und 42 der Binnenschiffspersonalverordnung.
+a) Ärztliches Zeugnis nach Anlage 5 der Binnenschiffspersonalverordnung,
+
+b) Kopie oder Scan des Sprechfunkzeugnisses soweit erforderlich nach § 37 oder § 39 der Binnenschiffspersonalverordnung,
+
+c) Kopie oder Scan des Fahrzeitennachweises nach § 26 der Binnenschiffspersonalverordnung,
+
+d) Lichtbild, im Falle einer elektronischen Einreichung des Antrages im JPG-Dateiformat mit mindestens 532 x 413 Pixel,
+
+e) den Antrag auf Nachteilsausgleich begründende Unterlagen, insbesondere ein ärztliches Attest.
+
+2. Für die Prüfungen zum Erwerb der besonderen Berechtigungen:
+
+a) Kopie oder Scan des Unionspatentes oder des Schifferzeugnisses und
+
+b) für Risikostrecken eine Kopie oder einen Scan des Nachweises der Streckenfahrten nach den §§ 26 und 42 der Binnenschiffspersonalverordnung.
+
+Außerdem muss im Falle des Satzes 1 Nummer 1 zur Prüfung des Antrags ein Führungszeugnis zur Vorlage bei einer Behörde nach § 30 Absatz 5 des Bundeszentralregistergesetzes vorliegen. Für verbeamtete Bewerber und Bewerberinnen kann auf die Vorlage eines Führungszeugnisses verzichtet werden. Die Prüfungsbehörde kann jederzeit die Vorlage der als Kopie oder Scan einzureichenden Dokumente im Original verlangen.
 
 (4) Spätestens am Tag der Prüfung sind vor Prüfungsbeginn folgende Nachweise vorzulegen:
 
@@ -145,6 +165,8 @@ Unbeschadet des Satzes 2 darf die Prüfungsbehörde die Aufgaben- und Fragestell
 8. Dokumentierung über die Mitteilung des Prüfungsergebnisses sowie
 
 9. besondere Vorkommnisse
+
+aufzunehmen. Das Prüfungsprotokoll ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen.
 
 ### § 9 — Unionspatent – Prüfungsteil theoretische Prüfung
 

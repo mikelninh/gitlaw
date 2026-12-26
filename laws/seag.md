@@ -8,6 +8,93 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften |  |
+| § 1 | Anzuwendende Vorschriften |
+| § 2 | (weggefallen) |
+| § 3 | Eintragung |
+| § 4 | Zuständigkeiten |
+| Abschnitt 2 |  |
+| Gründung einer SE |  |
+| Unterabschnitt 1 |  |
+| Verschmelzung |  |
+| § 5 | Bekanntmachung |
+| § 6 | Verbesserung des Umtauschverhältnisses |
+| § 7 | Abfindungsangebot im Verschmelzungsplan |
+| § 8 | Gläubigerschutz |
+| Unterabschnitt 2 |  |
+| Gründung einer Holding-SE |  |
+| § 9 | Abfindungsangebot im Gründungsplan |
+| § 10 | Zustimmungsbeschluss; Negativerklärung |
+| § 11 | Verbesserung des Umtauschverhältnisses |
+| Abschnitt 3 |  |
+| Sitzverlegung |  |
+| § 12 | Abfindungsangebot im Verlegungsplan |
+| § 13 | Gläubigerschütz |
+| § 14 | Negativerklärung |
+| Abschnitt 4 |  |
+| Aufbau der SE |  |
+| Unterabschnitt 1 |  |
+| Dualistisches System |  |
+| § 15 | Wahrnehmung der Geschäftsleitung durch Mitglieder des Aufsichtsorgans |
+| § 16 | Zahl der Mitglieder des Leitungsorgans |
+| § 17 | Zahl der Mitglieder und Zusammensetzung des Aufsichtsorgans |
+| § 18 | Informationsverlangen einzelner Mitglieder des Aufsichtsorgans |
+| § 19 | Festlegung zustimmungsbedürftiger Geschäfte durch das Aufsichtsorgan |
+| Unterabschnitt 2 |  |
+| Monistisches System |  |
+| § 20 | Anzuwendende Vorschriften |
+| § 21 | Anmeldung und Eintragung |
+| § 22 | Aufgaben und Rechte des Verwaltungsrats |
+| § 23 | Zahl der Mitglieder des Verwaltungsrats |
+| § 24 | Zusammensetzung des Verwaltungsrats |
+| § 25 | Bekanntmachung über die Zusammensetzung des Verwaltungsrats |
+| § 26 | Gerichtliche Entscheidung über die Zusammensetzung des Verwaltungsrats |
+| § 27 | Persönliche Voraussetzungen der Mitglieder des Verwaltungsrats |
+| § 28 | Bestellung der Mitglieder des Verwaltungsrats |
+| § 29 | Abberufung der Mitglieder des Verwaltungsrats |
+| § 30 | Bestellung durch das Gericht |
+| § 31 | Nichtigkeit der Wahl von Verwaltungsratsmitgliedern |
+| § 32 | Anfechtung der Wahl von Verwaltungsratsmitgliedern |
+| § 33 | Wirkung des Urteils |
+| § 34 | Innere Ordnung des Verwaltungsrats |
+| § 35 | Beschlussfassung |
+| § 36 | Teilnahme an Sitzungen des Verwaltungsrats und seiner Ausschüsse |
+| § 37 | Einberufung des Verwaltungsrats |
+| § 38 | Rechtsverhältnisse der Mitglieder des Verwaltungsrats |
+| § 39 | Sorgfaltspflicht und Verantwortlichkeit der Verwaltungsratsmitglieder |
+| § 40 | Geschäftsführende Direktoren |
+| § 41 | Vertretung |
+| § 42 | (weggefallen) |
+| § 43 | Angaben auf Geschäftsbriefen |
+| § 44 | Beschränkungen der Vertretungs- und Geschäftsführungsbefugnis |
+| § 45 | Bestellung durch das Gericht |
+| § 46 | Anmeldung von Änderungen |
+| § 47 | Prüfung und Feststellung des Jahresabschlusses |
+| § 48 | Ordentliche Hauptversammlung |
+| § 49 | Leitungsmacht und Verantwortlichkeit bei Abhängigkeit von Unternehmen |
+| Unterabschnitt 3 |  |
+| Hauptversammlung |  |
+| § 50 | Einberufung und Ergänzung der Tagesordnung auf Verlangen einer Minderheit |
+| § 51 | Satzungsänderungen |
+| Abschnitt 5 |  |
+| Auflösung |  |
+| § 52 | Auflösung der SE bei Auseinanderfallen von Sitz und Hauptverwaltung |
+| Abschnitt 6 |  |
+| Sondervorschriften bei Beteiligung des Bundes |  |
+| § 52a | Besetzung von Organen bei Gesellschaften mit Mehrheitsbeteiligung des Bundes |
+| Abschnitt 7 |  |
+| Straf- und Bußgeldvorschriften |  |
+| § 53 | Straf- und Bußgeldvorschriften |
+| Abschnitt 8 |  |
+| Schlussbestimmungen |  |
+| § 54 | Übergangsvorschrift zum Bilanzrechtsmodernisierungsgesetz |
+| § 55 | Übergangsvorschrift zum Gesetz zur Umsetzung der Aktionärsrechterichtlinie |
+| § 56 | Übergangsvorschrift zum Abschlussprüfungsreformgesetz |
+| § 57 | Übergangsvorschrift zum Finanzmarktintegritätsstärkungsgesetz |
+| § 58 | Übergangsvorschrift zum Gesetz zur Umsetzung der Richtlinie (EU) 2021/2101 im Hinblick auf die Offenlegung von Ertragsteuerinformationen durch bestimmte Unternehmen und Zweigniederlassungen sowie zur Änderung des Verbraucherstreitbeilegungsgesetzes und des Pflichtversicherungsgesetzes |
+
 ## Abschnitt 1: Allgemeine Vorschriften
 
 ### § 1 — Anzuwendende Vorschriften
@@ -118,6 +205,13 @@ Die Abstellung eines Mitglieds des Aufsichtsorgans zur Wahrnehmung der Aufgaben 
 
 ### § 17 — Zahl der Mitglieder und Zusammensetzung des Aufsichtsorgans
 
+(1) Das Aufsichtsorgan besteht aus drei Mitgliedern. Die Satzung kann eine bestimmte höhere Zahl festsetzen. Die Zahl muss durch drei teilbar sein, wenn dies für die Beteiligung der Arbeitnehmer auf Grund des SE-Beteiligungsgesetzes erforderlich ist. Die Höchstzahl beträgt bei Gesellschaften mit einem Grundkapital
+
+| bis zu 1 500 000 Euro | neun, |
+| --- | --- |
+| von mehr als 1 500 000 Euro | fünfzehn, |
+| von mehr als 10 000 000 Euro | einundzwanzig. |
+
 (2) Besteht bei einer börsennotierten SE das Aufsichtsorgan aus derselben Zahl von Anteilseigner- und Arbeitnehmervertretern, müssen in dem Aufsichtsorgan Frauen und Männer jeweils mit einem Anteil von mindestens 30 Prozent vertreten sein. Der Mindestanteil von jeweils 30 Prozent an Frauen und Männern im Aufsichtsorgan ist bei erforderlich werdenden Neubesetzungen einzelner oder mehrerer Sitze im Aufsichtsorgan zu beachten. Reicht die Zahl der neu zu besetzenden Sitze nicht aus, um den Mindestanteil zu erreichen, sind die Sitze mit Personen des unterrepräsentierten Geschlechts zu besetzen, um dessen Anteil sukzessive zu steigern. Bestehende Mandate können bis zu ihrem regulären Ende wahrgenommen werden.
 
 (3) Die Beteiligung der Arbeitnehmer nach dem SE-Beteiligungsgesetz bleibt unberührt.
@@ -168,6 +262,13 @@ Wählt eine SE gemäß Artikel 38 Buchstabe b der Verordnung in ihrer Satzung da
 
 ### § 23 — Zahl der Mitglieder des Verwaltungsrats
 
+(1) Der Verwaltungsrat besteht aus drei Mitgliedern. Die Satzung kann etwas anderes bestimmen; bei Gesellschaften mit einem Grundkapital von mehr als 3 Millionen Euro hat der Verwaltungsrat jedoch aus mindestens drei Personen zu bestehen. Die Höchstzahl der Mitglieder des Verwaltungsrats beträgt bei Gesellschaften mit einem Grundkapital
+
+| bis zu 1 500 000 Euro | neun, |
+| --- | --- |
+| von mehr als 1 500 000 Euro | fünfzehn, |
+| von mehr als 10 000 000 Euro | einundzwanzig. |
+
 (2) Die Beteiligung der Arbeitnehmer nach dem SE-Beteiligungsgesetz bleibt unberührt.
 
 ### § 24 — Zusammensetzung des Verwaltungsrats
@@ -214,6 +315,8 @@ Wählt eine SE gemäß Artikel 38 Buchstabe b der Verordnung in ihrer Satzung da
 
 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat oder Verwaltungsrat ein Vorstandsmitglied oder ein geschäftsführender Direktor der Gesellschaft angehört.
 
+Auf die Höchstzahl nach Satz 1 Nr. 1 sind bis zu fünf Sitze in Aufsichts- oder Verwaltungsräten nicht anzurechnen, die ein gesetzlicher Vertreter (beim Einzelkaufmann der Inhaber) des herrschenden Unternehmens eines Konzerns in zum Konzern gehörenden Handelsgesellschaften, die gesetzlich einen Aufsichtsrat oder einen Verwaltungsrat zu bilden haben, inne hat. Auf die Höchstzahl nach Satz 1 Nr. 1 sind Aufsichtsrats- oder Verwaltungsratsämter im Sinne der Nummer 1 doppelt anzurechnen, für die das Mitglied zum Vorsitzenden gewählt worden ist. Bei einer SE, die ein Unternehmen von öffentlichem Interesse nach § 316a Satz 2 des Handelsgesetzbuchs ist, müssen die Voraussetzungen des § 100 Absatz 5 des Aktiengesetzes erfüllt sein.
+
 (2) § 36 Abs. 3 Satz 2 in Verbindung mit § 6 Abs. 2 bis 4 des SE-Beteiligungsgesetzes oder eine Vereinbarung nach § 21 des SE-Beteiligungsgesetzes über weitere persönliche Voraussetzungen der Mitglieder der Arbeitnehmer bleibt unberührt.
 
 (3) Eine juristische Person kann nicht Mitglied des Verwaltungsrats sein.
@@ -243,6 +346,8 @@ Wählt eine SE gemäß Artikel 38 Buchstabe b der Verordnung in ihrer Satzung da
 1. die nach § 104 Abs. 1 Satz 3 des Aktiengesetzes Antragsberechtigten,
 
 2. der SE-Betriebsrat.
+
+Gegen die Entscheidung ist die Beschwerde zulässig.
 
 (2) Gehören dem Verwaltungsrat länger als drei Monate weniger Mitglieder als die durch Vereinbarung, Gesetz oder Satzung festgelegte Zahl an, so hat ihn das Gericht auf Antrag auf diese Zahl zu ergänzen. In dringenden Fällen hat das Gericht auf Antrag den Verwaltungsrat auch vor Ablauf der Frist zu ergänzen. Das Antragsrecht bestimmt sich nach Absatz 1. Gegen die Entscheidung ist die Beschwerde zulässig.
 
@@ -337,6 +442,8 @@ Für die Sorgfaltspflicht und Verantwortlichkeit der Verwaltungsratsmitglieder g
 1. im Fall des Mutterschutzes abberufen und dabei die Wiederbestellung nach Ablauf des Zeitraums der in § 3 Absatz 1 und 2 des Mutterschutzgesetzes genannten Schutzfristen zusichern,
 
 2. in den Fällen der Elternzeit, der Pflege eines Familienangehörigen oder der Krankheit abberufen und dabei die Wiederbestellung nach einem Zeitraum von bis zu drei Monaten entsprechend dem Verlangen des geschäftsführenden Direktors zusichern; der Verwaltungsrat kann von der Abberufung absehen, wenn ein wichtiger Grund vorliegt.
+
+In den in Satz 2 Nummer 2 genannten Fällen kann der Verwaltungsrat den geschäftsführenden Direktor auf dessen Verlangen für einen Zeitraum von bis zu zwölf Monaten abberufen. Das vorgesehene Ende der vorherigen Amtszeit bleibt auch als Ende der Amtszeit nach der Wiederbestellung bestehen. Im Übrigen bleiben die Regelungen des Absatzes 1 unberührt. Ein Unterschreiten der in der Satzung festgelegten Mindestzahl an geschäftsführenden Direktoren ist während des Zeitraums nach den Sätzen 2 oder 3 unbeachtlich. Absatz 1a und § 52a Absatz 2 Nummer 4 finden auf Bestellungen während des Zeitraums nach den Sätzen 2 oder 3 keine Anwendung, wenn das Beteiligungsgebot ohne die Abberufung eingehalten wäre. Von den Bestimmungen dieses Absatzes kann nicht gemäß Absatz 5 Satz 1 abgewichen werden. Absatz 8 in Verbindung mit § 88 des Aktiengesetzes ist während des Zeitraums nach den Sätzen 2 oder 3 entsprechend anzuwenden.
 
 (7) Geschäftsführende Direktoren berichten dem Verwaltungsrat entsprechend § 90 des Aktiengesetzes, sofern die Satzung oder die Geschäftsordnung nichts anderes vorsieht.
 
@@ -452,7 +559,13 @@ Die Satzung kann bestimmen, dass für einen Beschluss der Hauptversammlung über
 
 2. die eine große Kapitalgesellschaft (§ 267 Absatz 3 des Handelsgesetzbuchs) ist und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit vom Bund gehalten werden, oder
 
-3. die in der Regel mehr als 500 Arbeitnehmerinnen und Arbeitnehmer hat und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit a)vom Bund gehalten werden oderb)von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden. vom Bund gehalten werden oder von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden.
+3. die in der Regel mehr als 500 Arbeitnehmerinnen und Arbeitnehmer hat und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit
+
+a) vom Bund gehalten werden oder
+
+b) von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden.
+
+Anteile, die über ein Sondervermögen des Bundes gehalten werden, bleiben außer Betracht. Dem Bund stehen öffentlich-rechtliche Anstalten des Bundes, die unternehmerisch tätig sind, gleich.
 
 (2) Für eine SE mit Mehrheitsbeteiligung des Bundes gelten
 
@@ -482,6 +595,8 @@ Die Satzung kann bestimmen, dass für einen Beschluss der Hauptversammlung über
 
 3. Mitglieder des vertretungsberechtigten Organs einer Kapitalgesellschaft
 
+betreffen, gelten sie bei der SE mit dualistischem System in den Fällen der Nummern 1 und 3 für die Mitglieder des Leitungsorgans und in den Fällen der Nummer 2 für die Mitglieder des Aufsichtsorgans. Bei der SE mit monistischem System gelten sie in den Fällen der Nummern 1 und 3 für die geschäftsführenden Direktoren und in den Fällen der Nummer 2 für die Mitglieder des Verwaltungsrats. § 407a des Aktiengesetzes gilt bei Anwendung der Strafvorschriften des § 404a des Aktiengesetzes sowie der Bußgeldvorschriften des § 405 Absatz 3b und 3c des Aktiengesetzes entsprechend.
+
 (2) Die Strafvorschriften des § 399 Abs. 1 Nr. 6 und des § 401 des Aktiengesetzes gelten im Sinne des Artikels 9 Abs. 1 Buchstabe c Doppelbuchstabe ii der Verordnung auch für die SE mit dualistischem System. Soweit sie Mitglieder des Vorstands betreffen, gelten sie für die Mitglieder des Leitungsorgans.
 
 (3) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
@@ -494,11 +609,15 @@ Die Satzung kann bestimmen, dass für einen Beschluss der Hauptversammlung über
 
 4. als Abwickler einer SE mit monistischem System entgegen Artikel 9 Abs. 1 Buchstabe c Doppelbuchstabe ii der Verordnung in Verbindung mit § 266 Abs. 3 Satz 1 des Aktiengesetzes
 
+eine Versicherung nicht richtig abgibt.
+
 (4) Ebenso wird bestraft, wer bei einer SE mit monistischem System
 
 1. als Mitglied des Verwaltungsrats entgegen § 22 Abs. 5 Satz 1 die Hauptversammlung nicht oder nicht rechtzeitig einberuft oder ihr den Verlust nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig anzeigt oder
 
 2. als Mitglied des Verwaltungsrats entgegen § 22 Abs. 5 Satz 2 in Verbindung mit § 15a Abs. 1 Satz 1 der Insolvenzordnung
+
+die Eröffnung des Insolvenzverfahrens nicht oder nicht rechtzeitig beantragt.
 
 (5) Handelt der Täter in den Fällen des Absatzes 4 fahrlässig, so ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 

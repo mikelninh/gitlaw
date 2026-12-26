@@ -1,5 +1,4 @@
-# Anordnung über die Ernennung und Entlassung der Angehörigen der
-Grenzschutzreserve
+# Anordnung über die Ernennung und Entlassung der Angehörigen der Grenzschutzreserve
 
 **Abkürzung:** BGSResErnAnO
 **Ausfertigungsdatum:** 1976-07-15
@@ -14,6 +13,12 @@ Auf Grund des § 55 Abs. 1 des Gesetzes über den Bundesgrenzschutz vom 18. Augu
 
 2. Dienstbezeichnungen von Polizeivollzugsbeamten der Laufbahn des gehobenen Polizeivollzugsdienstes bis zur Dienstbezeichnung eines Polizeioberkommissars im BGS der Reserve
 
+führen, den Kommandeuren der Grenzschutzkommandos, dem Kommandeur der Grenzschutzschule, jeweils für ihren Geschäftsbereich.
+
 ### II.
 
+Für besondere Fälle behalte ich mir die Ernennung und Entlassung der in Abschnitt I Genannten vor. Diese Anordnung tritt am Tage nach ihrer Verkündung in Kraft.
+
 ### Schlußformel
+
+Der Bundesminister des Innern

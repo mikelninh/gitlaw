@@ -2,11 +2,73 @@
 
 **Abkürzung:** ESBO
 **Ausfertigungsdatum:** 1972-02-25
-**Stand:** Zuletzt geändert durch Art. 519 V v. 31.8.2015 I 1474
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 12 G v. 22.10.2026 I Nr. 318
 
 ---
 
 ### Inhaltsübersicht
+
+| Geltungsbereich | § 1 |
+| --- | --- |
+| Allgemeine Anforderungen | § 2 |
+| Ausnahmen, Genehmigungen | § 3 |
+| Begriffserklärungen für Bahnanlagen | § 4 |
+| Spurweite | § 5 |
+| Gleisbogen | § 6 |
+| Gleisneigung | § 7 |
+| Belastbarkeit des Oberbaus und der Bauwerke | § 8 |
+| Umgrenzung des lichten Raumes | § 9 |
+| Gleisabstand | § 10 |
+| Bahnübergänge | § 11 |
+| Höhengleiche Kreuzungen von Schienenbahnen | § 12 |
+| Bahnsteige, Rampen, Bahnhofsname | § 13 |
+| Signale und Weichen | § 14 |
+| Streckenblock, Zugbeeinflussung | § 15 |
+| Fernmeldeanlagen | § 16 |
+| Untersuchen und Überwachen der Bahn | § 17 |
+| Einteilung der Fahrzeuge, Begriffserklärungen | § 18 |
+| Radsatzlasten und Fahrzeuggewichte je Längeneinheit | § 19 |
+| Radsatzabstand und Bogenlauf | § 20 |
+| Räder und Radsätze | § 21 |
+| Begrenzung der Fahrzeuge | § 22 |
+| Bremsen | § 23 |
+| Zug- und Stoßeinrichtungen | § 24 |
+| Freie Räume und vorstehende Teile an den Stirnseiten der Fahrzeuge | § 25 |
+| (weggefallen) | § 26 |
+| Beschaffenheit der Fahrzeuge | § 27 |
+| Ausrüstung der Triebfahrzeuge | § 28 |
+| Ausrüstung der Wagen | § 29 |
+| (weggefallen) | § 30 |
+| (weggefallen) | § 31 |
+| Abnahme und Untersuchung der Fahrzeuge | § 32 |
+| Überwachungsbedürftige Anlagen der Fahrzeuge | § 33 |
+| Begriff, Art und Länge der Züge | § 34 |
+| Ausrüsten der Züge mit Bremsen | § 35 |
+| Zusammenstellen der Züge | § 36 |
+| (weggefallen) | § 37 |
+| Fahrordnung | § 38 |
+| Zugfolge | § 39 |
+| Fahrgeschwindigkeit | § 40 |
+| Schieben und Nachschieben der Züge | § 41 |
+| Rangieren, Hemmschuhe | § 42 |
+| Sichern stillstehender Fahrzeuge | § 43 |
+| Mitfahren im Führerraum | § 44 |
+| Besetzen der Triebfahrzeuge | § 45 |
+| Besetzen der Züge mit Zugbegleitern | § 46 |
+| Personal | § 47 |
+| Sicherheit und Ordnung auf dem Gebiet der Bahnanlagen | § 48 |
+| Ordnungswidrigkeiten | § 49 |
+| Inkrafttreten | § 50 |
+| (weggefallen) | § 51 |
+
+| Anlagen |  |
+| --- | --- |
+| 1 | Umgrenzung des lichten Raumes |
+| 2 | Vergrößerung des lichten Raumes und der Gleisabstände bei Gleisen ohne Rollfahrzeugbetrieb |
+| 3 | Vergrößerung des lichten Raumes und der Gleisabstände bei Gleisen mit Rollfahrzeugbetrieb |
+| 4 | Radsatz |
+| 5 | Räder |
+| 6 | Freie Räume und vorstehende Teile an den Stirnseiten der Fahrzeuge |
 
 ### Eingangsformel
 
@@ -28,9 +90,17 @@ Die Vorschriften des § 2 der EBO gelten entsprechend.
 
 (1) Ausnahmen können zulassen
 
-1. von allen Vorschriften dieser Verordnung zur Berücksichtigung besonderer Verhältnisse im Einzelfalla)für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Bundesministerium für Verkehr und digitale Infrastruktur; die zuständigen Landesbehörden sind zu unterrichten, wenn die Einheit des Eisenbahnwesens berührt wird;b)für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde; das Benehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur ist erforderlich, wenn die Einheit des Eisenbahnwesens berührt wird; für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Bundesministerium für Verkehr und digitale Infrastruktur; die zuständigen Landesbehörden sind zu unterrichten, wenn die Einheit des Eisenbahnwesens berührt wird; für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde; das Benehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur ist erforderlich, wenn die Einheit des Eisenbahnwesens berührt wird;
+1. von allen Vorschriften dieser Verordnung zur Berücksichtigung besonderer Verhältnisse im Einzelfall
 
-2. im übrigen, soweit Ausnahmen in den Vorschriften dieser Verordnung unter Hinweis auf diesen Absatz ausdrücklich vorgesehen sind,a)für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Eisenbahn-Bundesamtb)für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde. für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Eisenbahn-Bundesamt für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde.
+a) für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Bundesministerium für Verkehr und digitale Infrastruktur; die zuständigen Landesbehörden sind zu unterrichten, wenn die Einheit des Eisenbahnwesens berührt wird;
+
+b) für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde; das Benehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur ist erforderlich, wenn die Einheit des Eisenbahnwesens berührt wird;
+
+2. im übrigen, soweit Ausnahmen in den Vorschriften dieser Verordnung unter Hinweis auf diesen Absatz ausdrücklich vorgesehen sind,
+
+a) für Eisenbahnen des Bundes sowie für Eisenbahnverkehrsunternehmen mit Sitz im Ausland das Eisenbahn-Bundesamt
+
+b) für die nichtbundeseigenen Eisenbahnen die zuständige Landesbehörde.
 
 (2) Genehmigungen, die in den Vorschriften dieser Verordnung unter Hinweis auf diesen Absatz vorgesehen sind, erteilen
 
@@ -57,6 +127,20 @@ Die Vorschriften des § 2 der EBO gelten entsprechend.
 (1) Der Bogenhalbmesser in durchgehenden Hauptgleisen soll bei Neubauten nicht weniger als 50 m betragen.
 
 (2) Die Richtung durchgehender Hauptgleise darf sich in der Regel nur stetig ändern. Wo erforderlich, sind Übergangsbogen anzulegen.
+
+(3) In den Bogen der durchgehenden Hauptgleise muß in der Regel die äußere Schiene höher liegen als die innere (Überhöhung). Die Überhöhung darf höchstens betragen
+
+| 1. | bei Gleisen ohne Rollfahrzeugbetrieb |
+| --- | --- |
+| 100 mm beim Grundmaß der Spurweite |  |
+|  | von 1.000 mm, |
+| 50 mm beim Grundmaß der Spurweite |  |
+|  | von 750 mm, |
+| 2. | bei Gleisen mit Rollfahrzeugbetrieb |
+| 80 mm beim Grundmaß der Spurweite |  |
+|  | von 1.000 mm, |
+| 40 mm beim Grundmaß der Spurweite |  |
+|  | von 750 mm. |
 
 (4) Jede Änderung der Überhöhung ist durch eine Rampe zu vermitteln, deren Neigung nicht größer sein darf als 1:300.
 
@@ -110,27 +194,71 @@ Oberbau und Bauwerke müssen Fahrzeuge mit der jeweils zugelassenen Radsatzlast 
 
 (1) Der Abstand von Gleisen gleicher Spurweite ohne Rollfahrzeugbetrieb muß in der Geraden und in Bogen mit Halbmessern über 5.000 m mindestens betragen
 
-1. auf freier Strecke und bei Überladegleisen: Breite der Fahrzeugbegrenzung + 400 mm,
+1. auf freier Strecke und bei Überladegleisen:
 
-2. auf Bahnhöfen, ausgenommen Überladegleise,a)bei bestehenden Anlagen:Breite der Fahrzeugbegrenzung + 850 mm, b)bei Neubauten:Breite der Fahrzeugbegrenzung + 1.300 mm, bei bestehenden Anlagen: Breite der Fahrzeugbegrenzung + 850 mm, bei Neubauten: Breite der Fahrzeugbegrenzung + 1.300 mm,
+Breite der Fahrzeugbegrenzung + 400 mm,
 
-3. unter den in § 9 Abs. 3 genannten Voraussetzungen und wenn zwischen den Gleisen kein Sicherheitsraum erforderlich ist: Breite der Fahrzeugbegrenzung + 300 mm.
+2. auf Bahnhöfen, ausgenommen Überladegleise,
+
+a) bei bestehenden Anlagen:
+
+Breite der Fahrzeugbegrenzung + 850 mm,
+
+b) bei Neubauten:
+
+Breite der Fahrzeugbegrenzung + 1.300 mm,
+
+3. unter den in § 9 Abs. 3 genannten Voraussetzungen und wenn zwischen den Gleisen kein Sicherheitsraum erforderlich ist:
+
+Breite der Fahrzeugbegrenzung + 300 mm.
+
+Bei Schmalspurgleisen mit verschiedener Spurweite ist die Summe der halben Breiten der jeweiligen Fahrzeugbegrenzungen zugrunde zu legen.
 
 (2) In Bogen sind die Gleisabstände nach Absatz 1 um die Maße zu vergrößern, die sich nach § 9 Abs. 5 und Anlage 2 Nr. 1 ergeben.
+
+(3) Der Abstand von Gleisen mit Rollfahrzeugbetrieb muß in der Geraden und in Bogen mit Halbmessern von 1.500 m und mehr mindestens betragen
+
+| 1. | auf freier Strecke und bei Überladegleisen | 3,65 m, |  |
+| --- | --- | --- | --- |
+| 2. | auf Bahnhöfen, ausgenommen Überladegleise, |  |  |
+|  | a) | bei bestehenden Anlagen | 4,00 m, |
+|  | b) | bei Neubauten | 4,50 m. |
 
 (4) In Bogen mit Halbmessern von weniger als 1.500 m sind die Gleisabstände nach Absatz 3 um die Maße zu vergrößern, die sich aus Anlage 3 ergeben.
 
 (5) Der Abstand zwischen einem Regelspurgleis und einem Schmalspurgleis ohne Rollfahrzeugbetrieb soll bei bestehenden Anlagen und muß bei Neubauten mindestens betragen
 
-1. auf freier Strecke: 2,00 m + halbe Breite der Fahrzeugbegrenzung + 200 mm,
+1. auf freier Strecke:
 
-2. bei Überladegleisen: 1,85 m + halbe Breite der Fahrzeugbegrenzung + 200 mm,
+2,00 m + halbe Breite der Fahrzeugbegrenzung + 200 mm,
 
-3. auf Bahnhöfen, ausgenommen Überladegleise: 2,00 m + halbe Breite der Fahrzeugbegrenzung + 900 mm.
+2. bei Überladegleisen:
+
+1,85 m + halbe Breite der Fahrzeugbegrenzung + 200 mm,
+
+3. auf Bahnhöfen, ausgenommen Überladegleise:
+
+2,00 m + halbe Breite der Fahrzeugbegrenzung + 900 mm.
 
 (6) In Bogen sind die Gleisabstände nach Absatz 5 um die Summe der Maße zu vergrößern, die sich aus Anlage 2 Nr. 1 und 2 ergeben.
 
+(7) Der Abstand zwischen einem Regelspurgleis und einem Schmalspurgleis mit Rollfahrzeugbetrieb soll bei bestehenden Anlagen und muß bei Neubauten mindestens betragen
+
+| 1. | auf freier Strecke | 3,90 m, |
+| --- | --- | --- |
+| 2. | bei Überladegleisen | 3,65 m, |
+| 3. | auf Bahnhöfen, ausgenommen Überladegleise | 4,40 m. |
+
 (8) In Bogen sind die Gleisabstände nach Absatz 7 um die Summe der Maße zu vergrößern, die sich aus Anlage 2 Nr. 2 und Anlage 3 ergeben.
+
+(9) Die Gleisabstände nach den Absätzen 5 bis 8 dürfen, wenn die Spurweite des Regelspurgleises das Maß von 1.445 mm nicht überschreitet, wie folgt verkleinert werden:
+
+| Bogenhalbmesser des Regelspurgleises m | Zulässige Verkleinerung mm |
+| --- | --- |
+| bis 2.000 | 15 |
+| unter 2.000 bis 1.500 | 10 |
+| unter 1.500 bis 500 | 5 |
+| unter 500 bis 250 | 0 |
 
 (10) Die Vorschriften der Absätze 1 bis 9 sind bei drei- und vierschienigen Gleisen sowie für den Abstand zwischen Eisenbahngleisen und Straßenbahngleisen sinngemäß anzuwenden.
 
@@ -266,8 +394,9 @@ Die Vorschriften des § 17 der EBO gelten entsprechend.
 
 (3) Wie weit die Höhen der Zug- und Stoßeinrichtungen auch bei unterschiedlicher Belastung und unterschiedlichem Verschleißzustand der zu kuppelnden Fahrzeuge voneinander abweichen dürfen, richtet sich bei einfachen Puffern nach der Größe des Puffertellers und bei Mittelpufferkupplungen nach deren Greifbereich.
 
-### § 25 — Freie Räume und vorstehende Teile an den
-Stirnseiten der Fahrzeuge
+(4) Pufferscheiben müssen so bemessen sein, daß die Puffer beim Durchfahren von Gleisbogen mit Halbmessern von 50 m beim Grundmaß der Spurweite von 1.000 mm, 40 m beim Grundmaß der Spurweite von 750 mm nicht hintereinandergreifen können.
+
+### § 25 — Freie Räume und vorstehende Teile an den Stirnseiten der Fahrzeuge
 
 (1) An den Stirnseiten neu zu bauender Fahrzeuge außer Rollböcken muß auf jeder Seite der Zugeinrichtung ein Raum nach Anlage 6 freigehalten werden.
 
@@ -373,6 +502,10 @@ Die Vorschriften des § 33 der EBO gelten entsprechend.
 
 (4) Als größter Bremsweg ist 700 m zulässig.
 
+(5) Über das Bremsen auf Strecken mit einer maßgebenden Neigung von mehr als 40v.T. sind von den in Absatz 3 genannten Behörden besondere Vorschriften zu erlassen. Die maßgebende Neigung einer Strecke ist die Neigung der Verbindungslinie der beiden 2 000 m voneinander entfernten Punkte des Streckenabschnitts mit dem größten Höhenunterschied.
+
+(6) Das letzte oder vorletzte Fahrzeug eines Zuges muß eine wirkende Bremse haben. Hat das letzte Fahrzeug keine wirkende Bremse, so soll es nicht mit Reisenden besetzt sein. Bei Rollfahrzeugbetrieb dürfen auf Strecken mit einer geringeren maßgebenden Neigung als 10v.T. hinter der letzten wirkenden Bremse bis zu acht Rollfahrzeugradsätzen mit höchstens 60 t Gesamtgewicht laufen.
+
 (7) Bevor ein mit durchgehender Bremse fahrender Zug den Anfangsbahnhof verläßt, ist eine Bremsprobe vorzunehmen. Die Bremsprobe ist zu wiederholen, so oft der Führerstand gewechselt oder der Zug ergänzt oder getrennt wird, es sei denn, daß Fahrzeuge nur am Schluß abgehängt werden. Für Züge, die während mehrerer Fahrten unverändert bleiben, sind Ausnahmen zulässig (§ 3 Abs. 1 Nr. 2).
 
 ### § 36 — Zusammenstellen der Züge
@@ -380,6 +513,8 @@ Die Vorschriften des § 33 der EBO gelten entsprechend.
 (1) Die Radsatzlast und das Fahrzeuggewicht je Längeneinheit der Fahrzeuge dürfen nicht größer sein, als es für die zu befahrende Bahnstrecke zugelassen ist.
 
 (2) Schemelwagen, die durch Steifkupplung oder durch die Ladung selbst verbunden sind, müssen in den hinteren Teil des Zuges eingestellt werden. Wagenpaare, über die dieselbe Ladung reicht, und Wagen mit ungewöhnlicher Kupplung dürfen nicht unmittelbar vor oder hinter Wagen laufen, die mit Reisenden besetzt sind. Züge mit einer Geschwindigkeit bis zu 60 km/h sind von diesen Vorschriften ausgenommen.
+
+(3) Wagen, die nach der Gefahrgutverordnung Eisenbahn in der Fassung der Bekanntmachung vom 22. Juni 1983 (BGBl. I S. 827) mit dem Gefahrzettel für explosionsgefährliche Stoffe und mit einem Zettel mit rotem Ring auf weißem Grund gekennzeichnet sind, sind unter Anwendung besonderer Vorsichtsmaßnahmen in Züge einzustellen und zu befördern. Solche Maßnahmen sind auch bei anderen Wagen notwendig, wenn ihre Beförderung auf Rollfahrzeugen besondere Vorsicht erfordert.
 
 (4) Beladene Rollböcke sind mit anderen Schmalspurfahrzeugen durch Zwischenwagen (Übergangswagen) oder Kuppelstangen zu kuppeln; unter sich sind sie über die verladenen Regelspurfahrzeuge oder durch Kuppelstangen zu verbinden.
 
@@ -411,13 +546,25 @@ Die Vorschriften des § 39 der EBO gelten entsprechend.
 
 5. den betrieblichen Verhältnissen
 
+und von den Vorschriften der folgenden Absätze.
+
 (2) Die zulässige Geschwindigkeit beträgt
 
-1. für durchgehend gebremste Züge: 80 km/h auf Strecken mit dem Grundmaß der Spurweite von 1.000 mm, 60 km/h auf Strecken mit dem Grundmaß der Spurweite von 750 mm;
+1. für durchgehend gebremste Züge:
 
-2. für Züge ohne durchgehende Bremse: 50 km/h;
+80 km/h auf Strecken mit dem Grundmaß der Spurweite von 1.000 mm,
 
-3. für Züge mit Rollfahrzeugen: 30 km/h auf Strecken mit dem Grundmaß der Spurweite von 1.000 mm, 20 km/h auf Strecken mit dem Grundmaß der Spurweite von 750 mm.
+60 km/h auf Strecken mit dem Grundmaß der Spurweite von 750 mm;
+
+2. für Züge ohne durchgehende Bremse:
+
+50 km/h;
+
+3. für Züge mit Rollfahrzeugen:
+
+30 km/h auf Strecken mit dem Grundmaß der Spurweite von 1.000 mm,
+
+20 km/h auf Strecken mit dem Grundmaß der Spurweite von 750 mm.
 
 (3) Die zulässige Geschwindigkeit beträgt bei Zügen nach Absatz 2 Nr. 1 nur 50 km/h, wenn
 
@@ -434,6 +581,18 @@ Die Vorschriften des § 39 der EBO gelten entsprechend.
 (7) In Gleisbogen darf die Geschwindigkeit von Zügen ohne Rollfahrzeuge betragen
 
 1. bei dem Grundmaß der Spurweite von 1.000 mm:
+
+R 1,5 V = Wurzel aus ---- x (ü x ---- + 130) 11,8 1,0
+
+2. bei dem Grundmaß der Spurweite von 750 mm:
+
+R 1,5 V = Wurzel aus ---- x (ü x ---- + 130) 11,8 0,75
+
+V = Geschwindigkeit in km/h
+
+R = Bogenhalbmesser in m
+
+ü = Überhöhung in mm.
 
 (8) In Gleisbogen mit Halbmessern unter 100 m darf die Geschwindigkeit von Zügen mit Rollfahrzeugen höchstens 20 km/h betragen.
 
@@ -505,6 +664,8 @@ Die Vorschriften des § 44 der EBO gelten entsprechend.
 
 5. Leerreisezüge.
 
+Die Züge müssen gezogen oder von der Spitze aus gesteuert werden, und alle Fahrzeuge müssen an die durchgehende Bremse angeschlossen sein. Bei indirekt gesteuerten Wendezügen darf der zweite Mann das nicht führende Triebfahrzeug bedienen.
+
 (3) Bei einmänniger Besetzung des führenden Fahrzeugs dürfen ohne Zugbegleiter verkehren
 
 1. Reisezüge bis zu 100 m Gesamtlänge mit Sicherheitsfahrschaltung, wenn das Schließen der Wagentüren vom Triebfahrzeugführer überwacht wird oder wenn sie vom führenden Fahrzeug aus geschlossen werden,
@@ -527,7 +688,7 @@ Die Vorschriften der §§ 62 bis 64a der EBO gelten entsprechend.
 
 ### § 49 — Ordnungswidrigkeiten
 
-(1) Ordnungswidrig im Sinne des § 28 des Allgemeinen Eisenbahngesetzes handelt, wer entgegen den Vorschriften des § 48 vorsätzlich
+(1) Ordnungswidrig im Sinne des § 28 des Allgemeinen Eisenbahngesetzes handelt, wer entgegen den Vorschriften des § 48 vorsätzlich 1.
 
 2. an einer nicht dazu bestimmten Seite eines Fahrzeugs oder an einer nicht dazu bestimmten Stelle einsteigt oder aussteigt,
 
@@ -547,7 +708,7 @@ Die Vorschriften der §§ 62 bis 64a der EBO gelten entsprechend.
 
 5. eine Schranke oder eine sonstige Sicherungseinrichtung unerlaubt öffnet, ein Fahrthindernis bereitet oder eine andere betriebsstörende oder betriebsgefährdende Handlung vornimmt.
 
-(3) Die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach den Absätzen 1 und 2 wird im Bereich der Eisenbahnen des Bundes auf die in der Rechtsverordnung nach § 58 Abs. 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde übertragen.
+(3) Die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach den Absätzen 1 und 2 wird im Bereich der Eisenbahnen des Bundes auf die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde übertragen.
 
 ### § 50 — Inkrafttreten
 
@@ -561,16 +722,149 @@ Die Vorschriften der §§ 62 bis 64a der EBO gelten entsprechend.
 
 ### Schlußformel
 
-### Anlage 1 — Bild 1, 2 und 3
+Der Bundesminister für Verkehr
+
+### Anlage 1 — Bild 1, 2 und 3 (Zu den §§ 9 und 22) Umgrenzung des lichten Raumes
+
+(Inhalt: nicht darstellbare Abbildungen, Fundstelle: BGBl I 1972, 280 - 281)
 
 ### Anlage 2 — (zu den §§ 9 und 10)
 
-### Anlage 3 — (zu den §§ 9 und 10)
+Fundstelle des Originaltextes: BGBl. I 1972, 282
 
-1. Wenn regelspurige Güterwagen unbeschränkt befördert werden
+| 1. Vergrößerung des lichten Raumes und der Gleisabstände bei Gleisen ohne Rollfahrzeugbetrieb |  |  |
+| --- | --- | --- |
+| Bogenhalbmesser | Bogeninnenseite | Bogenaußenseite |
+| m | mm | mm |
+| >= 5.000 | 20 | 20 |
+| 2.000 | 25 | 25 |
+| 500 | 25 | 25 |
+| 400 | 30 | 30 |
+| 250 | 30 | 30 |
+| 225 | 35 | 35 |
+| 180 | 35 | 35 |
+| 150 | 40 | 40 |
+| 120 | 60 | 45 |
+| 100 | 80 | 55 |
+| 80 | 105 | 75 |
+| 60 | 150 | 105 |
+| 50 | 185 | 135 |
+| 40 | 240 | 175 |
+| Zwischenwerte dürfen gradlinig eingeschaltet werden; die Maße der Vergrößerung sind auf volle 5 mm aufzurunden. |  |  |
+| 2. Vergrößerung der Gleisabstände bei Regelspurgleisen |  |  |
+| Bogenhalbmesser | Bogeninnenseite | Bogenaußenseite |
+| m | mm | mm |
+| 250 | 0 | 0 |
+| 225 | 25 | 30 |
+| 200 | 50 | 65 |
+| 190 | 65 | 80 |
+| 180 | 80 | 100 |
+| 150 | 135 | 170 |
+| 120 | 335 | 365 |
+| 100 | 530 | 570 |
+| Zwischenwerte dürfen gradlinig eingeschaltet werden; die Maße der Vergrößerung sind auf volle 5 mm aufzurunden. |  |  |
 
-### Anlage 4 — (zu § 21)
+### Anlage 3 — (zu den §§ 9 und 10) Vergrößerung des lichten Raumes und der Gleisabstände bei Gleisen mit Rollfahrzeugbetrieb
 
-### Anlage 5 — (zu § 21)
+(Fundstelle: BGBl. I 1972, 283 - 284)
 
-### Anlage 6 — (zu § 25)
+| 1. Wenn regelspurige Güterwagen unbeschränkt befördert werden |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Bogenhalbmesser | Bei Rollbockverkehr | Bei Rollwagenverkehr |  |  |
+| Bogeninnenseite | Bogenaußenseite | Bogeninnenseite | Bogenaußenseite |  |
+| m | mm | mm | mm | mm |
+| unter 1.500 bis 500 | 0 | 0 | 0 | 20 |
+| unter 500 bis 300 | 0 | 0 | 0 | 40 |
+| unter 300 bis 250 | 30 | 10 | 20 | 60 |
+| unter 250 bis 225 | 60 | 30 | 60 | 60 |
+| unter 225 bis 200 | 90 | 60 | 80 | 70 |
+| unter 200 bis 190 | 100 | 100 | 100 | 70 |
+| unter 190 bis 180 | 130 | 100 | 110 | 80 |
+| unter 180 bis 150 | 190 | 170 | 180 | 120 |
+| unter 150 bis 120 | 370 | 360 | 390 | 320 |
+| unter 120 bis 100 | 590 | 550 | 600 | 510 |
+| unter 100 bis 90 | 730 | 690 | 750 | 650 |
+| unter 90 bis 80 | 900 | 840 | 910 | 800 |
+| unter 80 bis 70 | 1.120 | 1.050 | 1.160 | 1.010 |
+| unter 70 bis 60 | 1.420 | 1.300 | 1.460 | 1.260 |
+| 2. Wenn regelspurige Güterwagen mit höchstens 15,00 m Drehzapfenabstand befördert werden |  |  |  |  |
+| Bogenhalbmesser | Bei Rollbockverkehr | Bei Rollwagenverkehr |  |  |
+| Bogeninnenseite | Bogenaußenseite | Bogeninnenseite | Bogenaußenseite |  |
+| m | mm | mm | mm | mm |
+| unter 1.500 bis 500 | 0 | 0 | 0 | 20 |
+| unter 500 bis 300 | 0 | 0 | 0 | 40 |
+| unter 300 bis 250 | 10 | 10 | 20 | 60 |
+| unter 250 bis 225 | 30 | 30 | 60 | 60 |
+| unter 225 bis 200 | 50 | 50 | 60 | 70 |
+| unter 200 bis 190 | 70 | 70 | 70 | 70 |
+| unter 190 bis 180 | 100 | 100 | 80 | 80 |
+| unter 180 bis 150 | 110 | 140 | 120 | 120 |
+| unter 150 bis 120 | 170 | 220 | 190 | 190 |
+| unter 120 bis 100 | 220 | 300 | 260 | 260 |
+| unter 100 bis 80 | 310 | 430 | 360 | 380 |
+| unter 80 bis 60 | 450 | 630 | 530 | 580 |
+| unter 60 bis 50 | 570 | 790 | 670 | 740 |
+| unter 50 bis 40 | 740 | 1.030 | 880 | 980 |
+| unter 40 bis 35 | 880 | 1.210 | 1.030 | 1.160 |
+| unter 35 bis 30 | 1.050 | 1.430 | 1.230 | 1.370 |
+| unter 30 bis 25 | 1.290 | 1.730 | 1.520 | 1.670 |
+| unter 25 bis 20 | 1.660 | 2.160 | 1.950 | 2.100 |
+| unter 20 bis 15 | 2.310 | 2.830 | 2.710 | 2.750 |
+| 3. Wenn regelspurige Güterwagen mit höchstens 8,00 m Radsatzabstand oder Drehzapfenabstand befördert werden |  |  |  |  |
+| Bogenhalbmesser | Bei Rollbockverkehr | Bei Rollwagenverkehr |  |  |
+| Bogeninnenseite | Bogenaußenseite | Bogeninnenseite | Bogenaußenseite |  |
+| m | mm | mm | mm | mm |
+| unter 1.500 bis 500 | 0 | 0 | 0 | 20 |
+| unter 500 bis 300 | 0 | 0 | 0 | 40 |
+| unter 300 bis 250 | 10 | 10 | 0 | 60 |
+| unter 250 bis 225 | 20 | 20 | 0 | 60 |
+| unter 225 bis 200 | 30 | 30 | 10 | 70 |
+| unter 200 bis 190 | 40 | 40 | 10 | 70 |
+| unter 190 bis 180 | 40 | 40 | 10 | 80 |
+| unter 180 bis 150 | 60 | 60 | 30 | 100 |
+| unter 150 bis 120 | 100 | 100 | 60 | 140 |
+| unter 120 bis 100 | 110 | 150 | 70 | 190 |
+| unter 100 bis 80 | 140 | 210 | 110 | 270 |
+| unter 80 bis 60 | 200 | 310 | 170 | 390 |
+| unter 60 bis 50 | 250 | 390 | 220 | 480 |
+| unter 50 bis 40 | 320 | 500 | 290 | 630 |
+| unter 40 bis 35 | 380 | 600 | 350 | 740 |
+| unter 35 bis 30 | 450 | 710 | 420 | 880 |
+| unter 30 bis 25 | 540 | 860 | 510 | 1.060 |
+| unter 25 bis 20 | 680 | 1.080 | 650 | 1.330 |
+| unter 20 bis 15 | 920 | 1.440 | 900 | 1.760 |
+| 4. Wenn regelspurige Güterwagen mit höchstens 4,50 m Radsatzabstand befördert werden |  |  |  |  |
+| Bogenhalbmesser | Bei Rollbockverkehr | Bei Rollwagenverkehr |  |  |
+| Bogeninnenseite | Bogenaußenseite | Bogeninnenseite | Bogenaußenseite |  |
+| m | mm | mm | mm | mm |
+| unter 1.500 bis 500 | 0 | 0 | 0 | 20 |
+| unter 500 bis 300 | 0 | 0 | 0 | 40 |
+| unter 300 bis 250 | 10 | 10 | 0 | 60 |
+| unter 250 bis 225 | 20 | 20 | 0 | 60 |
+| unter 225 bis 200 | 20 | 20 | 10 | 70 |
+| unter 200 bis 190 | 20 | 20 | 10 | 70 |
+| unter 190 bis 180 | 20 | 20 | 10 | 80 |
+| unter 180 bis 150 | 20 | 30 | 20 | 90 |
+| unter 150 bis 120 | 30 | 50 | 30 | 110 |
+| unter 120 bis 100 | 30 | 70 | 50 | 140 |
+| unter 100 bis 80 | 40 | 100 | 60 | 170 |
+| unter 80 bis 60 | 50 | 140 | 100 | 230 |
+| unter 60 bis 50 | 60 | 170 | 130 | 270 |
+| unter 50 bis 40 | 80 | 220 | 180 | 340 |
+| unter 40 bis 35 | 90 | 270 | 210 | 400 |
+| unter 35 bis 30 | 100 | 320 | 250 | 460 |
+| unter 30 bis 25 | 130 | 390 | 310 | 550 |
+| unter 25 bis 20 | 160 | 490 | 390 | 670 |
+| unter 20 bis 15 | 210 | 650 | 540 | 890 |
+
+### Anlage 4 — (zu § 21) Radsatz
+
+(Inhalt: nicht darstellbare Abbildung, Fundstelle: BGBl I 1972, 285)
+
+### Anlage 5 — (zu § 21) Räder
+
+(Inhalt: nicht darstellbare Abbildungen, Fundstelle: BGBl I 1972, 286)
+
+### Anlage 6 — (zu § 25) Freie Räume und vorstehende Teile an den Stirnseiten der Fahrzeuge
+
+(Inhalt: nicht darstellbare Abbildungen, Fundstelle: BGBl I 1972, 287)

@@ -2,7 +2,8 @@
 
 **Abkürzung:** ContStifG
 **Ausfertigungsdatum:** 2005-10-13
-**Stand:** Neugefasst durch Bek. v. 25.6.2009 I 1537
+**Stand:** zuletzt geändert durch Art. 1 G v. 9.7.2021 I 2512
+**Hinweis:** Neugefasst durch Bek. v. 25.6.2009 I 1537
 
 ---
 
@@ -41,6 +42,8 @@ Die Stiftung verfolgt ausschließlich und unmittelbar steuerbegünstigte Zwecke 
 6. Mitteln in Höhe von 5 Millionen Euro, die der Bund nach § 4 Absatz 1 Nummer 1 des Errichtungsgesetzes zur Verfügung gestellt hat;
 
 7. den Zuwendungen nach Absatz 2
+
+und dem daraus erwirtschafteten Vermögen.
 
 (2) Die Stiftung ist berechtigt, Zuwendungen von dritter Seite anzunehmen. Die Stiftung wirbt um weitere Zuwendungen bei Dritten.
 
@@ -110,7 +113,11 @@ Die Mittel der Stiftung dürfen nur für die Stiftungszwecke verwendet werden.
 
 Die Leistungen nach diesem Abschnitt sind aus dem Stiftungsvermögen zu erbringen. Es sind zu verwenden:
 
-1. für die jährlichen Sonderzahlungen an die leistungsberechtigten Personen nach den §§ 12 und 13 a)die Mittel nach § 4 Abs. 1 Nummer 3 und die daraus erzielten Erträge sowieb)die Mittel nach § 4 Abs. 1 Nummer 4 in Höhe von 50 Millionen Euro und die daraus seit dem 1. Januar 2009 erzielten Erträge; die Mittel nach § 4 Abs. 1 Nummer 3 und die daraus erzielten Erträge sowie die Mittel nach § 4 Abs. 1 Nummer 4 in Höhe von 50 Millionen Euro und die daraus seit dem 1. Januar 2009 erzielten Erträge;
+1. für die jährlichen Sonderzahlungen an die leistungsberechtigten Personen nach den §§ 12 und 13
+
+a) die Mittel nach § 4 Abs. 1 Nummer 3 und die daraus erzielten Erträge sowie
+
+b) die Mittel nach § 4 Abs. 1 Nummer 4 in Höhe von 50 Millionen Euro und die daraus seit dem 1. Januar 2009 erzielten Erträge;
 
 2. für die Leistungen zur Deckung spezifischer Bedarfe und für die Förderung multidisziplinärer medizinischer Kompetenzzentren einschließlich der sonstigen Kosten sowie der Verwaltungskosten im Zusammenhang mit den Leistungen zur Deckung spezifischer Bedarfe und der Förderung der Kompetenzzentren die Mittel nach § 4 Absatz 1 Nummer 2;
 
@@ -134,6 +141,8 @@ Die Leistungen nach diesem Abschnitt sind aus dem Stiftungsvermögen zu erbringe
 
 4. eine jährliche Sonderzahlung, die erstmals für das Jahr 2009 und letztmalig für das Jahr 2022 gewährt wird.
 
+Die jährlichen Leistungen zur Deckung spezifischer Bedarfe, zur Förderung multidisziplinärer medizinischer Kompetenzzentren und die jährlichen Sonderzahlungen werden nur geleistet, soweit dafür Mittel nach § 11 Satz 2 Nummer 1 und 2 im Stiftungsvermögen vorhanden sind. Als jährliche Sonderzahlung werden im Jahr 2022 die gemäß § 11 Satz 2 Nummer 1 insgesamt für die jährlichen Sonderzahlungen zur Verfügung stehenden Mittel bis einschließlich 30. Juni 2022 an die leistungsberechtigten Personen ausgezahlt.
+
 (2) Die Höhe der in Absatz 1 genannten Leistungen richtet sich nach der Schwere des Körperschadens und der hierdurch hervorgerufenen Körperfunktionsstörungen und liegt
 
 1. bei der einmaligen Kapitalentschädigung zwischen 1 278 Euro und 12 782 Euro,
@@ -141,6 +150,8 @@ Die Leistungen nach diesem Abschnitt sind aus dem Stiftungsvermögen zu erbringe
 2. bei der monatlichen Conterganrente zwischen 662 Euro und 7 480 Euro,
 
 3. bei den jährlichen Leistungen zur Deckung spezifischer Bedarfe zwischen 876 Euro und 9 900 Euro. Zusätzlich erhält jede leistungsberechtigte Person einen jährlichen Sockelbetrag von 4 800 Euro.
+
+In leichten Fällen sind die Leistungen auf die Kapitalentschädigung zu beschränken. Die Höhe der Conterganrente wird durch das Bundesministerium für Familie, Senioren, Frauen und Jugend jeweils entsprechend dem Prozentsatz angepasst, um den sich die Renten der gesetzlichen Rentenversicherung verändern. Die Anpassung nach Satz 4 erfolgt jeweils zum gleichen Zeitpunkt, zu dem die Renten der gesetzlichen Rentenversicherung angepasst werden.
 
 (3) Auf Antrag ist die Conterganrente zu kapitalisieren, wenn dies im Interesse des Menschen mit Behinderungen liegt. Die Conterganrente kann auf Antrag auch teilweise kapitalisiert werden. Die Kapitalisierung ist auf die für einen Zeitraum von höchstens fünf Jahre zustehende Conterganrente beschränkt. Der Anspruch auf Conterganrente, an deren Stelle die Kapitalabfindung tritt, erlischt für die Dauer des Zeitraumes, für den die Kapitalisierung gewährt wird, mit Ablauf des Monats, der auf den Monat der Auszahlung der Abfindung folgt.
 
@@ -231,6 +242,8 @@ Soweit die Conterganstiftung Leistungen zur Deckung spezifischer Bedarfe nach de
 1. nach dem 1. Januar 2017 ausgezahlt werden und
 
 2. zur Deckung spezifischer Bedarfe ab dem 1. Januar 2017 bestimmt sind,
+
+werden diese auf Leistungen nach § 13 Absatz 1 Satz 1 Nummer 3 angerechnet.
 
 ### § 25 — Bericht
 

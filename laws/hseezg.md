@@ -2,7 +2,7 @@
 
 **Abkürzung:** HSeeZG
 **Ausfertigungsdatum:** 2015-11-25
-**Stand:** Zuletzt geändert durch Art. 180 V v. 19.6.2020 I 1328
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 19 G v. 22.10.2026 I Nr. 318
 
 ---
 
@@ -44,6 +44,8 @@
 
 ### § 3 — Befugnisse des Kapitäns nach dem Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt (SUA-Übereinkommen) und dem Protokoll vom 14. Oktober 2005 zu diesem Übereinkommen (SUA-Änderungsprotokoll)
 
+(1) Hat der Kapitän eines Schiffes, das die Bundesflagge führt, Anlass zu der Annahme, dass eine Person an Bord eine Straftat begangen hat, die in Artikel 3, 3bis, 3ter oder 3quater des Übereinkommens vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt (BGBl. 1990 II S. 494, 496) in der Fassung von Artikel 8 des Änderungsprotokolls vom 14. Oktober 2005 genannt ist, und hat er die Absicht, diese Person einem ausländischen Staat zu übergeben, so ist er verpflichtet, die Behörden dieses Empfangsstaates, sofern durchführbar, vor Einlaufen in das Küstenmeer dieses Staates von dieser Absicht sowie den Gründen für die Übergabe zu unterrichten.
+
 (2) Der Kapitän eines Schiffes nach Absatz 1 kann Gegenstände, die sich auf eine der in Absatz 1 genannten Straftaten beziehen und deren Verbleib an Bord eine unmittelbare Gefahr für die Sicherheit des Schiffes oder der Besatzung darstellen würde, den Behörden des Empfangsstaates übergeben.
 
 (3) Beabsichtigt der Kapitän eines Schiffes eine Maßnahme nach Absatz 1 oder Absatz 2, so teilt er dies vorab der Zentralen Kontaktstelle des Bundes im Gemeinsamen Lagezentrum See des Maritimen Sicherheitszentrums Cuxhaven mit.
@@ -53,6 +55,8 @@
 1. der Unterrichtung der zuständigen Stellen nach Absatz 1 oder Absatz 3,
 
 2. der Übergabe von Personen nach Absatz 1 oder Gegenständen nach Absatz 2
+
+unverzüglich im Schiffstagebuch zu dokumentieren.
 
 (5) Ist der Empfangsstaat nur Vertragspartei des in Absatz 1 genannten Übereinkommens und nicht zugleich des Änderungsprotokolls vom 14. Oktober 2005, so gelten die Absätze 1 bis 4 nur im Hinblick auf die in Artikel 3 dieses Übereinkommens genannten Straftaten.
 
@@ -80,9 +84,15 @@
 
 2. die Anordnung und Durchführung von Zwangsmaßnahmen nach dem dem Ersuchen zugrunde liegenden Sachverhalt auch nach deutschem Recht zulässig wäre,
 
-3. der ersuchende Staat zusichert, a)gegen Besatzungsmitglieder nur diejenigen Maßnahmen zu ergreifen, die für die Suche nach Beweismitteln und deren Sicherstellung unerlässlich sind, undb)im Falle, dass das Schiff in das Hoheitsgebiet des ersuchenden Staates oder eines Drittstaates verbracht wird, Mitglieder der Besatzung, gegen die der Verdacht einer Straftat besteht, nicht für ein von ihm geführtes Ermittlungsverfahren in Haft zu nehmen oder dafür einer sonstigen Beschränkung ihrer persönlichen Freiheit zu unterwerfen, und gegen Besatzungsmitglieder nur diejenigen Maßnahmen zu ergreifen, die für die Suche nach Beweismitteln und deren Sicherstellung unerlässlich sind, und im Falle, dass das Schiff in das Hoheitsgebiet des ersuchenden Staates oder eines Drittstaates verbracht wird, Mitglieder der Besatzung, gegen die der Verdacht einer Straftat besteht, nicht für ein von ihm geführtes Ermittlungsverfahren in Haft zu nehmen oder dafür einer sonstigen Beschränkung ihrer persönlichen Freiheit zu unterwerfen, und
+3. der ersuchende Staat zusichert,
+
+a) gegen Besatzungsmitglieder nur diejenigen Maßnahmen zu ergreifen, die für die Suche nach Beweismitteln und deren Sicherstellung unerlässlich sind, und
+
+b) im Falle, dass das Schiff in das Hoheitsgebiet des ersuchenden Staates oder eines Drittstaates verbracht wird, Mitglieder der Besatzung, gegen die der Verdacht einer Straftat besteht, nicht für ein von ihm geführtes Ermittlungsverfahren in Haft zu nehmen oder dafür einer sonstigen Beschränkung ihrer persönlichen Freiheit zu unterwerfen, und
 
 4. der ersuchende Staat sich verpflichtet, für den durch die Maßnahme verursachten Schaden einen angemessenen Ausgleich zu gewähren, falls der dem Ersuchen zugrunde liegende Tatverdacht sich als unbegründet erweist und keine den Tatverdacht begründende Handlung des Geschädigten festzustellen ist.
+
+Die Genehmigung kann im Einzelfall hinsichtlich des Umfanges der beabsichtigten Maßnahmen mit Auflagen oder Bedingungen versehen werden, wenn dies aus Gründen der Verhältnismäßigkeit geboten ist. Die Möglichkeit, den ersuchenden Staat um Festnahme einer beschuldigten Person im Hinblick auf ein in der Bundesrepublik Deutschland geführtes Strafverfahren zu ersuchen, bleibt unberührt.
 
 (4) In den Fällen der Absätze 2 und 3 sollen, soweit der Untersuchungszweck nicht gefährdet wird, der Eigentümer und falls möglich der Ausrüster eines Schiffes vom Inhalt der Genehmigung und von der vom ersuchenden Staat eingegangenen Zusicherung unverzüglich unterrichtet werden.
 
@@ -94,9 +104,9 @@
 
 ### § 6 — Entschädigung
 
-(1) Auf Maßnahmen, um deren Durchführung nach § 1 Absatz 1 ersucht wird oder deren Durchführung nach § 2 Absatz 1 bewilligt wird, sind die §§ 51 bis 56 des Bundespolizeigesetzes entsprechend anzuwenden.
+(1) Auf Maßnahmen, um deren Durchführung nach § 1 Absatz 1 ersucht wird oder deren Durchführung nach § 2 Absatz 1 bewilligt wird, sind die §§ 86 bis 91 des Bundespolizeigesetzes entsprechend anzuwenden.
 
-(2) Auf strafprozessuale Maßnahmen im Rahmen von § 5 sind die §§ 51 bis 56, ausgenommen § 52 Absatz 1 Satz 2 und Absatz 2, des Bundespolizeigesetzes entsprechend anzuwenden.
+(2) Auf strafprozessuale Maßnahmen im Rahmen von § 5 sind die §§ 86 bis 91, ausgenommen § 87 Absatz 1 Satz 2 und Absatz 2, des Bundespolizeigesetzes entsprechend anzuwenden.
 
 ### § 7 — Datenverarbeitung
 
@@ -107,6 +117,8 @@ Die nach diesem Gesetz zuständigen Bundesbehörden können personenbezogene Dat
 2. die der zuständigen Behörde durch den Kapitän eines Schiffes nach § 3 Absatz 1 und 3 übermittelt werden,
 
 3. die der zuständigen Behörde von einem ausländischen Staat oder die von der zuständigen Behörde an einen ausländischen Staat übermittelt werden,
+
+um Strafverfolgungsmaßnahmen nach § 5 Absatz 1 bis 3 durchzusetzen.
 
 ## Abschnitt 2: Schlussbestimmungen
 

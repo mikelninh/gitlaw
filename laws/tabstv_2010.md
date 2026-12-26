@@ -2,7 +2,7 @@
 
 **Abkürzung:** TabStV 2010
 **Ausfertigungsdatum:** 2009-10-05
-**Stand:** Zuletzt geändert durch Art. 1 V v. 17.6.2024 I Nr. 204
+**Stand:** Zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 309
 
 ---
 
@@ -14,37 +14,37 @@
 
 Im Sinn dieser Verordnung ist
 
-1.
+1. EMCS-Durchführungsverordnung: die Verordnung (EG) Nr. 684/2009 der Kommission vom 24. Juli 2009 zur Durchführung der Richtlinie 2008/118/EG des Rates in Bezug auf die EDV-gestützten Verfahren für die Beförderung verbrauchsteuerpflichtiger Waren unter Steueraussetzung (ABl. L 197 vom 29.7.2009, S. 24), die zuletzt durch die Durchführungsverordnung (EU) 2020/1811 (ABl. L 404 vom 2.12.2020, S. 3) geändert worden ist, in der jeweils geltenden Fassung;
 
-2.
+2. EDV-gestütztes Beförderungs- und Kontrollsystem: System, über das Personen, die an der Beförderung von Tabakwaren unter Steueraussetzung oder an der Lieferung von Tabakwaren zu gewerblichen Zwecken nach § 23 des Gesetzes beteiligt sind, elektronische Meldungen über Bewegungen von Tabakwaren mit der Zollverwaltung austauschen; das System dient der Kontrolle dieser Bewegungen;
 
-3.
+3. elektronisches Verwaltungsdokument: Entwurf des elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz, der mit einem eindeutigen Referenzcode versehen ist;
 
-4.
+4. Begleitdokument: begleitendes Verwaltungsdokument nach amtlich vorgeschriebenem Vordruck;
 
-5.
+5. vereinfachtes elektronisches Verwaltungsdokument: Entwurf des vereinfachten elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz, der mit einem eindeutigen Referenzcode versehen ist;
 
-6.
+6. Ausfallverfahren: ein Verfahren, das zu Beginn, während oder nach der Beendigung der Beförderung von Tabakwaren unter Steueraussetzung oder zu Beginn, während oder nach der Lieferung von Tabakwaren zu gewerblichen Zwecken nach § 23 des Gesetzes angewendet wird, wenn das EDV-gestützte Beförderungs- und Kontrollsystem nicht zur Verfügung steht;
 
-7.
+7. Durchführungsverordnung zum Unionszollkodex: die Durchführungsverordnung (EU) 2015/2447 der Kommission vom 24. November 2015 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates zur Festlegung des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 558; L 101 vom 13.4.2017, S. 166; L 157 vom 20.6.2018, S. 27; L 387 vom 19.11.2020, S. 31), die zuletzt durch die Durchführungsverordnung (EU) 2021/235 (ABl. L 63 vom 23.2.2021, S. 386) geändert worden ist, in der jeweils geltenden Fassung;
 
-8.
+8. Ausgangszollstelle: die nach Artikel 329 der Durchführungsverordnung zum Unionszollkodex bestimmte Zollstelle;
 
-9.
+9. Delegierte Verordnung zum Unionszollkodex: die Delegierte Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 87 vom 2.4.2016, S. 35; L 264 vom 30.9.2016, S. 44; L 101 vom 13.4.2017, S. 164), die zuletzt durch die Delegierte Verordnung (EU) 2021/234 (ABl. L 63 vom 23.2.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
 
 ### § 1a — Hauptzollamt; örtliche Zuständigkeit
 
 Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung nichts anderes bestimmt ist, ist für den Anwendungsbereich dieser Verordnung
 
-1.
+1. das Hauptzollamt örtlich zuständig, von dessen Bezirk aus die in den einzelnen Vorschriften jeweils bezeichnete Person ihr Unternehmen betreibt oder, falls sie kein Unternehmen betreibt, in dessen Bezirk die Person ihren Hauptwohnsitz hat, und
 
-2.
+2. für Unternehmen, die von einem Ort außerhalb des Steuergebiets betrieben werden, oder für Personen ohne Hauptwohnsitz im Steuergebiet das Hauptzollamt örtlich zuständig, in dessen Bezirk die Unternehmen oder Personen erstmals steuerlich in Erscheinung treten.
 
 ## Abschnitt 2: Zu den §§ 1 und 4 Nummer 12 des Gesetzes
 
 ### § 2 — Stückgewicht
 
-Das Durchschnittsgewicht kann durch mehrmaliges Abwiegen ermittelt werden. Beträgt die Menge von Zigarren oder Zigarillos weniger als 1 000 Stück, ist das Durchschnittsgewicht durch Abwiegen dieser Menge zu ermitteln. Das Gewicht von Filtern, Mundstücken, Halmen und dergleichen sowie von Ringen und Umschließungen kann an geringeren Mengen festgestellt und auf 1 000 Stück hochgerechnet werden.
+Das Durchschnittsgewicht kann durch mehrmaliges Abwiegen ermittelt werden. Beträgt die Menge von Zigarren oder Zigarillos weniger als 1 000 Stück, ist das Durchschnittsgewicht durch Abwiegen dieser Menge zu ermitteln. Das Gewicht von Filtern, Mundstücken, Halmen und dergleichen sowie von Ringen und Umschließungen kann an geringeren Mengen festgestellt und auf 1 000 Stück hochgerechnet werden.
 
 ### § 3 — Steuerzeichen
 
@@ -62,17 +62,17 @@ Das Durchschnittsgewicht kann durch mehrmaliges Abwiegen ermittelt werden. Betr�
 
 (3) In einem Steuerlager dürfen Tabakwaren unter Steueraussetzung hergestellt, be- oder verarbeitet sowie gelagert werden. Innerhalb eines Steuerlagers sind die nachfolgenden Handlungen keine Herstellungshandlungen:
 
-1.
+1. das Verpacken von Tabakwaren,
 
-2.
+2. das Bezeichnen von Packungen,
 
-3.
+3. das Anbringen von Steuerzeichen,
 
-4.
+4. das Aufreißen von Zigaretten, Zigarren oder Zigarillos,
 
-5.
+5. das Ausrüsten von Zigarren oder Zigarillos durch Pressen, Sortieren, Pudern, Beringen, Einschlagen und dergleichen,
 
-6.
+6. das Mischen, Aromatisieren und Pressen von Rauchtabak.
 
 (4) Das Steuerlager ist so einzurichten, dass im Rahmen der Steueraufsicht der Ablauf der Herstellung, der Be- und Verarbeitung, der Handlungen nach Absatz 3 Satz 2 sowie der Verbleib der Tabakwaren verfolgt werden können.
 
@@ -84,9 +84,9 @@ Das Durchschnittsgewicht kann durch mehrmaliges Abwiegen ermittelt werden. Betr�
 
 (1) Der Antrag auf Erlaubnis als Steuerlagerinhaber nach § 6 des Gesetzes ist vor dem geplanten Betriebsbeginn eines Steuerlagers beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu stellen. Dem Antrag sind in doppelter Ausfertigung beizufügen:
 
-1.
+1. Lagepläne der Räumlichkeiten des beantragten Steuerlagers mit Angabe der Anschriften sowie den Funktionen der Räume, Flächen und Einrichtungen,
 
-2.
+2. eine Betriebserklärung mit der Beschreibung der Betriebsvorgänge bezogen auf die Herstellung, die Be- oder Verarbeitung und die Lagerung der Tabakwaren sowie auf die Handlungen nach § 4 Absatz 3 Satz 2 im beantragten Steuerlager.
 
 (2) Der Antragsteller hat ein nach Gattungen gegliedertes Verzeichnis der Tabakwaren, die im Steuerlager hergestellt, be- oder verarbeitet, gelagert, empfangen oder aus dem Steuerlager versendet werden, nach amtlich vorgeschriebenem Vordruck vor Antragstellung in zwei Exemplaren auszufertigen (Sortenverzeichnis). Die erste Ausfertigung hat er dem Hauptzollamt mit dem Antrag nach Absatz 1 vorzulegen. Die zweite Ausfertigung ist dem Hauptzollamt Bielefeld unverzüglich vorzulegen. Das Hauptzollamt Bielefeld kann Muster der Tabakwaren anfordern.
 
@@ -114,25 +114,27 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 ### § 8 — Änderung von Verhältnissen
 
-(1) Der Steuerlagerinhaber hat dem Hauptzollamt jede Änderung der nach § 5 Absatz 1, 2 Satz 1 und Absatz 3 Satz 1 angegebenen Verhältnisse vor der Änderung schriftlich anzuzeigen. Zu den anzuzeigenden Änderungen gehören auch Änderungen der räumlichen Ausdehnung des oder der Steuerlager oder der angeordneten Sicherungsmaßnahmen bedürfen der Zustimmung des Hauptzollamts.
+(1) Der Steuerlagerinhaber hat dem Hauptzollamt jede Änderung der nach § 5 Absatz 1, 2 Satz 1 und Absatz 3 Satz 1 angegebenen Verhältnisse vor der Änderung schriftlich anzuzeigen. Zu den anzuzeigenden Änderungen gehören auch
 
-1.
+1. eine Unternehmensumwandlung nach den Vorschriften des Umwandlungsgesetzes,
 
-2.
+2. bei Personengesellschaften Änderungen der Personen der Gesellschafter oder der geschäftsführenden Personen,
 
-3.
+3. die Verlegung des Hauptwohnsitzes sowie bei Unternehmen die Verlegung des Unternehmenssitzes oder des Ortes, von dem aus der Beteiligte sein Unternehmen betreibt, oder
 
-4.
+4. die Auflösung des Unternehmens.
+
+Änderungen der räumlichen Ausdehnung des oder der Steuerlager oder der angeordneten Sicherungsmaßnahmen bedürfen der Zustimmung des Hauptzollamts.
 
 (2) Der Steuerlagerinhaber hat dem Hauptzollamt andere Veränderungen als die nach Absatz 1 unverzüglich nach ihrem Eintritt anzuzeigen. Hierzu gehören insbesondere
 
-1.
+1. seine Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit oder Zahlungseinstellung,
 
-2.
+2. die Stellung des Antrags auf Eröffnung eines Insolvenzverfahrens,
 
-3.
+3. die Anordnung vorläufiger Maßnahmen nach § 21 der Insolvenzordnung unter Beifügung des gerichtlichen Beschlusses und
 
-4.
+4. jede Änderung, die zur Eintragung ins Handels-, Genossenschafts-, Vereins- oder Partnerschaftsregister anzumelden ist.
 
 (3) Der Steuerlagerinhaber hat dem Hauptzollamt unverzüglich jede Änderung des Sortenverzeichnisses nach § 5 Absatz 2 Satz 1 entweder durch Vorlage eines ergänzten Sortenverzeichnisses oder durch die Vorlage eines Sortenverzeichnisses, das nur die beabsichtigten Änderungen enthält, anzuzeigen. Das Verfahren nach § 5 Absatz 2 gilt entsprechend.
 
@@ -140,69 +142,73 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 (5) In den Fällen des § 9 Absatz 1 Nummer 2, 4, 6 und 7 ist dem Hauptzollamt durch folgende Personen unverzüglich Folgendes schriftlich anzuzeigen:
 
-1.
+1. der Tod des Erlaubnisinhabers von den Erben des Erlaubnisinhabers, dem Testamentsvollstrecker oder dem Nachlasspfleger,
 
-2.
+2. die Übernahme des Unternehmens vom neuen Inhaber oder
 
-3.
+3. die Eröffnung des Insolvenzverfahrens oder die Abweisung der Eröffnung des Insolvenzverfahrens vom Insolvenzverwalter oder, im Falle der angeordneten Eigenverwaltung, vom Erlaubnisinhaber; der gerichtliche Beschluss ist beizufügen.
 
 ### § 9 — Erlöschen und Fortbestand der Erlaubnis
 
 (1) Die Erlaubnis nach § 6 erlischt unbeschadet des § 124 Absatz 2 der Abgabenordnung durch
 
-1.
+1. den Verzicht des Steuerlagerinhabers,
 
-2.
+2. den Tod des Steuerlagerinhabers,
 
-3.
+3. die Auflösung der juristischen Person oder Personenvereinigung ohne Rechtspersönlichkeit, der die Erlaubnis erteilt worden ist,
 
-4.
+4. die Übergabe des Unternehmens an Dritte,
 
-5.
+5. eine Unternehmensumwandlung nach § 1 Absatz 1 des Umwandlungsgesetzes,
 
-6.
+6. die Abweisung der Eröffnung des Insolvenzverfahrens mangels Masse oder
 
-7.
+7. die Eröffnung des Insolvenzverfahrens über das Vermögen des Steuerlagerinhabers.
 
 (2) Die Erlaubnis erlischt, sofern die folgenden Absätze zum Zeitpunkt des Erlöschens nichts anderes bestimmen,
 
-1.
+1. in den Fällen des Absatzes 1 Nummer 2, 3, 4, 5 und 7 mit Ablauf von drei Monaten nach dem maßgeblichen Ereignis,
 
-2.
+2. in den Fällen des Absatzes 1 Nummer 1 und 6 mit dem maßgeblichen Ereignis.
 
 (3) Teilen in den Fällen des Absatzes 1 Nummer 2, 3 oder Nummer 7 die Erben, der Testamentsvollstrecker, der Nachlasspfleger, die Liquidatoren, der Insolvenzverwalter oder im Fall der angeordneten Eigenverwaltung der Erlaubnisinhaber dem Hauptzollamt vor dem Erlöschen der Erlaubnis schriftlich mit, dass das Steuerlager bis zu seinem endgültigen Übergang auf einen anderen Inhaber oder bis zur Abwicklung des Unternehmens fortgeführt wird, so gilt die Erlaubnis für die Rechtsnachfolger, den Testamentsvollstrecker, den Nachlasspfleger, die Liquidatoren oder den Insolvenzverwalter bis spätestens zum Ablauf einer vom Hauptzollamt festzusetzenden angemessenen Frist fort.
 
-(4) Wird in den Fällen des Absatzes 1 Nummer 2, 4 und 5 vor dem Erlöschen eine neue Erlaubnis beantragt von so gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Wird eine neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem Hauptzollamt bereits vorliegen. Mit Zustimmung des Hauptzollamts kann bei der Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordrucks verzichtet werden.
+(4) Wird in den Fällen des Absatzes 1 Nummer 2, 4 und 5 vor dem Erlöschen eine neue Erlaubnis beantragt von
 
-1.
+1. den Erben,
 
-2.
+2. dem neuen Erlaubnisinhaber,
 
-3.
+3. dem Inhaber des neuen Unternehmens oder
 
-4.
+4. dem Inhaber des Unternehmens, das den bisherigen Rechtsträger übernommen hat, für den die Erlaubnis vor der Umwandlung erteilt wurde,
+
+so gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Wird eine neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem Hauptzollamt bereits vorliegen. Mit Zustimmung des Hauptzollamts kann bei der Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordrucks verzichtet werden.
 
 (5) Die fortgeltende Erlaubnis erlischt
 
-1.
+1. in den Fällen des Absatzes 3 Satz 1, wenn auf die Fortführung des Steuerlagers oder der Steuerlager verzichtet wird,
 
-2.
+2. in den Fällen des Absatzes 4, wenn keine neue Erlaubnis erteilt wird.
 
-(6) Tabakwaren, die sich zum Zeitpunkt des Erlöschens der Erlaubnis in einem Steuerlager befinden, gelten als zum Zeitpunkt des Erlöschens in den steuerrechtlich freien Verkehr überführt. Über die Bestände haben unverzüglich nach der Überführung in den steuerrechtlich freien Verkehr eine Steuererklärung nach amtlich vorgeschriebenem Vordruck abzugeben: Die Steuer ist sofort fällig. Das Hauptzollamt kann für die Räumung des Steuerlagers eine Frist gewähren. Die Erlaubnis gilt für die Zwecke der Räumung bis zum Fristablauf weiter.
+(6) Tabakwaren, die sich zum Zeitpunkt des Erlöschens der Erlaubnis in einem Steuerlager befinden, gelten als zum Zeitpunkt des Erlöschens in den steuerrechtlich freien Verkehr überführt. Über die Bestände haben unverzüglich nach der Überführung in den steuerrechtlich freien Verkehr eine Steuererklärung nach amtlich vorgeschriebenem Vordruck abzugeben:
 
-1.
+1. in den Fällen des Absatzes 1 Nummer 1, 4, 5 und 6 der Steuerlagerinhaber,
 
-2.
+2. in den Fällen des Absatzes 1 Nummer 2
 
-a)
+a) bei einer Nachlasspflegschaft der Nachlasspfleger,
 
-b)
+b) bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und
 
-c)
+c) im Übrigen die Erben,
 
-3.
+3. in den Fällen des Absatzes 1 Nummer 3 die Liquidatoren und
 
-4.
+4. in den Fällen des Absatzes 1 Nummer 7 der Insolvenzverwalter.
+
+Die Steuer ist sofort fällig. Das Hauptzollamt kann für die Räumung des Steuerlagers eine Frist gewähren. Die Erlaubnis gilt für die Zwecke der Räumung bis zum Fristablauf weiter.
 
 ### § 10 — Belegheft, Buchführung
 
@@ -230,11 +236,13 @@ Sind Tabakwaren im Steuerlager unbeabsichtigt vollständig zerstört worden oder
 
 (1) Die Erlaubnis als registrierter Empfänger nach § 7 Absatz 2 des Gesetzes ist nur Personen zu erteilen, die Tabakwaren mit vorschriftsmäßigen Steuerzeichen empfangen wollen, es sei denn, der Empfang erfolgt im Rahmen einer steuerfreien Verwendung.
 
-(2) Wer als registrierter Empfänger nach § 7 Absatz 1 Satz 1 Nummer 1 des Gesetzes Tabakwaren unter Steueraussetzung nicht nur gelegentlich empfangen will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen: Für das Sortenverzeichnis gilt § 5 Absatz 2 entsprechend.
+(2) Wer als registrierter Empfänger nach § 7 Absatz 1 Satz 1 Nummer 1 des Gesetzes Tabakwaren unter Steueraussetzung nicht nur gelegentlich empfangen will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen:
 
-1.
+1. ein Lageplan mit dem beantragten Empfangsort im Betrieb mit Angabe der Anschrift,
 
-2.
+2. eine Darstellung der Buchführung über den Empfang und den Verbleib der Tabakwaren.
+
+Für das Sortenverzeichnis gilt § 5 Absatz 2 entsprechend.
 
 (3) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -252,11 +260,13 @@ Sind Tabakwaren im Steuerlager unbeabsichtigt vollständig zerstört worden oder
 
 ### § 14 — Registrierter Versender
 
-(1) Wer als registrierter Versender nach § 8 Absatz 1 des Gesetzes Tabakwaren vom Ort der Einfuhr unter Steueraussetzung versenden will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen: Für das Sortenverzeichnis gilt § 5 Absatz 2 entsprechend.
+(1) Wer als registrierter Versender nach § 8 Absatz 1 des Gesetzes Tabakwaren vom Ort der Einfuhr unter Steueraussetzung versenden will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen:
 
-1.
+1. eine Aufstellung mit den Orten der Einfuhr beim Eingang der Tabakwaren aus Drittländern oder Drittgebieten (§ 4 Nummer 9 des Gesetzes),
 
-2.
+2. eine Darstellung der Buchführung über den Versand und den Verbleib der Tabakwaren.
+
+Für das Sortenverzeichnis gilt § 5 Absatz 2 entsprechend.
 
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -276,9 +286,9 @@ Sind Tabakwaren im Steuerlager unbeabsichtigt vollständig zerstört worden oder
 
 (2) Zuständiges Hauptzollamt ist für Begünstigte
 
-1.
+1. nach § 9 Absatz 1 Nummer 1 bis 3 des Gesetzes das Hauptzollamt, das für den Sitz der amtlichen Beschaffungsstelle oder der Organisation der ausländischen Streitkräfte, die zur Erteilung des Auftrages berechtigt ist, örtlich zuständig ist,
 
-2.
+2. nach § 9 Absatz 1 Nummer 5 des Gesetzes das Hauptzollamt, das für den Sitz der internationalen Einrichtung örtlich zuständig ist.
 
 (3) Von der Bestätigung nach Absatz 1 Satz 1 in Feld 6 der Freistellungsbescheinigung wird abgesehen, wenn eine ausländische Truppe im Sinn des § 9 Absatz 1 Nummer 1 des Gesetzes Tabakwaren unter Steueraussetzung empfängt. An ihre Stelle tritt eine Eigenbestätigung der ausländischen Truppe.
 
@@ -296,13 +306,15 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 ### § 17 — Erstellen des elektronischen Verwaltungsdokuments; Mitführen des eindeutigen Referenzcodes
 
-(1) Sollen Tabakwaren unter Steueraussetzung befördert werden aus einem Steuerlager im Steuergebiet oder vom Ort der Einfuhr im Steuergebiet hat der Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des elektronischen Verwaltungsdokuments mit dem in Artikel 3 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz zu übermitteln.
+(1) Sollen Tabakwaren unter Steueraussetzung befördert werden aus einem Steuerlager im Steuergebiet oder vom Ort der Einfuhr im Steuergebiet
 
-1.
+1. in ein Steuerlager im Steuergebiet oder zu einem Begünstigten im Steuergebiet,
 
-2.
+2. in ein Steuerlager, in den Betrieb eines registrierten Empfängers oder zu einem Begünstigten in einem anderen Mitgliedstaat oder
 
-3.
+3. zu einem Ort, an dem die Tabakwaren das Verbrauchsteuergebiet der Europäischen Union verlassen oder in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt werden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen ist,
+
+hat der Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des elektronischen Verwaltungsdokuments mit dem in Artikel 3 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz zu übermitteln.
 
 (2) Das Hauptzollamt überprüft automatisiert die Angaben in dem Entwurf des elektronischen Verwaltungsdokuments. Bei Beförderungen vom Ort der Einfuhr erfolgt zusätzlich ein Abgleich mit der Zollanmeldung. Gibt es keine Beanstandungen, wird der Entwurf des elektronischen Verwaltungsdokuments mit einem eindeutigen Referenzcode versehen und dem Versender als elektronisches Verwaltungsdokument übermittelt. Beanstandungen werden dem Versender mitgeteilt.
 
@@ -358,11 +370,13 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 (4) Der Empfänger hat auf Verlangen des Hauptzollamts die Tabakwaren unverändert vorzuführen.
 
-(5) Das Hauptzollamt erstellt auf der Grundlage der von der Ausgangszollstelle übermittelten Ausgangsbestätigung eine Ausfuhrmeldung, mit der Satz 1 gilt auch bei der Ausfuhr von Teilmengen. Das Hauptzollamt übermittelt die Ausfuhrmeldung an den Versender im Steuergebiet. Ausfuhrmeldungen, die von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das Hauptzollamt an den Versender im Steuergebiet weitergeleitet.
+(5) Das Hauptzollamt erstellt auf der Grundlage der von der Ausgangszollstelle übermittelten Ausgangsbestätigung eine Ausfuhrmeldung, mit der
 
-1.
+1. in den Fällen des § 13 Absatz 1 Nummer 1 des Gesetzes bestätigt wird, dass die Tabakwaren das Verbrauchsteuergebiet der Europäischen Union verlassen haben, oder
 
-2.
+2. in den Fällen des § 13 Absatz 1 Nummer 2 des Gesetzes bestätigt wird, dass die Tabakwaren in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
+
+Satz 1 gilt auch bei der Ausfuhr von Teilmengen. Das Hauptzollamt übermittelt die Ausfuhrmeldung an den Versender im Steuergebiet. Ausfuhrmeldungen, die von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das Hauptzollamt an den Versender im Steuergebiet weitergeleitet.
 
 (6) Unbeschadet des § 30 gilt die Eingangsmeldung nach Absatz 1 oder die Ausfuhrmeldung nach Absatz 5 als Nachweis, dass die Beförderung der Tabakwaren beendet wurde. Die Ausfuhrmeldung gilt nicht als Nachweis, wenn nachträglich festgestellt wird, dass die Tabakwaren das Verbrauchsteuergebiet der Europäischen Union nicht verlassen haben oder nicht in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
@@ -374,27 +388,45 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 (1) Bei Beförderungen von Tabakwaren unter Steueraussetzung zwischen Steuerlagern eines Steuerlagerinhabers im Steuergebiet oder, wenn der Steuerlagerinhaber gleichzeitig registrierter Versender ist, zwischen Orten der Einfuhr im Steuergebiet und den Steuerlagern dieses Steuerlagerinhabers im Steuergebiet kann das Hauptzollamt auf Antrag des Steuerlagerinhabers anstelle des Verfahrens mit elektronischem Verwaltungsdokument andere geeignete Verfahren zulassen, wenn Steuerbelange nicht gefährdet sind.
 
-(2) Bei häufigen und regelmäßigen Beförderungen von Tabakwaren unter Steueraussetzung zur Abgabe als Schiffs-, Flugzeug- und Reisebedarf nach § 27 der Zollverordnung kann in den Fällen, in denen nach Artikel 269 Absatz 1, 2 Buchstabe c und Absatz 3 des Unionszollkodex ein Ausfuhrverfahren durchgeführt wird, das Hauptzollamt auf Antrag des Steuerlagerinhabers zulassen, dass dieser für die in einem Kalendermonat abgegebenen Tabakwaren bis zum zehnten Tag nach Ablauf des Kalendermonats, in dem die Beförderung begonnen hat, den Entwurf eines zusammengefassten elektronischen Verwaltungsdokuments übermittelt, wenn Für das Erstellen des Entwurfs des zusammengefassten elektronischen Verwaltungsdokuments und der Ausfuhrmeldung gelten die §§ 17 und 22 entsprechend.
+(2) Bei häufigen und regelmäßigen Beförderungen von Tabakwaren unter Steueraussetzung zur Abgabe als Schiffs-, Flugzeug- und Reisebedarf nach § 27 der Zollverordnung kann in den Fällen, in denen nach Artikel 269 Absatz 1, 2 Buchstabe c und Absatz 3 des Unionszollkodex ein Ausfuhrverfahren durchgeführt wird, das Hauptzollamt auf Antrag des Steuerlagerinhabers zulassen, dass dieser für die in einem Kalendermonat abgegebenen Tabakwaren bis zum zehnten Tag nach Ablauf des Kalendermonats, in dem die Beförderung begonnen hat, den Entwurf eines zusammengefassten elektronischen Verwaltungsdokuments übermittelt, wenn
 
-1.
+1. dem Steuerlagerinhaber das Verfahren nach Artikel 182 des Unionszollkodex bewilligt wurde,
 
-2.
+2. die Beförderung ausschließlich im Steuergebiet erfolgt und
 
-3.
+3. die einzelnen Beförderungen von einem Lieferschein oder einem entsprechenden Handelsdokument mit der deutlich sichtbaren Aufschrift
+
+„unversteuerte Tabakwaren zur Bevorratung von Schiffen und Luftfahrzeugen“
+
+begleitet werden.
+
+Für das Erstellen des Entwurfs des zusammengefassten elektronischen Verwaltungsdokuments und der Ausfuhrmeldung gelten die §§ 17 und 22 entsprechend.
 
 (3) (weggefallen)
 
 ### § 24 — Beförderungen im Steuergebiet in Betriebe von Verwendern
 
-(1) Für Beförderungen von Tabakwaren unter Steueraussetzung in Betriebe von Verwendern nach § 31 Absatz 1 des Gesetzes hat der Versender im Steuergebiet das Begleitdokument zu verwenden. Anstelle des Begleitdokuments kann der Versender ein Handelsdokument verwenden, das alle in dem Begleitdokument enthaltenen Angaben aufweist. Er hat das Handelsdokument mit der Aufschrift zu kennzeichnen.
+(1) Für Beförderungen von Tabakwaren unter Steueraussetzung in Betriebe von Verwendern nach § 31 Absatz 1 des Gesetzes hat der Versender im Steuergebiet das Begleitdokument zu verwenden. Anstelle des Begleitdokuments kann der Versender ein Handelsdokument verwenden, das alle in dem Begleitdokument enthaltenen Angaben aufweist. Er hat das Handelsdokument mit der Aufschrift
+
+„Begleitdokument für die Beförderung verbrauchsteuer- pflichtiger Waren unter Steueraussetzung“
+
+zu kennzeichnen.
 
 (2) Der Versender hat das Dokument vor Beginn der Beförderung in vier Exemplaren auszufertigen. Er hat die erste Ausfertigung zu seinen Aufzeichnungen zu nehmen. Der Beförderer der Tabakwaren hat während der Beförderung die zweite bis vierte Ausfertigung mitzuführen.
 
 (3) Der Verwender hat die zweite Ausfertigung als Beleg zu seinen Aufzeichnungen zu nehmen und dem Hauptzollamt unverzüglich die mit seinem Empfangsvermerk versehene dritte und vierte Ausfertigung vorzulegen. Dieses bestätigt die Übereinstimmung der beiden Ausfertigungen und die Empfangsberechtigung auf der dritten Ausfertigung (Rückschein). Der bestätigte Rückschein ist vom Verwender spätestens binnen zwei Wochen nach dem Empfang der Tabakwaren an den Versender zurückzusenden. Die vierte Ausfertigung verbleibt beim Hauptzollamt.
 
-(4) Zur Vereinfachung des Verfahrens kann das für den Versender zuständige Hauptzollamt auf Antrag des Versenders zulassen, dass dieser anstelle des Begleitdokuments nach Absatz 1 für die in einem Kalendermonat an denselben Verwender abgegebenen Tabakwaren eine Sammelanmeldung in dreifacher Ausfertigung unter Angabe der Lieferscheinnummern dem Verwender bis zum siebten Arbeitstag des folgenden Monats übersendet, wenn die einzelnen Sendungen von einem Lieferschein mit der deutlich sichtbaren Aufschriftbegleitet werden. Der Verwender hat die Erstausfertigung zu seinen Aufzeichnungen zu nehmen und unverzüglich die mit seinem Empfangsvermerk versehene zweite und dritte Ausfertigung dem für ihn zuständigen Hauptzollamt vorzulegen. Das Hauptzollamt bestätigt die Übereinstimmung der beiden Ausfertigungen und die Empfangsberechtigung durch Stempelabdruck auf der zweiten Ausfertigung. Der Verwender hat als Rückschein die bestätigte Sammelanmeldung spätestens zwei Wochen nach dem Versandmonat an den Versender zurückzusenden. Die zurückgesandte Sammelanmeldung hat der Versender zu seinen Aufzeichnungen zu nehmen. Das für den Versender zuständige Hauptzollamt kann weitere Vereinfachungen des Verfahrens zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
+(4) Zur Vereinfachung des Verfahrens kann das für den Versender zuständige Hauptzollamt auf Antrag des Versenders zulassen, dass dieser anstelle des Begleitdokuments nach Absatz 1 für die in einem Kalendermonat an denselben Verwender abgegebenen Tabakwaren eine Sammelanmeldung in dreifacher Ausfertigung unter Angabe der Lieferscheinnummern dem Verwender bis zum siebten Arbeitstag des folgenden Monats übersendet, wenn die einzelnen Sendungen von einem Lieferschein mit der deutlich sichtbaren Aufschrift
 
-(5) Das für den Versender zuständige Hauptzollamt kann auf Antrag in geeigneten Fällen, soweit dies der Vereinfachung des Verfahrens dient und Steuerbelange nicht gefährdet erscheinen, insbesondere zulassen, dass anstelle des Dokuments nach Absatz 1 Lieferscheine oder Rechnungen mit der Aufschrift verwendet werden.
+„Unversteuerte Tabakwaren“
+
+begleitet werden. Der Verwender hat die Erstausfertigung zu seinen Aufzeichnungen zu nehmen und unverzüglich die mit seinem Empfangsvermerk versehene zweite und dritte Ausfertigung dem für ihn zuständigen Hauptzollamt vorzulegen. Das Hauptzollamt bestätigt die Übereinstimmung der beiden Ausfertigungen und die Empfangsberechtigung durch Stempelabdruck auf der zweiten Ausfertigung. Der Verwender hat als Rückschein die bestätigte Sammelanmeldung spätestens zwei Wochen nach dem Versandmonat an den Versender zurückzusenden. Die zurückgesandte Sammelanmeldung hat der Versender zu seinen Aufzeichnungen zu nehmen. Das für den Versender zuständige Hauptzollamt kann weitere Vereinfachungen des Verfahrens zulassen, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
+
+(5) Das für den Versender zuständige Hauptzollamt kann auf Antrag in geeigneten Fällen, soweit dies der Vereinfachung des Verfahrens dient und Steuerbelange nicht gefährdet erscheinen, insbesondere zulassen, dass anstelle des Dokuments nach Absatz 1 Lieferscheine oder Rechnungen mit der Aufschrift
+
+„Lieferschein/Rechnung für die Beförderung von verbrauchsteuerpflichtigen Waren unter Steueraussetzung im Steuergebiet“
+
+verwendet werden.
 
 (6) Versender und Verwender haben auf Verlangen des Hauptzollamts die Tabakwaren unverändert vorzuführen. Dabei kann das Hauptzollamt bei zu versendenden Tabakwaren Verschlussmaßnahmen anordnen.
 
@@ -452,9 +484,9 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 (1) Liegt kein Nachweis nach § 22 Absatz 6 vor, bestätigt das für den Empfänger zuständige Hauptzollamt oder das Hauptzollamt, in dessen Bezirk sich die Ausgangszollstelle befindet, in den Fällen, in denen keine Eingangs- oder Ausfuhrmeldung nach § 28 vorliegt, die Beendigung der Beförderung unter Steueraussetzung, wenn durch einen Ersatznachweis hinreichend belegt ist, dass die Tabakwaren
 
-1.
+1. den angegebenen Bestimmungsort erreicht oder
 
-2.
+2. das Verbrauchsteuergebiet der Europäischen Union verlassen haben oder in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
 (2) Als hinreichender Ersatznachweis nach Absatz 1 Nummer 1 gilt insbesondere ein vom Empfänger vorgelegtes Dokument, das dieselben Angaben enthält wie eine Eingangsmeldung und in dem der Empfänger den Empfang der Tabakwaren bestätigt. Als hinreichender Ersatznachweis nach Absatz 1 Nummer 2 gilt insbesondere ein Sichtvermerk der Ausgangszollstelle, der bestätigt, dass die Tabakwaren das Verbrauchsteuergebiet der Europäischen Union verlassen haben oder in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
@@ -466,7 +498,7 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 (2) Sind Tabakwaren während der Beförderung infolge unvorhersehbarer Ereignisse oder höherer Gewalt vollständig zerstört oder vollständig oder teilweise unwiederbringlich verloren gegangen, hat der Beförderer dies dem Hauptzollamt unverzüglich anzuzeigen und durch geeignete Unterlagen nachzuweisen.
 
-(3) In den Fällen des § 15 Absatz 5 des Gesetzes gelten hinsichtlich der Nachweisführung die §§ 22 und 29 entsprechend. Die Frist nach § 15 Absatz 5 Satz 4 des Gesetzes beginnt mit der schriftlichen Bekanntgabe der Feststellung der Unregelmäßigkeit gegenüber dem Steuerschuldner.
+(3) In den Fällen des § 15 Absatz 5 des Gesetzes gelten hinsichtlich der Nachweisführung die §§ 22 und 29 entsprechend. Die Frist nach § 15 Absatz 5 Satz 4 des Gesetzes beginnt mit der schriftlichen Bekanntgabe der Feststellung der Unregelmäßigkeit gegenüber dem Steuerschuldner.
 
 ## Abschnitt 9: Zu § 16 des Gesetzes
 
@@ -478,19 +510,19 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 (3) Packungen mit Tabakwaren, die verschiedenen Steuersätzen unterliegen, sind unzulässig. Auf allen Packungen muss deutlich lesbar die Menge angegeben sein. Ausgenommen sind Packungen mit Zigaretten und Rauchtabak, an denen Steuerzeichen angebracht sind.
 
-(4) Für Rauchtabak sind nur Packungen zulässig, deren Inhalte nicht auf Bruchteile eines Gramms lauten. Bei Substituten für Tabakwaren sind bei Packungsinhalten bis zu 5 Milliliter nur Packungen zulässig, deren Inhalte auf nicht mehr als eine Dezimalstelle lauten. Andere Packungen sind nur zulässig, wenn deren Inhalte nicht auf Bruchteile eines Milliliters lauten.
+(4) Für Rauchtabak sind nur Packungen zulässig, deren Inhalte nicht auf Bruchteile eines Gramms lauten. Bei Substituten für Tabakwaren sind bei Packungsinhalten bis zu 5 Milliliter nur Packungen zulässig, deren Inhalte auf nicht mehr als eine Dezimalstelle lauten. Andere Packungen sind nur zulässig, wenn deren Inhalte nicht auf Bruchteile eines Milliliters lauten.
 
 (5) Die Packungen dürfen unterteilt sein. Allseitige Verpackungen von Teilmengen sind jedoch nur zulässig für
 
-1.
+1. einzelne Zigarren oder Zigarillos,
 
-2.
+2. mehrere Zigarren oder Zigarillos, soweit sie wegen ihrer besonderen Form so miteinander verflochten sind, dass sie nicht einzeln verpackt werden können,
 
-3.
+3. jeweils zehn Zigarren oder Zigarillos mit gleich bleibendem Umfang in weichen Umschließungen, wenn ihr Gesamtpreis nicht auf Bruchteile eines Cents lautet,
 
-4.
+4. höchstens drei Zigarren oder Zigarillos oder Mengen von 2,5 Gramm oder 5 Gramm Pfeifentabak, wenn die Unterteilungen unentgeltlich als Proben oder zu Werbezwecken an Verbraucherinnen und Verbraucher abgegeben werden sollen und entsprechend gekennzeichnet sind,
 
-5.
+5. Substitute für Tabakwaren mit einer Menge von insgesamt bis zu 5 Millilitern.
 
 ## Abschnitt 10: Zu § 17 des Gesetzes
 
@@ -500,13 +532,15 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 (2) Das Hauptzollamt Bielefeld kann auf Antrag unter Widerrufsvorbehalt zulassen, dass die Angaben über die Steuerzeichen und deren Steuerwerte in zweifacher Ausfertigung als Anlagen zur Steueranmeldung in elektronisch erstellten Listen gemacht werden. Werden Steuerzeichen vorab bestellt, ist die Steueranmeldung unverzüglich nachzureichen.
 
-(3) Steuerzeichen sind zu bestellen: Wird der Steuertarif geändert, ist dem Hauptzollamt Bielefeld mindestens vier Wochen vor Bestellung der zu erwartende Bedarf an Steuerzeichen für einen Monat schriftlich mitzuteilen. Auf Antrag des Beziehers werden Steuerzeichen vor Ablauf der Bestellfristen nach den Nummern 1 bis 3 ausgeliefert, wenn diese früher zur Verfügung stehen.
+(3) Steuerzeichen sind zu bestellen:
 
-1.
+1. im Regelfall eine Woche vor Bedarf,
 
-2.
+2. mindestens vier Wochen vor Bedarf, wenn es sich um wesentlich größere Mengen einzelner Steuerzeichensorten als bisher oder um einzelne bisher nicht hergestellte Steuerzeichensorten handelt,
 
-3.
+3. mindestens acht Wochen vor Bedarf, wenn der Steuertarif geändert wird und neue Steuerzeichen eingeführt werden oder wenn bei Tabakwaren umfassende Änderungen der Kleinverkaufspreise vorgenommen werden.
+
+Wird der Steuertarif geändert, ist dem Hauptzollamt Bielefeld mindestens vier Wochen vor Bestellung der zu erwartende Bedarf an Steuerzeichen für einen Monat schriftlich mitzuteilen. Auf Antrag des Beziehers werden Steuerzeichen vor Ablauf der Bestellfristen nach den Nummern 1 bis 3 ausgeliefert, wenn diese früher zur Verfügung stehen.
 
 (4) Sind wegen einer Änderung des Steuertarifs neue Steuerzeichen zu verwenden, ist der Restbedarf an alten Steuerzeichen spätestens sechs Wochen vor Inkrafttreten der Steuertarifänderung unter Angabe der Auslieferungstermine zu bestellen.
 
@@ -520,7 +554,7 @@ Werden Tabakwaren unter Steueraussetzung zu Begünstigten befördert, hat der Be
 
 ### § 33 — Berechnung des Steuerwerts und der Steuer
 
-(1) Der Steuerwert des einzelnen Steuerzeichens wird aus der Steuer für eine Zigarette, eine Zigarre, ein Zigarillo oder 1 Kilogramm Rauchtabak und aus der Mengenangabe auf dem Steuerzeichen berechnet. Für erhitzten Tabak wird der Steuerwert des einzelnen Steuerzeichens aus der Steuer nach § 2 Absatz 1 Nummer 4 und 5 des Gesetzes und aus den Mengenangaben auf dem Steuerzeichen berechnet. Bei Substituten für Tabakwaren wird der Steuerwert des einzelnen Steuerzeichens aus der Steuer für einen Milliliter und der auf dem Steuerzeichen angegebenen Mengenangabe berechnet. Dabei wird die Steuer in Cent eingesetzt, und zwar für die Zigarette bis auf fünf, für die Zigarre und das Zigarillo bis auf vier Dezimalstellen und für das Kilogramm Rauchtabak bis auf eine Dezimalstelle. Bei Substituten für Tabakwaren wird die Steuer in Cent eingesetzt. Der Steuerwert wird in Cent bei Zigaretten und erhitztem Tabak bis auf vier, bei Zigarren, Zigarillos, Rauchtabak und Substituten für Tabakwaren bis auf drei Dezimalstellen berechnet.
+(1) Der Steuerwert des einzelnen Steuerzeichens wird aus der Steuer für eine Zigarette, eine Zigarre, ein Zigarillo oder 1 Kilogramm Rauchtabak und aus der Mengenangabe auf dem Steuerzeichen berechnet. Für erhitzten Tabak wird der Steuerwert des einzelnen Steuerzeichens aus der Steuer nach § 2 Absatz 1 Nummer 4 und 5 des Gesetzes und aus den Mengenangaben auf dem Steuerzeichen berechnet. Bei Substituten für Tabakwaren wird der Steuerwert des einzelnen Steuerzeichens aus der Steuer für einen Milliliter und der auf dem Steuerzeichen angegebenen Mengenangabe berechnet. Dabei wird die Steuer in Cent eingesetzt, und zwar für die Zigarette bis auf fünf, für die Zigarre und das Zigarillo bis auf vier Dezimalstellen und für das Kilogramm Rauchtabak bis auf eine Dezimalstelle. Bei Substituten für Tabakwaren wird die Steuer in Cent eingesetzt. Der Steuerwert wird in Cent bei Zigaretten und erhitztem Tabak bis auf vier, bei Zigarren, Zigarillos, Rauchtabak und Substituten für Tabakwaren bis auf drei Dezimalstellen berechnet.
 
 (2) Der Steuerwert des Steuerzeichenbogens wird in Euro ausgedrückt und bei Steuerzeichen für Zigaretten und für erhitzten Tabak bis auf vier, für Zigarren, Zigarillos, Rauchtabak und Substitute für Tabakwaren bis auf drei Dezimalstellen gekürzt.
 
@@ -578,11 +612,13 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 ### § 40 — Zertifizierter Empfänger
 
-(1) Wer als zertifizierter Empfänger nach § 23a Absatz 1 Satz 1 Nummer 1 des Gesetzes Tabakwaren des steuerrechtlich freien Verkehrs nicht nur gelegentlich empfangen will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen: Die Sätze 1 und 2 gelten entsprechend für das Verbringen oder Verbringenlassen von Tabakwaren in das Steuergebiet, wenn diese nach § 23 Absatz 1 Satz 4 des Gesetzes außerhalb des Steuergebiets in Empfang genommen wurden.
+(1) Wer als zertifizierter Empfänger nach § 23a Absatz 1 Satz 1 Nummer 1 des Gesetzes Tabakwaren des steuerrechtlich freien Verkehrs nicht nur gelegentlich empfangen will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen:
 
-1.
+1. Lagepläne mit den jeweils beantragten Empfangsorten und Angabe der Anschriften,
 
-2.
+2. eine Darstellung der Buchführung über den Empfang und den Verbleib der Tabakwaren.
+
+Die Sätze 1 und 2 gelten entsprechend für das Verbringen oder Verbringenlassen von Tabakwaren in das Steuergebiet, wenn diese nach § 23 Absatz 1 Satz 4 des Gesetzes außerhalb des Steuergebiets in Empfang genommen wurden.
 
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf einzelne Anforderungen nach Absatz 1 Satz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -590,13 +626,15 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 (4) Beabsichtigt der zertifizierte Empfänger zusätzlich zu den bewilligten Empfangsorten einen weiteren Empfangsort zu betreiben, hat er dies dem Hauptzollamt spätestens vier Wochen vor Beginn der Beförderung anzuzeigen. Der Empfangsort gilt als genehmigt, wenn dem zertifizierten Empfänger nicht bis eine Woche vor Beginn der Beförderung eine anderslautende Entscheidung des Hauptzollamts zugegangen ist.
 
-(5) Für den Erlaubnisinhaber nach § 6 des Gesetzes oder nach § 7 des Gesetzes gilt für die ihm bewilligten Steuerlager oder Empfangsorte die Erlaubnis als zertifizierter Empfänger als unter Widerrufsvorbehalt erteilt, sofern der Inhaber Absatz 3 Satz 2 und 4 gilt entsprechend. Beabsichtigt der Erlaubnisinhaber zusätzlich zu den bewilligten Empfangsorten einen weiteren Empfangsort als zertifizierter Empfänger zu betreiben, gilt Absatz 4 entsprechend.
+(5) Für den Erlaubnisinhaber nach § 6 des Gesetzes oder nach § 7 des Gesetzes gilt für die ihm bewilligten Steuerlager oder Empfangsorte die Erlaubnis als zertifizierter Empfänger als unter Widerrufsvorbehalt erteilt, sofern der Inhaber
 
-1.
+1. beim Hauptzollamt vor Beginn einer Beförderung eine Anzeige nach amtlich vorgeschriebenem Vordruck abgegeben hat,
 
-2.
+2. die anfallende Sicherheit nach § 23a Absatz 3 des Gesetzes geleistet hat und
 
-3.
+3. an dem Verfahren nach § 40b, auch in Verbindung mit § 16, teilnimmt.
+
+Absatz 3 Satz 2 und 4 gilt entsprechend. Beabsichtigt der Erlaubnisinhaber zusätzlich zu den bewilligten Empfangsorten einen weiteren Empfangsort als zertifizierter Empfänger zu betreiben, gilt Absatz 4 entsprechend.
 
 (6) Der zertifizierte Empfänger hat ein Belegheft sowie Aufzeichnungen über die im Rahmen einer Lieferung zu gewerblichen Zwecken empfangenen Tabakwaren zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Der Empfang der Tabakwaren ist vom zertifizierten Empfänger unverzüglich aufzuzeichnen.
 
@@ -608,9 +646,9 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 (1) Wer als zertifizierter Versender nach § 23b Absatz 1 Satz 1 Nummer 1 des Gesetzes Tabakwaren des steuerrechtlich freien Verkehrs nicht nur gelegentlich versenden will, hat die Erlaubnis im Voraus beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Dem Antrag sind in doppelter Ausfertigung beizufügen:
 
-1.
+1. eine Aufstellung mit den beantragten Versandorten und Angabe der Anschrift,
 
-2.
+2. eine Darstellung der Buchführung über den Versand und den Verbleib der Tabakwaren.
 
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -618,11 +656,13 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 (4) Beabsichtigt der zertifizierte Versender zusätzlich zu den bewilligten Versandorten einen weiteren Versandort zu betreiben, hat er dies dem Hauptzollamt spätestens vier Wochen vor Beginn der Beförderung anzuzeigen. Der Versandort gilt als genehmigt, wenn dem zertifizierten Versender nicht bis spätestens eine Woche vor Beginn der Beförderung eine anderslautende Entscheidung des Hauptzollamts zugegangen ist.
 
-(5) Für den Erlaubnisinhaber nach § 6 des Gesetzes oder nach § 8 des Gesetzes gilt für die ihm bewilligten Steuerlager oder Versandorte die Erlaubnis als zertifizierter Versender als unter Widerrufsvorbehalt erteilt, sofern der Inhaber Absatz 3 Satz 2 gilt entsprechend. Beabsichtigt der Erlaubnisinhaber zusätzlich zu den bewilligten Versandorten einen weiteren Versandort als zertifizierter Versender zu betreiben, gilt Absatz 4 entsprechend.
+(5) Für den Erlaubnisinhaber nach § 6 des Gesetzes oder nach § 8 des Gesetzes gilt für die ihm bewilligten Steuerlager oder Versandorte die Erlaubnis als zertifizierter Versender als unter Widerrufsvorbehalt erteilt, sofern der Inhaber
 
-1.
+1. beim Hauptzollamt vor Beginn einer Beförderung eine Anzeige nach amtlich vorgeschriebenem Vordruck abgegeben hat und
 
-2.
+2. an dem Verfahren nach § 40b, auch in Verbindung mit § 16 teilnimmt.
+
+Absatz 3 Satz 2 gilt entsprechend. Beabsichtigt der Erlaubnisinhaber zusätzlich zu den bewilligten Versandorten einen weiteren Versandort als zertifizierter Versender zu betreiben, gilt Absatz 4 entsprechend.
 
 (6) Der zertifizierte Versender hat ein Belegheft sowie Aufzeichnungen über die im Rahmen der Lieferung zu gewerblichen Zwecken in andere Mitgliedstaaten versandten Tabakwaren zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Der Versand der Tabakwaren ist vom zertifizierten Versender unverzüglich aufzuzeichnen.
 
@@ -640,11 +680,13 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 ### § 40c — Erstellen des vereinfachten elektronischen Verwaltungsdokuments
 
-(1) Sollen Tabakwaren des steuerrechtlich freien Verkehrs nach diesem Abschnitt aus dem Steuergebiet befördert werden so hat der zertifizierte Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des vereinfachten elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz zu übermitteln.
+(1) Sollen Tabakwaren des steuerrechtlich freien Verkehrs nach diesem Abschnitt aus dem Steuergebiet befördert werden
 
-1.
+1. in einen anderen Mitgliedstaat oder
 
-2.
+2. in das Steuergebiet, wenn die Beförderung durch das Gebiet eines anderen Mitgliedstaats erfolgt,
+
+so hat der zertifizierte Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des vereinfachten elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz zu übermitteln.
 
 (2) Für die Überprüfung der Angaben im Entwurf des vereinfachten elektronischen Verwaltungsdokuments gilt § 17 Absatz 2 entsprechend.
 
@@ -656,11 +698,13 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 ### § 40d — Änderung des Bestimmungsorts bei Verwendung des vereinfachten elektronischen Verwaltungsdokuments
 
-(1) Während der Beförderung der Tabakwaren kann der zertifizierte Versender den Bestimmungsort ändern, und zwar Die Änderung in den Abgangsort ist auch möglich, wenn der zertifizierte Empfänger die Übernahme der Tabakwaren ablehnt.
+(1) Während der Beförderung der Tabakwaren kann der zertifizierte Versender den Bestimmungsort ändern, und zwar
 
-1.
+1. in einen Lieferort, der von demselben zertifizierten Empfänger in demselben Mitgliedstaat betrieben wird, oder
 
-2.
+2. in den Abgangsort.
+
+Die Änderung in den Abgangsort ist auch möglich, wenn der zertifizierte Empfänger die Übernahme der Tabakwaren ablehnt.
 
 (2) Für die Änderung des Bestimmungsorts oder des Empfängers von Tabakwaren gilt § 21 Absatz 2, 3 und 6 entsprechend.
 
@@ -670,11 +714,11 @@ Tabakwaren aus Drittländern oder Drittgebieten sind in den Fällen der Einfuhr 
 
 (2) Für die Überprüfung der Angaben in der Eingangsmeldung gilt § 22 Absatz 2 Satz 1 bis 3 entsprechend. Abweichend davon erfolgt die Mitteilung an den zertifizierten Empfänger, dass es keine Beanstandungen gibt, erst nach der Vorlage des Nachweises, dass
 
-1.
+1. die Tabakwaren in ein Steuerlager aufgenommen wurden,
 
-2.
+2. die Steuererklärung für die Tabakwaren abgegeben wurde oder
 
-3.
+3. sich an die Lieferung eine Steuerbefreiung anschließt.
 
 (3) Der zertifizierte Empfänger hat auf Verlangen des Hauptzollamts die Tabakwaren unverändert vorzuführen.
 
@@ -690,11 +734,11 @@ Steht das EDV-gestützte Beförderungs- und Kontrollsystem nicht zur Verfügung 
 
 (2) Ein Sichtvermerk der zuständigen Behörde des Bestimmungsmitgliedstaats bei einer Beförderung aus dem Steuergebiet in einen anderen Mitgliedstaat gilt, sofern er vom Hauptzollamt akzeptiert wird, als hinreichender Ersatznachweis dafür, dass
 
-1.
+1. der zertifizierte Empfänger die dort angefallene Verbrauchsteuer entrichtet hat,
 
-2.
+2. der zertifizierte Empfänger die Tabakwaren in ein Steuerlager aufgenommen hat oder
 
-3.
+3. die Tabakwaren von der Verbrauchsteuer befreit sind.
 
 ### § 40h — Unregelmäßigkeiten während der Beförderung von Tabakwaren des steuerrechtlich freien Verkehrs
 
@@ -734,31 +778,35 @@ Der Händler darf der Verbraucherin oder dem Verbraucher bei der Abgabe von Ziga
 
 (1) Deputatberechtigt sind die Arbeitnehmerinnen und Arbeitnehmer, die
 
-1.
+1. in einem Steuerlager mit der Herstellung von Tabakwaren oder ihrer weiteren Behandlung bis zum Versand beschäftigt sind,
 
-2.
+2. in Räumen, die mit dem Steuerlager in räumlicher Verbindung stehen oder an diesen angrenzen, eine mit der Herstellung der Tabakwaren oder ihrer weiteren Behandlung bis zum Versand zusammenhängende Tätigkeit ausüben,
 
-3.
+3. mit Aufgaben betraut sind, deren Erledigung zeitweise und regelmäßige, wenn auch nicht dauernde Anwesenheit in den Räumen erforderlich macht, in denen Tabakwaren hergestellt oder versandfertig hergerichtet werden, oder deren Tätigkeit der Sicherung des Steuerlagers, in dem Tabakwaren hergestellt werden, oder der Betreuung der in diesem Steuerlager Beschäftigten dient, oder
 
-4.
+4. zur Verwaltung des Betriebs gehören, soweit sie in Räumen beschäftigt sind, die zum Steuerlager, in dem Tabakwaren hergestellt werden, gehören.
 
 (2) Für die Zwecke dieser Vorschrift gehören zu einem Steuerlager, in dem Tabakwaren hergestellt werden, auch die Betriebsstätten oder andere Steuerlager,
 
-1.
+1. in denen sich die Geschäftsleitung oder ein Teil der Geschäftsleitung befindet, wenn von dort aus Rohtabak eingekauft wird;
 
-2.
+2. in denen Tabakwaren verpackt oder Zigarren oder Zigarillos ausgerüstet oder keine anderen als zur Ausfuhr bestimmte unversteuerte Tabakwaren gelagert werden;
 
-3.
+3. in denen Tabakwaren gelagert werden, die zur weiteren Be- oder Verarbeitung bestimmt sind;
 
-4.
+4. in denen Tabakwaren gelagert werden, für die ein Erlass oder eine Erstattung der Steuer beantragt werden soll.
 
 (3) Die Steuerfreiheit ist auf die Art und Menge der Tabakwaren beschränkt, die
 
-1.
+1. nach Tarifverträgen oder in herkömmlicher Weise als Deputat gewährt werden und
 
-2.
+2. in einem angemessenen Verhältnis zu den vom Steuerlagerinhaber hergestellten oder versteuerten Mengen an gleichartigen Tabakwaren stehen.
 
-(4) Der Steuerlagerinhaber, der Tabakwaren herstellt, hat Packungen mit Tabakwaren, die als steuerfreies Deputat abgegeben werden, durch die Wörter deutlich zu kennzeichnen. Außerdem müssen Name und Sitz des Herstellers angegeben werden.
+(4) Der Steuerlagerinhaber, der Tabakwaren herstellt, hat Packungen mit Tabakwaren, die als steuerfreies Deputat abgegeben werden, durch die Wörter
+
+„Steuerfreies Deputat! Abgabe gegen Entgelt unzulässig!“
+
+deutlich zu kennzeichnen. Außerdem müssen Name und Sitz des Herstellers angegeben werden.
 
 (5) Die Steuererklärung nach § 30 Absatz 3 Satz 5 des Gesetzes ist nach amtlich vorgeschriebenem Vordruck abzugeben. Für die Überprüfung der Steuererklärung gilt § 36 Absatz 2 entsprechend.
 
@@ -766,11 +814,13 @@ Der Händler darf der Verbraucherin oder dem Verbraucher bei der Abgabe von Ziga
 
 ### § 45 — Antrag auf Erlaubnis zur steuerfreien Verwendung
 
-(1) Der Antrag auf Erlaubnis zur steuerfreien Verwendung von Tabakwaren nach § 31 Absatz 1 des Gesetzes ist vor Beginn der Verwendung beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu stellen. Dem Antrag sind in doppelter Ausfertigung beizufügen: Die Erlaubnis zur steuerfreien Verwendung kann im Rahmen einer Erlaubnis als Steuerlagerinhaber erteilt werden, wenn mit dem Antrag die Unterlagen nach Satz 2 Nummer 1 und 2 vorgelegt werden.
+(1) Der Antrag auf Erlaubnis zur steuerfreien Verwendung von Tabakwaren nach § 31 Absatz 1 des Gesetzes ist vor Beginn der Verwendung beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu stellen. Dem Antrag sind in doppelter Ausfertigung beizufügen:
 
-1.
+1. ein Plan des Betriebs, in dem die Lager- und Verwendungsorte der Tabakwaren eingezeichnet sind, mit Angabe der Anschriften,
 
-2.
+2. eine Betriebserklärung über den genauen Zweck und die Art und Weise der Verwendung.
+
+Die Erlaubnis zur steuerfreien Verwendung kann im Rahmen einer Erlaubnis als Steuerlagerinhaber erteilt werden, wenn mit dem Antrag die Unterlagen nach Satz 2 Nummer 1 und 2 vorgelegt werden.
 
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -784,7 +834,11 @@ Der Händler darf der Verbraucherin oder dem Verbraucher bei der Abgabe von Ziga
 
 ### § 47 — Abgabe von Tabakwaren, zweckwidrige Verwendung
 
-(1) Das Hauptzollamt kann dem Verwender auf Antrag gestatten, in Ausnahmefällen Tabakwaren im Rahmen der steuerfreien Verwendung an Steuerlagerinhaber oder an andere Verwender abzugeben. Der Verwender hat den Tabakwaren bei der Abgabe Handelspapiere beizufügen, die mit der Aufschrift versehen sind. Für die vollständige Zerstörung und den unwiederbringlichen Verlust gilt § 11, für die Vernichtung gilt § 51 entsprechend.
+(1) Das Hauptzollamt kann dem Verwender auf Antrag gestatten, in Ausnahmefällen Tabakwaren im Rahmen der steuerfreien Verwendung an Steuerlagerinhaber oder an andere Verwender abzugeben. Der Verwender hat den Tabakwaren bei der Abgabe Handelspapiere beizufügen, die mit der Aufschrift
+
+„Unversteuerte Tabakwaren“
+
+versehen sind. Für die vollständige Zerstörung und den unwiederbringlichen Verlust gilt § 11, für die Vernichtung gilt § 51 entsprechend.
 
 (2) Die Steuererklärung nach § 31 Absatz 3 Satz 4 des Gesetzes ist nach amtlich vorgeschriebenem Vordruck abzugeben. Für die Überprüfung der Steuererklärung gilt § 36 Absatz 2 entsprechend.
 
@@ -802,15 +856,15 @@ Der Händler darf der Verbraucherin oder dem Verbraucher bei der Abgabe von Ziga
 
 (5) Werden Steuerzeichen an das Hauptzollamt Bielefeld zurückgegeben, entwertete Steuerzeichen oder angebrachte Steuerzeichen vor dem Entstehen der Steuer unter Steueraufsicht vernichtet oder ungültig gemacht, ist die Erstattung durch Verrechnung, Gutschrift oder Zahlung nur zulässig, wenn der Antragsteller nachweist, dass er die Steuerzeichenschuld für diese Steuerzeichen bereits entrichtet hat. Wird der Nachweis nicht erbracht, sind die Steuerzeichenschulden in zeitlicher Reihenfolge entgegengesetzt zu ihrer Fälligkeit zu erlassen.
 
-(6) In den Fällen des § 32 Absatz 2 des Gesetzes gelten hinsichtlich der Nachweisführung die §§ 22 und 29 entsprechend. Die Frist nach § 32 Absatz 2 Satz 3 des Gesetzes beginnt mit der schriftlichen Bekanntgabe der Feststellung der Unwirksamkeit gegenüber dem Steuerschuldner.
+(6) In den Fällen des § 32 Absatz 2 des Gesetzes gelten hinsichtlich der Nachweisführung die §§ 22 und 29 entsprechend. Die Frist nach § 32 Absatz 2 Satz 3 des Gesetzes beginnt mit der schriftlichen Bekanntgabe der Feststellung der Unwirksamkeit gegenüber dem Steuerschuldner.
 
 ### § 49 — Erlass- und Erstattungsgebühren
 
 (1) Die Gebühr nach § 32 Absatz 5 des Gesetzes beträgt für jeden vollen Steuerzeichenbogen oder die entsprechende Anzahl gleicher Steuerzeichen und für jede Teilmenge eines Bogens:
 
-1.
+1. 0,40 Euro, wenn nicht entwertete Steuerzeichen zurückgegeben werden,
 
-2.
+2. 0,58 Euro, wenn Steuerzeichen vernichtet oder ungültig gemacht werden.
 
 (2) Die Gebühr wird nicht erhoben, wenn Steuerzeichen nicht der Bestellung entsprechen, technisch mangelhaft geliefert oder bei amtlichen Prüfungen beschädigt oder vernichtet worden sind.
 
@@ -830,13 +884,15 @@ Von der Anmeldepflicht nach § 33 Absatz 2 des Gesetzes ist der Handel mit Tabak
 
 ### § 52 — Probenentnahme im Rahmen der Steueraufsicht
 
-Die mit der Steueraufsicht betrauten Amtsträger können zu Untersuchungszwecken unentgeltlich Proben entnehmen von: Auf Verlangen ist eine Entnahmebestätigung auszustellen. Auf Verlangen des Hauptzollamts haben Erlaubnisinhaber zu Untersuchungszwecken unentgeltlich Proben zur Verfügung zu stellen.
+Die mit der Steueraufsicht betrauten Amtsträger können zu Untersuchungszwecken unentgeltlich Proben entnehmen von:
 
-1.
+1. Waren, die der Tabaksteuer unterliegen oder unterliegen können,
 
-2.
+2. Roh- und Ausgangsstoffen sowie von Halb- und Fertigerzeugnissen, die zur oder bei der Herstellung solcher Waren verwendet werden, und
 
-3.
+3. den Umschließungen von Waren nach Nummer 1.
+
+Auf Verlangen ist eine Entnahmebestätigung auszustellen. Auf Verlangen des Hauptzollamts haben Erlaubnisinhaber zu Untersuchungszwecken unentgeltlich Proben zur Verfügung zu stellen.
 
 ## Abschnitt 22: Zu § 156 Absatz 1 der Abgabenordnung
 
@@ -854,62 +910,68 @@ Eine angemeldete oder festgesetzte Steuer oder Steuerzeichenschuld wird vom Haup
 
 (1) Ordnungswidrig im Sinn des § 381 Absatz 1 Nummer 1 der Abgabenordnung handelt, wer vorsätzlich oder leichtfertig
 
-1.
+1. entgegen § 5 Absatz 2 Satz 1, auch in Verbindung mit § 8 Absatz 3 Satz 2, § 13 Absatz 2 Satz 3 oder Absatz 8 Satz 2, § 14 Absatz 1 Satz 3 oder § 37 Absatz 1 Satz 3, § 15 Absatz 1 Satz 1, § 24 Absatz 2 Satz 1, § 25 Absatz 3 Satz 1, auch in Verbindung mit § 40f Satz 1, § 26 Absatz 2 Satz 1, § 27 Absatz 2 Satz 1 oder § 28 Absatz 2 Satz 1 ein Sortenverzeichnis, eine Bescheinigung oder ein Dokument nicht, nicht richtig oder nicht in der vorgeschriebenen Weise ausfertigt,
 
-2.
+2. entgegen § 5 Absatz 2 Satz 2 oder 3, jeweils auch in Verbindung mit § 8 Absatz 3 Satz 2, § 13 Absatz 2 Satz 3 oder Absatz 8 Satz 2, § 14 Absatz 1 Satz 3 oder § 37 Absatz 1 Satz 3, § 15 Absatz 1 Satz 1, § 24 Absatz 3 Satz 1 oder Absatz 4 Satz 2, § 25 Absatz 3 Satz 3 Absatz 4 Satz 2, auch in Verbindung mit § 27 Absatz 4, entgegen § 27 Absatz 2 Satz 3 oder § 28 Absatz 1 Satz 1 ein Sortenverzeichnis, eine Bescheinigung, ein Dokument oder eine Ausfertigung nicht, nicht richtig oder nicht rechtzeitig vorlegt,
 
-3.
+3. entgegen
 
-a)
+a) § 8 Absatz 1 Satz 1, Absatz 4 Satz 1 oder 2 oder Absatz 5, jeweils auch in Verbindung mit § 13 Absatz 7, § 14 Absatz 6, § 37 Absatz 2 Satz 1, § 40 Absatz 7, § 40a Absatz 7 oder § 46 Absatz 3,
 
-b)
+b) § 8 Absatz 3 Satz 1, auch in Verbindung mit § 13 Absatz 7, § 14 Absatz 6 oder § 37 Absatz 2 Satz 1,
 
-c)
+c) § 11 Satz 1 oder § 30 Absatz 2, jeweils auch in Verbindung mit § 40h,
 
-d)
+d) § 12 Absatz 1 Satz 3, auch in Verbindung mit § 32 Absatz 8, § 37 Absatz 2 Satz 2 zweiter Halbsatz oder § 46 Absatz 3,
 
-e)
+e) § 25 Absatz 4 Satz 1, auch in Verbindung mit § 27 Absatz 4 oder § 40f Satz 1,
 
-f)
+f) § 40 Absatz 4 Satz 1, auch in Verbindung mit § 40 Absatz 5 Satz 3, oder
 
-g)
+g) § 40a Absatz 4 Satz 1, auch in Verbindung mit § 40a Absatz 5 Satz 3,
 
-4.
+eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
 
-5.
+4. entgegen § 10 Absatz 1 Satz 1 oder Absatz 2 Satz 1 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit § 32 Absatz 8, § 37 Absatz 2 Satz 1 oder § 46 Absatz 3, § 13 Absatz 6 Satz 1 oder 4, § 14 Absatz 5 Satz 1 oder 3, § 40 Absatz 6 Satz 1 oder 3 oder § 40a Absatz 6 Satz 1 oder 3 ein Belegheft, ein Buch oder eine Aufzeichnung nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig führt,
 
-6.
+5. entgegen § 12 Absatz 1 Satz 1, auch in Verbindung mit § 32 Absatz 8, § 37 Absatz 2 Satz 2 oder § 46 Absatz 3 eine Bestandsaufnahme nicht oder nicht richtig durchführt,
 
-7.
+6. entgegen § 12 Absatz 1 Satz 1 oder Absatz 3 Satz 2, jeweils auch in Verbindung mit § 32 Absatz 8, § 37 Absatz 2 Satz 2 oder § 46 Absatz 3, § 51 Absatz 1 Satz 1 und Absatz 2 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig abgibt,
 
-8.
+7. entgegen § 17 Absatz 1, § 20 Absatz 2, § 21 Absatz 2, auch in Verbindung mit § 40d Absatz 2, § 22 Absatz 1 Satz 1 oder Absatz 3 Satz 1, § 25 Absatz 5 Satz 1, § 26 Absatz 3 Satz 1, § 27 Absatz 3 Satz 1, § 28 Absatz 3 Satz 1, jeweils auch in Verbindung mit § 40f Satz 1, entgegen § 40c Absatz 1 oder § 40e Absatz 1 Satz 1 eine Übermittlung nicht, nicht richtig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig vornimmt,
 
-9.
+8. entgegen § 17 Absatz 3, § 18 Satz 1, § 24 Absatz 2 Satz 3, § 40c Absatz 3 Satz 1 oder 3 ein Dokument, eine Bescheinigung, eine Ausfertigung, den eindeutigen Referenzcode oder einen Ausdruck nicht mitführt,
 
-10.
+9. entgegen § 17 Absatz 4 Satz 1, auch in Verbindung mit § 25 Absatz 4 Satz 3, § 22 Absatz 4, § 24 Absatz 6 Satz 1 oder § 40c Absatz 4 die Tabakwaren nicht, nicht vollständig oder nicht rechtzeitig vorführt,
 
-11.
+10. entgegen § 24 Absatz 1 Satz 1 ein Begleitdokument nicht verwendet,
 
-12.
+11. entgegen § 24 Absatz 3 Satz 3 oder Absatz 4 Satz 4 einen Rückschein oder eine Sammelanmeldung als Rückschein nicht oder nicht rechtzeitig zurückschickt oder nicht oder nicht rechtzeitig zurücksendet,
 
-13.
+12. entgegen § 25 Absatz 2 Satz 1, auch in Verbindung mit § 27 Absatz 4 oder § 40f Satz 1, entgegen § 26 Absatz 2 Satz 3, § 27 Absatz 2 Satz 4, auch in Verbindung mit § 40f Satz 1, eine Unterrichtung nicht, nicht richtig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise vornimmt oder
 
-14.
+13. entgegen § 25 Absatz 7 Satz 1 oder 2 oder § 27 Absatz 2 Satz 5, jeweils auch in Verbindung mit § 40f Satz 1 eine Eintragung oder einen Vermerk nicht, nicht richtig oder nicht rechtzeitig vornimmt,
 
-15.
+14. entgegen § 34 Absatz 1 Satz 1 oder 4 oder Absatz 2 Satz 1 oder 2 ein Steuerzeichen verwendet,
 
-16.
+15. entgegen § 35 Absatz 1 Satz 1 ein Steuerzeichen nicht, nicht richtig oder nicht in der vorgeschriebenen Weise entwertet,
 
-17.
+16. entgegen § 35 Absatz 3 Satz 1 oder 2 ein Steuerzeichen nicht oder nicht in der vorgeschriebenen Weise anbringt oder befestigt oder
+
+17. entgegen § 35 Absatz 4 eine Kleinverkaufspackung verwendet.
 
 (2) Ordnungswidrig im Sinn des § 381 Absatz 1 Nummer 2 der Abgabenordnung handelt, wer vorsätzlich oder leichtfertig
 
-1.
+1. entgegen § 44 Absatz 4 Satz 1 oder 2 ein Deputat nicht oder nicht in der vorgeschriebenen Weise kennzeichnet oder Name und Sitz des Herstellers nicht angibt oder
 
-2.
+2. entgegen § 47 Absatz 1 Satz 2 ein Handelspapier nicht, nicht richtig oder nicht in der vorgeschriebenen Weise beifügt.
 
 ## Abschnitt 25: Schlussbestimmungen
 
 ### § 61 — Übergangsregelungen
 
-Für Beförderungen von Tabakwaren des steuerrechtlich freien Verkehrs aus anderen, in andere oder über andere Mitgliedstaaten, die vor dem 13. Februar 2023 begonnen worden sind, gilt diese Verordnung in der am 12. Februar 2023 geltenden Fassung bis zum 31. Dezember 2023 fort.
+(1) Für Zigaretten, Feinschnitt, erhitzten Tabak und Substitute für Tabakwaren gilt abweichend von § 32 Absatz 3 Nummer 3 bis zum 31. Dezember 2026, dass Steuerzeichen mindestens fünf Wochen vor Bedarf zu bestellen sind, wenn der Steuertarif geändert wird und neue Steuerzeichen eingeführt werden oder wenn bei Tabakwaren umfassende Änderungen der Kleinverkaufspreise vorgenommen werden.
+
+(2) Bis zum 31. Dezember 2026 kann für Zigaretten, Feinschnitt, erhitzten Tabak und Substitute für Tabakwaren die Mitteilung nach § 32 Absatz 3 Satz 2 spätestens mit der Bestellung erfolgen.
+
+> § 61 Abs. 1 Kursivdruck: Muss "§ 32 Absatz 3 Satz 1 Nummer 3" lauten

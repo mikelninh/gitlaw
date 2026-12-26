@@ -6,8 +6,7 @@
 
 ---
 
-## Abschnitt 1: Behandlung wertbeständiger und
-ähnlicher Rechte
+## Abschnitt 1: Behandlung wertbeständiger und ähnlicher Rechte
 
 ### § 1 — Umstellung wertbeständiger Rechte
 
@@ -25,6 +24,8 @@
 
 2. für wertbeständige bäuerliche Erbpachtrechte und ähnliche Rechte (Kanon, Erbenzins, Grundmiete, Erbleihe).
 
+Die Sätze 1 und 2 gelten für Reallasten, die auf die Leistung einer aus dem Roggen- oder Weizenpreis errechneten Geldsumme aus dem Grundstück gerichtet sind, entsprechend.
+
 (3) Dem Verpflichteten bleibt es unbenommen, sich auf eine andere Umstellung zu berufen, wenn er deren Voraussetzungen nachweist.
 
 ### § 3 — Umstellung anderer wertbeständiger Rechte
@@ -37,8 +38,7 @@
 
 Die nach den §§ 1 bis 3 eintretenden Änderungen bedürfen zum Erhalt ihrer Wirksamkeit gegenüber dem öffentlichen Glauben des Grundbuchs nicht der Eintragung. Die Beteiligten sind verpflichtet, die zur Berichtigung, die auch von Amts wegen erfolgen kann, erforderlichen Erklärungen abzugeben. Gebühren für die Grundbuchberichtigung werden nicht erhoben.
 
-## Abschnitt 2: Überholte Dienstbarkeiten und
-vergleichbare Rechte
+## Abschnitt 2: Überholte Dienstbarkeiten und vergleichbare Rechte
 
 ### § 5 — Erlöschen von Dienstbarkeiten und vergleichbaren Rechten
 
@@ -90,6 +90,8 @@ vergleichbare Rechte
 
 2. der Inhalt des Rechts, der Berechtigte, das belastete Grundstück und, wobei eine grafische Darstellung genügt, der räumliche Umfang der Befugnis zur Ausübung des Rechts auf dem Grundstück angegeben sind.
 
+Ist in der Bescheinigung ein rechtzeitiger Widerspruch vermerkt, wird im Grundbuch ein Widerspruch zugunsten des Versorgungsunternehmens eingetragen, das den Eigentümer oder Inhaber eines mitbelasteten Gebäudeeigentums oder Erbbaurechts im ordentlichen Rechtsweg auf Bewilligung der Eintragung in Anspruch nehmen kann. Die Bescheinigung ist für den Eigentümer, Erbbauberechtigten oder sonstigen dinglich Berechtigten an dem Grundstück unanfechtbar. Diesem bleibt es jedoch unbenommen, den in der Bescheinigung bezeichneten Inhaber der Dienstbarkeit vor den ordentlichen Gerichten auf Berichtigung des Grundbuchs und auf Bewilligung der Löschung des Widerspruchs in Anspruch zu nehmen. Das Energieversorgungsunternehmen trägt die Beweislast für den Lagenachweis, es sei denn, daß das Grundstück nach dem Inhalt des Grundbuchs vor dem Inkrafttreten dieser Vorschrift mit einer Dienstbarkeit für Energieanlagen belastet war.
+
 (6) Verzichtet das Versorgungsunternehmen auf die Dienstbarkeit vor ihrer Bescheinigung nach Absatz 4, so erlischt das Recht; sein Erlöschen kann auf Antrag durch die nach Absatz 4 zuständige Behörde bescheinigt werden. Im übrigen gelten für die Aufhebung, Änderung und Ausübung der Dienstbarkeit die Vorschriften des Bürgerlichen Gesetzbuchs. In Ansehung von Leitungsrechten vor Inkrafttreten dieses Gesetzes getroffene Vereinbarungen bleiben unberührt.
 
 (7) Die nach Absatz 4 zuständige Behörde kann auf Antrag bescheinigen, daß eine im Grundbuch eingetragene beschränkte persönliche Dienstbarkeit für Energieanlagen nicht mehr besteht, wenn das Recht nicht mehr ausgeübt wird, das Energieversorgungsunternehmen, dem die Anlage wirtschaftlich zuzurechnen wäre, zustimmt und ein anderer Berechtigter nicht ersichtlich ist. Die Bescheinigung ist zur Berichtigung des Grundbuchs genügend. Die Behörde kann den Antragsteller auf das Aufgebotsverfahren verweisen.
@@ -104,6 +106,8 @@ vergleichbare Rechte
 
 3. gewässerkundliche Meßanlagen wie Pegel, Gütemeßstationen, Grundwasser- und andere Meßstellen nebst den dazugehörigen Leitungen.
 
+Die Erstreckung ist nur bis zum Ablauf des 31. Dezember 1995 zulässig und soll erfolgen, soweit dies wegen der Vielzahl der Fälle oder der Unsicherheit der anderweitigen rechtlichen Absicherung erforderlich ist. In der Rechtsverordnung kann von den Bestimmungen der Absätze 4 bis 7 sowie der auf Grund von Absatz 8 erlassenen Rechtsverordnung abgewichen, insbesondere Absatz 7 von der Erstreckung ausgenommen werden, soweit dies aus Gründen des Wasserrechts geboten ist. Bis zu dem Erlaß der Rechtsverordnung bleiben Vorschriften des Landesrechts unberührt. Eine Verpflichtung zur Zahlung eines Ausgleichs nach Absatz 3 besteht nicht, soweit nach Landesrecht bereits Entschädigung geleistet worden ist.
+
 (10) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Zuständigkeit der in den Absätzen 4, 6 und 7 genannten oder in der Rechtsverordnung nach Absatz 9 bestimmten Behörden ganz oder teilweise auf andere Behörden zu übertragen. Die nach Absatz 4 oder Satz 1 dieses Absatzes zuständige Landesbehörde kann auch andere geeignete Stellen, bei nichtöffentlichen Stellen unter Beleihung mit hoheitlichen Aufgaben, beauftragen, die Bescheinigungen zu erteilen; diese stehen denen nach Absatz 4 gleich.
 
 (11) Die Absätze 1 bis 10 und die auf ihrer Grundlage erlassenen Verordnungen gelten entsprechend für
@@ -115,6 +119,8 @@ vergleichbare Rechte
 3. Anlagen zur Fortleitung von Öl oder anderen Rohstoffen einschließlich aller dazugehörigen Anlagen, die der Fortleitung unmittelbar dienen, und
 
 4. Anlagen zum Transport von Produkten zwischen den Betriebsstätten eines oder mehrerer privater oder öffentlicher Unternehmen,
+
+die in dem in Artikel 3 des Einigungsvertrages genannten Gebiet liegen und vor dem 3. Oktober 1990 errichtet worden sind. Absatz 1 findet keine Anwendung, soweit Grundstückseigentümer auf Grund einer abgegebenen Grundstückseigentümererklärung nach § 7 der Telekommunikationsverordnung vom 24. Juni 1991 (BGBl. I S. 1376) oder nach § 8 der Telekommunikations-Kundenschutzverordnung vom 19. Dezember 1995 (BGBl. I S. 2020) zur Duldung von Telekommunikationsanlagen verpflichtet sind. An die Stelle der Aufsichtsbehörde im Sinne des Absatzes 4 treten das Bundesministerium für Verkehr und digitale Infrastruktur für Anlagen nach Satz 1 Nr. 1 und das Bundeseisenbahnvermögen für Anlagen der früheren Reichsbahn nach Satz 1 Nr. 2. Diese können mit der Erteilung der Bescheinigung auch eine andere öffentliche Stelle oder eine natürliche Person beauftragen, die nicht Bediensteter des Bundesministeriums oder des Bundeseisenbahnvermögens sein muß. Für Dienstbarkeiten nach Satz 1 Nr. 3 und 4 gilt § 1023 Abs. 1 Satz 1 Halbsatz 2 des Bürgerlichen Gesetzbuchs bei der Anlegung neuer öffentlicher Verkehrswege nur, wenn die Dienstbarkeit im Grundbuch eingetragen ist. Vor diesem Zeitpunkt hat der Inhaber der Dienstbarkeit die Kosten einer erforderlichen Verlegung zu tragen.
 
 ### § 9a
 

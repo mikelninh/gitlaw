@@ -2,7 +2,7 @@
 
 **Abkürzung:** GAufzV 2017
 **Ausfertigungsdatum:** 2017-07-12
-**Stand:** Ersetzt V 610-1-15 v. 13.11.2003 I 2296 (GAufzV)
+**Hinweis:** Ersetzt V 610-1-15 v. 13.11.2003 I 2296 (GAufzV)
 
 ---
 
@@ -30,6 +30,8 @@ Auf Grund des § 90 Absatz 3 Satz 11 der Abgabenordnung, der durch Artikel 1 Num
 
 2. die Zusammenfassung auch bei Geschäftsvorfällen zwischen fremden Dritten üblich ist.
 
+Eine Zusammenfassung ist auch zulässig bei ursächlich zusammenhängenden Geschäftsvorfällen und bei Teilleistungen im Rahmen eines Gesamtgeschäfts, wenn es für die Prüfung der Angemessenheit weniger auf den einzelnen Geschäftsvorfall, sondern mehr auf die Beurteilung des Gesamtgeschäfts ankommt. Werden Aufzeichnungen für Gruppen von Geschäftsvorfällen erstellt, sind die Regeln für deren Abwicklung und die Kriterien für die Gruppenbildung darzustellen. Bestehen für eine Gruppe verbundener Unternehmen dem Fremdvergleichsgrundsatz genügende innerbetriebliche Verrechnungspreisrichtlinien, die für die einzelnen Unternehmen eine geeignete Verrechnungspreismethode oder mehrere geeignete Verrechnungspreismethoden vorgeben, können diese Verrechnungspreisrichtlinien als Bestandteil der Aufzeichnungen verwendet werden. Soweit solche Verrechnungspreisrichtlinien die Preisermittlung regeln und tatsächlich befolgt werden, kann auf geschäftsvorfallbezogene Einzelaufzeichnungen im Sinne des Satzes 1 verzichtet werden.
+
 (4) Ergibt sich bei Dauersachverhalten eine Änderung der Umstände, die für die Angemessenheit vereinbarter Preise von wesentlicher Bedeutung ist, hat der Steuerpflichtige auch nach dem Geschäftsabschluss Informationen zu sammeln und aufzuzeichnen, die einer Finanzbehörde die Prüfung ermöglichen, ob und ab welchem Zeitpunkt fremde Dritte eine Anpassung der Geschäftsbedingungen für spätere Geschäftsvorfälle vereinbart hätten. Dies gilt insbesondere, wenn in einem Geschäftsbereich steuerliche Verluste erkennbar werden, die ein fremder Dritter nicht hingenommen hätte, oder wenn Preisanpassungen zu Lasten des Steuerpflichtigen vorgenommen werden.
 
 (5) Aufzeichnungen sind grundsätzlich in deutscher Sprache zu erstellen. Die Finanzbehörde kann auf Antrag des Steuerpflichtigen Ausnahmen hiervon zulassen. Der Antrag kann vor der Anfertigung der Aufzeichnungen gestellt werden, er ist aber spätestens unverzüglich nach Anforderung der Aufzeichnungen durch die Finanzbehörde zu stellen. Erforderliche Übersetzungen von Verträgen und ähnlichen Dokumenten im Sinne der §§ 4 und 5 gehören zu den Aufzeichnungen. § 87 Absatz 2 der Abgabenordnung bleibt unberührt.
@@ -56,13 +58,53 @@ Auf Grund des § 90 Absatz 3 Satz 11 der Abgabenordnung, der durch Artikel 1 Num
 
 (1) Der Steuerpflichtige hat nach Maßgabe der §§ 1 bis 3 folgende Aufzeichnungen, soweit sie für die Prüfung von Geschäftsbeziehungen des Steuerpflichtigen im Sinne des § 90 Absatz 3 Satz 1 und 2 der Abgabenordnung steuerlich von Bedeutung sind, zu erstellen:
 
-1. allgemeine Informationen über die Beteiligungsverhältnisse, den Geschäftsbetrieb und den Organisationsaufbau: a)die Darstellung der Beteiligungsverhältnisse zwischen dem Steuerpflichtigen und ihm nahestehenden Personen im Sinne des § 1 Absatz 2 Nummer 1 und 2 des Außensteuergesetzes, mit denen der Steuerpflichtige unmittelbar oder über Zwischenpersonen Geschäftsbeziehungen unterhält, zu Beginn des Prüfungszeitraums und die Darstellung der Veränderungen dieser Beteiligungsverhältnisse innerhalb des Prüfungszeitraums,b)die Darstellung der sonstigen Umstände, die das Nahestehen im Sinne des § 1 Absatz 2 Nummer 3 des Außensteuergesetzes begründen können,c)die Darstellung der organisatorischen und operativen Konzernstruktur, einschließlich Betriebsstätten und Beteiligungen an Personengesellschaften, zu Beginn des Prüfungszeitraums sowie die Darstellung der Veränderungen der Konzernstruktur innerhalb des Prüfungszeitraums,d)die Beschreibung der Managementstruktur sowie der Organisationsstruktur des inländischen Unternehmens des Steuerpflichtigen,e)die Beschreibung der Tätigkeitsbereiche des Steuerpflichtigen und der Geschäftsstrategie zu Beginn des Prüfungszeitraums sowie die Beschreibung der Veränderungen der Tätigkeitsbereiche und der Geschäftsstrategie innerhalb des Prüfungszeitraums; die Darstellung der Beteiligungsverhältnisse zwischen dem Steuerpflichtigen und ihm nahestehenden Personen im Sinne des § 1 Absatz 2 Nummer 1 und 2 des Außensteuergesetzes, mit denen der Steuerpflichtige unmittelbar oder über Zwischenpersonen Geschäftsbeziehungen unterhält, zu Beginn des Prüfungszeitraums und die Darstellung der Veränderungen dieser Beteiligungsverhältnisse innerhalb des Prüfungszeitraums, die Darstellung der sonstigen Umstände, die das Nahestehen im Sinne des § 1 Absatz 2 Nummer 3 des Außensteuergesetzes begründen können, die Darstellung der organisatorischen und operativen Konzernstruktur, einschließlich Betriebsstätten und Beteiligungen an Personengesellschaften, zu Beginn des Prüfungszeitraums sowie die Darstellung der Veränderungen der Konzernstruktur innerhalb des Prüfungszeitraums, die Beschreibung der Managementstruktur sowie der Organisationsstruktur des inländischen Unternehmens des Steuerpflichtigen, die Beschreibung der Tätigkeitsbereiche des Steuerpflichtigen und der Geschäftsstrategie zu Beginn des Prüfungszeitraums sowie die Beschreibung der Veränderungen der Tätigkeitsbereiche und der Geschäftsstrategie innerhalb des Prüfungszeitraums;
+1. allgemeine Informationen über die Beteiligungsverhältnisse, den Geschäftsbetrieb und den Organisationsaufbau:
 
-2. Aufzeichnungen über Geschäftsbeziehungen des Steuerpflichtigen: a)die Darstellung der Geschäftsbeziehungen des Steuerpflichtigen, Übersicht über Art und Umfang dieser Geschäftsbeziehungen, zum Beispiel Wareneinkauf, Dienstleistungen, Darlehensverhältnisse und andere Nutzungsüberlassungen sowie Kostenumlagen, und Übersicht über die den Geschäftsbeziehungen zugrunde liegenden Verträge und der Veränderungen innerhalb des Prüfungszeitraums,b)die Auflistung der wesentlichen immateriellen Werte, die dem Steuerpflichtigen gehören und die er im Rahmen seiner Geschäftsbeziehungen nutzt oder zur Nutzung überlässt; die Darstellung der Geschäftsbeziehungen des Steuerpflichtigen, Übersicht über Art und Umfang dieser Geschäftsbeziehungen, zum Beispiel Wareneinkauf, Dienstleistungen, Darlehensverhältnisse und andere Nutzungsüberlassungen sowie Kostenumlagen, und Übersicht über die den Geschäftsbeziehungen zugrunde liegenden Verträge und der Veränderungen innerhalb des Prüfungszeitraums, die Auflistung der wesentlichen immateriellen Werte, die dem Steuerpflichtigen gehören und die er im Rahmen seiner Geschäftsbeziehungen nutzt oder zur Nutzung überlässt;
+a) die Darstellung der Beteiligungsverhältnisse zwischen dem Steuerpflichtigen und ihm nahestehenden Personen im Sinne des § 1 Absatz 2 Nummer 1 und 2 des Außensteuergesetzes, mit denen der Steuerpflichtige unmittelbar oder über Zwischenpersonen Geschäftsbeziehungen unterhält, zu Beginn des Prüfungszeitraums und die Darstellung der Veränderungen dieser Beteiligungsverhältnisse innerhalb des Prüfungszeitraums,
 
-3. Funktions- und Risikoanalyse: a)Informationen über aa)die im Rahmen der Geschäftsbeziehungen ausgeübten Funktionen und übernommenen Risiken zu Beginn des Prüfungszeitraums sowie über die Veränderungen dieser Funktionen und Risiken innerhalb des Prüfungszeitraums,bb)die eingesetzten wesentlichen Vermögenswerte,cc)die vereinbarten Vertragsbedingungen,dd)gewählte Geschäftsstrategien sowieee)die Markt- und Wettbewerbsverhältnisse, die für die Besteuerung von Bedeutung sind,b)Beschreibung der Wertschöpfungskette und Darstellung der Wertschöpfungsbeiträge des Steuerpflichtigen; § 1 Absatz 3 Satz 4 ist zu beachten; Informationen über aa)die im Rahmen der Geschäftsbeziehungen ausgeübten Funktionen und übernommenen Risiken zu Beginn des Prüfungszeitraums sowie über die Veränderungen dieser Funktionen und Risiken innerhalb des Prüfungszeitraums,bb)die eingesetzten wesentlichen Vermögenswerte,cc)die vereinbarten Vertragsbedingungen,dd)gewählte Geschäftsstrategien sowieee)die Markt- und Wettbewerbsverhältnisse, die für die Besteuerung von Bedeutung sind, die im Rahmen der Geschäftsbeziehungen ausgeübten Funktionen und übernommenen Risiken zu Beginn des Prüfungszeitraums sowie über die Veränderungen dieser Funktionen und Risiken innerhalb des Prüfungszeitraums, die eingesetzten wesentlichen Vermögenswerte, die vereinbarten Vertragsbedingungen, gewählte Geschäftsstrategien sowie die Markt- und Wettbewerbsverhältnisse, die für die Besteuerung von Bedeutung sind, Beschreibung der Wertschöpfungskette und Darstellung der Wertschöpfungsbeiträge des Steuerpflichtigen; § 1 Absatz 3 Satz 4 ist zu beachten;
+b) die Darstellung der sonstigen Umstände, die das Nahestehen im Sinne des § 1 Absatz 2 Nummer 3 des Außensteuergesetzes begründen können,
 
-4. Verrechnungspreisanalyse: a)Zeitpunkt der Verrechnungspreisbestimmung,b)Aufzeichnung der im Zeitpunkt der Verrechnungspreisbestimmung verfügbaren und zur Preisbestimmung verwendeten Informationen, die für die Besteuerung von Bedeutung sind,c)Darstellung der angewandten Verrechnungspreismethode,d)Begründung der Auswahl und der Geeignetheit der angewandten Verrechnungspreismethode,e)Unterlagen über die Berechnungen bei der Anwendung der gewählten Verrechnungspreismethode,f)Auflistung und Beschreibung verwendeter vergleichbarer interner oder externer Geschäftsvorfälle. Zeitpunkt der Verrechnungspreisbestimmung, Aufzeichnung der im Zeitpunkt der Verrechnungspreisbestimmung verfügbaren und zur Preisbestimmung verwendeten Informationen, die für die Besteuerung von Bedeutung sind, Darstellung der angewandten Verrechnungspreismethode, Begründung der Auswahl und der Geeignetheit der angewandten Verrechnungspreismethode, Unterlagen über die Berechnungen bei der Anwendung der gewählten Verrechnungspreismethode, Auflistung und Beschreibung verwendeter vergleichbarer interner oder externer Geschäftsvorfälle.
+c) die Darstellung der organisatorischen und operativen Konzernstruktur, einschließlich Betriebsstätten und Beteiligungen an Personengesellschaften, zu Beginn des Prüfungszeitraums sowie die Darstellung der Veränderungen der Konzernstruktur innerhalb des Prüfungszeitraums,
+
+d) die Beschreibung der Managementstruktur sowie der Organisationsstruktur des inländischen Unternehmens des Steuerpflichtigen,
+
+e) die Beschreibung der Tätigkeitsbereiche des Steuerpflichtigen und der Geschäftsstrategie zu Beginn des Prüfungszeitraums sowie die Beschreibung der Veränderungen der Tätigkeitsbereiche und der Geschäftsstrategie innerhalb des Prüfungszeitraums;
+
+2. Aufzeichnungen über Geschäftsbeziehungen des Steuerpflichtigen:
+
+a) die Darstellung der Geschäftsbeziehungen des Steuerpflichtigen, Übersicht über Art und Umfang dieser Geschäftsbeziehungen, zum Beispiel Wareneinkauf, Dienstleistungen, Darlehensverhältnisse und andere Nutzungsüberlassungen sowie Kostenumlagen, und Übersicht über die den Geschäftsbeziehungen zugrunde liegenden Verträge und der Veränderungen innerhalb des Prüfungszeitraums,
+
+b) die Auflistung der wesentlichen immateriellen Werte, die dem Steuerpflichtigen gehören und die er im Rahmen seiner Geschäftsbeziehungen nutzt oder zur Nutzung überlässt;
+
+3. Funktions- und Risikoanalyse:
+
+a) Informationen über
+
+aa) die im Rahmen der Geschäftsbeziehungen ausgeübten Funktionen und übernommenen Risiken zu Beginn des Prüfungszeitraums sowie über die Veränderungen dieser Funktionen und Risiken innerhalb des Prüfungszeitraums,
+
+bb) die eingesetzten wesentlichen Vermögenswerte,
+
+cc) die vereinbarten Vertragsbedingungen,
+
+dd) gewählte Geschäftsstrategien sowie
+
+ee) die Markt- und Wettbewerbsverhältnisse, die für die Besteuerung von Bedeutung sind,
+
+b) Beschreibung der Wertschöpfungskette und Darstellung der Wertschöpfungsbeiträge des Steuerpflichtigen; § 1 Absatz 3 Satz 4 ist zu beachten;
+
+4. Verrechnungspreisanalyse:
+
+a) Zeitpunkt der Verrechnungspreisbestimmung,
+
+b) Aufzeichnung der im Zeitpunkt der Verrechnungspreisbestimmung verfügbaren und zur Preisbestimmung verwendeten Informationen, die für die Besteuerung von Bedeutung sind,
+
+c) Darstellung der angewandten Verrechnungspreismethode,
+
+d) Begründung der Auswahl und der Geeignetheit der angewandten Verrechnungspreismethode,
+
+e) Unterlagen über die Berechnungen bei der Anwendung der gewählten Verrechnungspreismethode,
+
+f) Auflistung und Beschreibung verwendeter vergleichbarer interner oder externer Geschäftsvorfälle.
 
 (2) Zu den in Absatz 1 genannten Aufzeichnungen gehören nach den Verhältnissen des Einzelfalls folgende weitere Aufzeichnungen:
 
@@ -96,6 +138,8 @@ Auf Grund des § 90 Absatz 3 Satz 11 der Abgabenordnung, der durch Artikel 1 Num
 
 2. die Summe der Vergütungen für andere Leistungen als die Lieferung von Gütern oder Waren aus Geschäftsbeziehungen mit nahestehenden Personen im Sinne des § 1 Absatz 2 des Außensteuergesetzes nicht mehr als 600 000 Euro beträgt.
 
+Werden die in Satz 1 genannten Beträge in einem Wirtschaftsjahr überschritten, ist Absatz 1 ab dem darauf folgenden Wirtschaftsjahr nicht mehr anzuwenden. Unterschreitet ein Unternehmen, das nicht nach Absatz 1 begünstigt ist, die genannten Beträge in einem Wirtschaftsjahr, ist es im darauf folgenden Wirtschaftsjahr als kleineres Unternehmen im Sinne des Satzes 1 zu behandeln.
+
 (3) Zusammenhängende inländische Unternehmen im Sinne der §§ 13, 18 und 19 der Betriebsprüfungsordnung vom 15. März 2000 (BStBl I S. 368) in der jeweils geltenden Fassung und inländische Betriebsstätten von dem Steuerpflichtigen nahestehenden Personen sind für die Prüfung der Betragsgrenzen nach Absatz 2 zusammenzurechnen.
 
 ### § 7 — Schlussvorschrift
@@ -110,7 +154,9 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 5)
+### Anlage — (zu § 5) Umfang der Stammdokumentation
+
+(Fundstelle: BGBl. I 2017, 2371)
 
 Die Stammdokumentation umfasst Folgendes:
 
@@ -149,3 +195,5 @@ Die Stammdokumentation umfasst Folgendes:
 17. Konzernabschluss der Unternehmensgruppe für das betreffende Wirtschaftsjahr, sofern ein solcher erstellt wurde;
 
 18. Auflistung und kurze Beschreibung der bestehenden unilateralen Vorabverständigungen über die Verrechnungspreisgestaltung der Unternehmensgruppe sowie anderer Vorabzusagen im Zusammenhang mit der Aufteilung der Erträge zwischen den Staaten.
+
+Soweit in Satz 1 unbestimmte Rechtsbegriffe verwendet werden, wird dem Unternehmen ein eigenständiger Beurteilungsspielraum eingeräumt unter der Voraussetzung, dass der Beurteilungsspielraum international einheitlich und nach offengelegten Kriterien sowie über das jeweilige Wirtschaftsjahr hinaus konsistent genutzt wird.

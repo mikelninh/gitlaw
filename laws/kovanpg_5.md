@@ -1,5 +1,4 @@
-# Fünftes Gesetz über die Anpassung der Leistungen des
-Bundesversorgungsgesetzes
+# Fünftes Gesetz über die Anpassung der Leistungen des Bundesversorgungsgesetzes
 
 **Abkürzung:** KOVAnpG 5
 **Ausfertigungsdatum:** 1973-12-18

@@ -20,6 +20,8 @@ Das Bundesministerium für Gesundheit (Bundesministerium) hört vor Erlaß einer
 
 3. nach § 48 Abs. 2 des Arzneimittelgesetzes einen Sachverständigen-Ausschuß für Verschreibungspflicht
 
+an.
+
 ### § 2
 
 (1) (weggefallen)
@@ -52,9 +54,39 @@ Das Bundesministerium für Gesundheit (Bundesministerium) hört vor Erlaß einer
 
 (3) Dem Ausschuss für Verschreibungspflicht gehören an
 
-1. als stimmberechtigte Mitglieder a)ein Hochschullehrer der Pharmakologie und ein Hochschullehrer der Klinischen Pharmakologie,b)zwei Hochschullehrer der Pharmazie, davon ein Hochschullehrer des Faches Klinische Pharmazie,c)ein Hochschullehrer des Faches Innere Medizin,d)ein Hochschullehrer des Faches Allgemeinmedizin,e)ein Hochschullehrer des Faches Kinder- und Jugendmedizin,f)ein Hochschullehrer der medizinischen Statistik oder der Epidemiologie,g)ein Mitglied der Arzneimittelkommission der deutschen Ärzteschaft undh)ein Mitglied der Arzneimittelkommission der deutschen Apotheker sowie ein Hochschullehrer der Pharmakologie und ein Hochschullehrer der Klinischen Pharmakologie, zwei Hochschullehrer der Pharmazie, davon ein Hochschullehrer des Faches Klinische Pharmazie, ein Hochschullehrer des Faches Innere Medizin, ein Hochschullehrer des Faches Allgemeinmedizin, ein Hochschullehrer des Faches Kinder- und Jugendmedizin, ein Hochschullehrer der medizinischen Statistik oder der Epidemiologie, ein Mitglied der Arzneimittelkommission der deutschen Ärzteschaft und ein Mitglied der Arzneimittelkommission der deutschen Apotheker sowie
+1. als stimmberechtigte Mitglieder
 
-2. als nicht stimmberechtigte Mitglieder a)ein Facharzt für Allgemeinmedizin,b)ein Facharzt für Innere Medizin,c)ein Facharzt für Kinder- und Jugendmedizin,d)ein Zahnarzt,e)ein Heilpraktiker,f)ein Vertreter der Apothekerschaft undg)zwei Vertreter der pharmazeutischen Industrie. ein Facharzt für Allgemeinmedizin, ein Facharzt für Innere Medizin, ein Facharzt für Kinder- und Jugendmedizin, ein Zahnarzt, ein Heilpraktiker, ein Vertreter der Apothekerschaft und zwei Vertreter der pharmazeutischen Industrie.
+a) ein Hochschullehrer der Pharmakologie und ein Hochschullehrer der Klinischen Pharmakologie,
+
+b) zwei Hochschullehrer der Pharmazie, davon ein Hochschullehrer des Faches Klinische Pharmazie,
+
+c) ein Hochschullehrer des Faches Innere Medizin,
+
+d) ein Hochschullehrer des Faches Allgemeinmedizin,
+
+e) ein Hochschullehrer des Faches Kinder- und Jugendmedizin,
+
+f) ein Hochschullehrer der medizinischen Statistik oder der Epidemiologie,
+
+g) ein Mitglied der Arzneimittelkommission der deutschen Ärzteschaft und
+
+h) ein Mitglied der Arzneimittelkommission der deutschen Apotheker sowie
+
+2. als nicht stimmberechtigte Mitglieder
+
+a) ein Facharzt für Allgemeinmedizin,
+
+b) ein Facharzt für Innere Medizin,
+
+c) ein Facharzt für Kinder- und Jugendmedizin,
+
+d) ein Zahnarzt,
+
+e) ein Heilpraktiker,
+
+f) ein Vertreter der Apothekerschaft und
+
+g) zwei Vertreter der pharmazeutischen Industrie.
 
 (4) Jedes Mitglied der Ausschüsse hat einen Stellvertreter.
 
@@ -85,3 +117,5 @@ Die Mitglieder der Ausschüsse und deren Stellvertreter haben, auch nach Beendig
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie und Gesundheit

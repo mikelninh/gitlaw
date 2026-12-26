@@ -2,7 +2,8 @@
 
 **Abkürzung:** BGB
 **Ausfertigungsdatum:** 1896-08-18
-**Stand:** Neugefasst durch Bek. v. 2.1.2002 I 42, 2909; 2003, 738;
+**Stand:** zuletzt geändert durch Art. 1 G v. 30.11.2026 I Nr. 361
+**Hinweis:** Neugefasst durch Bek. v. 2.1.2002 I 42, 2909; 2003, 738;
 
 ---
 
@@ -59,6 +60,8 @@ Verbraucher ist jede natürliche Person, die ein Rechtsgeschäft zu Zwecken absc
 (1) Unternehmer ist eine natürliche oder juristische Person oder eine rechtsfähige Personengesellschaft, die bei Abschluss eines Rechtsgeschäfts in Ausübung ihrer gewerblichen oder selbständigen beruflichen Tätigkeit handelt.
 
 (2) Eine rechtsfähige Personengesellschaft ist eine Personengesellschaft, die mit der Fähigkeit ausgestattet ist, Rechte zu erwerben und Verbindlichkeiten einzugehen.
+
+Amtlicher Hinweis: Diese Vorschrift dient der Umsetzung der eingangs zu den Nummern 3, 4, 6, 7, 9 und 11 genannten Richtlinien.
 
 ### (XXXX) §§ 15 bis 20 — (weggefallen)
 
@@ -170,6 +173,8 @@ Die Mitgliedschaft ist nicht übertragbar und nicht vererblich. Die Ausübung de
 
 ### § 40 — Nachgiebige Vorschriften
 
+Die Vorschriften des § 26 Absatz 2 Satz 1, des § 27 Absatz 1 und 3, der §§ 28, 31a Abs. 1 Satz 2 sowie der §§ 32, 33 und 38 finden insoweit keine Anwendung als die Satzung ein anderes bestimmt. Von § 34 kann auch für die Beschlussfassung des Vorstands durch die Satzung nicht abgewichen werden.
+
 > § 40 Satz 1 Kursivdruck: Änderung gem. Art. 1 Nr. 3 G v. 28.9.2009 I 3161 mWv 3.10.2009 führt vor "der §§ 28, 31a Abs. 1 Satz 2" zu zwei aufeinanderfolgenden Kommata. Aufgrund offensichtlicher Unrichtigkeit wurde ein Komma entfernt.
 
 ### § 41 — Auflösung des Vereins
@@ -265,6 +270,8 @@ Die Eintragung eines Vereins der in § 21 bezeichneten Art in das Vereinsregiste
 2. die vorzunehmenden Eintragungen alsbald in einen Datenspeicher aufgenommen und auf Dauer inhaltlich unverändert in lesbarer Form wiedergegeben werden können und
 
 3. die nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 erforderlichen Anforderungen erfüllt sind.
+
+Die Landesregierungen können durch Rechtsverordnung die Ermächtigung nach Satz 1 auf die Landesjustizverwaltungen übertragen.
 
 (2) Das maschinell geführte Vereinsregister tritt für eine Seite des Registers an die Stelle des bisherigen Registers, sobald die Eintragungen dieser Seite in den für die Vereinsregistereintragungen bestimmten Datenspeicher aufgenommen und als Vereinsregister freigegeben worden sind. Die entsprechenden Seiten des bisherigen Vereinsregisters sind mit einem Schließungsvermerk zu versehen.
 
@@ -404,6 +411,8 @@ Sinkt die Zahl der Vereinsmitglieder unter drei herab, so hat das Amtsgericht au
 
 2. die Zulässigkeit der Abrufe auf der Grundlage einer Protokollierung kontrolliert werden kann.
 
+Die Länder können für das Verfahren ein länderübergreifendes elektronisches Informations- und Kommunikationssystem bestimmen.
+
 (3) Der Nutzer ist darauf hinzuweisen, dass er die übermittelten Daten nur zu Informationszwecken verwenden darf. Die zuständige Stelle hat (z. B. durch Stichproben) zu prüfen, ob sich Anhaltspunkte dafür ergeben, dass die nach Satz 1 zulässige Einsicht überschritten oder übermittelte Daten missbraucht werden.
 
 (4) Die zuständige Stelle kann einen Nutzer, der die Funktionsfähigkeit der Abrufeinrichtung gefährdet, die nach Absatz 3 Satz 1 zulässige Einsicht überschreitet oder übermittelte Daten missbraucht, von der Teilnahme am automatisierten Abrufverfahren ausschließen; dasselbe gilt bei drohender Überschreitung oder drohendem Missbrauch.
@@ -412,7 +421,7 @@ Sinkt die Zahl der Vereinsmitglieder unter drei herab, so hat das Amtsgericht au
 
 ### § 79a — Anwendung der Verordnung (EU) 2016/679 im Registerverfahren
 
-(1) Die Rechte nach Artikel 15 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) werden nach § 79 und den dazu erlassenen Vorschriften der Vereinsregisterverordnung durch Einsicht in das Register oder den Abruf von Registerdaten über das länderübergreifende Informations- und Kommunikationssystem gewährt. Das Registergericht ist nicht verpflichtet, Personen, deren personenbezogene Daten im Vereinsregister oder in den Registerakten gespeichert sind, über die Offenlegung dieser Daten an Dritte Auskunft zu erteilen.
+(1) Die Rechte nach Artikel 15 der Verordnung (EU) 2016/679 werden nach § 79 und den dazu erlassenen Vorschriften der Vereinsregisterverordnung durch Einsicht in das Register oder den Abruf von Registerdaten über das länderübergreifende Informations- und Kommunikationssystem gewährt. Das Registergericht ist nicht verpflichtet, Personen, deren personenbezogene Daten im Vereinsregister oder in den Registerakten gespeichert sind, über die Offenlegung dieser Daten an Dritte Auskunft zu erteilen.
 
 (2) Das Recht auf Berichtigung nach Artikel 16 der Verordnung (EU) 2016/679 kann für personenbezogene Daten, die im Vereinsregister oder in den Registerakten gespeichert sind, nur unter den Voraussetzungen und in dem Verfahren ausgeübt werden, die im Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie der Vereinsregisterverordnung für eine Löschung oder Berichtigung von Eintragungen geregelt sind.
 
@@ -430,7 +439,15 @@ Sinkt die Zahl der Vereinsmitglieder unter drei herab, so hat das Amtsgericht au
 
 (1) Im Stiftungsgeschäft muss der Stifter
 
-1. der Stiftung eine Satzung geben, die mindestens Bestimmungen enthalten muss über a)den Zweck der Stiftung,b)den Namen der Stiftung,c)den Sitz der Stiftung undd)die Bildung des Vorstands der Stiftung sowie den Zweck der Stiftung, den Namen der Stiftung, den Sitz der Stiftung und die Bildung des Vorstands der Stiftung sowie
+1. der Stiftung eine Satzung geben, die mindestens Bestimmungen enthalten muss über
+
+a) den Zweck der Stiftung,
+
+b) den Namen der Stiftung,
+
+c) den Sitz der Stiftung und
+
+d) die Bildung des Vorstands der Stiftung sowie
 
 2. zur Erfüllung des von ihm vorgegebenen Stiftungszwecks ein Vermögen widmen (gewidmetes Vermögen), das der Stiftung zu deren eigener Verfügung zu überlassen ist.
 
@@ -528,6 +545,8 @@ Besteht ein Organ aus mehreren Mitgliedern, erfolgt die Beschlussfassung entspre
 
 2. der Stiftungszweck das Gemeinwohl gefährdet.
 
+Die Voraussetzungen des Satzes 1 Nummer 1 liegen insbesondere vor, wenn eine Stiftung keine ausreichenden Mittel für die nachhaltige Erfüllung des Stiftungszwecks hat und solche Mittel in absehbarer Zeit auch nicht erwerben kann. Der Stiftungszweck kann nach Satz 1 nur geändert werden, wenn gesichert erscheint, dass die Stiftung den beabsichtigten neuen oder beschränkten Stiftungszweck dauernd und nachhaltig erfüllen kann. Liegen die Voraussetzungen nach Satz 1 Nummer 1 und Satz 3 vor, kann eine auf unbestimmte Zeit errichtete Stiftung auch abweichend von § 83c durch Satzungsänderung in eine Verbrauchsstiftung umgestaltet werden, indem die Satzung um Bestimmungen nach § 81 Absatz 2 ergänzt wird.
+
 (2) Durch Satzungsänderung kann der Stiftungszweck in anderer Weise als nach Absatz 1 Satz 1 oder es können andere prägende Bestimmungen der Stiftungsverfassung geändert werden, wenn sich die Verhältnisse nach Errichtung der Stiftung wesentlich verändert haben und eine solche Änderung erforderlich ist, um die Stiftung an die veränderten Verhältnisse anzupassen. Als prägend für eine Stiftung sind regelmäßig die Bestimmungen über den Namen, den Sitz, die Art und Weise der Zweckerfüllung und über die Verwaltung des Grundstockvermögens anzusehen.
 
 (3) Durch Satzungsänderung können Bestimmungen der Satzung, die nicht unter Absatz 1 oder Absatz 2 Satz 1 fallen, geändert werden, wenn dies der Erfüllung des Stiftungszwecks dient.
@@ -579,6 +598,8 @@ Mindestens zwei übertragende Stiftungen können durch Errichtung einer neuen St
 1. die Angabe des jeweiligen Namens und des jeweiligen Sitzes der beteiligten Stiftungen und
 
 2. die Vereinbarung, dass das Stiftungsvermögen der übertragenden Stiftung als Ganzes auf die übernehmende Stiftung übertragen werden soll und mit der Vermögensübertragung das Grundstockvermögen der übertragenden Stiftung Teil des Grundstockvermögens der übernehmenden Stiftung wird.
+
+Wenn durch die Satzung der übertragenden Stiftung für Personen Ansprüche auf Stiftungsleistungen begründet sind, muss der Zulegungsvertrag Angaben zu den Auswirkungen der Zulegung auf diese Ansprüche und zu den Maßnahmen enthalten, die vorgesehen sind, um die Rechte dieser Personen zu wahren.
 
 (2) Ein Zusammenlegungsvertrag muss mindestens die Angaben nach Absatz 1 enthalten sowie das Stiftungsgeschäft zur Errichtung der neuen übernehmenden Stiftung.
 
@@ -648,8 +669,7 @@ Die Stiftung wird durch die Eröffnung des Insolvenzverfahrens und mit der Recht
 
 Die Vorschriften der Landesgesetze über die kirchlichen Stiftungen bleiben unberührt, insbesondere die Vorschriften zur Beteiligung, Zuständigkeit und Anfallsberechtigung der Kirchen. Dasselbe gilt entsprechend für Stiftungen, die nach den Landesgesetzen kirchlichen Stiftungen gleichgestellt sind.
 
-## Untertitel 3: Juristische Personen des
-öffentlichen Rechts
+## Untertitel 3: Juristische Personen des öffentlichen Rechts
 
 ### § 89 — Haftung für Organe; Insolvenz
 
@@ -912,6 +932,8 @@ Ist durch Gesetz notarielle Beurkundung eines Vertrags vorgeschrieben, so genüg
 1. in schriftlicher Form abgefasst und die Unterschrift des Erklärenden von einem Notar beglaubigt werden oder
 
 2. in elektronischer Form abgefasst und die qualifizierte elektronische Signatur des Erklärenden von einem Notar beglaubigt werden.
+
+In dem Gesetz kann vorgesehen werden, dass eine Erklärung nur nach Satz 1 Nummer 1 oder nach Satz 1 Nummer 2 öffentlich beglaubigt werden kann.
 
 (2) Wurde eine Erklärung in schriftlicher Form von dem Erklärenden mittels notariell beglaubigten Handzeichens unterzeichnet, so erfüllt die Erklärung auch die Anforderungen nach Absatz 1 Satz 1 Nummer 1.
 
@@ -1327,6 +1349,8 @@ Gelangt eine Sache, hinsichtlich derer ein dinglicher Anspruch besteht, durch Re
 
 2. ohne Rücksicht auf ihre Entstehung und die Kenntnis oder grob fahrlässige Unkenntnis in 30 Jahren von der Begehung der Handlung, der Pflichtverletzung oder dem sonstigen, den Schaden auslösenden Ereignis an.
 
+Maßgeblich ist die früher endende Frist.
+
 (3a) Ansprüche, die auf einem Erbfall beruhen oder deren Geltendmachung die Kenntnis einer Verfügung von Todes wegen voraussetzt, verjähren ohne Rücksicht auf die Kenntnis oder grob fahrlässige Unkenntnis in 30 Jahren von der Entstehung des Anspruchs an.
 
 (4) Andere Ansprüche als die nach den Absätzen 2 bis 3a verjähren ohne Rücksicht auf die Kenntnis oder grob fahrlässige Unkenntnis in zehn Jahren von ihrer Entstehung an.
@@ -1347,8 +1371,7 @@ Die Verjährung von Ansprüchen der in § 197 Abs. 1 Nr. 3 bis 6 bezeichneten Ar
 
 (2) Die Verjährung kann durch Rechtsgeschäft nicht über eine Verjährungsfrist von 30 Jahren ab dem gesetzlichen Verjährungsbeginn hinaus erschwert werden.
 
-## Titel 2: Hemmung, Ablaufhemmung und Neubeginn
-der Verjährung
+## Titel 2: Hemmung, Ablaufhemmung und Neubeginn der Verjährung
 
 ### § 203 — Hemmung der Verjährung bei Verhandlungen
 
@@ -1366,7 +1389,13 @@ Schweben zwischen dem Schuldner und dem Gläubiger Verhandlungen über den Anspr
 
 3. die Zustellung des Mahnbescheids im Mahnverfahren oder des Europäischen Zahlungsbefehls im Europäischen Mahnverfahren nach der Verordnung (EG) Nr. 1896/2006 des Europäischen Parlaments und des Rates vom 12. Dezember 2006 zur Einführung eines Europäischen Mahnverfahrens (ABl. EU Nr. L 399 S. 1),
 
-4. die Veranlassung der Bekanntgabe eines Antrags, mit dem der Anspruch geltend gemacht wird, bei einer a)staatlichen oder staatlich anerkannten Streitbeilegungsstelle oderb)anderen Streitbeilegungsstelle, wenn das Verfahren im Einvernehmen mit dem Antragsgegner betrieben wird;die Verjährung wird schon durch den Eingang des Antrags bei der Streitbeilegungsstelle gehemmt, wenn der Antrag demnächst bekannt gegeben wird, staatlichen oder staatlich anerkannten Streitbeilegungsstelle oder anderen Streitbeilegungsstelle, wenn das Verfahren im Einvernehmen mit dem Antragsgegner betrieben wird;
+4. die Veranlassung der Bekanntgabe eines Antrags, mit dem der Anspruch geltend gemacht wird, bei einer
+
+a) staatlichen oder staatlich anerkannten Streitbeilegungsstelle oder
+
+b) anderen Streitbeilegungsstelle, wenn das Verfahren im Einvernehmen mit dem Antragsgegner betrieben wird;
+
+die Verjährung wird schon durch den Eingang des Antrags bei der Streitbeilegungsstelle gehemmt, wenn der Antrag demnächst bekannt gegeben wird,
 
 5. die Geltendmachung der Aufrechnung des Anspruchs im Prozess,
 
@@ -1396,23 +1425,47 @@ Schweben zwischen dem Schuldner und dem Gläubiger Verhandlungen über den Anspr
 
 (3) Auf die Frist nach Absatz 1 Nr. 6a, 9, 12 und 13 finden die §§ 206, 210 und 211 entsprechende Anwendung.
 
+> (+++ § 204: Zur Anwendung vgl. Art. 65 § 204a BGBEG +++) (+++ § 204 Abs. 2 Satz 1: Zur Anwendung vgl. § 204a Abs. 3 Satz 1 +++)
+
 ### § 204a — Hemmung der Verjährung von Ansprüchen von Verbrauchern durch Klagen von qualifizierten Verbraucherverbänden oder qualifizierten Einrichtungen
 
 (1) Die Verjährung von Ansprüchen von Verbrauchern gegen Unternehmer wird auch gehemmt durch:
 
-1. die Zustellung des Antrags auf Erlass einer einstweiligen Verfügung in Bezug auf einen Unterlassungsanspruch gegen den Unternehmer nach den §§ 1, 2 oder 2a des Unterlassungsklagengesetzes oder nach § 8 Absatz 1 des Gesetzes gegen den unlauteren Wettbewerb an den Antragsgegner, wenn a)der Antrag durch eine Stelle nach § 3 Absatz 1 Satz 1 des Unterlassungsklagengesetzes gestellt wurde undb)die Ansprüche der Verbraucher gegen den Unternehmer aufgrund der Zuwiderhandlung entstanden sind, gegen die sich der Unterlassungsanspruch richtet, der Antrag durch eine Stelle nach § 3 Absatz 1 Satz 1 des Unterlassungsklagengesetzes gestellt wurde und die Ansprüche der Verbraucher gegen den Unternehmer aufgrund der Zuwiderhandlung entstanden sind, gegen die sich der Unterlassungsanspruch richtet,
+1. die Zustellung des Antrags auf Erlass einer einstweiligen Verfügung in Bezug auf einen Unterlassungsanspruch gegen den Unternehmer nach den §§ 1, 2 oder 2a des Unterlassungsklagengesetzes oder nach § 8 Absatz 1 des Gesetzes gegen den unlauteren Wettbewerb an den Antragsgegner, wenn
 
-2. die Erhebung einer Klage zur Durchsetzung von Unterlassungsansprüchen nach Nummer 1 gegen den Unternehmer, wenn a)die Klage durch eine Stelle nach § 3 Absatz 1 Satz 1 des Unterlassungsklagengesetzes erhoben wurde undb)die Ansprüche der Verbraucher gegen den Unternehmer aufgrund der Zuwiderhandlung entstanden sind, gegen die sich der Unterlassungsanspruch richtet, die Klage durch eine Stelle nach § 3 Absatz 1 Satz 1 des Unterlassungsklagengesetzes erhoben wurde und die Ansprüche der Verbraucher gegen den Unternehmer aufgrund der Zuwiderhandlung entstanden sind, gegen die sich der Unterlassungsanspruch richtet,
+a) der Antrag durch eine Stelle nach § 3 Absatz 1 Satz 1 des Unterlassungsklagengesetzes gestellt wurde und
+
+b) die Ansprüche der Verbraucher gegen den Unternehmer aufgrund der Zuwiderhandlung entstanden sind, gegen die sich der Unterlassungsanspruch richtet,
+
+2. die Erhebung einer Klage zur Durchsetzung von Unterlassungsansprüchen nach Nummer 1 gegen den Unternehmer, wenn
+
+a) die Klage durch eine Stelle nach § 3 Absatz 1 Satz 1 des Unterlassungsklagengesetzes erhoben wurde und
+
+b) die Ansprüche der Verbraucher gegen den Unternehmer aufgrund der Zuwiderhandlung entstanden sind, gegen die sich der Unterlassungsanspruch richtet,
 
 3. die Erhebung einer Musterfeststellungsklage nach dem Verbraucherrechtedurchsetzungsgesetz für die Ansprüche von Verbrauchern, denen derselbe Lebenssachverhalt zugrunde liegt wie den Feststellungszielen der Musterfeststellungsklage, wenn die Verbraucher ihren Anspruch zum Verbandsklageregister anmelden,
 
 4. die Erhebung einer Abhilfeklage nach dem Verbraucherrechtedurchsetzungsgesetz für Ansprüche, die Gegenstand der Abhilfeklage sind, wenn die Verbraucher ihren Anspruch zum Verbandsklageregister anmelden.
 
+Wurde dem Antragsgegner der Antrag auf Erlass einer einstweiligen Verfügung nicht zugestellt, so tritt in Satz 1 Nummer 1 an die Stelle der Zustellung des Antrags die Einreichung des Antrags beim Gericht, sofern dem Antragsgegner die einstweilige Verfügung innerhalb eines Monats nach ihrer Verkündung oder nach ihrer Zustellung an den Antragsteller zugestellt wurde.
+
 (2) Die Verjährung von Ansprüchen von Verbrauchern gegen Unternehmer wird auch gehemmt durch eine anhängige Verbandsklage im Sinne der Richtlinie (EU) 2020/1828 des Europäischen Parlaments und des Rates vom 25. November 2020 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG (ABl. L 409 vom 4.12.2020, S. 1) bei einem Gericht oder einer Behörde in einem anderen Mitgliedstaat der Europäischen Union, die
 
-1. auf eine Unterlassungsentscheidung gerichtet ist, wenn a)die Klage von einer qualifizierten Einrichtung eingereicht wurde,b)Gegenstand der Klage eine Zuwiderhandlung des Unternehmers gegen solche Verbraucherschutzgesetze ist, die in den Anwendungsbereich der Richtlinie (EU) 2020/1828 fallen, undc)die Ansprüche der Verbraucher aufgrund derjenigen Zuwiderhandlung des Unternehmers entstanden sind, gegen die sich die Klage richtet, die Klage von einer qualifizierten Einrichtung eingereicht wurde, Gegenstand der Klage eine Zuwiderhandlung des Unternehmers gegen solche Verbraucherschutzgesetze ist, die in den Anwendungsbereich der Richtlinie (EU) 2020/1828 fallen, und die Ansprüche der Verbraucher aufgrund derjenigen Zuwiderhandlung des Unternehmers entstanden sind, gegen die sich die Klage richtet,
+1. auf eine Unterlassungsentscheidung gerichtet ist, wenn
 
-2. auf eine Abhilfeentscheidung gerichtet ist, wenn a)die Klage von einer qualifizierten Einrichtung eingereicht wurde,b)die Ansprüche der Verbraucher Gegenstand der Klage sind und diese Ansprüche aufgrund einer Zuwiderhandlung des Unternehmers gegen solche Verbraucherschutzgesetze entstanden sind, die in den Anwendungsbereich der Richtlinie (EU) 2020/1828 fallen, undc)die Verbraucher an der Klage teilnehmen. die Klage von einer qualifizierten Einrichtung eingereicht wurde, die Ansprüche der Verbraucher Gegenstand der Klage sind und diese Ansprüche aufgrund einer Zuwiderhandlung des Unternehmers gegen solche Verbraucherschutzgesetze entstanden sind, die in den Anwendungsbereich der Richtlinie (EU) 2020/1828 fallen, und die Verbraucher an der Klage teilnehmen.
+a) die Klage von einer qualifizierten Einrichtung eingereicht wurde,
+
+b) Gegenstand der Klage eine Zuwiderhandlung des Unternehmers gegen solche Verbraucherschutzgesetze ist, die in den Anwendungsbereich der Richtlinie (EU) 2020/1828 fallen, und
+
+c) die Ansprüche der Verbraucher aufgrund derjenigen Zuwiderhandlung des Unternehmers entstanden sind, gegen die sich die Klage richtet,
+
+2. auf eine Abhilfeentscheidung gerichtet ist, wenn
+
+a) die Klage von einer qualifizierten Einrichtung eingereicht wurde,
+
+b) die Ansprüche der Verbraucher Gegenstand der Klage sind und diese Ansprüche aufgrund einer Zuwiderhandlung des Unternehmers gegen solche Verbraucherschutzgesetze entstanden sind, die in den Anwendungsbereich der Richtlinie (EU) 2020/1828 fallen, und
+
+c) die Verbraucher an der Klage teilnehmen.
 
 (3) § 204 Absatz 2 Satz 1 ist entsprechend anzuwenden. Die Hemmung der Verjährung eines Anspruchs eines Verbrauchers nach Absatz 1 Satz 1 Nummer 3 und 4 sowie nach Absatz 2 Nummer 2 endet auch sechs Monate nach dem Zeitpunkt, zu dem der Verbraucher nicht mehr an der Klage teilnimmt, insbesondere durch die Rücknahme der Anmeldung zum Verbandsklageregister.
 
@@ -1434,7 +1487,13 @@ Die Verjährung ist gehemmt, solange der Gläubiger innerhalb der letzten sechs 
 
 1. Lebenspartnern, solange die Lebenspartnerschaft besteht,
 
-2. dem Kind und a)seinen Eltern oderb)dem Ehegatten oder Lebenspartner eines Elternteilsbis zur Vollendung des 21. Lebensjahres des Kindes, seinen Eltern oder dem Ehegatten oder Lebenspartner eines Elternteils
+2. dem Kind und
+
+a) seinen Eltern oder
+
+b) dem Ehegatten oder Lebenspartner eines Elternteils
+
+bis zur Vollendung des 21. Lebensjahres des Kindes,
 
 3. dem Vormund und dem Mündel während der Dauer des Vormundschaftsverhältnisses,
 
@@ -1442,10 +1501,11 @@ Die Verjährung ist gehemmt, solange der Gläubiger innerhalb der letzten sechs 
 
 5. dem Pflegling und dem Pfleger während der Dauer der Pflegschaft.
 
+Die Verjährung von Ansprüchen des Kindes gegen den Beistand ist während der Dauer der Beistandschaft gehemmt.
+
 (2) § 208 bleibt unberührt.
 
-### § 208 — Hemmung der Verjährung bei Ansprüchen wegen Verletzung der sexuellen
-Selbstbestimmung
+### § 208 — Hemmung der Verjährung bei Ansprüchen wegen Verletzung der sexuellen Selbstbestimmung
 
 Die Verjährung von Ansprüchen wegen Verletzung der sexuellen Selbstbestimmung ist bis zur Vollendung des 21. Lebensjahrs des Gläubigers gehemmt. Lebt der Gläubiger von Ansprüchen wegen Verletzung der sexuellen Selbstbestimmung bei Beginn der Verjährung mit dem Schuldner in häuslicher Gemeinschaft, so ist die Verjährung auch bis zur Beendigung der häuslichen Gemeinschaft gehemmt.
 
@@ -1475,8 +1535,7 @@ Die Verjährung eines Anspruchs, der zu einem Nachlass gehört oder sich gegen e
 
 (3) Der erneute Beginn der Verjährung durch den Antrag auf Vornahme einer Vollstreckungshandlung gilt als nicht eingetreten, wenn dem Antrag nicht stattgegeben oder der Antrag vor der Vollstreckungshandlung zurückgenommen oder die erwirkte Vollstreckungshandlung nach Absatz 2 aufgehoben wird.
 
-### § 213 — Hemmung, Ablaufhemmung und erneuter Beginn der Verjährung bei anderen
-Ansprüchen
+### § 213 — Hemmung, Ablaufhemmung und erneuter Beginn der Verjährung bei anderen Ansprüchen
 
 Die Hemmung, die Ablaufhemmung und der erneute Beginn der Verjährung gelten auch für Ansprüche, die aus demselben Grunde wahlweise neben dem Anspruch oder an seiner Stelle gegeben sind.
 
@@ -1512,8 +1571,7 @@ Mit dem Hauptanspruch verjährt der Anspruch auf die von ihm abhängenden Nebenl
 
 ### (XXXX) §§ 219 bis 225 — (weggefallen)
 
-## Abschnitt 6: Ausübung der Rechte,
-Selbstverteidigung, Selbsthilfe
+## Abschnitt 6: Ausübung der Rechte, Selbstverteidigung, Selbsthilfe
 
 ### § 226 — Schikaneverbot
 
@@ -1545,11 +1603,13 @@ Wer zum Zwecke der Selbsthilfe eine Sache wegnimmt, zerstört oder beschädigt o
 
 ### § 231 — Irrtümliche Selbsthilfe
 
-Wer eine der im § 229 bezeichneten Handlungen in der irrigen Annahme vornimmt, dass die für den Ausschluss der Widerrechtlichkeit erforderlichen Voraussetzungen vorhanden seien, ist dem anderen Teil zum Schadensersatz verpflichtet, auch wenn der Irrtum nicht auf Fahrlässigkeit beruht.
+Wer eine der in § 229 bezeichneten Handlungen in der irrigen Annahme vornimmt, dass die für den Ausschluss der Widerrechtlichkeit erforderlichen Voraussetzungen vorhanden seien, ist dem anderen Teil zum Schadensersatz verpflichtet, auch wenn der Irrtum nicht auf Fahrlässigkeit beruht.
 
 ## Abschnitt 7: Sicherheitsleistung
 
 ### § 232 — Arten
+
+(1) Wer Sicherheit zu leisten hat, kann dies bewirken durch Hinterlegung von Geld oder Wertpapieren, durch Verpfändung von Forderungen, die in das Bundesschuldbuch oder in das Landesschuldbuch eines Landes eingetragen sind, durch Verpfändung beweglicher Sachen, durch Bestellung von Schiffshypotheken an Schiffen oder Schiffsbauwerken, die in einem deutschen Schiffsregister oder Schiffsbauregister eingetragen sind, durch Bestellung von Hypotheken an inländischen Grundstücken, durch Verpfändung von Forderungen, für die eine Hypothek an einem inländischen Grundstück besteht, oder durch Verpfändung von Grundschulden oder Rentenschulden an inländischen Grundstücken.
 
 (2) Kann die Sicherheit nicht in dieser Weise geleistet werden, so ist die Stellung eines tauglichen Bürgen zulässig.
 
@@ -1619,6 +1679,8 @@ Wird die geleistete Sicherheit ohne Verschulden des Berechtigten unzureichend, s
 
 (3) Von den Regelungen dieser Vorschrift darf nicht zum Nachteil des Verbrauchers abgewichen werden. Die Regelungen finden auch Anwendung, wenn sie durch anderweitige Gestaltungen umgangen werden.
 
+Amtlicher Hinweis: Diese Vorschrift dient der Umsetzung von Artikel 9 der Richtlinie 97/7/EG des Europäischen Parlaments und des Rates vom 20. Mai 1997 über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz (ABl. EG Nr. L 144 S. 19).
+
 ### § 242 — Leistung nach Treu und Glauben
 
 Der Schuldner ist verpflichtet, die Leistung so zu bewirken, wie Treu und Glauben mit Rücksicht auf die Verkehrssitte es erfordern.
@@ -1648,6 +1710,10 @@ Ist eine Schuld nach Gesetz oder Rechtsgeschäft zu verzinsen, so sind vier vom 
 (1) Der Basiszinssatz beträgt 3,62 Prozent. Er verändert sich zum 1. Januar und 1. Juli eines jeden Jahres um die Prozentpunkte, um welche die Bezugsgröße seit der letzten Veränderung des Basiszinssatzes gestiegen oder gefallen ist. Bezugsgröße ist der Zinssatz für die jüngste Hauptrefinanzierungsoperation der Europäischen Zentralbank vor dem ersten Kalendertag des betreffenden Halbjahrs.
 
 (2) Die Deutsche Bundesbank gibt den geltenden Basiszinssatz unverzüglich nach den in Absatz 1 Satz 2 genannten Zeitpunkten im Bundesanzeiger bekannt.
+
+Amtlicher Hinweis: Diese Vorschrift dient der Umsetzung von Artikel 3 der Richtlinie 2000/35/EG des Europäischen Parlaments und des Rates vom 29. Juni 2000 zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr (ABl. EG Nr. L 200 S. 35).
+
+> § 247 Abs. 1 Satz 1 Kursivdruck: Aktueller Stand des Basiszinssatzes vgl. Bekanntmachungen im Bundesanzeiger
 
 ### § 248 — Zinseszinsen
 
@@ -1711,8 +1777,7 @@ Wer berechtigt ist, von einer Sache, die er einem anderen herauszugeben hat, ein
 
 (3) In Angelegenheiten von geringer Bedeutung besteht eine Verpflichtung zur Abgabe der eidesstattlichen Versicherung nicht.
 
-### § 260 — Pflichten bei Herausgabe oder Auskunft über Inbegriff
-von Gegenständen
+### § 260 — Pflichten bei Herausgabe oder Auskunft über Inbegriff von Gegenständen
 
 (1) Wer verpflichtet ist, einen Inbegriff von Gegenständen herauszugeben oder über den Bestand eines solchen Inbegriffs Auskunft zu erteilen, hat dem Berechtigten ein Verzeichnis des Bestands vorzulegen.
 
@@ -1802,6 +1867,8 @@ Eine Vereinbarung, durch die der Schuldner verpflichtet wird, ein Entgelt für d
 
 2. eine Vereinbarung, nach der der Gläubiger die Erfüllung einer Entgeltforderung erst nach mehr als 60 Tagen nach Empfang der Gegenleistung verlangen kann, unwirksam.
 
+Absatz 1 Satz 2 und 3 ist entsprechend anzuwenden.
+
 (3) Ist eine Entgeltforderung erst nach Überprüfung oder Abnahme der Gegenleistung zu erfüllen, so ist eine Vereinbarung, nach der die Zeit für die Überprüfung oder Abnahme der Gegenleistung mehr als 30 Tage nach Empfang der Gegenleistung beträgt, nur wirksam, wenn sie ausdrücklich getroffen und im Hinblick auf die Belange des Gläubigers nicht grob unbillig ist.
 
 (4) Ist eine Vereinbarung nach den Absätzen 1 bis 3 unwirksam, bleibt der Vertrag im Übrigen wirksam.
@@ -1844,6 +1911,8 @@ Bezahlt der Schuldner eine unverzinsliche Schuld vor der Fälligkeit, so ist er 
 
 (4) Die Rechte des Gläubigers bestimmen sich nach den §§ 280, 283 bis 285, 311a und 326.
 
+Amtlicher Hinweis: Diese Vorschrift dient auch der Umsetzung der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12).
+
 ### § 276 — Verantwortlichkeit des Schuldners
 
 (1) Der Schuldner hat Vorsatz und Fahrlässigkeit zu vertreten, wenn eine strengere oder mildere Haftung weder bestimmt noch aus dem sonstigen Inhalt des Schuldverhältnisses, insbesondere aus der Übernahme einer Garantie oder eines Beschaffungsrisikos, zu entnehmen ist. Die Vorschriften der §§ 827 und 828 finden entsprechende Anwendung.
@@ -1872,8 +1941,7 @@ Der Schuldner hat ein Verschulden seines gesetzlichen Vertreters und der Persone
 
 (3) Schadensersatz statt der Leistung kann der Gläubiger nur unter den zusätzlichen Voraussetzungen des § 281, des § 282 oder des § 283 verlangen.
 
-### § 281 — Schadensersatz statt der Leistung wegen nicht oder nicht wie geschuldet
-erbrachter Leistung
+### § 281 — Schadensersatz statt der Leistung wegen nicht oder nicht wie geschuldet erbrachter Leistung
 
 (1) Soweit der Schuldner die fällige Leistung nicht oder nicht wie geschuldet erbringt, kann der Gläubiger unter den Voraussetzungen des § 280 Abs. 1 Schadensersatz statt der Leistung verlangen, wenn er dem Schuldner erfolglos eine angemessene Frist zur Leistung oder Nacherfüllung bestimmt hat. Hat der Schuldner eine Teilleistung bewirkt, so kann der Gläubiger Schadensersatz statt der ganzen Leistung nur verlangen, wenn er an der Teilleistung kein Interesse hat. Hat der Schuldner die Leistung nicht wie geschuldet bewirkt, so kann der Gläubiger Schadensersatz statt der ganzen Leistung nicht verlangen, wenn die Pflichtverletzung unerheblich ist.
 
@@ -1885,8 +1953,7 @@ erbrachter Leistung
 
 (5) Verlangt der Gläubiger Schadensersatz statt der ganzen Leistung, so ist der Schuldner zur Rückforderung des Geleisteten nach den §§ 346 bis 348 berechtigt.
 
-### § 282 — Schadensersatz statt der Leistung wegen Verletzung einer Pflicht nach §
-241 Abs. 2
+### § 282 — Schadensersatz statt der Leistung wegen Verletzung einer Pflicht nach § 241 Abs. 2
 
 Verletzt der Schuldner eine Pflicht nach § 241 Abs. 2, kann der Gläubiger unter den Voraussetzungen des § 280 Abs. 1 Schadensersatz statt der Leistung verlangen, wenn ihm die Leistung durch den Schuldner nicht mehr zuzumuten ist.
 
@@ -1924,6 +1991,8 @@ Anstelle des Schadensersatzes statt der Leistung kann der Gläubiger Ersatz der 
 
 (5) Für eine von den Absätzen 1 bis 3 abweichende Vereinbarung über den Eintritt des Verzugs gilt § 271a Absatz 1 bis 5 entsprechend.
 
+Amtlicher Hinweis: Diese Vorschrift dient zum Teil auch der Umsetzung der Richtlinie 2000/35/EG des Europäischen Parlaments und des Rates vom 29. Juni 2000 zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr (ABl. EG Nr. L 200 S. 35).
+
 > (+++ § 286: Zur Anwendung vgl. § 34 BGBEG +++)
 
 ### § 287 — Verantwortlichkeit während des Verzugs
@@ -1943,6 +2012,8 @@ Der Schuldner hat während des Verzugs jede Fahrlässigkeit zu vertreten. Er haf
 (5) Der Gläubiger einer Entgeltforderung hat bei Verzug des Schuldners, wenn dieser kein Verbraucher ist, außerdem einen Anspruch auf Zahlung einer Pauschale in Höhe von 40 Euro. Dies gilt auch, wenn es sich bei der Entgeltforderung um eine Abschlagszahlung oder sonstige Ratenzahlung handelt. Die Pauschale nach Satz 1 ist auf einen geschuldeten Schadensersatz anzurechnen, soweit der Schaden in Kosten der Rechtsverfolgung begründet ist.
 
 (6) Eine im Voraus getroffene Vereinbarung, die den Anspruch des Gläubigers einer Entgeltforderung auf Verzugszinsen ausschließt, ist unwirksam. Gleiches gilt für eine Vereinbarung, die diesen Anspruch beschränkt oder den Anspruch des Gläubigers einer Entgeltforderung auf die Pauschale nach Absatz 5 oder auf Ersatz des Schadens, der in Kosten der Rechtsverfolgung begründet ist, ausschließt oder beschränkt, wenn sie im Hinblick auf die Belange des Gläubigers grob unbillig ist. Eine Vereinbarung über den Ausschluss der Pauschale nach Absatz 5 oder des Ersatzes des Schadens, der in Kosten der Rechtsverfolgung begründet ist, ist im Zweifel als grob unbillig anzusehen. Die Sätze 1 bis 3 sind nicht anzuwenden, wenn sich der Anspruch gegen einen Verbraucher richtet.
+
+Amtlicher Hinweis: Diese Vorschrift dient zum Teil auch der Umsetzung der Richtlinie 2000/35/EG des Europäischen Parlaments und des Rates vom 29. Juni 2000 zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr (ABl. EG Nr. L 200 S. 35).
 
 > (+++ § 288: Zur Anwendung vgl. § 34 BGBEG +++)
 
@@ -2016,7 +2087,10 @@ Ist der Schuldner zur Herausgabe eines Grundstücks oder eines eingetragenen Sch
 
 Der Schuldner kann im Falle des Verzugs des Gläubigers Ersatz der Mehraufwendungen verlangen, die er für das erfolglose Angebot sowie für die Aufbewahrung und Erhaltung des geschuldeten Gegenstands machen musste.
 
-## Abschnitt 2: Gestaltung rechtsgeschäftlicher Schuldverhältnisse durch Allgemeine Geschäftsbedingungen 
+## Abschnitt 2: Gestaltung rechtsgeschäftlicher Schuldverhältnisse durch Allgemeine Geschäftsbedingungen
+
+
+Amtlicher Hinweis: Dieser Abschnitt dient auch der Umsetzung der Richtlinie 93/13/EWG des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen (ABl. EG Nr. L 95 S. 29).
 
 ### § 305 — Einbeziehung Allgemeiner Geschäftsbedingungen in den Vertrag
 
@@ -2028,6 +2102,8 @@ Der Schuldner kann im Falle des Verzugs des Gläubigers Ersatz der Mehraufwendun
 
 2. der anderen Vertragspartei die Möglichkeit verschafft, in zumutbarer Weise, die auch eine für den Verwender erkennbare körperliche Behinderung der anderen Vertragspartei angemessen berücksichtigt, von ihrem Inhalt Kenntnis zu nehmen,
 
+und wenn die andere Vertragspartei mit ihrer Geltung einverstanden ist.
+
 (3) Die Vertragsparteien können für eine bestimmte Art von Rechtsgeschäften die Geltung bestimmter Allgemeiner Geschäftsbedingungen unter Beachtung der in Absatz 2 bezeichneten Erfordernisse im Voraus vereinbaren.
 
 ### § 305a — Einbeziehung in besonderen Fällen
@@ -2036,7 +2112,11 @@ Auch ohne Einhaltung der in § 305 Abs. 2 Nr. 1 und 2 bezeichneten Erfordernisse
 
 1. die mit Genehmigung der zuständigen Verkehrsbehörde oder auf Grund von internationalen Übereinkommen erlassenen Tarife und Ausführungsbestimmungen der Eisenbahnen und die nach Maßgabe des Personenbeförderungsgesetzes genehmigten Beförderungsbedingungen der Straßenbahnen, Obusse und Kraftfahrzeuge im Linienverkehr in den Beförderungsvertrag,
 
-2. die im Amtsblatt der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen veröffentlichten und in den Geschäftsstellen des Verwenders bereitgehaltenen Allgemeinen Geschäftsbedingungena)in Beförderungsverträge, die außerhalb von Geschäftsräumen durch den Einwurf von Postsendungen in Briefkästen abgeschlossen werden,b)in Verträge über Telekommunikations-, Informations- und andere Dienstleistungen, die unmittelbar durch Einsatz von Fernkommunikationsmitteln und während der Erbringung einer Telekommunikationsdienstleistung in einem Mal erbracht werden, wenn die Allgemeinen Geschäftsbedingungen der anderen Vertragspartei nur unter unverhältnismäßigen Schwierigkeiten vor dem Vertragsschluss zugänglich gemacht werden können, in Beförderungsverträge, die außerhalb von Geschäftsräumen durch den Einwurf von Postsendungen in Briefkästen abgeschlossen werden, in Verträge über Telekommunikations-, Informations- und andere Dienstleistungen, die unmittelbar durch Einsatz von Fernkommunikationsmitteln und während der Erbringung einer Telekommunikationsdienstleistung in einem Mal erbracht werden, wenn die Allgemeinen Geschäftsbedingungen der anderen Vertragspartei nur unter unverhältnismäßigen Schwierigkeiten vor dem Vertragsschluss zugänglich gemacht werden können,
+2. die im Amtsblatt der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen veröffentlichten und in den Geschäftsstellen des Verwenders bereitgehaltenen Allgemeinen Geschäftsbedingungen
+
+a) in Beförderungsverträge, die außerhalb von Geschäftsräumen durch den Einwurf von Postsendungen in Briefkästen abgeschlossen werden,
+
+b) in Verträge über Telekommunikations-, Informations- und andere Dienstleistungen, die unmittelbar durch Einsatz von Fernkommunikationsmitteln und während der Erbringung einer Telekommunikationsdienstleistung in einem Mal erbracht werden, wenn die Allgemeinen Geschäftsbedingungen der anderen Vertragspartei nur unter unverhältnismäßigen Schwierigkeiten vor dem Vertragsschluss zugänglich gemacht werden können,
 
 3. die genehmigten Anlagebedingungen von Kapitalverwaltungsgesellschaften.
 
@@ -2078,27 +2158,71 @@ Die Vorschriften dieses Abschnitts finden auch Anwendung, wenn sie durch anderwe
 
 In Allgemeinen Geschäftsbedingungen ist insbesondere unwirksam
 
-1. (Annahme- und Leistungsfrist) eine Bestimmung, durch die sich der Verwender unangemessen lange oder nicht hinreichend bestimmte Fristen für die Annahme oder Ablehnung eines Angebots oder die Erbringung einer Leistung vorbehält; ausgenommen hiervon ist der Vorbehalt, erst nach Ablauf der Widerrufsfrist nach § 355 Absatz 1 und 2 zu leisten;
+1. (Annahme- und Leistungsfrist)
 
-1a. (Zahlungsfrist) eine Bestimmung, durch die sich der Verwender eine unangemessen lange Zeit für die Erfüllung einer Entgeltforderung des Vertragspartners vorbehält; ist der Verwender kein Verbraucher, ist im Zweifel anzunehmen, dass eine Zeit von mehr als 30 Tagen nach Empfang der Gegenleistung oder, wenn dem Schuldner nach Empfang der Gegenleistung eine Rechnung oder gleichwertige Zahlungsaufstellung zugeht, von mehr als 30 Tagen nach Zugang dieser Rechnung oder Zahlungsaufstellung unangemessen lang ist;
+eine Bestimmung, durch die sich der Verwender unangemessen lange oder nicht hinreichend bestimmte Fristen für die Annahme oder Ablehnung eines Angebots oder die Erbringung einer Leistung vorbehält; ausgenommen hiervon ist der Vorbehalt, erst nach Ablauf der Widerrufsfrist nach § 355 Absatz 1 und 2 zu leisten;
 
-1b. (Überprüfungs- und Abnahmefrist) eine Bestimmung, durch die sich der Verwender vorbehält, eine Entgeltforderung des Vertragspartners erst nach unangemessen langer Zeit für die Überprüfung oder Abnahme der Gegenleistung zu erfüllen; ist der Verwender kein Verbraucher, ist im Zweifel anzunehmen, dass eine Zeit von mehr als 15 Tagen nach Empfang der Gegenleistung unangemessen lang ist;
+1a. (Zahlungsfrist)
 
-2. (Nachfrist) eine Bestimmung, durch die sich der Verwender für die von ihm zu bewirkende Leistung abweichend von Rechtsvorschriften eine unangemessen lange oder nicht hinreichend bestimmte Nachfrist vorbehält;
+eine Bestimmung, durch die sich der Verwender eine unangemessen lange Zeit für die Erfüllung einer Entgeltforderung des Vertragspartners vorbehält; ist der Verwender kein Verbraucher, ist im Zweifel anzunehmen, dass eine Zeit von mehr als 30 Tagen nach Empfang der Gegenleistung oder, wenn dem Schuldner nach Empfang der Gegenleistung eine Rechnung oder gleichwertige Zahlungsaufstellung zugeht, von mehr als 30 Tagen nach Zugang dieser Rechnung oder Zahlungsaufstellung unangemessen lang ist;
 
-3. (Rücktrittsvorbehalt) die Vereinbarung eines Rechts des Verwenders, sich ohne sachlich gerechtfertigten und im Vertrag angegebenen Grund von seiner Leistungspflicht zu lösen; dies gilt nicht für Dauerschuldverhältnisse;
+1b. (Überprüfungs- und Abnahmefrist)
 
-4. (Änderungsvorbehalt) die Vereinbarung eines Rechts des Verwenders, die versprochene Leistung zu ändern oder von ihr abzuweichen, wenn nicht die Vereinbarung der Änderung oder Abweichung unter Berücksichtigung der Interessen des Verwenders für den anderen Vertragsteil zumutbar ist;
+eine Bestimmung, durch die sich der Verwender vorbehält, eine Entgeltforderung des Vertragspartners erst nach unangemessen langer Zeit für die Überprüfung oder Abnahme der Gegenleistung zu erfüllen; ist der Verwender kein Verbraucher, ist im Zweifel anzunehmen, dass eine Zeit von mehr als 15 Tagen nach Empfang der Gegenleistung unangemessen lang ist;
 
-5. (Fingierte Erklärungen) eine Bestimmung, wonach eine Erklärung des Vertragspartners des Verwenders bei Vornahme oder Unterlassung einer bestimmten Handlung als von ihm abgegeben oder nicht abgegeben gilt, es sei denn, dassa)dem Vertragspartner eine angemessene Frist zur Abgabe einer ausdrücklichen Erklärung eingeräumt ist undb)der Verwender sich verpflichtet, den Vertragspartner bei Beginn der Frist auf die vorgesehene Bedeutung seines Verhaltens besonders hinzuweisen; dem Vertragspartner eine angemessene Frist zur Abgabe einer ausdrücklichen Erklärung eingeräumt ist und der Verwender sich verpflichtet, den Vertragspartner bei Beginn der Frist auf die vorgesehene Bedeutung seines Verhaltens besonders hinzuweisen;
+2. (Nachfrist)
 
-6. (Fiktion des Zugangs) eine Bestimmung, die vorsieht, dass eine Erklärung des Verwenders von besonderer Bedeutung dem anderen Vertragsteil als zugegangen gilt;
+eine Bestimmung, durch die sich der Verwender für die von ihm zu bewirkende Leistung abweichend von Rechtsvorschriften eine unangemessen lange oder nicht hinreichend bestimmte Nachfrist vorbehält;
 
-7. (Abwicklung von Verträgen) eine Bestimmung, nach der der Verwender für den Fall, dass eine Vertragspartei vom Vertrag zurücktritt oder den Vertrag kündigt,a)eine unangemessen hohe Vergütung für die Nutzung oder den Gebrauch einer Sache oder eines Rechts oder für erbrachte Leistungen oderb)einen unangemessen hohen Ersatz von Aufwendungen verlangen kann; eine unangemessen hohe Vergütung für die Nutzung oder den Gebrauch einer Sache oder eines Rechts oder für erbrachte Leistungen oder einen unangemessen hohen Ersatz von Aufwendungen verlangen kann;
+3. (Rücktrittsvorbehalt)
 
-8. (Nichtverfügbarkeit der Leistung) die nach Nummer 3 zulässige Vereinbarung eines Vorbehalts des Verwenders, sich von der Verpflichtung zur Erfüllung des Vertrags bei Nichtverfügbarkeit der Leistung zu lösen, wenn sich der Verwender nicht verpflichtet,a)den Vertragspartner unverzüglich über die Nichtverfügbarkeit zu informieren undb)Gegenleistungen des Vertragspartners unverzüglich zu erstatten; den Vertragspartner unverzüglich über die Nichtverfügbarkeit zu informieren und Gegenleistungen des Vertragspartners unverzüglich zu erstatten;
+die Vereinbarung eines Rechts des Verwenders, sich ohne sachlich gerechtfertigten und im Vertrag angegebenen Grund von seiner Leistungspflicht zu lösen; dies gilt nicht für Dauerschuldverhältnisse;
 
-9. (Abtretungsausschluss) eine Bestimmung, durch die die Abtretbarkeit ausgeschlossen wird a)für einen auf Geld gerichteten Anspruch des Vertragspartners gegen den Verwender oderb)für ein anderes Recht, das der Vertragspartner gegen den Verwender hat, wenn aa)beim Verwender ein schützenswertes Interesse an dem Abtretungsausschluss nicht besteht oderbb)berechtigte Belange des Vertragspartners an der Abtretbarkeit des Rechts das schützenswerte Interesse des Verwenders an dem Abtretungsausschluss überwiegen;Buchstabe a gilt nicht für Ansprüche aus Zahlungsdiensterahmenverträgen und die Buchstaben a und b gelten nicht für Ansprüche auf Versorgungsleistungen im Sinne des Betriebsrentengesetzes. für einen auf Geld gerichteten Anspruch des Vertragspartners gegen den Verwender oder für ein anderes Recht, das der Vertragspartner gegen den Verwender hat, wenn aa)beim Verwender ein schützenswertes Interesse an dem Abtretungsausschluss nicht besteht oderbb)berechtigte Belange des Vertragspartners an der Abtretbarkeit des Rechts das schützenswerte Interesse des Verwenders an dem Abtretungsausschluss überwiegen; beim Verwender ein schützenswertes Interesse an dem Abtretungsausschluss nicht besteht oder berechtigte Belange des Vertragspartners an der Abtretbarkeit des Rechts das schützenswerte Interesse des Verwenders an dem Abtretungsausschluss überwiegen;
+4. (Änderungsvorbehalt)
+
+die Vereinbarung eines Rechts des Verwenders, die versprochene Leistung zu ändern oder von ihr abzuweichen, wenn nicht die Vereinbarung der Änderung oder Abweichung unter Berücksichtigung der Interessen des Verwenders für den anderen Vertragsteil zumutbar ist;
+
+5. (Fingierte Erklärungen)
+
+eine Bestimmung, wonach eine Erklärung des Vertragspartners des Verwenders bei Vornahme oder Unterlassung einer bestimmten Handlung als von ihm abgegeben oder nicht abgegeben gilt, es sei denn, dass
+
+a) dem Vertragspartner eine angemessene Frist zur Abgabe einer ausdrücklichen Erklärung eingeräumt ist und
+
+b) der Verwender sich verpflichtet, den Vertragspartner bei Beginn der Frist auf die vorgesehene Bedeutung seines Verhaltens besonders hinzuweisen;
+
+6. (Fiktion des Zugangs)
+
+eine Bestimmung, die vorsieht, dass eine Erklärung des Verwenders von besonderer Bedeutung dem anderen Vertragsteil als zugegangen gilt;
+
+7. (Abwicklung von Verträgen)
+
+eine Bestimmung, nach der der Verwender für den Fall, dass eine Vertragspartei vom Vertrag zurücktritt oder den Vertrag kündigt,
+
+a) eine unangemessen hohe Vergütung für die Nutzung oder den Gebrauch einer Sache oder eines Rechts oder für erbrachte Leistungen oder
+
+b) einen unangemessen hohen Ersatz von Aufwendungen verlangen kann;
+
+8. (Nichtverfügbarkeit der Leistung)
+
+die nach Nummer 3 zulässige Vereinbarung eines Vorbehalts des Verwenders, sich von der Verpflichtung zur Erfüllung des Vertrags bei Nichtverfügbarkeit der Leistung zu lösen, wenn sich der Verwender nicht verpflichtet,
+
+a) den Vertragspartner unverzüglich über die Nichtverfügbarkeit zu informieren und
+
+b) Gegenleistungen des Vertragspartners unverzüglich zu erstatten;
+
+9. (Abtretungsausschluss)
+
+eine Bestimmung, durch die die Abtretbarkeit ausgeschlossen wird
+
+a) für einen auf Geld gerichteten Anspruch des Vertragspartners gegen den Verwender oder
+
+b) für ein anderes Recht, das der Vertragspartner gegen den Verwender hat, wenn
+
+aa) beim Verwender ein schützenswertes Interesse an dem Abtretungsausschluss nicht besteht oder
+
+bb) berechtigte Belange des Vertragspartners an der Abtretbarkeit des Rechts das schützenswerte Interesse des Verwenders an dem Abtretungsausschluss überwiegen;
+
+Buchstabe a gilt nicht für Ansprüche aus Zahlungsdiensterahmenverträgen und die Buchstaben a und b gelten nicht für Ansprüche auf Versorgungsleistungen im Sinne des Betriebsrentengesetzes.
 
 > (+++ § 308: Zur Anwendung vgl. § 34 BGBEG +++)
 
@@ -2106,35 +2230,143 @@ In Allgemeinen Geschäftsbedingungen ist insbesondere unwirksam
 
 Auch soweit eine Abweichung von den gesetzlichen Vorschriften zulässig ist, ist in Allgemeinen Geschäftsbedingungen unwirksam
 
-1. (Kurzfristige Preiserhöhungen) eine Bestimmung, welche die Erhöhung des Entgelts für Waren oder Leistungen vorsieht, die innerhalb von vier Monaten nach Vertragsschluss geliefert oder erbracht werden sollen; dies gilt nicht bei Waren oder Leistungen, die im Rahmen von Dauerschuldverhältnissen geliefert oder erbracht werden;
+1. (Kurzfristige Preiserhöhungen)
 
-2. (Leistungsverweigerungsrechte) eine Bestimmung, durch diea)das Leistungsverweigerungsrecht, das dem Vertragspartner des Verwenders nach § 320 zusteht, ausgeschlossen oder eingeschränkt wird oderb)ein dem Vertragspartner des Verwenders zustehendes Zurückbehaltungsrecht, soweit es auf demselben Vertragsverhältnis beruht, ausgeschlossen oder eingeschränkt, insbesondere von der Anerkennung von Mängeln durch den Verwender abhängig gemacht wird; das Leistungsverweigerungsrecht, das dem Vertragspartner des Verwenders nach § 320 zusteht, ausgeschlossen oder eingeschränkt wird oder ein dem Vertragspartner des Verwenders zustehendes Zurückbehaltungsrecht, soweit es auf demselben Vertragsverhältnis beruht, ausgeschlossen oder eingeschränkt, insbesondere von der Anerkennung von Mängeln durch den Verwender abhängig gemacht wird;
+eine Bestimmung, welche die Erhöhung des Entgelts für Waren oder Leistungen vorsieht, die innerhalb von vier Monaten nach Vertragsschluss geliefert oder erbracht werden sollen; dies gilt nicht bei Waren oder Leistungen, die im Rahmen von Dauerschuldverhältnissen geliefert oder erbracht werden;
 
-3. (Aufrechnungsverbot) eine Bestimmung, durch die dem Vertragspartner des Verwenders die Befugnis genommen wird, mit einer unbestrittenen oder rechtskräftig festgestellten Forderung aufzurechnen;
+2. (Leistungsverweigerungsrechte)
 
-4. (Mahnung, Fristsetzung) eine Bestimmung, durch die der Verwender von der gesetzlichen Obliegenheit freigestellt wird, den anderen Vertragsteil zu mahnen oder ihm eine Frist für die Leistung oder Nacherfüllung zu setzen;
+eine Bestimmung, durch die
 
-5. (Pauschalierung von Schadensersatzansprüchen) die Vereinbarung eines pauschalierten Anspruchs des Verwenders auf Schadensersatz oder Ersatz einer Wertminderung, wenna)die Pauschale den in den geregelten Fällen nach dem gewöhnlichen Lauf der Dinge zu erwartenden Schaden oder die gewöhnlich eintretende Wertminderung übersteigt oderb)dem anderen Vertragsteil nicht ausdrücklich der Nachweis gestattet wird, ein Schaden oder eine Wertminderung sei überhaupt nicht entstanden oder wesentlich niedriger als die Pauschale; die Pauschale den in den geregelten Fällen nach dem gewöhnlichen Lauf der Dinge zu erwartenden Schaden oder die gewöhnlich eintretende Wertminderung übersteigt oder dem anderen Vertragsteil nicht ausdrücklich der Nachweis gestattet wird, ein Schaden oder eine Wertminderung sei überhaupt nicht entstanden oder wesentlich niedriger als die Pauschale;
+a) das Leistungsverweigerungsrecht, das dem Vertragspartner des Verwenders nach § 320 zusteht, ausgeschlossen oder eingeschränkt wird oder
 
-6. (Vertragsstrafe) eine Bestimmung, durch die dem Verwender für den Fall der Nichtabnahme oder verspäteten Abnahme der Leistung, des Zahlungsverzugs oder für den Fall, dass der andere Vertragsteil sich vom Vertrag löst, Zahlung einer Vertragsstrafe versprochen wird;
+b) ein dem Vertragspartner des Verwenders zustehendes Zurückbehaltungsrecht, soweit es auf demselben Vertragsverhältnis beruht, ausgeschlossen oder eingeschränkt, insbesondere von der Anerkennung von Mängeln durch den Verwender abhängig gemacht wird;
 
-7. (Haftungsausschluss bei Verletzung von Leben, Körper, Gesundheit und bei grobem Verschulden)a)(Verletzung von Leben, Körper, Gesundheit)ein Ausschluss oder eine Begrenzung der Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit, die auf einer fahrlässigen Pflichtverletzung des Verwenders oder einer vorsätzlichen oder fahrlässigen Pflichtverletzung eines gesetzlichen Vertreters oder Erfüllungsgehilfen des Verwenders beruhen;b)(Grobes Verschulden)ein Ausschluss oder eine Begrenzung der Haftung für sonstige Schäden, die auf einer grob fahrlässigen Pflichtverletzung des Verwenders oder auf einer vorsätzlichen oder grob fahrlässigen Pflichtverletzung eines gesetzlichen Vertreters oder Erfüllungsgehilfen des Verwenders beruhen; (Verletzung von Leben, Körper, Gesundheit) ein Ausschluss oder eine Begrenzung der Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit, die auf einer fahrlässigen Pflichtverletzung des Verwenders oder einer vorsätzlichen oder fahrlässigen Pflichtverletzung eines gesetzlichen Vertreters oder Erfüllungsgehilfen des Verwenders beruhen; (Grobes Verschulden) ein Ausschluss oder eine Begrenzung der Haftung für sonstige Schäden, die auf einer grob fahrlässigen Pflichtverletzung des Verwenders oder auf einer vorsätzlichen oder grob fahrlässigen Pflichtverletzung eines gesetzlichen Vertreters oder Erfüllungsgehilfen des Verwenders beruhen; die Buchstaben a und b gelten nicht für Haftungsbeschränkungen in den nach Maßgabe des Personenbeförderungsgesetzes genehmigten Beförderungsbedingungen und Tarifvorschriften der Straßenbahnen, Obusse und Kraftfahrzeuge im Linienverkehr, soweit sie nicht zum Nachteil des Fahrgasts von der Verordnung über die Allgemeinen Beförderungsbedingungen für den Straßenbahn- und Obusverkehr sowie den Linienverkehr mit Kraftfahrzeugen vom 27. Februar 1970 abweichen; Buchstabe b gilt nicht für Haftungsbeschränkungen für staatlich genehmigte Lotterie- oder Ausspielverträge;
+3. (Aufrechnungsverbot)
 
-8. (Sonstige Haftungsausschlüsse bei Pflichtverletzung)a)(Ausschluss des Rechts, sich vom Vertrag zu lösen)eine Bestimmung, die bei einer vom Verwender zu vertretenden, nicht in einem Mangel der Kaufsache oder des Werkes bestehenden Pflichtverletzung das Recht des anderen Vertragsteils, sich vom Vertrag zu lösen, ausschließt oder einschränkt; dies gilt nicht für die in der Nummer 7 bezeichneten Beförderungsbedingungen und Tarifvorschriften unter den dort genannten Voraussetzungen;b)(Mängel)eine Bestimmung, durch die bei Verträgen über Lieferungen neu hergestellter Sachen und über Werkleistungenaa)(Ausschluss und Verweisung auf Dritte)die Ansprüche gegen den Verwender wegen eines Mangels insgesamt oder bezüglich einzelner Teile ausgeschlossen, auf die Einräumung von Ansprüchen gegen Dritte beschränkt oder von der vorherigen gerichtlichen Inanspruchnahme Dritter abhängig gemacht werden;bb)(Beschränkung auf Nacherfüllung)die Ansprüche gegen den Verwender insgesamt oder bezüglich einzelner Teile auf ein Recht auf Nacherfüllung beschränkt werden, sofern dem anderen Vertragsteil nicht ausdrücklich das Recht vorbehalten wird, bei Fehlschlagen der Nacherfüllung zu mindern oder, wenn nicht eine Bauleistung Gegenstand der Mängelhaftung ist, nach seiner Wahl vom Vertrag zurückzutreten;cc)(Aufwendungen bei Nacherfüllung)die Verpflichtung des Verwenders ausgeschlossen oder beschränkt wird, die zum Zweck der Nacherfüllung erforderlichen Aufwendungen nach § 439 Absatz 2 und 3 oder § 635 Absatz 2 zu tragen oder zu ersetzen;dd)(Vorenthalten der Nacherfüllung)der Verwender die Nacherfüllung von der vorherigen Zahlung des vollständigen Entgelts oder eines unter Berücksichtigung des Mangels unverhältnismäßig hohen Teils des Entgelts abhängig macht;ee)(Ausschlussfrist für Mängelanzeige)der Verwender dem anderen Vertragsteil für die Anzeige nicht offensichtlicher Mängel eine Ausschlussfrist setzt, die kürzer ist als die nach dem Doppelbuchstaben ff zulässige Frist;ff)(Erleichterung der Verjährung)die Verjährung von Ansprüchen gegen den Verwender wegen eines Mangels in den Fällen des § 438 Abs. 1 Nr. 2 und des § 634a Abs. 1 Nr. 2 erleichtert oder in den sonstigen Fällen eine weniger als ein Jahr betragende Verjährungsfrist ab dem gesetzlichen Verjährungsbeginn erreicht wird; (Ausschluss des Rechts, sich vom Vertrag zu lösen) eine Bestimmung, die bei einer vom Verwender zu vertretenden, nicht in einem Mangel der Kaufsache oder des Werkes bestehenden Pflichtverletzung das Recht des anderen Vertragsteils, sich vom Vertrag zu lösen, ausschließt oder einschränkt; dies gilt nicht für die in der Nummer 7 bezeichneten Beförderungsbedingungen und Tarifvorschriften unter den dort genannten Voraussetzungen; (Mängel) eine Bestimmung, durch die bei Verträgen über Lieferungen neu hergestellter Sachen und über Werkleistungenaa)(Ausschluss und Verweisung auf Dritte)die Ansprüche gegen den Verwender wegen eines Mangels insgesamt oder bezüglich einzelner Teile ausgeschlossen, auf die Einräumung von Ansprüchen gegen Dritte beschränkt oder von der vorherigen gerichtlichen Inanspruchnahme Dritter abhängig gemacht werden;bb)(Beschränkung auf Nacherfüllung)die Ansprüche gegen den Verwender insgesamt oder bezüglich einzelner Teile auf ein Recht auf Nacherfüllung beschränkt werden, sofern dem anderen Vertragsteil nicht ausdrücklich das Recht vorbehalten wird, bei Fehlschlagen der Nacherfüllung zu mindern oder, wenn nicht eine Bauleistung Gegenstand der Mängelhaftung ist, nach seiner Wahl vom Vertrag zurückzutreten;cc)(Aufwendungen bei Nacherfüllung)die Verpflichtung des Verwenders ausgeschlossen oder beschränkt wird, die zum Zweck der Nacherfüllung erforderlichen Aufwendungen nach § 439 Absatz 2 und 3 oder § 635 Absatz 2 zu tragen oder zu ersetzen;dd)(Vorenthalten der Nacherfüllung)der Verwender die Nacherfüllung von der vorherigen Zahlung des vollständigen Entgelts oder eines unter Berücksichtigung des Mangels unverhältnismäßig hohen Teils des Entgelts abhängig macht;ee)(Ausschlussfrist für Mängelanzeige)der Verwender dem anderen Vertragsteil für die Anzeige nicht offensichtlicher Mängel eine Ausschlussfrist setzt, die kürzer ist als die nach dem Doppelbuchstaben ff zulässige Frist;ff)(Erleichterung der Verjährung)die Verjährung von Ansprüchen gegen den Verwender wegen eines Mangels in den Fällen des § 438 Abs. 1 Nr. 2 und des § 634a Abs. 1 Nr. 2 erleichtert oder in den sonstigen Fällen eine weniger als ein Jahr betragende Verjährungsfrist ab dem gesetzlichen Verjährungsbeginn erreicht wird; (Ausschluss und Verweisung auf Dritte) die Ansprüche gegen den Verwender wegen eines Mangels insgesamt oder bezüglich einzelner Teile ausgeschlossen, auf die Einräumung von Ansprüchen gegen Dritte beschränkt oder von der vorherigen gerichtlichen Inanspruchnahme Dritter abhängig gemacht werden; (Beschränkung auf Nacherfüllung) die Ansprüche gegen den Verwender insgesamt oder bezüglich einzelner Teile auf ein Recht auf Nacherfüllung beschränkt werden, sofern dem anderen Vertragsteil nicht ausdrücklich das Recht vorbehalten wird, bei Fehlschlagen der Nacherfüllung zu mindern oder, wenn nicht eine Bauleistung Gegenstand der Mängelhaftung ist, nach seiner Wahl vom Vertrag zurückzutreten; (Aufwendungen bei Nacherfüllung) die Verpflichtung des Verwenders ausgeschlossen oder beschränkt wird, die zum Zweck der Nacherfüllung erforderlichen Aufwendungen nach § 439 Absatz 2 und 3 oder § 635 Absatz 2 zu tragen oder zu ersetzen; (Vorenthalten der Nacherfüllung) der Verwender die Nacherfüllung von der vorherigen Zahlung des vollständigen Entgelts oder eines unter Berücksichtigung des Mangels unverhältnismäßig hohen Teils des Entgelts abhängig macht; (Ausschlussfrist für Mängelanzeige) der Verwender dem anderen Vertragsteil für die Anzeige nicht offensichtlicher Mängel eine Ausschlussfrist setzt, die kürzer ist als die nach dem Doppelbuchstaben ff zulässige Frist; (Erleichterung der Verjährung) die Verjährung von Ansprüchen gegen den Verwender wegen eines Mangels in den Fällen des § 438 Abs. 1 Nr. 2 und des § 634a Abs. 1 Nr. 2 erleichtert oder in den sonstigen Fällen eine weniger als ein Jahr betragende Verjährungsfrist ab dem gesetzlichen Verjährungsbeginn erreicht wird;
+eine Bestimmung, durch die dem Vertragspartner des Verwenders die Befugnis genommen wird, mit einer unbestrittenen oder rechtskräftig festgestellten Forderung aufzurechnen;
 
-9. bei einem Vertragsverhältnis, das die regelmäßige Lieferung von Waren oder die regelmäßige Erbringung von Dienst- oder Werkleistungen durch den Verwender zum Gegenstand hat, a)eine den anderen Vertragsteil länger als zwei Jahre bindende Laufzeit des Vertrags,b)eine den anderen Vertragsteil bindende stillschweigende Verlängerung des Vertragsverhältnisses, es sei denn das Vertragsverhältnis wird nur auf unbestimmte Zeit verlängert und dem anderen Vertragsteil wird das Recht eingeräumt, das verlängerte Vertragsverhältnis jederzeit mit einer Frist von höchstens einem Monat zu kündigen, oderc)eine zu Lasten des anderen Vertragsteils längere Kündigungsfrist als einen Monat vor Ablauf der zunächst vorgesehenen Vertragsdauer;dies gilt nicht für Verträge über die Lieferung zusammengehörig verkaufter Sachen sowie für Versicherungsverträge; eine den anderen Vertragsteil länger als zwei Jahre bindende Laufzeit des Vertrags, eine den anderen Vertragsteil bindende stillschweigende Verlängerung des Vertragsverhältnisses, es sei denn das Vertragsverhältnis wird nur auf unbestimmte Zeit verlängert und dem anderen Vertragsteil wird das Recht eingeräumt, das verlängerte Vertragsverhältnis jederzeit mit einer Frist von höchstens einem Monat zu kündigen, oder eine zu Lasten des anderen Vertragsteils längere Kündigungsfrist als einen Monat vor Ablauf der zunächst vorgesehenen Vertragsdauer;
+4. (Mahnung, Fristsetzung)
 
-10. (Wechsel des Vertragspartners) eine Bestimmung, wonach bei Kauf-, Darlehens-, Dienst- oder Werkverträgen ein Dritter anstelle des Verwenders in die sich aus dem Vertrag ergebenden Rechte und Pflichten eintritt oder eintreten kann, es sei denn, in der Bestimmung wirda)der Dritte namentlich bezeichnet oderb)dem anderen Vertragsteil das Recht eingeräumt, sich vom Vertrag zu lösen; der Dritte namentlich bezeichnet oder dem anderen Vertragsteil das Recht eingeräumt, sich vom Vertrag zu lösen;
+eine Bestimmung, durch die der Verwender von der gesetzlichen Obliegenheit freigestellt wird, den anderen Vertragsteil zu mahnen oder ihm eine Frist für die Leistung oder Nacherfüllung zu setzen;
 
-11. (Haftung des Abschlussvertreters) eine Bestimmung, durch die der Verwender einem Vertreter, der den Vertrag für den anderen Vertragsteil abschließt,a)ohne hierauf gerichtete ausdrückliche und gesonderte Erklärung eine eigene Haftung oder Einstandspflicht oderb)im Falle vollmachtsloser Vertretung eine über § 179 hinausgehende Haftung ohne hierauf gerichtete ausdrückliche und gesonderte Erklärung eine eigene Haftung oder Einstandspflicht oder im Falle vollmachtsloser Vertretung eine über § 179 hinausgehende Haftung auferlegt;
+5. (Pauschalierung von Schadensersatzansprüchen)
 
-12. (Beweislast) eine Bestimmung, durch die der Verwender die Beweislast zum Nachteil des anderen Vertragsteils ändert, insbesondere indem era)diesem die Beweislast für Umstände auferlegt, die im Verantwortungsbereich des Verwenders liegen, oderb)den anderen Vertragsteil bestimmte Tatsachen bestätigen lässt; diesem die Beweislast für Umstände auferlegt, die im Verantwortungsbereich des Verwenders liegen, oder den anderen Vertragsteil bestimmte Tatsachen bestätigen lässt; Buchstabe b gilt nicht für Empfangsbekenntnisse, die gesondert unterschrieben oder mit einer gesonderten qualifizierten elektronischen Signatur versehen sind;
+die Vereinbarung eines pauschalierten Anspruchs des Verwenders auf Schadensersatz oder Ersatz einer Wertminderung, wenn
 
-13. (Form von Anzeigen und Erklärungen) eine Bestimmung, durch die Anzeigen oder Erklärungen, die dem Verwender oder einem Dritten gegenüber abzugeben sind, gebunden werden a)an eine strengere Form als die schriftliche Form in einem Vertrag, für den durch Gesetz notarielle Beurkundung vorgeschrieben ist oderb)an eine strengere Form als die Textform in anderen als den in Buchstabe a genannten Verträgen oderc)an besondere Zugangserfordernisse; an eine strengere Form als die schriftliche Form in einem Vertrag, für den durch Gesetz notarielle Beurkundung vorgeschrieben ist oder an eine strengere Form als die Textform in anderen als den in Buchstabe a genannten Verträgen oder an besondere Zugangserfordernisse;
+a) die Pauschale den in den geregelten Fällen nach dem gewöhnlichen Lauf der Dinge zu erwartenden Schaden oder die gewöhnlich eintretende Wertminderung übersteigt oder
 
-14. (Klageverzicht) eine Bestimmung, wonach der andere Vertragsteil seine Ansprüche gegen den Verwender gerichtlich nur geltend machen darf, nachdem er eine gütliche Einigung in einem Verfahren zur außergerichtlichen Streitbeilegung versucht hat;
+b) dem anderen Vertragsteil nicht ausdrücklich der Nachweis gestattet wird, ein Schaden oder eine Wertminderung sei überhaupt nicht entstanden oder wesentlich niedriger als die Pauschale;
 
-15. (Abschlagszahlungen und Sicherheitsleistung) eine Bestimmung, nach der der Verwender bei einem Werkvertrag a)für Teilleistungen Abschlagszahlungen vom anderen Vertragsteil verlangen kann, die wesentlich höher sind als die nach § 632a Absatz 1 und § 650m Absatz 1 zu leistenden Abschlagszahlungen, oderb)die Sicherheitsleistung nach § 650m Absatz 2 nicht oder nur in geringerer Höhe leisten muss. für Teilleistungen Abschlagszahlungen vom anderen Vertragsteil verlangen kann, die wesentlich höher sind als die nach § 632a Absatz 1 und § 650m Absatz 1 zu leistenden Abschlagszahlungen, oder die Sicherheitsleistung nach § 650m Absatz 2 nicht oder nur in geringerer Höhe leisten muss.
+6. (Vertragsstrafe)
+
+eine Bestimmung, durch die dem Verwender für den Fall der Nichtabnahme oder verspäteten Abnahme der Leistung, des Zahlungsverzugs oder für den Fall, dass der andere Vertragsteil sich vom Vertrag löst, Zahlung einer Vertragsstrafe versprochen wird;
+
+7. (Haftungsausschluss bei Verletzung von Leben, Körper, Gesundheit und bei grobem Verschulden)
+
+a) (Verletzung von Leben, Körper, Gesundheit)
+
+ein Ausschluss oder eine Begrenzung der Haftung für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit, die auf einer fahrlässigen Pflichtverletzung des Verwenders oder einer vorsätzlichen oder fahrlässigen Pflichtverletzung eines gesetzlichen Vertreters oder Erfüllungsgehilfen des Verwenders beruhen;
+
+b) (Grobes Verschulden)
+
+ein Ausschluss oder eine Begrenzung der Haftung für sonstige Schäden, die auf einer grob fahrlässigen Pflichtverletzung des Verwenders oder auf einer vorsätzlichen oder grob fahrlässigen Pflichtverletzung eines gesetzlichen Vertreters oder Erfüllungsgehilfen des Verwenders beruhen;
+
+die Buchstaben a und b gelten nicht für Haftungsbeschränkungen in den nach Maßgabe des Personenbeförderungsgesetzes genehmigten Beförderungsbedingungen und Tarifvorschriften der Straßenbahnen, Obusse und Kraftfahrzeuge im Linienverkehr, soweit sie nicht zum Nachteil des Fahrgasts von der Verordnung über die Allgemeinen Beförderungsbedingungen für den Straßenbahn- und Obusverkehr sowie den Linienverkehr mit Kraftfahrzeugen vom 27. Februar 1970 abweichen; Buchstabe b gilt nicht für Haftungsbeschränkungen für staatlich genehmigte Lotterie- oder Ausspielverträge;
+
+8. (Sonstige Haftungsausschlüsse bei Pflichtverletzung)
+
+a) (Ausschluss des Rechts, sich vom Vertrag zu lösen)
+
+eine Bestimmung, die bei einer vom Verwender zu vertretenden, nicht in einem Mangel der Kaufsache oder des Werkes bestehenden Pflichtverletzung das Recht des anderen Vertragsteils, sich vom Vertrag zu lösen, ausschließt oder einschränkt; dies gilt nicht für die in der Nummer 7 bezeichneten Beförderungsbedingungen und Tarifvorschriften unter den dort genannten Voraussetzungen;
+
+b) (Mängel)
+
+eine Bestimmung, durch die bei Verträgen über Lieferungen neu hergestellter Sachen und über Werkleistungen
+
+aa) (Ausschluss und Verweisung auf Dritte)
+
+die Ansprüche gegen den Verwender wegen eines Mangels insgesamt oder bezüglich einzelner Teile ausgeschlossen, auf die Einräumung von Ansprüchen gegen Dritte beschränkt oder von der vorherigen gerichtlichen Inanspruchnahme Dritter abhängig gemacht werden;
+
+bb) (Beschränkung auf Nacherfüllung)
+
+die Ansprüche gegen den Verwender insgesamt oder bezüglich einzelner Teile auf ein Recht auf Nacherfüllung beschränkt werden, sofern dem anderen Vertragsteil nicht ausdrücklich das Recht vorbehalten wird, bei Fehlschlagen der Nacherfüllung zu mindern oder, wenn nicht eine Bauleistung Gegenstand der Mängelhaftung ist, nach seiner Wahl vom Vertrag zurückzutreten;
+
+cc) (Aufwendungen bei Nacherfüllung)
+
+die Verpflichtung des Verwenders ausgeschlossen oder beschränkt wird, die zum Zweck der Nacherfüllung erforderlichen Aufwendungen nach § 439 Absatz 2 und 3 oder § 635 Absatz 2 zu tragen oder zu ersetzen;
+
+dd) (Vorenthalten der Nacherfüllung)
+
+der Verwender die Nacherfüllung von der vorherigen Zahlung des vollständigen Entgelts oder eines unter Berücksichtigung des Mangels unverhältnismäßig hohen Teils des Entgelts abhängig macht;
+
+ee) (Ausschlussfrist für Mängelanzeige)
+
+der Verwender dem anderen Vertragsteil für die Anzeige nicht offensichtlicher Mängel eine Ausschlussfrist setzt, die kürzer ist als die nach dem Doppelbuchstaben ff zulässige Frist;
+
+ff) (Erleichterung der Verjährung)
+
+die Verjährung von Ansprüchen gegen den Verwender wegen eines Mangels in den Fällen des § 438 Abs. 1 Nr. 2 und des § 634a Abs. 1 Nr. 2 erleichtert oder in den sonstigen Fällen eine weniger als ein Jahr betragende Verjährungsfrist ab dem gesetzlichen Verjährungsbeginn erreicht wird;
+
+9. bei einem Vertragsverhältnis, das die regelmäßige Lieferung von Waren oder die regelmäßige Erbringung von Dienst- oder Werkleistungen durch den Verwender zum Gegenstand hat,
+
+a) eine den anderen Vertragsteil länger als zwei Jahre bindende Laufzeit des Vertrags,
+
+b) eine den anderen Vertragsteil bindende stillschweigende Verlängerung des Vertragsverhältnisses, es sei denn das Vertragsverhältnis wird nur auf unbestimmte Zeit verlängert und dem anderen Vertragsteil wird das Recht eingeräumt, das verlängerte Vertragsverhältnis jederzeit mit einer Frist von höchstens einem Monat zu kündigen, oder
+
+c) eine zu Lasten des anderen Vertragsteils längere Kündigungsfrist als einen Monat vor Ablauf der zunächst vorgesehenen Vertragsdauer;
+
+dies gilt nicht für Verträge über die Lieferung zusammengehörig verkaufter Sachen sowie für Versicherungsverträge;
+
+10. (Wechsel des Vertragspartners)
+
+eine Bestimmung, wonach bei Kauf-, Darlehens-, Dienst- oder Werkverträgen ein Dritter anstelle des Verwenders in die sich aus dem Vertrag ergebenden Rechte und Pflichten eintritt oder eintreten kann, es sei denn, in der Bestimmung wird
+
+a) der Dritte namentlich bezeichnet oder
+
+b) dem anderen Vertragsteil das Recht eingeräumt, sich vom Vertrag zu lösen;
+
+11. (Haftung des Abschlussvertreters)
+
+eine Bestimmung, durch die der Verwender einem Vertreter, der den Vertrag für den anderen Vertragsteil abschließt,
+
+a) ohne hierauf gerichtete ausdrückliche und gesonderte Erklärung eine eigene Haftung oder Einstandspflicht oder
+
+b) im Falle vollmachtsloser Vertretung eine über § 179 hinausgehende Haftung
+
+auferlegt;
+
+12. (Beweislast)
+
+eine Bestimmung, durch die der Verwender die Beweislast zum Nachteil des anderen Vertragsteils ändert, insbesondere indem er
+
+a) diesem die Beweislast für Umstände auferlegt, die im Verantwortungsbereich des Verwenders liegen, oder
+
+b) den anderen Vertragsteil bestimmte Tatsachen bestätigen lässt;
+
+Buchstabe b gilt nicht für Empfangsbekenntnisse, die gesondert unterschrieben oder mit einer gesonderten qualifizierten elektronischen Signatur versehen sind;
+
+13. (Form von Anzeigen und Erklärungen)
+
+eine Bestimmung, durch die Anzeigen oder Erklärungen, die dem Verwender oder einem Dritten gegenüber abzugeben sind, gebunden werden
+
+a) an eine strengere Form als die schriftliche Form in einem Vertrag, für den durch Gesetz notarielle Beurkundung vorgeschrieben ist oder
+
+b) an eine strengere Form als die Textform in anderen als den in Buchstabe a genannten Verträgen oder
+
+c) an besondere Zugangserfordernisse;
+
+14. (Klageverzicht)
+
+eine Bestimmung, wonach der andere Vertragsteil seine Ansprüche gegen den Verwender gerichtlich nur geltend machen darf, nachdem er eine gütliche Einigung in einem Verfahren zur außergerichtlichen Streitbeilegung versucht hat;
+
+15. (Abschlagszahlungen und Sicherheitsleistung)
+
+eine Bestimmung, nach der der Verwender bei einem Werkvertrag
+
+a) für Teilleistungen Abschlagszahlungen vom anderen Vertragsteil verlangen kann, die wesentlich höher sind als die nach § 632a Absatz 1 und § 650m Absatz 1 zu leistenden Abschlagszahlungen, oder
+
+b) die Sicherheitsleistung nach § 650m Absatz 2 nicht oder nur in geringerer Höhe leisten muss.
 
 ### § 310 — Anwendungsbereich
 
@@ -2145,6 +2377,40 @@ Auch soweit eine Abweichung von den gesetzlichen Vorschriften zulässig ist, ist
 1. einem Unternehmer, der solche Geschäfte am Ort seines Sitzes oder einer Niederlassung auch als Erbringer der vertragstypischen Leistung rechtmäßig gewerbsmäßig tätigen kann,
 
 2. einem großen Unternehmer im Sinne des Satzes 3, der Geschäfte nach Satz 2 am Ort seines Sitzes oder einer Niederlassung auch als Erbringer der vertragstypischen Leistung rechtmäßig gewerbsmäßig tätigen kann.
+
+Geschäfte nach Satz 1 sind
+
+1. Bankgeschäfte im Sinne des § 1 Absatz 1 Satz 2 des Kreditwesengesetzes,
+
+2. Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 des Kreditwesengesetzes,
+
+3. Wertpapierdienstleistungen im Sinne des § 2 Absatz 2 des Wertpapierinstitutsgesetzes und Wertpapiernebendienstleistungen im Sinne des § 2 Absatz 3 des Wertpapierinstitutsgesetzes,
+
+4. Zahlungsdienste im Sinne des § 1 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes,
+
+5. Geschäfte von Kapitalverwaltungsgesellschaften nach § 20 Absatz 2 und 3 des Kapitalanlagegesetzbuchs und
+
+6. Geschäfte von Börsen und ihren Trägern nach § 2 Absatz 1 des Börsengesetzes.
+
+Ein Unternehmer ist als großer Unternehmer nach Satz 1 Nummer 2 anzusehen, wenn er in jedem der beiden Kalenderjahre vor dem Vertragsschluss zwei der drei folgenden Merkmale erfüllt hat:
+
+1. er hat im Jahresdurchschnitt nach § 267 Absatz 5 des Handelsgesetzbuchs jeweils mindestens 250 Arbeitnehmer beschäftigt,
+
+2. er hat jeweils Umsatzerlöse von mehr als 50 Millionen Euro erzielt oder
+
+3. seine Bilanzsumme nach § 267 Absatz 4a des Handelsgesetzbuchs hat sich jeweils auf mehr als 43 Millionen Euro belaufen.
+
+Satz 1 ist auch anzuwenden, wenn die folgenden Stellen eine der beiden Vertragsparteien sind:
+
+1. die Deutsche Bundesbank,
+
+2. die Kreditanstalt für Wiederaufbau,
+
+3. eine Stelle der öffentlichen Schuldenverwaltung nach § 2 Absatz 1 Nummer 3a des Kreditwesengesetzes,
+
+4. eine auf der Grundlage der §§ 8a und 8b des Stabilisierungsfondsgesetzes errichtete Abwicklungsanstalt,
+
+5. die Weltbank, der Internationale Währungsfonds, die Europäische Zentralbank, die nationalen Zentralbanken der Mitgliedstaaten des Europäischen Wirtschaftsraums und des Vereinigten Königreichs Großbritannien und Nordirland, die Europäische Investitionsbank oder eine vergleichbare internationale Finanzorganisation.
 
 (2) Die §§ 308 und 309 finden keine Anwendung auf Verträge der Elektrizitäts-, Gas-, Fernwärme- und Wasserversorgungsunternehmen über die Versorgung von Sonderabnehmern mit elektrischer Energie, Gas, Fernwärme und Wasser aus dem Versorgungsnetz, soweit die Versorgungsbedingungen nicht zum Nachteil der Abnehmer von Verordnungen über Allgemeine Bedingungen für die Versorgung von Tarifkunden mit elektrischer Energie, Gas, Fernwärme und Wasser abweichen. Satz 1 gilt entsprechend für Verträge über die Entsorgung von Abwasser.
 
@@ -2210,15 +2476,15 @@ Verpflichtet sich jemand zur Veräußerung oder Belastung einer Sache, so erstre
 
 (2) Von den Vorschriften der Kapitel 1 und 2 dieses Untertitels ist nur § 312a Absatz 1, 3, 4 und 6 auf folgende Verträge anzuwenden:
 
-1. notariell beurkundete Verträge a)über Finanzdienstleistungen, die außerhalb von Geschäftsräumen geschlossen werden,b)die keine Verträge über Finanzdienstleistungen sind; für Verträge, für die das Gesetz die notarielle Beurkundung des Vertrags oder einer Vertragserklärung nicht vorschreibt, gilt dies nur, wenn der Notar darüber belehrt, dass die Informationspflichten nach § 312d Absatz 1 und das Widerrufsrecht nach § 312g Absatz 1 entfallen, über Finanzdienstleistungen, die außerhalb von Geschäftsräumen geschlossen werden, die keine Verträge über Finanzdienstleistungen sind; für Verträge, für die das Gesetz die notarielle Beurkundung des Vertrags oder einer Vertragserklärung nicht vorschreibt, gilt dies nur, wenn der Notar darüber belehrt, dass die Informationspflichten nach § 312d Absatz 1 und das Widerrufsrecht nach § 312g Absatz 1 entfallen,
+1. Notariell beurkundete Verträge mit Ausnahme von Fernabsatzverträgen über Bankdienstleistungen sowie Dienstleistungen im Zusammenhang mit einer Kreditgewährung, Versicherung, Altersversorgung von Einzelpersonen, Geldanlage oder Zahlung (Finanzdienstleistungen); für Verträge, für die das Gesetz die notarielle Beurkundung des Vertrags oder einer Vertragserklärung nicht vorschreibt, gilt dies nur, wenn der Notar darüber belehrt, dass die Informationspflichten nach § 312d Absatz 1 und das Widerrufsrecht nach § 312g Absatz 1 entfallen,
 
 2. Verträge über die Begründung, den Erwerb oder die Übertragung von Eigentum oder anderen Rechten an Grundstücken,
 
 3. Verbraucherbauverträge nach § 650i Absatz 1,
 
-4. (weggefallen)
+4. Verträge über soziale Dienstleistungen wie Kinderbetreuung oder Unterstützung von dauerhaft oder vorübergehend hilfsbedürftigen Familien oder Personen, einschließlich Langzeitpflege,
 
-5. (weggefallen)
+5. Verträge über die Vermietung von Wohnraum,
 
 6. Verträge über Teilzeit-Wohnrechte, langfristige Urlaubsprodukte, Vermittlungen und Tauschsysteme nach den §§ 481 bis 481b,
 
@@ -2232,39 +2498,33 @@ Verpflichtet sich jemand zur Veräußerung oder Belastung einer Sache, so erstre
 
 11. Verträge zur Nutzung einer einzelnen von einem Verbraucher hergestellten Telefon-, Internet- oder Telefaxverbindung,
 
-12. außerhalb von Geschäftsräumen geschlossene Verträge, bei denen die Leistung bei Abschluss der Verhandlungen sofort erbracht und bezahlt wird und das vom Verbraucher zu zahlende Entgelt 40 Euro nicht überschreitet, und
+12. außerhalb von Geschäftsräumen geschlossene Verträge, bei denen die Leistung bei Abschluss der Verhandlungen sofort erbracht und bezahlt wird und das vom Verbraucher zu zahlende Entgelt 40 Euro nicht überschreitet,
 
-13. Verträge über den Verkauf beweglicher Sachen auf Grund von Zwangsvollstreckungsmaßnahmen oder anderen gerichtlichen Maßnahmen.
+13. Verträge über den Verkauf beweglicher Sachen auf Grund von Zwangsvollstreckungsmaßnahmen oder anderen gerichtlichen Maßnahmen und
 
-(3) Auf Verträge über soziale Dienstleistungen, wie Kinderbetreuung oder Unterstützung von dauerhaft oder vorübergehend hilfsbedürftigen Familien oder Personen, einschließlich Langzeitpflege, sind von den Vorschriften der Kapitel 1 und 2 dieses Untertitels nur folgende anzuwenden:
+14. Verträge über die Beförderung von Personen; hier findet auch § 312a Absatz 5 Anwendung.
 
-1. die Definitionen der außerhalb von Geschäftsräumen geschlossenen Verträge und der Fernabsatzverträge nach den §§ 312b und 312c,
+(3) Auf Verträge über soziale Dienstleistungen (Absatz 2 Nummer 4) und auf Verträge über die Vermietung von Wohnraum (Absatz 2 Nummer 5) sind von den Vorschriften der Kapitel 1 und 2 dieses Untertitels zudem folgende Vorschriften anzuwenden:
 
-2. § 312a Absatz 1 über die Pflicht zur Offenlegung bei Telefonanrufen,
+1. die §§ 312b und 312c hinsichtlich der dort geregelten Begriffsbestimmungen zu außerhalb von Geschäftsräumen geschlossenen Verträgen und Fernabsatzverträgen,
 
-3. § 312a Absatz 3 über die Wirksamkeit der Vereinbarung, die auf eine über das vereinbarte Entgelt für die Hauptleistung hinausgehende Zahlung gerichtet ist,
+2. § 312d Absatz 1 in Verbindung mit Artikel 246a § 1 Absatz 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über die Pflicht zur Information über das Widerrufsrecht,
 
-4. § 312a Absatz 4 über die Wirksamkeit der Vereinbarung eines Entgelts für die Nutzung von Zahlungsmitteln,
+3. § 312g über das Widerrufsrecht.
 
-5. § 312a Absatz 6,
+Die in Satz 1 Nummer 1 bis 3 genannten Bestimmungen sind jedoch nicht auf die Begründung eines Mietverhältnisses über Wohnraum anzuwenden, wenn der Mieter die Wohnung zuvor besichtigt hat.
 
-6. § 312d Absatz 1 in Verbindung mit Artikel 246a § 1 Absatz 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über die Pflicht zur Information über das Widerrufsrecht und
+(4) Auf Verträge über Versicherungen sowie auf Verträge über deren Vermittlung ist von den Vorschriften der Kapitel 1 und 2 dieses Untertitels nur § 312a Absatz 3 bis 6 anzuwenden.
 
-7. § 312g über das Widerrufsrecht.
+(5) Bei Vertragsverhältnissen über Finanzdienstleistungen, die eine erstmalige Vereinbarung mit daran anschließenden aufeinanderfolgenden Vorgängen oder eine daran anschließende Reihe getrennter, in einem zeitlichen Zusammenhang stehender Vorgänge gleicher Art umfassen, sind die Vorschriften der Kapitel 1 und 2 dieses Untertitels nur auf die erste Vereinbarung anzuwenden. § 312a Absatz 5 ist daneben auf jeden Vorgang anzuwenden. Wenn die in Satz 1 genannten Vorgänge ohne eine solche Vereinbarung aufeinanderfolgen, gelten die Vorschriften über Informationspflichten des Unternehmers nur für den ersten Vorgang. Findet jedoch länger als ein Jahr kein Vorgang der gleichen Art mehr statt, so gilt der nächste Vorgang als der erste Vorgang einer neuen Reihe im Sinne von Satz 3.
 
-(4) Auf Verträge über die Vermietung von Wohnraum sind von den Vorschriften der Kapitel 1 und 2 dieses Untertitels nur die in Absatz 3 Nummer 1 bis 7 genannten Bestimmungen anzuwenden. Die in Absatz 3 Nummer 1, 6 und 7 genannten Bestimmungen sind jedoch nicht auf die Begründung eines Mietverhältnisses über Wohnraum anzuwenden, wenn der Mieter die Wohnung zuvor besichtigt hat.
+(6) Auf Pauschalreiseverträge nach den §§ 651a und 651c sind von den Vorschriften dieses Untertitels nur § 312a Absatz 3 bis 6, die §§ 312i, 312j Absatz 2 bis 5 und § 312m anzuwenden; diese Vorschriften finden auch Anwendung, wenn der Reisende kein Verbraucher ist. Ist der Reisende ein Verbraucher, ist auf Pauschalreiseverträge nach § 651a, die außerhalb von Geschäftsräumen geschlossen worden sind, auch § 312g Absatz 1 anzuwenden, es sei denn, die mündlichen Verhandlungen, auf denen der Vertragsschluss beruht, sind auf vorhergehende Bestellung des Verbrauchers geführt worden.
 
-(5) Bei Vertragsverhältnissen über Bankdienstleistungen sowie Dienstleistungen im Zusammenhang mit einer Kreditgewährung, Versicherung, Altersversorgung von Einzelpersonen, Geldanlage oder Zahlung (Finanzdienstleistungen), die eine erstmalige Vereinbarung mit daran anschließenden aufeinanderfolgenden Vorgängen oder eine daran anschließende Reihe getrennter, in einem zeitlichen Zusammenhang stehender Vorgänge gleicher Art umfassen, sind die Vorschriften der Kapitel 1 und 2 dieses Untertitels nur auf die erste Vereinbarung anzuwenden. § 312a Absatz 1, 3, 4 und 6 ist daneben auf jeden Vorgang anzuwenden. Wenn die in Satz 1 genannten Vorgänge ohne eine solche Vereinbarung aufeinanderfolgen, gelten die Vorschriften über Informationspflichten des Unternehmers nur für den ersten Vorgang. Findet jedoch länger als ein Jahr kein Vorgang der gleichen Art mehr statt, so gilt der nächste Vorgang als der erste Vorgang einer neuen Reihe im Sinne von Satz 3.
-
-(6) Von den Vorschriften der Kapitel 1 und 2 dieses Untertitels ist auf Verträge über Versicherungen sowie auf Verträge über deren Vermittlung nur § 312a Absatz 3, 4 und 6 anzuwenden.
-
-(7) Auf Pauschalreiseverträge nach den §§ 651a und 651c sind von den Vorschriften dieses Untertitels nur § 312a Absatz 3 bis 6, die §§ 312i, 312j Absatz 2 bis 5 und § 312m anzuwenden; diese Vorschriften finden auch Anwendung, wenn der Reisende kein Verbraucher ist. Ist der Reisende ein Verbraucher, ist auf Pauschalreiseverträge nach § 651a, die außerhalb von Geschäftsräumen geschlossen worden sind, auch § 312g Absatz 1 anzuwenden, es sei denn, die mündlichen Verhandlungen, auf denen der Vertragsschluss beruht, sind auf vorhergehende Bestellung des Verbrauchers geführt worden.
-
-(8) Auf Verträge über die Beförderung von Personen ist von den Vorschriften der Kapitel 1 und 2 dieses Untertitels nur § 312a Absatz 1 und 3 bis 6 anzuwenden.
+> (+++ § 312 Abs. 2 Nr. 12 Kursivdruck: Auf Grund offensichtlicher Unrichtigkeit wird die Angabe "Außerhalb" durch die Angabe "außerhalb" ersetzt +++)
 
 ### § 312a — Allgemeine Pflichten und Grundsätze bei Verbraucherverträgen; Grenzen der Vereinbarung von Entgelten
 
-(1) Ruft der Unternehmer oder eine Person, die in seinem Namen oder Auftrag handelt, den Verbraucher an, um mit diesem einen Vertrag zu schließen, hat der Anrufer zu Beginn des Gesprächs seine Identität und gegebenenfalls die Identität der Person, für die er anruft, sowie den geschäftlichen Zweck des Anrufs offenzulegen.
+(1) Ruft der Unternehmer oder eine Person, die in seinem Namen oder Auftrag handelt, den Verbraucher an, um mit diesem einen Vertrag zu schließen, hat der Anrufer zu Beginn des Gesprächs seine Identität und gegebenenfalls die Identität der Person, für die er anruft, sowie den geschäftlichen Zweck des Anrufs offenzulegen. Bei Fernabsatzverträgen über Finanzdienstleistungen ist der Verbraucher vom Unternehmer in Kenntnis zu setzen, wenn der Anruf aufgezeichnet wird oder aufgezeichnet werden könnte.
 
 (2) Der Unternehmer ist verpflichtet, den Verbraucher nach Maßgabe des Artikels 246 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Der Unternehmer kann von dem Verbraucher Fracht-, Liefer- oder Versandkosten und sonstige Kosten nur verlangen, soweit er den Verbraucher über diese Kosten entsprechend den Anforderungen aus Artikel 246 Absatz 1 Nummer 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche informiert hat. Die Sätze 1 und 2 sind weder auf außerhalb von Geschäftsräumen geschlossene Verträge noch auf Fernabsatzverträge noch auf Verträge über Finanzdienstleistungen anzuwenden.
 
@@ -2294,6 +2554,8 @@ Verpflichtet sich jemand zur Veräußerung oder Belastung einer Sache, so erstre
 
 4. die auf einem Ausflug geschlossen werden, der von dem Unternehmer oder mit seiner Hilfe organisiert wurde, um beim Verbraucher für den Verkauf von Waren oder die Erbringung von Dienstleistungen zu werben und mit ihm entsprechende Verträge abzuschließen.
 
+Dem Unternehmer stehen Personen gleich, die in seinem Namen oder Auftrag handeln.
+
 (2) Geschäftsräume im Sinne des Absatzes 1 sind unbewegliche Gewerberäume, in denen der Unternehmer seine Tätigkeit dauerhaft ausübt, und bewegliche Gewerberäume, in denen der Unternehmer seine Tätigkeit für gewöhnlich ausübt. Gewerberäume, in denen die Person, die im Namen oder Auftrag des Unternehmers handelt, ihre Tätigkeit dauerhaft oder für gewöhnlich ausübt, stehen Räumen des Unternehmers gleich.
 
 ### § 312c — Fernabsatzverträge
@@ -2304,11 +2566,11 @@ Verpflichtet sich jemand zur Veräußerung oder Belastung einer Sache, so erstre
 
 > (+++ § 312c BGB in der am 19.6.2026 geltenden Fassung: Zur Nichtanwendung vgl. § 8 Abs. 5 VVG 2008 +++)
 
-### § 312d — Informationspflichten
+### § 312d — Informationspflichten; Gestaltungspflichten bezüglich Online-Benutzeroberflächen
 
 (1) Bei außerhalb von Geschäftsräumen geschlossenen Verträgen und bei Fernabsatzverträgen ist der Unternehmer verpflichtet, den Verbraucher nach Maßgabe des Artikels 246a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Die in Erfüllung dieser Pflicht gemachten Angaben des Unternehmers werden Inhalt des Vertrags, es sei denn, die Vertragsparteien haben ausdrücklich etwas anderes vereinbart.
 
-(2) Bei außerhalb von Geschäftsräumen geschlossenen Verträgen und bei Fernabsatzverträgen über Finanzdienstleistungen ist der Unternehmer abweichend von Absatz 1 verpflichtet, den Verbraucher nach Maßgabe des Artikels 246b des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren.
+(2) Bei außerhalb von Geschäftsräumen geschlossenen Verträgen und bei Fernabsatzverträgen über Finanzdienstleistungen ist der Unternehmer abweichend von Absatz 1 verpflichtet, den Verbraucher nach Maßgabe des Artikels 246b §§ 1 bis 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Bei Fernabsatzverträgen über Finanzdienstleistungen ist der Unternehmer zudem verpflichtet, seine Online-Benutzeroberfläche nach Maßgabe des Artikels 246b § 4 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu konzipieren, zu organisieren und zu betreiben.
 
 ### § 312e — Verletzung von Informationspflichten über Kosten
 
@@ -2321,6 +2583,8 @@ Der Unternehmer kann von dem Verbraucher Fracht-, Liefer- oder Versandkosten und
 1. eine Abschrift eines Vertragsdokuments, das von den Vertragsschließenden so unterzeichnet wurde, dass ihre Identität erkennbar ist, oder
 
 2. eine Bestätigung des Vertrags, in der der Vertragsinhalt wiedergegeben ist.
+
+Wenn der Verbraucher zustimmt, kann für die Abschrift oder die Bestätigung des Vertrags auch ein anderer dauerhafter Datenträger verwendet werden. Die Bestätigung nach Satz 1 muss die in Artikel 246a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Angaben nur enthalten, wenn der Unternehmer dem Verbraucher diese Informationen nicht bereits vor Vertragsschluss in Erfüllung seiner Informationspflichten nach § 312d Absatz 1 auf einem dauerhaften Datenträger zur Verfügung gestellt hat.
 
 (2) Bei Fernabsatzverträgen ist der Unternehmer verpflichtet, dem Verbraucher eine Bestätigung des Vertrags, in der der Vertragsinhalt wiedergegeben ist, innerhalb einer angemessenen Frist nach Vertragsschluss, spätestens jedoch bei der Lieferung der Ware oder bevor mit der Ausführung der Dienstleistung begonnen wird, auf einem dauerhaften Datenträger zur Verfügung zu stellen. Die Bestätigung nach Satz 1 muss die in Artikel 246a des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Angaben enthalten, es sei denn, der Unternehmer hat dem Verbraucher diese Informationen bereits vor Vertragsschluss in Erfüllung seiner Informationspflichten nach § 312d Absatz 1 auf einem dauerhaften Datenträger zur Verfügung gestellt.
 
@@ -2364,7 +2628,11 @@ Der Unternehmer kann von dem Verbraucher Fracht-, Liefer- oder Versandkosten und
 
 13. notariell beurkundete Verträge; dies gilt für Fernabsatzverträge über Finanzdienstleistungen nur, wenn der Notar bestätigt, dass die Rechte des Verbrauchers aus § 312d Absatz 2 gewahrt sind.
 
-(3) Das Widerrufsrecht besteht ferner nicht bei Verträgen, bei denen dem Verbraucher bereits auf Grund der §§ 495, 506 bis 513 ein Widerrufsrecht nach § 355 zusteht, und nicht bei außerhalb von Geschäftsräumen geschlossenen Verträgen, bei denen dem Verbraucher bereits nach § 305 Absatz 1 bis 6 des Kapitalanlagegesetzbuchs ein Widerrufsrecht zusteht.
+(3) Das Widerrufsrecht besteht ferner nicht
+
+1. bei Verträgen, bei denen dem Verbraucher bereits aufgrund der §§ 495, 506 bis 513 ein Widerrufsrecht nach § 355 zusteht,
+
+2. bei außerhalb von Geschäftsräumen geschlossenen Verträgen, bei denen dem Verbraucher bereits nach § 305 Absatz 1 bis 6 des Kapitalanlagegesetzbuchs oder § 2d Absatz 1 bis 5 des Vermögensanlagengesetzes ein Widerrufsrecht zusteht.
 
 ### § 312h — Kündigung und Vollmacht zur Kündigung
 
@@ -2373,6 +2641,8 @@ Wird zwischen einem Unternehmer und einem Verbraucher nach diesem Untertitel ein
 1. die Kündigung des bestehenden Dauerschuldverhältnisses erklärt und der Unternehmer oder ein von ihm beauftragter Dritter zur Übermittlung der Kündigung an den bisherigen Vertragspartner des Verbrauchers beauftragt oder
 
 2. der Unternehmer oder ein von ihm beauftragter Dritter zur Erklärung der Kündigung gegenüber dem bisherigen Vertragspartner des Verbrauchers bevollmächtigt,
+
+bedarf die Kündigung des Verbrauchers oder die Vollmacht zur Kündigung der Textform.
 
 ## Kapitel 3: Verträge im elektronischen Geschäftsverkehr; Online-Marktplätze
 
@@ -2388,6 +2658,8 @@ Wird zwischen einem Unternehmer und einem Verbraucher nach diesem Untertitel ein
 
 4. die Möglichkeit zu verschaffen, die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen bei Vertragsschluss abzurufen und in wiedergabefähiger Form zu speichern.
 
+Bestellung und Empfangsbestätigung im Sinne von Satz 1 Nummer 3 gelten als zugegangen, wenn die Parteien, für die sie bestimmt sind, sie unter gewöhnlichen Umständen abrufen können.
+
 (2) Absatz 1 Satz 1 Nummer 1 bis 3 ist nicht anzuwenden, wenn der Vertrag ausschließlich durch individuelle Kommunikation geschlossen wird. Absatz 1 Satz 1 Nummer 1 bis 3 und Satz 2 ist nicht anzuwenden, wenn zwischen Vertragsparteien, die nicht Verbraucher sind, etwas anderes vereinbart wird.
 
 (3) Weitergehende Informationspflichten auf Grund anderer Vorschriften bleiben unberührt.
@@ -2396,7 +2668,7 @@ Wird zwischen einem Unternehmer und einem Verbraucher nach diesem Untertitel ein
 
 (1) Auf Webseiten für den elektronischen Geschäftsverkehr mit Verbrauchern hat der Unternehmer zusätzlich zu den Angaben nach § 312i Absatz 1 spätestens bei Beginn des Bestellvorgangs klar und deutlich anzugeben, ob Lieferbeschränkungen bestehen und welche Zahlungsmittel akzeptiert werden.
 
-(2) Bei einem Verbrauchervertrag im elektronischen Geschäftsverkehr, der den Verbraucher zur Zahlung verpflichtet, muss der Unternehmer dem Verbraucher die Informationen gemäß Artikel 246a § 1 Absatz 1 Satz 1 Nummer 1, 5 bis 7, 8, 14 und 15 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, unmittelbar bevor der Verbraucher seine Bestellung abgibt, klar und verständlich in hervorgehobener Weise zur Verfügung stellen.
+(2) Bei einem Verbrauchervertrag im elektronischen Geschäftsverkehr, der den Verbraucher zur Zahlung verpflichtet, muss der Unternehmer dem Verbraucher die Informationen gemäß Artikel 246a § 1 Absatz 1 Satz 1 Nummer 1, 5 bis 8, 11a, 14 und 15 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, unmittelbar bevor der Verbraucher seine Bestellung abgibt, klar und verständlich in hervorgehobener Weise zur Verfügung stellen.
 
 (3) Der Unternehmer hat die Bestellsituation bei einem Vertrag nach Absatz 2 so zu gestalten, dass der Verbraucher mit seiner Bestellung ausdrücklich bestätigt, dass er sich zu einer Zahlung verpflichtet. Erfolgt die Bestellung über eine Schaltfläche, ist die Pflicht des Unternehmers aus Satz 1 nur erfüllt, wenn diese Schaltfläche gut lesbar mit nichts anderem als den Wörtern „zahlungspflichtig bestellen“ oder mit einer entsprechenden eindeutigen Formulierung beschriftet ist.
 
@@ -2414,9 +2686,21 @@ Wird zwischen einem Unternehmer und einem Verbraucher nach diesem Untertitel ein
 
 (2) Der Unternehmer hat sicherzustellen, dass der Verbraucher auf der Webseite eine Erklärung zur ordentlichen oder außerordentlichen Kündigung eines auf der Webseite abschließbaren Vertrags nach Absatz 1 Satz 1 über eine Kündigungsschaltfläche abgeben kann. Die Kündigungsschaltfläche muss gut lesbar mit nichts anderem als den Wörtern „Verträge hier kündigen“ oder mit einer entsprechenden eindeutigen Formulierung beschriftet sein. Sie muss den Verbraucher unmittelbar zu einer Bestätigungsseite führen, die
 
-1. den Verbraucher auffordert und ihm ermöglicht Angaben zu machen a)zur Art der Kündigung sowie im Falle der außerordentlichen Kündigung zum Kündigungsgrund,b)zu seiner eindeutigen Identifizierbarkeit,c)zur eindeutigen Bezeichnung des Vertrags,d)zum Zeitpunkt, zu dem die Kündigung das Vertragsverhältnis beenden soll,e)zur schnellen elektronischen Übermittlung der Kündigungsbestätigung an ihn und zur Art der Kündigung sowie im Falle der außerordentlichen Kündigung zum Kündigungsgrund, zu seiner eindeutigen Identifizierbarkeit, zur eindeutigen Bezeichnung des Vertrags, zum Zeitpunkt, zu dem die Kündigung das Vertragsverhältnis beenden soll, zur schnellen elektronischen Übermittlung der Kündigungsbestätigung an ihn und
+1. den Verbraucher auffordert und ihm ermöglicht Angaben zu machen
+
+a) zur Art der Kündigung sowie im Falle der außerordentlichen Kündigung zum Kündigungsgrund,
+
+b) zu seiner eindeutigen Identifizierbarkeit,
+
+c) zur eindeutigen Bezeichnung des Vertrags,
+
+d) zum Zeitpunkt, zu dem die Kündigung das Vertragsverhältnis beenden soll,
+
+e) zur schnellen elektronischen Übermittlung der Kündigungsbestätigung an ihn und
 
 2. eine Bestätigungsschaltfläche enthält, über deren Betätigung der Verbraucher die Kündigungserklärung abgeben kann und die gut lesbar mit nichts anderem als den Wörtern „jetzt kündigen“ oder mit einer entsprechenden eindeutigen Formulierung beschriftet ist.
+
+Die Schaltflächen und die Bestätigungsseite müssen ständig verfügbar sowie unmittelbar und leicht zugänglich sein.
 
 (3) Der Verbraucher muss seine durch das Betätigen der Bestätigungsschaltfläche abgegebene Kündigungserklärung mit dem Datum und der Uhrzeit der Abgabe auf einem dauerhaften Datenträger so speichern können, dass erkennbar ist, dass die Kündigungserklärung durch das Betätigen der Bestätigungsschaltfläche abgegeben wurde.
 
@@ -2430,11 +2714,9 @@ Wird zwischen einem Unternehmer und einem Verbraucher nach diesem Untertitel ein
 
 (1) Der Betreiber eines Online-Marktplatzes ist verpflichtet, den Verbraucher nach Maßgabe des Artikels 246d des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren.
 
-(2) Absatz 1 gilt nicht, soweit auf dem Online-Marktplatz Verträge über Finanzdienstleistungen angeboten werden.
+(2) Online-Marktplatz ist ein Dienst, der es Verbrauchern ermöglicht, durch die Verwendung von Software, die vom Unternehmer oder im Namen des Unternehmers betrieben wird, einschließlich einer Webseite, eines Teils einer Webseite oder einer Anwendung, Fernabsatzverträge mit anderen Unternehmern oder Verbrauchern abzuschließen.
 
-(3) Online-Marktplatz ist ein Dienst, der es Verbrauchern ermöglicht, durch die Verwendung von Software, die vom Unternehmer oder im Namen des Unternehmers betrieben wird, einschließlich einer Webseite, eines Teils einer Webseite oder einer Anwendung, Fernabsatzverträge mit anderen Unternehmern oder Verbrauchern abzuschließen.
-
-(4) Betreiber eines Online-Marktplatzes ist der Unternehmer, der einen Online-Marktplatz für Verbraucher zur Verfügung stellt.
+(3) Betreiber eines Online-Marktplatzes ist der Unternehmer, der einen Online-Marktplatz für Verbraucher zur Verfügung stellt.
 
 ## Kapitel 4: Abweichende Vereinbarungen und Beweislast
 
@@ -2542,6 +2824,8 @@ Ist der Umfang der für eine Leistung versprochenen Gegenleistung nicht bestimmt
 
 (6) Der Rücktritt ist ausgeschlossen, wenn der Gläubiger für den Umstand, der ihn zum Rücktritt berechtigen würde, allein oder weit überwiegend verantwortlich ist oder wenn der vom Schuldner nicht zu vertretende Umstand zu einer Zeit eintritt, zu welcher der Gläubiger im Verzug der Annahme ist.
 
+Amtlicher Hinweis: Diese Vorschrift dient auch der Umsetzung der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12).
+
 ### § 324 — Rücktritt wegen Verletzung einer Pflicht nach § 241 Abs. 2
 
 Verletzt der Schuldner bei einem gegenseitigen Vertrag eine Pflicht nach § 241 Abs. 2, so kann der Gläubiger zurücktreten, wenn ihm ein Festhalten am Vertrag nicht mehr zuzumuten ist.
@@ -2561,6 +2845,8 @@ Das Recht, bei einem gegenseitigen Vertrag Schadensersatz zu verlangen, wird dur
 (4) Soweit die nach dieser Vorschrift nicht geschuldete Gegenleistung bewirkt ist, kann das Geleistete nach den §§ 346 bis 348 zurückgefordert werden.
 
 (5) Braucht der Schuldner nach § 275 Abs. 1 bis 3 nicht zu leisten, kann der Gläubiger zurücktreten; auf den Rücktritt findet § 323 mit der Maßgabe entsprechende Anwendung, dass die Fristsetzung entbehrlich ist.
+
+Amtlicher Hinweis: Diese Vorschrift dient auch der Umsetzung der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12).
 
 ## Untertitel 1: Verbraucherverträge über digitale Produkte
 
@@ -2634,6 +2920,8 @@ Das Recht, bei einem gegenseitigen Vertrag Schadensersatz zu verlangen, wird dur
 
 3. der Unternehmer die Bereitstellung bis zu einem bestimmten Termin oder innerhalb einer bestimmten Frist nicht bewirkt, obwohl vereinbart war oder es sich für den Unternehmer aus eindeutig erkennbaren, den Vertragsabschluss begleitenden Umständen ergeben konnte, dass die termin- oder fristgerechte Bereitstellung für den Verbraucher wesentlich ist.
 
+In den Fällen des Satzes 1 ist die Mahnung gemäß § 286 stets entbehrlich.
+
 (4) Für die Beendigung des Vertrags nach Absatz 1 Satz 1 und deren Rechtsfolgen sind die §§ 327o und 327p entsprechend anzuwenden. Das Gleiche gilt für den Fall, dass der Verbraucher in den Fällen des Absatzes 2 Schadensersatz statt der ganzen Leistung verlangt. § 325 gilt entsprechend.
 
 (5) § 218 ist auf die Vertragsbeendigung nach Absatz 1 Satz 1 entsprechend anzuwenden.
@@ -2652,11 +2940,17 @@ Ist der Unternehmer durch einen Verbrauchervertrag gemäß § 327 oder § 327a z
 
 (2) Das digitale Produkt entspricht den subjektiven Anforderungen, wenn
 
-1. das digitale Produkt a)die vereinbarte Beschaffenheit hat, einschließlich der Anforderungen an seine Menge, seine Funktionalität, seine Kompatibilität und seine Interoperabilität,b)sich für die nach dem Vertrag vorausgesetzte Verwendung eignet, die vereinbarte Beschaffenheit hat, einschließlich der Anforderungen an seine Menge, seine Funktionalität, seine Kompatibilität und seine Interoperabilität, sich für die nach dem Vertrag vorausgesetzte Verwendung eignet,
+1. das digitale Produkt
+
+a) die vereinbarte Beschaffenheit hat, einschließlich der Anforderungen an seine Menge, seine Funktionalität, seine Kompatibilität und seine Interoperabilität,
+
+b) sich für die nach dem Vertrag vorausgesetzte Verwendung eignet,
 
 2. es wie im Vertrag vereinbart mit Zubehör, Anleitungen und Kundendienst bereitgestellt wird und
 
 3. die im Vertrag vereinbarten Aktualisierungen während des nach dem Vertrag maßgeblichen Zeitraums bereitgestellt werden.
+
+Funktionalität ist die Fähigkeit eines digitalen Produkts, seine Funktionen seinem Zweck entsprechend zu erfüllen. Kompatibilität ist die Fähigkeit eines digitalen Produkts, mit Hardware oder Software zu funktionieren, mit der digitale Produkte derselben Art in der Regel genutzt werden, ohne dass sie konvertiert werden müssen. Interoperabilität ist die Fähigkeit eines digitalen Produkts, mit anderer Hardware oder Software als derjenigen, mit der digitale Produkte derselben Art in der Regel genutzt werden, zu funktionieren.
 
 (3) Das digitale Produkt entspricht den objektiven Anforderungen, wenn
 
@@ -2672,11 +2966,15 @@ Ist der Unternehmer durch einen Verbrauchervertrag gemäß § 327 oder § 327a z
 
 6. sofern die Parteien nichts anderes vereinbart haben, es in der zum Zeitpunkt des Vertragsschlusses neuesten verfügbaren Version bereitgestellt wird.
 
+Zu der üblichen Beschaffenheit nach Satz 1 Nummer 2 gehören auch Anforderungen, die der Verbraucher nach vom Unternehmer oder einer anderen Person in vorhergehenden Gliedern der Vertriebskette selbst oder in deren Auftrag vorgenommenen öffentlichen Äußerungen, die insbesondere in der Werbung oder auf dem Etikett abgegeben wurden, erwarten kann. Das gilt nicht, wenn der Unternehmer die Äußerung nicht kannte und auch nicht kennen konnte, wenn die Äußerung im Zeitpunkt des Vertragsschlusses in derselben oder in gleichwertiger Weise berichtigt war oder wenn die Äußerung die Entscheidung, das digitale Produkt zu erwerben, nicht beeinflussen konnte.
+
 (4) Soweit eine Integration durchzuführen ist, entspricht das digitale Produkt den Anforderungen an die Integration, wenn die Integration
 
 1. sachgemäß durchgeführt worden ist oder
 
 2. zwar unsachgemäß durchgeführt worden ist, dies jedoch weder auf einer unsachgemäßen Integration durch den Unternehmer noch auf einem Mangel in der vom Unternehmer bereitgestellten Anleitung beruht.
+
+Integration ist die Verbindung und die Einbindung eines digitalen Produkts mit den oder in die Komponenten der digitalen Umgebung des Verbrauchers, damit das digitale Produkt gemäß den Anforderungen nach den Vorschriften dieses Untertitels genutzt werden kann. Digitale Umgebung sind Hardware, Software oder Netzverbindungen aller Art, die vom Verbraucher für den Zugang zu einem digitalen Produkt oder die Nutzung eines digitalen Produkts verwendet werden.
 
 (5) Einem Produktmangel steht es gleich, wenn der Unternehmer ein anderes digitales Produkt als das vertraglich geschuldete digitale Produkt bereitstellt.
 
@@ -2834,6 +3132,8 @@ Ist das digitale Produkt mangelhaft, kann der Verbraucher, wenn die Voraussetzun
 
 2. die Rechte des Verbrauchers nach den Absätzen 3 und 4.
 
+Satz 1 gilt nicht, wenn die Beeinträchtigung der Zugriffsmöglichkeit oder der Nutzbarkeit nur unerheblich ist.
+
 (3) Beeinträchtigt eine Änderung des digitalen Produkts die Zugriffsmöglichkeit oder die Nutzbarkeit im Sinne des Absatzes 2 Satz 1, so kann der Verbraucher den Vertrag innerhalb von 30 Tagen unentgeltlich beenden. Die Frist beginnt mit dem Zugang der Information nach Absatz 2 zu laufen. Erfolgt die Änderung nach dem Zugang der Information, so tritt an die Stelle des Zeitpunkts des Zugangs der Information der Zeitpunkt der Änderung.
 
 (4) Die Beendigung des Vertrags nach Absatz 3 Satz 1 ist ausgeschlossen, wenn
@@ -2976,6 +3276,9 @@ Bestreitet der Schuldner die Verwirkung der Strafe, weil er seine Verbindlichkei
 
 ## Untertitel 1: Rücktritt
 
+
+Amtlicher Hinweis: Dieser Untertitel dient auch der Umsetzung der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12).
+
 ### § 346 — Wirkungen des Rücktritts
 
 (1) Hat sich eine Vertragspartei vertraglich den Rücktritt vorbehalten oder steht ihr ein gesetzliches Rücktrittsrecht zu, so sind im Falle des Rücktritts die empfangenen Leistungen zurückzugewähren und die gezogenen Nutzungen herauszugeben.
@@ -2988,6 +3291,8 @@ Bestreitet der Schuldner die Verwirkung der Strafe, weil er seine Verbindlichkei
 
 3. der empfangene Gegenstand sich verschlechtert hat oder untergegangen ist; jedoch bleibt die durch die bestimmungsgemäße Ingebrauchnahme entstandene Verschlechterung außer Betracht.
 
+Ist im Vertrag eine Gegenleistung bestimmt, ist sie bei der Berechnung des Wertersatzes zugrunde zu legen; ist Wertersatz für den Gebrauchsvorteil eines Darlehens zu leisten, kann nachgewiesen werden, dass der Wert des Gebrauchsvorteils niedriger war.
+
 (3) Die Pflicht zum Wertersatz entfällt,
 
 1. wenn sich der zum Rücktritt berechtigende Mangel erst während der Verarbeitung oder Umgestaltung des Gegenstandes gezeigt hat,
@@ -2995,6 +3300,8 @@ Bestreitet der Schuldner die Verwirkung der Strafe, weil er seine Verbindlichkei
 2. soweit der Gläubiger die Verschlechterung oder den Untergang zu vertreten hat oder der Schaden bei ihm gleichfalls eingetreten wäre,
 
 3. wenn im Falle eines gesetzlichen Rücktrittsrechts die Verschlechterung oder der Untergang beim Berechtigten eingetreten ist, obwohl dieser diejenige Sorgfalt beobachtet hat, die er in eigenen Angelegenheiten anzuwenden pflegt.
+
+Eine verbleibende Bereicherung ist herauszugeben.
 
 (4) Der Gläubiger kann wegen Verletzung einer Pflicht aus Absatz 1 nach Maßgabe der §§ 280 bis 283 Schadensersatz verlangen.
 
@@ -3048,29 +3355,83 @@ Ist ein Vertrag mit dem Vorbehalt geschlossen, dass der Schuldner seiner Rechte 
 
 (2) Die Widerrufsfrist beginnt
 
-1. bei einem Verbrauchsgüterkauf, a)der nicht unter die Buchstaben b bis d fällt, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die Waren erhalten hat,b)bei dem der Verbraucher mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt hat und die Waren getrennt geliefert werden, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die letzte Ware erhalten hat,c)bei dem die Ware in mehreren Teilsendungen oder Stücken geliefert wird, sobald der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht Frachtführer ist, die letzte Teilsendung oder das letzte Stück erhalten hat,d)der auf die regelmäßige Lieferung von Waren über einen festgelegten Zeitraum gerichtet ist, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die erste Ware erhalten hat, der nicht unter die Buchstaben b bis d fällt, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die Waren erhalten hat, bei dem der Verbraucher mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt hat und die Waren getrennt geliefert werden, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die letzte Ware erhalten hat, bei dem die Ware in mehreren Teilsendungen oder Stücken geliefert wird, sobald der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht Frachtführer ist, die letzte Teilsendung oder das letzte Stück erhalten hat, der auf die regelmäßige Lieferung von Waren über einen festgelegten Zeitraum gerichtet ist, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die erste Ware erhalten hat,
+1. bei einem Verbrauchsgüterkauf,
+
+a) der nicht unter die Buchstaben b bis d fällt, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die Waren erhalten hat,
+
+b) bei dem der Verbraucher mehrere Waren im Rahmen einer einheitlichen Bestellung bestellt hat und die Waren getrennt geliefert werden, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die letzte Ware erhalten hat,
+
+c) bei dem die Ware in mehreren Teilsendungen oder Stücken geliefert wird, sobald der Verbraucher oder ein vom Verbraucher benannter Dritter, der nicht Frachtführer ist, die letzte Teilsendung oder das letzte Stück erhalten hat,
+
+d) der auf die regelmäßige Lieferung von Waren über einen festgelegten Zeitraum gerichtet ist, sobald der Verbraucher oder ein von ihm benannter Dritter, der nicht Frachtführer ist, die erste Ware erhalten hat,
 
 2. bei einem Vertrag, der die nicht in einem begrenzten Volumen oder in einer bestimmten Menge angebotene Lieferung von Wasser, Gas oder Strom, die Lieferung von Fernwärme oder die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten zum Gegenstand hat, mit Vertragsschluss.
 
-(3) Die Widerrufsfrist beginnt nicht, bevor der Unternehmer den Verbraucher entsprechend den Anforderungen des Artikels 246a § 1 Absatz 2 Satz 1 Nummer 1 oder des Artikels 246b § 2 Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche unterrichtet hat. Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage nach dem in Absatz 2 oder § 355 Absatz 2 Satz 2 genannten Zeitpunkt. Satz 2 ist auf Verträge über Finanzdienstleistungen nicht anwendbar.
+(3) Die Widerrufsfrist beginnt nicht, bevor der Unternehmer den Verbraucher entsprechend den Anforderungen des Artikels 246a § 1 Absatz 2 Satz 1 Nummer 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche unterrichtet hat. Bei Verträgen über Finanzdienstleistungen beginnt die Widerrufsfrist nicht, bevor der Verbraucher die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen erhalten hat und der Unternehmer den Verbraucher entsprechend den Anforderungen des Artikels 246b § 2 Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche unterrichtet hat.
 
-(4) Das Widerrufsrecht erlischt bei Verträgen über die Erbringung von Dienstleistungen auch unter folgenden Voraussetzungen:
+(4) Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage nach dem in Absatz 2 oder § 355 Absatz 2 Satz 2 genannten Zeitpunkt. Bei Verträgen über Finanzdienstleistungen gilt Satz 1 nicht, wenn der Verbraucher nicht nach Artikel 246b § 1 Absatz 1 Nummer 16 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über sein Widerrufsrecht belehrt wurde.
+
+(5) Das Widerrufsrecht erlischt bei Verträgen über die Erbringung von Dienstleistungen auch unter folgenden Voraussetzungen:
 
 1. bei einem Vertrag, der den Verbraucher nicht zur Zahlung eines Preises verpflichtet, wenn der Unternehmer die Dienstleistung vollständig erbracht hat,
 
-2. bei einem Vertrag, der den Verbraucher zur Zahlung eines Preises verpflichtet, mit der vollständigen Erbringung der Dienstleistung, wenn der Verbraucher vor Beginn der Erbringung a)ausdrücklich zugestimmt hat, dass der Unternehmer mit der Erbringung der Dienstleistung vor Ablauf der Widerrufsfrist beginnt,b)bei einem außerhalb von Geschäftsräumen geschlossenen Vertrag die Zustimmung nach Buchstabe a auf einem dauerhaften Datenträger übermittelt hat undc)seine Kenntnis davon bestätigt hat, dass sein Widerrufsrecht mit vollständiger Vertragserfüllung durch den Unternehmer erlischt, ausdrücklich zugestimmt hat, dass der Unternehmer mit der Erbringung der Dienstleistung vor Ablauf der Widerrufsfrist beginnt, bei einem außerhalb von Geschäftsräumen geschlossenen Vertrag die Zustimmung nach Buchstabe a auf einem dauerhaften Datenträger übermittelt hat und seine Kenntnis davon bestätigt hat, dass sein Widerrufsrecht mit vollständiger Vertragserfüllung durch den Unternehmer erlischt,
+2. bei einem Vertrag, der den Verbraucher zur Zahlung eines Preises verpflichtet, mit der vollständigen Erbringung der Dienstleistung, wenn der Verbraucher vor Beginn der Erbringung
+
+a) ausdrücklich zugestimmt hat, dass der Unternehmer mit der Erbringung der Dienstleistung vor Ablauf der Widerrufsfrist beginnt,
+
+b) bei einem außerhalb von Geschäftsräumen geschlossenen Vertrag die Zustimmung nach Buchstabe a auf einem dauerhaften Datenträger übermittelt hat und
+
+c) seine Kenntnis davon bestätigt hat, dass sein Widerrufsrecht mit vollständiger Vertragserfüllung durch den Unternehmer erlischt,
 
 3. bei einem Vertrag, bei dem der Verbraucher den Unternehmer ausdrücklich aufgefordert hat, ihn aufzusuchen, um Reparaturarbeiten auszuführen, mit der vollständigen Erbringung der Dienstleistung, wenn der Verbraucher die in Nummer 2 Buchstabe a und b genannten Voraussetzungen erfüllt hat,
 
 4. bei einem Vertrag über die Erbringung von Finanzdienstleistungen, wenn der Vertrag von beiden Seiten auf ausdrücklichen Wunsch des Verbrauchers vollständig erfüllt ist, bevor der Verbraucher sein Widerrufsrecht ausübt.
 
-(5) Das Widerrufsrecht erlischt bei Verträgen über die Bereitstellung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten auch unter folgenden Voraussetzungen:
+(6) Das Widerrufsrecht erlischt bei Verträgen über die Bereitstellung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten auch unter folgenden Voraussetzungen:
 
 1. bei einem Vertrag, der den Verbraucher nicht zur Zahlung eines Preises verpflichtet, wenn der Unternehmer mit der Vertragserfüllung begonnen hat,
 
-2. bei einem Vertrag, der den Verbraucher zur Zahlung eines Preises verpflichtet, wenn a)der Unternehmer mit der Vertragserfüllung begonnen hat,b)der Verbraucher ausdrücklich zugestimmt hat, dass der Unternehmer mit der Vertragserfüllung vor Ablauf der Widerrufsfrist beginnt,c)der Verbraucher seine Kenntnis davon bestätigt hat, dass durch seine Zustimmung nach Buchstabe b mit Beginn der Vertragserfüllung sein Widerrufsrecht erlischt, undd)der Unternehmer dem Verbraucher eine Bestätigung gemäß § 312f zur Verfügung gestellt hat. der Unternehmer mit der Vertragserfüllung begonnen hat, der Verbraucher ausdrücklich zugestimmt hat, dass der Unternehmer mit der Vertragserfüllung vor Ablauf der Widerrufsfrist beginnt, der Verbraucher seine Kenntnis davon bestätigt hat, dass durch seine Zustimmung nach Buchstabe b mit Beginn der Vertragserfüllung sein Widerrufsrecht erlischt, und der Unternehmer dem Verbraucher eine Bestätigung gemäß § 312f zur Verfügung gestellt hat.
+2. bei einem Vertrag, der den Verbraucher zur Zahlung eines Preises verpflichtet, wenn
 
-### § 356a — Widerrufsrecht bei Teilzeit-Wohnrechteverträgen, Verträgen über ein langfristiges Urlaubsprodukt, bei Vermittlungsverträgen und Tauschsystemverträgen
+a) der Unternehmer mit der Vertragserfüllung begonnen hat,
+
+b) der Verbraucher ausdrücklich zugestimmt hat, dass der Unternehmer mit der Vertragserfüllung vor Ablauf der Widerrufsfrist beginnt,
+
+c) der Verbraucher seine Kenntnis davon bestätigt hat, dass durch seine Zustimmung nach Buchstabe b mit Beginn der Vertragserfüllung sein Widerrufsrecht erlischt, und
+
+d) der Unternehmer dem Verbraucher eine Bestätigung gemäß § 312f zur Verfügung gestellt hat.
+
+### § 356a — Elektronische Widerrufsfunktion bei Fernabsatzverträgen
+
+(1) Bei Fernabsatzverträgen, die über eine Online-Benutzeroberfläche geschlossen werden, hat der Unternehmer sicherzustellen, dass der Verbraucher auf der Online-Benutzeroberfläche durch das Nutzen einer Widerrufsfunktion eine Widerrufserklärung abgeben kann. Die Widerrufsfunktion muss gut lesbar mit „Vertrag widerrufen“ oder einer anderen gleichbedeutenden eindeutigen Formulierung beschriftet sein. Sie muss während des Laufs der Widerrufsfrist auf der Online-Benutzeroberfläche ständig verfügbar, hervorgehoben platziert und für den Verbraucher leicht zugänglich sein.
+
+(2) Die Widerrufsfunktion muss dem Verbraucher ermöglichen, eine Widerrufserklärung an den Unternehmer zu übermitteln und dem Unternehmer in oder mit der Widerrufserklärung ohne Weiteres folgende Informationen bereitzustellen oder zu bestätigen:
+
+1. den Namen des Verbrauchers,
+
+2. Angaben zur Identifizierung des Vertrags oder des Teils des Vertrags, den der Verbraucher widerrufen möchte,
+
+3. Angaben zum elektronischen Kommunikationsmittel, mit welchem dem Verbraucher eine Eingangsbestätigung für den Widerruf zu übermitteln ist.
+
+(3) Sobald der Verbraucher die Informationen nach Absatz 2 bereitgestellt oder bestätigt hat, hat der Unternehmer dem Verbraucher zu ermöglichen, seine Widerrufserklärung und die Informationen dem Unternehmer mittels einer Bestätigungsfunktion zu übermitteln. Diese Bestätigungsfunktion muss gut lesbar und mit „Widerruf bestätigen“ oder einer anderen gleichbedeutenden eindeutigen Formulierung beschriftet sein.
+
+(4) Der Unternehmer hat dem Verbraucher, wenn dieser die Bestätigungsfunktion aktiviert hat, auf einem dauerhaften Datenträger unverzüglich eine Eingangsbestätigung zu übermitteln, die zumindest den Inhalt der Widerrufserklärung nach Absatz 2 sowie das Datum und die Uhrzeit ihres Eingangs enthält.
+
+(5) Die Widerrufserklärung des Verbrauchers gilt als dem Unternehmer innerhalb der Widerrufsfrist zugegangen, wenn er die Widerrufserklärung nach Absatz 3 vor Ablauf dieser Frist über die Widerrufsfunktion versandt hat.
+
+> (+++ § 356a BGB: Zur Anwendung vgl. § 8 Abs. 1 VVG 2008 +++)
+
+### § 356b — Widerrufsrecht bei Verbraucherdarlehensverträgen
+
+(1) Die Widerrufsfrist beginnt auch nicht, bevor der Darlehensgeber dem Darlehensnehmer eine für diesen bestimmte Vertragsurkunde, den schriftlichen Antrag des Darlehensnehmers oder eine Abschrift der Vertragsurkunde oder seines Antrags zur Verfügung gestellt hat.
+
+(1a) Der Widerruf ist bei einem Allgemein-Verbraucherdarlehensvertrag auf Papier oder auf einem anderen im Darlehensvertrag benannten dauerhaften Datenträger nach Wahl des Darlehensnehmers zu erklären. Der Widerruf ist nicht allein deshalb unwirksam, weil er auf einem anderen dauerhaften Datenträger abgegeben wurde.
+
+(2) Enthält bei einem Allgemein-Verbraucherdarlehensvertrag die dem Darlehensnehmer nach Absatz 1 zur Verfügung gestellte Urkunde die Pflichtangaben nach § 492 Absatz 2 nicht, beginnt die Frist erst mit Nachholung dieser Angaben gemäß § 492 Absatz 6. Enthält bei einem Immobiliar-Verbraucherdarlehensvertrag die dem Darlehensnehmer nach Absatz 1 zur Verfügung gestellte Urkunde die Pflichtangaben zum Widerrufsrecht nach § 492 Absatz 2 in Verbindung mit Artikel 247 § 6 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche nicht, beginnt die Frist erst mit Nachholung dieser Angaben gemäß § 492 Absatz 6. In den Fällen der Sätze 1 und 2 beträgt die Widerrufsfrist einen Monat. Das Widerrufsrecht bei einem Immobiliar-Verbraucherdarlehensvertrag erlischt spätestens zwölf Monate und 14 Tage nach dem Vertragsschluss oder nach dem in Absatz 1 genannten Zeitpunkt, wenn dieser nach dem Vertragsschluss liegt. Das Widerrufsrecht bei einem Allgemein-Verbraucherdarlehensvertrag erlischt spätestens zwölf Monate und 14 Tage nach dem Vertragsschluss, wenn der Darlehensnehmer gemäß Artikel 247 § 6 Absatz 1 Satz 1 Nummer 17 und Absatz 2 Satz 1 und 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über sein Widerrufsrecht informiert wurde.
+
+(3) Die Widerrufsfrist beginnt im Falle des § 494 Absatz 7 bei einem Allgemein-Verbraucherdarlehensvertrag erst, wenn der Darlehensnehmer die dort bezeichnete Abschrift des Vertrags erhalten hat. Absatz 2 Satz 5 bleibt unberührt.
+
+### § 356c — Widerrufsrecht bei Teilzeit-Wohnrechteverträgen, Verträgen über ein langfristiges Urlaubsprodukt, bei Vermittlungsverträgen und Tauschsystemverträgen
 
 (1) Der Widerruf ist in Textform zu erklären.
 
@@ -3082,23 +3443,11 @@ Ist ein Vertrag mit dem Vorbehalt geschlossen, dass der Schuldner seiner Rechte 
 
 (5) Hat der Verbraucher einen Teilzeit-Wohnrechtevertrag und einen Tauschsystemvertrag abgeschlossen und sind ihm diese Verträge zum gleichen Zeitpunkt angeboten worden, so beginnt die Widerrufsfrist für beide Verträge mit dem nach Absatz 2 für den Teilzeit-Wohnrechtevertrag geltenden Zeitpunkt. Die Absätze 3 und 4 gelten entsprechend.
 
-### § 356b — Widerrufsrecht bei Verbraucherdarlehensverträgen
-
-(1) Die Widerrufsfrist beginnt auch nicht, bevor der Darlehensgeber dem Darlehensnehmer eine für diesen bestimmte Vertragsurkunde, den schriftlichen Antrag des Darlehensnehmers oder eine Abschrift der Vertragsurkunde oder seines Antrags zur Verfügung gestellt hat.
-
-(2) Enthält bei einem Allgemein-Verbraucherdarlehensvertrag die dem Darlehensnehmer nach Absatz 1 zur Verfügung gestellte Urkunde die Pflichtangaben nach § 492 Absatz 2 nicht, beginnt die Frist erst mit Nachholung dieser Angaben gemäß § 492 Absatz 6. Enthält bei einem Immobiliar-Verbraucherdarlehensvertrag die dem Darlehensnehmer nach Absatz 1 zur Verfügung gestellte Urkunde die Pflichtangaben zum Widerrufsrecht nach § 492 Absatz 2 in Verbindung mit Artikel 247 § 6 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche nicht, beginnt die Frist erst mit Nachholung dieser Angaben gemäß § 492 Absatz 6. In den Fällen der Sätze 1 und 2 beträgt die Widerrufsfrist einen Monat. Das Widerrufsrecht bei einem Immobiliar-Verbraucherdarlehensvertrag erlischt spätestens zwölf Monate und 14 Tage nach dem Vertragsschluss oder nach dem in Absatz 1 genannten Zeitpunkt, wenn dieser nach dem Vertragsschluss liegt.
-
-(3) Die Widerrufsfrist beginnt im Falle des § 494 Absatz 7 bei einem Allgemein-Verbraucherdarlehensvertrag erst, wenn der Darlehensnehmer die dort bezeichnete Abschrift des Vertrags erhalten hat.
-
-### § 356c — Widerrufsrecht bei Ratenlieferungsverträgen
+### § 356d — Widerrufsrecht bei Ratenlieferungsverträgen
 
 (1) Bei einem Ratenlieferungsvertrag, der weder im Fernabsatz noch außerhalb von Geschäftsräumen geschlossenen wird, beginnt die Widerrufsfrist nicht, bevor der Unternehmer den Verbraucher gemäß Artikel 246 Absatz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über sein Widerrufsrecht unterrichtet hat.
 
 (2) § 356 Absatz 1 gilt entsprechend. Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage nach dem in § 355 Absatz 2 Satz 2 genannten Zeitpunkt.
-
-### § 356d — Widerrufsrecht des Verbrauchers bei unentgeltlichen Darlehensverträgen und unentgeltlichen Finanzierungshilfen
-
-Bei einem Vertrag, durch den ein Unternehmer einem Verbraucher ein unentgeltliches Darlehen oder eine unentgeltliche Finanzierungshilfe gewährt, beginnt die Widerrufsfrist abweichend von § 355 Absatz 2 Satz 2 nicht, bevor der Unternehmer den Verbraucher entsprechend den Anforderungen des § 514 Absatz 2 Satz 3 über dessen Widerrufsrecht unterrichtet hat. Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage nach dem Vertragsschluss oder nach dem in Satz 1 genannten Zeitpunkt, wenn dieser nach dem Vertragsschluss liegt.
 
 ### § 356e — Widerrufsrecht bei Verbraucherbauverträgen
 
@@ -3138,6 +3487,8 @@ Bei einem Verbraucherbauvertrag (§ 650i Absatz 1) beginnt die Widerrufsfrist ni
 
 3. der Unternehmer den Verbraucher nach Artikel 246a § 1 Absatz 2 Satz 1 Nummer 1 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ordnungsgemäß informiert hat.
 
+Bei der Berechnung des Wertersatzes ist der vereinbarte Gesamtpreis zu Grunde zu legen. Ist der vereinbarte Gesamtpreis unverhältnismäßig hoch, so ist der Wertersatz auf der Grundlage des Marktwerts der erbrachten Leistung zu berechnen.
+
 (3) Widerruft der Verbraucher einen Vertrag über die Bereitstellung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, so hat er keinen Wertersatz zu leisten.
 
 ### § 357b — Rechtsfolgen des Widerrufs von Verträgen über Finanzdienstleistungen
@@ -3150,7 +3501,15 @@ Bei einem Verbraucherbauvertrag (§ 650i Absatz 1) beginnt die Widerrufsfrist ni
 
 2. ausdrücklich zugestimmt hat, dass der Unternehmer vor Ende der Widerrufsfrist mit der Ausführung der Dienstleistung beginnt.
 
-(3) Im Falle des Widerrufs von Verbraucherdarlehensverträgen hat der Darlehensnehmer für den Zeitraum zwischen der Auszahlung und der Rückzahlung des Darlehens den vereinbarten Sollzins zu entrichten. Bei einem Immobiliar-Verbraucherdarlehen kann nachgewiesen werden, dass der Wert des Gebrauchsvorteils niedriger war als der vereinbarte Sollzins. In diesem Fall ist nur der niedrigere Betrag geschuldet. Im Falle des Widerrufs von Verträgen über eine entgeltliche Finanzierungshilfe, die nicht von der Ausnahme des § 506 Absatz 4 erfasst sind, gilt auch Absatz 2 entsprechend mit der Maßgabe, dass an die Stelle der Unterrichtung über das Widerrufsrecht die Pflichtangaben nach Artikel 247 § 12 Absatz 1 in Verbindung mit § 6 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, die das Widerrufsrecht betreffen, treten. Darüber hinaus hat der Darlehensnehmer dem Darlehensgeber nur die Aufwendungen zu ersetzen, die der Darlehensgeber gegenüber öffentlichen Stellen erbracht hat und nicht zurückverlangen kann.
+Im Falle des Widerrufs von Verträgen über eine Finanzierungshilfe, die von der Ausnahme des § 506 Absatz 4 erfasst sind, gelten auch § 357 Absatz 5 bis 7 und § 357a Absatz 1 und 2 entsprechend. Ist Gegenstand des Vertrags über die Finanzierungshilfe die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, hat der Verbraucher Wertersatz für die bis zum Widerruf gelieferten digitalen Inhalte zu leisten, wenn er
+
+1. vor Abgabe seiner Vertragserklärung auf diese Rechtsfolge hingewiesen worden ist und
+
+2. ausdrücklich zugestimmt hat, dass der Unternehmer vor Ende der Widerrufsfrist mit der Lieferung der digitalen Inhalte beginnt.
+
+Ist im Vertrag eine Gegenleistung bestimmt, ist sie bei der Berechnung des Wertersatzes zu Grunde zu legen. Ist der vereinbarte Gesamtpreis unverhältnismäßig hoch, ist der Wertersatz auf der Grundlage des Marktwerts der erbrachten Leistung zu berechnen.
+
+(3) Im Falle des Widerrufs von Verbraucherdarlehensverträgen hat der Darlehensnehmer für den Zeitraum zwischen der Auszahlung und der Rückzahlung des Darlehens den vereinbarten Sollzins zu entrichten. Bei einem Immobiliar-Verbraucherdarlehen kann nachgewiesen werden, dass der Wert des Gebrauchsvorteils niedriger war als der vereinbarte Sollzins. In diesem Fall ist nur der niedrigere Betrag geschuldet. Im Falle des Widerrufs von Verträgen über eine Finanzierungshilfe gemäß § 506, die nicht von der Ausnahme des § 506 Absatz 4 erfasst sind, gilt auch Absatz 2 entsprechend mit der Maßgabe, dass an die Stelle der Unterrichtung über das Widerrufsrecht die Pflichtangaben nach Artikel 247 § 12 Absatz 1 in Verbindung mit § 6 Absatz 1 Satz 1 Nummer 7 und Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, die das Widerrufsrecht betreffen, treten. Darüber hinaus hat der Darlehensnehmer dem Darlehensgeber nur die Aufwendungen zu ersetzen, die der Darlehensgeber gegenüber öffentlichen Stellen erbracht hat und nicht zurückverlangen kann.
 
 ### § 357c — Rechtsfolgen des Widerrufs von Teilzeit-Wohnrechteverträgen, Verträgen über ein langfristiges Urlaubsprodukt, Vermittlungsverträgen und Tauschsystemverträgen
 
@@ -3170,11 +3529,13 @@ Ist die Rückgewähr der bis zum Widerruf erbrachten Leistung ihrer Natur nach a
 
 (1) Hat der Verbraucher seine auf den Abschluss eines Vertrags über die Lieferung einer Ware oder die Erbringung einer anderen Leistung durch einen Unternehmer gerichtete Willenserklärung wirksam widerrufen, so ist er auch an seine auf den Abschluss eines mit diesem Vertrag verbundenen Darlehensvertrags gerichtete Willenserklärung nicht mehr gebunden.
 
-(2) Hat der Verbraucher seine auf den Abschluss eines Darlehensvertrags gerichtete Willenserklärung auf Grund des § 495 Absatz 1 oder des § 514 Absatz 2 Satz 1 wirksam widerrufen, so ist er auch nicht mehr an diejenige Willenserklärung gebunden, die auf den Abschluss eines mit diesem Darlehensvertrag verbundenen Vertrags über die Lieferung einer Ware oder die Erbringung einer anderen Leistung gerichtet ist.
+(2) Hat der Verbraucher seine auf den Abschluss eines Darlehensvertrags gerichtete Willenserklärung auf Grund des § 495 Absatz 1 widerrufen, so ist er auch nicht mehr an diejenige Willenserklärung gebunden, die auf den Abschluss eines mit diesem Darlehensvertrag verbundenen Vertrags über die Lieferung einer Ware oder die Erbringung einer anderen Leistung gerichtet ist.
 
-(3) Ein Vertrag über die Lieferung einer Ware oder über die Erbringung einer anderen Leistung und ein Darlehensvertrag nach den Absätzen 1 oder 2 sind verbunden, wenn das Darlehen ganz oder teilweise der Finanzierung des anderen Vertrags dient und beide Verträge eine wirtschaftliche Einheit bilden. Eine wirtschaftliche Einheit ist insbesondere anzunehmen, wenn der Unternehmer selbst die Gegenleistung des Verbrauchers finanziert, oder im Falle der Finanzierung durch einen Dritten, wenn sich der Darlehensgeber bei der Vorbereitung oder dem Abschluss des Darlehensvertrags der Mitwirkung des Unternehmers bedient. Bei einem finanzierten Erwerb eines Grundstücks oder eines grundstücksgleichen Rechts ist eine wirtschaftliche Einheit nur anzunehmen, wenn der Darlehensgeber selbst dem Verbraucher das Grundstück oder das grundstücksgleiche Recht verschafft oder wenn er über die Zurverfügungstellung von Darlehen hinaus den Erwerb des Grundstücks oder grundstücksgleichen Rechts durch Zusammenwirken mit dem Unternehmer fördert, indem er sich dessen Veräußerungsinteressen ganz oder teilweise zu Eigen macht, bei der Planung, Werbung oder Durchführung des Projekts Funktionen des Veräußerers übernimmt oder den Veräußerer einseitig begünstigt.
+(2a) Im Falle eines Allgemein-Verbraucherdarlehensvertrags, der verbunden ist mit einem Vertrag über den Erwerb einer Ware mit Rückgaberecht, der für einen bestimmten Zeitraum von mehr als 14 Tagen die vollständige Rückerstattung des Entgelts einräumt, verlängert sich die Frist für die Erklärung des Widerrufs des Darlehensvertrags bis zum Ablauf der Frist für die Rückgabe der Ware.
 
-(4) Auf die Rückabwicklung des verbundenen Vertrags sind unabhängig von der Vertriebsform § 355 Absatz 3 und, je nach Art des verbundenen Vertrags, die §§ 357 bis 357c entsprechend anzuwenden. Ist der verbundene Vertrag ein Vertrag über die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, hat der Verbraucher abweichend von § 357a Absatz 3 unter den Voraussetzungen des § 356 Absatz 5 Nummer 2 Wertersatz für die bis zum Widerruf gelieferten digitalen Inhalte zu leisten. Ist der verbundene Vertrag ein im Fernabsatz oder außerhalb von Geschäftsräumen geschlossener Ratenlieferungsvertrag, sind neben § 355 Absatz 3 auch die §§ 357 und 357a entsprechend anzuwenden; im Übrigen gelten für verbundene Ratenlieferungsverträge § 355 Absatz 3 und § 357d entsprechend. Im Falle des Absatzes 1 sind jedoch Ansprüche auf Zahlung von Zinsen und Kosten aus der Rückabwicklung des Darlehensvertrags gegen den Verbraucher ausgeschlossen. Der Darlehensgeber tritt im Verhältnis zum Verbraucher hinsichtlich der Rechtsfolgen des Widerrufs in die Rechte und Pflichten des Unternehmers aus dem verbundenen Vertrag ein, wenn das Darlehen dem Unternehmer bei Wirksamwerden des Widerrufs bereits zugeflossen ist.
+(3) Ein Vertrag über die Lieferung einer Ware oder über die Erbringung einer anderen Leistung und ein Darlehensvertrag nach den Absätzen 1 oder 2 sind verbunden, wenn das Darlehen ganz oder teilweise der Finanzierung des anderen Vertrags dient und beide Verträge eine wirtschaftliche Einheit bilden. Eine wirtschaftliche Einheit ist insbesondere anzunehmen, wenn der Unternehmer selbst die Gegenleistung des Verbrauchers finanziert, oder im Falle der Finanzierung durch einen Dritten, wenn sich der Darlehensgeber bei dem Marketing, der Vorbereitung oder dem Abschluss des Darlehensvertrags der Mitwirkung des Unternehmers bedient. Bei einem finanzierten Erwerb eines Grundstücks oder eines grundstücksgleichen Rechts ist eine wirtschaftliche Einheit nur anzunehmen, wenn der Darlehensgeber selbst dem Verbraucher das Grundstück oder das grundstücksgleiche Recht verschafft oder wenn er über die Zurverfügungstellung von Darlehen hinaus den Erwerb des Grundstücks oder grundstücksgleichen Rechts durch Zusammenwirken mit dem Unternehmer fördert, indem er sich dessen Veräußerungsinteressen ganz oder teilweise zu Eigen macht, bei der Planung, Werbung oder Durchführung des Projekts Funktionen des Veräußerers übernimmt oder den Veräußerer einseitig begünstigt.
+
+(4) Auf die Rückabwicklung des verbundenen Vertrags sind unabhängig von der Vertriebsform § 355 Absatz 3 und, je nach Art des verbundenen Vertrags, § 357 Absatz 1 bis 3 sowie 5 bis 8 und die §§ 357a bis 357c entsprechend anzuwenden. Ist der verbundene Vertrag ein Vertrag über die Lieferung von nicht auf einem körperlichen Datenträger befindlichen digitalen Inhalten, hat der Verbraucher abweichend von § 357a Absatz 3 unter den Voraussetzungen des § 356 Absatz 6 Nummer 2 Wertersatz für die bis zum Widerruf gelieferten digitalen Inhalte zu leisten. Ist der verbundene Vertrag ein im Fernabsatz oder außerhalb von Geschäftsräumen geschlossener Ratenlieferungsvertrag, so sind neben § 355 Absatz 3 auch § 357 Absatz 1 bis 3 sowie 5 bis 8 und § 357a entsprechend anzuwenden; im Übrigen gelten für verbundene Ratenlieferungsverträge § 355 Absatz 3, § 357 Absatz 1 bis 3 und 6 sowie § 357d Satz 2 und 3 entsprechend. Im Falle des Absatzes 1 sind jedoch Ansprüche auf Zahlung von Zinsen und Kosten aus der Rückabwicklung des Darlehensvertrags gegen den Verbraucher ausgeschlossen. Der Darlehensgeber tritt im Verhältnis zum Verbraucher hinsichtlich der Rechtsfolgen des Widerrufs in die Rechte und Pflichten des Unternehmers aus dem verbundenen Vertrag ein, wenn das Darlehen dem Unternehmer bei Wirksamwerden des Widerrufs bereits zugeflossen ist.
 
 (5) Die Absätze 2 und 4 sind nicht anzuwenden auf Darlehensverträge, die der Finanzierung des Erwerbs von Finanzinstrumenten dienen.
 
@@ -3182,7 +3543,7 @@ Ist die Rückgewähr der bis zum Widerruf erbrachten Leistung ihrer Natur nach a
 
 (1) Der Verbraucher kann die Rückzahlung des Darlehens verweigern, soweit Einwendungen aus dem verbundenen Vertrag ihn gegenüber dem Unternehmer, mit dem er den verbundenen Vertrag geschlossen hat, zur Verweigerung seiner Leistung berechtigen würden. Dies gilt nicht bei Einwendungen, die auf einer Vertragsänderung beruhen, welche zwischen diesem Unternehmer und dem Verbraucher nach Abschluss des Darlehensvertrags vereinbart wurde. Kann der Verbraucher Nacherfüllung verlangen, so kann er die Rückzahlung des Darlehens erst verweigern, wenn die Nacherfüllung fehlgeschlagen ist.
 
-(2) Absatz 1 ist nicht anzuwenden auf Darlehensverträge, die der Finanzierung des Erwerbs von Finanzinstrumenten dienen, oder wenn das finanzierte Entgelt weniger als 200 Euro beträgt.
+(2) Absatz 1 ist nicht anzuwenden auf Darlehensverträge, die der Finanzierung des Erwerbs von Finanzinstrumenten dienen.
 
 ### § 360 — Zusammenhängende Verträge
 
@@ -3323,6 +3684,8 @@ Das Recht des Gläubigers auf den hinterlegten Betrag erlischt mit dem Ablauf vo
 2. im Wege elektronischer Kommunikation bei gleichzeitiger Teilnahme an der Versteigerung ohne physische Präsenz der Beteiligten am Versteigerungsort (virtuelle öffentliche Versteigerung) oder
 
 3. an einem Versteigerungsort unter gleichzeitiger Möglichkeit zur Teilnahme im Wege elektronischer Kommunikation ohne physische Präsenz am Versteigerungsort (hybride öffentliche Versteigerung).
+
+Erfolgt die Versteigerung an einem Versteigerungsort (Satz 2 Nummer 1 oder 3), so muss dieser für die Versteigerung geeignet sein.
 
 (3) Unter allgemeiner Bezeichnung der zu versteigernden Sache sind öffentlich bekannt zu machen:
 
@@ -3586,6 +3949,11 @@ Schulden mehrere eine unteilbare Leistung, so haften sie als Gesamtschuldner.
 
 (2) Im Übrigen wirkt eine Tatsache, die nur in der Person eines der Gläubiger eintritt, nicht für und gegen die übrigen Gläubiger.
 
+## Titel 1: Kauf, Tausch
+
+
+Amtlicher Hinweis: Dieser Titel dient der Umsetzung der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 1999 zu bestimmten Aspekten des Verbrauchsgüterkaufs und der Garantien für Verbrauchsgüter (ABl. EG Nr. L 171 S. 12).
+
 ## Untertitel 1: Allgemeine Vorschriften
 
 ### § 433 — Vertragstypische Pflichten beim Kaufvertrag
@@ -3606,15 +3974,23 @@ Schulden mehrere eine unteilbare Leistung, so haften sie als Gesamtschuldner.
 
 3. mit dem vereinbarten Zubehör und den vereinbarten Anleitungen, einschließlich Montage- und Installationsanleitungen, übergeben wird.
 
+Zu der Beschaffenheit nach Satz 1 Nummer 1 gehören Art, Menge, Qualität, Funktionalität, Kompatibilität, Interoperabilität und sonstige Merkmale der Sache, für die die Parteien Anforderungen vereinbart haben.
+
 (3) Soweit nicht wirksam etwas anderes vereinbart wurde, entspricht die Sache den objektiven Anforderungen, wenn sie
 
 1. sich für die gewöhnliche Verwendung eignet,
 
-2. eine Beschaffenheit aufweist, die bei Sachen derselben Art üblich ist und die der Käufer erwarten kann unter Berücksichtigung a)der Art der Sache undb)der öffentlichen Äußerungen, die von dem Verkäufer oder einem anderen Glied der Vertragskette oder in deren Auftrag, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden, der Art der Sache und der öffentlichen Äußerungen, die von dem Verkäufer oder einem anderen Glied der Vertragskette oder in deren Auftrag, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden,
+2. eine Beschaffenheit aufweist, die bei Sachen derselben Art üblich ist und die der Käufer erwarten kann unter Berücksichtigung
+
+a) der Art der Sache und
+
+b) der öffentlichen Äußerungen, die von dem Verkäufer oder einem anderen Glied der Vertragskette oder in deren Auftrag, insbesondere in der Werbung oder auf dem Etikett, abgegeben wurden,
 
 3. der Beschaffenheit einer Probe oder eines Musters entspricht, die oder das der Verkäufer dem Käufer vor Vertragsschluss zur Verfügung gestellt hat, und
 
 4. mit dem Zubehör einschließlich der Verpackung, der Montage- oder Installationsanleitung sowie anderen Anleitungen übergeben wird, deren Erhalt der Käufer erwarten kann.
+
+Zu der üblichen Beschaffenheit nach Satz 1 Nummer 2 gehören Menge, Qualität und sonstige Merkmale der Sache, einschließlich ihrer Haltbarkeit, Reparierbarkeit, Funktionalität, Kompatibilität und Sicherheit. Der Verkäufer ist durch die in Satz 1 Nummer 2 Buchstabe b genannten öffentlichen Äußerungen nicht gebunden, wenn er sie nicht kannte und auch nicht kennen konnte, wenn die Äußerung im Zeitpunkt des Vertragsschlusses in derselben oder in gleichwertiger Weise berichtigt war oder wenn die Äußerung die Kaufentscheidung nicht beeinflussen konnte. In einem Kaufvertrag zwischen Unternehmern oder in einem Kaufvertrag zwischen Verbrauchern können die Unternehmer oder Verbraucher vereinbaren, dass Menge, Qualität oder eines oder mehrere der in Satz 2 genannten sonstigen Merkmale nicht zu der üblichen Beschaffenheit der Sache gehören.
 
 (4) Soweit eine Montage durchzuführen ist, entspricht die Sache den Montageanforderungen, wenn die Montage
 
@@ -3648,9 +4024,19 @@ Ist die Sache mangelhaft, kann der Käufer, wenn die Voraussetzungen der folgend
 
 (1) Die in § 437 Nr. 1 und 3 bezeichneten Ansprüche verjähren
 
-1. in 30 Jahren, wenn der Mangela)in einem dinglichen Recht eines Dritten, auf Grund dessen Herausgabe der Kaufsache verlangt werden kann, oder b)in einem sonstigen Recht, das im Grundbuch eingetragen ist, in einem dinglichen Recht eines Dritten, auf Grund dessen Herausgabe der Kaufsache verlangt werden kann, oder in einem sonstigen Recht, das im Grundbuch eingetragen ist, besteht,
+1. in 30 Jahren, wenn der Mangel
 
-2. in fünf Jahrena)bei einem Bauwerk und b)bei einer Sache, die entsprechend ihrer üblichen Verwendungsweise für ein Bauwerk verwendet worden ist und dessen Mangelhaftigkeit verursacht hat, und bei einem Bauwerk und bei einer Sache, die entsprechend ihrer üblichen Verwendungsweise für ein Bauwerk verwendet worden ist und dessen Mangelhaftigkeit verursacht hat, und
+a) in einem dinglichen Recht eines Dritten, auf Grund dessen Herausgabe der Kaufsache verlangt werden kann, oder
+
+b) in einem sonstigen Recht, das im Grundbuch eingetragen ist,
+
+besteht,
+
+2. in fünf Jahren
+
+a) bei einem Bauwerk und
+
+b) bei einer Sache, die entsprechend ihrer üblichen Verwendungsweise für ein Bauwerk verwendet worden ist und dessen Mangelhaftigkeit verursacht hat, und
 
 3. im Übrigen in zwei Jahren.
 
@@ -3712,7 +4098,7 @@ Wird eine Sache auf Grund eines Pfandrechts in einer öffentlichen Versteigerung
 
 ### § 445a — Rückgriff des Verkäufers
 
-(1) Der Verkäufer kann beim Verkauf einer neu hergestellten Sache von dem Verkäufer, der ihm die Sache verkauft hatte (Lieferant), Ersatz der Aufwendungen verlangen, die er im Verhältnis zum Käufer nach § 439 Absatz 2, 3 und 6 Satz 2 sowie nach § 475 Absatz 4 zu tragen hatte, wenn der vom Käufer geltend gemachte Mangel bereits beim Übergang der Gefahr auf den Verkäufer vorhanden war oder auf einer Verletzung der Aktualisierungspflicht gemäß § 475b Absatz 4 beruht.
+(1) Der Verkäufer kann beim Verkauf einer neu hergestellten Sache von dem Verkäufer, der ihm die Sache verkauft hatte (Lieferant), Ersatz der Aufwendungen verlangen, die er im Verhältnis zum Käufer nach § 439 Absatz 2, 3 und 6 Satz 2 sowie nach § 475 Absatz 5 zu tragen hatte, wenn der vom Käufer geltend gemachte Mangel bereits beim Übergang der Gefahr auf den Verkäufer vorhanden war oder auf einer Verletzung der Aktualisierungspflicht gemäß § 475b Absatz 4 beruht.
 
 (2) Für die in § 437 bezeichneten Rechte des Verkäufers gegen seinen Lieferanten bedarf es wegen des vom Käufer geltend gemachten Mangels der sonst erforderlichen Fristsetzung nicht, wenn der Verkäufer die verkaufte neu hergestellte Sache als Folge ihrer Mangelhaftigkeit zurücknehmen musste oder der Käufer den Kaufpreis gemindert hat.
 
@@ -3778,7 +4164,9 @@ Die Vorschriften dieses Untertitels über den Kauf von Grundstücken finden auf 
 
 1. § 433 Absatz 1 Satz 1 und § 475 Absatz 1 über die Übergabe der Kaufsache und die Leistungszeit sowie
 
-2. § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1, Absatz 4 bis 6 und die §§ 476 und 477 über die Rechte bei Mängeln.
+2. § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1 und Absatz 4 bis 7 sowie die §§ 476 und 477 über die Rechte bei Mängeln.
+
+An die Stelle der nach Satz 2 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a Untertitel 1.
 
 (2) Der Verkäufer trägt die Kosten der Begründung und Übertragung des Rechts.
 
@@ -3898,21 +4286,29 @@ Das Vorkaufsrecht ist nicht übertragbar und geht nicht auf die Erben des Berech
 
 (3) § 439 Absatz 6 ist mit der Maßgabe anzuwenden, dass Nutzungen nicht herauszugeben oder durch ihren Wert zu ersetzen sind. Die §§ 442, 445 und 447 Absatz 2 sind nicht anzuwenden.
 
-(4) Der Verbraucher kann von dem Unternehmer für Aufwendungen, die ihm im Rahmen der Nacherfüllung gemäß § 439 Absatz 2 und 3 entstehen und die vom Unternehmer zu tragen sind, Vorschuss verlangen.
+(4) Bevor der Unternehmer die Nacherfüllung gemäß § 439 durchführt, hat er den Verbraucher darüber zu informieren,
 
-(5) Der Unternehmer hat die Nacherfüllung innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher ihn über den Mangel unterrichtet hat, und ohne erhebliche Unannehmlichkeiten für den Verbraucher durchzuführen, wobei die Art der Ware sowie der Zweck, für den der Verbraucher die Ware benötigt, zu berücksichtigen sind.
+1. dass er das Wahlrecht nach § 439 Absatz 1 hat und
 
-(6) Im Fall des Rücktritts oder des Schadensersatzes statt der ganzen Leistung wegen eines Mangels der Ware ist § 346 mit der Maßgabe anzuwenden, dass der Unternehmer die Kosten der Rückgabe der Ware trägt. § 348 ist mit der Maßgabe anzuwenden, dass der Nachweis des Verbrauchers über die Rücksendung der Rückgewähr der Ware gleichsteht.
+2. dass sich bei einer Nacherfüllung durch Nachbesserung die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels nach § 475e Absatz 5 einmalig um zwölf Monate verlängert.
+
+(5) Der Verbraucher kann von dem Unternehmer für Aufwendungen, die ihm im Rahmen der Nacherfüllung gemäß § 439 Absatz 2 und 3 entstehen und die vom Unternehmer zu tragen sind, Vorschuss verlangen.
+
+(6) Der Unternehmer hat die Nacherfüllung innerhalb einer angemessenen Frist ab dem Zeitpunkt, zu dem der Verbraucher ihn über den Mangel unterrichtet hat, und ohne erhebliche Unannehmlichkeiten für den Verbraucher durchzuführen, wobei die Art der Ware sowie der Zweck, für den der Verbraucher die Ware benötigt, zu berücksichtigen sind. Der Unternehmer kann dem Verbraucher für die Dauer der Nachbesserung unentgeltlich eine Ersatzware zur Verfügung stellen. Dabei kann es sich auch um eine überholte Ware handeln. Bei der Nachlieferung darf der Unternehmer eine überholte Ware liefern, wenn der Verbraucher dies ausdrücklich verlangt hat.
+
+(7) Im Fall des Rücktritts oder des Schadensersatzes statt der ganzen Leistung wegen eines Mangels der Ware ist § 346 mit der Maßgabe anzuwenden, dass der Unternehmer die Kosten der Rückgabe der Ware trägt. § 348 ist mit der Maßgabe anzuwenden, dass der Nachweis des Verbrauchers über die Rücksendung der Rückgewähr der Ware gleichsteht.
 
 ### § 475a — Verbrauchsgüterkaufvertrag über digitale Produkte
 
-(1) Auf einen Verbrauchsgüterkaufvertrag, welcher einen körperlichen Datenträger zum Gegenstand hat, der ausschließlich als Träger digitaler Inhalte dient, sind § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1, Absatz 4 bis 6, die §§ 475b bis 475e und die §§ 476 und 477 über die Rechte bei Mängeln nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a Untertitel 1.
+(1) Auf einen Verbrauchsgüterkaufvertrag, welcher einen körperlichen Datenträger zum Gegenstand hat, der ausschließlich als Träger digitaler Inhalte dient, sind § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1, Absatz 4 bis 7 und die §§ 475b bis 475e, 476 und 477 über die Rechte bei Mängeln nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a Untertitel 1.
 
 (2) Auf einen Verbrauchsgüterkaufvertrag über eine Ware, die in einer Weise digitale Produkte enthält oder mit digitalen Produkten verbunden ist, dass die Ware ihre Funktionen auch ohne diese digitalen Produkte erfüllen kann, sind im Hinblick auf diejenigen Bestandteile des Vertrags, welche die digitalen Produkte betreffen, die folgenden Vorschriften nicht anzuwenden:
 
 1. § 433 Absatz 1 Satz 1 und § 475 Absatz 1 über die Übergabe der Kaufsache und die Leistungszeit sowie
 
-2. § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1, Absatz 4 bis 6, die §§ 475b bis 475e und die §§ 476 und 477 über die Rechte bei Mängeln.
+2. § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1, Absatz 4 bis 7 und die §§ 475b bis 475e, 476 und 477 über die Rechte bei Mängeln.
+
+An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a Untertitel 1.
 
 ### § 475b — Sachmangel einer Ware mit digitalen Elementen
 
@@ -3942,7 +4338,11 @@ Das Vorkaufsrecht ist nicht übertragbar und geht nicht auf die Erben des Berech
 
 1. den Montageanforderungen, wenn sie den Anforderungen des § 434 Absatz 4 entspricht, und
 
-2. den Installationsanforderungen, wenn die Installation a)der digitalen Elemente sachgemäß durchgeführt worden ist oderb)zwar unsachgemäß durchgeführt worden ist, dies jedoch weder auf einer unsachgemäßen Installation durch den Unternehmer noch auf einem Mangel der Anleitung beruht, die der Unternehmer oder derjenige übergeben hat, der die digitalen Elemente bereitgestellt hat. der digitalen Elemente sachgemäß durchgeführt worden ist oder zwar unsachgemäß durchgeführt worden ist, dies jedoch weder auf einer unsachgemäßen Installation durch den Unternehmer noch auf einem Mangel der Anleitung beruht, die der Unternehmer oder derjenige übergeben hat, der die digitalen Elemente bereitgestellt hat.
+2. den Installationsanforderungen, wenn die Installation
+
+a) der digitalen Elemente sachgemäß durchgeführt worden ist oder
+
+b) zwar unsachgemäß durchgeführt worden ist, dies jedoch weder auf einer unsachgemäßen Installation durch den Unternehmer noch auf einem Mangel der Anleitung beruht, die der Unternehmer oder derjenige übergeben hat, der die digitalen Elemente bereitgestellt hat.
 
 ### § 475c — Sachmangel einer Ware mit digitalen Elementen bei dauerhafter Bereitstellung der digitalen Elemente
 
@@ -3960,9 +4360,9 @@ Das Vorkaufsrecht ist nicht übertragbar und geht nicht auf die Erben des Berech
 
 3. der Mangel derart schwerwiegend ist, dass der sofortige Rücktritt gerechtfertigt ist,
 
-4. der Unternehmer die gemäß § 439 Absatz 1 oder 2 oder § 475 Absatz 5 ordnungsgemäße Nacherfüllung verweigert hat oder
+4. der Unternehmer die gemäß § 439 Absatz 1 oder 2 oder § 475 Absatz 6 ordnungsgemäße Nacherfüllung verweigert hat oder
 
-5. es nach den Umständen offensichtlich ist, dass der Unternehmer nicht gemäß § 439 Absatz 1 oder 2 oder § 475 Absatz 5 ordnungsgemäß nacherfüllen wird.
+5. es nach den Umständen offensichtlich ist, dass der Unternehmer nicht gemäß § 439 Absatz 1 oder 2 oder § 475 Absatz 6 ordnungsgemäß nacherfüllen wird.
 
 (2) Für einen Anspruch auf Schadensersatz wegen eines Mangels der Ware bedarf es der in § 281 Absatz 1 bestimmten Fristsetzung in den in Absatz 1 bestimmten Fällen nicht. § 281 Absatz 2 und § 440 sind nicht anzuwenden.
 
@@ -3975,6 +4375,8 @@ Das Vorkaufsrecht ist nicht übertragbar und geht nicht auf die Erben des Berech
 (3) Hat sich ein Mangel innerhalb der Verjährungsfrist gezeigt, so tritt die Verjährung nicht vor dem Ablauf von vier Monaten nach dem Zeitpunkt ein, in dem sich der Mangel erstmals gezeigt hat.
 
 (4) Hat der Verbraucher zur Nacherfüllung oder zur Erfüllung von Ansprüchen aus einer Garantie die Ware dem Unternehmer oder auf Veranlassung des Unternehmers einem Dritten übergeben, so tritt die Verjährung von Ansprüchen wegen des geltend gemachten Mangels nicht vor dem Ablauf von zwei Monaten nach dem Zeitpunkt ein, in dem die nachgebesserte oder ersetzte Ware dem Verbraucher übergeben wurde.
+
+(5) Wird Nacherfüllung gemäß § 439 durch Nachbesserung geleistet, verlängert sich die ursprüngliche Verjährungsfrist von Ansprüchen wegen eines Mangels einmalig um zwölf Monate.
 
 ### § 476 — Abweichende Vereinbarungen
 
@@ -4024,11 +4426,65 @@ Das Vorkaufsrecht ist nicht übertragbar und geht nicht auf die Erben des Berech
 
 (2) Die Garantieerklärung ist dem Verbraucher spätestens zum Zeitpunkt der Lieferung der Ware auf einem dauerhaften Datenträger zur Verfügung zu stellen.
 
-(3) Hat der Hersteller gegenüber dem Verbraucher eine Haltbarkeitsgarantie übernommen, so hat der Verbraucher gegen den Hersteller während des Zeitraums der Garantie mindestens einen Anspruch auf Nacherfüllung gemäß § 439 Absatz 2, 3, 5 und 6 Satz 2 und § 475 Absatz 3 Satz 1 und Absatz 5.
+(3) Hat der Hersteller gegenüber dem Verbraucher eine Haltbarkeitsgarantie übernommen, so hat der Verbraucher gegen den Hersteller während des Zeitraums der Garantie mindestens einen Anspruch auf Nacherfüllung gemäß § 439 Absatz 2, 3, 5 und 6 Satz 2 und § 475 Absatz 3 Satz 1 und Absatz 6.
 
 (4) Die Wirksamkeit der Garantieverpflichtung wird nicht dadurch berührt, dass eine der vorstehenden Anforderungen nicht erfüllt wird.
 
-## Untertitel 4: Tausch
+## Untertitel 4: Reparaturverpflichtung des Herstellers
+
+### § 479a — Anwendungsbereich
+
+Die Vorschriften dieses Untertitels gelten für Waren,
+
+1. die Produktgruppen angehören, die in Anhang II der Richtlinie (EU) 2024/1799 aufgeführt sind,
+
+2. die ein Verbraucher gekauft hat und
+
+3. für die dem Verbraucher die in § 437 genannten Rechte nicht zustehen.
+
+### § 479b — Reparaturverpflichtung
+
+(1) Der Hersteller einer Ware, die in den Anwendungsbereich des § 479a fällt, ist verpflichtet, die Ware auf Verlangen eines Verbrauchers zu reparieren. Der Hersteller hat die Reparatur gemäß Artikel 2 Nummer 20 der Verordnung (EU) 2024/1781 in der Fassung vom 13. Juni 2024 innerhalb eines angemessenen Zeitraums durchzuführen, sobald sich die Ware in seinem Besitz befindet oder er Zugang zu der Ware hat, und die Ware in einen Zustand zurückzuversetzen, in dem der vorgesehene Verwendungszweck erfüllt wird.
+
+(2) Der Anspruch nach Absatz 1 besteht, solange und soweit der Hersteller die Reparierbarkeit der Waren, einschließlich der Verfügbarkeit von Ersatzteilen, nach den in Anhang II der Richtlinie (EU) 2024/1799 aufgeführten Rechtsakten der Europäischen Union gewährleisten muss. Er besteht nicht, wenn die Reparatur tatsächlich oder rechtlich unmöglich ist. Der Hersteller darf die Reparatur nicht allein deshalb ablehnen, weil eine frühere Reparatur von anderen Reparaturbetrieben oder anderen Personen vorgenommen wurde.
+
+(3) Die Reparatur erfolgt entweder unentgeltlich oder gegen ein angemessenes Entgelt. Erfolgt die Reparatur entgeltlich, ist der Verbraucher verpflichtet, die reparierte Ware abzunehmen; die §§ 640 bis 642, 644 und 645 sind entsprechend anzuwenden.
+
+(4) Ist die Ware bei einer entgeltlichen Reparatur nach Erbringung der Reparaturleistung nicht in einen Zustand zurückversetzt, in dem der vorgesehene Verwendungszweck erfüllt wird, so kann der Verbraucher, wenn die Voraussetzungen der folgenden Vorschriften vorliegen und soweit nicht etwas anderes bestimmt ist,
+
+1. entsprechend § 635 Nacherfüllung verlangen,
+
+2. entsprechend § 637 die Reparatur selbst durchführen und Ersatz der erforderlichen Aufwendungen verlangen,
+
+3. entsprechend § 638 das Entgelt mindern und
+
+4. nach den §§ 280 und 281 Schadensersatz oder nach § 284 Ersatz vergeblicher Aufwendungen verlangen.
+
+In den Fällen des Satzes 1 Nummer 4 findet § 636 entsprechende Anwendung.
+
+### § 479c — Ersatzteile und Werkzeuge
+
+Der Hersteller hat die Ersatzteile und reparaturbezogenen Werkzeuge für die Reparatur seiner Waren zu einem angemessenen Preis anzubieten, der nicht von der Reparatur abschreckt.
+
+### § 479d — Information über die Reparaturverpflichtung und Angaben über Richtpreise
+
+(1) Solange Hersteller nach § 479b Absatz 1 zur Reparatur verpflichtet sind, haben sie Informationen über diese Reparaturleistungen in leicht zugänglicher, klarer und verständlicher Weise kostenlos bereitzustellen.
+
+(2) Hersteller sind verpflichtet, Verbrauchern auf einer frei zugänglichen Webseite Informationen über die Richtpreise zur Verfügung zu stellen, die für typische Reparaturen von Waren, die in den Anwendungsbereich des § 479a fallen, kalkuliert wurden. Die Geltung der Preisangabenverordnung bleibt von der Regelung in Satz 1 unberührt.
+
+### § 479e — Unzulässige Handlungen
+
+Die Hersteller dürfen keine Hardware- oder Softwaretechniken einsetzen, die die Reparatur von Waren, die in den Anwendungsbereich des § 479a fallen, behindern, es sei denn, dies ist durch legitime und objektive Faktoren wie den Schutz der Rechte des geistigen Eigentums gerechtfertigt. Die Hersteller dürfen insbesondere die Verwendung von Originalersatzteilen, gebrauchten Ersatzteilen, kompatiblen Ersatzteilen oder Ersatzteilen, die mittels 3-D-Druck hergestellt wurden, durch unabhängige Reparaturbetriebe nicht behindern, wenn diese Ersatzteile im Einklang mit der Rechtsordnung, beispielsweise mit den Anforderungen an die Produktsicherheit oder mit den Rechten des geistigen Eigentums, stehen.
+
+### § 479f — Hersteller mit Sitz außerhalb der Europäischen Union
+
+Hat der gemäß § 479b Absatz 1 zur Reparatur verpflichtete Hersteller seinen Sitz außerhalb der Europäischen Union, so treffen seinen Beauftragten in der Europäischen Union die Pflichten des Herstellers nach diesem Untertitel. Hat der Hersteller in der Europäischen Union keinen Beauftragten, so treffen den Importeur der betreffenden Ware diese Pflichten. Gibt es keinen Importeur, so treffen den Vertreiber der betreffenden Ware die Pflichten des Herstellers nach diesem Untertitel.
+
+### § 479g — Abweichende Vereinbarungen
+
+Auf eine Vereinbarung, die zum Nachteil des Verbrauchers von den Vorschriften dieses Untertitels abweicht, kann sich der Hersteller oder der nach § 479f Verpflichtete nicht berufen. Die Vorschriften dieses Untertitels sind auch anzuwenden, wenn sie durch anderweitige Gestaltungen umgangen werden.
+
+## Untertitel 5: Tausch
 
 ### § 480 — Tausch
 
@@ -4108,6 +4564,11 @@ Dem Verbraucher steht bei einem Teilzeit-Wohnrechtevertrag, einem Vertrag über 
 
 Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abgewichen werden. Die Vorschriften dieses Titels finden, soweit nicht ein anderes bestimmt ist, auch Anwendung, wenn sie durch anderweitige Gestaltungen umgangen werden.
 
+## Titel 3: Darlehensvertrag; Finanzierungshilfen und Ratenlieferungsverträge zwischen einem Unternehmer und einem Verbraucher
+
+
+Amtlicher Hinweis: Dieser Titel dient der Umsetzung der Richtlinie 87/102/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über den Verbraucherkredit (ABl. EG Nr. L 42 S. 48), zuletzt geändert durch die Richtlinie 98/7/EG des Europäischen Parlaments und des Rates vom 16. Februar 1998 zur Änderung der Richtlinie 87/102/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über den Verbraucherkredit (ABl. EG Nr. L 101 S. 17).
+
 ## Kapitel 1: Allgemeine Vorschriften
 
 ### § 488 — Vertragstypische Pflichten beim Darlehensvertrag
@@ -4152,19 +4613,15 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (1) Die Vorschriften dieses Kapitels gelten für Verbraucherdarlehensverträge, soweit nichts anderes bestimmt ist. Verbraucherdarlehensverträge sind Allgemein-Verbraucherdarlehensverträge und Immobiliar-Verbraucherdarlehensverträge.
 
-(2) Allgemein-Verbraucherdarlehensverträge sind entgeltliche Darlehensverträge zwischen einem Unternehmer als Darlehensgeber und einem Verbraucher als Darlehensnehmer. Keine Allgemein-Verbraucherdarlehensverträge sind Verträge,
+(2) Allgemein-Verbraucherdarlehensverträge sind Darlehensverträge zwischen einem Unternehmer als Darlehensgeber und einem Verbraucher als Darlehensnehmer. Keine Allgemein-Verbraucherdarlehensverträge sind Verträge,
 
-1. bei denen der Nettodarlehensbetrag (Artikel 247 § 3 Abs. 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche) weniger als 200 Euro beträgt,
+1. bei denen sich die Haftung des Darlehensnehmers auf eine dem Darlehensgeber zum Pfand übergebene Sache beschränkt,
 
-2. bei denen sich die Haftung des Darlehensnehmers auf eine dem Darlehensgeber zum Pfand übergebene Sache beschränkt,
+2. die von Arbeitgebern mit ihren Arbeitnehmern als Nebenleistung zum Arbeitsvertrag zu einem niedrigeren als dem marktüblichen effektiven Jahreszins (§ 16 der Preisangabenverordnung) abgeschlossen werden und anderen Personen nicht angeboten werden,
 
-3. bei denen der Darlehensnehmer das Darlehen binnen drei Monaten zurückzuzahlen hat und nur geringe Kosten vereinbart sind,
+3. die nur mit einem begrenzten Personenkreis auf Grund von Rechtsvorschriften in öffentlichem Interesse abgeschlossen werden, wenn im Vertrag für den Darlehensnehmer günstigere als marktübliche Bedingungen und höchstens der marktübliche Sollzinssatz vereinbart sind,
 
-4. die von Arbeitgebern mit ihren Arbeitnehmern als Nebenleistung zum Arbeitsvertrag zu einem niedrigeren als dem marktüblichen effektiven Jahreszins (§ 16 der Preisangabenverordnung) abgeschlossen werden und anderen Personen nicht angeboten werden,
-
-5. die nur mit einem begrenzten Personenkreis auf Grund von Rechtsvorschriften in öffentlichem Interesse abgeschlossen werden, wenn im Vertrag für den Darlehensnehmer günstigere als marktübliche Bedingungen und höchstens der marktübliche Sollzinssatz vereinbart sind,
-
-6. bei denen es sich um Immobiliar-Verbraucherdarlehensverträge oder Immobilienverzehrkreditverträge gemäß Absatz 3 handelt.
+4. die den in Absatz 3 Satz 1 Nummer 1 oder 2 beschriebenen Bezug zu einem Grundstück aufweisen oder bei denen es sich um Immobilienverzehrkreditverträge gemäß Absatz 3 Satz 4 handelt.
 
 (3) Immobiliar-Verbraucherdarlehensverträge sind entgeltliche Darlehensverträge zwischen einem Unternehmer als Darlehensgeber und einem Verbraucher als Darlehensnehmer, die
 
@@ -4172,7 +4629,15 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 2. für den Erwerb oder die Erhaltung des Eigentumsrechts an Grundstücken, an bestehenden oder zu errichtenden Gebäuden oder für den Erwerb oder die Erhaltung von grundstücksgleichen Rechten bestimmt sind.
 
-(4) § 358 Abs. 2 und 4 sowie die §§ 491a bis 495 und 505a bis 505e sind nicht auf Darlehensverträge anzuwenden, die in ein nach den Vorschriften der Zivilprozessordnung errichtetes gerichtliches Protokoll aufgenommen oder durch einen gerichtlichen Beschluss über das Zustandekommen und den Inhalt eines zwischen den Parteien geschlossenen Vergleichs festgestellt sind, wenn in das Protokoll oder den Beschluss der Sollzinssatz, die bei Abschluss des Vertrags in Rechnung gestellten Kosten des Darlehens sowie die Voraussetzungen aufgenommen worden sind, unter denen der Sollzinssatz oder die Kosten angepasst werden können.
+Keine Immobiliar-Verbraucherdarlehensverträge sind Verträge gemäß Absatz 2 Satz 2 Nummer 2. Auf Immobiliar-Verbraucherdarlehensverträge gemäß Absatz 2 Satz 2 Nummer 3 ist nur § 491a Absatz 4 und § 495 Absatz 4 anwendbar. Keine Immobiliar-Verbraucherdarlehensverträge sind Immobilienverzehrkreditverträge, bei denen der Kreditgeber
+
+1. pauschale oder regelmäßige Zahlungen leistet oder andere Formen der Kreditauszahlung vornimmt und im Gegenzug nur einen Betrag aus dem künftigen Erlös des Verkaufs einer Wohnimmobilie erhält oder ein Recht an einer Wohnimmobilie erwirbt und
+
+2. erst nach dem Tod des Verbrauchers eine Rückzahlung fordert, außer der Verbraucher verstößt gegen die Vertragsbestimmungen, was dem Kreditgeber erlaubt, den Vertrag zu kündigen.
+
+(4) § 358 Absatz 2 und 4 sowie die §§ 491a bis 495, 497a, 505a bis 505e und 511 sind nicht auf Darlehensverträge anzuwenden, die in ein nach den Vorschriften der Zivilprozessordnung errichtetes gerichtliches Protokoll aufgenommen oder durch einen gerichtlichen Beschluss über das Zustandekommen und den Inhalt eines zwischen den Parteien geschlossenen Vergleichs festgestellt sind, wenn in das Protokoll oder den Beschluss der Sollzinssatz, die bei Abschluss des Vertrags in Rechnung gestellten Kosten des Darlehens sowie die Voraussetzungen aufgenommen worden sind, unter denen der Sollzinssatz oder die Kosten angepasst werden können.
+
+(5) Die §§ 358, 359, 491a Absatz 3, 5, § 492 Absatz 1a, 3 Satz 2 und Absatz 8, die §§ 492a, 492b, 493 Absatz 7, die §§ 495, 496, 504, 505a bis 505e und 511 dieses Gesetzes sowie Artikel 247 § 6 Absatz 1 Satz 1 Nummer 11, 12, 14 bis 24 sowie § 8 Satz 1 und Artikel 247a § 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche sind nicht auf Allgemein-Verbraucherdarlehensverträge anzuwenden, die einen Darlehensvertrag, zu dessen Kündigung der Darlehensgeber wegen Zahlungsverzugs des Darlehensnehmers berechtigt ist, durch eine oder mehrere Rückzahlungsvereinbarungen ergänzen oder ersetzen, wenn durch die Rückzahlungsvereinbarung oder Rückzahlungsvereinbarungen voraussichtlich ein gerichtliches Verfahren aufgrund des Zahlungsverzugs vermieden wird und wenn der Darlehensnehmer nicht schlechter gestellt wird als durch den ursprünglichen Darlehensvertrag.
 
 ### § 491a — Vorvertragliche Informationspflichten bei Verbraucherdarlehensverträgen
 
@@ -4180,13 +4645,19 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (2) Der Darlehensnehmer kann vom Darlehensgeber einen Entwurf des Verbraucherdarlehensvertrags verlangen. Dies gilt nicht, solange der Darlehensgeber zum Vertragsabschluss nicht bereit ist. Unterbreitet der Darlehensgeber bei einem Immobiliar-Verbraucherdarlehensvertrag dem Darlehensnehmer ein Angebot oder einen bindenden Vorschlag für bestimmte Vertragsbestimmungen, so muss er dem Darlehensnehmer anbieten, einen Vertragsentwurf auszuhändigen oder zu übermitteln; besteht kein Widerrufsrecht nach § 495, ist der Darlehensgeber dazu verpflichtet, dem Darlehensnehmer einen Vertragsentwurf auszuhändigen oder zu übermitteln.
 
-(3) Der Darlehensgeber ist verpflichtet, dem Darlehensnehmer vor Abschluss eines Verbraucherdarlehensvertrags angemessene Erläuterungen zu geben, damit der Darlehensnehmer in die Lage versetzt wird, zu beurteilen, ob der Vertrag dem von ihm verfolgten Zweck und seinen Vermögensverhältnissen gerecht wird. Hierzu sind gegebenenfalls die vorvertraglichen Informationen gemäß Absatz 1, die Hauptmerkmale der vom Darlehensgeber angebotenen Verträge sowie ihre vertragstypischen Auswirkungen auf den Darlehensnehmer, einschließlich der Folgen bei Zahlungsverzug, zu erläutern. Werden mit einem Immobiliar-Verbraucherdarlehensvertrag Finanzprodukte oder -dienstleistungen im Paket angeboten, so muss dem Darlehensnehmer erläutert werden, ob sie gesondert gekündigt werden können und welche Folgen die Kündigung hat.
+(3) Der Darlehensgeber ist verpflichtet, dem Darlehensnehmer vor Abschluss eines Verbraucherdarlehensvertrags angemessene Erläuterungen zu geben, damit der Darlehensnehmer in die Lage versetzt wird, zu beurteilen, ob der Vertrag dem von ihm verfolgten Zweck und seinen Vermögensverhältnissen gerecht wird. Hierzu sind bei einem Allgemein-Verbraucherdarlehensvertrag stets und bei einem Immobiliar-Verbraucherdarlehensvertrag gegebenenfalls die vorvertraglichen Informationen gemäß Absatz 1, die Hauptmerkmale der vom Darlehensgeber angebotenen Verträge sowie ihre vertragstypischen Auswirkungen auf den Darlehensnehmer, einschließlich der Folgen bei Zahlungsverzug oder Zahlungsausfall, zu erläutern. Werden im Zusammenhang mit einem Verbraucherdarlehensvertrag weitere Leistungen im Paket angeboten, so muss dem Darlehensnehmer erläutert werden, ob sie gesondert gekündigt werden können und welche Folgen die Kündigung hat.
 
-(4) Bei einem Immobiliar-Verbraucherdarlehensvertrag entsprechend § 491 Absatz 2 Satz 2 Nummer 5 ist der Darlehensgeber verpflichtet, den Darlehensnehmer rechtzeitig vor Abgabe von dessen Vertragserklärung auf einem dauerhaften Datenträger über die Merkmale gemäß den Abschnitten 3, 4 und 13 des in Artikel 247 § 1 Absatz 2 Satz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Musters zu informieren. Artikel 247 § 1 Absatz 2 Satz 6 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche findet Anwendung.
+(4) Bei einem Immobiliar-Verbraucherdarlehensvertrag entsprechend § 491 Absatz 2 Satz 2 Nummer 3 ist der Darlehensgeber verpflichtet, den Darlehensnehmer rechtzeitig vor Abgabe von dessen Vertragserklärung auf einem dauerhaften Datenträger über die Merkmale gemäß den Abschnitten 3, 4 und 13 des in Artikel 247 § 1 Absatz 2 Satz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Musters zu informieren.
 
-### § 492 — Schriftform, Vertragsinhalt
+(5) Unbeschadet der Informationspflichten des Verantwortlichen gemäß der Verordnung (EU) 2016/679 ist der Darlehensgeber verpflichtet, den Darlehensnehmer klar und verständlich zu informieren, wenn das Angebot des Darlehensgebers auf Abschluss eines Allgemein-Verbraucherdarlehensvertrags oder ein dem Verbraucher übermittelter Entwurf für bestimmte Bedingungen eines solchen Vertrags auf Grundlage einer automatisierten Verarbeitung personenbezogener Daten personalisiert wurde.
 
-(1) Verbraucherdarlehensverträge sind, soweit nicht eine strengere Form vorgeschrieben ist, schriftlich abzuschließen. Der Schriftform ist genügt, wenn Antrag und Annahme durch die Vertragsparteien jeweils getrennt schriftlich erklärt werden. Die Erklärung des Darlehensgebers bedarf keiner Unterzeichnung, wenn sie mit Hilfe einer automatischen Einrichtung erstellt wird.
+> (+++ § 491a Abs. 4: Zur Anwendung vgl. § 491 +++)
+
+### § 492 — Form, Vertragsinhalt und Vertragsschluss
+
+(1) Wenn nicht eine strengere Form vorgeschrieben ist, bedürfen Allgemein-Verbraucherdarlehensverträge der Textform und Immobiliar-Verbraucherdarlehensverträge der Schriftform. Der Schriftform ist genügt, wenn Antrag und Annahme durch die Vertragsparteien jeweils getrennt schriftlich erklärt werden. Die Erklärung des Darlehensgebers bedarf keiner Unterzeichnung, wenn sie mit Hilfe einer automatischen Einrichtung erstellt wird.
+
+(1a) Bei Allgemein-Verbraucherdarlehensverträgen reicht es für den Vertragsschluss nicht aus, wenn die Erklärung des Darlehensnehmers über voreingestellte Optionen im Vertrag, wie insbesondere bereits mit einem Kreuz versehene Kästchen, erfolgt. Werden zum Abschluss eines Allgemein-Verbraucherdarlehensvertrags zu markierende Kästchen verwendet, muss der Darlehensnehmer vor der Abgabe seiner Vertragserklärung auf den Inhalt und Wesensgehalt der durch das Kästchen vermittelten Vereinbarung hingewiesen werden und mit seiner Erklärung eindeutig und unmissverständlich zu erkennen geben, dass er die Vereinbarung treffen will. Die Sätze 1 und 2 gelten auch für die Erklärung des Darlehensnehmers zum Abschluss eines Vertrags über weitere Leistungen, die dem Darlehensnehmer im Zusammenhang mit einem Allgemein-Verbraucherdarlehensvertrag angeboten werden.
 
 (2) Der Vertrag muss die für den Verbraucherdarlehensvertrag vorgeschriebenen Angaben nach Artikel 247 §§ 6 bis 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche enthalten.
 
@@ -4194,29 +4665,49 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (4) Die Absätze 1 und 2 gelten auch für die Vollmacht, die ein Darlehensnehmer zum Abschluss eines Verbraucherdarlehensvertrags erteilt. Satz 1 gilt nicht für die Prozessvollmacht und eine Vollmacht, die notariell beurkundet ist.
 
-(5) Erklärungen des Darlehensgebers, die dem Darlehensnehmer gegenüber nach Vertragsabschluss abzugeben sind, müssen auf einem dauerhaften Datenträger erfolgen.
+(5) Erklärungen des Darlehensgebers, die dem Darlehensnehmer gegenüber nach Vertragsabschluss abzugeben sind, müssen auf einem dauerhaften Datenträger erfolgen. Abweichend von Satz 1 müssen Erklärungen des Darlehensgebers eines Allgemein-Verbraucherdarlehensvertrags im Sinne von § 493 Absatz 3 und 7, § 499 Absatz 1 und 2, ebenso wie § 504 Absatz 1 Satz 1 und 3 auf Papier oder auf einem anderen im Darlehensvertrag benannten dauerhaften Datenträger abgegeben werden.
 
 (6) Enthält der Vertrag die Angaben nach Absatz 2 nicht oder nicht vollständig, können sie nach wirksamem Vertragsschluss oder in den Fällen des § 494 Absatz 2 Satz 1 nach Gültigwerden des Vertrags auf einem dauerhaften Datenträger nachgeholt werden. Hat das Fehlen von Angaben nach Absatz 2 zu Änderungen der Vertragsbedingungen gemäß § 494 Absatz 2 Satz 2 bis Absatz 6 geführt, kann die Nachholung der Angaben nur dadurch erfolgen, dass der Darlehensnehmer die nach § 494 Absatz 7 erforderliche Abschrift des Vertrags erhält. In den sonstigen Fällen muss der Darlehensnehmer spätestens im Zeitpunkt der Nachholung der Angaben eine der in § 356b Absatz 1 genannten Unterlagen erhalten. Mit der Nachholung der Angaben nach Absatz 2 ist der Darlehensnehmer auf einem dauerhaften Datenträger darauf hinzuweisen, dass die Widerrufsfrist von einem Monat nach Erhalt der nachgeholten Angaben beginnt.
 
 (7) Die Vereinbarung eines veränderlichen Sollzinssatzes, der sich nach einem Index oder Referenzzinssatz richtet, ist nur wirksam, wenn der Index oder Referenzzinssatz objektiv, eindeutig bestimmt und für Darlehensgeber und Darlehensnehmer verfügbar und überprüfbar ist.
 
+(8) Ein Unternehmer darf dem Verbraucher nicht, ohne dass der Verbraucher die Gewährung vorher angefordert und ihrer Erbringung ausdrücklich zugestimmt hat, Geldmittel zum Zwecke der Vereinbarung eines Allgemein-Verbraucherdarlehens zur Verfügung stellen. Erfolgt dennoch eine solche Gewährung, wird kein Anspruch gegen den Verbraucher als Leistungsempfänger begründet. Gesetzliche Ansprüche sind nicht ausgeschlossen, wenn die Leistung nicht für den Empfänger bestimmt war oder in der irrigen Vorstellung einer Anforderung und ausdrücklichen Zustimmung erfolgte und der Empfänger dies erkannt hat oder bei Anwendung der im Verkehr erforderlichen Sorgfalt hätte erkennen können.
+
+(9) Ein Allgemein-Verbraucherdarlehensvertrag ist nichtig, wenn zwischen dem vertraglichen effektiven Jahreszinssatz und dem zum Zeitpunkt der Zinsvereinbarung für vergleichbare Darlehen marktüblichen effektiven Jahreszinssatz ein auffälliges Missverhältnis besteht. Ein auffälliges Missverhältnis liegt in der Regel vor, wenn der vertragliche effektive Jahreszinssatz diesen marktüblichen effektiven Jahreszinssatz um 100 Prozent oder um zwölf Prozentpunkte überschreitet. Die zur Besicherung eines nach Satz 1 nichtigen Allgemein-Verbraucherdarlehensvertrages abgeschlossenen Sicherungsgeschäfte sind gleichfalls nichtig.
+
 ### § 492a — Kopplungsgeschäfte
 
-(1) Der Darlehensgeber darf den Abschluss eines Immobiliar-Verbraucherdarlehenvertrags unbeschadet des § 492b nicht davon abhängig machen, dass der Darlehensnehmer oder ein Dritter weitere Finanzprodukte oder -dienstleistungen erwirbt (Kopplungsgeschäft). Ist der Darlehensgeber zum Abschluss des Immobiliar-Verbraucherdarlehensvertrags bereit, ohne dass der Verbraucher weitere Finanzprodukte oder -dienstleistungen erwirbt, liegt ein Kopplungsgeschäft auch dann nicht vor, wenn die Bedingungen für den Immobiliar-Verbraucherdarlehensvertrag von denen abweichen, zu denen er zusammen mit den weiteren Finanzprodukten oder -dienstleistungen angeboten wird.
+(1) Der Darlehensgeber darf den Abschluss eines Verbraucherdarlehensvertrags unbeschadet des § 492b nicht davon abhängig machen, dass der Darlehensnehmer oder ein Dritter weitere Finanzprodukte oder -dienstleistungen erwirbt (Kopplungsgeschäft). Ist der Darlehensgeber zum Abschluss des Verbraucherdarlehensvertrags bereit, ohne dass der Verbraucher weitere Finanzprodukte oder -dienstleistungen erwirbt, liegt ein Kopplungsgeschäft auch dann nicht vor, wenn die Bedingungen für den Verbraucherdarlehensvertrag von denen abweichen, zu denen er zusammen mit den weiteren Finanzprodukten oder -dienstleistungen angeboten wird.
 
-(1a) Der Darlehensgeber darf den Abschluss eines Allgemein-Verbraucherdarlehensvertrags nicht davon abhängig machen, dass der Darlehensnehmer oder ein Dritter eine Restschuldversicherung abschließt. Ist der Darlehensgeber zum Abschluss des Allgemein-Verbraucherdarlehensvertrags bereit, ohne dass der Verbraucher eine Restschuldversicherung abschließt, liegt ein Kopplungsgeschäft auch dann nicht vor, wenn die Bedingungen für den Allgemein-Verbraucherdarlehensvertrag von denen abweichen, zu denen er zusammen mit der Restschuldversicherung angeboten wird.
-
-(2) Soweit ein Kopplungsgeschäft nach Absatz 1 oder Absatz 1a unzulässig ist, sind die mit dem Verbraucherdarlehensvertrag gekoppelten Geschäfte nichtig; die Wirksamkeit des Verbraucherdarlehensvertrags bleibt davon unberührt.
+(2) Soweit ein Kopplungsgeschäft nach Absatz 1 unzulässig ist, sind die mit dem Verbraucherdarlehensvertrag gekoppelten Geschäfte nichtig; die Wirksamkeit des Verbraucherdarlehensvertrags bleibt davon unberührt.
 
 ### § 492b — Zulässige Kopplungsgeschäfte
 
 (1) Ein Kopplungsgeschäft ist zulässig, wenn der Darlehensgeber den Abschluss eines Immobiliar-Verbraucherdarlehensvertrags davon abhängig macht, dass der Darlehensnehmer, ein Familienangehöriger des Darlehensnehmers oder beide zusammen
 
-1. ein Zahlungs- oder ein Sparkonto eröffnen, dessen einziger Zweck die Ansammlung von Kapital ist, um a)das Immobiliar-Verbraucherdarlehen zurückzuzahlen oder zu bedienen,b)die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen oderc)als zusätzliche Sicherheit für den Darlehensgeber für den Fall eines Zahlungsausfalls zu dienen; das Immobiliar-Verbraucherdarlehen zurückzuzahlen oder zu bedienen, die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen oder als zusätzliche Sicherheit für den Darlehensgeber für den Fall eines Zahlungsausfalls zu dienen;
+1. ein Zahlungs- oder ein Sparkonto eröffnen oder führen, dessen einziger Zweck die Ansammlung von Kapital ist, um
 
-2. ein Anlageprodukt oder ein privates Rentenprodukt erwerben oder behalten, das a)in erster Linie als Ruhestandseinkommen dient undb)bei Zahlungsausfall als zusätzliche Sicherheit für den Darlehensgeber dient oder das der Ansammlung von Kapital dient, um damit das Immobiliar-Verbraucherdarlehen zurückzuzahlen oder zu bedienen oder um damit die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen; in erster Linie als Ruhestandseinkommen dient und bei Zahlungsausfall als zusätzliche Sicherheit für den Darlehensgeber dient oder das der Ansammlung von Kapital dient, um damit das Immobiliar-Verbraucherdarlehen zurückzuzahlen oder zu bedienen oder um damit die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen;
+a) das Immobiliar-Verbraucherdarlehen zurückzuzahlen oder zu bedienen,
+
+b) die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen oder
+
+c) als zusätzliche Sicherheit für den Darlehensgeber für den Fall eines Zahlungsausfalls zu dienen;
+
+2. ein Anlageprodukt oder ein privates Rentenprodukt erwerben oder behalten, das
+
+a) in erster Linie als Ruhestandseinkommen dient und
+
+b) bei Zahlungsausfall als zusätzliche Sicherheit für den Darlehensgeber dient oder das der Ansammlung von Kapital dient, um damit das Immobiliar-Verbraucherdarlehen zurückzuzahlen oder zu bedienen oder um damit die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen;
 
 3. einen weiteren Darlehensvertrag abschließen, bei dem das zurückzuzahlende Kapital auf einem vertraglich festgelegten Prozentsatz des Werts der Immobilie beruht, die diese zum Zeitpunkt der Rückzahlung oder Rückzahlungen des Kapitals (Darlehensvertrag mit Wertbeteiligung) hat.
+
+(1a) Ein Kopplungsgeschäft ist zulässig, wenn der Darlehensgeber den Abschluss eines Allgemein-Verbraucherdarlehensvertrags davon abhängig macht, dass der Darlehensnehmer ein Zahlungs- oder ein Sparkonto eröffnet oder führt, dessen einziger Zweck die Ansammlung von Kapital ist, um
+
+1. das Allgemein-Verbraucherdarlehen zurückzuzahlen oder zu bedienen,
+
+2. die erforderlichen Mittel für die Gewährung des Darlehens bereitzustellen oder
+
+3. als zusätzliche Sicherheit für den Darlehensgeber für den Fall eines Zahlungsausfalls zu dienen.
 
 (2) Ein Kopplungsgeschäft ist zulässig, wenn der Darlehensgeber den Abschluss eines Immobiliar-Verbraucherdarlehensvertrags davon abhängig macht, dass der Darlehensnehmer im Zusammenhang mit dem Immobiliar-Verbraucherdarlehensvertrag eine einschlägige Versicherung abschließt und dem Darlehensnehmer gestattet ist, diese Versicherung auch bei einem anderen als bei dem vom Darlehensgeber bevorzugten Anbieter abzuschließen.
 
@@ -4240,6 +4731,8 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 4. ist so lange in regelmäßigen Abständen zu erteilen, bis die Differenz von 20 Prozent wieder unterschritten wird.
 
+Die Sätze 1 und 2 sind entsprechend anzuwenden, wenn ein Immobiliar-Verbraucherdarlehensvertrag in der Währung des Mitgliedstaats der Europäischen Union, in dem der Darlehensnehmer bei Vertragsschluss seinen Wohnsitz hat, geschlossen wurde und der Darlehensnehmer zum Zeitpunkt der maßgeblichen Kreditwürdigkeitsprüfung in einer anderen Währung überwiegend sein Einkommen bezieht oder Vermögenswerte hält, aus denen das Darlehen zurückgezahlt werden soll.
+
 (5) Wenn der Darlehensnehmer eines Immobiliar-Verbraucherdarlehensvertrags dem Darlehensgeber mitteilt, dass er eine vorzeitige Rückzahlung des Darlehens beabsichtigt, ist der Darlehensgeber verpflichtet, ihm unverzüglich die für die Prüfung dieser Möglichkeit erforderlichen Informationen auf einem dauerhaften Datenträger zu übermitteln. Diese Informationen müssen insbesondere folgende Angaben enthalten:
 
 1. Auskunft über die Zulässigkeit der vorzeitigen Rückzahlung,
@@ -4248,19 +4741,21 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 3. gegebenenfalls die Höhe einer Vorfälligkeitsentschädigung.
 
+Soweit sich die Informationen auf Annahmen stützen, müssen diese nachvollziehbar und sachlich gerechtfertigt sein und als solche dem Darlehensnehmer gegenüber offengelegt werden.
+
 (6) Wurden Forderungen aus dem Darlehensvertrag abgetreten, treffen die Pflichten aus den Absätzen 1 bis 5 auch den neuen Gläubiger, wenn nicht der bisherige Darlehensgeber mit dem neuen Gläubiger vereinbart hat, dass im Verhältnis zum Darlehensnehmer weiterhin allein der bisherige Darlehensgeber auftritt.
 
 (7) Der Darlehensgeber übermittelt dem Darlehensnehmer vor der Änderung der Bestimmungen des Verbraucherdarlehensvertrags die folgenden Informationen:
 
-1. eine klare Beschreibung a)der vorgeschlagenen Änderungen,b)soweit zutreffend, der Notwendigkeit der Zustimmung des Darlehensnehmers zu den Änderungen nach Buchstabe a undc)soweit zutreffend, der gesetzlich eingeführten Änderungen, die den Änderungen nach Buchstabe a zugrunde liegen, der vorgeschlagenen Änderungen, soweit zutreffend, der Notwendigkeit der Zustimmung des Darlehensnehmers zu den Änderungen nach Buchstabe a und soweit zutreffend, der gesetzlich eingeführten Änderungen, die den Änderungen nach Buchstabe a zugrunde liegen,
+1. entweder eine klare Beschreibung der vorgeschlagenen oder beabsichtigten Änderungen und gegebenenfalls des Erfordernisses der Zustimmung, wenn die Änderungen der Zustimmung des Darlehensnehmers bedürfen, oder eine Erläuterung der Änderungen, die sich aufgrund der Änderung der Gesetze ergeben werden,
 
-2. den zeitlichen Rahmen, der für die Umsetzung der Änderungen nach Nummer 1 Buchstabe a vorgesehen ist, und
+2. den zeitlichen Rahmen, der für die Umsetzung der Änderungen nach Nummer 1 vorgesehen ist, und
 
-3. die Möglichkeiten, die dem Darlehensnehmer zur Verfügung stehen, um gegen die Änderungen nach Nummer 1 Buchstabe a Beschwerde einzulegen, die Frist für die Einlegung der Beschwerde sowie die Bezeichnung und Anschrift der zuständigen Behörde, bei der die Beschwerde eingereicht werden kann.
+3. die Möglichkeiten, die dem Darlehensnehmer zur Verfügung stehen, um gegen die Änderungen nach Nummer 1 Beschwerde einzulegen, die Frist für die Einlegung der Beschwerde sowie die Bezeichnung und Anschrift der zuständigen Behörde, bei der die Beschwerde eingereicht werden kann.
 
 ### § 494 — Rechtsfolgen von Formmängeln
 
-(1) Der Verbraucherdarlehensvertrag und die auf Abschluss eines solchen Vertrags vom Verbraucher erteilte Vollmacht sind nichtig, wenn die Schriftform insgesamt nicht eingehalten ist oder wenn eine der in Artikel 247 §§ 6 und 10 bis 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche für den Verbraucherdarlehensvertrag vorgeschriebenen Angaben fehlt.
+(1) Der Verbraucherdarlehensvertrag und die auf Abschluss eines solchen Vertrags vom Verbraucher erteilte Vollmacht sind nichtig, wenn die vorgeschriebene Form insgesamt nicht eingehalten ist oder wenn eine der in Artikel 247 §§ 6 und 11 bis 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche für den Verbraucherdarlehensvertrag vorgeschriebenen Angaben fehlt.
 
 (2) Ungeachtet eines Mangels nach Absatz 1 wird der Verbraucherdarlehensvertrag gültig, soweit der Darlehensnehmer das Darlehen empfängt oder in Anspruch nimmt. Jedoch ermäßigt sich der dem Verbraucherdarlehensvertrag zugrunde gelegte Sollzinssatz auf den gesetzlichen Zinssatz, wenn die Angabe des Sollzinssatzes, des effektiven Jahreszinses oder des Gesamtbetrags fehlt.
 
@@ -4280,19 +4775,23 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (2) Ein Widerrufsrecht besteht nicht bei Darlehensverträgen,
 
-1. die einen Darlehensvertrag, zu dessen Kündigung der Darlehensgeber wegen Zahlungsverzugs des Darlehensnehmers berechtigt ist, durch Rückzahlungsvereinbarungen ergänzen oder ersetzen, wenn dadurch ein gerichtliches Verfahren vermieden wird und wenn der Gesamtbetrag (Artikel 247 § 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche) geringer ist als die Restschuld des ursprünglichen Vertrags,
+1. die einen Immobiliar-Verbraucherdarlehensvertrag, zu dessen Kündigung der Darlehensgeber wegen Zahlungsverzugs des Darlehensnehmers berechtigt ist, durch Rückzahlungsvereinbarungen ergänzen oder ersetzen, wenn dadurch ein gerichtliches Verfahren vermieden wird und wenn der Gesamtbetrag (Artikel 247 § 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche) geringer ist als die Restschuld des ursprünglichen Vertrags,
 
-2. die notariell zu beurkunden sind, wenn der Notar bestätigt, dass die Rechte des Darlehensnehmers aus den §§ 491a und 492 gewahrt sind, oder
+2. die notariell zu beurkunden sind, wenn der Notar bestätigt, dass die Rechte des Darlehensnehmers aus § 491a Absatz 1 und 2 sowie aus § 492 Absatz 1, 2 und 3 gewahrt sind, oder
 
-3. die § 504 Abs. 2 oder § 505 entsprechen.
+3. die § 505 entsprechen.
 
 (3) Bei Immobiliar-Verbraucherdarlehensverträgen ist dem Darlehensnehmer in den Fällen des Absatzes 2 vor Vertragsschluss eine Bedenkzeit von zumindest sieben Tagen einzuräumen. Während des Laufs der Frist ist der Darlehensgeber an sein Angebot gebunden. Die Bedenkzeit beginnt mit der Aushändigung des Vertragsangebots an den Darlehensnehmer.
+
+(4) Bei Immobiliar-Verbraucherdarlehensverträgen entsprechend § 491 Absatz 2 Satz 2 Nummer 3, die im Fernabsatz oder außerhalb von Geschäftsräumen abgeschlossen werden, richtet sich das Widerrufsrecht nach § 312g. Die Widerrufsfrist beginnt nicht, bevor der Unternehmer den Verbraucher über die Merkmale gemäß den Abschnitten 3, 4 und 13 des in Artikel 247 § 1 Absatz 2 Satz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Musters und entsprechend Artikel 246b § 1 Absatz 1 Nummer 16 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche unterrichtet hat.
+
+> (+++ § 495 Abs. 4: Zur Anwendung vgl. § 491 +++)
 
 ### § 496 — Einwendungsverzicht, Wechsel- und Scheckverbot
 
 (1) Eine Vereinbarung, durch die der Darlehensnehmer auf das Recht verzichtet, Einwendungen, die ihm gegenüber dem Darlehensgeber zustehen, gemäß § 404 einem Abtretungsgläubiger entgegenzusetzen oder eine ihm gegen den Darlehensgeber zustehende Forderung gemäß § 406 auch dem Abtretungsgläubiger gegenüber aufzurechnen, ist unwirksam.
 
-(2) Wird eine Forderung des Darlehensgebers aus einem Verbraucherdarlehensvertrag an einen Dritten abgetreten oder findet in der Person des Darlehensgebers ein Wechsel statt, ist der Darlehensnehmer unverzüglich darüber sowie über die Kontaktdaten des neuen Gläubigers nach Artikel 246b § 1 Absatz 1 Nummer 1, 3 und 4 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu unterrichten. Die Unterrichtung ist bei Abtretungen entbehrlich, wenn der bisherige Darlehensgeber mit dem neuen Gläubiger vereinbart hat, dass im Verhältnis zum Darlehensnehmer weiterhin allein der bisherige Darlehensgeber auftritt. Fallen die Voraussetzungen des Satzes 2 fort, ist die Unterrichtung unverzüglich nachzuholen.
+(2) Wird eine Forderung des Darlehensgebers aus einem Verbraucherdarlehensvertrag an einen Dritten abgetreten oder findet in der Person des Darlehensgebers ein Wechsel statt, ist der Darlehensnehmer unverzüglich vom bisherigen Darlehensgeber darüber sowie über die Kontaktdaten des neuen Gläubigers nach Artikel 246b § 1 Absatz 1 Nummer 1, 2 und 4 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu unterrichten. Die Unterrichtung ist bei Abtretungen entbehrlich, wenn der bisherige Darlehensgeber mit dem neuen Gläubiger vereinbart hat, dass im Verhältnis zum Darlehensnehmer weiterhin allein der bisherige Darlehensgeber auftritt. Fallen die Voraussetzungen des Satzes 2 fort, ist die Unterrichtung unverzüglich nachzuholen.
 
 (3) Der Darlehensnehmer darf nicht verpflichtet werden, für die Ansprüche des Darlehensgebers aus dem Verbraucherdarlehensvertrag eine Wechselverbindlichkeit einzugehen. Der Darlehensgeber darf vom Darlehensnehmer zur Sicherung seiner Ansprüche aus dem Verbraucherdarlehensvertrag einen Scheck nicht entgegennehmen. Der Darlehensnehmer kann vom Darlehensgeber jederzeit die Herausgabe eines Wechsels oder Schecks, der entgegen Satz 1 oder 2 begeben worden ist, verlangen. Der Darlehensgeber haftet für jeden Schaden, der dem Darlehensnehmer aus einer solchen Wechsel- oder Scheckbegebung entsteht.
 
@@ -4306,13 +4805,45 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (4) Bei Immobiliar-Verbraucherdarlehensverträgen beträgt der Verzugszinssatz abweichend von Absatz 1 für das Jahr 2,5 Prozentpunkte über dem Basiszinssatz. Die Absätze 2 und 3 Satz 1, 2, 4 und 5 sind auf Immobiliar-Verbraucherdarlehensverträge nicht anzuwenden.
 
+### § 497a — Zahlungsrückstände und Nachsichtsmaßnahmen bei Allgemein-Verbraucherdarlehen
+
+(1) Der Darlehensgeber ist verpflichtet, den Darlehensnehmer eines Allgemein-Verbraucherdarlehensvertrags, der Schwierigkeiten bei der Erfüllung seiner finanziellen Verpflichtungen hat, an Schuldnerberatungsdienste nach dem Gesetz über den Zugang zu Schuldnerberatungsdiensten für Verbraucher zu verweisen, die für den Darlehensnehmer leicht zugänglich sind.
+
+(2) Der Darlehensgeber muss, sofern angebracht, angemessene Nachsicht walten lassen, bevor er ein Zwangsvollstreckungsverfahren zur Durchsetzung seiner Ansprüche im Zusammenhang mit einem Allgemein-Verbraucherdarlehensvertrag einleitet. Die gegebenenfalls zu ergreifenden Maßnahmen der Nachsicht müssen unter anderem den individuellen Umständen des jeweiligen Darlehensnehmers Rechnung tragen. Sie können unter anderem aus einer vollständigen oder anteiligen Umschuldung des Darlehens bestehen und umfassen eine Änderung der Bedingungen des Darlehensvertrags, die unter anderem Folgendes umfassen kann:
+
+1. eine Verlängerung der Laufzeit des Darlehensvertrags,
+
+2. eine Änderung der Art des Darlehensvertrags,
+
+3. einen Zahlungsaufschub für alle oder einen Teil der Rückzahlungsraten in einem bestimmten Zeitraum,
+
+4. eine Herabsetzung des Sollzinssatzes,
+
+5. ein Angebot einer Zahlungsunterbrechung,
+
+6. Teilrückzahlungen,
+
+7. Währungsumrechnungen,
+
+8. einen Teilerlass und eine Schuldenkonsolidierung.
+
+(3) Werden die Bedingungen eines fortbestehenden Allgemein-Verbraucherdarlehensvertrags gemäß Absatz 2 Satz 3 geändert, ist § 505a nicht anzuwenden, wenn keine deutliche Erhöhung des Gesamtbetrags vorliegt.
+
+(4) Der Darlehensgeber ist, außer in begründeten Fällen, nicht verpflichtet, wiederholt Maßnahmen der Nachsicht nach Absatz 2 anzubieten.
+
 ### § 498 — Gesamtfälligstellung bei Teilzahlungsdarlehen
 
 (1) Der Darlehensgeber kann den Verbraucherdarlehensvertrag bei einem Darlehen, das in Teilzahlungen zu tilgen ist, wegen Zahlungsverzugs des Darlehensnehmers nur dann kündigen, wenn
 
-1. der Darlehensnehmer a)mit mindestens zwei aufeinander folgenden Teilzahlungen ganz oder teilweise in Verzug ist,b)bei einer Vertragslaufzeit bis zu drei Jahren mit mindestens 10 Prozent oder bei einer Vertragslaufzeit von mehr als drei Jahren mit mindestens 5 Prozent des Nennbetrags des Darlehens in Verzug ist und mit mindestens zwei aufeinander folgenden Teilzahlungen ganz oder teilweise in Verzug ist, bei einer Vertragslaufzeit bis zu drei Jahren mit mindestens 10 Prozent oder bei einer Vertragslaufzeit von mehr als drei Jahren mit mindestens 5 Prozent des Nennbetrags des Darlehens in Verzug ist und
+1. der Darlehensnehmer
+
+a) mit mindestens zwei aufeinander folgenden Teilzahlungen ganz oder teilweise in Verzug ist,
+
+b) bei einer Vertragslaufzeit bis zu drei Jahren mit mindestens 10 Prozent oder bei einer Vertragslaufzeit von mehr als drei Jahren mit mindestens 5 Prozent des Nennbetrags des Darlehens in Verzug ist und
 
 2. der Darlehensgeber dem Darlehensnehmer erfolglos eine zweiwöchige Frist zur Zahlung des rückständigen Betrags mit der Erklärung gesetzt hat, dass er bei Nichtzahlung innerhalb der Frist die gesamte Restschuld verlange.
+
+Der Darlehensgeber soll dem Darlehensnehmer spätestens mit der Fristsetzung ein Gespräch über die Möglichkeiten einer einverständlichen Regelung anbieten. Ist der Darlehensgeber dem Darlehensnehmer nach § 497a Absatz 2 bis 4 zur Nachsicht verpflichtet, hat er die Nachsichtsmaßnahme spätestens mit der Fristsetzung anzubieten.
 
 (2) Bei einem Immobiliar-Verbraucherdarlehensvertrag muss der Darlehensnehmer abweichend von Absatz 1 Satz 1 Nummer 1 Buchstabe b mit mindestens 2,5 Prozent des Nennbetrags des Darlehens in Verzug sein.
 
@@ -4328,13 +4859,13 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (1) Der Darlehensnehmer kann einen Allgemein-Verbraucherdarlehensvertrag, bei dem eine Zeit für die Rückzahlung nicht bestimmt ist, ganz oder teilweise kündigen, ohne eine Frist einzuhalten. Eine Vereinbarung über eine Kündigungsfrist von mehr als einem Monat ist unwirksam.
 
-(2) Der Darlehensnehmer kann seine Verbindlichkeiten aus einem Verbraucherdarlehensvertrag jederzeit ganz oder teilweise vorzeitig erfüllen. Abweichend von Satz 1 kann der Darlehensnehmer eines Immobiliar-Verbraucherdarlehensvertrags, für den ein gebundener Sollzinssatz vereinbart wurde, seine Verbindlichkeiten im Zeitraum der Sollzinsbindung nur dann ganz oder teilweise vorzeitig erfüllen, wenn hierfür ein berechtigtes Interesse des Darlehensnehmers besteht.
+(2) Der Darlehensnehmer kann seine Verbindlichkeiten aus einem Verbraucherdarlehensvertrag jederzeit ganz oder teilweise vorzeitig erfüllen. Abweichend von Satz 1 kann der Darlehensnehmer eines Immobiliar-Verbraucherdarlehensvertrags, für den ein gebundener Sollzinssatz vereinbart wurde, seine Verbindlichkeiten im Zeitraum der Sollzinsbindung nur dann ganz oder teilweise vorzeitig erfüllen, wenn hierfür ein berechtigtes Interesse des Darlehensnehmers besteht. Liegen die Voraussetzungen für die vorzeitige Rückzahlung vor, findet § 490 Absatz 2 keine Anwendung.
 
 ### § 501 — Kostenermäßigung bei vorzeitiger Rückzahlung und bei Kündigung
 
-(1) Soweit der Darlehensnehmer seine Verbindlichkeiten aus einem Verbraucherdarlehensvertrag nach § 500 Absatz 2 vorzeitig erfüllt, ermäßigen sich die Gesamtkosten des Kredits um die Zinsen und die Kosten entsprechend der verbleibenden Laufzeit des Vertrags.
+(1) Soweit der Darlehensnehmer seine Verbindlichkeiten aus einem Verbraucherdarlehensvertrag nach § 500 Absatz 2 vorzeitig erfüllt, ermäßigen sich die Gesamtkosten des Darlehens entsprechend der verbleibenden Laufzeit des Vertrags. Bei der Berechnung der Ermäßigung werden neben den Zinsen nur Kosten berücksichtigt, die dem Darlehensnehmer vom Darlehensgeber auferlegt werden.
 
-(2) Soweit die Restschuld eines Verbraucherdarlehens vor der vereinbarten Zeit durch Kündigung fällig wird, ermäßigen sich die Gesamtkosten des Kredits um die Zinsen und die sonstigen laufzeitabhängigen Kosten, die bei gestaffelter Berechnung auf die Zeit nach der Fälligkeit entfallen.
+(2) Soweit die Restschuld eines Verbraucherdarlehens vor der vereinbarten Zeit durch Kündigung fällig wird, ermäßigen sich die Gesamtkosten des Darlehens um die Zinsen und die sonstigen laufzeitabhängigen Kosten, die bei gestaffelter Berechnung auf die Zeit nach der Fälligkeit entfallen.
 
 ### § 502 — Vorfälligkeitsentschädigung
 
@@ -4342,7 +4873,7 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 (2) Der Anspruch auf Vorfälligkeitsentschädigung ist ausgeschlossen, wenn
 
-1. die Rückzahlung aus den Mitteln einer Versicherung bewirkt wird, die auf Grund einer entsprechenden Verpflichtung im Darlehensvertrag abgeschlossen wurde, um die Rückzahlung zu sichern, oder
+1. die Rückzahlung aus den Mitteln einer Versicherung bewirkt wird, die vereinbarungsgemäß abgeschlossen wurde, um die Rückzahlung zu sichern, oder
 
 2. im Vertrag die Angaben über die Laufzeit des Vertrags, das Kündigungsrecht des Darlehensnehmers oder die Berechnung der Vorfälligkeitsentschädigung unzureichend sind.
 
@@ -4360,33 +4891,35 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 ### § 504 — Eingeräumte Überziehungsmöglichkeit
 
-(1) Ist ein Verbraucherdarlehen in der Weise gewährt, dass der Darlehensgeber in einem Vertragsverhältnis über ein laufendes Konto dem Darlehensnehmer das Recht einräumt, sein Konto in bestimmter Höhe zu überziehen (Überziehungsmöglichkeit), hat der Darlehensgeber den Darlehensnehmer in regelmäßigen Zeitabständen über die Angaben zu unterrichten, die sich aus Artikel 247 § 16 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergeben. Ein Anspruch auf Vorfälligkeitsentschädigung aus § 502 ist ausgeschlossen. § 493 Abs. 3 ist nur bei einer Erhöhung des Sollzinssatzes anzuwenden und gilt entsprechend bei einer Erhöhung der vereinbarten sonstigen Kosten. § 499 Abs. 1 ist nicht anzuwenden.
+(1) Ist ein Verbraucherdarlehen in der Weise gewährt, dass der Darlehensgeber in einem Vertragsverhältnis über ein laufendes Konto dem Darlehensnehmer das Recht einräumt, sein Konto in bestimmter Höhe zu überziehen (Überziehungsmöglichkeit), hat der Darlehensgeber den Darlehensnehmer in regelmäßigen Zeitabständen, jedoch mindestens einmal im Monat, über die Angaben zu unterrichten, die sich aus Artikel 247 § 16 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergeben. Ein Anspruch auf Vorfälligkeitsentschädigung aus § 502 ist ausgeschlossen. § 493 Abs. 3 ist nur bei einer Erhöhung des Sollzinssatzes anzuwenden und gilt entsprechend bei einer Erhöhung der vereinbarten sonstigen Kosten.
 
-(2) Ist in einer Überziehungsmöglichkeit in Form des Allgemein-Verbraucherdarlehensvertrags vereinbart, dass nach der Auszahlung die Laufzeit höchstens drei Monate beträgt oder der Darlehensgeber kündigen kann, ohne eine Frist einzuhalten, sind § 491a Abs. 3, § 493 Absatz 7, die §§ 495, 499 Abs. 2 und § 500 Abs. 1 Satz 2 nicht anzuwenden. § 492 Abs. 1 ist nicht anzuwenden, wenn außer den Sollzinsen keine weiteren laufenden Kosten vereinbart sind, die Sollzinsen nicht in kürzeren Zeiträumen als drei Monaten fällig werden und der Darlehensgeber dem Darlehensnehmer den Vertragsinhalt spätestens unverzüglich nach Vertragsabschluss auf einem dauerhaften Datenträger mitteilt.
+(2) Der Darlehensgeber hat den Darlehensnehmer nach einer Kündigung oder Teilkündigung der Überziehungsmöglichkeit, mindestens 30 Tage bevor die Kündigung oder Teilkündigung wirksam wird, in der vereinbarten Weise über die aufgrund der Kündigung eintretende Beendigung oder Kürzung der Überziehungsmöglichkeit zu informieren. Hat der Darlehensnehmer die gekündigte Überziehungsmöglichkeit vor deren Beendigung oder Kürzung in Anspruch genommen, so muss der Darlehensgeber ihm vor Einleitung eines Zwangsvollstreckungsverfahrens anbieten, den in Anspruch genommenen Betrag im Umfang der erklärten Kündigung ohne zusätzliche Kosten zu dem für die Überziehungsmöglichkeit geltenden Sollzinssatz in zwölf gleichen Monatsraten zurückzuzahlen, es sei denn, der Darlehensnehmer entscheidet sich für eine frühere Rückzahlung.
 
 ### § 504a — Beratungspflicht bei Inanspruchnahme der Überziehungsmöglichkeit
 
 (1) Der Darlehensgeber hat dem Darlehensnehmer eine Beratung gemäß Absatz 2 anzubieten, wenn der Darlehensnehmer eine ihm eingeräumte Überziehungsmöglichkeit ununterbrochen über einen Zeitraum von sechs Monaten und durchschnittlich in Höhe eines Betrags in Anspruch genommen hat, der 75 Prozent des vereinbarten Höchstbetrags übersteigt. Wenn der Rechnungsabschluss für das laufende Konto vierteljährlich erfolgt, ist der maßgebliche Zeitpunkt für das Vorliegen der Voraussetzungen nach Satz 1 der jeweilige Rechnungsabschluss. Das Beratungsangebot ist dem Darlehensnehmer in Textform auf dem Kommunikationsweg zu unterbreiten, der für den Kontakt mit dem Darlehensnehmer üblicherweise genutzt wird. Das Beratungsangebot ist zu dokumentieren.
 
-(2) Nimmt der Darlehensnehmer das Angebot an, ist eine Beratung zu möglichen kostengünstigen Alternativen zur Inanspruchnahme der Überziehungsmöglichkeit und zu möglichen Konsequenzen einer weiteren Überziehung des laufenden Kontos durchzuführen sowie gegebenenfalls auf geeignete Beratungseinrichtungen hinzuweisen. Die Beratung hat in Form eines persönlichen Gesprächs zu erfolgen. Für dieses können auch Fernkommunikationsmittel genutzt werden. Der Ort und die Zeit des Beratungsgesprächs sind zu dokumentieren.
+(2) Nimmt der Darlehensnehmer das Angebot an, ist eine Beratung zu möglichen kostengünstigen Alternativen zur Inanspruchnahme der Überziehungsmöglichkeit und zu möglichen Konsequenzen einer weiteren Überziehung des laufenden Kontos durchzuführen sowie auf die Schuldnerberatungsdienste nach dem Gesetz über den Zugang zu Schuldnerberatungsdiensten für Verbraucher hinzuweisen. Die Beratung hat in Form eines persönlichen Gesprächs zu erfolgen. Für dieses können auch Fernkommunikationsmittel genutzt werden. Der Ort und die Zeit des Beratungsgesprächs sind zu dokumentieren.
 
 (3) Nimmt der Darlehensnehmer das Beratungsangebot nicht an oder wird ein Vertrag über ein geeignetes kostengünstigeres Finanzprodukt nicht geschlossen, hat der Darlehensgeber das Beratungsangebot bei erneutem Vorliegen der Voraussetzungen nach Absatz 1 zu wiederholen. Dies gilt nicht, wenn der Darlehensnehmer ausdrücklich erklärt, keine weiteren entsprechenden Beratungsangebote erhalten zu wollen.
 
 ### § 505 — Geduldete Überziehung
 
-(1) Vereinbart ein Unternehmer in einem Vertrag mit einem Verbraucher über ein laufendes Konto ohne eingeräumte Überziehungsmöglichkeit ein Entgelt für den Fall, dass er eine Überziehung des Kontos duldet, müssen in diesem Vertrag die Angaben nach Artikel 247 § 17 Abs. 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche auf einem dauerhaften Datenträger enthalten sein und dem Verbraucher in regelmäßigen Zeitabständen auf einem dauerhaften Datenträger mitgeteilt werden. Satz 1 gilt entsprechend, wenn ein Darlehensgeber mit einem Darlehensnehmer in einem Vertrag über ein laufendes Konto mit eingeräumter Überziehungsmöglichkeit ein Entgelt für den Fall vereinbart, dass er eine Überziehung des Kontos über die vertraglich bestimmte Höhe hinaus duldet.
+(1) Vereinbart ein Unternehmer in einem Vertrag mit einem Verbraucher über ein laufendes Konto ohne eingeräumte Überziehungsmöglichkeit ein Entgelt für den Fall, dass er eine Überziehung des Kontos duldet, müssen die Angaben nach Artikel 247 § 17 Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche in diesem Vertrag auf Papier oder auf einem anderen dauerhaften Datenträger enthalten sein und dem Verbraucher in regelmäßigen Zeitabständen auf Papier oder auf einem anderen im Vertrag über die Eröffnung des Kontos benannten dauerhaften Datenträger nach Wahl des Verbrauchers mitgeteilt werden. Satz 1 gilt entsprechend, wenn ein Darlehensgeber mit einem Darlehensnehmer in einem Vertrag über ein laufendes Konto mit eingeräumter Überziehungsmöglichkeit ein Entgelt für den Fall vereinbart, dass er eine Überziehung des Kontos über die vertraglich bestimmte Höhe hinaus duldet.
 
-(2) Kommt es im Fall des Absatzes 1 zu einer erheblichen Überziehung von mehr als einem Monat, unterrichtet der Darlehensgeber den Darlehensnehmer unverzüglich auf einem dauerhaften Datenträger über die sich aus Artikel 247 § 17 Abs. 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergebenden Einzelheiten. Wenn es im Fall des Absatzes 1 zu einer ununterbrochenen Überziehung von mehr als drei Monaten gekommen ist und der durchschnittliche Überziehungsbetrag die Hälfte des durchschnittlichen monatlichen Geldeingangs innerhalb der letzten drei Monate auf diesem Konto übersteigt, so gilt § 504a entsprechend. Wenn der Rechnungsabschluss für das laufende Konto vierteljährlich erfolgt, ist der maßgebliche Zeitpunkt für das Vorliegen der Voraussetzungen nach Satz 1 der jeweilige Rechnungsabschluss.
+(2) Kommt es im Fall des Absatzes 1 zu einer erheblichen Überziehung von mehr als einem Monat, unterrichtet der Darlehensgeber den Darlehensnehmer unverzüglich auf Papier oder auf einem anderen im Vertrag über die Eröffnung des Kontos benannten dauerhaften Datenträger nach Wahl des Darlehensnehmers über die sich aus Artikel 247 § 17 Absatz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergebenden Einzelheiten. Wenn es im Fall des Absatzes 1 zu einer regelmäßigen Überziehung gekommen ist, gilt § 504a Absatz 1, 2 und Absatz 3 Satz 1 entsprechend.
 
 (3) Verstößt der Unternehmer gegen Absatz 1 oder Absatz 2, kann der Darlehensgeber über die Rückzahlung des Darlehens hinaus Kosten und Zinsen nicht verlangen.
 
-(4) Die §§ 491a bis 496 und 499 bis 502 sind auf Allgemein-Verbraucherdarlehensverträge, die unter den in Absatz 1 genannten Voraussetzungen zustande kommen, nicht anzuwenden.
+(4) Die §§ 491a, 492 Absatz 1 bis 7, die §§ 492a bis 495, 499 bis 502 und 511 dieses Gesetzes sowie Artikel 247a § 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche sind auf Allgemein-Verbraucherdarlehensverträge, die unter den in Absatz 1 genannten Voraussetzungen zustande kommen, nicht anzuwenden. § 505a ist mit der Maßgabe anzuwenden, dass die Kreditwürdigkeitsprüfung vor Vereinbarung eines Entgelts zu erfolgen hat, das der Unternehmer für die Duldung der Überziehung eines laufenden Kontos ohne eingeräumte Überziehungsmöglichkeit oder für die Überziehung über die vertraglich bestimmte Höhe hinaus erhebt.
+
+(5) § 504 Absatz 2 gilt entsprechend.
 
 ### § 505a — Pflicht zur Kreditwürdigkeitsprüfung bei Verbraucherdarlehensverträgen
 
-(1) Der Darlehensgeber hat vor dem Abschluss eines Verbraucherdarlehensvertrags die Kreditwürdigkeit des Darlehensnehmers zu prüfen. Der Darlehensgeber darf den Verbraucherdarlehensvertrag nur abschließen, wenn aus der Kreditwürdigkeitsprüfung hervorgeht, dass bei einem Allgemein-Verbraucherdarlehensvertrag keine erheblichen Zweifel daran bestehen und dass es bei einem Immobiliar-Verbraucherdarlehensvertrag wahrscheinlich ist, dass der Darlehensnehmer seinen Verpflichtungen, die im Zusammenhang mit dem Darlehensvertrag stehen, vertragsgemäß nachkommen wird.
+(1) Der Darlehensgeber hat vor dem Abschluss eines Verbraucherdarlehensvertrags die Kreditwürdigkeit des Darlehensnehmers eingehend zu prüfen. Der Darlehensgeber darf den Verbraucherdarlehensvertrag nur abschließen, wenn aus der Kreditwürdigkeitsprüfung hervorgeht, dass es wahrscheinlich ist, dass der Darlehensnehmer seinen Verpflichtungen, die im Zusammenhang mit dem Darlehensvertrag stehen, vertragsgemäß nachkommen wird. Wenn der Darlehensgeber entscheidet, den Darlehensvertrag nicht abzuschließen, muss er dies dem Darlehensnehmer unverzüglich mitteilen und ihn im Falle eines Allgemein-Verbraucherdarlehensvertrags gegebenenfalls an Schuldnerberatungsdienste nach dem Gesetz über den Zugang zu Schuldnerberatungsdiensten für Verbraucher verweisen, die für den Darlehensnehmer leicht zugänglich sind.
 
-(2) Wird der Nettodarlehensbetrag nach Abschluss des Darlehensvertrags deutlich erhöht, so ist die Kreditwürdigkeit auf aktualisierter Grundlage neu zu prüfen, es sei denn, der Erhöhungsbetrag des Nettodarlehens wurde bereits in die ursprüngliche Kreditwürdigkeitsprüfung einbezogen.
+(2) Wird der Nettodarlehensbetrag nach Abschluss des Darlehensvertrags deutlich erhöht, so ist die Kreditwürdigkeit auf aktualisierter Grundlage neu zu prüfen, es sei denn, der Erhöhungsbetrag des Nettodarlehens wurde bei einem Immobiliar-Verbraucherdarlehensvertrag bereits in die ursprüngliche Kreditwürdigkeitsprüfung einbezogen.
 
 (3) Bei Immobiliar-Verbraucherdarlehensverträgen, die
 
@@ -4394,15 +4927,17 @@ Von den Vorschriften dieses Titels darf nicht zum Nachteil des Verbrauchers abge
 
 2. einen anderen Darlehensvertrag zwischen den Vertragsparteien zur Vermeidung von Kündigungen wegen Zahlungsverzugs des Darlehensnehmers oder zur Vermeidung von Zwangsvollstreckungsmaßnahmen gegen den Darlehensnehmer ersetzen oder ergänzen,
 
+bedarf es einer erneuten Kreditwürdigkeitsprüfung nur unter den Voraussetzungen des Absatzes 2. Ist danach keine Kreditwürdigkeitsprüfung erforderlich, darf der Darlehensgeber den neuen Immobiliar-Verbraucherdarlehensvertrag nicht abschließen, wenn ihm bereits bekannt ist, dass der Darlehensnehmer seinen Verpflichtungen, die im Zusammenhang mit diesem Darlehensvertrag stehen, dauerhaft nicht nachkommen kann. Bei Verstößen gilt § 505d entsprechend.
+
 ### § 505b — Grundlage der Kreditwürdigkeitsprüfung bei Verbraucherdarlehensverträgen
 
-(1) Bei Allgemein-Verbraucherdarlehensverträgen können Grundlage für die Kreditwürdigkeitsprüfung Auskünfte des Darlehensnehmers und erforderlichenfalls Auskünfte von Stellen sein, die geschäftsmäßig personenbezogene Daten, die zur Bewertung der Kreditwürdigkeit von Verbrauchern genutzt werden dürfen, zum Zweck der Übermittlung erheben, speichern, verändern oder nutzen.
+(1) Soll der Darlehensvertrag von mehr als einem Darlehensnehmer geschlossen werden, führt der Darlehensgeber die Kreditwürdigkeitsprüfung auf der Grundlage der gemeinsamen Rückzahlungsfähigkeit der Darlehensnehmer durch.
 
-(2) Bei Immobiliar-Verbraucherdarlehensverträgen hat der Darlehensgeber die Kreditwürdigkeit des Darlehensnehmers auf der Grundlage notwendiger, ausreichender und angemessener Informationen zu Einkommen, Ausgaben sowie anderen finanziellen und wirtschaftlichen Umständen des Darlehensnehmers eingehend zu prüfen. Dabei hat der Darlehensgeber die Faktoren angemessen zu berücksichtigen, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann. Die Kreditwürdigkeitsprüfung darf sich nicht hauptsächlich darauf stützen, dass der Wert der Wohnimmobilie den Darlehensbetrag übersteigt, oder auf die Annahme, dass der Wert der Wohnimmobilie zunimmt, es sei denn, der Darlehensvertrag dient zum Bau oder zur Renovierung der Wohnimmobilie.
+(2) Die Kreditwürdigkeitsprüfung erfolgt auf der Grundlage einschlägiger und genauer Informationen zu Einkommen, Ausgaben sowie anderen finanziellen und wirtschaftlichen Umständen des Darlehensnehmers, die erforderlich sind und deren Einholung in einem angemessenen Verhältnis zu der Art, der Laufzeit, der Höhe und den Risiken des Darlehens für den Darlehensnehmer steht. Die Informationen dürfen bei Allgemein-Verbraucherdarlehen keine besonderen Kategorien personenbezogener Daten gemäß Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 umfassen. Der Darlehensgeber hat im Übrigen die Faktoren angemessen zu berücksichtigen, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann. Bei Immobiliar-Verbraucherdarlehensverträgen darf sich die Kreditwürdigkeitsprüfung nicht hauptsächlich darauf stützen, dass der Wert der Wohnimmobilie den Darlehensbetrag übersteigt, oder auf die Annahme, dass der Wert der Wohnimmobilie zunimmt, es sei denn, der Darlehensvertrag dient zum Bau oder zur Renovierung der Wohnimmobilie.
 
-(3) Der Darlehensgeber ermittelt die gemäß Absatz 2 erforderlichen Informationen aus einschlägigen internen oder externen Quellen, wozu auch Auskünfte des Darlehensnehmers gehören. Der Darlehensgeber berücksichtigt auch die Auskünfte, die einem Darlehensvermittler erteilt wurden. Der Darlehensgeber ist verpflichtet, die Informationen in angemessener Weise zu überprüfen, soweit erforderlich auch durch Einsichtnahme in unabhängig nachprüfbare Unterlagen.
+(3) Der Darlehensgeber ermittelt die gemäß Absatz 2 erforderlichen Informationen aus einschlägigen internen oder externen Quellen, wozu auch Auskünfte des Darlehensnehmers gehören, erforderlichenfalls auch durch Abfrage bei einer Datenbank, aber nicht aus sozialen Netzwerken. Der Darlehensgeber berücksichtigt auch die Auskünfte, die einem Darlehensvermittler erteilt wurden. Der Darlehensgeber ist verpflichtet, die Informationen in angemessener Weise zu überprüfen, soweit erforderlich auch durch Einsichtnahme in unabhängig nachprüfbare Unterlagen.
 
-(4) Bei Immobiliar-Verbraucherdarlehensverträgen ist der Darlehensgeber verpflichtet, die Verfahren und Angaben, auf die sich die Kreditwürdigkeitsprüfung stützt, festzulegen, zu dokumentieren und die Dokumentation aufzubewahren.
+(4) Der Darlehensgeber ist verpflichtet, die Verfahren und Angaben, auf die sich die Kreditwürdigkeitsprüfung stützt, festzulegen, zu dokumentieren und die Dokumentation aufzubewahren.
 
 (5) Die Bestimmungen zum Schutz personenbezogener Daten bleiben unberührt.
 
@@ -4424,9 +4959,11 @@ Darlehensgeber, die grundpfandrechtlich oder durch Reallast besicherte Immobilia
 
 2. ein im Darlehensvertrag vereinbarter veränderlicher Sollzins auf den marktüblichen Zinssatz, zu dem europäische Banken einander Anleihen in Euro mit einer Laufzeit von drei Monaten gewähren.
 
+Maßgeblicher Zeitpunkt für die Bestimmung des marktüblichen Zinssatzes gemäß Satz 1 ist der Zeitpunkt des Vertragsschlusses sowie gegebenenfalls jeweils der Zeitpunkt vertraglich vereinbarter Zinsanpassungen. Der Darlehensnehmer kann den Darlehensvertrag jederzeit fristlos kündigen; ein Anspruch auf eine Vorfälligkeitsentschädigung besteht nicht. Der Darlehensgeber stellt dem Darlehensnehmer eine Abschrift des Vertrags zur Verfügung, in der die Vertragsänderungen berücksichtigt sind, die sich aus den Sätzen 1 bis 3 ergeben. Die Sätze 1 bis 4 finden keine Anwendung, wenn bei einer ordnungsgemäßen Kreditwürdigkeitsprüfung der Darlehensvertrag hätte geschlossen werden dürfen.
+
 (2) Kann der Darlehensnehmer Pflichten, die im Zusammenhang mit dem Darlehensvertrag stehen, nicht vertragsgemäß erfüllen, so kann der Darlehensgeber keine Ansprüche wegen Pflichtverletzung geltend machen, wenn die Pflichtverletzung auf einem Umstand beruht, der bei ordnungsgemäßer Kreditwürdigkeitsprüfung dazu geführt hätte, dass der Darlehensvertrag nicht hätte geschlossen werden dürfen.
 
-(3) Die Absätze 1 und 2 finden keine Anwendung, soweit der Mangel der Kreditwürdigkeitsprüfung darauf beruht, dass der Darlehensnehmer dem Darlehensgeber vorsätzlich oder grob fahrlässig Informationen im Sinne des § 505b Absatz 1 bis 3 unrichtig erteilt oder vorenthalten hat.
+(3) Die Absätze 1 und 2 finden keine Anwendung, soweit der Mangel der Kreditwürdigkeitsprüfung darauf beruht, dass der Darlehensnehmer dem Darlehensgeber vorsätzlich oder grob fahrlässig Informationen im Sinne des § 505b Absatz 2 und 3 unrichtig erteilt oder vorenthalten hat.
 
 ### § 505e — Verordnungsermächtigung
 
@@ -4440,27 +4977,47 @@ Das Bundesministerium der Finanzen und das Bundesministerium der Justiz und für
 
 ### § 506 — Zahlungsaufschub, sonstige Finanzierungshilfe
 
-(1) Die für Allgemein-Verbraucherdarlehensverträge geltenden Vorschriften der §§ 358 bis 360 und 491a bis 502 sowie 505a bis 505e sind mit Ausnahme des § 492 Abs. 4 und vorbehaltlich der Absätze 3 und 4 auf Verträge entsprechend anzuwenden, durch die ein Unternehmer einem Verbraucher einen entgeltlichen Zahlungsaufschub oder eine sonstige entgeltliche Finanzierungshilfe gewährt. Bezieht sich der entgeltliche Zahlungsaufschub oder die sonstige entgeltliche Finanzierungshilfe auf den Erwerb oder die Erhaltung des Eigentumsrechts an Grundstücken, an bestehenden oder zu errichtenden Gebäuden oder auf den Erwerb oder die Erhaltung von grundstücksgleichen Rechten oder ist der Anspruch des Unternehmers durch ein Grundpfandrecht oder eine Reallast besichert, so sind die für Immobiliar-Verbraucherdarlehensverträge geltenden, in Satz 1 genannten Vorschriften sowie § 503 entsprechend anwendbar. Ein unentgeltlicher Zahlungsaufschub gilt als entgeltlicher Zahlungsaufschub gemäß Satz 2, wenn er davon abhängig gemacht wird, dass die Forderung durch ein Grundpfandrecht oder eine Reallast besichert wird.
+(1) Die für Allgemein-Verbraucherdarlehensverträge geltenden Vorschriften der §§ 358 bis 360, 491a bis 502, 505a bis 505e und 511 sind mit Ausnahme des § 492 Absatz 4 und vorbehaltlich der Absätze 3 und 4 auf Verträge entsprechend anzuwenden, durch die ein Unternehmer einem Verbraucher einen Zahlungsaufschub oder eine sonstige Finanzierungshilfe gewährt. Keine Finanzierungshilfen im Sinne des Satzes 1 sind Verträge,
 
-(2) Verträge zwischen einem Unternehmer und einem Verbraucher über die entgeltliche Nutzung eines Gegenstandes gelten als entgeltliche Finanzierungshilfe, wenn vereinbart ist, dass
+1. die durch ein Grundpfandrecht oder eine Reallast besichert sind,
+
+2. die für den Erwerb oder die Erhaltung des Eigentumsrechts an Grundstücken oder an bestehenden oder zu errichtenden Gebäuden bestimmt sind oder die für den Erwerb oder die Erhaltung von grundstücksgleichen Rechten bestimmt sind,
+
+3. durch die eine bereits bestehende Forderung unentgeltlich gestundet wird,
+
+4. die zur Ausgabe von Debitkarten mit Zahlungsaufschub, die von einem Kredit- oder Zahlungsinstitut bereitgestellt werden, geschlossen werden, nach denen die zur Verfügung gestellten Geldmittel binnen 40 Tagen zurückzuzahlen sind, die zinsfrei sind und nach denen nur geringe Entgelte für die Erbringung der Zahlungsdienstleistung anfallen oder
+
+5. bei denen der Unternehmer dem Verbraucher selbst, ohne dass ein Dritter ein Darlehen, einen Zahlungsaufschub oder eine sonstige Finanzierungshilfe gewährt, unentgeltlich eine Frist für die Bezahlung der von diesem Unternehmer gelieferten Waren oder erbrachten Leistungen von höchstens 50 Tagen nach Lieferung der Ware oder Erbringung der Leistung einräumt und dem Verbraucher bei Zahlungsverzug lediglich begrenzte Kosten entstehen können.
+
+Wenn ein Unternehmer, der kein Kleinstunternehmen oder kein kleines oder mittleres Unternehmen im Sinne der Empfehlung 2003/361/EG ist, Dienstleistungen der Informationsgesellschaft gemäß Artikel 1 Absatz 1 Buchstabe b der Richtlinie (EU) 2015/1535 anbietet, für deren Erbringung Fernabsatzverträge nach § 312c geschlossen werden, ist Satz 2 Nummer 5 mit der Maßgabe anzuwenden, dass der Unternehmer dem Verbraucher für die vollständige Zahlung keine längere Frist als 14 Tage nach Lieferung der Ware oder Erbringung der Leistung einräumt und zusätzlich zu den dort genannten Voraussetzungen kein Dritter das Darlehen, den Zahlungsaufschub oder die sonstige Finanzierungshilfe erwirbt.
+
+(1a) Bezieht sich ein entgeltlicher Zahlungsaufschub oder eine sonstige entgeltliche Finanzierungshilfe auf den Erwerb oder die Erhaltung des Eigentumsrechts an Grundstücken oder an bestehenden oder zu errichtenden Gebäuden oder auf den Erwerb oder die Erhaltung von grundstücksgleichen Rechten oder ist der Anspruch des Unternehmers durch ein Grundpfandrecht oder eine Reallast besichert, so sind die für Immobiliar-Verbraucherdarlehensverträge geltenden, in Absatz 1 Satz 1 genannten Vorschriften sowie § 503 entsprechend anwendbar. Ein unentgeltlicher Zahlungsaufschub gilt als entgeltlicher Zahlungsaufschub gemäß Satz 1, wenn er davon abhängig gemacht wird, dass die Forderung durch ein Grundpfandrecht oder eine Reallast besichert wird.
+
+(2) Verträge zwischen einem Unternehmer und einem Verbraucher über die Nutzung eines Gegenstandes gelten als Finanzierungshilfe nach Absatz 1 oder 1a, wenn vereinbart ist, dass
 
 1. der Verbraucher zum Erwerb des Gegenstandes verpflichtet ist,
+
+1a. der Verbraucher das Recht zum Erwerb des Gegenstandes hat,
 
 2. der Unternehmer vom Verbraucher den Erwerb des Gegenstandes verlangen kann oder
 
 3. der Verbraucher bei Beendigung des Vertrags für einen bestimmten Wert des Gegenstandes einzustehen hat.
 
+Auf Verträge gemäß Satz 1 Nummer 3 sind § 500 Absatz 2, § 501 Absatz 1 und § 502 nicht anzuwenden.
+
 (3) Für Verträge, die die Lieferung einer bestimmten Sache oder die Erbringung einer bestimmten anderen Leistung gegen Teilzahlungen zum Gegenstand haben (Teilzahlungsgeschäfte), gelten vorbehaltlich des Absatzes 4 zusätzlich die in den §§ 507 und 508 geregelten Besonderheiten.
 
-(4) Die Vorschriften dieses Untertitels sind in dem in § 491 Absatz 2 Satz 2 Nummer 1 bis 5, Absatz 3 Satz 2 und Absatz 4 bestimmten Umfang nicht anzuwenden. Soweit nach der Vertragsart ein Nettodarlehensbetrag (§ 491 Absatz 2 Satz 2 Nummer 1) nicht vorhanden ist, tritt an seine Stelle der Barzahlungspreis oder, wenn der Unternehmer den Gegenstand für den Verbraucher erworben hat, der Anschaffungspreis.
+(4) Die Vorschriften dieses Untertitels sind in dem in § 491 Absatz 2 Satz 2 Nummer 1 bis 3, Absatz 3 Satz 2 und Absatz 4 bestimmten Umfang nicht anzuwenden.
+
+(5) Soweit nach der Vertragsart ein Nettodarlehensbetrag nicht vorhanden ist, tritt an seine Stelle der Barzahlungspreis oder, wenn der Unternehmer den Gegenstand für den Verbraucher erworben hat, der Anschaffungspreis.
 
 ### § 507 — Teilzahlungsgeschäfte
 
-(1) § 494 Abs. 1 bis 3 und 6 Satz 2 zweiter Halbsatz ist auf Teilzahlungsgeschäfte nicht anzuwenden. Gibt der Verbraucher sein Angebot zum Vertragsabschluss im Fernabsatz auf Grund eines Verkaufsprospekts oder eines vergleichbaren elektronischen Mediums ab, aus dem der Barzahlungspreis, der Sollzinssatz, der effektive Jahreszins, ein Tilgungsplan anhand beispielhafter Gesamtbeträge sowie die zu stellenden Sicherheiten und Versicherungen ersichtlich sind, ist auch § 492 Abs. 1 nicht anzuwenden, wenn der Unternehmer dem Verbraucher den Vertragsinhalt spätestens unverzüglich nach Vertragsabschluss auf einem dauerhaften Datenträger mitteilt.
+(1) § 494 Abs. 1 bis 3 und 6 Satz 2 zweiter Halbsatz ist auf Teilzahlungsgeschäfte nicht anzuwenden.
 
-(2) Das Teilzahlungsgeschäft ist nichtig, wenn die vorgeschriebene Schriftform des § 492 Abs. 1 nicht eingehalten ist oder im Vertrag eine der in Artikel 247 §§ 6, 12 und 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche vorgeschriebenen Angaben fehlt. Ungeachtet eines Mangels nach Satz 1 wird das Teilzahlungsgeschäft gültig, wenn dem Verbraucher die Sache übergeben oder die Leistung erbracht wird. Jedoch ist der Barzahlungspreis höchstens mit dem gesetzlichen Zinssatz zu verzinsen, wenn die Angabe des Gesamtbetrags oder des effektiven Jahreszinses fehlt. Ist ein Barzahlungspreis nicht genannt, so gilt im Zweifel der Marktpreis als Barzahlungspreis. Ist der effektive Jahreszins zu niedrig angegeben, so vermindert sich der Gesamtbetrag um den Prozentsatz, um den der effektive Jahreszins zu niedrig angegeben ist.
+(2) Das Teilzahlungsgeschäft ist nichtig, wenn die vorgeschriebene Form des § 492 Abs. 1 nicht eingehalten ist oder im Vertrag eine der in Artikel 247 §§ 6, 12 und 13 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche vorgeschriebenen Angaben fehlt. Ungeachtet eines Mangels nach Satz 1 wird das Teilzahlungsgeschäft gültig, wenn dem Verbraucher die Sache übergeben oder die Leistung erbracht wird. Jedoch ist der Barzahlungspreis höchstens mit dem gesetzlichen Zinssatz zu verzinsen, wenn die Angabe des Gesamtbetrags oder des effektiven Jahreszinses fehlt. Ist ein Barzahlungspreis nicht genannt, so gilt im Zweifel der Marktpreis als Barzahlungspreis. Ist der effektive Jahreszins zu niedrig angegeben, so vermindert sich der Gesamtbetrag um den Prozentsatz, um den der effektive Jahreszins zu niedrig angegeben ist.
 
-(3) Abweichend von den §§ 491a und 492 Abs. 2 dieses Gesetzes und von Artikel 247 §§ 3, 6 und 12 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche müssen in der vorvertraglichen Information und im Vertrag der Barzahlungspreis und der effektive Jahreszins nicht angegeben werden, wenn der Unternehmer nur gegen Teilzahlungen Sachen liefert oder Leistungen erbringt. Im Fall des § 501 ist der Berechnung der Kostenermäßigung der gesetzliche Zinssatz (§ 246) zugrunde zu legen. Ein Anspruch auf Vorfälligkeitsentschädigung ist ausgeschlossen.
+(3) (weggefallen)
 
 ### § 508 — Rücktritt bei Teilzahlungsgeschäften
 
@@ -4480,41 +5037,35 @@ Der Unternehmer kann von einem Teilzahlungsgeschäft wegen Zahlungsverzugs des V
 
 3. die Verpflichtung zum wiederkehrenden Erwerb oder Bezug von Sachen zum Gegenstand hat.
 
+Dies gilt nicht, wenn dem Verbraucher die Möglichkeit verschafft wird, die Vertragsbestimmungen einschließlich der Allgemeinen Geschäftsbedingungen bei Vertragsschluss abzurufen und in wiedergabefähiger Form zu speichern. Der Unternehmer hat dem Verbraucher den Vertragsinhalt in Textform mitzuteilen.
+
 (2) Dem Verbraucher steht vorbehaltlich des Absatzes 3 bei Verträgen nach Absatz 1, die weder im Fernabsatz noch außerhalb von Geschäftsräumen geschlossen werden, ein Widerrufsrecht nach § 355 zu.
 
-(3) Das Widerrufsrecht nach Absatz 2 gilt nicht in dem in § 491 Absatz 2 Satz 2 Nummer 1 bis 5, Absatz 3 Satz 2 und Absatz 4 bestimmten Umfang. Dem in § 491 Absatz 2 Satz 2 Nummer 1 genannten Nettodarlehensbetrag entspricht die Summe aller vom Verbraucher bis zum frühestmöglichen Kündigungszeitpunkt zu entrichtenden Teilzahlungen.
+(3) Das Widerrufsrecht nach Absatz 2 gilt nicht in dem in § 491 Absatz 2 Satz 2 Nummer 1 bis 3 und Absatz 4 bestimmten Umfang.
 
-## Untertitel 4: Beratungsleistungen bei Immobiliar-Verbraucherdarlehensverträgen
+## Untertitel 4: Beratungsleistungen bei Verbraucherdarlehensverträgen
 
-### § 511 — Beratungsleistungen bei Immobiliar-Verbraucherdarlehensverträgen
+### § 511 — Beratungsleistungen bei Verbraucherdarlehensverträgen
 
-(1) Bevor der Darlehensgeber dem Darlehensnehmer individuelle Empfehlungen zu einem oder mehreren Geschäften erteilt, die im Zusammenhang mit einem Immobiliar-Verbraucherdarlehensvertrag stehen (Beratungsleistungen), hat er den Darlehensnehmer über die sich aus Artikel 247 § 18 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergebenden Einzelheiten in der dort vorgesehenen Form zu informieren.
+(1) Der Darlehensgeber hat den Darlehensnehmer zu informieren, ob für ihn individuelle Empfehlungen zu einem oder mehreren Geschäften, die im Zusammenhang mit einem Verbraucherdarlehensvertrag stehen (Beratungsleistungen), erbracht werden oder erbracht werden können. Bevor der Darlehensgeber für den Darlehensnehmer solche Beratungsleistungen erbringt, hat er den Darlehensnehmer über die sich aus Artikel 247 § 18 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ergebenden Einzelheiten in der dort vorgesehenen Form zu informieren.
 
 (2) Vor Erbringung der Beratungsleistung hat sich der Darlehensgeber über den Bedarf, die persönliche und finanzielle Situation sowie über die Präferenzen und Ziele des Darlehensnehmers zu informieren, soweit dies für eine passende Empfehlung eines Darlehensvertrags erforderlich ist. Auf Grundlage dieser aktuellen Informationen und unter Zugrundelegung realistischer Annahmen hinsichtlich der Risiken, die für den Darlehensnehmer während der Laufzeit des Darlehensvertrags zu erwarten sind, hat der Darlehensgeber eine ausreichende Zahl an Darlehensverträgen zumindest aus seiner Produktpalette auf ihre Geeignetheit zu prüfen.
 
-(3) Der Darlehensgeber hat dem Darlehensnehmer auf Grund der Prüfung gemäß Absatz 2 ein geeignetes oder mehrere geeignete Produkte zu empfehlen oder ihn darauf hinzuweisen, dass er kein Produkt empfehlen kann. Die Empfehlung oder der Hinweis ist dem Darlehensnehmer auf einem dauerhaften Datenträger zur Verfügung zu stellen.
+(3) Der Darlehensgeber hat dem Darlehensnehmer auf Grund der Prüfung gemäß Absatz 2 in dessen bestem Interesse ein geeignetes oder mehrere geeignete Produkte zu empfehlen oder ihn darauf hinzuweisen, dass er kein Produkt empfehlen kann. Die Empfehlung oder der Hinweis ist dem Darlehensnehmer bei einem Immobiliar-Verbraucherdarlehensvertrag auf einem dauerhaften Datenträger und bei einem Allgemein-Verbraucherdarlehensvertrag auf Papier oder auf einem anderen im Vertrag über die Erbringung der Beratungsleistung benannten dauerhaften Datenträger nach Wahl des Darlehensnehmers zur Verfügung zu stellen.
+
+(4) Der Darlehensgeber ist verpflichtet, den Darlehensnehmer zu warnen, wenn ein Verbraucherdarlehensvertrag unter Berücksichtigung der finanziellen Situation des Darlehensnehmers möglicherweise ein spezifisches Risiko für ihn birgt.
 
 ## Untertitel 5: Unabdingbarkeit, Anwendung auf Existenzgründer
 
 ### § 512 — Abweichende Vereinbarungen
 
-Von den Vorschriften der §§ 491 bis 511, 514 und 515 darf, soweit nicht ein anderes bestimmt ist, nicht zum Nachteil des Verbrauchers abgewichen werden. Diese Vorschriften finden auch Anwendung, wenn sie durch anderweitige Gestaltungen umgangen werden.
+Von den Vorschriften der §§ 491 bis 511 darf, soweit nicht etwas anderes bestimmt ist, nicht zum Nachteil des Verbrauchers abgewichen werden. Diese Vorschriften finden auch Anwendung, wenn sie durch anderweitige Gestaltungen umgangen werden.
 
 ### § 513 — Anwendung auf Existenzgründer
 
 Die §§ 491 bis 512 gelten auch für natürliche Personen, die sich ein Darlehen, einen Zahlungsaufschub oder eine sonstige Finanzierungshilfe für die Aufnahme einer gewerblichen oder selbständigen beruflichen Tätigkeit gewähren lassen oder zu diesem Zweck einen Ratenlieferungsvertrag schließen, es sei denn, der Nettodarlehensbetrag oder Barzahlungspreis übersteigt 75 000 Euro oder die Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates vom 7. Oktober 2020 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937 (ABl. L 347 vom 20.10.2020, S. 1) ist anwendbar.
 
-## Untertitel 6: Unentgeltliche Darlehensverträge und unentgeltliche Finanzierungshilfen zwischen einem Unternehmer und einem Verbraucher
-
-### § 514 — Unentgeltliche Darlehensverträge
-
-(1) § 497 Absatz 1 und 3 sowie § 498 und die §§ 505a bis 505c sowie 505d Absatz 2 und 3 sowie § 505e sind entsprechend auf Verträge anzuwenden, durch die ein Unternehmer einem Verbraucher ein unentgeltliches Darlehen gewährt. Dies gilt nicht in dem in § 491 Absatz 2 Satz 2 Nummer 1 bestimmten Umfang.
-
-(2) Bei unentgeltlichen Darlehensverträgen gemäß Absatz 1 steht dem Verbraucher ein Widerrufsrecht nach § 355 zu. Dies gilt nicht, wenn bereits ein Widerrufsrecht nach § 312g Absatz 1 besteht, und nicht bei Verträgen, die § 495 Absatz 2 Nummer 1 entsprechen. Der Unternehmer hat den Verbraucher rechtzeitig vor der Abgabe von dessen Willenserklärung gemäß Artikel 246 Absatz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche über sein Widerrufsrecht zu unterrichten. Der Unternehmer kann diese Pflicht dadurch erfüllen, dass er dem Verbraucher das in der Anlage 9 zum Einführungsgesetz zum Bürgerlichen Gesetzbuche vorgesehene Muster für die Widerrufsbelehrung ordnungsgemäß ausgefüllt in Textform übermittelt.
-
-### § 515 — Unentgeltliche Finanzierungshilfen
-
-§ 514 sowie die §§ 358 bis 360 gelten entsprechend, wenn ein Unternehmer einem Verbraucher einen unentgeltlichen Zahlungsaufschub oder eine sonstige unentgeltliche Finanzierungshilfe gewährt.
+### (XXXX) §§ 514 u. 515 — (weggefallen)
 
 ## Titel 4: Schenkung
 
@@ -4531,6 +5082,8 @@ Die §§ 491 bis 512 gelten auch für natürliche Personen, die sich ein Darlehe
 1. digitale Produkte oder
 
 2. einen körperlichen Datenträger, der ausschließlich als Träger digitaler Inhalte dient,
+
+schenkt, und der Verbraucher dem Unternehmer personenbezogene Daten nach Maßgabe des § 327 Absatz 3 bereitstellt oder sich hierzu verpflichtet, sind die §§ 523 und 524 über die Haftung des Schenkers für Rechts- oder Sachmängel nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
 
 (2) Für einen Verbrauchervertrag, bei dem der Unternehmer dem Verbraucher eine Sache schenkt, die digitale Produkte enthält oder mit digitalen Produkten verbunden ist, gilt der Anwendungsausschluss nach Absatz 1 entsprechend für diejenigen Bestandteile des Vertrags, welche die digitalen Produkte betreffen.
 
@@ -4722,7 +5275,13 @@ Setzt der Mieter einen vertragswidrigen Gebrauch der Mietsache trotz einer Abmah
 
 2. der Mieter die Rechte des Vermieters dadurch in erheblichem Maße verletzt, dass er die Mietsache durch Vernachlässigung der ihm obliegenden Sorgfalt erheblich gefährdet oder sie unbefugt einem Dritten überlässt oder
 
-3. der Mietera)für zwei aufeinander folgende Termine mit der Entrichtung der Miete oder eines nicht unerheblichen Teils der Miete in Verzug ist oder b)in einem Zeitraum, der sich über mehr als zwei Termine erstreckt, mit der Entrichtung der Miete in Höhe eines Betrages in Verzug ist, der die Miete für zwei Monate erreicht. für zwei aufeinander folgende Termine mit der Entrichtung der Miete oder eines nicht unerheblichen Teils der Miete in Verzug ist oder in einem Zeitraum, der sich über mehr als zwei Termine erstreckt, mit der Entrichtung der Miete in Höhe eines Betrages in Verzug ist, der die Miete für zwei Monate erreicht.
+3. der Mieter
+
+a) für zwei aufeinander folgende Termine mit der Entrichtung der Miete oder eines nicht unerheblichen Teils der Miete in Verzug ist oder
+
+b) in einem Zeitraum, der sich über mehr als zwei Termine erstreckt, mit der Entrichtung der Miete in Höhe eines Betrages in Verzug ist, der die Miete für zwei Monate erreicht.
+
+Im Falle des Satzes 1 Nr. 3 ist die Kündigung ausgeschlossen, wenn der Vermieter vorher befriedigt wird. Sie wird unwirksam, wenn sich der Mieter von seiner Schuld durch Aufrechnung befreien konnte und unverzüglich nach der Kündigung die Aufrechnung erklärt.
 
 (3) Besteht der wichtige Grund in der Verletzung einer Pflicht aus dem Mietvertrag, so ist die Kündigung erst nach erfolglosem Ablauf einer zur Abhilfe bestimmten angemessenen Frist oder nach erfolgloser Abmahnung zulässig. Dies gilt nicht, wenn
 
@@ -4848,7 +5407,7 @@ Modernisierungsmaßnahmen sind bauliche Veränderungen,
 
 1. durch die in Bezug auf die Mietsache Endenergie nachhaltig eingespart wird (energetische Modernisierung),
 
-1a. durch die mittels Einbaus oder Aufstellung einer Heizungsanlage zum Zwecke der Inbetriebnahme in einem Gebäude die Anforderungen des § 71 des Gebäudeenergiegesetzes erfüllt werden,
+1a. durch die eine Heizungsanlage im Sinne des § 42 des Gebäudemodernisierungsgesetzes vom 8. August 2020 (BGBl. I S. 1728), das zuletzt durch Artikel 4 des Gesetzes vom 23. Juli 2026 (BGBl. 2026 I Nr. 226) geändert worden ist, in der jeweils geltenden Fassung, eingebaut oder aufgestellt wird,
 
 2. durch die nicht erneuerbare Primärenergie nachhaltig eingespart oder das Klima nachhaltig geschützt wird, sofern nicht bereits eine energetische Modernisierung nach Nummer 1 vorliegt,
 
@@ -4956,6 +5515,8 @@ Die Vertragsparteien können nach Abschluss des Mietvertrags aus Anlass von Erha
 
 2. die Kosten der Wärmelieferung die Betriebskosten für die bisherige Eigenversorgung mit Wärme oder Warmwasser nicht übersteigen.
 
+Beträgt der Jahresnutzungsgrad der bestehenden Anlage vor der Umstellung mindestens 80 Prozent, kann sich der Wärmelieferant anstelle der Maßnahmen nach Nummer 1 auf die Verbesserung der Betriebsführung der Anlage beschränken.
+
 (2) Der Vermieter hat die Umstellung spätestens drei Monate zuvor in Textform anzukündigen (Umstellungsankündigung).
 
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Vorschriften für Wärmelieferverträge, die bei einer Umstellung nach Absatz 1 geschlossen werden, sowie für die Anforderungen nach den Absätzen 1 und 2 zu erlassen. Hierbei sind die Belange von Vermietern, Mietern und Wärmelieferanten angemessen zu berücksichtigen.
@@ -4978,15 +5539,23 @@ Die Vertragsparteien können nach Abschluss des Mietvertrags aus Anlass von Erha
 
 4. geringer Leerstand bei großer Nachfrage besteht.
 
+Eine Rechtsverordnung nach Satz 1 muss spätestens mit Ablauf des 31. Dezember 2029 außer Kraft treten. Sie muss begründet werden. Aus der Begründung muss sich ergeben, auf Grund welcher Tatsachen ein Gebiet mit einem angespannten Wohnungsmarkt im Einzelfall vorliegt. Ferner muss sich aus der Begründung ergeben, welche Maßnahmen die Landesregierung in dem nach Satz 1 durch die Rechtsverordnung jeweils bestimmten Gebiet und Zeitraum ergreifen wird, um Abhilfe zu schaffen.
+
+> (+++ § 556d: Zur Nichtanwendung vgl. § 556f +++) (+++ § 556d: Zur Anwendung vgl. §§ 557a, 557b +++) (+++ § 556d: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)
+
 ### § 556e — Berücksichtigung der Vormiete oder einer durchgeführten Modernisierung
 
 (1) Ist die Miete, die der vorherige Mieter zuletzt schuldete (Vormiete), höher als die nach § 556d Absatz 1 zulässige Miete, so darf eine Miete bis zur Höhe der Vormiete vereinbart werden. Bei der Ermittlung der Vormiete unberücksichtigt bleiben Mietminderungen sowie solche Mieterhöhungen, die mit dem vorherigen Mieter innerhalb des letzten Jahres vor Beendigung des Mietverhältnisses vereinbart worden sind.
 
 (2) Hat der Vermieter in den letzten drei Jahren vor Beginn des Mietverhältnisses Modernisierungsmaßnahmen im Sinne des § 555b durchgeführt, so darf die nach § 556d Absatz 1 zulässige Miete um den Betrag überschritten werden, der sich bei einer Mieterhöhung nach § 559 Absatz 1 bis 3a und § 559a Absatz 1 bis 4 ergäbe. Bei der Berechnung nach Satz 1 ist von der ortsüblichen Vergleichsmiete (§ 558 Absatz 2) auszugehen, die bei Beginn des Mietverhältnisses ohne Berücksichtigung der Modernisierung anzusetzen wäre.
 
+> (+++ § 556e: Zur Nichtanwendung vgl. § 556f +++) (+++ § 556e: Zur Anwendung vgl. §§ 557a, 557b +++) (+++ § 556e: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)
+
 ### § 556f — Ausnahmen
 
 § 556d ist nicht anzuwenden auf eine Wohnung, die nach dem 1. Oktober 2014 erstmals genutzt und vermietet wird. Die §§ 556d und 556e sind nicht anzuwenden auf die erste Vermietung nach umfassender Modernisierung.
+
+> (+++ § 556f: Zur Anwendung vgl. §§ 557a, 557b +++) (+++ § 556f: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)
 
 ### § 556g — Rechtsfolgen; Auskunft über die Miete
 
@@ -5002,11 +5571,15 @@ Die Vertragsparteien können nach Abschluss des Mietvertrags aus Anlass von Erha
 
 4. im Fall des § 556f Satz 2 darüber, dass es sich um die erste Vermietung nach umfassender Modernisierung handelt.
 
+Soweit der Vermieter die Auskunft nicht erteilt hat, kann er sich nicht auf eine nach § 556e oder § 556f zulässige Miete berufen. Hat der Vermieter die Auskunft nicht erteilt und hat er diese in der vorgeschriebenen Form nachgeholt, kann er sich erst zwei Jahre nach Nachholung der Auskunft auf eine nach § 556e oder § 556f zulässige Miete berufen. Hat der Vermieter die Auskunft nicht in der vorgeschriebenen Form erteilt, so kann er sich auf eine nach § 556e oder § 556f zulässige Miete erst dann berufen, wenn er die Auskunft in der vorgeschriebenen Form nachgeholt hat.
+
 (2) Der Mieter kann von dem Vermieter eine nach den §§ 556d und 556e nicht geschuldete Miete nur zurückverlangen, wenn er einen Verstoß gegen die Vorschriften dieses Unterkapitels gerügt hat. Hat der Vermieter eine Auskunft nach Absatz 1a Satz 1 erteilt, so muss die Rüge sich auf diese Auskunft beziehen. Rügt der Mieter den Verstoß mehr als 30 Monate nach Beginn des Mietverhältnisses oder war das Mietverhältnis bei Zugang der Rüge bereits beendet, kann er nur die nach Zugang der Rüge fällig gewordene Miete zurückverlangen.
 
 (3) Der Vermieter ist auf Verlangen des Mieters verpflichtet, Auskunft über diejenigen Tatsachen zu erteilen, die für die Zulässigkeit der vereinbarten Miete nach den Vorschriften dieses Unterkapitels maßgeblich sind, soweit diese Tatsachen nicht allgemein zugänglich sind und der Vermieter hierüber unschwer Auskunft geben kann. Für die Auskunft über Modernisierungsmaßnahmen (§ 556e Absatz 2) gilt § 559b Absatz 1 Satz 2 und 3 entsprechend.
 
 (4) Sämtliche Erklärungen nach den Absätzen 1a bis 3 bedürfen der Textform.
+
+> (+++ § 556g: Zur Anwendung vgl. §§ 557a, 557b +++) (+++ § 556g: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++) (+++ § 556g: Zur Anwendung vgl. Art. 229 § 49 Abs. 2 BGBEG u. Art. 229 § 51 BGBEG +++)
 
 ## Unterkapitel 2: Regelungen über die Miethöhe
 
@@ -5034,6 +5607,8 @@ Die Vertragsparteien können nach Abschluss des Mietvertrags aus Anlass von Erha
 
 (5) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
+> (+++ § 557a Abs. 1 bis 3, 5: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++) (+++ § 557a Abs. 4: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)
+
 ### § 557b — Indexmiete
 
 (1) Die Vertragsparteien können schriftlich vereinbaren, dass die Miete durch den vom Statistischen Bundesamt ermittelten Preisindex für die Lebenshaltung aller privaten Haushalte in Deutschland bestimmt wird (Indexmiete).
@@ -5045,6 +5620,8 @@ Die Vertragsparteien können nach Abschluss des Mietvertrags aus Anlass von Erha
 (4) Die §§ 556d bis 556g sind nur auf die Ausgangsmiete einer Indexmietvereinbarung anzuwenden.
 
 (5) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
+
+> (+++ § 557b Abs. 1 bis 3, 5: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++) (+++ § 557b Abs. 4: Zur Nichtanwendung vgl. Art. 229 § 35 BGBEG +++)
 
 ### § 558 — Mieterhöhung bis zur ortsüblichen Vergleichsmiete
 
@@ -5059,6 +5636,8 @@ Die Vertragsparteien können nach Abschluss des Mietvertrags aus Anlass von Erha
 1. wenn eine Verpflichtung des Mieters zur Ausgleichszahlung nach den Vorschriften über den Abbau der Fehlsubventionierung im Wohnungswesen wegen des Wegfalls der öffentlichen Bindung erloschen ist und
 
 2. soweit die Erhöhung den Betrag der zuletzt zu entrichtenden Ausgleichszahlung nicht übersteigt.
+
+Der Vermieter kann vom Mieter frühestens vier Monate vor dem Wegfall der öffentlichen Bindung verlangen, ihm innerhalb eines Monats über die Verpflichtung zur Ausgleichszahlung und über deren Höhe Auskunft zu erteilen. Satz 1 gilt entsprechend, wenn die Verpflichtung des Mieters zur Leistung einer Ausgleichszahlung nach den §§ 34 bis 37 des Wohnraumförderungsgesetzes und den hierzu ergangenen landesrechtlichen Vorschriften wegen Wegfalls der Mietbindung erloschen ist.
 
 (5) Von dem Jahresbetrag, der sich bei einer Erhöhung auf die ortsübliche Vergleichsmiete ergäbe, sind Drittmittel im Sinne des § 559a abzuziehen, im Falle des § 559a Absatz 1 mit 8 Prozent des Zuschusses.
 
@@ -5140,6 +5719,8 @@ Eine Mietdatenbank ist eine zur Ermittlung der ortsüblichen Vergleichsmiete for
 
 (6) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
+> (+++ § 559: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++) (+++ § 559 Abs. 4: Zur Nichtanwendung vgl. § 559c Abs. 1 Satz 3 +++)
+
 ### § 559a — Anrechnung von Drittmitteln
 
 (1) Kosten, die vom Mieter oder für diesen von einem Dritten übernommen oder die mit Zuschüssen aus öffentlichen Haushalten gedeckt werden, gehören nicht zu den aufgewendeten Kosten im Sinne des § 559.
@@ -5151,6 +5732,8 @@ Eine Mietdatenbank ist eine zur Ermittlung der ortsüblichen Vergleichsmiete for
 (4) Kann nicht festgestellt werden, in welcher Höhe Zuschüsse oder Darlehen für die einzelnen Wohnungen gewährt worden sind, so sind sie nach dem Verhältnis der für die einzelnen Wohnungen aufgewendeten Kosten aufzuteilen.
 
 (5) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
+
+> (+++ § 559a: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++) (+++ § 559a Abs. 2 Satz 1 bis 3: Zur Nichtanwendung vgl. § 559c Abs. 1 Satz 3 +++)
 
 ### § 559b — Geltendmachung der Erhöhung, Wirkung der Erhöhungserklärung
 
@@ -5186,6 +5769,8 @@ Eine Mietdatenbank ist eine zur Ermittlung der ortsüblichen Vergleichsmiete for
 
 2. es der Angabe der voraussichtlichen künftigen Betriebskosten nach § 555c Absatz 1 Satz 2 Nummer 3 nicht bedarf.
 
+> (+++ § 559c: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++) (+++ § 559c: Zur Anwendung vgl. Art. 229 § 49 Abs. 1 Satz 3 BGBEG +++)
+
 ### § 559d — Pflichtverletzungen bei Ankündigung oder Durchführung einer baulichen Veränderung
 
 Es wird vermutet, dass der Vermieter seine Pflichten aus dem Schuldverhältnis verletzt hat, wenn
@@ -5198,17 +5783,37 @@ Es wird vermutet, dass der Vermieter seine Pflichten aus dem Schuldverhältnis v
 
 4. die Arbeiten nach Beginn der baulichen Veränderung mehr als zwölf Monate ruhen.
 
+Diese Vermutung gilt nicht, wenn der Vermieter darlegt, dass für das Verhalten im Einzelfall ein nachvollziehbarer objektiver Grund vorliegt.
+
+> (+++ § 559d: Zur Anwendung vgl. § 578 Abs. 3 Satz 1 +++) (+++ § 559d: Zur Anwendung vgl. Art. 229 § 49 Abs. 1 Satz 4 BGBEG +++)
+
 ### § 559e — Mieterhöhung nach Einbau oder Aufstellung einer Heizungsanlage
 
 (1) Hat der Vermieter Modernisierungsmaßnahmen nach § 555b Nummer 1a durchgeführt, welche die Voraussetzungen für Zuschüsse aus öffentlichen Haushalten dem Grunde nach erfüllen, und dabei Drittmittel nach § 559a in Anspruch genommen, so kann er die jährliche Miete um 10 Prozent der für die Wohnung aufgewendeten Kosten abzüglich der in Anspruch genommenen Drittmittel erhöhen. Wenn eine Förderung nicht erfolgt, obwohl die Voraussetzungen für eine Förderung dem Grunde nach erfüllt sind, kann der Vermieter die jährliche Miete nach Maßgabe des § 559 erhöhen.
 
-(2) § 559 Absatz 2 Satz 1 ist mit der Maßgabe anwendbar, dass Kosten, die für Erhaltungsmaßnahmen erforderlich gewesen wären, pauschal in Höhe von 15 Prozent nicht zu den aufgewendeten Kosten gehören.
+(2) § 559 Absatz 2 Satz 1 ist mit der Maßgabe anwendbar, dass Kosten, die für Erhaltungsmaßnahmen erforderlich gewesen wären, pauschal in Höhe von 15 Prozent nicht zu den aufgewendeten Kosten gehören. Dies gilt nicht, soweit Kosten durch den Einbau einer Heizungsanlage im Sinne des § 43 des Gebäudemodernisierungsgesetzes entstanden sind.
 
 (3) § 559 Absatz 3a Satz 1 ist mit der Maßgabe anwendbar, dass sich im Hinblick auf eine Modernisierungsmaßnahme nach § 555b Nummer 1a die monatliche Miete um nicht mehr als 0,50 Euro je Quadratmeter Wohnfläche innerhalb von sechs Jahren erhöhen darf. Ist der Vermieter daneben zu Mieterhöhungen nach § 559 Absatz 1 berechtigt, so dürfen die in § 559 Absatz 3a Satz 1 und 2 genannten Grenzen nicht überschritten werden.
 
 (4) § 559 Absatz 3, 4 und 5 sowie die §§ 559b bis 559d gelten entsprechend.
 
 (5) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
+
+### § 559f — Mieterhöhung nach Einbau oder Aufstellung einer Wärmepumpe
+
+(1) Der Vermieter kann beim Einbau oder bei der Aufstellung einer Wärmepumpe eine Mieterhöhung aufgrund einer Modernisierungsmaßnahme nach § 559 Absatz 1 oder § 559e Absatz 1 in voller Höhe nur verlangen, wenn er den Nachweis erbracht hat, dass die Jahresarbeitszahl der Wärmepumpe bei mindestens 2,5 liegt. Dieser Nachweis ist nicht erforderlich, wenn das Gebäude
+
+1. nach 1996 errichtet worden ist,
+
+2. mindestens nach den Vorgaben der Wärmeschutzverordnung vom 16. August 1994 (BGBl. I S. 2121) in der bis zum Ablauf des 31. Januar 2002 geltenden Fassung erbaut worden ist oder der Gebäudeeigentümer nachweist, dass der Jahres-Heizwärmebedarf die Anforderungen nach der Wärmeschutzverordnung vom 16. August 1994 (BGBl. I S. 2121) in der bis zum Ablauf des 31. Januar 2002 geltenden Fassung nicht überschreitet,
+
+3. nach einer Sanierung mindestens den Anforderungen des § 38 des Gebäudemodernisierungsgesetzes entspricht oder
+
+4. mit einer Vorlauftemperatur beheizt werden kann, die nicht mehr als 55 Grad Celsius bei lokaler Norm-Außentemperatur beträgt.
+
+Der Nachweis nach Satz 1 muss von einem Fachunternehmer erbracht werden. Die Ermittlung der Jahresarbeitszahl erfolgt auf der Grundlage der Richtlinie VDI 4650 Blatt 1 Berichtigung 2024-08 oder eines vergleichbaren Verfahrens in der Regel vor der Inbetriebnahme der Anlage und nicht anhand von den Werten im Betrieb.
+
+(2) Sofern der Nachweis nach Absatz 1 Satz 1 nicht erbracht wird, kann der Vermieter für eine Mieterhöhung nach § 559 Absatz 1 oder § 559e Absatz 1 nur die Hälfte der für die Wohnung aufgewendeten Kosten zugrunde legen.
 
 ### § 560 — Veränderungen von Betriebskosten
 
@@ -5288,8 +5893,7 @@ Wird eine Sache, die dem Pfandrecht des Vermieters unterliegt, für einen andere
 
 (3) Der Vermieter kann, falls der verstorbene Mieter keine Sicherheit geleistet hat, von den Personen, die nach § 563 in das Mietverhältnis eingetreten sind oder mit denen es nach § 563a fortgesetzt wird, nach Maßgabe des § 551 eine Sicherheitsleistung verlangen.
 
-### § 564 — Fortsetzung des Mietverhältnisses mit dem Erben,
-außerordentliche Kündigung
+### § 564 — Fortsetzung des Mietverhältnisses mit dem Erben, außerordentliche Kündigung
 
 Treten beim Tod des Mieters keine Personen im Sinne des § 563 in das Mietverhältnis ein oder wird es nicht mit ihnen nach § 563a fortgesetzt, so wird es mit dem Erben fortgesetzt. In diesem Fall ist sowohl der Erbe als auch der Vermieter berechtigt, das Mietverhältnis innerhalb eines Monats außerordentlich mit der gesetzlichen Frist zu kündigen, nachdem sie vom Tod des Mieters und davon Kenntnis erlangt haben, dass ein Eintritt in das Mietverhältnis oder dessen Fortsetzung nicht erfolgt sind.
 
@@ -5387,8 +5991,7 @@ Dem Mieter steht kein Zurückbehaltungsrecht gegen den Rückgabeanspruch des Ver
 
 (3) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
-### § 572 — Vereinbartes Rücktrittsrecht; Mietverhältnis unter
-auflösender Bedingung
+### § 572 — Vereinbartes Rücktrittsrecht; Mietverhältnis unter auflösender Bedingung
 
 (1) Auf eine Vereinbarung, nach der der Vermieter berechtigt sein soll, nach Überlassung des Wohnraums an den Mieter vom Vertrag zurückzutreten, kann der Vermieter sich nicht berufen.
 
@@ -5492,8 +6095,7 @@ auflösender Bedingung
 
 (3) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
-### § 574c — Weitere Fortsetzung des Mietverhältnisses bei
-unvorhergesehenen Umständen
+### § 574c — Weitere Fortsetzung des Mietverhältnisses bei unvorhergesehenen Umständen
 
 (1) Ist auf Grund der §§ 574 bis 574b durch Einigung oder Urteil bestimmt worden, dass das Mietverhältnis auf bestimmte Zeit fortgesetzt wird, so kann der Mieter dessen weitere Fortsetzung nur verlangen, wenn dies durch eine wesentliche Änderung der Umstände gerechtfertigt ist oder wenn Umstände nicht eingetreten sind, deren vorgesehener Eintritt für die Zeitdauer der Fortsetzung bestimmend gewesen war.
 
@@ -5512,6 +6114,8 @@ unvorhergesehenen Umständen
 2. in zulässiger Weise die Räume beseitigen oder so wesentlich verändern oder instand setzen will, dass die Maßnahmen durch eine Fortsetzung des Mietverhältnisses erheblich erschwert würden, oder
 
 3. die Räume an einen zur Dienstleistung Verpflichteten vermieten will
+
+und er dem Mieter den Grund der Befristung bei Vertragsschluss schriftlich mitteilt. Anderenfalls gilt das Mietverhältnis als auf unbestimmte Zeit abgeschlossen.
 
 (2) Der Mieter kann vom Vermieter frühestens vier Monate vor Ablauf der Befristung verlangen, dass dieser ihm binnen eines Monats mitteilt, ob der Befristungsgrund noch besteht. Erfolgt die Mitteilung später, so kann der Mieter eine Verlängerung des Mietverhältnisses um den Zeitraum der Verspätung verlangen.
 
@@ -5563,8 +6167,7 @@ unvorhergesehenen Umständen
 
 (2) Eine zum Nachteil des Mieters abweichende Vereinbarung ist unwirksam.
 
-## Kapitel 6: Besonderheiten bei der Bildung von
-Wohnungseigentum an vermieteten Wohnungen
+## Kapitel 6: Besonderheiten bei der Bildung von Wohnungseigentum an vermieteten Wohnungen
 
 ### § 577 — Vorkaufsrecht des Mieters
 
@@ -5589,6 +6192,8 @@ Wohnungseigentum an vermieteten Wohnungen
 1. an eine Personengesellschaft oder an mehrere Erwerber veräußert worden ist oder
 
 2. zu Gunsten einer Personengesellschaft oder mehrerer Erwerber mit einem Recht belastet worden ist, durch dessen Ausübung dem Mieter der vertragsgemäße Gebrauch entzogen wird.
+
+Satz 1 ist nicht anzuwenden, wenn die Gesellschafter oder Erwerber derselben Familie oder demselben Haushalt angehören oder vor Überlassung des Wohnraums an den Mieter Wohnungseigentum begründet worden ist.
 
 (2) Die Frist nach Absatz 1 oder nach Absatz 1a beträgt bis zu zehn Jahre, wenn die ausreichende Versorgung der Bevölkerung mit Mietwohnungen zu angemessenen Bedingungen in einer Gemeinde oder einem Teil einer Gemeinde besonders gefährdet ist und diese Gebiete nach Satz 2 bestimmt sind. Die Landesregierungen werden ermächtigt, diese Gebiete und die Frist nach Satz 1 durch Rechtsverordnung für die Dauer von jeweils höchstens zehn Jahren zu bestimmen.
 
@@ -5624,6 +6229,8 @@ Wohnungseigentum an vermieteten Wohnungen
 
 2. § 543 Absatz 2 Satz 1 Nummer 1 und Absatz 4 über die Rechte bei unterbliebener Bereitstellung.
 
+An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a. Der Anwendungsausschluss nach Satz 1 Nummer 2 gilt nicht, wenn der Vertrag die Bereitstellung eines körperlichen Datenträgers zum Gegenstand hat, der ausschließlich als Träger digitaler Inhalte dient.
+
 (2) Wenn der Verbraucher einen Verbrauchervertrag nach Absatz 1 wegen unterbliebener Bereitstellung (§ 327c), Mangelhaftigkeit (§ 327m) oder Änderung (§ 327r Absatz 3 und 4) des digitalen Produkts beendet, sind die §§ 546 bis 548 nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
 
 (3) Für einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, dem Verbraucher eine Sache zu vermieten, die ein digitales Produkt enthält oder mit ihm verbunden ist, gelten die Anwendungsausschlüsse nach den Absätzen 1 und 2 entsprechend für diejenigen Bestandteile des Vertrags, die das digitale Produkt betreffen.
@@ -5657,6 +6264,8 @@ Stirbt der Mieter, so ist sowohl der Erbe als auch der Vermieter berechtigt, das
 1. wenn die Miete nach Tagen bemessen ist, an jedem Tag zum Ablauf des folgenden Tages;
 
 2. wenn die Miete nach längeren Zeitabschnitten bemessen ist, spätestens am dritten Tag vor dem Tag, mit dessen Ablauf das Mietverhältnis enden soll.
+
+Die Vorschriften über die Beendigung von Verbraucherverträgen über digitale Produkte bleiben unberührt.
 
 (4) Absatz 1 Nr. 3, Absatz 2 und 3 Nr. 2 sind auch anzuwenden, wenn ein Mietverhältnis außerordentlich mit der gesetzlichen Frist gekündigt werden kann.
 
@@ -5742,8 +6351,7 @@ Wird der Landpachtvertrag für längere Zeit als zwei Jahre nicht in Textform ge
 
 Der Verpächter hat die auf der Pachtsache ruhenden Lasten zu tragen.
 
-### § 587 — Fälligkeit der Pacht; Entrichtung der Pacht bei persönlicher
-Verhinderung des Pächters
+### § 587 — Fälligkeit der Pacht; Entrichtung der Pacht bei persönlicher Verhinderung des Pächters
 
 (1) Die Pacht ist am Ende der Pachtzeit zu entrichten. Ist die Pacht nach Zeitabschnitten bemessen, so ist sie am ersten Werktag nach dem Ablauf der einzelnen Zeitabschnitte zu entrichten.
 
@@ -5769,8 +6377,7 @@ Verhinderung des Pächters
 
 (2) Überlässt der Pächter die Nutzung der Pachtsache einem Dritten, so hat er ein Verschulden, das dem Dritten bei der Nutzung zur Last fällt, zu vertreten, auch wenn der Verpächter die Erlaubnis zur Überlassung erteilt hat.
 
-### § 590 — Änderung der landwirtschaftlichen Bestimmung oder der
-bisherigen Nutzung
+### § 590 — Änderung der landwirtschaftlichen Bestimmung oder der bisherigen Nutzung
 
 (1) Der Pächter darf die landwirtschaftliche Bestimmung der Pachtsache nur mit vorheriger Erlaubnis des Verpächters ändern.
 
@@ -5873,6 +6480,8 @@ Die Kündigung bedarf der schriftlichen Form.
 1. bei einem Betriebspachtverhältnis der Betrieb seine wirtschaftliche Lebensgrundlage bildet,
 
 2. bei dem Pachtverhältnis über ein Grundstück der Pächter auf dieses Grundstück zur Aufrechterhaltung seines Betriebs, der seine wirtschaftliche Lebensgrundlage bildet, angewiesen ist
+
+und die vertragsmäßige Beendigung des Pachtverhältnisses für den Pächter oder seine Familie eine Härte bedeuten würde, die auch unter Würdigung der berechtigten Interessen des Verpächters nicht zu rechtfertigen ist. Die Fortsetzung kann unter diesen Voraussetzungen wiederholt verlangt werden.
 
 (2) Im Falle des Absatzes 1 kann der Pächter verlangen, dass das Pachtverhältnis so lange fortgesetzt wird, wie dies unter Berücksichtigung aller Umstände angemessen ist. Ist dem Verpächter nicht zuzumuten, das Pachtverhältnis nach den bisher geltenden Vertragsbedingungen fortzusetzen, so kann der Pächter nur verlangen, dass es unter einer angemessenen Änderung der Bedingungen fortgesetzt wird.
 
@@ -6005,6 +6614,15 @@ Ein Entgelt hat der Darlehensnehmer spätestens bei Rückerstattung der überlas
 ### § 610
 
 (weggefallen)
+
+## Titel 8: Dienstvertrag und ähnliche Verträge
+
+
+Amtlicher Hinweis: Dieser Titel dient der Umsetzung
+
+1. der Richtlinie 76/207/EWG des Rates vom 9. Februar 1976 zur Verwirklichung des Grundsatzes der Gleichbehandlung von Männern und Frauen hinsichtlich des Zugangs zur Beschäftigung, zur Berufsbildung und zum beruflichen Aufstieg sowie in Bezug auf die Arbeitsbedingungen (ABl. EG Nr. L 39 S. 40) und
+
+2. der Richtlinie 77/187/EWG des Rates vom 14. Februar 1977 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Betriebsteilen (ABl. EG Nr. L 61 S. 26).
 
 ## Untertitel 1: Dienstvertrag
 
@@ -6150,6 +6768,8 @@ Bei einem Dienstverhältnis, das kein Arbeitsverhältnis im Sinne des § 622 ist
 
 2. wenn der Arbeitgeber in der Regel nicht mehr als 20 Arbeitnehmer ausschließlich der zu ihrer Berufsbildung Beschäftigten beschäftigt und die Kündigungsfrist vier Wochen nicht unterschreitet.
 
+Bei der Feststellung der Zahl der beschäftigten Arbeitnehmer sind teilzeitbeschäftigte Arbeitnehmer mit einer regelmäßigen wöchentlichen Arbeitszeit von nicht mehr als 20 Stunden mit 0,5 und nicht mehr als 30 Stunden mit 0,75 zu berücksichtigen. Die einzelvertragliche Vereinbarung längerer als der in den Absätzen 1 bis 3 genannten Kündigungsfristen bleibt hiervon unberührt.
+
 (6) Für die Kündigung des Arbeitsverhältnisses durch den Arbeitnehmer darf keine längere Frist vereinbart werden als für die Kündigung durch den Arbeitgeber.
 
 ### § 623 — Schriftform der Kündigung
@@ -6232,6 +6852,8 @@ Auf das Behandlungsverhältnis sind die Vorschriften über das Dienstverhältnis
 
 3. für den Patienten verständlich sein.
 
+Dem Patienten sind Abschriften von Unterlagen, die er im Zusammenhang mit der Aufklärung oder Einwilligung unterzeichnet hat, auszuhändigen.
+
 (3) Der Aufklärung des Patienten bedarf es nicht, soweit diese ausnahmsweise aufgrund besonderer Umstände entbehrlich ist, insbesondere wenn die Maßnahme unaufschiebbar ist oder der Patient auf die Aufklärung ausdrücklich verzichtet hat.
 
 (4) Ist nach § 630d Absatz 1 Satz 2 die Einwilligung eines hierzu Berechtigten einzuholen, ist dieser nach Maßgabe der Absätze 1 bis 3 aufzuklären.
@@ -6299,6 +6921,8 @@ Auf das Behandlungsverhältnis sind die Vorschriften über das Dienstverhältnis
 1. wenn es sich für die nach dem Vertrag vorausgesetzte, sonst
 
 2. für die gewöhnliche Verwendung eignet und eine Beschaffenheit aufweist, die bei Werken der gleichen Art üblich ist und die der Besteller nach der Art des Werkes erwarten kann.
+
+Einem Sachmangel steht es gleich, wenn der Unternehmer ein anderes als das bestellte Werk oder das Werk in zu geringer Menge herstellt.
 
 (3) Das Werk ist frei von Rechtsmängeln, wenn Dritte in Bezug auf das Werk keine oder nur die im Vertrag übernommenen Rechte gegen den Besteller geltend machen können.
 
@@ -6388,6 +7012,8 @@ Auf eine Vereinbarung, durch welche die Rechte des Bestellers wegen eines Mangel
 
 3. wenn der Unternehmer dem Besteller erfolglos eine angemessene Frist zur Auskunft über die in den Nummern 1 und 2 bezeichneten Umstände bestimmt hat.
 
+Hat der Besteller dem Dritten wegen möglicher Mängel des Werks Sicherheit geleistet, gilt Satz 1 nur, wenn der Unternehmer dem Besteller entsprechende Sicherheit leistet.
+
 (3) Kann der Besteller die Beseitigung eines Mangels verlangen, so kann er nach der Fälligkeit die Zahlung eines angemessenen Teils der Vergütung verweigern; angemessen ist in der Regel das Doppelte der für die Beseitigung des Mangels erforderlichen Kosten.
 
 (4) Eine in Geld festgesetzte Vergütung hat der Besteller von der Abnahme des Werkes an zu verzinsen, sofern nicht die Vergütung gestundet ist.
@@ -6466,7 +7092,9 @@ Der Besteller kann bis zur Vollendung des Werkes jederzeit den Vertrag kündigen
 
 3. einen körperlichen Datenträger herzustellen, der ausschließlich als Träger digitaler Inhalte dient,
 
-(3) Auf einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, einen herzustellenden körperlichen Datenträger zu liefern, der ausschließlich als Träger digitaler Inhalte dient, sind abweichend von Absatz 1 Satz 1 und 2 § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1, Absatz 4 bis 6 und die §§ 476 und 477 über die Rechte bei Mängeln nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
+sind die §§ 633 bis 639 über die Rechte bei Mängeln sowie § 640 über die Abnahme nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a. Die §§ 641, 644 und 645 sind mit der Maßgabe anzuwenden, dass an die Stelle der Abnahme die Bereitstellung des digitalen Produkts (§ 327b Absatz 3 bis 5) tritt.
+
+(3) Abweichend von Absatz 1 Satz 1 und 2 sind auf einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, einen herzustellenden körperlichen Datenträger zu liefern, der ausschließlich als Träger digitaler Inhalte dient, § 433 Absatz 1 Satz 2, die §§ 434 bis 442, 475 Absatz 3 Satz 1 und Absatz 5 bis 7 sowie die §§ 476 und 477 über die Rechte bei Mängeln nicht anzuwenden. An die Stelle der nach Satz 1 nicht anzuwendenden Vorschriften treten die Vorschriften des Abschnitts 3 Titel 2a.
 
 (4) Für einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, eine Sache herzustellen, die ein digitales Produkt enthält oder mit digitalen Produkten verbunden ist, gilt der Anwendungsausschluss nach Absatz 2 entsprechend für diejenigen Bestandteile des Vertrags, welche die digitalen Produkte betreffen. Für einen Verbrauchervertrag, bei dem der Unternehmer sich verpflichtet, eine herzustellende Sache zu liefern, die ein digitales Produkt enthält oder mit digitalen Produkten verbunden ist, gilt der Anwendungsausschluss nach Absatz 3 entsprechend für diejenigen Bestandteile des Vertrags, welche die digitalen Produkte betreffen.
 
@@ -6485,6 +7113,8 @@ Der Besteller kann bis zur Vollendung des Werkes jederzeit den Vertrag kündigen
 1. eine Änderung des vereinbarten Werkerfolgs (§ 631 Absatz 2) oder
 
 2. eine Änderung, die zur Erreichung des vereinbarten Werkerfolgs notwendig ist,
+
+streben die Vertragsparteien Einvernehmen über die Änderung und die infolge der Änderung zu leistende Mehr- oder Mindervergütung an. Der Unternehmer ist verpflichtet, ein Angebot über die Mehr- oder Mindervergütung zu erstellen, im Falle einer Änderung nach Satz 1 Nummer 1 jedoch nur, wenn ihm die Ausführung der Änderung zumutbar ist. Macht der Unternehmer betriebsinterne Vorgänge für die Unzumutbarkeit einer Anordnung nach Absatz 1 Satz 1 Nummer 1 geltend, trifft ihn die Beweislast hierfür. Trägt der Besteller die Verantwortung für die Planung des Bauwerks oder der Außenanlage, ist der Unternehmer nur dann zur Erstellung eines Angebots über die Mehr- oder Mindervergütung verpflichtet, wenn der Besteller die für die Änderung erforderliche Planung vorgenommen und dem Unternehmer zur Verfügung gestellt hat. Begehrt der Besteller eine Änderung, für die dem Unternehmer nach § 650c Absatz 1 Satz 2 kein Anspruch auf Vergütung für vermehrten Aufwand zusteht, streben die Parteien nur Einvernehmen über die Änderung an; Satz 2 findet in diesem Fall keine Anwendung.
 
 (2) Erzielen die Parteien binnen 30 Tagen nach Zugang des Änderungsbegehrens beim Unternehmer keine Einigung nach Absatz 1, kann der Besteller die Änderung in Textform anordnen. Der Unternehmer ist verpflichtet, der Anordnung des Bestellers nachzukommen, einer Anordnung nach Absatz 1 Satz 1 Nummer 1 jedoch nur, wenn ihm die Ausführung zumutbar ist. Absatz 1 Satz 3 gilt entsprechend.
 
@@ -6522,6 +7152,8 @@ Der Unternehmer kann für seine Forderungen aus dem Vertrag die Einräumung eine
 
 2. Verbraucher ist und es sich um einen Verbraucherbauvertrag nach § 650i oder um einen Bauträgervertrag nach § 650u handelt.
 
+Satz 1 Nummer 2 gilt nicht bei Betreuung des Bauvorhabens durch einen zur Verfügung über die Finanzierungsmittel des Bestellers ermächtigten Baubetreuer.
+
 (7) Eine von den Absätzen 1 bis 5 abweichende Vereinbarung ist unwirksam.
 
 ### § 650g — Zustandsfeststellung bei Verweigerung der Abnahme; Schlussrechnung
@@ -6537,6 +7169,8 @@ Der Unternehmer kann für seine Forderungen aus dem Vertrag die Einräumung eine
 1. der Besteller das Werk abgenommen hat oder die Abnahme nach § 641 Absatz 2 entbehrlich ist und
 
 2. der Unternehmer dem Besteller eine prüffähige Schlussrechnung erteilt hat.
+
+Die Schlussrechnung ist prüffähig, wenn sie eine übersichtliche Aufstellung der erbrachten Leistungen enthält und für den Besteller nachvollziehbar ist. Sie gilt als prüffähig, wenn der Besteller nicht innerhalb von 30 Tagen nach Zugang der Schlussrechnung begründete Einwendungen gegen ihre Prüffähigkeit erhoben hat.
 
 ### § 650h — Schriftform der Kündigung
 
@@ -6656,15 +7290,23 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 
 2. die Beherbergung, außer wenn sie Wohnzwecken dient,
 
-3. die Vermietung a)von vierrädrigen Kraftfahrzeugen gemäß § 3 Absatz 1 der EG-Fahrzeuggenehmigungsverordnung vom 3. Februar 2011 (BGBl. I S. 126), die zuletzt durch Artikel 7 der Verordnung vom 23. März 2017 (BGBl. I S. 522) geändert worden ist, undb)von Krafträdern der Fahrerlaubnisklasse A gemäß § 6 Absatz 1 der Fahrerlaubnis-Verordnung vom 13. Dezember 2010 (BGBl. I S. 1980), die zuletzt durch Artikel 4 der Verordnung vom 18. Mai 2017 (BGBl. I S. 1282) geändert worden ist, von vierrädrigen Kraftfahrzeugen gemäß § 3 Absatz 1 der EG-Fahrzeuggenehmigungsverordnung vom 3. Februar 2011 (BGBl. I S. 126), die zuletzt durch Artikel 7 der Verordnung vom 23. März 2017 (BGBl. I S. 522) geändert worden ist, und von Krafträdern der Fahrerlaubnisklasse A gemäß § 6 Absatz 1 der Fahrerlaubnis-Verordnung vom 13. Dezember 2010 (BGBl. I S. 1980), die zuletzt durch Artikel 4 der Verordnung vom 18. Mai 2017 (BGBl. I S. 1282) geändert worden ist,
+3. die Vermietung
+
+a) von vierrädrigen Kraftfahrzeugen gemäß § 3 Absatz 1 der EG-Fahrzeuggenehmigungsverordnung vom 3. Februar 2011 (BGBl. I S. 126), die zuletzt durch Artikel 7 der Verordnung vom 23. März 2017 (BGBl. I S. 522) geändert worden ist, und
+
+b) von Krafträdern der Fahrerlaubnisklasse A gemäß § 6 Absatz 1 der Fahrerlaubnis-Verordnung vom 13. Dezember 2010 (BGBl. I S. 1980), die zuletzt durch Artikel 4 der Verordnung vom 18. Mai 2017 (BGBl. I S. 1282) geändert worden ist,
 
 4. jede touristische Leistung, die nicht Reiseleistung im Sinne der Nummern 1 bis 3 ist.
+
+Nicht als Reiseleistungen nach Satz 1 gelten Reiseleistungen, die wesensmäßig Bestandteil einer anderen Reiseleistung sind.
 
 (4) Keine Pauschalreise liegt vor, wenn nur eine Art von Reiseleistung im Sinne des Absatzes 3 Satz 1 Nummer 1 bis 3 mit einer oder mehreren touristischen Leistungen im Sinne des Absatzes 3 Satz 1 Nummer 4 zusammengestellt wird und die touristischen Leistungen
 
 1. keinen erheblichen Anteil am Gesamtwert der Zusammenstellung ausmachen und weder ein wesentliches Merkmal der Zusammenstellung darstellen noch als solches beworben werden oder
 
 2. erst nach Beginn der Erbringung einer Reiseleistung im Sinne des Absatzes 3 Satz 1 Nummer 1 bis 3 ausgewählt und vereinbart werden.
+
+Touristische Leistungen machen im Sinne des Satzes 1 Nummer 1 keinen erheblichen Anteil am Gesamtwert der Zusammenstellung aus, wenn auf sie weniger als 25 Prozent des Gesamtwertes entfallen.
 
 (5) Die Vorschriften über Pauschalreiseverträge gelten nicht für Verträge über Reisen, die
 
@@ -6684,6 +7326,8 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 
 3. der Unternehmer die Reiseleistungen unter der Bezeichnung „Pauschalreise“ oder unter einer ähnlichen Bezeichnung bewirbt oder auf diese Weise zu verschaffen verspricht.
 
+In diesen Fällen ist der Unternehmer Reiseveranstalter. Der Buchungsvorgang im Sinne des Satzes 2 Nummer 1 beginnt noch nicht, wenn der Reisende hinsichtlich seines Reisewunsches befragt wird und zu Reiseangeboten lediglich beraten wird.
+
 (2) Vertriebsstellen im Sinne dieses Gesetzes sind
 
 1. unbewegliche und bewegliche Gewerberäume,
@@ -6691,6 +7335,8 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 2. Webseiten für den elektronischen Geschäftsverkehr und ähnliche Online-Verkaufsplattformen,
 
 3. Telefondienste.
+
+Wird bei mehreren Webseiten und ähnlichen Online-Verkaufsplattformen nach Satz 1 Nummer 2 der Anschein eines einheitlichen Auftritts begründet, handelt es sich um eine Vertriebsstelle.
 
 ### § 651c — Verbundene Online-Buchungsverfahren
 
@@ -6734,7 +7380,15 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 
 1. der Vertrag diese Möglichkeit vorsieht und zudem einen Hinweis auf die Verpflichtung des Reiseveranstalters zur Senkung des Reisepreises nach Absatz 4 Satz 1 sowie die Angabe enthält, wie Änderungen des Reisepreises zu berechnen sind, und
 
-2. die Erhöhung des Reisepreises sich unmittelbar ergibt aus einer nach Vertragsschluss erfolgten a)Erhöhung des Preises für die Beförderung von Personen aufgrund höherer Kosten für Treibstoff oder andere Energieträger,b)Erhöhung der Steuern und sonstigen Abgaben für vereinbarte Reiseleistungen, wie Touristenabgaben, Hafen- oder Flughafengebühren, oderc)Änderung der für die betreffende Pauschalreise geltenden Wechselkurse. Erhöhung des Preises für die Beförderung von Personen aufgrund höherer Kosten für Treibstoff oder andere Energieträger, Erhöhung der Steuern und sonstigen Abgaben für vereinbarte Reiseleistungen, wie Touristenabgaben, Hafen- oder Flughafengebühren, oder Änderung der für die betreffende Pauschalreise geltenden Wechselkurse.
+2. die Erhöhung des Reisepreises sich unmittelbar ergibt aus einer nach Vertragsschluss erfolgten
+
+a) Erhöhung des Preises für die Beförderung von Personen aufgrund höherer Kosten für Treibstoff oder andere Energieträger,
+
+b) Erhöhung der Steuern und sonstigen Abgaben für vereinbarte Reiseleistungen, wie Touristenabgaben, Hafen- oder Flughafengebühren, oder
+
+c) Änderung der für die betreffende Pauschalreise geltenden Wechselkurse.
+
+Der Reiseveranstalter hat den Reisenden auf einem dauerhaften Datenträger klar und verständlich über die Preiserhöhung und deren Gründe zu unterrichten und hierbei die Berechnung der Preiserhöhung mitzuteilen. Eine Preiserhöhung ist nur wirksam, wenn sie diesen Anforderungen entspricht und die Unterrichtung des Reisenden nicht später als 20 Tage vor Reisebeginn erfolgt.
 
 (2) Andere Vertragsbedingungen als den Reisepreis kann der Reiseveranstalter einseitig nur ändern, wenn dies im Vertrag vorgesehen und die Änderung unerheblich ist. Der Reiseveranstalter hat den Reisenden auf einem dauerhaften Datenträger klar, verständlich und in hervorgehobener Weise über die Änderung zu unterrichten. Eine Änderung ist nur wirksam, wenn sie diesen Anforderungen entspricht und vor Reisebeginn erklärt wird.
 
@@ -6749,6 +7403,8 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 1. das Angebot zur Preiserhöhung annimmt oder
 
 2. seinen Rücktritt vom Vertrag erklärt.
+
+Satz 2 gilt für andere Vertragsänderungen als Preiserhöhungen entsprechend, wenn der Reiseveranstalter die Pauschalreise aus einem nach Vertragsschluss eingetretenen Umstand nur unter erheblicher Änderung einer der wesentlichen Eigenschaften der Reiseleistungen (Artikel 250 § 3 Nummer 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche) oder nur unter Abweichung von besonderen Vorgaben des Reisenden, die Inhalt des Vertrags geworden sind, verschaffen kann. Das Angebot zu einer Preiserhöhung kann nicht später als 20 Tage vor Reisebeginn, das Angebot zu sonstigen Vertragsänderungen nicht nach Reisebeginn unterbreitet werden.
 
 (2) Der Reiseveranstalter kann dem Reisenden in einem Angebot zu einer Preiserhöhung oder sonstigen Vertragsänderung nach Absatz 1 wahlweise auch die Teilnahme an einer anderen Pauschalreise (Ersatzreise) anbieten. Der Reiseveranstalter hat den Reisenden nach Maßgabe des Artikels 250 § 10 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Nach dem Ablauf der vom Reiseveranstalter bestimmten Frist gilt das Angebot zur Preiserhöhung oder sonstigen Vertragsänderung als angenommen.
 
@@ -6766,13 +7422,23 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 
 3. zu erwartender Erwerb durch anderweitige Verwendung der Reiseleistungen.
 
+Werden im Vertrag keine Entschädigungspauschalen festgelegt, bestimmt sich die Höhe der Entschädigung nach dem Reisepreis abzüglich des Werts der vom Reiseveranstalter ersparten Aufwendungen sowie abzüglich dessen, was er durch anderweitige Verwendung der Reiseleistungen erwirbt. Der Reiseveranstalter ist auf Verlangen des Reisenden verpflichtet, die Höhe der Entschädigung zu begründen.
+
 (3) Abweichend von Absatz 1 Satz 3 kann der Reiseveranstalter keine Entschädigung verlangen, wenn am Bestimmungsort oder in dessen unmittelbarer Nähe unvermeidbare, außergewöhnliche Umstände auftreten, die die Durchführung der Pauschalreise oder die Beförderung von Personen an den Bestimmungsort erheblich beeinträchtigen. Umstände sind unvermeidbar und außergewöhnlich im Sinne dieses Untertitels, wenn sie nicht der Kontrolle der Partei unterliegen, die sich hierauf beruft, und sich ihre Folgen auch dann nicht hätten vermeiden lassen, wenn alle zumutbaren Vorkehrungen getroffen worden wären.
 
 (4) Der Reiseveranstalter kann vor Reisebeginn in den folgenden Fällen vom Vertrag zurücktreten:
 
-1. für die Pauschalreise haben sich weniger Personen als die im Vertrag angegebene Mindestteilnehmerzahl angemeldet; in diesem Fall hat der Reiseveranstalter den Rücktritt innerhalb der im Vertrag bestimmten Frist zu erklären, jedoch spätestens a)20 Tage vor Reisebeginn bei einer Reisedauer von mehr als sechs Tagen,b)sieben Tage vor Reisebeginn bei einer Reisedauer von mindestens zwei und höchstens sechs Tagen,c)48 Stunden vor Reisebeginn bei einer Reisedauer von weniger als zwei Tagen, 20 Tage vor Reisebeginn bei einer Reisedauer von mehr als sechs Tagen, sieben Tage vor Reisebeginn bei einer Reisedauer von mindestens zwei und höchstens sechs Tagen, 48 Stunden vor Reisebeginn bei einer Reisedauer von weniger als zwei Tagen,
+1. für die Pauschalreise haben sich weniger Personen als die im Vertrag angegebene Mindestteilnehmerzahl angemeldet; in diesem Fall hat der Reiseveranstalter den Rücktritt innerhalb der im Vertrag bestimmten Frist zu erklären, jedoch spätestens
+
+a) 20 Tage vor Reisebeginn bei einer Reisedauer von mehr als sechs Tagen,
+
+b) sieben Tage vor Reisebeginn bei einer Reisedauer von mindestens zwei und höchstens sechs Tagen,
+
+c) 48 Stunden vor Reisebeginn bei einer Reisedauer von weniger als zwei Tagen,
 
 2. der Reiseveranstalter ist aufgrund unvermeidbarer, außergewöhnlicher Umstände an der Erfüllung des Vertrags gehindert; in diesem Fall hat er den Rücktritt unverzüglich nach Kenntnis von dem Rücktrittsgrund zu erklären.
+
+Tritt der Reiseveranstalter vom Vertrag zurück, verliert er den Anspruch auf den vereinbarten Reisepreis.
 
 (5) Wenn der Reiseveranstalter infolge eines Rücktritts zur Rückerstattung des Reisepreises verpflichtet ist, hat er unverzüglich, auf jeden Fall aber innerhalb von 14 Tagen nach dem Rücktritt zu leisten.
 
@@ -6785,6 +7451,8 @@ Der Unternehmer kann von dem Besteller Abschlagszahlungen nur verlangen, soweit 
 1. wenn sie sich für den nach dem Vertrag vorausgesetzten Nutzen eignet, ansonsten
 
 2. wenn sie sich für den gewöhnlichen Nutzen eignet und eine Beschaffenheit aufweist, die bei Pauschalreisen der gleichen Art üblich ist und die der Reisende nach der Art der Pauschalreise erwarten kann.
+
+Ein Reisemangel liegt auch vor, wenn der Reiseveranstalter Reiseleistungen nicht oder mit unangemessener Verspätung verschafft.
 
 (3) Ist die Pauschalreise mangelhaft, kann der Reisende, wenn die Voraussetzungen der folgenden Vorschriften vorliegen und soweit nichts anderes bestimmt ist,
 
@@ -6824,7 +7492,15 @@ Die in § 651i Absatz 3 bezeichneten Ansprüche des Reisenden verjähren in zwei
 
 1. der Leistungserbringer hat nach unmittelbar anwendbaren Regelungen der Europäischen Union dem Reisenden die Beherbergung für einen längeren Zeitraum anzubieten oder die Kosten hierfür zu tragen,
 
-2. der Reisende gehört zu einem der folgenden Personenkreise und der Reiseveranstalter wurde mindestens 48 Stunden vor Reisebeginn von den besonderen Bedürfnissen des Reisenden in Kenntnis gesetzt: a)Personen mit eingeschränkter Mobilität im Sinne des Artikels 2 Buchstabe a der Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität (ABl. L 204 vom 26.7.2006, S. 1; L 26 vom 26.1.2013, S. 34) und deren Begleitpersonen,b)Schwangere,c)unbegleitete Minderjährige,d)Personen, die besondere medizinische Betreuung benötigen. Personen mit eingeschränkter Mobilität im Sinne des Artikels 2 Buchstabe a der Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität (ABl. L 204 vom 26.7.2006, S. 1; L 26 vom 26.1.2013, S. 34) und deren Begleitpersonen, Schwangere, unbegleitete Minderjährige, Personen, die besondere medizinische Betreuung benötigen.
+2. der Reisende gehört zu einem der folgenden Personenkreise und der Reiseveranstalter wurde mindestens 48 Stunden vor Reisebeginn von den besonderen Bedürfnissen des Reisenden in Kenntnis gesetzt:
+
+a) Personen mit eingeschränkter Mobilität im Sinne des Artikels 2 Buchstabe a der Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität (ABl. L 204 vom 26.7.2006, S. 1; L 26 vom 26.1.2013, S. 34) und deren Begleitpersonen,
+
+b) Schwangere,
+
+c) unbegleitete Minderjährige,
+
+d) Personen, die besondere medizinische Betreuung benötigen.
 
 ### § 651l — Kündigung
 
@@ -6886,6 +7562,8 @@ Die in § 651i Absatz 3 bezeichneten Ansprüche des Reisenden verjähren in zwei
 
 5. der Verordnung (EU) Nr. 181/2011 des Europäischen Parlaments und des Rates vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004 (ABl. L 55 vom 28.2.2011, S. 1).
 
+Hat der Reisende vom Reiseveranstalter bereits Schadensersatz erhalten oder ist ihm infolge einer Minderung vom Reiseveranstalter bereits ein Betrag erstattet worden, so muss er sich den erhaltenen Betrag auf dasjenige anrechnen lassen, was ihm aufgrund desselben Ereignisses als Entschädigung oder als Erstattung infolge einer Minderung nach Maßgabe internationaler Übereinkünfte oder von auf solchen beruhenden gesetzlichen Vorschriften oder nach Maßgabe der in Satz 1 genannten Verordnungen geschuldet ist.
+
 ### § 651q — Beistandspflicht des Reiseveranstalters
 
 (1) Befindet sich der Reisende im Fall des § 651k Absatz 4 oder aus anderen Gründen in Schwierigkeiten, hat der Reiseveranstalter ihm unverzüglich in angemessener Weise Beistand zu gewähren, insbesondere durch
@@ -6906,11 +7584,15 @@ Die in § 651i Absatz 3 bezeichneten Ansprüche des Reisenden verjähren in zwei
 
 2. der Reisende im Hinblick auf erbrachte Reiseleistungen Zahlungsaufforderungen von Leistungserbringern nachkommt, deren Entgeltforderungen der Reiseveranstalter nicht erfüllt hat.
 
+Umfasst der Vertrag auch die Beförderung des Reisenden, hat der Reiseveranstalter zudem die vereinbarte Rückbeförderung und die Beherbergung des Reisenden bis zum Zeitpunkt der Rückbeförderung sicherzustellen. Der Zahlungsunfähigkeit des Reiseveranstalters stehen die Eröffnung des Insolvenzverfahrens über sein Vermögen und die Abweisung eines Eröffnungsantrags mangels Masse gleich.
+
 (2) Die Verpflichtungen nach Absatz 1 kann der Reiseveranstalter vorbehaltlich des Satzes 2 ab dem 1. November 2021 nur durch einen Absicherungsvertrag mit einem nach dem Reisesicherungsfondsgesetz zum Geschäftsbetrieb befugten Reisesicherungsfonds erfüllen. Reiseveranstalter, die im letzten abgeschlossenen Geschäftsjahr einen Umsatz im Sinne des § 1 Nummer 2 Buchstabe a des Reisesicherungsfondsgesetzes von weniger als 10 Millionen Euro erzielt haben, können im jeweils darauffolgenden Geschäftsjahr die Verpflichtungen nach Absatz 1 auch erfüllen
 
 1. durch eine Versicherung bei einem im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugten Versicherungsunternehmen oder
 
 2. durch ein Zahlungsversprechen eines im Geltungsbereich dieses Gesetzes zum Geschäftsbetrieb befugten Kreditinstituts.
+
+Der Reiseveranstalter muss die Verpflichtungen nach Absatz 1 ohne Rücksicht auf den Wohnsitz des Reisenden, den Ort der Abreise und den Ort des Vertragsschlusses erfüllen.
 
 (3) Der Reisesicherungsfonds, der Versicherer oder das Kreditinstitut (Absicherer) kann dem Reisenden die Fortsetzung der Pauschalreise anbieten. Verlangt der Reisende eine Erstattung nach Absatz 1, hat der Absicherer diesen Anspruch unverzüglich zu erfüllen. Versicherer und Kreditinstitute können ihre aus Verträgen nach Absatz 2 Satz 2 Nummer 1 und 2 folgende Einstandspflicht für jede Insolvenz eines Reiseveranstalters, der im letzten abgeschlossenen Geschäftsjahr einen Umsatz im Sinne des § 1 Nummer 2 Buchstabe a des Reisesicherungsfondsgesetzes von weniger als 3 Millionen Euro erzielt hat, auf 1 Million Euro begrenzen. Übersteigen in diesem Fall die zu erbringenden Leistungen den vereinbarten Höchstbetrag, so verringern sich die einzelnen Leistungsansprüche der Reisenden in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 
@@ -6960,9 +7642,15 @@ Der Reiseveranstalter darf eine Rückbeförderung des Reisenden nur vereinbaren 
 
 (1) Ein Unternehmer ist Vermittler verbundener Reiseleistungen, wenn er für den Zweck derselben Reise, die keine Pauschalreise ist,
 
-1. dem Reisenden anlässlich eines einzigen Besuchs in seiner Vertriebsstelle oder eines einzigen Kontakts mit seiner Vertriebsstelle Verträge mit anderen Unternehmern über mindestens zwei verschiedene Arten von Reiseleistungen vermittelt und der Reisende diese Leistungen getrennt auswählt und a)getrennt bezahlt oderb)sich bezüglich jeder Leistung getrennt zur Zahlung verpflichtet oder getrennt bezahlt oder sich bezüglich jeder Leistung getrennt zur Zahlung verpflichtet oder
+1. dem Reisenden anlässlich eines einzigen Besuchs in seiner Vertriebsstelle oder eines einzigen Kontakts mit seiner Vertriebsstelle Verträge mit anderen Unternehmern über mindestens zwei verschiedene Arten von Reiseleistungen vermittelt und der Reisende diese Leistungen getrennt auswählt und
+
+a) getrennt bezahlt oder
+
+b) sich bezüglich jeder Leistung getrennt zur Zahlung verpflichtet oder
 
 2. dem Reisenden, mit dem er einen Vertrag über eine Reiseleistung geschlossen hat oder dem er einen solchen Vertrag vermittelt hat, in gezielter Weise mindestens einen Vertrag mit einem anderen Unternehmer über eine andere Art von Reiseleistung vermittelt und der weitere Vertrag spätestens 24 Stunden nach der Bestätigung des Vertragsschlusses über die erste Reiseleistung geschlossen wird.
+
+Eine Vermittlung in gezielter Weise im Sinne des Satzes 1 Nummer 2 liegt insbesondere dann nicht vor, wenn der Unternehmer den Reisenden lediglich mit einem anderen Unternehmer in Kontakt bringt. Im Übrigen findet auf Satz 1 § 651a Absatz 4 Satz 1 Nummer 1, Satz 2 und Absatz 5 Nummer 1 und 3 entsprechende Anwendung. § 651a Absatz 5 Nummer 2 ist unabhängig von der Höhe des Reisepreises entsprechend anzuwenden.
 
 (2) Der Vermittler verbundener Reiseleistungen ist verpflichtet, den Reisenden nach Maßgabe des Artikels 251 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren.
 
@@ -6972,7 +7660,9 @@ Der Reiseveranstalter darf eine Rückbeförderung des Reisenden nur vereinbaren 
 
 2. der Reisende im Hinblick auf erbrachte Reiseleistungen Zahlungsaufforderungen nicht befriedigter anderer Unternehmer im Sinne des Absatzes 1 Satz 1 nachkommt.
 
-(4) Erfüllt der Vermittler verbundener Reiseleistungen seine Pflichten aus den Absätzen 2 und 3 nicht, finden auf das Rechtsverhältnis zwischen ihm und dem Reisenden § 312 Absatz 7 Satz 2 sowie die §§ 651e, 651h bis 651q und 651v Absatz 4 entsprechende Anwendung.
+Hat sich der Vermittler verbundener Reiseleistungen selbst zur Beförderung des Reisenden verpflichtet, hat er zudem die vereinbarte Rückbeförderung und die Beherbergung bis zum Zeitpunkt der Rückbeförderung sicherzustellen. Der Zahlungsunfähigkeit stehen die Eröffnung des Insolvenzverfahrens über das Vermögen des Vermittlers verbundener Reiseleistungen und die Abweisung eines Eröffnungsantrags mangels Masse gleich. § 651r Absatz 2 bis 4 sowie die §§ 651s und 651t sind entsprechend anzuwenden.
+
+(4) Erfüllt der Vermittler verbundener Reiseleistungen seine Pflichten aus den Absätzen 2 und 3 nicht, finden auf das Rechtsverhältnis zwischen ihm und dem Reisenden § 312 Absatz 6 Satz 2 sowie die §§ 651e, 651h bis 651q und 651v Absatz 4 entsprechende Anwendung.
 
 (5) Kommen infolge der Vermittlung nach Absatz 1 ein oder mehrere Verträge über Reiseleistungen mit dem Reisenden zustande, hat der jeweilige andere Unternehmer den Vermittler verbundener Reiseleistungen über den Umstand des Vertragsschlusses zu unterrichten. Die Pflicht nach Satz 1 besteht nicht, wenn der Vermittler verbundener Reiseleistungen den Vertrag als Vertreter des anderen Unternehmers geschlossen hat.
 
@@ -7010,27 +7700,29 @@ Der Anspruch auf den Maklerlohn und den Ersatz von Aufwendungen ist ausgeschloss
 
 Ist für den Nachweis der Gelegenheit zum Abschluss eines Dienstvertrags oder für die Vermittlung eines solchen Vertrags ein unverhältnismäßig hoher Maklerlohn vereinbart worden, so kann er auf Antrag des Schuldners durch Urteil auf den angemessenen Betrag herabgesetzt werden. Nach der Entrichtung des Lohnes ist die Herabsetzung ausgeschlossen.
 
-## Untertitel 2: Vermittlung von Verbraucherdarlehensverträgen und entgeltlichen Finanzierungshilfen
+## Untertitel 2: Vermittlung von Verbraucherdarlehensverträgen und Finanzierungshilfen
 
 ### § 655a — Darlehensvermittlungsvertrag
 
 (1) Für einen Vertrag, nach dem es ein Unternehmer unternimmt, einem Verbraucher
 
-1. gegen eine vom Verbraucher oder einem Dritten zu leistende Vergütung einen Verbraucherdarlehensvertrag oder eine entgeltliche Finanzierungshilfe zu vermitteln,
+1. gegen eine vom Verbraucher oder einem Dritten zu leistende Vergütung einen Verbraucherdarlehensvertrag oder eine Finanzierungshilfe nach § 506 zu vermitteln,
 
 2. die Gelegenheit zum Abschluss eines Vertrags nach Nummer 1 nachzuweisen oder
 
 3. auf andere Weise beim Abschluss eines Vertrags nach Nummer 1 behilflich zu sein,
 
-(2) Der Darlehensvermittler ist verpflichtet, den Verbraucher nach Maßgabe des Artikels 247 § 13 Absatz 2 und § 13b Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Der Darlehensvermittler ist gegenüber dem Verbraucher zusätzlich wie ein Darlehensgeber gemäß § 491a verpflichtet. Satz 2 gilt nicht für Warenlieferanten oder Dienstleistungserbringer, die in lediglich untergeordneter Funktion als Darlehensvermittler von Allgemein-Verbraucherdarlehen oder von entsprechenden entgeltlichen Finanzierungshilfen tätig werden, etwa indem sie als Nebenleistung den Abschluss eines verbundenen Verbraucherdarlehensvertrags vermitteln.
+gelten vorbehaltlich des Satzes 2 die folgenden Vorschriften dieses Untertitels. Bei Finanzierungshilfen nach § 506, die den Ausnahmen des § 491 Absatz 2 Satz 2 Nummer 1 bis 3 und Absatz 3 Satz 2 entsprechen, gelten die Vorschriften dieses Untertitels nicht.
 
-(3) Bietet der Darlehensvermittler im Zusammenhang mit der Vermittlung eines Immobiliar-Verbraucherdarlehensvertrags oder entsprechender entgeltlicher Finanzierungshilfen Beratungsleistungen gemäß § 511 Absatz 1 an, so gilt § 511 entsprechend. § 511 Absatz 2 Satz 2 gilt entsprechend mit der Maßgabe, dass der Darlehensvermittler eine ausreichende Zahl von am Markt verfügbaren Darlehensverträgen zu prüfen hat. Ist der Darlehensvermittler nur im Namen und unter der unbeschränkten und vorbehaltlosen Verantwortung nur eines Darlehensgebers oder einer begrenzten Zahl von Darlehensgebern tätig, die am Markt keine Mehrheit darstellt, so braucht der Darlehensvermittler abweichend von Satz 2 nur Darlehensverträge aus der Produktpalette dieser Darlehensgeber zu berücksichtigen.
+(2) Der Darlehensvermittler ist verpflichtet, den Verbraucher nach Maßgabe des Artikels 247 § 13 Absatz 2 und § 13b Absatz 1 und des Artikels 247a § 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu informieren. Der Darlehensvermittler ist gegenüber dem Verbraucher zusätzlich wie ein Darlehensgeber gemäß § 491a verpflichtet. Satz 2 gilt hinsichtlich § 491a Absatz 1 und 2 nicht für Warenlieferanten oder Dienstleistungserbringer, die in lediglich untergeordneter Funktion als Darlehensvermittler von Allgemein-Verbraucherdarlehen oder von entsprechenden Finanzierungshilfen tätig werden, etwa indem sie als Nebenleistung den Abschluss eines verbundenen Verbraucherdarlehensvertrags vermitteln.
 
-### § 655b — Schriftform bei einem Vertrag mit einem Verbraucher
+(3) Bietet der Darlehensvermittler im Zusammenhang mit der Vermittlung eines Verbraucherdarlehensvertrags oder einer entsprechenden Finanzierungshilfe nach § 506 Beratungsleistungen gemäß § 511 Absatz 1 an, so gilt § 511 entsprechend. § 511 Absatz 2 Satz 2 gilt bei der Vermittlung eines Immobiliar-Verbraucherdarlehensvertrages oder einer entsprechenden Finanzierungshilfe entsprechend mit der Maßgabe, dass der Darlehensvermittler eine ausreichende Zahl von am Markt verfügbaren Darlehensverträgen zu prüfen hat. Ist der Darlehensvermittler nur im Namen und unter der unbeschränkten und vorbehaltlosen Verantwortung nur eines Darlehensgebers oder einer begrenzten Zahl von Darlehensgebern tätig, die am Markt keine Mehrheit darstellt, so braucht der Darlehensvermittler abweichend von Satz 2 nur Darlehensverträge aus der Produktpalette dieser Darlehensgeber zu berücksichtigen.
 
-(1) Der Darlehensvermittlungsvertrag mit einem Verbraucher bedarf der schriftlichen Form. Der Vertrag darf nicht mit dem Antrag auf Hingabe des Darlehens verbunden werden. Der Darlehensvermittler hat dem Verbraucher den Vertragsinhalt in Textform mitzuteilen.
+### § 655b — Textform bei einem Vertrag mit einem Verbraucher
 
-(2) Ein Darlehensvermittlungsvertrag mit einem Verbraucher, der den Anforderungen des Absatzes 1 Satz 1 und 2 nicht genügt oder vor dessen Abschluss die Pflichten aus Artikel 247 § 13 Abs. 2 sowie § 13b Absatz 1 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche nicht erfüllt worden sind, ist nichtig.
+(1) Der Darlehensvermittlungsvertrag mit einem Verbraucher bedarf der Textform. Der Vertrag darf nicht mit dem Antrag auf Hingabe des Darlehens oder der Finanzierungshilfe gemäß § 506 verbunden werden. § 492 Absatz 1a gilt entsprechend. Der Darlehensvermittler hat dem Verbraucher den Vertragsinhalt in Textform mitzuteilen.
+
+(2) Ein Darlehensvermittlungsvertrag mit einem Verbraucher, der den Anforderungen des Absatzes 1 Satz 1 und 2 nicht genügt oder vor dessen Abschluss die Pflichten aus Artikel 247 § 13 Absatz 2, § 13b Absatz 1 sowie § 18 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche nicht erfüllt worden sind, ist nichtig.
 
 ### § 655c — Vergütung
 
@@ -7178,6 +7870,13 @@ Erlischt der Auftrag in anderer Weise als durch Widerruf, so gilt er zugunsten d
 
 ## Untertitel 2: Geschäftsbesorgungsvertrag
 
+
+Amtlicher Hinweis: Dieser Untertitel dient der Umsetzung
+
+1. der Richtlinie 97/5/EG des Europäischen Parlaments und des Rates vom 27. Januar 1997 über grenzüberschreitende Überweisungen (ABl. EG Nr. L 43 S. 25) und
+
+2. Artikel 3 bis 5 der Richtlinie 98/26/EG des Europäischen Parlaments und des Rates über die Wirksamkeit von Abrechnungen in Zahlungs- und Wertpapierliefer- und -abrechnungssystemen vom 19. Mai 1998 (ABl. EG Nr. L 166 S. 45).
+
 ### § 675 — Entgeltliche Geschäftsbesorgung
 
 (1) Auf einen Dienstvertrag oder einen Werkvertrag, der eine Geschäftsbesorgung zum Gegenstand hat, finden, soweit in diesem Untertitel nichts Abweichendes bestimmt wird, die Vorschriften der §§ 663, 665 bis 670, 672 bis 674 und, wenn dem Verpflichteten das Recht zusteht, ohne Einhaltung einer Kündigungsfrist zu kündigen, auch die Vorschrift des § 671 Abs. 2 entsprechende Anwendung.
@@ -7222,13 +7921,21 @@ Der Teilnehmer an Wertpapierlieferungs- und Abrechnungssystemen kann einen Auftr
 
 3. diese Information mithilfe anderer als der im Zahlungsdiensterahmenvertrag vereinbarten Kommunikationsmittel erbringt.
 
+Das Entgelt muss angemessen und an den tatsächlichen Kosten des Zahlungsdienstleisters ausgerichtet sein.
+
 (5) Zahlungsempfänger, Dienstleister, die Bargeldabhebungsdienste erbringen, und Dritte unterrichten über die in Artikel 248 §§ 17 bis 18 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche bestimmten Umstände. Der Zahler ist nur dann verpflichtet, die Entgelte gemäß Artikel 248 § 17 Absatz 2 und § 18 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche zu entrichten, wenn deren volle Höhe vor der Auslösung des Zahlungsvorgangs bekannt gemacht wurde.
 
 (6) Die Absätze 1 bis 5 sind nicht anzuwenden auf
 
-1. die Bestandteile eines Zahlungsvorgangs, die außerhalb des Europäischen Wirtschaftsraums getätigt werden, wenn a)der Zahlungsvorgang in der Währung eines Staates außerhalb des Europäischen Wirtschaftsraums erfolgt und sowohl der Zahlungsdienstleister des Zahlers als auch der Zahlungsdienstleister des Zahlungsempfängers innerhalb des Europäischen Wirtschaftsraums belegen ist oderb)bei Beteiligung mehrerer Zahlungsdienstleister an dem Zahlungsvorgang von diesen Zahlungsdienstleistern mindestens einer innerhalb und mindestens einer außerhalb des Europäischen Wirtschaftsraums belegen ist; der Zahlungsvorgang in der Währung eines Staates außerhalb des Europäischen Wirtschaftsraums erfolgt und sowohl der Zahlungsdienstleister des Zahlers als auch der Zahlungsdienstleister des Zahlungsempfängers innerhalb des Europäischen Wirtschaftsraums belegen ist oder bei Beteiligung mehrerer Zahlungsdienstleister an dem Zahlungsvorgang von diesen Zahlungsdienstleistern mindestens einer innerhalb und mindestens einer außerhalb des Europäischen Wirtschaftsraums belegen ist;
+1. die Bestandteile eines Zahlungsvorgangs, die außerhalb des Europäischen Wirtschaftsraums getätigt werden, wenn
+
+a) der Zahlungsvorgang in der Währung eines Staates außerhalb des Europäischen Wirtschaftsraums erfolgt und sowohl der Zahlungsdienstleister des Zahlers als auch der Zahlungsdienstleister des Zahlungsempfängers innerhalb des Europäischen Wirtschaftsraums belegen ist oder
+
+b) bei Beteiligung mehrerer Zahlungsdienstleister an dem Zahlungsvorgang von diesen Zahlungsdienstleistern mindestens einer innerhalb und mindestens einer außerhalb des Europäischen Wirtschaftsraums belegen ist;
 
 2. Zahlungsvorgänge, bei denen keiner der beteiligten Zahlungsdienstleister innerhalb des Europäischen Wirtschaftsraums belegen ist.
+
+In den Fällen des Satzes 1 Nummer 1 sind die Informationspflichten nach Artikel 248 § 4 Absatz 1 Nummer 2 Buchstabe e, § 6 Nummer 1 sowie § 13 Absatz 1 Satz 1 Nummer 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche auch auf die innerhalb des Europäischen Wirtschaftsraums getätigten Bestandteile des Zahlungsvorgangs nicht anzuwenden. Gleiches gilt im Fall des Satzes 1 Nummer 1 Buchstabe b für die Informationspflicht nach Artikel 248 § 4 Absatz 1 Nummer 5 Buchstabe g des Einführungsgesetzes zum Bürgerlichen Gesetzbuche.
 
 ### § 675e — Abweichende Vereinbarungen
 
@@ -7290,6 +7997,8 @@ Der Teilnehmer an Wertpapierlieferungs- und Abrechnungssystemen kann einen Auftr
 
 3. das Geldbeträge speichert, die zu keiner Zeit 150 Euro übersteigen.
 
+In den Fällen der Nummern 2 und 3 erhöht sich die Betragsgrenze auf 200 Euro, wenn das Kleinbetragsinstrument nur für inländische Zahlungsvorgänge genutzt werden kann.
+
 (2) Im Fall des Absatzes 1 können die Parteien vereinbaren, dass
 
 1. der Zahlungsdienstleister Änderungen der Vertragsbedingungen nicht in der in § 675g Abs. 1 vorgesehenen Form anbieten muss,
@@ -7326,6 +8035,8 @@ Der Teilnehmer an Wertpapierlieferungs- und Abrechnungssystemen kann einen Auftr
 
 3. bei einem Zahlungsinstrument mit Kreditgewährung ein wesentlich erhöhtes Risiko besteht, dass der Zahler seiner Zahlungspflicht nicht nachkommen kann.
 
+In diesem Fall ist der Zahlungsdienstleister verpflichtet, den Zahler über die Sperrung des Zahlungsinstruments möglichst vor, spätestens jedoch unverzüglich nach der Sperrung zu unterrichten. In der Unterrichtung sind die Gründe für die Sperrung anzugeben. Die Angabe von Gründen darf unterbleiben, soweit der Zahlungsdienstleister hierdurch gegen gesetzliche Verpflichtungen verstoßen würde. Der Zahlungsdienstleister ist verpflichtet, das Zahlungsinstrument zu entsperren oder dieses durch ein neues Zahlungsinstrument zu ersetzen, wenn die Gründe für die Sperrung nicht mehr gegeben sind. Der Zahlungsdienstnutzer ist über eine Entsperrung unverzüglich zu unterrichten.
+
 (3) Hat der kontoführende Zahlungsdienstleister einem Zahlungsauslöse- oder Kontoinformationsdienstleister den Zugang zum Zahlungskonto des Zahlungsdienstnutzers verweigert, ist er verpflichtet, den Zahlungsdienstnutzer in einer im Zahlungsdiensterahmenvertrag zu vereinbarenden Form über die Gründe zu unterrichten. Die Unterrichtung muss möglichst vor, spätestens jedoch unverzüglich nach der Verweigerung des Zugangs erfolgen. Die Angabe von Gründen darf unterbleiben, soweit der kontoführende Zahlungsdienstleister hierdurch gegen gesetzliche Verpflichtungen verstoßen würde.
 
 ### § 675l — Pflichten des Zahlungsdienstnutzers in Bezug auf Zahlungsinstrumente
@@ -7347,6 +8058,8 @@ Der Teilnehmer an Wertpapierlieferungs- und Abrechnungssystemen kann einen Auftr
 4. dem Zahlungsdienstnutzer eine Anzeige gemäß § 675l Absatz 1 Satz 2 kostenfrei zu ermöglichen und
 
 5. jede Nutzung des Zahlungsinstruments zu verhindern, sobald eine Anzeige gemäß § 675l Absatz 1 Satz 2 erfolgt ist.
+
+Hat der Zahlungsdienstnutzer den Verlust, den Diebstahl, die missbräuchliche Verwendung oder die sonstige nicht autorisierte Nutzung eines Zahlungsinstruments angezeigt, stellt sein Zahlungsdienstleister ihm auf Anfrage bis mindestens 18 Monate nach dieser Anzeige die Mittel zur Verfügung, mit denen der Zahlungsdienstnutzer beweisen kann, dass eine Anzeige erfolgt ist.
 
 (2) Die Gefahr der Versendung eines Zahlungsinstruments und der Versendung personalisierter Sicherheitsmerkmale des Zahlungsinstruments an den Zahlungsdienstnutzer trägt der Zahlungsdienstleister.
 
@@ -7422,6 +8135,8 @@ Der Teilnehmer an Wertpapierlieferungs- und Abrechnungssystemen kann einen Auftr
 
 2. nur eine Währungsumrechnung zwischen dem Euro und einer Währung eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder zwischen den Währungen zweier Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum vornehmen muss.
 
+Sofern der Zahlungsbetrag auf einem Zahlungskonto des Zahlungsempfängers gutgeschrieben werden soll, ist die Gutschrift, auch wenn sie nachträglich erfolgt, so vorzunehmen, dass der Zeitpunkt, den der Zahlungsdienstleister für die Berechnung der Zinsen bei Gutschrift oder Belastung eines Betrags auf einem Zahlungskonto zugrunde legt (Wertstellungsdatum), spätestens der Geschäftstag ist, an dem der Zahlungsbetrag auf dem Konto des Zahlungsdienstleisters des Zahlungsempfängers eingegangen ist. Satz 1 gilt auch dann, wenn der Zahlungsempfänger kein Zahlungskonto unterhält.
+
 (2) Zahlt ein Verbraucher Bargeld auf ein Zahlungskonto bei einem Zahlungsdienstleister in der Währung des betreffenden Zahlungskontos ein, so stellt dieser Zahlungsdienstleister sicher, dass der Betrag dem Zahlungsempfänger unverzüglich nach dem Zeitpunkt der Entgegennahme verfügbar gemacht und wertgestellt wird. Ist der Zahlungsdienstnutzer kein Verbraucher, so muss dem Zahlungsempfänger der Geldbetrag spätestens an dem auf die Entgegennahme folgenden Geschäftstag verfügbar gemacht und wertgestellt werden.
 
 (3) Eine Belastung auf dem Zahlungskonto des Zahlers ist so vorzunehmen, dass das Wertstellungsdatum frühestens der Zeitpunkt ist, an dem dieses Zahlungskonto mit dem Zahlungsbetrag belastet wird. Das Zahlungskonto des Zahlers darf nicht belastet werden, bevor der Zahlungsauftrag seinem Zahlungsdienstleister zugegangen ist.
@@ -7431,6 +8146,8 @@ Der Teilnehmer an Wertpapierlieferungs- und Abrechnungssystemen kann einen Auftr
 1. der Zahlungsvorgang vom oder über den Zahlungsempfänger ausgelöst worden ist und
 
 2. der Zahler auch der genauen Höhe des zu sperrenden Geldbetrags zugestimmt hat.
+
+Den gesperrten Geldbetrag gibt der Zahlungsdienstleister des Zahlers unbeschadet sonstiger gesetzlicher oder vertraglicher Rechte unverzüglich frei, nachdem ihm entweder der genaue Zahlungsbetrag mitgeteilt worden oder der Zahlungsauftrag zugegangen ist.
 
 (5) Wenn ein Fall des § 675d Absatz 6 Satz 1 Nummer 1 Buchstabe a vorliegt,
 
@@ -7458,13 +8175,19 @@ Im Fall eines nicht autorisierten Zahlungsvorgangs hat der Zahlungsdienstleister
 
 1. in betrügerischer Absicht gehandelt hat oder
 
-2. den Schaden herbeigeführt hat durch vorsätzliche oder grob fahrlässige Verletzung a)einer oder mehrerer Pflichten gemäß § 675l Absatz 1 oderb)einer oder mehrerer vereinbarter Bedingungen für die Ausgabe und Nutzung des Zahlungsinstruments. einer oder mehrerer Pflichten gemäß § 675l Absatz 1 oder einer oder mehrerer vereinbarter Bedingungen für die Ausgabe und Nutzung des Zahlungsinstruments.
+2. den Schaden herbeigeführt hat durch vorsätzliche oder grob fahrlässige Verletzung
+
+a) einer oder mehrerer Pflichten gemäß § 675l Absatz 1 oder
+
+b) einer oder mehrerer vereinbarter Bedingungen für die Ausgabe und Nutzung des Zahlungsinstruments.
 
 (4) Abweichend von den Absätzen 1 und 3 ist der Zahler seinem Zahlungsdienstleister nicht zum Schadensersatz verpflichtet, wenn
 
 1. der Zahlungsdienstleister des Zahlers eine starke Kundenauthentifizierung im Sinne des § 1 Absatz 24 des Zahlungsdiensteaufsichtsgesetzes nicht verlangt oder
 
 2. der Zahlungsempfänger oder sein Zahlungsdienstleister eine starke Kundenauthentifizierung im Sinne des § 1 Absatz 24 des Zahlungsdiensteaufsichtsgesetzes nicht akzeptiert.
+
+Satz 1 gilt nicht, wenn der Zahler in betrügerischer Absicht gehandelt hat. Im Fall von Satz 1 Nummer 2 ist derjenige, der eine starke Kundenauthentifizierung nicht akzeptiert, verpflichtet, dem Zahlungsdienstleister des Zahlers den daraus entstehenden Schaden zu ersetzen.
 
 (5) Abweichend von den Absätzen 1 und 3 ist der Zahler nicht zum Ersatz von Schäden verpflichtet, die aus der Nutzung eines nach der Anzeige gemäß § 675l Absatz 1 Satz 2 verwendeten Zahlungsinstruments entstanden sind. Der Zahler ist auch nicht zum Ersatz von Schäden im Sinne des Absatzes 1 verpflichtet, wenn der Zahlungsdienstleister seiner Pflicht gemäß § 675m Abs. 1 Nr. 3 nicht nachgekommen ist. Die Sätze 1 und 2 sind nicht anzuwenden, wenn der Zahler in betrügerischer Absicht gehandelt hat.
 
@@ -7480,6 +8203,8 @@ Ist die Autorisierung eines ausgeführten Zahlungsvorgangs streitig, hat der Zah
 
 4. vorsätzlich oder grob fahrlässig gegen eine oder mehrere Bedingungen für die Ausgabe und Nutzung des Zahlungsinstruments verstoßen
 
+hat. Der Zahlungsdienstleister muss unterstützende Beweismittel vorlegen, um Betrug, Vorsatz oder grobe Fahrlässigkeit des Zahlungsdienstnutzers nachzuweisen.
+
 ### § 675x — Erstattungsanspruch bei einem vom oder über den Zahlungsempfänger ausgelösten autorisierten Zahlungsvorgang
 
 (1) Der Zahler hat gegen seinen Zahlungsdienstleister einen Anspruch auf Erstattung eines belasteten Zahlungsbetrags, der auf einem autorisierten, vom oder über den Zahlungsempfänger ausgelösten Zahlungsvorgang beruht, wenn
@@ -7487,6 +8212,8 @@ Ist die Autorisierung eines ausgeführten Zahlungsvorgangs streitig, hat der Zah
 1. bei der Autorisierung der genaue Betrag nicht angegeben wurde und
 
 2. der Zahlungsbetrag den Betrag übersteigt, den der Zahler entsprechend seinem bisherigen Ausgabeverhalten, den Bedingungen des Zahlungsdiensterahmenvertrags und den jeweiligen Umständen des Einzelfalls hätte erwarten können; mit einem etwaigen Währungsumtausch zusammenhängende Gründe bleiben außer Betracht, wenn der zwischen den Parteien vereinbarte Referenzwechselkurs zugrunde gelegt wurde.
+
+Ist der Zahlungsbetrag einem Zahlungskonto belastet worden, so ist die Gutschrift des Zahlungsbetrags auf diesem Zahlungskonto so vorzunehmen, dass das Wertstellungsdatum spätestens der Geschäftstag der Belastung ist. Auf Verlangen seines Zahlungsdienstleisters hat der Zahler nachzuweisen, dass die Voraussetzungen des Satzes 1 Nummer 1 und 2 erfüllt sind.
 
 (2) Unbeschadet des Absatzes 3 hat der Zahler bei SEPA-Basislastschriften und SEPA-Firmenlastschriften ohne Angabe von Gründen auch dann einen Anspruch auf Erstattung gegen seinen Zahlungsdienstleister, wenn die Voraussetzungen für eine Erstattung nach Absatz 1 nicht erfüllt sind.
 
@@ -7684,6 +8411,8 @@ Verwendet der Verwahrer hinterlegtes Geld für sich, so ist er verpflichtet, es 
 
 2. Sachen, welche innerhalb einer angemessenen Frist vor oder nach der Zeit, in der der Gast zur Beherbergung aufgenommen war, von dem Gastwirt oder seinen Leuten in Obhut genommen sind.
 
+Im Falle einer Anweisung oder einer Übernahme der Obhut durch Leute des Gastwirts gilt dies jedoch nur, wenn sie dazu bestellt oder nach den Umständen als dazu bestellt anzusehen waren.
+
 (3) Die Ersatzpflicht tritt nicht ein, wenn der Verlust, die Zerstörung oder die Beschädigung von dem Gast, einem Begleiter des Gastes oder einer Person, die der Gast bei sich aufgenommen hat, oder durch die Beschaffenheit der Sachen oder durch höhere Gewalt verursacht wird.
 
 (4) Die Ersatzpflicht erstreckt sich nicht auf Fahrzeuge, auf Sachen, die in einem Fahrzeug belassen worden sind, und auf lebende Tiere.
@@ -7736,9 +8465,19 @@ Sitz der Gesellschaft ist der Ort, an dem deren Geschäfte tatsächlich geführt
 
 (2) Die Anmeldung muss enthalten:
 
-1. folgende Angaben zur Gesellschaft: a)den Namen,b)den Sitz undc)die Anschrift, in einem Mitgliedstaat der Europäischen Union; den Namen, den Sitz und die Anschrift, in einem Mitgliedstaat der Europäischen Union;
+1. folgende Angaben zur Gesellschaft:
 
-2. folgende Angaben zu jedem Gesellschafter: a)wenn der Gesellschafter eine natürliche Person ist: dessen Namen, Vornamen, Geburtsdatum und Wohnort;b)wenn der Gesellschafter eine juristische Person oder rechtsfähige Personengesellschaft ist: deren Firma oder Namen, Rechtsform, Sitz und, soweit gesetzlich vorgesehen, zuständiges Register und Registernummer; wenn der Gesellschafter eine natürliche Person ist: dessen Namen, Vornamen, Geburtsdatum und Wohnort; wenn der Gesellschafter eine juristische Person oder rechtsfähige Personengesellschaft ist: deren Firma oder Namen, Rechtsform, Sitz und, soweit gesetzlich vorgesehen, zuständiges Register und Registernummer;
+a) den Namen,
+
+b) den Sitz und
+
+c) die Anschrift, in einem Mitgliedstaat der Europäischen Union;
+
+2. folgende Angaben zu jedem Gesellschafter:
+
+a) wenn der Gesellschafter eine natürliche Person ist: dessen Namen, Vornamen, Geburtsdatum und Wohnort;
+
+b) wenn der Gesellschafter eine juristische Person oder rechtsfähige Personengesellschaft ist: deren Firma oder Namen, Rechtsform, Sitz und, soweit gesetzlich vorgesehen, zuständiges Register und Registernummer;
 
 3. die Angabe der Vertretungsbefugnis der Gesellschafter;
 
@@ -7781,6 +8520,8 @@ Folgende Vorschriften des Handelsgesetzbuchs sind auf eingetragene Gesellschafte
 2. der Statuswechselvermerk in das andere Register eingetragen wurde und
 
 3. das für die Führung des anderen Registers zuständige Gericht das Verfahren an das für die Führung des Gesellschaftsregisters zuständige Gericht abgegeben hat.
+
+§ 707 Absatz 2 bleibt unberührt.
 
 (4) Die Eintragung der Gesellschaft hat die Angabe des für die Führung des Handels- oder des Partnerschaftsregisters zuständigen Gerichts, die Firma oder den Namen und die Registernummer, unter der die Gesellschaft bislang eingetragen ist, zu enthalten. Das Gericht teilt dem Gericht, das das Verfahren abgegeben hat, von Amts wegen den Tag der Eintragung der Gesellschaft in das Gesellschaftsregister und die neue Registernummer mit. Die Ablehnung der Eintragung teilt das Gericht ebenfalls von Amts wegen dem Gericht, das das Verfahren abgegeben hat, mit, sobald die Entscheidung rechtskräftig geworden ist.
 
@@ -8000,6 +8741,8 @@ Wer in eine bestehende Gesellschaft eintritt, haftet gleich den anderen Gesellsc
 
 (6) Eine Vereinbarung im Gesellschaftsvertrag, welche das Kündigungsrecht nach den Absätzen 2 und 4 ausschließt oder diesen Vorschriften zuwider beschränkt, ist unwirksam.
 
+> (+++ § 725: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++) (+++ § 725: Zur Anwendung vgl. § 740a +++)
+
 ### § 726 — Kündigung der Mitgliedschaft durch einen Privatgläubiger des Gesellschafters
 
 Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten sechs Monate eine Zwangsvollstreckung in das bewegliche Vermögen des Gesellschafters ohne Erfolg versucht wurde, aufgrund eines nicht bloß vorläufig vollstreckbaren Schuldtitels die Pfändung des Anteils des Gesellschafters an der Gesellschaft erwirkt, kann er dessen Mitgliedschaft gegenüber der Gesellschaft unter Einhaltung einer Frist von drei Monaten zum Ablauf des Kalenderjahrs kündigen.
@@ -8010,11 +8753,15 @@ Hat ein Privatgläubiger eines Gesellschafters, nachdem innerhalb der letzten se
 
 Tritt in der Person eines Gesellschafters ein wichtiger Grund ein, kann er durch Beschluss der anderen Gesellschafter aus der Gesellschaft ausgeschlossen werden. Ein wichtiger Grund liegt insbesondere vor, wenn der Gesellschafter eine ihm nach dem Gesellschaftsvertrag obliegende wesentliche Verpflichtung vorsätzlich oder grob fahrlässig verletzt hat oder wenn ihm die Erfüllung einer solchen Verpflichtung unmöglich wird. Dem Beschluss steht nicht entgegen, dass nach der Ausschließung nur ein Gesellschafter verbleibt.
 
+> (+++ § 727: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++) (+++ § 727: Zur Anwendung vgl. § 740c +++)
+
 ### § 728 — Ansprüche des ausgeschiedenen Gesellschafters
 
 (1) Sofern im Gesellschaftsvertrag nichts anderes vereinbart ist, ist die Gesellschaft verpflichtet, den ausgeschiedenen Gesellschafter von der Haftung für die Verbindlichkeiten der Gesellschaft zu befreien und ihm eine dem Wert seines Anteils angemessene Abfindung zu zahlen. Sind Verbindlichkeiten der Gesellschaft noch nicht fällig, kann die Gesellschaft dem Ausgeschiedenen Sicherheit leisten, statt ihn von der Haftung nach § 721 zu befreien.
 
 (2) Der Wert des Gesellschaftsanteils ist, soweit erforderlich, im Wege der Schätzung zu ermitteln.
+
+> (+++ § 728: Zur Nichtanwendung vgl. § 10 Abs. 5 KredWG +++) (+++ § 728: Zur Anwendung vgl. §§ 712a, 740c +++)
 
 ### § 728a — Haftung des ausgeschiedenen Gesellschafters für Fehlbetrag
 
@@ -8029,6 +8776,8 @@ Reicht der Wert des Gesellschaftsvermögens zur Deckung der Verbindlichkeiten de
 1. daraus Ansprüche gegen ihn in einer in § 197 Absatz 1 Nummer 3 bis 5 bezeichneten Art festgestellt sind oder
 
 2. eine gerichtliche oder behördliche Vollstreckungshandlung vorgenommen oder beantragt wird; bei öffentlich-rechtlichen Verbindlichkeiten genügt der Erlass eines Verwaltungsakts.
+
+Ist die Verbindlichkeit auf Schadensersatz gerichtet, haftet der ausgeschiedene Gesellschafter nach Satz 1 nur, wenn auch die zum Schadensersatz führende Verletzung vertraglicher oder gesetzlicher Pflichten vor dem Ausscheiden des Gesellschafters eingetreten ist. Die Frist beginnt, sobald der Gläubiger von dem Ausscheiden des Gesellschafters Kenntnis erlangt hat oder das Ausscheiden des Gesellschafters im Gesellschaftsregister eingetragen worden ist. Die §§ 204, 206, 210, 211 und 212 Absatz 2 und 3 sind entsprechend anzuwenden.
 
 (2) Einer Feststellung in einer in § 197 Absatz 1 Nummer 3 bis 5 bezeichneten Art bedarf es nicht, soweit der Gesellschafter den Anspruch schriftlich anerkannt hat.
 
@@ -8055,6 +8804,8 @@ Reicht der Wert des Gesellschaftsvermögens zur Deckung der Verbindlichkeiten de
 1. mit der Rechtskraft des Beschlusses, durch den die Eröffnung des Insolvenzverfahrens mangels Masse abgelehnt worden ist;
 
 2. durch die Löschung wegen Vermögenslosigkeit nach § 394 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit.
+
+Dies gilt nicht, wenn zu den persönlich haftenden Gesellschaftern eine andere rechtsfähige Personengesellschaft gehört, bei der mindestens ein persönlich haftender Gesellschafter eine natürliche Person ist.
 
 (4) Im Gesellschaftsvertrag können weitere Auflösungsgründe vereinbart werden.
 
@@ -8510,8 +9261,7 @@ Die Anweisung erlischt nicht durch den Tod oder den Eintritt der Geschäftsunfä
 
 (3) Nimmt der Angewiesene die Anweisung dem Erwerber gegenüber an, so kann er aus einem zwischen ihm und dem Anweisungsempfänger bestehenden Rechtsverhältnis Einwendungen nicht herleiten. Im Übrigen finden auf die Übertragung der Anweisung die für die Abtretung einer Forderung geltenden Vorschriften entsprechende Anwendung.
 
-## Titel 24: Schuldverschreibung auf den
-Inhaber
+## Titel 24: Schuldverschreibung auf den Inhaber
 
 ### § 793 — Rechte aus der Schuldverschreibung auf den Inhaber
 
@@ -8935,8 +9685,7 @@ Steht der mittelbare Besitzer zu einem Dritten in einem Verhältnis der in § 86
 
 Wer eine Sache als ihm gehörend besitzt, ist Eigenbesitzer.
 
-## Abschnitt 2: Allgemeine Vorschriften über
-Rechte an Grundstücken
+## Abschnitt 2: Allgemeine Vorschriften über Rechte an Grundstücken
 
 ### § 873 — Erwerb durch Einigung und Eintragung
 
@@ -9222,8 +9971,7 @@ Sind die Nachbarn zur Benutzung einer der in § 921 bezeichneten Einrichtungen g
 
 Die Ansprüche, die sich aus den §§ 907 bis 909, 915, dem § 917 Abs. 1, dem § 918 Abs. 2, den §§ 919, 920 und dem § 923 Abs. 2 ergeben, unterliegen nicht der Verjährung.
 
-## Titel 2: Erwerb und Verlust des Eigentums
-an Grundstücken
+## Titel 2: Erwerb und Verlust des Eigentums an Grundstücken
 
 ### § 925 — Auflassung
 
@@ -9391,8 +10139,7 @@ Erlischt nach den §§ 946 bis 948 das Eigentum an einer Sache, so erlöschen au
 
 (2) Das Gleiche gilt für Urkunden über andere Rechte, kraft deren eine Leistung gefordert werden kann, insbesondere für Hypotheken-, Grundschuld- und Rentenschuldbriefe.
 
-## Untertitel 4: Erwerb von Erzeugnissen und sonstigen
-Bestandteilen einer Sache
+## Untertitel 4: Erwerb von Erzeugnissen und sonstigen Bestandteilen einer Sache
 
 ### § 953 — Eigentum an getrennten Erzeugnissen und Bestandteilen
 
@@ -9530,6 +10277,8 @@ Wer infolge der Vorschriften der §§ 973, 974, 976 einen Rechtsverlust erleidet
 
 ### § 979 — Verwertung; Verordnungsermächtigung
 
+(1) Die Behörde oder die Verkehrsanstalt kann die an sie abgelieferte Sache öffentlich versteigern lassen. Die öffentlichen Behörden und die Verkehrsanstalten des Reichs, der Bundesstaaten und der Gemeinden können die Versteigerung durch einen ihrer Beamten vornehmen lassen.
+
 (1a) Die Versteigerung kann nach Maßgabe der nachfolgenden Vorschriften auch als allgemein zugängliche Versteigerung im Internet über eine Versteigerungsplattform erfolgen.
 
 (1b) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates für ihren Bereich Versteigerungsplattformen zur Versteigerung von Fundsachen zu bestimmen; sie kann diese Ermächtigung durch Rechtsverordnung auf die fachlich zuständigen obersten Bundesbehörden übertragen. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung für ihren Bereich entsprechende Regelungen zu treffen; sie können die Ermächtigung auf die fachlich zuständigen obersten Landesbehörden übertragen. Die Länder können Versteigerungsplattformen bestimmen, die sie länderübergreifend nutzen. Sie können eine Übertragung von Abwicklungsaufgaben auf die zuständige Stelle eines anderen Landes vereinbaren.
@@ -9544,11 +10293,15 @@ Wer infolge der Vorschriften der §§ 973, 974, 976 einen Rechtsverlust erleidet
 
 ### § 981 — Empfang des Versteigerungserlöses
 
+(1) Sind seit dem Ablauf der in der öffentlichen Bekanntmachung bestimmten Frist drei Jahre verstrichen, so fällt der Versteigerungserlös, wenn nicht ein Empfangsberechtigter sein Recht angemeldet hat, bei Reichsbehörden und Reichsanstalten an den Reichsfiskus, bei Landesbehörden und Landesanstalten an den Fiskus des Bundesstaats, bei Gemeindebehörden und Gemeindeanstalten an die Gemeinde, bei Verkehrsanstalten, die von einer Privatperson betrieben werden, an diese.
+
 (2) Ist die Versteigerung ohne die öffentliche Bekanntmachung erfolgt, so beginnt die dreijährige Frist erst, nachdem die Empfangsberechtigten in einer öffentlichen Bekanntmachung des Fundes zur Anmeldung ihrer Rechte aufgefordert worden sind. Das Gleiche gilt, wenn gefundenes Geld abgeliefert worden ist.
 
 (3) Die Kosten werden von dem herauszugebenden Betrag abgezogen.
 
 ### § 982 — Ausführungsvorschriften
+
+Die in den §§ 980, 981 vorgeschriebene Bekanntmachung erfolgt bei Reichsbehörden und Reichsanstalten nach den von dem Bundesrat, in den übrigen Fällen nach den von der Zentralbehörde des Bundesstaats erlassenen Vorschriften.
 
 ### § 983 — Unanbringbare Sachen bei Behörden
 
@@ -9912,8 +10665,7 @@ Im Verhältnis zwischen dem Nießbraucher und dem Eigentümer gilt zugunsten des
 
 Der Nießbrauch ist nicht übertragbar. Die Ausübung des Nießbrauchs kann einem anderen überlassen werden.
 
-### § 1059a — Übertragbarkeit bei juristischer Person oder rechtsfähiger
-Personengesellschaft
+### § 1059a — Übertragbarkeit bei juristischer Person oder rechtsfähiger Personengesellschaft
 
 (1) Steht ein Nießbrauch einer juristischen Person zu, so ist er nach Maßgabe der folgenden Vorschriften übertragbar:
 
@@ -10095,8 +10847,7 @@ Die Gläubiger des Bestellers können, soweit ihre Forderungen vor der Bestellun
 
 Die Vorschriften der §§ 1085 bis 1088 finden auf den Nießbrauch an einer Erbschaft entsprechende Anwendung.
 
-## Titel 3: Beschränkte persönliche
-Dienstbarkeiten
+## Titel 3: Beschränkte persönliche Dienstbarkeiten
 
 ### § 1090 — Gesetzlicher Inhalt der beschränkten persönlichen Dienstbarkeit
 
@@ -10127,6 +10878,8 @@ Der Umfang einer beschränkten persönlichen Dienstbarkeit bestimmt sich im Zwei
 5. Anlagen zum Transport von Produkten zwischen Betriebsstätten eines oder mehrerer privater oder öffentlicher Unternehmen oder
 
 6. Straßenbahn- oder Eisenbahnanlagen.
+
+Die Übertragbarkeit umfasst nicht das Recht, die Dienstbarkeit nach ihren Befugnissen zu teilen. Steht ein Anspruch auf Einräumung einer solchen beschränkten persönlichen Dienstbarkeit einer der in Satz 1 genannten Personen zu, so ist der Anspruch übertragbar. Die Vorschriften der §§ 1059b bis 1059d gelten entsprechend.
 
 ### § 1093 — Wohnungsrecht
 
@@ -11214,6 +11967,8 @@ Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
 
 3. die §§ 1569 bis 1583 sowie 1585 bis 1586b, wenn die nicht wirksam Verheirateten seit mindestens drei Jahren getrennt leben oder die Unwirksamkeit der Ehe gerichtlich festgestellt wurde.
 
+Die Vorschriften sind mit der Maßgabe anzuwenden, dass der Zeitpunkt der Trennung dem Eintritt der Rechtshängigkeit des Scheidungsantrags gleichsteht und der Ablauf des Trennungszeitraums von drei Jahren beziehungsweise die gerichtliche Feststellung der Unwirksamkeit dem Zeitpunkt der Scheidung gleichsteht. Im Fall des Todes des Unterhaltsverpflichteten gilt § 1586b auch in den Fällen des Satzes 1 Nummer 1 und 2; § 1615 findet keine Anwendung. Hinsichtlich der Haftungsrangfolgen gelten in den Fällen des Satzes 1 Nummer 1 und 2 die §§ 1608 sowie 1609 und im Fall des Satzes 1 Nummer 3 § 1584 entsprechend. Satz 1 findet keine Anwendung, wenn beide Personen bei Eheschließung noch nicht 16 Jahre alt waren.
+
 (2) Die nicht wirksam Verheirateten können ihre im Ausland geschlossene und nach § 1303 Satz 2 oder Artikel 13 Absatz 3 Nummer 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche unwirksame Ehe heilen, indem sie die Ehe im Inland erneut schließen, nachdem die bei der Eheschließung noch nicht 16-jährige Person das 18. Lebensjahr vollendet hat. Sie sind vom Erfordernis der Beibringung eines Ehefähigkeitszeugnisses befreit. Nach der erneuten Eheschließung ist für Rechtsfolgen der Ehe der Tag der unwirksamen Eheschließung maßgeblich. Satz 3 gilt nicht, wenn
 
 1. einer der nicht wirksam Verheirateten zwischenzeitlich mit einer dritten Person eine Ehe geschlossen hat, auch wenn diese Ehe nicht mehr besteht, oder
@@ -11274,6 +12029,8 @@ Eine Ehe darf nicht geschlossen werden zwischen Verwandten in gerader Linie sowi
 
 3. der Standesbeamte von den Ehegatten eine familienrechtliche Erklärung, die zu ihrer Wirksamkeit eine bestehende Ehe voraussetzt, entgegengenommen hat und den Ehegatten hierüber eine in Rechtsvorschriften vorgesehene Bescheinigung erteilt worden ist
 
+und die Ehegatten seitdem zehn Jahre oder bis zum Tode eines der Ehegatten, mindestens jedoch fünf Jahre, als Ehegatten miteinander gelebt haben.
+
 ### § 1311 — Persönliche Erklärung
 
 Die Eheschließenden müssen die Erklärungen nach § 1310 Abs. 1 persönlich und bei gleichzeitiger Anwesenheit abgeben. Die Erklärungen können nicht unter einer Bedingung oder Zeitbestimmung abgegeben werden.
@@ -11312,7 +12069,11 @@ Eine Ehe kann nur durch richterliche Entscheidung auf Antrag aufgehoben werden. 
 
 (1) Eine Aufhebung der Ehe ist ausgeschlossen
 
-1. bei Verstoß gegen § 1303 Satz 1, wenn a)der minderjährige Ehegatte, nachdem er volljährig geworden ist, zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung), oderb)auf Grund außergewöhnlicher Umstände die Aufhebung der Ehe eine so schwere Härte für den minderjährigen Ehegatten darstellen würde, dass die Aufrechterhaltung der Ehe ausnahmsweise geboten erscheint; der minderjährige Ehegatte, nachdem er volljährig geworden ist, zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung), oder auf Grund außergewöhnlicher Umstände die Aufhebung der Ehe eine so schwere Härte für den minderjährigen Ehegatten darstellen würde, dass die Aufrechterhaltung der Ehe ausnahmsweise geboten erscheint;
+1. bei Verstoß gegen § 1303 Satz 1, wenn
+
+a) der minderjährige Ehegatte, nachdem er volljährig geworden ist, zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung), oder
+
+b) auf Grund außergewöhnlicher Umstände die Aufhebung der Ehe eine so schwere Härte für den minderjährigen Ehegatten darstellen würde, dass die Aufrechterhaltung der Ehe ausnahmsweise geboten erscheint;
 
 2. bei Verstoß gegen § 1304, wenn der Ehegatte nach Wegfall der Geschäftsunfähigkeit zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung),
 
@@ -11321,6 +12082,8 @@ Eine Ehe kann nur durch richterliche Entscheidung auf Antrag aufgehoben werden. 
 4. in den Fällen des § 1314 Abs. 2 Nr. 2 bis 4, wenn der Ehegatte nach Entdeckung des Irrtums oder der Täuschung oder nach Aufhören der Zwangslage zu erkennen gegeben hat, dass er die Ehe fortsetzen will (Bestätigung),
 
 5. in den Fällen des § 1314 Abs. 2 Nr. 5, wenn die Ehegatten nach der Eheschließung als Ehegatten miteinander gelebt haben.
+
+Die Bestätigung eines Geschäftsunfähigen ist unwirksam.
 
 (2) Eine Aufhebung der Ehe ist ferner ausgeschlossen
 
@@ -11358,14 +12121,15 @@ Eine Ehe kann nur durch richterliche Entscheidung auf Antrag aufgehoben werden. 
 
 2. zugunsten beider Ehegatten bei Verstoß gegen die §§ 1306, 1307 oder § 1311, wenn beide Ehegatten die Aufhebbarkeit kannten; dies gilt nicht bei Verstoß gegen § 1306, soweit der Anspruch eines Ehegatten auf Unterhalt einen entsprechenden Anspruch der dritten Person beeinträchtigen würde.
 
+Die Vorschriften über den Unterhalt wegen der Pflege oder Erziehung eines gemeinschaftlichen Kindes finden auch insoweit entsprechende Anwendung, als eine Versagung des Unterhalts im Hinblick auf die Belange des Kindes grob unbillig wäre.
+
 (3) Die §§ 1363 bis 1390 und 1587 finden entsprechende Anwendung, soweit dies nicht im Hinblick auf die Umstände bei der Eheschließung oder bei Verstoß gegen § 1306 im Hinblick auf die Belange der dritten Person grob unbillig wäre.
 
 (4) Die §§ 1568a und 1568b finden entsprechende Anwendung; dabei sind die Umstände bei der Eheschließung und bei Verstoß gegen § 1306 die Belange der dritten Person besonders zu berücksichtigen.
 
 (5) § 1931 findet zugunsten eines Ehegatten, der bei Verstoß gegen die §§ 1304, 1306, 1307 oder § 1311 oder im Falle des § 1314 Abs. 2 Nr. 1 die Aufhebbarkeit der Ehe bei der Eheschließung gekannt hat, keine Anwendung.
 
-## Titel 4: Wiederverheiratung nach
-Todeserklärung
+## Titel 4: Wiederverheiratung nach Todeserklärung
 
 ### § 1319 — Aufhebung der bisherigen Ehe
 
@@ -11405,6 +12169,8 @@ Todeserklärung
 
 3. einen aus den Namen (Nummer 1 oder 2) beider Ehegatten gebildeten Doppelnamen.
 
+Im Fall des Satzes 1 Nummer 3 werden die für den Doppelnamen herangezogenen Namen durch einen Bindestrich verbunden, es sei denn, die Ehegatten bestimmen mit der Erklärung nach Satz 1, dass die Namen nicht durch einen Bindestrich verbunden werden.
+
 (3) Besteht der Name, der nach Absatz 2 allein oder als einer der Namen eines Doppelnamens zum Ehenamen bestimmt werden soll, aus mehreren Namen, so gilt zusätzlich:
 
 1. im Fall des Absatzes 2 Satz 1 Nummer 1 oder 2 können anstelle des gesamten Namens auch nur einer oder einige der Namen, aus denen der Name besteht, zum Ehenamen bestimmt werden,
@@ -11430,6 +12196,8 @@ Todeserklärung
 1. der Geburtsname dieses Ehegatten oder
 
 2. der zur Zeit der Erklärung über die Bestimmung des Ehenamens geführte Familienname dieses Ehegatten.
+
+Besteht der Name, der Begleitname werden soll, aus mehreren Namen, kann nur einer dieser Namen Begleitname sein. Mit der Erklärung nach Satz 1 kann der Ehegatte auch bestimmen, dass der Ehename und der Begleitname durch einen Bindestrich verbunden werden.
 
 (2) Absatz 1 gilt nicht, wenn der Ehename aus mehreren Namen besteht.
 
@@ -11485,7 +12253,11 @@ Todeserklärung
 
 1. die Ehegatten getrennt leben,
 
-2. dem vertretenden Ehegatten oder dem behandelnden Arzt bekannt ist, dass der vertretene Ehegatte a)eine Vertretung durch ihn in den in Absatz 1 Nummer 1 bis 4 genannten Angelegenheiten ablehnt oderb)jemanden zur Wahrnehmung seiner Angelegenheiten bevollmächtigt hat, soweit diese Vollmacht die in Absatz 1 Nummer 1 bis 4 bezeichneten Angelegenheiten umfasst, eine Vertretung durch ihn in den in Absatz 1 Nummer 1 bis 4 genannten Angelegenheiten ablehnt oder jemanden zur Wahrnehmung seiner Angelegenheiten bevollmächtigt hat, soweit diese Vollmacht die in Absatz 1 Nummer 1 bis 4 bezeichneten Angelegenheiten umfasst,
+2. dem vertretenden Ehegatten oder dem behandelnden Arzt bekannt ist, dass der vertretene Ehegatte
+
+a) eine Vertretung durch ihn in den in Absatz 1 Nummer 1 bis 4 genannten Angelegenheiten ablehnt oder
+
+b) jemanden zur Wahrnehmung seiner Angelegenheiten bevollmächtigt hat, soweit diese Vollmacht die in Absatz 1 Nummer 1 bis 4 bezeichneten Angelegenheiten umfasst,
 
 3. für den vertretenen Ehegatten ein Betreuer bestellt ist, soweit dessen Aufgabenkreis die in Absatz 1 Nummer 1 bis 4 bezeichneten Angelegenheiten umfasst, oder
 
@@ -11497,7 +12269,13 @@ Todeserklärung
 
 2. dem vertretenden Ehegatten die Bestätigung nach Nummer 1 mit einer schriftlichen Erklärung über das Vorliegen der Voraussetzungen des Absatzes 1 und das Nichtvorliegen der Ausschlussgründe des Absatzes 3 vorzulegen und
 
-3. sich von dem vertretenden Ehegatten schriftlich versichern zu lassen, dass a)das Vertretungsrecht wegen der Bewusstlosigkeit oder Krankheit, aufgrund derer der Ehegatte seine Angelegenheiten der Gesundheitssorge rechtlich nicht besorgen kann, bisher nicht ausgeübt wurde undb)kein Ausschlussgrund des Absatzes 3 vorliegt. das Vertretungsrecht wegen der Bewusstlosigkeit oder Krankheit, aufgrund derer der Ehegatte seine Angelegenheiten der Gesundheitssorge rechtlich nicht besorgen kann, bisher nicht ausgeübt wurde und kein Ausschlussgrund des Absatzes 3 vorliegt.
+3. sich von dem vertretenden Ehegatten schriftlich versichern zu lassen, dass
+
+a) das Vertretungsrecht wegen der Bewusstlosigkeit oder Krankheit, aufgrund derer der Ehegatte seine Angelegenheiten der Gesundheitssorge rechtlich nicht besorgen kann, bisher nicht ausgeübt wurde und
+
+b) kein Ausschlussgrund des Absatzes 3 vorliegt.
+
+Das Dokument mit der Bestätigung nach Satz 1 Nummer 1 und der Versicherung nach Satz 1 Nummer 3 ist dem vertretenden Ehegatten für die weitere Ausübung des Vertretungsrechts auszuhändigen.
 
 (5) Das Vertretungsrecht darf ab der Bestellung eines Betreuers, dessen Aufgabenkreis die in Absatz 1 Nummer 1 bis 4 bezeichneten Angelegenheiten umfasst, nicht mehr ausgeübt werden.
 
@@ -11647,6 +12425,8 @@ Zugewinn ist der Betrag, um den das Endvermögen eines Ehegatten das Anfangsverm
 
 3. Handlungen in der Absicht vorgenommen hat, den anderen Ehegatten zu benachteiligen.
 
+Ist das Endvermögen eines Ehegatten geringer als das Vermögen, das er in der Auskunft zum Trennungszeitpunkt angegeben hat, so hat dieser Ehegatte darzulegen und zu beweisen, dass die Vermögensminderung nicht auf Handlungen im Sinne des Satzes 1 Nummer 1 bis 3 zurückzuführen ist.
+
 (3) Der Betrag der Vermögensminderung wird dem Endvermögen nicht hinzugerechnet, wenn sie mindestens zehn Jahre vor Beendigung des Güterstands eingetreten ist oder wenn der andere Ehegatte mit der unentgeltlichen Zuwendung oder der Verschwendung einverstanden gewesen ist.
 
 ### § 1376 — Wertermittlung des Anfangs- und Endvermögens
@@ -11686,6 +12466,8 @@ Zugewinn ist der Betrag, um den das Endvermögen eines Ehegatten das Anfangsverm
 1. Auskunft über das Vermögen zum Zeitpunkt der Trennung verlangen;
 
 2. Auskunft über das Vermögen verlangen, soweit es für die Berechnung des Anfangs- und Endvermögens maßgeblich ist.
+
+Auf Anforderung sind Belege vorzulegen. Jeder Ehegatte kann verlangen, dass er bei der Aufnahme des ihm nach § 260 vorzulegenden Verzeichnisses zugezogen und dass der Wert der Vermögensgegenstände und der Verbindlichkeiten ermittelt wird. Er kann auch verlangen, dass das Verzeichnis auf seine Kosten durch die zuständige Behörde oder durch einen zuständigen Beamten oder Notar aufgenommen wird.
 
 (2) Leben die Ehegatten getrennt, kann jeder Ehegatte von dem anderen Ehegatten Auskunft über das Vermögen zum Zeitpunkt der Trennung verlangen. Absatz 1 Satz 2 bis 4 gilt entsprechend.
 
@@ -11762,6 +12544,8 @@ Mit der Rechtskraft der Entscheidung, die die Zugewinngemeinschaft vorzeitig auf
 1. der ausgleichspflichtige Ehegatte die unentgeltliche Zuwendung an den Dritten in der Absicht gemacht hat, den ausgleichsberechtigten Ehegatten zu benachteiligen und
 
 2. die Höhe der Ausgleichsforderung den Wert des nach Abzug der Verbindlichkeiten bei Beendigung des Güterstands vorhandenen Vermögens des ausgleichspflichtigen Ehegatten übersteigt.
+
+Der Ersatz des Wertes des Erlangten erfolgt nach den Vorschriften über die Herausgabe einer ungerechtfertigten Bereicherung. Der Dritte kann die Zahlung durch Herausgabe des Erlangten abwenden. Der ausgleichspflichtige Ehegatte und der Dritte haften als Gesamtschuldner.
 
 (2) Das Gleiche gilt für andere Rechtshandlungen, wenn die Absicht, den Ehegatten zu benachteiligen, dem Dritten bekannt war.
 
@@ -12015,8 +12799,7 @@ Der Ehegatte, der das Gesamtgut verwaltet, kann die Aufhebung der Gütergemeinsc
 
 (2) Dritten gegenüber ist die Aufhebung der Gütergemeinschaft nur nach Maßgabe des § 1412 wirksam.
 
-## Unterkapitel 3: Gemeinschaftliche Verwaltung
-des Gesamtguts durch die Ehegatten
+## Unterkapitel 3: Gemeinschaftliche Verwaltung des Gesamtguts durch die Ehegatten
 
 ### § 1450 — Gemeinschaftliche Verwaltung durch die Ehegatten
 
@@ -12468,8 +13251,6 @@ Vereinbaren die Ehegatten durch Ehevertrag den Güterstand der Wahl-Zugewinngeme
 
 ### (XXXX) §§ 1520 bis 1557 — (weggefallen)
 
-## Untertitel 3: (weggefallen)
-
 ### (XXXX) §§ 1558 bis 1563 — (weggefallen)
 
 ## Untertitel 1: Scheidungsgründe
@@ -12520,6 +13301,8 @@ Eine Ehe kann nur durch richterliche Entscheidung auf Antrag eines oder beider E
 
 2. mit Rechtskraft der Endentscheidung im Wohnungszuweisungsverfahren
 
+an Stelle des zur Überlassung verpflichteten Ehegatten in ein von diesem eingegangenes Mietverhältnis ein oder setzt ein von beiden eingegangenes Mietverhältnis allein fort. § 563 Absatz 4 gilt entsprechend.
+
 (4) Ein Ehegatte kann die Begründung eines Mietverhältnisses über eine Wohnung, die die Ehegatten auf Grund eines Dienst- oder Arbeitsverhältnisses innehaben, das zwischen einem von ihnen und einem Dritten besteht, nur verlangen, wenn der Dritte einverstanden oder dies notwendig ist, um eine schwere Härte zu vermeiden.
 
 (5) Besteht kein Mietverhältnis über die Ehewohnung, so kann sowohl der Ehegatte, der Anspruch auf deren Überlassung hat, als auch die zur Vermietung berechtigte Person die Begründung eines Mietverhältnisses zu ortsüblichen Bedingungen verlangen. Unter den Voraussetzungen des § 575 Absatz 1 oder wenn die Begründung eines unbefristeten Mietverhältnisses unter Würdigung der berechtigten Interessen des Vermieters unbillig ist, kann der Vermieter eine angemessene Befristung des Mietverhältnisses verlangen. Kommt eine Einigung über die Höhe der Miete nicht zustande, kann der Vermieter eine angemessene Miete, im Zweifel die ortsübliche Vergleichsmiete, verlangen.
@@ -12558,6 +13341,8 @@ Ein geschiedener Ehegatte kann von dem anderen Unterhalt verlangen, soweit von i
 
 3. des Wegfalls der Voraussetzungen für einen Unterhaltsanspruch nach den §§ 1572 und 1573
 
+wegen seines Alters eine Erwerbstätigkeit nicht mehr erwartet werden kann.
+
 ### § 1572 — Unterhalt wegen Krankheit oder Gebrechen
 
 Ein geschiedener Ehegatte kann von dem anderen Unterhalt verlangen, solange und soweit von ihm vom Zeitpunkt
@@ -12569,6 +13354,8 @@ Ein geschiedener Ehegatte kann von dem anderen Unterhalt verlangen, solange und 
 3. der Beendigung der Ausbildung, Fortbildung oder Umschulung oder
 
 4. des Wegfalls der Voraussetzungen für einen Unterhaltsanspruch nach § 1573
+
+an wegen Krankheit oder anderer Gebrechen oder Schwäche seiner körperlichen oder geistigen Kräfte eine Erwerbstätigkeit nicht erwartet werden kann.
 
 ### § 1573 — Unterhalt wegen Erwerbslosigkeit und Aufstockungsunterhalt
 
@@ -12704,8 +13491,7 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 
 ## Kapitel 5: Ende des Unterhaltsanspruchs
 
-### § 1586 — Wiederverheiratung, Begründung einer Lebenspartnerschaft oder Tod des
-Berechtigten
+### § 1586 — Wiederverheiratung, Begründung einer Lebenspartnerschaft oder Tod des Berechtigten
 
 (1) Der Unterhaltsanspruch erlischt mit der Wiederheirat, der Begründung einer Lebenspartnerschaft oder dem Tode des Berechtigten.
 
@@ -12819,33 +13605,17 @@ Vater eines Kindes ist der Mann,
 
 (3) (weggefallen)
 
-### § 1597a — Verbot der missbräuchlichen Anerkennung der Vaterschaft
+### § 1598 — Unwirksamkeit von Anerkennung und Zustimmung; sorgerechtliche Begleitregelung
 
-(1) Die Vaterschaft darf nicht gezielt gerade zu dem Zweck anerkannt werden, die rechtlichen Voraussetzungen für die erlaubte Einreise oder den erlaubten Aufenthalt des Kindes, des Anerkennenden oder der Mutter zu schaffen, auch nicht, um die rechtlichen Voraussetzungen für die erlaubte Einreise oder den erlaubten Aufenthalt des Kindes durch den Erwerb der deutschen Staatsangehörigkeit des Kindes nach § 4 Absatz 1 oder Absatz 3 Satz 1 des Staatsangehörigkeitsgesetzes zu schaffen (missbräuchliche Anerkennung der Vaterschaft).
+(1) Anerkennung und Zustimmung sind nur dann unwirksam, wenn sie den Erfordernissen nach § 1594 Absatz 2, 3 und 5 und den §§ 1595 bis 1597 nicht genügen. Anerkennung und Zustimmung sind auch unwirksam, wenn die nach § 85a des Aufenthaltsgesetzes erforderliche Zustimmung der Ausländerbehörde nicht erteilt ist.
 
-(2) Bestehen konkrete Anhaltspunkte für eine missbräuchliche Anerkennung der Vaterschaft, hat die beurkundende Behörde oder die Urkundsperson dies der nach § 85a des Aufenthaltsgesetzes zuständigen Behörde nach Anhörung des Anerkennenden und der Mutter mitzuteilen und die Beurkundung auszusetzen. Ein Anzeichen für das Vorliegen konkreter Anhaltspunkte ist insbesondere:
+(2) Sind seit der Eintragung in ein deutsches Personenstandsregister fünf Jahre verstrichen, so ist die Anerkennung wirksam, auch wenn sie den Erfordernissen der vorstehenden Vorschriften nicht genügt. Wird die Zustimmung der Ausländerbehörde nach § 85d des Aufenthaltsgesetzes zurückgenommen und die Eintragung in einem deutschen Personenstandsregister dadurch unrichtig, wird die Frist nach Satz 1 gehemmt. Die Hemmung gilt nicht, solange die aufschiebende Wirkung eines Rechtsbehelfs gegen die Rücknahme nach § 80 Absatz 5 der Verwaltungsgerichtsordnung angeordnet ist. Existiert noch kein Eintrag in einem deutschen Personenstandsregister und wird die Anerkennung der Vaterschaft oder die Zustimmung der Mutter zur Anerkennung der Vaterschaft in einer deutschen Auslandsvertretung beurkundet, so beginnt die Frist nach Satz 1 mit der Beurkundung, wenn
 
-1. das Bestehen einer vollziehbaren Ausreisepflicht des Anerkennenden oder der Mutter oder des Kindes,
+1. in der Urkunde fehlerhaft vermerkt ist, dass die Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft erteilt wurde oder
 
-2. wenn der Anerkennende oder die Mutter oder das Kind einen Asylantrag gestellt hat und die Staatsangehörigkeit eines sicheren Herkunftsstaates nach § 29a oder § 29b des Asylgesetzes besitzt,
+2. der oder die Beteiligte über die Erforderlichkeit dieser Zustimmung nicht von der Ausländerbehörde belehrt wurde; die Sätze 2 und 3 gelten entsprechend.
 
-3. das Fehlen von persönlichen Beziehungen zwischen dem Anerkennenden und der Mutter oder dem Kind,
-
-4. der Verdacht, dass der Anerkennende bereits mehrfach die Vaterschaft von Kindern verschiedener ausländischer Mütter anerkannt hat und jeweils die rechtlichen Voraussetzungen für die erlaubte Einreise oder den erlaubten Aufenthalt des Kindes oder der Mutter durch die Anerkennung geschaffen hat, auch wenn das Kind durch die Anerkennung die deutsche Staatsangehörigkeit erworben hat, oder
-
-5. der Verdacht, dass dem Anerkennenden oder der Mutter ein Vermögensvorteil für die Anerkennung der Vaterschaft oder die Zustimmung hierzu gewährt oder versprochen worden ist.
-
-(3) Solange die Beurkundung gemäß Absatz 2 Satz 1 ausgesetzt ist, kann die Anerkennung auch nicht wirksam von einer anderen beurkundenden Behörde oder Urkundsperson beurkundet werden. Das Gleiche gilt, wenn die Voraussetzungen des Absatzes 2 Satz 4 vorliegen.
-
-(4) Für die Zustimmung der Mutter nach § 1595 Absatz 1 gelten die Absätze 1 bis 3 entsprechend.
-
-(5) Eine Anerkennung der Vaterschaft kann nicht missbräuchlich sein, wenn der Anerkennende der leibliche Vater des anzuerkennenden Kindes ist.
-
-### § 1598 — Unwirksamkeit von Anerkennung und Zustimmung
-
-(1) Anerkennung und Zustimmung sind nur dann unwirksam, wenn sie den Erfordernissen nach § 1594 Absatz 2, 3 und 5 und den §§ 1595 bis 1597 nicht genügen. Anerkennung und Zustimmung sind auch im Fall des § 1597a Absatz 3 und im Fall des § 1597a Absatz 4 in Verbindung mit Absatz 3 unwirksam.
-
-(2) Sind seit der Eintragung in ein deutsches Personenstandsregister fünf Jahre verstrichen, so ist die Anerkennung wirksam, auch wenn sie den Erfordernissen der vorstehenden Vorschriften nicht genügt.
+(3) Haben die Mutter und der Anerkennende in den Fällen des § 85a Absatz 1 des Aufenthaltsgesetzes wirksame Sorgeerklärungen nach § 1626a Absatz 1 abgegeben, so ist der Anerkennende zur Vertretung des Kindes in allen persönlichen und vermögensrechtlichen Angelegenheiten berechtigt, wenn die Mutter verstorben ist oder die elterliche Sorge gemäß § 1673 Absatz 1 ruht. Das Vertretungsrecht endet im Zeitpunkt der bestandskräftigen Entscheidung der Ausländerbehörde nach § 85c Absatz 1 Satz 1 des Aufenthaltsgesetzes, durch Eintritt der Fiktionswirkung gemäß § 85c Absatz 3 des Aufenthaltsgesetzes oder dann, wenn das Familiengericht gemäß § 1773 Absatz 1 oder § 1781 Absatz 1 einen Vormund für das Kind bestellt hat.
 
 ### § 1598a — Anspruch auf Einwilligung in eine genetische Untersuchung zur Klärung der leiblichen Abstammung
 
@@ -12856,6 +13626,8 @@ Vater eines Kindes ist der Mann,
 2. die Mutter jeweils von Vater und Kind und
 
 3. das Kind jeweils von beiden Elternteilen
+
+verlangen, dass diese in eine genetische Abstammungsuntersuchung einwilligen und die Entnahme einer für die Untersuchung geeigneten genetischen Probe dulden. Die Probe muss nach den anerkannten Grundsätzen der Wissenschaft entnommen werden.
 
 (2) Auf Antrag eines Klärungsberechtigten hat das Familiengericht eine nicht erteilte Einwilligung zu ersetzen und die Duldung einer Probeentnahme anzuordnen.
 
@@ -12881,6 +13653,8 @@ Vater eines Kindes ist der Mann,
 
 4. das Kind.
 
+Die Anfechtung nach Satz 1 Nummer 2 setzt voraus, dass der Anfechtende der leibliche Vater des Kindes ist.
+
 (2) Ist das Kind volljährig, ist die Anfechtung nach Absatz 1 Satz 1 Nummer 2 ausgeschlossen, wenn das Kind der Anfechtung widerspricht.
 
 (3) Ist das Kind minderjährig, ist die Anfechtung nach Absatz 1 Satz 1 Nummer 2 ausgeschlossen, wenn zwischen dem Kind und dem Mann, dessen Vaterschaft nach § 1592 Nummer 1 oder 2 oder § 1593 besteht, eine sozial-familiäre Beziehung besteht. Dies gilt nicht, wenn
@@ -12893,11 +13667,13 @@ Vater eines Kindes ist der Mann,
 
 4. der Ausschluss der Anfechtung aus anderen Gründen, die der Anfechtungsberechtigte nicht zu vertreten hat, grob unbillig wäre.
 
+Satz 2 gilt nicht, wenn der Fortbestand der Vaterschaft nach § 1592 Nummer 1 oder 2 oder § 1593 unter Berücksichtigung der berechtigten Interessen der Beteiligten für das Wohl des Kindes erforderlich ist.
+
+(4) Wird ein Verfahren auf Grund eines Restitutionsantrags nach § 185a des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit wiederaufgenommen und ist die sozial-familiäre Beziehung zwischen dem minderjährigen Kind und dem Mann, dessen Vaterschaft nach § 1592 Nummer 1 oder 2 oder § 1593 besteht, beendet, ist die Anfechtung ausgeschlossen, wenn der Fortbestand der Vaterschaft unter Berücksichtigung der berechtigten Interessen der Beteiligten für das Wohl des Kindes erforderlich ist.
+
 (5) Eine sozial-familiäre Beziehung nach Absatz 3 oder 4 besteht, wenn der Mann für das Kind tatsächliche Verantwortung trägt. Eine Übernahme tatsächlicher Verantwortung liegt in der Regel vor, wenn der Mann mit dem Kind längere Zeit in häuslicher Gemeinschaft zusammengelebt hat. In der Regel liegt noch keine sozial-familiäre Beziehung nach Absatz 3 Satz 1 vor, wenn die Vaterschaft nach § 1592 Nummer 1 oder 2 oder § 1593 vor weniger als einem Jahr begründet wurde.
 
 (6) Die Anfechtung des Mannes, dessen Vaterschaft nach § 1592 Nummer 1 oder 2 oder § 1593 besteht, ist ausgeschlossen, wenn der Mann bei Anerkennung der Vaterschaft wusste, dass das Kind nicht von ihm abstammt, oder wenn das Kind mit Einwilligung des Mannes und der Mutter durch künstliche Befruchtung mittels Samenspende eines Dritten gezeugt worden ist. Die Anfechtung durch die Mutter ist ausgeschlossen, wenn sie bei Zustimmung zur Anerkennung der Vaterschaft wusste, dass das Kind nicht von dem Anerkennenden abstammt oder wenn das Kind mit Einwilligung des Mannes und der Mutter durch künstliche Befruchtung mittels Samenspende eines Dritten gezeugt worden ist. Kann die Mutter nach Satz 2 nicht anfechten, kann sie das Kind bei der Anfechtung der Vaterschaft auch nicht vertreten.
-
-> § 1600 Abs. 2 u. Abs. 3 Satz 1 idF d. G v. 20.7.2017 I 2780: Nach Maßgabe der Entscheidungsformel mit Art. 6 Abs. 2 Satz 1 GG (100-1) unvereinbar gem. Nr. 1 BVerfGE v. 9.4.2024 I Nr. 164 - 1 BvR 2017/21-. Gem. Nr. 2 dieser BVerfGE gilt § 1600 Abs. 2 u. Abs. 3 Satz 1 bis zum Inkrafttreten einer Neuregelung, längstens bis zum 30. Juni 2025, fort. Bis zu einer Neuregelung sind durch Anträge von Anfechtungsberechtigten nach § 1600 Abs. 1 Nr. 2 des Bürgerlichen Gesetzbuchs eingeleitete Verfahren auf deren Antrag hin auszusetzen. Gem. Beschluss BVerfG v. 3.6.2025 – 1 BvR 2017/21 – gilt § 1600 Abs. 2 u. Abs. 3 Satz 1 über den 30. Juni 2025 hinaus bis zum Inkrafttreten einer Neuregelung, längstens bis zum 31. März 2026, fort. Bis zu einer Neuregelung sind durch Anträge von Anfechtungsberechtigten nach § 1600 Abs. 1 Nr. 2 des Bürgerlichen Gesetzbuchs eingeleitete Verfahren auf deren Antrag hin auszusetzen.
 
 ### § 1600a — Persönliche Anfechtung; Anfechtung bei fehlender oder beschränkter Geschäftsfähigkeit
 
@@ -12939,7 +13715,7 @@ Vater eines Kindes ist der Mann,
 
 (3) Als Empfängniszeit gilt die Zeit von dem 300. bis zu dem 181. Tage vor der Geburt des Kindes, mit Einschluss sowohl des 300. als auch des 181. Tages. Steht fest, dass das Kind außerhalb des Zeitraums des Satzes 1 empfangen worden ist, so gilt dieser abweichende Zeitraum als Empfängniszeit.
 
-(4) Ist das Kind durch eine ärztlich unterstützte künstliche Befruchtung in einer Einrichtung der medizinischen Versorgung im Sinne von § 1a Nummer 9 des Transplantationsgesetzes unter heterologer Verwendung von Samen gezeugt worden, der vom Spender einer Entnahmeeinrichtung im Sinne von § 2 Absatz 1 Satz 1 des Samenspenderregistergesetzes zur Verfügung gestellt wurde, so kann der Samenspender nicht als Vater dieses Kindes festgestellt werden.
+(4) Ist das Kind durch eine ärztlich unterstützte künstliche Befruchtung in einer Einrichtung der medizinischen Versorgung im Sinne von § 1a Nummer 13 des Transplantationsgesetzes unter heterologer Verwendung von Samen gezeugt worden, der vom Spender einer Entnahmeeinrichtung im Sinne von § 2 Absatz 1 Satz 1 des Samenspenderregistergesetzes zur Verfügung gestellt wurde, so kann der Samenspender nicht als Vater dieses Kindes festgestellt werden.
 
 (5) Die Rechtswirkungen der Vaterschaft können, soweit sich nicht aus dem Gesetz anderes ergibt, erst vom Zeitpunkt ihrer Feststellung an geltend gemacht werden.
 
@@ -13049,6 +13825,8 @@ Werden für Aufwendungen infolge eines Körper- oder Gesundheitsschadens Soziall
 
 3. für die Zeit vom 13. Lebensjahr an (dritte Altersstufe) 117 Prozent
 
+des steuerfrei zu stellenden sächlichen Existenzminimums des minderjährigen Kindes.
+
 (2) Der Prozentsatz ist auf eine Dezimalstelle zu begrenzen; jede weitere sich ergebende Dezimalstelle wird nicht berücksichtigt. Der sich bei der Berechnung des Unterhalts ergebende Betrag ist auf volle Euro aufzurunden.
 
 (3) Der Unterhalt einer höheren Altersstufe ist ab dem Beginn des Monats maßgebend, in dem das Kind das betreffende Lebensjahr vollendet.
@@ -13065,6 +13843,8 @@ Werden für Aufwendungen infolge eines Körper- oder Gesundheitsschadens Soziall
 
 2. in allen anderen Fällen in voller Höhe.
 
+In diesem Umfang mindert es den Barbedarf des Kindes.
+
 (2) Ist das Kindergeld wegen der Berücksichtigung eines nicht gemeinschaftlichen Kindes erhöht, ist es im Umfang der Erhöhung nicht bedarfsmindernd zu berücksichtigen.
 
 ### § 1612c — Anrechnung anderer kindbezogener Leistungen
@@ -13079,7 +13859,13 @@ Werden für Aufwendungen infolge eines Körper- oder Gesundheitsschadens Soziall
 
 1. wegen eines unregelmäßigen außergewöhnlich hohen Bedarfs (Sonderbedarf); nach Ablauf eines Jahres seit seiner Entstehung kann dieser Anspruch nur geltend gemacht werden, wenn vorher der Verpflichtete in Verzug gekommen oder der Anspruch rechtshängig geworden ist;
 
-2. für den Zeitraum, in dem era)aus rechtlichen Gründen oder b)aus tatsächlichen Gründen, die in den Verantwortungsbereich des Unterhaltspflichtigen fallen, aus rechtlichen Gründen oder aus tatsächlichen Gründen, die in den Verantwortungsbereich des Unterhaltspflichtigen fallen, an der Geltendmachung des Unterhaltsanspruchs gehindert war.
+2. für den Zeitraum, in dem er
+
+a) aus rechtlichen Gründen oder
+
+b) aus tatsächlichen Gründen, die in den Verantwortungsbereich des Unterhaltspflichtigen fallen,
+
+an der Geltendmachung des Unterhaltsanspruchs gehindert war.
 
 (3) In den Fällen des Absatzes 2 Nr. 2 kann Erfüllung nicht, nur in Teilbeträgen oder erst zu einem späteren Zeitpunkt verlangt werden, soweit die volle oder die sofortige Erfüllung für den Verpflichteten eine unbillige Härte bedeuten würde. Dies gilt auch, soweit ein Dritter vom Verpflichteten Ersatz verlangt, weil er anstelle des Verpflichteten Unterhalt gewährt hat.
 
@@ -13095,8 +13881,7 @@ Werden für Aufwendungen infolge eines Körper- oder Gesundheitsschadens Soziall
 
 (2) Im Falle des Todes des Berechtigten hat der Verpflichtete die Kosten der Beerdigung zu tragen, soweit ihre Bezahlung nicht von dem Erben zu erlangen ist.
 
-## Untertitel 2: Besondere Vorschriften für das
-Kind und seine nicht miteinander verheirateten Eltern
+## Untertitel 2: Besondere Vorschriften für das Kind und seine nicht miteinander verheirateten Eltern
 
 ### § 1615a — Anwendbare Vorschriften
 
@@ -13122,8 +13907,7 @@ Stirbt die Mutter infolge der Schwangerschaft oder der Entbindung, so hat der Va
 
 Die Ansprüche nach den §§ 1615l, 1615m bestehen auch dann, wenn der Vater vor der Geburt des Kindes gestorben oder wenn das Kind tot geboren ist. Bei einer Fehlgeburt gelten die Vorschriften der §§ 1615l, 1615m sinngemäß.
 
-## Titel 4: Rechtsverhältnis zwischen den
-Eltern und dem Kind im Allgemeinen
+## Titel 4: Rechtsverhältnis zwischen den Eltern und dem Kind im Allgemeinen
 
 ### § 1616 — Geburtsname bei Eltern mit Ehenamen
 
@@ -13136,6 +13920,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 1. den Familiennamen, den ein Elternteil zur Zeit der Erklärung führt, oder
 
 2. einen aus den Namen (Nummer 1) beider Elternteile gebildeten Doppelnamen.
+
+Im Fall des Satzes 1 Nummer 2 werden die für den Doppelnamen herangezogenen Namen durch einen Bindestrich verbunden, es sei denn, die Eltern bestimmen mit der Erklärung nach Satz 1, dass die Namen nicht durch einen Bindestrich verbunden werden.
 
 (2) Besteht der Name eines Elternteils, der nach Absatz 1 allein oder als einer der Namen eines Doppelnamens zum Geburtsnamen des Kindes bestimmt werden soll, aus mehreren Namen, so gilt zusätzlich:
 
@@ -13187,6 +13973,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 
 2. einen aus seinem wieder angenommenen Namen (Nummer 1) und dem von dem Kind zur Zeit der Erklärung geführten Geburtsnamen gebildeten Doppelnamen.
 
+§ 1617 Absatz 1 Satz 2 und Absatz 2 gilt entsprechend.
+
 (2) Wenn das Kind das fünfte Lebensjahr vollendet hat, bedarf die Erteilung des Geburtsnamens nach Absatz 1 seiner Einwilligung; § 1617c Absatz 1 Satz 2 gilt entsprechend. Im Fall der Scheidung der Eltern bedarf die Erteilung des Geburtsnamens nach Absatz 1 auch der Einwilligung des anderen Elternteils, wenn das Kind dessen Namen führt oder diesem Elternteil die elterliche Sorge gemeinsam mit dem den Namen erteilenden Elternteil zusteht. Das Familiengericht kann die Einwilligung des anderen Elternteils ersetzen, wenn die Erteilung dem Wohl des Kindes dient.
 
 (3) Ein volljähriges Kind, dessen einer Elternteil nach Scheidung der Eltern oder Tod des anderen Elternteils einen früheren Namen wieder angenommen hat (§ 1355 Absatz 5 Satz 2), kann durch Erklärung gegenüber dem Standesamt seinen Geburtsnamen neu bestimmen, indem es
@@ -13194,6 +13982,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 1. sich der Namensänderung dieses Elternteils anschließt oder
 
 2. aus seinem bisherigen Geburtsnamen und dem von diesem Elternteil wieder angenommenen Familiennamen einen Doppelnamen bildet.
+
+Die Neubestimmung des Geburtsnamens bedarf der Einwilligung dieses Elternteils. § 1617c Absatz 3 gilt entsprechend.
 
 (4) Die Erklärungen müssen öffentlich beglaubigt werden.
 
@@ -13205,6 +13995,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 
 2. einen aus ihrem Ehenamen und dem von dem Kind zur Zeit der Erklärung geführten Geburtsnamen gebildeten Doppelnamen.
 
+Im Fall des Satzes 1 Nummer 2 gilt § 1617 Absatz 1 Satz 2 und Absatz 2 Nummer 2 entsprechend.
+
 (2) Die Einbenennung bedarf der Einwilligung des anderen Elternteils, wenn das Kind dessen Namen führt oder diesem Elternteil die elterliche Sorge gemeinsam mit dem einbenennenden Elternteil zusteht. Das Familiengericht kann die Einwilligung des anderen Elternteils ersetzen, wenn die Einbenennung dem Wohl des Kindes dient. Wenn das Kind das fünfte Lebensjahr vollendet hat, bedarf die Einbenennung auch seiner Einwilligung.
 
 (3) Ein volljähriges Kind kann sich entsprechend Absatz 1, auch wenn es nicht im gemeinsamen Haushalt eines Elternteils und des Ehegatten dieses Elternteils lebt, mit deren Einwilligung durch Erklärung gegenüber dem Standesamt selbst einbenennen.
@@ -13214,6 +14006,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 1. jeder Elternteil, dem die elterliche Sorge für das Kind allein oder gemeinsam mit dem anderen Elternteil zusteht, sowie
 
 2. das Kind selbst, sobald es volljährig ist.
+
+In den Fällen des Satzes 1 Nummer 1 gilt Absatz 2 entsprechend.
 
 (5) Die Erklärungen müssen öffentlich beglaubigt werden. § 1617c Absatz 1 Satz 2 und Absatz 3 gilt entsprechend.
 
@@ -13259,6 +14053,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 
 2. dem Familiennamen eines Elternteils an zweiter Stelle des Doppelnamens.
 
+§ 1617 Absatz 2 Nummer 2 gilt entsprechend.
+
 (2) Im Fall des § 1616 können die gemeinsam sorgeberechtigten Eltern oder der alleinsorgeberechtigte Elternteil dem Geburtsnamen des Kindes durch Erklärung gegenüber dem Standesamt, die öffentlich zu beglaubigen ist, den Familiennamen eines nahen Angehörigen nach Absatz 1 voranstellen. § 1617g Absatz 2 Satz 2 bis 4 gilt entsprechend.
 
 (3) Die Bestimmung nach Absatz 1 und die Voranstellung nach Absatz 2 bedürfen der Einwilligung des nahen Angehörigen, es sei denn, dieser ist bereits verstorben. Die Einwilligung ist gegenüber dem Standesamt zu erklären; sie muss öffentlich beglaubigt werden.
@@ -13269,7 +14065,13 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 
 1. wenn ihr Geburtsname aus mehreren Namen besteht: indem sie nur einen oder einige der Namen, aus denen der Name besteht, zu ihrem Geburtsnamen bestimmt,
 
-2. wenn sie den Familiennamen nur eines Elternteils als Geburtsnamen erhalten hat: indem sie a)diesen durch den Familiennamen des anderen Elternteils ersetzt oderb)diesem den Familiennamen des anderen Elternteils voranstellt oder anfügt. diesen durch den Familiennamen des anderen Elternteils ersetzt oder diesem den Familiennamen des anderen Elternteils voranstellt oder anfügt.
+2. wenn sie den Familiennamen nur eines Elternteils als Geburtsnamen erhalten hat: indem sie
+
+a) diesen durch den Familiennamen des anderen Elternteils ersetzt oder
+
+b) diesem den Familiennamen des anderen Elternteils voranstellt oder anfügt.
+
+In den Fällen des Satzes 1 Nummer 2 Buchstabe a gilt § 1617 Absatz 2 Nummer 1 entsprechend, in den Fällen des Satzes 1 Nummer 2 Buchstabe b gilt § 1617 Absatz 1 Satz 2 und Absatz 2 Nummer 2 entsprechend. Die Neubestimmung bedarf der Einwilligung desjenigen Elternteils, dessen Name zum neuen Geburtsnamen bestimmt oder dem bisherigen Geburtsnamen vorangestellt oder angefügt wird, es sei denn, der Elternteil ist bereits verstorben.
 
 (2) Gehört eine volljährige Person der friesischen Volksgruppe oder der dänischen Minderheit an und hat sie einen Geburtsnamen nach § 1617g oder § 1617h erhalten, so gilt für die Neubestimmung des Geburtsnamens Absatz 1 sinngemäß. Hat eine volljährige Person, die der friesischen Volksgruppe oder der dänischen Minderheit angehört, keinen Geburtsnamen nach § 1617g oder § 1617h erhalten, so kann sie ihren Geburtsnamen entsprechend diesen Vorschriften einmalig neu bestimmen.
 
@@ -13280,6 +14082,8 @@ Das Kind erhält den Ehenamen seiner Eltern als Geburtsnamen.
 1. ein vorhandener Bindestrich wegfällt oder
 
 2. ein Bindestrich hinzugefügt wird, wenn der Doppelname ohne einen Bindestrich gebildet wurde.
+
+Ehegatten, die einen Ehenamen führen, können diese Erklärung nur gemeinsam abgeben.
 
 (5) Die Erklärungen nach den Absätzen 1, 2 und 4 sind gegenüber dem Standesamt abzugeben und öffentlich zu beglaubigen.
 
@@ -13359,8 +14163,7 @@ Sorgeerklärungen und Zustimmungen sind nur unwirksam, wenn sie den Erforderniss
 
 Die Eltern haben die elterliche Sorge in eigener Verantwortung und in gegenseitigem Einvernehmen zum Wohl des Kindes auszuüben. Bei Meinungsverschiedenheiten müssen sie versuchen, sich zu einigen.
 
-### § 1628 — Gerichtliche Entscheidung bei Meinungsverschiedenheiten
-der Eltern
+### § 1628 — Gerichtliche Entscheidung bei Meinungsverschiedenheiten der Eltern
 
 Können sich die Eltern in einer einzelnen Angelegenheit oder in einer bestimmten Art von Angelegenheiten der elterlichen Sorge, deren Regelung für das Kind von erheblicher Bedeutung ist, nicht einigen, so kann das Familiengericht auf Antrag eines Elternteils die Entscheidung einem Elternteil übertragen. Die Übertragung kann mit Beschränkungen oder mit Auflagen verbunden werden.
 
@@ -13377,6 +14180,8 @@ Können sich die Eltern in einer einzelnen Angelegenheit oder in einer bestimmte
 1. die Eltern getrennt leben oder
 
 2. eine Ehesache oder eine Lebenspartnerschaftssache im Sinne von § 269 Absatz 1 Nummer 1 oder 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit zwischen ihnen anhängig ist.
+
+Eine von einem Elternteil erwirkte gerichtliche Entscheidung und ein zwischen den Eltern geschlossener gerichtlicher Vergleich wirken auch für und gegen das Kind.
 
 ### § 1629a — Beschränkung der Minderjährigenhaftung
 
@@ -13442,6 +14247,8 @@ Die Eltern können nicht in eine Sterilisation des Kindes einwilligen. Auch das 
 
 4. eine in Ethik aus-, weiter- oder fortgebildete Person.
 
+Die ärztlichen Kommissionsmitglieder müssen unterschiedliche kinderheilkundliche Spezialisierungen aufweisen. Unter ihnen muss ein Facharzt für Kinder- und Jugendmedizin mit dem Schwerpunkt Kinderendokrinologie und -diabetologie sein. Ein Kommissionsmitglied nach Satz 1 Nummer 2 darf nicht in der Einrichtung der medizinischen Versorgung beschäftigt sein, in der der operative Eingriff durchgeführt werden soll. Sämtliche Kommissionsmitglieder müssen Erfahrung im Umgang mit Kindern mit Varianten der Geschlechtsentwicklung haben. Auf Wunsch der Eltern soll die Kommission eine Beratungsperson mit einer Variante der Geschlechtsentwicklung beteiligen.
+
 (5) Die den operativen Eingriff nach Absatz 2 Satz 1 befürwortende Stellungnahme der interdisziplinären Kommission hat insbesondere folgende Angaben zu enthalten:
 
 1. die Bezeichnung der Mitglieder der Kommission und Informationen zu ihrer Befähigung,
@@ -13459,6 +14266,8 @@ Die Eltern können nicht in eine Sterilisation des Kindes einwilligen. Auch das 
 7. inwieweit das Kind in der Lage ist, sich eine Meinung zu bilden und zu äußern und ob der geplante Eingriff seinem Willen entspricht, sowie
 
 8. ob die nach Absatz 4 Satz 6 beteiligte Beratungsperson mit einer Variante der Geschlechtsentwicklung die befürwortende Stellungnahme mitträgt.
+
+Die Stellungnahme muss von allen Mitgliedern der interdisziplinären Kommission unterschrieben sein.
 
 (6) Der Behandelnde gemäß § 630a hat, wenn eine Behandlung an den inneren oder äußeren Geschlechtsmerkmalen erfolgt ist, die Behandlungsakte bis zu dem Tag aufzubewahren, an dem die behandelte Person ihr 48. Lebensjahr vollendet.
 
@@ -13529,6 +14338,8 @@ Die Eltern haben das ihrer Verwaltung unterliegende Geld des Kindes nach den Gru
 2. der Vertrag geringe wirtschaftliche Bedeutung für das Kind hat oder
 
 3. das Vertragsverhältnis von dem Kind nach Eintritt der Volljährigkeit spätestens zum Ablauf des 19. Lebensjahres ohne eigene Nachteile gekündigt werden kann.
+
+§ 1853 Satz 1 Nummer 2 ist nicht anzuwenden.
 
 (5) § 1854 Nummer 6 bis 8 ist nicht anzuwenden.
 
@@ -13790,8 +14601,7 @@ Sind die Eltern verhindert, die elterliche Sorge auszuüben, so hat das Familien
 
 (2) Über die Nutzungen des Kindesvermögens brauchen die Eltern nur insoweit Rechenschaft abzulegen, als Grund zu der Annahme besteht, dass sie die Nutzungen entgegen der Vorschrift des § 1649 verwendet haben.
 
-### § 1698a — Fortführung der Geschäfte in Unkenntnis der Beendigung
-der elterlichen Sorge
+### § 1698a — Fortführung der Geschäfte in Unkenntnis der Beendigung der elterlichen Sorge
 
 (1) Die Eltern dürfen die mit der Personensorge und mit der Vermögenssorge für das Kind verbundenen Geschäfte fortführen, bis sie von der Beendigung der elterlichen Sorge Kenntnis erlangen oder sie kennen müssen. Ein Dritter kann sich auf diese Befugnis nicht berufen, wenn er bei der Vornahme eines Rechtsgeschäfts die Beendigung kennt oder kennen muss.
 
@@ -13975,6 +14785,8 @@ Die Annahme darf nicht ausgesprochen werden, wenn ihr überwiegende Interessen d
 
 2. dem neuen Familiennamen des Kindes den bisherigen Familiennamen voranstellen oder anfügen, wenn dies aus schwerwiegenden Gründen zum Wohl des Kindes erforderlich ist.
 
+§ 1746 Abs. 1 Satz 2, 3, Abs. 3 erster Halbsatz ist entsprechend anzuwenden.
+
 (4) Die §§ 1617f bis 1617h gelten entsprechend.
 
 ### § 1758 — Offenbarungs- und Ausforschungsverbot
@@ -14031,6 +14843,8 @@ d) in dem Falle des § 1760 Abs. 2 Buchstabe e nach Ablauf der in § 1747 Abs. 2
 
 e) in den Fällen des § 1760 Abs. 5 mit dem Zeitpunkt, in dem dem Elternteil bekannt wird, dass die Annahme ohne seine Einwilligung erfolgt ist.
 
+Die für die Verjährung geltenden Vorschriften der §§ 206, 210 sind entsprechend anzuwenden.
+
 (3) Der Antrag bedarf der notariellen Beurkundung.
 
 ### § 1763 — Aufhebung von Amts wegen
@@ -14079,6 +14893,8 @@ Schließt ein Annehmender mit dem Angenommenen oder einem seiner Abkömmlinge de
 
 2. als Eltern eines gemeinschaftlichen Kindes mit diesem
 
+eheähnlich zusammenleben. Sie liegt in der Regel nicht vor, wenn ein Partner mit einem Dritten verheiratet ist.
+
 (3) Ist der Annehmende mit einem Dritten verheiratet, so kann er das Kind seines Partners nur allein annehmen. Die Einwilligung des Dritten in die Annahme ist erforderlich. § 1749 Absatz 1 Satz 2 und 3 und Absatz 2 gilt entsprechend.
 
 ## Untertitel 2: Annahme Volljähriger
@@ -14094,6 +14910,8 @@ Schließt ein Annehmender mit dem Angenommenen oder einem seiner Abkömmlinge de
 1. der Angenommene den Familiennamen des Annehmenden nach Absatz 1 nicht erhält, wenn er der Namensänderung widerspricht,
 
 2. zusätzlich die Möglichkeit besteht, einen aus dem bisherigen Familiennamen des Angenommenen und dem Familiennamen des Annehmenden gebildeten Doppelnamen zum Geburtsnamen zu bestimmen; § 1617 Absatz 1 Satz 2 und Absatz 2 Nummer 2 gilt entsprechend.
+
+§ 1757 Absatz 3 Satz 1 Nummer 2 ist nicht anzuwenden.
 
 (4) Zur Annahme eines Verheirateten als Kind ist die Einwilligung seines Ehegatten erforderlich. Die Änderung des Geburtsnamens erstreckt sich auf den Ehenamen des Angenommenen nur dann, wenn sich auch der Ehegatte der Namensänderung anschließt.
 
@@ -14134,6 +14952,8 @@ b) der Anzunehmende bereits als Minderjähriger in die Familie des Annehmenden a
 c) der Annehmende das Kind seines Ehegatten annimmt oder
 
 d) der Anzunehmende in dem Zeitpunkt, in dem der Antrag auf Annahme bei dem Familiengericht eingereicht wird, noch nicht volljährig ist.
+
+Eine solche Bestimmung darf nicht getroffen werden, wenn ihr überwiegende Interessen der Eltern des Anzunehmenden entgegenstehen.
 
 (2) Das Annahmeverhältnis kann in den Fällen des Absatzes 1 nur in sinngemäßer Anwendung der Vorschrift des § 1760 Abs. 1 bis 5 aufgehoben werden. An die Stelle der Einwilligung des Kindes tritt der Antrag des Anzunehmenden.
 
@@ -14187,6 +15007,8 @@ d) der Anzunehmende in dem Zeitpunkt, in dem der Antrag auf Annahme bei dem Fami
 
 3. auf Antrag des Mündels, der das 14. Lebensjahr vollendet hat, wenn Vormund und Pfleger der Aufhebung zustimmen.
 
+Die Zustimmung gemäß Satz 1 Nummer 2 und 3 ist entbehrlich, wenn ein wichtiger Grund für die Aufhebung vorliegt.
+
 (3) Im Übrigen gelten die Vorschriften über die Pflegschaft für Minderjährige entsprechend. Neben einem Pfleger nach § 1809 oder § 1777 kann ein Pfleger nach Absatz 1 nicht bestellt werden.
 
 ### § 1777 — Übertragung von Sorgeangelegenheiten auf die Pflegeperson als Pfleger
@@ -14198,6 +15020,8 @@ d) der Anzunehmende in dem Zeitpunkt, in dem der Antrag auf Annahme bei dem Fami
 2. die Pflegeperson oder der Vormund dem Antrag des jeweils anderen auf Übertragung zustimmt und
 
 3. die Übertragung dem Wohl des Mündels dient.
+
+Ein entgegenstehender Wille des Mündels ist zu berücksichtigen.
 
 (2) Sorgeangelegenheiten, deren Regelung für den Mündel von erheblicher Bedeutung ist, werden der Pflegeperson nur zur gemeinsamen Wahrnehmung mit dem Vormund übertragen.
 
@@ -14230,6 +15054,8 @@ d) der Anzunehmende in dem Zeitpunkt, in dem der Antrag auf Annahme bei dem Fami
 3. ihren persönlichen Verhältnissen und ihrer Vermögenslage sowie
 
 4. ihrer Fähigkeit und Bereitschaft zur Zusammenarbeit mit den anderen an der Erziehung des Mündels beteiligten Personen
+
+geeignet sein, die Vormundschaft so zu führen, wie es das Wohl des Mündels erfordert.
 
 (2) Eine natürliche Person, die geeignet und bereit ist, die Vormundschaft ehrenamtlich zu führen, hat gegenüber den in § 1774 Absatz 1 Nummer 2 bis 4 genannten Vormündern Vorrang. Von ihrer Eignung ist auch dann auszugehen, wenn ein zusätzlicher Pfleger nach § 1776 bestellt wird.
 
@@ -14405,7 +15231,13 @@ Der Vormund kann den Mündel zur Pflege und Erziehung in seinen Haushalt aufnehm
 
 (3) Der Pflegeperson steht eine Person gleich, die
 
-1. den Mündel a)in einer Einrichtung über Tag und Nacht oderb)in sonstigen Wohnformenbetreut und erzieht oder in einer Einrichtung über Tag und Nacht oder in sonstigen Wohnformen
+1. den Mündel
+
+a) in einer Einrichtung über Tag und Nacht oder
+
+b) in sonstigen Wohnformen
+
+betreut und erzieht oder
 
 2. die intensive sozialpädagogische Betreuung des Mündels übernommen hat.
 
@@ -14551,6 +15383,8 @@ Für ein bereits gezeugtes Kind kann zur Wahrung seiner künftigen Rechte ein Pf
 
 2. den Zuwendungspfleger von den Beschränkungen gemäß den §§ 1843, 1845, 1846, 1848, 1849 Absatz 1 Satz 1 Nummer 1 und 2 und Satz 2 sowie § 1865 befreien.
 
+In den Fällen des Satzes 1 Nummer 1 gilt § 1783 entsprechend. In den Fällen des Satzes 1 Nummer 2 gilt § 1859 Absatz 1 Satz 2 und 3 entsprechend.
+
 (3) Das Familiengericht hat die Befreiungen nach Absatz 2 Satz 1 Nummer 2 aufzuheben, wenn sie das Vermögen des Pfleglings erheblich gefährden. Solange der Zuwendende lebt, ist zu einer Abweichung der von ihm erteilten Befreiungen seine Zustimmung erforderlich und genügend. Ist er zur Abgabe einer Erklärung dauerhaft außerstande oder ist sein Aufenthalt dauerhaft unbekannt, so hat das Familiengericht unter Beachtung der Voraussetzung des Satzes 1 die Zustimmung zu ersetzen.
 
 (4) Sofern der Pflegling nicht mittellos ist, bestimmt sich die Höhe des Stundensatzes des Zuwendungspflegers nach seinen für die Führung der Pflegschaftsgeschäfte nutzbaren Fachkenntnissen sowie nach dem Umfang und der Schwierigkeit der Pflegschaftsgeschäfte. § 1881 gilt entsprechend.
@@ -14674,6 +15508,8 @@ Für ein bereits gezeugtes Kind kann zur Wahrung seiner künftigen Rechte ein Pf
 1. die dringende Gefahr besteht, dass der Bevollmächtigte nicht den Wünschen des Vollmachtgebers entsprechend handelt und dadurch die Person des Vollmachtgebers oder dessen Vermögen erheblich gefährdet oder
 
 2. der Bevollmächtigte den Betreuer bei der Wahrnehmung seiner Aufgaben behindert.
+
+Liegen die Voraussetzungen des Satzes 1 nicht mehr vor, hat das Betreuungsgericht die Anordnung aufzuheben und den Betreuer zu verpflichten, dem Bevollmächtigten die Vollmachtsurkunde herauszugeben, wenn die Vollmacht nicht erloschen ist.
 
 (5) Der Betreuer darf eine Vollmacht oder einen Teil einer Vollmacht, die den Bevollmächtigten zu Maßnahmen der Personensorge oder zu Maßnahmen in wesentlichen Bereichen der Vermögenssorge ermächtigt, nur widerrufen, wenn das Festhalten an der Vollmacht eine künftige Verletzung der Person oder des Vermögens des Betreuten mit hinreichender Wahrscheinlichkeit und in erheblicher Schwere befürchten lässt und mildere Maßnahmen nicht zur Abwehr eines Schadens für den Betreuten geeignet erscheinen. Der Widerruf bedarf der Genehmigung des Betreuungsgerichts. Mit der Genehmigung des Widerrufs einer Vollmacht kann das Betreuungsgericht die Herausgabe der Vollmachtsurkunde an den Betreuer anordnen.
 
@@ -14831,6 +15667,8 @@ In seinem Aufgabenkreis kann der Betreuer den Betreuten gerichtlich und außerge
 
 7. die ärztliche Zwangsmaßnahme im Rahmen eines stationären Aufenthalts in einem Krankenhaus, in dem die gebotene medizinische Versorgung des Betreuten einschließlich einer erforderlichen Nachbehandlung sichergestellt ist, durchgeführt wird.
 
+§ 1867 ist nur anwendbar, wenn der Betreuer an der Erfüllung seiner Pflichten verhindert ist.
+
 (2) Die Einwilligung in die ärztliche Zwangsmaßnahme bedarf der Genehmigung des Betreuungsgerichts.
 
 (3) Der Betreuer hat die Einwilligung in die ärztliche Zwangsmaßnahme zu widerrufen, wenn ihre Voraussetzungen weggefallen sind. Er hat den Widerruf dem Betreuungsgericht unverzüglich anzuzeigen.
@@ -14856,6 +15694,8 @@ In seinem Aufgabenkreis kann der Betreuer den Betreuten gerichtlich und außerge
 3. zur Vermietung solchen Wohnraums und
 
 4. zur Verfügung über ein Grundstück oder über ein Recht an einem Grundstück, sofern dies mit der Aufgabe des Wohnraums verbunden ist.
+
+Die §§ 1855 bis 1858 gelten entsprechend.
 
 ### § 1834 — Bestimmung des Umgangs und des Aufenthalts des Betreuten
 
@@ -14995,13 +15835,31 @@ Der Betreuer bedarf der Genehmigung des Betreuungsgerichts, wenn er Anlagegeld a
 
 3. einen hinterlegten Wertgegenstand des Betreuten.
 
+Das gleiche gilt für die Eingehung der Verpflichtung zu einer solchen Verfügung.
+
 (2) Einer Genehmigung bedarf es nicht,
 
-1. im Fall einer Geldleistung nach Absatz 1 Satz 1 Nummer 1, wenn der aus dem Recht folgende Zahlungsanspruch a)nicht mehr als 3 000 Euro beträgt,b)das Guthaben auf einem Girokonto des Betreuten betrifft,c)das Guthaben auf einem vom Betreuer für Verfügungsgeld ohne Sperrvereinbarung eröffneten Anlagekonto betrifft,d)zu den Nutzungen des Vermögens des Betreuten gehört odere)auf Nebenleistungen gerichtet ist, nicht mehr als 3 000 Euro beträgt, das Guthaben auf einem Girokonto des Betreuten betrifft, das Guthaben auf einem vom Betreuer für Verfügungsgeld ohne Sperrvereinbarung eröffneten Anlagekonto betrifft, zu den Nutzungen des Vermögens des Betreuten gehört oder auf Nebenleistungen gerichtet ist,
+1. im Fall einer Geldleistung nach Absatz 1 Satz 1 Nummer 1, wenn der aus dem Recht folgende Zahlungsanspruch
 
-2. im Fall von Absatz 1 Satz 1 Nummer 2, wenn die Verfügung über das Wertpapier a)eine Nutzung des Vermögens des Betreuten darstellt,b)eine Umschreibung des Wertpapiers auf den Namen des Betreuten darstellt, eine Nutzung des Vermögens des Betreuten darstellt, eine Umschreibung des Wertpapiers auf den Namen des Betreuten darstellt,
+a) nicht mehr als 3 000 Euro beträgt,
+
+b) das Guthaben auf einem Girokonto des Betreuten betrifft,
+
+c) das Guthaben auf einem vom Betreuer für Verfügungsgeld ohne Sperrvereinbarung eröffneten Anlagekonto betrifft,
+
+d) zu den Nutzungen des Vermögens des Betreuten gehört oder
+
+e) auf Nebenleistungen gerichtet ist,
+
+2. im Fall von Absatz 1 Satz 1 Nummer 2, wenn die Verfügung über das Wertpapier
+
+a) eine Nutzung des Vermögens des Betreuten darstellt,
+
+b) eine Umschreibung des Wertpapiers auf den Namen des Betreuten darstellt,
 
 3. im Fall einer Verfügung nach Absatz 1 Satz 1, wenn die Eingehung der Verpflichtung zu einer solchen Verfügung bereits durch das Betreuungsgericht genehmigt worden ist.
+
+Satz 1 Nummer 2 gilt entsprechend für die Eingehung einer Verpflichtung zu einer solchen Verfügung.
 
 (3) Absatz 2 Nummer 1 Buchstabe a ist nicht anzuwenden auf eine Verfügung über einen sich aus einer Geldanlage ergebenden Zahlungsanspruch, soweit er einer Sperrvereinbarung unterliegt, sowie über den sich aus der Einlösung eines Wertpapiers ergebenden Zahlungsanspruch. Absatz 2 Nummer 1 Buchstabe d ist nicht anzuwenden auf eine Verfügung über einen Zahlungsanspruch, der einer Sperrvereinbarung unterliegt und eine Kapitalnutzung betrifft.
 
@@ -15049,7 +15907,13 @@ Der Betreuer bedarf der Genehmigung des Betreuungsgerichts
 
 Der Betreuer bedarf der Genehmigung des Betreuungsgerichts
 
-1. zu einer Verfügung und zur Eingehung der Verpflichtung zu einer solchen Verfügung, durch die der Betreute a)ein Erwerbsgeschäft oderb)einen Anteil an einer Personen- oder Kapitalgesellschaft, die ein Erwerbsgeschäft betreibt, ein Erwerbsgeschäft oder einen Anteil an einer Personen- oder Kapitalgesellschaft, die ein Erwerbsgeschäft betreibt, erwirbt oder veräußert,
+1. zu einer Verfügung und zur Eingehung der Verpflichtung zu einer solchen Verfügung, durch die der Betreute
+
+a) ein Erwerbsgeschäft oder
+
+b) einen Anteil an einer Personen- oder Kapitalgesellschaft, die ein Erwerbsgeschäft betreibt,
+
+erwirbt oder veräußert,
 
 2. zu einem Gesellschaftsvertrag, der zum Betrieb eines Erwerbsgeschäfts eingegangen wird, und
 
@@ -15062,6 +15926,8 @@ Der Betreuer bedarf der Genehmigung des Betreuungsgerichts
 1. zum Abschluss eines Miet- oder Pachtvertrags oder zu einem anderen Vertrag, durch den der Betreute zu wiederkehrenden Leistungen verpflichtet wird, wenn das Vertragsverhältnis länger als vier Jahre dauern soll, und
 
 2. zu einem Pachtvertrag über einen gewerblichen oder land- oder forstwirtschaftlichen Betrieb.
+
+Satz 1 Nummer 1 gilt nicht, wenn der Betreute das Vertragsverhältnis ohne eigene Nachteile vorzeitig kündigen kann.
 
 ### § 1854 — Genehmigung für sonstige Rechtsgeschäfte
 
@@ -15121,6 +15987,8 @@ Hat der Betreuer dem anderen Teil gegenüber wahrheitswidrig die Genehmigung des
 
 3. von der Pflicht zur Rechnungslegung nach § 1865.
 
+Sie haben dem Betreuungsgericht jährlich eine Übersicht über den Bestand des ihrer Verwaltung unterliegenden Vermögens des Betreuten (Vermögensübersicht) einzureichen. Das Betreuungsgericht kann anordnen, dass die Vermögensübersicht in längeren, höchstens fünfjährigen Zeiträumen einzureichen ist.
+
 (2) Befreite Betreuer sind
 
 1. Verwandte in gerader Linie,
@@ -15132,6 +16000,8 @@ Hat der Betreuer dem anderen Teil gegenüber wahrheitswidrig die Genehmigung des
 4. der Betreuungsverein oder ein Vereinsbetreuer,
 
 5. die Betreuungsbehörde oder ein Behördenbetreuer.
+
+Das Betreuungsgericht kann andere als die in Satz 1 genannten Betreuer von den in Absatz 1 Satz 1 genannten Pflichten befreien, wenn der Betreute dies vor der Bestellung des Betreuers schriftlich verfügt hat. Dies gilt nicht, wenn der Betreute erkennbar an diesem Wunsch nicht festhalten will.
 
 (3) Das Betreuungsgericht hat die Befreiungen aufzuheben, wenn bei ihrer Fortgeltung eine Gefährdung im Sinne des § 1821 Absatz 3 Nummer 1 zu besorgen wäre.
 
@@ -15174,6 +16044,8 @@ Hat der Betreuer dem anderen Teil gegenüber wahrheitswidrig die Genehmigung des
 2. Ziele der Betreuung, bereits durchgeführte und beabsichtigte Maßnahmen, insbesondere im Hinblick auf § 1821 Absatz 6, und
 
 3. Wünsche des Betreuten hinsichtlich der Betreuung.
+
+Sofern ein Vermögensverzeichnis gemäß § 1835 zu erstellen ist, ist dieses dem Anfangsbericht beizufügen. Der Anfangsbericht soll dem Betreuungsgericht innerhalb von drei Monaten nach Bestellung des Betreuers übersandt werden. Das Betreuungsgericht kann den Anfangsbericht mit dem Betreuten und dem Betreuer in einem persönlichen Gespräch erörtern.
 
 (2) Absatz 1 gilt nicht, wenn die Betreuung ehrenamtlich von einer Person mit einer familiären Beziehung oder persönlichen Bindung zum Betreuten geführt wird. In diesem Fall führt das Betreuungsgericht mit dem Betreuten auf dessen Wunsch oder in anderen geeigneten Fällen ein Anfangsgespräch zur Ermittlung der Sachverhalte nach Absatz 1 Satz 2. Der ehrenamtliche Betreuer soll an dem Gespräch teilnehmen. Die Pflicht zur Erstellung eines Vermögensverzeichnisses gemäß § 1835 bleibt unberührt.
 
@@ -15312,6 +16184,8 @@ Dem ehrenamtlichen Betreuer steht grundsätzlich kein Anspruch auf Vergütung zu
 1. dem Betreuten durch den Betreuer zugefügt werden können oder
 
 2. dem Betreuer dadurch entstehen können, dass er einem Dritten zum Ersatz eines durch die Führung der Betreuung verursachten Schadens verpflichtet ist.
+
+Kosten für die Haftpflichtversicherung des Halters eines Kraftfahrzeugs gehören nicht zu diesen Aufwendungen.
 
 (3) Als Aufwendungen gelten auch solche Dienste des Betreuers, die zu seinem Gewerbe oder Beruf gehören.
 
@@ -15509,8 +16383,7 @@ Der Erblasser kann durch Testament den Erben oder einen Vermächtnisnehmer zu ei
 
 (2) Als Erbe (Vertragserbe) oder als Vermächtnisnehmer kann sowohl der andere Vertragschließende als ein Dritter bedacht werden.
 
-## Titel 1: Annahme und Ausschlagung der Erbschaft,
-Fürsorge des Nachlassgerichts
+## Titel 1: Annahme und Ausschlagung der Erbschaft, Fürsorge des Nachlassgerichts
 
 ### § 1942 — Anfall und Ausschlagung der Erbschaft
 
@@ -15720,8 +16593,7 @@ Ist die Nachlassverwaltung angeordnet oder das Nachlassinsolvenzverfahren eröff
 
 (2) Das Gleiche gilt, wenn ein Gläubiger, der nicht Nachlassgläubiger ist, die ihm gegen den Erben zustehende Forderung gegen eine zum Nachlass gehörende Forderung aufgerechnet hat.
 
-### § 1978 — Verantwortlichkeit des Erben für bisherige Verwaltung,
-Aufwendungsersatz
+### § 1978 — Verantwortlichkeit des Erben für bisherige Verwaltung, Aufwendungsersatz
 
 (1) Ist die Nachlassverwaltung angeordnet oder das Nachlassinsolvenzverfahren eröffnet, so ist der Erbe den Nachlassgläubigern für die bisherige Verwaltung des Nachlasses so verantwortlich, wie wenn er von der Annahme der Erbschaft an die Verwaltung für sie als Beauftragter zu führen gehabt hätte. Auf die vor der Annahme der Erbschaft von dem Erben besorgten erbschaftlichen Geschäfte finden die Vorschriften über die Geschäftsführung ohne Auftrag entsprechende Anwendung.
 
@@ -15807,8 +16679,7 @@ Ist das Nachlassinsolvenzverfahren durch Verteilung der Masse oder durch einen I
 
 Beruht die Überschuldung des Nachlasses auf Vermächtnissen und Auflagen, so ist der Erbe, auch wenn die Voraussetzungen des § 1990 nicht vorliegen, berechtigt, die Berichtigung dieser Verbindlichkeiten nach den Vorschriften der §§ 1990, 1991 zu bewirken. Er kann die Herausgabe der noch vorhandenen Nachlassgegenstände durch Zahlung des Wertes abwenden.
 
-## Untertitel 4: Inventarerrichtung, unbeschränkte
-Haftung des Erben
+## Untertitel 4: Inventarerrichtung, unbeschränkte Haftung des Erben
 
 ### § 1993 — Inventarerrichtung
 
@@ -15883,6 +16754,8 @@ Befindet sich bei dem Nachlassgericht schon ein den Vorschriften der §§ 2002, 
 ### § 2006 — Eidesstattliche Versicherung
 
 (1) Der Erbe hat auf Verlangen eines Nachlassgläubigers zu Protokoll des Nachlassgerichts an Eides statt zu versichern,
+
+dass er nach bestem Wissen die Nachlassgegenstände so vollständig angegeben habe, als er dazu imstande sei.
 
 (2) Der Erbe kann vor der Abgabe der eidesstattlichen Versicherung das Inventar vervollständigen.
 
@@ -16176,8 +17049,7 @@ Jeder Miterbe ist verpflichtet, den übrigen Erben auf Verlangen Auskunft über 
 
 (4) Bei der Auseinandersetzung wird der Ausgleichungsbetrag dem Erbteil des ausgleichungsberechtigten Miterben hinzugerechnet. Sämtliche Ausgleichungsbeträge werden vom Werte des Nachlasses abgezogen, soweit dieser den Miterben zukommt, unter denen die Ausgleichung stattfindet.
 
-## Untertitel 2: Rechtsverhältnis zwischen
-den Erben und den Nachlassgläubigern
+## Untertitel 2: Rechtsverhältnis zwischen den Erben und den Nachlassgläubigern
 
 ### § 2058 — Gesamtschuldnerische Haftung
 
@@ -16271,8 +17143,7 @@ Hat der Erblasser eine letztwillige Zuwendung unter der Bedingung gemacht, dass 
 
 Bezweckt die Bedingung, unter der eine letztwillige Zuwendung gemacht ist, den Vorteil eines Dritten, so gilt sie im Zweifel als eingetreten, wenn der Dritte die zum Eintritt der Bedingung erforderliche Mitwirkung verweigert.
 
-### § 2077 — Unwirksamkeit letztwilliger Verfügungen bei Auflösung der Ehe oder
-Verlobung
+### § 2077 — Unwirksamkeit letztwilliger Verfügungen bei Auflösung der Ehe oder Verlobung
 
 (1) Eine letztwillige Verfügung, durch die der Erblasser seinen Ehegatten bedacht hat, ist unwirksam, wenn die Ehe vor dem Tode des Erblassers aufgelöst worden ist. Der Auflösung der Ehe steht es gleich, wenn zur Zeit des Todes des Erblassers die Voraussetzungen für die Scheidung der Ehe gegeben waren und der Erblasser die Scheidung beantragt oder ihr zugestimmt hatte. Das Gleiche gilt, wenn der Erblasser zur Zeit seines Todes berechtigt war, die Aufhebung der Ehe zu beantragen, und den Antrag gestellt hatte.
 
@@ -16562,8 +17433,7 @@ Der Nacherbe ist berechtigt, von dem Vorerben Auskunft über den Bestand der Erb
 
 (2) Die Vorschriften zugunsten derjenigen, welche Rechte von einem Nichtberechtigten herleiten, finden entsprechende Anwendung. Für die zur Erbschaft gehörenden Forderungen ist die Entziehung der Verwaltung dem Schuldner gegenüber erst wirksam, wenn er von der getroffenen Anordnung Kenntnis erlangt oder wenn ihm eine Mitteilung von der Anordnung zugestellt wird. Das Gleiche gilt von der Aufhebung der Entziehung.
 
-### § 2130 — Herausgabepflicht nach dem Eintritt der Nacherbfolge,
-Rechenschaftspflicht
+### § 2130 — Herausgabepflicht nach dem Eintritt der Nacherbfolge, Rechenschaftspflicht
 
 (1) Der Vorerbe ist nach dem Eintritt der Nacherbfolge verpflichtet, dem Nacherben die Erbschaft in dem Zustand herauszugeben, der sich bei einer bis zur Herausgabe fortgesetzten ordnungsmäßigen Verwaltung ergibt. Auf die Herausgabe eines landwirtschaftlichen Grundstücks findet die Vorschrift des § 596a, auf die Herausgabe eines Landguts finden die Vorschriften der §§ 596a, 596b entsprechende Anwendung.
 
@@ -16665,8 +17535,7 @@ Hat der Erblasser bestimmt, dass dem eingesetzten Erben ein Erbschaftsgegenstand
 
 Das einem Erben zugewendete Vermächtnis (Vorausvermächtnis) gilt als Vermächtnis auch insoweit, als der Erbe selbst beschwert ist.
 
-### § 2151 — Bestimmungsrecht des Beschwerten oder eines Dritten bei mehreren
-Bedachten
+### § 2151 — Bestimmungsrecht des Beschwerten oder eines Dritten bei mehreren Bedachten
 
 (1) Der Erblasser kann mehrere mit einem Vermächtnis in der Weise bedenken, dass der Beschwerte oder ein Dritter zu bestimmen hat, wer von den mehreren das Vermächtnis erhalten soll.
 
@@ -16986,8 +17855,7 @@ Der Testamentsvollstrecker hat den Nachlass zu verwalten. Er ist insbesondere be
 
 Der Erblasser kann anordnen, dass der Testamentsvollstrecker in der Eingehung von Verbindlichkeiten für den Nachlass nicht beschränkt sein soll. Der Testamentsvollstrecker ist auch in einem solchen Falle zu einem Schenkungsversprechen nur nach Maßgabe des § 2205 Satz 3 berechtigt.
 
-### § 2208 — Beschränkung der Rechte des Testamentsvollstreckers, Ausführung durch den
-Erben
+### § 2208 — Beschränkung der Rechte des Testamentsvollstreckers, Ausführung durch den Erben
 
 (1) Der Testamentsvollstrecker hat die in den §§ 2203 bis 2206 bestimmten Rechte nicht, soweit anzunehmen ist, dass sie ihm nach dem Willen des Erblassers nicht zustehen sollen. Unterliegen der Verwaltung des Testamentsvollstreckers nur einzelne Nachlassgegenstände, so stehen ihm die in § 2205 Satz 2 bestimmten Befugnisse nur in Ansehung dieser Gegenstände zu.
 
@@ -17007,8 +17875,7 @@ Eine nach § 2209 getroffene Anordnung wird unwirksam, wenn seit dem Erbfall 30 
 
 (2) Die Vorschriften zugunsten derjenigen, welche Rechte von einem Nichtberechtigten herleiten, finden entsprechende Anwendung.
 
-### § 2212 — Gerichtliche Geltendmachung von der Testamentsvollstreckung
-unterliegenden Rechten
+### § 2212 — Gerichtliche Geltendmachung von der Testamentsvollstreckung unterliegenden Rechten
 
 Ein der Verwaltung des Testamentsvollstreckers unterliegendes Recht kann nur von dem Testamentsvollstrecker gerichtlich geltend gemacht werden.
 
@@ -17376,8 +18243,7 @@ Durch den Erbvertrag wird das Recht des Erblassers, über sein Vermögen durch R
 
 (2) Hat der Erblasser den Gegenstand in der Absicht, den Bedachten zu beeinträchtigen, veräußert oder belastet, so ist der Erbe verpflichtet, dem Bedachten den Gegenstand zu verschaffen oder die Belastung zu beseitigen; auf diese Verpflichtung findet die Vorschrift des § 2170 Abs. 2 entsprechende Anwendung. Ist die Veräußerung oder die Belastung schenkweise erfolgt, so steht dem Bedachten, soweit er Ersatz nicht von dem Erben erlangen kann, der im § 2287 bestimmte Anspruch gegen den Beschenkten zu.
 
-### § 2289 — Wirkung des Erbvertrags auf letztwillige Verfügungen; Anwendung von
-§ 2338
+### § 2289 — Wirkung des Erbvertrags auf letztwillige Verfügungen; Anwendung von § 2338
 
 (1) Durch den Erbvertrag wird eine frühere letztwillige Verfügung des Erblassers aufgehoben, soweit sie das Recht des vertragsmäßig Bedachten beeinträchtigen würde. In dem gleichen Umfang ist eine spätere Verfügung von Todes wegen unwirksam, unbeschadet der Vorschrift des § 2297.
 
@@ -17511,8 +18377,7 @@ Bei der Feststellung des für die Berechnung des Pflichtteils maßgebenden Erbte
 
 (3) Diese Vorschriften finden nur Anwendung, wenn der Erbe, der das Landgut erwirbt, zu den in § 2303 bezeichneten pflichtteilsberechtigten Personen gehört.
 
-### § 2313 — Ansatz bedingter, ungewisser oder unsicherer Rechte; Feststellungspflicht
-des Erben
+### § 2313 — Ansatz bedingter, ungewisser oder unsicherer Rechte; Feststellungspflicht des Erben
 
 (1) Bei der Feststellung des Wertes des Nachlasses bleiben Rechte und Verbindlichkeiten, die von einer aufschiebenden Bedingung abhängig sind, außer Ansatz. Rechte und Verbindlichkeiten, die von einer auflösenden Bedingung abhängig sind, kommen als unbedingte in Ansatz. Tritt die Bedingung ein, so hat die der veränderten Rechtslage entsprechende Ausgleichung zu erfolgen.
 
@@ -17560,8 +18425,7 @@ des Erben
 
 Ist einer von mehreren Erben selbst pflichtteilsberechtigt, so kann er nach der Teilung die Befriedigung eines anderen Pflichtteilsberechtigten soweit verweigern, dass ihm sein eigener Pflichtteil verbleibt. Für den Ausfall haften die übrigen Erben.
 
-### § 2320 — Pflichtteilslast des an die Stelle des Pflichtteilsberechtigten
-getretenen Erben
+### § 2320 — Pflichtteilslast des an die Stelle des Pflichtteilsberechtigten getretenen Erben
 
 (1) Wer anstelle des Pflichtteilsberechtigten gesetzlicher Erbe wird, hat im Verhältnis zu Miterben die Pflichtteilslast und, wenn der Pflichtteilsberechtigte ein ihm zugewendetes Vermächtnis annimmt, das Vermächtnis in Höhe des erlangten Vorteils zu tragen.
 
@@ -17881,8 +18745,7 @@ Der Käufer trägt von dem Abschluss des Kaufs an die Gefahr des zufälligen Unt
 
 (2) Die Errichtung des Inventars durch den Verkäufer oder den Käufer kommt auch dem anderen Teil zustatten, es sei denn, dass dieser unbeschränkt haftet.
 
-### § 2384 — Anzeigepflicht des Verkäufers gegenüber Nachlassgläubigern,
-Einsichtsrecht
+### § 2384 — Anzeigepflicht des Verkäufers gegenüber Nachlassgläubigern, Einsichtsrecht
 
 (1) Der Verkäufer ist den Nachlassgläubigern gegenüber verpflichtet, den Verkauf der Erbschaft und den Namen des Käufers unverzüglich dem Nachlassgericht anzuzeigen. Die Anzeige des Verkäufers wird durch die Anzeige des Käufers ersetzt.
 

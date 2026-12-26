@@ -2,11 +2,14 @@
 
 **Abkürzung:** ZPOEG
 **Ausfertigungsdatum:** 1877-01-30
-**Stand:** Zuletzt geändert durch Art. 17 G v. 8.12.2025 I Nr. 319
+**Stand:** Zuletzt geändert durch Art. 9 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Mittelbare Änderung durch Art. 15 Nr. 7 G v. 22.10.2026 I Nr. 321 ist berücksichtigt
 
 ---
 
 ### Eingangsformel
+
+Wir ... verordnen im Namen des Deutschen Reichs, nach erfolgter Zustimmung des Bundesrats und des Reichstags, was folgt:
 
 ### § 1 — (weggefallen)
 
@@ -78,6 +81,8 @@ Gesetz im Sinne der Zivilprozeßordnung und dieses Gesetzes ist jede Rechtsnorm.
 
 4. in Streitigkeiten über Ansprüche nach Abschnitt 3 des Allgemeinen Gleichbehandlungsgesetzes.
 
+Der Kläger hat eine von der Gütestelle ausgestellte Bescheinigung über einen erfolglosen Einigungsversuch mit der Klage einzureichen. Diese Bescheinigung ist ihm auf Antrag auch auszustellen, wenn binnen einer Frist von drei Monaten das von ihm beantragte Einigungsverfahren nicht durchgeführt worden ist.
+
 (2) Absatz 1 findet keine Anwendung auf
 
 1. Klagen nach den §§ 323, 323a, 324, 328 der Zivilprozessordnung, Widerklagen und Klagen, die binnen einer gesetzlichen oder gerichtlich angeordneten Frist zu erheben sind,
@@ -91,6 +96,8 @@ Gesetz im Sinne der Zivilprozeßordnung und dieses Gesetzes ist jede Rechtsnorm.
 5. die Durchführung des streitigen Verfahrens, wenn ein Anspruch im Mahnverfahren geltend gemacht worden ist,
 
 6. Klagen wegen vollstreckungsrechtlicher Maßnahmen, insbesondere nach dem Achten Buch der Zivilprozessordnung.
+
+Das Gleiche gilt, wenn die Parteien nicht in demselben Land wohnen oder ihren Sitz oder eine Niederlassung haben.
 
 (3) Das Erfordernis eines Einigungsversuchs vor einer von der Landesjustizverwaltung eingerichteten oder anerkannten Gütestelle entfällt, wenn die Parteien einvernehmlich einen Einigungsversuch vor einer sonstigen Gütestelle, die Streitbeilegungen betreibt, unternommen haben. Das Einvernehmen nach Satz 1 wird unwiderleglich vermutet, wenn ein Verbraucher eine Verbraucherschlichtungsstelle, eine branchengebundene andere Gütestelle oder eine andere Gütestelle der Industrie- und Handelskammer, der Handwerkskammer oder der Innung angerufen hat. Absatz 1 Satz 2 gilt entsprechend.
 
@@ -110,6 +117,8 @@ Gesetz im Sinne der Zivilprozeßordnung und dieses Gesetzes ist jede Rechtsnorm.
 
 2. Art und Umfang der nach § 17 zu erhebenden Daten.
 
+Die Geltungsdauer der Rechtsverordnung ist längstens bis zum Ablauf des 31. Dezember 2033 zu befristen. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates.
+
 (3) Ist durch Rechtsverordnung nach den Absätzen 1 und 2 eine vollvirtuelle Videoverhandlung zugelassen, so ist deren Durchführung nur zulässig, wenn
 
 1. alle Mitglieder des Gerichts gegenüber dem Vorsitzenden erklärt haben, an der mündlichen Verhandlung per Bild- und Tonübertragung teilzunehmen,
@@ -117,6 +126,8 @@ Gesetz im Sinne der Zivilprozeßordnung und dieses Gesetzes ist jede Rechtsnorm.
 2. gegenüber allen Verfahrensbeteiligten eine Videoverhandlung nach § 128a Absatz 2 Satz 1 der Zivilprozessordnung angeordnet wurde und
 
 3. kein Verfahrensbeteiligter fristgerecht Einspruch nach § 128a Absatz 2 Satz 2 der Zivilprozessordnung eingelegt hat.
+
+Über die Durchführung einer vollvirtuellen Videoverhandlung entscheidet der Vorsitzende.
 
 (4) In öffentlichen Verhandlungen ist die Öffentlichkeit herzustellen, indem die vollvirtuelle Videoverhandlung in Bild und Ton an einen öffentlich zugänglichen Raum im zuständigen Gericht übertragen wird.
 
@@ -244,7 +255,11 @@ Für das 1. Justizmodernisierungsgesetz vom 24. August 2004 (BGBl. I S. 2198) ge
 
 ### § 30
 
+Für Artikel 1 Nr. 2a und 3a des Justizkommunikationsgesetzes vom 22. März 2005 (BGBl. I S. 837) gilt folgende Übergangsvorschrift: Ist einer Partei vor dem Inkrafttreten dieses Gesetzes für einen Rechtszug Prozesskostenhilfe bewilligt worden, so ist für diesen Rechtszug insoweit das bisherige Recht anzuwenden. Maßgebend ist das Datum des Bewilligungsbeschlusses. Eine Maßnahme der Zwangsvollstreckung gilt als besonderer Rechtszug.
+
 ### § 31
+
+Für das Gesetz zur Einführung von Kapitalanleger-Musterverfahren vom 16. August 2005 (BGBl. I S. 2437) gilt folgende Übergangsvorschrift: Auf Verfahren, die nach dem 31. Oktober 2005 anhängig werden, findet § 32b der Zivilprozessordnung keine Anwendung, wenn zu diesem Zeitpunkt bereits bei einem anderen Gericht mindestens zehn Verfahren anhängig sind, in denen die Voraussetzungen für ein Musterverfahren ebenso wie bei dem neu anhängig werdenden Verfahren vorliegen. In den Verfahren nach Satz 1 richtet sich die Zuständigkeit der Gerichte nach den bisher geltenden Vorschriften.
 
 ### § 32 — Überleitungsvorschriften zum Gesetz zur Entlastung der Rechtspflege
 
@@ -292,9 +307,27 @@ Für das Gesetz zur Änderung des Unterhaltsrechts vom 21. Dezember 2007 (BGBl. 
 
 2. Die in Nummer 1 genannten Umstände können bei der erstmaligen Änderung eines vollstreckbaren Unterhaltstitels nach dem 1. Januar 2008 ohne die Beschränkungen des § 323 Abs. 2 und des § 767 Abs. 2 der Zivilprozessordnung geltend gemacht werden.
 
-3. Ist einem Kind der Unterhalt aufgrund eines vollstreckbaren Titels oder einer Unterhaltsvereinbarung als Prozentsatz des jeweiligen Regelbetrags nach der Regelbetrag-Verordnung zu leisten, gilt der Titel oder die Unterhaltsvereinbarung fort. An die Stelle des Regelbetrags tritt der Mindestunterhalt. An die Stelle des bisherigen Prozentsatzes tritt ein neuer Prozentsatz. Hierbei gilt: a)Sieht der Titel oder die Vereinbarung die Anrechnung des hälftigen oder eines Teils des hälftigen Kindergelds vor, ergibt sich der neue Prozentsatz, indem dem bisher zu zahlenden Unterhaltsbetrag das hälftige Kindergeld hinzugerechnet wird und der sich so ergebende Betrag in Verhältnis zu dem bei Inkrafttreten des Gesetzes zur Änderung des Unterhaltsrechts geltenden Mindestunterhalt gesetzt wird; der zukünftig zu zahlende Unterhaltsbetrag ergibt sich, indem der neue Prozentsatz mit dem Mindestunterhalt vervielfältigt und von dem Ergebnis das hälftige Kindergeld abgezogen wird.b)Sieht der Titel oder die Vereinbarung die Hinzurechnung des hälftigen Kindergelds vor, ergibt sich der neue Prozentsatz, indem vom bisher zu zahlenden Unterhaltsbetrag das hälftige Kindergeld abgezogen wird und der sich so ergebende Betrag in Verhältnis zu dem bei Inkrafttreten des Gesetzes zur Änderung des Unterhaltsrechts geltenden Mindestunterhalt gesetzt wird; der zukünftig zu zahlende Unterhaltsbetrag ergibt sich, indem der neue Prozentsatz mit dem Mindestunterhalt vervielfältigt und dem Ergebnis das hälftige Kindergeld hinzugerechnet wird.c)Sieht der Titel oder die Vereinbarung die Anrechnung des vollen Kindergelds vor, ist Buchstabe a anzuwenden, wobei an die Stelle des hälftigen Kindergelds das volle Kindergeld tritt.d)Sieht der Titel oder die Vereinbarung weder eine Anrechnung noch eine Hinzurechnung des Kindergelds oder eines Teils des Kindergelds vor, ist Buchstabe a anzuwenden.Der sich ergebende Prozentsatz ist auf eine Dezimalstelle zu begrenzen. Die Nummern 1 und 2 bleiben unberührt. Sieht der Titel oder die Vereinbarung die Anrechnung des hälftigen oder eines Teils des hälftigen Kindergelds vor, ergibt sich der neue Prozentsatz, indem dem bisher zu zahlenden Unterhaltsbetrag das hälftige Kindergeld hinzugerechnet wird und der sich so ergebende Betrag in Verhältnis zu dem bei Inkrafttreten des Gesetzes zur Änderung des Unterhaltsrechts geltenden Mindestunterhalt gesetzt wird; der zukünftig zu zahlende Unterhaltsbetrag ergibt sich, indem der neue Prozentsatz mit dem Mindestunterhalt vervielfältigt und von dem Ergebnis das hälftige Kindergeld abgezogen wird. Sieht der Titel oder die Vereinbarung die Hinzurechnung des hälftigen Kindergelds vor, ergibt sich der neue Prozentsatz, indem vom bisher zu zahlenden Unterhaltsbetrag das hälftige Kindergeld abgezogen wird und der sich so ergebende Betrag in Verhältnis zu dem bei Inkrafttreten des Gesetzes zur Änderung des Unterhaltsrechts geltenden Mindestunterhalt gesetzt wird; der zukünftig zu zahlende Unterhaltsbetrag ergibt sich, indem der neue Prozentsatz mit dem Mindestunterhalt vervielfältigt und dem Ergebnis das hälftige Kindergeld hinzugerechnet wird. Sieht der Titel oder die Vereinbarung die Anrechnung des vollen Kindergelds vor, ist Buchstabe a anzuwenden, wobei an die Stelle des hälftigen Kindergelds das volle Kindergeld tritt. Sieht der Titel oder die Vereinbarung weder eine Anrechnung noch eine Hinzurechnung des Kindergelds oder eines Teils des Kindergelds vor, ist Buchstabe a anzuwenden.
+3. Ist einem Kind der Unterhalt aufgrund eines vollstreckbaren Titels oder einer Unterhaltsvereinbarung als Prozentsatz des jeweiligen Regelbetrags nach der Regelbetrag-Verordnung zu leisten, gilt der Titel oder die Unterhaltsvereinbarung fort. An die Stelle des Regelbetrags tritt der Mindestunterhalt. An die Stelle des bisherigen Prozentsatzes tritt ein neuer Prozentsatz. Hierbei gilt:
 
-4. Der Mindestunterhalt minderjähriger Kinder im Sinne des § 1612a Abs. 1 des Bürgerlichen Gesetzbuchs beträgt a)für die Zeit bis zur Vollendung des sechsten Lebensjahrs (erste Altersstufe) 279 Euro,b)für die Zeit vom siebten bis zur Vollendung des zwölften Lebensjahrs (zweite Altersstufe) 322 Euro,c)für die Zeit vom 13. Lebensjahr an (dritte Altersstufe) 365 Eurojeweils bis zu dem Zeitpunkt, in dem der Mindestunterhalt nach Maßgabe des § 1612a Abs. 1 des Bürgerlichen Gesetzbuchs den hier festgelegten Betrag übersteigt. für die Zeit bis zur Vollendung des sechsten Lebensjahrs (erste Altersstufe) 279 Euro, für die Zeit vom siebten bis zur Vollendung des zwölften Lebensjahrs (zweite Altersstufe) 322 Euro, für die Zeit vom 13. Lebensjahr an (dritte Altersstufe) 365 Euro
+a) Sieht der Titel oder die Vereinbarung die Anrechnung des hälftigen oder eines Teils des hälftigen Kindergelds vor, ergibt sich der neue Prozentsatz, indem dem bisher zu zahlenden Unterhaltsbetrag das hälftige Kindergeld hinzugerechnet wird und der sich so ergebende Betrag in Verhältnis zu dem bei Inkrafttreten des Gesetzes zur Änderung des Unterhaltsrechts geltenden Mindestunterhalt gesetzt wird; der zukünftig zu zahlende Unterhaltsbetrag ergibt sich, indem der neue Prozentsatz mit dem Mindestunterhalt vervielfältigt und von dem Ergebnis das hälftige Kindergeld abgezogen wird.
+
+b) Sieht der Titel oder die Vereinbarung die Hinzurechnung des hälftigen Kindergelds vor, ergibt sich der neue Prozentsatz, indem vom bisher zu zahlenden Unterhaltsbetrag das hälftige Kindergeld abgezogen wird und der sich so ergebende Betrag in Verhältnis zu dem bei Inkrafttreten des Gesetzes zur Änderung des Unterhaltsrechts geltenden Mindestunterhalt gesetzt wird; der zukünftig zu zahlende Unterhaltsbetrag ergibt sich, indem der neue Prozentsatz mit dem Mindestunterhalt vervielfältigt und dem Ergebnis das hälftige Kindergeld hinzugerechnet wird.
+
+c) Sieht der Titel oder die Vereinbarung die Anrechnung des vollen Kindergelds vor, ist Buchstabe a anzuwenden, wobei an die Stelle des hälftigen Kindergelds das volle Kindergeld tritt.
+
+d) Sieht der Titel oder die Vereinbarung weder eine Anrechnung noch eine Hinzurechnung des Kindergelds oder eines Teils des Kindergelds vor, ist Buchstabe a anzuwenden.
+
+Der sich ergebende Prozentsatz ist auf eine Dezimalstelle zu begrenzen. Die Nummern 1 und 2 bleiben unberührt.
+
+4. Der Mindestunterhalt minderjähriger Kinder im Sinne des § 1612a Abs. 1 des Bürgerlichen Gesetzbuchs beträgt
+
+a) für die Zeit bis zur Vollendung des sechsten Lebensjahrs (erste Altersstufe) 279 Euro,
+
+b) für die Zeit vom siebten bis zur Vollendung des zwölften Lebensjahrs (zweite Altersstufe) 322 Euro,
+
+c) für die Zeit vom 13. Lebensjahr an (dritte Altersstufe) 365 Euro
+
+jeweils bis zu dem Zeitpunkt, in dem der Mindestunterhalt nach Maßgabe des § 1612a Abs. 1 des Bürgerlichen Gesetzbuchs den hier festgelegten Betrag übersteigt.
 
 5. In einem Verfahren nach § 621 Abs. 1 Nr. 4, 5 oder Nr. 11 der Zivilprozessordnung können die in Nummer 1 genannten Umstände noch in der Revisionsinstanz vorgebracht werden. Das Revisionsgericht kann die Sache an das Berufungsgericht zurückverweisen, wenn bezüglich der neuen Tatsachen eine Beweisaufnahme erforderlich wird.
 
@@ -354,9 +387,9 @@ Die Länder übermitteln dem Bundesministerium der Justiz und für Verbrauchersc
 
 ### § 43 — Übergangsregelung zum Gesetz zur Einführung der elektronischen Akte in der Justiz und zur weiteren Förderung des elektronischen Rechtsverkehrs; Verordnungsermächtigung
 
-(1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform erstellt, geführt und übermittelt werden. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
+(1) Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform erstellt, geführt und übermittelt werden. Akten, in denen Dokumente und Aktenteile enthalten sind, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache höher als VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis einschließlich 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform erstellt, geführt und übermittelt werden, wenn eine teilweise elektronische Aktenführung nur mit unverhältnismäßigem Aufwand möglich wäre. Dokumente und Aktenteile, die nach den Verschlusssachenanweisungen des Bundes oder der Länder als Verschlusssache VS-NUR FÜR DEN DIENSTGEBRAUCH eingestuft sind, dürfen bis zum 31. Dezember 2035 abweichend von den §§ 130a bis 130d und 298a der Zivilprozessordnung in Papierform übermittelt werden. Die für die Handhabung von Verschlusssachen geltenden Geheimschutzvorschriften bleiben unberührt.
 
-(2) Die Bundesregierung und die Landesregierungen können jeweils für ihren Bereich durch Rechtsverordnung bestimmen, dass Akten abweichend von § 298a Absatz 1 der Zivilprozessordnung bis einschließlich 31. Dezember 2026 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2026 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Rechtsverordnung der Bundesregierung bedarf nicht der Zustimmung des Bundesrates. Die Bundesregierung kann die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen Bundesministerien übertragen. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen obersten Landesbehörden übertragen.
+(2) Die Landesregierungen können durch Rechtsverordnung bestimmen, dass Akten abweichend von § 298a Absatz 1 der Zivilprozessordnung bis einschließlich 31. Dezember 2029 in Papierform angelegt sowie von anderer Stelle bis einschließlich 31. Dezember 2029 übermittelte elektronische Akten in Papierform geführt oder weitergeführt werden. Die Bestimmung kann auf einzelne Gerichte oder Verfahren beschränkt werden; wird von dieser Möglichkeit Gebrauch gemacht, so kann in der Rechtsverordnung bestimmt werden, dass durch Verwaltungsvorschrift, die öffentlich bekanntzumachen ist, geregelt wird, in welchen Verfahren Akten in Papierform angelegt oder elektronisch übermittelte Akten in Papierform geführt oder weitergeführt werden. Die Landesregierungen können die in Satz 1 genannte Ermächtigung durch Rechtsverordnung auf die zuständigen obersten Landesbehörden übertragen.
 
 ### § 44 — Vorrang- und Beschleunigungsgebot
 

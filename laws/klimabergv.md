@@ -28,14 +28,23 @@ Im Sinne dieser Verordnung ist
 
 Wird, auch nachdem Maßnahmen nach § 61 Abs. 1 Satz 2 Nr. 1 des Bundesberggesetzes getroffen worden sind,
 
-1. außerhalb des Salzbergbaus eine Trockentemperatur von 28 Grad C oder eine Effektivtemperatur von 25 Grad C überschritten, so dürfen Personen innerhalb des täglichen Arbeitsablaufs nicht länger beschäftigt werden alsa)6 Stunden, wenn sie täglich mehr als 3 Stunden bei Trockentemperaturen über 28 Grad C bis zu einer Effektivtemperatur von 29 Grad C oder bei Effektivtemperaturen über 25 Grad C bis 29 Grad C verbringen, b)5 Stunden, wenn sie täglich mehr als 2 1/2 Stunden bei Effektivtemperaturen über 29 Grad C bis 30 Grad C verbringen, 6 Stunden, wenn sie täglich mehr als 3 Stunden bei Trockentemperaturen über 28 Grad C bis zu einer Effektivtemperatur von 29 Grad C oder bei Effektivtemperaturen über 25 Grad C bis 29 Grad C verbringen, 5 Stunden, wenn sie täglich mehr als 2 1/2 Stunden bei Effektivtemperaturen über 29 Grad C bis 30 Grad C verbringen,
+1. außerhalb des Salzbergbaus eine Trockentemperatur von 28 Grad C oder eine Effektivtemperatur von 25 Grad C überschritten, so dürfen Personen innerhalb des täglichen Arbeitsablaufs nicht länger beschäftigt werden als
 
-2. im Salzbergbau eine Trockentemperatur von 28 Grad C überschritten, so dürfen Personen innerhalb des täglichen Arbeitsablaufs nicht länger beschäftigt werden alsa)7 Stunden, wenn sie täglich mehr als 5 Stunden bei Trockentemperaturen über 28 Grad C bis 37 Grad C oder mehr als 4 1/2 Stunden bei Trockentemperaturen über 37 Grad C bis 46 Grad C verbringen, b)6 1/2 Stunden, wenn sie täglich mehr als 4 Stunden bei Trockentemperaturen über 46 Grad C bis 52 Grad C verbringen. 7 Stunden, wenn sie täglich mehr als 5 Stunden bei Trockentemperaturen über 28 Grad C bis 37 Grad C oder mehr als 4 1/2 Stunden bei Trockentemperaturen über 37 Grad C bis 46 Grad C verbringen, 6 1/2 Stunden, wenn sie täglich mehr als 4 Stunden bei Trockentemperaturen über 46 Grad C bis 52 Grad C verbringen.
+a) 6 Stunden, wenn sie täglich mehr als 3 Stunden bei Trockentemperaturen über 28 Grad C bis zu einer Effektivtemperatur von 29 Grad C oder bei Effektivtemperaturen über 25 Grad C bis 29 Grad C verbringen,
 
-### § 4 — Obere Klimawerte für eine Beschäftigung außerhalb
-des Salzbergbaus
+b) 5 Stunden, wenn sie täglich mehr als 2 1/2 Stunden bei Effektivtemperaturen über 29 Grad C bis 30 Grad C verbringen,
 
-(2) Abweichend von Absatz 1 dürfen Personen im Einzelfall bis zu einer Effektivtemperatur von
+2. im Salzbergbau eine Trockentemperatur von 28 Grad C überschritten, so dürfen Personen innerhalb des täglichen Arbeitsablaufs nicht länger beschäftigt werden als
+
+a) 7 Stunden, wenn sie täglich mehr als 5 Stunden bei Trockentemperaturen über 28 Grad C bis 37 Grad C oder mehr als 4 1/2 Stunden bei Trockentemperaturen über 37 Grad C bis 46 Grad C verbringen,
+
+b) 6 1/2 Stunden, wenn sie täglich mehr als 4 Stunden bei Trockentemperaturen über 46 Grad C bis 52 Grad C verbringen.
+
+### § 4 — Obere Klimawerte für eine Beschäftigung außerhalb des Salzbergbaus
+
+(1) Bei Effektivtemperaturen von mehr als 30 Grad C dürfen außerhalb des Salzbergbaus Personen nicht beschäftigt werden.
+
+(2) Abweichend von Absatz 1 dürfen Personen im Einzelfall bis zu einer Effektivtemperatur von 32 Grad C beschäftigt werden,
 
 1. wenn sie im Rahmen ihrer Beschäftigung ohne eine Unterbrechung, die mindestens 6 Wochen betragen muß, höchstens 4 Monate Effektivtemperaturen von mehr als 30 Grad C ausgesetzt sind,
 
@@ -43,17 +52,21 @@ des Salzbergbaus
 
 3. wenn in Abbaubetrieben außerdem höchstens ein Drittel der jeweiligen Beschäftigten Effektivtemperaturen von mehr als 30 Grad C ausgesetzt ist.
 
+(3) Ausrichtungs-, Vorrichtungs-, Herrichtungs- und Raubbetriebe dürfen nicht länger als 6 Monate ohne Unterbrechung geführt werden, wenn die Effektivtemperatur der Wetter vor Ort mehr als 30 Grad C beträgt. Als Unterbrechung zählt nur eine Zeit von mindestens 6 Wochen.
+
 (4) In Einzelfällen kann die zuständige Behörde
 
 1. Ausnahmen von Absatz 1 zulassen, wenn durch besondere Einrichtungen sichergestellt ist, daß für den einzelnen Beschäftigten die Klimabelastung in ihrer physiologischen Gesamtwirkung nicht so groß ist, wie bei einer Effektivtemperatur von mehr als 30 Grad C,
 
 2. ein Überschreiten der in Absatz 3 festgelegten Betriebsdauer genehmigen, soweit dies wegen unvorhergesehener Ereignisse trotz zusätzlicher Maßnahmen zur Einhaltung der Frist unvermeidlich ist.
 
-### § 5 — Obere Temperaturwerte für eine Beschäftigung im
-Salzbergbau
+### § 5 — Obere Temperaturwerte für eine Beschäftigung im Salzbergbau
 
-### § 6 — Anrechnung von Zeiten für die nichtmaschinelle
-Fahrung
+(1) Bei Trockentemperaturen von mehr als 52 Grad C oder Feuchttemperaturen von mehr als 27 Grad C dürfen im Salzbergbau Personen nicht beschäftigt werden.
+
+(2) In Einzelfällen kann die zuständige Behörde Ausnahmen von Absatz 1 zulassen, wenn durch besondere Einrichtungen sichergestellt ist, daß für den einzelnen Beschäftigten die Temperaturbelastung in ihrer physiologischen Gesamtwirkung nicht so groß ist, wie bei einer Trockentemperatur von mehr als 52 Grad C oder einer Feuchttemperatur von mehr als 27 Grad C.
+
+### § 6 — Anrechnung von Zeiten für die nichtmaschinelle Fahrung
 
 Auf die nach § 3 oder § 4 Abs. 2 Nr. 2 für eine Verkürzung der Beschäftigungszeiten maßgebenden Zeiten und die Beschäftigungszeiten selbst sind die Zeiten für die nichtmaschinelle Fahrung in Wettern von mehr als
 
@@ -61,13 +74,23 @@ Auf die nach § 3 oder § 4 Abs. 2 Nr. 2 für eine Verkürzung der Beschäftigun
 
 2. 37 Grad C Trockentemperatur im Salzbergbau
 
+insoweit anzurechnen, als sie insgesamt mehr als 15 Minuten betragen.
+
 ### § 7 — Zusätzliche Pausen
 
 (1) Neben den gesetzlichen Pausen sind zusätzliche Pausen zu gewähren
 
-1. außerhalb des Salzbergbausa)von 10 Minuten bei Effektivtemperaturen von mehr als 29 Grad C bis 30 Grad C, b)von 20 Minuten bei Effektivtemperaturen von mehr als 30 Grad C, von 10 Minuten bei Effektivtemperaturen von mehr als 29 Grad C bis 30 Grad C, von 20 Minuten bei Effektivtemperaturen von mehr als 30 Grad C,
+1. außerhalb des Salzbergbaus
 
-2. im Salzbergbaua)von 15 Minuten bei Trockentemperaturen von mehr als 37 Grad C bis 46 Grad C, b)von 30 Minuten bei Trockentemperaturen von mehr als 46 Grad C. von 15 Minuten bei Trockentemperaturen von mehr als 37 Grad C bis 46 Grad C, von 30 Minuten bei Trockentemperaturen von mehr als 46 Grad C.
+a) von 10 Minuten bei Effektivtemperaturen von mehr als 29 Grad C bis 30 Grad C,
+
+b) von 20 Minuten bei Effektivtemperaturen von mehr als 30 Grad C,
+
+2. im Salzbergbau
+
+a) von 15 Minuten bei Trockentemperaturen von mehr als 37 Grad C bis 46 Grad C,
+
+b) von 30 Minuten bei Trockentemperaturen von mehr als 46 Grad C.
 
 (2) Die Pausen sind auf die Beschäftigungszeiten anzurechnen.
 
@@ -79,6 +102,12 @@ Auf die nach § 3 oder § 4 Abs. 2 Nr. 2 für eine Verkürzung der Beschäftigun
 
 2. im Salzbergbau bei einer Trockentemperatur von mehr als 37 Grad C
 
+erstmalig beschäftigt werden oder
+
+3. länger als 6 Monate nicht unter den Temperatur- oder Klimabedingungen nach den Nummern 1 oder 2 gearbeitet haben,
+
+mit Arbeiten im Leistungslohn erst nach einer Eingewöhnungszeit von 2 Wochen betrauen.
+
 (2) Während der Eingewöhnungszeit sollen außerhalb des Salzbergbaus täglich mehr als 2 1/2 Stunden oder im Salzbergbau täglich mehr als 4 Stunden unter den Temperatur- oder Klimabedingungen nach Absatz 1 Nr. 1 oder 2 verbracht werden.
 
 ### § 9 — Besondere Personengruppen
@@ -88,6 +117,8 @@ Auf die nach § 3 oder § 4 Abs. 2 Nr. 2 für eine Verkürzung der Beschäftigun
 1. außerhalb des Salzbergbaus bei einer Effektivtemperatur von mehr als 29 Grad C oder
 
 2. im Salzbergbau bei einer Trockentemperatur von mehr als 46 Grad C
+
+nicht beschäftigt werden.
 
 (2) Abweichend von Absatz 1 dürfen diese Personen beschäftigt werden, wenn
 
@@ -101,7 +132,13 @@ Die §§ 3, 4 Abs. 1 und § 5 Abs. 1 gelten nicht
 
 1. für den Einsatz von Grubenwehren,
 
-2. für Arbeiten zura)Rettung von Personen, b)Abwendung einer Gefahr für Leben oder Gesundheit von Personen oder c)Abwendung eines erheblichen Schadens an bedeutenden Betriebseinrichtungen bei einem unvorhergesehenen Ereignis, wenn mit einer kurzen Einsatzzeit zu rechnen ist. Rettung von Personen, Abwendung einer Gefahr für Leben oder Gesundheit von Personen oder Abwendung eines erheblichen Schadens an bedeutenden Betriebseinrichtungen bei einem unvorhergesehenen Ereignis, wenn mit einer kurzen Einsatzzeit zu rechnen ist.
+2. für Arbeiten zur
+
+a) Rettung von Personen,
+
+b) Abwendung einer Gefahr für Leben oder Gesundheit von Personen oder
+
+c) Abwendung eines erheblichen Schadens an bedeutenden Betriebseinrichtungen bei einem unvorhergesehenen Ereignis, wenn mit einer kurzen Einsatzzeit zu rechnen ist.
 
 ### § 11 — Ermittlung der Temperaturwerte
 
@@ -111,9 +148,15 @@ Die §§ 3, 4 Abs. 1 und § 5 Abs. 1 gelten nicht
 
 2. im Salzbergbau mit einer Trockentemperatur von mehr als 28 Grad C
 
-(2) Wird bei den Messungen eine höhere Trockentemperatur als
+zu rechnen ist, sind innerhalb von 3 Arbeitstagen die Trockentemperatur, die Feuchttemperatur und die Wettergeschwindigkeit zu messen und ist, mit Ausnahme des Salzbergbaus, die Effektivtemperatur zu ermitteln.
 
-1. außerhalb des Salzbergbaus in Abständen von längstensa)einem Monat, solange eine Effektivtemperatur von 29 Grad C nicht überschritten wird, b)2 Wochen, sobald eine Effektivtemperatur von 29 Grad C überschritten wird, einem Monat, solange eine Effektivtemperatur von 29 Grad C nicht überschritten wird, 2 Wochen, sobald eine Effektivtemperatur von 29 Grad C überschritten wird,
+(2) Wird bei den Messungen eine höhere Trockentemperatur als 28 Grad C oder eine höhere Effektivtemperatur als 25 Grad C festgestellt, sind die Messungen und Ermittlungen zu wiederholen
+
+1. außerhalb des Salzbergbaus in Abständen von längstens
+
+a) einem Monat, solange eine Effektivtemperatur von 29 Grad C nicht überschritten wird,
+
+b) 2 Wochen, sobald eine Effektivtemperatur von 29 Grad C überschritten wird,
 
 2. im Salzbergbau in Abständen von längstens 2 Monaten.
 
@@ -129,6 +172,8 @@ Die §§ 3, 4 Abs. 1 und § 5 Abs. 1 gelten nicht
 
 2. im Salzbergbau eine Trockentemperatur von mehr als 52 Grad C oder eine Feuchttemperatur von mehr als 27 Grad C gemessen wird.
 
+(7) Die Absätze 1 bis 6 gelten entsprechend für nicht belegte Betriebspunkte, an denen regelmäßig eine nichtmaschinelle Fahrung stattfindet und an denen außerhalb des Salzbergbaus mit einer Effektivtemperatur von mehr als 29 Grad C oder im Salzbergbau mit einer Trockentemperatur von mehr als 37 Grad C zu rechnen ist.
+
 ### § 12 — (weggefallen)
 
 ### § 13 — Aufzeichnungen
@@ -141,7 +186,11 @@ Die §§ 3, 4 Abs. 1 und § 5 Abs. 1 gelten nicht
 
 3. die durchgeführten Eignungsuntersuchungen nach § 2 der Gesundheitsschutz-Bergverordnung,
 
-4. Art und Anzahl ihm bekanntgewordener Fälle von Gesundheitsstörungen, die nach ärztlichem Urteil zurückzuführen sind auf eine Beschäftigunga)außerhalb des Salzbergbaus bei einer Trockentemperatur von mehr als 28 Grad C oder einer Effektivtemperatur von mehr als 25 Grad C,b)im Salzbergbau bei einer Trockentemperatur von mehr als 28 Grad C. außerhalb des Salzbergbaus bei einer Trockentemperatur von mehr als 28 Grad C oder einer Effektivtemperatur von mehr als 25 Grad C, im Salzbergbau bei einer Trockentemperatur von mehr als 28 Grad C.
+4. Art und Anzahl ihm bekanntgewordener Fälle von Gesundheitsstörungen, die nach ärztlichem Urteil zurückzuführen sind auf eine Beschäftigung
+
+a) außerhalb des Salzbergbaus bei einer Trockentemperatur von mehr als 28 Grad C oder einer Effektivtemperatur von mehr als 25 Grad C,
+
+b) im Salzbergbau bei einer Trockentemperatur von mehr als 28 Grad C.
 
 (2) Die Aufzeichnungen nach Absatz 1 Nr. 1 sind mindestens 1 Jahr, die Aufzeichnungen nach Absatz 1 Nr. 2 bis 4 mindestens 10 Jahre nach der letzten ärztlichen Untersuchung aufzubewahren.
 
@@ -154,6 +203,8 @@ Der Unternehmer hat dafür zu sorgen, daß alle Personen, die unter Tage
 1. außerhalb des Salzbergbaus an Betriebspunkten mit Wettern von mehr als 28 Grad C Trockentemperatur oder 25 Grad C Effektivtemperatur oder
 
 2. im Salzbergbau an Betriebspunkten mit Wettern von mehr als 28 Grad C Trockentemperatur
+
+beschäftigt werden sollen oder beschäftigt sind, von den Vorschriften dieser Verordnung Kenntnis erhalten.
 
 ### § 15 — Ordnungswidrigkeiten
 
@@ -187,6 +238,14 @@ Der Unternehmer hat dafür zu sorgen, daß alle Personen, die unter Tage
 
 (1) Diese Verordnung tritt am 1. Januar 1984 in Kraft.
 
+(2) Gleichzeitig treten folgende Vorschriften außer Kraft: 1. Hessen §§ 132 bis 135 der Allgemeinen Bergverordnung für das Land Hessen vom 6. Juni 1969 (Staatsanzeiger für das Land Hessen S. 1075), zuletzt geändert durch Verordnung vom 26. Oktober 1981 (Staatsanzeiger für das Land Hessen S. 2116, 2334), 2. Niedersachsen Bergverordnung über den Schutz der Gesundheit gegen Klimaeinwirkungen im Erz- und Salzbergbau vom 10. Dezember 1975 (Niedersächsisches Ministerialblatt S. 1838), 3. Nordrhein-Westfalen Bergverordnung des Landesoberbergamts Nordrhein-Westfalen zum Schutz der Gesundheit gegen Klimaeinwirkungen im Steinkohlenbergbau vom 3. Februar 1977 (Amtsblatt Arnsberg Nr. 7 - Sonderbeilage, Amtsblatt Detmold Nr. 7 - Sonderbeilage, Amtsblatt Düsseldorf Nr. 8 - Sonderbeilage, Amtsblatt Köln Nr. 7 - Sonderbeilage, Amtsblatt Münster Nr. 7 - Sonderbeilage), 4. Saarland § 19 der Bergpolizeiverordnung des Oberbergamts für das Saarland und das Land Rheinland-Pfalz für die Steinkohlenbergwerke vom 1. Juni 1976 (Amtsblatt des Saarlandes S. 600).
+
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft
+
 ### Anlage 1
+
+(Fundstelle: BGBl. I 1983, 690)
+
+[Abbildung: siehe amtliche Fassung]

@@ -3,6 +3,7 @@
 **Abkürzung:** GalvMstrV 2015
 **Ausfertigungsdatum:** 2014-09-12
 **Stand:** Geändert durch Art. 2 Abs. 81 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-79 v. 25.6.1984 I 768 (GalvMstrV)
 
 ---
 
@@ -30,7 +31,15 @@ Im Galvaniseur-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeite
 
 6. Arten und Eigenschaften von zu be- und verarbeitenden Werk- und Hilfsstoffen, insbesondere von in der Galvanotechnik verwendeten Chemikalien, bei der Planung und Fertigung berücksichtigen,
 
-7. mechanische, chemische und elektrolytische Verfahren auswählen, beherrschen, steuern und überwachen zur a)Entfernung metallischer und nichtmetallischer Schichten,b)metallischen und organischen Beschichtung,c)Herstellung chemischer Konversionsschichten, insbesondere durch Passivieren, Phosphatieren, Brünieren und Metallfärbungen sowie durch die Aufbringung von Nanopartikeln,d)Herstellung und Färbung von anodischen Oxidschichten, Entfernung metallischer und nichtmetallischer Schichten, metallischen und organischen Beschichtung, Herstellung chemischer Konversionsschichten, insbesondere durch Passivieren, Phosphatieren, Brünieren und Metallfärbungen sowie durch die Aufbringung von Nanopartikeln, Herstellung und Färbung von anodischen Oxidschichten,
+7. mechanische, chemische und elektrolytische Verfahren auswählen, beherrschen, steuern und überwachen zur
+
+a) Entfernung metallischer und nichtmetallischer Schichten,
+
+b) metallischen und organischen Beschichtung,
+
+c) Herstellung chemischer Konversionsschichten, insbesondere durch Passivieren, Phosphatieren, Brünieren und Metallfärbungen sowie durch die Aufbringung von Nanopartikeln,
+
+d) Herstellung und Färbung von anodischen Oxidschichten,
 
 8. mechanische Verfahren zur Bearbeitung von Gegenständen aus Metall und Kunststoffen, insbesondere durch Schleifen, Polieren, Strahlen und Gleitschleifen, auswählen, beherrschen, steuern und überwachen,
 
@@ -72,6 +81,8 @@ Im Galvaniseur-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeite
 
 3. das Abscheiden von mindestens vier sichtbaren, sauber voneinander abgegrenzten, dekorativen metallischen Niederschlägen und mindestens zwei dekorativen Färbungen auf einem Teil mit einer Mindestfläche von 10 Quadratdezimetern durchzuführen.
 
+Die durchgeführten Arbeiten sind zu kontrollieren und zu dokumentieren.
+
 (4) Die Bewertung der Planungsunterlagen wird mit 30 Prozent gewichtet, die Bewertung der durchgeführten Arbeiten mit 60 Prozent und die Bewertung der Kontroll- und Dokumentationsunterlagen, bestehend aus Messprotokollen, Prüfberichten und Nachkalkulation, mit 10 Prozent.
 
 ### § 5 — Fachgespräch
@@ -112,11 +123,73 @@ Im Fachgespräch hat der Prüfling nachzuweisen, dass er befähigt ist,
 
 (2) In jedem der nachfolgend aufgeführten Handlungsfelder ist mindestens eine komplexe fallbezogene Aufgabe zu bearbeiten. Bei der Aufgabenstellung können die in den folgenden Handlungsfeldern aufgeführten Qualifikationen auch handlungsfeldübergreifend verknüpft werden:
 
-1. Galvanotechnik Der Prüfling hat nachzuweisen, dass er in der Lage ist, galvanotechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einer Galvanik zu bearbeiten; dabei soll er berufsbezogene Sachverhalte analysieren und bewerten; bei der jeweiligen Aufgabenstellung können mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden: a)Fertigungspläne erstellen und prüfen,b)Verfahren und Techniken zur Herstellung von Oberflächen unter Berücksichtigung von Werkstoffdaten, Werkstoffzuständen und Werkstoffeigenschaften auswählen und darstellen sowie deren Einsatz Verwendungszwecken zuordnen,c)Einsatz und Betriebsbedingungen von Elektrolyten beschreiben; Fehlerquellen und Störungen im Elektrolyseprozess identifizieren und darstellen, Untersuchungsverfahren vorschlagen und Möglichkeiten für die Beseitigung von Fehlern und Störungen aufzeigen,d)Arten und Eigenschaften von Werk- und Hilfsstoffen beurteilen; Werk- und Hilfsstoffe Verwendungs- und Verarbeitungszwecken zuordnen,e)Einsatz und Betriebsbedingungen von Anlagen zur mechanischen, chemischen und elektrochemischen Oberflächenbearbeitung beschreiben; Lösungen zur Optimierung von Anlagen auch unter Berücksichtigung der Energieeffizienz erarbeiten, bewerten und korrigieren,f)Anlagen im Hinblick auf umweltschutzrechtliche Aspekte und Energieeffizienz bewerten,g)Lösungen für die Behandlung von Abluft, Abwasser und Rückständen der Galvanotechnik unter Berücksichtigung umweltschutzrechtlicher Bestimmungen erarbeiten und bewerten,h)Herstellung von Gestellen und Vorrichtungen unter Berücksichtigung von Materialien und Geometrie erläutern sowie Gestelle und Vorrichtungen Einsatz- und Verwendungszwecken zuordnen,i)Mess-, Prüf- und Analyseverfahren zur Bestimmung von Inhaltsstoffen galvanischer Lösungen beschreiben; Messprotokolle und Prüfberichte analysieren und bewerten,j)Instandhaltungsmaßnahmen für Anlagen und Regenerationsmaßnahmen für Prozesslösungen beschreiben und begründen; Fertigungspläne erstellen und prüfen, Verfahren und Techniken zur Herstellung von Oberflächen unter Berücksichtigung von Werkstoffdaten, Werkstoffzuständen und Werkstoffeigenschaften auswählen und darstellen sowie deren Einsatz Verwendungszwecken zuordnen, Einsatz und Betriebsbedingungen von Elektrolyten beschreiben; Fehlerquellen und Störungen im Elektrolyseprozess identifizieren und darstellen, Untersuchungsverfahren vorschlagen und Möglichkeiten für die Beseitigung von Fehlern und Störungen aufzeigen, Arten und Eigenschaften von Werk- und Hilfsstoffen beurteilen; Werk- und Hilfsstoffe Verwendungs- und Verarbeitungszwecken zuordnen, Einsatz und Betriebsbedingungen von Anlagen zur mechanischen, chemischen und elektrochemischen Oberflächenbearbeitung beschreiben; Lösungen zur Optimierung von Anlagen auch unter Berücksichtigung der Energieeffizienz erarbeiten, bewerten und korrigieren, Anlagen im Hinblick auf umweltschutzrechtliche Aspekte und Energieeffizienz bewerten, Lösungen für die Behandlung von Abluft, Abwasser und Rückständen der Galvanotechnik unter Berücksichtigung umweltschutzrechtlicher Bestimmungen erarbeiten und bewerten, Herstellung von Gestellen und Vorrichtungen unter Berücksichtigung von Materialien und Geometrie erläutern sowie Gestelle und Vorrichtungen Einsatz- und Verwendungszwecken zuordnen, Mess-, Prüf- und Analyseverfahren zur Bestimmung von Inhaltsstoffen galvanischer Lösungen beschreiben; Messprotokolle und Prüfberichte analysieren und bewerten, Instandhaltungsmaßnahmen für Anlagen und Regenerationsmaßnahmen für Prozesslösungen beschreiben und begründen;
+1. Galvanotechnik
 
-2. Auftragsabwicklung Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einer Galvanik erfolgs-, kunden- und qualitätsorientiert zu planen sowie die Durchführung dieser Prozesse zu kontrollieren und abzuschließen, auch unter Anwendung berufsspezifischer Software; bei der jeweiligen Aufgabenstellung können mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)externe Angebote auswerten, eine Angebotskalkulation durchführen, ein Angebot erstellen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Verfahrens- und Fertigungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,e)Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; auch unter Anwendung von Informations- und Kommunikationssystemen,f)den auftragsbezogenen Einsatz von Maschinen, Anlagen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)Schäden an galvanisierten Bauteilen identifizieren, Möglichkeiten zur Fehlerbehebung oder Nacharbeit aufzeigen,i)eine Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, externe Angebote auswerten, eine Angebotskalkulation durchführen, ein Angebot erstellen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Verfahrens- und Fertigungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; auch unter Anwendung von Informations- und Kommunikationssystemen, den auftragsbezogenen Einsatz von Maschinen, Anlagen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Schäden an galvanisierten Bauteilen identifizieren, Möglichkeiten zur Fehlerbehebung oder Nacharbeit aufzeigen, eine Nachkalkulation durchführen;
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, galvanotechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einer Galvanik zu bearbeiten; dabei soll er berufsbezogene Sachverhalte analysieren und bewerten; bei der jeweiligen Aufgabenstellung können mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einer Galvanik unter Berücksichtigung der rechtlichen Vorschriften wahrzunehmen, auch unter Anwendung von Informations- und Kommunikationssystemen; bei der jeweiligen Aufgabenstellung können mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln; dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen; Maßnahmen des Qualitätsmanagements festlegen und begründen,e)Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale ermitteln und beurteilen sowie Schutzmaßnahmen festlegen,g)die gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie für Warenwirtschaft, begründen,i)den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie für das betriebliche Personalwesen, aufzeigen und bewerten. betriebliche Kosten ermitteln; dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen; Maßnahmen des Qualitätsmanagements festlegen und begründen, Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale ermitteln und beurteilen sowie Schutzmaßnahmen festlegen, die gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie für Warenwirtschaft, begründen, den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie für das betriebliche Personalwesen, aufzeigen und bewerten.
+a) Fertigungspläne erstellen und prüfen,
+
+b) Verfahren und Techniken zur Herstellung von Oberflächen unter Berücksichtigung von Werkstoffdaten, Werkstoffzuständen und Werkstoffeigenschaften auswählen und darstellen sowie deren Einsatz Verwendungszwecken zuordnen,
+
+c) Einsatz und Betriebsbedingungen von Elektrolyten beschreiben; Fehlerquellen und Störungen im Elektrolyseprozess identifizieren und darstellen, Untersuchungsverfahren vorschlagen und Möglichkeiten für die Beseitigung von Fehlern und Störungen aufzeigen,
+
+d) Arten und Eigenschaften von Werk- und Hilfsstoffen beurteilen; Werk- und Hilfsstoffe Verwendungs- und Verarbeitungszwecken zuordnen,
+
+e) Einsatz und Betriebsbedingungen von Anlagen zur mechanischen, chemischen und elektrochemischen Oberflächenbearbeitung beschreiben; Lösungen zur Optimierung von Anlagen auch unter Berücksichtigung der Energieeffizienz erarbeiten, bewerten und korrigieren,
+
+f) Anlagen im Hinblick auf umweltschutzrechtliche Aspekte und Energieeffizienz bewerten,
+
+g) Lösungen für die Behandlung von Abluft, Abwasser und Rückständen der Galvanotechnik unter Berücksichtigung umweltschutzrechtlicher Bestimmungen erarbeiten und bewerten,
+
+h) Herstellung von Gestellen und Vorrichtungen unter Berücksichtigung von Materialien und Geometrie erläutern sowie Gestelle und Vorrichtungen Einsatz- und Verwendungszwecken zuordnen,
+
+i) Mess-, Prüf- und Analyseverfahren zur Bestimmung von Inhaltsstoffen galvanischer Lösungen beschreiben; Messprotokolle und Prüfberichte analysieren und bewerten,
+
+j) Instandhaltungsmaßnahmen für Anlagen und Regenerationsmaßnahmen für Prozesslösungen beschreiben und begründen;
+
+2. Auftragsabwicklung
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einer Galvanik erfolgs-, kunden- und qualitätsorientiert zu planen sowie die Durchführung dieser Prozesse zu kontrollieren und abzuschließen, auch unter Anwendung berufsspezifischer Software; bei der jeweiligen Aufgabenstellung können mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) externe Angebote auswerten, eine Angebotskalkulation durchführen, ein Angebot erstellen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Verfahrens- und Fertigungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+e) Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; auch unter Anwendung von Informations- und Kommunikationssystemen,
+
+f) den auftragsbezogenen Einsatz von Maschinen, Anlagen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Schäden an galvanisierten Bauteilen identifizieren, Möglichkeiten zur Fehlerbehebung oder Nacharbeit aufzeigen,
+
+i) eine Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einer Galvanik unter Berücksichtigung der rechtlichen Vorschriften wahrzunehmen, auch unter Anwendung von Informations- und Kommunikationssystemen; bei der jeweiligen Aufgabenstellung können mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln; dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen; Maßnahmen des Qualitätsmanagements festlegen und begründen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale ermitteln und beurteilen sowie Schutzmaßnahmen festlegen,
+
+g) die gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie für Warenwirtschaft, begründen,
+
+i) den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie für das betriebliche Personalwesen, aufzeigen und bewerten.
 
 ### § 9 — Prüfungsdauer und Bestehen des Teils II
 

@@ -13,6 +13,8 @@ Der Vorstand der Deutschen Rentenversicherung Bund erlässt auf der Grundlage de
 
 – nach § 127 Absatz 3 des Bundesbeamtengesetzes vom 5. Februar 2009 (BGBl. I S. 160), das zuletzt durch Artikel 1 des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 247) geändert worden ist,
 
+die folgende Anordnung:
+
 Dem Direktorium der Deutschen Rentenversicherung Bund werden für die ihm nachgeordneten Beamtinnen und Beamten folgende Befugnisse übertragen:
 
 1. nach § 34 Absatz 2 Nummer 1 des Bundesdisziplinargesetzes die Kürzung der Dienstbezüge bis zum Höchstmaß festzusetzen,

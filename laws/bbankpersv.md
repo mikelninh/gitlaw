@@ -34,6 +34,12 @@ Abweichend von § 99 Absatz 1 Satz 2 Nummer 3 und § 100 Absatz 1 Nummer 2 des B
 
 3. für die Besoldungsgruppen der Bundesbesoldungsordnung B der jeweilige Betrag nach Anlage IV des Bundesbesoldungsgesetzes in der am 1. Januar 2011 geltenden Fassung.
 
+Maßgebliches Tabellenentgelt ist
+
+1. für die Entgeltgruppen E 1 bis E 12 der jeweilige Betrag nach dem Tarifvertrag für die Beschäftigten der Deutschen Bundesbank vom 1. Oktober 2005 in der am 1. März 2015 geltenden Fassung und
+
+2. für die Entgeltgruppen E 13 bis E 15 der jeweilige Betrag nach dem Tarifvertrag für die Beschäftigten der Deutschen Bundesbank vom 1. Oktober 2005 in der am 1. März 2012 geltenden Fassung.
+
 (3) Angestellten wird die Bankzulage mindestens in der Höhe gewährt, in der sie Angestellten, die in der nächstniedrigeren Entgeltgruppe eingestuft sind, gewährt wird.
 
 (4) Die Zulage ist nicht ruhegehaltfähig. Sie kann aus wichtigem Grund ganz oder teilweise widerrufen werden, insbesondere wenn die Leistungen hinter den Anforderungen zurückbleiben. Eine widerrufene Zulage kann nach angemessener Zeit wieder gewährt werden.

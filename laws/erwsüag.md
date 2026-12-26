@@ -3,10 +3,17 @@
 **Abkürzung:** ErwSÜAG
 **Ausfertigungsdatum:** 2007-03-17
 **Stand:** Zuletzt geändert durch Art. 15 Abs. 8 G v. 4.5.2021 I 882
+**Hinweis:** Das G ist gem. Bek. v. 12.12.2008; 2009 II 39 mWv 1.1.2009 in Kraft getreten
 
 ---
 
 ### Inhaltsübersicht
+
+Abschnitt 1 Zentrale Behörde § 1 Bestimmung der Zentralen Behörde § 2 Übersetzungen bei eingehenden Ersuchen § 3 Übersetzungen bei ausgehenden Ersuchen § 4 Maßnahmen der zentralen Behörde § 5 Justizverwaltungsverfahren; Vergütung für Übersetzungen
+
+Abschnitt 2 Gerichtliche Zuständigkeit und Zuständigkeitskonzentration § 6 Sachliche und örtliche Zuständigkeit; Zuständigkeitskonzentration § 7 Zuständigkeitskonzentration für andere Betreuungssachen
+
+Abschnitt 3 Anerkennungsfeststellung, Vollstreckbarerklärung, Konsultationsverfahren und Bescheinigungen § 8 Allgemeine Verfahrensvorschriften für die Anerkennungsfeststellung und Vollstreckbarerklärung § 9 Bindungswirkung der Anerkennungsfeststellung § 10 Vollstreckungsklausel § 11 Aufhebung oder Änderung von Entscheidungen über die Anerkennungsfeststellung oder Vollstreckbarerklärung § 12 Widerspruch im Konsultationsverfahren § 13 Bescheinigungen über inländische Schutzmaßnahmen
 
 ## Abschnitt 1: Zentrale Behörde
 
@@ -36,8 +43,7 @@ Beschafft ein Antragsteller erforderliche Übersetzungen für Anträge, die in e
 
 Die Tätigkeit der Zentralen Behörde gilt als Justizverwaltungsverfahren. Die Höhe der Vergütung für die von der Zentralen Behörde veranlassten Übersetzungen richtet sich nach dem Justizvergütungs- und -entschädigungsgesetz.
 
-## Abschnitt 2: Gerichtliche Zuständigkeit und
-Zuständigkeitskonzentration
+## Abschnitt 2: Gerichtliche Zuständigkeit und Zuständigkeitskonzentration
 
 ### § 6 — Sachliche und örtliche Zuständigkeit; Zuständigkeitskonzentration
 
@@ -48,6 +54,8 @@ Zuständigkeitskonzentration
 2. die Vollstreckbarerklärung einer in einem anderen Vertragsstaat getroffenen Maßnahme nach Artikel 25 des Übereinkommens sowie
 
 3. das Konsultationsverfahren nach Artikel 33 des Übereinkommens.
+
+Für den Bezirk des Kammergerichts ist das Amtsgericht Schöneberg in Berlin zuständig.
 
 (2) Die Landesregierungen werden ermächtigt, die Zuständigkeit nach Absatz 1 durch Rechtsverordnung einem anderen Betreuungsgericht des Oberlandesgerichtsbezirks oder, wenn in einem Land mehrere Oberlandesgerichte errichtet sind, einem Betreuungsgericht für die Bezirke aller oder mehrerer Oberlandesgerichte zuzuweisen. Sie können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
@@ -67,8 +75,7 @@ Zuständigkeitskonzentration
 
 (5) Artikel 147 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche gilt entsprechend.
 
-## Abschnitt 3: Anerkennungsfeststellung,
-Vollstreckbarerklärung, Konsultationsverfahren und Bescheinigungen
+## Abschnitt 3: Anerkennungsfeststellung, Vollstreckbarerklärung, Konsultationsverfahren und Bescheinigungen
 
 ### § 8 — Allgemeine Verfahrensvorschriften für die Anerkennungsfeststellung und Vollstreckbarerklärung
 

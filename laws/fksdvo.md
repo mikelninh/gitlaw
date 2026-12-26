@@ -16,15 +16,43 @@ Auf Grund des § 16 Absatz 2 Satz 2 des Schwarzarbeitsbekämpfungsgesetzes, der 
 
 1. Alias-Personalien,
 
-2. Personenbeziehungen zu a)Verwandten in gerader Linie bis zum dritten Grad oder in der Seitenlinie bis zum vierten Grad,b)Verschwägerten in gerader Linie bis zum ersten Grad oder in der Seitenlinie bis zum zweiten Grad undc)Verlobten, Ehegatten oder geschiedenen Ehegatten,soweit diese Personen bereits im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit erfasst sind, Verwandten in gerader Linie bis zum dritten Grad oder in der Seitenlinie bis zum vierten Grad, Verschwägerten in gerader Linie bis zum ersten Grad oder in der Seitenlinie bis zum zweiten Grad und Verlobten, Ehegatten oder geschiedenen Ehegatten,
+2. Personenbeziehungen zu
 
-3. folgende Kontaktdaten: a)Telefonnummer,b)Mobiltelefonnummer undc)E-Mail-Adresse, Telefonnummer, Mobiltelefonnummer und E-Mail-Adresse,
+a) Verwandten in gerader Linie bis zum dritten Grad oder in der Seitenlinie bis zum vierten Grad,
+
+b) Verschwägerten in gerader Linie bis zum ersten Grad oder in der Seitenlinie bis zum zweiten Grad und
+
+c) Verlobten, Ehegatten oder geschiedenen Ehegatten,
+
+soweit diese Personen bereits im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit erfasst sind,
+
+3. folgende Kontaktdaten:
+
+a) Telefonnummer,
+
+b) Mobiltelefonnummer und
+
+c) E-Mail-Adresse,
 
 4. Orte von Unterkünften zur Prüfung nach § 2 Absatz 1 Nummer 6 des Schwarzarbeitsbekämpfungsgesetzes,
 
-5. zur Überprüfung des gesetzlichen Entgeltanspruchs oder der Höhe der abzuführenden Sozialabgaben: a)Steuerklasse,b)Steuerfreibetrag,c)Anzahl der Kinder undd)etwaiges Bestehen und Höhe einer Kirchensteuerpflicht und Steuerklasse, Steuerfreibetrag, Anzahl der Kinder und etwaiges Bestehen und Höhe einer Kirchensteuerpflicht und
+5. zur Überprüfung des gesetzlichen Entgeltanspruchs oder der Höhe der abzuführenden Sozialabgaben:
 
-6. folgende Zuordnungsmerkmale von Zusammenarbeitsbehörden: a)AZR-Nummer bis zur Erteilung einer Niederlassungserlaubnis oder einer Erlaubnis zum Daueraufenthalt-EU,b)Kundennummer der Träger nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch undc)Steueridentifikationsnummer. AZR-Nummer bis zur Erteilung einer Niederlassungserlaubnis oder einer Erlaubnis zum Daueraufenthalt-EU, Kundennummer der Träger nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch und Steueridentifikationsnummer.
+a) Steuerklasse,
+
+b) Steuerfreibetrag,
+
+c) Anzahl der Kinder und
+
+d) etwaiges Bestehen und Höhe einer Kirchensteuerpflicht und
+
+6. folgende Zuordnungsmerkmale von Zusammenarbeitsbehörden:
+
+a) AZR-Nummer bis zur Erteilung einer Niederlassungserlaubnis oder einer Erlaubnis zum Daueraufenthalt-EU,
+
+b) Kundennummer der Träger nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch und
+
+c) Steueridentifikationsnummer.
 
 (2) Darüber hinaus können zu den in Absatz 1 genannten Personen folgende Daten zu ihren Tätigkeiten zum Zwecke der Wahrnehmung der in § 2 Absatz 1 des Schwarzarbeitsbekämpfungsgesetzes genannten Prüfaufträge gespeichert werden, sofern dies zur Aufgabenerfüllung erforderlich ist:
 
@@ -32,7 +60,31 @@ Auf Grund des § 16 Absatz 2 Satz 2 des Schwarzarbeitsbekämpfungsgesetzes, der 
 
 2. Arbeitsorte,
 
-3. folgende Status von beschäftigten oder selbstständigen Personen: a)Arbeitnehmer oder Arbeitnehmerin,b)Bezieher oder Bezieherin von Leistungen nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch,c)Arbeitsloser oder Arbeitslose ohne Leistungsbezug,d)Beamter oder Beamtin,e)Soldat oder Soldatin,f)Hausmann oder Hausfrau,g)Praktikant oder Praktikantin,h)Rentner oder Rentnerin wegen Alters oder wegen Erwerbsminderung,i)Schüler oder Schülerin,j)Student oder Studentin,k)Selbstständiger oder Selbstständige oderl)selbstständiger Landwirt oder selbstständige Landwirtin, Arbeitnehmer oder Arbeitnehmerin, Bezieher oder Bezieherin von Leistungen nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch, Arbeitsloser oder Arbeitslose ohne Leistungsbezug, Beamter oder Beamtin, Soldat oder Soldatin, Hausmann oder Hausfrau, Praktikant oder Praktikantin, Rentner oder Rentnerin wegen Alters oder wegen Erwerbsminderung, Schüler oder Schülerin, Student oder Studentin, Selbstständiger oder Selbstständige oder selbstständiger Landwirt oder selbstständige Landwirtin,
+3. folgende Status von beschäftigten oder selbstständigen Personen:
+
+a) Arbeitnehmer oder Arbeitnehmerin,
+
+b) Bezieher oder Bezieherin von Leistungen nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch,
+
+c) Arbeitsloser oder Arbeitslose ohne Leistungsbezug,
+
+d) Beamter oder Beamtin,
+
+e) Soldat oder Soldatin,
+
+f) Hausmann oder Hausfrau,
+
+g) Praktikant oder Praktikantin,
+
+h) Rentner oder Rentnerin wegen Alters oder wegen Erwerbsminderung,
+
+i) Schüler oder Schülerin,
+
+j) Student oder Studentin,
+
+k) Selbstständiger oder Selbstständige oder
+
+l) selbstständiger Landwirt oder selbstständige Landwirtin,
 
 4. Meldedaten nach § 28a des Vierten Buches Sozialgesetzbuch für den Zeitraum, den die Prüfung umfasst,
 
@@ -52,9 +104,23 @@ Auf Grund des § 16 Absatz 2 Satz 2 des Schwarzarbeitsbekämpfungsgesetzes, der 
 
 2. Alias-Personalien,
 
-3. Personenbeziehungen zu a)Verwandten in gerader Linie bis zum dritten Grad oder in der Seitenlinie bis zum vierten Grad,b)Verschwägerten in gerader Linie bis zum ersten Grad oder in der Seitenlinie bis zum zweiten Grad undc)Verlobten, Ehegatten oder geschiedenen Ehegatten,soweit diese Personen bereits im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit erfasst sind, Verwandten in gerader Linie bis zum dritten Grad oder in der Seitenlinie bis zum vierten Grad, Verschwägerten in gerader Linie bis zum ersten Grad oder in der Seitenlinie bis zum zweiten Grad und Verlobten, Ehegatten oder geschiedenen Ehegatten,
+3. Personenbeziehungen zu
 
-4. folgende Kontaktdaten: a)Telefonnummer,b)Mobiltelefonnummer undc)E-Mail-Adresse, Telefonnummer, Mobiltelefonnummer und E-Mail-Adresse,
+a) Verwandten in gerader Linie bis zum dritten Grad oder in der Seitenlinie bis zum vierten Grad,
+
+b) Verschwägerten in gerader Linie bis zum ersten Grad oder in der Seitenlinie bis zum zweiten Grad und
+
+c) Verlobten, Ehegatten oder geschiedenen Ehegatten,
+
+soweit diese Personen bereits im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit erfasst sind,
+
+4. folgende Kontaktdaten:
+
+a) Telefonnummer,
+
+b) Mobiltelefonnummer und
+
+c) E-Mail-Adresse,
 
 5. Internetadressen,
 
@@ -68,7 +134,11 @@ Auf Grund des § 16 Absatz 2 Satz 2 des Schwarzarbeitsbekämpfungsgesetzes, der 
 
 10. Fahrzeugdaten und Halterdaten der betrieblich genutzten Kraftfahrzeuge und
 
-11. folgende Zuordnungsmerkmale von Zusammenarbeitsbehörden: a)Kundennummer der Träger nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch und Betriebsnummer nach dem Vierten Buch Sozialgesetzbuch sowieb)Steueridentifikationsnummer, Wirtschafts-Identifikationsnummer, Kleinunternehmer-Identifikationsnummer oder Umsatzsteuer-Identifikationsnummer. Kundennummer der Träger nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch und Betriebsnummer nach dem Vierten Buch Sozialgesetzbuch sowie Steueridentifikationsnummer, Wirtschafts-Identifikationsnummer, Kleinunternehmer-Identifikationsnummer oder Umsatzsteuer-Identifikationsnummer.
+11. folgende Zuordnungsmerkmale von Zusammenarbeitsbehörden:
+
+a) Kundennummer der Träger nach dem Zweiten oder dem Dritten Buch Sozialgesetzbuch und Betriebsnummer nach dem Vierten Buch Sozialgesetzbuch sowie
+
+b) Steueridentifikationsnummer, Wirtschafts-Identifikationsnummer, Kleinunternehmer-Identifikationsnummer oder Umsatzsteuer-Identifikationsnummer.
 
 (2) Darüber hinaus können zu den in Absatz 1 genannten Personen folgende Daten zu ihrer betrieblichen Tätigkeit gespeichert werden, sofern dies zur Aufgabenerfüllung erforderlich ist:
 
@@ -78,7 +148,27 @@ Auf Grund des § 16 Absatz 2 Satz 2 des Schwarzarbeitsbekämpfungsgesetzes, der 
 
 3. Daten zu Betriebsvermögen, Betriebsmitteln, Materialkosten, Lohnkosten, Fremdleistungen, Fremdarbeiten, Gewinnen oder Verlusten,
 
-4. Rechtsstellung oder Angaben, die zur Feststellung dieser Rechtsstellung erforderlich sind: a)Arbeitgeber oder Arbeitgeberin,b)Auftraggeber oder Auftraggeberin,c)Auftragnehmer oder Auftragnehmerin,d)Entleiher oder Entleiherin,e)Verleiher oder Verleiherin,f)Generalunternehmer oder Generalunternehmerin,g)Nachunternehmer oder Nachunternehmerin,h)Mieter oder Mieterin,i)Vermieter oder Vermieterin undj)Mitglied einer Arbeitsgemeinschaft zur gemeinsamen Ausführung eines Auftrags, Arbeitgeber oder Arbeitgeberin, Auftraggeber oder Auftraggeberin, Auftragnehmer oder Auftragnehmerin, Entleiher oder Entleiherin, Verleiher oder Verleiherin, Generalunternehmer oder Generalunternehmerin, Nachunternehmer oder Nachunternehmerin, Mieter oder Mieterin, Vermieter oder Vermieterin und Mitglied einer Arbeitsgemeinschaft zur gemeinsamen Ausführung eines Auftrags,
+4. Rechtsstellung oder Angaben, die zur Feststellung dieser Rechtsstellung erforderlich sind:
+
+a) Arbeitgeber oder Arbeitgeberin,
+
+b) Auftraggeber oder Auftraggeberin,
+
+c) Auftragnehmer oder Auftragnehmerin,
+
+d) Entleiher oder Entleiherin,
+
+e) Verleiher oder Verleiherin,
+
+f) Generalunternehmer oder Generalunternehmerin,
+
+g) Nachunternehmer oder Nachunternehmerin,
+
+h) Mieter oder Mieterin,
+
+i) Vermieter oder Vermieterin und
+
+j) Mitglied einer Arbeitsgemeinschaft zur gemeinsamen Ausführung eines Auftrags,
 
 5. Angaben zur Herstellung oder Nutzung unrichtiger Rechnungen, die geeignet sind, Schwarzarbeit oder illegale Beschäftigung zu verschleiern oder zu finanzieren,
 
@@ -116,7 +206,13 @@ Im Rahmen von Prüfungen können im zentralen Informationssystem für die Finanz
 
 Neben den nach den §§ 1, 2 und 3 Absatz 3 speicherbaren Daten können im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit zu Beschuldigten im Rahmen von strafrechtlichen Ermittlungen und zu Betroffenen sowie Beteiligten im Ordnungswidrigkeitenverfahren sowie zu Dritten im Rahmen von vermögensabschöpfenden Maßnahmen folgende Daten gespeichert werden, sofern dies zur Aufgabenerfüllung erforderlich ist:
 
-1. Angaben zum Gegenstand des Vorwurfs: a)die Bezeichnung der Straftaten oder der Ordnungswidrigkeiten, deren sie verdächtig sind,b)der dem Ermittlungsverfahren zugrundeliegende Sachverhalt, insbesondere Angaben zu Tatörtlichkeit, Tatmittel, erlangtem oder erstrebtem Gut und Beteiligten undc)die Tatbegehungsweisen, die Bezeichnung der Straftaten oder der Ordnungswidrigkeiten, deren sie verdächtig sind, der dem Ermittlungsverfahren zugrundeliegende Sachverhalt, insbesondere Angaben zu Tatörtlichkeit, Tatmittel, erlangtem oder erstrebtem Gut und Beteiligten und die Tatbegehungsweisen,
+1. Angaben zum Gegenstand des Vorwurfs:
+
+a) die Bezeichnung der Straftaten oder der Ordnungswidrigkeiten, deren sie verdächtig sind,
+
+b) der dem Ermittlungsverfahren zugrundeliegende Sachverhalt, insbesondere Angaben zu Tatörtlichkeit, Tatmittel, erlangtem oder erstrebtem Gut und Beteiligten und
+
+c) die Tatbegehungsweisen,
 
 2. Zeitpunkt und Art der Erledigung von Ordnungswidrigkeitenverfahren durch die Behörden der Zollverwaltung,
 
@@ -126,7 +222,15 @@ Neben den nach den §§ 1, 2 und 3 Absatz 3 speicherbaren Daten können im zentr
 
 5. Art und Höhe von Vermögenswerten,
 
-6. folgende Kontaktdaten: a)Telefonnummer,b)Mobiltelefonnummer,c)Telefaxnummer undd)E-Mail-Adresse, Telefonnummer, Mobiltelefonnummer, Telefaxnummer und E-Mail-Adresse,
+6. folgende Kontaktdaten:
+
+a) Telefonnummer,
+
+b) Mobiltelefonnummer,
+
+c) Telefaxnummer und
+
+d) E-Mail-Adresse,
 
 7. Aufenthaltsorte und
 
@@ -136,7 +240,13 @@ Neben den nach den §§ 1, 2 und 3 Absatz 3 speicherbaren Daten können im zentr
 
 Neben den nach den §§ 1, 2 und 3 Absatz 2 speicherbaren Daten können im zentralen Informationssystem für die Finanzkontrolle Schwarzarbeit zu Zeugen folgende Daten gespeichert werden, sofern dies zur Aufgabenerfüllung erforderlich ist:
 
-1. folgende Kontaktdaten: a)Telefonnummer,b)Mobiltelefonnummer,c)E-Mail-Adresse und Telefonnummer, Mobiltelefonnummer, E-Mail-Adresse und
+1. folgende Kontaktdaten:
+
+a) Telefonnummer,
+
+b) Mobiltelefonnummer,
+
+c) E-Mail-Adresse und
 
 2. der Aufenthaltsort.
 

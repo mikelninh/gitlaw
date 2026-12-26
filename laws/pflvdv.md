@@ -62,6 +62,8 @@ Auf Grund des § 130 des Elften Buches Sozialgesetzbuch, der durch Artikel 1 Num
 
 2. eine Verpflichtung einzuholen, dass sie dem Versicherungsunternehmen alle Änderungen der Verhältnisse, die die Zulageberechtigung nach § 126 des Elften Buches Sozialgesetzbuch betreffen, unverzüglich nach deren Eintritt mitteilt.
 
+Die Bestätigung und die Verpflichtung bedürfen der Schriftform, soweit nicht wegen besonderer Umstände eine andere Form angemessen ist. Erfolgen sie auf dem gleichen Druckstück, mit dem der Antrag auf Abschluss des Versicherungsvertrages gestellt wird, müssen sie drucktechnisch hervorgehoben werden. Bei einem Vertragsabschluss über das Internet gilt Entsprechendes. Die Bestätigung und die Verpflichtung sind in den Antragsdatensatz an die zentrale Stelle aufzunehmen.
+
 (4) Erlangt das Versicherungsunternehmen Kenntnis davon, dass die versicherte Person ins Ausland verzogen ist, darf es einen Antragsdatensatz nur übermitteln, wenn ihm für den Zeitraum, für den eine Pflegevorsorgezulage beantragt werden soll, ein geeigneter Nachweis darüber vorliegt, dass die Zulageberechtigung nach § 126 Satz 1 des Elften Buches Sozialgesetzbuch besteht. § 3 Absatz 2 gilt entsprechend.
 
 ### § 5 — Festsetzungsverfahren

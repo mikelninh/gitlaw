@@ -6,9 +6,7 @@
 
 ---
 
-## Abschnitt III: Inanspruchnahme von Berliner
-Altbanken und verlagerten Geldinstituten durch Gläubiger
-aus dem Saarland
+## Abschnitt III: Inanspruchnahme von Berliner Altbanken und verlagerten Geldinstituten durch Gläubiger aus dem Saarland
 
 ### § 22
 

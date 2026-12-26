@@ -1,5 +1,4 @@
-# Fünfte Verordnung über die Versicherung von Arbeitnehmern in der
-hüttenknappschaftlichen Zusatzversicherung
+# Fünfte Verordnung über die Versicherung von Arbeitnehmern in der hüttenknappschaftlichen Zusatzversicherung
 
 **Abkürzung:** HZvV 5
 **Ausfertigungsdatum:** 1985-08-02
@@ -24,6 +23,8 @@ In der hüttenknappschaftlichen Zusatzversicherung sind pflichtversichert die in
 
 5. der Firma Saar Bandstahl GmbH, Völklingen.
 
+Dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.
+
 ### § 2
 
 Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 23 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes auch im Land Berlin.
@@ -32,10 +33,20 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 
 Es treten in Kraft
 
-1. § 1 Satz 1 Nr. 5 mit Wirkung vom 1. Januar 1985,
+1. § 1 Satz 1 Nr. 5
 
-2. § 1 Satz 1 Nr. 3 und 4 mit Wirkung vom 1. Juni 1984 und
+mit Wirkung vom 1. Januar 1985,
 
-3. § 1 Satz 1 Nr. 2 mit Wirkung vom 1. Juli 1983.
+2. § 1 Satz 1 Nr. 3 und 4
+
+mit Wirkung vom 1. Juni 1984 und
+
+3. § 1 Satz 1 Nr. 2
+
+mit Wirkung vom 1. Juli 1983.
+
+Im übrigen tritt diese Verordnung mit Wirkung vom 14. Dezember 1981 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

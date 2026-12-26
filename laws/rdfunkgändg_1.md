@@ -1,5 +1,4 @@
-# Erstes Gesetz zur Änderung des Gesetzes über die Errichtung von
-Rundfunkanstalten des Bundesrechts
+# Erstes Gesetz zur Änderung des Gesetzes über die Errichtung von Rundfunkanstalten des Bundesrechts
 
 **Abkürzung:** RdFunkGÄndG 1
 **Ausfertigungsdatum:** 1990-04-30

@@ -62,11 +62,31 @@ Zum Zweck der Durchführung von Kontrollen verarbeitet und übermittelt die zust
 
 (1) Die Meldungen haben für den jeweiligen Berichtszeitraum folgende Angaben zu enthalten:
 
-1. für die Schlachtkörper von konventionell erzeugten Rindern sowie allen Schweinen und Schafen: a)die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht undb)die mit den Schlachtgewichten gewogenen Durchschnitte der Auszahlungspreise pro 100 Kilogramm, die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht und die mit den Schlachtgewichten gewogenen Durchschnitte der Auszahlungspreise pro 100 Kilogramm,
+1. für die Schlachtkörper von konventionell erzeugten Rindern sowie allen Schweinen und Schafen:
+
+a) die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht und
+
+b) die mit den Schlachtgewichten gewogenen Durchschnitte der Auszahlungspreise pro 100 Kilogramm,
 
 2. für die Schlachtkörper von Schweinen und Schafen, bei deren Aufzucht und Haltung die Produktionsvorschriften der Verordnung (EU) 2018/848 des europäischen Parlaments und des Rates vom 30. Mai 2018 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 834/2007 des Rates (ABl. L 150 vom 14.6.2018, S. 1; L 270 vom 29.10.2018, S. 37; L 305 vom 26.11.2019, S. 59; L 37 vom 10.2.2020, S. 26; L 324 vom 6.10.2020, S. 65; L 7 vom 11.1.2021, S. 53; L 204 vom 10.6.2021, S. 47; L 318 vom 9.9.2021, S. 5) in der jeweils geltenden Fassung eingehalten worden sind, zusätzlich und in separater Form die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht,
 
-3. für die Schlachtkörper der Rinder, bei deren Aufzucht und Haltung die Produktionsvorschriften nach der Verordnung (EU) 2018/848 eingehalten worden sind, zusätzlich und in separater Form: a)die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht sowieb)die repräsentativen Verkaufspreise nach Anhang II Nummer 9 der Durchführungsverordnung (EU) 2019/1746 der Kommission vom 1. Oktober 2019 zur Änderung der Durchführungsverordnung (EU) 2017/1185 mit Durchführungsbestimmungen zu den Verordnungen (EU) Nr. 1307/2013 und (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Übermittlung von Informationen und Dokumenten an die Kommission (ABl. L 268 vom 22.10.2019, S. 6), wobei die repräsentativen Verkaufspreise die mit den Schlachtgewichten gewogenen Durchschnitte der Auszahlungspreise an die Lieferanten sind. die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht sowie die repräsentativen Verkaufspreise nach Anhang II Nummer 9 der Durchführungsverordnung (EU) 2019/1746 der Kommission vom 1. Oktober 2019 zur Änderung der Durchführungsverordnung (EU) 2017/1185 mit Durchführungsbestimmungen zu den Verordnungen (EU) Nr. 1307/2013 und (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Übermittlung von Informationen und Dokumenten an die Kommission (ABl. L 268 vom 22.10.2019, S. 6), wobei die repräsentativen Verkaufspreise die mit den Schlachtgewichten gewogenen Durchschnitte der Auszahlungspreise an die Lieferanten sind.
+3. für die Schlachtkörper der Rinder, bei deren Aufzucht und Haltung die Produktionsvorschriften nach der Verordnung (EU) 2018/848 eingehalten worden sind, zusätzlich und in separater Form:
+
+a) die geschlachtete Gesamtmenge nach Stückzahl und nach Schlachtgewicht sowie
+
+b) die repräsentativen Verkaufspreise nach Anhang II Nummer 9 der Durchführungsverordnung (EU) 2019/1746 der Kommission vom 1. Oktober 2019 zur Änderung der Durchführungsverordnung (EU) 2017/1185 mit Durchführungsbestimmungen zu den Verordnungen (EU) Nr. 1307/2013 und (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Übermittlung von Informationen und Dokumenten an die Kommission (ABl. L 268 vom 22.10.2019, S. 6), wobei die repräsentativen Verkaufspreise die mit den Schlachtgewichten gewogenen Durchschnitte der Auszahlungspreise an die Lieferanten sind.
+
+Die Preismeldungen sind wie folgt zu unterteilen:
+
+1. bei Rindern
+
+a) nach den gesetzlichen Kategorien für Rinderschlachtkörper und
+
+b) nach den gesetzlichen Handelsklassen für Rinderschlachtkörper,
+
+2. bei Schweinen nach den gesetzlichen Handelsklassen für Schweineschlachtkörper und
+
+3. bei Schafen nach den gesetzlichen Kategorien für Schafschlachtkörper.
 
 (2) Schweine mit einem Zweihälftengewicht von weniger als 80 Kilogramm und mehr als 110 Kilogramm sind bei den Meldungen nach Absatz 1 Satz 1 Nr. 2 nicht zu berücksichtigen. Satz 1 gilt nicht für die Handelsklassen M und V. Auf Verlangen der nach Landesrecht zuständigen Behörden ist der Muskelfleischanteil jedes Schweineschlachtkörpers zu übermitteln.
 

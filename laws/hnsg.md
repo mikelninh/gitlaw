@@ -31,6 +31,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur erlässt durch Rec
 
 3. die gebührenpflichtigen Tatbestände für individuell zurechenbare öffentliche Leistungen aufgrund dieses Gesetzes oder einer Rechtsverordnung nach den Nummern 1 und 2, die Gebührensätze sowie die Auslagenerstattung.
 
+In einer Rechtsverordnung nach Satz 1 Nummer 2 können insbesondere die Mitteilungspflichten des Eigentümers eines Schiffes im Verfahren der Ausstellung der HNS-Pflichtversicherungsbescheinigung, auch hinsichtlich nach Ausstellung eintretender Umstände, und im Verfahren der Einziehung der HNS-Pflichtversicherungsbescheinigung geregelt werden.
+
 ### § 4 — (zukünftig in Kraft)
 
 > (+++ § 4: Tritt gem. Art. 11 Abs. 2 Satz 1 G v. 16.7.2021 I 3079 an dem Tag in Kraft, an dem das HNS-Übereinkommen 2010 vom 30. April 2010 (BGBl. 2021 II S. 670, 671) nach seinem Artikel 46 für die Bundesrepublik Deutschland in Kraft tritt +++)

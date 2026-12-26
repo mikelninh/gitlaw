@@ -2,6 +2,7 @@
 
 **Abkürzung:** EWKVerbotsV
 **Ausfertigungsdatum:** 2021-01-20
+**Stand:** Geändert durch Art. 3 Abs. 5 G v. 13.7.2026 I Nr. 207
 
 ---
 
@@ -11,21 +12,31 @@ Auf Grund des § 24 Nummer 4 in Verbindung mit § 67 des Kreislaufwirtschaftsges
 
 ### § 1 — Anwendungsbereich
 
-Diese Verordnung gilt für das Inverkehrbringen von bestimmten Einwegkunststoffprodukten und von Produkten aus oxo-abbaubarem Kunststoff. Diese Verordnung gilt unabhängig davon, ob die Produkte als Verpackungen nach § 3 Absatz 1 des Verpackungsgesetzes in Verkehr gebracht werden oder nicht.
+Diese Verordnung gilt für das Inverkehrbringen von bestimmten Einwegkunststoffprodukten und von Produkten aus oxo-abbaubarem Kunststoff. Diese Verordnung gilt unabhängig davon, ob die Produkte als Verpackungen nach Artikel 3 Absatz 1 Nummer 1 der Verordnung (EU) 2025/40 in Verkehr gebracht werden oder nicht.
 
 ### § 2 — Begriffsbestimmungen
 
 Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
 
-1. Einwegkunststoffprodukt: ein ganz oder teilweise aus Kunststoff bestehendes Produkt, das nicht konzipiert, entwickelt und in Verkehr gebracht wird, um während seiner Lebensdauer mehrere Produktkreisläufe zu durchlaufen, indem es zur Wiederbefüllung an einen Hersteller oder Vertreiber zurückgegeben wird oder zu demselben Zweck wiederverwendet wird, zu dem es hergestellt worden ist;
+1. Einwegkunststoffprodukt:
 
-2. Kunststoff: ein Werkstoff bestehend aus einem Polymer nach Artikel 3 Nummer 5 der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Chemikalienagentur, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission (ABl. L 396 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2020/507 (ABl. L 110 vom 8.4.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, dem möglicherweise Zusatzstoffe oder andere Stoffe zugesetzt wurden und der als Hauptstrukturbestandteil von Endprodukten fungieren kann; ausgenommen sind Werkstoffe aus natürlichen Polymeren, die nicht chemisch modifiziert wurden;
+ein ganz oder teilweise aus Kunststoff bestehendes Produkt, das nicht konzipiert, entwickelt und in Verkehr gebracht wird, um während seiner Lebensdauer mehrere Produktkreisläufe zu durchlaufen, indem es zur Wiederbefüllung an einen Hersteller oder Vertreiber zurückgegeben wird oder zu demselben Zweck wiederverwendet wird, zu dem es hergestellt worden ist;
 
-3. oxo-abbaubarer Kunststoff: Kunststoff, der Zusatzstoffe enthält, die durch Oxidation einen Zerfall des Kunststoffs in Mikropartikel oder einen chemischen Abbau herbeiführen;
+2. Kunststoff:
 
-4. Inverkehrbringen: die erstmalige Bereitstellung eines Produkts auf dem Markt im Geltungsbereich dieser Verordnung;
+ein Werkstoff bestehend aus einem Polymer nach Artikel 3 Nummer 5 der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Chemikalienagentur, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission (ABl. L 396 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2020/507 (ABl. L 110 vom 8.4.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, dem möglicherweise Zusatzstoffe oder andere Stoffe zugesetzt wurden und der als Hauptstrukturbestandteil von Endprodukten fungieren kann; ausgenommen sind Werkstoffe aus natürlichen Polymeren, die nicht chemisch modifiziert wurden;
 
-5. Bereitstellung auf dem Markt: jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Markt im Rahmen einer Geschäftstätigkeit.
+3. oxo-abbaubarer Kunststoff:
+
+Kunststoff, der Zusatzstoffe enthält, die durch Oxidation einen Zerfall des Kunststoffs in Mikropartikel oder einen chemischen Abbau herbeiführen;
+
+4. Inverkehrbringen:
+
+die erstmalige Bereitstellung eines Produkts auf dem Markt im Geltungsbereich dieser Verordnung;
+
+5. Bereitstellung auf dem Markt:
+
+jede entgeltliche oder unentgeltliche Abgabe eines Produkts zum Vertrieb, zum Verbrauch oder zur Verwendung auf dem Markt im Rahmen einer Geschäftstätigkeit.
 
 ### § 3 — Beschränkungen des Inverkehrbringens
 
@@ -43,7 +54,15 @@ Für diese Verordnung gelten die folgenden Begriffsbestimmungen:
 
 6. Luftballonstäbe, die zur Stabilisierung an den Luftballons befestigt werden, einschließlich der jeweiligen Halterungsmechanismen; ausgenommen sind Luftballonstäbe, einschließlich der jeweiligen Halterungsmechanismen, von Luftballons für industrielle oder gewerbliche Verwendungszwecke und Anwendungen, die nicht an Verbraucher abgegeben werden,
 
-7. Lebensmittelbehälter aus expandiertem Polystyrol, also Behältnisse, wie Boxen mit oder ohne Deckel, für Lebensmittel, die a)dazu bestimmt sind, unmittelbar verzehrt zu werden, entweder vor Ort oder als Mitnahme-Gericht,b)in der Regel aus dem Behältnis heraus verzehrt werden undc)ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können;keine Lebensmittelbehälter in diesem Sinne sind Getränkebehälter, Getränkebecher, Teller sowie Tüten und Folienverpackungen, wie Wrappers, mit Lebensmittelinhalt, dazu bestimmt sind, unmittelbar verzehrt zu werden, entweder vor Ort oder als Mitnahme-Gericht, in der Regel aus dem Behältnis heraus verzehrt werden und ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können;
+7. Lebensmittelbehälter aus expandiertem Polystyrol, also Behältnisse, wie Boxen mit oder ohne Deckel, für Lebensmittel, die
+
+a) dazu bestimmt sind, unmittelbar verzehrt zu werden, entweder vor Ort oder als Mitnahme-Gericht,
+
+b) in der Regel aus dem Behältnis heraus verzehrt werden und
+
+c) ohne weitere Zubereitung wie Kochen, Sieden oder Erhitzen verzehrt werden können;
+
+keine Lebensmittelbehälter in diesem Sinne sind Getränkebehälter, Getränkebecher, Teller sowie Tüten und Folienverpackungen, wie Wrappers, mit Lebensmittelinhalt,
 
 8. Getränkebehälter aus expandiertem Polystyrol einschließlich ihrer Verschlüsse und Deckel sowie
 

@@ -3,6 +3,7 @@
 **Abkürzung:** NATOTrStatZAbkÄndAbkG
 **Ausfertigungsdatum:** 1994-09-28
 **Stand:** Zuletzt geändert durch Art. 228 V v. 31.8.2015 I 1474
+**Hinweis:** Art. 1 dieses G ist am 13.10.1994 in Kraft getreten; im übrigen tritt dieses G gem. Art. 5 an dem Tage in Kraft, an dem das Abkommen zur Änderung des Zusatzabkommens in Kraft tritt*.
 
 ---
 

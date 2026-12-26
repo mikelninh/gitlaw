@@ -13,18 +13,19 @@
 
 ### § 2 — Bezeichnung der subventionserheblichen Tatsachen
 
-(1) Die für die Bewilligung einer Subvention zuständige Behörde oder andere in das Subventionsverfahren eingeschaltete Stelle oder Person (Subventionsgeber) hat vor der Bewilligung oder Gewährung einer Subvention demjenigen, der für sich oder einen anderen eine Subvention beantragt oder eine Subvention oder einen Subventionsvorteil in Anspruch nimmt (Subventionsnehmer), die Tatsachen als subventionserheblich im Sinne des § 264 des Strafgesetzbuches zu bezeichnen, die nach für die Bewilligung, Gewährung, Rückforderung, Weitergewährung oder das Belassen einer Subvention oder eines Subventionsvorteils erheblich sind.
+(1) Die für die Bewilligung einer Subvention zuständige Behörde oder andere in das Subventionsverfahren eingeschaltete Stelle oder Person (Subventionsgeber) hat vor der Bewilligung oder Gewährung einer Subvention demjenigen, der für sich oder einen anderen eine Subvention beantragt oder eine Subvention oder einen Subventionsvorteil in Anspruch nimmt (Subventionsnehmer), die Tatsachen als subventionserheblich im Sinne des § 264 des Strafgesetzbuches zu bezeichnen, die nach
 
-1.
+1. dem Subventionszweck,
 
-2.
+2. den Rechtsvorschriften, Verwaltungsvorschriften und Richtlinien über die Subventionsvergabe sowie
 
-3.
+3. den sonstigen Vergabevoraussetzungen
+
+für die Bewilligung, Gewährung, Rückforderung, Weitergewährung oder das Belassen einer Subvention oder eines Subventionsvorteils erheblich sind.
 
 (2) Ergeben sich aus den im Subventionsverfahren gemachten Angaben oder aus sonstigen Umständen Zweifel, ob die beantragte oder in Anspruch genommene Subvention oder der in Anspruch genommene Subventionsvorteil mit dem Subventionszweck oder den Vergabevoraussetzungen nach Absatz 1 Nr. 2, 3 im Einklang steht, so hat der Subventionsgeber dem Subventionsnehmer die Tatsachen, deren Aufklärung zur Beseitigung der Zweifel notwendig erscheint, nachträglich als subventionserheblich im Sinne des § 264 des Strafgesetzbuches zu bezeichnen.
 
-### § 3 — Offenbarungspflicht bei der Inanspruchnahme von
-Subventionen
+### § 3 — Offenbarungspflicht bei der Inanspruchnahme von Subventionen
 
 (1) Der Subventionsnehmer ist verpflichtet, dem Subventionsgeber unverzüglich alle Tatsachen mitzuteilen, die der Bewilligung, Gewährung, Weitergewährung, Inanspruchnahme oder dem Belassen der Subvention oder des Subventionsvorteils entgegenstehen oder für die Rückforderung der Subvention oder des Subventionsvorteils erheblich sind. Besonders bestehende Pflichten zur Offenbarung bleiben unberührt.
 

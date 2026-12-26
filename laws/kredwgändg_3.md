@@ -33,6 +33,8 @@ Ein Kreditinstitut hat am 1. Januar 1985 bestehende
 
 2. Unternehmensbeziehungen, durch die über Mehrheitsbeteiligungen oder Beherrschungsverträge unmittelbar oder mittelbar beherrschender Einfluß auf derartige Unternehmen ausgeübt werden kann,
 
+bis zum 1. Juli 1985 dem Bundesaufsichtsamt anzuzeigen.
+
 ### § 5
 
 (1) Hält ein Kreditinstitut am 1. Januar 1985 wegen der Änderung von § 12 des Gesetzes über das Kreditwesen die in § 12 Abs. 1 des Gesetzes über das Kreditwesen vorgeschriebene Grenze für Anlagen nicht ein, so hat das Kreditinstitut bis zum 1. Januar 1990 die Anforderung dieser Vorschrift zu erfüllen.
@@ -41,7 +43,7 @@ Ein Kreditinstitut hat am 1. Januar 1985 bestehende
 
 ### § 6
 
-(1) Hält am 1. Januar 1985 ein Kreditinstitut die durch § 13 Abs. 3 und 4 des Gesetzes über das Kreditwesen vorgeschriebenen Grenzen für Großkredite infolge der Änderungen des Gesetzes über das Kreditwesen nicht ein, so gilt folgendes:
+(1) Hält am 1. Januar 1985 ein Kreditinstitut die durch § 13 Abs. 3 und 4 des Gesetzes über das Kreditwesen vorgeschriebenen Grenzen für Großkredite infolge der Änderungen des Gesetzes über das Kreditwesen nicht ein, so gilt folgendes: Im Falle einer Überschreitung der Grenze
 
 1. des Achtfachen des haftenden Eigenkapitals für alle Großkredite hat das Kreditinstitut den das Achtfache überschreitenden Betrag jährlich um jeweils mindestens zwanzig vom Hundert dieses Betrages zu verringern,
 

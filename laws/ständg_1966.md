@@ -23,12 +23,16 @@ f) Artikel 4 der Verordnung zur Kleinsiedlung und Bereitstellung von Kleingärte
 
 g) § 14 der Verordnung zur beschleunigten Förderung des Baues von Heuerlings- und Werkwohnungen sowie von Eigenheimen für ländliche Arbeiter und Handwerker vom 10. März 1937 (Reichsgesetzbl. I S. 292)
 
+enthaltenen Umsatzsteuerbefreiungen werden aufgehoben.
+
 
 (1) Die Vorschriften des Artikels 4 Nr. 1, 2, 4 und 5 und des Artikels 6 Nr. 2 sind anzuwenden
 
 1. im Falle der Besteuerung nach vereinnahmten Entgelten auf die Entgelte, die nach dem 31. Dezember 1966 vereinnahmt werden,
 
 2. im Falle der Besteuerung nach vereinbarten Entgelten auf die Lieferungen, die nach dem 31. Dezember 1966 bewirkt werden.
+
+Maßgebend ist die Besteuerungsart, die für den Unternehmer am 31. Dezember 1966 gegolten hat.
 
 (2) Die Vorschriften des Artikels 4 Nr. 3, des Artikels 5 und des Artikels 6 Nr. 1 sind anzuwenden auf Lieferungen und sonstige Leistungen, die nach dem 31. Dezember 1966 ausgeführt werden.
 
@@ -43,6 +47,13 @@ g) § 14 der Verordnung zur beschleunigten Förderung des Baues von Heuerlings- 
 Bedingte Steuerschulden für Mineralöle erhöhen sich mit dem Inkrafttreten dieses Gesetzes auf den Betrag, der sich bei Anwendung der Steuersätze nach § 1 ergibt.
 
 ### § 3
+
+(1) Mineralöle, für die beim Inkrafttreten dieses Gesetzes eine unbedingte Steuerschuld besteht oder Mineralölsteuer bereits entrichtet worden ist, unterliegen einer Nachsteuer. Sie beträgt
+
+| 1. | für 1 hl Leichtöle | 3,00 DM, |
+| --- | --- | --- |
+| 2. | für 100 kg mittelschwere Öle, Schweröle oder Reinigungsextrakte | 3,60 DM, |
+| 3. | für 100 kg Flüssiggase | 5,00 DM. |
 
 (2) Die Steuerschuld entsteht mit dem Inkrafttreten dieses Gesetzes. Steuerschuldner ist, wer das Mineralöl beim Inkrafttreten dieses Gesetzes besitzt. Bei Beständen, die sich in diesem Zeitpunkt im Versand befinden, geht die Steuerschuld mit dem Übergang des Besitzes auf den Empfänger über.
 

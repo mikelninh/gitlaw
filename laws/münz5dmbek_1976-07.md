@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Grimmelshausen-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Grimmelshausen-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1976-07
 **Ausfertigungsdatum:** 1976-07-14
@@ -18,12 +17,38 @@ Deutschen Mark (Grimmelshausen-Gedenkmünze)
 
 (5) Die Bildseite enthält eine Wiedergabe des Titelbildes der Originalausgabe des "Simplicissimus". Es zeigt ein Fabelwesen mit aufgeschlagenem Buch. Ferner weist die Bildseite die Umschrift
 
+"HANS JACOB CHRISTOPH
+
+VON GRIMMELSHAUSEN
+
+1621 geb. 1676 gest."
+
+auf.
+
 (6) Die Wertseite trägt einen Adler. Über dem Adler ist die Umschrift
 
+"BUNDESREPUBLIK DEUTSCHLAND",
+
+am unteren Münzrand die Jahreszahl "1976" und die Umschrift
+
+"5 DEUTSCHE MARK"
+
+angebracht. Das Münzzeichen "D" des Bayerischen Hauptmünzamtes München befindet sich unterhalb der rechten Kralle des Adlers.
+
 (7) Der glatte Münzrand trägt die vertiefte Inschrift
+
+"DER ABENTHEURLICHE SIMPLICISSIMUS".
+
+Zwischen Ende und Anfang der Randschrift sind zwei kleine stilisierte Masken eingeprägt.
 
 (8) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1976, 1870

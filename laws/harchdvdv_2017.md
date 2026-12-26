@@ -3,6 +3,7 @@
 **Abkürzung:** HArchDVDV 2017
 **Ausfertigungsdatum:** 2017-06-19
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 20 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-8-5-8 v. 13.7.2016 I 1775 (HArchDVDV)
 
 ---
 
@@ -46,6 +47,18 @@
 
 ### § 4 — Bewertung von Leistungen
 
+(1) Leistungen werden wie folgt bewertet:
+
+|  | Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | 15 bis 14 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 13 bis 11 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 3 | 10 bis 8 | befriedigend | eine Leistung, die den Anforderungen entspricht |
+| 4 | 7 bis 5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 5 | 4 bis 2 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 6 | 1 bis 0 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+
 (2) Es werden nur ganze Rangpunkte vergeben. Durchschnittsrangpunktzahlen mit Nachkommawerten werden kaufmännisch auf ganze Rangpunktzahlen gerundet.
 
 ## Abschnitt 2: Einstellung in den Vorbereitungsdienst
@@ -54,9 +67,19 @@
 
 In den Vorbereitungsdienst kann eingestellt werden, wer über die allgemeinen beamtenrechtlichen Einstellungsvoraussetzungen verfügt und zudem
 
-1. einen Mastergrad oder einen gleichwertigen Abschluss erlangt hat in a)einem Studium der Geschichts-, der Rechts-, der Sozial- oder der Verwaltungswissenschaften oderb)einem anderen Hochschulstudium, das geeignet ist, die Befähigung für den höheren Archivdienst zu vermitteln, einem Studium der Geschichts-, der Rechts-, der Sozial- oder der Verwaltungswissenschaften oder einem anderen Hochschulstudium, das geeignet ist, die Befähigung für den höheren Archivdienst zu vermitteln,
+1. einen Mastergrad oder einen gleichwertigen Abschluss erlangt hat in
 
-2. über folgende Fremdsprachenkenntnisse verfügt: a)Kenntnisse der englischen Sprache mindestens auf dem Niveau B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen,b)Kenntnisse der französischen Sprache oder Kenntnisse einer anderen modernen Fremdsprache mindestens auf dem Niveau A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen sowiec)Grundkenntnisse der lateinischen Sprache, Kenntnisse der englischen Sprache mindestens auf dem Niveau B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen, Kenntnisse der französischen Sprache oder Kenntnisse einer anderen modernen Fremdsprache mindestens auf dem Niveau A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen sowie Grundkenntnisse der lateinischen Sprache,
+a) einem Studium der Geschichts-, der Rechts-, der Sozial- oder der Verwaltungswissenschaften oder
+
+b) einem anderen Hochschulstudium, das geeignet ist, die Befähigung für den höheren Archivdienst zu vermitteln,
+
+2. über folgende Fremdsprachenkenntnisse verfügt:
+
+a) Kenntnisse der englischen Sprache mindestens auf dem Niveau B2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen,
+
+b) Kenntnisse der französischen Sprache oder Kenntnisse einer anderen modernen Fremdsprache mindestens auf dem Niveau A2 des Gemeinsamen Europäischen Referenzrahmens für Sprachen sowie
+
+c) Grundkenntnisse der lateinischen Sprache,
 
 3. eine breite Allgemeinbildung hat, die sich auf die wesentlichen politischen, wirtschaftlichen, sozialen und kulturellen Themen erstreckt, und
 
@@ -103,6 +126,16 @@ In den Vorbereitungsdienst kann eingestellt werden, wer über die allgemeinen be
 ## Abschnitt 3: Ausbildung
 
 ### § 10 — Dauer und Gliederung des Vorbereitungsdienstes; Laufbahnprüfung
+
+(1) Der Vorbereitungsdienst dauert zwei Jahre. Er besteht aus folgenden Ausbildungsphasen:
+
+|  | Ausbildungsphase | Durchführende Stelle | Dauer |
+| --- | --- | --- | --- |
+|  | 1 | 2 | 3 |
+| 1 | berufspraktische Studien | Bundesarchiv, die oder der Bundesbeauftragte für Stasiunterlagen oder Geheimes Staatsarchiv – Preußischer Kulturbesitz | 8 Monate |
+| 2 | Fachstudien | Archivschule Marburg | 12 Monate |
+| 3 | Transferphase | Archivschule Marburg und Bundesarchiv, die oder der Bundesbeauftragte für Stasiunterlagen oder Geheimes Staatsarchiv – Preußischer Kulturbesitz | 3 Monate |
+| 4 | Prüfungsphase | Archivschule Marburg | 1 Monat |
 
 (2) Die berufspraktischen Studien unterteilen sich in vier Module:
 
@@ -152,7 +185,11 @@ Die Ausbildungsstelle bestellt eine Angehörige oder einen Angehörigen des höh
 
 3. weist den Ausbildenden Referendarinnen und Referendare zur Ausbildung zu, jedoch nicht mehr, als die Ausbildenden mit Sorgfalt ausbilden können,
 
-4. bestellt a)die Modulverantwortlichen und weitere Prüfende (§ 14 Absatz 2) sowie die Ausbildenden und die Lehrenden für jedes Modul der berufspraktischen Studien,b)eine Modulverantwortliche oder einen Modulverantwortlichen und, sofern erforderlich, eine Projektbetreuerin oder einen Projektbetreuer für die Transferphase, die Modulverantwortlichen und weitere Prüfende (§ 14 Absatz 2) sowie die Ausbildenden und die Lehrenden für jedes Modul der berufspraktischen Studien, eine Modulverantwortliche oder einen Modulverantwortlichen und, sofern erforderlich, eine Projektbetreuerin oder einen Projektbetreuer für die Transferphase,
+4. bestellt
+
+a) die Modulverantwortlichen und weitere Prüfende (§ 14 Absatz 2) sowie die Ausbildenden und die Lehrenden für jedes Modul der berufspraktischen Studien,
+
+b) eine Modulverantwortliche oder einen Modulverantwortlichen und, sofern erforderlich, eine Projektbetreuerin oder einen Projektbetreuer für die Transferphase,
 
 5. führt regelmäßig Besprechungen mit den Referendarinnen und Referendaren durch und berät sie in Fragen der Ausbildung.
 
@@ -265,6 +302,8 @@ Die Ausbildungsstelle bestellt eine Angehörige oder einen Angehörigen des höh
 3. der Prüfungsteil für nicht bestanden erklärt wird oder
 
 4. die gesamte Modulprüfung für nicht bestanden erklärt wird.
+
+§ 17 Absatz 6 gilt entsprechend.
 
 (3) Wird eine Täuschung erst nach Abschluss der Laufbahnprüfung festgestellt oder kann sie erst nach Abschluss der Laufbahnprüfung nachgewiesen werden, so kann die Einstellungsbehörde den Prüfungsteil oder die gesamte Modulprüfung innerhalb von drei Jahren nach dem Tag, der auf die mündliche Prüfung nach § 20 Absatz 1 Satz 2 der Ausbildungs- und Prüfungsordnung für den Laufbahnzweig Archivdienst im höheren allgemeinen Verwaltungsdienst in Hessen folgt, mit schriftlichem Bescheid für nicht bestanden erklären. Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 

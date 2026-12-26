@@ -26,6 +26,8 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 3. ein begründeter Ausnahmefall nach § 21 Absatz 1a Satz 4 zweiter Halbsatz des Krankenhausfinanzierungsgesetzes vorliegt.
 
+Liegt die 7-Tage-Inzidenz der Coronavirus-SARS-CoV-2-Fälle je 100 000 Einwohnerinnen und Einwohner in dem Landkreis oder der kreisfreien Stadt 14 Tage in Folge unter 50, gilt § 21 Absatz 1a Satz 2 in Verbindung mit Satz 6 des Krankenhausfinanzierungsgesetzes sowie § 3.
+
 ### § 2 — Sonderregelung bei besonders hoher 7-Tage-Inzidenz der Coronavirus-SARS-CoV-2-Fälle
 
 (1) Sofern in einem Landkreis oder in einer kreisfreien Stadt die 7-Tage-Inzidenz der Coronavirus-SARS-CoV-2-Fälle je 100 000 Einwohnerinnen und Einwohnern über 200 liegt, kann die für die Krankenhausplanung zuständige Landesbehörde für den Zeitraum seit dem 17. Dezember 2020 bis zum 14. Januar 2021 abweichend von § 21 Absatz 1a Satz 2 Nummer 1 und 2 und Satz 4 des Krankenhausfinanzierungsgesetzes unabhängig von dem Anteil freier betreibbarer intensivmedizinischer Behandlungskapazitäten in dem Landkreis oder in der kreisfreien Stadt Krankenhäuser nach § 21 Absatz 1a Satz 2 Nummer 1 und 2 des Krankenhausfinanzierungsgesetzes sowie im Sinne von § 3 bestimmen, die Ausgleichszahlungen im Sinne von § 21 Absatz 1a Satz 1 des Krankenhausfinanzierungsgesetzes erhalten. Liegt die 7-Tage-Inzidenz der Coronavirus-SARS-CoV-2-Fälle je 100 000 Einwohnerinnen und Einwohnern in einem Landkreis oder in einer kreisfreien Stadt 14 Tage in Folge unter 200, gilt § 21 Absatz 1a Satz 2 in Verbindung mit Satz 6 des Krankenhausfinanzierungsgesetzes sowie Absatz 2 und § 3.
@@ -42,7 +44,23 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 1. für die jeweils mit der Datenübermittlung nach § 21 Absatz 2 Nummer 2 Buchstabe f des Krankenhausentgeltgesetzes für das Jahr 2019 für Patientinnen und Patienten, die das erste Lebensjahr vollendet haben und eine Beatmungszeit von mehr als 48 Stunden aufweisen, insgesamt Beatmungszeiten von mehr als 10 000 Stunden übermittelt wurden und
 
-2. die a)entweder über den pflegesensitiven Bereich Kardiologie oder Herzchirurgie im Sinne von § 3 Absatz 2 Nummer 1 der Pflegepersonaluntergrenzen-Verordnung verfügen und diesen nach § 5 Absatz 3 Satz 1 Nummer 1 der Pflegepersonaluntergrenzen-Verordnung mitgeteilt haben oderb)über mindestens eine Fachabteilung der Pneumologie, Lungen- und Bronchialheilkunde oder Thoraxchirurgie oder eine Fachabteilung mit einem entsprechenden Schwerpunkt verfügen, die in der Datenübermittlung nach § 21 Absatz 2 Nummer 2 Buchstabe e des Krankenhausentgeltgesetzes für das Jahr 2019 mit den Fachabteilungsschlüsseln 0108, 0114, 1400, 1490, 0800, 0890, 0891, 0892, 1520, 2000, 2021, 2090, 2120 oder 3651 übermittelt wurden. entweder über den pflegesensitiven Bereich Kardiologie oder Herzchirurgie im Sinne von § 3 Absatz 2 Nummer 1 der Pflegepersonaluntergrenzen-Verordnung verfügen und diesen nach § 5 Absatz 3 Satz 1 Nummer 1 der Pflegepersonaluntergrenzen-Verordnung mitgeteilt haben oder über mindestens eine Fachabteilung der Pneumologie, Lungen- und Bronchialheilkunde oder Thoraxchirurgie oder eine Fachabteilung mit einem entsprechenden Schwerpunkt verfügen, die in der Datenübermittlung nach § 21 Absatz 2 Nummer 2 Buchstabe e des Krankenhausentgeltgesetzes für das Jahr 2019 mit den Fachabteilungsschlüsseln 0108, 0114, 1400, 1490, 0800, 0890, 0891, 0892, 1520, 2000, 2021, 2090, 2120 oder 3651 übermittelt wurden.
+2. die
+
+a) entweder über den pflegesensitiven Bereich Kardiologie oder Herzchirurgie im Sinne von § 3 Absatz 2 Nummer 1 der Pflegepersonaluntergrenzen-Verordnung verfügen und diesen nach § 5 Absatz 3 Satz 1 Nummer 1 der Pflegepersonaluntergrenzen-Verordnung mitgeteilt haben oder
+
+b) über mindestens eine Fachabteilung der Pneumologie, Lungen- und Bronchialheilkunde oder Thoraxchirurgie oder eine Fachabteilung mit einem entsprechenden Schwerpunkt verfügen, die in der Datenübermittlung nach § 21 Absatz 2 Nummer 2 Buchstabe e des Krankenhausentgeltgesetzes für das Jahr 2019 mit den Fachabteilungsschlüsseln 0108, 0114, 1400, 1490, 0800, 0890, 0891, 0892, 1520, 2000, 2021, 2090, 2120 oder 3651 übermittelt wurden.
+
+Die Übersicht muss für jeden Krankenhausstandort die folgenden Angaben enthalten:
+
+1. den Namen des Krankenhausstandortes,
+
+2. das Kennzeichen des Krankenhausstandortes im Sinne der Vereinbarung nach § 293 Absatz 6 Satz 10 Nummer 2 des Fünften Buches Sozialgesetzbuch,
+
+3. den Ort und das Bundesland, in dem sich der Krankenhausstandort befindet, und
+
+4. das Institutionskennzeichen des Krankenhauses.
+
+Das Institut für das Entgeltsystem im Krankenhaus übermittelt die Übersicht an das Bundesministerium für Gesundheit. Das Bundesministerium für Gesundheit stellt den für die Krankenhausplanung zuständigen Landesbehörden die Übersicht elektronisch zur Verfügung.
 
 ### § 4 — Verlängerung von Fristen nach den §§ 21 bis 22 und 25 des Krankenhausfinanzierungsgesetzes sowie nach den §§ 111d und 415 des Fünften Buches Sozialgesetzbuch
 
@@ -86,7 +104,11 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 1. die Einzelheiten für die Ermittlung der Erlöse für allgemeine stationäre und teilstationäre Krankenhausleistungen für die Jahre 2019 und 2021,
 
-2. die Kriterien, anhand derer festgestellt wird, a)ob ein im Jahr 2021 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandener Erlösrückgang vorliegt oderb)ob ein im Jahr 2021 gegenüber dem Jahr 2019 entstandener Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1a Satz 1 oder Absatz 1b des Krankenhausfinanzierungsgesetzes oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 zurückzuführen ist, vorliegt, ob ein im Jahr 2021 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandener Erlösrückgang vorliegt oder ob ein im Jahr 2021 gegenüber dem Jahr 2019 entstandener Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1a Satz 1 oder Absatz 1b des Krankenhausfinanzierungsgesetzes oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 zurückzuführen ist, vorliegt,
+2. die Kriterien, anhand derer festgestellt wird,
+
+a) ob ein im Jahr 2021 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandener Erlösrückgang vorliegt oder
+
+b) ob ein im Jahr 2021 gegenüber dem Jahr 2019 entstandener Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1a Satz 1 oder Absatz 1b des Krankenhausfinanzierungsgesetzes oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 zurückzuführen ist, vorliegt,
 
 3. die Einzelheiten zum Nachweis der Erfüllung der nach Nummer 2 vereinbarten Kriterien,
 
@@ -102,7 +124,13 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 2. die tagesbezogenen Pflegeentgelte nach § 7 Absatz 1 Satz 1 Nummer 6a des Krankenhausentgeltgesetzes und
 
-3. die Zuschläge nach a)§ 21 Absatz 11 Satz 4 des Krankenhausfinanzierungsgesetzes,b)§ 5 Absatz 3g Satz 1 und 2 und Absatz 3i des Krankenhausentgeltgesetzes undc)§ 5 Absatz 6 der Bundespflegesatzverordnung. § 21 Absatz 11 Satz 4 des Krankenhausfinanzierungsgesetzes, § 5 Absatz 3g Satz 1 und 2 und Absatz 3i des Krankenhausentgeltgesetzes und § 5 Absatz 6 der Bundespflegesatzverordnung.
+3. die Zuschläge nach
+
+a) § 21 Absatz 11 Satz 4 des Krankenhausfinanzierungsgesetzes,
+
+b) § 5 Absatz 3g Satz 1 und 2 und Absatz 3i des Krankenhausentgeltgesetzes und
+
+c) § 5 Absatz 6 der Bundespflegesatzverordnung.
 
 (5) Bei der Ermittlung der Erlöse für die Jahre 2019 und 2021 sind variable Sachkosten mindernd zu berücksichtigen.
 
@@ -116,13 +144,19 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 2. die Erlöse für das Jahr 2021,
 
-3. den für das Jahr 2021 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandenen a)Erlösrückgang oderb)Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1a Satz 1 oder Absatz 1b des Krankenhausfinanzierungsgesetzes oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 zurückzuführen ist, Erlösrückgang oder Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1a Satz 1 oder Absatz 1b des Krankenhausfinanzierungsgesetzes oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 zurückzuführen ist,
+3. den für das Jahr 2021 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandenen
+
+a) Erlösrückgang oder
+
+b) Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1a Satz 1 oder Absatz 1b des Krankenhausfinanzierungsgesetzes oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 zurückzuführen ist,
 
 4. den Ausgleichsbetrag für den Erlösrückgang oder den Erlösanstieg,
 
 5. die Summe der abgerechneten Zuschläge nach § 6 Absatz 3 Satz 1 und
 
 6. die Höhe des Zu- oder Abschlags nach Absatz 11 Satz 2.
+
+Die Vertragsparteien nach § 18 Absatz 2 des Krankenhausfinanzierungsgesetzes sind verpflichtet, eine Vereinbarung nach Satz 1 zu treffen, sofern der Krankenhausträger einen Versorgungsaufschlag nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2021 erhalten hat. Die Vereinbarung nach Satz 1 oder Satz 2 kann unabhängig von den Vereinbarungen nach § 11 Absatz 1 Satz 1 des Krankenhausentgeltgesetzes und § 11 Absatz 1 Satz 1 der Bundespflegesatzverordnung getroffen werden.
 
 (9) Bei der Vereinbarung eines Erlösrückgangs sind 98 Prozent der nach Absatz 8 Satz 1 Nummer 1 für das Jahr 2019 vereinbarten Erlöse zugrunde zu legen. Der Ausgleichsbetrag entspricht 85 Prozent des nach Absatz 8 Satz 1 Nummer 3 Buchstabe a vereinbarten Erlösrückgangs.
 
@@ -148,7 +182,11 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 1. die Einzelheiten für die Ermittlung der Erlöse für allgemeine stationäre und teilstationäre Krankenhausleistungen für die Jahre 2019 und 2022,
 
-2. die Kriterien, anhand derer festgestellt wird, a)ob ein im Jahr 2022 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandener Erlösrückgang vorliegt oderb)ob ein im Jahr 2022 gegenüber dem Jahr 2019 entstandener Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1b des Krankenhausfinanzierungsgesetzes für das Jahr 2022 oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 zurückzuführen ist, vorliegt, ob ein im Jahr 2022 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandener Erlösrückgang vorliegt oder ob ein im Jahr 2022 gegenüber dem Jahr 2019 entstandener Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1b des Krankenhausfinanzierungsgesetzes für das Jahr 2022 oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 zurückzuführen ist, vorliegt,
+2. die Kriterien, anhand derer festgestellt wird,
+
+a) ob ein im Jahr 2022 gegenüber dem Jahr 2019 aufgrund des Coronavirus-SARS-CoV-2 entstandener Erlösrückgang vorliegt oder
+
+b) ob ein im Jahr 2022 gegenüber dem Jahr 2019 entstandener Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1b des Krankenhausfinanzierungsgesetzes für das Jahr 2022 oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 zurückzuführen ist, vorliegt,
 
 3. die Einzelheiten zum Nachweis der Erfüllung der nach Nummer 2 vereinbarten Kriterien,
 
@@ -164,7 +202,13 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 2. die tagesbezogenen Pflegeentgelte nach § 7 Absatz 1 Satz 1 Nummer 6a des Krankenhausentgeltgesetzes und
 
-3. die Zu- oder Abschläge nach a)§ 21 Absatz 11 Satz 4 des Krankenhausfinanzierungsgesetzes und nach § 5 Absatz 11 Satz 2,b)§ 5 Absatz 3g Satz 1 und 2 des Krankenhausentgeltgesetzes undc)§ 5 Absatz 6 der Bundespflegesatzverordnung. § 21 Absatz 11 Satz 4 des Krankenhausfinanzierungsgesetzes und nach § 5 Absatz 11 Satz 2, § 5 Absatz 3g Satz 1 und 2 des Krankenhausentgeltgesetzes und § 5 Absatz 6 der Bundespflegesatzverordnung.
+3. die Zu- oder Abschläge nach
+
+a) § 21 Absatz 11 Satz 4 des Krankenhausfinanzierungsgesetzes und nach § 5 Absatz 11 Satz 2,
+
+b) § 5 Absatz 3g Satz 1 und 2 des Krankenhausentgeltgesetzes und
+
+c) § 5 Absatz 6 der Bundespflegesatzverordnung.
 
 (5) Bei der Ermittlung der Erlöse für die Jahre 2019 und 2022 sind variable Sachkosten mindernd zu berücksichtigen.
 
@@ -178,13 +222,19 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 2. die Erlöse für das Jahr 2022,
 
-3. den für das Jahr 2022 gegenüber dem Jahr 2019 aufgrund des Coronavirus SARS-CoV-2 entstandenen a)Erlösrückgang oderb)Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1b des Krankenhausfinanzierungsgesetzes für das Jahr 2022 oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 zurückzuführen ist, Erlösrückgang oder Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1b des Krankenhausfinanzierungsgesetzes für das Jahr 2022 oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 zurückzuführen ist,
+3. den für das Jahr 2022 gegenüber dem Jahr 2019 aufgrund des Coronavirus SARS-CoV-2 entstandenen
+
+a) Erlösrückgang oder
+
+b) Erlösanstieg, der auf Ausgleichszahlungen nach § 21 Absatz 1b des Krankenhausfinanzierungsgesetzes für das Jahr 2022 oder auf Versorgungsaufschläge nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 zurückzuführen ist,
 
 4. den Ausgleichsbetrag für den Erlösrückgang oder den Erlösanstieg,
 
 5. die Summe der abgerechneten Zuschläge nach § 6a Absatz 3 Satz 1 und
 
 6. die Höhe des Zu- oder Abschlags nach Absatz 11 Satz 2.
+
+Die Vertragsparteien nach § 18 Absatz 2 des Krankenhausfinanzierungsgesetzes sind verpflichtet, eine Vereinbarung nach Satz 1 zu treffen, sofern der Krankenhausträger einen Versorgungsaufschlag nach § 21a Absatz 1 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2022 erhalten hat. Die Vereinbarung nach Satz 1 oder Satz 2 kann unabhängig von den Vereinbarungen nach § 11 Absatz 1 Satz 1 des Krankenhausentgeltgesetzes und § 11 Absatz 1 Satz 1 der Bundespflegesatzverordnung getroffen werden.
 
 (9) Bei der Vereinbarung eines Erlösrückgangs sind 98 Prozent der nach Absatz 8 Satz 1 Nummer 1 für das Jahr 2019 vereinbarten Erlöse zugrunde zu legen. Der Ausgleichsbetrag entspricht 85 Prozent des nach Absatz 8 Satz 1 Nummer 3 Buchstabe a vereinbarten Erlösrückgangs.
 
@@ -206,6 +256,8 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 2. die Zahl der in dem Krankenhaus im Durchschnitt des ersten Quartals des Jahres 2021 pro Tag voll- oder teilstationär behandelten Patientinnen und Patienten gegenüber dem Referenzwert im Sinne des § 21 Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2019 zurückgegangen ist.
 
+Die Zahl der im Durchschnitt des ersten Quartals des Jahres 2021 pro Tag voll- oder teilstationär behandelten Patientinnen und Patienten ist von dem Krankenhausträger zu ermitteln. Bei Krankenhäusern, die Leistungen nach dem Krankenhausentgeltgesetz und der Bundespflegesatzverordnung erbringen, sind die jeweiligen Leistungsbereiche getrennt voneinander zu betrachten.
+
 (2) Die Höhe der Abschlagszahlung ist von dem Krankenhausträger zu ermitteln. Die Höhe der Abschlagszahlung ergibt sich aus der Multiplikation
 
 1. der Höhe des Rückgangs der Belegungstage nach Satz 3,
@@ -214,11 +266,19 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 3. des Prozentsatzes 70.
 
+Die Höhe des Rückgangs der Belegungstage ergibt sich aus der Multiplikation
+
+1. der Zahl, um die die Zahl der in dem Krankenhaus im Durchschnitt des ersten Quartals des Jahres 2021 pro Tag voll- oder teilstationär behandelten Patientinnen und Patienten gegenüber dem Referenzwert im Sinne von § 21 Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2019 zurückgegangen ist, und
+
+2. der Anzahl der Kalendertage bis zum 31. Mai 2021.
+
 (3) Die Abschlagszahlung ist in Form eines prozentualen Zuschlags auf die Entgelte für allgemeine voll- oder teilstationäre Krankenhausleistungen abzurechnen. Der Prozentsatz entspricht dem Verhältnis der Höhe der Abschlagszahlung zu dem auf den verbleibenden Teil des Jahres 2021 entfallenden Anteil
 
 1. des zuletzt vereinbarten Gesamtbetrags nach § 4 Absatz 3 Satz 1 des Krankenhausentgeltgesetzes oder
 
 2. des zuletzt vereinbarten Gesamtbetrags nach § 3 Absatz 2 oder Absatz 3 der Bundespflegesatzverordnung.
+
+Der verbleibende Teil des Jahres 2021 sind die Tage des Jahres 2021 ab dem ersten Tag des Monats, der auf die Antragstellung nach Absatz 4 folgt.
 
 (4) Die Erhebung des Zuschlags ist von dem Krankenhausträger bei der für die Krankenhausplanung zuständigen Landesbehörde zu beantragen. Der Krankenhausträger informiert die anderen Vertragsparteien nach § 18 Absatz 2 des Krankenhausfinanzierungsgesetzes über den Antrag. Die für die Krankenhausplanung zuständige Landesbehörde genehmigt die Erhebung des Zuschlags innerhalb von zwei Wochen, wenn die in Absatz 1 Satz 1 genannten Voraussetzungen erfüllt sind.
 
@@ -246,6 +306,8 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 2. die Zahl der in dem Krankenhaus im Durchschnitt des ersten Quartals des Jahres 2022 pro Tag voll- oder teilstationär behandelten Patientinnen und Patienten gegenüber dem Referenzwert im Sinne des § 21 Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2019 zurückgegangen ist.
 
+Die Zahl der im Durchschnitt des ersten Quartals des Jahres 2022 pro Tag voll- oder teilstationär behandelten Patientinnen und Patienten ist von dem Krankenhausträger zu ermitteln. Bei Krankenhäusern, die Leistungen nach dem Krankenhausentgeltgesetz und der Bundespflegesatzverordnung erbringen, sind die jeweiligen Leistungsbereiche getrennt voneinander zu betrachten.
+
 (2) Die Höhe der Abschlagszahlung ist von dem Krankenhausträger zu ermitteln. Die Höhe der Abschlagszahlung ergibt sich aus der Multiplikation
 
 1. der Höhe des Rückgangs der Belegungstage nach Satz 3,
@@ -254,11 +316,19 @@ Abweichend von § 21 Absatz 1a Satz 2 des Krankenhausfinanzierungsgesetzes kann 
 
 3. des Prozentsatzes 70.
 
+Die Höhe des Rückgangs der Belegungstage ergibt sich aus der Multiplikation
+
+1. der Zahl, um die die Zahl der in dem Krankenhaus im Durchschnitt des ersten Quartals des Jahres 2022 pro Tag voll- oder teilstationär behandelten Patientinnen und Patienten gegenüber dem Referenzwert im Sinne von § 21 Absatz 2 Satz 1 des Krankenhausfinanzierungsgesetzes für das Jahr 2019 zurückgegangen ist, und
+
+2. der Anzahl der Kalendertage bis zum 18. April 2022.
+
 (3) Die Abschlagszahlung ist in Form eines prozentualen Zuschlags auf die Entgelte für allgemeine voll- oder teilstationäre Krankenhausleistungen abzurechnen. Der Prozentsatz entspricht dem Verhältnis der Höhe der Abschlagszahlung zu dem auf den verbleibenden Teil des Jahres 2022 entfallenden Anteil
 
 1. des zuletzt vereinbarten Gesamtbetrags nach § 4 Absatz 3 Satz 1 des Krankenhausentgeltgesetzes oder
 
 2. des zuletzt vereinbarten Gesamtbetrags nach § 3 Absatz 2 oder Absatz 3 der Bundespflegesatzverordnung.
+
+Der verbleibende Teil des Jahres 2022 sind die Tage des Jahres 2022 ab dem ersten Tag des Monats, der auf die Antragstellung nach Absatz 4 folgt.
 
 (4) Die Erhebung des Zuschlags ist von dem Krankenhausträger bei der für die Krankenhausplanung zuständigen Landesbehörde zu beantragen. Der Krankenhausträger informiert die anderen Vertragsparteien nach § 18 Absatz 2 des Krankenhausfinanzierungsgesetzes über den Antrag. Die für die Krankenhausplanung zuständige Landesbehörde genehmigt die Erhebung des Zuschlags innerhalb von zwei Wochen, wenn die in Absatz 1 Satz 1 genannten Voraussetzungen erfüllt sind.
 

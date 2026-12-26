@@ -92,13 +92,75 @@ Im Holz- und Bautenschutzgewerbe sind zum Zwecke der Meisterprüfung folgende Fe
 
 ### § 7 — Ziel, Gliederung und Inhalt des Teils II
 
+(1) Durch die Prüfung in Teil II hat der Prüfling in den in Absatz 2 Satz 2 Nummer 1 bis 3 genannten Handlungsfeldern seine berufliche Handlungskompetenz dadurch nachzuweisen, dass er besondere fachtheoretische Kenntnisse im Holz- und Bautenschutzgewerbe zur Lösung komplexer beruflicher Aufgabenstellungen anwendet.
+
 (2) In jedem der nachfolgend aufgeführten Handlungsfelder ist mindestens eine komplexe fallbezogene Aufgabe zu bearbeiten. Die fallbezogenen Aufgaben sind handwerksspezifisch, wobei die in den Handlungsfeldern nach den Nummern 1 bis 3 aufgeführten Qualifikationen auch handlungsfeldübergreifend verknüpft werden können.
 
-1. Holz- und Bautenschutz Der Prüfling hat nachzuweisen, dass er in der Lage ist, verarbeitungs-, anwendungs- und instandhaltungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Holz- und Bautenschutz-Betrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)Informationen für Abwicklungsprozesse von Kundenaufträgen beurteilen, insbesondere unter Berücksichtigung physikalischer, chemischer und biologischer Faktoren sowie der berufsbezogenen rechtlichen Vorschriften, technischen Normen und Regelwerke,b)Anwendungen von Messtechniken und -verfahren sowie Analysetechniken und -verfahren bewerten,c)Verfahren, Maßnahmen und Methoden im Holz- und Bautenschutz sowie Alternativen unter Beachtung der Anwendungsgrenzen auswählen und die Auswahl begründen,d)Sanierungskonzepte unter Berücksichtigung statischer und bauphysikalischer Vorgaben für den Holz- und Bautenschutz erarbeiten, Sanierungsalternativen prüfen, auswählen und Auswahl begründen,e)Eigenschaften, Verhalten und Verträglichkeiten zu verarbeitender Werk- und Hilfsstoffe unterscheiden und unter Berücksichtigung der Anwendungsgrenzen Verwendungszwecken zuordnen,f)den anwendungsbezogenen Einsatz von Werkzeugen, Maschinen und Geräten beurteilen und begründen,g)Berechnungen und Zeichnungen sowie graphische Detaildarstellungen für geplante Maßnahmen erarbeiten, vorgegebene Dokumente bewerten,h)auftragsbezogene Wartungs- und Nutzungshinweise erarbeiten und bewerten; Informationen für Abwicklungsprozesse von Kundenaufträgen beurteilen, insbesondere unter Berücksichtigung physikalischer, chemischer und biologischer Faktoren sowie der berufsbezogenen rechtlichen Vorschriften, technischen Normen und Regelwerke, Anwendungen von Messtechniken und -verfahren sowie Analysetechniken und -verfahren bewerten, Verfahren, Maßnahmen und Methoden im Holz- und Bautenschutz sowie Alternativen unter Beachtung der Anwendungsgrenzen auswählen und die Auswahl begründen, Sanierungskonzepte unter Berücksichtigung statischer und bauphysikalischer Vorgaben für den Holz- und Bautenschutz erarbeiten, Sanierungsalternativen prüfen, auswählen und Auswahl begründen, Eigenschaften, Verhalten und Verträglichkeiten zu verarbeitender Werk- und Hilfsstoffe unterscheiden und unter Berücksichtigung der Anwendungsgrenzen Verwendungszwecken zuordnen, den anwendungsbezogenen Einsatz von Werkzeugen, Maschinen und Geräten beurteilen und begründen, Berechnungen und Zeichnungen sowie graphische Detaildarstellungen für geplante Maßnahmen erarbeiten, vorgegebene Dokumente bewerten, auftragsbezogene Wartungs- und Nutzungshinweise erarbeiten und bewerten;
+1. Holz- und Bautenschutz
 
-2. Auftragsabwicklung Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Holz- und Bautenschutz-Betrieb, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, eine Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Verarbeitungs-, Anwendungs- und Instandhaltungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,e)technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; dabei auch Informations- und Kommunikationssysteme anwenden,f)den auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)Mängel- und Schadensaufnahmen an Bauteilen dokumentieren, Instandsetzungsverfahren auswählen, die Auswahl begründen und die erforderliche Abwicklung festlegen,i)eine Rechnung auf der Grundlage aufgemessener Leistungen erstellen,j)eine Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, eine Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Verarbeitungs-, Anwendungs- und Instandhaltungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen, technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; dabei auch Informations- und Kommunikationssysteme anwenden, den auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Mängel- und Schadensaufnahmen an Bauteilen dokumentieren, Instandsetzungsverfahren auswählen, die Auswahl begründen und die erforderliche Abwicklung festlegen, eine Rechnung auf der Grundlage aufgemessener Leistungen erstellen, eine Nachkalkulation durchführen;
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, verarbeitungs-, anwendungs- und instandhaltungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Holz- und Bautenschutz-Betrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Holz- und Bautenschutz-Betrieb unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)die Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen, Dokumentationen bewerten,e)Aufgaben der Personalverwaltung wahrnehmen; die Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)die gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie die Warenwirtschaft, begründen,i)den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, die Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen, Dokumentationen bewerten, Aufgaben der Personalverwaltung wahrnehmen; die Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, die gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie die Warenwirtschaft, begründen, den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten.
+a) Informationen für Abwicklungsprozesse von Kundenaufträgen beurteilen, insbesondere unter Berücksichtigung physikalischer, chemischer und biologischer Faktoren sowie der berufsbezogenen rechtlichen Vorschriften, technischen Normen und Regelwerke,
+
+b) Anwendungen von Messtechniken und -verfahren sowie Analysetechniken und -verfahren bewerten,
+
+c) Verfahren, Maßnahmen und Methoden im Holz- und Bautenschutz sowie Alternativen unter Beachtung der Anwendungsgrenzen auswählen und die Auswahl begründen,
+
+d) Sanierungskonzepte unter Berücksichtigung statischer und bauphysikalischer Vorgaben für den Holz- und Bautenschutz erarbeiten, Sanierungsalternativen prüfen, auswählen und Auswahl begründen,
+
+e) Eigenschaften, Verhalten und Verträglichkeiten zu verarbeitender Werk- und Hilfsstoffe unterscheiden und unter Berücksichtigung der Anwendungsgrenzen Verwendungszwecken zuordnen,
+
+f) den anwendungsbezogenen Einsatz von Werkzeugen, Maschinen und Geräten beurteilen und begründen,
+
+g) Berechnungen und Zeichnungen sowie graphische Detaildarstellungen für geplante Maßnahmen erarbeiten, vorgegebene Dokumente bewerten,
+
+h) auftragsbezogene Wartungs- und Nutzungshinweise erarbeiten und bewerten;
+
+2. Auftragsabwicklung
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse in einem Holz- und Bautenschutz-Betrieb, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis j aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, eine Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Verarbeitungs-, Anwendungs- und Instandhaltungstechnik, des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere die Haftung bei der Herstellung, der Instandhaltung und bei Dienstleistungen beurteilen,
+
+e) technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren; dabei auch Informations- und Kommunikationssysteme anwenden,
+
+f) den auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Mängel- und Schadensaufnahmen an Bauteilen dokumentieren, Instandsetzungsverfahren auswählen, die Auswahl begründen und die erforderliche Abwicklung festlegen,
+
+i) eine Rechnung auf der Grundlage aufgemessener Leistungen erstellen,
+
+j) eine Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling hat nachzuweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Holz- und Bautenschutz-Betrieb unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) die Bedeutung des betrieblichen Qualitätsmanagements für den Unternehmenserfolg darstellen, Maßnahmen des Qualitätsmanagements festlegen, Dokumentationen bewerten,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; die Notwendigkeit der Personalentwicklung, insbesondere in Abhängigkeit von Auftragslage und Auftragsabwicklung, begründen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) die gewerkspezifische Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) den Nutzen des Einsatzes von Informations- und Kommunikationssystemen, insbesondere für Kundenbindung und -pflege sowie die Warenwirtschaft, begründen,
+
+i) den Nutzen zwischenbetrieblicher Kooperationen auftragsbezogen prüfen, Konsequenzen, insbesondere für die betriebsinterne Organisation sowie das betriebliche Personalwesen, aufzeigen und bewerten.
 
 > § 7 Abs. 1 Kursivdruck: Müsste richtig lauten "Absatz 2 Satz 3 Nummer 1 bis 3"
 

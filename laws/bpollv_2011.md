@@ -2,7 +2,7 @@
 
 **Abkürzung:** BPolLV 2011
 **Ausfertigungsdatum:** 2011-12-02
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 5 V v. 11.3.2026 I Nr. 67
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 5 V v. 11.3.2026 I Nr. 67, Nr. 115
 
 ---
 
@@ -54,11 +54,15 @@ Für die Laufbahnen des Polizeivollzugsdienstes in der Bundespolizei werden Vorb
 
 3. der Pflege naher Angehöriger (Eltern, Schwiegereltern, Ehegattinnen oder Ehegatten, Lebenspartnerinnen oder Lebenspartner, Geschwister oder Kinder), für die eine Pflegestufe nach § 15 des Elften Buches Sozialgesetzbuch festgestellt worden war oder ist und die von der Bewerberin oder dem Bewerber aus gesetzlicher oder sittlicher Verpflichtung in dem in § 15 Absatz 3 des Elften Buches Sozialgesetzbuch genannten Umfang gepflegt worden sind oder werden; dabei kann das Höchstalter jedoch höchstens um drei Jahre je Angehörige oder Angehörigen angehoben werden.
 
+Auch wenn Zeiten nach Satz 1 zu berücksichtigen sind, darf die Bewerberin oder der Bewerber für den mittleren Polizeivollzugsdienst noch nicht 36 Jahre und für den gehobenen oder höheren Polizeivollzugsdienst noch nicht 42 Jahre alt sein. Absatz 3 Satz 3 gilt entsprechend.
+
 (5) Bei erheblichem dienstlichen Interesse kann das Bundespolizeipräsidium Ausnahmen von Absatz 3 bis zu den Höchstaltersgrenzen nach Absatz 4 Satz 2 zulassen, wenn die Bewerberin oder der Bewerber
 
 1. einen Berufs- oder Hochschulabschluss besitzt, der der Verwendung in der Laufbahn besonders förderlich ist, und
 
 2. durch eine mindestens dreijährige hauptberufliche Tätigkeit berufliche Erfahrungen erworben hat, die der Verwendung in der Laufbahn besonders förderlich sind.
+
+Das Bundespolizeipräsidium kann bei erheblichem dienstlichen Interesse Ausnahmen bis zu den Höchstaltersgrenzen nach Absatz 4 Satz 2 auch zulassen, wenn sich der berufliche Werdegang nachweislich aus von der Bewerberin oder dem Bewerber nicht zu vertretenden Gründen in einem solchen Maß verzögert hat, dass die Anwendung der Höchstaltersgrenze nach Absatz 3 unbillig wäre. Ein erhebliches dienstliches Interesse liegt insbesondere vor, wenn die Ausnahme zur Sicherstellung der Erledigung der öffentlichen Aufgaben erforderlich ist.
 
 ### § 6 — Mittlerer Polizeivollzugsdienst in der Bundespolizei
 
@@ -106,6 +110,8 @@ Der Vorbereitungsdienst für den höheren Polizeivollzugsdienst in der Bundespol
 
 3. des Polizeivollzugsdienstes beim Deutschen Bundestag.
 
+Über die Anerkennung der Laufbahnbefähigung entscheidet das Bundespolizeipräsidium.
+
 (3) Die Polizeivollzugsbeamtin oder der Polizeivollzugsbeamte, deren oder dessen Befähigung nach Absatz 2 oder nach der Verordnung über die Anerkennung europäischer Berufsqualifikationen als Laufbahnbefähigung anerkannt worden ist, soll eine Unterweisungszeit von mindestens sechs Monaten durchlaufen. Das Bundespolizeipräsidium entscheidet über die Zulassung zur Unterweisung und erlässt für die Unterweisung einen Rahmenplan.
 
 (4) Im Übrigen gilt § 53 der Bundeslaufbahnverordnung.
@@ -114,13 +120,29 @@ Der Vorbereitungsdienst für den höheren Polizeivollzugsdienst in der Bundespol
 
 (1) Für die besonderen Fachverwendungen im Polizeivollzugsdienst in der Bundespolizei nach Anlage 2 können
 
-1. Beamtinnen und Beamte versetzt werden, wenn sie a)die Bildungsvoraussetzungen nach Anlage 2 erfüllen undb)erfolgreich an einem Auswahlverfahren, das für Regelbewerberinnen und Regelbewerber vorgesehen ist, teilgenommen haben, die Bildungsvoraussetzungen nach Anlage 2 erfüllen und erfolgreich an einem Auswahlverfahren, das für Regelbewerberinnen und Regelbewerber vorgesehen ist, teilgenommen haben,
+1. Beamtinnen und Beamte versetzt werden, wenn sie
 
-2. Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte in eine höhere Laufbahn des Polizeivollzugsdienstes wechseln, wenn sie a)die Bildungsvoraussetzungen nach Anlage 2 erfüllen, undb)erfolgreich an einem Auswahlverfahren, das für Regelbewerberinnen und Regelbewerber vorgesehen ist, teilgenommen haben, die Bildungsvoraussetzungen nach Anlage 2 erfüllen, und erfolgreich an einem Auswahlverfahren, das für Regelbewerberinnen und Regelbewerber vorgesehen ist, teilgenommen haben,
+a) die Bildungsvoraussetzungen nach Anlage 2 erfüllen und
 
-3. Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte im Flugdienst der Bundespolizei abweichend von § 17 Absatz 4 des Bundesbeamtengesetzes in die Laufbahn des gehobenen Polizeivollzugsdienstes wechseln, wenn sie a)die Bildungsvoraussetzungen nach Anlage 2 erfüllen undb)erfolgreich an einem Auswahlverfahren teilgenommen haben, die Bildungsvoraussetzungen nach Anlage 2 erfüllen und erfolgreich an einem Auswahlverfahren teilgenommen haben,
+b) erfolgreich an einem Auswahlverfahren, das für Regelbewerberinnen und Regelbewerber vorgesehen ist, teilgenommen haben,
 
-4. Bewerberinnen und Bewerber nach Maßgabe der §§ 23 bis 25 der Bundeslaufbahnverordnung eingestellt werden, wenn sie a)die Bildungsvoraussetzungen nach Anlage 2 erfüllen undb)die Altershöchstgrenze nach § 5 Absatz 3 und 4 nicht überschritten haben. die Bildungsvoraussetzungen nach Anlage 2 erfüllen und die Altershöchstgrenze nach § 5 Absatz 3 und 4 nicht überschritten haben.
+2. Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte in eine höhere Laufbahn des Polizeivollzugsdienstes wechseln, wenn sie
+
+a) die Bildungsvoraussetzungen nach Anlage 2 erfüllen, und
+
+b) erfolgreich an einem Auswahlverfahren, das für Regelbewerberinnen und Regelbewerber vorgesehen ist, teilgenommen haben,
+
+3. Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte im Flugdienst der Bundespolizei abweichend von § 17 Absatz 4 des Bundesbeamtengesetzes in die Laufbahn des gehobenen Polizeivollzugsdienstes wechseln, wenn sie
+
+a) die Bildungsvoraussetzungen nach Anlage 2 erfüllen und
+
+b) erfolgreich an einem Auswahlverfahren teilgenommen haben,
+
+4. Bewerberinnen und Bewerber nach Maßgabe der §§ 23 bis 25 der Bundeslaufbahnverordnung eingestellt werden, wenn sie
+
+a) die Bildungsvoraussetzungen nach Anlage 2 erfüllen und
+
+b) die Altershöchstgrenze nach § 5 Absatz 3 und 4 nicht überschritten haben.
 
 (2) Über die Anerkennung der Laufbahnbefähigung und die Einstellung nach Absatz 1 Nummer 4 entscheidet das Bundespolizeipräsidium.
 
@@ -170,6 +192,8 @@ Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte dürfen an der Verwendungsfo
 
 2. bei Zulassung zum Aufstieg in den höheren Polizeivollzugsdienst in der Bundespolizei in einer Dienstzeit von drei Jahren im gehobenen Dienst bewährt haben und noch nicht 45 Jahre alt sind.
 
+Bei der Bemessung der Bewährungszeit sind Zeiten einer Teilzeitbeschäftigung wie Zeiten einer Vollzeitbeschäftigung zu behandeln, soweit nicht zwingende sachliche Gründe entgegenstehen.
+
 (2) Für das Auswahlverfahren gilt § 44 der Bundeslaufbahnverordnung mit der Maßgabe, dass
 
 1. über die Zulassung zum Aufstieg das Bundespolizeipräsidium entscheidet,
@@ -188,7 +212,19 @@ Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte dürfen an der Verwendungsfo
 
 1. ein dienstliches Bedürfnis besteht und
 
-2. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten a)bei Beginn des Aufstiegs noch nicht 57 Jahre alt sind,b)sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben,c)sich im Amt der Polizeihauptmeisterin oder des Polizeihauptmeisters mindestens drei Jahre bewährt haben,d)in den letzten beiden dienstliche Beurteilungen überdurchschnittlich bewertet worden sind unde)erfolgreich an einem Auswahlverfahren teilgenommen haben. bei Beginn des Aufstiegs noch nicht 57 Jahre alt sind, sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben, sich im Amt der Polizeihauptmeisterin oder des Polizeihauptmeisters mindestens drei Jahre bewährt haben, in den letzten beiden dienstliche Beurteilungen überdurchschnittlich bewertet worden sind und erfolgreich an einem Auswahlverfahren teilgenommen haben.
+2. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten
+
+a) bei Beginn des Aufstiegs noch nicht 57 Jahre alt sind,
+
+b) sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben,
+
+c) sich im Amt der Polizeihauptmeisterin oder des Polizeihauptmeisters mindestens drei Jahre bewährt haben,
+
+d) in den letzten beiden dienstliche Beurteilungen überdurchschnittlich bewertet worden sind und
+
+e) erfolgreich an einem Auswahlverfahren teilgenommen haben.
+
+§ 15 Absatz 1 Satz 2 gilt entsprechend.
 
 (2) § 15 Absatz 2 gilt entsprechend.
 
@@ -202,13 +238,23 @@ Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte dürfen an der Verwendungsfo
 
 1. dafür ein dienstliches Bedürfnis besteht und
 
-2. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten a)bei Beginn des Aufstiegs noch nicht 40 Jahre alt sind,b)sich in dem von der Bundespolizei geförderten Spitzensport mindestens drei Jahre bewährt haben,c)den Vorbereitungsdienst für den mittleren Polizeivollzugsdienst in der Bundespolizei mit einem mindestens überdurchschnittlichen Ergebnis abgeschlossen haben undd)erfolgreich an einem Auswahlverfahren teilgenommen haben.Bei der Bemessung der Bewährungszeit sind Zeiten einer Teilzeitbeschäftigung wie Zeiten einer Vollzeitbeschäftigung zu behandeln, soweit nicht zwingende sachliche Gründe entgegenstehen. bei Beginn des Aufstiegs noch nicht 40 Jahre alt sind, sich in dem von der Bundespolizei geförderten Spitzensport mindestens drei Jahre bewährt haben, den Vorbereitungsdienst für den mittleren Polizeivollzugsdienst in der Bundespolizei mit einem mindestens überdurchschnittlichen Ergebnis abgeschlossen haben und erfolgreich an einem Auswahlverfahren teilgenommen haben.
+2. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten
+
+a) bei Beginn des Aufstiegs noch nicht 40 Jahre alt sind,
+
+b) sich in dem von der Bundespolizei geförderten Spitzensport mindestens drei Jahre bewährt haben,
+
+c) den Vorbereitungsdienst für den mittleren Polizeivollzugsdienst in der Bundespolizei mit einem mindestens überdurchschnittlichen Ergebnis abgeschlossen haben und
+
+d) erfolgreich an einem Auswahlverfahren teilgenommen haben.
+
+Bei der Bemessung der Bewährungszeit sind Zeiten einer Teilzeitbeschäftigung wie Zeiten einer Vollzeitbeschäftigung zu behandeln, soweit nicht zwingende sachliche Gründe entgegenstehen.
 
 (2) Für das Auswahlverfahren gilt § 44 der Bundeslaufbahnverordnung mit der Maßgabe, dass
 
-1. über die Zulassung zum Aufstieg – abweichend von § 44 Absatz 6 der Bundeslaufbahnverordnung – das Bundespolizeipräsidium entscheidet,
+1. über die Zulassung zum Aufstieg – abweichend von § 44 Absatz 7 der Bundeslaufbahnverordnung – das Bundespolizeipräsidium entscheidet,
 
-2. im Fall des § 36 Absatz 4 Satz 8 der Bundeslaufbahnverordnung die Teilnahme am Auswahlverfahren einmal, bei erfolgreicher Teilnahme auch mehrfach wiederholt werden kann.
+2. im Fall des § 44 Absatz 5 Satz 8 der Bundeslaufbahnverordnung die Teilnahme am Auswahlverfahren einmal, bei erfolgreicher Teilnahme auch mehrfach wiederholt werden kann.
 
 (3) Die Aufstiegsausbildung dauert sechs Monate. Sie umfasst eine theoretische und eine praktische Ausbildung. In der theoretischen Ausbildung können Fernlehrmethoden eingesetzt werden.
 
@@ -222,7 +268,17 @@ Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte dürfen an der Verwendungsfo
 
 2. für die Zulassung ein dienstliches Bedürfnis besteht und
 
-3. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten a)bei Beginn des Aufstiegs noch nicht 55 Jahre alt sind,b)sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben,c)sich im Amt der Ersten Polizeihauptkommissarin oder des Ersten Polizeihauptkommissars mindestens drei Jahre bewährt haben,d)in der letzten dienstlichen Beurteilung in ihrer Besoldungsgruppe mindestens mit der Note B 1 beurteilt worden sind unde)erfolgreich an einem Auswahlverfahren teilgenommen haben. bei Beginn des Aufstiegs noch nicht 55 Jahre alt sind, sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben, sich im Amt der Ersten Polizeihauptkommissarin oder des Ersten Polizeihauptkommissars mindestens drei Jahre bewährt haben, in der letzten dienstlichen Beurteilung in ihrer Besoldungsgruppe mindestens mit der Note B 1 beurteilt worden sind und erfolgreich an einem Auswahlverfahren teilgenommen haben.
+3. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten
+
+a) bei Beginn des Aufstiegs noch nicht 55 Jahre alt sind,
+
+b) sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben,
+
+c) sich im Amt der Ersten Polizeihauptkommissarin oder des Ersten Polizeihauptkommissars mindestens drei Jahre bewährt haben,
+
+d) in der letzten dienstlichen Beurteilung in ihrer Besoldungsgruppe mindestens mit der Note B 1 beurteilt worden sind und
+
+e) erfolgreich an einem Auswahlverfahren teilgenommen haben.
 
 (2) Für das Auswahlverfahren gilt § 44 der Bundeslaufbahnverordnung mit der Maßgabe, dass
 
@@ -244,7 +300,21 @@ Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte dürfen an der Verwendungsfo
 
 2. für die Verleihung ein dienstliches Bedürfnis besteht und
 
-3. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten a)bei der Zulassung für die Laufbahn des gehobenen Polizeivollzugsdienstes noch nicht 59 Jahre alt sind,b)sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben,c)sich im Amt der Polizeihauptmeisterin oder des Polizeihauptmeisters mindestens drei Jahre bewährt haben,d)in der letzten dienstlichen Beurteilung in ihrer Besoldungsgruppe mindestens mit der Note B 1 beurteilt worden sind,e)im Rahmen einer Bestenauslese ausgewählt worden sind undf)erfolgreich an einem Feststellungsgespräch teilgenommen haben. bei der Zulassung für die Laufbahn des gehobenen Polizeivollzugsdienstes noch nicht 59 Jahre alt sind, sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben, sich im Amt der Polizeihauptmeisterin oder des Polizeihauptmeisters mindestens drei Jahre bewährt haben, in der letzten dienstlichen Beurteilung in ihrer Besoldungsgruppe mindestens mit der Note B 1 beurteilt worden sind, im Rahmen einer Bestenauslese ausgewählt worden sind und erfolgreich an einem Feststellungsgespräch teilgenommen haben.
+3. die Polizeivollzugsbeamtinnen und Polizeivollzugsbeamten
+
+a) bei der Zulassung für die Laufbahn des gehobenen Polizeivollzugsdienstes noch nicht 59 Jahre alt sind,
+
+b) sich in einer Dienstzeit von mindestens zehn Jahren bewährt haben,
+
+c) sich im Amt der Polizeihauptmeisterin oder des Polizeihauptmeisters mindestens drei Jahre bewährt haben,
+
+d) in der letzten dienstlichen Beurteilung in ihrer Besoldungsgruppe mindestens mit der Note B 1 beurteilt worden sind,
+
+e) im Rahmen einer Bestenauslese ausgewählt worden sind und
+
+f) erfolgreich an einem Feststellungsgespräch teilgenommen haben.
+
+Das Nähere regelt das Bundespolizeipräsidium in ergänzenden Bestimmungen.
 
 (2) Im Feststellungsgespräch wird geprüft, ob die Polizeivollzugsbeamtin oder der Polizeivollzugsbeamte die notwendigen Fachkenntnisse für den vorgesehenen Aufgabenbereich besitzt.
 
@@ -254,6 +324,123 @@ Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte dürfen an der Verwendungsfo
 
 ### Anlage 1 — (zu § 3 Absatz 2)
 
+(Fundstelle: BGBl. I 2011, 2414)
+
 Die in § 3 Absatz 2 aufgeführten Laufbahnen umfassen die nachfolgenden Ämter:
 
-### Anlage 2 — (zu § 12 Absatz 1)
+Mittlerer Polizeivollzugsdienst in der Bundespolizei
+
+| zu der Laufbahn gehörende Ämter: | Amtsbezeichnungen |
+| --- | --- |
+| – Besoldungsgruppe A 7 | Polizeimeisterin/Polizeimeister |
+| – Besoldungsgruppe A 8 | Polizeiobermeisterin/Polizeiobermeister |
+| – Besoldungsgruppe A 9 | Polizeihauptmeisterin/Polizeihauptmeister |
+
+Gehobener Polizeivollzugsdienst in der Bundespolizei
+
+| zu der Laufbahn gehörende Ämter: | Amtsbezeichnungen |
+| --- | --- |
+| – Besoldungsgruppe A 9 | Polizeikommissarin/Polizeikommissar |
+| – Besoldungsgruppe A 10 | Polizeioberkommissarin/Polizeioberkommissar |
+| – Besoldungsgruppe A 11/A 12 | Polizeihauptkommissarin/ Polizeihauptkommissar |
+| – Besoldungsgruppe A 13 | Erste Polizeihauptkommissarin/ Erster Polizeihauptkommissar |
+
+Höherer Polizeivollzugsdienst in der Bundespolizei
+
+| zu der Laufbahn gehörende Ämter: | Amtsbezeichnungen |
+| --- | --- |
+| – Besoldungsgruppe A 13 | Polizeirätin/Polizeirat |
+| – Besoldungsgruppe A 14 | Polizeioberrätin/Polizeioberrat |
+| – Besoldungsgruppe A 15 | Polizeidirektorin/Polizeidirektor |
+| – Besoldungsgruppe A 16 | Leitende Polizeidirektorin/ Leitender Polizeidirektor |
+| – Besoldungsgruppe B | Die Beförderungsämter ergeben sich aus dem Bundesbesoldungsgesetz (Besoldungsordnung B). |
+
+Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte im ärztlichen Dienst
+
+| zu der Laufbahn gehörende Ämter: | Amtsbezeichnungen |
+| --- | --- |
+| – Besoldungsgruppe A 13 | Medizinalrätin in der Bundespolizei/ Medizinalrat in der Bundespolizei |
+| – Besoldungsgruppe A 14 | Medizinaloberrätin in der Bundespolizei/ Medizinaloberrat in der Bundespolizei |
+| – Besoldungsgruppe A 15 | Medizinaldirektorin in der Bundespolizei/ Medizinaldirektor in der Bundespolizei |
+
+Eingangsamt
+
+### Anlage 2 — (zu § 12 Absatz 1) Bildungsvoraussetzungen für besondere Fachverwendungen im Polizeivollzugsdienst in der Bundespolizei
+
+(Fundstelle: BGBl. I 2020, 667 – 669)
+
+|  | Laufbahn | Besondere Fachverwendung | Bildungsvoraussetzungen |  |
+| --- | --- | --- | --- | --- |
+| 1 | Mittlerer Polizeivollzugsdienst | Rettungsassistentin oder Rettungsassistent, Notfallsanitäterin oder Notfallsanitäter | – | Abschluss als Gesundheits- oder Krankenpflegerin oder ‑pfleger oder |
+|  | – | Erlaubnis zum Führen der Berufsbezeichnung „Rettungsassistentin“ oder „Rettungsassistent“ nach dem Rettungsassistentengesetz in der bis zum 31. Dezember 2014 geltenden Fassung oder |  |  |
+|  |  | – | Erlaubnis zum Führen der Berufsbezeichnung „Notfallsanitäterin“ oder „Notfallsanitäter“ nach dem Notfallsanitätergesetz |  |
+|  |  |  | und |  |
+|  |  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |
+| 2 |  | Physiotherapeutin oder Physiotherapeut | Abschluss als Physiotherapeutin oder Physiotherapeut |  |
+|  |  |  | und |  |
+|  |  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |
+| 3 |  | Technische Verwendung im Fachdienst für Informations- und Kommunikationstechnik | – | Meisterprüfung oder Industriemeisterprüfung in Informations- und Kommunikationstechnik oder |
+|  |  | – | Abschluss in einem anerkannten Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung in Informations- und Kommunikationstechnik oder |  |
+|  |  |  | – | Abschluss einer vergleichbaren Ausbildung oder Abschluss einer gleichwertigen Ausbildung im öffentlichen Dienst in Informations- und Kommunikationstechnik |
+|  |  |  | und |  |
+|  |  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |
+| 4 |  | Technische Verwendung im Fachdienst für Polizeitechnik | – | Meister- oder Industriemeisterprüfung in einem metallverarbeitenden Beruf oder |
+|  |  | – | Abschluss in einem anerkannten Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung in einem Metall- oder Elektroberuf oder als Schiffsmechanikerin oder Schiffsmechaniker |  |
+|  |  |  | und |  |
+|  |  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |
+| 5 |  | Technische Verwendung im kriminaltechnischen Dienst | – | Meisterprüfung oder Industriemeisterprüfung in der Kriminaltechnik oder |
+|  |  | – | Abschluss in einem anerkannten Ausbildungsberuf nach dem Berufsbildungsgesetz oder der Handwerksordnung in Kriminaltechnik oder als Schiffsmechanikerin oder Schiffsmechaniker oder |  |
+|  |  |  | – | Abschluss einer gleichwertigen Ausbildung im öffentlichen Dienst in Kriminaltechnik |
+|  |  |  | und |  |
+|  |  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |
+| 6 |  | Nautisches Funktions- personal | Seemännische oder nautische Qualifikation |  |
+|  |  | und |  |  |
+|  |  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |
+| 7 | Gehobener Polizeivollzugsdienst | Pilotin oder Pilot | Lizenz als Berufspilotin oder Berufspilot oder als Verkehrspilotin oder Verkehrspilot nach den geltenden Bestimmungen der Europäischen Union über die Lizenzierung von Pilotinnen und Piloten an Bord von Hubschraubern |  |
+|  | und |  |  |  |
+|  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |  |
+| 8 |  | Flugtechnikerin oder Flugtechniker | Lizenz als Flugtechnikerin oder Flugtechniker an Bord von Hubschraubern bei den Polizeien des Bundes oder der Länder nach der Verordnung über Luftfahrtpersonal |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |
+| 9 |  | Prüferin oder Prüfer von Luftfahrtgerät | Lizenz als Prüferin oder Prüfer von Luftfahrtgerät nach der Verordnung über Luftfahrtpersonal in der jeweils geltenden Fassung |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |
+| 10 |  | Freigabeberechtigtes Personal der Kategorie B oder höherwertig | Lizenz für freigabeberechtigtes Personal nach den geltenden Bestimmungen der Europäischen Union |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |
+| 11 |  | Fachpersonal für die zerstörungsfreie Werkstoffprüfung der Qualifikationsstufe 2 | Erlaubnis zur Durchführung zerstörungsfreier Werkstoffprüfungen nach den geltenden Vorschriften der Europäischen Union |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |
+| 12 |  | Nautisches Funktions- oder Lehrpersonal | Hochschulabschluss im seemännischen oder nautischen Bereich |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |
+| 13 |  | Kommandantin oder Kommandant eines Einsatzschiffs der Bundespolizei, Stellvertreterin oder Stellvertreter der Kommandantin oder des Kommandanten eines Einsatzschiffs der Bundespolizei | Diplom- oder Bachelorabschluss in einem für die Tätigkeit geeigneten Studiengang |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren in diesem Bereich |  |  |
+| 14 |  | Technische Verwendung im Fachdienst für Informations- und Kommunikationstechnik | Diplom- oder Bachelorabschluss in einem für die Tätigkeit geeigneten Studiengang |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |  |
+| 15 |  | Technische Verwendung im Fachdienst für Polizeitechnik | Diplom- oder Bachelorabschluss in einem für die Tätigkeit geeigneten Studiengang |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |  |
+| 16 |  | Technische Verwendung im kriminaltechnischen Dienst | Diplom- oder Bachelorabschluss in einem für die Tätigkeit geeigneten Studiengang |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |  |
+| 17 |  | Führungs-, Funktions- oder Lehrpersonal im polizeiärztlichen Dienst | Diplom- oder Bachelorabschluss in einem Studiengang im Bereich der Gesundheitswissenschaften oder der Medizinpädagogik |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |  |
+| 18 |  | Sportwissenschaftlerin oder Sportwissenschaftler, Diplomsportlehrerin oder Diplomsportlehrer | Diplom- oder Bachelorabschluss in einem Studiengang der Sport- oder Erziehungswissenschaften |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens einem Jahr und sechs Monaten in diesem Bereich |  |  |
+| 19 | Höherer Polizeivollzugsdienst | Technische Verwendung im Fachdienst für Informations- und Kommunikationstechnik | Hochschulabschluss in einem für die Tätigkeit geeigneten Masterstudiengang oder ein gleichwertiger für die Tätigkeit geeigneter Abschluss |  |
+|  | und |  |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren und sechs Monaten in diesem Bereich |  |  |
+| 20 |  | Technische Verwendung im Fachdienst für Polizeitechnik | Hochschulabschluss in einem für die Tätigkeit geeigneten Masterstudiengang oder ein gleichwertiger für die Tätigkeit geeigneter Abschluss |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren und sechs Monaten in diesem Bereich |  |  |
+| 21 |  | Technische Verwendung im kriminaltechnischen Dienst | Hochschulabschluss in einem für die Tätigkeit geeigneten Masterstudiengang oder ein gleichwertiger für die Tätigkeit geeigneter Abschluss |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren und sechs Monaten in diesem Bereich |  |  |
+| 22 |  | Ärztin oder Arzt | Medizinstudium und abgeschlossene Facharztausbildung |  |
+|  |  | und |  |  |
+|  |  | hauptberufliche Tätigkeit von mindestens zwei Jahren und sechs Monaten in diesem Bereich |  |  |

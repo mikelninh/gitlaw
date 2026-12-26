@@ -3,6 +3,7 @@
 **Abkürzung:** KnVAusbauV
 **Ausfertigungsdatum:** 1941-05-19
 **Stand:** Zuletzt geändert durch Art. 22 Nr. 1 G v. 22.12.1983 I 1532
+**Hinweis:** V aufgeh. mit Ausnahme des § 2 Abs. 1 durch Art. 22 Nr. 1 G 63-19 v. 22.12.1983 mWv 1.1.1984
 
 ---
 
@@ -10,8 +11,7 @@
 
 Der Ministerrat für die Reichsverteidigung verordnet mit Gesetzeskraft:
 
-## Abschnitt I: Neuordnung der Krankenversicherung
-der Bergleute
+## Abschnitt I: Neuordnung der Krankenversicherung der Bergleute
 
 ### § 1
 
@@ -35,15 +35,13 @@ der Bergleute
 
 -
 
-## Abschnitt III: Krankenversicherung der
-Rentner
+## Abschnitt III: Krankenversicherung der Rentner
 
 ### § 5
 
 -
 
-## Abschnitt IV: Gemeinschaftshilfe des
-Reichsstocks für Arbeitseinsatz
+## Abschnitt IV: Gemeinschaftshilfe des Reichsstocks für Arbeitseinsatz
 
 ### § 6
 

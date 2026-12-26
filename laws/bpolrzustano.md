@@ -1,5 +1,4 @@
-# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet der
-Rechtsverhältnisse der Polizeivollzugsbeamten des Bundes
+# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet der Rechtsverhältnisse der Polizeivollzugsbeamten des Bundes
 
 **Abkürzung:** BPolRZustAnO
 **Ausfertigungsdatum:** 1968-07-19

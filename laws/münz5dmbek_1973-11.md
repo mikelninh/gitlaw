@@ -1,6 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze "Frankfurter Nationalversammlung 1848 in der
-Paulskirche")
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze "Frankfurter Nationalversammlung 1848 in der Paulskirche")
 
 **Abkürzung:** Münz5DMBek 1973-11
 **Ausfertigungsdatum:** 1973-11-20
@@ -21,12 +19,28 @@ Paulskirche")
 
 (6) Auf der Bildseite zeigt die Münze eine in die Münzfläche hineinkomponierte stark vereinfachte Darstellung des Innenraumes der Paulskirche und in der Mitte die Jahreszahl 1848. Die Umschrift lautet:
 
+"FRANKFURTER NATIONALVERSAMMLUNG".
+
 (7) Die Wertseite ist im Einklang mit der Bildseite gestaltet. Sie zeigt den Bundesadler und die Umschrift
 
+"BUNDESREPUBLIK DEUTSCHLAND . DEUTSCHE MARK".
+
+Unterhalb des Adlers sind die Wertziffer 5 und die in 19 und 73 geteilte Jahreszahl angebracht. Das Münzzeichen "G" der Staatlichen Münze Karlsruhe befindet sich rechts von der Wertziffer unterhalb der Zahl 73.
+
 (8) Der glatte Münzrand trägt die vertiefte Inschrift
+
+"EINIGKEIT RECHT FREIHEIT".
+
+Zwischen den Worten sind Arabesken eingeprägt.
 
 (9) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1973, 1669

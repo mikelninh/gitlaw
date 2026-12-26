@@ -1,5 +1,4 @@
-# Verordnung über Ausnahmen vom Verbot der Beschäftigung von Arbeitnehmern
-an Sonn- und Feiertagen in der Papierindustrie
+# Verordnung über Ausnahmen vom Verbot der Beschäftigung von Arbeitnehmern an Sonn- und Feiertagen in der Papierindustrie
 
 **Abkürzung:** SonntRPapIndAusnV
 **Ausfertigungsdatum:** 1963-07-20
@@ -29,6 +28,8 @@ Auf Grund des § 105d der Gewerbeordnung in Verbindung mit Artikel 129 Abs. 1 de
 
 7. von Papier auf zellstoffintegrierten Papiermaschinen (Verbundmaschinen), wenn das auf der Verbundmaschine hergestellte Papier zu mehr als 75 vom Hundert des Zellstoffeintrags aus eigenerzeugtem Zellstoff besteht.
 
+Als Bahnlänge gilt die Länge der Papierbahn vom Auflauf des Stoffes auf das Sieb bis zum Aufrollapparat, als Arbeitsgeschwindigkeit gilt die Siebgeschwindigkeit.
+
 (2) Die Beschäftigung nach Absatz 1 ist nur mit folgenden Arbeiten und den jeweils zugehörigen Hilfsverrichtungen gestattet, sofern die Arbeiten oder Hilfsverrichtungen nicht auf einen Werktag verlegt werden können:
 
 1. Antransport der Rohmaterialien vom Betriebslager,
@@ -43,9 +44,13 @@ Auf Grund des § 105d der Gewerbeordnung in Verbindung mit Artikel 129 Abs. 1 de
 
 (2) Absatz 1 findet keine Anwendung, wenn Arbeitnehmer an einem Sonn- oder Feiertag nach § 1 an nicht mehr als der Hälfte der Papiermaschinen des Betriebs beschäftigt werden und die in § 10 Abs. 1 Nr. 14 des Arbeitszeitgesetzes zugelassenen Arbeiten zur Reinigung und Instandhaltung
 
-a) während des ganzen Sonn- oder Feiertags an den Papiermaschinen, die an diesem Sonn- oder Feiertag laufen, und
+a) während des ganzen Sonn- oder Feiertags an den Papiermaschinen, die an diesem Sonn- oder Feiertag laufen,
+
+und
 
 b) nach 10 Uhr am Sonn- oder Feiertag an den Papiermaschinen, die an diesem Sonn- oder Feiertag nicht laufen,
+
+nicht vorgenommen werden.
 
 ### § 3
 
@@ -67,7 +72,9 @@ Arbeitnehmer dürfen nach § 1 nur unter den in §§ 4 bis 9 vorgesehenen Beding
 
 Auf Grund eines Tarifvertrags oder, soweit eine solche Regelung nicht besteht, auf Grund einer Betriebsvereinbarung kann
 
-a) die in § 4 Abs. 1 Satz 1 vorgeschriebene Dauer der Ruhezeit für höchstens 5 Sonntage bis auf 16 Stunden verkürzt werden, wenn die Arbeitnehmer an diesen Sonntagen mindestens in der Zeit von 6 bis 22 Uhr von der Arbeit freigestellt werden, oder
+a) die in § 4 Abs. 1 Satz 1 vorgeschriebene Dauer der Ruhezeit für höchstens 5 Sonntage bis auf 16 Stunden verkürzt werden, wenn die Arbeitnehmer an diesen Sonntagen mindestens in der Zeit von 6 bis 22 Uhr von der Arbeit freigestellt werden,
+
+oder
 
 b) die in § 5 Abs. 1 vorgeschriebene Dauer der Arbeitszeit an Sonntagen auf höchstens 12 Stunden verlängert werden.
 
@@ -102,3 +109,5 @@ Wer Arbeitnehmer nach § 1 beschäftigt, hat einen Abdruck dieser Verordnung an 
 (3)
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

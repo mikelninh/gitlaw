@@ -2,6 +2,7 @@
 
 **Abkürzung:** EWKFondsV
 **Ausfertigungsdatum:** 2023-10-11
+**Stand:** Geändert durch Art. 1 V v. 24.11.2026 I Nr. 363
 
 ---
 
@@ -39,9 +40,31 @@ Für die Einwegkunststoffabgabe nach § 12 des Einwegkunststofffondsgesetzes gel
 
 Für das Punktesystem nach § 19 Absatz 1 des Einwegkunststofffondsgesetzes gelten folgende Punktzahlen:
 
-1. für die Leistungen innerorts: a)Reinigungsleistung Strecke 10,0 Punkte pro 1 Kilometer Reinigungsstrecke,b)Sammlungsleistung Papierkorb 1,0 Punkte pro 100 Liter Papierkorbvolumen,c)Reinigungsleistung Fläche 3,0 Punkte pro 1 000 Quadratmeter Reinigungsfläche,d)Reinigungsleistung Sinkkasten 2,4 Punkte pro 1 Sinkkasten,e)Entsorgungsleistung Abfallmenge 31,5 Punkte pro 1 Tonne Abfall,f)Sensibilisierungsleistung 15,8 Punkte pro 1 Mitarbeiterstunde und Reinigungsleistung Strecke 10,0 Punkte pro 1 Kilometer Reinigungsstrecke, Sammlungsleistung Papierkorb 1,0 Punkte pro 100 Liter Papierkorbvolumen, Reinigungsleistung Fläche 3,0 Punkte pro 1 000 Quadratmeter Reinigungsfläche, Reinigungsleistung Sinkkasten 2,4 Punkte pro 1 Sinkkasten, Entsorgungsleistung Abfallmenge 31,5 Punkte pro 1 Tonne Abfall, Sensibilisierungsleistung 15,8 Punkte pro 1 Mitarbeiterstunde und
+1. für die Leistungen innerorts:
 
-2. für die Leistungen außerorts: a)Reinigungsleistung Strecke 7,3 Punkte pro 1 Kilometer Reinigungsstrecke,b)Sammlungsleistung Papierkorb 0,7 Punkte pro 100 Liter Papierkorbvolumen,c)Reinigungsleistung Fläche 2,4 Punkte pro 1 000 Quadratmeter Reinigungsfläche,d)Entsorgungsleistung Abfallmenge 31,5 Punkte pro 1 Tonne Abfall,e)Sensibilisierungsleistung 15,8 Punkte pro 1 Mitarbeiterstunde. Reinigungsleistung Strecke 7,3 Punkte pro 1 Kilometer Reinigungsstrecke, Sammlungsleistung Papierkorb 0,7 Punkte pro 100 Liter Papierkorbvolumen, Reinigungsleistung Fläche 2,4 Punkte pro 1 000 Quadratmeter Reinigungsfläche, Entsorgungsleistung Abfallmenge 31,5 Punkte pro 1 Tonne Abfall, Sensibilisierungsleistung 15,8 Punkte pro 1 Mitarbeiterstunde.
+a) Reinigungsleistung Strecke 10,0 Punkte pro 1 Kilometer Reinigungsstrecke,
+
+b) Sammlungsleistung Papierkorb 1,0 Punkte pro 100 Liter Papierkorbvolumen,
+
+c) Reinigungsleistung Fläche 3,0 Punkte pro 1 000 Quadratmeter Reinigungsfläche,
+
+d) Reinigungsleistung Sinkkasten 2,4 Punkte pro 1 Sinkkasten,
+
+e) Entsorgungsleistung Abfallmenge 31,5 Punkte pro 1 Tonne Abfall,
+
+f) Sensibilisierungsleistung 15,8 Punkte pro 1 Mitarbeiterstunde und
+
+2. für die Leistungen außerorts:
+
+a) Reinigungsleistung Strecke 7,3 Punkte pro 1 Kilometer Reinigungsstrecke,
+
+b) Sammlungsleistung Papierkorb 0,7 Punkte pro 100 Liter Papierkorbvolumen,
+
+c) Reinigungsleistung Fläche 2,4 Punkte pro 1 000 Quadratmeter Reinigungsfläche,
+
+d) Entsorgungsleistung Abfallmenge 31,5 Punkte pro 1 Tonne Abfall,
+
+e) Sensibilisierungsleistung 15,8 Punkte pro 1 Mitarbeiterstunde.
 
 ### § 4 — Inkrafttreten
 

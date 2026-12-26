@@ -1,5 +1,4 @@
-# Gesetz zur abschließenden Erfüllung der verbliebenen Aufgaben der
-Treuhandanstalt
+# Gesetz zur abschließenden Erfüllung der verbliebenen Aufgaben der Treuhandanstalt
 
 **Abkürzung:** TreuhAbschlG
 **Ausfertigungsdatum:** 1994-08-09

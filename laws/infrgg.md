@@ -10,6 +10,8 @@
 
 ### § 1 — Übertragung
 
+(1) Das Bundesministerium für Digitales und Verkehr überträgt die Planung, den Bau, den Betrieb, die Erhaltung, die Finanzierung und die vermögensmäßige Verwaltung von Bundesautobahnen, soweit es sich um Aufgaben des Bundes handelt, zur Ausführung auf eine Gesellschaft privaten Rechts, unbeschadet der Aufgaben, die dem Fernstraßen-Bundesamt nach § 2 des Fernstraßen-Bundesamt-Errichtungsgesetzes obliegen, nach Maßgabe der folgenden Vorschriften.
+
 (2) Die Gesellschaft steht im unveräußerlichen Eigentum des Bundes. Eine unmittelbare oder mittelbare Beteiligung Dritter an der Gesellschaft und deren Tochtergesellschaften ist ausgeschlossen. Eine Übertragung von Schulden des Bundes oder von Dritten auf die Gesellschaft erfolgt nicht.
 
 (3) Soweit nach Artikel 90 Absatz 4 oder Artikel 143e Absatz 2 des Grundgesetzes auf Antrag eines Landes Bundesstraßen, soweit sie im Gebiet dieses Landes liegen, vom Bund in Bundesverwaltung übernommen werden, gilt dieses Gesetz auch für diese Bundesstraßen. Die Aufgaben des Fernstraßen-Bundesamtes nach § 2 des Fernstraßen-Bundesamt-Errichtungsgesetzes erweitern sich im Falle des Satzes 1 auf die Bundesstraßen, für die dem Bund die Verwaltung zusteht.
@@ -47,6 +49,8 @@ In der Gesellschafterversammlung der Gesellschaft wird der Bund durch das Bundes
 1. die Befugnis übertragen, Anordnungen zur Annahme oder Leistung von Zahlungen nach § 70 der Bundeshaushaltsordnung zu erteilen, die von den Bundeskassen ausgeführt werden, und
 
 2. zur Erfüllung der Aufgaben außerdem die Wahrnehmung des Zahlungsverkehrs als der für Zahlungen zuständigen Stelle übertragen.
+
+Die notwendigen Bestimmungen der Bundeshaushaltsordnung und die dazu erlassenen Ausführungsbestimmungen sind entsprechend anzuwenden. Das Nähere wird im Einvernehmen mit dem Bundesministerium der Finanzen bestimmt.
 
 (5) Zur Ausführung der Aufgaben des Bundes nach § 1 Absatz 1 führt die Gesellschaft privaten Rechts mit Genehmigung des Fernstraßen-Bundesamtes ein Siegel (kleines Bundessiegel). Die Genehmigung des Fernstraßen-Bundesamtes kann mit Bedingungen, Auflagen und unter dem Vorbehalt des Widerrufs erteilt werden.
 

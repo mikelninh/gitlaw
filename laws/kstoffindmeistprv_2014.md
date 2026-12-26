@@ -3,6 +3,7 @@
 **Abkürzung:** KStoffIndMeistPrV 2014
 **Ausfertigungsdatum:** 2014-05-13
 **Stand:** Geändert durch Art. 71 V v. 9.12.2019 I 2153
+**Hinweis:** Ersetzt V 806-21-7-27 v. 27.6.1984 I 847 (KStoffIndMeistPrV)
 
 ---
 
@@ -166,9 +167,25 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (2) Der Handlungsbereich „Technik“ enthält:
 
-1. die Wahlpflichtqualifikationsschwerpunkte: a)Bearbeitungstechnik,b)Verarbeitungstechnik,c)Kautschuktechnik oderd)Faserverbundtechnik, Bearbeitungstechnik, Verarbeitungstechnik, Kautschuktechnik oder Faserverbundtechnik, wobei die zu prüfende Person einen der genannten Wahlpflichtqualifikationsschwerpunkte bestimmt, in dem geprüft werden soll;
+1. die Wahlpflichtqualifikationsschwerpunkte:
 
-2. die Qualifikationsschwerpunkte: a)Betriebstechnik,b)Werkstoffe undc)Produktionsprozesse. Betriebstechnik, Werkstoffe und Produktionsprozesse.
+a) Bearbeitungstechnik,
+
+b) Verarbeitungstechnik,
+
+c) Kautschuktechnik oder
+
+d) Faserverbundtechnik,
+
+wobei die zu prüfende Person einen der genannten Wahlpflichtqualifikationsschwerpunkte bestimmt, in dem geprüft werden soll;
+
+2. die Qualifikationsschwerpunkte:
+
+a) Betriebstechnik,
+
+b) Werkstoffe und
+
+c) Produktionsprozesse.
 
 (3) Der Handlungsbereich „Organisation“ enthält die Qualifikationsschwerpunkte:
 
@@ -190,35 +207,219 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 (6) In der Situationsaufgabe aus dem Handlungsbereich „Technik“ soll einer der vier Wahlpflichtqualifikationsschwerpunkte „Bearbeitungstechnik“, „Verarbeitungstechnik“, „Kautschuktechnik“ oder „Faserverbundtechnik“ den Kern bilden. Weiterhin ist der Qualifikationsschwerpunkt „Betriebstechnik“ einzubeziehen. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche „Organisation“ sowie „Führung und Personal“ integrativ mitberücksichtigen. Die Qualifikationsschwerpunkte „Werkstoffe“ und „Produktionsprozesse“ sollen in die Situationsaufgaben aus den Handlungsbereichen „Organisation“ sowie „Führung und Personal“ integriert werden. Für die Wahlpflichtqualifikationsschwerpunkte und die Qualifikationsschwerpunkte des Handlungsbereichs „Technik“ bestehen folgende Vorgaben:
 
-1. Im Wahlpflichtqualifikationsschwerpunkt „Bearbeitungstechnik“ soll die Fähigkeit nachgewiesen werden, Bearbeitungsverfahren und -prozesse zur Herstellung von Bauteilen oder Fenster-, Tür- und Fassadenelementen bewerten und optimieren zu können; hierzu gehört, die Einhaltung der einschlägigen Normen sicherzustellen; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Auswählen, Beurteilen und Optimieren von Bearbeitungsverfahren, insbesondere Schweißen, Kleben, Umformen, spanende Bearbeitung, Verstärken von Bauteilen, Auskleiden, Montieren, Demontieren und Nachbearbeiten,b)Optimieren der Bearbeitungsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben,c)Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Werkstoff und Bearbeitungsverfahren,d)Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,e)Beurteilen von Auswirkungen auf den Bearbeitungsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,f)Ermitteln von Ursachen im Störungsfall und Einleiten von Maßnahmen,g)Beurteilen von Vor- und Nachbehandlungsarbeitsgängen sowie von Verfahren zur Veredelung der Bauteile,h)Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme; Auswählen, Beurteilen und Optimieren von Bearbeitungsverfahren, insbesondere Schweißen, Kleben, Umformen, spanende Bearbeitung, Verstärken von Bauteilen, Auskleiden, Montieren, Demontieren und Nachbearbeiten, Optimieren der Bearbeitungsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben, Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Werkstoff und Bearbeitungsverfahren, Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten, Beurteilen von Auswirkungen auf den Bearbeitungsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel, Ermitteln von Ursachen im Störungsfall und Einleiten von Maßnahmen, Beurteilen von Vor- und Nachbehandlungsarbeitsgängen sowie von Verfahren zur Veredelung der Bauteile, Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+1. Im Wahlpflichtqualifikationsschwerpunkt „Bearbeitungstechnik“ soll die Fähigkeit nachgewiesen werden, Bearbeitungsverfahren und -prozesse zur Herstellung von Bauteilen oder Fenster-, Tür- und Fassadenelementen bewerten und optimieren zu können; hierzu gehört, die Einhaltung der einschlägigen Normen sicherzustellen; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Wahlpflichtqualifikationsschwerpunkt „Verarbeitungstechnik“ soll die Fähigkeit nachgewiesen werden, kontinuierliche und diskontinuierliche Verarbeitungsverfahren für Thermoplaste und Duromere, deren Vor- und Nachbehandlung sowie verfahrensspezifische Prüfsysteme bewerten und optimieren zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Auswählen und Beurteilen diskontinuierlicher Verarbeitungsverfahren wie Spritzgießen und -blasen, Pressen, Schäumen und Thermoformen,b)Auswählen und Beurteilen kontinuierlicher Verarbeitungsverfahren wie Extrudieren, Kalandrieren, Schäumen und Extrusionsblasformen,c)Optimieren von Produktionsprozessen unter Einhaltung qualitativer und quantitativer Vorgaben,d)Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Polymer und Verarbeitungsverfahren,e)Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,f)Zuordnen von Werkzeugen für Ein- und Mehrkomponentenverfahren sowie Sonderverfahren unter Berücksichtigung von Funktion, Aufbau und Kopplung von Werkzeugen,g)Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,h)Ermitteln der Ursachen im Störungsfall und Einleiten von Maßnahmen,i)Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für kontinuierliche und diskontinuierliche Verfahren sowie von Sonderverfahren zur weiteren Veredlung der Produkte,j)Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme; Auswählen und Beurteilen diskontinuierlicher Verarbeitungsverfahren wie Spritzgießen und -blasen, Pressen, Schäumen und Thermoformen, Auswählen und Beurteilen kontinuierlicher Verarbeitungsverfahren wie Extrudieren, Kalandrieren, Schäumen und Extrusionsblasformen, Optimieren von Produktionsprozessen unter Einhaltung qualitativer und quantitativer Vorgaben, Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Polymer und Verarbeitungsverfahren, Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten, Zuordnen von Werkzeugen für Ein- und Mehrkomponentenverfahren sowie Sonderverfahren unter Berücksichtigung von Funktion, Aufbau und Kopplung von Werkzeugen, Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel, Ermitteln der Ursachen im Störungsfall und Einleiten von Maßnahmen, Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für kontinuierliche und diskontinuierliche Verfahren sowie von Sonderverfahren zur weiteren Veredlung der Produkte, Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+a) Auswählen, Beurteilen und Optimieren von Bearbeitungsverfahren, insbesondere Schweißen, Kleben, Umformen, spanende Bearbeitung, Verstärken von Bauteilen, Auskleiden, Montieren, Demontieren und Nachbearbeiten,
 
-3. im Wahlpflichtqualifikationsschwerpunkt „Kautschuktechnik“ soll die Fähigkeit nachgewiesen werden, den Aufbau von Kautschukmischungen und deren Herstellungs- und Verarbeitungsverfahren einschließlich der Werkzeuge bewerten und optimieren zu können; dazu gehört, den Einsatz von Kautschukmischungen in Elastomerartikeln und in Verbundbauteilen, deren Vor- und Nachbehandlung sowie verfahrensspezifische Prüfsysteme beurteilen und optimieren zu können; weiterhin soll die Fähigkeit nachgewiesen werden, an der Auslegung von Fertigungsanlagen mitwirken zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Auswählen und Beurteilen von Mischverfahren unter Einsatz von Walzen, Innenmischern und Knetern, Extrudern und Rührern,b)Auswählen und Beurteilen von maschinellen und manuellen Formgebungsverfahren für Kautschukmischungen, wie Kalandrieren, Pressen, Extrudieren, Gießen, Tauchen und Wickeln sowie ihrer Verwendung für Verbundwerkstoffe, insbesondere mit Fasern, Geweben, Metallen und Thermoplasten,c)Auswählen und Beurteilen von kontinuierlichen und diskontinuierlichen Vulkanisationsverfahren für Kautschukmischungen,d)Optimieren der Produktionsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben,e)Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Elastomer und Verarbeitungsverfahren,f)Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,g)Zuordnen von Werkzeugen für Verfahren und Produkte aus einer oder mehreren Komponenten unter Berücksichtigung von Funktion, Aufbau und Kopplung von Werkzeugen,h)Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,i)Ermitteln von Ursachen im Störungsfall und Einleiten von Maßnahmen,j)Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für Elastomerartikel sowie von Verfahren zur Veredlung der Produkte,k)Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme; Auswählen und Beurteilen von Mischverfahren unter Einsatz von Walzen, Innenmischern und Knetern, Extrudern und Rührern, Auswählen und Beurteilen von maschinellen und manuellen Formgebungsverfahren für Kautschukmischungen, wie Kalandrieren, Pressen, Extrudieren, Gießen, Tauchen und Wickeln sowie ihrer Verwendung für Verbundwerkstoffe, insbesondere mit Fasern, Geweben, Metallen und Thermoplasten, Auswählen und Beurteilen von kontinuierlichen und diskontinuierlichen Vulkanisationsverfahren für Kautschukmischungen, Optimieren der Produktionsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben, Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Elastomer und Verarbeitungsverfahren, Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten, Zuordnen von Werkzeugen für Verfahren und Produkte aus einer oder mehreren Komponenten unter Berücksichtigung von Funktion, Aufbau und Kopplung von Werkzeugen, Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel, Ermitteln von Ursachen im Störungsfall und Einleiten von Maßnahmen, Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für Elastomerartikel sowie von Verfahren zur Veredlung der Produkte, Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+b) Optimieren der Bearbeitungsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben,
 
-4. im Wahlpflichtqualifikationsschwerpunkt „Faserverbundtechnik“ soll die Fähigkeit nachgewiesen werden, die verschiedenen Faser- und Matrixwerkstoffe sowie die Verarbeitungsverfahren auswählen und beurteilen zu können; dazu gehört, die Produktionsprozesse optimieren, die Vor- und Nachbehandlung beurteilen sowie verfahrensspezifische Prüfsysteme optimieren und überwachen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Auswählen und Beurteilen unterschiedlicher Faser- und Matrixwerkstoffe, einschließlich solcher biogener Herkunft, auf Basis des Lege- oder Laminierplans unter Berücksichtigung der Aushärtungsreaktionen, der Verfahrensführung und des Umgangs mit reaktiven Arbeitsstoffen,b)Auswählen und Beurteilen von kontinuierlichen und diskontinuierlichen Formgebungsverfahren, insbesondere Extrudieren, Spritzgießen, Faserspritzen, Faserwickeln, Strangziehen, Schleudergießen, Sheet Moulding, Bulk Moulding, Handlaminieren, Pressen, Spritzpressen und Vakuuminjektion,c)Durchführen, Überwachen und Optimieren von Aushärtungsvorgängen und thermischen Nachbehandlungen,d)Optimieren der Produktionsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben, insbesondere unter Berücksichtigung der Reduzierung des Abfalls,e)Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Polymer und Verarbeitungsverfahren,f)Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,g)Ermitteln der Ursachen im Störungsfall und Einleiten von Maßnahmen,h)Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,i)Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für Faserverbundbauteile sowie von Verfahren zur weiteren Veredelung und Reparatur der Produkte,j)Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme; Auswählen und Beurteilen unterschiedlicher Faser- und Matrixwerkstoffe, einschließlich solcher biogener Herkunft, auf Basis des Lege- oder Laminierplans unter Berücksichtigung der Aushärtungsreaktionen, der Verfahrensführung und des Umgangs mit reaktiven Arbeitsstoffen, Auswählen und Beurteilen von kontinuierlichen und diskontinuierlichen Formgebungsverfahren, insbesondere Extrudieren, Spritzgießen, Faserspritzen, Faserwickeln, Strangziehen, Schleudergießen, Sheet Moulding, Bulk Moulding, Handlaminieren, Pressen, Spritzpressen und Vakuuminjektion, Durchführen, Überwachen und Optimieren von Aushärtungsvorgängen und thermischen Nachbehandlungen, Optimieren der Produktionsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben, insbesondere unter Berücksichtigung der Reduzierung des Abfalls, Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Polymer und Verarbeitungsverfahren, Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten, Ermitteln der Ursachen im Störungsfall und Einleiten von Maßnahmen, Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel, Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für Faserverbundbauteile sowie von Verfahren zur weiteren Veredelung und Reparatur der Produkte, Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+c) Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Werkstoff und Bearbeitungsverfahren,
 
-5. im Qualifikationsschwerpunkt „Betriebstechnik“ soll die Fähigkeit nachgewiesen werden, die technischen Anlagen und Einrichtungen funktionsgerecht einsetzen, sowie die Energieversorgung unter Berücksichtigung der Energieeffizienz im Betrieb sicherstellen zu können; dazu gehört, Aufträge zur Installation von Maschinen, Produktionsanlagen, Anlagen der Ver- und Entsorgung sowie von Systemen zum Transport und zur Lagerung zu veranlassen; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Auswählen, Festlegen und Erhalten der Funktion von Kraft- und Arbeitsmaschinen, Aggregaten sowie Hebe-, Transport- und Fördermitteln,b)Mitwirken bei der Sicherstellung der Energieversorgung,c)Mitwirken bei der kontinuierlichen Steigerung der Energieeffizienz von Maschinen, Geräten und Anlagen,d)Mitwirken bei Aufstellung und Inbetriebnahme von Maschinen und Anlagen, insbesondere unter Beachtung von sicherheitstechnischen und anlagenspezifischen Vorschriften,e)Erhalten der Funktionsfähigkeit und Überwachen von Steuerungs- und Regelungssystemen,f)Veranlassen von Maßnahmen zur Lagerung von Werk- und Hilfsstoffen sowie von Produkten; Auswählen, Festlegen und Erhalten der Funktion von Kraft- und Arbeitsmaschinen, Aggregaten sowie Hebe-, Transport- und Fördermitteln, Mitwirken bei der Sicherstellung der Energieversorgung, Mitwirken bei der kontinuierlichen Steigerung der Energieeffizienz von Maschinen, Geräten und Anlagen, Mitwirken bei Aufstellung und Inbetriebnahme von Maschinen und Anlagen, insbesondere unter Beachtung von sicherheitstechnischen und anlagenspezifischen Vorschriften, Erhalten der Funktionsfähigkeit und Überwachen von Steuerungs- und Regelungssystemen, Veranlassen von Maßnahmen zur Lagerung von Werk- und Hilfsstoffen sowie von Produkten;
+d) Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,
 
-6. im Qualifikationsschwerpunkt „Werkstoffe“ soll die Fähigkeit nachgewiesen werden, die Mischung sowie die Vor- und Nachbehandlung von Werk- und Hilfsstoffen planen, organisieren und überwachen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Erkennen und Einleiten materialspezifischer Vor- und Nachbehandlungsmaßnahmen von Werk- und Hilfsstoffen,b)Beurteilen von Auswirkungen der Werk- und Hilfsstoffe auf Be- und Verarbeitungsprozesse,c)Beachten von spezifischen Eigenschaften und Anforderungen bei Werkstoffpaarungen,d)Beachten von spezifischen Eigenschaften und Anforderungen an Festigkeitsträger,e)Auswählen und Nutzen von Möglichkeiten des Recyclings für Werk- und Hilfsstoffe unter Berücksichtigung der qualitätsrelevanten Eigenschaften sowie wirtschaftlicher Aspekte; Erkennen und Einleiten materialspezifischer Vor- und Nachbehandlungsmaßnahmen von Werk- und Hilfsstoffen, Beurteilen von Auswirkungen der Werk- und Hilfsstoffe auf Be- und Verarbeitungsprozesse, Beachten von spezifischen Eigenschaften und Anforderungen bei Werkstoffpaarungen, Beachten von spezifischen Eigenschaften und Anforderungen an Festigkeitsträger, Auswählen und Nutzen von Möglichkeiten des Recyclings für Werk- und Hilfsstoffe unter Berücksichtigung der qualitätsrelevanten Eigenschaften sowie wirtschaftlicher Aspekte;
+e) Beurteilen von Auswirkungen auf den Bearbeitungsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,
 
-7. im Qualifikationsschwerpunkt „Produktionsprozesse“ soll die Fähigkeit nachgewiesen werden, fertigungs- und verfahrenstechnische Prozesse zur Herstellung und Veränderung von Produkten planen, organisieren und überwachen sowie Instandhaltungsvorgaben umsetzen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Analysieren und Planen von Fertigungsaufträgen und Festlegen der Betriebsmittel sowie Werk- und Hilfsstoffe,b)Auswählen von werkstoffspezifischen Be- und Verarbeitungsverfahren,c)Einleiten, Steuern und Überwachen von Produktionsprozessen unter Einhaltung qualitativer und quantitativer Anforderungen,d)Umsetzen von Instandhaltungsvorgaben,e)Planen und Überwachen des Einsatzes von Automatisierungssystemen einschließlich der Handhabungs- und Fördersysteme,f)Einsetzen von Steuerungs- und Regelungssystemen zur Prozessoptimierung,g)Bewerten des Einsatzes von Mess- und Prüfmitteln. Analysieren und Planen von Fertigungsaufträgen und Festlegen der Betriebsmittel sowie Werk- und Hilfsstoffe, Auswählen von werkstoffspezifischen Be- und Verarbeitungsverfahren, Einleiten, Steuern und Überwachen von Produktionsprozessen unter Einhaltung qualitativer und quantitativer Anforderungen, Umsetzen von Instandhaltungsvorgaben, Planen und Überwachen des Einsatzes von Automatisierungssystemen einschließlich der Handhabungs- und Fördersysteme, Einsetzen von Steuerungs- und Regelungssystemen zur Prozessoptimierung, Bewerten des Einsatzes von Mess- und Prüfmitteln.
+f) Ermitteln von Ursachen im Störungsfall und Einleiten von Maßnahmen,
+
+g) Beurteilen von Vor- und Nachbehandlungsarbeitsgängen sowie von Verfahren zur Veredelung der Bauteile,
+
+h) Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+
+2. im Wahlpflichtqualifikationsschwerpunkt „Verarbeitungstechnik“ soll die Fähigkeit nachgewiesen werden, kontinuierliche und diskontinuierliche Verarbeitungsverfahren für Thermoplaste und Duromere, deren Vor- und Nachbehandlung sowie verfahrensspezifische Prüfsysteme bewerten und optimieren zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Auswählen und Beurteilen diskontinuierlicher Verarbeitungsverfahren wie Spritzgießen und -blasen, Pressen, Schäumen und Thermoformen,
+
+b) Auswählen und Beurteilen kontinuierlicher Verarbeitungsverfahren wie Extrudieren, Kalandrieren, Schäumen und Extrusionsblasformen,
+
+c) Optimieren von Produktionsprozessen unter Einhaltung qualitativer und quantitativer Vorgaben,
+
+d) Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Polymer und Verarbeitungsverfahren,
+
+e) Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,
+
+f) Zuordnen von Werkzeugen für Ein- und Mehrkomponentenverfahren sowie Sonderverfahren unter Berücksichtigung von Funktion, Aufbau und Kopplung von Werkzeugen,
+
+g) Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,
+
+h) Ermitteln der Ursachen im Störungsfall und Einleiten von Maßnahmen,
+
+i) Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für kontinuierliche und diskontinuierliche Verfahren sowie von Sonderverfahren zur weiteren Veredlung der Produkte,
+
+j) Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+
+3. im Wahlpflichtqualifikationsschwerpunkt „Kautschuktechnik“ soll die Fähigkeit nachgewiesen werden, den Aufbau von Kautschukmischungen und deren Herstellungs- und Verarbeitungsverfahren einschließlich der Werkzeuge bewerten und optimieren zu können; dazu gehört, den Einsatz von Kautschukmischungen in Elastomerartikeln und in Verbundbauteilen, deren Vor- und Nachbehandlung sowie verfahrensspezifische Prüfsysteme beurteilen und optimieren zu können; weiterhin soll die Fähigkeit nachgewiesen werden, an der Auslegung von Fertigungsanlagen mitwirken zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Auswählen und Beurteilen von Mischverfahren unter Einsatz von Walzen, Innenmischern und Knetern, Extrudern und Rührern,
+
+b) Auswählen und Beurteilen von maschinellen und manuellen Formgebungsverfahren für Kautschukmischungen, wie Kalandrieren, Pressen, Extrudieren, Gießen, Tauchen und Wickeln sowie ihrer Verwendung für Verbundwerkstoffe, insbesondere mit Fasern, Geweben, Metallen und Thermoplasten,
+
+c) Auswählen und Beurteilen von kontinuierlichen und diskontinuierlichen Vulkanisationsverfahren für Kautschukmischungen,
+
+d) Optimieren der Produktionsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben,
+
+e) Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Elastomer und Verarbeitungsverfahren,
+
+f) Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,
+
+g) Zuordnen von Werkzeugen für Verfahren und Produkte aus einer oder mehreren Komponenten unter Berücksichtigung von Funktion, Aufbau und Kopplung von Werkzeugen,
+
+h) Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,
+
+i) Ermitteln von Ursachen im Störungsfall und Einleiten von Maßnahmen,
+
+j) Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für Elastomerartikel sowie von Verfahren zur Veredlung der Produkte,
+
+k) Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+
+4. im Wahlpflichtqualifikationsschwerpunkt „Faserverbundtechnik“ soll die Fähigkeit nachgewiesen werden, die verschiedenen Faser- und Matrixwerkstoffe sowie die Verarbeitungsverfahren auswählen und beurteilen zu können; dazu gehört, die Produktionsprozesse optimieren, die Vor- und Nachbehandlung beurteilen sowie verfahrensspezifische Prüfsysteme optimieren und überwachen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Auswählen und Beurteilen unterschiedlicher Faser- und Matrixwerkstoffe, einschließlich solcher biogener Herkunft, auf Basis des Lege- oder Laminierplans unter Berücksichtigung der Aushärtungsreaktionen, der Verfahrensführung und des Umgangs mit reaktiven Arbeitsstoffen,
+
+b) Auswählen und Beurteilen von kontinuierlichen und diskontinuierlichen Formgebungsverfahren, insbesondere Extrudieren, Spritzgießen, Faserspritzen, Faserwickeln, Strangziehen, Schleudergießen, Sheet Moulding, Bulk Moulding, Handlaminieren, Pressen, Spritzpressen und Vakuuminjektion,
+
+c) Durchführen, Überwachen und Optimieren von Aushärtungsvorgängen und thermischen Nachbehandlungen,
+
+d) Optimieren der Produktionsprozesse unter Einhaltung qualitativer und quantitativer Vorgaben, insbesondere unter Berücksichtigung der Reduzierung des Abfalls,
+
+e) Optimieren von Maschinen- und Prozessparametern unter Berücksichtigung der Zusammenhänge zwischen Polymer und Verarbeitungsverfahren,
+
+f) Mitwirken bei der Auswahl zur Beschaffung von neuen Maschinen, Apparaten, technischen Hilfseinrichtungen, Werkzeugen und Werkstoffen unter Beachtung von technischen und wirtschaftlichen Gesichtspunkten,
+
+g) Ermitteln der Ursachen im Störungsfall und Einleiten von Maßnahmen,
+
+h) Beurteilen von Auswirkungen auf den Produktionsprozess beim Einsatz neuer Werkstoffe, Verfahren und Betriebsmittel,
+
+i) Beurteilen von Vor- und Nachbehandlungsarbeitsgängen für Faserverbundbauteile sowie von Verfahren zur weiteren Veredelung und Reparatur der Produkte,
+
+j) Planen, Optimieren und Überwachen verfahrensspezifischer, fertigungsbegleitender qualitätssichernder Mess- und Prüfsysteme;
+
+5. im Qualifikationsschwerpunkt „Betriebstechnik“ soll die Fähigkeit nachgewiesen werden, die technischen Anlagen und Einrichtungen funktionsgerecht einsetzen, sowie die Energieversorgung unter Berücksichtigung der Energieeffizienz im Betrieb sicherstellen zu können; dazu gehört, Aufträge zur Installation von Maschinen, Produktionsanlagen, Anlagen der Ver- und Entsorgung sowie von Systemen zum Transport und zur Lagerung zu veranlassen; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Auswählen, Festlegen und Erhalten der Funktion von Kraft- und Arbeitsmaschinen, Aggregaten sowie Hebe-, Transport- und Fördermitteln,
+
+b) Mitwirken bei der Sicherstellung der Energieversorgung,
+
+c) Mitwirken bei der kontinuierlichen Steigerung der Energieeffizienz von Maschinen, Geräten und Anlagen,
+
+d) Mitwirken bei Aufstellung und Inbetriebnahme von Maschinen und Anlagen, insbesondere unter Beachtung von sicherheitstechnischen und anlagenspezifischen Vorschriften,
+
+e) Erhalten der Funktionsfähigkeit und Überwachen von Steuerungs- und Regelungssystemen,
+
+f) Veranlassen von Maßnahmen zur Lagerung von Werk- und Hilfsstoffen sowie von Produkten;
+
+6. im Qualifikationsschwerpunkt „Werkstoffe“ soll die Fähigkeit nachgewiesen werden, die Mischung sowie die Vor- und Nachbehandlung von Werk- und Hilfsstoffen planen, organisieren und überwachen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Erkennen und Einleiten materialspezifischer Vor- und Nachbehandlungsmaßnahmen von Werk- und Hilfsstoffen,
+
+b) Beurteilen von Auswirkungen der Werk- und Hilfsstoffe auf Be- und Verarbeitungsprozesse,
+
+c) Beachten von spezifischen Eigenschaften und Anforderungen bei Werkstoffpaarungen,
+
+d) Beachten von spezifischen Eigenschaften und Anforderungen an Festigkeitsträger,
+
+e) Auswählen und Nutzen von Möglichkeiten des Recyclings für Werk- und Hilfsstoffe unter Berücksichtigung der qualitätsrelevanten Eigenschaften sowie wirtschaftlicher Aspekte;
+
+7. im Qualifikationsschwerpunkt „Produktionsprozesse“ soll die Fähigkeit nachgewiesen werden, fertigungs- und verfahrenstechnische Prozesse zur Herstellung und Veränderung von Produkten planen, organisieren und überwachen sowie Instandhaltungsvorgaben umsetzen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Analysieren und Planen von Fertigungsaufträgen und Festlegen der Betriebsmittel sowie Werk- und Hilfsstoffe,
+
+b) Auswählen von werkstoffspezifischen Be- und Verarbeitungsverfahren,
+
+c) Einleiten, Steuern und Überwachen von Produktionsprozessen unter Einhaltung qualitativer und quantitativer Anforderungen,
+
+d) Umsetzen von Instandhaltungsvorgaben,
+
+e) Planen und Überwachen des Einsatzes von Automatisierungssystemen einschließlich der Handhabungs- und Fördersysteme,
+
+f) Einsetzen von Steuerungs- und Regelungssystemen zur Prozessoptimierung,
+
+g) Bewerten des Einsatzes von Mess- und Prüfmitteln.
 
 (7) In der Situationsaufgabe aus dem Handlungsbereich „Organisation“ sollen mindestens zwei seiner Qualifikationsschwerpunkte den Kern bilden. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten „Betriebstechnik“, „Werkstoffe“ und „Produktionsprozesse“ des Handlungsbereichs „Technik“ sowie Qualifikationsinhalte der Qualifikationsschwerpunkte des Handlungsbereichs „Führung und Personal“ integrativ mitberücksichtigen. Im Einzelnen kann die Situationsaufgabe Qualifikationsinhalte aus dem Handlungsbereich „Organisation“ mit den Qualifikationsschwerpunkten nach den folgenden Nummern 1 bis 3 umfassen:
 
-1. Im Qualifikationsschwerpunkt „Betriebliches Kostenwesen“ soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren erfassen und beurteilen zu können; dazu gehört, Möglichkeiten der Kostenbeeinflussung aufzeigen und Maßnahmen zum kostenbewussten Handeln planen, organisieren, einleiten und überwachen zu können; ferner soll die Fähigkeit nachgewiesen werden, Kalkulationsverfahren und Methoden der Zeitwirtschaft anwenden und organisatorische sowie personelle Maßnahmen auch in ihrer Bedeutung als Kostenfaktoren beurteilen und berücksichtigen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Planen, Erfassen, Analysieren und Bewerten der Kosten nach vorgegebenen Plandaten,b)Überwachen und Einhalten des zugeteilten Budgets,c)Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Fertigungskonzepte und bedarfsgerechter Lagerwirtschaft,d)Beeinflussen des Kostenbewusstseins der Mitarbeiter bei unterschiedlichen Formen der Arbeitsorganisation,e)Erstellen und Auswerten der Betriebsabrechnung durch die Kostenarten-, Kostenstellen- und Kostenträgerrechnung,f)Anwenden der Kalkulationsverfahren einschließlich der Deckungsbeitragsrechnung,g)Anwenden von Methoden der Zeitwirtschaft; Planen, Erfassen, Analysieren und Bewerten der Kosten nach vorgegebenen Plandaten, Überwachen und Einhalten des zugeteilten Budgets, Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Fertigungskonzepte und bedarfsgerechter Lagerwirtschaft, Beeinflussen des Kostenbewusstseins der Mitarbeiter bei unterschiedlichen Formen der Arbeitsorganisation, Erstellen und Auswerten der Betriebsabrechnung durch die Kostenarten-, Kostenstellen- und Kostenträgerrechnung, Anwenden der Kalkulationsverfahren einschließlich der Deckungsbeitragsrechnung, Anwenden von Methoden der Zeitwirtschaft;
+1. Im Qualifikationsschwerpunkt „Betriebliches Kostenwesen“ soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren erfassen und beurteilen zu können; dazu gehört, Möglichkeiten der Kostenbeeinflussung aufzeigen und Maßnahmen zum kostenbewussten Handeln planen, organisieren, einleiten und überwachen zu können; ferner soll die Fähigkeit nachgewiesen werden, Kalkulationsverfahren und Methoden der Zeitwirtschaft anwenden und organisatorische sowie personelle Maßnahmen auch in ihrer Bedeutung als Kostenfaktoren beurteilen und berücksichtigen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Planungs-, Steuerungs- und Kommunikationssysteme“ soll die Fähigkeit nachgewiesen werden, die Bedeutung von Planungs-, Steuerungs- und Kommunikationssystemen erkennen und anforderungsgerecht auswählen sowie entsprechende Systeme zur Überwachung von Planungszielen und Prozessen anwenden zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Optimieren von Aufbau- und Ablaufstrukturen und Aktualisieren der Stammdaten für diese Systeme,b)Erstellen, Anpassen und Umsetzen von Produktions-, Mengen-, Termin- und Kapazitätsplanungen,c)Anwenden der Systeme für die Arbeitsablaufplanung, Materialflussgestaltung, Produktionsprogrammplanung und Auftragsdisposition einschließlich der dazugehörenden Zeit- und Datenermittlung,d)Anwenden von Informations- und Kommunikationssystemen,e)Anwenden von Logistiksystemen, insbesondere im Rahmen der Produkt- und Materialdisposition; Optimieren von Aufbau- und Ablaufstrukturen und Aktualisieren der Stammdaten für diese Systeme, Erstellen, Anpassen und Umsetzen von Produktions-, Mengen-, Termin- und Kapazitätsplanungen, Anwenden der Systeme für die Arbeitsablaufplanung, Materialflussgestaltung, Produktionsprogrammplanung und Auftragsdisposition einschließlich der dazugehörenden Zeit- und Datenermittlung, Anwenden von Informations- und Kommunikationssystemen, Anwenden von Logistiksystemen, insbesondere im Rahmen der Produkt- und Materialdisposition;
+a) Planen, Erfassen, Analysieren und Bewerten der Kosten nach vorgegebenen Plandaten,
 
-3. im Qualifikationsschwerpunkt „Arbeits-, Umwelt- und Gesundheitsschutz“ soll die Fähigkeit nachgewiesen werden, einschlägige Gesetze, Vorschriften und Bestimmungen in ihrer Bedeutung erkennen und ihre Einhaltung sicherstellen zu können; dazu gehört in der Lage zu sein, Gefahren vorbeugen, Störungen erkennen und analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einleiten zu können; weiterhin soll die Fähigkeit nachgewiesen werden, sicherstellen zu können, dass sich die Mitarbeiter und Mitarbeiterinnen arbeits-, umwelt- und gesundheitsschutzbewusst verhalten und entsprechend handeln können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes im Betrieb,b)Fördern des Mitarbeiterbewusstseins bezüglich der Arbeitssicherheit und des betrieblichen Arbeits-, Umwelt- und Gesundheitsschutzes,c)Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,d)Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Betriebsmitteln, Einrichtungen, Werk- und Hilfsstoffen,e)Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen. Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes im Betrieb, Fördern des Mitarbeiterbewusstseins bezüglich der Arbeitssicherheit und des betrieblichen Arbeits-, Umwelt- und Gesundheitsschutzes, Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes, Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Betriebsmitteln, Einrichtungen, Werk- und Hilfsstoffen, Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen.
+b) Überwachen und Einhalten des zugeteilten Budgets,
+
+c) Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Fertigungskonzepte und bedarfsgerechter Lagerwirtschaft,
+
+d) Beeinflussen des Kostenbewusstseins der Mitarbeiter bei unterschiedlichen Formen der Arbeitsorganisation,
+
+e) Erstellen und Auswerten der Betriebsabrechnung durch die Kostenarten-, Kostenstellen- und Kostenträgerrechnung,
+
+f) Anwenden der Kalkulationsverfahren einschließlich der Deckungsbeitragsrechnung,
+
+g) Anwenden von Methoden der Zeitwirtschaft;
+
+2. im Qualifikationsschwerpunkt „Planungs-, Steuerungs- und Kommunikationssysteme“ soll die Fähigkeit nachgewiesen werden, die Bedeutung von Planungs-, Steuerungs- und Kommunikationssystemen erkennen und anforderungsgerecht auswählen sowie entsprechende Systeme zur Überwachung von Planungszielen und Prozessen anwenden zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Optimieren von Aufbau- und Ablaufstrukturen und Aktualisieren der Stammdaten für diese Systeme,
+
+b) Erstellen, Anpassen und Umsetzen von Produktions-, Mengen-, Termin- und Kapazitätsplanungen,
+
+c) Anwenden der Systeme für die Arbeitsablaufplanung, Materialflussgestaltung, Produktionsprogrammplanung und Auftragsdisposition einschließlich der dazugehörenden Zeit- und Datenermittlung,
+
+d) Anwenden von Informations- und Kommunikationssystemen,
+
+e) Anwenden von Logistiksystemen, insbesondere im Rahmen der Produkt- und Materialdisposition;
+
+3. im Qualifikationsschwerpunkt „Arbeits-, Umwelt- und Gesundheitsschutz“ soll die Fähigkeit nachgewiesen werden, einschlägige Gesetze, Vorschriften und Bestimmungen in ihrer Bedeutung erkennen und ihre Einhaltung sicherstellen zu können; dazu gehört in der Lage zu sein, Gefahren vorbeugen, Störungen erkennen und analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einleiten zu können; weiterhin soll die Fähigkeit nachgewiesen werden, sicherstellen zu können, dass sich die Mitarbeiter und Mitarbeiterinnen arbeits-, umwelt- und gesundheitsschutzbewusst verhalten und entsprechend handeln können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes im Betrieb,
+
+b) Fördern des Mitarbeiterbewusstseins bezüglich der Arbeitssicherheit und des betrieblichen Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+c) Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+d) Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Betriebsmitteln, Einrichtungen, Werk- und Hilfsstoffen,
+
+e) Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen.
 
 (8) In der Situationsaufgabe aus dem Handlungsbereich „Führung und Personal“ soll mindestens einer seiner Qualifikationsschwerpunkte den Kern bilden. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten „Betriebstechnik“, „Werkstoffe“ und „Produktionsprozesse“ des Handlungsbereichs „Technik“ sowie Qualifikationsinhalte der Qualifikationsschwerpunkte des Handlungsbereichs „Organisation“ integrativ mitberücksichtigen. Im Einzelnen kann die Situationsaufgabe Qualifikationsinhalte aus dem Handlungsbereich „Führung und Personal“ mit den Qualifikationsschwerpunkten nach den folgenden Nummern 1 bis 3 umfassen:
 
-1. Im Qualifikationsschwerpunkt „Personalführung“ soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den Anforderungen sicherstellen zu können; dazu gehört, die Mitarbeiter und Mitarbeiterinnen nach zielgerichteten Erfordernissen durch die Anwendung geeigneter Methoden zu verantwortlichem Handeln hinführen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen,b)Auswahl und Einsatz der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung ihrer persönlichen Daten, ihrer Eignung und Interessen sowie der betrieblichen Anforderungen,c)Erstellen von Anforderungsprofilen, Stellenplanungen und -beschreibungen sowie von Funktionsbeschreibungen,d)Delegieren von Aufgaben und der damit verbundenen Verantwortung,e)Fördern der Kommunikations- und Kooperationsbereitschaft,f)Anwenden von Führungsmethoden und -mitteln zur Bewältigung betrieblicher Aufgaben und zum Lösen von Problemen und Konflikten,g)Beteiligen der Mitarbeiter und Mitarbeiterinnen am kontinuierlichen Verbesserungsprozess,h)Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen; Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen, Auswahl und Einsatz der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung ihrer persönlichen Daten, ihrer Eignung und Interessen sowie der betrieblichen Anforderungen, Erstellen von Anforderungsprofilen, Stellenplanungen und -beschreibungen sowie von Funktionsbeschreibungen, Delegieren von Aufgaben und der damit verbundenen Verantwortung, Fördern der Kommunikations- und Kooperationsbereitschaft, Anwenden von Führungsmethoden und -mitteln zur Bewältigung betrieblicher Aufgaben und zum Lösen von Problemen und Konflikten, Beteiligen der Mitarbeiter und Mitarbeiterinnen am kontinuierlichen Verbesserungsprozess, Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen;
+1. Im Qualifikationsschwerpunkt „Personalführung“ soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den Anforderungen sicherstellen zu können; dazu gehört, die Mitarbeiter und Mitarbeiterinnen nach zielgerichteten Erfordernissen durch die Anwendung geeigneter Methoden zu verantwortlichem Handeln hinführen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Personalentwicklung“ soll die Fähigkeit nachgewiesen werden, auf der Grundlage einer qualitativen und quantitativen Personalplanung eine systematische Personalentwicklung durchführen zu können; dazu gehört, Personalentwicklungspotentiale einschätzen und Personalentwicklungs- und Qualifizierungsziele festlegen zu können; weiterhin soll die Fähigkeit nachgewiesen werden, entsprechende Maßnahmen planen, realisieren, hinsichtlich ihrer Ergebnisse überprüfen und die Umsetzung im Betrieb fördern zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Ermitteln des quantitativen und qualitativen Personalentwicklungsbedarfs,b)Festlegen von Personalentwicklungszielen,c)Durchführung von Potentialeinschätzungen nach vorgegebenen Kriterien,d)Planen, Durchführen und Veranlassen von Maßnahmen der Personalentwicklung unter Berücksichtigung des betrieblichen Bedarfs und der Mitarbeiterinteressen,e)Überprüfen der Ergebnisse aus Maßnahmen der Personalentwicklung,f)Beraten, Fördern und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung; Ermitteln des quantitativen und qualitativen Personalentwicklungsbedarfs, Festlegen von Personalentwicklungszielen, Durchführung von Potentialeinschätzungen nach vorgegebenen Kriterien, Planen, Durchführen und Veranlassen von Maßnahmen der Personalentwicklung unter Berücksichtigung des betrieblichen Bedarfs und der Mitarbeiterinteressen, Überprüfen der Ergebnisse aus Maßnahmen der Personalentwicklung, Beraten, Fördern und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung;
+a) Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen,
 
-3. im Qualifikationsschwerpunkt „Qualitätsmanagement“ soll die Fähigkeit nachgewiesen werden, die Qualitätsziele durch Anwendung entsprechender Methoden und Beeinflussung des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen sichern zu können; dazu gehört, bei der Realisierung eines Qualitätsmanagementsystems mitwirken und zu dessen Verbesserung und Weiterentwicklung beitragen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen,b)Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen,c)Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit,d)Umsetzen der Qualitätsmanagementziele. Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen, Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen, Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit, Umsetzen der Qualitätsmanagementziele.
+b) Auswahl und Einsatz der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung ihrer persönlichen Daten, ihrer Eignung und Interessen sowie der betrieblichen Anforderungen,
+
+c) Erstellen von Anforderungsprofilen, Stellenplanungen und -beschreibungen sowie von Funktionsbeschreibungen,
+
+d) Delegieren von Aufgaben und der damit verbundenen Verantwortung,
+
+e) Fördern der Kommunikations- und Kooperationsbereitschaft,
+
+f) Anwenden von Führungsmethoden und -mitteln zur Bewältigung betrieblicher Aufgaben und zum Lösen von Problemen und Konflikten,
+
+g) Beteiligen der Mitarbeiter und Mitarbeiterinnen am kontinuierlichen Verbesserungsprozess,
+
+h) Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen;
+
+2. im Qualifikationsschwerpunkt „Personalentwicklung“ soll die Fähigkeit nachgewiesen werden, auf der Grundlage einer qualitativen und quantitativen Personalplanung eine systematische Personalentwicklung durchführen zu können; dazu gehört, Personalentwicklungspotentiale einschätzen und Personalentwicklungs- und Qualifizierungsziele festlegen zu können; weiterhin soll die Fähigkeit nachgewiesen werden, entsprechende Maßnahmen planen, realisieren, hinsichtlich ihrer Ergebnisse überprüfen und die Umsetzung im Betrieb fördern zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Ermitteln des quantitativen und qualitativen Personalentwicklungsbedarfs,
+
+b) Festlegen von Personalentwicklungszielen,
+
+c) Durchführung von Potentialeinschätzungen nach vorgegebenen Kriterien,
+
+d) Planen, Durchführen und Veranlassen von Maßnahmen der Personalentwicklung unter Berücksichtigung des betrieblichen Bedarfs und der Mitarbeiterinteressen,
+
+e) Überprüfen der Ergebnisse aus Maßnahmen der Personalentwicklung,
+
+f) Beraten, Fördern und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung;
+
+3. im Qualifikationsschwerpunkt „Qualitätsmanagement“ soll die Fähigkeit nachgewiesen werden, die Qualitätsziele durch Anwendung entsprechender Methoden und Beeinflussung des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen sichern zu können; dazu gehört, bei der Realisierung eines Qualitätsmanagementsystems mitwirken und zu dessen Verbesserung und Weiterentwicklung beitragen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen,
+
+b) Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen,
+
+c) Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit,
+
+d) Umsetzen der Qualitätsmanagementziele.
 
 (9) Im situationsbezogenen Fachgespräch soll die Fähigkeit nachgewiesen werden, betriebliche Aufgabenstellungen analysieren, strukturieren und einer begründeten Lösung zuführen zu können. Dazu gehört, Lösungsvorschläge unter Einbeziehung von Präsentationstechniken erläutern und erörtern zu können. Das situationsbezogene Fachgespräch hat die gleiche Struktur wie eine schriftliche Situationsaufgabe. Es stellt den Handlungsbereich „Führung und Personal“ in den Mittelpunkt und integriert insbesondere die Qualifikationsschwerpunkte, die nicht schriftlich geprüft werden.
 
@@ -246,6 +447,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 3. die Situationsaufgabe im Handlungsbereich „Führung und Personal“ in Form eines situationsbezogenen Fachgesprächs nach § 5 Absatz 8.
 
+Aus den einzelnen Bewertungen wird als Bewertung für den Prüfungsteil das arithmetische Mittel berechnet.
+
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 8 — Bestehen der Prüfung, Gesamtnote
@@ -271,6 +474,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Bewertung für den Prüfungsteil „Fachrichtungsübergreifende Basisqualifikation“ mit 25 Prozent,
 
 2. die Bewertung für den Prüfungsteil „Handlungsspezifische Qualifikationen“ mit 75 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl wird nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zugeordnet. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -308,11 +513,71 @@ Diese Verordnung tritt am 1. Juli 2014 in Kraft. Gleichzeitig tritt die Verordnu
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2397 – 2398)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2398 – 2399)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -326,11 +591,25 @@ Diese Verordnung tritt am 1. Juli 2014 in Kraft. Gleichzeitig tritt die Verordnu
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils,b)Benennung der Situationsaufgabe nach § 5 Absatz 6 und Bewertung mit Punkten und mit Note,c)Benennung der Situationsaufgabe nach § 5 Absatz 7 und Bewertung mit Punkten und mit Note sowied)Benennung der Situationsaufgabe nach § 5 Absatz 8 und Bewertung mit Punkten und mit Note, Benennung dieses Prüfungsteils, Benennung der Situationsaufgabe nach § 5 Absatz 6 und Bewertung mit Punkten und mit Note, Benennung der Situationsaufgabe nach § 5 Absatz 7 und Bewertung mit Punkten und mit Note sowie Benennung der Situationsaufgabe nach § 5 Absatz 8 und Bewertung mit Punkten und mit Note,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils,
+
+b) Benennung der Situationsaufgabe nach § 5 Absatz 6 und Bewertung mit Punkten und mit Note,
+
+c) Benennung der Situationsaufgabe nach § 5 Absatz 7 und Bewertung mit Punkten und mit Note sowie
+
+d) Benennung der Situationsaufgabe nach § 5 Absatz 8 und Bewertung mit Punkten und mit Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

@@ -16,3 +16,9 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Ungarische Prüf- und Gewährzeichen
+
+(Fundstelle: BGBl. I 1967, 1123 - 1124)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]

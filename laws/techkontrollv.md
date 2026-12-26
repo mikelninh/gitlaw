@@ -8,11 +8,13 @@
 
 ### Eingangsformel
 
-Auf Grund des § 6 Abs. 1 Nr. 20 des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003 (BGBl. I S. 310) und des § 17 des Güterkraftverkehrsgesetzes vom 22. Juni 1998 (BGBl. I S. 1485), von denen verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:
+Auf Grund des § 6 Abs. 1 Nr. 20 des Straßenverkehrsgesetzes in der Fassung der Bekanntmachung vom 5. März 2003 (BGBl. I S. 310) und des § 17 des Güterkraftverkehrsgesetzes vom 22. Juni 1998 (BGBl. I S. 1485), von denen
 
--
+- § 6 Abs. 1 durch Artikel 244 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert und § 6 Abs. 1 Nr. 20 durch Artikel 1 des Gesetzes vom 11. September 2002 (BGBl. I S. 3574) eingefügt worden ist,
 
--
+- § 17 durch Artikel 251 Nr. 1 der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist,
+
+verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:
 
 ### § 1 — Anwendungsbereich
 
@@ -24,25 +26,27 @@ Auf Grund des § 6 Abs. 1 Nr. 20 des Straßenverkehrsgesetzes in der Fassung der
 
 Im Sinne dieser Verordnung bezeichnet der Begriff:
 
-1.
+1. „Nutzfahrzeug“: ein Kraftfahrzeug samt zugehörigem Anhänger oder Sattelanhänger, das der Beförderung von Gütern oder Fahrgästen dient und
 
-a)
+a) der Fahrzeugklasse M₂, M₃, N₂, N₃, O₃ oder O₄ nach Artikel 4 der Verordnung (EU) 2018/858 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die Genehmigung und die Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, zur Änderung der Verordnungen (EG) Nr. 715/2007 und (EG) Nr. 595/2009 und zur Aufhebung der Richtlinie 2007/46/EG (ABl. L 151 vom 14.6.2018, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2021/1445 (ABl. L 313 vom 6.9.2021, S. 4) geändert worden ist, oder
 
-b)
+b) der Fahrzeugklasse T1b, T2b, T3b, T4.1b, T4.2b oder T4.3b nach Artikel 4 der Verordnung (EU) Nr. 167/2013 des Europäischen Parlaments und des Rates vom 5. Februar 2013 über die Genehmigung und Marktüberwachung von land- und forstwirtschaftlichen Fahrzeugen (ABl. L 60 vom 2.3.2013, S. 1), die zuletzt durch die Verordnung (EU) 2019/519 (ABl. L 91 vom 29.3.2019, S. 42) geändert worden ist,
 
-2.
+angehört,
 
-3.
+2. "Kontrolle": die von den Behörden nicht angekündigte und somit unerwartete, auf öffentlichen Straßen oder hierfür durch die nach § 3 Absatz 1 zuständigen Behörden gesondert bestimmten Flächen durchgeführte Überwachung, Prüfung oder Untersuchung eines Nutzfahrzeugs hinsichtlich seines technischen Zustands nach den Maßgaben des § 5 durch die zuständigen Behörden,
 
-4.
+3. „Prüfpunkt“: die technische Ausrüstung und Beschaffenheit der Nutzfahrzeuge, die kontrolliert werden sollen und die Sicherung der mit ihnen beförderten Ladung; die Prüfpunkte sind in den Anhängen II, III Abschnitt II und im Anhang IV der Richtlinie 2014/47/EU des Europäischen Parlaments und des Rates vom 3. April 2014 über die technische Unterwegskontrolle der Verkehrs- und Betriebssicherheit von Nutzfahrzeugen, die in der Union am Straßenverkehr teilnehmen, und zur Aufhebung der Richtlinie 2000/30/EG (ABl. L 127 vom 29.4.2014, S. 134; L 197 vom 4.7.2014, S. 87) aufgelistet,
 
-5.
+4. "Mitgliedstaaten": solche, die Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum sind,
 
-6.
+5. „Sichtprüfung“: Inaugenscheinnahme auch im Zusammenhang mit Betätigung der betreffenden Einrichtungen,
 
-7.
+6. „geringe Mängel“: solche ohne bedeutende Auswirkung auf die Fahrzeugsicherheit oder auf die Umwelt sowie andere geringfügige Unregelmäßigkeiten,
 
-8.
+7. „erhebliche Mängel“: solche, die die Fahrzeugsicherheit oder die Umwelt beeinträchtigen oder durch die andere Verkehrsteilnehmer gefährdet werden können oder andere bedeutende Unregelmäßigkeiten,
+
+8. „gefährliche Mängel“: solche, die eine direkte und unmittelbare Gefahr für die Straßenverkehrssicherheit darstellen oder die Umwelt beeinträchtigen.
 
 ### § 3 — Zuständigkeiten
 
@@ -62,27 +66,29 @@ b)
 
 (1) Die Auswahl eines Fahrzeugs für die Kontrolle und die Durchführung der Kontrollen erfolgt
 
-1.
+1. in Ausführung von Artikel 3 der Verordnung (EG) Nr. 1100/2008 des Europäischen Parlaments und des Rates vom 22. Oktober 2008 über den Abbau von Grenzkontrollen der Mitgliedstaaten im Straßen- und Binnenschiffsverkehr (kodifizierte Fassung) (ABl. L 304 vom 14.11.2008, S. 63) und Artikel 1 der Verordnung (EWG) Nr. 3912/92 des Rates vom 17. Dezember 1992 über innerhalb der Gemeinschaft durchgeführte Kontrollen im Straßen- und Binnenschiffsverkehr von in einem Drittland registrierten oder zum Verkehr zugelassenen Verkehrsmitteln (ABl. L 395 vom 31.12.1992, S. 6),
 
-2.
+2. ohne Unterscheidung hinsichtlich der Staatsangehörigkeit des Fahrers oder des Staates, in dem das Nutzfahrzeug zugelassen oder in Betrieb genommen wurde,
 
-3.
+3. verdachtsunabhängig oder wenn der Verdacht besteht, dass von dem Fahrzeug eine Gefahr für die Straßenverkehrssicherheit oder die Umwelt ausgeht oder – sobald und soweit möglich – durch Ermitteln von Fahrzeugen, die von Unternehmen mit einem hohen Risikoprofil im Sinne des Artikels 6 der Richtlinie 2014/47/EU betrieben werden.
 
 (2) Das System der Kontrollen umfasst anfängliche technische Unterwegskontrollen nach den Absätzen 3 und 4 und gründlichere technische Unterwegskontrollen nach Absatz 5.
 
-(3) Jede anfängliche technische Unterwegskontrolle beinhaltet: Der Kontrollbericht nach Nummer 1 und die Prüfbescheinigung nach Nummer 2 sind zum Zweck der Kontrolle im Fahrzeug mitzuführen.
+(3) Jede anfängliche technische Unterwegskontrolle beinhaltet:
 
-1.
+1. eine Prüfung des letzten für das Nutzfahrzeug erstellten Kontrollberichts über eine Kontrolle nach der Richtlinie 2014/47/EU einschließlich der Prüfung, ob die dort festgestellten Mängel behoben worden sind,
 
-2.
+2. eine Prüfung der letzten Prüfbescheinigung nach der Richtlinie 2014/45/EU,
 
-3.
+3. eine Sichtprüfung des technischen Zustandes des Nutzfahrzeugs.
+
+Der Kontrollbericht nach Nummer 1 und die Prüfbescheinigung nach Nummer 2 sind zum Zweck der Kontrolle im Fahrzeug mitzuführen.
 
 (4) Zusätzlich zu den im Absatz 3 genannten Prüfarten kann die anfängliche technische Unterwegskontrolle Folgendes beinhalten:
 
-1.
+1. Sichtprüfung der Sicherung der Ladung des Fahrzeugs in Übereinstimmung mit § 22 Absatz 1 der Straßenverkehrs-Ordnung und Anhang III Abschnitt II der Richtlinie 2014/47/EU,
 
-2.
+2. technische Prüfung von im Anhang II der Richtlinie 2014/47/EU aufgeführten Positionen nach jeder für zweckmäßig erachteten Methode.
 
 (5) Wird bei der anfänglichen technischen Unterwegskontrolle festgestellt, dass bestimmte in Anhang II der Richtlinie 2014/47/EU aufgeführte Positionen nicht überprüft werden können, eine solche Prüfung aber für notwendig gehalten wird, wird das Fahrzeug oder sein Anhänger einer gründlicheren Unterwegskontrolle unterzogen. Bei der gründlicheren Unterwegskontrolle werden insbesondere die Sicherheit der Brems- und Lenkanlage, der Reifen, der Räder, des Fahrgestells und die Umweltbelastung berücksichtigt.
 
@@ -102,9 +108,9 @@ Die zuständigen Behörden oder deren Beauftragte haben einen Kontrollbericht na
 
 (3) Unbeschadet des Absatzes 2 können von der zuständigen Behörde bei erheblichen oder gefährlichen Mängeln folgende Maßnahmen veranlasst werden:
 
-1.
+1. Übermittlung des Kontrollberichts an die zuständige Zulassungsbehörde, damit diese über Anordnungen nach § 5 der Fahrzeug-Zulassungs-Verordnung entscheiden kann,
 
-2.
+2. die Verweigerung der Einfahrt des Nutzfahrzeugs, das in einem Drittland zugelassen ist, in die Bundesrepublik Deutschland.
 
 ### § 8 — Informationen unter den Mitgliedstaaten
 
@@ -124,11 +130,13 @@ Die obersten Landesbehörden oder die von ihnen beauftragten Stellen teilen jäh
 
 ### § 10 — Berichtswesen
 
-(1) Die nach Bundes- und Landesrecht zuständigen Behörden übermitteln dem Bundesamt für Logistik und Mobilität jeweils für zwei Kalenderjahre spätestens zwei Monate nach deren Ablauf einen nach dem Muster in Anlage 3 für ihren Bereich erstellten Bericht über die Anwendung dieser Verordnung mit folgenden Angaben: Das Musterformular ist in elektronischem Format für jedes Zulassungsland zu erstellen und dem Bundesamt für Logistik und Mobilität ausschließlich per De-Mail oder E-Mail zu übermitteln.
+(1) Die nach Bundes- und Landesrecht zuständigen Behörden übermitteln dem Bundesamt für Logistik und Mobilität jeweils für zwei Kalenderjahre spätestens zwei Monate nach deren Ablauf einen nach dem Muster in Anlage 3 für ihren Bereich erstellten Bericht über die Anwendung dieser Verordnung mit folgenden Angaben:
 
-1.
+1. Anzahl der kontrollierten Nutzfahrzeuge, aufgeschlüsselt nach den Fahrzeugklassen und nach dem Zulassungsland gemäß des Anhangs V (Übersichtstabelle) der Richtlinie 2014/47/EU,
 
-2.
+2. Anzahl der festgestellten Mängel zu den Prüfpunkten des Anhangs IV Nummer 10 der Richtlinie 2014/47/EU, aufgeschlüsselt nach den Fahrzeugklassen und nach dem Zulassungsland gemäß des Anhangs V (Ergebnisse der gründlicheren Kontrollen) der Richtlinie 2014/47/EU.
+
+Das Musterformular ist in elektronischem Format für jedes Zulassungsland zu erstellen und dem Bundesamt für Logistik und Mobilität ausschließlich per De-Mail oder E-Mail zu übermitteln.
 
 (2) Das Bundesamt für Logistik und Mobilität erstellt auf Grund der Berichte nach Absatz 1 einen für Deutschland zusammengefassten Bericht und übersendet diesen dem Bundesministerium für Verkehr und digitale Infrastruktur zur Weiterleitung an die Kommission der Europäischen Union. Der Bericht wird den obersten Verkehrsbehörden der Länder übermittelt.
 
@@ -138,11 +146,11 @@ Die obersten Landesbehörden oder die von ihnen beauftragten Stellen teilen jäh
 
 Diese Verordnung wird entsprechend angewendet durch:
 
-1.
+1. das Bundesamt für Logistik und Mobilität gemäß § 11 Abs. 2 Nr. 3 Buchstabe m des Güterkraftverkehrsgesetzes,
 
-2.
+2. die Bundespolizei bei Einfahrten von Nutzfahrzeugen aus einem Drittland nach Deutschland im Rahmen seiner Gefahrenabwehr und
 
-3.
+3. den Grenzzolldienst bei Kontrollen an den Grenzübergängen und im grenznahen Raum.
 
 ### § 12 — Inkrafttreten
 
@@ -156,4 +164,28 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 2 — (weggefallen)
 
-### Anlage 3 — (zu § 10 Absatz 1)
+### Anlage 3 — (zu § 10 Absatz 1) Muster des Formulars für den Bericht an das Bundesamt für Logistik und Mobilität über die Anzahl der kontrollierten Nutzfahrzeuge und über Verstöße und Maßnahmen bei festgestellten technischen Mängeln
+
+(Fundstelle: BGBl. I 2018, 547 — 548)
+
+| Berichterstattendes Land: .......... | Bundespolizei/Zollverwaltung: .......... |
+| --- | --- |
+| Zulassungsstaat: .......... | Zeitraum: von .......... bis .......... |
+
+| Fahrzeug- klasse | N₂ | N₃ | O₃ | O₄ | M₂ | M₃ | Tb | Andere Fahr- zeugklassen | Insgesamt |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt | Anzahl kontrollierter Fahrzeuge | Anzahl von Untersagungen der Weiterfahrt |  |
+| Gesamt |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mängel im Einzelnen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig | Kontrolliert | Nicht vorschriftsmäßig |  |
+| (0) | Identifizie- rung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (1) | Brems- anlage |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (2) | Lenkung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (3) | Sicht |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (4) | Lichtanlage und Elektrik |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (5) | Achsen, Räder, Reifen, Aufhän- gung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (6) | Fahrgestell und am Fahrgestell befestigte Teile |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (7) | Sonstige Geräte ein- schließlich Fahrten- schreiber und Geschwin- digkeits- begrenzer |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (8) | Umwelt- belastung durch Emissionen und Aus- tritt von Kraftstoff und/oder Öl |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (9) | Zusatztests für M₂/M₃ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| (10) | Ladungs- sicherung |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |

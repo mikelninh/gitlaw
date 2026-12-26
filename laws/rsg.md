@@ -3,6 +3,7 @@
 **Abkürzung:** RSG
 **Ausfertigungsdatum:** 2021-06-25
 **Stand:** Geändert durch Art. 49 G v. 2.12.2024 I Nr. 387
+**Hinweis:** § 22 ist gem. Bek. v. 22.7.2021 I 3141 am 10.7.2021 in Kraft getreten
 
 ---
 
@@ -12,9 +13,19 @@
 
 Für dieses Gesetz gelten folgende Begriffsbestimmungen:
 
-1. Reiseanbieter ist a)ein Reiseveranstalter (§ 651a Absatz 1 des Bürgerlichen Gesetzbuchs) oderb)ein Vermittler verbundener Reiseleistungen (§ 651w Absatz 1 des Bürgerlichen Gesetzbuchs), ein Reiseveranstalter (§ 651a Absatz 1 des Bürgerlichen Gesetzbuchs) oder ein Vermittler verbundener Reiseleistungen (§ 651w Absatz 1 des Bürgerlichen Gesetzbuchs),
+1. Reiseanbieter ist
 
-2. Umsatz ist der Umsatz ohne Umsatzsteuer, den ein Reiseanbieter innerhalb eines Geschäftsjahres a)mit Pauschalreisen erzielt, soweit sie vor ihrer Beendigung von dem Reisenden zu bezahlen sind oder die Rückbeförderung des Reisenden umfassen,b)mit selbst zu erbringenden Reiseleistungen im Sinne des § 651w Absatz 3 Satz 1 und 2 des Bürgerlichen Gesetzbuchs erzielt, soweit sie vor ihrer vollständigen Erbringung von dem Reisenden zu bezahlen sind oder eine Rückbeförderung des Reisenden umfassen, oderc)dadurch erzielt, dass er nach § 651w Absatz 3 Satz 1 des Bürgerlichen Gesetzbuchs für andere Unternehmer Zahlungen des Reisenden entgegennimmt, ohne dass dies zu einem Erlöschen der Entgeltforderungen der anderen Unternehmer führt, mit Pauschalreisen erzielt, soweit sie vor ihrer Beendigung von dem Reisenden zu bezahlen sind oder die Rückbeförderung des Reisenden umfassen, mit selbst zu erbringenden Reiseleistungen im Sinne des § 651w Absatz 3 Satz 1 und 2 des Bürgerlichen Gesetzbuchs erzielt, soweit sie vor ihrer vollständigen Erbringung von dem Reisenden zu bezahlen sind oder eine Rückbeförderung des Reisenden umfassen, oder dadurch erzielt, dass er nach § 651w Absatz 3 Satz 1 des Bürgerlichen Gesetzbuchs für andere Unternehmer Zahlungen des Reisenden entgegennimmt, ohne dass dies zu einem Erlöschen der Entgeltforderungen der anderen Unternehmer führt,
+a) ein Reiseveranstalter (§ 651a Absatz 1 des Bürgerlichen Gesetzbuchs) oder
+
+b) ein Vermittler verbundener Reiseleistungen (§ 651w Absatz 1 des Bürgerlichen Gesetzbuchs),
+
+2. Umsatz ist der Umsatz ohne Umsatzsteuer, den ein Reiseanbieter innerhalb eines Geschäftsjahres
+
+a) mit Pauschalreisen erzielt, soweit sie vor ihrer Beendigung von dem Reisenden zu bezahlen sind oder die Rückbeförderung des Reisenden umfassen,
+
+b) mit selbst zu erbringenden Reiseleistungen im Sinne des § 651w Absatz 3 Satz 1 und 2 des Bürgerlichen Gesetzbuchs erzielt, soweit sie vor ihrer vollständigen Erbringung von dem Reisenden zu bezahlen sind oder eine Rückbeförderung des Reisenden umfassen, oder
+
+c) dadurch erzielt, dass er nach § 651w Absatz 3 Satz 1 des Bürgerlichen Gesetzbuchs für andere Unternehmer Zahlungen des Reisenden entgegennimmt, ohne dass dies zu einem Erlöschen der Entgeltforderungen der anderen Unternehmer führt,
 
 3. Insolvenz ist die Zahlungsunfähigkeit eines Reiseanbieters einschließlich der nach § 651r Absatz 1 Satz 3 des Bürgerlichen Gesetzbuchs gleichgestellten Fälle,
 
@@ -80,7 +91,13 @@ Der Reisesicherungsfonds darf das Fondsvermögen nur verwenden zur
 
 2. die den Reisesicherungsfonds unmittelbar zur Forderung der Leistung berechtigt und
 
-3. bei der sich der Sicherungsgeber gegenüber dem Reisesicherungsfonds nicht auf Folgendes berufen kann: a)Einwendungen aus dem Vertrag mit dem Reiseanbieter,b)die Beendigung des Vertrags mit dem Reiseanbieter, wenn es auch dem Reisesicherungsfonds nach § 651r Absatz 4 Satz 2 des Bürgerlichen Gesetzbuchs verwehrt ist, sich gegenüber dem Reisenden auf die Beendigung des Absicherungsvertrags zu berufen. Einwendungen aus dem Vertrag mit dem Reiseanbieter, die Beendigung des Vertrags mit dem Reiseanbieter, wenn es auch dem Reisesicherungsfonds nach § 651r Absatz 4 Satz 2 des Bürgerlichen Gesetzbuchs verwehrt ist, sich gegenüber dem Reisenden auf die Beendigung des Absicherungsvertrags zu berufen.
+3. bei der sich der Sicherungsgeber gegenüber dem Reisesicherungsfonds nicht auf Folgendes berufen kann:
+
+a) Einwendungen aus dem Vertrag mit dem Reiseanbieter,
+
+b) die Beendigung des Vertrags mit dem Reiseanbieter, wenn es auch dem Reisesicherungsfonds nach § 651r Absatz 4 Satz 2 des Bürgerlichen Gesetzbuchs verwehrt ist, sich gegenüber dem Reisenden auf die Beendigung des Absicherungsvertrags zu berufen.
+
+Für die Bemessung der Sicherheitsleistung nach Satz 1 Nummer 1 gilt § 5 Absatz 2 Satz 2 und Absatz 3 entsprechend.
 
 (2) Als Sicherheitsleistung kommen nur in Betracht:
 
@@ -196,6 +213,8 @@ Reiseanbieter haben gegen den Reisesicherungsfonds einen Anspruch auf Abschluss 
 
 2. einen geeigneten Rechtsträger benennen, auf den das Fondsvermögen des Reisesicherungsfonds und der Bestand an Absicherungsverträgen zu übertragen sind.
 
+Wird das Fondsvermögen auf den Rechtsträger nach Satz 2 Nummer 2 übertragen, darf dieser nur mit Genehmigung der Aufsichtsbehörde über das Fondsvermögen verfügen.
+
 (4) Im Fall der Auflösung des Reisesicherungsfonds darf der Rechtsträger nach Absatz 3 Satz 2 Nummer 2 nicht Liquidator sein.
 
 ## Abschnitt 5: Aufsicht
@@ -213,6 +232,8 @@ Aufsichtsbehörde ist das Bundesministerium der Justiz und für Verbraucherschut
 2. das Fondsvermögen des Reisesicherungsfonds gefährden können oder
 
 3. einzelne Reiseanbieter benachteiligen können.
+
+Die Aufsichtsbehörde kann alle Maßnahmen treffen, die geeignet und erforderlich sind, solche Missstände zu beseitigen oder zu verhindern.
 
 (2) Die Aufsichtsbehörde nimmt ihre Aufgaben und Befugnisse nur im öffentlichen Interesse wahr.
 
@@ -277,5 +298,7 @@ Aufsichtsbehörde ist das Bundesministerium der Justiz und für Verbraucherschut
 1. vor dem 1. November 2022 oder
 
 2. auf mehr als 7 Prozent des Umsatzes der Reiseveranstalter
+
+ist ausgeschlossen.
 
 (4) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung ohne Zustimmung des Bundesrates die in § 16 Absatz 2 dieses Gesetzes, § 651r Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs und Artikel 229 § 56 Absatz 1 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genannten Zeitpunkte 1. November 2021 und 31. Dezember 2021 durch spätere Zeitpunkte zu ersetzen, die jeweils bis zu drei Monate nach den gesetzlich bestimmten Zeitpunkten liegen dürfen, wenn die Erlaubnis nach § 12 nicht bis zum 1. September 2021 erteilt werden kann.

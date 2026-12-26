@@ -20,7 +20,15 @@
 
 2. ist Absonderung die Absonderung von erkrankten oder verseuchten Personen oder von betroffenen Gepäckstücken, Containern, Beförderungsmitteln, Gütern oder Postpaketen von anderen in einer Weise, dass die Ausbreitung der Infektion oder Verseuchung verhindert wird;
 
-3. ist Ankunft a)bei einem Seeschiff die Ankunft oder das Ankern in dem bezeichneten Gebiet eines Hafens;b)bei einem Luftfahrzeug die Ankunft auf einem Flughafen;c)bei einem Binnenschiff auf internationaler Reise die Ankunft an einer Grenzübergangsstelle;d)bei einer Eisenbahn oder einem Straßenfahrzeug die Ankunft an einer Grenzübergangsstelle; bei einem Seeschiff die Ankunft oder das Ankern in dem bezeichneten Gebiet eines Hafens; bei einem Luftfahrzeug die Ankunft auf einem Flughafen; bei einem Binnenschiff auf internationaler Reise die Ankunft an einer Grenzübergangsstelle; bei einer Eisenbahn oder einem Straßenfahrzeug die Ankunft an einer Grenzübergangsstelle;
+3. ist Ankunft
+
+a) bei einem Seeschiff die Ankunft oder das Ankern in dem bezeichneten Gebiet eines Hafens;
+
+b) bei einem Luftfahrzeug die Ankunft auf einem Flughafen;
+
+c) bei einem Binnenschiff auf internationaler Reise die Ankunft an einer Grenzübergangsstelle;
+
+d) bei einer Eisenbahn oder einem Straßenfahrzeug die Ankunft an einer Grenzübergangsstelle;
 
 4. ist ärztliche Untersuchung die vorläufige Beurteilung von Personen durch dazu befugtes medizinisches Personal oder durch unter der unmittelbaren Aufsicht der zuständigen Behörde tätige Personen zur Bestimmung des gesundheitlichen Zustands und der potenziellen Gefahr für die öffentliche Gesundheit, die eine Prüfung der Gesundheitsdokumente wie auch die körperliche Untersuchung umfassen kann, wenn die Umstände des Einzelfalls dies rechtfertigen;
 
@@ -32,9 +40,21 @@
 
 8. gelten als betroffen Personen, Gepäckstücke, Frachtstücke, Container, Beförderungsmittel, Güter, Postpakete oder menschliche Überreste, die infiziert oder verseucht sind oder Infektions- oder Verseuchungsquellen tragen, sodass sie eine Gefahr für die öffentliche Gesundheit darstellen;
 
-9. ist betroffenes Gebiet ein geografischer Ort, für den a)die Weltgesundheitsorganisation Gesundheitsmaßnahmen auf Grund der IGV empfohlen hat oderb)das Robert Koch-Institut festgestellt hat, dass von ihm eine schwerwiegende Gefahr für die öffentliche Gesundheit in der Bundesrepublik Deutschland ausgeht oder ausgehen kann; die Weltgesundheitsorganisation Gesundheitsmaßnahmen auf Grund der IGV empfohlen hat oder das Robert Koch-Institut festgestellt hat, dass von ihm eine schwerwiegende Gefahr für die öffentliche Gesundheit in der Bundesrepublik Deutschland ausgeht oder ausgehen kann;
+9. ist betroffenes Gebiet ein geografischer Ort, für den
 
-10. ist Container ein Transportbehälter, a)der dauerhaft und daher wiederholt benutzbar ist,b)der besonders dazu bestimmt ist, die Beförderung von Gütern mit einem oder mehreren unterschiedlichen Verkehrsmitteln in einer Transportkette ohne Umladen zu erleichtern,c)der mit Vorrichtungen versehen ist, die das Umladen von einem Verkehrsmittel auf ein anderes erleichtern, undd)der eigens so gefertigt ist, dass er leicht be- und entladen werden kann; der dauerhaft und daher wiederholt benutzbar ist, der besonders dazu bestimmt ist, die Beförderung von Gütern mit einem oder mehreren unterschiedlichen Verkehrsmitteln in einer Transportkette ohne Umladen zu erleichtern, der mit Vorrichtungen versehen ist, die das Umladen von einem Verkehrsmittel auf ein anderes erleichtern, und der eigens so gefertigt ist, dass er leicht be- und entladen werden kann;
+a) die Weltgesundheitsorganisation Gesundheitsmaßnahmen auf Grund der IGV empfohlen hat oder
+
+b) das Robert Koch-Institut festgestellt hat, dass von ihm eine schwerwiegende Gefahr für die öffentliche Gesundheit in der Bundesrepublik Deutschland ausgeht oder ausgehen kann;
+
+10. ist Container ein Transportbehälter,
+
+a) der dauerhaft und daher wiederholt benutzbar ist,
+
+b) der besonders dazu bestimmt ist, die Beförderung von Gütern mit einem oder mehreren unterschiedlichen Verkehrsmitteln in einer Transportkette ohne Umladen zu erleichtern,
+
+c) der mit Vorrichtungen versehen ist, die das Umladen von einem Verkehrsmittel auf ein anderes erleichtern, und
+
+d) der eigens so gefertigt ist, dass er leicht be- und entladen werden kann;
 
 11. ist Container-Verladeplatz ein Ort oder eine Anlage, der oder die für im internationalen Verkehr genutzte Container bestimmt ist;
 
@@ -54,7 +74,11 @@
 
 19. sind Gepäckstücke die persönliche Habe einer oder eines Reisenden;
 
-20. ist gesundheitliche Notlage von internationaler Tragweite ein außergewöhnliches Ereignis, das, wie in den IGV vorgesehen, a)durch die grenzüberschreitende Ausbreitung von Krankheiten eine Gefahr für die öffentliche Gesundheit in anderen Staaten darstellt undb)möglicherweise eine abgestimmte internationale Reaktion erfordert; durch die grenzüberschreitende Ausbreitung von Krankheiten eine Gefahr für die öffentliche Gesundheit in anderen Staaten darstellt und möglicherweise eine abgestimmte internationale Reaktion erfordert;
+20. ist gesundheitliche Notlage von internationaler Tragweite ein außergewöhnliches Ereignis, das, wie in den IGV vorgesehen,
+
+a) durch die grenzüberschreitende Ausbreitung von Krankheiten eine Gefahr für die öffentliche Gesundheit in anderen Staaten darstellt und
+
+b) möglicherweise eine abgestimmte internationale Reaktion erfordert;
 
 21. sind Güter Sachen, einschließlich Pflanzen sowie Tiere, vorausgesetzt diese Sachen und Tiere werden auf einer internationalen Reise befördert;
 
@@ -116,6 +140,8 @@
 
 3. wenn in ihrem jeweiligen Geschäftsbereich zusätzliche Gesundheitsmaßnahmen nach Artikel 23 Absatz 2, Artikel 27 Absatz 1, Artikel 28 Absatz 2, Artikel 31 Absatz 2 Buchstabe c oder nach Artikel 43 Absatz 1 IGV getroffen wurden oder beabsichtigt sind, die über Empfehlungen der Weltgesundheitsorganisation hinausgehen und den Verkehr mehr als nur unerheblich beeinträchtigen.
 
+Die Behörden nach Satz 1 stellen der nach Absatz 1 jeweils entscheidungsbefugten Behörde auf deren Anforderung unverzüglich alle ihnen vorliegenden Informationen zur Verfügung, die für Mitteilungen an die Weltgesundheitsorganisation im Sinne der Artikel 6 bis 12 und 19 Buchstabe c IGV erforderlich sind.
+
 (3) § 12 Absatz 1 des Infektionsschutzgesetzes bleibt unberührt.
 
 ### § 5 — Informationspflichten von Beförderern, Flughafenunternehmern und Betreibern von Häfen und Personenbahnhöfen (zu Artikel 24 IGV)
@@ -136,6 +162,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 2. geeignete Räumlichkeiten und Einrichtungen für die Lagerung des Impfstoffes sowie für die Durchführung der Impfung vorhanden sind.
 
+Die zuständige Behörde stellt eine bedarfsgerechte Versorgung mit Gelbfieber-Impfstellen sicher.
+
 (2) Für die Bundeswehr kann das Bundesministerium der Verteidigung entsprechend geeignete Stellen der Bundeswehr als Gelbfieber-Impfstellen bestimmen. Für die Mitarbeiterinnen und Mitarbeiter des Auswärtigen Amts kann das Auswärtige Amt entsprechend geeignete Stellen des Auswärtigen Amts als Gelbfieber-Impfstellen bestimmen.
 
 (3) Der impfende Arzt oder die impfende Ärztin hat bei der Schutzimpfung einen von der Weltgesundheitsorganisation anerkannten Impfstoff zu verwenden. Über die Impfung ist die internationale Impf- oder Prophylaxebescheinigung nach dem Muster in Anlage 6 IGV auszustellen. § 22 Absatz 1 des Infektionsschutzgesetzes bleibt unberührt.
@@ -154,6 +182,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 3. die Bedeutung des Flughafens im internationalen Luftverkehr.
 
+Die zuständige oberste Landesgesundheitsbehörde setzt das Bundesministerium für Gesundheit von ihrer Entscheidung nach Satz 1 in Kenntnis.
+
 (3) Das Robert Koch-Institut gibt nach Anhörung der zuständigen obersten Landesgesundheitsbehörden für den Bereich der übertragbaren Krankheiten eine Empfehlung zu den Kapazitäten nach Anlage 1 Teil B IGV ab und veröffentlicht sie im Bundesgesundheitsblatt.
 
 (4) Die zuständige oberste Landesgesundheitsbehörde bestimmt unter Berücksichtigung des regelmäßigen Passagier- und Frachtaufkommens im Einzelnen Art und Umfang der Kapazitäten nach Anlage 1 Teil B IGV, die an den Flughäfen nach den Absätzen 1 und 2 vorhanden sein müssen. Es müssen mindestens die Anforderungen der Anlage 1 Teil B IGV erfüllt sein.
@@ -171,6 +201,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 5. Vorkehrungen für eine Desinsektion, Entrattung, Desinfektion oder sonstige Entseuchung von Gepäckstücken, Frachtstücken, Containern, Beförderungsmitteln, Gütern oder Postpaketen am Flughafen, soweit nicht bereits durch Beförderer entsprechende Vorkehrungen getroffen sind, und
 
 6. Vorkehrungen, um das Flughafengelände frei von Vektoren und Erregerreservoirs zu halten.
+
+Der Flughafenunternehmer kann seine Verpflichtungen nach Satz 1 auch durch Verträge auf Dritte übertragen. Der Flughafenunternehmer hat die Erfüllung seiner Verpflichtungen nach Satz 1 gegenüber der zuständigen Behörde in geeigneter Form nachzuweisen.
 
 (6) Das Land hat die übrigen nach Absatz 4 festgelegten Kapazitäten zu schaffen und zu unterhalten. Verpflichtungen nach Satz 1 kann es auch durch Verträge mit Dritten erfüllen. Das Land hat dem Flughafenunternehmer auf Antrag seine Selbstkosten zu vergüten, soweit er nach Absatz 4 verpflichtet ist, die Räumlichkeiten nach Absatz 5 Satz 1 Nummer 1 dauernd für Behörden freizuhalten. Soweit ein Aufwand über das Maß hinausgeht, das für Einrichtungen der Gesundheitsverwaltung üblich ist, wird dieser Aufwand nicht vergütet. Liegt der marktübliche Preis unter den Selbstkosten, wird der marktübliche Preis gezahlt.
 
@@ -205,6 +237,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 1. dass eine Person an Bord ist, bei der klinische Anzeichen auf das Vorliegen einer übertragbaren Krankheit hindeuten, die die öffentliche Gesundheit erheblich gefährdet, oder
 
 2. dass an Bord sonstige Anzeichen für eine erhebliche Gefahr für die öffentliche Gesundheit bestehen.
+
+Satz 1 gilt abweichend von § 1 Absatz 2 auch bei Luftfahrzeugen, die sich auf einer Inlandsreise befinden.
 
 (2) Die Meldung muss mindestens folgende Angaben enthalten:
 
@@ -258,6 +292,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 3. die Bedeutung des Hafens im internationalen Verkehr.
 
+Der Hafenärztliche Dienst des Hafens muss befugt sein, die Bescheinigung über die Durchführung von Schiffshygienemaßnahmen nach Artikel 39 Absatz 5 IGV auszustellen. Die zuständige oberste Landesgesundheitsbehörde setzt das Bundesministerium für Gesundheit über ihre Entscheidung nach Satz 1 in Kenntnis.
+
 (3) Das Robert Koch-Institut gibt nach Anhörung der zuständigen obersten Landesgesundheitsbehörden für den Bereich der übertragbaren Krankheiten eine Empfehlung zu den Kapazitäten nach Anlage 1 Teil B IGV ab und veröffentlicht sie im Bundesgesundheitsblatt.
 
 (4) Die zuständige oberste Landesgesundheitsbehörde bestimmt unter Berücksichtigung des regelmäßigen Passagier- und Frachtaufkommens im Einzelnen Art und Umfang der Kapazitäten nach Anlage 1 Teil B IGV, die an den Häfen nach den Absätzen 1 und 2 vorhanden sein müssen. Es müssen mindestens die Anforderungen der Anlage 1 Teil B IGV erfüllt sein.
@@ -275,6 +311,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 5. Vorkehrungen für eine Desinsektion, Entrattung, Desinfektion oder sonstige Entseuchung von Gepäckstücken, Frachtstücken, Containern, Beförderungsmitteln, Gütern oder Postsendungen am Hafen, soweit nicht bereits durch Beförderer entsprechende Vorkehrungen getroffen sind, und
 
 6. Vorkehrungen, um das Hafengelände frei von Vektoren und Erregerreservoirs zu halten.
+
+Der Betreiber kann seine Verpflichtungen nach Satz 1 auch durch Verträge auf Dritte übertragen. Der Betreiber hat die Erfüllung der Verpflichtungen nach Satz 1 gegenüber der zuständigen obersten Landesgesundheitsbehörde nachzuweisen.
 
 (6) Das Land hat die übrigen nach Absatz 4 festgelegten Kapazitäten zu schaffen und zu unterhalten. Verpflichtungen nach Satz 1 kann es auch durch Verträge mit Dritten erfüllen. Das Land hat dem Betreiber eines Hafens auf Antrag seine Selbstkosten zu vergüten, soweit er nach Absatz 4 verpflichtet ist, die Räumlichkeiten nach Absatz 5 Satz 1 Nummer 1 dauernd für Behörden freizuhalten. Soweit ein Aufwand über das Maß hinausgeht, das für Einrichtungen der Gesundheitsverwaltung üblich ist, wird dieser Aufwand nicht vergütet. Liegt der marktübliche Preis unter den Selbstkosten, wird der marktübliche Preis gezahlt.
 
@@ -306,13 +344,37 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 3. sobald diese Information vorliegt, falls der Anlaufhafen nicht bekannt ist oder während der Reise geändert wird,
 
+dem zuständigen Hafenärztlichen Dienst nach Maßgabe des Satzes 5 zu übermitteln. Die Übermittlung erfolgt
+
+1. elektronisch nach Maßgabe des Seeschifffahrt-Meldeportal-Gesetzes über das Zentrale Meldeportal des Bundes, wenn das Seeschiff über eine entsprechende elektronische Ausrüstung verfügt, oder
+
+2. durch Telefax, E-Mail oder andere geeignete Mittel, wenn das Seeschiff nicht über eine elektronische Ausrüstung im Sinne der Nummer 1 verfügt.
+
+Wenn sich die gesundheitlichen Verhältnisse an Bord nach der Übermittlung der Seegesundheitserklärung ändern, muss die Führerin oder der Führer des Seeschiffes oder die beauftragte Person
+
+1. eine neue Seegesundheitserklärung
+
+a) nach Maßgabe der Sätze 1 und 2 ausfüllen und
+
+b) nach Maßgabe des Satzes 3 aufbewahren und
+
+2. dem zuständigen Hafenärztlichen Dienst die neue Seegesundheitserklärung nach Maßgabe der Sätze 4 und 5 übermitteln.
+
 (2) Die zuständige oberste Landesgesundheitsbehörde kann, wenn die epidemische Lage es zulässt oder erfordert, allgemein anordnen, dass
 
 1. für Seeschiffe oder bestimmte Typen von Seeschiffen keine Seegesundheitserklärung abzugeben ist,
 
-2. die Seegesundheitserklärung nur für solche Seeschiffe abzugeben ist, die a)aus betroffenen Gebieten kommen,b)aus anderen Gründen Träger von Infektionen oder Verseuchungen sein können oderc)bei denen an Bord Anzeichen für eine Gefahr für die öffentliche Gesundheit vorliegen, oder aus betroffenen Gebieten kommen, aus anderen Gründen Träger von Infektionen oder Verseuchungen sein können oder bei denen an Bord Anzeichen für eine Gefahr für die öffentliche Gesundheit vorliegen, oder
+2. die Seegesundheitserklärung nur für solche Seeschiffe abzugeben ist, die
+
+a) aus betroffenen Gebieten kommen,
+
+b) aus anderen Gründen Träger von Infektionen oder Verseuchungen sein können oder
+
+c) bei denen an Bord Anzeichen für eine Gefahr für die öffentliche Gesundheit vorliegen, oder
 
 3. Führerinnen oder Führer von Binnenschiffen oder bestimmten Typen von Binnenschiffen oder von ihnen beauftragte Personen die Seegesundheitserklärung abzugeben haben.
+
+Widerspruch und Anfechtungsklage gegen Anordnungen nach Satz 1 Nummer 3 haben keine aufschiebende Wirkung.
 
 (3) Das Bundesministerium für Gesundheit kann im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur allgemein anordnen, dass Schiffe oder bestimmte Typen von Schiffen die an Bord festgestellten gesundheitlichen Verhältnisse auf der Grundlage des Internationalen Signalbuches der Internationalen Seeschifffahrts-Organisation durch Flaggen und Lichtzeichen anzuzeigen haben.
 
@@ -323,6 +385,8 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 1. eine Person an Bord ist, bei der klinische Anzeichen auf das Vorliegen einer übertragbaren Krankheit hindeuten, die die öffentliche Gesundheit erheblich gefährdet, oder
 
 2. an Bord sonstige Anzeichen für eine erhebliche Gefahr für die öffentliche Gesundheit bestehen.
+
+Satz 1 gilt abweichend von § 1 Absatz 2 auch bei See- und Binnenschiffen, die sich auf einer Inlandsreise befinden.
 
 (2) Die Meldung muss mindestens folgende Angaben enthalten:
 
@@ -386,13 +450,41 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 3. sonstige Gegenstände an Bord zu untersuchen oder Proben für eine Untersuchung zu fordern oder zu entnehmen.
 
+Die Schiffsführerin oder der Schiffsführer oder die sonstige Person, die die tatsächliche Gewalt über das Schiff innehat, ist verpflichtet,
+
+1. den Beauftragten des Hafenärztlichen Dienstes das Schiff und seine Räume, Anlagen und Einrichtungen sowie sonstige Gegenstände an Bord zugänglich zu machen,
+
+2. auf Verlangen des Hafenärztlichen Dienstes die erforderlichen Auskünfte insbesondere über den Betrieb und den Betriebsablauf einschließlich dessen Kontrolle zu erteilen und die letzte vorhandene Schiffshygienebescheinigung und sonstige Unterlagen vorzulegen; dazu zählen auch dem tatsächlichen Stand entsprechende technische Pläne.
+
+Die verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder Angehörige nach § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde; Entsprechendes gilt für die Vorlage von Unterlagen.
+
 (5) Die Überprüfung der Schiffshygiene umfasst folgende individuell zurechenbare öffentliche Leistungen des Hafenärztlichen Dienstes:
 
-1. bei der Bescheinigung über die Befreiung von Schiffshygienemaßnahmen a)die Überprüfung des Schiffes, um festzustellen, dass es frei von Infektionen und Verseuchungen einschließlich Vektoren und Herden ist,b)die Entnahme und Untersuchung von Proben, sofern erforderlich, undc)die Erstellung einer höchstens sechs Monate gültigen Bescheinigung nach Anlage 3 IGV; die Überprüfung des Schiffes, um festzustellen, dass es frei von Infektionen und Verseuchungen einschließlich Vektoren und Herden ist, die Entnahme und Untersuchung von Proben, sofern erforderlich, und die Erstellung einer höchstens sechs Monate gültigen Bescheinigung nach Anlage 3 IGV;
+1. bei der Bescheinigung über die Befreiung von Schiffshygienemaßnahmen
 
-2. bei der Bescheinigung über die Durchführung von Schiffshygienemaßnahmen a)die Überprüfung des Schiffes, um festzustellen, dass es frei von Infektionen und Verseuchungen einschließlich Vektoren und Herden ist,b)die Entnahme und Untersuchung von Proben, sofern erforderlich,c)die Anordnung und Überwachung von entsprechenden Schiffshygienemaßnahmen sowied)die Erstellung einer höchstens sechs Monate gültigen Bescheinigung nach Anlage 3 IGV, die auch die angewandten Maßnahmen, die Gründe ihrer Anwendung und, sofern zutreffend, den Hinweis enthält, dass die Durchführung oder der Erfolg von angeordneten Maßnahmen nachgeprüft werden muss; die Überprüfung des Schiffes, um festzustellen, dass es frei von Infektionen und Verseuchungen einschließlich Vektoren und Herden ist, die Entnahme und Untersuchung von Proben, sofern erforderlich, die Anordnung und Überwachung von entsprechenden Schiffshygienemaßnahmen sowie die Erstellung einer höchstens sechs Monate gültigen Bescheinigung nach Anlage 3 IGV, die auch die angewandten Maßnahmen, die Gründe ihrer Anwendung und, sofern zutreffend, den Hinweis enthält, dass die Durchführung oder der Erfolg von angeordneten Maßnahmen nachgeprüft werden muss;
+a) die Überprüfung des Schiffes, um festzustellen, dass es frei von Infektionen und Verseuchungen einschließlich Vektoren und Herden ist,
 
-3. bei der Verlängerung der Gültigkeit einer Schiffshygienebescheinigung um bis zu einen Monat a)die Eintragung eines Verlängerungsvermerks mittels eines Stempels in die vorhandene Bescheinigung, wenn eine Besichtigung des Schiffes im Hafen nicht durchgeführt werden kann und es keine Anzeichen für Infektionen oder Verseuchungen an Bord gibt, oderb)die Eintragung eines Verlängerungsvermerks mittels eines Stempels in die vorhandene Bescheinigung und das Anfügen einer Anlage, die erforderliche Bekämpfungsmaßnahmen feststellt, wenn eine Besichtigung des Schiffes durchgeführt wird und die erforderlichen Bekämpfungsmaßnahmen im Hafen nicht durchgeführt werden können. die Eintragung eines Verlängerungsvermerks mittels eines Stempels in die vorhandene Bescheinigung, wenn eine Besichtigung des Schiffes im Hafen nicht durchgeführt werden kann und es keine Anzeichen für Infektionen oder Verseuchungen an Bord gibt, oder die Eintragung eines Verlängerungsvermerks mittels eines Stempels in die vorhandene Bescheinigung und das Anfügen einer Anlage, die erforderliche Bekämpfungsmaßnahmen feststellt, wenn eine Besichtigung des Schiffes durchgeführt wird und die erforderlichen Bekämpfungsmaßnahmen im Hafen nicht durchgeführt werden können.
+b) die Entnahme und Untersuchung von Proben, sofern erforderlich, und
+
+c) die Erstellung einer höchstens sechs Monate gültigen Bescheinigung nach Anlage 3 IGV;
+
+2. bei der Bescheinigung über die Durchführung von Schiffshygienemaßnahmen
+
+a) die Überprüfung des Schiffes, um festzustellen, dass es frei von Infektionen und Verseuchungen einschließlich Vektoren und Herden ist,
+
+b) die Entnahme und Untersuchung von Proben, sofern erforderlich,
+
+c) die Anordnung und Überwachung von entsprechenden Schiffshygienemaßnahmen sowie
+
+d) die Erstellung einer höchstens sechs Monate gültigen Bescheinigung nach Anlage 3 IGV, die auch die angewandten Maßnahmen, die Gründe ihrer Anwendung und, sofern zutreffend, den Hinweis enthält, dass die Durchführung oder der Erfolg von angeordneten Maßnahmen nachgeprüft werden muss;
+
+3. bei der Verlängerung der Gültigkeit einer Schiffshygienebescheinigung um bis zu einen Monat
+
+a) die Eintragung eines Verlängerungsvermerks mittels eines Stempels in die vorhandene Bescheinigung, wenn eine Besichtigung des Schiffes im Hafen nicht durchgeführt werden kann und es keine Anzeichen für Infektionen oder Verseuchungen an Bord gibt, oder
+
+b) die Eintragung eines Verlängerungsvermerks mittels eines Stempels in die vorhandene Bescheinigung und das Anfügen einer Anlage, die erforderliche Bekämpfungsmaßnahmen feststellt, wenn eine Besichtigung des Schiffes durchgeführt wird und die erforderlichen Bekämpfungsmaßnahmen im Hafen nicht durchgeführt werden können.
+
+Bei der Überprüfung der Schiffshygiene sind die Empfehlungen der Weltgesundheitsorganisation zu beachten. Die Schiffshygienebescheinigung ist der Schiffsführerin oder dem Schiffsführer auszuhändigen.
 
 (6) Der Hafenärztliche Dienst informiert die zuständige Gesundheitsbehörde des nächsten Anlaufhafens in den Fällen des Absatzes 5 Nummer 3 Buchstabe b oder wenn im nächsten Anlaufhafen die Durchführung angeordneter Schiffshygienemaßnahmen oder ihr Erfolg nachgeprüft werden muss.
 
@@ -412,7 +504,13 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 3. das Verfahren zur Überprüfung der Schiffshygiene einschließlich der Gebührenerhebung, zur Erstellung von Schiffshygienebescheinigungen und zur Benennung von zur Erteilung von Schiffshygienebescheinigungen befugten Häfen nach Artikel 20 Absatz 2 und 3 IGV,
 
-4. die Verpflichtung von a)Reisenden, nach Artikel 23 Absatz 1 Buchstabe a IGV bei Ankunft oder Abreise Informationen über Zielort und Reiseroute zu geben,b)Beförderern, entsprechende Daten zu erheben, zu speichern und der zuständigen Behörde zu übermitteln,damit zum Zweck des Gesundheitsschutzes mit Reisenden Kontakt aufgenommen werden kann, Reisenden, nach Artikel 23 Absatz 1 Buchstabe a IGV bei Ankunft oder Abreise Informationen über Zielort und Reiseroute zu geben, Beförderern, entsprechende Daten zu erheben, zu speichern und der zuständigen Behörde zu übermitteln,
+4. die Verpflichtung von
+
+a) Reisenden, nach Artikel 23 Absatz 1 Buchstabe a IGV bei Ankunft oder Abreise Informationen über Zielort und Reiseroute zu geben,
+
+b) Beförderern, entsprechende Daten zu erheben, zu speichern und der zuständigen Behörde zu übermitteln,
+
+damit zum Zweck des Gesundheitsschutzes mit Reisenden Kontakt aufgenommen werden kann,
 
 5. die Festlegung des Inhalts von Aussteigekarten, die zur Ermittlung von Kontaktpersonen einzusetzen sind,
 
@@ -420,7 +518,13 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 7. die Fälle, in denen von Reisenden nach Artikel 23 Absatz 1 Buchstabe a Ziffer iii und Absatz 2 IGV bei Ankunft und Abreise eine ärztliche Untersuchung verlangt wird,
 
-8. die Verpflichtung von Beförderern nach Artikel 24 sowie nach den Anlagen 4 und 5 IGV, a)Empfehlungen der Weltgesundheitsorganisation oder nationale Empfehlungen umzusetzen,b)Reisende über die zur Anwendung an Bord empfohlenen Gesundheitsmaßnahmen zu informieren oderc)Beförderungsmittel frei von Infektions- und Verseuchungsquellen zu halten, Empfehlungen der Weltgesundheitsorganisation oder nationale Empfehlungen umzusetzen, Reisende über die zur Anwendung an Bord empfohlenen Gesundheitsmaßnahmen zu informieren oder Beförderungsmittel frei von Infektions- und Verseuchungsquellen zu halten,
+8. die Verpflichtung von Beförderern nach Artikel 24 sowie nach den Anlagen 4 und 5 IGV,
+
+a) Empfehlungen der Weltgesundheitsorganisation oder nationale Empfehlungen umzusetzen,
+
+b) Reisende über die zur Anwendung an Bord empfohlenen Gesundheitsmaßnahmen zu informieren oder
+
+c) Beförderungsmittel frei von Infektions- und Verseuchungsquellen zu halten,
 
 9. die Verpflichtung von Container-Verladern, nach Artikel 34 IGV Container und Container-Verladeplätze für den internationalen Verkehr frei von Infektions- und Verseuchungsquellen zu halten und Möglichkeiten zur Überprüfung und Absonderung von Containern zu schaffen,
 
@@ -430,7 +534,11 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 12. die Umsetzung von vorübergehenden und ständigen Empfehlungen der Weltgesundheitsorganisation nach den Artikeln 15 und 16 IGV,
 
-13. eine von den Vorschriften dieses Gesetzes abweichende Zuständigkeit von Behörden des Bundes für die Durchführung der IGV in Bezug auf a)Luftfahrzeuge und Schiffe der Bundeswehr, der Bundespolizei und des Fischereischutzes und andere Luftfahrzeuge und Schiffe des Bundes mit hoheitlichen Aufgaben undb)die Zusammenarbeit dieser Behörden mit den sonst nach Landesrecht zuständigen Behörden. Luftfahrzeuge und Schiffe der Bundeswehr, der Bundespolizei und des Fischereischutzes und andere Luftfahrzeuge und Schiffe des Bundes mit hoheitlichen Aufgaben und die Zusammenarbeit dieser Behörden mit den sonst nach Landesrecht zuständigen Behörden.
+13. eine von den Vorschriften dieses Gesetzes abweichende Zuständigkeit von Behörden des Bundes für die Durchführung der IGV in Bezug auf
+
+a) Luftfahrzeuge und Schiffe der Bundeswehr, der Bundespolizei und des Fischereischutzes und andere Luftfahrzeuge und Schiffe des Bundes mit hoheitlichen Aufgaben und
+
+b) die Zusammenarbeit dieser Behörden mit den sonst nach Landesrecht zuständigen Behörden.
 
 (2) Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur, dem Bundesministerium für Wirtschaft und Energie sowie dem Bundesministerium des Innern, für Bau und Heimat mit Zustimmung des Bundesrates durch Rechtsverordnung die Aussteigekarte in Anlage 1 oder das Gebührenverzeichnis in Anlage 2 zu ändern oder zu ergänzen, wenn dies zur Anpassung an internationale Standards oder zur Anpassung der Gebührensätze erforderlich ist.
 
@@ -468,26 +576,204 @@ Beförderer haben ihre Beförderungsmittel frei von Infektions- und Verseuchungs
 
 Wer vorsätzlich eine der in § 21 Absatz 1 Nummer 6 bezeichneten Handlungen begeht und dadurch eine bedrohliche Krankheit verbreitet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
-### Anlage 1 — (zu § 12 Absatz 1)
+### Anlage 1 — (zu § 12 Absatz 1) Aussteigekarte
 
-### Anlage 1a — (zu § 17 Absatz 3)
+(Fundstelle: BGBl. I 2017, 2630 - 2631)
 
-### Anlage 2 — (zu § 18 Absatz 6 und § 19 Absatz 7)
+[Abbildung: siehe amtliche Fassung]
 
-1. Die Gebühr für individuell zurechenbare öffentliche Leistungen nach § 18 Absatz 1 bis 5(Erteilung der freien Verkehrserlaubnis) beträgt, wenn die gesundheitlichen Verhältnisse anBord ermittelt werden müssen,75 Euro.
+[Abbildung: siehe amtliche Fassung]
 
-2. Die Gebühr für individuell zurechenbare öffentliche Leistungen nach § 19 Absatz 5 Satz 1 Nummer 1 (Bescheinigung über die Befreiung von Schiffshygienemaßnahmen) beträgt a)bei Schiffen, die mehr als zwölf Personen gewerblich befördern oder hierfür zugelassen und eingesetzt sind (Fahrgastschiffe) aa)bis 2 000 Bruttoraumzahl (BRZ)245 Euro,bb)von 2 001 bis 10 000 BRZ490 Euro,cc)ab 10 001 BRZ670 Euro,b)bei Binnenschiffen120 Euro,c)bei allen anderen Schiffstypen aa)bis 1 000 BRZ120 Euro,bb)von 1 001 bis 2 000 BRZ180 Euro,cc)von 2 001 bis 35 000 BRZ245 Euro,dd)von 35 001 bis 85 000 BRZ305 Euro,ee)ab 85 001 BRZ400 Euro. bei Schiffen, die mehr als zwölf Personen gewerblich befördern oder hierfür zugelassen und eingesetzt sind (Fahrgastschiffe) aa)bis 2 000 Bruttoraumzahl (BRZ)245 Euro,bb)von 2 001 bis 10 000 BRZ490 Euro,cc)ab 10 001 BRZ670 Euro, bis 2 000 Bruttoraumzahl (BRZ)245 Euro, von 2 001 bis 10 000 BRZ490 Euro, ab 10 001 BRZ670 Euro, bei Binnenschiffen120 Euro, bei allen anderen Schiffstypen aa)bis 1 000 BRZ120 Euro,bb)von 1 001 bis 2 000 BRZ180 Euro,cc)von 2 001 bis 35 000 BRZ245 Euro,dd)von 35 001 bis 85 000 BRZ305 Euro,ee)ab 85 001 BRZ400 Euro. bis 1 000 BRZ120 Euro, von 1 001 bis 2 000 BRZ180 Euro, von 2 001 bis 35 000 BRZ245 Euro, von 35 001 bis 85 000 BRZ305 Euro, ab 85 001 BRZ400 Euro.
+### Anlage 1a — (zu § 17 Absatz 3) Aussteigekarte für Reisende/Passenger Locator Card
 
-3. Für individuell zurechenbare öffentliche Leistungen nach § 19 Absatz 5 Satz 1 Nummer 2 (Bescheinigung über die Durchführung von Schiffshygienemaßnahmen) werden die Gebühren nach Nummer 2 erhoben zuzüglich a)bei Fahrgastschiffen aa)bis 2 000 BRZ90 Euro,bb)von 2 001 bis 10 000 BRZ155 Euro,cc)ab 10 001 BRZ230 Euro,b)bei Binnenschiffen45 Euro,c)bei allen anderen Schiffstypen aa)bis 2 000 BRZ45 Euro,bb)von 2 001 bis 35 000 BRZ75 Euro,cc)von 35 001 bis 85 000 BRZ105 Euro,dd)ab 85 001 BRZ135 Euro. bei Fahrgastschiffen aa)bis 2 000 BRZ90 Euro,bb)von 2 001 bis 10 000 BRZ155 Euro,cc)ab 10 001 BRZ230 Euro, bis 2 000 BRZ90 Euro, von 2 001 bis 10 000 BRZ155 Euro, ab 10 001 BRZ230 Euro, bei Binnenschiffen45 Euro, bei allen anderen Schiffstypen aa)bis 2 000 BRZ45 Euro,bb)von 2 001 bis 35 000 BRZ75 Euro,cc)von 35 001 bis 85 000 BRZ105 Euro,dd)ab 85 001 BRZ135 Euro. bis 2 000 BRZ45 Euro, von 2 001 bis 35 000 BRZ75 Euro, von 35 001 bis 85 000 BRZ105 Euro, ab 85 001 BRZ135 Euro.
+(Fundstelle: BGBl. I 2017, 2632 - 2633)
 
-4. Für individuell zurechenbare öffentliche Leistungen nach § 19 Absatz 5 Satz 1 Nummer 1 oder Nummer 2, die von Montag bis Freitag in der Zeit von 21 Uhr bis 6 Uhr, am Wochenende oder an einem Feiertag erbracht werden, beträgt der Zuschlag a)bei Fahrgastschiffen aa)bis 2 000 BRZ105 Euro,bb)von 2 001 bis 10 000 BRZ210 Euro,cc)ab 10 001 BRZ290 Euro,b)bei Binnenschiffen55 Euro,c)bei allen anderen Schiffstypen aa)bis 1 000 BRZ55 Euro,bb)von 1 001 bis 2 000 BRZ80 Euro,cc)von 2 001 bis 35 000 BRZ110 Euro,dd)von 35 001 bis 85 000 BRZ135 Euro,ee)ab 85 001 BRZ175 Euro. bei Fahrgastschiffen aa)bis 2 000 BRZ105 Euro,bb)von 2 001 bis 10 000 BRZ210 Euro,cc)ab 10 001 BRZ290 Euro, bis 2 000 BRZ105 Euro, von 2 001 bis 10 000 BRZ210 Euro, ab 10 001 BRZ290 Euro, bei Binnenschiffen55 Euro, bei allen anderen Schiffstypen aa)bis 1 000 BRZ55 Euro,bb)von 1 001 bis 2 000 BRZ80 Euro,cc)von 2 001 bis 35 000 BRZ110 Euro,dd)von 35 001 bis 85 000 BRZ135 Euro,ee)ab 85 001 BRZ175 Euro. bis 1 000 BRZ55 Euro, von 1 001 bis 2 000 BRZ80 Euro, von 2 001 bis 35 000 BRZ110 Euro, von 35 001 bis 85 000 BRZ135 Euro, ab 85 001 BRZ175 Euro.
+[Abbildung: siehe amtliche Fassung]
 
-5. Die Gebühr erhöht sich durch eine Wegepauschale für Anfahrten über 15 km je angefangenehalbe Stunde um25 Euro.
+[Abbildung: siehe amtliche Fassung]
 
-6. Die Gebühr für die Verlängerung einer Schiffshygienebescheinigung nach § 19 Absatz 5 Satz 1 Nummer 3 beträgt a)in den Fällen des § 19 Absatz 5 Satz 1 Nummer 3 Buchstabe a70 Euro,b)in den Fällen des § 19 Absatz 5 Satz 1 Nummer 3 Buchstabe b die Hälfte der Gebühr nach Nummer 2. in den Fällen des § 19 Absatz 5 Satz 1 Nummer 3 Buchstabe a70 Euro, in den Fällen des § 19 Absatz 5 Satz 1 Nummer 3 Buchstabe b die Hälfte der Gebühr nach Nummer 2.
+### Anlage 2 — (zu § 18 Absatz 6 und § 19 Absatz 7) Gebührenverzeichnis
 
-7. Verzögert sich die Besichtigung des Schiffes nach dem Eintreffen der oder des Beauftragten des Hafenärztlichen Dienstes aus Gründen, die die Gebührenschuldnerin oder der Gebührenschuldner zu vertreten hat, insbesondere weil sie oder er den Verpflichtungen nach § 19 Absatz 4 Satz 2 nicht nachkommt, so wird für jede angefangene halbe Stunde der Verzögerung eine zusätzliche Gebühr erhoben in Höhe von40 Euro.
+(Fundstelle: BGBl. I 2017, 2634 – 2635)
 
-8. Für den Mehraufwand auf Grund von erforderlichen Wiederholungsuntersuchungen, auf Grund ärztlicher Beurteilungen oder auf Grund der Einleitung oder Durchführung sonstiger Maßnahmen erhöht sich die Gebühr je angefangene halbe Stunde um40 Euro.
+1.
 
-9. Die Gebühr für eine Zweitschrift der Bescheinigungen nach § 19 Absatz 5 Satz 1 Nummer 1 und 2 beträgt35 Euro.
+| Die Gebühr für individuell zurechenbare öffentliche Leistungen nach § 18 Absatz 1 bis 5 (Erteilung der freien Verkehrserlaubnis) beträgt, wenn die gesundheitlichen Verhältnisse an Bord ermittelt werden müssen, | 75 Euro. |
+| --- | --- |
+
+2. Die Gebühr für individuell zurechenbare öffentliche Leistungen nach § 19 Absatz 5 Satz 1 Nummer 1 (Bescheinigung über die Befreiung von Schiffshygienemaßnahmen) beträgt
+
+a) bei Schiffen, die mehr als zwölf Personen gewerblich befördern oder hierfür zugelassen und eingesetzt sind (Fahrgastschiffe)
+
+aa)
+
+| bis 2 000 Bruttoraumzahl (BRZ) | 245 Euro, |
+| --- | --- |
+
+bb)
+
+| von 2 001 bis 10 000 BRZ | 490 Euro, |
+| --- | --- |
+
+cc)
+
+| ab 10 001 BRZ | 670 Euro, |
+| --- | --- |
+
+b)
+
+| bei Binnenschiffen | 120 Euro, |
+| --- | --- |
+
+c) bei allen anderen Schiffstypen
+
+aa)
+
+| bis 1 000 BRZ | 120 Euro, |
+| --- | --- |
+
+bb)
+
+| von 1 001 bis 2 000 BRZ | 180 Euro, |
+| --- | --- |
+
+cc)
+
+| von 2 001 bis 35 000 BRZ | 245 Euro, |
+| --- | --- |
+
+dd)
+
+| von 35 001 bis 85 000 BRZ | 305 Euro, |
+| --- | --- |
+
+ee)
+
+| ab 85 001 BRZ | 400 Euro. |
+| --- | --- |
+
+3. Für individuell zurechenbare öffentliche Leistungen nach § 19 Absatz 5 Satz 1 Nummer 2 (Bescheinigung über die Durchführung von Schiffshygienemaßnahmen) werden die Gebühren nach Nummer 2 erhoben zuzüglich
+
+a) bei Fahrgastschiffen
+
+aa)
+
+| bis 2 000 BRZ | 90 Euro, |
+| --- | --- |
+
+bb)
+
+| von 2 001 bis 10 000 BRZ | 155 Euro, |
+| --- | --- |
+
+cc)
+
+| ab 10 001 BRZ | 230 Euro, |
+| --- | --- |
+
+b)
+
+| bei Binnenschiffen | 45 Euro, |
+| --- | --- |
+
+c) bei allen anderen Schiffstypen
+
+aa)
+
+| bis 2 000 BRZ | 45 Euro, |
+| --- | --- |
+
+bb)
+
+| von 2 001 bis 35 000 BRZ | 75 Euro, |
+| --- | --- |
+
+cc)
+
+| von 35 001 bis 85 000 BRZ | 105 Euro, |
+| --- | --- |
+
+dd)
+
+| ab 85 001 BRZ | 135 Euro. |
+| --- | --- |
+
+4. Für individuell zurechenbare öffentliche Leistungen nach § 19 Absatz 5 Satz 1 Nummer 1 oder Nummer 2, die von Montag bis Freitag in der Zeit von 21 Uhr bis 6 Uhr, am Wochenende oder an einem Feiertag erbracht werden, beträgt der Zuschlag
+
+a) bei Fahrgastschiffen
+
+aa)
+
+| bis 2 000 BRZ | 105 Euro, |
+| --- | --- |
+
+bb)
+
+| von 2 001 bis 10 000 BRZ | 210 Euro, |
+| --- | --- |
+
+cc)
+
+| ab 10 001 BRZ | 290 Euro, |
+| --- | --- |
+
+b)
+
+| bei Binnenschiffen | 55 Euro, |
+| --- | --- |
+
+c) bei allen anderen Schiffstypen
+
+aa)
+
+| bis 1 000 BRZ | 55 Euro, |
+| --- | --- |
+
+bb)
+
+| von 1 001 bis 2 000 BRZ | 80 Euro, |
+| --- | --- |
+
+cc)
+
+| von 2 001 bis 35 000 BRZ | 110 Euro, |
+| --- | --- |
+
+dd)
+
+| von 35 001 bis 85 000 BRZ | 135 Euro, |
+| --- | --- |
+
+ee)
+
+| ab 85 001 BRZ | 175 Euro. |
+| --- | --- |
+
+5.
+
+| Die Gebühr erhöht sich durch eine Wegepauschale für Anfahrten über 15 km je angefangene halbe Stunde um | 25 Euro. |
+| --- | --- |
+
+6. Die Gebühr für die Verlängerung einer Schiffshygienebescheinigung nach § 19 Absatz 5 Satz 1 Nummer 3 beträgt
+
+a)
+
+| in den Fällen des § 19 Absatz 5 Satz 1 Nummer 3 Buchstabe a | 70 Euro, |
+| --- | --- |
+
+b) in den Fällen des § 19 Absatz 5 Satz 1 Nummer 3 Buchstabe b die Hälfte der Gebühr nach Nummer 2.
+
+7.
+
+| Verzögert sich die Besichtigung des Schiffes nach dem Eintreffen der oder des Beauftragten des Hafenärztlichen Dienstes aus Gründen, die die Gebührenschuldnerin oder der Gebührenschuldner zu vertreten hat, insbesondere weil sie oder er den Verpflichtungen nach § 19 Absatz 4 Satz 2 nicht nachkommt, so wird für jede angefangene halbe Stunde der Verzögerung eine zusätzliche Gebühr erhoben in Höhe von | 40 Euro. |
+| --- | --- |
+
+8.
+
+| Für den Mehraufwand auf Grund von erforderlichen Wiederholungsuntersuchungen, auf Grund ärztlicher Beurteilungen oder auf Grund der Einleitung oder Durchführung sonstiger Maßnahmen erhöht sich die Gebühr je angefangene halbe Stunde um | 40 Euro. |
+| --- | --- |
+
+9.
+
+| Die Gebühr für eine Zweitschrift der Bescheinigungen nach § 19 Absatz 5 Satz 1 Nummer 1 und 2 beträgt | 35 Euro. |
+| --- | --- |

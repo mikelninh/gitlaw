@@ -14,7 +14,15 @@ Auf Grund des § 78 Absatz 2 Satz 2 bis 5 in Verbindung mit § 78 Absatz 2 Satz 
 
 Die Registerbehörde nimmt folgende Verwahrangaben in das Zentrale Testamentsregister auf:
 
-1. Daten des Erblassers a)Familienname, Geburtsname, Vornamen und Geschlecht,b)Tag und Ort der Geburt,c)Geburtsstandesamt und Geburtenregisternummer, wenn die Geburt im Inland beurkundet wurde,d)Staat der Geburt, wenn der Erblasser im Ausland geboren wurde, Familienname, Geburtsname, Vornamen und Geschlecht, Tag und Ort der Geburt, Geburtsstandesamt und Geburtenregisternummer, wenn die Geburt im Inland beurkundet wurde, Staat der Geburt, wenn der Erblasser im Ausland geboren wurde,
+1. Daten des Erblassers
+
+a) Familienname, Geburtsname, Vornamen und Geschlecht,
+
+b) Tag und Ort der Geburt,
+
+c) Geburtsstandesamt und Geburtenregisternummer, wenn die Geburt im Inland beurkundet wurde,
+
+d) Staat der Geburt, wenn der Erblasser im Ausland geboren wurde,
 
 2. Bezeichnung und Anschrift der Verwahrstelle,
 
@@ -23,6 +31,8 @@ Die Registerbehörde nimmt folgende Verwahrangaben in das Zentrale Testamentsreg
 4. Art und Datum der Errichtung der erbfolgerelevanten Urkunde und
 
 5. Name, Amtssitz und Urkundenrollen-Nummer des Notars bei notariellen Urkunden.
+
+Die Registerbehörde kann zusätzliche Angaben aufnehmen, die für das Auffinden der erbfolgerelevanten Urkunde erforderlich sind.
 
 ### § 2 — Meldung zum Register
 
@@ -55,6 +65,8 @@ Ein Verwahrdatensatz wird von der Registerbehörde
 2. berichtigt, wenn die registrierten Verwahrangaben fehlerhaft sind,
 
 3. ergänzt, wenn die registrierten Verwahrangaben unvollständig sind.
+
+Ein Notar kann die Löschung eines Verwahrdatensatzes einer in die besondere amtliche Verwahrung zu verbringenden erbfolgerelevanten Urkunde oder die Berichtigung der Angabe des Verwahrgerichts nur herbeiführen, solange deren Eingang nicht nach § 3 Absatz 3 Satz 2 bestätigt ist. § 3 Absatz 2 gilt entsprechend.
 
 ### § 6 — Inhalt der Sterbefallmitteilungen
 
@@ -98,6 +110,8 @@ Ein Verwahrdatensatz wird von der Registerbehörde
 
 7. etwaige Anhaltspunkte für die Erforderlichkeit von Maßnahmen zur Nachlasssicherung.
 
+Sonstige Angaben nach den Sätzen 1 und 2, die der Registerbehörde elektronisch übermittelt werden, löscht diese unverzüglich, nachdem das Verfahren nach § 7 abgeschlossen ist.
+
 (3) Die Daten nach den Absätzen 1 und 2 werden der Registerbehörde von dem zuständigen Standesamt nur mitgeteilt, soweit sie diesem bekannt sind.
 
 ### § 7 — Benachrichtigungen im Sterbefall
@@ -120,6 +134,8 @@ Ein Verwahrdatensatz wird von der Registerbehörde
 
 2. erklärt, dass die in § 78f Absatz 1 der Bundesnotarordnung genannten Voraussetzungen vorliegen.
 
+Das Vorliegen der Voraussetzungen des § 78f Absatz 1 Satz 2 und 3 der Bundesnotarordnung prüft die Registerbehörde nur, wenn sie dazu nach den Umständen des Einzelfalls Anlass hat.
+
 (1a) Die Registerbehörde erteilt nach § 78f Absatz 1a der Bundesnotarordnung Auskunft aus dem Zentralen Testamentsregister, wenn die ersuchende Stelle
 
 1. ihr Geschäftszeichen und zur Person des Erblassers mindestens seinen Geburtsnamen, sein Geburtsdatum und seinen Geburtsort angibt,
@@ -127,6 +143,8 @@ Ein Verwahrdatensatz wird von der Registerbehörde
 2. das Sterbedatum und den Sterbeort des Erblassers angibt oder die Einwilligung des Erblassers nach § 78f Absatz 1 Satz 3 der Bundesnotarordnung vorlegt und
 
 3. erklärt, dass die in § 78f Absatz 1a der Bundesnotarordnung genannten Voraussetzungen vorliegen.
+
+Absatz 1 Satz 2 gilt entsprechend.
 
 (2) Für die Kontrolle der Zulässigkeit der Ersuchen und für die Sicherstellung der ordnungsgemäßen Datenverarbeitung protokolliert die Registerbehörde bei allen nach Absatz 1 erteilten Auskünften elektronisch die ersuchende Stelle, deren Angaben nach Absatz 1 Satz 1, den Zeitpunkt des Ersuchens, die betroffenen Registereinträge sowie die übermittelten Daten. Die ein Auskunftsverfahren nach Absatz 1a betreffenden Dokumente hat die Registerbehörde in Papierform aufzubewahren oder elektronisch zu speichern.
 

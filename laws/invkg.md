@@ -2,7 +2,7 @@
 
 **Abkürzung:** InvKG
 **Ausfertigungsdatum:** 2020-08-08
-**Stand:** Geändert durch Art. 9 G v. 22.12.2023 I Nr. 409
+**Stand:** Zuletzt geändert durch Art. 5 G v. 20.7.2026 I Nr. 215
 
 ---
 
@@ -14,7 +14,7 @@
 
 (2) Die Finanzhilfen dienen im Rahmen der Förderziele nach Absatz 1 insbesondere der Bewältigung des Strukturwandels und der Sicherung der Beschäftigung im Zuge des Ausstiegs aus dem Braunkohleabbau und der Verstromung von Braunkohle.
 
-(3) Die Länder haben sich für die Fördergebiete nach § 2 Leitbilder nach den Anlagen 1 bis 3 gegeben, die sich auf eine nachhaltige Entwicklung in einem umfassenden ökonomischen, ökologischen und sozialen Verständnis beziehen. Die Leitbilder beschreiben in Umsetzung der Förderziele nach den Absätzen 1 und 2 Ansatzpunkte für die regionale Entwicklung und die Verwendung der Finanzhilfen. Sie können im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz weiterentwickelt und an die Strukturentwicklung der Reviere angepasst werden.
+(3) Die Länder haben sich für die Fördergebiete nach § 2 Leitbilder nach den Anlagen 1 bis 3 gegeben, die sich auf eine nachhaltige Entwicklung in einem umfassenden ökonomischen, ökologischen und sozialen Verständnis beziehen. Die Leitbilder beschreiben in Umsetzung der Förderziele nach den Absätzen 1 und 2 Ansatzpunkte für die regionale Entwicklung und die Verwendung der Finanzhilfen. Sie können im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie weiterentwickelt und an die Strukturentwicklung der Reviere angepasst werden.
 
 (4) Die Förderziele nach den Absätzen 1 und 2 sind auch für die Maßnahmen der Kapitel 3 und 4 maßgebend.
 
@@ -22,21 +22,37 @@
 
 Fördergebiete sind das Lausitzer Revier, das Rheinische Revier und das Mitteldeutsche Revier, die sich jeweils aus den folgenden Gemeinden und Gemeindeverbänden zusammensetzen:
 
-1. das Lausitzer Revier aus den Gemeinden und Gemeindeverbänden: a)in Brandenburg: Landkreis Elbe-Elster, Landkreis Oberspreewald-Lausitz, Landkreis Dahme-Spreewald, Landkreis Spree-Neiße, kreisfreie Stadt Cottbus,b)im Freistaat Sachsen: Landkreis Bautzen, Landkreis Görlitz; in Brandenburg: Landkreis Elbe-Elster, Landkreis Oberspreewald-Lausitz, Landkreis Dahme-Spreewald, Landkreis Spree-Neiße, kreisfreie Stadt Cottbus, im Freistaat Sachsen: Landkreis Bautzen, Landkreis Görlitz;
+1. das Lausitzer Revier aus den Gemeinden und Gemeindeverbänden:
+
+a) in Brandenburg: Landkreis Elbe-Elster, Landkreis Oberspreewald-Lausitz, Landkreis Dahme-Spreewald, Landkreis Spree-Neiße, kreisfreie Stadt Cottbus,
+
+b) im Freistaat Sachsen: Landkreis Bautzen, Landkreis Görlitz;
 
 2. das Rheinische Revier aus den Gemeinden und Gemeindeverbänden Rhein-Kreis Neuss, Kreis Düren, Rhein-Erft-Kreis, Städteregion Aachen, Kreis Heinsberg, Kreis Euskirchen, Stadt Mönchengladbach;
 
-3. das Mitteldeutsche Revier aus den Gemeinden und Gemeindeverbänden: a)im Freistaat Sachsen: Landkreis Leipzig, Stadt Leipzig, Landkreis Nordsachsen,b)in Sachsen-Anhalt: Burgenlandkreis, Saalekreis, kreisfreie Stadt Halle, Landkreis Mansfeld-Südharz, Landkreis Anhalt-Bitterfeld. im Freistaat Sachsen: Landkreis Leipzig, Stadt Leipzig, Landkreis Nordsachsen, in Sachsen-Anhalt: Burgenlandkreis, Saalekreis, kreisfreie Stadt Halle, Landkreis Mansfeld-Südharz, Landkreis Anhalt-Bitterfeld.
+3. das Mitteldeutsche Revier aus den Gemeinden und Gemeindeverbänden:
+
+a) im Freistaat Sachsen: Landkreis Leipzig, Stadt Leipzig, Landkreis Nordsachsen,
+
+b) in Sachsen-Anhalt: Burgenlandkreis, Saalekreis, kreisfreie Stadt Halle, Landkreis Mansfeld-Südharz, Landkreis Anhalt-Bitterfeld.
 
 ### § 3 — Verteilung
 
 (1) Der in § 1 Absatz 1 festgelegte Betrag verteilt sich wie folgt:
 
-1. 43 Prozent für das Lausitzer Revier, davon a)60 Prozent für Brandenburg undb)40 Prozent für den Freistaat Sachsen, 60 Prozent für Brandenburg und 40 Prozent für den Freistaat Sachsen,
+1. 43 Prozent für das Lausitzer Revier, davon
+
+a) 60 Prozent für Brandenburg und
+
+b) 40 Prozent für den Freistaat Sachsen,
 
 2. 37 Prozent für das Rheinische Revier und
 
-3. 20 Prozent für das Mitteldeutsche Revier, davon a)60 Prozent für Sachsen-Anhalt undb)40 Prozent für den Freistaat Sachsen. 60 Prozent für Sachsen-Anhalt und 40 Prozent für den Freistaat Sachsen.
+3. 20 Prozent für das Mitteldeutsche Revier, davon
+
+a) 60 Prozent für Sachsen-Anhalt und
+
+b) 40 Prozent für den Freistaat Sachsen.
 
 (2) Daraus ergibt sich die folgende Verteilung nach Ländern:
 
@@ -98,13 +114,15 @@ Fördergebiete sind das Lausitzer Revier, das Rheinische Revier und das Mittelde
 
 3. Förderperiode 3 von 2033 bis einschließlich 2038, in der Finanzhilfen in Höhe von bis zu 4 Milliarden Euro gewährt werden.
 
-(2) In der Förderperiode 1 können Investitionen gefördert werden, wenn sie nach dem 1. Januar 2020 begonnen werden. Vor dem 1. Januar 2020 begonnene Investitionen, aber noch nicht abgeschlossene Maßnahmen können gefördert werden, wenn gegenüber dem Bund erklärt wird, dass es sich um selbstständige Abschnitte eines laufenden Vorhabens handelt. Dies gilt insbesondere für Investitionen aus dem Sofortprogramm der Bundesregierung, die im Rahmen des Bundeshaushalts 2019 insbesondere durch Kapitel 6002 Titel 686 01 „Verstärkung von Zuschüssen für Maßnahmen regionaler Strukturpolitik/Strukturwandel Kohlepolitik“ gefördert wurden.
+(2) Abweichend von Absatz 1 können auf Antrag eines Bundeslandes nach § 3 Absatz 2 bis zu 10 Prozent der nach Absatz 1 maximal gewährten Finanzhilfen zu seiner Nutzung in nachfolgende Förderperioden übertragen werden. Über den Antrag entscheidet das Bundesministerium für Wirtschaft und Energie im Einvernehmen mit dem Bundesministerium der Finanzen und dem Haushaltsausschuss des Deutschen Bundestages unter Berücksichtigung einer Stellungnahme des Bund-Länder-Koordinierungsgremiums nach § 25, welche die Höhe der übertragenen maximal gewährten Finanzhilfen, die Verteilung auf die Bundesländer sowie die aufnehmenden Förderperioden festlegt. Der Antrag ist spätestens vier Monate vor Ende der Förderperiode, aus der Finanzhilfen übertragen werden sollen, bei dem Bundesministerium für Wirtschaft und Energie einzureichen. Die Übertragung ist nur zulässig, soweit nach der Übertragung die maximal gewährten Finanzhilfen in den Förderperioden 2 und 3 nach Absatz 1 jeweils mindestens 50 Millionen Euro geringer sind als die maximal gewährten Finanzhilfen in der jeweils vorangegangenen Förderperiode. Im Übrigen lässt die Übertragung die länder- und revierspezifischen Gesamtanteile der Finanzhilfen nach § 3 Absatz 2 unberührt.
 
-(3) Im Jahr 2038 können Finanzhilfen nur für Investitionsvorhaben oder selbstständige Abschnitte von Investitionsvorhaben eingesetzt werden, die bis zum 31. Dezember 2040 vollständig abgenommen wurden und bis 31. Dezember 2041 vollständig abgerechnet werden.
+(3) In der Förderperiode 1 können Investitionen gefördert werden, wenn sie nach dem 1. Januar 2020 begonnen werden. Vor dem 1. Januar 2020 begonnene Investitionen, aber noch nicht abgeschlossene Maßnahmen können gefördert werden, wenn gegenüber dem Bund erklärt wird, dass es sich um selbstständige Abschnitte eines laufenden Vorhabens handelt. Dies gilt insbesondere für Investitionen aus dem Sofortprogramm der Bundesregierung, die im Rahmen des Bundeshaushalts 2019 insbesondere durch Kapitel 6002 Titel 686 01 „Verstärkung von Zuschüssen für Maßnahmen regionaler Strukturpolitik/Strukturwandel Kohlepolitik“ gefördert wurden.
 
-(4) Förderfähig sind auch Investitionsvorhaben, bei denen sich die öffentliche Verwaltung zur Erledigung der von ihr wahrzunehmenden Aufgaben über den Lebenszyklus des Vorhabens eines Privaten im Rahmen einer vertraglichen Zusammenarbeit bedient. Dabei kann sie dem privaten Vertragspartner für den investiven Kostenanteil des Vorhabens eine einmalige Vorabfinanzierung gewähren als Öffentlich-Private Partnerschaft (Vorabfinanzierungs-ÖPP). Fördermittel für derartige Vorabfinanzierungs-ÖPP können bis zum 31. Dezember 2038 beantragt werden, wenn bis zum 31. Dezember 2042 die Abnahme und Abrechnung des Investitionsvorhabens erfolgt.
+(4) Werden Investitionsvorhaben oder selbstständige Abschnitte von Investitionsvorhaben vor Ablauf einer Förderperiode nach Absatz 1 bewilligt, können dafür Finanzhilfen dieser Förderperiode bis zu drei Jahre nach deren Ablauf verausgabt und abgerechnet werden. Im Jahr 2038 können Finanzhilfen nur für Investitionsvorhaben oder selbstständige Abschnitte von Investitionsvorhaben eingesetzt werden, die bis zum 31. Dezember 2040 vollständig abgenommen wurden und bis zum 31. Dezember 2041 vollständig abgerechnet werden.
 
-(5) Die Finanzhilfen der Förderperioden 2 und 3 werden nur gewährt, wenn die Überprüfung des Bundesministeriums für Wirtschaft und Klimaschutz nach § 49 des Kohleverstromungsbeendigungsgesetzes ergibt, dass in der jeweils vorausgehenden Förderperiode in den Revieren nach § 2 Stilllegungen von Braunkohleanlagen in dem nach § 4 des Kohleverstromungsbeendigungsgesetzes in Verbindung mit Teil 5 des Kohleverstromungsbeendigungsgesetzes vorgesehenen Umfang erfolgt oder rechtsverbindlich vereinbart worden sind.
+(5) Förderfähig sind auch Investitionsvorhaben, bei denen sich die öffentliche Verwaltung zur Erledigung der von ihr wahrzunehmenden Aufgaben über den Lebenszyklus des Vorhabens eines Privaten im Rahmen einer vertraglichen Zusammenarbeit bedient. Dabei kann sie dem privaten Vertragspartner für den investiven Kostenanteil des Vorhabens eine einmalige Vorabfinanzierung gewähren als Öffentlich-Private Partnerschaft (Vorabfinanzierungs-ÖPP). Fördermittel für derartige Vorabfinanzierungs-ÖPP können bis zum 31. Dezember 2038 beantragt werden, wenn bis zum 31. Dezember 2042 die Abnahme und Abrechnung des Investitionsvorhabens erfolgt.
+
+(6) Die Finanzhilfen der Förderperioden 2 und 3 werden nur gewährt, wenn die Überprüfung des Bundesministeriums für Wirtschaft und Energie nach § 54 des Kohleverstromungsbeendigungsgesetzes ergibt, dass in der jeweils vorausgehenden Förderperiode in den Revieren nach § 2 Stilllegungen von Braunkohleanlagen in dem nach § 4 des Kohleverstromungsbeendigungsgesetzes in Verbindung mit Teil 5 des Kohleverstromungsbeendigungsgesetzes vorgesehenen Umfang erfolgt oder rechtsverbindlich vereinbart worden sind.
 
 ### § 7 — Förderquote und Bewirtschaftung
 
@@ -112,7 +130,7 @@ Fördergebiete sind das Lausitzer Revier, das Rheinische Revier und das Mittelde
 
 (2) Der Bund stellt den Ländern die Finanzhilfe zur eigenen Bewirtschaftung zur Verfügung. Die zuständigen Stellen der Länder sind ermächtigt, die Auszahlung der Bundesmittel anzuordnen, sobald sie zur anteiligen Begleichung erforderlicher und fälliger Zahlungen benötigt werden. Die Länder leiten die Finanzhilfen des Bundes unverzüglich an die Letztempfänger weiter.
 
-(3) Den Ländern obliegt jeweils entsprechend den landesspezifischen Gegebenheiten die Auswahl der Investitionsvorhaben. Diese sind unter enger Einbeziehung der Gemeinden und Gemeindeverbände zu entwickeln und vorzuschlagen. Die Länder teilen dem Bundesministerium für Wirtschaft und Klimaschutz mit,
+(3) Den Ländern obliegt jeweils entsprechend den landesspezifischen Gegebenheiten die Auswahl der Investitionsvorhaben. Diese sind unter enger Einbeziehung der Gemeinden und Gemeindeverbände zu entwickeln und vorzuschlagen. Die Länder teilen dem Bundesministerium für Wirtschaft und Energie mit,
 
 1. in welchen Fördergebieten nach § 2 die Investitionen getätigt werden,
 
@@ -124,11 +142,11 @@ Fördergebiete sind das Lausitzer Revier, das Rheinische Revier und das Mittelde
 
 ### § 8 — Prüfung der Mittelverwendung
 
-(1) Die zuständigen obersten Landesbehörden sind verpflichtet, dem Bundesministerium für Wirtschaft und Klimaschutz die zur Durchführung des Gesetzes erforderlichen Auskünfte zu erteilen. Die Erhebungsrechte des Bundesrechnungshofes nach Artikel 114 Absatz 2 Satz 2 des Grundgesetzes in Verbindung mit § 91 Absatz 1 Nummer 5 der Bundeshaushaltsordnung bleiben unberührt.
+(1) Die zuständigen obersten Landesbehörden sind verpflichtet, dem Bundesministerium für Wirtschaft und Energie die zur Durchführung des Gesetzes erforderlichen Auskünfte zu erteilen. Die Erhebungsrechte des Bundesrechnungshofes nach Artikel 114 Absatz 2 Satz 2 des Grundgesetzes in Verbindung mit § 91 Absatz 1 Nummer 5 der Bundeshaushaltsordnung bleiben unberührt.
 
-(2) Die zuständigen obersten Landesbehörden übersenden dem Bundesministerium für Wirtschaft und Klimaschutz halbjährlich jeweils bis zum 1. April und zum 1. Oktober eines Jahres Übersichten über die zweckentsprechende Verwendung der Bundesmittel der abgeschlossenen Maßnahmen. Das Nähere regelt die Verwaltungsvereinbarung nach § 10.
+(2) Die zuständigen obersten Landesbehörden übersenden dem Bundesministerium für Wirtschaft und Energie halbjährlich jeweils bis zum Ablauf des 31. Januar und bis zum Ablauf des 31. Juli eines Jahres Übersichten über den Stand zur Umsetzung der laufenden Maßnahmen sowie zur zweckentsprechenden Verwendung der Bundesmittel der abgeschlossenen Maßnahmen. Das Nähere regelt die Verwaltungsvereinbarung nach § 10.
 
-(3) Die zuständigen obersten Landesbehörden übersenden dem Koordinierungsgremium nach § 25 jährlich zum 1. Oktober einen Bericht zur Umsetzung der Maßnahmen. Dieser enthält insbesondere Informationen zur Erreichung der in § 1 genannten Förderziele und der in § 4 Absatz 1 genannten Förderbereiche.
+(3) (weggefallen)
 
 ### § 9 — Rückforderung
 
@@ -159,6 +177,8 @@ Die Einzelheiten des Verfahrens zur Gewährung der Finanzhilfen nach diesem Kapi
 3. bis zu 52,5 Millionen für Mecklenburg-Vorpommern,
 
 4. bis zu 128,5 Millionen für das Saarland.
+
+Niedersachsen erhält darüber hinaus für das ehemalige Braunkohlerevier im Landkreis Helmstedt bis zu 90 Millionen Euro. Der Freistaat Thüringen erhält für den Landkreis Altenburger Land bis zu 90 Millionen Euro aus den Mitteln für das Mitteldeutsche Revier gemäß § 3 Absatz 1 Nummer 3.
 
 (3) Die Strukturhilfen dienen im Rahmen der Förderziele nach den Absätzen 1 und 2 insbesondere der Bewältigung des Strukturwandels und der Sicherung der Beschäftigung im Zuge der Beendigung der Verstromung von Steinkohle sowie der Beendigung des Braunkohletagebaus und der Verstromung von Braunkohle in den Landkreisen Helmstedt und Altenburger Land.
 
@@ -198,7 +218,7 @@ Der Bund fördert zweckgebunden Wissenschaft, Forschung, Lehre und Bildung in de
 
 ### § 15 — Bundesförderprogramm
 
-(1) Das Bundesministerium für Wirtschaft und Klimaschutz wird unter Einhaltung des europäischen Beihilfenrechts ein Bundesförderprogramm auflegen. Das Programm unterstützt Projekte, die dazu beitragen, die in den §§ 2, 11 und 12 genannten Gemeinden und Gemeindeverbände zu bundesweiten Modellregionen einer treibhausgasneutralen, ressourceneffizienten und nachhaltigen Entwicklung zu wandeln. Die Länder sind verpflichtet, Begleitgremien unter Beteiligung der für die Regionalentwicklung maßgeblichen Akteure und der Sozialpartner einzurichten. Die Einzelheiten, wie dies durch das Bundesprogramm unterstützt werden kann, werden durch eine Förderrichtlinie des Bundesministeriums für Wirtschaft und Klimaschutz geregelt.
+(1) Das Bundesministerium für Wirtschaft und Energie wird unter Einhaltung des europäischen Beihilfenrechts ein Bundesförderprogramm auflegen. Das Programm unterstützt Projekte, die dazu beitragen, die in den §§ 2, 11 und 12 genannten Gemeinden und Gemeindeverbände zu bundesweiten Modellregionen einer treibhausgasneutralen, ressourceneffizienten und nachhaltigen Entwicklung zu wandeln. Die Länder sind verpflichtet, Begleitgremien unter Beteiligung der für die Regionalentwicklung maßgeblichen Akteure und der Sozialpartner einzurichten. Die Einzelheiten, wie dies durch das Bundesprogramm unterstützt werden kann, werden durch eine Förderrichtlinie des Bundesministeriums für Wirtschaft und Energie geregelt.
 
 (2) Im Rahmen des Förderprogramms werden auch lokale Bündnisse zwischen Gemeinden und Sozialpartnern, insbesondere Revierbegleitausschüsse, gefördert, die bei der Erarbeitung und Umsetzung der regionalen Entwicklungspläne und -maßnahmen eingebunden werden.
 
@@ -224,7 +244,7 @@ Der Bund wird unter Einhaltung des europäischen Beihilfenrechts und vorrangig z
 
 2. Erweiterung des Programms mFUND um ein Programmmodul „Digitalisierung und datenbasierte Innovationen für Mobilität 4.0 und Daseinsvorsorge in den Braunkohlerevieren“,
 
-3. Aufstockung bestehender Förderprogramme des Bundesministeriums für Wirtschaft und Klimaschutz im Bereich alternativer Antriebe und Kraftstoffe oder Elektromobilität sowohl für die Straße als auch die Schiene,
+3. Aufstockung bestehender Förderprogramme des Bundesministeriums für Wirtschaft und Energie im Bereich alternativer Antriebe und Kraftstoffe oder Elektromobilität sowohl für die Straße als auch die Schiene,
 
 4. Fortführung und Weiterentwicklung des Programms „Unternehmen Revier“ zur Förderung von Maßnahmen zur Strukturanpassung in Braunkohleregionen,
 
@@ -284,6 +304,8 @@ Der Bund wird unter Einhaltung des europäischen Beihilfenrechts und vorrangig z
 
 32. Stärkung eines Fahrzeuginstandhaltungswerks in Cottbus.
 
+Die Bundesregierung wird innerhalb des Finanzrahmens weitere Maßnahmen vorrangig zur Stärkung des wirtschaftlichen Wachstums und zur Schaffung von neuen Arbeitsplätzen in den Gebieten nach § 2 realisieren. Maßnahmen, die sich als nicht zielführend erwiesen haben, können beendet werden.
+
 ### § 18 — Ansiedlung von Einrichtungen des Bundes in den Revieren
 
 (1) Die Bundesregierung wird innerhalb eines Zeitraums von zehn Jahren bis zum 31. Dezember 2028 mindestens 5 000 neue, zusätzliche Arbeitsplätze in Behörden des Bundes und sonstigen Bundeseinrichtungen in den Gemeinden und Gemeindeverbänden nach § 2 einrichten.
@@ -292,7 +314,7 @@ Der Bund wird unter Einhaltung des europäischen Beihilfenrechts und vorrangig z
 
 ### § 19 — Einrichtung einer Beratungs- und Koordinierungsstelle zur Dezentralisierung von Bundesaufgaben
 
-(1) Beim Bundesministerium des Innern und für Heimat wird eine Beratungs- und Koordinierungsstelle zur Dezentralisierung von Bundesaufgaben eingerichtet.
+(1) Beim Bundesministerium für Landwirtschaft, Ernährung und Heimat wird eine Beratungs- und Koordinierungsstelle zur Dezentralisierung von Bundesaufgaben eingerichtet.
 
 (2) Die Stelle nimmt mit Blick auf die Ansiedlung und Verstärkung von Behörden des Bundes und sonstigen Bundeseinrichtungen sowie zur Erreichung des Ziels nach § 18 folgende Aufgaben wahr:
 
@@ -328,11 +350,11 @@ Für die Bau- und Ausbauvorhaben nach den §§ 20 und 21 sind die Bestimmungen d
 
 ### § 24 — Transparenz zur Sicherstellung ausreichender Planungskapazitäten
 
-(1) Vor Beginn der Planung und Umsetzung einer der in Kapitel 4 genannten Maßnahmen, die nicht Bestandteil des Maßnahmengesetzvorbereitungsgesetzes und keine Maßnahmen nach Anlage 4 Abschnitt 2 Nummer 25 bis 28 sind, legt das Bundesministerium für Digitales und Verkehr dem Ausschuss für Verkehr und digitale Infrastruktur und dem Haushaltsausschuss des Deutschen Bundestages einen Bericht vor. Dieser Bericht enthält neben einer Beschreibung der Maßnahme eine Stellungnahme, ob und in welchem Umfang ausreichend Planungskapazitäten und Haushaltsmittel für die jeweilige Maßnahme vorhanden sind, die eine Umsetzung der jeweiligen Maßnahme ohne Konkurrenz zu anderen Maßnahmen des Bedarfsplans für die Bundesfernstraßen gemäß der Anlage des Fernstraßenausbaugesetzes in der Fassung der Bekanntmachung vom 20. Januar 2005 (BGBl. I S. 201), das zuletzt durch Artikel 1 des Gesetzes vom 23. Dezember 2016 (BGBl. I S. 3354) geändert worden ist, und des Bedarfsplans für die Bundeschienenwege gemäß der Anlage des Bundesschienenwegeausbaugesetzes vom 15. November 1993 (BGBl. I S. 1874), das zuletzt durch Artikel 1 des Gesetzes vom 23. Dezember 2016 (BGBl. I S. 3221) geändert worden ist, gewährleisten.
+(1) Vor Beginn der Planung und Umsetzung einer der in Kapitel 4 genannten Maßnahmen, die nicht Bestandteil des Maßnahmengesetzvorbereitungsgesetzes und keine Maßnahmen nach Anlage 4 Abschnitt 2 Nummer 25 bis 28 sind, legt das Bundesministerium für Verkehr dem Verkehrsausschuss und dem Haushaltsausschuss des Deutschen Bundestages einen Bericht vor. Dieser Bericht enthält neben einer Beschreibung der Maßnahme eine Stellungnahme, ob und in welchem Umfang ausreichend Planungskapazitäten und Haushaltsmittel für die jeweilige Maßnahme vorhanden sind, die eine Umsetzung der jeweiligen Maßnahme ohne Konkurrenz zu anderen Maßnahmen des Bedarfsplans für die Bundesfernstraßen gemäß der Anlage des Fernstraßenausbaugesetzes in der Fassung der Bekanntmachung vom 20. Januar 2005 (BGBl. I S. 201), das zuletzt durch Artikel 1 des Gesetzes vom 23. Dezember 2016 (BGBl. I S. 3354) geändert worden ist, und des Bedarfsplans für die Bundeschienenwege gemäß der Anlage des Bundesschienenwegeausbaugesetzes vom 15. November 1993 (BGBl. I S. 1874), das zuletzt durch Artikel 1 des Gesetzes vom 23. Dezember 2016 (BGBl. I S. 3221) geändert worden ist, gewährleisten.
 
-(2) Nimmt der Ausschuss für Verkehr und digitale Infrastruktur und der Haushaltsausschuss des Deutschen Bundestages den Bericht nach Absatz 1 zustimmend zur Kenntnis, kann das Bundesministerium für Digitales und Verkehr dem jeweiligen Vorhabenträger die Zustimmung zur Planung und Umsetzung der in Kapitel 4 genannten Maßnahme erteilen. Liegt keine zustimmende Kenntnisnahme vor, kann der Bericht überarbeitet und erneut vorgelegt werden.
+(2) Nehmen der Verkehrsausschuss und der Haushaltsausschuss des Deutschen Bundestages den Bericht nach Absatz 1 zustimmend zur Kenntnis, kann das Bundesministerium für Verkehr dem jeweiligen Vorhabenträger die Zustimmung zur Planung und Umsetzung der in Kapitel 4 genannten Maßnahme erteilen. Liegt keine zustimmende Kenntnisnahme vor, kann der Bericht überarbeitet und erneut vorgelegt werden.
 
-(3) Zum Zwecke der Berichterstellung nach Absatz 1 kann das Bundesministerium für Digitales und Verkehr von der Autobahn GmbH des Bundes, den Ländern, dem Eisenbahninfrastrukturunternehmen, dem Fernstraßen-Bundesamt und dem Eisenbahn-Bundesamt die dafür notwendigen Informationen einholen.
+(3) Zum Zwecke der Berichterstellung nach Absatz 1 kann das Bundesministerium für Verkehr von der Autobahn GmbH des Bundes, den Ländern, dem Eisenbahninfrastrukturunternehmen, dem Fernstraßen-Bundesamt und dem Eisenbahn-Bundesamt die dafür notwendigen Informationen einholen.
 
 ## Kapitel 5: Gemeinsame Vorschriften und Grundsätze
 
@@ -340,7 +362,7 @@ Für die Bau- und Ausbauvorhaben nach den §§ 20 und 21 sind die Bestimmungen d
 
 (1) Die Bundesregierung und die Regierungen der Länder Brandenburg, Nordrhein-Westfalen, Freistaat Sachsen und Sachsen-Anhalt bilden ein Koordinierungsgremium. Dieses begleitet und unterstützt die Bundesregierung und die Regierungen der Länder bei der Durchführung und Umsetzung der Maßnahmen insbesondere nach § 4 und stellt den Projektfluss sicher. Es prüft die Umsetzung entsprechend den Leitbildern, Förderzielen und Förderbereichen. Hierzu analysiert es aktuelle Entwicklungen, berichtet und empfiehlt bei Bedarf entsprechende Anpassungen. Die Empfehlungen sind nicht bindend. Das Koordinierungsgremium ist für die in den Kapiteln 1, 3 und 4 genannten Förderbereiche zuständig.
 
-(2) Das Koordinierungsgremium ist besetzt mit der fachlich zuständigen Vertreterin oder dem fachlich zuständigen Vertreter (Vertretung) auf Staatssekretärsebene des Bundesministeriums für Wirtschaft und Klimaschutz, des Bundesministeriums der Finanzen, des Bundesministeriums des Innern und für Heimat, des Bundesministeriums für Digitales und Verkehr, des Bundesministeriums für Bildung und Forschung, des Bundesministeriums für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, des Bundesministeriums für Arbeit und Soziales, des Bundesministeriums für Ernährung und Landwirtschaft sowie einer Vertretung für jedes Land nach § 1 Absatz 1 Satz 1. Die Vertretung des Bundesministeriums für Wirtschaft und Energie nach Satz 1 übt den Vorsitz aus. Jedes Mitglied kann sich vertreten lassen. Das Koordinierungsgremium kann bei Bedarf weitere Ressorts und Bundesbehörden sowie die für die Regionalentwicklung maßgeblichen Akteure und Sozialpartner beratend hinzuziehen.
+(2) Das Koordinierungsgremium ist besetzt mit der fachlich zuständigen Vertreterin oder dem fachlich zuständigen Vertreter (Vertretung) auf Staatssekretärsebene des Bundesministeriums für Wirtschaft und Energie, des Bundesministeriums der Finanzen, des Bundesministeriums des Innern, des Bundesministeriums für Verkehr, des Bundesministeriums für Forschung, Technologie und Raumfahrt, des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit, des Bundesministeriums für Arbeit und Soziales, des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie einer Vertretung für jedes Land nach § 1 Absatz 1 Satz 1. Die Vertretung des Bundesministeriums für Wirtschaft und Energie nach Satz 1 übt den Vorsitz aus. Jedes Mitglied kann sich vertreten lassen. Das Koordinierungsgremium kann bei Bedarf weitere Ressorts und Bundesbehörden sowie die für die Regionalentwicklung maßgeblichen Akteure und Sozialpartner beratend hinzuziehen.
 
 (3) Jedes Land hat eine Stimme. Das Koordinierungsgremium beschließt mit der Stimme des Bundes und mindestens der Hälfte der Stimmen der Länder.
 
@@ -348,15 +370,15 @@ Für die Bau- und Ausbauvorhaben nach den §§ 20 und 21 sind die Bestimmungen d
 
 ### § 26 — Evaluierung
 
-(1) Das Bundesministerium für Wirtschaft und Klimaschutz evaluiert die Anwendung der Vorschriften dieses Gesetzes und ihre Auswirkung auf die wirtschaftliche Dynamik in den Revieren nach § 2 auf wissenschaftlicher Grundlage alle zwei Jahre, erstmals zum 30. Juni 2023. Dabei sind insbesondere die Wirkungen der Maßnahmen nach den Kapiteln 1, 2 und 5 sowie nach Kapitel 3 mit Ausnahme der §§ 18 und 19 auf die Wertschöpfung, die Arbeitsmarktsituation und das kommunale Steueraufkommen zu untersuchen. Es berichtet hierüber dem Koordinierungsgremium nach § 25, dem Deutschen Bundestag und dem Bundesrat. Die betroffenen Länder, Gemeinden und Gemeindeverbände sind zur Mitwirkung verpflichtet.
+(1) Das Bundesministerium für Wirtschaft und Energie evaluiert die Anwendung der Vorschriften dieses Gesetzes und ihre Auswirkung auf die wirtschaftliche Dynamik in den Revieren nach § 2 auf wissenschaftlicher Grundlage zum Ablauf des 31. Oktober in den Jahren mit ungerader Jahreszahl. Dabei sind insbesondere die Wirkungen der Maßnahmen nach den Kapiteln 1, 2 und 5 sowie nach Kapitel 3 mit Ausnahme der §§ 18 und 19 auf die Wertschöpfung, die Arbeitsmarktsituation und das kommunale Steueraufkommen zu untersuchen. Es berichtet hierüber dem Koordinierungsgremium nach § 25, dem Deutschen Bundestag und dem Bundesrat. Die betroffenen Länder, Gemeinden und Gemeindeverbände sind zur Mitwirkung verpflichtet.
 
-(2) Die Bundesregierung berichtet dem Haushaltsausschuss des Deutschen Bundestages jährlich bis zum 31. Oktober über die zweckentsprechende Verwendung der im Vorjahr nach diesem Gesetz verausgabten Mittel.
+(2) Die Bundesregierung berichtet dem Haushaltsausschuss des Deutschen Bundestages zum Ablauf des 31. Oktober in den Jahren mit ungerader Jahreszahl über die zweckentsprechende Verwendung der im Vorjahr nach diesem Gesetz verausgabten Mittel.
 
-(3) Die Bundesregierung berichtet dem Ausschuss für Wirtschaft und Energie, dem Ausschuss für Inneres und Heimat sowie dem Haushaltsausschuss des Deutschen Bundestages jährlich bis zum 31. Oktober über den Stand der Umsetzung von § 18.
+(3) Die Bundesregierung berichtet dem Ausschuss für Wirtschaft und Energie, dem Ausschuss für Landwirtschaft, Ernährung und Heimat sowie dem Haushaltsausschuss des Deutschen Bundestages zum Ablauf des 31. Oktober in den Jahren mit ungerader Jahreszahl über den Stand der Umsetzung von § 18.
 
-(4) Die Bundesregierung berichtet dem Ausschuss für Wirtschaft und Energie, dem Ausschuss für Verkehr und digitale Infrastruktur sowie dem Haushaltsausschuss des Deutschen Bundestages jährlich bis zum 31. Oktober über den Stand der Umsetzung der Maßnahmen nach den Kapiteln 4 und den Anlagen 4 und 5.
+(4) Die Bundesregierung berichtet dem Ausschuss für Wirtschaft und Energie, dem Verkehrsausschuss sowie dem Haushaltsausschuss des Deutschen Bundestages zum Ablauf des 31. Oktober in den Jahren mit ungerader Jahreszahl über den Stand der Umsetzung der Maßnahmen nach den Kapiteln 4 und den Anlagen 4 und 5.
 
-(5) Die Bundesregierung berichtet dem Haushaltsausschuss, dem Ausschuss für Wirtschaft und Energie sowie dem Ausschuss für Finanzen des Deutschen Bundestages einmalig zum 31. Oktober 2021 über die Wirkung der degressiven Abschreibung für Abnutzung für bewegliche Wirtschaftsgüter als zusätzlicher Investitionsanreiz. Auf dieser Grundlage entscheidet der Deutsche Bundestag über eine Verlängerung dieser Regelungen in den Gebieten gemäß § 2 ab 2022.
+(5) (weggefallen)
 
 ### § 27 — Finanzierung
 
@@ -364,23 +386,53 @@ Für die Bau- und Ausbauvorhaben nach den §§ 20 und 21 sind die Bestimmungen d
 
 (2) Die Maßnahmen nach den Kapiteln 3 und 4 werden in einem Umfang von bis zu 26 Milliarden Euro bis zum Jahr 2038 realisiert. § 3 ist entsprechend anzuwenden.
 
-### Anlage 1 — (zu § 1 Absatz 3)
+### Anlage 1 — (zu § 1 Absatz 3) Leitbild zum Lausitzer Revier (Freistaat Sachsen/Land Brandenburg) vom 14. März 2019
+
+(Fundstelle: BGBl. I 2020, 1803 - 1804)
+
+Strukturentwicklung in der Lausitz
 
 Das Lausitzer Revier ist seit Jahrzehnten Energieregion im Herzen Europas und ein Garant für Versorgungssicherheit in Deutschland. Es ist geprägt durch seine geografische Lage in Nachbarschaft zu Polen und Tschechien. Angesichts des bundespolitisch geplanten Ausstiegs aus der Braunkohleverstromung und der fortschreitenden Transformation des deutschen Energiesystems gilt es, es für den zunehmend globalen Wettbewerb der Regionen mit Bundesmitteln zukunftsfähig aufzustellen und zu einer lebenswerten und innovativen Wirtschaftsregion weiterzuentwickeln. Besondere Bedeutung kommt dabei der zügigen, raumwirksamen Vernetzung des gesamten Reviers mit den Metropolen Berlin, Leipzig und Dresden sowie den regionsinternen Zentren zu. An bestehende Kompetenzen anknüpfend sollen vorhandene Standorte in ihrer Entwicklung gefördert oder innovativ revitalisiert werden, um die volkswirtschaftliche Leistungsfähigkeit des Lausitzer Reviers insgesamt nachhaltig zu sichern.
 
+Europäische Modellregion für den Strukturwandel
+
+Proaktiv die Zukunft gestalten
+
 Eine grundständige Anzahl hochwertiger Industrie- und Dienstleistungsarbeitsplätze in Wissenschaft und Forschung, bei bestehenden und neuen Unternehmen sowie durch die Ansiedlung von Behörden soll das Revier in seiner Wertschöpfung stärken. Voraussetzung ist eine zügige, raumwirksame Vernetzung des gesamten Reviers mit den Metropolen Berlin, Leipzig und Dresden sowie eine rasche Erreichbarkeit innerhalb des Reviers. Die Lausitz soll als eine „Europäische Modellregion“ beispielgebend für einen gelungenen Strukturwandel sein.
 
+Zentraler, europäischer Verflechtungsraum
+
+Neue Verbindungen im Herzen Europas schaffen
+
 Die zentrale innereuropäische Lage und die Mehrsprachigkeit der Region zwischen den Metropolen Dresden, Leipzig, Berlin, Wrocław/Breslau, Poznań/Posen und Praha/Prag verleiht ihr ein Alleinstellungsmerkmal. Die Grenzlage birgt Risiken und Nachteile, die es zu kompensieren gilt, und Chancen, die es zu nutzen gilt. Der Verbesserung der infrastrukturellen Anbindung an die umliegenden Metropolräume wird hohe Priorität eingeräumt. Über die Verbindungsachsen Dresden – Görlitz – Breslau sowie Berlin – Cottbus – Weißwasser – Görlitz soll eine Anknüpfung an übergeordnete europäische Verbindungskorridore geschaffen werden.
+
+Innovative und leistungsfähige Wirtschaftsregion
+
+Die Rahmenbedingungen für Industrie, Innovationen, Wohlstand und Beschäftigung verbessern
 
 Die Energiewirtschaft stellt die industrielle Basis der Region dar. Diese hat ihr zusammen mit der Textil- und Glasindustrie in der Vergangenheit Wohlstand verschafft. Um die regionale Wertschöpfung zu sichern und zu steigern, sollen anknüpfend an bestehende Kompetenzen industriell geprägte Standorte innovativ revitalisiert und in ihrer Entwicklung gefördert werden. Die industriellen Strukturen, sowohl auf kleinteiliger Ebene als auch auf Ebene der Großbetriebe sollen gestärkt und Neuansiedlungen gezielt unterstützt werden. Regionale Wirtschaftsschwerpunkte sind hierbei der Energiesektor, Kreislaufwirtschaft, Mobilität, Bioökonomie, Ressourceneffizienz, Gesundheit und Tourismus sowie die Halbleiter-, Chemie-, Glas-, Metall-, Maschinenbau- sowie die multisektorale Textil- und Kunststoffindustrie.
 
 Zusätzlich soll sich die Lausitz als fortschrittlicher Standort für zukunftsweisende Antriebssysteme, innovative Verkehrskonzepte, moderne Produktionsverfahren (zum Beispiel additive Fertigung) sowie im Bereich der Kreislaufwirtschaft (unter anderem durch die Entwicklung biobasierter Kunststoffe) etablieren. Der engen Verzahnung von Wirtschaft und Wissenschaft kommt hierbei besondere Bedeutung zu. Grundlage für die Steigerung der Innovations- und Wettbewerbsfähigkeit der Region sind die Sicherung und Anziehung von hoch qualifizierten Fachkräften, der Ausbau tragender Infrastrukturen (Verkehr, Wissenschaft, digitale Netze, Daseinsvorsorge), die Bereitstellung von geeigneten Entwicklungsflächen sowie die Etablierung als Testregion und Reallabor für innovative Verkehrskonzepte (autonomes und vernetztes Fahren, Drohnen, E-Flugzeuge, E-Taxis und so weiter).
 
+Moderne und nachhaltige Energieregion
+
+Den umfangreichen Erfahrungsschatz für künftige Energiesysteme nutzen
+
 Die Lausitz soll auch nach dem Ausstieg aus der Kohleverstromung Energieregion bleiben. Aufbauend auf der vorhandenen Fachkompetenz und bestehenden Strukturen in den Bereichen Energieerzeugung und -technik wird die Lausitz das Energiesystem umbauen und auch künftig einen wichtigen Beitrag zur Sicherung der Energieversorgung Deutschlands leisten. In enger Zusammenarbeit von Wissenschaft, Forschung und zahlreichen in der Energiebranche beheimateten Unternehmen soll die Region zum Vorreiter werden. Ein zentraler Baustein für die Lausitz auf dem Weg zur weitgehenden Dekarbonisierung der Energieerzeugung wird die Sektorkopplung, also die Nutzung von erneuerbarem Strom mittels Power-to-X-Technologie zur Herstellung von Wärme, Verkehrsleistungen, E-Fuels oder der Produktion von regenerativ erzeugtem „grünem“ Gas (Wasserstoff) sein sowie weitere nachsorgefreie Energiesysteme. Die Power-to-X-Anlagen sollen in der Lausitz auch in industriellem Maßstab produziert werden.
+
+Forschung, Innovation, Wissenschaft und Gesundheitsvorsorge
+
+Den digitalen Wandel nutzen und neue Wachstumspfade eröffnen
 
 Der digitale Wandel durchzieht alle Lebens- und Gesellschaftsbereiche und ist daher auch in der Lausitz Motor für Wissenschaft, Forschung und Wirtschaft. Der Ausbau von 5G-Netzen und von Breitbandverbindungen soll vorangetrieben werden. Die Wissenschaftslandschaft soll neben den bestehenden Universitäten und Fachhochschulen insbesondere durch außeruniversitäre Forschungseinrichtungen gestärkt werden. Der Aufbau einer digitalen, nachhaltigen medizinischen Versorgung und Ausbildung wird mit einem Next-Generation-Hospital und einer medizinischen Hochschulausbildung komplementiert. Die auf vorhandenen Kompetenzen aufbauenden Forschungsschwerpunkte wie die Entwicklung von Energiesystemen oder Energiespeichersystemen, alternativen und klimafreundlichen Antriebstechniken, Rekultivierung sowie künstliche Intelligenz werden ausgebaut, Wissens- und Technologietransfer intensiviert und das Gründungsgeschehen gestärkt. Der Ausbau der bestehenden Hochschuleinrichtungen in Görlitz und Zittau sowie der bereits bedeutsamen Brandenburgischen Technischen Universität Cottbus-Senftenberg wird nachhaltig regional neue Impulse setzen.
 
+Region mit hoher Lebensqualität und kultureller Vielfalt
+
+Kultur-, Natur- und Tourismuspotenziale hervorheben und die regionale Identität stärken
+
 Die Lausitz bietet eine hervorragende Lebensqualität für Bewohner und Besucher. Touristisch und kulturell ist die Lausitz durch eine facettenreiche Tradition, insbesondere durch die sorbisch-wendische Kultur, die Bergbau- und Industriekultur sowie historische Schloss- und Parkanlagen geprägt. Zusammen mit den ausgedehnten Bergbaufolgelandschaften, ihren zahlreichen Seen und multifunktionalen Wäldern bietet sie hohe Lebensqualität und vielfältige Freizeitmöglichkeiten. Wellness, Gesundheitssektor und Tourismus verbinden sich in der Lausitz mit der Kultur- und Kreativwirtschaft und schaffen so Arbeitsplätze. Die Region will zudem für Familien attraktiver werden mit einem umfassenden Bildungsangebot, guten Betreuungs- und Studienbedingungen, einem vielseitigen Kulturangebot sowie Offenheit für digital-industrielle Arbeitsmodelle.
+
+Anmerkung:
 
 Aus diesem Leitbild für das Lausitzer Revier zeichnen sich derzeit folgende besondere Handlungs- oder Projektfelder ohne Anspruch einer abschließenden Priorisierung ab:
 
@@ -406,9 +458,17 @@ Aus diesem Leitbild für das Lausitzer Revier zeichnen sich derzeit folgende bes
 
 11. Ansiedlung und Ausbau von Einrichtungen, Behörden und Instituten (Bund, FuE und so weiter).
 
-### Anlage 2 — (zu § 1 Absatz 3)
+Diese Handlungs- und Projektfelder sind offen für eine Weiterentwicklung im Dialog mit den Regionen.
+
+### Anlage 2 — (zu § 1 Absatz 3) Leitbild zum Mitteldeutschen Revier (Freistaat Sachsen/Land Sachsen-Anhalt) vom 14. März 2019
+
+(Fundstelle: BGBl. I 2020, 1805 - 1807)
+
+Zukunftsbild für das Mitteldeutsche Revier
 
 Die Nutzung von Braunkohle als Rohstoff für produktive Prozesse und Energielieferant hat in den letzten 150 Jahren das Mitteldeutsche Revier geprägt. Hier liegt die Basis für eine Reihe von industriellen Entwicklungen und symbiotischen Verflechtungen, wie zum Beispiel zur chemischen und energieintensiven Industrie bis hin zur Ernährungswirtschaft. Das Mitteldeutsche Revier ist durch seine Nähe zu den Wissenschafts- und Wirtschaftsstandorten in Leipzig, Halle/Saale, Merseburg, Magdeburg, Jena, Chemnitz, Freiberg und Dresden geprägt. Charakteristisch ist auch immer noch ein sehr starkes Stadt-Umland-Gefälle. Vor diesem Hintergrund wird für das Mitteldeutsche Revier nachfolgendes Zukunftsbild entworfen, das im Lichte der weiteren Entwicklungen und unter Berücksichtigung von Innovationen, neuen Erkenntnissen und sich ändernden Rahmenbedingungen im Dialog mit der Region stetig fortzuschreiben ist:
+
+In der Zukunft ist das Mitteldeutsche Revier attraktiver Wirtschaftsstandort und als zentraler Industriestandort der Metropolregion Leipzig/Halle (Mitteldeutschland) internationales Vorbild für eine erfolgreiche Industrietransformation und für eine nachhaltige Industriegesellschaft. Die Chemie- und Energiewirtschaft sind strukturprägend und zentrales Standbein im Mitteldeutschen Revier. Die Entwicklung einer weitgehend kohlendioxid-neutralen Energieversorgung und die Entstehung zirkulärer Wirtschaftsprozesse sind Motor für neue Wertschöpfungspotenziale und Industriearbeitsplätze.
 
 Durch Innovation und Digitalisierung werden im Mitteldeutschen Revier Energiesysteme der Zukunft entwickelt und etabliert. Dazu sind die Standorte der Braunkohlewirtschaft in zukunftsweisende Standorte für die Erzeugung von erneuerbaren Energien als Grundstein für eine nachhaltige Energieregion umzubauen und Möglichkeiten zur Modellierung der Sektorenkopplung von Industrie und Energiewirtschaft zu erforschen. Dabei werden auch die vorhandenen Infrastrukturen an die Bedarfe der Zukunft angepasst sowie Netzanbindungen und Transportmöglichkeiten von Stoffen und Produkten ausgebaut.
 
@@ -418,9 +478,15 @@ Mit der modernen Glasbranche verfügt das Mitteldeutsche Revier über eine zukun
 
 Auch die ländlich geprägten Regionen des Mitteldeutschen Reviers können sich als Wirtschaftsstandorte positionieren.
 
+Die Stärkung des Logistik- und Automobilsektors ist Motor für neue Verkehrs- und Mobilitätskonzepte. Das Mitteldeutsche Revier entwickelt sich zum europäischen Logistikhub.
+
 Mit der Logistikdrehscheibe Leipzig/Halle, mit den führenden internationalen Mobilitätsunternehmen sowie der umliegenden Zulieferindustrie wird an der Mobilität der Zukunft geforscht, entwickelt und gebaut. Die bestehenden Wertschöpfungsketten im Automobil- und Mobilitätssektor werden ausgeweitet. Dies schließt die Entwicklung von neuen Antriebskonzepten (Batteriezellen, wasserstoffbasierte Brennstoffzelle und so weiter) – auch im Hinblick auf die Biologistik – ebenso mit ein wie die Entwicklung von Speichertechnologien sowie neuer Verkehrs- , Elektromobilitäts- und Logistikkonzepte. Das Mitteldeutsche Revier bietet aufgrund seiner zentralen Lage ideale Voraussetzungen für den weiteren Ausbau als europäischen Logistikhub.
 
+Das Mitteldeutsche Revier ist ein führender Innovationshub in Deutschland und Europa und stellt sich als Modell- und Laborregion den Fragen, wie wir in Zukunft leben wollen.
+
 Durch die Entstehung eines lebendigen Innovationssystems kann ein qualitativer Wachstumsvorteil erwachsen, der von Flexibilität, Dynamik und Gründungskultur gekennzeichnet ist. Da Landflucht, Abwanderung und demographischer Wandel das Mitteldeutsche Revier vor große Herausforderungen stellen, ist diese Region prädestiniert, als Modell-oder Laborregion im besonderen Maße an der Entstehung neuer technologischer Lösungen teilzuhaben und aktiv mitzuwirken. Hierbei ist die Frage, wie wir in Zukunft leben wollen, sowohl vom ländlichen Raum her als auch im Kontext der Stadt-Umland-Beziehung zu denken. Es bedarf dafür an Experimentierfeldern und Reallaboren, um technologische Potenziale zur Gestaltung des Lebens von morgen auszureizen. Es soll eine Modell- und Laborregion Deutschlands und Europas entstehen, in der neue Technologien, Produkte und Dienstleistungen für das Leben von morgen entwickelt und erprobt werden. Mit einem Zentrum für regionale Entwicklung Zeitz (ZRZ) soll ein Ort geschaffen werden, in dem das Leben von morgen auf Basis neuer technologischer Werkzeuge neu gedacht und entwickelt werden soll. Es soll Antworten darauf finden, wie in der Zukunft auch außerhalb der Metropolen gelebt werden kann. Um Regionalentwicklung neu denken zu können, soll sich das ZRZ auch mit der Frage auseinandersetzen, wie der ländliche Raum besser mit der Stadt vernetzt werden kann – und umgekehrt. Ziel ist es unter anderem, die sozialen und wirtschaftlichen Ansprüche an den Raum auch im 21. Jahrhundert mit seinen ökologischen und meteorologischen Bedingungen in Einklang zu bringen. Das Zentrum zeichnet sich durch einen hohen fachlichen Anspruch, Internationalität, Praxisnähe aus und gibt den notwendigen Freiraum, kreativ, querdenkend und innovativ zukunftsweisende Lebenskonzepte zu entwickeln und zu erproben. Es leistet damit einen Beitrag zur Landesentwicklung. Mit einem interdisziplinären Institut für Strukturwandel und Biodiversität wird unter Einbindung von Naturwissenschaften, Umweltwissenschaften, Technik, Recht und Ökonomie der anstehende Strukturwandel auf wissenschaftlicher Basis begleitet.
+
+Digitalisierung, Bildung und Kreativität sind Triebfedern für die Entstehung neuer Geschäftsmodelle, hohe Wertschöpfung und ein qualifiziertes Fachkräftepotenzial im Mitteldeutschen Revier.
 
 Mitteldeutschland soll bei der Digitalisierung unter anderem der industriellen Wertschöpfungsketten Vorreiter werden. Daraus entstehen Fabriken der Zukunft, in denen mit möglichst geringem Energieverbrauch, einer optimierten Kohlendioxid-Bilanz, digital-smarten Produktionslösungen und 5G/6G-Konnektiviät rationell und ressourcenschonend die vierte industrielle Revolution stattfindet. Als Wissens-, Forschungs-, Transfer- und Bildungsregion verfügt das Mitteldeutsche Revier hierfür über ideale Voraussetzungen. Mit den Hochschulen sowie den außeruniversitären Forschungs- und Bildungseinrichtungen im Revier existiert ein hohes Zukunftspotenzial, welches es zu nutzen und auszubauen gilt. Oberzentren werden sich künftig als Smart City etablieren, die insbesondere entlang der Entwicklungsachsen aber auch generell Strahlkraft in die Region entfalten werden. Sie werden sich durch eine intelligente, 5G-basierte Verkehrsleittechnik, Park- und Verkehrsvorrang für E-Mobilität, eine flächendeckende Ladeinfrastruktur und eine digital vernetzte Urbanität auszeichnen. Grundlagen für einen autonomen und hochautomatisierten öffentlichen Personennahverkehr werden geschaffen.
 
@@ -430,11 +496,15 @@ Um die Region als lebendiges Zentrum der Medienwirtschaft mit nationaler und int
 
 Bildungs-, Qualifizierungs-, Aus- und Weiterbildungsmöglichkeiten schaffen die Basis für zukünftige hochwertige Industriearbeitsplätze und unterstützen ein lebenslanges Lernen über vernetzte Angebote, Initiativen für digitale Lehr- und Lernmethoden und -kompetenzen vor allem in den Mittel- und Grundzentren des Reviers.
 
+Die Regionen des Mitteldeutschen Reviers sind Heimat, Anziehungspunkte und lebenswerte Orte.
+
 Das Revier gewinnt eine hohe Lebensqualität aus dem Ineinandergreifen und der Vernetzung städtischer und ländlicher Räume mit urban-vitalen Quartieren und einer vielseitigen Kulturlandschaft sowie Bergbaufolgelandschaft mit einer hohen Umwelt-, Lebens- und Wohnqualität, was es nicht nur zu einer lebenswerten Wachstumsregion, sondern auch touristisch und für Naherholung anziehend macht. Vielfältige Kultur- und Tourismusangebote zwischen Tradition und Moderne, Landschaft und Landwirtschaft, Genuss und Gesundheit machen die Region als Lebens- und Urlaubsort über die Reviergrenzen hinaus attraktiv. Internationale Großveranstaltungen wie Messen und Sportereignisse sind Werbung, Wirtschaftsfaktor und Identitätsförderung zugleich. Traditionsbewusstsein und Geschichte werden befördert und schaffen Identifizierung mit dem Revier.
 
 Der Auf- und Ausbau vernetzter Mobilitätsangebote und attraktiver Verkehrsinfrastrukturen sollen den Zugang zu Wohn- und Arbeitsorten, Kultur, Wissenschaft, Informationen und Märkten eröffnen. Modernste Ausstattungen in Arztpraxen und Krankenhäusern sowie telemedizinische Angebote sichern die Gesundheitsversorgung zuverlässig ab. Zeitgemäße und flexible Kinderbetreuung sowie Schul- und Bildungsangebote nach internationalen und modernsten Standards bilden wichtige Ankerpunkte für junge Familien.
 
 Dieses Bild des Mitteldeutschen Reviers steht einer laufenden Überprüfung und Weiterentwicklung im Dialog mit der Region offen.
+
+Anmerkung:
 
 Für das Mitteldeutsche Revier zeichnen sich derzeit ohne Ableitung einer näheren Priorisierung folgende besondere Handlungs- oder Projektfelder ab, die wie das Leitbild ebenfalls weiterzuentwickeln sind:
 
@@ -466,7 +536,13 @@ Für das Mitteldeutsche Revier zeichnen sich derzeit ohne Ableitung einer näher
 
 14. Ansiedlung von Einrichtungen (Bundes-, FuE-Einrichtungen und so weiter).
 
-### Anlage 3 — (zu § 1 Absatz 3)
+### Anlage 3 — (zu § 1 Absatz 3) Leitbild zum Rheinischen Revier (Land Nordrhein-Westfalen) vom 14. März 2019
+
+(Fundstelle: BGBl. I 2020, 1808)
+
+Leitbild für das Rheinische Zukunftsrevier:
+
+Europäische Modellregion für Energieversorgungs- und Ressourcensicherheit
 
 Als Europäische Modellregion für Energieversorgungs- und Ressourcensicherheit setzt das Rheinische Zukunftsrevier auf die nachhaltige Weiterentwicklung der industriellen Wertschöpfungsketten im Rheinischen Revier. Ziel ist es, für die sinkende oder wegfallende Wertschöpfung aus der Kohle adäquaten Ersatz bei Wertschöpfung und Beschäftigung zu schaffen. Das Rheinische Zukunftsrevier leistet so auch einen Beitrag für die nachhaltige Modernisierung des Industrielandes Deutschland.
 
@@ -480,8 +556,185 @@ Zur Schaffung neuer Wertschöpfungsketten und zukunftssicherer Arbeitsplätze be
 
 – Raum und Infrastruktur: Die großen Herausforderungen sollen als Möglichkeit für eine zukunftsfähige, ambitionierte und dynamische Raumentwicklung genutzt werden. Dabei benötigen sowohl die Tagebaurandkommunen als auch die durch Neu- oder Umplanung vormals geplanter Abbaugebiete betroffenen Kommunen besondere Unterstützung. Die Neuordnung und -gestaltung des Raums und die Weiterentwicklung der Siedlungen als ORTE DER ZUKUNFT in einem MOBILITÄTSREVIER DER ZUKUNFT soll mit dem Anspruch verknüpft werden, wegweisende Schritte in eine innovative und klimafreundliche Zukunft mit hoher Lebensqualität zu gehen. Eine gute infrastrukturelle Anbindung des Rheinischen Reviers zu den umliegenden Oberzentren und zur Entlastung dieser Oberzentren ist eine wesentliche Voraussetzung für das Gelingen dieses Konzepts. Das Mobilitätsrevier der Zukunft besteht aus mehr als aus infrastrukturellen Maßnahmen – es wird zur Modellregion für Mobilität 4.0, unter anderem Digitales Mobilitätssystem Rheinisches Revier, Mobilitätszentrale Rheinisches Revier, innovative Personenmobilität und Stadtlogistik, Startup- und Transferzentrum digitalisierte und vernetzte Mobilität.
 
+Es soll eine Internationale Bau- und Technologieausstellung Rheinisches Zukunftsrevier ausgerufen werden, die als Klammer und Schaufenster die Maßnahmen in den Zukunftsfeldern präsentiert.
+
 Zuständig für den Strukturwandel im Rheinischen Revier ist die Zukunftsagentur Rheinisches Revier. Die Zukunftsagentur muss in Zusammenarbeit mit Bund und Land sicherstellen, dass in der Region eine auf den Stärken der Region aufbauende Entwicklung mit wirkungsvollen Impulsen versehen wird. Dazu arbeitet sie mit allen Akteuren der Region zusammen, mit den Kommunen, der Wirtschaft, den Sozialpartnern und Verbänden und der Zivilgesellschaft.
 
-### Anlage 4 — (zu den §§ 20 und 21)
+### Anlage 4 — (zu den §§ 20 und 21) Verkehrsvorhaben nach den §§ 20 und 21
 
-### Anlage 5 — (zu § 22)
+(Fundstelle: BGBl. I 2020, 1809 - 1811)
+
+Abschnitt 1
+
+Bau- und Ausbauvorhaben nach § 20
+
+| Lfd. Nr. | Bezeichnung | Projektziel |
+| --- | --- | --- |
+| 1 | Bundesautobahn A 4 Autobahndreieck Dresden-Nord (A 13) – Bundesgrenze Deutschland-Polen | Erweiterung auf sechs Fahrstreifen |
+| 2 | Bundesstraßenverbindung Mitteldeutschland – Lausitz (MiLau) | Neubau oder Erweiterung einer Bundesstraße |
+| 3 | Bundesstraße 2, Tunnel im Bereich des Kulturdenkmals AGRA-Park Leipzig/Markkleeberg | Erneuerung mit Neubau einer Tunnelquerung im Bereich AGRA Park/Leipzig/Markkleeberg |
+| 4 | Bundesstraße 176, Verlegung westlich Neukieritzsch | zweistreifiger Neubau |
+| 5 | Innerlausitzer Bundesfernstraßen Aus- und Neubau Bundestraßenverbindung A 4 – A 15 | Aus-/Neubau Verbindung A 4 – A 15 (B 96, B 156, B 115) |
+| 6 | Bundestraße 86 Ortsumgehung Annarode-Siebigerode | Neubau einer Bundesstraße |
+
+Abschnitt 2
+
+Ausbau von Schieneninfrastrukturen nach § 21
+
+| Lfd. Nr. | Bezeichnung | Projektziel |
+| --- | --- | --- |
+| 1 | Bahnhof Berlin-Schönefeld | Neubau 740m-Gleis |
+| 2 | Bahnhof Berlin-Grünau | Spurplanoptimierung |
+| 3 | Strecke Berlin-Grünau – Königs Wusterhausen | Ausbau auf bis zu 160 Kilometer pro Stunde, viergleisiger Ausbau Zeuthen – Königs Wusterhausen, Entflechtung S-Bahn und zweigleisige Fernbahndurchbindung Bahnhof Königs Wusterhausen |
+| 4 | Bahnhof Königs Wusterhausen | Neubau 740m-Gleis und Anpassung Nordkopf |
+| 5 | Bahnhof Lübbenau | Elektrifizierung der Nebengleise und Spurplanänderung |
+| 6 | Strecke Lübbenau – Cottbus | zweigleisiger Ausbau, Anpassung Spurplan Bahnhof Cottbus |
+| 7 | Bahnhof Cottbus | Schaffung eines 740m-Gleises |
+| 8 | Bahnhof Eisenhüttenstadt | Erhöhung Durchfahrgeschwindigkeit auf bis zu 100 Kilometer pro Stunde und Modernisierung Behandlungsanlagen |
+| 9 | Bahnhof Bischdorf | Schaffung eines 740m-Gleises und Errichtung eines ESTW/DSTW |
+| 10 | Strecke Cottbus – Forst | Elektrifizierung |
+| 11 | Strecke Graustein – Spreewitz | Elektrifizierung und Reaktivierung von Verbindungskurven, Schaffung von 740m-Gleisen in Spreewitz |
+| 12 | Strecke Leipzig – Falkenberg – Cottbus | Ausbau auf bis zu 160 Kilometer pro Stunde und Errichtung von ESTW/DSTW, zweigleisige Einbindung in den Knoten Leipzig |
+| 13 | Knoten Falkenberg | DSTW-Errichtung, 740m-Gleise und Spurplanoptimierung einschließlich Zulaufstrecken im künftigen Bedienbereich, Geschwindigkeitserhöhung auf bis zu 160 Kilometer pro Stunde (Strecke 6345) oder 120 Kilometer pro Stunde (Strecken 6133 und 6207) |
+| 14 | Strecke Cottbus – Priestewitz – Dresden | Ausbau auf bis zu 160 Kilometer pro Stunde, zweigleisiger Begegnungsabschnitt zwischen Ruhland und Priestewitz, Blockverdichtung, Schaffung 740m-Gleise in Senftenberg |
+| 15 | Knoten Ruhland | Ausbau einschließlich Schwarzheide/Lauchhammer |
+| 16 | Strecke Weißkollm Süd – Lohsa West | Neubau elektrifizierte Verbindungskurve |
+| 17 | Strecke Cottbus – Guben – Grünberg | Elektrifizierung Guben – Grenze Deutschland/Polen |
+| 18 | Strecke Naumburg – Halle | Ausbau auf bis zu 160 Kilometer pro Stunde |
+| 19 | Strecke Berlin – Cottbus – Weißwasser – Görlitz (– Breslau) | zweigleisiger Ausbau und Elektrifizierung für 160 oder 200 Kilometer pro Stunde |
+| 20 | Strecke Dresden – Bautzen – Görlitz – Grenze Deutschland/Polen (– Zittau) | Ausbau auf bis zu 160 Kilometer pro Stunde und Elektrifizierung |
+| 21 | Strecke Dresden – Bischofswerda – Wilthen – Zittau | Ausbau für Flügelverkehre Dresden – Görlitz/Zittau und Elektrifizierung |
+| 22 | Strecke Arnsdorf – Kamenz – Hosena (– Hoyerswerda – Spremberg) | Ausbau auf bis zu 160 Kilometer pro Stunde und Elektrifizierung, Verbindungskurve Hosena |
+| 23 | Strecke Leipzig – Bad Lausick (– Geithain – Chemnitz) | Elektrifizierung und Begegnungsabschnitte |
+| 24 | Strecke Aachen – Köln | dreigleisiger Ausbau Aachen – Düren |
+| 25 | Bahnhof Leuna-Werke Nord | Verlegung der Station außerhalb des Werksgeländes mit barrierefreier Zuwegung zu den Bahnsteigen |
+| 26 | Strecke Merseburg – Querfurt | Herstellung barrierefreier, moderner Bahnsteige und Verbesserung der Anbindungen an den öffentlichen Raum in Merseburg-Bergmannsring, Beuna, Frankleben, Braunsbedra Ost, Braunsbedra, Krumpa, Mücheln Stadt, Mücheln Bahnhof, Langeneichstädt und Nemsdorf-Göhrendorf |
+| 27 | Strecke Weißenfels – Zeitz | Herstellung moderner, barrierefreier Bahnsteige und Verbesserung der Anbindungen an Mittelbahnsteige und den öffentlichen Raum |
+| 28 | Bahnhof Bitterfeld | Neubau des Empfangsgebäudes unter Berücksichtigung der Anforderungen der Barrierefreiheit und eines modernen Bahn- und Kundenbetriebs |
+| 29 | S 11-Ergänzungspaket | Angebotserweiterung und Qualitätssteigerung im Knoten Köln unter anderem Ausbau Köln Hauptbahnhof und Köln-Deutz mit einem neuen S-Bahnsteig mit zwei Gleisen |
+| 30 | S-Bahn Köln, Köln – Mönchengladbach | Verlagerung von Regionalbahnleistungen auf S-Bahn, zweigleisiger Ausbau zwischen Rheydt Hauptbahnhof und Rheydt-Odenkirchen und Neubau von drei Haltepunkten |
+| 31 | Ausbau des mitteldeutschen S-Bahn Netzes und Ausweitung von Regionalexpressverbindungen im Süden Sachsen-Anhalts | Neuanlage weiterer Stationen im S-Bahn-Netz in den Landkreisen Burgenland, Saalekreis, Anhalt-Bitterfeld und der kreisfreien Stadt Halle (Saale) |
+| 32 | Verbindungskurve Großkorbetha | Neubau einer Verbindungskurve zwischen den Strecken Leipzig – Großkorbetha und Halle – Großkorbetha |
+| 33 | S-Bahn Leipzig – Merseburg | Ausbau und Ertüchtigung der S-Bahn-Verbindung Leipzig – Markranstädt – Merseburg/Naumburg auf bis zu 160 Kilometer pro Stunde |
+| 34 | S-Bahn Leipzig – Pegau – Zeitz – Gera | Ausbau und Ertüchtigung der S-Bahn-Verbindung Leipzig – Pegau – Zeitz – Gera auf bis zu 120 Kilometer pro Stunde und Elektrifizierung |
+| 35 | S-Bahn-Verknüpfungspunkt Südsehne Leipzig | Anpassung bestehender S-Bahnstationen zur Einbindung des Straßenbahnprojekts Südsehne Leipzig |
+| 36 | Strecke Leipzig – Grimma (– Döbeln) | Machbarkeitsstudie Elektrifizierung |
+| 37 | Strecke Karlsruhe – Stuttgart – Nürnberg – Leipzig/Dresden | dreigleisiger Ausbau Böhlen – Neukieritzsch |
+| 38 | S-Bahn-Netz Rheinisches Revier | Angebotserweiterung und Qualitätssteigerung an der Rheinschiene unter anderem durch abschnittsweise Elektrifizierung, zweigleisigen Ausbau mit der Herstellung moderner, barrierefreier Bahnsteige |
+
+Abschnitt 3
+
+Begriffsbestimmungen
+
+Für die Bau- und Ausbauvorhaben nach dieser Anlage sind folgende Begriffsbestimmungen anzuwenden:
+
+| 1. | A: | Bundesautobahn, |
+| --- | --- | --- |
+| 2. | AD: | Autobahndreieck, |
+| 3. | AK: | Autobahnkreuz, |
+| 4. | AS: | Anschlussstelle, |
+| 5. | B: | Bundesstraße, |
+| 6. | BA: | Bauabschnitt, |
+| 7. | DSTW: | Digitales Stellwerk, |
+| 8. | ESTW: | Elektronisches Stellwerk, |
+| 9. | OU: | Ortsumfahrung, |
+| 10. | 740m-Gleis: | Gleis, welches der Sicherstellung der Befahrbarkeit des Netzes für 740 Meter lange Güterzüge dient; 740 Meter lange Güterzüge benötigen für eine reibungslose Betriebsabwicklung eine Überholgleislänge von mindestens 750 Metern (700 Meter Zuglänge + 2 Loks je 20 Meter + 10 Meter Bremsreserve). |
+
+### Anlage 5 — (zu § 22) Verkehrsvorhaben nach § 22
+
+(Fundstelle: BGBl. I 2020, 1812 - 1814)
+
+Abschnitt 1
+
+Bau- und Ausbauvorhaben nach § 22 Absatz 1
+
+| Lfd. Nr. | Bezeichnung |
+| --- | --- |
+| 1 | B 97, OU Groß Oßnig |
+| 2 | B 97, OU Cottbus (A 15 – B 168), 2. BA |
+| 3 | B 97, OU Cottbus, 3. BA |
+| 4 | B 101, OU Elsterwerda |
+| 5 | B 169, OU Elsterwerda |
+| 6 | B 169, OU Plessa |
+| 7 | B 169, OU Schwarzheide-Ost |
+| 8 | B 169, OU Allmosen |
+| 9 | B 169, OU Lindchen |
+| 10 | B 169, OU Neupetershain Nord |
+| 11 | B 169, OU Klein Oßnig und OU Annahof/Klein Gaglow |
+| 12 | A 13, AK Schönefeld (A 10/A 113) – AD Spreewald (A 15) |
+| 13 | B 97, OU Ottendorf-Okrilla mit AS |
+| 14 | B 115, OU Krauschwitz |
+| 15 | B 156, OU Malschwitz/Niedergurig |
+| 16 | B 156, OU Bluno |
+| 17 | B 178, Nostitz – A 4 (BA 1.1) |
+| 18 | B 178, Zittau – Niederoderwitz (BA 3.3) |
+| 19 | A 4, AD Nossen (A 14) – AD Dresden-Nord (A 13) |
+| 20 | B 51, Köln/Meschenich |
+| 21 | B 56, OU Euskirchen |
+| 22 | B 56, OU Swisttal/Miel (m AS A 61) |
+| 23 | B 56, Jülich – AS Düren (A 4) |
+| 24 | B 57, OU Baal |
+| 25 | B 57, OU Gereonsweiler |
+| 26 | B 59, OU Allrath |
+| 27 | B 221, OU Scherpenseel |
+| 28 | B 221, Geilenkirchen – AS Heinsberg |
+| 29 | B 221, OU Unterbruch |
+| 30 | B 264, OU Golzheim |
+| 31 | B 265, OU Liblar – OU Hürth/Hermülheim |
+| 32 | B 266, OU Mechernich/Roggendorf |
+| 33 | B 399, N-OU Düren |
+| 34 | B 477, OU Niederaußem |
+| 35 | B 477, Bergheim/Rheidt |
+| 36 | A 14, Leipzig-Ost – AD Parthenaue (A 38) |
+| 37 | A 72, Borna-Nord – AD A 38/A 72 (BA 5.2 AS Rötha – AD A 38/A 72) |
+| 38 | B 2, OU Groitzsch/Audigast |
+| 39 | B 2, Verlegung bei Zwenkau |
+| 40 | B 2, OU Hohenossig |
+| 41 | B 2, OU Wellaune |
+| 42 | B 7, Verlegung nördlich Frohburg (Landesgrenze Freistaat Thüringen - Freistaat Sachsen – A 72) |
+| 43 | B 87n, Leipzig (A 14) – Landesgrenze Freistaat Sachsen - Brandenburg |
+| 44 | B 107, OU Grimma (3. BA) |
+| 45 | B 169, AS Döbeln-Nord (A 14) – Salbitz |
+| 46 | B 169, Salbitz – B 6 |
+| 47 | B 181, Neu- und Ausbau westlich Leipzig |
+| 48 | B 186, Verlegung westlich Markranstädt |
+| 49 | B 6, OU Großkugel |
+| 50 | B 6, OU Gröbers |
+| 51 | B 6, OU Bruckdorf |
+| 52 | B 6, AS B 6n (A 9) – B 184 |
+| 53 | B 80, OU Aseleben |
+| 54 | B 86, OU Mansfeld |
+| 55 | B 87, OU Weißenfels (Südtangente) |
+| 56 | B 87, OU Wethau |
+| 57 | B 87, OU Naumburg |
+| 58 | B 87, OU Bad Kösen |
+| 59 | B 87, OU Taugwitz/ OU Poppel – OU Gernstedt |
+| 60 | B 87, OU Eckartsberga |
+| 61 | B 91, OU Naundorf |
+| 62 | B 180, OU Aschersleben/Süd – Quenstedt |
+| 63 | B 180, OU Farnstädt |
+| 64 | B 181, OU Zöschen-Wallendorf – Merseburg |
+
+Abschnitt 2
+
+Ausbau von Schieneninfrastrukturen nach § 22 Absatz 2
+
+| Lfd. Nr. | Bezeichnung |
+| --- | --- |
+| 1 | Elektrifizierung ABS (Leipzig –) Geithain – Chemnitz |
+| 2 | Knoten Köln, Westspange |
+
+Abschnitt 3
+
+Begriffsbestimmungen
+
+| 1. | A: | Bundesautobahn, |
+| --- | --- | --- |
+| 2. | ABS: | Ausbaustrecke, |
+| 3. | AD: | Autobahndreieck, |
+| 4. | AK: | Autobahnkreuz, |
+| 5. | AS: | Anschlussstelle, |
+| 6. | B: | Bundesstraße, |
+| 7. | BA: | Bauabschnitt, |
+| 8. | N-OU: | Nord-Ost-Umgehung, |
+| 9. | OU: | Ortsumfahrung. |

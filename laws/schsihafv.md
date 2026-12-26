@@ -40,6 +40,8 @@ Auf Grund des § 46 Satz 1 Nummer 1 des Bundeswasserstraßengesetzes in der Fass
 
 3. Auskunft über die Bauart, Ausrüstung und Ladung der Fahrzeuge und über besondere Vorkommnisse an Bord und Einblick in die Schiffspapiere zu verlangen.
 
+Der Fahrzeugführer ist verpflichtet, die Maßnahmen nach Satz 1 zu dulden und die in der Überwachung tätigen Personen bei der Erfüllung ihrer Aufgabe zu unterstützen.
+
 (2) Die Fahrzeugführer haben auf Anforderung einen sicheren Landgang zum Betreten ihrer Fahrzeuge auszubringen oder ein Boot zum Übersetzen zur Verfügung zu stellen.
 
 ### § 5 — Verhalten im Hafengebiet
@@ -59,6 +61,8 @@ Niemand darf im Hafengebiet einen anderen gefährden, schädigen oder mehr als n
 3. gefährliche Güter im Sinne des § 2 Absatz 1 Nummer 16 der Seeschifffahrtsstraßen-Ordnung oder gefährliche Güter im Sinne des § 30 Absatz 1 Nummer 2 und 3 der Seeschifffahrtsstraßen-Ordnung befördert,
 
 4. wegen seiner Bauart oder wegen seiner Abmessungen den Hafenbetrieb gefährden kann,
+
+darf der Fahrzeugführer in einen Hafen nur einlaufen oder eine Anlegestelle benutzen, wenn er dafür die Erlaubnis der zuständigen Hafenbehörde hat.
 
 (2) Tritt einer der in Absatz 1 Nummer 1 und 2 genannten Umstände erst im Hafen ein, so hat der Fahrzeugführer die Hafenbehörde unverzüglich darüber zu unterrichten. Kommt der Fahrzeugführer einer Aufforderung, das Fahrzeug zu verholen, nicht unverzüglich nach, so kann die Hafenbehörde das Fahrzeug auf Kosten des Pflichtigen verholen lassen. Das gilt auch für den Fall, dass ein in Absatz 1 bezeichnetes Fahrzeug ohne Erlaubnis in den Hafen eingelaufen ist.
 
@@ -122,9 +126,13 @@ Es ist verboten, ein Fahrzeug im Hafenbereich aufzulegen.
 
 2. auf einem festgemachten Fahrzeug alle Vorsichtsmaßnahmen getroffen sind, damit Schäden verhindert werden, die durch das Vorbeifahren anderer Fahrzeuge entstehen können.
 
+Satz 1 gilt nicht für Fender oder Anker.
+
 (2) Radargeräte sind vom Fahrzeugführer nach dem Anlegen unverzüglich auszuschalten.
 
 ### § 15 — Reinhaltung des Hafens
+
+(1) Der Fahrzeugführer hat dafür zu sorgen, dass der Hafen nach Maßgabe der Sätze 2 bis 5 reingehalten wird. Die Verunreinigung des Hafens ist verboten. Feste Stoffe aller Art und flüssige wassergefährdende Stoffe, wie Chemikalien, Mineral- und Teeröle sowie deren Produkte, Brennstoffe, Gifte sowie mit wassergefährdenden Stoffen versetzte Bilgen-, Ballast- und Tankwaschwasser dürfen nicht in das Hafengewässer eingebracht werden. Schiffsabfälle dürfen, in bordüblichen Mengen, an den von der Hafenbehörde gekennzeichneten Hafenauffangeinrichtungen entsorgt werden. Flüssige wassergefährdende Stoffe jeglicher Art sind einem ortsansässigen Entsorger zuzuführen.
 
 (2) Gelangen wassergefährdende Stoffe in das Hafengewässer, das Gewässerbett oder auf das Ufer, so haben der Betreiber der Umschlaganlage, der Fahrzeugführer und der Obhutspflichtige unverzüglich die Hafenbehörde, außerhalb der Dienstzeiten die Polizei, zu unterrichten. Unbeschadet von Sofortmaßnahmen, die von ihnen selbst durchzuführen sind, haben die in Satz 1 bezeichneten Personen nach Weisung der zuständigen Behörden die ausgetretenen Stoffe zu entfernen.
 
@@ -248,13 +256,41 @@ Dieser Teil gilt für die Häfen der Deutschen Marine und der Bundespolizei mit 
 
 1. Hafen Eckernförde: durch eine Linie, die an einem Uferpunkt im Westen (54° 28,474´ N, 009° 51,438´ E) beginnt und an der Westmole in einem Abstand von 20 m, an den beiden Südmolen unter Einschluss der Hafeneinfahrt in einem Abstand von 50 m verläuft und von dort auf den südwestlichen Eckpunkt des Sperrgebietes Eckernförde Nord (54° 28,310´ N, 009° 52,213´ E) trifft. Von diesem Punkt verläuft die Grenze in gerader Linie zu der ausgebrachten Sperrgebietstonne auf Position (54° 28,426´ N, 009° 52,677´ E) und von dort zu einem Uferpunkt im Osten auf Position (54° 28,545´ N, 009° 52,560´ E);
 
-2. Hafen Kiel: a)Tirpitz- und Scheerhafen durch eine Linie, die im Norden an dem Uferpunkt: (1)54° 21,740´ N; 010° 08,780´ E beginnt und über die Punkte mit den Koordinaten (2)54° 21,660´ N; 010° 09,090´ E(3)54° 21,270´ N; 010° 09,160´ E(4)54° 21,160´ N; 010° 08,930´ E bis zu dem Uferpunkt(5)54° 21,190´ N; 010° 08,470´ E verläuft.Die Positionen (2), (3) und (4) sind mit gelben Tonnen mit der Beschriftung „Militär-G.“ und einem gelben liegenden Kreuz als Toppzeichen gekennzeichnet;b)Arsenalhafen durch die Verbindungslinie eines Punktes auf dem Molenkopf des Arsenalhafens 54° 19,610´ N; 010° 09,530´ E mit dem südwestlich davon gelegenen Uferpunkt 54° 19,470´ N; 010° 09,240´ E; Tirpitz- und Scheerhafen durch eine Linie, die im Norden an dem Uferpunkt: (1)54° 21,740´ N; 010° 08,780´ E beginnt und über die Punkte mit den Koordinaten (2)54° 21,660´ N; 010° 09,090´ E(3)54° 21,270´ N; 010° 09,160´ E(4)54° 21,160´ N; 010° 08,930´ E bis zu dem Uferpunkt(5)54° 21,190´ N; 010° 08,470´ E verläuft. 54° 21,740´ N; 010° 08,780´ E beginnt und über die Punkte mit den Koordinaten 54° 21,660´ N; 010° 09,090´ E 54° 21,270´ N; 010° 09,160´ E 54° 21,160´ N; 010° 08,930´ E bis zu dem Uferpunkt 54° 21,190´ N; 010° 08,470´ E verläuft. Die Positionen (2), (3) und (4) sind mit gelben Tonnen mit der Beschriftung „Militär-G.“ und einem gelben liegenden Kreuz als Toppzeichen gekennzeichnet; Arsenalhafen durch die Verbindungslinie eines Punktes auf dem Molenkopf des Arsenalhafens 54° 19,610´ N; 010° 09,530´ E mit dem südwestlich davon gelegenen Uferpunkt 54° 19,470´ N; 010° 09,240´ E;
+2. Hafen Kiel: a) Tirpitz- und Scheerhafen durch eine Linie, die im Norden an dem Uferpunkt:
 
-3. Hafen Flensburg-Mürwik: (seeseitig der Marineschule Mürwik) durch die Verbindungslinie zwischen den Punkten: (1)54° 49,040´ N; 009° 27,490´ E (Ufer)(2)54° 49,010´ N; 009° 27,380´ E(3)54° 48,940´ N; 009° 27,320´ E(4)54° 48,840´ N; 009° 27,190´ E(5)54° 48,790´ N; 009° 27,370´ E (Ufer); 54° 49,040´ N; 009° 27,490´ E (Ufer) 54° 49,010´ N; 009° 27,380´ E 54° 48,940´ N; 009° 27,320´ E 54° 48,840´ N; 009° 27,190´ E 54° 48,790´ N; 009° 27,370´ E (Ufer);
+(1) 54° 21,740´ N; 010° 08,780´ E beginnt und über die Punkte mit den Koordinaten
 
-4. Hafen Neustadt: a)Deutscher Marinehafen durch eine Linie, die im Norden an einer Bake am Ufer neben dem Kasernenzaun (54° 06,133´ N; 010° 48,763´ E) beginnt und in einem Abstand von je 10 mum die äußeren Brückenköpfe des Marineyachthafens bis zur Position 56° 06,043´ N; 010° 48,796´ E, von dort über die Positionen 54° 05,993´ N; 010° 48,763´ E, 54° 05,993´ N; 010° 48,730´ E um die Schwimmpontonanlage bis zu einem Punkt in einem Abstand von 10 m zum Molenkopf des Marinehafens (54° 05,793´ N; 010° 48,780´ E), über die seewärtige Begrenzung des Taucherübungsbeckens der Bundeswehr bis zu 20 m vor dem Molenkopf der Südwestmole der Bundespolizei und von dort parallel zur Mole in einem Abstand von 20 m bis zu einer Bake am Ufer neben dem Kasernenzaun (54° 05,843´ N; 010° 48,263´ O) verläuft.b)Bundespolizeihafen durch eine Linie, die im Norden an einer Bake am Ufer neben dem Kasernenzaun (54° 05,843´ N; 010° 48,263´ E) beginnt und in einem Abstand von 20 m parallel zur Südwestmole der Bundespolizei bis zu einem Punkt mit den Koordinaten 54° 05,793´ N; 010° 48,213´ E verläuft und von dort aus weiter auf der Peillinie 261° bis zum gegenüberliegenden Ufer. Deutscher Marinehafen durch eine Linie, die im Norden an einer Bake am Ufer neben dem Kasernenzaun (54° 06,133´ N; 010° 48,763´ E) beginnt und in einem Abstand von je 10 mum die äußeren Brückenköpfe des Marineyachthafens bis zur Position 56° 06,043´ N; 010° 48,796´ E, von dort über die Positionen 54° 05,993´ N; 010° 48,763´ E, 54° 05,993´ N; 010° 48,730´ E um die Schwimmpontonanlage bis zu einem Punkt in einem Abstand von 10 m zum Molenkopf des Marinehafens (54° 05,793´ N; 010° 48,780´ E), über die seewärtige Begrenzung des Taucherübungsbeckens der Bundeswehr bis zu 20 m vor dem Molenkopf der Südwestmole der Bundespolizei und von dort parallel zur Mole in einem Abstand von 20 m bis zu einer Bake am Ufer neben dem Kasernenzaun (54° 05,843´ N; 010° 48,263´ O) verläuft. Bundespolizeihafen durch eine Linie, die im Norden an einer Bake am Ufer neben dem Kasernenzaun (54° 05,843´ N; 010° 48,263´ E) beginnt und in einem Abstand von 20 m parallel zur Südwestmole der Bundespolizei bis zu einem Punkt mit den Koordinaten 54° 05,793´ N; 010° 48,213´ E verläuft und von dort aus weiter auf der Peillinie 261° bis zum gegenüberliegenden Ufer.
+(2) 54° 21,660´ N; 010° 09,090´ E
 
-5. Hafen Warnemünde: a)Deutscher Marinehafen, der in Teilbereichen ebenfalls durch die Bundespolizei genutzt wird, durch eine Linie, die an einem Uferpunkt im Westen (54° 10,166´ N; 012° 06,133´ E) beginnt, dann über die Sperrgebietstonnen „Sperr-G. 1“ (54° 10,120´ N; 012° 06,140´ E), „Sperr-G. 2“ (54° 10,120´ N; 012° 06,310´ E), „Sperr-G. 3“ (54° 10,140´ N; 012° 06,570´ E) bis zum Molenkopf der Schutzmole (54° 10,080´ N; 012° 06,730´ E), nördlich davon folgend über die anschließende Munitionspier und von dort über die Ostkaje, nördliche Hafengrenze, Westkaje bis zum Uferpunkt im Westen (54° 10,166´ N; 012° 06,133´ E) verläuft.b)Sperrgebiet Südlich der Munitionspier, das beginnt bei Position 54° 10,150´ N; 012° 07,060´ E auf der Schutzmole und dann über die Sperrgebietstonnen „Sperr-G. 4“ (54° 10,050´ N; 012° 07,120´ E), „Sperr-G. 5“ (54° 10,080´ N; 012° 07,620´ E), „Sperr-G. 6“ (54° 10,250´ N; 012° 08,000´ E) und dem Uferpunkt (54° 10,420´ N; 012° 07,790´ E) in direkter Linie entlang der Munitionspier und der Schutzmole zurück bis zur Position (54° 10,150´ N; 012° 07,060´ E) auf der Schutzmole verläuft. Deutscher Marinehafen, der in Teilbereichen ebenfalls durch die Bundespolizei genutzt wird, durch eine Linie, die an einem Uferpunkt im Westen (54° 10,166´ N; 012° 06,133´ E) beginnt, dann über die Sperrgebietstonnen „Sperr-G. 1“ (54° 10,120´ N; 012° 06,140´ E), „Sperr-G. 2“ (54° 10,120´ N; 012° 06,310´ E), „Sperr-G. 3“ (54° 10,140´ N; 012° 06,570´ E) bis zum Molenkopf der Schutzmole (54° 10,080´ N; 012° 06,730´ E), nördlich davon folgend über die anschließende Munitionspier und von dort über die Ostkaje, nördliche Hafengrenze, Westkaje bis zum Uferpunkt im Westen (54° 10,166´ N; 012° 06,133´ E) verläuft. Sperrgebiet Südlich der Munitionspier, das beginnt bei Position 54° 10,150´ N; 012° 07,060´ E auf der Schutzmole und dann über die Sperrgebietstonnen „Sperr-G. 4“ (54° 10,050´ N; 012° 07,120´ E), „Sperr-G. 5“ (54° 10,080´ N; 012° 07,620´ E), „Sperr-G. 6“ (54° 10,250´ N; 012° 08,000´ E) und dem Uferpunkt (54° 10,420´ N; 012° 07,790´ E) in direkter Linie entlang der Munitionspier und der Schutzmole zurück bis zur Position (54° 10,150´ N; 012° 07,060´ E) auf der Schutzmole verläuft.
+(3) 54° 21,270´ N; 010° 09,160´ E
+
+(4) 54° 21,160´ N; 010° 08,930´ E bis zu dem Uferpunkt
+
+(5) 54° 21,190´ N; 010° 08,470´ E verläuft.
+
+Die Positionen (2), (3) und (4) sind mit gelben Tonnen mit der Beschriftung „Militär-G.“ und einem gelben liegenden Kreuz als Toppzeichen gekennzeichnet;
+
+b) Arsenalhafen durch die Verbindungslinie eines Punktes auf dem Molenkopf des Arsenalhafens 54° 19,610´ N; 010° 09,530´ E mit dem südwestlich davon gelegenen Uferpunkt 54° 19,470´ N; 010° 09,240´ E;
+
+3. Hafen Flensburg-Mürwik: (seeseitig der Marineschule Mürwik) durch die Verbindungslinie zwischen den Punkten:
+
+(1) 54° 49,040´ N; 009° 27,490´ E (Ufer)
+
+(2) 54° 49,010´ N; 009° 27,380´ E
+
+(3) 54° 48,940´ N; 009° 27,320´ E
+
+(4) 54° 48,840´ N; 009° 27,190´ E
+
+(5) 54° 48,790´ N; 009° 27,370´ E (Ufer);
+
+4. Hafen Neustadt: a) Deutscher Marinehafen durch eine Linie, die im Norden an einer Bake am Ufer neben dem Kasernenzaun (54° 06,133´ N; 010° 48,763´ E) beginnt und in einem Abstand von je 10 mum die äußeren Brückenköpfe des Marineyachthafens bis zur Position 56° 06,043´ N; 010° 48,796´ E, von dort über die Positionen 54° 05,993´ N; 010° 48,763´ E, 54° 05,993´ N; 010° 48,730´ E um die Schwimmpontonanlage bis zu einem Punkt in einem Abstand von 10 m zum Molenkopf des Marinehafens (54° 05,793´ N; 010° 48,780´ E), über die seewärtige Begrenzung des Taucherübungsbeckens der Bundeswehr bis zu 20 m vor dem Molenkopf der Südwestmole der Bundespolizei und von dort parallel zur Mole in einem Abstand von 20 m bis zu einer Bake am Ufer neben dem Kasernenzaun (54° 05,843´ N; 010° 48,263´ O) verläuft.
+
+b) Bundespolizeihafen durch eine Linie, die im Norden an einer Bake am Ufer neben dem Kasernenzaun (54° 05,843´ N; 010° 48,263´ E) beginnt und in einem Abstand von 20 m parallel zur Südwestmole der Bundespolizei bis zu einem Punkt mit den Koordinaten 54° 05,793´ N; 010° 48,213´ E verläuft und von dort aus weiter auf der Peillinie 261° bis zum gegenüberliegenden Ufer.
+
+5. Hafen Warnemünde: a) Deutscher Marinehafen, der in Teilbereichen ebenfalls durch die Bundespolizei genutzt wird, durch eine Linie, die an einem Uferpunkt im Westen (54° 10,166´ N; 012° 06,133´ E) beginnt, dann über die Sperrgebietstonnen „Sperr-G. 1“ (54° 10,120´ N; 012° 06,140´ E), „Sperr-G. 2“ (54° 10,120´ N; 012° 06,310´ E), „Sperr-G. 3“ (54° 10,140´ N; 012° 06,570´ E) bis zum Molenkopf der Schutzmole (54° 10,080´ N; 012° 06,730´ E), nördlich davon folgend über die anschließende Munitionspier und von dort über die Ostkaje, nördliche Hafengrenze, Westkaje bis zum Uferpunkt im Westen (54° 10,166´ N; 012° 06,133´ E) verläuft.
+
+b) Sperrgebiet Südlich der Munitionspier, das beginnt bei Position 54° 10,150´ N; 012° 07,060´ E auf der Schutzmole und dann über die Sperrgebietstonnen „Sperr-G. 4“ (54° 10,050´ N; 012° 07,120´ E), „Sperr-G. 5“ (54° 10,080´ N; 012° 07,620´ E), „Sperr-G. 6“ (54° 10,250´ N; 012° 08,000´ E) und dem Uferpunkt (54° 10,420´ N; 012° 07,790´ E) in direkter Linie entlang der Munitionspier und der Schutzmole zurück bis zur Position (54° 10,150´ N; 012° 07,060´ E) auf der Schutzmole verläuft.
 
 6. Hafen Parow: durch eine Linie zwischen den Köpfen der Schutzmolen Nordmole 54° 21,700´ N; 013° 04,150´ E und Südmole 54° 21,600´ N; 013° 04,250´ E. Die Wasser- und Landflächen des Hafens sind Teil des militärischen Sicherheitsbereiches der Marientechnikschule Parow.
 
@@ -351,6 +387,8 @@ Soweit diese Verordnung nichts Abweichendes bestimmt, bleibt die Geltung anderer
 – der Verordnung zur Einführung der Schifffahrtsordnung Emsmündung vom 8. August 1989 (BGBl. I S. 1583),
 
 – der Schifffahrtsordnung Emsmündung (Anlage A zu dem deutsch-niederländischen Abkommen vom 22. Dezember 1986 über die Schifffahrtsordnung in der Emsmündung (BGBl. 1987 II S. 141, 144)),
+
+in den jeweils geltenden Fassungen, unberührt.
 
 ### § 39 — Ausnahmen für den öffentlichen Dienst
 

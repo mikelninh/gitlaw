@@ -1,6 +1,4 @@
-# Bekanntmachung über die Zuständigkeit für die Erteilung der
-Vollstreckungsklausel zu Entscheidungen von Organen der Europäischen
-Wirtschaftsgemeinschaft und der Europäischen Atomgemeinschaft
+# Bekanntmachung über die Zuständigkeit für die Erteilung der Vollstreckungsklausel zu Entscheidungen von Organen der Europäischen Wirtschaftsgemeinschaft und der Europäischen Atomgemeinschaft
 
 **Abkürzung:** VollstrKlZustEWGBek
 **Ausfertigungsdatum:** 1961-02-03

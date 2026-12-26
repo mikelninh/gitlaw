@@ -1,5 +1,4 @@
-# Gesetz über die strafbefreiende Erklärung von Einkünften aus
-Kapitalvermögen und von Kapitalvermögen
+# Gesetz über die strafbefreiende Erklärung von Einkünften aus Kapitalvermögen und von Kapitalvermögen
 
 **Abkürzung:** StrbEG
 **Ausfertigungsdatum:** 1988-07-25

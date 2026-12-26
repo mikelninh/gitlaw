@@ -2,7 +2,7 @@
 
 **Abkürzung:** MZG
 **Ausfertigungsdatum:** 2016-12-07
-**Stand:** Zuletzt geändert durch Art. 14 G v. 17.7.2023 I Nr. 191
+**Stand:** Zuletzt geändert durch Art. 11 Abs. 3 G v. 16.4.2026 I Nr. 107
 
 ---
 
@@ -64,29 +64,235 @@
 
 (1) In Haushalten werden jährlich Angaben zu folgenden Erhebungsmerkmalen erhoben:
 
-1. Wohnung: a)Gemeinde und Gemeindeteil,b)Nutzung der Wohnung als alleinige Wohnung,c)Nutzung der Wohnung als Haupt- oder Nebenwohnung,d)Bestehen einer Wohnung im Ausland, Gemeinde und Gemeindeteil, Nutzung der Wohnung als alleinige Wohnung, Nutzung der Wohnung als Haupt- oder Nebenwohnung, Bestehen einer Wohnung im Ausland,
+1. Wohnung:
 
-2. Haushalts- und Familienzusammenhang: a)Zahl der Haushalte in der Wohnung und Zahl der Personen im Haushalt,b)Wohnungs- und Haushaltszugehörigkeit der Personen sowie Familienzusammenhang,c)Wohn- und Lebensgemeinschaft,d)bei Folgebefragungen: Veränderungen der Haushaltsgröße und -zusammensetzung seit der letzten Befragung, Zahl der Haushalte in der Wohnung und Zahl der Personen im Haushalt, Wohnungs- und Haushaltszugehörigkeit der Personen sowie Familienzusammenhang, Wohn- und Lebensgemeinschaft, bei Folgebefragungen: Veränderungen der Haushaltsgröße und -zusammensetzung seit der letzten Befragung,
+a) Gemeinde und Gemeindeteil,
 
-3. demografische Angaben: a)Geschlecht,b)Kalendermonat und Kalenderjahr der Geburt,c)Familienstand, Geschlecht, Kalendermonat und Kalenderjahr der Geburt, Familienstand,
+b) Nutzung der Wohnung als alleinige Wohnung,
 
-4. Staatsangehörigkeit und Migrationshintergrund: a)für alle Personen: aa)Staat der Geburt,bb)Staat der Geburt der Eltern,cc)Kalenderjahr des Zuzugs nach Deutschland,dd)Grund des Zuzugs,ee)bei Abwesenheit von mehr als zwölf Monaten: Kalenderjahr des erneuten Zuzugs nach Deutschland,ff)Staatsangehörigkeiten,gg)Art des Erwerbs der deutschen Staatsangehörigkeit,hh)im Haushalt vorwiegend gesprochene Sprache,b)für in Deutschland eingebürgerte Personen: aa)ehemalige Staatsangehörigkeit vor der Einbürgerung,bb)Kalenderjahr der Einbürgerung,c)für als Deutsche geborene Personen, deren Eltern nicht im selben Haushalt leben, zu den Eltern: aa)Kalenderjahr des Erstzuzugs nach Deutschland,bb)Ausländereigenschaft,cc)Art des Erwerbs der deutschen Staatsangehörigkeit, für alle Personen: aa)Staat der Geburt,bb)Staat der Geburt der Eltern,cc)Kalenderjahr des Zuzugs nach Deutschland,dd)Grund des Zuzugs,ee)bei Abwesenheit von mehr als zwölf Monaten: Kalenderjahr des erneuten Zuzugs nach Deutschland,ff)Staatsangehörigkeiten,gg)Art des Erwerbs der deutschen Staatsangehörigkeit,hh)im Haushalt vorwiegend gesprochene Sprache, Staat der Geburt, Staat der Geburt der Eltern, Kalenderjahr des Zuzugs nach Deutschland, Grund des Zuzugs, bei Abwesenheit von mehr als zwölf Monaten: Kalenderjahr des erneuten Zuzugs nach Deutschland, Staatsangehörigkeiten, Art des Erwerbs der deutschen Staatsangehörigkeit, im Haushalt vorwiegend gesprochene Sprache, für in Deutschland eingebürgerte Personen: aa)ehemalige Staatsangehörigkeit vor der Einbürgerung,bb)Kalenderjahr der Einbürgerung, ehemalige Staatsangehörigkeit vor der Einbürgerung, Kalenderjahr der Einbürgerung, für als Deutsche geborene Personen, deren Eltern nicht im selben Haushalt leben, zu den Eltern: aa)Kalenderjahr des Erstzuzugs nach Deutschland,bb)Ausländereigenschaft,cc)Art des Erwerbs der deutschen Staatsangehörigkeit, Kalenderjahr des Erstzuzugs nach Deutschland, Ausländereigenschaft, Art des Erwerbs der deutschen Staatsangehörigkeit,
+c) Nutzung der Wohnung als Haupt- oder Nebenwohnung,
 
-5. Lebensunterhalt und Einkommen: a)Art des überwiegenden Lebensunterhalts,b)Höhe des Nettoeinkommens und des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche,c)für die Jahre 2017 bis 2019: aa)Art der öffentlichen Renten oder Pensionen untergliedert nach aaa)eigener Rente oder Pension,bbb)Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,ccc)Waisenrente oder Waisenpension,bb)Art der sonstigen öffentlichen und privaten Einkommen,cc)Höhe des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche, Art des überwiegenden Lebensunterhalts, Höhe des Nettoeinkommens und des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche, für die Jahre 2017 bis 2019: aa)Art der öffentlichen Renten oder Pensionen untergliedert nach aaa)eigener Rente oder Pension,bbb)Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,ccc)Waisenrente oder Waisenpension,bb)Art der sonstigen öffentlichen und privaten Einkommen,cc)Höhe des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche, Art der öffentlichen Renten oder Pensionen untergliedert nach aaa)eigener Rente oder Pension,bbb)Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,ccc)Waisenrente oder Waisenpension, eigener Rente oder Pension, Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension, Waisenrente oder Waisenpension, Art der sonstigen öffentlichen und privaten Einkommen, Höhe des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche,
+d) Bestehen einer Wohnung im Ausland,
+
+2. Haushalts- und Familienzusammenhang:
+
+a) Zahl der Haushalte in der Wohnung und Zahl der Personen im Haushalt,
+
+b) Wohnungs- und Haushaltszugehörigkeit der Personen sowie Familienzusammenhang,
+
+c) Wohn- und Lebensgemeinschaft,
+
+d) bei Folgebefragungen: Veränderungen der Haushaltsgröße und -zusammensetzung seit der letzten Befragung,
+
+3. demografische Angaben:
+
+a) Geschlecht,
+
+b) Kalendermonat und Kalenderjahr der Geburt,
+
+c) Familienstand,
+
+4. Staatsangehörigkeit und Migrationshintergrund:
+
+a) für alle Personen:
+
+aa) Staat der Geburt,
+
+bb) Staat der Geburt der Eltern,
+
+cc) Kalenderjahr des Zuzugs nach Deutschland,
+
+dd) Grund des Zuzugs,
+
+ee) bei Abwesenheit von mehr als zwölf Monaten: Kalenderjahr des erneuten Zuzugs nach Deutschland,
+
+ff) Staatsangehörigkeiten,
+
+gg) Art des Erwerbs der deutschen Staatsangehörigkeit,
+
+hh) im Haushalt vorwiegend gesprochene Sprache,
+
+b) für in Deutschland eingebürgerte Personen:
+
+aa) ehemalige Staatsangehörigkeit vor der Einbürgerung,
+
+bb) Kalenderjahr der Einbürgerung,
+
+c) für als Deutsche geborene Personen, deren Eltern nicht im selben Haushalt leben, zu den Eltern:
+
+aa) Kalenderjahr des Erstzuzugs nach Deutschland,
+
+bb) Ausländereigenschaft,
+
+cc) Art des Erwerbs der deutschen Staatsangehörigkeit,
+
+5. Lebensunterhalt und Einkommen:
+
+a) Art des überwiegenden Lebensunterhalts,
+
+b) Höhe des Nettoeinkommens und des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche,
+
+c) für die Jahre 2017 bis 2019:
+
+aa) Art der öffentlichen Renten oder Pensionen untergliedert nach
+
+aaa) eigener Rente oder Pension,
+
+bbb) Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,
+
+ccc) Waisenrente oder Waisenpension,
+
+bb) Art der sonstigen öffentlichen und privaten Einkommen,
+
+cc) Höhe des Haushaltsnettoeinkommens in dem Kalendermonat vor der Berichtswoche,
 
 6. Rentenversicherung: Art des Rentenversicherungsverhältnisses,
 
-7. Besuch von Kindertagesbetreuung, Schule und Hochschule; berufliche Ausbildung: a)Besuch von Kindertagesbetreuung, Schule oder Hochschule in den letzten vier Wochen und im letzten Jahr vor der Berichtswoche,b)berufliche Ausbildung in den letzten vier Wochen und im letzten Jahr vor der Berichtswoche,c)Art der besuchten Kindertagesbetreuung, Schule oder Hochschule,d)Fachrichtung der Meisterausbildung an Fachschulen,e)Teilnahme an Lehrveranstaltungen in den letzten vier Wochen vor der Berichtswoche, Besuch von Kindertagesbetreuung, Schule oder Hochschule in den letzten vier Wochen und im letzten Jahr vor der Berichtswoche, berufliche Ausbildung in den letzten vier Wochen und im letzten Jahr vor der Berichtswoche, Art der besuchten Kindertagesbetreuung, Schule oder Hochschule, Fachrichtung der Meisterausbildung an Fachschulen, Teilnahme an Lehrveranstaltungen in den letzten vier Wochen vor der Berichtswoche,
+7. Besuch von Kindertagesbetreuung, Schule und Hochschule; berufliche Ausbildung:
 
-8. Bildungsabschlüsse: a)höchster allgemeinbildender Schulabschluss,b)bei im Ausland erworbenen Schulabschlüssen die Dauer des Schulbesuchs an allgemeinbildenden Schulen in Jahren,c)Kalenderjahr des höchsten allgemeinbildenden Schulabschlusses, falls kein beruflicher Abschluss oder Hochschulabschluss vorhanden ist,d)höchster beruflicher Ausbildungs- und Hochschulabschluss,e)Fachrichtung und Jahr des höchsten beruflichen Ausbildungs- oder Hochschulabschlusses,f)Abschluss im In- oder Ausland erworben, höchster allgemeinbildender Schulabschluss, bei im Ausland erworbenen Schulabschlüssen die Dauer des Schulbesuchs an allgemeinbildenden Schulen in Jahren, Kalenderjahr des höchsten allgemeinbildenden Schulabschlusses, falls kein beruflicher Abschluss oder Hochschulabschluss vorhanden ist, höchster beruflicher Ausbildungs- und Hochschulabschluss, Fachrichtung und Jahr des höchsten beruflichen Ausbildungs- oder Hochschulabschlusses, Abschluss im In- oder Ausland erworben,
+a) Besuch von Kindertagesbetreuung, Schule oder Hochschule in den letzten vier Wochen und im letzten Jahr vor der Berichtswoche,
 
-9. Arbeitsmarktbeteiligung: a)für alle Personen: aa)Hauptstatus,bb)Erwerbsstatus,cc)regelmäßige oder gelegentliche Tätigkeit,dd)geringfügige Beschäftigung in der Haupt- und Nebentätigkeit,ee)Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden,ff)Bestehen einer zweiten Erwerbstätigkeit,b)für Erwerbstätige zur Haupttätigkeit: aa)Wirtschaftszweig des Betriebes,bb)Größe des Betriebes,cc)ausgeübter Beruf sowie Stellung im Beruf,dd)Berufs- oder Arbeitsplatzwechsel im letzten Jahr vor der Berichtswoche,ee)normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit,ff)Vollzeit- oder Teilzeittätigkeit,gg)Ursachen für Teilzeittätigkeit, einschließlich der arbeitsmarktbezogenen Gründe,hh)befristeter oder unbefristeter Arbeitsvertrag,ii)Vertrag mit einer Zeitarbeitsvermittlung,jj)Wunsch nach Mehrarbeit oder nach weniger Arbeit und Verfügbarkeit für Mehrarbeit in den beiden auf die Berichtswoche folgenden Kalenderwochen in Haupt- und Nebentätigkeit,kk)gewünschte Arbeitszeit in Haupt- und Nebentätigkeiten,c)für Personen mit zweiter Erwerbstätigkeit: aa)regelmäßige oder gelegentliche Tätigkeit,bb)Wirtschaftszweig des Betriebes,cc)ausgeübter Beruf sowie Stellung im Beruf,dd)normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit,d)für Arbeitslose und Arbeitsuchende: aa)Art der Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden, und Dauer der Arbeitssuche,bb)Verfügbarkeit für eine neue Arbeitsstelle in den beiden auf die Berichtswoche folgenden Kalenderwochen,e)für Nichterwerbstätige: aa)frühere Erwerbstätigkeit,bb)Zeitpunkt der Beendigung sowie Gründe für die Beendigung der letzten Tätigkeit,cc)Wirtschaftszweig der letzten Tätigkeit,dd)ausgeübter Beruf und Stellung im Beruf der letzten Tätigkeit,ee)Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden,ff)arbeitsmarktbezogene und andere Gründe für die Nichtarbeitssuche,f)für Nichterwerbspersonen: aa)Wunsch nach einer Erwerbstätigkeit,bb)Verfügbarkeit für die Aufnahme einer Erwerbstätigkeit in den beiden auf die Berichtswoche folgenden Kalenderwochen,cc)Gründe für die Nichtverfügbarkeit, für alle Personen: aa)Hauptstatus,bb)Erwerbsstatus,cc)regelmäßige oder gelegentliche Tätigkeit,dd)geringfügige Beschäftigung in der Haupt- und Nebentätigkeit,ee)Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden,ff)Bestehen einer zweiten Erwerbstätigkeit, Hauptstatus, Erwerbsstatus, regelmäßige oder gelegentliche Tätigkeit, geringfügige Beschäftigung in der Haupt- und Nebentätigkeit, Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden, Bestehen einer zweiten Erwerbstätigkeit, für Erwerbstätige zur Haupttätigkeit: aa)Wirtschaftszweig des Betriebes,bb)Größe des Betriebes,cc)ausgeübter Beruf sowie Stellung im Beruf,dd)Berufs- oder Arbeitsplatzwechsel im letzten Jahr vor der Berichtswoche,ee)normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit,ff)Vollzeit- oder Teilzeittätigkeit,gg)Ursachen für Teilzeittätigkeit, einschließlich der arbeitsmarktbezogenen Gründe,hh)befristeter oder unbefristeter Arbeitsvertrag,ii)Vertrag mit einer Zeitarbeitsvermittlung,jj)Wunsch nach Mehrarbeit oder nach weniger Arbeit und Verfügbarkeit für Mehrarbeit in den beiden auf die Berichtswoche folgenden Kalenderwochen in Haupt- und Nebentätigkeit,kk)gewünschte Arbeitszeit in Haupt- und Nebentätigkeiten, Wirtschaftszweig des Betriebes, Größe des Betriebes, ausgeübter Beruf sowie Stellung im Beruf, Berufs- oder Arbeitsplatzwechsel im letzten Jahr vor der Berichtswoche, normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit, Vollzeit- oder Teilzeittätigkeit, Ursachen für Teilzeittätigkeit, einschließlich der arbeitsmarktbezogenen Gründe, befristeter oder unbefristeter Arbeitsvertrag, Vertrag mit einer Zeitarbeitsvermittlung, Wunsch nach Mehrarbeit oder nach weniger Arbeit und Verfügbarkeit für Mehrarbeit in den beiden auf die Berichtswoche folgenden Kalenderwochen in Haupt- und Nebentätigkeit, gewünschte Arbeitszeit in Haupt- und Nebentätigkeiten, für Personen mit zweiter Erwerbstätigkeit: aa)regelmäßige oder gelegentliche Tätigkeit,bb)Wirtschaftszweig des Betriebes,cc)ausgeübter Beruf sowie Stellung im Beruf,dd)normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit, regelmäßige oder gelegentliche Tätigkeit, Wirtschaftszweig des Betriebes, ausgeübter Beruf sowie Stellung im Beruf, normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit, für Arbeitslose und Arbeitsuchende: aa)Art der Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden, und Dauer der Arbeitssuche,bb)Verfügbarkeit für eine neue Arbeitsstelle in den beiden auf die Berichtswoche folgenden Kalenderwochen, Art der Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden, und Dauer der Arbeitssuche, Verfügbarkeit für eine neue Arbeitsstelle in den beiden auf die Berichtswoche folgenden Kalenderwochen, für Nichterwerbstätige: aa)frühere Erwerbstätigkeit,bb)Zeitpunkt der Beendigung sowie Gründe für die Beendigung der letzten Tätigkeit,cc)Wirtschaftszweig der letzten Tätigkeit,dd)ausgeübter Beruf und Stellung im Beruf der letzten Tätigkeit,ee)Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden,ff)arbeitsmarktbezogene und andere Gründe für die Nichtarbeitssuche, frühere Erwerbstätigkeit, Zeitpunkt der Beendigung sowie Gründe für die Beendigung der letzten Tätigkeit, Wirtschaftszweig der letzten Tätigkeit, ausgeübter Beruf und Stellung im Beruf der letzten Tätigkeit, Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden, arbeitsmarktbezogene und andere Gründe für die Nichtarbeitssuche, für Nichterwerbspersonen: aa)Wunsch nach einer Erwerbstätigkeit,bb)Verfügbarkeit für die Aufnahme einer Erwerbstätigkeit in den beiden auf die Berichtswoche folgenden Kalenderwochen,cc)Gründe für die Nichtverfügbarkeit, Wunsch nach einer Erwerbstätigkeit, Verfügbarkeit für die Aufnahme einer Erwerbstätigkeit in den beiden auf die Berichtswoche folgenden Kalenderwochen, Gründe für die Nichtverfügbarkeit,
+b) berufliche Ausbildung in den letzten vier Wochen und im letzten Jahr vor der Berichtswoche,
 
-10. ab dem Jahr 2018 Internetzugang und Internetnutzung: a)für alle Personen: aa)Internetzugang,bb)Internetnutzung in den letzten drei Monaten vor der Berichtswoche,b)an der Anschrift verfügbare maximale Datenübertragungsrate. für alle Personen: aa)Internetzugang,bb)Internetnutzung in den letzten drei Monaten vor der Berichtswoche, Internetzugang, Internetnutzung in den letzten drei Monaten vor der Berichtswoche, an der Anschrift verfügbare maximale Datenübertragungsrate.
+c) Art der besuchten Kindertagesbetreuung, Schule oder Hochschule,
+
+d) Fachrichtung der Meisterausbildung an Fachschulen,
+
+e) Teilnahme an Lehrveranstaltungen in den letzten vier Wochen vor der Berichtswoche,
+
+8. Bildungsabschlüsse:
+
+a) höchster allgemeinbildender Schulabschluss,
+
+b) bei im Ausland erworbenen Schulabschlüssen die Dauer des Schulbesuchs an allgemeinbildenden Schulen in Jahren,
+
+c) Kalenderjahr des höchsten allgemeinbildenden Schulabschlusses, falls kein beruflicher Abschluss oder Hochschulabschluss vorhanden ist,
+
+d) höchster beruflicher Ausbildungs- und Hochschulabschluss,
+
+e) Fachrichtung und Jahr des höchsten beruflichen Ausbildungs- oder Hochschulabschlusses,
+
+f) Abschluss im In- oder Ausland erworben,
+
+9. Arbeitsmarktbeteiligung:
+
+a) für alle Personen:
+
+aa) Hauptstatus,
+
+bb) Erwerbsstatus,
+
+cc) regelmäßige oder gelegentliche Tätigkeit,
+
+dd) geringfügige Beschäftigung in der Haupt- und Nebentätigkeit,
+
+ee) Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden,
+
+ff) Bestehen einer zweiten Erwerbstätigkeit,
+
+b) für Erwerbstätige zur Haupttätigkeit:
+
+aa) Wirtschaftszweig des Betriebes,
+
+bb) Größe des Betriebes,
+
+cc) ausgeübter Beruf sowie Stellung im Beruf,
+
+dd) Berufs- oder Arbeitsplatzwechsel im letzten Jahr vor der Berichtswoche,
+
+ee) normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit,
+
+ff) Vollzeit- oder Teilzeittätigkeit,
+
+gg) Ursachen für Teilzeittätigkeit, einschließlich der arbeitsmarktbezogenen Gründe,
+
+hh) befristeter oder unbefristeter Arbeitsvertrag,
+
+ii) Vertrag mit einer Zeitarbeitsvermittlung,
+
+jj) Wunsch nach Mehrarbeit oder nach weniger Arbeit und Verfügbarkeit für Mehrarbeit in den beiden auf die Berichtswoche folgenden Kalenderwochen in Haupt- und Nebentätigkeit,
+
+kk) gewünschte Arbeitszeit in Haupt- und Nebentätigkeiten,
+
+c) für Personen mit zweiter Erwerbstätigkeit:
+
+aa) regelmäßige oder gelegentliche Tätigkeit,
+
+bb) Wirtschaftszweig des Betriebes,
+
+cc) ausgeübter Beruf sowie Stellung im Beruf,
+
+dd) normalerweise geleistete wöchentliche Arbeitszeit und tatsächlich geleistete Arbeitszeit,
+
+d) für Arbeitslose und Arbeitsuchende:
+
+aa) Art der Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden, und Dauer der Arbeitssuche,
+
+bb) Verfügbarkeit für eine neue Arbeitsstelle in den beiden auf die Berichtswoche folgenden Kalenderwochen,
+
+e) für Nichterwerbstätige:
+
+aa) frühere Erwerbstätigkeit,
+
+bb) Zeitpunkt der Beendigung sowie Gründe für die Beendigung der letzten Tätigkeit,
+
+cc) Wirtschaftszweig der letzten Tätigkeit,
+
+dd) ausgeübter Beruf und Stellung im Beruf der letzten Tätigkeit,
+
+ee) Arbeitssuche in den vier Kalenderwochen, die mit der Berichtswoche enden,
+
+ff) arbeitsmarktbezogene und andere Gründe für die Nichtarbeitssuche,
+
+f) für Nichterwerbspersonen:
+
+aa) Wunsch nach einer Erwerbstätigkeit,
+
+bb) Verfügbarkeit für die Aufnahme einer Erwerbstätigkeit in den beiden auf die Berichtswoche folgenden Kalenderwochen,
+
+cc) Gründe für die Nichtverfügbarkeit,
+
+10. ab dem Jahr 2018 Internetzugang und Internetnutzung:
+
+a) für alle Personen:
+
+aa) Internetzugang,
+
+bb) Internetnutzung in den letzten drei Monaten vor der Berichtswoche,
+
+b) an der Anschrift verfügbare maximale Datenübertragungsrate.
+
+Die Angaben zu Satz 1 Nummer 10 Buchstabe b werden über das Hilfsmerkmal Wohnanschrift und über die im Breitbandatlas für die Wohnanschrift vorliegenden Information zur Breitbandverfügbarkeit ermittelt; diese Information erhalten die statistischen Ämter der Länder und des Bundes kostenfrei von der für den Breitbandatlas des Bundes zuständigen Stelle.
 
 (2) Ab dem Jahr 2018 werden im Abstand von vier Jahren zusätzlich zu den Angaben nach Absatz 1 die Angaben zu folgenden Erhebungsmerkmalen erhoben:
 
-1. Wohnsituation: a)Art, Typ und Größe des Gebäudes mit Wohnraum,b)leerstehende Wohnung,c)Baualtersgruppe des Gebäudes,d)Fläche der gesamten Wohnung,e)Besitzverhältnis,f)Nutzung der Wohnung als Eigentümer oder Eigentümerin, Hauptmieter oder Hauptmieterin oder Untermieter oder Untermieterin,g)Kalenderjahr des Einzugs des Haushalts in die Wohnung,h)Ausstattung der Wohnung mit Heiz- und Warmwasserbereitungsanlagen nach einzelnen Energieträgersystemen,i)Barrieren beim Zugang zur Wohnung,j)Barrieren innerhalb der Wohnung,k)Höhe der monatlichen Miete und der anteiligen Betriebs- und Nebenkosten für Mietwohnungen,l)Kredite für selbstgenutztes Wohneigentum,m)Art der öffentlichen Leistungen für die Wohnkosten, Art, Typ und Größe des Gebäudes mit Wohnraum, leerstehende Wohnung, Baualtersgruppe des Gebäudes, Fläche der gesamten Wohnung, Besitzverhältnis, Nutzung der Wohnung als Eigentümer oder Eigentümerin, Hauptmieter oder Hauptmieterin oder Untermieter oder Untermieterin, Kalenderjahr des Einzugs des Haushalts in die Wohnung, Ausstattung der Wohnung mit Heiz- und Warmwasserbereitungsanlagen nach einzelnen Energieträgersystemen, Barrieren beim Zugang zur Wohnung, Barrieren innerhalb der Wohnung, Höhe der monatlichen Miete und der anteiligen Betriebs- und Nebenkosten für Mietwohnungen, Kredite für selbstgenutztes Wohneigentum, Art der öffentlichen Leistungen für die Wohnkosten,
+1. Wohnsituation:
+
+a) Art, Typ und Größe des Gebäudes mit Wohnraum,
+
+b) leerstehende Wohnung,
+
+c) Baualtersgruppe des Gebäudes,
+
+d) Fläche der gesamten Wohnung,
+
+e) Besitzverhältnis,
+
+f) Nutzung der Wohnung als Eigentümer oder Eigentümerin, Hauptmieter oder Hauptmieterin oder Untermieter oder Untermieterin,
+
+g) Kalenderjahr des Einzugs des Haushalts in die Wohnung,
+
+h) Ausstattung der Wohnung mit Heiz- und Warmwasserbereitungsanlagen nach einzelnen Energieträgersystemen,
+
+i) Barrieren beim Zugang zur Wohnung,
+
+j) Barrieren innerhalb der Wohnung,
+
+k) Höhe der monatlichen Miete und der anteiligen Betriebs- und Nebenkosten für Mietwohnungen,
+
+l) Kredite für selbstgenutztes Wohneigentum,
+
+m) Art der öffentlichen Leistungen für die Wohnkosten,
 
 2. vertraglich vereinbarte maximale Datenübertragungsrate,
 
@@ -96,27 +302,141 @@
 
 (1) Gemeinsam mit den Angaben zu § 6 werden, soweit in § 5 Absatz 3 Nummer 2 nichts anderes bestimmt ist, jährlich die Angaben zu folgenden Erhebungsmerkmalen erhoben:
 
-1. für Erwerbstätige: a)zur Haupttätigkeit: aa)Lage der Arbeitsstätte,bb)Ursachen eines befristeten Arbeitsvertrags,cc)Gesamtdauer der befristeten Tätigkeit,dd)Anzahl bezahlter und unbezahlter Überstunden,ee)Kalendermonat und Kalenderjahr des Beginns der Tätigkeit beim derzeitigen Arbeitgeber oder als Selbständiger oder Selbständige,ff)arbeitsmarktbezogene und andere Gründe für den Unterschied zwischen normalerweise geleisteter wöchentlicher Arbeitszeit und tatsächlich geleisteter Arbeitszeit,gg)Ausübung von Leitungsfunktionen,hh)monatlicher Nettoverdienst,ii)Arbeitszeit und Arbeitsort in den vier Kalenderwochen, die mit der Berichtswoche enden: aaa)Samstags-, Sonntags- und Feiertagsarbeit,bbb)Nachtarbeit,ccc)Schichtarbeit,ddd)Abendarbeit,eee)Erwerbstätigkeit von zu Hause,b)weitere Erhebungsmerkmale für Erwerbstätige: aa)Gründe für Nichtverfügbarkeit zur Aufnahme einer zusätzlichen Tätigkeit oder einer höheren Arbeitszeit,bb)Art der gewünschten Mehrarbeit,cc)Arbeitssuche und Anlass der Arbeitssuche,dd)Fehlen von Betreuungsmöglichkeiten,ee)Beteiligung der öffentlichen Arbeitsvermittlung an der Suche nach der derzeitigen Haupttätigkeit, zur Haupttätigkeit: aa)Lage der Arbeitsstätte,bb)Ursachen eines befristeten Arbeitsvertrags,cc)Gesamtdauer der befristeten Tätigkeit,dd)Anzahl bezahlter und unbezahlter Überstunden,ee)Kalendermonat und Kalenderjahr des Beginns der Tätigkeit beim derzeitigen Arbeitgeber oder als Selbständiger oder Selbständige,ff)arbeitsmarktbezogene und andere Gründe für den Unterschied zwischen normalerweise geleisteter wöchentlicher Arbeitszeit und tatsächlich geleisteter Arbeitszeit,gg)Ausübung von Leitungsfunktionen,hh)monatlicher Nettoverdienst,ii)Arbeitszeit und Arbeitsort in den vier Kalenderwochen, die mit der Berichtswoche enden: aaa)Samstags-, Sonntags- und Feiertagsarbeit,bbb)Nachtarbeit,ccc)Schichtarbeit,ddd)Abendarbeit,eee)Erwerbstätigkeit von zu Hause, Lage der Arbeitsstätte, Ursachen eines befristeten Arbeitsvertrags, Gesamtdauer der befristeten Tätigkeit, Anzahl bezahlter und unbezahlter Überstunden, Kalendermonat und Kalenderjahr des Beginns der Tätigkeit beim derzeitigen Arbeitgeber oder als Selbständiger oder Selbständige, arbeitsmarktbezogene und andere Gründe für den Unterschied zwischen normalerweise geleisteter wöchentlicher Arbeitszeit und tatsächlich geleisteter Arbeitszeit, Ausübung von Leitungsfunktionen, monatlicher Nettoverdienst, Arbeitszeit und Arbeitsort in den vier Kalenderwochen, die mit der Berichtswoche enden: aaa)Samstags-, Sonntags- und Feiertagsarbeit,bbb)Nachtarbeit,ccc)Schichtarbeit,ddd)Abendarbeit,eee)Erwerbstätigkeit von zu Hause, Samstags-, Sonntags- und Feiertagsarbeit, Nachtarbeit, Schichtarbeit, Abendarbeit, Erwerbstätigkeit von zu Hause, weitere Erhebungsmerkmale für Erwerbstätige: aa)Gründe für Nichtverfügbarkeit zur Aufnahme einer zusätzlichen Tätigkeit oder einer höheren Arbeitszeit,bb)Art der gewünschten Mehrarbeit,cc)Arbeitssuche und Anlass der Arbeitssuche,dd)Fehlen von Betreuungsmöglichkeiten,ee)Beteiligung der öffentlichen Arbeitsvermittlung an der Suche nach der derzeitigen Haupttätigkeit, Gründe für Nichtverfügbarkeit zur Aufnahme einer zusätzlichen Tätigkeit oder einer höheren Arbeitszeit, Art der gewünschten Mehrarbeit, Arbeitssuche und Anlass der Arbeitssuche, Fehlen von Betreuungsmöglichkeiten, Beteiligung der öffentlichen Arbeitsvermittlung an der Suche nach der derzeitigen Haupttätigkeit,
+1. für Erwerbstätige:
 
-2. für Arbeitslose und Arbeitsuchende: a)Bezug von Arbeitslosengeld und Bürgergeld,b)Anlass der Arbeitssuche,c)Art und Umfang der gesuchten Tätigkeit,d)Meldung bei einer öffentlichen Arbeitsvermittlung,e)Gründe für Nichtverfügbarkeit innerhalb der beiden auf die Berichtswoche folgenden Kalenderwochen,f)Erwerbs- oder sonstige Tätigkeit vor der Arbeitssuche, Bezug von Arbeitslosengeld und Bürgergeld, Anlass der Arbeitssuche, Art und Umfang der gesuchten Tätigkeit, Meldung bei einer öffentlichen Arbeitsvermittlung, Gründe für Nichtverfügbarkeit innerhalb der beiden auf die Berichtswoche folgenden Kalenderwochen, Erwerbs- oder sonstige Tätigkeit vor der Arbeitssuche,
+a) zur Haupttätigkeit:
 
-3. Weiterbildung: a)Teilnahme an Lehrveranstaltungen in den letzten vier Wochen vor dem Tag der Berichtswoche: aa)Gesamtdauer der Lehrveranstaltungen nach Stunden,bb)überwiegender Zweck der Teilnahme an den Lehrveranstaltungen,cc)Fachrichtung der zuletzt besuchten Lehrveranstaltung,b)Teilnahme an Lehrveranstaltungen im letzten Jahr vor dem Tag der Berichtswoche: aa)Gesamtdauer der Lehrveranstaltungen nach Stunden, Tagen oder Wochen,bb)überwiegender Zweck der Teilnahme an den Lehrveranstaltungen,cc)Fachrichtung der zuletzt besuchten Lehrveranstaltung, Teilnahme an Lehrveranstaltungen in den letzten vier Wochen vor dem Tag der Berichtswoche: aa)Gesamtdauer der Lehrveranstaltungen nach Stunden,bb)überwiegender Zweck der Teilnahme an den Lehrveranstaltungen,cc)Fachrichtung der zuletzt besuchten Lehrveranstaltung, Gesamtdauer der Lehrveranstaltungen nach Stunden, überwiegender Zweck der Teilnahme an den Lehrveranstaltungen, Fachrichtung der zuletzt besuchten Lehrveranstaltung, Teilnahme an Lehrveranstaltungen im letzten Jahr vor dem Tag der Berichtswoche: aa)Gesamtdauer der Lehrveranstaltungen nach Stunden, Tagen oder Wochen,bb)überwiegender Zweck der Teilnahme an den Lehrveranstaltungen,cc)Fachrichtung der zuletzt besuchten Lehrveranstaltung, Gesamtdauer der Lehrveranstaltungen nach Stunden, Tagen oder Wochen, überwiegender Zweck der Teilnahme an den Lehrveranstaltungen, Fachrichtung der zuletzt besuchten Lehrveranstaltung,
+aa) Lage der Arbeitsstätte,
 
-4. Situation ein Jahr vor der Berichtswoche: a)Wohnsitz,b)Hauptstatus,c)Erwerbstätigkeit oder Nichterwerbstätigkeit,d)bei Erwerbstätigkeit: aa)Stellung im Beruf,bb)Wirtschaftszweig des Betriebes, Wohnsitz, Hauptstatus, Erwerbstätigkeit oder Nichterwerbstätigkeit, bei Erwerbstätigkeit: aa)Stellung im Beruf,bb)Wirtschaftszweig des Betriebes, Stellung im Beruf, Wirtschaftszweig des Betriebes,
+bb) Ursachen eines befristeten Arbeitsvertrags,
 
-5. Behinderung: a)amtlich festgestellte Behinderteneigenschaft,b)Grad der Behinderung. amtlich festgestellte Behinderteneigenschaft, Grad der Behinderung.
+cc) Gesamtdauer der befristeten Tätigkeit,
+
+dd) Anzahl bezahlter und unbezahlter Überstunden,
+
+ee) Kalendermonat und Kalenderjahr des Beginns der Tätigkeit beim derzeitigen Arbeitgeber oder als Selbständiger oder Selbständige,
+
+ff) arbeitsmarktbezogene und andere Gründe für den Unterschied zwischen normalerweise geleisteter wöchentlicher Arbeitszeit und tatsächlich geleisteter Arbeitszeit,
+
+gg) Ausübung von Leitungsfunktionen,
+
+hh) monatlicher Nettoverdienst,
+
+ii) Arbeitszeit und Arbeitsort in den vier Kalenderwochen, die mit der Berichtswoche enden:
+
+aaa) Samstags-, Sonntags- und Feiertagsarbeit,
+
+bbb) Nachtarbeit,
+
+ccc) Schichtarbeit,
+
+ddd) Abendarbeit,
+
+eee) Erwerbstätigkeit von zu Hause,
+
+b) weitere Erhebungsmerkmale für Erwerbstätige:
+
+aa) Gründe für Nichtverfügbarkeit zur Aufnahme einer zusätzlichen Tätigkeit oder einer höheren Arbeitszeit,
+
+bb) Art der gewünschten Mehrarbeit,
+
+cc) Arbeitssuche und Anlass der Arbeitssuche,
+
+dd) Fehlen von Betreuungsmöglichkeiten,
+
+ee) Beteiligung der öffentlichen Arbeitsvermittlung an der Suche nach der derzeitigen Haupttätigkeit,
+
+2. für Arbeitslose und Arbeitsuchende:
+
+a) Bezug von Arbeitslosengeld und Grundsicherungsgeld,
+
+b) Anlass der Arbeitssuche,
+
+c) Art und Umfang der gesuchten Tätigkeit,
+
+d) Meldung bei einer öffentlichen Arbeitsvermittlung,
+
+e) Gründe für Nichtverfügbarkeit innerhalb der beiden auf die Berichtswoche folgenden Kalenderwochen,
+
+f) Erwerbs- oder sonstige Tätigkeit vor der Arbeitssuche,
+
+3. Weiterbildung:
+
+a) Teilnahme an Lehrveranstaltungen in den letzten vier Wochen vor dem Tag der Berichtswoche:
+
+aa) Gesamtdauer der Lehrveranstaltungen nach Stunden,
+
+bb) überwiegender Zweck der Teilnahme an den Lehrveranstaltungen,
+
+cc) Fachrichtung der zuletzt besuchten Lehrveranstaltung,
+
+b) Teilnahme an Lehrveranstaltungen im letzten Jahr vor dem Tag der Berichtswoche:
+
+aa) Gesamtdauer der Lehrveranstaltungen nach Stunden, Tagen oder Wochen,
+
+bb) überwiegender Zweck der Teilnahme an den Lehrveranstaltungen,
+
+cc) Fachrichtung der zuletzt besuchten Lehrveranstaltung,
+
+4. Situation ein Jahr vor der Berichtswoche:
+
+a) Wohnsitz,
+
+b) Hauptstatus,
+
+c) Erwerbstätigkeit oder Nichterwerbstätigkeit,
+
+d) bei Erwerbstätigkeit:
+
+aa) Stellung im Beruf,
+
+bb) Wirtschaftszweig des Betriebes,
+
+5. Behinderung:
+
+a) amtlich festgestellte Behinderteneigenschaft,
+
+b) Grad der Behinderung.
 
 (2) Ab dem Jahr 2017 werden im Abstand von vier Jahren zusätzlich zu den Angaben nach Absatz 1 die Angaben zu folgenden Erhebungsmerkmalen erhoben:
 
-1. Schichtarbeit: a)Art der geleisteten Schichtarbeit in den vier Kalenderwochen, die mit der Berichtswoche enden,b)durchschnittlich je Nacht geleistete Arbeitsstunden, Art der geleisteten Schichtarbeit in den vier Kalenderwochen, die mit der Berichtswoche enden, durchschnittlich je Nacht geleistete Arbeitsstunden,
+1. Schichtarbeit:
 
-2. Gesundheitszustand: a)Dauer einer Krankheit oder Unfallverletzung in den vier Wochen vor der Berichtswoche,b)Art des Unfalls,c)Art der Behandlung,d)Krankheitsrisiken,e)Körpergröße und Gewicht. Dauer einer Krankheit oder Unfallverletzung in den vier Wochen vor der Berichtswoche, Art des Unfalls, Art der Behandlung, Krankheitsrisiken, Körpergröße und Gewicht.
+a) Art der geleisteten Schichtarbeit in den vier Kalenderwochen, die mit der Berichtswoche enden,
+
+b) durchschnittlich je Nacht geleistete Arbeitsstunden,
+
+2. Gesundheitszustand:
+
+a) Dauer einer Krankheit oder Unfallverletzung in den vier Wochen vor der Berichtswoche,
+
+b) Art des Unfalls,
+
+c) Art der Behandlung,
+
+d) Krankheitsrisiken,
+
+e) Körpergröße und Gewicht.
 
 (3) Ab dem Jahr 2019 werden im Abstand von vier Jahren zusätzlich zu den Angaben zu Absatz 1 die Angaben zu folgenden Erhebungsmerkmalen erhoben:
 
-1. Krankenversicherungsschutz: a)Zugehörigkeit zur gesetzlichen Krankenversicherung nach Kassenarten,b)Zugehörigkeit zur privaten Krankenversicherung,c)sonstiger Anspruch auf Krankenversorgung,d)Art des Krankenversicherungsverhältnisses,e)zusätzlicher privater Krankenversicherungsschutz, Zugehörigkeit zur gesetzlichen Krankenversicherung nach Kassenarten, Zugehörigkeit zur privaten Krankenversicherung, sonstiger Anspruch auf Krankenversorgung, Art des Krankenversicherungsverhältnisses, zusätzlicher privater Krankenversicherungsschutz,
+1. Krankenversicherungsschutz:
 
-2. weitere Eigenschaften der Haupttätigkeit für Erwerbstätige: a)überwiegend ausgeübte Tätigkeit,b)Stellung im Betrieb. überwiegend ausgeübte Tätigkeit, Stellung im Betrieb.
+a) Zugehörigkeit zur gesetzlichen Krankenversicherung nach Kassenarten,
+
+b) Zugehörigkeit zur privaten Krankenversicherung,
+
+c) sonstiger Anspruch auf Krankenversorgung,
+
+d) Art des Krankenversicherungsverhältnisses,
+
+e) zusätzlicher privater Krankenversicherungsschutz,
+
+2. weitere Eigenschaften der Haupttätigkeit für Erwerbstätige:
+
+a) überwiegend ausgeübte Tätigkeit,
+
+b) Stellung im Betrieb.
 
 (4) Ab dem Jahr 2020 werden im Abstand von vier Jahren zusätzlich zu den Angaben nach Absatz 1 die folgenden Angaben zu den Pendlereigenschaften von Schülern und Schülerinnen, Studenten und Studentinnen sowie Erwerbstätigen erhoben:
 
@@ -136,17 +456,157 @@
 
 (1) Ab dem Jahr 2020 werden jährlich gemeinsam mit den Angaben zum Kernprogramm nach § 6 bei Personen, die im Auswahlbezirk ihren Hauptwohnsitz haben, mit einem Auswahlsatz von höchstens 12 Prozent der nach § 6 zu Befragenden die Angaben zu folgenden Erhebungsmerkmalen erhoben:
 
-1. Haushaltsveränderungen und Lebenssituation: a)bei der Erstbefragung: Kalendermonat und Kalenderjahr der Haushaltsveränderungen im laufenden Kalenderjahr sowie im Kalenderjahr vor der Berichtswoche,b)bei Folgebefragungen: Kalendermonat und Kalenderjahr der Haushaltsveränderungen seit der letzten Berichtswoche,c)Lebenssituation im Kalenderjahr vor der Berichtswoche,d)Lebenssituation bei Einzug in den Haushalt,e)derzeitige Anwesenheit der Haushaltsmitglieder, bei der Erstbefragung: Kalendermonat und Kalenderjahr der Haushaltsveränderungen im laufenden Kalenderjahr sowie im Kalenderjahr vor der Berichtswoche, bei Folgebefragungen: Kalendermonat und Kalenderjahr der Haushaltsveränderungen seit der letzten Berichtswoche, Lebenssituation im Kalenderjahr vor der Berichtswoche, Lebenssituation bei Einzug in den Haushalt, derzeitige Anwesenheit der Haushaltsmitglieder,
+1. Haushaltsveränderungen und Lebenssituation:
 
-2. Arbeitsmarktbeteiligung und Kinderbetreuung: a)für alle Personen: aa)Dauer der Erwerbstätigkeit in Jahren,bb)Alter, in dem die erste regelmäßige Erwerbstätigkeit aufgenommen wurde,cc)Arten von Lebenssituationen sowie Anzahl der Monate im Kalenderjahr vor der Berichtswoche, in denen diese Lebenssituationen bestanden,dd)Haupttätigkeit in den Kalendermonaten im Kalenderjahr vor der Berichtswoche,ee)Arbeitsplatzwechsel oder Aufgabe der Erwerbstätigkeit in den letzten zwölf Monaten vor der Berichtswoche, einschließlich der Gründe,b)für Nichterwerbstätige: befristeter oder unbefristeter Arbeitsvertrag in der letzten Erwerbstätigkeit,c)für alle Haushalte: Wochenstunden der Kinderbetreuung in einer üblichen Woche, für alle Personen: aa)Dauer der Erwerbstätigkeit in Jahren,bb)Alter, in dem die erste regelmäßige Erwerbstätigkeit aufgenommen wurde,cc)Arten von Lebenssituationen sowie Anzahl der Monate im Kalenderjahr vor der Berichtswoche, in denen diese Lebenssituationen bestanden,dd)Haupttätigkeit in den Kalendermonaten im Kalenderjahr vor der Berichtswoche,ee)Arbeitsplatzwechsel oder Aufgabe der Erwerbstätigkeit in den letzten zwölf Monaten vor der Berichtswoche, einschließlich der Gründe, Dauer der Erwerbstätigkeit in Jahren, Alter, in dem die erste regelmäßige Erwerbstätigkeit aufgenommen wurde, Arten von Lebenssituationen sowie Anzahl der Monate im Kalenderjahr vor der Berichtswoche, in denen diese Lebenssituationen bestanden, Haupttätigkeit in den Kalendermonaten im Kalenderjahr vor der Berichtswoche, Arbeitsplatzwechsel oder Aufgabe der Erwerbstätigkeit in den letzten zwölf Monaten vor der Berichtswoche, einschließlich der Gründe, für Nichterwerbstätige: befristeter oder unbefristeter Arbeitsvertrag in der letzten Erwerbstätigkeit, für alle Haushalte: Wochenstunden der Kinderbetreuung in einer üblichen Woche,
+a) bei der Erstbefragung: Kalendermonat und Kalenderjahr der Haushaltsveränderungen im laufenden Kalenderjahr sowie im Kalenderjahr vor der Berichtswoche,
 
-3. Einkommen und erhaltene Zahlungen im Kalenderjahr vor der Berichtswoche: a)Einkommensarten: aa)Art der öffentlichen Renten oder Pensionen untergliedert nach aaa)eigener Rente oder Pension,bbb)Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,ccc)Waisenrente oder Waisenpension,bb)Art der sonstigen öffentlichen und privaten Einkommen sowie Dauer des Bezugs,b)Krankenversicherungsschutz: aa)Zugehörigkeit zur gesetzlichen Krankenversicherung,bb)Zugehörigkeit zur privaten Krankenversicherung,cc)Art des Krankenversicherungsverhältnisses,dd)sonstiger Anspruch auf Krankenversorgung,ee)Dauer der Versicherungs- und Anspruchsverhältnisse im Kalenderjahr vor der Berichtswoche,c)Höhe des Einkommens aus Erwerbstätigkeit und Vermögen: aa)Höhe des Einkommens aus unselbständiger Tätigkeit,bb)Höhe des Gewinns oder Verlusts aus selbständiger Tätigkeit,cc)Höhe des Einkommens aus Wert- oder Sparanlagen,dd)Höhe des Einkommens aus Vermietung oder Verpachtung,d)Höhe der Renten und Pensionen: aa)Höhe der gesetzlichen Alters-, Pensions- und Hinterbliebenenleistungen,bb)Höhe der Werks- oder Betriebsrenten sowie der Leistungen der Zusatzversorgungskassen des öffentlichen Dienstes,cc)Höhe der gesetzlichen Leistungen bei Erwerbsminderung, Berufs- oder Dienstunfähigkeit,e)Höhe der erhaltenen öffentlichen Zahlungen und Unterhaltszahlungen: aa)Höhen der gesetzlichen Leistungen bei Arbeitslosigkeit, bei Aus- und Weiterbildungsförderungen der Bundesagentur für Arbeit, insbesondere Höhen des Qualifizierungsgeldes, und Höhen der Grundsicherung für Arbeitsuchende, insbesondere Höhen des Bürgergeldes, des Bürgergeldbonus und der Weiterbildungsleistungen,bb)Höhe der laufenden Hilfe zum Lebensunterhalt,cc)Höhe der Grundsicherung im Alter und bei Erwerbsminderung,dd)Höhe des Elterngeldes,ee)Höhe des Wohngeldes,ff)Höhe der Ausbildungsförderung,gg)Höhe der erhaltenen Unterhaltszahlungen oder sonstiger regelmäßiger Zahlungen von Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten,hh)Höhen der Leistungen aus der gesetzlichen Pflegeversicherung, Einkommensarten: aa)Art der öffentlichen Renten oder Pensionen untergliedert nach aaa)eigener Rente oder Pension,bbb)Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,ccc)Waisenrente oder Waisenpension,bb)Art der sonstigen öffentlichen und privaten Einkommen sowie Dauer des Bezugs, Art der öffentlichen Renten oder Pensionen untergliedert nach aaa)eigener Rente oder Pension,bbb)Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,ccc)Waisenrente oder Waisenpension, eigener Rente oder Pension, Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension, Waisenrente oder Waisenpension, Art der sonstigen öffentlichen und privaten Einkommen sowie Dauer des Bezugs, Krankenversicherungsschutz: aa)Zugehörigkeit zur gesetzlichen Krankenversicherung,bb)Zugehörigkeit zur privaten Krankenversicherung,cc)Art des Krankenversicherungsverhältnisses,dd)sonstiger Anspruch auf Krankenversorgung,ee)Dauer der Versicherungs- und Anspruchsverhältnisse im Kalenderjahr vor der Berichtswoche, Zugehörigkeit zur gesetzlichen Krankenversicherung, Zugehörigkeit zur privaten Krankenversicherung, Art des Krankenversicherungsverhältnisses, sonstiger Anspruch auf Krankenversorgung, Dauer der Versicherungs- und Anspruchsverhältnisse im Kalenderjahr vor der Berichtswoche, Höhe des Einkommens aus Erwerbstätigkeit und Vermögen: aa)Höhe des Einkommens aus unselbständiger Tätigkeit,bb)Höhe des Gewinns oder Verlusts aus selbständiger Tätigkeit,cc)Höhe des Einkommens aus Wert- oder Sparanlagen,dd)Höhe des Einkommens aus Vermietung oder Verpachtung, Höhe des Einkommens aus unselbständiger Tätigkeit, Höhe des Gewinns oder Verlusts aus selbständiger Tätigkeit, Höhe des Einkommens aus Wert- oder Sparanlagen, Höhe des Einkommens aus Vermietung oder Verpachtung, Höhe der Renten und Pensionen: aa)Höhe der gesetzlichen Alters-, Pensions- und Hinterbliebenenleistungen,bb)Höhe der Werks- oder Betriebsrenten sowie der Leistungen der Zusatzversorgungskassen des öffentlichen Dienstes,cc)Höhe der gesetzlichen Leistungen bei Erwerbsminderung, Berufs- oder Dienstunfähigkeit, Höhe der gesetzlichen Alters-, Pensions- und Hinterbliebenenleistungen, Höhe der Werks- oder Betriebsrenten sowie der Leistungen der Zusatzversorgungskassen des öffentlichen Dienstes, Höhe der gesetzlichen Leistungen bei Erwerbsminderung, Berufs- oder Dienstunfähigkeit, Höhe der erhaltenen öffentlichen Zahlungen und Unterhaltszahlungen: aa)Höhen der gesetzlichen Leistungen bei Arbeitslosigkeit, bei Aus- und Weiterbildungsförderungen der Bundesagentur für Arbeit, insbesondere Höhen des Qualifizierungsgeldes, und Höhen der Grundsicherung für Arbeitsuchende, insbesondere Höhen des Bürgergeldes, des Bürgergeldbonus und der Weiterbildungsleistungen,bb)Höhe der laufenden Hilfe zum Lebensunterhalt,cc)Höhe der Grundsicherung im Alter und bei Erwerbsminderung,dd)Höhe des Elterngeldes,ee)Höhe des Wohngeldes,ff)Höhe der Ausbildungsförderung,gg)Höhe der erhaltenen Unterhaltszahlungen oder sonstiger regelmäßiger Zahlungen von Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten,hh)Höhen der Leistungen aus der gesetzlichen Pflegeversicherung, Höhen der gesetzlichen Leistungen bei Arbeitslosigkeit, bei Aus- und Weiterbildungsförderungen der Bundesagentur für Arbeit, insbesondere Höhen des Qualifizierungsgeldes, und Höhen der Grundsicherung für Arbeitsuchende, insbesondere Höhen des Bürgergeldes, des Bürgergeldbonus und der Weiterbildungsleistungen, Höhe der laufenden Hilfe zum Lebensunterhalt, Höhe der Grundsicherung im Alter und bei Erwerbsminderung, Höhe des Elterngeldes, Höhe des Wohngeldes, Höhe der Ausbildungsförderung, Höhe der erhaltenen Unterhaltszahlungen oder sonstiger regelmäßiger Zahlungen von Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten, Höhen der Leistungen aus der gesetzlichen Pflegeversicherung,
+b) bei Folgebefragungen: Kalendermonat und Kalenderjahr der Haushaltsveränderungen seit der letzten Berichtswoche,
 
-4. geleistete Zahlungen im Kalenderjahr vor der Berichtswoche: a)geleistete Beiträge für die private Vorsorge,b)geleistete Zahlungen für Grundbesitzabgaben,c)geleistete Unterhaltszahlungen oder sonstige regelmäßige Zahlungen an Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten sowie Dauer der Zahlungen, geleistete Beiträge für die private Vorsorge, geleistete Zahlungen für Grundbesitzabgaben, geleistete Unterhaltszahlungen oder sonstige regelmäßige Zahlungen an Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten sowie Dauer der Zahlungen,
+c) Lebenssituation im Kalenderjahr vor der Berichtswoche,
 
-5. materielle Deprivation: a)Besitz eines Autos,b)finanzielle Kapazität, sich jährlich eine einwöchige Ferienreise zu leisten,c)finanzielle Kapazität, sich jeden zweiten Tag eine hochwertige Mahlzeit zu leisten,d)finanzielle Kapazität, unerwartet anfallende Ausgaben zu bestreiten,e)finanzielle Kapazität, die Wohnung angemessen zu heizen,f)Ersetzen abgewohnter Möbel,g)Ersetzen einiger abgetragener Kleidungsstücke durch neue,h)Besitz von zwei Paar passenden Schuhen,i)mindestens einmal im Monat mit Freunden oder Freundinnen oder Familienmitgliedern zum Essen oder Trinken treffen,j)regelmäßig einer Freizeitbeschäftigung nachgehen,k)wöchentlich einen kleinen Betrag für sich selbst zur Verfügung haben,l)Internetzugang für private Nutzung in der Wohnung,m)Besitz eines Computers im Haushalt,n)rechtzeitiges Bezahlen von Mieten, Hypotheken, Versorgungsrechnungen oder Konsumentenkrediten in den letzten zwölf Monaten vor der Berichtswoche, Besitz eines Autos, finanzielle Kapazität, sich jährlich eine einwöchige Ferienreise zu leisten, finanzielle Kapazität, sich jeden zweiten Tag eine hochwertige Mahlzeit zu leisten, finanzielle Kapazität, unerwartet anfallende Ausgaben zu bestreiten, finanzielle Kapazität, die Wohnung angemessen zu heizen, Ersetzen abgewohnter Möbel, Ersetzen einiger abgetragener Kleidungsstücke durch neue, Besitz von zwei Paar passenden Schuhen, mindestens einmal im Monat mit Freunden oder Freundinnen oder Familienmitgliedern zum Essen oder Trinken treffen, regelmäßig einer Freizeitbeschäftigung nachgehen, wöchentlich einen kleinen Betrag für sich selbst zur Verfügung haben, Internetzugang für private Nutzung in der Wohnung, Besitz eines Computers im Haushalt, rechtzeitiges Bezahlen von Mieten, Hypotheken, Versorgungsrechnungen oder Konsumentenkrediten in den letzten zwölf Monaten vor der Berichtswoche,
+d) Lebenssituation bei Einzug in den Haushalt,
 
-6. Wohnsituation: a)Wohnungstyp,b)Besitzverhältnis,c)bis zu zwei Personen im Haushalt, die Eigentümer oder Eigentümerin oder Mieter oder Mieterin sind,d)Baualtersgruppe des Gebäudes,e)Fläche der gesamten Wohnung,f)Anzahl der Zimmer,g)Höhe der monatlichen Wohnkosten,h)Höhe der monatlichen Miete,i)Höhe der anteiligen Betriebs- und Nebenkosten,j)Kalenderjahr des Einzugs des Haushalts, Wohnungstyp, Besitzverhältnis, bis zu zwei Personen im Haushalt, die Eigentümer oder Eigentümerin oder Mieter oder Mieterin sind, Baualtersgruppe des Gebäudes, Fläche der gesamten Wohnung, Anzahl der Zimmer, Höhe der monatlichen Wohnkosten, Höhe der monatlichen Miete, Höhe der anteiligen Betriebs- und Nebenkosten, Kalenderjahr des Einzugs des Haushalts,
+e) derzeitige Anwesenheit der Haushaltsmitglieder,
+
+2. Arbeitsmarktbeteiligung und Kinderbetreuung:
+
+a) für alle Personen:
+
+aa) Dauer der Erwerbstätigkeit in Jahren,
+
+bb) Alter, in dem die erste regelmäßige Erwerbstätigkeit aufgenommen wurde,
+
+cc) Arten von Lebenssituationen sowie Anzahl der Monate im Kalenderjahr vor der Berichtswoche, in denen diese Lebenssituationen bestanden,
+
+dd) Haupttätigkeit in den Kalendermonaten im Kalenderjahr vor der Berichtswoche,
+
+ee) Arbeitsplatzwechsel oder Aufgabe der Erwerbstätigkeit in den letzten zwölf Monaten vor der Berichtswoche, einschließlich der Gründe,
+
+b) für Nichterwerbstätige: befristeter oder unbefristeter Arbeitsvertrag in der letzten Erwerbstätigkeit,
+
+c) für alle Haushalte: Wochenstunden der Kinderbetreuung in einer üblichen Woche,
+
+3. Einkommen und erhaltene Zahlungen im Kalenderjahr vor der Berichtswoche:
+
+a) Einkommensarten:
+
+aa) Art der öffentlichen Renten oder Pensionen untergliedert nach
+
+aaa) eigener Rente oder Pension,
+
+bbb) Witwenrente oder Witwerrente oder Witwenpension oder Witwerpension,
+
+ccc) Waisenrente oder Waisenpension,
+
+bb) Art der sonstigen öffentlichen und privaten Einkommen sowie Dauer des Bezugs,
+
+b) Krankenversicherungsschutz:
+
+aa) Zugehörigkeit zur gesetzlichen Krankenversicherung,
+
+bb) Zugehörigkeit zur privaten Krankenversicherung,
+
+cc) Art des Krankenversicherungsverhältnisses,
+
+dd) sonstiger Anspruch auf Krankenversorgung,
+
+ee) Dauer der Versicherungs- und Anspruchsverhältnisse im Kalenderjahr vor der Berichtswoche,
+
+c) Höhe des Einkommens aus Erwerbstätigkeit und Vermögen:
+
+aa) Höhe des Einkommens aus unselbständiger Tätigkeit,
+
+bb) Höhe des Gewinns oder Verlusts aus selbständiger Tätigkeit,
+
+cc) Höhe des Einkommens aus Wert- oder Sparanlagen,
+
+dd) Höhe des Einkommens aus Vermietung oder Verpachtung,
+
+d) Höhe der Renten und Pensionen:
+
+aa) Höhe der gesetzlichen Alters-, Pensions- und Hinterbliebenenleistungen,
+
+bb) Höhe der Werks- oder Betriebsrenten sowie der Leistungen der Zusatzversorgungskassen des öffentlichen Dienstes,
+
+cc) Höhe der gesetzlichen Leistungen bei Erwerbsminderung, Berufs- oder Dienstunfähigkeit,
+
+e) Höhe der erhaltenen öffentlichen Zahlungen und Unterhaltszahlungen:
+
+aa) Höhen der gesetzlichen Leistungen bei Arbeitslosigkeit, bei Aus- und Weiterbildungsförderungen der Bundesagentur für Arbeit, insbesondere Höhen des Qualifizierungsgeldes, und Höhen der Grundsicherung für Arbeitsuchende, insbesondere Höhen des Grundsicherungsgeldes, des Bürgergeldbonus und der Weiterbildungsleistungen,
+
+bb) Höhe der laufenden Hilfe zum Lebensunterhalt,
+
+cc) Höhe der Grundsicherung im Alter und bei Erwerbsminderung,
+
+dd) Höhe des Elterngeldes,
+
+ee) Höhe des Wohngeldes,
+
+ff) Höhe der Ausbildungsförderung,
+
+gg) Höhe der erhaltenen Unterhaltszahlungen oder sonstiger regelmäßiger Zahlungen von Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten,
+
+hh) Höhen der Leistungen aus der gesetzlichen Pflegeversicherung,
+
+4. geleistete Zahlungen im Kalenderjahr vor der Berichtswoche:
+
+a) geleistete Beiträge für die private Vorsorge,
+
+b) geleistete Zahlungen für Grundbesitzabgaben,
+
+c) geleistete Unterhaltszahlungen oder sonstige regelmäßige Zahlungen an Personen, die im Kalenderjahr vor der Berichtswoche nicht im Haushalt lebten sowie Dauer der Zahlungen,
+
+5. materielle Deprivation:
+
+a) Besitz eines Autos,
+
+b) finanzielle Kapazität, sich jährlich eine einwöchige Ferienreise zu leisten,
+
+c) finanzielle Kapazität, sich jeden zweiten Tag eine hochwertige Mahlzeit zu leisten,
+
+d) finanzielle Kapazität, unerwartet anfallende Ausgaben zu bestreiten,
+
+e) finanzielle Kapazität, die Wohnung angemessen zu heizen,
+
+f) Ersetzen abgewohnter Möbel,
+
+g) Ersetzen einiger abgetragener Kleidungsstücke durch neue,
+
+h) Besitz von zwei Paar passenden Schuhen,
+
+i) mindestens einmal im Monat mit Freunden oder Freundinnen oder Familienmitgliedern zum Essen oder Trinken treffen,
+
+j) regelmäßig einer Freizeitbeschäftigung nachgehen,
+
+k) wöchentlich einen kleinen Betrag für sich selbst zur Verfügung haben,
+
+l) Internetzugang für private Nutzung in der Wohnung,
+
+m) Besitz eines Computers im Haushalt,
+
+n) rechtzeitiges Bezahlen von Mieten, Hypotheken, Versorgungsrechnungen oder Konsumentenkrediten in den letzten zwölf Monaten vor der Berichtswoche,
+
+6. Wohnsituation:
+
+a) Wohnungstyp,
+
+b) Besitzverhältnis,
+
+c) bis zu zwei Personen im Haushalt, die Eigentümer oder Eigentümerin oder Mieter oder Mieterin sind,
+
+d) Baualtersgruppe des Gebäudes,
+
+e) Fläche der gesamten Wohnung,
+
+f) Anzahl der Zimmer,
+
+g) Höhe der monatlichen Wohnkosten,
+
+h) Höhe der monatlichen Miete,
+
+i) Höhe der anteiligen Betriebs- und Nebenkosten,
+
+j) Kalenderjahr des Einzugs des Haushalts,
 
 7. für Personen in Ausbildung: angestrebter Bildungsabschluss,
 
@@ -249,6 +709,8 @@ Ab dem Jahr 2021 werden jährlich gemeinsam mit den Angaben zum Kernprogramm nac
 1. Angaben zu den Erhebungsmerkmalen nach § 6 Absatz 1 Nummer 2 Buchstabe a und
 
 2. Angaben zu den Hilfsmerkmalen nach § 11 Absatz 1 Nummer 1, 3, 4 und 5.
+
+Diese Angaben sind den Erhebungsbeauftragten von den angetroffenen Auskunftspflichtigen auch für andere in derselben Wohnung wohnende Personen auf Aufforderung mündlich mitzuteilen.
 
 (7) Die Angaben zu § 6 Absatz 2 Nummer 3, § 7 Absatz 1 Nummer 5, Absatz 2 und 5, § 8 Absatz 2 sowie § 9 und zu den Hilfsmerkmalen nach § 11 Absatz 1 Nummer 2 und Absatz 2 Nummer 4 und 5 sind freiwillig. Die Erhebungseinheiten nach § 8 Absatz 3 sind nicht auskunftspflichtig.
 

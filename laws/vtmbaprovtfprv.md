@@ -2,7 +2,7 @@
 
 **Abkürzung:** VTMBAProVTFPrV
 **Ausfertigungsdatum:** 2020-12-17
-**Stand:** Ersetzt V 806-22-6-60 v. 25.10.2019 I 1567, 2020 I 100 (VTMFPrV)
+**Hinweis:** Ersetzt V 806-22-6-60 v. 25.10.2019 I 1567, 2020 I 100 (VTMFPrV)
 
 ---
 
@@ -24,13 +24,35 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und mit den §§ 53a und
 
 1. Fach- und Führungsfunktionen zu übernehmen, in denen zu verantwortende Leitungsprozesse von Organisationen eigenständig gesteuert werden, eigenständig ausgeführt werden und dafür Mitarbeiter und Mitarbeiterinnen geführt werden und
 
-2. in Betrieben unterschiedlicher Art und mit unterschiedlicher Aufgabenstellung für verschiedene Veranstaltungsformen a)die technische Umsetzung von Veranstaltungen zu konzipieren, zu planen, zu leiten und zu evaluieren sowieb)die Betriebsorganisation mitzugestalten und Führungsaufgaben wahrzunehmen. die technische Umsetzung von Veranstaltungen zu konzipieren, zu planen, zu leiten und zu evaluieren sowie die Betriebsorganisation mitzugestalten und Führungsaufgaben wahrzunehmen.
+2. in Betrieben unterschiedlicher Art und mit unterschiedlicher Aufgabenstellung für verschiedene Veranstaltungsformen
+
+a) die technische Umsetzung von Veranstaltungen zu konzipieren, zu planen, zu leiten und zu evaluieren sowie
+
+b) die Betriebsorganisation mitzugestalten und Führungsaufgaben wahrzunehmen.
 
 (4) Im Einzelnen umfassen die Anforderungen des Absatzes 3 folgende Aufgaben:
 
-1. Realisieren veranstaltungstechnischer Projekte: a)Erstellen, Kommunizieren und Präsentieren von technischen Veranstaltungskonzepten zur Umsetzung der Veranstaltungsintention unter Berücksichtigung der künstlerischen, gestalterischen, technischen, wirtschaftlichen sowie rechtlichen Anforderungen und unter Einbeziehung der Beteiligten sowie aktueller fachlicher Entwicklungen,b)verantwortliches Planen der Umsetzung eines technischen Veranstaltungskonzeptes aus technischer, organisatorischer, wirtschaftlicher und rechtlicher Sicht in Zusammenarbeit mit den Beteiligten und unter Berücksichtigung des Arbeitsschutzes und der Sicherheit,c)Leiten der Umsetzung der technischen Planungen in allen Veranstaltungsphasen, insbesondere bei Aufbau, Durchführung und Abbau, mit dem Ziel, die Vorgaben zu erfüllen, die Sicherheit der Beteiligten zu erreichen sowie die Motivation und Arbeitsbereitschaft der Beteiligten zu fördern, unter Berücksichtigung sich ändernder Gegebenheiten,d)Abschließen von technischen Veranstaltungsprojekten durch Nachbereiten, Evaluieren und Dokumentieren der technischen, organisatorischen und wirtschaftlichen Abläufe, Erstellen, Kommunizieren und Präsentieren von technischen Veranstaltungskonzepten zur Umsetzung der Veranstaltungsintention unter Berücksichtigung der künstlerischen, gestalterischen, technischen, wirtschaftlichen sowie rechtlichen Anforderungen und unter Einbeziehung der Beteiligten sowie aktueller fachlicher Entwicklungen, verantwortliches Planen der Umsetzung eines technischen Veranstaltungskonzeptes aus technischer, organisatorischer, wirtschaftlicher und rechtlicher Sicht in Zusammenarbeit mit den Beteiligten und unter Berücksichtigung des Arbeitsschutzes und der Sicherheit, Leiten der Umsetzung der technischen Planungen in allen Veranstaltungsphasen, insbesondere bei Aufbau, Durchführung und Abbau, mit dem Ziel, die Vorgaben zu erfüllen, die Sicherheit der Beteiligten zu erreichen sowie die Motivation und Arbeitsbereitschaft der Beteiligten zu fördern, unter Berücksichtigung sich ändernder Gegebenheiten, Abschließen von technischen Veranstaltungsprojekten durch Nachbereiten, Evaluieren und Dokumentieren der technischen, organisatorischen und wirtschaftlichen Abläufe,
+1. Realisieren veranstaltungstechnischer Projekte:
 
-2. Gestalten der Betriebs- und Unternehmensorganisation: a)Steuern, Überwachen und Optimieren der betrieblichen Abläufe, dabei die Qualitätssicherung berücksichtigen und Unternehmensziele verfolgen; Analysieren von betrieblichen Bedarfen und Risiken, Planen von Einnahmen, Ausgaben und Investitionen sowie Begleiten unternehmerischer Entscheidungsprozesse,b)Organisieren der Arbeitssicherheit und des Gesundheitsschutzes im Betrieb, einschließlich Sicherstellen der Einhaltung der Arbeitsschutzvorschriften, Erstellen von Gefährdungsbeurteilungen und Umsetzen daraus resultierender Maßnahmen,c)Führen von Mitarbeitern und Mitarbeiterinnen und Zuordnen von Aufgaben unter Berücksichtigung ihrer individuellen Voraussetzungen und betrieblicher Vorgaben; Anleiten von Mitarbeitern und Mitarbeiterinnen zu selbstständigem, verantwortlichem Handeln, Fördern der Motivation von Mitarbeitern und Mitarbeiterinnen, Beteiligen der Mitarbeiter und Mitarbeiterinnen an Entscheidungsprozessen; Vorbereiten und Organisieren der Aus-, Fort- und Weiterbildung der Mitarbeiter und Mitarbeiterinnen,d)Organisieren der Prüfung und Instandhaltung von Anlagen und Arbeitsmitteln zur Gewährleistung der Sicherheit und Funktionsbereitschaft, insbesondere bei sicherheitstechnischen Einrichtungen; Überwachen der Verfügbarkeit der Arbeitsmittel und des Materials sowie von deren Beschaffung, Transport, Lagerung und Entsorgung,e)Beobachten und Bewerten der Entwicklung der Veranstaltungsmärkte, insbesondere der Technik, der Veranstaltungs- und Darstellungsformen sowie des Verhaltens von Wettbewerbern am Markt. Steuern, Überwachen und Optimieren der betrieblichen Abläufe, dabei die Qualitätssicherung berücksichtigen und Unternehmensziele verfolgen; Analysieren von betrieblichen Bedarfen und Risiken, Planen von Einnahmen, Ausgaben und Investitionen sowie Begleiten unternehmerischer Entscheidungsprozesse, Organisieren der Arbeitssicherheit und des Gesundheitsschutzes im Betrieb, einschließlich Sicherstellen der Einhaltung der Arbeitsschutzvorschriften, Erstellen von Gefährdungsbeurteilungen und Umsetzen daraus resultierender Maßnahmen, Führen von Mitarbeitern und Mitarbeiterinnen und Zuordnen von Aufgaben unter Berücksichtigung ihrer individuellen Voraussetzungen und betrieblicher Vorgaben; Anleiten von Mitarbeitern und Mitarbeiterinnen zu selbstständigem, verantwortlichem Handeln, Fördern der Motivation von Mitarbeitern und Mitarbeiterinnen, Beteiligen der Mitarbeiter und Mitarbeiterinnen an Entscheidungsprozessen; Vorbereiten und Organisieren der Aus-, Fort- und Weiterbildung der Mitarbeiter und Mitarbeiterinnen, Organisieren der Prüfung und Instandhaltung von Anlagen und Arbeitsmitteln zur Gewährleistung der Sicherheit und Funktionsbereitschaft, insbesondere bei sicherheitstechnischen Einrichtungen; Überwachen der Verfügbarkeit der Arbeitsmittel und des Materials sowie von deren Beschaffung, Transport, Lagerung und Entsorgung, Beobachten und Bewerten der Entwicklung der Veranstaltungsmärkte, insbesondere der Technik, der Veranstaltungs- und Darstellungsformen sowie des Verhaltens von Wettbewerbern am Markt.
+a) Erstellen, Kommunizieren und Präsentieren von technischen Veranstaltungskonzepten zur Umsetzung der Veranstaltungsintention unter Berücksichtigung der künstlerischen, gestalterischen, technischen, wirtschaftlichen sowie rechtlichen Anforderungen und unter Einbeziehung der Beteiligten sowie aktueller fachlicher Entwicklungen,
+
+b) verantwortliches Planen der Umsetzung eines technischen Veranstaltungskonzeptes aus technischer, organisatorischer, wirtschaftlicher und rechtlicher Sicht in Zusammenarbeit mit den Beteiligten und unter Berücksichtigung des Arbeitsschutzes und der Sicherheit,
+
+c) Leiten der Umsetzung der technischen Planungen in allen Veranstaltungsphasen, insbesondere bei Aufbau, Durchführung und Abbau, mit dem Ziel, die Vorgaben zu erfüllen, die Sicherheit der Beteiligten zu erreichen sowie die Motivation und Arbeitsbereitschaft der Beteiligten zu fördern, unter Berücksichtigung sich ändernder Gegebenheiten,
+
+d) Abschließen von technischen Veranstaltungsprojekten durch Nachbereiten, Evaluieren und Dokumentieren der technischen, organisatorischen und wirtschaftlichen Abläufe,
+
+2. Gestalten der Betriebs- und Unternehmensorganisation:
+
+a) Steuern, Überwachen und Optimieren der betrieblichen Abläufe, dabei die Qualitätssicherung berücksichtigen und Unternehmensziele verfolgen; Analysieren von betrieblichen Bedarfen und Risiken, Planen von Einnahmen, Ausgaben und Investitionen sowie Begleiten unternehmerischer Entscheidungsprozesse,
+
+b) Organisieren der Arbeitssicherheit und des Gesundheitsschutzes im Betrieb, einschließlich Sicherstellen der Einhaltung der Arbeitsschutzvorschriften, Erstellen von Gefährdungsbeurteilungen und Umsetzen daraus resultierender Maßnahmen,
+
+c) Führen von Mitarbeitern und Mitarbeiterinnen und Zuordnen von Aufgaben unter Berücksichtigung ihrer individuellen Voraussetzungen und betrieblicher Vorgaben; Anleiten von Mitarbeitern und Mitarbeiterinnen zu selbstständigem, verantwortlichem Handeln, Fördern der Motivation von Mitarbeitern und Mitarbeiterinnen, Beteiligen der Mitarbeiter und Mitarbeiterinnen an Entscheidungsprozessen; Vorbereiten und Organisieren der Aus-, Fort- und Weiterbildung der Mitarbeiter und Mitarbeiterinnen,
+
+d) Organisieren der Prüfung und Instandhaltung von Anlagen und Arbeitsmitteln zur Gewährleistung der Sicherheit und Funktionsbereitschaft, insbesondere bei sicherheitstechnischen Einrichtungen; Überwachen der Verfügbarkeit der Arbeitsmittel und des Materials sowie von deren Beschaffung, Transport, Lagerung und Entsorgung,
+
+e) Beobachten und Bewerten der Entwicklung der Veranstaltungsmärkte, insbesondere der Technik, der Veranstaltungs- und Darstellungsformen sowie des Verhaltens von Wettbewerbern am Markt.
 
 (5) Für den Erwerb der in Absatz 3 in Verbindung mit Absatz 4 bezeichneten Fertigkeiten, Kenntnisse und Fähigkeiten bedarf es in der Regel eines Lernumfangs von insgesamt mindestens 1 200 Stunden. Der Lerninhalt bestimmt sich nach den Anforderungen der Prüfungsbereiche des Prüfungsteils „Veranstaltungsprozesse“ nach den §§ 6 bis 10, der Prüfungsbereiche des Prüfungsteils „Betriebliches Management“ nach den §§ 11 bis 16 sowie den Anforderungen des Prüfungsteils „Veranstaltungsprojekt“ nach den §§ 17 bis 20.
 
@@ -73,6 +95,8 @@ Die Prüfung nach § 2 gliedert sich in drei Prüfungsteile:
 2. eine erfolgreich abgelegte Abschluss- oder Gesellenprüfung in einem sonstigen anerkannten Ausbildungsberuf und eine auf die Berufsausbildung folgende mindestens einjährige Berufspraxis oder
 
 3. eine mindestens vierjährige Berufspraxis.
+
+Nach der Zulassung zur Prüfung können die Prüfungsteile „Veranstaltungsprozesse“ und „Betriebliches Management“ abgelegt werden.
 
 (2) Den Prüfungsteil „Veranstaltungsprojekt“ kann nur ablegen, wer nachweist, dass er oder sie
 
@@ -324,6 +348,8 @@ Im Prüfungsteil „Betriebliches Management“ werden folgende Prüfungsbereich
 
 5. Reflexion des Projektablaufs sowie Bewertung des Projektresultats.
 
+Der Prüfungsausschuss soll mit der Genehmigung des Projektantrages den Umfang des Berichts begrenzen. Die zu prüfende Person hat den Bericht nach Absatz 1 Nummer 1 dem Prüfungsausschuss spätestens 42 Kalendertage nach dem Tag der Genehmigung des Projektantrags einzureichen.
+
 (3) Sind die Inhalte nach Absatz 2 nicht vollständig im Bericht vorhanden, dann ist der Prüfungsteil „Veranstaltungsprojekt“ nicht bestanden.
 
 (4) Die Präsentation des Veranstaltungsprojekts nach Absatz 1 Nummer 2 soll mindestens zehn Minuten und höchstens 15 Minuten dauern. Die Form der Präsentation und der Einsatz technischer Mittel stehen der zu prüfenden Person frei. Die verwendeten Unterlagen sind dem Prüfungsausschuss nach der Präsentation zu überlassen.
@@ -362,6 +388,12 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder
 
 2. die Simulation des Konfliktgesprächs einschließlich Reflexion nach § 12 Absatz 1 Nummer 2.
 
+Aus den einzelnen Bewertungen der Situationsaufgabe und der Simulation einschließlich Reflexion des Konfliktgesprächs wird als zusammengefasste Bewertung das gewichtete arithmetische Mittel berechnet. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung der Situationsaufgabe mit 60 Prozent und
+
+2. die Bewertung der Simulation einschließlich Reflexion des Konfliktgesprächs mit 40 Prozent.
+
 (4) Im Prüfungsteil „Veranstaltungsprojekt“ stellen der Bericht, die Präsentation und das Fachgespräch insgesamt eine Prüfungsleistung dar. Sie ist ganzheitlich zu bewerten.
 
 ### § 23 — Bestehen der Prüfung, Gesamtnote
@@ -370,7 +402,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder
 
 1. in jeder Situationsaufgabe der beiden Prüfungsbereiche des Prüfungsteils „Veranstaltungsprozesse“,
 
-2. im Prüfungsteil „Betriebliches Management“: a)in der Situationsaufgabe undb)in der Simulation einschließlich Reflexion des Konfliktgesprächs, in der Situationsaufgabe und in der Simulation einschließlich Reflexion des Konfliktgesprächs,
+2. im Prüfungsteil „Betriebliches Management“:
+
+a) in der Situationsaufgabe und
+
+b) in der Simulation einschließlich Reflexion des Konfliktgesprächs,
 
 3. in der Bewertung für den Prüfungsteil „Veranstaltungsprojekt“.
 
@@ -391,6 +427,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder
 2. die Bewertung für den Prüfungsteil „Betriebliches Management“ mit 25 Prozent und
 
 3. die Bewertung für den Prüfungsteil „Veranstaltungsprojekt“ mit 50 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 ### § 24 — Zeugnisse
 
@@ -432,9 +470,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Veranstaltungstechnikmeister-Fortbildungsprüfungsverordnung vom 25. Oktober 2019 (BGBl. I S. 1567; 2020 I S. 100) außer Kraft.
 
-### Anlage 1 — (zu § 22 Absatz 1)
+### Anlage 1 — (zu § 22 Absatz 1) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 24 Absatz 1)
+(Fundstelle: BGBl. I 2020, 2985 - 2986)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 24 Absatz 1) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 2987)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -448,13 +546,29 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich
 
-1. zum Prüfungsteil „Veranstaltungsprozesse“ a)Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowieb)Benennung der beiden schriftlichen Situationsaufgaben und jeweilige Bewertung in Punkten, Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie Benennung der beiden schriftlichen Situationsaufgaben und jeweilige Bewertung in Punkten,
+1. zum Prüfungsteil „Veranstaltungsprozesse“
 
-2. zum Prüfungsteil „Betriebliches Management“ a)Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note,b)Benennung dieses Prüfungsteils und Bewertung der schriftlichen Situationsaufgabe in Punkten sowiec)Benennung des Themas der Simulation und Reflexion eines Konfliktgesprächs und Bewertung der Simulation und Reflexion in Punkten, Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note, Benennung dieses Prüfungsteils und Bewertung der schriftlichen Situationsaufgabe in Punkten sowie Benennung des Themas der Simulation und Reflexion eines Konfliktgesprächs und Bewertung der Simulation und Reflexion in Punkten,
+a) Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note sowie
 
-3. zum Prüfungsteil „Veranstaltungsprojekt“ a)Benennung dieses Prüfungsteils und Bewertung in Punkten und als Note sowieb)Benennung der Funktion der zu prüfenden Person im veranstaltungstechnischen Projekt nach § 17 Absatz 2 und Titel des veranstaltungstechnischen Projekts nach § 18 Absatz 3 Nummer 1, Benennung dieses Prüfungsteils und Bewertung in Punkten und als Note sowie Benennung der Funktion der zu prüfenden Person im veranstaltungstechnischen Projekt nach § 17 Absatz 2 und Titel des veranstaltungstechnischen Projekts nach § 18 Absatz 3 Nummer 1,
+b) Benennung der beiden schriftlichen Situationsaufgaben und jeweilige Bewertung in Punkten,
+
+2. zum Prüfungsteil „Betriebliches Management“
+
+a) Benennung dieses Prüfungsteils und zusammengefasste Bewertung in Punkten und als Note,
+
+b) Benennung dieses Prüfungsteils und Bewertung der schriftlichen Situationsaufgabe in Punkten sowie
+
+c) Benennung des Themas der Simulation und Reflexion eines Konfliktgesprächs und Bewertung der Simulation und Reflexion in Punkten,
+
+3. zum Prüfungsteil „Veranstaltungsprojekt“
+
+a) Benennung dieses Prüfungsteils und Bewertung in Punkten und als Note sowie
+
+b) Benennung der Funktion der zu prüfenden Person im veranstaltungstechnischen Projekt nach § 17 Absatz 2 und Titel des veranstaltungstechnischen Projekts nach § 18 Absatz 3 Nummer 1,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

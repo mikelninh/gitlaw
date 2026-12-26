@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+Fundstelle: BGBl. I 1979, 1801)
+
+[Abbildung: siehe amtliche Fassung]

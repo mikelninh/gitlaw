@@ -2,7 +2,8 @@
 
 **Abkürzung:** BetrPrämDurchfG
 **Ausfertigungsdatum:** 2004-07-21
-**Stand:** Neugefasst durch Bek. v. 26.11.2010 I 1720;
+**Stand:** zuletzt geändert durch Art. 406 V v. 31.8.2015 I 1474
+**Hinweis:** Neugefasst durch Bek. v. 26.11.2010 I 1720;
 
 ---
 
@@ -34,7 +35,21 @@
 
 1. die nationale Obergrenze nach Artikel 41 in Verbindung mit Anhang VIII der Verordnung (EG) Nr. 1782/2003, gekürzt um den sich nach § 2a ergebenden Betrag, mit Wirkung für das Jahr 2005 angepasst nach Artikel 145 Buchstabe i in Verbindung mit Artikel 62 der Verordnung (EG) Nr. 1782/2003, (angepasste nationale Obergrenze) und
 
-2. jeweils der Betrag, um den sich die nationale Obergrenze nach Artikel 41 in Verbindung mit Anhang VIII der Verordnung (EG) Nr. 1782/2003 a)für das Jahr 2006 gegenüber dem Jahr 2005 (erster Erhöhungsbetrag),b)für das Jahr 2007 gegenüber dem Jahr 2006 (zweiter Erhöhungsbetrag),c)für das Jahr 2008 gegenüber dem Jahr 2007 (dritter Erhöhungsbetrag),d)für das Jahr 2009 gegenüber dem Jahr 2008 (vierter Erhöhungsbetrag) unde)für das Jahr 2010 gegenüber dem Jahr 2009 (fünfter Erhöhungsbetrag)erhöht, für das Jahr 2006 gegenüber dem Jahr 2005 (erster Erhöhungsbetrag), für das Jahr 2007 gegenüber dem Jahr 2006 (zweiter Erhöhungsbetrag), für das Jahr 2008 gegenüber dem Jahr 2007 (dritter Erhöhungsbetrag), für das Jahr 2009 gegenüber dem Jahr 2008 (vierter Erhöhungsbetrag) und für das Jahr 2010 gegenüber dem Jahr 2009 (fünfter Erhöhungsbetrag)
+2. jeweils der Betrag, um den sich die nationale Obergrenze nach Artikel 41 in Verbindung mit Anhang VIII der Verordnung (EG) Nr. 1782/2003
+
+a) für das Jahr 2006 gegenüber dem Jahr 2005 (erster Erhöhungsbetrag),
+
+b) für das Jahr 2007 gegenüber dem Jahr 2006 (zweiter Erhöhungsbetrag),
+
+c) für das Jahr 2008 gegenüber dem Jahr 2007 (dritter Erhöhungsbetrag),
+
+d) für das Jahr 2009 gegenüber dem Jahr 2008 (vierter Erhöhungsbetrag) und
+
+e) für das Jahr 2010 gegenüber dem Jahr 2009 (fünfter Erhöhungsbetrag)
+
+erhöht,
+
+jeweils um 1,0 vom Hundert zu kürzen.
 
 (1a) Die Summe der sich im Jahr 2008 aus der Kürzung nach § 5 Absatz 4b Satz 1 ergebenden Beträge wird Teil der nationalen Reserve.
 
@@ -51,6 +66,8 @@
 2. dem betriebsindividuellen Tabakbetrag nach § 5 Absatz 4 Nummer 2 und
 
 3. dem betriebsindividuellen Zuckergrundbetrag nach § 5 Absatz 4 Nummer 3
+
+auf die Regionen aufgeteilt.
 
 (3) Die nach § 3 Absatz 1 Nummer 2 Buchstabe b, c und d jeweils um 1,0 vom Hundert gekürzten zweiten, dritten sowie vierten Erhöhungsbeträge werden jeweils in Höhe der für die jeweilige Region ermittelten Summe der ersten, zweiten sowie dritten zusätzlichen betriebsindividuellen Zuckerbeträge nach § 5 Absatz 4a auf die Regionen aufgeteilt.
 
@@ -72,7 +89,23 @@
 
 (2) Der betriebsindividuelle Betrag wird für das Jahr 2005 wie folgt berechnet:
 
-1. Nach Maßgabe des Titels III Kapitel 2 der Verordnung (EG) Nr. 1782/2003 wird für folgende im Anhang VI der Verordnung (EG) Nr. 1782/2003 aufgeführte Direktzahlungen ein Betrag berechnet: a)Rindfleisch mit den Direktzahlungen: aa)Sonderprämie für männliche Rinder,bb)Mutterkuhprämie einschließlich der Zahlungen für Färsen,cc)Schlachtprämie für Kälber sowiedd)Extensivierungsprämie in Höhe von 50 vom Hundert des sich nach Anhang VII Buchstabe C der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages,b)Schaf- und Ziegenfleisch,c)Trockenfutter undd)Kartoffelstärke in Höhe von 25 vom Hundert des sich nach Anhang VII Buchstabe B der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages. Rindfleisch mit den Direktzahlungen: aa)Sonderprämie für männliche Rinder,bb)Mutterkuhprämie einschließlich der Zahlungen für Färsen,cc)Schlachtprämie für Kälber sowiedd)Extensivierungsprämie in Höhe von 50 vom Hundert des sich nach Anhang VII Buchstabe C der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages, Sonderprämie für männliche Rinder, Mutterkuhprämie einschließlich der Zahlungen für Färsen, Schlachtprämie für Kälber sowie Extensivierungsprämie in Höhe von 50 vom Hundert des sich nach Anhang VII Buchstabe C der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages, Schaf- und Ziegenfleisch, Trockenfutter und Kartoffelstärke in Höhe von 25 vom Hundert des sich nach Anhang VII Buchstabe B der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages.
+1. Nach Maßgabe des Titels III Kapitel 2 der Verordnung (EG) Nr. 1782/2003 wird für folgende im Anhang VI der Verordnung (EG) Nr. 1782/2003 aufgeführte Direktzahlungen ein Betrag berechnet:
+
+a) Rindfleisch mit den Direktzahlungen:
+
+aa) Sonderprämie für männliche Rinder,
+
+bb) Mutterkuhprämie einschließlich der Zahlungen für Färsen,
+
+cc) Schlachtprämie für Kälber sowie
+
+dd) Extensivierungsprämie in Höhe von 50 vom Hundert des sich nach Anhang VII Buchstabe C der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages,
+
+b) Schaf- und Ziegenfleisch,
+
+c) Trockenfutter und
+
+d) Kartoffelstärke in Höhe von 25 vom Hundert des sich nach Anhang VII Buchstabe B der Verordnung (EG) Nr. 1782/2003 ergebenden Betrages.
 
 2. Zu dem nach Nummer 1 errechneten Betrag ist in Anwendung des Artikels 62 der Verordnung (EG) Nr. 1782/2003 der Betrag, der aus der Summe der Beträge der Milchprämie nach Artikel 95 der Verordnung (EG) Nr. 1782/2003 (Milchprämie) und der Ergänzungszahlung nach Artikel 96 der Verordnung (EG) Nr. 1782/2003 (Milch-Ergänzungszahlung) für jeden Betriebsinhaber gebildet wird, hinzuzurechnen.
 
@@ -83,6 +116,8 @@
 1. die Summe der betriebsindividuellen Beträge nach Absatz 2 für jede Region von der jeweiligen regionalen Obergrenze nach § 4 Absatz 1 abgezogen wird,
 
 2. der nach dem Abzug nach Nummer 1 verbleibende Teil der regionalen Obergrenze nach Artikel 59 Absatz 3 Unterabsatz 1 der Verordnung (EG) Nr. 1782/2003 auf die dort genannten Flächen je Hektar aufgeteilt wird, wobei in jeder Region für den flächenbezogenen Betrag je Hektar beihilfefähige Fläche, die am 15. Mai 2003 als Dauergrünland genutzt wurde, das in der Anlage 2 vorgesehene Wertverhältnis zu dem flächenbezogenen Betrag je Hektar für die sonstigen beihilfefähigen Flächen gebildet wird.
+
+Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zur Berücksichtigung besonderer regionaler Gegebenheiten abweichend von Satz 1 Nummer 2 in Verbindung mit Anlage 2 das dort bestimmte Wertverhältnis zu ändern, indem der Wert für das Dauergrünland um bis zu 0,15 erhöht oder vermindert wird. Im Falle des § 2 Absatz 2 Satz 2 kann von der Ermächtigung nach Satz 2 nur Gebrauch gemacht werden, wenn für jedes Land einer Region dieselbe Änderung des Wertes für Dauergrünland vorgenommen wird.
 
 (4) Mit Wirkung für das Jahr 2006 werden folgende Beträge festgesetzt:
 
@@ -100,11 +135,15 @@
 
 3. mit Wirkung für das Jahr 2009 ein dritter zusätzlicher betriebsindividueller Zuckerbetrag
 
+festgesetzt. Jeder zusätzliche betriebsindividuelle Zuckerbetrag ergibt sich, indem der jeweilige betriebsindividuelle Zuckergrundbetrag mit einem für das jeweilige Jahr einheitlichen und nach Maßgabe des Satzes 3 festgesetzten Faktor multipliziert wird. Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates nach Anhörung der zuständigen obersten Landesbehörden den jeweiligen Faktor nach Satz 2 so festzusetzen, dass die im Anhang VII Buchstabe K der Verordnung (EG) Nr. 1782/2003 für das jeweilige Jahr aufgeführten Höchstbeträge abzüglich einer Kürzung um 1,0 vom Hundert eingehalten werden.
+
 (4b) Der gesonderte Betrag wird berechnet, indem die sich nach Satz 2 ergebende Hektarzahl mit einem Betrag von 50 Euro multipliziert und der sich daraus ergebende Betrag um 1 vom Hundert gekürzt wird. Für die Hektarzahl nach Satz 1 werden die Flächen zugrunde gelegt, die vom Betriebsinhaber am 15. Mai 2007
 
 1. als Obstplantagen oder
 
 2. mit Reb- oder Baumschulkulturen
+
+als Dauerkulturen genutzt worden sind. Als Obstplantagen gelten nicht die mit Obst bepflanzten Flächen, die am 17. Mai 2005 mit dieser Nutzung für die Ermittlung des flächenbezogenen Betrages nach Absatz 3 berücksichtigungsfähig waren.
 
 (4c) Mit Wirkung für das Jahr 2010 wird ein zusätzlicher betriebsindividueller Tabakbetrag in Höhe von 25 vom Hundert des Betrages nach Absatz 4 Satz 1 Nummer 2 festgesetzt.
 
@@ -122,11 +161,15 @@
 
 2. nach Absatz 4 für Zichorien
 
+ermittelten Beträge.
+
 (2) Für Zuckerrüben ergibt sich der Betrag nach Absatz 1 Nummer 1, indem die Zuckermenge, die im Rahmen der jeweiligen Zuckerquote eines Zuckerunternehmens ohne Berücksichtigung
 
 1. der Zuckerquoten nach Artikel 8 der Verordnung (EG) Nr. 318/2006 des Rates vom 20. Februar 2006 über die gemeinsame Marktorganisation für Zucker (ABl. EU Nr. L 58 S. 1) oder
 
 2. einer zeitweiligen Quotenkürzung nach Artikel 44 der Verordnung (EG) Nr. 318/2006
+
+in einem zwischen dem Zuckerunternehmen und dem Betriebsinhaber bis spätestens 30. Juni 2006 abgeschlossenen Vertrag nach Artikel 6 der Verordnung (EG) Nr. 318/2006 für das Wirtschaftsjahr 2006/2007 bestimmt ist, mit dem nach Maßgabe des Absatzes 3 festgesetzten Ausgleichsbetrag je Tonne Zucker multipliziert wird. In den Fällen, in denen der Betriebsinhaber einen Vertrag über die Lieferung von Zuckerrüben (Liefervertrag) mit einem Vermarkter abgeschlossen hat, der seinerseits unter den Voraussetzungen des Satzes 1 für das Wirtschaftsjahr 2006/2007 einen Vertrag nach Artikel 6 der Verordnung (EG) Nr. 318/2006 mit dem Zuckerunternehmen abgeschlossen hat, wird die jeweils zwischen dem Vermarkter und dem Betriebsinhaber im Liefervertrag nach Maßgabe des Satzes 1 bestimmte Zuckermenge für die Berechnung nach Satz 1 zugrunde gelegt. In den Fällen, in denen der Betriebsinhaber einen Vertrag nach Artikel 6 der Verordnung (EG) Nr. 318/2006 für das Wirtschaftsjahr 2006/2007 mit einem niederländischen Zuckerunternehmen abgeschlossen hat, wird die der Berechnung nach Satz 1 zugrunde zu legende Zuckermenge ermittelt, indem die in diesem Vertrag festgelegte nach der polarimetrischen Methode ermittelte Zuckermenge mit dem Faktor 0,875 multipliziert wird.
 
 (3) Der Ausgleichsbetrag im Sinne des Absatzes 2 Satz 1 je Tonne Zucker ergibt sich, indem der Betrag nach Anhang VII Buchstabe K der Verordnung (EG) Nr. 1782/2003 für das Jahr 2006 abzüglich der Summe der sich aus Absatz 4 ergebenden Beträge durch die Summe der nach Absatz 2 Satz 1, 2 und 3 zugrunde zu legenden Zuckermengen geteilt wird. Das Bundesministerium wird ermächtigt, den Ausgleichsbetrag durch Rechtsverordnung ohne Zustimmung des Bundesrates nach Anhörung der zuständigen obersten Landesbehörden festzusetzen.
 
@@ -162,6 +205,8 @@
 
 2. der jeweilige regionale Zielwert
 
+in dem dort vorgesehenen Umfang gekürzt.
+
 (3) Werden Zahlungsansprüche in den Jahren 2010 bis einschließlich 2012 neu festgesetzt, werden diese Zahlungsansprüche ab dem Jahr der Neufestsetzung so angepasst wie die zum Zeitpunkt der Neufestsetzung bereits in der Anpassung befindlichen Zahlungsansprüche.
 
 > § 6 Abs. 1 mit Anlage 3 idF d. G v. 23.7.2004 I 1861: Mit GG (100-1) vereinbar gem. BVerfGE v. 14.10.2008 -1 BvF 4/05 -
@@ -180,17 +225,78 @@ Ab dem Jahr 2013 werden neue Zahlungsansprüche in Höhe der Summe aus dem – n
 
 2. einer zeitweiligen Quotenkürzung nach Artikel 44 der Verordnung (EG) Nr. 318/2006
 
+in einem Vertrag nach Artikel 6 der Verordnung (EG) Nr. 318/2006 für das Wirtschaftsjahr 2006/2007 mit dem Betriebsinhaber oder dem Vermarkter bestimmt ist, um die Beträge nach § 5a Absatz 2 Satz 1 in Verbindung mit Absatz 3 zu ermitteln. Satz 1 gilt im Falle des § 5a Absatz 2 Satz 2 entsprechend für den Vermarkter hinsichtlich jedes Betriebsinhabers, mit dem der Vermarkter einen Liefervertrag geschlossen hat. Die Behörden teilen diese Angaben, hinsichtlich des Betriebsinhabers in anonymisierter Form, dem Bundesministerium bis zum 1. August 2006 mit, um die Einhaltung der jeweiligen Zuckerquote zu überprüfen und die Festsetzung des Ausgleichsbetrages nach § 5a Absatz 3 zu ermöglichen. Im Übrigen gilt Absatz 1 entsprechend.
+
 (3) Die zuständigen Behörden übermitteln dem Bundesministerium bis zum 31. August 2008 die Summe der für jede Region ermittelten gesonderten Beträge nach § 5 Absatz 4b.
 
-### Anlage 1 — (zu § 4 Abs. 1)
+### Anlage 1 — (zu § 4 Abs. 1) Aufteilung der angepassten nationalen Obergrenze auf die Regionen
+
+(Fundstelle: BGBl. I 2010, 1726)
+
+| Region | Anteil in % an der angepassten nationalen Obergrenze |
+| --- | --- |
+| Baden-Württemberg | 7,6017 |
+| Bayern | 19,6701 |
+| Brandenburg und Berlin | 7,2815 |
+| Hessen | 4,1374 |
+| Mecklenburg-Vorpommern | 8,1409 |
+| Niedersachsen und Bremen | 15,3941 |
+| Nordrhein-Westfalen | 9,2730 |
+| Rheinland-Pfalz | 3,1693 |
+| Saarland | 0,3723 |
+| Sachsen | 5,8367 |
+| Sachsen-Anhalt | 7,4850 |
+| Schleswig-Holstein und Hamburg | 6,5504 |
+| Thüringen | 5,0876 |
 
 > § 4 Abs. 1 mit Anlage 1 idF d. G v. 23.7.2004 I 1861: Mit GG (100-1) vereinbar gem. BVerfGE v. 14.10.2008 -1 BvF 4/05 -
 
-### Anlage 1a — (zu § 4 Absatz 3d)
+### Anlage 1a — (zu § 4 Absatz 3d) Aufteilung des sechsten Erhöhungsbetrages auf die Regionen
 
-### Anlage 2 — (zu § 5 Abs. 3 Nr. 2)
+(Fundstelle: BGBl. I 2010, 1726)
 
-### Anlage 3 — (zu § 6 Abs. 1)
+| Region | Euro |
+| --- | --- |
+| Baden-Württemberg | 957 343,43 |
+| Bayern | 20 526 818,34 |
+| Brandenburg und Berlin | 7 103 006,71 |
+| Hessen | 244 515,68 |
+| Mecklenburg-Vorpommern | 4 992 381,30 |
+| Niedersachsen und Bremen | 36 902 062,24 |
+| Nordrhein-Westfalen | 439 254,16 |
+| Rheinland-Pfalz | 625 139,96 |
+| Saarland | 2 872 893,59 |
+| Sachsen | 1 375 125,04 |
+| Sachsen-Anhalt | 3 824 580,80 |
+| Schleswig-Holstein und Hamburg | 122 625,75 |
+| Thüringen | 945 252,98 |
+
+### Anlage 2 — (zu § 5 Abs. 3 Nr. 2) Verhältnis des Wertes des flächenbezogenen Betrages je Hektar förderfähige Fläche, die am 15. Mai 2003 als Dauergrünland genutzt wurde, bezogen auf den Wert des flächenbezogenen Betrages je Hektar für die sonstigen förderfähigen Flächen
+
+(Fundstelle: BGBl. I 2010, 1727)
+
+| Region | Wertverhältnis |  |
+| --- | --- | --- |
+| sonstige förderfähige Flächen | Dauergrünland |  |
+| Baden-Württemberg | 1 | 0,177 |
+| Bayern | 1 | 0,296 |
+| Brandenburg und Berlin | 1 | 0,254 |
+| Hessen | 1 | 0,145 |
+| Mecklenburg-Vorpommern | 1 | 0,194 |
+| Niedersachsen und Bremen | 1 | 0,391 |
+| Nordrhein-Westfalen | 1 | 0,392 |
+| Rheinland-Pfalz | 1 | 0,175 |
+| Saarland | 1 | 0,192 |
+| Sachsen | 1 | 0,209 |
+| Sachsen-Anhalt | 1 | 0,158 |
+| Schleswig-Holstein und Hamburg | 1 | 0,262 |
+| Thüringen | 1 | 0,180 |
+
+### Anlage 3 — (zu § 6 Abs. 1) Berechnungsverfahren zur Bestimmung des Wertes der Zahlungsansprüche im Zeitablauf
+
+(Fundstelle: BGBl. I 2010, 1727)
+
+Berechnungsformel: Yt = Z + [xt * (S - Z)]
 
 wobei:
 
@@ -202,7 +308,7 @@ Z: Zielwert (Wert des Zahlungsanspruchs ab dem Zieljahr)
 
 xt: Angleichungsfaktor für das jeweilige Anpassungsjahr
 
-Der Faktor x
+Der Faktor xt hat folgende Werte:
 
 für das Jahr 2009: 1,00
 

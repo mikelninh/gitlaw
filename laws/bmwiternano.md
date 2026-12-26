@@ -21,6 +21,8 @@ Nach Artikel 1 Abs. 1 Satz 2 der Anordnung des Bundespräsidenten über die Erne
 
 – der Präsidentin oder dem Präsidenten der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen,
 
+jeweils für ihren oder seinen Geschäftsbereich übertragen.
+
 ### II.
 
 Für besondere Fälle bleibt die Ernennung und Entlassung der unter Abschnitt I genannten Bundesbeamtinnen und Bundesbeamten der Bundesministerin oder dem Bundesminister für Wirtschaft und Technologie vorbehalten.
@@ -30,3 +32,5 @@ Für besondere Fälle bleibt die Ernennung und Entlassung der unter Abschnitt I 
 Diese Anordnung ist ab dem Tag nach der Verkündung anzuwenden. Von diesem Zeitpunkt an ist die Anordnung über die Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten im Geschäftsbereich des Bundesministeriums für Wirtschaft und Arbeit vom 7. August 2003 (BGBl. I S. 1685) nicht mehr anzuwenden.
 
 ### Schlussformel
+
+Bundesministerium für Wirtschaft und Technologie

@@ -20,7 +20,15 @@ Das erlaubnispflichtige Personal für die Flugsicherung umfasst
 
 1. die Fluglotsen sowie deren Ausbilder an Arbeitsplätzen der Flugsicherungsbetriebsdienste,
 
-2. das sonstige Flugsicherungsbetriebspersonal in den Flugsicherungsbetriebsdiensten in den Verwendungsbereichen a)Flugdatenbearbeitung in der Flugverkehrskontrolle,b)Fluginformationsdienst,c)Flugberatungsowie dessen Ausbilder an Arbeitsplätzen der Flugsicherungsbetriebsdienste, Flugdatenbearbeitung in der Flugverkehrskontrolle, Fluginformationsdienst, Flugberatung
+2. das sonstige Flugsicherungsbetriebspersonal in den Flugsicherungsbetriebsdiensten in den Verwendungsbereichen
+
+a) Flugdatenbearbeitung in der Flugverkehrskontrolle,
+
+b) Fluginformationsdienst,
+
+c) Flugberatung
+
+sowie dessen Ausbilder an Arbeitsplätzen der Flugsicherungsbetriebsdienste,
 
 3. das flugsicherungstechnische Personal für den Betrieb, die Instandhaltung und die Überwachung (Inbetriebhaltung) der betrieblich genutzten flugsicherungstechnischen Einrichtungen sowie dessen Ausbilder an betrieblich genutzten flugsicherungstechnischen Einrichtungen.
 
@@ -30,15 +38,27 @@ Im Sinne dieser Verordnung ist
 
 1. Lizenzschein: ein Zeugnis, das nach Maßgabe dieser Verordnung für Personal im Sinne des § 1 Nr. 1 erteilt wird und in das als Zeugnis einer Auszubildendenlizenz (Auszubildendenlizenzschein) Erlaubnisse, Befugnisse und Sprachenvermerke und als Zeugnis einer Fluglotsenlizenz (Fluglotsenlizenzschein) Erlaubnisse, Befugnisse, Berechtigungen und Sprachenvermerke eingetragen werden;
 
-2. Lizenz: a)als Auszubildendenlizenz (student licence), eine Genehmigung, welche den Inhaber zu Tätigkeiten an den Arbeitsplätzen der Flugverkehrskontrolldienste unter Aufsicht eines Ausbilders für die Ausbildung am Arbeitsplatz berechtigt oderb)als Fluglotsenlizenz (licence), eine Genehmigung, welche den Inhaber berechtigt, selbstverantwortlich Flugverkehrskontrolldienste zu erbringen; als Auszubildendenlizenz (student licence), eine Genehmigung, welche den Inhaber zu Tätigkeiten an den Arbeitsplätzen der Flugverkehrskontrolldienste unter Aufsicht eines Ausbilders für die Ausbildung am Arbeitsplatz berechtigt oder als Fluglotsenlizenz (licence), eine Genehmigung, welche den Inhaber berechtigt, selbstverantwortlich Flugverkehrskontrolldienste zu erbringen;
+2. Lizenz:
+
+a) als Auszubildendenlizenz (student licence), eine Genehmigung, welche den Inhaber zu Tätigkeiten an den Arbeitsplätzen der Flugverkehrskontrolldienste unter Aufsicht eines Ausbilders für die Ausbildung am Arbeitsplatz berechtigt oder
+
+b) als Fluglotsenlizenz (licence), eine Genehmigung, welche den Inhaber berechtigt, selbstverantwortlich Flugverkehrskontrolldienste zu erbringen;
 
 3. Erlaubnisschein: ein Zeugnis, das nach Maßgabe dieser Verordnung für Personal im Sinne des § 1 Nr. 2 und 3 erteilt wird und in das Erlaubnisse, Berechtigungen und, soweit erforderlich, Sprachenvermerke eingetragen werden;
 
-4. Erlaubnis: a)die in einen Lizenzschein eingetragene und einen Teil der Lizenz bildende Genehmigung, in der besondere Bedingungen, Rechte oder Beschränkungen der Lizenz angegeben sind (rating) oderb)die in einen Erlaubnisschein eingetragene Genehmigung, aufgrund der unter Aufsicht eines Ausbilders Flugsicherungsbetriebsdienste in den Verwendungsbereichen Flugdatenbearbeitung in der Flugverkehrskontrolle, Fluginformationsdienst oder Flugberatung erbracht oder betrieblich genutzte flugsicherungstechnische Einrichtungen in Betrieb gehalten werden dürfen; die in einen Lizenzschein eingetragene und einen Teil der Lizenz bildende Genehmigung, in der besondere Bedingungen, Rechte oder Beschränkungen der Lizenz angegeben sind (rating) oder die in einen Erlaubnisschein eingetragene Genehmigung, aufgrund der unter Aufsicht eines Ausbilders Flugsicherungsbetriebsdienste in den Verwendungsbereichen Flugdatenbearbeitung in der Flugverkehrskontrolle, Fluginformationsdienst oder Flugberatung erbracht oder betrieblich genutzte flugsicherungstechnische Einrichtungen in Betrieb gehalten werden dürfen;
+4. Erlaubnis:
+
+a) die in einen Lizenzschein eingetragene und einen Teil der Lizenz bildende Genehmigung, in der besondere Bedingungen, Rechte oder Beschränkungen der Lizenz angegeben sind (rating) oder
+
+b) die in einen Erlaubnisschein eingetragene Genehmigung, aufgrund der unter Aufsicht eines Ausbilders Flugsicherungsbetriebsdienste in den Verwendungsbereichen Flugdatenbearbeitung in der Flugverkehrskontrolle, Fluginformationsdienst oder Flugberatung erbracht oder betrieblich genutzte flugsicherungstechnische Einrichtungen in Betrieb gehalten werden dürfen;
 
 5. Befugnis (rating endorsement): die in einen Lizenzschein eingetragene und einen Teil der Lizenz bildende Genehmigung, in der besondere Bedingungen oder Beschränkungen der Erlaubnis angegeben sind;
 
-6. Berechtigung: a)die in einen Lizenzschein eingetragene und einen Teil der Fluglotsenlizenz bildende Genehmigung, in der sowohl die Ortskennung der International Civil Aviation Organisation (ICAO) als auch die Sektoren und die Arbeitsplätze oder nur die Sektoren oder nur die Arbeitsplätze angegeben sind, für die der Lizenzinhaber zur Ausübung der Tätigkeit befähigt ist (unit endorsement) oderb)die in einen Erlaubnisschein eingetragene Genehmigung zur selbstverantwortlichen Tätigkeit in der der Berechtigung zugeordneten Zuständigkeit in einem Verwendungsbereich der Flugsicherungsbetriebsdienste für Personal im Sinne des § 1 Nr. 2 oder in der Inbetriebhaltung betrieblich genutzter flugsicherungstechnischer Einrichtungen für Personal im Sinne des § 1 Nr. 3; die in einen Lizenzschein eingetragene und einen Teil der Fluglotsenlizenz bildende Genehmigung, in der sowohl die Ortskennung der International Civil Aviation Organisation (ICAO) als auch die Sektoren und die Arbeitsplätze oder nur die Sektoren oder nur die Arbeitsplätze angegeben sind, für die der Lizenzinhaber zur Ausübung der Tätigkeit befähigt ist (unit endorsement) oder die in einen Erlaubnisschein eingetragene Genehmigung zur selbstverantwortlichen Tätigkeit in der der Berechtigung zugeordneten Zuständigkeit in einem Verwendungsbereich der Flugsicherungsbetriebsdienste für Personal im Sinne des § 1 Nr. 2 oder in der Inbetriebhaltung betrieblich genutzter flugsicherungstechnischer Einrichtungen für Personal im Sinne des § 1 Nr. 3;
+6. Berechtigung:
+
+a) die in einen Lizenzschein eingetragene und einen Teil der Fluglotsenlizenz bildende Genehmigung, in der sowohl die Ortskennung der International Civil Aviation Organisation (ICAO) als auch die Sektoren und die Arbeitsplätze oder nur die Sektoren oder nur die Arbeitsplätze angegeben sind, für die der Lizenzinhaber zur Ausübung der Tätigkeit befähigt ist (unit endorsement) oder
+
+b) die in einen Erlaubnisschein eingetragene Genehmigung zur selbstverantwortlichen Tätigkeit in der der Berechtigung zugeordneten Zuständigkeit in einem Verwendungsbereich der Flugsicherungsbetriebsdienste für Personal im Sinne des § 1 Nr. 2 oder in der Inbetriebhaltung betrieblich genutzter flugsicherungstechnischer Einrichtungen für Personal im Sinne des § 1 Nr. 3;
 
 7. Ausbildererlaubnis (instructor endorsement): die in einen Lizenzschein eingetragene und einen Teil der Fluglotsenlizenz bildende Genehmigung, in der die Kompetenz des Inhabers zur Durchführung von Ausbildungsmaßnahmen am Arbeitsplatz angegeben ist; die Ausbildererlaubnis erstreckt sich jeweils auf Zuständigkeitsbereiche, für die eine gültige Berechtigung vorliegt;
 
@@ -90,15 +110,45 @@ Aufsichtsbehörde ist das Bundesaufsichtsamt für Flugsicherung.
 
 1. die Erlaubnis „Flugplatzkontrolle an Flugplätzen mit Sichtflugbetrieb“ (Aerodrome Control Visual, ADV), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für den Flugplatzverkehr an einem Flugplatz, für den keine Instrumentenanflug- oder -abflugverfahren veröffentlicht sind, nachweist;
 
-2. die Erlaubnis „Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb“ (Aerodrome Control Instrument, ADI), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für den Flugplatzverkehr an einem Flugplatz, für den Instrumentenanflug- oder -abflugverfahren veröffentlicht sind, nachweist. Diese Erlaubnis ist mit mindestens einer der nachfolgend beschriebenen Befugnisse zu erteilen: a)Die Befugnis „Platzverkehrskontrolle“ (Tower Control, TWR) gibt an, dass der Lizenzinhaber befähigt ist, Kontrolldienst durchzuführen, wenn die Flugplatzkontrolle von einem einzigen Arbeitsplatz aus erbracht wird.b)Die Befugnis „Rollverkehrskontrolle“ (Ground Movement Control, GMC) gibt an, dass der Lizenzinhaber befähigt ist, Rollverkehrskontrolle durchzuführen.c)Die Befugnis „Nutzung von elektronischer Rollverkehrsdarstellung“ (Ground Movement Surveillance, GMS), die zusätzlich zur Befugnis „Rollverkehrskontrolle“ oder „Platzverkehrskontrolle“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Rollverkehrskontrolle mit Hilfe der Flugplatz-Rollführungssysteme durchzuführen.d)Die Befugnis „Luftverkehrskontrolle“ (Air Control, AIR) gibt an, dass der Lizenzinhaber befähigt ist, Luftverkehrskontrolle durchzuführen.e)Die Befugnis „Nutzung von Radar zur Luftverkehrsbeobachtung“ (Aerodrome Radar Control, RAD), die zusätzlich zur Befugnis „Luftverkehrskontrolle“ oder „Platzverkehrskontrolle“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugplatzkontrolle mit Hilfe von Überwachungsradar durchzuführen.f)Die Befugnis „Nutzung von Radar zur Luftverkehrskontrolle“ (RAD-S), die zusätzlich zur Befugnis „Luftverkehrskontrolle“ oder „Platzverkehrskontrolle“ und zur Befugnis „Nutzung von Radar zur Luftverkehrsbeobachtung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugplatzkontrolle mit Hilfe von Überwachungsradar zu Staffelungszwecken durchzuführen; Die Befugnis „Platzverkehrskontrolle“ (Tower Control, TWR) gibt an, dass der Lizenzinhaber befähigt ist, Kontrolldienst durchzuführen, wenn die Flugplatzkontrolle von einem einzigen Arbeitsplatz aus erbracht wird. Die Befugnis „Rollverkehrskontrolle“ (Ground Movement Control, GMC) gibt an, dass der Lizenzinhaber befähigt ist, Rollverkehrskontrolle durchzuführen. Die Befugnis „Nutzung von elektronischer Rollverkehrsdarstellung“ (Ground Movement Surveillance, GMS), die zusätzlich zur Befugnis „Rollverkehrskontrolle“ oder „Platzverkehrskontrolle“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Rollverkehrskontrolle mit Hilfe der Flugplatz-Rollführungssysteme durchzuführen. Die Befugnis „Luftverkehrskontrolle“ (Air Control, AIR) gibt an, dass der Lizenzinhaber befähigt ist, Luftverkehrskontrolle durchzuführen. Die Befugnis „Nutzung von Radar zur Luftverkehrsbeobachtung“ (Aerodrome Radar Control, RAD), die zusätzlich zur Befugnis „Luftverkehrskontrolle“ oder „Platzverkehrskontrolle“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugplatzkontrolle mit Hilfe von Überwachungsradar durchzuführen. Die Befugnis „Nutzung von Radar zur Luftverkehrskontrolle“ (RAD-S), die zusätzlich zur Befugnis „Luftverkehrskontrolle“ oder „Platzverkehrskontrolle“ und zur Befugnis „Nutzung von Radar zur Luftverkehrsbeobachtung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugplatzkontrolle mit Hilfe von Überwachungsradar zu Staffelungszwecken durchzuführen;
+2. die Erlaubnis „Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb“ (Aerodrome Control Instrument, ADI), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für den Flugplatzverkehr an einem Flugplatz, für den Instrumentenanflug- oder -abflugverfahren veröffentlicht sind, nachweist. Diese Erlaubnis ist mit mindestens einer der nachfolgend beschriebenen Befugnisse zu erteilen:
+
+a) Die Befugnis „Platzverkehrskontrolle“ (Tower Control, TWR) gibt an, dass der Lizenzinhaber befähigt ist, Kontrolldienst durchzuführen, wenn die Flugplatzkontrolle von einem einzigen Arbeitsplatz aus erbracht wird.
+
+b) Die Befugnis „Rollverkehrskontrolle“ (Ground Movement Control, GMC) gibt an, dass der Lizenzinhaber befähigt ist, Rollverkehrskontrolle durchzuführen.
+
+c) Die Befugnis „Nutzung von elektronischer Rollverkehrsdarstellung“ (Ground Movement Surveillance, GMS), die zusätzlich zur Befugnis „Rollverkehrskontrolle“ oder „Platzverkehrskontrolle“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Rollverkehrskontrolle mit Hilfe der Flugplatz-Rollführungssysteme durchzuführen.
+
+d) Die Befugnis „Luftverkehrskontrolle“ (Air Control, AIR) gibt an, dass der Lizenzinhaber befähigt ist, Luftverkehrskontrolle durchzuführen.
+
+e) Die Befugnis „Nutzung von Radar zur Luftverkehrsbeobachtung“ (Aerodrome Radar Control, RAD), die zusätzlich zur Befugnis „Luftverkehrskontrolle“ oder „Platzverkehrskontrolle“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugplatzkontrolle mit Hilfe von Überwachungsradar durchzuführen.
+
+f) Die Befugnis „Nutzung von Radar zur Luftverkehrskontrolle“ (RAD-S), die zusätzlich zur Befugnis „Luftverkehrskontrolle“ oder „Platzverkehrskontrolle“ und zur Befugnis „Nutzung von Radar zur Luftverkehrsbeobachtung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugplatzkontrolle mit Hilfe von Überwachungsradar zu Staffelungszwecken durchzuführen;
 
 3. die Erlaubnis „Anflugkontrolle ohne elektronische Luftverkehrsdarstellung“ (Approach Control Procedural, APP), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für anfliegende, abfliegende oder durchfliegende Luftfahrzeuge ohne Nutzung von elektronischer Luftverkehrsdarstellung nachweist;
 
-4. die Erlaubnis „Anflugkontrolle mit elektronischer Luftverkehrsdarstellung“ (Approach Control Surveillance, APS), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für ankommende, abfliegende oder durchfliegende Luftfahrzeuge mit Nutzung von elektronischer Luftverkehrsdarstellung nachweist. Diese Erlaubnis ist mit mindestens einer der nachfolgend beschriebenen Befugnisse zu erteilen: a)Die Befugnis „Radar“ (Radar, RAD) gibt an, dass der Lizenzinhaber befähigt ist, Anflugkontrolldienst unter Nutzung von Primär- und Sekundärradar durchzuführen.b)Die Befugnis „Präzisionsanflug mit Radar“ (Precision Approach Radar, PAR), die zusätzlich zur Befugnis „Radar“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, bodengeführte Präzisionsanflüge unter Nutzung von Präzisionsanflugradar für Luftfahrzeuge im Endanflug auf die Landebahn durchzuführen.c)Die Befugnis „Anflug mit Überwachungsradar“ (Surveillance Radar Approach, SRA), die zusätzlich zur Befugnis „Radar“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, bodengeführte Nichtpräzisionsanflüge unter Nutzung von Überwachungsradar für Luftfahrzeuge im Endanflug auf die Landebahn durchzuführen.d)Die Befugnis „Automatische bordabhängige Überwachung“ (Automatic Dependent Surveillance, ADS) gibt an, dass der Lizenzinhaber befähigt ist, Anflugkontrolldienst unter Nutzung von automatischer bordabhängiger Überwachung durchzuführen.e)Die Befugnis „Nahbereichskontrolle“ (Terminal Control, TCL), die zusätzlich zur Befugnis „Radar“ oder „Automatische bordabhängige Überwachung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst unter Nutzung von elektronischer Luftverkehrsdarstellung für Luftfahrzeuge durchzuführen, die in einem bestimmten Nahverkehrsbereich oder benachbarten Zuständigkeitsbereichen betrieben werden; Die Befugnis „Radar“ (Radar, RAD) gibt an, dass der Lizenzinhaber befähigt ist, Anflugkontrolldienst unter Nutzung von Primär- und Sekundärradar durchzuführen. Die Befugnis „Präzisionsanflug mit Radar“ (Precision Approach Radar, PAR), die zusätzlich zur Befugnis „Radar“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, bodengeführte Präzisionsanflüge unter Nutzung von Präzisionsanflugradar für Luftfahrzeuge im Endanflug auf die Landebahn durchzuführen. Die Befugnis „Anflug mit Überwachungsradar“ (Surveillance Radar Approach, SRA), die zusätzlich zur Befugnis „Radar“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, bodengeführte Nichtpräzisionsanflüge unter Nutzung von Überwachungsradar für Luftfahrzeuge im Endanflug auf die Landebahn durchzuführen. Die Befugnis „Automatische bordabhängige Überwachung“ (Automatic Dependent Surveillance, ADS) gibt an, dass der Lizenzinhaber befähigt ist, Anflugkontrolldienst unter Nutzung von automatischer bordabhängiger Überwachung durchzuführen. Die Befugnis „Nahbereichskontrolle“ (Terminal Control, TCL), die zusätzlich zur Befugnis „Radar“ oder „Automatische bordabhängige Überwachung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst unter Nutzung von elektronischer Luftverkehrsdarstellung für Luftfahrzeuge durchzuführen, die in einem bestimmten Nahverkehrsbereich oder benachbarten Zuständigkeitsbereichen betrieben werden;
+4. die Erlaubnis „Anflugkontrolle mit elektronischer Luftverkehrsdarstellung“ (Approach Control Surveillance, APS), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für ankommende, abfliegende oder durchfliegende Luftfahrzeuge mit Nutzung von elektronischer Luftverkehrsdarstellung nachweist. Diese Erlaubnis ist mit mindestens einer der nachfolgend beschriebenen Befugnisse zu erteilen:
+
+a) Die Befugnis „Radar“ (Radar, RAD) gibt an, dass der Lizenzinhaber befähigt ist, Anflugkontrolldienst unter Nutzung von Primär- und Sekundärradar durchzuführen.
+
+b) Die Befugnis „Präzisionsanflug mit Radar“ (Precision Approach Radar, PAR), die zusätzlich zur Befugnis „Radar“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, bodengeführte Präzisionsanflüge unter Nutzung von Präzisionsanflugradar für Luftfahrzeuge im Endanflug auf die Landebahn durchzuführen.
+
+c) Die Befugnis „Anflug mit Überwachungsradar“ (Surveillance Radar Approach, SRA), die zusätzlich zur Befugnis „Radar“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, bodengeführte Nichtpräzisionsanflüge unter Nutzung von Überwachungsradar für Luftfahrzeuge im Endanflug auf die Landebahn durchzuführen.
+
+d) Die Befugnis „Automatische bordabhängige Überwachung“ (Automatic Dependent Surveillance, ADS) gibt an, dass der Lizenzinhaber befähigt ist, Anflugkontrolldienst unter Nutzung von automatischer bordabhängiger Überwachung durchzuführen.
+
+e) Die Befugnis „Nahbereichskontrolle“ (Terminal Control, TCL), die zusätzlich zur Befugnis „Radar“ oder „Automatische bordabhängige Überwachung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst unter Nutzung von elektronischer Luftverkehrsdarstellung für Luftfahrzeuge durchzuführen, die in einem bestimmten Nahverkehrsbereich oder benachbarten Zuständigkeitsbereichen betrieben werden;
 
 5. die Erlaubnis „Bezirkskontrolle ohne elektronische Luftverkehrsdarstellung“ (Area Control Procedural, ACP), mit der der Lizenzinhaber seine Befähigung zur Durchführung von Flugverkehrskontrolldiensten für Luftfahrzeuge ohne Nutzung von elektronischer Luftverkehrsdarstellung nachweist;
 
-6. die Erlaubnis „Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung“ (Area Control Surveillance, ACS), die angibt, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst für Luftfahrzeuge mit Nutzung von elektronischer Luftverkehrsdarstellung durchzuführen. Diese Erlaubnis ist mit mindestens einer der nachfolgend beschriebenen Befugnisse zu erteilen: a)Die Befugnis „Radar“ (Radar, RAD) gibt an, dass der Lizenzinhaber befähigt ist, Bezirkskontrolldienst unter Nutzung von Überwachungsradar durchzuführen.b)Die Befugnis „Automatische bordabhängige Überwachung“ (Automatic Dependent Surveillance, ADS) gibt an, dass der Lizenzinhaber befähigt ist, Bezirkskontrolldienst unter Nutzung von automatischer bordabhängiger Überwachung durchzuführen.c)Die Befugnis „Nahverkehrskontrolle“ (Terminal Control, TCL), die zusätzlich zur Befugnis „Radar“ oder „Automatische bordabhängige Überwachung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst unter Nutzung von elektronischer Luftverkehrsdarstellung für Luftfahrzeuge durchzuführen, die in einem bestimmten Nahverkehrsbereich oder benachbarten Zuständigkeitsbereichen betrieben werden.d)Die Befugnis „Ozeankontrolle“ (Oceanic Control, OCN) gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst für Luftfahrzeuge durchzuführen, die in einem Ozeankontrollbezirk durchgeführt werden. Die Befugnis „Radar“ (Radar, RAD) gibt an, dass der Lizenzinhaber befähigt ist, Bezirkskontrolldienst unter Nutzung von Überwachungsradar durchzuführen. Die Befugnis „Automatische bordabhängige Überwachung“ (Automatic Dependent Surveillance, ADS) gibt an, dass der Lizenzinhaber befähigt ist, Bezirkskontrolldienst unter Nutzung von automatischer bordabhängiger Überwachung durchzuführen. Die Befugnis „Nahverkehrskontrolle“ (Terminal Control, TCL), die zusätzlich zur Befugnis „Radar“ oder „Automatische bordabhängige Überwachung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst unter Nutzung von elektronischer Luftverkehrsdarstellung für Luftfahrzeuge durchzuführen, die in einem bestimmten Nahverkehrsbereich oder benachbarten Zuständigkeitsbereichen betrieben werden. Die Befugnis „Ozeankontrolle“ (Oceanic Control, OCN) gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst für Luftfahrzeuge durchzuführen, die in einem Ozeankontrollbezirk durchgeführt werden.
+6. die Erlaubnis „Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung“ (Area Control Surveillance, ACS), die angibt, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst für Luftfahrzeuge mit Nutzung von elektronischer Luftverkehrsdarstellung durchzuführen. Diese Erlaubnis ist mit mindestens einer der nachfolgend beschriebenen Befugnisse zu erteilen:
+
+a) Die Befugnis „Radar“ (Radar, RAD) gibt an, dass der Lizenzinhaber befähigt ist, Bezirkskontrolldienst unter Nutzung von Überwachungsradar durchzuführen.
+
+b) Die Befugnis „Automatische bordabhängige Überwachung“ (Automatic Dependent Surveillance, ADS) gibt an, dass der Lizenzinhaber befähigt ist, Bezirkskontrolldienst unter Nutzung von automatischer bordabhängiger Überwachung durchzuführen.
+
+c) Die Befugnis „Nahverkehrskontrolle“ (Terminal Control, TCL), die zusätzlich zur Befugnis „Radar“ oder „Automatische bordabhängige Überwachung“ erteilt wird, gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst unter Nutzung von elektronischer Luftverkehrsdarstellung für Luftfahrzeuge durchzuführen, die in einem bestimmten Nahverkehrsbereich oder benachbarten Zuständigkeitsbereichen betrieben werden.
+
+d) Die Befugnis „Ozeankontrolle“ (Oceanic Control, OCN) gibt an, dass der Lizenzinhaber befähigt ist, Flugverkehrskontrolldienst für Luftfahrzeuge durchzuführen, die in einem Ozeankontrollbezirk durchgeführt werden.
 
 (2) Der Lizenzschein muss die in Anlage 4 genannten Anforderungen erfüllen.
 
@@ -120,13 +170,19 @@ Aufsichtsbehörde ist das Bundesaufsichtsamt für Flugsicherung.
 
 (2) Die Zuverlässigkeit eines Bewerbers im Sinne des Absatzes 1 Nr. 6 liegt nicht vor, wenn die Zuverlässigkeit des Bewerbers nach § 7 des Luftsicherheitsgesetzes nicht festgestellt worden ist. Die erforderliche Zuverlässigkeit besitzen Bewerber ferner in der Regel nicht,
 
-1. die rechtskräftig verurteilt worden sind a)wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,b)wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind, wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind, wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+1. die rechtskräftig verurteilt worden sind
+
+a) wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,
+
+b) wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
 
 2. die erheblich oder wiederholt gegen verkehrsrechtliche Vorschriften verstoßen haben, wenn diese Verstöße für die Beurteilung der Zuverlässigkeit von Personen im Umgang mit Luftfahrzeugen von Bedeutung sind,
 
 3. die regelmäßig psychoaktive Substanzen missbrauchen,
 
 4. für die eine rechtliche Betreuung nach den §§ 1814 bis 1881 des Bürgerlichen Gesetzbuchs besteht.
+
+Die Zuverlässigkeit kann auch im Fall von Verurteilungen, die nicht von Nummer 1 erfasst sind, oder im Fall von Entscheidungen der Gerichte oder Staatsanwaltschaften nach § 153a der Strafprozessordnung verneint werden, wenn der zugrunde liegende Sachverhalt für die Beurteilung der Zuverlässigkeit von Personen im Umgang mit Luftfahrzeugen von Bedeutung ist und seit dem Eintritt der Rechtskraft der letzten Verurteilung oder der Entscheidung fünf Jahre noch nicht verstrichen sind.
 
 ### § 7 — Medizinische Tauglichkeit
 
@@ -259,6 +315,8 @@ In der grundlegenden Ausbildung werden den Auszubildenden in mehreren aufeinande
 2. mindestens für die Dauer eines Jahres unmittelbar vor der Erteilung der Ausbildererlaubnis Flugverkehrskontrolldienste im Rahmen der Erlaubnisse, Befugnisse, Berechtigungen und Sprachenvermerke, für die die Ausbildererlaubnis erteilt wird, erbracht haben und
 
 3. einen von der Aufsichtsbehörde anerkannten Ausbilderlehrgang für die Ausbildung am Arbeitsplatz erfolgreich abgeschlossen haben, bei dem die erforderlichen Kenntnisse und pädagogischen Fertigkeiten in entsprechenden Prüfungen beurteilt wurden.
+
+Die Aufsichtsbehörde kann in begründeten Fällen Ausnahmen von Nummer 2 zulassen.
 
 (2) Die Ausbildererlaubnis wird in den Fluglotsenlizenzschein eingetragen und für die Sektoren und Arbeitsplätze erteilt, für die die Voraussetzung des Absatzes 1 Nr. 2 vorliegt.
 
@@ -396,6 +454,8 @@ Hat ein Prüfungsteilnehmer die ordnungsgemäße Durchführung einer Prüfung in
 
 2. tatsächliche Anhaltspunkte vorliegen, nach denen die nach § 7 erforderliche medizinische Tauglichkeit des Lizenzinhabers voraussichtlich auf Dauer nicht mehr gegeben ist.
 
+Der Fluglotsenlizenzschein wird von der Aufsichtsbehörde eingezogen.
+
 (5) Die Aufsichtsbehörde teilt der Flugsicherungsorganisation das Ruhen nach Absatz 2 oder den Widerruf nach Absatz 4 mit.
 
 ### § 28 — Gültigkeit, Verlängerung, Ruhen, Widerruf und Erneuerung von Ausbildererlaubnissen
@@ -470,13 +530,19 @@ Hat ein Prüfungsteilnehmer die ordnungsgemäße Durchführung einer Prüfung in
 
 (2) Die Zuverlässigkeit eines Bewerbers im Sinne des Absatzes 1 Nr. 4 liegt nicht vor, wenn die Zuverlässigkeit des Bewerbers nach § 7 des Luftsicherheitsgesetzes nicht festgestellt worden ist. Die erforderliche Zuverlässigkeit besitzen Bewerber ferner in der Regel nicht,
 
-1. die rechtskräftig verurteilt worden sind a)wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,b)wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind, wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind, wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+1. die rechtskräftig verurteilt worden sind
+
+a) wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,
+
+b) wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
 
 2. die erheblich oder wiederholt gegen verkehrsrechtliche Vorschriften verstoßen haben, wenn diese Verstöße für die Beurteilung der Zuverlässigkeit von Personen im Umgang mit Luftfahrzeugen von Bedeutung sind,
 
 3. die regelmäßig psychoaktive Substanzen missbrauchen,
 
 4. für die eine rechtliche Betreuung nach den §§ 1814 bis 1881 des Bürgerlichen Gesetzbuchs besteht.
+
+Die Zuverlässigkeit kann auch im Fall von Verurteilungen, die nicht von Nummer 1 erfasst sind, oder im Fall von Entscheidungen der Gerichte oder Staatsanwaltschaften nach § 153a der Strafprozessordnung verneint werden, wenn der zugrunde liegende Sachverhalt für die Beurteilung der Zuverlässigkeit von Personen im Umgang mit Luftfahrzeugen von Bedeutung ist und seit dem Eintritt der Rechtskraft der letzten Verurteilung oder der Entscheidung fünf Jahre noch nicht verstrichen sind.
 
 (2) Für flugsicherungstechnisches Personal gelten folgende zusätzliche Voraussetzungen:
 
@@ -664,6 +730,8 @@ Die Ausbildung für sonstiges erlaubnispflichtiges Personal umfasst die grundleg
 
 5. Angaben über die Einrichtungen und Lehrmittel.
 
+Die Aufsichtsbehörde kann zusätzliche Angaben fordern.
+
 (3) Die Erlaubnis ist zu erteilen, wenn
 
 1. die Ausbildungsstätte nach ihrer Art und ihrer personellen und sachlichen Ausstattung zur Durchführung der Ausbildung geeignet ist,
@@ -728,55 +796,771 @@ Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt
 
 (1) Diese Verordnung tritt am 17. Oktober 2008 in Kraft.
 
-### Anlage 1 — (zu den §§ 9, 10 Abs. 1 und 2, § 11 Abs. 1, 2, 3 und 5, § 47 Abs. 5 und 8)
+### Anlage 1 — (zu den §§ 9, 10 Abs. 1 und 2, § 11 Abs. 1, 2, 3 und 5, § 47 Abs. 5 und 8) Grundlegende Ausbildung für Fluglotsen – Leistungsnachweise; Sprachenvermerke
 
-1. Abfolge der Ausbildungskurse In der grundlegenden Ausbildung für Fluglotsen sind zum Erwerb der Auszubildendenlizenz, Erlaubnis, Befugnisse und Sprachenvermerke die folgenden Ausbildungskurse in der angegebenen Reihenfolge erfolgreich zu durchlaufen:
+(Fundstelle: BGBl. I 2008, 1949 - 1957)
 
-1.1 Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI)a)Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC): –Grundkurs für Flugverkehrskontrolle,–Erlaubniskurs für Flugplatzkontrolle;b)für den zusätzlichen Erwerb der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD): –Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle;c)für den zusätzlichen Erwerb der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) nach Erwerb der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle: –Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle;d)für den zusätzlichen Erwerb der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS): –Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung.Für Teilnehmer mit erworbener Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) werden die Ausbildungsziele, Ausbildungsinhalte und die Dauer des Befugniskurses entsprechend gekürzt; der Leistungsnachweis entfällt.Bei Bedarf können die Befugniskurse nach den Buchstaben b, c und d zusammengefasst oder mit dem Erlaubniskurs für Flugplatzkontrolle nach Buchstabe a vereinigt werden. Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC): –Grundkurs für Flugverkehrskontrolle,–Erlaubniskurs für Flugplatzkontrolle; Grundkurs für Flugverkehrskontrolle, Erlaubniskurs für Flugplatzkontrolle; für den zusätzlichen Erwerb der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD): –Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle; Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle; für den zusätzlichen Erwerb der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) nach Erwerb der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle: –Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle; Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle; für den zusätzlichen Erwerb der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS): –Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung.Für Teilnehmer mit erworbener Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) werden die Ausbildungsziele, Ausbildungsinhalte und die Dauer des Befugniskurses entsprechend gekürzt; der Leistungsnachweis entfällt. Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung.
+1. Abfolge der Ausbildungskurse
 
-1.2 Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung (APS)a)Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis (APS) und der Befugnis Radar (RAD): –Grundkurs für Flugverkehrskontrolle,–Erlaubniskurs für Anflugkontrolle;b)für den Erwerb der Auszubildendenlizenz mit der Befugnis Nahbereichskontrolle (TCL) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Befugniskurs für Nahbereichskontrolle;c)für den Erwerb der Auszubildendenlizenz mit dem gleichzeitigen Erwerb der Erlaubnis und der Befugnisse nach den Buchstaben a und b: –Erlaubniskurs für Anflug- und Nahbereichskontrolle;d)für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung (ACS) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Ergänzungskurs für Bezirkskontrolle.Bei Bedarf können die Ausbildungsziele und -inhalte des Befugniskurses für Nahbereichskontrolle und des Ergänzungskurses für Bezirkskontrolle mit denen des Erlaubniskurses für Anflugkontrolle in einem Kurs zusammengefasst werden. Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis (APS) und der Befugnis Radar (RAD): –Grundkurs für Flugverkehrskontrolle,–Erlaubniskurs für Anflugkontrolle; Grundkurs für Flugverkehrskontrolle, Erlaubniskurs für Anflugkontrolle; für den Erwerb der Auszubildendenlizenz mit der Befugnis Nahbereichskontrolle (TCL) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Befugniskurs für Nahbereichskontrolle; Befugniskurs für Nahbereichskontrolle; für den Erwerb der Auszubildendenlizenz mit dem gleichzeitigen Erwerb der Erlaubnis und der Befugnisse nach den Buchstaben a und b: –Erlaubniskurs für Anflug- und Nahbereichskontrolle; Erlaubniskurs für Anflug- und Nahbereichskontrolle; für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung (ACS) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Ergänzungskurs für Bezirkskontrolle. Ergänzungskurs für Bezirkskontrolle.
+In der grundlegenden Ausbildung für Fluglotsen sind zum Erwerb der Auszubildendenlizenz, Erlaubnis, Befugnisse und Sprachenvermerke die folgenden Ausbildungskurse in der angegebenen Reihenfolge erfolgreich zu durchlaufen:
 
-1.3 Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung (ACS)a)Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis (ACS) und der Befugnis Radar (RAD): –Grundkurs für Flugverkehrskontrolle,–Erlaubniskurs für Bezirkskontrolle;b)für den Erwerb der Auszubildendenlizenz mit der Befugnis Nahbereichskontrolle (TCL) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Befugniskurs für Nahbereichskontrolle;c)für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung (APS) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Ergänzungskurs für Anflugkontrolle.Bei Bedarf können die Ausbildungsziele und -inhalte des Befugniskurses für Nahbereichskontrolle und des Ergänzungskurses für Anflugkontrolle mit denen des Erlaubniskurses für Bezirkskontrolle in einem Kurs zusammengefasst werden. Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis (ACS) und der Befugnis Radar (RAD): –Grundkurs für Flugverkehrskontrolle,–Erlaubniskurs für Bezirkskontrolle; Grundkurs für Flugverkehrskontrolle, Erlaubniskurs für Bezirkskontrolle; für den Erwerb der Auszubildendenlizenz mit der Befugnis Nahbereichskontrolle (TCL) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Befugniskurs für Nahbereichskontrolle; Befugniskurs für Nahbereichskontrolle; für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung (APS) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a: –Ergänzungskurs für Anflugkontrolle. Ergänzungskurs für Anflugkontrolle.
+1.1 Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI)
+
+a) Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC):
+
+– Grundkurs für Flugverkehrskontrolle,
+
+– Erlaubniskurs für Flugplatzkontrolle;
+
+b) für den zusätzlichen Erwerb der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD):
+
+– Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle;
+
+c) für den zusätzlichen Erwerb der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) nach Erwerb der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle:
+
+– Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle;
+
+d) für den zusätzlichen Erwerb der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS):
+
+– Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung.
+
+Für Teilnehmer mit erworbener Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) werden die Ausbildungsziele, Ausbildungsinhalte und die Dauer des Befugniskurses entsprechend gekürzt; der Leistungsnachweis entfällt.
+
+Bei Bedarf können die Befugniskurse nach den Buchstaben b, c und d zusammengefasst oder mit dem Erlaubniskurs für Flugplatzkontrolle nach Buchstabe a vereinigt werden.
+
+1.2 Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung (APS)
+
+a) Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis (APS) und der Befugnis Radar (RAD):
+
+– Grundkurs für Flugverkehrskontrolle,
+
+– Erlaubniskurs für Anflugkontrolle;
+
+b) für den Erwerb der Auszubildendenlizenz mit der Befugnis Nahbereichskontrolle (TCL) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a:
+
+– Befugniskurs für Nahbereichskontrolle;
+
+c) für den Erwerb der Auszubildendenlizenz mit dem gleichzeitigen Erwerb der Erlaubnis und der Befugnisse nach den Buchstaben a und b:
+
+– Erlaubniskurs für Anflug- und Nahbereichskontrolle;
+
+d) für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung (ACS) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a:
+
+– Ergänzungskurs für Bezirkskontrolle.
+
+Bei Bedarf können die Ausbildungsziele und -inhalte des Befugniskurses für Nahbereichskontrolle und des Ergänzungskurses für Bezirkskontrolle mit denen des Erlaubniskurses für Anflugkontrolle in einem Kurs zusammengefasst werden.
+
+1.3 Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung (ACS)
+
+a) Für den Erwerb der Auszubildendenlizenz mit der Erlaubnis (ACS) und der Befugnis Radar (RAD):
+
+– Grundkurs für Flugverkehrskontrolle,
+
+– Erlaubniskurs für Bezirkskontrolle;
+
+b) für den Erwerb der Auszubildendenlizenz mit der Befugnis Nahbereichskontrolle (TCL) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a:
+
+– Befugniskurs für Nahbereichskontrolle;
+
+c) für den Erwerb der Auszubildendenlizenz mit der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung (APS) zusätzlich zu der Erlaubnis und der Befugnis nach Buchstabe a:
+
+– Ergänzungskurs für Anflugkontrolle.
+
+Bei Bedarf können die Ausbildungsziele und -inhalte des Befugniskurses für Nahbereichskontrolle und des Ergänzungskurses für Anflugkontrolle mit denen des Erlaubniskurses für Bezirkskontrolle in einem Kurs zusammengefasst werden.
 
 2. Ausbildungsziele, Ausbildungsinhalte, Leistungsnachweise, Nachweis der Sprachkompetenz
 
-2.1 Grundkurs für Flugverkehrskontrollea)AusbildungszieleNach dem Grundkurs für Flugverkehrskontrolle •kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben;•verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Funktionen und Verfahren des Flugverkehrsmanagements;•besitzen die Teilnehmer ein praktisches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln, deren Navigation und deren grundlegende Anforderungen an die Flugsicherung;•verfügen die Teilnehmer über Kenntnisse und Fertigkeiten in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst;•können die Teilnehmer in einfachen praktischen Übungen Verfahren der Anflug-, Nahbereichs- und Bezirkskontrolle sicher, geordnet und flüssig anwenden und haben Verständnis für den Einfluss ökologischer, ökonomischer, kundenspezifischer und psychologischer Faktoren;•entsprechen die englische und – soweit erforderlich – die deutsche Sprachkompetenz den Anforderungen nach § 10 Abs. 2 und 3 und ermöglichen damit die vorschriftsgemäße und funktionsbezogene Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrskontrolle zu beginnen: –Erlaubniskurs für Flugplatzkontrolle,–Erlaubniskurs für Anflugkontrolle,–Erlaubniskurs für Bezirkskontrolle.b)Ausbildungsinhalte (Wesentliche Themengebiete)Einführung in den Grundkurs für Flugverkehrskontrolle, insbesondere: –Kursmanagement und -verwaltung–Kurssystem und -inhalte–Leistungsbeurteilungen–Sicherheitsmanagement und Regulierung–QualitätsmanagementMenschliche Faktoren, insbesondere: –Menschliche Leistungsfähigkeit–Fehler und Versagen–Kommunikation–ArbeitsumfeldNationales Recht, insbesondere: –Allgemeine rechtliche Grundlagen der Tätigkeit–Lizenzierung–Nationale und internationale Organisationen–Nationales und internationales LuftrechtLuftrecht, insbesondere: –Luftraumordnung–Flugregeln–Flugverkehrskontrolldienst–Fluginformationsdienst–Flugalarmdienst–Flugberatungsdienst–Verkehrsflussregelung–LuftraummanagementBetriebsverfahren für die Flugverkehrskontrolle, insbesondere: –Allgemeine Kontrollverfahren–Kontrollfreigaben und -anweisungen–Koordinationsverfahren–Höhenmessung und Flugflächenzuweisung–Grundlagen der Staffelung–Kollisionsvermeidungssysteme–Fluginformationsdienst–Not- und Ausfallverfahren–Besondere Luftraumnutzungen–Praktische Übungen grundlegender KontrollverfahrenFlugwetterkunde, insbesondere: –Organisation des Wetterdienstes–Erdatmosphäre und Prozesse–Wettererscheinungen–Wetterinformationen–WettermeldungenNavigation, insbesondere: –Erde–Luftfahrtkarten–Angewandte Navigation–Bord- und bodenseitige NavigationssystemeLuftfahrzeuge und Luftfahrtkunde, insbesondere: –Aerodynamik–Triebwerke–Instrumente–Luftfahrzeugkategorien–Luftfahrzeugleistungen und -datenTechnische Flugsicherungssysteme, insbesondere: –Funk- und Kommunikationssysteme–Radarsysteme–Automatisierte Datenverarbeitungs- und Überwachungssysteme–ArbeitsplatzausrüstungFlugfunkdienst, insbesondere: –Grundlagen–Sprechgruppen in der Flugverkehrskontrolle–Praktische DurchführungLuftfahrtenglisch, insbesondere: –Luftfahrtspezifische Sprachkommunikation–Praktische AnwendungenFlugdatenbearbeitung, insbesondere: –Flugpläne–Flugverkehrskontrollmeldungen–Nachrichten für Luftfahrer–Flugverlaufsdaten–Datenmanagement–AutomatisierungBetriebliches Umfeld, insbesondere: –Betriebsstätten der zivilen Flugsicherung–Betriebsstätten anderer Einrichtungen der Luftfahrt–Umfeld der Flugsicherungc)LeistungsnachweiseDie Kursteilnehmer haben während des Grundkurses für Flugverkehrskontrolle einen mündlichen Leistungsnachweis mit einer Dauer von mindestens 15, höchstens 20 Minuten im Themengebiet „Luftfahrtenglisch“, drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 180 Minuten in den weiteren unter Buchstabe b aufgeführten Themengebieten sowie einen praktischen Leistungsnachweis mit einer Dauer von mindestens 45, höchstens 60 Minuten im Themengebiet „Betriebsverfahren für die Flugverkehrskontrolle“ zu erbringen.d)Nachweis der SprachkompetenzZum Nachweis der englischen und, soweit erforderlich, deutschen Sprachkompetenz ist während des Grundkurses für Flugverkehrskontrolle jeweils ein mündlicher Leistungsnachweis zu erbringen.Am Ende des Grundkurses wird die Sprachkompetenz des Kursteilnehmers entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft. Ausbildungsziele Nach dem Grundkurs für Flugverkehrskontrolle •kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben;•verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Funktionen und Verfahren des Flugverkehrsmanagements;•besitzen die Teilnehmer ein praktisches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln, deren Navigation und deren grundlegende Anforderungen an die Flugsicherung;•verfügen die Teilnehmer über Kenntnisse und Fertigkeiten in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst;•können die Teilnehmer in einfachen praktischen Übungen Verfahren der Anflug-, Nahbereichs- und Bezirkskontrolle sicher, geordnet und flüssig anwenden und haben Verständnis für den Einfluss ökologischer, ökonomischer, kundenspezifischer und psychologischer Faktoren;•entsprechen die englische und – soweit erforderlich – die deutsche Sprachkompetenz den Anforderungen nach § 10 Abs. 2 und 3 und ermöglichen damit die vorschriftsgemäße und funktionsbezogene Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrskontrolle zu beginnen: –Erlaubniskurs für Flugplatzkontrolle,–Erlaubniskurs für Anflugkontrolle,–Erlaubniskurs für Bezirkskontrolle. kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben; verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Funktionen und Verfahren des Flugverkehrsmanagements; besitzen die Teilnehmer ein praktisches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln, deren Navigation und deren grundlegende Anforderungen an die Flugsicherung; verfügen die Teilnehmer über Kenntnisse und Fertigkeiten in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst; können die Teilnehmer in einfachen praktischen Übungen Verfahren der Anflug-, Nahbereichs- und Bezirkskontrolle sicher, geordnet und flüssig anwenden und haben Verständnis für den Einfluss ökologischer, ökonomischer, kundenspezifischer und psychologischer Faktoren; entsprechen die englische und – soweit erforderlich – die deutsche Sprachkompetenz den Anforderungen nach § 10 Abs. 2 und 3 und ermöglichen damit die vorschriftsgemäße und funktionsbezogene Kommunikation; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrskontrolle zu beginnen: –Erlaubniskurs für Flugplatzkontrolle,–Erlaubniskurs für Anflugkontrolle,–Erlaubniskurs für Bezirkskontrolle. Erlaubniskurs für Flugplatzkontrolle, Erlaubniskurs für Anflugkontrolle, Erlaubniskurs für Bezirkskontrolle. Ausbildungsinhalte (Wesentliche Themengebiete) Einführung in den Grundkurs für Flugverkehrskontrolle, insbesondere: –Kursmanagement und -verwaltung–Kurssystem und -inhalte–Leistungsbeurteilungen–Sicherheitsmanagement und Regulierung–Qualitätsmanagement Kursmanagement und -verwaltung Kurssystem und -inhalte Leistungsbeurteilungen Sicherheitsmanagement und Regulierung Qualitätsmanagement Menschliche Faktoren, insbesondere: –Menschliche Leistungsfähigkeit–Fehler und Versagen–Kommunikation–Arbeitsumfeld Menschliche Leistungsfähigkeit Fehler und Versagen Kommunikation Arbeitsumfeld Nationales Recht, insbesondere: –Allgemeine rechtliche Grundlagen der Tätigkeit–Lizenzierung–Nationale und internationale Organisationen–Nationales und internationales Luftrecht Allgemeine rechtliche Grundlagen der Tätigkeit Lizenzierung Nationale und internationale Organisationen Nationales und internationales Luftrecht Luftrecht, insbesondere: –Luftraumordnung–Flugregeln–Flugverkehrskontrolldienst–Fluginformationsdienst–Flugalarmdienst–Flugberatungsdienst–Verkehrsflussregelung–Luftraummanagement Luftraumordnung Flugregeln Flugverkehrskontrolldienst Fluginformationsdienst Flugalarmdienst Flugberatungsdienst Verkehrsflussregelung Luftraummanagement Betriebsverfahren für die Flugverkehrskontrolle, insbesondere: –Allgemeine Kontrollverfahren–Kontrollfreigaben und -anweisungen–Koordinationsverfahren–Höhenmessung und Flugflächenzuweisung–Grundlagen der Staffelung–Kollisionsvermeidungssysteme–Fluginformationsdienst–Not- und Ausfallverfahren–Besondere Luftraumnutzungen–Praktische Übungen grundlegender Kontrollverfahren Allgemeine Kontrollverfahren Kontrollfreigaben und -anweisungen Koordinationsverfahren Höhenmessung und Flugflächenzuweisung Grundlagen der Staffelung Kollisionsvermeidungssysteme Fluginformationsdienst Not- und Ausfallverfahren Besondere Luftraumnutzungen Praktische Übungen grundlegender Kontrollverfahren Flugwetterkunde, insbesondere: –Organisation des Wetterdienstes–Erdatmosphäre und Prozesse–Wettererscheinungen–Wetterinformationen–Wettermeldungen Organisation des Wetterdienstes Erdatmosphäre und Prozesse Wettererscheinungen Wetterinformationen Wettermeldungen Navigation, insbesondere: –Erde–Luftfahrtkarten–Angewandte Navigation–Bord- und bodenseitige Navigationssysteme Erde Luftfahrtkarten Angewandte Navigation Bord- und bodenseitige Navigationssysteme Luftfahrzeuge und Luftfahrtkunde, insbesondere: –Aerodynamik–Triebwerke–Instrumente–Luftfahrzeugkategorien–Luftfahrzeugleistungen und -daten Aerodynamik Triebwerke Instrumente Luftfahrzeugkategorien Luftfahrzeugleistungen und -daten Technische Flugsicherungssysteme, insbesondere: –Funk- und Kommunikationssysteme–Radarsysteme–Automatisierte Datenverarbeitungs- und Überwachungssysteme–Arbeitsplatzausrüstung Funk- und Kommunikationssysteme Radarsysteme Automatisierte Datenverarbeitungs- und Überwachungssysteme Arbeitsplatzausrüstung Flugfunkdienst, insbesondere: –Grundlagen–Sprechgruppen in der Flugverkehrskontrolle–Praktische Durchführung Grundlagen Sprechgruppen in der Flugverkehrskontrolle Praktische Durchführung Luftfahrtenglisch, insbesondere: –Luftfahrtspezifische Sprachkommunikation–Praktische Anwendungen Luftfahrtspezifische Sprachkommunikation Praktische Anwendungen Flugdatenbearbeitung, insbesondere: –Flugpläne–Flugverkehrskontrollmeldungen–Nachrichten für Luftfahrer–Flugverlaufsdaten–Datenmanagement–Automatisierung Flugpläne Flugverkehrskontrollmeldungen Nachrichten für Luftfahrer Flugverlaufsdaten Datenmanagement Automatisierung Betriebliches Umfeld, insbesondere: –Betriebsstätten der zivilen Flugsicherung–Betriebsstätten anderer Einrichtungen der Luftfahrt–Umfeld der Flugsicherung Betriebsstätten der zivilen Flugsicherung Betriebsstätten anderer Einrichtungen der Luftfahrt Umfeld der Flugsicherung Leistungsnachweise Die Kursteilnehmer haben während des Grundkurses für Flugverkehrskontrolle einen mündlichen Leistungsnachweis mit einer Dauer von mindestens 15, höchstens 20 Minuten im Themengebiet „Luftfahrtenglisch“, drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 180 Minuten in den weiteren unter Buchstabe b aufgeführten Themengebieten sowie einen praktischen Leistungsnachweis mit einer Dauer von mindestens 45, höchstens 60 Minuten im Themengebiet „Betriebsverfahren für die Flugverkehrskontrolle“ zu erbringen. Nachweis der Sprachkompetenz Zum Nachweis der englischen und, soweit erforderlich, deutschen Sprachkompetenz ist während des Grundkurses für Flugverkehrskontrolle jeweils ein mündlicher Leistungsnachweis zu erbringen. Am Ende des Grundkurses wird die Sprachkompetenz des Kursteilnehmers entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft.
+2.1 Grundkurs für Flugverkehrskontrolle
 
-2.2 Erlaubniskurs für Flugplatzkontrollea)AusbildungszieleNach dem Erlaubniskurs für Flugplatzkontrolle •können die Teilnehmer in Simulationsübungen in den Funktionen Platzlotse und Rolllotse oder nur in den Funktionen Platzlotse oder Rolllotse Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren ohne Nutzung von elektronischer Luftverkehrsdarstellung (Radar) oder Rollverkehrsdarstellung sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) zu beginnen.b)Ausbildungsinhalte (Wesentliches Themengebiet)Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen, insbesondere: –Einweisung in das Simulationssystem–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Staffelungs- und Koordinationsverfahren–Flugplatzkontrollverfahren–Praktische Übungen und Simulationc)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen.d)PrüfungDie Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern. Ausbildungsziele Nach dem Erlaubniskurs für Flugplatzkontrolle •können die Teilnehmer in Simulationsübungen in den Funktionen Platzlotse und Rolllotse oder nur in den Funktionen Platzlotse oder Rolllotse Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren ohne Nutzung von elektronischer Luftverkehrsdarstellung (Radar) oder Rollverkehrsdarstellung sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) zu beginnen. können die Teilnehmer in Simulationsübungen in den Funktionen Platzlotse und Rolllotse oder nur in den Funktionen Platzlotse oder Rolllotse Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren ohne Nutzung von elektronischer Luftverkehrsdarstellung (Radar) oder Rollverkehrsdarstellung sicher, geordnet und flüssig abwickeln; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle fortzusetzen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) zu beginnen. Ausbildungsinhalte (Wesentliches Themengebiet) Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen, insbesondere: –Einweisung in das Simulationssystem–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Staffelungs- und Koordinationsverfahren–Flugplatzkontrollverfahren–Praktische Übungen und Simulation Einweisung in das Simulationssystem Luftraumordnung für den Simulationsluftraum Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik Staffelungs- und Koordinationsverfahren Flugplatzkontrollverfahren Praktische Übungen und Simulation Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen. Prüfung Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern.
+a) Ausbildungsziele
 
-2.3 Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrollea)AusbildungszieleNach dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle •können die Teilnehmer Radarinformationen interpretieren und im Rahmen der in den „ICAO Procedures for Air Navigation Services“ (DOC 4444) beschriebenen Weise nutzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrsbeobachtung oder elektronische Rollverkehrsdarstellung betrieblich zu nutzen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Grundlegende Radartheorie und -verfahrenRollfeldradar und Radarbeobachtung in der Flugplatzkontrolle, insbesondere: –Praktische Übungen und Simulationc)LeistungsnachweiseDie Kursteilnehmer haben während des Befugniskurses zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 60 Minuten in dem unter Buchstabe b aufgeführten Themengebiet „Grundlegende Radartheorie und -verfahren“ zu erbringen.d)PrüfungDie Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern. Ausbildungsziele Nach dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle •können die Teilnehmer Radarinformationen interpretieren und im Rahmen der in den „ICAO Procedures for Air Navigation Services“ (DOC 4444) beschriebenen Weise nutzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrsbeobachtung oder elektronische Rollverkehrsdarstellung betrieblich zu nutzen. können die Teilnehmer Radarinformationen interpretieren und im Rahmen der in den „ICAO Procedures for Air Navigation Services“ (DOC 4444) beschriebenen Weise nutzen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle fortzusetzen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrsbeobachtung oder elektronische Rollverkehrsdarstellung betrieblich zu nutzen. Ausbildungsinhalte (Wesentliche Themengebiete) Grundlegende Radartheorie und -verfahren Rollfeldradar und Radarbeobachtung in der Flugplatzkontrolle, insbesondere: –Praktische Übungen und Simulation Praktische Übungen und Simulation Leistungsnachweise Die Kursteilnehmer haben während des Befugniskurses zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 60 Minuten in dem unter Buchstabe b aufgeführten Themengebiet „Grundlegende Radartheorie und -verfahren“ zu erbringen. Prüfung Die Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern.
+Nach dem Grundkurs für Flugverkehrskontrolle
 
-2.4 Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrollea)AusbildungszieleNach dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle •können die Teilnehmer in Simulationsübungen Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren und unter Nutzung von Radar zur Luftverkehrskontrolle sicher, geordnet und flüssig abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrskontrolle betrieblich zu nutzen.b)Ausbildungsinhalte (Wesentliches Themengebiet)Betriebliche Kenntnisse und Verfahren zur Durchführung der Radarkontrolle in Flugplatzkontrollstellen, insbesondere:–Einweisung in das Simulationssystem–Luftraumordnung für den Simulationsluftraum–Koordinationsverfahren–Flugplatzkontrollverfahren mit Radar–Praktische Übungen und Simulationc)LeistungsnachweiseDie Kursteilnehmer haben während des Befugniskurses zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen.d)PrüfungDie Prüfung soll mindestens 40 Minuten und höchstens 50 Minuten dauern. Ausbildungsziele Nach dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle •können die Teilnehmer in Simulationsübungen Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren und unter Nutzung von Radar zur Luftverkehrskontrolle sicher, geordnet und flüssig abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrskontrolle betrieblich zu nutzen. können die Teilnehmer in Simulationsübungen Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren und unter Nutzung von Radar zur Luftverkehrskontrolle sicher, geordnet und flüssig abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrskontrolle betrieblich zu nutzen. Ausbildungsinhalte (Wesentliches Themengebiet) Betriebliche Kenntnisse und Verfahren zur Durchführung der Radarkontrolle in Flugplatzkontrollstellen, insbesondere: –Einweisung in das Simulationssystem–Luftraumordnung für den Simulationsluftraum–Koordinationsverfahren–Flugplatzkontrollverfahren mit Radar–Praktische Übungen und Simulation Einweisung in das Simulationssystem Luftraumordnung für den Simulationsluftraum Koordinationsverfahren Flugplatzkontrollverfahren mit Radar Praktische Übungen und Simulation Leistungsnachweise Die Kursteilnehmer haben während des Befugniskurses zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen. Prüfung Die Prüfung soll mindestens 40 Minuten und höchstens 50 Minuten dauern.
+• kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben;
 
-2.5 Ergänzungskurs für Flugplatzkontrollea)AusbildungszieleDer Ergänzungskurs für Flugplatzkontrolle umfasst die notwendige ergänzende Ausbildung zum Erwerb der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) für diejenigen Fluglotsen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung im Besitz einer gültigen, beschränkten Erlaubnis nach § 9 Abs. 1 Satz 2 zweiter Halbsatz der Flugsicherungspersonalausbildungsverordnung in der Fassung vom 26. Februar 2002 (BGBl. I S. 1014) für Flugsicherungsbetriebspersonal im Sinne des § 2 Nr. 1a der Flugsicherungspersonalausbildungsverordnung in der genannten Fassung oder nach § 47 Abs. 5 Satz 3 dieser Verordnung sind. Die Ausbildungsziele entsprechen somit denen des Erlaubniskurses für Flugplatzkontrolle (Nr. 2.2).b)Ausbildungsinhalte (Wesentliche Themengebiete)Der Ergänzungskurs für Flugplatzkontrolle umfasst insbesondere diejenigen Ausbildungsinhalte des Grundkurses für Flugverkehrskontrolle und des Erlaubniskurses für Flugplatzkontrolle (Nr. 2.2), die in der grundlegenden Ausbildung zum Erwerb der beschränkten Erlaubnis nach § 9 Abs. 1 Satz 2 der Flugsicherungspersonalausbildungsverordnung in der Fassung vom 26. Februar 2002 nicht oder nur eingeschränkt vermittelt worden sind.Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen, insbesondere: –Einweisung in das Simulationssystem–Luftraumordnung für den Simulationsluftraum–Aktuelle Änderungen in den Flugplatzkontrollverfahren–Neue flugsicherungstechnische Systeme in der Flugplatzkontrolle–Not- und Sonderverfahren–Rollkontrolle unter Nutzung elektronischer Rollverkehrsdarstellung–Praktische Übungen und Simulation auch von komplexem FlugplatzverkehrMenschliche Faktoren, insbesondere: –Menschliche Leistungsfähigkeit–Fehler und Versagen–Kommunikation–ArbeitsumfeldEinzelne Kursinhalte und -teile können erlassen werden, soweit der Fluglotse die erfolgreiche Teilnahme an inhaltsgleichen Fortbildungsveranstaltungen nachweist. Die Anzahl der praktischen Übungen und der Umfang der Simulation können angemessen verringert werden, wenn der Fluglotse in seiner bisherigen selbstverantwortlichen Tätigkeit in der Flugplatzkontrolle bereits regelmäßig komplexen Flugplatzverkehr bearbeitet hat.c)LeistungsnachweiseDie Kursteilnehmer haben während des Ergänzungskurses für Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 45 Minuten und einen praktischen Leistungsnachweis mit einer Dauer von mindestens 45, höchstens 60 Minuten in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen“ zu erbringen.d)PrüfungDie Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern. Nach erfolgreicher Prüfung werden dem Fluglotsen die Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und die Befugnis Platzverkehrskontrolle (TWR) oder die Befugnisse Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) erteilt und in die Lizenzscheine für eine Auszubildendenlizenz oder Fluglotsenlizenz eingetragen. Ausbildungsziele Der Ergänzungskurs für Flugplatzkontrolle umfasst die notwendige ergänzende Ausbildung zum Erwerb der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) für diejenigen Fluglotsen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung im Besitz einer gültigen, beschränkten Erlaubnis nach § 9 Abs. 1 Satz 2 zweiter Halbsatz der Flugsicherungspersonalausbildungsverordnung in der Fassung vom 26. Februar 2002 (BGBl. I S. 1014) für Flugsicherungsbetriebspersonal im Sinne des § 2 Nr. 1a der Flugsicherungspersonalausbildungsverordnung in der genannten Fassung oder nach § 47 Abs. 5 Satz 3 dieser Verordnung sind. Die Ausbildungsziele entsprechen somit denen des Erlaubniskurses für Flugplatzkontrolle (Nr. 2.2). Ausbildungsinhalte (Wesentliche Themengebiete) Der Ergänzungskurs für Flugplatzkontrolle umfasst insbesondere diejenigen Ausbildungsinhalte des Grundkurses für Flugverkehrskontrolle und des Erlaubniskurses für Flugplatzkontrolle (Nr. 2.2), die in der grundlegenden Ausbildung zum Erwerb der beschränkten Erlaubnis nach § 9 Abs. 1 Satz 2 der Flugsicherungspersonalausbildungsverordnung in der Fassung vom 26. Februar 2002 nicht oder nur eingeschränkt vermittelt worden sind. Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen, insbesondere: –Einweisung in das Simulationssystem–Luftraumordnung für den Simulationsluftraum–Aktuelle Änderungen in den Flugplatzkontrollverfahren–Neue flugsicherungstechnische Systeme in der Flugplatzkontrolle–Not- und Sonderverfahren–Rollkontrolle unter Nutzung elektronischer Rollverkehrsdarstellung–Praktische Übungen und Simulation auch von komplexem Flugplatzverkehr Einweisung in das Simulationssystem Luftraumordnung für den Simulationsluftraum Aktuelle Änderungen in den Flugplatzkontrollverfahren Neue flugsicherungstechnische Systeme in der Flugplatzkontrolle Not- und Sonderverfahren Rollkontrolle unter Nutzung elektronischer Rollverkehrsdarstellung Praktische Übungen und Simulation auch von komplexem Flugplatzverkehr Menschliche Faktoren, insbesondere: –Menschliche Leistungsfähigkeit–Fehler und Versagen–Kommunikation–Arbeitsumfeld Menschliche Leistungsfähigkeit Fehler und Versagen Kommunikation Arbeitsumfeld Einzelne Kursinhalte und -teile können erlassen werden, soweit der Fluglotse die erfolgreiche Teilnahme an inhaltsgleichen Fortbildungsveranstaltungen nachweist. Die Anzahl der praktischen Übungen und der Umfang der Simulation können angemessen verringert werden, wenn der Fluglotse in seiner bisherigen selbstverantwortlichen Tätigkeit in der Flugplatzkontrolle bereits regelmäßig komplexen Flugplatzverkehr bearbeitet hat. Leistungsnachweise Die Kursteilnehmer haben während des Ergänzungskurses für Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 45 Minuten und einen praktischen Leistungsnachweis mit einer Dauer von mindestens 45, höchstens 60 Minuten in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen“ zu erbringen. Prüfung Die Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern. Nach erfolgreicher Prüfung werden dem Fluglotsen die Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und die Befugnis Platzverkehrskontrolle (TWR) oder die Befugnisse Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) erteilt und in die Lizenzscheine für eine Auszubildendenlizenz oder Fluglotsenlizenz eingetragen.
+• verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Funktionen und Verfahren des Flugverkehrsmanagements;
 
-2.6 Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellunga)AusbildungszieleNach dem Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um im Rahmen gültiger Berechtigungen elektronische Rollverkehrsdarstellung betrieblich zu nutzen.b)Ausbildungsinhalte (Wesentliches Themengebiet)Betriebliche Kenntnisse und Verfahren zur Nutzung von elektronischer Rollverkehrsdarstellung in Flugplatzkontrollstellen, insbesondere:–Grundsätzliche Funktionsweise und Verwendung von Radar–Einsatzzweck des Rollfeldradars–Einsatzmöglichkeiten und -einschränkungen–Identifizierung–Verfahren zur Nutzung von Rollfeldradar in Flugplatzkontrollstellenc)LeistungsnachweiseDie Kursteilnehmer haben während des Befugniskurses zur Nutzung elektronischer Rollverkehrsdarstellung einen schriftlichen Leistungsnachweis mit einer Dauer von 45 Minuten in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen.d)PrüfungDie Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern. Ausbildungsziele Nach dem Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um im Rahmen gültiger Berechtigungen elektronische Rollverkehrsdarstellung betrieblich zu nutzen. Ausbildungsinhalte (Wesentliches Themengebiet) Betriebliche Kenntnisse und Verfahren zur Nutzung von elektronischer Rollverkehrsdarstellung in Flugplatzkontrollstellen, insbesondere: –Grundsätzliche Funktionsweise und Verwendung von Radar–Einsatzzweck des Rollfeldradars–Einsatzmöglichkeiten und -einschränkungen–Identifizierung–Verfahren zur Nutzung von Rollfeldradar in Flugplatzkontrollstellen Grundsätzliche Funktionsweise und Verwendung von Radar Einsatzzweck des Rollfeldradars Einsatzmöglichkeiten und -einschränkungen Identifizierung Verfahren zur Nutzung von Rollfeldradar in Flugplatzkontrollstellen Leistungsnachweise Die Kursteilnehmer haben während des Befugniskurses zur Nutzung elektronischer Rollverkehrsdarstellung einen schriftlichen Leistungsnachweis mit einer Dauer von 45 Minuten in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen. Prüfung Die Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern.
+• besitzen die Teilnehmer ein praktisches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln, deren Navigation und deren grundlegende Anforderungen an die Flugsicherung;
 
-2.7 Erlaubniskurs für Anflugkontrollea)AusbildungszieleNach dem Erlaubniskurs für Anflugkontrolle •können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle oder dem Ergänzungskurs für Bezirkskontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle, insbesondere: –Einweisung in das Simulationssystem und die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und SimulationMenschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeldc)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Anflugkontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle“ zu erbringen.d)PrüfungDie Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Erlaubniskurs für Anflugkontrolle •können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle oder dem Ergänzungskurs für Bezirkskontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen. können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle oder dem Ergänzungskurs für Bezirkskontrolle fortzusetzen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen. Ausbildungsinhalte (Wesentliche Themengebiete) Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle, insbesondere: –Einweisung in das Simulationssystem und die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulation Einweisung in das Simulationssystem und die Simulationsübungen Luftraumordnung für den Simulationsluftraum Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik Koordinationsverfahren Kontrollverfahren Praktische Übungen und Simulation Menschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeld Psychologische Faktoren Medizinische und physiologische Faktoren Soziale und organisatorische Faktoren Stress Menschliches Versagen Arbeitsumfeld Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Anflugkontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle“ zu erbringen. Prüfung Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+• verfügen die Teilnehmer über Kenntnisse und Fertigkeiten in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst;
 
-2.8 Erlaubniskurs für Bezirkskontrollea)AusbildungszieleNach dem Erlaubniskurs für Bezirkskontrolle •können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr im oberen Luftraum in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle und dem Ergänzungskurs für Anflugkontrolle oder mit einem dieser beiden Kurse fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle, insbesondere: –Einweisung in das Simulationssystem und die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und SimulationMenschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeldc)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Bezirkskontrolle zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle“ zu erbringen.d)PrüfungDie Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Erlaubniskurs für Bezirkskontrolle •können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr im oberen Luftraum in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle und dem Ergänzungskurs für Anflugkontrolle oder mit einem dieser beiden Kurse fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen. können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr im oberen Luftraum in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle und dem Ergänzungskurs für Anflugkontrolle oder mit einem dieser beiden Kurse fortzusetzen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen. Ausbildungsinhalte (Wesentliche Themengebiete) Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle, insbesondere: –Einweisung in das Simulationssystem und die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulation Einweisung in das Simulationssystem und die Simulationsübungen Luftraumordnung für den Simulationsluftraum Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik Koordinationsverfahren Kontrollverfahren Praktische Übungen und Simulation Menschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeld Psychologische Faktoren Medizinische und physiologische Faktoren Soziale und organisatorische Faktoren Stress Menschliches Versagen Arbeitsumfeld Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Bezirkskontrolle zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle“ zu erbringen. Prüfung Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+• können die Teilnehmer in einfachen praktischen Übungen Verfahren der Anflug-, Nahbereichs- und Bezirkskontrolle sicher, geordnet und flüssig anwenden und haben Verständnis für den Einfluss ökologischer, ökonomischer, kundenspezifischer und psychologischer Faktoren;
 
-2.9 Befugniskurs für Nahbereichskontrollea)AusbildungszieleNach dem Befugniskurs für Nahbereichskontrolle •können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Nahverkehrsbereich in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Ergänzungskurs für Anflugkontrolle bzw. Ergänzungskurs für Bezirkskontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung bzw. Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung, der Befugnis Radar und der Befugnis Nahbereichskontrolle zu beginnen.b)Ausbildungsinhalte (Wesentliches Themengebiet)Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste im Nahverkehrsbereich, insbesondere: –Einweisung in die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulationc)LeistungsnachweiseDie Kursteilnehmer haben während des Befugniskurses für Nahbereichskontrolle zwei schriftliche Leistungsnachweise mit den in diesem Kurs vermittelten Ausbildungsinhalten mit einer Dauer von jeweils 90 Minuten und zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste im Nahverkehrsbereich“ zu erbringen.d)PrüfungFür Erlaubnisinhaber „ Anflugkontrolle mit elektronischer Luftverkehrsdarstellung“ (Approach Control Surveillance, APS) erfolgt die Prüfung in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.Für Erlaubnisinhaber „Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung“ (Area Control Surveillance, ACS) soll die Prüfung mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Befugniskurs für Nahbereichskontrolle •können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Nahverkehrsbereich in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Ergänzungskurs für Anflugkontrolle bzw. Ergänzungskurs für Bezirkskontrolle fortzusetzen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung bzw. Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung, der Befugnis Radar und der Befugnis Nahbereichskontrolle zu beginnen. können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Nahverkehrsbereich in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Ergänzungskurs für Anflugkontrolle bzw. Ergänzungskurs für Bezirkskontrolle fortzusetzen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung bzw. Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung, der Befugnis Radar und der Befugnis Nahbereichskontrolle zu beginnen. Ausbildungsinhalte (Wesentliches Themengebiet) Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste im Nahverkehrsbereich, insbesondere: –Einweisung in die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulation Einweisung in die Simulationsübungen Luftraumordnung für den Simulationsluftraum Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik Koordinationsverfahren Kontrollverfahren Praktische Übungen und Simulation Leistungsnachweise Die Kursteilnehmer haben während des Befugniskurses für Nahbereichskontrolle zwei schriftliche Leistungsnachweise mit den in diesem Kurs vermittelten Ausbildungsinhalten mit einer Dauer von jeweils 90 Minuten und zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste im Nahverkehrsbereich“ zu erbringen. Prüfung Für Erlaubnisinhaber „ Anflugkontrolle mit elektronischer Luftverkehrsdarstellung“ (Approach Control Surveillance, APS) erfolgt die Prüfung in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Für Erlaubnisinhaber „Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung“ (Area Control Surveillance, ACS) soll die Prüfung mindestens 55 Minuten und höchstens 70 Minuten dauern.
+• entsprechen die englische und – soweit erforderlich – die deutsche Sprachkompetenz den Anforderungen nach § 10 Abs. 2 und 3 und ermöglichen damit die vorschriftsgemäße und funktionsbezogene Kommunikation;
 
-2.10 Erlaubniskurs für Anflug- und Nahbereichskontrollea)Ausbildungsziele und -inhalteIn diesem Kurs sind die Ausbildungsziele und -inhalte des Erlaubniskurses für Anflugkontrolle (Nr. 2.7) und des Befugniskurses für Nahbereichskontrolle (Nr. 2.9) in einem Kurs zusammengefasst.b)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Anflug- und Nahbereichskontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen im Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflug- und Nahbereichskontrolle“ zu erbringen.c)PrüfungDie Prüfung erfolgt in drei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele und -inhalte In diesem Kurs sind die Ausbildungsziele und -inhalte des Erlaubniskurses für Anflugkontrolle (Nr. 2.7) und des Befugniskurses für Nahbereichskontrolle (Nr. 2.9) in einem Kurs zusammengefasst. Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Anflug- und Nahbereichskontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen im Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflug- und Nahbereichskontrolle“ zu erbringen. Prüfung Die Prüfung erfolgt in drei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrskontrolle zu beginnen:
 
-2.11 Ergänzungskurs für Bezirkskontrollea)AusbildungszieleNach dem Ergänzungskurs für Bezirkskontrolle •können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen.b)Ausbildungsinhalte (Wesentliches Themengebiet)Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle, insbesondere: –Einweisung in die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation–Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulationc)LeistungsnachweiseDie Kursteilnehmer haben während des Ergänzungskurses für Bezirkskontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle“ zu erbringen.d)PrüfungDie Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Ergänzungskurs für Bezirkskontrolle •können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen. können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen. Ausbildungsinhalte (Wesentliches Themengebiet) Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle, insbesondere: –Einweisung in die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation–Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulation Einweisung in die Simulationsübungen Luftraumordnung für den Simulationsluftraum Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation Luftfahrzeuge und Flugsicherungstechnik Koordinationsverfahren Kontrollverfahren Praktische Übungen und Simulation Leistungsnachweise Die Kursteilnehmer haben während des Ergänzungskurses für Bezirkskontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle“ zu erbringen. Prüfung Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+– Erlaubniskurs für Flugplatzkontrolle,
 
-2.12 Ergänzungskurs für Anflugkontrollea)AusbildungszieleNach dem Ergänzungskurs für Anflugkontrolle •können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen.b)Ausbildungsinhalte (Wesentliches Themengebiet)Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle, insbesondere: –Einweisung in die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation–Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulationc)LeistungsnachweiseDie Kursteilnehmer haben während des Ergänzungskurses für Anflugkontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle“ zu erbringen.d)PrüfungDie Prüfung soll mindestens 55 und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Ergänzungskurs für Anflugkontrolle •können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;•können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;•können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen. können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln; können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln; können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen. Ausbildungsinhalte (Wesentliches Themengebiet) Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle, insbesondere: –Einweisung in die Simulationsübungen–Luftraumordnung für den Simulationsluftraum–Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation–Luftfahrzeuge und Flugsicherungstechnik–Koordinationsverfahren–Kontrollverfahren–Praktische Übungen und Simulation Einweisung in die Simulationsübungen Luftraumordnung für den Simulationsluftraum Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation Luftfahrzeuge und Flugsicherungstechnik Koordinationsverfahren Kontrollverfahren Praktische Übungen und Simulation Leistungsnachweise Die Kursteilnehmer haben während des Ergänzungskurses für Anflugkontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle“ zu erbringen. Prüfung Die Prüfung soll mindestens 55 und höchstens 70 Minuten dauern.
+– Erlaubniskurs für Anflugkontrolle,
 
-### Anlage 2 — (zu § 13 Abs. 6 und 7, § 14 Abs. 1, 2 und 3)
+– Erlaubniskurs für Bezirkskontrolle.
 
-1. Ausbildungsstruktur In der betrieblichen Ausbildung für Fluglotsen sind an der für den Einsatz vorgesehenen Flugsicherungsstelle mehrere Trainingsabschnitte erfolgreich zu durchlaufen. Der erste Trainingsabschnitt ist eine allgemeine Einweisung mit einem organisatorischen und einem fachlichen Teil; jeder weitere Trainingsabschnitt umfasst nach einer abschnittsbezogenen fachlichen Einweisung das praktische Training zum Erwerb der Berechtigung(en) für einen Arbeitsplatz oder eine Gruppe von Arbeitsplätzen. Die Zahl der Trainingsabschnitte hängt von der Anzahl der insgesamt erforderlichen Berechtigungen ab. Das Training in jedem Trainingsabschnitt (mit Ausnahme des ersten Abschnitts) wird grundsätzlich in drei Trainingsphasen (Start-, Mittel- und Endphase) unterteilt. Nach erfolgreichem Abschluss dieser Phasen (Erbringen aller Leistungsnachweise) wird (werden) die Berechtigungsprüfung(en) durchgeführt, soweit ein Berechtigungserwerb nicht mittels des Systems fortlaufender Beurteilungen erfolgt.
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Einführung in den Grundkurs für Flugverkehrskontrolle, insbesondere:
+
+– Kursmanagement und -verwaltung
+
+– Kurssystem und -inhalte
+
+– Leistungsbeurteilungen
+
+– Sicherheitsmanagement und Regulierung
+
+– Qualitätsmanagement
+
+Menschliche Faktoren, insbesondere:
+
+– Menschliche Leistungsfähigkeit
+
+– Fehler und Versagen
+
+– Kommunikation
+
+– Arbeitsumfeld
+
+Nationales Recht, insbesondere:
+
+– Allgemeine rechtliche Grundlagen der Tätigkeit
+
+– Lizenzierung
+
+– Nationale und internationale Organisationen
+
+– Nationales und internationales Luftrecht
+
+Luftrecht, insbesondere:
+
+– Luftraumordnung
+
+– Flugregeln
+
+– Flugverkehrskontrolldienst
+
+– Fluginformationsdienst
+
+– Flugalarmdienst
+
+– Flugberatungsdienst
+
+– Verkehrsflussregelung
+
+– Luftraummanagement
+
+Betriebsverfahren für die Flugverkehrskontrolle, insbesondere:
+
+– Allgemeine Kontrollverfahren
+
+– Kontrollfreigaben und -anweisungen
+
+– Koordinationsverfahren
+
+– Höhenmessung und Flugflächenzuweisung
+
+– Grundlagen der Staffelung
+
+– Kollisionsvermeidungssysteme
+
+– Fluginformationsdienst
+
+– Not- und Ausfallverfahren
+
+– Besondere Luftraumnutzungen
+
+– Praktische Übungen grundlegender Kontrollverfahren
+
+Flugwetterkunde, insbesondere:
+
+– Organisation des Wetterdienstes
+
+– Erdatmosphäre und Prozesse
+
+– Wettererscheinungen
+
+– Wetterinformationen
+
+– Wettermeldungen
+
+Navigation, insbesondere:
+
+– Erde
+
+– Luftfahrtkarten
+
+– Angewandte Navigation
+
+– Bord- und bodenseitige Navigationssysteme
+
+Luftfahrzeuge und Luftfahrtkunde, insbesondere:
+
+– Aerodynamik
+
+– Triebwerke
+
+– Instrumente
+
+– Luftfahrzeugkategorien
+
+– Luftfahrzeugleistungen und -daten
+
+Technische Flugsicherungssysteme, insbesondere:
+
+– Funk- und Kommunikationssysteme
+
+– Radarsysteme
+
+– Automatisierte Datenverarbeitungs- und Überwachungssysteme
+
+– Arbeitsplatzausrüstung
+
+Flugfunkdienst, insbesondere:
+
+– Grundlagen
+
+– Sprechgruppen in der Flugverkehrskontrolle
+
+– Praktische Durchführung
+
+Luftfahrtenglisch, insbesondere:
+
+– Luftfahrtspezifische Sprachkommunikation
+
+– Praktische Anwendungen
+
+Flugdatenbearbeitung, insbesondere:
+
+– Flugpläne
+
+– Flugverkehrskontrollmeldungen
+
+– Nachrichten für Luftfahrer
+
+– Flugverlaufsdaten
+
+– Datenmanagement
+
+– Automatisierung
+
+Betriebliches Umfeld, insbesondere:
+
+– Betriebsstätten der zivilen Flugsicherung
+
+– Betriebsstätten anderer Einrichtungen der Luftfahrt
+
+– Umfeld der Flugsicherung
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Grundkurses für Flugverkehrskontrolle einen mündlichen Leistungsnachweis mit einer Dauer von mindestens 15, höchstens 20 Minuten im Themengebiet „Luftfahrtenglisch“, drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 180 Minuten in den weiteren unter Buchstabe b aufgeführten Themengebieten sowie einen praktischen Leistungsnachweis mit einer Dauer von mindestens 45, höchstens 60 Minuten im Themengebiet „Betriebsverfahren für die Flugverkehrskontrolle“ zu erbringen.
+
+d) Nachweis der Sprachkompetenz
+
+Zum Nachweis der englischen und, soweit erforderlich, deutschen Sprachkompetenz ist während des Grundkurses für Flugverkehrskontrolle jeweils ein mündlicher Leistungsnachweis zu erbringen.
+
+Am Ende des Grundkurses wird die Sprachkompetenz des Kursteilnehmers entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft.
+
+2.2 Erlaubniskurs für Flugplatzkontrolle
+
+a) Ausbildungsziele
+
+Nach dem Erlaubniskurs für Flugplatzkontrolle
+
+• können die Teilnehmer in Simulationsübungen in den Funktionen Platzlotse und Rolllotse oder nur in den Funktionen Platzlotse oder Rolllotse Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren ohne Nutzung von elektronischer Luftverkehrsdarstellung (Radar) oder Rollverkehrsdarstellung sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle fortzusetzen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliches Themengebiet)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen, insbesondere:
+
+– Einweisung in das Simulationssystem
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik
+
+– Staffelungs- und Koordinationsverfahren
+
+– Flugplatzkontrollverfahren
+
+– Praktische Übungen und Simulation
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen.
+
+d) Prüfung
+
+Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern.
+
+2.3 Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle
+
+a) Ausbildungsziele
+
+Nach dem Befugniskurs zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle
+
+• können die Teilnehmer Radarinformationen interpretieren und im Rahmen der in den „ICAO Procedures for Air Navigation Services“ (DOC 4444) beschriebenen Weise nutzen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle fortzusetzen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrsbeobachtung (RAD) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrsbeobachtung oder elektronische Rollverkehrsdarstellung betrieblich zu nutzen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Grundlegende Radartheorie und -verfahren
+
+Rollfeldradar und Radarbeobachtung in der Flugplatzkontrolle, insbesondere:
+
+– Praktische Übungen und Simulation
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Befugniskurses zur Nutzung von Radar zur Luftverkehrsbeobachtung in der Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 60 Minuten in dem unter Buchstabe b aufgeführten Themengebiet „Grundlegende Radartheorie und -verfahren“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern.
+
+2.4 Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle
+
+a) Ausbildungsziele
+
+Nach dem Befugniskurs zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle
+
+• können die Teilnehmer in Simulationsübungen Flugplatzverkehr unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren und unter Nutzung von Radar zur Luftverkehrskontrolle sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in deutscher und englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Rahmen der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC), der Befugnis Nutzung von elektronischer Rollverkehrsdarstellung (GMS) sowie der Befugnis Nutzung von Radar zur Luftverkehrskontrolle (RAD-S) zu beginnen oder im Rahmen gültiger Berechtigungen Radar zur Luftverkehrskontrolle betrieblich zu nutzen.
+
+b) Ausbildungsinhalte (Wesentliches Themengebiet)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Radarkontrolle in Flugplatzkontrollstellen, insbesondere:
+
+– Einweisung in das Simulationssystem
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Koordinationsverfahren
+
+– Flugplatzkontrollverfahren mit Radar
+
+– Praktische Übungen und Simulation
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Befugniskurses zur Nutzung von Radar zur Luftverkehrskontrolle in der Flugplatzkontrolle einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 40 Minuten und höchstens 50 Minuten dauern.
+
+2.5 Ergänzungskurs für Flugplatzkontrolle
+
+a) Ausbildungsziele
+
+Der Ergänzungskurs für Flugplatzkontrolle umfasst die notwendige ergänzende Ausbildung zum Erwerb der Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und der Befugnis Platzverkehrskontrolle (TWR) oder den Befugnissen Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) für diejenigen Fluglotsen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung im Besitz einer gültigen, beschränkten Erlaubnis nach § 9 Abs. 1 Satz 2 zweiter Halbsatz der Flugsicherungspersonalausbildungsverordnung in der Fassung vom 26. Februar 2002 (BGBl. I S. 1014) für Flugsicherungsbetriebspersonal im Sinne des § 2 Nr. 1a der Flugsicherungspersonalausbildungsverordnung in der genannten Fassung oder nach § 47 Abs. 5 Satz 3 dieser Verordnung sind. Die Ausbildungsziele entsprechen somit denen des Erlaubniskurses für Flugplatzkontrolle (Nr. 2.2).
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Der Ergänzungskurs für Flugplatzkontrolle umfasst insbesondere diejenigen Ausbildungsinhalte des Grundkurses für Flugverkehrskontrolle und des Erlaubniskurses für Flugplatzkontrolle (Nr. 2.2), die in der grundlegenden Ausbildung zum Erwerb der beschränkten Erlaubnis nach § 9 Abs. 1 Satz 2 der Flugsicherungspersonalausbildungsverordnung in der Fassung vom 26. Februar 2002 nicht oder nur eingeschränkt vermittelt worden sind.
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen, insbesondere:
+
+– Einweisung in das Simulationssystem
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Aktuelle Änderungen in den Flugplatzkontrollverfahren
+
+– Neue flugsicherungstechnische Systeme in der Flugplatzkontrolle
+
+– Not- und Sonderverfahren
+
+– Rollkontrolle unter Nutzung elektronischer Rollverkehrsdarstellung
+
+– Praktische Übungen und Simulation auch von komplexem Flugplatzverkehr
+
+Menschliche Faktoren, insbesondere:
+
+– Menschliche Leistungsfähigkeit
+
+– Fehler und Versagen
+
+– Kommunikation
+
+– Arbeitsumfeld
+
+Einzelne Kursinhalte und -teile können erlassen werden, soweit der Fluglotse die erfolgreiche Teilnahme an inhaltsgleichen Fortbildungsveranstaltungen nachweist. Die Anzahl der praktischen Übungen und der Umfang der Simulation können angemessen verringert werden, wenn der Fluglotse in seiner bisherigen selbstverantwortlichen Tätigkeit in der Flugplatzkontrolle bereits regelmäßig komplexen Flugplatzverkehr bearbeitet hat.
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Ergänzungskurses für Flugplatzkontrolle einen schriftlichen Leistungsnachweis mit einer Dauer von 45 Minuten und einen praktischen Leistungsnachweis mit einer Dauer von mindestens 45, höchstens 60 Minuten in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste in Flugplatzkontrollstellen“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern. Nach erfolgreicher Prüfung werden dem Fluglotsen die Erlaubnis Flugplatzkontrolle an Flugplätzen mit Instrumentenflugbetrieb (ADI) und die Befugnis Platzverkehrskontrolle (TWR) oder die Befugnisse Luftverkehrskontrolle (AIR) und Rollverkehrskontrolle (GMC) erteilt und in die Lizenzscheine für eine Auszubildendenlizenz oder Fluglotsenlizenz eingetragen.
+
+2.6 Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung
+
+a) Ausbildungsziele
+
+Nach dem Befugniskurs zur Nutzung von elektronischer Rollverkehrsdarstellung verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um im Rahmen gültiger Berechtigungen elektronische Rollverkehrsdarstellung betrieblich zu nutzen.
+
+b) Ausbildungsinhalte (Wesentliches Themengebiet)
+
+Betriebliche Kenntnisse und Verfahren zur Nutzung von elektronischer Rollverkehrsdarstellung in Flugplatzkontrollstellen, insbesondere:
+
+– Grundsätzliche Funktionsweise und Verwendung von Radar
+
+– Einsatzzweck des Rollfeldradars
+
+– Einsatzmöglichkeiten und -einschränkungen
+
+– Identifizierung
+
+– Verfahren zur Nutzung von Rollfeldradar in Flugplatzkontrollstellen
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Befugniskurses zur Nutzung elektronischer Rollverkehrsdarstellung einen schriftlichen Leistungsnachweis mit einer Dauer von 45 Minuten in dem unter Buchstabe b aufgeführten Themengebiet zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 25 Minuten und höchstens 35 Minuten dauern.
+
+2.7 Erlaubniskurs für Anflugkontrolle
+
+a) Ausbildungsziele
+
+Nach dem Erlaubniskurs für Anflugkontrolle
+
+• können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle oder dem Ergänzungskurs für Bezirkskontrolle fortzusetzen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle, insbesondere:
+
+– Einweisung in das Simulationssystem und die Simulationsübungen
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik
+
+– Koordinationsverfahren
+
+– Kontrollverfahren
+
+– Praktische Übungen und Simulation
+
+Menschliche Faktoren, insbesondere:
+
+– Psychologische Faktoren
+
+– Medizinische und physiologische Faktoren
+
+– Soziale und organisatorische Faktoren
+
+– Stress
+
+– Menschliches Versagen
+
+– Arbeitsumfeld
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Anflugkontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.8 Erlaubniskurs für Bezirkskontrolle
+
+a) Ausbildungsziele
+
+Nach dem Erlaubniskurs für Bezirkskontrolle
+
+• können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr im oberen Luftraum in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Befugniskurs für Nahbereichskontrolle und dem Ergänzungskurs für Anflugkontrolle oder mit einem dieser beiden Kurse fortzusetzen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und der Befugnis Radar zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle, insbesondere:
+
+– Einweisung in das Simulationssystem und die Simulationsübungen
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik
+
+– Koordinationsverfahren
+
+– Kontrollverfahren
+
+– Praktische Übungen und Simulation
+
+Menschliche Faktoren, insbesondere:
+
+– Psychologische Faktoren
+
+– Medizinische und physiologische Faktoren
+
+– Soziale und organisatorische Faktoren
+
+– Stress
+
+– Menschliches Versagen
+
+– Arbeitsumfeld
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Bezirkskontrolle zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.9 Befugniskurs für Nahbereichskontrolle
+
+a) Ausbildungsziele
+
+Nach dem Befugniskurs für Nahbereichskontrolle
+
+• können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Nahverkehrsbereich in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um die grundlegende Ausbildung mit dem Ergänzungskurs für Anflugkontrolle bzw. Ergänzungskurs für Bezirkskontrolle fortzusetzen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung bzw. Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung, der Befugnis Radar und der Befugnis Nahbereichskontrolle zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliches Themengebiet)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste im Nahverkehrsbereich, insbesondere:
+
+– Einweisung in die Simulationsübungen
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation, Luftfahrzeuge und Flugsicherungstechnik
+
+– Koordinationsverfahren
+
+– Kontrollverfahren
+
+– Praktische Übungen und Simulation
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Befugniskurses für Nahbereichskontrolle zwei schriftliche Leistungsnachweise mit den in diesem Kurs vermittelten Ausbildungsinhalten mit einer Dauer von jeweils 90 Minuten und zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Flugsicherungsdienste im Nahverkehrsbereich“ zu erbringen.
+
+d) Prüfung
+
+Für Erlaubnisinhaber „ Anflugkontrolle mit elektronischer Luftverkehrsdarstellung“ (Approach Control Surveillance, APS) erfolgt die Prüfung in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+Für Erlaubnisinhaber „Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung“ (Area Control Surveillance, ACS) soll die Prüfung mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.10 Erlaubniskurs für Anflug- und Nahbereichskontrolle
+
+a) Ausbildungsziele und -inhalte
+
+In diesem Kurs sind die Ausbildungsziele und -inhalte des Erlaubniskurses für Anflugkontrolle (Nr. 2.7) und des Befugniskurses für Nahbereichskontrolle (Nr. 2.9) in einem Kurs zusammengefasst.
+
+b) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Anflug- und Nahbereichskontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 120 Minuten und zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrskontrolle vermittelten Ausbildungsinhalten sowie zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen im Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflug- und Nahbereichskontrolle“ zu erbringen.
+
+c) Prüfung
+
+Die Prüfung erfolgt in drei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.11 Ergänzungskurs für Bezirkskontrolle
+
+a) Ausbildungsziele
+
+Nach dem Ergänzungskurs für Bezirkskontrolle
+
+• können die Teilnehmer in Simulationsübungen zivilen und militärischen Streckenflugverkehr in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliches Themengebiet)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle, insbesondere:
+
+– Einweisung in die Simulationsübungen
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation
+
+– Luftfahrzeuge und Flugsicherungstechnik
+
+– Koordinationsverfahren
+
+– Kontrollverfahren
+
+– Praktische Übungen und Simulation
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Ergänzungskurses für Bezirkskontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Streckenkontrolle“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung erfolgt in zwei Teilprüfungen. Eine Teilprüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.12 Ergänzungskurs für Anflugkontrolle
+
+a) Ausbildungsziele
+
+Nach dem Ergänzungskurs für Anflugkontrolle
+
+• können die Teilnehmer in Simulationsübungen anfliegenden, abfliegenden und überfliegenden zivilen und militärischen Flugverkehr im Zuständigkeitsbereich der Anflugkontrolle in seiner Gesamtheit unter Anwendung der gültigen Kontroll- und Fluginformationsverfahren sicher, geordnet und flüssig abwickeln;
+
+• können die Teilnehmer auch bei eingeschränkter Funktion der Flugsicherungssysteme den Flugverkehr sicher abwickeln;
+
+• können die Teilnehmer funktionsbezogene Kommunikation in englischer Sprache vorschriftsgemäß und situationsgerecht durchführen;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Erlaubnis Anflugkontrolle mit elektronischer Luftverkehrsdarstellung zusätzlich zur Erlaubnis Bezirkskontrolle mit elektronischer Luftverkehrsdarstellung und zur Befugnis Radar zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliches Themengebiet)
+
+Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle, insbesondere:
+
+– Einweisung in die Simulationsübungen
+
+– Luftraumordnung für den Simulationsluftraum
+
+– Funktionsspezifische Kenntnisse aus den Bereichen Flugwetterkunde, Navigation
+
+– Luftfahrzeuge und Flugsicherungstechnik
+
+– Koordinationsverfahren
+
+– Kontrollverfahren
+
+– Praktische Übungen und Simulation
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Ergänzungskurses für Anflugkontrolle drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form fortlaufender Beurteilungen in dem unter Buchstabe b aufgeführten Themengebiet „Betriebliche Kenntnisse und Verfahren zur Durchführung der Anflugkontrolle“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 55 und höchstens 70 Minuten dauern.
+
+Die Erlaubnisse Flugplatzkontrolle an Flugplätzen mit Sichtflugbetrieb (ADV), Anflugkontrolle ohne elektronische Luftverkehrsdarstellung (APP), Bezirkskontrolle ohne elektronische Luftverkehrsdarstellung (ACP) sowie die Befugnisse Präzisionsanflug mit Radar (PAR), Anflug mit Überwachungsradar (SRA), automatische bordabhängige Überwachung (ADS) und Ozeankontrolle (OCN) werden zurzeit in Deutschland nicht genutzt. Deshalb sind hierfür keine Ausbildungskurse beschrieben.
+
+### Anlage 2 — (zu § 13 Abs. 6 und 7, § 14 Abs. 1, 2 und 3) Betriebliche Ausbildung für Fluglotsen
+
+(Fundstelle: BGBl. I 2008, 1958 - 1959)
+
+1. Ausbildungsstruktur
+
+In der betrieblichen Ausbildung für Fluglotsen sind an der für den Einsatz vorgesehenen Flugsicherungsstelle mehrere Trainingsabschnitte erfolgreich zu durchlaufen. Der erste Trainingsabschnitt ist eine allgemeine Einweisung mit einem organisatorischen und einem fachlichen Teil; jeder weitere Trainingsabschnitt umfasst nach einer abschnittsbezogenen fachlichen Einweisung das praktische Training zum Erwerb der Berechtigung(en) für einen Arbeitsplatz oder eine Gruppe von Arbeitsplätzen. Die Zahl der Trainingsabschnitte hängt von der Anzahl der insgesamt erforderlichen Berechtigungen ab.
+
+Das Training in jedem Trainingsabschnitt (mit Ausnahme des ersten Abschnitts) wird grundsätzlich in drei Trainingsphasen (Start-, Mittel- und Endphase) unterteilt. Nach erfolgreichem Abschluss dieser Phasen (Erbringen aller Leistungsnachweise) wird (werden) die Berechtigungsprüfung(en) durchgeführt, soweit ein Berechtigungserwerb nicht mittels des Systems fortlaufender Beurteilungen erfolgt.
 
 2. Ausbildungsinhalte der Trainingsabschnitte, Leistungsnachweise
 
-2.1 Erster Trainingsabschnitt (Allgemeine Einweisung)a)AusbildungsinhalteOrganisatorische Inhalte, insbesondere: –Organisation der Flugsicherungsstelle–Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle–Zusammenarbeit mit anderen Firmen/Institutionen–Administrative Verfahren–Erforderliche Berechtigungen und zugehörige Arbeitsplätze–Simulations- und Selbstlerneinrichtungen–Trainingsteam und Ausbilder–TrainingsplanAbschnittsübergreifende fachliche Inhalte, insbesondere: –Örtliche Luftraumordnung–Örtliche Zuständigkeitsbereiche und Arbeitsplätze–Örtliche betriebliche Regelungen und Verfahren–Allgemeine technische Ausrüstungb)LeistungsnachweiseZum Abschluss der allgemeinen Einweisung ist ein schriftlicher Leistungsnachweis über die fachlichen Ausbildungsinhalte der allgemeinen Einweisung mit einer Dauer von mindestens 60 Minuten und höchstens 120 Minuten zu erbringen. Dieser Leistungsnachweis kann mit dem Leistungsnachweis über die fachliche Einweisung des zweiten Trainingsabschnitts nach Nummer 2.2 Buchstabe b zusammengefasst werden. Ausbildungsinhalte Organisatorische Inhalte, insbesondere: –Organisation der Flugsicherungsstelle–Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle–Zusammenarbeit mit anderen Firmen/Institutionen–Administrative Verfahren–Erforderliche Berechtigungen und zugehörige Arbeitsplätze–Simulations- und Selbstlerneinrichtungen–Trainingsteam und Ausbilder–Trainingsplan Organisation der Flugsicherungsstelle Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle Zusammenarbeit mit anderen Firmen/Institutionen Administrative Verfahren Erforderliche Berechtigungen und zugehörige Arbeitsplätze Simulations- und Selbstlerneinrichtungen Trainingsteam und Ausbilder Trainingsplan Abschnittsübergreifende fachliche Inhalte, insbesondere: –Örtliche Luftraumordnung–Örtliche Zuständigkeitsbereiche und Arbeitsplätze–Örtliche betriebliche Regelungen und Verfahren–Allgemeine technische Ausrüstung Örtliche Luftraumordnung Örtliche Zuständigkeitsbereiche und Arbeitsplätze Örtliche betriebliche Regelungen und Verfahren Allgemeine technische Ausrüstung Leistungsnachweise Zum Abschluss der allgemeinen Einweisung ist ein schriftlicher Leistungsnachweis über die fachlichen Ausbildungsinhalte der allgemeinen Einweisung mit einer Dauer von mindestens 60 Minuten und höchstens 120 Minuten zu erbringen. Dieser Leistungsnachweis kann mit dem Leistungsnachweis über die fachliche Einweisung des zweiten Trainingsabschnitts nach Nummer 2.2 Buchstabe b zusammengefasst werden.
+2.1 Erster Trainingsabschnitt (Allgemeine Einweisung)
 
-2.2 Zweiter Trainingsabschnitt/weitere Trainingsabschnittea)AusbildungsinhalteAbschnittsbezogene fachliche Einweisungsinhalte, insbesondere: –Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts–Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze–Technische Ausrüstung dieser ArbeitsplätzePraktische Trainingsinhalte:Praktische Betriebsdurchführung auf den zum Trainingsabschnitt gehörenden Arbeitsplätzen (einschließlich Training an örtlichen Simulations- und Selbstlerneinrichtungen) unter Aufsicht und Verantwortung von Ausbildern in drei Trainingsphasen (Start-, Mittel- und Endphase) mit den für jeden Arbeitsplatz und jede Trainingsphase örtlich festgelegten Ausbildungszielen und -inhalten.b)LeistungsnachweiseZum Abschluss der abschnittsbezogenen fachlichen Einweisung ist ein schriftlicher und zum Abschluss jeder Trainingsphase eines Trainingsabschnitts ein praktischer Leistungsnachweis mit einer Dauer von mindestens 60 Minuten und höchstens 120 Minuten zu erbringen. Damit umfasst der zweite und jeder eventuelle weitere Trainingsabschnitt vier Leistungsnachweise. Ausbildungsinhalte Abschnittsbezogene fachliche Einweisungsinhalte, insbesondere: –Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts–Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze–Technische Ausrüstung dieser Arbeitsplätze Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze Technische Ausrüstung dieser Arbeitsplätze Praktische Trainingsinhalte: Praktische Betriebsdurchführung auf den zum Trainingsabschnitt gehörenden Arbeitsplätzen (einschließlich Training an örtlichen Simulations- und Selbstlerneinrichtungen) unter Aufsicht und Verantwortung von Ausbildern in drei Trainingsphasen (Start-, Mittel- und Endphase) mit den für jeden Arbeitsplatz und jede Trainingsphase örtlich festgelegten Ausbildungszielen und -inhalten. Leistungsnachweise Zum Abschluss der abschnittsbezogenen fachlichen Einweisung ist ein schriftlicher und zum Abschluss jeder Trainingsphase eines Trainingsabschnitts ein praktischer Leistungsnachweis mit einer Dauer von mindestens 60 Minuten und höchstens 120 Minuten zu erbringen. Damit umfasst der zweite und jeder eventuelle weitere Trainingsabschnitt vier Leistungsnachweise.
+a) Ausbildungsinhalte
 
-3. Anforderungen an betriebliche Ausbildungspläne In den Plänen für die betriebliche Ausbildung sind unter Berücksichtigung der Nummern 1 und 2 die Verfahren, Inhalte und zeitlichen Vorgaben festzulegen, die es ermöglichen, die Verfahren der Kontrollstelle unter Aufsicht eines Ausbilders für die Ausbildung am Arbeitsplatz auf den örtlichen Zuständigkeitsbereich anzuwenden. Der genehmigte Plan umfasst die Angabe aller Bestandteile des Systems zur Beurteilung der Kompetenz einschließlich Arbeitsvorkehrungen, Beurteilung des Ausbildungsfortschritts und Prüfungen sowie Verfahren für Mitteilungen an die Aufsichtsbehörde. Die Dauer der betrieblichen Ausbildung wird im betrieblichen Ausbildungsplan festgelegt. Die Beurteilung der erforderlichen Fertigkeiten erfolgt in geeigneten Prüfungen oder mittels eines Systems fortlaufender Beurteilungen.
+Organisatorische Inhalte, insbesondere:
 
-### Anlage 3 — (zu § 10 Abs. 2, 3, 5 und 7, § 34 Abs. 4 und 6)
+– Organisation der Flugsicherungsstelle
+
+– Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle
+
+– Zusammenarbeit mit anderen Firmen/Institutionen
+
+– Administrative Verfahren
+
+– Erforderliche Berechtigungen und zugehörige Arbeitsplätze
+
+– Simulations- und Selbstlerneinrichtungen
+
+– Trainingsteam und Ausbilder
+
+– Trainingsplan
+
+Abschnittsübergreifende fachliche Inhalte, insbesondere:
+
+– Örtliche Luftraumordnung
+
+– Örtliche Zuständigkeitsbereiche und Arbeitsplätze
+
+– Örtliche betriebliche Regelungen und Verfahren
+
+– Allgemeine technische Ausrüstung
+
+b) Leistungsnachweise
+
+Zum Abschluss der allgemeinen Einweisung ist ein schriftlicher Leistungsnachweis über die fachlichen Ausbildungsinhalte der allgemeinen Einweisung mit einer Dauer von mindestens 60 Minuten und höchstens 120 Minuten zu erbringen. Dieser Leistungsnachweis kann mit dem Leistungsnachweis über die fachliche Einweisung des zweiten Trainingsabschnitts nach Nummer 2.2 Buchstabe b zusammengefasst werden.
+
+2.2 Zweiter Trainingsabschnitt/weitere Trainingsabschnitte
+
+a) Ausbildungsinhalte
+
+Abschnittsbezogene fachliche Einweisungsinhalte, insbesondere:
+
+– Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts
+
+– Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze
+
+– Technische Ausrüstung dieser Arbeitsplätze
+
+Praktische Trainingsinhalte:
+
+Praktische Betriebsdurchführung auf den zum Trainingsabschnitt gehörenden Arbeitsplätzen (einschließlich Training an örtlichen Simulations- und Selbstlerneinrichtungen) unter Aufsicht und Verantwortung von Ausbildern in drei Trainingsphasen (Start-, Mittel- und Endphase) mit den für jeden Arbeitsplatz und jede Trainingsphase örtlich festgelegten Ausbildungszielen und -inhalten.
+
+b) Leistungsnachweise
+
+Zum Abschluss der abschnittsbezogenen fachlichen Einweisung ist ein schriftlicher und zum Abschluss jeder Trainingsphase eines Trainingsabschnitts ein praktischer Leistungsnachweis mit einer Dauer von mindestens 60 Minuten und höchstens 120 Minuten zu erbringen. Damit umfasst der zweite und jeder eventuelle weitere Trainingsabschnitt vier Leistungsnachweise.
+
+3. Anforderungen an betriebliche Ausbildungspläne
+
+In den Plänen für die betriebliche Ausbildung sind unter Berücksichtigung der Nummern 1 und 2 die Verfahren, Inhalte und zeitlichen Vorgaben festzulegen, die es ermöglichen, die Verfahren der Kontrollstelle unter Aufsicht eines Ausbilders für die Ausbildung am Arbeitsplatz auf den örtlichen Zuständigkeitsbereich anzuwenden. Der genehmigte Plan umfasst die Angabe aller Bestandteile des Systems zur Beurteilung der Kompetenz einschließlich Arbeitsvorkehrungen, Beurteilung des Ausbildungsfortschritts und Prüfungen sowie Verfahren für Mitteilungen an die Aufsichtsbehörde. Die Dauer der betrieblichen Ausbildung wird im betrieblichen Ausbildungsplan festgelegt.
+
+Die Beurteilung der erforderlichen Fertigkeiten erfolgt in geeigneten Prüfungen oder mittels eines Systems fortlaufender Beurteilungen.
+
+### Anlage 3 — (zu § 10 Abs. 2, 3, 5 und 7, § 34 Abs. 4 und 6) Einstufungstabelle für Sprachkompetenz
+
+(Fundstelle: BGBl. I 2008, 1960 - 1961)
 
 Die in § 10 Abs. 2 und 3 und § 34 Abs. 4 festgelegten Anforderungen an die Sprachkompetenz gelten sowohl für den Gebrauch der Sprechgruppen als auch für den Gebrauch normaler Sprache. Zum Nachweis der Sprachkompetenz ist eine Beurteilung vorzunehmen, bei der mindestens die Kompetenzstufe 4 (Einsatzfähigkeit) in der nachfolgenden Einstufungsskala für Sprachkompetenz erreicht werden muss.
 
@@ -792,96 +1576,1011 @@ d) handhaben die sprachlichen Herausforderungen aufgrund von Komplikationen oder
 
 e) sprechen einen Dialekt oder mit einem Akzent, der in Luftfahrtkreisen verstanden wird.
 
-### Anlage 4 — (zu § 5 Abs. 2)
+Einstufungstabelle für Sprachkompetenz:
 
-1. Einzelangaben Folgende Angaben müssen in der Lizenz aufgeführt sein, wobei die mit einem Stern gekennzeichneten Angaben ins Englische zu übersetzen sind: a)*Name des erteilenden Staates oder der erteilenden Behörde (in Halbfettdruck);b)*Titel der Lizenz (in Fettdruck);c)laufende Nummer der Lizenz (in arabischen Ziffern), die von der die Lizenz erteilenden Behörde vergeben wird;d)vollständiger Name des Inhabers der Lizenz;e)Geburtsdatum;f)Staatsangehörigkeit des Inhabers;g)Unterschrift des Inhabers;h)*Bescheinigung der Gültigkeit und der Ermächtigung für den Inhaber, die mit der Lizenz verbundenen Rechte auszuüben, wobei Folgendes anzugeben ist: 1)die Erlaubnisse, Befugnisse, Sprachenvermerke, Ausbildererlaubnis und Berechtigungen,2)Datum der jeweils erstmaligen Erteilung,3)Datum des Ablaufs der jeweiligen Gültigkeitsdauer;i)Unterschrift der die Lizenz ausstellenden Person und Datum der Erteilung;j)Stempel der Aufsichtsbehörde.Der Lizenz muss ein gültiges medizinisches Tauglichkeitszeugnis beigefügt sein. *Name des erteilenden Staates oder der erteilenden Behörde (in Halbfettdruck); *Titel der Lizenz (in Fettdruck); laufende Nummer der Lizenz (in arabischen Ziffern), die von der die Lizenz erteilenden Behörde vergeben wird; vollständiger Name des Inhabers der Lizenz; Geburtsdatum; Staatsangehörigkeit des Inhabers; Unterschrift des Inhabers; *Bescheinigung der Gültigkeit und der Ermächtigung für den Inhaber, die mit der Lizenz verbundenen Rechte auszuüben, wobei Folgendes anzugeben ist: 1)die Erlaubnisse, Befugnisse, Sprachenvermerke, Ausbildererlaubnis und Berechtigungen,2)Datum der jeweils erstmaligen Erteilung,3)Datum des Ablaufs der jeweiligen Gültigkeitsdauer; die Erlaubnisse, Befugnisse, Sprachenvermerke, Ausbildererlaubnis und Berechtigungen, Datum der jeweils erstmaligen Erteilung, Datum des Ablaufs der jeweiligen Gültigkeitsdauer; Unterschrift der die Lizenz ausstellenden Person und Datum der Erteilung; Stempel der Aufsichtsbehörde.
+| Stufe | Aussprache | Struktur | Vokabular | Flüssigkeit | Verstehen | Interaktion |
+| --- | --- | --- | --- | --- | --- | --- |
+| Experten- niveau Stufe 6 | Aussprache, Betonung, Sprechrhythmus und Intonation, auch wenn sie möglicherweise von der ersten Sprache oder regionalen Varianten beeinflusst sein können, beeinträchtigen die Verständlichkeit fast nie. | Sowohl grundlegende als auch komplexe grammatische Strukturen und Satzmuster werden durchgängig gut beherrscht. | Umfang und Genauigkeit des Vokabulars sind ausreichend, um über eine Vielzahl bekannter und unbekannter Themen effektiv zu kommunizieren. Das Vokabular ist idiomatisch, nuanciert und auf das Register abgestimmt. | Kann einen längeren Redefluss natürlich und mühelos aufrechterhalten. Variiert den Redefluss zu stilistischen Zwecken, z. B. zur Hervorhebung. Verwendet spontan geeignete Diskursmarker und Binde- wörter. | Versteht in nahezu allen Zusammenhängen durchgängig richtig; auch sprachliche und kulturelle Feinheiten. | Interagiert mit Leichtigkeit in nahezu allen Situationen. Ist für verbale und nichtverbale Anzeichen sensibilisiert und reagiert angemessen darauf. |
+| Erweitertes Niveau Stufe 5 | Aussprache, Betonung, Sprechrhythmus und Intonation, auch wenn sie von der ersten Sprache oder regionalen Varianten beeinflusst sind, beeinträchtigen die Verständlichkeit selten. | Grundlegende grammatische Strukturen und Satzmuster werden durchgängig gut beherrscht. Komplexe Strukturen werden versucht, aber mit Fehlern, die manchmal den Sinn beeinträchtigen. | Umfang und Genauigkeit des Vokabulars sind ausreichend, um über gewöhnliche, konkrete und arbeitsbezogene Themen effektiv zu kommunizieren. Umschreibt durchgängig und erfolgreich. Das Vokabular ist manchmal idiomatisch. | Ist in der Lage, länger mit relativer Leichtigkeit über bekannte Themen zu sprechen, variiert den Redefluss jedoch nicht zu stilistischen Zwecken. Kann geeignete Diskursmarker oder Bindewörter verwenden. | Versteht richtig bei gewöhn- lichen, kon- kreten und arbeitsbezogenen Themen und meist richtig bei Konfrontation mit einer sprachlichen oder situationsgebundenen Komplikation oder einem unerwarteten Geschehen. Ist in der Lage, eine Reihe von Sprachvarianten (Dialekt, Akzent) oder Registern zu verstehen. | Antworten erfolgen unmittelbar und sind angemessen und informativ. Wirksame Handhabung der Sprecher-/Hörer-Beziehung. |
+| Einsatz- fähig- keit Stufe 4 | Aussprache, Betonung, Sprechrhythmus und Intonation sind von der ersten Sprache oder regionalen Varianten beeinflusst, beeinträchtigen die Verständlichkeit jedoch nur manchmal. | Grundlegende grammatische Strukturen und Satzmuster werden kreativ verwendet und in der Regel gut beherrscht. Fehler können auftreten, insbesondere unter ungewöhnlichen oder unerwarteten Umständen, beeinträchtigen den Sinn jedoch selten. | Umfang und Genauigkeit des Vokabulars sind in der Regel ausreichend, um effektiv zu gewöhnlichen, konkreten und arbeitsbezogenen Themen zu kommunizieren. Kann häufig erfolgreich umschreiben, wenn Vokabular bei ungewöhnlichen oder unerwarteten Umständen fehlt. | Produziert zusammenhängende Sprachäußerungen in angemessenem Tempo. Es kann gelegentlich zu einem Abreißen des Redeflusses beim Übergang von eingeübter oder formelhafter Rede zu spontaner Interaktion kommen, dies behindert die wirksame Kommunikation jedoch nicht. Kann beschränkten Gebrauch von Diskursmarkern oder Bindewörtern machen. Füllwörter lenken nicht ab. | Versteht überwiegend richtig bei gewöhnlichen, konkreten und arbeitsbezogenen Themen, wenn der verwendete Akzent oder die verwendete Sprachvariante für einen internationalen Nutzerkreis ausreichend verständlich ist. Bei Konfrontation mit sprachlichen oder situationsbezogenen Komplikationen oder einem unerwarteten Geschehen kann das Verständnis verlangsamt sein oder Verdeutlichungsstrategien erfordern. | Antworten erfolgen in der Regel unmittelbar und sind angemessen und informativ. Leitet den Austausch ein und erhält ihn aufrecht, auch bei Konfrontation mit unerwartetem Geschehen. Handhabt scheinbare Missverständnisse angemessen durch Überprüfung, Bestätigung oder Klärung. |
+| Unterhalb der Einsatzfähigkeit Stufe 3 | Aussprache, Betonung, Sprechrhythmus und Intonation sind von der ersten Sprache oder regionalen Varianten beeinflusst und beeinträchtigen die Verständlichkeit häufig. | Grundlegende grammatische Strukturen und Satzmuster, die mit vorhersehbaren Situationen zusammenhängen, werden nicht immer gut beherrscht. Fehler beeinträchtigen häufig den Sinn. | Umfang und Genauigkeit des Vokabulars sind häufig ausreichend für die Kommunikation über gewöhnliche, konkrete oder arbeitsbezogene Themen, der Umfang ist jedoch begrenzt und die Wortwahl häufig unangebracht. Ist häufig nicht in der Lage, erfolgreich zu umschreiben, wenn Vokabular fehlt. | Produziert zusammenhängende Sprechäußerungen, Phrasierung und Pausen sind jedoch häufig unangemessen. Zögern oder Langsamkeit bei der Sprachverarbeitung können eine wirksame Kommunikation verhindern. Füllwörter lenken manchmal ab. | Versteht häufig richtig bei gewöhnlichen, konkreten und arbeitsbezogenen Themen, wenn der verwendete Akzent oder die verwendete Sprachvariante für einen internationalen Nutzerkreis ausreichend verständlich ist. Versteht unter Umständen sprachliche oder situationsbezogene Komplikationen oder ein unerwartetes Geschehen nicht. | Antworten erfolgen manchmal unmittelbar und sind zum Teil angemessen und informativ. Kann einen Austausch zu bekannten Themen und in vorhersehbaren Situationen mit relativer Leichtigkeit einleiten und aufrechterhalten. Allgemein unzureichend bei Konfrontation mit unerwartetem Geschehen. |
+| Elementare Kenntnisse Stufe 2 | Aussprache, Betonung, Sprechrhythmus und Intonation sind stark von der ersten Sprache oder regionalen Varianten beeinflusst und beeinträchtigen in der Regel die Verständlichkeit. | Beherrscht nur begrenzt einige einfache, auswendig gelernte grammatische Strukturen und Satzmuster. | Beschränkter Umfang des Vokabulars, das nur vereinzelte Wörter und auswendig gelernte Phrasen umfasst. | Kann sehr kurze, vereinzelte, auswendig gelernte Äußerungen mit häufigen Pausen produzieren. Verwendet ablenkende Füllwörter bei der Suche nach Ausdrücken und der Artikulation weniger bekannter Wörter. | Verständnis ist auf vereinzelte, auswendig gelernte Phrasen begrenzt, wenn diese deutlich und langsam artikuliert werden. | Antwortzeiten sind langsam und häufig unangemessen. Die Interaktion ist auf einfachen Routineaustausch begrenzt. |
+| Unterhalb elementarer Kenntnisse Stufe 1 | Erreicht das elementare Niveau nicht. | Erreicht das elementare Niveau nicht. | Erreicht das elementare Niveau nicht. | Erreicht das elementare Niveau nicht. | Erreicht das elementare Niveau nicht. | Erreicht das elementare Niveau nicht. |
 
-2. Material Es ist Papier bester Qualität oder ein anderes geeignetes Material zu verwenden, und die in Nummer 1 genannten Angaben müssen darauf deutlich zu erkennen sein.
+### Anlage 4 — (zu § 5 Abs. 2) Anforderungen an Lizenzscheine
 
-3. Farbe Der Lizenzschein für Fluglotsen ist gelb.
+(Fundstelle: BGBl. I 2008, 1962)
 
-### Anlage 5 — (zu § 33 Abs. 1 und 3, § 34 Abs. 3, § 35 Abs. 3)
+1. Einzelangaben
 
-1. Abfolge der Ausbildungskurse In der grundlegenden Ausbildung für Flugsicherungsbetriebspersonal in den Verwendungsbereichen nach § 1 Nr. 2 sind jeweils folgende Ausbildungskurse in der nachfolgend angegebenen Reihenfolge erfolgreich zu durchlaufen: a)im Verwendungsbereich Flugdatenbearbeitung in der Flugverkehrskontrolle: –Grundkurs für Flugverkehrsmanagement-Spezialisten,–Erlaubniskurs für Flugdatenbearbeitung;für den Erwerb der Berechtigung Platzkoordination zusätzlich: –Ergänzungskurs für Platzkoordination;b)im Verwendungsbereich Fluginformationsdienst: –Grundkurs für Flugverkehrsmanagement-Spezialisten,–Erlaubniskurs für Fluginformationsdienst;c)im Verwendungsbereich Flugberatung: –Grundkurs für Flugverkehrsmanagement-Spezialisten,–Erlaubniskurs für Flugberatung. im Verwendungsbereich Flugdatenbearbeitung in der Flugverkehrskontrolle: –Grundkurs für Flugverkehrsmanagement-Spezialisten,–Erlaubniskurs für Flugdatenbearbeitung; Grundkurs für Flugverkehrsmanagement-Spezialisten, Erlaubniskurs für Flugdatenbearbeitung; für den Erwerb der Berechtigung Platzkoordination zusätzlich: –Ergänzungskurs für Platzkoordination; Ergänzungskurs für Platzkoordination; im Verwendungsbereich Fluginformationsdienst: –Grundkurs für Flugverkehrsmanagement-Spezialisten,–Erlaubniskurs für Fluginformationsdienst; Grundkurs für Flugverkehrsmanagement-Spezialisten, Erlaubniskurs für Fluginformationsdienst; im Verwendungsbereich Flugberatung: –Grundkurs für Flugverkehrsmanagement-Spezialisten,–Erlaubniskurs für Flugberatung. Grundkurs für Flugverkehrsmanagement-Spezialisten, Erlaubniskurs für Flugberatung.
+Folgende Angaben müssen in der Lizenz aufgeführt sein, wobei die mit einem Stern gekennzeichneten Angaben ins Englische zu übersetzen sind:
+
+a) *Name des erteilenden Staates oder der erteilenden Behörde (in Halbfettdruck);
+
+b) *Titel der Lizenz (in Fettdruck);
+
+c) laufende Nummer der Lizenz (in arabischen Ziffern), die von der die Lizenz erteilenden Behörde vergeben wird;
+
+d) vollständiger Name des Inhabers der Lizenz;
+
+e) Geburtsdatum;
+
+f) Staatsangehörigkeit des Inhabers;
+
+g) Unterschrift des Inhabers;
+
+h) *Bescheinigung der Gültigkeit und der Ermächtigung für den Inhaber, die mit der Lizenz verbundenen Rechte auszuüben, wobei Folgendes anzugeben ist:
+
+1) die Erlaubnisse, Befugnisse, Sprachenvermerke, Ausbildererlaubnis und Berechtigungen,
+
+2) Datum der jeweils erstmaligen Erteilung,
+
+3) Datum des Ablaufs der jeweiligen Gültigkeitsdauer;
+
+i) Unterschrift der die Lizenz ausstellenden Person und Datum der Erteilung;
+
+j) Stempel der Aufsichtsbehörde.
+
+Der Lizenz muss ein gültiges medizinisches Tauglichkeitszeugnis beigefügt sein.
+
+2. Material
+
+Es ist Papier bester Qualität oder ein anderes geeignetes Material zu verwenden, und die in Nummer 1 genannten Angaben müssen darauf deutlich zu erkennen sein.
+
+3. Farbe
+
+Der Lizenzschein für Fluglotsen ist gelb.
+
+### Anlage 5 — (zu § 33 Abs. 1 und 3, § 34 Abs. 3, § 35 Abs. 3) Grundlegende Ausbildung für Flugsicherungsbetriebspersonal nach § 1 Nr. 2
+
+(Fundstelle: BGBl. I 2008, 1963 - 1968)
+
+1. Abfolge der Ausbildungskurse
+
+In der grundlegenden Ausbildung für Flugsicherungsbetriebspersonal in den Verwendungsbereichen nach § 1 Nr. 2 sind jeweils folgende Ausbildungskurse in der nachfolgend angegebenen Reihenfolge erfolgreich zu durchlaufen:
+
+a) im Verwendungsbereich Flugdatenbearbeitung in der Flugverkehrskontrolle:
+
+– Grundkurs für Flugverkehrsmanagement-Spezialisten,
+
+– Erlaubniskurs für Flugdatenbearbeitung;
+
+für den Erwerb der Berechtigung Platzkoordination zusätzlich:
+
+– Ergänzungskurs für Platzkoordination;
+
+b) im Verwendungsbereich Fluginformationsdienst:
+
+– Grundkurs für Flugverkehrsmanagement-Spezialisten,
+
+– Erlaubniskurs für Fluginformationsdienst;
+
+c) im Verwendungsbereich Flugberatung:
+
+– Grundkurs für Flugverkehrsmanagement-Spezialisten,
+
+– Erlaubniskurs für Flugberatung.
 
 2. Ausbildungsziele, Ausbildungsinhalte, Leistungsnachweise, Nachweis der Sprachkompetenz
 
-2.1 Grundkurs für Flugverkehrsmanagement-Spezialistena)AusbildungszieleNach dem Grundkurs für Flugverkehrsmanagement-Spezialisten •verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Organisation, Funktionen und Verfahren der Flugsicherungsdienste;•besitzen die Teilnehmer ein grundsätzliches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln und deren grundlegende Anforderungen an die Flugsicherung;•kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben;•verfügen die Teilnehmer über Grundkenntnisse in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrsmanagement-Spezialisten zu beginnen: –Erlaubniskurs für Flugdatenbearbeitung,–Erlaubniskurs für Fluginformationsdienst,–Erlaubniskurs für Flugberatung.b)Ausbildungsinhalte (Wesentliche Themengebiete)Einführung in den Grundkurs für Flugverkehrsmanagement-Spezialisten, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–LeistungsbeurteilungenEinführung in das Flugsicherungsunternehmen DFS, insbesondere: –Aufgaben und Organisation der DFS–Personal–Rechtliche Grundlagen der TätigkeitMenschliche Faktoren, insbesondere: –Menschliche Leistung–Fehler und Versagen–Kommunikation–ArbeitsumfeldLuftrecht, insbesondere: –Nationale und internationale Organisationen–Nationales und internationales Luftrecht–SicherheitsmanagementFlugsicherungsbetriebsverfahren, insbesondere: –Flugverkehrskontrolldienst–Fluginformationsdienst–Flugalarmdienst–Flugberatungsdienst–VerkehrsflussregelungWetterkunde, insbesondere: –Erdatmosphäre–Wettererscheinungen–Wetterinformationen–WettermeldungenNavigation, insbesondere: –Erde–Luftfahrtkarten–Grundlagen der Navigation–NavigationsverfahrenLuftfahrzeuge und Luftfahrtkunde, insbesondere: –Grundprinzipien des Fliegens–Luftfahrzeugkategorien–LuftfahrzeugdatenTechnische Flugsicherungssysteme, insbesondere: –Funk- und Kommunikationssysteme–Einführung in die elektronische Luftverkehrsdarstellung–Datenverarbeitungs- und -übertragungssystemeFlugfunkdienst, insbesondere: –Grundlagen–SprechgruppenLuftfahrtenglisch, insbesondere: –Grammatik–Luftfahrtspezifisches Vokabular–Praktische AnwendungenPraktische Flugdatenbearbeitung, insbesondere: –Flugpläne–Flugverkehrskontrollmeldungen–Nachrichten für Luftfahrer–Flugverlaufsdaten–AutomatisierungBetriebliches Umfeldc)LeistungsnachweiseDie Kursteilnehmer haben während des Grundkurses für Flugverkehrsmanagement-Spezialisten einen mündlichen Leistungsnachweis mit einer Dauer von mindestens 15, höchstens 20 Minuten im Themengebiet „Luftfahrtenglisch“ und drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 180 Minuten in den weiteren unter Buchstabe b aufgeführten Themengebieten zu erbringen. Ausbildungsziele Nach dem Grundkurs für Flugverkehrsmanagement-Spezialisten •verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Organisation, Funktionen und Verfahren der Flugsicherungsdienste;•besitzen die Teilnehmer ein grundsätzliches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln und deren grundlegende Anforderungen an die Flugsicherung;•kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben;•verfügen die Teilnehmer über Grundkenntnisse in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrsmanagement-Spezialisten zu beginnen: –Erlaubniskurs für Flugdatenbearbeitung,–Erlaubniskurs für Fluginformationsdienst,–Erlaubniskurs für Flugberatung. verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Organisation, Funktionen und Verfahren der Flugsicherungsdienste; besitzen die Teilnehmer ein grundsätzliches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln und deren grundlegende Anforderungen an die Flugsicherung; kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben; verfügen die Teilnehmer über Grundkenntnisse in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrsmanagement-Spezialisten zu beginnen: –Erlaubniskurs für Flugdatenbearbeitung,–Erlaubniskurs für Fluginformationsdienst,–Erlaubniskurs für Flugberatung. Erlaubniskurs für Flugdatenbearbeitung, Erlaubniskurs für Fluginformationsdienst, Erlaubniskurs für Flugberatung. Ausbildungsinhalte (Wesentliche Themengebiete) Einführung in den Grundkurs für Flugverkehrsmanagement-Spezialisten, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–Leistungsbeurteilungen Kursmanagement und -verwaltung Kursinhalte Leistungsbeurteilungen Einführung in das Flugsicherungsunternehmen DFS, insbesondere: –Aufgaben und Organisation der DFS–Personal–Rechtliche Grundlagen der Tätigkeit Aufgaben und Organisation der DFS Personal Rechtliche Grundlagen der Tätigkeit Menschliche Faktoren, insbesondere: –Menschliche Leistung–Fehler und Versagen–Kommunikation–Arbeitsumfeld Menschliche Leistung Fehler und Versagen Kommunikation Arbeitsumfeld Luftrecht, insbesondere: –Nationale und internationale Organisationen–Nationales und internationales Luftrecht–Sicherheitsmanagement Nationale und internationale Organisationen Nationales und internationales Luftrecht Sicherheitsmanagement Flugsicherungsbetriebsverfahren, insbesondere: –Flugverkehrskontrolldienst–Fluginformationsdienst–Flugalarmdienst–Flugberatungsdienst–Verkehrsflussregelung Flugverkehrskontrolldienst Fluginformationsdienst Flugalarmdienst Flugberatungsdienst Verkehrsflussregelung Wetterkunde, insbesondere: –Erdatmosphäre–Wettererscheinungen–Wetterinformationen–Wettermeldungen Erdatmosphäre Wettererscheinungen Wetterinformationen Wettermeldungen Navigation, insbesondere: –Erde–Luftfahrtkarten–Grundlagen der Navigation–Navigationsverfahren Erde Luftfahrtkarten Grundlagen der Navigation Navigationsverfahren Luftfahrzeuge und Luftfahrtkunde, insbesondere: –Grundprinzipien des Fliegens–Luftfahrzeugkategorien–Luftfahrzeugdaten Grundprinzipien des Fliegens Luftfahrzeugkategorien Luftfahrzeugdaten Technische Flugsicherungssysteme, insbesondere: –Funk- und Kommunikationssysteme–Einführung in die elektronische Luftverkehrsdarstellung–Datenverarbeitungs- und -übertragungssysteme Funk- und Kommunikationssysteme Einführung in die elektronische Luftverkehrsdarstellung Datenverarbeitungs- und -übertragungssysteme Flugfunkdienst, insbesondere: –Grundlagen–Sprechgruppen Grundlagen Sprechgruppen Luftfahrtenglisch, insbesondere: –Grammatik–Luftfahrtspezifisches Vokabular–Praktische Anwendungen Grammatik Luftfahrtspezifisches Vokabular Praktische Anwendungen Praktische Flugdatenbearbeitung, insbesondere: –Flugpläne–Flugverkehrskontrollmeldungen–Nachrichten für Luftfahrer–Flugverlaufsdaten–Automatisierung Flugpläne Flugverkehrskontrollmeldungen Nachrichten für Luftfahrer Flugverlaufsdaten Automatisierung Betriebliches Umfeld Leistungsnachweise Die Kursteilnehmer haben während des Grundkurses für Flugverkehrsmanagement-Spezialisten einen mündlichen Leistungsnachweis mit einer Dauer von mindestens 15, höchstens 20 Minuten im Themengebiet „Luftfahrtenglisch“ und drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 180 Minuten in den weiteren unter Buchstabe b aufgeführten Themengebieten zu erbringen.
+2.1 Grundkurs für Flugverkehrsmanagement-Spezialisten
 
-2.2 Erlaubniskurs für Flugdatenbearbeitunga)AusbildungszieleNach dem Erlaubniskurs für Flugdatenbearbeitung •verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit den im Flugsicherungsunternehmen verwendeten Flugdatenverarbeitungssystemen und können Flugplan- und Flugverlaufsdaten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren;•besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugdatenbearbeitung zu beginnen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Einführung in den Erlaubniskurs für Flugdatenbearbeitung, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–LeistungsbeurteilungenMenschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–ArbeitsumfeldBetriebsverfahren in der Flugdatenbearbeitung, insbesondere: –Regelungen zur Flugdatenbearbeitung–Betriebsanweisungen für Arbeitsplätze der Flugdatenbearbeitung–Flugverkehrsmanagement–Datenmanagement–Automatisierte Datenverarbeitungssysteme–Technische Komponenten und Funktionalitäten–Kommunikationssysteme–Sprechverfahren in der FlugdatenbearbeitungPraktische Flugdatenbearbeitung, insbesondere: –Fertigkeiten in der Flugdatenbearbeitung–Umgang mit Systemen am Arbeitsplatz der Flugdatenbearbeitung–Flugdatenbearbeitung in außergewöhnlichen Situationenc)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Flugdatenbearbeitung zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet „Praktische Flugdatenbearbeitung“ zu erbringen.d)PrüfungDie Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Erlaubniskurs für Flugdatenbearbeitung •verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit den im Flugsicherungsunternehmen verwendeten Flugdatenverarbeitungssystemen und können Flugplan- und Flugverlaufsdaten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren;•besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugdatenbearbeitung zu beginnen. verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit den im Flugsicherungsunternehmen verwendeten Flugdatenverarbeitungssystemen und können Flugplan- und Flugverlaufsdaten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren; besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugdatenbearbeitung zu beginnen. Ausbildungsinhalte (Wesentliche Themengebiete) Einführung in den Erlaubniskurs für Flugdatenbearbeitung, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–Leistungsbeurteilungen Kursmanagement und -verwaltung Kursinhalte Leistungsbeurteilungen Menschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeld Psychologische Faktoren Medizinische und physiologische Faktoren Soziale und organisatorische Faktoren Stress Menschliches Versagen Arbeitsumfeld Betriebsverfahren in der Flugdatenbearbeitung, insbesondere: –Regelungen zur Flugdatenbearbeitung–Betriebsanweisungen für Arbeitsplätze der Flugdatenbearbeitung–Flugverkehrsmanagement–Datenmanagement–Automatisierte Datenverarbeitungssysteme–Technische Komponenten und Funktionalitäten–Kommunikationssysteme–Sprechverfahren in der Flugdatenbearbeitung Regelungen zur Flugdatenbearbeitung Betriebsanweisungen für Arbeitsplätze der Flugdatenbearbeitung Flugverkehrsmanagement Datenmanagement Automatisierte Datenverarbeitungssysteme Technische Komponenten und Funktionalitäten Kommunikationssysteme Sprechverfahren in der Flugdatenbearbeitung Praktische Flugdatenbearbeitung, insbesondere: –Fertigkeiten in der Flugdatenbearbeitung–Umgang mit Systemen am Arbeitsplatz der Flugdatenbearbeitung–Flugdatenbearbeitung in außergewöhnlichen Situationen Fertigkeiten in der Flugdatenbearbeitung Umgang mit Systemen am Arbeitsplatz der Flugdatenbearbeitung Flugdatenbearbeitung in außergewöhnlichen Situationen Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Flugdatenbearbeitung zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet „Praktische Flugdatenbearbeitung“ zu erbringen. Prüfung Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+a) Ausbildungsziele
 
-2.3 Erlaubniskurs für Fluginformationsdiensta)AusbildungszieleNach dem Erlaubniskurs für Fluginformationsdienst •verfügen die Teilnehmer über die für die Ausübung des Fluginformationsdienstes mit und ohne Radar notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens;•entspricht die englische Sprachkompetenz den Anforderungen nach § 34 Abs. 4 und ermöglicht damit die vorschriftsgemäße und funktionsbezogene Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Fluginformationsdienst zu beginnen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Einführung in den Erlaubniskurs für Fluginformationsdienst, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–LeistungsbeurteilungenMenschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–ArbeitsumfeldBetriebsverfahren im Fluginformationsdienst, insbesondere: –Regelungen für den Fluginformationsdienst–Betriebsanweisungen für Arbeitsplätze des Fluginformationsdienstes–Flugverkehrsmanagement–Luftraumordnung–Kommunikationsverfahren–Verfahren bei NotfällenFlugwetterkunde, insbesondere: –Gefährliche WettererscheinungenTechnische Flugsicherungssysteme, insbesondere: –Elektronische Luftverkehrsdarstellung–SprachvermittlungssystemeFlugfunkdienst, insbesondere: –Sprechgruppen im Fluginformationsdienst–Praktische DurchführungLuftfahrtenglisch, insbesondere: –Luftfahrtspezifisches Vokabular–Praktische AnwendungenPraktischer Fluginformationsdienst ohne Radar, insbesondere: –Allgemeine Informationen–Gezielte Informationen im Einzelfall–Verkehrsinformationen–Entgegennahme und Weiterleitung von Meldungen–Anwendung der Sprechfunkverfahren–Verhalten bei NotfällenPraktischer Fluginformationsdienst mit Radar, insbesondere: –Identifizierung–Radarüberwachung–Navigatorische Unterstützung–Informationen/Verfahren bei Kollisionsgefahr–Anwendung der Sprechfunkverfahren–Verhalten bei Notfällenc)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Fluginformationsdienst zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in den unter Buchstabe b aufgeführten Themengebieten „Praktischer Fluginformationsdienst ohne Radar“ und „Praktischer Fluginformationsdienst mit Radar“ zu erbringen.d)Nachweis der SprachkompetenzZum Nachweis der englischen und, soweit erforderlich, deutschen Sprachkompetenz ist während des Erlaubniskurses für Fluginformationsdienst ein mündlicher Leistungsnachweis zu erbringen.Am Ende des Erlaubniskurses für Fluginformationsdienst wird die Sprachkompetenz des Kursteilnehmers entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft.e)PrüfungDie Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Erlaubniskurs für Fluginformationsdienst •verfügen die Teilnehmer über die für die Ausübung des Fluginformationsdienstes mit und ohne Radar notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens;•entspricht die englische Sprachkompetenz den Anforderungen nach § 34 Abs. 4 und ermöglicht damit die vorschriftsgemäße und funktionsbezogene Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Fluginformationsdienst zu beginnen. verfügen die Teilnehmer über die für die Ausübung des Fluginformationsdienstes mit und ohne Radar notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens; entspricht die englische Sprachkompetenz den Anforderungen nach § 34 Abs. 4 und ermöglicht damit die vorschriftsgemäße und funktionsbezogene Kommunikation; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Fluginformationsdienst zu beginnen. Ausbildungsinhalte (Wesentliche Themengebiete) Einführung in den Erlaubniskurs für Fluginformationsdienst, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–Leistungsbeurteilungen Kursmanagement und -verwaltung Kursinhalte Leistungsbeurteilungen Menschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeld Psychologische Faktoren Medizinische und physiologische Faktoren Soziale und organisatorische Faktoren Stress Menschliches Versagen Arbeitsumfeld Betriebsverfahren im Fluginformationsdienst, insbesondere: –Regelungen für den Fluginformationsdienst–Betriebsanweisungen für Arbeitsplätze des Fluginformationsdienstes–Flugverkehrsmanagement–Luftraumordnung–Kommunikationsverfahren–Verfahren bei Notfällen Regelungen für den Fluginformationsdienst Betriebsanweisungen für Arbeitsplätze des Fluginformationsdienstes Flugverkehrsmanagement Luftraumordnung Kommunikationsverfahren Verfahren bei Notfällen Flugwetterkunde, insbesondere: –Gefährliche Wettererscheinungen Gefährliche Wettererscheinungen Technische Flugsicherungssysteme, insbesondere: –Elektronische Luftverkehrsdarstellung–Sprachvermittlungssysteme Elektronische Luftverkehrsdarstellung Sprachvermittlungssysteme Flugfunkdienst, insbesondere: –Sprechgruppen im Fluginformationsdienst–Praktische Durchführung Sprechgruppen im Fluginformationsdienst Praktische Durchführung Luftfahrtenglisch, insbesondere: –Luftfahrtspezifisches Vokabular–Praktische Anwendungen Luftfahrtspezifisches Vokabular Praktische Anwendungen Praktischer Fluginformationsdienst ohne Radar, insbesondere: –Allgemeine Informationen–Gezielte Informationen im Einzelfall–Verkehrsinformationen–Entgegennahme und Weiterleitung von Meldungen–Anwendung der Sprechfunkverfahren–Verhalten bei Notfällen Allgemeine Informationen Gezielte Informationen im Einzelfall Verkehrsinformationen Entgegennahme und Weiterleitung von Meldungen Anwendung der Sprechfunkverfahren Verhalten bei Notfällen Praktischer Fluginformationsdienst mit Radar, insbesondere: –Identifizierung–Radarüberwachung–Navigatorische Unterstützung–Informationen/Verfahren bei Kollisionsgefahr–Anwendung der Sprechfunkverfahren–Verhalten bei Notfällen Identifizierung Radarüberwachung Navigatorische Unterstützung Informationen/Verfahren bei Kollisionsgefahr Anwendung der Sprechfunkverfahren Verhalten bei Notfällen Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Fluginformationsdienst zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in den unter Buchstabe b aufgeführten Themengebieten „Praktischer Fluginformationsdienst ohne Radar“ und „Praktischer Fluginformationsdienst mit Radar“ zu erbringen. Nachweis der Sprachkompetenz Zum Nachweis der englischen und, soweit erforderlich, deutschen Sprachkompetenz ist während des Erlaubniskurses für Fluginformationsdienst ein mündlicher Leistungsnachweis zu erbringen. Am Ende des Erlaubniskurses für Fluginformationsdienst wird die Sprachkompetenz des Kursteilnehmers entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft. Prüfung Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+Nach dem Grundkurs für Flugverkehrsmanagement-Spezialisten
 
-2.4 Erlaubniskurs für Flugberatunga)AusbildungszieleNach dem Erlaubniskurs für Flugberatung •verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit Flugplanverarbeitungs- und NOTAM-Datenbanksystemen und können Flugplan- und NOTAM-Daten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren;•besitzen die Teilnehmer die notwendigen Fähigkeiten zur Ausübung funktionsbezogener Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugberatung zu beginnen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Einführung in den Erlaubniskurs für Flugberatung, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–LeistungsbeurteilungenMenschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–ArbeitsumfeldBetriebsverfahren in der Flugberatung, insbesondere: –Regelungen zur Flugberatung–Betriebsanweisungen für Arbeitsplätze der Flugberatung–Flugverkehrsmanagement–Datenmanagement–Automatisierte Datenverarbeitungssysteme–Kommunikationssysteme–Kenntnisse im Meldungsdialog mit FlugplanverarbeitungssystemenFlugplanbearbeitung, insbesondere: –Kenntnisse und Umsetzung nationaler und internationaler AnforderungenNOTAM, insbesondere: –Kenntnisse über internationale Anforderungen an NOTAM–Nationale Anforderungen für die Herausgabe deutscher NOTAM–NOTAM-BearbeitungPraktische Flugberatung, insbesondere: –Fertigkeiten in der Flugberatung–Umgang mit Systemen am Arbeitsplatz der Flugberatungc)LeistungsnachweiseDie Kursteilnehmer haben während des Erlaubniskurses für Flugberatung zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet „Praktische Flugberatung“ zu erbringen.d)PrüfungDie Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Erlaubniskurs für Flugberatung •verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit Flugplanverarbeitungs- und NOTAM-Datenbanksystemen und können Flugplan- und NOTAM-Daten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren;•besitzen die Teilnehmer die notwendigen Fähigkeiten zur Ausübung funktionsbezogener Kommunikation;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugberatung zu beginnen. verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit Flugplanverarbeitungs- und NOTAM-Datenbanksystemen und können Flugplan- und NOTAM-Daten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren; besitzen die Teilnehmer die notwendigen Fähigkeiten zur Ausübung funktionsbezogener Kommunikation; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugberatung zu beginnen. Ausbildungsinhalte (Wesentliche Themengebiete) Einführung in den Erlaubniskurs für Flugberatung, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–Leistungsbeurteilungen Kursmanagement und -verwaltung Kursinhalte Leistungsbeurteilungen Menschliche Faktoren, insbesondere: –Psychologische Faktoren–Medizinische und physiologische Faktoren–Soziale und organisatorische Faktoren–Stress–Menschliches Versagen–Arbeitsumfeld Psychologische Faktoren Medizinische und physiologische Faktoren Soziale und organisatorische Faktoren Stress Menschliches Versagen Arbeitsumfeld Betriebsverfahren in der Flugberatung, insbesondere: –Regelungen zur Flugberatung–Betriebsanweisungen für Arbeitsplätze der Flugberatung–Flugverkehrsmanagement–Datenmanagement–Automatisierte Datenverarbeitungssysteme–Kommunikationssysteme–Kenntnisse im Meldungsdialog mit Flugplanverarbeitungssystemen Regelungen zur Flugberatung Betriebsanweisungen für Arbeitsplätze der Flugberatung Flugverkehrsmanagement Datenmanagement Automatisierte Datenverarbeitungssysteme Kommunikationssysteme Kenntnisse im Meldungsdialog mit Flugplanverarbeitungssystemen Flugplanbearbeitung, insbesondere: –Kenntnisse und Umsetzung nationaler und internationaler Anforderungen Kenntnisse und Umsetzung nationaler und internationaler Anforderungen NOTAM, insbesondere: –Kenntnisse über internationale Anforderungen an NOTAM–Nationale Anforderungen für die Herausgabe deutscher NOTAM–NOTAM-Bearbeitung Kenntnisse über internationale Anforderungen an NOTAM Nationale Anforderungen für die Herausgabe deutscher NOTAM NOTAM-Bearbeitung Praktische Flugberatung, insbesondere: –Fertigkeiten in der Flugberatung–Umgang mit Systemen am Arbeitsplatz der Flugberatung Fertigkeiten in der Flugberatung Umgang mit Systemen am Arbeitsplatz der Flugberatung Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für Flugberatung zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet „Praktische Flugberatung“ zu erbringen. Prüfung Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+• verstehen die Teilnehmer die grundsätzlichen Anforderungen an die Organisation, Funktionen und Verfahren der Flugsicherungsdienste;
 
-2.5 Ergänzungskurs für Platzkoordination Zum Erwerb der Berechtigung für den Arbeitsplatz Platzkoordination im Rahmen der Erlaubnis für den Verwendungsbereich Flugdatenbearbeitung ist vor Beginn der betrieblichen Ausbildung auf diesem Arbeitsplatz der Ergänzungskurs für Platzkoordination erfolgreich zu durchlaufen, das Allgemeine Sprechfunkzeugnis für den Flugfunkdienst (AZF) zu erwerben und die englische Sprachkompetenz nachzuweisen. a)AusbildungszieleNach dem Ergänzungskurs für Platzkoordination •verfügen die Teilnehmer über die für die Ausübung der Platzkoordination notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens;•besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation auf diesem Arbeitsplatz;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Berechtigung Platzkoordination zu beginnen.b)Ausbildungsinhalte (Wesentliche Themengebiete)Einführung in den Ergänzungskurs für Platzkoordination, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–LeistungsbeurteilungenBetriebsverfahren in der Platzkoordination, insbesondere: –Anlassverfahren–Streckenfreigabe–Koordination von Flug- und Flugplandaten–KommunikationsverfahrenTechnische Flugsicherungssysteme, insbesondere: –Integrierte Flugplanverarbeitung–SprachvermittlungssystemeFlugfunkdienst, insbesondere: –Sprechgruppen in der Platzkoordination–Praktische DurchführungNavigation, insbesondere: –Instrumenten-AbflugverfahrenPraktische Platzkoordination, insbesondere: –Anlasserlaubnis–Streckenfreigabe–Übermittlung abflugrelevanter Informationen–Erstellen einer Anlass-Sequenz–Anwendung der Sprechfunkverfahrenc)LeistungsnachweiseDie Kursteilnehmer haben während des Ergänzungskurses für Platzkoordination einen schriftlichen Leistungsnachweis mit einer Dauer von 90 Minuten in den unter Buchstabe b aufgeführten Themengebieten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung im Themengebiet „Praktische Platzkoordination“ zu erbringen.d)Nachweis der SprachkompetenzDie englische Sprachkompetenz wird entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft.e)PrüfungDie Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern. Ausbildungsziele Nach dem Ergänzungskurs für Platzkoordination •verfügen die Teilnehmer über die für die Ausübung der Platzkoordination notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens;•besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation auf diesem Arbeitsplatz;•verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Berechtigung Platzkoordination zu beginnen. verfügen die Teilnehmer über die für die Ausübung der Platzkoordination notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens; besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation auf diesem Arbeitsplatz; verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Berechtigung Platzkoordination zu beginnen. Ausbildungsinhalte (Wesentliche Themengebiete) Einführung in den Ergänzungskurs für Platzkoordination, insbesondere: –Kursmanagement und -verwaltung–Kursinhalte–Leistungsbeurteilungen Kursmanagement und -verwaltung Kursinhalte Leistungsbeurteilungen Betriebsverfahren in der Platzkoordination, insbesondere: –Anlassverfahren–Streckenfreigabe–Koordination von Flug- und Flugplandaten–Kommunikationsverfahren Anlassverfahren Streckenfreigabe Koordination von Flug- und Flugplandaten Kommunikationsverfahren Technische Flugsicherungssysteme, insbesondere: –Integrierte Flugplanverarbeitung–Sprachvermittlungssysteme Integrierte Flugplanverarbeitung Sprachvermittlungssysteme Flugfunkdienst, insbesondere: –Sprechgruppen in der Platzkoordination–Praktische Durchführung Sprechgruppen in der Platzkoordination Praktische Durchführung Navigation, insbesondere: –Instrumenten-Abflugverfahren Instrumenten-Abflugverfahren Praktische Platzkoordination, insbesondere: –Anlasserlaubnis–Streckenfreigabe–Übermittlung abflugrelevanter Informationen–Erstellen einer Anlass-Sequenz–Anwendung der Sprechfunkverfahren Anlasserlaubnis Streckenfreigabe Übermittlung abflugrelevanter Informationen Erstellen einer Anlass-Sequenz Anwendung der Sprechfunkverfahren Leistungsnachweise Die Kursteilnehmer haben während des Ergänzungskurses für Platzkoordination einen schriftlichen Leistungsnachweis mit einer Dauer von 90 Minuten in den unter Buchstabe b aufgeführten Themengebieten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung im Themengebiet „Praktische Platzkoordination“ zu erbringen. Nachweis der Sprachkompetenz Die englische Sprachkompetenz wird entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft. Prüfung Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+• besitzen die Teilnehmer ein grundsätzliches Verständnis für Flüge nach Sicht- und Instrumentenflugregeln und deren grundlegende Anforderungen an die Flugsicherung;
 
-### Anlage 6 — (zu § 33 Abs. 3, § 34 Abs. 3, § 35 Abs. 3)
+• kennen die Teilnehmer nationale und internationale Luftfahrtorganisationen und können deren Aufgaben allgemein beschreiben;
 
-a) Ausbildungsziel Im Erlaubniskurs für flugsicherungstechnisches Personal werden aufbauend auf dem erfolgreich abgeschlossenen Ingenieurstudium bzw. der erfolgreich abgeschlossenen Techniker- oder Berufsausbildung dem Erlaubnispflichtigen die für die betriebliche Ausbildung in der Inbetriebhaltung flugsicherungstechnischer Einrichtungen erforderlichen Grundlagenkenntnisse der Flugsicherung vermittelt.
+• verfügen die Teilnehmer über Grundkenntnisse in deutscher und englischer Luftfahrtterminologie und in Sprechfunkverfahren für den Flugfunkdienst;
 
-b) Ausbildungsinhalte (Lehrfächer und wesentliche Themengebiete) Rechtsgrundlagen, Organisation und Betriebsdurchführung, insbesondere: –Recht und Verwaltungshandeln–Luftverkehrsverwaltung–Aufgaben, Organisation und Personal des Flugsicherungsunternehmens–Aufgaben und Organisation der flugsicherungstechnischen Inbetriebhaltung–Aufgaben und Organisation der Flugsicherungsbetriebsdienste Recht und Verwaltungshandeln Luftverkehrsverwaltung Aufgaben, Organisation und Personal des Flugsicherungsunternehmens Aufgaben und Organisation der flugsicherungstechnischen Inbetriebhaltung Aufgaben und Organisation der Flugsicherungsbetriebsdienste Technisches Englisch Technische Grundlagen der Datenverarbeitung (Hardware), insbesondere: –Struktur und Aufgaben aktueller Rechnersysteme Struktur und Aufgaben aktueller Rechnersysteme Technische Grundlagen der Datenverarbeitung (Software), insbesondere: –Struktur und Funktion von Programmiersprachen–Struktur und Funktion von Betriebssystemen–Struktur und Funktion von Anwenderprogrammen und Datenbanken Struktur und Funktion von Programmiersprachen Struktur und Funktion von Betriebssystemen Struktur und Funktion von Anwenderprogrammen und Datenbanken Technische Grundlagen der Datenübertragungstechnik, insbesondere: –Netzwerke–Hardware-Komponenten–Protokolle Netzwerke Hardware-Komponenten Protokolle Technische Grundlagen der Sende- und Empfangstechnik, insbesondere: –Struktur und Funktion von Funksprechsystemen Struktur und Funktion von Funksprechsystemen Technische Grundlagen der Sprachübertragungs- und Vermittlungstechnik, insbesondere: –Übertragungstechniken und -verfahren–Prinzipielle Funktion der analogen und digitalen Sprachvermittlung–Sprachübertragungsnetze Übertragungstechniken und -verfahren Prinzipielle Funktion der analogen und digitalen Sprachvermittlung Sprachübertragungsnetze Technische Grundlagen der Navigationstechnik, insbesondere: –Begriffe der Navigation–Navigationssysteme, -verfahren und Einsatz–Avionik und Flugvermessung Begriffe der Navigation Navigationssysteme, -verfahren und Einsatz Avionik und Flugvermessung Technische Grundlagen der Radartechnik, insbesondere: –Begriffe und Definitionen–Zielaufbereitung–Entfernungs- und Azimutmessung–Primär- und Sekundärradarverfahren–Radardatenaufbereitung und -übertragung Begriffe und Definitionen Zielaufbereitung Entfernungs- und Azimutmessung Primär- und Sekundärradarverfahren Radardatenaufbereitung und -übertragung Technische Grundlagen der Flugsicherungssysteme, insbesondere: –Funktion, Arbeitsweise, Zusammenhänge und Bedeutung von Flugsicherungssystemen Funktion, Arbeitsweise, Zusammenhänge und Bedeutung von Flugsicherungssystemen Betriebliches Praktikum, insbesondere: –Betrieblicher Einsatz und logistische Betreuung technischer Flugsicherungssysteme Betrieblicher Einsatz und logistische Betreuung technischer Flugsicherungssysteme
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit einem der folgenden weiterführenden Ausbildungskurse für die Flugverkehrsmanagement-Spezialisten zu beginnen:
 
-c) Leistungsnachweise Die Kursteilnehmer haben während des Erlaubniskurses für die flugsicherungstechnische Inbetriebhaltung einen schriftlichen Leistungsnachweis mit einer Dauer von mindestens 45 und höchstens 60 Minuten in dem unter Buchstabe b aufgeführten Lehrfach „Technisches Englisch“ zu erbringen.
+– Erlaubniskurs für Flugdatenbearbeitung,
 
-d) Prüfung Die Prüfung soll mindestens 150 Minuten und höchstens 210 Minuten dauern.
+– Erlaubniskurs für Fluginformationsdienst,
 
-### Anlage 7 — (zu § 37 Abs. 5, § 38 Abs. 1, 3 und 4)
+– Erlaubniskurs für Flugberatung.
 
-1. Ausbildungsstruktur In der betrieblichen Ausbildung für Flugsicherungsbetriebspersonal nach § 1 Nr. 2 sind an der für den Einsatz vorgesehenen Flugsicherungsstelle im jeweiligen Verwendungsbereich zwei Trainingsabschnitte erfolgreich zu durchlaufen. Der erste Trainingsabschnitt ist eine allgemeine Einweisung mit einem organisatorischen und einem fachlichen Teil; der zweite Trainingsabschnitt umfasst das praktische Training zum Erwerb der Berechtigung(en) für einen Arbeitsplatz oder eine Gruppe von Arbeitsplätzen. Das Training im zweiten Trainingsabschnitt wird grundsätzlich in drei Trainingsphasen (Start-, Mittel- und Endphase) unterteilt. Nach erfolgreichem Abschluss dieser Phasen (Erbringen aller Leistungsnachweise) wird (werden) die Berechtigungsprüfung(en) durchgeführt.
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Einführung in den Grundkurs für Flugverkehrsmanagement-Spezialisten, insbesondere:
+
+– Kursmanagement und -verwaltung
+
+– Kursinhalte
+
+– Leistungsbeurteilungen
+
+Einführung in das Flugsicherungsunternehmen DFS, insbesondere:
+
+– Aufgaben und Organisation der DFS
+
+– Personal
+
+– Rechtliche Grundlagen der Tätigkeit
+
+Menschliche Faktoren, insbesondere:
+
+– Menschliche Leistung
+
+– Fehler und Versagen
+
+– Kommunikation
+
+– Arbeitsumfeld
+
+Luftrecht, insbesondere:
+
+– Nationale und internationale Organisationen
+
+– Nationales und internationales Luftrecht
+
+– Sicherheitsmanagement
+
+Flugsicherungsbetriebsverfahren, insbesondere:
+
+– Flugverkehrskontrolldienst
+
+– Fluginformationsdienst
+
+– Flugalarmdienst
+
+– Flugberatungsdienst
+
+– Verkehrsflussregelung
+
+Wetterkunde, insbesondere:
+
+– Erdatmosphäre
+
+– Wettererscheinungen
+
+– Wetterinformationen
+
+– Wettermeldungen
+
+Navigation, insbesondere:
+
+– Erde
+
+– Luftfahrtkarten
+
+– Grundlagen der Navigation
+
+– Navigationsverfahren
+
+Luftfahrzeuge und Luftfahrtkunde, insbesondere:
+
+– Grundprinzipien des Fliegens
+
+– Luftfahrzeugkategorien
+
+– Luftfahrzeugdaten
+
+Technische Flugsicherungssysteme, insbesondere:
+
+– Funk- und Kommunikationssysteme
+
+– Einführung in die elektronische Luftverkehrsdarstellung
+
+– Datenverarbeitungs- und -übertragungssysteme
+
+Flugfunkdienst, insbesondere:
+
+– Grundlagen
+
+– Sprechgruppen
+
+Luftfahrtenglisch, insbesondere:
+
+– Grammatik
+
+– Luftfahrtspezifisches Vokabular
+
+– Praktische Anwendungen
+
+Praktische Flugdatenbearbeitung, insbesondere:
+
+– Flugpläne
+
+– Flugverkehrskontrollmeldungen
+
+– Nachrichten für Luftfahrer
+
+– Flugverlaufsdaten
+
+– Automatisierung
+
+Betriebliches Umfeld
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Grundkurses für Flugverkehrsmanagement-Spezialisten einen mündlichen Leistungsnachweis mit einer Dauer von mindestens 15, höchstens 20 Minuten im Themengebiet „Luftfahrtenglisch“ und drei schriftliche Leistungsnachweise mit einer Dauer von jeweils 180 Minuten in den weiteren unter Buchstabe b aufgeführten Themengebieten zu erbringen.
+
+2.2 Erlaubniskurs für Flugdatenbearbeitung
+
+a) Ausbildungsziele
+
+Nach dem Erlaubniskurs für Flugdatenbearbeitung
+
+• verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit den im Flugsicherungsunternehmen verwendeten Flugdatenverarbeitungssystemen und können Flugplan- und Flugverlaufsdaten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren;
+
+• besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugdatenbearbeitung zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Einführung in den Erlaubniskurs für Flugdatenbearbeitung, insbesondere:
+
+– Kursmanagement und -verwaltung
+
+– Kursinhalte
+
+– Leistungsbeurteilungen
+
+Menschliche Faktoren, insbesondere:
+
+– Psychologische Faktoren
+
+– Medizinische und physiologische Faktoren
+
+– Soziale und organisatorische Faktoren
+
+– Stress
+
+– Menschliches Versagen
+
+– Arbeitsumfeld
+
+Betriebsverfahren in der Flugdatenbearbeitung, insbesondere:
+
+– Regelungen zur Flugdatenbearbeitung
+
+– Betriebsanweisungen für Arbeitsplätze der Flugdatenbearbeitung
+
+– Flugverkehrsmanagement
+
+– Datenmanagement
+
+– Automatisierte Datenverarbeitungssysteme
+
+– Technische Komponenten und Funktionalitäten
+
+– Kommunikationssysteme
+
+– Sprechverfahren in der Flugdatenbearbeitung
+
+Praktische Flugdatenbearbeitung, insbesondere:
+
+– Fertigkeiten in der Flugdatenbearbeitung
+
+– Umgang mit Systemen am Arbeitsplatz der Flugdatenbearbeitung
+
+– Flugdatenbearbeitung in außergewöhnlichen Situationen
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Flugdatenbearbeitung zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet „Praktische Flugdatenbearbeitung“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.3 Erlaubniskurs für Fluginformationsdienst
+
+a) Ausbildungsziele
+
+Nach dem Erlaubniskurs für Fluginformationsdienst
+
+• verfügen die Teilnehmer über die für die Ausübung des Fluginformationsdienstes mit und ohne Radar notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens;
+
+• entspricht die englische Sprachkompetenz den Anforderungen nach § 34 Abs. 4 und ermöglicht damit die vorschriftsgemäße und funktionsbezogene Kommunikation;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Fluginformationsdienst zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Einführung in den Erlaubniskurs für Fluginformationsdienst, insbesondere:
+
+– Kursmanagement und -verwaltung
+
+– Kursinhalte
+
+– Leistungsbeurteilungen
+
+Menschliche Faktoren, insbesondere:
+
+– Psychologische Faktoren
+
+– Medizinische und physiologische Faktoren
+
+– Soziale und organisatorische Faktoren
+
+– Stress
+
+– Menschliches Versagen
+
+– Arbeitsumfeld
+
+Betriebsverfahren im Fluginformationsdienst, insbesondere:
+
+– Regelungen für den Fluginformationsdienst
+
+– Betriebsanweisungen für Arbeitsplätze des Fluginformationsdienstes
+
+– Flugverkehrsmanagement
+
+– Luftraumordnung
+
+– Kommunikationsverfahren
+
+– Verfahren bei Notfällen
+
+Flugwetterkunde, insbesondere:
+
+– Gefährliche Wettererscheinungen
+
+Technische Flugsicherungssysteme, insbesondere:
+
+– Elektronische Luftverkehrsdarstellung
+
+– Sprachvermittlungssysteme
+
+Flugfunkdienst, insbesondere:
+
+– Sprechgruppen im Fluginformationsdienst
+
+– Praktische Durchführung
+
+Luftfahrtenglisch, insbesondere:
+
+– Luftfahrtspezifisches Vokabular
+
+– Praktische Anwendungen
+
+Praktischer Fluginformationsdienst ohne Radar, insbesondere:
+
+– Allgemeine Informationen
+
+– Gezielte Informationen im Einzelfall
+
+– Verkehrsinformationen
+
+– Entgegennahme und Weiterleitung von Meldungen
+
+– Anwendung der Sprechfunkverfahren
+
+– Verhalten bei Notfällen
+
+Praktischer Fluginformationsdienst mit Radar, insbesondere:
+
+– Identifizierung
+
+– Radarüberwachung
+
+– Navigatorische Unterstützung
+
+– Informationen/Verfahren bei Kollisionsgefahr
+
+– Anwendung der Sprechfunkverfahren
+
+– Verhalten bei Notfällen
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Fluginformationsdienst zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und zwei praktische Leistungsnachweise in Form von fortlaufenden Beurteilungen in den unter Buchstabe b aufgeführten Themengebieten „Praktischer Fluginformationsdienst ohne Radar“ und „Praktischer Fluginformationsdienst mit Radar“ zu erbringen.
+
+d) Nachweis der Sprachkompetenz
+
+Zum Nachweis der englischen und, soweit erforderlich, deutschen Sprachkompetenz ist während des Erlaubniskurses für Fluginformationsdienst ein mündlicher Leistungsnachweis zu erbringen.
+
+Am Ende des Erlaubniskurses für Fluginformationsdienst wird die Sprachkompetenz des Kursteilnehmers entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft.
+
+e) Prüfung
+
+Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.4 Erlaubniskurs für Flugberatung
+
+a) Ausbildungsziele
+
+Nach dem Erlaubniskurs für Flugberatung
+
+• verfügen die Teilnehmer über die Fertigkeiten zum Umgang mit Flugplanverarbeitungs- und NOTAM-Datenbanksystemen und können Flugplan- und NOTAM-Daten im Rahmen ihrer Aufgaben richtig bearbeiten und aktualisieren;
+
+• besitzen die Teilnehmer die notwendigen Fähigkeiten zur Ausübung funktionsbezogener Kommunikation;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung im Verwendungsbereich Flugberatung zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Einführung in den Erlaubniskurs für Flugberatung, insbesondere:
+
+– Kursmanagement und -verwaltung
+
+– Kursinhalte
+
+– Leistungsbeurteilungen
+
+Menschliche Faktoren, insbesondere:
+
+– Psychologische Faktoren
+
+– Medizinische und physiologische Faktoren
+
+– Soziale und organisatorische Faktoren
+
+– Stress
+
+– Menschliches Versagen
+
+– Arbeitsumfeld
+
+Betriebsverfahren in der Flugberatung, insbesondere:
+
+– Regelungen zur Flugberatung
+
+– Betriebsanweisungen für Arbeitsplätze der Flugberatung
+
+– Flugverkehrsmanagement
+
+– Datenmanagement
+
+– Automatisierte Datenverarbeitungssysteme
+
+– Kommunikationssysteme
+
+– Kenntnisse im Meldungsdialog mit Flugplanverarbeitungssystemen
+
+Flugplanbearbeitung, insbesondere:
+
+– Kenntnisse und Umsetzung nationaler und internationaler Anforderungen
+
+NOTAM, insbesondere:
+
+– Kenntnisse über internationale Anforderungen an NOTAM
+
+– Nationale Anforderungen für die Herausgabe deutscher NOTAM
+
+– NOTAM-Bearbeitung
+
+Praktische Flugberatung, insbesondere:
+
+– Fertigkeiten in der Flugberatung
+
+– Umgang mit Systemen am Arbeitsplatz der Flugberatung
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für Flugberatung zwei schriftliche Leistungsnachweise mit einer Dauer von jeweils 90 Minuten mit den in diesem Kurs sowie im Grundkurs für Flugverkehrsmanagement-Spezialisten vermittelten Ausbildungsinhalten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung in dem unter Buchstabe b aufgeführten Themengebiet „Praktische Flugberatung“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+2.5 Ergänzungskurs für Platzkoordination
+
+Zum Erwerb der Berechtigung für den Arbeitsplatz Platzkoordination im Rahmen der Erlaubnis für den Verwendungsbereich Flugdatenbearbeitung ist vor Beginn der betrieblichen Ausbildung auf diesem Arbeitsplatz der Ergänzungskurs für Platzkoordination erfolgreich zu durchlaufen, das Allgemeine Sprechfunkzeugnis für den Flugfunkdienst (AZF) zu erwerben und die englische Sprachkompetenz nachzuweisen.
+
+a) Ausbildungsziele
+
+Nach dem Ergänzungskurs für Platzkoordination
+
+• verfügen die Teilnehmer über die für die Ausübung der Platzkoordination notwendigen Kenntnisse und Fertigkeiten im betrieblichen und systemtechnischen Umfeld des Flugsicherungsunternehmens;
+
+• besitzen die Teilnehmer die notwendigen Fertigkeiten zur Ausübung funktionsbezogener Kommunikation auf diesem Arbeitsplatz;
+
+• verfügen die Teilnehmer über das Wissen, die Fertigkeiten und die Verhaltensweisen, um mit der betrieblichen Ausbildung zum Erwerb der Berechtigung Platzkoordination zu beginnen.
+
+b) Ausbildungsinhalte (Wesentliche Themengebiete)
+
+Einführung in den Ergänzungskurs für Platzkoordination, insbesondere:
+
+– Kursmanagement und -verwaltung
+
+– Kursinhalte
+
+– Leistungsbeurteilungen
+
+Betriebsverfahren in der Platzkoordination, insbesondere:
+
+– Anlassverfahren
+
+– Streckenfreigabe
+
+– Koordination von Flug- und Flugplandaten
+
+– Kommunikationsverfahren
+
+Technische Flugsicherungssysteme, insbesondere:
+
+– Integrierte Flugplanverarbeitung
+
+– Sprachvermittlungssysteme
+
+Flugfunkdienst, insbesondere:
+
+– Sprechgruppen in der Platzkoordination
+
+– Praktische Durchführung
+
+Navigation, insbesondere:
+
+– Instrumenten-Abflugverfahren
+
+Praktische Platzkoordination, insbesondere:
+
+– Anlasserlaubnis
+
+– Streckenfreigabe
+
+– Übermittlung abflugrelevanter Informationen
+
+– Erstellen einer Anlass-Sequenz
+
+– Anwendung der Sprechfunkverfahren
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Ergänzungskurses für Platzkoordination einen schriftlichen Leistungsnachweis mit einer Dauer von 90 Minuten in den unter Buchstabe b aufgeführten Themengebieten und einen praktischen Leistungsnachweis in Form einer fortlaufenden Beurteilung im Themengebiet „Praktische Platzkoordination“ zu erbringen.
+
+d) Nachweis der Sprachkompetenz
+
+Die englische Sprachkompetenz wird entsprechend der Einstufungstabelle für Sprachkompetenz nach Anlage 3 eingestuft.
+
+e) Prüfung
+
+Die Prüfung soll mindestens 55 Minuten und höchstens 70 Minuten dauern.
+
+### Anlage 6 — (zu § 33 Abs. 3, § 34 Abs. 3, § 35 Abs. 3) Grundlegende Ausbildung für flugsicherungstechnisches Personal nach § 1 Nr. 3
+
+(Fundstelle: BGBl. I 2008, 1969 - 1970)
+
+a) Ausbildungsziel
+
+Im Erlaubniskurs für flugsicherungstechnisches Personal werden aufbauend auf dem erfolgreich abgeschlossenen Ingenieurstudium bzw. der erfolgreich abgeschlossenen Techniker- oder Berufsausbildung dem Erlaubnispflichtigen die für die betriebliche Ausbildung in der Inbetriebhaltung flugsicherungstechnischer Einrichtungen erforderlichen Grundlagenkenntnisse der Flugsicherung vermittelt.
+
+b) Ausbildungsinhalte (Lehrfächer und wesentliche Themengebiete)
+
+Rechtsgrundlagen, Organisation und Betriebsdurchführung, insbesondere:
+
+– Recht und Verwaltungshandeln
+
+– Luftverkehrsverwaltung
+
+– Aufgaben, Organisation und Personal des Flugsicherungsunternehmens
+
+– Aufgaben und Organisation der flugsicherungstechnischen Inbetriebhaltung
+
+– Aufgaben und Organisation der Flugsicherungsbetriebsdienste
+
+Technisches Englisch
+
+Technische Grundlagen der Datenverarbeitung (Hardware), insbesondere:
+
+– Struktur und Aufgaben aktueller Rechnersysteme
+
+Technische Grundlagen der Datenverarbeitung (Software), insbesondere:
+
+– Struktur und Funktion von Programmiersprachen
+
+– Struktur und Funktion von Betriebssystemen
+
+– Struktur und Funktion von Anwenderprogrammen und Datenbanken
+
+Technische Grundlagen der Datenübertragungstechnik, insbesondere:
+
+– Netzwerke
+
+– Hardware-Komponenten
+
+– Protokolle
+
+Technische Grundlagen der Sende- und Empfangstechnik, insbesondere:
+
+– Struktur und Funktion von Funksprechsystemen
+
+Technische Grundlagen der Sprachübertragungs- und Vermittlungstechnik, insbesondere:
+
+– Übertragungstechniken und -verfahren
+
+– Prinzipielle Funktion der analogen und digitalen Sprachvermittlung
+
+– Sprachübertragungsnetze
+
+Technische Grundlagen der Navigationstechnik, insbesondere:
+
+– Begriffe der Navigation
+
+– Navigationssysteme, -verfahren und Einsatz
+
+– Avionik und Flugvermessung
+
+Technische Grundlagen der Radartechnik, insbesondere:
+
+– Begriffe und Definitionen
+
+– Zielaufbereitung
+
+– Entfernungs- und Azimutmessung
+
+– Primär- und Sekundärradarverfahren
+
+– Radardatenaufbereitung und -übertragung
+
+Technische Grundlagen der Flugsicherungssysteme, insbesondere:
+
+– Funktion, Arbeitsweise, Zusammenhänge und Bedeutung von Flugsicherungssystemen
+
+Betriebliches Praktikum, insbesondere:
+
+– Betrieblicher Einsatz und logistische Betreuung technischer Flugsicherungssysteme
+
+c) Leistungsnachweise
+
+Die Kursteilnehmer haben während des Erlaubniskurses für die flugsicherungstechnische Inbetriebhaltung einen schriftlichen Leistungsnachweis mit einer Dauer von mindestens 45 und höchstens 60 Minuten in dem unter Buchstabe b aufgeführten Lehrfach „Technisches Englisch“ zu erbringen.
+
+d) Prüfung
+
+Die Prüfung soll mindestens 150 Minuten und höchstens 210 Minuten dauern.
+
+### Anlage 7 — (zu § 37 Abs. 5, § 38 Abs. 1, 3 und 4) Betriebliche Ausbildung für Flugsicherungsbetriebspersonal nach § 1 Nr. 2
+
+(Fundstelle: BGBl. I 2008, 1971)
+
+1. Ausbildungsstruktur
+
+In der betrieblichen Ausbildung für Flugsicherungsbetriebspersonal nach § 1 Nr. 2 sind an der für den Einsatz vorgesehenen Flugsicherungsstelle im jeweiligen Verwendungsbereich zwei Trainingsabschnitte erfolgreich zu durchlaufen.
+
+Der erste Trainingsabschnitt ist eine allgemeine Einweisung mit einem organisatorischen und einem fachlichen Teil; der zweite Trainingsabschnitt umfasst das praktische Training zum Erwerb der Berechtigung(en) für einen Arbeitsplatz oder eine Gruppe von Arbeitsplätzen.
+
+Das Training im zweiten Trainingsabschnitt wird grundsätzlich in drei Trainingsphasen (Start-, Mittel- und Endphase) unterteilt. Nach erfolgreichem Abschluss dieser Phasen (Erbringen aller Leistungsnachweise) wird (werden) die Berechtigungsprüfung(en) durchgeführt.
 
 2. Ausbildungsinhalte der Trainingsabschnitte; Leistungsnachweise
 
-2.1 Erster Trainingsabschnitt (Allgemeine Einweisung)a)AusbildungsinhalteOrganisatorische Inhalte, insbesondere: –Organisation der Flugsicherungsstelle–Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle–Zusammenarbeit mit anderen Firmen/Institutionen–Administrative Verfahren–Erforderliche Berechtigungen und zugehörige Arbeitsplätze–Simulations- und Selbstlerneinrichtungen–Trainingsteam und Ausbilder–TrainingsplanAbschnittsübergreifende fachliche Inhalte, insbesondere: –Örtliche Luftraumordnung–Örtliche Zuständigkeitsbereiche und Arbeitsplätze–Örtliche betriebliche Regelungen und Verfahren–Allgemeine technische Ausrüstungb)LeistungsnachweiseZum Abschluss der allgemeinen Einweisung ist ein schriftlicher Leistungsnachweis über die fachlichen Ausbildungsinhalte der allgemeinen Einweisung zu erbringen. Dieser Leistungsnachweis kann mit dem Leistungsnachweis über die fachliche Einweisung des zweiten Trainingsabschnitts nach Nummer 2.2 Buchstabe b zusammengefasst werden. Ausbildungsinhalte Organisatorische Inhalte, insbesondere: –Organisation der Flugsicherungsstelle–Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle–Zusammenarbeit mit anderen Firmen/Institutionen–Administrative Verfahren–Erforderliche Berechtigungen und zugehörige Arbeitsplätze–Simulations- und Selbstlerneinrichtungen–Trainingsteam und Ausbilder–Trainingsplan Organisation der Flugsicherungsstelle Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle Zusammenarbeit mit anderen Firmen/Institutionen Administrative Verfahren Erforderliche Berechtigungen und zugehörige Arbeitsplätze Simulations- und Selbstlerneinrichtungen Trainingsteam und Ausbilder Trainingsplan Abschnittsübergreifende fachliche Inhalte, insbesondere: –Örtliche Luftraumordnung–Örtliche Zuständigkeitsbereiche und Arbeitsplätze–Örtliche betriebliche Regelungen und Verfahren–Allgemeine technische Ausrüstung Örtliche Luftraumordnung Örtliche Zuständigkeitsbereiche und Arbeitsplätze Örtliche betriebliche Regelungen und Verfahren Allgemeine technische Ausrüstung Leistungsnachweise Zum Abschluss der allgemeinen Einweisung ist ein schriftlicher Leistungsnachweis über die fachlichen Ausbildungsinhalte der allgemeinen Einweisung zu erbringen. Dieser Leistungsnachweis kann mit dem Leistungsnachweis über die fachliche Einweisung des zweiten Trainingsabschnitts nach Nummer 2.2 Buchstabe b zusammengefasst werden.
+2.1 Erster Trainingsabschnitt (Allgemeine Einweisung)
 
-2.2 Zweiter Trainingsabschnitt a)AusbildungsinhalteAbschnittsbezogene fachliche Einweisungsinhalte, insbesondere: –Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts–Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze–Technische Ausrüstung dieser ArbeitsplätzePraktische Trainingsinhalte:Praktische Betriebsdurchführung auf den zum Trainingsabschnitt gehörenden Arbeitsplätzen (einschließlich Training an örtlichen Simulations- und Selbstlerneinrichtungen) unter Aufsicht und Verantwortung von Ausbildern in drei Trainingsphasen mit den für jeden Arbeitsplatz und jede Trainingsphase örtlich festgelegten Ausbildungszielen und -inhalten.b)LeistungsnachweiseZum Abschluss der abschnittsbezogenen fachlichen Einweisung ist ein schriftlicher und zum Abschluss jeder Trainingsphase ein praktischer Leistungsnachweis (Phasenbericht) zu erbringen. Damit umfasst der zweite Trainingsabschnitt vier Leistungsnachweise. Ausbildungsinhalte Abschnittsbezogene fachliche Einweisungsinhalte, insbesondere: –Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts–Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze–Technische Ausrüstung dieser Arbeitsplätze Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze Technische Ausrüstung dieser Arbeitsplätze Praktische Trainingsinhalte: Praktische Betriebsdurchführung auf den zum Trainingsabschnitt gehörenden Arbeitsplätzen (einschließlich Training an örtlichen Simulations- und Selbstlerneinrichtungen) unter Aufsicht und Verantwortung von Ausbildern in drei Trainingsphasen mit den für jeden Arbeitsplatz und jede Trainingsphase örtlich festgelegten Ausbildungszielen und -inhalten. Leistungsnachweise Zum Abschluss der abschnittsbezogenen fachlichen Einweisung ist ein schriftlicher und zum Abschluss jeder Trainingsphase ein praktischer Leistungsnachweis (Phasenbericht) zu erbringen. Damit umfasst der zweite Trainingsabschnitt vier Leistungsnachweise.
+a) Ausbildungsinhalte
 
-### Anlage 8 — (zu § 37 Abs. 5, § 38 Abs. 1, 3 und 4)
+Organisatorische Inhalte, insbesondere:
 
-1. Ausbildungsstruktur In der betrieblichen Ausbildung werden – in der Regel in fachlichen Lehrgängen – die zum Erwerb der erforderlichen Berechtigungen zusätzlich notwendigen theoretischen Kenntnisse des entsprechenden technischen Bereichs vermittelt. Darüber hinaus erwirbt der Bewerber mittels Durchführung der praktischen Inbetriebhaltung unter Aufsicht und Verantwortung von Ausbildern die Kenntnisse, Fähigkeiten und Fertigkeiten zur selbstverantwortlichen Inbetriebhaltung der jeweiligen flugsicherungstechnischen Einrichtungen.
+– Organisation der Flugsicherungsstelle
 
-2. Ausbildungsinhalte Die betrieblich genutzten flugsicherungstechnischen Einrichtungen sind folgenden technischen Bereichen zugeordnet: •Navigation und Ortung mit den Unterbereichen –Navigation–Radaranlagen•Telekommunikation mit den Unterbereichen –Sprachkommunikation–Datenkommunikation•Informationsverarbeitung mit den Unterbereichen –Radardaten- und Flugplandaten-Verarbeitungssysteme–Überwachungssysteme•Systemsteuerung und -überwachung•Anlagensteuerung und -überwachungDem Bewerber werden die wesentlichen Kenntnisse der Bereiche bzw. Unterbereiche vermittelt, denen die zu erwerbenden Berechtigungen zugehören. Navigation und Ortung mit den Unterbereichen –Navigation–Radaranlagen Navigation Radaranlagen Telekommunikation mit den Unterbereichen –Sprachkommunikation–Datenkommunikation Sprachkommunikation Datenkommunikation Informationsverarbeitung mit den Unterbereichen –Radardaten- und Flugplandaten-Verarbeitungssysteme–Überwachungssysteme Radardaten- und Flugplandaten-Verarbeitungssysteme Überwachungssysteme Systemsteuerung und -überwachung Anlagensteuerung und -überwachung Darüber hinaus erwirbt der Bewerber die Kenntnisse zur selbstverantwortlichen Inbetriebhaltung der jeweiligen flugsicherungstechnischen Einrichtungen. Hierzu zählen insbesondere die Kenntnisse –der Funktion der flugsicherungstechnischen Einrichtungen bezüglich der Handhabung durch die Flugverkehrskontrolle sowie der Systemorganisation und der technischen Funktion;–der Auswirkung von Eingriffen in die Funktionsabläufe oder Parameteränderungen auf die Funktion der flugsicherungstechnischen Einrichtungen;–der Auswirkung und Folgen von technischen Eingriffen oder Parameteränderungen auf das Betriebsgeschehen im Bereich der Flugverkehrskontrolle im Rahmen des Systemmanagements bzw. Produktmanagements.Er lernt, die erworbenen Kenntnisse bei der Inbetriebhaltung der betreffenden flugsicherungstechnischen Einrichtungen unter Aufsicht praktisch anzuwenden, und erwirbt die Fähigkeiten und Fertigkeiten zur selbstverantwortlichen Inbetriebhaltung. der Funktion der flugsicherungstechnischen Einrichtungen bezüglich der Handhabung durch die Flugverkehrskontrolle sowie der Systemorganisation und der technischen Funktion; der Auswirkung von Eingriffen in die Funktionsabläufe oder Parameteränderungen auf die Funktion der flugsicherungstechnischen Einrichtungen; der Auswirkung und Folgen von technischen Eingriffen oder Parameteränderungen auf das Betriebsgeschehen im Bereich der Flugverkehrskontrolle im Rahmen des Systemmanagements bzw. Produktmanagements.
+– Arbeitsbereiche und Verantwortlichkeiten in der Flugsicherungsstelle
 
-3. Leistungsnachweise Am Ende jedes fachlichen Lehrgangs mit einer Mindestdauer von einer Woche hat der Teilnehmer einen schriftlichen Leistungsnachweis zu erbringen.
+– Zusammenarbeit mit anderen Firmen/Institutionen
 
-### Anlage 9 — (zu § 18 Abs. 1, den §§ 20 und 35 Abs. 2)
+– Administrative Verfahren
+
+– Erforderliche Berechtigungen und zugehörige Arbeitsplätze
+
+– Simulations- und Selbstlerneinrichtungen
+
+– Trainingsteam und Ausbilder
+
+– Trainingsplan
+
+Abschnittsübergreifende fachliche Inhalte, insbesondere:
+
+– Örtliche Luftraumordnung
+
+– Örtliche Zuständigkeitsbereiche und Arbeitsplätze
+
+– Örtliche betriebliche Regelungen und Verfahren
+
+– Allgemeine technische Ausrüstung
+
+b) Leistungsnachweise
+
+Zum Abschluss der allgemeinen Einweisung ist ein schriftlicher Leistungsnachweis über die fachlichen Ausbildungsinhalte der allgemeinen Einweisung zu erbringen. Dieser Leistungsnachweis kann mit dem Leistungsnachweis über die fachliche Einweisung des zweiten Trainingsabschnitts nach Nummer 2.2 Buchstabe b zusammengefasst werden.
+
+2.2 Zweiter Trainingsabschnitt
+
+a) Ausbildungsinhalte
+
+Abschnittsbezogene fachliche Einweisungsinhalte, insbesondere:
+
+– Zuständigkeitsbereiche und Arbeitsplätze des Trainingsabschnitts
+
+– Besondere betriebliche Regelungen und Verfahren für diese Arbeitsplätze
+
+– Technische Ausrüstung dieser Arbeitsplätze
+
+Praktische Trainingsinhalte:
+
+Praktische Betriebsdurchführung auf den zum Trainingsabschnitt gehörenden Arbeitsplätzen (einschließlich Training an örtlichen Simulations- und Selbstlerneinrichtungen) unter Aufsicht und Verantwortung von Ausbildern in drei Trainingsphasen mit den für jeden Arbeitsplatz und jede Trainingsphase örtlich festgelegten Ausbildungszielen und -inhalten.
+
+b) Leistungsnachweise
+
+Zum Abschluss der abschnittsbezogenen fachlichen Einweisung ist ein schriftlicher und zum Abschluss jeder Trainingsphase ein praktischer Leistungsnachweis (Phasenbericht) zu erbringen. Damit umfasst der zweite Trainingsabschnitt vier Leistungsnachweise.
+
+### Anlage 8 — (zu § 37 Abs. 5, § 38 Abs. 1, 3 und 4) Betriebliche Ausbildung für flugsicherungstechnisches Personal nach § 1 Nr. 3
+
+(Fundstelle: BGBl. I 2008, 1972)
+
+1. Ausbildungsstruktur
+
+In der betrieblichen Ausbildung werden – in der Regel in fachlichen Lehrgängen – die zum Erwerb der erforderlichen Berechtigungen zusätzlich notwendigen theoretischen Kenntnisse des entsprechenden technischen Bereichs vermittelt. Darüber hinaus erwirbt der Bewerber mittels Durchführung der praktischen Inbetriebhaltung unter Aufsicht und Verantwortung von Ausbildern die Kenntnisse, Fähigkeiten und Fertigkeiten zur selbstverantwortlichen Inbetriebhaltung der jeweiligen flugsicherungstechnischen Einrichtungen.
+
+2. Ausbildungsinhalte
+
+Die betrieblich genutzten flugsicherungstechnischen Einrichtungen sind folgenden technischen Bereichen zugeordnet:
+
+• Navigation und Ortung mit den Unterbereichen
+
+– Navigation
+
+– Radaranlagen
+
+• Telekommunikation mit den Unterbereichen
+
+– Sprachkommunikation
+
+– Datenkommunikation
+
+• Informationsverarbeitung mit den Unterbereichen
+
+– Radardaten- und Flugplandaten-Verarbeitungssysteme
+
+– Überwachungssysteme
+
+• Systemsteuerung und -überwachung
+
+• Anlagensteuerung und -überwachung
+
+Dem Bewerber werden die wesentlichen Kenntnisse der Bereiche bzw. Unterbereiche vermittelt, denen die zu erwerbenden Berechtigungen zugehören.
+
+Darüber hinaus erwirbt der Bewerber die Kenntnisse zur selbstverantwortlichen Inbetriebhaltung der jeweiligen flugsicherungstechnischen Einrichtungen. Hierzu zählen insbesondere die Kenntnisse
+
+– der Funktion der flugsicherungstechnischen Einrichtungen bezüglich der Handhabung durch die Flugverkehrskontrolle sowie der Systemorganisation und der technischen Funktion;
+
+– der Auswirkung von Eingriffen in die Funktionsabläufe oder Parameteränderungen auf die Funktion der flugsicherungstechnischen Einrichtungen;
+
+– der Auswirkung und Folgen von technischen Eingriffen oder Parameteränderungen auf das Betriebsgeschehen im Bereich der Flugverkehrskontrolle im Rahmen des Systemmanagements bzw. Produktmanagements.
+
+Er lernt, die erworbenen Kenntnisse bei der Inbetriebhaltung der betreffenden flugsicherungstechnischen Einrichtungen unter Aufsicht praktisch anzuwenden, und erwirbt die Fähigkeiten und Fertigkeiten zur selbstverantwortlichen Inbetriebhaltung.
+
+3. Leistungsnachweise
+
+Am Ende jedes fachlichen Lehrgangs mit einer Mindestdauer von einer Woche hat der Teilnehmer einen schriftlichen Leistungsnachweis zu erbringen.
+
+### Anlage 9 — (zu § 18 Abs. 1, den §§ 20 und 35 Abs. 2) Bewertung der Leistungen in Leistungsnachweisen, Teilprüfungen und Prüfungen, Ermittlung des Ergebnisses einer Prüfung aus den Ergebnissen der Teilprüfungen, Erbringen von Leistungsnachweisen und Bestehen von Prüfungen
+
+( Fundstelle: BGBl. I 2008, 1973 - 1974 )
 
 1. Leistungsnachweise und Prüfungen für Fluglotsen nach § 1 Nr. 1 und Flugsicherungsbetriebspersonal nach § 1 Nr. 2
 
-1.1 Bewertungsstufen Die Einzel- und Gesamtleistungen in den Leistungsnachweisen der grundlegenden und betrieblichen Ausbildung, in Prüfungen und Teilprüfungen zum Erwerb der Auszubildendenlizenz oder zum Erwerb zusätzlicher Befugnisse oder die Einzel- und Gesamtleistungen in Erlaubnisprüfungen werden folgenden vier Bewertungsstufen zugeordnet: Anforderungen übertroffen(Ü)=eine Leistung, die die Anforderungen deutlich übertrifftAnforderungen erfüllt(E)=eine Leistung, die den Anforderungen in vollem Umfang entsprichtAnforderungen nur teilweise erfüllt(T)=eine Leistung, die den Anforderungen nur teilweise entsprichtAnforderungen nicht erfüllt(N)=eine Leistung, die den Anforderungen in keiner Weise entspricht.
+1.1 Bewertungsstufen
 
-1.2 Bewertung schriftlicher Leistungen Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Einzelanforderungen Leistungspunkte entsprechend ihrer Anzahl, Zusammensetzung und Schwierigkeit zugeteilt. Soweit eine Anforderung ganz oder teilweise erfüllt ist, wird die jeweilige Anzahl von Punkten der Leistung vollständig oder anteilig zugerechnet. Der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl wird mit einer Dezimalstelle hinter dem Komma ohne Auf- oder Abrundung berechnet und ist den Bewertungsstufen wie folgt zugeordnet: Prozentanteil der LeistungspunkteBewertungsstufe100 bis 90,0Ü (Anforderungen übertroffen)unter 90,0 bis 70,0E (Anforderungen erfüllt)unter 70,0 bis 50,0T (Anforderungen nur teilweise erfüllt)unter 50,0 bis 0N (Anforderungen nicht erfüllt).
+Die Einzel- und Gesamtleistungen in den Leistungsnachweisen der grundlegenden und betrieblichen Ausbildung, in Prüfungen und Teilprüfungen zum Erwerb der Auszubildendenlizenz oder zum Erwerb zusätzlicher Befugnisse oder die Einzel- und Gesamtleistungen in Erlaubnisprüfungen werden folgenden vier Bewertungsstufen zugeordnet:
 
-1.3 Bewertung mündlicher Leistungen Bei der Bewertung mündlicher Leistungen wird die in Nummer 1.2 festgelegte Zuordnung der Prozentanteile zu den Bewertungsstufen sinngemäß angewendet.
+| Anforderungen übertroffen | (Ü) | = | eine Leistung, die die Anforderungen deutlich übertrifft |
+| --- | --- | --- | --- |
+| Anforderungen erfüllt | (E) | = | eine Leistung, die den Anforderungen in vollem Umfang entspricht |
+| Anforderungen nur teilweise erfüllt | (T) | = | eine Leistung, die den Anforderungen nur teilweise entspricht |
+| Anforderungen nicht erfüllt | (N) | = | eine Leistung, die den Anforderungen in keiner Weise entspricht. |
 
-1.4 Bewertung praktischer Leistungen Ein praktischer Leistungsnachweis wird entweder als einzelne praktische Simulationsübung in der grundlegenden Ausbildung mit einer Dauer von mindestens 60 Minuten oder als fortlaufende Beurteilung über einen festgelegten Beurteilungszeitraum (Phasenbericht) durchgeführt und in der grundlegenden Ausbildung von mindestens zwei Ausbildern, in der betrieblichen Ausbildung vom Trainingsteam, das mindestens aus der verantwortlichen Führungskraft und einem Ausbilder besteht, einvernehmlich bewertet. Die Bewertung praktischer Leistungen erfolgt durch die Bewertung von einzelnen Leistungsmerkmalen, die für die jeweilige Tätigkeit als Fluglotse oder in einem Verwendungsbereich nach § 1 Nr. 2 einschlägig sind, mit den Bewertungsstufen nach Nummer 1.1 (Einzelleistungen). Die Einzelleistungen werden zu einer Gesamtleistung zusammengefasst. Für die Bewertung der Gesamtleistung mit der Bewertungsstufe „E“ oder „Ü“ müssen sämtliche Einzelleistungen mindestens mit der Bewertungsstufe „E“ bewertet sein. In einer Berechtigungsprüfung wird das Prüfungsergebnis nur mit „bestanden“ oder „nicht bestanden“ bewertet; für die Bewertung wesentliche Tatsachen sind in die Prüfungsniederschrift aufzunehmen.
+1.2 Bewertung schriftlicher Leistungen
 
-1.5 Erbringen von Leistungsnachweisen, Bestehen von Teilprüfungen und Prüfungen Ein Leistungsnachweis ist erbracht oder die Prüfung oder Teilprüfung zum Erwerb der Auszubildendenlizenz oder einer zusätzlichen Befugnis oder die Erlaubnisprüfung ist bestanden, wenn die Gesamtleistungen mit „Anforderungen übertroffen“ (Stufe Ü) oder „Anforderungen erfüllt“ (Stufe E) bewertet sind. Anderenfalls ist der Leistungsnachweis nicht erbracht oder die Teilprüfung oder die Erlaubnisprüfung nicht bestanden. Bei Nichtbestehen einer Teilprüfung ist auch die Gesamtprüfung nicht bestanden. Eine Berechtigungsprüfung ist bestanden, wenn sie mit „bestanden“ bewertet ist (vgl. Nummer 1.4 letzter Satz).
+Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Einzelanforderungen Leistungspunkte entsprechend ihrer Anzahl, Zusammensetzung und Schwierigkeit zugeteilt. Soweit eine Anforderung ganz oder teilweise erfüllt ist, wird die jeweilige Anzahl von Punkten der Leistung vollständig oder anteilig zugerechnet.
 
-1.6 Ermittlung des Ergebnisses einer Prüfung aus den Ergebnissen der Teilprüfungen Besteht die Prüfung zum Erwerb der Auszubildendenlizenz oder einer zusätzlichen Befugnis aus mehreren Teilprüfungen und sind alle Teilprüfungen bestanden, wird das Ergebnis der Prüfung mit der Stufe „Ü“ (Anforderungen übertroffen) angegeben, wenn alle Teilprüfungen mit „Ü“ bewertet sind. Anderenfalls wird das Ergebnis mit „E“ (Anforderungen erfüllt) eingestuft. Ist eine Teilprüfung oder sind mehrere Teilprüfungen nicht bestanden (Bewertung mit „T“ oder „N“), wird das Ergebnis der Prüfung mit „nicht bestanden“ angegeben.
+Der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl wird mit einer Dezimalstelle hinter dem Komma ohne Auf- oder Abrundung berechnet und ist den Bewertungsstufen wie folgt zugeordnet:
+
+| Prozentanteil der Leistungspunkte | Bewertungsstufe |  |
+| --- | --- | --- |
+|  | 100 bis 90,0 | Ü (Anforderungen übertroffen) |
+| unter | 90,0 bis 70,0 | E (Anforderungen erfüllt) |
+| unter | 70,0 bis 50,0 | T (Anforderungen nur teilweise erfüllt) |
+| unter | 50,0 bis 0 | N (Anforderungen nicht erfüllt). |
+
+1.3 Bewertung mündlicher Leistungen
+
+Bei der Bewertung mündlicher Leistungen wird die in Nummer 1.2 festgelegte Zuordnung der Prozentanteile zu den Bewertungsstufen sinngemäß angewendet.
+
+1.4 Bewertung praktischer Leistungen
+
+Ein praktischer Leistungsnachweis wird entweder als einzelne praktische Simulationsübung in der grundlegenden Ausbildung mit einer Dauer von mindestens 60 Minuten oder als fortlaufende Beurteilung über einen festgelegten Beurteilungszeitraum (Phasenbericht) durchgeführt und in der grundlegenden Ausbildung von mindestens zwei Ausbildern, in der betrieblichen Ausbildung vom Trainingsteam, das mindestens aus der verantwortlichen Führungskraft und einem Ausbilder besteht, einvernehmlich bewertet.
+
+Die Bewertung praktischer Leistungen erfolgt durch die Bewertung von einzelnen Leistungsmerkmalen, die für die jeweilige Tätigkeit als Fluglotse oder in einem Verwendungsbereich nach § 1 Nr. 2 einschlägig sind, mit den Bewertungsstufen nach Nummer 1.1 (Einzelleistungen). Die Einzelleistungen werden zu einer Gesamtleistung zusammengefasst. Für die Bewertung der Gesamtleistung mit der Bewertungsstufe „E“ oder „Ü“ müssen sämtliche Einzelleistungen mindestens mit der Bewertungsstufe „E“ bewertet sein.
+
+In einer Berechtigungsprüfung wird das Prüfungsergebnis nur mit „bestanden“ oder „nicht bestanden“ bewertet; für die Bewertung wesentliche Tatsachen sind in die Prüfungsniederschrift aufzunehmen.
+
+1.5 Erbringen von Leistungsnachweisen, Bestehen von Teilprüfungen und Prüfungen
+
+Ein Leistungsnachweis ist erbracht oder die Prüfung oder Teilprüfung zum Erwerb der Auszubildendenlizenz oder einer zusätzlichen Befugnis oder die Erlaubnisprüfung ist bestanden, wenn die Gesamtleistungen mit „Anforderungen übertroffen“ (Stufe Ü) oder „Anforderungen erfüllt“ (Stufe E) bewertet sind. Anderenfalls ist der Leistungsnachweis nicht erbracht oder die Teilprüfung oder die Erlaubnisprüfung nicht bestanden. Bei Nichtbestehen einer Teilprüfung ist auch die Gesamtprüfung nicht bestanden.
+
+Eine Berechtigungsprüfung ist bestanden, wenn sie mit „bestanden“ bewertet ist (vgl. Nummer 1.4 letzter Satz).
+
+1.6 Ermittlung des Ergebnisses einer Prüfung aus den Ergebnissen der Teilprüfungen
+
+Besteht die Prüfung zum Erwerb der Auszubildendenlizenz oder einer zusätzlichen Befugnis aus mehreren Teilprüfungen und sind alle Teilprüfungen bestanden, wird das Ergebnis der Prüfung mit der Stufe „Ü“ (Anforderungen übertroffen) angegeben, wenn alle Teilprüfungen mit „Ü“ bewertet sind. Anderenfalls wird das Ergebnis mit „E“ (Anforderungen erfüllt) eingestuft.
+
+Ist eine Teilprüfung oder sind mehrere Teilprüfungen nicht bestanden (Bewertung mit „T“ oder „N“), wird das Ergebnis der Prüfung mit „nicht bestanden“ angegeben.
 
 2. Leistungsnachweise und Prüfungen für flugsicherungstechnisches Personal nach § 1 Nr. 3
 
-2.1 Bewertung der Leistungen Die Leistungen in den Leistungsnachweisen der grundlegenden und betrieblichen Ausbildung, in der Erlaubnisprüfung, in den Berechtigungsprüfungen und in den zugehörigen Teilprüfungen werden mit „bestanden“ oder „nicht bestanden“ bewertet. Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Einzelanforderungen Leistungspunkte entsprechend ihrer Anzahl, Zusammensetzung und Schwierigkeit zugeteilt. Soweit eine Anforderung ganz oder teilweise erfüllt ist, wird die jeweilige Anzahl von Punkten vollständig oder anteilig der Leistung zugerechnet. Der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl wird mit einer Dezimalstelle hinter dem Komma ohne Auf- oder Abrundung berechnet.
+2.1 Bewertung der Leistungen
 
-2.2 Erbringen von Leistungsnachweisen, Bestehen von Teilprüfungen und Prüfungen, Ermittlung des Ergebnisses einer Prüfung aus den Ergebnissen der Teilprüfungen Ein Leistungsnachweis ist erbracht, wenn der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl mindestens 70,0 % beträgt. Anderenfalls ist der Leistungsnachweis nicht erbracht. Bei der Bewertung der schriftlichen Aufsichtsarbeit in der Erlaubnisprüfung wird dem Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl folgendes Prüfungsergebnis zugeordnet: Prozentanteil der LeistungspunktePrüfungsergebnis100 bis 70,0Erlaubnisprüfung bestandenunter 70,0 bis 50,0mündliche Ergänzungsprüfung erforderlichunter 50,0 bis 0Erlaubnisprüfung nicht bestanden. Ist eine mündliche Ergänzungsprüfung erforderlich und kann der Prüfungsteilnehmer in dieser Ergänzungsprüfung die in der Aufsichtsarbeit festgestellten Mängel ausgleichen, wird das Gesamtergebnis der Erlaubnisprüfung mit „bestanden“, anderenfalls mit „nicht bestanden“ festgestellt. Eine schriftliche theoretische Teilprüfung einer Berechtigungsprüfung ist bestanden, wenn der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl mindestens 70,0 % beträgt. Anderenfalls ist die Teilprüfung nicht bestanden. Für die Bewertung einer mündlichen theoretischen Teilprüfung und der praktischen Teilprüfung wird diese Zuordnung des Prüfungsergebnisses zu den Leistungen sinngemäß angewendet. Eine Berechtigungsprüfung ist insgesamt bestanden, wenn beide Teilprüfungen bestanden sind. Anderenfalls ist die Berechtigungsprüfung nicht bestanden.
+Die Leistungen in den Leistungsnachweisen der grundlegenden und betrieblichen Ausbildung, in der Erlaubnisprüfung, in den Berechtigungsprüfungen und in den zugehörigen Teilprüfungen werden mit „bestanden“ oder „nicht bestanden“ bewertet.
 
-### Anlage 10 — (zu § 7 Abs. 2 und 6, § 47 Abs. 11)
+Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Einzelanforderungen Leistungspunkte entsprechend ihrer Anzahl, Zusammensetzung und Schwierigkeit zugeteilt. Soweit eine Anforderung ganz oder teilweise erfüllt ist, wird die jeweilige Anzahl von Punkten vollständig oder anteilig der Leistung zugerechnet. Der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl wird mit einer Dezimalstelle hinter dem Komma ohne Auf- oder Abrundung berechnet.
+
+2.2 Erbringen von Leistungsnachweisen, Bestehen von Teilprüfungen und Prüfungen, Ermittlung des Ergebnisses einer Prüfung aus den Ergebnissen der Teilprüfungen
+
+Ein Leistungsnachweis ist erbracht, wenn der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl mindestens 70,0 % beträgt. Anderenfalls ist der Leistungsnachweis nicht erbracht.
+
+Bei der Bewertung der schriftlichen Aufsichtsarbeit in der Erlaubnisprüfung wird dem Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl folgendes Prüfungsergebnis zugeordnet:
+
+| Prozentanteil der Leistungspunkte | Prüfungsergebnis |  |
+| --- | --- | --- |
+|  | 100 bis 70,0 | Erlaubnisprüfung bestanden |
+| unter | 70,0 bis 50,0 | mündliche Ergänzungsprüfung erforderlich |
+| unter | 50,0 bis 0 | Erlaubnisprüfung nicht bestanden. |
+
+Ist eine mündliche Ergänzungsprüfung erforderlich und kann der Prüfungsteilnehmer in dieser Ergänzungsprüfung die in der Aufsichtsarbeit festgestellten Mängel ausgleichen, wird das Gesamtergebnis der Erlaubnisprüfung mit „bestanden“, anderenfalls mit „nicht bestanden“ festgestellt.
+
+Eine schriftliche theoretische Teilprüfung einer Berechtigungsprüfung ist bestanden, wenn der Prozentanteil der Summe der erreichten Leistungspunkte an der erreichbaren Gesamtpunktzahl mindestens 70,0 % beträgt. Anderenfalls ist die Teilprüfung nicht bestanden. Für die Bewertung einer mündlichen theoretischen Teilprüfung und der praktischen Teilprüfung wird diese Zuordnung des Prüfungsergebnisses zu den Leistungen sinngemäß angewendet.
+
+Eine Berechtigungsprüfung ist insgesamt bestanden, wenn beide Teilprüfungen bestanden sind. Anderenfalls ist die Berechtigungsprüfung nicht bestanden.
+
+### Anlage 10 — (zu § 7 Abs. 2 und 6, § 47 Abs. 11) Anforderungen für das Tauglichkeitszeugnis Klasse 3 für Fluglotsen
+
+(Fundstelle: BGBl. I 2008, 1975 - 1979)
 
 1. Organisation der flugmedizinischen Dienste
 
-1.1 Aufsichtsbehörde Die Aufsichtsbehörde lässt flugmedizinische Untersuchungsstellen zu (Anerkennung). Die Anerkennung von Flugmedizinern erfolgt aufgrund einer gutachtlichen Stellungnahme eines von der Aufsichtsbehörde anerkannten flugmedizinischen Zentrums. Die Aufsichtsbehörde führt eine Liste über die anerkannten flugmedizinischen Untersuchungsstellen. Die Aufsichtsbehörde kann hinsichtlich Art und Umfang der Untersuchungen sowie der anzuwendenden Standards unter Berücksichtung von europäischen und internationalen Vorgaben für Tauglichkeitsuntersuchungen von Fluglotsen nähere Bestimmungen erlassen und entscheidet in fachmedizinischen Grundsatzfragen. Hierbei kann die Aufsichtsbehörde die Fachkompetenz von anerkannten flugmedizinischen Zentren zu Hilfe nehmen. Ärztliche Befunde sind als besondere Arten personenbezogener Daten im Sinne des § 3 Abs. 9 des Bundesdatenschutzgesetzes besonders gegen unbefugte Kenntnisnahme durch Dritte zu schützen, sie unterliegen der ärztlichen Schweigepflicht und verbleiben bei den untersuchenden flugmedizinischen Untersuchungsstellen. Die flugmedizinischen Untersuchungsstellen unterrichten die Aufsichtsbehörde lediglich über das Endergebnis einer Tauglichkeitsuntersuchung.
+1.1 Aufsichtsbehörde
 
-1.2 Flugmedizinisches Zentrum Die Anerkennung und die erneute Anerkennung als flugmedizinisches Zentrum liegen im Ermessen der Aufsichtsbehörde. Die Aufsichtsbehörde kann eine Einrichtung als flugmedizinisches Zentrum anerkennen, wenn diese a)in Verbindung mit einem entsprechenden Krankenhaus oder einem medizinischen Institut steht;b)sich mit klinischer Flugmedizin und dazugehörigen Themen befasst;c)von einem anerkannten Flugmediziner geleitet wird, der die Untersuchungsergebnisse koordiniert, die Berichte und Zeugnisse unterschreibt und unter seinen Mitarbeitern entsprechend ausgebildete Ärzte mit Erfahrung in der Flugmedizin hat;d)mit medizinisch-technischen Geräten ausgerüstet ist, die für flugmedizinische Untersuchungen nach den näheren Vorgaben der Aufsichtsbehörde notwendig sind.Die Anerkennung berechtigt, auf der Grundlage von medizinischen Untersuchungen nach dieser Anlage Tauglichkeitszeugnisse auszustellen, die für die Ausübung von Tätigkeiten in der Flugverkehrskontrolle notwendig sind. in Verbindung mit einem entsprechenden Krankenhaus oder einem medizinischen Institut steht; sich mit klinischer Flugmedizin und dazugehörigen Themen befasst; von einem anerkannten Flugmediziner geleitet wird, der die Untersuchungsergebnisse koordiniert, die Berichte und Zeugnisse unterschreibt und unter seinen Mitarbeitern entsprechend ausgebildete Ärzte mit Erfahrung in der Flugmedizin hat; mit medizinisch-technischen Geräten ausgerüstet ist, die für flugmedizinische Untersuchungen nach den näheren Vorgaben der Aufsichtsbehörde notwendig sind.
+Die Aufsichtsbehörde lässt flugmedizinische Untersuchungsstellen zu (Anerkennung). Die Anerkennung von Flugmedizinern erfolgt aufgrund einer gutachtlichen Stellungnahme eines von der Aufsichtsbehörde anerkannten flugmedizinischen Zentrums. Die Aufsichtsbehörde führt eine Liste über die anerkannten flugmedizinischen Untersuchungsstellen.
 
-1.3 Anerkannter Flugmediziner Die Aufsichtsbehörde kann approbierte und qualifizierte Ärzte als flugmedizinische Untersuchungsstellen anerkennen, wenn sie ihre Qualifizierung durch eine Zusatzausbildung nach Nummer 1.4 nachgewiesen haben. Die Anerkennung berechtigt sie, Untersuchungen für Tauglichkeitszeugnisse der Klasse 3 durchzuführen und diese Zeugnisse zu erteilen, die für die Ausübung von Tätigkeiten in der Flugverkehrskontrolle (FVK) notwendig sind. Die Anerkennung erfolgt auf der Grundlage einer gutachtlichen Stellungnahme eines flugmedizinischen Zentrums. Soweit ein anerkannter Flugmediziner weiterführende Untersuchungen durch einen Facharzt anordnet, muss der ausgewählte Facharzt zuvor von der Aufsichtsbehörde bestätigt oder freigegeben werden („anerkannter Facharzt“). Die Aufsichtsbehörde legt fest, welcher Informationen sie hierfür bedarf.
+Die Aufsichtsbehörde kann hinsichtlich Art und Umfang der Untersuchungen sowie der anzuwendenden Standards unter Berücksichtung von europäischen und internationalen Vorgaben für Tauglichkeitsuntersuchungen von Fluglotsen nähere Bestimmungen erlassen und entscheidet in fachmedizinischen Grundsatzfragen. Hierbei kann die Aufsichtsbehörde die Fachkompetenz von anerkannten flugmedizinischen Zentren zu Hilfe nehmen.
 
-1.4 Ausbildung der anerkannten Flugmediziner Der anerkannte Flugmediziner muss sich der Bedeutung seines Auftrags und seiner Verantwortung umfassend bewusst sein. Die Fehleinschätzung der Tauglichkeit eines Bewerbers oder Lizenzinhabers, die es einer körperlich oder psychologisch untauglichen Person ermöglicht, die Rechte ihrer Lizenz auszuüben, kann schwerwiegende Auswirkungen auf die Sicherheit in der Flugverkehrskontrolle haben. Der anerkannte Flugmediziner muss ein ausgebildeter und approbierter Arzt mit entsprechender Zusatzausbildung im Bereich Flugmedizin sein. Anerkannte Flugmediziner haben praktische Kenntnisse und Erfahrungen im Arbeitsumfeld der Flugverkehrskontrolle zu erwerben. Die Anerkennung berechtigt, auf der Grundlage von medizinischen Untersuchungen nach dieser Anlage Tauglichkeitszeugnisse auszustellen, die für die Ausübung von Tätigkeiten in der Flugverkehrskontrolle notwendig sind. Voraussetzung für die Aufrechterhaltung der Anerkennung ist, dass der entsprechende Arzt die medizinischen Untersuchungen in Übereinstimmung mit den geltenden Regeln durchführt, die Ausgangsbedingungen für die Anerkennung erfüllt (z. B. Besitz des Zertifikats über einen Aufbaulehrgang in Flugmedizin – JAR FCL3 oder Gleichwertiges –) und sein flugmedizinisches Wissen, z. B. durch die Teilnahme an Kursen, Seminaren, Erfahrungen in der Luftfahrt immer auf aktuellem Stand hält.
+Ärztliche Befunde sind als besondere Arten personenbezogener Daten im Sinne des § 3 Abs. 9 des Bundesdatenschutzgesetzes besonders gegen unbefugte Kenntnisnahme durch Dritte zu schützen, sie unterliegen der ärztlichen Schweigepflicht und verbleiben bei den untersuchenden flugmedizinischen Untersuchungsstellen. Die flugmedizinischen Untersuchungsstellen unterrichten die Aufsichtsbehörde lediglich über das Endergebnis einer Tauglichkeitsuntersuchung.
 
-1.4.1 Qualifizierungslehrgang für die (Tauglichkeits-)Bewertung Klasse 3 Der Qualifizierungslehrgang „(Tauglichkeits-)Bewertung Klasse 3“ (einschließlich praktischer Betätigung) für Ärzte, die die medizinische Untersuchung von Fluglotsen und Auszubildenden durchführen, sollte folgende Themen umfassen: Luftverkehrsregeln und Luftfahrtgesetze, medizinische Themen, Psychologie, flugverkehrskontrollbezogene Themen wie Organisation und Struktur von Flugsicherungen und internationalen Organisationen, Kenntnisse über Lotsenarbeitsplätze und -aufgaben, Luftfahrtpsychologie mit Bezug auf Flugverkehrskontrolle, menschliche Faktoren in der Flugverkehrskontrolle einschließlich Team Resource Management (TRM) sowie aktuelle und zukünftige Flugverkehrskontroll-Systeme. Dieser Lehrgang sollte auch die Möglichkeit bieten, Erfahrungen in Flugverkehrskontroll-Simulationen zu sammeln. Er ist mit einer Prüfung abzuschließen.
+1.2 Flugmedizinisches Zentrum
 
-1.4.2 Auffrischungslehrgang Alle anerkannten Flugmediziner sollten regelmäßig an Auffrischungslehrgängen teilnehmen. Auffrischungslehrgänge sollten Vorträge über die Weiterentwicklung/Veränderungen in der Flugmedizin und im Arbeitsumfeld der Fluglotsen umfassen. Dies schließt die Teilnahme an wissenschaftlichen Treffen oder Konferenzen zur Flugmedizin ein. Praktische Übungen sollten einen wichtigen Bestandteil der Auffrischungslehrgänge darstellen. Ob hierbei eine Bewertung oder Prüfung durchgeführt wird, liegt im Ermessen der Aufsichtsbehörde.
+Die Anerkennung und die erneute Anerkennung als flugmedizinisches Zentrum liegen im Ermessen der Aufsichtsbehörde.
 
-2. Verminderung der Tauglichkeit/Technische Hilfsmittel Die Inhaber von Fluglotsen- und Auszubildendenlizenzen müssen Mindeststandards an Tauglichkeit nachweisen, um sicherzustellen, dass sie Flugverkehrskontrollaufgaben übernehmen und das Risiko einer plötzlichen, unvorhersehbaren geistigen oder körperlichen Unfähigkeit, die mit der Lizenz verbundenen Rechte wahrzunehmen (Inkapazitierung), weitestgehend minimieren können. Die Aufsichtsbehörde ist zudem befugt, detaillierte Anforderungen und Verfahren zur Feststellung von medizinischen Sachverhalten, die zu einer Einschränkung oder des Wegfalls der medizinischen Tauglichkeit führen können – insbesondere im Hinblick auf Verletzung, Erkrankung, Schwangerschaft und Missbrauch psychoaktiver Substanzen oder sonstigen Sachverhalten – festzulegen. Wenn zur Erfüllung der Tauglichkeitsanforderungen mechanische oder elektromechanische Hilfen verwendet werden, sind diese von Spezialisten für das getestete Gerät in Zusammenarbeit mit einem Flugsicherungsexperten auf ihre Funktionsfähigkeit in einem betrieblichen Umfeld zu testen, um zu gewährleisten, dass es durch den Einsatz des Geräts nicht zu Störungen kommt. Es kann auch erforderlich werden, dass der zuständige Facharzt die betreffende Person im betrieblichen Umfeld beurteilt, während sie die Hilfe benutzt.
+Die Aufsichtsbehörde kann eine Einrichtung als flugmedizinisches Zentrum anerkennen, wenn diese
 
-3. Tauglichkeitszeugnisse Das jeweils erste Tauglichkeitszeugnis Klasse 3 wird von einem anerkannten flugmedizinischen Zentrum oder einem anerkannten Flugmediziner, der der direkten Qualitätskontrolle eines flugmedizinischen Zentrums untersteht, erteilt. Verlängerungen oder Erneuerungen des Tauglichkeitszeugnisses Klasse 3 werden von einer flugmedizinischen Untersuchungsstelle erteilt. Das Tauglichkeitszeugnis enthält folgende Informationen: (1)Ausstellungsstaat(2)Referenznummer(3)Klasse des Tauglichkeitszeugnisses(4)Vollständiger Name(5)Geburtsdatum(6)Staatsangehörigkeit(7)Datum und Ort der Erstuntersuchung(8)Datum der letzten Elektrokardiographie(9)Datum der letzten Audiometrie10)Einschränkungen, Auflagen, Abweichungen11)Name, Nummer und Unterschrift der von der Aufsichtsbehörde anerkannten flugmedizinischen Untersuchungsstelle12)Datum der allgemeinen Untersuchung13)Gültigkeitsdauer der Bescheinigung14)Unterschrift des Bewerbers Ausstellungsstaat Referenznummer Klasse des Tauglichkeitszeugnisses Vollständiger Name Geburtsdatum Staatsangehörigkeit Datum und Ort der Erstuntersuchung Datum der letzten Elektrokardiographie Datum der letzten Audiometrie Einschränkungen, Auflagen, Abweichungen Name, Nummer und Unterschrift der von der Aufsichtsbehörde anerkannten flugmedizinischen Untersuchungsstelle Datum der allgemeinen Untersuchung Gültigkeitsdauer der Bescheinigung Unterschrift des Bewerbers
+a) in Verbindung mit einem entsprechenden Krankenhaus oder einem medizinischen Institut steht;
+
+b) sich mit klinischer Flugmedizin und dazugehörigen Themen befasst;
+
+c) von einem anerkannten Flugmediziner geleitet wird, der die Untersuchungsergebnisse koordiniert, die Berichte und Zeugnisse unterschreibt und unter seinen Mitarbeitern entsprechend ausgebildete Ärzte mit Erfahrung in der Flugmedizin hat;
+
+d) mit medizinisch-technischen Geräten ausgerüstet ist, die für flugmedizinische Untersuchungen nach den näheren Vorgaben der Aufsichtsbehörde notwendig sind.
+
+Die Anerkennung berechtigt, auf der Grundlage von medizinischen Untersuchungen nach dieser Anlage Tauglichkeitszeugnisse auszustellen, die für die Ausübung von Tätigkeiten in der Flugverkehrskontrolle notwendig sind.
+
+1.3 Anerkannter Flugmediziner
+
+Die Aufsichtsbehörde kann approbierte und qualifizierte Ärzte als flugmedizinische Untersuchungsstellen anerkennen, wenn sie ihre Qualifizierung durch eine Zusatzausbildung nach Nummer 1.4 nachgewiesen haben. Die Anerkennung berechtigt sie, Untersuchungen für Tauglichkeitszeugnisse der Klasse 3 durchzuführen und diese Zeugnisse zu erteilen, die für die Ausübung von Tätigkeiten in der Flugverkehrskontrolle (FVK) notwendig sind. Die Anerkennung erfolgt auf der Grundlage einer gutachtlichen Stellungnahme eines flugmedizinischen Zentrums.
+
+Soweit ein anerkannter Flugmediziner weiterführende Untersuchungen durch einen Facharzt anordnet, muss der ausgewählte Facharzt zuvor von der Aufsichtsbehörde bestätigt oder freigegeben werden („anerkannter Facharzt“). Die Aufsichtsbehörde legt fest, welcher Informationen sie hierfür bedarf.
+
+1.4 Ausbildung der anerkannten Flugmediziner
+
+Der anerkannte Flugmediziner muss sich der Bedeutung seines Auftrags und seiner Verantwortung umfassend bewusst sein. Die Fehleinschätzung der Tauglichkeit eines Bewerbers oder Lizenzinhabers, die es einer körperlich oder psychologisch untauglichen Person ermöglicht, die Rechte ihrer Lizenz auszuüben, kann schwerwiegende Auswirkungen auf die Sicherheit in der Flugverkehrskontrolle haben. Der anerkannte Flugmediziner muss ein ausgebildeter und approbierter Arzt mit entsprechender Zusatzausbildung im Bereich Flugmedizin sein. Anerkannte Flugmediziner haben praktische Kenntnisse und Erfahrungen im Arbeitsumfeld der Flugverkehrskontrolle zu erwerben. Die Anerkennung berechtigt, auf der Grundlage von medizinischen Untersuchungen nach dieser Anlage Tauglichkeitszeugnisse auszustellen, die für die Ausübung von Tätigkeiten in der Flugverkehrskontrolle notwendig sind. Voraussetzung für die Aufrechterhaltung der Anerkennung ist, dass der entsprechende Arzt die medizinischen Untersuchungen in Übereinstimmung mit den geltenden Regeln durchführt, die Ausgangsbedingungen für die Anerkennung erfüllt (z. B. Besitz des Zertifikats über einen Aufbaulehrgang in Flugmedizin – JAR FCL3 oder Gleichwertiges –) und sein flugmedizinisches Wissen, z. B. durch die Teilnahme an Kursen, Seminaren, Erfahrungen in der Luftfahrt immer auf aktuellem Stand hält.
+
+1.4.1 Qualifizierungslehrgang für die (Tauglichkeits-)Bewertung Klasse 3
+
+Der Qualifizierungslehrgang „(Tauglichkeits-)Bewertung Klasse 3“ (einschließlich praktischer Betätigung) für Ärzte, die die medizinische Untersuchung von Fluglotsen und Auszubildenden durchführen, sollte folgende Themen umfassen:
+
+Luftverkehrsregeln und Luftfahrtgesetze, medizinische Themen, Psychologie, flugverkehrskontrollbezogene Themen wie Organisation und Struktur von Flugsicherungen und internationalen Organisationen, Kenntnisse über Lotsenarbeitsplätze und -aufgaben, Luftfahrtpsychologie mit Bezug auf Flugverkehrskontrolle, menschliche Faktoren in der Flugverkehrskontrolle einschließlich Team Resource Management (TRM) sowie aktuelle und zukünftige Flugverkehrskontroll-Systeme. Dieser Lehrgang sollte auch die Möglichkeit bieten, Erfahrungen in Flugverkehrskontroll-Simulationen zu sammeln. Er ist mit einer Prüfung abzuschließen.
+
+1.4.2 Auffrischungslehrgang
+
+Alle anerkannten Flugmediziner sollten regelmäßig an Auffrischungslehrgängen teilnehmen. Auffrischungslehrgänge sollten Vorträge über die Weiterentwicklung/Veränderungen in der Flugmedizin und im Arbeitsumfeld der Fluglotsen umfassen. Dies schließt die Teilnahme an wissenschaftlichen Treffen oder Konferenzen zur Flugmedizin ein. Praktische Übungen sollten einen wichtigen Bestandteil der Auffrischungslehrgänge darstellen.
+
+Ob hierbei eine Bewertung oder Prüfung durchgeführt wird, liegt im Ermessen der Aufsichtsbehörde.
+
+2. Verminderung der Tauglichkeit/Technische Hilfsmittel
+
+Die Inhaber von Fluglotsen- und Auszubildendenlizenzen müssen Mindeststandards an Tauglichkeit nachweisen, um sicherzustellen, dass sie Flugverkehrskontrollaufgaben übernehmen und das Risiko einer plötzlichen, unvorhersehbaren geistigen oder körperlichen Unfähigkeit, die mit der Lizenz verbundenen Rechte wahrzunehmen (Inkapazitierung), weitestgehend minimieren können.
+
+Die Aufsichtsbehörde ist zudem befugt, detaillierte Anforderungen und Verfahren zur Feststellung von medizinischen Sachverhalten, die zu einer Einschränkung oder des Wegfalls der medizinischen Tauglichkeit führen können – insbesondere im Hinblick auf Verletzung, Erkrankung, Schwangerschaft und Missbrauch psychoaktiver Substanzen oder sonstigen Sachverhalten – festzulegen.
+
+Wenn zur Erfüllung der Tauglichkeitsanforderungen mechanische oder elektromechanische Hilfen verwendet werden, sind diese von Spezialisten für das getestete Gerät in Zusammenarbeit mit einem Flugsicherungsexperten auf ihre Funktionsfähigkeit in einem betrieblichen Umfeld zu testen, um zu gewährleisten, dass es durch den Einsatz des Geräts nicht zu Störungen kommt. Es kann auch erforderlich werden, dass der zuständige Facharzt die betreffende Person im betrieblichen Umfeld beurteilt, während sie die Hilfe benutzt.
+
+3. Tauglichkeitszeugnisse
+
+Das jeweils erste Tauglichkeitszeugnis Klasse 3 wird von einem anerkannten flugmedizinischen Zentrum oder einem anerkannten Flugmediziner, der der direkten Qualitätskontrolle eines flugmedizinischen Zentrums untersteht, erteilt.
+
+Verlängerungen oder Erneuerungen des Tauglichkeitszeugnisses Klasse 3 werden von einer flugmedizinischen Untersuchungsstelle erteilt.
+
+Das Tauglichkeitszeugnis enthält folgende Informationen:
+
+(1) Ausstellungsstaat
+
+(2) Referenznummer
+
+(3) Klasse des Tauglichkeitszeugnisses
+
+(4) Vollständiger Name
+
+(5) Geburtsdatum
+
+(6) Staatsangehörigkeit
+
+(7) Datum und Ort der Erstuntersuchung
+
+(8) Datum der letzten Elektrokardiographie
+
+(9) Datum der letzten Audiometrie
+
+10) Einschränkungen, Auflagen, Abweichungen
+
+11) Name, Nummer und Unterschrift der von der Aufsichtsbehörde anerkannten flugmedizinischen Untersuchungsstelle
+
+12) Datum der allgemeinen Untersuchung
+
+13) Gültigkeitsdauer der Bescheinigung
+
+14) Unterschrift des Bewerbers
+
+Muster eines Tauglichkeitszeugnisses der Klasse 3:
+
+Deckblatt
+
+| Bundesrepublik Deutschland Federal Republic of Germany | Anforderungen und Anmerkungen: Die Größe der Seite ist 1/8 von A4 (A7). Das gesamte Zeugnis ist auf eine Seite eines A4-Papiers zu drucken. Es ist Sicherheitspapier mit nicht zu kopierenden Merkmalen zu verwenden. Der gedruckte Text erscheint in deutscher und englischer Sprache. Gefaltet passt das Tauglichkeitszeugnis in die Plastikhülle für die Fluglotsenlizenz. |
+| --- | --- |
+| Tauglichkeitszeugnis Klasse 3 für eine Fluglotsenlizenz European Class 3 Medical Certificate |  |
+| Ausgestellt nach den Bestimmungen des Anhangs I der ICAO und den Eurocontrol-Anforderungen Requirements for European Class 3 Medical Certification of Air Traffic Controllers Issued in accordance with ICAO Annex I and Eurocontrol Requirements for European Class 3 Medical Certification of Air Traffic Controllers |  |
+
+Seite 2
+
+| Einschränkungen/Limitations Beschreibung/Description | Hier ist eine Beschreibung aller Einschränkungen des Zeugnisses einzugeben. |
+| --- | --- |
+
+Seite 3
+
+| Ausstellungsstaat/State of Issue | Jedem Zeugnis wird eine eigene Nummer zugewiesen. |
+| --- | --- |
+| Deutschland/Germany |  |
+| Referenznummer/Reference Number .......... |  |
+| Vor- und Nachname des Inhabers/ Last and first name of holder .......... | Die Namen sollten vollständig ausgeschrieben werden. |
+| Geburtsort und -datum/ Date and place of birth .......... | Hier wird das normale Datumsformat verwendet, d. h. Tag-Monat-Jahr (z. B. 19-09-1973). |
+| Staatsangehörigkeit/Nationality |  |
+| Unterschrift des Inhabers/Signature of holder .......... |  |
+
+Seite 4
+
+| Klasse des Tauglichkeitszeugnisses/ Class of Certificate ........... |  |
+| --- | --- |
+| Gültig bis/Expiry Date .......... |  |
+| Ausstellungsdatum/Date of Issue ........... |  |
+| Name, Nummer und Unterschrift des von der Aufsichtsbehörde anerkannten Flugmediziners/ Name, number and signature of the Authorised Medical Examiner .......... |  |
+| Siegel oder Stempel/Stamp | Siegel oder Stempel können elektronisch oder manuell eingefügt werden. |
+
+Seiten 5 und 6
+
+| Erstuntersuchung/Initial Medical Examination: Datum/Date: .......... | Land/State: Deutschland/Germany |  |
+| --- | --- | --- |
+| Datum der/Date of | Letzten/Last | Nächsten/Next |
+| Allgemeinen Untersuchung/General Examination | .......... | .......... |
+| Elektrokardiographie/Electrocardiogram | .......... | .......... |
+| Audiometrie/Audiogram | .......... | .......... |
+| Augenuntersuchung/Ophthalmology | .......... | .......... |
+
+Seiten 7 und 8
+
+Tauglichkeitszeugnis: Zusammenfassung der regelmäßigen Anforderungen/ Medical Certification summary of Minimum Periodic Requirements
+
+| Erstuntersuchung/Initial Examination | Anerkanntes flugmedizinisches Zentrum/ Aeromedical Centre (AMC) |
+| --- | --- |
+| Ausstellung des Tauglichkeitszeugnisses/ Issue of Medical Certificate | Erstes Zeugnis/Initial: Anerkanntes flugmedizinisches Zentrum oder anerkannter Flugmediziner, der der direkten Qualitätskontrolle eines anerkannten flugmedizinischen Zentrums untersteht/ Aeromedical Centre (AMC) or Authorized Medical Examiner (AME) under the quality control of an AMC Erneuerung/Renewal: Anerkanntes flugmedizinisches Zentrum oder anerkannter Flugmediziner/ AMC or AME. |
+| Gültigkeitsdauer des Tauglichkeitszeugnisses/ Validity of Medical Certificate | Bis 40 Jahre/Under 40 – 2 Jahre/2 years Ab 40 Jahre/Over 40 – 1 Jahr/1 year |
+| Blutuntersuchung/Blood Tests | Bei der Erstuntersuchung/At initial examination Bis 40 Jahre/Under 40 – alle 4 Jahre/4 yearly Ab 40 Jahre/Over 40 – alle 2 Jahre/2 yearly |
+| Thorax-/Röntgenaufnahme und EEG/ Chest X-Ray and EEG | Wenn medizinisch indiziert/If medically indicated |
+| Elektrokardiographie/Electrocardiogram | Bei der Erstuntersuchung/At initial examination Bis 30 Jahre/Under 30 – alle 4 Jahre/4 yearly Ab 30 Jahre/Over 30 – alle 2 Jahre/2 yearly |
+| Audiometrie/Audiogram | Bei der Erstuntersuchung/At initial examination Bis 40 Jahre/Under 40 – alle 4 Jahre/4 yearly Ab 40 Jahre/Over 40 – alle 2 Jahre/2 yearly |
+| Umfassende Augenuntersuchung/ Comprehensive Ophthalmological Examination | Bei der Erstuntersuchung/At initial examination Bis zu +5/-6 Dioptrien/Within +5/-6 dioptres – alle 5 Jahre/5 yearly Mehr als +5/-6 Dioptrien/Above +5/-6 dioptres – alle 2 Jahre/2 yearly Wenn sich bei Verlängerungs- oder Erneuerungsuntersuchungen das Niveau der funktionellen Leistung erheblich geändert hat oder die Werte (0,7, 0,7, 1,0) nur mit Sehhilfe erreicht werden können. |
+| Tonometrie/Tonometry | Ab 40 Jahre/Over 40 – alle 2 Jahre/2 yearly |
+| Lungenfunktionstest/ Pulmonory Function Test | Bei der Erstuntersuchung/At initial examination Bei der Erneuerungsuntersuchung, wenn medizinisch indiziert/ At renewal if medically indicated |
+| Harnanalyse/Urinanalysis | Bei jeder Untersuchung/At every examination |

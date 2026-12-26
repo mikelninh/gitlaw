@@ -2,6 +2,7 @@
 
 **Abkürzung:** PsychPbG
 **Ausfertigungsdatum:** 2015-12-21
+**Stand:** Geändert durch Art. 2 G v. 30.11.2026 I Nr. 360
 
 ---
 
@@ -30,6 +31,8 @@ Dieses Gesetz regelt für die psychosoziale Prozessbegleitung nach § 406g der S
 1. ein Hochschulabschluss im Bereich Sozialpädagogik, Soziale Arbeit, Pädagogik, Psychologie oder eine abgeschlossene Berufsausbildung in einem dieser Bereiche sowie
 
 2. der Abschluss einer von einem Land anerkannten Aus- oder Weiterbildung zum psychosozialen Prozessbegleiter.
+
+Der psychosoziale Prozessbegleiter muss praktische Berufserfahrung in einem der unter Satz 1 Nummer 1 genannten Bereiche haben.
 
 (3) Der psychosoziale Prozessbegleiter stellt in eigener Verantwortung sicher, dass er über die notwendige persönliche Qualifikation verfügt. Dazu gehören insbesondere Beratungskompetenz, Kommunikations- und Kooperationsfähigkeit, Konfliktfähigkeit, Belastbarkeit sowie organisatorische Kompetenz.
 
@@ -62,6 +65,8 @@ Der beigeordnete psychosoziale Prozessbegleiter erhält für die Wahrnehmung sei
 2. im gerichtlichen Verfahren im ersten Rechtszug in Höhe von 370 Euro,
 
 3. nach Abschluss des erstinstanzlichen Verfahrens in Höhe von 210 Euro.
+
+Mit der Vergütung nach Satz 1 sind auch Ansprüche auf Ersatz anlässlich der Ausübung der psychosozialen Prozessbegleitung entstandener Aufwendungen und Auslagen sowie Ansprüche auf Ersatz der auf die Vergütung entfallenden Umsatzsteuer abgegolten.
 
 ### § 7 — Entstehung des Anspruchs
 

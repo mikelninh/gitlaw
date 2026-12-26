@@ -2,7 +2,8 @@
 
 **Abkürzung:** EinsatzWVG
 **Ausfertigungsdatum:** 2007-12-12
-**Stand:** Neugefasst durch Bek. v. 4.9.2012 I 2070;
+**Stand:** zuletzt geändert durch Art. 13 G v. 27.2.2025 I Nr. 72
+**Hinweis:** Neugefasst durch Bek. v. 4.9.2012 I 2070;
 
 ---
 
@@ -23,6 +24,8 @@ Einsatzgeschädigte im Sinne dieses Gesetzes sind
 4. Arbeitnehmerinnen und Arbeitnehmer des Bundes, mit Ausnahme der bei deutschen Dienststellen im Ausland eingestellten Ortskräfte, sowie
 
 5. Helferinnen und Helfer des Technischen Hilfswerks nach § 2 Absatz 1 des THW-Gesetzes,
+
+die eine nicht nur geringfügige gesundheitliche Schädigung durch einen Einsatzunfall im Sinne von § 87 des Soldatenversorgungsgesetzes oder § 31a des Beamtenversorgungsgesetzes erlitten haben.
 
 ### § 2 — Anwendungsbereich
 
@@ -64,6 +67,8 @@ Einsatzgeschädigte im Sinne dieses Gesetzes sind
 
 2. Leistungen zur beruflichen Qualifizierung nach § 3 oder anderen Gesetzen
 
+benötigen, um die Aufnahme der bisherigen beruflichen Tätigkeit, eine Weiterverwendung nach diesem Gesetz oder eine sonstige Eingliederung in das Arbeitsleben zu erreichen. Die Schutzzeit beginnt mit der Feststellung des Einsatzunfalls.
+
 (2) Während der Schutzzeit dürfen
 
 1. Einsatzgeschädigte nach § 1 Nummer 1 bis 3 oder 5, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, wegen durch den Einsatzunfall bedingter Dienstunfähigkeit nur auf eigenen Antrag in den Ruhestand versetzt oder entlassen werden, wobei § 34 Absatz 1 Satz 1 Nummer 2 des Bundesbeamtengesetzes bei mangelnder Bewährung wegen allein fehlender gesundheitlicher Eignung, die auf dem Einsatzunfall beruht, nicht anzuwenden ist, und
@@ -75,6 +80,8 @@ Einsatzgeschädigte im Sinne dieses Gesetzes sind
 1. erreicht sind oder
 
 2. voraussichtlich nicht mehr erreicht werden können.
+
+Außer in den Fällen des § 3 Absatz 3 Satz 3 endet die Schutzzeit spätestens fünf Jahre nach Beginn des Bezugs von Leistungen nach § 3. Sie kann um bis zu drei Jahre verlängert werden, wenn festgestellt wird, dass in dieser Zeit das Erreichen der Ziele nach Absatz 1 zu erwarten ist. Sie endet in jedem Fall spätestens mit Ablauf des Monats, in dem die oder der Einsatzgeschädigte das 65. Lebensjahr vollendet.
 
 (4) Die Feststellungen nach Absatz 3 Satz 1 und 3 trifft die Stelle, die für die Kündigung, Entlassung oder Versetzung in den Ruhestand zuständig ist. Für Einsatzgeschädigte nach § 1 Nummer 5 trifft die Feststellung die Bundesanstalt Technisches Hilfswerk.
 
@@ -116,6 +123,20 @@ Einsatzgeschädigte im Sinne dieses Gesetzes sind
 
 2. die sich auf eigenen Antrag haben entlassen lassen oder deren Entlassung als Entlassung auf eigenen Antrag gilt
 
+und deren gesundheitliche Schädigung jeweils erst danach erkannt worden ist, sind auf schriftlichen oder elektronischen Antrag in ein Wehrdienstverhältnis besonderer Art einzustellen. Die §§ 37 und 38 des Soldatengesetzes gelten ungeachtet der Voraussetzungen der körperlichen Eignung nach § 37 Absatz 1 Nummer 3 des Soldatengesetzes entsprechend. Satz 1 gilt nicht, wenn
+
+1. die gesundheitliche Schädigung nicht ausschlaggebend für die Nichteingliederung in das Arbeitsleben ist,
+
+2. die gesundheitliche Schädigung eine bereits erfolgte Eingliederung in das Arbeitsleben nicht behindert,
+
+3. die Einstellung nicht das Erreichen eines der Ziele des § 4 Absatz 1 erwarten lässt,
+
+4. Einsatzversorgung nach § 90 des Soldatenversorgungsgesetzes gewährt worden ist oder
+
+5. eine Einstellung nach Satz 1 bereits zu einem inzwischen wieder beendeten Wehrdienstverhältnis geführt hat.
+
+Die Einstellung erfolgt mit dem Dienstgrad, der endgültig verliehen worden ist. Ist dieser niedriger als der Dienstgrad, der am Ende des Wehrdienstverhältnisses geführt wurde, erfolgt die Einstellung mit dem höheren Dienstgrad.
+
 (6) Der Antrag nach Absatz 5 Satz 1 ist innerhalb einer Ausschlussfrist von zwei Jahren nach Eintritt des Einsatzunfalls zu stellen. Bei einer Erkrankung, die nach § 87 Absatz 2 des Soldatenversorgungsgesetzes als Einsatzunfall gilt, beginnt die Ausschlussfrist im Zeitpunkt der erstmaligen ärztlichen Diagnose der Erkrankung, sofern die oder der Einsatzgeschädigte zu diesem Zeitpunkt zumindest annehmen kann, dass die Erkrankung im Zusammenhang mit einem Einsatz steht. Nach Ablauf der Ausschlussfrist erfolgt die Einstellung nur, wenn seit dem Eintritt des Einsatzunfalls noch nicht zehn Jahre vergangen sind und gleichzeitig mit dem Antrag Umstände glaubhaft gemacht werden, nach denen die oder der Einsatzgeschädigte mit der Möglichkeit einer den Anspruch auf die Einstellung nach Absatz 5 begründenden Folge des Unfalls nicht rechnen konnte oder durch die sie oder er gehindert war, den Antrag zu stellen. Der Antrag muss, nachdem mit der Möglichkeit einer den Anspruch auf die Einstellung begründenden Folge des Unfalls gerechnet werden konnte oder das Hindernis für den Antrag weggefallen ist, innerhalb von sechs Monaten gestellt werden.
 
 ### § 7 — Weiterverwendung als Berufssoldatin oder Berufssoldat
@@ -137,6 +158,8 @@ Einsatzgeschädigte im Sinne dieses Gesetzes sind
 1. in ein Beamtenverhältnis auf Probe mit einer Probezeit von sechs Monaten zu berufen, sofern sie nicht wegen ihres körperlichen Zustandes oder aus gesundheitlichen Gründen zur Erfüllung der mit dem neuen Amt verbundenen Dienstpflichten dauernd unfähig sind, oder
 
 2. als Arbeitnehmerin oder Arbeitnehmer mit einer Probezeit von sechs Monaten einzustellen, wenn sie in Bezug auf die künftige Tätigkeit arbeitsfähig sind und keine Beeinträchtigung entsprechend Nummer 1 vorliegt.
+
+§ 7 des Bundesbeamtengesetzes bleibt unberührt. Die Zuordnung zur jeweiligen Laufbahn richtet sich nach der spätestens während der Schutzzeit erworbenen Laufbahnbefähigung. Der Anspruch nach Satz 1 setzt voraus, dass die Einsatzgeschädigten nach § 1 Nummer 1 nicht bereits nach § 7 Absatz 1 berufen worden sind und kein Fall des § 7 Absatz 2 vorliegt. Bei Einstellungen nach Satz 1 Nummer 2 gilt § 6 Absatz 3 Nummer 3 für andere als das dort bezeichnete Wehrdienstverhältnis entsprechend.
 
 (2) Mit erfolgreichem Abschluss der Probezeit ist das Beamtenverhältnis auf Probe unter den Voraussetzungen des § 11 Absatz 1 des Bundesbeamtengesetzes in ein Beamtenverhältnis auf Lebenszeit umzuwandeln. Bei mangelnder Bewährung ist die Beamtin auf Probe oder der Beamte auf Probe zu entlassen. Dies gilt nicht bei mangelnder Bewährung wegen allein fehlender gesundheitlicher Eignung, die auf dem Einsatzunfall beruht, wenn die Beamtin auf Probe oder der Beamte auf Probe dienstfähig ist. Die Ernennung erfolgt im Eingangsamt der Laufbahn. Die laufbahnrechtlichen Bestimmungen für die Einstellung in ein höheres Amt als das Eingangsamt gelten entsprechend. Im Falle der Einstellung als Arbeitnehmerin oder Arbeitnehmer nach Absatz 1 Satz 1 Nummer 2 richten sich Art und Inhalt der zu übertragenden Tätigkeiten nach der individuellen Eignung und den tatsächlichen Beschäftigungsmöglichkeiten.
 
@@ -248,6 +271,8 @@ Einsatzgeschädigte nach § 1 Nummer 4, deren Erwerbsfähigkeit infolge des Eins
 
 2. als Arbeitnehmerin oder Arbeitnehmer mit einer Probezeit von sechs Monaten einzustellen, wenn sie in Bezug auf die künftige Tätigkeit arbeitsfähig sind und keine Beeinträchtigung entsprechend Nummer 1 vorliegt.
 
+Der Anspruch nach Satz 1 setzt voraus, dass die oder der Einsatzgeschädigte nach § 1 Nummer 5 nicht bereits aus einem früheren öffentlich-rechtlichen Dienstverhältnis in den Ruhestand getreten oder versetzt worden war und sie oder er nicht die für ihr oder sein Beschäftigungsverhältnis geltende Regelaltersgrenze erreicht oder überschritten hat. § 8 Absatz 2 und 3 gilt entsprechend.
+
 (2) Absatz 1 gilt auch für Einsatzgeschädigte nach § 1 Nummer 5, die zum Zeitpunkt des Einsatzunfalls in einem Beschäftigungsverhältnis gestanden haben und deren gesundheitliche Schädigung erst nach Beendigung dieses Beschäftigungsverhältnisses erkannt worden ist. § 6 Absatz 6 und § 10 Absatz 2 gelten entsprechend.
 
 ### § 17 — Erstattungsanspruch
@@ -298,6 +323,16 @@ Soweit ein Dienstherr oder Arbeitgeber das Beschäftigungsverhältnis mit einer 
 
 4. Aufwendungen für Kinderbetreuung.
 
+Bezugspersonen sind:
+
+1. Verwandte ersten Grades,
+
+2. die Ehegattin oder der Ehegatte,
+
+3. die Lebenspartnerin oder der Lebenspartner,
+
+4. die Lebensgefährtin oder der Lebensgefährte, sofern sie oder er mit dem oder der Einsatzgeschädigten in häuslicher Gemeinschaft lebt.
+
 (2) Bei stationären Rehabilitationsmaßnahmen werden die Aufwendungen für eine Bezugsperson für bis zu drei Maßnahmen von jeweils höchstens dreiwöchiger Dauer erstattet.
 
 ## Abschnitt 7: Schlussvorschriften
@@ -320,13 +355,27 @@ Wird die Zusage der Umzugskostenvergütung nach § 4 Absatz 2 Nummer 3 des Bunde
 
 (4) Ist der Anspruch auf eine einmalige Unfallentschädigung nach § 20 Absatz 4 oder Absatz 5 in der Zeit vom 1. Dezember 2002 bis zum 12. Dezember 2011 entstanden, beträgt die Entschädigung
 
-1. nach § 20 Absatz 4150 000 Euro,
+1.
 
-2. nach § 20 Absatz 5 diesesGesetzes in Verbindung mit§ 43 Absatz 2 Nummer 1 des Beamtenversorgungsgesetzes100 000 Euro,
+| nach § 20 Absatz 4 | 150 000 Euro, |
+| --- | --- |
 
-3. nach § 20 Absatz 5 diesesGesetzes in Verbindung mit§ 43 Absatz 2 Nummer 2 desBeamtenversorgungsgesetzes40 000 Euro,
+2.
 
-4. nach § 20 Absatz 5 diesesGesetzes in Verbindung mit§ 43 Absatz 2 Nummer 3 desBeamtenversorgungsgesetzes20 000 Euro.
+| nach § 20 Absatz 5 dieses Gesetzes in Verbindung mit § 43 Absatz 2 Nummer 1 des Beamtenversorgungsgesetzes | 100 000 Euro, |
+| --- | --- |
+
+3.
+
+| nach § 20 Absatz 5 dieses Gesetzes in Verbindung mit § 43 Absatz 2 Nummer 2 des Beamtenversorgungsgesetzes | 40 000 Euro, |
+| --- | --- |
+
+4.
+
+| nach § 20 Absatz 5 dieses Gesetzes in Verbindung mit § 43 Absatz 2 Nummer 3 des Beamtenversorgungsgesetzes | 20 000 Euro. |
+| --- | --- |
+
+Aus gleichem Anlass bereits gewährte Leistungen nach § 20 Absatz 4 oder Absatz 5 sind anzurechnen.
 
 ### § 23 — Zuständiger Geschäftsbereich
 
@@ -339,3 +388,5 @@ Die Weiterverwendung nach diesem Gesetz erfolgt
 3. in den Fällen des § 20 in dem Geschäftsbereich, in den die Einsatzgeschädigten zum Zeitpunkt des Einsatzunfalls abgeordnet waren, und
 
 4. im Übrigen in dem Geschäftsbereich, dem die Einsatzgeschädigten angehören.
+
+Für Einsatzgeschädigte nach § 2 Absatz 2 Satz 1 gilt Satz 1 Nummer 1 mit der Maßgabe, dass sie, wenn sie zivilberuflich nicht dem Geschäftsbereich des Bundesministeriums der Verteidigung angehören, in ihrem bisherigen Geschäftsbereich weiterzuverwenden sind. Werden zum Bund abgeordnete Beschäftigte zeitlich befristet im Auswärtigen Dienst verwendet, erfolgt die Weiterverwendung im Geschäftsbereich des Bundesministeriums, dem sie vor der Verwendung im Auswärtigen Dienst angehört haben.

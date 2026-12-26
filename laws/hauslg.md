@@ -128,6 +128,8 @@ Die Erhebung von Steuern, Abgaben und Gebühren richtet sich für heimatlose Aus
 
 2. nicht wegen einer Straftat verurteilt worden ist; außer Betracht bleiben Verurteilungen zu Geldstrafe oder zu Jugend- oder Freiheitsstrafe bis zu einem Jahr, deren Vollstreckung zur Bewährung ausgesetzt wurde.
 
+Der Ehegatte und minderjährige ledige Kinder eines heimatlosen Ausländers werden nach Maßgabe des Satzes 1 mit ihm eingebürgert, auch wenn sie noch nicht seit sieben Jahren rechtmäßig ihren gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes haben. Für die Einbürgerung wird eine Gebühr in Höhe von 51 Euro erhoben.
+
 (2) Im übrigen gelten für heimatlose Ausländer die allgemeinen Vorschriften über die Einbürgerung.
 
 ### § 22

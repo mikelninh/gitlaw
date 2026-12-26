@@ -1,5 +1,4 @@
-# Anordnung über die Ernennung und Entlassung von Beamten im Bereich der
-Deutschen Bundespost POSTDIENST
+# Anordnung über die Ernennung und Entlassung von Beamten im Bereich der Deutschen Bundespost POSTDIENST
 
 **Abkürzung:** POSTDIENSTErnAnO 1991
 **Ausfertigungsdatum:** 1991-04-22
@@ -19,3 +18,5 @@ Für besondere Fälle behalten wir uns die Ernennung und Entlassung der in Absch
 Diese Anordnung tritt am 1. Juli 1991 in Kraft.
 
 ### Schlußformel
+
+Deutsche Bundespost POSTDIENST Generaldirektion Der Vorstand

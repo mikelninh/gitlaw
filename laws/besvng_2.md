@@ -8,12 +8,24 @@
 
 ### Inhaltsübersicht
 
+| Artikel I: | Neufassung des Bundesbesoldungsgesetzes |
+| --- | --- |
+| Artikel II: | Änderung des Ersten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern (1.BesVNG) |
+| Artikel III: | Anwendung der Übergangsvorschriften des Artikels II des 1.BesVNG auf Versorgungsempfänger |
+| Artikel IV: | Änderung des Bundesbeamtengesetzes und des Beamtenrechtsrahmengesetzes |
+| Artikel V: | Änderung anderer Gesetze |
+| Artikel VI: | Neufassung des Gesetzes über vermögenswirksame Leistungen für Beamte, Richter, Berufssoldaten und Soldaten auf Zeit sowie des Gesetzes über die Gewährung einer jährlichen Sonderzuwendung |
+| Artikel VII: | Anpassung der Versorgungsbezüge in Bund und Ländern |
+| Artikel VIII: | Besondere Vorschriften für den Bereich der Sozialversicherung |
+| Artikel IX: | Übergangsvorschriften |
+| Artikel X: | Überleitung von Beamten an den Hochschulen |
+| Artikel XI: | Schlußvorschriften |
+
 ### Eingangsformel
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Art III: Anwendung der Übergangsvorschriften
-des Art  II des 1. BesVNG auf Versorgungsempfänger
+## Art III: Anwendung der Übergangsvorschriften des Art II des 1. BesVNG auf Versorgungsempfänger
 
 ### § 1 — Geltendes Recht für vorhandene Versorgungsempfänger
 
@@ -27,12 +39,13 @@ Für die Bemessung der Mindestversorgungsbezüge und der Mindestunfallversorgung
 
 (1) Sind der Bemessung des Unfallruhegehaltes nach § 37 Abs. 1 Satz 1 des Beamtenversorgungsgesetzes die ruhegehaltfähigen Dienstbezüge aus der Endstufe der nächsthöheren Besoldungsgruppe zugrunde zu legen, treten zu den ruhegehaltfähigen Dienstbezügen die ruhegehaltfähigen Zulagen aus der Besoldungsgruppe des zuletzt bekleideten Amtes, wenn dem Beamten in der nächsthöheren Besoldungsgruppe eine entsprechende Zulage in mindestens derselben Höhe zugestanden hätte.
 
+(2) Bei Anwendung des § 37 Abs. 1 Satz 2 des Beamtenversorgungsgesetzes tritt zu den ruhegehaltfähigen Dienstbezügen nach der Besoldungsgruppe A 5 die ruhegehaltfähige Stellenzulage nach Artikel II § 6 Abs. 1, nach der Besoldungsgruppe A 9 die ruhegehaltfähige Stellenzulage nach Artikel II § 6 Abs. 2, nach der Besoldungsgruppe A 12 die ruhegehaltfähige Stellenzulage nach Artikel II § 6 Abs. 3 des Ersten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern.
+
 (3) Absatz 2 gilt in den Fällen des § 24a des Bundespolizeibeamtengesetzes, des § 42 Absatz 1 Satz 2 des Soldatenversorgungsgesetzes und des Artikels 3 Abs. 1 Satz 2 des Zweiten Gesetzes zur Änderung des Bundesbeamtengesetzes vom 28. Juli 1972 (Bundesgesetzbl. I S. 1288) entsprechend.
 
 (4) In den Fällen des § 20 Abs. 1 Satz 2 des Bundespolizeibeamtengesetzes tritt zu den jeweils ruhegehaltfähigen Dienstbezügen aus der Endstufe der Besoldungsgruppe A 5, A 6, A 7 oder A 9 die ruhegehaltfähige Stellenzulage nach Artikel II § 6 Abs. 2 des Ersten Gesetzes zur Vereinheitlichung und Neuregelung des Besoldungsrechts in Bund und Ländern.
 
-## Art IV: Änderung des Bundesbeamtengesetzes
-und des Beamtenrechtsrahmengesetzes
+## Art IV: Änderung des Bundesbeamtengesetzes und des Beamtenrechtsrahmengesetzes
 
 ### (XXXX) §§ 1 und 2 — (weggefallen)
 
@@ -42,8 +55,7 @@ und des Beamtenrechtsrahmengesetzes
 
 -
 
-## Art VII: Anpassung der Versorgungsbezüge in
-Bund und Ländern
+## Art VII: Anpassung der Versorgungsbezüge in Bund und Ländern
 
 ### § 1 — Allgemeine Anpassung
 
@@ -91,8 +103,7 @@ Der Anpassungszuschlag wird den am 30. Juni des Vorjahres vorhandenen Versorgung
 
 Bei der zweiten und jeder weiteren Gewährung eines Anpassungszuschlages werden die Anpassungszuschläge für Versorgungsempfänger mit gleichem Stichtag (§ 6) jeweils zu einem gemeinsamen Hundertsatz zusammengezählt.
 
-## Art VIII: Besondere Vorschriften für den
-Bereich der Sozialversicherung
+## Art VIII: Besondere Vorschriften für den Bereich der Sozialversicherung
 
 ### § 1
 
@@ -118,6 +129,8 @@ Bereich der Sozialversicherung
 
 2. § 1 Abs. 2 und 6; die Landesregierungen werden ermächtigt, durch Rechtsverordnung Einstufungshöchstgrenzen und Obergrenzen für Beförderungsämter zu regeln.
 
+Bei Festsetzung der Einstufungshöchstgrenzen sind die für bundesunmittelbare Versicherungsträger geltenden Maßstäbe anzulegen. Für Versicherungsträger, deren Zuständigkeitsbereich sich über das Gebiet eines Landes hinaus erstreckt, ist das Recht des aufsichtsführenden Landes anzuwenden.
+
 (2) bis (5) (weggefallen)
 
 ### § 3
@@ -136,8 +149,9 @@ Auf die am Tage des Inkrafttretens dieses Gesetzes vorhandenen dienstordnungsmä
 
 (2) Wird in anderen Vorschriften als denen des Bundesbesoldungsgesetzes auf Vorschriften und Bezeichnungen verwiesen, die durch dieses Gesetz geändert oder gestrichen worden sind, treten an ihre Stelle die Vorschriften und Bezeichnungen nach den geänderten oder neuen Vorschriften.
 
-### § 2 — Ersetzung des Begriffs Mehrarbeitsentschädigung durch
-Mehrarbeitsvergütung
+### § 2 — Ersetzung des Begriffs Mehrarbeitsentschädigung durch Mehrarbeitsvergütung
+
+Soweit in Gesetzen und Verordnung der Begriff "Mehrarbeitsentschädigung" verwendet wird, tritt an seine Stelle der Begriff "Mehrarbeitsvergütung".
 
 ### § 3 — Gleichstellung von Beamten
 
@@ -175,17 +189,25 @@ Mehrarbeitsvergütung
 
 5. Ämter mit einer von der Regelamtsbezeichnung abweichenden Amtsbezeichnung in Laufbahnen, deren Spitzenämter oberhalb des Eingangsamtes der nächsthöheren Laufbahngruppe eingestuft sind.
 
+Künftig wegfallende Ämter dürfen den Beamten nicht mehr verliehen werden. Einem Beamten, der ein künftig wegfallendes Amt innehat, kann jedoch im Wege der Beförderung ein ebenfalls als künftig wegfallend bezeichnetes Amt verliehen werden, sofern nicht eine Beförderung in ein in den Besoldungsordnungen A oder B ausgebrachtes Amt möglich ist.
+
 (6) Beamte mit einer Amtsbezeichnung, die sich aus einer Grundamtsbezeichnung im Sinne der Nummer 1 der Vorbemerkungen zu den Besoldungsordnungen A und B und einem Zusatz zusammensetzt, führen ihre bisherige Amtsbezeichnung bis zu einer Neuregelung über die Beifügung von Zusätzen zu den Amtsbezeichnungen weiter. Bis zu diesem Zeitpunkt können den vorhandenen und den neu eingestellten Beamten die bisherigen Amtsbezeichnungen im Sinne des Satzes 1 neu verliehen werden.
 
 (7) Beamten, die am Tage vor Inkrafttreten dieses Gesetzes auf Grund besoldungsgesetzlicher Vorschriften abweichend von der allgemeinen Einstufung für ihre Person Dienstbezüge nach einer höheren Besoldungsgruppe erhielten, als nach diesem Gesetz für das entsprechende Amt künftig allgemein vorgesehen ist, werden weiterhin Dienstbezüge nach der höheren Besoldungsgruppe gewährt.
 
 (8) Ämter in Zwischenbesoldungsgruppen sind in eine Regelbesoldungsgruppe überzuleiten. Die in Absatz 5 Satz 2 Nr. 3 aufgeführten Ämter sind nach Besoldungsgruppe A 14 zuzüglich einer Amtszulage von 150 DM überzuleiten.
 
+> Art. IX § 4 Abs. 1 u. 2: Mit Art. 3 Abs. 1 GG nach Maßgabe der Entscheidungsformel unvereinbar BVerfGE v. 4.2.1981 I 415 - 2 BvR 590/76 -
+
 ### § 5 — Überleitung von Beamten bei Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts in den Ländern
 
 (1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung unter Berücksichtigung der Grundsätze des § 4 die Ämter folgender Beamter überzuleiten und die künftig wegfallenden Ämter in diesem Bereich zu bestimmen:
 
-1. der Beamten der Gemeinden, Gemeindeverbände und der sonstigen der Aufsicht eines Landes unterstehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts, die am Tage vor Inkrafttreten und am Tage des Inkrafttretens dieses Gesetzes im Amt waren, deren Ämter nicht in den Landesbesoldungsordnungen aufgeführt sind und bei denena)auf Grund dieses Gesetzes die Einstufung, Amtszulagen oder Amtsbezeichnungen geändert oder Amtszulagen eingeführt oder gestrichen werden, b)der künftige Wegfall auf Grund dieses Gesetzes erforderlich wird, auf Grund dieses Gesetzes die Einstufung, Amtszulagen oder Amtsbezeichnungen geändert oder Amtszulagen eingeführt oder gestrichen werden, der künftige Wegfall auf Grund dieses Gesetzes erforderlich wird,
+1. der Beamten der Gemeinden, Gemeindeverbände und der sonstigen der Aufsicht eines Landes unterstehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts, die am Tage vor Inkrafttreten und am Tage des Inkrafttretens dieses Gesetzes im Amt waren, deren Ämter nicht in den Landesbesoldungsordnungen aufgeführt sind und bei denen
+
+a) auf Grund dieses Gesetzes die Einstufung, Amtszulagen oder Amtsbezeichnungen geändert oder Amtszulagen eingeführt oder gestrichen werden,
+
+b) der künftige Wegfall auf Grund dieses Gesetzes erforderlich wird,
 
 2. der Beamten, deren Ämter in den Rechtsverordnungen nach § 21 Abs. 1 und 2 und § 22 des Bundesbesoldungsgesetzes in der Fassung dieses Gesetzes geregelt sind und die am Tage vor Inkrafttreten und am Tage des Inkrafttretens der Rechtsverordnung im Amt waren.
 
@@ -195,9 +217,7 @@ Mehrarbeitsvergütung
 
 Die Festsetzung des Besoldungsdienstalters der bei Inkrafttreten dieses Gesetzes im Amt befindlichen Beamten bleibt unberührt. Das Besoldungsdienstalter wird auf Antrag des Beamten neu festgesetzt, wenn sich auf Grund des Bundesbesoldungsgesetzes in der Fassung dieses Gesetzes eine Verbesserung ergibt.
 
-### § 7 — Überschreitung der zulässigen Zahl von Planstellen für
-Konrektoren an Grundschulen, Hauptschulen,
-Grund- und Hauptschulen, Realschulen sowie für Studiendirektoren
+### § 7 — Überschreitung der zulässigen Zahl von Planstellen für Konrektoren an Grundschulen, Hauptschulen, Grund- und Hauptschulen, Realschulen sowie für Studiendirektoren
 
 Wird bei Inkrafttreten dieses Gesetzes die nach den Funktionsbeschreibungen in den maßgebenden Besoldungsgruppen zulässige Zahl von Planstellen für Konrektoren, von denen keiner zu dem ständigen Vertreter des Leiters bestellt ist, an einer Grundschule, Hauptschule, Grund- und Hauptschule, Realschule oder selbständigen schulformunabhängigen Orientierungsstufe, jeweils mit mehr als 540 Schülern, oder die zulässige Zahl von Planstellen für Studiendirektoren an Gymnasien, beruflichen Schulen oder Studienseminaren überschritten, so sind nach Inkrafttreten dieses Gesetzes freiwerdende Stellen entsprechend umzuwandeln.
 
@@ -209,6 +229,16 @@ Wird bei Inkrafttreten dieses Gesetzes die nach den Funktionsbeschreibungen in d
 
 (3) Absatz 2 gilt für die in § 10 aufgeführten Ämter und Funktionen, wenn die in der Bundesbesoldungsordnung R angegebenen Einstufungsvoraussetzungen nicht erfüllt sind, mit der Maßgabe, daß
 
+Staatsanwälte als Gruppenleiter bei der Staatsanwaltschaft bei einem Landgericht sowie Erste Staatsanwälte in die Besoldungsgruppe R 1 zuzüglich einer Amtszulage von 150 Deutsche Mark,
+
+Richter am Amtsgericht, am Arbeitsgericht oder am Sozialgericht als weitere aufsichtführende Richter in die Besoldungsgruppe R 2,
+
+Oberstaatsanwälte als Abteilungsleiter bei der Staatsanwaltschaft bei einem Landgericht in die Besoldungsgruppe R 2 und
+
+Oberstaatsanwälte als Hauptabteilungsleiter bei der Staatsanwaltschaft bei einem Landgericht in die Besoldungsgruppe R 2 zuzüglich einer Amtszulage von 150 Deutsche Mark
+
+überzuleiten sind.
+
 (4) § 4 Abs. 4 gilt entsprechend. An die Stelle des § 19 des Beamtenrechtsrahmengesetzes tritt § 32 des Deutschen Richtergesetzes.
 
 (5) § 4 Abs. 5 gilt entsprechend. Richter, die am 30. Juni 1975 ein Beförderungsamt innehaben, das sich durch Funktionszusatz vom Eingangsamt abhebt, und deren Funktion vom 1. Juli 1975 an der Besoldungsgruppe R 1 zugeordnet ist, werden übergeleitet
@@ -217,21 +247,19 @@ Wird bei Inkrafttreten dieses Gesetzes die nach den Funktionsbeschreibungen in d
 
 2. nach Besoldungsgruppe R 1 zuzüglich einer Amtszulage von 150 DM - künftig wegfallend - im Falle einer bisher herausgehobenen Einstufung durch eine höhere Besoldungsgruppe oder durch eine ruhegehaltfähige Zulage zur Besoldungsgruppe R 1 des Gesetzes über die Amtsbezüge der Richter und Staatsanwälte des Landes Hessen vom 4. März 1970 (Gesetz- und Verordnungsblatt für das Land Hessen, Teil I S. 201).
 
-### § 9 — Anwendung des § 38 Abs. 2 BBesG auf vorhandene Richter
-und Staatsanwälte
+An die Stelle der bisherigen Funktionsbezeichnungen treten die vergleichbaren Funktionsbezeichnungen der Bundesbesoldungsordnung R.
+
+> Art. IX § 8 Abs. 1 u. 2: Mit Art. 3 Abs. 1 GG nach Maßgabe der Entscheidungsformel unvereinbar, BVerfGE v. 4.2.1981 I 414 - 2 BvR 570/76 u. a. -
+
+### § 9 — Anwendung des § 38 Abs. 2 BBesG auf vorhandene Richter und Staatsanwälte
 
 § 38 Abs. 2 des Bundesbesoldungsgesetzes findet auf die am Tage des Inkrafttretens dieses Gesetzes im Amt befindlichen Richter und Staatsanwälte des Landes Hessen keine Anwendung. Bleibt im übrigen bei der Anwendung der Vorschrift auf die am Tage des Inkrafttretens dieses Gesetzes im Amt befindlichen Richter und Staatsanwälte das der Berechnung des Grundgehalts zugrunde zu legende Lebensalter hinter dem tatsächlichen Lebensalter des Richters oder Staatsanwalts zurück, so ist das Grundgehalt nach der Lebensaltersstufe zu gewähren, die der Dienstaltersstufe entspricht, die der Richter oder Staatsanwalt nach seinem bisherigen Besoldungsdienstalter erreicht hat. Dabei entspricht die Stufe 1 der Anlage IV Nr. 4 der Dienstaltersstufe 6 der Anlage IV Nr. 1 des Bundesbesoldungsgesetzes in der Fassung dieses Gesetzes.
 
-### § 10 — Überschreitung der zulässigen Zahl von Planstellen für
-weitere aufsichtführende Richter an Amtsgerichten, Staatsanwälte
-als Gruppenleiter und für Oberstaatsanwälte als Abteilungsleiter
-oder Hauptabteilungsleiter
+### § 10 — Überschreitung der zulässigen Zahl von Planstellen für weitere aufsichtführende Richter an Amtsgerichten, Staatsanwälte als Gruppenleiter und für Oberstaatsanwälte als Abteilungsleiter oder Hauptabteilungsleiter
 
 Wird bei Inkrafttreten dieses Gesetzes die nach der Fußnote 2 zur Besoldungsgruppe R 2 zulässige Zahl der Planstellen für weitere aufsichtführende Richter an einem Gericht mit 21 und mehr Richterplanstellen überschritten, so ist nach Inkrafttreten dieses Gesetzes jede zweite freiwerdende Stelle entsprechend umzuwandeln. Dies gilt auch für die nach der Fußnote 2 zur Besoldungsgruppe R 1 zulässige Zahl der Planstellen für Staatsanwälte als Gruppenleiter bei einer Staatsanwaltschaft mit 10 und mehr Planstellen für Staatsanwälte und für die nach den Fußnoten 6 und 7 zur Besoldungsgruppe R 2 zulässige Zahl der Planstellen für Oberstaatsanwälte als Abteilungsleiter oder Hauptabteilungsleiter.
 
-### § 11 — Überleitungszulage für Beamte, Richter oder Soldaten bei
-Änderung der Einstufung eines Amtes und bei Wegfall oder
-Änderung von ruhegehaltfähigen Zulagen
+### § 11 — Überleitungszulage für Beamte, Richter oder Soldaten bei Änderung der Einstufung eines Amtes und bei Wegfall oder Änderung von ruhegehaltfähigen Zulagen
 
 (1) Verringern sich durch dieses Gesetz die Dienstbezüge oder Amtsbezüge eines Beamten, Richters oder Soldaten, weil
 
@@ -241,14 +269,17 @@ Wird bei Inkrafttreten dieses Gesetzes die nach der Fußnote 2 zur Besoldungsgru
 
 3. der neue Grundgehaltssatz von dem bisherigen abweicht,
 
+so erhält er eine ruhegehaltfähige Überleitungszulage. Bei der Ruhegehaltfähigkeit werden die Mindestbeträge des Artikel II Nr. 2.3 und Nr. 9 angerechnet.
+
 (2) Die Überleitungszulage wird in Höhe des Unterschiedsbetrags zwischen den bisherigen Dienstbezügen oder Amtsbezügen (Grundgehalt, Ortszuschlag, ruhegehaltfähige Zulagen, örtlicher Sonderzuschlag) und den nach diesem Gesetz zustehenden Dienstbezügen (Grundgehalt, Ortszuschlag, ruhegehaltfähige Zulagen, örtlicher Sonderzuschlag) gewährt. Sie wird hinsichtlich ruhegehaltfähiger Stellenzulagen nur solange gewährt, wie die bisherigen Anspruchsvoraussetzungen vorliegen.
 
 (3) Die Überleitungszulage nimmt an allgemeinen Besoldungsverbesserungen mit dem Vomhundertsatz teil, um den die Grundgehälter angehoben werden; soweit sie für den Wegfall oder die Verminderung einer ruhegehaltfähigen Zulage gewährt wird, gilt dies nur, wenn und soweit auch die ruhegehaltfähige Zulage an der allgemeinen Besoldungsverbesserung teilgenommen hätte. Die Überleitungszulage darf zusammen mit anderen Dienstbezügen die Dienstbezüge nicht übersteigen, die dem Beamten jeweils in seinem bisherigen Amt zugestanden hätten. Sie verringert sich um jede sonstige Erhöhung der Dienstbezüge (Grundgehalt, Ortszuschlag, ruhegehaltfähige Zulagen, örtlicher Sonderzuschlag) mit Ausnahme einer Erhöhung durch eine Änderung der Stufe des Ortszuschlages.
 
 (4) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, daß den hauptamtlichen Wahlbeamten auf Zeit der Gemeinden, Samtgemeinden, Verbandsgemeinden, Ämter und Kreise, die eine Überleitungszulage nach den Absätzen 1 bis 3 erhalten haben, die Überleitungszulage weitergewährt wird, wenn ihr Beamtenverhältnis wegen Ende der Amtszeit beendigt war und es durch eine unmittelbar darauf erfolgte Wiederwahl neu begründet worden ist. Die Ermächtigung zum Erlaß der Rechtsverordnung kann auf den zuständigen Minister übertragen werden.
 
-### § 12 — Ausgleichszulage in anderen Fällen für Beamte, Richter
-und Soldaten
+> Art. IX § 11: Mit Art. 3 Abs. 1 GG nach Maßgabe der Entscheidungsformeln unvereinbar, BVerfGE v. 4.2.1981 I 414 u. 415 - 2 BvR 570/76 u. a. und 2 BvR 590/76 -
+
+### § 12 — Ausgleichszulage in anderen Fällen für Beamte, Richter und Soldaten
 
 (1) Verringern sich durch dieses Gesetz die Bezüge eines Beamten, Richters oder Soldaten, weil
 
@@ -258,6 +289,8 @@ und Soldaten
 
 3. Unterhaltszuschüsse einschließlich von Zulagen oder Bezüge anstelle von Unterhaltszuschüssen nach den bisherigen bundes- oder landesrechtlichen Vorschriften durch Anwärterbezüge ersetzt werden,
 
+so erhält der Beamte, Richter oder Soldat eine nichtruhegehaltfähige Ausgleichszulage.
+
 (2) Die Ausgleichszulage wird
 
 1. im Falle des Absatzes 1 Nr. 1 in Höhe des Unterschiedsbetrages zwischen der bisherigen und der neuen Zulage, bei Wegfall der Zulage in Höhe der bisherigen Zulage,
@@ -265,6 +298,8 @@ und Soldaten
 2. im Falle des Absatzes 1 Nr. 2 in Höhe des Unterschiedsbetrages zwischen den bisherigen Auslandsdienstbezügen und den Auslandsdienstbezügen nach diesem Gesetz,
 
 3. im Falle des Absatzes 1 Nr. 3 in Höhe des Unterschiedsbetrages zwischen den bisherigen Unterhaltszuschüssen einschließlich von Zulagen oder zwischen den Bezügen anstelle von Unterhaltszuschüssen und den Anwärterbezügen nach diesem Gesetz
+
+gewährt. Die Ausgleichszulage wird nur solange gewährt, die die bisherigen Anspruchsvoraussetzungen für die Gewährung der Zulage oder der sonstigen Bezüge weiterhin erfüllt wären. Im Falle des Absatzes 1 Nr. 2 wird die Ausgleichszulage längstens für die Dauer von drei Jahren gewährt; ergibt sich durch die Neufestsetzung eines Kaufkraftausgleichs ein verringerter Kaufkraftzuschlag, so werden dem Kaufkraftausgleich abweichend von § 54 die bisherigen Dienstbezüge zugrunde gelegt.
 
 (3) Die Ausgleichszulage verringert sich vom 1. Januar 1976 an um jeweils ein Drittel des Betrages, um den sich die Dienstbezüge (ohne Erschwerniszulagen und Vergütungen), im Falle des Absatzes 1 Nr. 3 die Anwärterbezüge auf Grund einer allgemeinen Besoldungsverbesserung erhöhen. Sie verringert sich ferner um jede sonstige Erhöhung der Dienstbezüge (Grundgehalt, Ortszuschlag, Stellenzulagen, örtlicher Sonderzuschlag), im Falle des Absatzes 1 Nr. 3 der Anwärterbezüge, mit Ausnahme einer Erhöhung durch eine Änderung der Stufe des Ortszuschlags.
 
@@ -298,29 +333,33 @@ Soweit durch dieses Gesetz eine ruhegehaltfähige Zulage durch eine nichtruhegeh
 
 (3) Soweit dieses Gesetz die Länder zur Anpassung des Landesrechts an Bundesrecht verpflichtet, ist die Anpassung innerhalb von zwei Jahren nach Verkündung dieses Gesetzes unter Beachtung der in diesem Gesetz enthaltenen Vorschriften vorzunehmen. Dies gilt auch für die Ämter in Zwischenbesoldungsgruppen, soweit sie von den Ländern übergeleitet werden. § 80 des Bundesbesoldungsgesetzes in der Fassung dieses Gesetzes bleibt unberührt.
 
-### § 15 — Aufhebung von bundes- und landesrechtlichen Vorschriften
-über Unterhaltszuschüsse
+### § 15 — Aufhebung von bundes- und landesrechtlichen Vorschriften über Unterhaltszuschüsse
 
 Die bundes- und landesrechtlichen Vorschriften über Unterhaltszuschüsse und entsprechende Zuwendungen an Beamte auf Widerruf im Vorbereitungsdienst treten außer Kraft. § 14 Abs. 2 gilt entsprechend.
 
-### § 16 — Aufhebung von landesrechtlichen Vorschriften über
-Sonderzuwendungen und vermögenswirksamen Leistungen
+### § 16 — Aufhebung von landesrechtlichen Vorschriften über Sonderzuwendungen und vermögenswirksamen Leistungen
 
 Die landesrechtlichen Vorschriften über Sonderzuwendungen und vermögenswirksame Leistungen treten außer Kraft, soweit sie den in Artikel VI Nr. 1 oder 2 dieses Gesetzes erfaßten Personenkreis betreffen.
 
-### § 17 — Aufhebung von bundesrechtlichen Vorschriften über
-Abgelegenheitszulagen und anderen Zulagen
+### § 17 — Aufhebung von bundesrechtlichen Vorschriften über Abgelegenheitszulagen und anderen Zulagen
+
+(1) Die bundesrechtlichen Vorschriften über Zulagen, die wegen der Abgelegenheit einer Dienststelle gewährt werden, treten außer Kraft; dies gilt auch für die Zulagen oder Zuwendungen zur Abgeltung besonderer bei der Bewertung des Amtes nicht berücksichtigter Erschwernisse, die für diesen Bereich gewährt werden. Zuwendungen zur Abgeltung von Aufwand auf Grund von in Satz 1 bezeichneten Tatbeständen dürfen nicht gewährt werden.
+
+(2) § 2 Abs. 4 des Ersten Besoldungsneuregelungsgesetzes vom 6. Juli 1967 (Bundesgesetzbl. I S. 629) wird gestrichen. Sieht ein völkerrechtlicher Vertrag für einen Dienstort im Ausland die Gewährung einer Zulage vor, so bleibt die Zulage für Beamte mit dienstlichem Wohnsitz an diesem Ort aufrechterhalten.
 
 > Art. IX § 17 Abs. 1 Satz 1 u. Abs. 2 Satz 1 u. § 18: Kursivdruck: Aufhebungsvorschriften
 
 ### § 18 — Aufhebung von Vorschriften über Erschwerniszulagen
 
+Die bundesrechtlichen Vorschriften über die Gewährung von Erschwerniszulagen treten außer Kraft, soweit sie die Gewährung der Zulagen für den Dienst bei Justizvollzugsanstalten und den Vollzugsdienst der Berufsfeuerwehr betreffen.
+
+> Art. IX § 17 Abs. 1 Satz 1 u. Abs. 2 Satz 1 u. § 18: Kursivdruck: Aufhebungsvorschriften
+
 ### § 19 — Ortszuschlag für Kasernierte
 
 Soweit in Gemeinschaftsunterkünften wohnenden Beamten der Länder ein höherer Ortszuschlag gewährt wird als nach § 39 Abs. 2 des Bundesbesoldungsgesetzes, verbleibt es dabei.
 
-### § 20 — Fortgeltung der Regelungen über künftig wegfallende Ämter
-des Bundes
+### § 20 — Fortgeltung der Regelungen über künftig wegfallende Ämter des Bundes
 
 Die bei Inkrafttreten dieses Gesetzes vorhandenen Regelungen über künftig wegfallende Ämter des Bundes bleiben bis zum Inkrafttreten der Rechtsverordnung der Bundesregierung nach § 4 Abs. 5 weiter in Kraft.
 
@@ -328,15 +367,13 @@ Die bei Inkrafttreten dieses Gesetzes vorhandenen Regelungen über künftig wegf
 
 Landesrechtliche Vorschriften über die Gewährung einer Zulage an Beamte an Theatern können aufrechterhalten bleiben oder durch Rechtsverordnung der Landesregierung neu erlassen werden. Es darf höchstens eine Stellenzulage von 150 DM gewährt werden. Durch die Stellenzulage werden die Besonderheiten des Dienstes an Theatern, insbesondere die mit dem Dienst zu ungünstigen Zeiten und mit dem Nachtdienst verbundenen Erschwernisse sowie ein etwaiger Aufwand abgegolten.
 
-### § 22 — Fortgeltung von landesrechtlichen Vorschriften über Zulagen
-an Beamte von öffentlich-rechtlichen Versicherungsanstalten
+### § 22 — Fortgeltung von landesrechtlichen Vorschriften über Zulagen an Beamte von öffentlich-rechtlichen Versicherungsanstalten
 
 (1) Landesrechtliche Vorschriften, nach denen bisher an Beamte von öffentlich-rechtlichen Versicherungsanstalten oder Kreditinstituten eine Zulage in entsprechender Anwendung der für Beamte öffentlich-rechtlicher Sparkassen getroffenen Regelung gewährt worden ist und die bisherige Regelung für Beamte der Bayerischen Versicherungskammer bleiben unverändert in Kraft.
 
 (2) Durch diese Zulagen werden die mit dem Dienst bei öffentlich-rechtlichen Versicherungsanstalten oder Kreditinstituten allgemein verbundenen Erschwernisse und die mit dem Dienst verbundene Mehrarbeit mit abgegolten.
 
-### § 23 — Fortgeltung von Regelungen außerhalb der
-Landesbesoldungsgesetze
+### § 23 — Fortgeltung von Regelungen außerhalb der Landesbesoldungsgesetze
 
 Soweit dieses Gesetz nicht etwas anderes bestimmt, bleiben nicht in Landesbesoldungsgesetzen enthaltene Regelungen über die Einstufung und Amtsbezeichnung der in § 5 aufgeführten Beamten der Gemeinden, Gemeindeverbände und der sonstigen der Aufsicht eines Landes unterstehenden Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts bis zur Neuregelung der Ämter in den Landesbesoldungsordnungen weiterhin in Kraft. Sie treten spätestens nach Ablauf von zwei Jahren seit Inkrafttreten dieser Vorschrift außer Kraft und dürfen nicht zugunsten der Beamten geändert werden.
 
@@ -374,8 +411,7 @@ Regelungen über die Besoldung von Lehrern in einem Amt mit stufenbezogenem Schw
 
 Regelungen über die Gewährung von Zulagen zur pauschalierten Abgeltung der Erschwernisse und Aufwendungen bei den Sicherheitsdiensten des Bundes oder der Länder sind bis zum Inkrafttreten der Vorbemerkung Nr. 8 zu den Bundesbesoldungsordnungen A und B in der Fassung dieses Gesetzes unverändert weiter anzuwenden; das Land Hessen darf eine gestaffelte Aufwandsentschädigung bis zu 150 Deutsche Mark gewähren.
 
-## Art X: Überleitung von Beamten an den
-Hochschulen
+## Art X: Überleitung von Beamten an den Hochschulen
 
 ### § 1 — Übergangsregelung für Hochschullehrer
 
@@ -389,27 +425,63 @@ Hochschulen
 
 (2) Die gemäß § 75 Abs. 2 und 3 des Hochschulrahmengesetzes in die Rechtsstellung von Professoren überzuleitenden oder zu übernehmenden Beamten sind durch die gemäß § 72 Abs. 1 des genannten Gesetzes zu erlassenden Landesgesetze nach folgenden Grundsätzen einzuordnen:
 
-a) als Professor in die Besoldungsgruppe C 4 Professoren an Hochschulen (außer Fachhochschulen) oder entsprechenden Einrichtungen in Besoldungsgruppen, deren Grundgehälter mindestens denen der Besoldungsgruppe A 16 entsprechen, Professoren an Hochschulen (außer Fachhochschulen) oder entsprechenden Einrichtungen, die nach geltendem Recht ein Sondergrundgehalt oder einen ruhegehaltfähigen Zuschuß zum Grundgehalt beziehen und dadurch das Endgrundgehalt der Besoldungsgruppe A 15 überschreiten, Professoren, die emeritierungsberechtigt sind und einer Besoldungsgruppe angehören, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen, Direktoren von Kunsthochschulen in Besoldungsgruppen, deren Grundgehälter mindestens denen der Besoldungsgruppe A 16 entsprechen;
+a) als Professor in die Besoldungsgruppe C 4
 
-b) als Professor in die Besoldungsgruppe C 3 die folgenden Beamten auf Lebenszeit: Abteilungsdirektoren (und Professoren), Abteilungsvorsteher (und Professoren), soweit sie sich in Besoldungsgruppen befinden, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen, Wissenschaftliche Räte (und Professoren), soweit sie sich in Besoldungsgruppen befinden, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen, Professoren an Hochschulen (außer Fachhochschulen), soweit sie sich in Besoldungsgruppen befinden, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen, und nicht unter Buchstabe a fallen;
+Professoren an Hochschulen (außer Fachhochschulen) oder entsprechenden Einrichtungen in Besoldungsgruppen, deren Grundgehälter mindestens denen der Besoldungsgruppe A 16 entsprechen,
 
-c) als Professor in die Besoldungsgruppe C 2 die folgenden Beamten auf Lebenszeit, soweit sie nicht unter Buchstaben a oder b fallen: Abteilungsvorsteher (und Professoren), Wissenschaftliche Räte (und Professoren), Professoren an Hochschulen (außer Fachhochschulen), Dozenten an Hochschulen (außer Fachhochschulen) oder entsprechenden Einrichtungen.
+Professoren an Hochschulen (außer Fachhochschulen) oder entsprechenden Einrichtungen, die nach geltendem Recht ein Sondergrundgehalt oder einen ruhegehaltfähigen Zuschuß zum Grundgehalt beziehen und dadurch das Endgrundgehalt der Besoldungsgruppe A 15 überschreiten,
+
+Professoren, die emeritierungsberechtigt sind und einer Besoldungsgruppe angehören, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen,
+
+Direktoren von Kunsthochschulen in Besoldungsgruppen, deren Grundgehälter mindestens denen der Besoldungsgruppe A 16 entsprechen;
+
+b) als Professor in die Besoldungsgruppe C 3
+
+die folgenden Beamten auf Lebenszeit:
+
+Abteilungsdirektoren (und Professoren),
+
+Abteilungsvorsteher (und Professoren), soweit sie sich in Besoldungsgruppen befinden, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen,
+
+Wissenschaftliche Räte (und Professoren), soweit sie sich in Besoldungsgruppen befinden, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen,
+
+Professoren an Hochschulen (außer Fachhochschulen), soweit sie sich in Besoldungsgruppen befinden, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen, und nicht unter Buchstabe a fallen;
+
+c) als Professor in die Besoldungsgruppe C 2
+
+die folgenden Beamten auf Lebenszeit, soweit sie nicht unter Buchstaben a oder b fallen:
+
+Abteilungsvorsteher (und Professoren),
+
+Wissenschaftliche Räte (und Professoren),
+
+Professoren an Hochschulen (außer Fachhochschulen),
+
+Dozenten an Hochschulen (außer Fachhochschulen) oder entsprechenden Einrichtungen.
 
 (3) Werden nachstehend genannte Beamte in das Amt des Professors übernommen, sind sie wie folgt einzuordnen:
 
-a) in die Besoldungsgruppe C 3 Leitende Oberärzte, Oberärzte, Dozenten an Hochschulen in der Stellung eines außerplanmäßigen Professors;
+a) in die Besoldungsgruppe C 3
 
-b) höchstens in die Besoldungsgruppe C 3 andere Beamte in Besoldungsgruppen, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen;
+Leitende Oberärzte,
 
-c) nach Maßgabe sachgerechter Bewertung in die Besoldungsgruppe C 2 oder C 3 die nicht unter Buchstaben a und b bezeichneten Beamten; die Einordnung in die Besoldungsgruppe C 3 darf nur vorgenommen werden, soweit dadurch die in § 35 des Bundesbesoldungsgesetzes bezeichneten Obergrenzen nicht überschritten werden.
+Oberärzte,
 
-### § 3 — Überführung der wissenschaftlichen und künstlerischen
-Mitarbeiter
+Dozenten an Hochschulen in der Stellung eines außerplanmäßigen Professors;
+
+b) höchstens in die Besoldungsgruppe C 3
+
+andere Beamte in Besoldungsgruppen, deren Grundgehälter mindestens denen der Besoldungsgruppe A 15 entsprechen;
+
+c) nach Maßgabe sachgerechter Bewertung in die Besoldungsgruppe C 2 oder C 3
+
+die nicht unter Buchstaben a und b bezeichneten Beamten; die Einordnung in die Besoldungsgruppe C 3 darf nur vorgenommen werden, soweit dadurch die in § 35 des Bundesbesoldungsgesetzes bezeichneten Obergrenzen nicht überschritten werden.
+
+### § 3 — Überführung der wissenschaftlichen und künstlerischen Mitarbeiter
 
 Werden Beamte auf Grund des § 75 Abs. 8 des Hochschulrahmengesetzes in Ämter als wissenschaftliche oder künstlerische Mitarbeiter übergeführt, so sind sie der Besoldungsgruppe ihres bisherigen Amtes entsprechend und unter Wahrung ihres Besitzstandes in das Amt eines Akademischen Rates, Akademischen Oberrates, Akademischen Direktors oder Leitenden Akademischen Direktors zu übernehmen.
 
-### § 4 — Übergangsvorschriften für die Überführung in die
-Bundesbesoldungsordnung C
+### § 4 — Übergangsvorschriften für die Überführung in die Bundesbesoldungsordnung C
 
 (1) An landesrechtlich staatlich anerkannten oder genehmigten Hochschulen, deren Personal im Dienst des Bundes steht, darf nach dem 1. Juli 1978, an den Hochschulen der Länder darf nach dem Inkrafttreten der nach § 2 Abs. 2 getroffenen landesgesetzlichen Regelung Beamten, die Aufgaben als Professoren, als Hochschulassistenten oder als wissenschaftliche oder künstlerische Mitarbeiter wahrnehmen sollen, ein anderes als eines der in der Bundesbesoldungsordnung C oder als eines der in § 3 bezeichneten Ämter nicht mehr übertragen werden. Satz 1 gilt nicht für Lehrkräfte für besondere Aufgaben und nicht für Beförderungen in Ämter der Besoldungsgruppe A 14.
 
@@ -435,9 +507,19 @@ Bundesbesoldungsordnung C
 
 a) als ruhegehaltfähiger Zuschuß im Sinne von Nummer 2 (Sonderzuschuß) der in Satz 1 bezeichneten Vorbemerkungen, soweit das neue Grundgehalt niedriger ist als der ruhegehaltfähige Anteil des in Satz 1 bezeichneten Gesamtbetrages; dabei gilt der Monatsbetrag des Kolleggeldpauschales in Höhe von 250 DM als ruhegehaltfähig;
 
-b) als Zuschuß im Sinne von Nummer 1 der in Satz 1 bezeichneten Vorbemerkungenaa)bis zum Betrage des Unterschiedes zwischen dem Endgrundgehalt der Besoldungsgruppe C 4 und dem Grundgehalt der Besoldungsgruppe B 5, wenn die Bezüge auf Grund einer Berufung von einer Planstelle für ordentliche Professoren in eine Planstelle für ordentliche Professoren oder auf Grund einer Bleibeverhandlung zur Abwendung einer solchen Berufung erhöht worden sind,oderbb)bis zum Betrage des Unterschiedes zwischen dem Endgrundgehalt der Besoldungsgruppe C 4 und dem Grundgehalt der Besoldungsgruppe B 7, wenn die Bezüge auf Grund einer und mindestens einer weiteren Berufung oder Bleibeverhandlung im Sinne des Buchstaben aa erhöht worden sind; bis zum Betrage des Unterschiedes zwischen dem Endgrundgehalt der Besoldungsgruppe C 4 und dem Grundgehalt der Besoldungsgruppe B 5, wenn die Bezüge auf Grund einer Berufung von einer Planstelle für ordentliche Professoren in eine Planstelle für ordentliche Professoren oder auf Grund einer Bleibeverhandlung zur Abwendung einer solchen Berufung erhöht worden sind, oder bis zum Betrage des Unterschiedes zwischen dem Endgrundgehalt der Besoldungsgruppe C 4 und dem Grundgehalt der Besoldungsgruppe B 7, wenn die Bezüge auf Grund einer und mindestens einer weiteren Berufung oder Bleibeverhandlung im Sinne des Buchstaben aa erhöht worden sind;
+b) als Zuschuß im Sinne von Nummer 1 der in Satz 1 bezeichneten Vorbemerkungen
+
+aa) bis zum Betrage des Unterschiedes zwischen dem Endgrundgehalt der Besoldungsgruppe C 4 und dem Grundgehalt der Besoldungsgruppe B 5, wenn die Bezüge auf Grund einer Berufung von einer Planstelle für ordentliche Professoren in eine Planstelle für ordentliche Professoren oder auf Grund einer Bleibeverhandlung zur Abwendung einer solchen Berufung erhöht worden sind,
+
+oder
+
+bb) bis zum Betrage des Unterschiedes zwischen dem Endgrundgehalt der Besoldungsgruppe C 4 und dem Grundgehalt der Besoldungsgruppe B 7, wenn die Bezüge auf Grund einer und mindestens einer weiteren Berufung oder Bleibeverhandlung im Sinne des Buchstaben aa erhöht worden sind;
 
 c) im übrigen als nichtruhegehaltfähiger Zuschuß im Sinne von Nummer 2 (Sonderzuschuß) der in Satz 1 bezeichneten Vorbemerkungen. Soweit die Summe dieses Zuschusses und des Zuschusses nach Buchstabe a den Höchstbetrag des Zuschusses nach Nummer 2 der in Satz 1 bezeichneten Vorbemerkungen übersteigt, gilt der Unterschiedsbetrag als Zuschuß im Sinne von Nummer 1 dieser Vorbemerkungen.
+
+Satz 2 ist auf Beamte im Sinne des § 2 Abs. 2 Buchstabe a, die nicht die Rechtsstellung eines ordentlichen Professors hatten, entsprechend anzuwenden.
+
+(5) Für die aus einem privatrechtlichen Arbeitsverhältnis in ein Beamtenverhältnis übernommenen Professoren und Hochschulassistenten an Hochschulen der Bundeswehr gelten die Absätze 2, 3 und 4 entsprechend. Dabei erhalten Professoren der Besoldungsgruppe C 4, deren neues Grundgehalt niedriger ist als die bisherige Grundvergütung, eine ruhegehaltfähige Ausgleichszulage in Höhe des Unterschiedsbetrages zwischen der bisherigen Grundvergütung und dem neuen Grundgehalt. Der Gesamtbetrag von Ausgleichszulage und zukünftig nach den Vorbemerkungen Nummer 1 und Nummer 2 zur Bundesbesoldungsordnung C gewährten Zuschüssen darf die Summe der in diesen beiden Bestimmungen genannten Höchstbeträge nicht überschreiten.
 
 ## Art XI: Schlußvorschriften
 

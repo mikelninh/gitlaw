@@ -12,11 +12,58 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 ### Inhaltsübersicht
 
+| Kapitel 1 |  |
+| --- | --- |
+|  | Laufbahn und Ausbildung |
+| § 1 | Laufbahnämter |
+| § 2 | Ziel des Vorbereitungsdienstes |
+| § 3 | Einstellungsbehörden, Ausbildungsbibliotheken |
+| § 4 | Einstellungsvoraussetzungen |
+| § 5 | Ausschreibung, Bewerbung |
+| § 6 | Auswahlverfahren |
+| § 7 | Einstellung in den Vorbereitungsdienst |
+| § 8 | Rechtsstellung während des Vorbereitungsdienstes |
+| § 9 | Dauer, Inhalt, Gliederung und Abschluss des Vorbereitungsdienstes |
+| § 10 | Verlängerung und Verkürzung des Vorbereitungsdienstes |
+| § 11 | Schwerbehinderte Menschen |
+| § 12 | Urlaub während des Vorbereitungsdienstes |
+| § 13 | Ausbildungsakte |
+| § 14 | Ziel der praktischen Ausbildung |
+| § 15 | Durchführung der praktischen Ausbildung |
+| § 16 | Ausbildungsleitung, Ausbilderinnen und Ausbilder |
+| § 17 | Bewertung während der praktischen Ausbildung |
+| § 18 | Durchführung der theoretischen Ausbildung |
+| Kapitel 2 |  |
+|  | Erwerb der Laufbahnbefähigung |
+| § 19 | Prüfung |
+| § 20 | Wiederholung |
+| § 21 | Ende des Vorbereitungsdienstes |
+| Kapitel 3 |  |
+|  | Aufstieg |
+| § 22 | Aufstieg, Auswahlverfahren |
+| § 23 | Einführung |
+| § 24 | Rechtsstellung nach bestandener Aufstiegsprüfung |
+| Kapitel 4 |  |
+|  | Sonstige Vorschriften |
+| § 25 | Übergangsregelung |
+| § 26 | Inkrafttreten |
+
 ## Kapitel 1: Laufbahn und Ausbildung
 
 ### § 1 — Laufbahnämter
 
 (1) Die Laufbahn des höheren Dienstes an wissenschaftlichen Bibliotheken des Bundes umfasst den Vorbereitungsdienst, die Probezeit und alle Ämter dieser Laufbahn.
+
+(2) Die Beamtinnen und Beamten führen in der Laufbahn folgende Dienst- und Amtsbezeichnungen:
+
+| 1. | im Vorbereitungsdienst | Bibliotheksreferendarin/ Bibliotheksreferendar, |  |
+| --- | --- | --- | --- |
+| 2. | in der Probezeit bis zur Anstellung | Bibliotheksrätin zur Anstellung (z. A.)/Bibliotheksrat zur Anstellung (z. A.), |  |
+| 3. | im Eingangsamt (Besoldungsgruppe A 13) | Bibliotheksrätin/Bibliotheksrat, |  |
+| 4. | in den Beförderungsämtern der |  |  |
+|  | a) | Besoldungsgruppe A 14 | Bibliotheksoberrätin/ Bibliotheksoberrat, |
+|  | b) | Besoldungsgruppe A 15 | Bibliotheksdirektorin/ Bibliotheksdirektor, |
+|  | c) | Besoldungsgruppe A 16 | Leitende Bibliotheksdirektorin/Leitender Bibliotheksdirektor. |
 
 (3) Die Ämter der Laufbahn sind regelmäßig zu durchlaufen.
 
@@ -48,7 +95,17 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 2. ein Lichtbild, das nicht älter als sechs Monate sein soll,
 
-3. Ablichtungena)des Zeugnisses der allgemeinen Hochschulreife oder des Nachweises eines entsprechenden Bildungsstandes, b)des Zeugnisses über die Staatsprüfung oder die Hochschulprüfung, c)der Bescheinigungen der Hochschule über die Vorlesungen, die die Bewerberin oder der Bewerber belegt hat, und über die Übungen und Seminare, an denen sie oder er teilgenommen hat, d)etwaiger weiterer Unterlagen über besondere wissenschaftliche oder informationstechnische Kenntnisse und Fähigkeiten und e)der Zeugnisse über die bisherigen Beschäftigungen sowie des Zeugnisses der allgemeinen Hochschulreife oder des Nachweises eines entsprechenden Bildungsstandes, des Zeugnisses über die Staatsprüfung oder die Hochschulprüfung, der Bescheinigungen der Hochschule über die Vorlesungen, die die Bewerberin oder der Bewerber belegt hat, und über die Übungen und Seminare, an denen sie oder er teilgenommen hat, etwaiger weiterer Unterlagen über besondere wissenschaftliche oder informationstechnische Kenntnisse und Fähigkeiten und der Zeugnisse über die bisherigen Beschäftigungen sowie
+3. Ablichtungen
+
+a) des Zeugnisses der allgemeinen Hochschulreife oder des Nachweises eines entsprechenden Bildungsstandes,
+
+b) des Zeugnisses über die Staatsprüfung oder die Hochschulprüfung,
+
+c) der Bescheinigungen der Hochschule über die Vorlesungen, die die Bewerberin oder der Bewerber belegt hat, und über die Übungen und Seminare, an denen sie oder er teilgenommen hat,
+
+d) etwaiger weiterer Unterlagen über besondere wissenschaftliche oder informationstechnische Kenntnisse und Fähigkeiten und
+
+e) der Zeugnisse über die bisherigen Beschäftigungen sowie
 
 4. gegebenenfalls eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch.
 
@@ -82,7 +139,13 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 4. ein Führungszeugnis nach § 30 des Bundeszentralregistergesetzes zur unmittelbaren Vorlage bei der Einstellungsbehörde und
 
-5. eine Erklärung der Bewerberin oder des Bewerbers darüber, ob sie oder era)in geordneten wirtschaftlichen Verhältnissen lebt undb)in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird. in geordneten wirtschaftlichen Verhältnissen lebt und in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird.
+5. eine Erklärung der Bewerberin oder des Bewerbers darüber, ob sie oder er
+
+a) in geordneten wirtschaftlichen Verhältnissen lebt und
+
+b) in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird.
+
+Die Kosten des Gesundheitszeugnisses trägt die jeweilige Einstellungsbehörde.
 
 ### § 8 — Rechtsstellung während des Vorbereitungsdienstes
 
@@ -115,6 +178,8 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 3. durch Ableistung des Grundwehrdienstes oder eines Ersatzdienstes oder
 
 4. aus anderen zwingenden Gründen
+
+unterbrochen worden und bei Verkürzung von Ausbildungsabschnitten die zielgerechte Fortsetzung des Vorbereitungsdienstes nicht gewährleistet ist.
 
 (2) Der Vorbereitungsdienst kann - nach Anhörung der Referendarinnen und Referendare - in den Fällen des Absatzes 1 Nr. 1 und 4 höchstens zweimal um nicht mehr als insgesamt zwölf Monate verlängert werden. Die Verlängerung soll so bemessen werden, dass die Laufbahnprüfung zusammen mit den Referendarinnen und Referendaren, die zu einem späteren Zeitpunkt eingestellt worden sind, abgelegt werden kann.
 
@@ -154,6 +219,8 @@ Für die Referendarinnen und Referendare sind Personalteilakten "Ausbildung" zu 
 
 2. Praktikum II bei einer anderen der in § 3 Abs. 2 genannten Bibliotheken.
 
+In begründeten Ausnahmefällen können auch beide Praktika bei der jeweils eigenen Bibliothek, einer der anderen Bibliotheken nach § 3 Abs. 2 oder bei einer Universitätsbibliothek eines Landes durchgeführt werden.
+
 (2) Die praktische Ausbildung umfasst insbesondere folgende Bereiche:
 
 1. Bestandsaufbau,
@@ -181,6 +248,16 @@ Für die Referendarinnen und Referendare sind Personalteilakten "Ausbildung" zu 
 (3) Ausbilderinnen und Ausbildern dürfen nicht mehr Referendarinnen und Referendare zugewiesen werden, als sie mit Sorgfalt ausbilden können. Soweit erforderlich, werden sie von anderen Dienstgeschäften entlastet. Die Referendarinnen und Referendare werden am Arbeitsplatz unterwiesen und angeleitet. Die Ausbilderinnen und Ausbilder unterrichten die Ausbildungsleitung regelmäßig über den erreichten Ausbildungsstand.
 
 ### § 17 — Bewertung während der praktischen Ausbildung
+
+(1) Jede Ausbildungsbibliothek gibt über die Leistungen und den Befähigungsstand der Referendarinnen und Referendare unter Berücksichtigung von Arbeiten nach § 15 Abs. 4 eine schriftliche oder elektronische Bewertung ab. Die Bewertung soll Auskunft über die fachlichen Kenntnisse, die Allgemeinbildung, die berufliche Eignung und über das Persönlichkeitsbild geben; auf besondere Fähigkeiten oder Mängel ist hinzuweisen. Die Leistungen der Referendarinnen und Referendare sind mit folgenden Noten zu bewerten:
+
+| sehr gut (1) 15 bis 14 Punkte | eine Leistung, die den Anforderungen in besonderem Maße entspricht, |
+| --- | --- |
+| gut (2) 13 bis 11 Punkte | eine Leistung, die den Anforderungen voll entspricht, |
+| befriedigend (3) 10 bis 8 Punkte | eine Leistung, die im Allgemeinen den Anforderungen entspricht, |
+| ausreichend (4) 7 7 bis 5 Punkte | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht, |
+| mangelhaft (5) 4 bis 2 Punkte | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten, |
+| ungenügend (6) 1 bis 0 Punkte | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
 
 (2) Die Bewertung nach Absatz 1 wird auf der Grundlage eines Entwurfs mit den Referendarinnen und Referendaren besprochen. Sie ist ihnen zu eröffnen. Die Referendarinnen und Referendare erhalten eine Ausfertigung der Bewertung und können zu ihr schriftlich oder elektronisch Stellung nehmen.
 

@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die 
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im 
-Keramiker-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Keramiker-Handwerk
 
 **Abkürzung:** KeramMstrV 2006
 **Ausfertigungsdatum:** 2006-01-13
@@ -146,11 +144,67 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Gestaltung und Technologie Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische, fertigungs- und formgebungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Keramikerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:a)Keramiken und keramische Oberflächen entwerfen und skizzieren sowie eine technische Zeichnung, auch unter Einsatz von rechnergestützten Systemen, unter Berücksichtigung von Stilarten und der Farben- und Formenlehre erstellen,b)Massen, Glasuren und Farben für Keramiken berechnen, beurteilen und Verwendungszwecken zuordnen,c)Arten und Eigenschaften von Rohstoffen und Rohstoffverbindungen benennen; Aufbereitung sowie Verarbeitung von Roh-, Werk- und Hilfsstoffen beschreiben und Einsatzmöglichkeiten bestimmen,d)Fertigungstechniken beurteilen und unterschiedlichen Verwendungszwecken zuordnen,e)Verfahren der Formgebung und Dekoration aufzeigen sowie unterschiedliche Anwendungen begründen,f)Herstellung von Modellen und Formen, insbesondere aus Gips, beschreiben und beurteilen,g)Trocknungstechniken beschreiben und unterschiedliche Anwendungen begründen,h)Brenntechniken mit dazugehöriger Ofen-, Mess- und Regeltechnik beschreiben und unterschiedliche Anwendungen begründen,i)Konstruktions- und Funktionsmerkmale von Kachelöfen beschreiben; Keramiken und keramische Oberflächen entwerfen und skizzieren sowie eine technische Zeichnung, auch unter Einsatz von rechnergestützten Systemen, unter Berücksichtigung von Stilarten und der Farben- und Formenlehre erstellen, Massen, Glasuren und Farben für Keramiken berechnen, beurteilen und Verwendungszwecken zuordnen, Arten und Eigenschaften von Rohstoffen und Rohstoffverbindungen benennen; Aufbereitung sowie Verarbeitung von Roh-, Werk- und Hilfsstoffen beschreiben und Einsatzmöglichkeiten bestimmen, Fertigungstechniken beurteilen und unterschiedlichen Verwendungszwecken zuordnen, Verfahren der Formgebung und Dekoration aufzeigen sowie unterschiedliche Anwendungen begründen, Herstellung von Modellen und Formen, insbesondere aus Gips, beschreiben und beurteilen, Trocknungstechniken beschreiben und unterschiedliche Anwendungen begründen, Brenntechniken mit dazugehöriger Ofen-, Mess- und Regeltechnik beschreiben und unterschiedliche Anwendungen begründen, Konstruktions- und Funktionsmerkmale von Kachelöfen beschreiben;
+1. Gestaltung und Technologie
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechnik, der Montage, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung und bei Serviceleistungen beurteilen,e)technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren,f)auftragsbezogenen Einsatz von Maschinen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechnik, der Montage, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung und bei Serviceleistungen beurteilen, technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren, auftragsbezogenen Einsatz von Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische, fertigungs- und formgebungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Keramikerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Keramiken und keramische Oberflächen entwerfen und skizzieren sowie eine technische Zeichnung, auch unter Einsatz von rechnergestützten Systemen, unter Berücksichtigung von Stilarten und der Farben- und Formenlehre erstellen,
+
+b) Massen, Glasuren und Farben für Keramiken berechnen, beurteilen und Verwendungszwecken zuordnen,
+
+c) Arten und Eigenschaften von Rohstoffen und Rohstoffverbindungen benennen; Aufbereitung sowie Verarbeitung von Roh-, Werk- und Hilfsstoffen beschreiben und Einsatzmöglichkeiten bestimmen,
+
+d) Fertigungstechniken beurteilen und unterschiedlichen Verwendungszwecken zuordnen,
+
+e) Verfahren der Formgebung und Dekoration aufzeigen sowie unterschiedliche Anwendungen begründen,
+
+f) Herstellung von Modellen und Formen, insbesondere aus Gips, beschreiben und beurteilen,
+
+g) Trocknungstechniken beschreiben und unterschiedliche Anwendungen begründen,
+
+h) Brenntechniken mit dazugehöriger Ofen-, Mess- und Regeltechnik beschreiben und unterschiedliche Anwendungen begründen,
+
+i) Konstruktions- und Funktionsmerkmale von Kachelöfen beschreiben;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungstechnik, der Montage, des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung und bei Serviceleistungen beurteilen,
+
+e) technische Arbeitspläne, Skizzen und Zeichnungen erarbeiten sowie vorgegebene Arbeitspläne, Skizzen und Zeichnungen bewerten und korrigieren,
+
+f) auftragsbezogenen Einsatz von Maschinen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) Aufgaben der Personalverwaltung wahrnehmen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung darstellen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

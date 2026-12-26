@@ -2,7 +2,8 @@
 
 **Abkürzung:** SoldRehaHomG
 **Ausfertigungsdatum:** 2021-07-16
-**Stand:** Das G tritt gem. § 5 am 31.12.2040 außer Kraft
+**Stand:** Geändert durch Art. 6 G v. 18.6.2026 I Nr. 183
+**Hinweis:** Das G tritt gem. § 5 am 31.12.2040 außer Kraft
 
 ---
 
@@ -38,7 +39,19 @@
 
 1. die betroffene Person,
 
-2. nach dem Tod der betroffenen Person folgende Angehörige: a)die Ehegattin oder der Ehegatte,b)die oder der Verlobte,c)die Eltern,d)die Kinder unde)die Geschwister. die Ehegattin oder der Ehegatte, die oder der Verlobte, die Eltern, die Kinder und die Geschwister.
+2. nach dem Tod der betroffenen Person folgende Angehörige:
+
+a) die Ehegattin oder der Ehegatte,
+
+b) die oder der Verlobte,
+
+c) die Eltern,
+
+d) die Kinder und
+
+e) die Geschwister.
+
+Satz 1 Nummer 2 gilt nicht für den Antrag nach Absatz 3.
 
 (5) Für das Verfahren werden keine Gebühren und Auslagen erhoben.
 
@@ -52,7 +65,7 @@
 
 2. einmalig 3 000 Euro für Benachteiligungen nach § 1 Absatz 2.
 
-(3) Der Antrag auf Entschädigung ist innerhalb einer Ausschlussfrist von fünf Jahren nach dem 23. Juli 2021 beim Bundesministerium der Verteidigung zu stellen. Das Bundesministerium der Verteidigung setzt die Entschädigung durch Verwaltungsakt fest.
+(3) Der Antrag auf Entschädigung ist innerhalb einer Ausschlussfrist von zehn Jahren nach dem 23. Juli 2021 beim Bundesministerium der Verteidigung zu stellen. Das Bundesministerium der Verteidigung setzt die Entschädigung durch Verwaltungsakt fest.
 
 (4) Ein Anspruch auf eine Entschädigung nach Absatz 1 besteht nicht, soweit von einer öffentlichen Stelle für denselben Sachverhalt bereits eine Entschädigung gezahlt wurde.
 

@@ -1,6 +1,4 @@
-# Zweites Gesetz zur Durchführung von Richtlinien der Europäischen
-Wirtschaftsgemeinschaft über die Niederlassungsfreiheit und den freien
-Dienstleistungsverkehr
+# Zweites Gesetz zur Durchführung von Richtlinien der Europäischen Wirtschaftsgemeinschaft über die Niederlassungsfreiheit und den freien Dienstleistungsverkehr
 
 **Abkürzung:** NiederlFrhEWGDG 2
 **Ausfertigungsdatum:** 1970-12-14

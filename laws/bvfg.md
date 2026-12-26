@@ -2,7 +2,8 @@
 
 **Abkürzung:** BVFG
 **Ausfertigungsdatum:** 1953-05-19
-**Stand:** Neugefasst durch Bek. v. 10.8.2007 I 1902;
+**Stand:** zuletzt geändert durch Art. 12 Abs. 1 G v. 29.6.2026 I Nr. 197
+**Hinweis:** Neugefasst durch Bek. v. 10.8.2007 I 1902;
 
 ---
 
@@ -60,6 +61,8 @@
 
 3. seit seiner Geburt, wenn er vor dem 1. Januar 1993 geboren ist und von einer Person abstammt, die die Stichtagsvoraussetzung des 8. Mai 1945 nach Nummer 1 oder des 31. März 1952 nach Nummer 2 erfüllt, es sei denn, dass Eltern oder Voreltern ihren Wohnsitz erst nach dem 31. März 1952 in die Aussiedlungsgebiete verlegt haben,
 
+seinen Wohnsitz in den Aussiedlungsgebieten hatte.
+
 (2) Spätaussiedler ist auch ein deutscher Volkszugehöriger aus den Aussiedlungsgebieten des § 1 Abs. 2 Nr. 3 außer den in Absatz 1 genannten Staaten, der die übrigen Voraussetzungen des Absatzes 1 erfüllt und glaubhaft macht, dass er am 31. Dezember 1992 oder danach Benachteiligungen oder Nachwirkungen früherer Benachteiligungen auf Grund deutscher Volkszugehörigkeit unterlag.
 
 (3) Der Spätaussiedler ist Deutscher im Sinne des Artikels 116 Abs. 1 des Grundgesetzes. Ehegatten oder Abkömmlinge von Spätaussiedlern, die nach § 27 Abs. 1 Satz 2 in den Aufnahmebescheid einbezogen worden sind, erwerben, sofern die Einbeziehung nicht unwirksam geworden ist, diese Rechtsstellung mit ihrer Aufnahme im Geltungsbereich des Gesetzes.
@@ -70,9 +73,29 @@
 
 Die Rechtsstellung nach § 4 Abs. 1, 2 oder Abs. 3 Satz 2 erwirbt nicht, wer
 
-1. a)in den Aussiedlungsgebieten der nationalsozialistischen oder einer anderen Gewaltherrschaft erheblich Vorschub geleistet hat, b)in den Aussiedlungsgebieten durch sein Verhalten gegen die Grundsätze der Menschlichkeit oder Rechtsstaatlichkeit verstoßen hat, c)in den Aussiedlungsgebieten in schwerwiegendem Maße seine Stellung zum eigenen Vorteil oder zum Nachteil anderer missbraucht hat, d)eine rechtswidrige Tat begangen hat, die im Inland als Verbrechen im Sinne des § 12 Abs. 1 des Strafgesetzbuchs anzusehen wäre, es sei denn, die Tat wäre nach deutschem Recht verjährt oder eine Verurteilung deswegen nach dem Bundeszentralregistergesetz zu tilgen, oder e)nach einer durch tatsächliche Anhaltspunkte gerechtfertigten Schlussfolgerungaa)einer Vereinigung angehört oder angehört hat, die den Terrorismus unterstützt, oder eine derartige Vereinigung unterstützt oder unterstützt hat, bb)bei der Verfolgung politischer Ziele sich an Gewalttätigkeiten beteiligt oder öffentlich zur Gewaltanwendung aufgerufen oder mit Gewaltanwendung gedroht hat oder cc)Bestrebungen verfolgt oder unterstützt oder verfolgt oder unterstützt hat, die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes oder den Gedanken der Völkerverständigung gerichtet sind, es sei denn, er macht glaubhaft, dass er sich von den früheren Handlungen abgewandt hat, oder in den Aussiedlungsgebieten der nationalsozialistischen oder einer anderen Gewaltherrschaft erheblich Vorschub geleistet hat, in den Aussiedlungsgebieten durch sein Verhalten gegen die Grundsätze der Menschlichkeit oder Rechtsstaatlichkeit verstoßen hat, in den Aussiedlungsgebieten in schwerwiegendem Maße seine Stellung zum eigenen Vorteil oder zum Nachteil anderer missbraucht hat, eine rechtswidrige Tat begangen hat, die im Inland als Verbrechen im Sinne des § 12 Abs. 1 des Strafgesetzbuchs anzusehen wäre, es sei denn, die Tat wäre nach deutschem Recht verjährt oder eine Verurteilung deswegen nach dem Bundeszentralregistergesetz zu tilgen, oder nach einer durch tatsächliche Anhaltspunkte gerechtfertigten Schlussfolgerungaa)einer Vereinigung angehört oder angehört hat, die den Terrorismus unterstützt, oder eine derartige Vereinigung unterstützt oder unterstützt hat, bb)bei der Verfolgung politischer Ziele sich an Gewalttätigkeiten beteiligt oder öffentlich zur Gewaltanwendung aufgerufen oder mit Gewaltanwendung gedroht hat oder cc)Bestrebungen verfolgt oder unterstützt oder verfolgt oder unterstützt hat, die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes oder den Gedanken der Völkerverständigung gerichtet sind, einer Vereinigung angehört oder angehört hat, die den Terrorismus unterstützt, oder eine derartige Vereinigung unterstützt oder unterstützt hat, bei der Verfolgung politischer Ziele sich an Gewalttätigkeiten beteiligt oder öffentlich zur Gewaltanwendung aufgerufen oder mit Gewaltanwendung gedroht hat oder Bestrebungen verfolgt oder unterstützt oder verfolgt oder unterstützt hat, die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes oder den Gedanken der Völkerverständigung gerichtet sind, es sei denn, er macht glaubhaft, dass er sich von den früheren Handlungen abgewandt hat, oder
+1. a) in den Aussiedlungsgebieten der nationalsozialistischen oder einer anderen Gewaltherrschaft erheblich Vorschub geleistet hat,
 
-2. a)die Aussiedlungsgebiete wegen einer drohenden strafrechtlichen Verfolgung auf Grund eines kriminellen Delikts verlassen oder b)in den Aussiedlungsgebieten eine Funktion ausgeübt hat, die für die Aufrechterhaltung des kommunistischen Herrschaftssystems gewöhnlich als bedeutsam galt oder auf Grund der Umstände des Einzelfalles war, oder c)wer für mindestens drei Jahre mit dem Inhaber einer Funktion im Sinne von Buchstabe b in häuslicher Gemeinschaft gelebt hat. die Aussiedlungsgebiete wegen einer drohenden strafrechtlichen Verfolgung auf Grund eines kriminellen Delikts verlassen oder in den Aussiedlungsgebieten eine Funktion ausgeübt hat, die für die Aufrechterhaltung des kommunistischen Herrschaftssystems gewöhnlich als bedeutsam galt oder auf Grund der Umstände des Einzelfalles war, oder wer für mindestens drei Jahre mit dem Inhaber einer Funktion im Sinne von Buchstabe b in häuslicher Gemeinschaft gelebt hat.
+b) in den Aussiedlungsgebieten durch sein Verhalten gegen die Grundsätze der Menschlichkeit oder Rechtsstaatlichkeit verstoßen hat,
+
+c) in den Aussiedlungsgebieten in schwerwiegendem Maße seine Stellung zum eigenen Vorteil oder zum Nachteil anderer missbraucht hat,
+
+d) eine rechtswidrige Tat begangen hat, die im Inland als Verbrechen im Sinne des § 12 Abs. 1 des Strafgesetzbuchs anzusehen wäre, es sei denn, die Tat wäre nach deutschem Recht verjährt oder eine Verurteilung deswegen nach dem Bundeszentralregistergesetz zu tilgen, oder
+
+e) nach einer durch tatsächliche Anhaltspunkte gerechtfertigten Schlussfolgerung
+
+aa) einer Vereinigung angehört oder angehört hat, die den Terrorismus unterstützt, oder eine derartige Vereinigung unterstützt oder unterstützt hat,
+
+bb) bei der Verfolgung politischer Ziele sich an Gewalttätigkeiten beteiligt oder öffentlich zur Gewaltanwendung aufgerufen oder mit Gewaltanwendung gedroht hat oder
+
+cc) Bestrebungen verfolgt oder unterstützt oder verfolgt oder unterstützt hat, die gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes oder den Gedanken der Völkerverständigung gerichtet sind,
+
+es sei denn, er macht glaubhaft, dass er sich von den früheren Handlungen abgewandt hat, oder
+
+2. a) die Aussiedlungsgebiete wegen einer drohenden strafrechtlichen Verfolgung auf Grund eines kriminellen Delikts verlassen oder
+
+b) in den Aussiedlungsgebieten eine Funktion ausgeübt hat, die für die Aufrechterhaltung des kommunistischen Herrschaftssystems gewöhnlich als bedeutsam galt oder auf Grund der Umstände des Einzelfalles war, oder
+
+c) wer für mindestens drei Jahre mit dem Inhaber einer Funktion im Sinne von Buchstabe b in häuslicher Gemeinschaft gelebt hat.
 
 ### § 6 — Volkszugehörigkeit
 
@@ -113,6 +136,8 @@ Die Rechtsstellung nach § 4 Abs. 1, 2 oder Abs. 3 Satz 2 erwirbt nicht, wer
 1. eine einmalige Überbrückungshilfe des Bundes und
 
 2. einen Ausgleich für Kosten der Aussiedlung.
+
+Das Nähere bestimmt der Bundesminister des Innern, für Bau und Heimat durch Richtlinien.
 
 (3) Spätaussiedlern aus der ehemaligen UdSSR, Estland, Lettland oder Litauen, die vor dem 1. April 1956 geboren sind, gewährt das Bundesverwaltungsamt zum Ausgleich für den erlittenen Gewahrsam auf Antrag eine pauschale Eingliederungshilfe in Höhe von 2 046 Euro. Sie beträgt bei Personen im Sinne des Satzes 1, die vor dem 1. Januar 1946 geboren sind, 3 068 Euro. Der Antrag auf pauschale Eingliederungshilfe kann nur bis zum Ablauf von drei Jahren nach Ablauf des Monats, in dem die Bescheinigung nach § 15 Abs. 1 ausgestellt wurde, gestellt werden. Die Frist endet frühestens am 31. Dezember 2009.
 
@@ -244,6 +269,8 @@ Das Bundesverwaltungsamt führt das Aufnahmeverfahren durch und erteilt den Aufn
 
 2. personenbezogene Daten beim Betroffenen erheben.
 
+Unter den gleichen Voraussetzungen dürfen sie ohne Mitwirkung des Betroffenen bei anderen öffentlichen und nichtöffentlichen Stellen auch außerhalb des Geltungsbereichs dieses Gesetzes personenbezogene Daten erheben, soweit die nach Satz 1 erhobenen Daten eine Entscheidung über den Antrag des Betroffenen nicht ermöglichen. Öffentliche Stellen sind zu diesem Zwecke zu Auskünften verpflichtet. Die Nutzung und Übermittlung nach Satz 1 Nr. 1 und nach den Sätzen 2 und 3 unterbleiben, wenn besondere gesetzliche Verwendungsregelungen oder überwiegende schutzwürdige Interessen des Betroffenen oder Dritter entgegenstehen.
+
 (1a) Zur Feststellung von Ausschlussgründen nach § 5 Nummer 1 Buchstabe d und e darf das Bundesverwaltungsamt folgende Daten des Spätaussiedlers, seines Ehegatten oder seiner Abkömmlinge, die in den Aufnahmebescheid einbezogen werden sollen, an den Bundesnachrichtendienst, das Bundesamt für Verfassungsschutz, den Militärischen Abschirmdienst, die Bundespolizei, das Bundeskriminalamt und das Zollkriminalamt übermitteln:
 
 1. den Familiennamen,
@@ -261,6 +288,8 @@ Das Bundesverwaltungsamt führt das Aufnahmeverfahren durch und erteilt den Aufn
 7. den Geburtsort und
 
 8. die letzte Anschrift im Aussiedlungsgebiet.
+
+Soweit Anhaltspunkte für Ausschlussgründe nach § 5 Nummer 1 Buchstabe d oder e vorliegen, teilen die nach Satz 1 beteiligten Behörden dies dem Bundesverwaltungsamt nach Maßgabe der insoweit bestehenden besonderen gesetzlichen Verwendungsregelungen innerhalb von zehn Tagen nach Übermittlung der Daten nach Satz 1 mit. Hält die jeweilige Sicherheitsbehörde eine weitere Überprüfung der Ausschlussgründe für erforderlich, soll diese insgesamt innerhalb von drei Wochen nach Übermittlung der Daten nach Satz 1 abgeschlossen sein.
 
 (2) Die im Aufnahme- und Verteilungsverfahren gesammelten Daten dürfen, soweit gesetzlich nichts anderes bestimmt ist, nur für Zwecke dieser Verfahren einschließlich der vorläufigen Unterbringung durch die Länder, für Verfahren nach § 15 und zur Feststellung der Rechtsstellung als Deutscher nach Artikel 116 Abs. 1 des Grundgesetzes sowie für Verfahren zur Gewährung von Leistungen nach diesem Gesetz genutzt und übermittelt werden.
 
@@ -284,18 +313,15 @@ Das Bundesverwaltungsamt führt das Aufnahmeverfahren durch und erteilt den Aufn
 
 5. den Familiennamen in einer deutschen Übersetzung annehmen, sofern die Übersetzung einen im deutschen Sprachraum in Betracht kommenden Familiennamen ergibt.
 
+Wird in den Fällen der Nummern 3 bis 5 der Familienname als Ehename geführt, so kann die Erklärung während des Bestehens der Ehe nur von beiden Ehegatten abgegeben werden. Auf den Geburtsnamen eines Abkömmlings, welcher das fünfte Lebensjahr vollendet hat, erstreckt sich die Namensänderung nur dann, wenn er sich der Namensänderung durch Erklärung gegenüber dem Bundesverwaltungsamt im Verteilungsverfahren oder dem Standesamt anschließt. Ein in der Geschäftsfähigkeit beschränktes Kind, welches das 14. Lebensjahr vollendet hat, kann die Erklärung nur selbst abgeben; es bedarf hierzu der Zustimmung seines gesetzlichen Vertreters.
+
 (2) Die Erklärungen nach Absatz 1 müssen öffentlich beglaubigt oder beurkundet werden, wenn sie nicht bei der Eheschließung gegenüber einem deutschen Standesamt abgegeben werden. Im Verteilungsverfahren kann auch das Bundesverwaltungsamt die Erklärungen öffentlich beglaubigen oder beurkunden. Gebühren und Auslagen werden nicht erhoben.
 
-### § 95 — Unentgeltliche Beratung
-
-(1) Organisationen der Vertriebenen, Flüchtlinge und Spätaussiedler, deren Zweck nicht auf einen wirtschaftlichen Geschäftsbetrieb gerichtet ist, dürfen Vertriebene, Flüchtlinge und Spätaussiedler im Rahmen ihres Aufgabengebiets in Steuerfragen unentgeltlich beraten. Sie bedürfen hierzu keiner besonderen Erlaubnis.
-
-(2) Diese Tätigkeit kann ihnen im Falle missbräuchlicher Ausübung untersagt werden. Das Nähere bestimmt die Bundesregierung durch Rechtsverordnung mit Zustimmung des Bundesrates.
+### § 95 — (weggefallen)
 
 ## Sechster Abschnitt: Kultur, Forschung und Statistik
 
-### § 96 — Pflege des Kulturgutes der Vertriebenen und Flüchtlinge
-und Förderung der wissenschaftlichen Forschung
+### § 96 — Pflege des Kulturgutes der Vertriebenen und Flüchtlinge und Förderung der wissenschaftlichen Forschung
 
 Bund und Länder haben entsprechend ihrer durch das Grundgesetz gegebenen Zuständigkeit das Kulturgut der Vertreibungsgebiete in dem Bewusstsein der Vertriebenen und Flüchtlinge, des gesamten deutschen Volkes und des Auslandes zu erhalten, Archive, Museen und Bibliotheken zu sichern, zu ergänzen und auszuwerten sowie Einrichtungen des Kunstschaffens und der Ausbildung sicherzustellen und zu fördern. Sie haben Wissenschaft und Forschung bei der Erfüllung der Aufgaben, die sich aus der Vertreibung und der Eingliederung der Vertriebenen und Flüchtlinge ergeben, sowie die Weiterentwicklung der Kulturleistungen der Vertriebenen und Flüchtlinge zu fördern. Die Bundesregierung berichtet jährlich dem Bundestag über das von ihr Veranlasste.
 

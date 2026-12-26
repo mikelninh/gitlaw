@@ -32,8 +32,7 @@ Die Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) gliedert si
 
 ## Zweiter Abschnitt: Verwaltungsrat
 
-### § 4 — Berufung der Mitglieder des Verwaltungsrates und
-ihrer Stellvertreter
+### § 4 — Berufung der Mitglieder des Verwaltungsrates und ihrer Stellvertreter
 
 (1) Die Vertreter der in § 5 Abs. 1 des Gesetzes genannten Wirtschaftsgruppen werden durch folgende Bundesverbände namentlich vorgeschlagen:
 

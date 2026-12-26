@@ -44,6 +44,8 @@ Auf Grund des § 7 des Düngemittelgesetzes vom 15. November 1977 (BGBl. I S. 21
 
 3. ein Mitglied im Rahmen eines bestehenden Beamten- oder Angestelltenverhältnisses mit Aufgaben betraut wird, die nicht für die Berufung maßgebend waren.
 
+Die Mitglieder können ihr Ausscheiden aus dem Beirat gegenüber dem Bundesministerium jederzeit schriftlich erklären.
+
 (4) Scheidet ein Mitglied vorzeitig aus, beruft das Bundesministerium für die verbleibende Berufungsdauer ein Ersatzmitglied.
 
 (5) Die Mitglieder üben ihre Tätigkeit ehrenamtlich aus. Notwendige Reisekosten werden auf Antrag nach den Richtlinien des Bundesministeriums der Finanzen über die Abfindung der Mitglieder von Beiräten, Ausschüssen, Kommissionen und ähnlichen Einrichtungen im Bereich des Bundes vom 9. November 1981 (GMBl. S. 515) in der jeweils geltenden Fassung erstattet.

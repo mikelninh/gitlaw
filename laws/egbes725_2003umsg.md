@@ -1,7 +1,4 @@
-# Gesetz zur Umsetzung des Beschlusses des Rates (2003/725/JI) vom
-2. Oktober 2003 zur Änderung von Artikel 40 Abs. 1 und 7 des Übereinkommens
-zur Durchführung des Schengener Übereinkommens vom 14. Juni 1985 betreffend
-den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen
+# Gesetz zur Umsetzung des Beschlusses des Rates (2003/725/JI) vom 2. Oktober 2003 zur Änderung von Artikel 40 Abs. 1 und 7 des Übereinkommens zur Durchführung des Schengener Übereinkommens vom 14. Juni 1985 betreffend den schrittweisen Abbau der Kontrollen an den gemeinsamen Grenzen
 
 **Abkürzung:** EGBes725/2003UmsG
 **Ausfertigungsdatum:** 2004-07-05

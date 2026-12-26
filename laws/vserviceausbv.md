@@ -4,6 +4,7 @@ Kaufmann für Verkehrsservice/zur Kauffrau für Verkehrsservice
 **Abkürzung:** VServiceAusbV
 **Ausfertigungsdatum:** 1997-06-24
 **Stand:** Geändert durch Art. 1 V v. 20.7.2004 I 1716
+**Status:** Seit 2026-08-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

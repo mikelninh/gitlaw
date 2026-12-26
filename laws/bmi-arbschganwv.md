@@ -22,15 +22,13 @@ Der Dienstherr ist verpflichtet, die erforderlichen Maßnahmen des Arbeitsschutz
 
 Einsatztätigkeiten der Beschäftigten beim Bundesamt für Verfassungsschutz, bei der Bundespolizei, beim Bundeskriminalamt und bei Einrichtungen des Zivilschutzes beim Vollzug gesetzlicher Aufgaben, z. B. bei unfriedlichen Demonstrationen, zum Schutz von Personen oder Objekten und bei größeren Schadensereignissen/Katastrophen, und die zu ihrer Vorbereitung erforderlichen Tätigkeiten (Einsatzvorbereitungstätigkeiten), z. B. Übungen unter Einsatzbedingungen, sind Tätigkeiten im Sinne dieser Verordnung.
 
-### § 4 — Voraussetzungen für ein Abweichen von Vorschriften
-des Arbeitsschutzgesetzes
+### § 4 — Voraussetzungen für ein Abweichen von Vorschriften des Arbeitsschutzgesetzes
 
 (1) Soweit öffentliche Belange dies zwingend erfordern, insbesondere zur Aufrechterhaltung oder Wiederherstellung der öffentlichen Sicherheit oder Ordnung, kann bei Tätigkeiten nach § 3 ganz oder zum Teil von Vorschriften des Arbeitsschutzgesetzes abgewichen werden. Das Abweichen ist nur solange gestattet, wie diese Sachlage gegeben ist.
 
 (2) Die näheren Voraussetzungen für ein Abweichen nach Absatz 1 werden in den jeweiligen Dienstvorschriften festgelegt.
 
-### § 5 — Gewährleistung der Sicherheit und des
-Gesundheitsschutzes
+### § 5 — Gewährleistung der Sicherheit und des Gesundheitsschutzes
 
 (1) Die Gewährleistung der Sicherheit und des Gesundheitsschutzes bei Einsatz- und Einsatzvorbereitungstätigkeiten, bei denen nach § 4 von Vorschriften des Arbeitsschutzgesetzes abgewichen wird, regeln die Arbeitsschutzbestimmungen der jeweiligen Dienstvorschriften unter Berücksichtigung der Ziele des Arbeitsschutzgesetzes.
 

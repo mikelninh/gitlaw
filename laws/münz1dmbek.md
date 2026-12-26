@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 1
-Deutschen Mark
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 1 Deutschen Mark
 
 **Abkürzung:** Münz1DMBek
 **Ausfertigungsdatum:** 1950-09-08
@@ -17,3 +16,7 @@ Deutschen Mark
 (4) Die Wertseite zeigt in der oberen Hälfte in der Mitte in arabischer Ziffer die Wertzahl "1" und rechts und links davon je einen zweiblättrigen Eichenzweig mit Eichel. In der unteren Hälfte dieser Seite stehen, untereinandergesetzt, in Antiqua in großen Buchstaben die beiden Worte "DEUTSCHE MARK". Darunter steht nahe am Rand in arabischen Ziffern die Jahreszahl.
 
 (5) Die Schauseite zeigt in der Mitte den Bundesadler, den Kopf nach rechts gewendet, die Flügel offen, aber mit geschlossenem Gefieder und, um das Adlerbild herum, in Antiqua in großen Buchstaben die Umschrift "BUNDESREPUBLIK DEUTSCHLAND". Nahe am unteren Rand befindet sich, auf beiden Seiten durch einen Punkt vom Anfang und Ende der Umschrift getrennt, das Münzzeichen.
+
+(6) Der Rand der Münze ist glatt, jedoch mit vertieften Arabesken versehen.
+
+Der Bundeskanzler Der Bundesminister der Finanzen

@@ -14,6 +14,8 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht verordnet auf Grund
 
 – des § 106 Satz 1, des § 120 Absatz 8 Satz 1, dieser auch in Verbindung mit § 148 Absatz 1, und des § 135 Absatz 11 Satz 1, dieser auch in Verbindung mit § 158 Satz 1 des Kapitalanlagegesetzbuches vom 4. Juli 2013 (BGBl. I S. 1981) im Einvernehmen mit dem Bundesministerium der Justiz,
 
+jeweils in Verbindung mit § 1 Nummer 3a der Verordnung zur Übertragung von Befugnissen zum Erlass von Rechtsverordnungen auf die Bundesanstalt für Finanzdienstleistungsaufsicht, der zuletzt durch Artikel 1 der Verordnung vom 11. Juli 2013 (BGBl. I S. 2231) geändert worden ist:
+
 ### Inhaltsübersicht
 
 ## Abschnitt 1: Allgemeine Vorschriften
@@ -22,7 +24,13 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht verordnet auf Grund
 
 Diese Verordnung regelt über die Bestimmungen des Kapitalanlagegesetzbuches hinausgehende Einzelheiten
 
-1. zu Inhalt, Umfang und Darstellung a)der Jahres-, Halbjahres-, Zwischen-, Auflösungs- und Abwicklungsberichte für Sondervermögen,b)der Jahresabschlüsse und Lageberichte, Halbjahres-, Zwischen-, Auflösungs- und Liquidationsberichte von Investmentaktiengesellschaften undc)der Jahresberichte, Zwischen-, Auflösungs- und Liquidationsberichte von Investmentkommanditgesellschaften sowie der Jahres-, Halbjahres-, Zwischen-, Auflösungs- und Abwicklungsberichte für Sondervermögen, der Jahresabschlüsse und Lageberichte, Halbjahres-, Zwischen-, Auflösungs- und Liquidationsberichte von Investmentaktiengesellschaften und der Jahresberichte, Zwischen-, Auflösungs- und Liquidationsberichte von Investmentkommanditgesellschaften sowie
+1. zu Inhalt, Umfang und Darstellung
+
+a) der Jahres-, Halbjahres-, Zwischen-, Auflösungs- und Abwicklungsberichte für Sondervermögen,
+
+b) der Jahresabschlüsse und Lageberichte, Halbjahres-, Zwischen-, Auflösungs- und Liquidationsberichte von Investmentaktiengesellschaften und
+
+c) der Jahresberichte, Zwischen-, Auflösungs- und Liquidationsberichte von Investmentkommanditgesellschaften sowie
 
 2. zur Bewertung von Vermögensgegenständen.
 
@@ -104,9 +112,23 @@ Bestandteile des Jahresberichts sind:
 
 8. die Aufstellung der während des Berichtszeitraums abgeschlossenen Geschäfte, die nicht mehr Gegenstand der Vermögensaufstellung sind; bei Wertpapieren muss, soweit möglich, die Wertpapierkennnummer oder die ISIN angegeben werden und bei Immobilien-Sondervermögen sowie Spezial-Sondervermögen mit Anlagen in Immobilien oder Immobilien-Gesellschaften müssen die getätigten Käufe und Verkäufe von Immobilien und die Beteiligungen an Immobilien-Gesellschaften in einer Anlage nach § 247 Absatz 1 Satz 2 des Kapitalanlagegesetzbuches angegeben werden;
 
-9. der Anhang mit folgenden Angaben: a)den nach der Derivateverordnung erforderlichen Angaben;b)den Angaben nach § 16;c)bei einem AIF: aa)den nach § 101 Absatz 3 Satz 1 Nummer 1 und 2 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu Vergütungen und den nach § 101 Absatz 3 Satz 1 Nummer 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu den wesentlichen Veränderungen;bb)den zusätzlich nach § 300 Absatz 1 bis 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben;d)allen weiteren zum Verständnis des Jahresberichts erforderlichen Angaben; den nach der Derivateverordnung erforderlichen Angaben; den Angaben nach § 16; bei einem AIF: aa)den nach § 101 Absatz 3 Satz 1 Nummer 1 und 2 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu Vergütungen und den nach § 101 Absatz 3 Satz 1 Nummer 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu den wesentlichen Veränderungen;bb)den zusätzlich nach § 300 Absatz 1 bis 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben; den nach § 101 Absatz 3 Satz 1 Nummer 1 und 2 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu Vergütungen und den nach § 101 Absatz 3 Satz 1 Nummer 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu den wesentlichen Veränderungen; den zusätzlich nach § 300 Absatz 1 bis 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben; allen weiteren zum Verständnis des Jahresberichts erforderlichen Angaben;
+9. der Anhang mit folgenden Angaben:
+
+a) den nach der Derivateverordnung erforderlichen Angaben;
+
+b) den Angaben nach § 16;
+
+c) bei einem AIF:
+
+aa) den nach § 101 Absatz 3 Satz 1 Nummer 1 und 2 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu Vergütungen und den nach § 101 Absatz 3 Satz 1 Nummer 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben zu den wesentlichen Veränderungen;
+
+bb) den zusätzlich nach § 300 Absatz 1 bis 3 des Kapitalanlagegesetzbuches aufzuführenden Angaben;
+
+d) allen weiteren zum Verständnis des Jahresberichts erforderlichen Angaben;
 
 10. die Wiedergabe des besonderen Vermerks über das Ergebnis der Prüfung des Jahresberichts des Sondervermögens.
+
+Satz 1 Nummer 9 Buchstabe c Doppelbuchstabe bb gilt nicht für offene inländische Spezial-AIF, soweit die Anlagebedingungen eine Offenlegung dieser Informationen auf andere Weise vorsehen.
 
 > (+++ Abschnitt 2 (§§ 6 bis 25): Zur Anwendung vgl. § 35 Abs. 1 +++)
 
@@ -136,17 +158,91 @@ Bestandteile des Jahresberichts sind:
 
 (2) Die Gliederung der Vermögensübersicht hat mindestens die folgenden Gliederungspunkte zu enthalten; Leerposten können jeweils entfallen:
 
-I. Vermögensgegenstände 1.Aktien2.Anleihen3.Derivate4.Forderungen5.Kurzfristig liquidierbare Anlagen6.Bankguthaben7.Sonstige Vermögensgegenstände Aktien Anleihen Derivate Forderungen Kurzfristig liquidierbare Anlagen Bankguthaben Sonstige Vermögensgegenstände
+I. Vermögensgegenstände
+
+1. Aktien
+
+2. Anleihen
+
+3. Derivate
+
+4. Forderungen
+
+5. Kurzfristig liquidierbare Anlagen
+
+6. Bankguthaben
+
+7. Sonstige Vermögensgegenstände
 
 II. Verbindlichkeiten
 
 III. Fondsvermögen.
 
+Bei Spezial-AIF sind den Posten nach Satz 1 die Posten „I. Sachwerte“ und „II. Beteiligungen“ voranzustellen; die folgenden Posten sind entsprechend umzunummerieren.
+
 (3) Bei Immobilien-Sondervermögen und offenen inländischen Spezial-AIF mit Anlagen in Immobilien oder Immobilien-Gesellschaften hat die Gliederung der Vermögensübersicht mindestens die folgenden Gliederungspunkte zu enthalten; Leerposten können jeweils entfallen:
 
-A. VermögensgegenständeI.Immobilien 1.Mietwohngrundstücke (davon in Fremdwährung)2.Geschäftsgrundstücke (davon in Fremdwährung)3.Gemischtgenutzte Grundstücke (davon in Fremdwährung)4.Grundstücke im Zustand der Bebauung (davon in Fremdwährung)5.Unbebaute Grundstücke (davon in Fremdwährung)II.Beteiligungen an Immobilien-Gesellschaften 1.Mehrheitsbeteiligungen (davon in Fremdwährung)2.Minderheitsbeteiligungen (davon in Fremdwährung)III.Liquiditätsanlagen 1.Bankguthaben (davon in Fremdwährung)2.Wertpapiere (davon in Fremdwährung)3.Investmentanteile (davon in Fremdwährung)IV.Sonstige Vermögensgegenstände 1.Forderungen aus Grundstücksbewirtschaftung (davon in Fremdwährung)2.Forderungen an Immobilien-Gesellschaften (davon in Fremdwährung)3.Zinsansprüche (davon in Fremdwährung)4.Anschaffungsnebenkosten (davon in Fremdwährung) a)bei Immobilien (davon in Fremdwährung)b)bei Beteiligungen an Immobilien-Gesellschaften (davon in Fremdwährung)5.Andere (davon in Fremdwährung)Summe Vermögensgegenstände Immobilien 1.Mietwohngrundstücke (davon in Fremdwährung)2.Geschäftsgrundstücke (davon in Fremdwährung)3.Gemischtgenutzte Grundstücke (davon in Fremdwährung)4.Grundstücke im Zustand der Bebauung (davon in Fremdwährung)5.Unbebaute Grundstücke (davon in Fremdwährung) Mietwohngrundstücke (davon in Fremdwährung) Geschäftsgrundstücke (davon in Fremdwährung) Gemischtgenutzte Grundstücke (davon in Fremdwährung) Grundstücke im Zustand der Bebauung (davon in Fremdwährung) Unbebaute Grundstücke (davon in Fremdwährung) Beteiligungen an Immobilien-Gesellschaften 1.Mehrheitsbeteiligungen (davon in Fremdwährung)2.Minderheitsbeteiligungen (davon in Fremdwährung) Mehrheitsbeteiligungen (davon in Fremdwährung) Minderheitsbeteiligungen (davon in Fremdwährung) Liquiditätsanlagen 1.Bankguthaben (davon in Fremdwährung)2.Wertpapiere (davon in Fremdwährung)3.Investmentanteile (davon in Fremdwährung) Bankguthaben (davon in Fremdwährung) Wertpapiere (davon in Fremdwährung) Investmentanteile (davon in Fremdwährung) Sonstige Vermögensgegenstände 1.Forderungen aus Grundstücksbewirtschaftung (davon in Fremdwährung)2.Forderungen an Immobilien-Gesellschaften (davon in Fremdwährung)3.Zinsansprüche (davon in Fremdwährung)4.Anschaffungsnebenkosten (davon in Fremdwährung) a)bei Immobilien (davon in Fremdwährung)b)bei Beteiligungen an Immobilien-Gesellschaften (davon in Fremdwährung)5.Andere (davon in Fremdwährung) Forderungen aus Grundstücksbewirtschaftung (davon in Fremdwährung) Forderungen an Immobilien-Gesellschaften (davon in Fremdwährung) Zinsansprüche (davon in Fremdwährung) Anschaffungsnebenkosten (davon in Fremdwährung) a)bei Immobilien (davon in Fremdwährung)b)bei Beteiligungen an Immobilien-Gesellschaften (davon in Fremdwährung) bei Immobilien (davon in Fremdwährung) bei Beteiligungen an Immobilien-Gesellschaften (davon in Fremdwährung) Andere (davon in Fremdwährung)
+A. Vermögensgegenstände
 
-B. SchuldenI.Verbindlichkeiten aus 1.Krediten (davon in Fremdwährung)2.Grundstückskäufen und Bauvorhaben (davon in Fremdwährung)3.Grundstücksbewirtschaftung (davon in Fremdwährung)4.anderen Gründen (davon in Fremdwährung)II.Rückstellungen (davon in Fremdwährung)Summe Schulden Verbindlichkeiten aus 1.Krediten (davon in Fremdwährung)2.Grundstückskäufen und Bauvorhaben (davon in Fremdwährung)3.Grundstücksbewirtschaftung (davon in Fremdwährung)4.anderen Gründen (davon in Fremdwährung) Krediten (davon in Fremdwährung) Grundstückskäufen und Bauvorhaben (davon in Fremdwährung) Grundstücksbewirtschaftung (davon in Fremdwährung) anderen Gründen (davon in Fremdwährung) Rückstellungen (davon in Fremdwährung)
+I. Immobilien
+
+1. Mietwohngrundstücke (davon in Fremdwährung)
+
+2. Geschäftsgrundstücke (davon in Fremdwährung)
+
+3. Gemischtgenutzte Grundstücke (davon in Fremdwährung)
+
+4. Grundstücke im Zustand der Bebauung (davon in Fremdwährung)
+
+5. Unbebaute Grundstücke (davon in Fremdwährung)
+
+II. Beteiligungen an Immobilien-Gesellschaften
+
+1. Mehrheitsbeteiligungen (davon in Fremdwährung)
+
+2. Minderheitsbeteiligungen (davon in Fremdwährung)
+
+III. Liquiditätsanlagen
+
+1. Bankguthaben (davon in Fremdwährung)
+
+2. Wertpapiere (davon in Fremdwährung)
+
+3. Investmentanteile (davon in Fremdwährung)
+
+IV. Sonstige Vermögensgegenstände
+
+1. Forderungen aus Grundstücksbewirtschaftung (davon in Fremdwährung)
+
+2. Forderungen an Immobilien-Gesellschaften (davon in Fremdwährung)
+
+3. Zinsansprüche (davon in Fremdwährung)
+
+4. Anschaffungsnebenkosten (davon in Fremdwährung)
+
+a) bei Immobilien (davon in Fremdwährung)
+
+b) bei Beteiligungen an Immobilien-Gesellschaften (davon in Fremdwährung)
+
+5. Andere (davon in Fremdwährung)
+
+Summe Vermögensgegenstände
+
+B. Schulden
+
+I. Verbindlichkeiten aus
+
+1. Krediten (davon in Fremdwährung)
+
+2. Grundstückskäufen und Bauvorhaben (davon in Fremdwährung)
+
+3. Grundstücksbewirtschaftung (davon in Fremdwährung)
+
+4. anderen Gründen (davon in Fremdwährung)
+
+II. Rückstellungen (davon in Fremdwährung)
+
+Summe Schulden
 
 C. Fondsvermögen.
 
@@ -172,15 +268,59 @@ C. Fondsvermögen.
 
 (1) Die Ertrags- und Aufwandsrechnung ist wie folgt darzustellen; Leerposten können jeweils entfallen:
 
-I. Erträge1.Dividenden inländischer Aussteller2.Dividenden ausländischer Aussteller (vor Quellensteuer)3.Zinsen aus inländischen Wertpapieren4.Zinsen aus ausländischen Wertpapieren (vor Quellensteuer)5.Zinsen aus Liquiditätsanlagen im Inland6.Zinsen aus Liquiditätsanlagen im Ausland (vor Quellensteuer)7.Erträge aus Investmentanteilen8.Erträge aus Wertpapier-Darlehen- und -Pensionsgeschäften9.Abzug ausländischer Quellensteuer10.Sonstige ErträgeSumme der Erträge Dividenden inländischer Aussteller Dividenden ausländischer Aussteller (vor Quellensteuer) Zinsen aus inländischen Wertpapieren Zinsen aus ausländischen Wertpapieren (vor Quellensteuer) Zinsen aus Liquiditätsanlagen im Inland Zinsen aus Liquiditätsanlagen im Ausland (vor Quellensteuer) Erträge aus Investmentanteilen Erträge aus Wertpapier-Darlehen- und -Pensionsgeschäften Abzug ausländischer Quellensteuer Sonstige Erträge
+I. Erträge
 
-II. Aufwendungen1.Zinsen aus Kreditaufnahmen2.Verwaltungsvergütung3.Verwahrstellenvergütung4.Prüfungs- und Veröffentlichungskosten5.Sonstige AufwendungenSumme der Aufwendungen Zinsen aus Kreditaufnahmen Verwaltungsvergütung Verwahrstellenvergütung Prüfungs- und Veröffentlichungskosten Sonstige Aufwendungen
+1. Dividenden inländischer Aussteller
+
+2. Dividenden ausländischer Aussteller (vor Quellensteuer)
+
+3. Zinsen aus inländischen Wertpapieren
+
+4. Zinsen aus ausländischen Wertpapieren (vor Quellensteuer)
+
+5. Zinsen aus Liquiditätsanlagen im Inland
+
+6. Zinsen aus Liquiditätsanlagen im Ausland (vor Quellensteuer)
+
+7. Erträge aus Investmentanteilen
+
+8. Erträge aus Wertpapier-Darlehen- und -Pensionsgeschäften
+
+9. Abzug ausländischer Quellensteuer
+
+10. Sonstige Erträge
+
+Summe der Erträge
+
+II. Aufwendungen
+
+1. Zinsen aus Kreditaufnahmen
+
+2. Verwaltungsvergütung
+
+3. Verwahrstellenvergütung
+
+4. Prüfungs- und Veröffentlichungskosten
+
+5. Sonstige Aufwendungen
+
+Summe der Aufwendungen
 
 III. Ordentlicher Nettoertrag
 
-IV. Veräußerungsgeschäfte1.Realisierte Gewinne2.Realisierte VerlusteErgebnis aus Veräußerungsgeschäften Realisierte Gewinne Realisierte Verluste
+IV. Veräußerungsgeschäfte
 
-V. Realisiertes Ergebnis des Geschäftsjahres1.Nettoveränderung der nicht realisierten Gewinne2.Nettoveränderung der nicht realisierten Verluste Nettoveränderung der nicht realisierten Gewinne Nettoveränderung der nicht realisierten Verluste
+1. Realisierte Gewinne
+
+2. Realisierte Verluste
+
+Ergebnis aus Veräußerungsgeschäften
+
+V. Realisiertes Ergebnis des Geschäftsjahres
+
+1. Nettoveränderung der nicht realisierten Gewinne
+
+2. Nettoveränderung der nicht realisierten Verluste
 
 VI. Nicht realisiertes Ergebnis des Geschäftsjahres
 
@@ -188,11 +328,47 @@ VII. Ergebnis des Geschäftsjahres.
 
 (2) Bei Immobilien-Sondervermögen und offenen inländischen Spezial-AIF mit Anlagen in Immobilien oder Immobilien-Gesellschaften ist die Ertrags- und Aufwandsrechnung nach Absatz 1 wie folgt unter den jeweiligen Posten zu ergänzen (Gliederungsziffer I und II) oder zu ersetzen (Gliederungsziffer IV):
 
-I. Erträge11.Erträge aus Immobilien12.Erträge aus Immobilien-Gesellschaften13.Eigengeldverzinsung (Bauzinsen)Summe der Erträge Erträge aus Immobilien Erträge aus Immobilien-Gesellschaften Eigengeldverzinsung (Bauzinsen)
+I. Erträge
 
-II. Aufwendungen1.Bewirtschaftungskosten2.Erbbauzinsen, Leib- und Zeitrenten3.Ausländische Steuern Bewirtschaftungskosten Erbbauzinsen, Leib- und Zeitrenten Ausländische Steuern
+11. Erträge aus Immobilien
 
-IV. Veräußerungsgeschäfte1.Realisierte Gewinne a)aus Immobilienb)aus Beteiligungen an Immobilien-Gesellschaftenc)aus Liquiditätsanlagend)Sonstiges2.Realisierte Verluste a)aus Immobilienb)aus Beteiligungen an Immobilien-Gesellschaftenc)aus Liquiditätsanlagend)Sonstiges. Realisierte Gewinne a)aus Immobilienb)aus Beteiligungen an Immobilien-Gesellschaftenc)aus Liquiditätsanlagend)Sonstiges aus Immobilien aus Beteiligungen an Immobilien-Gesellschaften aus Liquiditätsanlagen Sonstiges Realisierte Verluste a)aus Immobilienb)aus Beteiligungen an Immobilien-Gesellschaftenc)aus Liquiditätsanlagend)Sonstiges. aus Immobilien aus Beteiligungen an Immobilien-Gesellschaften aus Liquiditätsanlagen Sonstiges.
+12. Erträge aus Immobilien-Gesellschaften
+
+13. Eigengeldverzinsung (Bauzinsen)
+
+Summe der Erträge
+
+II. Aufwendungen
+
+1. Bewirtschaftungskosten
+
+2. Erbbauzinsen, Leib- und Zeitrenten
+
+3. Ausländische Steuern
+
+IV. Veräußerungsgeschäfte
+
+1. Realisierte Gewinne
+
+a) aus Immobilien
+
+b) aus Beteiligungen an Immobilien-Gesellschaften
+
+c) aus Liquiditätsanlagen
+
+d) Sonstiges
+
+2. Realisierte Verluste
+
+a) aus Immobilien
+
+b) aus Beteiligungen an Immobilien-Gesellschaften
+
+c) aus Liquiditätsanlagen
+
+d) Sonstiges.
+
+Die Posten unter Satz 1 Gliederungsziffer II sind den entsprechenden Posten unter Absatz 1 Gliederungsziffer II voranzustellen, die folgenden Posten sind entsprechend umzunummerieren.
 
 (3) In Absatz 1 Gliederungsziffer IV sind sämtliche realisierten Gewinne und Verluste auszuweisen; dazu zählen insbesondere auch solche aus Derivaten und Währungsgeschäften. Die wesentlichen Quellen des Veräußerungsergebnisses sind im Tätigkeitsbericht zu erläutern.
 
@@ -208,15 +384,47 @@ IV. Veräußerungsgeschäfte1.Realisierte Gewinne a)aus Immobilienb)aus Beteilig
 
 (1) Die Berechnung der Verwendung der Erträge des Sondervermögens ist insgesamt und je Anteil wie folgt darzustellen; Leerposten können jeweils entfallen:
 
-I. Für die Ausschüttung verfügbar1.Vortrag aus dem Vorjahr2.Realisiertes Ergebnis des Geschäftsjahres3.Zuführung aus dem Sondervermögen Vortrag aus dem Vorjahr Realisiertes Ergebnis des Geschäftsjahres Zuführung aus dem Sondervermögen
+I. Für die Ausschüttung verfügbar
 
-II. Nicht für die Ausschüttung verwendet1.Der Wiederanlage zugeführt2.Vortrag auf neue Rechnung Der Wiederanlage zugeführt Vortrag auf neue Rechnung
+1. Vortrag aus dem Vorjahr
 
-III. Gesamtausschüttung1.Zwischenausschüttung a)Barausschüttungb)Einbehaltene Kapitalertragsteuerc)Einbehaltener Solidaritätszuschlag2.Endausschüttung a)Barausschüttungb)Einbehaltene Kapitalertragsteuerc)Einbehaltener Solidaritätszuschlag. Zwischenausschüttung a)Barausschüttungb)Einbehaltene Kapitalertragsteuerc)Einbehaltener Solidaritätszuschlag Barausschüttung Einbehaltene Kapitalertragsteuer Einbehaltener Solidaritätszuschlag Endausschüttung a)Barausschüttungb)Einbehaltene Kapitalertragsteuerc)Einbehaltener Solidaritätszuschlag. Barausschüttung Einbehaltene Kapitalertragsteuer Einbehaltener Solidaritätszuschlag.
+2. Realisiertes Ergebnis des Geschäftsjahres
+
+3. Zuführung aus dem Sondervermögen
+
+II. Nicht für die Ausschüttung verwendet
+
+1. Der Wiederanlage zugeführt
+
+2. Vortrag auf neue Rechnung
+
+III. Gesamtausschüttung
+
+1. Zwischenausschüttung
+
+a) Barausschüttung
+
+b) Einbehaltene Kapitalertragsteuer
+
+c) Einbehaltener Solidaritätszuschlag
+
+2. Endausschüttung
+
+a) Barausschüttung
+
+b) Einbehaltene Kapitalertragsteuer
+
+c) Einbehaltener Solidaritätszuschlag.
 
 (2) Für thesaurierende Sondervermögen ist die Verwendungsrechnung insgesamt und je Anteil wie folgt darzustellen:
 
-I. Für die Wiederanlage verfügbar1.Realisiertes Ergebnis des Geschäftsjahres2.Zuführung aus dem Sondervermögen3.Zur Verfügung gestellter Steuerabzugsbetrag Realisiertes Ergebnis des Geschäftsjahres Zuführung aus dem Sondervermögen Zur Verfügung gestellter Steuerabzugsbetrag
+I. Für die Wiederanlage verfügbar
+
+1. Realisiertes Ergebnis des Geschäftsjahres
+
+2. Zuführung aus dem Sondervermögen
+
+3. Zur Verfügung gestellter Steuerabzugsbetrag
 
 II. Wiederanlage.
 
@@ -230,7 +438,23 @@ II. Wiederanlage.
 
 (1) Die Übersicht über die Entwicklung des Sondervermögens ist unter Berücksichtigung folgender Posten darzustellen; Leerposten können jeweils entfallen:
 
-I. Wert des Sondervermögens am Beginn des Geschäftsjahres1.Ausschüttung für das Vorjahr/Steuerabschlag für das Vorjahr2.Zwischenausschüttungen3.Mittelzufluss (netto) a)Mittelzuflüsse aus Anteilschein-Verkäufenb)Mittelabflüsse aus Anteilschein-Rücknahmen4.Ertragsausgleich/Aufwandsausgleich5.Ergebnis des Geschäftsjahresdavon nicht realisierte Gewinne davon nicht realisierte Verluste Ausschüttung für das Vorjahr/Steuerabschlag für das Vorjahr Zwischenausschüttungen Mittelzufluss (netto) a)Mittelzuflüsse aus Anteilschein-Verkäufenb)Mittelabflüsse aus Anteilschein-Rücknahmen Mittelzuflüsse aus Anteilschein-Verkäufen Mittelabflüsse aus Anteilschein-Rücknahmen Ertragsausgleich/Aufwandsausgleich Ergebnis des Geschäftsjahres
+I. Wert des Sondervermögens am Beginn des Geschäftsjahres
+
+1. Ausschüttung für das Vorjahr/Steuerabschlag für das Vorjahr
+
+2. Zwischenausschüttungen
+
+3. Mittelzufluss (netto)
+
+a) Mittelzuflüsse aus Anteilschein-Verkäufen
+
+b) Mittelabflüsse aus Anteilschein-Rücknahmen
+
+4. Ertragsausgleich/Aufwandsausgleich
+
+5. Ergebnis des Geschäftsjahres
+
+davon nicht realisierte Gewinne davon nicht realisierte Verluste
 
 II. Wert des Sondervermögens am Ende des Geschäftsjahres.
 
@@ -254,6 +478,8 @@ II. Wert des Sondervermögens am Ende des Geschäftsjahres.
 
 2. der am Berichtsstichtag gemäß Absatz 2 Satz 4 ermittelte Nettoinventarwert je Anteil.
 
+Bei mehreren Anteilklassen sind die Angaben nach den §§ 11, 12 und 13 je Anteilklasse anzugeben.
+
 (2) Bei erstmaliger Ausgabe von Anteilen einer Anteilklasse ist der Wert der Anteile auf der Grundlage des Wertes zu berechnen, der für das gesamte Sondervermögen nach § 168 Absatz 1 Satz 1 des Kapitalanlagegesetzbuches ermittelt wurde. Der Wert einer Anteilklasse ergibt sich aus dem Wert der Anteilklasse am vorangehenden Bewertungstag zuzüglich der auf die Anteilklasse bezogenen anteiligen Nettowertveränderung des Sondervermögens, die sich gegenüber dem vorangehenden Bewertungstag ergibt. Der Wert einer Anteilklasse ist gemäß den §§ 212, 217 oder des § 286 des Kapitalanlagegesetzbuches zu ermitteln. Wird nach den Vertragsbedingungen ein Ertragsausgleichsverfahren durchgeführt, ist der Ertragsausgleich für jede einzelne Anteilklasse zu berechnen.
 
 > (+++ Abschnitt 2 (§§ 6 bis 25): Zur Anwendung vgl. § 35 Abs. 1 +++)
@@ -266,7 +492,19 @@ II. Wert des Sondervermögens am Ende des Geschäftsjahres.
 
 2. die zur Bewertung von Vermögensgegenständen angewendeten Verfahren gemäß den §§ 26 bis 31 und 34;
 
-3. die folgenden Angaben zur Transparenz sowie zur Gesamtkostenquote: a)Betrag einer erfolgsabhängigen oder einer zusätzlichen Verwaltungsvergütung gemäß § 101 Absatz 2 Nummer 1, zweiter Halbsatz des Kapitalanlagegesetzbuches;b)Pauschalgebühren gemäß § 101 Absatz 2 Nummer 2 des Kapitalanlagegesetzbuches;c)geleistete Vergütungen sowie erhaltene Rückvergütungen, jeweils gemäß § 101 Absatz 2 Nummer 3 des Kapitalanlagegesetzbuches;d)Kosten aus erworbenen Investmentanteilen gemäß § 101 Absatz 2 Nummer 4 des Kapitalanlagegesetzbuches;e)wesentliche sonstige Erträge und sonstige Aufwendungen, diese sind nachvollziehbar aufzuschlüsseln und zu erläutern;f)bei Publikumssondervermögen Angabe der Transaktionskosten. Betrag einer erfolgsabhängigen oder einer zusätzlichen Verwaltungsvergütung gemäß § 101 Absatz 2 Nummer 1, zweiter Halbsatz des Kapitalanlagegesetzbuches; Pauschalgebühren gemäß § 101 Absatz 2 Nummer 2 des Kapitalanlagegesetzbuches; geleistete Vergütungen sowie erhaltene Rückvergütungen, jeweils gemäß § 101 Absatz 2 Nummer 3 des Kapitalanlagegesetzbuches; Kosten aus erworbenen Investmentanteilen gemäß § 101 Absatz 2 Nummer 4 des Kapitalanlagegesetzbuches; wesentliche sonstige Erträge und sonstige Aufwendungen, diese sind nachvollziehbar aufzuschlüsseln und zu erläutern; bei Publikumssondervermögen Angabe der Transaktionskosten.
+3. die folgenden Angaben zur Transparenz sowie zur Gesamtkostenquote:
+
+a) Betrag einer erfolgsabhängigen oder einer zusätzlichen Verwaltungsvergütung gemäß § 101 Absatz 2 Nummer 1, zweiter Halbsatz des Kapitalanlagegesetzbuches;
+
+b) Pauschalgebühren gemäß § 101 Absatz 2 Nummer 2 des Kapitalanlagegesetzbuches;
+
+c) geleistete Vergütungen sowie erhaltene Rückvergütungen, jeweils gemäß § 101 Absatz 2 Nummer 3 des Kapitalanlagegesetzbuches;
+
+d) Kosten aus erworbenen Investmentanteilen gemäß § 101 Absatz 2 Nummer 4 des Kapitalanlagegesetzbuches;
+
+e) wesentliche sonstige Erträge und sonstige Aufwendungen, diese sind nachvollziehbar aufzuschlüsseln und zu erläutern;
+
+f) bei Publikumssondervermögen Angabe der Transaktionskosten.
 
 (2) Für ein Sondervermögen, das einen Index nachbildet, muss der Jahresbericht folgende Angaben enthalten:
 
@@ -275,6 +513,8 @@ II. Wert des Sondervermögens am Ende des Geschäftsjahres.
 2. eine Erläuterung der Abweichung zwischen dem erwarteten Tracking Error und dem tatsächlichen Tracking Error, sofern die Abweichung relevant ist,
 
 3. die Höhe der Annual Tracking Difference zwischen der Entwicklung des Investmentvermögens und dem nachgebildeten Index mit Erläuterung.
+
+Die Angabe nach Satz 1 Nummer 1 muss auch im Halbjahresbericht (§ 17) enthalten sein.
 
 > (+++ Abschnitt 2 (§§ 6 bis 25): Zur Anwendung vgl. § 35 Abs. 1 +++)
 
@@ -322,9 +562,103 @@ Auf den Zwischenbericht sind die Vorschriften über den Jahresbericht entspreche
 
 (4) Die Bilanz der Investmentaktiengesellschaft und der Investmentkommanditgesellschaft ist wie folgt zu gliedern:
 
-I. Investmentbetriebsvermögen A.Aktiva VermögenswerteB.Passiva Verbindlichkeiten Aktiva Vermögenswerte Passiva Verbindlichkeiten
+I. Investmentbetriebsvermögen
 
-II. Investmentanlagevermögen A.Aktiva 1.Sachanlagen2.Anschaffungsnebenkosten3.Beteiligungen4.Wertpapiere5.Barmittel und Barmitteläquivalente a)Täglich verfügbare Bankguthabenb)Kurzfristige liquide Anlagenc)Andere6.Forderungen a)Forderungen aus der Bewirtschaftungb)Forderungen an Beteiligungsgesellschaftenc)Zins- und Dividendenansprüched)Eingeforderte ausstehende Pflichteinlagene)Andere Forderungen7.Sonstige Vermögensgegenstände8.Aktive RechnungsabgrenzungB.Passiva 1.Rückstellungen2.Kredite a)von Kreditinstitutenb)von Gesellschafternc)Andere3.Verbindlichkeiten aus Lieferungen und Leistungen a)aus dem Erwerb von Investitionsgüternb)aus anderen Lieferungen und Leistungenc)aus der Rücknahme von Anteilen4.Sonstige Verbindlichkeiten a)gegenüber Gesellschafternb)aus Wertpapierleihegeschäftenc)aus Pensionsgeschäftend)Andere5.Passive Rechnungsabgrenzung6.Eigenkapital a)Kapitalanteile beziehungsweise gezeichnetes Kapitalb)Kapitalrücklagec)Gewinnrücklage aa)Gesetzliche Rücklagebb)Rücklage für eigene Anteilecc)Satzungsmäßige Rücklagendd)Andere Gewinnrücklagend)Nicht realisierte Gewinne/Verluste aus der Neubewertunge)Gewinnvortrag/Verlustvortragf)Realisiertes Ergebnis des Geschäftsjahres. Aktiva 1.Sachanlagen2.Anschaffungsnebenkosten3.Beteiligungen4.Wertpapiere5.Barmittel und Barmitteläquivalente a)Täglich verfügbare Bankguthabenb)Kurzfristige liquide Anlagenc)Andere6.Forderungen a)Forderungen aus der Bewirtschaftungb)Forderungen an Beteiligungsgesellschaftenc)Zins- und Dividendenansprüched)Eingeforderte ausstehende Pflichteinlagene)Andere Forderungen7.Sonstige Vermögensgegenstände8.Aktive Rechnungsabgrenzung Sachanlagen Anschaffungsnebenkosten Beteiligungen Wertpapiere Barmittel und Barmitteläquivalente a)Täglich verfügbare Bankguthabenb)Kurzfristige liquide Anlagenc)Andere Täglich verfügbare Bankguthaben Kurzfristige liquide Anlagen Andere Forderungen a)Forderungen aus der Bewirtschaftungb)Forderungen an Beteiligungsgesellschaftenc)Zins- und Dividendenansprüched)Eingeforderte ausstehende Pflichteinlagene)Andere Forderungen Forderungen aus der Bewirtschaftung Forderungen an Beteiligungsgesellschaften Zins- und Dividendenansprüche Eingeforderte ausstehende Pflichteinlagen Andere Forderungen Sonstige Vermögensgegenstände Aktive Rechnungsabgrenzung Passiva 1.Rückstellungen2.Kredite a)von Kreditinstitutenb)von Gesellschafternc)Andere3.Verbindlichkeiten aus Lieferungen und Leistungen a)aus dem Erwerb von Investitionsgüternb)aus anderen Lieferungen und Leistungenc)aus der Rücknahme von Anteilen4.Sonstige Verbindlichkeiten a)gegenüber Gesellschafternb)aus Wertpapierleihegeschäftenc)aus Pensionsgeschäftend)Andere5.Passive Rechnungsabgrenzung6.Eigenkapital a)Kapitalanteile beziehungsweise gezeichnetes Kapitalb)Kapitalrücklagec)Gewinnrücklage aa)Gesetzliche Rücklagebb)Rücklage für eigene Anteilecc)Satzungsmäßige Rücklagendd)Andere Gewinnrücklagend)Nicht realisierte Gewinne/Verluste aus der Neubewertunge)Gewinnvortrag/Verlustvortragf)Realisiertes Ergebnis des Geschäftsjahres. Rückstellungen Kredite a)von Kreditinstitutenb)von Gesellschafternc)Andere von Kreditinstituten von Gesellschaftern Andere Verbindlichkeiten aus Lieferungen und Leistungen a)aus dem Erwerb von Investitionsgüternb)aus anderen Lieferungen und Leistungenc)aus der Rücknahme von Anteilen aus dem Erwerb von Investitionsgütern aus anderen Lieferungen und Leistungen aus der Rücknahme von Anteilen Sonstige Verbindlichkeiten a)gegenüber Gesellschafternb)aus Wertpapierleihegeschäftenc)aus Pensionsgeschäftend)Andere gegenüber Gesellschaftern aus Wertpapierleihegeschäften aus Pensionsgeschäften Andere Passive Rechnungsabgrenzung Eigenkapital a)Kapitalanteile beziehungsweise gezeichnetes Kapitalb)Kapitalrücklagec)Gewinnrücklage aa)Gesetzliche Rücklagebb)Rücklage für eigene Anteilecc)Satzungsmäßige Rücklagendd)Andere Gewinnrücklagend)Nicht realisierte Gewinne/Verluste aus der Neubewertunge)Gewinnvortrag/Verlustvortragf)Realisiertes Ergebnis des Geschäftsjahres. Kapitalanteile beziehungsweise gezeichnetes Kapital Kapitalrücklage Gewinnrücklage aa)Gesetzliche Rücklagebb)Rücklage für eigene Anteilecc)Satzungsmäßige Rücklagendd)Andere Gewinnrücklagen Gesetzliche Rücklage Rücklage für eigene Anteile Satzungsmäßige Rücklagen Andere Gewinnrücklagen Nicht realisierte Gewinne/Verluste aus der Neubewertung Gewinnvortrag/Verlustvortrag Realisiertes Ergebnis des Geschäftsjahres.
+A. Aktiva Vermögenswerte
+
+B. Passiva Verbindlichkeiten
+
+II. Investmentanlagevermögen
+
+A. Aktiva
+
+1. Sachanlagen
+
+2. Anschaffungsnebenkosten
+
+3. Beteiligungen
+
+4. Wertpapiere
+
+5. Barmittel und Barmitteläquivalente
+
+a) Täglich verfügbare Bankguthaben
+
+b) Kurzfristige liquide Anlagen
+
+c) Andere
+
+6. Forderungen
+
+a) Forderungen aus der Bewirtschaftung
+
+b) Forderungen an Beteiligungsgesellschaften
+
+c) Zins- und Dividendenansprüche
+
+d) Eingeforderte ausstehende Pflichteinlagen
+
+e) Andere Forderungen
+
+7. Sonstige Vermögensgegenstände
+
+8. Aktive Rechnungsabgrenzung
+
+B. Passiva
+
+1. Rückstellungen
+
+2. Kredite
+
+a) von Kreditinstituten
+
+b) von Gesellschaftern
+
+c) Andere
+
+3. Verbindlichkeiten aus Lieferungen und Leistungen
+
+a) aus dem Erwerb von Investitionsgütern
+
+b) aus anderen Lieferungen und Leistungen
+
+c) aus der Rücknahme von Anteilen
+
+4. Sonstige Verbindlichkeiten
+
+a) gegenüber Gesellschaftern
+
+b) aus Wertpapierleihegeschäften
+
+c) aus Pensionsgeschäften
+
+d) Andere
+
+5. Passive Rechnungsabgrenzung
+
+6. Eigenkapital
+
+a) Kapitalanteile beziehungsweise gezeichnetes Kapital
+
+b) Kapitalrücklage
+
+c) Gewinnrücklage
+
+aa) Gesetzliche Rücklage
+
+bb) Rücklage für eigene Anteile
+
+cc) Satzungsmäßige Rücklagen
+
+dd) Andere Gewinnrücklagen
+
+d) Nicht realisierte Gewinne/Verluste aus der Neubewertung
+
+e) Gewinnvortrag/Verlustvortrag
+
+f) Realisiertes Ergebnis des Geschäftsjahres.
+
+Bei dem Eigenkapitalausweis der Investmentkommanditgesellschaft ist § 264c des Handelsgesetzbuches zu beachten.
 
 (5) Die Bilanz darf auch unter Berücksichtigung der vollständigen Verwendung des Jahresergebnisses aufgestellt werden. Dann tritt an die Stelle des realisierten Ergebnisses des Geschäftsjahres (Jahresüberschuss/Jahresfehlbetrag) und des Gewinn- oder Verlustvortrags der Posten Bilanzgewinn oder Bilanzverlust; ein vorhandener Gewinn- oder Verlustvortrag ist in den Posten Bilanzgewinn oder Bilanzverlust einzubeziehen und in der Verwendungsrechnung und Entwicklungsrechnung gesondert anzugeben.
 
@@ -338,9 +672,63 @@ II. Investmentanlagevermögen A.Aktiva 1.Sachanlagen2.Anschaffungsnebenkosten3.B
 
 (3) Die Gewinn- und Verlustrechnung der Investmentaktiengesellschaft mit fixem Kapital und der geschlossenen Investmentkommanditgesellschaft ist für die Zwecke der Ertrags- und Aufwandsrechnung nach § 11 wie folgt darzustellen; Leerposten können jeweils entfallen:
 
-I. Verwaltungstätigkeit a)Erträgeb)Aufwendungen Erträge Aufwendungen
+I. Verwaltungstätigkeit
 
-II. Investmenttätigkeit 1.Erträge a)Erträge aus Sachwertenb)Zinsen und ähnliche Erträgec)Sonstige betriebliche ErträgeSumme der Erträge2.Aufwendungen a)Zinsen aus Kreditaufnahmenb)Bewirtschaftungskostenc)Verwaltungsvergütungd)Verwahrstellenvergütunge)Prüfungs- und Veröffentlichungskostenf)Sonstige AufwendungenSumme der Aufwendungen3.Ordentlicher Nettoertrag4.Veräußerungsgeschäfte a)Realisierte Gewinneb)Realisierte VerlusteErgebnis aus Veräußerungsgeschäften5.Realisiertes Ergebnis des Geschäftsjahres6.Zeitwertänderung a)Erträge aus der Neubewertungb)Aufwendungen aus der Neubewertungc)Abschreibungen AnschaffungsnebenkostenSumme des nicht realisierten Ergebnisses des Geschäftsjahres7.Ergebnis des Geschäftsjahres. Erträge a)Erträge aus Sachwertenb)Zinsen und ähnliche Erträgec)Sonstige betriebliche ErträgeSumme der Erträge Erträge aus Sachwerten Zinsen und ähnliche Erträge Sonstige betriebliche Erträge Aufwendungen a)Zinsen aus Kreditaufnahmenb)Bewirtschaftungskostenc)Verwaltungsvergütungd)Verwahrstellenvergütunge)Prüfungs- und Veröffentlichungskostenf)Sonstige AufwendungenSumme der Aufwendungen Zinsen aus Kreditaufnahmen Bewirtschaftungskosten Verwaltungsvergütung Verwahrstellenvergütung Prüfungs- und Veröffentlichungskosten Sonstige Aufwendungen Ordentlicher Nettoertrag Veräußerungsgeschäfte a)Realisierte Gewinneb)Realisierte VerlusteErgebnis aus Veräußerungsgeschäften Realisierte Gewinne Realisierte Verluste Realisiertes Ergebnis des Geschäftsjahres Zeitwertänderung a)Erträge aus der Neubewertungb)Aufwendungen aus der Neubewertungc)Abschreibungen AnschaffungsnebenkostenSumme des nicht realisierten Ergebnisses des Geschäftsjahres Erträge aus der Neubewertung Aufwendungen aus der Neubewertung Abschreibungen Anschaffungsnebenkosten Ergebnis des Geschäftsjahres.
+a) Erträge
+
+b) Aufwendungen
+
+II. Investmenttätigkeit
+
+1. Erträge
+
+a) Erträge aus Sachwerten
+
+b) Zinsen und ähnliche Erträge
+
+c) Sonstige betriebliche Erträge
+
+Summe der Erträge
+
+2. Aufwendungen
+
+a) Zinsen aus Kreditaufnahmen
+
+b) Bewirtschaftungskosten
+
+c) Verwaltungsvergütung
+
+d) Verwahrstellenvergütung
+
+e) Prüfungs- und Veröffentlichungskosten
+
+f) Sonstige Aufwendungen
+
+Summe der Aufwendungen
+
+3. Ordentlicher Nettoertrag
+
+4. Veräußerungsgeschäfte
+
+a) Realisierte Gewinne
+
+b) Realisierte Verluste
+
+Ergebnis aus Veräußerungsgeschäften
+
+5. Realisiertes Ergebnis des Geschäftsjahres
+
+6. Zeitwertänderung
+
+a) Erträge aus der Neubewertung
+
+b) Aufwendungen aus der Neubewertung
+
+c) Abschreibungen Anschaffungsnebenkosten
+
+Summe des nicht realisierten Ergebnisses des Geschäftsjahres
+
+7. Ergebnis des Geschäftsjahres.
 
 > (+++ Abschnitt 2 (§§ 6 bis 25): Zur Anwendung vgl. § 35 Abs. 1 +++)
 
@@ -358,9 +746,17 @@ II. Investmenttätigkeit 1.Erträge a)Erträge aus Sachwertenb)Zinsen und ähnli
 
 4. die Anzahl der umlaufenden Aktien, soweit Teilgesellschaftsvermögen gebildet wurden je Teilgesellschaftsvermögen;
 
-5. falls eine Kapitalverwaltungsgesellschaft als Verwaltungsgesellschaft benannt wurde, a)Name und Rechtsform der Kapitalverwaltungsgesellschaft,b)wesentliche Merkmale des Verwaltungsvertrages wie Dauer, Kündigungsrechte, Umfang, Verwaltungstätigkeit, Haftungsregelungen, Auslagerungen einzelner Tätigkeiten, Angaben zur Umsetzung der Anlageverwaltung durch die Kapitalverwaltungsgesellschaft,c)Gebühren; Name und Rechtsform der Kapitalverwaltungsgesellschaft, wesentliche Merkmale des Verwaltungsvertrages wie Dauer, Kündigungsrechte, Umfang, Verwaltungstätigkeit, Haftungsregelungen, Auslagerungen einzelner Tätigkeiten, Angaben zur Umsetzung der Anlageverwaltung durch die Kapitalverwaltungsgesellschaft, Gebühren;
+5. falls eine Kapitalverwaltungsgesellschaft als Verwaltungsgesellschaft benannt wurde,
+
+a) Name und Rechtsform der Kapitalverwaltungsgesellschaft,
+
+b) wesentliche Merkmale des Verwaltungsvertrages wie Dauer, Kündigungsrechte, Umfang, Verwaltungstätigkeit, Haftungsregelungen, Auslagerungen einzelner Tätigkeiten, Angaben zur Umsetzung der Anlageverwaltung durch die Kapitalverwaltungsgesellschaft,
+
+c) Gebühren;
 
 6. die Belastung mit Verwaltungskosten, gegebenenfalls gesondert je Teilgesellschaftsvermögen.
+
+Der Lagebericht der Investmentaktiengesellschaft mit fixem Kapital hat darüber hinaus die Angaben nach Satz 1 Nummer 4 bis 6 zu enthalten.
 
 (3) Der Lagebericht der offenen Investmentkommanditgesellschaft hat darüber hinaus die Angaben nach Absatz 2 Nummer 1, 4, 5 und 6 zu enthalten und der Lagebericht der geschlossenen Investmentkommanditgesellschaft hat darüber hinaus die Angaben nach Absatz 2 Nummer 4, 5, und 6 zu enthalten. Dabei gilt Nummer 4 mit der Maßgabe, dass die Anzahl der umlaufenden Anteile zu nennen ist.
 
@@ -386,7 +782,21 @@ II. Investmenttätigkeit 1.Erträge a)Erträge aus Sachwertenb)Zinsen und ähnli
 
 (2) Die Entwicklungsrechnung für das Vermögen der Kommanditisten und der Komplementäre ist jeweils getrennt wie folgt darzustellen; Leerposten können jeweils entfallen:
 
-I. Wert des Eigenkapitals am Beginn des Geschäftsjahres1.Entnahmen für das Vorjahr2.Zwischenentnahmen3.Mittelzufluss (netto) a)Mittelzuflüsse aus Gesellschaftereintrittenb)Mittelabflüsse wegen Gesellschafteraustritten4.Realisiertes Ergebnis des Geschäftsjahres nach Verwendungsrechnung5.Nicht realisiertes Ergebnis des Geschäftsjahres Entnahmen für das Vorjahr Zwischenentnahmen Mittelzufluss (netto) a)Mittelzuflüsse aus Gesellschaftereintrittenb)Mittelabflüsse wegen Gesellschafteraustritten Mittelzuflüsse aus Gesellschaftereintritten Mittelabflüsse wegen Gesellschafteraustritten Realisiertes Ergebnis des Geschäftsjahres nach Verwendungsrechnung Nicht realisiertes Ergebnis des Geschäftsjahres
+I. Wert des Eigenkapitals am Beginn des Geschäftsjahres
+
+1. Entnahmen für das Vorjahr
+
+2. Zwischenentnahmen
+
+3. Mittelzufluss (netto)
+
+a) Mittelzuflüsse aus Gesellschaftereintritten
+
+b) Mittelabflüsse wegen Gesellschafteraustritten
+
+4. Realisiertes Ergebnis des Geschäftsjahres nach Verwendungsrechnung
+
+5. Nicht realisiertes Ergebnis des Geschäftsjahres
 
 II. Wert des Eigenkapitals am Ende des Geschäftsjahres.
 
@@ -410,29 +820,189 @@ II. Wert des Eigenkapitals am Ende des Geschäftsjahres.
 
 5. die vergleichende Übersicht der letzten drei Geschäftsjahre nach § 14.
 
+In den Anhang des Jahresabschlusses der Investmentaktiengesellschaft mit fixem Kapital und der geschlossenen Investmentkommanditgesellschaft sind nur die Angaben nach Satz 1 Nummer 5 aufzunehmen.
+
 (4) Die Kapitalkonten der Kommanditisten sowie der Komplementäre der Investmentkommanditgesellschaft sind entsprechend der gesellschaftsvertraglichen Regelung darzustellen.
 
 (5) In den Anhang eines Berichts einer Investmentaktiengesellschaft mit fixem Kapital und einer geschlossenen Investmentkommanditgesellschaft mit Anlagen in entsprechenden Vermögensgegenständen sind folgende Angaben ergänzend aufzunehmen:
 
-1. bei einer Investition in Immobilien der Bestand der zum Investmentvermögen gehörenden Immobilien und sonstigen Vermögensgegenstände unter Angabe a)der Grundstücksgröße,b)von Art und Lage,c)von Bau und Erwerbsjahr,d)der Gebäudenutzfläche,e)der Leerstandsquote,f)der Nutzungsausfallentgeltquote,g)der Fremdfinanzierungsquote,h)der Restlaufzeiten der Nutzungsverträge,i)des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 Satz 1 des Kapitalanlagegesetzbuches des Kaufpreises,j)der Nebenkosten bei Anschaffung von Vermögensgegenständen im Sinne des § 261 Absatz 1 Nummer 3 und Absatz 2 Nummer 1 des Kapitalanlagegesetzbuches,k)der wesentlichen Ergebnisse der nach Maßgabe dieses Abschnittes erstellten Wertgutachten,l)etwaiger Bestands- und Projektentwicklungsmaßnahmen; der Grundstücksgröße, von Art und Lage, von Bau und Erwerbsjahr, der Gebäudenutzfläche, der Leerstandsquote, der Nutzungsausfallentgeltquote, der Fremdfinanzierungsquote, der Restlaufzeiten der Nutzungsverträge, des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 Satz 1 des Kapitalanlagegesetzbuches des Kaufpreises, der Nebenkosten bei Anschaffung von Vermögensgegenständen im Sinne des § 261 Absatz 1 Nummer 3 und Absatz 2 Nummer 1 des Kapitalanlagegesetzbuches, der wesentlichen Ergebnisse der nach Maßgabe dieses Abschnittes erstellten Wertgutachten, etwaiger Bestands- und Projektentwicklungsmaßnahmen;
+1. bei einer Investition in Immobilien der Bestand der zum Investmentvermögen gehörenden Immobilien und sonstigen Vermögensgegenstände unter Angabe
 
-2. bei einer Investition in Wald, Forst und Agrarland die Angabe a)der Grundstücksgröße,b)der Lage und Nutzung,c)der Art der Bepflanzung,d)des Durchschnittsalters des Baumbestandes,e)der Fremdfinanzierungsquote; der Grundstücksgröße, der Lage und Nutzung, der Art der Bepflanzung, des Durchschnittsalters des Baumbestandes, der Fremdfinanzierungsquote;
+a) der Grundstücksgröße,
 
-3. bei einer Investition in Schiffe die Angabe a)des Schiffstyps,b)der Schiffsgröße,c)der Tragfähigkeit,d)des Leergewichts,e)von Bau- und Erwerbsjahr,f)der Klassifikation und des Jahres der letzten Klassedockung,g)der technischen Spezifikationen,h)von Aussagen zu notwendigen Investitionen zur Einhaltung von bestehenden und künftigen Umweltstandards,i)der Restlaufzeit des Chartervertrages,j)der Nettocharterrate nach Befrachtungskommissionen,k)der Restlaufzeit des Bereederungsvertrages und der Höhe der Bereederungsgebühr,l)des Orts der Registrierung im Seeschiffsregister,m)der Fremdfinanzierungsquote,n)des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises,o)etwaiger wesentlicher Wartungsarbeiten; des Schiffstyps, der Schiffsgröße, der Tragfähigkeit, des Leergewichts, von Bau- und Erwerbsjahr, der Klassifikation und des Jahres der letzten Klassedockung, der technischen Spezifikationen, von Aussagen zu notwendigen Investitionen zur Einhaltung von bestehenden und künftigen Umweltstandards, der Restlaufzeit des Chartervertrages, der Nettocharterrate nach Befrachtungskommissionen, der Restlaufzeit des Bereederungsvertrages und der Höhe der Bereederungsgebühr, des Orts der Registrierung im Seeschiffsregister, der Fremdfinanzierungsquote, des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises, etwaiger wesentlicher Wartungsarbeiten;
+b) von Art und Lage,
 
-4. bei einer Investition in Luftfahrzeuge die Angabe a)des Flugzeugtyps,b)von Bau- und Erwerbsjahr,c)der Fremdfinanzierungsquote,d)der Restlaufzeiten der Nutzungsverträge,e)der Andienungsrechte,f)des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises,g)etwaiger wesentlicher im Berichtsjahr durchgeführter Wartungsarbeiten; des Flugzeugtyps, von Bau- und Erwerbsjahr, der Fremdfinanzierungsquote, der Restlaufzeiten der Nutzungsverträge, der Andienungsrechte, des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises, etwaiger wesentlicher im Berichtsjahr durchgeführter Wartungsarbeiten;
+c) von Bau und Erwerbsjahr,
 
-5. bei einer Investition in Anlagen zur Erzeugung, zum Transport und zur Speicherung von Strom, Gas oder Wärme aus erneuerbaren Energien die Angabe a)der Energieart,b)der installierten Leistung und der eingespeisten Energie,c)von Bau- und Erwerbsjahr,d)des Jahres der Inbetriebnahme,e)der Abnehmer der Energie,f)von Art und Umfang der Nutzungsrechte an den Grundstücken, auf denen die Anlage errichtet wurde,g)der Fremdfinanzierungsquote,h)des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises,i)etwaiger wesentlicher Bestands- und Projektentwicklungsmaßnahmen; der Energieart, der installierten Leistung und der eingespeisten Energie, von Bau- und Erwerbsjahr, des Jahres der Inbetriebnahme, der Abnehmer der Energie, von Art und Umfang der Nutzungsrechte an den Grundstücken, auf denen die Anlage errichtet wurde, der Fremdfinanzierungsquote, des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises, etwaiger wesentlicher Bestands- und Projektentwicklungsmaßnahmen;
+d) der Gebäudenutzfläche,
 
-6. bei einer Investition in Schienenfahrzeuge, Schienenfahrzeugbestand und -ersatzteile die Angabe a)der Anzahl der Schienenfahrzeuge und Schienenersatzteile,b)der Art,c)von Bau- und Erwerbsjahr,d)des Typs,e)des Jahres der Inbetriebnahme,f)der Leasingnehmer,g)der Fremdfinanzierungsquote,h)der Restlaufzeit des Leasingvertrages,i)des Andienungsrechts; der Anzahl der Schienenfahrzeuge und Schienenersatzteile, der Art, von Bau- und Erwerbsjahr, des Typs, des Jahres der Inbetriebnahme, der Leasingnehmer, der Fremdfinanzierungsquote, der Restlaufzeit des Leasingvertrages, des Andienungsrechts;
+e) der Leerstandsquote,
 
-7. bei einer Investition in Fahrzeuge, die im Rahmen der Elektromobilität genutzt werden, die Angabe a)der Anzahl,b)des Typs,c)von Bau- und Erwerbsjahr,d)des Herstellers,e)des Jahres der Inbetriebnahme,f)der Leasingnehmer,g)der Nutzungsentgeltausfallquote,h)der Fremdfinanzierungsquote,i)der Restlaufzeit des Leasingvertrages; der Anzahl, des Typs, von Bau- und Erwerbsjahr, des Herstellers, des Jahres der Inbetriebnahme, der Leasingnehmer, der Nutzungsentgeltausfallquote, der Fremdfinanzierungsquote, der Restlaufzeit des Leasingvertrages;
+f) der Nutzungsausfallentgeltquote,
 
-8. bei einer Investition in Container die Angabe a)der Anzahl,b)des Typs,c)von Bau- und Erwerbsjahr,d)der Leasingnehmer,e)der Nutzungsentgeltausfallquote,f)der Fremdfinanzierungsquote,g)der Restlaufzeit des Leasingvertrages; der Anzahl, des Typs, von Bau- und Erwerbsjahr, der Leasingnehmer, der Nutzungsentgeltausfallquote, der Fremdfinanzierungsquote, der Restlaufzeit des Leasingvertrages;
+g) der Fremdfinanzierungsquote,
 
-9. bei einer Investition in Infrastruktur gemäß § 261 Absatz 2 Nummer 8 des Kapitalanlagegesetzbuches, die Angabe a)der Anzahl,b)von Art oder Typ,c)von Bau- und Erwerbsjahr,d)der Leasingnehmer oder Nutzer,e)der Fremdfinanzierungsquote; der Anzahl, von Art oder Typ, von Bau- und Erwerbsjahr, der Leasingnehmer oder Nutzer, der Fremdfinanzierungsquote;
+h) der Restlaufzeiten der Nutzungsverträge,
+
+i) des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 Satz 1 des Kapitalanlagegesetzbuches des Kaufpreises,
+
+j) der Nebenkosten bei Anschaffung von Vermögensgegenständen im Sinne des § 261 Absatz 1 Nummer 3 und Absatz 2 Nummer 1 des Kapitalanlagegesetzbuches,
+
+k) der wesentlichen Ergebnisse der nach Maßgabe dieses Abschnittes erstellten Wertgutachten,
+
+l) etwaiger Bestands- und Projektentwicklungsmaßnahmen;
+
+2. bei einer Investition in Wald, Forst und Agrarland die Angabe
+
+a) der Grundstücksgröße,
+
+b) der Lage und Nutzung,
+
+c) der Art der Bepflanzung,
+
+d) des Durchschnittsalters des Baumbestandes,
+
+e) der Fremdfinanzierungsquote;
+
+3. bei einer Investition in Schiffe die Angabe
+
+a) des Schiffstyps,
+
+b) der Schiffsgröße,
+
+c) der Tragfähigkeit,
+
+d) des Leergewichts,
+
+e) von Bau- und Erwerbsjahr,
+
+f) der Klassifikation und des Jahres der letzten Klassedockung,
+
+g) der technischen Spezifikationen,
+
+h) von Aussagen zu notwendigen Investitionen zur Einhaltung von bestehenden und künftigen Umweltstandards,
+
+i) der Restlaufzeit des Chartervertrages,
+
+j) der Nettocharterrate nach Befrachtungskommissionen,
+
+k) der Restlaufzeit des Bereederungsvertrages und der Höhe der Bereederungsgebühr,
+
+l) des Orts der Registrierung im Seeschiffsregister,
+
+m) der Fremdfinanzierungsquote,
+
+n) des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises,
+
+o) etwaiger wesentlicher Wartungsarbeiten;
+
+4. bei einer Investition in Luftfahrzeuge die Angabe
+
+a) des Flugzeugtyps,
+
+b) von Bau- und Erwerbsjahr,
+
+c) der Fremdfinanzierungsquote,
+
+d) der Restlaufzeiten der Nutzungsverträge,
+
+e) der Andienungsrechte,
+
+f) des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises,
+
+g) etwaiger wesentlicher im Berichtsjahr durchgeführter Wartungsarbeiten;
+
+5. bei einer Investition in Anlagen zur Erzeugung, zum Transport und zur Speicherung von Strom, Gas oder Wärme aus erneuerbaren Energien die Angabe
+
+a) der Energieart,
+
+b) der installierten Leistung und der eingespeisten Energie,
+
+c) von Bau- und Erwerbsjahr,
+
+d) des Jahres der Inbetriebnahme,
+
+e) der Abnehmer der Energie,
+
+f) von Art und Umfang der Nutzungsrechte an den Grundstücken, auf denen die Anlage errichtet wurde,
+
+g) der Fremdfinanzierungsquote,
+
+h) des Verkehrswertes oder im Falle des § 271 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches des Kaufpreises,
+
+i) etwaiger wesentlicher Bestands- und Projektentwicklungsmaßnahmen;
+
+6. bei einer Investition in Schienenfahrzeuge, Schienenfahrzeugbestand und -ersatzteile die Angabe
+
+a) der Anzahl der Schienenfahrzeuge und Schienenersatzteile,
+
+b) der Art,
+
+c) von Bau- und Erwerbsjahr,
+
+d) des Typs,
+
+e) des Jahres der Inbetriebnahme,
+
+f) der Leasingnehmer,
+
+g) der Fremdfinanzierungsquote,
+
+h) der Restlaufzeit des Leasingvertrages,
+
+i) des Andienungsrechts;
+
+7. bei einer Investition in Fahrzeuge, die im Rahmen der Elektromobilität genutzt werden, die Angabe
+
+a) der Anzahl,
+
+b) des Typs,
+
+c) von Bau- und Erwerbsjahr,
+
+d) des Herstellers,
+
+e) des Jahres der Inbetriebnahme,
+
+f) der Leasingnehmer,
+
+g) der Nutzungsentgeltausfallquote,
+
+h) der Fremdfinanzierungsquote,
+
+i) der Restlaufzeit des Leasingvertrages;
+
+8. bei einer Investition in Container die Angabe
+
+a) der Anzahl,
+
+b) des Typs,
+
+c) von Bau- und Erwerbsjahr,
+
+d) der Leasingnehmer,
+
+e) der Nutzungsentgeltausfallquote,
+
+f) der Fremdfinanzierungsquote,
+
+g) der Restlaufzeit des Leasingvertrages;
+
+9. bei einer Investition in Infrastruktur gemäß § 261 Absatz 2 Nummer 8 des Kapitalanlagegesetzbuches, die Angabe
+
+a) der Anzahl,
+
+b) von Art oder Typ,
+
+c) von Bau- und Erwerbsjahr,
+
+d) der Leasingnehmer oder Nutzer,
+
+e) der Fremdfinanzierungsquote;
 
 10. bei einer Investition in sonstige Sachwerte im Sinne des § 261 Absatz 1 Nummer 1 des Kapitalanlagegesetzbuches, die nicht in dem Katalog des § 261 Absatz 2 des Kapitalanlagegesetzbuches aufgeführt sind, die entsprechenden Angaben nach Satz 1 Nummer 9.
+
+Die Angaben nach Satz 1 sind für Sachwerte, die mittelbar nach § 261 Absatz 1 Nummer 3, 5 und 6 des Kapitalanlagegesetzbuches gehalten werden, nachrichtlich aufzuführen und besonders zu kennzeichnen.
 
 > (+++ Abschnitt 2 (§§ 6 bis 25): Zur Anwendung vgl. § 35 Abs. 1 +++)
 
@@ -518,6 +1088,8 @@ II. Wert des Eigenkapitals am Ende des Geschäftsjahres.
 
 8. Veränderung des Wertes durch laufende Erträge und Aufwendungen.
 
+Im Einzelfall kann jedoch auch bei den Bewertungsfaktoren nach Satz 2 eine Neubewertung notwendig sein, insbesondere wenn der Kauf oder Verkauf einer Immobilie wesentliche Veränderungen bei anderen Vermögens- und Schuldposten der Gesellschaft nach sich ziehen könnte.
+
 (8) In den Vermögensaufstellungen nach § 101 Absatz 1 Satz 3 Nummer 1 des Kapitalanlagegesetzbuches ist der gemäß § 248 Absatz 4 und § 250 Absatz 1 Nummer 2 des Kapitalanlagegesetzbuches ermittelte und von der Kapitalverwaltungsgesellschaft bis zum Berichtsstichtag fortgeschriebene Wert der direkt für Rechnung des Investmentvermögens gehaltenen Beteiligungen an Immobilien-Gesellschaften anzusetzen.
 
 ### § 32 — Besonderheiten bei Vermögensgegenständen mit dem Charakter einer unternehmerischen Beteiligung
@@ -549,6 +1121,8 @@ II. Wert des Eigenkapitals am Ende des Geschäftsjahres.
 4. der Schrottwert zum Ende der Nutzungsdauer;
 
 5. der laufzeit-, risiko-, währungs- und steueräquivalente Diskontierungszinssatz.
+
+Wurde kein Zeitchartervertrag nach Satz 1 Nummer 1 abgeschlossen, ist die langfristige durchschnittliche Charterrate der letzten zehn Jahre zu verwenden.
 
 (3) Der Verkehrswert eines Flugzeuges ist durch ein Ertragswertverfahren zu ermitteln. Der Wert ist unter Berücksichtigung der individuellen technischen Merkmale sowie Zustand, Alter, Typ, Ausstattung und Wartungsintensität zu ermitteln. Bei der Bewertung mit Hilfe eines Bewertungsmodells sind insbesondere folgende Parameter zu berücksichtigen:
 

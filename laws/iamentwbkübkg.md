@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 8. April 1959 zur Errichtung der
-Interamerikanischen Entwicklungsbank
+# Gesetz zu dem Übereinkommen vom 8. April 1959 zur Errichtung der Interamerikanischen Entwicklungsbank
 
 **Abkürzung:** IAmEntwBkÜbkG
 **Ausfertigungsdatum:** 1975-12-22

@@ -44,8 +44,7 @@ Auf Grund des § 27 des Gesetzes zur Regelung des Rechts der Allgemeinen Geschä
 
 (4) Stellt der Kunde Anforderungen an Beschaffenheit und Druck des Wassers, die über die vorgenannten Verpflichtungen hinausgehen, so obliegt es ihm selbst, die erforderlichen Vorkehrungen zu treffen.
 
-### § 5 — Umfang der Versorgung, Benachrichtigung bei
-Versorgungsunterbrechungen
+### § 5 — Umfang der Versorgung, Benachrichtigung bei Versorgungsunterbrechungen
 
 (1) Das Wasserversorgungsunternehmen ist verpflichtet, Wasser im vereinbarten Umfang jederzeit am Ende der Anschlußleitung zur Verfügung zu stellen. Dies gilt nicht
 
@@ -70,6 +69,8 @@ Versorgungsunterbrechungen
 2. der Beschädigung einer Sache, es sei denn, daß der Schaden weder durch Vorsatz noch durch grobe Fahrlässigkeit des Unternehmens oder eines Erfüllungs- oder Verrichtungsgehilfen verursacht worden ist,
 
 3. eines Vermögensschadens, es sei denn, daß dieser weder durch Vorsatz noch durch grobe Fahrlässigkeit des Inhabers des Unternehmens oder eines vertretungsberechtigten Organs oder Gesellschafters verursacht worden ist.
+
+§ 831 Abs. 1 Satz 2 des Bürgerlichen Gesetzbuches ist nur bei vorsätzlichem Handeln von Verrichtungsgehilfen anzuwenden.
 
 (2) Absatz 1 ist auch auf Ansprüche von Kunden anzuwenden, die diese gegen ein drittes Wasserversorgungsunternehmen aus unerlaubter Handlung geltend machen. Das Wasserversorgungsunternehmen ist verpflichtet, seinen Kunden auf Verlangen über die mit der Schadensverursachung durch ein drittes Unternehmen zusammenhängenden Tatsachen insoweit Auskunft zu geben, als sie ihm bekannt sind oder von ihm in zumutbarer Weise aufgeklärt werden können und ihre Kenntnis zur Geltendmachung des Schadensersatzes erforderlich ist.
 
@@ -127,6 +128,8 @@ Versorgungsunterbrechungen
 
 2. die Veränderungen des Hausanschlusses, die durch eine Änderung oder Erweiterung seiner Anlage erforderlich oder aus anderen Gründen von ihm veranlaßt werden,
 
+zu verlangen. Die Kosten können pauschal berechnet werden.
+
 (5) Kommen innerhalb von fünf Jahren nach Herstellung des Hausanschlusses weitere Anschlüsse hinzu und wird der Hausanschluß dadurch teilweise zum Bestandteil des Verteilungsnetzes, so hat das Wasserversorgungsunternehmen die Kosten neu aufzuteilen und dem Anschlußnehmer den etwa zuviel gezahlten Betrag zu erstatten.
 
 (6) Soweit hinsichtlich des Eigentums am Hausanschluß und der daraus folgenden Pflichten zur Herstellung, Unterhaltung, Erneuerung, Änderung, Abtrennung und Beseitigung bestehende allgemeine Versorgungsbedingungen von Absatz 3 abweichen, können diese Regelungen auch nach Inkrafttreten dieser Verordnung beibehalten werden.
@@ -177,8 +180,7 @@ Versorgungsunterbrechungen
 
 (3) Durch Vornahme oder Unterlassung der Überprüfung der Anlage sowie durch deren Anschluß an das Verteilungsnetz übernimmt das Wasserversorgungsunternehmen keine Haftung für die Mängelfreiheit der Anlage. Dies gilt nicht, wenn es bei einer Überprüfung Mängel festgestellt hat, die eine Gefahr für Leib oder Leben darstellen.
 
-### § 15 — Betrieb, Erweiterung und Änderung von Kundenanlage
-und Verbrauchseinrichtungen, Mitteilungspflichten
+### § 15 — Betrieb, Erweiterung und Änderung von Kundenanlage und Verbrauchseinrichtungen, Mitteilungspflichten
 
 (1) Anlage und Verbrauchseinrichtungen sind so zu betreiben, daß Störungen anderer Kunden, störende Rückwirkungen auf Einrichtungen des Wasserversorgungsunternehmens oder Dritter oder Rückwirkungen auf die Güte des Trinkwasser ausgeschlossen sind.
 
@@ -353,3 +355,5 @@ Gegen Ansprüche des Wasserversorgungsunternehmens kann nur mit unbestrittenen o
 (3) § 24 Abs. 2 und 3, § 25 Abs. 1 und 2 sowie § 28 gelten nur für Abrechnungszeiträume, die nach dem 31. Dezember 1980 beginnen.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

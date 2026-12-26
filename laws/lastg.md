@@ -1,5 +1,4 @@
-# Gesetz zur Lastentragung im Bund-Länder-Verhältnis bei Verletzung von 
-supranationalen oder völkerrechtlichen Verpflichtungen
+# Gesetz zur Lastentragung im Bund-Länder-Verhältnis bei Verletzung von supranationalen oder völkerrechtlichen Verpflichtungen
 
 **Abkürzung:** LastG
 **Ausfertigungsdatum:** 2006-09-05
@@ -24,8 +23,9 @@ supranationalen oder völkerrechtlichen Verpflichtungen
 
 3. 50 Prozent des Korrekturbetrages werden im Verhältnis der Höhe der erhaltenen Mittel von den Ländern getragen, die im Verfahren zur Festsetzung der Finanzkorrektur gegenüber den Organen der Europäischen Gemeinschaften nicht den Nachweis der ordnungsgemäßen Verausgabung der Gemeinschaftsmittel erbringen konnten.
 
-### § 3 — Sanktionen auf Grund von Artikel 228 des Vertrags zur Gründung der
-Europäischen Gemeinschaft
+Der auf die Ländergesamtheit entfallende Anteil nach Satz 1 Nr. 2 wird auf die einzelnen Länder nach dem Königsteiner Schlüssel verteilt. Eine weitergehende Lastentragung des Bundes ist ausgeschlossen.
+
+### § 3 — Sanktionen auf Grund von Artikel 228 des Vertrags zur Gründung der Europäischen Gemeinschaft
 
 Verurteilt der Gerichtshof der Europäischen Gemeinschaften die Bundesrepublik Deutschland zur Zahlung eines Pauschalbetrages oder Zwangsgeldes wegen gleichartiger Verstöße im Zuständigkeits- und Aufgabenbereich mehrerer Länder, so bemisst sich der Anteil der Lastentragung der betroffenen Länder nach deren Verhältnis zueinander im Königsteiner Schlüssel.
 

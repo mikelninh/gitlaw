@@ -52,6 +52,8 @@ Die Schlichtungsstelle hat ihren Sitz in der Bundesrepublik Deutschland zu nehme
 
 3. einem Verband, der Verbraucherinteressen im Luftverkehr wahrnimmt.
 
+Während der Dauer der Bestellung darf der Schlichter eine Beschäftigung nach Satz 3 nicht aufnehmen. Auch darf er keine Tätigkeit aufnehmen, die geeignet ist, seine Unabhängigkeit und Unparteilichkeit zu beeinträchtigen.
+
 (4) Schlichter sind an Weisungen nicht gebunden. Sie können nur abberufen werden, wenn
 
 1. Tatsachen vorliegen, die eine unabhängige Ausübung der Schlichtertätigkeit nicht mehr erwarten lassen,
@@ -59,6 +61,8 @@ Die Schlichtungsstelle hat ihren Sitz in der Bundesrepublik Deutschland zu nehme
 2. sie nicht nur vorübergehend an der Wahrnehmung ihrer Schlichtertätigkeit gehindert sind oder
 
 3. ein anderer wichtiger Grund vorliegt.
+
+Die Abberufung bedarf der Zustimmung des Beirats.
 
 (5) Schlichter haben über alles, was ihnen bei oder bei Gelegenheit ihrer Tätigkeit bekannt wird, Verschwiegenheit zu bewahren. Dies gilt auch nach Beendigung ihrer Tätigkeit. Die Schlichter haben die Beteiligten über den Umfang ihrer Verschwiegenheitspflichten zu informieren.
 

@@ -21,11 +21,15 @@ Dieses Gesetz gilt für Maschinen, dazugehörige Produkte und unvollständige Ma
 
 3. die EU-Konformitätserklärung nach Artikel 10 Absatz 8 in Verbindung mit Anhang V Teil A.
 
+Sofern die Betriebsanleitung nach § 2 Absatz 1 Nummer 1 in digitaler Form bereitgestellt wird, ist der Hinweis nach Artikel 10 Absatz 7 Unterabsatz 2 Buchstabe a der Verordnung (EU) 2023/1230 in der Fassung vom 9. Oktober 2024, wie auf die digitale Betriebsanleitung zugegriffen werden kann, ebenfalls in deutscher Sprache abzufassen.
+
 (2) Für unvollständige Maschinen sind folgende Unterlagen nach der Verordnung (EU) 2023/1230 in der Fassung vom 9. Oktober 2024 in deutscher Sprache abzufassen:
 
 1. die Montageanleitung nach Artikel 11 Absatz 7 Unterabsatz 1 in Verbindung mit Anhang XI sowie
 
 2. die EU-Einbauerklärung nach Artikel 11 Absatz 8 in Verbindung mit Anhang V Teil B.
+
+Sofern die Montageanleitung nach Satz 1 Nummer 1 in digitaler Form bereitgestellt wird, ist der Hinweis nach Artikel 11 Absatz 7 Unterabsatz 3 Buchstabe a der Verordnung (EU) 2023/1230 in der Fassung vom 9. Oktober 2024, wie auf die digitale Montageanleitung zugegriffen werden kann, ebenfalls in deutscher Sprache abzufassen.
 
 > (+++ § 2: Zur Anwendung vgl. § 12 +++)
 

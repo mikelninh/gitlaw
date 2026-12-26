@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 27. Februar 1976 zwischen der Bundesrepublik
-Deutschland und dem Königreich Schweden über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 27. Februar 1976 zwischen der Bundesrepublik Deutschland und dem Königreich Schweden über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkSWEG
 **Ausfertigungsdatum:** 1977-07-29

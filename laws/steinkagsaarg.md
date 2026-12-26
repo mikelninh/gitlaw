@@ -1,5 +1,4 @@
-# Gesetz über die Einbringung der Steinkohlenbergwerke im Saarland in eine
-Aktiengesellschaft
+# Gesetz über die Einbringung der Steinkohlenbergwerke im Saarland in eine Aktiengesellschaft
 
 **Abkürzung:** SteinKAGSaarG
 **Ausfertigungsdatum:** 1957-07-27

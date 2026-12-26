@@ -2,7 +2,7 @@
 
 **Abkürzung:** KAEAnO
 **Ausfertigungsdatum:** 1941-03-04
-**Stand:** AnO für Strom u. Gas aufgeh. durch § 9 Satz 2 V v. 9.1.1992 I 12 mWv 1.1.1992
+**Hinweis:** AnO für Strom u. Gas aufgeh. durch § 9 Satz 2 V v. 9.1.1992 I 12 mWv 1.1.1992
 
 ---
 
@@ -22,11 +22,31 @@ Um die Versorgungsunternehmen von betriebsfremden Ausgaben zu entlasten und eine
 
 (1) Vom 1. April 1941 ab werden Konzessionsabgaben von Versorgungsunternehmen an Gemeinden auf folgende Höchstsätze herabgesetzt:
 
-a) 1,5 vom Hundert der Roheinnahmen ausschließlich der Umsatzsteuer und der nach dem Dritten Verstromungsgesetz vom 13. Dezember 1974 (Bundesgesetzbl. I S. 3473) weitergegebenen Belastung aus der Ausgleichsabgabe (Entgelte) aus Versorgungsleistungen, die an letzte Verbraucher nicht zu den allgemeinen Bedingungen und allgemeinen Tarifpreisen abgegeben werden. Bei der Berechnung der Konzessionsabgaben bleiben Entgelte aus Lieferungen, deren Durchschnittspreis 2,5 Pf/kWh oder 3 Pf/cbm Gas nicht überschreitet, außer Betracht.
+a) 1,5 vom Hundert der Roheinnahmen ausschließlich der Umsatzsteuer und der nach dem Dritten Verstromungsgesetz vom 13. Dezember 1974 (Bundesgesetzbl. I S. 3473) weitergegebenen Belastung aus der Ausgleichsabgabe (Entgelte) aus Versorgungsleistungen, die an letzte Verbraucher nicht zu den allgemeinen Bedingungen und allgemeinen Tarifpreisen abgegeben werden.
 
-b) 10 vom Hundert der Entgelte bei Gemeinden mit 25.000 und weniger Einwohnern, 15 vom Hundert der Entgelte bei Gemeinden mit 25.001 bis 100.000 Einwohnern, 18 vom Hundert der Entgelte bei Gemeinden mit 100.001 bis 500.000 Einwohnern, 20 vom Hundert der Entgelte bei Gemeinden mit mehr als 500.000 Einwohnern aus Versorgungsleistungen, die an letzte Verbraucher zu den allgemeinen Bedingungen und allgemeinen Tarifpreisen abgegeben werden.
+Bei der Berechnung der Konzessionsabgaben bleiben Entgelte aus Lieferungen, deren Durchschnittspreis 2,5 Pf/kWh oder 3 Pf/cbm Gas nicht überschreitet, außer Betracht.
+
+b) 10 vom Hundert der Entgelte bei Gemeinden mit 25.000 und weniger Einwohnern,
+
+15 vom Hundert der Entgelte bei Gemeinden mit 25.001 bis 100.000 Einwohnern,
+
+18 vom Hundert der Entgelte bei Gemeinden mit 100.001 bis 500.000 Einwohnern,
+
+20 vom Hundert der Entgelte bei Gemeinden mit mehr als 500.000 Einwohnern
+
+aus Versorgungsleistungen, die an letzte Verbraucher zu den allgemeinen Bedingungen und allgemeinen Tarifpreisen abgegeben werden.
 
 (2) Die in Absatz 1 Buchstabe b genannten Höchstsätze ermäßigen sich vom Beginn des Rechnungs-(Geschäfts-)Jahres an, das auf die Beendigung des Krieges folgt, auf
+
+12 vom Hundert der Entgelte bei Gemeinden mit 25.001 bis 100.000 Einwohnern,
+
+15 vom Hundert der Entgelte bei Gemeinden mit 100.001 bis 500.000 Einwohnern,
+
+18 vom Hundert der Entgelte bei Gemeinden mit mehr als 500.000 Einwohnern.
+
+Die Konzessionsabgaben werden in den folgenden Jahren weiter herabgesetzt und in angemessener Frist ganz beseitigt.
+
+(3) Allgemeine Bedingungen und allgemeine Tarifpreise im Sinne dieser Bestimmungen sind die nach § 6 Abs. 1 des Gesetzes zur Förderung der Energiewirtschaft vom 13. Dezember 1935 (Reichsgesetzbl. I S. 1451) öffentlich bekanntzugebenden Bedingungen und Tarifpreise, insbesondere die auf Grund der Tarifordnung für elektrische Energie vom 25. Juli 1938 (Reichsgesetzbl. I S. 915) und der Tarifordnung für Gas vom 15. Mai 1939 (Reichsgesetzbl. I S. 925) eingeführten Tarifpreise, beim Wasser die den allgemeinen Bedingungen und den allgemeinen Tarifpreisen im Sinne der vorgenannten Bestimmungen entsprechenden Preise und Bedingungen.
 
 (4) Bei Bestimmung der Einwohnerzahl ist von der einzelnen versorgten Gemeinde oder dem einzelnen gesondert versorgten Gemeindeteil und dem Ergebnis der Volkszählung vom 17. Mai 1939 auszugehen.
 
@@ -80,6 +100,8 @@ b) Sachleistungen zu einem Preis angerechnet werden, den sonstige Abnehmer mit g
 
 ### § 7
 
+(1) Ist zweifelhaft, inwieweit Leistungen eines Versorgungsunternehmens an eine Gemeinde, einen Gemeindeverband oder Zweckverband als Konzessionsabgabe, als Pachtzins für gepachtete Anlagen oder als Zinsen und Tilgung auf ein Restkaufgeld für überlassene Anlagen anzusehen sind, so haben die Beteiligten dies alsbald durch eine Vereinbarung klarzustellen. Die Vereinbarung bedarf der Genehmigung des Reichskommissars für die Preisbildung, der auch endgültig über die Aufteilung entscheidet, wenn die Beteiligten in einer von ihm bestimmten Frist zu keiner Einigung kommen.
+
 (2)
 
 ### § 8
@@ -102,6 +124,8 @@ Durch den Wegfall oder die Herabsetzung von Konzessionsabgaben nach Maßgabe die
 
 ### § 11
 
+Der Reichskommissar für die Preisbildung erläßt die zur Durchführung ... erforderlichen Rechts- und Verwaltungsvorschriften sowie von den Vorschriften dieser Anordnung abweichende preisbildende Anordnungen für den Einzelfall.
+
 ### § 12
 
 (1) Die Anordnung tritt am Tage der Verkündung in Kraft.
@@ -109,3 +133,5 @@ Durch den Wegfall oder die Herabsetzung von Konzessionsabgaben nach Maßgabe die
 (2)
 
 ### Schlußformel
+
+Der Reichskommissar für die Preisbildung

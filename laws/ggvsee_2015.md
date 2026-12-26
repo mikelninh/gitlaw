@@ -2,7 +2,8 @@
 
 **Abkürzung:** GGVSee 2015
 **Ausfertigungsdatum:** 2016-02-09
-**Stand:** Neugefasst durch Bek. v. 21.10.2019 I 1475
+**Stand:** Zuletzt geändert durch Art. 16 G v. 12.12.2019 I 2510
+**Hinweis:** Neugefasst durch Bek. v. 21.10.2019 I 1475
 
 ---
 
@@ -74,7 +75,15 @@
 
 2. Stoffe, die bei der Beförderung als gefährliches Schüttgut nach den Bestimmungen des IMSBC-Codes der Gruppe B zuzuordnen sind, oder
 
-3. Stoffe, die in Tankschiffen befördert werden sollen und a)die einen Flammpunkt von 60 °C oder niedriger haben,b)die flüssige Güter nach Anlage I des MARPOL-Übereinkommens sind,c)die unter die Begriffsbestimmung „schädlicher flüssiger Stoff“ in Kapitel 1 Nummer 1.3.23 des IBC-Codes fallen oderd)die in Kapitel 19 des IGC-Codes aufgeführt sind. die einen Flammpunkt von 60 °C oder niedriger haben, die flüssige Güter nach Anlage I des MARPOL-Übereinkommens sind, die unter die Begriffsbestimmung „schädlicher flüssiger Stoff“ in Kapitel 1 Nummer 1.3.23 des IBC-Codes fallen oder die in Kapitel 19 des IGC-Codes aufgeführt sind.
+3. Stoffe, die in Tankschiffen befördert werden sollen und
+
+a) die einen Flammpunkt von 60 °C oder niedriger haben,
+
+b) die flüssige Güter nach Anlage I des MARPOL-Übereinkommens sind,
+
+c) die unter die Begriffsbestimmung „schädlicher flüssiger Stoff“ in Kapitel 1 Nummer 1.3.23 des IBC-Codes fallen oder
+
+d) die in Kapitel 19 des IGC-Codes aufgeführt sind.
 
 ### § 3 — Zulassung zur Beförderung
 
@@ -82,7 +91,11 @@
 
 1. bei der Beförderung gefährlicher Güter in verpackter Form die Vorschriften des Kapitels II-2 Regel 19 und des Kapitels VII Teil A des SOLAS-Übereinkommens sowie die Vorschriften des IMDG-Codes;
 
-2. bei der Beförderung gefährlicher Güter in fester Form als Massengut a)bei Gütern, denen die Klassifizierung „MHB“ zugeordnet ist, die Vorschriften des Kapitels VI des SOLAS-Übereinkommens sowie die Vorschriften des IMSBC-Codes undb)bei Gütern, denen eine UN-Nummer zugeordnet ist, zusätzlich die Vorschriften des Kapitels II-2 Regel 19 und des Kapitels VII Teil A-1 des SOLAS-Übereinkommens; bei Gütern, denen die Klassifizierung „MHB“ zugeordnet ist, die Vorschriften des Kapitels VI des SOLAS-Übereinkommens sowie die Vorschriften des IMSBC-Codes und bei Gütern, denen eine UN-Nummer zugeordnet ist, zusätzlich die Vorschriften des Kapitels II-2 Regel 19 und des Kapitels VII Teil A-1 des SOLAS-Übereinkommens;
+2. bei der Beförderung gefährlicher Güter in fester Form als Massengut
+
+a) bei Gütern, denen die Klassifizierung „MHB“ zugeordnet ist, die Vorschriften des Kapitels VI des SOLAS-Übereinkommens sowie die Vorschriften des IMSBC-Codes und
+
+b) bei Gütern, denen eine UN-Nummer zugeordnet ist, zusätzlich die Vorschriften des Kapitels II-2 Regel 19 und des Kapitels VII Teil A-1 des SOLAS-Übereinkommens;
 
 3. bei der Beförderung flüssiger gefährlicher Güter in Tankschiffen die Vorschriften des Kapitels II-2 Regel 16 Absatz 3 und, sofern anwendbar, des Kapitels VII Teil B des SOLAS-Übereinkommens sowie die Vorschriften des IBC-Codes oder des BCH-Codes;
 
@@ -100,6 +113,14 @@
 
 4. giftige Flüssigkeiten
 
+unter Deck nur unter den Voraussetzungen des Satzes 3 oder 4 laden oder von dort entladen. Durch eine Bescheinigung der zuständigen Behörde des Flaggenstaates oder einer anerkannten Klassifikationsgesellschaft ist nachzuweisen, dass in den jeweiligen Laderäumen folgende Anforderungen erfüllt sind:
+
+1. bei der Beförderung von explosiven Stoffen und Gegenständen mit Explosivstoff, ausgenommen Unterklasse 1.4S, entzündbaren Gasen oder entzündbaren Flüssigkeiten mit einem Flammpunkt unter 23 °C müssen die elektrischen Anlagen im Laderaum in einer Explosionsschutzart ausgeführt sein, die für die Verwendung in gefährlicher Umgebung geeignet ist; Kabeldurchführungen in Decks und Schotten müssen gegen den Durchgang von Gasen und Dämpfen abgedichtet sein; fest installierte elektrische Anlagen und Verkabelungen müssen in den betreffenden Laderäumen so ausgeführt sein, dass sie während des Umschlags nicht beschädigt werden können;
+
+2. bei der Beförderung von giftigen Flüssigkeiten oder entzündbaren Flüssigkeiten mit einem Flammpunkt unter 23 °C muss das Lenzpumpensystem so ausgelegt sein, dass ein unbeabsichtigtes Pumpen solcher Flüssigkeiten und Flüssigkeiten durch Leitungen oder Pumpen im Maschinenraum vermieden wird.
+
+Liegt die nach Satz 3 erforderliche Bescheinigung nicht vor, können gefährliche Güter entladen werden, wenn alle in den Laderäumen installierten elektrischen Anlagen von der Spannungsquelle völlig abgetrennt sind.
+
 (3) Gefährliche Abfälle im Sinne des Artikels 1 Absatz 1 des Basler Übereinkommens dürfen nur in Vertragsstaaten dieses Übereinkommens auf Seeschiffe verladen werden, es sei denn, es besteht eine Übereinkunft nach Artikel 11 dieses Übereinkommens.
 
 (4) Gefährliche Güter der Klasse 1 Verträglichkeitsgruppe K des IMDG-Codes dürfen, wenn sie mit anderen Verkehrsträgern weiterbefördert werden sollen, nur mit vorheriger Genehmigung der in § 9 Absatz 2 genannten zuständigen Behörden gelöscht werden.
@@ -110,7 +131,25 @@
 
 2. die Bescheinigungen der zuständigen Behörde des Herstellungslandes über die Zulassung der Klassifizierung der Feuerwerkskörper nach Unterabschnitt 2.1.3.2 des IMDG-Codes oder eine Bescheinigung der zuständigen Behörde einer Vertragspartei des ADR oder eines Mitgliedstaates des COTIF über die Zustimmung zur Verwendung des angegebenen Klassifizierungscodes nach Kapitel 3.3 Sondervorschrift 645 ADR/RID bei der Beförderung und,
 
-3. bei der Beförderung in Güterbeförderungseinheiten, das CTU-Packzertifikat und eine entsprechende Packliste, in der die verladenen Versandstücke mit folgenden Angaben aufgeführt sind: a)detaillierte Beschreibung der Feuerwerkskörper (Gegenstandsgruppe),b)Kaliber in Millimeter oder Zoll,c)Nettoexplosivstoffmasse je Gegenstand,d)Anzahl der Gegenstände je Versandstück,e)Art und Anzahl der Versandstücke je Güterbeförderungseinheit,f)Gesamtmenge (Bruttogewicht, Nettoexplosivstoffmasse) undg)Name, Anschrift, Telefonnummer und E-Mail-Adresse des Empfängers der Ladung oder, wenn der Empfänger keinen Sitz in Deutschland hat, des Beauftragten des Empfängers in Deutschland. detaillierte Beschreibung der Feuerwerkskörper (Gegenstandsgruppe), Kaliber in Millimeter oder Zoll, Nettoexplosivstoffmasse je Gegenstand, Anzahl der Gegenstände je Versandstück, Art und Anzahl der Versandstücke je Güterbeförderungseinheit, Gesamtmenge (Bruttogewicht, Nettoexplosivstoffmasse) und Name, Anschrift, Telefonnummer und E-Mail-Adresse des Empfängers der Ladung oder, wenn der Empfänger keinen Sitz in Deutschland hat, des Beauftragten des Empfängers in Deutschland.
+3. bei der Beförderung in Güterbeförderungseinheiten, das CTU-Packzertifikat und eine entsprechende Packliste, in der die verladenen Versandstücke mit folgenden Angaben aufgeführt sind:
+
+a) detaillierte Beschreibung der Feuerwerkskörper (Gegenstandsgruppe),
+
+b) Kaliber in Millimeter oder Zoll,
+
+c) Nettoexplosivstoffmasse je Gegenstand,
+
+d) Anzahl der Gegenstände je Versandstück,
+
+e) Art und Anzahl der Versandstücke je Güterbeförderungseinheit,
+
+f) Gesamtmenge (Bruttogewicht, Nettoexplosivstoffmasse) und
+
+g) Name, Anschrift, Telefonnummer und E-Mail-Adresse des Empfängers der Ladung oder, wenn der Empfänger keinen Sitz in Deutschland hat, des Beauftragten des Empfängers in Deutschland.
+
+Bei der Beförderung in Güterbeförderungseinheiten muss die Identifikationsnummer der jeweiligen Güterbeförderungseinheit auf allen vorzulegenden Dokumenten vermerkt sein. Ist die Sprache der Dokumente nicht Deutsch oder Englisch, ist eine deutsche oder englische Übersetzung beizufügen.
+
+> (+++ § 3 Abs. 1 Nr. 1 u. 2: Zur Anwendung vgl. § 28 Abs. 2 +++) (+++ § 3 Abs. 1 Nr. 3 u. 4: Zur Anwendung vgl. § 28 Abs. 3 +++)
 
 ### § 4 — Allgemeine Sicherheitspflichten, Überwachung, Ausrüstung, Unterweisung
 
@@ -133,6 +172,8 @@
 1. die nach Landesrecht zuständige Behörde,
 
 2. in den Bundeshäfen und auf Bundeswasserstraßen, ausgenommen der Elbe in dem in § 19 des Seeaufgabengesetzes bezeichneten Umfang, die nach Bundesrecht zuständige Strom- und Schifffahrtspolizeibehörde
+
+zu unterrichten.
 
 (9) Sämtliche an der Beförderung gefährlicher Güter Beteiligten haben die zuständigen Stellen bei einem Unfall zu unterstützen und zur Schadensbekämpfung alle erforderlichen Auskünfte unverzüglich zu erteilen. Wer gefährliche Güter regelmäßig herstellt, vertreibt oder empfängt, muss den zuständigen Behörden der Seehäfen und dem Havariekommando, gemeinsame Einrichtung des Bundes und der Küstenländer, Maritimes Lagezentrum, Am Alten Hafen 2, 27472 Cuxhaven, auf Verlangen eine Rufnummer angeben, über die alle vorliegenden Informationen über die Eigenschaften des gefährlichen Gutes und Maßnahmen zur Unfallbekämpfung und Schadensbeseitigung erhältlich sind.
 
@@ -176,13 +217,47 @@
 
 (5) Auf einem Seeschiff, das gefährliche Güter befördert, sind folgende Unterlagen mitzuführen:
 
-1. wenn das Seeschiff die Bundesflagge führt, a)ein Abdruck dieser Verordnung undb)der MFAG; ein Abdruck dieser Verordnung und der MFAG;
+1. wenn das Seeschiff die Bundesflagge führt,
 
-2. bei der Beförderung gefährlicher Güter in verpackter Form, a)der IMDG-Code,b)der EmS-Leitfaden,c)die in Abschnitt 5.4.3 des IMDG-Codes geforderten Unterlagen,d)bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Absatz 2.0.5.3.2 des IMDG-Codes geforderten Unterlagen,e)die erforderliche Bescheinigung nach Kapitel II-2 Regel 19 des SOLAS-Übereinkommens undf)ein Zeugnis nach dem INF-Code, wenn radioaktive Stoffe befördert werden, die dem INF-Code unterliegen; der IMDG-Code, der EmS-Leitfaden, die in Abschnitt 5.4.3 des IMDG-Codes geforderten Unterlagen, bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Absatz 2.0.5.3.2 des IMDG-Codes geforderten Unterlagen, die erforderliche Bescheinigung nach Kapitel II-2 Regel 19 des SOLAS-Übereinkommens und ein Zeugnis nach dem INF-Code, wenn radioaktive Stoffe befördert werden, die dem INF-Code unterliegen;
+a) ein Abdruck dieser Verordnung und
 
-3. bei der Beförderung gefährlicher Güter in fester Form als Massengut, a)ein Beförderungsdokument, das mindestens die Anforderungen nach Kapitel VI Teil A Regel 2 des SOLAS-Übereinkommens erfüllt,b)die erforderliche Bescheinigung nach Kapitel II-2 Regel 19 des SOLAS-Übereinkommens,c)bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Abschnitt 10 des IMSBC-Codes geforderten Unterlagen undd)der IMSBC-Code; ein Beförderungsdokument, das mindestens die Anforderungen nach Kapitel VI Teil A Regel 2 des SOLAS-Übereinkommens erfüllt, die erforderliche Bescheinigung nach Kapitel II-2 Regel 19 des SOLAS-Übereinkommens, bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Abschnitt 10 des IMSBC-Codes geforderten Unterlagen und der IMSBC-Code;
+b) der MFAG;
 
-4. bei der Beförderung flüssiger Stoffe, die dem IBC-Code, oder verflüssigter Gase, die dem IGC-Code unterliegen, a)der IBC-Code oder der IGC-Code,b)der BCH-Code oder der GC-Code, wenn zutreffend und das Schiff die Bundesflagge führt,c)die in Abschnitt 16.2 des IBC-Codes oder Abschnitt 18.1 des IGC-Codes geforderten Unterlagen,d)die in Abschnitt 5.2 des BCH-Codes oder Abschnitt 18.1 des GC-Codes geforderten Unterlagen, wenn zutreffend und das Schiff die Bundesflagge führt, unde)bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Abschnitt 20.5.1 des IBC-Codes oder Abschnitt 8.5 des BCH-Codes geforderten Unterlagen. der IBC-Code oder der IGC-Code, der BCH-Code oder der GC-Code, wenn zutreffend und das Schiff die Bundesflagge führt, die in Abschnitt 16.2 des IBC-Codes oder Abschnitt 18.1 des IGC-Codes geforderten Unterlagen, die in Abschnitt 5.2 des BCH-Codes oder Abschnitt 18.1 des GC-Codes geforderten Unterlagen, wenn zutreffend und das Schiff die Bundesflagge führt, und bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Abschnitt 20.5.1 des IBC-Codes oder Abschnitt 8.5 des BCH-Codes geforderten Unterlagen.
+2. bei der Beförderung gefährlicher Güter in verpackter Form,
+
+a) der IMDG-Code,
+
+b) der EmS-Leitfaden,
+
+c) die in Abschnitt 5.4.3 des IMDG-Codes geforderten Unterlagen,
+
+d) bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Absatz 2.0.5.3.2 des IMDG-Codes geforderten Unterlagen,
+
+e) die erforderliche Bescheinigung nach Kapitel II-2 Regel 19 des SOLAS-Übereinkommens und
+
+f) ein Zeugnis nach dem INF-Code, wenn radioaktive Stoffe befördert werden, die dem INF-Code unterliegen;
+
+3. bei der Beförderung gefährlicher Güter in fester Form als Massengut,
+
+a) ein Beförderungsdokument, das mindestens die Anforderungen nach Kapitel VI Teil A Regel 2 des SOLAS-Übereinkommens erfüllt,
+
+b) die erforderliche Bescheinigung nach Kapitel II-2 Regel 19 des SOLAS-Übereinkommens,
+
+c) bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Abschnitt 10 des IMSBC-Codes geforderten Unterlagen und
+
+d) der IMSBC-Code;
+
+4. bei der Beförderung flüssiger Stoffe, die dem IBC-Code, oder verflüssigter Gase, die dem IGC-Code unterliegen,
+
+a) der IBC-Code oder der IGC-Code,
+
+b) der BCH-Code oder der GC-Code, wenn zutreffend und das Schiff die Bundesflagge führt,
+
+c) die in Abschnitt 16.2 des IBC-Codes oder Abschnitt 18.1 des IGC-Codes geforderten Unterlagen,
+
+d) die in Abschnitt 5.2 des BCH-Codes oder Abschnitt 18.1 des GC-Codes geforderten Unterlagen, wenn zutreffend und das Schiff die Bundesflagge führt, und
+
+e) bei der grenzüberschreitenden Beförderung gefährlicher Abfälle zusätzlich die in Abschnitt 20.5.1 des IBC-Codes oder Abschnitt 8.5 des BCH-Codes geforderten Unterlagen.
 
 (6) Anstelle der in Absatz 5 Nummer 2 Buchstabe a und b, Nummer 3 Buchstabe d und Nummer 4 Buchstabe a und b genannten Vorschriften dürfen die von der Internationalen Seeschifffahrts-Organisation (IMO) bekannt gemachten entsprechenden Vorschriften mitgeführt werden.
 
@@ -204,6 +279,8 @@
 
 4. nach Abschnitt 1.4 des IGC-Codes
 
+zulässig ist.
+
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur kann für einen nach allgemeinen Merkmalen bestimmten oder bestimmbaren Personenkreis Ausnahmen nach Abschnitt 7.9.1 des IMDG-Codes nach Abstimmung mit den zuständigen Behörden des Hafenstaats Abgangshafen, des Hafenstaats Ankunftshafen und des Flaggenstaats zulassen.
 
 (3) Die für die Schiffssicherheit zuständige bundesunmittelbare Berufsgenossenschaft kann auf Antrag
@@ -211,6 +288,8 @@
 1. Ausnahmen nach Abschnitt 1.5 des IMSBC-Codes oder nach Kapitel 17 des IBC-Codes in Verbindung mit Regel 6.3 der Anlage II des MARPOL-Übereinkommens oder
 
 2. für die Beförderung von Stoffen, die im IMSBC-Code oder die im IBC-Code nicht aufgelistet sind, Ausnahmen nach Abschnitt 1.3 des IMSBC-Codes oder gemäß Kapitel 17 des IBC-Codes
+
+zulassen. Die für die Schiffssicherheit zuständige bundesunmittelbare Berufsgenossenschaft setzt sich vor der Erteilung einer Ausnahme nach Satz 1 mit der jeweils zuständigen deutschen Hafenbehörde ins Benehmen.
 
 (4) Bei innerstaatlichen Beförderungen mit Schiffen unter deutscher Flagge kann die für die Schiffssicherheit zuständige bundesunmittelbare Berufsgenossenschaft auf Antrag Ausnahmen nach den in Absatz 3 Satz 1 Nummer 1 und 2 genannten Vorschriften im Benehmen mit den zuständigen Hafenbehörden des Ladehafens und des Löschhafens zulassen.
 
@@ -235,6 +314,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur ist für die Durch
 2. der Löschhafen, falls gefährliche Güter außerhalb des Geltungsbereichs dieser Verordnung geladen wurden, oder
 
 3. der Heimat- oder Registerhafen, soweit der Löschhafen nicht zum Geltungsbereich dieser Verordnung gehört,
+
+liegt, sind zuständig für die Festlegung von Stau- und Trennvorschriften für gefährliche Güter nach den Kapiteln 7.1 bis 7.7 und für die Festlegung von Stauvorschriften nach Kapitel 3.3 Sondervorschrift 76 sowie Aufgaben nach Kapitel 3.3 Sondervorschrift 962.2 des IMDG-Codes.
 
 ### § 10 — Zuständigkeiten der durch das Bundesministerium der Verteidigung bestimmten Sachverständigen und Dienststellen
 
@@ -264,7 +345,27 @@ Das Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr i
 
 (1) Die Bundesanstalt für Materialforschung und -prüfung ist zuständige Behörde für
 
-1. Aufgaben nach a)Teil 2 mit Ausnahme des Absatzes 2.6.3.6.1, des Abschnitts 2.9.2 und des Unterabschnitts 2.10.2.6 des IMDG-Codes und der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 und dem Bundesamt für die Sicherheit der nuklearen Entsorgung nach § 13 zugewiesenen Zuständigkeiten,b)Kapitel 3.3 des IMDG-Codes mit Ausnahme der den nach Landesrecht zuständigen Behörden nach § 9 und der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 zugewiesenen Zuständigkeiten,c)Kapitel 4.1 des IMDG-Codes mit Ausnahme der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 zugewiesenen Zuständigkeiten,d)Kapitel 4.2 mit Ausnahme der Unterabschnitte 4.2.1.8, 4.2.2.5 und 4.2.3.4 des IMDG-Codes,e)Kapitel 4.3 des IMDG-Codes,f)Kapitel 6.2 des IMDG-Codes,g)Kapitel 6.7 des IMDG-Codes,h)Kapitel 6.8 des IMDG-Codes undi)Kapitel 6.9 des IMDG-Codes,soweit die jeweilige Aufgabe nicht einer Stelle nach § 10 Absatz 2 zugewiesen ist; Teil 2 mit Ausnahme des Absatzes 2.6.3.6.1, des Abschnitts 2.9.2 und des Unterabschnitts 2.10.2.6 des IMDG-Codes und der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 und dem Bundesamt für die Sicherheit der nuklearen Entsorgung nach § 13 zugewiesenen Zuständigkeiten, Kapitel 3.3 des IMDG-Codes mit Ausnahme der den nach Landesrecht zuständigen Behörden nach § 9 und der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 zugewiesenen Zuständigkeiten, Kapitel 4.1 des IMDG-Codes mit Ausnahme der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 zugewiesenen Zuständigkeiten, Kapitel 4.2 mit Ausnahme der Unterabschnitte 4.2.1.8, 4.2.2.5 und 4.2.3.4 des IMDG-Codes, Kapitel 4.3 des IMDG-Codes, Kapitel 6.2 des IMDG-Codes, Kapitel 6.7 des IMDG-Codes, Kapitel 6.8 des IMDG-Codes und Kapitel 6.9 des IMDG-Codes,
+1. Aufgaben nach
+
+a) Teil 2 mit Ausnahme des Absatzes 2.6.3.6.1, des Abschnitts 2.9.2 und des Unterabschnitts 2.10.2.6 des IMDG-Codes und der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 und dem Bundesamt für die Sicherheit der nuklearen Entsorgung nach § 13 zugewiesenen Zuständigkeiten,
+
+b) Kapitel 3.3 des IMDG-Codes mit Ausnahme der den nach Landesrecht zuständigen Behörden nach § 9 und der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 zugewiesenen Zuständigkeiten,
+
+c) Kapitel 4.1 des IMDG-Codes mit Ausnahme der dem Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr nach § 11 zugewiesenen Zuständigkeiten,
+
+d) Kapitel 4.2 mit Ausnahme der Unterabschnitte 4.2.1.8, 4.2.2.5 und 4.2.3.4 des IMDG-Codes,
+
+e) Kapitel 4.3 des IMDG-Codes,
+
+f) Kapitel 6.2 des IMDG-Codes,
+
+g) Kapitel 6.7 des IMDG-Codes,
+
+h) Kapitel 6.8 des IMDG-Codes und
+
+i) Kapitel 6.9 des IMDG-Codes,
+
+soweit die jeweilige Aufgabe nicht einer Stelle nach § 10 Absatz 2 zugewiesen ist;
 
 2. die Prüfung und Zulassung radioaktiver Stoffe in besonderer Form nach Absatz 5.1.5.2.1 in Verbindung mit Unterabschnitt 6.4.22.5 Satz 1, die Prüfung und Zulassung der Bauart gering dispergierbarer radioaktiver Stoffe nach Absatz 5.1.5.2.1 in Verbindung mit Unterabschnitt 6.4.22.5 Satz 2 und für die Zulassung der Bauart von Verpackungen für nicht spaltbares oder spaltbares freigestelltes Uranhexafluorid nach Absatz 5.1.5.2.1 in Verbindung mit Unterabschnitt 6.4.22.1 des IMDG-Codes im Einvernehmen mit dem Bundesamt für die Sicherheit der nuklearen Entsorgung;
 
@@ -278,7 +379,13 @@ Das Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr i
 
 7. die Überwachung von Managementsystemen für die Auslegung, Herstellung, Prüfung, Dokumentation, den Gebrauch, die Wartung und Inspektion von zulassungspflichtigen Versandstücken für radioaktive Stoffe nach Kapitel 6.4 in Verbindung mit Abschnitt 1.5.3 des IMDG-Codes;
 
-8. die Anerkennung und Überwachung von Prüfstellen für a)Baumusterprüfungen sowie erstmalige und wiederkehrende Prüfungen von ortsbeweglichen Druckgefäßen nach den Absätzen 6.2.1.4.1 und 6.2.2.5.4.9 und den Unterabschnitten 6.2.1.5 und 6.2.1.6 sowie die Überprüfung des Qualitätssicherungssystems des Herstellers nach Absatz 6.2.2.5.3.2 des IMDG-Codes,b)Baumusterprüfungen, erstmalige, wiederkehrende und außerordentliche Prüfungen und für Zwischenprüfungen von ortsbeweglichen Tanks und Gascontainern mit mehreren Elementen (MEGC) nach den Unterabschnitten 6.7.2.19, 6.7.3.15, 6.7.4.14 und 6.7.5.12 des IMDG-Codes undc)Baumusterprüfungen sowie erstmalige, wiederkehrende und außerordentliche Prüfungen von Tanks der Straßentankfahrzeuge nach den Absätzen 6.8.2.2.1 und 6.8.2.2.2 und die Prüfungen im Zusammenhang mit der Ausstellung der Bescheinigung nach den Absätzen 6.8.3.1.3.2, 6.8.3.2.3.2, 6.8.3.3.3.2 und 6.8.3.4.3.2 des IMDG-Codes und Baumusterprüfungen sowie erstmalige und wiederkehrende Prüfungen von ortsbeweglichen Druckgefäßen nach den Absätzen 6.2.1.4.1 und 6.2.2.5.4.9 und den Unterabschnitten 6.2.1.5 und 6.2.1.6 sowie die Überprüfung des Qualitätssicherungssystems des Herstellers nach Absatz 6.2.2.5.3.2 des IMDG-Codes, Baumusterprüfungen, erstmalige, wiederkehrende und außerordentliche Prüfungen und für Zwischenprüfungen von ortsbeweglichen Tanks und Gascontainern mit mehreren Elementen (MEGC) nach den Unterabschnitten 6.7.2.19, 6.7.3.15, 6.7.4.14 und 6.7.5.12 des IMDG-Codes und Baumusterprüfungen sowie erstmalige, wiederkehrende und außerordentliche Prüfungen von Tanks der Straßentankfahrzeuge nach den Absätzen 6.8.2.2.1 und 6.8.2.2.2 und die Prüfungen im Zusammenhang mit der Ausstellung der Bescheinigung nach den Absätzen 6.8.3.1.3.2, 6.8.3.2.3.2, 6.8.3.3.3.2 und 6.8.3.4.3.2 des IMDG-Codes und
+8. die Anerkennung und Überwachung von Prüfstellen für
+
+a) Baumusterprüfungen sowie erstmalige und wiederkehrende Prüfungen von ortsbeweglichen Druckgefäßen nach den Absätzen 6.2.1.4.1 und 6.2.2.5.4.9 und den Unterabschnitten 6.2.1.5 und 6.2.1.6 sowie die Überprüfung des Qualitätssicherungssystems des Herstellers nach Absatz 6.2.2.5.3.2 des IMDG-Codes,
+
+b) Baumusterprüfungen, erstmalige, wiederkehrende und außerordentliche Prüfungen und für Zwischenprüfungen von ortsbeweglichen Tanks und Gascontainern mit mehreren Elementen (MEGC) nach den Unterabschnitten 6.7.2.19, 6.7.3.15, 6.7.4.14 und 6.7.5.12 des IMDG-Codes und
+
+c) Baumusterprüfungen sowie erstmalige, wiederkehrende und außerordentliche Prüfungen von Tanks der Straßentankfahrzeuge nach den Absätzen 6.8.2.2.1 und 6.8.2.2.2 und die Prüfungen im Zusammenhang mit der Ausstellung der Bescheinigung nach den Absätzen 6.8.3.1.3.2, 6.8.3.2.3.2, 6.8.3.3.3.2 und 6.8.3.4.3.2 des IMDG-Codes und
 
 9. die Anerkennung einer Norm oder eines Regelwerks nach Absatz 6.2.1.1.9 und die Anerkennung von technischen Regelwerken nach Absatz 6.2.1.3.6.5.4, Unterabschnitt 6.2.3.1, Absatz 6.7.2.2.1 Satz 1, Absatz 6.7.3.2.1 Satz 1, Absatz 6.7.4.2.1 Satz 1 sowie den Absätzen 6.7.4.7.4 und 6.7.5.2.9 des IMDG-Codes im Einvernehmen mit dem Bundesministerium für Verkehr und digitale Infrastruktur.
 
@@ -408,7 +515,13 @@ Der für den Umschlag Verantwortliche
 
 3. darf unverpackte Gegenstände, Verpackungen, Umverpackungen, IBC, Großverpackungen, Schüttgut-Container, ortsbewegliche Tanks, Gascontainer mit mehreren Elementen (MEGC) und Güterbeförderungseinheiten nur auf ein Seeschiff laden, wenn sie keine offensichtlichen Mängel oder Beschädigungen, die den sicheren Einschluss der gefährlichen Güter beeinträchtigen können, und keine äußerlich erkennbaren Undichtigkeiten und äußeren Anhaftungen von Gefahrgut aufweisen;
 
-4. darf gefährliche Schüttgüter nur verladen, wenn folgende Informationen vorliegen: a)eine schriftliche Ladungsinformation mit den nach Abschnitt 4.2 des IMSBC-Codes und § 6 Absatz 2 geforderten Angaben undb)für einen Stoff der Gruppe B eine nach der anwendbaren Stoffseite in Anhang 1 des IMSBC-Codes vorgeschriebene besondere Bescheinigung oderc)für gefährliche Schüttgüter, die im IMSBC-Code nicht namentlich aufgeführt und der Gruppe B zuzuordnen sind, die nach Ziffer 1.3.1.1 des IMSBC-Codes geforderte Ausnahme, und eine schriftliche Ladungsinformation mit den nach Abschnitt 4.2 des IMSBC-Codes und § 6 Absatz 2 geforderten Angaben und für einen Stoff der Gruppe B eine nach der anwendbaren Stoffseite in Anhang 1 des IMSBC-Codes vorgeschriebene besondere Bescheinigung oder für gefährliche Schüttgüter, die im IMSBC-Code nicht namentlich aufgeführt und der Gruppe B zuzuordnen sind, die nach Ziffer 1.3.1.1 des IMSBC-Codes geforderte Ausnahme, und
+4. darf gefährliche Schüttgüter nur verladen, wenn folgende Informationen vorliegen:
+
+a) eine schriftliche Ladungsinformation mit den nach Abschnitt 4.2 des IMSBC-Codes und § 6 Absatz 2 geforderten Angaben und
+
+b) für einen Stoff der Gruppe B eine nach der anwendbaren Stoffseite in Anhang 1 des IMSBC-Codes vorgeschriebene besondere Bescheinigung oder
+
+c) für gefährliche Schüttgüter, die im IMSBC-Code nicht namentlich aufgeführt und der Gruppe B zuzuordnen sind, die nach Ziffer 1.3.1.1 des IMSBC-Codes geforderte Ausnahme, und
 
 5. darf gefährliche Massengüter in flüssiger oder verflüssigter Form nur verladen, wenn die erforderlichen Informationen nach § 6 Absatz 3 vorliegen.
 
@@ -496,25 +609,109 @@ Der Empfänger hat so bald wie möglich oder im Falle einer Notfallexpositionssi
 
 (1) Ordnungswidrig im Sinne des § 10 Absatz 1 Nummer 1 Buchstabe b des Gefahrgutbeförderungsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen § 17 a)Nummer 1 oder 13 sich nicht, nicht richtig oder nicht rechtzeitig vergewissert,b)Nummer 2 oder 14 ein Beförderungsdokument oder eine Ladungsinformation nicht, nicht richtig oder nicht rechtzeitig erstellt,c)Nummer 3 die dort genannten Angaben nicht, nicht richtig oder nicht vollständig in ein Konnossement oder einen Frachtbrief einträgt,d)Nummer 4 eine Verpackung, einen IBC, eine Großverpackung, einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC) oder einen Schüttgut-Container verwendet,e)Nummer 5 oder 6 einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC) oder einen Schüttgut-Container befüllt,f)Nummer 7 ein gefährliches Gut zusammenpackt,g)Nummer 8, 9, 15, 16 oder 17 einen unverpackten Gegenstand, eine Verpackung, Umverpackung, einen IBC, eine Großverpackung, einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC), einen Schüttgut-Container, eine Güterbeförderungseinheit oder ein dort genanntes Gut übergibt,h)Nummer 10 eine Kopie des Beförderungsdokuments nicht oder nicht mindestens drei Monate aufbewahrt,i)Nummer 11 nicht dafür sorgt, dass eine Anmeldung erfolgt,j)Nummer 12 ein Versandstück übergibt oder eine Aufzeichnung nicht oder nicht vollständig zur Verfügung stellt oderk)Nummer 18 eine vorgeschriebene Information nicht oder nicht rechtzeitig übermittelt; Nummer 1 oder 13 sich nicht, nicht richtig oder nicht rechtzeitig vergewissert, Nummer 2 oder 14 ein Beförderungsdokument oder eine Ladungsinformation nicht, nicht richtig oder nicht rechtzeitig erstellt, Nummer 3 die dort genannten Angaben nicht, nicht richtig oder nicht vollständig in ein Konnossement oder einen Frachtbrief einträgt, Nummer 4 eine Verpackung, einen IBC, eine Großverpackung, einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC) oder einen Schüttgut-Container verwendet, Nummer 5 oder 6 einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC) oder einen Schüttgut-Container befüllt, Nummer 7 ein gefährliches Gut zusammenpackt, Nummer 8, 9, 15, 16 oder 17 einen unverpackten Gegenstand, eine Verpackung, Umverpackung, einen IBC, eine Großverpackung, einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC), einen Schüttgut-Container, eine Güterbeförderungseinheit oder ein dort genanntes Gut übergibt, Nummer 10 eine Kopie des Beförderungsdokuments nicht oder nicht mindestens drei Monate aufbewahrt, Nummer 11 nicht dafür sorgt, dass eine Anmeldung erfolgt, Nummer 12 ein Versandstück übergibt oder eine Aufzeichnung nicht oder nicht vollständig zur Verfügung stellt oder Nummer 18 eine vorgeschriebene Information nicht oder nicht rechtzeitig übermittelt;
+1. entgegen § 17
 
-2. entgegen § 18 a)Nummer 1 einen unverpackten Gegenstand, eine Verpackung, einen IBC oder eine Großverpackung staut oder stauen lässt,b)Nummer 2 eine Güterbeförderungseinheit übergibt oderc)Nummer 3 die geforderte Bescheinigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausstellt oder ihren Inhalt nicht oder nicht richtig in das Beförderungsdokument aufnimmt; Nummer 1 einen unverpackten Gegenstand, eine Verpackung, einen IBC oder eine Großverpackung staut oder stauen lässt, Nummer 2 eine Güterbeförderungseinheit übergibt oder Nummer 3 die geforderte Bescheinigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausstellt oder ihren Inhalt nicht oder nicht richtig in das Beförderungsdokument aufnimmt;
+a) Nummer 1 oder 13 sich nicht, nicht richtig oder nicht rechtzeitig vergewissert,
+
+b) Nummer 2 oder 14 ein Beförderungsdokument oder eine Ladungsinformation nicht, nicht richtig oder nicht rechtzeitig erstellt,
+
+c) Nummer 3 die dort genannten Angaben nicht, nicht richtig oder nicht vollständig in ein Konnossement oder einen Frachtbrief einträgt,
+
+d) Nummer 4 eine Verpackung, einen IBC, eine Großverpackung, einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC) oder einen Schüttgut-Container verwendet,
+
+e) Nummer 5 oder 6 einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC) oder einen Schüttgut-Container befüllt,
+
+f) Nummer 7 ein gefährliches Gut zusammenpackt,
+
+g) Nummer 8, 9, 15, 16 oder 17 einen unverpackten Gegenstand, eine Verpackung, Umverpackung, einen IBC, eine Großverpackung, einen ortsbeweglichen Tank, einen Gascontainer mit mehreren Elementen (MEGC), einen Schüttgut-Container, eine Güterbeförderungseinheit oder ein dort genanntes Gut übergibt,
+
+h) Nummer 10 eine Kopie des Beförderungsdokuments nicht oder nicht mindestens drei Monate aufbewahrt,
+
+i) Nummer 11 nicht dafür sorgt, dass eine Anmeldung erfolgt,
+
+j) Nummer 12 ein Versandstück übergibt oder eine Aufzeichnung nicht oder nicht vollständig zur Verfügung stellt oder
+
+k) Nummer 18 eine vorgeschriebene Information nicht oder nicht rechtzeitig übermittelt;
+
+2. entgegen § 18
+
+a) Nummer 1 einen unverpackten Gegenstand, eine Verpackung, einen IBC oder eine Großverpackung staut oder stauen lässt,
+
+b) Nummer 2 eine Güterbeförderungseinheit übergibt oder
+
+c) Nummer 3 die geforderte Bescheinigung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig ausstellt oder ihren Inhalt nicht oder nicht richtig in das Beförderungsdokument aufnimmt;
 
 3. entgegen § 19 ein dort genanntes Dokument nicht oder nicht rechtzeitig übergibt oder übermittelt;
 
-4. entgegen § 20 a)Nummer 1 die zuständige Behörde nicht oder nicht rechtzeitig unterrichtet,b)Nummer 2 ein dort genanntes Gut staut,c)Nummer 3 einen unverpackten Gegenstand, eine Verpackung, Umverpackung, einen IBC, eine Großverpackung, einen Schüttgut-Container, ortsbeweglichen Tank, Gascontainer mit mehreren Elementen (MEGC) oder eine Güterbeförderungseinheit lädt oderd)Nummer 4 oder 5 ein dort genanntes Gut verlädt; Nummer 1 die zuständige Behörde nicht oder nicht rechtzeitig unterrichtet, Nummer 2 ein dort genanntes Gut staut, Nummer 3 einen unverpackten Gegenstand, eine Verpackung, Umverpackung, einen IBC, eine Großverpackung, einen Schüttgut-Container, ortsbeweglichen Tank, Gascontainer mit mehreren Elementen (MEGC) oder eine Güterbeförderungseinheit lädt oder Nummer 4 oder 5 ein dort genanntes Gut verlädt;
+4. entgegen § 20
 
-5. entgegen § 21 a)Nummer 1, 6 oder 7 ein dort genanntes Gut zur Beförderung annimmt,b)Nummer 2 ein dort genanntes Dokument nicht oder nicht rechtzeitig übergibt oder nicht oder nicht rechtzeitig übermittelt,c)Nummer 3 ein dort genanntes Dokument nicht oder nicht mindestens drei Monate aufbewahrt,d)Nummer 4 den Versender, den Empfänger und weitere an der Beförderung beteiligte Stellen nicht, nicht richtig oder nicht rechtzeitig informiert odere)Nummer 5 nicht dafür sorgt, dass eine dort genannte Unterlage mitgeführt wird; Nummer 1, 6 oder 7 ein dort genanntes Gut zur Beförderung annimmt, Nummer 2 ein dort genanntes Dokument nicht oder nicht rechtzeitig übergibt oder nicht oder nicht rechtzeitig übermittelt, Nummer 3 ein dort genanntes Dokument nicht oder nicht mindestens drei Monate aufbewahrt, Nummer 4 den Versender, den Empfänger und weitere an der Beförderung beteiligte Stellen nicht, nicht richtig oder nicht rechtzeitig informiert oder Nummer 5 nicht dafür sorgt, dass eine dort genannte Unterlage mitgeführt wird;
+a) Nummer 1 die zuständige Behörde nicht oder nicht rechtzeitig unterrichtet,
 
-6. entgegen § 22 a)Nummer 1 ein Seeschiff einsetzt,b)Nummer 2 nicht dafür sorgt, dass ein Seeschiff ausgerüstet ist,c)Nummer 3 nicht dafür sorgt, dass eine dort genannte Unterlage mitgeführt wird, oderd)Nummer 4 nicht dafür sorgt, dass eine dort genannte Person unterwiesen oder eine Aufzeichnung mindestens fünf Jahre aufbewahrt wird; Nummer 1 ein Seeschiff einsetzt, Nummer 2 nicht dafür sorgt, dass ein Seeschiff ausgerüstet ist, Nummer 3 nicht dafür sorgt, dass eine dort genannte Unterlage mitgeführt wird, oder Nummer 4 nicht dafür sorgt, dass eine dort genannte Person unterwiesen oder eine Aufzeichnung mindestens fünf Jahre aufbewahrt wird;
+b) Nummer 2 ein dort genanntes Gut staut,
 
-7. entgegen § 23 a)Nummer 1 nicht dafür sorgt, dass eine dort genannte Person unterrichtet wird,b)Nummer 2 nicht dafür sorgt, dass eine dort genannte Hinweistafel angebracht oder ein dort genanntes Verbot befolgt wird,c)Nummer 4 die Ladung nicht überwacht,d)Nummer 5 nicht dafür sorgt, dass sich die Ausrüstung in einem einsatzbereiten Zustand befindet oder die Schutzausrüstung und Schutzkleidung getragen wird,e)Nummer 6 die zuständige Behörde nicht oder nicht rechtzeitig unterrichtet,f)Nummer 7 nicht dafür sorgt, dass die Ladung gesichert ist,g)Nummer 8 eine dort genannte Unterlage nicht mitführt,h)Nummer 9 eine dort genannte Unterlage oder Information nicht oder nicht für die vorgeschriebene Dauer vorhält, nicht oder nicht für die vorgeschriebene Dauer aufbewahrt oder nicht oder nicht rechtzeitig vorlegt,i)Nummer 10 nicht sicherstellt, dass eine dort genannte Stau- oder Trennvorschrift eingehalten wird, oderj)Nummer 11, 12 oder 13 ein dort genanntes Gut, eine dort genannte Chemikalie oder ein dort genanntes Gas übernimmt; Nummer 1 nicht dafür sorgt, dass eine dort genannte Person unterrichtet wird, Nummer 2 nicht dafür sorgt, dass eine dort genannte Hinweistafel angebracht oder ein dort genanntes Verbot befolgt wird, Nummer 4 die Ladung nicht überwacht, Nummer 5 nicht dafür sorgt, dass sich die Ausrüstung in einem einsatzbereiten Zustand befindet oder die Schutzausrüstung und Schutzkleidung getragen wird, Nummer 6 die zuständige Behörde nicht oder nicht rechtzeitig unterrichtet, Nummer 7 nicht dafür sorgt, dass die Ladung gesichert ist, Nummer 8 eine dort genannte Unterlage nicht mitführt, Nummer 9 eine dort genannte Unterlage oder Information nicht oder nicht für die vorgeschriebene Dauer vorhält, nicht oder nicht für die vorgeschriebene Dauer aufbewahrt oder nicht oder nicht rechtzeitig vorlegt, Nummer 10 nicht sicherstellt, dass eine dort genannte Stau- oder Trennvorschrift eingehalten wird, oder Nummer 11, 12 oder 13 ein dort genanntes Gut, eine dort genannte Chemikalie oder ein dort genanntes Gas übernimmt;
+c) Nummer 3 einen unverpackten Gegenstand, eine Verpackung, Umverpackung, einen IBC, eine Großverpackung, einen Schüttgut-Container, ortsbeweglichen Tank, Gascontainer mit mehreren Elementen (MEGC) oder eine Güterbeförderungseinheit lädt oder
+
+d) Nummer 4 oder 5 ein dort genanntes Gut verlädt;
+
+5. entgegen § 21
+
+a) Nummer 1, 6 oder 7 ein dort genanntes Gut zur Beförderung annimmt,
+
+b) Nummer 2 ein dort genanntes Dokument nicht oder nicht rechtzeitig übergibt oder nicht oder nicht rechtzeitig übermittelt,
+
+c) Nummer 3 ein dort genanntes Dokument nicht oder nicht mindestens drei Monate aufbewahrt,
+
+d) Nummer 4 den Versender, den Empfänger und weitere an der Beförderung beteiligte Stellen nicht, nicht richtig oder nicht rechtzeitig informiert oder
+
+e) Nummer 5 nicht dafür sorgt, dass eine dort genannte Unterlage mitgeführt wird;
+
+6. entgegen § 22
+
+a) Nummer 1 ein Seeschiff einsetzt,
+
+b) Nummer 2 nicht dafür sorgt, dass ein Seeschiff ausgerüstet ist,
+
+c) Nummer 3 nicht dafür sorgt, dass eine dort genannte Unterlage mitgeführt wird, oder
+
+d) Nummer 4 nicht dafür sorgt, dass eine dort genannte Person unterwiesen oder eine Aufzeichnung mindestens fünf Jahre aufbewahrt wird;
+
+7. entgegen § 23
+
+a) Nummer 1 nicht dafür sorgt, dass eine dort genannte Person unterrichtet wird,
+
+b) Nummer 2 nicht dafür sorgt, dass eine dort genannte Hinweistafel angebracht oder ein dort genanntes Verbot befolgt wird,
+
+c) Nummer 4 die Ladung nicht überwacht,
+
+d) Nummer 5 nicht dafür sorgt, dass sich die Ausrüstung in einem einsatzbereiten Zustand befindet oder die Schutzausrüstung und Schutzkleidung getragen wird,
+
+e) Nummer 6 die zuständige Behörde nicht oder nicht rechtzeitig unterrichtet,
+
+f) Nummer 7 nicht dafür sorgt, dass die Ladung gesichert ist,
+
+g) Nummer 8 eine dort genannte Unterlage nicht mitführt,
+
+h) Nummer 9 eine dort genannte Unterlage oder Information nicht oder nicht für die vorgeschriebene Dauer vorhält, nicht oder nicht für die vorgeschriebene Dauer aufbewahrt oder nicht oder nicht rechtzeitig vorlegt,
+
+i) Nummer 10 nicht sicherstellt, dass eine dort genannte Stau- oder Trennvorschrift eingehalten wird, oder
+
+j) Nummer 11, 12 oder 13 ein dort genanntes Gut, eine dort genannte Chemikalie oder ein dort genanntes Gas übernimmt;
 
 8. entgegen § 24 nicht dafür sorgt, dass eine Stauanweisung festgelegt wird;
 
 9. entgegen § 25 eine dort genannte Person oder Stelle nicht, nicht richtig oder nicht rechtzeitig informiert;
 
-10. entgegen § 26 a)Absatz 1 Satz 1 eine dort genannte Vorschrift nicht beachtet,b)Absatz 1 Satz 2 einen Sicherungsplan nicht oder nicht rechtzeitig einführt oder nicht oder nicht richtig anwendet,c)Absatz 2 eine dort genannte Stelle nicht, nicht richtig oder nicht rechtzeitig unterstützt oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,d)Absatz 3 Nummer 1 nicht dafür sorgt, dass eine dort genannte Person unterwiesen wird oder eine Aufzeichnung mindestens fünf Jahre aufbewahrt wird, odere)Absatz 3 Nummer 2 nicht dafür sorgt, dass eine dort genannte Person unterwiesen wird. Absatz 1 Satz 1 eine dort genannte Vorschrift nicht beachtet, Absatz 1 Satz 2 einen Sicherungsplan nicht oder nicht rechtzeitig einführt oder nicht oder nicht richtig anwendet, Absatz 2 eine dort genannte Stelle nicht, nicht richtig oder nicht rechtzeitig unterstützt oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt, Absatz 3 Nummer 1 nicht dafür sorgt, dass eine dort genannte Person unterwiesen wird oder eine Aufzeichnung mindestens fünf Jahre aufbewahrt wird, oder Absatz 3 Nummer 2 nicht dafür sorgt, dass eine dort genannte Person unterwiesen wird.
+10. entgegen § 26
+
+a) Absatz 1 Satz 1 eine dort genannte Vorschrift nicht beachtet,
+
+b) Absatz 1 Satz 2 einen Sicherungsplan nicht oder nicht rechtzeitig einführt oder nicht oder nicht richtig anwendet,
+
+c) Absatz 2 eine dort genannte Stelle nicht, nicht richtig oder nicht rechtzeitig unterstützt oder eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,
+
+d) Absatz 3 Nummer 1 nicht dafür sorgt, dass eine dort genannte Person unterwiesen wird oder eine Aufzeichnung mindestens fünf Jahre aufbewahrt wird, oder
+
+e) Absatz 3 Nummer 2 nicht dafür sorgt, dass eine dort genannte Person unterwiesen wird.
 
 (2) Die Zuständigkeit für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach Absatz 1 wird im Bereich seewärts der Begrenzung des deutschen Küstenmeeres, der Bundeswasserstraßen und der bundeseigenen Häfen auf die Generaldirektion Wasserstraßen und Schifffahrt übertragen.
 

@@ -1,5 +1,4 @@
-# Verordnung zur Übertragung von Aufgaben der
-Oberfinanzdirektion Koblenz
+# Verordnung zur Übertragung von Aufgaben der Oberfinanzdirektion Koblenz
 
 **Abkürzung:** OFDKOAufgÜbertrV
 **Ausfertigungsdatum:** 2002-08-15

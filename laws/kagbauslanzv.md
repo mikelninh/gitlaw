@@ -41,6 +41,8 @@ Die Bundesanstalt veröffentlicht auf ihrer Internetseite die für eine elektron
 
 2. keine oder eine fehlerhafte Unternehmenskennung nach § 4 beinhalten.
 
+Die Zurückweisung ist der Kapitalverwaltungsgesellschaft unverzüglich in elektronischer Form mitzuteilen.
+
 (2) Zurückgewiesene Datensätze gelten als nicht eingegangen. Die Mitteilung einer Zurückweisung nach Absatz 1 ist über das Kommunikationsverfahren nach § 2 Absatz 2 abrufbar.
 
 ### § 6 — Anzeigen nach § 36 Absatz 2 und Absatz 6 Satz 1 Nummer 2 und Satz 2 des Kapitalanlagegesetzbuchs (Auslagerung und Unterauslagerung)
@@ -71,9 +73,17 @@ Die Bundesanstalt veröffentlicht auf ihrer Internetseite die für eine elektron
 
 12. gegebenenfalls das Datum der letzten und der nächsten geplanten Prüfung durch die Kapitalverwaltungsgesellschaft beim Auslagerungs- oder Unterauslagerungsunternehmen,
 
-13. gegebenenfalls die Firmen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von durch das Auslagerungsunternehmen beauftragten Unterauslagerungsunternehmen, an die Aufgaben weiter übertragen werden sollen oder wurden, jeweils einschließlich a)des Staates, in dem diese Unterauslagerungsunternehmen registriert sind,b)des Standorts, an dem die Aufgabe durchgeführt werden soll oder wird, undc)gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden, des Staates, in dem diese Unterauslagerungsunternehmen registriert sind, des Standorts, an dem die Aufgabe durchgeführt werden soll oder wird, und gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+13. gegebenenfalls die Firmen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von durch das Auslagerungsunternehmen beauftragten Unterauslagerungsunternehmen, an die Aufgaben weiter übertragen werden sollen oder wurden, jeweils einschließlich
+
+a) des Staates, in dem diese Unterauslagerungsunternehmen registriert sind,
+
+b) des Standorts, an dem die Aufgabe durchgeführt werden soll oder wird, und
+
+c) gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
 
 14. sofern eine Auslagerung gemäß § 36 Absatz 1 Satz 1 Nummer 3 oder Nummer 4 des Kapitalanlagegesetzbuchs erfolgt, die zuständige ausländische Aufsichtsbehörde sowie die Zulassungs- oder Registrierungsnummer des Auslagerungs- oder Unterauslagerungsunternehmens oder ein in sonstiger Weise geeigneter Nachweis der Zulassung oder Registrierung.
+
+Die Anzeige nach Satz 1 hat unverzüglich zu erfolgen.
 
 (2) In einer Anzeige nach § 36 Absatz 2, Absatz 6 Satz 1 Nummer 2 oder Satz 2 des Kapitalanlagegesetzbuchs ist die Beachtung der Vorgaben des § 36 Absatz 1 Satz 1, Absatz 3, 6 bis 8 und 10 des Kapitalanlagegesetzbuchs zu bestätigen und zu erläutern.
 
@@ -90,6 +100,8 @@ Die Bundesanstalt veröffentlicht auf ihrer Internetseite die für eine elektron
 5. Kündigung oder sonstiger Beendigung des Auslagerungsvertrages,
 
 6. Kenntnis der Kapitalverwaltungsgesellschaft von der Übernahme der Kontrolle über das Auslagerungsunternehmen durch ein anderes Unternehmen.
+
+Zeigt die Kapitalverwaltungsgesellschaft die wesentliche Änderung einer Auslagerung an, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestand, sind zudem die Daten nach Absatz 1 anzuzeigen.
 
 (4) Anzeigen nach § 36 Absatz 2 Satz 2 des Kapitalanlagegesetzbuchs sind als Änderungsanzeigen zu kennzeichnen.
 

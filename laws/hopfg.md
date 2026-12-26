@@ -14,7 +14,23 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (1) Dieses Gesetz gilt für die Durchführung der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union
 
-1. über a)die Zertifizierung,b)das Bescheinigungsverfahren,c)die Kontrolle, soweit keine Zertifizierung stattfindet,d)die Verarbeitung,e)das Vermischen,f)die Behandlung undg)das Inverkehrbringender Erzeugnisse, die der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse für den Sektor Hopfen unterliegen, sowie die Zertifizierung, das Bescheinigungsverfahren, die Kontrolle, soweit keine Zertifizierung stattfindet, die Verarbeitung, das Vermischen, die Behandlung und das Inverkehrbringen
+1. über
+
+a) die Zertifizierung,
+
+b) das Bescheinigungsverfahren,
+
+c) die Kontrolle, soweit keine Zertifizierung stattfindet,
+
+d) die Verarbeitung,
+
+e) das Vermischen,
+
+f) die Behandlung und
+
+g) das Inverkehrbringen
+
+der Erzeugnisse, die der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse für den Sektor Hopfen unterliegen, sowie
 
 2. über die Gewährung und Kontrolle von Vergünstigungen (Beihilfen) an anerkannte Erzeugerorganisationen im Sektor Hopfen im Rahmen der Regelungen über die Strategiepläne der Gemeinsamen Agrarpolitik (GAP-Strategiepläne).
 
@@ -38,15 +54,31 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 1. zugelassen werden, daß die amtliche Aufsicht über die Durchführung des Bescheinigungs- und Kontrollverfahrens auf Private übertragen wird,
 
-2. hinsichtlich des Bescheinigungs- und Kontrollverfahrensa)die Beteiligung von Beauftragten der Hopfenverbände,b)die Aufgaben- und Rechtsstellung dieser Beauftragten die Beteiligung von Beauftragten der Hopfenverbände, die Aufgaben- und Rechtsstellung dieser Beauftragten geregelt werden.
+2. hinsichtlich des Bescheinigungs- und Kontrollverfahrens
+
+a) die Beteiligung von Beauftragten der Hopfenverbände,
+
+b) die Aufgaben- und Rechtsstellung dieser Beauftragten
+
+geregelt werden.
 
 (3) Die Landesregierungen können ferner durch Rechtsverordnung weitere für die Durchführung der in § 1 Absatz 1 Nummer 1 genannten Rechtsakte erforderliche Vorschriften über
 
-1. a)die Form, den Inhalt, die Ausgestaltung,b)die Verwendung die Form, den Inhalt, die Ausgestaltung, die Verwendung von Vordrucken, Formularen, Urkunden, Bescheinigungen, Erklärungen und Meldungen,
+1. a) die Form, den Inhalt, die Ausgestaltung,
 
-2. a)die Erforderlichkeit, Art, Beschaffenheit, Gestaltung,b)die Verwendung die Erforderlichkeit, Art, Beschaffenheit, Gestaltung, die Verwendung von Siegeln,
+b) die Verwendung
+
+von Vordrucken, Formularen, Urkunden, Bescheinigungen, Erklärungen und Meldungen,
+
+2. a) die Erforderlichkeit, Art, Beschaffenheit, Gestaltung,
+
+b) die Verwendung
+
+von Siegeln,
 
 3. die Beschaffenheit, Kennzeichnung, Aufschriften und Siegelung der Packstücke
+
+erlassen.
 
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung der in § 1 Absatz 1 Nummer 1 genannten Rechtsakte Bestimmungen über den Endtermin der Zertifizierung von Hopfen zu erlassen.
 

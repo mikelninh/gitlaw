@@ -3,6 +3,7 @@
 **Abkürzung:** WM2026LärmSchV
 **Ausfertigungsdatum:** 2026-05-13
 **Stand:** Die V tritt gem. § 4 mWv 1.8.2026 außer Kraft
+**Status:** Seit 2026-08-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -1,6 +1,4 @@
-# Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische
-Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921
-(Reichsgesetzbl. S. 1177)
+# Ausführungsbestimmungen zum Gesetz betreffend das deutsch-belgische Abkommen zu Artikel 312 des Friedensvertrags vom 20. Juli 1921 (Reichsgesetzbl. S. 1177)
 
 **Abkürzung:** VersaillerVtrAbkBELGABest
 **Ausfertigungsdatum:** 1921-10-07

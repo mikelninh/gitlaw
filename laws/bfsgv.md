@@ -2,7 +2,7 @@
 
 **Abkürzung:** BFSGV
 **Ausfertigungsdatum:** 2022-06-15
-**Stand:** Geändert durch Art. 23 G v. 2.12.2025 I Nr. 301
+**Stand:** Geändert durch Art. 1 V v. 10.7.2026 I Nr. 205
 
 ---
 
@@ -82,7 +82,21 @@ Die Verpackungen und Anleitungen der Produkte, mit Ausnahme von Selbstbedienungs
 
 1. die Informationen zur Produktverpackung, wie etwa zum Öffnen, zum Schließen, zur Verwendung oder zur Entsorgung, und, sofern bereitgestellt, die Informationen über die Barrierefreiheitsmerkmale des Produkts, müssen die Anforderungen des § 4 Absatz 1 erfüllen, wobei all diese Informationen auf der Verpackung angebracht werden müssen, soweit dies aufgrund der Größe oder der Art der Verpackung möglich ist und
 
-2. die Anleitungen zur Installation und Wartung, Lagerung und Entsorgung, die nicht auf dem Produkt selbst angebracht sind, sondern auf anderem Wege, beispielsweise über eine Webseite, bereitgestellt werden, müssen bei Inverkehrbringen des Produkts öffentlich zugänglich sein und folgenden Anforderungen genügen: a)sie werden über mehr als einen sensorischen Kanal zur Verfügung gestellt,b)sie sind für den Verbraucher auffindbar,c)sie werden in verständlicher Weise dargestellt,d)sie werden den Verbrauchern auf eine Weise dargestellt, die sie wahrnehmen können,e)sie werden in einer Schriftart mit angemessener Größe und mit geeigneter Form unter Berücksichtigung des vorhersehbaren Nutzungskontexts und mit ausreichendem Kontrast sowie anpassbaren Abständen zwischen den Buchstaben, Zeilen und Absätzen dargestellt,f)der Inhalt der Anleitungen wird in Textformaten zur Verfügung gestellt, die sich zum Generieren alternativer assistiver Formate durch den Verbraucher eignen, die auf unterschiedliche Art dargestellt und über mehr als einen sensorischen Kanal wahrgenommen werden können undg)es wird eine alternative Darstellung des Inhalts angeboten, wenn Elemente nicht-textlichen Inhalts enthalten sind. sie werden über mehr als einen sensorischen Kanal zur Verfügung gestellt, sie sind für den Verbraucher auffindbar, sie werden in verständlicher Weise dargestellt, sie werden den Verbrauchern auf eine Weise dargestellt, die sie wahrnehmen können, sie werden in einer Schriftart mit angemessener Größe und mit geeigneter Form unter Berücksichtigung des vorhersehbaren Nutzungskontexts und mit ausreichendem Kontrast sowie anpassbaren Abständen zwischen den Buchstaben, Zeilen und Absätzen dargestellt, der Inhalt der Anleitungen wird in Textformaten zur Verfügung gestellt, die sich zum Generieren alternativer assistiver Formate durch den Verbraucher eignen, die auf unterschiedliche Art dargestellt und über mehr als einen sensorischen Kanal wahrgenommen werden können und es wird eine alternative Darstellung des Inhalts angeboten, wenn Elemente nicht-textlichen Inhalts enthalten sind.
+2. die Anleitungen zur Installation und Wartung, Lagerung und Entsorgung, die nicht auf dem Produkt selbst angebracht sind, sondern auf anderem Wege, beispielsweise über eine Webseite, bereitgestellt werden, müssen bei Inverkehrbringen des Produkts öffentlich zugänglich sein und folgenden Anforderungen genügen:
+
+a) sie werden über mehr als einen sensorischen Kanal zur Verfügung gestellt,
+
+b) sie sind für den Verbraucher auffindbar,
+
+c) sie werden in verständlicher Weise dargestellt,
+
+d) sie werden den Verbrauchern auf eine Weise dargestellt, die sie wahrnehmen können,
+
+e) sie werden in einer Schriftart mit angemessener Größe und mit geeigneter Form unter Berücksichtigung des vorhersehbaren Nutzungskontexts und mit ausreichendem Kontrast sowie anpassbaren Abständen zwischen den Buchstaben, Zeilen und Absätzen dargestellt,
+
+f) der Inhalt der Anleitungen wird in Textformaten zur Verfügung gestellt, die sich zum Generieren alternativer assistiver Formate durch den Verbraucher eignen, die auf unterschiedliche Art dargestellt und über mehr als einen sensorischen Kanal wahrgenommen werden können und
+
+g) es wird eine alternative Darstellung des Inhalts angeboten, wenn Elemente nicht-textlichen Inhalts enthalten sind.
 
 ### § 6 — Anforderungen an Gestaltung von Benutzerschnittstelle und Funktionalität von Produkten
 
@@ -94,15 +108,27 @@ Die Verpackungen und Anleitungen der Produkte, mit Ausnahme von Selbstbedienungs
 
 2. bei Verwendung von gesprochener Sprache Alternativen zur gesprochenen Sprache und zur stimmlichen Eingabe für die Kommunikation, Bedienung, Steuerung und Orientierung zur Verfügung stellen,
 
-3. bei Verwendung visueller Elemente a)eine flexible Einstellung der Größe, der Helligkeit und des Kontrastes für die Kommunikation, Information und Bedienung sowie zur Gewährleistung der Interoperabilität mit Programmen und Hilfsmitteln zur Navigation in der Schnittstelle ermöglichen undb)für die Verbesserung der visuellen Klarheit flexible Möglichkeiten zur Verfügung stellen, eine flexible Einstellung der Größe, der Helligkeit und des Kontrastes für die Kommunikation, Information und Bedienung sowie zur Gewährleistung der Interoperabilität mit Programmen und Hilfsmitteln zur Navigation in der Schnittstelle ermöglichen und für die Verbesserung der visuellen Klarheit flexible Möglichkeiten zur Verfügung stellen,
+3. bei Verwendung visueller Elemente
+
+a) eine flexible Einstellung der Größe, der Helligkeit und des Kontrastes für die Kommunikation, Information und Bedienung sowie zur Gewährleistung der Interoperabilität mit Programmen und Hilfsmitteln zur Navigation in der Schnittstelle ermöglichen und
+
+b) für die Verbesserung der visuellen Klarheit flexible Möglichkeiten zur Verfügung stellen,
 
 4. Alternativen zu Farben zur Verfügung stellen, wenn mittels Farben Informationen mitgeteilt werden, über eine Handlung informiert wird, zu einer Reaktion aufgefordert wird oder Elemente gekennzeichnet werden,
 
 5. Alternativen zu hörbaren Signalen zur Verfügung stellen, wenn mittels hörbarer Signale Informationen mitgeteilt werden, über eine Handlung informiert wird, zu einer Reaktion aufgefordert wird oder Elemente gekennzeichnet werden,
 
-6. bei der Verwendung von Audio-Elementen a)es dem Verbraucher ermöglichen, die Lautstärke und Geschwindigkeit zu regeln undb)erweiterte Audiofunktionen, wie die Verringerung von störenden Audiosignalen von Geräten in der Umgebung und auditive Klarheit, zur Verfügung stellen, es dem Verbraucher ermöglichen, die Lautstärke und Geschwindigkeit zu regeln und erweiterte Audiofunktionen, wie die Verringerung von störenden Audiosignalen von Geräten in der Umgebung und auditive Klarheit, zur Verfügung stellen,
+6. bei der Verwendung von Audio-Elementen
 
-7. bei zwingend erforderlicher manueller Bedienung und Steuerung a)sequenzielle Steuerung und Alternativen zur feinmotorischen Steuerung zur Verfügung stellen, um eine gleichzeitige Bedienung mit Handgriffen zu vermeiden undb)taktil erkennbare Teile verwenden, sequenzielle Steuerung und Alternativen zur feinmotorischen Steuerung zur Verfügung stellen, um eine gleichzeitige Bedienung mit Handgriffen zu vermeiden und taktil erkennbare Teile verwenden,
+a) es dem Verbraucher ermöglichen, die Lautstärke und Geschwindigkeit zu regeln und
+
+b) erweiterte Audiofunktionen, wie die Verringerung von störenden Audiosignalen von Geräten in der Umgebung und auditive Klarheit, zur Verfügung stellen,
+
+7. bei zwingend erforderlicher manueller Bedienung und Steuerung
+
+a) sequenzielle Steuerung und Alternativen zur feinmotorischen Steuerung zur Verfügung stellen, um eine gleichzeitige Bedienung mit Handgriffen zu vermeiden und
+
+b) taktil erkennbare Teile verwenden,
 
 8. Bedienungsformen vermeiden, die eine erhebliche Reichweite und großen Kraftaufwand erfordern,
 
@@ -132,7 +158,7 @@ Die Verpackungen und Anleitungen der Produkte, mit Ausnahme von Selbstbedienungs
 
 6. bei der Verwendung von Audiosignalen oder akustischen Signalen solche Audiosignale oder akustische Signale verwenden, die mit auf Unionsebene verfügbaren Hilfsmitteln und Technologien, etwa mit Hörhilfetechnologie wie Hörgeräten, Telefonspulen, Cochlea-Implantaten und technischen Hörhilfen, kompatibel sind.
 
-(2) Selbstbedienungsterminals müssen Informationen über die Aktivierung der Barrierefreiheitsfunktionen über mehr als einen sensorischen Kanal bereitstellen, um dem Verbraucher die Nutzung der Barrierefreiheitsfunktionen zu ermöglichen.
+(2) Selbstbedienungsterminals dürfen keine Aktivierung von Barrierefreiheitsfunktionen erfordern, damit Selbstbedienungsterminals von Personen, die auf entsprechende Funktionen angewiesen sind, eingeschaltet werden können.
 
 ### § 8 — Zusätzliche branchenspezifische Anforderungen an E-Book-Lesegeräte
 
@@ -166,7 +192,23 @@ Damit Dienstleistungen die Anforderungen des § 3 Absatz 1 Satz 2 Barrierefreihe
 
 1. Produkte im Sinne des § 1 Absatz 2 des Barrierefreiheitsstärkungsgesetzes, die zur Erbringung der Dienstleistung verwendet werden, die Anforderungen der §§ 4 und 6 bis 11 und, soweit anwendbar, die Anforderungen des § 5 erfüllen,
 
-2. die Bereitstellung von Informationen über die Funktionsweise der Dienstleistung sowie für den Fall, dass für die Erbringung der Dienstleistung Produkte verwendet werden, die Bereitstellung von Informationen über die Verbindung der Dienstleistung zu diesen Produkten sowie über die Barrierefreiheitsmerkmale und die Interoperabilität dieser Produkte mit assistiven Technologien folgende Anforderungen erfüllen: a)die Informationen werden über mehr als einen sensorischen Kanal bereitgestellt,b)sie sind für den Verbraucher auffindbar,c)sie werden in verständlicher Weise dargestellt,d)sie werden den Verbrauchern auf eine Weise dargestellt, die sie wahrnehmen können,e)der Informationsinhalt wird in Textformaten zur Verfügung gestellt, die sich zum Generieren alternativer assistiver Formate durch den Verbraucher eignen, die auf unterschiedliche Art dargestellt und über mehr als einen sensorischen Kanal wahrgenommen werden können,f)sie werden in einer Schriftart mit angemessener Größe und mit geeigneter Form unter Berücksichtigung des vorhersehbaren Nutzungskontexts und mit ausreichendem Kontrast sowie ausreichenden Abständen zwischen den Buchstaben, Zeilen und Absätzen dargestellt,g)es wird eine alternative Darstellung des Inhalts angeboten, wenn Elemente nicht-textlichen Inhalts enthalten sind,h)die für die Erbringung der Dienstleistung erforderlichen digitalen Informationen werden auf konsistente und angemessene Weise bereitgestellt, indem sie wahrnehmbar, bedienbar, verständlich und robust gestaltet werden, die Informationen werden über mehr als einen sensorischen Kanal bereitgestellt, sie sind für den Verbraucher auffindbar, sie werden in verständlicher Weise dargestellt, sie werden den Verbrauchern auf eine Weise dargestellt, die sie wahrnehmen können, der Informationsinhalt wird in Textformaten zur Verfügung gestellt, die sich zum Generieren alternativer assistiver Formate durch den Verbraucher eignen, die auf unterschiedliche Art dargestellt und über mehr als einen sensorischen Kanal wahrgenommen werden können, sie werden in einer Schriftart mit angemessener Größe und mit geeigneter Form unter Berücksichtigung des vorhersehbaren Nutzungskontexts und mit ausreichendem Kontrast sowie ausreichenden Abständen zwischen den Buchstaben, Zeilen und Absätzen dargestellt, es wird eine alternative Darstellung des Inhalts angeboten, wenn Elemente nicht-textlichen Inhalts enthalten sind, die für die Erbringung der Dienstleistung erforderlichen digitalen Informationen werden auf konsistente und angemessene Weise bereitgestellt, indem sie wahrnehmbar, bedienbar, verständlich und robust gestaltet werden,
+2. die Bereitstellung von Informationen über die Funktionsweise der Dienstleistung sowie für den Fall, dass für die Erbringung der Dienstleistung Produkte verwendet werden, die Bereitstellung von Informationen über die Verbindung der Dienstleistung zu diesen Produkten sowie über die Barrierefreiheitsmerkmale und die Interoperabilität dieser Produkte mit assistiven Technologien folgende Anforderungen erfüllen:
+
+a) die Informationen werden über mehr als einen sensorischen Kanal bereitgestellt,
+
+b) sie sind für den Verbraucher auffindbar,
+
+c) sie werden in verständlicher Weise dargestellt,
+
+d) sie werden den Verbrauchern auf eine Weise dargestellt, die sie wahrnehmen können,
+
+e) der Informationsinhalt wird in Textformaten zur Verfügung gestellt, die sich zum Generieren alternativer assistiver Formate durch den Verbraucher eignen, die auf unterschiedliche Art dargestellt und über mehr als einen sensorischen Kanal wahrgenommen werden können,
+
+f) sie werden in einer Schriftart mit angemessener Größe und mit geeigneter Form unter Berücksichtigung des vorhersehbaren Nutzungskontexts und mit ausreichendem Kontrast sowie ausreichenden Abständen zwischen den Buchstaben, Zeilen und Absätzen dargestellt,
+
+g) es wird eine alternative Darstellung des Inhalts angeboten, wenn Elemente nicht-textlichen Inhalts enthalten sind,
+
+h) die für die Erbringung der Dienstleistung erforderlichen digitalen Informationen werden auf konsistente und angemessene Weise bereitgestellt, indem sie wahrnehmbar, bedienbar, verständlich und robust gestaltet werden,
 
 3. Webseiten, einschließlich der zugehörigen Online-Anwendungen und auf Mobilgeräten angebotenen Dienstleistungen, einschließlich mobiler Apps, auf konsistente und angemessene Weise wahrnehmbar, bedienbar, verständlich und robust gestaltet werden und
 
@@ -176,9 +218,11 @@ Damit Dienstleistungen die Anforderungen des § 3 Absatz 1 Satz 2 Barrierefreihe
 
 Damit Menschen mit Behinderungen die Dienstleistungen der §§ 14 bis 19 in größtmöglichem Umfang nutzen können, müssen diese Dienstleistungen Funktionen, Vorgehensweisen, Strategien und Verfahren sowie Änderungen bei der Ausführung vorsehen, die auf die Bedürfnisse von Menschen mit Behinderungen ausgerichtet sind und die Interoperabilität mit assistiven Technologien gewährleisten.
 
-### § 14 — Zusätzliche Anforderungen an Telekommunikationsdienste
+### § 14 — Zusätzliche Anforderungen Telekommunikationsdienstleister
 
-Bei Telekommunikationsdiensten, die Sprachkommunikation ermöglichen, muss zusätzlich zur Sprachkommunikation Text in Echtzeit bereitgestellt werden. Soweit die Telekommunikationsdienste Video zur Verfügung stellen, muss ein Gesamtgesprächsdienst bereitgestellt werden.
+(1) Bei Telekommunikationsdiensten, die Sprachkommunikation ermöglichen, muss zusätzlich zur Sprachkommunikation Text in Echtzeit bereitgestellt werden. Soweit die Telekommunikationsdienste Video zur Verfügung stellen, muss ein Gesamtgesprächsdienst bereitgestellt werden.
+
+(2) Bei den in Artikel 109 Absatz 2 der Richtlinie (EU) 2018/1972 in der Fassung vom 11. Dezember 2018 genannten Notrufen muss gewährleistet sein, dass die Notrufkommunikation über Sprache und Text, einschließlich Text in Echtzeit, synchronisiert ist. Soweit die Telekommunikationsdienste Video zur Verfügung stellen, muss zusätzlich gewährleistet sein, dass die Notrufkommunikation auch als Gesamtgesprächsdienst synchronisiert ist. Die Notrufe müssen unverzüglich an die örtlich zuständige Notrufabfragestelle übermittelt werden.
 
 ### § 15 — Zusätzliche Anforderungen an Personenbeförderungsdienste
 

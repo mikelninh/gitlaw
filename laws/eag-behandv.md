@@ -116,8 +116,6 @@ Auf Grund des § 24 Nummer 2 des Elektro- und Elektronikgerätegesetzes vom 20. 
 
 (2) Wenn eine Behandlung nach Absatz 1 nicht möglich oder zulässig ist, sind die entfernten Bauteile, Gemische oder Stoffe in sonstiger Weise zu verwerten oder zu beseitigen, sofern diese Verordnung, Kapitel VIII der Verordnung (EU) 2023/1542 in der Fassung vom 12. Juli 2023, das Batterierecht-Durchführungsgesetz vom 30. September 2025 (BGBl. 2025 I Nr. 233) in der jeweils geltenden Fassung oder andere Rechtsvorschriften keine anderslautenden Anforderungen an die selektive Behandlung von diesen Bauteilen, Gemischen oder Stoffen stellen.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 30.9.2025 I Nr. 233 +++)
-
 ## Unterabschnitt 2: Selektive Behandlungsanforderungen
 
 ### § 5 — Anforderungen an die Behandlung von radioaktiven Bauteilen
@@ -127,6 +125,8 @@ Auf Grund des § 24 Nummer 2 des Elektro- und Elektronikgerätegesetzes vom 20. 
 1. die unter einer Genehmigung nach § 40 Absatz 1 des Strahlenschutzgesetzes hergestellt oder nach § 42 des Strahlenschutzgesetzes verbracht wurden und
 
 2. für die kein Rücknahmekonzept nach § 41 Absatz 1 Nummer 3 des Strahlenschutzgesetzes und entsprechend § 43 des Strahlenschutzgesetzes erforderlich ist,
+
+dürfen ohne weitere selektive Behandlung gemäß § 15 Absatz 2 des Kreislaufwirtschaftsgesetzes beseitigt oder verwertet werden.
 
 (2) Bauteile nach Absatz 1, für die ein Rücknahmekonzept nach § 41 Absatz 1 Nummer 3 des Strahlenschutzgesetzes und nach § 43 des Strahlenschutzgesetzes gefordert ist, sind vom Letztverbraucher nach § 44 Satz 2 des Strahlenschutzgesetzes an die in der Information nach § 41 Absatz 1 Nummer 5 des Strahlenschutzgesetzes angegebene Stelle zurückzugeben.
 
@@ -170,9 +170,17 @@ Aluminium-Kühlkörper ab einer Masse von 100 Gramm aus den gemäß § 3 Absatz 
 
 (2) Bei der Behandlung von siliziumbasierten Photovoltaikmodulen dürfen folgende Schadstoffgehalte in den Fraktionen nicht überschritten werden:
 
-1. in der Glasfraktion: a)ein Bleigehalt von 100 Milligramm je Kilogramm sowieb)ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm; ein Bleigehalt von 100 Milligramm je Kilogramm sowie ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm;
+1. in der Glasfraktion:
 
-2. in den weiteren Fraktionen zur Verwertung: a)ein Bleigehalt von 200 Milligramm je Kilogramm sowieb)ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm. ein Bleigehalt von 200 Milligramm je Kilogramm sowie ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm.
+a) ein Bleigehalt von 100 Milligramm je Kilogramm sowie
+
+b) ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm;
+
+2. in den weiteren Fraktionen zur Verwertung:
+
+a) ein Bleigehalt von 200 Milligramm je Kilogramm sowie
+
+b) ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm.
 
 (3) Bei der Behandlung von nicht-siliziumbasierten Photovoltaikmodulen darf folgender Schadstoffgehalt in der Glasfraktion sowie in den weiteren Fraktionen zur Verwertung nicht überschritten werden:
 
@@ -180,11 +188,15 @@ Aluminium-Kühlkörper ab einer Masse von 100 Gramm aus den gemäß § 3 Absatz 
 
 2. ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm.
 
+Satz 1 gilt nicht für die Halbleiterfraktion.
+
 (4) Abweichend von Absatz 1 Satz 1 sind Verfahren für die gemeinsame Behandlung von siliziumbasierten und nicht-siliziumbasierten Photovoltaikmodulen zulässig, wenn folgender Schadstoffgehalt in der Glasfraktion sowie in den weiteren Fraktionen zur Verwertung nicht überschritten wird:
 
 1. ein Bleigehalt von zehn Milligramm je Kilogramm sowie
 
 2. ein Selen- und Cadmiumgehalt von jeweils einem Milligramm je Kilogramm.
+
+Satz 1 gilt nicht für die Halbleiterfraktion.
 
 (5) Bei der Behandlung von Photovoltaikmodulen sind Aluminium und Cadmium-Tellurid zu trennen und einem Recycling zuzuführen.
 
@@ -220,19 +232,29 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 3 Absatz 1 Nummer 5)
+### Anlage — (zu § 3 Absatz 1 Nummer 5) Nicht abschließende Liste der Altgeräte mit besonders hohen Wertstoffgehalten in Leiterplatten
+
+(Fundstelle: BGBl. I 2021, 1846)
+
+Kategorie 1 (Wärmeüberträger), Kategorie 4 (Großgeräte)
 
 – Wärmeüberträger und Großgeräte mit kabelgebundenem oder kabellosem Internet- oder Netzwerkanschluss
+
+Kategorie 2 (Bildschirme, Monitore und Geräte, die Bildschirme mit einer Oberfläche von mehr als 100 Quadratzentimetern enthalten)
 
 – Flachbildschirme
 
 – Laptops, Notebooks, Tablets und Tablet-PCs
+
+Kategorie 4 (Großgeräte), Kategorie 6 (kleine IT- und Telekommunikationsgeräte)
 
 – Server
 
 – PCs
 
 – Laserdrucker
+
+Kategorie 5 (Kleingeräte), Kategorie 6 (kleine IT- und Telekommunikationsgeräte)
 
 – Mobiltelefone, Smartphones
 

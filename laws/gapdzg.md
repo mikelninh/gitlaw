@@ -3,6 +3,7 @@
 **Abkürzung:** GAPDZG
 **Ausfertigungsdatum:** 2021-07-16
 **Stand:** Zuletzt geändert durch Art. 1 G v. 17.7.2025 I Nr. 166
+**Hinweis:** Gem. § 36 Abs. 2 dieses G iVm Nr. 2 Bek. v. 5.12.2022 I 2262 tritt dieses G im Übrigen am 22.11.2022 in Kraft
 
 ---
 
@@ -27,6 +28,8 @@ Dieses Gesetz ist ein Gesetz im Sinne des § 1 Absatz 2 Nummer 4 des Marktorgani
 2. Rechtsverordnungen auf Grund der in Nummer 1 bezeichneten Vorschriften stets der Zustimmung des Bundesrates bedürfen, es sei denn, sie werden von Landesregierungen oder obersten Landesbehörden erlassen,
 
 3. Rechtsverordnungen auf Grund der in Nummer 1 bezeichneten Vorschriften auch erlassen werden können, um die Unionsregelung und dieses Gesetz sachgerecht durchzuführen, einschließlich der Wahrnehmung der in der Unionsregelung enthaltenen Wahlmöglichkeiten für die Mitgliedstaaten, soweit die Ausübung der Wahlmöglichkeiten für die Durchführung der Unionsregelung und dieses Gesetzes sachdienlich ist, es sei denn, in diesem Gesetz ist etwas anderes geregelt.
+
+Satz 1 Nummer 3 gilt nicht für die Einführung von Direktzahlungen und die Übertragung von Mitteln auf die im Recht der Europäischen Union für Deutschland festgesetzte Zuweisung aus dem Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums.
 
 ### § 3 — Übertragung von Mitteln
 
@@ -144,6 +147,8 @@ Die tatsächlichen Einheitsbeträge für die Umverteilungseinkommensstützung f�
 
 3. zuvor nicht im Sinne dieser Vorschrift einen Betriebsinhaber in einer anderen Rechtsform als der einer natürlichen Person kontrolliert hat.
 
+Eine natürliche Person kontrolliert einen Betriebsinhaber nach Satz 1 auch dann, wenn keine der in Satz 1 genannten Entscheidungen gegen sie getroffen werden kann. Wird ein Betriebsinhaber nach Satz 1 allein oder gemeinschaftlich von einem anderen Unternehmen kontrolliert, das keine natürliche Person ist, so gelten die Voraussetzungen von Satz 1 Nummer 1 bis 3 für eine natürliche Person, die die Kontrolle über dieses andere Unternehmen ausübt. Entscheidungen der in Satz 1 genannten Art, die eine natürliche Person auf Grund zwingender Rechtsvorschriften nicht im Sinne der Sätze 1 oder 2 kontrollieren kann, bleiben bei der Anwendung dieses Absatzes außer Betracht mit der Maßgabe, dass eine Mitwirkung der für die Eigenschaft als Junglandwirt maßgeblichen natürlichen Person an solchen Entscheidungen rechtlich möglich sein muss.
+
 ### § 13 — Junglandwirte-Einkommensstützung
 
 (1) Eine Junglandwirtin oder ein Junglandwirt, die oder der Anspruch auf Einkommensgrundstützung hat, erhält für die Dauer von längstens fünf Jahren auf jährlich zu stellenden Antrag eine ergänzende Einkommensstützung für Junglandwirte (Junglandwirte-Einkommensstützung).
@@ -202,7 +207,15 @@ Ein Betriebsinhaber erhält jährlich auf Antrag eine Unterstützung für die fr
 
 (1) Es werden mindestens folgende Öko-Regelungen angewendet:
 
-1. eine Bereitstellung von Flächen zur Verbesserung der Biodiversität und Erhaltung von Lebensräumen durch: a)nichtproduktive Flächen auf Ackerland über den sich aus oder auf Grund von § 11 des GAP-Konditionalitäten-Gesetzes ergebenden verpflichtenden Anteil hinaus,b)Anlage von Blühstreifen oder -flächen auf Ackerland, das der Betriebsinhaber nach Buchstabe a bereitstellt,c)Anlage von Blühstreifen oder -flächen in Dauerkulturen oderd)Altgrasstreifen oder -flächen in Dauergrünland, nichtproduktive Flächen auf Ackerland über den sich aus oder auf Grund von § 11 des GAP-Konditionalitäten-Gesetzes ergebenden verpflichtenden Anteil hinaus, Anlage von Blühstreifen oder -flächen auf Ackerland, das der Betriebsinhaber nach Buchstabe a bereitstellt, Anlage von Blühstreifen oder -flächen in Dauerkulturen oder Altgrasstreifen oder -flächen in Dauergrünland,
+1. eine Bereitstellung von Flächen zur Verbesserung der Biodiversität und Erhaltung von Lebensräumen durch:
+
+a) nichtproduktive Flächen auf Ackerland über den sich aus oder auf Grund von § 11 des GAP-Konditionalitäten-Gesetzes ergebenden verpflichtenden Anteil hinaus,
+
+b) Anlage von Blühstreifen oder -flächen auf Ackerland, das der Betriebsinhaber nach Buchstabe a bereitstellt,
+
+c) Anlage von Blühstreifen oder -flächen in Dauerkulturen oder
+
+d) Altgrasstreifen oder -flächen in Dauergrünland,
 
 2. ein Anbau vielfältiger Kulturen mit mindestens fünf Hauptfruchtarten im Ackerbau einschließlich des Anbaus von Leguminosen mit einem Mindestanteil von 10 Prozent,
 
@@ -314,7 +327,11 @@ Die Länder teilen dem Bundesministerium für Ernährung und Landwirtschaft jäh
 
 1. ein tatsächlicher Einheitsbetrag den geplanten Höchsteinheitsbetrag oder, soweit ein solcher nicht vorgesehen ist, den höchsten geplanten Einheitsbetrag nicht überschreiten darf,
 
-2. Mittel aus Mittelzuweisungen für Öko-Regelungen, sofern die Unionsregelung nicht entgegensteht, a)auf die im Recht der Europäischen Union für Deutschland festgesetzte Zuweisung aus dem Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums übertragen und dort gemäß dem Recht der Europäischen Union verwendet werden, wenn sich aus den Mitteilungen der Länder nach § 30 ergibt, dass der Bedarf an Mitteln für Öko-Regelungen die dafür zur Verfügung stehende Mittelzuweisung um einen Betrag unterschreitet, der mindestens 1,5 Prozent des Betrags entspricht, der nach der Unionsregelung der Festsetzung von Mitteln für Öko-Regelungen zugrunde zu legen ist,b)soweit kein Fall des Buchstaben a vorliegt, für die sonstigen Direktzahlungen verwendet werden, auf die im Recht der Europäischen Union für Deutschland festgesetzte Zuweisung aus dem Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums übertragen und dort gemäß dem Recht der Europäischen Union verwendet werden, wenn sich aus den Mitteilungen der Länder nach § 30 ergibt, dass der Bedarf an Mitteln für Öko-Regelungen die dafür zur Verfügung stehende Mittelzuweisung um einen Betrag unterschreitet, der mindestens 1,5 Prozent des Betrags entspricht, der nach der Unionsregelung der Festsetzung von Mitteln für Öko-Regelungen zugrunde zu legen ist, soweit kein Fall des Buchstaben a vorliegt, für die sonstigen Direktzahlungen verwendet werden,
+2. Mittel aus Mittelzuweisungen für Öko-Regelungen, sofern die Unionsregelung nicht entgegensteht,
+
+a) auf die im Recht der Europäischen Union für Deutschland festgesetzte Zuweisung aus dem Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums übertragen und dort gemäß dem Recht der Europäischen Union verwendet werden, wenn sich aus den Mitteilungen der Länder nach § 30 ergibt, dass der Bedarf an Mitteln für Öko-Regelungen die dafür zur Verfügung stehende Mittelzuweisung um einen Betrag unterschreitet, der mindestens 1,5 Prozent des Betrags entspricht, der nach der Unionsregelung der Festsetzung von Mitteln für Öko-Regelungen zugrunde zu legen ist,
+
+b) soweit kein Fall des Buchstaben a vorliegt, für die sonstigen Direktzahlungen verwendet werden,
 
 3. gewährleistet ist, dass der Betrag der in der Unionsregelung enthaltenen einschlägigen Zuweisung für das jeweilige Jahr eingehalten ist.
 
@@ -333,6 +350,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft macht die tatsächliche
 1. die Konditionalität und
 
 2. die Interventionskategorien in bestimmten Sektoren, die nicht zu den Direktzahlungen gehören.
+
+Bei der Regelung von Begriffsbestimmungen nach Satz 1 ist anzugeben, dass es sich um eine Begriffsbestimmung im Sinne dieser Vorschrift handelt.
 
 (2) § 12 regelt eine Begriffsbestimmung gemäß Absatz 1 Satz 1.
 

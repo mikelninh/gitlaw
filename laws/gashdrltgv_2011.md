@@ -44,6 +44,8 @@ Auf Grund des § 49 Absatz 4 des Energiewirtschaftsgesetzes, der durch Artikel 4
 
 3. Absperrorganen und Anschlüssen für Ausblaseinrichtungen an zugänglichen Stellen, um die Gasleitung jederzeit schnell und gefahrlos außer Betrieb nehmen zu können.
 
+Die Zahl und die Art der Einrichtungen müssen der Betriebsweise der Gashochdruckleitung und den örtlichen Verhältnissen angepasst sein.
+
 (5) Werden Gashochdruckleitungen mit anderen Leitungen in einer gemeinsamen Trasse verlegt, sind Vorkehrungen zu treffen, die eine gegenseitige Beeinträchtigung der Sicherheit der Leitungen ausschließen. Dies gilt entsprechend, wenn Gashochdruckleitungen andere Leitungen kreuzen.
 
 (6) In Bereichen, in denen mit einer Ansammlung von Gasen gerechnet werden muss, insbesondere in Schächten, Verdichter-, Entspannungs-, Mess- und Regelanlagen, sind Vorkehrungen zum Schutz gegen die gefährlichen Eigenschaften der Gase zu treffen.
@@ -70,7 +72,11 @@ Auf Grund des § 49 Absatz 4 des Energiewirtschaftsgesetzes, der durch Artikel 4
 
 4. Regelungen zur regelmäßigen Schulung des Personals.
 
+Der Betreiber hat die für den bestimmungsgemäßen Betrieb, für Betriebsstörungen und für die Überwachung erforderlichen Anordnungen schriftlich festzulegen, regelmäßig zu aktualisieren und allen Mitarbeitern und beauftragten Personen zugänglich zu machen.
+
 (4) Es wird vermutet, dass der Betreiber der Gashochdruckleitung die Anforderungen nach Absatz 3 erfüllt, wenn er das Technische Sicherheitsmanagementsystem des Deutschen Vereins des Gas- und Wasserfaches e. V oder ein vergleichbares System anwendet und dessen Einhaltung durch eine unparteiische, externe Stelle überprüft worden ist.
+
+Amtlicher Hinweis: Zu beziehen bei Wirtschafts- und Verlagsgesellschaft Gas und Wasser mit beschränkter Haftung, Bonn, archivmäßig niedergelegt beim Deutschen Verein des Gas- und Wasserfaches e. V.
 
 ### § 5 — Verfahren zur Prüfung von Leitungsvorhaben
 
@@ -144,6 +150,8 @@ Auf Grund des § 49 Absatz 4 des Energiewirtschaftsgesetzes, der durch Artikel 4
 
 (2) Für das Anerkennungsverfahren gilt § 42a des Verwaltungsverfahrensgesetzes. Das Anerkennungsverfahren kann über eine einheitliche Stelle nach den Vorschriften des Verwaltungsverfahrensgesetzes abgewickelt werden.
 
+Die §§ 11 bis 14, 16 und 18 dienen der Umsetzung der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22) und der Richtlinie 2006/123/EG des Europäischen Parlaments und des Rates vom 12. Dezember 2006 über Dienstleistungen im Binnenmarkt (ABl. L 376 vom 27.12.2006, S. 36).
+
 ### § 12 — Voraussetzungen für die Anerkennung von Sachverständigen
 
 (1) Sachverständige sind anzuerkennen, wenn sie die erforderliche Sachkunde, Zuverlässigkeit und Unabhängigkeit besitzen. Hierfür ist Folgendes nachzuweisen:
@@ -161,6 +169,8 @@ Auf Grund des § 49 Absatz 4 des Energiewirtschaftsgesetzes, der durch Artikel 4
 (2) Sachverständige haben ihre Tätigkeit regelmäßig auszuüben; sie haben sich regelmäßig entsprechend dem Stand der Technik weiterzubilden und regelmäßig an einem Erfahrungsaustausch teilzunehmen.
 
 (3) Gutachterliche Äußerungen gemäß § 6 Absatz 1 Nummer 1 und Absatz 2 sind außer bei Verdichter-, Mess- und Regelanlagen den Sachverständigen von akkreditierten Inspektionsstellen im Sinne des § 13 Absatz 1 Nummer 1 vorbehalten. Satz 1 gilt nicht zugunsten von Sachverständigen von Inspektionsstellen, die Teil eines Unternehmens sind, das eine Gashochdruckleitung betreibt, und die Überprüfungen im eigenen Unternehmen vornehmen.
+
+> (+++ § 12: Zum amtlichen Hinweis des Normgebers auf Umsetzung EG-Recht vgl. Fußnote zu § 11 +++)
 
 ### § 13 — Nachweis der Qualifikation und Ausrüstung
 
@@ -190,6 +200,8 @@ Auf Grund des § 49 Absatz 4 des Energiewirtschaftsgesetzes, der durch Artikel 4
 
 (5) Endet die Akkreditierung einer Inspektionsstelle oder Zertifizierungsstelle durch Zeitablauf, Widerruf oder auf sonstige Art und Weise, so endet damit auch die Vermutung nach Absatz 1 zugunsten des Sachverständigen, der dieser Stelle angehört oder durch sie zertifiziert ist.
 
+> (+++ § 13: Zum amtlichen Hinweis des Normgebers auf Umsetzung EG-Recht vgl. Fußnote zu § 11 +++)
+
 ### § 14 — Nachweis der Zuverlässigkeit des Sachverständigen
 
 (1) Die erforderliche Zuverlässigkeit gemäß § 12 Absatz 1 Satz 2 Nummer 5 ist in der Regel nicht gegeben, wenn die antragstellende Person
@@ -201,6 +213,8 @@ Auf Grund des § 49 Absatz 4 des Energiewirtschaftsgesetzes, der durch Artikel 4
 3. ihre Pflichten im Rahmen der Sachverständigentätigkeit bei einer Überprüfung der technischen Sicherheit im Gasbereich nach dieser Verordnung oder nach anderen Vorschriften grob fahrlässig oder vorsätzlich verletzt hat.
 
 (2) Zum Nachweis der Zuverlässigkeit ist ein Führungszeugnis, das nicht älter als drei Monate ist, vorzulegen.
+
+> (+++ § 14: Zum amtlichen Hinweis des Normgebers auf Umsetzung EG-Recht vgl. Fußnote zu § 11 +++)
 
 ### § 15 — Übergangsvorschriften
 
@@ -219,6 +233,8 @@ Die Anforderungen nach § 12 Absatz 1 Satz 2 Nummer 2 bis 5 und Absatz 2 sowie d
 (5) Die Nachweise sind im Original oder in Kopie vorzulegen. Die Behörde kann verlangen, dass die Unterlagen in beglaubigter Kopie und beglaubigter deutscher Übersetzung vorgelegt werden.
 
 (6) Werden im Herkunftsstaat Unterlagen, die dem gemäß § 14 Absatz 2 vorzulegenden Führungszeugnis gleichwertig sind, nicht ausgestellt, so können sie durch eine Versicherung an Eides statt oder eine nach dem Recht des Herkunftsstaats vergleichbare Handlung ersetzt werden.
+
+> (+++ § 16: Zum amtlichen Hinweis des Normgebers auf Umsetzung EG-Recht vgl. Fußnote zu § 11 +++)
 
 ### § 17 — Meldepflichten
 
@@ -243,6 +259,8 @@ Die Anforderungen nach § 12 Absatz 1 Satz 2 Nummer 2 bis 5 und Absatz 2 sowie d
 (2) Die zuständige Behörde überprüft, ob ein wesentlicher Unterschied zwischen der Berufsqualifikation des Sachverständigen und der im Inland nach § 12 erforderlichen Qualifikation besteht, durch den eine Beeinträchtigung der öffentlichen Gesundheit oder Sicherheit zu erwarten ist. Ist dies der Fall, so gibt die zuständige Behörde dem Sachverständigen innerhalb eines Monats nach der Unterrichtung über das Ergebnis der Nachprüfung Gelegenheit, die für eine ausreichende berufliche Qualifikation erforderlichen Kenntnisse und Fähigkeiten insbesondere durch eine Eignungsprüfung nachzuweisen.
 
 (3) § 13a Absatz 2 Satz 3 bis 5 und Absatz 6 der Gewerbeordnung gelten entsprechend. Trifft die zuständige Behörde innerhalb der in § 13a Absatz 2 Satz 3 und 5 genannten Fristen keine Entscheidung, so darf der Sachverständige tätig werden.
+
+> (+++ § 18: Zum amtlichen Hinweis des Normgebers auf Umsetzung EG-Recht vgl. Fußnote zu § 11 +++)
 
 ### § 19 — Ordnungswidrigkeiten
 

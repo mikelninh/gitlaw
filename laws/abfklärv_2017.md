@@ -3,6 +3,7 @@
 **Abkürzung:** AbfKlärV 2017
 **Ausfertigungsdatum:** 2017-09-27
 **Stand:** Zuletzt geändert durch Art. 137 V v. 19.6.2020 I 1328
+**Hinweis:** Ersetzt V 2129-6-6 v. 15.4.1992 I 912 (AbfKlärV 1992)
 
 ---
 
@@ -14,7 +15,15 @@
 
 (1) Diese Verordnung regelt
 
-1. das Auf- oder Einbringen von Klärschlamm, Klärschlammgemisch und Klärschlammkompost zur Verwertung als Stoff nach § 2 Nummer 1 und 6 bis 8 des Düngegesetzes vom 9. Januar 2009 (BGBl. I S. 54, 136), das zuletzt durch Artikel 1 des Gesetzes vom 5. Mai 2017 (BGBl. I S. 1068) geändert worden ist, in der jeweils geltenden Fassung, auf oder in einen Boden a)mit landwirtschaftlicher Nutzung,b)bei Maßnahmen des Landschaftsbaus,c)mit einer Nutzung zu forstwirtschaftlichen Zwecken undd)mit einer Nutzung als Haus-, Nutz- oder Kleingarten; mit landwirtschaftlicher Nutzung, bei Maßnahmen des Landschaftsbaus, mit einer Nutzung zu forstwirtschaftlichen Zwecken und mit einer Nutzung als Haus-, Nutz- oder Kleingarten;
+1. das Auf- oder Einbringen von Klärschlamm, Klärschlammgemisch und Klärschlammkompost zur Verwertung als Stoff nach § 2 Nummer 1 und 6 bis 8 des Düngegesetzes vom 9. Januar 2009 (BGBl. I S. 54, 136), das zuletzt durch Artikel 1 des Gesetzes vom 5. Mai 2017 (BGBl. I S. 1068) geändert worden ist, in der jeweils geltenden Fassung, auf oder in einen Boden
+
+a) mit landwirtschaftlicher Nutzung,
+
+b) bei Maßnahmen des Landschaftsbaus,
+
+c) mit einer Nutzung zu forstwirtschaftlichen Zwecken und
+
+d) mit einer Nutzung als Haus-, Nutz- oder Kleingarten;
 
 2. die Abgabe von Klärschlamm zur Herstellung eines Klärschlammgemischs oder eines Klärschlammkomposts;
 
@@ -80,6 +89,8 @@
 
 2. die Abgabe des hergestellten Klärschlammgemischs oder des hergestellten Klärschlammkomposts durch den Gemischhersteller oder den Komposthersteller an den Klärschlammnutzer.
 
+Keine Abgabe von Klärschlamm ist eine Zwischenlagerung der in Satz 1 Nummer 1 und 2 genannten Stoffe durch den Klärschlammerzeuger, den Gemischhersteller oder den Komposthersteller oder durch einen Dritten, der von einer dieser Personen mit der Zwischenlagerung beauftragt ist.
+
 (11) Klärschlammerzeuger ist der Betreiber einer Abwasserbehandlungsanlage.
 
 (12) Gemischhersteller ist jede natürliche oder juristische Person oder Personenvereinigung, die ein Klärschlammgemisch herstellt.
@@ -93,6 +104,8 @@
 1. die ohne land- oder forstwirtschaftliche Nutzung gepflegt werden oder
 
 2. auf denen eine durchwurzelbare Bodenschicht hergestellt wird.
+
+Zu den Böden des Landschaftsbaus zählen insbesondere Rekultivierungsflächen, Straßenbegleitflächen, Dämme, Lärmschutzwälle und Sportanlagen sowie innerhalb der im Zusammenhang bebauten Ortsteile gelegene öffentliche Parkanlagen.
 
 (16) Importeur ist jede natürliche oder juristische Person oder Personenvereinigung, die Klärschlamm, Klärschlammgemisch oder Klärschlammkompost zur Verwertung auf oder in einen Boden in den Geltungsbereich des Kreislaufwirtschaftsgesetzes verbringt oder verbringen lässt. Kein Importeur ist, wer lediglich einen Transitverkehr durchführt, bei dem keine Behandlung oder Verarbeitung des Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts durchgeführt wird.
 
@@ -128,6 +141,8 @@
 
 2. eine Bodenuntersuchung auf die in Nummer 4.1 des Anhangs 2 der Bundes-Bodenschutz- und Altlastenverordnung genannten Schwermetalle, auf den pH-Wert und auf den Phosphatgehalt nach den Bestimmungen des § 32 Absatz 1 und 2 durchführen zu lassen.
 
+Im Fall der erstmaligen Auf- oder Einbringung eines Klärschlammgemischs oder eines Klärschlammkomposts gelten die Pflichten nach Satz 1 für den Gemischhersteller oder den Komposthersteller. Wurde bereits eine ordnungsgemäße Bodenuntersuchung nach der Bioabfallverordnung durchgeführt, kann der Verpflichtete nach Satz 1 oder 2 die Ergebnisse dieser Untersuchung verwenden, sofern sie nicht älter als zehn Jahre sind.
+
 (2) Der Verpflichtete nach Absatz 1 Satz 1 oder 2 hat vor der Auf- oder Einbringung eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts nach dem 3. April 2018 auch den Gehalt des Bodens an polychlorierten Biphenylen und Benzo(a)pyren nach den Bestimmungen des § 32 Absatz 1 und 2 untersuchen zu lassen.
 
 (3) Sofern im Einzelfall Anhaltspunkte dafür bestehen, dass der für die Auf- oder Einbringung von Klärschlamm, Klärschlammgemisch oder Klärschlammkompost vorgesehene Boden einen überhöhten Gehalt an anderen als den in Absatz 1 Satz 1 Nummer 2 genannten Schadstoffen aufweist, soll die zuständige Behörde, im Fall der Auf- oder Einbringung auf oder in landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, eine Untersuchung des Bodens auf diese Schadstoffe anordnen. Die zuständige Behörde entscheidet über das weitere Vorgehen. Bis zur Entscheidung der zuständigen Behörde ist die Auf- oder Einbringung eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts nicht zulässig.
@@ -162,6 +177,8 @@
 
 9. den pH-Wert.
 
+Die Untersuchung des Klärschlamms nach Satz 1 ist je angefangene 250 Tonnen Trockenmasse, höchstens jedoch einmal monatlich durchführen zu lassen. Bei Abwasserbehandlungsanlagen, bei denen jährlich 750 Tonnen oder weniger an Klärschlamm Trockenmasse anfallen, ist eine Untersuchung nach Satz 1 mindestens alle drei Monate durchführen zu lassen.
+
 (2) Vor der Abgabe des Klärschlamms an den Klärschlammnutzer, den Gemischhersteller oder den Komposthersteller hat der Klärschlammerzeuger Proben des Klärschlamms auf den Gehalt an folgenden organischen Schadstoffen nach den Bestimmungen des § 32 Absatz 1 und 3 untersuchen zu lassen:
 
 1. polychlorierte Biphenyle,
@@ -171,6 +188,8 @@
 3. Benzo(a)pyren und
 
 4. polyfluorierte Verbindungen mit den Einzelsubstanzen Perfluoroctansäure und Perfluoroctansulfonsäure.
+
+Die Untersuchung nach Satz 1 ist mindestens alle zwei Jahre zu wiederholen.
 
 (3) Die Untersuchungspflichten nach den Absätzen 1 und 2 gelten im Fall der Herstellung eines Klärschlammgemischs oder eines Klärschlammkomposts für den Gemischhersteller oder den Komposthersteller mit der Maßgabe, dass die Untersuchung nach Absatz 1 Satz 2 je angefangene 500 Tonnen Trockenmasse durchführen zu lassen ist.
 
@@ -232,6 +251,8 @@ Die Abgabe eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts u
 
 2. an einen Qualitätszeichennehmer zur Durchführung einer regelmäßigen Qualitätssicherung des Klärschlamms abgeben,
 
+sofern sichergestellt ist, dass der Gemischhersteller das hergestellte Klärschlammgemisch, der Komposthersteller den hergestellten Klärschlammkompost oder der Qualitätszeichennehmer den einer regelmäßigen Qualitätssicherung unterzogenen Klärschlamm unmittelbar an den Klärschlammnutzer abgibt. Der Gemischhersteller hat das hergestellte Klärschlammgemisch, der Komposthersteller den hergestellten Klärschlammkompost oder der Qualitätszeichennehmer den einer regelmäßigen Qualitätssicherung unterzogenen Klärschlamm auf- oder einzubringen.
+
 ### § 13 — Bereitstellung von Klärschlamm
 
 (1) Der Klärschlammerzeuger, Gemischhersteller oder Komposthersteller, der die Auf- oder Einbringung eines Klärschlamms, eines Klärschlammgemischs oder eines Klärschlammkomposts auf oder in einen Boden beabsichtigt, darf den Klärschlamm, das Klärschlammgemisch oder den Klärschlammkompost nur wie folgt bereitstellen:
@@ -241,6 +262,8 @@ Die Abgabe eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts u
 2. nur in der für die Auf- oder Einbringung auf oder in den Boden benötigten Menge und
 
 3. längstens für einen Zeitraum von einer Woche vor der Auf- oder Einbringung.
+
+Die Bereitstellung hat so zu erfolgen, dass ein oberflächiger Abfluss des Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts ausgeschlossen ist.
 
 (2) Eine Überschreitung der Frist nach Absatz 1 Satz 1 Nummer 3 ist nur zulässig, sofern die Auf- oder Einbringung des bereitgestellten Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts auf Grund einer nicht vorhersehbaren Unbefahrbarkeit des Bodens zum vorgesehenen Zeitpunkt der Auf- oder Einbringung unmöglich ist.
 
@@ -278,11 +301,15 @@ Die Abgabe eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts u
 
 7. zu forstwirtschaftlichen Zwecken.
 
+Das Auf- oder Einbringen eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts auf oder in eine Ackerfläche, die auch zum Anbau von Feldgemüse genutzt wird, ist nur zulässig, sofern zwischen der letzten Auf- oder Einbringung eines Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts und dem nächsten Anbau von Feldgemüse ein zeitlicher Abstand von mindestens 24 Monaten eingehalten wird.
+
 (6) Das Auf- oder Einbringen eines Klärschlamms, eines Klärschlammgemischs oder eines Klärschlammkomposts ist nicht zulässig auf oder in einen Boden
 
 1. in Wasserschutzgebieten der Schutzzonen I, II und III und
 
 2. in Naturschutzgebieten, Nationalparks, nationalen Naturmonumenten, Naturdenkmälern, geschützten Landschaftsbestandteilen und gesetzlich geschützten Biotopen.
+
+Abweichend von Satz 1 Nummer 2 kann die zuständige Behörde im Einvernehmen mit der zuständigen Naturschutzbehörde und der landwirtschaftlichen Fachbehörde auf Antrag des Klärschlammnutzers die Auf- oder Einbringung eines Klärschlamms, eines Klärschlammgemischs oder eines Klärschlammkomposts auf oder in einen Boden mit landwirtschaftlicher Nutzung zulassen.
 
 ## Abschnitt 4: Anzeige- und Lieferscheinverfahren
 
@@ -406,6 +433,8 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 
 7. den Gemischhersteller und den Komposthersteller dazu zu verpflichten hat, die zur Gemisch- und Kompostherstellung vorgesehenen Materialien nach Anlage 2 Tabelle 7 und 8 der Düngemittelverordnung prüffähig zu dokumentieren.
 
+Der Träger der Qualitätssicherung hat die Umsetzung des Konzepts durch den Klärschlammerzeuger, den Gemischhersteller und den Komposthersteller zu überwachen. Er hat einen Sachverständigen nach § 22 damit zu beauftragen, die Erfüllung der Anforderungen nach Satz 2 Nummer 1 und 3 zu überprüfen.
+
 (2) Der Träger der Qualitätssicherung hat zur fortlaufenden Überwachung des Qualitätszeichennehmers im Sinne von § 12 Absatz 3 Nummer 3 des Kreislaufwirtschaftsgesetzes einen für jeden Qualitätszeichennehmer individuellen Plan zur Untersuchung der Inhaltsstoffe des Klärschlamms, des Klärschlammgemischs und des Klärschlammkomposts des Qualitätszeichennehmers zu erstellen und den Qualitätszeichennehmer zur Ausführung des Untersuchungsplans nach § 32 zu verpflichten.
 
 (3) Der Träger der Qualitätssicherung hat den fachlichen Rahmen zur fachgerechten Anwendung des Klärschlamms, Klärschlammgemischs oder Klärschlammkomposts festzulegen. Hierbei werden besondere Vorgaben zum Gewässerschutz, zum Bodenschutz, zur Reduzierung seuchenhygienischer und phytohygienischer Risiken sowie zur Bemessung der Aufwandmenge nach guter fachlicher Praxis bestimmt. Der Qualitätszeichennehmer hat die Umsetzung dieser Vorgaben sicherzustellen. Der Qualitätszeichennehmer hat vor Auf- oder Einbringung des Klärschlamms, des Klärschlammgemischs oder des Klärschlammkomposts die Anwendungsempfehlungen nach Satz 1 zu dokumentieren und eine Kopie der Empfehlungen dem Klärschlammnutzer zu übergeben.
@@ -506,7 +535,17 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 
 1. mindestens drei gleichmäßig über den Zeitraum von sechs Monaten verteilte Untersuchungen des Klärschlamms auf die Gehalte an Schwermetallen und die Summe der organischen Halogenverbindungen als adsorbierte organisch gebundene Halogene nach § 5 Absatz 1 Satz 1 durchgeführt wurden und
 
-2. mindestens einmal im Zeitraum von sechs Monaten eine Untersuchung des Klärschlamms auf die Gehalte an folgenden organischen Schadstoffen nach § 5 Absatz 2 Satz 1 durchgeführt wurde: a)polychlorierte Biphenyle,b)polychlorierte Dibenzodioxine und Dibenzofurane einschließlich dioxinähnlicher polychlorierter Biphenyle,c)Benzo(a)pyren undd)perfluorierte Verbindungen mit den Einzelsubstanzen Perfluoroctansäure und Perfluoroctansulfonsäure. polychlorierte Biphenyle, polychlorierte Dibenzodioxine und Dibenzofurane einschließlich dioxinähnlicher polychlorierter Biphenyle, Benzo(a)pyren und perfluorierte Verbindungen mit den Einzelsubstanzen Perfluoroctansäure und Perfluoroctansulfonsäure.
+2. mindestens einmal im Zeitraum von sechs Monaten eine Untersuchung des Klärschlamms auf die Gehalte an folgenden organischen Schadstoffen nach § 5 Absatz 2 Satz 1 durchgeführt wurde:
+
+a) polychlorierte Biphenyle,
+
+b) polychlorierte Dibenzodioxine und Dibenzofurane einschließlich dioxinähnlicher polychlorierter Biphenyle,
+
+c) Benzo(a)pyren und
+
+d) perfluorierte Verbindungen mit den Einzelsubstanzen Perfluoroctansäure und Perfluoroctansulfonsäure.
+
+Der Antragsteller hat die Untersuchungen des Klärschlamms nach den Bestimmungen des § 32 durchführen zu lassen.
 
 (2) Der Nachweis nach Absatz 1 hat zudem eine prüffähige Dokumentation zu enthalten über
 
@@ -517,6 +556,8 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 3. die Einrichtung und Anwendung eines Kontroll- und Abweismechanismus für Direktanlieferungen anderer für die Mitbehandlung vorgesehener Stoffe nach Nummer 2,
 
 4. die durchgeführten Maßnahmen und die Ergebnisse der eigenverantwortlichen Überwachung durch den Klärschlammerzeuger.
+
+Für den untersuchten Klärschlamm nach Satz 1 Nummer 1 gelten die Grenzwerte nach § 8 Absatz 1.
 
 (3) Im Fall der Verwertung eines Klärschlammgemischs oder eines Klärschlammkomposts gelten die Anforderungen nach den Absätzen 1 und 2 für den zur Herstellung des Klärschlammgemischs oder des Klärschlammkomposts vorgesehenen Klärschlamm sowie die Anforderungen nach Absatz 1 sowie Absatz 2 Satz 1 Nummer 4 für das hergestellte Klärschlammgemisch und den hergestellten Klärschlammkompost entsprechend. Der Nachweis hat zudem eine prüffähige Dokumentation der zur Herstellung des Klärschlammgemischs oder des Klärschlammkomposts eingesetzten anderen Materialien nach Anlage 2 Tabelle 7 und 8 der Düngemittelverordnung zu beinhalten. Für das hergestellte Klärschlammgemisch und den hergestellten Klärschlammkompost gelten die Grenzwerte nach § 8 Absatz 2.
 
@@ -552,6 +593,8 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 
 4. die Technik der Auf- oder Einbringung von Klärschlamm, Klärschlammgemisch und Klärschlammkompost.
 
+Die für die Auf- oder Einbringungsfläche zuständige Behörde kann, im Fall der Auf- oder Einbringung auf oder in landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, abweichend von Satz 1 Nummer 2 auf Antrag auch die Vorlage anderer Flächennachweise zulassen, wenn hierbei die Auf- oder Einbringungsfläche mit vergleichbarer Genauigkeit erfasst wird.
+
 (3) Die durchgeführten Überwachungsmaßnahmen hat der Qualitätszeichennehmer in einer prüffähigen Dokumentation nachzuweisen.
 
 (4) Die Fremdüberwachung umfasst
@@ -559,6 +602,8 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 1. die Durchführung der im Untersuchungsplan nach § 21 Absatz 2 festgelegten Untersuchungen und
 
 2. die regelmäßig in Abständen von längstens drei Jahren durchzuführende Prüfung der Erfüllung der Anforderungen, insbesondere an die Eigenüberwachung nach Absatz 1.
+
+Der Träger der Qualitätssicherung hat sicherzustellen, dass die Erfüllung der Anforderungen nach Satz 1 Nummer 2 durch einen Sachverständigen nach § 22 Absatz 1 überprüft wird.
 
 (5) Der Träger der Qualitätssicherung hat sicherzustellen, dass ihm folgende Unterlagen unmittelbar zugeleitet werden:
 
@@ -580,7 +625,15 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 
 4. die am Ort der Abwasserbehandlungsanlage zuständige Behörde kann, im Fall der Auf- oder Einbringung auf oder in landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, auf Antrag die Verlängerung der Frist zur Vorlage der Untersuchungsergebnisse nach § 5 Absatz 4 zulassen oder eine Befreiung von der Pflicht zur Vorlage der Untersuchungsergebnisse nach § 5 Absatz 4 erteilen;
 
-5. eine Vermischung von Klärschlämmen aus Abwasserbehandlungsanlagen unterschiedlicher Klärschlammerzeuger ist abweichend von § 15 Absatz 3 zulässig, wenn a)die Abwasserbehandlungsanlagen im Zuständigkeitsbereich einer für den Vollzug der Verordnung zuständigen Behörde liegen,b)die Zusammensetzung des in den Abwasserbehandlungsanlagen behandelten Abwassers vergleichbar ist,c)eine verbindliche Regelung zwischen den Klärschlammerzeugern über die weitere Verwendung ihrer Klärschlämme vorliegt; eine Kopie der Regelung ist der zuständigen Behörde auf deren Verlangen vorzulegen undd)die Grenzwerte nach § 8 eingehalten werden. die Abwasserbehandlungsanlagen im Zuständigkeitsbereich einer für den Vollzug der Verordnung zuständigen Behörde liegen, die Zusammensetzung des in den Abwasserbehandlungsanlagen behandelten Abwassers vergleichbar ist, eine verbindliche Regelung zwischen den Klärschlammerzeugern über die weitere Verwendung ihrer Klärschlämme vorliegt; eine Kopie der Regelung ist der zuständigen Behörde auf deren Verlangen vorzulegen und die Grenzwerte nach § 8 eingehalten werden.
+5. eine Vermischung von Klärschlämmen aus Abwasserbehandlungsanlagen unterschiedlicher Klärschlammerzeuger ist abweichend von § 15 Absatz 3 zulässig, wenn
+
+a) die Abwasserbehandlungsanlagen im Zuständigkeitsbereich einer für den Vollzug der Verordnung zuständigen Behörde liegen,
+
+b) die Zusammensetzung des in den Abwasserbehandlungsanlagen behandelten Abwassers vergleichbar ist,
+
+c) eine verbindliche Regelung zwischen den Klärschlammerzeugern über die weitere Verwendung ihrer Klärschlämme vorliegt; eine Kopie der Regelung ist der zuständigen Behörde auf deren Verlangen vorzulegen und
+
+d) die Grenzwerte nach § 8 eingehalten werden.
 
 (2) Absatz 1 ist nur anzuwenden, wenn der Qualitätszeichennehmer von der zuständigen Behörde auf der Grundlage des Nachweises der Berechtigung zur Führung des Qualitätszeichens und der Prüfbescheinigung des Trägers der Qualitätssicherung als Nachweis der regelmäßigen Qualitätssicherung nach § 29 Absatz 2 auf Antrag vom Regelverfahren befreit ist. Eine Befreiung kann in begründeten Fällen auch nur von einzelnen Pflichten erteilt werden. Die zuständige Behörde kann im Einzelfall die Vorlage aller, die Qualitätssicherung und die landwirtschaftliche Verwertung betreffenden Unterlagen der Klärschlammerzeuger, Gemischhersteller, Komposthersteller oder des Trägers der Qualitätssicherung verlangen sowie die Befreiung jederzeit widerrufen.
 
@@ -634,9 +687,21 @@ Eine regelmäßige Qualitätssicherung im Sinne von § 12 Absatz 1 des Kreislauf
 
 2. die insgesamt in einer Abwasserbehandlungsanlage erzeugte Klärschlammmenge in Tonnen Trockenmasse,
 
-3. die Klärschlammmenge in Tonnen Trockenmasse, die nach den Teilen 2 und 3 dieser Verordnung zur Verwertung auf oder in landwirtschaftlich genutzten Böden auf- oder eingebracht wurde, angegeben als a)Klärschlammmenge, ohne die in Klärschlammgemischen und Klärschlammkomposten nach den Buchstaben b und c eingesetzte Klärschlammmenge,b)Menge an Klärschlammgemischen, mit Angabe der zur Gemischherstellung eingesetzten Klärschlammmenge, undc)Menge an Klärschlammkomposten, mit Angabe der zur Kompostherstellung eingesetzten Klärschlammmenge, Klärschlammmenge, ohne die in Klärschlammgemischen und Klärschlammkomposten nach den Buchstaben b und c eingesetzte Klärschlammmenge, Menge an Klärschlammgemischen, mit Angabe der zur Gemischherstellung eingesetzten Klärschlammmenge, und Menge an Klärschlammkomposten, mit Angabe der zur Kompostherstellung eingesetzten Klärschlammmenge,
+3. die Klärschlammmenge in Tonnen Trockenmasse, die nach den Teilen 2 und 3 dieser Verordnung zur Verwertung auf oder in landwirtschaftlich genutzten Böden auf- oder eingebracht wurde, angegeben als
 
-4. Klärschlammmenge in Tonnen Trockenmasse, die nach den Teilen 2 und 3 dieser Verordnung zur Verwertung auf oder in Böden bei Maßnahmen des Landschaftsbaus auf- oder eingebracht wurde, angegeben als a)Klärschlammmenge, ohne die in Klärschlammgemischen und Klärschlammkomposten nach den Buchstaben b und c eingesetzte Klärschlammmenge,b)Menge an Klärschlammgemischen, mit Angabe der zur Gemischherstellung eingesetzten Klärschlammmenge, undc)Menge an Klärschlammkomposten, mit Angabe der zur Kompostherstellung eingesetzten Klärschlammmenge, Klärschlammmenge, ohne die in Klärschlammgemischen und Klärschlammkomposten nach den Buchstaben b und c eingesetzte Klärschlammmenge, Menge an Klärschlammgemischen, mit Angabe der zur Gemischherstellung eingesetzten Klärschlammmenge, und Menge an Klärschlammkomposten, mit Angabe der zur Kompostherstellung eingesetzten Klärschlammmenge,
+a) Klärschlammmenge, ohne die in Klärschlammgemischen und Klärschlammkomposten nach den Buchstaben b und c eingesetzte Klärschlammmenge,
+
+b) Menge an Klärschlammgemischen, mit Angabe der zur Gemischherstellung eingesetzten Klärschlammmenge, und
+
+c) Menge an Klärschlammkomposten, mit Angabe der zur Kompostherstellung eingesetzten Klärschlammmenge,
+
+4. Klärschlammmenge in Tonnen Trockenmasse, die nach den Teilen 2 und 3 dieser Verordnung zur Verwertung auf oder in Böden bei Maßnahmen des Landschaftsbaus auf- oder eingebracht wurde, angegeben als
+
+a) Klärschlammmenge, ohne die in Klärschlammgemischen und Klärschlammkomposten nach den Buchstaben b und c eingesetzte Klärschlammmenge,
+
+b) Menge an Klärschlammgemischen, mit Angabe der zur Gemischherstellung eingesetzten Klärschlammmenge, und
+
+c) Menge an Klärschlammkomposten, mit Angabe der zur Kompostherstellung eingesetzten Klärschlammmenge,
 
 5. Klärschlammmenge in Tonnen Trockenmasse, die einer Qualitätssicherung nach Teil 3 dieser Verordnung unterzogen wurde,
 
@@ -732,35 +797,217 @@ Die zuständige Behörde hat jährlich einen Auf- oder Einbringungsplan über de
 
 Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. April 1992 (BGBl. I S. 912), die zuletzt durch Artikel 74 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, als Untersuchungsstelle bestimmt worden ist, gilt als unabhängige Untersuchungsstelle nach § 33 Absatz 2 Satz 1 fort. Soweit § 33 Anforderungen enthält, die über die Anforderungen der bisherigen landesrechtlichen Vorschriften hinausgehen, sind diese Anforderungen ab dem 1. April 2018 zu erfüllen. Wurde die Bestimmung nach Satz 1 befristet und endet diese Befristung vor dem 1. April 2018, so gilt sie bis zum 1. April 2018 als Notifizierung im Sinne des § 33 fort.
 
-### Anlage 1 — (zu § 8 Absatz 1)
+### Anlage 1 — (zu § 8 Absatz 1) Zusätzliche Grenzwerte für im Klärschlamm, Klärschlammgemisch und Klärschlammkompost enthaltene Schadstoffe
 
-### Anlage 2 — (zu § 32 Absatz 2 und 3)
+(Fundstelle: BGBl. I 2017, 3483)
+
+Neben den Grenzwerten nach Anlage 2 Tabelle 1.4 Spalte 4 der Düngemittelverordnung und dem Höchstgehalt für Kupfer nach Anlage 1 Abschnitt 4.1 Nummer 4.1.1 Spalte 6 Absatz 2 der Düngemittelverordnung sind nach § 8 Absatz 1 Satz 1 folgende zusätzliche Grenzwerte einzuhalten:
+
+| Nr. | Stoffbezeichnung | Grenzwert (in Milligramm je Kilogramm Klärschlamm Trockenmasse) |
+| --- | --- | --- |
+| 1 | Zink | 4 000 |
+| 2 | Summe organischer Halogenverbindungen als adsorbierte organisch gebundene Halogene (AOX) | 400 |
+| 3 | Benzo(a)pyren (B(a)P) | 1 |
+| 4 | Polychlorierte Biphenyle (PCB), jeweils für die Kongenere 28, 52, 101, 138, 153, 180 | 0,1 |
+
+### Anlage 2 — (zu § 32 Absatz 2 und 3) Probenuntersuchung
+
+(Fundstelle: BGBl. I 2017, 3484 - 3490)
 
 1. Bodenproben
 
-1.1 Probennahme Für die Probennahme aus einem Boden ist der Zeitraum nach der Ernte bis zur nächsten Klärschlammaufbringung zu wählen. Von jedem einheitlich bewirtschafteten Boden, z. B. Schlag, ist bei der Größe bis zu einem Hektar mindestens eine Mischprobe zu ziehen. Auf größeren Flächen sind Proben aus Teilen von circa einem Hektar, bei einheitlicher Bodenbeschaffenheit und gleicher Bewirtschaftung aus Teilen bis zu drei Hektar, eine Mischprobe entsprechend den Beprobungstiefen zu nehmen. Die Probennahme erfolgt nach den Regeln der Probennahme auf landwirtschaftlich genutzten Böden nach DIN ISO 10381-1 „Bodenbeschaffenheit – Probenahme – Teil 1: Anleitung zur Aufstellung von Probenahmeprogrammen“, Ausgabe August 2003, DIN ISO 10381-4 „Bodenbeschaffenheit – Probenahme – Teil 4: Anleitung für das Vorgehen bei der Untersuchung von natürlichen, naturnahen und Kulturstandorten“, Ausgabe April 2004. Für eine Mischprobe sollen 15 bis 25 Einzeleinstiche je Teilfläche jeweils bis zur Bearbeitungstiefe genommen werden. Die Einstiche sind gleichmäßig über die Fläche zu verteilen. Für die Eignung von Geräten zur Probennahme ist DIN ISO 10381-2 „Bodenbeschaffenheit – Probenahme – Teil 2: Anleitung für Probenahmeverfahren“, Ausgabe August 2003, maßgebend. Für die Auswahl von Probengefäßen sowie für Probenkonservierung, -transport und -lagerung ist die DIN ISO 10381-1 „Bodenbeschaffenheit – Probenahme – Teil 1: Anleitung zur Aufstellung von Probenahmeprogrammen“, Ausgabe August 2003, zu beachten. Der Transport der Bodenproben für die Untersuchung auf die Gehalte an organischen Schadstoffen sowie die Lagerung dieser Proben erfolgt nach DIN 19747 „Untersuchung von Feststoffen – Probenvorbehandlung, -vorbereitung und -aufarbeitung für chemische, biologische und physikalische Untersuchungen“, Ausgabe Juli 2009.
+1.1 Probennahme
 
-1.2 Probenvorbereitung Die Probenvorbereitung einschließlich der Trocknung des Probenmaterials hat nach DIN 19747 „Untersuchung von Feststoffen – Probenvorbehandlung, -vorbereitung und -aufarbeitung für chemische, biologische und physikalische Untersuchungen“, Ausgabe Juli 2009, zu erfolgen. Die Mischproben werden durch Siebung über ein Sieb mit einer Maschenweite von 2 Millimetern in einen Grob- und einen Feinanteil aufgeteilt. Der Feinanteil ist zu homogenisieren und für die Untersuchung methodenspezifisch zu zerkleinern und zu untersuchen. Bestehen Anhaltspunkte für einen erhöhten Schadstoffgehalt der Fraktion von mehr als 2 Millimetern, ist diese Fraktion nach Vorzerkleinerung und Homogenisierung ebenfalls zu untersuchen.
+Für die Probennahme aus einem Boden ist der Zeitraum nach der Ernte bis zur nächsten Klärschlammaufbringung zu wählen.
 
-1.3 Probenanalyse Die Bestimmung des pH-Werts und von Phosphat sowie von Cadmium, Chrom, Kupfer, Nickel, Blei, Zink, Quecksilber, polychlorierte Biphenyle und Benzo(a)pyren in Böden und Bodenmaterial ist nach den in der Tabelle 1 aufgeführten Analysemethoden auszuführen. Dabei sind hinsichtlich Mittelwertbildung und der Nachweis- und Bestimmungsgrenzen die Regelungen nach Nummer 2.3 zu beachten. Gleichwertige Analysemethoden nach dem Stand der Technik sind mit Zustimmung der zuständigen Behörde zulässig. Soweit weitere, in Tabelle 1 nicht genannte Parameter zu untersuchen sind, legt die zuständige Behörde die Analysemethode fest. Der Nachweis, dass die geforderten Analysen ordnungsgemäß durchgeführt wurden, ist durch die vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller beauftragte Untersuchungsstelle zu erbringen und vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller vorzulegen. Die Schadstoffgehalte sind auf die Trockenmasse, die bei 105 Grad Celsius gewonnen wurde, zu beziehen. Sie müssen in der gleichen Einheit wie die entsprechenden Prüf-, Maßnahmen- und Vorsorgewerte in Anlage 1 angegeben werden.Tabelle 1Analysemethoden für BödenParameterAnalysemethode(n)pH-WertDIN EN 15933 Schlamm, behandelter Bioabfall und Boden – Bestimmung des pH-Werts, Ausgabe November 2012TrockenrückstandDIN EN 15934 Schlamm, behandelter Bioabfall, Boden und Abfall – Berechnung des Trockenmassenanteils nach Bestimmung des Trockenrückstands oder des Wassergehalts, Ausgabe November 2012PhosphatVDLUFA-Methodenbuch, Band I, Methode A 6.2.1.1 Bestimmung von Phosphor und Kalium im Calcium-Acetat-Lactat-Auszug, 6. Teillfg. 2012 VDLUFA-Methodenbuch, Band I, Methode A 6.2.1.2 Bestimmung von Phosphor und Kalium im Doppellactat(DL)-Auszug, GrundwerkDIN EN ISO 10304-1 Wasserbeschaffenheit – Bestimmung von gelösten Anionen mittels Flüssigkeits-Ionenchromatographie – Teil 1: Bestimmung von Bromid, Chlorid, Fluorid, Nitrat, Nitrit, Phosphat und Sulfat (ISO 10304-1:2007), Ausgabe Juli 2009Extraktion von Blei (Pb), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Nickel (Ni), Zink (Zn)DIN EN 16174 Schlamm, behandelter Bioabfall und Boden – Aufschluss von mit Königswasser löslichen Anteilen von Elementen, Ausgabe November 2012Blei (Pb), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Nickel (Ni), Zink (Zn)DIN ISO 11047 Bodenbeschaffenheit – Bestimmung von Cadmium, Chrom, Cobalt, Kupfer, Blei, Mangan, Nickel und Zink im Königswasserextrakt – Flammen- und elektrothermisches atomabsorptionsspektrometrisches Verfahren, Ausgabe Mai 2003DIN ISO 22036 Bodenbeschaffenheit – Bestimmung von Spurenelementen in Bodenextrakten mittels Atomemissionsspektrometrie mit induktiv gekoppeltem Plasma (ICP-AES), Ausgabe Juni 2009DIN EN ISO 17294-2 Wasserbeschaffenheit – Anwendung der induktiv gekoppelten Plasma-Massenspektrometrie (ICP-MS) – Teil 2: Bestimmung von ausgewählten Elementen einschließlich Uran-Isotope, Ausgabe Januar 2017DIN EN 16170 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels optischer Emissionsspektrometrie mit induktiv gekoppeltem Plasma (ICP-OES), Ausgabe Januar 2017DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017Quecksilber (Hg)DIN ISO 16772 Bodenbeschaffenheit – Bestimmung von Quecksilber in Königswasserextrakten von Boden durch Kaltdampf-Atomabsorptionsspektrometrie oder Kaltdampf-Atomfluoreszenzspektrometrie, Ausgabe Juni 2005DIN EN 16175-1 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 1: Kaltdampf-Atomabsorptionsspektrometrie (CV-AAS), Ausgabe Dezember 2016DIN EN 16175-2 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 2: Kaltdampf-Atomfluoreszenzspektrometrie (CV-AFS), Ausgabe Dezember 2016DIN EN 12846 Bestimmung von Quecksilber – Verfahren mittels Atomabsorptionsspektrometrie (AAS) mit und ohne Anreicherung, Ausgabe August 2012DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017Polychlorierte Biphenyle (PCB) (PCB-Kongenere 28, 52, 101, 138, 153, 180 nach Ballschmiter)DIN ISO 10382 Bodenbeschaffenheit – Bestimmung von Organochlorpestiziden und polychlorierten Biphenylen – Gaschromatographisches Verfahren mit Elektroneneinfang-Detektor, Ausgabe Mai 2003DIN EN 16167 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polychlorierten Biphenylen (PCB) mittels Gaschromatographie mit massenspektrometrischer Detektion (GC-MS) und Gaschromatographie mit Elektroneneinfangdetektion (GC-ECD), Ausgabe November 2012Benzo(a)pyren (B(a)P)DIN ISO 18287 Bodenbeschaffenheit – Bestimmung der polycyclischen aromatischen Kohlenwasserstoffe (PAK) – Gaschromatographisches Verfahren mit Nachweis durch Massenspektrometrie (GC-MS), Ausgabe Mai 2006DIN CEN TS 16181; DIN SPEC 91243 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) – mittels Gaschromatographie (GC) und Hochleistungs-Flüssigkeitschromatographie (HPLC), Ausgabe Dezember 2013DIN 38414-23 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 23: Bestimmung von 15 polycyclischen aromatischen Kohlenwasserstoffen (PAK) durch Hochleistungs-Flüssigkeitschromatographie (HPLC) und Fluoreszenzdetektion (S 23), Ausgabe Februar 2002
+Von jedem einheitlich bewirtschafteten Boden, z. B. Schlag, ist bei der Größe bis zu einem Hektar mindestens eine Mischprobe zu ziehen. Auf größeren Flächen sind Proben aus Teilen von circa einem Hektar, bei einheitlicher Bodenbeschaffenheit und gleicher Bewirtschaftung aus Teilen bis zu drei Hektar, eine Mischprobe entsprechend den Beprobungstiefen zu nehmen. Die Probennahme erfolgt nach den Regeln der Probennahme auf landwirtschaftlich genutzten Böden nach DIN ISO 10381-1 „Bodenbeschaffenheit – Probenahme – Teil 1: Anleitung zur Aufstellung von Probenahmeprogrammen“, Ausgabe August 2003, DIN ISO 10381-4 „Bodenbeschaffenheit – Probenahme – Teil 4: Anleitung für das Vorgehen bei der Untersuchung von natürlichen, naturnahen und Kulturstandorten“, Ausgabe April 2004. Für eine Mischprobe sollen 15 bis 25 Einzeleinstiche je Teilfläche jeweils bis zur Bearbeitungstiefe genommen werden. Die Einstiche sind gleichmäßig über die Fläche zu verteilen.
+
+Für die Eignung von Geräten zur Probennahme ist DIN ISO 10381-2 „Bodenbeschaffenheit – Probenahme – Teil 2: Anleitung für Probenahmeverfahren“, Ausgabe August 2003, maßgebend. Für die Auswahl von Probengefäßen sowie für Probenkonservierung, -transport und -lagerung ist die DIN ISO 10381-1 „Bodenbeschaffenheit – Probenahme – Teil 1: Anleitung zur Aufstellung von Probenahmeprogrammen“, Ausgabe August 2003, zu beachten. Der Transport der Bodenproben für die Untersuchung auf die Gehalte an organischen Schadstoffen sowie die Lagerung dieser Proben erfolgt nach DIN 19747 „Untersuchung von Feststoffen – Probenvorbehandlung, -vorbereitung und -aufarbeitung für chemische, biologische und physikalische Untersuchungen“, Ausgabe Juli 2009.
+
+1.2 Probenvorbereitung
+
+Die Probenvorbereitung einschließlich der Trocknung des Probenmaterials hat nach DIN 19747 „Untersuchung von Feststoffen – Probenvorbehandlung, -vorbereitung und -aufarbeitung für chemische, biologische und physikalische Untersuchungen“, Ausgabe Juli 2009, zu erfolgen. Die Mischproben werden durch Siebung über ein Sieb mit einer Maschenweite von 2 Millimetern in einen Grob- und einen Feinanteil aufgeteilt. Der Feinanteil ist zu homogenisieren und für die Untersuchung methodenspezifisch zu zerkleinern und zu untersuchen. Bestehen Anhaltspunkte für einen erhöhten Schadstoffgehalt der Fraktion von mehr als 2 Millimetern, ist diese Fraktion nach Vorzerkleinerung und Homogenisierung ebenfalls zu untersuchen.
+
+1.3 Probenanalyse
+
+Die Bestimmung des pH-Werts und von Phosphat sowie von Cadmium, Chrom, Kupfer, Nickel, Blei, Zink, Quecksilber, polychlorierte Biphenyle und Benzo(a)pyren in Böden und Bodenmaterial ist nach den in der Tabelle 1 aufgeführten Analysemethoden auszuführen.
+
+Dabei sind hinsichtlich Mittelwertbildung und der Nachweis- und Bestimmungsgrenzen die Regelungen nach Nummer 2.3 zu beachten.
+
+Gleichwertige Analysemethoden nach dem Stand der Technik sind mit Zustimmung der zuständigen Behörde zulässig. Soweit weitere, in Tabelle 1 nicht genannte Parameter zu untersuchen sind, legt die zuständige Behörde die Analysemethode fest.
+
+Der Nachweis, dass die geforderten Analysen ordnungsgemäß durchgeführt wurden, ist durch die vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller beauftragte Untersuchungsstelle zu erbringen und vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller vorzulegen.
+
+Die Schadstoffgehalte sind auf die Trockenmasse, die bei 105 Grad Celsius gewonnen wurde, zu beziehen. Sie müssen in der gleichen Einheit wie die entsprechenden Prüf-, Maßnahmen- und Vorsorgewerte in Anlage 1 angegeben werden.
+
+Tabelle 1 Analysemethoden für Böden
+
+| Parameter | Analysemethode(n) |
+| --- | --- |
+| pH-Wert | DIN EN 15933 Schlamm, behandelter Bioabfall und Boden – Bestimmung des pH-Werts, Ausgabe November 2012 |
+| Trockenrückstand | DIN EN 15934 Schlamm, behandelter Bioabfall, Boden und Abfall – Berechnung des Trockenmassenanteils nach Bestimmung des Trockenrückstands oder des Wassergehalts, Ausgabe November 2012 |
+| Phosphat | VDLUFA-Methodenbuch, Band I, Methode A 6.2.1.1 Bestimmung von Phosphor und Kalium im Calcium-Acetat-Lactat-Auszug, 6. Teillfg. 2012 VDLUFA-Methodenbuch, Band I, Methode A 6.2.1.2 Bestimmung von Phosphor und Kalium im Doppellactat(DL)-Auszug, Grundwerk |
+| DIN EN ISO 10304-1 Wasserbeschaffenheit – Bestimmung von gelösten Anionen mittels Flüssigkeits-Ionenchromatographie – Teil 1: Bestimmung von Bromid, Chlorid, Fluorid, Nitrat, Nitrit, Phosphat und Sulfat (ISO 10304-1:2007), Ausgabe Juli 2009 |  |
+| Extraktion von Blei (Pb), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Nickel (Ni), Zink (Zn) | DIN EN 16174 Schlamm, behandelter Bioabfall und Boden – Aufschluss von mit Königswasser löslichen Anteilen von Elementen, Ausgabe November 2012 |
+| Blei (Pb), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Nickel (Ni), Zink (Zn) | DIN ISO 11047 Bodenbeschaffenheit – Bestimmung von Cadmium, Chrom, Cobalt, Kupfer, Blei, Mangan, Nickel und Zink im Königswasserextrakt – Flammen- und elektrothermisches atomabsorptionsspektrometrisches Verfahren, Ausgabe Mai 2003 |
+| DIN ISO 22036 Bodenbeschaffenheit – Bestimmung von Spurenelementen in Bodenextrakten mittels Atomemissionsspektrometrie mit induktiv gekoppeltem Plasma (ICP-AES), Ausgabe Juni 2009 |  |
+| DIN EN ISO 17294-2 Wasserbeschaffenheit – Anwendung der induktiv gekoppelten Plasma-Massenspektrometrie (ICP-MS) – Teil 2: Bestimmung von ausgewählten Elementen einschließlich Uran-Isotope, Ausgabe Januar 2017 |  |
+| DIN EN 16170 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels optischer Emissionsspektrometrie mit induktiv gekoppeltem Plasma (ICP-OES), Ausgabe Januar 2017 |  |
+| DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017 |  |
+| Quecksilber (Hg) | DIN ISO 16772 Bodenbeschaffenheit – Bestimmung von Quecksilber in Königswasserextrakten von Boden durch Kaltdampf-Atomabsorptionsspektrometrie oder Kaltdampf-Atomfluoreszenzspektrometrie, Ausgabe Juni 2005 |
+| DIN EN 16175-1 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 1: Kaltdampf-Atomabsorptionsspektrometrie (CV-AAS), Ausgabe Dezember 2016 |  |
+| DIN EN 16175-2 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 2: Kaltdampf-Atomfluoreszenzspektrometrie (CV-AFS), Ausgabe Dezember 2016 |  |
+| DIN EN 12846 Bestimmung von Quecksilber – Verfahren mittels Atomabsorptionsspektrometrie (AAS) mit und ohne Anreicherung, Ausgabe August 2012 |  |
+| DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017 |  |
+| Polychlorierte Biphenyle (PCB) (PCB-Kongenere 28, 52, 101, 138, 153, 180 nach Ballschmiter) | DIN ISO 10382 Bodenbeschaffenheit – Bestimmung von Organochlorpestiziden und polychlorierten Biphenylen – Gaschromatographisches Verfahren mit Elektroneneinfang-Detektor, Ausgabe Mai 2003 |
+| DIN EN 16167 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polychlorierten Biphenylen (PCB) mittels Gaschromatographie mit massenspektrometrischer Detektion (GC-MS) und Gaschromatographie mit Elektroneneinfangdetektion (GC-ECD), Ausgabe November 2012 |  |
+| Benzo(a)pyren (B(a)P) | DIN ISO 18287 Bodenbeschaffenheit – Bestimmung der polycyclischen aromatischen Kohlenwasserstoffe (PAK) – Gaschromatographisches Verfahren mit Nachweis durch Massenspektrometrie (GC-MS), Ausgabe Mai 2006 |
+| DIN CEN TS 16181; DIN SPEC 91243 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) – mittels Gaschromatographie (GC) und Hochleistungs-Flüssigkeitschromatographie (HPLC), Ausgabe Dezember 2013 |  |
+| DIN 38414-23 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 23: Bestimmung von 15 polycyclischen aromatischen Kohlenwasserstoffen (PAK) durch Hochleistungs-Flüssigkeitschromatographie (HPLC) und Fluoreszenzdetektion (S 23), Ausgabe Februar 2002 |  |
 
 2. Klärschlammproben
 
-2.1 Probennahme Die Probennahme aus einem Klärschlamm ist nach DIN EN ISO 5667-13 „Wasserbeschaffenheit – Probenahme – Teil 13: Anleitung zur Probenahme von Schlämmen“, Ausgabe August 2011, durchzuführen. Die Probennahme aus einem Klärschlammgemisch und Klärschlammkompost hat nach DIN 19698-1 „Untersuchung von Feststoffen – Probenahme von festen und stichfesten Materialien – Teil 1: Anleitung für die segmentorientierte Entnahme von Proben aus Haufwerken“, Ausgabe Mai 2014, zu erfolgen.
+2.1 Probennahme
 
-2.2 Probenvorbereitung Die Probenvorbereitung ist nach DIN 19747 „Untersuchung von Feststoffen – Probenvorbehandlung, -vorbereitung und -aufarbeitung für chemische, biologische und physikalische Untersuchungen“, Ausgabe Juli 2009, durchzuführen. Die zu analysierende Probe ist unmittelbar vor der Entnahme einer Teilprobe zu mischen. Wenn die Gefahr einer Entmischung besteht, ist die Teilprobe während des Mischens zu entnehmen. Für jeden Analyseparameter, der aus der Trockenmasse zu bestimmen ist, ist eine Teilprobe zu entnehmen, die mindestens ausreicht, um vier parallele Analysen durchführen zu können. Die Gefriertrocknung einer zu analysierenden Probe ist so durchzuführen, dass Verdampfungsverluste bei den zu analysierenden Stoffen vermieden werden. Insbesondere ist darauf zu achten, dass die Probe während der Gefriertrocknung nicht antaut.
+Die Probennahme aus einem Klärschlamm ist nach DIN EN ISO 5667-13 „Wasserbeschaffenheit – Probenahme – Teil 13: Anleitung zur Probenahme von Schlämmen“, Ausgabe August 2011, durchzuführen. Die Probennahme aus einem Klärschlammgemisch und Klärschlammkompost hat nach DIN 19698-1 „Untersuchung von Feststoffen – Probenahme von festen und stichfesten Materialien – Teil 1: Anleitung für die segmentorientierte Entnahme von Proben aus Haufwerken“, Ausgabe Mai 2014, zu erfolgen.
 
-2.3 Probenanalyse Beim Arbeiten mit frischen und gefriergetrockneten Proben sind die üblichen Sicherheitsregeln für das Arbeiten in mikrobiologischen Laboratorien, insbesondere nach der Verordnung über Sicherheit und Gesundheitsschutz bei Tätigkeiten mit biologischen Arbeitsstoffen (Biostoffverordnung – BioStoffV), einzuhalten. Gegebenenfalls kann eine Teilmenge der frischen oder gefriergetrockneten Probe für die entsprechenden Analysen sterilisiert werden (z. B. durch 20-minütiges Erhitzen der Probe bei 121 Grad Celsius im Autoklaven). Es ist jedoch zu gewährleisten, dass durch die Sterilisation die Analyseergebnisse in keinem Fall beeinflusst werden. Für jeden Untersuchungsparameter sind mindestens zwei parallele Untersuchungen durchzuführen; als Ergebnis ist das arithmetische Mittel der beiden Einzelwerte anzugeben. Die Mittelwertbildung ist jedoch nur zulässig, wenn die Differenz zwischen den beiden Einzelwerten die methodenübliche Wiederholbarkeit nicht überschreitet. Im Falle einer derartigen Überschreitung muss geprüft werden, welche Ursachen der überhöhten Differenz zugrunde liegen können und es muss eine dritte Analyse durchgeführt werden. Sofern die Prüfung keine eindeutigen Ursachen erbracht hat, ist als Endergebnis der mittlere der drei der Größe nach geordneten Einzelwerte (Median) anzugeben. Zur Ermittlung der Werte ist insbesondere die DIN ISO 5725 „Genauigkeit (Richtigkeit und Präzision) von Messverfahren und Messergebnissen“ mit folgenden Teilen zu beachten: –DIN ISO 5725-1 „Allgemeine Grundlagen und Begriffe“, berichtigte Ausgabe September 1998,–DIN ISO 5725-2 „Grundlegende Methode für Ermittlung der Wiederhol- und Vergleichpräzision eines vereinheitlichten Messverfahrens“, Ausgabe Dezember 2002,–DIN ISO 5725-3 „Präzisionsmaße eines vereinheitlichten Messverfahrens unter Zwischenbedingungen“, Ausgabe Februar 2003,–DIN ISO 5725-4 „Grundlegende Methoden für die Ermittlung der Richtigkeit eines vereinheitlichten Messverfahrens“, Ausgabe Januar 2003,–DIN ISO 5725-5 „Alternative Methoden für die Ermittlung der Präzision eines vereinheitlichten Messverfahrens“, Ausgabe November 2002. DIN ISO 5725-1 „Allgemeine Grundlagen und Begriffe“, berichtigte Ausgabe September 1998, DIN ISO 5725-2 „Grundlegende Methode für Ermittlung der Wiederhol- und Vergleichpräzision eines vereinheitlichten Messverfahrens“, Ausgabe Dezember 2002, DIN ISO 5725-3 „Präzisionsmaße eines vereinheitlichten Messverfahrens unter Zwischenbedingungen“, Ausgabe Februar 2003, DIN ISO 5725-4 „Grundlegende Methoden für die Ermittlung der Richtigkeit eines vereinheitlichten Messverfahrens“, Ausgabe Januar 2003, DIN ISO 5725-5 „Alternative Methoden für die Ermittlung der Präzision eines vereinheitlichten Messverfahrens“, Ausgabe November 2002. Für die Bestimmung des pH-Werts, des Trockenrückstands, des Glühverlusts, der Nährstoffe, der basisch wirksamen Bestandteile, der Schwermetalle und der organischen Schadstoffe ist eine der in Tabelle 2 aufgeführten Untersuchungsmethoden anzuwenden. Dabei muss die Bestimmungsgrenze eines gewählten Analyseverfahrens um mindestens einen Faktor von drei kleiner sein als der Grenzwert des entsprechenden Parameters. Die Ermittlung der Nachweis- und Bestimmungsgrenze erfolgt nach DIN 38402-60 „Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Allgemeine Angaben (Gruppe A) – Teil 60: Analytische Qualitätssicherung für die chemische und physikalisch-chemische Wasseruntersuchung (A 60)“, Ausgabe Dezember 2013. Gleichwertige Analysemethoden nach dem Stand der Technik sind mit Zustimmung der zuständigen Behörde zulässig. Untersuchungen nach § 32 Absatz 4 werden als gleichwertig anerkannt und sind auch ohne Zustimmung der zuständigen Behörde zulässig. Soweit weitere, in Tabelle 2 nicht genannte Parameter zu analysieren sind, legt die zuständige Behörde die Analysemethode fest. Der Nachweis, dass die geforderten Analysen ordnungsgemäß durchgeführt wurden, ist durch die vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller beauftragte Untersuchungsstelle zu erbringen und vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller vorzulegen. Zur Berechnung der 2,3,7,8-TCDD-Toxizitätsäquivalente (TEQ) werden die jeweiligen Massenkonzentrationen mit den Toxizitätsäquivalentfaktoren aus Tabelle 3 multipliziert und die Produkte addiert. Bei der Addition bleiben Einzelstoffkonzentrationen unterhalb der analytischen Nachweisgrenze unberücksichtigt; Einzelstoffkonzentrationen, die oberhalb der Nachweisgrenze, aber unterhalb der Bestimmungsgrenze liegen, gehen mit der Hälfte des Werts der Bestimmungsgrenze in die Addition ein.Tabelle 2Analysemethoden für Klärschlamm, Klärschlammgemisch und KlärschlammkompostParameterAnalysemethode(n)pH-WertDIN EN 15933 Schlamm, behandelter Bioabfall und Boden – Bestimmung des pH-Werts, Deutsche Fassung EN 15933, Ausgabe November 2012TrockenrückstandDIN EN 15934 Schlamm, behandelter Bioabfall, Boden und Abfall – Berechnung des Trockenmassenanteils nach Bestimmung des Trockenrückstands oder des Wassergehalts, Ausgabe November 2012Glühverlust (organische Substanz)DIN EN 15935 Schlamm, behandelter Bioabfall, Boden und Abfall – Bestimmung des Glühverlusts, Ausgabe November 2012Gesamt-Stickstoff (N)DIN EN 13342 Charakterisierung von Schlämmen – Bestimmung des Stickstoffs nach Kjeldahl, Ausgabe Januar 2001DIN EN 16169 Schlamm, behandelter Bioabfall und Boden – Bestimmung des Kjeldahl-Stickstoffs, Ausgabe November 2012Ammonium-StickstoffDIN 38406-5 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung; Kationen (Gruppe E); Bestimmung des Ammonium-Stickstoffs (E 5), Ausgabe Oktober 1983Basisch wirksame BestandteileVDLUFA-Methodenhandbuch, Band II.2, Methode 4.5.1 Bestimmung von basisch wirksamen Bestandteilen in Hüttenkalk, Konverterkalk, Kalkdüngern aus […] sowie organischen und organisch-mineralischen DüngemittelnExtraktion von Arsen (As), Blei (Pb), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Nickel (Ni), Phosphor (P), Quecksilber (Hg), Zink (Zn)DIN EN 13346 Charakterisierung von Schlämmen – Bestimmung von Spurenelementen und Phosphor – Extraktionsverfahren mit Königswasser, Extraktion nach Verfahren A, Ausgabe April 2001DIN EN 16174 Schlamm, behandelter Bioabfall und Boden – Aufschluss von mit Königswasser löslichen Anteilen von Elementen, Ausgabe November 2012Arsen (As), Blei (Pb), Cadmium (Cd), Chrom (Cr), Eisen (Fe), Kupfer (Cu), Nickel (Ni), Thallium (Tl), Zink (Zn)DIN ISO 11047 Bodenbeschaffenheit – Bestimmung von Cadmium, Chrom, Kobalt, Kupfer, Blei, Mangan, Nickel und Zink im Königswasserextrakt – Flammen- und elektrothermisches atomabsorptionsspektrometrisches Verfahren, Ausgabe Mai 2003DIN EN ISO 11885 Wasserbeschaffenheit – Bestimmung von 33 Elementen durch induktiv gekoppelte Plasma-Atom-Emissionsspektrometrie, Ausgabe September 2009DIN EN ISO 17294-2 Wasserbeschaffenheit – Anwendung der induktiv gekoppelten Plasma-Massenspektrometrie (ICP-MS) – Teil 2: Bestimmung von ausgewählten Elementen einschließlich Uran-Isotope, Ausgabe Januar 2017DIN 38406-26 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Kationen (Gruppe E) – Teil 26: Bestimmung von Thallium mittels Atomabsorptionsspektrometrie (AAS) im Graphitrohrofen (E 26), Ausgabe Juli 1997DIN EN 16170 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels optischer Emissionsspektrometrie mit induktiv gekoppeltem Plasma (ICP-OES), Ausgabe Januar 2017DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017CEN/TS 16172; DIN SPEC 91258 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Graphitrohrofen-Atomabsorptionsspektrometrie (GF-AAS), Ausgabe April 2013Chrom(VI) (CrVI)DIN EN 16318 Düngemittel und Kalkdünger – Bestimmung von Chrom(VI) mit Photometrie (Verfahren A) und mit Ionenchromatographie mit spektrometrischer Detektion (Verfahren B), Ausgabe Juli 2016Quecksilber (Hg)DIN EN ISO 17852 Wasserbeschaffenheit – Bestimmung von Quecksilber – Verfahren mittels Atomfluoreszenzspektrometrie, Ausgabe April 2008DIN EN 16175-1 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 1: Kaltdampf-Atomabsorptionsspektrometrie (CV-AAS), Ausgabe Dezember 2016DIN EN 16175-2 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 2: Kaltdampf-Atomfluoreszenzspektrometrie (CV-AFS), Ausgabe Dezember 2016DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017Phosphor (P) (Umrechnung: Phosphor (P) = 2,291 für Phosphorpentoxid (P2O5))DIN EN ISO 6878 Wasserbeschaffenheit – Bestimmung von Phosphor – Photometrisches Verfahren mittels Ammoniummolybdat, Ausgabe September 2004DIN EN ISO 11885 Wasserbeschaffenheit – Bestimmung von ausgewählten Elementen durch induktiv gekoppelte Plasma-Atom-Emissionsspektrometrie, Ausgabe September 2009DIN EN ISO 17294-2 Wasserbeschaffenheit – Anwendung der induktiv gekoppelten Plasma-Massenspektrometrie (ICP-MS) – Teil 2: Bestimmung von ausgewählten Elementen einschließlich Uran-Isotope, Ausgabe Januar 2017DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017Adsorbierte organisch gebundene Halogene (AOX)DIN 38414-18 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung; Schlamm und Sedimente (Gruppe S); Bestimmung von adsorbierten, organisch gebundenen Halogenen (AOX) (S 18), Ausgabe November 1989DIN EN 16166 Schlamm, behandelter Bioabfall und Boden – Bestimmung von adsorbierbaren organisch gebundenen Halogenen (AOX), Ausgabe November 2012Benzo(a)pyren (B(a)P)DIN EN 15527 Charakterisierung von Abfällen – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) in Abfall mittels Gaschromatographie-Massenspektrometrie (GC/MS), Ausgabe September 2008DIN 38414-23 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 23: Bestimmung von 15 polycyclischen aromatischen Kohlenwasserstoffen (PAK) durch Hochleistungs-Flüssigkeitschromatographie (HPLC) und Fluoreszenzdetektion (S 23), Ausgabe Februar 2002DIN CEN/TS 16181; DIN SPEC 91243 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) mittels Gaschromatographie (GC) und Hochleistungs-Flüssigkeitschromatographie (HPLC), Ausgabe Dezember 2013Polychlorierte Biphenyle (PCB)DIN 38414-20 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 20: Bestimmung von 6 polychlorierten Biphenylen (PCB) (S 20), Ausgabe Januar 1996DIN EN 16167 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polychlorierten Biphenylen (PCB) mittels Gaschromatographie mit massenspektrometrischer Detektion (GC-MS) und Gaschromatographie mit Elektroneneinfangdetektion (GC-ECD), Ausgabe November 2012Polychlorierte Dibenzodioxine (PCDD) und -furane (PCDF) sowie dioxinähnliche polychlorierte Biphenyle (dl-PCB)DIN CEN/TS 16190; DIN SPEC 91267 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Dioxinen und Furanen sowie Dioxin vergleichbaren polychlorierten Biphenylen mittels Gaschromatographie und hochauflösender massenspektrometrischer Detektion (HR GC-MS), Ausgabe Mai 2012Polyfluorierte Verbindungen (PFC)DIN 38414-14 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 14: Bestimmung ausgewählter polyfluorierter Verbindungen (PFC) in Schlamm, Kompost und Boden – Verfahren mittels Hochleistungs-Flüssigkeitschromatographie und massenspektrometrischer Detektion (HPLC-MS/MS) (S 14), Ausgabe August 2011 Tabelle 32,3,7,8-TCDD-Toxizitätsäquivalentfaktoren (TEF – WHO 2005)KongenerTEF2,3,7,8-Tetra-CDD1,01,2,3,7,8-Penta-CDD1,01,2,3,4,7,8-Hexa-CDD0,11,2,3,6,7,8-Hexa-CDD0,11,2,3,7,8,9-Hexa-CDD0,11,2,3,4,6,7,8-Hepta-CDD0,011,2,3,4,6,7,8,9-Octa-CDD0,00032,3,7,8-Tetra-CDF0,11,2,3,7,8-Penta-CDF0,032,3,4,7,8-Penta-CDF0,31,2,3,4,7,8-Hexa-CDF0,11,2,3,6,7,8-Hexa-CDF0,11,2,3,7,8,9-Hexa-CDF0,12,3,4,6,7,8-Hexa-CDF0,11,2,3,4,6,7,8-Hepta-CDF0,011,2,3,4,7,8,9-Hepta-CDF0,011,2,3,4,6,7,8,9-Octa-CDF0,00033,3´,4,4´-TCB (77)0,00013,4,4´,5-TCB (81)0,00033,3´,4,4´,5-PeCB (126)0,13,3´,4,4´,5,5-HxCB (169)0,032,3,3´,4,4´-PeCB (105)0,000032,3,4,4´,5-PeCB (114)0,000032,3´,4,4´,5-PeCB (118)0,000032´,3,4,4´,5-PeCB (123)0,000032,3,3´,4,4´,5-HxCB (156)0,000032,3,3´,4,4´,5´-HxCB (157)0,000032,3´,4,4´,5´-HxCB (167)0,000032,3,3´,4,4´,5,5´-HpCB (189)0,00003
+2.2 Probenvorbereitung
 
-3. Zugänglichkeit von technischen Regelwerken Die in den Nummern 1 und 2 genannten Regelwerke sind in der Deutschen Nationalbibliothek in Leipzig archivmäßig gesichert niedergelegt und können wie folgt bezogen werden: a)die DIN-Normen über die Beuth-Verlag GmbH, Berlin und Köln,b)das Handbuch der landwirtschaftlichen Versuchs- und Untersuchungsmethodik (Methodenbuch), Band I – Die Untersuchung von Böden und Band II.2 – Die Untersuchung von Sekundärrohstoffdüngern, Kultursubstraten und Bodenhilfsstoffen, über den VDLUFA-Verlag in Darmstadt. die DIN-Normen über die Beuth-Verlag GmbH, Berlin und Köln, das Handbuch der landwirtschaftlichen Versuchs- und Untersuchungsmethodik (Methodenbuch), Band I – Die Untersuchung von Böden und Band II.2 – Die Untersuchung von Sekundärrohstoffdüngern, Kultursubstraten und Bodenhilfsstoffen, über den VDLUFA-Verlag in Darmstadt.
+Die Probenvorbereitung ist nach DIN 19747 „Untersuchung von Feststoffen – Probenvorbehandlung, -vorbereitung und -aufarbeitung für chemische, biologische und physikalische Untersuchungen“, Ausgabe Juli 2009, durchzuführen.
 
-### Anlage 3 — (zu § 16 Absatz 3, § 17 Absatz 1, 3 und 4 und § 18 Absatz 1, 3 und 4)
+Die zu analysierende Probe ist unmittelbar vor der Entnahme einer Teilprobe zu mischen. Wenn die Gefahr einer Entmischung besteht, ist die Teilprobe während des Mischens zu entnehmen.
+
+Für jeden Analyseparameter, der aus der Trockenmasse zu bestimmen ist, ist eine Teilprobe zu entnehmen, die mindestens ausreicht, um vier parallele Analysen durchführen zu können. Die Gefriertrocknung einer zu analysierenden Probe ist so durchzuführen, dass Verdampfungsverluste bei den zu analysierenden Stoffen vermieden werden. Insbesondere ist darauf zu achten, dass die Probe während der Gefriertrocknung nicht antaut.
+
+2.3 Probenanalyse
+
+Beim Arbeiten mit frischen und gefriergetrockneten Proben sind die üblichen Sicherheitsregeln für das Arbeiten in mikrobiologischen Laboratorien, insbesondere nach der Verordnung über Sicherheit und Gesundheitsschutz bei Tätigkeiten mit biologischen Arbeitsstoffen (Biostoffverordnung – BioStoffV), einzuhalten. Gegebenenfalls kann eine Teilmenge der frischen oder gefriergetrockneten Probe für die entsprechenden Analysen sterilisiert werden (z. B. durch 20-minütiges Erhitzen der Probe bei 121 Grad Celsius im Autoklaven). Es ist jedoch zu gewährleisten, dass durch die Sterilisation die Analyseergebnisse in keinem Fall beeinflusst werden.
+
+Für jeden Untersuchungsparameter sind mindestens zwei parallele Untersuchungen durchzuführen; als Ergebnis ist das arithmetische Mittel der beiden Einzelwerte anzugeben. Die Mittelwertbildung ist jedoch nur zulässig, wenn die Differenz zwischen den beiden Einzelwerten die methodenübliche Wiederholbarkeit nicht überschreitet. Im Falle einer derartigen Überschreitung muss geprüft werden, welche Ursachen der überhöhten Differenz zugrunde liegen können und es muss eine dritte Analyse durchgeführt werden. Sofern die Prüfung keine eindeutigen Ursachen erbracht hat, ist als Endergebnis der mittlere der drei der Größe nach geordneten Einzelwerte (Median) anzugeben. Zur Ermittlung der Werte ist insbesondere die DIN ISO 5725 „Genauigkeit (Richtigkeit und Präzision) von Messverfahren und Messergebnissen“ mit folgenden Teilen zu beachten:
+
+– DIN ISO 5725-1 „Allgemeine Grundlagen und Begriffe“, berichtigte Ausgabe September 1998,
+
+– DIN ISO 5725-2 „Grundlegende Methode für Ermittlung der Wiederhol- und Vergleichpräzision eines vereinheitlichten Messverfahrens“, Ausgabe Dezember 2002,
+
+– DIN ISO 5725-3 „Präzisionsmaße eines vereinheitlichten Messverfahrens unter Zwischenbedingungen“, Ausgabe Februar 2003,
+
+– DIN ISO 5725-4 „Grundlegende Methoden für die Ermittlung der Richtigkeit eines vereinheitlichten Messverfahrens“, Ausgabe Januar 2003,
+
+– DIN ISO 5725-5 „Alternative Methoden für die Ermittlung der Präzision eines vereinheitlichten Messverfahrens“, Ausgabe November 2002.
+
+Für die Bestimmung des pH-Werts, des Trockenrückstands, des Glühverlusts, der Nährstoffe, der basisch wirksamen Bestandteile, der Schwermetalle und der organischen Schadstoffe ist eine der in Tabelle 2 aufgeführten Untersuchungsmethoden anzuwenden. Dabei muss die Bestimmungsgrenze eines gewählten Analyseverfahrens um mindestens einen Faktor von drei kleiner sein als der Grenzwert des entsprechenden Parameters. Die Ermittlung der Nachweis- und Bestimmungsgrenze erfolgt nach DIN 38402-60 „Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Allgemeine Angaben (Gruppe A) – Teil 60: Analytische Qualitätssicherung für die chemische und physikalisch-chemische Wasseruntersuchung (A 60)“, Ausgabe Dezember 2013.
+
+Gleichwertige Analysemethoden nach dem Stand der Technik sind mit Zustimmung der zuständigen Behörde zulässig. Untersuchungen nach § 32 Absatz 4 werden als gleichwertig anerkannt und sind auch ohne Zustimmung der zuständigen Behörde zulässig. Soweit weitere, in Tabelle 2 nicht genannte Parameter zu analysieren sind, legt die zuständige Behörde die Analysemethode fest.
+
+Der Nachweis, dass die geforderten Analysen ordnungsgemäß durchgeführt wurden, ist durch die vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller beauftragte Untersuchungsstelle zu erbringen und vom Klärschlammerzeuger, Gemischhersteller oder Komposthersteller vorzulegen.
+
+Zur Berechnung der 2,3,7,8-TCDD-Toxizitätsäquivalente (TEQ) werden die jeweiligen Massenkonzentrationen mit den Toxizitätsäquivalentfaktoren aus Tabelle 3 multipliziert und die Produkte addiert. Bei der Addition bleiben Einzelstoffkonzentrationen unterhalb der analytischen Nachweisgrenze unberücksichtigt; Einzelstoffkonzentrationen, die oberhalb der Nachweisgrenze, aber unterhalb der Bestimmungsgrenze liegen, gehen mit der Hälfte des Werts der Bestimmungsgrenze in die Addition ein.
+
+Tabelle 2 Analysemethoden für Klärschlamm, Klärschlammgemisch und Klärschlammkompost
+
+| Parameter | Analysemethode(n) |
+| --- | --- |
+| pH-Wert | DIN EN 15933 Schlamm, behandelter Bioabfall und Boden – Bestimmung des pH-Werts, Deutsche Fassung EN 15933, Ausgabe November 2012 |
+| Trockenrückstand | DIN EN 15934 Schlamm, behandelter Bioabfall, Boden und Abfall – Berechnung des Trockenmassenanteils nach Bestimmung des Trockenrückstands oder des Wassergehalts, Ausgabe November 2012 |
+| Glühverlust (organische Substanz) | DIN EN 15935 Schlamm, behandelter Bioabfall, Boden und Abfall – Bestimmung des Glühverlusts, Ausgabe November 2012 |
+| Gesamt-Stickstoff (N) | DIN EN 13342 Charakterisierung von Schlämmen – Bestimmung des Stickstoffs nach Kjeldahl, Ausgabe Januar 2001 |
+| DIN EN 16169 Schlamm, behandelter Bioabfall und Boden – Bestimmung des Kjeldahl-Stickstoffs, Ausgabe November 2012 |  |
+| Ammonium-Stickstoff | DIN 38406-5 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung; Kationen (Gruppe E); Bestimmung des Ammonium-Stickstoffs (E 5), Ausgabe Oktober 1983 |
+| Basisch wirksame Bestandteile | VDLUFA-Methodenhandbuch, Band II.2, Methode 4.5.1 Bestimmung von basisch wirksamen Bestandteilen in Hüttenkalk, Konverterkalk, Kalkdüngern aus […] sowie organischen und organisch-mineralischen Düngemitteln |
+| Extraktion von Arsen (As), Blei (Pb), Cadmium (Cd), Chrom (Cr), Kupfer (Cu), Nickel (Ni), Phosphor (P), Quecksilber (Hg), Zink (Zn) | DIN EN 13346 Charakterisierung von Schlämmen – Bestimmung von Spurenelementen und Phosphor – Extraktionsverfahren mit Königswasser, Extraktion nach Verfahren A, Ausgabe April 2001 |
+| DIN EN 16174 Schlamm, behandelter Bioabfall und Boden – Aufschluss von mit Königswasser löslichen Anteilen von Elementen, Ausgabe November 2012 |  |
+| Arsen (As), Blei (Pb), Cadmium (Cd), Chrom (Cr), Eisen (Fe), Kupfer (Cu), Nickel (Ni), Thallium (Tl), Zink (Zn) | DIN ISO 11047 Bodenbeschaffenheit – Bestimmung von Cadmium, Chrom, Kobalt, Kupfer, Blei, Mangan, Nickel und Zink im Königswasserextrakt – Flammen- und elektrothermisches atomabsorptionsspektrometrisches Verfahren, Ausgabe Mai 2003 |
+| DIN EN ISO 11885 Wasserbeschaffenheit – Bestimmung von 33 Elementen durch induktiv gekoppelte Plasma-Atom-Emissionsspektrometrie, Ausgabe September 2009 |  |
+| DIN EN ISO 17294-2 Wasserbeschaffenheit – Anwendung der induktiv gekoppelten Plasma-Massenspektrometrie (ICP-MS) – Teil 2: Bestimmung von ausgewählten Elementen einschließlich Uran-Isotope, Ausgabe Januar 2017 |  |
+| DIN 38406-26 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Kationen (Gruppe E) – Teil 26: Bestimmung von Thallium mittels Atomabsorptionsspektrometrie (AAS) im Graphitrohrofen (E 26), Ausgabe Juli 1997 |  |
+| DIN EN 16170 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels optischer Emissionsspektrometrie mit induktiv gekoppeltem Plasma (ICP-OES), Ausgabe Januar 2017 |  |
+| DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017 |  |
+| CEN/TS 16172; DIN SPEC 91258 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Graphitrohrofen-Atomabsorptionsspektrometrie (GF-AAS), Ausgabe April 2013 |  |
+| Chrom(VI) (CrVI) | DIN EN 16318 Düngemittel und Kalkdünger – Bestimmung von Chrom(VI) mit Photometrie (Verfahren A) und mit Ionenchromatographie mit spektrometrischer Detektion (Verfahren B), Ausgabe Juli 2016 |
+| Quecksilber (Hg) | DIN EN ISO 17852 Wasserbeschaffenheit – Bestimmung von Quecksilber – Verfahren mittels Atomfluoreszenzspektrometrie, Ausgabe April 2008 |
+| DIN EN 16175-1 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 1: Kaltdampf-Atomabsorptionsspektrometrie (CV-AAS), Ausgabe Dezember 2016 |  |
+| DIN EN 16175-2 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Quecksilber – Teil 2: Kaltdampf-Atomfluoreszenzspektrometrie (CV-AFS), Ausgabe Dezember 2016 |  |
+| DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017 |  |
+| Phosphor (P) (Umrechnung: Phosphor (P) = 2,291 für Phosphorpentoxid (P₂O₅)) | DIN EN ISO 6878 Wasserbeschaffenheit – Bestimmung von Phosphor – Photometrisches Verfahren mittels Ammoniummolybdat, Ausgabe September 2004 |
+| DIN EN ISO 11885 Wasserbeschaffenheit – Bestimmung von ausgewählten Elementen durch induktiv gekoppelte Plasma-Atom-Emissionsspektrometrie, Ausgabe September 2009 |  |
+| DIN EN ISO 17294-2 Wasserbeschaffenheit – Anwendung der induktiv gekoppelten Plasma-Massenspektrometrie (ICP-MS) – Teil 2: Bestimmung von ausgewählten Elementen einschließlich Uran-Isotope, Ausgabe Januar 2017 |  |
+| DIN EN 16171 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Elementen mittels Massenspektrometrie mit induktiv gekoppeltem Plasma (ICP-MS), Ausgabe Januar 2017 |  |
+| Adsorbierte organisch gebundene Halogene (AOX) | DIN 38414-18 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung; Schlamm und Sedimente (Gruppe S); Bestimmung von adsorbierten, organisch gebundenen Halogenen (AOX) (S 18), Ausgabe November 1989 |
+| DIN EN 16166 Schlamm, behandelter Bioabfall und Boden – Bestimmung von adsorbierbaren organisch gebundenen Halogenen (AOX), Ausgabe November 2012 |  |
+| Benzo(a)pyren (B(a)P) | DIN EN 15527 Charakterisierung von Abfällen – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) in Abfall mittels Gaschromatographie-Massenspektrometrie (GC/MS), Ausgabe September 2008 |
+| DIN 38414-23 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 23: Bestimmung von 15 polycyclischen aromatischen Kohlenwasserstoffen (PAK) durch Hochleistungs-Flüssigkeitschromatographie (HPLC) und Fluoreszenzdetektion (S 23), Ausgabe Februar 2002 |  |
+| DIN CEN/TS 16181; DIN SPEC 91243 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polycyclischen aromatischen Kohlenwasserstoffen (PAK) mittels Gaschromatographie (GC) und Hochleistungs-Flüssigkeitschromatographie (HPLC), Ausgabe Dezember 2013 |  |
+| Polychlorierte Biphenyle (PCB) | DIN 38414-20 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 20: Bestimmung von 6 polychlorierten Biphenylen (PCB) (S 20), Ausgabe Januar 1996 |
+| DIN EN 16167 Schlamm, behandelter Bioabfall und Boden – Bestimmung von polychlorierten Biphenylen (PCB) mittels Gaschromatographie mit massenspektrometrischer Detektion (GC-MS) und Gaschromatographie mit Elektroneneinfangdetektion (GC-ECD), Ausgabe November 2012 |  |
+| Polychlorierte Dibenzodioxine (PCDD) und -furane (PCDF) sowie dioxinähnliche polychlorierte Biphenyle (dl-PCB) | DIN CEN/TS 16190; DIN SPEC 91267 Schlamm, behandelter Bioabfall und Boden – Bestimmung von Dioxinen und Furanen sowie Dioxin vergleichbaren polychlorierten Biphenylen mittels Gaschromatographie und hochauflösender massenspektrometrischer Detektion (HR GC-MS), Ausgabe Mai 2012 |
+| Polyfluorierte Verbindungen (PFC) | DIN 38414-14 Deutsche Einheitsverfahren zur Wasser-, Abwasser- und Schlammuntersuchung – Schlamm und Sedimente (Gruppe S) – Teil 14: Bestimmung ausgewählter polyfluorierter Verbindungen (PFC) in Schlamm, Kompost und Boden – Verfahren mittels Hochleistungs-Flüssigkeitschromatographie und massenspektrometrischer Detektion (HPLC-MS/MS) (S 14), Ausgabe August 2011 |
+
+Tabelle 3 2,3,7,8-TCDD-Toxizitätsäquivalentfaktoren (TEF – WHO 2005)
+
+| Kongener | TEF |
+| --- | --- |
+| 2,3,7,8-Tetra-CDD | 1,0 |
+| 1,2,3,7,8-Penta-CDD | 1,0 |
+| 1,2,3,4,7,8-Hexa-CDD | 0,1 |
+| 1,2,3,6,7,8-Hexa-CDD | 0,1 |
+| 1,2,3,7,8,9-Hexa-CDD | 0,1 |
+| 1,2,3,4,6,7,8-Hepta-CDD | 0,01 |
+| 1,2,3,4,6,7,8,9-Octa-CDD | 0,0003 |
+| 2,3,7,8-Tetra-CDF | 0,1 |
+| 1,2,3,7,8-Penta-CDF | 0,03 |
+| 2,3,4,7,8-Penta-CDF | 0,3 |
+| 1,2,3,4,7,8-Hexa-CDF | 0,1 |
+| 1,2,3,6,7,8-Hexa-CDF | 0,1 |
+| 1,2,3,7,8,9-Hexa-CDF | 0,1 |
+| 2,3,4,6,7,8-Hexa-CDF | 0,1 |
+| 1,2,3,4,6,7,8-Hepta-CDF | 0,01 |
+| 1,2,3,4,7,8,9-Hepta-CDF | 0,01 |
+| 1,2,3,4,6,7,8,9-Octa-CDF | 0,0003 |
+| 3,3´,4,4´-TCB (77) | 0,0001 |
+| 3,4,4´,5-TCB (81) | 0,0003 |
+| 3,3´,4,4´,5-PeCB (126) | 0,1 |
+| 3,3´,4,4´,5,5-HxCB (169) | 0,03 |
+| 2,3,3´,4,4´-PeCB (105) | 0,00003 |
+| 2,3,4,4´,5-PeCB (114) | 0,00003 |
+| 2,3´,4,4´,5-PeCB (118) | 0,00003 |
+| 2´,3,4,4´,5-PeCB (123) | 0,00003 |
+| 2,3,3´,4,4´,5-HxCB (156) | 0,00003 |
+| 2,3,3´,4,4´,5´-HxCB (157) | 0,00003 |
+| 2,3´,4,4´,5´-HxCB (167) | 0,00003 |
+| 2,3,3´,4,4´,5,5´-HpCB (189) | 0,00003 |
+
+3. Zugänglichkeit von technischen Regelwerken
+
+Die in den Nummern 1 und 2 genannten Regelwerke sind in der Deutschen Nationalbibliothek in Leipzig archivmäßig gesichert niedergelegt und können wie folgt bezogen werden:
+
+a) die DIN-Normen über die Beuth-Verlag GmbH, Berlin und Köln,
+
+b) das Handbuch der landwirtschaftlichen Versuchs- und Untersuchungsmethodik (Methodenbuch), Band I – Die Untersuchung von Böden und Band II.2 – Die Untersuchung von Sekundärrohstoffdüngern, Kultursubstraten und Bodenhilfsstoffen, über den VDLUFA-Verlag in Darmstadt.
+
+### Anlage 3 — (zu § 16 Absatz 3, § 17 Absatz 1, 3 und 4 und § 18 Absatz 1, 3 und 4) Anzeigen, Lieferscheine, Bestätigungen
+
+(Fundstelle: BGBl. I 2017, 3491 - 3511)
+
+Abschnitt 1
+
+Bodenbezogene Klärschlammverwertung
 
 1. Anzeige über die vorgesehene Abgabe oder Auf- oder Einbringung von Klärschlamm nach § 16 Absatz 3 Satz 1 der Klärschlammverordnung (AbfKlärV)
 
 1.1 Klärschlammerzeuger (Name, Anschrift; im Fall des § 31 Absatz 1 Nummer 5 AbfKlärV auch Angaben zu den übrigen Anlagenbetreibern): . . . . .
 
-1.2 Angaben zur vorgesehenen Klärschlammverwertung Am . . . . . werde ich aus meiner Abwasserbehandlungsanlage (Name und Anschrift der Betriebsstätte): . . . . . (im Fall des § 31 Absatz 1 Nummer 5 hier auch Angaben zu den übrigen Abwasserbehandlungsanlagen) . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von. . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) zur Verwertung  abgeben. aufbringen/einbringen, und zwar auf oder in den Boden mit landwirtschaftlicher Nutzung bei Maßnahmen des Landschaftsbausin der Gemarkung . . . . . ,Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar(statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden).
+1.2 Angaben zur vorgesehenen Klärschlammverwertung
+
+Am . . . . . werde ich aus meiner Abwasserbehandlungsanlage (Name und Anschrift der Betriebsstätte): . . . . . (im Fall des § 31 Absatz 1 Nummer 5 hier auch Angaben zu den übrigen Abwasserbehandlungsanlagen)
+
+. . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) zur Verwertung
+
+|  abgeben. |  aufbringen/einbringen, |
+| --- | --- |
+|  | und zwar auf oder in den Boden |
+|  mit landwirtschaftlicher Nutzung |  bei Maßnahmen des Landschaftsbaus |
+| in der Gemarkung . . . . . , | Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar |
+| (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden). |  |
 
 1.3 Klärschlammnutzer bzw. Gemischhersteller oder Komposthersteller, der den Klärschlamm zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts einsetzen wird (Name, Anschrift): . . . . .
 
@@ -774,9 +1021,23 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 1.4.4 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-1.4.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und Absatz 4 AbfKlärV Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel: Schadstoffgehalt (mg/kg TM)Blei (Pb)Chrom (Cr)Nickel (Ni)Zink (Zn)Cadmium (Cd)Kupfer (Cu)Quecksilber (Hg)Polychlorierte Biphenyle (PCB)Benzo(a)pyren (B(a)P) Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV:. . . . .
+1.4.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und Absatz 4 AbfKlärV Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel:
 
-1.4.6 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV nicht ergeben.ergeben.ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde. (Nachweis ist beizufügen). nicht ergeben. ergeben. ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde. (Nachweis ist beizufügen).
+| Schadstoffgehalt (mg/kg TM) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Blei (Pb) |  | Chrom (Cr) |  | Nickel (Ni) |  | Zink (Zn) |  |
+| Cadmium (Cd) |  | Kupfer (Cu) |  | Quecksilber (Hg) |  |  |  |
+| Polychlorierte Biphenyle (PCB) |  | Benzo(a)pyren (B(a)P) |  |  |  |  |  |
+
+Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV: . . . . .
+
+1.4.6 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+ ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde. (Nachweis ist beizufügen).
 
 1.5 Klärschlammbezogene Angaben
 
@@ -784,31 +1045,87 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 1.5.2 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-1.5.3 Ergebnisse der Klärschlammuntersuchungen nach § 5 Absatz 1 und 2 und § 6 Absatz 1 Satz 2 und Absatz 2 Satz 1 AbfKlärV: pH-WertEisen (mg/kg TM)Stoffbezeichnunga) Nährstoffgehalt (% in Frischmasse -– FM)b) Nährstoffgehalt (% in Trockenmasse – TM)Organische SubstanzGesamtstickstoff (N)Ammonium (NH4+)Phosphor (Pges)Phosphat (P2O5)Basisch wirksame Stoffe (Calciumoxid – CaO)StoffbezeichnungSchadstoffgehalt (mg/kg TM)Arsen (As)Blei (Pb)Cadmium (Cd)Chrom (Cr)Chrom(VI) (CrVI)Kupfer (Cu)Nickel (Ni)Quecksilber (Hg)Thallium (Tl)Zink (Zn)Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX)Benzo(a)pyren (B(a)P)Polychlorierte Biphenyle (PCB), Kongener 28: 52:101:138:153:180:Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TMPolyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS])
+1.5.3 Ergebnisse der Klärschlammuntersuchungen nach § 5 Absatz 1 und 2 und § 6 Absatz 1 Satz 2 und Absatz 2 Satz 1 AbfKlärV:
 
-1.5.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV:. . . . .
+| pH-Wert |  | Eisen (mg/kg TM) |  |
+| --- | --- | --- | --- |
 
-1.5.5 Die Klärschlammuntersuchung hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 1 AbfKlärV nicht ergeben.ergeben. nicht ergeben. ergeben.
+| Stoffbezeichnung | a) Nährstoffgehalt (% in Frischmasse -– FM) | b) Nährstoffgehalt (% in Trockenmasse – TM) |
+| --- | --- | --- |
+| Organische Substanz |  |  |
+| Gesamtstickstoff (N) |  |  |
+| Ammonium (NH₄⁺) |  |  |
+| Phosphor (Pges) |  |  |
+| Phosphat (P₂O₅) |  |  |
+| Basisch wirksame Stoffe (Calciumoxid – CaO) |  |  |
 
-1.5.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs/Klärschlammkomposts nach § 11 AbfKlärV: Der Klärschlamm entspricht den Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
+| Stoffbezeichnung | Schadstoffgehalt (mg/kg TM) |  |
+| --- | --- | --- |
+| Arsen (As) |  |  |
+| Blei (Pb) |  |  |
+| Cadmium (Cd) |  |  |
+| Chrom (Cr) |  |  |
+| Chrom(VI) (CrVI) |  |  |
+| Kupfer (Cu) |  |  |
+| Nickel (Ni) |  |  |
+| Quecksilber (Hg) |  |  |
+| Thallium (Tl) |  |  |
+| Zink (Zn) |  |  |
+| Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX) |  |  |
+| Benzo(a)pyren (B(a)P) |  |  |
+| Polychlorierte Biphenyle (PCB), Kongener | 28: |  |
+| 52: |  |  |
+| 101: |  |  |
+| 138: |  |  |
+| 153: |  |  |
+| 180: |  |  |
+| Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TM |  |  |
+| Polyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS]) |  |  |
+
+1.5.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV: . . . . .
+
+1.5.5 Die Klärschlammuntersuchung hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+1.5.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs/Klärschlammkomposts nach § 11 AbfKlärV:
+
+Der Klärschlamm entspricht den Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
 
 1.6 Regelmäßige Qualitätssicherung (falls nach den §§ 19 bis 31 AbfKlärV durchgeführt)
 
 1.6.1 Träger der regelmäßigen Qualitätssicherung (Name, Anschrift): . . . . .
 
-1.6.2 Qualitätszeichennehmer ist der Klärschlammerzeuger nach Nummer 1.1.eine natürliche oder juristische Person oder eine Personenvereinigung, die den Klärschlamm des Klärschlammerzeugers behandelt oder verwertet (Name, Anschrift): . . . . . der Klärschlammerzeuger nach Nummer 1.1. eine natürliche oder juristische Person oder eine Personenvereinigung, die den Klärschlamm des Klärschlammerzeugers behandelt oder verwertet (Name, Anschrift): . . . . .
+1.6.2 Qualitätszeichennehmer ist
+
+ der Klärschlammerzeuger nach Nummer 1.1.
+
+ eine natürliche oder juristische Person oder eine Personenvereinigung, die den Klärschlamm des Klärschlammerzeugers behandelt oder verwertet (Name, Anschrift): . . . . .
 
 1.6.3 Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an eine regelmäßige Qualitätssicherung (Nachweis über die kontinuierliche Qualitätssicherung nach § 29 Absatz 2 AbfKlärV ist beizufügen).
 
-2. Lieferschein für die Lieferung von Klärschlamm nach § 17 Absatz 1 Satz 1 der Klärschlammverordnung (AbfKlärV) Hinweis: Im Fall der Herstellung und Verwertung eines Klärschlammgemischs oder Klärschlammkomposts ist der Lieferschein nach Abschnitt 2 zu verwenden.
+Ich versichere, dass der für eine Verwertung vorgesehene Klärschlamm sämtlichen Anforderungen der Klärschlammverordnung in der jeweils geltenden Fassung entspricht.
+
+| (Datum) |  | (Unterschrift des Klärschlammerzeugers – sofern die Anzeige in Papierform erfolgt) |
+| --- | --- | --- |
+
+2. Lieferschein für die Lieferung von Klärschlamm nach § 17 Absatz 1 Satz 1 der Klärschlammverordnung (AbfKlärV)
+
+Hinweis: Im Fall der Herstellung und Verwertung eines Klärschlammgemischs oder Klärschlammkomposts ist der Lieferschein nach Abschnitt 2 zu verwenden.
 
 2.1 Lieferschein-Nummer: . . . . . Lieferschein-Datum: . . . . .
 
-2.2 Klärschlammerzeuger (Name, Anschrift; im Fall des § 31 Absatz 1 Nummer 5 AbfKlärV hier auch Angaben zu den übrigen Anlagenbetreibern):. . . . . Standort der Abwasserbehandlungsanlage (Name, Anschrift; im Fall des § 31 Absatz 1 Nummer 5 AbfKlärV hier auch Angaben zu den übrigen Abwasserbehandlungsanlagen):. . . . .
+2.2 Klärschlammerzeuger (Name, Anschrift; im Fall des § 31 Absatz 1 Nummer 5 AbfKlärV hier auch Angaben zu den übrigen Anlagenbetreibern): . . . . .
+
+Standort der Abwasserbehandlungsanlage (Name, Anschrift; im Fall des § 31 Absatz 1 Nummer 5 AbfKlärV hier auch Angaben zu den übrigen Abwasserbehandlungsanlagen): . . . . .
 
 2.3 Klärschlammnutzer bzw. Gemischhersteller oder Komposthersteller, der den Klärschlamm zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts einsetzen wird (Name, Anschrift): . . . . .
 
-2.4 Bodenbezogene Angaben Hinweis: Die folgenden Angaben unter Nummer 2.4 entfallen, wenn der Klärschlamm zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts abgegeben wird.
+2.4 Bodenbezogene Angaben
+
+Hinweis: Die folgenden Angaben unter Nummer 2.4 entfallen, wenn der Klärschlamm zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts abgegeben wird.
 
 2.4.1 Aufbringung/Einbringung erfolgt zu folgender Kultur: . . . . .
 
@@ -818,9 +1135,25 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 2.4.4 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-2.4.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und Absatz 4 AbfKlärV Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel: Schadstoffgehalt (mg/kg TM)Blei (Pb)Chrom (Cr)Nickel (Ni)Zink (Zn)Cadmium (Cd)Kupfer (Cu)Quecksilber (Hg)Polychlorierte Biphenyle (PCB)Benzo(a)pyren (B(a)P) Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV:. . . . .
+2.4.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und Absatz 4 AbfKlärV
 
-2.4.6 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV nicht ergeben.ergeben.ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen). nicht ergeben. ergeben. ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen).
+Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel:
+
+| Schadstoffgehalt (mg/kg TM) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Blei (Pb) |  | Chrom (Cr) |  | Nickel (Ni) |  | Zink (Zn) |  |
+| Cadmium (Cd) |  | Kupfer (Cu) |  | Quecksilber (Hg) |  |  |  |
+| Polychlorierte Biphenyle (PCB) |  | Benzo(a)pyren (B(a)P) |  |  |  |  |  |
+
+Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV: . . . . .
+
+2.4.6 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+ ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen).
 
 2.5 Klärschlammbezogene Angaben
 
@@ -828,31 +1161,149 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 2.5.2 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-2.5.3 Ergebnisse der Klärschlammuntersuchungen nach § 5 Absatz 1 und 2 und § 6 Absatz 1 Satz 2 und Absatz 2 Satz 1 AbfKlärV: pH-WertEisen (mg/kg TM)Stoffbezeichnunga) Nährstoffgehalt (% in Frischmasse -– FM)b) Nährstoffgehalt (% in Trockenmasse – TM)Organische SubstanzGesamtstickstoff (N)Ammonium (NH4+)Phosphor (Pges)Phosphat (P2O5)Basisch wirksame Stoffe (Calciumoxid – CaO)StoffbezeichnungSchadstoffgehalt (mg/kg TM)Arsen (As)Blei (Pb)Cadmium (Cd)Chrom (Cr)Chrom(VI) (CrVI)Kupfer (Cu)Nickel (Ni)Quecksilber (Hg)Thallium (Tl)Zink (Zn)Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX)Benzo(a)pyren (B(a)P)Polychlorierte Biphenyle (PCB), Kongener 28: 52:101:138:153:180:Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TMPolyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS])
+2.5.3 Ergebnisse der Klärschlammuntersuchungen nach § 5 Absatz 1 und 2 und § 6 Absatz 1 Satz 2 und Absatz 2 Satz 1 AbfKlärV:
 
-2.5.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV:. . . . .
+| pH-Wert |  | Eisen (mg/kg TM) |  |
+| --- | --- | --- | --- |
 
-2.5.5 Die Klärschlammuntersuchung hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 1 AbfKlärV nicht ergeben.ergeben. nicht ergeben. ergeben.
+| Stoffbezeichnung | a) Nährstoffgehalt (% in Frischmasse -– FM) | b) Nährstoffgehalt (% in Trockenmasse – TM) |
+| --- | --- | --- |
+| Organische Substanz |  |  |
+| Gesamtstickstoff (N) |  |  |
+| Ammonium (NH₄⁺) |  |  |
+| Phosphor (Pges) |  |  |
+| Phosphat (P₂O₅) |  |  |
+| Basisch wirksame Stoffe (Calciumoxid – CaO) |  |  |
 
-2.5.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs/Klärschlammkomposts nach § 11 AbfKlärV: Der Klärschlamm entspricht den Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
+| Stoffbezeichnung | Schadstoffgehalt (mg/kg TM) |  |
+| --- | --- | --- |
+| Arsen (As) |  |  |
+| Blei (Pb) |  |  |
+| Cadmium (Cd) |  |  |
+| Chrom (Cr) |  |  |
+| Chrom(VI) (CrVI) |  |  |
+| Kupfer (Cu) |  |  |
+| Nickel (Ni) |  |  |
+| Quecksilber (Hg) |  |  |
+| Thallium (Tl) |  |  |
+| Zink (Zn) |  |  |
+| Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX) |  |  |
+| Benzo(a)pyren (B(a)P) |  |  |
+| Polychlorierte Biphenyle (PCB), Kongener | 28: |  |
+| 52: |  |  |
+| 101: |  |  |
+| 138: |  |  |
+| 153: |  |  |
+| 180: |  |  |
+| Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TM |  |  |
+| Polyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS]) |  |  |
+
+2.5.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV: . . . . .
+
+2.5.5 Die Klärschlammuntersuchung hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+2.5.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs/Klärschlammkomposts nach § 11 AbfKlärV:
+
+Der Klärschlamm entspricht den Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
 
 2.6 Regelmäßige Qualitätssicherung (falls nach den §§ 19 bis 31 AbfKlärV durchgeführt)
 
 2.6.1 Träger der regelmäßigen Qualitätssicherung (Name, Anschrift): . . . . .
 
-2.6.2 Qualitätszeichennehmer ist der Klärschlammerzeuger.eine natürliche oder juristische Person oder eine Personenvereinigung, die den Klärschlamm eines Klärschlammerzeugers behandelt oder verwertet (Name, Anschrift): . . . . . der Klärschlammerzeuger. eine natürliche oder juristische Person oder eine Personenvereinigung, die den Klärschlamm eines Klärschlammerzeugers behandelt oder verwertet (Name, Anschrift): . . . . .
+2.6.2 Qualitätszeichennehmer ist
+
+ der Klärschlammerzeuger.
+
+ eine natürliche oder juristische Person oder eine Personenvereinigung, die den Klärschlamm eines Klärschlammerzeugers behandelt oder verwertet (Name, Anschrift): . . . . .
 
 2.6.3 Der Klärschlamm entspricht den Anforderungen an eine regelmäßige Qualitätssicherung (Nachweis über die kontinuierliche Qualitätssicherung nach § 29 Absatz 2 AbfKlärV ist beizufügen).
 
-2.7 Bestätigung der Klärschlammabgabe nach § 17 Absatz 1 Satz 3 AbfKlärV Klärschlammerzeuger (Name, Anschrift): . . . . . Heute habe ich aus meiner Abwasserbehandlungsanlage (Name und Anschrift der Betriebsstätte): . . . . . . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von. . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) nach den Angaben des Lieferscheins Nummer . . . . . , Lieferschein-Datum: . . . . . , abgegeben zur Auf- oder Einbringung auf oder in den Boden des Klärschlammnutzers in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden).Der Klärschlamm wurde unmittelbar nach Anlieferung auf/in den Boden aufgebracht/eingebracht.nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt.zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts. zur Auf- oder Einbringung auf oder in den Boden des Klärschlammnutzers in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden). Der Klärschlamm wurde unmittelbar nach Anlieferung auf/in den Boden aufgebracht/eingebracht.nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt. unmittelbar nach Anlieferung auf/in den Boden aufgebracht/eingebracht. nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt. zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts. Klärschlammnutzer oder Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . . Klärschlammbeförderer (Name, Anschrift): . . . . . Amtliches Kennzeichen des Transportfahrzeugs, sofern der Transport auf der Straße erfolgt: . . . . . . . . . . . (Datum) (Unterschrift des Klärschlammerzeugers)
+Ich versichere, dass der Klärschlamm gemäß den vorstehenden Angaben nach Maßgabe der Klärschlammverordnung in der jeweils geltenden Fassung und gegebenenfalls nach bestehenden ergänzenden Vorgaben der zuständigen obersten Landesbehörde auf Böden verwertet werden kann.
 
-2.8 Bestätigung der Klärschlammanlieferung und der Klärschlammauf- oder -einbringung nach § 17 Absatz 3 Satz 1 und 2 AbfKlärV Klärschlammnutzer oder Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . . Am . . . . . wurde/n durch den Klärschlammerzeuger (oder den von diesem beauftragten Dritten) (Name, Anschrift): . . . . . . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von. . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse)nach den Angaben des Lieferscheins Nummer . . . . . , Lieferschein-Datum: . . . . . , zur Verwertung auf oder in den Bodenmit landwirtschaftlicher Nutzungbei Maßnahmen des Landschaftsbausin der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) auf- oder eingebracht.Die Lieferung erfolgte aufgrund der Anzeige nach Nummer 1 vom . . . . .Die nach § 14 Absatz 1 AbfKlärV zulässige Aufbringungsmenge wurde nicht überschritten.zur Herstellung eines Klärschlammgemischs oder eines Klärschlammkomposts angeliefert. zur Verwertung auf oder in den Bodenmit landwirtschaftlicher Nutzungbei Maßnahmen des Landschaftsbausin der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) auf- oder eingebracht. mit landwirtschaftlicher Nutzung bei Maßnahmen des Landschaftsbaus Die Lieferung erfolgte aufgrund der Anzeige nach Nummer 1 vom . . . . . Die nach § 14 Absatz 1 AbfKlärV zulässige Aufbringungsmenge wurde nicht überschritten. zur Herstellung eines Klärschlammgemischs oder eines Klärschlammkomposts angeliefert.
+| (Datum) |  | (Unterschrift des Klärschlammerzeugers) |
+| --- | --- | --- |
+
+2.7 Bestätigung der Klärschlammabgabe nach § 17 Absatz 1 Satz 3 AbfKlärV
+
+Klärschlammerzeuger (Name, Anschrift): . . . . .
+
+Heute habe ich aus meiner Abwasserbehandlungsanlage (Name und Anschrift der Betriebsstätte): . . . . .
+
+. . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) nach den Angaben des Lieferscheins Nummer . . . . . , Lieferschein-Datum: . . . . . , abgegeben
+
+ zur Auf- oder Einbringung auf oder in den Boden des Klärschlammnutzers in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden).
+
+Der Klärschlamm wurde
+
+ unmittelbar nach Anlieferung auf/in den Boden aufgebracht/eingebracht.
+
+ nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt.
+
+ zur Herstellung eines Klärschlammgemischs oder Klärschlammkomposts.
+
+Klärschlammnutzer oder Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . .
+
+Klärschlammbeförderer (Name, Anschrift): . . . . .
+
+Amtliches Kennzeichen des Transportfahrzeugs, sofern der Transport auf der Straße erfolgt: . . . . . . . . . . .
+
+| (Datum) |  | (Unterschrift des Klärschlammerzeugers) |
+| --- | --- | --- |
+
+2.8 Bestätigung der Klärschlammanlieferung und der Klärschlammauf- oder -einbringung nach § 17 Absatz 3 Satz 1 und 2 AbfKlärV
+
+Klärschlammnutzer oder Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . .
+
+Am . . . . . wurde/n durch den Klärschlammerzeuger (oder den von diesem beauftragten Dritten) (Name, Anschrift): . . . . .
+
+. . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) nach den Angaben des Lieferscheins Nummer . . . . . , Lieferschein-Datum: . . . . . ,
+
+ zur Verwertung auf oder in den Boden
+
+ mit landwirtschaftlicher Nutzung
+
+ bei Maßnahmen des Landschaftsbaus
+
+in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) auf- oder eingebracht.
+
+Die Lieferung erfolgte aufgrund der Anzeige nach Nummer 1 vom . . . . .
+
+Die nach § 14 Absatz 1 AbfKlärV zulässige Aufbringungsmenge wurde nicht überschritten.
+
+ zur Herstellung eines Klärschlammgemischs oder eines Klärschlammkomposts angeliefert.
+
+| . . . . . (Datum) |  | (Unterschrift des Klärschlammnutzers/Gemischherstellers/Kompostherstellers) |
+| --- | --- | --- |
+
+Abschnitt 2
+
+Bodenbezogene Verwertung eines Klärschlammgemischs oder eines Klärschlammkomposts
 
 1. Anzeige über die vorgesehene Abgabe oder die vorgesehene Auf- oder Einbringung eines Klärschlammgemischs oder Klärschlammkomposts nach § 16 Absatz 2 Satz 2 der Klärschlammverordnung (AbfKlärV)
 
 1.1 Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . .
 
-1.2 Angaben zur vorgesehenen Verwertung eines Klärschlammgemischs oder Klärschlammkomposts Am . . . . . werde ich aus meiner Anlage (Name und Anschrift der Betriebsstätte): . . . . . . …… Kubikmeter/…… Tonnen KlärschlammgemischKlärschlammkompostmit einem Klärschlammanteil von . . . . . Prozent (das entspricht . . . . . Tonnen Klärschlamm Trockenmasse)zur Verwertung  abgeben. aufbringen/einbringen, und zwar auf oder in den Boden mit landwirtschaftlicher Nutzung bei Maßnahmen des Landschaftsbausin der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . ,Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann einanderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden). Klärschlammgemisch Klärschlammkompost
+1.2 Angaben zur vorgesehenen Verwertung eines Klärschlammgemischs oder Klärschlammkomposts
+
+Am . . . . . werde ich aus meiner Anlage (Name und Anschrift der Betriebsstätte): . . . . . .
+
+…… Kubikmeter/…… Tonnen
+
+ Klärschlammgemisch
+
+ Klärschlammkompost
+
+mit einem Klärschlammanteil von . . . . . Prozent (das entspricht . . . . . Tonnen Klärschlamm Trockenmasse) zur Verwertung
+
+|  abgeben. |  aufbringen/einbringen, |
+| --- | --- |
+|  | und zwar auf oder in den Boden |
+|  mit landwirtschaftlicher Nutzung |  bei Maßnahmen des Landschaftsbaus |
+| in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden). |  |
 
 1.3 Klärschlammnutzer (als Nutzer des Klärschlammgemischs oder Klärschlammkomposts) (Name, Anschrift): . . . . .
 
@@ -866,15 +1317,35 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 1.4.4 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-1.4.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und 4 AbfKlärV Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel: Schadstoffgehalt (mg/kg TM)Blei (Pb)Chrom (Cr)Nickel (Ni)Zink (Zn)Cadmium (Cd)Kupfer (Cu)Quecksilber (Hg)Polychlorierte Biphenyle (PCB)Benzo(a)pyren (B(a)P)
+1.4.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und 4 AbfKlärV
 
-1.4.6 Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV:. . . . .
+Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel:
 
-1.4.7 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV nicht ergeben.ergeben.ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen). nicht ergeben. ergeben. ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen).
+| Schadstoffgehalt (mg/kg TM) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Blei (Pb) |  | Chrom (Cr) |  | Nickel (Ni) |  | Zink (Zn) |  |
+| Cadmium (Cd) |  | Kupfer (Cu) |  | Quecksilber (Hg) |  |  |  |
+| Polychlorierte Biphenyle (PCB) |  | Benzo(a)pyren (B(a)P) |  |  |  |  |  |
 
-1.5 Klärschlammbezogene Angaben: Die zur Gemischherstellung oder Kompostherstellung insgesamt eingesetzte Klärschlammmenge umfasst . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse). Zur Gemischherstellung oder Kompostherstellungwird/wurde folgender Klärschlamm nach Anlage 3 Abschnitt 1 Nummer 2.1 AbfKlärV eingesetzt: Lieferschein-Nummer: . . . . . , Lieferschein-Datum: . . . . . (Wurden weitere Klärschlämme eingesetzt: Bitte die jeweilige Lieferschein-Nummer und das jeweilige Lieferschein-Datum angeben).
+1.4.6 Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV: . . . . .
 
-1.6 Angaben zu den Materialien, die zur Herstellung des Klärschlammgemischs oder Klärschlammkomposts nach § 2 Absatz 7 oder nach § 2 Absatz 8 AbfKlärV eingesetzt wurden (Art, Bezugsquelle, Anfallstelle, Bezugszeitpunkt und Bezugsmenge in unvermischter Form mit Angabe in Kubikmeter, Tonnen, Prozent Trockenmasse):. . . . .
+1.4.7 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+ ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen).
+
+1.5 Klärschlammbezogene Angaben:
+
+Die zur Gemischherstellung oder Kompostherstellung insgesamt eingesetzte Klärschlammmenge umfasst . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse). Zur Gemischherstellung oder Kompostherstellung wird/wurde folgender Klärschlamm nach Anlage 3 Abschnitt 1 Nummer 2.1 AbfKlärV eingesetzt:
+
+Lieferschein-Nummer: . . . . . , Lieferschein-Datum: . . . . .
+
+(Wurden weitere Klärschlämme eingesetzt: Bitte die jeweilige Lieferschein-Nummer und das jeweilige Lieferschein-Datum angeben).
+
+1.6 Angaben zu den Materialien, die zur Herstellung des Klärschlammgemischs oder Klärschlammkomposts nach § 2 Absatz 7 oder nach § 2 Absatz 8 AbfKlärV eingesetzt wurden (Art, Bezugsquelle, Anfallstelle, Bezugszeitpunkt und Bezugsmenge in unvermischter Form mit Angabe in Kubikmeter, Tonnen, Prozent Trockenmasse): . . . . .
 
 1.7 Angaben zum Klärschlammgemisch oder Klärschlammkompost
 
@@ -882,27 +1353,79 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 1.7.2 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-1.7.3 Ergebnisse der Untersuchung des Klärschlammgemischs/Klärschlammkomposts nach § 5 Absatz 3 in Verbindung mit Absatz 1 und 2 AbfKlärV: pH-WertEisen (mg/kg TM)Stoffbezeichnunga) Nährstoffgehalt (% in Frischmasse -– FM)b) Nährstoffgehalt (% in Trockenmasse – TM)Organische SubstanzGesamtstickstoff (N)Ammonium (NH4+)Phosphor (Pges)Phosphat (P2O5)Basisch wirksame Stoffe (Calciumoxid – CaO)StoffbezeichnungSchadstoffgehalt (mg/kg TM)Arsen (As)Blei (Pb)Cadmium (Cd)Chrom (Cr)Chrom(VI) (CrVI)Kupfer (Cu)Nickel (Ni)Quecksilber (Hg)Thallium (Tl)Zink (Zn)Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX)Benzo(a)pyren (B(a)P)Polychlorierte Biphenyle (PCB), Kongener 28: 52:101:138:153:180:Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TMPolyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS])
+1.7.3 Ergebnisse der Untersuchung des Klärschlammgemischs/Klärschlammkomposts nach § 5 Absatz 3 in Verbindung mit Absatz 1 und 2 AbfKlärV:
 
-1.7.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV). . . . .
+| pH-Wert |  | Eisen (mg/kg TM) |  |
+| --- | --- | --- | --- |
 
-1.7.5 Die Untersuchung des Klärschlammgemischs/Klärschlammkomposts hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 2 Satz 1 in Verbindung mit Absatz 1 AbfKlärV nicht ergeben.ergeben. nicht ergeben. ergeben.
+| Stoffbezeichnung | a) Nährstoffgehalt (% in Frischmasse -– FM) | b) Nährstoffgehalt (% in Trockenmasse – TM) |
+| --- | --- | --- |
+| Organische Substanz |  |  |
+| Gesamtstickstoff (N) |  |  |
+| Ammonium (NH₄⁺) |  |  |
+| Phosphor (Pges) |  |  |
+| Phosphat (P₂O₅) |  |  |
+| Basisch wirksame Stoffe (Calciumoxid – CaO) |  |  |
 
-1.7.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs oder Klärschlammkomposts nach § 11 AbfKlärV: Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
+| Stoffbezeichnung | Schadstoffgehalt (mg/kg TM) |  |
+| --- | --- | --- |
+| Arsen (As) |  |  |
+| Blei (Pb) |  |  |
+| Cadmium (Cd) |  |  |
+| Chrom (Cr) |  |  |
+| Chrom(VI) (CrVI) |  |  |
+| Kupfer (Cu) |  |  |
+| Nickel (Ni) |  |  |
+| Quecksilber (Hg) |  |  |
+| Thallium (Tl) |  |  |
+| Zink (Zn) |  |  |
+| Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX) |  |  |
+| Benzo(a)pyren (B(a)P) |  |  |
+| Polychlorierte Biphenyle (PCB), Kongener | 28: |  |
+| 52: |  |  |
+| 101: |  |  |
+| 138: |  |  |
+| 153: |  |  |
+| 180: |  |  |
+| Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TM |  |  |
+| Polyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS]) |  |  |
+
+1.7.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV) . . . . .
+
+1.7.5 Die Untersuchung des Klärschlammgemischs/Klärschlammkomposts hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 2 Satz 1 in Verbindung mit Absatz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+1.7.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs oder Klärschlammkomposts nach § 11 AbfKlärV:
+
+Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
 
 1.8 Regelmäßige Qualitätssicherung (falls nach den §§ 19 bis 31 AbfKlärV durchgeführt)
 
 1.8.1 Träger der regelmäßigen Qualitätssicherung (Name, Anschrift): . . . . .
 
-1.8.2 Qualitätszeichennehmer ist der Gemischhersteller oder Komposthersteller nach Nummer 1.1.eine natürliche oder juristische Person oder eine Personenvereinigung, die das Klärschlammgemisch oder den Klärschlammkompost eines Gemischherstellers oder Kompostherstellers behandelt oder verwertet (Name, Anschrift): . . . . . der Gemischhersteller oder Komposthersteller nach Nummer 1.1. eine natürliche oder juristische Person oder eine Personenvereinigung, die das Klärschlammgemisch oder den Klärschlammkompost eines Gemischherstellers oder Kompostherstellers behandelt oder verwertet (Name, Anschrift): . . . . .
+1.8.2 Qualitätszeichennehmer ist
+
+ der Gemischhersteller oder Komposthersteller nach Nummer 1.1.
+
+ eine natürliche oder juristische Person oder eine Personenvereinigung, die das Klärschlammgemisch oder den Klärschlammkompost eines Gemischherstellers oder Kompostherstellers behandelt oder verwertet (Name, Anschrift): . . . . .
 
 1.8.3 Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an eine regelmäßige Qualitätssicherung (Nachweis über die kontinuierliche Qualitätssicherung gemäß § 29 Absatz 2 AbfKlärV ist beizufügen).
+
+Ich versichere, dass das Klärschlammgemisch oder der Klärschlammkompost zur Verwertung sämtlichen Anforderungen der Klärschlammverordnung in der geltenden Fassung entspricht.
+
+| (Datum) |  | (Unterschrift des Klärschlammnutzers/Gemischherstellers/Kompostherstellers – sofern die Anzeige in Papierform erfolgt) |
+| --- | --- | --- |
 
 2. Lieferschein für die Lieferung eines Klärschlammgemischs oder eines Klärschlammkomposts nach § 18 Absatz 1 Satz 1 der Klärschlammverordnung (AbfKlärV) Hinweis: Dem Lieferschein sind als Anlage sämtliche Lieferscheine (Kopien) über die bei der Gemischherstellung oder Kompostherstellung eingesetzten Klärschlämme beizufügen.
 
 2.1 Lieferschein-Nummer: . . . . . Lieferschein-Datum: . . . . .
 
-2.2 Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . . Standort der Anlage zur Gemischherstellung oder Kompostherstellung (Name und Anschrift der Betriebsstätte): . . . . .
+2.2 Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . .
+
+Standort der Anlage zur Gemischherstellung oder Kompostherstellung (Name und Anschrift der Betriebsstätte): . . . . .
 
 2.3 Klärschlammerzeuger des zur Gemischherstellung oder Kompostherstellung eingesetzten Klärschlamms (Name, Anschrift; im Fall der Abgabe qualitätsgesicherter Materialien Angabe aller Klärschlammerzeuger, deren Klärschlämme zur Gemischherstellung oder Kompostherstellung eingesetzt wurden): . . . . . .
 
@@ -918,13 +1441,33 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 2.5.4 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-2.5.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und 4 AbfKlärV Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel: Schadstoffgehalt (mg/kg TM)Blei (Pb)Chrom (Cr)Nickel (Ni)Zink (Zn)Cadmium (Cd)Kupfer (Cu)Quecksilber (Hg)Polychlorierte Biphenyle (PCB)Benzo(a)pyren (B(a)P)
+2.5.5 Ergebnisse der Bodenuntersuchung nach § 4 Absatz 1 Satz 1 Nummer 2, Absatz 2 und 4 AbfKlärV
+
+Der Boden mit einem pH-Wert von . . . . . und einem Phosphatgehalt von . . . . . mg/kg Trockenmasse enthält im Mittel:
+
+| Schadstoffgehalt (mg/kg TM) |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Blei (Pb) |  | Chrom (Cr) |  | Nickel (Ni) |  | Zink (Zn) |  |
+| Cadmium (Cd) |  | Kupfer (Cu) |  | Quecksilber (Hg) |  |  |  |
+| Polychlorierte Biphenyle (PCB) |  | Benzo(a)pyren (B(a)P) |  |  |  |  |  |
 
 2.5.6 Ergebnisse zusätzlich untersuchter Schadstoffe nach § 4 Absatz 3 Satz 1 AbfKlärV: . . . . . .
 
-2.5.7 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV nicht ergeben.ergeben.ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen). nicht ergeben. ergeben. ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen).
+2.5.7 Die Bodenuntersuchung hat eine Überschreitung der zulässigen Vorsorgewerte für Metalle oder organische Stoffe nach § 7 Absatz 1 Satz 1 AbfKlärV
 
-2.6 Klärschlammbezogene Angaben: Die zur Gemischherstellung oder Kompostherstellung insgesamt eingesetzte Klärschlammmenge umfasst . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse). Zur Gemischherstellung oder Kompostherstellungwurde folgender Klärschlamm nach Anlage 3 Abschnitt 1 Nummer 2.1 AbfKlärV eingesetzt: Lieferschein-Nummer: . . . . . , Lieferschein-Datum: . . . . . (Wurden weitere Klärschlämme eingesetzt: Bitte die jeweilige Lieferschein-Nummer und das jeweilige Lieferschein-Datum angeben).
+ nicht ergeben.
+
+ ergeben.
+
+ ergeben, die von der zuständigen Behörde nach § 7 Absatz 3 AbfKlärV zugelassen wurde (Nachweis ist beizufügen).
+
+2.6 Klärschlammbezogene Angaben:
+
+Die zur Gemischherstellung oder Kompostherstellung insgesamt eingesetzte Klärschlammmenge umfasst . . . . . Kubikmeter/ . . . . . Tonnen Klärschlamm mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse). Zur Gemischherstellung oder Kompostherstellung wurde folgender Klärschlamm nach Anlage 3 Abschnitt 1 Nummer 2.1 AbfKlärV eingesetzt:
+
+Lieferschein-Nummer: . . . . . , Lieferschein-Datum: . . . . .
+
+(Wurden weitere Klärschlämme eingesetzt: Bitte die jeweilige Lieferschein-Nummer und das jeweilige Lieferschein-Datum angeben).
 
 2.7 Angaben zu den Materialien, die zur Herstellung des Klärschlammgemischs oder Klärschlammkomposts nach § 2 Absatz 7 oder 8 AbfKlärV eingesetzt wurden (Art, Bezugsquelle, Anfallstelle, Bezugszeitpunkt und Bezugsmenge in unvermischter Form mit Angabe in Kubikmeter, Tonnen, Prozent Trockenmasse): . . . . . .
 
@@ -934,22 +1477,146 @@ Eine Stelle, die nach § 3 Absatz 11 Satz 1 der Klärschlammverordnung vom 15. A
 
 2.8.2 Datum der Probennahme: . . . . . Analyse-Nummer: . . . . .
 
-2.8.3 Ergebnisse der Untersuchung des Klärschlammgemischs/Klärschlammkomposts nach § 5 Absatz 3 in Verbindung mit Absatz 1 und 2 AbfKlärV: pH-WertEisen (mg/kg TM)Stoffbezeichnunga) Nährstoffgehalt (% in Frischmasse -– FM)b) Nährstoffgehalt (% in Trockenmasse – TM)Organische SubstanzGesamtstickstoff (N)Ammonium (NH4+)Phosphor (Pges)Phosphat (P2O5)Basisch wirksame Stoffe (Calciumoxid – CaO)StoffbezeichnungSchadstoffgehalt (mg/kg TM)Arsen (As)Blei (Pb)Cadmium (Cd)Chrom (Cr)Chrom(VI) (CrVI)Kupfer (Cu)Nickel (Ni)Quecksilber (Hg)Thallium (Tl)Zink (Zn)Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX)Benzo(a)pyren (B(a)P)Polychlorierte Biphenyle (PCB), Kongener 28: 52:101:138:153:180:Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TMPolyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS])
+2.8.3 Ergebnisse der Untersuchung des Klärschlammgemischs/Klärschlammkomposts nach § 5 Absatz 3 in Verbindung mit Absatz 1 und 2 AbfKlärV:
 
-2.8.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV:. . . . .
+| pH-Wert |  | Eisen (mg/kg TM) |  |
+| --- | --- | --- | --- |
 
-2.8.5 Die Untersuchung des Klärschlammgemischs/Klärschlammkomposts hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 2 Satz 1 in Verbindung mit Absatz 1 AbfKlärV nicht ergeben.ergeben. nicht ergeben. ergeben.
+| Stoffbezeichnung | a) Nährstoffgehalt (% in Frischmasse -– FM) | b) Nährstoffgehalt (% in Trockenmasse – TM) |
+| --- | --- | --- |
+| Organische Substanz |  |  |
+| Gesamtstickstoff (N) |  |  |
+| Ammonium (NH₄⁺) |  |  |
+| Phosphor (Pges) |  |  |
+| Phosphat (P₂O₅) |  |  |
+| Basisch wirksame Stoffe (Calciumoxid – CaO) |  |  |
 
-2.8.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs oder Klärschlammkomposts nach § 11 AbfKlärV: Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
+| Stoffbezeichnung | Schadstoffgehalt (mg/kg TM) |  |
+| --- | --- | --- |
+| Arsen (As) |  |  |
+| Blei (Pb) |  |  |
+| Cadmium (Cd) |  |  |
+| Chrom (Cr) |  |  |
+| Chrom(VI) (CrVI) |  |  |
+| Kupfer (Cu) |  |  |
+| Nickel (Ni) |  |  |
+| Quecksilber (Hg) |  |  |
+| Thallium (Tl) |  |  |
+| Zink (Zn) |  |  |
+| Summe der organischen Halogenverbindungen (als adsorbierte organisch gebundene Halogene – AOX) |  |  |
+| Benzo(a)pyren (B(a)P) |  |  |
+| Polychlorierte Biphenyle (PCB), Kongener | 28: |  |
+| 52: |  |  |
+| 101: |  |  |
+| 138: |  |  |
+| 153: |  |  |
+| 180: |  |  |
+| Polychlorierte Dibenzodioxine und Dibenzofurane (PCDD, PCDF), einschließlich dioxinähnlicher polychlorierter Biphenyle (dl-PCB) – in ng TE/kg TM |  |  |
+| Polyfluorierte Verbindungen (PFC – als Summe der Einzelsubstanzen Perfluoroctansäure [PFOA] und Perfluoroctansulfonsäure [PFOS]) |  |  |
+
+2.8.4 Ergebnisse zusätzlich untersuchter Inhaltsstoffe nach § 5 Absatz 5 AbfKlärV: . . . . .
+
+2.8.5 Die Untersuchung des Klärschlammgemischs/Klärschlammkomposts hat eine Überschreitung der zulässigen Schadstoffgehalte nach § 8 Absatz 2 Satz 1 in Verbindung mit Absatz 1 AbfKlärV
+
+ nicht ergeben.
+
+ ergeben.
+
+2.8.6 Seuchen- und phytohygienische Beschaffenheit des hergestellten Klärschlammgemischs oder Klärschlammkomposts nach § 11 AbfKlärV:
+
+Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an die Seuchen- und Phytohygiene nach § 5 Absatz 1 bis 3 der Düngemittelverordnung.
 
 2.9 Regelmäßige Qualitätssicherung (falls nach den §§ 19 bis 31 AbfKlärV durchgeführt)
 
 2.9.1 Träger der regelmäßigen Qualitätssicherung (Name, Anschrift): . . . . .
 
-2.9.2 Qualitätszeichennehmer ist der Gemischhersteller oder Komposthersteller nach Nummer 2.2.eine natürliche oder juristische Person oder eine Personenvereinigung, die das Klärschlammgemisch oder den Klärschlammkompost eines Gemischherstellers oder Kompostherstellers behandelt oder verwertet (Name, Anschrift): . . . . . der Gemischhersteller oder Komposthersteller nach Nummer 2.2. eine natürliche oder juristische Person oder eine Personenvereinigung, die das Klärschlammgemisch oder den Klärschlammkompost eines Gemischherstellers oder Kompostherstellers behandelt oder verwertet (Name, Anschrift): . . . . .
+2.9.2 Qualitätszeichennehmer ist
+
+ der Gemischhersteller oder Komposthersteller nach Nummer 2.2.
+
+ eine natürliche oder juristische Person oder eine Personenvereinigung, die das Klärschlammgemisch oder den Klärschlammkompost eines Gemischherstellers oder Kompostherstellers behandelt oder verwertet (Name, Anschrift): . . . . .
 
 2.9.3 Das Klärschlammgemisch oder der Klärschlammkompost erfüllt die Anforderungen an eine regelmäßige Qualitätssicherung (Nachweis über die kontinuierliche Qualitätssicherung gemäß § 29 Absatz 2 AbfKlärV ist beizufügen).
 
-2.10 Bestätigung der Abgabe des Klärschlammgemischs oder Klärschlammkomposts nach § 18 Absatz 1 Satz 3 AbfKlärV Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . . Heute habe ich …… Kubikmeter/…… Tonnen KlärschlammgemischKlärschlammkompostmit einem Klärschlammanteil von . . . . . Prozent (das entspricht . . . . . Tonnen Klärschlamm Trockenmasse) nach den Angaben des Lieferscheins Nummer ……, Lieferschein-Datum: . . . . . , zur Auf- oder Einbringung auf oder in den Boden des Klärschlammnutzers in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) abgegeben. Klärschlammgemisch Klärschlammkompost Das Klärschlammgemisch oder der Klärschlammkompost wurde unmittelbar nach Anlieferung aufgebracht/eingebracht.nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt. unmittelbar nach Anlieferung aufgebracht/eingebracht. nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt. Klärschlammnutzer (als Nutzer des Klärschlammgemischs oder Klärschlammkomposts) (Name und Anschrift): . . . . . Beförderer des Klärschlammgemischs oder des Klärschlammkomposts (Name, Anschrift): . . . . . Amtliches Kennzeichen des Transportfahrzeugs, soweit der Transport auf der Straße erfolgt: . . . . .. . . . . (Datum) (Unterschrift des Gemischherstellers/Kompostherstellers)
+Ich versichere, dass
 
-2.11 Bestätigung der Anlieferung und der Auf- oder Einbringung des Klärschlammgemischs oder des Klärschlammkomposts nach § 18 Absatz 3 Satz 1 AbfKlärV Klärschlammnutzer (als Nutzer des Klärschlammgemischs oder Klärschlammkomposts) (Name, Anschrift): . . . . . Heute habe ich vom Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . . . . . . . . Kubikmeter/ . . . . . Tonnen KlärschlammgemischKlärschlammkompostmit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) nach den Angaben des Lieferscheins Nummer …… , Lieferschein-Datum: . . . . . , zur Auf- oder Einbringung auf oder in den Bodenmit landwirtschaftlicher Nutzungbei Maßnahmen des Landschaftsbausin der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) erhalten. Klärschlammgemisch Klärschlammkompost mit landwirtschaftlicher Nutzung bei Maßnahmen des Landschaftsbaus Die Lieferung erfolgte aufgrund der Anzeige vom . . . . . Die Auf- oder Einbringung des Klärschlammgemischs oder Klärschlammkomposts ist am . . . . . erfolgt durch (Name, Anschrift): . . . . . Die nach § 14 Absatz 2 AbfKlärV zulässige Aufbringungsmenge wurde nicht überschritten. (Datum) (Unterschrift des Klärschlammnutzers)
+ das hergestellte Klärschlammgemisch
+
+ der hergestellte Klärschlammkompost
+
+aus meiner Anlage (Name und Anschrift der Betriebsstätte): . . . . . . nach den vorstehenden Angaben nach Maßgabe der Klärschlammverordnung in der jeweils geltenden Fassung und gegebenenfalls bestehenden ergänzenden Vorgaben der zuständigen obersten Landesbehörde auf Böden verwertet werden kann.
+
+| (Datum) |  | (Unterschrift des Gemischherstellers/Kompostherstellers) |
+| --- | --- | --- |
+
+2.10 Bestätigung der Abgabe des Klärschlammgemischs oder Klärschlammkomposts nach § 18 Absatz 1 Satz 3 AbfKlärV
+
+Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . .
+
+Heute habe ich …… Kubikmeter/…… Tonnen
+
+ Klärschlammgemisch
+
+ Klärschlammkompost
+
+mit einem Klärschlammanteil von . . . . . Prozent (das entspricht . . . . . Tonnen Klärschlamm Trockenmasse) nach den Angaben des Lieferscheins Nummer ……, Lieferschein-Datum: . . . . . , zur Auf- oder Einbringung auf oder in den Boden des Klärschlammnutzers in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) abgegeben.
+
+Das Klärschlammgemisch oder der Klärschlammkompost wurde
+
+ unmittelbar nach Anlieferung aufgebracht/eingebracht.
+
+ nach § 13 AbfKlärV zur späteren Auf- oder Einbringung bereitgestellt.
+
+Klärschlammnutzer (als Nutzer des Klärschlammgemischs oder Klärschlammkomposts) (Name und Anschrift): . . . . .
+
+Beförderer des Klärschlammgemischs oder des Klärschlammkomposts (Name, Anschrift): . . . . .
+
+Amtliches Kennzeichen des Transportfahrzeugs, soweit der Transport auf der Straße erfolgt: . . . . .
+
+| . . . . . (Datum) |  | (Unterschrift des Gemischherstellers/Kompostherstellers) |
+| --- | --- | --- |
+
+2.11 Bestätigung der Anlieferung und der Auf- oder Einbringung des Klärschlammgemischs oder des Klärschlammkomposts nach § 18 Absatz 3 Satz 1 AbfKlärV
+
+Klärschlammnutzer (als Nutzer des Klärschlammgemischs oder Klärschlammkomposts) (Name, Anschrift): . . . . .
+
+Heute habe ich vom Gemischhersteller oder Komposthersteller (Name, Anschrift): . . . . .
+
+. . . . . . Kubikmeter/ . . . . . Tonnen
+
+ Klärschlammgemisch
+
+ Klärschlammkompost
+
+mit einem Trockensubstanzgehalt von . . . . . Prozent (das entspricht . . . . . Tonnen Trockenmasse) nach den Angaben des Lieferscheins Nummer …… , Lieferschein-Datum: . . . . . , zur Auf- oder Einbringung auf oder in den Boden
+
+ mit landwirtschaftlicher Nutzung
+
+ bei Maßnahmen des Landschaftsbaus
+
+in der Gemarkung . . . . . , Flur . . . . . , Flurstücksnummer . . . . . , Größe: . . . . . Hektar (statt der Angaben zu Gemarkung, Flur, Flurstücksnummer und Größe kann ein anderer von der zuständigen Behörde, im Fall der Auf- oder Einbringung auf oder in den landwirtschaftlich genutzten Boden im Einvernehmen mit der zuständigen landwirtschaftlichen Fachbehörde, zugelassener Flächennachweis mit vergleichbarer Genauigkeit beigefügt werden) erhalten.
+
+Die Lieferung erfolgte aufgrund der Anzeige vom . . . . .
+
+Die Auf- oder Einbringung des Klärschlammgemischs oder Klärschlammkomposts ist am . . . . . erfolgt durch (Name, Anschrift): . . . . .
+
+Die nach § 14 Absatz 2 AbfKlärV zulässige Aufbringungsmenge wurde nicht überschritten.
+
+| (Datum) |  | (Unterschrift des Klärschlammnutzers) |
+| --- | --- | --- |
+
+Systematische Nummerierung der PCB-Komponenten nach den Regeln der Internationalen Union für Reine und Angewandte Chemie (IUPAC).
+
+Gemäß Berechnungsvorschrift in Anlage 2 Nummer 2.3 der Klärschlammverordnung.
+
+Systematische Nummerierung der PCB-Komponenten nach den Regeln der Internationalen Union für Reine und Angewandte Chemie (IUPAC).
+
+Gemäß Berechnungsvorschrift in Anlage 2 Nummer 2.3 der Klärschlammverordnung.
+
+Systematische Nummerierung der PCB-Komponenten nach den Regeln der Internationalen Union für Reine und Angewandte Chemie (IUPAC).
+
+Gemäß Berechnungsvorschrift in Anlage 2 Nummer 2.3 der Klärschlammverordnung.
+
+Systematische Nummerierung der PCB-Komponenten nach den Regeln der Internationalen Union für Reine und Angewandte Chemie (IUPAC).
+
+Gemäß Berechnungsvorschrift in Anlage 2 Nummer 2.3 der Klärschlammverordnung.

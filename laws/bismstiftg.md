@@ -1,5 +1,4 @@
-# Gesetz über die Errichtung einer
-Otto-von-Bismarck-Stiftung
+# Gesetz über die Errichtung einer Otto-von-Bismarck-Stiftung
 
 **Abkürzung:** BismStiftG
 **Ausfertigungsdatum:** 1997-10-23

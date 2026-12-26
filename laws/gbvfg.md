@@ -2,7 +2,8 @@
 
 **Abkürzung:** GBVfg
 **Ausfertigungsdatum:** 1935-08-08
-**Stand:** Neugefasst durch Bek. v. 24.1.1995 I 114;
+**Stand:** zuletzt geändert durch Art. 1 V v. 24.4.2025 I Nr. 122
+**Hinweis:** Neugefasst durch Bek. v. 24.1.1995 I 114;
 
 ---
 
@@ -54,6 +55,8 @@ In der Aufschrift sind das Amtsgericht, der Grundbuchbezirk und die Nummer des B
 
 4. in Unterspalte e: die Wirtschaftsart des Grundstücks und die Lage (Straße, Hausnummer oder die sonstige ortsübliche Bezeichnung).
 
+Die für die Bezeichnung des Grundstücks nach der Gebäudesteuerrolle oder einem ähnlichen Buch bestimmte Unterspalte d kann nach näherer Anordnung der Landesjustizverwaltung mit der Maßgabe weggelassen werden, daß die Unterspalte c durch die Buchstaben c/d bezeichnet wird; im Rahmen dieser Änderung kann von den Mustern in der Anlage zu dieser Verfügung abgewichen werden. Ferner kann die Landesjustizverwaltung anordnen, daß die in Nummer 3 bezeichneten Eintragungen unterbleiben.
+
 (3b) Soweit das Grundbuch in Loseblattform mit einer Vordruckgröße von 210 x 297 mm (DIN A4) geführt wird, kann die Landesjustizverwaltung abweichend von den Bestimmungen des Absatzes 3a) und von den Mustern in der Anlage zu dieser Verfügung anordnen, daß
 
 1. die Unterspalten a und b der Spalte 3 in der Weise zusammengelegt werden, daß die vermessungstechnische Bezeichnung des Grundstücks unterhalb der Bezeichnung der Gemarkung oder des sonstigen vermessungstechnischen Bezirks einzutragen ist; die Eintragung der Bezeichnung der Gemarkung oder des sonstigen vermessungstechnischen Bezirks kann nach näherer Anordnung der Landesjustizverwaltung unterbleiben, wenn sie mit der des Grundbuchbezirks übereinstimmt;
@@ -86,6 +89,8 @@ e) die Vermerke über Berichtigungen der Bestandsangaben; eines Vermerks in Spal
 
 (1) Vermerke über Rechte, die dem jeweiligen Eigentümer eines auf dem Blatt verzeichneten Grundstücks zustehen, sind in den Spalten 1, 3 und 4 des Bestandsverzeichnisses einzutragen.
 
+(2) In Spalte 1 ist die laufende Nummer der Eintragung zu vermerken. Dieser ist, durch einen Bruchstrich getrennt, die laufende Nummer des herrschenden Grundstücks mit dem Zusatz "zu" beizufügen (z.B. 7/zu 3).
+
 (3) In dem durch die Spalten 3 und 4 gebildeten Raum sind das Recht nach seinem Inhalt sowie Veränderungen des Rechts wiederzugeben. Im Falle der Veränderung ist in der Spalte 2 die bisherige laufende Nummer der Eintragung zu vermerken.
 
 (4) In Spalte 6 ist der Zeitpunkt der Eintragung des Rechts zu vermerken.
@@ -117,6 +122,8 @@ c) in Spalte 3: die laufende Nummer der Grundstücke, auf die sich die in Spalte
 d) in Spalte 4: der Tag der Auflassung oder die anderweitige Grundlage der Eintragung (Erbschein, Europäisches Nachlasszeugnis, Testament, Zuschlagsbeschluß, Bewilligung der Berichtigung des Grundbuchs, Ersuchen der zuständigen Behörde, Enteignungsbeschluß usw.), der Verzicht auf das Eigentum an einem Grundstück (§ 928 Abs. 1 BGB) und der Tag der Eintragung.
 
 (2) Die Eintragung eines neuen Eigentümers ist auch in den Fällen des Ausscheidens eines Grundstücks aus dem Grundbuch sowie der Einbuchung eines Grundstücks in das Grundbuch in der ersten Abteilung vorzunehmen.
+
+Zu beziehen bei Beuth Verlag GmbH, Berlin, und archivmäßig niedergelegt bei der Deutschen Nationalbibliothek.
 
 ### § 10
 
@@ -214,7 +221,11 @@ Bei der Eintragung eines neuen Eigentümers sind die Vermerke in den Spalten 1 b
 
 (3) Wird in der zweiten oder dritten Abteilung ein Vermerk über eine Veränderung eingetragen, nach dessen aus dem Grundbuch ersichtlichen Inhalt ein früher eingetragener Vermerk ganz oder teilweise gegenstandslos wird, so ist der frühere Vermerk insoweit rot zu unterstreichen. Wird der früher eingetragene Vermerk ganz gegenstandslos, so gilt Absatz 2 Satz 3 entsprechend.
 
+(4) Bei Teilabtretungen und sonstigen Teilungen der in der dritten Abteilung eingetragenen Rechte ist der in Spalte 5 einzutragenden Nummer eine Nummer entsprechend dem Beispiel 1 in DIN 1421, Ausgabe Januar 1983, hinzuzufügen.
+
 (5) Wird eine Hypothek, Grundschuld oder Rentenschuld teilweise gelöscht, so ist in der Spalte 3 der dritten Abteilung der gelöschte Teil von dem Betrag abzuschreiben. Bezieht sich diese Löschung auf einen Teilbetrag (Absatz 4), so ist der gelöschte Teil auch in Spalte 6 von dem Teilbetrag abzuschreiben.
+
+Zu beziehen bei Beuth Verlag GmbH, Berlin, und archivmäßig niedergelegt bei der Deutschen Nationalbibliothek.
 
 ### § 17a
 
@@ -346,7 +357,9 @@ f) (weggefallen)
 
 g) In der zweiten und dritten Abteilung ist der Tag der ersten Eintragung eines Rechts mit zu übertragen.
 
-h) 1.Jeder übertragene Vermerk, dessen Unterzeichnung erforderlich ist, ist mit dem Zusatz "Umgeschrieben" zu versehen und von der für die Führung des Grundbuchs zuständigen Person und dem Urkundsbeamten der Geschäftsstelle zu unterzeichnen.2.In Spalte 6 des Bestandsverzeichnisses genügt der Vermerk: "Bei Umschreibung des unübersichtlich gewordenen Blattes ... als Bestand eingetragen am ..."; der Vermerk in Spalte 4 der ersten Abteilung hat zu lauten: "Das auf dem unübersichtlich gewordenen Blatt ... eingetragene Eigentum bei Umschreibung des Blattes hier eingetragen am ...". Jeder übertragene Vermerk, dessen Unterzeichnung erforderlich ist, ist mit dem Zusatz "Umgeschrieben" zu versehen und von der für die Führung des Grundbuchs zuständigen Person und dem Urkundsbeamten der Geschäftsstelle zu unterzeichnen. In Spalte 6 des Bestandsverzeichnisses genügt der Vermerk: "Bei Umschreibung des unübersichtlich gewordenen Blattes ... als Bestand eingetragen am ..."; der Vermerk in Spalte 4 der ersten Abteilung hat zu lauten: "Das auf dem unübersichtlich gewordenen Blatt ... eingetragene Eigentum bei Umschreibung des Blattes hier eingetragen am ...".
+h) 1. Jeder übertragene Vermerk, dessen Unterzeichnung erforderlich ist, ist mit dem Zusatz "Umgeschrieben" zu versehen und von der für die Führung des Grundbuchs zuständigen Person und dem Urkundsbeamten der Geschäftsstelle zu unterzeichnen.
+
+2. In Spalte 6 des Bestandsverzeichnisses genügt der Vermerk: "Bei Umschreibung des unübersichtlich gewordenen Blattes ... als Bestand eingetragen am ..."; der Vermerk in Spalte 4 der ersten Abteilung hat zu lauten: "Das auf dem unübersichtlich gewordenen Blatt ... eingetragene Eigentum bei Umschreibung des Blattes hier eingetragen am ...".
 
 i) In den Fällen des § 30 (§§ 31, 32) des Reichsgesetzes über die Bereinigung der Grundbücher vom 18. Juli 1930 (Reichsgesetzbl. I S. 305) ist nach Möglichkeit an Stelle der Bezugnahme auf das Aufwertungsgesetz ein Widerspruch mit dem in § 30 des Gesetzes über die Bereinigung der Grundbücher bezeichneten Inhalt einzutragen, sofern eine endgültige Klarstellung in einem Verfahren zur Klarstellung der Rangverhältnisse (§§ 90 bis 115 der Grundbuchordnung) oder auf andere Weise nicht erreichbar ist.
 
@@ -372,7 +385,9 @@ Die Durchführung der Umschreibung im einzelnen ergibt sich aus den in den Anlag
 
 (2c) § 30 Abs. 1 Buchstaben c, d, e, g, und i sind entsprechend anzuwenden, Buchstabe c jedoch mit Ausnahme seines Satzes 3.
 
-(2d) 1.Jeder übertragene Vermerk, dessen Unterzeichnung erforderlich ist, ist mit dem Zusatz: "Bei Neufassung übertragen" zu versehen und von dem Richter und dem Urkundsbeamten der Geschäftsstelle zu unterzeichnen.2.In Spalte 6 des Bestandsverzeichnisses genügt der Vermerk: "Bei Neufassung des unübersichtlich gewordenen Bestandsverzeichnisses als Bestand eingetragen am ...". Jeder übertragene Vermerk, dessen Unterzeichnung erforderlich ist, ist mit dem Zusatz: "Bei Neufassung übertragen" zu versehen und von dem Richter und dem Urkundsbeamten der Geschäftsstelle zu unterzeichnen. In Spalte 6 des Bestandsverzeichnisses genügt der Vermerk: "Bei Neufassung des unübersichtlich gewordenen Bestandsverzeichnisses als Bestand eingetragen am ...".
+(2d) 1. Jeder übertragene Vermerk, dessen Unterzeichnung erforderlich ist, ist mit dem Zusatz: "Bei Neufassung übertragen" zu versehen und von dem Richter und dem Urkundsbeamten der Geschäftsstelle zu unterzeichnen.
+
+2. In Spalte 6 des Bestandsverzeichnisses genügt der Vermerk: "Bei Neufassung des unübersichtlich gewordenen Bestandsverzeichnisses als Bestand eingetragen am ...".
 
 (2e) Die nicht neu gefaßten Teile des Grundbuchblatts bleiben unverändert.
 
@@ -416,7 +431,9 @@ Die Nummern geschlossener Grundbuchblätter dürfen für neue Blätter desselben
 
 a) Stimmen die Eintragungen auf den Blättern überein, so sind die Blätter bis auf eins zu schließen. Im Schließungsvermerk (§ 36 Buchstabe b) ist die Nummer des nicht geschlossenen Blattes anzugeben.
 
-b) 1.Stimmen die Eintragungen auf den Blättern nicht überein, so sind alle Blätter zu schließen. Für das Grundstück ist ein neues Blatt anzulegen. Im Schließungsvermerk (§ 36 Buchstabe b) ist die Nummer des neuen Blattes anzugeben.2.Das Grundbuchamt entscheidet darüber, welche Eintragungen aus den geschlossenen Blättern auf das neue Blatt zu übernehmen sind. Nicht übernommene Eintragungen sind durch Eintragung von Widersprüchen zu sichern. Das Grundbuchamt hat vor der Entscheidung, soweit erforderlich und tunlich, die Beteiligten zu hören und eine gütliche Einigung zu versuchen. Stimmen die Eintragungen auf den Blättern nicht überein, so sind alle Blätter zu schließen. Für das Grundstück ist ein neues Blatt anzulegen. Im Schließungsvermerk (§ 36 Buchstabe b) ist die Nummer des neuen Blattes anzugeben. Das Grundbuchamt entscheidet darüber, welche Eintragungen aus den geschlossenen Blättern auf das neue Blatt zu übernehmen sind. Nicht übernommene Eintragungen sind durch Eintragung von Widersprüchen zu sichern. Das Grundbuchamt hat vor der Entscheidung, soweit erforderlich und tunlich, die Beteiligten zu hören und eine gütliche Einigung zu versuchen.
+b) 1. Stimmen die Eintragungen auf den Blättern nicht überein, so sind alle Blätter zu schließen. Für das Grundstück ist ein neues Blatt anzulegen. Im Schließungsvermerk (§ 36 Buchstabe b) ist die Nummer des neuen Blattes anzugeben.
+
+2. Das Grundbuchamt entscheidet darüber, welche Eintragungen aus den geschlossenen Blättern auf das neue Blatt zu übernehmen sind. Nicht übernommene Eintragungen sind durch Eintragung von Widersprüchen zu sichern. Das Grundbuchamt hat vor der Entscheidung, soweit erforderlich und tunlich, die Beteiligten zu hören und eine gütliche Einigung zu versuchen.
 
 c) Die wirkliche Rechtslage bleibt durch die nach a und b vorgenommenen Maßnahmen unberührt.
 
@@ -506,6 +523,8 @@ Erforderliche maschinell erstellte Zwischenverfügungen und die nach den §§ 55
 
 5. eine Beschreibung des der Einsicht zugrunde liegenden berechtigten Interesses; dies gilt nicht in den Fällen des § 43.
 
+Erfolgt die Einsicht durch einen Bevollmächtigten des Eigentümers oder des Inhabers eines grundstücksgleichen Rechts, sind nur die Angaben nach Satz 1 Nummer 1 bis 3 in das Protokoll aufzunehmen.
+
 (2) Dem Eigentümer des jeweils betroffenen Grundstücks oder dem Inhaber des grundstücksgleichen Rechts wird die Auskunft darüber, wer Einsicht in das Grundbuch genommen hat, auf der Grundlage der Protokolldaten nach Absatz 1 erteilt.
 
 (3) Die Grundbucheinsicht durch eine Strafverfolgungsbehörde ist im Rahmen einer solchen Auskunft nicht mitzuteilen, wenn
@@ -513,6 +532,8 @@ Erforderliche maschinell erstellte Zwischenverfügungen und die nach den §§ 55
 1. die Einsicht zum Zeitpunkt der Auskunftserteilung weniger als sechs Monate zurückliegt und
 
 2. die Strafverfolgungsbehörde erklärt hat, dass die Bekanntgabe der Einsicht den Erfolg strafrechtlicher Ermittlungen gefährden würde.
+
+Durch die Abgabe einer erneuten Erklärung nach Satz 1 Nummer 2 verlängert sich die Sperrfrist um sechs Monate; mehrmalige Fristverlängerung ist zulässig. Wurde dem Grundstückseigentümer oder dem Inhaber eines grundstücksgleichen Rechts eine Grundbucheinsicht nicht mitgeteilt und wird die Einsicht nach Ablauf der Sperrfrist auf Grund eines neuerlichen Auskunftsbegehrens bekanntgegeben, so sind die Gründe für die abweichende Auskunft mitzuteilen.
 
 (3a) Die Grundbucheinsicht durch eine Verfassungsschutzbehörde, den Bundesnachrichtendienst, den Militärischen Abschirmdienst, die Zentralstelle für Sanktionsdurchsetzung oder die Zentralstelle für Finanztransaktionsuntersuchungen ist im Rahmen einer Auskunft nach Absatz 2 Satz 1 nicht mitzuteilen, wenn die Behörde erklärt hat, dass die Bekanntgabe der Einsicht ihre Aufgabenwahrnehmung gefährden würde. Die Auskunftssperre endet, wenn die Behörde mitteilt, dass die Aufgabengefährdung entfallen ist, spätestens zwei Jahre nach Zugang der Erklärung nach Satz 1.Sie verlängert sich um weitere zwei Jahre, wenn die Behörde erklärt, dass die Aufgabengefährdung fortbesteht; mehrmalige Fristverlängerung ist zulässig. Absatz 3 Satz 3 gilt entsprechend.
 
@@ -612,7 +633,7 @@ Bei der Bildung von Hypotheken-, Grundschuld- und Rentenschuldbriefen ist kenntl
 
 ### § 60
 
-Die vorstehenden Vorschriften sind auf die nach
+Die vorstehenden Vorschriften sind auf die nach § 8 der Grundbuchordnung anzulegenden Grundbuchblätter mit folgenden Maßgaben entsprechend anzuwenden:
 
 a) In der Aufschrift ist an Stelle des Wortes "Erbbaugrundbuch" (§ 55 Abs. 2) das Wort "Erbbaurecht" zu setzen;
 
@@ -657,6 +678,8 @@ Der Inhalt des maschinell geführten Grundbuchs muß auf dem Bildschirm und in A
 7. die Funktionen des Systems fehlerfrei ablaufen und auftretende Fehlfunktionen unverzüglich gemeldet werden (Verläßlichkeit der Dienstleistung),
 
 8. der Austausch von Daten aus dem oder für das Grundbuch im System und bei Einsatz öffentlicher Netze sicher erfolgen kann (Übertragungssicherheit).
+
+Das System soll nach Möglichkeit Grundbuchdaten übernehmen können, die in Systemen gespeichert sind, die die Führung des Grundbuchs in Papierform unterstützen.
 
 ### § 65 — Sicherung der Anlagen und Programme
 
@@ -706,9 +729,31 @@ Das Grundbuchamt entscheidet nach pflichtgemäßen Ermessen, ob es das maschinel
 
 Das nach den §§ 68 bis 70 angelegte maschinell geführte Grundbuch tritt mit seiner Freigabe an die Stelle des bisherigen Grundbuchblatts. Die Freigabe erfolgt, wenn die Vollständigkeit und Richtigkeit des angelegten maschinell geführten Grundbuchs und seine Abrufbarkeit aus dem Datenspeicher gesichert sind. In der Wiedergabe des Grundbuchs auf dem Bildschirm oder bei Ausdrucken soll in der Aufschrift anstelle des in Anlage 2b vorgesehenen Vermerks der Freigabevermerk erscheinen. Der Freigabevermerk lautet:
 
-1. in den Fällen der §§ 69 und 70: "Dieses Blatt ist zur Fortführung auf EDV umgestellt/neu gefaßt worden und dabei an die Stelle des bisherigen Blattes getreten. In dem Blatt enthaltene Rötungen sind schwarz sichtbar. Freigegeben am/zum ...Name(n)", Name(n)", Name(n)", Name(n)", Name(n)", Name(n)", Name(n)", Name(n)", Name(n)",
+1. in den Fällen der §§ 69 und 70:
 
-2. in den Fällen des § 68: "Dieses Blatt ist zur Fortführung auf EDV umgeschrieben worden und an die Stelle des Blattes (nähere Bezeichnung) getreten. In dem Blatt enthaltene Rötungen sind schwarz sichtbar. Freigegeben am/zum ...Name(n)". Name(n)". Name(n)". Name(n)". Name(n)". Name(n)". Name(n)". Name(n)". Name(n)".
+"Dieses Blatt ist zur Fortführung auf EDV umgestellt/neu gefaßt worden und dabei an die Stelle des bisherigen Blattes getreten. In dem Blatt enthaltene Rötungen sind schwarz sichtbar. Freigegeben am/zum ...
+
+Name(n)",
+
+2. in den Fällen des § 68:
+
+"Dieses Blatt ist zur Fortführung auf EDV umgeschrieben worden und an die Stelle des Blattes (nähere Bezeichnung) getreten. In dem Blatt enthaltene Rötungen sind schwarz sichtbar. Freigegeben am/zum ...
+
+Name(n)".
+
+In der Aufschrift des bisherigen Blattes ist anstelle des in Anlage 2a zu dieser Verordnung vorgesehenen Vermerks folgender Abschreibevermerk einzutragen:
+
+1. in den Fällen der §§ 69 und 70:
+
+"Zur Fortführung auf EDV umgestellt/neu gefaßt und geschlossen am/zum ...
+
+Unterschrift(en)",
+
+2. in den Fällen des § 68:
+
+"Zur Fortführung auf EDV auf das Blatt ... umgeschrieben und geschlossen am/zum ...
+
+Unterschrift(en)".
 
 ### § 71a — Anlegung des Datenbankgrundbuchs
 
@@ -727,6 +772,8 @@ Das nach den §§ 68 bis 70 angelegte maschinell geführte Grundbuch tritt mit s
 5. Geldbeträge in Rechten und sonstigen Vermerken, die in einer früheren Währung eines Staates bezeichnet sind, der an der einheitlichen europäischen Währung teilnimmt, sollen auf Euro umgestellt werden;
 
 6. die aus der Teilung von Grundpfandrechten entstandenen Rechte sollen jeweils gesondert in die Hauptspalte der dritten Abteilung übernommen werden; für die Nummerierung der Rechte gilt § 17 Absatz 4 entsprechend.
+
+Betrifft die Neufassung ein Grundpfandrecht, für das ein Brief erteilt wurde, bedarf es nicht der Vorlage des Briefs; die Neufassung wird auf dem Brief nicht vermerkt, es sei denn, der Vermerk wird ausdrücklich beantragt.
 
 (3) Die §§ 29 und 69 Absatz 4 sind nicht anzuwenden.
 
@@ -834,6 +881,8 @@ Für die Einsicht in das maschinell geführte Grundbuch und die Erteilung von Ab
 
 2. die Strafverfolgungsbehörde erklärt, dass die Bekanntgabe des Abrufs den Erfolg strafrechtlicher Ermittlungen gefährden würde; die Landesjustizverwaltungen können bestimmen, dass die Erklärung durch die Verwendung eines Codezeichens abzugeben ist.
 
+Durch die Abgabe einer erneuten Erklärung nach Satz 3 Nummer 2 verlängert sich die Sperrfrist um sechs Monate; mehrmalige Fristverlängerung ist zulässig. Wurde dem Grundstückseigentümer oder dem Inhaber eines grundstücksgleichen Rechts nach den Sätzen 3 und 4 ein Abruf nicht mitgeteilt und wird der Abruf nach Ablauf der Sperrfrist auf Grund eines neuerlichen Auskunftsbegehrens bekannt gegeben, so sind die Gründe für die abweichende Auskunft mitzuteilen. Die protokollierten Daten sind durch geeignete Vorkehrungen gegen zweckfremde Nutzung und gegen sonstigen Mißbrauch zu schützen.
+
 (2a) Für die Mitteilung des Abrufs durch eine Verfassungsschutzbehörde, den Bundesnachrichtendienst, den Militärischen Abschirmdienst oder die Zentralstelle für Sanktionsdurchsetzung im Rahmen einer Auskunft nach Absatz 2 Satz 2 gilt § 46a Absatz 3a entsprechend. Die Landesjustizverwaltungen können bestimmen, dass die Erklärung nach § 46a Absatz 3a Satz 1 GBV durch die Verwendung eines Codezeichens abzugeben ist.
 
 (3) Nach Ablauf des zweiten auf die Erstellung der Protokolle folgenden Kalenderjahres werden die nach Absatz 1 Satz 2 gefertigten Protokolle vernichtet. Die Protokolldaten zu Abrufen nach Absatz 2 Satz 3 und Absatz 2a Satz 1 werden für die Dauer von zwei Jahren nach Ablauf der Frist, in der eine Bekanntgabe nicht erfolgen darf, für Auskünfte an den Grundstückseigentümer oder den Inhaber eines grundstücksgleichen Rechts aufbewahrt; danach werden sie gelöscht. Protokolle, die im Rahmen eines Stichprobenverfahrens den aufsichtsführenden Stellen zur Verfügung gestellt wurden, sind dort spätestens ein Jahr nach ihrem Eingang zu vernichten, sofern sie nicht für weitere bereits eingeleitete Prüfungen benötigt werden.
@@ -879,6 +928,8 @@ Der von dem Notar erteilte Grundbuchabdruck (§ 133a Absatz 1 Satz 2 der Grundbu
 1. Anlagen nach Satz 1 im Grundbuchamtsbezirk belegen sind oder
 
 2. konkrete Planungen für Änderung, Erweiterung oder Neubau von Anlagen nach Satz 1 betrieben werden, insbesondere dann, wenn die Erweiterung oder der Neubau im nach § 12c Absatz 4 des Energiewirtschaftsgesetzes bestätigten Netzentwicklungsplan oder in einem nach § 14d Absatz 1 des Energiewirtschaftsgesetzes erstellten Netzausbauplan enthalten ist oder der Grundbuchamtsbezirk in einem Suchkreis für den Netzausbau im Bereich Mobilfunk liegt.
+
+Wird die Gestattung befristet erteilt, sollte die Befristung nicht unter einem Zeitraum von drei Jahren liegen.
 
 (2) Soweit die Grundbuchblätter, in die ein Versorgungsunternehmen auf Grund einer Genehmigung nach Absatz 1 Einsicht nehmen darf, maschinell geführt werden, darf das Unternehmen die benötigten Angaben aus dem Grundbuch anfordern. Die Übermittlung kann auch im automatisierten Verfahren erfolgen. Die Einzelheiten dieses Verfahrens legt die in § 81 Abs. 2 bestimmte Stelle fest.
 
@@ -928,6 +979,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung
 
 2. die Anlegung des maschinell geführten Grundbuchs einschließlich seiner Freigabe ganz oder teilweise dem Urkundsbeamten der Geschäftsstelle zu übertragen.
 
+Die Landesregierungen können die Ermächtigungen durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen. Die Ermächtigung nach Satz 1 Nummer 2 gilt nicht für die Freigabe eines Datenbankgrundbuchs.
+
 ## Abschnitt XIV: Vermerke über öffentliche Lasten
 
 ### § 93a — Eintragung öffentlicher Lasten
@@ -935,6 +988,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung
 Öffentliche Lasten auf einem Grundstück, die im Grundbuch einzutragen sind oder eingetragen werden können, werden nach Maßgabe des § 10 in der zweiten Abteilung eingetragen.
 
 ### § 93b — Eintragung des Bodenschutzlastvermerks
+
+(1) Auf den Ausgleichsbetrag nach § 25 des Bundes-Bodenschutzgesetzes wird durch einen Vermerk über die Bodenschutzlast hingewiesen. Der Bodenschutzlastvermerk lautet wie folgt: "Bodenschutzlast. Auf dem Grundstück ruht ein Ausgleichsbetrag nach § 25 des Bundes-Bodenschutzgesetzes als öffentliche Last."
 
 (2) Der Bodenschutzlastvermerk wird auf Ersuchen der für die Festsetzung des Ausgleichsbetrags zuständigen Behörde eingetragen und gelöscht. Die zuständige Behörde stellt das Ersuchen auf Eintragung des Bodenschutzlastvermerks, sobald der Ausgleichsbetrag als öffentliche Last entstanden ist. Sie hat um Löschung des Vermerks zu ersuchen, sobald die Last erloschen ist. Die Einhaltung der in den Sätzen 2 und 3 bestimmten Zeitpunkte ist vom Grundbuchamt nicht zu prüfen. Eine Zustimmung des Grundstückseigentümers ist für die Eintragung und die Löschung des Vermerks nicht erforderlich.
 
@@ -963,6 +1018,8 @@ Für die Bestimmung des Datenspeichers für die elektronischen Grundakten, die A
 4. welche Zertifikate mit welchen Daten dieser Signatur zugrunde lagen und
 
 5. wann die Feststellungen nach den Nummern 1 bis 4 getroffen wurden.
+
+Dies gilt nicht für elektronische Dokumente des Grundbuchamts.
 
 (3) Das Grundbuchamt entscheidet vorbehaltlich des Satzes 3 nach pflichtgemäßem Ermessen, ob und in welchem Umfang der in Papierform vorliegende Inhalt der Grundakte in elektronische Dokumente übertragen und in dieser Form zur Grundakte genommen wird. Das Gleiche gilt für Dokumente, die nach der Anlegung der elektronischen Grundakte in Papierform eingereicht werden. Die Landesregierungen oder die von diesen ermächtigten Landesjustizverwaltungen können in der Rechtsverordnung nach § 101 diesbezügliche Verfahrensweisen ganz oder teilweise vorschreiben.
 
@@ -1080,7 +1137,25 @@ Zum Nachweis der Rechtsinhaberschaft ausländischer staatlicher oder öffentlich
 
 5. Für die Anlegung von Grundbuchblättern für ehemals volkseigene Grundstücke ist ein Verfahren nach dem Sechsten Abschnitt der Grundbuchordnung nicht erforderlich, soweit für solche Grundstücke Bestandsblätter im Sinne der Nummer 160 Abs. 1 der Anweisung Nr. 4/87 des Ministers des Innern und Chefs der Deutschen Volkspolizei über Grundbuch und Grundbuchverfahren unter Colidobedingungen - Colido-Grundbuchanweisung - vom 27. Oktober 1987 vorhanden sind oder das Grundstück bereits gebucht war und sich nach der Schließung des Grundbuchs seine Bezeichnung nicht verändert hat.
 
-6. Gegenüber dem Grundbuchamt genügt es zum Nachweis der Befugnis, über beschränkte dingliche Rechte an einem Grundstück, Gebäude oder sonstigen grundstücksgleichen Rechten oder über Vormerkungen zu verfügen, deren Eintragung vor dem 1. Juli 1990 beantragt worden ist und als deren Gläubiger oder sonstiger Berechtigter im Grundbuch a)eine Sparkasse oder Volkseigentum in Rechtsträgerschaft einer Sparkasse,b)ein anderes Kreditinstitut, Volkseigentum in Rechtsträgerschaft eines Kreditinstituts, eine Versicherung oder eine bergrechtliche Gewerkschaft,c)Volkseigentum in Rechtsträgerschaft des Staatshaushalts oder eines zentralen Organs der Deutschen Demokratischen Republik, des Magistrats von Berlin, des Rates eines Bezirks, Kreises oder Stadtbezirks, des Rates einer Stadt oder sonstiger Verwaltungsstellen oder staatlicher Einrichtungen,d)eine juristische Person des öffentlichen Rechts oder ein Sondervermögen einer solchen Person, mit Ausnahme jedoch des Reichseisenbahnvermögens und des Sondervermögens Deutsche Post,eingetragen ist, wenn die grundbuchmäßigen Erklärungen von der Bewilligungsstelle abgegeben werden; § 27 der Grundbuchordnung bleibt unberührt. Bewilligungsstelle ist in den Fällen des Satzes 1 Buchstabe a die Sparkasse, in deren Geschäftsgebiet das Grundstück, Gebäude oder sonstige grundstücksgleiche Recht liegt, und in Berlin die Landesbank, in den übrigen Fällen des Satzes 1 jede Dienststelle des Bundes oder einer bundesunmittelbaren Körperschaft oder Anstalt des öffentlichen Rechts. Für die Löschung a)von Vermerken über die Entschuldung der Klein- und Mittelbauern beim Eintritt in Landwirtschaftliche Produktionsgenossenschaften auf Grund des Gesetzes vom 17. Februar 1954 (GBl. Nr. 23 S. 224),b)von Verfügungsbeschränkungen zugunsten juristischer Personen des öffentlichen Rechts, ihrer Behörden oder von Rechtsträgern sowiec)von Schürf- und Abbauberechtigungengilt Satz 1 entsprechend; Bewilligungsstelle ist in den Fällen des Buchstabens a die Staatsbank Berlin, im Übrigen jede Dienststelle des Bundes. Die Bewilligungsstellen können durch dem Grundbuchamt nachzuweisende Erklärung sich wechselseitig oder andere öffentliche Stellen zur Abgabe von Erklärungen nach Satz 1 ermächtigen. In den vorgenannten Fällen findet § 39 der Grundbuchordnung keine Anwendung. Der Vorlage eines Hypotheken-, Grundschuld- oder Rentenschuldbriefes bedarf es nicht; dies gilt auch bei Eintragung eines Zustimmungsvorbehalts nach § 11c des Vermögensgesetzes. In den Fällen des Satzes 1 Buchstabe c und d soll der Bund oder die von ihm ermächtigte Stelle die Bewilligung im Benehmen mit der obersten Finanzbehörde des Landes erteilen, in dem das Grundstück, Gebäude oder sonstige grundstücksgleiche Recht belegen ist; dies ist vom Grundbuchamt nicht zu prüfen. eine Sparkasse oder Volkseigentum in Rechtsträgerschaft einer Sparkasse, ein anderes Kreditinstitut, Volkseigentum in Rechtsträgerschaft eines Kreditinstituts, eine Versicherung oder eine bergrechtliche Gewerkschaft, Volkseigentum in Rechtsträgerschaft des Staatshaushalts oder eines zentralen Organs der Deutschen Demokratischen Republik, des Magistrats von Berlin, des Rates eines Bezirks, Kreises oder Stadtbezirks, des Rates einer Stadt oder sonstiger Verwaltungsstellen oder staatlicher Einrichtungen, eine juristische Person des öffentlichen Rechts oder ein Sondervermögen einer solchen Person, mit Ausnahme jedoch des Reichseisenbahnvermögens und des Sondervermögens Deutsche Post, von Vermerken über die Entschuldung der Klein- und Mittelbauern beim Eintritt in Landwirtschaftliche Produktionsgenossenschaften auf Grund des Gesetzes vom 17. Februar 1954 (GBl. Nr. 23 S. 224), von Verfügungsbeschränkungen zugunsten juristischer Personen des öffentlichen Rechts, ihrer Behörden oder von Rechtsträgern sowie von Schürf- und Abbauberechtigungen
+6. Gegenüber dem Grundbuchamt genügt es zum Nachweis der Befugnis, über beschränkte dingliche Rechte an einem Grundstück, Gebäude oder sonstigen grundstücksgleichen Rechten oder über Vormerkungen zu verfügen, deren Eintragung vor dem 1. Juli 1990 beantragt worden ist und als deren Gläubiger oder sonstiger Berechtigter im Grundbuch
+
+a) eine Sparkasse oder Volkseigentum in Rechtsträgerschaft einer Sparkasse,
+
+b) ein anderes Kreditinstitut, Volkseigentum in Rechtsträgerschaft eines Kreditinstituts, eine Versicherung oder eine bergrechtliche Gewerkschaft,
+
+c) Volkseigentum in Rechtsträgerschaft des Staatshaushalts oder eines zentralen Organs der Deutschen Demokratischen Republik, des Magistrats von Berlin, des Rates eines Bezirks, Kreises oder Stadtbezirks, des Rates einer Stadt oder sonstiger Verwaltungsstellen oder staatlicher Einrichtungen,
+
+d) eine juristische Person des öffentlichen Rechts oder ein Sondervermögen einer solchen Person, mit Ausnahme jedoch des Reichseisenbahnvermögens und des Sondervermögens Deutsche Post,
+
+eingetragen ist, wenn die grundbuchmäßigen Erklärungen von der Bewilligungsstelle abgegeben werden; § 27 der Grundbuchordnung bleibt unberührt. Bewilligungsstelle ist in den Fällen des Satzes 1 Buchstabe a die Sparkasse, in deren Geschäftsgebiet das Grundstück, Gebäude oder sonstige grundstücksgleiche Recht liegt, und in Berlin die Landesbank, in den übrigen Fällen des Satzes 1 jede Dienststelle des Bundes oder einer bundesunmittelbaren Körperschaft oder Anstalt des öffentlichen Rechts. Für die Löschung
+
+a) von Vermerken über die Entschuldung der Klein- und Mittelbauern beim Eintritt in Landwirtschaftliche Produktionsgenossenschaften auf Grund des Gesetzes vom 17. Februar 1954 (GBl. Nr. 23 S. 224),
+
+b) von Verfügungsbeschränkungen zugunsten juristischer Personen des öffentlichen Rechts, ihrer Behörden oder von Rechtsträgern sowie
+
+c) von Schürf- und Abbauberechtigungen
+
+gilt Satz 1 entsprechend; Bewilligungsstelle ist in den Fällen des Buchstabens a die Staatsbank Berlin, im Übrigen jede Dienststelle des Bundes. Die Bewilligungsstellen können durch dem Grundbuchamt nachzuweisende Erklärung sich wechselseitig oder andere öffentliche Stellen zur Abgabe von Erklärungen nach Satz 1 ermächtigen. In den vorgenannten Fällen findet § 39 der Grundbuchordnung keine Anwendung. Der Vorlage eines Hypotheken-, Grundschuld- oder Rentenschuldbriefes bedarf es nicht; dies gilt auch bei Eintragung eines Zustimmungsvorbehalts nach § 11c des Vermögensgesetzes. In den Fällen des Satzes 1 Buchstabe c und d soll der Bund oder die von ihm ermächtigte Stelle die Bewilligung im Benehmen mit der obersten Finanzbehörde des Landes erteilen, in dem das Grundstück, Gebäude oder sonstige grundstücksgleiche Recht belegen ist; dies ist vom Grundbuchamt nicht zu prüfen.
 
 (2) Als Grundbuch im Sinne der Grundbuchordnung gilt ein Grundbuchblatt, das unter den in Absatz 1 Nr. 5 genannten Voraussetzungen vor Inkrafttreten dieser Verordnung ohne ein Verfahren nach dem Sechsten Abschnitt der Grundbuchordnung oder den §§ 7 bis 17 der Verordnung zur Ausführung der Grundbuchordnung in ihrer im Bundesgesetzblatt Teil III, Gliederungsnummer 315-11-2, veröffentlichen bereinigten Fassung vom 8. August 1935 (RGBl. I S. 1089), die durch Artikel 4 Abs. 1 Nr. 1 des Gesetzes vom 20. Dezember 1993 (BGBl. I S. 2182) aufgehoben worden ist, angelegt worden ist.
 
@@ -1090,26 +1165,50 @@ Zum Nachweis der Rechtsinhaberschaft ausländischer staatlicher oder öffentlich
 
 Die §§ 6, 9, 13, 15 und 17 in der seit dem 9. Oktober 2013 geltenden Fassung sind auch auf Eintragungen anzuwenden, die vor diesem Zeitpunkt beantragt, aber zu diesem Zeitpunkt noch nicht vorgenommen worden sind.
 
-### Anlage 1 — (zu § 22)
+### Anlage 1 — (zu § 22) (Grundbuchblatt)
 
-### Anlage 2a — (zu § 31)
+(Inhalt: nicht darstellbares Muster eines Grundbuchblatts, Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 5 - 15)
 
-### Anlage 2b — (zu § 31)
+### Anlage 2a — (zu § 31) (Unübersichtliches Grundbuchblatt)
 
-### Anlage 3 — (zu § 52 Abs. 1)
+(Inhalt: nicht darstellbares Muster eines unübersichtlichen Grundbuchblatts, Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 16 - 26; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 4 — (zu § 52 Abs. 1)
+### Anlage 2b — (zu § 31) (Neues Grundbuchblatt)
 
-### Anlage 5 — (zu § 52 Abs. 1)
+(Inhalt: nicht darstellbares Muster eines neuen Grundbuchblatts, Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 28 - 36)
 
-### Anlage 6 — (zu § 52 Abs. 1)
+### Anlage 3 — (zu § 52 Abs. 1) (Hypothekenbrief)
 
-### Anlage 7 — (zu § 52 Abs. 1)
+(Inhalt: nicht darstellbares Muster eines Hypothekenbriefes, Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 37)
 
-### Anlage 8 — (zu § 52 Abs. 1)
+### Anlage 4 — (zu § 52 Abs. 1) (Teilhypothekenbrief)
 
-### Anlage 9 — (zu § 58)
+(Inhalt: nicht darstellbares Muster eines Teilhypothekenbriefes, Fundstelle: Anlageband zum BGBl. I 1995 Nr. 6, S. 38)
 
-### Anlage 10a — (zu § 69 Abs. 4)
+### Anlage 5 — (zu § 52 Abs. 1) (Hypothekenbrief über eine Gesamthypothek)
 
-### Anlage 10b — (zu § 69 Abs. 4)
+(Inhalt: nicht darstellbares Muster eines Hypothekenbriefes über eine Gesamthypothek, Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 39)
+
+### Anlage 6 — (zu § 52 Abs. 1) (Gemeinschaftlicher Hypothekenbrief)
+
+(Inhalt: nicht darstellbares Muster eines Hypothekenbriefes, Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 40)
+
+### Anlage 7 — (zu § 52 Abs. 1) (Grundschuldbrief)
+
+(Inhalt: nicht darstellbares Muster eines Grundschuldbriefes, Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 41)
+
+### Anlage 8 — (zu § 52 Abs. 1) (Rentenschuldbrief)
+
+(Inhalt: nicht darstellbares Muster eines Rentenschuldbriefes, Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 42)
+
+### Anlage 9 — (zu § 58) (Erbbaugrundbuch)
+
+(Inhalt: nicht darstellbares Muster eines Erbbaugrundbuchs, Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 44)
+
+### Anlage 10a — (zu § 69 Abs. 4) (In Papierform geführtes Grundbuch)
+
+(Inhalt: nicht darstellbares Muster eines in Papierform geführtes Grundbuchblatts Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 54 - 62)
+
+### Anlage 10b — (zu § 69 Abs. 4) (Maschinell geführtes Grundbuchblatt)
+
+(Inhalt: nicht darstellbares Muster eines maschinell geführtes Grundbuchblatts Fundstelle: Anlageband zum BGBl. I 1995, Nr. 6, S. 63 - 68)

@@ -1,5 +1,4 @@
-# Gesetz über die Rechtsstellung ausländischer Streitkräfte bei
-vorübergehenden Aufenthalten in der Bundesrepublik Deutschland
+# Gesetz über die Rechtsstellung ausländischer Streitkräfte bei vorübergehenden Aufenthalten in der Bundesrepublik Deutschland
 
 **Abkürzung:** SkAufG
 **Ausfertigungsdatum:** 1995-07-20
@@ -121,8 +120,7 @@ Mitglieder ausländischer Streitkräfte, die zum militärischen Personal gehöre
 
 (7) In der Vereinbarung sind die zuständigen deutschen und ausländischen Behörden sowie die Bundeswehr und die beteiligten Streitkräfte auf enge Zusammenarbeit in allen Belangen des Umweltschutzes zu verpflichten. Dies gilt insbesondere bei der Vorbereitung von Übungen.
 
-### § 13 — Führerscheine, Luftfahrerscheine, Befähigungszeugnisse für
-militärische Wasserfahrzeuge
+### § 13 — Führerscheine, Luftfahrerscheine, Befähigungszeugnisse für militärische Wasserfahrzeuge
 
 (1) Führerscheine oder andere Erlaubnisscheine, die den Mitgliedern ausländischer Streitkräfte von einer Behörde des ausländischen Staates zum Führen dienstlicher Land-, Wasser- oder Luftfahrzeuge erteilt worden sind, berechtigen zum Führen solcher Land-, Wasser- oder Luftfahrzeuge auch im Bundesgebiet. Sie sind in einer deutschen Übersetzung mitzuführen.
 
@@ -221,6 +219,9 @@ Verpflichtungen der ausländischen Streitkräfte, die sich aus Artikel 2 § 12 A
 ### § 5
 
 Für die Abgeltung von Schäden finden die Artikel 6, 8 bis 14 und 25 des Gesetzes zum NATO-Truppenstatut und zu den Zusatzvereinbarungen vom 18. August 1961 (BGBl. 1961 II S. 1183) in der jeweils geltenden Fassung entsprechende Anwendung.
+
+
+Dieses Gesetz findet keine Anwendung auf Militärattachés eines ausländischen Staates in der Bundesrepublik Deutschland, die Mitglieder ihrer Stäbe sowie andere Militärpersonen, die in der Bundesrepublik Deutschland einen diplomatischen oder konsularischen Status haben.
 
 
 Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.

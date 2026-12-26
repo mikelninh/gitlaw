@@ -1,5 +1,4 @@
-# Gesetz zur Sicherung der Neutralität der Bundesanstalt für Arbeit bei
-Arbeitskämpfen
+# Gesetz zur Sicherung der Neutralität der Bundesanstalt für Arbeit bei Arbeitskämpfen
 
 **Abkürzung:** AFG§116G
 **Ausfertigungsdatum:** 1986-05-15

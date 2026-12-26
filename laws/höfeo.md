@@ -2,7 +2,8 @@
 
 **Abkürzung:** HöfeO
 **Ausfertigungsdatum:** 1947-04-24
-**Stand:** Neugefasst durch Bek. v. 26.7.1976 I 1933;
+**Stand:** zuletzt geändert durch Art. 1 G v. 4.12.2024 I Nr. 395
+**Hinweis:** Neugefasst durch Bek. v. 26.7.1976 I 1933;
 
 ---
 
@@ -59,6 +60,8 @@ Wenn der Erblasser keine andere Bestimmung trifft, sind als Hoferben kraft Geset
 2. in zweiter Linie der Miterbe, hinsichtlich dessen der Erblasser durch die Ausbildung oder durch Art und Umfang der Beschäftigung auf dem Hof hat erkennen lassen, daß er den Hof übernehmen soll;
 
 3. in dritter Linie der älteste der Miterben oder, wenn in der Gegend Jüngstenrecht Brauch ist, der jüngste von ihnen.
+
+Liegen die Voraussetzungen der Nummer 2 bei mehreren Miterben vor, ohne daß erkennbar ist, wer von ihnen den Hof übernehmen sollte, so ist unter diesen Miterben der älteste oder, wenn Jüngstenrecht Brauch ist, der jüngste als Hoferbe berufen.
 
 (2) In der zweiten Hoferbenordnung scheidet der Ehegatte als Hoferbe aus,
 
@@ -128,8 +131,7 @@ Der Hoferbe kann den Anfall des Hofes durch Erklärung gegenüber dem Gericht au
 
 (10) Die Vorschriften der Absätze 2 bis 5 gelten sinngemäß für die Ansprüche von Pflichtteilsberechtigten, Vermächtnisnehmern sowie des überlebenden Ehegatten, der den Ausgleich des Zugewinns (§ 1371 Abs. 2 und 3 des Bürgerlichen Gesetzbuchs) verlangt.
 
-### § 13 — Ergänzung der Abfindung wegen Wegfalls des höferechtlichen
-Zwecks
+### § 13 — Ergänzung der Abfindung wegen Wegfalls des höferechtlichen Zwecks
 
 (1) Veräußert der Hoferbe innerhalb von zwanzig Jahren nach dem Erbfall den Hof, so können die nach § 12 Berechtigten unter Anrechnung einer bereits empfangenen Abfindung die Herausgabe des erzielten Erlöses zu dem Teil verlangen, der ihrem nach dem allgemeinen Recht bemessenen Anteil am Nachlaß oder an dessen Wert entspricht. Dies gilt auch, wenn zum Hof gehörende Grundstücke einzeln oder nacheinander veräußert werden und die dadurch erzielten Erlöse insgesamt ein Zehntel des Hofeswertes (§ 12 Abs. 2) übersteigen, es sei denn, daß die Veräußerung zur Erhaltung des Hofes erforderlich war. Eine Übergabe des Hofes im Wege der vorweggenommenen Erbfolge gilt nicht als Veräußerung im Sinne des Satzes 1. Wird der Hof in eine Gesellschaft eingebracht, so gilt der Verkehrswert des Hofes im Zeitpunkt der Einbringung als Veräußerungserlös.
 
@@ -142,6 +144,8 @@ Zwecks
 a) wesentliche Teile des Hofeszubehörs veräußert oder verwertet, es sei denn, daß dies im Rahmen einer ordnungsmäßigen Bewirtschaftung liegt, oder
 
 b) den Hof oder Teile davon auf andere Weise als land- oder forstwirtschaftlich nutzt
+
+und dadurch erhebliche Gewinne erzielt.
 
 (5) Von dem Erlös sind die durch die Veräußerung oder Verwertung entstehenden öffentlichen Abgaben, die vom Hoferben zu tragen sind, abzusetzen. Erlösminderungen, die auf einer vom Hoferben aufgenommenen dinglichen Belastung des Hofes beruhen, sind dem erzielten Erlös hinzuzurechnen, es sei denn, daß die Aufnahme der Belastung im Rahmen einer ordnungsmäßigen Bewirtschaftung lag. Ein Erlös, den zu erzielen der Hoferbe wider Treu und Glauben unterlassen hat, wird hinzugerechnet. Von dem Erlös ist der Teil abzusetzen, der bei wirtschaftlicher Betrachtungsweise auf eigenen Leistungen des Hoferben beruht oder dessen Herausgabe aus anderen Gründen nicht der Billigkeit entsprechen würde. Von dem Erlös ist abzusetzen ein Viertel des Erlöses, wenn die Veräußerung oder Verwertung später als zehn Jahre, die Hälfte des Erlöses, wenn sie später als fünfzehn Jahre nach dem Erbfall erfolgt.
 
@@ -162,6 +166,8 @@ b) den Hof oder Teile davon auf andere Weise als land- oder forstwirtschaftlich 
 a) der Eigentümer durch Ehevertrag oder Verfügung von Todes wegen,
 
 b) das Gericht auf Antrag eines Beteiligten aus wichtigem Grunde
+
+verlängern, beschränken oder aufheben.
 
 (2) Steht dem überlebenden Ehegatten die Verwaltung und Nutznießung nicht zu oder endet sie, so kann er, wenn er Miterbe oder pflichtteilsberechtigt ist und auf ihm nach § 12 zustehende Ansprüche sowie auf alle Ansprüche aus der Verwendung eigenen Vermögens für den Hof verzichtet, vom Hoferben auf Lebenszeit den in solchen Verhältnissen üblichen Altenteil verlangen. Der Altenteilsanspruch erlischt, wenn der überlebende Ehegatte eine neue Ehe eingeht. Er kann in diesem Fall vom Hoferben die Zahlung eines Kapitals verlangen, das dem Wert des Altenteils entspricht, jedoch nicht mehr als den Betrag, der ihm ohne Verzicht bei der Erbauseinandersetzung zugekommen sein würde.
 
@@ -194,6 +200,8 @@ b) das Gericht auf Antrag eines Beteiligten aus wichtigem Grunde
 (3) Soweit nach den Vorschriften des Grundstücksverkehrsgesetzes eine Genehmigung erforderlich ist, wird sie durch das Gericht erteilt.
 
 ### § 18 — Zuständigkeit der Gerichte
+
+(1) Für die Entscheidung über alle Anträge und Streitigkeiten, die sich bei Anwendung der Höfeordnung ergeben, sowie aus Abmachungen der Beteiligten hierüber sind die im Gesetz über das gerichtliche Verfahren in Landwirtschaftssachen vom 21. Juli 1953 (Bundesgesetzbl. I S. 667), zuletzt geändert durch Artikel 2 des Gesetzes vom 8. Juli 1975 (Bundesgesetzbl. I S. 1863), genannten Gerichte ausschließlich zuständig.
 
 (2) Diese Gerichte sind auch zuständig für die Entscheidung der Frage, wer kraft Gesetzes oder kraft Verfügung von Todes wegen Hoferbe eines Hofes geworden ist, und für die Ausstellung eines Erbscheins oder eines Europäischen Nachlasszeugnisses. In dem Erbschein oder dem Europäischen Nachlasszeugnis ist der Hoferbe als solcher aufzuführen. Auf Antrag eines Beteiligten ist in dem Erbschein lediglich die Hoferbfolge zu bescheinigen.
 

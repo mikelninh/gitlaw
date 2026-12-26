@@ -66,6 +66,8 @@ Im Sinne dieser Verordnung sind
 
 3. das Verfahren nach Anhang IV Modul C, D oder E der Richtlinie 92/42/EWG des Rates, bei gasbefeuerten Heizkesseln und Brennern auch die EG-Prüfung nach Anhang II Nr. 5 der Richtlinie 90/396/EWG des Rates vom 29. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Gasverbrauchseinrichtungen (ABl. EG Nr. L 196 S. 15) (Gasverbrauchseinrichtungsrichtlinie), geändert durch Artikel 10 der Richtlinie 93/68/EWG des Rates vom 22. Juli 1993 (ABl. EG Nr. L 220 S. 1), eingehalten wurde.
 
+In der den Geräten beigefügten EG-Konformitätserklärung müssen die Parameter festgelegt werden, nach denen die Heizkessel, die aus den Geräten zusammengebaut werden, die Anforderungen des § 3 Abs. 1 Satz 2 erfüllen können.
+
 (2) Heizkessel, bei deren Zusammenbau ein Gerät verwendet wird, das mit einer CE-Kennzeichnung nach dieser Verordnung versehen ist, dürfen nur in den Verkehr gebracht werden, wenn sie mit der CE-Kennzeichnung nach § 5 Abs. 1 und 2 versehen sind und wenn dem Heizkessel eine EG-Konformitätserklärung in deutscher Sprache beigefügt ist, durch die der Hersteller oder sein in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassener Bevollmächtigter bestätigt, daß
 
 1. der serienmäßig hergestellte Heizkessel entsprechend den Parametern nach Absatz 1 Satz 2 zusammengebaut worden ist und
@@ -100,6 +102,8 @@ Im Sinne dieser Verordnung sind
 
 3. Zertifizierungsstelle für Bescheinigungen nach Modul C, D und E
 
+anerkennen, wenn sie oder die bei ihr Beschäftigten nach ihrer Ausbildung, Fachkenntnis, persönlichen Zuverlässigkeit, ihrer Unparteilichkeit und ihren Leistungen Gewähr dafür bieten, daß diese Aufgaben sachgerecht wahrgenommen werden und sie über Mittel verfügen, die zur angemessenen Erfüllung der mit der Durchführung der Prüfungen verbundenen technischen und administrativen Aufgaben erforderlich sind sowie eine ausreichende Haftpflichtversicherung nachgewiesen haben. Das Bestehen einer Haftpflichtversicherung kann durch eine Berufshaftpflichtversicherung nachgewiesen werden. Die Anerkennungen gelten auch in den anderen Ländern.
+
 (2) Prüf-, Überwachungs- und Zertifizierungsstellen, die von einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum anerkannt worden sind, stehen entsprechend dieser Anerkennung den nach Absatz 1 anerkannten Stellen gleich.
 
 (3) Die §§ 3 bis 12 der BauPG-PÜZ-Anerkennungsverordnung vom 6. Juni 1996 (BGBl. I S. 798) sind entsprechend anzuwenden.
@@ -110,9 +114,16 @@ Ordnungswidrig im Sinne des § 8 Absatz 1 des Bauproduktengesetzes handelt, wer 
 
 ### Anhang 1 — Wirkungsgradanforderungen
 
-*) Einschließlich Brennwertkessel für flüssige Brennstoffe
+(Fundstelle des Originaltextes: BGBl. I 1998, 801)
 
-++) Kessel-Eintrittstemperatur (Rücklauftemperatur)
+| Heizkesseltyp | Leistungsintervalle | Wirkungsgrad bei Nennleistung | Wirkungsgrad bei Teillast |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  |  | Mittlere Kesseltemperatur (in Grad C) | Formel der Wirkungsgradanforderung | Mittlere Kesseltemperatur (in Grad C) | Formel der Wirkungsgradanforderung |
+|  | kW |  | (in %) |  | (in %) |
+| Standardheizkessel | 4 bis 400 | 70 | >= 84 + 2 logPn | >= 50 | >= 80 + 3 logPn |
+| Niedertemperaturheizkessel*) | 4 bis 400 | 70 | >= 87,5 + 1,5 logPn | 40 | >= 87,5 + 1,5 logPn |
+| Brennwertkessel | 4 bis 400 | 70 | >= 91 + 1 logPn | 30++) | >= 97 + 1 logPn |
+| *) Einschließlich Brennwertkessel für flüssige Brennstoffe ++) Kessel-Eintrittstemperatur (Rücklauftemperatur) |  |  |  |  |  |
 
 ### Anhang 2 — (weggefallen)
 
@@ -120,4 +131,14 @@ Ordnungswidrig im Sinne des § 8 Absatz 1 des Bauproduktengesetzes handelt, wer 
 
 ### Anhang 3
 
-1. CE-Konformitätskennzeichnung Die CE-Konformitätskennzeichnung besteht aus den Buchstaben "CE" mit folgendem Schriftbild:
+(Fundstelle des Originaltextes: BGBl. I 1998, 801; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. CE-Konformitätskennzeichnung
+
+Die CE-Konformitätskennzeichnung besteht aus den Buchstaben "CE" mit folgendem Schriftbild:
+
+(nicht darstellbare Abbildung (Raster), Fundstelle: BGBl. I 1998, 801)
+
+Bei Verkleinerung oder Vergrößerung der CE-Kennzeichnung müssen die sich aus dem oben abgebildeten Raster ergebenden Proportionen eingehalten werden. Die verschiedenen Bestandteile der CE-Kennzeichnung müssen etwa gleich hoch sein; die Mindesthöhe beträgt 5 mm. Zusätzlich zu der CE-Kennzeichnung sind die beiden letzten Ziffern des Jahres, in dem die CE-Kennzeichnung angebracht wurde, anzubringen.
+
+2. (weggefallen)

@@ -2,7 +2,7 @@
 
 **Abkürzung:** BlauzungenV
 **Ausfertigungsdatum:** 2002-03-22
-**Stand:** Neugefasst durch Bek. v. 30.6.2015 I 1095
+**Hinweis:** Neugefasst durch Bek. v. 30.6.2015 I 1095
 
 ---
 
@@ -10,17 +10,37 @@
 
 (1) Im Sinne dieser Verordnung liegen vor:
 
-1. Blauzungenkrankheit, wenn diese durch a)virologische Untersuchung (Virus- oder Genomnachweis) oderb)serologische Untersuchung in Verbindung mit klinischen oder epizootiologischen Befundenfestgestellt ist; virologische Untersuchung (Virus- oder Genomnachweis) oder serologische Untersuchung in Verbindung mit klinischen oder epizootiologischen Befunden
+1. Blauzungenkrankheit, wenn diese durch
+
+a) virologische Untersuchung (Virus- oder Genomnachweis) oder
+
+b) serologische Untersuchung in Verbindung mit klinischen oder epizootiologischen Befunden
+
+festgestellt ist;
 
 2. Verdacht auf Blauzungenkrankheit, wenn das Ergebnis der klinischen Untersuchung in Verbindung mit epizootiologischen Anhaltspunkten, insbesondere dem Auftreten des Vektors, den Ausbruch der Blauzungenkrankheit befürchten lässt.
 
 (2) Im Sinne dieser Verordnung sind:
 
-1. Empfängliche Tiere: Wiederkäuer,
+1. Empfängliche Tiere:
 
-2. Vektor: Insekten der Gattung Culicoida,
+Wiederkäuer,
 
-3. Epizootiologische Nachforschungen: Nachforschungen zur Ermittlung a)der mutmaßlichen Zeitspanne seit Einschleppung des Erregers der Blauzungenkrankheit in einen Betrieb,b)der Ansteckungsquelle im betroffenen Betrieb sowie weiterer Betriebe, deren empfängliche Tiere sich aus dieser Quelle angesteckt haben können,c)von Vorkommen und Verteilung des Vektors undd)der aus einem oder in einen betroffenen Betrieb verbrachten empfänglichen Tiere sowie der aus einem solchen Betrieb verbrachten verendeten empfänglichen Tiere. der mutmaßlichen Zeitspanne seit Einschleppung des Erregers der Blauzungenkrankheit in einen Betrieb, der Ansteckungsquelle im betroffenen Betrieb sowie weiterer Betriebe, deren empfängliche Tiere sich aus dieser Quelle angesteckt haben können, von Vorkommen und Verteilung des Vektors und der aus einem oder in einen betroffenen Betrieb verbrachten empfänglichen Tiere sowie der aus einem solchen Betrieb verbrachten verendeten empfänglichen Tiere.
+2. Vektor:
+
+Insekten der Gattung Culicoida,
+
+3. Epizootiologische Nachforschungen:
+
+Nachforschungen zur Ermittlung
+
+a) der mutmaßlichen Zeitspanne seit Einschleppung des Erregers der Blauzungenkrankheit in einen Betrieb,
+
+b) der Ansteckungsquelle im betroffenen Betrieb sowie weiterer Betriebe, deren empfängliche Tiere sich aus dieser Quelle angesteckt haben können,
+
+c) von Vorkommen und Verteilung des Vektors und
+
+d) der aus einem oder in einen betroffenen Betrieb verbrachten empfänglichen Tiere sowie der aus einem solchen Betrieb verbrachten verendeten empfänglichen Tiere.
 
 ### § 2 — (weggefallen)
 
@@ -28,9 +48,19 @@
 
 (1) Im Falle des Verdachts auf Blauzungenkrankheit in einem Betrieb ordnet die zuständige Behörde in Bezug auf den betroffenen Betrieb
 
-1. hinsichtlich der empfänglichen Tiere a)die behördliche Beobachtung,b)die regelmäßige klinische Untersuchung der lebenden und die pathologisch-anatomische Untersuchung der verendeten Tiere durch den beamteten Tierarzt sowie die virologische oder serologische Untersuchung der seuchenverdächtigen Tiere,c)Aufzeichnungen über den Bestand der Tiere und deren tägliche Anpassung an Bestandsveränderungen durch Verenden oder Geburt,d)die unschädliche Beseitigung der verendeten Tiere sowie die behördliche Beobachtung, die regelmäßige klinische Untersuchung der lebenden und die pathologisch-anatomische Untersuchung der verendeten Tiere durch den beamteten Tierarzt sowie die virologische oder serologische Untersuchung der seuchenverdächtigen Tiere, Aufzeichnungen über den Bestand der Tiere und deren tägliche Anpassung an Bestandsveränderungen durch Verenden oder Geburt, die unschädliche Beseitigung der verendeten Tiere sowie
+1. hinsichtlich der empfänglichen Tiere
+
+a) die behördliche Beobachtung,
+
+b) die regelmäßige klinische Untersuchung der lebenden und die pathologisch-anatomische Untersuchung der verendeten Tiere durch den beamteten Tierarzt sowie die virologische oder serologische Untersuchung der seuchenverdächtigen Tiere,
+
+c) Aufzeichnungen über den Bestand der Tiere und deren tägliche Anpassung an Bestandsveränderungen durch Verenden oder Geburt,
+
+d) die unschädliche Beseitigung der verendeten Tiere sowie
 
 2. epizootiologische Nachforschungen
+
+an.
 
 (1a) Die zuständige Behörde kann für Betriebe, für die sie die behördliche Beobachtung angeordnet hat, die Behandlung der Tiere, ihres Stalles oder sonstigen Standortes mit zugelassenen Insektiziden anordnen, soweit dies zur Bekämpfung der Tierseuche erforderlich ist.
 
@@ -50,15 +80,25 @@ Nach amtlicher Feststellung macht die zuständige Behörde den Ausbruch der Blau
 
 (3) Die zuständige Behörde ordnet, vorbehaltlich des Satzes 2, bei allen empfängliche Tiere haltenden Betrieben, die in dem Gebiet um den betroffenen Betrieb mit einem Radius von 20 Kilometern liegen, die Maßnahmen nach § 3 Absatz 1 an. Die zuständige Behörde kann unter Berücksichtigung epidemiologischer, geographischer, ökologischer oder meteorologischer Gesichtspunkte
 
-1. Anordnungen nach Satz 1 für a)ein größeres oderb)ein kleineresGebiet als das in Satz 1 genannte erlassen oder ein größeres oder ein kleineres
+1. Anordnungen nach Satz 1 für
+
+a) ein größeres oder
+
+b) ein kleineres
+
+Gebiet als das in Satz 1 genannte erlassen oder
 
 2. von einer solchen Anordnung absehen,
+
+soweit Belange der Tierseuchenbekämpfung dies erfordern oder, in den Fällen der Nummer 1 Buchstabe b oder der Nummer 2, solche Belange nicht entgegenstehen.
 
 (4) Die zuständige Behörde legt ferner unter Berücksichtigung der geographischen, verwaltungstechnischen, ökologischen und epizootiologischen Bedingungen sowie vorbehaltlich des Satzes 2
 
 1. das Gebiet um den betroffenen Betrieb mit einem Radius von mindestens 100 Kilometern als Sperrgebiet sowie
 
 2. das Gebiet um das Sperrgebiet in einer Tiefe von 50 Kilometern als Beobachtungsgebiet
+
+fest. Bei der Festsetzung eines Sperrgebietes oder eines Beobachtungsgebietes sind die Bestimmungen eines nicht unmittelbar geltenden Rechtsaktes der Europäischen Gemeinschaft oder der Europäischen Union zu beachten, der auf Grund des Artikels 8 Absatz 2 Buchstabe d oder Absatz 3 der Richtlinie 2000/75/EG in der jeweils geltenden Fassung erlassen und vom Bundesministerium im Bundesanzeiger bekannt gemacht worden ist.
 
 (5) Die zuständige Behörde ordnet die Durchführung epizootiologischer Nachforschungen im Sperrgebiet und im Beobachtungsgebiet an.
 
@@ -79,6 +119,8 @@ Wird auf dem Gebiet eines benachbarten Mitgliedstaates oder eines Drittlandes de
 1. die Untersuchungen nach § 3 Absatz 1 Nummer 1 Buchstabe b und
 
 2. die Ergebnisse der epizootiologischen Nachforschungen nach § 3 Absatz 1 Nummer 2
+
+den Seuchenverdacht nicht bestätigt haben.
 
 ### § 8 — Ordnungswidrigkeiten
 

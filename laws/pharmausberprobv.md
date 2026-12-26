@@ -1,5 +1,4 @@
-# Verordnung über die Erprobung einer neuen Ausbildungsform für die
-Berufsausbildung zum Pharmakanten/zur Pharmakantin
+# Verordnung über die Erprobung einer neuen Ausbildungsform für die Berufsausbildung zum Pharmakanten/zur Pharmakantin
 
 **Abkürzung:** PharmAusbErprobV
 **Ausfertigungsdatum:** 2002-06-12

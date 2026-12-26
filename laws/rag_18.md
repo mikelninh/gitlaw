@@ -1,7 +1,4 @@
-# Achtzehntes Gesetz über die Anpassung der Renten aus den gesetzlichen
-Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der
-gesetzlichen Unfallversicherung und der Altersgelder in der Altershilfe für
-Landwirte
+# Achtzehntes Gesetz über die Anpassung der Renten aus den gesetzlichen Rentenversicherungen sowie über die Anpassung der Geldleistungen aus der gesetzlichen Unfallversicherung und der Altersgelder in der Altershilfe für Landwirte
 
 **Abkürzung:** RAG 18
 **Ausfertigungsdatum:** 1975-04-28
@@ -13,8 +10,7 @@ Landwirte
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Abschnitt: Anpassung der Renten aus den
-gesetzlichen Rentenversicherungen
+## Erster Abschnitt: Anpassung der Renten aus den gesetzlichen Rentenversicherungen
 
 ### § 1
 
@@ -36,6 +32,22 @@ gesetzlichen Rentenversicherungen
 
 (1) Renten nach Artikel 2 §§ 32 bis 35 des Arbeiterrentenversicherungs-Neuregelungsgesetzes und Artikel 2 §§ 31 bis 34 des Angestelltenversicherungs-Neuregelungsgesetzes sind so anzupassen, daß sich eine Rente ergibt, wie sie sich nach Anwendung der Ruhensvorschriften ergeben würde, wenn die Rente erneut umgestellt und dabei vor Anwendung der Ruhensvorschriften der ungekürzte Rentenbetrag ohne Kinderzuschuß für jedes Kind und ohne Steigerungsbeträge aus Beiträgen der Höherversicherung mit 3,859 vervielfältigt und der Kinderzuschuß für jedes Kind nach der allgemeinen Bemessungsgrundlage für das Jahr 1975 berechnet würde; Abweichungen infolge Abrundungen sind zulässig. § 2 Abs. 1 Satz 2 ist anzuwenden.
 
+(2) Artikel 2 § 34 des Arbeiterrentenversicherungs-Neuregelungsgesetzes und Artikel 2 § 33 des Angestelltenversicherungs-Neuregelungsgesetzes sind mit der Maßgabe anzuwenden, daß an Stelle der in diesen Vorschriften genannten Werte die nachstehenden Werte zugrunde zu legen sind:
+
+| Bei einer Versicherungsdauer von ... Jahren | Versichertenrenten DM/Monat | Witwen- und Witwerrenten DM/Monat |
+| --- | --- | --- |
+| 50 und mehr | 2.065,00 | 1.239,00 |
+| 49 | 2.023,70 | 1.214,30 |
+| 48 | 1.982,40 | 1.189,50 |
+| 47 | 1.941,10 | 1.164,70 |
+| 46 | 1.899,80 | 1.139,90 |
+| 45 | 1.858,50 | 1.115,10 |
+| 44 | 1.817,20 | 1.090,40 |
+| 43 | 1.775,90 | 1.065,60 |
+| 42 | 1.734,60 | 1.040,80 |
+| 41 | 1.693,30 | 1.016,00 |
+| 40 und weniger | 1.652,00 | 991,20 |
+
 (3) Die Verordnung über die Anwendung der Ruhensvorschriften der Reichsversicherungsordnung und des Angestelltenversicherungsgesetzes auf umzustellende Renten der Rentenversicherungen der Arbeiter und Angestellten vom 9. Juli 1957 (Bundesgesetzbl. I S. 704) findet mit der Maßgabe Anwendung, daß in § 1 Abs. 3 und § 2 Abs. 4 der Verordnung an die Stelle des Betrags von 7.650 Deutsche Mark der Betrag von 28.084 Deutsche Mark, in § 3 Abs. 1 der Verordnung an die Stelle des Betrags von 171,60 Deutsche Mark der Betrag von 663,00 Deutsche Mark, an die Stelle des Betrags von 471,60 Deutsche Mark der Betrag von 1.820,70 Deutsche Mark und in § 3 Abs. 2 der Verordnung an die Stelle des Betrags von 4.281 Deutsche Mark der Betrag von 16.520 Deutsche Mark tritt.
 
 ### § 4
@@ -47,6 +59,8 @@ gesetzlichen Rentenversicherungen
 a) bei Renten aus Versicherungsfällen nach dem 31. Dezember 1956 und bei Renten mit Leistungen oder Leistungsanteilen aus der knappschaftlichen Rentenversicherung, wenn sie nach § 2,
 
 b) bei den übrigen Renten aus Versicherungsfällen vor dem 1. Januar 1957, wenn sie nach § 3
+
+angepaßt würden.
 
 ### § 5
 
@@ -72,12 +86,13 @@ Leistungen nach den §§ 27 und 28 des Sozialversicherungs-Angleichungsgesetzes 
 
 Die Vorschriften dieses Abschnitts gelten im Saarland unter Berücksichtigung der Fassung, in der die in den §§ 1 bis 7 aufgeführten Vorschriften im Saarland anzuwenden sind, und zwar auch für Renten, die nach Artikel 2 § 15 des Gesetzes Nr. 591 zur Einführung des Arbeiterrentenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlandes S. 779), Artikel 2 § 17 des Gesetzes Nr. 590 zur Einführung des Angestelltenversicherungs-Neuregelungsgesetzes im Saarland vom 13. Juli 1957 (Amtsblatt des Saarlandes S. 789) und Artikel 4 § 9 des Gesetzes Nr. 635 zur Einführung des Reichsknappschaftsgesetzes und des Knappschaftsrentenversicherungs-Neuregelungsgesetzes im Saarland vom 18. Juni 1958 (Amtsblatt des Saarlandes S. 1099) gewährt werden.
 
-## Zweiter Abschnitt: Anpassung der Geldleistungen
-und des Pflegegeldes aus der gesetzlichen Unfallversicherung
+## Zweiter Abschnitt: Anpassung der Geldleistungen und des Pflegegeldes aus der gesetzlichen Unfallversicherung
 
 ### § 9
 
 (1) In der gesetzlichen Unfallversicherung werden aus Anlaß der Veränderung der durchschnittlichen Bruttolohn- und -gehaltssumme zwischen den Kalenderjahren 1973 und 1974 die vom Jahresarbeitsverdienst abhängigen Geldleistungen für Unfälle, die im Jahre 1973 oder früher eingetreten sind, und das Pflegegeld für Bezugszeiten vom 1. Januar 1976 an nach Maßgabe der §§ 10 und 11 angepaßt.
+
+(2) Absatz 1 gilt nicht, soweit die Geldleistungen in der landwirtschaftlichen Unfallversicherung nach einem durchschnittlichen Jahresarbeitsverdienst berechnet sind, soweit die Geldleistungen auf Grund des § 13 Abs. 2 des Siebzehnten Rentenanpassungsgesetzes gewährt werden.
 
 (3) Als Geldleistung im Sinne des Absatzes 1 gilt auch eine Leistung nach § 27 des Sozialversicherungs-Angleichungsgesetzes Saar vom 15. Juni 1963 (Bundesgesetzbl. I S. 402), die von einem Träger der gesetzlichen Unfallversicherung zu gewähren ist.
 
@@ -93,8 +108,7 @@ und des Pflegegeldes aus der gesetzlichen Unfallversicherung
 
 Der vervielfältigte Jahresarbeitsverdienst darf den Betrag von 36.000 Deutsche Mark nicht übersteigen, es sei denn, daß gemäß § 575 Abs. 2 Satz 2 und 3 der Reichsversicherungsordnung ein höherer Betrag bestimmt worden ist. In diesem Fall tritt an die Stelle des Betrags von 36.000 Deutsche Mark der höhere Betrag.
 
-## Dritter Abschnitt: Anpassung der Altersgelder in
-der Altershilfe für Landwirte
+## Dritter Abschnitt: Anpassung der Altersgelder in der Altershilfe für Landwirte
 
 ### § 12
 
@@ -114,6 +128,8 @@ In der Altershilfe für Landwirte werden wegen der Veränderung der allgemeinen 
 
 (2) Ergibt eine spätere Überprüfung, daß die Anpassung fehlerhaft ist, so ist sie zu berichtigen. Die Leistung ist in ihrer bisherigen Höhe bis zum Ablauf des Monats zu gewähren, in dem der Berichtigungsbescheid zugestellt wird. Eine Rückforderung überzahlter Beträge findet nicht statt. Die Berichtigung ist nur innerhalb eines Jahres nach dem Zeitpunkt, von dem an die Anpassung der Leistung nach diesem Gesetz wirksam wird, zulässig.
 
+(3) Die §§ 627 und 1300 der Reichsversicherungsordnung, § 79 des Angestelltenversicherungsgesetzes und § 93 Abs. 1 des Reichsknappschaftsgesetzes bleiben unberührt.
+
 ### (XXXX) §§ 15 bis 19
 
 ## Sechster Abschnitt: Schlußvorschriften
@@ -131,3 +147,5 @@ Die Erhöhungsbeträge auf Grund dieses Gesetzes bleiben vom 1. Juli bis 31. Dez
 Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) auch im Land Berlin.
 
 ### § 23
+
+Es treten in Kraft: § 17 mit Ausnahme von Nummer 3, § 18 und § 21 mit Wirkung vom 1. Januar 1975, § 15 Nr. 1 und § 17 Nr. 3 am 1. Januar 1976, die übrigen Vorschriften am Tag nach der Verkündung.

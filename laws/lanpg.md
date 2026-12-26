@@ -2,11 +2,24 @@
 
 **Abkürzung:** LAnpG
 **Ausfertigungsdatum:** 1990-06-29
-**Stand:** Neugefasst durch Bek. v. 3.7.1991 I 1418;
+**Stand:** zuletzt geändert durch Art. 136 G v. 10.8.2021 I 3436
+**Hinweis:** Neugefasst durch Bek. v. 3.7.1991 I 1418;
 
 ---
 
 ### Inhaltsübersicht
+
+| 1. | Abschnitt: | Grundsätze |
+| --- | --- | --- |
+| 2. | Abschnitt: | Teilung und Zusammenschluß von landwirtschaftlichen Produktionsgenossenschaften |
+| 3. | Abschnitt: | Umwandlung von landwirtschaftlichen Produktionsgenossenschaften durch Formwechsel |
+| 4. | Abschnitt: | Umwandlung von kooperativen Einrichtungen durch Formwechsel |
+| 5. | Abschnitt: | Auflösung einer LPG |
+| 6. | Abschnitt: | Ausscheiden aus einer LPG |
+| 7. | Abschnitt: | Rechtsverhältnisse an genossenschaftlich genutztem Boden, der im Eigentum Dritter steht |
+| 8. | Abschnitt: | Verfahren zur Feststellung und Neuordnung der Eigentumsverhältnisse |
+| 9. | Abschnitt: | Gerichtliches Verfahren in Landwirtschaftssachen |
+| 10. | Abschnitt: | Schlußbestimmungen |
 
 ## 1. Abschnitt: Grundsätze
 
@@ -30,8 +43,7 @@ Die Vorstandsmitglieder einer landwirtschaftlichen Produktionsgenossenschaft hab
 
 Ansprüche, die sich nach den Vorschriften der §§ 3a, 28 Abs. 2, § 37 Abs. 2, § 44 Abs. 1 und § 51a Abs. 1 und 2 ergeben, verjähren in zehn Jahren. Die Verjährung eines Anspruchs nach Satz 1 beginnt mit dem Schluß des Jahres, in dem er entstanden ist. Die in § 257 des Handelsgesetzbuchs genannten Unterlagen sind über die dort bestimmten Fristen hinaus zehn Jahre aufzubewahren.
 
-## 2. Abschnitt: Teilung und Zusammenschluß von
-landwirtschaftlichen Produktionsgenossenschaften
+## 2. Abschnitt: Teilung und Zusammenschluß von landwirtschaftlichen Produktionsgenossenschaften
 
 ### § 4 — Zulässigkeit der Teilung
 
@@ -185,8 +197,7 @@ Den Gläubigern der am Zusammenschluß beteiligten LPG ist, wenn sie sich binnen
 
 (4) Die Vorschriften der Absätze 1 und 2 gelten entsprechend, wenn an den Strukturänderungen in den Kooperationen volkseigene Güter beteiligt sind. Über deren Fortbestehen als treuhänderisch verwaltete Gesellschaften sowie Güter der Länder (Domänen) einschließlich Lehr- und Versuchsgüter oder der Kommunen (Stadtgüter) entscheiden die Länder.
 
-## 3. Abschnitt: Umwandlung von landwirtschaftlichen
-Produktionsgenossenschaften durch Formwechsel
+## 3. Abschnitt: Umwandlung von landwirtschaftlichen Produktionsgenossenschaften durch Formwechsel
 
 ### § 23 — Zulässigkeit des Formwechsels
 
@@ -194,8 +205,7 @@ Produktionsgenossenschaften durch Formwechsel
 
 (2) Der Formwechsel ist nur zulässig, wenn auf jedes Mitglied der LPG, das an dem Unternehmen neuer Rechtsform als beschränkt haftender Gesellschafter oder als Aktionär beteiligt wird, mindestens ein Teilrecht im Nennbetrag von fünf Deutsche Mark entfällt.
 
-### § 23a — Maßgeblichkeit des Unternehmensgegenstandes bei
-Formwechsel in eine Personengesellschaft
+### § 23a — Maßgeblichkeit des Unternehmensgegenstandes bei Formwechsel in eine Personengesellschaft
 
 Durch den Formwechsel kann die LPG die Rechtsform einer Personenhandelsgesellschaft (offene Handelsgesellschaft, Kommanditgesellschaft) nur erlangen, wenn der Unternehmensgegenstand im Zeitpunkt des Formwechsels den Vorschriften über die Gründung einer offenen Handelsgesellschaft (§ 105 Abs. 1 und § 4 Abs. 1 des Handelsgesetzbuchs) genügt.
 
@@ -241,8 +251,7 @@ Durch den Formwechsel kann die LPG die Rechtsform einer Personenhandelsgesellsch
 
 (4) Für die Durchführung der Vollversammlung gilt § 9 entsprechend.
 
-### § 28 — Ausschluß der Anfechtung eines Umwandlungsbeschlusses,
-Verbesserung des Beteiligungsverhältnisses
+### § 28 — Ausschluß der Anfechtung eines Umwandlungsbeschlusses, Verbesserung des Beteiligungsverhältnisses
 
 (1) Eine Klage gegen die Wirksamkeit des Umwandlungsbeschlusses kann nicht darauf gestützt werden, daß das Umtauschverhältnis der Anteile zu niedrig bemessen ist oder daß die Mitgliedschaftsrechte bei dem neuen Unternehmen kein ausreichender Gegenwert für die Mitgliedschaftsrechte bei der formwechselnden LPG sind.
 
@@ -296,9 +305,7 @@ Das für die Anmeldung der neuen Rechtsform zuständige Gericht hat die Eintragu
 
 (3) Mängel des Formwechsels lassen die Wirkungen der Eintragung der neuen Rechtsform in das Register unberührt.
 
-### § 35 — Benachrichtigung der Anteilsinhaber,
-besondere Vorschriften bei Formwechsel
-in eine Aktiengesellschaft
+### § 35 — Benachrichtigung der Anteilsinhaber, besondere Vorschriften bei Formwechsel in eine Aktiengesellschaft
 
 (1) Das Vertretungsorgan des Unternehmens neuer Rechtsform hat jedem Anteilsinhaber unverzüglich nach der Bekanntmachung der Eintragung des Unternehmens in das Register deren Inhalt sowie die Zahl und den Nennbetrag der Anteile und des Teilrechts, die auf ihn entfallen sind, sowie bei eingetragenen Genossenschaften den Betrag seines Geschäftsguthabens, den Betrag und die Zahl seiner Geschäftsanteile, den Betrag einer noch zu leistenden Einzahlung und gegebenenfalls den Betrag der Haftsumme schriftlich mitzuteilen. Zugleich mit der schriftlichen Mitteilung ist bei Kapitalgesellschaften deren wesentlicher Inhalt in den Gesellschaftsblättern bekanntzumachen.
 
@@ -312,9 +319,7 @@ in eine Aktiengesellschaft
 
 (3) Bei der Bemessung der Barabfindung ist § 44 Abs. 1 zu berücksichtigen.
 
-### § 37 — Ausschluß der Anfechtung eines
-Umwandlungsbeschlusses, gerichtliche
-Bestimmung der Abfindung
+### § 37 — Ausschluß der Anfechtung eines Umwandlungsbeschlusses, gerichtliche Bestimmung der Abfindung
 
 (1) Eine Klage gegen die Wirksamkeit des Umwandlungsbeschlusses kann nicht darauf gestützt werden, daß das Angebot nach § 36 zu niedrig bemessen ist.
 
@@ -328,8 +333,7 @@ Die §§ 36 und 37 gelten bei Teilungen und Zusammenschlüssen entsprechend.
 
 Eine eingetragene Genossenschaft, die durch formwechselnde Umwandlung einer LPG entstanden ist, kann durch erneuten Formwechsel in eine rechtsfähige Personengesellschaft umgewandelt werden; für die Umwandlung gelten die Vorschriften dieses Abschnitts entsprechend.
 
-## 4. Abschnitt: Umwandlung von kooperativen
-Einrichtungen durch Formwechsel
+## 4. Abschnitt: Umwandlung von kooperativen Einrichtungen durch Formwechsel
 
 ### § 39 — Zulässigkeit des Formwechsels
 
@@ -353,8 +357,7 @@ Eine LPG kann durch Beschluß ihrer Mitglieder aufgelöst werden. Der Beschluß 
 
 (2) Bei der Verwertung des Vermögens sind die Kaufangebote der Mitglieder vorrangig zu berücksichtigen; sie können dabei die Übernahme der Vermögensgegenstände zum Schätzwert verlangen. Ihnen steht im übrigen ein Vorkaufsrecht zu.
 
-## 6. Abschnitt: Ausscheiden aus einer
-LPG
+## 6. Abschnitt: Ausscheiden aus einer LPG
 
 ### § 43 — Kündigung
 
@@ -368,8 +371,7 @@ LPG
 
 Die zur strukturellen Anpassung erforderlichen Kündigungen werden nach Maßgabe des Kündigungsrechts vom Vorstand der LPG ausgesprochen. Die Mitgliedschaft wird durch die Kündigung des Arbeitsverhältnisses nicht beendet.
 
-### § 44 — Vermögensauseinandersetzung in der LPG,
-Milchreferenzmenge, Lieferrechte für Zuckerrüben
+### § 44 — Vermögensauseinandersetzung in der LPG, Milchreferenzmenge, Lieferrechte für Zuckerrüben
 
 (1) Ausscheidenden Mitgliedern steht ein Abfindungsanspruch in Höhe des Wertes ihrer Beteiligung an der LPG zu. Der Wert der Beteiligung stellt einen Anteil am Eigenkapital der LPG dar, der wie folgt zu berechnen ist:
 
@@ -419,11 +421,9 @@ Beabsichtigt eine LPG, landwirtschaftliche Flächen, an denen sie Eigentum besit
 
 Die Bildung bäuerlicher und gärtnerischer Einzelwirtschaften berührt nicht die durch das Gesetz vom 17. Februar 1954 über die Entschuldung der Klein- und Mittelbauern beim Eintritt in landwirtschaftliche Produktionsgenossenschaften (GBl. Nr. 23 S. 224) entstandene Rechtslage hinsichtlich des Fortbestehens der Entschuldung.
 
-## 7. Abschnitt: Rechtsverhältnisse an genossenschaftlich
-genutztem Boden, der im Eigentum Dritter steht
+## 7. Abschnitt: Rechtsverhältnisse an genossenschaftlich genutztem Boden, der im Eigentum Dritter steht
 
-### § 51 — Umwandlung der Nutzungsverhältnisse in
-Pachtverhältnisse
+### § 51 — Umwandlung der Nutzungsverhältnisse in Pachtverhältnisse
 
 Die bestehenden Rechtsverhältnisse am Boden zwischen LPG und Rat des Kreises (nachfolgend zuständige Kreisbehörde genannt) sowie zwischen ihm und dem Eigentümer sind im Verlauf eines Jahres nach Inkrafttreten dieses Gesetzes aufzulösen.
 
@@ -441,8 +441,7 @@ Die bestehenden Rechtsverhältnisse am Boden zwischen LPG und Rat des Kreises (n
 
 (2) Ist im Zeitraum gemäß § 51 der Bodeneigentümer nicht zum Abschluß des Pachtvertrages in der Lage, können vorübergehend zwischen der zuständigen Kreisbehörde und dem Nutzer die Bedingungen für die Bodennutzung vereinbart werden. Dem Eigentümer stehen hinsichtlich der Auflösung des Pachtverhältnisses mit der zuständigen Kreisbehörde sowie der Kündigung der Bodennutzung die gleichen Rechte wie ausscheidenden Mitgliedern gemäß § 43 zu.
 
-## 8. Abschnitt: Verfahren zur Feststellung und
-Neuordnung der Eigentumsverhältnisse
+## 8. Abschnitt: Verfahren zur Feststellung und Neuordnung der Eigentumsverhältnisse
 
 ### § 53 — Leitlinien zur Neuordnung
 
@@ -552,8 +551,7 @@ Das Eigentum an den Flächen, auf denen auf der Grundlage eines durch Rechtsvors
 
 (5) Die Ansprüche nach den Absätzen 1 bis 4 können in einem Verfahren nach den Vorschriften dieses Abschnitts geltend gemacht werden.
 
-## 9. Abschnitt: Gerichtliches Verfahren in
-Landwirtschaftssachen
+## 9. Abschnitt: Gerichtliches Verfahren in Landwirtschaftssachen
 
 ### § 65 — Zuständigkeit, Rechtsmittel
 

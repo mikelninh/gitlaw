@@ -12,6 +12,87 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeiner Teil |  |  |
+|  |  | Kapitel 1 |  |
+|  |  |  | Anwendungsbereich, Laufbahn, Ausbildung |
+| § 1 | Anwendungsbereich |  |  |
+| § 2 | Laufbahnämter |  |  |
+| § 3 | Ziel und Inhalt der Ausbildung |  |  |
+| § 4 | Einstellungsbehörde |  |  |
+| § 5 | Einstellungsvoraussetzungen |  |  |
+| § 6 | Ausschreibung, Bewerbung |  |  |
+| § 7 | Auswahlverfahren |  |  |
+| § 8 | Einstellung in den Vorbereitungsdienst |  |  |
+| § 9 | Rechtsstellung während des Vorbereitungsdienstes |  |  |
+| § 10 | Dauer, Verkürzung und Verlängerung des Vorbereitungsdienstes |  |  |
+| § 11 | Urlaub während des Vorbereitungsdienstes |  |  |
+| § 12 | Ausbildungsakte |  |  |
+| § 13 | Schwerbehinderte Menschen |  |  |
+| § 14 | Gliederung des Vorbereitungsdienstes |  |  |
+| § 15 | Grundsätze der Ausbildung |  |  |
+| § 16 | Ausbildungsbehörde, Ausbildungsleitung, Ausbilderinnen und Ausbilder |  |  |
+| § 17 | Beurteilungen während der Ausbildung |  |  |
+|  |  | Kapitel 2 |  |
+|  |  |  | Aufstieg |
+| § 18 | Ausbildungsaufstieg |  |  |
+| § 19 | Praxisaufstieg |  |  |
+|  |  | Kapitel 3 |  |
+|  |  |  | Prüfungen |
+| § 20 | Oberprüfungsamt |  |  |
+| § 21 | Prüfungskommissionen |  |  |
+| § 22 | Große Staatsprüfung |  |  |
+| § 23 | Prüfungsort, Prüfungstermin |  |  |
+| § 24 | Zulassung zur Großen Staatsprüfung |  |  |
+| § 25 | Häusliche Prüfungsarbeit |  |  |
+| § 26 | Schriftliche Arbeiten unter Aufsicht |  |  |
+| § 27 | Mündliche Prüfung |  |  |
+| § 28 | Verhinderung, Rücktritt, Säumnis |  |  |
+| § 29 | Täuschung, Ordnungsverstoß |  |  |
+| § 30 | Bewertung von Prüfungsleistungen |  |  |
+| § 31 | Gesamtergebnis |  |  |
+| § 32 | Zeugnis |  |  |
+| § 33 | Erwerb der Laufbahnbefähigung |  |  |
+| § 34 | Prüfungsakten, Einsichtnahme |  |  |
+| § 35 | Wiederholung |  |  |
+| Teil 2 |  |  |  |
+|  | Sondervorschriften für die einzelnen Fachrichtungen |  |  |
+|  |  | Kapitel 1 |  |
+|  |  |  | Fachrichtung Hochbau |
+| § 36 | Einstellungsvoraussetzungen |  |  |
+| § 37 | Gliederung der Ausbildung |  |  |
+| § 38 | Prüfungsfächer, Prüfungszeiten |  |  |
+| § 39 | Aufstieg |  |  |
+|  |  | Kapitel 2 |  |
+|  |  |  | Fachrichtung Bauingenieurwesen |
+| § 40 | Einstellungsvoraussetzungen, Fachgebiet |  |  |
+| § 41 | Gliederung der Ausbildung |  |  |
+| § 42 | Prüfungsfächer, Prüfungszeiten |  |  |
+| § 43 | Aufstieg |  |  |
+|  |  | Kapitel 3 |  |
+|  |  |  | Fachrichtung Bahnwesen |
+| § 44 | Schwerpunktgebiete, Einstellungsvoraussetzungen |  |  |
+| § 45 | Gliederung der Ausbildung |  |  |
+| § 46 | Prüfungsfächer, Prüfungszeiten |  |  |
+| § 47 | Aufstieg |  |  |
+|  |  | Kapitel 4 |  |
+|  |  |  | Fachrichtung Maschinen- und Elektrotechnik |
+| § 48 | Fachgebiete, Einstellungsvoraussetzungen |  |  |
+| § 49 | Gliederung der Ausbildung |  |  |
+| § 50 | Prüfungsfächer, Prüfungszeiten |  |  |
+| § 51 | Aufstieg |  |  |
+|  |  | Kapitel 5 |  |
+|  |  |  | Fachrichtung Luftfahrttechnik |
+| § 52 | Einstellungsvoraussetzungen |  |  |
+| § 53 | Gliederung der Ausbildung |  |  |
+| § 54 | Prüfungsfächer, Prüfungszeiten |  |  |
+| § 55 | Aufstieg |  |  |
+| Teil 3 |  |  |  |
+|  | Sonstige Vorschriften |  |  |
+| § 56 | Übergangsregelung |  |  |
+| § 57 | Inkrafttreten |  |  |
+
 ## Kapitel 1: Anwendungsbereich, Laufbahn, Ausbildung
 
 ### § 1 — Anwendungsbereich
@@ -23,6 +104,19 @@ Auf Grund des § 15 Abs. 1 Nr. 2 des Bundesbeamtengesetzes in der Fassung der Be
 ### § 2 — Laufbahnämter
 
 (1) Die Laufbahn des höheren technischen Verwaltungsdienstes des Bundes umfasst den Vorbereitungsdienst, die Probezeit und alle Ämter dieser Laufbahn. Die Laufbahn gliedert sich in die Fachrichtungen Hochbau, Bauingenieurwesen, Bahnwesen, Maschinen- und Elektrotechnik sowie Luftfahrttechnik.
+
+(2) Die Beamtinnen und Beamten führen in der Laufbahn folgende Dienst- und Amtsbezeichnungen:
+
+| 1. | im Vorbereitungsdienst | Baureferendarin/Baureferendar, |  |
+| --- | --- | --- | --- |
+| 2. | in der Probezeit bis zur Anstellung | Baurätin zur Anstellung (z. A.)/Baurat zur Anstellung (z. A.), |  |
+| 3. | im Eingangsamt (Besoldungsgruppe A 13) | Baurätin/Baurat, |  |
+| 4. | in den Beförderungsämtern der |  |  |
+|  | a) | Besoldungsgruppe A 14 | Bauoberrätin/Bauoberrat, |
+| b) | Besoldungsgruppe A 15 | Baudirektorin/Baudirektor, |  |
+| c) | Besoldungsgruppe A 16 | Leitende Baudirektorin/ Leitender Baudirektor. |  |
+
+Die Beförderungsämter der Bundesbesoldungsordnung B ergeben sich aus der Anlage I des Bundesbesoldungsgesetzes.
 
 (3) Die Ämter nach Absatz 1 Satz 1 Nr. 1 bis 4 sind regelmäßig zu durchlaufen.
 
@@ -44,7 +138,15 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 1. die gesetzlichen Voraussetzungen für die Berufung in das Bundesbeamtenverhältnis erfüllt und
 
-2. ein wissenschaftliches, nach § 17 Absatz 6 des Bundesbeamtengesetzes für die Fachrichtung der Laufbahn geeignetes Studium ana)einer Universität,b)einer Technischen Hochschule oderc)einer anderen gleichgestellten wissenschaftlichen Hochschule mit einer Regelstudienzeit von mindestens acht Fachsemestern - ohne Praxis- und Prüfungssemester - mit Diplomprüfung oder, wenn nach der Prüfungsordnung dieser Hochschule eine Diplomprüfung nicht vorgesehen ist, mit einer gleichwertigen Prüfungerfolgreich abgeschlossen oder an einer Fachhochschule einen Masterabschluss mit Akkreditierung für die Laufbahn des höheren Dienstes erworben hat. einer Universität, einer Technischen Hochschule oder einer anderen gleichgestellten wissenschaftlichen Hochschule mit einer Regelstudienzeit von mindestens acht Fachsemestern - ohne Praxis- und Prüfungssemester - mit Diplomprüfung oder, wenn nach der Prüfungsordnung dieser Hochschule eine Diplomprüfung nicht vorgesehen ist, mit einer gleichwertigen Prüfung
+2. ein wissenschaftliches, nach § 17 Absatz 6 des Bundesbeamtengesetzes für die Fachrichtung der Laufbahn geeignetes Studium an
+
+a) einer Universität,
+
+b) einer Technischen Hochschule oder
+
+c) einer anderen gleichgestellten wissenschaftlichen Hochschule mit einer Regelstudienzeit von mindestens acht Fachsemestern - ohne Praxis- und Prüfungssemester - mit Diplomprüfung oder, wenn nach der Prüfungsordnung dieser Hochschule eine Diplomprüfung nicht vorgesehen ist, mit einer gleichwertigen Prüfung
+
+erfolgreich abgeschlossen oder an einer Fachhochschule einen Masterabschluss mit Akkreditierung für die Laufbahn des höheren Dienstes erworben hat.
 
 ### § 6 — Ausschreibung, Bewerbung
 
@@ -64,7 +166,13 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 6. eine Ablichtung der Urkunde über die Verleihung des akademischen Grades, der durch die Diplom-Hauptprüfung erworben wird, sowie gegebenenfalls Ablichtungen von Urkunden über andere akademische Grade und
 
-7. gegebenenfallsa)Nachweise über berufliche Tätigkeiten nach Ablegung der Diplom-Hauptprüfung,b)eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch sowiec)eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes. Nachweise über berufliche Tätigkeiten nach Ablegung der Diplom-Hauptprüfung, eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch sowie eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes.
+7. gegebenenfalls
+
+a) Nachweise über berufliche Tätigkeiten nach Ablegung der Diplom-Hauptprüfung,
+
+b) eine Ablichtung des Schwerbehindertenausweises oder des Bescheides über die Gleichstellung als schwerbehinderter Mensch sowie
+
+c) eine Ablichtung des Zulassungs- oder Eingliederungsscheins oder der Bestätigung nach § 14 Absatz 3 des Soldatenversorgungsgesetzes.
 
 ### § 7 — Auswahlverfahren
 
@@ -98,7 +206,13 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 
 5. ein Führungszeugnis nach § 30 des Bundeszentralregistergesetzes zur unmittelbaren Vorlage bei der Einstellungsbehörde und
 
-6. Erklärungen der Bewerberin oder des Bewerbers darüber, ob sie oder era)in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird undb)in geordneten wirtschaftlichen Verhältnissen lebt. in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und in geordneten wirtschaftlichen Verhältnissen lebt.
+6. Erklärungen der Bewerberin oder des Bewerbers darüber, ob sie oder er
+
+a) in einem Ermittlungs- oder sonstigen Strafverfahren beschuldigt wird und
+
+b) in geordneten wirtschaftlichen Verhältnissen lebt.
+
+Die Kosten des Gesundheitszeugnisses trägt die Einstellungsbehörde.
 
 ### § 9 — Rechtsstellung während des Vorbereitungsdienstes
 
@@ -125,6 +239,8 @@ In den Vorbereitungsdienst kann eingestellt werden, wer
 3. durch Ableistung des Grundwehrdienstes, eines Ersatzdienstes oder
 
 4. aus anderen zwingenden Gründen
+
+unterbrochen worden und bei Verkürzung von Ausbildungsabschnitten die zielgerechte Fortsetzung des Vorbereitungsdienstes nicht gewährleistet ist.
 
 (6) Der Vorbereitungsdienst kann nach Anhörung der Baureferendarinnen und Baureferendare in den Fällen des Absatzes 5 Nr. 1 und 4 höchstens zweimal um nicht mehr als insgesamt zwölf Monate verlängert werden.
 
@@ -231,6 +347,8 @@ Die Gliederung des Vorbereitungsdienstes richtet sich nach den Bedürfnissen der
 1. die oder der Vorsitzende des der Fachrichtung oder dem Fachgebiet entsprechenden Prüfungsausschusses oder ihre Vertretung als Vorsitzende oder Vorsitzender und
 
 2. mindestens drei Beamtinnen oder Beamte des höheren technischen Verwaltungsdienstes als Prüfende. Eine oder einer der Prüfenden kann auch dem höheren nichttechnischen Dienst angehören.
+
+Bei der Bildung gesonderter Prüfungskommissionen für die häusliche Prüfungsarbeit und die schriftlichen Aufsichtsarbeiten kann von dieser Zusammensetzung abgesehen werden.
 
 (3) Die Mitglieder der Prüfungskommissionen sind bei ihrer Prüfungstätigkeit unabhängig und an Weisungen nicht gebunden. Die Vorsitzenden der Prüfungskommissionen stellen die Anwendung eines einheitlichen Bewertungsmaßstabs sicher.
 
@@ -348,6 +466,18 @@ Die Gliederung des Vorbereitungsdienstes richtet sich nach den Bedürfnissen der
 
 ### § 30 — Bewertung von Prüfungsleistungen
 
+Die Leistungen werden mit folgenden Noten und Punktzahlen bewertet:
+
+| sehr gut (1) Punktzahlen 1,0 und 1,3 | eine Leistung, die den Anforderungen in besonderem Maße entspricht, |
+| --- | --- |
+| gut (2) Punktzahlen 1,7; 2,0; 2,3 | eine Leistung, die den Anforderungen voll entspricht, |
+| befriedigend (3) Punktzahlen 2,7; 3,0; 3,3 | eine Leistung, die im Allgemeinen den Anforderungen entspricht, |
+| ausreichend (4) Punktzahlen 3,7 und 4,0 | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht, |
+| mangelhaft (5) Punktzahl 5,0 | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten und |
+| ungenügend (6) Punktzahl 6,0 | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
+
+Andere Punktzahlen oder Zwischennoten dürfen nicht verwendet werden.
+
 ### § 31 — Gesamtergebnis
 
 (1) Im Anschluss an die mündliche Prüfung stellt die Prüfungskommission das Gesamtergebnis fest. Dabei werden berücksichtigt
@@ -357,6 +487,16 @@ Die Gliederung des Vorbereitungsdienstes richtet sich nach den Bedürfnissen der
 2. die Durchschnittspunktzahl der vier schriftlichen Arbeiten unter Aufsicht mit insgesamt 30 vom Hundert und
 
 3. die Durchschnittspunktzahl der Leistungen in der mündlichen Prüfung mit 50 vom Hundert.
+
+Durchschnittspunktzahlen werden auf zwei Dezimalstellen hinter dem Komma ohne Auf- und Abrundung berechnet. In Grenzfällen können die Bewertungen während der Ausbildung, die Leistungsnachweise und der Gesamteindruck - hierzu gehört auch der Vortrag (§ 27 Abs. 7) - den Ausschlag geben. Die für die Bildung des Gesamtergebnisses maßgebende Durchschnittsnote darf dabei um nicht mehr als die Punktzahl 0,1 angehoben werden. Das Anheben der Durchschnittsnote darf auf das Bestehen der großen Staatsprüfung keinen Einfluss haben.
+
+(2) Das Gesamtergebnis lautet bei einer Durchschnittspunktzahl
+
+| 1. | von 1,00 bis 1,49 | "sehr gut", |
+| --- | --- | --- |
+| 2. | von 1,50 bis 2,44 | "gut", |
+| 3. | von 2,45 bis 3,34 | "befriedigend" und |
+| 4. | von 3,35 bis 4,00 | "ausreichend". |
 
 (3) Im Anschluss an die Beratung der Prüfungskommission teilt die oder der Vorsitzende den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die erreichten Punktzahlen mit. Bei bestandener Prüfung erhalten die Prüfungsteilnehmerinnen und Prüfungsteilnehmer hierüber eine Bescheinigung des Oberprüfungsamtes, die auch Angaben über die Berufsbezeichnung enthält.
 
@@ -392,6 +532,8 @@ Mit dem Bestehen der Großen Staatsprüfung erwerben die Baureferendarinnen und 
 
 3. eine erneute mündliche Prüfung in den mit "ungenügend" (Punktzahl 6,0) oder "mangelhaft" (Punktzahl 5,0) benoteten Fächern der mündlichen Prüfung.
 
+Bei überwiegend ungenügenden oder mangelhaften Leistungen kann der Prüfungsausschuss auch die Wiederholung der gesamten schriftlichen Arbeiten unter Aufsicht oder der gesamten mündlichen Prüfung oder die Wiederholung beider Prüfungsteile beschließen.
+
 (4) Die jeweilige oberste Dienstbehörde kann in begründeten Fällen eine zweite Wiederholung der Prüfung zulassen. Der Antrag auf Zulassung zu einer zweiten Wiederholung ist innerhalb einer Woche nach Erhalt des Bescheides über das Nichtbestehen der Prüfung dem Bundesministerium für der jeweiligen obersten Dienstbehörde über die Präsidentin oder den Präsidenten des Oberprüfungsamtes zuzuleiten. Die Beendigung des Beamtenverhältnisses nach § 32 Abs. 1 Satz 5 bleibt hiervon unberührt.
 
 ## Kapitel 1: Fachrichtung Hochbau
@@ -404,15 +546,32 @@ Es werden nur Bewerberinnen und Bewerber eingestellt, die gemäß § 5 Nummer 2 
 
 Der Vorbereitungsdienst gliedert sich wie folgt in eine praktische Ausbildung und Lehrgänge, die aufeinander abgestimmt werden:
 
-- Öffentlicher Hochbau
+Ausbildungsplan Fachrichtung: Hochbau
 
-- Praxisorientierte Mitarbeit an allen Aufgaben des Bauamtes, insbesondere Vorbereitung und Durchführung von Baumaßnahmen: Entwurfsplanung, Vorbereiten und Aufstellen von haushaltsbegründenden Unterlagen, Facility-Management, Projektmanagement (delegierbare und nichtdelegierbare Bauherrenleistungen), Kostenplanung und Kostensteuerung (Kosten-Leistungs-Rechnung, Mittelbewirtschaftung), Terminplanung/Terminsteuerung, Vertragswesen, Verdingungswesen, Bauüberwachung, Vertragsabwicklung und Abrechnung, Unfallverhütungsvorschriften
-
-- Einsatz und Anwendung der Informations- und Kommunikationstechnik im Bauwesen
-
-- Rechte und Pflichten der Dienststellenleiterin oder des Dienststellenleiters
+| Ausbildungsabschnitt | Ausbildungsdauer (Wochen) | Ausbildungsstellen | Ausbildungsinhalte |
+| --- | --- | --- | --- |
+| I | 30 | Staatliches oder kommunales Hochbauamt oder entsprechende öffentlichrechtliche Körperschaften | - Öffentlicher Hochbau - Praxisorientierte Mitarbeit an allen Aufgaben des Bauamtes, insbesondere Vorbereitung und Durchführung von Baumaßnahmen: Entwurfsplanung, Vorbereiten und Aufstellen von haushaltsbegründenden Unterlagen, Facility-Management, Projektmanagement (delegierbare und nichtdelegierbare Bauherrenleistungen), Kostenplanung und Kostensteuerung (Kosten-Leistungs-Rechnung, Mittelbewirtschaftung), Terminplanung/Terminsteuerung, Vertragswesen, Verdingungswesen, Bauüberwachung, Vertragsabwicklung und Abrechnung, Unfallverhütungsvorschriften - Einsatz und Anwendung der Informations- und Kommunikationstechnik im Bauwesen - Rechte und Pflichten der Dienststellenleiterin oder des Dienststellenleiters |
+| II | 25 | Staatliche oder kommunale Bauverwaltung | - Bauordnungswesen Bauvorschriften und bauaufsichtliche Verfahren: Bauantrag, Baugenehmigungs- und Sonderverfahren (vereinfachtes Freistellungs-, Anzeige-, Zustimmungsverfahren), Ausnahmen und Befreiung/ Abweichungen, Bauüberwachung, Abnahmen/ Bauzustandsbesichtigungen, Baunebenrecht/Fachplanungsrecht - Städtebau, Wohnungs- und Siedlungswesen Entwicklungsplanung, vorbereitende und verbindliche Bauleitplanung (Entwurf und Verfahren): Flächennutzungsplan (Standortplanung, Verkehrs- und Versorgungsplanung), Bebauungsplan, Sicherung der Bauleitplanung, Besonderes Städtebaurecht, Fachplanungsrecht, Bodenordnung, Wohnungs- und Siedlungswesen |
+| III | 12 | Mittlere oder oberste Behörde des Bundes oder Landes | - Aufgaben der Dienst- und Fachaufsicht - Sonderaufgaben - Obere Bauaufsichtsbehörde: Grundzüge des Staats-, Verwaltungs-, Planungs- und Baurechts, Gesetze, Verordnungen und Verwaltungsvorschriften, Organisations- und Personalangelegenheiten, Geschäftsführung in der Verwaltung, Eingaben/Petitionen, Haushaltswesen, Denkmalpflege, Landes- und Regionalplanung, Programmentwicklung, fachtechnische Prüfung von Entwürfen, Wettbewerbswesen, Widerspruchsverfahren, Zustimmung und Befreiung |
+|  | 6 |  | Häusliche Prüfungsarbeit |
+|  | 19 |  | Lehrgänge |
+|  | ca. 12 |  | Erholungsurlaub |
+|  | 104 | 24 Monate |  |
 
 ### § 38 — Prüfungsfächer, Prüfungszeiten
+
+Für die schriftliche und mündliche Prüfung sind folgende Prüfungsfächer vorgesehen; die Prüfungszeiten gelten für die mündliche Prüfung:
+
+|  | Stunden |  |
+| --- | --- | --- |
+| 1. | Allgemeine Rechts- und Verwaltungsgrundlagen | 1 |
+| 2. | Leitungsaufgaben und Wirtschaftlichkeit | 1 |
+| 3. | Öffentliches Baurecht | 1 |
+| 4. | Fachbezogene Verwaltung und Rechtsvorschriften | 1 |
+| 5. | Grundzüge des öffentlichen Hochbaues und des Städtebaues | 1 1/4 |
+| 6. | Bautechnik | 1 1/4 |
+|  |  | ------- |
+|  | zusammen | 6 1/2 |
 
 ### § 39 — Aufstieg
 
@@ -428,43 +587,39 @@ Es werden nur Bewerberinnen und Bewerber eingestellt die gemäß § 5 Nummer 2 e
 
 Der Vorbereitungsdienst gliedert sich wie folgt in eine praktische Ausbildung und Lehrgänge, die aufeinander abgestimmt werden:
 
-- Rechtsgrundlagen, Aufgaben und Organisation der Verwaltung in Bund, Ländern und Kommunen sowie deren Zusammenwirken
+Ausbildungsplan Fachrichtung: Bauingenieurwesen Fachgebiet: Wasserwesen Fachbereich: Wasserstraßen
 
-- Aufgeben, Organisation, Geschäftsbetrieb und Bürotechnik der Unterbehörde
+| Ausbildungsabschnitt | Ausbildungsdauer (Wochen) | Ausbildungsstellen | Ausbildungsinhalte |
+| --- | --- | --- | --- |
+| I | 20 | Wasserstraßen- und Schifffahrtsamt; Wirtschaftsbehörde Strom- und Hafenbau der Freien und Hansestadt Hamburg | - Rechtsgrundlagen, Aufgaben und Organisation der Verwaltung in Bund, Ländern und Kommunen sowie deren Zusammenwirken - Aufgeben, Organisation, Geschäftsbetrieb und Bürotechnik der Unterbehörde - Grundsätze des Verwaltungshandelns in verwaltungstechnischer und rechtlicher Hinsicht; Lenkung der Planung, Durchführung und Kontrolle allgemeiner Aufgaben und technischer Vorhaben in der Verwaltung - Wirtschaftlichkeitsuntersuchungen bei Unterhaltung und Betrieb; Ablauforganisation, Personaleinsatz, Praxis der Personalführung einschließlich Personalbeurteilung - Anwendung von Kommunikationstechniken: Rhetorik, Gesprächsführung, Besprechungstechnik, Darstellungstechnik, Informationstechnik - Personal- und Sozialrecht: Beamtenrecht, Laufbahnvorschriften, Disziplinarrecht; Bundes-Angestelltentarifvertrag; Tarifverträge für Arbeiterinnen und Arbeiter des Bundes und der Länder; Verantwortung und Haftung im öffentlichen Dienst, Regress; Personalvertretungsrecht - Haushalts-, Rechnungs- und Kassenwesen des Bundes und der Länder - Anwendung des Bundeswasserstraßengesetzes, des Wasserhaushaltsgesetzes, der Landeswassergesetze, des Bundesnaturschutzgesetzes und der Landesnaturschutzgesetze - Wassergefährdende Stoffe im Bereich oberirdischer Gewässer; Meeresumweltschutz; Naturschutz und Landschaftspflege; Gewässerökologie - Ingenieurhydrologie: Messverfahren, Aufbau des Messnetzes, Pegelvorschrift; Gewässerkundliches Jahrbuch, hydrologische Nachrichtendienste; Grundkenntnisse der Meteorologie, Aufgaben des Deutschen Wetterdienstes - Liegenschaftswesen - Rechtsgrundlagen, Aufgaben und Organisation der Wasser- und Schifffahrtsverwaltung des Bundes; Gliederung, Funktionen und Anlagen des Wasserstraßennetzes, Aufgaben an den Wasserstraßen - Unterhaltung und Betrieb von Wasserstraßen sowie ihrer Anlagen: Technische Grundsätze und Vorschriften; Bauweise und Funktion von Anlagen und Einrichtungen, ferner von Elementen der Gewässer; planmäßige und fallweise Unterhaltung; Baggereiwesen; Bauart, Funktion und wirtschaftlicher Einsatz von Wasserfahrzeugen und Landfahrzeugen; Bauart und Funktion der maschinenbau- und elektrotechnischen Einrichtungen von Anlagen der Wasserstraßen; technischer Arbeitsschutz, Unfallverhütung - Wasserbewirtschaftung der Wasserstraßen - Vermessungswesen einschließlich Peilwesen - Schifffahrtszeichenwesen - Aufgaben des Bundes auf dem Gebiet der Seeschifffahrt und der Binnenschifffahrt; Bau, Ausrüstung und nautisches Verhalten von Schiffen; Transport, Umschlag und Lagerung gefährlicher Güter; Schiffssicherheit; Seestraßenordnung, Seeschifffahrtsstraßen-Ordnung, Binnenschiffahrtsstraßen-Ordnung, Schifffahrtspolizei - Organisation und Arbeitsweise von Schifffahrtsunternehmen: Gesetz über den gewerblichen Binnenschiffsverkehr |
+| II | 26 oder 20, soweit von Abschnitt III 3 Gebrauch gemacht wird | Öffentlichrechtlicher Bauträger | - Vorarbeiten für Bauvorhaben; Aufstellen und Prüfung von Entwürfen; Vorbereitung von Baumaßnahmen; Vergabe nach der Vergabe- und Vertragsordnung für Bauleistungen und nach der Vergabeverordnung; Baupreisrecht - Praktische Mitarbeit bei Baumaßnahmen; Verantwortung bei Planung und Durchführung von Baumaßnahmen; Bauaufsicht, Baubevollmächtigte, Bauleitung, Unfallverhütung - Planungstechniken; Anwendung von Kommunikationstechniken bei Verhandlungen und Vorträgen; - volks- und betriebswirtschaftliche Untersuchungen, Wirtschaftlichkeitsgrundlagen; Nutzen-Kosten-Untersuchungen - Technische Grundsätze für den Bau (Neubau, Ausbau, Umbau, Ersatz) von Wasserstraßen - Gewerbeordnung; Bundes-Immissionsschutzgesetz - Rechnergestützte Verfahren bei Vergabe und Abrechnung |
+| III 1 | 6 | Unterbehörde der Wasserwirtschaftsverwaltung | - Rechtsgrundlagen, Aufgaben und Organisation der Wasserwirtschaftsverwaltungen der Länder - Aufgaben, Organisation und Geschäftsbetrieb der Unterbehörde - Wasserwirtschaftliche Rahmenplanung: wassergefährdende Stoffe im Bereich oberirdischer Gewässer und im Grundwasserbereich; Ingenieurhydrologie: Messverfahren, Aufbau des Messnetzes, hydrologische Nachrichtendienste - Wasserhaushaltsgesetz, Landeswassergesetz, Abwasserabgabengesetz, Abfallbeseitigungsrecht - Gewässerschutz; Bewirtschaftungspläne, Gewässergütekarten; örtliche Überprüfung von Abwasser-beseitigungs-, Abfall- und Wasserversorgungsanlagen; Beurteilung von Wasseranalysen - Abflussregelung, Hochwasserschutz, Küstenschutz; Gewässerunterhaltung, Gewässeraufsicht, Deichschau |
+| III 2 | 6 | Kommunale Verwaltung | - Aufgaben und Organisation der kommunalen Selbstverwaltung - Kommunalrecht (Satzungsrecht); Ordnungsrecht (Polizeirecht): Wasserbehörde, Bauaufsichtsbehörde, Naturschutzbehörde, Bauleitplanung; Hafenpolizeirecht; Haushaltsrecht der Kommunen - Kommunaler Tiefbau, kommunale Ver- und Entsorgungsbetriebe; Verkehrsplanung; Hafenbetriebe |
+| III 3 wahlweise | 6 | Ausländische fachnahe Verwaltung (Mitgliedstaat der Europäischen Union, Europäische Union) | - Aufgaben, Status und Organisation der Institution - Kompetenzen, Arbeitsweise |
+| IV | 11 1 | Generaldirektion Wasserstraßen und Schifffahrt; Wirtschaftsbehörde Strom- und Hafenbau der Freien und Hansestadt Hamburg Bundesministerium für Verkehr und digitale Infrastruktur | - Aufgaben, Organisation, Geschäftsbetrieb und Bürotechnik der Mittelbehörde, Öffentlichkeitsarbeit; Begriffe und Grundsätze der Aufbau- und der Ablauforganisation; Personalplanung: Dienstpostenbemessung und -bewertung, Stellenhaushalt, Personalbeschaffung, Personalverwaltung - Haushalts-, Rechnungs-, Kassenwesen des Bundes und der Länder; technische Programmplanung, Finanzplanung; Aufgaben der Rechnungshöfe und der Rechnungsprüfungsämter - Auslegung und Anwendung von Rechts- und Verwaltungsvorschriften - Staatsbegriff, Staatsform; Grundgesetz, Verfassung des betreffenden Bundeslandes; internationale und supranationale Institutionen - Verwaltungsverfahrensgesetz; Verwaltungsgerichtsordnung; Staatshaftung - Privatrecht: Aus dem BGB: Allgemeiner Teil, Recht der Schuldverhältnisse, Sachenrecht; Verkehrssicherungspflicht; Gesellschaftsrecht; Nachbarrecht - Arbeitsschutzrecht - Ordnungswidrigkeitenrecht, Strafrecht und das jeweils dazugehörende Verfahrensrecht - Bundeswasserstraßengesetz; Wasserhaushaltsgesetz, Landeswasserschutzgesetze; Wasserverbandsrecht, Deichrecht, Fischereirecht, Wassersicherstellungsgesetz - Bundesnaturschutzgesetz, Landesnaturschutzgesetze; Naturschutz- und Landschaftspflege - Baurecht: Baugesetzbuch, Landesbauordnungen - Raumordnungsgesetz, Landesplanungsgesetze; Flurbereinigungsrecht; Liegenschaftswesen - Bundesfernstraßengesetz, Landesstraßengesetze - Zusammenhänge der Landesverteidigung mit Wasserstraßen und Wasserwirtschaft - Ziele der Verkehrspolitik und der Wasserstraßenpolitik, Beziehungen zwischen den Verkehrszweigen - Wirtschaftlichkeitsuntersuchungen bei Bau, Unterhaltung und Betrieb - Wasserstraßenstaatsvertrag, völkerrechtliche Regelungen für Wasserstraßen, Stromkommissionen - Aufgaben der Bundesanstalt für Wasserbau und der Bundesanstalt für Gewässerkunde - Aufgabe des Bundesamtes für Seeschifffahrt und Hydrographie; Grundkenntnisse der Nautik und des Seekartenwesens-Aufgaben der Bundesstelle für Seeunfalluntersuchung - Schifffahrtszeichenwesen - Schifffahrtswesen; Befähigungswesen und Lotswesen in der Schifffahrt |
+|  | 6 |  | Häusliche Prüfungsarbeit |
+|  | 16 |  | Lehrgänge *) |
+|  | ca. 12 |  | Erholungsurlaub |
+|  | 104 | 24 Monate |  |
 
-- Grundsätze des Verwaltungshandelns in verwaltungstechnischer und rechtlicher Hinsicht; Lenkung der Planung, Durchführung und Kontrolle allgemeiner Aufgaben und technischer Vorhaben in der Verwaltung
+In begründeten Fällen kann die Reihenfolge der Ausbildungsabschnitt I bis III geändert werden. -----
 
-- Wirtschaftlichkeitsuntersuchungen bei Unterhaltung und Betrieb; Ablauforganisation, Personaleinsatz, Praxis der Personalführung einschließlich Personalbeurteilung
-
-- Anwendung von Kommunikationstechniken: Rhetorik, Gesprächsführung, Besprechungstechnik, Darstellungstechnik, Informationstechnik
-
-- Personal- und Sozialrecht: Beamtenrecht, Laufbahnvorschriften, Disziplinarrecht; Bundes-Angestelltentarifvertrag; Tarifverträge für Arbeiterinnen und Arbeiter des Bundes und der Länder; Verantwortung und Haftung im öffentlichen Dienst, Regress; Personalvertretungsrecht
-
-- Haushalts-, Rechnungs- und Kassenwesen des Bundes und der Länder
-
-- Anwendung des Bundeswasserstraßengesetzes, des Wasserhaushaltsgesetzes, der Landeswassergesetze, des Bundesnaturschutzgesetzes und der Landesnaturschutzgesetze
-
-- Wassergefährdende Stoffe im Bereich oberirdischer Gewässer; Meeresumweltschutz; Naturschutz und Landschaftspflege; Gewässerökologie
-
-- Ingenieurhydrologie: Messverfahren, Aufbau des Messnetzes, Pegelvorschrift; Gewässerkundliches Jahrbuch, hydrologische Nachrichtendienste; Grundkenntnisse der Meteorologie, Aufgaben des Deutschen Wetterdienstes
-
-- Liegenschaftswesen
-
-- Rechtsgrundlagen, Aufgaben und Organisation der Wasser- und Schifffahrtsverwaltung des Bundes; Gliederung, Funktionen und Anlagen des Wasserstraßennetzes, Aufgaben an den Wasserstraßen
-
-- Unterhaltung und Betrieb von Wasserstraßen sowie ihrer Anlagen: Technische Grundsätze und Vorschriften; Bauweise und Funktion von Anlagen und Einrichtungen, ferner von Elementen der Gewässer; planmäßige und fallweise Unterhaltung; Baggereiwesen; Bauart, Funktion und wirtschaftlicher Einsatz von Wasserfahrzeugen und Landfahrzeugen; Bauart und Funktion der maschinenbau- und elektrotechnischen Einrichtungen von Anlagen der Wasserstraßen; technischer Arbeitsschutz, Unfallverhütung
-
-- Wasserbewirtschaftung der Wasserstraßen
-
-- Vermessungswesen einschließlich Peilwesen
-
-- Schifffahrtszeichenwesen
-
-- Aufgaben des Bundes auf dem Gebiet der Seeschifffahrt und der Binnenschifffahrt; Bau, Ausrüstung und nautisches Verhalten von Schiffen; Transport, Umschlag und Lagerung gefährlicher Güter; Schiffssicherheit; Seestraßenordnung, Seeschifffahrtsstraßen-Ordnung, Binnenschiffahrtsstraßen-Ordnung, Schifffahrtspolizei
-
-- Organisation und Arbeitsweise von Schifffahrtsunternehmen: Gesetz über den gewerblichen Binnenschiffsverkehr
+*) Gemeinsam mit den Referendarinnen und Referendaren der Wasserwirtschaftsverwaltungen der Länder.
 
 ### § 42 — Prüfungsfächer, Prüfungszeiten
+
+Für die schriftliche und mündliche Prüfung sind folgende Prüfungsfächer vorgesehen; die Prüfungszeiten gelten für die mündliche Prüfung:
+
+|  | Stunden |  |  |
+| --- | --- | --- | --- |
+| 1. | Allgemeine Rechts- und Verwaltungsgrundlagen |  | 1 |
+| 2. | Leitungsaufgaben und Wirtschaftlichkeit |  | 1 |
+| 3. | Wasserstraßen/Wasserwirtschaft |  | 1 1/4 |
+| 4. | Sondergebiete der Wasserstraßen |  | 1 |
+| 5. | Vorbereiten und Durchführen von Bauten |  | 1 |
+| 6. | Fachbezogene Verwaltung und Rechtsvorschriften |  | 1 1/4 |
+|  |  |  | ------ |
+|  |  | zusammen | 6 1/2 |
 
 ### § 43 — Aufstieg
 
@@ -488,11 +643,74 @@ Unter den Voraussetzungen der §§ 18 und 19 können Beamtinnen und Beamte des g
 
 Der Vorbereitungsdienst gliedert sich wie folgt in eine praktische Ausbildung und Lehrgänge, die aufeinander abgestimmt werden.
 
-- im Ingenieurbau, Oberbau, Hochbau
+Ausbildungsplan
 
-- von Sicherungs-, Telekommunikations- und elektrotechnischen Anlagen Planfeststellung
+| Fachrichtung: Bahnwesen |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Ausbildungsabschnitt | Ausbildungsdauer (Wochen) | Ausbildungsstellen | Ausbildungsinhalte |  |  |
+|  | B | M/E | S |  |  |
+| I | 4 | 4 | 4 | Eisenbahn-Bundesamt | Abteilung 1: Personalangelegenheiten, Rechtsaufsicht, Verwaltungsverfahrensrecht, Betriebsgenehmigungen, Ordnungswidrigkeiten |
+| 9 | 4 | 8 |  | Abteilung 2: Technische Aufsicht und Bauaufsicht sowie Zulassung - im Ingenieurbau, Oberbau, Hochbau - von Sicherungs-, Telekommunikations- und elektrotechnischen Anlagen Planfeststellung |  |
+| 2 | 14 | 2 |  | Abteilung 3: - Technische Aufsicht und Zulassungen von Fahrzeugen und maschinen-, bzw. elektrotechnischen Anlagen - Technischer Arbeitsschutz, überwachungsbedürftige Anlagen - Aufsicht über den Bahnbetrieb, Ausnahmen und Genehmigungen |  |
+| 4 | 4 | 4 |  | Abteilung 4: Finanzierung von Infrastruktur |  |
+| 4 | 3 | 3 |  | Sachbereich 1: Planfeststellung |  |
+| 8 | 3 | 2 |  | Sachbereich 2: - Technische Aufsicht und Bauaufsicht einschließlich Technischer Arbeitsschutz - Landeseisenbahnaufsicht |  |
+| 2 | 2 | 8 |  | Sachbereich 3: Technische Aufsicht und Bauaufsicht |  |
+| 4 | 5 | 4 |  | Sachbereich 4: Aufsicht über den Eisenbahnbetrieb |  |
+| 2 | 2 | 2 |  | Sachbereich 5: Finanzierung (Verwendungsprüfung) |  |
+| - | 1 | 4 |  | Sachgebiete 224 und 226: Zulassung von Sicherungsanlagen |  |
+| II | 4 | 4 | 4 | Bahnunternehmen oder Unternehmen der Bahnindustrie | Fahrdienstleiterausbildung |
+| 4 | 4 | 4 |  | Triebfahrzeugführerausbildung |  |
+| 10 1) | 2 | 10 2) |  | Technik, Bau und Instandhaltung von Anlagen |  |
+| 1 | 9 | 1 |  | Technik und Instandhaltung von Fahrzeugen |  |
+| 2 | 2 | 2 |  | Zusammenwirken der Bereiche: Betrieb, Fahrzeuge, Anlagen und Controlling |  |
+| III | 1 | 1 | 1 | Bundesministerium für Verkehr und digitale Infrastruktur | Aufbau und Aufgaben des Bundesministeriums für Verkehr und digitale Infrastruktur |
+| 1 | 1 | 1 | Regierungspräsident/ Bezirksregierung | Planfeststellung, insbesondere Anhörungsverfahren |  |
+| 1 | - | - | Deutsches Institut für Bahntechnik | Zulassungen nach dem Bauproduktengesetz und Vorbereitungen europäischer Zulassungen |  |
+| 3 | 1 3) | - | Stadtbauverwaltung einschließlich Umweltamt | Aufgaben und Arbeitsweise |  |
+| 3 | - | - | Straßenbau- und Straßenverkehrsverwaltung | Aufgaben und Arbeitsweise |  |
+| - | - | 2 | Regulierungsbehörde für Telekommunikation und Post | Aufgaben und Arbeitsweise |  |
+| - | 1 | 1 | Energieversorgungsunternehmen | Aufgaben und Arbeitsweise |  |
+| - | 1 | - | Kraftfahrt-Bundesamt | Aufgaben und Arbeitsweise |  |
+| - | 1 | 2 | Luftfahrt-Bundesamt | Aufgaben und Arbeitsweise |  |
+|  | 6 | 6 | 6 |  | Häusliche Prüfungsarbeit |
+|  | 17 | 17 | 17 |  | Lehrgänge |
+|  | ca. 12 | ca. 12 | ca.12 |  | Erholungsurlaub |
+|  | 104 | 104 | 104 | 24 Monate |  |
+
+1) Davon 8 Wochen Baustellenbereich.
+
+2) Davon 4 Wochen Baustellenbereich.
+
+3) Nur Umweltamt.
 
 ### § 46 — Prüfungsfächer, Prüfungszeiten
+
+Für die schriftliche und mündliche Prüfung sind folgende Prüfungsfächer vorgesehen; die Prüfungszeiten gelten für die mündliche Prüfung:
+
+| alle Schwerpunktgebiete: |  | Stunden |  |
+| --- | --- | --- | --- |
+| 1. | Allgemeine Rechts- und Verwaltungsgrundlagen |  | 1 |
+| 2. | Leitungsaufgaben und Wirtschaftlichkeit |  | 1 |
+| 3. | Verkehrswesen und allgemeine Bahnbetriebstechnik |  | 1 1/4 |
+| 4. | Fachbezogene Verwaltung und Rechtsvorschriften |  | 1 |
+|  |  |  | ------- |
+|  |  | zusammen | 4 1/4 |
+| Schwerpunktgebiet Bauingenieurwesen: |  | Stunden |  |
+| 5. | Technik, Planung und Entwicklung von Bahnanlagen |  | 1 |
+| 6. | Bau, Betrieb und Instandhaltung von Bahnanlagen |  | 1 1/4 |
+|  |  |  | ------ |
+|  |  | zusammen | 2 1/4 |
+| Schwerpunktgebiet Maschinen- und Elektrotechnik: |  | Stunden |  |
+| 7. | Technik, Planung und Entwicklung von Fahrzeugen sowie von maschinen- und elektrotechnischen Anlagen |  | 1 |
+| 8. | Bau, Betrieb und Instandhaltung von Fahrzeugen sowie von maschinen- und elektrotechnischen Anlagen |  | 1 1/4 |
+|  |  |  | ------ |
+|  |  | zusammen | 2 1/4 |
+| Schwerpunktgebiet Sicherungs-, Telekommunikations- und Elektrotechnik: |  | Stunden |  |
+| 9. | Technik, Planung und Entwicklung von sicherungs-, telekommunikations- und elektrotechnischen Anlagen |  | 1 |
+| 10. | Bau, Betrieb und Instandhaltung von sicherungs-, telekommunikations- und elektrotechnischen Anlagen |  | 1 1/4 |
+|  |  |  | ------ |
+|  |  | zusammen | 2 1/4 |
 
 ### § 47 — Aufstieg
 
@@ -510,15 +728,59 @@ Unter den Voraussetzungen der §§ 18 und 19 können Beamtinnen und Beamte des g
 
 Der Vorbereitungsdienst gliedert sich wie folgt in eine praktische Ausbildung und Lehrgänge, die aufeinander abgestimmt werden:
 
-- Gliederung, Funktionen und Anlagen des Wasserstraßennetzes, Rechtsgrundlagen, Aufgaben und Organisation der Verwaltung in Bund, Ländern und Kommunen
+Ausbildungsplan Fachrichtung: Maschinen- und Elektrotechnik Fachgebiet: Maschinen- und Elektrotechnik der Wasserstraßen
 
-- Aufgaben, Organisation, Geschäftsbetrieb und Bürotechnik einer Unterbehörde, Personal- und Sozialrecht, Personalführung, Haushalts-, Rechnungs- und Kassenwesen
-
-- Planung und Durchführung von Bau- und Beschaffungsmaßnahmen, besonders im bautechnischen Bereich
-
-- Bauart, Funktion, Einsatz, Betrieb und Unterhaltung der Objekte des Maschinenwesens
+| Ausbildungsabschnitt | Ausbildungsdauer (Wochen) | Ausbildungsstellen | Ausbildungsinhalte |
+| --- | --- | --- | --- |
+| I 1 | 14 oder 11, soweit von Abschnitt III 2 Gebrauch gemacht wird | Wasserstraßen- und Schifffahrtsamt mit Außenbezirken ohne Bauhof | - Gliederung, Funktionen und Anlagen des Wasserstraßennetzes, Rechtsgrundlagen, Aufgaben und Organisation der Verwaltung in Bund, Ländern und Kommunen - Aufgaben, Organisation, Geschäftsbetrieb und Bürotechnik einer Unterbehörde, Personal- und Sozialrecht, Personalführung, Haushalts-, Rechnungs- und Kassenwesen - Planung und Durchführung von Bau- und Beschaffungsmaßnahmen, besonders im bautechnischen Bereich - Bauart, Funktion, Einsatz, Betrieb und Unterhaltung der Objekte des Maschinenwesens |
+| I 2 | 14 oder 11, soweit von Abschnitt III 2 Gebrauch gemacht wird | Fachstelle der Wasserstraßen- und Schifffahrtsverwaltung für Maschinenwesen | - Aufgaben, Organisation und Geschäftsbetrieb - Bauart, Funktion und Einsatzmöglichkeiten der Objekte des Maschinenwesens - Planung und Durchführung von Bau- und Beschaffungsmaßnahmen; Verfahren, Techniken, Vorschriften bei Betrieb und Unterhaltung der Objekte des Maschinenwesens - Praxis des Personaleinsatzes und der Personalführung - Kommunikationstechniken, Einsatz und Anwendung der Datenverarbeitung |
+| I 3 | 5 | Gewerbeaufsichtsbehörde, Arbeitssicherheitsstelle | - Aufgaben, Organisation, Arbeitsweise - Umweltschutz, Gewerbeaufsicht - Arbeitssicherheit, Arbeitsschutz |
+| II 1 | 12 | Werkstätten der Wasserstraßen- und Schifffahrtsverwaltung (mindestens 10 Wochen), Unternehmen der Schiffbau-, Maschinenbau- und Elektroindustrie | - Aufgaben, Organisation und Geschäftsbetrieb eines Instandsetzungs- oder Fertigungsbetriebes - Betriebswirtschaft, Rationalisierung, Organisationsgrundsätze - Belegungsplanung, Arbeitsvorbereitung, Erfassung und Auswertung der Betriebsergebnisse - Material- und Lagerwirtschaft; Personalführung; Unfallverhütung |
+| II 2 | 12 | Bundesanstalt für Wasserbau, Abteilung Maschinenwesen (mindestens 8 Wochen), die vom Bundesministerium für Verkehr und digitale Infrastruktur im Verkehrsblatt oder Bundesanzeiger bekanntgemachte Stelle | - Aufgaben, Organisation einer Stabsstelle bei Planung und Durchführung von Beschaffungsmaßnahmen - Planungstechniken, Rationalisierung, Systemtechnik, Informationssysteme, Entwicklung, Konstruktion, technische Gestaltung, Bauüberwachung, Aufsichtsbehörde |
+| III 1 | 14 1 | Generaldirektion Wasserstraßen und Schifffahrt, Bundesministerium für Verkehr und digitale Infrastruktur | - Aufgaben, Organisation, Geschäftsbetrieb und Bürotechnik einer Mittelbehörde und obersten Bundesbehörde - Staats- und Verfassungsrecht; Verwaltungsrecht; Privatrecht; Wasserstraßenrecht; Umweltschutzrecht; Schifffahrtsrecht - Haushalts-, Rechnungs- und Kassenwesen, Aufgaben des Bundesrechnungshofes - Personalplanung, Dienstpostenbemessung und -bewertung - Rationalisierungsmethoden, Organisationsgrundsätze, Betriebswirtschaft, Leitungskonzeptionen, Lenkung der Planung - Durchführung und Kontrolle im Aufgabenbereich Maschinenwesen der Generaldirektion Wasserstraßen und Schifffahrt und des Bundesministeriums für Verkehr und digitale Infrastruktur - Prüfungsvorbereitung |
+| III 2 wahlweise | 6 | Ausländische fachnahe Verwaltung (Mitgliedstaat der Europäischen Union, Europäische Union) | - Aufgaben, Status und Organisation der Institution - Kompetenzen, Arbeitsweise |
+|  | 6 |  | Häusliche Prüfungsarbeit |
+|  | 14 |  | Lehrgänge |
+|  | ca. 12 |  | Erholungsurlaub |
+|  | 104 | 24 Monate |  |
+| Ausbildungsplan Fachrichtung: Maschinen- und Elektrotechnik Fachgebiet: Maschinen- und Elektrotechnik in der Verwaltung |  |  |  |
+| Ausbildungsabschnitt | Ausbildungsdauer (Wochen) | Ausbildungsstellen | Ausbildungsinhalte |
+| I | 42 | Untere Staatliche bzw. Kommunale Baudienststellen mit maschinen- und elektrotechnischer Abteilung | - Allgemeine Angelegenheiten: Aufgaben der Bauverwaltungen, Organisation, Geschäftsbetrieb, Haushalts-, Kassen- und Rechnungswesen, Personalwesen - Technische Angelegenheiten: Praktische Mitwirkung bei Planung, Entwurf, Bau, Instandhaltung/Bauunterhalt von maschinen- und elektrotechnischen Anlagen einschließlich kommunikationstechnischer Anlagen, Betriebsführung, Vergabe nach der Vergabe- und Vertragsordnung für Bauleistungen und nach der Vergabeverordnung, Abnahme, Abschluss und Abwicklung von Bauverträgen und Ingenieurverträgen, Gewährleistungen, Arbeitsschutz und Unfallverhütung, Einsatz und Anwendung der Datenverarbeitung |
+| II | 8 | Private, staatliche bzw. kommunale Institutionen mit umfangreichen technischen Anlagen z. B. Deutsche Telekom AG, Kliniken, Universitäten, Deutsche Bahn AG | - Grundsätze bei Planung, Entwurf, Bau und Instandhaltung von maschinen-, elektro- und kommunikationstechnischen Anlagen - Betrieb und Betriebsführung, Betriebswirtschaft, Unfallverhütung, Energielieferverträge, Tarifwesen, Instandhaltungs- bzw. Inspektions- und Wartungsverträge |
+| 4 | Versorgungsunternehmen für Strom, Gas, Wasser oder Fernwärme | - Betrieb von Versorgungs- einschließlich Verteilungsanlagen - Energielieferverträge |  |
+| III | 3 | Umweltbehörde, Gewerbeaufsicht | - Erstellung von Genehmigungsbescheiden - Arbeitsschutz, Immissionsschutz |
+| 3 | Technische Überwachung (z. B. Technischer Überwachungsverein) | - Einführung in die Abnahme und Inspektion überwachungspflichtiger Anlagen - einschlägige gesetzliche Bestimmungen |  |
+| 7 | Oberfinanzdirektion oder Regierungspräsident/ Bezirksregierung als technische Aufsichtsbehörde | - Recht, Verwaltung, Haushalt, Beamtenrecht, Recht der Angestellten und Arbeiterinnen und Arbeiter im öffentlichen Dienst - Verfassungsrecht - Bauwirtschaft, Vertragsrecht, Verdingungswesen, Preisprüfung und Begutachtung von Entwürfen maschinen- und elektrotechnischer Anlagen |  |
+| 2 | Betrieb und Energieverbrauch überwachende Dienststellen | - Betriebsüberwachung, Energiewirtschaft, energiewirtschaftliche Überwachung der Liegenschaften, Datenerfassung und -verarbeitung, Energiekennzahlen |  |
+| 6 | Mittlere oder oberste Landesbehörde als Genehmigungsbehörde | - Baurecht: Baugenehmigungs- und Zustimmungsverfahren, Bauaufsicht - Gewerbeaufsicht, technischer Arbeitsschutz und Arbeitsrecht - Energieaufsicht, Wasserwirtschaft, Finanzplanung |  |
+|  | 6 |  | Häusliche Prüfungsarbeit |
+|  | 11 |  | Lehrgänge |
+|  | ca. 12 |  | Erholungsurlaub |
+|  | 104 | 24 Monate |  |
 
 ### § 50 — Prüfungsfächer, Prüfungszeiten
+
+Für die schriftliche und mündliche Prüfung sind folgende Prüfungsfächer vorgesehen; die Prüfungszeiten gelten für die mündliche Prüfung:
+
+| Fachgebiet Maschinen- und Elektrotechnik der Wasserstraßen: |  | Stunden |  |
+| --- | --- | --- | --- |
+| 1. | Allgemeine Rechts- und Verwaltungsgrundlagen |  | 1 |
+| 2. | Leitungsaufgaben und Wirtschaftlichkeit |  | 1 |
+| 3. | Fachbezogene Verwaltung und Rechtsvorschriften |  | 1 |
+| 4. | Maschinenbaueinrichtungen und elektrotechnische Einrichtungen, Landfahrzeuge |  | 1 1/4 |
+| 5. | Wasserfahrzeuge und schwimmende Anlagen |  | 1 1/4 |
+| 6. | Beschaffung, Betrieb und Unterhaltung von Objekten des Maschinenwesens |  | 1 |
+|  |  |  | ----- |
+|  |  | zusammen | 6 1/2 |
+| Fachgebiet Maschinen- und Elektrotechnik in der Verwaltung: |  | Stunden |  |
+| 1. | Allgemeine Rechts- und Verwaltungsgrundlagen |  | 1 |
+| 2. | Leitungsaufgaben und Wirtschaftlichkeit |  | 1 |
+| 3. | Fachbezogene Verwaltung und Rechtsvorschriften |  | 1 |
+| 4. | Elektrotechnische Anlagen |  | 1 1/4 |
+| 5. | Maschinentechnische und verfahrenstechnische Anlagen |  | 1 |
+| 6. | Sondergebiete der Maschinen- und Elektrotechnik |  | 1 1/4 |
+|  |  |  | ----- |
+|  |  | zusammen | 6 1/2 |
 
 ### § 51 — Aufstieg
 
@@ -536,15 +798,38 @@ Unter den Voraussetzungen der §§ 18 und 19 können Beamtinnen und Beamte des g
 
 Der Vorbereitungsdienst gliedert sich wie folgt in eine praktische Ausbildung und Lehrgänge, die aufeinander abgestimmt werden:
 
-- Aufgaben des Luftfahrt-Bundesamtes und praktische Einweisung in die Tätigkeit der Fachbereiche unter Vermittlung der jeweils aktuellen nationalen und europäischen Rechtsgrundlagen
+Ausbildungsplan
 
-- Luftfahrtgeräte, deutsche und ausländische Bauvorschriften, Muster- und Stückprüfung, Musterzulassung, Prüfung und Zulassung von Einzelstücken, Verkehrszulassung, Luftfahrttechnische Anweisung, Luftfahrtpersonal, Luftfahrtunternehmen, Prüfung der wirtschaftlichen Leistungsfähigkeit, technische und flugbetriebliche Überwachung, Erstellung von Gutachten, Beförderung gefährlicher Güter, Betriebsvorschriften, Luftfahrtmedizin, Fliegerärztinnen und Fliegerärzte
-
-- Zusammenarbeit mit ausländischen Luftfahrtbehörden, Empfehlungen und Richtlinien der ICAO, Verordnungen und Richtlinien der Europäischen Union, Aufgaben der EASA, Zusammenarbeit im Rahmen der JAA
-
-- Einsatz und Anwendung der Datenverarbeitung
+| Fachrichtung: Luftfahrttechnik |  |  |  |
+| --- | --- | --- | --- |
+| Ausbildungsabschnitt | Ausbildungsdauer (Wochen) | Ausbildungsstellen | Ausbildungsinhalte |
+| I | 10 | Luftfahrt-Bundesamt | - Aufgaben des Luftfahrt-Bundesamtes und praktische Einweisung in die Tätigkeit der Fachbereiche unter Vermittlung der jeweils aktuellen nationalen und europäischen Rechtsgrundlagen - Luftfahrtgeräte, deutsche und ausländische Bauvorschriften, Muster- und Stückprüfung, Musterzulassung, Prüfung und Zulassung von Einzelstücken, Verkehrszulassung, Luftfahrttechnische Anweisung, Luftfahrtpersonal, Luftfahrtunternehmen, Prüfung der wirtschaftlichen Leistungsfähigkeit, technische und flugbetriebliche Überwachung, Erstellung von Gutachten, Beförderung gefährlicher Güter, Betriebsvorschriften, Luftfahrtmedizin, Fliegerärztinnen und Fliegerärzte - Zusammenarbeit mit ausländischen Luftfahrtbehörden, Empfehlungen und Richtlinien der ICAO, Verordnungen und Richtlinien der Europäischen Union, Aufgaben der EASA, Zusammenarbeit im Rahmen der JAA - Einsatz und Anwendung der Datenverarbeitung |
+| 6 | Luftfahrt-Bundesamt - Außenstellen | - Prüfung und Bescheinigung der Lufttüchtigkeit von Luftfahrtgerät - Vorbereitung der Anerkennung bzw. Genehmigung von Luftfahrtbetrieben, Überwachung der anerkannten bzw. genehmigten Luftfahrtbetriebe - Prüfungsorganisationen und selbständige Prüferinnen und Prüfer - Flugbetriebsprüfung und -überwachung, praktische Einweisung |  |
+| 6 | Flugschule | Erwerb des Privatpilotenscheins bzw. eine entsprechende weiterführende Ausbildung im gleichen Umfang |  |
+| II | 12 | Andere Stellen der Luftfahrt und der Luftfahrtverwaltung - Deutsche Flugsicherung GmbH - Flughafenverwaltung - Länderbehörde - Entwicklungs-, Herstellungs- und Instandhaltungsbetriebe - Luftfahrtunternehmen - EASA | Praktische Einweisung in die Aufgaben und Tätigkeiten der Deutschen Flugsicherung GmbH (inkl. Flugsicherungsbetriebsdienst), anerkannter Entwicklungs- und Herstellungsbetriebe und genehmigter Luftfahrtunternehmen (Werft und Betrieb), Flughafenverwaltung, andere Luftfahrtbehörden |
+| III | 2 | Bundesministerium für Verkehr und digitale Infrastruktur | Einführung in die Aufgaben des Ministeriums |
+| 3 | Bundesstelle für Flugunfalluntersuchung | - Unfalluntersuchung, Unfallberichte, Auswertung der Unfallberichte - Unfallverhütung - Untersuchungsverfahren im In- und Ausland - ICAO-Annex 13 - Such- und Rettungsdienst |  |
+| 4 | Luftfahrt-Bundesamt | - Allgemeine Verwaltung, Recht, Luftrecht, Leitungsaufgaben und Wirtschaftlichkeit, Organisation und Geschäftsbetrieb - Haushalts-, Kassen- und Rechnungswesen - Personal- und Sozialwesen, Beamten- und Tarifrecht |  |
+| 28 | Luftfahrt-Bundesamt | Vertiefung der theoretischen Kenntnisse durch projektorientierte Mitarbeit an aktuellen Aufgaben im Luftfahrt-Bundesamt, ggf. unter Berücksichtigung der späteren Verwendung |  |
+|  | 6 |  | Häusliche Prüfungsarbeit |
+|  | 15 |  | Lehrgänge: u. a. Rechts- und Verwaltungsgrundlagen, Projektmanagement, Mitarbeiterführung, Planung und Entscheidung, Gesprächs- und Verhandlungsführung, Qualitätsmanagement, Sprachkurs |
+|  | ca. 12 |  | Erholungsurlaub |
+|  | 104 | 24 Monate |  |
 
 ### § 54 — Prüfungsfächer, Prüfungszeiten
+
+Für die schriftliche und mündliche Prüfung sind folgende Prüfungsfächer vorgesehen; die Prüfungszeiten gelten für die mündliche Prüfung:
+
+|  | Stunden |  |  |
+| --- | --- | --- | --- |
+| 1. | Allgemeine Rechts- und Verwaltungsgrundlagen |  | 1 |
+| 2. | Leitungsaufgaben und Wirtschaftlichkeit |  | 1 |
+| 3. | Fachbezogene Verwaltung und Rechtsvorschriften |  | 1 |
+| 4. | Flugtechnik |  | 1 1/4 |
+| 5. | Flugbetrieb |  | 1 1/4 |
+| 6. | Flughäfen, Flugsicherung, Flugunfallwesen, Such- und Rettungsdienst |  | 1 |
+|  |  |  | ----- |
+|  |  | zusammen | 6 1/2 |
 
 ### § 55 — Aufstieg
 

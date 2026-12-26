@@ -28,7 +28,13 @@ Dem Bund obliegt die Durchsetzung der Fahrgastrechte auf dem Gebiet des See- und
 
 2. von dem Beförderer, Reisevermittler, Reiseveranstalter oder Terminalbetreiber alle erforderlichen Auskünfte innerhalb einer zu bestimmenden angemessenen Frist verlangen,
 
-3. für die Erfüllung der in Satz 1 sowie in den Nummern 1 und 2 genannten Befugnisse von dem verantwortlichen Beförderer, Reisevermittler, Reiseveranstalter oder Terminalbetreiber im Sinne des Artikels 3 Buchstabe d, p, q und s der Verordnung (EU) Nr. 1177/2010a)verlangen, Einsicht in die erforderlichen Schrift- oder Datenträger, insbesondere Aufzeichnungen und Vertragsunterlagen, zu erhalten,b)Abschriften, Auszüge, Ausdrucke oder Kopien, auch von Datenträgern, anfertigen oder solche verlangen,c)die unter Buchstabe b genannten Unterlagen und Datenträger verwenden und hierfür – soweit erforderlich – speichern. verlangen, Einsicht in die erforderlichen Schrift- oder Datenträger, insbesondere Aufzeichnungen und Vertragsunterlagen, zu erhalten, Abschriften, Auszüge, Ausdrucke oder Kopien, auch von Datenträgern, anfertigen oder solche verlangen, die unter Buchstabe b genannten Unterlagen und Datenträger verwenden und hierfür – soweit erforderlich – speichern.
+3. für die Erfüllung der in Satz 1 sowie in den Nummern 1 und 2 genannten Befugnisse von dem verantwortlichen Beförderer, Reisevermittler, Reiseveranstalter oder Terminalbetreiber im Sinne des Artikels 3 Buchstabe d, p, q und s der Verordnung (EU) Nr. 1177/2010
+
+a) verlangen, Einsicht in die erforderlichen Schrift- oder Datenträger, insbesondere Aufzeichnungen und Vertragsunterlagen, zu erhalten,
+
+b) Abschriften, Auszüge, Ausdrucke oder Kopien, auch von Datenträgern, anfertigen oder solche verlangen,
+
+c) die unter Buchstabe b genannten Unterlagen und Datenträger verwenden und hierfür – soweit erforderlich – speichern.
 
 (2) Im Rahmen des Absatzes 1 sind die von der zuständigen Behörde beauftragten Personen befugt, Wasserfahrzeuge, Betriebsräume sowie Geschäftsräume während der üblichen Betriebs- oder Geschäftszeit zu betreten.
 
@@ -44,6 +50,8 @@ Beförderer, Reisevermittler, Reiseveranstalter oder Terminalbetreiber, die nach
 
 2. die zuständige Behörde und die von ihr beauftragten Personen bei der Erfüllung ihrer Aufgaben zu unterstützen.
 
+Insbesondere sind die in Satz 1 genannten Personen verpflichtet, auf Verlangen der zuständigen Behörde und den von ihr beauftragten Personen die in Betracht kommenden Räume zu öffnen.
+
 ### § 6 — Schlichtungsstelle
 
 (1) Zur Beilegung von Streitigkeiten aus der Beförderung im See- und Binnenschiffsverkehr kann der Fahrgast eine geeignete Verbraucherschlichtungsstelle anrufen, wenn sich der Vertragspartner bereit erklärt hat, an der Schlichtung teilzunehmen.
@@ -53,6 +61,8 @@ Beförderer, Reisevermittler, Reiseveranstalter oder Terminalbetreiber, die nach
 1. Streitigkeiten wegen der Verletzung der nach der Verordnung (EU) Nr. 1177/2010 bestehenden Rechte und Pflichten sowie
 
 2. Streitigkeiten wegen Verlust, Beschädigung oder verspäteter Ablieferung von Gepäck eines Fahrgastes oder von sonstigen Sachen, die ein Fahrgast an sich getragen oder mit sich geführt hat.
+
+Das Recht, die Gerichte anzurufen, bleibt durch die Schlichtung unberührt.
 
 (3) Die Verbraucherschlichtungsstelle nach Absatz 1 bedarf der Anerkennung nach dem Verbraucherstreitbeilegungsgesetz vom 19. Februar 2016 (BGBl. I S. 254), das durch Artikel 1 des Gesetzes vom 30. November 2019 (BGBl. I S. 1942) geändert worden ist, in der jeweils geltenden Fassung, durch das Bundesamt für Justiz. Die Verbraucherschlichtungsstelle kann auch eine verkehrsträgerübergreifende Schlichtungsstelle sein. Die Anerkennung und der Widerruf oder die Rücknahme der Anerkennung sind im Bundesanzeiger bekannt zu machen.
 

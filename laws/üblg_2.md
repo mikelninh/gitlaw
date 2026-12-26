@@ -1,5 +1,4 @@
-# Zweites Gesetz zur Überleitung von Lasten und Deckungsmitteln auf den
-Bund
+# Zweites Gesetz zur Überleitung von Lasten und Deckungsmitteln auf den Bund
 
 **Abkürzung:** ÜblG 2
 **Ausfertigungsdatum:** 1951-08-21
@@ -21,8 +20,7 @@ Bund
 
 -
 
-## Art II: Sonstige ehemalige Reichs- und
-Zonenverwaltungen
+## Art II: Sonstige ehemalige Reichs- und Zonenverwaltungen
 
 ### § 3
 
@@ -31,6 +29,8 @@ Die Ausgaben (einschließlich der Versorgungsausgaben) der Verwaltungen und Einr
 ### § 4
 
 (1) Die Ausgaben für die Versorgung der ehemaligen Verwaltungsangehörigen der in der Anlage bezeichneten ehemaligen Reichsbehörden, Reichsbetriebe und Zonenbehörden sowie der Hinterbliebenen dieser Verwaltungsangehörigen gehen auf den Bund über.
+
+(2) § 8 Abs. 2 des Gesetzes über den Bundesfinanzhof vom 29. Juni 1950 (Bundesgesetzbl. S. 257) bleibt unberührt.
 
 (3) Erweist sich das in der Anlage enthaltene Verzeichnis der ehemaligen Reichsbehörden, Reichsbetriebe und Zonenbehörden als unvollständig, so kann die Bundesregierung das Verzeichnis nach den Grundsätzen dieses Gesetzes durch eine mit Zustimmung des Bundesrates zu erlassende Rechtsverordnung ergänzen.
 
@@ -42,10 +42,11 @@ Die Ausgaben (einschließlich der Versorgungsausgaben) der Verwaltungen und Einr
 
 (2) Oberste Dienstbehörden der Wartestandsbeamten sind die zuständigen Obersten Bundesbehörden. Erforderlichenfalls bestimmen der Bundesminister des Innern, für Bau und Heimat und der Bundesminister der Finanzen die oberste Dienstbehörde.
 
+(3) Die obersten Dienstbehörden haben für die Unterbringung der Wartestandsbeamten zu sorgen (§ 36a Abs. 1 der Reichshaushaltsordnung).
+
 > § 5: Kursivdruck: Als Bundesrecht aufgeh. mit Ausnahme Abschn. V durch § 119 Abs. 2 Satz 1 Nr. 1 G v. 19.8.1969 I 1284 mWv 1.1.1970
 
-## Art III: Gemeinsame Bestimmungen zu den
-Art  I und II
+## Art III: Gemeinsame Bestimmungen zu den Art I und II
 
 ### § 6
 
@@ -61,9 +62,13 @@ Soweit die Ausgaben der in den Artikeln I und II bezeichneten Verwaltungen und E
 
 ### § 9
 
+Soweit die Bestimmungen der Artikel I und II den Übergang von Versorgungsausgaben auf den Bund regeln, sind diese Bestimmungen und die Bestimmungen des § 6 auf den Personenkreis nicht anzuwenden, der durch Kapitel I des Gesetzes zur Regelung der Rechtsverhältnisse der unter Artikel 131 des Grundgesetzes fallenden Personen vom 11. Mai 1951 (Bundesgesetzbl. I S. 307) erfaßt wird; die Bestimmungen des § 1 Abs. 1 Ziff. 7 und des § 2 Ziff. 7 des Ersten Gesetzes zur Überleitung von Lasten und Deckungsmitteln auf den Bund vom 28. November 1950 (Bundesgesetzbl. S. 773) bleiben unberührt.
+
 > § 9 Kursivdruck: Zeitlich überholt
 
 ### § 10
+
+Die Bundesregierung wird ermächtigt, die Versorgungsausgaben im Sinne der Artikel I und II durch eine mit Zustimmung des Bundesrates zu erlassende Rechtsverordnung näher zu bestimmen.
 
 ### § 11
 
@@ -75,14 +80,15 @@ Soweit die Ausgaben der in den Artikeln I und II bezeichneten Verwaltungen und E
 
 Die Bestimmungen der §§ 18, 20 und 22 des Ersten Überleitungsgesetzes sind entsprechend anzuwenden.
 
-## Art IV: Änderungen und Ergänzungen des Ersten
-Überleitungsgesetzes
+## Art IV: Änderungen und Ergänzungen des Ersten Überleitungsgesetzes
 
 ### § 13
 
 -
 
 ### § 14
+
+Der Bundesminister der Finanzen wird ermächtigt, das Erste Gesetz zur Überleitung von Lasten und Deckungsmitteln auf den Bund in der ab 1. April 1951 geltenden Fassung bekanntzumachen.
 
 ## Art V: Übergangs- und Schlußbestimmungen
 
@@ -95,6 +101,12 @@ Dieses Gesetz und die noch zu erlassenden Rechtsverordnungen gelten auch für da
 Dieses Gesetz tritt mit Wirkung vom 1. April 1950 in Kraft, soweit sich nicht aus seinen Bestimmungen etwas anderes ergibt.
 
 ### Anlage
+
+(Fundstelle: BGBl. Teil III 603-4, S. 61)
+
+I. Ehemalige Reichsbehörden und Reichsbetriebe
+
+(§ 4 des Gesetzes)
 
 1. Deutscher Reichstag
 
@@ -177,3 +189,43 @@ Dieses Gesetz tritt mit Wirkung vom 1. April 1950 in Kraft, soweit sich nicht au
 40. Reichsdruckerei
 
 41. Kriegsmarineabwicklungsstelle Kiel
+
+II. Ehemalige Zonenbehörden
+
+(§§ 4 und 5 des Gesetzes)
+
+42. Zonenbeirat für die britische Zone
+
+43. Zentralhaushaltsamt für die britische Zone
+
+44. Zentralamt für Arbeit in der britischen Zone
+
+45. Zentralamt für Ernährung und Landwirtschaft in der britischen Zone
+
+46. Zentralschuldenverwaltung in der britischen Zone
+
+47. Statistisches Amt für die britische Zone
+
+48. Deutsche Planungsbehörde für Registrierung und Bestandsaufnahme der Bevölkerung
+
+49. Zonalhauptkasse
+
+50. Rechnungshof des Deutschen Reichs (Britische Zone)
+
+51. Rechnungshof für Sonderaufgaben
+
+52. Oberster Gerichtshof für die britische Zone
+
+53. Generaldirektion für Binnenwasserstraßen und Binnenschiffahrt des britischen Kontrollgebietes
+
+54. Seehäfen-Generaldirektion für das britische Kontrollgebiet
+
+55. Wasserstraßen-Generaldirektion für die amerikanische Besatzungszone
+
+56. Kriegsschädenamt für die Seeschiffahrt
+
+57. Oberseeamt für die britische Zone
+
+58. Kriminalpolizeiamt
+
+59. Aufsichtsamt für das Versicherungswesen in der britischen Zone

@@ -58,6 +58,22 @@ Kraftfahrzeughilfe zur Teilhabe behinderter Menschen am Arbeitsleben richtet sic
 
 ### § 6 — Art und Höhe der Förderung
 
+(1) Hilfe zur Beschaffung eines Kraftfahrzeugs wird in der Regel als Zuschuß geleistet. Der Zuschuß richtet sich nach dem Einkommen des behinderten Menschen nach Maßgabe der folgenden Tabelle:
+
+| Einkommen | Zuschuß |
+| --- | --- |
+| bis zu v.H. der monatlichen Bezugsgröße nach § 18 Abs. 1 des Vierten Buches Sozialgesetzbuch | in v.H des Bemessungsbetrags nach § 5 |
+| 40 | 100 |
+| 45 | 88 |
+| 50 | 76 |
+| 55 | 64 |
+| 60 | 52 |
+| 65 | 40 |
+| 70 | 28 |
+| 75 | 16 |
+
+Die Beträge nach Satz 2 sind jeweils auf volle 5 Euro aufzurunden.
+
 (2) Von dem Einkommen des behinderten Menschen ist für jeden von ihm unterhaltenen Familienangehörigen ein Betrag von 12 vom Hundert der monatlichen Bezugsgröße nach § 18 Abs. 1 des Vierten Buches Sozialgesetzbuch abzusetzen; Absatz 1 Satz 3 gilt entsprechend.
 
 (3) Einkommen im Sinne der Absätze 1 und 2 sind das monatliche Netto-Arbeitsentgelt, Netto-Arbeitseinkommen und vergleichbare Lohnersatzleistungen des behinderten Menschen. Die Ermittlung des Einkommens richtet sich nach den für den zuständigen Träger maßgeblichen Regelungen.
@@ -78,6 +94,8 @@ Für eine Zusatzausstattung, die wegen der Behinderung erforderlich ist, ihren E
 
 3. bis zu 75 vom Hundert der monatlichen Bezugsgröße auf ein Drittel
 
+der entstehenden notwendigen Kosten; § 6 Abs. 1 Satz 3 und Abs. 2 gilt entsprechend. Zuschüsse öffentlich-rechtlicher Stellen für den Erwerb der Fahrerlaubnis, auf die ein vorrangiger Anspruch besteht oder die vorrangig nach pflichtgemäßem Ermessen zu leisten sind, sind anzurechnen.
+
 (2) Kosten für behinderungsbedingte Untersuchungen, Ergänzungsprüfungen und Eintragungen in vorhandene Führerscheine werden in vollem Umfang übernommen.
 
 ### § 9 — Leistungen in besonderen Härtefällen
@@ -87,6 +105,14 @@ Für eine Zusatzausstattung, die wegen der Behinderung erforderlich ist, ihren E
 1. notwendig ist, um Leistungen der Kraftfahrzeughilfe von seiten eines anderen Leistungsträgers nicht erforderlich werden zu lassen, oder
 
 2. unter den Voraussetzungen des § 3 zur Aufnahme oder Fortsetzung einer beruflichen Tätigkeit unumgänglich ist.
+
+Im Rahmen von Satz 1 Nr. 2 kann auch ein Zuschuß für die Beförderung des behinderten Menschen, insbesondere durch Beförderungsdienste, geleistet werden, wenn
+
+1. der behinderte Mensch ein Kraftfahrzeug nicht selbst führen kann und auch nicht gewährleistet ist, daß ein Dritter das Kraftfahrzeug für ihn führt (§ 3 Abs. 1 Nr. 2), oder
+
+2. die Übernahme der Beförderungskosten anstelle von Kraftfahrzeughilfen wirtschaftlicher und für den behinderten Menschen zumutbar ist;
+
+dabei ist zu berücksichtigen, was der behinderte Mensch als Kraftfahrzeughalter bei Anwendung des § 6 für die Anschaffung und die berufliche Nutzung des Kraftfahrzeugs aus eigenen Mitteln aufzubringen hätte.
 
 (2) Leistungen nach Absatz 1 Satz 1 können als Darlehen erbracht werden, wenn die dort genannten Ziele auch durch ein Darlehen erreicht werden können; das Darlehen darf zusammen mit einem Zuschuß nach § 6 den nach § 5 maßgebenden Bemessungsbetrag nicht übersteigen. Das Darlehen ist unverzinslich und spätestens innerhalb von fünf Jahren zu tilgen; es können bis zu zwei tilgungsfreie Jahre eingeräumt werden. Auf die Rückzahlung des Darlehens kann unter den in Absatz 1 Satz 1 genannten Voraussetzungen verzichtet werden.
 

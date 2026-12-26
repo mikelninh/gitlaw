@@ -2,7 +2,7 @@
 
 **Abkürzung:** EStSchlEV 2024
 **Ausfertigungsdatum:** 2023-10-17
-**Stand:** Die V tritt gem. § 5 Abs. 2 mit Ablauf des 31.12.2026 außer Kraft
+**Hinweis:** Die V tritt gem. § 5 Abs. 2 mit Ablauf des 31.12.2026 außer Kraft
 
 ---
 

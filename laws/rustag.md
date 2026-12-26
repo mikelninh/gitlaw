@@ -42,6 +42,8 @@ Deutscher im Sinne dieses Gesetzes ist, wer die deutsche Staatsangehörigkeit be
 
 2. ein unbefristetes Aufenthaltsrecht oder als Staatsangehöriger der Schweiz oder dessen Familienangehöriger eine Aufenthaltserlaubnis auf Grund des Abkommens vom 21. Juni 1999 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (BGBl. 2001 II S. 810) besitzt.
 
+Der Erwerb der deutschen Staatsangehörigkeit wird in dem Geburtenregister, in dem die Geburt des Kindes beurkundet ist, eingetragen. Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften über das Verfahren zur Eintragung des Erwerbs der Staatsangehörigkeit nach Satz 1 zu erlassen.
+
 (4) Die deutsche Staatsangehörigkeit wird nicht nach Absatz 1 erworben bei Geburt im Ausland, wenn der deutsche Elternteil nach dem 31. Dezember 1999 im Ausland geboren wurde und dort seinen gewöhnlichen Aufenthalt hat, es sei denn, das Kind würde sonst staatenlos. Die Rechtsfolge nach Satz 1 tritt nicht ein, wenn innerhalb eines Jahres nach der Geburt des Kindes ein Antrag nach § 36 des Personenstandsgesetzes auf Beurkundung der Geburt im Geburtenregister gestellt wird; zur Fristwahrung genügt es auch, wenn der Antrag in dieser Frist bei der zuständigen Auslandsvertretung eingeht. Sind beide Elternteile deutsche Staatsangehörige, so tritt die Rechtsfolge des Satzes 1 nur ein, wenn beide die dort genannten Voraussetzungen erfüllen. Für den Anspruch nach Artikel 116 Absatz 2 des Grundgesetzes und nach § 15 ist die Rechtsfolge nach Satz 1 unbeachtlich.
 
 (5) Absatz 4 Satz 1 gilt nicht
@@ -61,6 +63,8 @@ Deutscher im Sinne dieses Gesetzes ist, wer die deutsche Staatsangehörigkeit be
 3. Kinder, die ihre durch Geburt erworbene deutsche Staatsangehörigkeit durch eine von einem Ausländer bewirkte und nach den deutschen Gesetzen wirksame Legitimation verloren haben, und
 
 4. Abkömmlinge der Kinder nach Nummer 1 bis 3
+
+die deutsche Staatsangehörigkeit, wenn sie handlungsfähig nach § 34 Satz 1 oder gesetzlich vertreten sind, es sei denn, dass sie wegen einer oder mehrerer vorsätzlicher Straftaten rechtskräftig zu einer Freiheits- oder Jugendstrafe von zwei Jahren oder mehr verurteilt worden sind oder bei der letzten rechtskräftigen Verurteilung Sicherungsverwahrung angeordnet worden ist oder ein Ausschlussgrund nach § 11 vorliegt. § 4 Absatz 1 Satz 2, § 12a Absatz 2 bis 4, § 33 Absatz 5 und § 37 gelten entsprechend. Das Erklärungsrecht nach Satz 1 besteht auch, wenn unter denselben Voraussetzungen die Rechtsstellung nach Artikel 116 Absatz 1 des Grundgesetzes nicht erworben worden oder verloren gegangen ist.
 
 (2) Erklärungsberechtigt nach Absatz 1 ist nicht, wer die deutsche Staatsangehörigkeit
 
@@ -104,13 +108,27 @@ Spätaussiedler und die in den Aufnahmebescheid einbezogenen Familienangehörige
 
 (1) Ein Ausländer, der seit fünf Jahren rechtmäßig seinen gewöhnlichen Aufenthalt im Inland hat und handlungsfähig nach § 34 Satz 1 oder gesetzlich vertreten ist, ist auf Antrag einzubürgern, wenn seine Identität und Staatsangehörigkeit geklärt sind und er
 
-1. sich zur freiheitlichen demokratischen Grundordnung des Grundgesetzes für die Bundesrepublik Deutschland bekennt und erklärt, dass er keine Bestrebungen verfolgt oder unterstützt oder verfolgt oder unterstützt hat, diea)gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes gerichtet sind oderb)eine ungesetzliche Beeinträchtigung der Amtsführung der Verfassungsorgane des Bundes oder eines Landes oder ihrer Mitglieder zum Ziele haben oderc)durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes gerichtet sind oder eine ungesetzliche Beeinträchtigung der Amtsführung der Verfassungsorgane des Bundes oder eines Landes oder ihrer Mitglieder zum Ziele haben oder durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, oder glaubhaft macht, dass er sich von der früheren Verfolgung oder Unterstützung derartiger Bestrebungen abgewandt hat,
+1. sich zur freiheitlichen demokratischen Grundordnung des Grundgesetzes für die Bundesrepublik Deutschland bekennt und erklärt, dass er keine Bestrebungen verfolgt oder unterstützt oder verfolgt oder unterstützt hat, die
+
+a) gegen die freiheitliche demokratische Grundordnung, den Bestand oder die Sicherheit des Bundes oder eines Landes gerichtet sind oder
+
+b) eine ungesetzliche Beeinträchtigung der Amtsführung der Verfassungsorgane des Bundes oder eines Landes oder ihrer Mitglieder zum Ziele haben oder
+
+c) durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,
+
+oder glaubhaft macht, dass er sich von der früheren Verfolgung oder Unterstützung derartiger Bestrebungen abgewandt hat,
 
 1a. sich zur besonderen historischen Verantwortung Deutschlands für die nationalsozialistische Unrechtsherrschaft und ihre Folgen, insbesondere für den Schutz jüdischen Lebens, sowie zum friedlichen Zusammenleben der Völker und dem Verbot der Führung eines Angriffskrieges bekennt,
 
 2. ein unbefristetes Aufenthaltsrecht oder als Staatsangehöriger der Schweiz oder dessen Familienangehöriger eine Aufenthaltserlaubnis auf Grund des Abkommens vom 21. Juni 1999 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, eine Blaue Karte EU oder einen Aufenthaltstitel für andere als die in den §§ 16a, 16b, 16d, 16e, 16f, 17, 18f, 19, 19b, 19e, 20, 20a, 22, 23a, 24, 25 Absatz 3 bis 5 und § 104c des Aufenthaltsgesetzes aufgeführten Aufenthaltszwecke besitzt,
 
-3. den Lebensunterhalt für sich und seine unterhaltsberechtigten Familienangehörigen ohne Inanspruchnahme von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch bestreiten kann; von dieser Voraussetzung wird abgesehen, wenn der Ausländer a)auf Grund eines Abkommens zur Anwerbung und Vermittlung von Arbeitskräften bis zum 30. Juni 1974 in das Gebiet der Bundesrepublik Deutschland nach dem Stand vom 2. Oktober 1990 oder als Vertragsarbeitnehmer bis zum 13. Juni 1990 in das in Artikel 3 des Einigungsvertrages genannte Gebiet eingereist oder als dessen Ehegatte im zeitlichen Zusammenhang nachgezogen ist und die Inanspruchnahme von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch nicht zu vertreten hat,b)in Vollzeit erwerbstätig ist und dies innerhalb der letzten 24 Monate mindestens 20 Monate war oderc)als Ehegatte oder eingetragener Lebenspartner mit einer nach Maßgabe von Buchstabe b erwerbstätigen Person und einem minderjährigen Kind in familiärer Gemeinschaft lebt, auf Grund eines Abkommens zur Anwerbung und Vermittlung von Arbeitskräften bis zum 30. Juni 1974 in das Gebiet der Bundesrepublik Deutschland nach dem Stand vom 2. Oktober 1990 oder als Vertragsarbeitnehmer bis zum 13. Juni 1990 in das in Artikel 3 des Einigungsvertrages genannte Gebiet eingereist oder als dessen Ehegatte im zeitlichen Zusammenhang nachgezogen ist und die Inanspruchnahme von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch nicht zu vertreten hat, in Vollzeit erwerbstätig ist und dies innerhalb der letzten 24 Monate mindestens 20 Monate war oder als Ehegatte oder eingetragener Lebenspartner mit einer nach Maßgabe von Buchstabe b erwerbstätigen Person und einem minderjährigen Kind in familiärer Gemeinschaft lebt,
+3. den Lebensunterhalt für sich und seine unterhaltsberechtigten Familienangehörigen ohne Inanspruchnahme von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch bestreiten kann; von dieser Voraussetzung wird abgesehen, wenn der Ausländer
+
+a) auf Grund eines Abkommens zur Anwerbung und Vermittlung von Arbeitskräften bis zum 30. Juni 1974 in das Gebiet der Bundesrepublik Deutschland nach dem Stand vom 2. Oktober 1990 oder als Vertragsarbeitnehmer bis zum 13. Juni 1990 in das in Artikel 3 des Einigungsvertrages genannte Gebiet eingereist oder als dessen Ehegatte im zeitlichen Zusammenhang nachgezogen ist und die Inanspruchnahme von Leistungen nach dem Zweiten oder Zwölften Buch Sozialgesetzbuch nicht zu vertreten hat,
+
+b) in Vollzeit erwerbstätig ist und dies innerhalb der letzten 24 Monate mindestens 20 Monate war oder
+
+c) als Ehegatte oder eingetragener Lebenspartner mit einer nach Maßgabe von Buchstabe b erwerbstätigen Person und einem minderjährigen Kind in familiärer Gemeinschaft lebt,
 
 4. (weggefallen)
 
@@ -119,6 +137,8 @@ Spätaussiedler und die in den Aufnahmebescheid einbezogenen Familienangehörige
 6. über ausreichende Kenntnisse der deutschen Sprache verfügt und
 
 7. über Kenntnisse der Rechts- und Gesellschaftsordnung und der Lebensverhältnisse in Deutschland verfügt.
+
+Die Voraussetzungen nach Satz 1 Nummer 1 und 7 muss ein Ausländer nicht erfüllen, der nicht handlungsfähig nach § 34 Satz 1 ist. Antisemitisch, rassistisch oder sonstige menschenverachtend motivierte Handlungen sind mit der Menschenwürdegarantie des Grundgesetzes für die Bundesrepublik Deutschland unvereinbar und verstoßen gegen die freiheitliche demokratische Grundordnung im Sinne dieses Gesetzes.
 
 (2) Der Ehegatte oder eingetragene Lebenspartner und die minderjährigen Kinder des Ausländers können nach Maßgabe des Absatzes 1 mit eingebürgert werden, auch wenn sie sich noch nicht seit fünf Jahren rechtmäßig im Inland aufhalten.
 
@@ -148,7 +168,13 @@ Die Einbürgerung ist ausgeschlossen, wenn
 
 2. nach § 54 Absatz 1 Nummer 2 oder 4 des Aufenthaltsgesetzes ein besonders schwerwiegendes Ausweisungsinteresse vorliegt oder
 
-3. der Ausländer a)gleichzeitig mit mehreren Ehegatten verheiratet ist oderb)durch sein Verhalten zeigt, dass er die im Grundgesetz festgelegte Gleichberechtigung von Mann und Frau missachtet. gleichzeitig mit mehreren Ehegatten verheiratet ist oder durch sein Verhalten zeigt, dass er die im Grundgesetz festgelegte Gleichberechtigung von Mann und Frau missachtet.
+3. der Ausländer
+
+a) gleichzeitig mit mehreren Ehegatten verheiratet ist oder
+
+b) durch sein Verhalten zeigt, dass er die im Grundgesetz festgelegte Gleichberechtigung von Mann und Frau missachtet.
+
+Satz 1 Nr. 2 gilt entsprechend für Ausländer im Sinne des § 1 Abs. 2 des Aufenthaltsgesetzes und auch für Staatsangehörige der Schweiz und deren Familienangehörige, die eine Aufenthaltserlaubnis auf Grund des Abkommens vom 21. Juni 1999 zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit besitzen.
 
 ### § 12 — (weggefallen)
 
@@ -161,6 +187,8 @@ Die Einbürgerung ist ausgeschlossen, wenn
 2. Verurteilungen zu Geldstrafe bis zu 90 Tagessätzen und
 
 3. Verurteilungen zu Freiheitsstrafe bis zu drei Monaten, die zur Bewährung ausgesetzt und nach Ablauf der Bewährungszeit erlassen worden ist.
+
+Satz 1 findet keine Anwendung, wenn der Ausländer wegen einer rechtswidrigen antisemitischen, rassistischen oder sonstigen menschenverachtenden Tat im Sinne von § 46 Absatz 2 Satz 2 des Strafgesetzbuches zu einer Freiheits-, Geld- oder Jugendstrafe verurteilt und ein solcher Beweggrund im Rahmen des Urteils festgestellt worden ist. Bei mehreren Verurteilungen zu Geld- oder Freiheitsstrafen im Sinne des Satzes 1 Nr. 2 und 3 sind diese zusammenzuzählen, es sei denn, es wird eine niedrigere Gesamtstrafe gebildet; treffen Geld- und Freiheitsstrafe zusammen, entspricht ein Tagessatz einem Tag Freiheitsstrafe. Übersteigt die Strafe oder die Summe der Strafen geringfügig den Rahmen nach den Sätzen 1 und 3, so wird im Einzelfall entschieden, ob diese außer Betracht bleiben kann. Ist eine Maßregel der Besserung und Sicherung nach § 61 Nr. 5 oder 6 des Strafgesetzbuches angeordnet worden, so wird im Einzelfall entschieden, ob die Maßregel der Besserung und Sicherung außer Betracht bleiben kann.
 
 (2) Ausländische Verurteilungen zu Strafen sind zu berücksichtigen, wenn die Tat im Inland als strafbar anzusehen ist, die Verurteilung in einem rechtsstaatlichen Verfahren ausgesprochen worden ist und das Strafmaß verhältnismäßig ist. Eine solche Verurteilung kann nicht mehr berücksichtigt werden, wenn sie nach dem Bundeszentralregistergesetz zu tilgen wäre. Absatz 1 gilt entsprechend.
 
@@ -196,6 +224,8 @@ Personen, die im Zusammenhang mit Verfolgungsmaßnahmen aus den in Artikel 116 A
 
 4. ihren gewöhnlichen Aufenthalt in Deutschland, wenn dieser bereits vor dem 30. Januar 1933 oder als Kind auch nach diesem Zeitpunkt begründet worden war, aufgegeben oder verloren haben,
 
+und ihre Abkömmlinge sind auf Antrag einzubürgern, wenn sie handlungsfähig nach § 34 Satz 1 oder gesetzlich vertreten sind, es sei denn, dass sie wegen einer oder mehrerer vorsätzlicher Straftaten rechtskräftig zu einer Freiheits- oder Jugendstrafe von zwei Jahren oder mehr verurteilt worden sind oder bei der letzten rechtskräftigen Verurteilung Sicherungsverwahrung angeordnet worden ist; § 12a Absatz 1 findet keine Anwendung. Einbürgerungsberechtigt nach Satz 1 ist nicht, wer nach dem 8. Mai 1945 die deutsche Staatsangehörigkeit bereits erworben, aber wieder aufgegeben oder verloren hat, oder nach deren Aufgabe oder Verlust als dessen Abkömmling geboren oder als Kind angenommen worden ist. Dem Einbürgerungsanspruch steht der Verlust der nach dem 8. Mai 1945 erworbenen deutschen Staatsangehörigkeit nicht entgegen, wenn dieser durch die Eheschließung mit einem Ausländer oder eine nach den deutschen Gesetzen wirksame Legitimation durch einen Ausländer eingetreten ist.
+
 ### § 16
 
 Die Einbürgerung wird wirksam mit der Aushändigung der von der zuständigen Staatsangehörigkeitsbehörde ausgefertigten Einbürgerungsurkunde. Vor der Aushändigung ist folgendes feierliches Bekenntnis abzugeben: "Ich erkläre feierlich, dass ich das Grundgesetz und die Gesetze der Bundesrepublik Deutschland achten und alles unterlassen werde, was ihr schaden könnte."; § 10 Abs. 1 Satz 2 gilt entsprechend. Die Einbürgerungsurkunde soll im Rahmen einer öffentlichen Einbürgerungsfeier ausgehändigt werden.
@@ -212,11 +242,33 @@ Die Einbürgerung wird wirksam mit der Aushändigung der von der zuständigen St
 
 (2) Die deutsche Staatsangehörigkeit verliert auch ein Kind, rückwirkend zum Zeitpunkt des Erwerbs nach § 4 Absatz 1, 2 oder Absatz 3 Satz 1 oder nach § 6, wenn die Voraussetzungen für diesen Erwerb nicht mehr erfüllt sind. Die Rechtsfolge nach Satz 1 tritt ein, wenn
 
-1. die rückwirkende Entscheidung unanfechtbar ist über a)eine nach den deutschen Gesetzen wirksame Feststellung des Nichtbestehens der Vaterschaft,b)die Rücknahme der Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft gemäß § 85d Absatz 2 bis 4 des Aufenthaltsgesetzes oder die Rücknahme der Feststellung der Ausländerbehörde gemäß § 85d Absatz 5 des Aufenthaltsgesetzes jeweils in Verbindung mit § 1598 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs,c)den Wegfall des in § 4 Absatz 3 Satz 1 Nummer 2 aufgeführten Aufenthaltsrechts des Elternteils, der für den Erwerb der deutschen Staatsangehörigkeit des Kindes maßgeblich ist,d)die Unwirksamkeit der Annahme als Kind odere)den Verlust der deutschen Staatsangehörigkeit eines Elternteils nach § 35 Absatz 6oder eine nach den deutschen Gesetzen wirksame Feststellung des Nichtbestehens der Vaterschaft, die Rücknahme der Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft gemäß § 85d Absatz 2 bis 4 des Aufenthaltsgesetzes oder die Rücknahme der Feststellung der Ausländerbehörde gemäß § 85d Absatz 5 des Aufenthaltsgesetzes jeweils in Verbindung mit § 1598 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs, den Wegfall des in § 4 Absatz 3 Satz 1 Nummer 2 aufgeführten Aufenthaltsrechts des Elternteils, der für den Erwerb der deutschen Staatsangehörigkeit des Kindes maßgeblich ist, die Unwirksamkeit der Annahme als Kind oder den Verlust der deutschen Staatsangehörigkeit eines Elternteils nach § 35 Absatz 6
+1. die rückwirkende Entscheidung unanfechtbar ist über
+
+a) eine nach den deutschen Gesetzen wirksame Feststellung des Nichtbestehens der Vaterschaft,
+
+b) die Rücknahme der Zustimmung der Ausländerbehörde zur Anerkennung der Vaterschaft gemäß § 85d Absatz 2 bis 4 des Aufenthaltsgesetzes oder die Rücknahme der Feststellung der Ausländerbehörde gemäß § 85d Absatz 5 des Aufenthaltsgesetzes jeweils in Verbindung mit § 1598 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuchs,
+
+c) den Wegfall des in § 4 Absatz 3 Satz 1 Nummer 2 aufgeführten Aufenthaltsrechts des Elternteils, der für den Erwerb der deutschen Staatsangehörigkeit des Kindes maßgeblich ist,
+
+d) die Unwirksamkeit der Annahme als Kind oder
+
+e) den Verlust der deutschen Staatsangehörigkeit eines Elternteils nach § 35 Absatz 6
+
+oder
 
 2. eine nach den deutschen Gesetzen wirksame Anerkennung der Vaterschaft eines Dritten, die das rückwirkende Nichtbestehen der bisherigen Vaterschaft zur Folge hat, wirksam wird oder
 
 3. der Beweis des Gegenteils nach § 4 Absatz 2 erbracht ist.
+
+Die deutsche Staatsangehörigkeit geht nicht verloren, wenn das Kind
+
+1. bei der Unanfechtbarkeit der Entscheidung, dem Wirksamwerden der Anerkennung der Vaterschaft eines Dritten oder dem Beweis des Gegenteils nach Satz 2 das fünfte Lebensjahr bereits vollendet hat, dies gilt nicht im Fall von Satz 2 Nummer 1 Buchstabe b,
+
+2. mit einem deutschen Elternteil verwandt bleibt,
+
+3. sonst die deutsche Staatsangehörigkeit nach § 4 Absatz 3 Satz 1 erworben hätte oder
+
+4. sonst staatenlos würde.
 
 ### (XXXX) §§ 18 und 19 — (weggefallen)
 
@@ -238,6 +290,12 @@ Die Einbürgerung wird wirksam mit der Aushändigung der von der zuständigen St
 
 2. Wehrpflichtigen, solange nicht das Bundesministerium der Verteidigung oder die von ihm bezeichnete Stelle erklärt hat, dass keine Bedenken gegen die Genehmigung der Verzichtserklärung bestehen.
 
+Satz 2 findet keine Anwendung, wenn der Verzichtende
+
+1. seit mindestens zehn Jahren seinen gewöhnlichen Aufenthalt im Ausland hat oder
+
+2. als Wehrpflichtiger im Sinne des Satzes 2 Nummer 2 in einem der Staaten, deren Staatsangehörigkeit er besitzt, Wehrdienst geleistet hat.
+
 (3) Der Verlust der Staatsangehörigkeit tritt ein mit der Aushändigung der von der zuständigen Staatsangehörigkeitsbehörde ausgefertigten Verzichtsurkunde.
 
 (4) Der Verzicht eines volljährigen Deutschen, der nach Maßgabe des Bürgerlichen Gesetzbuches geschäftsunfähig ist oder für den in dieser Angelegenheit ein Betreuer bestellt und ein Einwilligungsvorbehalt nach § 1825 des Bürgerlichen Gesetzbuches angeordnet ist, kann nur von einer vertretungsberechtigten Person und nur mit Genehmigung des deutschen Betreuungsgerichts erklärt werden. Der Verzicht eines minderjährigen Deutschen kann nur von seinem gesetzlichen Vertreter und nur mit Genehmigung des deutschen Familiengerichts erklärt werden. Ist der Minderjährige handlungsfähig nach § 34 Satz 1, bedarf die Verzichtserklärung seiner Zustimmung.
@@ -251,6 +309,8 @@ Die Einbürgerung wird wirksam mit der Aushändigung der von der zuständigen St
 1. auf Grund freiwilliger Verpflichtung ohne eine Zustimmung des Bundesministeriums der Verteidigung oder der von ihm bezeichneten Stelle in die Streitkräfte oder einen vergleichbaren bewaffneten Verband eines ausländischen Staates, dessen Staatsangehörigkeit er besitzt, eintritt oder
 
 2. sich an Kampfhandlungen einer terroristischen Vereinigung im Ausland konkret beteiligt,
+
+verliert die deutsche Staatsangehörigkeit, es sei denn, er würde sonst staatenlos.
 
 (2) Der Verlust nach Absatz 1 tritt nicht ein,
 
@@ -340,6 +400,8 @@ Die Einbürgerung ist für die Dauer von zehn Jahren ausgeschlossen, wenn
 
 2. die zuständige Staatsangehörigkeitsbehörde im Einbürgerungsverfahren feststellt, dass ein Antragsteller, um für sich oder einen anderen eine Einbürgerung zu erwirken, arglistig getäuscht, gedroht oder bestochen hat oder vorsätzlich unrichtige oder unvollständige Angaben zu wesentlichen Voraussetzungen der Einbürgerung gemacht oder benutzt hat.
 
+Die Feststellungsentscheidung nach Nummer 2 ist sofort vollziehbar; Widerspruch und Klage haben keine aufschiebende Wirkung.
+
 ### § 36
 
 (1) Über die Einbürgerungen werden jährliche Erhebungen, jeweils für das vorausgegangene Kalenderjahr, beginnend 2000, als Bundesstatistik durchgeführt.
@@ -383,6 +445,16 @@ Die Staatsangehörigkeitsbehörden übermitteln den Verfassungsschutzbehörden z
 ### § 38
 
 (1) Für individuell zurechenbare öffentliche Leistungen in Staatsangehörigkeitsangelegenheiten werden, soweit gesetzlich nichts anderes bestimmt ist, Gebühren und Auslagen erhoben.
+
+(2) Gebühren werden erhoben für:
+
+| 1. | die Einbürgerung in Höhe von | 255 Euro |
+| --- | --- | --- |
+| 2. | die Feststellung des Bestehens oder Nichtbestehens der deutschen Staatsangehörigkeit auf Antrag und in Höhe von | 51 Euro |
+| 3. | die Ausstellung einer sonstigen Bescheinigung in Höhe von | mindestens 5 Euro |
+|  | und | höchstens 51 Euro. |
+
+Die Gebühr ermäßigt sich für ein minderjähriges Kind, das miteingebürgert wird und das keine eigenen Einkünfte im Sinne des Einkommensteuergesetzes hat, auf 51 Euro. Für den Widerruf oder die Rücknahme einer beantragten Leistung nach Satz 1, soweit der Betroffene dazu Anlass gegeben hat, die Ablehnung oder die Rücknahme eines Antrages auf Vornahme einer solchen Leistung nach Beginn der sachlichen Bearbeitung sowie die Zurückweisung oder die Rücknahme des Widerspruchs nach Beginn der sachlichen Bearbeitung wird eine Gebühr in Höhe von 25 Euro bis zu dem Betrag erhoben, der als Gebühr für die Vornahme der beantragten Leistung vorgesehen ist oder zu erheben wäre.
 
 (3) Gebührenfrei sind:
 

@@ -12,11 +12,17 @@
 
 1. Beschluss vom 8. November 2022 (PRE (22) 40 rev. 2; STF (22) 60 intern; 2022-II-9) über die Annahme der Rheinschiffspersonalverordnung;
 
-(2) Im Anlageband
+2. Beschluss vom 25. November 2022 (RP (22) 67; 2022-II-14) des Polizeiausschusses der Zentralkommission für die Rheinschifffahrt über die Änderung der Rheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816, Anlageband)), die zuletzt durch Beschluss vom 9. Dezember 2021 (Anlage 2 zu Artikel 1 Satz 1 der Verordnung vom 10. August 2022 (BGBl. 2022 II S. 444, 446)) geändert worden ist.
+
+(2) Im Anlageband zu dieser Verordnung werden veröffentlicht
 
 1. der Beschluss nach Absatz 1 Nummer 1 als Anlage 1,
 
+2. der Beschluss nach Absatz 1 Nummer 2 als Anlage 2.
+
 ___________
+
+Die Anlagen werden als Anlageband zu dieser Ausgabe des Bundesgesetzblattes ausgegeben.
 
 ### § 2 — Anwendung der Binnenschiffspersonalverordnung
 
@@ -91,6 +97,10 @@ Soweit die Rheinschiffspersonalverordnung und die Dienstanweisungen zur Rheinsch
 2. für das Behördenpatent: ein Behördenschifferzeugnis nach § 15 Absatz 4 der Binnenschiffspersonalverordnung.
 
 ### § 7 — Ausbildungsprogramme, Lehrgänge, Prüfungen, Sicherheitsausbildung
+
+(1) Ausbildungsprogramme im Sinne des § 10.01 Nummer 2 Buchstabe b der Rheinschiffspersonalverordnung sind die nach § 55 Absatz 1 Nummer 1 oder 3 oder Absatz 2 der Binnenschiffspersonalverordnung zugelassenen Ausbildungsprogramme oder die nach § 55 Absatz 3 der Binnenschiffspersonalverordnung zugelassenen Weiterbildungsprogramme für die Betriebsebene.
+
+(2) Ausbildungsprogramm im Sinne des § 10.01 Nummer 3 Buchstabe a Doppelbuchstabe bb der Rheinschiffspersonalverordnung ist das nach § 55 Absatz 1 der Binnenschiffspersonalverordnung zugelassene Ausbildungsprogramm.
 
 (3) Ausbildungsprogramm im Sinne des § 10.01 Nummer 3 Buchstabe c Doppelbuchstabe aa der Rheinschiffspersonalverordnung ist das nach § 55 Absatz 3 der Binnenschiffspersonalverordnung zugelassene Weiterbildungsprogramm für die Betriebsebene.
 
@@ -218,6 +228,8 @@ Tauglichkeitsuntersuchungen können abweichend von § 5 Absatz 1 bis zum Ablauf 
 
 1. einem Arzt oder einer Ärztin des betriebsärztlichen Dienstes der Wasserstraßen- und Schifffahrtsverwaltung des Bundes oder der Verwaltung eines Landes oder
 
+2. einem Arzt oder einer Ärztin eines hafenärztlichen Dienstes.
+
 ### § 11 — Übergangsbestimmung für Befähigungszeugnisse auf Grund von Prüfungen nach Landesrecht zuständiger Behörden
 
 Befähigungszeugnisse im Sinne des § 6 Absatz 2 Satz 1 stehen bis zum 1. Mai 2025 auch ohne eine Feststellung durch das Bundesministerium für Digitales und Verkehr nach § 6 Absatz 2 Satz 2 dem Behördenpatent gleich.
@@ -227,6 +239,10 @@ Befähigungszeugnisse im Sinne des § 6 Absatz 2 Satz 1 stehen bis zum 1. Mai 20
 (1) Beim Umtausch eines Schifferdienstbuches in ein Schifferdienstbuch nach der Rheinschiffspersonalverordnung nach § 20.01 Nummer 2 der Rheinschiffspersonalverordnung kann anstelle der bisherigen Befähigung eine höhere Befähigung eingetragen werden, wenn folgende Fahrzeit nachgewiesen wurde:
 
 1. als Matrose bei 540 Tagen Fahrzeit, davon mindestens 180 Tage in der Binnenschifffahrt;
+
+2. als Bootsmann bei 900 Tagen Fahrzeit, davon mindestens 540 Tage in der Binnenschifffahrt;
+
+3. als Steuermann bei 1 080 Tagen Fahrzeit, davon mindestens 720 Tage in der Binnenschifffahrt, wenn zusätzlich ein Sprechfunkzeugnis nachgewiesen werden kann.
 
 (2) Die Mindestdauer der Fahrzeiten nach Absatz 1 kann um höchstens 360 Tage Fahrzeit verkürzt werden, wenn die antragstellende Person Inhaber oder Inhaberin eines vom Bundesministerium für Digitales und Verkehr anerkannten Zeugnisses über eine Fachausbildung auf dem Gebiet der Binnenschifffahrt ist, die eine praktische Ausbildung im Führen von Schiffen umfasst. Die Verkürzung der Mindestdauer darf die Dauer der Fachausbildung nicht überschreiten.
 
@@ -238,6 +254,10 @@ Ein Wasserstraßen- und Schifffahrtsamt hat bis zum Ablauf des 17. Januar 2032 e
 
 Die Schiffspersonalverordnung-Rhein (Anlage 1 zu Artikel 1 Satz 1 Nummer 1 der Rheinschiffspersonaleinführungsverordnung vom 16. Dezember 2011 (BGBl. 2011 II S. 1300, Anlageband)), die zuletzt durch Beschluss der Zentralkommission für die Rheinschifffahrt vom 2. und 3. Dezember 2020, Protokoll 22 (Anlage 4 zu Artikel 1 Nummer 2 Satz 1 der Verordnung vom 20. Mai 2021 (BGBl. 2021 II S. 442)) geändert worden ist, ist nicht mehr anzuwenden.
 
-### Anlage 1 — (zu § 1 Absatz 2 Nummer 1)
+### Anlage 1 — (zu § 1 Absatz 2 Nummer 1) Rheinschiffspersonalverordnung (RheinSchPersV)
 
-### Anlage 2 — (zu § 1 Absatz 2 Nummer 2)
+(Fundstelle: BGBl 2023 II Anlageband zu Nr. 105)
+
+(Text siehe: RheinSchPersV 2023)
+
+### Anlage 2 — (zu § 1 Absatz 2 Nummer 2) Änderungen der Rheinschifffahrtspolizeiverordnung

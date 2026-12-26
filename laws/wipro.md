@@ -2,7 +2,8 @@
 
 **Abkürzung:** WiPrO
 **Ausfertigungsdatum:** 1961-07-24
-**Stand:** Neugefasst durch Bek. v. 5.11.1975 I 2803
+**Stand:** zuletzt geändert durch Art. 33 G v. 4.2.2026 I Nr. 33
+**Hinweis:** Neugefasst durch Bek. v. 5.11.1975 I 2803
 
 ---
 
@@ -100,6 +101,8 @@ Der Antrag auf Zulassung zur Prüfung ist schriftlich oder elektronisch an die P
 
 3. in denen Prüfungen einzelner Wissensgebiete, für die ein Leistungsnachweis ausgestellt wird, in Inhalt, Form und Umfang einer Prüfung im Wirtschaftsprüfungsexamen entsprechen,
 
+können auf Antrag der Hochschule von der in der Rechtsverordnung nach Absatz 3 bestimmten Stelle als zur Ausbildung von Berufsangehörigen besonders geeignet anerkannt werden.
+
 (2) Leistungsnachweise, die in Prüfungen nach Absatz 1 Nr. 3 erbracht wurden, ersetzen die entsprechenden Prüfungen im Wirtschaftsprüfungsexamen. Die Leistungsnachweise sind der Prüfungsstelle vorzulegen.
 
 (3) Das Bundesministerium für Wirtschaft und Energie bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates die für die Anerkennung zuständige Stelle. In der Rechtsverordnung kann es ferner
@@ -119,6 +122,8 @@ Der Antrag auf Zulassung zur Prüfung ist schriftlich oder elektronisch an die P
 1. im Falle des § 8 Abs. 2 Nr. 1 nach dem fünften Jahr der Mitarbeit abgeleistet werden;
 
 2. im Falle des § 8 Abs. 2 Nr. 2 während oder nach der beruflichen Tätigkeit als vereidigter Buchprüfer oder vereidigte Buchprüferin oder als Steuerberater oder Steuerberaterin abgeleistet werden.
+
+Das Erfordernis der Prüfungstätigkeit ist erfüllt, wenn die Bewerbenden nachweislich in fremden Unternehmen materielle Buch- und Bilanzprüfungen nach betriebswirtschaftlichen Grundsätzen durchgeführt haben. Als fremd gilt ein Unternehmen, mit dem die Bewerbenden weder in einem Leitungs- noch in einem Anstellungsverhältnis stehen oder gestanden haben.
 
 (3) Die Prüfungstätigkeit muss ausgeübt worden sein in Mitarbeit bei
 
@@ -172,6 +177,8 @@ Steuerberater und Bewerber, die die Prüfung als Steuerberater bestanden haben, 
 
 2. in jenen Bereichen der Gebiete Wirtschaftliches Prüfungswesen, Unternehmensbewertung und Berufsrecht sowie Wirtschaftsrecht, die bereits Gegenstand des Buchprüferexamens nach § 131a Absatz 2 dieses Gesetzes in der Fassung des Artikels 6 Nummer 16 des Bilanzrichtliniengesetzes vom 19. Dezember 1985 (BGBl. I S. 2355) waren.
 
+Für vereidigte Buchprüfer und vereidigte Buchprüferinnen, die Steuerberater oder Steuerberaterinnen sind, entfällt über Satz 1 hinaus die schriftliche und mündliche Prüfung im Steuerrecht. Für vereidigte Buchprüfer und vereidigte Buchprüferinnen, die Rechtsanwälte oder Rechtsanwältinnen sind, entfällt über Satz 1 hinaus die vollständige schriftliche und mündliche Prüfung im Wirtschaftsrecht.
+
 ### § 13b — Verkürzte Prüfung nach Anrechnung gleichwertiger Prüfungsleistungen; Verordnungsermächtigung
 
 Prüfungsleistungen, die im Rahmen einer Hochschulausbildung erbracht werden, werden angerechnet, wenn ihre Gleichwertigkeit in Inhalt, Form und Umfang mit den in § 4 der Wirtschaftsprüferprüfungsverordnung aufgeführten Anforderungen der Prüfungsgebiete Angewandte Betriebswirtschaftslehre, Volkswirtschaftslehre oder Wirtschaftsrecht im Zulassungsverfahren durch die Prüfungsstelle festgestellt wird. Bei der Prüfung in verkürzter Form entfällt die schriftliche und mündliche Prüfung in dem entsprechenden Prüfungsgebiet. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die inhaltlichen und formalen Voraussetzungen für die Feststellung der Gleichwertigkeit und das Verfahren festzulegen.
@@ -185,6 +192,8 @@ Das Bundesministerium für Wirtschaft und Energie regelt durch Rechtsverordnung
 2. die Einzelheiten der Prüfungsaufgabenfindung, der Prüfung und des Prüfungsverfahrens, insbesondere die dem Antrag auf Zulassung zur Prüfung beizufügenden Unterlagen, und die Prüfungsgebiete;
 
 3. die schriftliche und mündliche Prüfung, Rücktritt und Ausschluss von der Prüfung, Prüfungsergebnis, Ergänzungsprüfung, Wiederholung der Prüfung und die Mitteilung des Prüfungsergebnisses.
+
+Die Rechtsverordnung bedarf nicht der Zustimmung des Bundesrates.
 
 ### § 14a — Zulassungs- und Prüfungsgebühren
 
@@ -231,6 +240,8 @@ Nach bestandener Prüfung wird der Bewerber auf Antrag durch Aushändigung einer
 Die Entscheidung über den Antrag auf Bestellung kann ausgesetzt werden, wenn gegen die antragstellende Person ein Verfahren wegen des Verdachts einer Straftat anhängig ist, in dem der Tatvorwurf eine Verurteilung erwarten lässt, die eine Versagung der Bestellung zur Folge haben würde.
 
 ### § 17 — Berufsurkunde und Berufseid
+
+(1) Bewerber haben vor Aushändigung der Urkunde den Berufseid vor der Wirtschaftsprüferkammer oder einer von ihr im Einzelfall beauftragten Stelle zu leisten. Die Eidesformel lautet: "Ich schwöre, daß ich die Pflichten eines Wirtschaftsprüfers verantwortungsbewußt und sorgfältig erfüllen, insbesondere Verschwiegenheit bewahren und Prüfungsberichte und Gutachten gewissenhaft und unparteiisch erstatten werde, so wahr mir Gott helfe".
 
 (2) Der Eid kann auch ohne religiöse Beteuerung geleistet werden.
 
@@ -354,6 +365,12 @@ Europäische Gesellschaften, Gesellschaften nach deutschem Recht oder Gesellscha
 
 6. im Gesellschaftsvertrag bestimmt ist, daß zur Ausübung von Gesellschafterrechten nur Gesellschafter bevollmächtigt werden können, die Berufsangehörige oder EU- oder EWR-Abschlussprüfer sind.
 
+Haben sich Berufsangehörige im Sinne von Satz 1 Nr. 1 zu einer rechtsfähigen Personengesellschaft zusammengeschlossen, deren Zweck ausschließlich das Halten von Anteilen an einer Wirtschaftsprüfungsgesellschaft ist, so werden ihnen die Anteile an der Wirtschaftsprüfungsgesellschaft im Verhältnis ihrer Beteiligung an der rechtsfähigen Personengesellschaft zugerechnet. Stiftungen und eingetragene Vereine gelten als Berufsangehörige im Sinne von Satz 1 Nr. 1, wenn
+
+a) sie ausschließlich der Altersversorgung von in der Wirtschaftsprüfungsgesellschaft tätigen Personen und deren Hinterbliebenen dienen oder ausschließlich die Berufsausbildung, Berufsfortbildung oder die Wissenschaft fördern und
+
+b) die zur gesetzlichen Vertretung berufenen Organe mehrheitlich aus Wirtschaftsprüfern bestehen.
+
 (5) Bei Aktiengesellschaften und Kommanditgesellschaften auf Aktien müssen die Aktien auf Namen lauten. Die Übertragung muß an die Zustimmung der Gesellschaft gebunden sein. Dasselbe gilt für die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung.
 
 (6) Bei Gesellschaften mit beschränkter Haftung muß das Stammkapital mindestens fünfundzwanzigtausend Euro betragen. Bei Aktiengesellschaften, Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung muss bei Antragstellung nachgewiesen werden, dass der Wert der einzelnen Vermögensgegenstände abzüglich der Schulden mindestens dem gesetzlichen Mindestbetrag des Grund- oder Stammkapitals entspricht.
@@ -428,6 +445,8 @@ Erteilen Wirtschaftsprüfungsgesellschaften gesetzlich vorgeschriebene Bestätig
 
 2. besondere gesetzliche Verwendungsregelungen entgegenstehen.
 
+Satz 1 Nummer 2 gilt nicht für die Verschwiegenheitspflichten der für eine Berufskammer eines freien Berufs im Geltungsbereich dieses Gesetzes tätigen Personen, für das Steuergeheimnis nach § 30 der Abgabenordnung und für die Verschwiegenheitspflichten der in § 66b Absatz 1 Satz 1 dieses Gesetzes, in § 9 Absatz 1 des Kreditwesengesetzes und in § 21 des Wertpapierhandelsgesetzes benannten Personen und Stellen.
+
 (5) Die Wirtschaftsprüferkammer darf personenbezogene Daten ihrer Mitglieder an die Versorgungswerke der Wirtschaftsprüfer und der vereidigten Buchprüfer übermitteln, soweit sie für die Feststellung der Mitgliedschaft sowie von Art und Umfang der Beitragspflicht oder der Versorgungsleistung erforderlich sind.
 
 ## Siebenter Abschnitt: Berufsregister
@@ -444,11 +463,69 @@ Erteilen Wirtschaftsprüfungsgesellschaften gesetzlich vorgeschriebene Bestätig
 
 In das Berufsregister sind einleitend die für alle Berufsangehörigen und Wirtschaftsprüfungsgesellschaften verantwortlichen Stellen für die Zulassung, die Qualitätskontrolle, die Berufsaufsicht und die öffentliche Aufsicht nach § 66a (Bezeichnungen, Anschriften) und darauf folgend im Einzelnen neben der jeweiligen Registernummer einzutragen
 
-1. Berufsangehörige, und zwara)Name, Vorname, Geburtstag und Geburtsort,b)Tag der Bestellung und die Behörde, die die Bestellung vorgenommen hat,c)Datum der Begründung der beruflichen Niederlassung, deren Anschrift, in den Fällen des § 3 Abs. 1 Satz 1 Halbsatz 2 die inländische Zustellungsanschrift und, sofern der Berufsangehörige in ein Netzwerk eingebunden ist, Namen, Firmen und Anschriften der anderen Mitglieder des Netzwerks und der mit diesen durch gemeinsames Eigentum, gemeinsame Kontrolle oder gemeinsame Geschäftsführung verbundenen Unternehmen oder ein Hinweis darauf, wo diese Angaben öffentlich zugänglich sind,d)Art der beruflichen Tätigkeit nach § 43a Absatz 1 unter Angabe der Praxis,e)Name, Vorname, Berufe oder Firma und die Anschriften der beruflichen Niederlassungen der Gesellschafter einer rechtsfähigen Personengesellschaft im Sinne des § 44b und Name oder Firma der rechtsfähigen Personengesellschaft; dies gilt entsprechend im Fall der Kundmachung einer rechtsfähigen Personengesellschaft, auch wenn die Voraussetzungen nach § 44b Absatz 1 Satz 1 und Absatz 2 nicht vorliegen,f)Firma, Anschrift, Internetadresse und Registernummer der Prüfungsgesellschaft, bei welcher die Berufsangehörigen angestellt oder in anderer Weise tätig sind oder der sie als Partner oder Partnerin angehören oder in ähnlicher Weise verbunden sind,g)(weggefallen)h)Anzeige der Tätigkeit als gesetzlicher Abschlussprüfer nach § 57a Absatz 1 Satz 2,i)Registrierung als Prüfer für Qualitätskontrolle nach § 57a Abs. 3,j)alle anderen Registrierungen bei zuständigen Stellen anderer Staaten unter Angabe des Namens der betreffenden Registerstelle sowie der Registernummer,k)berufsaufsichtlich festgesetzte, auch vorläufige Tätigkeits- und Berufsverbote und bei Tätigkeitsverboten das Tätigkeitsgebiet, jeweils unter Angabe des Beginns und der Dauer,l)die sofort vollziehbare Aufhebung der Bestellung unter Angabe des Datums,m)die Beurlaubung Name, Vorname, Geburtstag und Geburtsort, Tag der Bestellung und die Behörde, die die Bestellung vorgenommen hat, Datum der Begründung der beruflichen Niederlassung, deren Anschrift, in den Fällen des § 3 Abs. 1 Satz 1 Halbsatz 2 die inländische Zustellungsanschrift und, sofern der Berufsangehörige in ein Netzwerk eingebunden ist, Namen, Firmen und Anschriften der anderen Mitglieder des Netzwerks und der mit diesen durch gemeinsames Eigentum, gemeinsame Kontrolle oder gemeinsame Geschäftsführung verbundenen Unternehmen oder ein Hinweis darauf, wo diese Angaben öffentlich zugänglich sind, Art der beruflichen Tätigkeit nach § 43a Absatz 1 unter Angabe der Praxis, Name, Vorname, Berufe oder Firma und die Anschriften der beruflichen Niederlassungen der Gesellschafter einer rechtsfähigen Personengesellschaft im Sinne des § 44b und Name oder Firma der rechtsfähigen Personengesellschaft; dies gilt entsprechend im Fall der Kundmachung einer rechtsfähigen Personengesellschaft, auch wenn die Voraussetzungen nach § 44b Absatz 1 Satz 1 und Absatz 2 nicht vorliegen, Firma, Anschrift, Internetadresse und Registernummer der Prüfungsgesellschaft, bei welcher die Berufsangehörigen angestellt oder in anderer Weise tätig sind oder der sie als Partner oder Partnerin angehören oder in ähnlicher Weise verbunden sind, (weggefallen) Anzeige der Tätigkeit als gesetzlicher Abschlussprüfer nach § 57a Absatz 1 Satz 2, Registrierung als Prüfer für Qualitätskontrolle nach § 57a Abs. 3, alle anderen Registrierungen bei zuständigen Stellen anderer Staaten unter Angabe des Namens der betreffenden Registerstelle sowie der Registernummer, berufsaufsichtlich festgesetzte, auch vorläufige Tätigkeits- und Berufsverbote und bei Tätigkeitsverboten das Tätigkeitsgebiet, jeweils unter Angabe des Beginns und der Dauer, die sofort vollziehbare Aufhebung der Bestellung unter Angabe des Datums, die Beurlaubung sowie alle Veränderungen zu den Buchstaben a, c, d, e, f, h, i, j und m unter Angabe des Datums;
+1. Berufsangehörige, und zwar
 
-2. Wirtschaftsprüfungsgesellschaften, und zwara)Name, Firma und Rechtsform,b)Tag der Anerkennung als Wirtschaftsprüfungsgesellschaft und die Behörde, die die Anerkennung ausgesprochen hat,c)Anschrift der Hauptniederlassung, Kontaktmöglichkeiten einschließlich einer Kontaktperson, Internetadresse und, sofern die Wirtschaftsprüfungsgesellschaft in ein Netzwerk eingebunden ist, Namen, Firmen und Anschriften der anderen Mitglieder des Netzwerks und der mit diesen durch gemeinsames Eigentum, gemeinsame Kontrolle oder gemeinsame Geschäftsführung verbundenen Unternehmen oder ein Hinweis darauf, wo diese Angaben öffentlich zugänglich sind,d)Namen, Berufe, Geburtsdaten und Anschriften der Gesellschafter und der Mitglieder des zur gesetzlichen Vertretung berufenen Organs einer juristischen Person und die Höhe ihrer Anteile sowie Namen, Berufe, Geburtsdaten und Anschriften der vertretungsberechtigten und der übrigen Gesellschafter einer rechtsfähigen Personengesellschaft und die Höhe der im Handelsregister eingetragenen Einlagen der Kommanditisten,e)Namen, Geschäftsanschriften und Registernummern der im Namen der Gesellschaft tätigen Wirtschaftsprüfer,f)Anzeige der Tätigkeit als gesetzlicher Abschlussprüfer nach § 57a Absatz 1 Satz 2,g)Registrierung als Prüfer für Qualitätskontrolle nach § 57a Abs. 3,h)alle anderen Registrierungen bei zuständigen Stellen anderer Staaten unter Angabe des Namens der Registerstelle sowie der Registernummer,i)berufsaufsichtlich festgesetzte, auch vorläufige Tätigkeits- und Berufsverbote und bei Tätigkeitsverboten das Tätigkeitsgebiet, jeweils unter Angabe des Beginns und der Dauer,j)die sofort vollziehbare Aufhebung der Anerkennung unter Angabe des Datums Name, Firma und Rechtsform, Tag der Anerkennung als Wirtschaftsprüfungsgesellschaft und die Behörde, die die Anerkennung ausgesprochen hat, Anschrift der Hauptniederlassung, Kontaktmöglichkeiten einschließlich einer Kontaktperson, Internetadresse und, sofern die Wirtschaftsprüfungsgesellschaft in ein Netzwerk eingebunden ist, Namen, Firmen und Anschriften der anderen Mitglieder des Netzwerks und der mit diesen durch gemeinsames Eigentum, gemeinsame Kontrolle oder gemeinsame Geschäftsführung verbundenen Unternehmen oder ein Hinweis darauf, wo diese Angaben öffentlich zugänglich sind, Namen, Berufe, Geburtsdaten und Anschriften der Gesellschafter und der Mitglieder des zur gesetzlichen Vertretung berufenen Organs einer juristischen Person und die Höhe ihrer Anteile sowie Namen, Berufe, Geburtsdaten und Anschriften der vertretungsberechtigten und der übrigen Gesellschafter einer rechtsfähigen Personengesellschaft und die Höhe der im Handelsregister eingetragenen Einlagen der Kommanditisten, Namen, Geschäftsanschriften und Registernummern der im Namen der Gesellschaft tätigen Wirtschaftsprüfer, Anzeige der Tätigkeit als gesetzlicher Abschlussprüfer nach § 57a Absatz 1 Satz 2, Registrierung als Prüfer für Qualitätskontrolle nach § 57a Abs. 3, alle anderen Registrierungen bei zuständigen Stellen anderer Staaten unter Angabe des Namens der Registerstelle sowie der Registernummer, berufsaufsichtlich festgesetzte, auch vorläufige Tätigkeits- und Berufsverbote und bei Tätigkeitsverboten das Tätigkeitsgebiet, jeweils unter Angabe des Beginns und der Dauer, die sofort vollziehbare Aufhebung der Anerkennung unter Angabe des Datums sowie alle Veränderungen zu den Buchstaben a, c, d, e, f, g, h und i unter Angabe des Datums;
+a) Name, Vorname, Geburtstag und Geburtsort,
 
-3. Zweigniederlassungen von Wirtschaftsprüfern und Wirtschaftsprüfungsgesellschaften, und zwara)Name,b)Anschrift der Zweigniederlassung,c)Namen und Anschriften der die Zweigniederlassung leitenden Personen Name, Anschrift der Zweigniederlassung, Namen und Anschriften der die Zweigniederlassung leitenden Personen sowie alle Veränderungen zu den Buchstaben a bis c unter Angabe des Datums;
+b) Tag der Bestellung und die Behörde, die die Bestellung vorgenommen hat,
+
+c) Datum der Begründung der beruflichen Niederlassung, deren Anschrift, in den Fällen des § 3 Abs. 1 Satz 1 Halbsatz 2 die inländische Zustellungsanschrift und, sofern der Berufsangehörige in ein Netzwerk eingebunden ist, Namen, Firmen und Anschriften der anderen Mitglieder des Netzwerks und der mit diesen durch gemeinsames Eigentum, gemeinsame Kontrolle oder gemeinsame Geschäftsführung verbundenen Unternehmen oder ein Hinweis darauf, wo diese Angaben öffentlich zugänglich sind,
+
+d) Art der beruflichen Tätigkeit nach § 43a Absatz 1 unter Angabe der Praxis,
+
+e) Name, Vorname, Berufe oder Firma und die Anschriften der beruflichen Niederlassungen der Gesellschafter einer rechtsfähigen Personengesellschaft im Sinne des § 44b und Name oder Firma der rechtsfähigen Personengesellschaft; dies gilt entsprechend im Fall der Kundmachung einer rechtsfähigen Personengesellschaft, auch wenn die Voraussetzungen nach § 44b Absatz 1 Satz 1 und Absatz 2 nicht vorliegen,
+
+f) Firma, Anschrift, Internetadresse und Registernummer der Prüfungsgesellschaft, bei welcher die Berufsangehörigen angestellt oder in anderer Weise tätig sind oder der sie als Partner oder Partnerin angehören oder in ähnlicher Weise verbunden sind,
+
+g) (weggefallen)
+
+h) Anzeige der Tätigkeit als gesetzlicher Abschlussprüfer nach § 57a Absatz 1 Satz 2,
+
+i) Registrierung als Prüfer für Qualitätskontrolle nach § 57a Abs. 3,
+
+j) alle anderen Registrierungen bei zuständigen Stellen anderer Staaten unter Angabe des Namens der betreffenden Registerstelle sowie der Registernummer,
+
+k) berufsaufsichtlich festgesetzte, auch vorläufige Tätigkeits- und Berufsverbote und bei Tätigkeitsverboten das Tätigkeitsgebiet, jeweils unter Angabe des Beginns und der Dauer,
+
+l) die sofort vollziehbare Aufhebung der Bestellung unter Angabe des Datums,
+
+m) die Beurlaubung
+
+sowie alle Veränderungen zu den Buchstaben a, c, d, e, f, h, i, j und m unter Angabe des Datums;
+
+2. Wirtschaftsprüfungsgesellschaften, und zwar
+
+a) Name, Firma und Rechtsform,
+
+b) Tag der Anerkennung als Wirtschaftsprüfungsgesellschaft und die Behörde, die die Anerkennung ausgesprochen hat,
+
+c) Anschrift der Hauptniederlassung, Kontaktmöglichkeiten einschließlich einer Kontaktperson, Internetadresse und, sofern die Wirtschaftsprüfungsgesellschaft in ein Netzwerk eingebunden ist, Namen, Firmen und Anschriften der anderen Mitglieder des Netzwerks und der mit diesen durch gemeinsames Eigentum, gemeinsame Kontrolle oder gemeinsame Geschäftsführung verbundenen Unternehmen oder ein Hinweis darauf, wo diese Angaben öffentlich zugänglich sind,
+
+d) Namen, Berufe, Geburtsdaten und Anschriften der Gesellschafter und der Mitglieder des zur gesetzlichen Vertretung berufenen Organs einer juristischen Person und die Höhe ihrer Anteile sowie Namen, Berufe, Geburtsdaten und Anschriften der vertretungsberechtigten und der übrigen Gesellschafter einer rechtsfähigen Personengesellschaft und die Höhe der im Handelsregister eingetragenen Einlagen der Kommanditisten,
+
+e) Namen, Geschäftsanschriften und Registernummern der im Namen der Gesellschaft tätigen Wirtschaftsprüfer,
+
+f) Anzeige der Tätigkeit als gesetzlicher Abschlussprüfer nach § 57a Absatz 1 Satz 2,
+
+g) Registrierung als Prüfer für Qualitätskontrolle nach § 57a Abs. 3,
+
+h) alle anderen Registrierungen bei zuständigen Stellen anderer Staaten unter Angabe des Namens der Registerstelle sowie der Registernummer,
+
+i) berufsaufsichtlich festgesetzte, auch vorläufige Tätigkeits- und Berufsverbote und bei Tätigkeitsverboten das Tätigkeitsgebiet, jeweils unter Angabe des Beginns und der Dauer,
+
+j) die sofort vollziehbare Aufhebung der Anerkennung unter Angabe des Datums
+
+sowie alle Veränderungen zu den Buchstaben a, c, d, e, f, g, h und i unter Angabe des Datums;
+
+3. Zweigniederlassungen von Wirtschaftsprüfern und Wirtschaftsprüfungsgesellschaften, und zwar
+
+a) Name,
+
+b) Anschrift der Zweigniederlassung,
+
+c) Namen und Anschriften der die Zweigniederlassung leitenden Personen
+
+sowie alle Veränderungen zu den Buchstaben a bis c unter Angabe des Datums;
 
 4. EU- und EWR-Abschlussprüfungsgesellschaften gemäß § 131; die Nummern 2 und 3 gelten entsprechend mit der Maßgabe, dass nur EU- und EWR-Abschlussprüfer und Niederlassungen, die im Geltungsbereich dieses Gesetzes tätig werden, einzutragen sind;
 
@@ -462,9 +539,17 @@ In das Berufsregister sind einleitend die für alle Berufsangehörigen und Wirts
 
 2. Wirtschaftsprüfungsgesellschaften, wenn die Anerkennung als Wirtschaftsprüfungsgesellschaft erloschen oder unanfechtbar zurückgenommen oder widerrufen ist;
 
-3. Zweigniederlassungen,a)wenn die Zweigniederlassung aufgehoben ist oderb)wenn die Zweigniederlassung nicht mehr von einem Berufsangehörigen verantwortlich geleitet wird und eine Ausnahmegenehmigung der Wirtschaftsprüferkammer nicht vorliegt; wenn die Zweigniederlassung aufgehoben ist oder wenn die Zweigniederlassung nicht mehr von einem Berufsangehörigen verantwortlich geleitet wird und eine Ausnahmegenehmigung der Wirtschaftsprüferkammer nicht vorliegt;
+3. Zweigniederlassungen,
 
-4. EU- und EWR-Abschlussprüfungsgesellschaften gemäß § 131, wenn a)die Zulassung der Prüfungsgesellschaft in dem Herkunftsmitgliedstaat erloschen ist oder unanfechtbar zurückgenommen, widerrufen oder in sonstiger Weise aufgehoben wurde oderb)die Prüfungsgesellschaft in dem Herkunftsmitgliedstaat nicht mehr registriert ist. die Zulassung der Prüfungsgesellschaft in dem Herkunftsmitgliedstaat erloschen ist oder unanfechtbar zurückgenommen, widerrufen oder in sonstiger Weise aufgehoben wurde oder die Prüfungsgesellschaft in dem Herkunftsmitgliedstaat nicht mehr registriert ist.
+a) wenn die Zweigniederlassung aufgehoben ist oder
+
+b) wenn die Zweigniederlassung nicht mehr von einem Berufsangehörigen verantwortlich geleitet wird und eine Ausnahmegenehmigung der Wirtschaftsprüferkammer nicht vorliegt;
+
+4. EU- und EWR-Abschlussprüfungsgesellschaften gemäß § 131, wenn
+
+a) die Zulassung der Prüfungsgesellschaft in dem Herkunftsmitgliedstaat erloschen ist oder unanfechtbar zurückgenommen, widerrufen oder in sonstiger Weise aufgehoben wurde oder
+
+b) die Prüfungsgesellschaft in dem Herkunftsmitgliedstaat nicht mehr registriert ist.
 
 (2) Die Angaben nach § 38 Nummer 1 Buchstabe h und Nummer 2 Buchstabe f sind zu löschen, wenn die Kommission für Qualitätskontrolle auf die Löschung der Eintragung als gesetzlicher Abschlussprüfer entschieden hat oder wenn die eingetragenen Berufsangehörigen oder Wirtschaftsprüfungsgesellschaften auf die Durchführung gesetzlicher Abschlussprüfungen verzichtet haben. Die Angaben nach § 38 Nummer 1 Buchstabe i und Nummer 2 Buchstabe g sind zu löschen, wenn die Registrierung als Prüfer für Qualitätskontrolle unanfechtbar zurückgenommen oder widerrufen worden ist. Die Angaben nach § 38 Nummer 1 Buchstabe k und i sind zu löschen, wenn die Tätigkeits- oder Berufsverbote erloschen sind.
 
@@ -506,11 +591,17 @@ In das Berufsregister sind einleitend die für alle Berufsangehörigen und Wirts
 
 (5) Die Eintragung eines in Absatz 1 Satz 1 genannten genossenschaftlichen Prüfungsverbands wird gelöscht, wenn
 
-1. die Qualitätskontrolle a)nicht innerhalb der nach § 63e Absatz 1 des Genossenschaftsgesetzes vorgegebenen Frist durchgeführt worden ist oderb)unter Verstoß gegen § 63f Absatz 1 des Genossenschaftsgesetzes in Verbindung mit § 57a Absatz 3 Satz 1 und 5 der Wirtschaftsprüferordnung, gegen § 63f Absatz 2 Satz 2 des Genossenschaftsgesetzes oder gegen § 63f Absatz 3 des Genossenschaftsgesetzes in Verbindung mit § 57a Absatz 4 der Wirtschaftsprüferordnung durchgeführt worden ist, nicht innerhalb der nach § 63e Absatz 1 des Genossenschaftsgesetzes vorgegebenen Frist durchgeführt worden ist oder unter Verstoß gegen § 63f Absatz 1 des Genossenschaftsgesetzes in Verbindung mit § 57a Absatz 3 Satz 1 und 5 der Wirtschaftsprüferordnung, gegen § 63f Absatz 2 Satz 2 des Genossenschaftsgesetzes oder gegen § 63f Absatz 3 des Genossenschaftsgesetzes in Verbindung mit § 57a Absatz 4 der Wirtschaftsprüferordnung durchgeführt worden ist,
+1. die Qualitätskontrolle
+
+a) nicht innerhalb der nach § 63e Absatz 1 des Genossenschaftsgesetzes vorgegebenen Frist durchgeführt worden ist oder
+
+b) unter Verstoß gegen § 63f Absatz 1 des Genossenschaftsgesetzes in Verbindung mit § 57a Absatz 3 Satz 1 und 5 der Wirtschaftsprüferordnung, gegen § 63f Absatz 2 Satz 2 des Genossenschaftsgesetzes oder gegen § 63f Absatz 3 des Genossenschaftsgesetzes in Verbindung mit § 57a Absatz 4 der Wirtschaftsprüferordnung durchgeführt worden ist,
 
 2. wesentliche Prüfungshemmnisse festgestellt worden sind oder
 
 3. wesentliche Mängel im Qualitätssicherungssystem festgestellt worden sind, die das Qualitätssicherungssystem als unangemessen oder unwirksam erscheinen lassen.
+
+Erkennt die Wirtschaftsprüferkammer, dass die Eintragung zu löschen ist, so ist der Vorgang vor der Entscheidung der nach § 63 des Genossenschaftsgesetzes zuständigen Aufsichtsbehörde vorzulegen.
 
 (6) Ein genossenschaftlicher Prüfungsverband, der erstmalig eine gesetzlich vorgeschriebene Abschlussprüfung durchführt, hat dies der Wirtschaftsprüferkammer spätestens zwei Wochen nach Beginn dieser Prüfung anzuzeigen. Er ist mit dem Zusatz „(vorläufige Eintragung bis zur erstmaligen Durchführung der Qualitätskontrolle)“ einzutragen. Der Zusatz ist nach Durchführung der Qualitätskontrolle zu löschen.
 
@@ -538,6 +629,8 @@ Vor Erhebung einer Klage gegen Bescheide der Wirtschaftsprüferkammer, die aufgr
 
 3. alle anderen Berufsangehörigen, vereidigten Buchprüfer oder EU- oder EWR-Abschlussprüfer, deren Leistungen der Abschlussprüfer des Unternehmens in Anspruch nehmen oder kontrollieren kann und die unmittelbar am Prüfungsauftrag beteiligt waren.
 
+Verantwortlicher Prüfungspartner ist, wer den Bestätigungsvermerk nach § 322 des Handelsgesetzbuchs unterzeichnet oder als Wirtschaftsprüfer von einer Wirtschaftsprüfungsgesellschaft als für die Durchführung einer Abschlussprüfung vorrangig verantwortlich bestimmt worden ist. Als verantwortlicher Prüfungspartner gilt auf Konzernebene auch, wer als Wirtschaftsprüfer auf der Ebene bedeutender Tochterunternehmen als für die Durchführung von deren Abschlussprüfung vorrangig verantwortlich bestimmt worden ist.
+
 (4) Berufsangehörige haben während der gesamten Prüfung eine kritische Grundhaltung zu wahren. Dazu gehört es,
 
 1. Angaben zu hinterfragen,
@@ -548,6 +641,8 @@ Vor Erhebung einer Klage gegen Bescheide der Wirtschaftsprüferkammer, die aufgr
 
 4. die Prüfungsnachweise kritisch zu beurteilen.
 
+Ihre kritische Grundhaltung haben Berufsangehörige insbesondere bei der Beurteilung der Schätzungen des Unternehmens in Bezug auf Zeitwertangaben, Wertminderungen von Vermögensgegenständen, Rückstellungen und künftige Cashflows, die für die Beurteilung der Fähigkeit des Unternehmens zur Fortführung der Unternehmenstätigkeit von Bedeutung sind, beizubehalten.
+
 (5) Berufsangehörige haben bei der Durchführung von Abschlussprüfungen ausreichend Zeit für den Auftrag aufzuwenden und die zur angemessenen Wahrnehmung der Aufgaben erforderlichen Mittel, insbesondere – soweit erforderlich – Personal mit den notwendigen Kenntnissen und Fähigkeiten, einzusetzen.
 
 (6) Wirtschaftsprüfungsgesellschaften haben darüber hinaus bei Durchführung der Abschlussprüfung
@@ -557,6 +652,8 @@ Vor Erhebung einer Klage gegen Bescheide der Wirtschaftsprüferkammer, die aufgr
 2. dem verantwortlichen Prüfungspartner die zur angemessenen Wahrnehmung der Aufgaben erforderlichen Mittel, insbesondere Personal mit den notwendigen Kenntnissen und Fähigkeiten, zur Verfügung zu stellen und
 
 3. den verantwortlichen Prüfungspartner aktiv an der Durchführung der Abschlussprüfung zu beteiligen.
+
+Die für die Durchführung einer gesetzlichen Abschlussprüfung bei einem Unternehmen von öffentlichem Interesse nach § 316a Satz 2 des Handelsgesetzbuchs verantwortlichen Prüfungspartner beenden ihre Teilnahme an der Abschlussprüfung des geprüften Unternehmens abweichend von Artikel 17 Absatz 7 Unterabsatz 1 Satz 1 der Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77; L 170 vom 11.6.2014, S. 66) spätestens fünf Jahre nach dem Datum ihrer Bestellung.
 
 ### § 43a — Regeln der Berufsausübung
 
@@ -578,9 +675,25 @@ Vor Erhebung einer Klage gegen Bescheide der Wirtschaftsprüferkammer, die aufgr
 
 8. als Angestellte des Bundesamts für Wirtschaft und Ausfuhrkontrolle, soweit es sich um eine Tätigkeit bei der Abschlussprüferaufsichtsstelle handelt,
 
-9. als Angestellte einer a)nach § 342q Absatz 1 des Handelsgesetzbuchs vom Bundesministerium der Justiz durch Vertrag anerkannten Einrichtung oderb)nicht gewerblich tätigen Personenvereinigung, aa)deren ordentliche Mitglieder Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften oder Personen oder rechtsfähige Personengesellschaften sind, die die Voraussetzungen des § 44b Absatz 2 Satz 1 erfüllen,bb)deren ausschließlicher Zweck die Vertretung der beruflichen Belange der Wirtschaftsprüfer oder vereidigten Buchprüfer ist undcc)in der Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften die Mehrheit haben, nach § 342q Absatz 1 des Handelsgesetzbuchs vom Bundesministerium der Justiz durch Vertrag anerkannten Einrichtung oder nicht gewerblich tätigen Personenvereinigung, aa)deren ordentliche Mitglieder Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften oder Personen oder rechtsfähige Personengesellschaften sind, die die Voraussetzungen des § 44b Absatz 2 Satz 1 erfüllen,bb)deren ausschließlicher Zweck die Vertretung der beruflichen Belange der Wirtschaftsprüfer oder vereidigten Buchprüfer ist undcc)in der Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften die Mehrheit haben, deren ordentliche Mitglieder Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften oder Personen oder rechtsfähige Personengesellschaften sind, die die Voraussetzungen des § 44b Absatz 2 Satz 1 erfüllen, deren ausschließlicher Zweck die Vertretung der beruflichen Belange der Wirtschaftsprüfer oder vereidigten Buchprüfer ist und in der Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften die Mehrheit haben,
+9. als Angestellte einer
 
-10. als Angestellte der Bundesanstalt für Finanzdienstleistungsaufsicht, wenn es sich um eine Tätigkeit a)nach Abschnitt 16 des Wertpapierhandelsgesetzes oderb)zur Vorbereitung, Durchführung und Analyse von Prüfungen bei einem von einer Aufsichtsbehörde beaufsichtigten Unternehmenhandelt, oder nach Abschnitt 16 des Wertpapierhandelsgesetzes oder zur Vorbereitung, Durchführung und Analyse von Prüfungen bei einem von einer Aufsichtsbehörde beaufsichtigten Unternehmen
+a) nach § 342q Absatz 1 des Handelsgesetzbuchs vom Bundesministerium der Justiz durch Vertrag anerkannten Einrichtung oder
+
+b) nicht gewerblich tätigen Personenvereinigung,
+
+aa) deren ordentliche Mitglieder Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften oder Personen oder rechtsfähige Personengesellschaften sind, die die Voraussetzungen des § 44b Absatz 2 Satz 1 erfüllen,
+
+bb) deren ausschließlicher Zweck die Vertretung der beruflichen Belange der Wirtschaftsprüfer oder vereidigten Buchprüfer ist und
+
+cc) in der Berufsangehörige, Wirtschaftsprüfungsgesellschaften, vereidigte Buchprüfer oder Buchprüfungsgesellschaften die Mehrheit haben,
+
+10. als Angestellte der Bundesanstalt für Finanzdienstleistungsaufsicht, wenn es sich um eine Tätigkeit
+
+a) nach Abschnitt 16 des Wertpapierhandelsgesetzes oder
+
+b) zur Vorbereitung, Durchführung und Analyse von Prüfungen bei einem von einer Aufsichtsbehörde beaufsichtigten Unternehmen
+
+handelt, oder
 
 11. als Angestellte eines Prüfungsverbands nach § 26 Absatz 2 des Gesetzes über das Kreditwesen.
 
@@ -603,6 +716,8 @@ Vor Erhebung einer Klage gegen Bescheide der Wirtschaftsprüferkammer, die aufgr
 2. Tätigkeiten in einem Anstellungsverhältnis mit Ausnahme der in den Absätzen 1 und 2 genannten Fälle;
 
 3. Tätigkeiten in einem Beamtenverhältnis oder einem nicht ehrenamtlich ausgeübten Richterverhältnis mit Ausnahme des in Absatz 2 Nummer 2 genannten Falls; § 44a bleibt unberührt.
+
+Auf Antrag kann die Wirtschaftsprüferkammer Berufsangehörigen genehmigen, eine Tätigkeit nach Satz 1 auszuüben, wenn diese einer der Tätigkeiten nach Absatz 1 oder 2 vergleichbar ist und durch die Tätigkeit das Vertrauen in die Einhaltung der Berufspflichten nicht gefährdet werden kann. Auf Antrag kann die Wirtschaftsprüferkammer die Eingehung eines außerberuflichen Anstellungsverhältnisses vorübergehend genehmigen, wenn es der Übernahme einer Notgeschäftsführung oder der Sanierung einer gewerblichen Gesellschaft dient.
 
 ### § 44 — Eigenverantwortliche Tätigkeit
 
@@ -706,6 +821,8 @@ Wirtschaftsprüfer und vereidigte Buchprüfer sind verpflichtet, die in dem Bera
 
 3. wenn sie den Rat externer Sachverständiger einholen, die entsprechenden Anfragen und die erhaltenen Antworten.
 
+Wirtschaftsprüfungsgesellschaften haben darüber hinaus den verantwortlichen Prüfungspartner zu benennen und zu dokumentieren, dass dieser nach dem Zweiten oder Neunten Teil zugelassen ist. Die Berufsangehörigen haben alle Informationen und Unterlagen aufzubewahren, die zur Begründung des Bestätigungsvermerks im Sinne des § 322 des Handelsgesetzbuchs, des Prüfungsberichts im Sinne des § 321 des Handelsgesetzbuchs oder zur Kontrolle der Einhaltung von Berufspflichten von Bedeutung sind oder die schriftliche Beschwerden über die Durchführung der Abschlussprüfungen beinhalten. Die Dokumentationspflichten nach den Artikeln 6 bis 8 der Verordnung (EU) Nr. 537/2014 in der jeweils geltenden Fassung und die Aufbewahrungspflicht nach Artikel 15 der Verordnung (EU) Nr. 537/2014 bleiben unberührt.
+
 (6) Berufsangehörige, die eine Konzernabschlussprüfung durchführen, haben der Wirtschaftsprüferkammer auf deren schriftliche oder elektronische Aufforderung die Unterlagen über die Arbeit von Drittstaatsprüfern und Drittstaatsprüfungsgesellschaften, die in den Konzernabschluss einbezogene Tochterunternehmen prüfen, zu übergeben, soweit diese nicht gemäß § 134 Absatz 1 eingetragen sind und keine Vereinbarung zur Zusammenarbeit gemäß § 57 Absatz 9 Satz 5 Nummer 3 besteht. Erhalten Berufsangehörige keinen Zugang zu den Unterlagen über die Arbeit von Drittstaatsprüfern und Drittstaatsprüfungsgesellschaften, so haben sie den Versuch ihrer Erlangung und die Hindernisse zu dokumentieren und der Wirtschaftsprüferkammer auf deren schriftliche oder elektronische Aufforderung die Gründe dafür mitzuteilen.
 
 (7) Die Absätze 1 bis 6 gelten entsprechend, soweit sich Berufsangehörige zum Führen von Handakten der elektronischen Datenverarbeitung bedienen. In anderen Gesetzen getroffene Regelungen über die Pflichten zur Aufbewahrung von Geschäftsunterlagen bleiben unberührt.
@@ -739,6 +856,8 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 2. bezüglich eines aus mehreren Pflichtverletzungen stammenden einheitlichen Schadens,
 
 3. bezüglich sämtlicher Folgen einer Pflichtverletzung ohne Rücksicht darauf, ob Schäden in einem oder in mehreren aufeinanderfolgenden Jahren entstanden sind.
+
+Im Fall des Satzes 2 Nummer 3 gilt mehrfaches auf gleicher oder gleichartiger Fehlerquelle beruhendes Tun oder Unterlassen als einheitliche Pflichtverletzung, wenn die betreffenden Angelegenheiten miteinander in rechtlichem oder wirtschaftlichem Zusammenhang stehen. In diesem Fall kann die Leistung des Versicherers auf das Fünffache der Mindestversicherungssumme nach Absatz 4 Satz 1 begrenzt werden, soweit es sich nicht um gesetzlich vorgeschriebene Pflichtprüfungen handelt.
 
 (3) Von der Versicherung kann der Versicherungsschutz ausgeschlossen werden für
 
@@ -904,11 +1023,53 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 
 (4) Die Berufssatzung kann im Rahmen der Vorschriften dieses Gesetzes näher regeln:
 
-1. Allgemeine Berufspflichtena)Unabhängigkeit, Gewissenhaftigkeit, Verschwiegenheit, Eigenverantwortlichkeit;b)berufswürdiges Verhalten;c)Wechsel des Auftraggebers und Verbot der Vertretung widerstreitender Interessen;d)vereinbare und unvereinbare Tätigkeiten;e)Inhalt, Umfang und Nachweis der Berufshaftpflichtversicherung nach § 54 Absatz 6;f)Vereinbarung und Abrechnung der Vergütung der beruflichen Tätigkeit und deren Beitreibung;g)Umgang mit fremden Vermögenswerten;h)Ausbildung des Berufsnachwuchses sowie der Fachgehilfen in steuer- und wirtschaftsberatenden Berufen;i)Siegelgestaltung (Form, Größe, Art und Beschriftung) und Siegelführung nach § 48 Abs. 2;j)Verbot der Mitwirkung bei unbefugter Hilfeleistung in Steuersachen;k)Verbot der Verwertung von Berufsgeheimnissen;l)Art, Umfang und Nachweis der allgemeinen Fortbildungspflicht nach § 43 Abs. 2 Satz 4, wobei der Umfang der vorgeschriebenen Teilnahme an Fortbildungsveranstaltungen 20 Stunden im Jahr nicht überschreiten darf. Unabhängigkeit, Gewissenhaftigkeit, Verschwiegenheit, Eigenverantwortlichkeit; berufswürdiges Verhalten; Wechsel des Auftraggebers und Verbot der Vertretung widerstreitender Interessen; vereinbare und unvereinbare Tätigkeiten; Inhalt, Umfang und Nachweis der Berufshaftpflichtversicherung nach § 54 Absatz 6; Vereinbarung und Abrechnung der Vergütung der beruflichen Tätigkeit und deren Beitreibung; Umgang mit fremden Vermögenswerten; Ausbildung des Berufsnachwuchses sowie der Fachgehilfen in steuer- und wirtschaftsberatenden Berufen; Siegelgestaltung (Form, Größe, Art und Beschriftung) und Siegelführung nach § 48 Abs. 2; Verbot der Mitwirkung bei unbefugter Hilfeleistung in Steuersachen; Verbot der Verwertung von Berufsgeheimnissen; Art, Umfang und Nachweis der allgemeinen Fortbildungspflicht nach § 43 Abs. 2 Satz 4, wobei der Umfang der vorgeschriebenen Teilnahme an Fortbildungsveranstaltungen 20 Stunden im Jahr nicht überschreiten darf.
+1. Allgemeine Berufspflichten
 
-2. Besondere Berufspflichten bei der Durchführung von Prüfungen und der Erstattung von Gutachtena)Unbefangenheit, Unparteilichkeit und Versagung der Tätigkeit;b)Ausschluß als Prüfer oder Gutachter. Unbefangenheit, Unparteilichkeit und Versagung der Tätigkeit; Ausschluß als Prüfer oder Gutachter.
+a) Unabhängigkeit, Gewissenhaftigkeit, Verschwiegenheit, Eigenverantwortlichkeit;
 
-3. Besondere Berufspflichtena)im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags und bei der Nachfolge im Mandat;b)bei der Führung von Handakten;c)bei der gemeinsamen Berufsausübung;d)bei der Errichtung und Tätigkeit von Berufsgesellschaften;e)bei grenzüberschreitender Tätigkeit; im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags und bei der Nachfolge im Mandat; bei der Führung von Handakten; bei der gemeinsamen Berufsausübung; bei der Errichtung und Tätigkeit von Berufsgesellschaften; bei grenzüberschreitender Tätigkeit; f)gegenüber Gerichten, Behörden, der Wirtschaftsprüferkammer und anderen Mitgliedern der Wirtschaftsprüferkammer;g)im Zusammenhang mit der Beratungshilfe. gegenüber Gerichten, Behörden, der Wirtschaftsprüferkammer und anderen Mitgliedern der Wirtschaftsprüferkammer; im Zusammenhang mit der Beratungshilfe.
+b) berufswürdiges Verhalten;
+
+c) Wechsel des Auftraggebers und Verbot der Vertretung widerstreitender Interessen;
+
+d) vereinbare und unvereinbare Tätigkeiten;
+
+e) Inhalt, Umfang und Nachweis der Berufshaftpflichtversicherung nach § 54 Absatz 6;
+
+f) Vereinbarung und Abrechnung der Vergütung der beruflichen Tätigkeit und deren Beitreibung;
+
+g) Umgang mit fremden Vermögenswerten;
+
+h) Ausbildung des Berufsnachwuchses sowie der Fachgehilfen in steuer- und wirtschaftsberatenden Berufen;
+
+i) Siegelgestaltung (Form, Größe, Art und Beschriftung) und Siegelführung nach § 48 Abs. 2;
+
+j) Verbot der Mitwirkung bei unbefugter Hilfeleistung in Steuersachen;
+
+k) Verbot der Verwertung von Berufsgeheimnissen;
+
+l) Art, Umfang und Nachweis der allgemeinen Fortbildungspflicht nach § 43 Abs. 2 Satz 4, wobei der Umfang der vorgeschriebenen Teilnahme an Fortbildungsveranstaltungen 20 Stunden im Jahr nicht überschreiten darf.
+
+2. Besondere Berufspflichten bei der Durchführung von Prüfungen und der Erstattung von Gutachten
+
+a) Unbefangenheit, Unparteilichkeit und Versagung der Tätigkeit;
+
+b) Ausschluß als Prüfer oder Gutachter.
+
+3. Besondere Berufspflichten
+
+a) im Zusammenhang mit der Annahme, Wahrnehmung und Beendigung eines Auftrags und bei der Nachfolge im Mandat;
+
+b) bei der Führung von Handakten;
+
+c) bei der gemeinsamen Berufsausübung;
+
+d) bei der Errichtung und Tätigkeit von Berufsgesellschaften;
+
+e) bei grenzüberschreitender Tätigkeit;
+
+f) gegenüber Gerichten, Behörden, der Wirtschaftsprüferkammer und anderen Mitgliedern der Wirtschaftsprüferkammer;
+
+g) im Zusammenhang mit der Beratungshilfe.
 
 4. Durchführungsvorschriften zu den Kriterien zur Beschreibung der Vergütungsgrundlagen im Sinne von Artikel 13 Absatz 2 Buchstabe i der Verordnung (EU) Nr. 537/2014.
 
@@ -922,6 +1083,8 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 
 2. gegen die betreffende Person aufgrund derselben Handlung in Deutschland bereits eine rechtskräftige Entscheidung ergangen ist.
 
+Macht die Wirtschaftsprüferkammer von ihrem Recht nach Satz 3 Gebrauch, so teilt sie dies unverzüglich der ersuchenden Stelle unter Angabe der Gründe mit und übermittelt genaue Informationen über das berufsaufsichtliche Verfahren oder die rechtskräftige Entscheidung.
+
 (7) Die Wirtschaftsprüferkammer darf Informationen, einschließlich personenbezogener Daten, an die in Absatz 6 Satz 1 genannten Stellen auf Ersuchen übermitteln, soweit die Kenntnis der Informationen zur Wahrnehmung der in Absatz 6 Satz 1 genannten Aufgaben der zuständigen Stelle im Einzelfall erforderlich ist. Informationen, die einer Geheimhaltungspflicht unterliegen, dürfen nur übermittelt werden, wenn zusätzlich sichergestellt ist, dass sie bei diesen Stellen in gleicher Weise geheim gehalten werden. Bei der Übermittlung personenbezogener Daten ist auf den Zweck hinzuweisen, für den die Daten übermittelt werden. Die Übermittlung von Informationen einschließlich personenbezogener Daten unterbleibt, soweit hierdurch die öffentliche Sicherheit oder Ordnung beeinträchtigt werden könnte.
 
 (8) Soweit nicht die Zuständigkeit der Abschlussprüferaufsichtsstelle nach § 66c Absatz 5 gegeben ist, arbeitet die Wirtschaftsprüferkammer mit den für die Bestellung, Anerkennung, Berufsaufsicht und Qualitätskontrolle zuständigen Stellen anderer als der in Absatz 6 Satz 1 genannten Staaten zusammen, soweit dies für die Wahrnehmung der jeweiligen Aufgabe der zuständigen Stelle im Einzelfall erforderlich ist. Absatz 6 Satz 2 bis 4 gilt entsprechend.
@@ -931,6 +1094,14 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 1. Kapitel V der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung und
 
 2. den sonstigen allgemeinen datenschutzrechtlichen Vorschriften.
+
+Die Übermittlung von Informationen, einschließlich personenbezogener Daten, unterbleibt, soweit hierdurch die öffentliche Sicherheit oder Ordnung beeinträchtigt werden könnte. Legt die zuständige Stelle begründet dar, dass sie mit der Erledigung durch die Wirtschaftsprüferkammer nicht einverstanden ist, kann die Wirtschaftsprüferkammer unter den Voraussetzungen der Sätze 1 bis 4 Arbeitsunterlagen und andere Dokumente auf Anforderung der zuständigen Stelle an diese herausgeben, wenn
+
+1. diese Arbeitsunterlagen oder Dokumente sich auf Prüfungen von Unternehmen beziehen, die Wertpapiere in diesem Drittstaat ausgegeben haben oder Teile eines Konzerns sind, der in diesem Staat einen Konzernabschluss vorlegt,
+
+2. die zuständige Stelle die Anforderungen erfüllt, auf die in Artikel 47 Abs. 3 der Richtlinie 2006/43/EG Bezug genommen wird und die von der Kommission der Europäischen Gemeinschaften als angemessen erklärt wurden,
+
+3. auf der Grundlage der Gegenseitigkeit eine Vereinbarung zur Zusammenarbeit zwischen der Wirtschaftsprüferkammer und der jeweiligen Stelle getroffen wurde.
 
 ### § 57a — Qualitätskontrolle
 
@@ -946,6 +1117,8 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 
 3. gegen sie in den letzten fünf Jahren keine berufsaufsichtliche Maßnahme nach § 68 Absatz 1 Satz 2 Nummer 2 bis 6 wegen der Verletzung einer Berufspflicht verhängt worden ist, die ihre Eignung als Prüfer für Qualitätskontrolle ausschließt.
 
+Die Registrierung setzt für Berufsangehörige in eigener Praxis voraus, dass sie nach § 38 Nummer 1 Buchstabe h als gesetzlicher Abschlussprüfer eingetragen sind. Wirtschaftsprüfungsgesellschaften sind auf Antrag zu registrieren, wenn mindestens ein gesetzlicher Vertreter oder ein Mitglied des zur gesetzlichen Vertretung berufenen Organs nach Satz 2 registriert ist, sie nach § 38 Nummer 2 Buchstabe f als gesetzliche Abschlussprüfer eingetragen sind und sie die Anforderungen nach Satz 2 Nummer 3 erfüllen. Wird einer Wirtschaftsprüfungsgesellschaft der Auftrag zur Durchführung einer Qualitätskontrolle erteilt, so müssen die für die Qualitätskontrolle verantwortlichen Berufsangehörigen entweder dem Personenkreis nach Satz 4 angehören oder Gesellschafter der Wirtschaftsprüfungsgesellschaft und nach Satz 2 registriert sein. Sind als Prüfer für Qualitätskontrolle registrierte Berufsangehörige, welche die Voraussetzung von Satz 3 nicht erfüllen, in eigener Praxis und in sonstiger Weise tätig, dürfen sie keine Qualitätskontrolle in eigener Praxis durchführen.
+
 (3a) Die Registrierung als Prüfer für Qualitätskontrolle ist zu widerrufen, wenn die Voraussetzungen für die Registrierung als Prüfer für Qualitätskontrolle entfallen sind. Sie ist insbesondere zu widerrufen, wenn
 
 1. die Eintragung als gesetzlicher Abschlussprüfer gemäß Absatz 6a Satz 2 gelöscht worden ist,
@@ -955,6 +1128,8 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 3. gegen den Prüfer für Qualitätskontrolle eine unanfechtbare berufsaufsichtliche Maßnahme nach § 68 Absatz 1 Satz 2 Nummer 2 bis 6 verhängt worden ist, die seine Eignung als Prüfer für Qualitätskontrolle ausschließt, oder
 
 4. der Prüfer für Qualitätskontrolle in den letzten drei Jahren keine spezielle Fortbildung in der Qualitätskontrolle nachweisen kann.
+
+Die Registrierung einer als Prüfer für Qualitätskontrolle registrierten Wirtschaftsprüfungsgesellschaft ist zu widerrufen, wenn sie die Voraussetzungen nach Absatz 3 Satz 4 nicht mehr erfüllt.
 
 (4) Berufsangehörige oder Wirtschaftsprüfungsgesellschaften dürfen nicht als Prüfer für Qualitätskontrolle tätig werden, wenn kapitalmäßige, finanzielle oder persönliche Bindungen, insbesondere als Teilhaber oder Mitarbeiter, zu den zu prüfenden Berufsangehörigen oder Wirtschaftsprüfungsgesellschaften oder sonstige Umstände, welche die Besorgnis der Befangenheit begründen, bestehen oder in den letzten drei Jahren vor ihrer Beauftragung bestanden haben. Ferner sind wechselseitige Qualitätskontrollen ausgeschlossen. Prüfer für Qualitätskontrolle haben zu erklären, dass keine Ausschlussgründe oder sonstigen Interessenkonflikte zwischen ihnen und den zu Prüfenden bestehen.
 
@@ -969,6 +1144,8 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 4. die Zusammensetzung und Qualifikation der Prüfer für Qualitätskontrolle und
 
 5. eine Beurteilung des Prüfungsergebnisses nach Absatz 2 Satz 3.
+
+Zum Inhalt und zur Vereinheitlichung des Aufbaus des Qualitätskontrollberichts nach § 57c Absatz 2 Nummer 6 getroffene weitere Bestimmungen sind zu beachten. Sind von den Prüfern für Qualitätskontrolle keine wesentlichen Mängel im Qualitätssicherungssystem festgestellt worden, haben sie zu erklären, dass ihnen keine Sachverhalte bekannt geworden sind, die gegen die Annahme sprechen, dass das Qualitätssicherungssystem der Praxis in Einklang mit den gesetzlichen oder satzungsmäßigen Anforderungen steht und mit hinreichender Sicherheit eine ordnungsgemäße Abwicklung von Abschlussprüfungen nach § 316 des Handelsgesetzbuchs und von betriebswirtschaftlichen Prüfungen, die von der Bundesanstalt für Finanzdienstleistungsaufsicht beauftragt werden, gewährleistet. Sind Mängel im Qualitätssicherungssystem oder Prüfungshemmnisse festgestellt worden, so haben die Prüfer für Qualitätskontrolle diese zu benennen, Empfehlungen zur Beseitigung der Mängel zu geben und, sofern die festgestellten Mängel wesentlich sind, ihre Erklärung nach Satz 4 einzuschränken oder zu versagen. Eine Einschränkung oder Versagung ist zu begründen.
 
 (5a) Bei Berufsangehörigen, die gesetzlich vorgeschriebene Abschlussprüfungen bei Unternehmen von öffentlichem Interesse nach § 316a Satz 2 des Handelsgesetzbuchs durchführen, sind im Rahmen der Qualitätskontrolle die Ergebnisse der Inspektion nach Artikel 26 der Verordnung (EU) Nr. 537/2014 zu berücksichtigen. Die Qualitätskontrolle und der Qualitätskontrollbericht haben nicht die in Artikel 26 Absatz 6 der Verordnung (EU) Nr. 537/2014 genannten Bereiche zu betreffen. Auf der Grundlage des aktuellen Inspektionsberichts beurteilen die Prüfer für Qualitätskontrolle ausschließlich die Wirksamkeit des Qualitätssicherungssystems bei gesetzlich vorgeschriebenen Abschlussprüfungen von Unternehmen, die nicht von öffentlichem Interesse im Sinne des § 316a Satz 2 des Handelsgesetzbuchs sind, und bei betriebswirtschaftlichen Prüfungen, die von der Bundesanstalt für Finanzdienstleistungsaufsicht beauftragt werden, und benennen gegebenenfalls festgestellte Mängel in Bezug auf diese Prüfungen. Der Qualitätskontrollbericht ist der Kommission für Qualitätskontrolle, den Geprüften und der Abschlussprüferaufsichtsstelle zu übermitteln. Im Übrigen gilt Absatz 5 entsprechend.
 
@@ -987,6 +1164,8 @@ Berufsangehörige dürfen keine widerstreitenden Interessen vertreten; sie dürf
 (7) Aufträge zur Durchführung der Qualitätskontrolle können nur aus wichtigem Grund gekündigt werden. Meinungsverschiedenheiten über den Inhalt des Qualitätskontrollberichts gelten nicht als wichtiger Grund. Prüfer für Qualitätskontrolle haben der Kommission für Qualitätskontrolle über das Ergebnis ihrer bisherigen Prüfung und den Kündigungsgrund zu berichten. Der Bericht ist von den zu Prüfenden im Fall einer späteren Qualitätskontrolle den nächsten Prüfern für Qualitätskontrolle vorzulegen.
 
 (8) Die Wirtschaftsprüferkammer hat den Qualitätskontrollbericht und den damit in Zusammenhang stehenden Vorgang sieben Jahre nach Eingang des Berichts aufzubewahren und anschließend zu vernichten. Im Fall eines anhängigen Rechtsstreits über Maßnahmen der Kommission für Qualitätskontrolle verlängert sich die Frist bis zur Rechtskraft des Urteils.
+
+> (+++ § 57a Abs. 3a u. Abs. 4: Zur Anwendung vgl. § 63f Abs. 3 GenG +++) (+++ § 57a Abs. 5, 5b, 6, 6a u. 8: Zur Anwendung vgl. § 63g Abs. 2 GenG +++) (+++ § 57a Abs. 7: Zur Anwendung vgl. § 63g Abs. 1 GenG +++)
 
 ### § 57b — Verschwiegenheitspflicht und Verantwortlichkeit
 
@@ -1162,7 +1341,13 @@ Die Mitglieder der Organe der Wirtschaftsprüferkammer (§ 59 Absatz 1) und der 
 
 2. Mitglieder der Wirtschaftsprüferkammer, die von der Wirtschaftsprüferkammer zur Mitarbeit im Vorstand, im Beirat oder in den Ausschüssen herangezogen werden, und
 
-3. Mitglieder der Wirtschaftsprüferkammer, die a)im Verfahren nach § 62 zur Anhörung geladen werden oderb)im Rahmen einer Aufsichts- oder Beschwerdesache oder eines Widerrufsverfahrens um Auskunft gebeten werden. im Verfahren nach § 62 zur Anhörung geladen werden oder im Rahmen einer Aufsichts- oder Beschwerdesache oder eines Widerrufsverfahrens um Auskunft gebeten werden.
+3. Mitglieder der Wirtschaftsprüferkammer, die
+
+a) im Verfahren nach § 62 zur Anhörung geladen werden oder
+
+b) im Rahmen einer Aufsichts- oder Beschwerdesache oder eines Widerrufsverfahrens um Auskunft gebeten werden.
+
+Die in Satz 1 Nummer 1 und 2 genannten Personen sind in Textform über ihre Verschwiegenheitspflicht zu belehren.
 
 (3) Wurde im Rahmen eines Vertretungsverhältnisses eine Berufspflichtverletzung begangen, dürfen die in den Absätzen 1 und 2 Satz 1 Nummer 1 und 2 bezeichneten Personen den Vertretenen über ein gegen ein Mitglied der Wirtschaftsprüferkammer geführtes berufsaufsichtliches Verfahren unterrichten. Abweichend von Absatz 1 dürfen die in den Absätzen 1 und 2 Satz 1 Nummer 1 und 2 bezeichneten Personen in Fällen von öffentlichem Interesse, die mögliche Pflichtverletzungen im Zusammenhang mit gesetzlichen Abschlussprüfungen betreffen, auf Anfrage darüber Auskunft geben, ob berufsaufsichtliche Verfahren eingeleitet wurden und ob diese noch andauern oder bereits abgeschlossen wurden. Die Auskunft darf auch Informationen zur Art des Abschlusses und der getroffenen Maßnahmen, jedoch keine personenbezogenen Daten enthalten. § 69 bleibt unberührt.
 
@@ -1258,6 +1443,8 @@ Zur Durchführung von Ermittlungen in Aufsichts- und Beschwerdesachen sowie in W
 
 3. aufgrund von Mitteilungen, der Bundesanstalt für Finanzdienstleistungsaufsicht nach § 110 Absatz 2 Satz 1 des Wertpapierhandelsgesetzes oder einer anderen nationalen oder internationalen Stelle.
 
+Werden bei den Ermittlungen nach Satz 1 Verletzungen von Berufsrecht festgestellt, kann die Abschlussprüferaufsichtsstelle Auflagen zur Beseitigung der Mängel erteilen oder eine Sonderprüfung anordnen; § 57e Absatz 2, 3 und 5 gilt entsprechend. Die Abschlussprüferaufsichtsstelle entscheidet auch über die Verhängung von berufsaufsichtlichen Maßnahmen, Untersagungsverfügungen sowie vorläufigen Untersagungsverfügungen; die §§ 67 bis 68a, 68b Satz 1, 3 und 4, die §§ 68c sowie 69a bis 71 gelten entsprechend, § 68 Absatz 7 mit der Maßgabe, dass die Geldbußen, die nicht berufsgerichtlich überprüft werden, ebenso wie Geldbeträge nach § 67a Absatz 1 Satz 1 dem Bundeshaushalt zufließen, § 68c Absatz 3 in Verbindung mit § 62a Absatz 4 Satz 1 mit der Maßgabe, dass die Ordnungsgelder dem Bundeshaushalt zufließen.
+
 (7) Soweit Artikel 23 Absatz 3 und Artikel 26 der Verordnung (EU) Nr. 537/2014 nichts anderes regeln, gelten die §§ 62 und 62a im Inspektions- und Berufsaufsichtsverfahren entsprechend, § 62a Absatz 4 mit der Maßgabe, dass die Zwangsgelder dem Bundeshaushalt zufließen. Ermittlungsmaßnahmen in Bezug auf Abschlussprüfungen von Unternehmen von öffentlichem Interesse nach § 316a Satz 2 des Handelsgesetzbuchs dürfen auch gegenüber den in Artikel 23 Absatz 3 Unterabsatz 2 Buchstabe b bis e der Verordnung (EU) Nr. 537/2014 Genannten ausgeübt werden. Die Abschlussprüferaufsichtsstelle kann unbeschadet des Artikels 26 Absatz 5 Unterabsatz 2 der Verordnung (EU) Nr. 537/2014 bei Tätigkeiten nach diesem Gesetz Überprüfungen oder Untersuchungen durch solche Sachverständige vornehmen lassen, die in die Entscheidungsprozesse der Abschlussprüferaufsichtsstelle nicht eingebunden sind.
 
 (8) Die Abschlussprüferaufsichtsstelle veröffentlicht jährlich ein Arbeitsprogramm und einen Tätigkeitsbericht.
@@ -1294,6 +1481,8 @@ Zur Durchführung von Ermittlungen in Aufsichts- und Beschwerdesachen sowie in W
 
 8. dem Europäischen Ausschuss für Systemrisiken.
 
+Für den Informationsaustausch zwischen der Abschlussprüferaufsichtsstelle und der Bundesanstalt für Finanzdienstleistungsaufsicht gilt § 109a des Wertpapierhandelsgesetzes. Die in Satz 1 Nummer 1 bis 5 genannten Stellen können der Abschlussprüferaufsichtsstelle Informationen übermitteln, soweit dies zur Erfüllung der Aufgaben der Abschlussprüferaufsichtsstelle erforderlich ist.
+
 (2) Unbeschadet der Artikel 31 bis 33 der Verordnung (EU) Nr. 537/2014 hat die Abschlussprüferaufsichtsstelle in Bezug auf die in § 66a genannten Aufgaben mit den entsprechend zuständigen Stellen der Mitgliedstaaten der Europäischen Union und der Vertragsstaaten des Europäischen Wirtschaftsraums sowie den europäischen Aufsichtsbehörden zusammenzuarbeiten, soweit dies für die Wahrnehmung der jeweiligen Aufgaben der zuständigen Stellen im Einzelfall erforderlich ist. In diesem Rahmen leisten die Stellen sich insbesondere Amtshilfe, tauschen Informationen aus und arbeiten bei Untersuchungen zusammen. § 57 Absatz 6 Satz 2 bis 4 gilt entsprechend.
 
 (3) Die Zusammenarbeit der zuständigen Stellen der Mitgliedstaaten findet insbesondere im Rahmen des Ausschusses der Aufsichtsstellen nach Artikel 30 der Verordnung (EU) Nr. 537/2014 statt. Sie erstreckt sich auch auf die Bereiche der Angleichung
@@ -1323,6 +1512,8 @@ Zur Durchführung von Ermittlungen in Aufsichts- und Beschwerdesachen sowie in W
 1. die Auflage geeignet ist, das öffentliche Interesse an der Ahndung der Berufspflichtverletzung zu beseitigen, und
 
 2. die Schwere der Schuld des Berufsangehörigen dem vorläufigen Absehen von der Verhängung einer solchen Maßnahme nicht entgegensteht.
+
+Für die Bemessung des Geldbetrags gilt § 68 Absatz 1 Satz 2 Nummer 2 und Absatz 3 Satz 1 bis 3 entsprechend.
 
 (2) Zur Erfüllung der Auflage setzt der Vorstand der Wirtschaftsprüferkammer dem Berufsangehörigen eine einmonatige Frist, die einmalig um höchstens einen Monat verlängert werden kann. § 68 Absatz 7 Satz 1 gilt entsprechend. Erfüllt der Berufsangehörige die Auflage, so kann gegen ihn wegen dieser Berufspflichtverletzung keine berufsaufsichtliche Maßnahme mehr verhängt werden. Erfüllt der Berufsangehörige die Auflage nicht vollständig, so wird der Geldbetrag, den er zu ihrer Erfüllung gezahlt hat, nicht erstattet.
 
@@ -1382,6 +1573,8 @@ Wird gegen Berufsangehörige eine Untersagungsverfügung nach § 68a erlassen, s
 
 2. jede rechtskräftige Verurteilung wegen einer Straftat nach den §§ 332, 333, jeweils auch in Verbindung mit § 340m Absatz 1 Satz 1 oder § 341m Absatz 1 Satz 1, nach den §§ 333a, 340m Absatz 2 und nach § 341m Absatz 2 des Handelsgesetzbuchs, nach den §§ 18 bis 19a des Publizitätsgesetzes, § 404a des Aktiengesetzes, § 86 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung, § 151a des Genossenschaftsgesetzes und § 331 Absatz 2a des Versicherungsaufsichtsgesetzes.
 
+Bei der Bekanntmachung nach Satz 1 sollen auch Informationen zu Art und Charakter des Verstoßes mitgeteilt werden. Absatz 1 Satz 2 bis 5 gilt entsprechend.
+
 (2) Maßnahmen, Bußgeldentscheidungen und strafrechtliche Verurteilungen werden anonymisiert bekannt gemacht, wenn im Fall einer Bekanntmachung nach Absatz 1 oder Absatz 1a die Stabilität der Finanzmärkte oder laufende strafrechtliche Ermittlungen erheblich gefährdet oder den Beteiligten ein unverhältnismäßig großer Schaden zugefügt würde. Gegen Berufsangehörige verhängte Maßnahmen sowie Bußgeldentscheidungen und strafrechtliche Verurteilungen werden anonymisiert bekannt gemacht, wenn eine öffentliche Bekanntmachung der personenbezogenen Daten unverhältnismäßig wäre.
 
 (3) Eine Bekanntmachung nach den Absätzen 1 und 1a ist fünf Jahre nach ihrer Veröffentlichung zu löschen.
@@ -1404,6 +1597,8 @@ Wird gegen Berufsangehörige eine Untersagungsverfügung nach § 68a erlassen, s
 
 2. das Verhalten nach § 153a Absatz 1 Satz 5, auch in Verbindung mit Absatz 2 Satz 2, der Strafprozessordnung nicht mehr als Vergehen verfolgt werden kann.
 
+Satz 1 gilt nicht, wenn eine berufsaufsichtliche Maßnahme zusätzlich erforderlich ist, um den Berufsangehörigen zur Erfüllung seiner Pflichten anzuhalten. Die Erforderlichkeit einer Maßnahme nach § 68 Absatz 1 Satz 2 Nummer 3 bis 6 bleibt durch eine anderweitige Ahndung unberührt.
+
 (2) § 83 gilt sinngemäß.
 
 (3) Über eine Pflichtverletzung eines Berufsangehörigen, die zugleich Pflichten eines anderen Berufs verletzt, dessen Berufsaufsicht er untersteht, ist zunächst im berufsaufsichtlichen Verfahren nach diesem Gesetz zu entscheiden, wenn die Pflichtverletzung überwiegend mit dem nach diesem Gesetz ausgeübten Beruf des Berufsangehörigen in Zusammenhang steht. Ist kein Schwerpunkt der Pflichtverletzung erkennbar oder besteht kein Zusammenhang der Pflichtverletzung mit der Ausübung eines Berufs, ist zunächst im berufsaufsichtlichen Verfahren nach diesem Gesetz zu entscheiden, wenn der Berufsangehörige hauptsächlich in dem nach diesem Gesetz ausgeübten Beruf tätig ist.
@@ -1419,6 +1614,8 @@ Wird gegen Berufsangehörige eine Untersagungsverfügung nach § 68a erlassen, s
 1. nach zehn Jahren, wenn die Pflichtverletzung eine Maßnahme nach § 68 Absatz 1 Satz 2 Nummer 3 bis 5 rechtfertigt,
 
 2. nach 20 Jahren, wenn die Pflichtverletzung eine Maßnahme nach § 68 Absatz 1 Satz 2 Nummer 6 rechtfertigt.
+
+Die Verjährung beginnt, sobald die Tat beendet ist.
 
 (2) Für das Ruhen der Verjährung gilt § 78b Absatz 1 bis 3 des Strafgesetzbuches entsprechend, wobei die Verhängung einer berufsaufsichtlichen Maßnahme nach § 68 Absatz 1 Satz 2 einem Urteil des ersten Rechtszugs nach § 78b Absatz 3 des Strafgesetzbuches gleichsteht. Die Verjährung ruht zudem für die Dauer
 
@@ -1448,6 +1645,8 @@ Wird gegen Berufsangehörige eine Untersagungsverfügung nach § 68a erlassen, s
 
 5. als sonstige Person, die für die Leitung der Wirtschaftsprüfungsgesellschaft verantwortlich handelt, wozu auch die Überwachung der Geschäftsführung oder die sonstige Ausübung von Kontrollbefugnissen in leitender Stellung gehört,
 
+Berufspflichten der Wirtschaftsprüfungsgesellschaft betreffend die Durchführung von gesetzlichen Abschlussprüfungen verletzt hat. Bei der Entscheidung, ob berufsaufsichtliche Maßnahmen gegen eine Wirtschaftsprüfungsgesellschaft verhängt werden und ob diese zusätzlich zu berufsaufsichtlichen Maßnahmen gegen die die Gesellschaft vertretenden Berufsangehörigen verhängt werden, hat der Vorstand der Wirtschaftsprüferkammer alle relevanten Umstände zu berücksichtigen. § 68 Absatz 1 Satz 2 Nummer 4 und 6 findet keine Anwendung.
+
 ## Erster Abschnitt: Berufsgerichtliche Entscheidung
 
 ### § 71a — Antrag auf berufsgerichtliche Entscheidung
@@ -1467,6 +1666,8 @@ Wird der Einspruch gegen eine berufsaufsichtliche Maßnahme zurückgewiesen, so 
 1. sich die Tätigkeiten der einzelnen Berufsangehörigen, die einen Antrag auf berufsgerichtliche Entscheidung nach § 71a gestellt haben, auf dasselbe Unternehmen oder auf Unternehmen desselben Unternehmensverbunds bezogen haben und
 
 2. eine Verbindung der berufsgerichtlichen Verfahren wegen eines zeitlichen und sachlichen Zusammenhangs zweckmäßig ist.
+
+Ein zeitlicher Zusammenhang nach Satz 1 Nummer 2 ist gegeben, wenn sich die Tätigkeiten auf denselben Zeitraum oder auf unmittelbar aufeinander folgende Zeiträume bezogen haben.
 
 ### § 73 — Senat für Wirtschaftsprüfersachen beim Oberlandesgericht
 
@@ -1830,11 +2031,25 @@ In gerichtlichen Verfahren nach diesem Gesetz werden Gebühren nach dem Gebühre
 
 (1) Eintragungen in den über Berufsangehörige geführten Akten über die in den Sätzen 4 und 5 genannten Maßnahmen und Entscheidungen sind nach Ablauf der dort bestimmten Fristen zu tilgen. Dabei sind die über diese Maßnahmen und Entscheidungen entstandenen Vorgänge aus den Akten zu entfernen und zu vernichten. Die Sätze 1 und 2 gelten sinngemäß, wenn die Akten über Berufsangehörige elektronisch geführt werden. Die Fristen betragen
 
-1. fünf Jahre bei a)Rügen,b)Belehrungen,c)Geldbußen nach § 68 Absatz 1 Satz 2 Nummer 2 bis zu zehntausend Euro,d)Feststellungen nach § 68 Absatz 1 Satz 2 Nummer 7,e)Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer Maßnahme nach § 68 Absatz 1 Satz 2 geführt haben,f)Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe; Rügen, Belehrungen, Geldbußen nach § 68 Absatz 1 Satz 2 Nummer 2 bis zu zehntausend Euro, Feststellungen nach § 68 Absatz 1 Satz 2 Nummer 7, Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer Maßnahme nach § 68 Absatz 1 Satz 2 geführt haben, Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
+1. fünf Jahre bei
+
+a) Rügen,
+
+b) Belehrungen,
+
+c) Geldbußen nach § 68 Absatz 1 Satz 2 Nummer 2 bis zu zehntausend Euro,
+
+d) Feststellungen nach § 68 Absatz 1 Satz 2 Nummer 7,
+
+e) Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer Maßnahme nach § 68 Absatz 1 Satz 2 geführt haben,
+
+f) Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
 
 2. zehn Jahre bei Geldbußen nach § 68 Absatz 1 Satz 2 Nummer 2 über zehntausend Euro und Verboten nach § 68 Absatz 1 Satz 2 Nummer 3 und 4;
 
 3. 20 Jahre bei Berufsverboten nach § 68 Absatz 1 Satz 2 Nummer 5 und bei einer Ausschließung aus dem Beruf, nach der eine Wiederbestellung erfolgt ist.
+
+Für Maßnahmen, die in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe getroffen wurden und bei denen das zugrundeliegende Verhalten zugleich die Berufspflichten nach diesem Gesetz verletzt hat, gelten die für die Tilgung der jeweiligen Maßnahmen geltenden Fristen entsprechend.
 
 (2) Die Frist beginnt mit dem Tag, an dem die Maßnahme oder Entscheidung unanfechtbar geworden ist. Im Fall der Wiederbestellung nach einer Ausschließung beginnt die Frist mit der Wiederbestellung. Nach Fristablauf kann die Entfernung und Vernichtung nach Absatz 1 Satz 2 bis zum Ende des Kalenderjahres aufgeschoben werden.
 
@@ -1943,6 +2158,8 @@ Soweit es für die Entscheidung über die Bestellung als Wirtschaftsprüfer der 
 3. Bescheinigungen über die körperliche oder geistige Gesundheit,
 
 4. Führungszeugnissen
+
+des Herkunftsmitgliedstaats bedarf, genügt eine Bescheinigung oder Urkunde im Sinne des Artikels 50 Absatz 1 in Verbindung mit Anhang VII Nummer 1 Buchstabe d und e der Richtlinie 2005/36/EG.
 
 ## Zehnter Teil: Straf- und Bußgeldvorschriften
 
@@ -2062,7 +2279,11 @@ Entsprechendes gilt für Drittstaatsprüfer, wenn die Voraussetzungen entspreche
 
 (2) Die §§ 14, 48, 54, 131 Abs. 4 treten am Tage der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 57 Absatz 3a Satz 1 und § 57c Absatz 1 Satz 4)
+### Anlage 1 — (zu § 57 Absatz 3a Satz 1 und § 57c Absatz 1 Satz 4) Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen
+
+(Fundstelle: BGBl. 2024 I Nr. 12, S. 9 – 11)
+
+I. Begriffsbestimmungen
 
 Im Rahmen dieser Anlage bezeichnen die Begriffe
 
@@ -2074,14 +2295,193 @@ Im Rahmen dieser Anlage bezeichnen die Begriffe
 
 4. „vorbehaltene Tätigkeit“ eine Form der Reglementierung eines Berufs, bei der der Zugang zu einer beruflichen Tätigkeit oder einer Gruppe von beruflichen Tätigkeiten auf Grund von Rechts- oder Verwaltungsvorschriften unmittelbar oder mittelbar Angehörigen eines reglementierten Berufs vorbehalten wird, die eine bestimmte Berufsqualifikation besitzen, und zwar auch dann, wenn diese Tätigkeit mit anderen reglementierten Berufen geteilt wird.
 
+II. Zu prüfende Kriterien
+
 Eine Vorschrift im Sinne des § 57 Absatz 3 Satz 3
 
 1. darf weder eine direkte noch eine indirekte Diskriminierung auf Grund der Staatsangehörigkeit oder des Wohnsitzes darstellen;
 
-2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht a)die öffentliche Sicherheit und Ordnung,b)die öffentliche Gesundheit,c)die geordnete Rechtspflege,d)der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,e)der Schutz der Arbeitnehmer,f)die Lauterkeit des Handelsverkehrs,g)die Betrugsbekämpfung,h)die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,i)der Schutz des geistigen Eigentums,j)der Umweltschutz,k)die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme undl)die Kulturpolitik einschließlich des Schutzes des Kulturerbes; die öffentliche Sicherheit und Ordnung, die öffentliche Gesundheit, die geordnete Rechtspflege, der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger, der Schutz der Arbeitnehmer, die Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung, die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht, der Schutz des geistigen Eigentums, der Umweltschutz, die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht
 
-3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen a)die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;b)die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;c)die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;d)die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;e)die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;f)die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;g)die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;h)die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung;i)die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte; die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen; die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden; die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz; die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher; die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen; die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten; die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung; Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung; Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht; Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren; quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen; Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen; geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen; Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken; Unvereinbarkeitsregeln; Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht; Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind; Festlegungen zu Mindest- oder Höchstpreisen; Anforderungen an die Werbung; die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation; der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung; die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen; die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden; der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen; die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+a) die öffentliche Sicherheit und Ordnung,
 
-4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem a)automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;b)vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;c)Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden. automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen; Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+b) die öffentliche Gesundheit,
 
-### Anlage 2 — (zu § 122 Satz 1)
+c) die geordnete Rechtspflege,
+
+d) der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,
+
+e) der Schutz der Arbeitnehmer,
+
+f) die Lauterkeit des Handelsverkehrs,
+
+g) die Betrugsbekämpfung,
+
+h) die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,
+
+i) der Schutz des geistigen Eigentums,
+
+j) der Umweltschutz,
+
+k) die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und
+
+l) die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+
+3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen
+
+a) die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;
+
+b) die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;
+
+c) die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;
+
+d) die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;
+
+e) die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;
+
+f) die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;
+
+g) die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;
+
+h) die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen:
+
+aa) Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+bb) Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+
+cc) Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;
+
+dd) Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;
+
+ee) quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;
+
+ff) Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+
+gg) geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;
+
+hh) Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;
+
+ii) Unvereinbarkeitsregeln;
+
+jj) Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+
+kk) Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;
+
+ll) Festlegungen zu Mindest- oder Höchstpreisen;
+
+mm) Anforderungen an die Werbung;
+
+i) die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind:
+
+aa) der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;
+
+bb) der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;
+
+cc) die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;
+
+dd) die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;
+
+ee) der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;
+
+ff) die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+
+4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem
+
+a) automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+b) vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;
+
+c) Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+
+### Anlage 2 — (zu § 122 Satz 1) Gebührenverzeichnis
+
+(Fundstelle: BGBl. I 2016, 546 - 548 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Gliederung
+
+Abschnitt 1 Verfahren vor dem Landgericht
+
+| Unterabschnitt 1 | Verfahren über Anträge auf berufsgerichtliche Entscheidung |
+| --- | --- |
+| Unterabschnitt 2 | Verfahren über Anträge auf Entscheidung des Gerichts |
+
+Abschnitt 2 Verfahren vor dem Oberlandesgericht
+
+| Unterabschnitt 1 | Berufung |
+| --- | --- |
+| Unterabschnitt 2 | Beschwerde |
+
+Abschnitt 3 Verfahren vor dem Bundesgerichtshof
+
+| Unterabschnitt 1 | Revision |
+| --- | --- |
+| Unterabschnitt 2 | Beschwerde |
+
+Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör
+
+Abschnitt 5 Verfahren über den Antrag auf Aufhebung eines vorläufigen Tätigkeits- oder Berufsverbots nach § 120 WPO
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 110 bis 114 |  |
+| --- | --- | --- | --- |
+| Vorbemerkung: |  |  |  |
+| (1) In Verfahren über Anträge auf berufsgerichtliche Entscheidung werden, soweit nichts anderes bestimmt ist, Gebühren nur erhoben, soweit auf Zurückweisung des Antrags auf berufsgerichtliche Entscheidung oder auf Verhängung einer oder mehrerer der in § 68 Abs. 1 und § 68a WPO genannten Maßnahmen entschieden wird. Die Gebühren bemessen sich nach der rechtskräftig verhängten Maßnahme, die Gegenstand der Entscheidung im Sinne des Satzes 1 ist. Maßgeblich ist die Maßnahme, für die die höchste Gebühr bestimmt ist. |  |  |  |
+| (2) Im Rechtsmittelverfahren ist Absatz 1 entsprechend anzuwenden. |  |  |  |
+| (3) Wird ein Antrag auf berufsgerichtliche Entscheidung, ein Antrag auf Entscheidung des Gerichts oder ein Rechtsmittel nur teilweise verworfen oder zurückgewiesen, so hat das Gericht die Gebühr zu ermäßigen, soweit es unbillig wäre, den Berufsangehörigen damit zu belasten. |  |  |  |
+| (4) Im Verfahren nach Wiederaufnahme werden die gleichen Gebühren wie für das wiederaufgenommene Verfahren erhoben. Wird jedoch nach Anordnung der Wiederaufnahme des Verfahrens das frühere Urteil aufgehoben, gilt für die Gebührenerhebung jeder Rechtszug des neuen Verfahrens mit dem jeweiligen Rechtszug des früheren Verfahrens zusammen als ein Rechtszug. Gebühren werden auch für Rechtszüge erhoben, die nur im früheren Verfahren stattgefunden haben. |  |  |  |
+| Abschnitt 1 |  |  |  |
+| Verfahren vor dem Landgericht |  |  |  |
+| Unterabschnitt 1 |  |  |  |
+| Verfahren über Anträge auf berufsgerichtliche Entscheidung |  |  |  |
+|  | Verfahren mit Urteil bei |  |  |
+| 110 | – | Erteilung einer Rüge nach § 68 Abs. 1 Satz 2 Nr. 1 oder einer Feststellung nach § 68 Abs. 1 Satz 2 Nr. 7 WPO jeweils .......... | 160,00 € |
+| 111 | – | Verhängung einer Geldbuße nach § 68 Abs. 1 Satz 2 Nr. 2 WPO .......... | 240,00 € |
+| 112 | – | Verhängung eines Tätigkeitsverbots nach § 68 Abs. 1 Satz 2 Nr. 3 oder Nr. 4 oder eines Berufsverbots nach § 68 Abs. 1 Satz 2 Nr. 5 WPO jeweils .......... | 360,00 € |
+| 113 | – | Ausschließung aus dem Beruf nach § 68 Abs. 1 Satz 2 Nr. 6 WPO .......... | 480,00 € |
+| 114 | – | Erlass einer Untersagungsverfügung nach § 68a WPO .......... | 60,00 € |
+| 115 | Zurückweisung des Antrags auf berufsgerichtliche Entscheidung durch Beschluss nach § 86 Abs. 1 WPO .......... | 0,5 |  |
+| 116 | Zurücknahme des Antrags auf berufsgerichtliche Entscheidung vor Beginn der Hauptverhandlung .......... | 0,25 |  |
+|  | Die Gebühr bemisst sich nach der Maßnahme, die Gegenstand des Verfahrens war. Maßgeblich ist die Maßnahme, für die die höchste Gebühr bestimmt ist. |  |  |
+| 117 | Zurücknahme des Antrags auf berufsgerichtliche Entscheidung nach Beginn der Hauptverhandlung .......... | 0,5 |  |
+|  | Die Gebühr bemisst sich nach der Maßnahme, die Gegenstand des Verfahrens war. Maßgeblich ist die Maßnahme, für die die höchste Gebühr bestimmt ist. |  |  |
+| 118 | Verfahren mit Beschluss nach § 87 Satz 1 WPO bei Verhängung einer Geldbuße nach § 68 Abs. 1 Satz 2 Nr. 2 WPO .......... | 120,00 € |  |
+| Unterabschnitt 2 |  |  |  |
+| Verfahren über Anträge auf Entscheidung des Gerichts |  |  |  |
+| Vorbemerkung 1.2: |  |  |  |
+| (1) Die Gebühren entstehen für jedes Verfahren gesondert. |  |  |  |
+| (2) Ist in den Fällen der Nummern 120 und 123 das Zwangs- oder Ordnungsgeld geringer als die Gebühr, so ermäßigt sich die Gebühr auf die Höhe des Zwangs- oder Ordnungsgeldes. |  |  |  |
+| 120 | Verfahren über einen Antrag auf Entscheidung des Gerichts über die Androhung oder die Festsetzung eines Zwangsgeldes nach § 62a Abs. 3 Satz 1 WPO: Der Antrag wird verworfen oder zurückgewiesen .......... | 160,00 € |  |
+| 121 | Verfahren über einen Antrag auf Entscheidung des Gerichts über eine vorläufige Untersagungsverfügung nach § 68b Satz 4 i. V. m. § 62a Abs. 3 Satz 1 WPO: Der Antrag wird verworfen oder zurückgewiesen .......... | 100,00 € |  |
+| 122 | Verfahren über einen Antrag auf Entscheidung des Gerichts über die Verhängung eines Ordnungsgeldes nach § 68c Abs. 2 i. V. m. § 62a Abs. 3 Satz 1 WPO: Der Antrag wird verworfen oder zurückgewiesen .......... | 360,00 € |  |
+| 123 | Verfahren über einen Antrag auf Entscheidung des Gerichts über die Notwendigkeit der Zuziehung eines Bevollmächtigten nach § 68 Abs. 6 Satz 4 WPO: Der Antrag wird verworfen oder zurückgewiesen .......... | 100,00 € |  |
+| Abschnitt 2 |  |  |  |
+| Verfahren vor dem Oberlandesgericht |  |  |  |
+| Unterabschnitt 1 |  |  |  |
+| Berufung |  |  |  |
+| 210 | Berufungsverfahren mit Urteil .......... | 1,5 |  |
+| 211 | Erledigung des Berufungsverfahrens ohne Urteil .......... | 0,5 |  |
+|  | Die Gebühr bemisst sich nach der Maßnahme, die Gegenstand des Verfahrens war. Maßgeblich ist die Maßnahme, für die die höchste Gebühr bestimmt ist. Die Gebühr entfällt bei Zurücknahme der Berufung vor Ablauf der Begründungsfrist. |  |  |
+| Unterabschnitt 2 |  |  |  |
+| Beschwerde |  |  |  |
+| 220 | Verfahren über eine Beschwerde gegen die Verwerfung eines Antrags auf berufsgerichtliche Entscheidung (§ 86 Abs. 1 WPO): Die Beschwerde wird verworfen oder zurückgewiesen | 1,0 |  |
+| 221 | Verfahren über eine Beschwerde gegen den Beschluss, durch den ein vorläufiges Tätigkeits- oder Berufsverbot verhängt wurde, nach § 118 Abs. 1 WPO: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 250,00 € |  |
+| 222 | Verfahren über sonstige Beschwerden im berufsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 50,00 € |  |
+|  | Von dem Berufsangehörigen wird eine Gebühr nur erhoben, wenn gegen ihn rechtskräftig eine der in § 68 Abs. 1 und § 68a WPO genannten Maßnahmen verhängt worden ist. |  |  |
+| Abschnitt 3 |  |  |  |
+| Verfahren vor dem Bundesgerichtshof |  |  |  |
+| Unterabschnitt 1 |  |  |  |
+| Revision |  |  |  |
+| 310 | Revisionsverfahren mit Urteil oder mit Beschluss nach § 127 WPO i. V. m. § 349 Abs. 2 oder Abs. 4 StPO .......... | 2,0 |  |
+| 311 | Erledigung des Revisionsverfahrens ohne Urteil und ohne Beschluss nach § 127 WPO i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 1,0 |  |
+|  | Die Gebühr bemisst sich nach der Maßnahme, die Gegenstand des Verfahrens war. Maßgeblich ist die Maßnahme, für die die höchste Gebühr bestimmt ist. Die Gebühr entfällt, wenn die Revision vor Ablauf der Begründungsfrist zurückgenommen wird. |  |  |
+| Unterabschnitt 2 |  |  |  |
+| Beschwerde |  |  |  |
+| 320 | Verfahren über die Beschwerde gegen die Nichtzulassung der Revision nach § 107 Abs. 3 Satz 1 WPO: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 1,0 |  |
+| 321 | Verfahren über eine Beschwerde gegen den Beschluss, durch den ein vorläufiges Tätigkeits- oder Berufsverbot verhängt wurde, nach § 118 Abs. 1 WPO: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 300,00 € |  |
+| 322 | Verfahren über sonstige Beschwerden im berufsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 50,00 € |  |
+|  | Von dem Berufsangehörigen wird eine Gebühr nur erhoben, wenn gegen ihn rechtskräftig eine der in § 68 Abs. 1 und § 68a WPO genannten Maßnahmen verhängt worden ist. |  |  |
+| Abschnitt 4 |  |  |  |
+| Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |  |
+| 400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen .......... | 50,00 € |  |
+| Abschnitt 5 |  |  |  |
+| Verfahren über den Antrag auf Aufhebung eines vorläufigen Tätigkeits- oder Berufsverbots nach § 120 WPO |  |  |  |
+| 500 | Verfahren über den Antrag auf Aufhebung eines vorläufigen Tätigkeits- oder Berufsverbots nach § 120 Abs. 3 Satz 1 WPO: Der Antrag wird in vollem Umfang verworfen oder zurückgewiesen .......... | 50,00 € |  |

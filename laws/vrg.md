@@ -10,11 +10,17 @@
 
 (1) Die Bundesanstalt für Arbeit (Bundesanstalt) gewährt Arbeitgebern Zuschüsse zu den Aufwendungen für Vorruhestandsleistungen an Arbeitnehmer, die das 58. Lebensjahr vollendet und ihre Erwerbstätigkeit beendet haben.
 
+(2) Die Zahlung des Zuschusses beginnt nach Maßgabe des Absatzes 1 im Jahr 1984 für Arbeitnehmer, die vor dem Jahr 1927 geboren sind, im Jahr 1985 für Arbeitnehmer, die vor dem Jahr 1928 geboren sind, im Jahr 1986 für Arbeitnehmer, die vor dem Jahr 1929 geboren sind, im Jahr 1987 für Arbeitnehmer, die vor dem Jahr 1930 geboren sind, im Jahr 1988 für Arbeitnehmer, die vor dem Jahr 1931 geboren sind.
+
 ### § 2 — Anspruchsvoraussetzungen
 
 (1) Der Anspruch auf den Zuschuß setzt voraus, daß
 
-1. der Arbeitgeber auf Grund eines Tarifvertrags, einer Regelung der Kirchen und der öffentlich-rechtlichen Religionsgesellschaften oder einer Vereinbarung mit dem Arbeitnehmera)dem ausgeschiedenen Arbeitnehmer Vorruhestandsgeld in Höhe von mindestens 65 vom Hundert des Bruttoarbeitsentgelts im Sinne des § 3 Abs. 2 gezahlt hat und b)Vorruhestandsgeld bis zum Ablauf des Kalendermonats zu zahlen hat, in dem der ausgeschiedene Arbeitnehmer das 65. Lebensjahr vollendet, längstens bis zum Ablauf des Kalendermonats vor dem Monat, von dem ab der ausgeschiedene Arbeitnehmer Altersruhegeld vor Vollendung des 65. Lebensjahres, Knappschaftsausgleichsleistung oder ähnliche Bezüge öffentlich-rechtlicher Art beanspruchen kann, dem ausgeschiedenen Arbeitnehmer Vorruhestandsgeld in Höhe von mindestens 65 vom Hundert des Bruttoarbeitsentgelts im Sinne des § 3 Abs. 2 gezahlt hat und Vorruhestandsgeld bis zum Ablauf des Kalendermonats zu zahlen hat, in dem der ausgeschiedene Arbeitnehmer das 65. Lebensjahr vollendet, längstens bis zum Ablauf des Kalendermonats vor dem Monat, von dem ab der ausgeschiedene Arbeitnehmer Altersruhegeld vor Vollendung des 65. Lebensjahres, Knappschaftsausgleichsleistung oder ähnliche Bezüge öffentlich-rechtlicher Art beanspruchen kann,
+1. der Arbeitgeber auf Grund eines Tarifvertrags, einer Regelung der Kirchen und der öffentlich-rechtlichen Religionsgesellschaften oder einer Vereinbarung mit dem Arbeitnehmer
+
+a) dem ausgeschiedenen Arbeitnehmer Vorruhestandsgeld in Höhe von mindestens 65 vom Hundert des Bruttoarbeitsentgelts im Sinne des § 3 Abs. 2 gezahlt hat und
+
+b) Vorruhestandsgeld bis zum Ablauf des Kalendermonats zu zahlen hat, in dem der ausgeschiedene Arbeitnehmer das 65. Lebensjahr vollendet, längstens bis zum Ablauf des Kalendermonats vor dem Monat, von dem ab der ausgeschiedene Arbeitnehmer Altersruhegeld vor Vollendung des 65. Lebensjahres, Knappschaftsausgleichsleistung oder ähnliche Bezüge öffentlich-rechtlicher Art beanspruchen kann,
 
 2. der ausgeschiedene Arbeitnehmer innerhalb der letzten fünf Jahre vor Beendigung des Beschäftigungsverhältnisses mindestens 1.080 Kalendertage in einer die Beitragspflicht begründenden Beschäftigung im Sinne des § 168 des Arbeitsförderungsgesetzes gestanden hat. Zeiten des Bezuges von Arbeitslosengeld sowie Zeiten im Sinne des § 107 Nr. 2 bis 6 des Arbeitsförderungsgesetzes in der bis zum 31. Dezember 1989 geltenden Fassung stehen diesen Beschäftigungszeiten gleich,
 
@@ -22,7 +28,15 @@
 
 4. die freie Entscheidung des Arbeitgebers bei einer über 5 vom Hundert der Arbeitnehmer des Betriebes hinausgehenden Inanspruchnahme sichergestellt ist oder eine Ausgleichskasse der Arbeitgeber oder eine gemeinsame Einrichtung besteht, wobei beide Voraussetzungen in Tarifverträgen verbunden werden können; für die Berechnung der Zahl der Arbeitnehmer ist der Durchschnitt der letzten zwölf Kalendermonate vor dem Ausscheiden des Arbeitnehmers maßgebend; dabei werden Auszubildende und Schwerbehinderte nicht mitgezählt,
 
-5. der Arbeitgeber aus Anlaß der Beendigung des Arbeitsverhältnissesa)einen beim Arbeitsamt arbeitslos gemeldeten Arbeitnehmer oder b)einen Jugendlichen oder sonstigen Arbeitnehmer, für den nach Abschluß der Ausbildung kein Arbeitsplatz vorhanden ist, einen beim Arbeitsamt arbeitslos gemeldeten Arbeitnehmer oder einen Jugendlichen oder sonstigen Arbeitnehmer, für den nach Abschluß der Ausbildung kein Arbeitsplatz vorhanden ist, auf dem freigemachten oder auf einem infolge des Ausscheidens durch Umsetzung freigewordenen Arbeitsplatz beschäftigt oderc)einen Auszubildenden beschäftigt, sofern der Arbeitgeber in der Regel ausschließlich der Auszubildenden und Schwerbehinderten nicht mehr als zwanzig Arbeitnehmer beschäftigt. § 3 Abs. Satz 2 bis 4 des Aufwendungsausgleichsgesetzes gilt entsprechend mit der Maßgabe, daß das letzte Kalenderjahr vor Beginn des Ausbildungsverhältnisses maßgebend ist. einen Auszubildenden beschäftigt, sofern der Arbeitgeber in der Regel ausschließlich der Auszubildenden und Schwerbehinderten nicht mehr als zwanzig Arbeitnehmer beschäftigt. § 3 Abs. Satz 2 bis 4 des Aufwendungsausgleichsgesetzes gilt entsprechend mit der Maßgabe, daß das letzte Kalenderjahr vor Beginn des Ausbildungsverhältnisses maßgebend ist.
+5. der Arbeitgeber aus Anlaß der Beendigung des Arbeitsverhältnisses
+
+a) einen beim Arbeitsamt arbeitslos gemeldeten Arbeitnehmer oder
+
+b) einen Jugendlichen oder sonstigen Arbeitnehmer, für den nach Abschluß der Ausbildung kein Arbeitsplatz vorhanden ist,
+
+auf dem freigemachten oder auf einem infolge des Ausscheidens durch Umsetzung freigewordenen Arbeitsplatz beschäftigt oder
+
+c) einen Auszubildenden beschäftigt, sofern der Arbeitgeber in der Regel ausschließlich der Auszubildenden und Schwerbehinderten nicht mehr als zwanzig Arbeitnehmer beschäftigt. § 3 Abs. Satz 2 bis 4 des Aufwendungsausgleichsgesetzes gilt entsprechend mit der Maßgabe, daß das letzte Kalenderjahr vor Beginn des Ausbildungsverhältnisses maßgebend ist.
 
 (2) Den in Absatz 1 Nr. 1 Buchstabe b genannten Leistungen stehen vergleichbare Leistungen einer Versicherungs- oder Versorgungseinrichtung oder eines Versicherungsunternehmens gleich, wenn der ausgeschiedene Arbeitnehmer in der vorhergehenden Beschäftigung (Absatz 1 Nr. 2) von der Versicherungspflicht in der Rentenversicherung befreit war.
 
@@ -98,14 +112,15 @@ Der Zuschuß zu den Aufwendungen des Arbeitgebers erhöht sich jeweils nach Abla
 
 3. der Arbeitgeber mit seinen Gläubigern zur Abwendung eines Insolvenzverfahrens einen außergerichtlichen Vergleich schließt und die Bundesanstalt dem Vergleich zustimmt.
 
+Vorruhestandsgeld nach Satz 1 ist auch zu gewähren, soweit die Durchsetzung des Anspruchs gegen den Arbeitgeber für den Arbeitnehmer unzumutbar ist. Die Durchsetzung des Anspruchs ist insbesondere dann unzumutbar, wenn der Arbeitgeber die Zahlung des Vorruhestandsgeldes wegen wirtschaftlicher Notlage eingestellt hat.
+
 (2) Die Leistung nach Absatz 1 wird in Höhe des Vorruhestandsgeldes nach § 3 Abs. 1 Nr. 1 gewährt. § 4 gilt entsprechend.
 
 (3) Der Anspruch des Arbeitnehmers auf Vorruhestandsgeld gegen den Arbeitgeber geht auf die Bundesanstalt über, soweit diese nach Absatz 1 Vorruhestandsgeld zu leisten hat. Der Arbeitgeber hat der Bundesanstalt die Beiträge zur gesetzlichen Kranken- und Rentenversicherung zu erstatten, die sie nach Absatz 1 getragen hat.
 
 (4) Die §§ 141k und 141l des Arbeitsförderungsgesetzes gelten entsprechend.
 
-### § 10 — Mitwirkungspflichten des Arbeitnehmers, Erstattungspflicht
-des Arbeitnehmers
+### § 10 — Mitwirkungspflichten des Arbeitnehmers, Erstattungspflicht des Arbeitnehmers
 
 (1) Der Arbeitnehmer hat Änderungen der ihn betreffenden Verhältnisse, die für den Zuschuß erheblich sind, dem Arbeitgeber unverzüglich mitzuteilen.
 

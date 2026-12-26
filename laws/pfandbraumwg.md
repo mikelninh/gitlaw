@@ -1,5 +1,4 @@
-# Gesetz über die Umwandlung der Deutschen Pfandbriefanstalt in eine
-Aktiengesellschaft
+# Gesetz über die Umwandlung der Deutschen Pfandbriefanstalt in eine Aktiengesellschaft
 
 **Abkürzung:** PfandBrAUmwG
 **Ausfertigungsdatum:** 1988-12-20

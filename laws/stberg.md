@@ -2,7 +2,8 @@
 
 **Abkürzung:** StBerG
 **Ausfertigungsdatum:** 1961-08-16
-**Stand:** Neugefasst durch Bek. v. 4.11.1975 I 2735;
+**Stand:** zuletzt geändert durch Art. 1 G v. 29.6.2026 I Nr. 197
+**Hinweis:** Neugefasst durch Bek. v. 4.11.1975 I 2735;
 
 ---
 
@@ -40,9 +41,17 @@
 
 ### § 2 — Geschäftsmäßige Hilfeleistung
 
-(1) Die Hilfeleistung in Steuersachen darf geschäftsmäßig nur von Personen und Vereinigungen ausgeübt werden, die hierzu befugt sind. Dies gilt ohne Unterschied für hauptberufliche, nebenberufliche, entgeltliche oder unentgeltliche Tätigkeiten und dient dem Schutz der Rechtssuchenden, des Rechtsverkehrs und der Rechtsordnung vor unqualifizierter Hilfeleistung in Steuersachen.
+(1) Die Hilfeleistung in Steuersachen darf geschäftsmäßig nur von Personen und Vereinigungen ausgeübt werden, die hierzu befugt sind. Dies gilt ohne Unterschied für hauptberufliche, nebenberufliche, entgeltliche oder unentgeltliche Tätigkeiten und dient dem Schutz der Rechtsuchenden, des Rechtsverkehrs und der Rechtsordnung vor unqualifizierter Hilfeleistung in Steuersachen.
 
-(2) Geschäftsmäßige Hilfeleistung in Steuersachen ist jede Tätigkeit in fremden Angelegenheiten im Anwendungsbereich dieses Gesetzes, sobald sie eine rechtliche Prüfung des Einzelfalls erfordert.
+(2) Hilfeleistung in Steuersachen ist jede Tätigkeit in fremden Angelegenheiten im Anwendungsbereich dieses Gesetzes, sobald sie eine rechtliche Prüfung des Einzelfalls erfordert.
+
+(3) Nicht als Hilfeleistung in Steuersachen gelten
+
+1. die Erstattung wissenschaftlicher Gutachten und
+
+2. die Durchführung mechanischer Arbeitsgänge bei der Führung von Büchern und Aufzeichnungen, die für die Besteuerung von Bedeutung sind.
+
+Satz 1 Nummer 2 gilt nicht für das Kontieren von Belegen und das Erteilen von Buchungsanweisungen.
 
 ### § 3 — Befugnis zu unbeschränkter Hilfeleistung in Steuersachen
 
@@ -55,6 +64,8 @@ Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind befugt:
 3. Gesellschaften nach § 44b Absatz 1 der Wirtschaftsprüferordnung, deren Gesellschafter oder Partner ausschließlich Wirtschaftsprüfer oder vereidigte Buchprüfer sind, sowie Wirtschaftsprüfungsgesellschaften und Buchprüfungsgesellschaften.
 
 4. (weggefallen)
+
+Gesellschaften nach Satz 1 Nummer 2 und 3 handeln durch ihre Gesellschafter und Vertreter, in deren Person die für die Erbringung der geschäftsmäßigen Hilfeleistung in Steuersachen gesetzlich vorgeschriebenen Voraussetzungen im Einzelfall vorliegen müssen.
 
 ### § 3a — Befugnis zu vorübergehender und gelegentlicher Hilfeleistung in Steuersachen
 
@@ -102,6 +113,26 @@ Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind befugt:
 
 20. Irland die Steuerberaterkammer Westfalen-Lippe.
 
+Die Meldung der Person muss enthalten:
+
+1. den Familiennamen und die Vornamen, den Namen oder die Firma einschließlich der gesetzlichen Vertreter,
+
+2. das Geburts- oder Gründungsjahr,
+
+3. die Geschäftsanschrift einschließlich der Anschriften aller Zweigstellen,
+
+4. die Berufsbezeichnung, unter der die Tätigkeit im Inland zu erbringen ist,
+
+5. eine Bescheinigung darüber, dass die Person in einem Mitgliedstaat der Europäischen Union, in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz rechtmäßig zur geschäftsmäßigen Hilfeleistung in Steuersachen niedergelassen ist und dass ihr die Ausübung dieser Tätigkeit zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist,
+
+6. einen Nachweis über die Berufsqualifikation,
+
+7. einen Nachweis darüber, dass die Person den Beruf in einem oder in mehreren Mitgliedstaaten oder Vertragsstaaten oder der Schweiz während der vorhergehenden zehn Jahre mindestens ein Jahr lang ausgeübt hat, wenn weder der Beruf noch die Ausbildung zu diesem Beruf im Staat der Niederlassung reglementiert ist,
+
+8. eine Information über Einzelheiten zur Berufshaftpflichtversicherung oder eines anderen individuellen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht.
+
+Die Meldung ist jährlich zu wiederholen, wenn die Person nach Ablauf eines Kalenderjahres erneut nach Absatz 1 geschäftsmäßig Hilfeleistung in Steuersachen im Inland erbringen will. In diesem Fall sind die Bescheinigung nach Satz 3 Nr. 5 und die Information nach Satz 3 Nr. 8 erneut vorzulegen. Die Meldung berechtigt die Person zur geschäftsmäßigen Hilfeleistung in Steuersachen nach Absatz 1 im gesamten Hoheitsgebiet der Bundesrepublik Deutschland. § 74a gilt entsprechend.
+
 (3) Sobald die Meldung nach Absatz 2 vollständig vorliegt, veranlasst die zuständige Stelle eine vorübergehende Eintragung der Angaben nach Absatz 2 Satz 3 Nr. 1 bis 4 im Berufsregister oder ihre Verlängerung um ein Jahr. Die jeweilige Eintragung erfolgt unter Angabe der zuständigen Stelle und des Datums der Eintragung. Das Verfahren ist kostenfrei.
 
 (4) Registrierte Personen nach Absatz 3 oder ihre Rechtsnachfolger müssen der zuständigen Stelle alle Änderungen der Angaben nach Absatz 2 Satz 3 Nr. 1 bis 4 unverzüglich schriftlich oder elektronisch mitteilen.
@@ -116,7 +147,9 @@ Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind befugt:
 
 3. sie wiederholt eine unrichtige Berufsbezeichnung führt oder
 
-4. sie die Befugnis zu vorübergehender und gelegentlicher geschäftsmäßigen Hilfeleistung in Steuersachen überschreitet.
+4. sie die Befugnis zur vorübergehenden und gelegentlichen geschäftsmäßigen Hilfeleistung in Steuersachen überschreitet.
+
+Die vorübergehende Eintragung im Berufsregister gemäß Absatz 3 Satz 1 wird gelöscht, wenn die Untersagungsverfügung nach Satz 1 unanfechtbar geworden ist. Über die Löschung aus dem Berufsregister wegen des Überschreitens der Befugnis zur vorübergehenden und gelegentlichen geschäftsmäßigen Hilfeleistung in Steuersachen sind diejenigen Finanzbehörden zu unterrichten, die eine Mitteilung nach § 5 Absatz 5 erstattet haben.
 
 (7) Die zuständigen Stellen arbeiten mit den zuständigen Stellen in den anderen Mitgliedstaaten der Europäischen Union, in den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und in der Schweiz zusammen und übermitteln auf Anfrage:
 
@@ -125,6 +158,8 @@ Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind befugt:
 2. Informationen darüber, dass keine berufsbezogenen disziplinarischen oder strafrechtlichen Sanktionen vorliegen;
 
 3. Informationen, die im Falle von Beschwerden eines Dienstleistungsempfängers gegen einen Dienstleister für ein ordnungsgemäßes Beschwerdeverfahren erforderlich sind.
+
+Die zuständigen Stellen können bei berechtigten Zweifeln an der Rechtmäßigkeit der Niederlassung des Dienstleisters in einem anderen Staat, an seiner guten Führung oder daran, dass keine berufsbezogenen disziplinarischen oder strafrechtlichen Sanktionen vorliegen, alle aus ihrer Sicht zur Beurteilung des Sachverhalts erforderlichen Informationen bei den zuständigen Stellen des anderen Staates anfordern. § 30 der Abgabenordnung steht den Sätzen 1 und 2 nicht entgegen.
 
 ### § 3b — Verzeichnis der nach § 3a zur vorübergehenden und gelegentlichen Hilfeleistung in Steuersachen befugten Personen
 
@@ -149,6 +184,8 @@ Die §§ 3a und 3b gelten entsprechend für juristische Personen und Vereinigung
 2. die Unterschiede zwischen der Tätigkeit des Antragstellers und der Tätigkeit eines Steuerberaters oder Steuerbevollmächtigten im Sinne des § 3 so groß sind, dass deren Ausgleich der Anforderung gleichkäme, die Befähigung für den Beruf des Steuerberaters nach § 37 zu erwerben und
 
 3. die Tätigkeit des Antragstellers sich von den anderen Tätigkeiten, die von einem Steuerberater oder Steuerbevollmächtigten im Sinne des § 3 zu erbringen sind, objektiv trennen lässt.
+
+Für die Prüfung der Trennbarkeit der Tätigkeiten nach Satz 1 Nummer 3 berücksichtigt die zuständige Stelle, ob die Tätigkeit im Herkunftsmitgliedstaat eigenständig ausgeübt werden kann.
 
 (2) Der partielle Zugang ist bei der zuständigen Stelle zu beantragen. Die zuständige Stelle bestimmt sich nach Maßgabe des § 3a Absatz 2 Satz 2. Im Einvernehmen mit dieser, kann eine andere Steuerberaterkammer über die Gewährung des partiellen Zugangs entscheiden. Das Einvernehmen ist in die Satzungen der beteiligten Steuerberaterkammern aufzunehmen.
 
@@ -179,6 +216,8 @@ Die §§ 3a und 3b gelten entsprechend für juristische Personen und Vereinigung
 2. an der guten Führung des Antragstellers oder
 
 3. daran, dass keine berufsbezogenen disziplinarischen oder strafrechtlichen Sanktionen gegen den Antragsteller vorliegen.
+
+§ 30 der Abgabenordnung steht Satz 1 nicht entgegen.
 
 (3) Der partielle Zugang kann verweigert werden, wenn die Verweigerung
 
@@ -222,87 +261,147 @@ Die zuständige Stelle kann einer partiell zugelassenen Person die weitere Hilfe
 
 5. der Name und die Anschrift der nach § 3d Absatz 2 Satz 2 zuständigen Steuerberaterkammer.
 
-### § 4 — Befugnis zu beschränkter Hilfeleistung in Steuersachen
+### § 4 — Lohnsteuerhilfevereine
 
-Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind ferner befugt:
+(1) Lohnsteuerhilfevereine sind vorbehaltlich des Absatzes 3 befugt, ihren Mitgliedern geschäftsmäßig Hilfe in Steuersachen zu leisten, wenn die Mitglieder Einkünfte erzielen aus
 
-1. Notare im Rahmen ihrer Befugnisse nach der Bundesnotarordnung,
+1. nichtselbständiger Arbeit,
 
-2. Patentanwälte und Patentanwaltsgesellschaften im Rahmen ihrer Befugnisse nach der Patentanwaltsordnung,
+2. wiederkehrenden Bezügen nach § 22 Nummer 1 des Einkommensteuergesetzes,
 
-3. Behörden und Körperschaften des öffentlichen Rechts sowie die überörtlichen Prüfungseinrichtungen für Körperschaften und Anstalten des öffentlichen Rechts im Rahmen ihrer Zuständigkeit,
+3. Unterhaltsleistungen nach § 22 Nummer 1a des Einkommensteuergesetzes oder
 
-4. Verwahrer und Verwalter fremden oder zu treuen Händen oder zu Sicherungszwecken übereigneten Vermögens, soweit sie hinsichtlich dieses Vermögens Hilfe in Steuersachen leisten,
+4. Leistungen nach § 22 Nummer 5 des Einkommensteuergesetzes.
 
-5. Unternehmer, die ein Handelsgewerbe betreiben, soweit sie in unmittelbarem Zusammenhang mit einem Geschäft, das zu ihrem Handelsgewerbe gehört, ihren Kunden Hilfe in Steuersachen leisten,
+(2) Lohnsteuerhilfevereine sind zudem vorbehaltlich des Absatzes 3 zur geschäftsmäßigen Hilfeleistung in Steuersachen befugt, wenn das Mitglied neben den in Absatz 1 genannten Einkunftsarten weitere Einkünfte erzielt und diese im Veranlagungsverfahren zu erklären sind oder auf Grund eines Antrags der steuerpflichtigen Person erklärt werden.
 
-6. genossenschaftliche Prüfungs- und Spitzenverbände und genossenschaftliche Treuhandstellen, soweit sie im Rahmen ihres Aufgabenbereichs den Mitgliedern der Prüfungs- und Spitzenverbände Hilfe in Steuersachen leisten,
+(3) Lohnsteuerhilfevereine sind nicht zur geschäftsmäßigen Hilfeleistung in Steuersachen befugt, wenn das Mitglied Einkünfte aus Land- und Forstwirtschaft, aus Gewerbebetrieb oder aus selbständiger Arbeit erzielt oder umsatzsteuerpflichtige Umsätze ausführt. Satz 1 gilt nicht, wenn die den Einkünften zugrundeliegenden Einnahmen nach § 3 Nummer 12, 26, 26a, 26b oder 72 des Einkommensteuergesetzes in voller Höhe steuerfrei sind.
 
-7. als Berufsvertretung oder auf ähnlicher Grundlage gebildete Vereinigungen, soweit sie im Rahmen ihres Aufgabenbereichs ihren Mitgliedern Hilfe in Steuersachen leisten; § 95 des Bundesvertriebenengesetzes bleibt unberührt,
+(4) Die Befugnis von Lohnsteuerhilfevereinen ist auf die Hilfeleistung bei der Einkommensteuer und ihren Zuschlagsteuern beschränkt. Abweichend davon besteht in den Fällen des Absatzes 1 auch die Befugnis zur Hilfeleistung
 
-8. als Berufsvertretung oder auf ähnlicher Grundlage gebildete Vereine von Land- und Forstwirten, zu deren satzungsmäßiger Aufgabe die Hilfeleistung für land- und forstwirtschaftliche Betriebe im Sinne des Bewertungsgesetzes gehört, soweit sie diese Hilfe durch Personen leisten, die berechtigt sind, die Bezeichnung "Landwirtschaftliche Buchstelle" zu führen, und die Hilfe nicht die Ermittlung der Einkünfte aus selbständiger Arbeit oder aus Gewerbebetrieb betrifft, es sei denn, daß es sich hierbei um Nebeneinkünfte handelt, die üblicherweise bei Landwirten vorkommen,
+1. bei Arbeitgeberaufgaben, die mit Kinderbetreuungskosten im Sinne des § 10 Absatz 1 Nummer 5 des Einkommensteuergesetzes zusammenhängen,
 
-9. a)Speditionsunternehmen, soweit sie Hilfe in Eingangsabgabensachen oder bei der verbrauchsteuerlichen Behandlung von Waren im Warenverkehr mit anderen Mitgliedstaaten der Europäischen Union leisten,b)sonstige gewerbliche Unternehmen, soweit sie im Zusammenhang mit der Zollbehandlung Hilfe in Eingangsabgabensachen leisten,c)die in den Buchstaben a und b genannten Unternehmen, soweit sie für Unternehmer im Sinne des § 22a des Umsatzsteuergesetzes Hilfe in Steuersachen nach § 22b des Umsatzsteuergesetzes leisten und im Geltungsbereich dieses Gesetzes ansässig sind, nicht Kleinunternehmer im Sinne des § 19 des Umsatzsteuergesetzes und nicht von der Fiskalvertretung nach § 22e des Umsatzsteuergesetzes ausgeschlossen sind, Speditionsunternehmen, soweit sie Hilfe in Eingangsabgabensachen oder bei der verbrauchsteuerlichen Behandlung von Waren im Warenverkehr mit anderen Mitgliedstaaten der Europäischen Union leisten, sonstige gewerbliche Unternehmen, soweit sie im Zusammenhang mit der Zollbehandlung Hilfe in Eingangsabgabensachen leisten, die in den Buchstaben a und b genannten Unternehmen, soweit sie für Unternehmer im Sinne des § 22a des Umsatzsteuergesetzes Hilfe in Steuersachen nach § 22b des Umsatzsteuergesetzes leisten und im Geltungsbereich dieses Gesetzes ansässig sind, nicht Kleinunternehmer im Sinne des § 19 des Umsatzsteuergesetzes und nicht von der Fiskalvertretung nach § 22e des Umsatzsteuergesetzes ausgeschlossen sind,
+2. bei Arbeitgeberaufgaben, die mit haushaltsnahen Beschäftigungsverhältnissen im Sinne des § 35a des Einkommensteuergesetzes zusammenhängen,
 
-10. Arbeitgeber, soweit sie für ihre Arbeitnehmer Hilfe bei lohnsteuerlichen Sachverhalten oder bei Sachverhalten des Familienleistungsausgleichs im Sinne des Einkommensteuergesetzes leisten,
+3. beim Familienleistungsausgleich im Sinne des Einkommensteuergesetzes und
 
-11. Lohnsteuerhilfevereine, soweit sie für ihre Mitglieder Hilfe in Steuersachen leisten, wenn diesea)Einkünfte aus nichtselbständiger Arbeit, sonstige Einkünfte aus wiederkehrenden Bezügen (§ 22 Nr. 1 des Einkommensteuergesetzes), Einkünfte aus Unterhaltsleistungen (§ 22 Nr. 1a des Einkommensteuergesetzes) oder Einkünfte aus Leistungen nach § 22 Nr. 5 des Einkommensteuergesetzes erzielen,b)keine Einkünfte aus Land- und Forstwirtschaft, aus Gewerbebetrieb oder aus selbständiger Arbeit erzielen oder umsatzsteuerpflichtige Umsätze ausführen, es sei denn, die den Einkünften zugrunde liegenden Einnahmen sind nach § 3 Nummer 12, 26, 26a, 26b oder 72 des Einkommensteuergesetzes in voller Höhe steuerfrei, undc)Einnahmen aus anderen Einkunftsarten haben, die insgesamt die Höhe von achtzehntausend Euro, im Falle der Zusammenveranlagung von sechsunddreißigtausend Euro, nicht übersteigen und im Veranlagungsverfahren zu erklären sind oder auf Grund eines Antrags des Steuerpflichtigen erklärt werden. An die Stelle der Einnahmen tritt in Fällen des § 20 Absatz 2 des Einkommensteuergesetzes der Gewinn im Sinne des § 20 Absatz 4 des Einkommensteuergesetzes und in den Fällen des § 23 Absatz 1 des Einkommensteuergesetzes der Gewinn im Sinne des § 23 Absatz 3 Satz 1 des Einkommensteuergesetzes; Verluste bleiben unberücksichtigt. Einkünfte aus nichtselbständiger Arbeit, sonstige Einkünfte aus wiederkehrenden Bezügen (§ 22 Nr. 1 des Einkommensteuergesetzes), Einkünfte aus Unterhaltsleistungen (§ 22 Nr. 1a des Einkommensteuergesetzes) oder Einkünfte aus Leistungen nach § 22 Nr. 5 des Einkommensteuergesetzes erzielen, keine Einkünfte aus Land- und Forstwirtschaft, aus Gewerbebetrieb oder aus selbständiger Arbeit erzielen oder umsatzsteuerpflichtige Umsätze ausführen, es sei denn, die den Einkünften zugrunde liegenden Einnahmen sind nach § 3 Nummer 12, 26, 26a, 26b oder 72 des Einkommensteuergesetzes in voller Höhe steuerfrei, und Einnahmen aus anderen Einkunftsarten haben, die insgesamt die Höhe von achtzehntausend Euro, im Falle der Zusammenveranlagung von sechsunddreißigtausend Euro, nicht übersteigen und im Veranlagungsverfahren zu erklären sind oder auf Grund eines Antrags des Steuerpflichtigen erklärt werden. An die Stelle der Einnahmen tritt in Fällen des § 20 Absatz 2 des Einkommensteuergesetzes der Gewinn im Sinne des § 20 Absatz 4 des Einkommensteuergesetzes und in den Fällen des § 23 Absatz 1 des Einkommensteuergesetzes der Gewinn im Sinne des § 23 Absatz 3 Satz 1 des Einkommensteuergesetzes; Verluste bleiben unberücksichtigt. Die Befugnis erstreckt sich nur auf die Hilfeleistung bei der Einkommensteuer und ihren Zuschlagsteuern. Soweit zulässig, berechtigt sie auch zur Hilfeleistung bei der Eigenheimzulage und der Investitionszulage nach den §§ 3 bis 4 des Investitionszulagengesetzes 1999, bei mit Kinderbetreuungskosten im Sinne von § 10 Absatz 1 Nummer 5 des Einkommensteuergesetzes sowie bei mit haushaltsnahen Beschäftigungsverhältnissen im Sinne des § 35a des Einkommensteuergesetzes zusammenhängenden Arbeitgeberaufgaben sowie zur Hilfe bei Sachverhalten des Familienleistungsausgleichs im Sinne des Einkommensteuergesetzes und der sonstigen Zulagen und Prämien, auf die die Vorschriften der Abgabenordnung anzuwenden sind. Mitglieder, die arbeitslos geworden sind, dürfen weiterhin beraten werden.
+4. bei sonstigen Zulagen und Prämien, auf die die Vorschriften der Abgabenordnung anzuwenden sind.
 
-12. Kreditinstitute, soweit sie in Vertretung der Gläubiger von Kapitalerträgen Anträge auf Erstattung von Kapitalertragsteuer nach § 44a Absatz 9 oder § 50c des Einkommensteuergesetzes oder nach § 11 Absatz 1 des Investmentsteuergesetzes stellen,
+### § 4a — Vereine von Land- und Forstwirten
 
-13. öffentlich bestellte versicherungsmathematische Sachverständige, soweit sie in unmittelbarem Zusammenhang mit der Berechnung von Pensionsrückstellungen, versicherungstechnischen Rückstellungen und Zuführungen zu Pensions- und Unterstützungskassen ihren Auftraggebern Hilfe in Steuersachen leisten,
+(1) Zur Berufsvertretung oder zu ähnlichen Zwecken gegründete Vereine von Land- und Forstwirten, zu deren satzungsmäßiger Aufgabe die Hilfeleistung in Steuersachen für land- und forstwirtschaftliche Betriebe im Sinne des Bewertungsgesetzes gehört, sind vorbehaltlich des Absatzes 2 zur geschäftsmäßigen Hilfeleistung in Steuersachen befugt, wenn die Hilfe geleistet wird
 
-14. diejenigen, die Verträge im Sinne des § 2 Abs. 1 Wohnungsbau-Prämiengesetz schließen oder vermitteln, soweit sie bei der Ausfüllung von Anträgen auf Wohnungsbauprämie Hilfe leisten,
+1. für ihre Mitglieder,
 
-15. Stellen, die durch Landesrecht als geeignet im Sinne des § 305 Abs. 1 Nr. 1 der Insolvenzordnung anerkannt sind, im Rahmen ihres Aufgabenbereichs,
+2. im Rahmen ihres satzungsmäßigen Aufgabenbereichs und
 
-16. a)diejenigen, die Verträge im Sinne des § 1 Abs. 1 und 1a des Altersvorsorgeverträge-Zertifizierungsgesetzes schließen oder vermitteln,b)die in § 82 Abs. 2 Satz 1 Buchstabe a des Einkommensteuergesetzes genannten Versorgungseinrichtungen, diejenigen, die Verträge im Sinne des § 1 Abs. 1 und 1a des Altersvorsorgeverträge-Zertifizierungsgesetzes schließen oder vermitteln, die in § 82 Abs. 2 Satz 1 Buchstabe a des Einkommensteuergesetzes genannten Versorgungseinrichtungen, soweit sie im Rahmen des Vertragsabschlusses, der Durchführung des Vertrages oder der Antragstellung nach § 89 des Einkommensteuergesetzes Hilfe leisten.
+3. durch Personen, die nach § 44 Absatz 1 oder 3 über die Berechtigung zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“ verfügen.
 
-## Dritter Unterabschnitt: Verbot und
-Untersagung
+Mitarbeitende Angehörige des land- und forstwirtschaftlichen Betriebs und vorherige Betriebsinhaber stehen den Mitgliedern nach Satz 1 Nummer 1 gleich.
+
+(2) Vereine im Sinne des Absatzes 1 sind nicht zur geschäftsmäßigen Hilfeleistung in Steuersachen befugt, soweit für die Mitglieder, die mitarbeitenden Angehörigen oder die vorherigen Betriebsinhaber Einkünfte aus Gewerbebetrieb oder aus selbständiger Arbeit zu ermitteln sind. Satz 1 gilt nicht, wenn es sich bei den Einkünften um übliche Nebeneinkünfte von Land- und Forstwirten handelt.
+
+### § 4b — Berufs- und Interessenvereinigungen; genossenschaftliche Prüfungsverbände und Treuhandstellen
+
+(1) Zur geschäftsmäßigen Hilfeleistung in Steuersachen für ihre Mitglieder und für die Mitglieder der ihnen angehörenden Vereinigungen oder Einrichtungen sind befugt:
+
+1. berufliche oder andere zur Wahrung gemeinschaftlicher Interessen gegründete Vereinigungen und deren Zusammenschlüsse sowie
+
+2. genossenschaftliche Prüfungsverbände und deren Spitzenverbände sowie genossenschaftliche Treuhandstellen.
+
+Die Befugnis nach Satz 1 besteht nur, soweit die Hilfe im Rahmen des satzungsmäßigen Aufgabenbereichs der Stellen geleistet wird und sie gegenüber der Erfüllung der übrigen satzungsmäßigen Aufgaben nicht von übergeordneter Bedeutung ist. Die Hilfeleistung kann auch durch eine juristische Person erbracht werden, die im alleinigen wirtschaftlichen Eigentum der in Satz 1 genannten Stellen steht.
+
+(2) Wer Hilfe in Steuersachen nach Absatz 1 leistet, muss über die zur sachgemäßen Erbringung dieser Hilfeleistung erforderliche personelle, sachliche und finanzielle Ausstattung verfügen. Dies umfasst insbesondere eine hinreichende fachliche Qualifikation derjenigen Person, durch die oder unter deren Anleitung die Hilfeleistung erbracht wird.
+
+### § 4c — Öffentliche und öffentlich anerkannte Stellen; Notare; Patentanwälte
+
+(1) Zur geschäftsmäßigen Hilfeleistung in Steuersachen im Rahmen ihres jeweiligen Aufgaben- und Zuständigkeitsbereichs sind befugt:
+
+1. gerichtlich oder behördlich bestellte Personen,
+
+2. Behörden, juristische Personen des öffentlichen Rechts einschließlich der von ihnen zur Erfüllung ihrer öffentlichen Aufgaben gebildeten Unternehmen und Zusammenschlüsse sowie überörtliche Prüfungseinrichtungen für juristische Personen des öffentlichen Rechts,
+
+3. nach Landesrecht als geeignet anerkannte Personen oder Stellen im Sinne des § 305 Absatz 1 Nummer 1 der Insolvenzordnung und
+
+4. Verbände der freien Wohlfahrtspflege im Sinne des § 5 des Zwölften Buches Sozialgesetzbuch, anerkannte Träger der freien Jugendhilfe im Sinne des § 75 des Achten Buches Sozialgesetzbuch und anerkannte Verbände zur Förderung der Belange von Menschen mit Behinderungen im Sinne des § 15 Absatz 3 des Behindertengleichstellungsgesetzes jeweils nach Maßgabe des § 4b Absatz 2.
+
+(2) Zur geschäftsmäßigen Hilfeleistung in Steuersachen sind zudem befugt:
+
+1. Notare im Rahmen ihrer Befugnisse nach der Bundesnotarordnung und
+
+2. Patentanwälte und Berufsausübungsgesellschaften im Sinne der Patentanwaltsordnung im Rahmen ihrer Befugnisse nach der Patentanwaltsordnung.
+
+### § 4d — Spediteure; sonstige Zollvertreter
+
+Zur geschäftsmäßigen Hilfeleistung in Steuersachen nach Maßgabe des § 4b Absatz 2 sind befugt:
+
+1. Spediteure bei allen zollrechtlichen Verfahrenshandlungen, in Einfuhr- und Ausfuhrabgabensachen und bei der verbrauchsteuerlichen Behandlung von Waren im Warenverkehr mit anderen Mitgliedstaaten der Europäischen Union und
+
+2. sonstige Zollvertreter in Einfuhr- und Ausfuhrabgabensachen.
+
+### § 4e — Nebenleistungen
+
+Geschäftsmäßige Hilfeleistung in Steuersachen darf im Zusammenhang mit einer anderen Tätigkeit erbracht werden, wenn sie als Nebenleistung zum Berufs- oder Tätigkeitsbild gehört. Ob eine Nebenleistung vorliegt, ist nach ihrem Inhalt, Umfang und sachlichen Zusammenhang mit der Haupttätigkeit unter Berücksichtigung der für die Haupttätigkeit erforderlichen Steuerrechtskenntnisse zu beurteilen.
+
+## Dritter Unterabschnitt: Verbot und Untersagung
 
 ### § 5 — Verbot der unbefugten Hilfeleistung in Steuersachen, Missbrauch von Berufsbezeichnungen
 
-(1) Andere als die in den §§ 3, 3a, 3d und 4 bezeichneten Personen und Vereinigungen dürfen nicht geschäftsmäßig Hilfe in Steuersachen leisten, insbesondere nicht geschäftsmäßig Rat in Steuersachen erteilen. Die in den §§ 3a, 3d und 4 bezeichneten Personen und Vereinigungen dürfen nur im Rahmen ihrer Befugnis geschäftsmäßig Hilfe in Steuersachen leisten.
+(1) Andere als die nach § 3 Satz 1, § 3a Absatz 1 Satz 1, den §§ 3c und 3d Absatz 1 Satz 1, § 4 Absatz 1, § 4a Absatz 1 Satz 1, § 4b Absatz 1 Satz 1 und 3 sowie den §§ 4c bis 4e Satz 1 Befugten dürfen nicht geschäftsmäßig Hilfe in Steuersachen leisten. Die nach § 3a Absatz 1 Satz 1, den §§ 3c und 3d Absatz 1 Satz 1, § 4 Absatz 1, § 4a Absatz 1 Satz 1, § 4b Absatz 1 Satz 1 und 3 sowie den §§ 4c bis 4e Satz 1 Befugten dürfen nur im Rahmen ihrer Befugnis Hilfe in Steuersachen leisten.
 
-(2) Werden den Finanzbehörden oder den Steuerberaterkammern Tatsachen bekannt, die den Verdacht begründen, dass eine Person oder Vereinigung entgegen Absatz 1 geschäftsmäßig Hilfe in Steuersachen leistet, so haben sie diese Tatsachen der für das Bußgeldverfahren zuständigen Stelle mitzuteilen. Werden den Finanzbehörden oder dem Bundesamt für Justiz Tatsachen bekannt, die darauf hinweisen, dass eine Person oder Vereinigung entgegen Absatz 1 geschäftsmäßig Hilfe in Steuersachen leistet, so können sie diese Tatsachen der zuständigen Steuerberaterkammer zum Zwecke der Prüfung der Geltendmachung von Ansprüchen nach den Vorschriften des Gesetzes gegen den unlauteren Wettbewerb (§ 76 Absatz 11) mitteilen. Liegen tatsächliche Anhaltspunkte dafür vor, dass die unbefugte Hilfeleistung in Steuersachen fortgesetzt wird, so ist das Bundesamt für Justiz verpflichtet, die zuständige Steuerberaterkammer über den Ausgang eines nach § 20 Absatz 1 Nummer 1 des Rechtsdienstleistungsgesetzes eingeleiteten Bußgeldverfahrens zu unterrichten. Eine entsprechende Verpflichtung besteht für die Finanzbehörden in Bezug auf Bußgeldverfahren nach § 160. Zuständige Steuerberaterkammer im Sinne der Sätze 2 und 3 ist diejenige, in deren Bezirk die unbefugt hilfeleistende Person oder Vereinigung ihren Sitz hat. Besteht kein Sitz im Inland, jedoch in einem der in § 3a Absatz 2 Satz 2 genannten Staaten, so ist die nach dieser Vorschrift für den jeweiligen Staat zuständige Steuerberaterkammer zuständig. Kann nach den Sätzen 5 und 6 keine Zuständigkeit bestimmt werden, so ist diejenige Steuerberaterkammer zuständig, in deren Bezirk die unbefugte Hilfeleistung erbracht wurde.
+(2) Werden den Finanzbehörden oder den Steuerberaterkammern Tatsachen bekannt, die den Verdacht begründen, dass eine Person oder Vereinigung entgegen Absatz 1 geschäftsmäßig Hilfe in Steuersachen leistet, so haben sie der für die Durchführung eines Bußgeldverfahrens nach § 20 Absatz 1 Nummer 1 des Rechtsdienstleistungsgesetzes zuständigen Stelle die für das Verfahren erforderlichen Informationen mitzuteilen. Das Bundesamt für Justiz unterrichtet eine Finanzbehörde, die eine Mitteilung nach Satz 1 gemacht hat, über den Ausgang des entsprechenden Bußgeldverfahrens.
 
-(3) Die Finanzbehörden oder die Steuerberaterkammern haben der für das Strafverfahren, das Bußgeldverfahren oder ein berufsaufsichtliches Verfahren zuständigen Stelle ihnen bekannte Tatsachen mitzuteilen, die den Verdacht begründen, dass
+(3) Werden den Finanzbehörden oder dem Bundesamt für Justiz Tatsachen bekannt, die darauf hinweisen, dass eine Person oder Vereinigung entgegen Absatz 1 geschäftsmäßig Hilfe in Steuersachen leistet, so können sie der zuständigen Steuerberaterkammer diejenigen Informationen mitteilen, die zur Prüfung der Geltendmachung von Ansprüchen nach den Vorschriften des Gesetzes gegen den unlauteren Wettbewerb erforderlich sind. Zuständige Steuerberaterkammer im Sinne des Satzes 1 ist diejenige, in deren Bezirk die unbefugt hilfeleistende Person oder Vereinigung ihren Sitz hat. Besteht kein Sitz im Inland, jedoch in einem der in § 3a Absatz 2 Satz 2 genannten Staaten, so ist die nach dieser Vorschrift für den jeweiligen Staat zuständige Steuerberaterkammer zuständig. Kann nach den Sätzen 2 und 3 keine Zuständigkeit bestimmt werden, so ist diejenige Steuerberaterkammer zuständig, in deren Bezirk die unbefugte Hilfeleistung erbracht wurde.
 
-1. Personen, die geschäftsmäßig Hilfe in Steuersachen leisten, entgegen § 132a Absatz 1 Nummer 2 des Strafgesetzbuches die Berufsbezeichnungen „Steuerberater“, „Steuerbevollmächtigter“, „Rechtsanwalt“, „Wirtschaftsprüfer“ oder „vereidigter Buchprüfer“ führen,
+(4) Die Finanzbehörden oder die Steuerberaterkammern haben der für das Strafverfahren, das Bußgeldverfahren oder ein berufsaufsichtliches Verfahren zuständigen Stelle ihnen bekannte Tatsachen mitzuteilen, die den Verdacht begründen, dass
 
-2. Vereinigungen, die geschäftsmäßig Hilfe in Steuersachen leisten, entgegen § 161 dieses Gesetzes unbefugt die Bezeichnungen „Steuerberatungsgesellschaft“, „Lohnsteuerhilfeverein“, „Landwirtschaftliche Buchstelle“ oder unbefugt den Zusatz „und Partner“, „Partnerschaft“ (§ 2 Absatz 1 des Partnerschaftsgesellschaftsgesetzes), „mit beschränkter Berufshaftung“ oder jeweilige Abkürzungen (§ 8 Absatz 4 des Partnerschaftsgesellschaftsgesetzes) oder entgegen § 133 der Wirtschaftsprüferordnung die Bezeichnungen „Wirtschaftsprüfungsgesellschaft“ oder „Buchprüfungsgesellschaft“ führen.
+1. Personen, die geschäftsmäßig Hilfe in Steuersachen leisten, entgegen § 132a Absatz 1 Nummer 2 des Strafgesetzbuches die Berufsbezeichnung „Steuerberater“, „Steuerbevollmächtigter“, „Rechtsanwalt“, „Wirtschaftsprüfer“ oder vereidigter „Buchprüfer“ führen,
 
-(4) Werden den Finanzbehörden Tatsachen bekannt, die darauf hinweisen, dass Personen oder Vereinigungen die ihnen nach § 3a zustehende Befugnis zu vorübergehender und gelegentlicher geschäftsmäßiger Hilfeleistung in Steuersachen überschreiten, so haben die Finanzbehörden diese Tatsachen der zuständigen Steuerberaterkammer mitzuteilen. Satz 1 gilt entsprechend, wenn den Finanzbehörden Tatsachen bekannt werden, die darauf hinweisen, dass Personen oder Vereinigungen die ihnen erteilte Erlaubnis zum partiellen Zugang nach § 3d überschreiten.
+2. Personen, Vereinigungen oder Körperschaften, die geschäftsmäßig Hilfe in Steuersachen leisten,
 
-(5) § 30 der Abgabenordnung steht den Mitteilungen nach den Absätzen 2, 3 und 4 nicht entgegen.
+a) entgegen § 15 Absatz 4, § 44 Absatz 7 oder § 55g eine dort genannte Bezeichnung führen,
 
-> § 5 Abs. 1 Satz 1: IVm § 1 Abs. 2 Nr. 2, §§ 2 bis 4 StBerG mit Art. 12 Abs. 1 GG 100-1 unvereinbar, soweit die geschäftsmäßige Erledigung der laufenden Lohnbuchhaltung (Lohnbuchhaltung mit Ausnahme des Einrichtens der Lohnkonten u. der Abschlußarbeiten nach §§ 41b, 42b EStG 611-1) Personen untersagt wird, die eine kaufmännische Gehilfenprüfung bestanden haben, BVerfGE v. 27.1.1982 I 545 - 1 BvR 807/80 -
+b) entgegen § 2 Absatz 1 oder § 8 Absatz 4 Satz 3 des Partnerschaftsgesellschaftsgesetzes einen erforderlichen Zusatz nicht in den Namen einer Partnerschaft aufgenommen haben,
 
-### § 6 — Ausnahmen vom Verbot der unbefugten Hilfeleistung in
-Steuersachen
+c) entgegen § 11 Absatz 1 des Partnerschaftsgesellschaftsgesetzes den Zusatz „Partnerschaft“ oder „und Partner“ führen oder
 
-Das Verbot des § 5 gilt nicht für
+d) entgegen § 133 Absatz 1 der Wirtschaftsprüferordnung die Bezeichnung „Wirtschaftsprüfungsgesellschaft“ oder „Buchprüfungsgesellschaft“ führen.
 
-1. die Erstattung wissenschaftlich begründeter Gutachten,
+(5) Werden den Finanzbehörden Tatsachen bekannt, die darauf hinweisen, dass Personen oder Vereinigungen die ihnen nach den §§ 3a und 3c zustehende Befugnis zu vorübergehender und gelegentlicher geschäftsmäßiger Hilfeleistung in Steuersachen überschreiten, so haben die Finanzbehörden diese Tatsachen der zuständigen Steuerberaterkammer mitzuteilen. Satz 1 gilt entsprechend, wenn den Finanzbehörden Tatsachen bekannt werden, die darauf hinweisen, dass Personen oder Vereinigungen die ihnen erteilte Erlaubnis zum partiellen Zugang nach den §§ 3d und 3e überschreiten.
 
-2. die unentgeltliche Hilfeleistung in Steuersachen für Angehörige im Sinne des § 15 der Abgabenordnung,
+(6) § 30 der Abgabenordnung steht den Mitteilungen nach den Absätzen 2 bis 5 nicht entgegen.
 
-3. die Durchführung mechanischer Arbeitsgänge bei der Führung von Büchern und Aufzeichnungen, die für die Besteuerung von Bedeutung sind; hierzu gehören nicht das Kontieren von Belegen und das Erteilen von Buchungsanweisungen,
+### § 6 — Ausnahmen vom Verbot der unbefugten Hilfeleistung in Steuersachen
 
-4. das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und das Fertigen der Lohnsteuer-Anmeldungen, soweit diese Tätigkeiten verantwortlich durch Personen erbracht werden, die nach Bestehen der Abschlußprüfung in einem kaufmännischen Ausbildungsberuf oder nach Erwerb einer gleichwertigen Vorbildung mindestens drei Jahre auf dem Gebiet des Buchhaltungswesens in einem Umfang von mindestens 16 Wochenstunden praktisch tätig gewesen sind.
+(1) Das aus den §§ 2 und 5 folgende Verbot gilt nicht für
 
-### § 7 — Untersagung der Hilfeleistung in Steuersachen
+1. das Anlegen von Kontenplänen, das Buchen laufender Geschäftsvorfälle, die laufende Lohnabrechnung und das Fertigen der Lohnsteuer-Anmeldung, soweit das Erbringen dieser Tätigkeiten in der Verantwortung von Personen liegt, die nach Bestehen der Abschlussprüfung in einem kaufmännischen Ausbildungsberuf oder nach Erwerb einer gleichwertigen Vorbildung mindestens drei Jahre auf dem Gebiet des Buchhaltungswesens in einem Umfang von mindestens 16 Wochenstunden praktisch tätig gewesen sind, und
 
-(1) Die Finanzbehörde kann die Hilfeleistung in Steuersachen untersagen, wenn
+2. die geschäftsmäßige Hilfeleistung in Steuersachen, die nicht im Zusammenhang mit einer entgeltlichen Tätigkeit steht (unentgeltliche geschäftsmäßige Hilfeleistung in Steuersachen).
 
-1. bei einer Tätigkeit nach den §§ 3a, 3d, 4 oder 6 die jeweiligen Befugnisse überschritten werden oder
+(2) Wer unentgeltlich geschäftsmäßig Hilfe in Steuersachen nicht an Angehörige im Sinne des § 15 der Abgabenordnung leistet, muss sicherstellen, dass die Hilfeleistung durch eine der folgenden Personen oder unter Anleitung einer der folgenden Personen erbracht wird:
 
-2. eine Tätigkeit als Arbeitnehmer zur Umgehung des Verbots nach § 5 missbraucht wird.
+1. eine Person, die zur unbeschränkten Hilfeleistung in Steuersachen befugt ist,
 
-(2) Die für die Finanzverwaltung zuständige oberste Landesbehörde kann den in § 4 Nr. 7 bezeichneten Vereinigungen im Einvernehmen mit den fachlich beteiligten obersten Landesbehörden die Hilfeleistung in Steuersachen ganz oder teilweise untersagen, wenn eine sachgemäße Tätigkeit nicht gewährleistet ist. Dies gilt nicht, wenn eine der in § 3 Satz 1 Nummer 1 aufgeführten Personen die Hilfeleistung in Steuersachen leitet.
+2. eine Person mit Befähigung zum Richteramt,
 
-(3) Diejenige Finanzbehörde, in deren Zuständigkeitsbereich die nach Absatz 1 zu untersagende Hilfeleistung in Steuersachen geleistet wird, kann diese Hilfeleistung in Steuersachen in ihrem Zuständigkeitsbereich untersagen. Die Finanzbehörde ist befugt, andere Finanzbehörden über die Untersagung nach Satz 1 zu unterrichten. § 30 der Abgabenordnung steht dem nicht entgegen.
+3. eine Person mit bestandener Steuerberaterprüfung,
+
+4. eine Person, die von der Steuerberaterprüfung befreit worden ist,
+
+5. eine Person mit bestandenem Wirtschaftsprüfungsexamen.
+
+Anleitung umfasst eine an Umfang und Inhalt der zu leistenden Hilfe ausgerichtete Einweisung und Fortbildung der angeleiteten Person sowie, soweit dies im Einzelfall erforderlich ist, eine Mitwirkung der anleitenden Person bei der Hilfeleistung.
+
+### § 7 — Untersagung der Hilfeleistung in Steuersachen; Verordnungsermächtigung
+
+(1) Das für den Sitz einer Person oder Vereinigung zuständige Finanzamt kann Personen und Vereinigungen, die nach § 4a Absatz 1 Satz 1, § 4b Absatz 1 Satz 1 oder 3, § 4c Absatz 1 Nummer 4, § 4d oder § 6 Absatz 1 geschäftsmäßig Hilfe in Steuersachen leisten, die weitere Erbringung dieser Hilfeleistung für längstens fünf Jahre untersagen, wenn begründete Tatsachen die Annahme dauerhaft unsachgemäßer Tätigkeit zum Nachteil der Rechtsuchenden oder des Rechtsverkehrs rechtfertigen. Das ist insbesondere der Fall, wenn erhebliche Verstöße gegen die Vorgaben des § 4a Absatz 1 Satz 1 Nummer 3, des § 4b Absatz 2 oder des § 6 Absatz 2 vorliegen. Besteht in den Fällen des Satzes 1 kein Sitz im Inland, so kann ein Finanzamt, in dessen Zuständigkeitsbereich eine Hilfeleistung erbracht wurde, die Untersagung aussprechen.
+
+(2) Die bestandskräftige Untersagung ist dem Bundesamt für Justiz mitzuteilen und von diesem öffentlich bekanntzumachen. § 16 Absatz 2 Nummer 2 und Absatz 3 sowie § 17 des Rechtsdienstleistungsgesetzes gelten entsprechend. § 30 der Abgabenordnung steht dem nicht entgegen.
+
+(3) Von der Untersagung bleibt die Befugnis, unentgeltliche geschäftsmäßige Hilfe in Steuersachen an Angehörige im Sinne des § 15 der Abgabenordnung zu leisten, unberührt.
+
+(4) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die den Finanzämtern nach Absatz 1 Satz 1 und 3 zugewiesene Aufgabe auf eine andere Landesfinanzbehörde oder auf ein Finanzamt für die Bezirke mehrerer Finanzämter zu übertragen. Die Aufgabe kann mit Zustimmung des anderen Landes auch auf eine Landesfinanzbehörde eines anderen Landes übertragen werden. Die Landesregierungen können die Ermächtigungen nach den Sätzen 1 und 2 durch Rechtsverordnung auf die jeweils für die Finanzverwaltung oberste Landesbehörde übertragen.
 
 ## Vierter Unterabschnitt: Sonstige Vorschriften
 
@@ -310,11 +409,11 @@ Das Verbot des § 5 gilt nicht für
 
 (1) Auf eigene Dienste oder Dienste Dritter zur geschäftsmäßigen Hilfeleistung in Steuersachen darf hingewiesen werden, soweit über die Tätigkeit in Form und Inhalt sachlich unterrichtet wird.
 
-(2) Werbung, die auf die Erteilung eines Auftrags zur geschäftsmäßigen Hilfeleistung in Steuersachen im Einzelfall gerichtet ist, ist verboten. Dies gilt nicht für die Durchführung der Tätigkeiten nach § 6 Nr. 3 und 4.
+(2) Werbung, die auf die Erteilung eines Auftrags zur geschäftsmäßigen Hilfeleistung in Steuersachen im Einzelfall gerichtet ist, ist verboten. Dies gilt nicht für die Durchführung der Tätigkeiten nach § 6 Absatz 1 Nummer 1.
 
 (3) Die in § 3 Satz 1 bezeichneten Personen und Gesellschaften dürfen auf ihre Befugnis zur Hilfeleistung in Steuersachen nach den für sie geltenden berufsrechtlichen Vorschriften hinweisen.
 
-(4) Die in § 6 Nr. 4 bezeichneten Personen dürfen auf ihre Befugnisse zur Hilfeleistung in Steuersachen hinweisen und sich als Buchhalter bezeichnen. Personen, die den anerkannten Abschluss „Geprüfter Bilanzbuchhalter/Geprüfte Bilanzbuchhalterin“ oder „Steuerfachwirt/Steuerfachwirtin“ erworben haben, dürfen unter dieser Bezeichnung werben. Die genannten Personen dürfen dabei nicht gegen das Gesetz gegen den unlauteren Wettbewerb verstoßen.
+(4) Die in § 6 Absatz 1 Nummer 1 bezeichneten Personen dürfen auf ihre Befugnisse zur Hilfeleistung in Steuersachen hinweisen und sich als Buchhalter bezeichnen. Personen, die den anerkannten Abschluss „Geprüfter Bilanzbuchhalter/Geprüfte Bilanzbuchhalterin“, auch in Form des „Bachelor Professional in Bilanzbuchhaltung“, oder den anerkannten Abschluss „Steuerfachwirt/Steuerfachwirtin“ erworben haben, dürfen unter dieser Bezeichnung werben. Die genannten Personen dürfen dabei nicht gegen das Gesetz gegen den unlauteren Wettbewerb verstoßen.
 
 ### § 9 — Vergütung
 
@@ -338,25 +437,27 @@ Die Abgabe oder Entgegennahme eines Teils der Gebühren oder sonstiger Vorteile 
 
 ### § 10 — Übermittlung von Daten
 
-(1) Gerichte und Behörden einschließlich der Berufskammern übermitteln der für die Entscheidung zuständigen Stelle diejenigen Daten über Personen und Berufsausübungsgesellschaften, deren Kenntnis aus Sicht der übermittelnden Stelle erforderlich ist für
+(1) Gerichte und Behörden einschließlich der Berufskammern übermitteln der für die Entscheidung zuständigen Stelle diejenigen Daten über Personen, Lohnsteuerhilfevereine oder Berufsausübungsgesellschaften, deren Kenntnis aus Sicht der übermittelnden Stelle erforderlich ist für
 
-1. die Zulassung zur Prüfung oder die Befreiung von der Prüfung zum Steuerberater,
+1. die Zulassung zur Steuerberaterprüfung oder die Befreiung von dieser Prüfung,
 
 2. die Bestellung oder Wiederbestellung oder die Rücknahme oder den Widerruf der Bestellung als Steuerberater oder Steuerbevollmächtigter,
 
-3. die Anerkennung, die Rücknahme oder den Widerruf der Anerkennung als Berufsausübungsgesellschaft oder als Lohnsteuerhilfeverein,
+3. die Anerkennung oder die Rücknahme oder den Widerruf der Anerkennung als Berufsausübungsgesellschaft oder als Lohnsteuerhilfeverein,
 
 4. die Einleitung oder Durchführung eines berufsaufsichtlichen Verfahrens,
 
-5. die Überprüfung der Voraussetzungen für die Bestellung eines Beratungsstellenleiters im Sinne des § 23 Absatz 3 oder
+5. Maßnahmen der Aufsichtsbehörden über Lohnsteuerhilfevereine oder
 
-6. eine Untersagung nach § 3f.
+6. eine Untersagung nach § 3f oder § 7 Absatz 1.
 
 (2) Die Übermittlung nach Absatz 1 unterbleibt,
 
 1. soweit sie schutzwürdige Interessen einer betroffenen Person beeinträchtigen würde und das Informationsinteresse des Empfängers das Interesse der betroffenen Person an dem Unterbleiben der Übermittlung nicht überwiegt oder
 
 2. soweit besondere gesetzliche Verwendungsregelungen entgegenstehen.
+
+Satz 1 Nummer 2 gilt nicht für die Verschwiegenheitspflichten der für eine Berufskammer eines freien Berufs im Geltungsbereich dieses Gesetzes tätigen Personen und für das Steuergeheimnis nach § 30 der Abgabenordnung.
 
 ### § 10a — (weggefallen)
 
@@ -378,89 +479,143 @@ Die Abgabe oder Entgegennahme eines Teils der Gebühren oder sonstiger Vorteile 
 
 Personen und Vereinigungen im Sinne des § 3 Satz 1 sind in Angelegenheiten, die das Abgabenrecht fremder Staaten betreffen, zur geschäftsmäßigen Hilfe in Steuersachen befugt. Die entsprechenden Befugnisse Dritter auf Grund anderer Rechtsvorschriften bleiben unberührt.
 
-## Erster Unterabschnitt: Aufgaben
+## Erster Unterabschnitt: Anerkennung und allgemeine Anforderungen
 
-### § 13 — Zweck und Tätigkeitsbereich
+### § 13 — Tätigkeit
 
-(1) Lohnsteuerhilfevereine sind Selbsthilfeeinrichtungen von Arbeitnehmern zur Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 für ihre Mitglieder.
+Lohnsteuerhilfevereine sind Selbsthilfeeinrichtungen von Arbeitnehmern, die für ihre Mitglieder geschäftsmäßig Hilfe in Steuersachen im Rahmen ihrer Befugnis nach § 4 leisten. Arbeitslose stehen Arbeitnehmern im Sinne des Satzes 1 gleich.
 
-(2) Lohnsteuerhilfevereine bedürfen für ihre Tätigkeit der Anerkennung.
+### § 14 — Anerkennung
 
-## Zweiter Unterabschnitt: Anerkennung
+(1) Ein Lohnsteuerhilfeverein bedarf der Anerkennung durch die zuständige Aufsichtsbehörde.
 
-### § 14 — Voraussetzungen für die Anerkennung, Aufnahme der Tätigkeit
+(2) Die Anerkennung ist zu erteilen, wenn
 
-(1) Ein rechtsfähiger Verein kann als Lohnsteuerhilfeverein anerkannt werden, wenn nach der Satzung
+1. der Verein im Vereinsregister eingetragen ist,
 
-1. seine Aufgabe ausschließlich die Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 für seine Mitglieder ist;
+2. die Satzung des Lohnsteuerhilfevereins die Voraussetzungen des § 18 erfüllt,
 
-2. der Sitz und die Geschäftsleitung des Vereins sich in demselben Bezirk der Aufsichtsbehörde befinden;
+3. mindestens eine Beratungsstelle nach § 19 eingerichtet ist und
 
-3. der Name des Vereins keinen Bestandteil mit besonderem Werbecharakter enthält;
+4. der Abschluss der Haftpflichtversicherung nach § 25 nachgewiesen ist oder eine vorläufige Deckungszusage vorliegt.
 
-4. eine sachgemäße Ausübung der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 sichergestellt ist;
+(3) Der Lohnsteuerhilfeverein darf erst nach der Anerkennung geschäftsmäßig Hilfeleistung in Steuersachen erbringen.
 
-5. für die Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 neben dem Mitgliedsbeitrag kein besonderes Entgelt erhoben wird;
+### § 15 — Anerkennungsverfahren; Bezeichnung; Gebühr
 
-6. die Anwendung der Vorschriften des § 27 Absatz 1 und 3 Satz 1 sowie der §§ 32 und 33 des Bürgerlichen Gesetzbuches nicht ausgeschlossen ist;
+(1) Der Antrag auf Anerkennung als Lohnsteuerhilfeverein ist schriftlich bei der zuständigen Aufsichtsbehörde zu stellen. Ihm ist eine Abschrift der Satzung des Lohnsteuerhilfevereins beizufügen.
 
-7. Verträge des Vereins mit Mitgliedern des Vorstands oder deren Angehörigen der Zustimmung oder Genehmigung der Mitgliederversammlung bedürfen;
+(2) Für die Bearbeitung des Antrags auf Anerkennung hat der Verein eine Gebühr von 500 Euro an die zuständige Aufsichtsbehörde zu zahlen.
 
-8. innerhalb von drei Monaten nach Bekanntgabe des wesentlichen Inhalts der Prüfungsfeststellungen an die Mitglieder (§ 22 Abs. 7 Nr. 2) eine Mitgliederversammlung stattfinden muß, in der insbesondere eine Aussprache über das Ergebnis der Geschäftsprüfung durchzuführen und über die Entlastung des Vorstands wegen seiner Geschäftsführung während des geprüften Geschäftsjahres zu befinden ist.
+(3) Über die Anerkennung stellt die zuständige Aufsichtsbehörde eine Urkunde aus, die dem Lohnsteuerhilfeverein auszuhändigen ist.
 
-(2) Die Anerkennung darf nur ausgesprochen werden, wenn das Bestehen einer Versicherung gegen die sich aus der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 ergebenden Haftpflichtgefahren (§ 25 Abs. 2) nachgewiesen wird.
+(4) Die Bezeichnung „Lohnsteuerhilfeverein“ oder ihre Abkürzung „LStHV“ darf vorbehaltlich des Satzes 2 nur von anerkannten Lohnsteuerhilfevereinen geführt werden. Noch nicht anerkannte Lohnsteuerhilfevereine dürfen die Bezeichnungen nur im Zusammenhang mit Handlungen führen, die der Herbeiführung der Anerkennung oder der Vorbereitung der Geschäftsaufnahme dienen.
 
-(3) Die Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 darf erst nach der Anerkennung als Lohnsteuerhilfeverein aufgenommen werden.
-
-### § 15 — Anerkennungsbehörde, Satzung
-
-(1) Für die Entscheidung über den Antrag auf Anerkennung als Lohnsteuerhilfeverein ist die Aufsichtsbehörde zuständig, in deren Bezirk der Verein seinen Sitz hat.
-
-(2) Dem Antrag auf Anerkennung als Lohnsteuerhilfeverein ist eine öffentlich beglaubigte Abschrift der Satzung beizufügen.
-
-(3) Der Lohnsteuerhilfeverein hat jede Satzungsänderung der für den Sitz des Vereins zuständigen Aufsichtsbehörde innerhalb eines Monats nach der Beschlußfassung anzuzeigen. Der Änderungsanzeige ist eine öffentlich beglaubigte Abschrift der jeweiligen Urkunde beizufügen.
-
-### § 16 — Gebühren für die Anerkennung
-
-Für die Bearbeitung des Antrags auf Anerkennung als Lohnsteuerhilfeverein hat der Verein eine Gebühr von dreihundert Euro an die Aufsichtsbehörde zu zahlen.
-
-### § 17 — Urkunde
-
-Über die Anerkennung als Lohnsteuerhilfeverein stellt die Aufsichtsbehörde eine Urkunde aus.
-
-### § 18 — Bezeichnung "Lohnsteuerhilfeverein"
-
-Der Verein ist verpflichtet, die Bezeichnung "Lohnsteuerhilfeverein" in den Namen des Vereins aufzunehmen.
-
-### § 19 — Erlöschen der Anerkennung
+### § 16 — Erlöschen, Rücknahme und Widerruf der Anerkennung
 
 (1) Die Anerkennung erlischt durch
 
-1. Auflösung des Vereins;
+1. Auflösung des Vereins,
 
-2. Verzicht auf die Anerkennung;
+2. schriftlichen Verzicht auf die Rechte aus der Anerkennung gegenüber der zuständigen Aufsichtsbehörde oder
 
-3. Verlust der Rechtsfähigkeit.
+3. Löschung aus dem Vereinsregister.
 
-(2) Der Verzicht ist schriftlich gegenüber der Aufsichtsbehörde zu erklären.
+(2) Die Anerkennung ist mit Wirkung für die Zukunft zurückzunehmen, wenn sich ergibt, dass die Anerkennung hätte versagt werden müssen. Von der Rücknahme der Anerkennung kann abweichend von Satz 1 abgesehen werden, wenn die Gründe, aus denen die Anerkennung hätte versagt werden müssen, nicht mehr bestehen.
 
-### § 20 — Rücknahme und Widerruf der Anerkennung
+(3) Die Anerkennung ist zu widerrufen, wenn
 
-(1) Die Aufsichtsbehörde hat die Anerkennung zurückzunehmen, wenn sich nach der Anerkennung ergibt, daß sie hätte versagt werden müssen.
+1. der Lohnsteuerhilfeverein die Voraussetzungen des § 14 Absatz 2 Nummer 2 bis 4 nicht mehr erfüllt, es sei denn, dass er innerhalb einer von der zuständigen Aufsichtsbehörde zu bestimmenden angemessenen Frist einen der genannten Vorschrift entsprechenden Zustand herbeiführt,
 
-(2) Die Aufsichtsbehörde hat die Anerkennung zu widerrufen,
+2. die tatsächliche Geschäftsführung des Lohnsteuerhilfevereins nicht den in § 18 Absatz 1 bezeichneten Anforderungen an die Satzung entspricht,
 
-1. wenn die Voraussetzungen für die Anerkennung als Lohnsteuerhilfeverein nachträglich fortfallen, es sei denn, daß der Verein innerhalb einer angemessenen, von der Aufsichtsbehörde zu bestimmenden Frist den dem Gesetz entsprechenden Zustand herbeiführt;
+3. der Lohnsteuerhilfeverein in Vermögensverfall geraten ist, wobei ein Vermögensverfall vermutet wird, wenn ein Insolvenzverfahren über das Vermögen des Lohnsteuerhilfevereins eröffnet oder der Lohnsteuerhilfeverein in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist, oder
 
-2. wenn die tatsächliche Geschäftsführung des Lohnsteuerhilfevereins nicht mit den in § 14 bezeichneten Anforderungen an die Satzung übereinstimmt;
+4. eine sachgerechte Erbringung der Hilfeleistung in Steuersachen oder eine ordnungsgemäße Geschäftsführung nicht gewährleistet ist, wobei eine ordnungsgemäße Geschäftsführung insbesondere dann nicht vorliegt, wenn gegen die Pflichten nach diesem Gesetz in nachhaltiger Weise verstoßen wird.
 
-3. wenn eine sachgemäße Ausübung der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 oder eine ordnungsgemäße Geschäftsführung nicht gewährleistet ist; eine ordnungsgemäße Geschäftsführung liegt insbesondere nicht vor, wenn a)gegen Pflichten nach diesem Gesetz in nachhaltiger Weise verstoßen wurde oderb)der Lohnsteuerhilfeverein in Vermögensverfall geraten ist; ein Vermögensverfall wird vermutet, wenn ein Insolvenzverfahren über das Vermögen des Lohnsteuerhilfevereins eröffnet oder der Lohnsteuerhilfeverein in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist. gegen Pflichten nach diesem Gesetz in nachhaltiger Weise verstoßen wurde oder der Lohnsteuerhilfeverein in Vermögensverfall geraten ist; ein Vermögensverfall wird vermutet, wenn ein Insolvenzverfahren über das Vermögen des Lohnsteuerhilfevereins eröffnet oder der Lohnsteuerhilfeverein in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
+(4) Vor einer Rücknahme oder einem Widerruf ist der Lohnsteuerhilfeverein zu hören.
 
-(3) Vor der Rücknahme oder dem Widerruf ist der Lohnsteuerhilfeverein zu hören.
+### § 17 — Abwicklung schwebender Steuersachen
 
-## Dritter Unterabschnitt: Pflichten
+(1) Ist die Anerkennung als Lohnsteuerhilfeverein erloschen, zurückgenommen oder widerrufen worden, so kann die zuständige Aufsichtsbehörde auf Antrag des Vereins erlauben, dass der Verein einen Beauftragten zur Abwicklung der schwebenden Steuersachen bestellt.
 
-### § 21 — Aufzeichnungspflicht
+(2) Der Beauftragte darf nur bestellt werden, wenn er
+
+1. eine der in § 20 Absatz 2 bezeichneten Voraussetzungen erfüllt und
+
+2. über einen Versicherungsschutz für die Abwicklung der schwebenden Steuersachen verfügt.
+
+(3) Eine Erlaubnis nach Absatz 1 soll höchstens für ein Jahr erteilt werden; sie kann jederzeit widerrufen werden. Auf Antrag des Vereins kann die Erlaubnis um bis zu ein Jahr verlängert werden, wenn glaubhaft gemacht wird, dass schwebende Steuersachen noch nicht zu Ende geführt werden konnten.
+
+(4) Dem Beauftragten obliegt es, die schwebenden Steuersachen abzuwickeln. Ihm stehen die Befugnisse nach § 4 zu. Der Beauftragte gilt für die schwebenden Steuersachen als von dem jeweiligen Mitglied des Vereins bevollmächtigt, sofern dieses nicht für die Wahrnehmung seiner Rechte in anderer Weise gesorgt hat.
+
+### § 18 — Satzung des Lohnsteuerhilfevereins
+
+(1) Aus der Satzung des Lohnsteuerhilfevereins muss sich ergeben, dass
+
+1. der Name des Vereins keinen Bestandteil mit besonderem Werbecharakter hat und die Bezeichnung „Lohnsteuerhilfeverein“ oder ihre Abkürzung „LStHV“ enthält,
+
+2. sich der Sitz und die Geschäftsleitung des Vereins im Bezirk derselben Aufsichtsbehörde befinden,
+
+3. der Zweck des Vereins ausschließlich in der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 sowie in der in diesem Zusammenhang erlaubten Erbringung von Rechtsdienstleistungen besteht,
+
+4. eine sachgemäße Ausübung der Tätigkeit sichergestellt ist,
+
+5. neben dem von der konkreten Tätigkeit unabhängigen Mitgliedsbeitrag kein besonderes Entgelt erhoben wird,
+
+6. die Anwendung des § 27 Absatz 1 und 3 Satz 1 sowie der §§ 32 und 33 des Bürgerlichen Gesetzbuches nicht ausgeschlossen ist,
+
+7. Verträge des Vereins mit Mitgliedern des Vorstands oder deren Angehörigen der Zustimmung oder Genehmigung der Mitgliederversammlung bedürfen und
+
+8. innerhalb von drei Monaten nach Bekanntgabe des wesentlichen Inhalts des Prüfungsberichts an die Mitglieder (§ 26 Absatz 7 Nummer 2) eine Mitgliederversammlung oder Vertreterversammlung stattfinden muss, in der insbesondere eine Aussprache über das Ergebnis der Geschäftsprüfung durchzuführen und über die Entlastung des Vorstands wegen seiner Geschäftsführung während des geprüften Geschäftsjahres zu befinden ist.
+
+(2) Der Lohnsteuerhilfeverein hat der zuständigen Aufsichtsbehörde Satzungsänderungen innerhalb eines Monats nach der Beschlussfassung anzuzeigen. Der Änderungsanzeige ist eine öffentlich beglaubigte Abschrift der jeweiligen Urkunde beizufügen.
+
+### § 19 — Beratungsstellen
+
+(1) Der Lohnsteuerhilfeverein muss in dem Bezirk der Aufsichtsbehörde, in dem er seinen Sitz hat, mindestens eine Beratungsstelle unterhalten.
+
+(2) Die Unterhaltung von Beratungsstellen in Bezirken anderer Aufsichtsbehörden ist zulässig.
+
+(3) Eine Beratungsstelle darf ihre Tätigkeit erst aufnehmen, wenn sie und ihre Leitung nach Überprüfung der in § 20 Absatz 2 und 3 genannten Voraussetzungen bei der zuständigen Aufsichtsbehörde im elektronischen Verzeichnis der Lohnsteuerhilfevereine (§ 30) eingetragen sind.
+
+### § 20 — Leitung einer Beratungsstelle
+
+(1) Für jede Beratungsstelle ist eine natürliche Person als Leitung zu bestellen. Eine Person darf höchstens drei Beratungsstellen gleichzeitig leiten.
+
+(2) Der Lohnsteuerhilfeverein darf als Leitung einer Beratungsstelle nur Personen bestellen, die
+
+1. zu dem in § 3 Satz 1 Nummer 1 bezeichneten Personenkreis gehören,
+
+2. eine Abschlussprüfung in einem kaufmännischen Ausbildungsberuf bestanden haben oder eine andere gleichwertige Vorbildung besitzen und nach Abschluss ihrer Ausbildung drei Jahre in einem Umfang von mindestens 16 Wochenstunden auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern praktisch tätig gewesen sind oder
+
+3. mindestens drei Jahre auf den für die Beratungsbefugnis nach § 4 einschlägigen Gebieten des Einkommensteuerrechts in einem Umfang von mindestens 16 Wochenstunden praktisch tätig gewesen sind, wobei Ausbildungszeiten nicht angerechnet werden können.
+
+(3) Der Lohnsteuerhilfeverein darf als Leitung einer Beratungsstelle nur Personen bestellen, die persönlich geeignet sind. Eine Bestellung darf insbesondere nicht erfolgen, wenn die Person
+
+1. nicht in geordneten wirtschaftlichen Verhältnissen lebt,
+
+2. infolge strafgerichtlicher Verurteilung keine Fähigkeit zur Bekleidung öffentlicher Ämter besitzt oder
+
+3. sich so verhalten hat, dass die Besorgnis begründet ist, sie werde die Pflichten des Lohnsteuerhilfevereins nicht erfüllen.
+
+### § 21 — Vertreterversammlung
+
+(1) An die Stelle der Mitgliederversammlung eines Lohnsteuerhilfevereins kann eine Vertreterversammlung treten, sofern durch sie eine ausreichende Wahrnehmung der Interessen der Mitglieder gewährleistet ist. Die Vorschriften über Mitgliederversammlungen gelten für Vertreterversammlungen sinngemäß.
+
+(2) Als Vertreter kann jedes Mitglied des Lohnsteuerhilfevereins gewählt werden, das nicht dem Vorstand angehört. Vertreter können nicht durch Bevollmächtigte vertreten werden.
+
+## Zweiter Unterabschnitt: Pflichten
+
+### § 22 — Allgemeine Pflichten der Lohnsteuerhilfevereine
+
+(1) Die geschäftsmäßige Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 ist sachgemäß, gewissenhaft, verschwiegen und unter Beachtung der Regelungen zur Werbung (§ 8 Absatz 1 und 2) zu erbringen. Sie darf nur durch Personen erbracht werden, die einer Beratungsstelle angehören.
+
+(2) Die Ausübung einer anderen wirtschaftlichen Tätigkeit in Verbindung mit der geschäftsmäßigen Hilfeleistung in Steuersachen ist verboten.
+
+(3) Personen, derer sich der Lohnsteuerhilfeverein bei der geschäftsmäßigen Hilfeleistung in Steuersachen bedient, sind in Textform zur Verschwiegenheit zu verpflichten und zur Einhaltung der in den Absätzen 1 und 2 bezeichneten Pflichten anzuhalten. § 62a gilt entsprechend.
+
+### § 23 — Aufzeichnungs- und Aufbewahrungspflichten
 
 (1) Der Lohnsteuerhilfeverein hat sämtliche Einnahmen und Ausgaben fortlaufend und vollständig aufzuzeichnen. Die Aufzeichnungen sind unverzüglich und in deutscher Sprache vorzunehmen.
 
@@ -468,143 +623,127 @@ Der Verein ist verpflichtet, die Bezeichnung "Lohnsteuerhilfeverein" in den Name
 
 (3) Der Lohnsteuerhilfeverein hat bei Beginn seiner Tätigkeit und am Ende eines jeden Geschäftsjahres auf Grund einer für diesen Zeitpunkt vorgenommenen Bestandsaufnahme seine Vermögenswerte und Schulden aufzuzeichnen und in einer Vermögensübersicht zusammenzustellen.
 
-(4) Die Belege und sonstigen Unterlagen sind geordnet zu sammeln und sechs Jahre aufzubewahren. Die Aufzeichnungen der Einnahmen und Ausgaben und die Vermögensübersichten sind zehn Jahre aufzubewahren. Im übrigen gelten für die Aufbewahrung der Belege, sonstigen Unterlagen, Aufzeichnungen und Vermögensübersichten die Vorschriften des Handelsgesetzbuchs über die Aufbewahrung von Bilanzen, Inventaren, Belegen und sonstigen Unterlagen entsprechend.
+(4) Für die Aufbewahrung von Belegen und sonstigen Unterlagen, Aufzeichnungen über Einnahmen und Ausgaben sowie Vermögensübersichten gelten die Vorschriften des Handelsgesetzbuchs über die Aufbewahrung von Belegen, sonstigen Unterlagen, Bilanzen und Inventaren entsprechend. Abweichend davon sind Belege und sonstige Unterlagen sechs Jahre, Aufzeichnungen und Vermögensübersichten zehn Jahre aufzubewahren.
 
-(5) Sonstige Vorschriften über Aufzeichnungs- und Buchführungspflichten bleiben unberührt.
+(5) Die Handakten über die geschäftsmäßige Hilfeleistung in Steuersachen sind für eine Dauer von zehn Jahren nach Abschluss der Tätigkeit des Lohnsteuerhilfevereins in der jeweiligen Steuersache des Mitglieds aufzubewahren. § 66 ist sinngemäß anzuwenden.
 
-### § 22 — Geschäftsprüfung
+(6) Sonstige Vorschriften über Aufzeichnungs- und Buchführungspflichten bleiben unberührt.
 
-(1) Der Lohnsteuerhilfeverein hat die Vollständigkeit und Richtigkeit der Aufzeichnungen und der Vermögensübersicht (§ 21 Abs. 1 bis 3) sowie die Übereinstimmung der tatsächlichen Geschäftsführung mit den satzungsmäßigen Aufgaben des Lohnsteuerhilfevereins jährlich innerhalb von sechs Monaten nach Beendigung des Geschäftsjahres durch einen oder mehrere Geschäftsprüfer prüfen zu lassen.
+### § 24 — Mitteilungspflichten; Verzeichnisauszug
 
-(2) Zu Geschäftsprüfern können nur bestellt werden
+(1) Der Lohnsteuerhilfeverein hat der für den Sitz seiner Beratungsstelle zuständigen Aufsichtsbehörde unverzüglich mitzuteilen:
 
-1. Personen und Gesellschaften, die nach § 3 zu unbeschränkter Hilfeleistung in Steuersachen befugt sind,
+1. die Eröffnung, die Verlegung und die Schließung der Beratungsstelle,
 
-2. Prüfungsverbände, zu deren satzungsmäßigem Zweck die regelmäßige oder außerordentliche Prüfung der Mitglieder gehört, wenn mindestens ein gesetzlicher Vertreter des Verbandes Steuerberater, Steuerbevollmächtigter, Rechtsanwalt, niedergelassener europäischer Rechtsanwalt, Wirtschaftsprüfer oder vereidigter Buchprüfer ist.
+2. die Bestellung und die Abberufung der Leitung der Beratungsstelle sowie
 
-(3) Als Geschäftsprüfer dürfen keine Personen tätig sein, bei denen die Besorgnis der Befangenheit besteht, insbesondere weil sie Vorstandsmitglied, besonderer Vertreter oder Angestellter des zu prüfenden Lohnsteuerhilfevereins sind.
+3. die Personen, derer er sich bei der Hilfeleistung in Steuersachen bedient.
 
-(4) Den Geschäftsprüfern ist Einsicht in die Bücher und Aufzeichnungen sowie den Schriftwechsel des Vereins zu gewähren und eine Untersuchung des Kassenbestandes und der Bestände an sonstigen Vermögenswerten zu gestatten. Ihnen sind alle Aufklärungen und Nachweise zu geben, die für die Durchführung einer sorgfältigen Prüfung notwendig sind.
+(2) Die Aufsichtsbehörde übermittelt dem Lohnsteuerhilfeverein, der die Beratungsstelle unterhält, einen Auszug des Eintrags dieser Beratungsstelle aus dem elektronischen Verzeichnis der Lohnsteuerhilfevereine.
 
-(5) Die Geschäftsprüfer sind zu gewissenhafter und unparteiischer Prüfung und zur Verschwiegenheit verpflichtet. Sie dürfen Geschäftsgeheimnisse, die sie bei der Wahrnehmung ihrer Obliegenheiten erfahren haben, nicht unbefugt verwerten. Wer seine Obliegenheiten vorsätzlich oder grob fahrlässig verletzt, haftet dem Lohnsteuerhilfeverein für den daraus entstehenden Schaden. Mehrere Personen haften als Gesamtschuldner.
+### § 25 — Haftpflichtversicherung; Haftungsausschluss
 
-(6) Die Geschäftsprüfer haben über das Ergebnis der Prüfung dem Vorstand des Lohnsteuerhilfevereins unverzüglich schriftlich zu berichten.
+(1) Lohnsteuerhilfevereine sind verpflichtet, eine Haftpflichtversicherung abzuschließen und während der Dauer ihrer Anerkennung aufrechtzuerhalten.
 
-(7) Der Lohnsteuerhilfeverein hat
+(2) Die Haftpflichtversicherung muss die Haftpflichtgefahren für Vermögensschäden, die sich aus der Tätigkeit des Lohnsteuerhilfevereins ergeben, angemessen decken. Der Versicherungsschutz muss sich auch auf solche Vermögensschäden erstrecken, für die der Lohnsteuerhilfeverein nach § 278 oder § 831 des Bürgerlichen Gesetzbuches einzustehen hat.
 
-1. innerhalb eines Monats nach Erhalt des Prüfungsberichts spätestens jedoch neun Monate nach Beendigung des Geschäftsjahres eine Abschrift hiervon der zuständigen Aufsichtsbehörde zuzuleiten;
+(3) Die Versicherung muss bei einem im Inland zum Geschäftsbetrieb befugten Versicherungsunternehmen zu den nach Maßgabe des Versicherungsaufsichtsgesetzes eingereichten allgemeinen Versicherungsbedingungen genommen werden.
 
-2. innerhalb von sechs Monaten nach Erhalt des Prüfungsberichts den wesentlichen Inhalt der Prüfungsfeststellungen den Mitgliedern schriftlich bekanntzugeben.
+(4) Zuständige Stelle im Sinne des § 117 Absatz 2 des Versicherungsvertragsgesetzes ist die für den Lohnsteuerhilfeverein zuständige Aufsichtsbehörde.
 
-### § 23 — Ausübung der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nummer 11, Beratungsstellen
+(5) Bei der geschäftsmäßigen Hilfeleistung in Steuersachen kann die Haftung des Vereins für das Verschulden seiner Organe und Angestellten nicht ausgeschlossen werden.
 
-(1) Die Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 darf nur durch Personen ausgeübt werden, die einer Beratungsstelle angehören. Für jede Beratungsstelle ist ein Leiter zu bestellen. Er darf gleichzeitig nur eine weitere Beratungsstelle leiten.
+### § 26 — Geschäftsprüfung
 
-(2) Der Lohnsteuerhilfeverein muß in dem Bezirk der Aufsichtsbehörde, in dem er seinen Sitz hat, mindestens eine Beratungsstelle unterhalten. Die Unterhaltung von Beratungsstellen in Bezirken anderer Aufsichtsbehörden ist zulässig.
+(1) Der Lohnsteuerhilfeverein hat die Vollständigkeit und Richtigkeit der Aufzeichnungen und der Vermögensübersicht nach § 23 Absatz 1 und 3 sowie die Übereinstimmung der tatsächlichen Geschäftsführung mit den satzungsmäßigen Aufgaben des Lohnsteuerhilfevereins jährlich durch einen Geschäftsprüfer prüfen zu lassen. Die Prüfung muss spätestens acht Monate nach Beendigung des Geschäftsjahres abgeschlossen sein.
 
-(3) Der Lohnsteuerhilfeverein darf zum Leiter einer Beratungsstelle nur Personen bestellen, die
+(2) Zu Geschäftsprüfern können nur bestellt werden:
 
-1. zu dem in § 3 Satz 1 Nummer 1 bezeichneten Personenkreis gehören oder
+1. Personen und Gesellschaften im Sinne des § 3 sowie
 
-2. eine Abschlußprüfung in einem kaufmännischen Ausbildungsberuf bestanden haben oder eine andere gleichwertige Vorbildung besitzen und nach Abschluß der Ausbildung drei Jahre in einem Umfang von mindestens 16 Wochenstunden auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern praktisch tätig gewesen sind oder
+2. Prüfungsverbände, zu deren satzungsmäßigem Zweck die regelmäßige oder außerordentliche Prüfung ihrer Mitglieder gehört, wenn mindestens ein gesetzlicher Vertreter des Verbandes eine Person im Sinne des § 3 Satz 1 Nummer 1 ist.
 
-3. mindestens drei Jahre auf den für die Beratungsbefugnis nach § 4 Nr. 11 einschlägigen Gebieten des Einkommensteuerrechts in einem Umfang von mindestens 16 Wochenstunden praktisch tätig gewesen sind; auf die mindestens dreijährige Tätigkeit können Ausbildungszeiten nicht angerechnet werden.
+(3) Als Geschäftsprüfer dürfen keine Personen tätig sein, bei denen die Besorgnis der Befangenheit besteht.
 
-(4) Der Lohnsteuerhilfeverein hat der für den Sitz der Beratungsstelle zuständigen Aufsichtsbehörde mitzuteilen
+(4) Geschäftsprüfern ist Einsicht in Belege und sonstige Unterlagen, Aufzeichnungen über Einnahmen und Ausgaben sowie Vermögensübersichten des Lohnsteuerhilfevereins zu gewähren sowie eine Feststellung des Kassenbestandes und der Bestände an sonstigen Vermögenswerten zu gestatten. Ihnen sind alle Erklärungen und Nachweise zugänglich zu machen, die für die Durchführung einer sorgfältigen Geschäftsprüfung notwendig sind.
 
-1. die Eröffnung, die Schließung sowie die Änderung der Anschrift einer Beratungsstelle;
+(5) Geschäftsprüfer sind zur gewissenhaften und unparteiischen Prüfung sowie zur Verschwiegenheit verpflichtet. Sie dürfen Geschäftsgeheimnisse, die sie bei der Wahrnehmung ihrer Tätigkeit erfahren haben, nicht unbefugt verwerten. Geschäftsprüfer, die ihre Obliegenheiten vorsätzlich oder grob fahrlässig verletzen, haften dem Lohnsteuerhilfeverein für einen daraus entstehenden Schaden. Mehrere Personen haften als Gesamtschuldner.
 
-2. die Bestellung oder Abberufung des Leiters einer Beratungsstelle;
+(6) Geschäftsprüfer haben über das Ergebnis der Geschäftsprüfung dem Vorstand des Lohnsteuerhilfevereins unverzüglich schriftlich zu berichten.
 
-3. die Personen, deren sich der Verein bei der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 bedient.
+(7) Nach Erhalt des Prüfungsberichts hat der Lohnsteuerhilfeverein
 
-(5) Der Mitteilung über die Bestellung des Leiters einer Beratungsstelle ist ein Nachweis darüber beizufügen, daß die Voraussetzungen des Absatzes 3 erfüllt sind.
+1. innerhalb eines Monats der zuständigen Aufsichtsbehörde eine Abschrift zuzuleiten und
 
-(6) Eine Beratungsstelle darf ihre Tätigkeit nur ausüben, wenn sie und der Beratungsstellenleiter nach Überprüfung der in Absatz 3 genannten Voraussetzungen bei der zuständigen Aufsichtsbehörde (§ 27 Abs. 2) im Verzeichnis der Lohnsteuerhilfevereine eingetragen sind.
+2. innerhalb von sechs Monaten seinen Mitgliedern den wesentlichen Inhalt in Textform bekanntzugeben.
 
-### § 24 — Abwicklung der schwebenden Steuersachen im Rahmen der Befugnis nach § 4 Nummer 11
+## Dritter Unterabschnitt: Aufsicht
 
-(1) Ist die Anerkennung als Lohnsteuerhilfeverein erloschen, zurückgenommen oder widerrufen worden, so kann die Aufsichtsbehörde auf Antrag erlauben, daß der Verein einen Beauftragten zur Abwicklung der schwebenden Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 bestellt.
+### § 27 — Zuständige Aufsichtsbehörde
 
-(2) Zum Beauftragten darf nur bestellt werden, wer die in § 23 Abs. 3 bezeichneten Voraussetzungen erfüllt.
+(1) Zuständige Aufsichtsbehörde ist die Oberfinanzdirektion oder die durch die Landesregierung bestimmte Landesfinanzbehörde. Sie führt die Aufsicht über die Lohnsteuerhilfevereine, die ihren Sitz im Bezirk der Aufsichtsbehörde haben.
 
-(3) Die Erlaubnis nach Absatz 1 darf längstens für die Dauer von sechs Monaten erteilt werden; sie kann jederzeit widerrufen werden.
+(2) Der Aufsicht durch die Aufsichtsbehörde unterliegen auch alle im Bezirk der Aufsichtsbehörde bestehenden Beratungsstellen. Die im Rahmen dieser Aufsicht getroffenen Feststellungen und Maßnahmen sind der für den Sitz des Lohnsteuerhilfevereins zuständigen Aufsichtsbehörde mitzuteilen.
 
-(4) § 70 Abs. 2 und 3 gilt sinngemäß.
+### § 28 — Pflicht zum Erscheinen vor der Aufsichtsbehörde
 
-### § 25 — Haftungsausschluss, Haftpflichtversicherung
+(1) Die Mitglieder des Vorstandes eines Lohnsteuerhilfevereins und die Personen, derer sich der Lohnsteuerhilfeverein bei der Hilfeleistung in Steuersachen bedient, haben auf Verlangen der Aufsichtsbehörde vor dieser zu erscheinen sowie der Aufsichtsbehörde Auskunft zu erteilen und Handakten und Geschäftsdokumente des Lohnsteuerhilfevereins vorzulegen.
 
-(1) Bei der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 für die Mitglieder kann die Haftung des Vereins für das Verschulden seiner Organe und Angestellten nicht ausgeschlossen werden.
+(2) Liegen die in Absatz 1 genannten Handakten und Geschäftsdokumente in elektronischer Form vor, kann die Aufsichtsbehörde verlangen, dass sie ihr nach ihren Vorgaben in einem maschinell auswertbaren Format zur Verfügung gestellt werden.
 
-(2) Die Lohnsteuerhilfevereine müssen gegen die sich aus der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 ergebenden Haftpflichtgefahren angemessen versichert sein. Zuständige Stelle im Sinne des § 117 Abs. 2 des Versicherungsvertragsgesetzes ist die Aufsichtsbehörde.
+### § 28a — Befugnisse der Aufsichtsbehörde
 
-(3) (weggefallen)
+(1) Die mit der Aufsicht betrauten Amtsträger der Aufsichtsbehörde sind berechtigt, die Geschäftsräume der Lohnsteuerhilfevereine während der üblichen Geschäfts- und Arbeitszeiten zu betreten, um Prüfungen vorzunehmen oder sonstige Feststellungen zu treffen, die zur Ausübung der Aufsicht erforderlich sind. Eine Prüfung ist auch in den Geschäftsräumen der Vorstandsmitglieder des Lohnsteuerhilfevereins und derjenigen Personen zulässig, derer sich der Lohnsteuerhilfeverein bei der Hilfeleistung in Steuersachen bedient.
 
-### § 26 — Allgemeine Pflichten der Lohnsteuerhilfevereine
+(2) Die von der Prüfung nach Absatz 1 Betroffenen haben den mit der Prüfung betrauten Amtsträgern auf Verlangen Auskunft zu erteilen sowie Handakten und Geschäftsdokumente des Lohnsteuerhilfevereins vorzulegen, soweit dies zur Durchführung der Maßnahmen nach Absatz 1 erforderlich ist. § 28 Absatz 2 gilt entsprechend.
 
-(1) Die Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 ist sachgemäß, gewissenhaft, verschwiegen und unter Beachtung der Regelungen zur Werbung (§ 8) auszuüben.
+(3) Liegen der Aufsichtsbehörde Hinweise vor, die ernsthafte Zweifel daran begründen, dass die Leitung einer Beratungsstelle die Voraussetzungen des § 20 Absatz 2 und 3 erfüllt oder dass in einer Beratungsstelle die in § 22 bezeichneten Pflichten eingehalten werden, so sind der Lohnsteuerhilfeverein und die Leitung der Beratungsstelle hierzu zu hören. Im Fall von Pflichtverletzungen ist die Möglichkeit einzuräumen, innerhalb einer angemessenen, von der Aufsichtsbehörde zu bestimmenden Frist einen gesetzmäßigen Zustand herbeizuführen.
 
-(2) Die Ausübung einer anderen wirtschaftlichen Tätigkeit in Verbindung mit der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 ist nicht zulässig.
+(4) Ist für eine Beratungsstelle keine Leitung bestellt, so ist der Lohnsteuerhilfeverein zu hören und ihm die Möglichkeit einzuräumen, innerhalb einer angemessenen, von der Aufsichtsbehörde zu bestimmenden Frist eine Leitung zu bestellen.
 
-(3) Alle Personen, deren sich der Verein bei der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 bedient, sind zur Einhaltung der in den Absätzen 1 und 2 bezeichneten Pflichten anzuhalten.
+(5) Die Aufsichtsbehörde kann die Schließung einer Beratungsstelle anordnen, wenn
 
-(4) Die Handakten über die Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 sind auf die Dauer von zehn Jahren nach Abschluß der Tätigkeit des Vereins in der Steuersache des Mitgliedes aufzubewahren. § 66 ist sinngemäß anzuwenden.
+1. für diese keine Leitung bestellt ist,
 
-## Vierter Unterabschnitt: Aufsicht
+2. deren Leitung die Voraussetzungen des § 20 Absatz 2 oder 3 nicht erfüllt oder
 
-### § 27 — Aufsichtsbehörde
+3. in dieser die Einhaltung der Pflichten nach § 22 nicht gewährleistet ist.
 
-(1) Aufsichtsbehörde ist die Oberfinanzdirektion oder die durch die Landesregierung bestimmte Landesfinanzbehörde. Sie führt die Aufsicht über die Lohnsteuerhilfevereine, die ihren Sitz im Bezirk der Aufsichtsbehörde haben.
+### § 29 — Unterrichtung über Mitgliederversammlungen und Teilnahme der Aufsichtsbehörde
 
-(2) Der Aufsicht durch die Aufsichtsbehörde unterliegen auch alle im Bezirk der Aufsichtsbehörde bestehenden Beratungsstellen. Die im Wege der Aufsicht getroffenen Feststellungen sind der für den Sitz des Lohnsteuerhilfevereins zuständigen Aufsichtsbehörde mitzuteilen.
+(1) Lohnsteuerhilfevereine haben die Aufsichtsbehörde über bevorstehende Mitgliederversammlungen spätestens zwei Wochen im Voraus zu unterrichten.
 
-(3) Die Finanzbehörden teilen der zuständigen Aufsichtsbehörde die ihnen bekannten Tatsachen mit, die den Verdacht begründen, daß ein Lohnsteuerhilfeverein gegen Vorschriften dieses Gesetzes verstoßen hat.
+(2) Die Aufsichtsbehörde ist berechtigt, an der Mitgliederversammlung teilzunehmen.
 
-### § 28 — Pflicht zum Erscheinen vor der Aufsichtsbehörde, Befugnisse der Aufsichtsbehörde
+(3) Die Absätze 1 und 2 gelten für Vertreterversammlungen entsprechend.
 
-(1) Die Mitglieder des Vorstandes eines Lohnsteuerhilfevereins und die Personen, deren sich der Verein bei der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 bedient, haben auf Verlangen vor der Aufsichtsbehörde zu erscheinen, Auskunft zu geben sowie Handakten und Geschäftsunterlagen vorzulegen.
+### § 30 — Elektronisches Verzeichnis der Lohnsteuerhilfevereine
 
-(2) Die mit der Aufsicht betrauten Amtsträger sind berechtigt, die Geschäftsräume der Lohnsteuerhilfevereine und der in Absatz 1 bezeichneten Personen während der Geschäfts- und Arbeitszeiten zu betreten, um Prüfungen vorzunehmen oder sonst Feststellungen zu treffen, die zur Ausübung der Aufsicht für erforderlich gehalten werden.
+(1) Die Aufsichtsbehörden führen ein elektronisches Verzeichnis über
 
-(3) Liegen der zuständigen Aufsichtsbehörde Hinweise vor, die ernsthafte Zweifel begründen, dass die zum Leiter der Beratungsstelle bestellte Person nicht die in § 23 Absatz 3 bezeichneten Voraussetzungen erfüllt oder dass in einer Beratungsstelle die Einhaltung der in § 26 bezeichneten Pflichten nicht gewährleistet ist, sind Beratungsstellenleitung und Lohnsteuerhilfeverein hierzu zu hören. Ihnen ist die Möglichkeit zu gewähren, innerhalb einer angemessenen, von der Aufsichtsbehörde zu bestimmenden Frist den dem Gesetz entsprechenden Zustand herbeizuführen.
+1. die Lohnsteuerhilfevereine, die in ihrem Bezirk ihren Sitz haben, und
 
-(4) Ist für eine Beratungsstelle ein Leiter nicht vorhanden, ist der betreffende Lohnsteuerhilfeverein zu hören und ihm die Möglichkeit zu gewähren, innerhalb einer angemessenen, von der Aufsichtsbehörde zu bestimmenden Frist eine natürliche Person, die die Voraussetzungen des § 23 Absatz 3 erfüllt, als Leiter zu bestellen.
+2. die Beratungsstellen, die in ihrem Bezirk bestehen.
 
-(5) Ist für eine Beratungsstelle ein Leiter nicht vorhanden oder erfüllt die zum Leiter bestellte Person nicht die in § 23 Absatz 3 bezeichneten Voraussetzungen oder ist in einer Beratungsstelle die Einhaltung der in § 26 bezeichneten Pflichten nicht gewährleistet, so kann die Aufsichtsbehörde die Schließung dieser Beratungsstelle anordnen.
+(2) Ein Auszug einzelner Daten aus dem elektronischen Verzeichnis der Lohnsteuerhilfevereine steht jedem zu, der ein berechtigtes Interesse darlegt.
 
-### § 29 — Teilnahme der Aufsichtsbehörde an Mitgliederversammlungen
+## Vierter Unterabschnitt: Verordnungsermächtigung
 
-(1) Von bevorstehenden Mitgliederversammlungen ist die Aufsichtsbehörde spätestens zwei Wochen vorher zu unterrichten.
+### § 31 — Durchführung der Vorschriften über die Lohnsteuerhilfevereine; Verordnungsermächtigung
 
-(2) Die Aufsichtsbehörde ist berechtigt, zur Teilnahme an der Mitgliederversammlung Vertreter zu entsenden.
+(1) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Folgendes zu bestimmen:
 
-### § 30 — Verzeichnis der Lohnsteuerhilfevereine
+1. das Verfahren zur Anerkennung als Lohnsteuerhilfeverein,
 
-(1) Die Aufsichtsbehörden führen ein Verzeichnis über
+2. die Verfahren zur Eröffnung, Verlegung und Schließung einer Beratungsstelle,
 
-1. die Lohnsteuerhilfevereine, die im Bezirk der Aufsichtsbehörde ihren Sitz haben;
+3. das Verfahren zur Bestellung der Leitung einer Beratungsstelle sowie die hierbei erforderlichen Erklärungen und Nachweise,
 
-2. die im Bezirk der Aufsichtsbehörde bestehenden Beratungsstellen.
+4. den Abschluss und die Aufrechterhaltung der Haftpflichtversicherung, den Inhalt, den Umfang und die Ausschlüsse des Versicherungsvertrags sowie die Höhe der Mindestversicherungssummen,
 
-(2) Die Einsicht in das Verzeichnis ist jedem gestattet, der ein berechtigtes Interesse darlegt.
+5. die Einrichtung und Führung des elektronischen Verzeichnisses der Lohnsteuerhilfevereine sowie die sich auf die Eintragung beziehenden Meldepflichten der Lohnsteuerhilfevereine.
 
-## Fünfter Unterabschnitt: Verordnungsermächtigung
-
-### § 31 — Durchführungsbestimmungen zu den Vorschriften über die Lohnsteuerhilfevereine
-
-(1) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Bestimmungen zu erlassen
-
-1. über das Verfahren bei der Anerkennung als Lohnsteuerhilfeverein,
-
-2. über Einrichtung und Führung des Verzeichnisses nach § 30 Abs. 1 sowie über die sich auf die Eintragung beziehenden Meldepflichten der Lohnsteuerhilfevereine,
-
-3. über die Verfahren bei der Eröffnung, der Schließung sowie der Änderung einer Anschrift von Beratungsstellen und bei der Bestellung von Beratungsstellenleitern;
-
-4. über die zur Bestellung eines Beratungsstellenleiters erforderlichen Erklärungen und Nachweise;
-
-5. über den Abschluss und die Aufrechterhaltung der Haftpflichtversicherung, den Inhalt, den Umfang und die Ausschlüsse des Versicherungsvertrages sowie über die Höhe der Mindestdeckungssummen.
-
-(2) Die Landesregierungen werden ermächtigt, die den Oberfinanzdirektionen nach dem Zweiten Abschnitt des Ersten Teils zugewiesenen Aufgaben auf eine andere Landesfinanzbehörde zu übertragen. Diese Aufgaben können durch Vereinbarung auch auf eine Landesfinanzbehörde eines anderen Landes übertragen werden. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf die jeweils für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.
+(2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die den Oberfinanzdirektionen nach diesem Abschnitt zugewiesenen Aufgaben auf eine andere Landesfinanzbehörde zu übertragen. Diese Aufgaben können mit Zustimmung des anderen Landes auch auf eine Landesfinanzbehörde eines anderen Landes übertragen werden. Die Landesregierungen können die Ermächtigung nach Satz 1 durch Rechtsverordnung auf die jeweils für die Finanzverwaltung zuständige oberste Landesbehörde übertragen.
 
 ## Erster Abschnitt: Allgemeine Vorschriften
 
@@ -626,8 +765,7 @@ Steuerberater, Steuerbevollmächtigte und Berufsausübungsgesellschaften haben d
 
 (2) Weitere Beratungsstellen können unterhalten werden, soweit dadurch die Erfüllung der Berufspflichten nicht beeinträchtigt wird. Leiter der weiteren Beratungsstelle muss jeweils ein anderer Steuerberater oder Steuerbevollmächtigter sein, der seine berufliche Niederlassung am Ort der Beratungsstelle oder in deren Nahbereich hat. Satz 2 gilt nicht, wenn die weitere Beratungsstelle in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz liegt. Die für die berufliche Niederlassung zuständige Steuerberaterkammer kann auf Antrag eine Ausnahme von Satz 2 zulassen. Liegt die weitere Beratungsstelle in einem anderen Kammerbezirk, ist vor der Erteilung der Ausnahmegenehmigung die für die weitere Beratungsstelle zuständige Steuerberaterkammer zu hören. Eine Ausnahmegenehmigung ist nur für eine weitere Beratungsstelle des Steuerberaters oder Steuerbevollmächtigten zulässig.
 
-## Erster Unterabschnitt: Persönliche
-Voraussetzungen
+## Erster Unterabschnitt: Persönliche Voraussetzungen
 
 ### § 35 — Zulassung zur Prüfung, Befreiung von der Prüfung, organisatorische Durchführung der Prüfung, Abnahme der Prüfung, Wiederholung der Prüfung und Besetzung des Prüfungsausschusses
 
@@ -648,6 +786,8 @@ Voraussetzungen
 1. ein wirtschaftswissenschaftliches oder rechtswissenschaftliches Hochschulstudium oder ein anderes Hochschulstudium mit wirtschaftswissenschaftlicher Fachrichtung erfolgreich abgeschlossen hat und
 
 2. danach praktisch tätig gewesen ist.
+
+Die praktische Tätigkeit muss über einen Zeitraum von mindestens drei Jahren ausgeübt worden sein, wenn die Regelstudienzeit des Hochschulstudiums nach Satz 1 Nr. 1 weniger als vier Jahre beträgt, sonst über einen Zeitraum von mindestens zwei Jahren. Wurde in einem Hochschulstudium nach Satz 1 Nr. 1 ein erster berufsqualifizierender Abschluss und in einem, einen solchen ersten Abschluss voraussetzenden, weiteren Hochschulstudium nach Satz 1 Nr. 1 ein weiterer berufsqualifizierender Abschluss erworben, werden die Regelstudienzeiten beider Studiengänge zusammengerechnet; Zeiten der praktischen Tätigkeit werden berücksichtigt, soweit sie nach dem Erwerb des ersten berufsqualifizierenden Abschlusses liegen.
 
 (2) Ein Bewerber ist zur Steuerberaterprüfung auch zuzulassen, wenn er
 
@@ -685,6 +825,8 @@ Voraussetzungen
 
 8. Berufsrecht.
 
+Nicht erforderlich ist, dass sämtliche Gebiete Gegenstand der Prüfung sind.
+
 ### § 37a — Prüfung in Sonderfällen
 
 (1) Wirtschaftsprüfer und vereidigte Buchprüfer sowie Bewerber, die die Prüfung als Wirtschaftsprüfer oder vereidigter Buchprüfer bestanden haben, können auf Antrag die Steuerberaterprüfung in verkürzter Form ablegen. Dabei entfallen die in § 37 Absatz 3 Satz 1 Nummer 5 bis 7 genannten Prüfungsgebiete. Die Prüfung gliedert sich in einen schriftlichen Teil aus zwei Aufsichtsarbeiten und eine mündliche Prüfung.
@@ -698,6 +840,8 @@ Voraussetzungen
 2. von dem sie ausstellenden anderen Mitgliedstaat oder Vertragsstaat oder der Schweiz als den Nachweisen nach Satz 2 gleichwertig anerkannt wurden und
 
 3. in Bezug auf die Aufnahme oder Ausübung des Berufs des Steuerberaters dieselben Rechte verleihen oder auf die Ausübung des Berufs des Steuerberaters vorbereiten.
+
+Nachweisen nach Satz 2 gleichgestellt sind ferner solche, die Berufsqualifikationen bescheinigen, die zwar nicht den Erfordernissen der Rechts- und Verwaltungsvorschriften des Herkunftsmitgliedstaates für die Aufnahme und Ausübung des Berufs des Steuerberaters entsprechen, ihrem Inhaber jedoch nach dem Recht des Herkunftsmitgliedstaates erworbene Rechte nach den dort maßgeblichen Vorschriften verleihen. Bewerber aus Staaten, in denen der Beruf des Steuerberaters nicht reglementiert ist, müssen diesen Beruf zusätzlich in den vorhergehenden zehn Jahren mindestens ein Jahr in einem Umfang von mindestens 16 Wochenstunden in einem Mitgliedstaat oder Vertragsstaat oder der Schweiz ausgeübt haben. Die zuständige Behörde nach Satz 1 muss bescheinigen, dass der Inhaber auf die Ausübung des Berufs vorbereitet wurde. Die Pflicht zum Nachweis der einjährigen Berufserfahrung entfällt, wenn durch den Ausbildungsnachweis ein reglementierter Ausbildungsgang bestätigt wird.
 
 (3a) Die zuständige Behörde hat dem Bewerber den Empfang der Unterlagen innerhalb eines Monats zu bestätigen und gegebenenfalls mitzuteilen, welche Unterlagen fehlen. Die Eignungsprüfung ist spätestens sechs Monate nach der Entscheidung über die Zulassung zur Eignungsprüfung anzusetzen.
 
@@ -727,9 +871,17 @@ Voraussetzungen
 
 2. ehemalige Finanzrichter, die mindestens zehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern tätig gewesen sind;
 
-3. ehemalige Beamte des höheren Dienstes und vergleichbare Angestelltea)der Finanzverwaltung, die im höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens zehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachgebietsleiter oder mindestens in gleichwertiger Stellung tätig gewesen sind,b)der gesetzgebenden Körperschaften, der Gerichte der Finanzgerichtsbarkeit sowie der obersten Behörden und der Rechnungsprüfungsbehörden des Bundes und der Länder, die im höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens zehn Jahre überwiegend auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachgebietsleiter oder mindestens in gleichwertiger Stellung tätig gewesen sind; die Angestellten der Fraktionen des Deutschen Bundestages gelten als Bedienstete der gesetzgebenden Körperschaften im Sinne dieser Vorschrift; der Finanzverwaltung, die im höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens zehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachgebietsleiter oder mindestens in gleichwertiger Stellung tätig gewesen sind, der gesetzgebenden Körperschaften, der Gerichte der Finanzgerichtsbarkeit sowie der obersten Behörden und der Rechnungsprüfungsbehörden des Bundes und der Länder, die im höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens zehn Jahre überwiegend auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachgebietsleiter oder mindestens in gleichwertiger Stellung tätig gewesen sind; die Angestellten der Fraktionen des Deutschen Bundestages gelten als Bedienstete der gesetzgebenden Körperschaften im Sinne dieser Vorschrift;
+3. ehemalige Beamte des höheren Dienstes und vergleichbare Angestellte
 
-4. ehemalige Beamte des gehobenen Dienstes und vergleichbare Angestelltea)der Finanzverwaltung, die im gehobenen oder höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens fünfzehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachbearbeiter oder mindestens in gleichwertiger Stellung tätig gewesen sind,b)der gesetzgebenden Körperschaften, der Gerichte der Finanzgerichtsbarkeit sowie der obersten Behörden und der Rechnungsprüfungsbehörden des Bundes und der Länder, die im gehobenen oder höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens fünfzehn Jahre überwiegend auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachbearbeiter oder mindestens in gleichwertiger Stellung tätig gewesen sind; die Angestellten der Fraktionen des Deutschen Bundestages gelten als Bedienstete der gesetzgebenden Körperschaften im Sinne dieser Vorschrift. der Finanzverwaltung, die im gehobenen oder höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens fünfzehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachbearbeiter oder mindestens in gleichwertiger Stellung tätig gewesen sind, der gesetzgebenden Körperschaften, der Gerichte der Finanzgerichtsbarkeit sowie der obersten Behörden und der Rechnungsprüfungsbehörden des Bundes und der Länder, die im gehobenen oder höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens fünfzehn Jahre überwiegend auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachbearbeiter oder mindestens in gleichwertiger Stellung tätig gewesen sind; die Angestellten der Fraktionen des Deutschen Bundestages gelten als Bedienstete der gesetzgebenden Körperschaften im Sinne dieser Vorschrift.
+a) der Finanzverwaltung, die im höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens zehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachgebietsleiter oder mindestens in gleichwertiger Stellung tätig gewesen sind,
+
+b) der gesetzgebenden Körperschaften, der Gerichte der Finanzgerichtsbarkeit sowie der obersten Behörden und der Rechnungsprüfungsbehörden des Bundes und der Länder, die im höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens zehn Jahre überwiegend auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachgebietsleiter oder mindestens in gleichwertiger Stellung tätig gewesen sind; die Angestellten der Fraktionen des Deutschen Bundestages gelten als Bedienstete der gesetzgebenden Körperschaften im Sinne dieser Vorschrift;
+
+4. ehemalige Beamte des gehobenen Dienstes und vergleichbare Angestellte
+
+a) der Finanzverwaltung, die im gehobenen oder höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens fünfzehn Jahre auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachbearbeiter oder mindestens in gleichwertiger Stellung tätig gewesen sind,
+
+b) der gesetzgebenden Körperschaften, der Gerichte der Finanzgerichtsbarkeit sowie der obersten Behörden und der Rechnungsprüfungsbehörden des Bundes und der Länder, die im gehobenen oder höheren Dienst oder als Angestellter in vergleichbaren Vergütungsgruppen mindestens fünfzehn Jahre überwiegend auf dem Gebiet der von den Bundes- oder Landesfinanzbehörden verwalteten Steuern als Sachbearbeiter oder mindestens in gleichwertiger Stellung tätig gewesen sind; die Angestellten der Fraktionen des Deutschen Bundestages gelten als Bedienstete der gesetzgebenden Körperschaften im Sinne dieser Vorschrift.
 
 (2) § 36 Abs. 3 und 4 gilt auch für die Befreiung von der Prüfung. Personen, die unter Absatz 1 Nr. 2 bis 4 fallen, sowie Professoren an staatlichen verwaltungsinternen Fachhochschulen mit Ausbildungsgängen für den öffentlichen Dienst können erst nach dem Ausscheiden aus dem öffentlichen Dienst oder dem Dienstverhältnis als Angestellter einer Fraktion des Deutschen Bundestages von der Prüfung befreit werden.
 
@@ -758,6 +910,8 @@ Voraussetzungen
 2. sie der Begünstigte durch Angaben erwirkt hat, die in wesentlicher Beziehung unrichtig oder unvollständig waren,
 
 3. ihre Rechtswidrigkeit dem Begünstigten bekannt oder infolge grober Fahrlässigkeit nicht bekannt war.
+
+Erstrecken sich die Rücknahmegründe nach Satz 1 nur auf die Zulassung zur Prüfung, ist auch die Prüfungsentscheidung zurückzunehmen. Nach einer Rücknahme gemäß Satz 1 oder Satz 2 gilt die Steuerberaterprüfung als nicht bestanden.
 
 (2) Die für die Finanzverwaltung zuständigen obersten Landesbehörden und die Steuerberaterkammern haben Tatsachen im Sinne des Absatzes 1 Satz 1 Nr. 1 bis 3 der zuständigen Steuerberaterkammer unverzüglich mitzuteilen. § 30 der Abgabenordnung steht diesen Mitteilungen nicht entgegen. Werden Tatsachen nach Absatz 1 Satz 1 Nr. 1 bis 3 während des Bestellungsverfahrens der zuständigen Steuerberaterkammer bekannt, so ruht dieses bis zum Ausgang des Verfahrens.
 
@@ -817,7 +971,7 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 (3) Zusätze, die auf einen akademischen Grad oder eine staatlich verliehene Graduierung hinweisen, sind erlaubt.
 
-(4) Die Bezeichnung "Steuerberater", "Steuerbevollmächtigter" oder "Steuerberatungsgesellschaft" darf nur führen, wer nach diesem Gesetz dazu berechtigt ist. Es ist unzulässig, zum Hinweis auf eine steuerberatende Tätigkeit andere Bezeichnungen zu verwenden. Satz 2 findet auf Rechtsanwälte, niedergelassene europäische Rechtsanwälte und Rechtsanwaltsgesellschaften keine Anwendung.
+(4) Die Bezeichnung „Steuerberater“, „Steuerberaterin“, „Steuerbevollmächtigter“ oder „Steuerbevollmächtigte“ darf nur führen, wer nach diesem Gesetz dazu berechtigt ist.
 
 ### § 44 — Bezeichnung "Landwirtschaftliche Buchstelle"
 
@@ -825,17 +979,17 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 (2) Die besondere Sachkunde im Sinne des Absatzes 1 Satz 1 ist durch eine mündliche Prüfung vor einem Sachkunde-Ausschuss nachzuweisen, der bei der Steuerberaterkammer zu bilden ist. Personen, die ihre besondere Sachkunde durch eine einschlägige Ausbildung nachweisen und mindestens drei Jahre buchführende land- und forstwirtschaftliche Betriebe steuerlich beraten haben, können auf Antrag von der mündlichen Prüfung befreit werden. Über den Antrag auf Befreiung entscheidet die zuständige Steuerberaterkammer im Benehmen mit der für die Landwirtschaft zuständigen obersten Landesbehörde oder der von ihr benannten Behörde und, soweit der Antragsteller Rechtsanwalt oder niedergelassener europäischer Rechtsanwalt ist, im Benehmen mit der für die berufliche Niederlassung des Antragstellers zuständigen Rechtsanwaltskammer.
 
-(2a) Partnerschaftsgesellschaften sind befugt, die Bezeichnung "Landwirtschaftliche Buchstelle" als Zusatz zum Namen zu führen, wenn mindestens ein Partner berechtigt ist, die Bezeichnung "Landwirtschaftliche Buchstelle" als Zusatz zur Berufsbezeichnung zu führen.
+(2a) (weggefallen)
 
 (3) Berufsausübungsgesellschaften sind befugt, die Bezeichnung "Landwirtschaftliche Buchstelle" als Zusatz zur Firma oder zum Namen zu führen, wenn mindestens ein gesetzlicher Vertreter berechtigt ist, diese Bezeichnung als Zusatz zur Berufsbezeichnung zu führen.
 
-(4) Vereine im Sinne des § 4 Nr. 8 sind befugt, als Zusatz zum Namen des Vereins die Bezeichnung "Landwirtschaftliche Buchstelle" zu führen.
+(4) Vereine im Sinne des § 4a sind befugt, als Zusatz zum Namen des Vereins die Bezeichnung "Landwirtschaftliche Buchstelle" zu führen.
 
-(5) Körperschaften des öffentlichen Rechts (§ 4 Nr. 3) und Personenvereinigungen im Sinne des § 4 Nr. 7, die eine Buchstelle für land- und forstwirtschaftliche Betriebe unterhalten, dürfen für diese Buchstelle die Bezeichnung "Landwirtschaftliche Buchstelle" benutzen, wenn der Leiter der Buchstelle berechtigt ist, diese Bezeichnung als Zusatz zur Berufsbezeichnung zu führen.
+(5) Wird eine Buchstelle für land- und forstwirtschaftliche Betriebe von einer nach § 4b Absatz 1 Satz 1 Nummer 1 zur geschäftsmäßigen Hilfeleistung in Steuersachen befugten Berufs- oder Interessenvereinigung oder einer nach § 4c Absatz 1 Nummer 2 zur geschäftsmäßigen Hilfeleistung in Steuersachen befugten Körperschaft des öffentlichen Rechts betrieben, so darf diese Buchstelle die Bezeichnung „Landwirtschaftliche Buchstelle“ nur führen, wenn die Leitung der Buchstelle zum Führen dieser Bezeichnung berechtigt ist.
 
-(6) Die Befugnis zur Führung der Bezeichnung "Landwirtschaftliche Buchstelle" erlischt mit dem Erlöschen, der Rücknahme oder dem Widerruf der Bestellung als Steuerberater oder Steuerbevollmächtigter bzw. mit dem Erlöschen oder der Rücknahme der Zulassung als Rechtsanwalt oder niedergelassener europäischer Rechtsanwalt. Ist diese Person ein gesetzlicher Vertreter einer Berufsausübungsgesellschaft, erlischt die Befugnis der Berufsausübungsgesellschaft zur Führung der Bezeichnung „Landwirtschaftliche Buchstelle“, wenn kein anderer gesetzlicher Vertreter berechtigt ist, diese Bezeichnung als Zusatz zur Berufsbezeichnung zu führen.
+(6) Die Berechtigung nach Absatz 1 Satz 1 erlischt, wenn die Bestellung zum Steuerberater oder Steuerbevollmächtigten, die Zulassung zur Rechtsanwaltschaft oder die Aufnahme in die Rechtsanwaltskammer erlischt oder zurückgenommen oder widerrufen wird.
 
-(7) Die Befugnis zur Führung der Bezeichnung "Landwirtschaftliche Buchstelle" ist in das Berufsregister einzutragen.
+(7) Die Bezeichnung „Landwirtschaftliche Buchstelle“ darf nur von den nach Absatz 1 Satz 1 und den Absätzen 3 bis 5 dazu berechtigten Personen, Vereinigungen und Körperschaften geführt werden. Die nach Satz 1 Berechtigten dürfen die Bezeichnung nur als Zusatz zu den in den jeweiligen Absätzen genannten Angaben führen.
 
 (8) Für die Bearbeitung des Antrags auf Verleihung der Bezeichnung "Landwirtschaftliche Buchstelle" ist eine Gebühr von einhundertfünfzig Euro an die zuständige Steuerberaterkammer zu zahlen, soweit nicht durch eine Gebührenordnung nach § 79 Abs. 2 etwas anderes bestimmt ist.
 
@@ -851,11 +1005,13 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 4. rechtskräftige Rücknahme der Prüfungsentscheidung oder der Entscheidung über die Befreiung von der Prüfung nach § 39a Abs. 1.
 
+Der Verzicht nach Nummer 2 ist zu Protokoll oder schriftlich gegenüber der Steuerberaterkammer zu erklären, die für die berufliche Niederlassung des Steuerberaters oder Steuerbevollmächtigten örtlich zuständig ist. Ein im berufsgerichtlichen Verfahren gegenüber dem Berufsgericht erklärter Verzicht gilt als gegenüber der zuständigen Steuerberaterkammer abgegeben.
+
 (2) Die Bestellung als Steuerbevollmächtigter erlischt ferner durch die Bestellung als Steuerberater.
 
 ### § 46 — Rücknahme und Widerruf der Bestellung
 
-(1) Die Bestellung ist zurückzunehmen, wenn der Steuerberater oder Steuerbevollmächtigte die Bestellung durch arglistige Täuschung, Drohung oder Bestechung oder durch Angaben erwirkt hat, die in wesentlicher Beziehung unrichtig oder unvollständig waren.
+(1) Die Bestellung ist mit Wirkung für die Zukunft zurückzunehmen, wenn Tatsachen nachträglich bekannt werden, bei deren Kenntnis die Bestellung hätte versagt werden müssen. Von der Rücknahme der Bestellung kann abgesehen werden, wenn die Gründe, aus denen die Bestellung hätte versagt werden müssen, nicht mehr bestehen.
 
 (2) Die Bestellung ist zu widerrufen, wenn der Steuerberater oder Steuerbevollmächtigte
 
@@ -917,7 +1073,11 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 2. Europäische Gesellschaften und
 
-3. Gesellschaften, die zulässig sind nach dem Recht a)eines Mitgliedstaats der Europäischen Union oderb)eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum. eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
+3. Gesellschaften, die zulässig sind nach dem Recht
+
+a) eines Mitgliedstaats der Europäischen Union oder
+
+b) eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum.
 
 ### § 50 — Berufsausübungsgesellschaften mit Angehörigen anderer Berufe
 
@@ -930,6 +1090,8 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 3. mit Rechtsanwälten, Patentanwälten, Wirtschaftsprüfern und vereidigten Buchprüfern anderer Staaten, die nach der Bundesrechtsanwaltsordnung, der Patentanwaltsordnung oder der Wirtschaftsprüferordnung ihren Beruf mit Rechtsanwälten, Patentanwälten, Wirtschaftsprüfern oder vereidigten Buchprüfern in der Bundesrepublik Deutschland gemeinschaftlich ausüben dürfen,
 
 4. mit Personen, die in der Berufsausübungsgesellschaft einen freien Beruf nach § 1 Absatz 2 des Partnerschaftsgesellschaftsgesetzes ausüben, es sei denn, dass die Verbindung mit dem Beruf des Steuerberaters oder Steuerbevollmächtigten, insbesondere seiner Stellung als unabhängigem Organ der Steuerrechtspflege, nicht vereinbar ist oder das Vertrauen in seine Unabhängigkeit gefährden kann.
+
+Eine Verbindung nach Satz 1 Nummer 4 kann insbesondere dann ausgeschlossen sein, wenn in der anderen Person ein Grund vorliegt, der bei einem Steuerberater oder Steuerbevollmächtigten nach § 40 Absatz 2 zur Versagung der Bestellung führen würde.
 
 (2) Steuerberatern und Steuerbevollmächtigten ist eine Beteiligung an Berufsausübungsgesellschaften aus Staaten, die nicht Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum sind, gestattet, wenn diese nach § 207a der Bundesrechtsanwaltsordnung oder § 159 der Patentanwaltsordnung im Inland zugelassen sind.
 
@@ -971,7 +1133,15 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 3. Buchprüfungsgesellschaften und
 
-4. Berufsausübungsgesellschaften, die als Personengesellschaften von a)mehreren anerkannten Berufsausübungsgesellschaften nach diesem Gesetz oderb)einer oder mehreren anerkannten Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Steuerberatern oder Steuerbevollmächtigtenfür die Bearbeitung eines einzelnen Mandats gegründet wurden (Mandatsgesellschaft). mehreren anerkannten Berufsausübungsgesellschaften nach diesem Gesetz oder einer oder mehreren anerkannten Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Steuerberatern oder Steuerbevollmächtigten
+4. Berufsausübungsgesellschaften, die als Personengesellschaften von
+
+a) mehreren anerkannten Berufsausübungsgesellschaften nach diesem Gesetz oder
+
+b) einer oder mehreren anerkannten Berufsausübungsgesellschaften nach diesem Gesetz und einem oder mehreren Steuerberatern oder Steuerbevollmächtigten
+
+für die Bearbeitung eines einzelnen Mandats gegründet wurden (Mandatsgesellschaft).
+
+Die Gründung einer Mandatsgesellschaft ist durch die an ihr beteiligten Berufsausübungsgesellschaften, Steuerberater und Steuerbevollmächtigten denjenigen Steuerberaterkammern anzuzeigen, bei denen die beteiligten Berufsausübungsgesellschaften, Steuerberater und Steuerbevollmächtigten anerkannt oder bestellt sind. Unberührt von Satz 2 bleibt der freiwillige Antrag auf eine Anerkennung. Für Berufsausübungsgesellschaften, die ihren Sitz nicht im Inland haben, ist die Steuerberaterkammer zuständig, in deren Kammerbezirk die weitere Beratungsstelle unterhalten wird oder der Zustellungsbevollmächtigte ansässig ist.
 
 (2) Die Anerkennung ist zu erteilen, wenn
 
@@ -980,6 +1150,8 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 2. die Berufsausübungsgesellschaft sich nicht in Vermögensverfall befindet und
 
 3. der Abschluss der Berufshaftpflichtversicherung nachgewiesen ist oder eine vorläufige Deckungszusage vorliegt.
+
+Ein Vermögensverfall nach Satz 1 Nummer 2 wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der Berufsausübungsgesellschaft eröffnet ist oder die Berufsausübungsgesellschaft in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
 
 (3) Mit der Anerkennung wird die Berufsausübungsgesellschaft Mitglied der anerkennenden Steuerberaterkammer.
 
@@ -993,7 +1165,9 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 2. die Geschäftsanschriften der Niederlassungen der Berufsausübungsgesellschaft sowie
 
-3. Namen und Berufe der Gesellschafter, der Mitglieder der Geschäftsführungs- und Aufsichtsorgane sowie aller mittelbar beteiligten Personen; sofern Gesellschafter eine anerkannte oder zugelassene Gesellschaft nach § 55a Absatz 1 Satz 1 ist, müssen Name und Beruf der an ihr mittelbar beteiligten Personen nicht angegeben werden.
+3. Namen und Berufe der Gesellschafter, der Mitglieder der Geschäftsführungs- und Aufsichtsorgane sowie aller mittelbar beteiligten Personen; sofern Gesellschafter eine anerkannte oder zugelassene Gesellschaft nach § 55a Absatz 1 Satz 1 Nummer 1 und 2 ist, müssen Name und Beruf der an ihr mittelbar beteiligten Personen nicht angegeben werden.
+
+Die zuständige Steuerberaterkammer kann zur Prüfung der Voraussetzungen des § 53 Absatz 2 die Vorlage geeigneter Nachweise einschließlich des Gesellschaftsvertrags oder der Satzung verlangen.
 
 (2) Die Entscheidung über den Antrag auf Anerkennung kann ausgesetzt werden, wenn gegen einen Gesellschafter oder ein Mitglied eines Geschäftsführungs- oder Aufsichtsorgans ein auf Rücknahme oder Widerruf seiner Bestellung gerichtetes Verfahren betrieben wird oder ein vorläufiges Berufs- oder Vertretungsverbot erlassen worden ist.
 
@@ -1019,6 +1193,8 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 2. in Vermögensverfall geraten ist, es sei denn, dass dadurch die Interessen der Personen, die Hilfeleistung in Steuersachen suchen, nicht gefährdet sind.
 
+Ein Vermögensverfall nach Satz 1 Nummer 2 wird vermutet, wenn ein Insolvenzverfahren über das Vermögen der Berufsausübungsgesellschaft eröffnet ist oder die Berufsausübungsgesellschaft in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) eingetragen ist.
+
 (4) Die Anerkennung der Berufsausübungsgesellschaft kann widerrufen werden, wenn
 
 1. nicht innerhalb von drei Monaten nach der Anerkennung im Bezirk der Steuerberaterkammer nach § 55e Absatz 1 eine berufliche Niederlassung eingerichtet wird oder
@@ -1040,6 +1216,8 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 3. anerkannte Wirtschaftsprüfungsgesellschaften und
 
 4. anerkannte Buchprüfungsgesellschaften.
+
+Bei gesetzlichen Voraussetzungen, die in der Person der Gesellschafter oder der Mitglieder der Geschäftsführung erfüllt sein müssen, kommt es in den Fällen des Satzes 1 auf die Gesellschafter und die Geschäftsführung der beteiligten Gesellschaft an. In den Fällen des Satzes 1 Nummer 3 und 4 müssen unmittelbar und mittelbar beteiligte Gesellschaften mit Ausnahme des § 55b Absatz 3 die Anerkennungsvoraussetzung des § 53 Absatz 2 Satz 1 Nummer 1 erfüllen. Haben sich Steuerberater und Steuerbevollmächtigte, Angehörige eines der in § 50 Absatz 1 Satz 1 genannten Berufe sowie Berufsausübungsgesellschaften, die die Voraussetzungen dieses Unterabschnitts erfüllen, zu einer Gesellschaft bürgerlichen Rechts zusammengeschlossen, deren Zweck ausschließlich das Halten von Anteilen an einer anerkannten Berufsausübungsgesellschaft ist, so werden ihnen die Anteile an der Berufsausübungsgesellschaft im Verhältnis ihrer Beteiligung an der Gesellschaft bürgerlichen Rechts zugerechnet.
 
 (2) Die Übertragung von Gesellschaftsanteilen muss an die Zustimmung der Gesellschafterversammlung gebunden sein. Bei Aktiengesellschaften oder Kommanditgesellschaften auf Aktien müssen die Aktien auf Namen lauten.
 
@@ -1099,7 +1277,7 @@ Steuerbevollmächtigter ist, wer nach den Vorschriften dieses Gesetzes als solch
 
 ### § 55g — Steuerberatungsgesellschaft
 
-Berufsausübungsgesellschaften, bei denen Steuerberater und Steuerbevollmächtigte die Mehrheit der Stimmrechte innehaben und bei denen die Mehrheit der Mitglieder des Geschäftsführungsorgans Steuerberater oder Steuerbevollmächtigte sind, dürfen die Bezeichnung „Steuerberatungsgesellschaft“ führen.
+Nur Berufsausübungsgesellschaften, bei denen Steuerberater und Steuerbevollmächtigte die Mehrheit der Stimmrechte innehaben und bei denen die Mehrheit der Mitglieder des Geschäftsführungsorgans Steuerberater oder Steuerbevollmächtigte sind, dürfen die Bezeichnung „Steuerberatungsgesellschaft“ führen.
 
 ### § 55h — Bürogemeinschaft
 
@@ -1157,13 +1335,17 @@ Werbung ist nur erlaubt, soweit sie über die berufliche Tätigkeit in Form und 
 
 Steuerberater und Steuerbevollmächtigte dürfen ihren Beruf als Angestellte einer Person oder Vereinigung im Sinne des § 3 Satz 1 ausüben. Sie dürfen ferner tätig werden
 
-1. als Leiter oder als Angestellte von genossenschaftlichen Prüfungsverbänden, genossenschaftlichen Treuhandstellen oder überörtlichen Prüfungseinrichtungen für Körperschaften und Anstalten des öffentlichen Rechts,
+1. als Leitung oder als Angestellte von genossenschaftlichen Prüfungsverbänden, genossenschaftlichen Treuhandstellen oder überörtlichen Prüfungseinrichtungen für Körperschaften und Anstalten des öffentlichen Rechts,
 
-2. als Leiter von Buchstellen oder von Beratungsstellen der Lohnsteuerhilfevereine,
+2. als Leitung von Buchstellen oder von Beratungsstellen der Lohnsteuerhilfevereine,
 
 3. als Angestellte von Buchstellen oder von Beratungsstellen der Lohnsteuerhilfevereine, wenn die Buchstelle, die jeweilige Geschäftsstelle der Buchstelle oder die Beratungsstelle von einem Steuerberater oder Steuerbevollmächtigten geleitet wird,
 
-4. als Angestellte von Genossenschaften oder anderen Personenvereinigungen,a)deren Mitglieder ausschließlich Personen und Gesellschaften im Sinne des § 3 sind undb)deren Zweck ausschließlich der Betrieb von Einrichtungen zur Unterstützung der Mitglieder bei der Ausübung ihres Berufs ist, deren Mitglieder ausschließlich Personen und Gesellschaften im Sinne des § 3 sind und deren Zweck ausschließlich der Betrieb von Einrichtungen zur Unterstützung der Mitglieder bei der Ausübung ihres Berufs ist,
+4. als Angestellte von Genossenschaften oder anderen Personenvereinigungen,
+
+a) deren Mitglieder ausschließlich Personen und Gesellschaften im Sinne des § 3 sind und
+
+b) deren Zweck ausschließlich der Betrieb von Einrichtungen zur Unterstützung der Mitglieder bei der Ausübung ihres Berufs ist,
 
 5. als Angestellte von Berufskammern der in § 50 Absatz 1 Satz 1 genannten Berufe,
 
@@ -1175,8 +1357,7 @@ Steuerberater und Steuerbevollmächtigte dürfen ihren Beruf als Angestellte ein
 
 8. als Angestellte des Bundesamts für Wirtschaft und Ausfuhrkontrolle, soweit es sich um eine Tätigkeit bei der Abschlussprüferaufsichtsstelle handelt. § 59 steht dem nicht entgegen.
 
-### § 59 — Steuerberater oder Steuerbevollmächtigte im öffentlich-rechtlichen
-Dienst- oder Amtsverhältnis
+### § 59 — Steuerberater oder Steuerbevollmächtigte im öffentlich-rechtlichen Dienst- oder Amtsverhältnis
 
 Ist ein Steuerberater oder Steuerbevollmächtigter ein öffentlich-rechtliches Dienstverhältnis als Wahlbeamter auf Zeit oder ein öffentlich-rechtliches Amtsverhältnis eingegangen, so darf er seinen Beruf als Steuerberater oder Steuerbevollmächtigter nicht ausüben, es sei denn, daß er die ihm übertragene Aufgabe ehrenamtlich wahrnimmt. Die zuständige Steuerberaterkammer kann dem Steuerberater oder Steuerbevollmächtigten auf seinen Antrag einen Vertreter bestellen oder ihm gestatten, seinen Beruf selbst auszuüben, wenn die Einhaltung der allgemeinen Berufspflichten dadurch nicht gefährdet wird.
 
@@ -1238,6 +1419,8 @@ Steuerberater und Steuerbevollmächtigter, die in ihrem Beruf in Anspruch genomm
 
 3. Art der Aufgabe
 
+zu richten.
+
 (2) Die Abtretung von Gebührenforderungen oder die Übertragung ihrer Einziehung an Personen und Vereinigungen im Sinne des § 3 Satz 1 ist auch ohne Zustimmung des Mandanten zulässig. Im Übrigen sind Abtretung oder Übertragung nur zulässig, wenn eine ausdrückliche Einwilligung des Mandanten in Textform vorliegt oder die Forderung rechtskräftig festgestellt ist. Vor der Einwilligung ist der Mandant über die Informationspflicht des Steuerberaters oder Steuerbevollmächtigten gegenüber dem neuen Gläubiger oder Einziehungsermächtigten aufzuklären. Der neue Gläubiger oder Einziehungsermächtigte ist in gleicher Weise zur Verschwiegenheit verpflichtet wie der beauftragte Steuerberater oder Steuerbevollmächtigte.
 
 ### § 65 — Pflicht zur Übernahme einer Prozessvertretung
@@ -1278,6 +1461,8 @@ Steuerberater und Steuerbevollmächtigte sind verpflichtet, die in dem Beratungs
 
 3. die Versicherungsnummer.
 
+Satz 1 gilt nicht, soweit der Steuerberater oder der Steuerbevollmächtigte ein überwiegendes schutzwürdiges Interesse an der Nichterteilung der Auskunft hat.
+
 ### § 67a — Vertragliche Begrenzung von Ersatzansprüchen
 
 (1) Der Anspruch des Auftraggebers aus dem zwischen ihm und dem Steuerberater oder Steuerbevollmächtigten bestehenden Vertragsverhältnis auf Ersatz eines fahrlässig verursachten Schadens kann beschränkt werden:
@@ -1285,6 +1470,8 @@ Steuerberater und Steuerbevollmächtigte sind verpflichtet, die in dem Beratungs
 1. durch im Einzelfall in Textform getroffene Vereinbarung bis zur Höhe der Mindestversicherungssumme;
 
 2. durch vorformulierte Vertragsbedingungen auf den vierfachen Betrag der Mindestversicherungssumme, wenn insoweit Versicherungsschutz besteht.
+
+Für Berufsausübungsgesellschaften gilt Satz 1 entsprechend.
 
 (2) Die persönliche Haftung auf Schadensersatz kann durch vorformulierte Vertragsbedingungen beschränkt werden auf die Mitglieder einer Berufsausübungsgesellschaft ohne Haftungsbeschränkung, die das Mandat im Rahmen ihrer eigenen beruflichen Befugnisse bearbeiten und namentlich bezeichnet sind. Die Zustimmungserklärung zu einer solchen Beschränkung darf keine anderen Erklärungen enthalten und bedarf der Textform.
 
@@ -1408,6 +1595,8 @@ Steuerberater und Steuerbevollmächtigte sind verpflichtet, die in dem Beratungs
 
 11. die Erfüllung der den Steuerberaterkammern nach § 80a Absatz 2 der Abgabenordnung zugewiesenen Pflichten.
 
+Ist ein Mitglied der Kammer auch Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Bundesrechtsanwaltsordnung oder der Patentanwaltsordnung, so umfassen die Aufgaben der Steuerberaterkammer nach Satz 1 Nummer 1 und 4 auch die Berufspflichten des Kammermitglieds als Mitglied dieses Geschäftsführungs- oder Aufsichtsorgans (§ 59d Absatz 1 bis 3 und § 59j Absatz 4 und 5 Satz 1 der Bundesrechtsanwaltsordnung oder § 52d Absatz 1 bis 3 und § 52j Absatz 4 und 5 Satz 1 der Patentanwaltsordnung).
+
 (3) Die Steuerberaterkammer kann die in Absatz 2 Satz 1 Nr. 1 bis 3 bezeichneten Aufgaben einzelnen Mitgliedern des Vorstandes übertragen; weitere Aufgaben können Abteilungen im Sinne des § 77a übertragen werden. Im Fall des Absatzes 2 Satz 1 Nr. 4 zweite Alternative kann der Betroffene eine Entscheidung des Vorstandes verlangen.
 
 (4) Im Einvernehmen mit der Steuerberaterkammer, die nach den Vorschriften dieses Gesetzes für die Wahrnehmung der ihr nach Absatz 2 Satz 1 Nr. 10 obliegenden Aufgaben örtlich zuständig ist, kann eine andere Steuerberaterkammer diese Aufgaben übernehmen. Diese Vereinbarung ist in die Satzungen der beteiligten Steuerberaterkammern aufzunehmen.
@@ -1430,13 +1619,89 @@ Steuerberater und Steuerbevollmächtigte sind verpflichtet, die in dem Beratungs
 
 (1) In das Berufsregister sind einzutragen:
 
-1. für Steuerberater und Steuerbevollmächtigte, die in dem Bezirk der zuständigen Steuerberaterkammer (Registerbezirk) bestellt werden oder ihre berufliche Niederlassung in diesen verlegen: a)der Familienname, der Vorname oder die Vornamen, das Geburtsdatum und der Geburtsort des Steuerberaters oder Steuerbevollmächtigen,b)das Datum der Bestellung und der Name der Behörde oder der Steuerberaterkammer, die die Bestellung vorgenommen hat,c)die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“ und der Bezeichnungen nach der Fachberaterordnung,d)die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mail-Adresse, und die geschäftliche Internetadresse,e)berufliche Zusammenschlüsse im Sinne der §§ 49, 50 und 55h,f)die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,g)der Familienname, der Vorname oder die Vornamen und die Anschrift des Vertreters oder Zustellungsbevollmächtigten, sofern ein solcher bestellt oder benannt worden ist,h)das Bestehen eines Berufs- oder Vertretungsverbots im Sinne des § 90 Absatz 1 Nummer 4 oder des § 134,i)die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs sowiej)alle Veränderungen der Angaben zu den Buchstaben a und c bis i; der Familienname, der Vorname oder die Vornamen, das Geburtsdatum und der Geburtsort des Steuerberaters oder Steuerbevollmächtigen, das Datum der Bestellung und der Name der Behörde oder der Steuerberaterkammer, die die Bestellung vorgenommen hat, die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“ und der Bezeichnungen nach der Fachberaterordnung, die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mail-Adresse, und die geschäftliche Internetadresse, berufliche Zusammenschlüsse im Sinne der §§ 49, 50 und 55h, die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen, der Familienname, der Vorname oder die Vornamen und die Anschrift des Vertreters oder Zustellungsbevollmächtigten, sofern ein solcher bestellt oder benannt worden ist, das Bestehen eines Berufs- oder Vertretungsverbots im Sinne des § 90 Absatz 1 Nummer 4 oder des § 134, die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs sowie alle Veränderungen der Angaben zu den Buchstaben a und c bis i;
+1. für Steuerberater und Steuerbevollmächtigte, die in dem Bezirk der zuständigen Steuerberaterkammer (Registerbezirk) bestellt werden oder ihre berufliche Niederlassung in diesen verlegen:
 
-2. für Berufsausübungsgesellschaften, die in dem Registerbezirk anerkannt werden oder die nach der Anerkennung ihren Sitz in diesen verlegen: a)der Name oder die Firma und die Rechtsform,b)das Datum der Anerkennung als Berufsausübungsgesellschaft und der Name der Behörde oder der Steuerberaterkammer, die die Anerkennung vorgenommen hat,c)die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“,d)die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mail-Adresse, und die geschäftliche Internetadresse,e)berufliche Zusammenschlüsse im Sinne der §§ 49, 50 und 55h,f)folgende Angaben zu den Gesellschaftern: aa)bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf,bb)bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer,g)bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs der Familienname, der Vorname oder die Vornamen und der Beruf,h)bei rechtsfähigen Personengesellschaften: der Familienname, der Vorname oder die Vornamen und der Beruf der vertretungsberechtigten Gesellschafter,i)der Familienname, der Vorname oder die Vornamen und der Beruf der angestellten Steuerberater, Steuerbevollmächtigten, Rechtsanwälte, Wirtschaftsprüfer und vereidigten Buchprüfer, die zur Vertretung der Berufsausübungsgesellschaft berechtigt sind, sofern die Eintragung in das Berufsregister von der Berufsausübungsgesellschaft beantragt wird,j)die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,k)der Familienname, der Vorname oder die Vornamen und die Anschrift des Vertreters oder Zustellungsbevollmächtigten, sofern ein solcher bestellt oder benannt worden ist,l)das Bestehen eines Berufs- oder Vertretungsverbots im Sinne des § 90 Absatz 2 Nummer 4 oder des § 134,m)die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs der Berufsausübungsgesellschaft sowien)alle Veränderungen der Angaben zu den Buchstaben a und c bis m; der Name oder die Firma und die Rechtsform, das Datum der Anerkennung als Berufsausübungsgesellschaft und der Name der Behörde oder der Steuerberaterkammer, die die Anerkennung vorgenommen hat, die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“, die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mail-Adresse, und die geschäftliche Internetadresse, berufliche Zusammenschlüsse im Sinne der §§ 49, 50 und 55h, folgende Angaben zu den Gesellschaftern: aa)bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf,bb)bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer, bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf, bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer, bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs der Familienname, der Vorname oder die Vornamen und der Beruf, bei rechtsfähigen Personengesellschaften: der Familienname, der Vorname oder die Vornamen und der Beruf der vertretungsberechtigten Gesellschafter, der Familienname, der Vorname oder die Vornamen und der Beruf der angestellten Steuerberater, Steuerbevollmächtigten, Rechtsanwälte, Wirtschaftsprüfer und vereidigten Buchprüfer, die zur Vertretung der Berufsausübungsgesellschaft berechtigt sind, sofern die Eintragung in das Berufsregister von der Berufsausübungsgesellschaft beantragt wird, die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen, der Familienname, der Vorname oder die Vornamen und die Anschrift des Vertreters oder Zustellungsbevollmächtigten, sofern ein solcher bestellt oder benannt worden ist, das Bestehen eines Berufs- oder Vertretungsverbots im Sinne des § 90 Absatz 2 Nummer 4 oder des § 134, die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs der Berufsausübungsgesellschaft sowie alle Veränderungen der Angaben zu den Buchstaben a und c bis m;
+a) der Familienname, der Vorname oder die Vornamen, das Geburtsdatum und der Geburtsort des Steuerberaters oder Steuerbevollmächtigen,
 
-3. für weitere Beratungsstellen von Steuerberatern und Steuerbevollmächtigten, wenn sie im Registerbezirk errichtet werden: a)der Familienname, der Vorname oder die Vornamen und die Anschrift des Steuerberaters oder Steuerbevollmächtigten,b)die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“,c)die Anschrift der weiteren Beratungsstellen,d)der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,e)die Bezeichnung eines für die weitere Beratungsstelle eingerichteten weiteren besonderen elektronischen Steuerberaterpostfachs sowief)alle Veränderungen der Angaben zu den Buchstaben a bis e; der Familienname, der Vorname oder die Vornamen und die Anschrift des Steuerberaters oder Steuerbevollmächtigten, die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“, die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen, die Bezeichnung eines für die weitere Beratungsstelle eingerichteten weiteren besonderen elektronischen Steuerberaterpostfachs sowie alle Veränderungen der Angaben zu den Buchstaben a bis e;
+b) das Datum der Bestellung und der Name der Behörde oder der Steuerberaterkammer, die die Bestellung vorgenommen hat,
 
-4. für weitere Beratungsstellen von anerkannten Berufsausübungsgesellschaften, wenn sie im Registerbezirk errichtet werden: a)der Name oder die Firma und die Rechtsform,b)die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“,c)die Anschrift der weiteren Beratungsstellen,d)der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,e)die Bezeichnung eines für die weitere Beratungsstelle eingerichteten weiteren besonderen elektronischen Steuerberaterpostfachs sowief)alle Veränderungen der Angaben zu den Buchstaben a bis e. der Name oder die Firma und die Rechtsform, die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“, die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen, die Bezeichnung eines für die weitere Beratungsstelle eingerichteten weiteren besonderen elektronischen Steuerberaterpostfachs sowie alle Veränderungen der Angaben zu den Buchstaben a bis e.
+c) die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“ und der Bezeichnungen nach der Fachberaterordnung,
+
+d) die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mail-Adresse, und die geschäftliche Internetadresse,
+
+e) berufliche Zusammenschlüsse im Sinne der §§ 49, 50 und 55h,
+
+f) die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,
+
+g) der Familienname, der Vorname oder die Vornamen und die Anschrift des Vertreters oder Zustellungsbevollmächtigten, sofern ein solcher bestellt oder benannt worden ist,
+
+h) das Bestehen eines Berufs- oder Vertretungsverbots im Sinne des § 90 Absatz 1 Nummer 4 oder des § 134,
+
+i) die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs sowie
+
+j) alle Veränderungen der Angaben zu den Buchstaben a und c bis i;
+
+2. für Berufsausübungsgesellschaften, die in dem Registerbezirk anerkannt werden oder die nach der Anerkennung ihren Sitz in diesen verlegen:
+
+a) der Name oder die Firma und die Rechtsform,
+
+b) das Datum der Anerkennung als Berufsausübungsgesellschaft und der Name der Behörde oder der Steuerberaterkammer, die die Anerkennung vorgenommen hat,
+
+c) die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“,
+
+d) die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mail-Adresse, und die geschäftliche Internetadresse,
+
+e) berufliche Zusammenschlüsse im Sinne der §§ 49, 50 und 55h,
+
+f) folgende Angaben zu den Gesellschaftern:
+
+aa) bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf,
+
+bb) bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer,
+
+g) bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs der Familienname, der Vorname oder die Vornamen und der Beruf,
+
+h) bei rechtsfähigen Personengesellschaften: der Familienname, der Vorname oder die Vornamen und der Beruf der vertretungsberechtigten Gesellschafter,
+
+i) der Familienname, der Vorname oder die Vornamen und der Beruf der angestellten Steuerberater, Steuerbevollmächtigten, Rechtsanwälte, Wirtschaftsprüfer und vereidigten Buchprüfer, die zur Vertretung der Berufsausübungsgesellschaft berechtigt sind, sofern die Eintragung in das Berufsregister von der Berufsausübungsgesellschaft beantragt wird,
+
+j) die Anschrift der weiteren Beratungsstellen, der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,
+
+k) der Familienname, der Vorname oder die Vornamen und die Anschrift des Vertreters oder Zustellungsbevollmächtigten, sofern ein solcher bestellt oder benannt worden ist,
+
+l) das Bestehen eines Berufs- oder Vertretungsverbots im Sinne des § 90 Absatz 2 Nummer 4 oder des § 134,
+
+m) die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs der Berufsausübungsgesellschaft sowie
+
+n) alle Veränderungen der Angaben zu den Buchstaben a und c bis m;
+
+3. für weitere Beratungsstellen von Steuerberatern und Steuerbevollmächtigten, wenn sie im Registerbezirk errichtet werden:
+
+a) der Familienname, der Vorname oder die Vornamen und die Anschrift des Steuerberaters oder Steuerbevollmächtigten,
+
+b) die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“,
+
+c) die Anschrift der weiteren Beratungsstellen,
+
+d) der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,
+
+e) die Bezeichnung eines für die weitere Beratungsstelle eingerichteten weiteren besonderen elektronischen Steuerberaterpostfachs sowie
+
+f) alle Veränderungen der Angaben zu den Buchstaben a bis e;
+
+4. für weitere Beratungsstellen von anerkannten Berufsausübungsgesellschaften, wenn sie im Registerbezirk errichtet werden:
+
+a) der Name oder die Firma und die Rechtsform,
+
+b) die Befugnis zum Führen der Bezeichnung „Landwirtschaftliche Buchstelle“,
+
+c) die Anschrift der weiteren Beratungsstellen,
+
+d) der Familienname, der Vorname oder die Vornamen und die Anschrift der die weiteren Beratungsstellen leitenden Personen,
+
+e) die Bezeichnung eines für die weitere Beratungsstelle eingerichteten weiteren besonderen elektronischen Steuerberaterpostfachs sowie
+
+f) alle Veränderungen der Angaben zu den Buchstaben a bis e.
 
 (2) Für Berufsausübungsgesellschaften, die nicht anerkannt werden sollen, gilt Absatz 1 Nummer 2 und 4 mit der Maßgabe entsprechend, dass anstelle des Datums der Anerkennung der Tag der Registrierung im Berufsregister einzutragen ist. Abweichend von Satz 1 ist bei Berufsausübungsgesellschaften in der Rechtsform der Partnerschaftsgesellschaft der Tag der Eintragung im Partnerschaftsregister einzutragen. Die zuständige Steuerberaterkammer kann für die Prüfung der in das Berufsregister einzutragenden Tatsachen die Vorlage geeigneter Nachweise einschließlich des Gesellschaftsvertrags oder der Satzung verlangen.
 
@@ -1448,11 +1713,25 @@ Steuerberater und Steuerbevollmächtigte sind verpflichtet, die in dem Beratungs
 
 (1) Aus dem Berufsregister sind zu löschen
 
-1. Steuerberater und Steuerbevollmächtigte, wenn a)die Bestellung erloschen, vollziehbar zurückgenommen oder widerrufen ist oderb)die berufliche Niederlassung aus dem Registerbezirk verlegt wird; die Bestellung erloschen, vollziehbar zurückgenommen oder widerrufen ist oder die berufliche Niederlassung aus dem Registerbezirk verlegt wird;
+1. Steuerberater und Steuerbevollmächtigte, wenn
 
-2. anerkannte Berufsausübungsgesellschaften, wenn a)die Anerkennung erloschen, vollziehbar zurückgenommen oder widerrufen ist oderb)der Sitz aus dem Registerbezirk verlegt wird; die Anerkennung erloschen, vollziehbar zurückgenommen oder widerrufen ist oder der Sitz aus dem Registerbezirk verlegt wird;
+a) die Bestellung erloschen, vollziehbar zurückgenommen oder widerrufen ist oder
 
-3. nicht anerkannte Berufsausübungsgesellschaften, wenn a)sie aufgelöst sind,b)der nach § 50 Absatz 3 Satz 1 erforderliche Unternehmensgegenstand nicht mehr besteht oderc)der Sitz aus dem Registerbezirk verlegt wird; sie aufgelöst sind, der nach § 50 Absatz 3 Satz 1 erforderliche Unternehmensgegenstand nicht mehr besteht oder der Sitz aus dem Registerbezirk verlegt wird;
+b) die berufliche Niederlassung aus dem Registerbezirk verlegt wird;
+
+2. anerkannte Berufsausübungsgesellschaften, wenn
+
+a) die Anerkennung erloschen, vollziehbar zurückgenommen oder widerrufen ist oder
+
+b) der Sitz aus dem Registerbezirk verlegt wird;
+
+3. nicht anerkannte Berufsausübungsgesellschaften, wenn
+
+a) sie aufgelöst sind,
+
+b) der nach § 50 Absatz 3 Satz 1 erforderliche Unternehmensgegenstand nicht mehr besteht oder
+
+c) der Sitz aus dem Registerbezirk verlegt wird;
 
 4. weitere Beratungsstellen, wenn die Beratungsstelle aufgelöst ist.
 
@@ -1490,25 +1769,35 @@ Steuerberater und Steuerbevollmächtigte sind verpflichtet, die in dem Beratungs
 
 1. Vereine, die nach § 44 Absatz 4 befugt sind, die Bezeichnung „Landwirtschaftliche Buchstelle“ als Zusatz zum Namen zu führen, wenn sie ihren Sitz im Registerbezirk haben,
 
-2. Buchstellen von Körperschaften des öffentlichen Rechts und Personenvereinigungen, für die nach § 44 Absatz 5 die Bezeichnung „Landwirtschaftliche Buchstelle“ geführt werden darf, wenn die Buchstellen im Registerbezirk gelegen sind.
+2. Buchstellen von Vereinigungen und Körperschaften, die nach § 44 Absatz 5 die Bezeichnung „Landwirtschaftliche Buchstelle“ führen dürfen, wenn die Buchstellen im Registerbezirk gelegen sind.
 
 (2) Die Eintragung nach Absatz 1 ist zu löschen, wenn
 
-1. der Verein im Sinne des § 44 Absatz 4 oder die Buchstelle der Personenvereinigung oder Körperschaft im Sinne des § 44 Absatz 5 aufgelöst ist,
+1. der Verein oder die Buchstelle im Sinne des Absatzes 1 aufgelöst ist,
 
 2. die in § 44 Absatz 4 oder 5 bezeichneten Voraussetzungen weggefallen sind oder
 
-3. der Sitz des Vereins im Sinne des § 44 Absatz 4 oder der Sitz der Buchstelle der Personenvereinigung oder Körperschaft im Sinne des § 44 Absatz 5 aus dem Registerbezirk verlegt wird.
+3. der Sitz des Vereins oder der Buchstelle im Sinne des Absatzes 1 aus dem Registerbezirk verlegt wird.
 
-(3) Die Eintragung oder Löschung ist von den jeweiligen Vertretungsberechtigten des Vereins, der Personenvereinigung oder der Körperschaft zu beantragen. Die Löschung kann auch von Amts wegen vorgenommen werden.
+(3) Die Eintragung oder Löschung ist von den jeweiligen Vertretungsberechtigten der Vereinigung oder Körperschaft zu beantragen. Die Löschung kann auch von Amts wegen vorgenommen werden.
 
 ### § 76e — Anzeigepflichten
 
-(1) Im Januar eines jeden Kalenderjahres haben die Mitglieder des zur gesetzlichen Vertretung berufenen Organs oder die vertretungsberechtigten Gesellschafter einer Berufsausübungsgesellschaft sowie die Gesellschafter einer Gesellschaft bürgerlichen Rechts im Sinne des § 55a Absatz 1 Satz 3 eine von ihnen unterschriebene Liste der Gesellschafter bei der zuständigen Steuerberaterkammer einzureichen. Aus dieser Liste müssen Name, Vornamen, Beruf, Wohnort und berufliche Niederlassung der Gesellschafter sowie deren Aktien, Stammeinlagen oder Beteiligungsverhältnisse ersichtlich sein. Sind seit Einreichung der letzten Liste keine Veränderungen hinsichtlich der Person oder des Berufs der Gesellschafter und des Umfangs der Beteiligung eingetreten, so genügt die Einreichung einer entsprechenden Erklärung.
+(1) Die Mitglieder des zur gesetzlichen Vertretung berufenen Organs oder die vertretungsberechtigten Gesellschafter einer Berufsausübungsgesellschaft haben der zuständigen Steuerberaterkammer jede Änderung eines unmittelbar oder mittelbar beteiligten Gesellschafters unverzüglich anzuzeigen, wenn eine anerkannte Wirtschaftsprüfungsgesellschaft oder eine anerkannte Buchprüfungsgesellschaft an der Berufsausübungsgesellschaft beteiligt ist.
 
-(2) Absatz 1 gilt in den Fällen des § 154 Absatz 2 Satz 1 entsprechend.
+(2) Die Anzeige nach Absatz 1 hat folgende Angaben zu enthalten:
 
-(3) Steuerberater und Steuerbevollmächtigte, die Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Bundesrechtsanwaltsordnung oder der Patentanwaltsordnung sind, haben dies der Steuerberaterkammer unverzüglich anzuzeigen.
+1. bei natürlichen Personen: Familienname, Vorname oder Vornamen, Beruf, Wohnort, berufliche Niederlassung;
+
+2. bei juristischen Personen oder rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer;
+
+3. Aktien, Stammeinlagen oder Beteiligungsverhältnisse der Gesellschafter;
+
+4. in Fällen eines Wechsels eines mittelbaren Gesellschafters zusätzlich eine Übersicht über die Beteiligungsstruktur von der Berufsausübungsgesellschaft bis zu dem mittelbaren Gesellschafter, in dessen Person ein Wechsel stattfindet.
+
+(3) Die zuständige Steuerberaterkammer kann zusätzlich zur Anzeige nach Absatz 1 geeignete Nachweise einschließlich eines Registerauszugs verlangen.
+
+(4) Steuerberater und Steuerbevollmächtigte, die Mitglied eines Geschäftsführungs- oder Aufsichtsorgans einer Berufsausübungsgesellschaft nach der Bundesrechtsanwaltsordnung oder der Patentanwaltsordnung sind, haben dies der Steuerberaterkammer unverzüglich anzuzeigen.
 
 ### § 77 — Wahl des Vorstands
 
@@ -1632,6 +1921,8 @@ Jede Steuerberaterkammer gibt sich ihre Satzung selbst. Die Satzung bedarf der G
 
 4. die ihrer Bedeutung nach keiner Geheimhaltung bedürfen.
 
+Die Sätze 1 bis 3 gelten auch für Angestellte der Steuerberaterkammern und für Personen, die von den Steuerberaterkammern oder den Mitgliedern ihres Vorstands zur Mitarbeit herangezogen werden. Die in Satz 4 genannten Personen sind in Textform über ihre Verschwiegenheitspflicht zu belehren.
+
 (2) In Verfahren vor Gerichten und Behörden dürfen die in Absatz 1 genannten Personen über Angelegenheiten, die ihrer Verschwiegenheitspflicht unterliegen, ohne Genehmigung nicht aussagen. Die Genehmigung zur Aussage erteilt der Vorstand der Steuerberaterkammer nach pflichtgemäßem Ermessen. Die Genehmigung soll nur versagt werden, wenn dies mit Rücksicht auf die Stellung oder die Aufgaben der Steuerberaterkammer oder berechtigte Belange der Personen, über welche die Tatsachen bekannt geworden sind, unabweisbar erforderlich ist. § 28 Absatz 2 des Bundesverfassungsgerichtsgesetzes bleibt unberührt.
 
 (3) Für die Inanspruchnahme von Dienstleistungen durch Steuerberaterkammern gilt in Bezug auf Angelegenheiten, die der Verschwiegenheitspflicht des Steuerberaters oder Steuerbevollmächtigten nach § 57 Absatz 1 unterliegen, § 62a Absatz 1 bis 4, 7 und 8 sinngemäß.
@@ -1680,7 +1971,17 @@ Jede Steuerberaterkammer gibt sich ihre Satzung selbst. Die Satzung bedarf der G
 
 9. das Verzeichnis nach § 86b zu führen;
 
-10. eine Steuerberaterplattform nach § 86c einzurichten, die der elektronischen Kommunikation und der elektronischen Zusammenarbeit dient und die einen sicheren Austausch von Daten und Dokumenten ermöglicht zwischen den a)Mitgliedern der Steuerberaterkammern sowie den im Berufsregister eingetragenen Berufsausübungsgesellschaften,b)Mitgliedern der Steuerberaterkammern, den im Berufsregister eingetragenen Berufsausübungsgesellschaften und ihren jeweiligen Auftraggebern,c)Mitgliedern der Steuerberaterkammern, den im Berufsregister eingetragenen Berufsausübungsgesellschaften und den Gerichten, Behörden, Kammern und sonstigen Dritten,d)Steuerberaterkammern und der Bundessteuerberaterkammer sowie den Steuerberaterkammern untereinander,e)Steuerberaterkammern, der Bundessteuerberaterkammer und den Gerichten, Behörden, Kammern und sonstigen Dritten; Mitgliedern der Steuerberaterkammern sowie den im Berufsregister eingetragenen Berufsausübungsgesellschaften, Mitgliedern der Steuerberaterkammern, den im Berufsregister eingetragenen Berufsausübungsgesellschaften und ihren jeweiligen Auftraggebern, Mitgliedern der Steuerberaterkammern, den im Berufsregister eingetragenen Berufsausübungsgesellschaften und den Gerichten, Behörden, Kammern und sonstigen Dritten, Steuerberaterkammern und der Bundessteuerberaterkammer sowie den Steuerberaterkammern untereinander, Steuerberaterkammern, der Bundessteuerberaterkammer und den Gerichten, Behörden, Kammern und sonstigen Dritten;
+10. eine Steuerberaterplattform nach § 86c einzurichten, die der elektronischen Kommunikation und der elektronischen Zusammenarbeit dient und die einen sicheren Austausch von Daten und Dokumenten ermöglicht zwischen den
+
+a) Mitgliedern der Steuerberaterkammern sowie den im Berufsregister eingetragenen Berufsausübungsgesellschaften,
+
+b) Mitgliedern der Steuerberaterkammern, den im Berufsregister eingetragenen Berufsausübungsgesellschaften und ihren jeweiligen Auftraggebern,
+
+c) Mitgliedern der Steuerberaterkammern, den im Berufsregister eingetragenen Berufsausübungsgesellschaften und den Gerichten, Behörden, Kammern und sonstigen Dritten,
+
+d) Steuerberaterkammern und der Bundessteuerberaterkammer sowie den Steuerberaterkammern untereinander,
+
+e) Steuerberaterkammern, der Bundessteuerberaterkammer und den Gerichten, Behörden, Kammern und sonstigen Dritten;
 
 11. die besonderen elektronischen Steuerberaterpostfächer nach den §§ 86d und 86e einzurichten;
 
@@ -1700,7 +2001,7 @@ Jede Steuerberaterkammer gibt sich ihre Satzung selbst. Die Satzung bedarf der G
 
 4. des Verbotes der Mitwirkung bei unbefugter Hilfeleistung in Steuersachen;
 
-5. des berufsmäßigen Verhaltens gegenüber Mandanten, Kollegen, Gerichten, Behörden und Steuerberaterkammern sowie gegenüber Personen, Gesellschaften und Einrichtungen im Sinne der §§ 4 und 6;
+5. des berufsmäßigen Verhaltens gegenüber Mandanten, Kollegen, Gerichten, Behörden und Steuerberaterkammern sowie gegenüber Personen, Gesellschaften und Einrichtungen im Sinne der §§ 4 bis 4d und 6;
 
 6. der vereinbaren und nichtvereinbaren Tätigkeiten;
 
@@ -1758,6 +2059,8 @@ Jede Steuerberaterkammer gibt sich ihre Satzung selbst. Die Satzung bedarf der G
 
 2. ausschließlich online (virtuelle Satzungsversammlung).
 
+Das Nähere zu hybriden und virtuellen Satzungsversammlungen bestimmt die Geschäftsordnung. Die Geschäftsordnung kann dabei vorsehen, dass bestimmte Gegenstände nicht in hybriden oder virtuellen Satzungsversammlungen behandelt werden dürfen. In der Geschäftsordnung soll insbesondere geregelt werden, ob und gegebenenfalls unter welchen Voraussetzungen eine Aufzeichnung der Versammlung zulässig ist. Sofern die Geschäftsordnung keine abweichende Regelung trifft, bestimmt der Präsident die Form der Satzungsversammlung bei deren Einberufung.
+
 (3) Sieht die Geschäftsordnung der Satzungsversammlung hybride oder virtuelle Satzungsversammlungen vor, so dürfen diese nur abgehalten werden, wenn die folgenden Bedingungen eingehalten werden:
 
 1. in der Einberufung muss angegeben werden, wie sich die Mitglieder online zur Versammlung zuschalten können,
@@ -1768,15 +2071,59 @@ Jede Steuerberaterkammer gibt sich ihre Satzung selbst. Die Satzung bedarf der G
 
 4. die Rechte der Mitglieder nach diesem Gesetz und nach der Geschäftsordnung der Satzungsversammlung müssen gewahrt werden.
 
+Bei einer virtuellen Satzungsversammlung muss in der Einberufung darauf hingewiesen werden, dass die Versammlung ausschließlich online stattfindet.
+
 ### § 86b — Steuerberaterverzeichnis
 
 (1) Die Bundessteuerberaterkammer führt ein elektronisches Gesamtverzeichnis aller Mitglieder der Steuerberaterkammern nach § 74 Absatz 1 sowie aller nach § 76a Absatz 2 in das Berufsregister eingetragenen Berufsausübungsgesellschaften. Das Verzeichnis dient der Information der Behörden und Gerichte, der Rechtsuchenden sowie anderer am Rechtsverkehr Beteiligter. Die Steuerberaterkammern geben die im Berufsregister gespeicherten Daten im automatisierten Verfahren in das von der Bundessteuerberaterkammer geführte Gesamtverzeichnis ein. Die zuständige Steuerberaterkammer trägt die datenschutzrechtliche Verantwortung für die von ihr in das Gesamtverzeichnis eingegebenen Daten, insbesondere für die Rechtmäßigkeit der Erhebung, die Vollständigkeit und die Richtigkeit der Daten. Der Abruf einzelner Daten aus dem Gesamtverzeichnis steht jedem unentgeltlich zu.
 
 (2) In das Gesamtverzeichnis sind einzutragen:
 
-1. bei Steuerberatern und Steuerbevollmächtigten: a)der Familienname und der Vorname oder die Vornamen,b)der Zeitpunkt der Bestellung,c)der Name und die Anschrift der zuständigen Steuerberaterkammer,d)die Anschrift der beruflichen Niederlassung,e)die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mailadresse, und die geschäftliche Internetadresse,f)die Berufsbezeichnung,g)bestehende Berufs- und Vertretungsverbote sowieh)sofern ein Vertreter bestellt ist, die Vertreterbestellung unter Angabe von Familiennamen und Vorname oder Vornamen und Anschrift des Vertreters; der Familienname und der Vorname oder die Vornamen, der Zeitpunkt der Bestellung, der Name und die Anschrift der zuständigen Steuerberaterkammer, die Anschrift der beruflichen Niederlassung, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mailadresse, und die geschäftliche Internetadresse, die Berufsbezeichnung, bestehende Berufs- und Vertretungsverbote sowie sofern ein Vertreter bestellt ist, die Vertreterbestellung unter Angabe von Familiennamen und Vorname oder Vornamen und Anschrift des Vertreters;
+1. bei Steuerberatern und Steuerbevollmächtigten:
 
-2. bei Berufsausübungsgesellschaften: a)der Name oder die Firma und die Rechtsform,b)der Zeitpunkt der Anerkennung als Berufsausübungsgesellschaft oder der Registrierung,c)der Name und die Anschrift der zuständigen Steuerberaterkammer,d)die Anschrift der Berufsausübungsgesellschaft und die Anschriften ihrer weiteren Beratungsstellen,e)die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mailadresse, und die geschäftliche Internetadresse,f)folgende Angaben zu den Gesellschaftern: aa)bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf,bb)bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer,g)bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs der Familienname, der Vorname oder die Vornamen und der Beruf,h)bei rechtsfähigen Personengesellschaften: die vertretungsberechtigten Gesellschafter und deren Beruf,i)bei ausländischen Berufsausübungsgesellschaften: der Sitz, der Ort der Hauptniederlassung und, sofern nach dem Recht des Staats ihres Sitzes vorgesehen, das für sie zuständige Register und die Registernummer,j)bei anerkannten Berufsausübungsgesellschaften: bestehende Berufs- und Vertretungsverbote,k)sofern ein Vertreter bestellt ist, die Angabe von Familienname, Vorname oder Vornamen und Anschrift des Vertreters. der Name oder die Firma und die Rechtsform, der Zeitpunkt der Anerkennung als Berufsausübungsgesellschaft oder der Registrierung, der Name und die Anschrift der zuständigen Steuerberaterkammer, die Anschrift der Berufsausübungsgesellschaft und die Anschriften ihrer weiteren Beratungsstellen, die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mailadresse, und die geschäftliche Internetadresse, folgende Angaben zu den Gesellschaftern: aa)bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf,bb)bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer, bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf, bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer, bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs der Familienname, der Vorname oder die Vornamen und der Beruf, bei rechtsfähigen Personengesellschaften: die vertretungsberechtigten Gesellschafter und deren Beruf, bei ausländischen Berufsausübungsgesellschaften: der Sitz, der Ort der Hauptniederlassung und, sofern nach dem Recht des Staats ihres Sitzes vorgesehen, das für sie zuständige Register und die Registernummer, bei anerkannten Berufsausübungsgesellschaften: bestehende Berufs- und Vertretungsverbote, sofern ein Vertreter bestellt ist, die Angabe von Familienname, Vorname oder Vornamen und Anschrift des Vertreters.
+a) der Familienname und der Vorname oder die Vornamen,
+
+b) der Zeitpunkt der Bestellung,
+
+c) der Name und die Anschrift der zuständigen Steuerberaterkammer,
+
+d) die Anschrift der beruflichen Niederlassung,
+
+e) die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mailadresse, und die geschäftliche Internetadresse,
+
+f) die Berufsbezeichnung,
+
+g) bestehende Berufs- und Vertretungsverbote sowie
+
+h) sofern ein Vertreter bestellt ist, die Vertreterbestellung unter Angabe von Familiennamen und Vorname oder Vornamen und Anschrift des Vertreters;
+
+2. bei Berufsausübungsgesellschaften:
+
+a) der Name oder die Firma und die Rechtsform,
+
+b) der Zeitpunkt der Anerkennung als Berufsausübungsgesellschaft oder der Registrierung,
+
+c) der Name und die Anschrift der zuständigen Steuerberaterkammer,
+
+d) die Anschrift der Berufsausübungsgesellschaft und die Anschriften ihrer weiteren Beratungsstellen,
+
+e) die geschäftlichen Telekommunikationsdaten, einschließlich der E-Mailadresse, und die geschäftliche Internetadresse,
+
+f) folgende Angaben zu den Gesellschaftern:
+
+aa) bei natürlichen Personen: der Familienname, der Vorname oder die Vornamen und der in der Berufsausübungsgesellschaft ausgeübte Beruf,
+
+bb) bei juristischen Personen und rechtsfähigen Personengesellschaften: deren Name oder Firma, deren Sitz und, sofern gesetzlich vorgesehen, das für sie zuständige Register und die Registernummer,
+
+g) bei juristischen Personen: zu jedem Mitglied des zur gesetzlichen Vertretung berufenen Organs der Familienname, der Vorname oder die Vornamen und der Beruf,
+
+h) bei rechtsfähigen Personengesellschaften: die vertretungsberechtigten Gesellschafter und deren Beruf,
+
+i) bei ausländischen Berufsausübungsgesellschaften: der Sitz, der Ort der Hauptniederlassung und, sofern nach dem Recht des Staats ihres Sitzes vorgesehen, das für sie zuständige Register und die Registernummer,
+
+j) bei anerkannten Berufsausübungsgesellschaften: bestehende Berufs- und Vertretungsverbote,
+
+k) sofern ein Vertreter bestellt ist, die Angabe von Familienname, Vorname oder Vornamen und Anschrift des Vertreters.
 
 (3) Die Bundessteuerberaterkammer hat in das Gesamtverzeichnis zusätzlich die Bezeichnung des besonderen elektronischen Steuerberaterpostfachs einzutragen. Sie trägt die datenschutzrechtliche Verantwortung für diese Daten.
 
@@ -1826,9 +2173,33 @@ Jede Steuerberaterkammer gibt sich ihre Satzung selbst. Die Satzung bedarf der G
 
 Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung nach Anhörung der Bundessteuerberaterkammer und mit Zustimmung des Bundesrates die Einzelheiten zu regeln
 
-1. der Steuerberaterplattform, insbesondere a)ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung,b)ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit,c)der Einrichtung von Nutzerkonten und der Ausgestaltung des Registrierungsverfahrens,d)der Verwendung der Nutzerkonten,e)der Ausgestaltung eines föderierten Ansatzes für das Identitätsmanagement undf)der Löschung von Nutzerkonten; ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung, ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit, der Einrichtung von Nutzerkonten und der Ausgestaltung des Registrierungsverfahrens, der Verwendung der Nutzerkonten, der Ausgestaltung eines föderierten Ansatzes für das Identitätsmanagement und der Löschung von Nutzerkonten;
+1. der Steuerberaterplattform, insbesondere
 
-2. der besonderen elektronischen Steuerberaterpostfächer, insbesondere: a)ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung,b)ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit,c)ihrer Führung,d)der Zugangsberechtigung und der Nutzung,e)des Löschens von Nachrichten undf)ihrer Löschung. ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung, ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit, ihrer Führung, der Zugangsberechtigung und der Nutzung, des Löschens von Nachrichten und ihrer Löschung.
+a) ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung,
+
+b) ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit,
+
+c) der Einrichtung von Nutzerkonten und der Ausgestaltung des Registrierungsverfahrens,
+
+d) der Verwendung der Nutzerkonten,
+
+e) der Ausgestaltung eines föderierten Ansatzes für das Identitätsmanagement und
+
+f) der Löschung von Nutzerkonten;
+
+2. der besonderen elektronischen Steuerberaterpostfächer, insbesondere:
+
+a) ihrer Einrichtung und der hierzu erforderlichen Datenübermittlung,
+
+b) ihrer technischen Ausgestaltung einschließlich ihrer Barrierefreiheit,
+
+c) ihrer Führung,
+
+d) der Zugangsberechtigung und der Nutzung,
+
+e) des Löschens von Nachrichten und
+
+f) ihrer Löschung.
 
 ### § 86g — Ersetzung der Schriftform
 
@@ -1856,8 +2227,7 @@ Die Bundessteuerberaterkammer erhebt von den Steuerberaterkammern Beiträge nach
 
 (3) Die Aufsicht beschränkt sich darauf, dass Gesetz und Satzung beachtet, insbesondere die den Steuerberaterkammern übertragenen Aufgaben erfüllt werden. Die Aufsichtsbehörden können die hierzu erforderlichen Anordnungen und Maßnahmen treffen.
 
-## Erster Unterabschnitt: Die berufsgerichtliche
-Ahndung von Pflichtverletzungen
+## Erster Unterabschnitt: Die berufsgerichtliche Ahndung von Pflichtverletzungen
 
 ### § 89 — Ahndung einer Pflichtverletzung
 
@@ -1941,6 +2311,8 @@ Von einer berufsgerichtlichen Ahndung ist abzusehen, wenn
 
 2. das Verhalten nach § 153a Absatz 1 Satz 5, auch in Verbindung mit Absatz 2 Satz 2, der Strafprozessordnung nicht mehr als Vergehen verfolgt werden kann.
 
+Satz 1 gilt nicht, wenn eine berufsgerichtliche Maßnahme zusätzlich erforderlich ist, um den Steuerberater, Steuerbevollmächtigten oder die Berufsausübungsgesellschaft zur Erfüllung seiner oder ihrer Pflichten anzuhalten oder um das Ansehen des Berufs zu wahren. Die Erforderlichkeit einer Maßnahme nach § 90 Absatz 1 Nummer 4 oder 5 oder Absatz 2 Nummer 4 und 5 bleibt durch eine anderweitige Ahndung unberührt.
+
 ### § 93 — Verjährung von Pflichtverletzungen
 
 (1) Die Verfolgung einer Pflichtverletzung verjährt nach fünf Jahren. Abweichend davon verjährt sie
@@ -1948,6 +2320,8 @@ Von einer berufsgerichtlichen Ahndung ist abzusehen, wenn
 1. nach zehn Jahren, wenn die Pflichtverletzung eine Maßnahme nach § 90 Absatz 1 Nummer 4 oder Absatz 2 Nummer 4 rechtfertigt,
 
 2. nach 20 Jahren, wenn die Pflichtverletzung eine Maßnahme nach § 90 Absatz 1 Nummer 5 oder Absatz 2 Nummer 5 rechtfertigt.
+
+Die Verjährung beginnt, sobald die Tat beendet ist.
 
 (2) Für das Ruhen der Verjährung gilt § 78b Absatz 1 bis 3 des Strafgesetzbuches entsprechend. Die Verjährung ruht zudem für die Dauer
 
@@ -1963,8 +2337,7 @@ Von einer berufsgerichtlichen Ahndung ist abzusehen, wenn
 
 ## Zweiter Unterabschnitt: Die Gerichte
 
-### § 95 — Kammer für Steuerberater- und Steuerbevollmächtigtensachen
-beim Landgericht
+### § 95 — Kammer für Steuerberater- und Steuerbevollmächtigtensachen beim Landgericht
 
 (1) In dem berufsgerichtlichen Verfahren entscheidet im ersten Rechtszug eine Kammer des Landgerichts (Kammer für Steuerberater- und Steuerbevollmächtigtensachen), das für den Sitz der Steuerberaterkammer zuständig ist.
 
@@ -1974,8 +2347,7 @@ beim Landgericht
 
 (4) Die Kammer für Steuerberater- und Steuerbevollmächtigtensachen entscheidet außerhalb der Hauptverhandlung in der Besetzung von drei Mitgliedern des Landgerichts mit Einschluß des Vorsitzenden. In der Hauptverhandlung ist sie mit dem Vorsitzenden und zwei Steuerberatern oder Steuerbevollmächtigten als Beisitzern besetzt.
 
-### § 96 — Senat für Steuerberater- und Steuerbevollmächtigtensachen
-beim Oberlandesgericht
+### § 96 — Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Oberlandesgericht
 
 (1) In dem berufsgerichtlichen Verfahren entscheidet im zweiten Rechtszug ein Senat des Oberlandesgerichts (Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Oberlandesgericht).
 
@@ -1983,8 +2355,7 @@ beim Oberlandesgericht
 
 (3) Der Senat für Steuerberater- und Steuerbevollmächtigtensachen entscheidet außerhalb der Hauptverhandlung in der Besetzung von drei Mitgliedern des Oberlandesgerichts mit Einschluß des Vorsitzenden. In der Hauptverhandlung wirken außerdem als Beisitzer zwei Steuerberater oder Steuerbevollmächtigte mit.
 
-### § 97 — Senat für Steuerberater- und Steuerbevollmächtigtensachen
-beim Bundesgerichtshof
+### § 97 — Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Bundesgerichtshof
 
 (1) In dem berufsgerichtlichen Verfahren entscheidet im dritten Rechtszug ein Senat des Bundesgerichtshofs (Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Bundesgerichtshof).
 
@@ -2006,8 +2377,7 @@ beim Bundesgerichtshof
 
 (6) Die Landesregierungen werden ermächtigt, die Aufgaben und Befugnisse, die den Landesjustizverwaltungen nach den Absätzen 2 und 3 zustehen, durch Rechtsverordnung auf diesen nachgeordnete Behörden zu übertragen. Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
-### § 100 — Voraussetzungen für die Berufung zum Beisitzer und Recht
-zur Ablehnung
+### § 100 — Voraussetzungen für die Berufung zum Beisitzer und Recht zur Ablehnung
 
 (1) Zum ehrenamtlichen Richter kann nur ein Steuerberater oder Steuerbevollmächtigter berufen werden, der in den Vorstand der Steuerberaterkammer gewählt werden kann (§ 77). Er darf als Beisitzer nur für die Kammer für Steuerberater- und Steuerbevollmächtigtensachen beim Landgericht oder den Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Oberlandesgericht oder den Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Bundesgerichtshof berufen werden.
 
@@ -2158,6 +2528,8 @@ Das berufsgerichtliche Verfahren wird dadurch eingeleitet, daß die Staatsanwalt
 1. eine Pflichtverletzung nach § 89 Absatz 1 bis 3 festgestellt, das berufsgerichtliche Verfahren aber nicht eingeleitet wird, oder
 
 2. offengelassen wird, ob eine Pflichtverletzung nach § 89 Absatz 1 bis 3 vorliegt.
+
+Der Antrag ist binnen eines Monats nach der Bekanntmachung der Entschließung der Staatsanwaltschaft zu stellen.
 
 (3) Auf das Verfahren vor dem Senat für Steuerberater- und Steuerbevollmächtigtensachen beim Oberlandesgericht ist § 173 Abs. 1 und 3 der Strafprozeßordnung entsprechend anzuwenden. Das Oberlandesgericht entscheidet durch Beschluß, ob eine Pflichtverletzung nach § 89 Absatz 1 bis 3 des Mitglieds der Steuerberaterkammer festzustellen ist. Der Beschluß ist mit Gründen zu versehen. Erachtet das Oberlandesgericht das Mitglied der Steuerberaterkammer einer berufsgerichtlich zu ahndenden Pflichtverletzung für hinreichend verdächtig, so beschließt es die Einleitung des berufsgerichtlichen Verfahrens. Die Durchführung dieses Beschlusses obliegt der Staatsanwaltschaft.
 
@@ -2371,11 +2743,7 @@ Das Berufs- oder Vertretungsverbot tritt außer Kraft,
 
 (5)
 
-## Vierter Unterabschnitt: Die Kosten in dem
-berufsgerichtlichen und in dem
-Verfahren bei Anträgen auf berufsgerichtliche Entscheidung über
-die Rüge. Die Vollstreckung der berufsgerichtlichen Maßnahmen
-und der Kosten. Die Tilgung.
+## Vierter Unterabschnitt: Die Kosten in dem berufsgerichtlichen und in dem Verfahren bei Anträgen auf berufsgerichtliche Entscheidung über die Rüge. Die Vollstreckung der berufsgerichtlichen Maßnahmen und der Kosten. Die Tilgung.
 
 ### § 146 — Gerichtskosten
 
@@ -2419,11 +2787,23 @@ Auslagen, die weder dem Mitglied der Steuerberaterkammer noch einem Dritten aufe
 
 (1) Eintragungen in den über das Mitglied der Steuerberaterkammer geführten Akten über die in den Sätzen 4 und 5 genannten Maßnahmen und Entscheidungen sind nach Ablauf der dort bestimmten Fristen zu tilgen. Dabei sind die über diese Maßnahmen und Entscheidungen entstandenen Vorgänge aus den Mitgliederakten zu entfernen und zu vernichten. Die Sätze 1 und 2 gelten sinngemäß, wenn die Mitgliederakten über das Mitglied der Steuerberaterkammer elektronisch geführt werden. Die Fristen betragen
 
-1. fünf Jahre bei a)Warnungen,b)Rügen,c)Belehrungen,d)Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer berufsgerichtlichen Maßnahme oder Rüge geführt haben,e)Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe; Warnungen, Rügen, Belehrungen, Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer berufsgerichtlichen Maßnahme oder Rüge geführt haben, Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
+1. fünf Jahre bei
+
+a) Warnungen,
+
+b) Rügen,
+
+c) Belehrungen,
+
+d) Entscheidungen in Verfahren wegen der Verletzung von Berufspflichten nach diesem Gesetz, die nicht zu einer berufsgerichtlichen Maßnahme oder Rüge geführt haben,
+
+e) Entscheidungen und nicht Satz 5 unterfallende Maßnahmen in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe;
 
 2. zehn Jahre bei Verweisen und Geldbußen, auch wenn sie nebeneinander verhängt werden;
 
 3. 20 Jahre bei Berufsverboten (§ 90 Absatz 1 Nummer 4 und Absatz 2 Nummer 4) und bei einer Ausschließung aus dem Beruf oder der Aberkennung der Befugnis zur geschäftsmäßigen Hilfeleistung in Steuersachen, nach der das Mitglied der Steuerberaterkammer erneut bestellt wurde.
+
+Für Maßnahmen, die in Verfahren wegen Straftaten oder Ordnungswidrigkeiten oder in berufsaufsichtlichen Verfahren anderer Berufe getroffen wurden und bei denen das zugrundeliegende Verhalten zugleich die Berufspflichten nach diesem Gesetz verletzt hat, gelten die für die Tilgung der jeweiligen Maßnahmen geltenden Fristen entsprechend.
 
 (2) Die Frist beginnt mit dem Tag, an dem die Maßnahme oder Entscheidung unanfechtbar geworden ist. Im Fall der Wiederbestellung nach einer Ausschließung oder einer Aberkennung der Befugnis zur geschäftsmäßigen Hilfeleistung in Steuersachen beginnt die Frist mit der Wiederbestellung. Nach Fristablauf kann die Entfernung und Vernichtung nach Absatz 1 Satz 2 bis zum Ende des Kalenderjahres aufgeschoben werden.
 
@@ -2437,8 +2817,7 @@ Auslagen, die weder dem Mitglied der Steuerberaterkammer noch einem Dritten aufe
 
 (4) Nach Ablauf der Frist gilt das Mitglied der Steuerberaterkammer als von den Maßnahmen oder Entscheidungen nach Absatz 1 nicht betroffen.
 
-## Fünfter Unterabschnitt: Für die
-Berufsgerichtsbarkeit anzuwendende Vorschriften
+## Fünfter Unterabschnitt: Für die Berufsgerichtsbarkeit anzuwendende Vorschriften
 
 ### § 153
 
@@ -2450,9 +2829,9 @@ Berufsgerichtsbarkeit anzuwendende Vorschriften
 
 ### § 154 — Bestehende Gesellschaften
 
-(1) Steuerberatungsgesellschaften, die am 16. Juni 1989 anerkannt sind, bleiben anerkannt. Dies gilt auch, wenn die Gesellschaft zur Übernahme der Mandanten einer Einrichtung gemäß § 4 Nr. 3, 7 und 8 gegründet wurde oder später die Mandanten einer solchen Einrichtung übernommen hat. Verändert sich nach dem 31. Dezember 1990 der Bestand der Gesellschafter oder das Verhältnis ihrer Beteiligungen oder Stimmrechte durch Rechtsgeschäft oder Erbfall und geht der Anteil oder das Stimmrecht nicht auf einen Gesellschafter über, der die Voraussetzungen des §§ 49 und 50 erfüllt, so hat die zuständige Steuerberaterkammer nach § 55 Absatz 3 zu verfahren. Sie kann vom Widerruf der Anerkennung absehen, wenn Anteile von einer Körperschaft des öffentlichen Rechts im Zusammenhang mit der Überragung von Aufgaben auf eine andere Körperschaft des öffentlichen Rechts übergehen.
+(1) Steuerberatungsgesellschaften, die am 16. Juni 1989 anerkannt sind, bleiben anerkannt. Dies gilt auch, wenn die Gesellschaft zur Übernahme der Mandanten einer Einrichtung nach § 4 Nummer 3, 7 oder 8 in der am 31. August 2026 geltenden Fassung gegründet wurde oder später die Mandanten einer solchen Einrichtung übernommen hat. Verändert sich in den Fällen der Sätze 1 und 2 der Bestand der Gesellschafter oder das Verhältnis ihrer Beteiligungen oder Stimmrechte durch Rechtsgeschäft oder Erbfall und geht der Anteil oder das Stimmrecht nicht auf einen Gesellschafter über, der die Voraussetzungen der §§ 49 und 50 erfüllt, so hat die zuständige Steuerberaterkammer nach § 55 Absatz 3 zu verfahren. Sie kann vom Widerruf der Anerkennung absehen, wenn Anteile von einer Körperschaft des öffentlichen Rechts im Zusammenhang mit der Überragung von Aufgaben auf eine andere Körperschaft des öffentlichen Rechts übergehen.
 
-(2) Absatz 1 Satz 3 und 4 gilt auch für unmittelbar oder mittelbar an Berufsausübungsgesellschaften beteiligte Gesellschaften, wenn sie nicht die Kapitalbindungsvorschriften des §§ 49 und 50 dieses Gesetzes oder des § 28 Abs. 4 der Wirtschaftsprüferordnung erfüllen. Auf Antrag kann auf Grund einer von der zuständigen Steuerberaterkammer erteilten Ausnahmegenehmigung von der Anwendung des Satzes 1 abgesehen werden, wenn
+(2) Absatz 1 Satz 3 und 4 gilt auch für unmittelbar oder mittelbar an Berufsausübungsgesellschaften beteiligte Gesellschaften, wenn sie nicht die Kapitalbindungsvorschrift des § 55a dieses Gesetzes oder des § 28 Absatz 4 der Wirtschaftsprüferordnung erfüllen. Auf Antrag kann auf Grund einer von der zuständigen Steuerberaterkammer erteilten Ausnahmegenehmigung von der Anwendung des Satzes 1 abgesehen werden, wenn
 
 1. sich der Bestand der Gesellschafter einer beteiligten Gesellschaft und das Verhältnis ihrer Beteiligungen oder Stimmrechte dadurch ändert, dass ein Gesellschafter aus der beteiligten Gesellschaft ausscheidet und infolgedessen sein Anteil oder Stimmrecht auf einen Gesellschafter übergeht, der vor dem 19. Mai 1994 Gesellschafter der beteiligten Gesellschaft war, und die beteiligte Gesellschaft, bei der die Änderung eintritt, vor der Änderung von Berufsvertretungen desselben Berufs gebildet wurde, oder
 
@@ -2514,13 +2893,23 @@ Die Zuständigkeit für am 1. Januar 2025 anhängige aufsichtsrechtliche Verfahr
 
 3. nicht nach Absatz 1 als anerkannt gelten,
 
+müssen bis zum 1. November 2022 ihre Anerkennung beantragen. Ihnen stehen bis zur Entscheidung der zuständigen Steuerberaterkammer über den Antrag auf Anerkennung die Befugnisse nach § 3 Satz 1 Nummer 2 und Satz 2 sowie § 55d zu.
+
 ## Siebenter Abschnitt: Verordnungsermächtigung
 
 ### § 158 — Durchführungsbestimmungen zu den Vorschriften über Steuerberater, Steuerbevollmächtigte und Berufsausübungsgesellschaften
 
 Die Bundesregierung wird ermächtigt, nach Anhören der Bundessteuerberaterkammer mit Zustimmung des Bundesrates durch Rechtsverordnung Bestimmungen zu erlassen
 
-1. über a)das Verfahren bei der Zulassung zur Prüfung, der Befreiung von der Prüfung und der Erteilung verbindlicher Auskünfte, insbesondere über die Einführung von Vordrucken zur Erhebung der gemäß den §§ 36, 37a, 38 und 38a erforderlichen Angaben und Nachweise,b)die Durchführung der Prüfung, insbesondere die Prüfungsgebiete, die schriftliche und mündliche Prüfung, das Überdenken der Prüfungsbewertung,c)das Verfahren bei der Wiederholung der Prüfung,d)das Verfahren der Berufung und Abberufung der Mitglieder des Prüfungsausschusses und ihrer Stellvertreter; das Verfahren bei der Zulassung zur Prüfung, der Befreiung von der Prüfung und der Erteilung verbindlicher Auskünfte, insbesondere über die Einführung von Vordrucken zur Erhebung der gemäß den §§ 36, 37a, 38 und 38a erforderlichen Angaben und Nachweise, die Durchführung der Prüfung, insbesondere die Prüfungsgebiete, die schriftliche und mündliche Prüfung, das Überdenken der Prüfungsbewertung, das Verfahren bei der Wiederholung der Prüfung, das Verfahren der Berufung und Abberufung der Mitglieder des Prüfungsausschusses und ihrer Stellvertreter;
+1. über
+
+a) das Verfahren bei der Zulassung zur Prüfung, der Befreiung von der Prüfung und der Erteilung verbindlicher Auskünfte, insbesondere über die Einführung von Vordrucken zur Erhebung der gemäß den §§ 36, 37a, 38 und 38a erforderlichen Angaben und Nachweise,
+
+b) die Durchführung der Prüfung, insbesondere die Prüfungsgebiete, die schriftliche und mündliche Prüfung, das Überdenken der Prüfungsbewertung,
+
+c) das Verfahren bei der Wiederholung der Prüfung,
+
+d) das Verfahren der Berufung und Abberufung der Mitglieder des Prüfungsausschusses und ihrer Stellvertreter;
 
 2. über die Bestellung;
 
@@ -2532,69 +2921,51 @@ Die Bundesregierung wird ermächtigt, nach Anhören der Bundessteuerberaterkamme
 
 6. über den Abschluss und die Aufrechterhaltung der Haftpflichtversicherung, den Inhalt, den Umfang und die Ausschlüsse des Versicherungsvertrages sowie über die Mindesthöhe der Deckungssummen.
 
-## Erster Abschnitt: Vollstreckung wegen
-Handlungen und Unterlassungen
+## Dritter Teil: Zwangsmittel, Ordnungswidrigkeiten
 
 ### § 159 — Zwangsmittel
 
 Die Anwendung von Zwangsmitteln richtet sich nach der Abgabenordnung.
 
-## Zweiter Abschnitt: Ordnungswidrigkeiten
-
-### § 160 — Unbefugte Hilfeleistung in Steuersachen
-
-(1) Ordnungswidrig handelt, wer einer vollziehbaren Anordnung nach § 7 Absatz 1 oder 2 Satz 1 zuwiderhandelt.
-
-(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
-
-### § 161 — Schutz der Bezeichnungen "Steuerberatungsgesellschaft",
-"Lohnsteuerhilfeverein" und "Landwirtschaftliche Buchstelle"
-
-(1) Ordnungswidrig handelt, wer unbefugt die Bezeichnung "Steuerberatungsgesellschaft", "Lohnsteuerhilfeverein", "Landwirtschaftliche Buchstelle" oder eine einer solchen zum Verwechseln ähnliche Bezeichnung benutzt.
-
-(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
-
-### § 162 — Verletzung der den Lohnsteuerhilfevereinen obliegenden Pflichten
+### § 160 — Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer
 
-1. entgegen § 14 Absatz 1 Satz 1 Nummer 8 eine Mitgliederversammlung oder eine Vertreterversammlung nicht durchführt,
+1. einer vollziehbaren Anordnung nach § 7 Absatz 1 Satz 1 zuwiderhandelt,
 
-2. entgegen § 15 Abs. 3 eine Satzungsänderung der zuständigen Aufsichtsbehörde nicht oder nicht rechtzeitig anzeigt,
+2. entgegen § 15 Absatz 4, § 44 Absatz 7 oder § 55g eine dort genannte Bezeichnung führt,
 
-3. entgegen § 22 Abs. 1 die jährliche Geschäftsprüfung nicht oder nicht rechtzeitig durchführen läßt,
+3. entgegen § 18 Absatz 2 Satz 1 eine Anzeige nicht, nicht richtig oder nicht rechtzeitig erstattet,
 
-4. entgegen § 22 Abs. 7 Nr. 1 die Abschrift des Berichts über die Geschäftsprüfung der zuständigen Aufsichtsbehörde nicht oder nicht rechtzeitig zuleitet,
+4. entgegen § 20 Absatz 2 eine Person bestellt,
 
-5. entgegen § 22 Abs. 7 Nr. 2 den Mitgliedern des Lohnsteuerhilfevereins den wesentlichen Inhalt der Prüfungsfeststellungen nicht oder nicht rechtzeitig bekanntgibt,
+5. entgegen § 24 Absatz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-6. entgegen § 23 Abs. 3 Satz 1 zur Leitung einer Beratungsstelle eine Person bestellt, die nicht die dort bezeichneten Voraussetzungen erfüllt,
+6. entgegen § 22 Absatz 2 eine andere wirtschaftliche Tätigkeit ausübt,
 
-7. entgegen § 23 Abs. 4 der zuständigen Aufsichtsbehörde die Eröffnung, die Schließung oder die Änderung der Anschrift einer Beratungsstelle, die Bestellung oder Abberufung des Leiters einer Beratungsstelle oder die Personen, deren sich der Verein bei der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 bedient, nicht mitteilt oder
+7. entgegen § 26 Absatz 1 eine dort genannte Prüfung nicht oder nicht rechtzeitig durchführen lässt,
 
-8. entgegen § 25 Abs. 2 Satz 1 nicht angemessen versichert ist oder
+8. entgegen § 26 Absatz 7 Nummer 1 eine Abschrift nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zuleitet,
 
-9. entgegen § 29 Abs. 1 die Aufsichtsbehörde nicht oder nicht rechtzeitig von Mitgliederversammlungen oder Vertreterversammlungen unterrichtet.
+9. entgegen § 26 Absatz 7 Nummer 2 den wesentlichen Inhalt des Prüfungsberichts nicht oder nicht rechtzeitig bekanntgibt oder
 
-(2) Die Ordnungswidrigkeit nach Absatz 1 Nr. 1, 3 bis 6 und 8 kann mit einer Geldbuße bis zu fünftausend Euro, die Ordnungswidrigkeit nach Absatz 1 Nr. 2, 7 und 9 mit einer Geldbuße bis zu eintausend Euro geahndet werden.
+10. entgegen § 29 Absatz 1 die Aufsichtsbehörde nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet.
 
-### § 163 — Pflichtverletzung von Personen, deren sich der Verein bei der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nummer 11 bedient
+(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 6 mit einer Geldbuße bis zu zwanzigtausend Euro, in den Fällen des Absatzes 1 Nummer 2, 4 und 7 bis 9 mit einer Geldbuße bis zu fünftausend Euro und in den Fällen des Absatzes 1 Nummer 3, 5 und 10 mit einer Geldbuße bis zu tausend Euro geahndet werden.
 
-(1) Ordnungswidrig handelt, wer entgegen § 26 Abs. 2 in Verbindung mit der Hilfeleistung in Steuersachen im Rahmen der Befugnis nach § 4 Nr. 11 eine andere wirtschaftliche Tätigkeit ausübt.
+(3) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist das Finanzamt.
 
-(2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfundzwanzigtausend Euro geahndet werden.
+(4) § 387 Absatz 2, § 410 Absatz 1 Nummer 1, 2, 6 bis 11 und Absatz 2 sowie § 412 der Abgabenordnung gelten entsprechend.
 
-### § 164 — Verfahren
-
-Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist das Finanzamt, § 387 Abs. 2 der Abgabenordnung ist entsprechend anzuwenden. Im übrigen gelten für das Bußgeldverfahren § 410 Abs. 1 Nr. 1, 2, 6 bis 11 und Abs. 2 sowie § 412 der Abgabenordnung entsprechend.
+### (XXXX) §§ 161 bis 164 — (weggefallen)
 
 ## Vierter Teil: Schlussvorschriften
 
 ### § 164a — Verwaltungsverfahren und finanzgerichtliches Verfahren
 
-(1) Die Durchführung des Verwaltungsverfahrens in öffentlich-rechtlichen und berufsrechtlichen Angelegenheiten, die durch den Ersten Teil, den Zweiten und Sechsten Abschnitt des Zweiten Teils und den Ersten Abschnitt des Dritten Teils dieses Gesetzes geregelt werden, richtet sich nach der Abgabenordnung. Das Verfahren kann über eine einheitliche Stelle abgewickelt werden. Dafür gelten die Vorschriften des Verwaltungsverfahrensgesetzes entsprechend.
+(1) Die Durchführung des Verwaltungsverfahrens in öffentlich-rechtlichen und berufsrechtlichen Angelegenheiten, die durch den Ersten Teil, den Zweiten und Sechsten Abschnitt des Zweiten Teils sowie durch § 159 geregelt werden, richtet sich nach der Abgabenordnung. Das Verfahren kann über eine einheitliche Stelle abgewickelt werden. Dafür gelten die Vorschriften des Verwaltungsverfahrensgesetzes entsprechend.
 
-(2) Die Vollziehung der Rücknahme oder des Widerrufs der Anerkennung als Lohnsteuerhilfeverein (§ 20), der Anordnung der Schließung einer Beratungsstelle (§ 28 Abs. 3), der Rücknahme oder des Widerrufs der Bestellung als Steuerberater oder Steuerbevollmächtigter (§ 46) oder der Anerkennung als Berufsausübungsgesellschaft (§ 53) ist bis zum Eintritt der Unanfechtbarkeit gehemmt; § 361 Abs. 4 Sätze 2 und 3 der Abgabenordnung und § 69 Abs. 5 Sätze 2 bis 4 der Finanzgerichtsordnung bleiben unberührt. In den Fällen des Satzes 1 kann daneben die Ausübung der Hilfeleistung in Steuersachen mit sofortiger Wirkung untersagt werden, wenn es das öffentliche Interesse erfordert.
+(2) Die Vollziehung der Rücknahme oder des Widerrufs der Anerkennung als Lohnsteuerhilfeverein (§ 16 Absatz 2 und 3), der Anordnung der Schließung einer Beratungsstelle (§ 28a Absatz 5), der Rücknahme oder des Widerrufs der Bestellung als Steuerberater oder Steuerbevollmächtigter (§ 46) oder der Rücknahme oder des Widerrufs der Anerkennung als Berufsausübungsgesellschaft (§ 53) ist bis zum Eintritt der Unanfechtbarkeit des Widerrufs, der Rücknahme oder der Anordnung gehemmt; § 361 Absatz 4 Satz 2 und 3 der Abgabenordnung und § 69 Absatz 5 Satz 2 bis 4 der Finanzgerichtsordnung bleiben unberührt. In den Fällen des Satzes 1 kann daneben die Ausübung der Hilfeleistung in Steuersachen mit sofortiger Wirkung untersagt werden, wenn es das öffentliche Interesse erfordert.
 
 (3) In finanzgerichtlichen Verfahren in Angelegenheiten der §§ 37, 37a und 39a wird die für die Finanzverwaltung zuständige oberste Landesbehörde durch die zuständige Steuerberaterkammer vertreten. Die der für die Finanzverwaltung zuständigen obersten Landesbehörde in Verfahren nach Satz 1 auferlegten Kosten werden von der zuständigen Steuerberaterkammer unmittelbar an den Kostengläubiger gezahlt. Die für die Finanzverwaltung zuständige oberste Landesbehörde wird insoweit von ihrer Zahlungsverpflichtung gegenüber dem Kostengläubiger befreit. Die zuständige Steuerberaterkammer kann für eigene Aufwendungen in Verfahren nach Satz 1 und für die Zahlung nach Satz 2 keinen Ersatz von der für die Finanzverwaltung zuständigen obersten Landesbehörde verlangen.
 
@@ -2626,7 +2997,11 @@ Der Senat der Freien und Hansestadt Hamburg wird ermächtigt, die Vorschriften d
 
 (2) § 166 Abs. 2 tritt am Tage nach der Verkündung des Gesetzes in Kraft.
 
-### Anlage 1 — (zu § 86 Absatz 3a Satz 1)
+### Anlage 1 — (zu § 85a Absatz 3a Satz 1) Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen
+
+(Fundstelle: BGBl. 2024 I Nr. 12, S. 6 – 8)
+
+I. Begriffsbestimmungen
 
 Im Rahmen dieser Anlage bezeichnen die Begriffe
 
@@ -2638,20 +3013,155 @@ Im Rahmen dieser Anlage bezeichnen die Begriffe
 
 4. „vorbehaltene Tätigkeit“ eine Form der Reglementierung eines Berufs, bei der der Zugang zu einer beruflichen Tätigkeit oder einer Gruppe von beruflichen Tätigkeiten auf Grund von Rechts- oder Verwaltungsvorschriften unmittelbar oder mittelbar Angehörigen eines reglementierten Berufs vorbehalten wird, die eine bestimmte Berufsqualifikation besitzen, und zwar auch dann, wenn diese Tätigkeit mit anderen reglementierten Berufen geteilt wird.
 
-Eine Vorschrift im Sinne des § 86 Absatz 3 Satz 3
+II. Zu prüfende Kriterien
+
+Eine Vorschrift im Sinne des § 85a Absatz 3 Satz 3
 
 1. darf weder eine direkte noch eine indirekte Diskriminierung auf Grund der Staatsangehörigkeit oder des Wohnsitzes darstellen;
 
-2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht a)die öffentliche Sicherheit und Ordnung,b)die öffentliche Gesundheit,c)die geordnete Rechtspflege,d)der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,e)der Schutz der Arbeitnehmer,f)die Lauterkeit des Handelsverkehrs,g)die Betrugsbekämpfung,h)die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,i)der Schutz des geistigen Eigentums,j)der Umweltschutz,k)die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme undl)die Kulturpolitik einschließlich des Schutzes des Kulturerbes; die öffentliche Sicherheit und Ordnung, die öffentliche Gesundheit, die geordnete Rechtspflege, der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger, der Schutz der Arbeitnehmer, die Lauterkeit des Handelsverkehrs, die Betrugsbekämpfung, die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht, der Schutz des geistigen Eigentums, der Umweltschutz, die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+2. muss durch zwingende Ziele des Allgemeininteresses objektiv gerechtfertigt sein; während Gründe, die rein wirtschaftlicher oder verwaltungstechnischer Natur sind, hierbei ausscheiden, kommen insbesondere in Betracht
 
-3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen a)die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;b)die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;c)die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;d)die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;e)die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;f)die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;g)die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;h)die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung;i)die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte; die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen; die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden; die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz; die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher; die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen; die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten; die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen: aa)Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;bb)Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;cc)Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;dd)Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;ee)quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;ff)Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;gg)geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;hh)Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;ii)Unvereinbarkeitsregeln;jj)Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;kk)Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;ll)Festlegungen zu Mindest- oder Höchstpreisen;mm)Anforderungen an die Werbung; Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung; Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht; Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren; quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen; Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen; geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen; Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken; Unvereinbarkeitsregeln; Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht; Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind; Festlegungen zu Mindest- oder Höchstpreisen; Anforderungen an die Werbung; die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind: aa)der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;bb)der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;cc)die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;dd)die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;ee)der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;ff)die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können; der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation; der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung; die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen; die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden; der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen; die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+a) die öffentliche Sicherheit und Ordnung,
 
-4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem a)automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;b)vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;c)Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden. automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG; vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen; Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+b) die öffentliche Gesundheit,
 
-### Anlage 2 — (zu § 146 Satz 1)
+c) die geordnete Rechtspflege,
 
-(1) Im berufsgerichtlichen Verfahren bemessen sich die Gerichtsgebühren vorbehaltlich des Absatzes 2 für alle Rechtszüge nach der rechtskräftig verhängten Maßnahme.
+d) der Schutz der Verbraucher und der sonstigen Dienstleistungsempfänger,
 
-(2) Wird ein Rechtsmittel oder ein Antrag auf berufsgerichtliche Entscheidung nur teilweise verworfen oder zurückgewiesen, so hat das Gericht die Gebühr zu ermäßigen, soweit es unbillig wäre, das Mitglied der Steuerberaterkammer damit zu belasten.
+e) der Schutz der Arbeitnehmer,
 
-(3) Im Verfahren nach Wiederaufnahme werden die gleichen Gebühren wie für das wiederaufgenommene Verfahren erhoben. Wird jedoch nach Anordnung der Wiederaufnahme des Verfahrens das frühere Urteil aufgehoben, gilt für die Gebührenerhebung jeder Rechtszug des neuen Verfahrens mit dem jeweiligen Rechtszug des früheren Verfahrens zusammen als ein Rechtszug. Gebühren werden auch für Rechtszüge erhoben, die nur im früheren Verfahren stattgefunden haben.
+f) die Lauterkeit des Handelsverkehrs,
+
+g) die Betrugsbekämpfung,
+
+h) die Verhinderung von Steuerhinterziehung und Steuervermeidung einschließlich der wirksamen Steueraufsicht,
+
+i) der Schutz des geistigen Eigentums,
+
+j) der Umweltschutz,
+
+k) die Sozialpolitik einschließlich des finanziellen Gleichgewichts der sozialen Sicherungssysteme und
+
+l) die Kulturpolitik einschließlich des Schutzes des Kulturerbes;
+
+3. muss zur Erreichung des angestrebten Ziels des Allgemeininteresses geeignet sein und darf nicht über das zur Erreichung dieses Ziels erforderliche Maß hinausgehen; hierbei sind zu berücksichtigen
+
+a) die Eigenarten der mit dem angestrebten Ziel verbundenen Risiken, insbesondere der Risiken für Verbraucher und sonstige Dienstleistungsempfänger, für Berufsangehörige und für Dritte;
+
+b) die Eignung bereits bestehender spezifischer oder allgemeiner Regelungen, etwa solcher des Verbraucherschutzes, das angestrebte Ziel zu erreichen;
+
+c) die Eignung der Vorschrift, das angestrebte Ziel angemessen, kohärent und systematisch zu erreichen, wobei insbesondere zu beachten ist, wie solchen Risiken entgegengewirkt werden soll, die bei vergleichbaren Tätigkeiten in ähnlicher Weise identifiziert wurden;
+
+d) die Auswirkungen auf den freien Personen- und Dienstleistungsverkehr innerhalb der Europäischen Union, den anderen Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz;
+
+e) die Auswirkungen auf die Wahlmöglichkeiten der Verbraucher;
+
+f) die Auswirkungen auf die Qualität der bereitgestellten Dienstleistungen;
+
+g) die Möglichkeit, das angestrebte Ziel mit milderen Mitteln zu erreichen; hierbei ist in dem Fall, in dem die Vorschrift nur durch den Verbraucherschutz gerechtfertigt ist und sich die identifizierten Risiken auf das Verhältnis zwischen den Berufsangehörigen und den Verbrauchern beschränken und sich deshalb nicht negativ auf Dritte auswirken, insbesondere zu prüfen, ob mildere Mittel in Betracht kommen, als eine Tätigkeit einem reglementierten Beruf vorzubehalten;
+
+h) die positiven oder negativen Auswirkungen der Vorschrift, wenn sie mit anderen Vorschriften kombiniert wird, die den Zugang zu reglementierten Berufen oder deren Ausübung beschränken; hierbei ist insbesondere zu prüfen, wie die Vorschrift in der Kombination mit anderen Anforderungen zur Erreichung desselben im Allgemeininteresse liegenden Ziels beiträgt und ob sie hierfür notwendig ist; dies gilt insbesondere für folgende Anforderungen:
+
+aa) Tätigkeitsvorbehalte, geschützte Berufsbezeichnungen und sonstige Formen der Reglementierung im Sinne des Artikels 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+bb) Verpflichtungen zur kontinuierlichen beruflichen Weiterbildung;
+
+cc) Vorgaben zur Berufsorganisation, zu Standesregeln und zur Aufsicht;
+
+dd) Pflichtmitgliedschaften in einer Berufsorganisation sowie Registrierungs- und Genehmigungsregelungen, und zwar insbesondere dann, wenn diese den Besitz einer bestimmten Berufsqualifikation implizieren;
+
+ee) quantitative Beschränkungen, insbesondere Anforderungen, die die Zahl der Zulassungen zur Ausübung eines Berufs begrenzen oder eine Mindest- oder Höchstzahl derjenigen Arbeitnehmer, Geschäftsführer oder Vertreter festsetzen, die bestimmte Berufsqualifikationen besitzen müssen oder dürfen;
+
+ff) Anforderungen an bestimmte Rechtsformen, an Beteiligungsstrukturen oder an die Geschäftsleitung eines Unternehmens, soweit diese Anforderungen unmittelbar mit der Ausübung des reglementierten Berufs zusammenhängen;
+
+gg) geografische Beschränkungen, einschließlich solcher Bestimmungen, die den Beruf in einigen Teilen der Bundesrepublik Deutschland in anderer Weise reglementieren als in anderen Teilen;
+
+hh) Anforderungen, die die gemeinschaftliche oder partnerschaftliche Ausübung eines reglementierten Berufs beschränken;
+
+ii) Unvereinbarkeitsregeln;
+
+jj) Anforderungen an den Versicherungsschutz oder andere Mittel des persönlichen oder kollektiven Schutzes in Bezug auf die Berufshaftpflicht;
+
+kk) Anforderungen an Sprachkenntnisse, die für die Ausübung des Berufs erforderlich sind;
+
+ll) Festlegungen zu Mindest- oder Höchstpreisen;
+
+mm) Anforderungen an die Werbung;
+
+i) die folgenden Kriterien, sofern sie für die Art oder den Inhalt der neuen oder geänderten Vorschrift relevant sind:
+
+aa) der Zusammenhang zwischen dem Umfang der von einem reglementierten Beruf erfassten oder ihm vorbehaltenen Tätigkeiten und der erforderlichen Berufsqualifikation;
+
+bb) der Zusammenhang zwischen der Komplexität der betroffenen Aufgaben und der Notwendigkeit einer bestimmten Berufsqualifikation der sie wahrnehmenden Personen, insbesondere in Bezug auf das Niveau, die Eigenart und die Dauer der erforderlichen Ausbildung oder Erfahrung;
+
+cc) die Möglichkeit, die berufliche Qualifikation auf alternativen Wegen zu erlangen;
+
+dd) die Eignung der einem bestimmten Beruf vorbehaltenen Tätigkeiten, mit anderen Berufen geteilt zu werden;
+
+ee) der Grad an Autonomie bei der Ausübung eines reglementierten Berufs und die Auswirkungen von Organisations- und Überwachungsmodalitäten auf die Erreichung des angestrebten Ziels, insbesondere wenn die mit dem Beruf zusammenhängenden Tätigkeiten unter der Kontrolle und Verantwortung einer ordnungsgemäß qualifizierten Fachkraft stehen;
+
+ff) die wissenschaftlichen und technologischen Entwicklungen, die die Informationsasymmetrie zwischen Berufsangehörigen und Verbrauchern verringern oder verstärken können;
+
+4. muss, soweit sie spezifische Anforderungen im Zusammenhang mit der vorübergehenden oder gelegentlichen Erbringung von Dienstleistungen gemäß Titel II der Richtlinie 2005/36/EG enthält, insbesondere auch im Hinblick auf diese Anforderungen verhältnismäßig sein, es sei denn, dass es sich um Maßnahmen handelt, durch die die Einhaltung geltender Arbeits- und Beschäftigungsbedingungen gewährleistet werden soll und die im Einklang mit dem Recht der Europäischen Union angewendet werden; die Verhältnismäßigkeitsprüfung umfasst vor allem
+
+a) automatische vorübergehende Eintragungen oder Pro-forma-Mitgliedschaften bei einer Berufsorganisation im Sinne des Artikels 6 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG;
+
+b) vorherige Meldungen im Sinne des Artikels 7 Absatz 1 der Richtlinie 2005/36/EG, erforderliche Dokumente im Sinne des Artikels 7 Absatz 2 der Richtlinie 2005/36/EG und sonstige gleichwertige Anforderungen;
+
+c) Gebühren und Entgelte, die vom Dienstleistungserbringer für Verwaltungsverfahren im Zusammenhang mit dem Zugang zu einem reglementierten Beruf oder dessen Ausübung gefordert werden.
+
+### Anlage 2 — (zu § 146 Satz 1) Gebührenverzeichnis
+
+(Fundstelle: BGBl. I 2006, 3434 u. 3435; bzgl. einzelner Änderungen vgl. Fußnote)
+
+| Gliederung |  |  |
+| --- | --- | --- |
+| Abschnitt 1 Verfahren vor dem Landgericht |  |  |
+|  | Unterabschnitt 1 Berufsgerichtliches Verfahren erster Instanz |  |
+|  | Unterabschnitt 2 Antrag auf gerichtliche Entscheidung über die Rüge |  |
+| Abschnitt 2 Verfahren vor dem Oberlandesgericht |  |  |
+|  | Unterabschnitt 1 Berufung |  |
+|  | Unterabschnitt 2 Beschwerde |  |
+| Abschnitt 3 Verfahren vor dem Bundesgerichtshof |  |  |
+|  | Unterabschnitt 1 Revision |  |
+|  | Unterabschnitt 2 Beschwerde |  |
+| Abschnitt 4 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 110 bis 112 |
+| Vorbemerkung: |  |  |
+| (1) Im berufsgerichtlichen Verfahren bemessen sich die Gerichtsgebühren vorbehaltlich des Absatzes 2 für alle Rechtszüge nach der rechtskräftig verhängten Maßnahme. (2) Wird ein Rechtsmittel oder ein Antrag auf berufsgerichtliche Entscheidung nur teilweise verworfen oder zurückgewiesen, so hat das Gericht die Gebühr zu ermäßigen, soweit es unbillig wäre, das Mitglied der Steuerberaterkammer damit zu belasten. (3) Im Verfahren nach Wiederaufnahme werden die gleichen Gebühren wie für das wiederaufgenommene Verfahren erhoben. Wird jedoch nach Anordnung der Wiederaufnahme des Verfahrens das frühere Urteil aufgehoben, gilt für die Gebührenerhebung jeder Rechtszug des neuen Verfahrens mit dem jeweiligen Rechtszug des früheren Verfahrens zusammen als ein Rechtszug. Gebühren werden auch für Rechtszüge erhoben, die nur im früheren Verfahren stattgefunden haben. |  |  |
+| Abschnitt 1 |  |  |
+| Verfahren vor dem Landgericht |  |  |
+| Unterabschnitt 1 |  |  |
+| Berufsgerichtliches Verfahren erster Instanz |  |  |
+| 110 | Verfahren mit Urteil bei Verhängung einer oder mehrerer der folgenden Maßnahmen: 1. einer Warnung, 2. eines Verweises, 3. einer Geldbuße, 4. eines befristeten Berufsverbots | 240,00 EUR |
+| 112 | Verfahren mit Urteil bei Ausschließung aus dem Beruf oder der Aberkennung der Befugnis zur geschäftsmäßigen Hilfeleistung in Steuersachen | 480,00 EUR |
+| Unterabschnitt 2 |  |  |
+| Antrag auf gerichtliche Entscheidung über die Rüge |  |  |
+| 120 | Verfahren über den Antrag auf gerichtliche Entscheidung über die Rüge nach § 82 Abs. 1 StBerG: Der Antrag wird verworfen oder zurückgewiesen | 160,00 EUR |
+| Abschnitt 2 |  |  |
+| Verfahren vor dem Oberlandesgericht |  |  |
+| Unterabschnitt 1 |  |  |
+| Berufung |  |  |
+| 210 | Berufungsverfahren mit Urteil | 1,5 |
+| 211 | Erledigung des Berufungsverfahrens ohne Urteil | 0,5 |
+|  | Die Gebühr entfällt bei Zurücknahme der Berufung vor Ablauf der Begründungsfrist. |  |
+| Unterabschnitt 2 |  |  |
+| Beschwerde |  |  |
+| 220 | Verfahren über Beschwerden im berufsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen | 50,00 EUR |
+|  | Von dem Mitglied der Steuerberaterkammer wird eine Gebühr nur erhoben, wenn gegen es rechtskräftig eine berufsgerichtliche Maßnahme verhängt worden ist. |  |
+| Abschnitt 3 |  |  |
+| Verfahren vor dem Bundesgerichtshof |  |  |
+| Unterabschnitt 1 |  |  |
+| Revision |  |  |
+| 310 | Revisionsverfahren mit Urteil oder mit Beschluss nach § 153 StBerG i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 2,0 |
+| 311 | Erledigung des Revisionsverfahrens ohne Urteil und ohne Beschluss nach § 153 StBerG i. V. m. § 349 Abs. 2 oder Abs. 4 StPO | 1,0 |
+|  | Die Gebühr entfällt bei Zurücknahme der Revision vor Ablauf der Begründungsfrist. |  |
+| Unterabschnitt 2 |  |  |
+| Beschwerde |  |  |
+| 320 | Verfahren über die Beschwerde gegen die Nichtzulassung der Revision: Die Beschwerde wird verworfen oder zurückgewiesen | 1,0 |
+| 321 | Verfahren über sonstige Beschwerden im berufsgerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen | 50,00 EUR |
+|  | Von dem Mitglied der Steuerberaterkammer wird eine Gebühr nur erhoben, wenn gegen es rechtskräftig eine berufsgerichtliche Maßnahme verhängt worden ist. |  |
+| Abschnitt 4 |  |  |
+| Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| 400 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen | 50,00 EUR |

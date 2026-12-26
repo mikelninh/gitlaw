@@ -2,7 +2,7 @@
 
 **Abkürzung:** ElektroTechMstrV 2024
 **Ausfertigungsdatum:** 2024-02-21
-**Stand:** ersetzt V 7110-3-151 v. 17.6.2002 I 2331 (ElektroTechMstrV)
+**Hinweis:** ersetzt V 7110-3-151 v. 17.6.2002 I 2331 (ElektroTechMstrV)
 
 ---
 
@@ -20,7 +20,25 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild, die in der Prüfung in d
 
 In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der Prüfling die beruflichen Handlungskompetenzen nachzuweisen, die sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse beziehen. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Betrieb im Elektrotechniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,h)der ökologischen, ökonomischen sowie der sozialen Nachhaltigkeit sowiei)technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, der ökologischen, ökonomischen sowie der sozialen Nachhaltigkeit sowie technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Betrieb im Elektrotechniker-Handwerk führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der für den Betrieb wesentlichen Ausbildung, Fort- und Weiterbildung des Personals,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+h) der ökologischen, ökonomischen sowie der sozialen Nachhaltigkeit sowie
+
+i) technologischer Entwicklungen sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsausstattung sowie Lagerausstattung und für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -34,9 +52,35 @@ In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der 
 
 7. Geschäfts- und Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-8. Leistungen im Elektrotechniker-Handwerk in den folgenden Schwerpunkten erbringen: a)im Schwerpunkt Energie- und Gebäudetechnik aa)Systeme der Energie- und Gebäudetechnik, insbesondere zur energieeffizienten Erzeugung, energieeffizienten Fortleitung, energieeffizienten Umwandlung, energieeffizienten Speicherung sowie energieeffizienten Abgabe der elektrischen Energie, planen, errichten sowie instand halten,bb)Überspannungsschutzanlagen sowie Antennenanlagen, Beleuchtungsanlagen, Wärmeanlagen, Kälteanlagen und Klimaanlagen, Gebäudeautomatisierung, Bustechnologie, Informations- und Kommunikationstechnologie sowie deren elektrische Betriebsmittel sowie deren elektronische Betriebsmittel planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten,cc)Erdungsanlagen sowie Blitzschutzanlagen planen, berechnen, errichten, prüfen, in Betrieb nehmen und instand halten,b)im Schwerpunkt Automatisierungs- und Systemtechnik energieeffiziente Anlagen und Anlagenkomponenten der Automatisierungstechnik und der Systemtechnik, insbesondere der Messtechnik, der Steuerungstechnik, der Regelungstechnik sowie der Antriebstechnik, der Prüftechnik sowie der Zähltechnik entwickeln, planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten,c)im Schwerpunkt Gebäudesystemintegration gebäudetechnische Systeme, insbesondere Anlagen der elektrischen Wärmeerzeugung und elektrischen Speicherung, Kälte- und Klimaanlagen, Anlagen der Messtechnik, der Steuerungstechnik, der Regelungstechnik sowie der Antriebstechnik, Anlagen mit Lastenmanagement sowie Gebäudeleittechnik, gewerkeübergreifend analysieren, planen und in eine vernetzte Gebäudetechnik zusammenführen sowie energetisch optimieren, gewerkeübergreifende Zusammenarbeit planen und koordinierend begleiten, im Schwerpunkt Energie- und Gebäudetechnik aa)Systeme der Energie- und Gebäudetechnik, insbesondere zur energieeffizienten Erzeugung, energieeffizienten Fortleitung, energieeffizienten Umwandlung, energieeffizienten Speicherung sowie energieeffizienten Abgabe der elektrischen Energie, planen, errichten sowie instand halten,bb)Überspannungsschutzanlagen sowie Antennenanlagen, Beleuchtungsanlagen, Wärmeanlagen, Kälteanlagen und Klimaanlagen, Gebäudeautomatisierung, Bustechnologie, Informations- und Kommunikationstechnologie sowie deren elektrische Betriebsmittel sowie deren elektronische Betriebsmittel planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten,cc)Erdungsanlagen sowie Blitzschutzanlagen planen, berechnen, errichten, prüfen, in Betrieb nehmen und instand halten, Systeme der Energie- und Gebäudetechnik, insbesondere zur energieeffizienten Erzeugung, energieeffizienten Fortleitung, energieeffizienten Umwandlung, energieeffizienten Speicherung sowie energieeffizienten Abgabe der elektrischen Energie, planen, errichten sowie instand halten, Überspannungsschutzanlagen sowie Antennenanlagen, Beleuchtungsanlagen, Wärmeanlagen, Kälteanlagen und Klimaanlagen, Gebäudeautomatisierung, Bustechnologie, Informations- und Kommunikationstechnologie sowie deren elektrische Betriebsmittel sowie deren elektronische Betriebsmittel planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten, Erdungsanlagen sowie Blitzschutzanlagen planen, berechnen, errichten, prüfen, in Betrieb nehmen und instand halten, im Schwerpunkt Automatisierungs- und Systemtechnik energieeffiziente Anlagen und Anlagenkomponenten der Automatisierungstechnik und der Systemtechnik, insbesondere der Messtechnik, der Steuerungstechnik, der Regelungstechnik sowie der Antriebstechnik, der Prüftechnik sowie der Zähltechnik entwickeln, planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten, im Schwerpunkt Gebäudesystemintegration gebäudetechnische Systeme, insbesondere Anlagen der elektrischen Wärmeerzeugung und elektrischen Speicherung, Kälte- und Klimaanlagen, Anlagen der Messtechnik, der Steuerungstechnik, der Regelungstechnik sowie der Antriebstechnik, Anlagen mit Lastenmanagement sowie Gebäudeleittechnik, gewerkeübergreifend analysieren, planen und in eine vernetzte Gebäudetechnik zusammenführen sowie energetisch optimieren, gewerkeübergreifende Zusammenarbeit planen und koordinierend begleiten,
+8. Leistungen im Elektrotechniker-Handwerk in den folgenden Schwerpunkten erbringen:
 
-9. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)baurechtliche Vorschriften sowie datenschutzrechtliche Vorschriften und damit verbundene Anforderungen,b)Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken und damit verbundene Hinweispflichten,c)der effiziente Einsatz von elektrischer Energie und sonstigen Ressourcen,d)die berufsbezogenen Rechtsvorschriften und technischen Normen,e)die allgemein anerkannten Regeln der Technik,f)das einzusetzende Personal sowie die Materialien, Arbeitsmittel sowie Betriebsmittel sowieg)die Möglichkeiten zum Einsatz von Auszubildenden, baurechtliche Vorschriften sowie datenschutzrechtliche Vorschriften und damit verbundene Anforderungen, Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken und damit verbundene Hinweispflichten, der effiziente Einsatz von elektrischer Energie und sonstigen Ressourcen, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal sowie die Materialien, Arbeitsmittel sowie Betriebsmittel sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) im Schwerpunkt Energie- und Gebäudetechnik
+
+aa) Systeme der Energie- und Gebäudetechnik, insbesondere zur energieeffizienten Erzeugung, energieeffizienten Fortleitung, energieeffizienten Umwandlung, energieeffizienten Speicherung sowie energieeffizienten Abgabe der elektrischen Energie, planen, errichten sowie instand halten,
+
+bb) Überspannungsschutzanlagen sowie Antennenanlagen, Beleuchtungsanlagen, Wärmeanlagen, Kälteanlagen und Klimaanlagen, Gebäudeautomatisierung, Bustechnologie, Informations- und Kommunikationstechnologie sowie deren elektrische Betriebsmittel sowie deren elektronische Betriebsmittel planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten,
+
+cc) Erdungsanlagen sowie Blitzschutzanlagen planen, berechnen, errichten, prüfen, in Betrieb nehmen und instand halten,
+
+b) im Schwerpunkt Automatisierungs- und Systemtechnik energieeffiziente Anlagen und Anlagenkomponenten der Automatisierungstechnik und der Systemtechnik, insbesondere der Messtechnik, der Steuerungstechnik, der Regelungstechnik sowie der Antriebstechnik, der Prüftechnik sowie der Zähltechnik entwickeln, planen, berechnen, errichten, programmieren, parametrieren, prüfen, in Betrieb nehmen und instand halten,
+
+c) im Schwerpunkt Gebäudesystemintegration gebäudetechnische Systeme, insbesondere Anlagen der elektrischen Wärmeerzeugung und elektrischen Speicherung, Kälte- und Klimaanlagen, Anlagen der Messtechnik, der Steuerungstechnik, der Regelungstechnik sowie der Antriebstechnik, Anlagen mit Lastenmanagement sowie Gebäudeleittechnik, gewerkeübergreifend analysieren, planen und in eine vernetzte Gebäudetechnik zusammenführen sowie energetisch optimieren, gewerkeübergreifende Zusammenarbeit planen und koordinierend begleiten,
+
+9. technische Gesichtspunkte, organisatorische Gesichtspunkte sowie rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) baurechtliche Vorschriften sowie datenschutzrechtliche Vorschriften und damit verbundene Anforderungen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken und damit verbundene Hinweispflichten,
+
+c) der effiziente Einsatz von elektrischer Energie und sonstigen Ressourcen,
+
+d) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+e) die allgemein anerkannten Regeln der Technik,
+
+f) das einzusetzende Personal sowie die Materialien, Arbeitsmittel sowie Betriebsmittel sowie
+
+g) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 10. Arten und Eigenschaften von zu bearbeitenden und zu verwendenden Materialien berücksichtigen,
 
@@ -45,6 +89,8 @@ In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der 
 12. fortlaufende Qualitätskontrollen durchführen, Störungen analysieren und beseitigen, Ergebnisse daraus bewerten und dokumentieren sowie
 
 13. erbrachte Leistungen kontrollieren, Mängel beseitigen, Leistungen dokumentieren und übergeben, Abnahmeprotokolle erstellen sowie Nachkalkulationen durchführen, Auftragsabwicklung auswerten.
+
+Die Tätigkeiten nach Satz 2 Nummer 8 Buchstabe a und c erfolgen im Zusammenhang mit den Tätigkeiten im Elektrotechniker-Handwerk.
 
 ### § 3 — Ziel und Gliederung der Prüfung in Teil I
 
@@ -62,11 +108,29 @@ In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der 
 
 (2) Als Meisterprüfungsprojekt ist in dem gewählten Schwerpunkt eine der folgenden Arbeiten unter Einsatz von Informations- und Kommunikationstechnologien durchzuführen:
 
-1. im Schwerpunkt Energie- und Gebäudetechnik ein Projekt der Energie- und Gebäudetechnik, einschließlich deren Einbindung in bestehende oder neue Anlagen der technischen Gebäudeausstattung, planen, dabei a)im Rahmen der Planungsarbeiten einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen,b)auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowiec)im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen, im Rahmen der Planungsarbeiten einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen, auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowie im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen,
+1. im Schwerpunkt Energie- und Gebäudetechnik ein Projekt der Energie- und Gebäudetechnik, einschließlich deren Einbindung in bestehende oder neue Anlagen der technischen Gebäudeausstattung, planen, dabei
 
-2. im Schwerpunkt Automatisierungs- und Systemtechnik ein Projekt der Automatisierungs- und Systemtechnik, einschließlich deren Einbindung in bestehende oder neue Anlagen und Geräte, planen, dabei a)im Rahmen der Planungen einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen,b)auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowiec)im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen oder im Rahmen der Planungen einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen, auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowie im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen oder
+a) im Rahmen der Planungsarbeiten einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen,
 
-3. im Schwerpunkt Gebäudesystemintegration ein Projekt der Gebäudesystemintegration gewerkeübergreifend planen, dabei a)im Rahmen der Planungsarbeiten Kundenanforderungen an gebäudetechnische Anlagen und Systeme analysieren, einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen,b)auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten, Integrationsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowiec)im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen. im Rahmen der Planungsarbeiten Kundenanforderungen an gebäudetechnische Anlagen und Systeme analysieren, einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen, auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten, Integrationsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowie im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen.
+b) auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowie
+
+c) im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen,
+
+2. im Schwerpunkt Automatisierungs- und Systemtechnik ein Projekt der Automatisierungs- und Systemtechnik, einschließlich deren Einbindung in bestehende oder neue Anlagen und Geräte, planen, dabei
+
+a) im Rahmen der Planungen einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen,
+
+b) auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowie
+
+c) im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen oder
+
+3. im Schwerpunkt Gebäudesystemintegration ein Projekt der Gebäudesystemintegration gewerkeübergreifend planen, dabei
+
+a) im Rahmen der Planungsarbeiten Kundenanforderungen an gebäudetechnische Anlagen und Systeme analysieren, einen Entwurf, technische Berechnungen, Zeichnungen und eine Kalkulation anfertigen,
+
+b) auf Grundlage der Tätigkeiten nach Buchstabe a Installationsarbeiten, Parametrierungsarbeiten, Integrationsarbeiten sowie Programmierarbeiten durchführen, dabei Anlagen überprüfen und in Betrieb nehmen sowie
+
+c) im Rahmen der Kontroll- und Dokumentationsarbeiten notwendige Messungen durchführen und Messprotokolle sowie Prüfberichte erstellen.
 
 (3) Die Anforderungen an das jeweilige Meisterprüfungsprojekt werden nach Maßgabe der Vorschriften der Meisterprüfungsverfahrensverordnung festgelegt. Die Auswahl der Durchführungsarbeiten nach Absatz 2 Nummer 1 bis 3 erfolgt durch den Meisterprüfungsausschuss unter Berücksichtigung des vom Prüfling gewählten Schwerpunktes nach Absatz 2 Nummer 1 bis 3.
 
@@ -136,11 +200,47 @@ In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der 
 
 (2) Das Handlungsfeld „Anforderungen von Kundinnen und Kunden eines Betriebs im Elektrotechniker-Handwerk analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,b)Ausschreibungen sowie Angebotsanfragen öffentlicher Auftraggeber, gewerblicher Auftraggeber oder privater Auftraggeber analysieren und bewerten,c)Messverfahren sowie Analyseverfahren, einschließlich notwendiger Berechnungen zur Feststellung der Rahmenbedingungen an Systemen der Elektrotechnik, erläutern und bewerten, Messergebnisse erläutern und bewerten, auftragsrelevante Vorleistungen beurteilen,d)Unterlagen, insbesondere zu baurechtlichen Bestimmungen sowie datenschutzrechtlichen Bestimmungen, lesen und im Hinblick auf Vollständigkeit und Konsequenzen für die Auftragsplanung beurteilen,e)Kundinnen und Kunden über Fördermöglichkeiten informieren und diese bei der Planung berücksichtigen sowief)Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, Ausschreibungen sowie Angebotsanfragen öffentlicher Auftraggeber, gewerblicher Auftraggeber oder privater Auftraggeber analysieren und bewerten, Messverfahren sowie Analyseverfahren, einschließlich notwendiger Berechnungen zur Feststellung der Rahmenbedingungen an Systemen der Elektrotechnik, erläutern und bewerten, Messergebnisse erläutern und bewerten, auftragsrelevante Vorleistungen beurteilen, Unterlagen, insbesondere zu baurechtlichen Bestimmungen sowie datenschutzrechtlichen Bestimmungen, lesen und im Hinblick auf Vollständigkeit und Konsequenzen für die Auftragsplanung beurteilen, Kundinnen und Kunden über Fördermöglichkeiten informieren und diese bei der Planung berücksichtigen sowie Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren, dokumentieren sowie bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,b)Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,c)Konzepte, Pläne sowie technische Informationen für vernetzte Systeme der Elektrotechnik, auch unter Einsatz von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren,d)in bestehenden Anlagen Möglichkeiten der Energieeinsparung und Energieeffizienz aufzeigen,e)gewerkeübergreifende technische Schnittstellen definieren und bestehende Systeme zusammenführen,f)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen und hierauf eingehende Angebote bewerten sowieg)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte rechtliche und sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen, Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten, Konzepte, Pläne sowie technische Informationen für vernetzte Systeme der Elektrotechnik, auch unter Einsatz von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren, in bestehenden Anlagen Möglichkeiten der Energieeinsparung und Energieeffizienz aufzeigen, gewerkeübergreifende technische Schnittstellen definieren und bestehende Systeme zusammenführen, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen und hierauf eingehende Angebote bewerten sowie Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte rechtliche und sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere: a)Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen sowie Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen vorbereiten, Angebote erstellen sowiee)Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren. Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen sowie Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen vorbereiten, Angebote erstellen sowie Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen sowie Angebotsanfragen öffentlicher Auftraggeber, gewerblicher Auftraggeber oder privater Auftraggeber analysieren und bewerten,
+
+c) Messverfahren sowie Analyseverfahren, einschließlich notwendiger Berechnungen zur Feststellung der Rahmenbedingungen an Systemen der Elektrotechnik, erläutern und bewerten, Messergebnisse erläutern und bewerten, auftragsrelevante Vorleistungen beurteilen,
+
+d) Unterlagen, insbesondere zu baurechtlichen Bestimmungen sowie datenschutzrechtlichen Bestimmungen, lesen und im Hinblick auf Vollständigkeit und Konsequenzen für die Auftragsplanung beurteilen,
+
+e) Kundinnen und Kunden über Fördermöglichkeiten informieren und diese bei der Planung berücksichtigen sowie
+
+f) Ergebnisse der vorstehenden Handlungsschritte dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, auch unter Berücksichtigung der berufsbezogenen Rechtsvorschriften und technischen Normen sowie der allgemein anerkannten Regeln der Technik, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Bauteilen, Maschinen, Werkzeugen, Geräten, Personal, auch unter Berücksichtigung einzusetzender Verfahren, darstellen, erläutern und begründen,
+
+b) Sicherheitsrisiken, Gesundheitsrisiken, Umweltrisiken sowie Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Konzepte, Pläne sowie technische Informationen für vernetzte Systeme der Elektrotechnik, auch unter Einsatz von Informations- und Kommunikationstechnologien, erarbeiten, bewerten und korrigieren,
+
+d) in bestehenden Anlagen Möglichkeiten der Energieeinsparung und Energieeffizienz aufzeigen,
+
+e) gewerkeübergreifende technische Schnittstellen definieren und bestehende Systeme zusammenführen,
+
+f) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, darauf aufbauend Ausschreibungen oder Angebotsanfragen erstellen und hierauf eingehende Angebote bewerten sowie
+
+g) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte rechtliche und sicherheitstechnische Gesichtspunkte erläutern und abwägen sowie daraus eine Lösung auswählen und diese Auswahl begründen sowie
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren, hierzu zählen insbesondere:
+
+a) Personalkosten, Materialkosten sowie Gerätekosten auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen sowie Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen vorbereiten, Angebote erstellen sowie
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kundinnen und Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Betriebs im Elektrotechniker-Handwerk erbringen, kontrollieren und übergeben“
 
@@ -148,11 +248,49 @@ In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der 
 
 (2) Das Handlungsfeld „Leistungen eines Betriebs im Elektrotechniker-Handwerk erbringen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung sowie der Arbeitsorganisation sowie des Projektmanagements erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungsverfahren sowie einzusetzender Instandhaltungsverfahren den Einsatz von Personal, Material sowie Geräten, Maschinen oder Werkzeugen planen,b)mögliche Störungen und Risiken bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowiec)technische Ausführungsplanung und Zeichnungen erarbeiten, bewerten und korrigieren, Methoden der Arbeitsplanung sowie der Arbeitsorganisation sowie des Projektmanagements erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungsverfahren sowie einzusetzender Instandhaltungsverfahren den Einsatz von Personal, Material sowie Geräten, Maschinen oder Werkzeugen planen, mögliche Störungen und Risiken bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowie technische Ausführungsplanung und Zeichnungen erarbeiten, bewerten und korrigieren,
+1. die Erbringung der Leistungen vorbereiten, hierzu zählen insbesondere:
 
-2. die Leistungen erbringen, hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,c)Analysieren von Systemen der Elektrotechnik,d)Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,e)Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellungsverfahren sowie von Instandhaltungsverfahren, baurechtlichen Vorschriften sowie datenschutzrechtlichen Vorschriften erläutern und begründen,f)Konzepte für vernetzte Systeme der Elektrotechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, umsetzeng)Instandhalten von Systemen der Elektrotechnik sowieh)technische Systeme sowie gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen sowie berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten, Analysieren von Systemen der Elektrotechnik, Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten, Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellungsverfahren sowie von Instandhaltungsverfahren, baurechtlichen Vorschriften sowie datenschutzrechtlichen Vorschriften erläutern und begründen, Konzepte für vernetzte Systeme der Elektrotechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, umsetzen Instandhalten von Systemen der Elektrotechnik sowie technische Systeme sowie gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen sowie
+a) Methoden der Arbeitsplanung sowie der Arbeitsorganisation sowie des Projektmanagements erläutern, auswählen und die Auswahl begründen sowie unter Berücksichtigung einzusetzender Herstellungsverfahren sowie einzusetzender Instandhaltungsverfahren den Einsatz von Personal, Material sowie Geräten, Maschinen oder Werkzeugen planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,b)Leistungen dokumentieren,c)Prüfergebnisse, insbesondere sicherheitsrelevante Messungen gemäß Normen und rechtlicher Vorgaben, dokumentieren, bewerten sowie erläutern,d)Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung und Wartung erläutern, dabei Überprüfungspflichten, Wartungspflichten sowie Wartungsnotwendigkeiten darstellen,e)Leistungen abrechnen,f)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,g)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieh)Serviceleistungen anlässlich der Übergabe, insbesondere mit Blick auf Überprüfungspflichten sowie Wartungspflichten, erläutern und bewerten. Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern, Leistungen dokumentieren, Prüfergebnisse, insbesondere sicherheitsrelevante Messungen gemäß Normen und rechtlicher Vorgaben, dokumentieren, bewerten sowie erläutern, Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung und Wartung erläutern, dabei Überprüfungspflichten, Wartungspflichten sowie Wartungsnotwendigkeiten darstellen, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anlässlich der Übergabe, insbesondere mit Blick auf Überprüfungspflichten sowie Wartungspflichten, erläutern und bewerten.
+b) mögliche Störungen und Risiken bei der Leistungserbringung, auch in der Zusammenarbeit mit anderen an der Leistungserbringung Beteiligten, vorhersehen und Auswirkungen bewerten sowie Lösungen zu deren Vermeidung oder Behebung entwickeln sowie
+
+c) technische Ausführungsplanung und Zeichnungen erarbeiten, bewerten und korrigieren,
+
+2. die Leistungen erbringen, hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie die allgemein anerkannten Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung sowie zur Gefahrenbeseitigung erläutern sowie Folgen ableiten,
+
+c) Analysieren von Systemen der Elektrotechnik,
+
+d) Fehler und Mängel in der Erbringung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung ableiten,
+
+e) Vorgehensweise zur Erbringung von Leistungen unter Berücksichtigung von Herstellungsverfahren sowie von Instandhaltungsverfahren, baurechtlichen Vorschriften sowie datenschutzrechtlichen Vorschriften erläutern und begründen,
+
+f) Konzepte für vernetzte Systeme der Elektrotechnik, insbesondere durch Installieren, Parametrieren, Programmieren und Inbetriebnehmen, umsetzen
+
+g) Instandhalten von Systemen der Elektrotechnik sowie
+
+h) technische Systeme sowie gewerkeübergreifende Systeme erkennen und in eine vernetzte Gebäudetechnik zusammenführen sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erbrachten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Prüfergebnisse, insbesondere sicherheitsrelevante Messungen gemäß Normen und rechtlicher Vorgaben, dokumentieren, bewerten sowie erläutern,
+
+d) Vorgehensweise bei Übergabe der Leistungen und Information der Kundinnen und Kunden über Handhabung und Wartung erläutern, dabei Überprüfungspflichten, Wartungspflichten sowie Wartungsnotwendigkeiten darstellen,
+
+e) Leistungen abrechnen,
+
+f) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+g) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+h) Serviceleistungen anlässlich der Übergabe, insbesondere mit Blick auf Überprüfungspflichten sowie Wartungspflichten, erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Betrieb im Elektrotechniker-Handwerk führen und organisieren“
 
@@ -160,15 +298,65 @@ In den Teilen I und II der Meisterprüfung im Elektrotechniker-Handwerk hat der 
 
 (2) Das Handlungsfeld „Einen Betrieb im Elektrotechniker-Handwerk führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten sowiee)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten sowie Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und Kundenpflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und Kundenpflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowied)Vertriebswege ermitteln und bewerten, Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und Kundenpflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen undd)Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere zum Nachweis der Nachhaltigkeit, der Schadstofffreiheit sowie der ökologischen Verantwortung sowie der sozialen Verantwortung, festlegen, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen und Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere zum Nachweis der Nachhaltigkeit, der Schadstofffreiheit sowie der ökologischen Verantwortung sowie der sozialen Verantwortung, festlegen,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln sowiee)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung der Weiterentwicklungsmöglichkeiten im Elektrotechniker-Handwerk, planen sowie Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln sowie Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung der Weiterentwicklungsmöglichkeiten im Elektrotechniker-Handwerk, planen sowie
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebsausstattung sowie Lagerausstattung und Abläufe planen, hierzu zählen insbesondere: a)Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung und ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen,c)Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen oder Fahrzeugen sowief)Möglichkeiten zur Gewinnung, Nutzung oder Einsparung von Energie darstellen. Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung und ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen, Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen oder Fahrzeugen sowie Möglichkeiten zur Gewinnung, Nutzung oder Einsparung von Energie darstellen.
+d) Maßnahmen zur Effizienzsteigerung ableiten sowie
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und Kundenpflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer Entwicklungen, wirtschaftlicher Entwicklungen, rechtlicher Entwicklungen sowie gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und Kundenpflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen sowie
+
+d) Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen und
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Geschäfts- und Arbeitsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit der verwendeten Produkte und Materialien, insbesondere zum Nachweis der Nachhaltigkeit, der Schadstofffreiheit sowie der ökologischen Verantwortung sowie der sozialen Verantwortung, festlegen,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln sowie
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung der Weiterentwicklungsmöglichkeiten im Elektrotechniker-Handwerk, planen sowie
+
+5. Betriebsausstattung sowie Lagerausstattung und Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung der rechtlich vorgeschriebenen Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes, insbesondere unter Berücksichtigung der betrieblichen Bedarfe des Gewerbes, des Arbeitsschutzes, der Gefahrstoffhandhabung und ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte, sozialer Gesichtspunkte sowie logistischer Gesichtspunkte, planen und begründen,
+
+c) Maßnahmen zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrstofflagerung, insbesondere unter Berücksichtigung ökologischer Gesichtspunkte, ökonomischer Gesichtspunkte sowie sozialer Gesichtspunkte, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen oder Fahrzeugen planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material und Werkzeugen, Geräten, Maschinen oder Fahrzeugen sowie
+
+f) Möglichkeiten zur Gewinnung, Nutzung oder Einsparung von Energie darstellen.
 
 ### § 12 — Gewichtung, Bestehen der Prüfung in Teil II
 

@@ -346,6 +346,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. das Fachgespräch nach § 5 Absatz 16.
 
+Aus den Bewertungen für jede der beiden schriftlichen Situationsaufgaben und der Bewertung für das Fachgespräch ist als Bewertung für den Prüfungsteil „Handlungsspezifische Qualifikationen“ das arithmetische Mittel zu berechnen.
+
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 8 — Bestehen der Prüfung, Gesamtnote
@@ -354,7 +356,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Prüfungsbereich des Prüfungsteils „Grundlegende Qualifikationen“,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)in jeder der beiden schriftlichen Situationsaufgaben undb)im Fachgespräch. in jeder der beiden schriftlichen Situationsaufgaben und im Fachgespräch.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) in jeder der beiden schriftlichen Situationsaufgaben und
+
+b) im Fachgespräch.
 
 (2) Ist die Prüfung bestanden, so werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
@@ -371,6 +377,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Bewertung für den Prüfungsteil „Grundlegende Qualifikationen“ mit 25 Prozent,
 
 2. die Bewertung für den Prüfungsteil „Handlungsspezifische Qualifikationen“ mit 75 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -408,11 +416,71 @@ Diese Verordnung tritt am 1. Februar 2010 in Kraft. Gleichzeitig tritt die Veror
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2330 – 2331)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2331 – 2332)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -426,11 +494,23 @@ Diese Verordnung tritt am 1. Februar 2010 in Kraft. Gleichzeitig tritt die Veror
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Grundlegende Qualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der Prüfungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der Prüfungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Grundlegende Qualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils,b)Benennung der integrativen schriftlichen Situationsaufgaben in zwei der folgenden Handlungsbereiche Logistikprozesse, Betriebliche Organisation und Kostenwesen, Führung und Personal und jeweils Bewertung mit Punkten und Note sowiec)Benennung des Fachgesprächs unter Benennung des Handlungsbereichs und Bewertung mit Punkten und Note, Benennung dieses Prüfungsteils, Benennung der integrativen schriftlichen Situationsaufgaben in zwei der folgenden Handlungsbereiche Logistikprozesse, Betriebliche Organisation und Kostenwesen, Führung und Personal und jeweils Bewertung mit Punkten und Note sowie Benennung des Fachgesprächs unter Benennung des Handlungsbereichs und Bewertung mit Punkten und Note,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der Prüfungsbereiche und Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils,
+
+b) Benennung der integrativen schriftlichen Situationsaufgaben in zwei der folgenden Handlungsbereiche Logistikprozesse, Betriebliche Organisation und Kostenwesen, Führung und Personal und jeweils Bewertung mit Punkten und Note sowie
+
+c) Benennung des Fachgesprächs unter Benennung des Handlungsbereichs und Bewertung mit Punkten und Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

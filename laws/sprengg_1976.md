@@ -2,7 +2,8 @@
 
 **Abkürzung:** SprengG 1976
 **Ausfertigungsdatum:** 1976-09-13
-**Stand:** Neugefasst durch Bek. v. 10.9.2002 I 3518
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 11 G v. 20.3.2026 I Nr. 95
+**Hinweis:** Neugefasst durch Bek. v. 10.9.2002 I 3518
 
 ---
 
@@ -64,17 +65,25 @@
 
 5. den obersten Bundesbehörden nachgeordnete Dienststellen, zu deren Aufgaben die Beschaffung explosionsgefährlicher Stoffe und Gegenstände gehört,
 
+soweit diese Tätigkeiten zur Erfüllung ihrer jeweiligen öffentlichen Aufgaben erforderlich sind.
+
 (3) Dieses Gesetz ist, soweit nicht durch dieses Gesetz oder auf Grund dieses Gesetzes ausdrücklich etwas anderes bestimmt ist, nicht anzuwenden auf das Bearbeiten, das Verarbeiten, das Wiedergewinnen, das Aufbewahren, das Verwenden, das Vernichten, den Erwerb, das Überlassen, die Einfuhr oder das Verbringen explosionsgefährlicher Stoffe und Sprengzubehör durch
 
 1. die Physikalisch-Technische Bundesanstalt und
 
 2. die Beschussämter,
 
+soweit diese Tätigkeiten zur Erfüllung ihrer jeweiligen öffentlichen Aufgaben erforderlich sind.
+
 (4) Dieses Gesetz ist mit Ausnahme der §§ 8 bis 8c nicht anzuwenden auf das Bearbeiten, das Aufbewahren, das Verwenden, das Vernichten, den Erwerb, das Überlassen, die Empfangnahme und das Verbringen explosionsgefährlicher Stoffe sowie innerhalb der Betriebsstätte auf den Transport explosionsgefährlicher Stoffe durch die Bundesanstalt Technisches Hilfswerk, soweit diese Tätigkeiten zur Erfüllung ihrer öffentlichen Aufgaben erforderlich sind. Dieses Gesetz ist mit Ausnahme der §§ 8 bis 8c auch nicht anzuwenden auf das Herstellen, Verarbeiten, Wiedergewinnen und die Einfuhr explosionsgefährlicher Stoffe durch die Bundesschule des Technischen Hilfswerks, soweit diese Tätigkeiten zur Erfüllung ihrer öffentlichen Aufgaben erforderlich sind.
 
 (5) Soweit die nachfolgenden Tätigkeiten zur Erfüllung ihrer jeweiligen öffentlichen Aufgaben erforderlich sind, sind die §§ 7 bis 14 und § 27 nicht anzuwenden auf das Aufbewahren, das Verwenden, das Vernichten, den Erwerb, das Überlassen und das Verbringen explosionsgefährlicher Stoffe durch
 
-1. die Einheiten und Ausbildungseinrichtungen des Katastrophenschutzes a)der Länder undb)der kommunalen Gebietskörperschaften und der Länder und der kommunalen Gebietskörperschaften und
+1. die Einheiten und Ausbildungseinrichtungen des Katastrophenschutzes
+
+a) der Länder und
+
+b) der kommunalen Gebietskörperschaften und
 
 2. die Behörden der Wasserstraßen- und Schifffahrtsverwaltung des Bundes.
 
@@ -90,23 +99,51 @@
 
 2. den Umgang mit explosionsgefährlichen Stoffen in den der Bergaufsicht unterliegenden Betrieben, jedoch mit Ausnahme der §§ 3 bis 16a, 19 bis 24 Absatz 1 hinsichtlich der Gebrauchsanleitung, soweit bergrechtliche Vorschriften nicht entgegenstehen, der §§ 33 und 33b sowie der §§ 34 bis 39a,
 
-3. Munition im Sinne des Waffengesetzes und des Beschussgesetzes sowie für Kriegswaffen im Sinne des Gesetzes über die Kontrolle von Kriegswaffen; das Gesetz gilt jedoch a)für den Erwerb und Besitz selbst geladener oder wiedergeladener Munition auf Grund einer Erlaubnis nach diesem Gesetz,b)für das Bearbeiten und Vernichten von Munition einschließlich sprengkräftiger Kriegswaffen im Sinne des Waffengesetzes, des Beschussgesetzes und des Gesetzes über die Kontrolle von Kriegswaffen sowie für das Wiedergewinnen explosionsgefährlicher Stoffe aus solcher Munition,c)für das Aufbewahren von pyrotechnischer Munition und von zur Delaborierung oder Vernichtung ausgesonderter sprengkräftiger Kriegswaffen,d)für den Erwerb, den Besitz, das Überlassen, das Verbringen, das Bearbeiten, das Vernichten, das Aufsuchen, das Freilegen, das Bergen und das Aufbewahren sowie den innerbetrieblichen Transport von Fundmunition,e)für den Erwerb, den Besitz, das Bearbeiten, das Vernichten, das Aufsuchen, das Freilegen, das Bergen und das Aufbewahren, die Einfuhr, die Durchfuhr und das Verbringen sowie den innerbetrieblichen Transport von Munition, die nicht den Bestimmungen des Waffengesetzes oder des Gesetzes über die Kontrolle von Kriegswaffen unterliegt. für den Erwerb und Besitz selbst geladener oder wiedergeladener Munition auf Grund einer Erlaubnis nach diesem Gesetz, für das Bearbeiten und Vernichten von Munition einschließlich sprengkräftiger Kriegswaffen im Sinne des Waffengesetzes, des Beschussgesetzes und des Gesetzes über die Kontrolle von Kriegswaffen sowie für das Wiedergewinnen explosionsgefährlicher Stoffe aus solcher Munition, für das Aufbewahren von pyrotechnischer Munition und von zur Delaborierung oder Vernichtung ausgesonderter sprengkräftiger Kriegswaffen, für den Erwerb, den Besitz, das Überlassen, das Verbringen, das Bearbeiten, das Vernichten, das Aufsuchen, das Freilegen, das Bergen und das Aufbewahren sowie den innerbetrieblichen Transport von Fundmunition, für den Erwerb, den Besitz, das Bearbeiten, das Vernichten, das Aufsuchen, das Freilegen, das Bergen und das Aufbewahren, die Einfuhr, die Durchfuhr und das Verbringen sowie den innerbetrieblichen Transport von Munition, die nicht den Bestimmungen des Waffengesetzes oder des Gesetzes über die Kontrolle von Kriegswaffen unterliegt.
+3. Munition im Sinne des Waffengesetzes und des Beschussgesetzes sowie für Kriegswaffen im Sinne des Gesetzes über die Kontrolle von Kriegswaffen; das Gesetz gilt jedoch
+
+a) für den Erwerb und Besitz selbst geladener oder wiedergeladener Munition auf Grund einer Erlaubnis nach diesem Gesetz,
+
+b) für das Bearbeiten und Vernichten von Munition einschließlich sprengkräftiger Kriegswaffen im Sinne des Waffengesetzes, des Beschussgesetzes und des Gesetzes über die Kontrolle von Kriegswaffen sowie für das Wiedergewinnen explosionsgefährlicher Stoffe aus solcher Munition,
+
+c) für das Aufbewahren von pyrotechnischer Munition und von zur Delaborierung oder Vernichtung ausgesonderter sprengkräftiger Kriegswaffen,
+
+d) für den Erwerb, den Besitz, das Überlassen, das Verbringen, das Bearbeiten, das Vernichten, das Aufsuchen, das Freilegen, das Bergen und das Aufbewahren sowie den innerbetrieblichen Transport von Fundmunition,
+
+e) für den Erwerb, den Besitz, das Bearbeiten, das Vernichten, das Aufsuchen, das Freilegen, das Bergen und das Aufbewahren, die Einfuhr, die Durchfuhr und das Verbringen sowie den innerbetrieblichen Transport von Munition, die nicht den Bestimmungen des Waffengesetzes oder des Gesetzes über die Kontrolle von Kriegswaffen unterliegt.
 
 (2) Dieses Gesetz gilt, soweit die nachfolgenden Tätigkeiten zur Erfüllung ihrer öffentlichen Aufgaben erforderlich sind, nicht für
 
-1. den Umgang mit sowie den Erwerb und das Überlassen von explosionsgefährlichen Stoffen durch Hochschulen und Fachhochschulen a)bis zu einer Gesamtmenge von 100 Gramm,b)bis zu einer Gesamtmenge von 3 Kilogramm, sofern die explosionsgefährlichen Stoffe Forschungszwecken dienen, bis zu einer Gesamtmenge von 100 Gramm, bis zu einer Gesamtmenge von 3 Kilogramm, sofern die explosionsgefährlichen Stoffe Forschungszwecken dienen,
+1. den Umgang mit sowie den Erwerb und das Überlassen von explosionsgefährlichen Stoffen durch Hochschulen und Fachhochschulen
+
+a) bis zu einer Gesamtmenge von 100 Gramm,
+
+b) bis zu einer Gesamtmenge von 3 Kilogramm, sofern die explosionsgefährlichen Stoffe Forschungszwecken dienen,
 
 2. das Aufbewahren, das Verwenden, das Vernichten, den Erwerb, das Überlassen und das Verbringen von explosionsgefährlichen Stoffen bis zu einer Gesamtmenge von 100 Gramm durch allgemein- oder berufsbildende Schulen.
 
 (3) Dieses Gesetz gilt nicht für
 
-1. den Erwerb, das Aufbewahren, das Verwenden, das Vernichten, das Verbringen, das Überlassen, die Einfuhr und die Durchfuhr, wobei jeweils das Inverkehrbringen und der Konformitätsnachweis nach § 5 Absatz 1 ausgenommen sind, von a)Schallmessvorrichtungen zur Bestimmung der Wassertiefe mit einem Knallsatz von nicht mehr als 2 Gramm, wenn diese Gegenstände vom Schiffsführer oder von einer von ihm schriftlich beauftragten Person erworben oder verwendet werden,b)Schnellauslösevorrichtungen mit nicht mehr als 2 Gramm explosionsgefährlichen Stoffen, wenn diese Vorrichtungen gegen ein unbefugtes Öffnen gesichert sind sowie druckfest und splittersicher sind und von dem Leiter eines Betriebes oder einer von ihm schriftlich beauftragten Person erworben oder verwendet werden, wobei Auslöser für Gasgeneratoren nicht als Schnellauslösevorrichtungen gelten,c)Anzünder für Verbrennungskraftmaschinen, Schallmessvorrichtungen zur Bestimmung der Wassertiefe mit einem Knallsatz von nicht mehr als 2 Gramm, wenn diese Gegenstände vom Schiffsführer oder von einer von ihm schriftlich beauftragten Person erworben oder verwendet werden, Schnellauslösevorrichtungen mit nicht mehr als 2 Gramm explosionsgefährlichen Stoffen, wenn diese Vorrichtungen gegen ein unbefugtes Öffnen gesichert sind sowie druckfest und splittersicher sind und von dem Leiter eines Betriebes oder einer von ihm schriftlich beauftragten Person erworben oder verwendet werden, wobei Auslöser für Gasgeneratoren nicht als Schnellauslösevorrichtungen gelten, Anzünder für Verbrennungskraftmaschinen,
+1. den Erwerb, das Aufbewahren, das Verwenden, das Vernichten, das Verbringen, das Überlassen, die Einfuhr und die Durchfuhr, wobei jeweils das Inverkehrbringen und der Konformitätsnachweis nach § 5 Absatz 1 ausgenommen sind, von
 
-2. den Verkehr mit sowie die Einfuhr, die Durchfuhr, das Verbringen, das Aufbewahren, das Verwenden und das Vernichten, wobei jeweils das Inverkehrbringen und der Konformitätsnachweis nach § 5 Absatz 1 ausgenommen sind, von a)Anzündpillen und Anzündlamellen,b)Anzündhütchen mit einem Anzündsatz von nicht mehr als 0,2 Gramm, Anzündpillen und Anzündlamellen, Anzündhütchen mit einem Anzündsatz von nicht mehr als 0,2 Gramm,
+a) Schallmessvorrichtungen zur Bestimmung der Wassertiefe mit einem Knallsatz von nicht mehr als 2 Gramm, wenn diese Gegenstände vom Schiffsführer oder von einer von ihm schriftlich beauftragten Person erworben oder verwendet werden,
+
+b) Schnellauslösevorrichtungen mit nicht mehr als 2 Gramm explosionsgefährlichen Stoffen, wenn diese Vorrichtungen gegen ein unbefugtes Öffnen gesichert sind sowie druckfest und splittersicher sind und von dem Leiter eines Betriebes oder einer von ihm schriftlich beauftragten Person erworben oder verwendet werden, wobei Auslöser für Gasgeneratoren nicht als Schnellauslösevorrichtungen gelten,
+
+c) Anzünder für Verbrennungskraftmaschinen,
+
+2. den Verkehr mit sowie die Einfuhr, die Durchfuhr, das Verbringen, das Aufbewahren, das Verwenden und das Vernichten, wobei jeweils das Inverkehrbringen und der Konformitätsnachweis nach § 5 Absatz 1 ausgenommen sind, von
+
+a) Anzündpillen und Anzündlamellen,
+
+b) Anzündhütchen mit einem Anzündsatz von nicht mehr als 0,2 Gramm,
 
 3. den Umgang und den Verkehr mit explosionsgefährlichen Stoffen, die an Sicherheitszündhölzern und Überallzündhölzern verarbeitet sind, sowie für die Einfuhr der an derartigen Anzündern verarbeiteten explosionsgefährlichen Stoffe,
 
-4. den Umgang, wobei das Bearbeiten, das Verarbeiten, das Wiedergewinnen und das Vernichten ausgenommen sind, und den Verkehr mit sowie die Einfuhr von a)Fertigerzeugnissen, die aus Zellhorn hergestellt sind oder in denen Zellhorn verarbeitet ist, und die mit Membranfiltern aus Cellulosenitraten versehen sind, undb)Kine- und Röntgenfilmen auf Cellulosenitratbasis mit photographischer Schicht mit der Maßgabe, dass deren Aufbewahrung im Zusammenhang mit der Wiedergewinnung von der Anwendung dieses Gesetzes nicht ausgenommen ist, Fertigerzeugnissen, die aus Zellhorn hergestellt sind oder in denen Zellhorn verarbeitet ist, und die mit Membranfiltern aus Cellulosenitraten versehen sind, und Kine- und Röntgenfilmen auf Cellulosenitratbasis mit photographischer Schicht mit der Maßgabe, dass deren Aufbewahrung im Zusammenhang mit der Wiedergewinnung von der Anwendung dieses Gesetzes nicht ausgenommen ist,
+4. den Umgang, wobei das Bearbeiten, das Verarbeiten, das Wiedergewinnen und das Vernichten ausgenommen sind, und den Verkehr mit sowie die Einfuhr von
+
+a) Fertigerzeugnissen, die aus Zellhorn hergestellt sind oder in denen Zellhorn verarbeitet ist, und die mit Membranfiltern aus Cellulosenitraten versehen sind, und
+
+b) Kine- und Röntgenfilmen auf Cellulosenitratbasis mit photographischer Schicht mit der Maßgabe, dass deren Aufbewahrung im Zusammenhang mit der Wiedergewinnung von der Anwendung dieses Gesetzes nicht ausgenommen ist,
 
 5. das Herstellen, das Bearbeiten, das Verarbeiten oder das Vernichten explosionsgefährlicher Zwischenerzeugnisse,
 
@@ -150,9 +187,21 @@
 
 (1) Im Sinne dieses Gesetzes sind
 
-1. explosionsgefährliche Stoffe: a)feste oder flüssige Stoffe und Gemische (Stoffe), die aa)durch eine gewöhnliche thermische, mechanische oder andere Beanspruchung zur Explosion gebracht werden können undbb)sich bei Durchführung der Prüfverfahren nach Anhang Teil A.14. der Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung der Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl. L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) 2016/266 (ABl. L 54 vom 1.3.2016, S. 1) geändert worden ist, in der jeweils jüngsten im Amtsblatt der Europäischen Union veröffentlichten Fassung als explosionsgefährlich erwiesen haben,b)Gegenstände, die Stoffe nach Buchstabe a enthalten, feste oder flüssige Stoffe und Gemische (Stoffe), die aa)durch eine gewöhnliche thermische, mechanische oder andere Beanspruchung zur Explosion gebracht werden können undbb)sich bei Durchführung der Prüfverfahren nach Anhang Teil A.14. der Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung der Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl. L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) 2016/266 (ABl. L 54 vom 1.3.2016, S. 1) geändert worden ist, in der jeweils jüngsten im Amtsblatt der Europäischen Union veröffentlichten Fassung als explosionsgefährlich erwiesen haben, durch eine gewöhnliche thermische, mechanische oder andere Beanspruchung zur Explosion gebracht werden können und sich bei Durchführung der Prüfverfahren nach Anhang Teil A.14. der Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung der Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl. L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) 2016/266 (ABl. L 54 vom 1.3.2016, S. 1) geändert worden ist, in der jeweils jüngsten im Amtsblatt der Europäischen Union veröffentlichten Fassung als explosionsgefährlich erwiesen haben, Gegenstände, die Stoffe nach Buchstabe a enthalten,
+1. explosionsgefährliche Stoffe:
 
-2. Explosivstoffe: a)Stoffe und Gegenstände, die nach der Richtlinie 2014/28/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung auf dem Markt und die Kontrolle von Explosivstoffen für zivile Zwecke (Neufassung) (ABl. L 96 vom 29.3.2014, S. 1) als Explosivstoffe für zivile Zwecke betrachtet werden oder diesen in Zusammensetzung und Wirkung ähnlich sind,b)die in Anlage III genannten Stoffe und Gegenstände, Stoffe und Gegenstände, die nach der Richtlinie 2014/28/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung auf dem Markt und die Kontrolle von Explosivstoffen für zivile Zwecke (Neufassung) (ABl. L 96 vom 29.3.2014, S. 1) als Explosivstoffe für zivile Zwecke betrachtet werden oder diesen in Zusammensetzung und Wirkung ähnlich sind, die in Anlage III genannten Stoffe und Gegenstände,
+a) feste oder flüssige Stoffe und Gemische (Stoffe), die
+
+aa) durch eine gewöhnliche thermische, mechanische oder andere Beanspruchung zur Explosion gebracht werden können und
+
+bb) sich bei Durchführung der Prüfverfahren nach Anhang Teil A.14. der Verordnung (EG) Nr. 440/2008 der Kommission vom 30. Mai 2008 zur Festlegung der Prüfmethoden gemäß der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH) (ABl. L 142 vom 31.5.2008, S. 1), die zuletzt durch die Verordnung (EU) 2016/266 (ABl. L 54 vom 1.3.2016, S. 1) geändert worden ist, in der jeweils jüngsten im Amtsblatt der Europäischen Union veröffentlichten Fassung als explosionsgefährlich erwiesen haben,
+
+b) Gegenstände, die Stoffe nach Buchstabe a enthalten,
+
+2. Explosivstoffe:
+
+a) Stoffe und Gegenstände, die nach der Richtlinie 2014/28/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung auf dem Markt und die Kontrolle von Explosivstoffen für zivile Zwecke (Neufassung) (ABl. L 96 vom 29.3.2014, S. 1) als Explosivstoffe für zivile Zwecke betrachtet werden oder diesen in Zusammensetzung und Wirkung ähnlich sind,
+
+b) die in Anlage III genannten Stoffe und Gegenstände,
 
 3. pyrotechnische Gegenstände: Gegenstände, die explosionsgefährliche Stoffe oder Stoffgemische enthalten (pyrotechnische Sätze), mit denen auf Grund selbsterhaltender, exotherm ablaufender chemischer Reaktionen Wärme, Licht, Schall, Gas oder Rauch oder eine Kombination dieser Wirkungen erzeugt werden soll,
 
@@ -174,7 +223,11 @@
 
 12. Zwischenerzeugnisse: Stoffe, die in einem Verfahrensgang innerhalb einer Betriebsstätte, wenn auch in mehreren nach § 4 des Bundes-Immissionsschutzgesetzes genehmigungsbedürftigen Anlagen, als explosionsgefährliche Stoffe entstehen und in demselben Verfahrensgang die Eigenschaft der Explosionsgefährlichkeit wieder verlieren,
 
-13. Sprengzubehör: a)Gegenstände, die zur Auslösung einer Sprengung oder zur Prüfung der zur Auslösung einer Sprengung erforderlichen Vorrichtung bestimmt sind und keine explosionsgefährlichen Stoffe enthalten,b)Ladegeräte und Mischladegeräte für explosionsgefährliche oder explosionsfähige Stoffe, die für Sprengarbeiten verwendet werden, Gegenstände, die zur Auslösung einer Sprengung oder zur Prüfung der zur Auslösung einer Sprengung erforderlichen Vorrichtung bestimmt sind und keine explosionsgefährlichen Stoffe enthalten, Ladegeräte und Mischladegeräte für explosionsgefährliche oder explosionsfähige Stoffe, die für Sprengarbeiten verwendet werden,
+13. Sprengzubehör:
+
+a) Gegenstände, die zur Auslösung einer Sprengung oder zur Prüfung der zur Auslösung einer Sprengung erforderlichen Vorrichtung bestimmt sind und keine explosionsgefährlichen Stoffe enthalten,
+
+b) Ladegeräte und Mischladegeräte für explosionsgefährliche oder explosionsfähige Stoffe, die für Sprengarbeiten verwendet werden,
 
 14. Sprengarbeiten: die bestimmungsgemäße Verwendung von Explosivstoffen, Anzündmitteln und Sprengzubehör zur gezielten Nutzung der Energie, die bei der Explosion in Form von Druckentwicklung und Stoßwellenbildung freigesetzt wird,
 
@@ -198,9 +251,25 @@
 
 7. Ausfuhr: jede Ortsveränderung von explosionsgefährlichen Stoffen aus dem Geltungsbereich dieses Gesetzes in einen Drittstaat,
 
-8. Durchfuhr: jede Ortsveränderung von explosionsgefährlichen Stoffen aus einem Drittstaat in einen anderen Drittstaat durch den Geltungsbereich dieses Gesetzes unter zollamtlicher Überwachung einschließlich a)der Überführung in das Zolllagerverfahren,b)des Verbringens in eine Freizone,c)des Versandverfahrens mit anschließender Überführung in das Zolllagerverfahren oder anschließendem Verbringen in eine Freizone,d)des Versandverfahrens durch das Zollgebiet der Europäischen Union oder mit Bestimmungsstelle in einem anderen Mitgliedstaat der Europäischen Union, der Überführung in das Zolllagerverfahren, des Verbringens in eine Freizone, des Versandverfahrens mit anschließender Überführung in das Zolllagerverfahren oder anschließendem Verbringen in eine Freizone, des Versandverfahrens durch das Zollgebiet der Europäischen Union oder mit Bestimmungsstelle in einem anderen Mitgliedstaat der Europäischen Union,
+8. Durchfuhr: jede Ortsveränderung von explosionsgefährlichen Stoffen aus einem Drittstaat in einen anderen Drittstaat durch den Geltungsbereich dieses Gesetzes unter zollamtlicher Überwachung einschließlich
 
-9. Verbringen: jede Ortsveränderung von Stoffen und Gegenständen außerhalb einer Betriebsstätte a)im Geltungsbereich dieses Gesetzes,b)aus einem anderen Mitgliedstaat der Europäischen Union in den Geltungsbereich dieses Gesetzes,c)aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat der Europäischen Union,einschließlich der Empfangnahme und des Überlassens durch den Verbringer, im Geltungsbereich dieses Gesetzes, aus einem anderen Mitgliedstaat der Europäischen Union in den Geltungsbereich dieses Gesetzes, aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat der Europäischen Union,
+a) der Überführung in das Zolllagerverfahren,
+
+b) des Verbringens in eine Freizone,
+
+c) des Versandverfahrens mit anschließender Überführung in das Zolllagerverfahren oder anschließendem Verbringen in eine Freizone,
+
+d) des Versandverfahrens durch das Zollgebiet der Europäischen Union oder mit Bestimmungsstelle in einem anderen Mitgliedstaat der Europäischen Union,
+
+9. Verbringen: jede Ortsveränderung von Stoffen und Gegenständen außerhalb einer Betriebsstätte
+
+a) im Geltungsbereich dieses Gesetzes,
+
+b) aus einem anderen Mitgliedstaat der Europäischen Union in den Geltungsbereich dieses Gesetzes,
+
+c) aus dem Geltungsbereich dieses Gesetzes in einen anderen Mitgliedstaat der Europäischen Union,
+
+einschließlich der Empfangnahme und des Überlassens durch den Verbringer,
 
 10. Beförderung: jede Ortsveränderung im Sinne verkehrsrechtlicher Vorschriften,
 
@@ -234,11 +303,27 @@
 
 (1) Pyrotechnische Gegenstände werden nach dem Grad der von ihnen ausgehenden Gefährdung und ihrem Verwendungszweck in folgende Kategorien eingeteilt:
 
-1. Feuerwerkskörper a)Kategorie F1: Feuerwerkskörper, von denen eine sehr geringe Gefahr ausgeht, die einen vernachlässigbaren Lärmpegel besitzen und zur Verwendung in geschlossenen Bereichen vorgesehen sind, einschließlich Feuerwerkskörpern, die zur Verwendung innerhalb von Wohngebäuden vorgesehen sind,b)Kategorie F2: Feuerwerkskörper, von denen eine geringe Gefahr ausgeht, die einen geringen Lärmpegel besitzen und zur Verwendung in abgegrenzten Bereichen im Freien vorgesehen sind,c)Kategorie F3: Feuerwerkskörper, von denen eine mittlere Gefahr ausgeht, deren Lärmpegel die menschliche Gesundheit jedoch nicht gefährdet und die zur Verwendung in weiten offenen Bereichen im Freien vorgesehen sind,d)Kategorie F4: Feuerwerkskörper, von denen eine große Gefahr ausgeht, die zur Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, deren Lärmpegel die menschliche Gesundheit jedoch nicht gefährdet, Kategorie F1: Feuerwerkskörper, von denen eine sehr geringe Gefahr ausgeht, die einen vernachlässigbaren Lärmpegel besitzen und zur Verwendung in geschlossenen Bereichen vorgesehen sind, einschließlich Feuerwerkskörpern, die zur Verwendung innerhalb von Wohngebäuden vorgesehen sind, Kategorie F2: Feuerwerkskörper, von denen eine geringe Gefahr ausgeht, die einen geringen Lärmpegel besitzen und zur Verwendung in abgegrenzten Bereichen im Freien vorgesehen sind, Kategorie F3: Feuerwerkskörper, von denen eine mittlere Gefahr ausgeht, deren Lärmpegel die menschliche Gesundheit jedoch nicht gefährdet und die zur Verwendung in weiten offenen Bereichen im Freien vorgesehen sind, Kategorie F4: Feuerwerkskörper, von denen eine große Gefahr ausgeht, die zur Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, deren Lärmpegel die menschliche Gesundheit jedoch nicht gefährdet,
+1. Feuerwerkskörper
 
-2. pyrotechnische Gegenstände für Bühne und Theater a)Kategorie T1: pyrotechnische Gegenstände für die Verwendung auf Bühnen, von denen eine geringe Gefahr ausgeht,b)Kategorie T2: pyrotechnische Gegenstände für die Verwendung auf Bühnen, die zur Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, Kategorie T1: pyrotechnische Gegenstände für die Verwendung auf Bühnen, von denen eine geringe Gefahr ausgeht, Kategorie T2: pyrotechnische Gegenstände für die Verwendung auf Bühnen, die zur Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind,
+a) Kategorie F1: Feuerwerkskörper, von denen eine sehr geringe Gefahr ausgeht, die einen vernachlässigbaren Lärmpegel besitzen und zur Verwendung in geschlossenen Bereichen vorgesehen sind, einschließlich Feuerwerkskörpern, die zur Verwendung innerhalb von Wohngebäuden vorgesehen sind,
 
-3. sonstige pyrotechnische Gegenstände a)Kategorie P1: pyrotechnische Gegenstände, von denen eine geringe Gefahr ausgeht, außer Feuerwerkskörpern und pyrotechnischen Gegenständen für Bühne und Theater,b)Kategorie P2: pyrotechnische Gegenstände, die zur Handhabung oder Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, außer Feuerwerkskörpern und pyrotechnischen Gegenständen für Bühne und Theater. Kategorie P1: pyrotechnische Gegenstände, von denen eine geringe Gefahr ausgeht, außer Feuerwerkskörpern und pyrotechnischen Gegenständen für Bühne und Theater, Kategorie P2: pyrotechnische Gegenstände, die zur Handhabung oder Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, außer Feuerwerkskörpern und pyrotechnischen Gegenständen für Bühne und Theater.
+b) Kategorie F2: Feuerwerkskörper, von denen eine geringe Gefahr ausgeht, die einen geringen Lärmpegel besitzen und zur Verwendung in abgegrenzten Bereichen im Freien vorgesehen sind,
+
+c) Kategorie F3: Feuerwerkskörper, von denen eine mittlere Gefahr ausgeht, deren Lärmpegel die menschliche Gesundheit jedoch nicht gefährdet und die zur Verwendung in weiten offenen Bereichen im Freien vorgesehen sind,
+
+d) Kategorie F4: Feuerwerkskörper, von denen eine große Gefahr ausgeht, die zur Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, deren Lärmpegel die menschliche Gesundheit jedoch nicht gefährdet,
+
+2. pyrotechnische Gegenstände für Bühne und Theater
+
+a) Kategorie T1: pyrotechnische Gegenstände für die Verwendung auf Bühnen, von denen eine geringe Gefahr ausgeht,
+
+b) Kategorie T2: pyrotechnische Gegenstände für die Verwendung auf Bühnen, die zur Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind,
+
+3. sonstige pyrotechnische Gegenstände
+
+a) Kategorie P1: pyrotechnische Gegenstände, von denen eine geringe Gefahr ausgeht, außer Feuerwerkskörpern und pyrotechnischen Gegenständen für Bühne und Theater,
+
+b) Kategorie P2: pyrotechnische Gegenstände, die zur Handhabung oder Verwendung nur durch Personen mit Fachkenntnissen vorgesehen sind, außer Feuerwerkskörpern und pyrotechnischen Gegenständen für Bühne und Theater.
 
 (2) Pyrotechnische Sätze werden nach ihrer Gefährlichkeit in folgende Kategorien eingeteilt:
 
@@ -258,7 +343,13 @@ c) Klasse III: äußerst geringe Gefahr der Zündung eines zündfähigen Methan-
 
 Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung
 
-1. dem Stand der Wissenschaft und Technik entsprechenda)die Prüfverfahren (§ 3 Absatz 1 Nummer 1)b)die Liste der Vergleichsstoffe (Anlage II) die Prüfverfahren (§ 3 Absatz 1 Nummer 1) die Liste der Vergleichsstoffe (Anlage II) im Rahmen des § 3 Absatz 1 Nummer 1 zu ändern oder zu ergänzen,
+1. dem Stand der Wissenschaft und Technik entsprechend
+
+a) die Prüfverfahren (§ 3 Absatz 1 Nummer 1)
+
+b) die Liste der Vergleichsstoffe (Anlage II)
+
+im Rahmen des § 3 Absatz 1 Nummer 1 zu ändern oder zu ergänzen,
 
 2. zu bestimmen, dass und unter welchen Bedingungen dieses Gesetz auf explosionsgefährliche Stoffe ganz oder teilweise nicht anzuwenden ist, soweit der Schutz von Leben, Gesundheit und Sachgütern Beschäftigter oder Dritter dies zulässt,
 
@@ -302,11 +393,39 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 (1) § 5 Absatz 1 und 1a ist nicht anzuwenden auf
 
-1. Explosivstoffe und pyrotechnische Gegenstände, die den von der jeweils zuständigen Stelle erlassenen technischen Lieferbedingungen entsprechen, soweit diese den Schutz von Leben und Gesundheit oder Sachgütern betreffen, und a)nur für militärische oder polizeiliche Zwecke hergestellt, wiedergewonnen, bearbeitet, verarbeitet, eingeführt oder verbracht werden oderb)an eine militärische oder polizeiliche Dienststelle oder eine Dienststelle des Katastrophenschutzes vertrieben oder einer dieser Dienststellen überlassen werden, nur für militärische oder polizeiliche Zwecke hergestellt, wiedergewonnen, bearbeitet, verarbeitet, eingeführt oder verbracht werden oder an eine militärische oder polizeiliche Dienststelle oder eine Dienststelle des Katastrophenschutzes vertrieben oder einer dieser Dienststellen überlassen werden,
+1. Explosivstoffe und pyrotechnische Gegenstände, die den von der jeweils zuständigen Stelle erlassenen technischen Lieferbedingungen entsprechen, soweit diese den Schutz von Leben und Gesundheit oder Sachgütern betreffen, und
 
-2. Explosivstoffe und pyrotechnische Gegenstände, die a)der Versender ausgeführt hat und die er unverändert in der versandmäßigen Verpackung zurückbekommen hat, wobei diese Voraussetzungen nachzuweisen sind,b)als Muster oder Proben in der erforderlichen Menge von demjenigen, der dafür eine Konformitätsbewertung beantragen will, eingeführt oder verbracht werden,c)für die Forschung, Entwicklung und Prüfung hergestellt werden und den Anforderungen des Anhangs II der Richtlinie 2014/28/EU an Explosivstoffe oder den Anforderungen des Anhangs I der Richtlinie 2013/29/EU an pyrotechnische Gegenstände nicht genügen, sofern eine sichtbare Kennzeichnung deutlich darauf hinweist, dass diese Explosivstoffe und pyrotechnischen Gegenstände diesen Anforderungen nicht genügen und ausschließlich für die Forschung, Entwicklung und Prüfung verfügbar sind,d)zur Abfallbeseitigung oder -verwertung überlassen werden,e)für militärische oder polizeiliche Zwecke bestimmt sind und der zuständigen Bundesbehörde zur Prüfung überlassen werden oderf)nur für militärische oder polizeiliche Zwecke bestimmt sind, sofern sie zur Bearbeitung, Verarbeitung oder Erprobung aa)von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder diesem überlassen werden oderbb)eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder diesem überlassen werden, der Versender ausgeführt hat und die er unverändert in der versandmäßigen Verpackung zurückbekommen hat, wobei diese Voraussetzungen nachzuweisen sind, als Muster oder Proben in der erforderlichen Menge von demjenigen, der dafür eine Konformitätsbewertung beantragen will, eingeführt oder verbracht werden, für die Forschung, Entwicklung und Prüfung hergestellt werden und den Anforderungen des Anhangs II der Richtlinie 2014/28/EU an Explosivstoffe oder den Anforderungen des Anhangs I der Richtlinie 2013/29/EU an pyrotechnische Gegenstände nicht genügen, sofern eine sichtbare Kennzeichnung deutlich darauf hinweist, dass diese Explosivstoffe und pyrotechnischen Gegenstände diesen Anforderungen nicht genügen und ausschließlich für die Forschung, Entwicklung und Prüfung verfügbar sind, zur Abfallbeseitigung oder -verwertung überlassen werden, für militärische oder polizeiliche Zwecke bestimmt sind und der zuständigen Bundesbehörde zur Prüfung überlassen werden oder nur für militärische oder polizeiliche Zwecke bestimmt sind, sofern sie zur Bearbeitung, Verarbeitung oder Erprobung aa)von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder diesem überlassen werden oderbb)eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder diesem überlassen werden, von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder diesem überlassen werden oder eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder diesem überlassen werden,
+a) nur für militärische oder polizeiliche Zwecke hergestellt, wiedergewonnen, bearbeitet, verarbeitet, eingeführt oder verbracht werden oder
 
-3. pyrotechnische Gegenstände, die a)als Seenotsignalmittel im Sinne der Richtlinie 96/98/EG zur Ausrüstung von Schiffen fremder Staaten in den Geltungsbereich dieses Gesetzes eingeführt oder verbracht werden, sofern diese Seenotsignalmittel nicht in den allgemeinen Verkehr gelangen,b)in der Luft- und Raumfahrtindustrie eingesetzt werden,c)zum Verkauf bei Messen, Ausstellungen und Vorführungen hergestellt, eingeführt, verbracht, ausgestellt oder verwendet werden und den Anforderungen der Richtlinie 2013/29/EU nicht genügen, sofern eine sichtbare Kennzeichnung den Namen und das Datum der betreffenden Messe, Ausstellung oder Vorführung trägt und deutlich darauf hinweist, dass die Gegenstände diesen Anforderungen nicht genügen und erst erworben werden können, wenn der Hersteller, der in einem Mitgliedstaat der Europäischen Union niedergelassen ist, oder anderenfalls der Einführer die Übereinstimmung mit den Anforderungen der Richtlinie 2013/29/EU hergestellt hat; bei solchen Veranstaltungen sind gemäß allen von der zuständigen Behörde des jeweiligen Mitgliedstaates der Europäischen Union festgelegten Anforderungen die geeigneten Sicherheitsmaßnahmen zu treffen, oderd)zur Verwendung durch Feuerwehren bestimmt sind, als Seenotsignalmittel im Sinne der Richtlinie 96/98/EG zur Ausrüstung von Schiffen fremder Staaten in den Geltungsbereich dieses Gesetzes eingeführt oder verbracht werden, sofern diese Seenotsignalmittel nicht in den allgemeinen Verkehr gelangen, in der Luft- und Raumfahrtindustrie eingesetzt werden, zum Verkauf bei Messen, Ausstellungen und Vorführungen hergestellt, eingeführt, verbracht, ausgestellt oder verwendet werden und den Anforderungen der Richtlinie 2013/29/EU nicht genügen, sofern eine sichtbare Kennzeichnung den Namen und das Datum der betreffenden Messe, Ausstellung oder Vorführung trägt und deutlich darauf hinweist, dass die Gegenstände diesen Anforderungen nicht genügen und erst erworben werden können, wenn der Hersteller, der in einem Mitgliedstaat der Europäischen Union niedergelassen ist, oder anderenfalls der Einführer die Übereinstimmung mit den Anforderungen der Richtlinie 2013/29/EU hergestellt hat; bei solchen Veranstaltungen sind gemäß allen von der zuständigen Behörde des jeweiligen Mitgliedstaates der Europäischen Union festgelegten Anforderungen die geeigneten Sicherheitsmaßnahmen zu treffen, oder zur Verwendung durch Feuerwehren bestimmt sind,
+b) an eine militärische oder polizeiliche Dienststelle oder eine Dienststelle des Katastrophenschutzes vertrieben oder einer dieser Dienststellen überlassen werden,
+
+2. Explosivstoffe und pyrotechnische Gegenstände, die
+
+a) der Versender ausgeführt hat und die er unverändert in der versandmäßigen Verpackung zurückbekommen hat, wobei diese Voraussetzungen nachzuweisen sind,
+
+b) als Muster oder Proben in der erforderlichen Menge von demjenigen, der dafür eine Konformitätsbewertung beantragen will, eingeführt oder verbracht werden,
+
+c) für die Forschung, Entwicklung und Prüfung hergestellt werden und den Anforderungen des Anhangs II der Richtlinie 2014/28/EU an Explosivstoffe oder den Anforderungen des Anhangs I der Richtlinie 2013/29/EU an pyrotechnische Gegenstände nicht genügen, sofern eine sichtbare Kennzeichnung deutlich darauf hinweist, dass diese Explosivstoffe und pyrotechnischen Gegenstände diesen Anforderungen nicht genügen und ausschließlich für die Forschung, Entwicklung und Prüfung verfügbar sind,
+
+d) zur Abfallbeseitigung oder -verwertung überlassen werden,
+
+e) für militärische oder polizeiliche Zwecke bestimmt sind und der zuständigen Bundesbehörde zur Prüfung überlassen werden oder
+
+f) nur für militärische oder polizeiliche Zwecke bestimmt sind, sofern sie zur Bearbeitung, Verarbeitung oder Erprobung
+
+aa) von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder diesem überlassen werden oder
+
+bb) eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder diesem überlassen werden,
+
+3. pyrotechnische Gegenstände, die
+
+a) als Seenotsignalmittel im Sinne der Richtlinie 96/98/EG zur Ausrüstung von Schiffen fremder Staaten in den Geltungsbereich dieses Gesetzes eingeführt oder verbracht werden, sofern diese Seenotsignalmittel nicht in den allgemeinen Verkehr gelangen,
+
+b) in der Luft- und Raumfahrtindustrie eingesetzt werden,
+
+c) zum Verkauf bei Messen, Ausstellungen und Vorführungen hergestellt, eingeführt, verbracht, ausgestellt oder verwendet werden und den Anforderungen der Richtlinie 2013/29/EU nicht genügen, sofern eine sichtbare Kennzeichnung den Namen und das Datum der betreffenden Messe, Ausstellung oder Vorführung trägt und deutlich darauf hinweist, dass die Gegenstände diesen Anforderungen nicht genügen und erst erworben werden können, wenn der Hersteller, der in einem Mitgliedstaat der Europäischen Union niedergelassen ist, oder anderenfalls der Einführer die Übereinstimmung mit den Anforderungen der Richtlinie 2013/29/EU hergestellt hat; bei solchen Veranstaltungen sind gemäß allen von der zuständigen Behörde des jeweiligen Mitgliedstaates der Europäischen Union festgelegten Anforderungen die geeigneten Sicherheitsmaßnahmen zu treffen, oder
+
+d) zur Verwendung durch Feuerwehren bestimmt sind,
 
 4. Feuerwerkskörper, die im Geltungsbereich dieses Gesetzes hergestellt und mit Zustimmung der zuständigen Behörde vom Hersteller zu religiösen, kulturellen und traditionellen Festivitäten abgebrannt werden sollen.
 
@@ -328,6 +447,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 2. pyrotechnische Gegenstände die Sicherheitsanforderungen des Anhangs I der Richtlinie 2013/29/EU
 
+erfüllen (Konformität). Der Hersteller hat den Antrag schriftlich oder elektronisch zu stellen. Die Sätze 1 und 2 finden keine Anwendung auf pyrotechnische Gegenstände der Kategorie F4, wenn der Hersteller das Modul H nach Anhang II der Richtlinie 2013/29/EU gewählt hat.
+
 (2) Wird die Konformität festgestellt, so wird eine Baumusterprüfbescheinigung erteilt.
 
 (3) Die Baumusterprüfbescheinigung kann befristet, inhaltlich beschränkt sowie mit Bedingungen und Auflagen verbunden werden, soweit dies zum Schutz von Leben und Gesundheit oder von Sachgütern erforderlich ist. Die nachträgliche Verbindung mit sowie die Änderung und Ergänzung von Auflagen sind zulässig.
@@ -342,13 +463,21 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 2. pyrotechnische Gegenstände nach den Modulen C2, D oder E des Anhangs II der Richtlinie 2013/29/EU.
 
+Der Hersteller hat den Antrag schriftlich oder elektronisch zu stellen.
+
 (2) Der Hersteller kann die Übereinstimmung von pyrotechnischen Gegenständen der Kategorie F4 mit dem Baumuster auch in einem Qualitätssicherungsverfahren nach Modul H der Richtlinie 2013/29/EU nachweisen.
 
 (3) Wird im Qualitätssicherungsverfahren die Übereinstimmung der nach dem Baumuster gefertigten Explosivstoffe oder pyrotechnischen Gegenstände mit dem Baumuster festgestellt,
 
 1. bringt der Hersteller die CE-Kennzeichnung auf den Explosivstoffen oder den pyrotechnischen Gegenständen an und
 
-2. stellt der Hersteller Folgendes aus: a)für Explosivstoffe eine EU-Konformitätserklärung nach Anhang IV der Richtlinie 2014/28/EU undb)für pyrotechnische Gegenstände eine EU-Konformitätserklärung nach Anhang III der Richtlinie 2013/29/EU. für Explosivstoffe eine EU-Konformitätserklärung nach Anhang IV der Richtlinie 2014/28/EU und für pyrotechnische Gegenstände eine EU-Konformitätserklärung nach Anhang III der Richtlinie 2013/29/EU.
+2. stellt der Hersteller Folgendes aus:
+
+a) für Explosivstoffe eine EU-Konformitätserklärung nach Anhang IV der Richtlinie 2014/28/EU und
+
+b) für pyrotechnische Gegenstände eine EU-Konformitätserklärung nach Anhang III der Richtlinie 2013/29/EU.
+
+Ist es nicht möglich, die CE-Kennzeichnung auf den Explosivstoffen oder pyrotechnischen Gegenständen anzubringen, muss sie auf der Verpackung angebracht werden. Das Nähere regelt eine Rechtsverordnung nach § 6 Absatz 1.
 
 ### § 5d — Aufbewahrungspflicht
 
@@ -376,11 +505,15 @@ Der Hersteller und der Bevollmächtigte haben die folgenden Unterlagen zehn Jahr
 
 3. jede Stelle, die der Europäischen Kommission von einem Mitgliedstaat der Europäischen Union auf Grund eines Rechtsakts des Rates oder der Europäischen Kommission von einer nach dem Abkommen über den Europäischen Wirtschaftsraum zuständigen Behörde auf Grund dieses Abkommens mitgeteilt worden ist.
 
+Benannte Stelle für die Prüfungen nach § 5b Absatz 1 und die Überwachung des Qualitätssicherungsverfahrens nach § 5c Absatz 2 im Geltungsbereich dieses Gesetzes ist ausschließlich die Bundesanstalt für Materialforschung und -prüfung.
+
 (3) Eine Stelle kann nach Absatz 2 Nummer 2 von den Ländern benannt werden, wenn in einem Akkreditierungsverfahren festgestellt worden ist, dass sie die Anforderungen der folgenden Bestimmungen erfüllt:
 
 1. Artikel 28 der Richtlinie 2014/28/EU in Bezug auf Explosivstoffe oder
 
 2. Artikel 25 der Richtlinie 2013/29/EU in Bezug auf pyrotechnische Gegenstände.
+
+Die Akkreditierung ist zu befristen. Sie kann mit weiteren Nebenbestimmungen versehen werden. Die Erteilung, der Ablauf, die Rücknahme, der Widerruf und das Erlöschen der Akkreditierung sind dem Bundesministerium des Innern, für Bau und Heimat unverzüglich anzuzeigen.
 
 (4) Das Bundesministerium des Innern, für Bau und Heimat teilt der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union mit, welche Stellen für die Durchführung des Konformitätsbewertungsverfahrens benannt worden sind und welche Aufgaben diesen Stellen übertragen worden sind. Das Bundesministerium des Innern, für Bau und Heimat unterrichtet die Europäische Kommission und die anderen Mitgliedstaaten der Europäischen Union über den Ablauf, die Rücknahme und den Widerruf sowie eine anderweitige Aufhebung oder Erledigung einer Benennung. Es macht den Ablauf, den Widerruf, die Rücknahme sowie eine anderweitige Aufhebung oder Erledigung einer Benennung im Bundesanzeiger bekannt.
 
@@ -395,6 +528,8 @@ Der Hersteller und der Bevollmächtigte haben die folgenden Unterlagen zehn Jahr
 1. nach ihrer Zusammensetzung, Beschaffenheit und Bezeichnung von der Bundesanstalt für Materialforschung und -prüfung zugelassen sind oder
 
 2. durch Rechtsverordnung nach § 6 Absatz 1 Nummer 1 allgemein zugelassen sind.
+
+Die Zulassung nach Nummer 1 wird dem Hersteller, seinem Bevollmächtigten, dem Einführer oder dem Verbringer auf schriftlichen oder elektronischen Antrag erteilt.
 
 (2) Sprengzubehör darf nur verwendet werden, wenn es nach seiner Zusammensetzung, Beschaffenheit und Bezeichnung von der Bundesanstalt für Materialforschung und -prüfung zugelassen worden ist. Die Zulassung wird dem Hersteller oder dem Einführer auf schriftlichen oder elektronischen Antrag erteilt.
 
@@ -418,7 +553,13 @@ Der Hersteller und der Bevollmächtigte haben die folgenden Unterlagen zehn Jahr
 
 2. als Muster oder Proben vom Antragsteller in der für Muster oder Proben erforderlichen Menge eingeführt oder verbracht werden,
 
-3. nicht für militärische oder polizeiliche Zwecke bestimmt sind, wenn a)sie zu nicht explosionsgefährlichen Stoffen weiterverarbeitet werden,b)für die aus ihnen hergestellten Endprodukte eine Ausnahmegenehmigung nach Absatz 5 Nummer 1 zum Zwecke der Ausfuhr erteilt worden ist und die Voraussetzungen des Absatzes 2 Nummer 3 erfüllt sind oderc)die aus ihnen hergestellten Endprodukte der Zulassungspflicht unterliegen. sie zu nicht explosionsgefährlichen Stoffen weiterverarbeitet werden, für die aus ihnen hergestellten Endprodukte eine Ausnahmegenehmigung nach Absatz 5 Nummer 1 zum Zwecke der Ausfuhr erteilt worden ist und die Voraussetzungen des Absatzes 2 Nummer 3 erfüllt sind oder die aus ihnen hergestellten Endprodukte der Zulassungspflicht unterliegen.
+3. nicht für militärische oder polizeiliche Zwecke bestimmt sind, wenn
+
+a) sie zu nicht explosionsgefährlichen Stoffen weiterverarbeitet werden,
+
+b) für die aus ihnen hergestellten Endprodukte eine Ausnahmegenehmigung nach Absatz 5 Nummer 1 zum Zwecke der Ausfuhr erteilt worden ist und die Voraussetzungen des Absatzes 2 Nummer 3 erfüllt sind oder
+
+c) die aus ihnen hergestellten Endprodukte der Zulassungspflicht unterliegen.
 
 (2) § 5f Absatz 1 und 2 ist nicht anzuwenden auf
 
@@ -426,17 +567,27 @@ Der Hersteller und der Bevollmächtigte haben die folgenden Unterlagen zehn Jahr
 
 2. sonstige explosionsgefährliche Stoffe der Stoffgruppen A und B und Sprengzubehör, die oder das nur für militärische oder polizeiliche Zwecke bestimmt sind und der zuständigen Bundesbehörde zur Prüfung oder Erprobung überlassen werden,
 
-3. sonstige explosionsgefährliche Stoffe der Stoffgruppen A und B und Sprengzubehör, die oder das nur für militärische oder polizeiliche Zwecke bestimmt sind, sofern sie oder es zur Bearbeitung, Verarbeitung oder Erprobung a)von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder ihm überlassen werden,b)eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder ihm überlassen werden, von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder ihm überlassen werden, eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder ihm überlassen werden,
+3. sonstige explosionsgefährliche Stoffe der Stoffgruppen A und B und Sprengzubehör, die oder das nur für militärische oder polizeiliche Zwecke bestimmt sind, sofern sie oder es zur Bearbeitung, Verarbeitung oder Erprobung
+
+a) von dem Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes an den Betreiber einer anderen derartigen Anlage vertrieben oder ihm überlassen werden,
+
+b) eingeführt oder verbracht und an den Betreiber einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes vertrieben oder ihm überlassen werden,
 
 4. sonstige explosionsgefährliche Stoffe der Stoffgruppen A und B und Sprengzubehör, die oder das der Versender ausgeführt hat und die oder das er unverändert in der versandmäßigen Verpackung zurückbekommt; diese Voraussetzungen sind nachzuweisen,
 
-5. Teile von a)Ladegeräten, sofern diese keinen unmittelbaren Einfluss auf das Fördern von und Laden mit Sprengstoff haben,b)Mischladegeräten, sofern diese keinen unmittelbaren Einfluss auf das Austragen und Fördern der Ausgangsstoffe aus Vorratsbehältern, das Zuteilen, Registrieren und Mischen der Ausgangsstoffe sowie auf das Fördern und Laden des Sprengstoffes haben. Ladegeräten, sofern diese keinen unmittelbaren Einfluss auf das Fördern von und Laden mit Sprengstoff haben, Mischladegeräten, sofern diese keinen unmittelbaren Einfluss auf das Austragen und Fördern der Ausgangsstoffe aus Vorratsbehältern, das Zuteilen, Registrieren und Mischen der Ausgangsstoffe sowie auf das Fördern und Laden des Sprengstoffes haben.
+5. Teile von
+
+a) Ladegeräten, sofern diese keinen unmittelbaren Einfluss auf das Fördern von und Laden mit Sprengstoff haben,
+
+b) Mischladegeräten, sofern diese keinen unmittelbaren Einfluss auf das Austragen und Fördern der Ausgangsstoffe aus Vorratsbehältern, das Zuteilen, Registrieren und Mischen der Ausgangsstoffe sowie auf das Fördern und Laden des Sprengstoffes haben.
 
 (3) Der Nachweis dafür, dass sonstige explosionsgefährliche Stoffe und Sprengzubehör den technischen Lieferbedingungen nach Absatz 2 Nummer 1 entsprechen, ist durch eine Bescheinigung der zuständigen Bundesbehörde zu erbringen. Der Nachweis dafür, dass die sonstigen explosionsgefährlichen Stoffe und das Sprengzubehör nach Absatz 2 Nummer 3 für militärische oder polizeiliche Zwecke bestimmt sind, ist durch eine Bescheinigung oder den Auftrag der jeweiligen staatlichen Beschaffungs- oder Auftragsstelle zu erbringen. Gegenüber Unterauftragnehmern gilt der Nachweis als erbracht
 
 1. durch die schriftliche Bekanntgabe der Nummer des Genehmigungsbescheides nach dem Gesetz über die Kontrolle von Kriegswaffen oder
 
 2. durch die Bezeichnung des Auftrages einer staatlichen Beschaffungs- oder Auftragsstelle.
+
+Der Überlasser sonstiger explosionsgefährlicher Stoffe hat sich vom Erwerber schriftlich bescheinigen zu lassen, dass die explosionsgefährlichen Stoffe in den Fällen des Absatzes 1 Nummer 3 zu den in dieser Vorschrift bezeichneten Endprodukten in einer genehmigten Anlage im Sinne des § 4 des Bundes-Immissionsschutzgesetzes bearbeitet oder verarbeitet werden sollen.
 
 (4) Zum Nachweis, dass die sonstigen explosionsgefährlichen Stoffe und das Sprengzubehör nach Absatz 2 Nummer 3 für militärische oder polizeiliche Zwecke bestimmt sind, kann die zuständige Behörde auch eine Erklärung des mit der Entwicklung befassten Unternehmens anerkennen, wenn die Einfuhr, die Ausfuhr, die Durchfuhr oder das Verbringen zum Zweck der Entwicklung erfolgt und das mit der Entwicklung befasste Unternehmen in der Regel für militärische oder polizeiliche Auftraggeber tätig ist.
 
@@ -454,9 +605,33 @@ Der Hersteller und der Bevollmächtigte haben die folgenden Unterlagen zehn Jahr
 
 1. sonstige explosionsgefährliche Stoffe und Sprengzubehör allgemein zuzulassen, soweit diese Stoffe und Gegenstände in ihrer Wirkungsweise, Brauchbarkeit und Beständigkeit dem jeweiligen Stand der Technik entsprechen und der Schutz von Leben, Gesundheit und Sachgütern Beschäftigter oder Dritter bei bestimmungsgemäßer Verwendung gewährleistet ist,
 
-2. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter Vorschriften zu erlassen übera)die Zulassung von sonstigen explosionsgefährlichen Stoffen und Sprengzubehör und den Konformitätsnachweis für Explosivstoffe und pyrotechnische Gegenstände; sie regeln insbesondere die Anforderungen, die an die Zusammensetzung, Beschaffenheit und Bezeichnung der explosionsgefährlichen Stoffe und des Sprengzubehörs zu stellen sind,b)das Verfahren, nach dem die explosionsgefährlichen Stoffe und das Sprengzubehör zu prüfen sind, und die Anforderungen, die benannte Stellen für die Wahrnehmung ihrer Aufgaben im Rahmen des Konformitätsnachweises erfüllen müssen,c)die Verpflichtung zur Anbringung eines Zulassungszeichens auf sonstigen explosionsgefährlichen Stoffen und auf Sprengzubehör, die Festlegung der CE-Kennzeichnung von Explosivstoffen und pyrotechnischen Gegenständen nach § 5 Absatz 1,d)das Verfahren für den Konformitätsnachweis nach § 5 Absatz 1, das Verfahren für die Zulassung nach § 5f, das Verfahren der Kennzeichnung von Explosivstoffen zum Zweck der Rückverfolgung, das Verfahren der Kennzeichnung und zur Vergabe einer Registrierungsnummer für pyrotechnische Gegenstände nach Artikel 9 der Richtlinie 2013/29/EU sowie das Verfahren der Zusammenarbeit mit benannten Stellen anderer Mitgliedstaaten, das Verfahren für die Akkreditierung und Überwachung benannter Stellen und Prüflaboratorien und das Verfahren der Bekanntmachung der zugelassenen sonstigen explosionsgefährlichen Stoffe und des Sprengzubehörs sowie der Explosivstoffe und pyrotechnischen Gegenstände, für die der Konformitätsnachweis erbracht worden ist,e)das Verbringen von explosionsgefährlichen Stoffen und dessen Kontrolle sowie die Mitteilung von erfolgten Meldungen und erteilten Genehmigungen an Behörden der Ausgangs-, Durchfuhr- und Bestimmungsstaaten oder an die Europäische Kommission durch die Bundesanstalt, die zuständigen Landesbehörden und durch die für das Verbringen Verantwortlichen, die Zulassung von sonstigen explosionsgefährlichen Stoffen und Sprengzubehör und den Konformitätsnachweis für Explosivstoffe und pyrotechnische Gegenstände; sie regeln insbesondere die Anforderungen, die an die Zusammensetzung, Beschaffenheit und Bezeichnung der explosionsgefährlichen Stoffe und des Sprengzubehörs zu stellen sind, das Verfahren, nach dem die explosionsgefährlichen Stoffe und das Sprengzubehör zu prüfen sind, und die Anforderungen, die benannte Stellen für die Wahrnehmung ihrer Aufgaben im Rahmen des Konformitätsnachweises erfüllen müssen, die Verpflichtung zur Anbringung eines Zulassungszeichens auf sonstigen explosionsgefährlichen Stoffen und auf Sprengzubehör, die Festlegung der CE-Kennzeichnung von Explosivstoffen und pyrotechnischen Gegenständen nach § 5 Absatz 1, das Verfahren für den Konformitätsnachweis nach § 5 Absatz 1, das Verfahren für die Zulassung nach § 5f, das Verfahren der Kennzeichnung von Explosivstoffen zum Zweck der Rückverfolgung, das Verfahren der Kennzeichnung und zur Vergabe einer Registrierungsnummer für pyrotechnische Gegenstände nach Artikel 9 der Richtlinie 2013/29/EU sowie das Verfahren der Zusammenarbeit mit benannten Stellen anderer Mitgliedstaaten, das Verfahren für die Akkreditierung und Überwachung benannter Stellen und Prüflaboratorien und das Verfahren der Bekanntmachung der zugelassenen sonstigen explosionsgefährlichen Stoffe und des Sprengzubehörs sowie der Explosivstoffe und pyrotechnischen Gegenstände, für die der Konformitätsnachweis erbracht worden ist, das Verbringen von explosionsgefährlichen Stoffen und dessen Kontrolle sowie die Mitteilung von erfolgten Meldungen und erteilten Genehmigungen an Behörden der Ausgangs-, Durchfuhr- und Bestimmungsstaaten oder an die Europäische Kommission durch die Bundesanstalt, die zuständigen Landesbehörden und durch die für das Verbringen Verantwortlichen,
+2. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter Vorschriften zu erlassen über
 
-3. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter zu bestimmen,a)dass explosionsgefährliche Stoffe und Sprengzubehör nach ihrer Gefährlichkeit oder ihrem Verwendungszweck in Gruppen und Klassen einzuteilen sind, und welche Stoffe und Gegenstände zu ihnen gehören,b)dass explosionsgefährliche Stoffe und Sprengzubehör in bestimmter Weise zu kennzeichnen und zu verpacken sind,c)welche Pflichten beim Überlassen explosionsgefährlicher Stoffe an andere zu erfüllen sind,d)dass über erworbene oder eingeführte explosionsgefährliche Stoffe nach § 1 Abs. 1 Anzeigen zu erstatten und dass den Anzeigen bestimmte Unterlagen beizufügen sind,e)dass eine Erlaubnis nach § 7 und ein Befähigungsschein nach § 20 nicht aus den in § 8 Abs. 2 genannten Gründen versagt werden kann,f)dass der Nachweis der Fachkunde für den Umgang und den Verkehr mit explosionsgefährlichen Stoffen nach § 8 Abs. 1 Nr. 2 Buchstabe a in Verbindung mit § 9 oder nach § 20 Abs. 2 auch bei Vorliegen anderer Voraussetzungen als der in § 9 Abs. 1 und 2 bezeichneten Voraussetzungen als erbracht anzusehen ist,g)dass für den Umgang und Verkehr mit explosionsgefährlichen Stoffen in Einzelfällen eine eingeschränkte Fachkunde ausreichend ist, dass explosionsgefährliche Stoffe und Sprengzubehör nach ihrer Gefährlichkeit oder ihrem Verwendungszweck in Gruppen und Klassen einzuteilen sind, und welche Stoffe und Gegenstände zu ihnen gehören, dass explosionsgefährliche Stoffe und Sprengzubehör in bestimmter Weise zu kennzeichnen und zu verpacken sind, welche Pflichten beim Überlassen explosionsgefährlicher Stoffe an andere zu erfüllen sind, dass über erworbene oder eingeführte explosionsgefährliche Stoffe nach § 1 Abs. 1 Anzeigen zu erstatten und dass den Anzeigen bestimmte Unterlagen beizufügen sind, dass eine Erlaubnis nach § 7 und ein Befähigungsschein nach § 20 nicht aus den in § 8 Abs. 2 genannten Gründen versagt werden kann, dass der Nachweis der Fachkunde für den Umgang und den Verkehr mit explosionsgefährlichen Stoffen nach § 8 Abs. 1 Nr. 2 Buchstabe a in Verbindung mit § 9 oder nach § 20 Abs. 2 auch bei Vorliegen anderer Voraussetzungen als der in § 9 Abs. 1 und 2 bezeichneten Voraussetzungen als erbracht anzusehen ist, dass für den Umgang und Verkehr mit explosionsgefährlichen Stoffen in Einzelfällen eine eingeschränkte Fachkunde ausreichend ist,
+a) die Zulassung von sonstigen explosionsgefährlichen Stoffen und Sprengzubehör und den Konformitätsnachweis für Explosivstoffe und pyrotechnische Gegenstände; sie regeln insbesondere die Anforderungen, die an die Zusammensetzung, Beschaffenheit und Bezeichnung der explosionsgefährlichen Stoffe und des Sprengzubehörs zu stellen sind,
+
+b) das Verfahren, nach dem die explosionsgefährlichen Stoffe und das Sprengzubehör zu prüfen sind, und die Anforderungen, die benannte Stellen für die Wahrnehmung ihrer Aufgaben im Rahmen des Konformitätsnachweises erfüllen müssen,
+
+c) die Verpflichtung zur Anbringung eines Zulassungszeichens auf sonstigen explosionsgefährlichen Stoffen und auf Sprengzubehör, die Festlegung der CE-Kennzeichnung von Explosivstoffen und pyrotechnischen Gegenständen nach § 5 Absatz 1,
+
+d) das Verfahren für den Konformitätsnachweis nach § 5 Absatz 1, das Verfahren für die Zulassung nach § 5f, das Verfahren der Kennzeichnung von Explosivstoffen zum Zweck der Rückverfolgung, das Verfahren der Kennzeichnung und zur Vergabe einer Registrierungsnummer für pyrotechnische Gegenstände nach Artikel 9 der Richtlinie 2013/29/EU sowie das Verfahren der Zusammenarbeit mit benannten Stellen anderer Mitgliedstaaten, das Verfahren für die Akkreditierung und Überwachung benannter Stellen und Prüflaboratorien und das Verfahren der Bekanntmachung der zugelassenen sonstigen explosionsgefährlichen Stoffe und des Sprengzubehörs sowie der Explosivstoffe und pyrotechnischen Gegenstände, für die der Konformitätsnachweis erbracht worden ist,
+
+e) das Verbringen von explosionsgefährlichen Stoffen und dessen Kontrolle sowie die Mitteilung von erfolgten Meldungen und erteilten Genehmigungen an Behörden der Ausgangs-, Durchfuhr- und Bestimmungsstaaten oder an die Europäische Kommission durch die Bundesanstalt, die zuständigen Landesbehörden und durch die für das Verbringen Verantwortlichen,
+
+3. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter zu bestimmen,
+
+a) dass explosionsgefährliche Stoffe und Sprengzubehör nach ihrer Gefährlichkeit oder ihrem Verwendungszweck in Gruppen und Klassen einzuteilen sind, und welche Stoffe und Gegenstände zu ihnen gehören,
+
+b) dass explosionsgefährliche Stoffe und Sprengzubehör in bestimmter Weise zu kennzeichnen und zu verpacken sind,
+
+c) welche Pflichten beim Überlassen explosionsgefährlicher Stoffe an andere zu erfüllen sind,
+
+d) dass über erworbene oder eingeführte explosionsgefährliche Stoffe nach § 1 Abs. 1 Anzeigen zu erstatten und dass den Anzeigen bestimmte Unterlagen beizufügen sind,
+
+e) dass eine Erlaubnis nach § 7 und ein Befähigungsschein nach § 20 nicht aus den in § 8 Abs. 2 genannten Gründen versagt werden kann,
+
+f) dass der Nachweis der Fachkunde für den Umgang und den Verkehr mit explosionsgefährlichen Stoffen nach § 8 Abs. 1 Nr. 2 Buchstabe a in Verbindung mit § 9 oder nach § 20 Abs. 2 auch bei Vorliegen anderer Voraussetzungen als der in § 9 Abs. 1 und 2 bezeichneten Voraussetzungen als erbracht anzusehen ist,
+
+g) dass für den Umgang und Verkehr mit explosionsgefährlichen Stoffen in Einzelfällen eine eingeschränkte Fachkunde ausreichend ist,
 
 4. zum Schutze vor Gefahren, erheblichen Nachteilen oder erheblichen Belästigungen Beschäftigter oder Dritter zu bestimmen, dass explosionsgefährliche Stoffe und Sprengzubehör nicht oder nur unter bestimmten Voraussetzungen vertrieben, anderen überlassen, aufbewahrt oder verwendet werden dürfen; dabei kann auch bestimmt werden, dass pyrotechnische Gegenstände nur zu bestimmten Zeiten und an bestimmten Orten verwendet werden dürfen und dass die zuständige Behörde Ausnahmen hiervon zulassen oder zusätzliche Beschränkungen anordnen kann,
 
@@ -472,8 +647,7 @@ Der Hersteller und der Bevollmächtigte haben die folgenden Unterlagen zehn Jahr
 
 (4) Die zuständigen Bundesministerien können die nach Absatz 2 ermittelten Regeln und Erkenntnisse im Bundesanzeiger bekannt geben.
 
-## Abschnitt II: Umgang und Verkehr im gewerblichen Bereich;
-Einfuhr, Durchfuhr und Aufzeichnungspflicht
+## Abschnitt II: Umgang und Verkehr im gewerblichen Bereich; Einfuhr, Durchfuhr und Aufzeichnungspflicht
 
 ### § 7 — Erlaubnis
 
@@ -483,6 +657,8 @@ Einfuhr, Durchfuhr und Aufzeichnungspflicht
 
 2. den Verkehr mit explosionsgefährlichen Stoffen betreiben will
 
+bedarf der Erlaubnis.
+
 (2) Die Erlaubnis zur Herstellung, Bearbeitung, Verarbeitung oder zur Wiedergewinnung explosionsgefährlicher Stoffe schließt die Erlaubnis ein, explosionsgefährliche Stoffe, auf die sich die Erlaubnis bezieht, zu vertreiben und anderen zu überlassen. Die Erlaubnis zur Herstellung pyrotechnischer Gegenstände schließt die Erlaubnis ein, pyrotechnische Munition herzustellen.
 
 ### § 8 — Versagung der Erlaubnis
@@ -491,7 +667,15 @@ Einfuhr, Durchfuhr und Aufzeichnungspflicht
 
 1. Tatsachen die Annahme rechtfertigen, dass der Antragsteller oder eine der mit der Leitung des Betriebes, einer Zweigniederlassung oder einer unselbständigen Zweigstelle beauftragten Personen die erforderliche Zuverlässigkeit nicht besitzt,
 
-2. eine der in Nummer 1 bezeichneten Personena)die erforderliche Fachkunde nicht nachweist oderb)die erforderliche persönliche Eignung nicht besitzt oderc)das 21. Lebensjahr nicht vollendet hat.Nummer 2 ist auf Antragsteller und die mit der Leitung des Betriebes, einer Zweigniederlassung oder einer unselbständigen Zweigstelle beauftragten Personen, die den Umgang und den Verkehr mit explosionsgefährlichen Stoffen nicht selbst leiten, nicht anzuwenden. die erforderliche Fachkunde nicht nachweist oder die erforderliche persönliche Eignung nicht besitzt oder das 21. Lebensjahr nicht vollendet hat.
+2. eine der in Nummer 1 bezeichneten Personen
+
+a) die erforderliche Fachkunde nicht nachweist oder
+
+b) die erforderliche persönliche Eignung nicht besitzt oder
+
+c) das 21. Lebensjahr nicht vollendet hat.
+
+Nummer 2 ist auf Antragsteller und die mit der Leitung des Betriebes, einer Zweigniederlassung oder einer unselbständigen Zweigstelle beauftragten Personen, die den Umgang und den Verkehr mit explosionsgefährlichen Stoffen nicht selbst leiten, nicht anzuwenden.
 
 (2) Die Erlaubnis kann versagt werden, wenn
 
@@ -507,17 +691,57 @@ Einfuhr, Durchfuhr und Aufzeichnungspflicht
 
 (1) Die erforderliche Zuverlässigkeit besitzen Personen nicht,
 
-1. die rechtskräftig verurteilt worden sind a)wegen eines Verbrechens,b)wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr, oderc)zu einer Freiheitsstrafe oder Geldstrafe von mindestens 90 Tagessätzen wegen einer Straftat nach den §§ 80a, 83 Absatz 2, § 84 Absatz 1 bis 3, § 85 Absatz 1 Satz 1 und Absatz 2, § 87 Absatz 1, den §§ 87a, 88 Absatz 1, § 89 Absatz 1, § 89a Absatz 1 bis 3 und 8, § 89b Absatz 1, § 89c Absatz 1, 2 und 8, § 91 Absatz 1, § 95 Absatz 1, § 96 Absatz 2, § 97b, nach § 98 des Strafgesetzbuches, soweit nicht ein Fall des § 98 Absatz 2 des Strafgesetzbuches vorliegt, nach § 99 Absatz 1 des Strafgesetzbuches, soweit nicht ein Fall des § 99 Absatz 3 des Strafgesetzbuches vorliegt, nach § 100a Absatz 1 in Verbindung mit Absatz 4 des Strafgesetzbuches, nach den §§ 129, 129a Absatz 3 und 5 des Strafgesetzbuches, jeweils auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches,wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind, wegen eines Verbrechens, wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr, oder zu einer Freiheitsstrafe oder Geldstrafe von mindestens 90 Tagessätzen wegen einer Straftat nach den §§ 80a, 83 Absatz 2, § 84 Absatz 1 bis 3, § 85 Absatz 1 Satz 1 und Absatz 2, § 87 Absatz 1, den §§ 87a, 88 Absatz 1, § 89 Absatz 1, § 89a Absatz 1 bis 3 und 8, § 89b Absatz 1, § 89c Absatz 1, 2 und 8, § 91 Absatz 1, § 95 Absatz 1, § 96 Absatz 2, § 97b, nach § 98 des Strafgesetzbuches, soweit nicht ein Fall des § 98 Absatz 2 des Strafgesetzbuches vorliegt, nach § 99 Absatz 1 des Strafgesetzbuches, soweit nicht ein Fall des § 99 Absatz 3 des Strafgesetzbuches vorliegt, nach § 100a Absatz 1 in Verbindung mit Absatz 4 des Strafgesetzbuches, nach den §§ 129, 129a Absatz 3 und 5 des Strafgesetzbuches, jeweils auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches,
+1. die rechtskräftig verurteilt worden sind
 
-2. bei denen Tatsachen die Annahme rechtfertigen, dass sie a)explosionsgefährliche Stoffe im Sinne dieses Gesetzes missbräuchlich oder leichtfertig verwenden werden,b)mit explosionsgefährlichen Stoffen nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig aufbewahren werden,c)explosionsgefährliche Stoffe Personen überlassen werden, die zur Ausübung der tatsächlichen Gewalt über diese nicht berechtigt sind. explosionsgefährliche Stoffe im Sinne dieses Gesetzes missbräuchlich oder leichtfertig verwenden werden, mit explosionsgefährlichen Stoffen nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig aufbewahren werden, explosionsgefährliche Stoffe Personen überlassen werden, die zur Ausübung der tatsächlichen Gewalt über diese nicht berechtigt sind.
+a) wegen eines Verbrechens,
+
+b) wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe von mindestens einem Jahr, oder
+
+c) zu einer Freiheitsstrafe oder Geldstrafe von mindestens 90 Tagessätzen wegen einer Straftat nach den §§ 80a, 83 Absatz 2, § 84 Absatz 1 bis 3, § 85 Absatz 1 Satz 1 und Absatz 2, § 87 Absatz 1, den §§ 87a, 88 Absatz 1, § 89 Absatz 1, § 89a Absatz 1 bis 3 und 8, § 89b Absatz 1, § 89c Absatz 1, 2 und 8, § 91 Absatz 1, § 95 Absatz 1, § 96 Absatz 2, § 97b, nach § 98 des Strafgesetzbuches, soweit nicht ein Fall des § 98 Absatz 2 des Strafgesetzbuches vorliegt, nach § 99 Absatz 1 des Strafgesetzbuches, soweit nicht ein Fall des § 99 Absatz 3 des Strafgesetzbuches vorliegt, nach § 100a Absatz 1 in Verbindung mit Absatz 4 des Strafgesetzbuches, nach den §§ 129, 129a Absatz 3 und 5 des Strafgesetzbuches, jeweils auch in Verbindung mit § 129b Absatz 1 des Strafgesetzbuches,
+
+wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,
+
+2. bei denen Tatsachen die Annahme rechtfertigen, dass sie
+
+a) explosionsgefährliche Stoffe im Sinne dieses Gesetzes missbräuchlich oder leichtfertig verwenden werden,
+
+b) mit explosionsgefährlichen Stoffen nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig aufbewahren werden,
+
+c) explosionsgefährliche Stoffe Personen überlassen werden, die zur Ausübung der tatsächlichen Gewalt über diese nicht berechtigt sind.
 
 (2) Die erforderliche Zuverlässigkeit besitzen in der Regel Personen nicht,
 
-1. diea)wegen einer vorsätzlichen Straftat,b)wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit explosionsgefährlichen Stoffen, Waffen oder Munition oder wegen einer fahrlässigen gemeingefährlichen Straftat,c)wegen einer Straftat nach diesem Gesetz, dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder dem Bundesjagdgesetzzu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden sind oder bei denen die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind, wegen einer vorsätzlichen Straftat, wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit explosionsgefährlichen Stoffen, Waffen oder Munition oder wegen einer fahrlässigen gemeingefährlichen Straftat, wegen einer Straftat nach diesem Gesetz, dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder dem Bundesjagdgesetz
+1. die
 
-2. die Mitglieda)in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, oderb)in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes festgestellt hat,waren, wenn seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind, in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, oder in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes festgestellt hat,
+a) wegen einer vorsätzlichen Straftat,
 
-3. bei denen Tatsachen die Annahme rechtfertigen, dass sie in den letzten fünf Jahren a)Bestrebungen einzeln verfolgt haben, die aa)gegen die verfassungsmäßige Ordnung gerichtet sind,bb)gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind odercc)durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,b)Mitglied in einer Vereinigung waren, die solche Bestrebungen verfolgt oder verfolgt hat, oderc)eine solche Vereinigung unterstützt haben, Bestrebungen einzeln verfolgt haben, die aa)gegen die verfassungsmäßige Ordnung gerichtet sind,bb)gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind odercc)durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, gegen die verfassungsmäßige Ordnung gerichtet sind, gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind oder durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, Mitglied in einer Vereinigung waren, die solche Bestrebungen verfolgt oder verfolgt hat, oder eine solche Vereinigung unterstützt haben,
+b) wegen einer fahrlässigen Straftat im Zusammenhang mit dem Umgang mit explosionsgefährlichen Stoffen, Waffen oder Munition oder wegen einer fahrlässigen gemeingefährlichen Straftat,
+
+c) wegen einer Straftat nach diesem Gesetz, dem Waffengesetz, dem Gesetz über die Kontrolle von Kriegswaffen oder dem Bundesjagdgesetz
+
+zu einer Freiheitsstrafe, Jugendstrafe, Geldstrafe von mindestens 60 Tagessätzen oder mindestens zweimal zu einer geringeren Geldstrafe rechtskräftig verurteilt worden sind oder bei denen die Verhängung von Jugendstrafe ausgesetzt worden ist, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+
+2. die Mitglied
+
+a) in einem Verein, der nach dem Vereinsgesetz als Organisation unanfechtbar verboten wurde oder der einem unanfechtbaren Betätigungsverbot nach dem Vereinsgesetz unterliegt, oder
+
+b) in einer Partei, deren Verfassungswidrigkeit das Bundesverfassungsgericht nach § 46 des Bundesverfassungsgerichtsgesetzes festgestellt hat,
+
+waren, wenn seit der Beendigung der Mitgliedschaft zehn Jahre noch nicht verstrichen sind,
+
+3. bei denen Tatsachen die Annahme rechtfertigen, dass sie in den letzten fünf Jahren
+
+a) Bestrebungen einzeln verfolgt haben, die
+
+aa) gegen die verfassungsmäßige Ordnung gerichtet sind,
+
+bb) gegen den Gedanken der Völkerverständigung, insbesondere gegen das friedliche Zusammenleben der Völker, gerichtet sind oder
+
+cc) durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,
+
+b) Mitglied in einer Vereinigung waren, die solche Bestrebungen verfolgt oder verfolgt hat, oder
+
+c) eine solche Vereinigung unterstützt haben,
 
 4. die innerhalb der letzten fünf Jahre mehr als einmal wegen Gewalttätigkeit mit richterlicher Genehmigung in polizeilichem Präventivgewahrsam waren,
 
@@ -539,6 +763,8 @@ Einfuhr, Durchfuhr und Aufzeichnungspflicht
 
 5. bei Personen aus einem Staat, der nicht Mitgliedstaat der Europäischen Union ist, in der Regel auch die Auskunft der Ausländerbehörde.
 
+Ist die Person nicht Deutscher im Sinne des Artikels 116 des Grundgesetzes oder hat sie ihren Wohnsitz oder ständigen Aufenthalt außerhalb des Geltungsbereichs dieses Gesetzes, hat die Behörde der Person außerdem aufzugeben, eine Bescheinigung der zuständigen Justiz- oder Verwaltungsbehörde des Heimat-, Herkunfts-, Wohnsitz- oder Aufenthaltsstaates über bestimmte Tatsachen, die für die Beurteilung der Zuverlässigkeit erheblich sind, in beglaubigter Übersetzung vorzulegen. Die nach Satz 1 Nummer 2 erhobenen personenbezogenen Daten dürfen nur für den Zweck der sprengstoffrechtlichen Zuverlässigkeitsprüfung und der Prüfung der persönlichen Eignung verwendet werden. Erlangt die für die Auskunft nach Satz 1 Nummer 4 zuständige Verfassungsschutzbehörde im Nachhinein für die Beurteilung der Zuverlässigkeit bedeutsame Erkenntnisse, teilt sie dies der zuständigen Behörde unverzüglich mit (Nachbericht). Zu diesem Zweck speichert sie Name, Vorname, Geburtsdatum, Geburtsname, Geburtsort, Wohnort und Staatsangehörigkeit des Betroffenen sowie die Aktenfundstelle in den gemeinsamen Dateien nach § 6 des Bundesverfassungsschutzgesetzes. Lehnt die zuständige Behörde einen Antrag ab oder nimmt sie eine erteilte Erlaubnis zurück oder widerruft diese, so hat sie die zum Nachbericht verpflichtete Behörde hiervon unverzüglich in Kenntnis zu setzen. Diese hat die nach den Sätzen 4 und 5 gespeicherten Daten unverzüglich zu löschen.
+
 ### § 8b — Persönliche Eignung, Begutachtung
 
 (1) Die erforderliche persönliche Eignung besitzen Personen nicht, wenn Tatsachen die Annahme rechtfertigen, dass sie
@@ -548,6 +774,8 @@ Einfuhr, Durchfuhr und Aufzeichnungspflicht
 2. abhängig von Alkohol oder anderen berauschenden Mitteln, psychisch krank oder debil sind oder
 
 3. auf Grund in der Person liegender Umstände mit explosionsgefährlichen Stoffen nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig aufbewahren können oder dass die konkrete Gefahr einer Fremd- oder Selbstgefährdung besteht.
+
+Die persönliche Eignung schließt die körperliche Eignung ein. Der persönlichen Eignung können auch im Erziehungsregister eingetragene Entscheidungen oder Anordnungen nach § 60 Abs. 1 Nr. 1 bis 7 des Bundeszentralregistergesetzes entgegenstehen. Die zuständige Behörde soll die Stellungnahme der örtlichen Polizeidienststelle einholen.
 
 (2) Sind Tatsachen bekannt, die Bedenken gegen die persönliche Eignung nach Absatz 1 begründen, oder bestehen begründete Zweifel an von der betroffenen Person beigebrachten Bescheinigungen, so hat die zuständige Behörde der Person unter Darlegung der Gründe für die Zweifel oder der die Bedenken begründenden Tatsachen hinsichtlich ihrer persönlichen Eignung aufzugeben, dass sie sich innerhalb einer von ihr festgelegten Frist auf eigene Kosten einer amts- oder fachärztlichen oder fachpsychologischen Untersuchung zu unterziehen und ein Gutachten beizubringen hat. In der Anordnung ist die Person darauf hinzuweisen, dass die Behörde bei Verweigerung der Untersuchung oder nicht fristgerechter Vorlage des Gutachtens auf die Nichteignung schließen darf.
 
@@ -565,11 +793,15 @@ Einfuhr, Durchfuhr und Aufzeichnungspflicht
 
 2. wer eine Prüfung vor der zuständigen Behörde bestanden hat.
 
+Satz 1 Nr. 2 gilt nicht für den Nachweis der Fachkunde zur Ausführung von Sprengarbeiten und für den Umgang mit Explosivstoffen einschließlich Fundmunition im Rahmen der Kampfmittelbeseitigung.
+
 (2) Den Nachweis der Fachkunde hat ferner erbracht, wer
 
 1. eine mindestens dreijährige praktische Tätigkeit ausgeübt hat oder
 
 2. eine Ausbildung an einer Hochschule, einer Fachhochschule oder einer Technikerschule abgeschlossen und eine mindestens einjährige praktische Tätigkeit ausgeübt hat,
+
+sofern die Tätigkeit und die Ausbildung geeignet waren, die erforderliche Fachkunde zu vermitteln. Satz 1 gilt nicht für den Nachweis der Fachkunde zur Ausführung von Sprengarbeiten und für den Umgang mit Explosivstoffen einschließlich Fundmunition im Rahmen der Kampfmittelbeseitigung.
 
 (3) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung Vorschriften zu erlassen über
 
@@ -631,6 +863,8 @@ Der Inhaber einer Erlaubnis und der Inhaber eines Betriebes, der auf Grund einer
 
 ### § 15a — Verfahren der Genehmigung des Verbringens von Explosivstoffen
 
+(1) Der Antrag auf Genehmigung des Verbringens von Explosivstoffen nach § 15 Absatz 6 Satz 1 ist vom Empfänger der Explosivstoffe schriftlich oder elektronisch bei der nach § 15 Absatz 7 zuständigen Behörde zu stellen. Der Antrag hat die in Anlage I Nummer 1 aufgeführten Angaben zu enthalten. Für Anträge auf Genehmigung des grenzüberschreitenden Verbringens zwischen Mitgliedstaaten der Europäischen Union soll der Antragsteller das Muster des Anhangs der Entscheidung 2004/388/EG der Kommission vom 15. April 2004 über ein Begleitformular für die innergemeinschaftliche Verbringung von Explosivstoffen (ABl. L 120 vom 24.4.2004, S. 43), die durch den Beschluss 2010/347/EU (ABl. L 155 vom 22.6.2010, S. 54) geändert worden ist, verwenden.
+
 (2) Die nach § 15 Absatz 7 zuständige Behörde prüft, ob
 
 1. die an dem Verbringungsvorgang beteiligten und im Geltungsbereich des Gesetzes ansässigen Personen gemäß § 15 Absatz 1 zum Verbringen berechtigt sind und
@@ -640,6 +874,8 @@ Der Inhaber einer Erlaubnis und der Inhaber eines Betriebes, der auf Grund einer
 (3) Sind die Voraussetzungen des Absatzes 2 erfüllt, erteilt die nach § 15 Absatz 7 zuständige Behörde die Genehmigung zum Verbringen von Explosivstoffen und informiert alle zuständigen Behörden über die Genehmigung. Die Genehmigung kann befristet, inhaltlich beschränkt sowie mit Bedingungen und Auflagen verbunden werden, um den unrechtmäßigen Besitz oder die unrechtmäßige Verwendung der Explosivstoffe zu verhindern. Die Genehmigung enthält die in der Anlage I Nummer 2 aufgeführten Angaben.
 
 (4) Die nach § 15 Absatz 7 zuständige Behörde hat die Genehmigung zum grenzüberschreitenden Verbringen zwischen Mitgliedstaaten der Europäischen Union mit einem Formular zu erteilen, das der Entscheidung 2004/388/EG entspricht. Die zuständige Behörde hat ein Exemplar der Genehmigung für die Dauer von zehn Jahren, gerechnet ab dem Zeitpunkt der Beendigung des letzten von der Genehmigung erfassten Verbringensvorgangs, zu verwahren.
+
+Im Internet unter www.bam.de/sprengstoffgesetz.
 
 ### § 16 — Aufzeichnungspflicht
 
@@ -667,7 +903,11 @@ Der Inhaber einer Erlaubnis und der Inhaber eines Betriebes, der auf Grund einer
 
 2. auf Explosivstoffe die einen geringen Gefährlichkeitsgrad haben auf Grund von Merkmalen und Faktoren, wie etwa einer geringen detonierenden Wirkung und dem geringen Sicherheitsrisiko, das von ihnen wegen der geringen potentiellen Auswirkungen eines Missbrauchs ausgeht,
 
-3. Explosivstoffe, die unverpackt in Silo- oder Pumpfahrzeugen nach Maßgabe verkehrsrechtlicher Vorschriften befördert und geliefert werden und a)direkt in Sprengbohrlöcher geladen werden oderb)direkt in Silotanks oder Behältnisse und Einrichtungen für die Aufbewahrung oder den Transport in einer der Bergaufsicht unterliegenden Betriebsstätte des Verwenders entladen werden, und direkt in Sprengbohrlöcher geladen werden oder direkt in Silotanks oder Behältnisse und Einrichtungen für die Aufbewahrung oder den Transport in einer der Bergaufsicht unterliegenden Betriebsstätte des Verwenders entladen werden, und
+3. Explosivstoffe, die unverpackt in Silo- oder Pumpfahrzeugen nach Maßgabe verkehrsrechtlicher Vorschriften befördert und geliefert werden und
+
+a) direkt in Sprengbohrlöcher geladen werden oder
+
+b) direkt in Silotanks oder Behältnisse und Einrichtungen für die Aufbewahrung oder den Transport in einer der Bergaufsicht unterliegenden Betriebsstätte des Verwenders entladen werden, und
 
 4. Explosivstoffe, die am Sprengort hergestellt und danach sofort geladen werden.
 
@@ -704,6 +944,8 @@ Der Inhaber einer Erlaubnis und der Inhaber eines Betriebes, der auf Grund einer
 5. die Kennnummer der benannten Stelle, die in der Phase der Fertigungskontrolle tätig war,
 
 6. den Handelsnamen und Typ des Explosivstoffes oder des pyrotechnischen Gegenstandes.
+
+Ist die Kennzeichnung des Explosivstoffes oder des pyrotechnischen Gegenstandes nicht möglich, müssen die Angaben und Kennzeichnungen auf der kleinsten Verpackungseinheit oder in den dem Explosivstoff oder dem pyrotechnischen Gegenstand beigefügten Unterlagen gemacht werden. Die Angaben zu Nummer 3 müssen in deutscher Sprache in einer für Verwender und zuständige Behörde verständlichen Weise abgefasst sein. Das Nähere regelt eine Rechtsverordnung nach § 6 Absatz 1.
 
 (2) Der Hersteller muss dem Explosivstoff oder dem pyrotechnischen Gegenstand eine Gebrauchsanleitung mit Sicherheitsinformationen beifügen, die in deutscher Sprache in einer für Verwender und zuständige Behörde verständlichen Weise abgefasst ist. Abweichend von Satz 1 hat er bei pyrotechnischen Gegenständen für Kraftfahrzeuge professionellen Nutzern ein Sicherheitsdatenblatt in schriftlicher oder elektronischer Form in der von ihnen gewünschten Sprache zur Verfügung zu stellen, das gemäß Anhang II der Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission (ABl. L 396 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2016/1017 (ABl. L 166 vom 24.6.2016, S. 1) geändert worden ist, zu erstellen ist und die besonderen Erfordernisse dieser professionellen Nutzer berücksichtigt.
 
@@ -758,6 +1000,10 @@ Hat der Hersteller berechtigten Grund zu der Annahme, dass ein von ihm in Verkeh
 2. seinen eingetragenen Handelsnamen oder seine eingetragene Handelsmarke und
 
 3. die Postanschrift einer zentralen Anlaufstelle, an der er kontaktiert werden kann.
+
+Wenn dies nicht möglich ist, müssen die Angaben auf der kleinsten Verpackungseinheit oder in den dem Explosivstoff oder dem pyrotechnischen Gegenstand beigefügten Unterlagen gemacht werden. Die Angaben müssen in einer Sprache abgefasst sein, die von den Verwendern und den zuständigen Behörden leicht verstanden werden kann. § 16c Absatz 3 ist entsprechend anzuwenden.
+
+Abweichend von Satz 1 Nummer 1 ist die Kennzeichnung mit dem Namen des Einführers nicht erforderlich bei pyrotechnischen Gegenständen für Kraftfahrzeuge.
 
 (2) Der Einführer muss eine Abschrift der EU-Konformitätserklärung für die Dauer von zehn Jahren ab dem Inverkehrbringen eines Explosivstoffes oder eines pyrotechnischen Gegenstandes bereithalten. Er muss darüber hinaus gewährleisten, dass die zuständige Behörde auf Verlangen Einsicht in die technischen Unterlagen nehmen kann.
 
@@ -815,6 +1061,8 @@ Einführer oder Händler haben die Pflichten eines Herstellers, wenn sie
 
 2. den Explosivstoff oder den pyrotechnischen Gegenstand zurückzunehmen oder zurückzurufen.
 
+Unter den Voraussetzungen des Satzes 1 erheben die zuständigen Behörden von den nach Absatz 1 oder Absatz 3 verpflichteten Wirtschaftsakteuren die Kosten für diese Prüfungen sowie für damit in Zusammenhang stehende Besichtigungen des Explosivstoffes oder pyrotechnischen Gegenstandes.
+
 (5) Können der Hersteller oder der Einführer keine Lager- und Verträglichkeitsgruppenzuordnung vorlegen, finden die Absätze 3 und 4 entsprechende Anwendung.
 
 ### § 16l — Identifizierung und Angaben der Wirtschaftsakteure
@@ -837,6 +1085,8 @@ Einführer oder Händler haben die Pflichten eines Herstellers, wenn sie
 
 2. die wesentliche Änderung der Beschaffenheit oder des Betriebes solcher Lager.
 
+Die Genehmigung schließt andere das Lager betreffende behördliche Entscheidungen, insbesondere Entscheidungen auf Grund baurechtlicher Vorschriften ein. Für Lager, die nach § 4 des Bundes-Immissionsschutzgesetzes einer Genehmigung bedürfen oder die Bestandteil einer nach § 4 des Bundes-Immissionsschutzgesetzes genehmigungsbedürftigen Anlage sind, gilt die Genehmigung nach § 4 des Bundes-Immissionsschutzgesetzes als Genehmigung nach Satz 1.
+
 (2) Die Genehmigung ist zu versagen, wenn
 
 1. keine Vorsorge gegen Gefahren für Leben, Gesundheit und Sachgüter Beschäftigter oder Dritter, insbesondere durch die den allgemein anerkannten Regeln der Technik entsprechenden Maßnahmen getroffen sind,
@@ -851,8 +1101,6 @@ Einführer oder Händler haben die Pflichten eines Herstellers, wenn sie
 
 (6) Als wesentlich im Sinne des Absatzes 1 Nr. 2 ist eine Änderung anzusehen, die besorgen lässt, dass zusätzliche oder andere Gefahren für Leben, Gesundheit oder Sachgüter Beschäftigter oder Dritter herbeigeführt werden. Eine Änderung ist nicht als wesentlich anzusehen, wenn Teile der Anlage durch der Bauart nach gleiche oder ähnliche, jedoch sicherheitstechnisch mindestens gleichwertige Teile ausgewechselt werden oder die Anlage im Rahmen der erteilten Genehmigung instand gesetzt wird.
 
-> § 17 Abs. 1 Satz 1 Nr. 1 Kursivdruck zweites Komma: Der Wortlaut der Neufassung gem. Bek. v. 10.9.2002 I 3518 weicht von letzter konstitutiver Fassung ab
-
 ### § 18 — Ermächtigungen
 
 Durch Rechtsverordnung nach § 25 kann bestimmt werden,
@@ -865,8 +1113,7 @@ Durch Rechtsverordnung nach § 25 kann bestimmt werden,
 
 4. dass die Bauteile oder Systeme nur verwendet werden dürfen, wenn nach näherer Bestimmung nachgewiesen ist, dass die Bauteile oder Systeme der Zulassung entsprechen, insbesondere wenn dem Verwender eine Bescheinigung des Herstellers, des Einführers oder eines Sachverständigen vorliegt.
 
-## Abschnitt IV: Verantwortliche Personen und ihre
-Pflichten
+## Abschnitt IV: Verantwortliche Personen und ihre Pflichten
 
 ### § 19 — Verantwortliche Personen
 
@@ -878,7 +1125,13 @@ Pflichten
 
 3. Aufsichtspersonen, insbesondere Leiter einer Betriebsabteilung, Sprengberechtigte, Betriebsmeister, fachtechnisches Aufsichtspersonal in der Kampfmittelbeseitigung und Lagerverwalter sowie Personen, die zum Verbringen explosionsgefährlicher Stoffe, zu deren Überlassen an andere oder zum Empfang dieser Stoffe von anderen bestellt sind,
 
-4. in Betrieben, die der Bergaufsicht unterliegen, neben den in den Nummern 1 und 2 bezeichneten Personena)die zur Beaufsichtigung aller Personen, die explosionsgefährliche Stoffe in Empfang nehmen, überlassen, aufbewahren, verbringen oder verwenden, bestellten Personen,b)die zum Überlassen von explosionsgefährlichen Stoffen an andere oder zum Empfang dieser Stoffe von anderen bestellten Personen,c)die innerhalb der Betriebsstätte die tatsächliche Gewalt über explosionsgefährliche Stoffe bei der Empfangnahme, dem Überlassen, dem Transport, dem Aufbewahren und dem Verwenden ausübenden Personen. die zur Beaufsichtigung aller Personen, die explosionsgefährliche Stoffe in Empfang nehmen, überlassen, aufbewahren, verbringen oder verwenden, bestellten Personen, die zum Überlassen von explosionsgefährlichen Stoffen an andere oder zum Empfang dieser Stoffe von anderen bestellten Personen, die innerhalb der Betriebsstätte die tatsächliche Gewalt über explosionsgefährliche Stoffe bei der Empfangnahme, dem Überlassen, dem Transport, dem Aufbewahren und dem Verwenden ausübenden Personen.
+4. in Betrieben, die der Bergaufsicht unterliegen, neben den in den Nummern 1 und 2 bezeichneten Personen
+
+a) die zur Beaufsichtigung aller Personen, die explosionsgefährliche Stoffe in Empfang nehmen, überlassen, aufbewahren, verbringen oder verwenden, bestellten Personen,
+
+b) die zum Überlassen von explosionsgefährlichen Stoffen an andere oder zum Empfang dieser Stoffe von anderen bestellten Personen,
+
+c) die innerhalb der Betriebsstätte die tatsächliche Gewalt über explosionsgefährliche Stoffe bei der Empfangnahme, dem Überlassen, dem Transport, dem Aufbewahren und dem Verwenden ausübenden Personen.
 
 (2) Bei dem Umgang und dem Verkehr mit explosionsgefährlichen Stoffen außerhalb der Betriebsstätte ist ferner die Person verantwortlich, die die tatsächliche Gewalt über die explosionsgefährlichen Stoffe ausübt.
 
@@ -923,6 +1176,8 @@ Pflichten
 1. im Reisegewerbe, soweit eine Reisegewerbekarte erforderlich wäre oder die Voraussetzungen des § 55a Abs. 1 Nr. 1 oder 3 der Gewerbeordnung vorliegen,
 
 2. auf Veranstaltungen im Sinne des Titels IV der Gewerbeordnung mit Ausnahme der Entgegennahme von Bestellungen auf Messen und Ausstellungen.
+
+Satz 1 findet keine Anwendung auf den Vertrieb und das Überlassen von pyrotechnischen Gegenständen der Kategorie F1.
 
 (5) Die zuständige Behörde kann im Einzelfall Ausnahmen von dem Verbot des Absatzes 4 Satz 1 Nr. 1 mit Wirkung für den Geltungsbereich dieses Gesetzes und von dem Verbot des Absatzes 4 Satz 1 Nr. 2 für ihren Bezirk zulassen, soweit der Schutz von Leben oder Gesundheit Beschäftigter oder Dritter sowie sonstige öffentliche Interessen nicht entgegenstehen.
 
@@ -970,8 +1225,7 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsver
 
 (2) Die verantwortlichen Personen nach § 19 Abs. 1 Nr. 1 und 2 haben jeden Unfall, der bei dem Umgang oder bei dem Verkehr mit explosionsgefährlichen Stoffen eintritt, der zuständigen Behörde und dem Träger der gesetzlichen Unfallversicherung unverzüglich anzuzeigen. Die Anzeige entfällt, soweit ein Unfall bereits auf Grund anderer Rechtsvorschriften anzuzeigen ist.
 
-## Abschnitt V: Umgang und Verkehr im nicht
-gewerblichen Bereich
+## Abschnitt V: Umgang und Verkehr im nicht gewerblichen Bereich
 
 ### § 27 — Erlaubnis zum Erwerb und zum Umgang
 
@@ -980,6 +1234,8 @@ gewerblichen Bereich
 1. explosionsgefährliche Stoffe erwerben oder
 
 2. mit explosionsgefährlichen Stoffen umgehen will,
+
+bedarf der Erlaubnis.
 
 (1a) Eine Erlaubnis nach Absatz 1 zum Laden und Wiederladen von Patronenhülsen gilt auch als Erlaubnis zum Erwerb und Besitz der dabei hergestellten Munition nach § 10 Abs. 3 des Waffengesetzes in der jeweils geltenden Fassung.
 
@@ -992,6 +1248,8 @@ gewerblichen Bereich
 2. der Antragsteller ein Bedürfnis für die beabsichtigte Tätigkeit nicht nachweist,
 
 3. inhaltliche Beschränkungen oder Auflagen zum Schutze der in Absatz 2 Satz 2 bezeichneten Rechtsgüter nicht ausreichen.
+
+Satz 1 Nr. 2 gilt nicht für die Erlaubnis zum Erwerb und zur Verwendung pyrotechnischer Gegenstände. Für den Nachweis der Fachkunde gilt § 9 Abs. 1 und 2 entsprechend.
 
 (4) Die Erlaubnis kann versagt werden, wenn der Antragsteller
 
@@ -1011,9 +1269,19 @@ Für den Umgang und den Verkehr mit explosionsgefährlichen Stoffen in anderen a
 
 Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates für den Umgang und den Verkehr mit explosionsgefährlichen Stoffen in anderen als den in § 7 Abs. 1 bezeichneten Fällen
 
-1. zum Schutze von Leben, Gesundheit und Sachgütern des Verwenders oder Dritter zu bestimmen,a)dass die in der Rechtsverordnung nach § 9 Abs. 3 erlassenen Vorschriften anzuwenden oder an den Nachweis der Fachkunde besondere Anforderungen zu stellen sind,b)dass und in welcher Weise der Erlaubnisinhaber Aufzeichnungen über explosionsgefährliche Stoffe zu führen, aufzubewahren und der zuständigen Behörde vorzulegen hat, dass die in der Rechtsverordnung nach § 9 Abs. 3 erlassenen Vorschriften anzuwenden oder an den Nachweis der Fachkunde besondere Anforderungen zu stellen sind, dass und in welcher Weise der Erlaubnisinhaber Aufzeichnungen über explosionsgefährliche Stoffe zu führen, aufzubewahren und der zuständigen Behörde vorzulegen hat,
+1. zum Schutze von Leben, Gesundheit und Sachgütern des Verwenders oder Dritter zu bestimmen,
 
-2. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter sowie zum Schutze vor erheblichen Nachteilen oder erheblichen Belästigungen zu bestimmen,a)welche Maßnahmen zur Erfüllung der sich aus § 24 Abs. 1 ergebenden Pflichten zu treffen sind,b)nach welchen Sicherheitsvorschriften explosionsgefährliche Stoffe außerhalb eines Lagers aufbewahrt werden dürfen,c)dass bestimmte Anzeigen zu erstatten und ihnen bestimmte Unterlagen beizufügen sind, welche Maßnahmen zur Erfüllung der sich aus § 24 Abs. 1 ergebenden Pflichten zu treffen sind, nach welchen Sicherheitsvorschriften explosionsgefährliche Stoffe außerhalb eines Lagers aufbewahrt werden dürfen, dass bestimmte Anzeigen zu erstatten und ihnen bestimmte Unterlagen beizufügen sind,
+a) dass die in der Rechtsverordnung nach § 9 Abs. 3 erlassenen Vorschriften anzuwenden oder an den Nachweis der Fachkunde besondere Anforderungen zu stellen sind,
+
+b) dass und in welcher Weise der Erlaubnisinhaber Aufzeichnungen über explosionsgefährliche Stoffe zu führen, aufzubewahren und der zuständigen Behörde vorzulegen hat,
+
+2. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter sowie zum Schutze vor erheblichen Nachteilen oder erheblichen Belästigungen zu bestimmen,
+
+a) welche Maßnahmen zur Erfüllung der sich aus § 24 Abs. 1 ergebenden Pflichten zu treffen sind,
+
+b) nach welchen Sicherheitsvorschriften explosionsgefährliche Stoffe außerhalb eines Lagers aufbewahrt werden dürfen,
+
+c) dass bestimmte Anzeigen zu erstatten und ihnen bestimmte Unterlagen beizufügen sind,
 
 3. zum Schutze der in Nummer 1 bezeichneten Rechtsgüter zu bestimmen, welche Pflichten der Erlaubnisinhaber bei explosionsgefährlichen Stoffen zum Laden von Patronenhülsen oder zum Vorderladerschießen zu erfüllen hat.
 
@@ -1070,6 +1338,8 @@ Der Umgang und der Verkehr mit explosionsgefährlichen Stoffen unterliegen der �
 1. ein explosionsgefährlicher Stoff oder ein Sprengzubehör einen Mangel in seiner Beschaffenheit oder Funktionsweise aufweist, durch den beim Umgang eine Gefahr für Leben und Gesundheit, für Sachgüter oder für die Umwelt herbeigeführt werden kann, oder
 
 2. bei dem Wiedergewinnen, Aufbewahren, Verwenden, Vernichten oder Verbringen oder innerhalb der Betriebsstätte bei dem Transport, dem Überlassen oder der Empfangnahme eines explosionsgefährlichen Stoffes oder eines Sprengzubehörs ein Schadensereignis eingetreten ist und ein begründeter Verdacht besteht, dass dieses auf einen Mangel in der Beschaffenheit oder Funktionsweise des explosionsgefährlichen Stoffes oder des Sprengzubehörs zurückzuführen ist.
+
+Die Bundesanstalt für Materialforschung und -prüfung ist über die Maßnahmen nach Satz 1 und nach Absatz 2 unverzüglich zu unterrichten.
 
 (4) Besteht der begründete Verdacht, dass ein Explosivstoff oder ein pyrotechnischer Gegenstand entgegen § 5 Absatz 1 Nummer 2 gekennzeichnet und in den Verkehr gebracht oder anderen überlassen worden ist, sind die Absätze 2 und 3 entsprechend anzuwenden.
 
@@ -1195,11 +1465,27 @@ Der Umgang und der Verkehr mit explosionsgefährlichen Stoffen unterliegen der �
 
 (2) Ebenso wird bestraft, wer
 
-1. entgegen a)§ 15 Absatz 1 Satz 1 erster Halbsatz oderb)§ 28 Satz 1 in Verbindung mit § 15 Absatz 1 Satz 1 erster Halbsatzexplosionsgefährliche Stoffe einführt, durchführt oder verbringt oder durch einen anderen einführen, durchführen oder verbringen lässt, § 15 Absatz 1 Satz 1 erster Halbsatz oder § 28 Satz 1 in Verbindung mit § 15 Absatz 1 Satz 1 erster Halbsatz
+1. entgegen
+
+a) § 15 Absatz 1 Satz 1 erster Halbsatz oder
+
+b) § 28 Satz 1 in Verbindung mit § 15 Absatz 1 Satz 1 erster Halbsatz
+
+explosionsgefährliche Stoffe einführt, durchführt oder verbringt oder durch einen anderen einführen, durchführen oder verbringen lässt,
 
 2. ohne Genehmigung nach § 17 Absatz 1 Satz 1, auch in Verbindung mit § 28 Satz 1, ein Lager betreibt,
 
-3. explosionsgefährliche Stoffea)entgegen § 22 Absatz 1 Satz 2, auch in Verbindung mit § 28 Satz 1, an Personen vertreibt oder Personen überlässt, die mit diesen Stoffen nicht umgehen oder den Verkehr mit diesen Stoffen nicht betreiben dürfen,b)entgegen § 22 Abs. 1 Satz 3 innerhalb einer Betriebsstätte einer Person, die nicht unter Aufsicht oder nach Weisung einer verantwortlichen Person handelt oder noch nicht 16 Jahre alt ist, oder einer Person unter 18 Jahren ohne Vorliegen der dort bezeichneten Voraussetzungen überlässt,c)entgegen § 22 Absatz 2, auch in Verbindung mit § 28 Satz 1, einer anderen als dort bezeichneten Person oder Stelle überlässt,d)entgegen § 22 Absatz 3, auch in Verbindung mit § 28 Satz 1, einer Person unter 18 Jahren überlässt odere)entgegen § 22 Abs. 4 Satz 1 vertreibt oder anderen überlässt. entgegen § 22 Absatz 1 Satz 2, auch in Verbindung mit § 28 Satz 1, an Personen vertreibt oder Personen überlässt, die mit diesen Stoffen nicht umgehen oder den Verkehr mit diesen Stoffen nicht betreiben dürfen, entgegen § 22 Abs. 1 Satz 3 innerhalb einer Betriebsstätte einer Person, die nicht unter Aufsicht oder nach Weisung einer verantwortlichen Person handelt oder noch nicht 16 Jahre alt ist, oder einer Person unter 18 Jahren ohne Vorliegen der dort bezeichneten Voraussetzungen überlässt, entgegen § 22 Absatz 2, auch in Verbindung mit § 28 Satz 1, einer anderen als dort bezeichneten Person oder Stelle überlässt, entgegen § 22 Absatz 3, auch in Verbindung mit § 28 Satz 1, einer Person unter 18 Jahren überlässt oder entgegen § 22 Abs. 4 Satz 1 vertreibt oder anderen überlässt.
+3. explosionsgefährliche Stoffe
+
+a) entgegen § 22 Absatz 1 Satz 2, auch in Verbindung mit § 28 Satz 1, an Personen vertreibt oder Personen überlässt, die mit diesen Stoffen nicht umgehen oder den Verkehr mit diesen Stoffen nicht betreiben dürfen,
+
+b) entgegen § 22 Abs. 1 Satz 3 innerhalb einer Betriebsstätte einer Person, die nicht unter Aufsicht oder nach Weisung einer verantwortlichen Person handelt oder noch nicht 16 Jahre alt ist, oder einer Person unter 18 Jahren ohne Vorliegen der dort bezeichneten Voraussetzungen überlässt,
+
+c) entgegen § 22 Absatz 2, auch in Verbindung mit § 28 Satz 1, einer anderen als dort bezeichneten Person oder Stelle überlässt,
+
+d) entgegen § 22 Absatz 3, auch in Verbindung mit § 28 Satz 1, einer Person unter 18 Jahren überlässt oder
+
+e) entgegen § 22 Abs. 4 Satz 1 vertreibt oder anderen überlässt.
 
 (3) Wer wissentlich durch eine der in den Absätzen 1 oder 2 bezeichneten Handlungen Leib oder Leben eines anderen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 
@@ -1233,7 +1519,13 @@ Der Umgang und der Verkehr mit explosionsgefährlichen Stoffen unterliegen der �
 
 2a. entgegen § 5f Absatz 2 Satz 1 Sprengzubehör verwendet,
 
-3. einer vollziehbaren Auflage oder Anordnung nach a)§ 5f Absatz 4 Satz 1 oder 2 oderb)§ 5f Absatz 4 Satz 3, § 10, § 17 Absatz 3, § 32 Absatz 1, 2, 3, 4 oder 5 Satz 1 oder § 33b Absatz 2 Satz 2, auch in Verbindung mit § 33b Absatz 4,zuwiderhandelt, § 5f Absatz 4 Satz 1 oder 2 oder § 5f Absatz 4 Satz 3, § 10, § 17 Absatz 3, § 32 Absatz 1, 2, 3, 4 oder 5 Satz 1 oder § 33b Absatz 2 Satz 2, auch in Verbindung mit § 33b Absatz 4,
+3. einer vollziehbaren Auflage oder Anordnung nach
+
+a) § 5f Absatz 4 Satz 1 oder 2 oder
+
+b) § 5f Absatz 4 Satz 3, § 10, § 17 Absatz 3, § 32 Absatz 1, 2, 3, 4 oder 5 Satz 1 oder § 33b Absatz 2 Satz 2, auch in Verbindung mit § 33b Absatz 4,
+
+zuwiderhandelt,
 
 3a. (weggefallen)
 
@@ -1241,7 +1533,13 @@ Der Umgang und der Verkehr mit explosionsgefährlichen Stoffen unterliegen der �
 
 4. eine Anzeige nach § 12 Abs. 1 Satz 3, § 14, § 21 Abs. 4 Satz 1 oder 2, § 26 Abs. 1 oder Abs. 2 Satz 1 oder § 35 Abs. 1 Satz 1 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-4a. entgegen a)§ 15 Absatz 1 Satz 1 zweiter Halbsatz, auch in Verbindung mit § 28 Satz 1, oderb)§ 15 Absatz 1 Satz 2 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 25 Nummer 5einen Nachweis nicht oder nicht rechtzeitig erbringt, § 15 Absatz 1 Satz 1 zweiter Halbsatz, auch in Verbindung mit § 28 Satz 1, oder § 15 Absatz 1 Satz 2 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 25 Nummer 5
+4a. entgegen
+
+a) § 15 Absatz 1 Satz 1 zweiter Halbsatz, auch in Verbindung mit § 28 Satz 1, oder
+
+b) § 15 Absatz 1 Satz 2 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 25 Nummer 5
+
+einen Nachweis nicht oder nicht rechtzeitig erbringt,
 
 5. entgegen § 15 Abs. 3 Satz 1 explosionsgefährliche Stoffe bei den zuständigen Behörden nicht anmeldet oder auf Verlangen nicht vorführt,
 
@@ -1261,7 +1559,7 @@ Der Umgang und der Verkehr mit explosionsgefährlichen Stoffen unterliegen der �
 
 12. gegen die Vorschrift des § 23 über das Mitführen von Urkunden verstößt,
 
-12a. entgegen § 24 Abs. 1 Satz 2 eine Anleitung oder den Stand der Technik nicht oder nicht richtet anwendet,
+12a. entgegen § 24 Abs. 1 Satz 2 eine Anleitung oder den Stand der Technik nicht oder nicht richtig anwendet,
 
 13. (weggefallen)
 
@@ -1291,8 +1589,9 @@ Ist eine Straftat nach § 40 oder § 42 oder eine Ordnungswidrigkeit nach § 41 
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
 
-## Abschnitt IX: Bundesanstalt für Materialforschung
-und -prüfung
+eingezogen werden. § 74a des Strafgesetzbuchs und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
+
+## Abschnitt IX: Bundesanstalt für Materialforschung und -prüfung
 
 ### § 44 — Rechtsstellung der Bundesanstalt
 
@@ -1332,6 +1631,8 @@ Erlaubnisse und Befähigungsscheine, die nach dem Sprengstoffgesetz vom 25. Augu
 
 2. pyrotechnische Gegenstände der Kategorie 4, für die vor dem 4. Juli 2013 eine Lagergruppenzuordnung vorgenommen oder bis zum 4. Juli 2013 bei der Bundesanstalt beantragt wurde
 
+und für die die Durchführung des Qualitätssicherungsverfahrens nach § 20 Absatz 4 der Ersten Verordnung zum Sprengstoffgesetz in der bis zum 1. Oktober 2009 geltenden Fassung nachgewiesen ist.
+
 (4) Abweichend von Absatz 2 behalten Zulassungen
 
 1. von pyrotechnischen Gegenständen für Kraftfahrzeuge ihre Gültigkeit bis zu ihrem Auslaufen,
@@ -1370,7 +1671,7 @@ Lager für explosionsgefährliche Stoffe, die bei Inkrafttreten dieses Gesetzes 
 
 ### § 51 — Nicht mehr anwendbare Vorschriften
 
-(1) Soweit sie nicht bereits auf Grund des § 39 des Sprengstoffgesetzes vom 25. August 1969 außer Kraft getreten sind, treten außer Kraft
+(1) Soweit sie nicht bereits auf Grund des § 39 des Sprengstoffgesetzes vom 25. August 1969 außer Kraft getreten sind, treten außer Kraft 1. ... 2. ... 3. ...
 
 4. sonstige landesrechtliche Vorschriften, deren Gegenstände in diesem Gesetz geregelt sind oder die ihm widersprechen.
 
@@ -1384,7 +1685,9 @@ Lager für explosionsgefährliche Stoffe, die bei Inkrafttreten dieses Gesetzes 
 
 -
 
-### Anlage I — (zu § 15a Absatz 1 und 3)
+### Anlage I — (zu § 15a Absatz 1 und 3) Erforderliche Angaben im Antrag auf Genehmigung des Verbringens von Explosivstoffen nach § 15a Absatz 1 und Angaben in der Genehmigung des Verbringens von Explosivstoffen nach § 15a Absatz 3
+
+(Fundstelle: BGBl I 2017, 1604)
 
 1. Angaben im Antrag auf Genehmigung des Verbringens von Explosivstoffen:
 
@@ -1422,12 +1725,124 @@ Lager für explosionsgefährliche Stoffe, die bei Inkrafttreten dieses Gesetzes 
 
 ### Anlage II
 
+(Fundstelle des Originaltextes: BGBl. I 2002, 3535)
+
+| Stoffgruppe A |  |  |
+| --- | --- | --- |
+| Lfd. Nr. | Stoff | Formel |
+| 1 | 1,4; 3,6-Dianhydro-D-glucit-2,5-dinitrat (Isosorbid-2,5-dinitrat ISDN) | C₆H₈N₂O₈ |
+| 2 | N,N'-Dinitroso-N,N' dimethyloxamid | C₄H₆N₄O₄ |
+| 3 | Erythrittetranitrat | C₄H₆N₄O₁₂ |
+| 4 | Glycerintrinitrat (Nitroglycerin) | C₃H₅N₃O₉ |
+| 5 | Hexanitrodiphenylamin (Hexyl) | C₁₂H₅N₇O₁₂ |
+| 6 | Pentaerythrittetranitrat (Nitropenta, PETN, Pentrit) | C₅H₈N₄O₁₂ |
+| 7 | Trinitrophenol (Pikrinsäure) | C₆H₃N₃0₇ |
+| Stoffgruppe B |  |  |
+| Lfd. Nr. | Stoff | Formel |
+| 1 | Benzol-1,3-disulfohydrazid | C₆H₁₀N₄O₄S₂ |
+| 2 | tert. Butylperoxypivalat | C₉H₁₈O₃ |
+| 3 | Dibenzoylperoxid | C₁₄H₁₀O₄ |
+| 4 | Di-(2,4-dichlorbenzoyl)- peroxid | C₁₄H₆Cl₄O₄ |
+| 5 | Diisopropylperoxydicarbonat | C₈H₁₄O₆ |
+| 6 | 1,3-Dimethyl-5-tert. butyl-2,4,6-trinitrobenzol | C₁₂H₁₅N₃O₆ |
+| 7 | Disuccinoylmonoperoxid | C₈H₁₀O₈ |
+| 8 | 1-Hydroxy-1'-hydroperoxydicyclohexylperoxid (Cyclohexanonperoxid) | C₁₂H₂₀O₅ |
+| Stoffgruppe C |  |  |
+| Lfd. Nr. | Stoff | Formel |
+| 1 | Azodiisobutyronitril | C₈H₁₂N₄ |
+| 2 | n-Butyl-4,4-di-(tert.butylperoxy)-valerat | C₁₇H₃₄O₆ |
+| 3 | tert. Butylperoxy-(2-ethyl) hexanoat | C₁₂H₂₄O₃ |
+| 4 | tert. Butylperoxybenzoat | C₁₁H₁₄O₃ |
+| 5 | 2-Diazo-1-naphthol- 4-sulfochlorid | C₁₀H₅ClN₂O₃S |
+| 6 | Dinitroanthrachinon | C₁₄H₆N₂O₆ |
+| 7 | 1,4-Dinitrosobenzol | C₆H₅N₂O₂ |
+| 8 | 5-Nitrobenztriazol | C₆H₅N₄O₂ |
+| 9 | Tetrazol-1-essigsäure | C₃H₄N₄O₂ |
+
 ### Anlage III — (zu § 3 Absatz 1 Nummer 2 Buchstabe b)
 
-1. Liste der Explosivstoffe nach § 3 Absatz 1 Nummer 2 Buchstabe b, die zu empfindlich für den Transport sind und daher nicht von Artikel 2 Nummer 1 der Richtlinie 2014/28/EU erfasst werden Acetonperoxide (zum Beispiel cyclisches Acetontriperoxid C9H18O6) Bleiazid, trocken oder mit weniger als 20 Masse-% Wasser oder einer Alkohol-Wasser-Mischung Bleistyphnat (Bleitrinitroresorcinat), trocken oder mit weniger als 20 Masse-% Wasser oder einer Alkohol-Wasser-Mischung Cyclotetramethylentetranitramin (HMX), (Oktogen), trocken oder mit weniger als 15 Masse-% Wasser Cyclotrimethylentrinitramin (Cyclonit), (Hexogen), (RDX), trocken oder mit weniger als 15 Masse-% Wasser Cyclotrimethylentrinitramin (Cyclonit), (Hexogen), (RDX), in Mischung mit Cyclotetramethylentetranitramin (HMX), (Oktogen), trocken oder mit weniger als 15 Masse-% Wasser, oder Cyclotrimethylent-rinitramin (Cyclonit), (Hexogen), (RDX), in Mischung mit Cyclotetramethylentetranitramin (HMX), (Oktogen), nicht desensibilisiert oder mit weniger als 10 Masse-% Phlegmatisierungsmittel desensibilisiert Diazodinitrophenol, trocken oder mit weniger als 40 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung Diethylenglykoldinitrat, nicht desensibilisiert oder mit weniger als 25 Masse-% wasserunlöslichem Phlegmatisierungsmittel desensibilisiert Diethylenglykoldinitrat, desensibilisiert mit wasserlöslichem Phlegmatisierungsmittel Guanyl-Nitrosaminoguanyliden-Hydrazin, trocken oder mit weniger als 30 Masse-% Wasser Guanyl-Nitrosaminoguanyltetrazen (Tetrazen), trocken oder mit weniger als 30 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung Hexamethylentriperoxiddiamin (C6H12N2O6 – Nr. 41 der Liste nach § 2 Absatz 6 Satz 1) Mannithexanitrat (Nitromannit), trocken oder mit weniger als 40 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung Nitroglyzerin, nicht desensibilisiert oder mit weniger als 40 Masse-% wasserunlöslichem Phlegmatisierungsmittel desensibilisiert Nitroglyzerin, mit wasserlöslichem Phlegmatisierungsmittel desensibilisiert Pentaerythrittetranitrat (PETN), trocken oder mit weniger als 25 Masse-% Wasser Pentaerythrittetranitrat (PETN), nicht desensibilisiert oder mit weniger als 15 Masse-% Phlegmatisierungsmittel desensibilisiert Pentaerythrittetranitrat (PETN), mit weniger als 7 Masse-% Wachs Pulverrohmasse, trocken oder mit weniger als 25 Masse-% Wasser Pulverrohmasse, trocken oder mit weniger als 17 Masse-% Alkohol Quecksilberfulminat, trocken oder mit weniger als 20 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung.
+(Fundstelle: BGBl I 2017, 1604 bis 1605)
 
-2. Explosivstoffe und Gegenstände nach § 3 Absatz 1 Nummer 2 Buchstabe b mit ausschließlich militärischer Verwendung, für die das Sprengstoffgesetz bei Tätigkeiten nach § 1b Absatz 1 Nummer 3 Anwendung findetStoff oder GegenstandUN-Nr.Detonatoren für Munition0073, 0364, 0365, 0366Füllsprengkörper0060Gefechtsköpfe, Rakete mit Sprengladung0286, 0287, 0369Gefechtsköpfe, Rakete mit Zerleger- oder Ausstoßladung0370, 0371Gefechtsköpfe, Torpedo mit Sprengladung0221Geschosse, inert, mit Leuchtspurmitteln0345Geschosse, mit Sprengladung0167, 0168, 0169, 0324, 0344Geschosse, mit Zerleger oder Ausstoßladung0346, 0347, 0426, 0427Raketentriebwerke mit Hypergolen, mit oder ohne Ausstoßladung, Treibladungen für Geschütze0250, 0322, 0242, 0279, 0414Treibladungshülsen, verbrennlich, leer, ohne Treibladungsanzünder0446, 0447Zünder, sprengkräftig0106, 0107, 0257, 0367Zünder, sprengkräftig, mit Sicherungsvorrichtungen0408, 0409, 0410sonstige sprengkräftige Kriegswaffen nach der Anlage (Kriegswaffenliste) zum Gesetz über die Kontrolle von Kriegswaffen in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), das zuletzt durch Artikel 30 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung
+1. Liste der Explosivstoffe nach § 3 Absatz 1 Nummer 2 Buchstabe b, die zu empfindlich für den Transport sind und daher nicht von Artikel 2 Nummer 1 der Richtlinie 2014/28/EU erfasst werden
+
+Acetonperoxide (zum Beispiel cyclisches Acetontriperoxid C9H18O6)
+
+Bleiazid, trocken oder mit weniger als 20 Masse-% Wasser oder einer Alkohol-Wasser-Mischung
+
+Bleistyphnat (Bleitrinitroresorcinat), trocken oder mit weniger als 20 Masse-% Wasser oder einer Alkohol-Wasser-Mischung
+
+Cyclotetramethylentetranitramin (HMX), (Oktogen), trocken oder mit weniger als 15 Masse-% Wasser
+
+Cyclotrimethylentrinitramin (Cyclonit), (Hexogen), (RDX), trocken oder mit weniger als 15 Masse-% Wasser
+
+Cyclotrimethylentrinitramin (Cyclonit), (Hexogen), (RDX), in Mischung mit Cyclotetramethylentetranitramin (HMX), (Oktogen), trocken oder mit weniger als 15 Masse-% Wasser, oder Cyclotrimethylent-rinitramin (Cyclonit), (Hexogen), (RDX), in Mischung mit Cyclotetramethylentetranitramin (HMX), (Oktogen), nicht desensibilisiert oder mit weniger als 10 Masse-% Phlegmatisierungsmittel desensibilisiert
+
+Diazodinitrophenol, trocken oder mit weniger als 40 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung
+
+Diethylenglykoldinitrat, nicht desensibilisiert oder mit weniger als 25 Masse-% wasserunlöslichem Phlegmatisierungsmittel desensibilisiert
+
+Diethylenglykoldinitrat, desensibilisiert mit wasserlöslichem Phlegmatisierungsmittel
+
+Guanyl-Nitrosaminoguanyliden-Hydrazin, trocken oder mit weniger als 30 Masse-% Wasser
+
+Guanyl-Nitrosaminoguanyltetrazen (Tetrazen), trocken oder mit weniger als 30 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung
+
+Hexamethylentriperoxiddiamin (C6H12N2O6 – Nr. 41 der Liste nach § 2 Absatz 6 Satz 1)
+
+Mannithexanitrat (Nitromannit), trocken oder mit weniger als 40 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung
+
+Nitroglyzerin, nicht desensibilisiert oder mit weniger als 40 Masse-% wasserunlöslichem Phlegmatisierungsmittel desensibilisiert
+
+Nitroglyzerin, mit wasserlöslichem Phlegmatisierungsmittel desensibilisiert
+
+Pentaerythrittetranitrat (PETN), trocken oder mit weniger als 25 Masse-% Wasser
+
+Pentaerythrittetranitrat (PETN), nicht desensibilisiert oder mit weniger als 15 Masse-% Phlegmatisierungsmittel desensibilisiert
+
+Pentaerythrittetranitrat (PETN), mit weniger als 7 Masse-% Wachs
+
+Pulverrohmasse, trocken oder mit weniger als 25 Masse-% Wasser
+
+Pulverrohmasse, trocken oder mit weniger als 17 Masse-% Alkohol
+
+Quecksilberfulminat, trocken oder mit weniger als 20 Masse-% Wasser oder mit einer Alkohol-Wasser-Mischung.
+
+2. Explosivstoffe und Gegenstände nach § 3 Absatz 1 Nummer 2 Buchstabe b mit ausschließlich militärischer Verwendung, für die das Sprengstoffgesetz bei Tätigkeiten nach § 1b Absatz 1 Nummer 3 Anwendung findet
+
+| Stoff oder Gegenstand | UN-Nr. |
+| --- | --- |
+| Detonatoren für Munition | 0073, 0364, 0365, 0366 |
+| Füllsprengkörper | 0060 |
+| Gefechtsköpfe, Rakete mit Sprengladung | 0286, 0287, 0369 |
+| Gefechtsköpfe, Rakete mit Zerleger- oder Ausstoßladung | 0370, 0371 |
+| Gefechtsköpfe, Torpedo mit Sprengladung | 0221 |
+| Geschosse, inert, mit Leuchtspurmitteln | 0345 |
+| Geschosse, mit Sprengladung | 0167, 0168, 0169, 0324, 0344 |
+| Geschosse, mit Zerleger oder Ausstoßladung | 0346, 0347, 0426, 0427 |
+| Raketentriebwerke mit Hypergolen, mit oder ohne Ausstoßladung, Treibladungen für Geschütze | 0250, 0322, 0242, 0279, 0414 |
+| Treibladungshülsen, verbrennlich, leer, ohne Treibladungsanzünder | 0446, 0447 |
+| Zünder, sprengkräftig | 0106, 0107, 0257, 0367 |
+| Zünder, sprengkräftig, mit Sicherungsvorrichtungen | 0408, 0409, 0410 |
+| sonstige sprengkräftige Kriegswaffen nach der Anlage (Kriegswaffenliste) zum Gesetz über die Kontrolle von Kriegswaffen in der Fassung der Bekanntmachung vom 22. November 1990 (BGBl. I S. 2506), das zuletzt durch Artikel 30 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, in der jeweils geltenden Fassung |  |
+
+Zur Zeit Kriegswaffenliste Nummern 37 und 40 bis 60.
 
 ### Anlage IV — Gegenstände, die durch Entscheidung einer benannten Stelle den Explosivstoffen zugeordnet werden können (§ 3 Abs. 1 Satz 2, Anhang II der Richtlinie 2004/57/EG)
 
+( Fundstelle: BGBl. I 2005, 1635 )
+
 Soweit nachfolgend Gegenständen UN-Nummern zugeordnet sind, ist maßgeblich die 8. revidierte Fassung der "Empfehlungen der Vereinten Nationen über die Beförderung gefährlicher Güter" (UN-Dokument ST/SG/AC. 10/1/Rev. 8 - United Nations Recommendations on the Transport of Dangerous Goods, Eighth Revised Edition). Die Angabe der UN-Nummer dient der Zuordnung der Gegenstände. Sie bezieht sich auf den verpackten Gegenstand. Soweit unter einzelnen UN-Nummern Gegenstände mit unterschiedlicher Zweckbestimmung enthalten sind, ist diese maßgeblich für die Zuordnung.
+
+| Gegenstand | UN-Nr. |
+| --- | --- |
+| Anzünder | 0121, |
+| 0314, |  |
+| 0315, |  |
+| 0325, |  |
+| 0454 |  |
+| Anzünder, Anzündschnur | 0131 |
+| Gegenstände mit Explosivstoff, n. a. g. | 0349, |
+| 0353 |  |
+| Zünder, nicht sprengkräftig | 0316, |
+| 0317, |  |
+| 0368 |  |

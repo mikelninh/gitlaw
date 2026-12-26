@@ -50,7 +50,7 @@ Die dem Sondervermögen mit dem Zweiten Nachtragshaushaltsgesetz 2021 vom 18. Fe
 
 1. die Einnahmen aus der Versteigerung von Berechtigungen zur Emission von Treibhausgasen nach Maßgabe der im Treibhausgas-Emissionshandelsgesetz für die Versteigerung geltenden Regeln, soweit diese Einnahmen nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
 
-2. die Einnahmen aus einem nationalen Emissionshandelssystem zur CO2-Bepreisung, soweit diese nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
+2. die Einnahmen aus einem nationalen Emissionshandelssystem zur CO₂-Bepreisung, soweit diese nicht zur Finanzierung der Deutschen Emissionshandelsstelle benötigt werden,
 
 3. Einnahmen aus der Auszahlung der bei der Kreditanstalt für Wiederaufbau treuhänderisch verwalteten Mittel für etwaige Ausfälle im Zusammenhang mit Förderprogrammen, die aus Mitteln des Sondervermögens finanziert werden,
 

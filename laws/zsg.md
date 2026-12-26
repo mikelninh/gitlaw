@@ -48,7 +48,11 @@
 
 1. die Unterstützung der fachlich zuständigen obersten Bundesbehörden bei einer einheitlichen Zivilverteidigungsplanung,
 
-2. a)die Unterweisung des mit Fragen der zivilen Verteidigung befassten Personals sowie die Ausbildung von Führungskräften und Ausbildern des Katastrophenschutzes im Rahmen ihrer Zivilschutzaufgaben, b)die Entwicklung von Ausbildungsinhalten des Zivilschutzes, einschließlich des Selbstschutzes, c)die Unterstützung der Gemeinden und Gemeindeverbände bei der Erfüllung der Aufgaben nach § 5 Abs. 1 dieses Gesetzes, die Unterweisung des mit Fragen der zivilen Verteidigung befassten Personals sowie die Ausbildung von Führungskräften und Ausbildern des Katastrophenschutzes im Rahmen ihrer Zivilschutzaufgaben, die Entwicklung von Ausbildungsinhalten des Zivilschutzes, einschließlich des Selbstschutzes, die Unterstützung der Gemeinden und Gemeindeverbände bei der Erfüllung der Aufgaben nach § 5 Abs. 1 dieses Gesetzes,
+2. a) die Unterweisung des mit Fragen der zivilen Verteidigung befassten Personals sowie die Ausbildung von Führungskräften und Ausbildern des Katastrophenschutzes im Rahmen ihrer Zivilschutzaufgaben,
+
+b) die Entwicklung von Ausbildungsinhalten des Zivilschutzes, einschließlich des Selbstschutzes,
+
+c) die Unterstützung der Gemeinden und Gemeindeverbände bei der Erfüllung der Aufgaben nach § 5 Abs. 1 dieses Gesetzes,
 
 3. die Mitwirkung bei der Warnung der Bevölkerung,
 
@@ -206,6 +210,8 @@ Der Bund unterstützt das Ehrenamt als Grundlage des Zivil- und Katastrophenschu
 
 2. die Veterinärämter Pläne für die Tierseuchenbekämpfung
 
+aufstellen und fortschreiben.
+
 ### § 22 — Erweiterung der Einsatzbereitschaft
 
 (1) Nach Freigabe durch die Bundesregierung können die nach Landesrecht zuständigen Behörden anordnen, daß
@@ -282,6 +288,8 @@ Die Maßnahmen zum Schutz von Kulturgut richten sich nach dem Gesetz zu der Konv
 
 3. die Gewährleistung der jederzeitigen Einsatzbereitschaft der Analytischen Task Forces zur Unterstützung der örtlichen Einsatzleitung mit Spezialtechnik bei komplexen ABC-Lagen.
 
+Die Kosten der Wartung und Instandsetzung der ergänzenden Ausstattung werden gegen Nachweis erstattet. Im Verhältnis zwischen den für den Katastrophenschutz zuständigen Behörden und den privaten Organisationen richtet sich der Nachweis der Ausgaben und die Belegpflicht nach den Bestimmungen der Bundeshaushaltsordnung und den dazu erlassenen Verwaltungsvorschriften über das Nachweisverfahren bei Zuwendungen.
+
 (4) Die Kosten, die dem Bund durch Verwendung von ihm finanzierter Ausstattung und Anlagen des Zivilschutzes bei Katastrophen und Unglücksfällen entstehen, sind ihm von dem Aufgabenträger zu erstatten, es sei denn, der Einsatz dient gleichzeitig überwiegend zivilschutzbezogenen Ausbildungszwecken.
 
 (5) Kosten, die für Maßnahmen nach § 22 Abs. 1 anfallen, sind dem Pflichtigen zu ersetzen.
@@ -299,6 +307,8 @@ Die Maßnahmen zum Schutz von Kulturgut richten sich nach dem Gesetz zu der Konv
 2. einer Vorschrift des § 27 Abs. 2 über die Mitwirkung oder
 
 3. einer vollziehbaren Anordnung nach § 28 Abs. 1 Satz 1
+
+zuwiderhandelt.
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 mit einer Geldbuße bis zu zehntausend Euro, in den Fällen des Absatzes 2 mit einer Geldbuße bis zu tausend Euro geahndet werden.
 

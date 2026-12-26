@@ -10,8 +10,7 @@
 
 Auf Grund des § 29b Abs. 2 und des § 44a Abs. 1 Satz 2, Abs. 5 des Bundesgesetzes zur Regelung der rückerstattungsrechtlichen Geldverbindlichkeiten des Deutschen Reichs und gleichgestellter Rechtsträger (Bundesrückerstattungsgesetz - BRüG) vom 19. Juli 1957 (Bundesgesetzbl. I S. 734), zuletzt geändert durch Gesetz vom 2. Oktober 1964 (Bundesgesetzbl. I S. 809), verordnet die Bundesregierung mit Zustimmung des Bundesrates:
 
-## I.: Entziehung von Hausrat in den ehemals
-besetzten Westgebieten
+## I.: Entziehung von Hausrat in den ehemals besetzten Westgebieten
 
 ### § 1
 
@@ -39,14 +38,21 @@ Als Entziehungsgebiete im Sinne des § 29b Abs. 1 und des § 44a Abs. 1 BRüG ge
 
 (1) Als Beginn des Entziehungszeitraums im Sinne des § 29b Abs. 2 und des § 44a Abs. 1 BRüG kommt in Betracht
 
-1. bei den in § 2 Abs. 1 genannten Maßnahmena)in den in § 1 Nr. 1, 3 und 4 bezeichneten Bereichen der 1. Januar 1942, b)in dem in § 1 Nr. 2 bezeichneten Bereich der 11. November 1942; in den in § 1 Nr. 1, 3 und 4 bezeichneten Bereichen der 1. Januar 1942, in dem in § 1 Nr. 2 bezeichneten Bereich der 11. November 1942;
+1. bei den in § 2 Abs. 1 genannten Maßnahmen
 
-2. bei den in § 2 Abs. 2 genannten Maßnahmena)in dem in § 1 Nr. 5 bezeichneten Bereich der 13. Juli 1940, b)in dem in § 1 Nr. 6 bezeichneten Bereich der 6. November 1940. in dem in § 1 Nr. 5 bezeichneten Bereich der 13. Juli 1940, in dem in § 1 Nr. 6 bezeichneten Bereich der 6. November 1940.
+a) in den in § 1 Nr. 1, 3 und 4 bezeichneten Bereichen der 1. Januar 1942,
+
+b) in dem in § 1 Nr. 2 bezeichneten Bereich der 11. November 1942;
+
+2. bei den in § 2 Abs. 2 genannten Maßnahmen
+
+a) in dem in § 1 Nr. 5 bezeichneten Bereich der 13. Juli 1940,
+
+b) in dem in § 1 Nr. 6 bezeichneten Bereich der 6. November 1940.
 
 (2) Das Ende des Entziehungszeitraums bestimmt sich nach dem Tage, an dem der Entziehungsort von der deutschen Besatzungsmacht geräumt wurde.
 
-## II.: Entziehung von Schmuck- und Edelmetallgegenständen
-in den ehemals besetzten oder eingegliederten Gebieten
+## II.: Entziehung von Schmuck- und Edelmetallgegenständen in den ehemals besetzten oder eingegliederten Gebieten
 
 ### § 4
 

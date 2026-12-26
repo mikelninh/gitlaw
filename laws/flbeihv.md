@@ -51,3 +51,5 @@ Der Antragsteller hat während der Geschäfts- und Betriebszeit den Beauftragten
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

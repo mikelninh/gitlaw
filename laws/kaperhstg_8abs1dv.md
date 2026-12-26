@@ -1,10 +1,8 @@
-# Verordnung zur Durchführung des § 8 Abs. 1 des Gesetzes über
-steuerrechtliche Maßnahmen bei Erhöhung des Nennkapitals aus
-Gesellschaftsmitteln und bei Überlassung von eigenen Aktien an Arbeitnehmer
+# Verordnung zur Durchführung des § 8 Abs. 1 des Gesetzes über steuerrechtliche Maßnahmen bei Erhöhung des Nennkapitals aus Gesellschaftsmitteln und bei Überlassung von eigenen Aktien an Arbeitnehmer
 
 **Abkürzung:** KapErhStG§8Abs1DV
 **Ausfertigungsdatum:** 1962-02-28
-**Stand:** V aufgeh. durch Art. 4 Abs. 2 Satz 1 G v. 22.12.1983 I 1592 mWv 29.12.1983
+**Hinweis:** V aufgeh. durch Art. 4 Abs. 2 Satz 1 G v. 22.12.1983 I 1592 mWv 29.12.1983
 
 ---
 
@@ -18,9 +16,13 @@ Auf Grund des § 8 Abs. 2 des Gesetzes über steuerrechtliche Maßnahmen bei Erh
 
 Werden Aktien vom Arbeitgeber (Aktiengesellschaft oder Kommanditgesellschaft auf Aktien) dem Arbeitnehmer nach Maßgabe des § 8 Abs. 1 des Gesetzes überlassen, so sind die Aktien unverzüglich zur Vermeidung einer Nachversteuerung auf den Namen des Arbeitnehmers dadurch festzulegen, daß sie für die Dauer der Sperrfrist in Verwahrung gegeben werden.
 
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)
+
 ### § 2 — Sperrfrist
 
 Die Sperrfrist beginnt für Aktien, die vor dem 1. Juli eines Kalenderjahrs überlassen worden sind, am 1. Januar und für Aktien, die nach dem 30. Juni eines Kalenderjahrs überlassen worden sind, am 1. Juli dieses Kalenderjahrs. Die Sperrfrist endet mit Ablauf von fünf Jahren seit Beginn des Tages, an dem die Sperrfrist begonnen hat.
+
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22. 12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)
 
 ### § 3 — Verwahrung
 
@@ -40,11 +42,17 @@ Die Sperrfrist beginnt für Aktien, die vor dem 1. Juli eines Kalenderjahrs übe
 
 (4) Ein Wechsel des Verwahrers innerhalb der Sperrfrist ist zulässig.
 
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)
+
 ### § 4 — Anzeigepflichten
+
+(1) Legt der Arbeitnehmer die Bescheinigung nach § 3 Abs. 3 nicht fristgemäß vor, so hat der Arbeitgeber dies dem Wohnsitzfinanzamt (§ 73a Abs. 2 der Reichsabgabenordnung) des Arbeitnehmers innerhalb eines Monats anzuzeigen.
 
 (2) Werden, außer im Fall des Todes des Arbeitnehmers oder seines Ehegatten, vor Ablauf der Sperrfrist Aktien veräußert oder aus der Verwahrung genommen, so hat der Verwahrer dies dem Wohnsitzfinanzamt des Arbeitnehmers innerhalb eines Monats anzuzeigen. Die Anzeige kann unterbleiben, wenn dem Verwahrer durch eine Bescheinigung nachgewiesen wird, daß die Aktien unter Beachtung der Vorschriften des § 3 Abs. 1 und 2 erneut in Verwahrung gegeben worden sind.
 
 (3) Veräußert der Arbeitnehmer Aktien vor Ablauf der Sperrfrist, so hat er dies seinem Wohnsitzfinanzamt innerhalb eines Monats anzuzeigen.
+
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++) § 4 Abs. 1 Kursivdruck: Vgl. jetzt § 19 Abs. 1 AO 1977 610-1-3
 
 ### § 5 — Nachversteuerung
 
@@ -56,16 +64,24 @@ Die Sperrfrist beginnt für Aktien, die vor dem 1. Juli eines Kalenderjahrs übe
 
 (4) Beim Lohnsteuer-Jahresausgleich und bei der Veranlagung zur Einkommensteuer gehört der steuerfrei gebliebene Vorteil zum Arbeitslohn des Kalenderjahrs, in das die Veräußerung (Absätze 1 und 2) fällt.
 
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)
+
 ### § 6 — Anwendungsbereich und Übergangsregelung
 
 (1) Diese Verordnung ist in allen Fällen anzuwenden, in denen Aktien nach Maßgabe des § 8 Abs. 1 des Gesetzes erworben werden.
 
 (2) Bei Aktien, die vor dem Inkrafttreten dieser Verordnung erworben und nicht in einer Weise festgelegt worden sind, die den Vorschriften dieser Verordnung entspricht, ist die Festlegung der Aktien (§ 3 Abs. 1) innerhalb von drei Monaten nach dem Inkrafttreten dieser Verordnung zur Vermeidung einer Nachversteuerung vorzunehmen. Für die Berechnung der Sperrfrist gilt auch in diesen Fällen § 2. Werden Aktien, die vor dem Inkrafttreten dieser Verordnung erworben worden sind, durch ein Kreditinstitut verwahrt, so ist die Bescheinigung nach § 3 Abs. 3 innerhalb von drei Monaten nach dem Inkrafttreten dieser Verordnung vorzulegen.
 
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)
+
 ### § 7 — Anwendung im Land Berlin
 
 Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzblatt I S. 1) in Verbindung mit § 9 des Gesetzes auch im Land Berlin.
 
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)
+
 ### § 8 — Inkrafttreten
 
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
+
+> (+++ V aufgeh. durch Art. 4 Abs. 2 G v. 22.12.1983 I 1592 mWv 29.12.1983. Auf Aktien, die vor dem 1.1.1984 an Arbeitnehmer überlassen worden sind, ist die V weiter anzuwenden. +++)

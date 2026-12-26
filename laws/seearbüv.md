@@ -95,6 +95,8 @@ Die Berufsgenossenschaft für Transport und Verkehrswirtschaft (Berufsgenossensc
 
 3. Zeitpunkt, an dem der Verstoß nachweislich abgestellt worden ist.
 
+Der um diese Angaben ergänzte Überprüfungsbericht ist der Seearbeits-Konformitätserklärung beizufügen. Die zweite Ausfertigung ist an einer deutlich sichtbaren, den Besatzungsmitgliedern zugänglichen Stelle an Bord auszuhängen.
+
 (3) Soweit eine anerkannte Organisation tätig ist, ist diese verpflichtet, den Überprüfungsbericht unverzüglich, spätestens jedoch innerhalb einer Woche nach Abschluss der Überprüfung des Schiffes, an die Berufsgenossenschaft zu übermitteln.
 
 (4) Die anerkannten Organisationen sind verpflichtet, ihre Überprüfungsberichte mindestens fünf Jahre ab dem Tag der Ausstellung aufzubewahren.

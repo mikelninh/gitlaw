@@ -42,7 +42,11 @@ Von der Versicherung kann die Haftung nur ausgeschlossen werden
 
 3. für Ersatzansprüche wegen Beschädigung, Zerstörung oder Abhandenkommens von mit dem versicherten Fahrzeug beförderten Sachen mit Ausnahme jener, die mit Willen des Halters beförderte Personen üblicherweise mit sich führen oder, sofern die Fahrt überwiegend der Personenbeförderung dient, als Gegenstände des persönlichen Bedarfs mit sich führen;
 
-4. für Ersatzansprüche aus dem Gebrauch des Fahrzeugs bei einer Motorsportveranstaltung oder Motorsportaktivität, einschließlich Rennen, Wettbewerben, Trainings, Tests und Demonstrationen, wenn a)das Fahrzeug in einem hierfür abgegrenzten Gebiet mit Zugangsbeschränkungen gebraucht wird undb)für diesen Gebrauch des Fahrzeugs Versicherungsschutz nach Maßgabe des § 5d des Pflichtversicherungsgesetzes besteht; das Fahrzeug in einem hierfür abgegrenzten Gebiet mit Zugangsbeschränkungen gebraucht wird und für diesen Gebrauch des Fahrzeugs Versicherungsschutz nach Maßgabe des § 5d des Pflichtversicherungsgesetzes besteht;
+4. für Ersatzansprüche aus dem Gebrauch des Fahrzeugs bei einer Motorsportveranstaltung oder Motorsportaktivität, einschließlich Rennen, Wettbewerben, Trainings, Tests und Demonstrationen, wenn
+
+a) das Fahrzeug in einem hierfür abgegrenzten Gebiet mit Zugangsbeschränkungen gebraucht wird und
+
+b) für diesen Gebrauch des Fahrzeugs Versicherungsschutz nach Maßgabe des § 5d des Pflichtversicherungsgesetzes besteht;
 
 5. für Ersatzansprüche wegen Vermögensschäden durch die Nichteinhaltung von Liefer- und Beförderungsfristen;
 
@@ -56,7 +60,11 @@ Von der Versicherung kann die Haftung nur ausgeschlossen werden
 
 2. das Fahrzeug nicht zu behördlich nicht genehmigten Fahrveranstaltungen zu verwenden, bei denen es auf die Erzielung einer Höchstgeschwindigkeit ankommt;
 
-2a. das Fahrzeug nur dann bei einer Motorsportveranstaltung oder Motorsportaktivität, einschließlich Rennen, Wettbewerben, Trainings, Tests und Demonstrationen, zu gebrauchen oder gebrauchen zu lassen, wenn a)das Fahrzeug in einem hierfür abgegrenzten Gebiet mit Zugangsbeschränkungen gebraucht wird undb)für diesen Gebrauch des Fahrzeugs Versicherungsschutz nach Maßgabe des § 5d des Pflichtversicherungsgesetzes besteht; das Fahrzeug in einem hierfür abgegrenzten Gebiet mit Zugangsbeschränkungen gebraucht wird und für diesen Gebrauch des Fahrzeugs Versicherungsschutz nach Maßgabe des § 5d des Pflichtversicherungsgesetzes besteht;
+2a. das Fahrzeug nur dann bei einer Motorsportveranstaltung oder Motorsportaktivität, einschließlich Rennen, Wettbewerben, Trainings, Tests und Demonstrationen, zu gebrauchen oder gebrauchen zu lassen, wenn
+
+a) das Fahrzeug in einem hierfür abgegrenzten Gebiet mit Zugangsbeschränkungen gebraucht wird und
+
+b) für diesen Gebrauch des Fahrzeugs Versicherungsschutz nach Maßgabe des § 5d des Pflichtversicherungsgesetzes besteht;
 
 3. das Fahrzeug nicht unberechtigt zu gebrauchen oder wissentlich gebrauchen zu lassen;
 

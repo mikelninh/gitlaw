@@ -1,5 +1,4 @@
-# Verordnung über die Zahlung von Beiträgen zur gesetzlichen
-Rentenversicherung
+# Verordnung über die Zahlung von Beiträgen zur gesetzlichen Rentenversicherung
 
 **Abkürzung:** RV-BZV
 **Ausfertigungsdatum:** 1991-10-30
@@ -37,6 +36,8 @@ Beitragszahlungen sind unmittelbar an den zuständigen Träger der Rentenversich
 
 4. Barzahlung
 
+erfolgen.
+
 ### § 3 — Abbuchungsverfahren
 
 Die Träger der Rentenversicherung sollen die Beiträge vom Konto der Versicherten bei einem inländischen Kreditinstitut oder Postgiroamt abbuchen. Die Abbuchung hat monatlich zu erfolgen. Änderungen in der Beitragshöhe auf Grund gesetzlicher Vorschriften sind von den Trägern der Rentenversicherung bei der Abbuchung zu berücksichtigen und den Versicherten spätestens mit der Abbuchung mitzuteilen. Die Träger der Rentenversicherung sind berechtigt, das Abbuchungsverfahren zu beenden, wenn Abbuchungsaufträge nicht ausgeführt oder abgebuchte Beiträge zurückgerufen werden. Den Versicherten ist die Beendigung des Abbuchungsverfahrens unverzüglich unter Angabe der letzten wirksamen Beitragszahlung mitzuteilen. Die Versicherten können ihre Zustimmung zum Abbuchungsverfahren jederzeit widerrufen.
@@ -61,6 +62,8 @@ Versicherte, die nicht am Abbuchungsverfahren teilnehmen, können die Beiträge 
 
 4. die Beitragsart.
 
+Haben Versicherte vor Beginn der Beitragszahlung gegenüber dem zuständigen Rentenversicherungsträger erklärt, die jeweilige Beitragszahlung sei immer für einen gleichbleibenden Zeitabschnitt zu verwenden, ist die Angabe des Verwendungszeitraums nicht erforderlich.
+
 ### § 6 — Tag der Zahlung
 
 Als Tag der Beitragszahlung gilt:
@@ -72,6 +75,8 @@ Als Tag der Beitragszahlung gilt:
 3. bei Zahlung durch Scheck der Tag der Absendung, es sei denn, der Scheck wird von dem Kreditinstitut oder Postgiroamt, das das zu belastende Konto führt, nicht eingelöst;
 
 4. bei Barzahlung der Tag der Einzahlung.
+
+Der Tag der Buchung gilt als Tag der Wertstellung, sofern eine Wertstellung nicht erfolgt ist. Werden Beiträge im voraus gezahlt, gilt als Tag der Zahlung frühestens der erste Tag des Monats, für den der einzelne Beitrag verwendet werden soll.
 
 ### § 7 — Reihenfolge der Tilgung
 
@@ -99,6 +104,8 @@ Schuldet der Versicherte Auslagen des Trägers der Rentenversicherung, Gebühren
 
 6. die Beitragsbemessungsgrundlage.
 
+Über Beiträge, die nach dem 28. Februar eines jeden Jahres für das vergangene Kalenderjahr gezahlt werden, ist unverzüglich nach der Zahlung eine Beitragsbescheinigung auszustellen.
+
 (2) Bei Höherversicherungsbeiträgen ist neben den Angaben nach Absatz 1 Nr. 1 bis 5 das Jahr der Zahlung anzugeben. Bei Höherversicherungsbeiträgen, die neben Pflichtbeiträgen gezahlt werden, ist frühestens eine Beitragsbescheinigung auszustellen, wenn für ihren Verwendungszeitraum die beitragspflichtigen Einnahmen bescheinigt worden sind.
 
 ### § 10 — Übergangs- und Schlußvorschriften
@@ -106,6 +113,8 @@ Schuldet der Versicherte Auslagen des Trägers der Rentenversicherung, Gebühren
 Für ausgegebene Beitragsmarken der Träger der Rentenversicherung gilt § 11 Abs. 2 und 3 der RV-Beitragsentrichtungsverordnung vom 21. Juni 1976 (BGBl. I S. 1667, 3616), die zuletzt durch die Verordnung vom 16. Juli 1986 (BGBl. I S. 1060) geändert worden ist, weiter.
 
 ### § 11 — Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1992 in Kraft. Gleichzeitig tritt vorbehaltlich des § 10 die RV-Beitragsentrichtungsverordnung außer Kraft.
 
 > § 11 Satz 2 Kursivdruck: Aufhebungsvorschrift
 

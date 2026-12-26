@@ -78,6 +78,8 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 
 3. der Vermerk über eine Standortberatung der Zentralen Servicestelle Berufsanerkennung.
 
+Die zuständige Stelle darf nicht zwingend einen Vermerk über eine Standortberatung nach Nummer 3 fordern, wenn durch andere Unterlagen die Erwerbsabsicht dargelegt wurde. Für Antragstellerinnen oder Antragsteller mit Wohnsitz in einem Mitgliedstaat der Europäischen Union, einem weiteren Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
+
 ### § 6 — Verfahren
 
 (1) Antragsberechtigt ist jede Person, die im Ausland einen Ausbildungsnachweis im Sinne des § 3 Absatz 2 erworben hat. Der Antrag ist bei der zuständigen Stelle zu stellen.
@@ -191,6 +193,8 @@ Dieses Gesetz dient der besseren Nutzung von im Ausland erworbenen Berufsqualifi
 2. ein Geschäftskonzept oder
 
 3. der Vermerk über eine Standortberatung der Zentralen Servicestelle Berufsanerkennung.
+
+Die zuständige Stelle darf nicht zwingend einen Vermerk über eine Standortberatung nach Nummer 3 fordern, wenn durch andere Unterlagen die Erwerbsabsicht dargelegt wurde. Für Antragstellerinnen oder Antragsteller mit Wohnsitz in einem Mitgliedstaat der Europäischen Union, einem weiteren Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
 
 ### § 13 — Verfahren
 

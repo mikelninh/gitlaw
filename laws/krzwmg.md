@@ -2,7 +2,7 @@
 
 **Abkürzung:** KrZwMG
 **Ausfertigungsdatum:** 2023-12-22
-**Stand:** Änderung durch Art. 20 G v. 25.3.2026 I Nr. 81 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+**Stand:** Geändert durch Art. 20 G v. 25.3.2026 I Nr. 81
 
 ---
 
@@ -42,7 +42,11 @@
 
 1. das Einziehen und die Durchsetzung fälliger Zahlungsansprüche und anderer Ansprüche des Kreditgebers aus dem Vertrag,
 
-2. die Neuverhandlung von sich aus dem Vertrag ergebenden Rechten, Pflichten oder sonstigen wesentlichen Bedingungen, entsprechend den Anweisungen des Kreditkäufers, sofern das die Dienstleistung erbringende Unternehmen kein Kreditvermittler ist im Sinne a)des Artikels 3 Buchstabe f der Richtlinie 2008/48/EG oderb)des Artikels 4 Nummer 5 der Richtlinie 2014/17/EU, des Artikels 3 Buchstabe f der Richtlinie 2008/48/EG oder des Artikels 4 Nummer 5 der Richtlinie 2014/17/EU,
+2. die Neuverhandlung von sich aus dem Vertrag ergebenden Rechten, Pflichten oder sonstigen wesentlichen Bedingungen, entsprechend den Anweisungen des Kreditkäufers, sofern das die Dienstleistung erbringende Unternehmen kein Kreditvermittler ist im Sinne
+
+a) des Artikels 3 Buchstabe f der Richtlinie 2008/48/EG oder
+
+b) des Artikels 4 Nummer 5 der Richtlinie 2014/17/EU,
 
 3. die Bearbeitung von im Zusammenhang mit dem Vertrag stehenden Beschwerden und
 
@@ -142,13 +146,27 @@ Die Bundesanstalt und die Deutsche Bundesbank dürfen vertrauliche Angaben, die 
 
 (3) Kreditinstitute, die notleidende Kreditverträge oder Ansprüche des Kreditgebers hieraus auf einen Kreditkäufer übertragen, haben halbjährlich mindestens folgende Daten zu den seit der letzten Mitteilung übertragenen Kreditverträgen oder Ansprüchen hieraus mitzuteilen:
 
-1. die Rechtsträgerkennung des Kreditkäufers oder, wenn ein Vertreter bestellt wurde, seines Vertreters oder bei fehlender Rechtsträgerkennung a)den Namen des Kreditkäufers oder seines Vertreters,b)die Namen der Geschäftsleiter und der Mitglieder des Verwaltungs- oder des Aufsichtsorgans des Kreditkäufers sowie die Namen der Personen, die bedeutende Beteiligungen am Kreditkäufer halten, sowiec)die Anschrift des Kreditkäufers oder seines Vertreters, den Namen des Kreditkäufers oder seines Vertreters, die Namen der Geschäftsleiter und der Mitglieder des Verwaltungs- oder des Aufsichtsorgans des Kreditkäufers sowie die Namen der Personen, die bedeutende Beteiligungen am Kreditkäufer halten, sowie die Anschrift des Kreditkäufers oder seines Vertreters,
+1. die Rechtsträgerkennung des Kreditkäufers oder, wenn ein Vertreter bestellt wurde, seines Vertreters oder bei fehlender Rechtsträgerkennung
+
+a) den Namen des Kreditkäufers oder seines Vertreters,
+
+b) die Namen der Geschäftsleiter und der Mitglieder des Verwaltungs- oder des Aufsichtsorgans des Kreditkäufers sowie die Namen der Personen, die bedeutende Beteiligungen am Kreditkäufer halten, sowie
+
+c) die Anschrift des Kreditkäufers oder seines Vertreters,
 
 2. den aggregierten offenen Betrag der übertragenen notleidenden Kreditverträge oder Ansprüche,
 
 3. die Anzahl und das Volumen der übertragenen notleidenden Kreditverträge oder Ansprüche sowie
 
 4. Angaben dazu, ob die Übertragung einen mit Verbrauchern abgeschlossenen notleidenden Kreditvertrag oder Ansprüche hieraus umfasst, und Angaben dazu, durch welche Art von Vermögenswerten der notleidende Kreditvertrag gegebenenfalls besichert ist.
+
+Die Mitteilung nach Satz 1 hat zu erfolgen
+
+1. an die Bundesanstalt und die Deutsche Bundesbank oder
+
+2. an die Europäische Zentralbank, soweit sie nach der Verordnung (EU) Nr. 1024/2013 des Rates vom 15. Oktober 2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank (ABl. L 287 vom 29.10.2013, S. 63; L 218 vom 19.8.2015, S. 82) als zuständige Behörde zur Beaufsichtigung des Kreditinstituts gilt,
+
+sowie, falls vorhanden, an die zuständigen Behörden des Aufnahmemitgliedstaats im Sinne des § 2 Absatz 15 Nummer 2.
 
 (4) Sofern erforderlich, etwa um eine hohe Zahl von Übertragungen, insbesondere während einer Krise, besser überwachen zu können, kann die Bundesanstalt anordnen, dass die Daten nach Absatz 3 Satz 1 vierteljährlich zu übermitteln sind.
 
@@ -174,6 +192,8 @@ Die Bundesanstalt und die Deutsche Bundesbank dürfen vertrauliche Angaben, die 
 
 3. den sonstigen einschlägigen Rechtsvorschriften der Europäischen Union und der Vertragsstaaten, insbesondere solchen, die die Durchsetzung von Verträgen, den Verbraucherschutz, die Rechte von Kreditnehmern, die Kreditvergabe, die Bestimmungen zum Bankgeheimnis und das Strafrecht betreffen.
 
+Wird kein Kreditdienstleister beauftragt oder erfüllt dieser die in Satz 1 genannten Verpflichtungen nicht, nicht ordnungsgemäß oder nicht rechtzeitig, so unterliegt der Kreditkäufer oder sein Vertreter weiterhin diesen Verpflichtungen.
+
 ### § 8 — Mitteilungspflichten des Kreditkäufers; Verordnungsermächtigung
 
 (1) Beauftragt der Kreditkäufer oder sein Vertreter einen Kreditdienstleister, um Kreditdienstleistungen im Zusammenhang mit einem an den Kreditkäufer übertragenen notleidenden Kreditvertrag oder der Ansprüche des Kreditgebers hieraus zu erbringen, so hat der Kreditkäufer oder sein Vertreter der Bundesanstalt und der Deutschen Bundesbank spätestens an dem Tag, an dem die Erbringung der Kreditdienstleistungen beginnt, den Namen und die Anschrift des Kreditdienstleisters mitzuteilen. Im Fall der späteren Beauftragung eines anderen als des nach Satz 1 mitgeteilten Kreditdienstleisters hat der Kreditkäufer oder sein Vertreter dessen Namen und Anschrift der Bundesanstalt und der Deutschen Bundesbank spätestens am Tag dieser Änderung mitzuteilen.
@@ -182,13 +202,21 @@ Die Bundesanstalt und die Deutsche Bundesbank dürfen vertrauliche Angaben, die 
 
 (3) Der Kreditkäufer oder sein Vertreter hat nach einer Übertragung eines notleidenden Kreditvertrags oder der Ansprüche des Kreditgebers hieraus auf einen neuen Kreditkäufer der Bundesanstalt und der Deutschen Bundesbank halbjährlich folgende Daten zu den seit der letzten Mitteilung übertragenen Kreditverträgen oder Ansprüchen mitzuteilen:
 
-1. die Rechtsträgerkennung des neuen Kreditkäufers und, wenn ein Vertreter bestellt wurde, dessen Vertreters, oder bei fehlender Rechtsträgerkennung a)den Namen des neuen Kreditkäufers oder dessen Vertreters,b)die Namen der Geschäftsleiter und der Mitglieder des Verwaltungs- oder des Aufsichtsorgans des neuen Kreditkäufers oder dessen Vertreters sowie die Namen der Personen, die bedeutende Beteiligungen halten, sowiec)die Anschrift des neuen Kreditkäufers oder dessen Vertreters, den Namen des neuen Kreditkäufers oder dessen Vertreters, die Namen der Geschäftsleiter und der Mitglieder des Verwaltungs- oder des Aufsichtsorgans des neuen Kreditkäufers oder dessen Vertreters sowie die Namen der Personen, die bedeutende Beteiligungen halten, sowie die Anschrift des neuen Kreditkäufers oder dessen Vertreters,
+1. die Rechtsträgerkennung des neuen Kreditkäufers und, wenn ein Vertreter bestellt wurde, dessen Vertreters, oder bei fehlender Rechtsträgerkennung
+
+a) den Namen des neuen Kreditkäufers oder dessen Vertreters,
+
+b) die Namen der Geschäftsleiter und der Mitglieder des Verwaltungs- oder des Aufsichtsorgans des neuen Kreditkäufers oder dessen Vertreters sowie die Namen der Personen, die bedeutende Beteiligungen halten, sowie
+
+c) die Anschrift des neuen Kreditkäufers oder dessen Vertreters,
 
 2. den aggregierten offenen Betrag der übertragenen notleidenden Kreditverträge oder Ansprüche,
 
 3. die Anzahl und das Volumen der übertragenen notleidenden Kreditverträge oder Ansprüche sowie
 
 4. Angaben dazu, ob die Übertragung einen mit Verbrauchern abgeschlossenen notleidenden Kreditvertrag oder die Ansprüche eines Kreditgebers hieraus umfasst, und Angaben dazu, durch welche Art von Vermögenswerten der notleidende Kreditvertrag gegebenenfalls besichert ist.
+
+Ist ein Aufnahmemitgliedstaat vorhanden, so leitet die Bundesanstalt die nach Satz 1 erhaltenen Daten unverzüglich an die zuständigen Behörden des Aufnahmemitgliedstaats und an die zuständigen Behörden des Herkunftsmitgliedstaats des neuen Kreditkäufers weiter.
 
 (4) Sofern erforderlich, etwa um eine hohe Zahl von Übertragungen, insbesondere während einer Krise, besser überwachen zu können, kann die Bundesanstalt anordnen, dass die in Absatz 3 Satz 1 genannten Daten vierteljährlich zu übermitteln sind.
 
@@ -224,13 +252,21 @@ Die Bundesanstalt und die Deutsche Bundesbank dürfen vertrauliche Angaben, die 
 
 6. Nachweise darüber, dass die Inhaber bedeutender Beteiligungen an dem Unternehmen die in § 16 Absatz 1 genannten Vorgaben erfüllen,
 
-7. einen tragfähigen Geschäftsplan, aus dem hervorgehen muss: a)die Art der geplanten Geschäfte,b)der organisatorische Aufbau des Kreditdienstleistungsinstituts unter Angabe von Mutterunternehmen, Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften innerhalb der Gruppe undc)die Angaben, die für die Beurteilung der ordnungsgemäßen Geschäftsorganisation des Kreditdienstleistungsinstituts nach § 14 Absatz 1 einschließlich der Organisationspflichten nach § 14 Absatz 2 bis 4 und der geplanten internen Kontrollverfahren erforderlich sind, die Art der geplanten Geschäfte, der organisatorische Aufbau des Kreditdienstleistungsinstituts unter Angabe von Mutterunternehmen, Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften innerhalb der Gruppe und die Angaben, die für die Beurteilung der ordnungsgemäßen Geschäftsorganisation des Kreditdienstleistungsinstituts nach § 14 Absatz 1 einschließlich der Organisationspflichten nach § 14 Absatz 2 bis 4 und der geplanten internen Kontrollverfahren erforderlich sind,
+7. einen tragfähigen Geschäftsplan, aus dem hervorgehen muss:
+
+a) die Art der geplanten Geschäfte,
+
+b) der organisatorische Aufbau des Kreditdienstleistungsinstituts unter Angabe von Mutterunternehmen, Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften innerhalb der Gruppe und
+
+c) die Angaben, die für die Beurteilung der ordnungsgemäßen Geschäftsorganisation des Kreditdienstleistungsinstituts nach § 14 Absatz 1 einschließlich der Organisationspflichten nach § 14 Absatz 2 bis 4 und der geplanten internen Kontrollverfahren erforderlich sind,
 
 8. wenn das Unternehmen beabsichtigt, finanzielle Mittel von Kreditnehmern entgegenzunehmen, einen Nachweis über das Bestehen eines gesonderten Kontos bei einem Kreditinstitut nach § 17 Absatz 2,
 
 9. etwaige Auslagerungsvereinbarungen nach § 20 und
 
 10. eine Erklärung, ob das Unternehmen über eine Registrierung nach § 10 Absatz 1 Satz 1 Nummer 1 des Rechtsdienstleistungsgesetzes verfügt oder eine solche anstrebt.
+
+Die Bundesanstalt prüft einen Antrag auf Erteilung einer Erlaubnis binnen 45 Tagen nach dessen Eingang auf seine Vollständigkeit. Die Bundesanstalt kann weitere Informationen anfordern, die für die Beurteilung des Antrags notwendig sind. Binnen 90 Tagen nach Eingang eines vollständigen Antrags, oder im Fall des Satzes 3 binnen 90 Tagen nach Eingang der geforderten Informationen, informiert die Bundesanstalt das antragstellende Unternehmen darüber, ob die Erlaubnis erteilt oder verweigert wird. Liegen innerhalb von zwölf Monaten nach Eingang des Antrags bei der Bundesanstalt trotz Aufforderung der Bundesanstalt, den Antrag innerhalb eines Monats zu vervollständigen, keine ausreichenden Angaben oder Unterlagen vor, die es der Bundesanstalt ermöglichen, über den Antrag zu befinden, ist der Antrag abzulehnen.
 
 (4) Die Bundesanstalt kann die Erlaubnis unter Auflagen erteilen, um die Einhaltung der in den §§ 14 bis 17, 19 bis 22 und 28 bis 30 genannten Anforderungen zu gewährleisten. Diese Auflagen müssen sich im Rahmen des mit diesem Gesetz verfolgten Zwecks halten.
 
@@ -276,6 +312,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 
 8. das Unternehmen nicht bereit oder in der Lage ist, die erforderlichen organisatorischen Vorkehrungen zum ordnungsgemäßen Betreiben der Geschäfte, für die es die Erlaubnis beantragt, insbesondere eine ordnungsgemäße Geschäftsorganisation gemäß § 14 Absatz 1 Satz 1 und Absatz 2 bis 4, zu schaffen,
 
+und dies nicht in angemessener Frist behoben wird.
+
 ### § 13 — Erlöschen und Aufhebung der Erlaubnis
 
 (1) Die Erlaubnis nach § 10 Absatz 1 Satz 1 erlischt, wenn das Kreditdienstleistungsinstitut von der Erlaubnis nicht innerhalb eines Jahres seit der Erteilung Gebrauch macht oder ausdrücklich auf sie verzichtet.
@@ -290,7 +328,13 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 
 4. das Kreditdienstleistungsinstitut gegen die Mitteilungspflichten nach § 10 Absatz 6 verstoßen hat oder nicht mehr die Voraussetzungen des § 10 Absatz 2, der §§ 14 bis 16 oder des § 17 Absatz 2 bis 4 erfüllt oder
 
-5. das Kreditdienstleistungsinstitut einen schweren Verstoß begangen hat a)gegen die Verpflichtungen, die sich aus diesem Gesetz und aus den aufgrund dieses Gesetzes erlassenen Rechtsverordnungen oder weiteren Vorschriften zur Umsetzung der Richtlinie (EU) 2021/2167 ergeben,b)gegen Bestimmungen des Geldwäschegesetzes oder Geldwäschebestimmungen in einem Aufnahmemitgliedstaat oderc)gegen Verbraucherschutzvorschriften, einschließlich der geltenden Vorschriften eines Aufnahmemitgliedstaats und eines Vertragsstaats, in dem der Kredit gewährt wurde. gegen die Verpflichtungen, die sich aus diesem Gesetz und aus den aufgrund dieses Gesetzes erlassenen Rechtsverordnungen oder weiteren Vorschriften zur Umsetzung der Richtlinie (EU) 2021/2167 ergeben, gegen Bestimmungen des Geldwäschegesetzes oder Geldwäschebestimmungen in einem Aufnahmemitgliedstaat oder gegen Verbraucherschutzvorschriften, einschließlich der geltenden Vorschriften eines Aufnahmemitgliedstaats und eines Vertragsstaats, in dem der Kredit gewährt wurde.
+5. das Kreditdienstleistungsinstitut einen schweren Verstoß begangen hat
+
+a) gegen die Verpflichtungen, die sich aus diesem Gesetz und aus den aufgrund dieses Gesetzes erlassenen Rechtsverordnungen oder weiteren Vorschriften zur Umsetzung der Richtlinie (EU) 2021/2167 ergeben,
+
+b) gegen Bestimmungen des Geldwäschegesetzes oder Geldwäschebestimmungen in einem Aufnahmemitgliedstaat oder
+
+c) gegen Verbraucherschutzvorschriften, einschließlich der geltenden Vorschriften eines Aufnahmemitgliedstaats und eines Vertragsstaats, in dem der Kredit gewährt wurde.
 
 (3) Erlischt eine Erlaubnis oder wird sie aufgehoben, so unterrichtet die Bundesanstalt für den Fall, dass das Kreditdienstleistungsinstitut Dienste im Rahmen von § 24 erbringt, unverzüglich die zuständigen Behörden jedes Aufnahmemitgliedstaats und jedes etwaig davon abweichenden Vertragsstaats, in dem ein Kredit gewährt wurde.
 
@@ -314,11 +358,25 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 
 (1) Ein Kreditdienstleistungsinstitut hat mindestens einen Geschäftsleiter zu bestellen. Geschäftsleiter haben für die Leitung eines Kreditdienstleistungsinstituts fachlich geeignet und zuverlässig zu sein. Ein fachlich nicht geeigneter oder unzuverlässiger Geschäftsleiter darf nicht bestellt werden. Stellt sich heraus, dass ein Geschäftsleiter nicht fachlich geeignet oder unzuverlässig ist, hat das Kreditdienstleistungsinstitut ihn unverzüglich abzuberufen, nachdem es davon Kenntnis erlangt hat. Ein Geschäftsleiter gilt in der Regel als unzuverlässig, wenn
 
-1. er rechtskräftig verurteilt wurde aufgrund einschlägiger Straftaten, insbesondere a)Straftaten im Zusammenhang mit dem Eigentum oder mit Finanzdienstleistungen, mit Geldwäsche, mit der Verletzung des Berufsgeheimnisses oder der körperlichen Unversehrtheit,b)Wucher,c)Betrug,d)Steuerstraftaten odere)Straftaten im Zusammenhang mit anderen Verstößen gegen das Gesellschafts-, Insolvenz- oder Verbraucherschutzrecht;solchen Straftaten stehen kleinere Vorfälle gleich, die sich kumulativ auf seinen guten Leumund auswirken, Straftaten im Zusammenhang mit dem Eigentum oder mit Finanzdienstleistungen, mit Geldwäsche, mit der Verletzung des Berufsgeheimnisses oder der körperlichen Unversehrtheit, Wucher, Betrug, Steuerstraftaten oder Straftaten im Zusammenhang mit anderen Verstößen gegen das Gesellschafts-, Insolvenz- oder Verbraucherschutzrecht;
+1. er rechtskräftig verurteilt wurde aufgrund einschlägiger Straftaten, insbesondere
+
+a) Straftaten im Zusammenhang mit dem Eigentum oder mit Finanzdienstleistungen, mit Geldwäsche, mit der Verletzung des Berufsgeheimnisses oder der körperlichen Unversehrtheit,
+
+b) Wucher,
+
+c) Betrug,
+
+d) Steuerstraftaten oder
+
+e) Straftaten im Zusammenhang mit anderen Verstößen gegen das Gesellschafts-, Insolvenz- oder Verbraucherschutzrecht;
+
+solchen Straftaten stehen kleinere Vorfälle gleich, die sich kumulativ auf seinen guten Leumund auswirken,
 
 2. er in seinem bisherigen geschäftsbedingten Umgang mit Aufsichts- und Regulierungsbehörden nicht stets transparent, offen und kooperativ war oder
 
 3. über sein Vermögen im In- oder Ausland ein Insolvenzverfahren oder gleichartiges Verfahren eröffnet oder abgeschlossen wurde und seine Vermögensverhältnisse oder sein Verhalten im Zusammenhang mit diesem Verfahren gegenwärtig anhaltende Zweifel an der Zuverlässigkeit begründen.
+
+Zudem gilt § 1b des Kreditwesengesetzes entsprechend. Der Bundesanstalt ist zum Nachweis der Zuverlässigkeit mindestens ein Führungszeugnis zur Vorlage bei einer Behörde nach § 30 Absatz 5 des Bundeszentralregistergesetzes oder eine entsprechende Unterlage aus dem Ausland vorzulegen. Auf Verlangen der Bundesanstalt oder nach Maßgabe der aufgrund des § 10 Absatz 9 oder des § 35 Absatz 4 erlassenen Rechtsverordnungen sind weitere Auskünfte zu erteilen und weitere Unterlagen zum Nachweis der Zuverlässigkeit vorzulegen.
 
 (2) Die Geschäftsleiter müssen in ihrer Gesamtheit über angemessenes Wissen und angemessene Erfahrung verfügen, um das Unternehmen kompetent und verantwortungsvoll zu führen. Die Geschäftsleiter müssen der Wahrnehmung ihrer Aufgaben ausreichend Zeit widmen.
 
@@ -372,9 +430,19 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 
 (1) Kreditdienstleister haben die folgenden Aufzeichnungen nach der Beendigung der Kreditdienstleistungsvereinbarung wie folgt aufzubewahren:
 
-1. zehn Jahre lang a)die Kreditdienstleistungsvereinbarung,b)Quittungen oder Bestätigungen nach § 17 Absatz 4 undc)die erste Mitteilung nach § 30 Absatz 1; die Kreditdienstleistungsvereinbarung, Quittungen oder Bestätigungen nach § 17 Absatz 4 und die erste Mitteilung nach § 30 Absatz 1;
+1. zehn Jahre lang
 
-2. vorbehaltlich längerer Fristen nach anderen gesetzlichen Anforderungen fünf Jahre lang a)den relevanten Schriftwechsel mit dem Kreditkäufer und dem Kreditnehmer undb)relevante Anweisungen, die sie vom Kreditkäufer zu den von ihnen im Namen des Kreditkäufers verwalteten und durchgesetzten notleidenden Kreditverträgen oder den von ihnen verwalteten und durchgesetzten Ansprüchen hieraus erhalten haben, wobei zu nicht schriftlich oder elektronisch erfolgten relevanten Anweisungen Aufzeichnungen anzufertigen sind. den relevanten Schriftwechsel mit dem Kreditkäufer und dem Kreditnehmer und relevante Anweisungen, die sie vom Kreditkäufer zu den von ihnen im Namen des Kreditkäufers verwalteten und durchgesetzten notleidenden Kreditverträgen oder den von ihnen verwalteten und durchgesetzten Ansprüchen hieraus erhalten haben, wobei zu nicht schriftlich oder elektronisch erfolgten relevanten Anweisungen Aufzeichnungen anzufertigen sind.
+a) die Kreditdienstleistungsvereinbarung,
+
+b) Quittungen oder Bestätigungen nach § 17 Absatz 4 und
+
+c) die erste Mitteilung nach § 30 Absatz 1;
+
+2. vorbehaltlich längerer Fristen nach anderen gesetzlichen Anforderungen fünf Jahre lang
+
+a) den relevanten Schriftwechsel mit dem Kreditkäufer und dem Kreditnehmer und
+
+b) relevante Anweisungen, die sie vom Kreditkäufer zu den von ihnen im Namen des Kreditkäufers verwalteten und durchgesetzten notleidenden Kreditverträgen oder den von ihnen verwalteten und durchgesetzten Ansprüchen hieraus erhalten haben, wobei zu nicht schriftlich oder elektronisch erfolgten relevanten Anweisungen Aufzeichnungen anzufertigen sind.
 
 (2) Die Kreditdienstleister haben die Aufzeichnungen nach Absatz 1 der Bundesanstalt auf Verlangen zur Verfügung zu stellen.
 
@@ -478,6 +546,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 
 2. die Ergreifung sofortiger Maßnahmen geboten ist, um einer erheblichen Gefahr für die kollektiven Interessen der Kreditnehmer abzuhelfen.
 
+Diese Befugnis der Bundesanstalt gilt ungeachtet aller von den zuständigen Behörden des Herkunftsmitgliedstaats gegen das Kreditdienstleistungsinstitut getroffenen Maßnahmen und verhängten Sanktionen. Darüber hinaus darf die Bundesanstalt in diesen Fällen die weitere Tätigkeit eines Kreditdienstleistungsinstituts untersagen, bis die zuständigen Behörden des Herkunftsmitgliedstaats oder das Kreditdienstleistungsinstitut selbst geeignete Abhilfemaßnahmen ergreifen. Die Bundesanstalt hat die zuständigen Behörden des Herkunftsmitgliedstaats über die nach diesem Absatz beabsichtigten Maßnahmen und Sanktionen vorab zu unterrichten.
+
 ## Abschnitt 4: Register
 
 ### § 26 — Register der zugelassenen Institute; Verordnungsermächtigung
@@ -513,6 +583,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 2. den Kreditnehmern ausschließlich Informationen zur Verfügung zu stellen, die zutreffend und verständlich sind, und
 
 3. die personenbezogenen Daten und das Recht auf Vertraulichkeit der Kreditnehmer zu achten und zu schützen.
+
+Kreditkäufer und Kreditdienstleister dürfen Kreditnehmer nicht unangemessen beeinflussen; eine unangemessene Beeinflussung liegt insbesondere vor, wenn Handlungen unter Berücksichtigung aller Umstände geeignet sind, die Entscheidungsfreiheit des Kreditnehmers durch Belästigung, unrechtmäßige Ausübung von Druck oder Nötigung zu beeinträchtigen.
 
 (2) Die §§ 13e und 13f des Rechtsdienstleistungsgesetzes gelten für Kreditkäufer und Kreditdienstleister entsprechend.
 
@@ -569,6 +641,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 1. den Jahresabschluss für das vergangene Geschäftsjahr in den ersten drei Monaten des laufenden Geschäftsjahres aufzustellen und
 
 2. der Bundesanstalt und der Deutschen Bundesbank nach Maßgabe des Satzes 2 den aufgestellten sowie den festgestellten Jahresabschluss und, sofern das Kreditdienstleistungsinstitut verpflichtet ist, einen Lagebericht aufzustellen, den Lagebericht jeweils unverzüglich einzureichen.
+
+Sofern das Kreditdienstleistungsinstitut zu einer Prüfung des Jahresabschlusses verpflichtet ist, muss der Jahresabschluss mit dem Bestätigungsvermerk oder dem Vermerk über dessen Versagung versehen sein. Der Abschlussprüfer hat den Bericht über die Prüfung des Jahresabschlusses (Prüfungsbericht) unverzüglich nach Beendigung der Prüfung bei der Bundesanstalt und der Deutschen Bundesbank einzureichen.
 
 (2) Ein Kreditdienstleistungsinstitut, das einen Konzernabschluss oder einen Konzernlagebericht aufstellt, hat diese Unterlagen unverzüglich bei der Bundesanstalt und bei der Deutschen Bundesbank einzureichen. Wird ein Prüfungsbericht von einem Konzernabschlussprüfer erstellt, hat dieser den Prüfungsbericht unverzüglich nach Beendigung der Prüfung bei der Bundesanstalt und der Deutschen Bundesbank einzureichen.
 
@@ -649,6 +723,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 3. die Schließung des Kreditdienstleistungsinstituts für den Verkehr mit Kreditkäufern oder Kreditnehmern anordnen und
 
 4. die Entgegennahme von Zahlungen, die nicht zur Tilgung von Verbindlichkeiten gegenüber dem Kreditdienstleistungsinstitut bestimmt sind, verbieten.
+
+§ 46 Absatz 1 Satz 3 bis 6 sowie § 46c des Kreditwesengesetzes gelten entsprechend.
 
 (3) Wird ein Kreditdienstleistungsinstitut zahlungsunfähig oder tritt Überschuldung ein, so haben die Geschäftsleiter dies der Bundesanstalt unter Beifügung aussagefähiger Unterlagen unverzüglich anzuzeigen. Die Geschäftsleiter haben eine solche Anzeige unter Beifügung entsprechender Unterlagen auch dann vorzunehmen, wenn das Kreditdienstleistungsinstitut voraussichtlich nicht in der Lage sein wird, die bestehenden Zahlungspflichten zum Zeitpunkt der Fälligkeit zu erfüllen (drohende Zahlungsunfähigkeit). Soweit Personen nach anderen Rechtsvorschriften verpflichtet sind, bei Zahlungsunfähigkeit oder Überschuldung die Eröffnung des Insolvenzverfahrens zu beantragen, tritt an die Stelle der Antragspflicht die Anzeigepflicht nach Satz 1. Das Insolvenzverfahren über das Vermögen eines Kreditdienstleistungsinstituts findet im Fall der Zahlungsunfähigkeit, der Überschuldung oder unter den Voraussetzungen des Satzes 6 auch im Fall der drohenden Zahlungsunfähigkeit statt. Den Antrag auf Eröffnung des Insolvenzverfahrens über das Vermögen eines Kreditdienstleistungsinstituts, das über eine Erlaubnis nach § 10 Absatz 1 Satz 1 verfügt, kann nur die Bundesanstalt stellen. Im Fall der drohenden Zahlungsunfähigkeit darf die Bundesanstalt den Antrag jedoch nur mit Zustimmung des Kreditdienstleistungsinstituts und nur dann stellen, wenn Maßnahmen nach Absatz 2 nicht erfolgversprechend erscheinen. Vor der Bestellung des Insolvenzverwalters hat das Insolvenzgericht die Bundesanstalt anzuhören. Der Eröffnungsbeschluss ist der Bundesanstalt gesondert zuzustellen. Das Insolvenzgericht übersendet der Bundesanstalt alle weiteren, das Verfahren betreffenden Beschlüsse und erteilt auf Anfrage Auskunft zum Stand und Fortgang des Verfahrens. Die Bundesanstalt kann Einsicht in die Insolvenzakten nehmen.
 
@@ -738,6 +814,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 
 5. die Person nicht alles Erforderliche zur Beseitigung festgestellter Verstöße veranlasst hat und dies trotz Verwarnung durch die Bundesanstalt auch weiterhin unterlässt.
 
+Bei Kreditdienstleistungsinstituten, die aufgrund ihrer Rechtsform einer besonderen Rechtsaufsicht unterliegen, erfolgt eine Maßnahme nach Satz 1 erst nach Anhörung der zuständigen Behörde für die Rechtsaufsicht über das Kreditdienstleistungsinstitut. Soweit das Gericht auf Antrag des Aufsichtsrats ein Aufsichtsratsmitglied abzuberufen hat, kann dieser Antrag bei Vorliegen der Voraussetzungen nach Satz 1 auch von der Bundesanstalt gestellt werden, wenn der Aufsichtsrat dem Abberufungsverlangen der Aufsichtsbehörde nicht nachgekommen ist. Die Abberufung von Arbeitnehmervertretern im Aufsichtsrat erfolgt allein nach den Vorschriften der Mitbestimmungsgesetze.
+
 ### § 38 — Untersagung unerlaubter Kreditdienstleistungen
 
 (1) Werden ohne die nach § 10 Absatz 1 Satz 1 erforderliche Erlaubnis Kreditdienstleistungen erbracht, kann die Bundesanstalt die sofortige Einstellung des Geschäftsbetriebs und die unverzügliche Abwicklung der Geschäfte gegenüber dem Unternehmen sowie gegenüber seinen Gesellschaftern und den Mitgliedern seiner Organe anordnen. Sie kann
@@ -745,6 +823,8 @@ Die Erlaubnis nach § 10 Absatz 1 Satz 1 ist zu versagen, wenn
 1. für die Abwicklung Weisungen erlassen und
 
 2. eine geeignete Person als Abwickler bestellen.
+
+Die Bundesanstalt kann ihre Maßnahmen nach den Sätzen 1 und 2 nach Maßgabe des § 41 Absatz 2 bekannt machen; personenbezogene Daten dürfen jedoch nur veröffentlicht werden, soweit dies zur Gefahrenabwehr erforderlich ist. Die Befugnisse der Bundesanstalt nach den Sätzen 1 bis 3 bestehen auch gegenüber Unternehmen, die in die Anbahnung, den Abschluss oder die Abwicklung dieser Geschäfte einbezogen sind, sowie gegenüber deren Gesellschaftern und den Mitgliedern ihrer Organe.
 
 (2) Ordnet die Bundesanstalt die Einstellung des Geschäftsbetriebs oder die Abwicklung der unerlaubten Geschäfte an, so stehen ihr bei juristischen Personen und Personenhandelsgesellschaften auch die in § 38 Absatz 1 und 2 des Kreditwesengesetzes genannten Rechte zu. Absatz 1 Satz 3 gilt entsprechend.
 
@@ -816,13 +896,27 @@ Kreditnehmer können wegen behaupteter Verstöße gegen Bestimmungen dieses Gese
 
 6. entgegen § 14 Absatz 2 Satz 1, Absatz 3 Satz 1 oder Absatz 4 eine dort genannte Regelung, ein dort genanntes Verfahren oder dort genannte Grundsätze nicht oder nicht rechtzeitig schafft,
 
-7. einer vollziehbaren Anordnung nach a)§ 14 Absatz 6 Satz 1 oder § 36 Absatz 2 Satz 1,b)§ 16 Absatz 1 Satz 3 in Verbindung mit § 2c Absatz 1b Satz 1 Nummer 1, 3, 4 oder Nummer 5 oder Satz 3 oder Absatz 2 Satz 1 des Kreditwesengesetzes oderc)§ 37 Absatz 3 Satz 2, 3 oder Satz 4 oder Absatz 6 oder § 38 Absatz 1 Satz 2 Nummer 1, auch in Verbindung mit Satz 4,zuwiderhandelt, § 14 Absatz 6 Satz 1 oder § 36 Absatz 2 Satz 1, § 16 Absatz 1 Satz 3 in Verbindung mit § 2c Absatz 1b Satz 1 Nummer 1, 3, 4 oder Nummer 5 oder Satz 3 oder Absatz 2 Satz 1 des Kreditwesengesetzes oder § 37 Absatz 3 Satz 2, 3 oder Satz 4 oder Absatz 6 oder § 38 Absatz 1 Satz 2 Nummer 1, auch in Verbindung mit Satz 4,
+7. einer vollziehbaren Anordnung nach
+
+a) § 14 Absatz 6 Satz 1 oder § 36 Absatz 2 Satz 1,
+
+b) § 16 Absatz 1 Satz 3 in Verbindung mit § 2c Absatz 1b Satz 1 Nummer 1, 3, 4 oder Nummer 5 oder Satz 3 oder Absatz 2 Satz 1 des Kreditwesengesetzes oder
+
+c) § 37 Absatz 3 Satz 2, 3 oder Satz 4 oder Absatz 6 oder § 38 Absatz 1 Satz 2 Nummer 1, auch in Verbindung mit Satz 4,
+
+zuwiderhandelt,
 
 8. entgegen § 15 Absatz 1 Satz 3, auch in Verbindung mit Absatz 3 Satz 1, eine dort genannte Person bestellt,
 
 9. entgegen § 15 Absatz 1 Satz 4, auch in Verbindung mit Absatz 3 Satz 1, eine dort genannte Person nicht oder nicht rechtzeitig abberuft,
 
-10. entgegen § 16 Absatz 1 Satz 3 in Verbindung mit a)§ 2c Absatz 1 Satz 1 des Kreditwesengesetzes, auch in Verbindung mit einer Rechtsverordnung nach § 16 Absatz 2 Satz 1, oderb)§ 2c Absatz 1 Satz 5, 6 oder Satz 7 oder Absatz 3 Satz 1 oder Satz 4 des Kreditwesengesetzes oderentgegen § 35 Absatz 1 Nummer 1, 2, 4 bis 9 oder Nummer 10, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 35 Absatz 4 Satz 1, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet, § 2c Absatz 1 Satz 1 des Kreditwesengesetzes, auch in Verbindung mit einer Rechtsverordnung nach § 16 Absatz 2 Satz 1, oder § 2c Absatz 1 Satz 5, 6 oder Satz 7 oder Absatz 3 Satz 1 oder Satz 4 des Kreditwesengesetzes oder
+10. entgegen § 16 Absatz 1 Satz 3 in Verbindung mit
+
+a) § 2c Absatz 1 Satz 1 des Kreditwesengesetzes, auch in Verbindung mit einer Rechtsverordnung nach § 16 Absatz 2 Satz 1, oder
+
+b) § 2c Absatz 1 Satz 5, 6 oder Satz 7 oder Absatz 3 Satz 1 oder Satz 4 des Kreditwesengesetzes oder
+
+entgegen § 35 Absatz 1 Nummer 1, 2, 4 bis 9 oder Nummer 10, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 35 Absatz 4 Satz 1, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
 11. entgegen § 18 Absatz 1 eine Kreditdienstleistung nicht richtig erbringt,
 
@@ -868,6 +962,8 @@ Kreditnehmer können wegen behaupteter Verstöße gegen Bestimmungen dieses Gese
 
 3. die das Verfahren abschließende Entscheidung mit Begründung.
 
+Ist gegen die Entscheidung ein Rechtsbehelf eingelegt worden, ist die Entscheidung unter Hinweis auf den eingelegten Rechtsbehelf zu übermitteln. In Verfahren wegen fahrlässig begangener Straftaten werden die in Satz 1 Nummer 1 und 2 bestimmten Übermittlungen nur vorgenommen, wenn aus Sicht der übermittelnden Stelle unverzüglich Entscheidungen oder andere Maßnahmen der Bundesanstalt geboten sind.
+
 (2) In Strafverfahren, die Straftaten nach § 43 zum Gegenstand haben, hat die Staatsanwaltschaft die Bundesanstalt bereits über die Einleitung des Ermittlungsverfahrens zu unterrichten, sofern dadurch keine Gefährdung des Ermittlungszwecks zu erwarten ist. Erwägt die Staatsanwaltschaft, das Verfahren einzustellen, so hat sie die Bundesanstalt anzuhören. § 60a Absatz 2 und 3 des Kreditwesengesetzes gilt entsprechend.
 
 ## Abschnitt 9: Übergangsbestimmungen
@@ -881,6 +977,8 @@ Kreditnehmer können wegen behaupteter Verstöße gegen Bestimmungen dieses Gese
 2. Eintritt der Bestandskraft einer Entscheidung der Bundesanstalt nach Absatz 4 Satz 2 oder
 
 3. Ablauf von sechs Monaten nach Inkrafttreten dieses Gesetzes.
+
+Abweichend von § 1 Absatz 3 findet auf Unternehmen, solange sie weiter die Tätigkeiten nach Satz 1 erbringen, Teil 3 des Rechtsdienstleistungsgesetzes Anwendung.
 
 (2) Hat ein Unternehmen nach Absatz 1 die Absicht, Kreditdienstleistungen länger als sechs Monate nach dem Inkrafttreten dieses Gesetzes zu erbringen, so hat es diese Absicht spätestens sieben Wochen nach Inkrafttreten dieses Gesetzes der Bundesanstalt schriftlich oder elektronisch anzuzeigen. Spätestens sieben Wochen nach Inkrafttreten dieses Gesetzes hat das Unternehmen die Angaben und Unterlagen nach § 10 Absatz 3 bei der Bundesanstalt einzureichen.
 

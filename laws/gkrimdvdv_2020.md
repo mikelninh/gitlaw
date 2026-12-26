@@ -3,6 +3,7 @@
 **Abkürzung:** GKrimDVDV 2020
 **Ausfertigungsdatum:** 2020-12-09
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 8 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-6-31 v. 2.2.2015 I 98, 100 (GKrimDVDV)
 
 ---
 
@@ -20,6 +21,8 @@ Vorbereitungsdienste für die Laufbahn des gehobenen Kriminaldienstes des Bundes
 
 3. die verkürzte Qualifizierung für den „Kriminalvollzugsdienst im Bundeskriminalamt“.
 
+Soweit im Folgenden nichts anderes bestimmt ist, werden die Vorbereitungsdienste an der Hochschule des Bundes für öffentliche Verwaltung (Hochschule) durchgeführt.
+
 ### § 2 — Dienstbehörde
 
 (1) Die Studierenden sind Beamtinnen und Beamte des Bundeskriminalamts.
@@ -36,6 +39,8 @@ Vorbereitungsdienste für die Laufbahn des gehobenen Kriminaldienstes des Bundes
 
 2. während der Ausbildung bei einer Kriminalpolizeidienststelle einer Landespolizei und beim Bundeskriminalamt (§ 13 Absatz 2).
 
+Während der praxisintegrierenden Studienzeiten bei einer Kriminalpolizeidienststelle eines Landes unterstehen sie auch der Dienstaufsicht der Leitung dieser Dienststelle.
+
 (2) Die Teilnehmerinnen und Teilnehmer der kriminalpolizeifachlichen Qualifizierung für eine Verwendung im Bereich „Cyberkriminalität“ unterstehen der Dienstaufsicht der Präsidentin oder des Präsidenten des Bundeskriminalamts
 
 1. während der Ausbildung an der Hochschule (§ 64 Absatz 1) und
@@ -48,11 +53,35 @@ Vorbereitungsdienste für die Laufbahn des gehobenen Kriminaldienstes des Bundes
 
 2. während der Ausbildung bei den Kriminalpolizeidienststellen der Länder und beim Bundeskriminalamt (§ 99 Absatz 2).
 
+Während der Fachpraxis außerhalb des Bundeskriminalamts unterstehen sie auch der Dienstaufsicht der Leitungen der Kriminalpolizeidienststellen der Länder.
+
 ### § 4 — Erholungsurlaub
 
 Die Zeiten des Erholungsurlaubs werden von der Hochschule bestimmt.
 
 ### § 5 — Bewertung von Prüfungsleistungen
+
+(1) Die in den Prüfungen des Vorbereitungsdienstes erbrachten Leistungen werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 93,70 bis 100,00 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 87,50 bis 93,69 | 14 |  |  |
+| 3 | 83,40 bis 87,49 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 79,20 bis 83,39 | 12 |  |  |
+| 5 | 75,00 bis 79,19 | 11 |  |  |
+| 6 | 70,90 bis 74,99 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 66,70 bis 70,89 | 9 |  |  |
+| 8 | 62,50 bis 66,69 | 8 |  |  |
+| 9 | 58,40 bis 62,49 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 54,20 bis 58,39 | 6 |  |  |
+| 11 | 50,00 bis 54,19 | 5 |  |  |
+| 12 | 41,70 bis 49,99 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 33,40 bis 41,69 | 3 |  |  |
+| 14 | 25,00 bis 33,39 | 2 |  |  |
+| 15 | 12,50 bis 24,99 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 0,00 bis 12,49 | 0 |  |  |
 
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung und Klarheit der Darstellung zu berücksichtigen.
 
@@ -92,7 +121,15 @@ Das Auswahlverfahren besteht aus den folgenden Teilen:
 
 3. die Bewertungs- und Gewichtungssystematik sowie
 
-4. die Mindestpunktzahl, die erforderlich ist a)für das Bestehen des schriftlichen Teils,b)für das Bestehen des mündlichen Teils undc)für das Bestehen der Prüfung der körperlichen Tauglichkeit. für das Bestehen des schriftlichen Teils, für das Bestehen des mündlichen Teils und für das Bestehen der Prüfung der körperlichen Tauglichkeit.
+4. die Mindestpunktzahl, die erforderlich ist
+
+a) für das Bestehen des schriftlichen Teils,
+
+b) für das Bestehen des mündlichen Teils und
+
+c) für das Bestehen der Prüfung der körperlichen Tauglichkeit.
+
+Das Auswahlverfahren beginnt mit dem schriftlichen Teil. Die Reihenfolge des mündlichen Teils oder der Prüfung der körperlichen Tauglichkeit ist variabel.
 
 (2) Die Festlegung erfolgt vor dem Beginn des Auswahlverfahrens.
 
@@ -226,6 +263,26 @@ Das Studium hat insbesondere zum Ziel,
 
 3. die Bachelorarbeit.
 
+(2) Das Studium ist in sechs Studienabschnitte unterteilt. Die Module und die Bachelorarbeit verteilen sich wie folgt auf die Studienabschnitte und die Semester:
+
+|  | Semester | Studienabschnitt | Modul oder Bachelorarbeit | Inhalt |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 1. Semester | Fachstudien I | Modul 1 | Verfassungs-, europa- und völkerrechtliche Grundlagen sowie Recht des öffentlichen Dienstes |
+| 2 | Modul 2 | Rechtliche Grundlagen für die Wahrnehmung polizeilicher Aufgaben |  |  |
+| 3 | Modul 3 | Sozial-, polizei- und kriminalwissenschaftliche sowie psychologische Grundlagen |  |  |
+| 4 | Modul 4 | Ökonomische Grundlagen des Verwaltungshandelns |  |  |
+| 5 | 2. Semester | Fachstudien II | Modul 5 | Kriminalität und Strafbarkeit – Basis |
+| 6 | Modul 6 | Aufgaben und Handeln der Kriminalpolizei – Basis |  |  |
+| 7 | 3. Semester | Praxisintegrierende Studien I | Modul 7 | Wahrnehmung kriminalpolizeilicher Aufgaben in der Praxis – Basis |
+| 8 | 4. Semester | Fachstudien III | Modul 8 | Aufgaben und Handeln des Bundeskriminalamts im nationalen, europäischen und internationalen Kontext – Bundeskriminalamt |
+| 9 | Modul 9 | Cyberkriminalität und informationstechnisch geprägte Ermittlungen – Bundeskriminalamt |  |  |
+| 10 | Modul 10 | Schwere und organisierte Kriminalität sowie Wirtschafts- und Finanzkriminalität – Bundeskriminalamt |  |  |
+| 11 | Modul 11 | Politisch motivierte Kriminalität – Bundeskriminalamt |  |  |
+| 12 | 5. Semester | Praxisintegrierende Studien II | Modul 12 | Wahrnehmung kriminalpolizeilicher Aufgaben in der Praxis – Bundeskriminalamt |
+| 13 | 6. Semester | Fachstudien IV | Bachelorarbeit | Erstellung der Thesis |
+| 14 | Modul 13 | Wahlpflichtbereich: Vertiefung zu Aufgaben und Handeln des Bundeskriminalamts und den Phänomenen im Bereich Kriminalität sowie zu aktuellen polizeirelevanten Themen |  |  |
+
 (3) Der Studienverlauf richtet sich nach dem Modulhandbuch „Kriminalvollzugsdienst im Bundeskriminalamt“ in der Fassung, die bei Beginn des Studiums gilt. Das Modulhandbuch „Kriminalvollzugsdienst im Bundeskriminalamt“ wird auf der Internetseite des Bundeskriminalamts veröffentlicht und zudem in der jeweils geltenden Fassung in Papierform beim Prüfungsamt des Fachbereichs vorgehalten und archiviert.
 
 (4) Die Hochschule kann festlegen, dass Lehrveranstaltungen eines Moduls oder Teile von Lehrveranstaltungen eines Moduls in einen anderen Studienabschnitt verschoben werden. In den Zeitraum der Anfertigung der Bachelorarbeit dürfen jedoch keine Lehrveranstaltungen verschoben werden.
@@ -302,9 +359,17 @@ Für die Module der praxisintegrierenden Studien I und II erstellt die Hochschul
 
 (2) Die Prüfung im Polizeitraining besteht aus zwei Teilen. Zu prüfen ist
 
-1. im ersten Teil a)die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken undb)die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken und die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und
+1. im ersten Teil
 
-2. im zweiten Teil a)die Sicherheit im Umgang mit der Dienstwaffe undb)die Treffsicherheit mit der Dienstwaffe. die Sicherheit im Umgang mit der Dienstwaffe und die Treffsicherheit mit der Dienstwaffe.
+a) die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken und
+
+b) die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und
+
+2. im zweiten Teil
+
+a) die Sicherheit im Umgang mit der Dienstwaffe und
+
+b) die Treffsicherheit mit der Dienstwaffe.
 
 ### § 18b — Wiederholung von Prüfungen in den modulbegleitenden Veranstaltungen
 
@@ -359,6 +424,12 @@ Die Laufbahnprüfung dient dazu, die Eignung und Befähigung der oder des Studie
 2. einer Hausarbeit,
 
 3. eines Lehrveranstaltungsprotokolls.
+
+Der schriftliche Teil kann durch einen mündlichen Teil ergänzt werden. Der mündliche Teil kann insbesondere durchgeführt werden in Form
+
+1. einer Präsentation oder
+
+2. eines Kurzvortrags.
 
 (2) Soweit sich eine Prüfungsform hierfür eignet, können Prüfungsaufgaben elektronisch gestellt, bearbeitet und bewertet werden. Die Hochschule gewährleistet die Integrität und Authentizität der Daten und die automatische Protokollierung und stellt sicher, dass die Daten eindeutig identifiziert und unverwechselbar und dauerhaft den Studierenden zugeordnet werden können.
 
@@ -462,7 +533,13 @@ In der Thesis soll die oder der Studierende nachweisen, dass sie oder er fähig 
 
 3. Beamtinnen und Beamte des höheren Dienstes oder vergleichbare Arbeitnehmer, oder
 
-4. Beamtinnen und Beamte des gehobenen Dienstes oder vergleichbare Arbeitnehmer, die a)einen Masterabschluss oder einen gleichwertigen Abschluss haben oderb)mindestens fünf Jahre auf dem Gebiet, dem das Thema der Thesis entnommen ist, beruflich tätig sind. einen Masterabschluss oder einen gleichwertigen Abschluss haben oder mindestens fünf Jahre auf dem Gebiet, dem das Thema der Thesis entnommen ist, beruflich tätig sind.
+4. Beamtinnen und Beamte des gehobenen Dienstes oder vergleichbare Arbeitnehmer, die
+
+a) einen Masterabschluss oder einen gleichwertigen Abschluss haben oder
+
+b) mindestens fünf Jahre auf dem Gebiet, dem das Thema der Thesis entnommen ist, beruflich tätig sind.
+
+Mindestens eine Prüfende oder ein Prüfender muss einem der Personenkreise nach Satz 1 Nummer 3 oder Nummer 4 Buchstabe a angehören.
 
 (3) Die beiden Prüfenden bewerten die Thesis eigenständig. Die oder der Zweitprüfende darf jedoch Kenntnis von der Bewertung der oder des Erstprüfenden haben.
 
@@ -499,6 +576,8 @@ Die Vorgaben für die Form der Thesis legt das Prüfungsamt beim Bundeskriminala
 1. die Thesis ohne fremde Mitwirkung verfasst hat und
 
 2. nur die angegebenen Quellen und Hilfsmittel benutzt hat.
+
+Sofern die Thesis elektronisch übermittelt werden kann, kann auch die Versicherung elektronisch abgegeben werden.
 
 (3) Die Abgabe beim Prüfungsamt beim Bundeskriminalamt ist aktenkundig zu machen.
 
@@ -544,6 +623,8 @@ Zur Verteidigung der Thesis wird zugelassen, wer
 
 3. einer weiteren Person, die nach § 33 Absatz 2 Satz 1 als Prüfende oder Prüfender der Thesis bestellt werden darf.
 
+Ein Mitglied der Prüfungskommission muss eine Lehrkraft am Fachbereich Kriminalpolizei der Hochschule sein.
+
 (3) Die Mitglieder der Prüfungskommission werden vom Bundeskriminalamt bestellt. Die Spitzenorganisationen der zuständigen Gewerkschaften und die Berufsverbände des öffentlichen Dienstes können geeignete Personen vorschlagen. Die Bestellung kann widerrufen werden.
 
 (4) Die Mitglieder der Prüfungskommission sind in ihren Prüfungsentscheidungen unabhängig und nicht weisungsgebunden.
@@ -567,6 +648,8 @@ Zur Verteidigung der Thesis wird zugelassen, wer
 1. gesichertes Wissen auf den Themengebieten besitzt, die in der Thesis bearbeitet worden sind und
 
 2. fähig ist, die in der Thesis angewendeten Methoden und erzielten Ergebnisse zu erläutern und zu begründen.
+
+Die Präsentation soll 15 Minuten dauern.
 
 (5) Im Anschluss an die Präsentation findet das Prüfungsgespräch statt. In ihm sollen Ziele, Methodik und Ergebnisse der Bachelorarbeit erörtert und begründet sowie weiterführende Bezüge zu anderen Wissensgebieten geprüft werden. Das Prüfungsgespräch soll 30 Minuten dauern.
 
@@ -642,6 +725,8 @@ Der Person, die die Laufbahnprüfung bestanden hat, wird zugleich der akademisch
 
 3. die ungerundete Rangpunktzahl der Bachelorarbeit mit 15 Prozent.
 
+Der berechnete Wert wird kaufmännisch auf eine ganze Zahl gerundet. Die gerundete Zahl ist die Rangpunktzahl der Laufbahnprüfung.
+
 (3) Die Rangpunktzahl der fachtheoretischen Studienzeiten wird aus den einzelnen Bewertungen der Modulprüfungen zu den Modulen 1 bis 6, 8 bis 11 und 13 berechnet. In die Berechnung geht die einzelne Bewertung der Modulprüfung zu einem Modul mit der Gewichtung ein, die den in diesem Modul vergebenen Leistungspunkten entspricht. Die berechnete Rangpunktzahl wird auf zwei Nachkommastellen ohne Rundung berechnet.
 
 (4) Die Rangpunktzahl der Module der praxisintegrierenden Studien I und II wird aus den einzelnen Bewertungen der Modulprüfungen zu den Modulen 7 und 12 berechnet. In die Berechnung geht die einzelne Bewertung der Modulprüfung zu einem Modul mit der Gewichtung ein, die den in diesem Modul vergebenen Leistungspunkten entspricht. Die berechnete Rangpunktzahl wird auf zwei Nachkommastellen ohne Rundung berechnet.
@@ -654,7 +739,13 @@ Der Person, die die Laufbahnprüfung bestanden hat, wird zugleich der akademisch
 
 (2) In der Bescheinigung über die erbrachten Studienleistungen sind anzugeben:
 
-1. zu jedem absolvierten Modul a)die Bezeichnung des Moduls,b)die Rangpunkte, die in der Modulprüfung erreicht worden sind, undc)die in dem Modul erworbenen Leistungspunkte sowie die Bezeichnung des Moduls, die Rangpunkte, die in der Modulprüfung erreicht worden sind, und die in dem Modul erworbenen Leistungspunkte sowie
+1. zu jedem absolvierten Modul
+
+a) die Bezeichnung des Moduls,
+
+b) die Rangpunkte, die in der Modulprüfung erreicht worden sind, und
+
+c) die in dem Modul erworbenen Leistungspunkte sowie
 
 2. anerkannte Studien- und Prüfungsleistungen.
 
@@ -676,7 +767,19 @@ Der Person, die die Laufbahnprüfung bestanden hat, wird zugleich der akademisch
 
 1. die Abschlussbezeichnung „Kriminalvollzugsdienst im Bundeskriminalamt (B. A.)“ und
 
-2. die relative Note nach der Bewertungsskala des Europäischen Systems zur Übertragung und Akkumulierung von Studienleistungen bezogen auf die absoluten Noten der oder des einzelnen Studierenden im Vergleich zu allen Studierenden des Studienjahrgangs: a)die Note „A“ für die besten 10 Prozent,b)die Note „B“ für die nächsten 25 Prozent,c)die Note „C“ für die nächsten 30 Prozent,d)die Note „D“ für die nächsten 25 Prozent unde)die Note „E“ für die nächsten 10 Prozent. die Note „A“ für die besten 10 Prozent, die Note „B“ für die nächsten 25 Prozent, die Note „C“ für die nächsten 30 Prozent, die Note „D“ für die nächsten 25 Prozent und die Note „E“ für die nächsten 10 Prozent.
+2. die relative Note nach der Bewertungsskala des Europäischen Systems zur Übertragung und Akkumulierung von Studienleistungen bezogen auf die absoluten Noten der oder des einzelnen Studierenden im Vergleich zu allen Studierenden des Studienjahrgangs:
+
+a) die Note „A“ für die besten 10 Prozent,
+
+b) die Note „B“ für die nächsten 25 Prozent,
+
+c) die Note „C“ für die nächsten 30 Prozent,
+
+d) die Note „D“ für die nächsten 25 Prozent und
+
+e) die Note „E“ für die nächsten 10 Prozent.
+
+Das Diploma Supplement wird in deutscher und in englischer Sprache ausgestellt.
 
 ### § 55 — Bescheid bei Nichtbestehen der Laufbahnprüfung
 
@@ -704,13 +807,31 @@ Jeder Person, die die Laufbahnprüfung nicht bestanden hat, stellt das Prüfungs
 
 (1) Auf Antrag der oder des Studierenden werden folgende Studien- und Prüfungsleistungen anerkannt:
 
-1. Studien- und Prüfungsleistungen, die in anderen Studiengängen erbracht worden sind an a)staatlichen Hochschulen undb)staatlich anerkannten Hochschulen, staatlichen Hochschulen und staatlich anerkannten Hochschulen,
+1. Studien- und Prüfungsleistungen, die in anderen Studiengängen erbracht worden sind an
 
-2. Prüfungsleistungen, die erfolgreich abgelegt worden sind a)an einer öffentlichen Bildungseinrichtung,b)an einer staatlich anerkannten Bildungseinrichtung oderc)vor einem staatlichen Prüfungsausschuss, an einer öffentlichen Bildungseinrichtung, an einer staatlich anerkannten Bildungseinrichtung oder vor einem staatlichen Prüfungsausschuss,
+a) staatlichen Hochschulen und
 
-3. Studien- und Prüfungsleistungen, die erbracht worden sind a)außerhalb einer staatlichen Hochschule oderb)außerhalb einer staatlichen Berufsakademie oder einer staatlich anerkannten Berufsakademie, und außerhalb einer staatlichen Hochschule oder außerhalb einer staatlichen Berufsakademie oder einer staatlich anerkannten Berufsakademie, und
+b) staatlich anerkannten Hochschulen,
 
-4. Studien- und Prüfungsleistungen, die außerhalb der Bundesrepublik Deutschland erbracht worden sind a)an einer staatlichen Hochschule oderb)an einer staatlich anerkannten Hochschule. an einer staatlichen Hochschule oder an einer staatlich anerkannten Hochschule.
+2. Prüfungsleistungen, die erfolgreich abgelegt worden sind
+
+a) an einer öffentlichen Bildungseinrichtung,
+
+b) an einer staatlich anerkannten Bildungseinrichtung oder
+
+c) vor einem staatlichen Prüfungsausschuss,
+
+3. Studien- und Prüfungsleistungen, die erbracht worden sind
+
+a) außerhalb einer staatlichen Hochschule oder
+
+b) außerhalb einer staatlichen Berufsakademie oder einer staatlich anerkannten Berufsakademie, und
+
+4. Studien- und Prüfungsleistungen, die außerhalb der Bundesrepublik Deutschland erbracht worden sind
+
+a) an einer staatlichen Hochschule oder
+
+b) an einer staatlich anerkannten Hochschule.
 
 (2) In dem Antrag hat die oder der Studierende die für die Anerkennung erforderlichen Unterlagen vorzulegen.
 
@@ -788,6 +909,20 @@ Die kriminalpolizeifachliche Qualifizierung für eine Verwendung im Bereich „C
 
 ### § 63 — Verteilung und Inhalt der Module
 
+(1) Die kriminalpolizeifachliche Qualifizierung wird in folgenden Modulen durchgeführt:
+
+|  | Modul | Inhalt |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | Modul 1 | Allgemeine Grundlagen für den Dienst in der Bundesverwaltung und für den Kriminaldienst des Bundes |
+| 2 | Modul 2 | Kriminalität und Strafbarkeit – Basis |
+| 3 | Modul 3 | Aufgaben und Handeln der Kriminalpolizei – Basis |
+| 4 | Modul 4 | Begleitende Berufspraxis |
+| 5 | Modul 5 | Aufgaben und Handeln des Bundeskriminalamts im nationalen, europäischen und internationalen Kontext |
+| 6 | Modul 6 | Cyberkriminalität und informationstechnisch geprägte Ermittlungen |
+| 7 | Modul 7 | Schwere und organisierte Kriminalität sowie Wirtschafts- und Finanzkriminalität |
+| 8 | Modul 8 | Politisch motivierte Kriminalität“ |
+
 (2) Die Hochschule kann festlegen, dass Lehrveranstaltungen eines Moduls oder Teile von Lehrveranstaltungen eines Moduls in ein anderes Modul verschoben werden.
 
 (3) In den Modulen 1 bis 3 und 5 bis 8 werden fachtheoretische polizeispezifische Kenntnisse vermittelt. Den Inhalt dieser Module sowie die weiteren Einzelheiten der Studieninhalte und des Studienverlaufs legt die Hochschule in dem Modulhandbuch „Cyberkriminalität“ fest. Das Modulhandbuch „Cyberkriminalität“ wird auf der Internetseite des Bundeskriminalamts veröffentlicht und zudem in der jeweils geltenden Fassung in Papierform beim Prüfungsamt des Fachbereichs vorgehalten und archiviert. Maßgeblich ist die Fassung, die bei Beginn der kriminalpolizeifachlichen Qualifizierung gilt.
@@ -826,9 +961,17 @@ Die kriminalpolizeifachliche Qualifizierung für eine Verwendung im Bereich „C
 
 (2) Die Prüfung im Polizeitraining besteht aus zwei Teilen. Zu prüfen ist
 
-1. im ersten Teil a)die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken undb)die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken und die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und
+1. im ersten Teil
 
-2. im zweiten Teil a)die Sicherheit im Umgang mit der Dienstwaffe undb)die Treffsicherheit mit der Dienstwaffe. die Sicherheit im Umgang mit der Dienstwaffe und die Treffsicherheit mit der Dienstwaffe.
+a) die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken und
+
+b) die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und
+
+2. im zweiten Teil
+
+a) die Sicherheit im Umgang mit der Dienstwaffe und
+
+b) die Treffsicherheit mit der Dienstwaffe.
 
 (3) Die Prüfung muss bis zum Abschluss des Moduls 8 durchgeführt sein.
 
@@ -931,6 +1074,8 @@ Zur mündlichen Abschlussprüfung wird zugelassen, wer alle Modulprüfungen und 
 1. einer oder einem Angehörigen des höheren Dienstes als Vorsitzende oder Vorsitzendem und
 
 2. einem weiteren Mitglied, das Angehöriger des Fachbereichs ist.
+
+Ein Mitglied der Prüfungskommission muss eine Lehrkraft am Fachbereich Kriminalpolizei der Hochschule sein.
 
 (3) Die Mitglieder der Prüfungskommission sind in ihrer Prüfungstätigkeit unabhängig und nicht weisungsgebunden.
 
@@ -1090,6 +1235,21 @@ Die Qualifizierungsmaßnahme „Ausbildungsverkürzung“ gliedert sich in
 
 ### § 98 — Verteilung und Inhalt der Module
 
+(1) Die Qualifizierungsmaßnahme „Ausbildungsverkürzung“ wird in folgenden Modulen durchgeführt:
+
+|  | Modul | Inhalt |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | Modul 1 | Allgemeine Grundlagen für den Dienst in der Bundesverwaltung und für den Kriminaldienst des Bundes |
+| 2 | Modul 2 | Kriminalität und Strafbarkeit – Basis |
+| 3 | Modul 3 | Aufgaben und Handeln der Polizei – Basis |
+| 4 | Modul 4 | Fachpraxis I – Landespolizeipraktikum |
+| 5 | Modul 5 | Aufgaben und Befugnisse des Bundeskriminalamts im nationalen, europäischen und internationalen Kontext |
+| 6 | Modul 6 | Cyberkriminalität und informationstechnisch geprägte Ermittlungen |
+| 7 | Modul 7 | Schwere und organisierte Kriminalität sowie Wirtschafts- und Finanzkriminalität |
+| 8 | Modul 8 | Politisch motivierte Kriminalität |
+| 9 | Modul 9 | Fachpraxis II – BKA-Praktikum“ |
+
 (2) Die Hochschule kann festlegen, dass Lehrveranstaltungen eines Moduls oder Teile von Lehrveranstaltungen eines Moduls in ein anderes Modul verschoben werden.
 
 (3) In den Modulen 1 bis 3 und 5 bis 8 werden fachtheoretische polizeispezifische Kenntnisse vermittelt. Der Inhalt dieser Module richtet sich nach dem Modulhandbuch „Ausbildungsverkürzung im Bundeskriminalamt“ in der Fassung, die bei Beginn der Qualifizierungsmaßnahme „Ausbildungsverkürzung“ gilt. Das Modulhandbuch „Ausbildungsverkürzung im Bundeskriminalamt“ wird auf der Internetseite des Bundeskriminalamts veröffentlicht und zudem in der jeweils geltenden Fassung in Papierform beim Prüfungsamt des Fachbereichs vorgehalten und archiviert.
@@ -1122,9 +1282,17 @@ Die Qualifizierungsmaßnahme „Ausbildungsverkürzung“ gliedert sich in
 
 (2) Die Prüfung im Polizeitraining besteht aus zwei Teilen. Zu prüfen ist
 
-1. im ersten Teil a)die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken undb)die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken und die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und
+1. im ersten Teil
 
-2. im zweiten Teil a)die Sicherheit im Umgang mit der Dienstwaffe undb)die Treffsicherheit mit der Dienstwaffe. die Sicherheit im Umgang mit der Dienstwaffe und die Treffsicherheit mit der Dienstwaffe.
+a) die Anwendung polizeilicher Handlungsgrundlagen, Techniken und Taktiken und
+
+b) die Sicherheit in der Handhabung von Führungs- und Einsatzmitteln und
+
+2. im zweiten Teil
+
+a) die Sicherheit im Umgang mit der Dienstwaffe und
+
+b) die Treffsicherheit mit der Dienstwaffe.
 
 (3) Die Prüfung muss bis zum Abschluss des Moduls 8 durchgeführt sein.
 
@@ -1231,6 +1399,8 @@ Zur mündlichen Abschlussprüfung wird nur zugelassen, wer alle Modulprüfungen 
 1. einer oder einem Angehörigen des höheren Dienstes als Vorsitzender oder Vorsitzendem und
 
 2. einem weiteren Mitglied, das Angehöriger des Fachbereichs ist.
+
+Ein Mitglied der Prüfungskommission muss eine Lehrkraft am Fachbereich Kriminalpolizei der Hochschule sein.
 
 (3) Die Mitglieder der Prüfungskommission sind in ihrer Prüfungstätigkeit unabhängig und nicht weisungsgebunden.
 
@@ -1352,11 +1522,23 @@ An der Qualifizierungsmaßnahme „Ausbildungsverkürzung“ hat erfolgreich tei
 
 (2) Über das Vorliegen und die Folgen einer Täuschung, eines Täuschungsversuchs, eines Mitwirkens daran oder eines sonstigen Ordnungsverstoßes entscheidet
 
-1. im Studium a)bei den Modulprüfungen das Prüfungsamt undb)bei der Verteidigung der Bachelorarbeit die Prüfungskommission und bei den Modulprüfungen das Prüfungsamt und bei der Verteidigung der Bachelorarbeit die Prüfungskommission und
+1. im Studium
 
-2. in der kriminalpolizeifachlichen Qualifizierung für eine Verwendung im Bereich „Cyberkriminalität“ a)bei den Modulprüfungen das Prüfungsamt undb)bei der mündlichen Abschlussprüfung die Prüfungskommission und bei den Modulprüfungen das Prüfungsamt und bei der mündlichen Abschlussprüfung die Prüfungskommission und
+a) bei den Modulprüfungen das Prüfungsamt und
 
-3. in der Qualifizierungsmaßnahme „Ausbildungsverkürzung“ a)bei den Modulprüfungen das Prüfungsamt undb)bei der mündlichen Abschlussprüfung die Prüfungskommission. bei den Modulprüfungen das Prüfungsamt und bei der mündlichen Abschlussprüfung die Prüfungskommission.
+b) bei der Verteidigung der Bachelorarbeit die Prüfungskommission und
+
+2. in der kriminalpolizeifachlichen Qualifizierung für eine Verwendung im Bereich „Cyberkriminalität“
+
+a) bei den Modulprüfungen das Prüfungsamt und
+
+b) bei der mündlichen Abschlussprüfung die Prüfungskommission und
+
+3. in der Qualifizierungsmaßnahme „Ausbildungsverkürzung“
+
+a) bei den Modulprüfungen das Prüfungsamt und
+
+b) bei der mündlichen Abschlussprüfung die Prüfungskommission.
 
 (3) Das zuständige Prüfungsamt oder die zuständige Prüfungskommission kann je nach Schwere des Verstoßes
 

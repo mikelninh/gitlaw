@@ -14,9 +14,7 @@
 
 (2) Die Aktiengesellschaft führt die Firma "Deutsche Bahn Aktiengesellschaft".
 
-### § 2 — Ausgliederung aus dem Vermögen der Deutsche Bahn
-Aktiengesellschaft, Auflösung der Deutsche Bahn
-Aktiengesellschaft
+### § 2 — Ausgliederung aus dem Vermögen der Deutsche Bahn Aktiengesellschaft, Auflösung der Deutsche Bahn Aktiengesellschaft
 
 (1) Aus der Deutsche Bahn Aktiengesellschaft sind frühestens in drei Jahren, spätestens in fünf Jahren nach ihrer Eintragung im Handelsregister die gemäß § 25 gebildeten Bereiche auf dadurch neu gegründete Aktiengesellschaften auszugliedern.
 
@@ -240,6 +238,8 @@ Die Mitglieder des Vorstandes und des Aufsichtsrates der Deutsche Bahn Aktienges
 
 2. die Kosten, die ihr bei Durchführung von technischen, betrieblichen oder organisatorischen Maßnahmen, die zu einem Personalminderbedarf führen, dadurch entstehen, das Arbeitsverhältnisse, die gemäß § 14 Abs. 2 auf die Gesellschaft übergegangen sind, unkündbar sind. Dies gilt nicht, solange die von Rationalisierungsmaßnahmen betroffenen Arbeitnehmer auf einem anderen Arbeitsplatz in Betrieben der Deutsche Bahn Aktiengesellschaft beschäftigt werden können.
 
+Im Falle des Satzes 1 Nummer 2 werden die Kosten nur für vor dem 1. Januar 2020 vollzogene Rationalisierungsmaßnahmen erstattet.
+
 (6) Absatz 5 Nr. 2 gilt entsprechend für auf Grund des öffentlichen Dienstrechts fortbestehende Dienstverhältnisse der der Deutsche Bahn Aktiengesellschaft zugewiesenen Beamten mit der Maßgabe, daß die Leistungspflicht der Gesellschaft gemäß Absatz 1 für die von Rationalisierungsmaßnahmen betroffenen Beamten entfällt. Die Zuweisung eines Beamten gemäß § 12 Abs. 2 und 3, für den die Leistungspflicht der Deutsche Bahn Aktiengesellschaft entfällt, ist vom Bundeseisenbahnvermögen aufzuheben; § 12 Abs. 9 Satz 1 findet keine Anwendung.
 
 (7) Die Deutsche Bahn Aktiengesellschaft stellt monatlich nachträglich die Höhe der Forderungen gemäß den Absätzen 1 bis 5 fest; außerdem weist sie die gemäß Absatz 6 entfallenden Zahlungen nach und stellt den Saldo fest. Der Saldo ist auszugleichen. Der maßgebende Zeitpunkt, ab welchem Zahlungen und Erstattungen gemäß den Absätzen 1 bis 6 zu leisten sind, ist der Tag der Eintragung der Gesellschaft in das Handelsregister.
@@ -258,6 +258,8 @@ Die Mitglieder des Vorstandes und des Aufsichtsrates der Deutsche Bahn Aktienges
 
 3. im Rahmen der zur Verfügung stehenden Haushaltsmittel für erhöhten Materialaufwand für vorhandene Gegenstände im Sachanlagevermögen im Sinne des § 266 Abs. 2 des Handelsgesetzbuchs zur Angleichung des Ausbaustandes, der technischen Ausstattung und des Produktivitätsniveaus im derzeitigen Bereich des bisherigen Sondervermögens Deutsche Reichsbahn an das Niveau im derzeitigen Bereich des bisherigen Sondervermögens Deutsche Bundesbahn.
 
+Hinsichtlich des vorübergehend erhöhten Personalbedarfs aus Gründen des in den Nummern 2 und 3 genannten Produktivitätsrückstandes gilt § 21 Abs. 5 Nr. 1.
+
 (2) Einzelheiten zur Durchführung des Absatzes 1 werden in Vereinbarungen zwischen der Deutsche Bahn Aktiengesellschaft und dem Bundesministerium für Verkehr und digitale Infrastruktur im Einvernehmen mit dem Bundesministerium der Finanzen geregelt.
 
 (3) Die gemäß Absatz 1 beantragten Zuwendungen sind im einzelnen im jährlich aufzustellenden Wirtschaftsplan der Deutsche Bahn Aktiengesellschaft verbunden mit einer mittelfristigen Investitions- und Personalplanung auf der Grundlage eines jährlich fortzuschreibenden Betriebskonzeptes darzulegen. Die Deutsche Bahn Aktiengesellschaft stimmt die Investitionsplanung mit den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen nach Maßgabe einer entsprechenden Vereinbarung ab. Die notwendigen Rechenwerke können im Auftrag des Bundesministeriums für Verkehr und digitale Infrastruktur und des Bundesministeriums der Finanzen von einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft geprüft werden.
@@ -272,8 +274,7 @@ Die §§ 12, 13, 17, 19, 21 und 22 gelten entsprechend für die nach § 2 Abs. 1
 
 Rechtsverordnungen auf Grund des zweiten Abschnitts dieses Gesetzes bedürfen nicht der Zustimmung des Bundesrates.
 
-## Dritter Abschnitt: Organisation, Wirtschaftsführung
-und -prüfung
+## Dritter Abschnitt: Organisation, Wirtschaftsführung und -prüfung
 
 ### § 25 — Interne Gliederung
 

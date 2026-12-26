@@ -30,6 +30,8 @@ Der Vorstand der Deutschen Post AG ordnet nach
 
 – § 33 Absatz 5, § 34 Absatz 2 Satz 2, § 42 Absatz 1 Satz 2 des Bundesdisziplinargesetzes vom 9. Juli 2001 (BGBl. I S. 1510)
 
+an:
+
 ### § 1 — Befugnisse im Bereich des allgemeinen Beamtenrechts
 
 Den Leiterinnen oder Leitern der selbstständigen Niederlassungen, der Service Niederlassungen und der Geschäftsbereiche Vertrieb sowie bei den Shared Service Centern wird für ihren Zuständigkeitsbereich die Befugnis übertragen,

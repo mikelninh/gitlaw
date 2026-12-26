@@ -1,5 +1,4 @@
-# Verordnung zur Einstellung von Erhebungen nach § 3 des Gesetzes über
-Steuerstatistiken
+# Verordnung zur Einstellung von Erhebungen nach § 3 des Gesetzes über Steuerstatistiken
 
 **Abkürzung:** StStatG1995§3V
 **Ausfertigungsdatum:** 2005-02-21

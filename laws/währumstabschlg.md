@@ -63,8 +63,7 @@ Ansprüche gegen Geldinstitute, die vor dem 9. Mai 1945 im Geschäftsbetrieb ein
 
 (3) Ist ein Geldinstitut nach dem 31. Dezember 1975 zur Erfüllung von Entschädigungsansprüchen aus Auslandsbonds oder von nach dem Abkommen über deutsche Auslandsschulden zu regelnden Verbindlichkeiten verpflichtet und hätte eine Erfüllung vor diesem Zeitpunkt zur Gewährung von Ausgleichsforderungen geführt, so werden die von dem Geldinstitut nach dem 31. Dezember 1975 geleisteten Zahlungen von der Bundesrepublik Deutschland erstattet. § 8 Abs. 3 des Auslandsbonds-Entschädigungsgesetzes vom 10. März 1960 (Bundesgesetzbl. I S. 177) findet Anwendung.
 
-## Abschnitt II: Alte Ansprüche gegen
-Versicherungsunternehmen
+## Abschnitt II: Alte Ansprüche gegen Versicherungsunternehmen
 
 ### § 7 — Versicherungsunternehmen
 
@@ -72,8 +71,7 @@ Versicherungsunternehmen
 
 ## Abschnitt III: Sonstige Vorschriften
 
-### § 8 — Auflösung und Abwicklung öffentlich-rechtlicher
-Geldinstitute
+### § 8 — Auflösung und Abwicklung öffentlich-rechtlicher Geldinstitute
 
 (1) Öffentlich-rechtliche Geldinstitute, die unter § 1 Nr. 2 fallen und ihren Geschäftsbetrieb nicht fortführen, sind aufgelöst. Bis zur Beendigung der Abwicklung (§ 9) bleiben sie in der bisherigen Rechtsform bestehen. Die Beendigung der Abwicklung ist von der zuständigen Aufsichtsbehörde im Bundesanzeiger bekanntzumachen.
 
@@ -105,7 +103,11 @@ Geldinstitute
 
 1. das Geldinstitut die Wertpapiere im Hinblick darauf hinterlegt, daß die Verfügungsberechtigung streitig ist, oder
 
-2. der Präsident des Bundesausgleichsamtes auf die Abführung verzichtet, weila)Umstände dargelegt werden, wonach mit einer baldigen Meldung des Berechtigten oder mit einer Klärung der Verfügungsberechtigung gerechnet werden kann, oder b)die Wertpapiere, Schuldbuchforderungen oder die an ihre Stelle getretenen Werte als wertlos anzusehen sind. Umstände dargelegt werden, wonach mit einer baldigen Meldung des Berechtigten oder mit einer Klärung der Verfügungsberechtigung gerechnet werden kann, oder die Wertpapiere, Schuldbuchforderungen oder die an ihre Stelle getretenen Werte als wertlos anzusehen sind.
+2. der Präsident des Bundesausgleichsamtes auf die Abführung verzichtet, weil
+
+a) Umstände dargelegt werden, wonach mit einer baldigen Meldung des Berechtigten oder mit einer Klärung der Verfügungsberechtigung gerechnet werden kann, oder
+
+b) die Wertpapiere, Schuldbuchforderungen oder die an ihre Stelle getretenen Werte als wertlos anzusehen sind.
 
 (3) Mit der Abführung gemäß Absatz 1 wird das Geldinstitut von seiner Verpflichtung aus früheren Verwahrungsverträgen auch für die in Absatz 2 Nr. 2 Buchstabe b aufgeführten Wertpapiere frei.
 
@@ -129,11 +131,19 @@ Aufgehoben werden
 
 5. § 8 Abs. 4 des Altbanken-Bilanz-Gesetzes vom 10. Dezember 1953 (Gesetz- und Verordnungsblatt für Berlin S. 1488), zuletzt geändert durch das Dritte Umstellungsergänzungsgesetz vom 22. Januar 1964 (Bundesgesetzbl. I S. 33).
 
+6. 7. 8.
+
 ### § 13 — Sonderregelung für Berlin
 
 Im Land Berlin gelten die vorstehenden Bestimmungen mit folgender Maßgabe:
 
-1. Es tretena)in § 1 Nr. 1 an die Stelle der Worte "Geldinstitute im Währungsgebiet (§ 9 Abs. 2 des Währungsgesetzes, § 1 Abs. 1 Nr. 5 des Umstellungsgesetzes, § 1 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz)" die Worte "Geldinstitute (Artikel I Nr. 1 Buchstabe a der Vierten Verordnung zur Neuordnung des Geldwesens (Umstellungsergänzungsverordnung) vom 20. März 1949 - Verordnungsblatt für Groß-Berlin I S. 88 -)"; b)in § 2 Abs. 1 Nr. 1 an die Stelle der Worte "Altgeldguthaben bei Geldinstituten im Währungsgebiet (§ 1 Abs. 1 Nr. 1 des Umstellungsgesetzes, § 4 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz)" die Worte "Altgeldguthaben bei Geldinstituten im betreffenden Gebiet (Artikel 1 Abs. 1 Nr. 1 der Zweiten Verordnung zur Neuordnung des Geldwesens (Umstellungsverordnung) vom 4. Juli 1948 - Verordnungsblatt für Groß-Berlin I S. 374 -)"; c)in § 3 Abs. 6 an die Stelle der Worte "bei Geldinstituten im Währungsgebiet als Altgeldguthaben der Gruppe IV (§ 1 Abs. 1 Nr. 1 Buchstabe d des Umstellungsgesetzes)" die Worte "bei Geldinstituten in Berlin als Altgeldguthaben der Gruppe IV (Artikel 1 Abs. 1 Nr. 1 Buchstabe d der Umstellungsverordnung)". in § 1 Nr. 1 an die Stelle der Worte "Geldinstitute im Währungsgebiet (§ 9 Abs. 2 des Währungsgesetzes, § 1 Abs. 1 Nr. 5 des Umstellungsgesetzes, § 1 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz)" die Worte "Geldinstitute (Artikel I Nr. 1 Buchstabe a der Vierten Verordnung zur Neuordnung des Geldwesens (Umstellungsergänzungsverordnung) vom 20. März 1949 - Verordnungsblatt für Groß-Berlin I S. 88 -)"; in § 2 Abs. 1 Nr. 1 an die Stelle der Worte "Altgeldguthaben bei Geldinstituten im Währungsgebiet (§ 1 Abs. 1 Nr. 1 des Umstellungsgesetzes, § 4 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz)" die Worte "Altgeldguthaben bei Geldinstituten im betreffenden Gebiet (Artikel 1 Abs. 1 Nr. 1 der Zweiten Verordnung zur Neuordnung des Geldwesens (Umstellungsverordnung) vom 4. Juli 1948 - Verordnungsblatt für Groß-Berlin I S. 374 -)"; in § 3 Abs. 6 an die Stelle der Worte "bei Geldinstituten im Währungsgebiet als Altgeldguthaben der Gruppe IV (§ 1 Abs. 1 Nr. 1 Buchstabe d des Umstellungsgesetzes)" die Worte "bei Geldinstituten in Berlin als Altgeldguthaben der Gruppe IV (Artikel 1 Abs. 1 Nr. 1 Buchstabe d der Umstellungsverordnung)".
+1. Es treten
+
+a) in § 1 Nr. 1 an die Stelle der Worte "Geldinstitute im Währungsgebiet (§ 9 Abs. 2 des Währungsgesetzes, § 1 Abs. 1 Nr. 5 des Umstellungsgesetzes, § 1 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz)" die Worte "Geldinstitute (Artikel I Nr. 1 Buchstabe a der Vierten Verordnung zur Neuordnung des Geldwesens (Umstellungsergänzungsverordnung) vom 20. März 1949 - Verordnungsblatt für Groß-Berlin I S. 88 -)";
+
+b) in § 2 Abs. 1 Nr. 1 an die Stelle der Worte "Altgeldguthaben bei Geldinstituten im Währungsgebiet (§ 1 Abs. 1 Nr. 1 des Umstellungsgesetzes, § 4 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz)" die Worte "Altgeldguthaben bei Geldinstituten im betreffenden Gebiet (Artikel 1 Abs. 1 Nr. 1 der Zweiten Verordnung zur Neuordnung des Geldwesens (Umstellungsverordnung) vom 4. Juli 1948 - Verordnungsblatt für Groß-Berlin I S. 374 -)";
+
+c) in § 3 Abs. 6 an die Stelle der Worte "bei Geldinstituten im Währungsgebiet als Altgeldguthaben der Gruppe IV (§ 1 Abs. 1 Nr. 1 Buchstabe d des Umstellungsgesetzes)" die Worte "bei Geldinstituten in Berlin als Altgeldguthaben der Gruppe IV (Artikel 1 Abs. 1 Nr. 1 Buchstabe d der Umstellungsverordnung)".
 
 2. Bei der Anwendung des § 1 Nr. 4 sind Bausparkassen die in der Durchführungsbestimmung Nummer 7 vom 26. Oktober 1950 zur Vierten Verordnung zur Neuordnung des Geldwesens (Umstellungsergänzungsverordnung) vom 20. März 1949 (Westberliner Bausparkassenbestimmung) - Verordnungsblatt für Berlin I S. 494 - aufgeführten Bausparkassen sowie die Landesbausparkasse Berlin und die Bausparkasse Deutsche Bau-Gemeinschaft AG.
 

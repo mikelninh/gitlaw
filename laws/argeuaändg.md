@@ -1,8 +1,4 @@
-# Gesetz zur Regelung der Altschulden
-für gesellschaftliche Einrichtungen, zur Änderung
-des Erblastentilgungsfonds-Gesetzes und zur
-Änderung des Investitionsförderungsgesetzes
-Aufbau Ost
+# Gesetz zur Regelung der Altschulden für gesellschaftliche Einrichtungen, zur Änderung des Erblastentilgungsfonds-Gesetzes und zur Änderung des Investitionsförderungsgesetzes Aufbau Ost
 
 **Abkürzung:** ARGEuaÄndG
 **Ausfertigungsdatum:** 1997-03-06
@@ -13,9 +9,7 @@ Aufbau Ost
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-### Art 1 — Gesetz zur Regelung der Altschulden für
-gesellschaftliche Einrichtungen
-(Altschuldenregelungsgesetz - ARG)
+### Art 1 — Gesetz zur Regelung der Altschulden für gesellschaftliche Einrichtungen (Altschuldenregelungsgesetz - ARG)
 
 -
 

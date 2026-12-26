@@ -1,7 +1,4 @@
-# Verordnung zur Durchführung der Vereinbarung vom 10. Dezember 1964 zur
-Durchführung des Abkommens vom 20. April 1960 zwischen der Bundesrepublik
-Deutschland und dem Vereinigten Königreich Großbritannien und Nordirland über
-Soziale Sicherheit
+# Verordnung zur Durchführung der Vereinbarung vom 10. Dezember 1964 zur Durchführung des Abkommens vom 20. April 1960 zwischen der Bundesrepublik Deutschland und dem Vereinigten Königreich Großbritannien und Nordirland über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkGBRDVbgV
 **Ausfertigungsdatum:** 1967-12-15
@@ -16,7 +13,13 @@ Auf Grund des Artikels 5 Buchstabe a) des Gesetzes vom 15. September 1965 (Bunde
 
 Als Verbindungsstelle für die Familienbeihilfen nach Artikel 2 Abs. (1) Nr. 1 Buchstabe g) der Vereinbarung wird die
 
-- Hauptstelle der Bundesanstalt für Arbeitsvermittlung und Arbeitslosenversicherung (Kindergeldkasse), Nürnberg, und als zuständiger Träger für die Familienbeihilfen nach Artikel 4 Abs. (1) Nr. 7 der Vereinbarung wird die-Bundesanstalt für Arbeitsvermittlung und Arbeitslosenversicherung, Nürnberg, Bundesanstalt für Arbeitsvermittlung und Arbeitslosenversicherung, Nürnberg, bestimmt.
+- Hauptstelle der Bundesanstalt für Arbeitsvermittlung und Arbeitslosenversicherung (Kindergeldkasse), Nürnberg,
+
+und als zuständiger Träger für die Familienbeihilfen nach Artikel 4 Abs. (1) Nr. 7 der Vereinbarung wird die
+
+- Bundesanstalt für Arbeitsvermittlung und Arbeitslosenversicherung, Nürnberg,
+
+bestimmt.
 
 > § 1 Kursivdruck: Vgl. § 243 AFG
 
@@ -33,3 +36,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 (3)
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

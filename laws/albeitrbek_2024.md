@@ -14,3 +14,5 @@ Auf Grund des § 68 Satz 1 bis 3 und des § 114 des Gesetzes über die Alterssic
 2. Der Beitrag in der Alterssicherung der Landwirte beträgt für das Beitrittsgebiet vom 1. Januar 2024 bis zum 30. Juni 2024 monatlich 297 Euro und vom 1. Juli 2024 bis zum 31. Dezember 2024 monatlich 301 Euro.
 
 ### Schlussformel
+
+Bundesministerium für Arbeit und Soziales

@@ -8,11 +8,85 @@
 
 ### Inhaltsübersicht
 
-## Abschnitt 1: Erstreckung auf das in
-Artikel 3 des Einigungsvertrages genannte Gebiet
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Erstreckung |  |  |
+| Abschnitt 1 |  |  |  |
+|  | Erstreckung auf das in Artikel 3 des Einigungsvertrages genannte Gebiet |  |  |
+| § 1 |  | Erstreckung von gewerblichen Schutzrechten und Schutzrechtsanmeldungen |  |
+| § 2 |  | Löschung von eingetragenen Warenzeichen |  |
+| § 3 |  | Widerspruch gegen angemeldete Warenzeichen |  |
+| Abschnitt 2 |  |  |  |
+|  | Erstreckung der in dem in Artikel 3 des Einigungsvertrages genannten Gebiet bestehenden gewerblichen Schutzrechte auf das übrige Bundesgebiet |  |  |
+|  |  | Unterabschnitt 1 |  |
+|  |  |  | Allgemeine Vorschriften |
+| § 4 |  | Erstreckung von gewerblichen Schutzrechten und Schutzrechtsanmeldungen |  |
+| § 5 |  | Anzuwendendes Recht |  |
+|  |  | Unterabschnitt 2 |  |
+|  |  |  | Besondere Vorschriften für Patente |
+| § 6 |  | Wirkung erteilter Patente |  |
+| § 6a |  | Patentdauer |  |
+| § 7 |  | Wirtschaftspatente |  |
+| § 8 |  | Nicht in deutscher Sprache vorliegende Patente |  |
+| § 9 |  | Benutzungsrechte an Ausschließungspatenten |  |
+| § 10 |  | Patentanmeldungen |  |
+| § 11 |  | Recherche |  |
+| § 12 |  | Prüfung erteilter Patente |  |
+| § 13 |  | Einspruchsverfahren in besonderen Fällen |  |
+| § 14 |  | Überleitung von Berichtigungsverfahren |  |
+| § 15 |  | Abzweigung |  |
+|  |  | Unterabschnitt 3 |  |
+|  |  |  | (weggefallen) |
+| §§ 16 bis 19 (weggefallen) |  |  |  |
+|  |  | Unterabschnitt 4 |  |
+|  |  |  | Besondere Vorschriften für Marken |
+| § 20 |  | Löschung eingetragener Marken nach § 10 Abs. 2 des Warenzeichengesetzes |  |
+| § 21 |  | Löschung eingetragener Marken nach § 11 des Warenzeichengesetzes |  |
+| § 22 |  | Prüfung angemeldeter Marken |  |
+| § 23 |  | Bekanntmachung angemeldeter Marken; Widerspruch |  |
+| § 24 |  | Schutzdauer |  |
+| § 25 |  | Übertragung einer Marke; Warenzeichenverbände |  |
+| Abschnitt 3 |  |  |  |
+|  | Übereinstimmende Rechte; Vorbenutzungs- und Weiterbenutzungsrechte |  |  |
+|  |  | Unterabschnitt 1 |  |
+|  |  |  | Erfindungen |
+| § 26 |  | Zusammentreffen von Rechten |  |
+| § 27 |  | Vorbenutzungsrechte |  |
+| § 28 |  | Weiterbenutzungsrechte |  |
+| § 29 |  | Zusammentreffen mit Benutzungsrechten nach § 23 des Patentgesetzes |  |
+|  |  | Unterabschnitt 2 |  |
+|  |  |  | Warenzeichen, Marken und sonstige Kennzeichen |
+| § 30 |  | Warenzeichen und Marken |  |
+| § 31 |  | Sonstige Kennzeichenrechte |  |
+| § 32 |  | Weiterbenutzungsrecht |  |
+| Teil 2 |  |  |  |
+|  | Umwandlung von Herkunftsangaben in Verbandszeichen |  |  |
+| § 33 |  | Umwandlung |  |
+| § 34 |  | Antrag auf Umwandlung |  |
+| § 35 |  | Anwendung des Warenzeichengesetzes |  |
+| § 36 |  | Zusammentreffen von umgewandelten Herkunftsangaben und Warenzeichen |  |
+| § 37 |  | Schutzfähigkeit umgewandelter Herkunftsangaben |  |
+| § 38 |  | Weiterbenutzungsrecht |  |
+| Teil 3 |  |  |  |
+|  | (weggefallen) |  |  |
+| §§ 39 bis 46 (weggefallen) |  |  |  |
+| Teil 4 |  |  |  |
+|  | Änderung von Gesetzen |  |  |
+| § 47 |  | Änderung des Warenzeichengesetzes |  |
+| § 48 |  | Änderung des Gesetzes über die Gebühren des Patentamts und des Patentgerichts |  |
+| Teil 5 |  |  |  |
+|  | Übergangs- und Schlußvorschriften |  |  |
+| § 49 |  | Arbeitnehmererfindungen |  |
+| § 50 |  | Überleitung von Schlichtungsverfahren |  |
+| § 51 |  | Überleitung von Beschwerde- und Nichtigkeitsverfahren |  |
+| § 52 |  | Fristen |  |
+| § 53 |  | Gebühren |  |
+| § 54 |  | Anwendung des Gesetzes gegen den unlauteren Wettbewerb und sonstiger Rechtsvorschriften |  |
+| § 55 |  | Inkrafttreten |  |
 
-### § 1 — Erstreckung von gewerblichen Schutzrechten und
-Schutzrechtsanmeldungen
+## Abschnitt 1: Erstreckung auf das in Artikel 3 des Einigungsvertrages genannte Gebiet
+
+### § 1 — Erstreckung von gewerblichen Schutzrechten und Schutzrechtsanmeldungen
 
 (1) Die am 1. Mai 1992 in der Bundesrepublik Deutschland mit Ausnahme des in Artikel 3 des Einigungsvertrages genannten Gebiets bestehenden gewerblichen Schutzrechte (Patente, Gebrauchsmuster, Halbleiterschutzrechte, Warenzeichen und Dienstleistungsmarken) und Anmeldungen von solchen Schutzrechten werden unter Beibehaltung ihres Zeitrangs auf das in Artikel 3 des Einigungsvertrages genannten Gebiet erstreckt.
 
@@ -34,8 +108,7 @@ Schutzrechtsanmeldungen
 
 ## Unterabschnitt 1: Allgemeine Vorschriften
 
-### § 4 — Erstreckung von gewerblichen Schutzrechten und
-Schutzrechtsanmeldungen
+### § 4 — Erstreckung von gewerblichen Schutzrechten und Schutzrechtsanmeldungen
 
 (1) Die am 1. Mai 1992 in dem in Artikel 3 des Einigungsvertrages genannten Gebiet bestehenden gewerblichen Schutzrechte (Ausschließungspatente und Wirtschaftspatente, Marken) und Anmeldungen von solchen Schutzrechten werden unter Beibehaltung ihres Zeitrangs auf das übrige Bundesgebiet erstreckt.
 
@@ -47,8 +120,7 @@ Schutzrechtsanmeldungen
 
 Unbeschadet der nachfolgenden Bestimmungen sind auf die nach § 4 erstreckten gewerblichen Schutzrechte und Schutzrechtsanmeldungen die bisher für sie geltenden Rechtsvorschriften (Anlage I Kapitel III Sachgebiet E Abschnitt II Nr. 1 § 3 Abs. 1 des Einigungsvertrages vom 31. August 1990, BGBl. 1990 II S. 885, 961) nur noch anzuwenden, soweit es sich um die Voraussetzungen der Schutzfähigkeit und die Schutzdauer handelt. Im übrigen unterliegen sie den mit dem Einigungsvertrag übergeleiteten Vorschriften des Bundesrechts.
 
-## Unterabschnitt 2: Besondere Vorschriften
-für Patente
+## Unterabschnitt 2: Besondere Vorschriften für Patente
 
 ### § 6 — Wirkung erteilter Patente
 
@@ -126,18 +198,15 @@ Berichtigungsverfahren nach § 19 des Patentgesetzes der Deutschen Demokratische
 
 ### (XXXX) §§ 16 bis 19 — (weggefallen)
 
-## Unterabschnitt 4: Besondere Vorschriften
-für Marken
+## Unterabschnitt 4: Besondere Vorschriften für Marken
 
-### § 20 — Löschung eingetragener Marken nach § 10 Abs. 2 des
-Warenzeichengesetzes
+### § 20 — Löschung eingetragener Marken nach § 10 Abs. 2 des Warenzeichengesetzes
 
 (1) Die Löschung einer nach § 4 erstreckten Marke erfolgt von Amts wegen oder auf Antrag nach § 10 Abs. 2 Nr. 2 des Warenzeichengesetzes nur dann, wenn die Marke sowohl nach den bisher anzuwendenden Rechtsvorschriften als auch nach den Vorschriften des Warenzeichengesetzes nicht schutzfähig ist.
 
 (2) Absatz 1 ist auf Anträge auf Entziehung des Schutzes einer nach § 4 erstreckten international registrierten Marke gemäß § 10 der Verordnung über die internationale Registrierung von Fabrik- oder Handelsmarken entsprechend anzuwenden.
 
-### § 21 — Löschung eingetragener Marken nach § 11 des
-Warenzeichengesetzes
+### § 21 — Löschung eingetragener Marken nach § 11 des Warenzeichengesetzes
 
 (1) Die Löschung einer nach § 4 erstreckten Marke, die auf Grund einer in der Zeit vom 1. Juli bis zum Ablauf des 2. Oktober 1990 eingereichten Anmeldung eingetragen worden ist, kann ein Dritter nach § 11 Abs. 1 Nr. 1 des Warenzeichengesetzes auch dann beantragen, wenn das Zeichen für ihn auf Grund einer Anmeldung mit älterem Zeitrang für gleiche oder gleichartige Waren in der Zeichenrolle eingetragen steht und nach § 1 erstreckt worden ist. Einer solchen Eintragung steht eine nach § 1 erstreckte international registrierte Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken gleich.
 
@@ -160,6 +229,8 @@ Warenzeichengesetzes
 1. wer für gleiche oder gleichartige Waren oder Dienstleistungen ein mit dem angemeldeten Zeichen übereinstimmendes Zeichen (§ 31 des Warenzeichengesetzes) mit älterem Zeitrang, das nach § 4 erstreckt worden ist, beim ehemaligen Patentamt der Deutschen Demokratischen Republik angemeldet hat oder
 
 2. wer, soweit das bekanntgemachte Zeichen in der Zeit vom 1. Juli bis zum Ablauf des 2. Oktober 1990 beim ehemaligen Patentamt der Deutschen Demokratischen Republik angemeldet worden ist, für gleiche oder gleichartige Waren ein mit dem angemeldeten Zeichen übereinstimmendes Zeichen (§ 31 des Warenzeichengesetzes) mit älterem Zeitrang, das nach § 1 erstreckt worden ist, beim Deutschen Patentamt angemeldet hat.
+
+Den in Nummer 1 und Nummer 2 bezeichneten früheren Anmeldungen stehen nach § 1 oder § 4 erstreckte international registrierte Marken nach dem Madrider Abkommen über die internationale Registrierung von Marken gleich.
 
 (3) Die Absätze 1 und 2 sind auf Widersprüche nach § 2 der Verordnung über die internationale Registrierung von Fabrik- oder Handelsmarken, die gegen eine nach § 4 erstreckte international registrierte Marke erhoben werden, entsprechend anzuwenden.
 
@@ -197,13 +268,11 @@ Auf die Berechnung der Dauer des Schutzes von nach § 4 erstreckten Marken ist �
 
 (3) (weggefallen)
 
-### § 29 — Zusammentreffen mit Benutzungsrechten nach § 23 des
-Patentgesetzes
+### § 29 — Zusammentreffen mit Benutzungsrechten nach § 23 des Patentgesetzes
 
 Soweit Patente oder Patentanmeldungen, für die eine Lizenzbereitschaftserklärung nach § 23 des Patentgesetzes abgegeben worden ist oder nach § 7 als abgegeben gilt, mit Patenten, Patentanmeldungen oder Gebrauchsmustern in ihrem Schutzbereich übereinstimmen und infolge der Erstreckung nach diesem Gesetz zusammentreffen, können die Inhaber der zuletzt genannten Patente, Patentanmeldungen oder Gebrauchsmuster die Rechte aus diesen Schutzrechten oder Schutzrechtsanmeldungen ohne Rücksicht auf deren Zeitrang gegen denjenigen geltend machen, der nach § 23 Abs. 3 Satz 4 des Patentgesetzes berechtigt ist, die Erfindung zu benutzen. § 28 bleibt unberührt.
 
-## Unterabschnitt 2: Warenzeichen, Marken
-und sonstige Kennzeichen
+## Unterabschnitt 2: Warenzeichen, Marken und sonstige Kennzeichen
 
 ### § 30 — Warenzeichen und Marken
 
@@ -229,8 +298,7 @@ Treffen Warenzeichen oder Marken, die nach diesem Gesetz auf das in Artikel 3 de
 
 Die Wirkung einer nach § 4 auf das übrige Bundesgebiet erstreckten eingetragenen Marke oder Markenanmeldung, die nach § 1 oder § 4 Abs. 1 oder Abs. 2 Nr. 1 des Warenzeichengesetzes von der Eintragung ausgeschlossen wäre, tritt gegen denjenigen nicht ein, der ein mit der Marke übereinstimmendes Zeichen für gleiche oder gleichartige Waren oder Dienstleistungen im übrigen Bundesgebiet bereits vor dem 1. Juli 1990 rechtmäßig benutzt hat. Dieser ist befugt, das Zeichen im gesamten Bundesgebiet zu benutzen, soweit die Benutzung nicht zu einer wesentlichen Beeinträchtigung des Markeninhabers oder der Personen, denen er die Benutzung der Marke gestattet hat, führt, die unter Berücksichtigung aller Umstände des Falles und bei Abwägung der berechtigten Interessen der Beteiligten und der Allgemeinheit unbillig wäre.
 
-## Teil 2: Umwandlung von Herkunftsangaben
-in Verbandszeichen
+## Teil 2: Umwandlung von Herkunftsangaben in Verbandszeichen
 
 ### § 33 — Umwandlung
 
@@ -252,8 +320,7 @@ in Verbandszeichen
 
 Der Antrag auf Umwandlung wird, soweit nachfolgend nichts anders bestimmt ist, als Anmeldung eines Verbandszeichens nach den §§ 17 bis 23 des Warenzeichengesetzes behandelt.
 
-### § 36 — Zusammentreffen von umgewandelten Herkunftsangaben
-und Warenzeichen
+### § 36 — Zusammentreffen von umgewandelten Herkunftsangaben und Warenzeichen
 
 Die §§ 2 und 3, 20 bis 24 und 30 bis 32 sind auf Anträge auf Umwandlung von Herkunftsangaben in Verbandszeichen und als Verbandszeichen eingetragene umgewandelte Herkunftsangaben entsprechend anzuwenden.
 
@@ -301,8 +368,7 @@ Ist Gegenstand des Verfahrens ein nach § 4 erstrecktes Schutzrecht oder eine na
 
 (2) Ist eine Gebühr, die ab dem 1. Mai 1992 fällig wird, bereits vor diesem Zeitpunkt nach den bisherigen Gebührensätzen wirksam entrichtet worden, so gilt die Gebührenschuld als getilgt.
 
-### § 54 — Anwendung des Gesetzes gegen den unlauteren Wettbewerb
-und sonstiger Rechtsvorschriften
+### § 54 — Anwendung des Gesetzes gegen den unlauteren Wettbewerb und sonstiger Rechtsvorschriften
 
 Die Anwendung des Gesetzes gegen den unlauteren Wettbewerb und der allgemeinen Vorschriften über den Erwerb oder die Ausübung von Rechten, wie insbesondere über den Rechtsmißbrauch, wird durch die Bestimmungen dieses Gesetzes nicht berührt.
 

@@ -24,8 +24,7 @@ Dieses Gesetz gilt für Beamtinnen und Beamte
 
 (3) Die Absätze 1 und 2 finden auf die in § 1 Nr. 2 bezeichneten Beamten bei anderweitiger Verwendung außerhalb der Deutschen Bundespost entsprechende Anwendung. Die Verpflichtungen treffen das Unternehmen der Deutschen Bundespost, dem der Beamte zuvor angehört hat.
 
-### § 3 — Vorzeitige Versetzung in den Ruhestand Beamtinnen und Beamte des 
-Bundeseisenbahnvermögens
+### § 3 — Vorzeitige Versetzung in den Ruhestand Beamtinnen und Beamte des Bundeseisenbahnvermögens
 
 (1) Beamtinnen und Beamte des Bundeseisenbahnvermögens, die von Umstrukturierungsmaßnahmen bei der Deutsche Bahn Aktiengesellschaft oder den nach § 2 Abs. 1 sowie § 3 Abs. 3 Satz 1 des Deutsche Bahn Gründungsgesetzes ausgegliederten oder gegründeten Unternehmen betroffen sind, können bis zum 31. Dezember 2006 auf Antrag in den Ruhestand versetzt werden, wenn
 
@@ -47,7 +46,13 @@ Bundeseisenbahnvermögens
 
 3. betriebliche oder betriebswirtschaftliche Belange nicht entgegenstehen und
 
-4. eine der folgenden Voraussetzungen vorliegt: a)die Beamtinnen oder Beamten nach der Versetzung in den Ruhestand eine Tätigkeit im Bundesfreiwilligendienst nach dem Bundesfreiwilligendienstgesetz ableisten wollen,b)die Beamtinnen oder Beamten eine nach Art und Umfang vergleichbare ehrenamtliche Tätigkeit von mindestens 1 000 Einsatzstunden bei einer Körperschaft, die ausschließlich und unmittelbar gemeinnützige, mildtätige oder kirchliche Zwecke im Sinne des Dritten Abschnitts des Zweiten Teils der Abgabenordnung verfolgt, ausüben wollen oderc)die Beamtinnen oder Beamten die Voraussetzungen für eine familienbedingte Beurlaubung nach § 92 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes erfüllen. die Beamtinnen oder Beamten nach der Versetzung in den Ruhestand eine Tätigkeit im Bundesfreiwilligendienst nach dem Bundesfreiwilligendienstgesetz ableisten wollen, die Beamtinnen oder Beamten eine nach Art und Umfang vergleichbare ehrenamtliche Tätigkeit von mindestens 1 000 Einsatzstunden bei einer Körperschaft, die ausschließlich und unmittelbar gemeinnützige, mildtätige oder kirchliche Zwecke im Sinne des Dritten Abschnitts des Zweiten Teils der Abgabenordnung verfolgt, ausüben wollen oder die Beamtinnen oder Beamten die Voraussetzungen für eine familienbedingte Beurlaubung nach § 92 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes erfüllen.
+4. eine der folgenden Voraussetzungen vorliegt:
+
+a) die Beamtinnen oder Beamten nach der Versetzung in den Ruhestand eine Tätigkeit im Bundesfreiwilligendienst nach dem Bundesfreiwilligendienstgesetz ableisten wollen,
+
+b) die Beamtinnen oder Beamten eine nach Art und Umfang vergleichbare ehrenamtliche Tätigkeit von mindestens 1 000 Einsatzstunden bei einer Körperschaft, die ausschließlich und unmittelbar gemeinnützige, mildtätige oder kirchliche Zwecke im Sinne des Dritten Abschnitts des Zweiten Teils der Abgabenordnung verfolgt, ausüben wollen oder
+
+c) die Beamtinnen oder Beamten die Voraussetzungen für eine familienbedingte Beurlaubung nach § 92 Absatz 1 Satz 1 Nummer 1 des Bundesbeamtengesetzes erfüllen.
 
 (2) Das Ruhegehalt der nach Absatz 1 in den Ruhestand versetzten Beamtinnen und Beamten vermindert sich um einen Versorgungsabschlag entsprechend § 14 Abs. 3 des Beamtenversorgungsgesetzes in der bis zum 11. Februar 2009 geltenden Fassung. Die Beamtin oder der Beamte erhält einen Ausgleichsbetrag zum Ruhegehalt in Höhe des für sie oder ihn geltenden Versorgungsabschlags für die gesamte Dauer des Versorgungsbezugs. Der Ausgleichsbetrag ist Bestandteil des Ruhegehalts nach dem Beamtenversorgungsgesetz. Die Aktiengesellschaft, bei der die Beamtin oder der Beamte beschäftigt ist, zahlt an den Bund den jeweiligen Ausgleichsbetrag bis zur Höhe von 10,8 Prozent. Der Ausgleichsbetrag entfällt mit Wirkung für die Zukunft, wenn die Beamtin oder der Beamte nicht innerhalb eines Zeitraums von drei Jahren nach der Versetzung in den Ruhestand nachweist, dass mindestens zwölf Monate im Bundesfreiwilligendienst oder 1 000 Einsatzstunden in einer vergleichbaren ehrenamtlichen Tätigkeit oder Familienpflegetätigkeiten geleistet worden sind.
 
@@ -65,6 +70,59 @@ Bundeseisenbahnvermögens
 
 ### Anlage — (zu § 4 Abs. 4)
 
-1. Der Jahresbetrag der Zahlungsverpflichtung nach § 4 Absatz 4 ist die Summe aus den jährlichen a)Versorgungsbezügen einschließlich 80 Prozent des Kinderzuschlags undb)den Unternehmensbeiträgen nach § 16 Absatz 1 des Postpersonalrechtsgesetzes,jeweils bezogen auf den Einzelfall der Zurruhesetzung nach diesem Gesetz. Versorgungsbezügen einschließlich 80 Prozent des Kinderzuschlags und den Unternehmensbeiträgen nach § 16 Absatz 1 des Postpersonalrechtsgesetzes,
+(Fundstelle: BGBl. I 2017, 1945 – 1946)
 
-2. Zahlungszeiträume nach § 4 Absatz 4 in Jahren: Besoldungsgruppen A 2 bis A 6Ruhegehaltfähige DienstzeitAlterbis 22 Jahreüber 22 Jahreüber 32 Jahre55 Jahre6,136,087,3956 Jahre5,625,596,8857 Jahre5,315,136,1858 Jahre4,344,615,4359 Jahre4,144,114,6960 Jahre3,563,513,9361 Jahre2,932,853,1762 Jahre2,172,112,3963 Jahre1,361,331,60ab 64 Jahre0,990,960,98Besoldungsgruppen A 7 bis A 9Ruhegehaltfähige DienstzeitAlterbis 22 Jahreüber 22 Jahreüber 32 Jahre55 Jahre7,194,626,5756 Jahre6,514,235,8357 Jahre5,823,845,2058 Jahre5,133,424,5959 Jahre4,432,994,0560 Jahre3,702,533,4861 Jahre2,942,063,0162 Jahre2,151,592,3763 Jahre1,331,031,62ab 64 Jahre0,950,680,96Besoldungsgruppen A 10 bis B 3Ruhegehaltfähige DienstzeitAlterbis 22 Jahreüber 22 Jahreüber 32 Jahre55 Jahre4,314,446,7456 Jahre4,004,066,0857 Jahre3,763,675,2958 Jahre3,273,264,5759 Jahre2,892,833,9660 Jahre2,412,393,4061 Jahre2,031,922,8762 Jahre1,521,462,2663 Jahre0,861,021,59ab 64 Jahre0,580,550,95
+1. Der Jahresbetrag der Zahlungsverpflichtung nach § 4 Absatz 4 ist die Summe aus den jährlichen
+
+a) Versorgungsbezügen einschließlich 80 Prozent des Kinderzuschlags und
+
+b) den Unternehmensbeiträgen nach § 16 Absatz 1 des Postpersonalrechtsgesetzes,
+
+jeweils bezogen auf den Einzelfall der Zurruhesetzung nach diesem Gesetz.
+
+2. Zahlungszeiträume nach § 4 Absatz 4 in Jahren:
+
+| Besoldungsgruppen A 2 bis A 6 |  |  |  |
+| --- | --- | --- | --- |
+|  | Ruhegehaltfähige Dienstzeit |  |  |
+| Alter | bis 22 Jahre | über 22 Jahre | über 32 Jahre |
+| 55 Jahre | 6,13 | 6,08 | 7,39 |
+| 56 Jahre | 5,62 | 5,59 | 6,88 |
+| 57 Jahre | 5,31 | 5,13 | 6,18 |
+| 58 Jahre | 4,34 | 4,61 | 5,43 |
+| 59 Jahre | 4,14 | 4,11 | 4,69 |
+| 60 Jahre | 3,56 | 3,51 | 3,93 |
+| 61 Jahre | 2,93 | 2,85 | 3,17 |
+| 62 Jahre | 2,17 | 2,11 | 2,39 |
+| 63 Jahre | 1,36 | 1,33 | 1,60 |
+| ab 64 Jahre | 0,99 | 0,96 | 0,98 |
+
+| Besoldungsgruppen A 7 bis A 9 |  |  |  |
+| --- | --- | --- | --- |
+|  | Ruhegehaltfähige Dienstzeit |  |  |
+| Alter | bis 22 Jahre | über 22 Jahre | über 32 Jahre |
+| 55 Jahre | 7,19 | 4,62 | 6,57 |
+| 56 Jahre | 6,51 | 4,23 | 5,83 |
+| 57 Jahre | 5,82 | 3,84 | 5,20 |
+| 58 Jahre | 5,13 | 3,42 | 4,59 |
+| 59 Jahre | 4,43 | 2,99 | 4,05 |
+| 60 Jahre | 3,70 | 2,53 | 3,48 |
+| 61 Jahre | 2,94 | 2,06 | 3,01 |
+| 62 Jahre | 2,15 | 1,59 | 2,37 |
+| 63 Jahre | 1,33 | 1,03 | 1,62 |
+| ab 64 Jahre | 0,95 | 0,68 | 0,96 |
+
+| Besoldungsgruppen A 10 bis B 3 |  |  |  |
+| --- | --- | --- | --- |
+|  | Ruhegehaltfähige Dienstzeit |  |  |
+| Alter | bis 22 Jahre | über 22 Jahre | über 32 Jahre |
+| 55 Jahre | 4,31 | 4,44 | 6,74 |
+| 56 Jahre | 4,00 | 4,06 | 6,08 |
+| 57 Jahre | 3,76 | 3,67 | 5,29 |
+| 58 Jahre | 3,27 | 3,26 | 4,57 |
+| 59 Jahre | 2,89 | 2,83 | 3,96 |
+| 60 Jahre | 2,41 | 2,39 | 3,40 |
+| 61 Jahre | 2,03 | 1,92 | 2,87 |
+| 62 Jahre | 1,52 | 1,46 | 2,26 |
+| 63 Jahre | 0,86 | 1,02 | 1,59 |
+| ab 64 Jahre | 0,58 | 0,55 | 0,95 |

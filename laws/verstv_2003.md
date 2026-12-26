@@ -10,23 +10,23 @@
 
 Der Versteigerer darf nur auf Grund eines Vertrags in Textform mit dem Inhalt nach Satz 2 versteigern. Der Vertrag muss enthalten:
 
-1.
+1. Vor- und Nachnamen sowie Anschrift des Auftraggebers,
 
-2.
+2. die Bezeichnung der einzelnen zur Versteigerung bestimmten Sachen und Rechte außer bei Sachgesamtheiten, wenn der Auftraggeber auf die Bezeichnung der einzelnen Sachen im Vertrag verzichtet hat,
 
-3.
+3. die Höhe eines vom Auftraggeber zu zahlenden Entgelts,
 
-4.
+4. die Beträge, die der Auftraggeber als Anteil an den Kosten und baren Auslagen der Versteigerung sowie für eine Schätzung und Begutachtung zu zahlen hat,
 
-5.
+5. den Betrag, den der Auftraggeber dem Versteigerer zu zahlen hat, wenn er den Auftrag ganz oder teilweise zurücknimmt,
 
-6.
+6. Angaben darüber,
 
-a)
+a) wie lange der Auftraggeber an den Auftrag gebunden ist,
 
-b)
+b) ob und welche Mindestpreise festgesetzt werden,
 
-c)
+c) ob Gold- und Silbersachen unter dem Gold- oder Silberwert zugeschlagen werden können.
 
 ### § 2 — Verzeichnis
 
@@ -38,25 +38,29 @@ c)
 
 (1) Der Versteigerer hat jede Versteigerung spätestens zwei Wochen vor dem in Aussicht genommenen Versteigerungstermin der zuständigen Behörde schriftlich oder elektronisch mit den Angaben nach Absatz 2 anzuzeigen. Die Behörde kann in Ausnahmefällen, insbesondere bei leicht verderblichem Versteigerungsgut, die Frist auf Antrag abkürzen. Bei der Versteigerung von landwirtschaftlichem Inventar, landwirtschaftlichen und forstwirtschaftlichen Erzeugnissen oder Vieh ist keine Anzeige erforderlich.
 
-(2) In der Anzeige sind neben der Gattung der zu versteigernden Ware und dem Zeitpunkt der Versteigerung die folgenden Angaben zu machen: In den Fällen des § 6 Abs. 1 Satz 1 sind der Anlass der Versteigerung sowie Name und Anschrift der Auftraggeber anzugeben.
+(2) In der Anzeige sind neben der Gattung der zu versteigernden Ware und dem Zeitpunkt der Versteigerung die folgenden Angaben zu machen:
 
-1.
+1. in den Fällen der Versteigerung und der öffentlichen Versteigerung nach § 383 Absatz 2 Satz 2 Nummer 1 des Bürgerlichen Gesetzbuchs der Versteigerungsort,
 
-2.
+2. im Fall der virtuellen öffentlichen Versteigerung nach § 383 Absatz 2 Satz 2 Nummer 2 des Bürgerlichen Gesetzbuchs die Zugangsdaten,
 
-3.
+3. im Fall der hybriden öffentlichen Versteigerung nach § 383 Absatz 2 Satz 2 Nummer 3 des Bürgerlichen Gesetzbuchs der Versteigerungsort und die Zugangsdaten.
+
+In den Fällen des § 6 Abs. 1 Satz 1 sind der Anlass der Versteigerung sowie Name und Anschrift der Auftraggeber anzugeben.
 
 (2a) Erkennt der Versteigerer in den Fällen des § 6 Abs. 1 Satz 1 Nr. 1 und 2 erst nach Erstattung der Anzeige nach Absatz 1, dass einzelne Gegenstände zu dem zu versteigernden Nachlass oder der zur versteigernden Insolvenzmasse oder zum aufgegebenen Geschäftsbetrieb gehören, darf er diese Gegenstände versteigern, wenn er dies der zuständigen Behörde unter Bezugnahme auf die nach Absatz 1 erstattete Anzeige unverzüglich anzeigt.
 
 (3) Eine neue Versteigerung am Ort der vorhergehenden Versteigerung darf erst dann begonnen werden, wenn die vorhergehende Versteigerung mindestens vor fünf Tagen beendet wurde. Keine der Versteigerungen darf die Dauer von sechs Tagen überschreiten. Sofern in einer Versteigerung eine Vielzahl von Versteigerungsobjekten unterschiedlicher Art zur Versteigerung gelangt, die aufgrund ihrer Anzahl nicht innerhalb der Frist des Satzes 2 versteigert werden kann, darf die Versteigerung eine Dauer von zwölf Tagen nicht überschreiten. Die zuständige Behörde kann in Einzelfällen, insbesondere bei Grundstücksversteigerungen, gegebenenfalls nach Einholen einer Stellungnahme bei der örtlich zuständigen Industrie- und Handelskammer, Ausnahmen von den Fristen der Sätze 1 bis 3 zulassen.
 
-(4) Der Versteigerer hat auf Verlangen Zur Ausübung der Befugnisse nach Satz 1 Nr. 1 bis 3 kann sich die Behörde der Industrie- und Handelskammern bedienen. Die Behörde kann die Industrie- und Handelskammer auch auffordern, bis zum dritten Tag vor der Versteigerung eine Stellungnahme abzugeben.
+(4) Der Versteigerer hat auf Verlangen
 
-1.
+1. weitere erforderliche Unterlagen und Informationen herauszugeben,
 
-2.
+2. eine Vorabbesichtigung des Versteigerungsgutes zu ermöglichen,
 
-3.
+3. im Einzelnen nachzuweisen, dass es sich beim Versteigerungsgut um gebrauchte Ware handelt oder hierfür die Ausnahmetatbestände des § 6 Abs. 1 vorliegen.
+
+Zur Ausübung der Befugnisse nach Satz 1 Nr. 1 bis 3 kann sich die Behörde der Industrie- und Handelskammern bedienen. Die Behörde kann die Industrie- und Handelskammer auch auffordern, bis zum dritten Tag vor der Versteigerung eine Stellungnahme abzugeben.
 
 (5) Auf Versteigerungen im Reisegewerbe findet § 56a Abs. 2 der Gewerbeordnung keine Anwendung.
 
@@ -68,19 +72,23 @@ c)
 
 ### § 6 — Ausnahme von den verbotenen Tätigkeiten
 
-(1) Das Verbot der Versteigerung von Waren, die in offenen Verkaufsstellen feilgeboten werden und die ungebraucht sind oder deren bestimmungsgemäßer Gebrauch in ihrem Verbrauch besteht (§ 34b Abs. 6 Nr. 5 Buchstabe b der Gewerbeordnung), gilt nicht, wenn das Versteigerungsgut Die zuständige Behörde kann im Einzelfall nach Anhörung der für den Versteigerungsort zuständigen Industrie- und Handelskammer weitere Ausnahmen zulassen, wenn nicht zu befürchten ist, dass die Versteigerung den Absatz vergleichbarer Waren im Einzelhandel empfindlich beeinträchtigen würde.
+(1) Das Verbot der Versteigerung von Waren, die in offenen Verkaufsstellen feilgeboten werden und die ungebraucht sind oder deren bestimmungsgemäßer Gebrauch in ihrem Verbrauch besteht (§ 34b Abs. 6 Nr. 5 Buchstabe b der Gewerbeordnung), gilt nicht, wenn das Versteigerungsgut
 
-1.
+1. zu einem Nachlass oder einer Insolvenzmasse gehört,
 
-2.
+2. wegen Geschäftsaufgabe veräußert wird,
 
-3.
+3. im Wege der öffentlichen Versteigerung auf Grund gesetzlicher Vorschrift veräußert wird (§ 383 Absatz 2 des Bürgerlichen Gesetzbuchs).
 
-(2) Der Versteigerer darf in den Fällen des Absatzes 1 Satz 1 nicht versteigern, wenn Die für den Versteigerungsort zuständige Behörde kann im Einzelfall unter den Voraussetzungen des Absatzes 1 Satz 2 Ausnahmen zulassen.
+Die zuständige Behörde kann im Einzelfall nach Anhörung der für den Versteigerungsort zuständigen Industrie- und Handelskammer weitere Ausnahmen zulassen, wenn nicht zu befürchten ist, dass die Versteigerung den Absatz vergleichbarer Waren im Einzelhandel empfindlich beeinträchtigen würde.
 
-1.
+(2) Der Versteigerer darf in den Fällen des Absatzes 1 Satz 1 nicht versteigern, wenn
 
-2.
+1. die Versteigerung in räumlichem oder zeitlichem Zusammenhang mit einer anderen Verkaufsveranstaltung steht, es sei denn, es handelt sich um einen Räumungsverkauf wegen Geschäftsaufgabe, oder
+
+2. das Versteigerungsgut zum Zweck der Versteigerung in eine andere Gemeinde verbracht ist; dies gilt nicht, soweit der Versteigerer glaubhaft macht, dass es sich um einen Versteigerungsort im Sinne des § 383 Absatz 2 des Bürgerlichen Gesetzbuchs handelt.
+
+Die für den Versteigerungsort zuständige Behörde kann im Einzelfall unter den Voraussetzungen des Absatzes 1 Satz 2 Ausnahmen zulassen.
 
 ### § 7 — Zuschlag
 
@@ -102,21 +110,21 @@ Die zuständige Behörde kann die Versteigerung ganz oder teilweise untersagen o
 
 (1) Ordnungswidrig im Sinne des § 144 Absatz 2 Nummer 1b der Gewerbeordnung handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 1 Satz 1 ohne Vertrag in Textform versteigert,
 
-2.
+2. entgegen § 2 Abs. 1 Satz 1 ein Verzeichnis nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig anfertigt,
 
-3.
+3. entgegen § 3 Abs. 1 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
 
-4.
+4. entgegen § 3 Abs. 3 Satz 1 eine neue Versteigerung beginnt,
 
-5.
+5. entgegen § 3 Abs. 4 Satz 1 eine Unterlage oder eine Information nicht oder nicht rechtzeitig herausgibt, eine Vorabbesichtigung nicht oder nicht rechtzeitig ermöglicht oder einen Nachweis nicht oder nicht rechtzeitig führt,
 
-6.
+6. (weggefallen)
 
-7.
+7. entgegen § 8 Abs. 1 Satz 1 oder 2 eine Aufzeichnung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht oder
 
-8.
+8. entgegen § 8 Abs. 2 Satz 1 eine Aufzeichnung, eine Unterlage oder einen Beleg nicht oder nicht mindestens drei Jahre aufbewahrt.
 
 (2) Ordnungswidrig im Sinne des § 145 Abs. 2 Nr. 8 der Gewerbeordnung handelt, wer vorsätzlich oder fahrlässig eine in Absatz 1 bezeichnete Handlung in Ausübung eines Reisegewerbes begeht.
 

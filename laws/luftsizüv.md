@@ -48,6 +48,8 @@ Auf Grund des § 17 Abs. 1 des Luftsicherheitsgesetzes vom 11. Januar 2005 (BGBl
 
 3. für Zuverlässigkeitsüberprüfungen nach § 1 Abs. 2 Nr. 4 bei der zuständigen Luftsicherheitsbehörde nach § 2 Abs. 1 Nr. 3.
 
+Die zuständige Luftsicherheitsbehörde kann abweichende Regelungen von Nummer 1 festlegen.
+
 (3) In dem Antrag sind von dem Betroffenen anzugeben:
 
 1. der Familienname einschließlich früherer Namen,
@@ -69,6 +71,30 @@ Auf Grund des § 17 Abs. 1 des Luftsicherheitsgesetzes vom 11. Januar 2005 (BGBl
 9. die Nummer des Personalausweises oder Passes; bei einem Pass oder Passersatz eines Ausländers auch die Bezeichnung des Papiers und des Ausstellers, sowie
 
 10. in der Vergangenheit durchgeführte oder laufende Zuverlässigkeits- oder Sicherheitsüberprüfungen.
+
+Zusätzlich sind anzugeben oder beizufügen:
+
+1. bei Personen im Sinne des § 7 Abs. 1 Nr. 1 und 3 des Luftsicherheitsgesetzes
+
+a) der Name und die Anschrift des Arbeitgebers,
+
+b) die vorgesehene berufliche Tätigkeit und
+
+c) die Flugplätze, die betreten werden sollen;
+
+2. bei Personen im Sinne des § 7 Abs. 1 Nr. 2 des Luftsicherheitsgesetzes
+
+a) der Name und die Anschrift des Arbeitgebers und
+
+b) die vorgesehene berufliche Tätigkeit;
+
+3. bei Personen im Sinne des § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes ein Nachweis zur erteilten oder Angaben zur angestrebten Erlaubnis für Luftfahrer nach § 4 des Luftverkehrsgesetzes;
+
+4. bei Personen im Sinne des § 7 Abs. 1 Nr. 5 des Luftsicherheitsgesetzes
+
+a) die Flugplätze, die betreten werden sollen, und
+
+b) ein Nachweis für die Erforderlichkeit zum Zugang zu nicht allgemein zugänglichen Bereichen eines Flugplatzes.
 
 (4) Der Betroffene ist verpflichtet, auf Verlangen der Luftsicherheitsbehörde
 
@@ -93,6 +119,8 @@ b) weitere Nachweise vorzulegen.
 2. Personen- und Sachfahndungsdateien und
 
 3. polizeilichen Staatsschutzdateien.
+
+Die für den Sitz der Luftsicherheitsbehörde nach Landesrecht zuständige Verfassungsschutzbehörde führt insbesondere eine Abfrage des nachrichtendienstlichen Informationssystems durch.
 
 (4) Soweit dies im Einzelfall erforderlich ist, darf die Luftsicherheitsbehörde auch die folgenden Stellen um Übermittlung von bedeutsamen Informationen für die Beurteilung der Zuverlässigkeit nach dem Luftsicherheitsgesetz ersuchen:
 

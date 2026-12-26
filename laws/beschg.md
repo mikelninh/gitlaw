@@ -8,6 +8,39 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+| Allgemeine Bestimmungen |  |
+| § 1 | Zweck, Anwendungsbereich |
+| § 2 | Beschusstechnische Begriffe |
+| Abschnitt 2 |  |
+| Prüfung und Zulassung |  |
+| § 3 | Beschusspflicht für Feuerwaffen und Böller |
+| § 4 | Ausnahmen von der Beschusspflicht |
+| § 5 | Beschussprüfung |
+| § 6 | Prüfzeichen |
+| § 7 | Zulassung von Schussapparaten, Einsteckläufen und nicht der Beschusspflicht unterliegenden Feuerwaffen, Systemprüfungen von Schussapparaten und der in ihnen zu verwendenden Kartuschenmunition |
+| § 8 | Zulassung von Schreckschuss-, Reizstoff- und Signalwaffen |
+| § 8a | Prüfung und Zulassung von unbrauchbar gemachten Schusswaffen; Verordnungsermächtigung |
+| § 9 | Anzeige, Prüfung, Zulassung von sonstigen Waffen und Kartuschenmunition mit Reizstoffen |
+| § 10 | Zulassung von pyrotechnischer Munition |
+| § 11 | Zulassung sonstiger Munition |
+| § 12 | Überlassen und Verwenden beschuss- oder zulassungspflichtiger Gegenstände |
+| § 13 | Ausnahmen in Einzelfällen |
+| § 14 | Ermächtigungen |
+| Abschnitt 3 |  |
+| Sonstige beschussrechtliche Vorschriften |  |
+| § 15 | Beschussrat |
+| § 16 | (weggefallen) |
+| § 17 | Auskunftspflichten und besondere behördliche Befugnisse im Rahmen der Überwachung |
+| § 18 | Inhaltliche Beschränkungen, Nebenbestimmungen und Anordnungen |
+| § 19 | Rücknahme und Widerruf |
+| § 20 | Zuständigkeiten |
+| § 21 | Bußgeldvorschriften |
+| Abschnitt 4 |  |
+| Übergangsvorschriften |  |
+| § 22 | Übergangsvorschriften |
+
 ## Abschnitt 1: Allgemeine Bestimmungen
 
 ### § 1 — Zweck, Anwendungsbereich
@@ -19,6 +52,8 @@
 2. Munition und
 
 3. sonstigen Waffen
+
+zum Schutz der Benutzer und Dritter bei bestimmungsgemäßer Verwendung.
 
 (2) Dieses Gesetz ist nicht anzuwenden auf
 
@@ -34,6 +69,8 @@
 
 2. bei anderen nicht tragbaren Geräten, in denen zum Antrieb in Hülsen untergebrachte Treibladungen verwendet werden und die für technische Zwecke bestimmt sind, nur die Auslösevorrichtungen und die Teile des Gerätes, die dem Druck der Pulvergase unmittelbar ausgesetzt sind.
 
+Geräte nach Satz 1 Nr. 2 können außerdem der Einzelbeschussprüfung unterzogen werden.
+
 (4) Auf Feuerwaffen, Böller, Geräte, Munition und sonstige Waffen im Sinne des Absatzes 1, die für
 
 1. die obersten Bundes- und Landesbehörden und die Deutsche Bundesbank,
@@ -43,6 +80,8 @@
 3. die Polizeien des Bundes und der Länder,
 
 4. die Zollverwaltung
+
+in den Geltungsbereich dieses Gesetzes verbracht oder hergestellt und ihnen oder ihren Bediensteten im Rahmen ihrer dienstlichen Tätigkeit jeweils überlassen werden, sind, soweit nicht ausdrücklich etwas anderes bestimmt ist, die Vorschriften über die Prüfung und Zulassung nach diesem Gesetz nicht anzuwenden.
 
 (5) Die Bundesregierung kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, eine dem Absatz 4 entsprechende Regelung für sonstige Behörden und Dienststellen des Bundes einschließlich deren Bediensteter im Rahmen ihrer dienstlichen Tätigkeit treffen. Die Bundesregierung kann die Befugnis nach Satz 1 durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, auf eine andere Bundesbehörde übertragen.
 
@@ -58,7 +97,13 @@
 
 (2) Höchstbeanspruchte Teile im Sinne dieses Gesetzes sind die Teile, die dem Gasdruck ausgesetzt sind. Dies sind insbesondere
 
-1. der Lauf; dabei sinda)Austauschläufe Läufe für ein bestimmtes Waffenmodell oder -system, die ohne Nacharbeit ausgetauscht werden können,b)Wechselläufe Läufe, die für eine bestimmte Waffe zum Austausch des vorhandenen Laufs vorgefertigt sind und die noch eingepasst werden müssen,c)Einsteckläufe Läufe ohne eigenen Verschluss, die in die Läufe von Waffen größeren Kalibers eingesteckt werden können; Austauschläufe Läufe für ein bestimmtes Waffenmodell oder -system, die ohne Nacharbeit ausgetauscht werden können, Wechselläufe Läufe, die für eine bestimmte Waffe zum Austausch des vorhandenen Laufs vorgefertigt sind und die noch eingepasst werden müssen, Einsteckläufe Läufe ohne eigenen Verschluss, die in die Läufe von Waffen größeren Kalibers eingesteckt werden können;
+1. der Lauf; dabei sind
+
+a) Austauschläufe Läufe für ein bestimmtes Waffenmodell oder -system, die ohne Nacharbeit ausgetauscht werden können,
+
+b) Wechselläufe Läufe, die für eine bestimmte Waffe zum Austausch des vorhandenen Laufs vorgefertigt sind und die noch eingepasst werden müssen,
+
+c) Einsteckläufe Läufe ohne eigenen Verschluss, die in die Läufe von Waffen größeren Kalibers eingesteckt werden können;
 
 2. der Verschluss als das unmittelbar das Patronen- oder Kartuschenlager oder den Lauf abschließende Teil;
 
@@ -80,7 +125,7 @@
 
 (6) Munition im Sinne dieses Gesetzes ist Munition nach Anlage 1 Abschnitt 1 Unterabschnitt 3 Nr. 1 des Waffengesetzes, darüber hinaus Munition, die der Definition entspricht, jedoch für technische Geräte nach Absatz 1 Nr. 2 oder nach Absatz 4 bestimmt ist.
 
-(7) Soweit dieses Gesetz waffentechnische oder waffenrechtliche Begriffe verwendet, sind die Begriffsbestimmungen des Waffengesetzes in seiner jeweils geltenden Fassung maßgeblich, soweit sie nicht in diesem Gesetz abweichend definiert werden.
+(7) Soweit dieses Gesetz waffentechnische oder waffenrechtliche Begriffe verwendet, sind die Begriffsbestimmungen des Waffengesetzes in seiner jeweils geltenden Fassung maßgeblich, soweit sie nicht in diesem Gesetz abweichend definiert werden. -----
 
 *) Tabelle 5 der Maßtafeln, veröffentlicht im Bundesanzeiger Nr. 38a vom 24. Februar 2000.
 
@@ -100,7 +145,19 @@
 
 2. Schusswaffen mit einem Patronen- oder Kartuschenlager mit einem Durchmesser kleiner als 6 Millimeter und einer Länge kleiner als 7 Millimeter sowie zum einmaligen Gebrauch bestimmte höchstbeanspruchte Teile von Schusswaffen nach § 2 Abs. 2 Satz 2 Nr. 1, soweit die Bauart nach § 7 oder § 8 der Zulassung bedarf,
 
-3. Feuerwaffen, diea)zu Prüf-, Mess- oder Forschungszwecken von wissenschaftlichen Einrichtungen und Behörden, Waffen- oder Munitionsherstellern bestimmt sind, b)vor dem 1. Januar 1891 hergestellt und nicht verändert worden sind, c)aa)vorübergehend nach § 32 Abs. 1 Satz 1 des Waffengesetzes oder bb)zur Lagerung in einem verschlossenen Zolllager in den Geltungsbereich dieses Gesetzes mitgenommen werden oder d)für die in § 1 Abs. 4, auch in Verbindung mit Abs. 5 oder 6, genannten Behörden in den Geltungsbereich dieses Gesetzes verbracht oder hergestellt und ihnen oder ihren Bediensteten im Rahmen ihrer dienstlichen Tätigkeit jeweils überlassen werden, soweit eine diesem Gesetz entsprechende Beschussprüfung durch die jeweils zuständige Stelle sichergestellt ist, zu Prüf-, Mess- oder Forschungszwecken von wissenschaftlichen Einrichtungen und Behörden, Waffen- oder Munitionsherstellern bestimmt sind, vor dem 1. Januar 1891 hergestellt und nicht verändert worden sind, aa)vorübergehend nach § 32 Abs. 1 Satz 1 des Waffengesetzes oder bb)zur Lagerung in einem verschlossenen Zolllager vorübergehend nach § 32 Abs. 1 Satz 1 des Waffengesetzes oder zur Lagerung in einem verschlossenen Zolllager in den Geltungsbereich dieses Gesetzes mitgenommen werden oder für die in § 1 Abs. 4, auch in Verbindung mit Abs. 5 oder 6, genannten Behörden in den Geltungsbereich dieses Gesetzes verbracht oder hergestellt und ihnen oder ihren Bediensteten im Rahmen ihrer dienstlichen Tätigkeit jeweils überlassen werden, soweit eine diesem Gesetz entsprechende Beschussprüfung durch die jeweils zuständige Stelle sichergestellt ist,
+3. Feuerwaffen, die
+
+a) zu Prüf-, Mess- oder Forschungszwecken von wissenschaftlichen Einrichtungen und Behörden, Waffen- oder Munitionsherstellern bestimmt sind,
+
+b) vor dem 1. Januar 1891 hergestellt und nicht verändert worden sind,
+
+c) aa) vorübergehend nach § 32 Abs. 1 Satz 1 des Waffengesetzes oder
+
+bb) zur Lagerung in einem verschlossenen Zolllager
+
+in den Geltungsbereich dieses Gesetzes mitgenommen werden oder
+
+d) für die in § 1 Abs. 4, auch in Verbindung mit Abs. 5 oder 6, genannten Behörden in den Geltungsbereich dieses Gesetzes verbracht oder hergestellt und ihnen oder ihren Bediensteten im Rahmen ihrer dienstlichen Tätigkeit jeweils überlassen werden, soweit eine diesem Gesetz entsprechende Beschussprüfung durch die jeweils zuständige Stelle sichergestellt ist,
 
 4. höchstbeanspruchte Teile von im Fertigungsprozess befindlichen Feuerwaffen nach § 3 Abs. 1 sowie vorgearbeitete höchstbeanspruchte Teile und Laufrohlinge.
 
@@ -138,15 +195,15 @@
 
 (2) In den Fällen des § 4 Abs. 1 Nr. 3 Buchstabe d sind die Gegenstände mit einem Prüfzeichen der jeweils zuständigen Stelle zu versehen.
 
-### § 7 — Zulassung von Schussapparaten, Einsteckläufen und nicht der
-Beschusspflicht unterliegenden Feuerwaffen, Systemprüfungen von
-Schussapparaten und der in ihnen zu verwendenden Kartuschenmunition
+### § 7 — Zulassung von Schussapparaten, Einsteckläufen und nicht der Beschusspflicht unterliegenden Feuerwaffen, Systemprüfungen von Schussapparaten und der in ihnen zu verwendenden Kartuschenmunition
 
 (1) Schussapparate, Zusatzgeräte für diese Apparate, Gasböller, Einsätze für Munition mit kleinerer Abmessung sowie Einsteckläufe ohne eigenen Verschluss für Munition mit dem zulässigen höchsten Gebrauchsgasdruck dürfen als serienmäßig hergestellte Stücke nur dann in den Geltungsbereich dieses Gesetzes verbracht oder gewerbsmäßig hergestellt werden, wenn sie ihrer Bauart und Bezeichnung nach von der zuständigen Stelle zugelassen sind. Gleiches gilt für Feuerwaffen
 
 1. mit einem Patronen- oder Kartuschenlager bis zu 5 Millimeter Durchmesser und bis zu 15 Millimeter Länge oder mit einem Patronen- oder Kartuschenlager kleiner als 6 Millimeter Durchmesser und kleiner als 7 Millimeter Länge, bei denen dem Geschoss eine Bewegungsenergie von nicht mehr als 7,5 Joule (J) erteilt wird, oder
 
 2. zum einmaligen Abschießen von Munition oder eines festen oder flüssigen Treibmittels.
+
+Bei Schussapparaten, die für die Verwendung magazinierter Kartuschen bestimmt sind und in denen der Gasdruck auf einen Kolben als Geräteteil wirkt, gehört zur Bauartzulassung auch eine Systemprüfung, durch die die Eignung der zu verwendenden Kartuschenmunition im Gerät festgelegt wird. Kartuschenmunition zur Verwendung in Geräten nach Satz 3 ist einer Systemprüfung zu unterziehen.
 
 (2) Absatz 1 gilt nicht für Schussapparate, Einsteckläufe und Feuerwaffen, die ein anerkanntes Prüfzeichen eines Staates tragen, mit dem die gegenseitige Anerkennung der Prüfzeichen vereinbart ist.
 
@@ -175,6 +232,8 @@ Schussapparaten und der in ihnen zu verwendenden Kartuschenmunition
 2. Verschießen von Reiz- oder anderen Wirkstoffen oder
 
 3. Verschießen von pyrotechnischer Munition
+
+bestimmt sind, sowie Zusatzgeräte zu diesen Waffen zum Verschießen pyrotechnischer Geschosse dürfen nur dann in den Geltungsbereich dieses Gesetzes verbracht oder gewerbsmäßig hergestellt werden, wenn sie ihrer Bauart und Bezeichnung nach von der zuständigen Stelle im Geltungsbereich dieses Gesetzes zugelassen sind. Der Zulassung nach Satz 1 steht gleich, wenn sie den Rechtsvorschriften eines anderen Mitgliedstaates entsprechen, die dieser der Europäischen Kommission nach Artikel 4 Absatz 2 der Durchführungsrichtlinie (EU) 2019/69 der Kommission vom 16. Januar 2019 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäß der Richtlinie 91/477/EWG des Rates über die Kontrolle des Erwerbs und des Besitzes von Waffen als Maßnahme zur Umsetzung dieser Durchführungsrichtlinie mitgeteilt hat.
 
 (2) Die Zulassung ist zu versagen, wenn
 
@@ -213,6 +272,8 @@ Schussapparaten und der in ihnen zu verwendenden Kartuschenmunition
 3. Gegenstände nach Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 1.2.2 zum Waffengesetz oder
 
 4. Kartuschenmunition mit Reizstoffen
+
+eines bestimmten Modells gewerbsmäßig erstmals herstellen oder in den Geltungsbereich dieses Gesetzes verbringen will, hat dies der zuständigen Stelle zwei Monate vorher schriftlich anzuzeigen. Der Anzeige sind beizufügen ein Muster, eine Beschreibung der Handhabung und der Konstruktion. Die verwendeten Inhaltsstoffe sind zu benennen.
 
 (3) Der Anzeige nach Absatz 2 Satz 1 Nr. 1 bis 3 ist darüber hinaus eine Erklärung des Herstellers oder seines Bevollmächtigten in der Europäischen Union beizufügen,
 
@@ -254,9 +315,13 @@ Schussapparaten und der in ihnen zu verwendenden Kartuschenmunition
 
 (3) Die Zulassung ist zu versagen, wenn % 1.
 
+der Antragsteller oder ein von ihm beauftragtes Fachinstitut nicht die zur Ermittlung der Maße, des Gebrauchsgasdrucks oder der Vergleichswerte erforderlichen Geräte besitzt,
+
 2. der Antragsteller oder ein von ihm beauftragtes Fachinstitut nicht über das zur Bedienung der Prüfgeräte erforderliche Fachpersonal verfügt oder
 
 3. die Prüfung der Munition ergibt, dass ihre Maße, ihr Gasdruck, die in ihr enthaltenen Reiz- oder Wirkstoffe und ihre Bezeichnung nicht den Anforderungen einer Rechtsverordnung nach § 14 Abs. 3 entsprechen.
+
+Die Zulassung wird nach Satz 1 Nr. 1 und 2 nicht versagt, wenn der Antragsteller die Überwachung der Herstellung der zuständigen Behörde übertragen hat.
 
 ### § 12 — Überlassen und Verwenden beschuss- oder zulassungspflichtiger Gegenstände
 
@@ -284,15 +349,53 @@ Die für die Zulassung jeweils zuständige Behörde kann im Einzelfall Ausnahmen
 
 (2) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Durchführung der §§ 7 bis 11
 
-1. zu bestimmen, welche technischen Anforderungena)an die Bauart einer Feuerwaffe oder eines Einstecklaufes nach § 7 Abs. 1 oder § 8 Abs. 2 und 3,b)an einen Gegenstand nach § 9 Abs. 1 und 2,c)an die Zusammensetzung, Beschaffenheit, die Maße und den höchsten Gebrauchsgasdruck von pyrotechnischer Munition nach § 10 Abs. 1 und 3 Nr. 2 undd)an die Beschaffenheit der Prüfgeräte für Patronen- und Kartuschenmunition und Treibladungen nach § 11 Abs. 1 an die Bauart einer Feuerwaffe oder eines Einstecklaufes nach § 7 Abs. 1 oder § 8 Abs. 2 und 3, an einen Gegenstand nach § 9 Abs. 1 und 2, an die Zusammensetzung, Beschaffenheit, die Maße und den höchsten Gebrauchsgasdruck von pyrotechnischer Munition nach § 10 Abs. 1 und 3 Nr. 2 und an die Beschaffenheit der Prüfgeräte für Patronen- und Kartuschenmunition und Treibladungen nach § 11 Abs. 1 sowie welche Anforderungen an die Bezeichnung dieser Gegenstände zu stellen sind,
+1. zu bestimmen, welche technischen Anforderungen
+
+a) an die Bauart einer Feuerwaffe oder eines Einstecklaufes nach § 7 Abs. 1 oder § 8 Abs. 2 und 3,
+
+b) an einen Gegenstand nach § 9 Abs. 1 und 2,
+
+c) an die Zusammensetzung, Beschaffenheit, die Maße und den höchsten Gebrauchsgasdruck von pyrotechnischer Munition nach § 10 Abs. 1 und 3 Nr. 2 und
+
+d) an die Beschaffenheit der Prüfgeräte für Patronen- und Kartuschenmunition und Treibladungen nach § 11 Abs. 1
+
+sowie welche Anforderungen an die Bezeichnung dieser Gegenstände zu stellen sind,
 
 2. die Art und Durchführung der Zulassungsprüfungen und das Verfahren für die Prüfung und Zulassung zu regeln,
 
-3. vorzuschreibena)periodische Kontrollen für Munition nach § 11 Abs. 1,b)Kontrollen für Schussapparate und Einsteckläufe periodische Kontrollen für Munition nach § 11 Abs. 1, Kontrollen für Schussapparate und Einsteckläufe sowie das Verfahren für diese Kontrollen zu regeln,
+3. vorzuschreiben
+
+a) periodische Kontrollen für Munition nach § 11 Abs. 1,
+
+b) Kontrollen für Schussapparate und Einsteckläufe
+
+sowie das Verfahren für diese Kontrollen zu regeln,
 
 4. weitere Feuerwaffen oder Einsteckläufe in die Bauartprüfung und -zulassung einzubeziehen,
 
-5. Vorschriften zu erlassen übera)die Verpflichtung zur Aufbringung eines Zulassungszeichens sowie dessen Art und Form,b)die Verpflichtung von Personen, die Munition im Sinne von § 11 Abs. 1 herstellen oder in den Geltungsbereich dieses Gesetzes verbringen, zur Durchführung von Fabrikationskontrollen,c)Inhalt, Führung, Aufbewahrung und Vorlage von Aufzeichnungen über die in Buchstabe b genannten Kontrollen,d)die Anordnung einer Kontrolle und die Untersagung des weiteren Vertriebs vonaa)zugelassener Munition nach § 11 Abs. 1 durch die zuständige Behörde undbb)zugelassenen Feuerwaffen, Schussapparaten, Einsteckläufen und Einsätzen durch die Physikalisch-Technische Bundesanstalt,wenn diese Gegenstände nicht den vorgeschriebenen Anforderungen entsprechen,e)Ausnahmen von der Zulassung, der Fabrikationskontrolle und der periodischen Kontrolle von Treibladungen nach § 11 Abs. 1, wiedergeladener Munition, Beschussmunition und von Munitionstypen, die für besondere Zwecke oder bestimmte Empfänger hergestellt oder in den Geltungsbereich dieses Gesetzes verbracht werden,f)Anforderungen an den Vertrieb und das Überlassen der in Buchstabe e bezeichneten Munition,g)die Durchführung von Wiederholungsprüfungen für Schussapparate und Böller, die Unterhaltung von Einrichtungen zur Durchführung dieser Prüfungen, die Aufbringung eines Prüfzeichens und dessen Art und Form sowie die Beifügung einer von der Physikalisch-Technischen Bundesanstalt gebilligten Betriebsanleitung. die Verpflichtung zur Aufbringung eines Zulassungszeichens sowie dessen Art und Form, die Verpflichtung von Personen, die Munition im Sinne von § 11 Abs. 1 herstellen oder in den Geltungsbereich dieses Gesetzes verbringen, zur Durchführung von Fabrikationskontrollen, Inhalt, Führung, Aufbewahrung und Vorlage von Aufzeichnungen über die in Buchstabe b genannten Kontrollen, die Anordnung einer Kontrolle und die Untersagung des weiteren Vertriebs vonaa)zugelassener Munition nach § 11 Abs. 1 durch die zuständige Behörde undbb)zugelassenen Feuerwaffen, Schussapparaten, Einsteckläufen und Einsätzen durch die Physikalisch-Technische Bundesanstalt, zugelassener Munition nach § 11 Abs. 1 durch die zuständige Behörde und zugelassenen Feuerwaffen, Schussapparaten, Einsteckläufen und Einsätzen durch die Physikalisch-Technische Bundesanstalt, wenn diese Gegenstände nicht den vorgeschriebenen Anforderungen entsprechen, Ausnahmen von der Zulassung, der Fabrikationskontrolle und der periodischen Kontrolle von Treibladungen nach § 11 Abs. 1, wiedergeladener Munition, Beschussmunition und von Munitionstypen, die für besondere Zwecke oder bestimmte Empfänger hergestellt oder in den Geltungsbereich dieses Gesetzes verbracht werden, Anforderungen an den Vertrieb und das Überlassen der in Buchstabe e bezeichneten Munition, die Durchführung von Wiederholungsprüfungen für Schussapparate und Böller, die Unterhaltung von Einrichtungen zur Durchführung dieser Prüfungen, die Aufbringung eines Prüfzeichens und dessen Art und Form sowie die Beifügung einer von der Physikalisch-Technischen Bundesanstalt gebilligten Betriebsanleitung.
+5. Vorschriften zu erlassen über
+
+a) die Verpflichtung zur Aufbringung eines Zulassungszeichens sowie dessen Art und Form,
+
+b) die Verpflichtung von Personen, die Munition im Sinne von § 11 Abs. 1 herstellen oder in den Geltungsbereich dieses Gesetzes verbringen, zur Durchführung von Fabrikationskontrollen,
+
+c) Inhalt, Führung, Aufbewahrung und Vorlage von Aufzeichnungen über die in Buchstabe b genannten Kontrollen,
+
+d) die Anordnung einer Kontrolle und die Untersagung des weiteren Vertriebs von
+
+aa) zugelassener Munition nach § 11 Abs. 1 durch die zuständige Behörde und
+
+bb) zugelassenen Feuerwaffen, Schussapparaten, Einsteckläufen und Einsätzen durch die Physikalisch-Technische Bundesanstalt,
+
+wenn diese Gegenstände nicht den vorgeschriebenen Anforderungen entsprechen,
+
+e) Ausnahmen von der Zulassung, der Fabrikationskontrolle und der periodischen Kontrolle von Treibladungen nach § 11 Abs. 1, wiedergeladener Munition, Beschussmunition und von Munitionstypen, die für besondere Zwecke oder bestimmte Empfänger hergestellt oder in den Geltungsbereich dieses Gesetzes verbracht werden,
+
+f) Anforderungen an den Vertrieb und das Überlassen der in Buchstabe e bezeichneten Munition,
+
+g) die Durchführung von Wiederholungsprüfungen für Schussapparate und Böller, die Unterhaltung von Einrichtungen zur Durchführung dieser Prüfungen, die Aufbringung eines Prüfzeichens und dessen Art und Form sowie die Beifügung einer von der Physikalisch-Technischen Bundesanstalt gebilligten Betriebsanleitung.
+
+Soweit die Rechtsverordnung Schussapparate betrifft, ergeht sie im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales.
 
 (3) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Abwehr von Gefahren für Leben oder Gesundheit von Menschen die zulässigen höchsten normalen und überhöhten Gebrauchsgasdrücke, die Mindestgasdrücke, die Höchst- und Mindestenergien und die Bezeichnung der Munition und der Treibladungen nach § 11 Abs. 1 festzulegen. Munition, die auf Grund ihrer Beschaffenheit eine schwere gesundheitliche Schädigung herbeiführt, die über die mit der üblichen mechanischen Wirkung verbundene Schädigung hinausgeht, sowie Reiz- und Wirkstoffe, die anhaltende gesundheitliche Schäden verursachen, dürfen nicht zugelassen werden.
 
@@ -303,6 +406,8 @@ Die für die Zulassung jeweils zuständige Behörde kann im Einzelfall Ausnahmen
 2. Gegenständen, die aus wesentlichen Teilen von Schusswaffen hergestellt werden, oder
 
 3. Munition
+
+Anzeigen zu erstatten und den Anzeigen bestimmte Unterlagen oder Muster der bezeichneten Gegenstände beizufügen sind.
 
 (5) Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zur Abwehr von Gefahren für Leben oder Gesundheit von Menschen vorzuschreiben, dass
 
@@ -315,6 +420,8 @@ Die für die Zulassung jeweils zuständige Behörde kann im Einzelfall Ausnahmen
 1. Gegenstände im Sinne von Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 1.2.1, 1.2.2 und 2.2.1 zum Waffengesetz und über die Beschaffenheit und die Kennzeichnung von Geschossen, Kartuschenmunition oder sonstigen Gegenständen mit Reizstoffen und
 
 2. die Zusammensetzung und höchstzulässige Menge von Reizstoffen im Sinne von Anlage 1 Abschnitt 1 Unterabschnitt 2 Nr. 1.2.2 zum Waffengesetz
+
+zu erlassen und die für die Prüfung zuständige Stelle zu bestimmen.
 
 ## Abschnitt 3: Sonstige beschussrechtliche Vorschriften
 
@@ -335,6 +442,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 2. alle zur Erfüllung ihrer Aufgaben erforderlichen Prüfungen einschließlich der Entnahme von Proben durchzuführen,
 
 3. die zur Erfüllung ihrer Aufgaben erforderlichen Unterlagen einzusehen und hieraus Ablichtungen oder Abschriften zu fertigen.
+
+Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung können Maßnahmen nach Satz 1 auch in Wohnräumen und zu jeder Tages- und Nachtzeit getroffen werden. Der Betreiber ist verpflichtet, Maßnahmen nach Satz 1 Nr. 1 und 2 und nach Satz 2 zu dulden, die mit der Überwachung beauftragten Personen zu unterstützen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, sowie die erforderlichen Geschäftsunterlagen auf Verlangen vorzulegen. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
 (3) Aus begründetem Anlass kann die zuständige Behörde anordnen, dass der Inhaber der tatsächlichen Gewalt über einen diesem Gesetz unterliegenden Gegenstand ihr diesen binnen angemessener, von ihr zu bestimmender Frist zur Prüfung vorzeigt.
 
@@ -384,6 +493,8 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 4. die prüfende oder zulassende Stelle.
 
+Soweit andere Stellen als die Physikalisch-Technische Bundesanstalt für die Prüfung oder Zulassung nach den §§ 7 bis 11 zuständig sind, haben diese die hierfür erforderlichen Meldungen über die durchgeführten Prüfungen und Zulassungen an die Physikalisch-Technische Bundesanstalt zu machen. Die Liste ist bei der Physikalisch-Technischen Bundesanstalt während der Dienststunden auszulegen. Auf Verlangen eines Dritten ist diesem gegen Kostenerstattung eine Abschrift oder Vervielfältigung zu überlassen.
+
 ### § 21 — Bußgeldvorschriften
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
@@ -410,7 +521,13 @@ Das Bundesministerium des Innern, für Bau und Heimat wird ermächtigt, durch Re
 
 10. einer vollziehbaren Auflage nach § 18 Abs. 1 zuwiderhandelt, wenn diese nicht bereits nach einer anderen Vorschrift bewehrt ist, oder
 
-11. einer Rechtsverordnung nacha)§ 14 Abs. 2 Satz 1 Nr. 3 oder 5 Buchstabe a, b, d, f oder g oderb)§ 14 Abs. 2 Satz 1 Nr. 5 Buchstabe c § 14 Abs. 2 Satz 1 Nr. 3 oder 5 Buchstabe a, b, d, f oder g oder § 14 Abs. 2 Satz 1 Nr. 5 Buchstabe c oder einer auf Grund einer Rechtsverordnung erlassenen vollziehbaren Anordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
+11. einer Rechtsverordnung nach
+
+a) § 14 Abs. 2 Satz 1 Nr. 3 oder 5 Buchstabe a, b, d, f oder g oder
+
+b) § 14 Abs. 2 Satz 1 Nr. 5 Buchstabe c
+
+oder einer auf Grund einer Rechtsverordnung erlassenen vollziehbaren Anordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 3, 4, 7, 8, 9 oder 11 Buchstabe b mit einer Geldbuße bis zu zwanzigtausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 

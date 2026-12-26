@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Dürer-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Dürer-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1972
 **Ausfertigungsdatum:** 1972-11-15
@@ -20,12 +19,34 @@ Deutschen Mark (Dürer-Gedenkmünze)
 
 (6) Die Bildseite zeigt in der oberen Hälfte des Feldes das Monogramm Albrecht Dürers "A D", darunter die Aufschrift
 
+"ALBRECHT DÜRER"
+
+und die Jahreszahlen "1471 1528".
+
 (7) Im gleichen Stil wie die Bildseite ist auch die Wertseite gestaltet. In der oberen Hälfte des Feldes steht der Bundesadler, im Mittelfeld die Aufschrift
 
+"BUNDESREPUBLIK DEUTSCHLAND",
+
+darunter die Wertziffer "5" und die Wertbezeichnung
+
+"DEUTSCHE MARK".
+
+Die in 19 und 71 geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "D" des Bayerischen Hauptmünzamtes befindet sich am äußeren Rand des Bogens der Wertziffer.
+
 (8) Der glatte Münzrand trägt die vertiefte Inschrift
+
+"DER ALLER EDELST SINN DER MENSCHEN IST SEHEN".
+
+Zwischen den Worten "SEHEN" und "DER" ist ein kleiner Punkt eingeprägt.
 
 (9) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister für Wirtschaft und Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1972, 2084

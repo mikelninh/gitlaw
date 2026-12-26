@@ -52,6 +52,8 @@
 
 5. die Verwendung des Bilanzgewinns.
 
+Die Beschlüsse des Verwaltungsrats ergehen mit einfacher Mehrheit. Bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden. Die oder der Vorsitzende ist berechtigt, einem nach Satz 5 gefassten Beschluss zu widersprechen (Vetorecht), wenn sie oder er der Auffassung ist, dass der Beschluss wichtigen Interessen des Bundes nicht gerecht wird, insbesondere im Widerspruch zu den der Bundesanstalt übertragenen Aufgaben steht. Die Ausübung des Vetorechts soll auf Beschlüsse mit erheblichen finanziellen Auswirkungen für die Bundesanstalt beschränkt werden. Beschließt der Verwaltungsrat mit der Mehrheit seiner Mitglieder, das Vetorecht der oder des Vorsitzenden zurückzuweisen, entscheidet das Bundesministerium der Finanzen auf Vorlage der oder des Vorsitzenden. Sofern das Vetorecht nicht zurückgewiesen wird, gilt die Vorlage der oder des Vorsitzenden als beschlossen.
+
 (3) Der Verwaltungsrat besteht aus
 
 1. der oder dem Vorsitzenden, die oder der vom Bundesministerium der Finanzen entsandt wird,
@@ -61,6 +63,8 @@
 3. bis zu fünf Mitgliedern des Deutschen Bundestages, darunter die oder der Vorsitzende der Kommission des Ältestenrates für Bau- und Raumangelegenheiten des Deutschen Bundestages, und
 
 4. bis zu vier weiteren sachverständigen Personen.
+
+Die Mitglieder des Verwaltungsrats werden durch das Bundesministerium der Finanzen für eine Amtszeit von vier Jahren berufen. Die in Satz 1 Nummer 3 genannten Mitglieder des Deutschen Bundestages werden vom Deutschen Bundestag vorgeschlagen; sie werden für die Dauer der Wahlperiode des Deutschen Bundestages in den Verwaltungsrat berufen und bleiben nach Ende der Wahlperiode des Deutschen Bundestages noch so lange im Amt, bis die neuen Mitglieder berufen worden sind. Eine erneute Berufung ist möglich. Die in Satz 1 Nummer 4 genannten sachverständigen Personen werden im Einvernehmen mit dem Haushaltsausschuss und dem Ausschuss für Wohnen, Stadtentwicklung, Bauwesen und Kommunen des Deutschen Bundestages berufen. Näheres regelt die Geschäftsordnung.
 
 (4) Das Bundesministerium der Finanzen erlässt die Satzung der Bundesanstalt. In die Satzung sind insbesondere Bestimmungen aufzunehmen über
 
@@ -74,6 +78,8 @@
 
 5. die Wirtschaftsführung einschließlich Buchführung und Rechnungslegung.
 
+Die Satzung wird im Bundesanzeiger veröffentlicht.
+
 ### § 5 — Rechtsstellung der Vorstandsmitglieder
 
 (1) Die Mitglieder des Vorstandes werden für die Dauer von bis zu fünf Jahren berufen. Verlängerungen sind zulässig. Die Mitglieder des Vorstandes sollen in einem öffentlich-rechtlichen Amtsverhältnis gemäß den Bestimmungen der Absätze 2 bis 7 stehen.
@@ -81,6 +87,10 @@
 (2) Die Mitglieder des Vorstandes werden von der Bundespräsidentin oder vom Bundespräsidenten auf Vorschlag der Bundesministerin oder des Bundesministers der Finanzen ernannt. Das Amtsverhältnis der Mitglieder des Vorstandes beginnt mit der Aushändigung der Ernennungsurkunde, wenn nicht in der Urkunde ein späterer Tag bestimmt ist. Es endet mit Ablauf der Amtszeit, Erreichen der Altersgrenze des § 51 Abs. 1 und 2 des Bundesbeamtengesetzes oder mit der Entlassung. Die Bundespräsidentin oder der Bundespräsident entlässt ein Mitglied des Vorstandes auf dessen Verlangen oder auf Beschluss der Bundesregierung bei gestörtem Vertrauensverhältnis oder aus wichtigem Grund. Vor dem Beschluss ist dem Mitglied des Vorstandes Gelegenheit zur Stellungnahme zu geben. Im Falle der Beendigung des Amtsverhältnisses erhält das Mitglied des Vorstandes eine von der Bundespräsidentin oder dem Bundespräsidenten vollzogene Urkunde. Die Entlassung auf Verlangen wird mit der Aushändigung der Urkunde wirksam, wenn in ihr nicht ausdrücklich ein späterer Tag bestimmt ist. Die Entlassung aus wichtigem Grund oder bei gestörtem Vertrauensverhältnis wird mit dem Vollzug des Beschlusses der Bundesregierung wirksam, wenn sie sie nicht ausdrücklich für einen späteren Tag beschließt.
 
 (3) Die Mitglieder des Vorstandes leisten nach Aushändigung der Ernennungsurkunde vor der Bundesministerin oder dem Bundesminister der Finanzen folgenden Eid:
+
+"Ich schwöre, das Grundgesetz für die Bundesrepublik Deutschland und alle in der Bundesrepublik Deutschland geltenden Gesetze zu wahren und meine Amtspflichten gewissenhaft zu erfüllen, so wahr mir Gott helfe."
+
+Der Eid kann auch ohne religiöse Beteuerung geleistet werden.
 
 (4) Im Übrigen werden die Rechtsverhältnisse der Mitglieder des Vorstandes durch Verträge geregelt, die das Bundesministerium der Finanzen mit den Mitgliedern des Vorstandes schließt.
 
@@ -107,6 +117,8 @@
 - eine Überleitungsrechnung auf Einnahmen und Ausgaben einschließlich der Investitionsplanung,
 
 - eine Personalplanung
+
+umfasst. In den Wirtschaftsplan können Mittel zur Bildung von Rücklagen eingestellt werden. Geschäftsjahr ist das Kalenderjahr. Einzelheiten regelt die Satzung.
 
 (2) Der Wirtschaftsplan bedarf der Genehmigung des Verwaltungsrats. Die Abführung an den Bundeshaushalt erfolgt auf der Grundlage des Wirtschaftsplanes. Die Höhe der Abführung soll sich am Jahresüberschuss der Bundesanstalt orientieren.
 

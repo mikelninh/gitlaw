@@ -3,6 +3,7 @@
 **Abkürzung:** WindSeeG
 **Ausfertigungsdatum:** 2016-10-13
 **Stand:** Zuletzt geändert durch Art. 6 G v. 29.3.2026 I Nr. 84
+**Hinweis:** Zur Umsetzung der BVerfGE v. 30.6.2020 I 1993 - 1 BvR 1679/17 wurde § 10a dieses G durch Art. 1 Nr. 10 G v. 3.12.2020 I 2682 mWv 10.12.2020 eingeführt (vgl. BT-Drucksache 19/24039).
 
 ---
 
@@ -42,6 +43,8 @@
 
 3. ab dem Jahr 2027 jährlich grundsätzlich 4 000 Megawatt.
 
+Das genaue Ausschreibungsvolumen und die Verteilung des Ausschreibungsvolumens auf Gebiete und Flächen regelt der Flächenentwicklungsplan nach § 5.
+
 (2) Die zur Ausschreibung kommenden Flächen, einschließlich Beschleunigungsflächen, sollen grundsätzlich eine zu installierende Leistung von 500 bis 2 000 Megawatt erlauben.
 
 (3) Zentral voruntersuchte Flächen werden ab dem Jahr 2023 jährlich zum Gebotstermin 1. August entsprechend den Festlegungen des Flächenentwicklungsplans und mit der in der Eignungsfeststellung nach § 12 Absatz 5 festgestellten zu installierenden Leistung ausgeschrieben.
@@ -62,7 +65,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 5. „Flächen“ Bereiche innerhalb von Gebieten, auf denen Windenergieanlagen auf See, die an das Netz angeschlossen werden, in räumlichem Zusammenhang errichtet werden sollen und für die deshalb eine gemeinsame Ausschreibung erfolgt,
 
-6. „Offshore-Anbindungsleitungen“ Anbindungsleitungen von den Netzverknüpfungspunkten an Land zu a)den Verknüpfungspunkten zur direkten Anbindung von Windenergieanlagen auf See an die Konverter- oder Umspannplattformen der Übertragungsnetzbetreiber oderb)den Umspannanlagen der Betreiber von Windenergieanlagen auf See,jeweils einschließlich der land- und seeseitig erforderlichen technischen und baulichen Nebeneinrichtungen, die unmittelbar und ausschließlich der Errichtung und dem Betrieb der Anbindungsleitungen im Sinne des § 17d Absatz 1 Satz 1 des Energiewirtschaftsgesetzes dienen, den Verknüpfungspunkten zur direkten Anbindung von Windenergieanlagen auf See an die Konverter- oder Umspannplattformen der Übertragungsnetzbetreiber oder den Umspannanlagen der Betreiber von Windenergieanlagen auf See,
+6. „Offshore-Anbindungsleitungen“ Anbindungsleitungen von den Netzverknüpfungspunkten an Land zu
+
+a) den Verknüpfungspunkten zur direkten Anbindung von Windenergieanlagen auf See an die Konverter- oder Umspannplattformen der Übertragungsnetzbetreiber oder
+
+b) den Umspannanlagen der Betreiber von Windenergieanlagen auf See,
+
+jeweils einschließlich der land- und seeseitig erforderlichen technischen und baulichen Nebeneinrichtungen, die unmittelbar und ausschließlich der Errichtung und dem Betrieb der Anbindungsleitungen im Sinne des § 17d Absatz 1 Satz 1 des Energiewirtschaftsgesetzes dienen,
 
 7. „Pilotwindenergieanlage auf See“ die jeweils ersten drei Windenergieanlagen auf See eines Typs, mit denen nachweislich eine wesentliche, weit über den Stand der Technik hinausgehende Innovation erprobt wird; die Innovation kann insbesondere die Generatorleistung, den Rotordurchmesser, die Nabenhöhe, den Turmtypen oder die Gründungsstruktur betreffen,
 
@@ -79,6 +88,8 @@ Im Sinn dieses Gesetzes ist oder sind
 13. „zentral voruntersuchte Flächen“ Flächen, für die eine zentrale Voruntersuchung nach Teil 2 Abschnitt 2 durch die für die Voruntersuchung zuständige Stelle vor dem Ausschreibungstermin durchgeführt wurde, und
 
 14. „zugewiesene Netzanbindungskapazität“ das Recht, eine bestimmte Offshore-Anbindungsleitung bis zu einer bestimmten Leistung für die Übertragung von elektrischer Energie aus Windenergieanlagen auf See zu nutzen.
+
+Amtlicher Hinweis: Zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ## Abschnitt 1: Flächenentwicklungsplan
 
@@ -124,11 +135,27 @@ Im Sinn dieses Gesetzes ist oder sind
 
 11. standardisierte Technikgrundsätze und Planungsgrundsätze.
 
+Darüber hinaus kann der Flächenentwicklungsplan wesentliche Zwischenschritte für den gemeinsamen Realisierungsfahrplan nach § 17d Absatz 2 des Energiewirtschaftsgesetzes vorgeben.
+
 (2) Der Flächenentwicklungsplan kann
 
-1. Folgendes festlegen: a)küstennah außerhalb von Gebieten Testfelder für insgesamt höchstens 40 Quadratkilometer; Testfelder können im Küstenmeer nur festgelegt werden, wenn das Land den Bereich als möglichen Gegenstand des Flächenentwicklungsplans und zumindest teilweise zu Testzwecken ausgewiesen hat; wird ein Testfeld tatsächlich nicht oder in nur unwesentlichem Umfang genutzt, kann ein späterer Flächenentwicklungsplan die Festlegung des Testfeldes aufheben und stattdessen Gebiete und Flächen einschließlich Beschleunigungsflächen, festlegen,b)die Kalenderjahre, in denen auf den festgelegten Testfeldern jeweils erstmals Pilotwindenergieanlagen auf See, Windenergieanlagen auf See oder sonstige Energiegewinnungsanlagen und die entsprechende Testfeld-Anbindungsleitung in Betrieb genommen werden sollen, undc)die Kapazität der entsprechenden Testfeld-Anbindungsleitung; küstennah außerhalb von Gebieten Testfelder für insgesamt höchstens 40 Quadratkilometer; Testfelder können im Küstenmeer nur festgelegt werden, wenn das Land den Bereich als möglichen Gegenstand des Flächenentwicklungsplans und zumindest teilweise zu Testzwecken ausgewiesen hat; wird ein Testfeld tatsächlich nicht oder in nur unwesentlichem Umfang genutzt, kann ein späterer Flächenentwicklungsplan die Festlegung des Testfeldes aufheben und stattdessen Gebiete und Flächen einschließlich Beschleunigungsflächen, festlegen, die Kalenderjahre, in denen auf den festgelegten Testfeldern jeweils erstmals Pilotwindenergieanlagen auf See, Windenergieanlagen auf See oder sonstige Energiegewinnungsanlagen und die entsprechende Testfeld-Anbindungsleitung in Betrieb genommen werden sollen, und die Kapazität der entsprechenden Testfeld-Anbindungsleitung;
+1. Folgendes festlegen:
+
+a) küstennah außerhalb von Gebieten Testfelder für insgesamt höchstens 40 Quadratkilometer; Testfelder können im Küstenmeer nur festgelegt werden, wenn das Land den Bereich als möglichen Gegenstand des Flächenentwicklungsplans und zumindest teilweise zu Testzwecken ausgewiesen hat; wird ein Testfeld tatsächlich nicht oder in nur unwesentlichem Umfang genutzt, kann ein späterer Flächenentwicklungsplan die Festlegung des Testfeldes aufheben und stattdessen Gebiete und Flächen einschließlich Beschleunigungsflächen, festlegen,
+
+b) die Kalenderjahre, in denen auf den festgelegten Testfeldern jeweils erstmals Pilotwindenergieanlagen auf See, Windenergieanlagen auf See oder sonstige Energiegewinnungsanlagen und die entsprechende Testfeld-Anbindungsleitung in Betrieb genommen werden sollen, und
+
+c) die Kapazität der entsprechenden Testfeld-Anbindungsleitung;
 
 2. für Gebiete in der ausschließlichen Wirtschaftszone und im Küstenmeer verfügbare Netzanbindungskapazitäten auf vorhandenen oder in den folgenden Jahren noch fertigzustellenden Offshore-Anbindungsleitungen ausweisen, die nach § 95 Absatz 2 Pilotwindenergieanlagen auf See zugewiesen werden können.
+
+Der Flächenentwicklungsplan kann
+
+1. räumliche Vorgaben für die Errichtung von Pilotwindenergieanlagen auf See in Gebieten und in Testfeldern machen; für Gebiete und Testfelder im Küstenmeer können sie in der Verwaltungsvereinbarung nach § 4 Absatz 2 näher bestimmt werden,
+
+2. die technischen Gegebenheiten der Offshore-Anbindungsleitung oder der Testfeld-Anbindungsleitung benennen und
+
+3. sich aus diesen Gegebenheiten ergebende technische Voraussetzungen für den Netzanschluss von Pilotwindenergieanlagen auf See benennen.
 
 (2a) Der Flächenentwicklungsplan kann sonstige Energiegewinnungsbereiche außerhalb von Gebieten festlegen und räumliche sowie technische Vorgaben für Windenergieanlagen auf See und sonstige Energiegewinnungsanlagen, für Leitungen oder Kabel, die Energie oder Energieträger aus diesen abführen, und für deren jeweilige Nebenanlagen machen. Eine Ausweisung von Leitungen oder Kabeln nach Satz 1 in Trassen oder Trassenkorridoren für Offshore-Anbindungsleitungen ist nicht zulässig. Im Küstenmeer können sonstige Energiegewinnungsbereiche nur festgelegt werden, wenn das zuständige Land die sonstigen Energiegewinnungsbereiche als möglichen Gegenstand des Flächenentwicklungsplans ausgewiesen hat. Wird ein sonstiger Energiegewinnungsbereich tatsächlich nicht oder in nur unwesentlichem Umfang genutzt, kann ein späterer Flächenentwicklungsplan die Festlegung des sonstigen Energiegewinnungsbereichs aufheben und stattdessen Gebiete und Flächen, einschließlich Beschleunigungsflächen, festlegen.
 
@@ -146,6 +173,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 6. in der Ostsee liegt.
 
+Besonders sensible Gebiete im Sinne von Satz 7 Nummer 1 sind das in der Anlage zur Verordnung über die Raumordnung in der deutschen ausschließlichen Wirtschaftszone in der Nordsee und in der Ostsee ausgewiesene Vorranggebiet Seetaucher und das Vorbehaltsgebiet Schweinswale. Das Bundesamt für Seeschifffahrt und Hydrographie kann im Benehmen mit dem Bundesamt für Naturschutz weitere besonders sensible Gebiete ermitteln.
+
 (2c) Der Flächenentwicklungsplan legt insbesondere für Beschleunigungsflächen und für Infrastrukturgebiete nach § 12j des Energiewirtschaftsgesetzes wirksame und verhältnismäßige Minderungsmaßnahmen oder Regeln für Minderungsmaßnahmen fest, um mögliche negative Umweltauswirkungen zu vermeiden oder, falls dies nicht möglich ist, gegebenenfalls erheblich zu verringern. Der Flächenentwicklungsplan kann auf und außerhalb von Beschleunigungsflächen für ein oder mehrere Pilotprojekte die Möglichkeit vorsehen, dass die Zulassungsbehörde neuartige Minderungsmaßnahmen, deren Wirksamkeit bisher nicht umfassend geprüft wurde, für einen begrenzten Zeitraum anordnen kann. Das Bundesamt für Seeschifffahrt und Hydrographie überwacht die Wirksamkeit der neuartigen Minderungsmaßnahmen und trifft im Benehmen mit dem Bundesamt für Naturschutz unverzüglich geeignete und verhältnismäßige Maßnahmen, soweit die neuartigen Minderungsmaßnahmen sich als nicht wirksam erweisen. Die Maßnahmen nach den Sätzen 1 und 2 werden bei der Ausübung des Ermessens nach Absatz 2b Satz 3, unter Wahrung der nach Absatz 2b Satz 7 ausgeschlossenen Gebiete, berücksichtigt.
 
 (3) Festlegungen nach Absatz 1 Nummer 1 und 2 sowie 6 bis 11 und Festlegungen nach Absatz 2 Satz 1 Nummer 1 Buchstabe a und Absatz 2a sind unzulässig, wenn überwiegende öffentliche oder private Belange entgegenstehen. Diese Festlegungen sind insbesondere unzulässig, wenn
@@ -160,9 +189,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 5. das Gebiet, die Fläche oder der sonstige Energiegewinnungsbereich nicht mit dem Schutzzweck einer nach § 57 des Bundesnaturschutzgesetzes erlassenen Schutzgebietsverordnung vereinbar sind; dabei sind Festlegungen zulässig, wenn sie nach § 34 Absatz 2 des Bundesnaturschutzgesetzes nicht zu erheblichen Beeinträchtigungen der für den Schutzzweck der jeweiligen Schutzgebietsverordnung maßgeblichen Bestandteile des Gebietes führen können oder wenn sie die Anforderungen nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes erfüllen.
 
+Bei der Abwägung sind das überragende öffentliche Interesse an der Errichtung von Windenergieanlagen auf See und Offshore-Anbindungsleitungen und deren Bedeutung für die öffentliche Gesundheit und Sicherheit nach § 1 Absatz 3 sowie das nach § 4 des Wasserstoffbeschleunigungsgesetzes bestehende überragende öffentliche Interesse an der Errichtung oder dem Betrieb von Anlagen oder Leitungen nach § 2 Absatz 1 des Wasserstoffbeschleunigungsgesetzes und deren Bedeutung für die öffentliche Sicherheit zu berücksichtigen. Soweit das Gebiet oder die Fläche in einem vom Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes festgelegten Cluster oder einem Vorrang-, Vorbehalts- oder Eignungsgebiet eines Raumordnungsplans nach § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes liegt, muss die Zulässigkeit der Festlegungen nach Absatz 1 Nummer 1 und 2 nur geprüft werden, soweit zusätzliche oder andere erhebliche Gesichtspunkte erkennbar oder Aktualisierungen und Vertiefungen der Prüfung erforderlich sind. Zur Vermeidung von Mehrfachprüfungen ist bei der Festlegung des Untersuchungsrahmens im Rahmen der Strategischen Umweltprüfung zu bestimmen, auf welcher Stufe des mehrstufigen Planungs- und Zulassungsprozesses bestimmte Umweltauswirkungen schwerpunktmäßig zu prüfen sind. Dabei sind Art und Umfang der Umweltauswirkungen, fachliche Erfordernisse sowie Inhalt und Entscheidungsgegenstand des Flächenentwicklungsplans zu berücksichtigen. Die Umweltprüfung ist auf zusätzliche oder andere erhebliche Umweltauswirkungen sowie auf erforderliche Aktualisierungen und Vertiefungen zu beschränken. Für durch ein Land ausgewiesene Gebiete und Flächen im Küstenmeer stellt das Land sämtliche Informationen und Unterlagen einschließlich derjenigen, die für die Strategische Umweltprüfung erforderlich sind, zur Verfügung, die für die Prüfung benötigt werden, ob die Festlegung dieser Gebiete und Flächen zulässig ist.
+
 (4) Im Flächenentwicklungsplan werden einzelne Flächen nach Absatz 1 Nummer 2 und gebietsübergreifend die zeitliche Reihenfolge, in der die Flächen zur Ausschreibung kommen sollen, mit dem Ziel festgelegt, dass ab dem Jahr 2026 Windenergieanlagen auf See auf diesen Flächen in Betrieb genommen und zeitgleich die zur Anbindung dieser Flächen jeweils erforderlichen Offshore-Anbindungsleitungen fertiggestellt werden sowie jeweils vorhandene Offshore-Anbindungsleitungen effizient genutzt und ausgelastet werden. Kriterien für die Festlegung der Flächen und die zeitliche Reihenfolge ihrer Ausschreibung sind insbesondere
 
-1. die effiziente Nutzung und Auslastung der Offshore-Anbindungsleitungen, die zum Zeitpunkt der Erstellung des Flächenentwicklungsplans a)bereits vorhanden sind oderb)im Netzentwicklungsplan vorbehaltlos bestätigt sind, bereits vorhanden sind oder im Netzentwicklungsplan vorbehaltlos bestätigt sind,
+1. die effiziente Nutzung und Auslastung der Offshore-Anbindungsleitungen, die zum Zeitpunkt der Erstellung des Flächenentwicklungsplans
+
+a) bereits vorhanden sind oder
+
+b) im Netzentwicklungsplan vorbehaltlos bestätigt sind,
 
 2. die geordnete und effiziente Planung, Errichtung, Inbetriebnahme, Nutzung und Auslastung für die im Jahr 2026 und in den folgenden Jahren noch fertigzustellenden Offshore-Anbindungsleitungen und Netzverknüpfungspunkte an Land; hierbei werden auch die Planung und der tatsächliche Ausbau von Netzen an Land berücksichtigt,
 
@@ -185,6 +220,8 @@ Im Sinn dieses Gesetzes ist oder sind
 2. die Vorgaben nach § 5 und die im Bundesfachplan Offshore und in den Netzentwicklungsplänen getroffenen Festlegungen und
 
 3. die zu erwartenden Planungs-, Zulassungs- und Errichtungszeiten und die am Markt verfügbaren Errichtungskapazitäten.
+
+Die Bundesnetzagentur prüft die Stellungnahme in Abstimmung mit dem Bundesamt für Seeschifffahrt und Hydrographie.
 
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie führt einen Anhörungstermin durch. In dem Anhörungstermin sollen Gegenstand und Umfang der in § 5 Absatz 1 genannten Festlegungen und die nach Absatz 2 von den Übertragungsnetzbetreibern vorgelegte Stellungnahme erörtert werden. Insbesondere soll erörtert werden, in welchem Umfang und Detaillierungsgrad Angaben in den Umweltbericht nach § 40 des Gesetzes über die Umweltverträglichkeitsprüfung aufzunehmen sind. Der Anhörungstermin ist zugleich die Besprechung im Sinn des § 39 Absatz 4 Satz 2 des Gesetzes über die Umweltverträglichkeitsprüfung. Die Behörden, deren Aufgabenbereiche berührt sind, die Träger öffentlicher Belange, die Übertragungsnetzbetreiber und die nach § 3 des Umwelt-Rechtsbehelfsgesetzes anerkannten Umweltvereinigungen werden vom Bundesamt für Seeschifffahrt und Hydrographie zum Anhörungstermin geladen. Die Ladung kann elektronisch erfolgen. Die Anhörung ist öffentlich; die Unterrichtung der Öffentlichkeit über den Anhörungstermin erfolgt nach § 98 Nummer 1.
 
@@ -224,6 +261,10 @@ Für Festlegungen ab dem Jahr 2026 werden
 
 ### § 8a — Erklärung bestehender Gebiete zu Beschleunigungsflächen
 
+Die im Flächenentwicklungsplan 2023 für die deutsche Nordsee und Ostsee vom 20. Januar 2023 festgelegten Gebiete und Flächen in der Nordsee, für die bereits das Jahr der Ausschreibung festgelegt ist, sind, mit Ausnahme des Gebietes N-3, Beschleunigungsflächen im Sinne des Artikels 15c der Richtlinie (EU) 2018/2001 des Europäischen Parlaments und des Rates vom 11. Dezember 2018 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (ABl. L 328 vom 21.12.2018, S. 82), die zuletzt durch die Richtlinie (EU) 2023/2413 des Europäischen Parlaments und des Rates vom 18. Oktober 2023 zur Änderung der Richtlinie (EU) 2018/2001, der Verordnung (EU) 2018/1999 und der Richtlinie 98/70/EG im Hinblick auf die Förderung von Energie aus erneuerbaren Quellen und zur Aufhebung der Richtlinie (EU) 2015/652 des Rates (ABl. L, 2023/2413, 31.10.2023) geändert worden ist. § 72a bleibt unberührt.
+
+Zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20395 Hamburg und unter www.bsh.de.
+
 ## Abschnitt 2: Zentrale Voruntersuchung von Flächen
 
 ### § 9 — Ziel der zentralen Voruntersuchung von Flächen
@@ -242,7 +283,13 @@ Für Festlegungen ab dem Jahr 2026 werden
 
 (1) Um den Bietern die Informationen über die jeweilige Fläche für die Ausschreibungen nach Teil 3 Abschnitt 5 zur Verfügung zu stellen, werden
 
-1. die Untersuchungen zur Meeresumwelt durchgeführt und dokumentiert, die für eine Umweltverträglichkeitsstudie in dem Plangenehmigungsverfahren nach § 66 zur Errichtung von Windenergieanlagen auf See auf dieser Fläche erforderlich sind und die unabhängig von der späteren Ausgestaltung des Vorhabens durchgeführt werden können; hiervon umfasst sind insbesondere die Beschreibung und Bewertung der Umwelt und ihrer Bestandteile durch a)eine Bestandscharakterisierung,b)die Darstellung der bestehenden Vorbelastungen undc)eine Bestandsbewertung, eine Bestandscharakterisierung, die Darstellung der bestehenden Vorbelastungen und eine Bestandsbewertung,
+1. die Untersuchungen zur Meeresumwelt durchgeführt und dokumentiert, die für eine Umweltverträglichkeitsstudie in dem Plangenehmigungsverfahren nach § 66 zur Errichtung von Windenergieanlagen auf See auf dieser Fläche erforderlich sind und die unabhängig von der späteren Ausgestaltung des Vorhabens durchgeführt werden können; hiervon umfasst sind insbesondere die Beschreibung und Bewertung der Umwelt und ihrer Bestandteile durch
+
+a) eine Bestandscharakterisierung,
+
+b) die Darstellung der bestehenden Vorbelastungen und
+
+c) eine Bestandsbewertung,
 
 2. eine Vorerkundung des Baugrunds durchgeführt und dokumentiert,
 
@@ -250,13 +297,29 @@ Für Festlegungen ab dem Jahr 2026 werden
 
 4. die Untersuchungen zur Schifffahrt durchgeführt und dokumentiert, die erforderlich sind, um Gefahren für die Sicherheit und Leichtigkeit des Verkehrs durch die Errichtung und den Betrieb von Windenergieanlagen auf See zu identifizieren.
 
+Die Untersuchungen nach Satz 1 sind nach dem Stand von Wissenschaft und Technik durchzuführen. Dies wird vermutet
+
+1. für die Anforderungen nach Satz 1 Nummer 1, wenn die Untersuchungen zur Meeresumwelt unter Beachtung des jeweils geltenden „Standard Untersuchung der Auswirkungen von Offshore-Windenergieanlagen auf die Meeresumwelt“ durchgeführt worden sind,
+
+2. für die Anforderungen nach Satz 1 Nummer 2, wenn die Vorerkundung des Baugrunds unter Beachtung des jeweils geltenden „Standard Baugrunderkundung – Mindestanforderungen an die Baugrunderkundung und -untersuchung für Offshore-Windenergieanlagen, Offshore-Stationen und Stromkabel“ durchgeführt worden ist, wobei lediglich eine Datenerhebung entsprechend einer Baugrundvorerkundung erforderlich ist.
+
 (2) Um festzustellen, dass die jeweilige Fläche zur Ausschreibung nach Teil 3 Abschnitt 5 geeignet ist, wird geprüft, ob der Errichtung und dem Betrieb von Windenergieanlagen auf See auf dieser Fläche nicht entgegenstehen
 
 1. die Kriterien für die Unzulässigkeit der Festlegung einer Fläche im Flächenentwicklungsplan nach § 5 Absatz 3,
 
-2. soweit sie unabhängig von der späteren Ausgestaltung des Vorhabens beurteilt werden können, a)bei Flächen in der ausschließlichen Wirtschaftszone die nach § 69 Absatz 3 Satz 1 für die Plangenehmigung maßgeblichen Belange undb)bei Flächen im Küstenmeer die nach § 6 Absatz 1 des Bundes-Immissionsschutzgesetzes für die Genehmigung maßgeblichen Kriterien. bei Flächen in der ausschließlichen Wirtschaftszone die nach § 69 Absatz 3 Satz 1 für die Plangenehmigung maßgeblichen Belange und bei Flächen im Küstenmeer die nach § 6 Absatz 1 des Bundes-Immissionsschutzgesetzes für die Genehmigung maßgeblichen Kriterien.
+2. soweit sie unabhängig von der späteren Ausgestaltung des Vorhabens beurteilt werden können,
+
+a) bei Flächen in der ausschließlichen Wirtschaftszone die nach § 69 Absatz 3 Satz 1 für die Plangenehmigung maßgeblichen Belange und
+
+b) bei Flächen im Küstenmeer die nach § 6 Absatz 1 des Bundes-Immissionsschutzgesetzes für die Genehmigung maßgeblichen Kriterien.
+
+Bei der Eignungsprüfung werden die Untersuchungsergebnisse und Unterlagen nach Absatz 1 berücksichtigt.
 
 (3) Zur Bestimmung des Anteils einer Fläche am Ausschreibungsvolumen nach § 2a Absatz 3 wird die zu installierende Leistung auf der jeweiligen Fläche bestimmt.
+
+Amtlicher Hinweis: Zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
+Amtlicher Hinweis: Zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg und in der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
 
 ### § 10a — Erstattung von notwendigen Kosten für Untersuchungen von zentral voruntersuchten Flächen
 
@@ -266,7 +329,11 @@ Für Festlegungen ab dem Jahr 2026 werden
 
 2. die Untersuchungen für die Planfeststellung oder Genehmigung des Vorhabens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung notwendig waren und
 
-3. die Ergebnisse und Unterlagen aus den Untersuchungen nach Nummer 2 für die zentrale Voruntersuchung einer Fläche, die im Flächenentwicklungsplan zur Ausschreibung vor dem 31. Dezember 2030 vorgesehen ist, verwertet werden können, was insbesondere voraussetzt, dass die Untersuchungen zum Zeitpunkt der nach diesem Gesetz für die Ausschreibung erforderlichen zentralen Voruntersuchung a)von § 10 Absatz 1 Satz 1 erfasst sind undb)dem Stand von Wissenschaft und Technik nach § 10 Absatz 1 Satz 2 und 3 entsprechen. von § 10 Absatz 1 Satz 1 erfasst sind und dem Stand von Wissenschaft und Technik nach § 10 Absatz 1 Satz 2 und 3 entsprechen.
+3. die Ergebnisse und Unterlagen aus den Untersuchungen nach Nummer 2 für die zentrale Voruntersuchung einer Fläche, die im Flächenentwicklungsplan zur Ausschreibung vor dem 31. Dezember 2030 vorgesehen ist, verwertet werden können, was insbesondere voraussetzt, dass die Untersuchungen zum Zeitpunkt der nach diesem Gesetz für die Ausschreibung erforderlichen zentralen Voruntersuchung
+
+a) von § 10 Absatz 1 Satz 1 erfasst sind und
+
+b) dem Stand von Wissenschaft und Technik nach § 10 Absatz 1 Satz 2 und 3 entsprechen.
 
 (2) Der Inhaber eines Projekts nach Absatz 1 kann bis zum 30. Juni 2021 beim Bundesamt für Seeschifffahrt und Hydrographie einen Antrag auf Erstattung der notwendigen Kosten stellen. Der Inhaber des Projekts übermittelt mit dem Antrag die Untersuchungsergebnisse und Unterlagen, für die er eine Erstattung beantragt. Für die Übermittlung der Untersuchungsergebnisse und Unterlagen kann das Bundesamt für Seeschifffahrt und Hydrographie zu verwendende interoperable Datenformate vorgeben.
 
@@ -296,6 +363,8 @@ Zuständige Stelle für die zentrale Voruntersuchung von Flächen ist die Bundes
 
 2. bei Flächen im Küstenmeer von der nach Landesrecht zuständigen Behörde.
 
+In diesen Fällen nimmt die Behörde nach Satz 2 Nummer 1 oder Nummer 2 die Aufgaben der für die zentrale Voruntersuchung zuständigen Stelle im Sinn dieses Gesetzes wahr. Die Bundesnetzagentur macht eine Aufgabenwahrnehmung durch eine Behörde nach Satz 2 nach § 98 Nummer 2 bekannt.
+
 ### § 12 — Verfahren zur zentralen Voruntersuchung von Flächen
 
 (1) Die für die Voruntersuchung zuständige Stelle macht die Einleitung des Verfahrens zur zentralen Voruntersuchung einer Fläche nach § 98 bekannt.
@@ -313,6 +382,8 @@ Zuständige Stelle für die zentrale Voruntersuchung von Flächen ist die Bundes
 1. bei Flächen in der ausschließlichen Wirtschaftszone das Bundesministerium für Wirtschaft und Energie ohne Zustimmung des Bundesrates und
 
 2. bei Flächen im Küstenmeer die Landesregierung des Landes, in dem sich das Küstenmeer befindet.
+
+Das Bundesministerium für Wirtschaft und Energie kann die Ermächtigung zum Erlass einer Rechtsverordnung nach Satz 5 Nummer 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Bundesnetzagentur oder das Bundesamt für Seeschifffahrt und Hydrographie übertragen. Sofern das Bundesministerium für Wirtschaft und Energie die Ermächtigung zum Erlass einer Rechtsverordnung auf die Bundesnetzagentur übertragen hat, kann die Bundesnetzagentur diese Ermächtigung durch Rechtsverordnung auf das Bundesamt für Seeschifffahrt und Hydrographie weiter übertragen. Die Rechtsverordnungen, die auf dieser Grundlage von einer Bundesoberbehörde erlassen werden, bedürfen nicht der Zustimmung des Bundesrates. Die für die Voruntersuchung zuständige Stelle legt im Anschluss an die Eignungsfeststellung durch Rechtsverordnung die Informationen nach § 44 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung zur Einsicht aus. Sie macht Ort und Zeit der Auslegung nach § 98 bekannt.
 
 (6) Ergibt die Eignungsprüfung, dass die Fläche zur Ausschreibung nach Teil 3 Abschnitt 5 nicht geeignet ist, macht die für die Voruntersuchung zuständige Stelle dieses Ergebnis nach § 98 bekannt. Sie übermittelt dieses Ergebnis schriftlich oder elektronisch dem anbindungsverpflichteten Übertragungsnetzbetreiber. Es erfolgt eine Fortschreibung des Flächenentwicklungsplans nach § 8.
 
@@ -334,6 +405,8 @@ Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen, die zur Anbindu
 
 2. nicht zentral voruntersuchten Flächen durch Ausschreibungen nach Abschnitt 2 den Zuschlagsberechtigten und den anzulegenden Wert nach § 22 Absatz 1 des Erneuerbare-Energien-Gesetzes.
 
+Die Zuordnung der Flächen für die Verteilung auf die Ausschreibungen nach Satz 1 Nummer 1 und 2 bestimmt sich nach Maßgabe des Flächenentwicklungsplans. Dabei sind die Vorgaben des § 2a zu berücksichtigen. Sofern in einer Ausschreibung nach Satz 1 Nummer 1 oder Nummer 2 kein Bieter ein wirksames Gebot abgegeben hat, wird die entsprechende Fläche nach den Vorgaben des jeweils anderen Abschnitts nach Satz 1 Nummer 1 und 2 im nächsten Gebotstermin erneut ausgeschrieben. Im Falle eines Wechsels des Zuschlagsverfahrens nach Satz 4 sind die Regelungen nach Teil 4 im Übrigen unverändert auf die jeweilige Fläche anzuwenden.
+
 (3) Die Bundesnetzagentur kann Ausschreibungen nach Absatz 2 Satz 1 Nummer 1 nach Maßgabe einer Verwaltungsvereinbarung im Auftrag durch das Bundesamt für Seeschifffahrt und Hydrographie wahrnehmen lassen. In diesen Fällen nimmt das Bundesamt für Seeschifffahrt und Hydrographie die Aufgaben der für die Ausschreibung nach Absatz 2 Satz 1 Nummer 1 zuständigen Stelle im Sinn dieses Gesetzes wahr. Die Bundesnetzagentur macht eine Aufgabenwahrnehmung durch das Bundesamt für Seeschifffahrt und Hydrographie nach § 98 Nummer 2 bekannt.
 
 (4) Sofern bis zum Zeitpunkt der Bekanntmachung der Ausschreibung die Voraussetzungen vorliegen, um bereits erteilte Zuschläge nach § 82 Absatz 3 zu widerrufen oder Netzanbindungskapazitäten nach § 17d Absatz 6 Satz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung zu entziehen, oder die auflösende Bedingung nach § 20 Absatz 1 Satz 2 oder § 54 Absatz 1 Satz 2 eingetreten ist, sollen die Bundesnetzagentur und das Bundesamt für Seeschifffahrt und Hydrographie nach gegenseitiger Abstimmung das Ausschreibungsvolumen erhöhen, wenn und soweit die Erreichung der Ausbauziele nach § 1 Absatz 2 andernfalls gefährdet ist. Dies ist auch auf Fälle anzuwenden, in denen die zentrale Voruntersuchung der Flächen, die nach dem Flächenentwicklungsplan in dem Kalenderjahr zur Ausschreibung kommen sollen, nicht rechtzeitig abgeschlossen ist. Bei der Auswahl der Flächen, die nach diesem Absatz ausnahmsweise abweichend vom Flächenentwicklungsplan zur Ausschreibung kommen, sind zu beachten
@@ -341,6 +414,8 @@ Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen, die zur Anbindu
 1. die übrigen Festlegungen im Flächenentwicklungsplan sowie
 
 2. die Kriterien zur Flächenfestlegung und zur zeitlichen Reihenfolge nach § 5 Absatz 4.
+
+Wird das Ausschreibungsvolumen nach diesem Absatz angepasst, so muss der Flächenentwicklungsplan nach § 8 geändert oder fortgeschrieben werden, wenn er andernfalls in den Folgejahren aufgrund der Anpassungen nicht mehr eingehalten werden könnte.
 
 (5) Pilotwindenergieanlagen auf See können abweichend von den Absätzen 1 und 2 einen Zahlungsanspruch nach § 19 Absatz 1 des Erneuerbare-Energien-Gesetzes nach Maßgabe von Teil 5 haben.
 
@@ -351,6 +426,8 @@ Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen, die zur Anbindu
 1. die Kapazität nach einer Prognose der Bundesnetzagentur mindestens für die Dauer von sechs Monaten ungenutzt wäre und
 
 2. maximal 15 Prozent der insgesamt auf der Offshore-Anbindungsleitung verfügbaren Netzanbindungskapazität betroffen sind.
+
+Die Zuweisung nach Satz 1 ist befristet bis spätestens zum Ablauf des Zeitpunkts, der in § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes für die jeweiligen Windenergieanlagen auf See festgelegt ist. Auf übereinstimmende Erklärung aller Betreiber der angeschlossenen Windenergieanlagen auf See kann die Bundesnetzagentur eine von der proportionalen Verteilung nach Satz 1 abweichende Verteilung der Kapazität auf die angeschlossenen Windenergieanlagen auf See vornehmen. Die Bundesnetzagentur kann ferner eine von der proportionalen Verteilung nach Satz 1 abweichende Verteilung vornehmen, wenn dies aus technischen Gründen erforderlich ist.
 
 (2) Die Bundesnetzagentur entscheidet über einen Antrag auf ergänzende Kapazitätszuweisung innerhalb von drei Monaten, sofern das Repowering nach § 89 nicht zu einer Erhöhung der Kapazität einer Anlage um mehr als 15 Prozent führt. Dies gilt nicht bei begründeten Sicherheitsbedenken oder einer technischen Inkompatibilität mit Netzkomponenten.
 
@@ -466,6 +543,8 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens vier Kalendermonate 
 
 3. eine Zahlung in Höhe von 5 Prozent des Gesamtbetrags der zweiten Gebotskomponente als Fischereikomponente an den Bundeshaushalt; für Mittelverwendung und Zahlungsweise gelten die Vorgaben des § 58 Absatz 2 entsprechend.
 
+Die Zweckbindung der Zahlungen nach § 57 gilt entsprechend. § 58 Absatz 3 gilt entsprechend.
+
 (1a) Der bezuschlagte Bieter, der im dynamischen Gebotsverfahren nach § 21 den Zuschlag erhalten hat, leistet die zweite Gebotskomponente für Ausschreibungen im Jahr 2023 nach Maßgabe der folgenden Ziffern:
 
 1. eine Zahlung in Höhe von 90 Prozent des Gesamtbetrags der zweiten Gebotskomponente als Stromkostensenkungskomponente an den anbindungsverpflichteten Übertragungsnetzbetreiber; für Mittelverwendung und Zahlungsweise gelten die Vorgaben des § 59 entsprechend,
@@ -475,6 +554,8 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens vier Kalendermonate 
 3. eine Zahlung in Höhe von 1 Prozent des Gesamtbetrags der zweiten Gebotskomponente als Fischereikomponente an den Bundeshaushalt; für Mittelverwendung und Zahlungsweise gelten die Vorgaben des § 58 Absatz 2 entsprechend und
 
 4. eine Zahlung in Höhe von 5,875 Prozent des Gesamtbetrags der zweiten Gebotskomponente als Transformationskomponente an den Bundeshaushalt; für Mittelverwendung und Zahlungsweise gelten die Vorgaben des § 58 Absatz 4 entsprechend.
+
+Die Zweckbindung der Zahlungen nach § 57 gilt entsprechend.
 
 (2) Der vom bezuschlagten Bieter zu zahlende Gesamtbetrag ergibt sich, indem die zweite Gebotskomponente des bezuschlagten Gebots mit dem Ausschreibungsvolumen der ausgeschriebenen Fläche nach § 16 Satz 2 Nummer 2 multipliziert wird.
 
@@ -486,7 +567,11 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens vier Kalendermonate 
 
 2. Anspruch auf die Marktprämie nach § 19 des Erneuerbare-Energien-Gesetzes für Strom aus Windenergieanlagen auf See im Umfang der bezuschlagten Gebotsmenge auf der jeweiligen Fläche, solange und soweit die weiteren Voraussetzungen für den Anspruch nach § 19 des Erneuerbare-Energien-Gesetzes erfüllt sind, und
 
-3. im Umfang der bezuschlagten Gebotsmenge Anspruch auf a)den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes undb)eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes. den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
+3. im Umfang der bezuschlagten Gebotsmenge Anspruch auf
+
+a) den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
+
+b) eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
 
 (2) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende des Anspruchs auf die Marktprämie nach § 25 Absatz 1 Satz 1 des Erneuerbare-Energien-Gesetzes. Die bezuschlagte Fläche kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
 
@@ -502,9 +587,23 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 
 (2) Bestehende Projekte im Sinn von Absatz 1 sind Projekte zur Errichtung und zum Betrieb von Windenergieanlagen auf See,
 
-1. für die vor dem 1. August 2016 a)nach § 5 oder § 17 der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung für die ausschließliche Wirtschaftszone ein Plan festgestellt oder eine Genehmigung erteilt worden ist,b)nach § 4 Absatz 1 des Bundes-Immissionsschutzgesetzes für das Küstenmeer eine Genehmigung erteilt worden ist oderc)ein Erörterungstermin nach § 73 Absatz 6 des Verwaltungsverfahrensgesetzes durchgeführt worden ist und nach § 5 oder § 17 der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung für die ausschließliche Wirtschaftszone ein Plan festgestellt oder eine Genehmigung erteilt worden ist, nach § 4 Absatz 1 des Bundes-Immissionsschutzgesetzes für das Küstenmeer eine Genehmigung erteilt worden ist oder ein Erörterungstermin nach § 73 Absatz 6 des Verwaltungsverfahrensgesetzes durchgeführt worden ist und
+1. für die vor dem 1. August 2016
 
-2. die geplant sind im Fall von Vorhaben in der ausschließlichen Wirtschaftszone in a)der Nordsee in einem der Cluster 1 bis 8 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Nordsee 2013/2014 des Bundesamtes für Seeschifffahrt und Hydrographie oderb)der Ostsee in einem der Cluster 1 bis 3 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Ostsee 2013 des Bundesamtes für Seeschifffahrt und Hydrographie. der Nordsee in einem der Cluster 1 bis 8 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Nordsee 2013/2014 des Bundesamtes für Seeschifffahrt und Hydrographie oder der Ostsee in einem der Cluster 1 bis 3 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Ostsee 2013 des Bundesamtes für Seeschifffahrt und Hydrographie.
+a) nach § 5 oder § 17 der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung für die ausschließliche Wirtschaftszone ein Plan festgestellt oder eine Genehmigung erteilt worden ist,
+
+b) nach § 4 Absatz 1 des Bundes-Immissionsschutzgesetzes für das Küstenmeer eine Genehmigung erteilt worden ist oder
+
+c) ein Erörterungstermin nach § 73 Absatz 6 des Verwaltungsverfahrensgesetzes durchgeführt worden ist und
+
+2. die geplant sind im Fall von Vorhaben in der ausschließlichen Wirtschaftszone in
+
+a) der Nordsee in einem der Cluster 1 bis 8 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Nordsee 2013/2014 des Bundesamtes für Seeschifffahrt und Hydrographie oder
+
+b) der Ostsee in einem der Cluster 1 bis 3 des Bundesfachplans Offshore für die deutsche ausschließliche Wirtschaftszone der Ostsee 2013 des Bundesamtes für Seeschifffahrt und Hydrographie.
+
+Amtlicher Hinweis: Zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg; auch zu beziehen über www.bsh.de
+
+Amtlicher Hinweis: Zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg; auch zu beziehen über www.bsh.de
 
 ### § 27 — Ausschreibungsvolumen
 
@@ -526,6 +625,8 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 
 5. 700 Megawatt im Jahr 2025.
 
+Diese Verteilung des Zubaus wird umgesetzt durch die Mindestmenge für die Ostsee nach Absatz 3 und die entsprechende Verteilung der Offshore-Anbindungsleitungen im Offshore-Netzentwicklungsplan nach § 17b des Energiewirtschaftsgesetzes.
+
 ### § 28 — Planung der Offshore-Anbindungsleitungen
 
 Die Errichtung und der Betrieb der Offshore-Anbindungsleitungen zu den Clustern, in denen bestehende Projekte liegen, die nach § 26 Absatz 2 für einen Zuschlag in Betracht kommen, erfolgt nach den §§ 17b und 17c des Energiewirtschaftsgesetzes.
@@ -540,7 +641,19 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens acht Kalenderwochen 
 
 3. den Höchstwert nach § 33,
 
-4. den Umfang der Netzanbindungskapazitäten, die in den nach § 26 Absatz 2 Nummer 2 für einen Zuschlag in Betracht kommenden Clustern jeweils zur Verfügung stehen; die zur Verfügung stehenden Netzanbindungskapazitäten pro Cluster berechnen sich a)aus der Netzanbindungskapazität aller bereits im Betrieb oder im Bau befindlichen und im Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes bestätigten Offshore-Anbindungsleitungen, die für eine Anbindung der bestehenden Projekte nach § 26 Absatz 2 in Betracht kommen,b)abzüglich des Umfangs der auf diesen Offshore-Anbindungsleitungen bereits zugewiesenen Netzanbindungskapazität aa)von bereits im Betrieb befindlichen Windenergieanlagen auf See,bb)durch unbedingte Netzanbindungszusagen des regelverantwortlichen Übertragungsnetzbetreibers nach § 118 Absatz 12 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung,cc)durch Kapazitätszuweisungen nach § 17d Absatz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung oderdd)durch Zuschläge nach § 34 Absatz 1 aus dem Gebotstermin 1. April 2017, aus der Netzanbindungskapazität aller bereits im Betrieb oder im Bau befindlichen und im Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes bestätigten Offshore-Anbindungsleitungen, die für eine Anbindung der bestehenden Projekte nach § 26 Absatz 2 in Betracht kommen, abzüglich des Umfangs der auf diesen Offshore-Anbindungsleitungen bereits zugewiesenen Netzanbindungskapazität aa)von bereits im Betrieb befindlichen Windenergieanlagen auf See,bb)durch unbedingte Netzanbindungszusagen des regelverantwortlichen Übertragungsnetzbetreibers nach § 118 Absatz 12 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung,cc)durch Kapazitätszuweisungen nach § 17d Absatz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung oderdd)durch Zuschläge nach § 34 Absatz 1 aus dem Gebotstermin 1. April 2017, von bereits im Betrieb befindlichen Windenergieanlagen auf See, durch unbedingte Netzanbindungszusagen des regelverantwortlichen Übertragungsnetzbetreibers nach § 118 Absatz 12 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung, durch Kapazitätszuweisungen nach § 17d Absatz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung oder durch Zuschläge nach § 34 Absatz 1 aus dem Gebotstermin 1. April 2017,
+4. den Umfang der Netzanbindungskapazitäten, die in den nach § 26 Absatz 2 Nummer 2 für einen Zuschlag in Betracht kommenden Clustern jeweils zur Verfügung stehen; die zur Verfügung stehenden Netzanbindungskapazitäten pro Cluster berechnen sich
+
+a) aus der Netzanbindungskapazität aller bereits im Betrieb oder im Bau befindlichen und im Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes bestätigten Offshore-Anbindungsleitungen, die für eine Anbindung der bestehenden Projekte nach § 26 Absatz 2 in Betracht kommen,
+
+b) abzüglich des Umfangs der auf diesen Offshore-Anbindungsleitungen bereits zugewiesenen Netzanbindungskapazität
+
+aa) von bereits im Betrieb befindlichen Windenergieanlagen auf See,
+
+bb) durch unbedingte Netzanbindungszusagen des regelverantwortlichen Übertragungsnetzbetreibers nach § 118 Absatz 12 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung,
+
+cc) durch Kapazitätszuweisungen nach § 17d Absatz 3 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung oder
+
+dd) durch Zuschläge nach § 34 Absatz 1 aus dem Gebotstermin 1. April 2017,
 
 5. in welchen Fällen clusterübergreifende Netzanbindungen im Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes und im bestätigten Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes ausnahmsweise vorgesehen sind und in welchem Umfang dadurch zusätzliche Netzanbindungskapazität in dem clusterübergreifend anschließbaren Cluster zur Verfügung steht,
 
@@ -562,6 +675,8 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens acht Kalenderwochen 
 
 2. darf das Planfeststellungsverfahren oder das Verfahren zur Genehmigung bei bestehenden Projekten nach § 26 Absatz 2 Nummer 1 Buchstabe c nicht durch ablehnenden Bescheid beendet worden sein.
 
+Die Teilnahme ist nur zulässig, wenn für das bestehende Projekt bei Bekanntmachung der Ausschreibung nach § 29 weder eine unbedingte Netzanbindungszusage nach § 118 Absatz 12 des Energiewirtschaftsgesetzes noch eine Zuweisung von Anschlusskapazitäten nach § 17d Absatz 3 Satz 1 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung besteht.
+
 (3) Eine Teilnahme an der Ausschreibung zum Gebotstermin 1. April 2018 ist nur zulässig, soweit für das bestehende Projekt nach § 26 Absatz 2 Nummer 1 bei der Ausschreibung zum Gebotstermin 1. April 2017 kein Zuschlag erteilt wurde.
 
 ### § 31 — Anforderungen an Gebote
@@ -570,15 +685,23 @@ Die Bundesnetzagentur macht die Ausschreibungen spätestens acht Kalenderwochen 
 
 1. das Aktenzeichen der Planfeststellung, der Genehmigung oder des laufenden Verwaltungsverfahrens für das bestehende Projekt nach § 26 Absatz 2 Nummer 1,
 
-2. bei bestehenden Projekten a)nach § 26 Absatz 2 Nummer 1 Buchstabe a und b eine Bestätigung der für die Feststellung des Plans oder die Erteilung der Genehmigung zuständigen Behörde über die Wirksamkeit des Plans oder der Genehmigung,b)nach § 26 Absatz 2 Nummer 1 Buchstabe c eine Bewertung der für die Feststellung des Plans oder die Erteilung der Genehmigung zuständigen Behörde darüber, dass das Vorhaben nach derzeitigem Stand voraussichtlich genehmigungsfähig ist, und nach § 26 Absatz 2 Nummer 1 Buchstabe a und b eine Bestätigung der für die Feststellung des Plans oder die Erteilung der Genehmigung zuständigen Behörde über die Wirksamkeit des Plans oder der Genehmigung, nach § 26 Absatz 2 Nummer 1 Buchstabe c eine Bewertung der für die Feststellung des Plans oder die Erteilung der Genehmigung zuständigen Behörde darüber, dass das Vorhaben nach derzeitigem Stand voraussichtlich genehmigungsfähig ist, und
+2. bei bestehenden Projekten
+
+a) nach § 26 Absatz 2 Nummer 1 Buchstabe a und b eine Bestätigung der für die Feststellung des Plans oder die Erteilung der Genehmigung zuständigen Behörde über die Wirksamkeit des Plans oder der Genehmigung,
+
+b) nach § 26 Absatz 2 Nummer 1 Buchstabe c eine Bewertung der für die Feststellung des Plans oder die Erteilung der Genehmigung zuständigen Behörde darüber, dass das Vorhaben nach derzeitigem Stand voraussichtlich genehmigungsfähig ist, und
 
 3. die Offshore-Anbindungsleitung, auf der der Bieter für das Projekt im Falle eines Zuschlags nach § 34 Anbindungskapazität benötigen würde.
+
+§ 30 Absatz 1 Nummer 6 des Erneuerbare-Energien-Gesetzes ist mit der Maßgabe anzuwenden, dass der Standort der Windenergieanlagen auf See mit den in der Planfeststellung oder der Genehmigung oder mit den für den Erörterungstermin genannten Koordinaten anzugeben ist. § 30 Absatz 1 Nummer 5 des Erneuerbare-Energien-Gesetzes ist mit der Maßgabe anzuwenden, dass der anzugebende Gebotswert nicht negativ sein darf.
 
 (2) Der Bieter kann hilfsweise im Gebot die folgenden Angaben machen:
 
 1. eine mindestens zu bezuschlagende Gebotsmenge, bis zu der der angegebene Gebotswert gilt (Mindestgebotsmenge),
 
 2. einen weiteren, höheren Gebotswert für die Erteilung eines Zuschlags bis zu einer Menge in einem zu bezeichnenden geringeren Umfang als der Mindestgebotsmenge (Hilfsgebot).
+
+Macht der Bieter von der Möglichkeit nach Satz 1 Nummer 1 keinen Gebrauch, ist die Gebotsmenge zugleich die Mindestgebotsmenge.
 
 ### § 32 — Sicherheit
 
@@ -592,9 +715,19 @@ Der Höchstwert für Strom aus Windenergieanlagen auf See beträgt 10 Cent pro K
 
 (1) Die Bundesnetzagentur führt bei jeder Ausschreibung das folgende Zuschlagsverfahren durch. Sie
 
-1. sortiert die Gebote einschließlich der Hilfsgebote a)bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert von Geboten und Hilfsgeboten in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert,b)bei demselben Gebotswert nach der jeweiligen Mindestgebotsmenge in aufsteigender Reihenfolge, beginnend mit der niedrigsten Mindestgebotsmenge; soweit die Gebotswerte und die Mindestgebotsmengen der Gebote gleich sind, entscheidet das Los über die Reihenfolge, soweit die Reihenfolge für die Zuschlagserteilung maßgeblich ist, und bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert von Geboten und Hilfsgeboten in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert, bei demselben Gebotswert nach der jeweiligen Mindestgebotsmenge in aufsteigender Reihenfolge, beginnend mit der niedrigsten Mindestgebotsmenge; soweit die Gebotswerte und die Mindestgebotsmengen der Gebote gleich sind, entscheidet das Los über die Reihenfolge, soweit die Reihenfolge für die Zuschlagserteilung maßgeblich ist, und
+1. sortiert die Gebote einschließlich der Hilfsgebote
 
-2. prüft jedes Gebot in der Reihenfolge nach Nummer 1 anhand des folgenden Verfahrens: a)Wenn durch die Mindestgebotsmenge weder das Ausschreibungsvolumen überschritten noch eine clusterinterne Kapazitätsknappheit ausgelöst wird (Zuschlagsgrenzen), wird ein Zuschlag nach Maßgabe von Buchstabe b erteilt; andernfalls wird für das Gebot kein Zuschlag erteilt.b)Der Zuschlag wird in Höhe der Gebotsmenge erteilt, wenn dadurch keine der Zuschlagsgrenzen nach Buchstabe a überschritten wird; andernfalls wird der Zuschlag in dem Umfang erteilt, der unter Einhaltung der Zuschlagsgrenzen möglich ist. Wenn durch die Mindestgebotsmenge weder das Ausschreibungsvolumen überschritten noch eine clusterinterne Kapazitätsknappheit ausgelöst wird (Zuschlagsgrenzen), wird ein Zuschlag nach Maßgabe von Buchstabe b erteilt; andernfalls wird für das Gebot kein Zuschlag erteilt. Der Zuschlag wird in Höhe der Gebotsmenge erteilt, wenn dadurch keine der Zuschlagsgrenzen nach Buchstabe a überschritten wird; andernfalls wird der Zuschlag in dem Umfang erteilt, der unter Einhaltung der Zuschlagsgrenzen möglich ist.
+a) bei unterschiedlichen Gebotswerten nach dem jeweiligen Gebotswert von Geboten und Hilfsgeboten in aufsteigender Reihenfolge, beginnend mit dem Gebot mit dem niedrigsten Gebotswert,
+
+b) bei demselben Gebotswert nach der jeweiligen Mindestgebotsmenge in aufsteigender Reihenfolge, beginnend mit der niedrigsten Mindestgebotsmenge; soweit die Gebotswerte und die Mindestgebotsmengen der Gebote gleich sind, entscheidet das Los über die Reihenfolge, soweit die Reihenfolge für die Zuschlagserteilung maßgeblich ist, und
+
+2. prüft jedes Gebot in der Reihenfolge nach Nummer 1 anhand des folgenden Verfahrens:
+
+a) Wenn durch die Mindestgebotsmenge weder das Ausschreibungsvolumen überschritten noch eine clusterinterne Kapazitätsknappheit ausgelöst wird (Zuschlagsgrenzen), wird ein Zuschlag nach Maßgabe von Buchstabe b erteilt; andernfalls wird für das Gebot kein Zuschlag erteilt.
+
+b) Der Zuschlag wird in Höhe der Gebotsmenge erteilt, wenn dadurch keine der Zuschlagsgrenzen nach Buchstabe a überschritten wird; andernfalls wird der Zuschlag in dem Umfang erteilt, der unter Einhaltung der Zuschlagsgrenzen möglich ist.
+
+Hat die Bundesnetzagentur einem Gebot nach Satz 2 einen Zuschlag erteilt, darf sie einem Hilfsgebot zu diesem Gebot keinen Zuschlag erteilen.
 
 (2) Bei der Ausschreibung zum Gebotstermin 1. April 2018 findet Absatz 1 mit der Maßgabe Anwendung, dass die Bundesnetzagentur in der Reihenfolge nach Absatz 1 Satz 2 Nummer 1 zunächst Geboten für bestehende Projekte in der Ostsee Zuschläge erteilt, bis die Mindestmenge für die Ostsee erreicht oder erstmals überschritten wird, wobei ein Zuschlag nur erteilt wird, wenn dadurch keine clusterinterne Kapazitätsknappheit ausgelöst wird. Die Mindestmenge für die Ostsee beträgt 500 Megawatt abzüglich des Umfangs der Zuschläge, die in der Ausschreibung zum Gebotstermin 1. April 2017 für bestehende Projekte in der Ostsee erteilt worden sind. Anschließend führt die Bundesnetzagentur für die verbleibenden Gebote das Verfahren nach Absatz 1 Satz 2 Nummer 2 durch.
 
@@ -620,7 +753,11 @@ Die Bundesnetzagentur muss den Zuschlag bezogen auf die Fläche erteilen, die si
 
 1. Anspruch auf die Marktprämie nach § 19 des Erneuerbare-Energien-Gesetzes für Strom aus Windenergieanlagen auf See im Umfang der bezuschlagten Gebotsmenge auf der Fläche nach § 35, solange und soweit die weiteren Voraussetzungen für den Anspruch nach § 19 des Erneuerbare-Energien-Gesetzes erfüllt sind; dieser Anspruch beginnt abweichend von § 25 Absatz 1 Satz 3 des Erneuerbare-Energien-Gesetzes frühestens in dem Kalenderjahr, das die Bundesnetzagentur in dem Zuschlag bestimmt; grundsätzlich bestimmt die Bundesnetzagentur das nach § 29 Satz 2 Nummer 6 bekannt gemachte Kalenderjahr; um die Verteilung des Zubaus in der Übergangsphase zu erreichen, kann die Bundesnetzagentur für die erteilten Zuschläge in absteigender Reihenfolge der Kalenderjahre nach dem dritten Teilsatz, bei selben Kalenderjahren in absteigender Reihenfolge der Zuschlagswerte, ganz oder teilweise abweichende Kalenderjahre bestimmen, wobei sicherzustellen ist, dass der Anspruch auf die Marktprämie in den Jahren 2021 bis 2023 für Windenergieanlagen mit einer installierten Leistung von höchstens 1 700 Megawatt und in den Jahren 2021 bis 2024 für Windenergieanlagen mit einer installierten Leistung von höchstens 2 400 Megawatt beginnt; in diesem Fall kann sie auf Antrag des bezuschlagten Bieters und nach Anhörung des anbindungsverpflichteten Übertragungsnetzbetreibers von § 81 ganz oder teilweise abweichende Realisierungsfristen festsetzen; und
 
-2. im Umfang der bezuschlagten Gebotsmenge a)Anspruch auf Anschluss der Windenergieanlagen auf See auf der Fläche nach § 35 an die nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehene Offshore-Anbindungsleitung ab dem Zeitpunkt des Eintritts des verbindlichen Fertigstellungstermins nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes undb)zugewiesene Netzanbindungskapazität auf der nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehenen Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes. Anspruch auf Anschluss der Windenergieanlagen auf See auf der Fläche nach § 35 an die nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehene Offshore-Anbindungsleitung ab dem Zeitpunkt des Eintritts des verbindlichen Fertigstellungstermins nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und zugewiesene Netzanbindungskapazität auf der nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehenen Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
+2. im Umfang der bezuschlagten Gebotsmenge
+
+a) Anspruch auf Anschluss der Windenergieanlagen auf See auf der Fläche nach § 35 an die nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehene Offshore-Anbindungsleitung ab dem Zeitpunkt des Eintritts des verbindlichen Fertigstellungstermins nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
+
+b) zugewiesene Netzanbindungskapazität auf der nach dem Offshore-Netzentwicklungsplan nach den §§ 17b und 17c des Energiewirtschaftsgesetzes vorgesehenen Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
 
 (2) Durch den Zuschlag werden vorbehaltlich des § 69 Absatz 7 und des § 17d Absatz 5 Satz 1 des Energiewirtschaftsgesetzes keine Rechte begründet für die Zeit nach dem Ende des Anspruchs auf die Marktprämie nach § 25 Absatz 1 Satz 1 des Erneuerbare-Energien-Gesetzes. Die Fläche nach § 35 kann nach Maßgabe des Flächenentwicklungsplans nach § 8 Absatz 3 erneut ausgeschrieben werden.
 
@@ -702,6 +839,8 @@ Die zuständige Stelle macht die Ausschreibungen spätestens fünf Kalendermonat
 
 4. das Verhältnis der Auszubildenden zu den sozialversicherungspflichtig Beschäftigten zum Zeitpunkt der Gebotsabgabe.
 
+Aus der Projektbeschreibung muss hervorgehen, dass das Projekt den Anforderungen des Abschnitts 5 für Ausschreibungen für zentral voruntersuchte Flächen entspricht. Die zuständige Stelle kann für die vom Bieter einzureichende Projektbeschreibung zu verwendende interoperable Datenformate vorgeben.
+
 ### § 52 — Sicherheit
 
 (1) Die Höhe der Sicherheit nach § 31 des Erneuerbare-Energien-Gesetzes bestimmt sich aus der Gebotsmenge multipliziert mit 200 Euro pro Kilowatt zu installierender Leistung und ist nach Maßgabe des Absatzes 2 zu hinterlegen.
@@ -724,6 +863,28 @@ Die zuständige Stelle macht die Ausschreibungen spätestens fünf Kalendermonat
 
 5. Beitrag zur Fachkräftesicherung.
 
+Die Erfüllung der Kriterien wird anhand von Punkten bewertet (Bewertungspunkte). Der zuständigen Stelle wird bei der Bewertung der Gebote ein Beurteilungsspielraum eingeräumt. Die zuständige Stelle kann vor Erteilung des Zuschlags Fragen an den Bieter zu seinem Gebot stellen. Der Bieter muss die ihm gestellten Fragen innerhalb von zwei Wochen beantworten. Die zuständige Stelle kann eine längere Frist gewähren, wenn die Antwort aufwendig ist. Nicht fristgemäß oder nicht ausreichend beantwortete Fragen können dazu führen, dass die zuständige Stelle weniger Punkte vergibt, soweit die Erfüllung der Kriterien nicht hinreichend beurteilt werden kann.
+
+(2) Für das Kriterium nach Absatz 1 Satz 1 Nummer 1 erhält das Gebot mit dem höchsten Gebotswert die maximale Punktzahl von 60 Bewertungspunkten. Die Punktzahl aller weiteren Gebote errechnet sich jeweils aus dem Anteil des abgegebenen Gebotswerts an dem höchsten Gebotswert, multipliziert mit der maximalen Punktzahl von 60 Bewertungspunkten. Bei der Berechnung ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
+
+(3) Der Beitrag zur Dekarbonisierung des Ausbaus der Windenergie auf See nach Absatz 1 Nummer 2 wird anhand des Verhältnisses des Einsatzes von ungefördertem Strom aus erneuerbaren Energien gemäß § 2 Nummer 18 des Energiefinanzierungsgesetzes in Verbindung mit § 3 Nummer 21 des Erneuerbare-Energien-Gesetzes zum Gesamtstrombedarf und des Einsatzes von Grünem Wasserstoff gemäß § 3 Nummer 27a des Erneuerbare-Energien-Gesetzes zum nicht durch Strom gedeckten Gesamtenergiebedarf des Herstellungsprozesses für die Windenergieanlagen auf See bewertet. Die maximale Punktzahl von 5 Bewertungspunkten für ungeförderten Strom aus erneuerbaren Energien erhält das Gebot, das den höchsten Anteil an ungefördertem Strom aus erneuerbaren Energien im Herstellungsprozess nachweist. Die maximale Punktzahl von 5 Bewertungspunkten für Grünen Wasserstoff erhält das Gebot, das den höchsten Anteil an Grünem Wasserstoff im Herstellungsprozess nachweist. Bis zum Inkrafttreten der Verordnung nach § 93 des Erneuerbare-Energien-Gesetzes werden für den Anteil des Grünen Wasserstoffs keine Punkte vergeben. Die Punktzahl aller weiteren Gebote errechnet sich aus dem Quotienten ihrer jeweiligen Einsatzquote zur Einsatzquote des Gebots mit der höchsten Einsatzquote, multipliziert mit der maximalen Punktzahl. Bei der Berechnung ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992 auf zwei Stellen nach dem Komma zu runden. Bei der Berechnung der jeweiligen Einsatzquote ist auf den Herstellungsprozess beim Hersteller ab Lieferung der Rohstoffe und Rohmaterialien bis zur transportfertigen Fertigstellung der Bestandteile der Windenergieanlagen abzustellen. Die Verwendung ungeförderten Stroms aus erneuerbaren Energien wird gemäß § 32 Nummer 1 Buchstabe e des Energiefinanzierungsgesetzes nachgewiesen. Die Verwendung Grünen Wasserstoffs wird gemäß der Verordnung nach § 93 des Erneuerbare-Energien-Gesetzes nachgewiesen.
+
+(4) Der Umfang der Lieferung von auf der ausgeschriebenen Fläche erzeugter Energie nach Absatz 1 Satz 1 Nummer 3 wird anhand des Anteils der gesamten voraussichtlich zu liefernden Energiemenge, die Gegenstand einer Erklärung nach § 51 Absatz 3 Nummer 2 ist, an der Gesamtstromerzeugung bewertet. Die Berechnung der Gesamtstromerzeugung erfolgt durch Multiplikation der voraussichtlich zu installierenden Leistung von Windenergieanlagen auf See auf der jeweiligen Fläche mit mittleren Volllaststunden in Höhe von 3 500 Stunden pro Jahr über eine Betriebsdauer von 25 Jahren. Die Berechnung der gesamten voraussichtlich zu liefernden Energiemenge erfolgt über die Multiplikation der jährlichen zu liefernden Strommenge mit der jeweiligen Vertragslaufzeit in Jahren. Zur Bewertung des Anteils der zu liefernden Energiemenge an der Gesamtstromerzeugung wird der Quotient aus der gesamten voraussichtlich zu liefernden Energiemenge und der Gesamtstromerzeugung in Prozent gebildet. Die maximale Punktzahl von 10 Bewertungspunkten erhält dabei das Gebot, dessen Liefervertrag den höchsten Anteil der zu liefernden Energiemenge an der Gesamtstromerzeugung umfasst. Die Punktzahl aller weiteren Gebote errechnet sich aus dem Quotienten ihres jeweiligen Anteils der zu liefernden Energiemenge an der Gesamtstromerzeugung zum Anteil des Gebots mit dem höchsten Anteil der zu liefernden Energiemenge an der Gesamtstromerzeugung, multipliziert mit der maximalen Punktzahl. Bei der Berechnung ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
+
+(5) Die Bewertung nach Absatz 1 Satz 1 Nummer 4 erfolgt anhand der mit den eingesetzten Gründungstechnologien verbundenen Schallbelastung und der Versiegelung des Meeresbodens. Die maximale Punktzahl von 10 Bewertungspunkten erhält das Gebot, das bezogen auf die Gesamtanzahl der Anlagen den höchsten Anteil von Anlagen enthält, die weder durch den Einsatz von Impulsrammung noch von Schwergewichtsgründungen gegründet werden. Die Punktzahl aller weiteren Gebote errechnet sich aus dem Quotienten ihres jeweiligen Anteils der Anlagen, die weder durch den Einsatz von Impulsrammung noch von Schwergewichtsgründungen gegründet werden, zu dem Anteil des Gebots mit dem höchsten Anteil der Anlagen, die weder durch den Einsatz von Impulsrammung noch von Schwergewichtsgründungen gegründet werden, multipliziert mit der maximalen Punktzahl. Bei der Berechnung ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992, auf zwei Stellen nach dem Komma zu runden.
+
+(6) Der Beitrag zur Fachkräftesicherung nach Absatz 1 Nummer 5 wird anhand des Verhältnisses der Auszubildenden zu den sozialversicherungspflichtig Beschäftigten zum Zeitpunkt der Gebotsabgabe bewertet. Die maximale Punktzahl von 10 Bewertungspunkten erhält das Gebot, das bezogen auf die Gesamtzahl der sozialversicherungspflichtig Beschäftigten den höchsten Anteil an Auszubildenden hat. Die Punktzahl aller weiteren Gebote errechnet sich aus dem Quotienten ihrer jeweiligen Auszubildendenquote zur Auszubildendenquote des Gebots mit der höchsten Auszubildendenquote, multipliziert mit der maximalen Punktzahl. Bei der Berechnung ist nach Nummer 4.5.1 der DIN 1333, Ausgabe Februar 1992 auf zwei Stellen nach dem Komma zu runden. Bei der Berechnung der Auszubildenden und der sozialversicherungspflichtig Beschäftigten ist auf den Bieter, mit dem Bieter verbundene Unternehmen und die Unternehmen, die für den Bieter die Errichtung und Wartung der Windenergieanlagen auf See übernehmen sollen, abzustellen. Der Bieter hat die Anzahl der Auszubildenden und die Anzahl der sozialversicherungspflichtig Beschäftigten durch eine Eigenerklärung zu versichern. Auszubildende werden auf Anforderung über die Vorlage eines anonymisierten Ausbildungsvertrags oder auf vergleichbar rechtssichere Weise nachgewiesen. Sozialversicherungspflichtig Beschäftigte werden auf Anforderung über die Vorlage von anonymisierten Arbeitsverträgen oder auf vergleichbar rechtssichere Weise nachgewiesen.
+
+Erschienen in der Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen in der Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen in der Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen in der Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
+Erschienen in der Beuth Verlag GmbH, Berlin und beim Deutschen Patentamt archivmäßig gesichert.
+
 ### § 54 — Zuschlagsverfahren
 
 (1) Die zuständige Stelle führt bei jeder Ausschreibung das folgende Verfahren durch:
@@ -738,6 +899,8 @@ Die zuständige Stelle macht die Ausschreibungen spätestens fünf Kalendermonat
 
 5. sie erteilt spätestens vier Monate nach dem Gebotstermin für die jeweilige Fläche dem Gebot mit der höchsten Bewertungspunktzahl den Zuschlag.
 
+Der Zuschlag wird erteilt unter dem Vorbehalt des Widerrufs nach § 82 Absatz 3 und unter der auflösenden Bedingung der nicht fristgemäßen Hinterlegung der Sicherheit nach § 52 Absatz 2 Satz 2.
+
 (2) Im Falle eines Punktgleichstandes mehrerer Bieter nach den Kriterien in § 53 erhält das Gebot mit der höchsten gebotenen Zahlung nach § 53 Absatz 1 Satz 1 Nummer 1 den Zuschlag. Wenn mehrere Bieter eine Zahlung in derselben Höhe für dieselbe ausgeschriebene Fläche geboten haben, gibt die zuständige Stelle den Bietern dieser Gebote die Möglichkeit, innerhalb einer von der zuständigen Stelle zu bestimmenden Frist eine höhere Zahlung zu bieten. Werden erneut mehrere gleiche Zahlungen geboten, geht die zuständige Stelle erneut nach Satz 2 vor.
 
 (3) Die zuständige Stelle erfasst für jedes Gebot die vom Bieter übermittelten Angaben und Nachweise sowie für das Gebot mit der höchsten Bewertungspunktzahl zusätzlich den Zuschlag.
@@ -748,7 +911,11 @@ Die zuständige Stelle macht die Ausschreibungen spätestens fünf Kalendermonat
 
 1. das ausschließliche Recht zur Durchführung eines Plangenehmigungsverfahrens nach Teil 4 Abschnitt 1 zur Errichtung und zum Betrieb von Windenergieanlagen auf See auf der jeweiligen Fläche, wobei die Informationen und die Eignungsfeststellung der Voruntersuchung dem bezuschlagten Bieter zugutekommen,
 
-2. im Umfang der bezuschlagten Gebotsmenge Anspruch auf a)den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes undb)eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes. den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
+2. im Umfang der bezuschlagten Gebotsmenge Anspruch auf
+
+a) den Anschluss der Windenergieanlagen auf See auf der jeweiligen Fläche an die im Flächenentwicklungsplan festgelegte Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes und
+
+b) eine zugewiesene Netzanbindungskapazität auf der im Flächenentwicklungsplan festgelegten Offshore-Anbindungsleitung ab dem verbindlichen Fertigstellungstermin nach § 17d Absatz 2 Satz 8 des Energiewirtschaftsgesetzes.
 
 (2) Im Plangenehmigungsverfahren ist der bezuschlagte Bieter an seine Angaben nach § 51 aus dem Gebot gebunden. Weichen Angaben in den Planunterlagen von den Angaben aus dem Gebot, die für die Erteilung des Zuschlags wesentlich waren, ab und hat der Bieter dies zu vertreten, beendet das Bundesamt für Seeschifffahrt und Hydrographie das Verfahren durch ablehnenden Bescheid. In diesem Fall hat der bezuschlagte Bieter an den Bundeshaushalt eine Pönale in Höhe von 100 Prozent der nach § 52 Absatz 1 zu leistenden Sicherheit zu zahlen.
 
@@ -759,6 +926,8 @@ Die zuständige Stelle macht die Ausschreibungen spätestens fünf Kalendermonat
 1. dem Gebotstermin der Ausschreibung und
 
 2. den Namen der jeweils bezuschlagten Bieter mit Angabe der bezuschlagten Fläche.
+
+Der Zuschlag ist nach Ablauf einer Woche nach der öffentlichen Bekanntgabe nach Satz 1 als bekannt gegeben anzusehen.
 
 (5) Die zuständige Stelle unterrichtet die Bieter, denen ein Zuschlag erteilt wurde, unverzüglich über die Erteilung.
 
@@ -785,6 +954,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 (3) Sind die Einnahmen für die Meeresnaturschutzkomponente nach Absatz 1 und § 23 Absatz 1 Satz 1 Nummer 2 und die Fischereikomponente nach Absatz 2 und § 23 Absatz 1 Satz 1 Nummer 3 aus Ausschreibungen nach Teil 3 Abschnitt 2 und 5 in einem Ausschreibungsjahr für die Meeresschutz- und Fischereikomponente insgesamt höher als 200 Millionen Euro, fließen die diesen Betrag übersteigenden Einnahmen in den Jahren 2025 und 2026 als Transformationskomponente an den Bundeshaushalt.
 
 (4) Für Ausschreibungen im Jahr 2023 leistet der bezuschlagte Bieter innerhalb von zwölf Monaten nach Erteilung des Zuschlags abweichend von Absatz 1 Satz 1, Absatz 2 Satz 1 und Absatz 3 eine Zahlung von 3,125 Prozent des Gebots nach § 53 Absatz 1 Satz 1 Nummer 1 als Meeresnaturschutzkomponente, eine Zahlung von 1 Prozent des Gebots nach § 53 Absatz 1 Satz 1 Nummer 1 als Fischereikomponente und eine Zahlung in Höhe von 5,875 Prozent des Gebots nach § 53 Absatz 1 Satz 1 Nummer 1 als Transformationskomponente an den Bundeshaushalt.
+
+> (+++ § 58 Abs. 1: Zur Geltung vgl. § 23 Abs. 1 Satz 1 Nr. 2 +++) (+++ § 58 Abs. 2: Zur Geltung vgl. § 23 Abs. 1 Satz 1 Nr. 3 +++) (+++ § 58 Abs. 3: Zur Geltung vgl. § 23 Abs. 1 Satz 3 +++)
 
 ### § 59 — Stromkostensenkungskomponente
 
@@ -832,9 +1003,19 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 (1) Das Eintrittsrecht setzt voraus, dass der Inhaber eines bestehenden Projekts in der ausschließlichen Wirtschaftszone
 
-1. dem Bundesamt für Seeschifffahrt und Hydrographie a)sämtliche im Rahmen des Planfeststellungsverfahrens oder Genehmigungsverfahrens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung vom Vorhabenträger eingereichte Unterlagen undb)sämtliche beim Vorhabenträger vorhandene Untersuchungsergebnisse und Unterlagen, die denjenigen nach § 10 Absatz 1 entsprechen,jeweils einschließlich der Rohdaten frei von Rechten Dritter, die die Nutzung durch das Bundesamt für Seeschifffahrt und Hydrographie und andere Vorhabenträger beschränken oder verhindern, überlässt und sämtliche im Rahmen des Planfeststellungsverfahrens oder Genehmigungsverfahrens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung vom Vorhabenträger eingereichte Unterlagen und sämtliche beim Vorhabenträger vorhandene Untersuchungsergebnisse und Unterlagen, die denjenigen nach § 10 Absatz 1 entsprechen,
+1. dem Bundesamt für Seeschifffahrt und Hydrographie
 
-2. gegenüber dem Bundesamt für Seeschifffahrt und Hydrographie schriftlich erklärt, frei von Bedingungen, Befristungen oder sonstigen Nebenbestimmungen zu verzichten a)auf sämtliche ihm mit der Planfeststellung oder Genehmigung des Vorhabens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung eingeräumten Rechte undb)auf sämtliche Rechte an den Untersuchungsergebnissen und Unterlagen nach Nummer 1. auf sämtliche ihm mit der Planfeststellung oder Genehmigung des Vorhabens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung eingeräumten Rechte und auf sämtliche Rechte an den Untersuchungsergebnissen und Unterlagen nach Nummer 1.
+a) sämtliche im Rahmen des Planfeststellungsverfahrens oder Genehmigungsverfahrens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung vom Vorhabenträger eingereichte Unterlagen und
+
+b) sämtliche beim Vorhabenträger vorhandene Untersuchungsergebnisse und Unterlagen, die denjenigen nach § 10 Absatz 1 entsprechen,
+
+jeweils einschließlich der Rohdaten frei von Rechten Dritter, die die Nutzung durch das Bundesamt für Seeschifffahrt und Hydrographie und andere Vorhabenträger beschränken oder verhindern, überlässt und
+
+2. gegenüber dem Bundesamt für Seeschifffahrt und Hydrographie schriftlich erklärt, frei von Bedingungen, Befristungen oder sonstigen Nebenbestimmungen zu verzichten
+
+a) auf sämtliche ihm mit der Planfeststellung oder Genehmigung des Vorhabens nach der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung eingeräumten Rechte und
+
+b) auf sämtliche Rechte an den Untersuchungsergebnissen und Unterlagen nach Nummer 1.
 
 (2) Die Verzichtserklärung nach Absatz 1 Nummer 2 muss dem Bundesamt für Seeschifffahrt und Hydrographie spätestens zum Ablauf des Kalendermonats zugehen, der auf die Bekanntmachung der Zuschläge in der Ausschreibung zum Gebotstermin 1. April 2018 folgt (materielle Ausschlussfrist). Die Datenüberlassung nach Absatz 1 Nummer 1 muss in derselben Frist erfolgen.
 
@@ -878,6 +1059,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 (2) Die Bestimmungen von Abschnitt 2 Unterabschnitt 2 dieses Teils sind mit Ausnahme von § 87 Absatz 1 Satz 1 Nummer 1 und § 91 auch auf Windenergieanlagen auf See im Küstenmeer entsprechend anzuwenden.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
+
 ## Abschnitt 1: Zulassung von Einrichtungen
 
 ### § 66 — Planfeststellung und Plangenehmigung
@@ -887,6 +1070,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 (2) Zuständige Anhörungs- und Planfeststellungsbehörde sowie Plangenehmigungsbehörde ist das Bundesamt für Seeschifffahrt und Hydrographie. Das Bundesamt für Seeschifffahrt und Hydrographie ist für Zulassungsverfahren nach diesem Gesetz zugleich Anlaufstelle nach Artikel 16 Absatz 3 der Richtlinie (EU) 2018/2001 in der Fassung vom 18. Oktober 2023.
 
 (3) Für das Planfeststellungsverfahren sind die §§ 72 bis 78 des Verwaltungsverfahrensgesetzes anzuwenden, soweit dieses Gesetz nichts anderes bestimmt. § 36 Absatz 2 und 3 des Verwaltungsverfahrensgesetzes ist anzuwenden.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ### § 67 — Verhältnis der Planfeststellung und der Plangenehmigung zu den Ausschreibungen
 
@@ -905,6 +1090,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 (5) Das Bundesamt für Seeschifffahrt und Hydrographie darf für bestehende Projekte, die in keiner Ausschreibung nach § 26 Absatz 1 einen Zuschlag erhalten haben, Fristen nicht verlängern, die sie mit dem Ziel einer zügigen Errichtung und Inbetriebnahme der Windenergieanlagen auf See vorgegeben hat. Satz 1 ist auf Fristverlängerungen nach Absatz 2 Nummer 1 entsprechend anzuwenden.
 
 (6) Vorhaben zur Errichtung und zum Betrieb von Windenergieanlagen auf See oder von sonstigen Energiegewinnungsanlagen, die über einen Zuschlag nach §§ 20, 21, 34 oder 54 oder über eine Antragsberechtigung nach § 92 verfügen, dürfen mit der Errichtung dieser und der zugehörigen Anlagen erst beginnen, wenn die Verpflichtung nach § 90 Absatz 2 wirksam erklärt wurde.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++)
 
 ### § 68 — Planfeststellungsverfahren
 
@@ -928,6 +1115,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 (5) Ist der UVP-Bericht nach § 16 des Gesetzes über die Umweltverträglichkeitsprüfung im Internet veröffentlicht, kann die in § 17 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung geforderte Übermittlung des UVP-Berichts durch Mitteilung der Verfügbarkeit des UVP-Berichts im Internet ersetzt werden. In begründeten Fällen wird der Bericht durch Versendung zur Verfügung gestellt. Hierauf wird in der Mitteilung hingewiesen.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++) (+++ § 68 Abs. 2: Zur Anwendung vgl. § 70a Abs. 1 Satz 2 +++)
+
 ### § 69 — Planfeststellungsbeschluss, Plangenehmigung
 
 (1) Der Träger des Vorhabens hat die Vereinbarkeit des Vorhabens mit dem jeweils geltenden „Standard Konstruktion – Mindestanforderungen an die konstruktive Ausführung von Offshore-Bauwerken in der ausschließlichen Wirtschaftszone (AWZ)“ sicherzustellen. Der Nachweis ist durch Vorlage eines Gutachtens eines akkreditierten Zertifizierers inklusive der darin referenzierten Unterlagen spätestens zwölf Wochen vor dem geplanten Baubeginn zu erbringen und beim Bundesamt für Seeschifffahrt und Hydrographie zur Plausibilisierung einzureichen.
@@ -936,7 +1125,11 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 (3) Der Plan darf nur festgestellt und die Plangenehmigung darf nur erteilt werden, wenn
 
-1. die Meeresumwelt nicht gefährdet wird, insbesondere a)eine Verschmutzung der Meeresumwelt im Sinn des Artikels 1 Absatz 1 Nummer 4 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1799) nicht zu besorgen ist undb)kein nachgewiesenes signifikant erhöhtes Kollisionsrisiko von Vögeln mit Windenergieanlagen besteht, das nicht durch Schutzmaßnahmen gemindert werden kann, und eine Verschmutzung der Meeresumwelt im Sinn des Artikels 1 Absatz 1 Nummer 4 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1799) nicht zu besorgen ist und kein nachgewiesenes signifikant erhöhtes Kollisionsrisiko von Vögeln mit Windenergieanlagen besteht, das nicht durch Schutzmaßnahmen gemindert werden kann, und
+1. die Meeresumwelt nicht gefährdet wird, insbesondere
+
+a) eine Verschmutzung der Meeresumwelt im Sinn des Artikels 1 Absatz 1 Nummer 4 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1799) nicht zu besorgen ist und
+
+b) kein nachgewiesenes signifikant erhöhtes Kollisionsrisiko von Vögeln mit Windenergieanlagen besteht, das nicht durch Schutzmaßnahmen gemindert werden kann, und
 
 2. die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt wird,
 
@@ -952,6 +1145,14 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 8. andere Anforderungen nach diesem Gesetz und sonstige zwingende öffentlich-rechtliche Bestimmungen eingehalten werden.
 
+Das überragende öffentliche Interesse an der Errichtung von Windenergieanlagen auf See und Offshore-Anbindungsleitungen und deren Bedeutung für die öffentliche Gesundheit und Sicherheit nach § 1 Absatz 3 sowie das nach § 4 des Wasserstoffbeschleunigungsgesetzes bestehende überragende öffentliche Interesse an der Errichtung oder dem Betrieb von Anlagen oder Leitungen nach § 2 Absatz 1 des Wasserstoffbeschleunigungsgesetzes und deren Bedeutung für die öffentliche Sicherheit sind zu berücksichtigen. Der Plan darf zudem nur festgestellt und die Plangenehmigung darf nur erteilt werden, wenn der Vorhabenträger
+
+1. bei Windenergieanlagen auf See über einen Zuschlag nach den §§ 20, 21, 54 oder nach § 34 für die Fläche, auf die sich der Plan bezieht, verfügt oder
+
+2. bei Windenergieanlagen auf See und sonstigen Energiegewinnungsanlagen, die jeweils nicht an das Netz angeschlossen werden, über eine Antragsberechtigung für den Bereich, auf den sich der Plan bezieht, verfügt.
+
+Verfügt der Vorhabenträger über einen Zuschlag nach § 54, müssen Belange nach Satz 1 nur geprüft werden, soweit gegenüber der Voruntersuchung der Fläche zusätzliche oder andere erhebliche Gesichtspunkte erkennbar oder Aktualisierungen und Vertiefungen der bei der Voruntersuchung erfolgten Prüfung erforderlich sind, insbesondere aufgrund der Ausgestaltung des Vorhabens auf der Fläche.
+
 (4) Das Bundesamt für Seeschifffahrt und Hydrographie soll einen Planfeststellungsbeschluss für Windenergieanlagen auf See nach Eingang der Unterlagen innerhalb von 18 Monaten erteilen. Eine Plangenehmigung soll es nach Eingang der Unterlagen innerhalb von zwölf Monaten erteilen. Das Bundesamt für Seeschifffahrt und Hydrographie kann die Fristen nach den Sätzen 1 und 2 in durch außergewöhnliche Umstände hinreichend begründeten Fällen um drei Monate verlängern. Die Fristverlängerung muss gegenüber dem Träger des Vorhabens begründet werden.
 
 (5) Das Bundesamt für Seeschifffahrt und Hydrographie kann den Planfeststellungsbeschluss oder die Plangenehmigung ganz oder teilweise aufheben, wenn
@@ -959,6 +1160,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 1. Einrichtungen, die Gegenstand des Planfeststellungsbeschlusses oder der Plangenehmigung sind, während eines Zeitraums von mehr als einem Jahr nicht mehr betrieben worden sind oder
 
 2. Fristen nach Absatz 2 nicht eingehalten werden.
+
+Die wirksame Aufhebung des Planfeststellungsbeschlusses ist nach § 98 Nummer 1 bekannt zu machen. § 75 Absatz 4 des Verwaltungsverfahrensgesetzes ist nicht anzuwenden.
 
 (6) An Stelle eines Planfeststellungsbeschlusses kann eine Plangenehmigung in Abweichung von § 70 auch erteilt werden, wenn
 
@@ -992,7 +1195,11 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 7. der organisatorischen Vorbereitung eines Erörterungstermins einschließlich der technischen Durchführung
 
+auf Vorschlag oder mit Zustimmung des Trägers des Vorhabens und auf dessen Kosten beauftragen. Die Entscheidung über den Planfeststellungs- oder Plangenehmigungsantrag liegt allein beim Bundesamt für Seeschifffahrt und Hydrographie.
+
 (13) Untersuchungen der Meeresumwelt auf einer Fläche in Vorbereitung oder im Rahmen eines Zulassungsverfahrens, einschließlich des Monitorings nach § 77 Absatz 3 Nummer 1, sollen zeitlich und räumlich ohne Überschneidungen zu Untersuchungen anderer Flächen durchgeführt werden. Satz 1 ist sowohl auf die zentralen Voruntersuchungen nach Teil 2 Abschnitt 2 als auch auf die Untersuchungen durch den Träger des Vorhabens anzuwenden. Soweit Satz 1 anzuwenden ist, müssen die auf den Flächen erhobenen Daten und Informationen unverzüglich wechselseitig zwischen den Trägern der Vorhaben oder dem Bundesamt für Seeschifffahrt und Hydrographie elektronisch ausgetauscht und für die Verwendung in den Verfahren nach diesem Gesetz zur Verfügung gestellt werden.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++) (+++ § 69 Abs. 3 Satz 1 Nr 1: Zur Anwendung vgl. § 70a Abs. 2 Satz 6 u. § 70b Abs. 1 Satz 4 +++) (+++ § 69 Abs. 3 Satz 3 u. Abs. 6: zur Anwendung vgl. § 95 Abs. 3 Satz 1 +++) (+++ § 69 Abs. 9: Zur Anwendung vgl. § 102 Abs. 7 Satz 1 +++) (+++ § 69 Abs. 10: Zur Anwendung vgl. § 71 Satz 7 +++)
 
 ### § 70 — Plangenehmigung
 
@@ -1001,6 +1208,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 (2) Für Einrichtungen nach § 66 Absatz 1 Satz 2, für die nach dem Gesetz über die Umweltverträglichkeitsprüfung eine Umweltverträglichkeitsprüfung durchzuführen ist, findet das Gesetz über die Umweltverträglichkeitsprüfung mit Ausnahme des § 21 Absatz 3 Anwendung. In Verfahren bezüglich Offshore-Anbindungsleitungen ist § 73 des Verwaltungsverfahrensgesetzes mit der Maßgabe anzuwenden, dass das Bundesamt für Seeschifffahrt und Hydrographie auf eine Erörterung im Sinne des § 73 Absatz 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung verzichten kann.
 
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie kann sich zur Erfüllung seiner Aufgaben nach § 66 Absatz 1 Satz 2 hinsichtlich der technischen Sicherheit und Überwachung von Anlagen zur Übertragung von anderen Energieträgern aus Windenergieanlagen auf See oder aus sonstigen Energiegewinnungsanlagen anerkannter Sachverständiger bedienen. Die Kosten für einen anerkannten Sachverständigen trägt der Vorhabenträger.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++) (+++ § 70 Abs. 2: Zur Anwendung vgl. § 70a Abs. 1 Satz 3 +++) (+++ § 70 Abs. 3: Zur Anwendung vgl. § 69 Abs. 11 +++)
 
 ### § 70a — Plangenehmigung für die Errichtung und den Betrieb von Windenergieanlagen auf See auf Beschleunigungsflächen
 
@@ -1014,6 +1223,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 3. abweichend von § 44 Absatz 1 des Bundesnaturschutzgesetzes eine artenschutzrechtliche Prüfung.
 
+Satz 1 Nummer 1 ist nicht für Windenergieanlagen auf See anzuwenden, deren Errichtung oder Betrieb voraussichtlich erhebliche Auswirkungen auf die Umwelt eines anderen Staates hat oder wenn ein anderer Staat, der von dem Vorhaben voraussichtlich erheblich betroffen ist, eine Beteiligung wünscht. Mit Durchführung der Maßnahmen, einschließlich Maßnahmen nach Regeln, aus dem Flächenentwicklungsplan nach § 5 Absatz 2c Satz 1 oder der vom Bundesamt für Seeschifffahrt und Hydrographie nach Absatz 4 angeordneten Maßnahmen ist die Einhaltung der Vorschriften der §§ 34 und 44 Absatz 1 des Bundesnaturschutzgesetzes gewährleistet. Die Anforderungen nach sonstigen Vorschriften des Fachrechts bleiben unberührt. Absatz 3 bleibt unberührt. § 69 Absatz 3 Satz 1 Nummer 1 ist mit der Maßgabe anzuwenden, dass Auswirkungen auf die Erhaltungsziele nach § 7 Absatz 1 Nummer 9 des Bundesnaturschutzgesetzes und auf die besonders geschützten Arten nach § 7 Absatz 2 Nummer 13 des Bundesnaturschutzgesetzes nicht zu betrachten sind.
+
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie überprüft im Benehmen mit dem Bundesamt für Naturschutz bei Vorhaben nach Absatz 2 spätestens parallel zur Prüfung nach § 68 Absatz 2 auf Grundlage vorhandener Daten, ob das Vorhaben auch bei Durchführung der Maßnahmen höchstwahrscheinlich erhebliche unvorhergesehene nachteilige Umweltauswirkungen angesichts der ökologischen Empfindlichkeit des Gebiets haben wird, die bei der Strategischen Umweltprüfung des Flächenentwicklungsplans und der im Einzelfall durchzuführenden Verträglichkeitsprüfung nach § 36 des Bundesnaturschutzgesetzes nicht ermittelt wurden (Überprüfungsverfahren). Dabei prüft das Bundesamt für Seeschifffahrt und Hydrographie auch, ob für das Vorhaben eine Pflicht zur Umweltverträglichkeitsprüfung aufgrund der Wahrscheinlichkeit erheblicher Auswirkungen auf die Umwelt in einem anderen Staat oder aufgrund des Beteiligungswunschs eines anderen Staates, der voraussichtlich erheblich betroffen sein wird, besteht. Für das Überprüfungsverfahren stellt der Träger des Vorhabens auf Anforderung des Bundesamts für Seeschifffahrt und Hydrographie unverzüglich nach Erhalt des Zuschlags Informationen über die Merkmale des Vorhabens, über die Einhaltung der nach § 5 Absatz 2c festgelegten Maßnahmen und Regeln für Maßnahmen, über etwaige zusätzliche vom Träger des Vorhabens getroffene Maßnahmen sowie Informationen darüber zur Verfügung, wie mit diesen Maßnahmen auf Umweltauswirkungen reagiert wird. Das Bundesamt für Seeschifffahrt und Hydrographie kann den Träger des Vorhabens auffordern, zusätzliche vorhandene Informationen vorzulegen. Das Bundesamt für Seeschifffahrt und Hydrographie schließt das Überprüfungsverfahren innerhalb von 45 Tagen nach Erhalt der für den Zweck des Überprüfungsverfahrens ausreichenden Informationen ab, bei Anträgen auf Austausch einer bestehenden Windenergieanlage auf See nach § 89 Absatz 1 Satz 1 innerhalb von 30 Tagen.
 
 (4) Ergibt das Überprüfungsverfahren, dass das Vorhaben auch bei Durchführung der Maßnahmen, einschließlich Maßnahmen nach Regeln, aus dem Flächenentwicklungsplan nach § 5 Absatz 2c Satz 1 und der vom Träger des Vorhabens getroffenen Maßnahmen höchstwahrscheinlich erhebliche unvorhergesehene nachteilige Umweltauswirkungen haben wird, so ordnet das Bundesamt für Seeschifffahrt und Hydrographie im Benehmen mit dem Bundesamt für Naturschutz über § 5 Absatz 2c Satz 1 hinausgehende verhältnismäßige Minderungsmaßnahmen an. Sofern solche verhältnismäßigen Minderungsmaßnahmen nicht zur Verfügung stehen, ordnet das Bundesamt für Seeschifffahrt und Hydrographie im Benehmen mit dem Bundesamt für Naturschutz verhältnismäßige Ausgleichsmaßnahmen an. Ausgleichsmaßnahmen sind nur dann verhältnismäßig, wenn sie den Zeitpunkt der Zulassungsentscheidung nicht wesentlich verzögern und auf der vom Bundesamt für Seeschifffahrt und Hydrographie zu veröffentlichenden Liste von verhältnismäßigen Ausgleichsmaßnahmen enthalten sind.
@@ -1025,6 +1236,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 1. ist keine Ausnahme nach § 45 Absatz 7 des Bundesnaturschutzgesetzes erforderlich,
 
 2. liegt keine Schädigung nach § 19 des Bundesnaturschutzgesetzes vor.
+
+> (+++ § 70a: Zur Anwendung vgl. § 102 Abs. 6 Satz 3 +++) (+++ § 70a Abs. 1 Satz 1 u. 2: Zur Anwendung vgl. § 70b Abs. 1 Satz 12 +++) (+++ § 70a Abs. 3 Satz 1 u. 3 bis 5: Zur Anwendung vgl. § 70b Abs. 3 Satz 2 +++)
 
 ### § 70b — Vorhaben in Infrastrukturgebieten
 
@@ -1050,6 +1263,8 @@ Die Einnahmen aus den gebotenen Zahlungen nach § 53 Absatz 1 Satz 1 Nummer 1 we
 
 Ist das Planfeststellungsverfahren oder das Plangenehmigungsverfahren eingeleitet, kann das Bundesamt für Seeschifffahrt und Hydrographie nach Zustimmung des Bundesministeriums für Wirtschaft und Energie eine vorläufige Anordnung erlassen, in der Teilmaßnahmen zur Vorbereitung der Errichtung festgesetzt werden, wenn Gründe des Wohls der Allgemeinheit, insbesondere der effizienten Netznutzung, den alsbaldigen Beginn der Arbeiten erfordern und die nach § 74 Absatz 2 des Verwaltungsverfahrensgesetzes und nach § 69 Absatz 3 zu berücksichtigenden Belange gewahrt werden. In der vorläufigen Anordnung sind die Auflagen zur Sicherung dieser Belange und der Umfang der vorläufig zulässigen Bauarbeiten festzulegen. Sie ist nach § 98 Nummer 1 bekannt zu machen. Die vorläufige Anordnung tritt außer Kraft, wenn nicht binnen sechs Monaten nach ihrem Erlass mit den Arbeiten begonnen wird. Sie ersetzt nicht die Planfeststellung. Soweit die Teilmaßnahmen durch die Planfeststellung für unzulässig erklärt sind, ist der frühere Zustand wiederherzustellen. § 69 Absatz 10 ist auf vorläufige Anordnungen entsprechend anzuwenden.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
+
 ### § 72 — Umweltverträglichkeitsprüfung; marine Biotope
 
 (1) Die Prüfung der Umweltverträglichkeit von Windenergieanlagen auf See oder von sonstigen Energiegewinnungsanlagen nach den Bestimmungen des Gesetzes über die Umweltverträglichkeitsprüfung ist aufgrund einer nach den §§ 5 bis 12 beim Flächenentwicklungsplan oder der Voruntersuchung bereits durchgeführten Strategischen Umweltprüfung auf zusätzliche oder andere erhebliche Umweltauswirkungen sowie auf erforderliche Aktualisierungen und Vertiefungen zu beschränken. Gleiches gilt, soweit eine Windenergieanlage auf See oder eine sonstige Energiegewinnungsanlage in einem vom Bundesfachplan Offshore nach § 17a des Energiewirtschaftsgesetzes festgelegten Cluster oder einem Vorrang-, Vorbehalts- oder Eignungsgebiet eines Raumordnungsplans nach § 17 Absatz 1 Satz 1 des Raumordnungsgesetzes liegt.
@@ -1057,6 +1272,8 @@ Ist das Planfeststellungsverfahren oder das Plangenehmigungsverfahren eingeleite
 (1a) Ist eine Umweltverträglichkeitsprüfung nach Absatz 1 erforderlich, so wird diese in einem einzigen Verfahren durchgeführt, in dem alle relevanten Prüfungen kombiniert werden. Das Bundesamt für Seeschifffahrt und Hydrographie gibt unter Berücksichtigung der vom Träger des Vorhabens vorgelegten Informationen eine Stellungnahme zum Umfang und zum Detaillierungsgrad der Informationen ab, die der Träger des Vorhabens in den Bericht zu den voraussichtlichen Umweltauswirkungen des Vorhabens aufnehmen muss, wobei dessen Umfang anschließend nicht erweitert werden darf. Bei Durchführung eines Verfahrens nach § 66 für die Errichtung und den Betrieb von Windenergieanlagen auf See, die nach § 5 Absatz 2c Satz 2 im Flächenentwicklungsplan als Pilotprojekt vorgesehen sind, ist § 44 Absatz 1 und 5 des Bundesnaturschutzgesetzes mit der Maßgabe anzuwenden, dass auch neuartige Maßnahmen für einen begrenzten Zeitraum als Schutz- und Vermeidungsmaßnahmen anerkannt werden können, sofern die Wirksamkeit dieser Minderungsmaßnahmen genau überwacht wird und unverzüglich geeignete Schritte unternommen werden, falls sie sich als nicht wirksam erweisen sollten.
 
 (2) § 30 Absatz 2 Satz 1 des Bundesnaturschutzgesetzes ist für Vorhaben nach diesem Gesetz mit der Maßgabe anzuwenden, dass eine erhebliche Beeinträchtigung von Biotopen im Sinn des § 30 Absatz 2 Satz 1 des Bundesnaturschutzgesetzes so weit wie möglich vermieden werden soll.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ### § 72a — Anwendbarkeit von Artikel 6 der Verordnung (EU) 2022/2577
 
@@ -1084,7 +1301,11 @@ Vorhaben nach § 65 Absatz 1 sind nach Artikel 6 Absatz 1 Satz 2 der Verordnung 
 
 2. Offshore-Anbindungsleitungen, einschließlich Standorten und Suchräumen, grenzüberschreitenden Seekabelsystemen oder Verbindungen der Netzanbindungssysteme untereinander nach den Festlegungen des Bundesfachplans Offshore nach § 17a des Energiewirtschaftsgesetzes oder des Flächenentwicklungsplans nach § 5.
 
+Die Veränderungssperre darf nur solche Einrichtungen erfassen, die die Errichtung von Windenergieanlagen auf See oder sonstigen Energiegewinnungsanlagen behindern können oder Offshore-Anbindungsleitungen, grenzüberschreitende Seekabelsysteme oder Verbindungen der Netzanbindungssysteme untereinander behindern können.
+
 (2) Das Bundesamt für Seeschifffahrt und Hydrographie legt die Dauer der Veränderungssperre fest. Sie gilt längstens für vier Jahre. Sie kann um weitere drei Jahre verlängert werden. Die Veränderungssperre ist auf der Internetseite des Bundesamtes für Seeschifffahrt und Hydrographie und in den Nachrichten für Seefahrer (Amtliche Veröffentlichung des Bundesamtes für Seeschifffahrt und Hydrographie) bekannt zu machen.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ### § 74 — Sicherheitszonen
 
@@ -1092,15 +1313,21 @@ Vorhaben nach § 65 Absatz 1 sind nach Artikel 6 Absatz 1 Satz 2 der Verordnung 
 
 (2) Sicherheitszonen sind Wasserflächen, die sich in einem Abstand von bis zu 500 Metern um die Einrichtungen erstrecken. Bilden mehrere Einrichtungen eine Gesamteinrichtung, insbesondere bei einem Windpark, soll die Sicherheitszone von einer Linie gemessen werden, die die äußeren Einrichtungen der Gesamteinrichtung verbindet. Die Breite einer Sicherheitszone darf 500 Meter nur überschreiten, wenn allgemein anerkannte internationale Normen dies gestatten oder die zuständige internationale Organisation dies empfiehlt.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
+
 ### § 75 — Bekanntmachung der Einrichtungen und ihrer Sicherheitszonen
 
 Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und die von ihr nach § 74 eingerichteten Sicherheitszonen nach § 98 Nummer 1 bekannt und trägt sie in die amtlichen Seekarten ein.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ### § 76 — Rechtsbehelfe
 
 (1) Auf Offshore-Anbindungsleitungen ist § 50 Absatz 1 Nummer 6 der Verwaltungsgerichtsordnung anzuwenden. § 50 Absatz 1 Nummer 6 der Verwaltungsgerichtsordnung ist auch anzuwenden für auf diese Vorhaben bezogene vorläufige Anordnungen und Veränderungssperren.
 
 (2) Für Rechtsbehelfe gegen einen Planfeststellungsbeschluss oder eine Plangenehmigung nach § 66 Absatz 1 ist § 43e Absatz 1 bis 3 des Energiewirtschaftsgesetzes anzuwenden.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ## Unterabschnitt 1: Allgemeine Bestimmungen
 
@@ -1116,6 +1343,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 4. keine dauerhaften Beeinträchtigungen sonstiger überwiegender öffentlicher Bestimmungen ausgehen.
 
+Abweichende Zustände sind von den verantwortlichen Personen unverzüglich dem Bundesamt für Seeschifffahrt und Hydrographie zu melden.
+
 (2) Die verantwortlichen Personen haben dem Bundesamt für Seeschifffahrt und Hydrographie unverzüglich anzuzeigen, wenn betriebliche Maßnahmen geplant sind, die für die vorausschauende Planung einer Nachnutzung der genutzten Fläche Wirkung entfalten können, insbesondere wenn eine vorzeitige Außerbetriebnahme von Einrichtungen erwogen wird.
 
 (3) Die verantwortlichen Personen haben
@@ -1127,6 +1356,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 3. den Einsatz von akustischen, optischen, optronischen, magnetsensorischen, elektrischen, elektronischen, elektromagnetischen oder seismischen Sensoren in Messgeräten an unbemannten Unterwasserfahrzeugen oder an stationären Unterwasser-Messeinrichtungen auf das erforderliche Maß zu beschränken und rechtzeitig, mindestens jedoch 20 Werktage im Voraus, dem Marinekommando anzuzeigen und
 
 4. bei der Errichtung weiterer Offshore-Windparks unmittelbar angrenzend an die Fläche die Kennzeichnung zur Sicherung des Schiffs- und Luftverkehrs nach Nummer 2 in Abstimmung mit den Trägern der angrenzenden Vorhaben entsprechend der gesamten Bebauungssituation im Verkehrsraum anzupassen.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ### § 78 — Verantwortliche Personen
 
@@ -1146,6 +1377,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 (5) Der Adressat eines Planfeststellungsbeschlusses oder einer Plangenehmigung hat dem Bundesamt für Seeschifffahrt und Hydrographie unverzüglich anzuzeigen, wenn der Planfeststellungsbeschluss oder die Plangenehmigung auf einen anderen übertragen wird. Das Gleiche gilt für den Betreiber, wenn der Betrieb der Anlage auf eine andere Person übertragen wird.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
+
 ### § 79 — Überwachung der Einrichtungen
 
 (1) Die Einrichtungen, ihre Errichtung und ihr Betrieb unterliegen der Überwachung durch das Bundesamt für Seeschifffahrt und Hydrographie. Die Generaldirektion Wasserstraßen und Schifffahrt wird beteiligt, soweit dies der Überwachung der Sicherheit und Leichtigkeit des Verkehrs dient.
@@ -1160,6 +1393,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 (6) Die Bestimmungen über Rücknahme oder Widerruf eines Verwaltungsaktes bleiben unberührt.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
+
 ### § 80 — Beseitigung der Einrichtungen, Sicherheitsleistung
 
 (1) Wenn der Planfeststellungsbeschluss oder die Plangenehmigung unwirksam werden, sind die Einrichtungen zu beseitigen, mit dem Ziel, die vollständige Nachnutzung sowie die Wiederherstellung der Leistungs- und Funktionsfähigkeit der Fläche zu gewährleisten. Über den Umfang der Beseitigung entscheidet das Bundesamt für Seeschifffahrt und Hydrographie unter Berücksichtigung der in § 69 Absatz 3 Satz 1 Nummer 1 bis 4 genannten Belange, des Stands der Wissenschaft und Technik zum Zeitpunkt der Entscheidung über die Beseitigung und der allgemein anerkannten internationalen Normen sowie der Anforderungen einer Rechtsverordnung nach § 96 Nummer 7.
@@ -1172,6 +1407,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 (5) Die Absätze 1 bis 4 sind auch für Einrichtungen anzuwenden, die nach § 69 Absatz 6 und § 66 Absatz 1 Satz 2 keiner Planfeststellung bedürfen.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
+
 ## Unterabschnitt 2: Besondere Bestimmungen für Windenergieanlagen auf See
 
 ### § 81 — Realisierungsfristen
@@ -1180,7 +1417,11 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 (2) Bezuschlagte Bieter müssen
 
-1. innerhalb von a)zwölf Monaten nach Erteilung der Zuschläge nach § 54 den Antrag auf Erteilung einer Plangenehmigung nach § 66 Absatz 1 Satz 2 stellen und die für die Plangenehmigung erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen oderb)24 Monaten nach Erteilung der Zuschläge nach § 20 oder § 21 die zur Durchführung des Anhörungsverfahrens über den Plan nach § 73 Absatz 1 des Verwaltungsverfahrensgesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen, zwölf Monaten nach Erteilung der Zuschläge nach § 54 den Antrag auf Erteilung einer Plangenehmigung nach § 66 Absatz 1 Satz 2 stellen und die für die Plangenehmigung erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen oder 24 Monaten nach Erteilung der Zuschläge nach § 20 oder § 21 die zur Durchführung des Anhörungsverfahrens über den Plan nach § 73 Absatz 1 des Verwaltungsverfahrensgesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen,
+1. innerhalb von
+
+a) zwölf Monaten nach Erteilung der Zuschläge nach § 54 den Antrag auf Erteilung einer Plangenehmigung nach § 66 Absatz 1 Satz 2 stellen und die für die Plangenehmigung erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen oder
+
+b) 24 Monaten nach Erteilung der Zuschläge nach § 20 oder § 21 die zur Durchführung des Anhörungsverfahrens über den Plan nach § 73 Absatz 1 des Verwaltungsverfahrensgesetzes erforderlichen Unterlagen beim Bundesamt für Seeschifffahrt und Hydrographie einreichen,
 
 2. spätestens zwei Monate nachdem der Fertigstellungstermin nach § 17d Absatz 2 Satz 8 verbindlich geworden ist, gegenüber der Bundesnetzagentur den Nachweis über eine bestehende Finanzierung für die Errichtung von Windenergieanlagen auf See in dem Umfang der bezuschlagten Gebotsmenge erbringen; für den Nachweis über eine bestehende Finanzierung sind verbindliche Verträge über die Bestellung der Windenergieanlagen, der Fundamente, sofern für das gewählte Anbindungskonzept erforderlich, der für die Windenergieanlagen vorgesehenen Umspannanlage und der parkinternen Verkabelung vorzulegen,
 
@@ -1190,13 +1431,19 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 5. innerhalb von zwölf Monaten nach dem verbindlichen Fertigstellungstermin gegenüber der Bundesnetzagentur den Nachweis erbringen, dass die technische Betriebsbereitschaft der Windenergieanlagen auf See insgesamt hergestellt worden ist; diese Anforderung ist erfüllt, wenn die installierte Leistung der betriebsbereiten Anlagen mindestens zu 95 Prozent der bezuschlagten Gebotsmenge entspricht,
 
+vorbehaltlich der ausnahmsweisen Festsetzung abweichender Realisierungsfristen in der Übergangsphase nach § 37 Absatz 1 Nummer 1 fünfter Halbsatz. Auf Zuschläge nach § 34 sind die Realisierungsfristen des § 59 Absatz 2 Satz 1 in der am 9. Dezember 2020 geltenden Fassung anzuwenden. Auf Zuschläge nach § 23 in der Fassung vom 10. Dezember 2020 sind die Realisierungsfristen des § 59 Absatz 2 Satz 1 und die Sanktionen nach § 60 jeweils in der am 10. Dezember 2020 geltenden Fassung anzuwenden.
+
 (2a) Der Bieter kann eine Verlängerung der Realisierungsfristen nach Absatz 2 Satz 1 Nummer 3, 4 und 5 bei der Bundesnetzagentur beantragen. Der Antrag muss vor Ablauf der Frist nach Absatz 2 Satz 1 Nummer 5 gestellt werden. Die Bundesnetzagentur verlängert die Realisierungsfristen einmalig, wenn
 
 1. über das Vermögen eines Herstellers von Windenergieanlagen auf See ein Insolvenzverfahren eröffnet worden ist und
 
 2. mit dem Hersteller verbindliche Verträge über die Lieferung von Windenergieanlagen auf See des Herstellers abgeschlossen wurden.
 
+Die Realisierungsfristen dürfen nicht um mehr als 18 Monate verlängert werden.
+
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie muss der Bundesnetzagentur auf Verlangen mitteilen, ob die zur Durchführung des Anhörungsverfahrens erforderlichen Unterlagen eingereicht worden sind. Die Mitteilung ist für Entscheidungen über einen Widerruf nach § 82 Absatz 3 Satz 1 Nummer 1 verbindlich.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 82 — Sanktionen bei Nichteinhaltung der Realisierungsfristen
 
@@ -1214,6 +1461,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 5. bei Verstößen gegen die Frist nach § 81 Absatz 2 Nummer 5 dem Wert, der sich aus dem Betrag der verbleibenden nach § 18 Absatz 1, § 32 oder § 52 Absatz 1 zu leistenden Sicherheit multipliziert mit dem Quotienten aus der installierten Leistung der nicht betriebsbereiten Windenergieanlagen und der bezuschlagten Gebotsmenge ergibt.
 
+Auf Zuschläge nach § 34 ist § 60 Absatz 2 Nummer 2 in der am 9. Dezember 2020 geltenden Fassung anzuwenden.
+
 (2a) Absatz 2 ist bei Verstößen gegen Fristen, die nach § 37 Absatz 1 Nummer 1 fünfter Halbsatz festgelegt worden sind, nach Maßgabe dieser Festlegung entsprechend anzuwenden.
 
 (2b) Im Fall einer Fristverlängerung nach § 81 Absatz 2a verlängern sich die Fristen nach § 81 Absatz 2 Satz 1 Nummer 3, 4 und 5 um die Dauer der Fristverlängerung nach § 81 Absatz 2a.
@@ -1225,6 +1474,10 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 2. die Frist nach § 81 Absatz 2 Nummer 2 oder
 
 3. die Frist nach § 81 Absatz 2 Nummer 5.
+
+In den Fällen nach Satz 1 Nummer 3 erfolgt der Widerruf eines Zuschlags in dem Umfang, der sich aus der Differenz der bezuschlagten Gebotsmenge und der installierten Leistung der betriebsbereiten Windenergieanlagen auf See ergibt.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 83 — Ausnahme von den Sanktionen bei Nichteinhaltung der Realisierungsfristen
 
@@ -1242,6 +1495,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 2. die nach § 81 Absatz 2 maßgeblichen Fristen im erforderlichen Umfang verlängern.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
+
 ### § 84 — Rückgabe von Zuschlägen, Planfeststellungsbeschlüssen und Plangenehmigungen
 
 (1) Der bezuschlagte Bieter darf den Zuschlag, den Planfeststellungsbeschluss oder die Plangenehmigung nicht zurückgeben.
@@ -1251,6 +1506,14 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 1. in den Unterlagen nach § 10 Absatz 1 enthaltene Feststellungen unzutreffend sind und dies die Wirtschaftlichkeit des Betriebs der Windenergieanlagen auf See in erheblichem Umfang beeinträchtigt oder
 
 2. der Errichtung der Windenergieanlagen auf See ein bis zu diesem Zeitpunkt nicht erkennbares Hindernis rechtlicher oder tatsächlicher Art entgegensteht, das durch Anpassung der Planung nicht beseitigt werden kann oder dessen Beseitigung dem Bieter unter Berücksichtigung der Kosten der Anpassung der Planung nicht zumutbar ist.
+
+Das Vorliegen der Voraussetzungen nach Satz 1 stellt auf Antrag des Bieters fest
+
+1. für Voraussetzungen nach Satz 1 Nummer 1 die für die Voruntersuchung zuständige Stelle,
+
+2. für Voraussetzungen nach Satz 1 Nummer 2 das Bundesamt für Seeschifffahrt und Hydrographie.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 85 — Übergang von Zuschlägen und Planfeststellungsbeschlüssen
 
@@ -1264,9 +1527,13 @@ Das Bundesamt für Seeschifffahrt und Hydrographie macht die Einrichtungen und d
 
 (5) (weggefallen)
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
+
 ### § 86 — Rechtsfolgen der Änderung oder Neuerteilung von Planfeststellungsbeschlüssen oder Plangenehmigungen
 
 Wird der Planfeststellungsbeschluss oder die Plangenehmigung geändert oder neu erteilt, berührt dies die Wirksamkeit des Zuschlags nach den §§ 20, 21, 34 oder 54 nicht. Der Umfang des Zuschlags verändert sich nicht.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 87 — Rechtsfolgen der Unwirksamkeit von Zuschlägen, Planfeststellungsbeschlüssen und Plangenehmigungen
 
@@ -1278,13 +1545,19 @@ Wird der Planfeststellungsbeschluss oder die Plangenehmigung geändert oder neu 
 
 3. erlischt der Anspruch auf Anschluss und entfällt die zugewiesene Netzanbindungskapazität nach § 24 Absatz 1 Nummer 3, § 37 Absatz 1 Nummer 2 oder nach § 55 Absatz 1 Nummer 2.
 
+Wird ein Zuschlag teilweise unwirksam, treten die Rechtsfolgen nach Satz 1 Nummer 1 bis 3 in entsprechendem Umfang ein.
+
 (2) Werden ganz oder teilweise
 
 1. ein Planfeststellungsverfahren oder ein Verfahren zur Plangenehmigung durch ablehnenden Bescheid beendet oder
 
 2. ein Planfeststellungsbeschluss oder eine Plangenehmigung unwirksam,
 
+wird ein für die betreffende Fläche erteilter Zuschlag in dem gleichen Umfang unwirksam.
+
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie muss bei einem unwirksamen Zuschlag den Umfang der Unwirksamkeit des Planfeststellungsbeschlusses oder der Plangenehmigung oder die Beendigung des Planfeststellungsverfahrens oder des Plangenehmigungsverfahrens nach Absatz 1 nach § 98 Nummer 1 bekannt machen. Die Bundesnetzagentur stellt im Fall des Absatzes 2 den Umfang der Unwirksamkeit des Zuschlags auf Antrag des Bieters oder des anbindungsverpflichteten Übertragungsnetzbetreibers durch Verwaltungsakt fest.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 88 — Erstattung von Sicherheiten bei Realisierung oder Erfüllung von Pönalen
 
@@ -1294,6 +1567,8 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 
 2. für dieses Gebot eine Pönale nach § 82 Absatz 1 und 2 geleistet hat und die Einbehaltung der Sicherheit nicht länger zur Erfüllung und Absicherung von Ansprüchen auf weitere Pönalen erforderlich ist.
 
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
+
 ### § 89 — Austausch von Windenergieanlagen auf See
 
 (1) Der Vorhabenträger kann vor Ablauf der Befristung des Planfeststellungsbeschlusses oder der Plangenehmigung beim Bundesamt für Seeschifffahrt und Hydrographie einen Antrag auf Austausch einer bestehenden Windenergieanlage auf See (Repowering) stellen. Das Repowering umfasst insbesondere den vollständigen oder teilweisen Austausch von Anlagen oder Betriebssystemen und Geräten zur Steigerung der Effizienz oder der Kapazität der Anlage. Über Anträge nach Satz 1 soll im Plangenehmigungsverfahren nach § 66 Absatz 1 Satz 2 entschieden werden. Dabei sind nur solche Anforderungen zu prüfen, hinsichtlich derer durch das Repowering im Verhältnis zum gegenwärtigen Zustand unter Berücksichtigung der auszutauschenden Anlage nachteilige Auswirkungen hervorgerufen werden, und die für die Belange nach § 69 Absatz 3 erheblich sein können. Bei Durchführung eines Überprüfungsverfahrens nach § 70a Absatz 3 Satz 1 oder einer Umweltverträglichkeitsprüfung ist diese auf die potenziellen Auswirkungen einer Änderung oder Erweiterung im Vergleich zum ursprünglichen Projekt beschränkt.
@@ -1301,6 +1576,8 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 (2) Soweit der Austausch von Windenergieanlagen auf See die Errichtung weiterer Gründungsstrukturen zusätzlich zu der Gründungsstruktur der bestehenden Windenergieanlage auf See vorsieht, liegt kein Repowering vor.
 
 (3) Die Prüfung anderer öffentlich-rechtlicher Vorschriften wird durch Absatz 1 nicht berührt.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 90 — Nachnutzung; Verpflichtungserklärung
 
@@ -1311,6 +1588,8 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 2. bestimmte Informationen und Unterlagen, die bei der Errichtung und dem Betrieb der Einrichtungen erhoben worden sind, an diesen ohne Anspruch auf eine Gegenleistung übereignet und herausgegeben werden müssen.
 
 (2) Der Vorhabenträger muss gegenüber der Planfeststellungsbehörde frei von Bedingungen, Befristungen oder sonstigen Nebenbestimmung schriftlich erklären, dass er für die Zeit, nachdem der Planfeststellungsbeschluss oder die Plangenehmigung unwirksam werden, in den Fällen des Absatzes 1 Nummer 1 die Einrichtungen und in den Fällen des Absatzes 1 Nummer 2 die Informationen und Unterlagen jeweils ohne Anspruch auf eine Gegenleistung übereignen und herausgeben wird. Sofern ein Dritter Eigentümer oder Besitzer der Einrichtungen ist oder wird, muss dieser eine Verpflichtungserklärung nach Satz 1 abgeben; im Fall des nachträglichen Erwerbs muss die Erklärung unverzüglich nach Eigentums- oder Besitzerwerb abgegeben werden. § 62 Absatz 3 ist entsprechend anzuwenden.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 Abschn. 2 UAbschn. 2 (§§ 81 bis 91) mit Ausnahme von § 87 Abs. 1 Satz 1 Nr. 1 u. § 91: Zur Anwendung vgl. § 65 Abs. 2 +++)
 
 ### § 91 — Nutzung von Unterlagen
 
@@ -1327,6 +1606,8 @@ Die Bundesnetzagentur gibt unverzüglich die hinterlegten Sicherheiten für ein 
 ### § 92 — Ausschreibung der Bereiche zur sonstigen Energiegewinnung
 
 Innerhalb von im Flächenentwicklungsplan festgelegten sonstigen Energiegewinnungsbereichen in der ausschließlichen Wirtschaftszone ermittelt das Bundesamt für Seeschifffahrt und Hydrographie gemäß den Vorgaben in der nach § 96 Nummer 5 zu erlassenden Rechtsverordnung den für die jeweiligen Bereiche Antragsberechtigten durch Ausschreibung.
+
+> (+++ Teil 4 (§§ 65 bis 92): Zur Anwendung vgl. § 65 Abs. 1 +++) (+++ Teil 4 (§§ 65 bis 92 außer Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 95 Abs. 3 Satz 2 +++) (+++ Teil 4 (§§ 65 bis 92 außer § 67 u. Abschn. 2 UAbschn. 2 (§§ 81 bis 91): Zur Anwendung vgl. § 102 Abs. 1 Satz 2 +++)
 
 ## Teil 5: Besondere Bestimmungen für Pilotwindenergieanlagen auf See und Testfelder
 
@@ -1364,6 +1645,8 @@ Die Bundesnetzagentur stellt im Einvernehmen mit dem Bundesamt für Seeschifffah
 
 3. aufgrund einer Zuweisung nach Absatz 2 auf einer Offshore-Anbindungsleitung.
 
+Zur Anbindung einer Pilotwindenergieanlage auf See, die sich in einem nach § 5 Absatz 2 festgelegten Testfeld befindet, kann der Betreiber des Testfelds die zugewiesene Netzanbindungskapazität nutzen, die ihm nach Absatz 5 zugewiesen wird.
+
 (2) Auf Antrag, der zusammen mit dem Antrag auf Feststellung einer Pilotwindenergieanlage auf See nach § 93 gestellt werden muss, weist die Bundesnetzagentur im Benehmen mit dem Bundesamt für Seeschifffahrt und Hydrographie dem Betreiber für eine Pilotwindenergieanlage auf See durch Bescheid Netzanbindungskapazität auf einer Offshore-Anbindungsleitung, die im Flächenentwicklungsplan nach § 5 Absatz 2 Satz 1 Nummer 2 als verfügbar ausgewiesen ist, zu. Später gestellte Anträge von anderen Betreibern von Pilotwindenergieanlagen auf See auf Zuweisung derselben Netzanbindungskapazität sind mit der Zuweisung nach Satz 1 abzulehnen. Die Zuweisung erfolgt im Fall des Satzes 1 höchstens in dem Umfang, der im Flächenentwicklungsplan als verfügbar ausgewiesen ist. Die Bundesnetzagentur kann
 
 1. die Zuweisung von Netzanbindungskapazität für Pilotwindenergieanlagen auf See mit Nebenbestimmungen nach § 36 des Verwaltungsverfahrensgesetzes versehen, oder
@@ -1384,23 +1667,87 @@ Die Bundesnetzagentur stellt im Einvernehmen mit dem Bundesamt für Seeschifffah
 
 Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrats zu regeln
 
-1. im Bereich der zentralen Voruntersuchung von Flächen nach Teil 2 Abschnitt 2 a)weitere Untersuchungsgegenstände der zentralen Voruntersuchung über die in § 10 Absatz 1 genannten hinaus,b)nähere Anforderungen an den Umfang der in § 10 Absatz 1 genannten Untersuchungsgegenstände, insbesondere solche, die sich aus aktualisierten technischen Standards der Untersuchungen ergeben,c)ergänzende Festlegungen zu § 10 Absatz 1 Satz 3, wann eine Einhaltung des Standes von Wissenschaft und Technik vermutet wird, wenn neue technische Standards zu den genannten Untersuchungen vorliegen,d)Kriterien, die bei der Bestimmung der zu installierenden Leistung nach § 10 Absatz 3 und der Eignungsprüfung nach § 10 Absatz 2 zusätzlich zu berücksichtigen sind, unde)einzelne Verfahrensschritte der zentralen Voruntersuchung nach § 12, weitere Untersuchungsgegenstände der zentralen Voruntersuchung über die in § 10 Absatz 1 genannten hinaus, nähere Anforderungen an den Umfang der in § 10 Absatz 1 genannten Untersuchungsgegenstände, insbesondere solche, die sich aus aktualisierten technischen Standards der Untersuchungen ergeben, ergänzende Festlegungen zu § 10 Absatz 1 Satz 3, wann eine Einhaltung des Standes von Wissenschaft und Technik vermutet wird, wenn neue technische Standards zu den genannten Untersuchungen vorliegen, Kriterien, die bei der Bestimmung der zu installierenden Leistung nach § 10 Absatz 3 und der Eignungsprüfung nach § 10 Absatz 2 zusätzlich zu berücksichtigen sind, und einzelne Verfahrensschritte der zentralen Voruntersuchung nach § 12,
+1. im Bereich der zentralen Voruntersuchung von Flächen nach Teil 2 Abschnitt 2
 
-2. im Bereich der Ausschreibungen für nicht zentral voruntersuchte Flächen nach den §§ 16 bis 25 a)weitere Voraussetzungen zur Teilnahme an den Ausschreibungen; dies sind insbesondere aa)Mindestanforderungen an die Eignung der Teilnehmer,bb)von § 31 des Erneuerbare-Energien-Gesetzes abweichende oder dessen Bestimmungen ergänzende Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten und zu den entsprechenden Bestimmungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,cc)die Festlegung, wie Teilnehmer an den Ausschreibungen die Einhaltung der Anforderungen nach den Doppelbuchstaben aa und bb nachweisen müssen,b)die Festlegung von Mindestgebotswerten,c)eine von § 20 oder § 21 abweichende Preisbildung und den Ablauf der Ausschreibungen,d)die Art, die Form, das Verfahren, den Inhalt der Zuschlagserteilung, die Kriterien für die Zuschlagserteilung und die Bestimmung des Zuschlagswerts, und weitere Voraussetzungen zur Teilnahme an den Ausschreibungen; dies sind insbesondere aa)Mindestanforderungen an die Eignung der Teilnehmer,bb)von § 31 des Erneuerbare-Energien-Gesetzes abweichende oder dessen Bestimmungen ergänzende Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten und zu den entsprechenden Bestimmungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,cc)die Festlegung, wie Teilnehmer an den Ausschreibungen die Einhaltung der Anforderungen nach den Doppelbuchstaben aa und bb nachweisen müssen, Mindestanforderungen an die Eignung der Teilnehmer, von § 31 des Erneuerbare-Energien-Gesetzes abweichende oder dessen Bestimmungen ergänzende Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten und zu den entsprechenden Bestimmungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten, die Festlegung, wie Teilnehmer an den Ausschreibungen die Einhaltung der Anforderungen nach den Doppelbuchstaben aa und bb nachweisen müssen, die Festlegung von Mindestgebotswerten, eine von § 20 oder § 21 abweichende Preisbildung und den Ablauf der Ausschreibungen, die Art, die Form, das Verfahren, den Inhalt der Zuschlagserteilung, die Kriterien für die Zuschlagserteilung und die Bestimmung des Zuschlagswerts, und
+a) weitere Untersuchungsgegenstände der zentralen Voruntersuchung über die in § 10 Absatz 1 genannten hinaus,
 
-3. zur Sicherstellung der Errichtung der Windenergieanlagen auf See a)eine Änderung der Fristen nach § 81 oder ergänzende Fristen, insbesondere wenn die Zeitabläufe des Planfeststellungsverfahrens sich tatsächlich anders entwickeln oder sich aus der technischen Entwicklung eine wesentliche Änderung der zugrunde liegenden Bauzeiten für die Windenergieanlagen auf See oder die Offshore-Anbindungsleitungen ergibt,b)von § 82 Absatz 3 abweichende oder diesen ergänzende Bestimmungen zu den Voraussetzungen eines Widerrufs des Zuschlags entsprechend einer Änderung oder Ergänzung von Fristen nach Buchstabe a,c)Anpassungen der Höhe von Pönalen nach § 82 Absatz 1 und 2 entsprechend einer Änderung oder Ergänzung von Fristen nach Buchstabe a, eine Änderung der Fristen nach § 81 oder ergänzende Fristen, insbesondere wenn die Zeitabläufe des Planfeststellungsverfahrens sich tatsächlich anders entwickeln oder sich aus der technischen Entwicklung eine wesentliche Änderung der zugrunde liegenden Bauzeiten für die Windenergieanlagen auf See oder die Offshore-Anbindungsleitungen ergibt, von § 82 Absatz 3 abweichende oder diesen ergänzende Bestimmungen zu den Voraussetzungen eines Widerrufs des Zuschlags entsprechend einer Änderung oder Ergänzung von Fristen nach Buchstabe a, Anpassungen der Höhe von Pönalen nach § 82 Absatz 1 und 2 entsprechend einer Änderung oder Ergänzung von Fristen nach Buchstabe a,
+b) nähere Anforderungen an den Umfang der in § 10 Absatz 1 genannten Untersuchungsgegenstände, insbesondere solche, die sich aus aktualisierten technischen Standards der Untersuchungen ergeben,
+
+c) ergänzende Festlegungen zu § 10 Absatz 1 Satz 3, wann eine Einhaltung des Standes von Wissenschaft und Technik vermutet wird, wenn neue technische Standards zu den genannten Untersuchungen vorliegen,
+
+d) Kriterien, die bei der Bestimmung der zu installierenden Leistung nach § 10 Absatz 3 und der Eignungsprüfung nach § 10 Absatz 2 zusätzlich zu berücksichtigen sind, und
+
+e) einzelne Verfahrensschritte der zentralen Voruntersuchung nach § 12,
+
+2. im Bereich der Ausschreibungen für nicht zentral voruntersuchte Flächen nach den §§ 16 bis 25
+
+a) weitere Voraussetzungen zur Teilnahme an den Ausschreibungen; dies sind insbesondere
+
+aa) Mindestanforderungen an die Eignung der Teilnehmer,
+
+bb) von § 31 des Erneuerbare-Energien-Gesetzes abweichende oder dessen Bestimmungen ergänzende Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten und zu den entsprechenden Bestimmungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,
+
+cc) die Festlegung, wie Teilnehmer an den Ausschreibungen die Einhaltung der Anforderungen nach den Doppelbuchstaben aa und bb nachweisen müssen,
+
+b) die Festlegung von Mindestgebotswerten,
+
+c) eine von § 20 oder § 21 abweichende Preisbildung und den Ablauf der Ausschreibungen,
+
+d) die Art, die Form, das Verfahren, den Inhalt der Zuschlagserteilung, die Kriterien für die Zuschlagserteilung und die Bestimmung des Zuschlagswerts, und
+
+3. zur Sicherstellung der Errichtung der Windenergieanlagen auf See
+
+a) eine Änderung der Fristen nach § 81 oder ergänzende Fristen, insbesondere wenn die Zeitabläufe des Planfeststellungsverfahrens sich tatsächlich anders entwickeln oder sich aus der technischen Entwicklung eine wesentliche Änderung der zugrunde liegenden Bauzeiten für die Windenergieanlagen auf See oder die Offshore-Anbindungsleitungen ergibt,
+
+b) von § 82 Absatz 3 abweichende oder diesen ergänzende Bestimmungen zu den Voraussetzungen eines Widerrufs des Zuschlags entsprechend einer Änderung oder Ergänzung von Fristen nach Buchstabe a,
+
+c) Anpassungen der Höhe von Pönalen nach § 82 Absatz 1 und 2 entsprechend einer Änderung oder Ergänzung von Fristen nach Buchstabe a,
 
 4. der Hilfe welcher anderen Behörden sich die für die Voruntersuchung zuständige Stelle bei der Erfüllung ihrer Aufgaben im Bereich der Voruntersuchung von Flächen nach Teil 2 Abschnitt 2 und das Bundesamt für Seeschifffahrt und Hydrographie bei der Erfüllung seiner Aufgaben im Bereich der Zulassung von Einrichtungen nach den §§ 66 bis 75 bedienen darf,
 
-5. zur Ausschreibung von sonstigen Energiegewinnungsbereichen oder deren Teilbereichen und zur Sicherstellung der Errichtung von Windenergieanlagen und sonstigen Energiegewinnungsanlagen, die jeweils nicht an das Netz angeschlossen werden, a)ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind,b)Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,c)Realisierungsfristen, Anforderungen, die die fristgemäße Errichtung der Anlagen sicherstellen sollen, und insbesondere, wenn eine Anlage nicht, verspätet oder anders als im Gebot beschrieben in Betrieb genommen worden ist, eine Pflicht zu einer Geldzahlung und deren Höhe und die Voraussetzungen für die Zahlungspflicht sowie den Widerruf der Antragsberechtigung,d)Kriterien für einen Ausschluss von Bietern bei künftigen Ausschreibungen und die Möglichkeit, die im Rahmen der Ausschreibungen vergebene Antragsberechtigung nach Ablauf einer bestimmten Frist zu entziehen oder zu ändern und danach erneut zu vergeben, ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind, Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten, Realisierungsfristen, Anforderungen, die die fristgemäße Errichtung der Anlagen sicherstellen sollen, und insbesondere, wenn eine Anlage nicht, verspätet oder anders als im Gebot beschrieben in Betrieb genommen worden ist, eine Pflicht zu einer Geldzahlung und deren Höhe und die Voraussetzungen für die Zahlungspflicht sowie den Widerruf der Antragsberechtigung, Kriterien für einen Ausschluss von Bietern bei künftigen Ausschreibungen und die Möglichkeit, die im Rahmen der Ausschreibungen vergebene Antragsberechtigung nach Ablauf einer bestimmten Frist zu entziehen oder zu ändern und danach erneut zu vergeben,
+5. zur Ausschreibung von sonstigen Energiegewinnungsbereichen oder deren Teilbereichen und zur Sicherstellung der Errichtung von Windenergieanlagen und sonstigen Energiegewinnungsanlagen, die jeweils nicht an das Netz angeschlossen werden,
+
+a) ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind,
+
+b) Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,
+
+c) Realisierungsfristen, Anforderungen, die die fristgemäße Errichtung der Anlagen sicherstellen sollen, und insbesondere, wenn eine Anlage nicht, verspätet oder anders als im Gebot beschrieben in Betrieb genommen worden ist, eine Pflicht zu einer Geldzahlung und deren Höhe und die Voraussetzungen für die Zahlungspflicht sowie den Widerruf der Antragsberechtigung,
+
+d) Kriterien für einen Ausschluss von Bietern bei künftigen Ausschreibungen und die Möglichkeit, die im Rahmen der Ausschreibungen vergebene Antragsberechtigung nach Ablauf einer bestimmten Frist zu entziehen oder zu ändern und danach erneut zu vergeben,
 
 6. die Ausschreibung von Windenergieanlagen auf See, die an ein Netz angeschlossen werden, abweichend von Teil 2 Abschnitt 2 mit einem von § 10 abweichenden Umfang und mit einem Teil der für das entsprechende Kalenderjahr vorgesehenen Ausschreibungsmenge,
 
-7. zur Beseitigung von Einrichtungen a)nähere Anforderungen an Art und Umfang der Beseitigung, insbesondere Kriterien für die Wiedernutzbarmachung, für die Nachnutzung sowie für die Wiederherstellung der Flächen,b)ergänzende Festlegungen zur Einhaltung des aktuellen Stands von Wissenschaft und Technik,c)Verfahrensschritte zur Vorbereitung, Durchführung und Überprüfung der Beseitigung von Einrichtungen, nähere Anforderungen an Art und Umfang der Beseitigung, insbesondere Kriterien für die Wiedernutzbarmachung, für die Nachnutzung sowie für die Wiederherstellung der Flächen, ergänzende Festlegungen zur Einhaltung des aktuellen Stands von Wissenschaft und Technik, Verfahrensschritte zur Vorbereitung, Durchführung und Überprüfung der Beseitigung von Einrichtungen,
+7. zur Beseitigung von Einrichtungen
 
-8. zum Repowering a)die Voraussetzungen für die Durchführung des Repowering,b)die Anforderungen an das durchzuführende Repowering einschließlich Regelungen zu der Verwendung bestehender Gründungsstrukturen, die Voraussetzungen für die Durchführung des Repowering, die Anforderungen an das durchzuführende Repowering einschließlich Regelungen zu der Verwendung bestehender Gründungsstrukturen,
+a) nähere Anforderungen an Art und Umfang der Beseitigung, insbesondere Kriterien für die Wiedernutzbarmachung, für die Nachnutzung sowie für die Wiederherstellung der Flächen,
 
-9. zur Ausschreibung von systemdienlich mit Elektrolyseuren erzeugtem Grünem Wasserstoff gemäß § 3 Nummer 27a des Erneuerbare-Energien-Gesetzes im Umfang von 500 Megawatt installierter Leistung jährlich in den Jahren 2023 bis 2028, wobei entweder auf die installierte Leistung der Elektrolyseure oder die erzeugte Wasserstoffmenge oder eine Kombination von beidem abgestellt werden kann, a)ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind,b)Bestimmungen zu einem abweichenden Ausschreibungsvolumen sowie zu Anzahl und Zeitpunkt von Gebotsterminen,c)den Umfang und die Art der Zahlungsansprüche sowie die Festlegung von Höchstwerten,d)Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,e)Realisierungsfristen, Anforderungen, die die fristgemäße Errichtung der Anlagen sowie deren systemdienlichen Betrieb sicherstellen sollen, und insbesondere, wenn eine Anlage nicht, verspätet oder anders als im Gebot beschrieben in Betrieb genommen worden ist oder nicht systemdienlich betrieben wird, eine Pflicht zu einer Geldzahlung und deren Höhe und die Voraussetzungen für die Zahlungspflicht sowie den Widerruf der Antragsberechtigung,f)Kriterien für einen Ausschluss von Bietern bei künftigen Ausschreibungen und die Möglichkeit, den im Rahmen der Ausschreibungen vergebenen Zuschlag nach Ablauf einer bestimmten Frist zu entziehen oder zu ändern und danach erneut zu vergeben,g)nähere Anforderungen an die Systemdienlichkeit, insbesondere zum systemdienlichen Standort, zur Flexibilität und zum Betrieb der Anlagen, zu den zulässigen Vollbenutzungsstunden und zum Anschluss an ein Wasserstoffnetz oder einen -speicher sowie Kriterien für die Feststellung der Systemdienlichkeit, die insbesondere die Standortwahl und Betriebsweise der Elektrolyseure beeinflussen,h)Anforderungen an den Bezug des eingesetzten Stroms, die Verwendung des produzierten Grünen Wasserstoffs und die Nutzung von Abwärme. ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind, Bestimmungen zu einem abweichenden Ausschreibungsvolumen sowie zu Anzahl und Zeitpunkt von Gebotsterminen, den Umfang und die Art der Zahlungsansprüche sowie die Festlegung von Höchstwerten, Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten, Realisierungsfristen, Anforderungen, die die fristgemäße Errichtung der Anlagen sowie deren systemdienlichen Betrieb sicherstellen sollen, und insbesondere, wenn eine Anlage nicht, verspätet oder anders als im Gebot beschrieben in Betrieb genommen worden ist oder nicht systemdienlich betrieben wird, eine Pflicht zu einer Geldzahlung und deren Höhe und die Voraussetzungen für die Zahlungspflicht sowie den Widerruf der Antragsberechtigung, Kriterien für einen Ausschluss von Bietern bei künftigen Ausschreibungen und die Möglichkeit, den im Rahmen der Ausschreibungen vergebenen Zuschlag nach Ablauf einer bestimmten Frist zu entziehen oder zu ändern und danach erneut zu vergeben, nähere Anforderungen an die Systemdienlichkeit, insbesondere zum systemdienlichen Standort, zur Flexibilität und zum Betrieb der Anlagen, zu den zulässigen Vollbenutzungsstunden und zum Anschluss an ein Wasserstoffnetz oder einen -speicher sowie Kriterien für die Feststellung der Systemdienlichkeit, die insbesondere die Standortwahl und Betriebsweise der Elektrolyseure beeinflussen, Anforderungen an den Bezug des eingesetzten Stroms, die Verwendung des produzierten Grünen Wasserstoffs und die Nutzung von Abwärme.
+b) ergänzende Festlegungen zur Einhaltung des aktuellen Stands von Wissenschaft und Technik,
+
+c) Verfahrensschritte zur Vorbereitung, Durchführung und Überprüfung der Beseitigung von Einrichtungen,
+
+8. zum Repowering
+
+a) die Voraussetzungen für die Durchführung des Repowering,
+
+b) die Anforderungen an das durchzuführende Repowering einschließlich Regelungen zu der Verwendung bestehender Gründungsstrukturen,
+
+9. zur Ausschreibung von systemdienlich mit Elektrolyseuren erzeugtem Grünem Wasserstoff gemäß § 3 Nummer 27a des Erneuerbare-Energien-Gesetzes im Umfang von 500 Megawatt installierter Leistung jährlich in den Jahren 2023 bis 2028, wobei entweder auf die installierte Leistung der Elektrolyseure oder die erzeugte Wasserstoffmenge oder eine Kombination von beidem abgestellt werden kann,
+
+a) ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind,
+
+b) Bestimmungen zu einem abweichenden Ausschreibungsvolumen sowie zu Anzahl und Zeitpunkt von Gebotsterminen,
+
+c) den Umfang und die Art der Zahlungsansprüche sowie die Festlegung von Höchstwerten,
+
+d) Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Zurückzahlung dieser Sicherheiten,
+
+e) Realisierungsfristen, Anforderungen, die die fristgemäße Errichtung der Anlagen sowie deren systemdienlichen Betrieb sicherstellen sollen, und insbesondere, wenn eine Anlage nicht, verspätet oder anders als im Gebot beschrieben in Betrieb genommen worden ist oder nicht systemdienlich betrieben wird, eine Pflicht zu einer Geldzahlung und deren Höhe und die Voraussetzungen für die Zahlungspflicht sowie den Widerruf der Antragsberechtigung,
+
+f) Kriterien für einen Ausschluss von Bietern bei künftigen Ausschreibungen und die Möglichkeit, den im Rahmen der Ausschreibungen vergebenen Zuschlag nach Ablauf einer bestimmten Frist zu entziehen oder zu ändern und danach erneut zu vergeben,
+
+g) nähere Anforderungen an die Systemdienlichkeit, insbesondere zum systemdienlichen Standort, zur Flexibilität und zum Betrieb der Anlagen, zu den zulässigen Vollbenutzungsstunden und zum Anschluss an ein Wasserstoffnetz oder einen -speicher sowie Kriterien für die Feststellung der Systemdienlichkeit, die insbesondere die Standortwahl und Betriebsweise der Elektrolyseure beeinflussen,
+
+h) Anforderungen an den Bezug des eingesetzten Stroms, die Verwendung des produzierten Grünen Wasserstoffs und die Nutzung von Abwärme.
 
 ### § 96a — Verordnungsermächtigung zur Einführung von Industriestrompreisen
 
@@ -1416,7 +1763,15 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 5. einen Anspruch auf Vergütung nach § 19 Absatz 1 Nummer 1 des Erneuerbare-Energien-Gesetzes, wobei hinsichtlich Voraussetzungen, Inhalt, Höhe und Dauer von den Vorgaben des Erneuerbare-Energien-Gesetzes abgewichen werden kann; die Förderung kann auch über Verträge erfolgen,
 
-6. eine Verpflichtung zur Leistung von Zahlungen und den Empfänger der Zahlungen, beispielsweise eine Zahlung an den anbindungsverpflichteten Übertragungsnetzbetreiber zur Verringerung der Offshore-Netzumlage, insbesondere a)für welche Zeiträume,b)in welcher Höhe,c)in welcher Ausgestaltung Zahlungen und Abschlagszahlungen geleistet werden müssen,d)mit welchen weiteren Pflichten der Betreiber belegt werden kann, für welche Zeiträume, in welcher Höhe, in welcher Ausgestaltung Zahlungen und Abschlagszahlungen geleistet werden müssen, mit welchen weiteren Pflichten der Betreiber belegt werden kann,
+6. eine Verpflichtung zur Leistung von Zahlungen und den Empfänger der Zahlungen, beispielsweise eine Zahlung an den anbindungsverpflichteten Übertragungsnetzbetreiber zur Verringerung der Offshore-Netzumlage, insbesondere
+
+a) für welche Zeiträume,
+
+b) in welcher Höhe,
+
+c) in welcher Ausgestaltung Zahlungen und Abschlagszahlungen geleistet werden müssen,
+
+d) mit welchen weiteren Pflichten der Betreiber belegt werden kann,
 
 7. Anforderungen zu der Art, der Form und dem Inhalt von Sicherheiten, die von allen Teilnehmern an Ausschreibungen oder nur im Fall der Zuschlagserteilung zu leisten sind, um eine Inbetriebnahme und den Betrieb der Anlage sicherzustellen, und die entsprechenden Regelungen zur teilweisen oder vollständigen Rückzahlung dieser Sicherheiten,
 
@@ -1428,7 +1783,17 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechts
 
 11. die Zulässigkeit der Ausstellung von Herkunftsnachweisen für in diesen Anlagen erzeugten Strom abweichend von § 80 Absatz 2 des Erneuerbare-Energien-Gesetzes, wenn der in diesen Anlagen erzeugte Strom über Differenzverträge gefördert wird; hierbei kann auch geregelt werden, wie und an wen diese Herkunftsnachweise zu übertragen sind,
 
-12. die Möglichkeit, den auf den zentral voruntersuchten Flächen erzeugten Strom über einen Mechanismus direkt oder über ein Finanzierungssystem an Unternehmen zu verteilen, insbesondere a)ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind,b)ein Verfahren für die staatliche Absicherung von Zahlungsausfällen,c)ein Verfahren für die beteiligten Unternehmen, um aus dem Mechanismus auszuscheiden und die erneute Vergabe von Strommengen,d)Bestimmungen zu den Zahlungsströmen zwischen den beteiligten Unternehmen einschließlich der erfolgreichen Bieter und weiteren Beteiligten, beispielsweise dem anbindungsverpflichteten Übertragungsnetzbetreiber, auch unter der möglichen Einbeziehung von staatlichen Zahlungsflüssen,e)Unternehmen im Gegenzug für einen Bezug des erzeugten Stroms auf Gegenleistungen zu verpflichten, beispielsweise die Umsetzung von Projekten zur Minderung von Treibhausgas-Emissionen, ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind, ein Verfahren für die staatliche Absicherung von Zahlungsausfällen, ein Verfahren für die beteiligten Unternehmen, um aus dem Mechanismus auszuscheiden und die erneute Vergabe von Strommengen, Bestimmungen zu den Zahlungsströmen zwischen den beteiligten Unternehmen einschließlich der erfolgreichen Bieter und weiteren Beteiligten, beispielsweise dem anbindungsverpflichteten Übertragungsnetzbetreiber, auch unter der möglichen Einbeziehung von staatlichen Zahlungsflüssen, Unternehmen im Gegenzug für einen Bezug des erzeugten Stroms auf Gegenleistungen zu verpflichten, beispielsweise die Umsetzung von Projekten zur Minderung von Treibhausgas-Emissionen,
+12. die Möglichkeit, den auf den zentral voruntersuchten Flächen erzeugten Strom über einen Mechanismus direkt oder über ein Finanzierungssystem an Unternehmen zu verteilen, insbesondere
+
+a) ein Verfahren für die Vergabe nach objektiven, nachvollziehbaren, diskriminierungsfreien und effizienten Kriterien, wobei insbesondere Mindestanforderungen an die Eignung der Teilnehmer und den Nachweis der Erfüllung der Anforderungen zu regeln sind,
+
+b) ein Verfahren für die staatliche Absicherung von Zahlungsausfällen,
+
+c) ein Verfahren für die beteiligten Unternehmen, um aus dem Mechanismus auszuscheiden und die erneute Vergabe von Strommengen,
+
+d) Bestimmungen zu den Zahlungsströmen zwischen den beteiligten Unternehmen einschließlich der erfolgreichen Bieter und weiteren Beteiligten, beispielsweise dem anbindungsverpflichteten Übertragungsnetzbetreiber, auch unter der möglichen Einbeziehung von staatlichen Zahlungsflüssen,
+
+e) Unternehmen im Gegenzug für einen Bezug des erzeugten Stroms auf Gegenleistungen zu verpflichten, beispielsweise die Umsetzung von Projekten zur Minderung von Treibhausgas-Emissionen,
 
 13. Bestimmungen zur Weitergabe des Erzeugungsprofils des auf der Fläche erzeugten Stroms über den Mechanismus, einschließlich der Möglichkeit, Bestimmungen vorzusehen, um das Erzeugungsprofil des Mechanismus zu einer Bandlieferung zu ergänzen.
 
@@ -1480,6 +1845,8 @@ Die nach diesem Gesetz erforderlichen Bekanntmachungen und Unterrichtungen müss
 
 2. bis zum Ablauf des 31. Dezember 2020 in Betrieb genommen werden sollen und im Fall von Windenergieanlagen auf See über eine unbedingte Netzanbindungszusage nach § 118 Absatz 12 des Energiewirtschaftsgesetzes oder über eine Zuweisung von Anschlusskapazität nach § 17d Absatz 3 Satz 1 des Energiewirtschaftsgesetzes in der vor dem 1. Januar 2017 geltenden Fassung verfügen,
 
+sind die bisherigen Bestimmungen der Seeanlagenverordnung so lange weiter anzuwenden, bis wegen einer wesentlichen Änderung der Einrichtung ein Antrag auf Planfeststellung gestellt wird. Für das auf diesen Antrag folgende Planänderungsverfahren ist Teil 4, mit Ausnahme des § 67 und des Abschnitts 2 Unterabschnitt 2, anzuwenden. Ab Antragstellung sind für das gesamte Vorhaben die §§ 99 bis 101 anzuwenden. Soweit die bisherigen Bestimmungen der Seeanlagenverordnung nach Satz 1 weiter anzuwenden sind, ist auch § 48 Absatz 1 Satz 1 Nummer 4 der Verwaltungsgerichtsordnung in der bis zum 31. Dezember 2016 geltenden Fassung weiter anzuwenden.
+
 (2) Eine nach § 10 der Seeanlagenverordnung in der vor dem 1. Januar 2017 geltenden Fassung festgelegte Veränderungssperre gilt nicht für Anlagen, bei denen die öffentliche Bekanntmachung nach § 2a der Seeanlagenverordnung in der vor dem 31. Januar 2012 geltenden Fassung vor dem 31. Januar 2012 erfolgt ist.
 
 (3) Auf Zuschläge, die in den Jahren 2021 und 2022 nach § 23 in der Fassung vom 10. Dezember 2020 erteilt wurden, ist dieses Gesetz in der am 31. Dezember 2022 geltenden Fassung anzuwenden.
@@ -1510,7 +1877,9 @@ Die Rechts- und Fachaufsicht über das Bundesamt für Seeschifffahrt und Hydrogr
 
 (3) Die zur Teilnahme an einem in Absatz 1 genannten Termin Berechtigten sind von der Art der Durchführung des Termins zu benachrichtigen. § 73 Absatz 6 Satz 2 bis 4 des Verwaltungsverfahrensgesetzes ist entsprechend anzuwenden.
 
-### Anlage — (zu § 80 Absatz 3)
+### Anlage — (zu § 80 Absatz 3) Anforderungen an Sicherheitsleistungen
+
+(Fundstelle: BGBl. I 2022, 1349)
 
 1. Das Bundesamt für Seeschifffahrt und Hydrographie entscheidet über Art, Umfang und Höhe der Sicherheit. Die Höhe der zu leistenden Sicherheit beträgt grundsätzlich je Windenergieanlage 1 500 000 Euro und je sonstige Energiegewinnungsanlage 1 000 000 Euro, jeweils einschließlich der zur Errichtung und zum Betrieb erforderlichen technischen und baulichen Nebeneinrichtungen. Der Inhaber des Planfeststellungsbeschlusses oder der Plangenehmigung oder der Betreiber der Anlage leistet vor Beginn der Errichtung der Anlage die im Planfeststellungsbeschluss oder in der Plangenehmigung angeordnete Sicherheit und weist dies gegenüber dem Bundesamt für Seeschifffahrt und Hydrographie nach.
 

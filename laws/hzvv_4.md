@@ -1,5 +1,4 @@
-# Vierte Verordnung über die Versicherung von Arbeitnehmern in der
-hüttenknappschaftlichen Zusatzversicherung
+# Vierte Verordnung über die Versicherung von Arbeitnehmern in der hüttenknappschaftlichen Zusatzversicherung
 
 **Abkürzung:** HZvV 4
 **Ausfertigungsdatum:** 1981-07-20
@@ -22,6 +21,8 @@ In der hüttenknappschaftlichen Zusatzversicherung sind pflichtversichert die in
 
 4. der Firma Atlas Copco Saarbrücken GmbH, Saarbrücken.
 
+Dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.
+
 ### § 2
 
 Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 23 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes auch im Land Berlin.
@@ -30,10 +31,20 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 
 Es treten in Kraft
 
-1. § 1 Satz 1 Nr. 4 mit Wirkung vom 1. Januar 1981,
+1. § 1 Satz 1 Nr. 4
 
-2. § 1 Satz 1 Nr. 3 mit Wirkung vom 1. April 1980 und
+mit Wirkung vom 1. Januar 1981,
 
-3. § 1 Satz 1 Nr. 2 mit Wirkung vom 1. Januar 1980.
+2. § 1 Satz 1 Nr. 3
+
+mit Wirkung vom 1. April 1980 und
+
+3. § 1 Satz 1 Nr. 2
+
+mit Wirkung vom 1. Januar 1980.
+
+Im übrigen tritt diese Verordnung mit Wirkung vom 29. Dezember 1972 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

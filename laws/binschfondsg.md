@@ -28,6 +28,8 @@ Der Binnenschifffahrtsfonds ist nicht rechtsfähig. Er kann unter seinem Namen i
 
 2. bei geeigneten Kreditinstituten.
 
+Das Bundesministerium für Verkehr und digitale Infrastruktur erlässt hierzu Anlagerichtlinien.
+
 ### § 5 — Verwendung der Mittel
 
 (1) Die Mittel des Binnenschifffahrtsfonds dürfen nur nach Maßgabe der Artikel 3 Abs. 5, Artikel 6 und 8 der Verordnung (EG) Nr. 718/1999 verwendet werden.

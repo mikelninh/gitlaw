@@ -14,15 +14,13 @@ Auf Grund des durch Artikel 2 Nr. 4 des Gesetzes vom 28. April 1980 (BGBl. II S.
 
 Diese Verordnung gilt für Schiffe unter fremder Flagge, die dem Erwerb durch die Seefahrt dienen, wenn sie das Küstenmeer oder die inneren Gewässer der Bundesrepublik Deutschland befahren; sie gilt nicht für Schiffe, die zur Fischerei oder zu ähnlichen Zwecken verwendet werden. Die völkerrechtlichen Regeln über die friedliche Durchfahrt durch das Küstenmeer bleiben unberührt.
 
-### § 2 — Mindestbesatzung und ihre Mindestbefähigung
-auf Schiffen unter fremder Flagge
+### § 2 — Mindestbesatzung und ihre Mindestbefähigung auf Schiffen unter fremder Flagge
 
 (1) Schiffe unter fremder Flagge müssen mit Kapitänen, Schiffsoffizieren und sonstigen Besatzungsmitgliedern so besetzt sein, daß die Verkehrssicherheit der Schiffe unter Berücksichtigung der derzeitigen oder der unmittelbar bevorstehenden Reise, insbesondere ein sicherer Wachdienst auf der Brücke, im Maschinenraum und im Funkraum, gewährleistet ist.
 
 (2) Die Dienste eines Kapitäns, eines Leiters der Maschinenanlage, eines nautischen und technischen Wachoffiziers, eines Funkoffiziers und eines Sprechfunkers sowie eines Schiffsmannes, der Wachdienst auf der Brücke verrichtet, dürfen nur von Personen ausgeübt werden, die ein zur Ausübung dieser Dienste gültiges Befähigungszeugnis besitzen, das mindestens den Vorschriften des Übereinkommens vom 7. Juli 1978 über Normen für die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (BGBl. 1982 II S. 297) entspricht.
 
-### § 3 — Sicherheit und Gesundheit von Seeleuten auf
-Schiffen unter fremder Flagge
+### § 3 — Sicherheit und Gesundheit von Seeleuten auf Schiffen unter fremder Flagge
 
 Schiffe unter fremder Flagge müssen hinsichtlich Sicherheit und Gesundheit der Seeleute zumindest den Anforderungen nach Artikel 2 Buchstabe a des Übereinkommens Nr. 147 der Internationalen Arbeitsorganisation vom 29. Oktober 1976 über Mindestnormen auf Handelsschiffen (BGBl. 1980 II S. 606) entsprechen.
 
@@ -67,3 +65,5 @@ Der Eigentümer, der Besitzer und der Schiffsführer eines Schiffes unter fremde
 Diese Verordnung tritt am 28. November 1981 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr Der Bundesminister für Arbeit und Sozialordnung

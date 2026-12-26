@@ -34,6 +34,8 @@ Die Auszubildenden erhalten Ausbildungsförderung für den Besuch der in
 
 3. § 1 Abs. 1 Nr. 4 bezeichneten Ausbildungsstätten in den ersten beiden Ausbildungsjahren wie Schüler von Berufsaufbauschulen, in den anschließenden Ausbildungsjahren wie Studierende an Höheren Fachschulen.
 
+Abweichend von Satz 1 Nr. 3 erhalten Auszubildende an den Evangelischen freikirchlichen theologischen Seminaren in Hamburg, Dietzhölztal und Reutlingen im ersten Ausbildungsjahr Ausbildungsförderung wie Schüler von Fachoberschulklassen, deren Besuch eine abgeschlossene Berufsausbildung voraussetzt, in den anschließenden Ausbildungsjahren wie Studenten an Hochschulen.
+
 ### § 3 — Berlin-Klausel
 
 Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 67 des Bundesausbildungsförderungsgesetzes auch im Land Berlin.

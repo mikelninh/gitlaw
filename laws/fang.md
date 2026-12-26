@@ -1,7 +1,4 @@
-# Gesetz zur Neuregelung des Fremdrenten- und Auslandsrentenrechts und zur
-Anpassung der Berliner Rentenversicherung an die Vorschriften des
-Arbeiterrentenversicherungs-Neuregelungsgesetzes und des
-Angestelltenversicherungs-Neuregelungsgesetzes
+# Gesetz zur Neuregelung des Fremdrenten- und Auslandsrentenrechts und zur Anpassung der Berliner Rentenversicherung an die Vorschriften des Arbeiterrentenversicherungs-Neuregelungsgesetzes und des Angestelltenversicherungs-Neuregelungsgesetzes
 
 **Abkürzung:** FANG
 **Ausfertigungsdatum:** 1960-02-25
@@ -10,6 +7,31 @@ Angestelltenversicherungs-Neuregelungsgesetzes
 ---
 
 ### Inhaltsverzeichnis
+
+|  | Seite (Teil I) |  |
+| --- | --- | --- |
+| Artikel 1 |  |  |
+| Fremdrentengesetz | 94 |  |
+| Artikel 2 |  |  |
+| Änderung der Reichsversicherungsordnung und des Arbeiterrentenversicherungs-Neuregelungsgesetzes | 113 |  |
+| Artikel 3 |  |  |
+| Änderung des Angestelltenversicherungsgesetzes und des Angestelltenversicherungs-Neuregelungsgesetzes | 116 |  |
+| Artikel 4 |  |  |
+| Änderung des Reichsknappschaftsgesetzes | 120 |  |
+| Artikel 5 |  |  |
+| Änderung des Gesetzes zu dem Vertrag vom 10. März 1956 zwischen der Bundesrepublik Deutschland und der Föderativen Volksrepublik Jugoslawien über die Regelung gewisser Forderungen aus der Sozialversicherung | 122 |  |
+| Artikel 6 |  |  |
+| Übergangsvorschriften |  |  |
+| I. | Gesetzliche Unfallversicherung (§§ 1 bis 3) | 122 |
+| II. | Gesetzliche Rentenversicherungen (§§ 4 bis 6) | 122 |
+| (§§ 7 bis 16) |  |  |
+| (weggefallen) |  |  |
+| III. | Anpassung der Berliner Rentenversicherung (§ 17) | 124 |
+| (weggefallen) |  |  |
+| V. | Wirksamwerden der Verbesserungen (§ 24) | 127 |
+| (weggefallen) |  |  |
+| Artikel 7 |  |  |
+| Schlußvorschriften §§ 1 bis 3 | 127 |  |
 
 
 -
@@ -33,6 +55,8 @@ a) vor dem 1. Januar 1991 ihren gewöhnlichen Aufenthalt im Gebiet der Bundesrep
 b) nach Maßgabe des Abkommens vom 8. Dezember 1990 zwischen der Bundesrepublik Deutschland und der Republik Polen über Soziale Sicherheit Ansprüche auf der Grundlage des Abkommens vom 9. Oktober 1975 zwischen der Bundesrepublik Deutschland und der Volksrepublik Polen über Renten- und Unfallversicherung haben oder
 
 c) nach dem 31. Dezember 1990 ihren gewöhnlichen Aufenthalt im Gebiet der Bundesrepublik Deutschland ohne das Beitrittsgebiet genommen haben und vor dem 1. August 1991 bereits einen Anspruch auf Zahlung einer Rente nach dem Fremdrentengesetz erworben haben.
+
+Für Berechtigte nach Satz 1 Buchstabe b findet § 8a des Fremdrentengesetzes keine Anwendung.
 
 (1a) § 2 Satz 1 Buchstabe a des Fremdrentengesetzes gilt nicht für Arbeitsunfälle und Berufskrankheiten, wenn für die Entscheidung über die Entschädigung eine Stelle in Estland, Lettland oder Litauen nach dem 30. April 2004 zuständig ist.
 
@@ -92,6 +116,8 @@ c) nach dem 31. Dezember 1990 ihren gewöhnlichen Aufenthalt im Gebiet der Bunde
 
 3. über deren Rentenantrag oder über deren bis 31. Dezember 2004 gestellten Antrag auf Rücknahme des Rentenbescheides am 30. Juni 2006 noch nicht rechtskräftig entschieden worden ist,
 
+wird für diese Rente einmalig zum Rentenbeginn ein Zuschlag an persönlichen Entgeltpunkten ermittelt. Der Zuschlag an persönlichen Entgeltpunkten ergibt sich aus der Differenz zwischen der mit und ohne Anwendung von § 22 Abs. 4 des Fremdrentengesetzes ermittelten Summe aller persönlichen Entgeltpunkte. Dieser Zuschlag wird monatlich für die Zeit des Rentenbezuges vom 1. Oktober 1996 bis 30. Juni 1997 voll, vom 1. Juli 1997 bis 30. Juni 1998 zu drei Vierteln, vom 1. Juli 1998 bis 30. Juni 1999 zur Hälfte und vom 1. Juli 1999 bis 30. Juni 2000 zu einem Viertel gezahlt. Für die Zeit des Rentenbezuges ab 1. Juli 2000 wird der Zuschlag nicht gezahlt. § 88 des Sechsten Buches Sozialgesetzbuch findet keine Anwendung. § 44 Abs. 4 des Zehnten Buches Sozialgesetzbuch findet Anwendung.
+
 ### § 5
 
 (1) Werden Zeiten der in §§ 15 und 16 des Fremdrentengesetzes genannten Art angerechnet, so sind zur Ermittlung der Entgeltpunkte nach Maßgabe der Anlage 1 des Fremdrentengesetzes
@@ -101,6 +127,8 @@ a) für Zeiten bis zum 28. Juni 1942 für jede Woche die Lohn- und Beitragsklass
 b) für Zeiten bis zum 30. Juni 1942 für jeden Monat die Gehalts- oder Beitragsklassen der Tabellen der Anlage 8 oder 10 des Fremdrentengesetzes und für Zeiten vom 1. Juli 1942 an die Bruttojahresarbeitsentgelte der Tabellen der Anlage 9 oder 11 des Fremdrentengesetzes, wenn die Zeiten der Rentenversicherung der Angestellten zuzuordnen sind,
 
 c) für Zeiten bis zum 31. Dezember 1942 für jeden Monat die Beitrags- oder Gehaltsklassen der Tabellen der Anlage 12 oder 14 des Fremdrentengesetzes und für Zeiten vom 1. Januar 1943 an die Bruttojahresarbeitsentgelte der Tabellen der Anlage 13 oder 15 des Fremdrentengesetzes, wenn die Zeiten der knappschaftlichen Rentenversicherung zuzuordnen sind,
+
+zugrunde zu legen. Für Zeiten vor dem 1. Januar 1913, die der Rentenversicherung der Angestellten zuzuordnen sind, wird die Zahl der Beitrags- und Beschäftigungsmonate mit einem Hundertstel der Werte vervielfältigt, die für die einzelnen Klassen und die einzelnen Zeiträume in der Tabelle der Anlage 16 des Fremdrentengesetzes angegeben sind.
 
 (2) Bei Seeleuten sind die für die verschiedenen Dienststellungen jeweils amtlich festgesetzten Beitragsklassen und Durchschnittsheuern zugrunde zu legen. Dies gilt auch für Arbeitnehmer in Kleinbetrieben der Seefischerei für Zeiten nach dem 31. Dezember 1939.
 
@@ -182,6 +210,10 @@ a) in denen sie der Versicherungspflicht unterlegen haben, ohne daß für sie Be
 
 b) in denen sie der Versicherungspflicht unterlegen hätten, wenn sie nicht als Ausländer von der Versicherungspflicht ausgenommen gewesen wären.
 
+Satz 1 gilt auch für den Fall des Todes, wenn rentenberechtigte Hinterbliebene vorhanden sind.
+
+(2) Die Nachversicherung gilt als durchgeführt in den Fällen des Absatzes 1 Buchstabe a in dem Zweig der gesetzlichen Rentenversicherungen, in dem die Versicherungspflicht bestanden hat, in den Fällen des Absatzes 1 Buchstabe b in dem Zweig der gesetzlichen Rentenversicherungen, in dem die Versicherungspflicht bestanden hätte, wenn der Beschäftigte nicht als Ausländer von der Versicherungspflicht ausgenommen gewesen wäre.
+
 (3) Soweit eine Nachversicherung als durchgeführt gilt, gelten die daraus erworbenen Anwartschaften sowie Anwartschaften aus Beiträgen, die für Zeiten entrichtet worden sind, die vor den in Absatz 1 genannten Zeiten liegen, als bis zum 31. Dezember 1956 erhalten.
 
 (4) Die Weiterversicherung in den gesetzlichen Rentenversicherungen richtet sich nach den allgemeinen Vorschriften; hierbei gelten die Zeiten der Nachversicherung als Zeiten, für die Beiträge für eine rentenversicherungspflichtige Beschäftigung entrichtet sind.
@@ -212,7 +244,7 @@ Dieses Gesetz gilt nicht im Saarland.
 
 ### § 3
 
-(1) Dieses Gesetz tritt mit Wirkung vom 1. Januar 1959 in Kraft.
+(1) Dieses Gesetz tritt mit Wirkung vom 1. Januar 1959 in Kraft.Mit dem gleichen Zeitpunkt treten unbeschadet der Absätze 2 und 3 alle ihm entgegenstehenden und inhaltsgleichen Vorschriften außer Kraft, insbesondere folgende Verordnungen und Bekanntmachungen mit den zu ihrer Änderung, Ergänzung und Durchführung erlassenen Verordnungen, Erlassen und Bekanntmachungen:
 
 a) bis p) ...
 

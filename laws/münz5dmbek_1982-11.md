@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Johann Wolfgang von Goethe)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Johann Wolfgang von Goethe)
 
 **Abkürzung:** Münz5DMBek 1982-11
 **Ausfertigungsdatum:** 1982-11-05
@@ -18,11 +17,21 @@ Deutschen Mark (Gedenkmünze Johann Wolfgang von Goethe)
 
 (5) Die Bildseite zeigt das Porträt des Dichters und die Umschrift:
 
+"JOHANN WOLFGANG VON GOETHE
+
+. 1749 - 1832 .".
+
 (6) Die Wertseite trägt einen Adler und die Umschrift:
+
+". BUNDESREPUBLIK DEUTSCHLAND .
+
+5 DEUTSCHE MARK 1982".
 
 (7) Das Münzzeichen "D" des Bayerischen Hauptmünzamtes München befindet sich auf dem linken Flügel des Adlers.
 
 (8) Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"ZWISCHEN UNS SEI WAHRHEIT".
 
 (9) Zwischen Ende und Anfang der Randschrift ist ein Punkt eingeprägt.
 
@@ -32,4 +41,10 @@ Deutschen Mark (Gedenkmünze Johann Wolfgang von Goethe)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1982, 1517

@@ -30,3 +30,5 @@ Diese Verordnung gilt nach § 13 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am 1. August 1981 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie und Gesundheit

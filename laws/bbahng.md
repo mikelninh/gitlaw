@@ -66,6 +66,8 @@ Die Inhaber folgender leitender Dienstposten stehen in einem öffentlich-rechtli
 
 5. Leiter eines Fachbereichs bei der Hauptverwaltung der Deutschen Bundesbahn.
 
+Sie führen eine der in Nummer 1 bis 5 genannten Amtsbezeichnungen. § 8 Abs. 1 Satz 4 und 5, Abs. 2 Satz 2, 3 und 5, Abs. 3 sowie die §§ 8a, 8b und 9a Abs. 3 gelten entsprechend.
+
 ### § 23 — Belohnungen und Vergütungen
 
 (1) Der Vorstand der Deutschen Bundesbahn kann mit Zustimmung des Bundesministeriums für Verkehr und digitale Infrastruktur, die im Einvernehmen mit den Bundesministerien des Innern, für Bau und Heimat und der Finanzen erteilt wird, Richtlinien für die Gewährung von Belohnungen in besonderen Fällen und für besondere Leistungen erlassen.

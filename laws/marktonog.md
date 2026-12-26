@@ -2,7 +2,8 @@
 
 **Abkürzung:** MarktONOG
 **Ausfertigungsdatum:** 1976-06-23
-**Stand:** Neugefasst durch Bek. v. 26.11.2008 I 2260;
+**Stand:** zuletzt geändert durch Art. 2 G v. 9.12.2020 I 2863
+**Hinweis:** Neugefasst durch Bek. v. 26.11.2008 I 2260;
 
 ---
 
@@ -36,6 +37,8 @@
 
 4. die erforderlichen technischen und organisatorischen Maßnahmen nach Maßgabe der Artikel 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung.
 
+Die Festlegungen können auch von den Fachaufsichtsbehörden getroffen werden.
+
 (8) Die Verantwortung für die Zulässigkeit des einzelnen Abrufs trägt der Dritte, an den die Einzelgaben übermittelt werden. Die speichernde Stelle prüft die Zulässigkeit der Abrufe nur, wenn dazu Anlass besteht. Sie hat zu gewährleisten, dass die Übermittlung von Einzelangaben zumindest durch geeignete Stichprobenverfahren festgestellt und überprüft werden kann. Wird ein Gesamtbestand dieser Einzelangaben abgerufen oder übermittelt, so bezieht sich die Gewährleistung der Feststellung und Überprüfung nur auf die Zulässigkeit des Abrufes oder der Übermittlung des Gesamtbestandes.
 
 ### § 15a — Übermittlung von Einzelangaben für die wissenschaftliche Forschung
@@ -47,6 +50,8 @@
 2. der Forschungszweck bei Verwendung anonymisierter Einzelangaben nicht erreicht werden kann und
 
 3. das öffentliche Interesse an dem Forschungsvorhaben das schutzwürdige Interesse der betroffenen Person an dem Ausschluss der Übermittlung erheblich überwiegt.
+
+Bei der Abwägung nach Satz 1 Nr. 3 ist im Rahmen des öffentlichen Interesses das wissenschaftliche Interesse an dem Forschungsvorhaben besonders zu berücksichtigen.
 
 (2) Die Empfänger sind vor der Übermittlung zur Geheimhaltung zu verpflichten, sofern sie nicht Amtsträger oder für den öffentlichen Dienst besonders verpflichtet sind. § 1 Abs. 2 und 3 des Verpflichtungsgesetzes vom 2. März 1974 (BGBl. I S. 469, 547), das durch § 1 Nr. 4 des Gesetzes vom 15. August 1974 (BGBl. I S. 1942) geändert worden ist, gilt entsprechend.
 
@@ -70,7 +75,13 @@
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen § 16 Abs. 1, 2a)eine Auskunft nicht, nicht richtig oder nicht vollständig erteilt,b)geschäftliche Unterlagen nicht oder nicht vollständig vorlegt oderc)die Vornahme einer Prüfung oder das Betreten von Grundstücken oder Räumen nicht duldet, eine Auskunft nicht, nicht richtig oder nicht vollständig erteilt, geschäftliche Unterlagen nicht oder nicht vollständig vorlegt oder die Vornahme einer Prüfung oder das Betreten von Grundstücken oder Räumen nicht duldet,
+1. entgegen § 16 Abs. 1, 2
+
+a) eine Auskunft nicht, nicht richtig oder nicht vollständig erteilt,
+
+b) geschäftliche Unterlagen nicht oder nicht vollständig vorlegt oder
+
+c) die Vornahme einer Prüfung oder das Betreten von Grundstücken oder Räumen nicht duldet,
 
 2. die Nachprüfung (§ 16 Abs. 1) von Umständen, die nach diesem Gesetz oder nach einer Rechtsverordnung auf Grund des § 15 Abs. 1, 2 erheblich sind, dadurch verhindert oder erschwert, dass er Bücher oder Aufzeichnungen, deren Führung oder Aufbewahrung ihm nach handels- oder steuerrechtlichen Vorschriften oder nach einer auf Grund des § 15 Abs. 1 Nr. 1 erlassenen Rechtsverordnung obliegt, nicht oder nicht ordentlich führt oder nicht aufbewahrt oder
 

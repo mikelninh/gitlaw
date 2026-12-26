@@ -3,6 +3,7 @@
 **Abkürzung:** SGleiG 2024
 **Ausfertigungsdatum:** 2024-01-22
 **Stand:** Geändert durch Art. 8 G v. 27.2.2025 I Nr. 72
+**Hinweis:** Ersetzt G 51-7 v. 27.12.2004 I 3822 (SGleiG)
 
 ---
 
@@ -36,7 +37,11 @@
 
 1. bei Verwendungen nach § 56 Absatz 1 des Bundesbesoldungsgesetzes und
 
-2. bei der Mitwirkung an der Erfüllung a)einer einsatzgleichen Verpflichtung der Bundesrepublik Deutschland oderb)einer Dauereinsatzaufgabe der Bundesrepublik Deutschland. einer einsatzgleichen Verpflichtung der Bundesrepublik Deutschland oder einer Dauereinsatzaufgabe der Bundesrepublik Deutschland.
+2. bei der Mitwirkung an der Erfüllung
+
+a) einer einsatzgleichen Verpflichtung der Bundesrepublik Deutschland oder
+
+b) einer Dauereinsatzaufgabe der Bundesrepublik Deutschland.
 
 (5) Das Bundesministerium der Verteidigung kann bei den Verwendungen nach Absatz 4 im Einzelfall Teil 5 Abschnitt 3 und § 67 für nur eingeschränkt anwendbar und Teil 2, Teil 3 mit Ausnahme von § 17 und Teil 4 für nicht anwendbar erklären. Voraussetzung hierfür ist, dass die eingeschränkte oder vollständige Nichtanwendung dieses Gesetzes notwendig ist, um eine drohende Gefahr für die Sicherheit oder Einsatzbereitschaft der eingesetzten Truppen abzuwehren. Macht das Bundesministerium der Verteidigung von einer solchen Erklärung Gebrauch, hat es hierüber den Deutschen Bundestag unverzüglich zu unterrichten.
 
@@ -65,6 +70,8 @@
 3. der Statusgruppe der freiwilligen Wehrdienst Leistenden,
 
 4. der jeweiligen Besoldungs- oder Wehrsoldgruppe oder der jeweiligen Laufbahn mit Ausnahme der Laufbahnen des Sanitätsdienstes.
+
+Im Bereich der Laufbahnen des Sanitätsdienstes sind Soldatinnen unterrepräsentiert, wenn ihr Anteil unter 50 Prozent liegt.
 
 (6) Familienaufgaben im Sinne dieses Gesetzes bestehen, wenn militärisches Personal mindestens ein Kind unter 18 Jahren tatsächlich betreut.
 
@@ -120,6 +127,8 @@
 
 2. die Bewerberinnen das erforderliche Anforderungs- und Qualifikationsprofil aufweisen.
 
+Liegen nicht ausreichend Bewerbungen von Frauen vor, sind alle Bewerberinnen einzubeziehen, die das erforderliche Anforderungs- und Qualifikationsprofil aufweisen. Bei gleicher Qualifikation sind Frauen in den Bereichen, in denen sie unterrepräsentiert sind, bevorzugt zu berücksichtigen. Dies gilt nicht, wenn rechtlich schutzwürdige Interessen in der Person eines Mitbewerbers überwiegen.
+
 (2) Für Auswahlverfahren in den Bereichen, in denen Frauen unterrepräsentiert sind, gilt Absatz 1 entsprechend. Die bevorzugte Berücksichtigung gilt bei Auswahlverfahren insbesondere für
 
 1. Berufungen in das Dienstverhältnis,
@@ -141,6 +150,8 @@
 2. einer bestehenden oder geplanten Schwangerschaft und
 
 3. den bestehenden oder geplanten Familien- oder Pflegeaufgaben.
+
+Die ärztlichen Untersuchungen zur Feststellung der körperlichen Eignung dürfen sich ohne ausdrückliche Einwilligung nicht gezielt auf das Bestehen einer Schwangerschaft erstrecken.
 
 (5) Die Prüf- und Auswahlkommissionen sollen zu gleichen Teilen mit Frauen und Männern besetzt sein.
 
@@ -170,7 +181,13 @@
 
 8. die Einkommenssituation der Ehepartnerin oder des Ehepartners, der Lebenspartnerin oder des Lebenspartners, der Lebensgefährtin oder des Lebensgefährten sowie
 
-9. die Wahrnehmung der folgenden Flexibilisierungsmodelle oder die Absicht, solche wahrzunehmen: a)Modell zur Flexibilisierung der Arbeits- oder Präsenzzeiten,b)Modell zur Flexibilisierung des Arbeitsortes. Modell zur Flexibilisierung der Arbeits- oder Präsenzzeiten, Modell zur Flexibilisierung des Arbeitsortes.
+9. die Wahrnehmung der folgenden Flexibilisierungsmodelle oder die Absicht, solche wahrzunehmen:
+
+a) Modell zur Flexibilisierung der Arbeits- oder Präsenzzeiten,
+
+b) Modell zur Flexibilisierung des Arbeitsortes.
+
+Von Satz 1 Nummer 7 unberührt bleiben die Regelungen zu Mindestdienstzeiten in § 27 Absatz 2 Nummer 1 und 2 sowie Absatz 4 des Soldatengesetzes.
 
 (2) Eine andauernde Beurlaubung zur Wahrnehmung von Familien- oder Pflegeaufgaben steht einer Beförderung nicht entgegen.
 
@@ -184,7 +201,13 @@
 
 1. mit den rechtlichen Grundlagen der Gleichstellung von Soldatinnen und Soldaten sowie
 
-2. mit den Leitprinzipien a)der Gleichstellung von Frauen und Männern undb)der Vereinbarkeit von Familie, Pflege und Dienst. der Gleichstellung von Frauen und Männern und der Vereinbarkeit von Familie, Pflege und Dienst.
+2. mit den Leitprinzipien
+
+a) der Gleichstellung von Frauen und Männern und
+
+b) der Vereinbarkeit von Familie, Pflege und Dienst.
+
+In der Aus-, Fort- und Weiterbildung für die nach Satz 1 Verpflichteten sind diese Themen angemessen zu berücksichtigen. Zusätzlich soll die Dienststelle Fort- und Weiterbildungen zu diesen Themen anbieten.
 
 ## Teil 3: Vereinbarkeit von Familie, Pflege und Dienst
 
@@ -194,7 +217,11 @@ Bei der Gestaltung des Dienstes sollen, soweit zwingende dienstliche Gründe dem
 
 1. die besonderen Belange der Personen mit Familien- und Pflegeaufgaben berücksichtigt werden und
 
-2. die folgenden Flexibilisierungsmodelle angeboten werden: a)Modelle zur Flexibilisierung der Arbeits- oder Präsenzzeiten undb)Modelle zur Flexibilisierung des Arbeitsortes. Modelle zur Flexibilisierung der Arbeits- oder Präsenzzeiten und Modelle zur Flexibilisierung des Arbeitsortes.
+2. die folgenden Flexibilisierungsmodelle angeboten werden:
+
+a) Modelle zur Flexibilisierung der Arbeits- oder Präsenzzeiten und
+
+b) Modelle zur Flexibilisierung des Arbeitsortes.
 
 ### § 12 — Teilzeitbeschäftigung, familien- oder pflegebedingte Beurlaubung, Elternzeit
 
@@ -209,6 +236,8 @@ Bei der Gestaltung des Dienstes sollen, soweit zwingende dienstliche Gründe dem
 4. nach § 28 Absatz 5 des Soldatengesetzes Urlaub zur Wahrnehmung von Familien- oder Pflegeaufgaben oder
 
 5. nach § 28 Absatz 7 des Soldatengesetzes Elternzeit.
+
+Dies gilt in der Regel auch für Personen mit Vorgesetzten- oder Führungsaufgaben ungeachtet der Hierarchieebene.
 
 (2) Die Dienststelle hat durch geeignete Maßnahmen dafür Sorge zu tragen, dass jede Person in Teilzeitbeschäftigung eine Entlastung von ihren dienstlichen Aufgaben erhält, die ihrer ermäßigten Arbeitszeit entspricht. Diese Entlastung darf nicht zu einer unzumutbaren dienstlichen Mehrbelastung für andere Beschäftigte der Dienststelle führen.
 
@@ -231,6 +260,8 @@ Beantragt eine in Teilzeit beschäftigte Person, die Familienaufgaben oder Pfleg
 3. Möglichkeiten zur Erhaltung von Berechtigungen oder
 
 4. andere geeignete Maßnahmen.
+
+Die Teilnahme an Fort- und Weiterbildungen und an anderen geeigneten Maßnahmen soll durch unterstützende Maßnahmen gefördert werden.
 
 (2) Nimmt eine Person während ihres Urlaubs zur Wahrnehmung von Familien- oder Pflegeaufgaben an einer Fort- oder Weiterbildung teil, so begründet dies einen Anspruch auf Freistellung vom Dienst nach Ende dieses Urlaubs. Die Dauer der Freistellung richtet sich nach der Dauer der Fort- oder Weiterbildung.
 
@@ -304,6 +335,8 @@ Der Gleichstellungsplan dient der Erreichung der Ziele dieses Gesetzes und ist e
 
 (5) Im Falle umfassender organisatorischer Änderungen im Sinne der §§ 38 bis 40 kann die jeweilige Dienststelle im Einvernehmen mit der Gleichstellungsbeauftragten mit Zustimmung des Bundesministeriums der Verteidigung abweichend von Absatz 1 Satz 2 andere Stichtage festlegen.
 
+> (+++ § 19 Abs. 3 und 4: Zur Geltung vgl. § 21 Abs. 3 +++) (+++ § 19 Abs. 1, 2, 3 und 5: Zur Geltung vgl. § 22 Abs. 2 +++)
+
 ### § 20 — Inhalt
 
 (1) Der Gleichstellungsplan enthält
@@ -318,7 +351,13 @@ Der Gleichstellungsplan dient der Erreichung der Ziele dieses Gesetzes und ist e
 
 1. einer Beschreibung der Situation der Soldatinnen im Vergleich zur Situation der Soldaten und
 
-2. einer Bewertung der Situation im Geltungsbereich des Gleichstellungsplans in Bezug auf a)eine die Gleichberechtigung fördernde Führungs- und Organisationskultur,b)eine Verbesserung der Vereinbarkeit von Familie, Pflege und Dienst undc)ein benachteiligungsfreies Arbeitsumfeld. eine die Gleichberechtigung fördernde Führungs- und Organisationskultur, eine Verbesserung der Vereinbarkeit von Familie, Pflege und Dienst und ein benachteiligungsfreies Arbeitsumfeld.
+2. einer Bewertung der Situation im Geltungsbereich des Gleichstellungsplans in Bezug auf
+
+a) eine die Gleichberechtigung fördernde Führungs- und Organisationskultur,
+
+b) eine Verbesserung der Vereinbarkeit von Familie, Pflege und Dienst und
+
+c) ein benachteiligungsfreies Arbeitsumfeld.
 
 (3) Aus der Bewertung nach Absatz 2 Nummer 2 ist der Handlungsbedarf für eine Verbesserung der Situation abzuleiten und in geeignete und bestimmte Zielvorgaben zu überführen. Die Zielvorgaben sollen so gestaltet sein, dass sie
 
@@ -350,9 +389,45 @@ Der Gleichstellungsplan dient der Erreichung der Ziele dieses Gesetzes und ist e
 
 (2) Die §§ 18, 19 Absatz 1 Satz 2, Absatz 2, 3 und 5, § 20 Absatz 1, 3 und 4 sowie § 21 gelten entsprechend. Die Bestandsaufnahme enthält mindestens folgende Angaben:
 
-1. den Anteil der Soldatinnen im Vergleich zum Anteil der Soldaten a)in den Laufbahnen und Besoldungsgruppen aa)für die Statusgruppe der Berufssoldatinnen und Berufssoldaten sowiebb)für die Statusgruppe der Soldatinnen auf Zeit und Soldaten auf Zeit,b)beim beruflichen Aufstieg, also aa)beim Wechsel des Status,bb)beim Wechsel der Laufbahn undcc)beim Aufstieg in die Spitzenverwendung der jeweiligen Laufbahn,c)bei Führungsverwendungen mit Disziplinarbefugnis,d)bei der Wahrnehmung einer Teilzeitbeschäftigung,e)bei der Wahrnehmung von Telearbeit undf)bei der Inanspruchnahme aa)von Elternzeit sowiebb)von Urlaub zur Wahrnehmung von Familien- oder Pflegeaufgaben, in den Laufbahnen und Besoldungsgruppen aa)für die Statusgruppe der Berufssoldatinnen und Berufssoldaten sowiebb)für die Statusgruppe der Soldatinnen auf Zeit und Soldaten auf Zeit, für die Statusgruppe der Berufssoldatinnen und Berufssoldaten sowie für die Statusgruppe der Soldatinnen auf Zeit und Soldaten auf Zeit, beim beruflichen Aufstieg, also aa)beim Wechsel des Status,bb)beim Wechsel der Laufbahn undcc)beim Aufstieg in die Spitzenverwendung der jeweiligen Laufbahn, beim Wechsel des Status, beim Wechsel der Laufbahn und beim Aufstieg in die Spitzenverwendung der jeweiligen Laufbahn, bei Führungsverwendungen mit Disziplinarbefugnis, bei der Wahrnehmung einer Teilzeitbeschäftigung, bei der Wahrnehmung von Telearbeit und bei der Inanspruchnahme aa)von Elternzeit sowiebb)von Urlaub zur Wahrnehmung von Familien- oder Pflegeaufgaben, von Elternzeit sowie von Urlaub zur Wahrnehmung von Familien- oder Pflegeaufgaben,
+1. den Anteil der Soldatinnen im Vergleich zum Anteil der Soldaten
 
-2. die Zahl der Entscheidungen, bei denen eine Frau ausgewählt worden ist, weil sie nach den Vorgaben des § 7 Absatz 2 bei der Auswahl bevorzugt worden ist, getrennt nach a)den Entscheidungen bei den Berufungen in das Dienstverhältnis,b)den Entscheidungen bei Umwandlungen des Dienstverhältnisses,c)den Entscheidungen bei Beförderungen,d)den Entscheidungen bei einem Wechsel der Laufbahn unde)förderlichen Verwendungsentscheidungen, den Entscheidungen bei den Berufungen in das Dienstverhältnis, den Entscheidungen bei Umwandlungen des Dienstverhältnisses, den Entscheidungen bei Beförderungen, den Entscheidungen bei einem Wechsel der Laufbahn und förderlichen Verwendungsentscheidungen,
+a) in den Laufbahnen und Besoldungsgruppen
+
+aa) für die Statusgruppe der Berufssoldatinnen und Berufssoldaten sowie
+
+bb) für die Statusgruppe der Soldatinnen auf Zeit und Soldaten auf Zeit,
+
+b) beim beruflichen Aufstieg, also
+
+aa) beim Wechsel des Status,
+
+bb) beim Wechsel der Laufbahn und
+
+cc) beim Aufstieg in die Spitzenverwendung der jeweiligen Laufbahn,
+
+c) bei Führungsverwendungen mit Disziplinarbefugnis,
+
+d) bei der Wahrnehmung einer Teilzeitbeschäftigung,
+
+e) bei der Wahrnehmung von Telearbeit und
+
+f) bei der Inanspruchnahme
+
+aa) von Elternzeit sowie
+
+bb) von Urlaub zur Wahrnehmung von Familien- oder Pflegeaufgaben,
+
+2. die Zahl der Entscheidungen, bei denen eine Frau ausgewählt worden ist, weil sie nach den Vorgaben des § 7 Absatz 2 bei der Auswahl bevorzugt worden ist, getrennt nach
+
+a) den Entscheidungen bei den Berufungen in das Dienstverhältnis,
+
+b) den Entscheidungen bei Umwandlungen des Dienstverhältnisses,
+
+c) den Entscheidungen bei Beförderungen,
+
+d) den Entscheidungen bei einem Wechsel der Laufbahn und
+
+e) förderlichen Verwendungsentscheidungen,
 
 3. die Maßnahmen, mit denen die gleichberechtigte Teilhabe der Soldatinnen und Soldaten an Funktion und Aufgabe gefördert worden ist, und
 
@@ -460,6 +535,8 @@ Die Gleichstellungsbeauftragte und eine oder mehrere Stellvertreterinnen werden 
 
 2. nicht nur vorübergehend an der Wahrnehmung ihrer Ämter verhindert sind.
 
+Die Bestellung erfolgt nach Durchführung der Neuwahl.
+
 (2) Ist die Gleichstellungsbeauftragte oder eine Stellvertreterin im Sinne des Absatzes 1 Satz 1 ausgeschieden oder nicht nur vorübergehend an der Wahrnehmung ihrer Ämter verhindert, so ist sie neu zu wählen, falls die restliche Amtszeit mehr als zwei Jahre beträgt. Absatz 1 Satz 2 gilt entsprechend.
 
 (3) Beträgt die restliche Amtszeit zwei oder weniger als zwei Jahre, erfolgt die Bestellung einer Soldatin aus dem Kreis der wahlberechtigten Soldatinnen ohne Neuwahl. Bei Bestellung einer Stellvertreterin ohne Neuwahl gilt § 31 Absatz 4 Satz 3 und 4 entsprechend.
@@ -479,6 +556,8 @@ Die Gleichstellungsbeauftragte und eine oder mehrere Stellvertreterinnen werden 
 1. bei großen Zuständigkeitsbereichen der Gleichstellungsbeauftragten oder
 
 2. bei komplexen Aufgabenbereichen.
+
+Die Erhöhung ist nur zulässig, wenn ihr das Bundesministerium der Verteidigung zustimmt. Absatz 1 Satz 2 bleibt unberührt.
 
 (4) Für Wahl und Bestellung einer zusätzlichen Stellvertreterin gilt § 32 Absatz 2 bis 4 entsprechend.
 
@@ -534,6 +613,8 @@ Das Bundesministerium der Verteidigung wird ermächtigt, das Verfahren für die 
 
 (5) Dauert die endgültige Einnahme der Zielstruktur ab Beginn der Organisationsmaßnahme voraussichtlich länger als vier Jahre, ist eine Wahl entsprechend Absatz 1 durchzuführen. Die Wahl soll innerhalb von vier Monaten nach Aufstellung der Dienststelle eingeleitet werden.
 
+> (+++ § 37: Zur Geltung vgl. § 38 Abs. 2 +++) (+++ § 37: Zur Geltung vgl. § 40 Abs. 1 +++)
+
 ### § 38 — Auflösung und Zusammenlegung von Dienststellen
 
 (1) Bei der Auflösung einer oder mehrerer Dienststellen und der Zusammenlegung zu einer neuen Dienststelle endet die Amtszeit der Gleichstellungsbeauftragten und ihrer Stellvertreterinnen mit Wirkungsdatum der Auflösung.
@@ -550,6 +631,8 @@ Das Bundesministerium der Verteidigung wird ermächtigt, das Verfahren für die 
 
 (3) Wächst der Zuständigkeitsbereich der Gleichstellungsbeauftragten durch die Eingliederung wesentlich auf, ist § 33 Absatz 3 und 4 anzuwenden.
 
+> (+++ § 39 Abs. 2: Zur Anwendung vgl. § 40 Abs. 2 +++) (+++ § 39: Zur Geltung vgl. § 63 Abs. 2 +++)
+
 ### § 40 — Aufspaltung einer Dienststelle
 
 (1) Entstehen im Falle der Aufspaltung einer Dienststelle in zwei oder mehrere Teile neue Dienststellen im Sinne des § 23 Absatz 2, § 24 Absatz 1 bis 3 oder des § 25 Absatz 1, ist § 37 für jede neue Dienststelle entsprechend anzuwenden.
@@ -563,6 +646,8 @@ Das Bundesministerium der Verteidigung wird ermächtigt, das Verfahren für die 
 ### § 41 — Umbenennung einer Dienststelle
 
 Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ihre Stellvertreterinnen im Amt.
+
+> (+++ § 41: Zur Anwendung vgl. § 40 Abs. 3 +++) (+++ § 41: Zur Geltung vgl. § 63 Abs. 2 +++)
 
 ## Unterabschnitt 1: Gleichstellungsbeauftragte
 
@@ -584,6 +669,8 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 
 (8) Die Dienststelle erstellt auf Antrag der Gleichstellungsbeauftragten eine Tätigkeitsbeschreibung über deren Amtszeit.
 
+> (+++ § 42 Abs. 1, 2 und 5 bis 7: Zur Geltung vgl. § 46 Abs. 3 +++) (+++ § 42 Abs. 3: Zur Geltung vgl. § 47 Abs. 1 +++) (+++ § 42 Abs. 3, 7 und 8: Zur Geltung vgl. § 48 Abs. 5 +++)
+
 ### § 43 — Nichtvereinbarkeit des Amtes mit anderen Ämtern
 
 (1) Mit dem Amt der Gleichstellungsbeauftragten nicht vereinbar sind Ämter
@@ -596,6 +683,8 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 
 (2) Mit Einzelpersonalmaßnahmen darf sie nur in ihrer Eigenschaft als Gleichstellungsbeauftragte befasst sein.
 
+> (+++ § 43: Zur Geltung vgl. § 46 Abs. 3 +++) (+++ § 43: Zur Geltung vgl. § 64 Abs. 8 +++)
+
 ### § 44 — Verschwiegenheitspflicht
 
 (1) Die Gleichstellungsbeauftragte unterliegt der Verschwiegenheitspflicht, insbesondere hinsichtlich
@@ -603,6 +692,8 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 1. der persönlichen Verhältnisse des militärischen Personals und
 
 2. anderer vertraulicher Angelegenheiten in der Dienststelle.
+
+Die Verschwiegenheitspflicht gilt auch nach ihrer Amtszeit fort.
 
 (2) Für das Personal der Gleichstellungsbeauftragten gilt Absatz 1 entsprechend.
 
@@ -617,6 +708,8 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 (3) Die Dienststelle fördert den Erwerb und Erhalt der für eine angemessene Amtswahrnehmung erforderlichen Kenntnisse und Kompetenzen der Gleichstellungsbeauftragten. Die Dienststelle unterstützt die Gleichstellungsbeauftragte bei der Wahrnehmung entsprechender Bildungsangebote.
 
 (4) Angebote für eine Grundlagenausbildung sind an den Bildungseinrichtungen der Bundeswehr vorzuhalten.
+
+> (+++ § 45 Abs. 3: Zur Geltung vgl. § 46 Abs. 3 +++) (+++ § 45 Abs. 1 und 2: Zur Geltung vgl. § 48 Abs. 5 +++)
 
 ## Unterabschnitt 2: Stellvertretung
 
@@ -658,9 +751,29 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 
 (1) Die Gleichstellungsbeauftragte
 
-1. überwacht und unterstützt a)die Umsetzung der Ziele und den Vollzug dieses Gesetzes sowieb)den Vollzug des Soldatinnen- und Soldaten-Gleichbehandlungsgesetzes, insbesondere des Verbots von Benachteiligungen auf Grund des Geschlechts in Form von aa)Belästigung undbb)von sexueller Belästigung, die Umsetzung der Ziele und den Vollzug dieses Gesetzes sowie den Vollzug des Soldatinnen- und Soldaten-Gleichbehandlungsgesetzes, insbesondere des Verbots von Benachteiligungen auf Grund des Geschlechts in Form von aa)Belästigung undbb)von sexueller Belästigung, Belästigung und von sexueller Belästigung,
+1. überwacht und unterstützt
 
-2. und berät und unterstützt a)die Dienststellen, insbesondere die Dienststellenleitungen, in ihrem Aufgabenbereich undb)das militärische Personal in Einzelfällen insbesondere zu den folgenden Themen: aa)berufliche Förderung,bb)Schutz vor und Beseitigung von Benachteiligung,cc)Schutz vor und Beseitigung von Belästigung und sexueller Belästigung sowiedd)Vereinbarkeit von Familie, Pflege und Dienst. die Dienststellen, insbesondere die Dienststellenleitungen, in ihrem Aufgabenbereich und das militärische Personal in Einzelfällen insbesondere zu den folgenden Themen: aa)berufliche Förderung,bb)Schutz vor und Beseitigung von Benachteiligung,cc)Schutz vor und Beseitigung von Belästigung und sexueller Belästigung sowiedd)Vereinbarkeit von Familie, Pflege und Dienst. berufliche Förderung, Schutz vor und Beseitigung von Benachteiligung, Schutz vor und Beseitigung von Belästigung und sexueller Belästigung sowie Vereinbarkeit von Familie, Pflege und Dienst.
+a) die Umsetzung der Ziele und den Vollzug dieses Gesetzes sowie
+
+b) den Vollzug des Soldatinnen- und Soldaten-Gleichbehandlungsgesetzes, insbesondere des Verbots von Benachteiligungen auf Grund des Geschlechts in Form von
+
+aa) Belästigung und
+
+bb) von sexueller Belästigung,
+
+2. und berät und unterstützt
+
+a) die Dienststellen, insbesondere die Dienststellenleitungen, in ihrem Aufgabenbereich und
+
+b) das militärische Personal in Einzelfällen insbesondere zu den folgenden Themen:
+
+aa) berufliche Förderung,
+
+bb) Schutz vor und Beseitigung von Benachteiligung,
+
+cc) Schutz vor und Beseitigung von Belästigung und sexueller Belästigung sowie
+
+dd) Vereinbarkeit von Familie, Pflege und Dienst.
 
 (2) Die Gleichstellungsbeauftragte des Bundesministeriums der Verteidigung ist zudem verantwortlich für den Informations- und Erfahrungsaustausch der Gleichstellungsbeauftragten der Dienststellen. Sie ist Mitglied im Interministeriellen Arbeitskreis der Gleichstellungsbeauftragten der obersten Bundesbehörden.
 
@@ -708,11 +821,25 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 
 (1) Soweit in einem Wehrdisziplinar- oder Wehrbeschwerdeverfahren der Sachverhalt, der dem Verfahren zugrunde liegt, den Aufgabenbereich der Gleichstellungsbeauftragten berührt, sind der Gleichstellungsbeauftragten unverzüglich die folgenden Unterlagen zur Verfügung zu stellen:
 
-1. im einfachen Disziplinarverfahren durch den zuständigen Disziplinarvorgesetzten eine Abschrift a)der bestandskräftigen Disziplinarverfügung oderb)der bestandskräftigen Absehensverfügung, wenn ein Dienstvergehen festgestellt wurde, der bestandskräftigen Disziplinarverfügung oder der bestandskräftigen Absehensverfügung, wenn ein Dienstvergehen festgestellt wurde,
+1. im einfachen Disziplinarverfahren durch den zuständigen Disziplinarvorgesetzten eine Abschrift
 
-2. im gerichtlichen Disziplinarverfahren durch die zuständige Einleitungsbehörde nach ordnungsgemäßer Einleitung eine Abschrift a)der Einleitungsverfügung undb)jeder Instanzen beendenden gerichtlichen Entscheidung, der Einleitungsverfügung und jeder Instanzen beendenden gerichtlichen Entscheidung,
+a) der bestandskräftigen Disziplinarverfügung oder
 
-3. in Wehrbeschwerdeverfahren durch den zur Entscheidung über die Erstbeschwerde zuständigen Disziplinarvorgesetzten eine Abschrift a)des bestandskräftigen Beschwerdebescheides oderb)der rechtskräftigen gerichtlichen Entscheidung. des bestandskräftigen Beschwerdebescheides oder der rechtskräftigen gerichtlichen Entscheidung.
+b) der bestandskräftigen Absehensverfügung, wenn ein Dienstvergehen festgestellt wurde,
+
+2. im gerichtlichen Disziplinarverfahren durch die zuständige Einleitungsbehörde nach ordnungsgemäßer Einleitung eine Abschrift
+
+a) der Einleitungsverfügung und
+
+b) jeder Instanzen beendenden gerichtlichen Entscheidung,
+
+3. in Wehrbeschwerdeverfahren durch den zur Entscheidung über die Erstbeschwerde zuständigen Disziplinarvorgesetzten eine Abschrift
+
+a) des bestandskräftigen Beschwerdebescheides oder
+
+b) der rechtskräftigen gerichtlichen Entscheidung.
+
+Die Unterlagen sind pseudonymisiert im Sinne des Artikels 4 Nummer 5 der Datenschutz-Grundverordnung zur Verfügung zu stellen. Die Nennung der Dienststelle ist zulässig.
 
 (2) Bei schweren oder systematischen Verletzungen der Dienstpflicht kann die Gleichstellungsbeauftragte beantragen, dass ihr ergänzend zu den Informationen nach Absatz 1 die folgenden Daten zu jeder beschuldigten Person und zu jedem Opfer zur Verfügung gestellt werden:
 
@@ -749,6 +876,8 @@ Bei Umbenennung einer Dienststelle bleiben die Gleichstellungsbeauftragte und ih
 1. bei der Abgabe des Votums verlangt oder
 
 2. spätestens bis zum Ablauf des auf das Inkenntnissetzen folgenden Arbeitstages verlangt.
+
+Die Mitteilung der Gründe für die Nichtbefolgung hat schriftlich oder elektronisch innerhalb einer Frist von zwei Wochen ab Zugang des Votums oder des Begründungsverlangens zu erfolgen.
 
 ### § 56 — Einbindung bei Einzelpersonalentscheidungen
 
@@ -799,6 +928,8 @@ Das Bundesministerium der Verteidigung hat die Gleichstellungsbeauftragte in Ver
 (2) Im Falle der Bestellung soll die zuständige Gleichstellungsbeauftragte eine Soldatin vorschlagen. Diesem Vorschlag soll die Dienststelle folgen.
 
 (3) Die Bestellung bedarf der Zustimmung der Soldatin.
+
+> (+++ § 60 Abs. 2 und 3: Zur Geltung vgl. § 61 Abs. 2 +++) (+++ § 60 Abs. 2 und 3: Zur Geltung vgl. § 62 Abs. 1 +++)
 
 ### § 61 — Bestellung in den Dienststellen der Bundeswehrverwaltung
 
@@ -862,7 +993,11 @@ Die Gleichstellungsvertrauensfrau und ihr Personal sind entsprechend § 44 zur V
 
 (1) Die Gleichstellungsvertrauensfrau
 
-1. ist Ansprechpartnerin a)für das militärische Personal der Dienststelle undb)der zuständigen Gleichstellungsbeauftragten und für das militärische Personal der Dienststelle und der zuständigen Gleichstellungsbeauftragten und
+1. ist Ansprechpartnerin
+
+a) für das militärische Personal der Dienststelle und
+
+b) der zuständigen Gleichstellungsbeauftragten und
 
 2. vermittelt Informationen zwischen dem militärischen Personal und der zuständigen Gleichstellungsbeauftragten und
 
@@ -897,6 +1032,8 @@ Die Gleichstellungsvertrauensfrau und ihr Personal sind entsprechend § 44 zur V
 4. bei Maßnahmen oder militärischen Lagen, die der Natur der Sache nach keinen Aufschub dulden, oder
 
 5. bei sonstigen vergleichbaren außergewöhnlichen Umständen, die ein sofortiges Handeln der Dienststellenleitung erfordern.
+
+Entfällt die aufschiebende Wirkung, kann die Dienststelle die Maßnahme sofort vollziehen. In diesen Fällen hat die Dienststellenleitung die Gleichstellungsbeauftragte unverzüglich über die sofortige Vollziehung schriftlich oder elektronisch zu unterrichten. Stützt die Dienststelle die sofortige Vollziehung auf Gründe nach Satz 2 Nummer 4 oder Nummer 5, hat sie ihre Feststellungen hierzu gegenüber der Gleichstellungsbeauftragten gesondert zu begründen.
 
 ### § 69 — Entscheidung über den Einspruch
 
@@ -960,7 +1097,29 @@ Die Dienststelle trägt die Kosten, die der Gleichstellungsbeauftragten auf Grun
 
 (1) Das Bundesministerium der Verteidigung erstellt eine Statistik zur Überprüfung der Umsetzung dieses Gesetzes. Dazu erhebt es
 
-1. jährlich die Zahlen a)jeweils der Soldatinnen und Soldaten, die aa)in Voll- und Teilzeitbeschäftigung tätig sind,bb)Telearbeit wahrnehmen,cc)Elternzeit in Anspruch nehmen unddd)Urlaub auf Grund der Wahrnehmung von Familien- oder Pflegeaufgaben in Anspruch nehmen,b)jeweils der Bewerberinnen und Bewerber,c)jeweils der eingestellten Soldatinnen und Soldaten sowied)jeweils der Soldatinnen und Soldaten, aa)für die ein Wechsel des Status entschieden worden ist,bb)für die ein Wechsel der Laufbahn entschieden worden ist odercc)für die eine Förderperspektive vergeben worden ist, sowie jeweils der Soldatinnen und Soldaten, die aa)in Voll- und Teilzeitbeschäftigung tätig sind,bb)Telearbeit wahrnehmen,cc)Elternzeit in Anspruch nehmen unddd)Urlaub auf Grund der Wahrnehmung von Familien- oder Pflegeaufgaben in Anspruch nehmen, in Voll- und Teilzeitbeschäftigung tätig sind, Telearbeit wahrnehmen, Elternzeit in Anspruch nehmen und Urlaub auf Grund der Wahrnehmung von Familien- oder Pflegeaufgaben in Anspruch nehmen, jeweils der Bewerberinnen und Bewerber, jeweils der eingestellten Soldatinnen und Soldaten sowie jeweils der Soldatinnen und Soldaten, aa)für die ein Wechsel des Status entschieden worden ist,bb)für die ein Wechsel der Laufbahn entschieden worden ist odercc)für die eine Förderperspektive vergeben worden ist, sowie für die ein Wechsel des Status entschieden worden ist, für die ein Wechsel der Laufbahn entschieden worden ist oder für die eine Förderperspektive vergeben worden ist, sowie
+1. jährlich die Zahlen
+
+a) jeweils der Soldatinnen und Soldaten, die
+
+aa) in Voll- und Teilzeitbeschäftigung tätig sind,
+
+bb) Telearbeit wahrnehmen,
+
+cc) Elternzeit in Anspruch nehmen und
+
+dd) Urlaub auf Grund der Wahrnehmung von Familien- oder Pflegeaufgaben in Anspruch nehmen,
+
+b) jeweils der Bewerberinnen und Bewerber,
+
+c) jeweils der eingestellten Soldatinnen und Soldaten sowie
+
+d) jeweils der Soldatinnen und Soldaten,
+
+aa) für die ein Wechsel des Status entschieden worden ist,
+
+bb) für die ein Wechsel der Laufbahn entschieden worden ist oder
+
+cc) für die eine Förderperspektive vergeben worden ist, sowie
 
 2. zu den jeweiligen Beurteilungsterminen die Ergebnisse der dienstlichen Beurteilungen jeweils der Soldatinnen und Soldaten, bezogen auf die in Nummer 1 Buchstabe a genannten Kriterien.
 
@@ -987,6 +1146,8 @@ Die Dienststelle trägt die Kosten, die der Gleichstellungsbeauftragten auf Grun
 2. inwieweit die Ziele dieses Gesetzes erreicht sind und
 
 3. wie dieses Gesetz in den vergangenen vier Jahren angewendet worden ist.
+
+Es können zudem vorbildliche Gleichstellungsmaßnahmen einzelner Dienststellen besonders hervorgehoben werden.
 
 (3) Grundlage des Gleichstellungsberichts sind die nach § 73 erfassten statistischen Angaben.
 

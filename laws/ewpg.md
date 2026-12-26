@@ -76,6 +76,8 @@ Dieses Gesetz ist anzuwenden auf
 
 5. auf Grund eines vollstreckbaren Verwaltungsakts.
 
+Satz 1 gilt nicht für die Berichtigung offenbarer Unrichtigkeiten.
+
 (3) Änderungen von bereits niedergelegten Emissionsbedingungen bedürfen zu ihrer Wirksamkeit wiederum der Niederlegung.
 
 (4) Der Emittent hat geänderte Emissionsbedingungen niederzulegen. In den geänderten Emissionsbedingungen müssen die Änderungen nachvollziehbar sein.
@@ -92,13 +94,21 @@ Dieses Gesetz ist anzuwenden auf
 
 2. die Emissionsbedingungen oder im Fall von elektronischen Aktien die Satzung der Aktiengesellschaft eine solche Ersetzung ohne Zustimmung des Berechtigten ausdrücklich zulassen.
 
+Das elektronische Wertpapier ist im Falle einer Ersetzung durch ein mittels Urkunde begebenes Wertpapier aus dem Register zu löschen. An die Stelle der Eintragung im Register tritt die Verkörperung des Rechts in der neu zu begebenden Urkunde, sobald die Löschung vollzogen und die Urkunde ausgestellt ist.
+
 (3) Der Emittent kann ein Wertpapier, das mittels Sammelurkunde begeben wurde oder mittels Einzelurkunden, die in Sammelverwahrung verwahrt werden, jederzeit und ohne Zustimmung der Berechtigten durch ein inhaltsgleiches Zentralregisterwertpapier ersetzen, wenn
 
 1. das Zentralregisterwertpapier in ein bei einer Wertpapiersammelbank geführtes zentrales Register eingetragen wird,
 
 2. für das Zentralregisterwertpapier eine Wertpapiersammelbank als Inhaber eingetragen wird und
 
-3. dies in den Emissionsbedingungen oder im Fall von elektronischen Aktien in der Satzung der Aktiengesellschafta)nicht ausgeschlossen ist oderb)nicht von der Zustimmung der Berechtigten abhängig gemacht wird. nicht ausgeschlossen ist oder nicht von der Zustimmung der Berechtigten abhängig gemacht wird.
+3. dies in den Emissionsbedingungen oder im Fall von elektronischen Aktien in der Satzung der Aktiengesellschaft
+
+a) nicht ausgeschlossen ist oder
+
+b) nicht von der Zustimmung der Berechtigten abhängig gemacht wird.
+
+Mit der Eintragung des Zentralregisterwertpapiers wird die Urkunde kraftlos.
 
 (4) In allen anderen als den in Absatz 3 geregelten Fällen setzt die Ersetzung eines mittels Urkunde begebenen Wertpapiers durch ein elektronisches Wertpapier die ausdrückliche Zustimmung des Berechtigten voraus. Mit der Eintragung des elektronischen Wertpapiers wird die Urkunde kraftlos.
 
@@ -146,6 +156,8 @@ Dieses Gesetz ist anzuwenden auf
 
 3. die Interessen des Inhabers am Schutz seiner personenbezogenen Daten das Interesse desjenigen, der Auskunft verlangt, nicht überwiegen.
 
+Für den Inhaber eines elektronischen Wertpapiers besteht in Bezug auf ein für ihn eingetragenes Wertpapier stets ein besonderes berechtigtes Interesse.
+
 (4) Den zuständigen Aufsichts-, Ordnungs- und Strafverfolgungsbehörden ist gemäß Absatz 2 Einsicht in ein elektronisches Wertpapierregister zu gewähren und gemäß Absatz 3 Auskunft zu erteilen, soweit dies jeweils für die Erfüllung der gesetzlichen Aufgaben dieser Behörden erforderlich ist. Die registerführende Stelle hat stets vom Vorliegen dieser Voraussetzungen auszugehen, wenn sie von den in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörden um Einsicht oder Auskunft ersucht wird.
 
 (5) Die registerführende Stelle hat über die von ihr nach den Absätzen 2 bis 4 gewährten Einsichten und erteilten Auskünfte ein Protokoll zu führen. Einer Protokollierung bedarf es nicht bei Einsichtnahmen durch oder Auskunftserteilungen an einen Teilnehmer des Registers nach Absatz 1. Den Teilnehmern des Registers ist auf Verlangen Auskunft aus diesem Protokoll zu den sie betreffenden Einsichtnahmen oder Auskunftserteilungen zu geben, es sei denn, die Bekanntgabe würde den Erfolg strafrechtlicher Ermittlungen oder die Aufgabenwahrnehmung einer in § 34 Absatz 4 Satz 1 des Bundesmeldegesetzes genannten Behörde gefährden. Protokolleinträge sind nach Ablauf von zwei Jahren ab dem Eintragungsdatum zu vernichten.
@@ -188,13 +200,29 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht als Aufsichtsbeh
 
 7. Angaben zum Mischbestand nach § 9 Absatz 3 sowie
 
-8. bei Aktien zusätzlich Folgendes: a)ob sie auf den Namen oder auf den Inhaber lauten,b)im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Namensaktien den Betrag der Teilleistung,c)ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden,d)die Gattung der Aktien, wenn mehrere Gattungen bestehen,e)im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte,f)ob sie als Aktien ohne Stimmrecht ausgegeben wurden undg)ob die Satzung der Aktiengesellschaft die Übertragung an die Zustimmung der Gesellschaft bindet. ob sie auf den Namen oder auf den Inhaber lauten, im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Namensaktien den Betrag der Teilleistung, ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden, die Gattung der Aktien, wenn mehrere Gattungen bestehen, im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte, ob sie als Aktien ohne Stimmrecht ausgegeben wurden und ob die Satzung der Aktiengesellschaft die Übertragung an die Zustimmung der Gesellschaft bindet.
+8. bei Aktien zusätzlich Folgendes:
+
+a) ob sie auf den Namen oder auf den Inhaber lauten,
+
+b) im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Namensaktien den Betrag der Teilleistung,
+
+c) ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden,
+
+d) die Gattung der Aktien, wenn mehrere Gattungen bestehen,
+
+e) im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte,
+
+f) ob sie als Aktien ohne Stimmrecht ausgegeben wurden und
+
+g) ob die Satzung der Aktiengesellschaft die Übertragung an die Zustimmung der Gesellschaft bindet.
 
 (2) Bei einer Einzeleintragung hat die registerführende Stelle sicherzustellen, dass das zentrale Register neben den Angaben nach Absatz 1 auch die folgenden Angaben über das eingetragene Wertpapier enthält:
 
 1. Verfügungsbeschränkungen zugunsten einer bestimmten Person und
 
 2. Rechte Dritter.
+
+Die Bezeichnung des Inhabers nach Absatz 1 Nummer 6 kann bei einer Einzeleintragung auch durch Zuordnung einer eindeutigen Kennung erfolgen. Die registerführende Stelle hat auf Weisung eines nach § 14 Absatz 1 Satz 1 Nummer 1 oder Nummer 2 Weisungsberechtigten zusätzlich Angaben zu sonstigen Verfügungsbeschränkungen sowie zur Geschäftsfähigkeit des Inhabers aufzunehmen.
 
 (3) Die registerführende Stelle hat sicherzustellen, dass die Angaben nach den Absätzen 1 und 2 Satz 1 in einer Weise verknüpft sind, dass sie nur zusammen abgerufen werden können.
 
@@ -204,7 +232,19 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht als Aufsichtsbeh
 
 1. des Inhabers, es sei denn, der registerführenden Stelle ist bekannt, dass dieser nicht berechtigt ist, oder
 
-2. einer Person oder Stelle, die berechtigt ist a)durch Gesetz,b)auf Grund eines Gesetzes,c)durch Rechtsgeschäft,d)durch gerichtliche Entscheidung odere)durch vollstreckbaren Verwaltungsakt. durch Gesetz, auf Grund eines Gesetzes, durch Rechtsgeschäft, durch gerichtliche Entscheidung oder durch vollstreckbaren Verwaltungsakt.
+2. einer Person oder Stelle, die berechtigt ist
+
+a) durch Gesetz,
+
+b) auf Grund eines Gesetzes,
+
+c) durch Rechtsgeschäft,
+
+d) durch gerichtliche Entscheidung oder
+
+e) durch vollstreckbaren Verwaltungsakt.
+
+Im Falle einer Verfügungsbeschränkung nach § 13 Absatz 2 Satz 1 Nummer 1 hat der Inhaber über seine Weisung hinaus der registerführenden Stelle zu versichern, dass die Zustimmung der durch die Verfügungsbeschränkungen begünstigten Personen zu der Änderung vorliegt. Im Falle des § 13 Absatz 2 Satz 1 Nummer 2 tritt an die Stelle des Inhabers der eingetragene Dritte. Die registerführende Stelle versieht den Eingang der Weisungen mit einem Zeitstempel. Die registerführende Stelle darf von einer Weisung des Inhabers ausgehen, wenn die Weisung mittels eines geeigneten Authentifizierungsinstruments erteilt wurde.
 
 (2) Die registerführende Stelle darf Änderungen der Angaben nach § 13 Absatz 1 Nummer 1 bis 5, 7 und 8 sowie die Löschung einer Eintragung und ihrer niedergelegten Emissionsbedingungen, soweit gesetzlich nichts anderes bestimmt ist, nur mit Zustimmung des Emittenten vornehmen. Für die Eintragung des Erlöschens von nach § 13 Absatz 1 Nummer 8 Buchstabe d eingetragenen Mehrstimmrechten ist auch der Emittent allein weisungsbefugt.
 
@@ -242,6 +282,8 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht als Aufsichtsbeh
 
 12. die Modalitäten der Anzeige der Einrichtung eines zentralen Registers gegenüber der Aufsichtsbehörde nach § 12 Absatz 4.
 
+Das Bundesamt für Sicherheit in der Informationstechnik ist anzuhören, soweit die Sicherheit informationstechnischer Systeme betroffen ist.
+
 (2) Das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium der Finanzen können die Ermächtigung nach Absatz 1 durch gemeinsame Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht übertragen.
 
 ## Abschnitt 3: Kryptowertpapierregister
@@ -270,13 +312,29 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht als Aufsichtsbeh
 
 7. Angaben zum Mischbestand nach § 9 Absatz 3 sowie
 
-8. bei Aktien zusätzlich Folgendes: a)dass sie auf den Namen lauten,b)im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Aktien den Betrag der Teilleistung,c)ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden,d)die Gattung der Aktien, wenn mehrere Gattungen bestehen,e)im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte,f)ob sie als Aktien ohne Stimmrecht ausgegeben wurden undg)ob die Satzung der Aktiengesellschaft die Eigentumsübertragung an die Zustimmung der Gesellschaft bindet. dass sie auf den Namen lauten, im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Aktien den Betrag der Teilleistung, ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden, die Gattung der Aktien, wenn mehrere Gattungen bestehen, im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte, ob sie als Aktien ohne Stimmrecht ausgegeben wurden und ob die Satzung der Aktiengesellschaft die Eigentumsübertragung an die Zustimmung der Gesellschaft bindet.
+8. bei Aktien zusätzlich Folgendes:
+
+a) dass sie auf den Namen lauten,
+
+b) im Fall von vor der vollen Leistung des Ausgabebetrags ausgegebenen Aktien den Betrag der Teilleistung,
+
+c) ob sie als Nennbetragsaktien oder als Stückaktien begründet wurden,
+
+d) die Gattung der Aktien, wenn mehrere Gattungen bestehen,
+
+e) im Fall von Mehrstimmrechtsaktien die Zahl der auf sie entfallenden Stimmrechte,
+
+f) ob sie als Aktien ohne Stimmrecht ausgegeben wurden und
+
+g) ob die Satzung der Aktiengesellschaft die Eigentumsübertragung an die Zustimmung der Gesellschaft bindet.
 
 (2) Bei einer Einzeleintragung hat die registerführende Stelle sicherzustellen, dass das Kryptowertpapierregister neben den Angaben nach Absatz 1 auch die folgenden Angaben über das eingetragene Wertpapier enthält:
 
 1. Verfügungsbeschränkungen zugunsten einer bestimmten Person und
 
 2. Rechte Dritter.
+
+Die Bezeichnung des Inhabers nach Absatz 1 Nummer 6 muss bei einer Einzeleintragung durch Zuordnung einer eindeutigen Kennung erfolgen. Die registerführende Stelle hat auf Weisung eines nach § 18 Absatz 1 Satz 1 Nummer 1 oder Nummer 2 Weisungsberechtigten zusätzlich Angaben zu sonstigen Verfügungsbeschränkungen sowie zur Geschäftsfähigkeit des Inhabers aufzunehmen.
 
 (3) Die registerführende Stelle hat sicherzustellen, dass die Angaben nach den Absätzen 1 und 2 Satz 1 in einer Weise verknüpft sind, dass sie nur zusammen abgerufen werden können.
 
@@ -286,7 +344,19 @@ Die Bundesanstalt für Finanzdienstleistungsaufsicht überwacht als Aufsichtsbeh
 
 1. des Inhabers, es sei denn, der registerführenden Stelle ist bekannt, dass dieser nicht berechtigt ist, oder
 
-2. einer Person oder Stelle, die hierzu berechtigt ist a)durch Gesetz,b)auf Grund eines Gesetzes,c)durch Rechtsgeschäft,d)durch gerichtliche Entscheidung odere)durch vollstreckbaren Verwaltungsakt. durch Gesetz, auf Grund eines Gesetzes, durch Rechtsgeschäft, durch gerichtliche Entscheidung oder durch vollstreckbaren Verwaltungsakt.
+2. einer Person oder Stelle, die hierzu berechtigt ist
+
+a) durch Gesetz,
+
+b) auf Grund eines Gesetzes,
+
+c) durch Rechtsgeschäft,
+
+d) durch gerichtliche Entscheidung oder
+
+e) durch vollstreckbaren Verwaltungsakt.
+
+Im Falle einer Verfügungsbeschränkung nach § 17 Absatz 2 Satz 1 Nummer 1 hat der Inhaber über seine Weisung hinaus der registerführenden Stelle zu versichern, dass die Zustimmung der durch die Verfügungsbeschränkungen begünstigten Personen zu der Änderung vorliegt. Im Falle des § 17 Absatz 2 Satz 1 Nummer 2 tritt an die Stelle des Inhabers der eingetragene Dritte. Die registerführende Stelle versieht den Eingang der Weisungen mit einem Zeitstempel. Die registerführende Stelle darf von einer Weisung des Inhabers ausgehen, wenn die Weisung mittels eines geeigneten Authentifizierungsinstruments erteilt wurde.
 
 (2) Die registerführende Stelle darf Änderungen der Angaben nach § 17 Absatz 1 Nummer 1 bis 5, 7 und 8 sowie die Löschung einer Eintragung und ihrer niedergelegten Emissionsbedingungen nur mit Zustimmung des Emittenten vornehmen, soweit gesetzlich nichts anderes bestimmt ist. Für die Eintragung des Erlöschens von nach § 17 Absatz 1 Nummer 8 Buchstabe d eingetragenen Mehrstimmrechten ist auch der Emittent allein weisungsbefugt.
 
@@ -378,6 +448,8 @@ Will der Emittent ein Kryptowertpapier in ein anderes elektronisches Wertpapierr
 
 27. die Art, das Format und den Inhalt des Registerauszugs gemäß § 19.
 
+Das Bundesamt für Sicherheit in der Informationstechnik ist anzuhören, soweit die Sicherheit informationstechnischer Systeme betroffen ist.
+
 (2) Das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium der Finanzen können die Ermächtigung nach Absatz 1 durch gemeinsame Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht übertragen.
 
 ## Abschnitt 4: Verfügungen über elektronische Wertpapiere in Einzeleintragung
@@ -422,7 +494,11 @@ Sofern dieses Gesetz nichts anderes vorsieht, wird zugunsten des Inhabers eines 
 
 3. Einwendungen, die sich aus den Anleihebedingungen ergeben, oder
 
-4. Einwendungen, die ihm zustehen a)im Fall einer Einzeleintragung unmittelbar gegen den Inhaber,b)im Fall einer Sammeleintragung unmittelbar gegen denjenigen, der auf Grund einer Depotbescheinigung zur Rechtsausübung gemäß § 6 Absatz 2 Satz 3 des Depotgesetzes als Inhaber gilt. im Fall einer Einzeleintragung unmittelbar gegen den Inhaber, im Fall einer Sammeleintragung unmittelbar gegen denjenigen, der auf Grund einer Depotbescheinigung zur Rechtsausübung gemäß § 6 Absatz 2 Satz 3 des Depotgesetzes als Inhaber gilt.
+4. Einwendungen, die ihm zustehen
+
+a) im Fall einer Einzeleintragung unmittelbar gegen den Inhaber,
+
+b) im Fall einer Sammeleintragung unmittelbar gegen denjenigen, der auf Grund einer Depotbescheinigung zur Rechtsausübung gemäß § 6 Absatz 2 Satz 3 des Depotgesetzes als Inhaber gilt.
 
 ### § 29 — Leistungspflicht nur gegen Umtragung; Erlöschen
 

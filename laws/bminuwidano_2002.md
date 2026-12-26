@@ -1,9 +1,4 @@
-# Anordnung zur Übertragung von Zuständigkeiten für die
-Bearbeitung, für den Erlass von Widerspruchsbescheiden und
-die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis
-im Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit
-in Angelegenheiten nach dem Bundesumzugskostengesetz und den hierzu
-ergangenen Verordnungen
+# Anordnung zur Übertragung von Zuständigkeiten für die Bearbeitung, für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis im Bundesministerium für Umwelt, Naturschutz und Reaktorsicherheit in Angelegenheiten nach dem Bundesumzugskostengesetz und den hierzu ergangenen Verordnungen
 
 **Abkürzung:** BMinUWidAnO 2002
 **Ausfertigungsdatum:** 2002-08-21

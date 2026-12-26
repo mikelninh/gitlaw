@@ -2,7 +2,7 @@
 
 **Abkürzung:** LwVfG
 **Ausfertigungsdatum:** 1953-07-21
-**Stand:** Zuletzt geändert durch Art. 8 G v. 27.8.2017 I 3295
+**Stand:** Zuletzt geändert durch Art. 5 G v. 10.12.2025 I Nr. 320
 
 ---
 
@@ -30,11 +30,21 @@ Die Bestimmungen dieses Gesetzes gelten in den Verfahren auf Grund der Vorschrif
 
 6. Angelegenheiten, die mit der Aufhebung der früheren Vorschriften über Erbhöfe zusammenhängen,
 
+jedoch in den in den Nummern 5 und 6 bezeichneten Verfahren nur, soweit die beim Inkrafttreten dieses Gesetzes für diese geltenden oder die künftig erlassenen Vorschriften die Zuständigkeit von Gerichten mit ehrenamtlichen Richtern vorsehen.
+
 ### § 2
 
 (1) In den in § 1 bezeichneten Verfahren sind im ersten Rechtszug die Amtsgerichte als Landwirtschaftsgerichte zuständig. Die Zuständigkeit ist auch in bürgerlichen Rechtsstreitigkeiten des § 1 Nr. 1a ausschließlich. Im zweiten Rechtszug sind die Oberlandesgerichte, im dritten Rechtszug der Bundesgerichtshof zuständig.
 
 (2) Soweit dieses Gesetz nichts anderes bestimmt, ist
+
+das Amtsgericht in der Besetzung von einem Richter beim Amtsgericht als Vorsitzenden und zwei ehrenamtlichen Richtern,
+
+das Oberlandesgericht in der Besetzung von drei Mitgliedern des Oberlandesgerichts mit Einschluß des Vorsitzenden und zwei ehrenamtlichen Richtern,
+
+der Bundesgerichtshof in der Besetzung von drei Mitgliedern des Bundesgerichtshofes mit Einschluß des Vorsitzenden und zwei ehrenamtlichen Richtern
+
+tätig.
 
 > § 2 Abs. 2: IdF d. Art. 3 Nr. 4 Buchst. b u. Art. 3 Nr. 2 G v. 8.11.1985 I 2065 mWv 1.7.1986; mit dem GG nach Maßgabe der Entscheidungsformel vereinbar, BVerfGE v. 3.6.1980 I 1022
 
@@ -88,8 +98,7 @@ Die ehrenamtlichen Richter üben das Richteramt in vollem Umfang und mit gleiche
 
 Die Landesregierung kann durch Rechtsverordnung Geschäfte aus den Bezirken mehrerer Amtsgerichte einem Amtsgericht übertragen. Sie kann eine solche Bestimmung auch für die Oberlandesgerichte treffen. Die Landesregierung kann diese Ermächtigung auf die Landesjustizverwaltung übertragen.
 
-## Zweiter Abschnitt: Landwirtschaftssachen der freiwilligen
-Gerichtsbarkeit
+## Zweiter Abschnitt: Landwirtschaftssachen der freiwilligen Gerichtsbarkeit
 
 ### § 9
 
@@ -170,6 +179,8 @@ Enthält ein gerichtlicher Vergleich Bestimmungen über die Veräußerung, Belas
 7. Angelegenheiten von geringer Bedeutung, soweit es sich nicht um die Entscheidung in der Hauptsache handelt,
 
 8. die Kosten, wenn die Hauptsache erledigt ist,
+
+entscheiden.
 
 (2) Ein gerichtlicher Vergleich kann beim Amtsgericht vor dem Vorsitzenden, beim Oberlandesgericht und beim Bundesgerichtshof vor dem Vorsitzenden oder einem beauftragten Richter geschlossen werden; die Zuziehung ehrenamtlicher Richter ist nicht erforderlich.
 
@@ -278,6 +289,12 @@ Soweit Vorschriften, die nach diesem Gesetz in Kraft bleiben oder von diesem Ges
 8. § 31 Abs. 2, §§ 32 bis 47, 54 der Badischen Durchführungsverordnung zum Kontrollratsgesetz Nr. 45 vom 11. Dezember 1948 (Badisches Gesetz- und Verordnungsblatt S. 217);
 
 9. § 32 Abs. 2, §§ 33 bis 48, 55 der Grundstücksverkehrs- und -bewirtschaftungs-Verordnung des Landes Rheinland-Pfalz vom 11. Dezember 1948 (Gesetz- und Verordnungsblatt der Landesregierung Rheinland-Pfalz S. 447);
+
+10. (entfallen) 11. (entfallen)
+
+12. § 32 Abs. 2, §§ 33 bis 50, 57 des Ersten Ausführungsgesetzes des Landes Württemberg-Hohenzollern zum Kontrollratsgesetz Nr. 45 vom 2. Mai 1949 (Regierungsblatt für das Land Württemberg-Hohenzollern S. 143);
+
+13. bis 16. (entfallen)
 
 (3) Aufgehoben werden die bisher geltenden kostenrechtlichen Vorschriften, soweit sie für das Verfahren der Gerichte mit landwirtschaftlichen Beisitzern gelten, einschließlich der Vorschriften über Rechtsanwaltsgebühren. Die bisher geltenden Vorschriften über die Höhe des Geschäftswertes und der gerichtlichen Kosten gelten jedoch fort
 

@@ -2,11 +2,51 @@
 
 **Abkürzung:** LuftVZO
 **Ausfertigungsdatum:** 1964-06-19
-**Stand:** Neufassung durch Bek. v. 10.7.2008 I 1229;
+**Stand:** Neufassung durch Bek. v. 10.7.2008 I 1229;; zuletzt geändert durch Art. 28 V v. 11.12.2024 I Nr. 411
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |
+| --- | --- |
+| Zulassung des Luftfahrtgeräts und Eintragung der Luftfahrzeuge |  |
+| 1. Musterzulassung des Luftfahrtgeräts .... | §§ 1 bis 5 |
+| 2. Verkehrszulassung des Luftfahrtgeräts .. | §§ 6 bis 13 |
+| 3. Luftfahrzeugregister und Kennzeichen ... | §§ 14 bis 19a |
+| Zweiter Abschnitt |  |
+| (weggefallen) | §§ 20 bis 37 |
+| Dritter Abschnitt |  |
+| Flugplätze |  |
+| 1. Flughäfen .............................. | §§ 38 bis 48 |
+| 2. (weggefallen).......................... |  |
+| 3. Landeplätze ............................ | §§ 49 bis 53 |
+| 4. Segelfluggelände ....................... | §§ 54 bis 60 |
+| Vierter Abschnitt |  |
+| Verwendung und Betrieb von Luftfahrtgerät |  |
+| 1. Gewerbsmäßige Verwendung von Luftfahrzeugen ......................... | §§ 61 bis 65 |
+| 2. (weggefallen) .......................... | §§ 66 bis 68 |
+| 3. (weggefallen) .......................... | §§ 69 bis 72 |
+| 4. Luftfahrtveranstaltungen ............... | §§ 73 bis 75 |
+| 5. Mitführen gefährlicher Güter ........... | §§ 76 bis 78 |
+| 6. (weggefallen) .......................... | §§ 79 und 80 |
+| 7. (weggefallen) .......................... | §§ 81 und 82 |
+| 8. (weggefallen) .......................... | §§ 83 bis 89 |
+| 9. Ausflug oder Verbringung deutscher Luftfahrzeuge aus dem Hoheitsgebiet der Bundesrepublik Deutschland ............. | §§ 90 bis 93a |
+| 10. Einflug und Verbringung ausländischer Luftfahrzeuge in das Hoheitsgebiet der Bundesrepublik Deutschland ............. | §§ 94 bis 100a |
+| Fünfter Abschnitt |  |
+| Haftpflichtversicherung |  |
+| 1. Anwendungsbereich ........................ | § 101 |
+| 2. Haftpflichtversicherung für Drittschäden . | §§ 102 und 102a |
+| 3. Haftpflichtversicherung für Fluggastschäden .......................... | § 103 |
+| 4. Haftpflichtversicherung für Güterschäden . | § 104 |
+| 5. Gemeinsame Vorschriften .................. | §§ 105 bis 106a |
+| Sechster Abschnitt |  |
+| Kosten, Ordnungswidrigkeiten und Schlußvorschriften ........................ | §§ 107 bis 109 |
+| Anlage 1 |  |
+| Vorschriften über den Eintragungsschein und das Lufttüchtigkeitszeugnis sowie die Kennzeichnung von Luftfahrzeugen |  |
+| Anlage 2 |  |
+| Zu berücksichtigende Informationen gemäß § 48c |  |
 
 ## 1.: Musterzulassung des Luftfahrtgeräts
 
@@ -36,7 +76,11 @@
 
 10. Propeller,
 
-11. sonstiges Luftfahrtgerät, das als Ausrüstungs- oder Zubehörteil eines Luftfahrzeugs den folgenden Anforderungen unterliegt: a)den besonderen Anforderungen auf Grund der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG (ABl. L 79 vom 19.3.2008, S. 1) oderb)den Anforderungen der Betriebsordnung für Luftfahrtgerät. den besonderen Anforderungen auf Grund der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG (ABl. L 79 vom 19.3.2008, S. 1) oder den Anforderungen der Betriebsordnung für Luftfahrtgerät.
+11. sonstiges Luftfahrtgerät, das als Ausrüstungs- oder Zubehörteil eines Luftfahrzeugs den folgenden Anforderungen unterliegt:
+
+a) den besonderen Anforderungen auf Grund der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG (ABl. L 79 vom 19.3.2008, S. 1) oder
+
+b) den Anforderungen der Betriebsordnung für Luftfahrtgerät.
 
 (2) In die Musterzulassung eines Luftfahrtgeräts nach Absatz 1 Nr. 1 bis 7 kann die Musterzulassung eines Luftfahrtgeräts nach Absatz 1 Nr. 9 bis 11 einbezogen werden; diese gilt dann nur für die Verwendung des Geräts in den Luftfahrtgeräten, in deren Musterzulassung sie einbezogen war.
 
@@ -116,7 +160,13 @@ Die Verkehrszulassung wird von dem Luftfahrt-Bundesamt erteilt. Die Verkehrszula
 
 (1) Der Antrag auf Verkehrszulassung muss enthalten
 
-1. die Bezeichnung des Eigentümers, und zwara)bei natürlichen Personen den Namen und die Anschrift sowie andere, den Eigentümer deutlich kennzeichnende Merkmale, soweit dies zur Klarstellung erforderlich ist,b)bei juristischen Personen und Gesellschaften des Handelsrechts die Firma oder den Namen sowie den Sitz, bei einer offenen Handelsgesellschaft ferner die Namen aller Gesellschafter und bei einer Kommanditgesellschaft oder einer Kommanditgesellschaft auf Aktien die Namen aller persönlich haftenden Gesellschafter,c)bei mehreren Eigentümern die Anteile der Berechtigten in Bruchteilen oder das für die Gemeinschaft maßgebende Rechtsverhältnis, ferner einen von den Berechtigten bevollmächtigten Vertreter; bei natürlichen Personen den Namen und die Anschrift sowie andere, den Eigentümer deutlich kennzeichnende Merkmale, soweit dies zur Klarstellung erforderlich ist, bei juristischen Personen und Gesellschaften des Handelsrechts die Firma oder den Namen sowie den Sitz, bei einer offenen Handelsgesellschaft ferner die Namen aller Gesellschafter und bei einer Kommanditgesellschaft oder einer Kommanditgesellschaft auf Aktien die Namen aller persönlich haftenden Gesellschafter, bei mehreren Eigentümern die Anteile der Berechtigten in Bruchteilen oder das für die Gemeinschaft maßgebende Rechtsverhältnis, ferner einen von den Berechtigten bevollmächtigten Vertreter;
+1. die Bezeichnung des Eigentümers, und zwar
+
+a) bei natürlichen Personen den Namen und die Anschrift sowie andere, den Eigentümer deutlich kennzeichnende Merkmale, soweit dies zur Klarstellung erforderlich ist,
+
+b) bei juristischen Personen und Gesellschaften des Handelsrechts die Firma oder den Namen sowie den Sitz, bei einer offenen Handelsgesellschaft ferner die Namen aller Gesellschafter und bei einer Kommanditgesellschaft oder einer Kommanditgesellschaft auf Aktien die Namen aller persönlich haftenden Gesellschafter,
+
+c) bei mehreren Eigentümern die Anteile der Berechtigten in Bruchteilen oder das für die Gemeinschaft maßgebende Rechtsverhältnis, ferner einen von den Berechtigten bevollmächtigten Vertreter;
 
 2. die Benennung eines Zustellungsbevollmächtigten, soweit der Eigentümer seinen Wohn- oder Geschäftssitz nicht in der Bundesrepublik Deutschland hat;
 
@@ -266,9 +316,15 @@ Für Luftfahrtgerät, das ausgeführt werden soll, kann die zuständige Stelle e
 
 5. eine Beschreibung der geplanten Anlagen und Betriebseinrichtungen sowie der beabsichtigten Flug- und Flughafenbetriebsabwicklung, einschließlich eines Gutachtens zur Luftraumkapazität,
 
-6. a)einen Übersichtsplan im Maßstab 1:25 000 mit Höhenschichtlinien, aus dem ersichtlich sind die Grenzen des Flughafens, die Anfluggrundlinien, die Einzelheiten des Ausbauplans, der Bauschutzbereich gegebenenfalls mit einem Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, die Rollbahnen, die Vorfeldflächen, die Bebauungszone mit Bauhöhen und die Luftfahrthindernisse im Bauschutzbereich, bei Wasserflughäfen außerdem die Wassertiefen, die Stromrichtung und -geschwindigkeit, die Fahrrinnen und die Anker- und Anlegestellen für Wasserfahrzeuge,b)einen Lageplan des Gebietes bis mindestens zwei Kilometer von den Enden der Start- und Landeflächen und bis mindestens 1,5 Kilometer beiderseits der Anfluggrundlinien im Maßstab 1:5 000 oder 1:2 500 mit den unter Buchstabe a bezeichneten Eintragungen, einen Übersichtsplan im Maßstab 1:25 000 mit Höhenschichtlinien, aus dem ersichtlich sind die Grenzen des Flughafens, die Anfluggrundlinien, die Einzelheiten des Ausbauplans, der Bauschutzbereich gegebenenfalls mit einem Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, die Rollbahnen, die Vorfeldflächen, die Bebauungszone mit Bauhöhen und die Luftfahrthindernisse im Bauschutzbereich, bei Wasserflughäfen außerdem die Wassertiefen, die Stromrichtung und -geschwindigkeit, die Fahrrinnen und die Anker- und Anlegestellen für Wasserfahrzeuge, einen Lageplan des Gebietes bis mindestens zwei Kilometer von den Enden der Start- und Landeflächen und bis mindestens 1,5 Kilometer beiderseits der Anfluggrundlinien im Maßstab 1:5 000 oder 1:2 500 mit den unter Buchstabe a bezeichneten Eintragungen,
+6. a) einen Übersichtsplan im Maßstab 1:25 000 mit Höhenschichtlinien, aus dem ersichtlich sind die Grenzen des Flughafens, die Anfluggrundlinien, die Einzelheiten des Ausbauplans, der Bauschutzbereich gegebenenfalls mit einem Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, die Rollbahnen, die Vorfeldflächen, die Bebauungszone mit Bauhöhen und die Luftfahrthindernisse im Bauschutzbereich, bei Wasserflughäfen außerdem die Wassertiefen, die Stromrichtung und -geschwindigkeit, die Fahrrinnen und die Anker- und Anlegestellen für Wasserfahrzeuge,
 
-7. a)je einen Längsschnitt durch die Mittellinie der Start- und Landeflächen mit den Sicherheitsflächen und Anflugsektoren im Längenmaßstab 1:25 000 und im Höhenmaßstab 1:2 500; die höchsten Erhebungen in den genannten Flächen und Sektoren sowie die tiefsten Vertiefungen in den genannten Flächen zu beiden Seiten der Schnittlinie sind deutlich unterscheidbar auf die Längsschnitte zu projizieren,b)je einen Längsschnitt durch die unter Buchstabe a bezeichneten Mittellinien bis mindestens zwei Kilometer von den Enden der Start- und Landeflächen im Längenmaßstab 1:5 000 und im Höhenmaßstab 1:500 oder im Längenmaßstab 1:2 500 und im Höhenmaßstab 1:250 mit den unter Buchstabe a zweiter Halbsatz bezeichneten Eintragungen,c)Querschnitte durch die Start- und Landeflächen und die Sicherheitsflächen im Maßstab 1:2 500, je einen Längsschnitt durch die Mittellinie der Start- und Landeflächen mit den Sicherheitsflächen und Anflugsektoren im Längenmaßstab 1:25 000 und im Höhenmaßstab 1:2 500; die höchsten Erhebungen in den genannten Flächen und Sektoren sowie die tiefsten Vertiefungen in den genannten Flächen zu beiden Seiten der Schnittlinie sind deutlich unterscheidbar auf die Längsschnitte zu projizieren, je einen Längsschnitt durch die unter Buchstabe a bezeichneten Mittellinien bis mindestens zwei Kilometer von den Enden der Start- und Landeflächen im Längenmaßstab 1:5 000 und im Höhenmaßstab 1:500 oder im Längenmaßstab 1:2 500 und im Höhenmaßstab 1:250 mit den unter Buchstabe a zweiter Halbsatz bezeichneten Eintragungen, Querschnitte durch die Start- und Landeflächen und die Sicherheitsflächen im Maßstab 1:2 500,
+b) einen Lageplan des Gebietes bis mindestens zwei Kilometer von den Enden der Start- und Landeflächen und bis mindestens 1,5 Kilometer beiderseits der Anfluggrundlinien im Maßstab 1:5 000 oder 1:2 500 mit den unter Buchstabe a bezeichneten Eintragungen,
+
+7. a) je einen Längsschnitt durch die Mittellinie der Start- und Landeflächen mit den Sicherheitsflächen und Anflugsektoren im Längenmaßstab 1:25 000 und im Höhenmaßstab 1:2 500; die höchsten Erhebungen in den genannten Flächen und Sektoren sowie die tiefsten Vertiefungen in den genannten Flächen zu beiden Seiten der Schnittlinie sind deutlich unterscheidbar auf die Längsschnitte zu projizieren,
+
+b) je einen Längsschnitt durch die unter Buchstabe a bezeichneten Mittellinien bis mindestens zwei Kilometer von den Enden der Start- und Landeflächen im Längenmaßstab 1:5 000 und im Höhenmaßstab 1:500 oder im Längenmaßstab 1:2 500 und im Höhenmaßstab 1:250 mit den unter Buchstabe a zweiter Halbsatz bezeichneten Eintragungen,
+
+c) Querschnitte durch die Start- und Landeflächen und die Sicherheitsflächen im Maßstab 1:2 500,
 
 8. bei Flughäfen, die in mehreren Stufen ausgebaut werden, in den nach den Nummern 5 bis 7 beizubringenden Unterlagen eine besonders herausgehobene Darstellung der ersten Ausbaustufe,
 
@@ -376,6 +432,14 @@ Zur Erfüllung seiner Pflicht nach § 45 Abs. 1 Satz 1 hat das Flughafenunterneh
 
 (1) Das Flughafenunternehmen hat den Flughafen so einzufrieden, dass das Betreten durch Unbefugte verhindert wird.
 
+(2) Die Genehmigungsbehörde kann in besonderen Fällen das Flughafenunternehmen von der Verpflichtung nach Absatz 1 befreien und ihm auferlegen, Verbotsschilder aufzustellen. Die Schilder sollen entlang der Grenze der nicht allgemein zugänglichen Teile des Flughafens und in Abständen von 250 Metern und bei einmündenden Geh- oder Fahrwegen mindestens in einem Meter Höhe über dem Boden angebracht werden. Sie sollen 70 Zentimeter breit und 50 Zentimeter hoch sein und die Beschriftung
+
+"Flugplatz
+
+Betreten durch Unbefugte verboten"
+
+tragen.
+
 (3) Die Absätze 1 und 2 gelten bei Wasserflughäfen nur hinsichtlich der zugehörigen Landflächen.
 
 (4) Das Betreten der eingefriedeten oder durch Verbotsschilder gekennzeichneten Teile des Flughafens ist Unbefugten verboten.
@@ -438,9 +502,15 @@ Die Genehmigung eines Landeplatzes wird von der Luftfahrtbehörde des Landes ert
 
 1. die § 40 Abs. 1 Nr. 1 bis 5 und 11 entsprechenden Angaben und Nachweise;
 
-2. a)einen Übersichtsplan im Maßstab 1:25.000 mit Höhenschichtlinien, aus dem ersichtlich sind der Landeplatz mit seiner Umgrenzung und dem anschließenden Gebiet bis zu einer Entfernung von drei Kilometern, die Anfluggrundlinien, die Start- und Landeflächen, die Bebauungszone mit Bauhöhen, die Luftfahrthindernisse und - soweit vorgesehen - die Start- und Landebahnen, die Rollbahnen, der beschränkte Bauschutzbereich mit dem Bezugspunkt des Landeplatzes sowie ein Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, bei Wasserlandeplätzen außerdem die in § 40 Abs. 1 Nr. 6 Buchstabe a für Wasserflughäfen vorgeschriebenen zusätzlichen Angaben;b)einen Lageplan des Gebietes bis mindestens einen Kilometer von den Enden der Start- und Landeflächen und bis mindestens 0,5 Kilometer beiderseits der Anfluggrundlinien im Maßstab 1:5.000 oder 1:2.500 mit den unter Buchstabe a bezeichneten Eintragungen; einen Übersichtsplan im Maßstab 1:25.000 mit Höhenschichtlinien, aus dem ersichtlich sind der Landeplatz mit seiner Umgrenzung und dem anschließenden Gebiet bis zu einer Entfernung von drei Kilometern, die Anfluggrundlinien, die Start- und Landeflächen, die Bebauungszone mit Bauhöhen, die Luftfahrthindernisse und - soweit vorgesehen - die Start- und Landebahnen, die Rollbahnen, der beschränkte Bauschutzbereich mit dem Bezugspunkt des Landeplatzes sowie ein Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, bei Wasserlandeplätzen außerdem die in § 40 Abs. 1 Nr. 6 Buchstabe a für Wasserflughäfen vorgeschriebenen zusätzlichen Angaben; einen Lageplan des Gebietes bis mindestens einen Kilometer von den Enden der Start- und Landeflächen und bis mindestens 0,5 Kilometer beiderseits der Anfluggrundlinien im Maßstab 1:5.000 oder 1:2.500 mit den unter Buchstabe a bezeichneten Eintragungen;
+2. a) einen Übersichtsplan im Maßstab 1:25.000 mit Höhenschichtlinien, aus dem ersichtlich sind der Landeplatz mit seiner Umgrenzung und dem anschließenden Gebiet bis zu einer Entfernung von drei Kilometern, die Anfluggrundlinien, die Start- und Landeflächen, die Bebauungszone mit Bauhöhen, die Luftfahrthindernisse und - soweit vorgesehen - die Start- und Landebahnen, die Rollbahnen, der beschränkte Bauschutzbereich mit dem Bezugspunkt des Landeplatzes sowie ein Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, bei Wasserlandeplätzen außerdem die in § 40 Abs. 1 Nr. 6 Buchstabe a für Wasserflughäfen vorgeschriebenen zusätzlichen Angaben;
 
-3. a)je einen Längsschnitt durch jede Anfluggrundlinie bis mindestens drei Kilometer von den Enden der zugehörigen Start- und Landeflächen im Längenmaßstab 1:25.000 und im Höhenmaßstab 1:2.500 unter Kenntlichmachung der An- und Abflugflächen; die höchsten Erhebungen in einer Fläche mit der vorgenannten Länge der jeweiligen Anfluggrundlinie und mit einer Breite von je 150 Metern beiderseits dieser Linie sind deutlich unterscheidbar auf die Längsschnitte zu projizieren; das Gleiche gilt für die tiefsten Vertiefungen in einer Fläche mit einer Länge bis mindestens 250 Metern von den Enden der zugehörigen Start- und Landefläche und mit einer Breite von mindestens je 75 Metern beiderseits der Anfluggrundlinie;b)je einen Längsschnitt durch die unter Buchstabe a bezeichneten Anfluggrundlinien bis mindestens 1 Kilometer von den Enden der Start- und Landeflächen im Längenmaßstab 1:5.000 und im Höhenmaßstab 1:500 oder im Längenmaßstab 1:2.500 und im Höhenmaßstab 1:250 mit den unter Buchstabe a bezeichneten Eintragungen;c)Querschnitte durch die Start- und Landeflächen im Maßstab 1:2.500; je einen Längsschnitt durch jede Anfluggrundlinie bis mindestens drei Kilometer von den Enden der zugehörigen Start- und Landeflächen im Längenmaßstab 1:25.000 und im Höhenmaßstab 1:2.500 unter Kenntlichmachung der An- und Abflugflächen; die höchsten Erhebungen in einer Fläche mit der vorgenannten Länge der jeweiligen Anfluggrundlinie und mit einer Breite von je 150 Metern beiderseits dieser Linie sind deutlich unterscheidbar auf die Längsschnitte zu projizieren; das Gleiche gilt für die tiefsten Vertiefungen in einer Fläche mit einer Länge bis mindestens 250 Metern von den Enden der zugehörigen Start- und Landefläche und mit einer Breite von mindestens je 75 Metern beiderseits der Anfluggrundlinie; je einen Längsschnitt durch die unter Buchstabe a bezeichneten Anfluggrundlinien bis mindestens 1 Kilometer von den Enden der Start- und Landeflächen im Längenmaßstab 1:5.000 und im Höhenmaßstab 1:500 oder im Längenmaßstab 1:2.500 und im Höhenmaßstab 1:250 mit den unter Buchstabe a bezeichneten Eintragungen; Querschnitte durch die Start- und Landeflächen im Maßstab 1:2.500;
+b) einen Lageplan des Gebietes bis mindestens einen Kilometer von den Enden der Start- und Landeflächen und bis mindestens 0,5 Kilometer beiderseits der Anfluggrundlinien im Maßstab 1:5.000 oder 1:2.500 mit den unter Buchstabe a bezeichneten Eintragungen;
+
+3. a) je einen Längsschnitt durch jede Anfluggrundlinie bis mindestens drei Kilometer von den Enden der zugehörigen Start- und Landeflächen im Längenmaßstab 1:25.000 und im Höhenmaßstab 1:2.500 unter Kenntlichmachung der An- und Abflugflächen; die höchsten Erhebungen in einer Fläche mit der vorgenannten Länge der jeweiligen Anfluggrundlinie und mit einer Breite von je 150 Metern beiderseits dieser Linie sind deutlich unterscheidbar auf die Längsschnitte zu projizieren; das Gleiche gilt für die tiefsten Vertiefungen in einer Fläche mit einer Länge bis mindestens 250 Metern von den Enden der zugehörigen Start- und Landefläche und mit einer Breite von mindestens je 75 Metern beiderseits der Anfluggrundlinie;
+
+b) je einen Längsschnitt durch die unter Buchstabe a bezeichneten Anfluggrundlinien bis mindestens 1 Kilometer von den Enden der Start- und Landeflächen im Längenmaßstab 1:5.000 und im Höhenmaßstab 1:500 oder im Längenmaßstab 1:2.500 und im Höhenmaßstab 1:250 mit den unter Buchstabe a bezeichneten Eintragungen;
+
+c) Querschnitte durch die Start- und Landeflächen im Maßstab 1:2.500;
 
 4. das Gutachten eines Sachverständigen über die Eignung des Landeplatzes;
 
@@ -496,7 +566,9 @@ Die Genehmigung eines Segelfluggeländes wird von der Luftfahrtbehörde des Land
 
 2. den Nachweis der wirtschaftlichen Leistungsfähigkeit des Antragstellers, wenn das Segelfluggelände einen beschränkten Bauschutzbereich erhalten soll,
 
-3. a)einen Übersichtsplan im Maßstab 1:25.000 mit Höhenschichtlinien, aus dem ersichtlich sind das Segelfluggelände mit seiner Umgrenzung und dem anschließenden Gebiet bis zu einer Entfernung von einem Kilometer, die An- und Abflugrichtungen, die Luftfahrthindernisse und - soweit vorgesehen - der beschränkte Bauschutzbereich mit dem Bezugspunkt des Segelfluggeländes sowie einen Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes,b)einen Lageplan des Gebietes bis mindestens einen Kilometer von den Enden und bis mindestens 0,5 Kilometer von den Seiten der Start- und Landeflächen im Maßstab 1:5.000 oder 1:2.500, aus dem ersichtlich sind die unter Buchstabe a bezeichneten Eintragungen und die Start- und Landeflächen, die Aufstellplätze für Startwinden und die baulichen Anlagen mit Bauhöhen, einen Übersichtsplan im Maßstab 1:25.000 mit Höhenschichtlinien, aus dem ersichtlich sind das Segelfluggelände mit seiner Umgrenzung und dem anschließenden Gebiet bis zu einer Entfernung von einem Kilometer, die An- und Abflugrichtungen, die Luftfahrthindernisse und - soweit vorgesehen - der beschränkte Bauschutzbereich mit dem Bezugspunkt des Segelfluggeländes sowie einen Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes, einen Lageplan des Gebietes bis mindestens einen Kilometer von den Enden und bis mindestens 0,5 Kilometer von den Seiten der Start- und Landeflächen im Maßstab 1:5.000 oder 1:2.500, aus dem ersichtlich sind die unter Buchstabe a bezeichneten Eintragungen und die Start- und Landeflächen, die Aufstellplätze für Startwinden und die baulichen Anlagen mit Bauhöhen,
+3. a) einen Übersichtsplan im Maßstab 1:25.000 mit Höhenschichtlinien, aus dem ersichtlich sind das Segelfluggelände mit seiner Umgrenzung und dem anschließenden Gebiet bis zu einer Entfernung von einem Kilometer, die An- und Abflugrichtungen, die Luftfahrthindernisse und - soweit vorgesehen - der beschränkte Bauschutzbereich mit dem Bezugspunkt des Segelfluggeländes sowie einen Vorschlag für Höhenfestlegungen nach den §§ 13 und 15 des Luftverkehrsgesetzes,
+
+b) einen Lageplan des Gebietes bis mindestens einen Kilometer von den Enden und bis mindestens 0,5 Kilometer von den Seiten der Start- und Landeflächen im Maßstab 1:5.000 oder 1:2.500, aus dem ersichtlich sind die unter Buchstabe a bezeichneten Eintragungen und die Start- und Landeflächen, die Aufstellplätze für Startwinden und die baulichen Anlagen mit Bauhöhen,
 
 4. das Gutachten eines Sachverständigen über die Eignung des Segelfluggeländes.
 
@@ -540,6 +612,8 @@ Für die Genehmigung wesentlicher Erweiterungen oder Änderungen der Anlage oder
 
 2. für andere Luftfahrtunternehmen von dem Bundesministerium für Verkehr und digitale Infrastruktur oder einer anderen von ihm bestimmten Stelle.
 
+Die Genehmigung umfasst nicht die Durchführung von Bodenabfertigungsdiensten durch das Luftfahrtunternehmen.
+
 (2) Die Zulassung von Luftsicherheitsplänen wird von dem Bundesministerium für Verkehr und digitale Infrastruktur oder einer anderen von ihm bestimmten Stelle erteilt.
 
 (3) Das Verfahren für die Erteilung des Luftverkehrsbetreiberzeugnisses nach der Verordnung (EG) Nr. 1008/2008 des Europäischen Parlaments und des Rates vom 24. September 2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft (ABl. L 293 vom 31.10.2008, S. 3) richtet sich
@@ -571,6 +645,8 @@ Der Antrag auf Erteilung einer Betriebsgenehmigung für die gewerbliche Beförde
 9. den Nachweis, dass ausreichende personelle, technische und organisatorische Voraussetzungen vorhanden sind, um die Lufttüchtigkeit der verwendeten Luftfahrzeuge jederzeit aufrechtzuerhalten und einen sicheren Betrieb durchzuführen,
 
 10. den Nachweis, dass die Ausrüstung der Luftfahrzeuge für die beabsichtigte Verwendung den Vorschriften für den Betrieb des Luftfahrzeugs entspricht und die Führer der Luftfahrzeuge die erforderlichen Erlaubnisse und Berechtigungen besitzen.
+
+Weitere Nachweise, die nach der Verordnung (EG) Nr. 1008/2008 zu erbringen sind, bleiben unberührt.
 
 ### § 62a — Flugliniengenehmigung für Luftfahrtunternehmen mit Hauptsitz im Geltungsbereich des Luftverkehrsrechts der Europäischen Gemeinschaft
 
@@ -655,6 +731,8 @@ Die Genehmigung von Luftfahrtveranstaltungen wird
 2. für Luftfahrtveranstaltungen, die über ein Land hinausgehen, von der im Einvernehmen mit den beteiligten Ländern vom Bundesministerium für Verkehr und digitale Infrastruktur beauftragten Landesluftfahrtbehörde,
 
 3. in allen übrigen Fällen vom Luftfahrt-Bundesamt
+
+erteilt.
 
 ### § 74 — Antrag auf Erteilung der Genehmigung
 
@@ -786,6 +864,8 @@ Die Erlaubnis zum Einflug nach § 2 Abs. 7 des Luftverkehrsgesetzes wird, unbesc
 
 6. bei Charterung den Namen, die Anschrift und den Geschäftszweig des Charterers.
 
+Die Erlaubnisbehörde kann weitere Angaben verlangen. Das Bundesministerium für Verkehr und digitale Infrastruktur oder eine von ihm bestimmte Stelle gibt die Einzelheiten des Antragsverfahrens für die Erlaubniserteilung in Form allgemeiner Verwaltungsvorschriften bekannt.
+
 (2) Der Antrag muss für Einflüge im nichtplanmäßigen Verkehr mit Landungen zu gewerblichen Zwecken (Gelegenheitsverkehr), sofern nicht der Fall des Absatzes 3 vorliegt, spätestens zwei volle Werktage vor Beginn des beabsichtigten Fluges, bei einer Reihe von mehr als vier Flügen spätestens vier Wochen vor Beginn der beabsichtigten Flüge bei der Erlaubnisbehörde eingegangen sein. Bei der Berechnung der Frist gilt der Sonnabend nicht als Werktag.
 
 (3) Dient ein Einflug im Gelegenheitsverkehr dazu, in der Bundesrepublik Deutschland Fluggäste neu aufzunehmen, so ist dem Antrag ferner eine Bescheinigung darüber, dass der Haftpflichtversicherungsschutz nach § 99 Abs. 5 besteht, beizufügen. Neuaufnahme von Fluggästen liegt dann nicht vor, wenn die Fluggäste vorher auf Grund des gleichen Vertragsverhältnisses mit einem demselben Unternehmen gehörenden oder für dieses Unternehmen fliegenden Luftfahrzeug in den Geltungsbereich dieser Verordnung gebracht wurden.
@@ -849,6 +929,8 @@ Für die Haftpflichtversicherung zur Deckung der Haftung auf Schadensersatz wege
 2. die Verordnung (EG) Nr. 2027/97 des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen (ABl. EG Nr. L 285 S. 1), geändert durch die Verordnung (EG) Nr. 889/2002 des Europäischen Parlaments und des Rates vom 13. Mai 2002 (ABl. EG Nr. L 140 S. 2), in der jeweils geltenden Fassung und
 
 3. die Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates vom 21. April 2004 über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber (ABl. EU Nr. L 138 S. 1) in der jeweils geltenden Fassung
+
+nicht anwendbar sind oder keine Regelungen enthalten.
 
 ## 2.: Haftpflichtversicherung für Drittschäden
 
@@ -924,19 +1006,43 @@ Kosten (Gebühren und Auslagen) für Amtshandlungen der zuständigen Stelle werd
 
 (1) Ordnungswidrig im Sinne des § 58 Abs. 1 Nr. 10 des Luftverkehrsgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Halter von Luftfahrtgeräta)entgegen § 11 Abs. 1 Mängel oder Standortveränderungen nicht unverzüglich anzeigt,b)einer Auflage nach § 9 Abs. 2 Satz 1 oder § 12 Abs. 2 Satz 2 zuwiderhandelt; entgegen § 11 Abs. 1 Mängel oder Standortveränderungen nicht unverzüglich anzeigt, einer Auflage nach § 9 Abs. 2 Satz 1 oder § 12 Abs. 2 Satz 2 zuwiderhandelt;
+1. als Halter von Luftfahrtgerät
 
-2. als Eigentümer eines Luftfahrzeugs entgegena)(weggefallen)b)§ 19 Abs. 1 das Kennzeichen oder das Staatszugehörigkeitszeichen nicht nach Maßgabe der Anlage 1 am Luftfahrzeug führt; (weggefallen) § 19 Abs. 1 das Kennzeichen oder das Staatszugehörigkeitszeichen nicht nach Maßgabe der Anlage 1 am Luftfahrzeug führt;
+a) entgegen § 11 Abs. 1 Mängel oder Standortveränderungen nicht unverzüglich anzeigt,
+
+b) einer Auflage nach § 9 Abs. 2 Satz 1 oder § 12 Abs. 2 Satz 2 zuwiderhandelt;
+
+2. als Eigentümer eines Luftfahrzeugs entgegen
+
+a) (weggefallen)
+
+b) § 19 Abs. 1 das Kennzeichen oder das Staatszugehörigkeitszeichen nicht nach Maßgabe der Anlage 1 am Luftfahrzeug führt;
 
 3. entgegen § 19 Absatz 3 eine dort genannte Beschriftung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig anbringt,
 
 4. (weggefallen)
 
-5. als Führer eines Luftfahrzeuges entgegena)§ 9 Abs. 1 Satz 2 das Lufttüchtigkeitszeugnis,b)§ 12 Abs. 3 die Bescheinigung über die vorläufige Verkehrszulassung,c)§ 14 Abs. 1 Satz 4 den Eintragungsschein,d)(weggefallen)e)§ 106 Abs. 2 oder 3 Satz 1 die Bestätigung über die Haftpflichtversicherung § 9 Abs. 1 Satz 2 das Lufttüchtigkeitszeugnis, § 12 Abs. 3 die Bescheinigung über die vorläufige Verkehrszulassung, § 14 Abs. 1 Satz 4 den Eintragungsschein, (weggefallen) § 106 Abs. 2 oder 3 Satz 1 die Bestätigung über die Haftpflichtversicherung beim Betrieb des Luftfahrzeugs oder bei der Luftbeförderung nicht mitführt;
+5. als Führer eines Luftfahrzeuges entgegen
+
+a) § 9 Abs. 1 Satz 2 das Lufttüchtigkeitszeugnis,
+
+b) § 12 Abs. 3 die Bescheinigung über die vorläufige Verkehrszulassung,
+
+c) § 14 Abs. 1 Satz 4 den Eintragungsschein,
+
+d) (weggefallen)
+
+e) § 106 Abs. 2 oder 3 Satz 1 die Bestätigung über die Haftpflichtversicherung
+
+beim Betrieb des Luftfahrzeugs oder bei der Luftbeförderung nicht mitführt;
 
 6. (weggefallen)
 
-7. als Halter eines Flugplatzes entgegena)§ 45 Abs. 1 Satz 1, § 53 oder § 58 den Flughafen, den Landeplatz oder das Segelfluggelände nicht in betriebssicherem Zustand erhält oder den Flughafen oder Landeplatz nicht ordnungsgemäß betreibt,b)§ 41 Abs. 1 und § 46 Abs. 5, § 53 oder § 58 Erweiterungen oder Änderungen der Genehmigungsbehörde nicht rechtzeitig anzeigt oder Luftfahrthindernisse nicht kenntlich macht; § 45 Abs. 1 Satz 1, § 53 oder § 58 den Flughafen, den Landeplatz oder das Segelfluggelände nicht in betriebssicherem Zustand erhält oder den Flughafen oder Landeplatz nicht ordnungsgemäß betreibt, § 41 Abs. 1 und § 46 Abs. 5, § 53 oder § 58 Erweiterungen oder Änderungen der Genehmigungsbehörde nicht rechtzeitig anzeigt oder Luftfahrthindernisse nicht kenntlich macht;
+7. als Halter eines Flugplatzes entgegen
+
+a) § 45 Abs. 1 Satz 1, § 53 oder § 58 den Flughafen, den Landeplatz oder das Segelfluggelände nicht in betriebssicherem Zustand erhält oder den Flughafen oder Landeplatz nicht ordnungsgemäß betreibt,
+
+b) § 41 Abs. 1 und § 46 Abs. 5, § 53 oder § 58 Erweiterungen oder Änderungen der Genehmigungsbehörde nicht rechtzeitig anzeigt oder Luftfahrthindernisse nicht kenntlich macht;
 
 8. entgegen § 46 Abs. 4, § 53 Abs. 2 Satz 2 oder § 59 Satz 2 unbefugt Flugplätze betritt;
 
@@ -948,7 +1054,17 @@ Kosten (Gebühren und Auslagen) für Amtshandlungen der zuständigen Stelle werd
 
 12. (weggefallen)
 
-13. als Führer eines ausländischen Luftfahrzeugs im Geltungsbereich dieser Verordnung entgegena)§ 96b nicht oder nicht rechtzeitig ausfliegt oder das Luftfahrzeug auf sonstige Weise aus dem Hoheitsgebiet der Bundesrepublik Deutschland verbringt,b)§ 99 Abs. 1 Satz 1 ein Luftfahrzeug führt, das keine deutlich und gut sichtbaren Kennzeichen trägt,c)§ 99 Abs. 1 Satz 2 nicht die erforderlichen Urkunden mit sich führt,d)§ 99 Abs. 4 Satz 3, auch in Verbindung mit § 99 Abs. 5 Satz 4, ein Luftfahrzeug weiter betreibt,e)§ 100 Abs. 1 nicht unverzüglich auf dem nächstgelegenen Flugplatz landet; § 96b nicht oder nicht rechtzeitig ausfliegt oder das Luftfahrzeug auf sonstige Weise aus dem Hoheitsgebiet der Bundesrepublik Deutschland verbringt, § 99 Abs. 1 Satz 1 ein Luftfahrzeug führt, das keine deutlich und gut sichtbaren Kennzeichen trägt, § 99 Abs. 1 Satz 2 nicht die erforderlichen Urkunden mit sich führt, § 99 Abs. 4 Satz 3, auch in Verbindung mit § 99 Abs. 5 Satz 4, ein Luftfahrzeug weiter betreibt, § 100 Abs. 1 nicht unverzüglich auf dem nächstgelegenen Flugplatz landet;
+13. als Führer eines ausländischen Luftfahrzeugs im Geltungsbereich dieser Verordnung entgegen
+
+a) § 96b nicht oder nicht rechtzeitig ausfliegt oder das Luftfahrzeug auf sonstige Weise aus dem Hoheitsgebiet der Bundesrepublik Deutschland verbringt,
+
+b) § 99 Abs. 1 Satz 1 ein Luftfahrzeug führt, das keine deutlich und gut sichtbaren Kennzeichen trägt,
+
+c) § 99 Abs. 1 Satz 2 nicht die erforderlichen Urkunden mit sich führt,
+
+d) § 99 Abs. 4 Satz 3, auch in Verbindung mit § 99 Abs. 5 Satz 4, ein Luftfahrzeug weiter betreibt,
+
+e) § 100 Abs. 1 nicht unverzüglich auf dem nächstgelegenen Flugplatz landet;
 
 14. als Versicherer oder Versicherungspflichtiger entgegen § 102a eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet oder
 
@@ -1024,57 +1140,176 @@ Kosten (Gebühren und Auslagen) für Amtshandlungen der zuständigen Stelle werd
 
 (weggefallen)
 
-### Anlage 1 — (zu § 14 Abs. 1 und § 19 Abs. 1)
+### Anlage 1 — (zu § 14 Abs. 1 und § 19 Abs. 1) Vorschriften über den Eintragungsschein und das Lufttüchtigkeitszeugnis sowie die Kennzeichnung von Luftfahrzeugen
+
+(Fundstelle: BGBl. I 2008, 1264 - 1265)
+
+I. Eintragungsschein und Lufttüchtigkeitszeugnis
+
+Eintragungsschein und Lufttüchtigkeitszeugnis sind nach den dieser Anlage beigefügten Mustern zu erteilen: für Flugzeuge, Drehflügler, Luftschiffe, Motorsegler, Segelflugzeuge, unbemannte Luftfahrtsysteme nach § 1 Absatz 1 Nummer 8a und bemannte Ballone nach den Mustern 1 und 2, für Luftsportgeräte nach den Mustern 3 und 4.
+
+II. Staatszugehörigkeits- und Eintragungszeichen
 
 1. Deutsche Flugzeuge, Drehflügler, Luftschiffe, Motorsegler, unbemannte Luftfahrtsysteme nach § 1 Absatz 1 Nummer 8a und bemannte Ballone führen als Staatszugehörigkeitszeichen die Bundesflagge und den Buchstaben D sowie als besondere Kennzeichnung (Eintragungszeichen) vier weitere Buchstaben.
 
 2. Folgende Buchstaben werden als erste Buchstaben des Eintragungszeichens verwendet:
 
-1. (1) Flugzeuge, Luftschiffe, Motorsegler und Segelflugzeuge führen die Bundesflagge im Farbanstrich auf beiden Seiten des Leitwerks möglichst in der oberen Hälfte, Drehflügler auf beiden Seiten des Rumpfes in Flugrichtung hinter dem Buchstaben D und dem Eintragungszeichen (Muster 6, 6a, 7, 7a und 10). (2) Die Bundesflagge ist in Rechteckform und auf beiden Seiten in gleicher Größe anzubringen. Das Verhältnis der Gesamthöhe zur Gesamtlänge der drei gleich breiten Farbstreifen soll etwa 3:5, die Gesamthöhe mindestens 15 Zentimeter betragen.
+| Flugzeuge |  |  |
+| --- | --- | --- |
+|  | über 20 000 Kilogramm höchstzulässige Startmasse | A, |
+|  | von 14 000 bis 20 000 Kilogramm | B, |
+|  | von 5 700 bis 14 000 Kilogramm | C, |
+|  | einmotorig bis 2 000 Kilogramm | E, |
+|  | einmotorig von 2 000 bis 5 700 Kilogramm | F, |
+|  | mehrmotorig bis 2 000 Kilogramm | G, |
+|  | mehrmotorig von 2 000 bis 5 700 Kilogramm | I, |
+| Drehflügler | H, |  |
+| Luftschiffe | L, |  |
+| Motorsegler | K, |  |
+| Luftsportgeräte, |  |  |
+|  | motorgetrieben | M, |
+|  | nichtmotorgetrieben | N, |
+|  | unbemannte Luftfahrtsysteme nach § 1 Absatz 1 Nummer 8a | U, |
+| bemannte Ballone | O. |  |
+
+3. (1) Flugzeuge, Drehflügler und Motorsegler führen den Buchstaben D und das Eintragungszeichen an beiden Seiten des Rumpfes (Muster 6 und 7) oder an beiden Seiten des Seitenleitwerks (Muster 6a und 7a). Flugzeuge bis 5 700 Kilogramm höchstzulässiger Startmasse und Motorsegler führen den Buchstaben D und das Eintragungszeichen außerdem auf der unteren Seite des linken Flügels (Muster 8).
+
+(2) Luftschiffe führen den Buchstaben D und das Eintragungszeichen beiderseits auf der Hülle derart, dass die Zeichen von der Seite und vom Boden aus sichtbar sind, oder an beiden Seiten des Seitenleitwerks und auf der linken Unterseite des Höhenleitwerks (Muster 9 und 10).
+
+(3) Luftsportgeräte führen den Buchstaben D und die Kennzeichnung auf der unteren Seite der linken Tragfläche oder im Fall von Ultraleichthubschraubern an beiden Seiten des Rumpfes und - soweit vorhanden - an beiden Seiten des Seitenleitwerks (Muster 11a, 11b, 12 und 13).
+
+4. (1) Der Buchstabe D und das Eintragungszeichen sind entweder in dunkler Blockschrift auf hellem Grunde oder in heller Blockschrift auf dunklem Grunde unverwischbar auszuführen und in deutlich sichtbarem Zustand zu erhalten. Bei der Anbringung des Buchstabens D und des Eintragungszeichens an den Seitenflächen des Rumpfes oder des Seitenleitwerks ist eine Schrägstellung der Schriftzeichen bis zu höchstens 15 Grad zulässig.
+
+(2) Die Zeichen sollen ein Schriftfeld in Rechteckform einnehmen und möglichst in der Weise angebracht werden, dass sie durch Bauteile nicht verdeckt werden. Der Buchstabe D ist durch einen waagerechten Strich in der Länge einer Buchstabenbreite vom Eintragungszeichen zu trennen. Das Schriftbild soll nicht mit den Außenkanten eines Bauteils zusammenfallen. Die auf den Flügeln angebrachten Zeichen sollen bei gleichbleibender Schrifthöhe von der Vorder- und Hinterkante möglichst gleich weit entfernt sein. Die Oberkante der Buchstaben muss nach der Vorderkante der Flügel gerichtet sein. Auf dem Leitwerk soll längs jeder senkrechten Kante mindestens ein Streifen von fünf Zentimetern freibleiben.
+
+(3) Die Höhe der Schriftzeichen muss mindestens betragen:
+
+| am Rumpf von Flugzeugen, Motorseglern, Drehflüglern und Ultraleichtflugzeugen (soweit vorhanden) sowie am Leitwerk von Luftschiffen und Ultraleichtflugzeugen (soweit vorhanden) | 30 Zentimeter, |
+| --- | --- |
+| an den Tragflächen von Flugzeugen, Motorseglern und Luftsportgeräten sowie an der Hülle von Luftschiffen und bemannten Ballonen | 50 Zentimeter. |
+
+Die Breite der Schriftzeichen mit Ausnahme des Buchstabens I und der Zahl 1 soll zwei Drittel der Schrifthöhe, der Abstand der Schriftzeichen voneinander ein Viertel der Breite eines Schriftzeichens betragen. Die Stärke der einzelnen Schriftlinien soll einem Sechstel der Schrifthöhe entsprechen.
+
+5. Segelflugzeuge führen den Buchstaben D und eine Kennzahl entsprechend Nummer 3 Abs. 1 und Nummer 4.
+
+6. Bemannte Ballone führen den Buchstaben D und das Eintragungszeichen entsprechend Nummer 3 Abs. 2 erster Halbsatz sowie auf der Kappe.
+
+III. Bundesflagge
+
+1. (1) Flugzeuge, Luftschiffe, Motorsegler und Segelflugzeuge führen die Bundesflagge im Farbanstrich auf beiden Seiten des Leitwerks möglichst in der oberen Hälfte, Drehflügler auf beiden Seiten des Rumpfes in Flugrichtung hinter dem Buchstaben D und dem Eintragungszeichen (Muster 6, 6a, 7, 7a und 10).
+
+(2) Die Bundesflagge ist in Rechteckform und auf beiden Seiten in gleicher Größe anzubringen. Das Verhältnis der Gesamthöhe zur Gesamtlänge der drei gleich breiten Farbstreifen soll etwa 3:5, die Gesamthöhe mindestens 15 Zentimeter betragen.
 
 2. Bemannte Ballone setzen die Bundesflagge oder führen sie gemäß Nummer 1 Abs. 2 in gegenüberliegender Anordnung außen auf der Hülle; die Gesamthöhe muss hierbei jedoch mindestens 30 Zentimeter betragen.
+
+IV. Gemeinsame Vorschriften
 
 1. Für Luftfahrzeuge, bei denen die Anbringung der Staatszugehörigkeits- und Eintragungszeichen an der vorgeschriebenen Stelle oder in der vorgeschriebenen Form infolge ihrer Bauart oder aus sonstigen Gründen nicht möglich oder nicht zweckmäßig ist, kann die zuständige Stelle Abweichungen von Abschnitt II Nr. 3 bis 6 und Abschnitt III Nr. 1 zulassen.
 
 2. Ein Erkennungsschild, auf dem der Buchstabe D und das Eintragungszeichen sowie Muster und Werknummer des Luftfahrzeugs angegeben sind, muss an zugänglicher Stelle in der Nähe des Haupteinstiegs fest mit dem Luftfahrzeug verbunden sein. Das Schild und seine Beschriftung müssen dauerhaft und feuerfest sein.
 
-3. (1) Für die Reklamebeschriftung an Luftfahrzeugen stehen die Flächen zur Verfügung, die für die Kennzeichnung nicht benötigt werden. Abweichungen hiervon kann die zuständige Stelle genehmigen. Die Erkennbarkeit der Kennzeichen darf durch die Reklame nicht beeinträchtigt werden. (2) (weggefallen)
+3. (1) Für die Reklamebeschriftung an Luftfahrzeugen stehen die Flächen zur Verfügung, die für die Kennzeichnung nicht benötigt werden. Abweichungen hiervon kann die zuständige Stelle genehmigen. Die Erkennbarkeit der Kennzeichen darf durch die Reklame nicht beeinträchtigt werden.
+
+(2) (weggefallen)
 
 ### Muster 1
 
+(Fundstelle: BGBl. I 2008, 1266)
+
 ### Muster 2
+
+(Fundstelle: BGBl. I 2008, 1267)
 
 ### Muster 3 — (§ 9 Abs. 1 LuftVZO)
 
+(Fundstelle: BGBl. I 2008, 1268)
+
 ### Muster 4 — (§ 14 Abs. 2 LuftVZO)
 
-### Muster 5
+(Fundstelle: BGBl. I 2008, 1268)
 
-(weggefallen)
+### Muster 5 — (weggefallen)
 
 ### Muster 6
 
+(Fundstelle: BGBl. I 2008, 1269)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
 ### Muster 6a
+
+(Fundstelle: BGBl. I 2008, 1269)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
 
 ### Muster 7
 
+(Fundstelle: BGBl. I 2008, 1270)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
 ### Muster 7a
+
+(Fundstelle: BGBl. I 2008, 1270)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
 
 ### Muster 8
 
+(Fundstelle: BGBl. I 2008, 1271)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
 ### Muster 9
+
+(Fundstelle: BGBl. I 2008, 1271)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
 
 ### Muster 10
 
+(Fundstelle: BGBl. I 2008, 1272)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
 ### Muster 11a
+
+(Fundstelle: BGBl. I 2008, 1273)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
 
 ### Muster 11b
 
+(Fundstelle: BGBl. I 2008, 1273)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
 ### Muster 12
+
+(Fundstelle: BGBl. I 2008, 1274)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
 
 ### Muster 13
 
-### Anlage 2 — (zu § 48c)
+(Fundstelle: BGBl. I 2008, 1274)
+
+|  | [Abbildung: siehe amtliche Fassung] |  |
+| --- | --- | --- |
+
+### Anlage 2 — (zu § 48c) Zu berücksichtigende Informationen gemäß § 48c Abs. 1
+
+(Fundstelle: BGBl. I 2008, 1280)
 
 1. Aktueller Stand
 

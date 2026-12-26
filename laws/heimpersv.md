@@ -12,6 +12,21 @@ Auf Grund des § 3 des Heimgesetzes in der Fassung der Bekanntmachung vom 23. Ap
 
 ### Inhaltsübersicht
 
+| Mindestanforderungen | § 1 |
+| --- | --- |
+| Eignung des Heimleiters | § 2 |
+| Persönliche Ausschlußgründe | § 3 |
+| Eignung der Beschäftigten | § 4 |
+| Beschäftigte für betreuende Tätigkeiten | § 5 |
+| Fachkräfte | § 6 |
+| Heime für behinderte Volljährige | § 7 |
+| Fort- und Weiterbildung | § 8 |
+| Ordnungswidrigkeiten | § 9 |
+| Übergangsregelungen | § 10 |
+| Befreiungen | § 11 |
+| Streichung von Vorschriften | § 12 |
+| Inkrafttreten | § 13 |
+
 ### § 1 — Mindestanforderungen
 
 Der Träger eines Heims im Sinne des § 1 Abs. 1 des Heimgesetzes darf nur Personen beschäftigen, die die Mindestanforderungen der §§ 2 bis 7 erfüllen, soweit nicht in den §§ 10 und 11 etwas anderes bestimmt ist.
@@ -32,7 +47,13 @@ Der Träger eines Heims im Sinne des § 1 Abs. 1 des Heimgesetzes darf nur Perso
 
 (1) In der Person des Heimleiters dürfen keine Tatsachen vorliegen, die die Annahme rechtfertigen, daß er für die Leitung eines Heims ungeeignet ist. Ungeeignet ist insbesondere,
 
-1. wera)wegen eines Verbrechens oder wegen einer Straftat gegen das Leben, die sexuelle Selbstbestimmung oder die persönliche Freiheit, wegen vorsätzlicher Körperverletzung, wegen Erpressung, Urkundenfälschung, Untreue, Diebstahls, Unterschlagung, Betrugs oder Hehlerei oder wegen einer gemeingefährlichen Straftat oder einer Konkursstraftat zu einer Freiheitsstrafe oder Ersatzfreiheitsstrafe von mindestens drei Monaten, sofern die Tilgung im Zentralregister noch nicht erledigt ist, b)in den letzten fünf Jahren, längstens jedoch bis zum Eintritt der Tilgungsreife der Eintragung der Verurteilung im Zentralregister, wegen einer Straftat nach den §§ 29 bis 30b des Betäubungsmittelgesetzes oder wegen einer sonstigen Straftat, die befürchten läßt, daß er die Vorschriften des Heimgesetzes oder eine auf Grund dieses Gesetzes erlassene Rechtsverordnung nicht beachten wird, wegen eines Verbrechens oder wegen einer Straftat gegen das Leben, die sexuelle Selbstbestimmung oder die persönliche Freiheit, wegen vorsätzlicher Körperverletzung, wegen Erpressung, Urkundenfälschung, Untreue, Diebstahls, Unterschlagung, Betrugs oder Hehlerei oder wegen einer gemeingefährlichen Straftat oder einer Konkursstraftat zu einer Freiheitsstrafe oder Ersatzfreiheitsstrafe von mindestens drei Monaten, sofern die Tilgung im Zentralregister noch nicht erledigt ist, in den letzten fünf Jahren, längstens jedoch bis zum Eintritt der Tilgungsreife der Eintragung der Verurteilung im Zentralregister, wegen einer Straftat nach den §§ 29 bis 30b des Betäubungsmittelgesetzes oder wegen einer sonstigen Straftat, die befürchten läßt, daß er die Vorschriften des Heimgesetzes oder eine auf Grund dieses Gesetzes erlassene Rechtsverordnung nicht beachten wird, rechtskräftig verurteilt worden ist,
+1. wer
+
+a) wegen eines Verbrechens oder wegen einer Straftat gegen das Leben, die sexuelle Selbstbestimmung oder die persönliche Freiheit, wegen vorsätzlicher Körperverletzung, wegen Erpressung, Urkundenfälschung, Untreue, Diebstahls, Unterschlagung, Betrugs oder Hehlerei oder wegen einer gemeingefährlichen Straftat oder einer Konkursstraftat zu einer Freiheitsstrafe oder Ersatzfreiheitsstrafe von mindestens drei Monaten, sofern die Tilgung im Zentralregister noch nicht erledigt ist,
+
+b) in den letzten fünf Jahren, längstens jedoch bis zum Eintritt der Tilgungsreife der Eintragung der Verurteilung im Zentralregister, wegen einer Straftat nach den §§ 29 bis 30b des Betäubungsmittelgesetzes oder wegen einer sonstigen Straftat, die befürchten läßt, daß er die Vorschriften des Heimgesetzes oder eine auf Grund dieses Gesetzes erlassene Rechtsverordnung nicht beachten wird,
+
+rechtskräftig verurteilt worden ist,
 
 2. derjenige, gegen den wegen einer Ordnungswidrigkeit nach § 17 des Heimgesetzes mehr als zweimal eine Geldbuße rechtskräftig festgesetzt worden ist, soweit nicht fünf Jahre seit Rechtskraft des letzten Bußgeldbescheids vergangen sind.
 
@@ -97,6 +118,10 @@ Ordnungswidrig im Sinne des § 17 Abs. 2 Nr. 1 des Heimgesetzes handelt, wer vor
 1. entgegen § 1 in Verbindung mit § 2 Abs. 2 Nr. 1 oder § 3 Abs. 1 Satz 2 Nr. 1 Buchstabe a und b oder
 
 2. entgegen § 1 in Verbindung mit § 4 Abs. 2 Satz 1 oder § 4 Abs. 2 Satz 2 in Verbindung mit § 3 Abs. 1 Satz 2 Nr. 1 Buchstabe a und b
+
+Personen beschäftigt oder
+
+3. entgegen § 1 in Verbindung mit § 5 Abs. 1 Satz 1 betreuende Tätigkeiten nicht durch Fachkräfte oder unter angemessener Beteiligung von Fachkräften wahrnehmen läßt, die die Mindestanforderungen nach § 6 erfüllen.
 
 ### § 10 — Übergangsregelungen
 

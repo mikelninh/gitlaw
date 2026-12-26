@@ -3,6 +3,7 @@
 **Abkürzung:** SchaumwZwStG 2009
 **Ausfertigungsdatum:** 2009-07-15
 **Stand:** Zuletzt geändert durch Art. 3 G v. 24.10.2022 I 1838
+**Hinweis:** Mittelbare Änderung durch Art. 15 G v. 24.10.2022 I 1838 ist berücksichtigt
 
 ---
 
@@ -56,7 +57,21 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. Verfahren der Steueraussetzung: steuerliches Verfahren, das auf die Herstellung, die Bearbeitung, die Verarbeitung, die Lagerung in Steuerlagern sowie die Beförderung von Schaumwein unter Aussetzung der Schaumweinsteuer anzuwenden ist;
 
-3. steuerrechtlich freier Verkehr: Verkehr, der Schaumwein erfasst, der a)sich in keinem der folgenden Verfahren befindet: aa)in dem Verfahren der Steueraussetzung nach Nummer 2,bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex undb)nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegt; sich in keinem der folgenden Verfahren befindet: aa)in dem Verfahren der Steueraussetzung nach Nummer 2,bb)in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,cc)in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,dd)in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,ee)in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und in dem Verfahren der Steueraussetzung nach Nummer 2, in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex, in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex, in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex, in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegt;
+3. steuerrechtlich freier Verkehr: Verkehr, der Schaumwein erfasst, der
+
+a) sich in keinem der folgenden Verfahren befindet:
+
+aa) in dem Verfahren der Steueraussetzung nach Nummer 2,
+
+bb) in dem externen Versandverfahren nach Artikel 226 des Unionszollkodex,
+
+cc) in dem Verfahren der Lagerung nach Titel VII Kapitel 3 des Unionszollkodex,
+
+dd) in dem Verfahren der vorübergehenden Verwendung nach Artikel 250 des Unionszollkodex,
+
+ee) in dem Verfahren der aktiven Veredelung nach Artikel 256 des Unionszollkodex und
+
+b) nicht der zollamtlichen Überwachung nach Artikel 134 des Unionszollkodex oder dem Verfahren der Truppenverwendung nach dem Truppenzollgesetz vom 19. Mai 2009 (BGBl. I S. 1090), das durch Artikel 8 des Gesetzes vom 15. Juli 2009 (BGBl. I S. 1870) geändert worden ist, in der jeweils geltenden Fassung unterliegt;
 
 4. Verbrauchsteuergebiet der Europäischen Union: das Gebiet, in dem die Systemrichtlinie gilt;
 
@@ -110,6 +125,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. im Einzelfall
 
+in ihren Betrieben im Steuergebiet zu gewerblichen Zwecken empfangen dürfen, wenn der Schaumwein aus einem Steuerlager in einem anderen Mitgliedstaat oder von einem Ort der Einfuhr in einem anderen Mitgliedstaat versandt wurde. Der Empfang durch Einrichtungen des öffentlichen Rechts steht dem Empfang zu gewerblichen Zwecken gleich.
+
 (2) Registrierte Empfänger bedürfen einer Erlaubnis. Sie wird auf Antrag unter Widerrufsvorbehalt Personen erteilt, gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und die – soweit sie nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind – ordnungsmäßig kaufmännische Bücher führen und rechtzeitig Jahresabschlüsse aufstellen. In den Fällen des Absatzes 1 Nummer 1 ist die Erlaubnis davon abhängig, dass Sicherheit in Höhe der während eines Monats entstehenden Steuer geleistet worden ist. In den Fällen des Absatzes 1 Nummer 2 ist die Erlaubnis von einer Sicherheit in Höhe der im Einzelfall entstehenden Steuer abhängig sowie auf eine bestimmte Menge, einen einzigen Versender und einen bestimmten Zeitraum zu beschränken. Die Voraussetzungen der Sätze 2, 3 und 4 erster Halbsatz gelten nicht für die Erlaubnis, die einer Einrichtung des öffentlichen Rechts erteilt wird.
 
 (3) Die Erlaubnis ist zu widerrufen, wenn eine der in Absatz 2 Satz 2 genannten Voraussetzungen nicht mehr erfüllt ist oder eine geleistete Sicherheit nicht mehr ausreicht.
@@ -156,6 +173,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 6. im Fall des Absatzes 1 Nummer 6 im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik der Union
 
+und eine Freistellungsbescheinigung (Artikel 12 der Systemrichtlinie) vorliegen.
+
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates das Verfahren für den Empfang unter Steueraussetzung mit Freistellungsbescheinigung für Begünstigte nach Absatz 1 näher zu regeln und zur Verfahrensvereinfachung bei Beförderungen unter Steueraussetzung im Steuergebiet anstelle einer Freistellungsbescheinigung andere geeignete Dokumente zuzulassen.
 
 ### § 9 — Beförderungen (Allgemeines)
@@ -184,6 +203,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. zu Begünstigten (§ 8)
 
+im Steuergebiet.
+
 (2) Wenn Steuerbelange gefährdet erscheinen, hat der Steuerlagerinhaber als Versender oder der registrierte Versender Sicherheit für die Beförderung zu leisten. Das Hauptzollamt kann auf Antrag zulassen, dass die Sicherheit durch den Eigentümer, den Beförderer oder den Empfänger des Schaumweins geleistet wird.
 
 (3) Der Schaumwein ist unverzüglich
@@ -191,6 +212,10 @@ Im Sinn dieses Gesetzes ist oder sind
 1. vom Steuerlagerinhaber in sein Steuerlager oder
 
 2. vom Verwender (§ 23a Absatz 1) in seinen Betrieb
+
+aufzunehmen oder
+
+3. vom Begünstigten (§ 8) zu übernehmen.
 
 (4) In den Fällen des Absatzes 1 beginnt die Beförderung unter Steueraussetzung, wenn der Schaumwein das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlichen freien Verkehr überführt worden ist, und endet mit der Aufnahme oder Übernahme.
 
@@ -204,9 +229,25 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (1) Schaumwein darf unter Steueraussetzung, auch über Drittländer oder Drittgebiete, befördert werden
 
-1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet a)in Steuerlager,b)in Betriebe von registrierten Empfängern oderc)zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtliniein anderen Mitgliedstaaten; in Steuerlager, in Betriebe von registrierten Empfängern oder zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtlinie
+1. aus Steuerlagern im Steuergebiet oder von registrierten Versendern vom Ort der Einfuhr im Steuergebiet
 
-2. aus Steuerlagern in anderen Mitgliedstaaten oder von registrierten Versendern vom Ort der Einfuhr in anderen Mitgliedstaaten a)in Steuerlager,b)in Betriebe von registrierten Empfängern oderc)zu Begünstigten (§ 8)im Steuergebiet; in Steuerlager, in Betriebe von registrierten Empfängern oder zu Begünstigten (§ 8)
+a) in Steuerlager,
+
+b) in Betriebe von registrierten Empfängern oder
+
+c) zu Begünstigten im Sinn des Artikels 11 Absatz 1 der Systemrichtlinie
+
+in anderen Mitgliedstaaten;
+
+2. aus Steuerlagern in anderen Mitgliedstaaten oder von registrierten Versendern vom Ort der Einfuhr in anderen Mitgliedstaaten
+
+a) in Steuerlager,
+
+b) in Betriebe von registrierten Empfängern oder
+
+c) zu Begünstigten (§ 8)
+
+im Steuergebiet;
 
 3. durch das Steuergebiet.
 
@@ -221,6 +262,16 @@ Im Sinn dieses Gesetzes ist oder sind
 2. vom registrierten Versender oder
 
 3. vom Empfänger, wenn dieser im Steuergebiet Besitz am Schaumwein erlangt hat,
+
+aus dem Steuergebiet in den anderen Mitgliedstaat zu befördern oder
+
+4. vom Steuerlagerinhaber des empfangenden Steuerlagers in sein Steuerlager oder
+
+5. vom registrierten Empfänger in seinen Betrieb
+
+im Steuergebiet aufzunehmen oder
+
+6. vom Begünstigten (§ 8) zu übernehmen.
 
 (5) In den Fällen des Absatzes 1 Nummer 1 beginnt die Beförderung unter Steueraussetzung, wenn der Schaumwein das Steuerlager verlässt oder am Ort der Einfuhr in den zollrechtlich freien Verkehr überführt worden ist. In den Fällen des Absatzes 1 Nummer 2 in Verbindung mit Absatz 4 endet die Beförderung unter Steueraussetzung mit der Aufnahme oder Übernahme.
 
@@ -237,6 +288,8 @@ Im Sinn dieses Gesetzes ist oder sind
 1. das Verbrauchsteuergebiet der Europäischen Union verlässt;
 
 2. in das externe Versandverfahren nach Artikel 226 des Unionszollkodex überführt wird, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung (EU) 2015/2446 der Kommission vom 28. Juli 2015 zur Ergänzung der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union (ABl. L 343 vom 29.12.2015, S. 1; L 264 vom 30.9.2016, S. 44; L 192 vom 30.7.2018, S. 62), die zuletzt durch die Delegierte Verordnung (EU) 2020/877 (ABl. L 203 vom 26.6.2020, S. 1) geändert worden ist, in der jeweils geltenden Fassung, vorgesehen ist.
+
+Satz 1 gilt auch, wenn der Schaumwein über Drittländer oder Drittgebiete befördert wird.
 
 (2) Der Steuerlagerinhaber, der registrierte Versender oder der Empfänger, wenn dieser im Steuergebiet Besitz am Schaumwein erlangt hat, hat den Schaumwein unverzüglich auszuführen.
 
@@ -264,6 +317,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. auf Grund einer außerhalb des Steuergebiets eingetretenen Unregelmäßigkeit nicht am Bestimmungsort eingetroffen ist.
 
+Hatte die Person, die für die Beförderung Sicherheit geleistet hat (§ 11 Absatz 2 und § 12 Absatz 4), keine Kenntnis davon, dass der Schaumwein nicht an seinem Bestimmungsort eingetroffen ist, und konnte sie auch keine Kenntnis davon haben, so hat sie innerhalb einer Frist von einem Monat ab Übermittlung dieser Information durch das Hauptzollamt die Möglichkeit, den Nachweis nach Satz 1 zu führen.
+
 (5) Wird in den Fällen der Absätze 3 und 4 vor Ablauf einer Frist von drei Jahren ab dem Tag, an dem die Beförderung begonnen hat, festgestellt, dass die Unregelmäßigkeit in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat nachweislich erhoben worden ist, wird die im Steuergebiet entrichtete Steuer auf Antrag erstattet.
 
 (6) Die Absätze 1 bis 5 gelten für die in § 11 Absatz 3 genannten Fälle entsprechend.
@@ -290,11 +345,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. vollständig oder teilweise unwiederbringlich verloren gegangen ist.
 
+Dies gilt auch für die Fälle, in denen eine Zerstörung vorher angezeigt wurde. Schaumwein gilt dann als vollständig zerstört oder vollständig oder teilweise unwiederbringlich verloren gegangen, wenn er nicht mehr als Schaumwein genutzt werden kann. Die vollständige Zerstörung sowie der unwiederbringliche Gesamt- oder Teilverlust des Schaumweins sind hinreichend nachzuweisen. Eine Überführung in den steuerrechtlich freien Verkehr findet nicht statt, wenn der Schaumwein auf Grund seiner Beschaffenheit während des Verfahrens der Steueraussetzung teilweise verloren gegangen ist.
+
 (4) In den Fällen des Absatzes 2 Nummer 4 entsteht die Steuer nicht, wenn der Versender innerhalb einer Frist von vier Monaten nach Beginn der Beförderung im Sinn des § 9 nachweist, dass der Schaumwein
 
 1. zu Personen befördert worden ist, die zum Empfang von Schaumwein unter Steueraussetzung berechtigt sind, oder
 
 2. ordnungsgemäß ausgeführt worden ist.
+
+Die Steuer entsteht auch dann nicht, wenn der Schaumwein das Steuergebiet auf Grund unvorhersehbarer Umstände nur kurzzeitig verlassen hat und im Anschluss daran wieder zu Personen im Sinn des Satzes 1 Nummer 1 im Steuergebiet befördert worden ist oder der Schaumwein zu einem anderen zugelassenen Ort befördert worden ist als zu Beginn der Beförderung vorgesehen. Die Unregelmäßigkeit darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist von vier Monaten für die Vorlage des Nachweises an dem Tag, an dem durch eine Steueraufsichtsmaßnahme oder Außenprüfung festgestellt wurde, dass eine Unregelmäßigkeit eingetreten ist.
 
 (5) Steuerschuldner ist oder sind in den Fällen
 
@@ -305,6 +364,8 @@ Im Sinn dieses Gesetzes ist oder sind
 3. des Absatzes 2 Nummer 3 der registrierte Empfänger;
 
 4. des Absatzes 2 Nummer 4 der Steuerlagerinhaber als Versender oder der registrierte Versender und daneben jede andere Person, die Sicherheit geleistet hat, die Person, die den Schaumwein aus der Beförderung entnommen hat oder in deren Namen der Schaumwein entnommen wurde, sowie jede Person, die an der unrechtmäßigen Entnahme beteiligt war und wusste oder vernünftigerweise hätte wissen müssen, dass die Entnahme unrechtmäßig war.
+
+Wird Schaumwein aus einem Steuerlager an Personen abgegeben, die nicht im Besitz einer gültigen Erlaubnis nach § 23a sind, entsteht die Steuer nach Absatz 1. Steuerschuldner werden neben dem Steuerlagerinhaber mit Inbesitznahme des Schaumweins die Personen nach Satz 2.
 
 (6) Schulden mehrere Personen die Steuer, so sind diese gesamtschuldnerisch zur Erfüllung dieser Schuld verpflichtet.
 
@@ -339,6 +400,8 @@ Im Sinn dieses Gesetzes ist oder sind
 1. jede Person nach Artikel 77 Absatz 3 des Unionszollkodex,
 
 2. jede andere Person, die an einem unrechtmäßigen Eingang beteiligt ist.
+
+§ 14 Absatz 6 gilt entsprechend.
 
 (3) Für die Fälligkeit, den Zahlungsaufschub, das Erlöschen in anderen Fällen als nach Absatz 1 Satz 2 Nummer 3 sowie die Nacherhebung, den Erlass und die Erstattung in anderen Fällen als nach den Artikeln 119 und 120 des Unionszollkodex und das Steuerverfahren gelten die Zollvorschriften sinngemäß. Abweichend von Satz 1 bleiben die §§ 163 und 227 der Abgabenordnung unberührt.
 
@@ -376,6 +439,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. an eine Privatperson geliefert wird, sofern die Beförderung nicht unter § 19 oder § 21 fällt.
 
+Bei Lieferungen zu gewerblichen Zwecken darf Schaumwein nur von einem zertifizierten Versender zu einem zertifizierten Empfänger befördert werden. Davon unbeschadet können zertifizierte Empfänger außerhalb des Steuergebiets in Empfang genommenen Schaumwein in das Steuergebiet verbringen oder verbringen lassen.
+
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Sicherung des Steueraufkommens Vorschriften zu Absatz 1 zu erlassen.
 
 ### § 20a — Zertifizierte Empfänger
@@ -385,6 +450,12 @@ Im Sinn dieses Gesetzes ist oder sind
 1. nicht nur gelegentlich oder
 
 2. im Einzelfall
+
+empfangen dürfen. Satz 1 gilt auch für
+
+1. den Empfang von Schaumwein aus dem Steuergebiet, der über einen anderen Mitgliedstaat befördert wurde, oder
+
+2. den Empfang durch Einrichtungen des öffentlichen Rechts.
 
 (2) Wer Schaumwein als zertifizierter Empfänger empfangen will, bedarf einer Erlaubnis. Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt,
 
@@ -422,11 +493,27 @@ Im Sinn dieses Gesetzes ist oder sind
 
 2. im Einzelfall
 
+liefern dürfen. Satz 1 gilt auch für
+
+1. Lieferungen über einen anderen Mitgliedstaat zu einem zertifizierten Empfänger im Steuergebiet oder
+
+2. Lieferungen durch Einrichtungen des öffentlichen Rechts.
+
 (2) Wer Schaumwein nach Absatz 1 Satz 1 liefern will, bedarf einer Erlaubnis. Die Erlaubnis wird auf Antrag unter Widerrufsvorbehalt Personen erteilt,
 
 1. gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und
 
 2. die, soweit sie nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher führen und rechtzeitig Jahresabschlüsse aufstellen.
+
+In den Fällen des Absatzes 1 Satz 1 Nummer 2 ist die Erlaubnis zu beschränken auf
+
+1. eine bestimmte Menge,
+
+2. einen einzigen zertifizierten Empfänger und
+
+3. einen bestimmten Zeitraum.
+
+Die Sätze 2 und 3 gelten nicht für die Erlaubnis, die einer Einrichtung des öffentlichen Rechts erteilt wird. Unbeschadet des Absatzes 1 Satz 1 kann eine Erlaubnis nach Absatz 1 Satz 1 Nummer 2 auch Privatpersonen erteilt werden.
 
 (3) Die Erlaubnis ist zu widerrufen, wenn eine der in Absatz 2 Satz 2 genannten Voraussetzungen nicht mehr erfüllt ist.
 
@@ -461,6 +548,14 @@ Im Sinn dieses Gesetzes ist oder sind
 1. das Verfahren der Beförderung von Schaumwein des steuerrechtlich freien Verkehrs entsprechend den Artikeln 35 bis 42 der Systemrichtlinie und den dazu ergangenen Verordnungen sowie
 
 2. das Verfahren der Übermittlung des vereinfachten elektronischen Verwaltungsdokuments und den dazu erforderlichen Datenaustausch.
+
+Dabei kann das Bundesministerium der Finanzen
+
+1. das Verfahren nach Absatz 1 abweichend bestimmen;
+
+2. zur Sicherung des Steueraufkommens Vorschriften zu den Absätzen 1 bis 5 erlassen;
+
+3. durch Vereinbarungen mit anderen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zulassen; dabei können auch Ausnahmen von der verpflichtenden Verwendung eines vereinfachten elektronischen Verwaltungsdokuments vorgesehen werden.
 
 ### § 21 — Versandhandel
 
@@ -514,6 +609,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 4. sich Schaumwein an Bord eines Wasser- oder Luftfahrzeugs, das zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrt, befindet, aber nicht im Steuergebiet zum Verkauf steht.
 
+Für Satz 1 Nummer 2 gilt § 14 Absatz 3 entsprechend.
+
 (3) Steuerschuldner ist oder sind in den Fällen
 
 1. des Absatzes 1 Nummer 1 und 2: der zertifizierte Empfänger;
@@ -525,6 +622,8 @@ Im Sinn dieses Gesetzes ist oder sind
 4. des Absatzes 1 Nummer 4 in Verbindung mit § 22 Absatz 1 Nummer 3: der Empfänger des Schaumweins;
 
 5. des Absatzes 1 Nummer 5: derjenige, der den Schaumwein in Besitz hält.
+
+§ 14 Absatz 6 gilt entsprechend.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Vorschriften zu den Absätzen 1 bis 3 zu erlassen.
 
@@ -552,7 +651,11 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. vergällt zur Herstellung von Waren, die weder Arzneimittel nach Nummer 1 noch Lebensmittel sind,
 
-4. zur Herstellung von Aromen zur Aromatisierung von a)Getränken mit einem Alkoholgehalt von nicht mehr als 1,2 Volumenprozent,b)anderen Lebensmitteln, ausgenommen Schaumwein oder andere alkoholhaltige Getränke, Getränken mit einem Alkoholgehalt von nicht mehr als 1,2 Volumenprozent, anderen Lebensmitteln, ausgenommen Schaumwein oder andere alkoholhaltige Getränke,
+4. zur Herstellung von Aromen zur Aromatisierung von
+
+a) Getränken mit einem Alkoholgehalt von nicht mehr als 1,2 Volumenprozent,
+
+b) anderen Lebensmitteln, ausgenommen Schaumwein oder andere alkoholhaltige Getränke,
 
 5. unmittelbar oder als Bestandteil von Halbfertigerzeugnissen zur Herstellung von Pralinen mit einem Alkoholgehalt von nicht mehr als 8,5 Litern Alkohol je 100 Kilogramm,
 
@@ -572,7 +675,15 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung a)Vorschriften zu den Absätzen 1 und 2 zu erlassen,b)die Vergällungsmittel und die Art und Weise der Vergällung zu bestimmen und dabei zuzulassen, dass bei der Herstellung von Waren von der Vergällung abgesehen werden kann, soweit Steuerbelange nicht gefährdet erscheinen,c)anzuordnen, dass Schaumwein zur Herstellung von Arzneimitteln zum äußerlichen Gebrauch oder zur Herstellung von Essig zu vergällen ist oder dass besondere Überwachungsmaßnahmen getroffen werden,d)anzuordnen, dass Vergällungsmittel von den Betrieben auf ihre Kosten bereitzuhalten sind und dass davon und von dem vergällten Schaumwein unentgeltlich Proben entnommen werden dürfen; Vorschriften zu den Absätzen 1 und 2 zu erlassen, die Vergällungsmittel und die Art und Weise der Vergällung zu bestimmen und dabei zuzulassen, dass bei der Herstellung von Waren von der Vergällung abgesehen werden kann, soweit Steuerbelange nicht gefährdet erscheinen, anzuordnen, dass Schaumwein zur Herstellung von Arzneimitteln zum äußerlichen Gebrauch oder zur Herstellung von Essig zu vergällen ist oder dass besondere Überwachungsmaßnahmen getroffen werden, anzuordnen, dass Vergällungsmittel von den Betrieben auf ihre Kosten bereitzuhalten sind und dass davon und von dem vergällten Schaumwein unentgeltlich Proben entnommen werden dürfen;
+1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung
+
+a) Vorschriften zu den Absätzen 1 und 2 zu erlassen,
+
+b) die Vergällungsmittel und die Art und Weise der Vergällung zu bestimmen und dabei zuzulassen, dass bei der Herstellung von Waren von der Vergällung abgesehen werden kann, soweit Steuerbelange nicht gefährdet erscheinen,
+
+c) anzuordnen, dass Schaumwein zur Herstellung von Arzneimitteln zum äußerlichen Gebrauch oder zur Herstellung von Essig zu vergällen ist oder dass besondere Überwachungsmaßnahmen getroffen werden,
+
+d) anzuordnen, dass Vergällungsmittel von den Betrieben auf ihre Kosten bereitzuhalten sind und dass davon und von dem vergällten Schaumwein unentgeltlich Proben entnommen werden dürfen;
 
 2. bei wirtschaftlichem Bedürfnis auch die nichtgewerbliche steuerbefreite Verwendung nach Absatz 1 zuzulassen.
 
@@ -586,9 +697,19 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung a)das Erlaubnis- und Verwendungs- sowie das Steueranmeldungsverfahren zu regeln,b)für Betriebe, die Schaumwein verwenden und zugleich Ausschank und Kleinhandel betreiben, eine besondere Überwachung vorzuschreiben,c)für Betriebe, die Schaumwein unvergällt zur steuerfreien Verwendung beziehen oder einsetzen, die Leistung einer Sicherheit zu verlangen; das Erlaubnis- und Verwendungs- sowie das Steueranmeldungsverfahren zu regeln, für Betriebe, die Schaumwein verwenden und zugleich Ausschank und Kleinhandel betreiben, eine besondere Überwachung vorzuschreiben, für Betriebe, die Schaumwein unvergällt zur steuerfreien Verwendung beziehen oder einsetzen, die Leistung einer Sicherheit zu verlangen;
+1. zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung
 
-2. zur Verwaltungs- und Verfahrensvereinfachung a)Mindestmengen für die Verwendung von Schaumwein vorzuschreiben,b)die steuerbefreite Verwendung unter Verzicht auf Einzelerlaubnisse allgemein zuzulassen. Mindestmengen für die Verwendung von Schaumwein vorzuschreiben, die steuerbefreite Verwendung unter Verzicht auf Einzelerlaubnisse allgemein zuzulassen.
+a) das Erlaubnis- und Verwendungs- sowie das Steueranmeldungsverfahren zu regeln,
+
+b) für Betriebe, die Schaumwein verwenden und zugleich Ausschank und Kleinhandel betreiben, eine besondere Überwachung vorzuschreiben,
+
+c) für Betriebe, die Schaumwein unvergällt zur steuerfreien Verwendung beziehen oder einsetzen, die Leistung einer Sicherheit zu verlangen;
+
+2. zur Verwaltungs- und Verfahrensvereinfachung
+
+a) Mindestmengen für die Verwendung von Schaumwein vorzuschreiben,
+
+b) die steuerbefreite Verwendung unter Verzicht auf Einzelerlaubnisse allgemein zuzulassen.
 
 ### § 24 — Steuerentlastung im Steuergebiet
 
@@ -598,7 +719,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 1. der Schaumwein in der Annahme befördert wurde, dass für diesen ein Steueraussetzungsverfahren nach den §§ 10 bis 12 wirksam eröffnet worden ist, und
 
-2. dieser Schaumwein a)zu Personen befördert worden ist, die zum Empfang von Schaumwein unter Steueraussetzung berechtigt sind, oderb)ordnungsgemäß ausgeführt worden ist. zu Personen befördert worden ist, die zum Empfang von Schaumwein unter Steueraussetzung berechtigt sind, oder ordnungsgemäß ausgeführt worden ist.
+2. dieser Schaumwein
+
+a) zu Personen befördert worden ist, die zum Empfang von Schaumwein unter Steueraussetzung berechtigt sind, oder
+
+b) ordnungsgemäß ausgeführt worden ist.
+
+Die Unwirksamkeit des Steueraussetzungsverfahrens darf nicht vorsätzlich oder leichtfertig durch den Steuerschuldner verursacht worden sein und die Steueraufsicht muss gewahrt gewesen sein. Abweichend von Satz 1 beginnt die Frist für die Vorlage des Nachweises an dem Tag, an dem durch eine Steueraufsichtsmaßnahme oder durch eine Außenprüfung festgestellt wird, dass das Steueraussetzungsverfahren nach den §§ 10 bis 12 unwirksam war. Die Steuer wird nur erlassen oder erstattet, sofern der Betrag 500 Euro je Beförderung übersteigt.
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Sicherung des Steueraufkommens und zur Wahrung der Gleichmäßigkeit der Besteuerung Vorschriften zu den Absätzen 1 und 2 zu erlassen und insbesondere eine für den Entlastungsberechtigten ausgestellte Versteuerungsbestätigung des Steuerschuldners für den Antrag nach Absatz 1 Satz 1 vorzuschreiben.
 
@@ -608,7 +735,13 @@ Im Sinn dieses Gesetzes ist oder sind
 
 (2) Die Steuerentlastung wird nur gewährt, wenn der Entlastungsberechtigte
 
-1. durch eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument nachweist oder im Einzelfall auf andere Weise nachweisen kann, dass in einem anderen Mitgliedstaat a)der Schaumwein von der Steuer befreit ist,b)der Schaumwein in ein Steuerlager aufgenommen wurde oderc)die fällige Steuer entrichtet worden ist, der Schaumwein von der Steuer befreit ist, der Schaumwein in ein Steuerlager aufgenommen wurde oder die fällige Steuer entrichtet worden ist,
+1. durch eine Eingangsmeldung zum vereinfachten elektronischen Verwaltungsdokument nachweist oder im Einzelfall auf andere Weise nachweisen kann, dass in einem anderen Mitgliedstaat
+
+a) der Schaumwein von der Steuer befreit ist,
+
+b) der Schaumwein in ein Steuerlager aufgenommen wurde oder
+
+c) die fällige Steuer entrichtet worden ist,
 
 2. im Fall des Versandhandels das Verfahren nach § 21 eingehalten hat und den Nachweis erbringt, dass die Steuer für den Schaumwein in dem anderen Mitgliedstaat entrichtet worden ist, oder
 
@@ -636,6 +769,8 @@ Im Sinn dieses Gesetzes ist oder sind
 
 3. es sich um eine Durchfuhr von Schaumwein des steuerrechtlich freien Verkehrs oder um Schaumwein handelt, der sich an Bord eines zwischen dem Steuergebiet und einem anderen Mitgliedstaat verkehrenden Wasser- oder Luftfahrzeugs befindet, aber nicht im Steuergebiet zum Verkauf steht.
 
+Die §§ 215, 216 der Abgabenordnung finden entsprechende Anwendung.
+
 ### § 27 — Geschäftsstatistik
 
 (1) Nach näherer Bestimmung des Bundesministeriums der Finanzen stellen die Hauptzollämter für statistische Zwecke Erhebungen an und teilen die Ergebnisse dem Statistischen Bundesamt zur Auswertung mit.
@@ -646,17 +781,53 @@ Im Sinn dieses Gesetzes ist oder sind
 
 Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. in Durchführung völkerrechtlicher Übereinkünfte a)zum Zweck der Umsetzung der aa)einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,bb)nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens odercc)nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen,b)Schaumwein, der zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt ist, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Vorschriften zu erlassen,c)Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen,d)zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht; zum Zweck der Umsetzung der aa)einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,bb)nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens odercc)nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen, einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens, nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens oder nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954 Schaumwein, der zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt ist, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Vorschriften zu erlassen, Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen, zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
+1. in Durchführung völkerrechtlicher Übereinkünfte
+
+a) zum Zweck der Umsetzung der
+
+aa) einer Truppe sowie deren zivilem Gefolge oder den Mitgliedern einer Truppe oder deren zivilem Gefolge sowie den Angehörigen dieser Personen nach Artikel XI des NATO-Truppenstatuts und den Artikeln 65 bis 67 des Zusatzabkommens,
+
+bb) nach Artikel XI des NATO-Truppenstatuts und Artikel 15 des Ergänzungsabkommens oder
+
+cc) nach den Artikeln III bis VI des in § 8 Absatz 1 Nummer 3 genannten Abkommens vom 15. Oktober 1954
+
+gewährten Steuerentlastungen Vorschriften, insbesondere zum Verfahren, zu erlassen,
+
+b) Schaumwein, der zur Verwendung durch diplomatische Missionen und konsularische Vertretungen, durch deren Mitglieder einschließlich der im Haushalt lebenden Familienmitglieder sowie durch sonstige Begünstigte bestimmt ist, von der Steuer zu befreien oder eine entrichtete Steuer zu vergüten und die notwendigen Vorschriften zu erlassen,
+
+c) Steuerbefreiungen, die durch internationale Übereinkommen für internationale Einrichtungen und deren Mitglieder vorgesehen sind, näher zu regeln und insbesondere das Steuerverfahren zu bestimmen,
+
+d) zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der nach den Buchstaben a bis c gewährten Steuerbefreiungen für alle daran Beteiligten die Steuer entsteht;
 
 2. in Durchführung des Artikels 11 der Systemrichtlinie die Steuerbefreiungen, die für Tätigkeiten der Union im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik vorgesehen sind, näher zu regeln sowie das Steuerverfahren zu bestimmen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch der gewährten Steuerbefreiung für alle daran Beteiligten die Steuer entsteht;
 
 3. im Fall der zollrechtlichen Einfuhr Steuerfreiheit für Schaumwein, soweit dadurch nicht unangemessene Steuervorteile entstehen, unter den Voraussetzungen anzuordnen, unter denen er nach der Verordnung (EG) Nr. 1186/2009 des Rates vom 16. November 2009 über das gemeinschaftliche System der Zollbefreiungen (ABl. L 324 vom 10.12.2009, S. 23) in der jeweils geltenden Fassung und anderen von der Europäischen Gemeinschaft oder der Europäischen Union erlassenen Rechtsvorschriften vom Zoll befreit werden kann, und die notwendigen Verfahrensvorschriften zu erlassen sowie zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht;
 
-4. zur Durchführung a)der Artikel 33 bis 46 der Richtlinie (EU) 2020/262 des Rates vom 19. Dezember 2019 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung) (ABl. L 58 vom 27.2.2020, S. 4) das Verfahren bei der Beförderung von Schaumwein des steuerrechtlich freien Verkehrs und des Versandhandels näher zu regeln und dabei auch zuzulassen, dass durch bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zugelassen werden kann,b)der Artikel 13 und 49 der Systemrichtlinie Schaumwein, der zum unmittelbaren Verbrauch an Bord als Schiffs- und Flugzeugbedarf an die Besatzung und an Reisende abgegeben wird, von der Steuer zu befreien und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht; der Artikel 33 bis 46 der Richtlinie (EU) 2020/262 des Rates vom 19. Dezember 2019 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung) (ABl. L 58 vom 27.2.2020, S. 4) das Verfahren bei der Beförderung von Schaumwein des steuerrechtlich freien Verkehrs und des Versandhandels näher zu regeln und dabei auch zuzulassen, dass durch bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zugelassen werden kann, der Artikel 13 und 49 der Systemrichtlinie Schaumwein, der zum unmittelbaren Verbrauch an Bord als Schiffs- und Flugzeugbedarf an die Besatzung und an Reisende abgegeben wird, von der Steuer zu befreien und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht;
+4. zur Durchführung
+
+a) der Artikel 33 bis 46 der Richtlinie (EU) 2020/262 des Rates vom 19. Dezember 2019 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung) (ABl. L 58 vom 27.2.2020, S. 4) das Verfahren bei der Beförderung von Schaumwein des steuerrechtlich freien Verkehrs und des Versandhandels näher zu regeln und dabei auch zuzulassen, dass durch bilaterale Vereinbarungen mit den jeweiligen Mitgliedstaaten ein vom Regelverfahren abweichendes vereinfachtes Verfahren zugelassen werden kann,
+
+b) der Artikel 13 und 49 der Systemrichtlinie Schaumwein, der zum unmittelbaren Verbrauch an Bord als Schiffs- und Flugzeugbedarf an die Besatzung und an Reisende abgegeben wird, von der Steuer zu befreien und die notwendigen Vorschriften zu erlassen und zur Sicherung des Steueraufkommens anzuordnen, dass bei einem Missbrauch für alle daran Beteiligten die Steuer entsteht;
 
 5. im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat alternativ zur qualifizierten elektronischen Signatur ein anderes sicheres Verfahren zuzulassen, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. § 87a Absatz 6 Satz 2 der Abgabenordnung gilt entsprechend. In der Rechtsverordnung können auch Ausnahmen von der Pflicht zur Verwendung des nach Satz 1 zugelassenen Verfahrens vorgesehen werden. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist;
 
-6. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln: a)die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,b)das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,c)die Art und Weise der Übermittlung der Daten,d)die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,e)die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,f)die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,g)den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist; die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung, das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten, die Art und Weise der Übermittlung der Daten, die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten, die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden, die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat, den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+6. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln:
+
+a) die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,
+
+b) das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,
+
+c) die Art und Weise der Übermittlung der Daten,
+
+d) die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,
+
+e) die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,
+
+f) die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,
+
+g) den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+
+Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. Hierbei sind das Datum der Veröffentlichung, die Bezugsquelle und eine Stelle zu bezeichnen, bei der die Veröffentlichung archivmäßig gesichert niedergelegt ist;
 
 7. den Wortlaut des Gesetzes an geänderte Fassungen oder Neufassungen des Unionszollkodex anzupassen, soweit sich hieraus steuerliche Änderungen nicht ergeben;
 
@@ -686,6 +857,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung ohne
 
 2. die bei + 20 Grad Celsius einen auf gelöstes Kohlendioxid zurückzuführenden Überdruck von 3 bar oder mehr aufweisen,
 
+136 Euro/hl.
+
 (4) § 2 Absatz 3 bis 5 gilt entsprechend.
 
 ### § 31 — Herstellung von Zwischenerzeugnissen
@@ -698,7 +871,11 @@ Die Vorschrift des § 14 Absatz 2 Nummer 2 in Verbindung mit Absatz 1 über die 
 
 (1) Wein im Sinn dieses Gesetzes sind die nicht der Schaumweinsteuer nach § 1 Absatz 2 unterliegenden Erzeugnisse
 
-1. der Positionen 2204 und 2205 der Kombinierten Nomenklatur, die die folgenden Voraussetzungen erfüllen: a)sie weisen einen vorhandenen Alkoholgehalt von mehr als 1,2 Volumenprozent bis 15 Volumenprozent auf, und der in den Fertigerzeugnissen enthaltene Alkohol ist ausschließlich durch Gärung entstanden, oderb)sie weisen einen vorhandenen Alkoholgehalt von mehr als 15 Volumenprozent bis 18 Volumenprozent auf, sind ohne Anreicherung hergestellt worden und der in den Fertigerzeugnissen enthaltene Alkohol ist ausschließlich durch Gärung entstanden, sie weisen einen vorhandenen Alkoholgehalt von mehr als 1,2 Volumenprozent bis 15 Volumenprozent auf, und der in den Fertigerzeugnissen enthaltene Alkohol ist ausschließlich durch Gärung entstanden, oder sie weisen einen vorhandenen Alkoholgehalt von mehr als 15 Volumenprozent bis 18 Volumenprozent auf, sind ohne Anreicherung hergestellt worden und der in den Fertigerzeugnissen enthaltene Alkohol ist ausschließlich durch Gärung entstanden,
+1. der Positionen 2204 und 2205 der Kombinierten Nomenklatur, die die folgenden Voraussetzungen erfüllen:
+
+a) sie weisen einen vorhandenen Alkoholgehalt von mehr als 1,2 Volumenprozent bis 15 Volumenprozent auf, und der in den Fertigerzeugnissen enthaltene Alkohol ist ausschließlich durch Gärung entstanden, oder
+
+b) sie weisen einen vorhandenen Alkoholgehalt von mehr als 15 Volumenprozent bis 18 Volumenprozent auf, sind ohne Anreicherung hergestellt worden und der in den Fertigerzeugnissen enthaltene Alkohol ist ausschließlich durch Gärung entstanden,
 
 2. der Positionen 2204 und 2205 der Kombinierten Nomenklatur, die nicht von Nummer 1 erfasst werden, sowie die Erzeugnisse der Position 2206 der Kombinierten Nomenklatur, die nicht als Bier besteuert werden und die einen vorhandenen Alkoholgehalt von mehr als 1,2 Volumenprozent bis 10 Volumenprozent aufweisen,
 
@@ -736,7 +913,13 @@ Ordnungswidrig im Sinn des § 381 Absatz 1 Nummer 1 der Abgabenordnung handelt, 
 
 2. entgegen § 11 Absatz 4, § 12 Absatz 2 oder § 20c Absatz 4, jeweils auch in Verbindung mit § 29 Absatz 3 oder § 32 Absatz 2 Nummer 3, Schaumwein, ein Zwischenerzeugnis oder Wein nicht oder nicht rechtzeitig aufnimmt, nicht oder nicht rechtzeitig übernimmt, nicht oder nicht rechtzeitig befördert oder nicht oder nicht rechtzeitig ausführt oder
 
-3. entgegen a)§ 21 Absatz 2 Satz 4, auch in Verbindung mit § 29 Absatz 3, oderb)§ 21 Absatz 4 Satz 1, auch in Verbindung mit § 29 Absatz 3 oder § 32 Absatz 2 Nummer 3,eine Anzeige nicht oder nicht rechtzeitig erstattet. § 21 Absatz 2 Satz 4, auch in Verbindung mit § 29 Absatz 3, oder § 21 Absatz 4 Satz 1, auch in Verbindung mit § 29 Absatz 3 oder § 32 Absatz 2 Nummer 3,
+3. entgegen
+
+a) § 21 Absatz 2 Satz 4, auch in Verbindung mit § 29 Absatz 3, oder
+
+b) § 21 Absatz 4 Satz 1, auch in Verbindung mit § 29 Absatz 3 oder § 32 Absatz 2 Nummer 3,
+
+eine Anzeige nicht oder nicht rechtzeitig erstattet.
 
 ### § 36 — Verwaltungsvorschriften
 

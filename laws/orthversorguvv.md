@@ -18,6 +18,8 @@ Auf Grund des § 564 der Reichsversicherungsordnung verordnet die Bundesregierun
 
 ### § 2
 
+(1) Körperersatzstücke und Hilfsmittel sind insbesondere Kunstglieder, Kunstaugen, Zahnersatz und andere künstliche Körperteile, Stützapparate, orthopädisches Schuhwerk, Stockstützen und andere Gehhilfen, Krankenfahrzeuge, Hilfsmittel und Geräte zur Unterstützung oder zum Ersatz von Körperfunktionen, Perücken, Gebrauchsgegenstände des täglichen Lebens, die der Überwindung der Verletzungsfolgen dienen, Zubehör, das dem Zweck des Hilfsmittels dient und ohne das das Hilfsmittel nicht sachgerecht benutzt werden kann, Blindenführhunde.
+
 (2) Versicherte, die infolge eines Versicherungsfalls erblindet sind, erhalten zum Unterhalt eines Blindenführhunds oder zu den Aufwendungen für fremde Führung einen monatlichen Zuschuß.
 
 ### § 3

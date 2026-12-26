@@ -1,7 +1,4 @@
-# Anordnung zur Übertragung von Zuständigkeiten für den Erlass von
-Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen von
-Beschäftigten des Presse- und Informationsamtes der Bundesregierung in
-Angelegenheiten nach den Beihilfevorschriften
+# Anordnung zur Übertragung von Zuständigkeiten für den Erlass von Widerspruchsbescheiden und die Vertretung des Dienstherrn bei Klagen von Beschäftigten des Presse- und Informationsamtes der Bundesregierung in Angelegenheiten nach den Beihilfevorschriften
 
 **Abkürzung:** BPAWidAnO
 **Ausfertigungsdatum:** 2003-03-10

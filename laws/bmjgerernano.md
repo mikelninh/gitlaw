@@ -20,3 +20,5 @@ Auf Grund des Artikels 1 Abs. 1 der Anordnung des Bundespräsidenten über die E
 Diese Anordnung tritt am ersten Tag des ersten auf die Veröffentlichung im Bundesgesetzblatt folgenden Kalendermonats in Kraft.
 
 ### Schlussformel
+
+Die Bundesministerin der Justiz

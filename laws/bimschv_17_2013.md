@@ -36,7 +36,15 @@
 
 (4) Diese Verordnung enthält Anforderungen an Abfallverbrennungs- und Abfallmitverbrennungsanlagen,
 
-1. die nach § 5 Absatz 1 Nummer 1 bis 4 des Bundes-Immissionsschutzgesetzes zu erfüllen sind bei der Errichtung und beim Betrieb der Anlagen zur a)Bekämpfung von Brandgefahren,b)Vorsorge gegen schädliche Umwelteinwirkungen,c)Behandlung von Abfällen undd)Nutzung der entstehenden Wärme sowie Bekämpfung von Brandgefahren, Vorsorge gegen schädliche Umwelteinwirkungen, Behandlung von Abfällen und Nutzung der entstehenden Wärme sowie
+1. die nach § 5 Absatz 1 Nummer 1 bis 4 des Bundes-Immissionsschutzgesetzes zu erfüllen sind bei der Errichtung und beim Betrieb der Anlagen zur
+
+a) Bekämpfung von Brandgefahren,
+
+b) Vorsorge gegen schädliche Umwelteinwirkungen,
+
+c) Behandlung von Abfällen und
+
+d) Nutzung der entstehenden Wärme sowie
 
 2. zur Erfüllung von Luftqualitätsanforderungen der Europäischen Gemeinschaften oder Europäischen Union nach § 48a Absatz 1 und 3 des Bundes-Immissionsschutzgesetzes.
 
@@ -54,9 +62,13 @@
 
 2. mit dem Ziel der Beseitigung thermisch behandelt werden.
 
+Die Anlage in diesem Sinne erstreckt sich auf die gesamte Abfallmitverbrennungsanlage, dazu gehören alle Abfallmitverbrennungslinien, die Annahme und Lagerung der Abfälle und Stoffe nach § 1 Absatz 1, die auf dem Gelände befindlichen Vorbehandlungsanlagen, das Zufuhrsystem für Abfälle und Stoffe nach § 1 Absatz 1, für Brennstoffe und Luft, der Kessel, die Abgasbehandlungsanlagen, die auf dem Gelände befindlichen Anlagen zur Behandlung und Lagerung von Abfällen und Abwässern, die bei der Abfallmitverbrennung entstehen, der Schornstein, die Vorrichtungen und Systeme zur Kontrolle der Verbrennungsvorgänge, zur Aufzeichnung und zur Überwachung der Verbrennungsbedingungen. Falls die Abfallmitverbrennung in solch einer Weise erfolgt, dass der Hauptzweck der Anlage nicht in der Energiebereitstellung oder der Produktion stofflicher Erzeugnisse, sondern in der thermischen Behandlung von Abfällen besteht, gilt die Anlage als Abfallverbrennungsanlage im Sinne des Absatzes 5.
+
 (5) „Abfallverbrennungsanlage“ im Sinne dieser Verordnung ist eine Feuerungsanlage, deren Hauptzweck darin besteht, thermische Verfahren zur Behandlung von Abfällen oder Stoffen nach § 1 Absatz 1 zu verwenden. Diese Verfahren umfassen die Verbrennung durch Oxidation der oben genannten Stoffe und andere vergleichbare thermische Verfahren wie Pyrolyse, Vergasung oder Plasmaverfahren, soweit die bei den vorgenannten thermischen Verfahren aus Abfällen entstehenden festen, flüssigen oder gasförmigen Stoffe vollständig oder teilweise verbrannt werden. Die Anlage in diesem Sinne erstreckt sich auf die gesamte Abfallverbrennungsanlage, dazu gehören alle Abfallverbrennungslinien, die Annahme und Lagerung der Abfälle und Stoffe nach § 1 Absatz 1, die auf dem Gelände befindlichen Vorbehandlungsanlagen, das Zufuhrsystem für Abfälle und Stoffe nach § 1 Absatz 1, für Brennstoffe und Luft, der Kessel, die Abgasbehandlungsanlagen, die auf dem Gelände befindlichen Anlagen zur Behandlung und Lagerung von Abfällen und Abwässern, die bei der Abfallverbrennung entstehen, der Schornstein, die Vorrichtungen und Systeme zur Kontrolle der Verbrennungsvorgänge, zur Aufzeichnung und zur Überwachung der Verbrennungsbedingungen.
 
 (6) „Abfallverbrennungs- oder -mitverbrennungslinie“ im Sinne dieser Verordnung ist die jeweilige technische Einrichtung der Abfallverbrennungs- oder -mitverbrennungsanlage; dazu gehören ein Brennraum, gegebenenfalls ein Brenner, und die dazugehörige Steuerungseinheit, eine Abgasreinigungseinrichtung sowie sonstige Nebeneinrichtungen entsprechend § 1 Absatz 2 Nummer 2 der Verordnung über genehmigungsbedürftige Anlagen.
+
+(7) „Abgas“ im Sinne dieser Verordnung ist das Trägergas mit den festen, flüssigen oder gasförmigen Emissionen, angegeben als Volumenstrom in der Einheit Kubikmeter je Stunde (m³/h) und bezogen auf das Abgasvolumen im Normzustand (Temperatur 273,15 Kelvin (K), Druck 101,3 Kilopascal (kPa)) nach Abzug des Feuchtegehalts an Wasserdampf.
 
 (8) „Aufbereitete gemischte Siedlungsabfälle“ im Sinne dieser Verordnung sind gemischte Siedlungsabfälle, für die zum Zwecke der Mitverbrennung Maßnahmen ergriffen wurden, die eine Belastung mit anorganischen Schadstoffen, insbesondere Schwermetallen, deutlich reduzieren; Trocknen, Pressen oder Mischen zählen in der Regel nicht zu diesen Maßnahmen.
 
@@ -74,6 +86,8 @@
 
 (13) „Biobrennstoffe“ im Sinne dieser Verordnung sind Biobrennstoffe gemäß § 2 Absatz 4 der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen und gemäß § 2 Absatz 7 der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen.
 
+(14) „Emissionen“ im Sinne dieser Verordnung sind die von einer Anlage ausgehenden Luftverunreinigungen; angegeben als Massenkonzentration in der Einheit Milligramm je Kubikmeter Abgas (mg/m³) oder Nanogramm je Kubikmeter Abgas (ng/m³) oder als Massenstrom in der Einheit Megagramm pro Jahr (Mg/a).
+
 (15) „Emissionsgrenzwert“ im Sinne dieser Verordnung ist die Emission einer Anlage, die zulässigerweise in die Luft abgeleitet werden darf, angegeben als Massenkonzentration und bezogen auf den jeweiligen Bezugssauerstoffgehalt.
 
 (16) „Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung“ im Sinne dieser Verordnung ist das Verhältnis der von der Rauchgasentschwefelungseinrichtung abgeschiedenen Menge an Schwefeloxiden zu der der Rauchgasentschwefelungseinrichtung mit dem Abgas zugeführten Menge an Schwefeloxiden.
@@ -89,6 +103,8 @@
 (19) „Feuerungsanlage“ im Sinne dieser Verordnung ist jede Anlage, in der Brennstoff zur Nutzung der erzeugten Wärme oxidiert wird.
 
 (20) „Feuerungswärmeleistung“ im Sinne dieser Verordnung ist der auf den unteren Heizwert bezogene Wärmeinhalt der Brenn- oder Einsatzstoffe, der einer Anlage im Dauerbetrieb je Zeiteinheit zugeführt wird, angegeben in Megawatt.
+
+(21) „Gemischte Siedlungsabfälle“ im Sinne dieser Verordnung sind Abfälle aus Haushaltungen sowie gewerbliche, industrielle Abfälle und Abfälle aus Einrichtungen, die auf Grund ihrer Beschaffenheit oder Zusammensetzung den Abfällen aus Haushaltungen ähnlich sind. Zu den gemischten Siedlungsabfällen im Sinne dieser Verordnung gehören weder die unter der Abfallgruppe 20 01 der Abfallverzeichnis-Verordnung genannten Abfallfraktionen, die am Entstehungsort getrennt eingesammelt werden, noch die unter der Abfallgruppe 20 02 derselben Verordnung genannten Abfälle.
 
 (22) „Gefährliche Abfälle“ im Sinne dieser Verordnung sind gefährliche Abfälle gemäß der Abfallverzeichnis-Verordnung.
 
@@ -107,6 +123,8 @@
 (27) „Rauchgasentschwefelungseinrichtung“ ist eine aus einer Abgasreinigungseinrichtung oder einer Kombination von Abgasreinigungseinrichtungen bestehende Einrichtung zur Senkung der Schwefeloxid-Emissionen einer Feuerungsanlage.
 
 (28) „Schwefelabscheidegrad“ im Sinne dieser Verordnung ist das Verhältnis der Schwefelmenge, die von einer Feuerungsanlage in einem bestimmten Zeitraum nicht in die Luft abgeleitet wird, zu der Schwefelmenge des Brennstoffs, der im gleichen Zeitraum in die Feuerungsanlage eingebracht und verbraucht wird, angegeben als Prozentsatz.
+
+Hinweis der Schriftleitung: Abfallverzeichnis-Verordnung vom 10. Dezember 2001 (BGBl. I S. 3379), die zuletzt durch Artikel 5 Absatz 22 des Gesetzes vom 24. Februar 2012 (BGBl. I S. 212) geändert worden ist.
 
 ## Abschnitt 2: Anforderungen an die Errichtung, die Beschaffenheit und den Betrieb
 
@@ -134,6 +152,16 @@
 
 2. Entnahme von repräsentativen Proben und Kontrolle der entnommenen Proben, um zu überprüfen, ob die Abfälle den Angaben nach Absatz 2 entsprechen und den zuständigen Behörden die Feststellung der Art der behandelten Abfälle zu ermöglichen; die Proben sind vor dem Abladen zu entnehmen, sofern dies nicht mit unverhältnismäßigem Aufwand verbunden ist.
 
+Die Proben gemäß Satz 1 Nummer 2 sind nach der Verbrennung oder Mitverbrennung des betreffenden Abfalls mindestens einen Monat lang aufzubewahren. Die Verträglichkeit von flüssigen oder gasförmigen gefährlichen Abfällen ist zu überprüfen, bevor sie mit anderen flüssigen oder gasförmigen Abfällen oder mit Wasser vermischt oder vermengt werden. Die Verträglichkeit ist durch Prüfmaßnahmen und Tests sicherzustellen, um unerwünschte oder potenziell gefährliche chemische Reaktionen zwischen Abfällen, insbesondere Polymerisation, Gasentwicklung, exotherme Reaktion und Zersetzung, beim Mischen oder Vermengen auszuschließen. Die Verträglichkeitsprüfungen sind risikobasiert durchzuführen. Zu berücksichtigen sind bei Verträglichkeitsprüfungen beispielsweise
+
+1. die gefährlichen Eigenschaften des Abfalls,
+
+2. die vom Abfall ausgehenden Risiken in Bezug auf Prozesssicherheit, Arbeitssicherheit und Umweltauswirkungen,
+
+3. der Umgang im Brandfall sowie
+
+4. die Informationen des früheren Abfallbesitzers oder der früheren Abfallbesitzer.
+
 (4) Der Betreiber der Anlage hat vor der Annahme des Abfalls in der Abfallverbrennungs- oder -mitverbrennungsanlage die Masse einer jeden Abfallart gemäß der Abfallverzeichnis-Verordnung zu bestimmen.
 
 (5) Die zuständige Behörde kann auf Antrag des Betreibers für Abfallverbrennungs- oder -mitverbrennungsanlagen Ausnahmen von den Absätzen 2 bis 4 zulassen, wenn diese Anlagen
@@ -153,6 +181,8 @@
 2. innerhalb seines Auslegungsbereichs betrieben wird und
 
 3. so gewartet wird, dass seine optimale Verfügbarkeit gewährleistet ist.
+
+Zur Verbesserung der allgemeinen Umweltleistung hat der Betreiber einer in Anhang 1 der Verordnung über genehmigungsbedürftige Anlagen in Spalte d mit dem Buchstaben E gekennzeichneten Anlage ein Umweltmanagementsystem nach Anlage 6 einzuführen, das die Anlage umfasst, und unter Berücksichtigung der Richtlinie VDI 3460 Blatt 1, Ausgabe Februar 2014, anzuwenden. Zur Verbesserung der gesamten Umweltleistung der Abfallverbrennungs- oder -mitverbrennungsanlage und zur Reduzierung der Emissionen in die Luft ist der Aufbau und die Implementierung von Betriebsverfahren zu berücksichtigen, um das An- und Abfahren auf das technisch notwendige Mindestmaß zu begrenzen.
 
 (2) Der Betreiber hat eine Abfallverbrennungsanlage für feste Abfälle oder Stoffe nach § 1 Absatz 1 vor Inbetriebnahme mit einem Bunker auszurüsten, der zur Vermeidung diffuser Emissionen mit einer Absaugung zu versehen ist und dessen abgesaugte Luft der Feuerung zuzuführen ist. Für den Fall, dass die Feuerung nicht in Betrieb ist, sind Maßnahmen zur Reinigung und Ableitung der abgesaugten Luft vorzusehen.
 
@@ -186,6 +216,8 @@
 
 2. in der Schlacke und in der Rostasche ein Gehalt an organisch gebundenem Gesamtkohlenstoff von weniger als 3 Prozent oder ein Glühverlust von weniger als 5 Prozent des Trockengewichtes eingehalten wird.
 
+Der Betreiber hat die Einhaltung der Anforderungen nach Nummer 2 mindestens alle drei Monate mithilfe einer Probenahme und einer Analyse in Übereinstimmung mit den hierfür geltenden internationalen oder nationalen Normen nachzuweisen und zu dokumentieren.
+
 (2) Soweit es zur Erfüllung der Anforderungen nach Absatz 1 erforderlich ist, sind die Abfälle oder Stoffe nach § 1 Absatz 1 vorzubehandeln. Die Vorbehandlung erfolgt in der Regel durch Zerkleinern oder Mischen oder durch das Öffnen von Einwegbehältnissen.
 
 (3) Entgegen den Anforderungen nach Absatz 2 sollen infektiöse krankenhausspezifische Abfälle in die Feuerung gebracht werden, ohne vorher mit anderen Abfallarten vermischt oder anderweitig vorbehandelt worden zu sein.
@@ -212,6 +244,8 @@
 
 2. nachgewiesen wird, dass durch die Änderung der Verbrennungsbedingungen keine größeren Abfallmengen und keine Abfälle mit einem höheren Gehalt an organischen Schadstoffen, insbesondere an polyzyklischen aromatischen Kohlenwasserstoffen, polyhalogenierten Dibenzodioxinen, polyhalogenierten Dibenzofuranen oder polyhalogenierten Biphenylen, entstehen, als unter den in den Absätzen 1 bis 3 festgelegten Bedingungen zu erwarten wären.
 
+Der Nachweis nach Satz 1 Nummer 2 ist zumindest einmal bei der Inbetriebnahme der Abfallverbrennungsanlage unter den geänderten Verbrennungsbedingungen durch Messungen oder durch ein von der zuständigen Behörde anerkanntes Gutachten zu erbringen. Die zuständigen Behörden haben Ausnahmegenehmigungen nach Satz 1 den zuständigen obersten Immissionsschutzbehörden der Länder zur Weiterleitung an die Europäische Kommission vorzulegen.
+
 (7) Für bestehende Anlagen gilt der Nachweis für ausreichende Verbrennungsbedingungen auch als erbracht, sofern zumindest einmal nach der Inbetriebnahme der Anlage durch Messungen nachgewiesen wird, dass keine höheren Emissionen, insbesondere an polyzyklischen aromatischen Kohlenwasserstoffen, polyhalogenierten Dibenzodioxinen, polyhalogenierten Dibenzofuranen oder polyhalogenierten Biphenylen, entstehen als bei den jeweils nach den Absätzen 1 bis 3 festgelegten Verbrennungsbedingungen.
 
 (8) Während des Anfahrens und bei drohender Unterschreitung der Mindesttemperatur müssen die Brenner mit Erdgas, Flüssiggas, Wasserstoff, gasförmigen Brennstoffen nach Nummer 1.2.2 des Anhangs 1 der Verordnung über genehmigungsbedürftige Anlagen, leichtem Heizöl oder sonstigen flüssigen Stoffen nach § 1 Absatz 1, soweit auf Grund ihrer Zusammensetzung keine anderen oder höheren Emissionen als bei der Verbrennung von leichtem Heizöl auftreten können, betrieben werden.
@@ -236,23 +270,117 @@
 
 2. die Emissionsgrenzwerte nach § 8 Absatz 1 für organische Stoffe, angegeben als Gesamtkohlenstoff, und für Kohlenmonoxid eingehalten werden.
 
+Die zuständigen Behörden haben Ausnahmegenehmigungen nach Satz 1 den zuständigen obersten Immissionsschutzbehörden der Länder zur Weiterleitung an die Europäische Kommission vorzulegen.
+
 ### § 8 — Emissionsgrenzwerte für Abfallverbrennungsanlagen
 
 (1) Abfallverbrennungsanlagen sind so zu errichten und zu betreiben, dass
 
-1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub5 mg/m3,b)organische Stoffe, angegeben als Gesamtkohlenstoff,10 mg/m3,c)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff,6 mg/m3,d)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff,0,9 mg/m3,e)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid,30 mg/m3,f)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid,120 mg/m3,g)Quecksilber und seine Verbindungen, angegeben als Quecksilber,0,01 mg/m3,h)Kohlenmonoxid50 mg/m3,i)Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird10 mg/m3; Gesamtstaub5 mg/m3, organische Stoffe, angegeben als Gesamtkohlenstoff,10 mg/m3, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff,6 mg/m3, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff,0,9 mg/m3, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid,30 mg/m3, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid,120 mg/m3, Quecksilber und seine Verbindungen, angegeben als Quecksilber,0,01 mg/m3, Kohlenmonoxid50 mg/m3, Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird10 mg/m3;
+1. kein Tagesmittelwert die folgenden Emissionsgrenzwerte überschreitet:
 
-2. kein Halbstundenmittelwert die folgenden Emissionsgrenzwerte überschreitet: a)Gesamtstaub20 mg/m3,b)organische Stoffe, angegeben als Gesamtkohlenstoff,20 mg/m3,c)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff,40 mg/m3,d)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff,4 mg/m3,e)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid,200 mg/m3,f)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid,400 mg/m3,g)Quecksilber und seine Verbindungen, angegeben als Quecksilber,0,035 mg/m3,h)Kohlenmonoxid100 mg/m3,i)Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird15 mg/m3; Gesamtstaub20 mg/m3, organische Stoffe, angegeben als Gesamtkohlenstoff,20 mg/m3, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff,40 mg/m3, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff,4 mg/m3, Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid,200 mg/m3, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid,400 mg/m3, Quecksilber und seine Verbindungen, angegeben als Quecksilber,0,035 mg/m3, Kohlenmonoxid100 mg/m3, Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird15 mg/m3;
+a)
+
+| Gesamtstaub | 5 mg/m³, |
+| --- | --- |
+
+b)
+
+| organische Stoffe, angegeben als Gesamtkohlenstoff, | 10 mg/m³, |
+| --- | --- |
+
+c)
+
+| gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, | 6 mg/m³, |
+| --- | --- |
+
+d)
+
+| gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, | 0,9 mg/m³, |
+| --- | --- |
+
+e)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, | 30 mg/m³, |
+| --- | --- |
+
+f)
+
+| Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, | 120 mg/m³, |
+| --- | --- |
+
+g)
+
+| Quecksilber und seine Verbindungen, angegeben als Quecksilber, | 0,01 mg/m³, |
+| --- | --- |
+
+h)
+
+| Kohlenmonoxid | 50 mg/m³, |
+| --- | --- |
+
+i)
+
+| Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird | 10 mg/m³; |
+| --- | --- |
+
+2. kein Halbstundenmittelwert die folgenden Emissionsgrenzwerte überschreitet:
+
+a)
+
+| Gesamtstaub | 20 mg/m³, |
+| --- | --- |
+
+b)
+
+| organische Stoffe, angegeben als Gesamtkohlenstoff, | 20 mg/m³, |
+| --- | --- |
+
+c)
+
+| gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, | 40 mg/m³, |
+| --- | --- |
+
+d)
+
+| gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, | 4 mg/m³, |
+| --- | --- |
+
+e)
+
+| Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, | 200 mg/m³, |
+| --- | --- |
+
+f)
+
+| Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, | 400 mg/m³, |
+| --- | --- |
+
+g)
+
+| Quecksilber und seine Verbindungen, angegeben als Quecksilber, | 0,035 mg/m³, |
+| --- | --- |
+
+h)
+
+| Kohlenmonoxid | 100 mg/m³, |
+| --- | --- |
+
+i)
+
+| Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird | 15 mg/m³; |
+| --- | --- |
 
 3. kein Mittelwert, der über die jeweilige Probenahmezeit gebildet ist, die Emissionsgrenzwerte nach Anlage 1 überschreitet.
 
 (2) Für bestehende Abfallverbrennungsanlagen gilt
 
-1. abweichend von Absatz 1 Nummer 1 Buchstabe c ein Emissionsgrenzwert für gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, von 8 mg/m3 für den Tagesmittelwert,
+1. abweichend von Absatz 1 Nummer 1 Buchstabe c ein Emissionsgrenzwert für gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, von 8 mg/m³ für den Tagesmittelwert,
 
-2. abweichend von Absatz 1 Nummer 1 Buchstabe e ein Emissionsgrenzwert für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, von 40 mg/m3 für den Tagesmittelwert und
+2. abweichend von Absatz 1 Nummer 1 Buchstabe e ein Emissionsgrenzwert für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, von 40 mg/m³ für den Tagesmittelwert und
 
-3. abweichend von Absatz 1 Nummer 1 Buchstabe f ein Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, von 150 mg/m3 für den Tagesmittelwert, sofern Selektive katalytische Reduktion (SCR) bei Anlagen, deren Feuerungswärmeleistung weniger als 50 MW beträgt, und die die selektive nicht-katalytische Reduktion anwenden (SNCR) sowie die vor dem 2. Mai 2013 genehmigt oder errichtet wurden, nicht anwendbar ist, gilt insoweit 180 mg/m3 für den Tagesmittelwert; für bestehende Abfallmitverbrennungsanlagen mit einer Feuerungswärmeleistung von 50 MW oder weniger gilt ein Emissionsgrenzwert von 180 mg/m3 für den Tagesmittelwert, soweit eine selektive katalytische Reduktion (SCR) nicht anwendbar ist.
+3. abweichend von Absatz 1 Nummer 1 Buchstabe f ein Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, von 150 mg/m³ für den Tagesmittelwert, sofern Selektive katalytische Reduktion (SCR) bei Anlagen, deren Feuerungswärmeleistung weniger als 50 MW beträgt, und die die selektive nicht-katalytische Reduktion anwenden (SNCR) sowie die vor dem 2. Mai 2013 genehmigt oder errichtet wurden, nicht anwendbar ist, gilt insoweit 180 mg/m³ für den Tagesmittelwert; für bestehende Abfallmitverbrennungsanlagen mit einer Feuerungswärmeleistung von 50 MW oder weniger gilt ein Emissionsgrenzwert von 180 mg/m³ für den Tagesmittelwert, soweit eine selektive katalytische Reduktion (SCR) nicht anwendbar ist.
+
+(3) Abweichend von Absatz 1 Nummer 1 Buchstabe b sind Abfallverbrennungsanlagen, die Abgase aus Anlagen zur Herstellung von Toluoldiisocyanat (TDI) und von Methylendiphenyldiisocyanat (MDI) nach Nummer 4.1.4 des Anhangs 1 der Verordnung über genehmigungsbedürftige Anlagen oder Abgase aus Anlagen zur Herstellung von 1,2-Dichlorethan und Vinylchlorid nach Nummer 4.1.6 des Anhangs 1 der Verordnung über genehmigungsbedürftige Anlagen verbrennen, so zu errichten und zu betreiben, dass ein Emissionsgrenzwert für organische Stoffe, angegeben als Gesamtkohlenstoff, ausgenommen staubförmige organische Stoffe, von 5 mg/m³ für den Tagesmittelwert eingehalten wird. Die Anforderung nach Absatz 1 Nummer 2 Buchstabe b bleibt unberührt.
 
 (4) Die Emissionen an Distickstoffmonoxid im Abgas sind bei Wirbelschichtfeuerungen oder bei Abfallverbrennungsanlagen, die eine selektive nichtkatalytische Reduktion mit Harnstoff verwenden, nach dem Stand der Technik zu mindern.
 
@@ -264,13 +392,25 @@
 
 3. zur Abgaskondensation.
 
+Soweit ausschließlich gasförmige Stoffe, die bei der Pyrolyse oder Vergasung von Abfällen entstehen, oder Altöle im Sinne von § 1a Absatz 1 der Altölverordnung in der Fassung der Bekanntmachung vom 16. April 2002 (BGBl. I S. 1368), die zuletzt durch Artikel 5 Absatz 14 des Gesetzes vom 24. Februar 2012 (BGBl. I S. 212) geändert worden ist, eingesetzt werden, beträgt der Bezugssauerstoffgehalt 3 Prozent.
+
 ### § 9 — Emissionsgrenzwerte für Abfallmitverbrennungsanlagen
 
 (1) Abfallmitverbrennungsanlagen sind so zu errichten und zu betreiben, dass folgende Emissionsgrenzwerte in den Abgasen eingehalten werden:
 
-1. die Emissionsgrenzwerte nach Anlage 3, sofern a)die Anlage nicht mehr als 25 Prozent der jeweils gefahrenen Feuerungswärmeleistung einer Abfallmitverbrennungslinie aus Mitverbrennungsstoffen erzeugt, undb)bei Einsatz gemischter Siedlungsabfälle nur aufbereitete gemischte Siedlungsabfälle eingesetzt werden, sowie die Anlage nicht mehr als 25 Prozent der jeweils gefahrenen Feuerungswärmeleistung einer Abfallmitverbrennungslinie aus Mitverbrennungsstoffen erzeugt, und bei Einsatz gemischter Siedlungsabfälle nur aufbereitete gemischte Siedlungsabfälle eingesetzt werden, sowie
+1. die Emissionsgrenzwerte nach Anlage 3, sofern
 
-2. die Emissionsgrenzwerte nach § 8 Absatz 1 und 2 und § 10 Absatz 1, sofern a)die Anlage mehr als 25 Prozent der jeweils gefahrenen Feuerungswärmeleistung einer Abfallmitverbrennungslinie aus Mitverbrennungsstoffen erzeugt oderb)bei Einsatz gemischter Siedlungsabfälle keine aufbereiteten gemischten Siedlungsabfälle eingesetzt werden. die Anlage mehr als 25 Prozent der jeweils gefahrenen Feuerungswärmeleistung einer Abfallmitverbrennungslinie aus Mitverbrennungsstoffen erzeugt oder bei Einsatz gemischter Siedlungsabfälle keine aufbereiteten gemischten Siedlungsabfälle eingesetzt werden.
+a) die Anlage nicht mehr als 25 Prozent der jeweils gefahrenen Feuerungswärmeleistung einer Abfallmitverbrennungslinie aus Mitverbrennungsstoffen erzeugt, und
+
+b) bei Einsatz gemischter Siedlungsabfälle nur aufbereitete gemischte Siedlungsabfälle eingesetzt werden, sowie
+
+2. die Emissionsgrenzwerte nach § 8 Absatz 1 und 2 und § 10 Absatz 1, sofern
+
+a) die Anlage mehr als 25 Prozent der jeweils gefahrenen Feuerungswärmeleistung einer Abfallmitverbrennungslinie aus Mitverbrennungsstoffen erzeugt oder
+
+b) bei Einsatz gemischter Siedlungsabfälle keine aufbereiteten gemischten Siedlungsabfälle eingesetzt werden.
+
+Mitverbrennungsstoffe sind dabei die eingesetzten Abfälle und Stoffe nach § 1 Absatz 1 sowie die für ihre Mitverbrennung zusätzlich benötigten Brennstoffe.
 
 (2) Für Anlagen zur Herstellung von Zementklinker oder Zementen oder für Anlagen zum Brennen von Kalkstein gemäß Nummer 2.3 oder 2.4 des Anhangs 1 der Verordnung über genehmigungsbedürftige Anlagen gelten die Regelungen in der Anlage 3 Nummer 2 auch dann, wenn abweichend von Absatz 1 Satz 1 Nummer 1 Buchstabe a der Anteil der Mitverbrennungsstoffe an der jeweils gefahrenen Feuerungswärmeleistung 25 Prozent übersteigt.
 
@@ -288,9 +428,15 @@
 
 (1) Abfallverbrennungsanlagen sind so zu errichten und zu betreiben, dass kein Jahresmittelwert folgende Emissionsgrenzwerte überschreitet:
 
-1. Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid,100 mg/m3,
+1.
 
-2. Quecksilber und seine Verbindungen, angegeben als Quecksilber,0,005 mg/m3.
+| Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, | 100 mg/m³, |
+| --- | --- |
+
+2.
+
+| Quecksilber und seine Verbindungen, angegeben als Quecksilber, | 0,005 mg/m³. |
+| --- | --- |
 
 (2) Abfallmitverbrennungsanlagen sind so zu errichten und zu betreiben, dass kein Jahresmittelwert die Emissionsgrenzwerte gemäß Anlage 3 Nummer 2.3, 3.1, 3.4, 3.5 oder 4.3 überschreitet.
 
@@ -319,6 +465,8 @@ Die Abgase sind in kontrollierter Weise so abzuleiten, dass ein ungestörter Abt
 (1) Wärme, die in Abfallverbrennungs- oder -mitverbrennungsanlagen entsteht und die nicht an Dritte abgegeben wird, ist in Anlagen des Betreibers zu nutzen, soweit dies nach Art und Standort dieser Anlagen technisch möglich und zumutbar ist. Der Betreiber hat, soweit aus entstehender Wärme, die nicht an Dritte abgegeben wird oder die nicht in Anlagen des Betreibers genutzt wird, eine elektrische Klemmenleistung von mehr als einem halben Megawatt erzeugbar ist, elektrischen Strom zu erzeugen.
 
 (2) Der Betreiber einer Abfallverbrennungsanlage, die in Anhang 1 der Verordnung über genehmigungsbedürftige Anlagen in Spalte d mit dem Buchstaben E gekennzeichnet ist, hat entweder den elektrischen Bruttowirkungsgrad, die Bruttoenergieeffizienz oder den Kesselwirkungsgrad für die Abfallverbrennungsanlage insgesamt oder für alle relevanten Teile der Abfallverbrennungsanlage zu bestimmen. Bei einer Abfallverbrennungsanlage, die keine bestehende Abfallverbrennungsanlage ist, oder nach jeder Änderung einer bestehenden Abfallverbrennungsanlage, die die Energieeffizienz erheblich beeinträchtigen könnte, wird der elektrische Bruttowirkungsgrad, die Bruttoenergieeffizienz oder der Kesselwirkungsgrad durch einen Leistungstest bei Volllastbetrieb bestimmt. Bei einer bestehenden Abfallverbrennungsanlage, die keinen Leistungstest durchgeführt hat, bei der eine Leistung unter Volllast aus technischen Gründen nicht erbracht werden kann, kann der elektrische Bruttowirkungsgrad, die Bruttoenergieeffizienz oder der Kesselwirkungsgrad unter Berücksichtigung der Auslegungswerte unter Leistungstestbedingungen bestimmt werden.
+
+(3) Die Einhaltung der Mindestanforderungen der Anlage 7 an die nach Absatz 2 ermittelten Energieeffizienzwerte sind der zuständigen Behörde nachzuweisen. Maßnahmen zur CO₂-Abscheidung sind als energetische Nutzung bei Abfallverbrennungsanlagen anzuerkennen. Von den Mindestanforderungen der Anlage 7 kann die zuständige Behörde auf Antrag Abweichungen zulassen, wenn die technischen Möglichkeiten und die Zumutbarkeit der Wärmenutzung nach Satz 1 bei der Verbrennung von gefährlichen Abfällen oder durch die Abgaszusammensetzung eingeschränkt oder nicht gegeben sind.
 
 ## Abschnitt 3: Messung und Überwachung
 
@@ -355,6 +503,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 3. die Temperaturen nach § 6 Absatz 1 oder Absatz 2 sowie § 7 Absatz 1 oder Absatz 2 und
 
 4. die zur Beurteilung des ordnungsgemäßen Betriebs erforderlichen Betriebsgrößen, insbesondere die Abgastemperatur, das Abgasvolumen, den Feuchtegehalt und den Druck.
+
+Der Betreiber hat hierzu die Abfallverbrennungs- oder -mitverbrennungsanlagen vor Inbetriebnahme mit geeigneten Messeinrichtungen und Messwertrechnern auszurüsten. Satz 1 Nummer 1 in Verbindung mit Satz 2 gilt nicht, soweit Emissionen einzelner Stoffe nach § 8 Absatz 1 Nummer 1 Buchstabe d oder nach Nummer 2.1, 2.3, 3.1, 3.2, 3.4, 3.5, 3.6 sowie 4.1 der Anlage 3 nachweislich auszuschließen oder allenfalls in geringen Konzentrationen zu erwarten sind und soweit die zuständige Behörde eine entsprechende Ausnahme erteilt hat. Hiervon ausgenommen sind die Emissionsmessungen für Kohlenmonoxid und organische Stoffe, angegeben als Gesamtkohlenstoff.
 
 (2) Messeinrichtungen für den Feuchtegehalt sind nicht notwendig, wenn das Abgas vor der Ermittlung der Massenkonzentration der Emissionen getrocknet wird.
 
@@ -414,7 +564,11 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 2. in Verbrennungsanlagen, die kontinuierlich bromhaltige Verbindungen in den Feuerraum einbringen.
 
+Für den Fall, dass der Maximalwert der periodischen Messungen nach den Sätzen 1 und 2 mit einem Vertrauensniveau von 50 Prozent nach der Richtlinie VDI 2448 Blatt 2, Ausgabe Juli 1997, den jeweiligen Emissionsgrenzwert nicht überschreitet, hat der Betreiber die Wiederholungsmessungen abweichend von den Sätzen 1 und 2 einmal jährlich durchführen zu lassen.
+
 (4) Die Messungen sind vorzunehmen, wenn die Anlage mit der höchsten Leistung betrieben wird, für die sie bei den während der Messung verwendeten Abfällen oder Stoffen nach § 1 Absatz 1 für den Dauerbetrieb zugelassen ist.
+
+(5) Zur Überwachung der Anforderungen nach § 8 Absatz 1 Nummer 3 ist die Probenahmedauer in Abhängigkeit des Probenahmeverfahrens und des Probenahmegeräts festzulegen. Dabei ist die Dauer der Probenahme mindestens auf einen Wert festzusetzen, der garantiert, dass die jeweils maßgebliche Nachweisgrenze überschritten wird. Für die in Anlage 1 Buchstabe d und e oder Anlage 2 genannten Stoffe soll die Bestimmungsgrenze des eingesetzten Analyseverfahrens nicht über 0,0005 ng WHO-TEFi/m³ Abgas liegen.
 
 (6) Abweichend von Absatz 3 Satz 1 sind die Messungen zur Überwachung der Anforderungen nach § 8 Absatz 1 Nummer 3 in Verbindung mit Anlage 1 Buchstabe e durch Langzeitprobenahme monatlich für den Zeitraum des jeweiligen Monats durchzuführen.
 
@@ -423,6 +577,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 1. die Emissionsgrenzwerte gemäß Anlage 1 Buchstabe d über einen Zeitraum von drei Jahren sicher eingehalten oder
 
 2. in einem Zeitraum von sechs Jahren nicht mehr als zwei Messwerte oberhalb der Emissionsgrenzwerte festgestellt
+
+wurden. Abweichend von Satz 2 kann die ausreichende Stabilität für Anlagen, die keine bestehenden Anlagen sind, angenommen werden, wenn die Emissionsgrenzwerte gemäß Anlage 1 Buchstabe d im Zeitraum von zwölf Monaten nach Inbetriebnahme bei jeder Messung alle zwei Monate sicher eingehalten wurden.
 
 (8) Die Messungen zur Überwachung der Anforderungen nach § 16 Absatz 8 durch Langzeitprobenahme sind monatlich für den Zeitraum des jeweiligen Monats durchzuführen.
 
@@ -478,6 +634,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 2. innerhalb eines Kalenderjahres 60 Stunden.
 
+Die Emissionsbegrenzung für den Gesamtstaub darf eine Massenkonzentration von 150 mg/m³ Abgas, gemessen als Halbstundenmittelwert, nicht überschreiten. § 4 Absatz 8 und 9, § 8 Absatz 5 sowie § 9 Absatz 4 gelten entsprechend.
+
 ### § 22 — Jährliche Berichte über Emissionen
 
 (1) Der Betreiber einer abfallmitverbrennenden Großfeuerungsanlage hat der zuständigen Behörde jährlich jeweils bis zum Ablauf des 30. April des Folgejahres für jede einzelne Anlage unter Beachtung von § 9 Absatz 4 Satz 4 Folgendes zu berichten:
@@ -494,7 +652,25 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 6. die jährlichen Betriebsstunden der Feuerungsanlage,
 
-7. den jährlichen Gesamtenergieeinsatz, in Terajoule pro Jahr, bezogen auf den unteren Heizwert, aufgeschlüsselt in die folgenden Brennstoffkategorien: a)Steinkohle,b)Braunkohle,c)Biobrennstoffe,d)Torf,e)andere feste Brennstoffe mit genauer Angabe der Bezeichnung des festen Brennstoffs,f)flüssige Brennstoffe,g)Erdgas,h)sonstige Gase mit genauer Angabe der Bezeichnung des Gases,i)die jeweils mitverbrannten Abfälle mit genauer Angabe der Bezeichnung jeder mitverbrannten Abfallart, Steinkohle, Braunkohle, Biobrennstoffe, Torf, andere feste Brennstoffe mit genauer Angabe der Bezeichnung des festen Brennstoffs, flüssige Brennstoffe, Erdgas, sonstige Gase mit genauer Angabe der Bezeichnung des Gases, die jeweils mitverbrannten Abfälle mit genauer Angabe der Bezeichnung jeder mitverbrannten Abfallart,
+7. den jährlichen Gesamtenergieeinsatz, in Terajoule pro Jahr, bezogen auf den unteren Heizwert, aufgeschlüsselt in die folgenden Brennstoffkategorien:
+
+a) Steinkohle,
+
+b) Braunkohle,
+
+c) Biobrennstoffe,
+
+d) Torf,
+
+e) andere feste Brennstoffe mit genauer Angabe der Bezeichnung des festen Brennstoffs,
+
+f) flüssige Brennstoffe,
+
+g) Erdgas,
+
+h) sonstige Gase mit genauer Angabe der Bezeichnung des Gases,
+
+i) die jeweils mitverbrannten Abfälle mit genauer Angabe der Bezeichnung jeder mitverbrannten Abfallart,
 
 8. den Schwefelgehalt von Brennstoffen bei Feuerungsanlagen, die schwefelreiche einheimische feste Brennstoffe einsetzen, und den erzielten Schwefelabscheidegrad, gemittelt über jeden Monat; zusätzlich den erzielten Jahresmittelwert des Entschwefelungsgrades der Rauchgasentschwefelungseinrichtung bei Feuerungsanlagen, auf die Nummer 3.3 der Anlage 3 auch im Hinblick auf den Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung anzuwenden ist, und im ersten Jahr der Anwendung von Nummer 3.3 der Anlage 3 auch die technische Begründung dafür, warum die Einhaltung der sich aus Nummer 3.1 der Anlage 3 ergebenden Regelemissionsgrenzwerte nicht durchführbar ist,
 
@@ -514,6 +690,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 3. eine Beurteilung der Verbrennungsbedingungen.
 
+Satz 1 gilt nicht für solche Angaben, aus denen Rückschlüsse auf Betriebs- oder Geschäftsgeheimnisse gezogen werden können. Die zuständige Behörde legt Art und Form der Veröffentlichung fest.
+
 (2) Die nach Landesrecht zuständigen obersten Landesbehörden oder die von ihnen bestimmten Behörden haben eine Liste von Abfallverbrennungs- und -mitverbrennungsanlagen mit einer Nennkapazität von weniger als zwei Tonnen pro Stunde zu erstellen und die Liste der Öffentlichkeit zugänglich zu machen. Zur Erfüllung der Berichtspflicht an die Europäische Kommission haben die nach Landesrecht zuständigen obersten Landesbehörden oder die von ihnen bestimmten Behörden dem Umweltbundesamt diese Liste in geeigneter elektronischer Form zu übermitteln. Das Umweltbundesamt darf Vorgaben zum Format der zu übermittelnden Daten machen.
 
 ### § 24 — Zulassung von Ausnahmen
@@ -526,7 +704,13 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 3. die Ableitungshöhe nach der Technischen Anleitung zur Reinhaltung der Luft auch für den als Ausnahme zugelassenen Emissionsgrenzwert ausgelegt ist, es sei denn, auch insoweit liegen die Voraussetzungen der Nummer 1 vor, und
 
-4. die Anforderungen folgender Richtlinien eingehalten werden: a)Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3, L 127 vom 26.5.2009, S. 24) (Abfallrahmenrichtlinie),b)Richtlinie 96/59/EG des Rates vom 16. September 1996 über die Beseitigung polychlorierter Biphenyle und polychlorierter Terphenyle (PCB/PCT) (ABl. L 243 vom 24.9.1996, S. 31), die durch die Verordnung (EG) Nr. 596/2009 (ABl. L 188 vom 18.7.2009, S. 14) geändert worden ist, undc)Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (Neufassung) (ABl. L 334 vom 17.12.2010, S. 17). Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3, L 127 vom 26.5.2009, S. 24) (Abfallrahmenrichtlinie), Richtlinie 96/59/EG des Rates vom 16. September 1996 über die Beseitigung polychlorierter Biphenyle und polychlorierter Terphenyle (PCB/PCT) (ABl. L 243 vom 24.9.1996, S. 31), die durch die Verordnung (EG) Nr. 596/2009 (ABl. L 188 vom 18.7.2009, S. 14) geändert worden ist, und Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (Neufassung) (ABl. L 334 vom 17.12.2010, S. 17).
+4. die Anforderungen folgender Richtlinien eingehalten werden:
+
+a) Richtlinie 2008/98/EG des Europäischen Parlaments und des Rates vom 19. November 2008 über Abfälle und zur Aufhebung bestimmter Richtlinien (ABl. L 312 vom 22.11.2008, S. 3, L 127 vom 26.5.2009, S. 24) (Abfallrahmenrichtlinie),
+
+b) Richtlinie 96/59/EG des Rates vom 16. September 1996 über die Beseitigung polychlorierter Biphenyle und polychlorierter Terphenyle (PCB/PCT) (ABl. L 243 vom 24.9.1996, S. 31), die durch die Verordnung (EG) Nr. 596/2009 (ABl. L 188 vom 18.7.2009, S. 14) geändert worden ist, und
+
+c) Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (Neufassung) (ABl. L 334 vom 17.12.2010, S. 17).
 
 (2) Abweichend von § 4 Absatz 2 kann die zuständige Behörde Abfallverbrennungsanlagen ohne Abfallbunker oder eine zum Teil offene Bunkerbauweise in Verbindung mit einer gezielten Luftabsaugung zulassen, wenn durch bauliche oder betriebliche Maßnahmen oder auf Grund der Beschaffenheit der Abfälle oder Stoffe nach § 1 Absatz 1 die Entstehung von Staub- und Geruchsemissionen so gering wie möglich gehalten wird.
 
@@ -535,6 +719,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 1. Personen, deren Belange durch die Ausnahme berührt werden, sowie
 
 2. Vereinigungen, welche die Anforderungen von § 3 Absatz 1 oder § 2 Absatz 2 des Umwelt-Rechtsbehelfsgesetzes erfüllen.
+
+Gründe für die Zulassung von Ausnahmen und damit verbundener Auflagen sind im Genehmigungsbescheid oder im Zulassungsbescheid zu dokumentieren. Gründe für die Zulassung von Ausnahmen und damit verbundener Auflagen sind der Öffentlichkeit zugänglich zu machen.
 
 (4) Soweit in Übereinstimmung mit der Richtlinie 2010/75/EU Ausnahmen zugelassen werden, die zu einer Berichtspflicht an die Europäische Kommission führen, hat die zuständige Behörde unverzüglich eine Ausfertigung der Ausnahmegenehmigung nach Absatz 1 dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz zur Weiterleitung an die Europäische Kommission zuzuleiten.
 
@@ -614,6 +800,8 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 2. die Anforderungen aus § 3 Absatz 1 Satz 2, § 4 Absatz 1 Satz 5, § 10 Absatz 1 und § 13 Absatz 3 für bestehende Anlagen
 
+ab dem 4. Dezember 2025. Satz 2 gilt entsprechend. Abweichend von den Sätzen 1 und 3 gelten die Anforderungen des § 10 Absatz 1 für bestehende Anlagen mit einer Feuerungswärmeleistung von 50 Megawatt oder weniger ab dem 4. Dezember 2028. Satz 2 gilt entsprechend.
+
 (2) Für bestehende abfallmitverbrennende Großfeuerungsanlagen gelten die Anforderungen dieser Verordnung ab dem 18. August 2021. Bis dahin gelten die Anforderungen der Verordnung über die Verbrennung und Mitverbrennung von Abfällen in der Fassung vom 2. Mai 2013. Abweichend von Satz 1 ist für Anlagen in Verbindung mit § 17 Absatz 5 die Einhaltung von jahresbezogenen Emissionsgrenzwerten erstmalig ab dem Kalenderjahr nachzuweisen, das auf den in Satz 1 festgelegten Stichtag folgt.
 
 (3) Für bestehende abfallmitverbrennende Feuerungsanlagen gelten die Anforderungen dieser Verordnung ab dem 1. Januar 2025. Bis dahin gelten die Anforderungen der Verordnung über die Verbrennung und Mitverbrennung von Abfällen in der Fassung vom 2. Mai 2013.
@@ -626,41 +814,387 @@ Der Betreiber hat vor Inbetriebnahme einer Anlage für die Messungen zur Festste
 
 (7) Soweit eine am 15. Februar 2024 bestehende Genehmigung strengere Anforderungen enthält, gehen die Anforderungen der Genehmigung vor.
 
-### Anlage 1 — (zu § 8 Absatz 1, § 18 Absatz 5 und 6 und § 20 Absatz 1)
+### Anlage 1 — (zu § 8 Absatz 1, § 18 Absatz 5 und 6 und § 20 Absatz 1) Emissionsgrenzwerte für Schwermetalle und krebserzeugende Stoffe
+
+(Fundstelle: BGBl. I 2013, 1057; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Für die in den Buchstaben a bis d genannten Schwermetalle und krebserzeugenden Stoffe gelten folgende Emissionsgrenzwerte:
 
-a) Cadmium und seine Verbindungen, angegeben als Cadmium, Thallium und seine Verbindungen, angegeben als Thallium,,aa)in kohlegefeuerten abfallmitverbrennenden Großfeuerungsanlagen mit einer Feuerungswärmeleistung von aaa)50 MW bis wenigerinsgesamtals 300 MW:0,012 mg/m³,bbb)300 MW oder mehr:insgesamt0,006 mg/m³,bb)in mit Biobrennstoffen gefeuertenabfallmitverbrennendenGroßfeuerungsanlagen:insgesamt0,005 mg/m³,cc)in Anlagen nach Anlage 3 Nummer 2:insgesamt0,05 mg/m³,dd)in allen anderen Verbrennungs- und Mitverbrennungsanlagen:insgesamt0,02 mg/m³, in kohlegefeuerten abfallmitverbrennenden Großfeuerungsanlagen mit einer Feuerungswärmeleistung von aaa)50 MW bis wenigerinsgesamtals 300 MW:0,012 mg/m³,bbb)300 MW oder mehr:insgesamt0,006 mg/m³, 50 MW bis wenigerinsgesamtals 300 MW:0,012 mg/m³, 300 MW oder mehr:insgesamt0,006 mg/m³, in mit Biobrennstoffen gefeuertenabfallmitverbrennendenGroßfeuerungsanlagen:insgesamt0,005 mg/m³, in Anlagen nach Anlage 3 Nummer 2:insgesamt0,05 mg/m³, in allen anderen Verbrennungs- und Mitverbrennungsanlagen:insgesamt0,02 mg/m³,
+a)
 
-b) Antimon und seine Verbindungen, angegeben als Antimon, Arsen und seine Verbindungen, angegeben als Arsen, Blei und seine Verbindungen, angegeben als Blei, Chrom und seine Verbindungen, angegeben als Chrom, Cobalt und seine Verbindungen, angegeben als Cobalt, Kupfer und seine Verbindungen, angegeben als Kupfer, Mangan und seine Verbindungen, angegeben als Mangan, Nickel und seine Verbindungen, angegeben als Nickel, Vanadium und seine Verbindungen, angegeben als Vanadium, Zinn und seine Verbindungen, angegeben als Zinn,aa)in kohlegefeuerten abfallmit-verbrennenden Großfeue-rungsanlagen mit einerFeuerungswärmeleistungvon 300 MW oder mehr:insgesamt0,2 mg/m³,bb)in mit Biobrennstoffen gefeuerten abfallmitverbrennendenGroßfeuerungsanlagen:insgesamt0,3 mg/m³,cc)in Anlagen nach Anlage 3 Nummer 2:insgesamt0,5 mg/m³,dd)in allen anderen Verbrennungs- und Mitverbrennungsanlagen:insgesamt0,3 mg/m³, in kohlegefeuerten abfallmit-verbrennenden Großfeue-rungsanlagen mit einerFeuerungswärmeleistungvon 300 MW oder mehr:insgesamt0,2 mg/m³, in mit Biobrennstoffen gefeuerten abfallmitverbrennendenGroßfeuerungsanlagen:insgesamt0,3 mg/m³, in Anlagen nach Anlage 3 Nummer 2:insgesamt0,5 mg/m³, in allen anderen Verbrennungs- und Mitverbrennungsanlagen:insgesamt0,3 mg/m³,
+| Cadmium und seine Verbindungen, angegeben als Cadmium, Thallium und seine Verbindungen, angegeben als Thallium, | , |
+| --- | --- |
 
-c) Arsen und seine Verbindungen (außer Arsenwasserstoff),angegeben als Arsen, Benzo(a)pyren, Cadmium und seine Verbindungen, angegeben als Cadmium, wasserlösliche Cobaltverbindungen, angegeben als Cobalt, Chrom(VI)verbindungen (außer Bariumchromat und Bleichromat), angegeben als Chrominsgesamt 0,05 mg/m3oder Arsen und seine Verbindungen, angegeben als Arsen, Benzo(a)pyren, Cadmium und seine Verbindungen, angegeben als Cadmium, Cobalt und seine Verbindungen, angegeben als Cobalt, Chrom und seine Verbindungen, angegeben als Chrom,insgesamt 0,05 mg/m3 und
+aa) in kohlegefeuerten abfallmitverbrennenden Großfeuerungsanlagen mit einer Feuerungswärmeleistung von
 
-d) Dioxine, Furane und polychlorierte Biphenyle gemäß Anlage 2aa)in abfallmitverbrennendenGroßfeuerungsanlagen:insgesamt0,03 ng/m³,bb)in Anlagen nach Anlage 3 Nummer 2:insgesamt0,1 ng/m³,cc)in allen bestehenden Verbrennungs- und Mitverbrennungsanlagen, die keine abfallmitverbrennenden Großfeuerungsanlagen oder Anlagen nach Anlage 3 Nummer 2 sind:insgesamt0,08 ng/m³,dd)in allen anderen Verbrennungs- und Mitverbrennungsanlagen:insgesamt0,06 ng/m³, in abfallmitverbrennendenGroßfeuerungsanlagen:insgesamt0,03 ng/m³, in Anlagen nach Anlage 3 Nummer 2:insgesamt0,1 ng/m³, in allen bestehenden Verbrennungs- und Mitverbrennungsanlagen, die keine abfallmitverbrennenden Großfeuerungsanlagen oder Anlagen nach Anlage 3 Nummer 2 sind:insgesamt0,08 ng/m³, in allen anderen Verbrennungs- und Mitverbrennungsanlagen:insgesamt0,06 ng/m³,
+aaa)
 
-e) Dioxine, Furane und polychlorierte Biphenyle gemäß Anlage 2 aa)in bestehenden Abfallverbrennungsanlagen:insgesamt0,1 ng/m³,bb)in anderen Abfallverbrennungsanlagen:insgesamt0,08 ng/m³. in bestehenden Abfallverbrennungsanlagen:insgesamt0,1 ng/m³, in anderen Abfallverbrennungsanlagen:insgesamt0,08 ng/m³.
+| 50 MW bis weniger | insgesamt |
+| --- | --- |
+| als 300 MW: | 0,012 mg/m³, |
 
-### Anlage 2 — (zu Anlage 1 Buchstabe d und e)
+bbb)
 
-### Anlage 2a — (zu § 18 Absatz 3)
+| 300 MW oder mehr: | insgesamt |
+| --- | --- |
+| 0,006 mg/m³, |  |
+
+bb)
+
+| in mit Biobrennstoffen gefeuerten abfallmitverbrennenden Großfeuerungsanlagen: | insgesamt |
+| --- | --- |
+| 0,005 mg/m³, |  |
+
+cc)
+
+| in Anlagen nach Anlage 3 Nummer 2: | insgesamt |
+| --- | --- |
+| 0,05 mg/m³, |  |
+
+dd)
+
+| in allen anderen Verbrennungs- und Mitverbrennungsanlagen: | insgesamt |
+| --- | --- |
+| 0,02 mg/m³, |  |
+
+b)
+
+| Antimon und seine Verbindungen, angegeben als Antimon, Arsen und seine Verbindungen, angegeben als Arsen, Blei und seine Verbindungen, angegeben als Blei, Chrom und seine Verbindungen, angegeben als Chrom, Cobalt und seine Verbindungen, angegeben als Cobalt, Kupfer und seine Verbindungen, angegeben als Kupfer, Mangan und seine Verbindungen, angegeben als Mangan, Nickel und seine Verbindungen, angegeben als Nickel, Vanadium und seine Verbindungen, angegeben als Vanadium, Zinn und seine Verbindungen, angegeben als Zinn, |  |
+| --- | --- |
+
+aa)
+
+| in kohlegefeuerten abfallmit- verbrennenden Großfeue- rungsanlagen mit einer Feuerungswärmeleistung von 300 MW oder mehr: | insgesamt |
+| --- | --- |
+| 0,2 mg/m³, |  |
+
+bb)
+
+| in mit Biobrennstoffen gefeuerten abfallmitverbrennenden Großfeuerungsanlagen: | insgesamt |
+| --- | --- |
+| 0,3 mg/m³, |  |
+
+cc)
+
+| in Anlagen nach Anlage 3 Nummer 2: | insgesamt |
+| --- | --- |
+| 0,5 mg/m³, |  |
+
+dd)
+
+| in allen anderen Verbrennungs- und Mitverbrennungsanlagen: | insgesamt |
+| --- | --- |
+| 0,3 mg/m³, |  |
+
+c)
+
+| Arsen und seine Verbindungen (außer Arsenwasserstoff), angegeben als Arsen, Benzo(a)pyren, Cadmium und seine Verbindungen, angegeben als Cadmium, wasserlösliche Cobaltverbindungen, angegeben als Cobalt, Chrom(VI)verbindungen (außer Bariumchromat und Bleichromat), angegeben als Chrom | insgesamt 0,05 mg/m³ |
+| --- | --- |
+
+| oder Arsen und seine Verbindungen, angegeben als Arsen, Benzo(a)pyren, Cadmium und seine Verbindungen, angegeben als Cadmium, Cobalt und seine Verbindungen, angegeben als Cobalt, Chrom und seine Verbindungen, angegeben als Chrom, | insgesamt 0,05 mg/m³ |
+| --- | --- |
+
+und
+
+d)
+
+| Dioxine, Furane und polychlorierte Biphenyle gemäß Anlage 2 |  |
+| --- | --- |
+
+aa)
+
+| in abfallmitverbrennenden Großfeuerungsanlagen: | insgesamt |
+| --- | --- |
+| 0,03 ng/m³, |  |
+
+bb)
+
+| in Anlagen nach Anlage 3 Nummer 2: | insgesamt |
+| --- | --- |
+| 0,1 ng/m³, |  |
+
+cc)
+
+| in allen bestehenden Verbrennungs- und Mitverbrennungsanlagen, die keine abfallmitverbrennenden Großfeuerungsanlagen oder Anlagen nach Anlage 3 Nummer 2 sind: | insgesamt |
+| --- | --- |
+| 0,08 ng/m³, |  |
+
+dd)
+
+| in allen anderen Verbrennungs- und Mitverbrennungsanlagen: | insgesamt |
+| --- | --- |
+| 0,06 ng/m³, |  |
+
+e) Dioxine, Furane und polychlorierte Biphenyle gemäß Anlage 2
+
+aa)
+
+| in bestehenden Abfallverbrennungsanlagen: | insgesamt |
+| --- | --- |
+| 0,1 ng/m³, |  |
+
+bb)
+
+| in anderen Abfallverbrennungsanlagen: | insgesamt |
+| --- | --- |
+| 0,08 ng/m³. |  |
+
+### Anlage 2 — (zu Anlage 1 Buchstabe d und e) Äquivalenzfaktoren – polychlorierte Dibenzodioxine, Dibenzofurane und dl-PCB
+
+(Fundstelle: BGBl. I 2013, 1058; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Für den nach Anlage 1 zu bildenden Summenwert für polychlorierte Dibenzodioxine, Dibenzofurane und dl-PCB sind die im Abgas ermittelten Konzentrationen der nachstehend genannten Dioxine, Furane und dl-PCB mit den angegebenen Äquivalenzfaktoren zu multiplizieren und zu summieren.
+
+| Stoff | Äquivalenzfaktor |  |
+| --- | --- | --- |
+| Polychlorierte Dibenzodioxine (PCDD) | WHO-TEF 2005 |  |
+| 2,3,7,8 | – Tetrachlordibenzodioxin (TCDD) | 1 |
+| 1,2,3,7,8 | – Pentachlordibenzodioxin (PeCDD) | 1 |
+| 1,2,3,4,7,8 | – Hexachlordibenzodioxin (HxCDD) | 0,1 |
+| 1,2,3,7,8,9 | – Hexachlordibenzodioxin (HxCDD) | 0,1 |
+| 1,2,3,6,7,8 | – Hexachlordibenzodioxin (HxCDD) | 0,1 |
+| 1,2,3,4,6,7,8 | – Heptachlordibenzodioxin (HpCDD) | 0,01 |
+| Octachlordibenzodioxin (OCDD) | 0,0003 |  |
+| Polychlorierte Dibenzofurane (PCDF) | WHO-TEF 2005 |  |
+| 2,3,7,8 | – Tetrachlordibenzofuran (TCDF) | 0,1 |
+| 2,3,4,7,8 | – Pentachlordibenzofuran (PeCDF) | 0,3 |
+| 1,2,3,7,8 | – Pentachlordibenzofuran (PeCDF) | 0,03 |
+| 1,2,3,4,7,8 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 1,2,3,7,8,9 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 1,2,3,6,7,8 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 2,3,4,6,7,8 | – Hexachlordibenzofuran (HxCDF) | 0,1 |
+| 1,2,3,4,6,7,8 | – Heptachlordibenzofuran (HpCDF) | 0,01 |
+| 1,2,3,4,7,8,9 | – Heptachlordibenzofuran (HpCDF) | 0,01 |
+| Octachlordibenzofuran (OCDF) | 0,0003 |  |
+| Polychlorierte Biphenyle | WHO-TEF 2005 |  |
+| Non ortho PCB |  |  |
+| PCB 77 | 0,0001 |  |
+| PCB 81 | 0,0003 |  |
+| PCB 126 | 0,1 |  |
+| PCB 169 | 0,03 |  |
+| Mono ortho PCB |  |  |
+| PCB 105 | 0,00003 |  |
+| PCB 114 | 0,00003 |  |
+| PCB 118 | 0,00003 |  |
+| PCB 123 | 0,00003 |  |
+| PCB 156 | 0,00003 |  |
+| PCB 157 | 0,00003 |  |
+| PCB 167 | 0,00003 |  |
+| PCB 189 | 0,00003 |  |
+
+### Anlage 2a — (zu § 18 Absatz 3) Zu ermittelnde polybromierte Dibenzo-p-dioxine und Furane
+
+(Fundstelle: BGBl. 2024 I Nr. 43, S. 10)
 
 Für die nach § 18 Absatz 3 zu ermittelnden polybromierten Dibenzodioxine und ‑furane sind die Konzentrationen der nachstehend genannten Dioxine und Furane im Abgas zu ermitteln.
 
-### Anlage 3 — (zu § 9, § 10 Absatz 2, § 16 Absatz 1 und 4, § 17 Absatz 1 und 5, § 18 Absatz 2, § 19 Absatz 2, § 21 Absatz 3 und § 22 Absatz 1)
+Polybromierte Dibenzodioxine (PBDD)
+
+| 2,3,7,8- | Tetrabromdibenzodioxin (TBDD) |
+| --- | --- |
+| 1,2,3,7,8- | Pentabromdibenzodioxin (PeBDD) |
+| 1,2,3,4,7,8- | Hexabromdibenzo-p-dioxin (HxBDD) |
+| 1,2,3,7,8,9- | Hexabromdibenzodioxin (HxBDD) |
+| 1,2,3,6,7,8- | Hexabromdibenzodioxin (HxBDD) |
+
+Polybromierte Dibenzofurane (PBDF)
+
+| 2,3,7,8- | Tetrabromdibenzofuran (TBDF) |
+| --- | --- |
+| 1,2,3,7,8- | Pentabromdibenzofuran (PeBDF) |
+| 2,3,4,7,8- | Pentabromdibenzofuran (PeBDF) |
+
+### Anlage 3 — (zu § 9, § 10 Absatz 2, § 16 Absatz 1 und 4, § 17 Absatz 1 und 5, § 18 Absatz 2, § 19 Absatz 2, § 21 Absatz 3 und § 22 Absatz 1) Emissionsgrenzwerte für die Mitverbrennung von Abfällen
+
+(Fundstelle: BGBl. I 2013, 1059 - 1065; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Die Anlage 3 dient der Festlegung von Emissionsgrenzwerten für Abfallmitverbrennungsanlagen. Wenn in dieser Anlage für bestimmte Emissionsparameter ein fester Emissionsgrenzwert oder ein fester Bezugssauerstoffgehalt bereits vorgegeben wird, ersetzt dieser Emissionsgrenzwert oder Bezugssauerstoffgehalt die rechnerische Ermittlung des Emissionsgrenzwerts oder des Bezugssauerstoffgehalts für diesen Emissionsparameter. Die in dieser Anlage vorgegebenen festen Emissionsgrenzwerte gelten für die jeweiligen Abfallmitverbrennungsanlagen unter Berücksichtigung der dort genannten Ausnahmen.
 
-1. Rechnerische Festlegung der Emissionsgrenzwerte für die Mitverbrennung von Abfällen Soweit in dieser Anlage keine festen Emissionsgrenzwerte oder feste Bezugssauerstoffgehalte vorgegeben sind, ist die folgende Formel (Mischungsregel) anzuwenden. Die Mischungsregel ist zur Berechnung der Emissionsgrenzwerte für jeden unter § 8 Absatz 1 geregelten Emissionsparameter sowie zur Berechnung des Bezugssauerstoffgehalts anzuwenden. Emissionsparameter im Sinne dieser Anlage sind die in § 8 Absatz 1 aufgeführten Schadstoffe, für die Jahresmittelwerte, Tagesmittelwerte, Halbstundenmittelwerte oder Mittelwerte über die jeweilige Probenahmezeit festgelegt sind.VAbfall:Abgasstrom, der bei der Verbrennung des höchstzulässigen Anteils der Abfälle oder Stoffe nach § 1 Absatz 1 einschließlich des für die Verbrennung dieser Stoffe zusätzlich benötigten Brennstoffs entsteht. Beträgt der zulässige Anteil der Abfälle oder Stoffe nach § 1 Absatz 1 weniger als 10 Prozent an der unverändert zugrunde gelegten Gesamtfeuerungswärmeleistung einer Mitverbrennungsanlage, so ist der zugehörige Abgasstrom anhand einer angenommenen Menge von 10 Prozent dieser Abfälle oder Stoffe nach § 1 Absatz 1 zu berechnen.VVerfahren:Verbleibender Teil des normierten Abgasstroms.CAbfall:Emissionsgrenzwert für die in § 8 Absatz 1 aufgeführten Emissionsparameter oder Bezugssauerstoffgehalt für die in § 8 Absatz 5 festgelegten Bezugssauerstoffgehalte.CVerfahren:Emissionswert und Bezugssauerstoffgehalt gemäß den Tabellen in diesem Anhang. Für alle anderen Emissionsparameter, für die in diesem Anhang keine festen Emissionsgrenzwerte oder festen Bezugssauerstoffgehalte vorgegeben werden, gelten die nach den einschlägigen Vorschriften – wie 13. BImSchV oder TA Luft – bei der Verbrennung der üblicherweise zugelassenen Brennstoffe festgelegten Emissionswerte bzw. Bezugssauerstoffgehalte. Bestehen solche Vorgaben nicht, so sind die in der Genehmigung festgelegten Emissionsbegrenzungen bzw. Bezugssauerstoffgehalte zu verwenden. Fehlen derartige Festlegungen, sind die tatsächlichen Emissionen oder Sauerstoffgehalte beim Betrieb der Anlage ohne Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zugrunde zu legen.C:Berechneter Emissionsgrenzwert oder berechneter Bezugssauerstoffgehalt für Mitverbrennungsanlagen, der sich aus der Anwendung der oben aufgeführten Formel ergibt. Abgasstrom, der bei der Verbrennung des höchstzulässigen Anteils der Abfälle oder Stoffe nach § 1 Absatz 1 einschließlich des für die Verbrennung dieser Stoffe zusätzlich benötigten Brennstoffs entsteht. Beträgt der zulässige Anteil der Abfälle oder Stoffe nach § 1 Absatz 1 weniger als 10 Prozent an der unverändert zugrunde gelegten Gesamtfeuerungswärmeleistung einer Mitverbrennungsanlage, so ist der zugehörige Abgasstrom anhand einer angenommenen Menge von 10 Prozent dieser Abfälle oder Stoffe nach § 1 Absatz 1 zu berechnen. Verbleibender Teil des normierten Abgasstroms. Emissionsgrenzwert für die in § 8 Absatz 1 aufgeführten Emissionsparameter oder Bezugssauerstoffgehalt für die in § 8 Absatz 5 festgelegten Bezugssauerstoffgehalte. Emissionswert und Bezugssauerstoffgehalt gemäß den Tabellen in diesem Anhang. Für alle anderen Emissionsparameter, für die in diesem Anhang keine festen Emissionsgrenzwerte oder festen Bezugssauerstoffgehalte vorgegeben werden, gelten die nach den einschlägigen Vorschriften – wie 13. BImSchV oder TA Luft – bei der Verbrennung der üblicherweise zugelassenen Brennstoffe festgelegten Emissionswerte bzw. Bezugssauerstoffgehalte. Bestehen solche Vorgaben nicht, so sind die in der Genehmigung festgelegten Emissionsbegrenzungen bzw. Bezugssauerstoffgehalte zu verwenden. Fehlen derartige Festlegungen, sind die tatsächlichen Emissionen oder Sauerstoffgehalte beim Betrieb der Anlage ohne Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zugrunde zu legen. Berechneter Emissionsgrenzwert oder berechneter Bezugssauerstoffgehalt für Mitverbrennungsanlagen, der sich aus der Anwendung der oben aufgeführten Formel ergibt.
+1. Rechnerische Festlegung der Emissionsgrenzwerte für die Mitverbrennung von Abfällen
 
-2. Anlagen zur Herstellung von Zementklinker oder Zementen sowie Anlagen zum Brennen von Kalk, in denen Abfälle oder Stoffe nach § 1 Absatz 1 mitverbrannt werden Die Emissionen sind zur Überprüfung, ob die Emissionsgrenzwerte eingehalten werden, auf einen festen Bezugssauerstoffgehalt von 10 Prozent zu beziehen. Die in § 8 Absatz 1 Nummer 3 festgelegten Emissionsgrenzwerte für die zu Gruppen zusammengefassten Schadstoffe (Schwermetalle, Benzo(a)pyren, polychlorierte Dibenzodioxine und Dibenzofurane) gelten unter Berücksichtigung des in Satz 1 festgelegten Bezugssauerstoffgehalts.2.1Feste Emissionsgrenzwerte (Tagesmittelwerte in mg/m3)EmissionsparameterCa)Gesamtstaub 10b)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 10c)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff 1d)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid inaa) Anlagen zur Herstellung von Zementklinkern und Zement200bb) Anlagen zum Brennen von Kalk350e)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid 50f)organische Stoffe, angegeben als Gesamtkohlenstoff 10g)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,03h)Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird302.1.1Bei wesentlichen Änderungen dieser Anlagen bis zum 31. Dezember 2018 ist zu prüfen, ob die Anforderungen zur Begrenzung von Stickstoffmonoxid und Stickstoffdioxid für Neuanlagen unter verhältnismäßigem Aufwand eingehalten werden können. Die Möglichkeiten, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid aus dem Abgas in Anlagen durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.2.1.2Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen.2.1.3Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Tagesmittelwert von bis zu 0,05 mg/m3 nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.2.1.4Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Ammoniak genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Ammoniak entstehen. In diesem Fall sind dem Ammoniakgrenzwert die durch Vergleichsmessungen zu ermittelnden rohstoffbedingten Ammoniakemissionen hinzuzurechnen; die aus Abfällen resultierenden Emissionen bleiben dabei unberücksichtigt.2.2Feste Emissionsgrenzwerte (Halbstundenmittelwerte in mg/m3)EmissionsparameterCa)Gesamtstaub 30b)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 60c)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff 4d)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid200e)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,052.2.1Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch die Verbrennung von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen.2.2.2Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Halbstundenmittelwert von bis zu 0,1 mg/m3 nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.2.3Feste Emissionsgrenzwerte (Jahresmittelwerte in mg/m3)EmissionsparameterCStickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid200Abweichend von dem Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, gilt für Anlagen zum Brennen von Kalk in Drehrohröfen mit Rostvorwärmer ein Emissionsgrenzwert von 350 mg/m3.2.4Emissionsgrenzwert für Kohlenmonoxid2.4.1Die zuständige Behörde hat einen Emissionsgrenzwert für Kohlenmonoxid unter Berücksichtigung der Anforderungen nach § 8 Absatz 1 festzulegen.2.4.2Die zuständige Behörde kann auf Antrag des Betreibers von dem in § 8 Absatz 1 für Kohlenmonoxid festgelegten Emissionsgrenzwert abweichen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder sonstigen Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Kohlenmonoxid entstehen. Feste Emissionsgrenzwerte (Tagesmittelwerte in mg/m3)EmissionsparameterCa)Gesamtstaub 10b)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 10c)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff 1d)Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid inaa) Anlagen zur Herstellung von Zementklinkern und Zement200bb) Anlagen zum Brennen von Kalk350e)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid 50f)organische Stoffe, angegeben als Gesamtkohlenstoff 10g)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,03h)Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird30 2.1.1Bei wesentlichen Änderungen dieser Anlagen bis zum 31. Dezember 2018 ist zu prüfen, ob die Anforderungen zur Begrenzung von Stickstoffmonoxid und Stickstoffdioxid für Neuanlagen unter verhältnismäßigem Aufwand eingehalten werden können. Die Möglichkeiten, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid aus dem Abgas in Anlagen durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.2.1.2Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen.2.1.3Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Tagesmittelwert von bis zu 0,05 mg/m3 nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.2.1.4Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Ammoniak genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Ammoniak entstehen. In diesem Fall sind dem Ammoniakgrenzwert die durch Vergleichsmessungen zu ermittelnden rohstoffbedingten Ammoniakemissionen hinzuzurechnen; die aus Abfällen resultierenden Emissionen bleiben dabei unberücksichtigt. Bei wesentlichen Änderungen dieser Anlagen bis zum 31. Dezember 2018 ist zu prüfen, ob die Anforderungen zur Begrenzung von Stickstoffmonoxid und Stickstoffdioxid für Neuanlagen unter verhältnismäßigem Aufwand eingehalten werden können. Die Möglichkeiten, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid aus dem Abgas in Anlagen durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen. Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen. Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Tagesmittelwert von bis zu 0,05 mg/m3 nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen. Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Ammoniak genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Ammoniak entstehen. In diesem Fall sind dem Ammoniakgrenzwert die durch Vergleichsmessungen zu ermittelnden rohstoffbedingten Ammoniakemissionen hinzuzurechnen; die aus Abfällen resultierenden Emissionen bleiben dabei unberücksichtigt. Feste Emissionsgrenzwerte (Halbstundenmittelwerte in mg/m3)EmissionsparameterCa)Gesamtstaub 30b)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 60c)gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff 4d)Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid200e)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,05 2.2.1Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch die Verbrennung von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen.2.2.2Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Halbstundenmittelwert von bis zu 0,1 mg/m3 nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen. Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch die Verbrennung von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen. Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Halbstundenmittelwert von bis zu 0,1 mg/m3 nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen. Feste Emissionsgrenzwerte (Jahresmittelwerte in mg/m3)EmissionsparameterCStickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid200 Abweichend von dem Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, gilt für Anlagen zum Brennen von Kalk in Drehrohröfen mit Rostvorwärmer ein Emissionsgrenzwert von 350 mg/m3. Emissionsgrenzwert für Kohlenmonoxid2.4.1Die zuständige Behörde hat einen Emissionsgrenzwert für Kohlenmonoxid unter Berücksichtigung der Anforderungen nach § 8 Absatz 1 festzulegen.2.4.2Die zuständige Behörde kann auf Antrag des Betreibers von dem in § 8 Absatz 1 für Kohlenmonoxid festgelegten Emissionsgrenzwert abweichen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder sonstigen Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Kohlenmonoxid entstehen. Die zuständige Behörde hat einen Emissionsgrenzwert für Kohlenmonoxid unter Berücksichtigung der Anforderungen nach § 8 Absatz 1 festzulegen. Die zuständige Behörde kann auf Antrag des Betreibers von dem in § 8 Absatz 1 für Kohlenmonoxid festgelegten Emissionsgrenzwert abweichen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder sonstigen Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Kohlenmonoxid entstehen.
+Soweit in dieser Anlage keine festen Emissionsgrenzwerte oder feste Bezugssauerstoffgehalte vorgegeben sind, ist die folgende Formel (Mischungsregel) anzuwenden. Die Mischungsregel ist zur Berechnung der Emissionsgrenzwerte für jeden unter § 8 Absatz 1 geregelten Emissionsparameter sowie zur Berechnung des Bezugssauerstoffgehalts anzuwenden. Emissionsparameter im Sinne dieser Anlage sind die in § 8 Absatz 1 aufgeführten Schadstoffe, für die Jahresmittelwerte, Tagesmittelwerte, Halbstundenmittelwerte oder Mittelwerte über die jeweilige Probenahmezeit festgelegt sind. [Abbildung: siehe amtliche Fassung]
 
-3. Feuerungsanlagen, in denen Abfälle oder Stoffe gemäß § 1 Absatz 1 mitverbrannt werden Die Emissionen sind zur Überprüfung, ob die Emissionsgrenzwerte eingehalten werden, auf folgende Bezugssauerstoffgehalte zu beziehen: a)bei der Verwendung von festen fossilen Brennstoffen oder Biobrennstoffen auf einen festen Bezugssauerstoffgehalt von 6 Prozentb)bei der Verwendung von flüssigen oder gasförmigen Brennstoffen auf einen festen Bezugssauerstoffgehalt von 3 Prozent oderc)für Emissionswerte nach Anlage 3 Nummer 3.1 und 3.2 auf den nach Anlage 3 Nummer 1 zu berechnenden Bezugssauerstoffgehalt. bei der Verwendung von festen fossilen Brennstoffen oder Biobrennstoffen auf einen festen Bezugssauerstoffgehalt von 6 Prozent bei der Verwendung von flüssigen oder gasförmigen Brennstoffen auf einen festen Bezugssauerstoffgehalt von 3 Prozent oder für Emissionswerte nach Anlage 3 Nummer 3.1 und 3.2 auf den nach Anlage 3 Nummer 1 zu berechnenden Bezugssauerstoffgehalt. Die in § 8 Absatz 1 Nummer 3 festgelegten Emissionsgrenzwerte für die zu Gruppen zusammengefassten Schadstoffe (Schwermetalle, Benzo(a)pyren, polychlorierte Dibenzodioxine und Dibenzofurane) gelten unter Berücksichtigung der in Satz 1 für die jeweiligen Brennstoffe festgelegten Bezugssauerstoffgehalte.3.1Emissionsgrenzwerte für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, und Kohlenmonoxid bei Einsatz von festen fossilen Brennstoffen, Biobrennstoffen oder flüssigen Brennstoffen in abfallmitverbrennenden GroßfeuerungsanlagenEs sind im Tagesmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen und im Tagesmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte vorschreibt, sind zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen und im Jahresmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Soweit in dieser Verordnung im Jahresmittel einzuhaltende Emissionsgrenzwerte nicht vorgeschrieben sind, sind als Emissionswerte CAbfall die im Tagesmittel einzuhaltenden Emissionsgrenzwerte einzusetzen.3.2Emissionsgrenzwerte für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, und Kohlenmonoxid bei Einsatz von festen fossilen Brennstoffen, Biobrennstoffen oder flüssigen Brennstoffen in abfallmitverbrennenden FeuerungsanlagenEs sind im Tagesmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen Emissionsgrenzwerte einzusetzen.3.3Abfallmitverbrennende Großfeuerungsanlagen, die feste Brennstoffe, ausgenommen Biobrennstoffe, oder flüssige Brennstoffe einsetzen, unterliegen für den diesen Brennstoffen zugeordneten Teilstrom des Abgasvolumens den jeweiligen Anforderungen der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen an den Schwefelabscheidegrad und an den Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung.3.4Feuerungsanlagen für gasförmige BrennstoffeBeim Einsatz von gasförmigen Stoffen aus der Pyrolyse oder Vergasung von festen oder flüssigen Abfällen in Feuerungsanlagen für gasförmige Brennstoffe hat die zuständige Behörde einen kontinuierlich zu überwachenden Emissionsgrenzwert (Jahresmittelwert, Tagesmittelwert und Halbstundenmittelwert) für SO2 und SO3 sowie für NOX unter Berücksichtigung der spezifischen Brennstoffe gemäß der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen sowie einen entsprechenden Bezugssauerstoffgehalt in der Genehmigung festzusetzen. Für alle weiteren Emissionsparameter kommen die Nummer 3.5 sowie als CVerfahren ein Emissionswert für Kohlenmonoxid als Tagesmittelwert von 80 mg/m3 oder bei Einsatz von Erdgas von 50 mg/m3 jeweils bei einem Bezugssauerstoffgehalt von 3 Prozent zur Anwendung.3.5Feste Emissionsgrenzwerte für Ammoniak, Staub, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, Gesamtkohlenstoff und Quecksilber und seine Verbindungen, angegeben als Quecksilber, alle Brennstoffe (Jahresmittelwerte, Tagesmittelwerte) in abfallmitverbrennenden GroßfeuerungsanlagenAls im Tagesmittel einzuhaltende Emissionsgrenzwerte gelten jeweils die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen im Tagesmittel einzuhaltenden Emissionsgrenzwerte. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen nach Satz 1 keine kontinuierliche Emissionsüberwachung vorschreibt, gelten die in ihr als Mittelwert über die jeweilige Probenahmezeit festgelegten Emissionsgrenzwerte als Emissionsgrenzwerte, die im Tagesmittel einzuhalten sind. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte vorschreibt, gilt für diese Satz 1 entsprechend. Die Emissionsgrenzwerte für organische Stoffe, angegeben als Gesamtkohlenstoff, werden unabhängig von der Verordnung nach Satz 1 fest vorgeschrieben und betragen 5 mg/m³ für den Jahresmittelwert und 10 mg/m³ für den Tagesmittelwert.3.6Feste Emissionsgrenzwerte für Ammoniak, Staub, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, Gesamtkohlenstoff und Quecksilber und seine Verbindungen, angegeben als Quecksilber, alle Brennstoffe (Tagesmittelwerte) in abfallmitverbrennenden FeuerungsanlagenAls im Tagesmittel einzuhaltende Emissionsgrenzwerte gelten die nach der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen Emissionsgrenzwerte. Soweit die Verordnung nach Satz 1 keine kontinuierliche Emissionsüberwachung vorschreibt, gelten die in der Verordnung als Mittelwert über die jeweilige Probenahmezeit festgelegten Emissionsgrenzwerte als Emissionsgrenzwerte, die im Tagesmittel einzuhalten sind. Der Emissionsgrenzwert für organische Stoffe, angegeben als Gesamtkohlenstoff, wird unabhängig von der Verordnung nach Satz 1 fest vorgeschrieben und beträgt 10 mg/m³ für den Tagesmittelwert.3.7(weggefallen) Emissionsgrenzwerte für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, und Kohlenmonoxid bei Einsatz von festen fossilen Brennstoffen, Biobrennstoffen oder flüssigen Brennstoffen in abfallmitverbrennenden Großfeuerungsanlagen Es sind im Tagesmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen und im Tagesmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte vorschreibt, sind zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen und im Jahresmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Soweit in dieser Verordnung im Jahresmittel einzuhaltende Emissionsgrenzwerte nicht vorgeschrieben sind, sind als Emissionswerte CAbfall die im Tagesmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Emissionsgrenzwerte für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, und Kohlenmonoxid bei Einsatz von festen fossilen Brennstoffen, Biobrennstoffen oder flüssigen Brennstoffen in abfallmitverbrennenden Feuerungsanlagen Es sind im Tagesmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen Emissionsgrenzwerte einzusetzen. Abfallmitverbrennende Großfeuerungsanlagen, die feste Brennstoffe, ausgenommen Biobrennstoffe, oder flüssige Brennstoffe einsetzen, unterliegen für den diesen Brennstoffen zugeordneten Teilstrom des Abgasvolumens den jeweiligen Anforderungen der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen an den Schwefelabscheidegrad und an den Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung. Feuerungsanlagen für gasförmige Brennstoffe Beim Einsatz von gasförmigen Stoffen aus der Pyrolyse oder Vergasung von festen oder flüssigen Abfällen in Feuerungsanlagen für gasförmige Brennstoffe hat die zuständige Behörde einen kontinuierlich zu überwachenden Emissionsgrenzwert (Jahresmittelwert, Tagesmittelwert und Halbstundenmittelwert) für SO2 und SO3 sowie für NOX unter Berücksichtigung der spezifischen Brennstoffe gemäß der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen sowie einen entsprechenden Bezugssauerstoffgehalt in der Genehmigung festzusetzen. Für alle weiteren Emissionsparameter kommen die Nummer 3.5 sowie als CVerfahren ein Emissionswert für Kohlenmonoxid als Tagesmittelwert von 80 mg/m3 oder bei Einsatz von Erdgas von 50 mg/m3 jeweils bei einem Bezugssauerstoffgehalt von 3 Prozent zur Anwendung. Feste Emissionsgrenzwerte für Ammoniak, Staub, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, Gesamtkohlenstoff und Quecksilber und seine Verbindungen, angegeben als Quecksilber, alle Brennstoffe (Jahresmittelwerte, Tagesmittelwerte) in abfallmitverbrennenden Großfeuerungsanlagen Als im Tagesmittel einzuhaltende Emissionsgrenzwerte gelten jeweils die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen im Tagesmittel einzuhaltenden Emissionsgrenzwerte. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen nach Satz 1 keine kontinuierliche Emissionsüberwachung vorschreibt, gelten die in ihr als Mittelwert über die jeweilige Probenahmezeit festgelegten Emissionsgrenzwerte als Emissionsgrenzwerte, die im Tagesmittel einzuhalten sind. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte vorschreibt, gilt für diese Satz 1 entsprechend. Die Emissionsgrenzwerte für organische Stoffe, angegeben als Gesamtkohlenstoff, werden unabhängig von der Verordnung nach Satz 1 fest vorgeschrieben und betragen 5 mg/m³ für den Jahresmittelwert und 10 mg/m³ für den Tagesmittelwert. Feste Emissionsgrenzwerte für Ammoniak, Staub, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, Gesamtkohlenstoff und Quecksilber und seine Verbindungen, angegeben als Quecksilber, alle Brennstoffe (Tagesmittelwerte) in abfallmitverbrennenden Feuerungsanlagen Als im Tagesmittel einzuhaltende Emissionsgrenzwerte gelten die nach der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen Emissionsgrenzwerte. Soweit die Verordnung nach Satz 1 keine kontinuierliche Emissionsüberwachung vorschreibt, gelten die in der Verordnung als Mittelwert über die jeweilige Probenahmezeit festgelegten Emissionsgrenzwerte als Emissionsgrenzwerte, die im Tagesmittel einzuhalten sind. Der Emissionsgrenzwert für organische Stoffe, angegeben als Gesamtkohlenstoff, wird unabhängig von der Verordnung nach Satz 1 fest vorgeschrieben und beträgt 10 mg/m³ für den Tagesmittelwert. (weggefallen)
+VAbfall: Abgasstrom, der bei der Verbrennung des höchstzulässigen Anteils der Abfälle oder Stoffe nach § 1 Absatz 1 einschließlich des für die Verbrennung dieser Stoffe zusätzlich benötigten Brennstoffs entsteht. Beträgt der zulässige Anteil der Abfälle oder Stoffe nach § 1 Absatz 1 weniger als 10 Prozent an der unverändert zugrunde gelegten Gesamtfeuerungswärmeleistung einer Mitverbrennungsanlage, so ist der zugehörige Abgasstrom anhand einer angenommenen Menge von 10 Prozent dieser Abfälle oder Stoffe nach § 1 Absatz 1 zu berechnen.
 
-4. Sonstige Anlagen, d. h. Anlagen, die nicht in Nummer 2 oder 3 aufgeführt sind und in denen Abfälle oder Stoffe nach § 1 Absatz 1 mitverbrannt werden Die Emissionen sind zur Überprüfung, ob die Emissionsgrenzwerte eingehalten werden, auf einen für das jeweilige Verfahren relevanten Bezugssauerstoffgehalt, der jedoch höchstens 11 Prozent betragen darf, zu beziehen. Bei Anlagen, die mit einem überwiegenden Anteil an betriebsbedingter Nebenluft sowie im Fall der Verbrennung mit reinem Sauerstoff oder signifikant mit Sauerstoff angereicherter Luft betrieben werden, soll die Behörde auf Antrag des Betreibers die Emissionsgrenzwerte auf einen an die Verfahrensbedingungen der Anlage angepassten Bezugssauerstoffgehalt beziehen oder auf die Festlegung eines Bezugssauerstoffgehalts verzichten. Die in § 8 Absatz 1 Nummer 3 festgelegten Emissionsgrenzwerte für die zu Gruppen zusammengefassten Schadstoffe (Schwermetalle, Benzo(a)pyren, polychlorierte Dibenzodioxine und Dibenzofurane) gelten unter Berücksichtigung des nach Satz 1 oder Satz 2 festgelegten Bezugssauerstoffgehalts. 4.1Feste Emissionsgrenzwerte (Tagesmittelwert in mg/m3)EmissionsparameterCa)Gesamtstaub 10b)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 10c)organische Stoffe, angegeben als Gesamtkohlenstoff 10d)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,034.2Feste Emissionsgrenzwerte (Halbstundenmittelwerte in mg/m3)EmissionsparameterCa)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 60b)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,054.3Feste Emissionsgrenzwerte für feste (ausgenommen bei ausschließlichem Einsatz von Biobrennstoffen) und flüssige Brennstoffe für Anlagen mit einer Feuerungswärmeleistung von mehr als 50 MW (Jahresmittelwerte in mg/m3)EmissionsparameterCStickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung vona)50 MW bis 100 MW250b)mehr als 100 MW100 Feste Emissionsgrenzwerte (Tagesmittelwert in mg/m3)EmissionsparameterCa)Gesamtstaub 10b)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 10c)organische Stoffe, angegeben als Gesamtkohlenstoff 10d)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,03 Feste Emissionsgrenzwerte (Halbstundenmittelwerte in mg/m3)EmissionsparameterCa)gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff 60b)Quecksilber und seine Verbindungen, angegeben als Quecksilber 0,05 Feste Emissionsgrenzwerte für feste (ausgenommen bei ausschließlichem Einsatz von Biobrennstoffen) und flüssige Brennstoffe für Anlagen mit einer Feuerungswärmeleistung von mehr als 50 MW (Jahresmittelwerte in mg/m3)EmissionsparameterCStickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung vona)50 MW bis 100 MW250b)mehr als 100 MW100
+VVerfahren: Verbleibender Teil des normierten Abgasstroms.
 
-### Anlage 4 — (zu § 15 Absatz 1, § 16 Absatz 1 und § 17 Absatz 5)
+CAbfall: Emissionsgrenzwert für die in § 8 Absatz 1 aufgeführten Emissionsparameter oder Bezugssauerstoffgehalt für die in § 8 Absatz 5 festgelegten Bezugssauerstoffgehalte.
 
-1. Der Wert des Konfidenzintervalls von 95 Prozent eines einzelnen Messergebnisses darf an der für den Jahresmittelwert festgelegten Emissionsbegrenzung die folgenden Prozentsätze dieser Emissionsbegrenzung nicht überschreiten: a)Kohlenmonoxid10 Prozent,b)Schwefeldioxid20 Prozent,c)Stickstoffoxid20 Prozent,d)Gesamtstaub30 Prozent,e)Organisch gebundener Gesamtkohlenstoff30 Prozent,f)Chlorwasserstoff40 Prozent,g)Fluorwasserstoff40 Prozent,h)Quecksilber40 Prozent.i)Ammoniak40 Prozent.Für Quecksilber bezieht sich abweichend von Satz 1 Buchstabe h der genannte Prozentsatz auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung und soweit für den kontinuierlich zu überwachenden Luftschadstoff keine für den Jahresmittelwert festgelegte Emissionsbegrenzung vorgegeben ist, bezieht sich Satz 1 insoweit auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung. Kohlenmonoxid10 Prozent, Schwefeldioxid20 Prozent, Stickstoffoxid20 Prozent, Gesamtstaub30 Prozent, Organisch gebundener Gesamtkohlenstoff30 Prozent, Chlorwasserstoff40 Prozent, Fluorwasserstoff40 Prozent, Quecksilber40 Prozent. Ammoniak40 Prozent.
+CVerfahren: Emissionswert und Bezugssauerstoffgehalt gemäß den Tabellen in diesem Anhang. Für alle anderen Emissionsparameter, für die in diesem Anhang keine festen Emissionsgrenzwerte oder festen Bezugssauerstoffgehalte vorgegeben werden, gelten die nach den einschlägigen Vorschriften – wie 13. BImSchV oder TA Luft – bei der Verbrennung der üblicherweise zugelassenen Brennstoffe festgelegten Emissionswerte bzw. Bezugssauerstoffgehalte. Bestehen solche Vorgaben nicht, so sind die in der Genehmigung festgelegten Emissionsbegrenzungen bzw. Bezugssauerstoffgehalte zu verwenden. Fehlen derartige Festlegungen, sind die tatsächlichen Emissionen oder Sauerstoffgehalte beim Betrieb der Anlage ohne Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zugrunde zu legen.
+
+C: Berechneter Emissionsgrenzwert oder berechneter Bezugssauerstoffgehalt für Mitverbrennungsanlagen, der sich aus der Anwendung der oben aufgeführten Formel ergibt.
+
+2. Anlagen zur Herstellung von Zementklinker oder Zementen sowie Anlagen zum Brennen von Kalk, in denen Abfälle oder Stoffe nach § 1 Absatz 1 mitverbrannt werden
+
+Die Emissionen sind zur Überprüfung, ob die Emissionsgrenzwerte eingehalten werden, auf einen festen Bezugssauerstoffgehalt von 10 Prozent zu beziehen. Die in § 8 Absatz 1 Nummer 3 festgelegten Emissionsgrenzwerte für die zu Gruppen zusammengefassten Schadstoffe (Schwermetalle, Benzo(a)pyren, polychlorierte Dibenzodioxine und Dibenzofurane) gelten unter Berücksichtigung des in Satz 1 festgelegten Bezugssauerstoffgehalts.
+
+2.1 Feste Emissionsgrenzwerte (Tagesmittelwerte in mg/m³)
+
+| Emissionsparameter | C |  |
+| --- | --- | --- |
+| a) | Gesamtstaub | 10 |
+| b) | gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff | 10 |
+| c) | gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff | 1 |
+| d) | Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid in |  |
+|  | aa) Anlagen zur Herstellung von Zementklinkern und Zement | 200 |
+|  | bb) Anlagen zum Brennen von Kalk | 350 |
+| e) | Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid | 50 |
+| f) | organische Stoffe, angegeben als Gesamtkohlenstoff | 10 |
+| g) | Quecksilber und seine Verbindungen, angegeben als Quecksilber | 0,03 |
+| h) | Ammoniak, sofern zur Minderung der Emissionen von Stickstoffoxiden ein Verfahren zur selektiven katalytischen oder nichtkatalytischen Reduktion eingesetzt wird | 30 |
+
+2.1.1 Bei wesentlichen Änderungen dieser Anlagen bis zum 31. Dezember 2018 ist zu prüfen, ob die Anforderungen zur Begrenzung von Stickstoffmonoxid und Stickstoffdioxid für Neuanlagen unter verhältnismäßigem Aufwand eingehalten werden können. Die Möglichkeiten, die Emissionen an Stickstoffmonoxid und Stickstoffdioxid aus dem Abgas in Anlagen durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.
+
+2.1.2 Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen.
+
+2.1.3 Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Tagesmittelwert von bis zu 0,05 mg/m³ nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.
+
+2.1.4 Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Ammoniak genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Ammoniak entstehen. In diesem Fall sind dem Ammoniakgrenzwert die durch Vergleichsmessungen zu ermittelnden rohstoffbedingten Ammoniakemissionen hinzuzurechnen; die aus Abfällen resultierenden Emissionen bleiben dabei unberücksichtigt.
+
+2.2 Feste Emissionsgrenzwerte (Halbstundenmittelwerte in mg/m³)
+
+| Emissionsparameter | C |  |
+| --- | --- | --- |
+| a) | Gesamtstaub | 30 |
+| b) | gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff | 60 |
+| c) | gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff | 4 |
+| d) | Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid | 200 |
+| e) | Quecksilber und seine Verbindungen, angegeben als Quecksilber | 0,05 |
+
+2.2.1 Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Schwefeldioxid und Gesamtkohlenstoff genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch die Verbrennung von Abfällen oder Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Gesamtkohlenstoff und Schwefeldioxid entstehen.
+
+2.2.2 Die zuständige Behörde kann auf Antrag des Betreibers Ausnahmen für Quecksilber und seine Verbindungen genehmigen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen und Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Quecksilber entstehen und ein Halbstundenmittelwert von bis zu 0,1 mg/m³ nicht überschritten wird. Die Möglichkeiten, die Emissionen an Quecksilber und seinen Verbindungen, angegeben als Quecksilber, aus dem Abgas durch feuerungstechnische oder andere dem Stand der Technik entsprechende Maßnahmen weiter zu vermindern, sind auszuschöpfen.
+
+2.3 Feste Emissionsgrenzwerte (Jahresmittelwerte in mg/m³)
+
+| Emissionsparameter | C |
+| --- | --- |
+| Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid | 200 |
+
+Abweichend von dem Emissionsgrenzwert für Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, gilt für Anlagen zum Brennen von Kalk in Drehrohröfen mit Rostvorwärmer ein Emissionsgrenzwert von 350 mg/m³.
+
+2.4 Emissionsgrenzwert für Kohlenmonoxid
+
+2.4.1 Die zuständige Behörde hat einen Emissionsgrenzwert für Kohlenmonoxid unter Berücksichtigung der Anforderungen nach § 8 Absatz 1 festzulegen.
+
+2.4.2 Die zuständige Behörde kann auf Antrag des Betreibers von dem in § 8 Absatz 1 für Kohlenmonoxid festgelegten Emissionsgrenzwert abweichen, sofern diese Ausnahmen auf Grund der Zusammensetzung der natürlichen Rohstoffe erforderlich sind und ausgeschlossen werden kann, dass durch den Einsatz von Abfällen oder sonstigen Stoffen nach § 1 Absatz 1 zusätzliche Emissionen an Kohlenmonoxid entstehen.
+
+3. Feuerungsanlagen, in denen Abfälle oder Stoffe gemäß § 1 Absatz 1 mitverbrannt werden
+
+Die Emissionen sind zur Überprüfung, ob die Emissionsgrenzwerte eingehalten werden, auf folgende Bezugssauerstoffgehalte zu beziehen:
+
+a) bei der Verwendung von festen fossilen Brennstoffen oder Biobrennstoffen auf einen festen Bezugssauerstoffgehalt von 6 Prozent
+
+b) bei der Verwendung von flüssigen oder gasförmigen Brennstoffen auf einen festen Bezugssauerstoffgehalt von 3 Prozent oder
+
+c) für Emissionswerte nach Anlage 3 Nummer 3.1 und 3.2 auf den nach Anlage 3 Nummer 1 zu berechnenden Bezugssauerstoffgehalt.
+
+Die in § 8 Absatz 1 Nummer 3 festgelegten Emissionsgrenzwerte für die zu Gruppen zusammengefassten Schadstoffe (Schwermetalle, Benzo(a)pyren, polychlorierte Dibenzodioxine und Dibenzofurane) gelten unter Berücksichtigung der in Satz 1 für die jeweiligen Brennstoffe festgelegten Bezugssauerstoffgehalte.
+
+3.1 Emissionsgrenzwerte für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, und Kohlenmonoxid bei Einsatz von festen fossilen Brennstoffen, Biobrennstoffen oder flüssigen Brennstoffen in abfallmitverbrennenden Großfeuerungsanlagen
+
+Es sind im Tagesmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen und im Tagesmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte vorschreibt, sind zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen und im Jahresmittel einzuhaltenden Emissionsgrenzwerte einzusetzen. Soweit in dieser Verordnung im Jahresmittel einzuhaltende Emissionsgrenzwerte nicht vorgeschrieben sind, sind als Emissionswerte CAbfall die im Tagesmittel einzuhaltenden Emissionsgrenzwerte einzusetzen.
+
+3.2 Emissionsgrenzwerte für Schwefeldioxid und Schwefeltrioxid, angegeben als Schwefeldioxid, Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, und Kohlenmonoxid bei Einsatz von festen fossilen Brennstoffen, Biobrennstoffen oder flüssigen Brennstoffen in abfallmitverbrennenden Feuerungsanlagen
+
+Es sind im Tagesmittel einzuhaltende Emissionsgrenzwerte gemäß Nummer 1 zu bestimmen. Als Emissionswerte (CVerfahren) sind die nach der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen Emissionsgrenzwerte einzusetzen.
+
+3.3 Abfallmitverbrennende Großfeuerungsanlagen, die feste Brennstoffe, ausgenommen Biobrennstoffe, oder flüssige Brennstoffe einsetzen, unterliegen für den diesen Brennstoffen zugeordneten Teilstrom des Abgasvolumens den jeweiligen Anforderungen der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen an den Schwefelabscheidegrad und an den Entschwefelungsgrad der Rauchgasentschwefelungseinrichtung.
+
+3.4 Feuerungsanlagen für gasförmige Brennstoffe
+
+Beim Einsatz von gasförmigen Stoffen aus der Pyrolyse oder Vergasung von festen oder flüssigen Abfällen in Feuerungsanlagen für gasförmige Brennstoffe hat die zuständige Behörde einen kontinuierlich zu überwachenden Emissionsgrenzwert (Jahresmittelwert, Tagesmittelwert und Halbstundenmittelwert) für SO₂ und SO₃ sowie für NOX unter Berücksichtigung der spezifischen Brennstoffe gemäß der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen sowie einen entsprechenden Bezugssauerstoffgehalt in der Genehmigung festzusetzen. Für alle weiteren Emissionsparameter kommen die Nummer 3.5 sowie als CVerfahren ein Emissionswert für Kohlenmonoxid als Tagesmittelwert von 80 mg/m³ oder bei Einsatz von Erdgas von 50 mg/m³ jeweils bei einem Bezugssauerstoffgehalt von 3 Prozent zur Anwendung.
+
+3.5 Feste Emissionsgrenzwerte für Ammoniak, Staub, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, Gesamtkohlenstoff und Quecksilber und seine Verbindungen, angegeben als Quecksilber, alle Brennstoffe (Jahresmittelwerte, Tagesmittelwerte) in abfallmitverbrennenden Großfeuerungsanlagen
+
+Als im Tagesmittel einzuhaltende Emissionsgrenzwerte gelten jeweils die nach der Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen im Tagesmittel einzuhaltenden Emissionsgrenzwerte. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen nach Satz 1 keine kontinuierliche Emissionsüberwachung vorschreibt, gelten die in ihr als Mittelwert über die jeweilige Probenahmezeit festgelegten Emissionsgrenzwerte als Emissionsgrenzwerte, die im Tagesmittel einzuhalten sind. Soweit die Verordnung über Großfeuerungs-, Gasturbinen- und Verbrennungsmotoranlagen zusätzlich im Jahresmittel einzuhaltende Emissionsgrenzwerte vorschreibt, gilt für diese Satz 1 entsprechend. Die Emissionsgrenzwerte für organische Stoffe, angegeben als Gesamtkohlenstoff, werden unabhängig von der Verordnung nach Satz 1 fest vorgeschrieben und betragen 5 mg/m³ für den Jahresmittelwert und 10 mg/m³ für den Tagesmittelwert.
+
+3.6 Feste Emissionsgrenzwerte für Ammoniak, Staub, gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff, gasförmige anorganische Fluorverbindungen, angegeben als Fluorwasserstoff, Gesamtkohlenstoff und Quecksilber und seine Verbindungen, angegeben als Quecksilber, alle Brennstoffe (Tagesmittelwerte) in abfallmitverbrennenden Feuerungsanlagen
+
+Als im Tagesmittel einzuhaltende Emissionsgrenzwerte gelten die nach der Verordnung über mittelgroße Feuerungs-, Gasturbinen- und Verbrennungsmotoranlagen vorgeschriebenen Emissionsgrenzwerte. Soweit die Verordnung nach Satz 1 keine kontinuierliche Emissionsüberwachung vorschreibt, gelten die in der Verordnung als Mittelwert über die jeweilige Probenahmezeit festgelegten Emissionsgrenzwerte als Emissionsgrenzwerte, die im Tagesmittel einzuhalten sind. Der Emissionsgrenzwert für organische Stoffe, angegeben als Gesamtkohlenstoff, wird unabhängig von der Verordnung nach Satz 1 fest vorgeschrieben und beträgt 10 mg/m³ für den Tagesmittelwert.
+
+3.7 (weggefallen)
+
+4. Sonstige Anlagen, d. h. Anlagen, die nicht in Nummer 2 oder 3 aufgeführt sind und in denen Abfälle oder Stoffe nach § 1 Absatz 1 mitverbrannt werden
+
+Die Emissionen sind zur Überprüfung, ob die Emissionsgrenzwerte eingehalten werden, auf einen für das jeweilige Verfahren relevanten Bezugssauerstoffgehalt, der jedoch höchstens 11 Prozent betragen darf, zu beziehen. Bei Anlagen, die mit einem überwiegenden Anteil an betriebsbedingter Nebenluft sowie im Fall der Verbrennung mit reinem Sauerstoff oder signifikant mit Sauerstoff angereicherter Luft betrieben werden, soll die Behörde auf Antrag des Betreibers die Emissionsgrenzwerte auf einen an die Verfahrensbedingungen der Anlage angepassten Bezugssauerstoffgehalt beziehen oder auf die Festlegung eines Bezugssauerstoffgehalts verzichten. Die in § 8 Absatz 1 Nummer 3 festgelegten Emissionsgrenzwerte für die zu Gruppen zusammengefassten Schadstoffe (Schwermetalle, Benzo(a)pyren, polychlorierte Dibenzodioxine und Dibenzofurane) gelten unter Berücksichtigung des nach Satz 1 oder Satz 2 festgelegten Bezugssauerstoffgehalts.
+
+4.1 Feste Emissionsgrenzwerte (Tagesmittelwert in mg/m³)
+
+| Emissionsparameter | C |  |
+| --- | --- | --- |
+| a) | Gesamtstaub | 10 |
+| b) | gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff | 10 |
+| c) | organische Stoffe, angegeben als Gesamtkohlenstoff | 10 |
+| d) | Quecksilber und seine Verbindungen, angegeben als Quecksilber | 0,03 |
+
+4.2 Feste Emissionsgrenzwerte (Halbstundenmittelwerte in mg/m³)
+
+| Emissionsparameter | C |  |
+| --- | --- | --- |
+| a) | gasförmige anorganische Chlorverbindungen, angegeben als Chlorwasserstoff | 60 |
+| b) | Quecksilber und seine Verbindungen, angegeben als Quecksilber | 0,05 |
+
+4.3 Feste Emissionsgrenzwerte für feste (ausgenommen bei ausschließlichem Einsatz von Biobrennstoffen) und flüssige Brennstoffe für Anlagen mit einer Feuerungswärmeleistung von mehr als 50 MW (Jahresmittelwerte in mg/m³)
+
+| Emissionsparameter | C |  |
+| --- | --- | --- |
+| Stickstoffmonoxid und Stickstoffdioxid, angegeben als Stickstoffdioxid, bei einer Feuerungswärmeleistung von |  |  |
+| a) | 50 MW bis 100 MW | 250 |
+| b) | mehr als 100 MW | 100 |
+
+### Anlage 4 — (zu § 15 Absatz 1, § 16 Absatz 1 und § 17 Absatz 5) Anforderungen an die kontinuierlichen Messeinrichtungen und die Validierung der Messergebnisse
+
+(Fundstelle: BGBl. I 2013, 1066; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Der Wert des Konfidenzintervalls von 95 Prozent eines einzelnen Messergebnisses darf an der für den Jahresmittelwert festgelegten Emissionsbegrenzung die folgenden Prozentsätze dieser Emissionsbegrenzung nicht überschreiten:
+
+a)
+
+| Kohlenmonoxid | 10 Prozent, |
+| --- | --- |
+
+b)
+
+| Schwefeldioxid | 20 Prozent, |
+| --- | --- |
+
+c)
+
+| Stickstoffoxid | 20 Prozent, |
+| --- | --- |
+
+d)
+
+| Gesamtstaub | 30 Prozent, |
+| --- | --- |
+
+e)
+
+| Organisch gebundener Gesamtkohlenstoff | 30 Prozent, |
+| --- | --- |
+
+f)
+
+| Chlorwasserstoff | 40 Prozent, |
+| --- | --- |
+
+g)
+
+| Fluorwasserstoff | 40 Prozent, |
+| --- | --- |
+
+h)
+
+| Quecksilber | 40 Prozent. |
+| --- | --- |
+
+i)
+
+| Ammoniak | 40 Prozent. |
+| --- | --- |
+
+Für Quecksilber bezieht sich abweichend von Satz 1 Buchstabe h der genannte Prozentsatz auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung und soweit für den kontinuierlich zu überwachenden Luftschadstoff keine für den Jahresmittelwert festgelegte Emissionsbegrenzung vorgegeben ist, bezieht sich Satz 1 insoweit auf die für den Tagesmittelwert festgelegte Emissionsbegrenzung.
 
 2. Abweichend von Nummer 1 bezieht sich der in Buchstabe d festgelegte Prozentsatz für Gesamtstaub auf die für den Halbstundenmittelwert festgelegte Emissionsbegrenzung, sofern die Emissionsbegrenzung einen Tagesmittelwert von 10 mg/m³ unterschreitet.
 
@@ -668,7 +1202,13 @@ Die Anlage 3 dient der Festlegung von Emissionsgrenzwerten für Abfallmitverbren
 
 4. Die Halbstundenmittelwerte vor Abzug der in der Kalibrierung ermittelten Messunsicherheit (normierte Werte) müssen für die Zwecke der nach § 22 zu ermittelnden Jahresemissionsfrachten verfügbar sein.
 
-### Anlage 5 — (zu § 2 Absatz 12)
+### Anlage 5 — (zu § 2 Absatz 12) Umrechnungsformel
+
+(Fundstelle: BGBl. I 2013, 1067; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Soweit Emissionsgrenzwerte auf Bezugssauerstoffgehalte im Abgas bezogen sind, sind die im Abgas gemessenen Massenkonzentrationen nach folgender Gleichung umzurechnen:
+
+[Abbildung: siehe amtliche Fassung]
 
 EB = Massenkonzentration, bezogen auf den Bezugssauerstoffgehalt
 
@@ -678,15 +1218,98 @@ OB = Bezugssauerstoffgehalt
 
 OM = gemessener Sauerstoffgehalt
 
-### Anlage 6 — (zu § 4 Absatz 1)
+### Anlage 6 — (zu § 4 Absatz 1) Umweltmanagementsysteme
+
+(Fundstelle: BGBl. 2024 I Nr. 43, S. 10 - 11)
 
 Die Anforderungen nach § 4 Absatz 1 zur Verbesserung der allgemeinen Umweltleistungen gelten als erfüllt, wenn
 
 1. das Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung (EMAS) eingeführt wird oder
 
-2. ein vergleichbares Umweltmanagementsystem eingeführt wird, das die folgenden Merkmale aufweist: a)Verpflichtung, Führung und Rechenschaftspflicht der Führungskräfte, einschließlich der leitenden Ebene, im Zusammenhang mit der Einführung eines wirksamen Umweltmanagementsystems;b)eine Analyse, die die Bestimmung des Kontextes der Organisation, die Ermittlung der Erfordernisse und Erwartungen der interessierten Parteien, die Identifizierung der Anlagencharakteristik, die mit möglichen Risiken für die Umwelt oder die menschliche Gesundheit in Verbindung stehen, sowie der geltenden Umweltvorschriften umfasst;c)Entwicklung einer Umweltpolitik, die eine kontinuierliche Verbesserung der Umweltleistung der Anlage beinhaltet;d)Festlegung von Zielen und Leistungsindikatoren in Bezug auf bedeutende Umweltaspekte, einschließlich der Gewährleistung der Einhaltung geltender Rechtsvorschriften;e)Planung und Verwirklichung der erforderlichen Verfahren und Maßnahmen, einschließlich der Korrektur- und Vorbeugungsmaßnahmen, falls notwendig, um die Umweltziele zu erreichen und Risiken für die Umwelt zu vermeiden;f)Festlegung von Strukturen, Rollen und Verantwortlichkeiten im Zusammenhang mit Umweltaspekten und -zielen und Bereitstellung der erforderlichen finanziellen und personellen Ressourcen;g)Sicherstellung der erforderlichen Kompetenz und des erforderlichen Bewusstseins des Personals, dessen Tätigkeiten sich auf die Umweltleistung der Anlage auswirken kann, insbesondere durch Informations- und Schulungsmaßnahmen;h)interne und externe Kommunikation;i)Förderung der Einbeziehung der Mitarbeitenden in bewährte Umweltmanagementpraktiken;j)Erstellen und Aufrechterhalten eines Managementhandbuchs und schriftlicher Verfahren zur Steuerung von Tätigkeiten mit bedeutender Umweltauswirkung sowie entsprechende Aufzeichnung;k)wirksame betriebliche Planung und Prozesssteuerung;l)Verwirklichung geeigneter Instandhaltungsprogramme;m)Prozesse zur Notfallvorsorge und Gefahrenabwehr, darunter die Vermeidung und Minderung der negativen (Umwelt-)Auswirkungen von Notfallsituationen;n)bei Neuplanung oder Umbau einer (neuen) Anlage oder eines Teils davon, Berücksichtigung der Umweltauswirkungen während der gesamten Lebensdauer, einschließlich Bau, Wartung, Betrieb und Stilllegung;o)Verwirklichung eines Programms zur Überwachung und Messung; Informationen dazu finden sich, falls erforderlich, im Referenzbericht über die Überwachung der Emissionen aus IED-Anlagen in die Luft und in Gewässer;p)regelmäßige Durchführung von Benchmarkings auf Branchenebene;q)regelmäßige unabhängige interne Umweltbetriebsprüfungen, wenn die internen Voraussetzungen zur Durchführung vorliegen, und regelmäßige unabhängige externe Prüfung, um die Umweltleistung zu bewerten und um festzustellen, ob das Umweltmanagementsystem den vorgesehenen Regelungen entspricht und ob es ordnungsgemäß verwirklicht und aufrechterhalten wurde;r)Bewertung der Ursachen von Abweichungen, Verwirklichung von Korrekturmaßnahmen als Reaktion auf Nichtkonformitäten, Überprüfung der Wirksamkeit von Korrekturmaßnahmen und Bestimmung, ob ähnliche Nichtkonformitäten bestehen oder potenziell auftreten könnten;s)regelmäßige Bewertung des Umweltmanagementsystems durch die oberste Leitung der Organisation auf seine fortdauernde Eignung, Angemessenheit und Wirksamkeit;t)Beobachtung und Berücksichtigung der Entwicklung von sauberen Techniken.Des Weiteren muss das Umweltmanagementsystem auch folgende Merkmale aufweisen: a)Abfallstrommanagement;b)einen Managementplan für Rückstände, einschließlich Maßnahmen, die auf Folgendes abzielen: aa)Minimierung der Entstehung von Rückständen;bb)Optimierung der Wiederverwendung, Regeneration, des Recyclings und/oder der Energierückgewinnung aus den Rückständen;cc)Sicherstellung der ordnungsgemäßen Beseitigung der Rückstände;c)für Abfallverbrennungs- oder -mitverbrennungsanlagen: einen Managementplan für Betriebszustände außerhalb des Normalbetriebs: aa)Identifizierung potenzieller Betriebszustände außerhalb des Normalbetriebs, insbesondere des Ausfalls von Anlagenkomponenten, die kritisch für den Schutz der Umwelt sind (kritische Anlagenkomponenten), ihrer Grundursachen und möglichen Folgen sowie regelmäßige Überprüfung und Aktualisierung der Liste der identifizierten Betriebszustände außerhalb des Normalbetriebs nach der nachstehend beschriebenen regelmäßigen Bewertung;bb)geeignete Auslegung kritischer Anlagenkomponenten, insbesondere die Abschottung des Gewebefilters, Techniken zur Erwärmung des Abgases und Vermeidung von Umgehungen des Gewebefilters beim An- und Abfahren;cc)Aufbau und Implementierung eines präventiven Instandhaltungsplanes für die kritische Ausrüstung;dd)Überwachung und Aufzeichnung von Emissionen während Betriebszuständen außerhalb des Normalbetriebs und der damit verbundenen Umstände gemäß § 19 Absatz 3 und § 20a;ee)regelmäßige Bewertung der Emissionen im Verlauf von Betriebszuständen außerhalb des Normalbetriebs, insbesondere der Häufigkeit von Ereignissen, der Dauer und der Menge der Schadstoffemissionen sowie, falls erforderlich, Umsetzung von Korrekturmaßnahmen;d)einen Risiko- und Sicherheitsmanagementplan;e)einen Geruchsmanagementplan für Fälle, in denen eine Geruchsbelästigung an sensiblen Standorten erwartet wird oder nachgewiesen wurde;f)einen Lärmmanagementplan für Fälle, in denen eine Lärmbelästigung an sensiblen Standorten zu erwarten ist oder nachgewiesen wurde.Sofern aufgrund fehlender Registrierung nach EMAS ein Umweltmanagementsystem nach Satz 1 Nummer 2 eingeführt werden muss, und keine Zertifizierung nach ISO 14001 vorliegt ist die Erfüllung der aufgeführten Merkmale durch einen nach § 9 des Umweltauditgesetzes zugelassenen Umweltgutachter oder eine nach § 10 des Umweltauditgesetzes zugelassene Umweltgutachterorganisation, dessen oder deren Zulassungsbereich den Wirtschaftszweig der Anlage umfasst, im Intervall von drei Jahren nachzuweisen. Verpflichtung, Führung und Rechenschaftspflicht der Führungskräfte, einschließlich der leitenden Ebene, im Zusammenhang mit der Einführung eines wirksamen Umweltmanagementsystems; eine Analyse, die die Bestimmung des Kontextes der Organisation, die Ermittlung der Erfordernisse und Erwartungen der interessierten Parteien, die Identifizierung der Anlagencharakteristik, die mit möglichen Risiken für die Umwelt oder die menschliche Gesundheit in Verbindung stehen, sowie der geltenden Umweltvorschriften umfasst; Entwicklung einer Umweltpolitik, die eine kontinuierliche Verbesserung der Umweltleistung der Anlage beinhaltet; Festlegung von Zielen und Leistungsindikatoren in Bezug auf bedeutende Umweltaspekte, einschließlich der Gewährleistung der Einhaltung geltender Rechtsvorschriften; Planung und Verwirklichung der erforderlichen Verfahren und Maßnahmen, einschließlich der Korrektur- und Vorbeugungsmaßnahmen, falls notwendig, um die Umweltziele zu erreichen und Risiken für die Umwelt zu vermeiden; Festlegung von Strukturen, Rollen und Verantwortlichkeiten im Zusammenhang mit Umweltaspekten und -zielen und Bereitstellung der erforderlichen finanziellen und personellen Ressourcen; Sicherstellung der erforderlichen Kompetenz und des erforderlichen Bewusstseins des Personals, dessen Tätigkeiten sich auf die Umweltleistung der Anlage auswirken kann, insbesondere durch Informations- und Schulungsmaßnahmen; interne und externe Kommunikation; Förderung der Einbeziehung der Mitarbeitenden in bewährte Umweltmanagementpraktiken; Erstellen und Aufrechterhalten eines Managementhandbuchs und schriftlicher Verfahren zur Steuerung von Tätigkeiten mit bedeutender Umweltauswirkung sowie entsprechende Aufzeichnung; wirksame betriebliche Planung und Prozesssteuerung; Verwirklichung geeigneter Instandhaltungsprogramme; Prozesse zur Notfallvorsorge und Gefahrenabwehr, darunter die Vermeidung und Minderung der negativen (Umwelt-)Auswirkungen von Notfallsituationen; bei Neuplanung oder Umbau einer (neuen) Anlage oder eines Teils davon, Berücksichtigung der Umweltauswirkungen während der gesamten Lebensdauer, einschließlich Bau, Wartung, Betrieb und Stilllegung; Verwirklichung eines Programms zur Überwachung und Messung; Informationen dazu finden sich, falls erforderlich, im Referenzbericht über die Überwachung der Emissionen aus IED-Anlagen in die Luft und in Gewässer; regelmäßige Durchführung von Benchmarkings auf Branchenebene; regelmäßige unabhängige interne Umweltbetriebsprüfungen, wenn die internen Voraussetzungen zur Durchführung vorliegen, und regelmäßige unabhängige externe Prüfung, um die Umweltleistung zu bewerten und um festzustellen, ob das Umweltmanagementsystem den vorgesehenen Regelungen entspricht und ob es ordnungsgemäß verwirklicht und aufrechterhalten wurde; Bewertung der Ursachen von Abweichungen, Verwirklichung von Korrekturmaßnahmen als Reaktion auf Nichtkonformitäten, Überprüfung der Wirksamkeit von Korrekturmaßnahmen und Bestimmung, ob ähnliche Nichtkonformitäten bestehen oder potenziell auftreten könnten; regelmäßige Bewertung des Umweltmanagementsystems durch die oberste Leitung der Organisation auf seine fortdauernde Eignung, Angemessenheit und Wirksamkeit; Beobachtung und Berücksichtigung der Entwicklung von sauberen Techniken. Abfallstrommanagement; einen Managementplan für Rückstände, einschließlich Maßnahmen, die auf Folgendes abzielen: aa)Minimierung der Entstehung von Rückständen;bb)Optimierung der Wiederverwendung, Regeneration, des Recyclings und/oder der Energierückgewinnung aus den Rückständen;cc)Sicherstellung der ordnungsgemäßen Beseitigung der Rückstände; Minimierung der Entstehung von Rückständen; Optimierung der Wiederverwendung, Regeneration, des Recyclings und/oder der Energierückgewinnung aus den Rückständen; Sicherstellung der ordnungsgemäßen Beseitigung der Rückstände; für Abfallverbrennungs- oder -mitverbrennungsanlagen: einen Managementplan für Betriebszustände außerhalb des Normalbetriebs: aa)Identifizierung potenzieller Betriebszustände außerhalb des Normalbetriebs, insbesondere des Ausfalls von Anlagenkomponenten, die kritisch für den Schutz der Umwelt sind (kritische Anlagenkomponenten), ihrer Grundursachen und möglichen Folgen sowie regelmäßige Überprüfung und Aktualisierung der Liste der identifizierten Betriebszustände außerhalb des Normalbetriebs nach der nachstehend beschriebenen regelmäßigen Bewertung;bb)geeignete Auslegung kritischer Anlagenkomponenten, insbesondere die Abschottung des Gewebefilters, Techniken zur Erwärmung des Abgases und Vermeidung von Umgehungen des Gewebefilters beim An- und Abfahren;cc)Aufbau und Implementierung eines präventiven Instandhaltungsplanes für die kritische Ausrüstung;dd)Überwachung und Aufzeichnung von Emissionen während Betriebszuständen außerhalb des Normalbetriebs und der damit verbundenen Umstände gemäß § 19 Absatz 3 und § 20a;ee)regelmäßige Bewertung der Emissionen im Verlauf von Betriebszuständen außerhalb des Normalbetriebs, insbesondere der Häufigkeit von Ereignissen, der Dauer und der Menge der Schadstoffemissionen sowie, falls erforderlich, Umsetzung von Korrekturmaßnahmen; Identifizierung potenzieller Betriebszustände außerhalb des Normalbetriebs, insbesondere des Ausfalls von Anlagenkomponenten, die kritisch für den Schutz der Umwelt sind (kritische Anlagenkomponenten), ihrer Grundursachen und möglichen Folgen sowie regelmäßige Überprüfung und Aktualisierung der Liste der identifizierten Betriebszustände außerhalb des Normalbetriebs nach der nachstehend beschriebenen regelmäßigen Bewertung; geeignete Auslegung kritischer Anlagenkomponenten, insbesondere die Abschottung des Gewebefilters, Techniken zur Erwärmung des Abgases und Vermeidung von Umgehungen des Gewebefilters beim An- und Abfahren; Aufbau und Implementierung eines präventiven Instandhaltungsplanes für die kritische Ausrüstung; Überwachung und Aufzeichnung von Emissionen während Betriebszuständen außerhalb des Normalbetriebs und der damit verbundenen Umstände gemäß § 19 Absatz 3 und § 20a; regelmäßige Bewertung der Emissionen im Verlauf von Betriebszuständen außerhalb des Normalbetriebs, insbesondere der Häufigkeit von Ereignissen, der Dauer und der Menge der Schadstoffemissionen sowie, falls erforderlich, Umsetzung von Korrekturmaßnahmen; einen Risiko- und Sicherheitsmanagementplan; einen Geruchsmanagementplan für Fälle, in denen eine Geruchsbelästigung an sensiblen Standorten erwartet wird oder nachgewiesen wurde; einen Lärmmanagementplan für Fälle, in denen eine Lärmbelästigung an sensiblen Standorten zu erwarten ist oder nachgewiesen wurde.
+2. ein vergleichbares Umweltmanagementsystem eingeführt wird, das die folgenden Merkmale aufweist:
 
-### Anlage 7 — (zu § 13 Absatz 3)
+a) Verpflichtung, Führung und Rechenschaftspflicht der Führungskräfte, einschließlich der leitenden Ebene, im Zusammenhang mit der Einführung eines wirksamen Umweltmanagementsystems;
+
+b) eine Analyse, die die Bestimmung des Kontextes der Organisation, die Ermittlung der Erfordernisse und Erwartungen der interessierten Parteien, die Identifizierung der Anlagencharakteristik, die mit möglichen Risiken für die Umwelt oder die menschliche Gesundheit in Verbindung stehen, sowie der geltenden Umweltvorschriften umfasst;
+
+c) Entwicklung einer Umweltpolitik, die eine kontinuierliche Verbesserung der Umweltleistung der Anlage beinhaltet;
+
+d) Festlegung von Zielen und Leistungsindikatoren in Bezug auf bedeutende Umweltaspekte, einschließlich der Gewährleistung der Einhaltung geltender Rechtsvorschriften;
+
+e) Planung und Verwirklichung der erforderlichen Verfahren und Maßnahmen, einschließlich der Korrektur- und Vorbeugungsmaßnahmen, falls notwendig, um die Umweltziele zu erreichen und Risiken für die Umwelt zu vermeiden;
+
+f) Festlegung von Strukturen, Rollen und Verantwortlichkeiten im Zusammenhang mit Umweltaspekten und -zielen und Bereitstellung der erforderlichen finanziellen und personellen Ressourcen;
+
+g) Sicherstellung der erforderlichen Kompetenz und des erforderlichen Bewusstseins des Personals, dessen Tätigkeiten sich auf die Umweltleistung der Anlage auswirken kann, insbesondere durch Informations- und Schulungsmaßnahmen;
+
+h) interne und externe Kommunikation;
+
+i) Förderung der Einbeziehung der Mitarbeitenden in bewährte Umweltmanagementpraktiken;
+
+j) Erstellen und Aufrechterhalten eines Managementhandbuchs und schriftlicher Verfahren zur Steuerung von Tätigkeiten mit bedeutender Umweltauswirkung sowie entsprechende Aufzeichnung;
+
+k) wirksame betriebliche Planung und Prozesssteuerung;
+
+l) Verwirklichung geeigneter Instandhaltungsprogramme;
+
+m) Prozesse zur Notfallvorsorge und Gefahrenabwehr, darunter die Vermeidung und Minderung der negativen (Umwelt-)Auswirkungen von Notfallsituationen;
+
+n) bei Neuplanung oder Umbau einer (neuen) Anlage oder eines Teils davon, Berücksichtigung der Umweltauswirkungen während der gesamten Lebensdauer, einschließlich Bau, Wartung, Betrieb und Stilllegung;
+
+o) Verwirklichung eines Programms zur Überwachung und Messung; Informationen dazu finden sich, falls erforderlich, im Referenzbericht über die Überwachung der Emissionen aus IED-Anlagen in die Luft und in Gewässer;
+
+p) regelmäßige Durchführung von Benchmarkings auf Branchenebene;
+
+q) regelmäßige unabhängige interne Umweltbetriebsprüfungen, wenn die internen Voraussetzungen zur Durchführung vorliegen, und regelmäßige unabhängige externe Prüfung, um die Umweltleistung zu bewerten und um festzustellen, ob das Umweltmanagementsystem den vorgesehenen Regelungen entspricht und ob es ordnungsgemäß verwirklicht und aufrechterhalten wurde;
+
+r) Bewertung der Ursachen von Abweichungen, Verwirklichung von Korrekturmaßnahmen als Reaktion auf Nichtkonformitäten, Überprüfung der Wirksamkeit von Korrekturmaßnahmen und Bestimmung, ob ähnliche Nichtkonformitäten bestehen oder potenziell auftreten könnten;
+
+s) regelmäßige Bewertung des Umweltmanagementsystems durch die oberste Leitung der Organisation auf seine fortdauernde Eignung, Angemessenheit und Wirksamkeit;
+
+t) Beobachtung und Berücksichtigung der Entwicklung von sauberen Techniken.
+
+Des Weiteren muss das Umweltmanagementsystem auch folgende Merkmale aufweisen:
+
+a) Abfallstrommanagement;
+
+b) einen Managementplan für Rückstände, einschließlich Maßnahmen, die auf Folgendes abzielen:
+
+aa) Minimierung der Entstehung von Rückständen;
+
+bb) Optimierung der Wiederverwendung, Regeneration, des Recyclings und/oder der Energierückgewinnung aus den Rückständen;
+
+cc) Sicherstellung der ordnungsgemäßen Beseitigung der Rückstände;
+
+c) für Abfallverbrennungs- oder -mitverbrennungsanlagen: einen Managementplan für Betriebszustände außerhalb des Normalbetriebs:
+
+aa) Identifizierung potenzieller Betriebszustände außerhalb des Normalbetriebs, insbesondere des Ausfalls von Anlagenkomponenten, die kritisch für den Schutz der Umwelt sind (kritische Anlagenkomponenten), ihrer Grundursachen und möglichen Folgen sowie regelmäßige Überprüfung und Aktualisierung der Liste der identifizierten Betriebszustände außerhalb des Normalbetriebs nach der nachstehend beschriebenen regelmäßigen Bewertung;
+
+bb) geeignete Auslegung kritischer Anlagenkomponenten, insbesondere die Abschottung des Gewebefilters, Techniken zur Erwärmung des Abgases und Vermeidung von Umgehungen des Gewebefilters beim An- und Abfahren;
+
+cc) Aufbau und Implementierung eines präventiven Instandhaltungsplanes für die kritische Ausrüstung;
+
+dd) Überwachung und Aufzeichnung von Emissionen während Betriebszuständen außerhalb des Normalbetriebs und der damit verbundenen Umstände gemäß § 19 Absatz 3 und § 20a;
+
+ee) regelmäßige Bewertung der Emissionen im Verlauf von Betriebszuständen außerhalb des Normalbetriebs, insbesondere der Häufigkeit von Ereignissen, der Dauer und der Menge der Schadstoffemissionen sowie, falls erforderlich, Umsetzung von Korrekturmaßnahmen;
+
+d) einen Risiko- und Sicherheitsmanagementplan;
+
+e) einen Geruchsmanagementplan für Fälle, in denen eine Geruchsbelästigung an sensiblen Standorten erwartet wird oder nachgewiesen wurde;
+
+f) einen Lärmmanagementplan für Fälle, in denen eine Lärmbelästigung an sensiblen Standorten zu erwarten ist oder nachgewiesen wurde.
+
+Sofern aufgrund fehlender Registrierung nach EMAS ein Umweltmanagementsystem nach Satz 1 Nummer 2 eingeführt werden muss, und keine Zertifizierung nach ISO 14001 vorliegt ist die Erfüllung der aufgeführten Merkmale durch einen nach § 9 des Umweltauditgesetzes zugelassenen Umweltgutachter oder eine nach § 10 des Umweltauditgesetzes zugelassene Umweltgutachterorganisation, dessen oder deren Zulassungsbereich den Wirtschaftszweig der Anlage umfasst, im Intervall von drei Jahren nachzuweisen.
+
+### Anlage 7 — (zu § 13 Absatz 3) Energieeffizienz von Abfallverbrennungsanlagen
+
+(Fundstelle: BGBl. 2024 I Nr. 43, S. 12)
+
+| Mindestanforderungen an Energieeffizienzwerte (in Prozent) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Anlage | Feste Siedlungsabfälle und sonstige nicht gefährliche Abfälle sowie gefährliche Holzabfälle | Gefährliche Abfälle mit Ausnahme von gefährlichen Holzabfällen | Klärschlamm |  |
+| Elektrischer Gesamt- wirkungsgrad (brutto), | Brutto- energieeffizienz | Kesselwirkungsgrad |  |  |
+| Bestehende Anlage | 20 | 72 | 60 | 60 |
+| Alle anderen Anlagen | 25 |  |  |  |
 
 Erläuterung:
 
@@ -698,4 +1321,34 @@ Elektrischer Bruttowirkungsgrad bei einer Abfallverbrennungsanlage oder einem Te
 
 • mit einer Gegendruckturbine Strom und mit dem die Turbine verlassenden Dampf Wärme erzeugt.
 
+Dies wird wie folgt ausgedrückt:
+
+| Elektrischer Bruttowirkungsgrad | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |
+| Bruttoenergieeffizienz | [Abbildung: siehe amtliche Fassung] |
+
+Dabei ist:
+
+| • | Qb: | Wärmeleistung, die vom Kessel erzeugt wird, in MW; |
+| --- | --- | --- |
+| • | Qde: | direkt abgegebene Wärmeleistung (als Dampf oder Heißwasser) abzüglich der Wärmeleistung des Rücklaufs, in MW; |
+| • | Qhe: | Wärmeleistung, die den Wärmetauschern auf der Primärseite zugeführt wird, in MW; |
+| • | Qi: | Wärmeleistung (als Dampf oder Heißwasser), die intern genutzt wird (z. B. zur Abgasaufheizung oder Entnahme vor Entnahmekondensationsturbinen), in MW; |
+| • | Qth: | Wärmeeintrag in die thermischen Behandlungseinrichtungen (zum Beispiel Feuerraum) einschließlich der Abfälle und Hilfsbrennstoffe, die kontinuierlich genutzt werden (ausgenommen zum Beispiel für die Anfahrphase), in MWth, ausgedrückt als unterer Heizwert; |
+| • | We: | Erzeugte elektrische Leistung in MW. |
+
 Die Energieeffizienzwerte für die Verbrennung von Klärschlamm und gefährlichen Abfällen (ausgenommen gefährliche Holzabfälle) werden als Kesselwirkungsgrad ausgedrückt.
+
+Der Energieeffizienzwert gilt nur, wenn ein Abhitzekessel anwendbar ist.
+
+Die Energieeffizienzwerte für den elektrischen Bruttowirkungsgrad gelten nur für Anlagen oder Teile von Anlagen, die mit einer Kondensationsturbine Strom erzeugen, unter Berücksichtigung möglicher Entnahmen vor Entnahmekondensationsturbinen.
+
+Ein Energieeffizienzwert von bis zu 35 Prozent kann durch höhere Dampfzustände erreicht werden.
+
+Die Energieeffizienzwerte für die Bruttoenergieeffizienz gelten nur für Anlagen oder Teile von Anlagen, die nur Wärme erzeugen oder die mit einer Gegendruckturbine Strom und aus dem Dampf aus der Turbine Wärme erzeugen.
+
+Eine höhere Bruttoenergieeffizienz, die sogar über 100 Prozent hinausgeht, kann erreicht werden, wenn ein Abgaskondensator verwendet wird.
+
+Bei der Verbrennung von Klärschlamm ist der Kesselwirkungsgrad stark abhängig vom Wassergehalt des Klärschlamms, der in die Feuerung eingeleitet wird.
+
+Dies schließt Energie zur Wasserverdampfung bei abwasserfreiem Betrieb ein.

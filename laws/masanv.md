@@ -72,6 +72,14 @@ Bei der strategischen Analyse des Instituts oder der Gruppe nach § 13 Absatz 2 
 
 4. Qualität der Vermögenswerte.
 
+Weitere Kategorien sind durch
+
+1. marktbasierte Indikatoren und
+
+2. makroökonomische Indikatoren
+
+abzudecken, es sei denn, das Institut kann im Sanierungsplan nachvollziehbar begründen, dass die entsprechende Kategorie aufgrund seiner Rechtsform, seines Risikoprofils, seiner Größe oder seiner Komplexität nicht relevant ist.
+
 (4) Die Indikatoren sind so zu wählen, dass das Geschäftsmodell und die Geschäftsstrategie, das Risikoprofil, die Rechtsform, die Größe und die Komplexität des Instituts angemessen abgebildet und für die Sanierungsplanung relevante Steuerungsgrößen der internen Risikosteuerung angemessen berücksichtigt sind. Die Indikatoren müssen instituts- und gruppenspezifische Risiken angemessen abbilden. Die Anzahl, die Art und die Höhe der Schwellenwerte der Indikatoren müssen angemessen sein, um rechtzeitig auf sich verschlechternde Bedingungen in allen für das Institut relevanten Bereichen hinzuweisen. Bei der Auswahl der Indikatoren sind auch zukunftsorientierte Indikatoren zu verwenden.
 
 (5) Aus den in Absatz 3 genannten Kategorien sind mindestens die in Anlage 1 aufgelisteten Indikatoren in den Sanierungsplan aufzunehmen. Die Institute können darüber hinaus die in Anlage 2 genannten zusätzlichen Indikatoren verwenden.
@@ -118,6 +126,8 @@ Bei der strategischen Analyse des Instituts oder der Gruppe nach § 13 Absatz 2 
 
 3. die Kombination aus einem idiosynkratischen und einem systemweiten Belastungsszenario.
 
+Bei der Entwicklung von weiteren Belastungsszenarien kann das Institut die Kategorie unter Berücksichtigung der Vorgaben aus Absatz 5 selbst auswählen. Der Sanierungsplan muss mindestens ein Belastungsszenario mit plötzlich eintretenden nachteiligen Entwicklungen und mindestens ein Belastungsszenario mit langsam eintretenden nachteiligen Entwicklungen enthalten.
+
 (4) Die Belastungsszenarien müssen schwerwiegend genug sein, um die Wirksamkeit der Sanierungsoption und die Zweckmäßigkeit der Indikatoren nach Artikel 12 Absatz 2 Buchstabe d der Delegierten Verordnung (EU) 2016/1075 bei der Notfallplanung prüfen zu können. Ein Belastungsszenario ist nur dann schwerwiegend genug, wenn in dessen Verlauf der Schwellenwert mindestens eines Indikators nach § 7 Absatz 1 oder der Schwellenwert einer Kombination von Indikatoren nach § 7 Absatz 7 erreicht wird und die ungehinderte Weiterentwicklung des Belastungsszenarios zu einer Bestandsgefährdung des Instituts oder eines gruppenangehörigen Unternehmens nach Artikel 18 Absatz 4 der Verordnung (EU) Nr. 806/2014 oder nach § 63 Absatz 1 oder § 64 in Verbindung mit § 62 Absatz 1 Nummer 1 oder § 63 Absatz 1 des Sanierungs- und Abwicklungsgesetzes führen könnte.
 
 (5) Die Belastungsszenarien müssen die wesentlichen Risiken abbilden, denen das Institut oder die Gruppe ausgesetzt ist. Für die Feststellung der wesentlichen instituts- oder gruppenspezifischen Risiken sind insbesondere das Geschäfts- und Refinanzierungsmodell, die Art der Geschäftstätigkeiten, die Struktur des Instituts oder der Gruppe, die Größe oder Vernetzung mit anderen Instituten oder dem Finanzsystem im Allgemeinen sowie Risiken oder Schwachstellen des Instituts oder der Gruppe zu berücksichtigen. Das Belastungsszenario muss auf Ereignissen beruhen, die außergewöhnlich, aber plausibel sind.
@@ -135,6 +145,20 @@ Bei der strategischen Analyse des Instituts oder der Gruppe nach § 13 Absatz 2 
 5. erhebliche Kreditausfälle und
 
 6. ein erhebliches operationelles Verlustrisiko.
+
+Bei der Entwicklung von systemweiten Belastungsszenarien sind die folgenden Ereignisse vorrangig in Betracht zu ziehen:
+
+1. der Ausfall von wichtigen Geschäftspartnern mit Auswirkungen auf die Finanzstabilität,
+
+2. ein Rückgang der auf dem Markt für Interbankenkredite verfügbaren Liquidität,
+
+3. ein erhöhtes Länderrisiko und allgemeine Kapitalabflüsse aus einem für die Geschäftstätigkeit des Instituts oder der Gruppe wichtigen Land,
+
+4. eine ungünstige Entwicklung der Preise von Vermögenswerten auf einem oder mehreren Märkten und
+
+5. ein Konjunkturabschwung.
+
+Sollten andere als die in den Sätzen 1 und 2 genannten Ereignisse die instituts- oder gruppenspezifischen Risiken besser abbilden, sind diese Ereignisse bei der Entwicklung von Belastungsszenarien heranzuziehen. Die Auswahl der Ereignisse für die Belastungsszenarien ist nachvollziehbar zu begründen. Die Aufsichtsbehörde kann einem oder mehreren Instituten und übergeordneten Unternehmen bestimmte Belastungsszenarien vorgeben, die sich auf das Institut, gruppenangehörige Unternehmen oder die gesamte Gruppe beziehen.
 
 (7) Die Belastungsszenarien und die zugrunde gelegten Annahmen sind in qualitativer und quantitativer Hinsicht nachvollziehbar zu beschreiben.
 
@@ -168,6 +192,8 @@ Die Zusammenfassung des Sanierungsplans nach Artikel 4 der Delegierten Verordnun
 
 2. auf der Passivseite nach der Gesamthöhe der Verbindlichkeiten des Instituts gegenüber den jeweiligen Gegenparteien.
 
+Das Verhältnis der Forderungen und Verbindlichkeiten der zehn wichtigsten Gegenparteien auf der Aktiv- und auf der Passivseite zum jeweiligen Gesamtvolumen der Aktiv- und Passivseite ist anzugeben.
+
 ### § 14 — Indikatoren
 
 (1) Für jede der in § 7 Absatz 3 Satz 1 genannten Kategorien hat das Institut mindestens einen Indikator festzulegen. Zunächst sind Indikatoren aus Anlage 1 dieser Verordnung zu prüfen. Soweit das Institut für eine der in § 7 Absatz 3 Satz 1 genannten Kategorien keinen Indikator aus Anlage 1 dieser Verordnung aufnimmt, muss im Sanierungsplan nachvollziehbar begründet werden, dass aufgrund der Rechtsform, des Risikoprofils, der Größe oder der Komplexität des Instituts keiner dieser Indikatoren relevant ist. Unter Beachtung des Grundsatzes aus § 7 Absatz 4 ist in diesem Fall für die betreffende Kategorie mindestens ein anderer Indikator zu wählen und die Auswahl dieses Indikators zu begründen. Die Institute können hierbei die in Anlage 2 nicht abschließend genannten zusätzlichen Indikatoren verwenden. Das Institut ist nicht zur Darstellung von qualitativen Indikatoren verpflichtet, wenn es im Sanierungsplan nachvollziehbar begründet, dass qualitative Indikatoren für die Zwecke der Sanierungsplanung des Instituts nicht geeignet sind.
@@ -199,6 +225,8 @@ Ein Kommunikations- und Informationsplan im Sinne des Artikels 14 der Delegierte
 (1) Wenn die Aufsichtsbehörde die Geltung von vereinfachten Anforderungen festgelegt hat, beträgt die Frist für die erstmalige Erstellung des Sanierungsplans grundsätzlich zwölf Monate.
 
 (2) Hat die Aufsichtsbehörde die Geltung von vereinfachten Anforderungen festgelegt, so ist § 12 Absatz 4 des Sanierungs- und Abwicklungsgesetzes anzuwenden, wobei § 12 Absatz 4 Satz 1 des Sanierungs- und Abwicklungsgesetzes mit der Maßgabe Anwendung findet, dass der Sanierungsplan nicht mindestens jährlich zu übermitteln ist.
+
+> (+++ § 17 Abs. 1: Zur Geltung vgl. § 20 Abs. 1 Satz 1 § 17 Abs. 1: Zur Anwendung vgl. § 20 Abs. 3 +++)
 
 ## Abschnitt 4: Anforderungen an die Erstellung von Sanierungsplänen durch institutsbezogene Sicherungssysteme
 
@@ -235,6 +263,8 @@ Ein Kommunikations- und Informationsplan im Sinne des Artikels 14 der Delegierte
 2. wenn ein eigenständiger Sanierungsplan des befreiten Instituts geeignet und erforderlich ist, um die Wirksamkeit des Sanierungsplans zu erhöhen oder dessen Umsetzung zu erleichtern, oder
 
 3. wenn das von der Befreiung erfasste Institut seine Mitwirkungs- und Informationspflichten im Zusammenhang mit dem Sanierungsplan nicht ausreichend erfüllt.
+
+Wird die Befreiung widerrufen, fordert die Aufsichtsbehörde das Institut nach Maßgabe des § 12 Absatz 3 des Sanierungs- und Abwicklungsgesetzes zur Vorlage eines eigenen Sanierungsplans auf.
 
 (4) Widerruft die Aufsichtsbehörde die Befreiung nach Absatz 3, ist das institutsbezogene Sicherungssystem vorher anzuhören.
 
@@ -300,6 +330,8 @@ Die Beschreibung der Umsetzung des identifizierten Handlungsbedarfs gemäß Arti
 
 ### § 27 — Informationsaustausch
 
+(1) Der Sanierungsplan hat zu beschreiben, wie das institutsbezogene Sicherungssystem und die von der Befreiung erfassten Institute sich gegenseitig die für die Erstellung, die in § 23 Absatz 2 beschriebene Einbeziehung der Inhalte des Sanierungsplans, die Aktualisierung des Sanierungsplans und die für die Sicherstellung der rechtzeitigen Umsetzung von Handlungsoptionen notwendigen Informationen bereitstellen.
+
 (2) Der Sanierungsplan hat auch zu beschreiben, wie sichergestellt wird, dass die Informationen im Sinne des Absatzes 1 aktuell, richtig und vollständig sind, sowie dem institutsbezogenen Sicherungssystem rechtzeitig zur Verfügung gestellt werden.
 
 ### § 28 — Aktualisierung
@@ -314,30 +346,106 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### § 30 — (weggefallen)
 
-### Anlage 1
+### Anlage 1 — Liste der Indikatoren des Sanierungsplans
 
-1. Kapitalindikatoren a)Harte Kernkapitalquoteb)Gesamtkapitalquotec)Verschuldungsquoted)Quote oder Quoten der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten Harte Kernkapitalquote Gesamtkapitalquote Verschuldungsquote Quote oder Quoten der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten
+(Fundstelle: BGBl. I 2020, 653)
 
-2. Liquiditätsindikatoren a)Liquiditätsdeckungsquoteb)Strukturelle Liquiditätsquotec)Verfügbare zentralbankfähige unbelastete Vermögenswerted)Liquiditätsposition Liquiditätsdeckungsquote Strukturelle Liquiditätsquote Verfügbare zentralbankfähige unbelastete Vermögenswerte Liquiditätsposition
+1. Kapitalindikatoren
 
-3. Rentabilitätsindikatoren a)Kapitalrendite oder Eigenkapitalrenditeb)Bedeutende operative Verluste Kapitalrendite oder Eigenkapitalrendite Bedeutende operative Verluste
+a) Harte Kernkapitalquote
 
-4. Indikatoren für die Qualität der Vermögenswerte a)Anstiegsrate der notleidenden Kredite (brutto)b)Deckungsquote (Rückstellungen/Gesamtwert der notleidenden Kredite) Anstiegsrate der notleidenden Kredite (brutto) Deckungsquote (Rückstellungen/Gesamtwert der notleidenden Kredite)
+b) Gesamtkapitalquote
 
-5. Marktbasierte Indikatoren a)Rating mit negativem Ausblick oder Bonitätsherabstufungb)Credit-Default-Swap-Spread (CDS-Spread)c)Aktienkursschwankung Rating mit negativem Ausblick oder Bonitätsherabstufung Credit-Default-Swap-Spread (CDS-Spread) Aktienkursschwankung
+c) Verschuldungsquote
 
-6. Makroökonomische Indikatoren a)Veränderungen des Bruttoinlandproduktsb)Credit Default Swaps auf öffentliche Schuldtitel Veränderungen des Bruttoinlandprodukts Credit Default Swaps auf öffentliche Schuldtitel
+d) Quote oder Quoten der Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten
 
-### Anlage 2
+2. Liquiditätsindikatoren
 
-1. Kapitalindikatoren a)Verhältnis von Gewinnrücklage und Rückstellungen zum Gesamteigenkapitalb)Nachteilige Informationen über die Finanzlage wichtiger Gegenparteien Verhältnis von Gewinnrücklage und Rückstellungen zum Gesamteigenkapital Nachteilige Informationen über die Finanzlage wichtiger Gegenparteien
+a) Liquiditätsdeckungsquote
 
-2. Liquiditätsindikatoren a)Konzentration von Liquidität und Finanzierungsquellenb)Kosten der Gesamtfinanzierung (Einlagenrefinanzierung und Refinanzierung am Interbankengeldmarkt)c)Durchschnittliche Position der Refinanzierung am Interbankengeldmarktd)Inkongruenz bei der vertraglichen Laufzeite)Kosten der Refinanzierung am Interbankengeldmarkt Konzentration von Liquidität und Finanzierungsquellen Kosten der Gesamtfinanzierung (Einlagenrefinanzierung und Refinanzierung am Interbankengeldmarkt) Durchschnittliche Position der Refinanzierung am Interbankengeldmarkt Inkongruenz bei der vertraglichen Laufzeit Kosten der Refinanzierung am Interbankengeldmarkt
+b) Strukturelle Liquiditätsquote
 
-3. Rentabilitätsindikatoren a)Aufwand-Ertrag-Verhältnis (Betriebskosten/Betriebseinkommen)b)Nettozinsspanne Aufwand-Ertrag-Verhältnis (Betriebskosten/Betriebseinkommen) Nettozinsspanne
+c) Verfügbare zentralbankfähige unbelastete Vermögenswerte
 
-4. Indikatoren für die Qualität der Vermögenswerte a)Notleidende Kredite/Eigenkapitalb)Notleidende Kredite (brutto)/Kredite insgesamtc)Anstiegsrate der Wertminderungen auf Finanzanlagend)Notleidende Kredite nach wesentlicher geografischer oder sektoraler Konzentratione)Gestundete Forderungen/Risikopositionen insgesamt Notleidende Kredite/Eigenkapital Notleidende Kredite (brutto)/Kredite insgesamt Anstiegsrate der Wertminderungen auf Finanzanlagen Notleidende Kredite nach wesentlicher geografischer oder sektoraler Konzentration Gestundete Forderungen/Risikopositionen insgesamt
+d) Liquiditätsposition
 
-5. Marktbasierte Indikatoren a)Kurs-Buchwert-Verhältnisb)Risiko für das Ansehen des Instituts oder erheblicher Schaden für das Ansehen des Instituts Kurs-Buchwert-Verhältnis Risiko für das Ansehen des Instituts oder erheblicher Schaden für das Ansehen des Instituts
+3. Rentabilitätsindikatoren
 
-6. Makroökonomische Indikatoren a)Rating mit negativem Ausblick oder Bonitätsherabstufung von Staatenb)Arbeitslosenquote Rating mit negativem Ausblick oder Bonitätsherabstufung von Staaten Arbeitslosenquote
+a) Kapitalrendite oder Eigenkapitalrendite
+
+b) Bedeutende operative Verluste
+
+4. Indikatoren für die Qualität der Vermögenswerte
+
+a) Anstiegsrate der notleidenden Kredite (brutto)
+
+b) Deckungsquote (Rückstellungen/Gesamtwert der notleidenden Kredite)
+
+5. Marktbasierte Indikatoren
+
+a) Rating mit negativem Ausblick oder Bonitätsherabstufung
+
+b) Credit-Default-Swap-Spread (CDS-Spread)
+
+c) Aktienkursschwankung
+
+6. Makroökonomische Indikatoren
+
+a) Veränderungen des Bruttoinlandprodukts
+
+b) Credit Default Swaps auf öffentliche Schuldtitel
+
+### Anlage 2 — Liste zusätzlicher Indikatoren des Sanierungsplans
+
+(Fundstelle: BGBl. I 2020, 654)
+
+1. Kapitalindikatoren
+
+a) Verhältnis von Gewinnrücklage und Rückstellungen zum Gesamteigenkapital
+
+b) Nachteilige Informationen über die Finanzlage wichtiger Gegenparteien
+
+2. Liquiditätsindikatoren
+
+a) Konzentration von Liquidität und Finanzierungsquellen
+
+b) Kosten der Gesamtfinanzierung (Einlagenrefinanzierung und Refinanzierung am Interbankengeldmarkt)
+
+c) Durchschnittliche Position der Refinanzierung am Interbankengeldmarkt
+
+d) Inkongruenz bei der vertraglichen Laufzeit
+
+e) Kosten der Refinanzierung am Interbankengeldmarkt
+
+3. Rentabilitätsindikatoren
+
+a) Aufwand-Ertrag-Verhältnis (Betriebskosten/Betriebseinkommen)
+
+b) Nettozinsspanne
+
+4. Indikatoren für die Qualität der Vermögenswerte
+
+a) Notleidende Kredite/Eigenkapital
+
+b) Notleidende Kredite (brutto)/Kredite insgesamt
+
+c) Anstiegsrate der Wertminderungen auf Finanzanlagen
+
+d) Notleidende Kredite nach wesentlicher geografischer oder sektoraler Konzentration
+
+e) Gestundete Forderungen/Risikopositionen insgesamt
+
+5. Marktbasierte Indikatoren
+
+a) Kurs-Buchwert-Verhältnis
+
+b) Risiko für das Ansehen des Instituts oder erheblicher Schaden für das Ansehen des Instituts
+
+6. Makroökonomische Indikatoren
+
+a) Rating mit negativem Ausblick oder Bonitätsherabstufung von Staaten
+
+b) Arbeitslosenquote
+
+„Unterlassene Forderungen“ gemäß der Definition in den Artikeln 163 bis 183 der Durchführungsverordnung (EU) Nr. 680/2014 der Kommission vom 16. April 2014 zur Festlegung technischer Durchführungsstandards für die aufsichtlichen Meldungen der Institute gemäß der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates (ABl. L 191 vom 28.6.2014, S. 1).

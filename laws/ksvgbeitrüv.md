@@ -1,5 +1,4 @@
-# Verordnung über die Überwachung der Entrichtung der Beitragsanteile und
-der Künstlersozialabgabe nach dem Künstlersozialversicherungsgesetz
+# Verordnung über die Überwachung der Entrichtung der Beitragsanteile und der Künstlersozialabgabe nach dem Künstlersozialversicherungsgesetz
 
 **Abkürzung:** KSVGBeitrÜV
 **Ausfertigungsdatum:** 1994-10-13
@@ -41,6 +40,8 @@ Auf Grund des § 35 Abs. 2 des Künstlersozialversicherungsgesetzes vom 27. Juli
 
 3. Versicherte in drei aufeinanderfolgenden Jahren eine Meldung nach § 12 Abs. 1 Satz 1 oder Abs. 3 des Künstlersozialversicherungsgesetzes nicht abgegeben haben.
 
+Im übrigen erfolgen Prüfungen von Versicherten im Einzelfall nach dem Ermessen der Künstlersozialkasse.
+
 (3) Der Abstand zwischen zwei Prüfungen soll mindestens vier Jahre betragen. Dieser Zeitraum kann unterschritten werden, wenn besondere Gründe bei den zu Prüfenden eine vorzeitige Prüfung gerechtfertigt erscheinen lassen.
 
 ### § 4 — Mitwirkung
@@ -58,6 +59,8 @@ Die zu Prüfenden haben bei der Ermittlung der Beitrags- und der Abgabegrundlage
 1. ihre Vertragsbeziehungen, die zur Inanspruchnahme ihrer künstlerischen oder publizistischen Werke oder Leistungen geführt haben,
 
 2. die dafür erhaltenen Entgelte sowie über die Aufwendungen, die nach den Vorschriften des Einkommensteuerrechts als Betriebsausgaben durch ihre künstlerischen und publizistischen Tätigkeiten veranlaßt worden sind,
+
+vorzulegen, soweit die Vorlage für die Feststellung der Versicherungspflicht, der Höhe der Beiträge oder Beitragszuschüsse oder für die Erhebung der Künstlersozialabgabe erforderlich ist.
 
 ### § 6 — Auskunft
 
@@ -81,8 +84,9 @@ Die Versicherten haben über die Beitrags- und die Abgabegrundlagen Auskunft zu 
 
 9. die Annahmen, die der Meldung nach § 12 Abs. 1 Satz 1 des Künstlersozialversicherungsgesetzes zugrunde gelegen haben,
 
-## Dritter Abschnitt: Pflichten der zur Abgabe
-Verpflichteten
+soweit dies für die Feststellung der Versicherungspflicht, der Höhe der Beiträge oder Beitragszuschüsse oder für die Erhebung der Künstlersozialabgabe erforderlich ist.
+
+## Dritter Abschnitt: Pflichten der zur Abgabe Verpflichteten
 
 ### § 7 — Vorlage von Unterlagen
 
@@ -92,11 +96,17 @@ Die zur Abgabe Verpflichteten haben bei der Prüfung auf Verlangen
 
 2. die Verträge, die über künstlerische oder publizistische Werke oder Leistungen abgeschlossen worden sind,
 
-3. alle zum Rechnungswesen gehörenden Geschäftsbücher und sonstigen Unterlagen, die Eintragungen enthalten oder enthalten können übera)die Vertragsbeziehungen, die zur Inanspruchnahme von künstlerischen oder publizistischen Werken oder Leistungen geführt haben,b)die dafür gezahlten Entgelte, die Vertragsbeziehungen, die zur Inanspruchnahme von künstlerischen oder publizistischen Werken oder Leistungen geführt haben, die dafür gezahlten Entgelte,
+3. alle zum Rechnungswesen gehörenden Geschäftsbücher und sonstigen Unterlagen, die Eintragungen enthalten oder enthalten können über
+
+a) die Vertragsbeziehungen, die zur Inanspruchnahme von künstlerischen oder publizistischen Werken oder Leistungen geführt haben,
+
+b) die dafür gezahlten Entgelte,
 
 4. die Meldungen nach § 28a Absatz 1 Satz 1 Nummer 1 und 2, Abs. 2 und 9 des Vierten Buches Sozialgesetzbuch sowie die Entgeltunterlagen nach § 8 der Beitragsverfahrensverordnung,
 
 5. Auszüge aus den Prüfberichten der Finanzbehörden und die Prüfungsmitteilungen der Versicherungsträger,
+
+vorzulegen, soweit die Vorlage für die Feststellung der Abgabepflicht, der Höhe der Künstlersozialabgabe, der Versicherungspflicht oder der Höhe der Beiträge oder Beitragszuschüsse erforderlich ist.
 
 ### § 8 — Auskunft
 
@@ -111,6 +121,8 @@ Die zur Abgabe Verpflichteten haben über die Abgabe- und die Beitragsgrundlagen
 4. die gezahlten Entgelte,
 
 5. die Meldungen, Berechnungen und Zahlungen nach § 27 des Künstlersozialversicherungsgesetzes,
+
+soweit dies für die Feststellung der Abgabepflicht, der Höhe der Künstlersozialabgabe, der Versicherungspflicht oder der Höhe der Beiträge oder Beitragszuschüsse erforderlich ist.
 
 ## Vierter Abschnitt: Außenprüfungen
 

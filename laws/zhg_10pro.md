@@ -1,5 +1,4 @@
-# Prüfungsordnung nach § 10 des Gesetzes über die Ausübung der
-Zahnheilkunde
+# Prüfungsordnung nach § 10 des Gesetzes über die Ausübung der Zahnheilkunde
 
 **Abkürzung:** ZHG§10PrO
 **Ausfertigungsdatum:** 1954-02-16
@@ -138,6 +137,14 @@ Für jedes Prüfungsfach wird von den beteiligten Prüfern auf einem Einzelzeugn
 
 ### § 16
 
+(1) Die Prüfungsgebühren betragen
+
+| für die Vorprüfung | 80 DM, |
+| --- | --- |
+| für die Hauptprüfung | 165 DM. |
+
+Bei Wiederholung der ganzen Vorprüfung oder der ganzen Hauptprüfung werden die gleichen Gebühren nochmals erhoben.
+
 (2) Bei der Wiederholung einzelner Fächer werden die auf die Prüfer dieser Fächer entfallenden Gebühren, einschließlich insgesamt 5 Deutsche Mark für sächliche Kosten und Verwaltungskosten sowie 5 Deutsche Mark Gebühr für den Vorsitzenden, nochmals erhoben.
 
 (3) Die Materialien für die Prüfungsarbeiten sind von den Prüflingen zu stellen. Beschädigte oder unbrauchbar gemachte Apparate und Instrumente sind von ihnen zu ersetzen.
@@ -149,6 +156,17 @@ Für jedes Prüfungsfach wird von den beteiligten Prüfern auf einem Einzelzeugn
 ### § 17
 
 (1) Von der Gebühr für die Vorprüfung erhalten der Vorsitzende und jeder Prüfer je 10 Deutsche Mark. Auf die sächlichen Kosten und Verwaltungskosten entfallen 10 Deutsche Mark.
+
+(2) Von der Gebühr für die Hauptprüfung erhalten
+
+| 1. | der Vorsitzende | 20 DM, |
+| --- | --- | --- |
+| 2. | die Prüfer des Prüfungsfaches I zusammen | 30 DM, |
+| 3. | die Prüfer des Prüfungsfaches II zusammen | 20 DM, |
+| 4. | die Prüfer der Prüfungsfächer III, IV und VI je | 20 DM, |
+| 5. | die Prüfer der Prüfungsfächer V und VII je | 10 DM. |
+
+Auf die sächlichen Kosten und Verwaltungskosten entfallen 15 Deutsche Mark.
 
 (3) Sind an einem Prüfungsfach mehrer Prüfer beteiligt, so erhalten diese aus der Gebühr für dieses Prüfungsfach gleiche Anteile.
 
@@ -242,7 +260,11 @@ Das Gesuch um Zulassung zur Hauptprüfung ist bei dem Vorsitzenden des Prüfungs
 
 1. Der Nachweis über die vollständig bestandene Vorprüfung,
 
-2. der Nachweis, daß der Prüfling während vier Halbjahren, im Falle des § 21 Abs. 2 während fünf Halbjahren, ein Lehrinstitut regelmäßig besucht und daß er in dieser Zeita)während zwei Halbjahren an je einem Kursus der Zahnerhaltungskunde und der Zahnersatzkunde am Kranken regelmäßig teilgenommen und die Poliklinik für Zahn-, Mund- und Kieferkrankheiten regelmäßig besucht hat, b)je eine klinische Vorlesung über Haut- und Geschlechtskrankheiten und über innere Medizin regelmäßig besucht hat. während zwei Halbjahren an je einem Kursus der Zahnerhaltungskunde und der Zahnersatzkunde am Kranken regelmäßig teilgenommen und die Poliklinik für Zahn-, Mund- und Kieferkrankheiten regelmäßig besucht hat, je eine klinische Vorlesung über Haut- und Geschlechtskrankheiten und über innere Medizin regelmäßig besucht hat.
+2. der Nachweis, daß der Prüfling während vier Halbjahren, im Falle des § 21 Abs. 2 während fünf Halbjahren, ein Lehrinstitut regelmäßig besucht und daß er in dieser Zeit
+
+a) während zwei Halbjahren an je einem Kursus der Zahnerhaltungskunde und der Zahnersatzkunde am Kranken regelmäßig teilgenommen und die Poliklinik für Zahn-, Mund- und Kieferkrankheiten regelmäßig besucht hat,
+
+b) je eine klinische Vorlesung über Haut- und Geschlechtskrankheiten und über innere Medizin regelmäßig besucht hat.
 
 (2) Die Nachweise sind durch Vorlage eines Studienbuches zu führen, in dem der regelmäßige Besuch der Vorlesungen und Übungen durch den jeweiligen Dozenten bestätigt ist.
 
@@ -306,6 +328,8 @@ VII. Arzneimittellehre.
 
 4. eine Krone oder einen Stiftzahn, sofern diese Arbeiten nicht bereits in der Arbeit zu Nummer 2 enthalten waren.
 
+Außerdem hat der Prüfling in einer mündlichen Prüfung ausreichende Kenntnisse der Indikationsstellung und der Herstellungsmethoden des Zahnersatzes nachzuweisen.
+
 ### § 32
 
 Die Prüfung in der Pathologie (V) ist mündlich und wird an einem Tag von einem Prüfer abgehalten. Der Prüfling hat darzutun, daß er die für einen Zahnarzt erforderlichen Kenntnisse in der allgemeinen Pathologie sowie in der Pathologie der Zahn-, Mund- und Kieferkrankheiten besitzt.
@@ -350,6 +374,8 @@ Die Wiederholungsprüfungen müssen in Gegenwart des Vorsitzenden des Prüfungsa
 
 ### § 39
 
+(1) Hat der Prüfling in sämtlichen Prüfungsfächern mindestens das Urteil "genügend" erhalten und damit die Hauptprüfung bestanden, so ermittelt der Vorsitzende des Prüfungsausschusses das Gesamtergebnis auf folgende Weise: Es wird für die Prüfungsfächer Zahn-, Mund- und Kieferkrankheiten (I), zahnärztliche Chirurgie und Röntgendiagnostik (II) und Zahnerhaltungskunde (III) je das Fünffache, für das Prüfungsfach Zahnersatzkunde (IV) das Vierfache, für die Prüfungsfächer Pathologie (V) und Kieferorthopädie (VI) je das Zweifache und für das Prüfungsfach Arzneimittellehre (VII) das Einfache der Zahl eingesetzt, die dem Urteil nach §§ 12 und 35 zukommt. Die Summe der so gewonnenen Zahlen ergibt das Gesamturteil, das bei Summen bis 35 "sehr gut", von mehr als 35 bis 60 "gut" und von mehr als 60 ab "genügend" lautet. Muß der Prüfling auch nur in einem Fach eine Wiederholungsprüfung ablegen, so kann das Gesamturteil höchstens "gut" lauten.
+
 (2) Der Vorsitzende des Prüfungsausschusses übersendet alsbald nach der Feststellung des Prüfungsergebnisses die Prüfungsakten der zuständigen Behörde des Landes, in dem der Prüfling seinen Wohnsitz hat.
 
 (3) Über das Bestehen der Prüfung stellt der Vorsitzende des Prüfungsausschusses dem Prüfling ein Zeugnis nach Muster 3 aus.
@@ -372,10 +398,62 @@ Diese Verordnung tritt am Tag nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 24 Abs. 1 erster Satz)
+Der Bundesminister des Innern
 
-### Anlage 2 — (zu § 24 Abs. 1 letzter Satz)
+### Anlage 1 — (zu § 24 Abs. 1 erster Satz) (Muster 1)
 
-### Anlage 3 — (zu § 39 Abs. 3)
+(Fundstelle des Originaltextes: BGBl. I 1954, 25)
 
-### Anlage 4 — (zu § 40 Abs. 2)
+Zeugnis über die Vorprüfung nach § 10 des Gesetzes über die Ausübung der Zahnheilkunde vom 31. März 1952 (Bundesgesetzbl. I S. 221)
+
+Der --- Dentistenassistent(in) ..................................................., Die geboren am ............................ in ..................................., ihm hat bei der mit --- abgehaltenen Vorprüfung ihr I. in der Anatomie und Histologie das Urteil ................................ II. in der Physiologie das Urteil ............................................ III. in der Physik und Röntgenkunde das Urteil ................................ IV. in der Chemie das Urteil ................................................. V. in der Propädeutik der Zahnerhaltungs- und Zahnersatzkunde das Urteil ............................................................... VI. in der Hygiene und Bakteriologie das Urteil .............................. somit das Gesamturteil ........................................ erhalten.
+
+Die Prüfung in ........................ darf frühestens nach einem halben Jahr wiederholt werden; jedoch hat die Meldung zur Wiederholung spätestens bis zum ........... 19 ...... zu erfolgen.*)
+
+............................., den .............. 19 ...... Der Vorsitzende des Prüfungsausschusses (Stempel des Prüfungsausschusses) ........................................ (Unterschrift)
+
+----- *) Falls der/die Dentistenassistent(in) eine Wiederholungsprüfung abzulegen hat, unter Fortfall der Worte: "somit das Gesamturteil ...".
+
+### Anlage 2 — (zu § 24 Abs. 1 letzter Satz) (Muster 2)
+
+(Fundstelle des Originaltextes: BGBl. I 1954, 26)
+
+Zeugnis über die Wiederholung der Vorprüfung nach § 10 des Gesetzes über die Ausübung der Zahnheilkunde vom 31. März 1952 (Bundesgesetzbl. I S. 221)
+
+Der --- Dentistenassistent(in) ..................................................., Die geboren am ............................ in ..................................., ihm hat bei der mit --- abgehaltenen ihr Vorprüfung Wiederholungsprüfung das Urteil das Urteil I. in der Anatomie und Histologie . .................. .................... II. in der Physiologie ............. .................. .................... III. in der Physik und Röntgenkunde . .................. .................... IV. in der Chemie .................. .................. .................... V. in der Propädeutik der Zahn- erhaltungs- und Zahnersatzkunde .................. .................... VI. in der Hygiene und Bakteriologie .................. ....................
+
+somit das Gesamturteil ............................................. erhalten.
+
+der Gemäß § 21 der Prüfungsordnung hat --- Dentistenassistent(in) die die Wiederholungsprüfung nicht bestanden und wird zu einer weiteren Prüfung nicht zugelassen.*)
+
+............................., den .............. 19 ......
+
+Der Vorsitzende des Prüfungsausschusses (Stempel des Prüfungsausschusses) ........................................ (Unterschrift)
+
+----- *) Falls der/die Dentistenassistent(in) nicht in allen Fächern bestanden hat, unter Fortfall der Worte: "somit das Gesamturteil ...".
+
+### Anlage 3 — (zu § 39 Abs. 3) (Muster 3)
+
+(Fundstelle des Originaltextes: BGBl. I 1954, 27)
+
+Zeugnis über die Hauptprüfung nach § 10 des Gesetzes über die Ausübung der Zahnheilkunde vom 31. März 1952 (Bundesgesetzbl. I S. 221)
+
+Der --- Dentistenassistent(in) ..................................................., Die geboren am ............................ in ..................................., hat am ................................ 19 ...... vor dem Prüfungsausschuß in .............................................. die Hauptprüfung mit dem Urteil ........................ bestanden.
+
+............................., den .............. 19 ......
+
+Der Vorsitzende des Prüfungsausschusses (Stempel des Prüfungsausschusses) ........................................ (Unterschrift)
+
+### Anlage 4 — (zu § 40 Abs. 2) (Muster 4)
+
+(Fundstelle des Originaltextes: BGBl. I 1954, 27)
+
+der Nachdem --- Dentistenassistent(in) ..........................................., die geboren am ............................ in ..................................., die Hauptprüfung gemäß § 10 des Gesetzes über die Ausübung der Zahnheilkunde vom 31. März 1952 (Bundesgesetzbl. I S. 221) vor dem Prüfungsausschuß in ............................................................................... ihm mit dem Urteil "........................" bestanden hat, wird --- hierdurch ihr Zahnarzt Bestallung als ---------- Zahnärztin
+
+mit Geltung vom ....................... 19 ...... ab erteilt.
+
+den Zahnarzt Diese Bestallung berechtigt -------------- zur Ausübung der Zahnheilkunde. die Zahnärztin
+
+............................., den .............. 19 ......
+
+........................................ (Unterschrift) (Siegel)

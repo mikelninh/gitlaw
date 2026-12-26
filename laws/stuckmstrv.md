@@ -1,6 +1,4 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im
-Stuckateur-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Stuckateur-Handwerk
 
 **Abkürzung:** StuckMstrV
 **Ausfertigungsdatum:** 2004-08-30
@@ -82,9 +80,23 @@ Die Meisterprüfung im zulassungspflichtigen Stuckateur-Handwerk umfasst folgend
 
 (2) Als Meisterprüfungsprojekt ist die Aufgabe nach Nummer 1 oder Nummer 2 oder eine Kombination aus beiden durchzuführen:
 
-1. Ausbau eines Raumes unter Berücksichtigung kreativer Gestaltungsaspekte. Dafür kommen insbesondere in Betracht:a)Stuck und Putz, b)Konstruktionen des Wärme-, Schall- und Brandschutzes sowie raumakustische Bauelemente, c)Stuck und Drahtputz einschließlich einer Unterkonstruktion, d)Oberflächenbeschichtungen und -techniken, insbesondere Spachtelungen, Sgrafitto und Farbbehandlungen. Stuck und Putz, Konstruktionen des Wärme-, Schall- und Brandschutzes sowie raumakustische Bauelemente, Stuck und Drahtputz einschließlich einer Unterkonstruktion, Oberflächenbeschichtungen und -techniken, insbesondere Spachtelungen, Sgrafitto und Farbbehandlungen.
+1. Ausbau eines Raumes unter Berücksichtigung kreativer Gestaltungsaspekte. Dafür kommen insbesondere in Betracht:
 
-2. Gestaltung einer Fassade unter Berücksichtigung kreativer, stilistischer und farblicher Aspekte. Dafür kommen insbesondere in Betracht:a)eine Putzfassade, b)eine gedämmte Fassade, c)eine vorgehängte Fassade. eine Putzfassade, eine gedämmte Fassade, eine vorgehängte Fassade.
+a) Stuck und Putz,
+
+b) Konstruktionen des Wärme-, Schall- und Brandschutzes sowie raumakustische Bauelemente,
+
+c) Stuck und Drahtputz einschließlich einer Unterkonstruktion,
+
+d) Oberflächenbeschichtungen und -techniken, insbesondere Spachtelungen, Sgrafitto und Farbbehandlungen.
+
+2. Gestaltung einer Fassade unter Berücksichtigung kreativer, stilistischer und farblicher Aspekte. Dafür kommen insbesondere in Betracht:
+
+a) eine Putzfassade,
+
+b) eine gedämmte Fassade,
+
+c) eine vorgehängte Fassade.
 
 (3) Das Meisterprüfungsprojekt nach Absatz 2 besteht aus:
 
@@ -93,6 +105,8 @@ Die Meisterprüfung im zulassungspflichtigen Stuckateur-Handwerk umfasst folgend
 2. Ausführung der Arbeiten,
 
 3. Abnahmeprotokoll.
+
+Die Entwurfs-, Planungs- und Kalkulationsunterlagen werden mit 30 vom Hundert, die ausgeführten Arbeiten und das Abnahmeprotokoll mit 70 vom Hundert gewichtet.
 
 ### § 5 — Fachgespräch
 
@@ -107,6 +121,8 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 1. eine Stuckateurarbeit anfertigen oder fertig stellen,
 
 2. Bauteile auf Mängel überprüfen, vorhandene Mängel feststellen und dokumentieren sowie Vorschläge für deren Behebung erarbeiten.
+
+Die konkrete Aufgabenstellung erfolgt durch den Meisterprüfungsausschuss.
 
 (3) Die Gesamtbewertung der Situationsaufgabe wird aus dem arithmetischen Mittel der Einzelbewertungen der Arbeiten nach Absatz 2 gebildet.
 
@@ -124,11 +140,91 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In jedem der Prüfungsfächer ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Technik und Gestaltung Der Prüfling soll nachweisen, dass er in der Lage ist, bautechnische und gestalterische Aufgaben und Probleme unter Beachtung stilistischer, ästhetischer, wirtschaftlicher und ökologischer Aspekte in einem Stuckateurbetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgenden Qualifikationen verknüpft werden:a)Putze objektbezogen auswählen und begründen,b)Systeme für Ausbau und Fassade, insbesondere für raumakustische, schall- und wärmedämmende Maßnahmen beschreiben, darstellen und beurteilen,c)vorgehängte Fassaden in unterschiedlichen Systemen auswählen und bewerten,d)Probleme der Baustoffverbindungs- und -befestigungsmittel, insbesondere Verankerungsalternativen beschreiben, Lösungen erarbeiten, bewerten und korrigieren,e)Stuckverarbeitungstechniken beschreiben,f)Estrichkonstruktionen auswählen und begründen,g)Betoninstandsetzungsmaßnahmen beschreiben,h)Arten und Eigenschaften von Baustoffen beurteilen, Verwendungszwecken zuordnen, auch unter Berücksichtigung gestalterischer Aspekte; Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,i)Arten von Abdichtungsmaßnahmen beschreiben, Verwendungszwecken zuordnen und begründen,k)Bauteile unter Berücksichtigung rechtlicher Vorgaben und Normen des Wärmeschutzes berechnen und bewerten,l)Probleme der Tauwasserbildung beschreiben sowie Lösungen für deren Vermeidung erarbeiten, bewerten und korrigieren,m)Konstruktionen des Schallschutzes mit vereinfachten Methoden bewerten, Lösungen unter Berücksichtigung von Regelkonstruktionen erarbeiten,n)Baustoffe und Baukonstruktionen unter Beachtung der Brandschutzbestimmungen und der Strahlenbelastung auswählen und ihre Verwendung begründen,o)Luftdichtheit von Bauteilen oder Bauwerken beurteilen,p)Wirkungsweisen von Konstruktions- und Gestaltungselementen darlegen und bewerten, Gestaltungselemente darstellen, auch unter Berücksichtigung von rechnergestützten Systemen,q)Oberflächenbehandlung und Oberflächengestaltung beschreiben und bewerten,r)die Bedeutung der Stilkunde sowie der historischen und zeitgemäßen Formensprache für die Rekonstruktion von Bauten und Bauteilen auch unter Beachtung des Denkmalschutzes beschreiben. Putze objektbezogen auswählen und begründen, Systeme für Ausbau und Fassade, insbesondere für raumakustische, schall- und wärmedämmende Maßnahmen beschreiben, darstellen und beurteilen, vorgehängte Fassaden in unterschiedlichen Systemen auswählen und bewerten, Probleme der Baustoffverbindungs- und -befestigungsmittel, insbesondere Verankerungsalternativen beschreiben, Lösungen erarbeiten, bewerten und korrigieren, Stuckverarbeitungstechniken beschreiben, Estrichkonstruktionen auswählen und begründen, Betoninstandsetzungsmaßnahmen beschreiben, Arten und Eigenschaften von Baustoffen beurteilen, Verwendungszwecken zuordnen, auch unter Berücksichtigung gestalterischer Aspekte; Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren, Arten von Abdichtungsmaßnahmen beschreiben, Verwendungszwecken zuordnen und begründen, Bauteile unter Berücksichtigung rechtlicher Vorgaben und Normen des Wärmeschutzes berechnen und bewerten, Probleme der Tauwasserbildung beschreiben sowie Lösungen für deren Vermeidung erarbeiten, bewerten und korrigieren, Konstruktionen des Schallschutzes mit vereinfachten Methoden bewerten, Lösungen unter Berücksichtigung von Regelkonstruktionen erarbeiten, Baustoffe und Baukonstruktionen unter Beachtung der Brandschutzbestimmungen und der Strahlenbelastung auswählen und ihre Verwendung begründen, Luftdichtheit von Bauteilen oder Bauwerken beurteilen, Wirkungsweisen von Konstruktions- und Gestaltungselementen darlegen und bewerten, Gestaltungselemente darstellen, auch unter Berücksichtigung von rechnergestützten Systemen, Oberflächenbehandlung und Oberflächengestaltung beschreiben und bewerten, die Bedeutung der Stilkunde sowie der historischen und zeitgemäßen Formensprache für die Rekonstruktion von Bauten und Bauteilen auch unter Beachtung des Denkmalschutzes beschreiben.
+1. Technik und Gestaltung
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg eines Stuckateurbetriebs notwendig sind, kunden- und qualitätsorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Angebotsunterlagen erstellen und auswerten, Angebotskalkulation durchführen und Auftragsabwicklungsprozesse planen,b)berufsbezogene Gesetze, Vorschriften und Normen sowie anerkannte Regeln der Technik anwenden,c)Unteraufträge vergeben und kontrollieren,d)Arbeitspläne, Skizzen und Zeichnungen, auch unter Anwendung von rechnergestützten Systemen erarbeiten, bewerten und korrigieren,e)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Ausführungstechnik sowie des Einsatzes von Material, Geräten und Personal und der Koordination mit anderen Gewerken planen und bewerten, dabei qualitätssichernde Aspekte darstellen,f)Gerüstkonstruktionen beschreiben, auswählen und begründen,g)Vorleistungen und Toleranzen von Vorgewerken bewerten,h)Schadensaufnahme vornehmen und Sanierungsalternativen beschreiben, Sanierungsmaßnahmen bestimmen und Sanierungskonzepte erstellen,i)Berichtswesen anwenden,k)auftragsbezogene Nachweise erbringen,l)Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen. Angebotsunterlagen erstellen und auswerten, Angebotskalkulation durchführen und Auftragsabwicklungsprozesse planen, berufsbezogene Gesetze, Vorschriften und Normen sowie anerkannte Regeln der Technik anwenden, Unteraufträge vergeben und kontrollieren, Arbeitspläne, Skizzen und Zeichnungen, auch unter Anwendung von rechnergestützten Systemen erarbeiten, bewerten und korrigieren, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Ausführungstechnik sowie des Einsatzes von Material, Geräten und Personal und der Koordination mit anderen Gewerken planen und bewerten, dabei qualitätssichernde Aspekte darstellen, Gerüstkonstruktionen beschreiben, auswählen und begründen, Vorleistungen und Toleranzen von Vorgewerken bewerten, Schadensaufnahme vornehmen und Sanierungsalternativen beschreiben, Sanierungsmaßnahmen bestimmen und Sanierungskonzepte erstellen, Berichtswesen anwenden, auftragsbezogene Nachweise erbringen, Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen.
+Der Prüfling soll nachweisen, dass er in der Lage ist, bautechnische und gestalterische Aufgaben und Probleme unter Beachtung stilistischer, ästhetischer, wirtschaftlicher und ökologischer Aspekte in einem Stuckateurbetrieb zu bearbeiten. Er soll fachliche Sachverhalte beurteilen und beschreiben. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgenden Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Stuckateurbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)auf der Grundlage der technischen Entwicklung und des Marktes und unter Berücksichtigung neuer Geschäftsfelder Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen,c)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,d)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge und tarifvertragliche Regelungen der Bauwirtschaft berücksichtigen; betriebliche Kennzahlen anhand vorgegebener Schemata ermitteln und anwenden,e)betriebliches Qualitätsmanagement planen und darstellen,f)Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen,g)Betriebs- und Lagerausstattung sowie Logistik planen und darstellen,h)betriebliche Gefährdungsanalyse unter Berücksichtigung der Erfordernisse des Arbeitsschutzes, der Arbeitssicherheit, des Gesundheits- und Umweltschutzes erstellen, Gefahrenpotentiale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,i)Haftung bei der Herstellung und Instandhaltung von Bauteilen und Bauwerken sowie bei Dienstleistungen beurteilen. Möglichkeiten der Auftragsbeschaffung darstellen, auf der Grundlage der technischen Entwicklung und des Marktes und unter Berücksichtigung neuer Geschäftsfelder Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge und tarifvertragliche Regelungen der Bauwirtschaft berücksichtigen; betriebliche Kennzahlen anhand vorgegebener Schemata ermitteln und anwenden, betriebliches Qualitätsmanagement planen und darstellen, Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen, Betriebs- und Lagerausstattung sowie Logistik planen und darstellen, betriebliche Gefährdungsanalyse unter Berücksichtigung der Erfordernisse des Arbeitsschutzes, der Arbeitssicherheit, des Gesundheits- und Umweltschutzes erstellen, Gefahrenpotentiale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Haftung bei der Herstellung und Instandhaltung von Bauteilen und Bauwerken sowie bei Dienstleistungen beurteilen.
+a) Putze objektbezogen auswählen und begründen,
+
+b) Systeme für Ausbau und Fassade, insbesondere für raumakustische, schall- und wärmedämmende Maßnahmen beschreiben, darstellen und beurteilen,
+
+c) vorgehängte Fassaden in unterschiedlichen Systemen auswählen und bewerten,
+
+d) Probleme der Baustoffverbindungs- und -befestigungsmittel, insbesondere Verankerungsalternativen beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+e) Stuckverarbeitungstechniken beschreiben,
+
+f) Estrichkonstruktionen auswählen und begründen,
+
+g) Betoninstandsetzungsmaßnahmen beschreiben,
+
+h) Arten und Eigenschaften von Baustoffen beurteilen, Verwendungszwecken zuordnen, auch unter Berücksichtigung gestalterischer Aspekte; Probleme der Materialbe- und -verarbeitung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+i) Arten von Abdichtungsmaßnahmen beschreiben, Verwendungszwecken zuordnen und begründen,
+
+k) Bauteile unter Berücksichtigung rechtlicher Vorgaben und Normen des Wärmeschutzes berechnen und bewerten,
+
+l) Probleme der Tauwasserbildung beschreiben sowie Lösungen für deren Vermeidung erarbeiten, bewerten und korrigieren,
+
+m) Konstruktionen des Schallschutzes mit vereinfachten Methoden bewerten, Lösungen unter Berücksichtigung von Regelkonstruktionen erarbeiten,
+
+n) Baustoffe und Baukonstruktionen unter Beachtung der Brandschutzbestimmungen und der Strahlenbelastung auswählen und ihre Verwendung begründen,
+
+o) Luftdichtheit von Bauteilen oder Bauwerken beurteilen,
+
+p) Wirkungsweisen von Konstruktions- und Gestaltungselementen darlegen und bewerten, Gestaltungselemente darstellen, auch unter Berücksichtigung von rechnergestützten Systemen,
+
+q) Oberflächenbehandlung und Oberflächengestaltung beschreiben und bewerten,
+
+r) die Bedeutung der Stilkunde sowie der historischen und zeitgemäßen Formensprache für die Rekonstruktion von Bauten und Bauteilen auch unter Beachtung des Denkmalschutzes beschreiben.
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, bei der Auftragsabwicklung die ablaufbezogenen Maßnahmen, die für den technischen und wirtschaftlichen Erfolg eines Stuckateurbetriebs notwendig sind, kunden- und qualitätsorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Angebotsunterlagen erstellen und auswerten, Angebotskalkulation durchführen und Auftragsabwicklungsprozesse planen,
+
+b) berufsbezogene Gesetze, Vorschriften und Normen sowie anerkannte Regeln der Technik anwenden,
+
+c) Unteraufträge vergeben und kontrollieren,
+
+d) Arbeitspläne, Skizzen und Zeichnungen, auch unter Anwendung von rechnergestützten Systemen erarbeiten, bewerten und korrigieren,
+
+e) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Ausführungstechnik sowie des Einsatzes von Material, Geräten und Personal und der Koordination mit anderen Gewerken planen und bewerten, dabei qualitätssichernde Aspekte darstellen,
+
+f) Gerüstkonstruktionen beschreiben, auswählen und begründen,
+
+g) Vorleistungen und Toleranzen von Vorgewerken bewerten,
+
+h) Schadensaufnahme vornehmen und Sanierungsalternativen beschreiben, Sanierungsmaßnahmen bestimmen und Sanierungskonzepte erstellen,
+
+i) Berichtswesen anwenden,
+
+k) auftragsbezogene Nachweise erbringen,
+
+l) Aufmaß und Rechnungslegung unter Beachtung von Vertragsgrundlagen sowie Nachkalkulation durchführen.
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation in einem Stuckateurbetrieb wahrzunehmen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) auf der Grundlage der technischen Entwicklung und des Marktes und unter Berücksichtigung neuer Geschäftsfelder Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden entwerfen,
+
+c) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,
+
+d) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge und tarifvertragliche Regelungen der Bauwirtschaft berücksichtigen; betriebliche Kennzahlen anhand vorgegebener Schemata ermitteln und anwenden,
+
+e) betriebliches Qualitätsmanagement planen und darstellen,
+
+f) Personalentwicklungs- und -führungskonzepte entwerfen und umsetzen,
+
+g) Betriebs- und Lagerausstattung sowie Logistik planen und darstellen,
+
+h) betriebliche Gefährdungsanalyse unter Berücksichtigung der Erfordernisse des Arbeitsschutzes, der Arbeitssicherheit, des Gesundheits- und Umweltschutzes erstellen, Gefahrenpotentiale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+i) Haftung bei der Herstellung und Instandhaltung von Bauteilen und Bauwerken sowie bei Dienstleistungen beurteilen.
 
 (4) Die Prüfung im Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als 14 Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

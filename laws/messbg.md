@@ -2,7 +2,8 @@
 
 **Abkürzung:** MessbG
 **Ausfertigungsdatum:** 2016-08-29
-**Stand:** Zuletzt geändert durch Art. 18 G v. 2.12.2025 I Nr. 301
+**Stand:** Zuletzt geändert durch Art. 17 G v. 18.12.2025 I Nr. 347
+**Hinweis:** Das G ist gem. Art. 16 G v. 29.8.2016 I 2034 am 2.9.2016 in Kraft getreten
 
 ---
 
@@ -44,7 +45,9 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 6. Grundzuständigkeit für den Messstellenbetrieb für moderne Messeinrichtungen und intelligente Messsysteme: die Verpflichtung zur Wahrnehmung des Messstellenbetriebs mit modernen Messeinrichtungen und intelligenten Messsystemen im jeweiligen Netzgebiet für diejenigen Messstellen, die nach Maßgabe der §§ 29 bis 32 mit modernen Messeinrichtungen und intelligenten Messsystemen auszustatten sind und für die kein Dritter nach den §§ 5 und 6 den Messstellenbetrieb durchführt,
 
-7. intelligentes Messsystem eine über ein Smart-Meter-Gateway in ein Kommunikationsnetz eingebundene moderne Messeinrichtung oder Messeinrichtung zur registrierenden Leistungsmessung zur Erfassung elektrischer Energie, die in tatsächlicher Hinsicht mindestens Stromverbrauch, -erzeugung und Nutzungszeit widerspiegelt und über den Smart-Meter-Gateway-Administrator im Zusammenwirken mit den informationstechnischen Systemen weiterer Berechtigter aus § 49 Absatz 2 den besonderen Anforderungen nach den §§ 21 und 22 in Verbindung mit § 31 Absatz 1 genügt, die zur Gewährleistung des Datenschutzes, der Datensicherheit und Interoperabilität in Schutzprofilen und Technischen Richtlinien festgelegt werden können,
+7. intelligentes Messsystem
+
+eine über ein Smart-Meter-Gateway in ein Kommunikationsnetz eingebundene moderne Messeinrichtung oder Messeinrichtung zur registrierenden Leistungsmessung zur Erfassung elektrischer Energie, die in tatsächlicher Hinsicht mindestens Stromverbrauch, -erzeugung und Nutzungszeit widerspiegelt und über den Smart-Meter-Gateway-Administrator im Zusammenwirken mit den informationstechnischen Systemen weiterer Berechtigter aus § 49 Absatz 2 den besonderen Anforderungen nach den §§ 21 und 22 in Verbindung mit § 31 Absatz 1 genügt, die zur Gewährleistung des Datenschutzes, der Datensicherheit und Interoperabilität in Schutzprofilen und Technischen Richtlinien festgelegt werden können,
 
 8. Letztverbraucher: natürliche oder juristische Personen, die Energie für den eigenen Verbrauch oder für den Betrieb von Ladepunkten zur Versorgung von Elektromobilnutzern beziehen,
 
@@ -62,7 +65,9 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 14a. Messwertweiterverarbeiter: jeder Marktakteur, dem durch eine Festlegung der Bundesnetzagentur nach den §§ 47 und 75 die Aufgabe der Aufbereitung abrechnungsrelevanter Messwerte, insbesondere in Bezug auf Entnahmestellen, Einspeisestellen oder Netzübergabestellen zugewiesen worden ist,
 
-15. moderne Messeinrichtung eine Messeinrichtung, die in tatsächlicher Hinsicht mindestens Elektrizitätsverbrauch und Nutzungszeit sowie spätestens, wenn eine Messung der eingespeisten Strommengen erforderlich ist, auch die Elektrizitätserzeugung widerspiegelt und über ein Smart-Meter-Gateway sicher in ein Kommunikationsnetz eingebunden werden kann,
+15. moderne Messeinrichtung
+
+eine Messeinrichtung, die in tatsächlicher Hinsicht mindestens Elektrizitätsverbrauch und Nutzungszeit sowie spätestens, wenn eine Messung der eingespeisten Strommengen erforderlich ist, auch die Elektrizitätserzeugung widerspiegelt und über ein Smart-Meter-Gateway sicher in ein Kommunikationsnetz eingebunden werden kann,
 
 16. Netzzustandsdaten: Spannungs- und Stromwerte und Phasenwinkel sowie daraus errechenbare oder herleitbare Werte, die zur Ermittlung des Netzzustandes verarbeitet werden können,
 
@@ -89,6 +94,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 27. Zählerstandsgangmessung: die Messung einer Reihe viertelstündig ermittelter Zählerstände von elektrischer Arbeit und stündlich ermittelter Zählerstände von Gasmengen,
 
 28. Zählpunkt: der Punkt, an dem der Energiefluss messtechnisch erfasst wird.
+
+Im Übrigen sind die Begriffsbestimmungen aus § 3 des Energiewirtschaftsgesetzes anzuwenden.
 
 ## Kapitel 1: Rechte und Pflichten im Zusammenhang mit dem Messstellenbetrieb und dessen Finanzierung
 
@@ -180,6 +187,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 4. mit dem Nachfrager einer Zusatzleistung im Sinne des § 34 Absatz 2 oder Absatz 3.
 
+§ 54 ist zu beachten.
+
 (2) Sind Regelungen der Messstellenverträge nach Absatz 1 Nummer 1 Bestandteil eines Vertrages des Energielieferanten mit dem Anschlussnutzer oder dem Anschlussnehmer zumindest über die Energiebelieferung (kombinierter Vertrag), entfällt das Erfordernis eines separaten Vertrages aus Absatz 1 Nummer 1.
 
 (3) Besteht kein Messstellenvertrag mit dem Anschlussnehmer oder kein Vertrag nach Absatz 2, kommt ein Messstellenvertrag zwischen dem grundzuständigen Messstellenbetreiber und dem Anschlussnutzer nach Absatz 1 Nummer 1 dadurch zustande, dass dieser Elektrizität aus dem Netz der allgemeinen Versorgung über einen Zählpunkt entnimmt. Bei intelligenten Messsystemen und modernen Messeinrichtungen kommt der Vertrag entsprechend den nach Absatz 4 veröffentlichten Bedingungen für die jeweilige Verbrauchsgruppe zustande.
@@ -224,6 +233,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 3. nicht oder nicht mehr über die nach § 4 erforderliche Genehmigung verfügt,
 
+stellt der Auffangmessstellenbetreiber den Messstellenbetrieb für alle Messstellen bestmöglich sicher (Notbetrieb).
+
 (3) Auffangmessstellenbetreiber ist
 
 1. derjenige grundzuständige Messstellenbetreiber, der in dem jeweiligen Bundesland nach den aktuellen der Bundesnetzagentur zur Erstellung ihres Monitoring-Berichts nach § 35 des Energiewirtschaftsgesetzes vorliegenden Daten die meisten, mindestens aber 10 000 intelligente Messsysteme betreibt und der Bundesnetzagentur seine Bereitschaft zum Eintritt in den grundzuständigen Messstellenbetrieb nach dieser Vorschrift anzeigt,
@@ -231,6 +242,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 2. bei Fehlen einer geeigneten Anzeige nach Nummer 1 derjenige grundzuständige Messstellenbetreiber, der bundesweit nach den aktuellen der Bundesnetzagentur zur Erstellung ihres Monitoring-Berichts nach § 35 des Energiewirtschaftsgesetzes vorliegenden Daten die meisten intelligenten Messsysteme in absoluten Zahlen betreibt und der Bundesnetzagentur seine Bereitschaft zum Eintritt in den grundzuständigen Messstellenbetrieb für das jeweilige Bundesland nach dieser Vorschrift anzeigt,
 
 3. andernfalls derjenige grundzuständige Messstellenbetreiber, der bundesweit nach den aktuellen der Bundesnetzagentur zur Erstellung ihres Monitoring-Berichts nach § 35 des Energiewirtschaftsgesetzes vorliegenden Daten die meisten intelligenten Messsysteme in absoluten Zahlen betreibt.
+
+Die Bundesnetzagentur hat auf Grundlage der Daten, die ihr zur Erstellung ihres Monitoring-Berichts nach § 35 des Energiewirtschaftsgesetzes vorliegen, zum Beginn eines jeden Kalenderjahres Namen, Anschrift und Internetseite des nach Satz 1 Nummer 3 zuständigen Auffangmessstellenbetreibers und derjenigen Messstellenbetreiber auf ihrer Internetseite zu veröffentlichen, die ihr gegenüber ihre Bereitschaft nach Satz 1 Nummer 1 und 2 angezeigt haben.
 
 (4) Sechs Monate nach Übernahme des Notbetriebs geht die Grundzuständigkeit für das Netzgebiet mit allen Rechten und Pflichten insbesondere aus den §§ 29 bis 32 auf den Auffangmessstellenbetreiber über, dabei sind § 16 Absatz 1 und 2 sowie § 43 Absatz 4 entsprechend anzuwenden.
 
@@ -276,6 +289,8 @@ Der neue Messstellenbetreiber ist verpflichtet, den nach § 49 berechtigten Stel
 
 2. seinen Namen, die ladungsfähige Anschrift und das zuständige Registergericht sowie Angaben, die eine schnelle elektronische Kontaktaufnahme ermöglichen, einschließlich der Adresse der elektronischen Post.
 
+Ist kein intelligentes Messsystem vorhanden, genügt eine Mitteilung an den Energielieferanten und den Netzbetreiber.
+
 > (+++ Kapitel 2 (§§ 14 bis 18): Zur Anwendung vgl. § 39 Abs. 1 +++)
 
 ### § 16 — Übergang technischer Einrichtungen; Meldepflicht
@@ -285,6 +300,8 @@ Der neue Messstellenbetreiber ist verpflichtet, den nach § 49 berechtigten Stel
 (2) Soweit der neue Messstellenbetreiber von dem Angebot nach Absatz 1 keinen Gebrauch macht, müssen der bisherige Messstellenbetreiber und der Netzbetreiber die vorhandenen technischen Einrichtungen zu einem von dem neuen Messstellenbetreiber zu bestimmenden Zeitpunkt unentgeltlich entfernen oder den Ausbau der Einrichtungen durch den neuen Messstellenbetreiber dulden, wenn dieser dafür Sorge trägt, dass die ausgebauten Einrichtungen dem bisherigen Messstellenbetreiber auf dessen Wunsch zur Verfügung gestellt werden.
 
 (3) Ein Dritter, der den Messstellenbetrieb durchführt, hat den Verlust, die Beschädigung und Störungen der Messeinrichtungen und der technischen Einrichtungen einschließlich Steuerungseinrichtungen unverzüglich dem grundzuständigen Messstellenbetreiber in Textform mitzuteilen. Er hat unverzüglich die Beschädigung und Störung der Mess- und Steuerungseinrichtungen zu beheben und den Verlust zu ersetzen.
+
+> (+++ Kapitel 2 (§§ 14 bis 18): Zur Anwendung vgl. § 39 Abs. 1 +++) (+++ § 16 Abs. 1 u. 2: Zur Anwednung vgl. § 1 Abs. 4 +++)
 
 ### § 17 — Wechsel des Anschlussnutzers
 
@@ -314,6 +331,8 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 3. für bestimmte Fälle von Smart-Meter-Gateways unabhängige Weitverkehrsnetzverbindungen vollständig zu untersagen oder die Anbindung nur über ein Smart-Meter-Gateway zu erlauben.
 
+Das Bundesministerium für Wirtschaft und Energie kann die in Satz 3 genannte Ermächtigung im Einvernehmen mit dem Bundesministerium des Innern durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, auf die Bundesnetzagentur übertragen oder zum Gegenstand von Festlegungen der Bundesnetzagentur machen. Dabei kann vorgesehen werden, in welchem Umfang sich die Bundesnetzagentur bei Ausübung ihrer jeweiligen Kompetenzen ins Benehmen oder ins Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik setzen muss.
+
 (3) Messstellen dürfen nur mit solchen Messsystemen ausgestattet werden, bei denen zuvor die Einhaltung der Anforderungen nach den §§ 21 und 22 in einem Zertifizierungsverfahren nach den Vorgaben dieses Gesetzes festgestellt wurde. Das Zertifizierungsverfahren umfasst auch die Verlässlichkeit von außerhalb der Messeinrichtung aufbereiteten Daten, die Sicherheits- und die Interoperabilitätsanforderungen. Zertifikate können befristet, beschränkt oder mit Auflagen versehen werden.
 
 (4) Die nach § 49 berechtigten Stellen haben dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere die Vertraulichkeit und Integrität der Daten sowie die Feststellbarkeit der Identität der übermittelnden und verarbeitenden Stelle gewährleisten. Im Falle der Nutzung allgemein zugänglicher Kommunikationsnetze sind Verschlüsselungsverfahren anzuwenden, die dem jeweiligen Stand der Technik entsprechen.
@@ -323,6 +342,8 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 1. solange eine Einwilligung des Anschlussnutzers zum Einbau und zur Nutzung eines Messsystems besteht, die der Anschlussnutzer in der Kenntnis erteilt hat, dass das Messsystem nicht den Anforderungen nach den Absätzen 2 und 3 entspricht oder
 
 2. wenn der Einbau auf der Grundlage einer Feststellung des Bundesamtes für Sicherheit in der Informationstechnik nach § 30 oder nach Absatz 6 in der am 26. Mai 2023 geltenden Fassung erfolgt ist.
+
+Haushaltskunden im Sinne des Energiewirtschaftsgesetzes können die Einwilligung nach Satz 1 Nummer 1 jederzeit widerrufen.
 
 (6) Intelligente Messsysteme, die aufgrund einer Feststellung des Bundesamtes für Sicherheit in der Informationstechnik nach diesem Absatz oder nach § 30 in der am 26. Mai 2023 geltenden Fassung eingebaut worden sind, stehen den nach den §§ 29 bis 31 eingebauten intelligenten Messsystemen gleich, sofern sie den besonderen Anforderungen aus den Absätzen 2 und 3 entsprechen. Die Feststellungen nach Satz 1 hat das Bundesamt für Sicherheit in der Informationstechnik auf seinen Internetseiten bereitzustellen. Liegen die Voraussetzungen nach Satz 1 nicht vor, ist Absatz 5 entsprechend anzuwenden.
 
@@ -338,13 +359,47 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 (1) Ein intelligentes Messsystem muss nach dem Stand der Technik nach Maßgabe des § 22
 
-1. die zuverlässige Verarbeitung, insbesondere Erhebung, Übermittlung, Protokollierung, Speicherung und Löschung, von aus Messeinrichtungen stammenden Messwerten gewährleisten, um a)eine Messwertverarbeitung zu Abrechnungszwecken durchführen zu können,b)eine Zählerstandsgangmessung bei Letztverbrauchern, von Anlagen im Sinne von § 14a des Energiewirtschaftsgesetzes und von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz durchführen zu können,c)die zuverlässige Administration und Fernsteuerbarkeit dieser Anlagen zu gewährleisten,d)die jeweilige Ist-Einspeisung von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz abrufen zu können unde)Netzzustandsdaten messen, zeitnah übertragen und Protokolle über Spannungsausfälle mit Datum und Zeit erstellen zu können, eine Messwertverarbeitung zu Abrechnungszwecken durchführen zu können, eine Zählerstandsgangmessung bei Letztverbrauchern, von Anlagen im Sinne von § 14a des Energiewirtschaftsgesetzes und von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz durchführen zu können, die zuverlässige Administration und Fernsteuerbarkeit dieser Anlagen zu gewährleisten, die jeweilige Ist-Einspeisung von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz abrufen zu können und Netzzustandsdaten messen, zeitnah übertragen und Protokolle über Spannungsausfälle mit Datum und Zeit erstellen zu können,
+1. die zuverlässige Verarbeitung, insbesondere Erhebung, Übermittlung, Protokollierung, Speicherung und Löschung, von aus Messeinrichtungen stammenden Messwerten gewährleisten, um
 
-2. eine Visualisierung des Verbrauchsverhaltens des Letztverbrauchers ermöglichen, um diesem a)den tatsächlichen Energieverbrauch sowie Informationen über die tatsächliche Nutzungszeit bereitzustellen,b)abrechnungsrelevante Tarifinformationen und zugehörige abrechnungsrelevante Messwerte zur Überprüfung der Abrechnung bereitzustellen,c)historische Energieverbrauchswerte entsprechend den Zeiträumen der Abrechnung und Verbrauchsinformationen nach § 40b des Energiewirtschaftsgesetzes für die drei vorangegangenen Jahre zur Verfügung stellen zu können,d)historische tages-, wochen-, monats- und jahresbezogene Energieverbrauchswerte sowie die Zählerstandsgänge für die letzten 24 Monate zur Verfügung stellen zu können unde)die Informationen aus § 53 zur Verfügung zu stellen, den tatsächlichen Energieverbrauch sowie Informationen über die tatsächliche Nutzungszeit bereitzustellen, abrechnungsrelevante Tarifinformationen und zugehörige abrechnungsrelevante Messwerte zur Überprüfung der Abrechnung bereitzustellen, historische Energieverbrauchswerte entsprechend den Zeiträumen der Abrechnung und Verbrauchsinformationen nach § 40b des Energiewirtschaftsgesetzes für die drei vorangegangenen Jahre zur Verfügung stellen zu können, historische tages-, wochen-, monats- und jahresbezogene Energieverbrauchswerte sowie die Zählerstandsgänge für die letzten 24 Monate zur Verfügung stellen zu können und die Informationen aus § 53 zur Verfügung zu stellen,
+a) eine Messwertverarbeitung zu Abrechnungszwecken durchführen zu können,
 
-3. sichere Verbindungen in Kommunikationsnetzen durchsetzen, um a)über eine sichere und leistungsfähige Fernkommunikationstechnik die sichere Administration und Übermittlung von Daten unter Beachtung der mess- und eichrechtlichen und der datenschutzrechtlichen Vorgaben zu ermöglichen, wobei das Smart-Meter-Gateway neben der verwendeten für eine weitere vom Smart-Meter-Gateway-Administrator vermittelte und überwachte zusätzliche, zuverlässige und leistungsfähige Art der Fernkommunikation offen sein muss,b)eine interne und externe Tarifierung sowie eine Parametrierung der Tarifierung im Smart-Meter-Gateway durch dessen Administrator unter Beachtung der eich- und datenschutzrechtlichen Vorgaben zu ermöglichen,c)einen gesicherten Empfang von Messwerten von Strom-, Gas-, Wasser- und Wärmezählern sowie von Heizwärmemessgeräten zu ermöglichen undd)eine gesicherte Anbindung von Erzeugungsanlagen, Anzeigeeinheiten und weiteren lokalen Systemen zu ermöglichen, über eine sichere und leistungsfähige Fernkommunikationstechnik die sichere Administration und Übermittlung von Daten unter Beachtung der mess- und eichrechtlichen und der datenschutzrechtlichen Vorgaben zu ermöglichen, wobei das Smart-Meter-Gateway neben der verwendeten für eine weitere vom Smart-Meter-Gateway-Administrator vermittelte und überwachte zusätzliche, zuverlässige und leistungsfähige Art der Fernkommunikation offen sein muss, eine interne und externe Tarifierung sowie eine Parametrierung der Tarifierung im Smart-Meter-Gateway durch dessen Administrator unter Beachtung der eich- und datenschutzrechtlichen Vorgaben zu ermöglichen, einen gesicherten Empfang von Messwerten von Strom-, Gas-, Wasser- und Wärmezählern sowie von Heizwärmemessgeräten zu ermöglichen und eine gesicherte Anbindung von Erzeugungsanlagen, Anzeigeeinheiten und weiteren lokalen Systemen zu ermöglichen,
+b) eine Zählerstandsgangmessung bei Letztverbrauchern, von Anlagen im Sinne von § 14a des Energiewirtschaftsgesetzes und von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz durchführen zu können,
 
-4. ein Smart-Meter-Gateway beinhalten, das a)offen für weitere Anwendungen und Dienste ist und dabei über die Möglichkeit zur Priorisierung von bestimmten Anwendungen verfügt, wobei nach Anforderung der Netzbetreiber ausgewählte energiewirtschaftliche und in der Zuständigkeit der Netzbetreiber liegende Messungen und Schaltungen stets, vorrangig und ausschließlich durch den Smart-Meter-Gateway-Administrator über das Smart-Meter-Gateway ermöglicht werden müssen,b)ausschließlich durch den Smart-Meter-Gateway-Administrator konfigurierbar ist undc)Software-Aktualisierungen empfangen und verarbeiten kann, offen für weitere Anwendungen und Dienste ist und dabei über die Möglichkeit zur Priorisierung von bestimmten Anwendungen verfügt, wobei nach Anforderung der Netzbetreiber ausgewählte energiewirtschaftliche und in der Zuständigkeit der Netzbetreiber liegende Messungen und Schaltungen stets, vorrangig und ausschließlich durch den Smart-Meter-Gateway-Administrator über das Smart-Meter-Gateway ermöglicht werden müssen, ausschließlich durch den Smart-Meter-Gateway-Administrator konfigurierbar ist und Software-Aktualisierungen empfangen und verarbeiten kann,
+c) die zuverlässige Administration und Fernsteuerbarkeit dieser Anlagen zu gewährleisten,
+
+d) die jeweilige Ist-Einspeisung von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz abrufen zu können und
+
+e) Netzzustandsdaten messen, zeitnah übertragen und Protokolle über Spannungsausfälle mit Datum und Zeit erstellen zu können,
+
+2. eine Visualisierung des Verbrauchsverhaltens des Letztverbrauchers ermöglichen, um diesem
+
+a) den tatsächlichen Energieverbrauch sowie Informationen über die tatsächliche Nutzungszeit bereitzustellen,
+
+b) abrechnungsrelevante Tarifinformationen und zugehörige abrechnungsrelevante Messwerte zur Überprüfung der Abrechnung bereitzustellen,
+
+c) historische Energieverbrauchswerte entsprechend den Zeiträumen der Abrechnung und Verbrauchsinformationen nach § 40b des Energiewirtschaftsgesetzes für die drei vorangegangenen Jahre zur Verfügung stellen zu können,
+
+d) historische tages-, wochen-, monats- und jahresbezogene Energieverbrauchswerte sowie die Zählerstandsgänge für die letzten 24 Monate zur Verfügung stellen zu können und
+
+e) die Informationen aus § 53 zur Verfügung zu stellen,
+
+3. sichere Verbindungen in Kommunikationsnetzen durchsetzen, um
+
+a) über eine sichere und leistungsfähige Fernkommunikationstechnik die sichere Administration und Übermittlung von Daten unter Beachtung der mess- und eichrechtlichen und der datenschutzrechtlichen Vorgaben zu ermöglichen, wobei das Smart-Meter-Gateway neben der verwendeten für eine weitere vom Smart-Meter-Gateway-Administrator vermittelte und überwachte zusätzliche, zuverlässige und leistungsfähige Art der Fernkommunikation offen sein muss,
+
+b) eine interne und externe Tarifierung sowie eine Parametrierung der Tarifierung im Smart-Meter-Gateway durch dessen Administrator unter Beachtung der eich- und datenschutzrechtlichen Vorgaben zu ermöglichen,
+
+c) einen gesicherten Empfang von Messwerten von Strom-, Gas-, Wasser- und Wärmezählern sowie von Heizwärmemessgeräten zu ermöglichen und
+
+d) eine gesicherte Anbindung von Erzeugungsanlagen, Anzeigeeinheiten und weiteren lokalen Systemen zu ermöglichen,
+
+4. ein Smart-Meter-Gateway beinhalten, das
+
+a) offen für weitere Anwendungen und Dienste ist und dabei über die Möglichkeit zur Priorisierung von bestimmten Anwendungen verfügt, wobei nach Anforderung der Netzbetreiber ausgewählte energiewirtschaftliche und in der Zuständigkeit der Netzbetreiber liegende Messungen und Schaltungen stets, vorrangig und ausschließlich durch den Smart-Meter-Gateway-Administrator über das Smart-Meter-Gateway ermöglicht werden müssen,
+
+b) ausschließlich durch den Smart-Meter-Gateway-Administrator konfigurierbar ist und
+
+c) Software-Aktualisierungen empfangen und verarbeiten kann,
 
 5. die Grenzen für den maximalen Eigenstromverbrauch für das Smart-Meter-Gateway und andere typischerweise an das intelligente Messsystem angebundene Komponenten einhalten, die von der Bundesnetzagentur nach § 47 Absatz 1 Nummer 4 festgelegt werden und
 
@@ -353,6 +408,8 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 (2) Die in Absatz 1 genannten Mindestanforderungen müssen mit Ausnahme von Nummer 5 nicht von Messsystemen erfüllt werden, die nach Maßgabe von § 19 Absatz 5 Satz 1 eingebaut werden können, dabei ist § 19 Absatz 6 zu beachten.
 
 (3) Für mehrere Zählpunkte können die Anforderungen nach Absatz 1 auch mit nur einem Smart-Meter-Gateway leitungsgebunden oder drahtlos in räumlicher Nähe einer Liegenschaft realisiert werden, soweit die Einsichts- und Informationsrechte nach den §§ 53 und 61 sowie die gleichen Funktions- und Sicherheitsanforderungen wie bei der Bündelung der Zählpunkte an einem Netzanschluss gewährleistet sind. Als räumlicher Nahbereich einer Liegenschaft gelten auch Zählpunkte an mehreren Netzanschlüssen im Bereich desselben Netzknotens gleicher Spannungsebene. Erfordert die Umsetzung von Satz 1 wesentliche Änderungen und Ergänzungen im Sinne von § 27 Absatz 1 Satz 1 zweiter Halbsatz, so haben diese bis zum Ablauf des 31. Dezember 2024 zu erfolgen.
+
+> (+++ Hinweis: Aufgrund offensichtlicher Unrichtigkeit wurde die Änderungsanweisung gem. Art. 9a Nr. 2 Buchst. a DBuchst. bb in § 21 Abs. 1 Nr. 2 Buchst. e ausgeführt +++) (+++ § 21 Abs. 3: Zur Anwendung vgl. § 8 Abs. 1 +++)
 
 ### § 22 — Mindestanforderungen an das Smart-Meter-Gateway durch Schutzprofile und Technische Richtlinien
 
@@ -366,6 +423,8 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 4. die Interoperabilität der intelligenten Messsysteme und Teile davon.
 
+(2) Die Einhaltung des Standes der Technik im Sinne von Absatz 1 wird vermutet, wenn die in der Anlage aufgeführten Schutzprofile und Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik oder deren Weiterentwicklungen jeweils in der geltenden Fassung eingehalten werden. Die jeweils geltende Fassung wird im Bundesanzeiger durch Verweis auf die Internetseite des Bundesamtes für Sicherheit in der Informationstechnik bekannt gemacht.
+
 (3) Schutzprofile haben eine gültige Beschreibung von Bedrohungsmodellen und technische Vorgaben zur Gewährleistung von Datenschutz, Datensicherheit und Manipulationsresistenz zu enthalten und dazu Anforderungen an die Funktionalitäten eines Smart-Meter-Gateway zu beschreiben, die insbesondere folgende Mindestanforderungen enthalten
 
 1. an die Einsatzumgebung, die für die korrekte Funktionsweise der Sicherheitsfunktionen notwendig ist,
@@ -375,6 +434,8 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 3. zur Gewährleistung der Sicherheitsziele für das Smart-Meter-Gateway und seine Umgebung,
 
 4. an die Kommunikationsverbindungen und Protokolle des Smart-Meter-Gateway.
+
+Soweit sich hieraus Anforderungen an den Transport und an die Lagerung von Smart-Meter-Gateways ergeben, haben diese Anforderungen spätestens zum 31. Dezember 2023 massengeschäftstaugliche und für Messstellenbetreiber praktisch umsetzbare Prozesse für Hersteller, Messstellenbetreiber insbesondere auch den Transport zum Installationsort per Kurier-, Express- oder Paketversand, zu ermöglichen. Erfordert die Umsetzung von Satz 1 wesentliche Änderungen und Ergänzungen im Sinne von § 27 Absatz 1 Satz 1 zweiter Halbsatz, so sind diese mit der nächsten Version der Schutzprofile oder der Technischen Richtlinien umzusetzen.
 
 (4) Technische Richtlinien haben technische Anforderungen an die Interoperabilität von intelligenten Messsystemen und einzelnen Teilen oder Komponenten zu beschreiben. Sie müssen für jedermann zugänglich sein und insbesondere folgende Mindestanforderungen enthalten an
 
@@ -390,7 +451,11 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 6. die Architektur der Smart-Metering-Public-Key-Infrastruktur.
 
+Die Technischen Richtlinien haben darüber hinaus die Betriebsprozesse vorzugeben, deren zuverlässige Durchführung vom Smart-Meter-Gateway-Administrator gewährleistet werden muss. Auch haben sie organisatorische Mindestanforderungen an den Smart-Meter-Gateway-Administrator sowie ein entsprechendes Zertifizierungsverfahren zu bestimmen.
+
 (5) Absatz 1 ist nicht für Messsysteme anzuwenden, die nach Maßgabe von § 19 Absatz 5 Satz 1 eingebaut werden können, dabei ist § 19 Absatz 6 zu beachten.
+
+Amtlicher Hinweis: Die Internetadresse lautet www.bsi.bund.de/dok/smartmeter-pp-tr.
 
 ### § 23 — Sichere Anbindung an das Smart-Meter-Gateway
 
@@ -430,11 +495,15 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 2. soweit erforderlich, die sichere Administration von Erzeugungsanlagen nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz, von Anlagen im Sinne des § 14a des Energiewirtschaftsgesetzes und von lokalen Systemen.
 
+Erfordert die Umsetzung von Satz 1 wesentliche Änderungen und Ergänzungen im Sinne von § 27 Absatz 1 zweiter Halbsatz, so haben diese bis zum Ablauf des 31. Dezember 2024 zu erfolgen.
+
 (3) Zur Gewährleistung des technischen Betriebs haben Netzbetreiber, Energielieferanten und Dritte, deren Verträge mit dem Letztverbraucher oder Anlagenbetreiber nach dem Erneuerbare-Energien-Gesetz und dem Kraft-Wärme-Kopplungsgesetz über das oder mit Hilfe des Smart-Meter-Gateways abgewickelt werden sollen, dem Smart-Meter-Gateway-Administrator alle für den Betrieb des Smart-Meter-Gateways notwendigen Informationen bereitzustellen; dies umfasst insbesondere
 
 1. alle Berechtigungsinformationen aus Rahmenverträgen, die im intelligenten Messsystem niederzulegen sind,
 
 2. alle Berechtigungsinformationen zur Anbindung, Administration und Steuerung von Anlagen nach Absatz 2 Nummer 2.
+
+Netzbetreiber, Energielieferanten und Dritte nach Satz 1 haben ebenfalls die Administration der Messwertverarbeitung gemäß den Anforderungen der in § 22 Absatz 2 benannten Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik zu ermöglichen. Zur Absicherung der Bereitstellung von Informationen kann der Smart-Meter-Gateway-Administrator Rahmenverträge mit Netzbetreibern, Messstellenbetreibern, Energielieferanten und berechtigten Dritten schließen.
 
 (4) Der Smart-Meter-Gateway-Administrator ist verpflichtet,
 
@@ -448,6 +517,10 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 5. den im Rahmen des Mess- und Eichrechts zuständigen Behörden die Ausübung ihrer Markt- und Verwendungsüberwachungsverpflichtungen kostenfrei zu ermöglichen und zur Sicherstellung einer ordnungsgemäßen Zeitführung und Messung das Logbuch des Smart-Meter-Gateways in angemessenen Abständen auf Einhaltung mess- und eichrechtlicher Vorgaben zu überprüfen.
 
+(5) Die Erfüllung der in Absatz 4 Nummer 1 bis 3 genannten Anforderungen ist nachzuweisen durch ein Zertifikat des Bundesamtes für Sicherheit in der Informationstechnik oder durch die erfolgreiche Zertifizierung durch eine Zertifizierungsstelle, die gemäß ISO/IEC 27006 bei der nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 akkreditiert ist. Der Auditbericht mit dem Nachweis, dass die in Absatz 4 Nummer 1 bis 3 genannten Anforderungen auditiert wurden, ist dem Bundesamt für Sicherheit in der Informationstechnik zur Kenntnis vorzulegen. § 24 Absatz 2 und 3 ist für die Zertifizierung des Smart-Meter-Gateway-Administrators entsprechend anzuwenden.
+
+Zu beziehen bei der DIN Verlag GmbH, Berlin.
+
 ### § 26 — Aufrechterhaltung eines einheitlichen Sicherheitsniveaus
 
 (1) Zur Sicherstellung und Aufrechterhaltung eines bundesweit einheitlichen Sicherheitsniveaus für den Betrieb von zertifizierten Smart-Meter-Gateways führt das Bundesamt für Sicherheit in der Informationstechnik im Einvernehmen mit der Physikalisch-Technischen Bundesanstalt und der Bundesnetzagentur soweit erforderlich folgende Maßnahmen durch:
@@ -457,6 +530,12 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 2. die Planung und Erarbeitung von neuen Versionen der Schutzprofile und Technischen Richtlinien nach § 22 Absatz 2,
 
 3. die Einbringung von neuen Versionen der Schutzprofile und Technischen Richtlinien nach § 22 Absatz 2 in das Verfahren nach § 27 und deren anschließende Freigabe.
+
+Bei Gefahr im Verzug tritt an die Stelle des Einvernehmens nach Satz 1 eine nachträgliche Informationspflicht des Bundesamtes für Sicherheit in der Informationstechnik gegenüber den in Satz 1 genannten Behörden.
+
+(2) Geeignete Informationen stellt das Bundesamt für Sicherheit in der Informationstechnik auf seinen Internetseiten bereit. Das Bundesministerium für Wirtschaft und Energie ist von sämtlichen ergriffenen Maßnahmen vorab oder bei Gefahr im Verzug nachträglich zu informieren.
+
+Amtlicher Hinweis: Die Internetadresse lautet www.bsi.bund.de.
 
 ### § 27 — Weiterentwicklung von Schutzprofilen und Technischen Richtlinien; Ausschuss Gateway-Standardisierung
 
@@ -474,6 +553,8 @@ Im Falle des Wechsels des bisherigen Anschlussnutzers ist der Dritte, der den Me
 
 5. je ein Vertreter von mindestens drei auf Bundesebene bestehenden Gesamtverbänden, die jeweils die Interessen von Letztverbrauchern, Herstellern und Anwendern vertreten; die Bestimmung der Verbände liegt im Ermessen des Bundesministeriums für Wirtschaft und Klimaschutz.
 
+Der Ausschuss wird von der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit beraten.
+
 (3) Das Bundesministerium für Wirtschaft und Klimaschutz beruft die Mitglieder des Ausschusses für eine Dauer von drei Jahren. Der Ausschuss Gateway-Standardisierung tagt mindestens einmal im Jahr. Die Mitgliedschaft ist ehrenamtlich.
 
 (4) Die nach Absatz 1 erarbeiteten Schutzprofile und Technischen Richtlinien sind dem Bundesministerium für Wirtschaft und Klimaschutz zur Zustimmung vorzulegen. Nach der Zustimmung durch das Bundesministerium für Wirtschaft und Klimaschutz erfolgt eine Bekanntgabe der nach Absatz 1 erarbeiteten Schutzprofile und Technischen Richtlinien gemäß § 22 Absatz 2 durch das Bundesamt für Sicherheit in der Informationstechnik.
@@ -490,7 +571,11 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 1. mit intelligenten Messsystemen bei Letztverbrauchern mit einem Jahresstromverbrauch von mehr als 6 000 Kilowattstunden sowie
 
-2. mit intelligenten Messystemen und einer Steuerungseinrichtung am Netzanschlusspunkt a)bei Letztverbrauchern, mit denen eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht,b)bei Betreibern von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt, soweit dies erforderlich ist, um jeweils bis zum Ablauf der gesetzlichen Zieljahre Anlagen zu den nach § 45 Absatz 1 gebotenen Anteilen an der installierten Leistung auszustatten. bei Letztverbrauchern, mit denen eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht, bei Betreibern von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt, soweit dies erforderlich ist, um jeweils bis zum Ablauf der gesetzlichen Zieljahre Anlagen zu den nach § 45 Absatz 1 gebotenen Anteilen an der installierten Leistung auszustatten.
+2. mit intelligenten Messystemen und einer Steuerungseinrichtung am Netzanschlusspunkt
+
+a) bei Letztverbrauchern, mit denen eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht,
+
+b) bei Betreibern von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt, soweit dies erforderlich ist, um jeweils bis zum Ablauf der gesetzlichen Zieljahre Anlagen zu den nach § 45 Absatz 1 gebotenen Anteilen an der installierten Leistung auszustatten.
 
 (2) Ein grundzuständiger Messstellenbetreiber kann, soweit dies nach § 30 wirtschaftlich vertretbar ist, Messstellen an ortsfesten Zählpunkten in allen nicht von Absatz 1 genannten Fällen (optionale Einbaufälle) mit intelligenten Messsystemen ausstatten.
 
@@ -502,21 +587,43 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 1. am Verknüpfungspunkt seiner Anlage mit dem Elektrizitätsversorgungsnetz die maximale Wirkleistungseinspeisung dauerhaft auf 0 Prozent der installierten Leistung begrenzt und
 
-2. gegenüber dem grundzuständigen Messstellenbetreiber in Textform erklärt hat, sicherzustellen, dass seine Anlage dauerhaft keinen Strom in die Elektrizitätsversorgungsnetze einspeist. Der Anlagenbetreiber kann die Begrenzung der Wirkleistungseinspeisung nach Satz 1 Nummer 1 frühestens vier Jahre nach Zugang der Erklärung nach Satz 1 Nummer 2 und nur nach Zugang einer Mitteilung über die beabsichtigte Aufhebung an den grundzuständigen Messstellenbetreiber aufheben. Ab der Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 kann das Recht des Anlagenbetreibers nach Satz 1 frühestens nach vier Jahren wieder ausgeübt werden. Bis zum Ablauf dieser Frist ist weder der Anschlussnehmer noch der Anschlussnutzer berechtigt, die Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 nachträglich abzuändern oder abändern zu lassen.
+2. gegenüber dem grundzuständigen Messstellenbetreiber in Textform erklärt hat, sicherzustellen, dass seine Anlage dauerhaft keinen Strom in die Elektrizitätsversorgungsnetze einspeist.
+
+Der Anlagenbetreiber kann die Begrenzung der Wirkleistungseinspeisung nach Satz 1 Nummer 1 frühestens vier Jahre nach Zugang der Erklärung nach Satz 1 Nummer 2 und nur nach Zugang einer Mitteilung über die beabsichtigte Aufhebung an den grundzuständigen Messstellenbetreiber aufheben. Ab der Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 kann das Recht des Anlagenbetreibers nach Satz 1 frühestens nach vier Jahren wieder ausgeübt werden. Bis zum Ablauf dieser Frist ist weder der Anschlussnehmer noch der Anschlussnutzer berechtigt, die Ausstattung der Messstelle mit einer Steuerungseinrichtung nach Absatz 1 Nummer 2 nachträglich abzuändern oder abändern zu lassen.
 
 ### § 30 — Wirtschaftliche Vertretbarkeit der Ausstattung von Messstellen mit intelligenten Messsystemen und Steuerungseinrichtungen; Preisobergrenzen; Festlegungskompetenz
 
 (1) Die Ausstattung einer Messstelle mit einem intelligenten Messsystem nach § 29 Absatz 1 ist für die Zeit ab dem 1. Januar 2025 wirtschaftlich vertretbar, wenn vom grundzuständigen Messstellenbetreiber
 
-1. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 100 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 100 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt ein angemessenes jährliches Entgelt erhoben wird, wovon in Rechnung gestellt werden: a)dem Anschlussnetzbetreiber nicht mehr als 80 Euro brutto jährlich sowieb)dem Anschlussnutzer der nach Abzug des Anteils des Anschlussnetzbetreibers nach Buchstabe a verbleibende Teil, dem Anschlussnetzbetreiber nicht mehr als 80 Euro brutto jährlich sowie dem Anschlussnutzer der nach Abzug des Anteils des Anschlussnetzbetreibers nach Buchstabe a verbleibende Teil,
+1. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 100 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 100 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt ein angemessenes jährliches Entgelt erhoben wird, wovon in Rechnung gestellt werden:
 
-2. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 50 000 Kilowattstunden bis einschließlich 100 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 25 Kilowatt bis einschließlich 100 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 220 Euro in Rechnung gestellt werden, davon nicht mehr als a)80 Euro brutto jährlich dem Anschlussnetzbetreiber sowieb)140 Euro brutto jährlich dem Anschlussnutzer, 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie 140 Euro brutto jährlich dem Anschlussnutzer,
+a) dem Anschlussnetzbetreiber nicht mehr als 80 Euro brutto jährlich sowie
 
-3. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 20 000 Kilowattstunden bis einschließlich 50 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 15 Kilowatt bis einschließlich 25 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 190 Euro in Rechnung gestellt werden, davon nicht mehr als a)80 Euro brutto jährlich dem Anschlussnetzbetreiber sowieb)110 Euro brutto jährlich dem Anschlussnutzer, 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie 110 Euro brutto jährlich dem Anschlussnutzer,
+b) dem Anschlussnutzer der nach Abzug des Anteils des Anschlussnetzbetreibers nach Buchstabe a verbleibende Teil,
 
-4. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 10 000 Kilowattstunden bis einschließlich 20 000 Kilowattstunden, an Messstellen an Zählpunkten mit einer steuerbaren Verbrauchseinrichtung, über die eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht, oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt bis einschließlich 15 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 130 Euro in Rechnung gestellt werden, davon nicht mehr als a)80 Euro brutto jährlich dem Anschlussnetzbetreiber sowieb)50 Euro brutto jährlich dem Anschlussnutzer, 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie 50 Euro brutto jährlich dem Anschlussnutzer,
+2. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 50 000 Kilowattstunden bis einschließlich 100 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 25 Kilowatt bis einschließlich 100 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 220 Euro in Rechnung gestellt werden, davon nicht mehr als
 
-5. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 6 000 Kilowattstunden bis einschließlich 10 000 Kilowattstunden für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 120 Euro in Rechnung gestellt werden, davon nicht mehr als a)80 Euro brutto jährlich dem Anschlussnetzbetreiber sowieb)40 Euro brutto jährlich dem Anschlussnutzer. 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie 40 Euro brutto jährlich dem Anschlussnutzer.
+a) 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie
+
+b) 140 Euro brutto jährlich dem Anschlussnutzer,
+
+3. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 20 000 Kilowattstunden bis einschließlich 50 000 Kilowattstunden oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung über 15 Kilowatt bis einschließlich 25 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 190 Euro in Rechnung gestellt werden, davon nicht mehr als
+
+a) 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie
+
+b) 110 Euro brutto jährlich dem Anschlussnutzer,
+
+4. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 10 000 Kilowattstunden bis einschließlich 20 000 Kilowattstunden, an Messstellen an Zählpunkten mit einer steuerbaren Verbrauchseinrichtung, über die eine Vereinbarung nach § 14a des Energiewirtschaftsgesetzes besteht, oder an Messstellen an Zählpunkten von Anlagen mit einer installierten Leistung von mehr als 7 Kilowatt bis einschließlich 15 Kilowatt für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 130 Euro in Rechnung gestellt werden, davon nicht mehr als
+
+a) 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie
+
+b) 50 Euro brutto jährlich dem Anschlussnutzer,
+
+5. an Messstellen an Zählpunkten mit einem Jahresstromverbrauch von über 6 000 Kilowattstunden bis einschließlich 10 000 Kilowattstunden für den Messstellenbetrieb für jeden Zählpunkt insgesamt brutto jährlich nicht mehr als 120 Euro in Rechnung gestellt werden, davon nicht mehr als
+
+a) 80 Euro brutto jährlich dem Anschlussnetzbetreiber sowie
+
+b) 40 Euro brutto jährlich dem Anschlussnutzer.
 
 (2) Stattet der grundzuständige Messstellenbetreiber nach § 29 Absatz 1 Nummer 2 Messstellen mit intelligenten Messsystem und einer Steuerungseinrichtung am Netzanschlusspunkt aus, ist er berechtigt, zusätzlich zu den nach den Absätzen 1 und 5 zulässigen Preisobergrenzen dem Anschlussnehmer und dem Anschlussnetzbetreiber jeweils nicht mehr als 50 Euro brutto jährlich für Einbau und Betrieb einer Steuerungseinrichtung am Netzanschlusspunkt in Rechnung zu stellen.
 
@@ -542,6 +649,8 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 3. Anwendungen zur Übermittlung von Stammdaten im Sinne von § 21 Absatz 1 Nummer 6.
 
+Satz 1 findet auch auf die Ausstattung mit intelligenten Messsystemen durch nach den §§ 5 oder 6 beauftragte Dritte Anwendung.
+
 (2) Für die Ausstattung einer Messstelle mit einem intelligenten Messsystem nach Absatz 1 finden die §§ 30 und 35 Anwendung.
 
 ### § 32 — Wirtschaftliche Vertretbarkeit der Ausstattung von Messstellen mit modernen Messeinrichtungen
@@ -564,11 +673,17 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 (3) Eine Erhöhung von Preisobergrenzen für Anschlussnutzer nach Absatz 1 Nummer 1 ist höchstens alle vier Jahre zulässig. Dabei darf höchstens die Hälfte der für Anschlussnetzbetreiber und Anschlussnutzer in Summe geltenden Preisobergrenzen auf Anschlussnutzer entfallen. Regelungen über die Entgelte für den Netzzugang von Betreibern von Energieversorgungsnetzen sowie über deren Genehmigung nach Teil 3 Abschnitt 3 des Energiewirtschaftsgesetzes sowie hierauf beruhende Rechtsverordnungen und hierauf beruhende Festlegungen der Bundesnetzagentur bleiben davon unberührt.
 
+> (+++ § 33: Zur Anwendung vgl. § 36 Abs. 1 +++) §§ 31 bis 34: IdF d. Art. 2 Nr. 21 G v. 22.5.2023 I Nr. 133 mWv 27.5.2023
+
 ### § 34 — Standard- und Zusatzleistungen des Messstellenbetreibers; Verordnungsermächtigung
 
 (1) Beim Messstellenbetrieb nach § 3 mit intelligenten Messsystemen und, soweit gesetzlich vorgesehen, mit intelligenten Messsystemen und einer Steuerungseinrichtung am Netzanschlusspunkt sind folgende Leistungen Standardleistungen:
 
-1. die in § 60 benannten Prozesse und die standardmäßig erforderliche Datenkommunikation einschließlich a)soweit nach § 60 Absatz 2 in Verbindung mit § 75 Satz 1 Nummer 4 festgelegt, der Plausibilisierung und Ersatzwertbildung,b)der Umsetzung von Vorgaben zur datenschutzgerechten Ausgestaltung der Zählerstandsgangmessung durch Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13, soweit nach § 60 Absatz 2 in Verbindung mit § 75 Satz 1 Nummer 4 festgelegt, der Plausibilisierung und Ersatzwertbildung, der Umsetzung von Vorgaben zur datenschutzgerechten Ausgestaltung der Zählerstandsgangmessung durch Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13,
+1. die in § 60 benannten Prozesse und die standardmäßig erforderliche Datenkommunikation einschließlich
+
+a) soweit nach § 60 Absatz 2 in Verbindung mit § 75 Satz 1 Nummer 4 festgelegt, der Plausibilisierung und Ersatzwertbildung,
+
+b) der Umsetzung von Vorgaben zur datenschutzgerechten Ausgestaltung der Zählerstandsgangmessung durch Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13,
 
 2. die Übermittlung der nach den §§ 61 und 62 erforderlichen Informationen an eine Anwendung auf mobilen Endgeräten, eine Anwendung in einem Online-Portal, welches einen geschützten individuellen Zugang ermöglicht, oder an eine lokale Anzeigeeinheit,
 
@@ -578,11 +693,21 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 5. der Einbau und Betrieb einer Steuerungseinrichtung am Netzanschlusspunkt einschließlich, soweit erforderlich, ihrer informationstechnischen Anbindung an ein Smart-Meter-Gateway und an zum Ausstattungszeitpunkt vorhandene zu steuernde Einrichtungen, insbesondere Energiemanagementsysteme, Anlagen oder steuerbare Verbrauchseinrichtungen, sowie der Konfiguration und Parametrierung des Smart-Meter-Gateways und der Steuerungseinrichtung,
 
-6. zur Steuerung von Verbrauchseinrichtungen und Netzanschlüssen nach § 14a des Energiewirtschaftsgesetzes a)die für die Vorgabe eines minimalen oder maximalen Wirkleistungsbezugs am Netzanschluss oder an steuerbaren Verbrauchseinrichtungen nach Maßgabe von Festlegungen der Bundesnetzagentur zu § 14a Absatz 1 und 2 des Energiewirtschaftsgesetzes notwendige Datenkommunikation über das Smart-Meter-Gateway und eine daran angebundene Steuerungseinrichtung,b)über Buchstabe a hinausgehende erforderliche Maßnahmen zur netzorientierten Steuerung nach Maßgabe von Festlegungen der Bundesnetzagentur nach § 14a Absatz 1 und 2 des Energiewirtschaftsgesetzes, die für die Vorgabe eines minimalen oder maximalen Wirkleistungsbezugs am Netzanschluss oder an steuerbaren Verbrauchseinrichtungen nach Maßgabe von Festlegungen der Bundesnetzagentur zu § 14a Absatz 1 und 2 des Energiewirtschaftsgesetzes notwendige Datenkommunikation über das Smart-Meter-Gateway und eine daran angebundene Steuerungseinrichtung, über Buchstabe a hinausgehende erforderliche Maßnahmen zur netzorientierten Steuerung nach Maßgabe von Festlegungen der Bundesnetzagentur nach § 14a Absatz 1 und 2 des Energiewirtschaftsgesetzes,
+6. zur Steuerung von Verbrauchseinrichtungen und Netzanschlüssen nach § 14a des Energiewirtschaftsgesetzes
+
+a) die für die Vorgabe eines minimalen oder maximalen Wirkleistungsbezugs am Netzanschluss oder an steuerbaren Verbrauchseinrichtungen nach Maßgabe von Festlegungen der Bundesnetzagentur zu § 14a Absatz 1 und 2 des Energiewirtschaftsgesetzes notwendige Datenkommunikation über das Smart-Meter-Gateway und eine daran angebundene Steuerungseinrichtung,
+
+b) über Buchstabe a hinausgehende erforderliche Maßnahmen zur netzorientierten Steuerung nach Maßgabe von Festlegungen der Bundesnetzagentur nach § 14a Absatz 1 und 2 des Energiewirtschaftsgesetzes,
 
 7. die für die Anpassung der Wirkleistungs- oder Blindleistungserzeugung oder des Wirkleistungsbezugs nach § 13a des Energiewirtschaftsgesetzes notwendige Datenkommunikation über das Smart-Meter-Gateway und eine daran angebundene Steuerungseinrichtung,
 
-8. die notwendige Datenkommunikation über das Smart-Meter-Gateway und eine daran angebundene Steuerungseinrichtung a)für die Direktvermarktung von Anlagen nach dem Erneuerbare-Energien-Gesetz oder dem Kraft-Wärme-Kopplungsgesetz,b)für die marktgestützte Beschaffung von Flexibilitätsdienstleistungen nach § 14c des Energiewirtschaftsgesetzes undc)für die Vorgabe eines minimalen oder maximalen Wirkleistungsbezugs durch einen vom Anschlussnutzer oder Anschlussnehmer beauftragten Dritten sowie für die Direktvermarktung von Anlagen nach dem Erneuerbare-Energien-Gesetz oder dem Kraft-Wärme-Kopplungsgesetz, für die marktgestützte Beschaffung von Flexibilitätsdienstleistungen nach § 14c des Energiewirtschaftsgesetzes und für die Vorgabe eines minimalen oder maximalen Wirkleistungsbezugs durch einen vom Anschlussnutzer oder Anschlussnehmer beauftragten Dritten sowie
+8. die notwendige Datenkommunikation über das Smart-Meter-Gateway und eine daran angebundene Steuerungseinrichtung
+
+a) für die Direktvermarktung von Anlagen nach dem Erneuerbare-Energien-Gesetz oder dem Kraft-Wärme-Kopplungsgesetz,
+
+b) für die marktgestützte Beschaffung von Flexibilitätsdienstleistungen nach § 14c des Energiewirtschaftsgesetzes und
+
+c) für die Vorgabe eines minimalen oder maximalen Wirkleistungsbezugs durch einen vom Anschlussnutzer oder Anschlussnehmer beauftragten Dritten sowie
 
 9. die Erfüllung weiterer sich aus den Festlegungen der Bundesnetzagentur nach den §§ 47 und 75 ergebender Pflichten, insbesondere zu Geschäftsprozessen, Datenformaten, Abrechnungsprozessen, Verträgen oder zur Bilanzierung.
 
@@ -608,6 +733,8 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 
 10. die tägliche Übermittlung aller nach § 55 Absatz 1, 3 und 4 an einer Messstelle erhobenen und nach § 60 aufbereiteten Messwerte an weitere vom Anschlussnutzer oder Anlagenbetreiber beauftragte Dritte im Rahmen der elektronischen Marktkommunikation nach den Festlegungen der Bundesnetzagentur.
 
+Messstellenbetreiber können dem Anspruchsteller die Bereitstellung von Zusatzleistungen nach Satz 2 nur so lange und insoweit verweigern, wie die Bereitstellung von Zusatzleistungen aus technischen Gründen nicht möglich ist oder die Messstellenbetreiber nach § 31 Absatz 1 von der Erbringung der Leistung befreit sind. Grundzuständige Messstellenbetreiber können die vorzeitige Ausstattung mit intelligenten Messsystemen nach Satz 2 Nummer 1 vorübergehend zurückstellen, soweit und solange hierdurch die Erfüllung der Ausstattungsverpflichtungen nach § 45 nicht gefährdet ist; dabei bleibt Satz 3 unberührt. Die Gründe für die Verweigerung nach Satz 3 oder die Zurückstellung eines Auftrags nach Satz 4 sind nachvollziehbar in Textform zu begründen. Im Fall der Zurückstellung nach Satz 4 hat der Messstellenbetreiber darüber hinaus einen genauen und verbindlichen Zeitplan für die Bearbeitung des Auftrags mitzuteilen.
+
 (3) Messstellenbetreiber können nach eigenem Ermessen weitere Zusatzleistungen anbieten, insbesondere
 
 1. das über Absatz 2 Satz 2 Nummer 2 und 3 hinausgehende Energiemanagement von regelbaren Erzeugungs- und Verbrauchseinrichtungen,
@@ -621,6 +748,8 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 1. Messstellenbetreiber zum Angebot von Zusatzleistungen nach Absatz 2 Satz 2 Nummer 8 sowie weiteren Zusatzleistungen wie besondere Einbauorte und Maßgaben für die Ausstattung mit Smart-Meter-Gateways sowie die Absicherung der Stromversorgung für intelligente Messsysteme und technische Einrichtungen einschließlich Steuerungseinrichtungen zu verpflichten,
 
 2. im Interesse der Beherrschung kritischer Netzsituationen und zur Ermöglichung eines Netzwiederaufbaus Netzbetreiber zu verpflichten, für diejenigen Anlagen und Netzanschlüsse mit intelligenten Messsystemen Zusatzleistungen zu beauftragen.
+
+Im Rahmen einer Rechtsverordnung nach Satz 1 kann das Bundesministerium für Wirtschaft und Klimaschutz insbesondere genauere Kriterien für die Verpflichtungen von Messstellenbetreibern und Netzbetreibern nach Satz 1 definieren und über § 34 Absatz 2 Satz 2 Nummer 1 bis 10 hinausgehend verpflichtend durch Messstellenbetreiber anzubietende Zusatzleistungen vorgeben.
 
 > (+++ § 34: Zur Anwendung vgl. § 7 Abs. 1 +++)
 
@@ -655,6 +784,8 @@ Das Bundesamt für Sicherheit in der Informationstechnik ist Inhaber der Wurzelz
 2. ihre Standardleistungen nach § 34 Absatz 1 und
 
 3. mögliche Zusatzleistungen im Sinne von § 34 Absatz 2.
+
+Die Veröffentlichung hat auch Preisblätter mit voraussichtlichen jährlichen Preisangaben für mindestens drei Jahre zu beinhalten. Preisangaben für Zusatzleistungen nach § 34 Absatz 2 sind mindestens alle zwei Jahre zu überprüfen und erforderlichenfalls anzupassen.
 
 (2) Spätestens drei Monate vor der Ausstattung der Messstelle mit einem intelligenten Messsystem nach § 29 Absatz 1 Nummer 1 und Absatz 2 oder mit einem intelligenten Messsystem und einer Steuerungseinrichtung nach § 29 Absatz 1 Nummer 2 hat der grundzuständige Messstellenbetreiber den betroffenen Anschlussnutzer, Anschlussnehmer, Anlagenbetreiber sowie Messstellenbetreiber zu informieren und auf die Möglichkeit zur freien Wahl eines Messstellenbetreibers nach den §§ 5 und 6 sowie den Anschlussnutzer auf die erstmalige Möglichkeit zur Wahl des Messstellenbetreibers nach § 5 Absatz 1 Satz 2 zwei Jahre ab der Ausstattung der Messstelle mit einem intelligenten Messsystem oder mit einem intelligentem Messsystem und einer Steuerungseinrichtung hinzuweisen.
 
@@ -708,13 +839,49 @@ Wurde kein Angebot abgegeben, das den Voraussetzungen nach den §§ 41 und 42 en
 
 (1) Der grundzuständige Messstellenbetreiber erfüllt seine Ausstattungsverpflichtungen nach § 29 Absatz 1, wenn er
 
-1. bei Anlagenbetreibern in den Fällen nach § 30 Absatz 1 Nummer 1 spätestens ab dem Jahr 2028 mit der erforderlichen Ausstattung beginnt und a)die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2027 bis zum Ablauf des 30. September 2028 neu in Betrieb genommenen installierten Leistung erfassen,b)die im Zeitraum bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen undc)die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen, die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2027 bis zum Ablauf des 30. September 2028 neu in Betrieb genommenen installierten Leistung erfassen, die im Zeitraum bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen und die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen,
+1. bei Anlagenbetreibern in den Fällen nach § 30 Absatz 1 Nummer 1 spätestens ab dem Jahr 2028 mit der erforderlichen Ausstattung beginnt und
 
-2. bei Anlagenbetreibern in den nicht von Nummer 1 erfassten Fällen nach § 30 Absatz 1 spätestens ab dem Jahr 2025 mit der erforderlichen Ausstattung beginnt und a)die bis zum Ablauf des 31. Dezember 2026 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 30. September 2026 neu in Betrieb genommenen installierten Leistung erfassen,b)die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2026 bis zum Ablauf des 30. September 2028 sowie mindestens 50 Prozent der im Zeitraum vom 1. Januar 2018 bis zum Ablauf des 25. Februar 2025 neu in Betrieb genommenen installierten Leistung erfassen,c)die bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen undd)die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen, die bis zum Ablauf des 31. Dezember 2026 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 30. September 2026 neu in Betrieb genommenen installierten Leistung erfassen, die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2026 bis zum Ablauf des 30. September 2028 sowie mindestens 50 Prozent der im Zeitraum vom 1. Januar 2018 bis zum Ablauf des 25. Februar 2025 neu in Betrieb genommenen installierten Leistung erfassen, die bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen und die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen,
+a) die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2027 bis zum Ablauf des 30. September 2028 neu in Betrieb genommenen installierten Leistung erfassen,
 
-3. bei Letztverbrauchern in den Fällen nach § 30 Absatz 1 Nummer 1 spätestens ab dem Jahr 2028 mit der erforderlichen Ausstattung beginnt und diese a)im Zeitraum bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen,b)im Zeitraum bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen undc)bis zum Ablauf des 31. Dezember 2032 bei mindestens 90 Prozent aller insgesamt auszustattenden Messstellenabgeschlossen hat, im Zeitraum bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen, im Zeitraum bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen und bis zum Ablauf des 31. Dezember 2032 bei mindestens 90 Prozent aller insgesamt auszustattenden Messstellen
+b) die im Zeitraum bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen und
 
-4. bei Letztverbrauchern in den Fällen nach § 30 Absatz 1 Nummer 2 bis 5 und § 30 Absatz 2 jeweils spätestens ab dem 1. Januar 2025 mit der erforderlichen Ausstattung beginnt und diese a)bis zum Ablauf des 31. Dezember 2025 bei mindestens 20 Prozent aller insgesamt auszustattenden Messstellen,b)im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 31. Dezember 2026 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen,c)im Zeitraum vom 1. Januar 2027 bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen,d)im Zeitraum vom 1. Januar 2029 bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen unde)bis zum Ablauf des 31. Dezember 2032 bei mindestens 90 Prozent aller insgesamt auszustattenden Messstellenabgeschlossen hat. bis zum Ablauf des 31. Dezember 2025 bei mindestens 20 Prozent aller insgesamt auszustattenden Messstellen, im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 31. Dezember 2026 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen, im Zeitraum vom 1. Januar 2027 bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen, im Zeitraum vom 1. Januar 2029 bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen und bis zum Ablauf des 31. Dezember 2032 bei mindestens 90 Prozent aller insgesamt auszustattenden Messstellen
+c) die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen,
+
+2. bei Anlagenbetreibern in den nicht von Nummer 1 erfassten Fällen nach § 30 Absatz 1 spätestens ab dem Jahr 2025 mit der erforderlichen Ausstattung beginnt und
+
+a) die bis zum Ablauf des 31. Dezember 2026 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 30. September 2026 neu in Betrieb genommenen installierten Leistung erfassen,
+
+b) die bis zum Ablauf des 31. Dezember 2028 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2026 bis zum Ablauf des 30. September 2028 sowie mindestens 50 Prozent der im Zeitraum vom 1. Januar 2018 bis zum Ablauf des 25. Februar 2025 neu in Betrieb genommenen installierten Leistung erfassen,
+
+c) die bis zum Ablauf des 31. Dezember 2030 ausgestatteten Messstellen mindestens 90 Prozent der im Zeitraum vom 1. Oktober 2028 bis zum Ablauf des 30. September 2030 neu in Betrieb genommenen installierten Leistung erfassen und
+
+d) die bis zum Ablauf des 31. Dezember 2032 ausgestatteten Messstellen mindestens 90 Prozent der insgesamt installierten Leistung erfassen,
+
+3. bei Letztverbrauchern in den Fällen nach § 30 Absatz 1 Nummer 1 spätestens ab dem Jahr 2028 mit der erforderlichen Ausstattung beginnt und diese
+
+a) im Zeitraum bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen,
+
+b) im Zeitraum bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum je Einbaufallgruppe neu auszustattenden Messstellen und
+
+c) bis zum Ablauf des 31. Dezember 2032 bei mindestens 90 Prozent aller insgesamt auszustattenden Messstellen
+
+abgeschlossen hat,
+
+4. bei Letztverbrauchern in den Fällen nach § 30 Absatz 1 Nummer 2 bis 5 und § 30 Absatz 2 jeweils spätestens ab dem 1. Januar 2025 mit der erforderlichen Ausstattung beginnt und diese
+
+a) bis zum Ablauf des 31. Dezember 2025 bei mindestens 20 Prozent aller insgesamt auszustattenden Messstellen,
+
+b) im Zeitraum vom 25. Februar 2025 bis zum Ablauf des 31. Dezember 2026 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen,
+
+c) im Zeitraum vom 1. Januar 2027 bis zum Ablauf des 31. Dezember 2028 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen,
+
+d) im Zeitraum vom 1. Januar 2029 bis zum Ablauf des 31. Dezember 2030 bei mindestens 90 Prozent der in diesem Zeitraum neu auszustattenden Messstellen und
+
+e) bis zum Ablauf des 31. Dezember 2032 bei mindestens 90 Prozent aller insgesamt auszustattenden Messstellen
+
+abgeschlossen hat.
+
+Die Zahl der nach § 29 Absatz 1 in Verbindung mit Satz 1 Nummer 1 Buchstabe c und Nummer 2 Buchstabe d, Nummer 3 Buchstabe c und Nummer 4 Buchstabe e auszustattenden Messstellen errechnet sich aus der Gesamtanzahl der von der Grundzuständigkeit im Netzgebiet erfassten Messstellen. Übernimmt ein Unternehmen nach § 41 Absatz 1 Satz 1 die Grundzuständigkeit für mehrere Netzgebiete oder gehen mehrere Unternehmen eine Kooperation nach § 41 Absatz 1 Satz 2 ein, so ist ab diesem Zeitpunkt für die Erfüllung der Ausstattungsverpflichtungen nach Satz 1 die Gesamtzahl der Messstellen in allen von der Grundzuständigkeit erfassten Netzgebieten maßgeblich. In dem zahlenmäßigen Umfang, wie nach § 29 Absatz 2 oder nach § 34 Absatz 2 Satz 2 Nummer 1 eine Ausstattung von Messstellen der Sparte Elektrizität mit intelligenten Messsystemen erfolgt, reduziert sich die Zahl der nach § 29 Absatz 1 auszustattenden Messstellen.
 
 (2) Kommt der grundzuständige Messstellenbetreiber seinen Verpflichtungen nach § 29 Absatz 1 nicht nach, so kann die Bundesnetzagentur Maßnahmen nach § 76 anordnen. § 12 Absatz 2g des Energiewirtschaftsgesetzes bleibt unberührt.
 
@@ -890,7 +1057,17 @@ Soweit es für das Funktionieren der Marktkommunikation mit intelligenten Messsy
 
 1. bei Übermittlung nach § 60 Absatz 3 bei Letztverbrauchern mit einem Jahresstromverbrauch bis einschließlich 6 000 Kilowattstunden, hinter deren Netzanschluss weder eine steuerbare Verbrauchseinrichtung nach § 14a des Energiewirtschaftsgesetzes noch eine Anlage nach dem Erneuerbare-Energien-Gesetz oder dem Kraft-Wärme-Kopplungsgesetz betrieben wird,
 
-2. im Übrigen a)bei Übermittlung an den Betreiber von Verteilernetzen nach § 60 Absatz 3 Nummer 1 bezüglich der Verarbeitungszwecke nach § 66 Absatz 1 Nummer 3 und 4,b)bei Übermittlung an den Übertragungsnetzbetreiber und Bilanzkoordinator nach § 60 Absatz 3 Nummer 2 bezüglich der Verarbeitungszwecke nach § 66 Absatz 1 Nummer 3 und 4 sowie nach § 67 Absatz 1 Nummer 1 bis 4,c)bei Übermittlung an den Energielieferanten nach § 60 Absatz 3 Nummer 3 bezüglich der Verarbeitungszwecke nach § 69 Absatz 1 Nummer 6,d)in weiteren durch Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13 oder § 75 bestimmten Fällen. bei Übermittlung an den Betreiber von Verteilernetzen nach § 60 Absatz 3 Nummer 1 bezüglich der Verarbeitungszwecke nach § 66 Absatz 1 Nummer 3 und 4, bei Übermittlung an den Übertragungsnetzbetreiber und Bilanzkoordinator nach § 60 Absatz 3 Nummer 2 bezüglich der Verarbeitungszwecke nach § 66 Absatz 1 Nummer 3 und 4 sowie nach § 67 Absatz 1 Nummer 1 bis 4, bei Übermittlung an den Energielieferanten nach § 60 Absatz 3 Nummer 3 bezüglich der Verarbeitungszwecke nach § 69 Absatz 1 Nummer 6, in weiteren durch Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13 oder § 75 bestimmten Fällen.
+2. im Übrigen
+
+a) bei Übermittlung an den Betreiber von Verteilernetzen nach § 60 Absatz 3 Nummer 1 bezüglich der Verarbeitungszwecke nach § 66 Absatz 1 Nummer 3 und 4,
+
+b) bei Übermittlung an den Übertragungsnetzbetreiber und Bilanzkoordinator nach § 60 Absatz 3 Nummer 2 bezüglich der Verarbeitungszwecke nach § 66 Absatz 1 Nummer 3 und 4 sowie nach § 67 Absatz 1 Nummer 1 bis 4,
+
+c) bei Übermittlung an den Energielieferanten nach § 60 Absatz 3 Nummer 3 bezüglich der Verarbeitungszwecke nach § 69 Absatz 1 Nummer 6,
+
+d) in weiteren durch Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13 oder § 75 bestimmten Fällen.
+
+In den Fällen von Satz 3 ist eine Auflösung des Pseudonyms nur im Rahmen der §§ 66 bis 69 zugunsten des jeweils berechtigten Akteurs und nur aus zwingenden Gründen möglich, wenn Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13 oder § 75 dies bestimmen.
 
 (4) Aus intelligenten Messsystemen stammende personenbezogene Daten, Stammdaten und Netzzustandsdaten dürfen nur zwischen Teilnehmern an der Smart-Metering-Public-Key-Infrastruktur des Bundesamtes für Sicherheit in der Informationstechnik kommuniziert werden; im Übrigen gelten die Anforderungen aus § 51 Absatz 1.
 
@@ -980,15 +1157,65 @@ Unbeschadet des Artikels 6 Absatz 1 Unterabsatz 1 Buchstabe a der Verordnung (EU
 
 (3) Zur Erfüllung seiner energiewirtschaftlichen Verpflichtungen nach Absatz 1 übermittelt der Messstellenbetreiber unter Beachtung der Anforderungen nach Absatz 2 und des § 52 Absatz 3 standardmäßig
 
-1. dem Betreiber eines Verteilernetzes a)in den Fällen des § 55 Absatz 1 Nummer 1 für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Last- oder Zählerstandsgänge,b)in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Lastgänge,c)in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3 und 6 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Last- oder Zählerstandsgänge,d)in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Lastgänge,e)in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3, 4 und 6 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Zählerstandsgänge,f)in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Einspeise- oder Zählerstandsgänge,g)bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a bis f erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte; in den Fällen des § 55 Absatz 1 Nummer 1 für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Lastgänge, in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3 und 6 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Lastgänge, in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3, 4 und 6 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Zählerstandsgänge, in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Einspeise- oder Zählerstandsgänge, bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a bis f erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+1. dem Betreiber eines Verteilernetzes
 
-2. dem Übertragungsnetzbetreiber und Bilanzkoordinator a)in den Fällen des § 55 Absatz 1 Nummer 1 für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Last- oder Zählerstandsgänge,b)in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Lastgänge,c)in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3 und 6 sowie § 67 Absatz 1 Nummer 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Zählerstandsgänge,d)in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Lastgänge,e)in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3, 4 und 6 sowie § 67 Absatz 1 Nummer 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Zählerstandsgänge,f)in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Einspeise- oder Zählerstandsgänge,g)bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a bis f erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte; in den Fällen des § 55 Absatz 1 Nummer 1 für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Lastgänge, in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3 und 6 sowie § 67 Absatz 1 Nummer 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Zählerstandsgänge, in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Lastgänge, in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3, 4 und 6 sowie § 67 Absatz 1 Nummer 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Zählerstandsgänge, in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Einspeise- oder Zählerstandsgänge, bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a bis f erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+a) in den Fällen des § 55 Absatz 1 Nummer 1 für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Last- oder Zählerstandsgänge,
 
-3. dem Energielieferanten a)in den Fällen des § 55 Absatz 1 Nummer 1 und 3 für die in § 69 Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,b)in den Fällen des § 55 Absatz 1 Nummer 2 für die in § 69 Absatz 1 Nummer 1, 5 und 6 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,c)in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 69 Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge,d)bei Messstellen mit registrierender Lastgangmessung oder mit intelligenten Messsystemen, die nicht von den Buchstaben a bis c erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte; in den Fällen des § 55 Absatz 1 Nummer 1 und 3 für die in § 69 Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 1 Nummer 2 für die in § 69 Absatz 1 Nummer 1, 5 und 6 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 69 Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge, bei Messstellen mit registrierender Lastgangmessung oder mit intelligenten Messsystemen, die nicht von den Buchstaben a bis c erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+b) in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Lastgänge,
 
-4. dem Messwertweiterverarbeiter a)in den Fällen des § 55 Absatz 1 Nummer 1 bis 3 für die in § 67a Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,b)in den Fällen des § 55 Absatz 3 und 4 für die in § 67a Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge,c)bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a und b erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte; in den Fällen des § 55 Absatz 1 Nummer 1 bis 3 für die in § 67a Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 3 und 4 für die in § 67a Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge, bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a und b erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+c) in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3 und 6 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Last- oder Zählerstandsgänge,
 
-5. dem Aggregationsverantwortlichen a)in den Fällen des § 55 Absatz 1 Nummer 1 bis 3 für die in § 67b Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,b)in den Fällen des § 55 Absatz 3 und 4 für die in § 67b Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge,c)bei Messtellen mit intelligenten Messsystemen, die nicht von den Buchstaben a und b erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte; in den Fällen des § 55 Absatz 1 Nummer 1 bis 3 für die in § 67b Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge, in den Fällen des § 55 Absatz 3 und 4 für die in § 67b Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge, bei Messtellen mit intelligenten Messsystemen, die nicht von den Buchstaben a und b erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+d) in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Lastgänge,
+
+e) in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3, 4 und 6 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Zählerstandsgänge,
+
+f) in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 66 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Betreibers von Verteilernetzen auch viertelstündlich, die Einspeise- oder Zählerstandsgänge,
+
+g) bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a bis f erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+
+2. dem Übertragungsnetzbetreiber und Bilanzkoordinator
+
+a) in den Fällen des § 55 Absatz 1 Nummer 1 für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Last- oder Zählerstandsgänge,
+
+b) in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Lastgänge,
+
+c) in den Fällen des § 55 Absatz 1 Nummer 2 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3 und 6 sowie § 67 Absatz 1 Nummer 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Zählerstandsgänge,
+
+d) in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit registrierender Lastgangmessung für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Lastgänge,
+
+e) in den Fällen des § 55 Absatz 1 Nummer 3 bei Zählpunkten mit intelligenten Messsystemen für die in § 66 Absatz 1 Nummer 3, 4 und 6 sowie § 67 Absatz 1 Nummer 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Zählerstandsgänge,
+
+f) in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 66 Absatz 1 und § 67 Absatz 1 genannten Zwecke täglich für den Vortag, auf Anforderung des Übertragungsnetzbetreibers oder des Bilanzkoordinators auch viertelstündlich, die Einspeise- oder Zählerstandsgänge,
+
+g) bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a bis f erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+
+3. dem Energielieferanten
+
+a) in den Fällen des § 55 Absatz 1 Nummer 1 und 3 für die in § 69 Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,
+
+b) in den Fällen des § 55 Absatz 1 Nummer 2 für die in § 69 Absatz 1 Nummer 1, 5 und 6 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,
+
+c) in den Fällen des § 55 Absatz 3 und 4 bei Zählpunkten mit registrierender Einspeisegangmessung oder mit intelligenten Messsystemen für die in § 69 Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge,
+
+d) bei Messstellen mit registrierender Lastgangmessung oder mit intelligenten Messsystemen, die nicht von den Buchstaben a bis c erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+
+4. dem Messwertweiterverarbeiter
+
+a) in den Fällen des § 55 Absatz 1 Nummer 1 bis 3 für die in § 67a Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,
+
+b) in den Fällen des § 55 Absatz 3 und 4 für die in § 67a Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge,
+
+c) bei Messstellen mit intelligenten Messsystemen, die nicht von den Buchstaben a und b erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+
+5. dem Aggregationsverantwortlichen
+
+a) in den Fällen des § 55 Absatz 1 Nummer 1 bis 3 für die in § 67b Absatz 1 genannten Zwecke täglich für den Vortag die Last- oder Zählerstandsgänge,
+
+b) in den Fällen des § 55 Absatz 3 und 4 für die in § 67b Absatz 1 genannten Zwecke täglich für den Vortag die Einspeise- oder Zählerstandsgänge,
+
+c) bei Messtellen mit intelligenten Messsystemen, die nicht von den Buchstaben a und b erfasst sind, soweit möglich, monatlich für den Vormonat in geeignet aggregierter Form die Last- oder Zählerstandsgänge, andernfalls jährlich Jahresarbeitswerte;
+
+Außerhalb der in Satz 1 genannten Fälle dürfen Messstellenbetreiber im Rahmen von Zusatzleistungen nach § 34 Absatz 2 und 3 Dritten anonymisierte und geeignet aggregierte Last-, Zählerstands- und Einspeisegänge zur Verfügung stellen; dabei sind etwaige Festlegungen der Bundesnetzagentur nach § 47 Absatz 2 Nummer 13 und § 75 zu beachten.
 
 (4) Bei intelligenten Messsystemen haben Messstellenbetreiber für eine entsprechende Standardkonfiguration im Sinne von Absatz 3 zu sorgen. Konkretisierungen und Einschränkungen zur Standardkonfiguration nach Absatz 3 kann die Bundesnetzagentur im Benehmen mit dem Bundesamt für Sicherheit in der Informationstechnik nach § 75 Satz 1 Nummer 6 festlegen.
 
@@ -1240,6 +1467,8 @@ Zur bundesweiten Vereinheitlichung der Bedingungen für den Messstellenbetrieb u
 
 10. zu bundeseinheitlichen Regelungen zum Datenaustausch im Sinne der §§ 52 und 60 Absatz 1 zwischen den betroffenen Marktteilnehmern, insbesondere hinsichtlich Fristen, Formaten sowie Prozessen, die eine größtmögliche Automatisierung ermöglichen.
 
+Soweit die Aufgaben der oder des Bundesbeauftragen für den Datenschutz und die Informationsfreiheit betroffen sind, soll sich die Bundesnetzagentur mit ihr oder ihm ins Benehmen setzen.
+
 ## Teil 4: Besondere Aufgaben der Regulierungsbehörden
 
 ### § 76 — Aufsichtsmaßnahmen der Bundesnetzagentur
@@ -1268,14 +1497,34 @@ In den Monitoring-Bericht der Bundesnetzagentur nach § 35 des Energiewirtschaft
 
 5. zum Angebot von Datenkommunikationsdiensten und Telekommunikationsdiensten für die Anbindung von Smart-Meter-Gateways.
 
-### Anlage — (zu § 22 Absatz 2 Satz 1)
+### Anlage — (zu § 22 Absatz 2 Satz 1) Übersicht über die Schutzprofile und Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik
 
 1. BSI: Protection Profile for the Gateway of a Smart-Metering-System (Smart-Meter-Gateway PP), BSI-CC-PP-0073 [Schutzprofil für die Kommunikationseinheit eines intelligenten Messsystems für Stoff- und Energiemengen], Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/ReportePP/pp0073b_pdf.pdf
 
-2. BSI: Protection Profile for the Security Module of a Smart-Meter-Gateway (Security Module PP), BSI-CC-PP-0077 [Schutzprofil für das Sicherheitsmodul der Kommunikationseinheit eines intelligenten Messsystems für Stoff- und Energiemengen], Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/ReportePP/pp0077V2b_pdf.pdf
+2. BSI: Protection Profile for the Security Module of a Smart-Meter-Gateway (Security Module PP), BSI-CC-PP-0077 [Schutzprofil für das Sicherheitsmodul der Kommunikationseinheit eines intelligenten Messsystems für Stoff- und Energiemengen],
 
-3. BSI: Technische Richtlinie TR-03109: a)BSI: Technische Richtlinie TR-03109-1, Anforderungen an die Interoperabilität der Kommunikationseinheit eines intelligenten Messsystems,b)BSI: Technische Richtlinie TR-03109-2, Smart-Meter-Gateway – Anforderungen an die Funktionalität und Interoperabilität des Sicherheitsmoduls,c)BSI: Technische Richtlinie TR-03109-3, Kryptographische Vorgaben für die Infrastruktur von intelligenten Messsystemen,d)BSI: Technische Richtlinie TR-03109-4, Smart Metering PKI – Public-Key-Infrastruktur für Smart-Meter-Gateways,e)BSI: Technische Richtlinie TR-03109-5, Kommunikationsadapter,f)BSI: Technische Richtlinie TR-03109-6, Smart-Meter-Gateway-AdministrationFundstelle: https://www.bsi.bund.de/dock/smartmeter-pp-tr BSI: Technische Richtlinie TR-03109-1, Anforderungen an die Interoperabilität der Kommunikationseinheit eines intelligenten Messsystems, BSI: Technische Richtlinie TR-03109-2, Smart-Meter-Gateway – Anforderungen an die Funktionalität und Interoperabilität des Sicherheitsmoduls, BSI: Technische Richtlinie TR-03109-3, Kryptographische Vorgaben für die Infrastruktur von intelligenten Messsystemen, BSI: Technische Richtlinie TR-03109-4, Smart Metering PKI – Public-Key-Infrastruktur für Smart-Meter-Gateways, BSI: Technische Richtlinie TR-03109-5, Kommunikationsadapter, BSI: Technische Richtlinie TR-03109-6, Smart-Meter-Gateway-Administration Fundstelle: https://www.bsi.bund.de/dock/smartmeter-pp-tr
+Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/ReportePP/pp0077V2b_pdf.pdf
 
-4. BSI: Technische Richtlinie TR-03116-3, eCard-Projekte der Bundesregierung (Kryptographische Vorgaben für die Infrastruktur von intelligenten Messsystemen), Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03116/ BSI-TR-03116-3.pdf
+3. BSI: Technische Richtlinie TR-03109:
 
-5. BSI: Zertifizierungsrichtlinie (Certificate Policy) der Smart-Metering-Public-Key-Infrastruktur (PKI), Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03109/PKI_Certificate_Policy.pdf
+a) BSI: Technische Richtlinie TR-03109-1, Anforderungen an die Interoperabilität der Kommunikationseinheit eines intelligenten Messsystems,
+
+b) BSI: Technische Richtlinie TR-03109-2, Smart-Meter-Gateway – Anforderungen an die Funktionalität und Interoperabilität des Sicherheitsmoduls,
+
+c) BSI: Technische Richtlinie TR-03109-3, Kryptographische Vorgaben für die Infrastruktur von intelligenten Messsystemen,
+
+d) BSI: Technische Richtlinie TR-03109-4, Smart Metering PKI – Public-Key-Infrastruktur für Smart-Meter-Gateways,
+
+e) BSI: Technische Richtlinie TR-03109-5, Kommunikationsadapter,
+
+f) BSI: Technische Richtlinie TR-03109-6, Smart-Meter-Gateway-Administration
+
+Fundstelle: https://www.bsi.bund.de/dock/smartmeter-pp-tr
+
+4. BSI: Technische Richtlinie TR-03116-3, eCard-Projekte der Bundesregierung (Kryptographische Vorgaben für die Infrastruktur von intelligenten Messsystemen),
+
+Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03116/ BSI-TR-03116-3.pdf
+
+5. BSI: Zertifizierungsrichtlinie (Certificate Policy) der Smart-Metering-Public-Key-Infrastruktur (PKI),
+
+Fundstelle: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/TechnischeRichtlinien/TR03109/PKI_Certificate_Policy.pdf

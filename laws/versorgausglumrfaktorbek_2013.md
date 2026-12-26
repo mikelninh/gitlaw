@@ -11,17 +11,41 @@ Auf Grund des § 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechste
 
 Die auf Grund des vorläufigen Durchschnittsentgelts und des Beitragssatzes für das Jahr 2013 berechneten Faktoren betragen im Jahr 2013
 
-1.
+1. in der allgemeinen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 6439,4190, |
+| --- | --- |
+
+| von Entgeltpunkten (Ost) in Beiträge | 5472,4390, |
+| --- | --- |
+
 b)
 
-2.
+| von Beiträgen, Barwerten, Deckungskapitalien und vergleichbaren Deckungsrücklagen in Entgeltpunkte | 0,0001552935, |
+| --- | --- |
+
+| von Beiträgen in Entgeltpunkte (Ost) | 0,0001827339, |
+| --- | --- |
+
+2. in der knappschaftlichen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 8551,8210, |
+| --- | --- |
+
+| von Entgeltpunkten (Ost) in Beiträge | 7267,6307, |
+| --- | --- |
+
 b)
+
+| von Beiträgen in Entgeltpunkte | 0,0001169342, |
+| --- | --- |
+
+| von Beiträgen in Entgeltpunkte (Ost) | 0,0001375964. |
+| --- | --- |
 
 ### Schlussformel
 

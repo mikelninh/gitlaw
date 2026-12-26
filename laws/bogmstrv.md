@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im fachtheoretischen
-Teil der Meisterprüfung für das Bogenmacher-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Bogenmacher-Handwerk
 
 **Abkürzung:** BogMstrV
 **Ausfertigungsdatum:** 1998-01-26
@@ -15,6 +13,8 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 ## 1. Abschnitt: Berufsbild
 
 ### § 1 — Berufsbild
+
+(1) Dem Bogenmacher-Handwerk sind folgende Tätigkeiten zuzurechnen: Entwurf, Herstellung, Instandhaltung und Restaurierung von Bögen für Streichinstrumente, insbesondere Violinen-, Bratschen-, Cello-, Baß- und Gambenbögen.
 
 (2) Dem Bogenmacher-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -80,11 +80,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 31. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -134,20 +132,45 @@ Prüfung (Teil I)
 
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
-(Teil II)
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Material- und Verschnittberechnungen, b)Gewichtsberechnungen; Material- und Verschnittberechnungen, Gewichtsberechnungen;
+1. Technische Mathematik:
 
-2. Fachtechnologie:a)Herstellung, Instandhaltung und Restaurierung von Bögen für Streichinstrumente, b)Arten und Eigenschaften von Streichinstrumenten und den zugeordneten Bögen, c)Gewichtsverteilung, Spannung und Elastizität von Bögen, d)Stricharten von Bögen, e)berufsbezogene Normen und Maße, f)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; Herstellung, Instandhaltung und Restaurierung von Bögen für Streichinstrumente, Arten und Eigenschaften von Streichinstrumenten und den zugeordneten Bögen, Gewichtsverteilung, Spannung und Elastizität von Bögen, Stricharten von Bögen, berufsbezogene Normen und Maße, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+a) Material- und Verschnittberechnungen,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Roh-, Werk- und Hilfsstoffe;
+b) Gewichtsberechnungen;
 
-4. Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:a)Stilkunde, insbesondere Bogenbauschulen, b)Musik- und Musikinstrumentengeschichte, insbesondere der Bögen für Streichinstrumente, c)Musiktheorie; Stilkunde, insbesondere Bogenbauschulen, Musik- und Musikinstrumentengeschichte, insbesondere der Bögen für Streichinstrumente, Musiktheorie;
+2. Fachtechnologie:
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+a) Herstellung, Instandhaltung und Restaurierung von Bögen für Streichinstrumente,
+
+b) Arten und Eigenschaften von Streichinstrumenten und den zugeordneten Bögen,
+
+c) Gewichtsverteilung, Spannung und Elastizität von Bögen,
+
+d) Stricharten von Bögen,
+
+e) berufsbezogene Normen und Maße,
+
+f) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Roh-, Werk- und Hilfsstoffe;
+
+4. Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:
+
+a) Stilkunde, insbesondere Bogenbauschulen,
+
+b) Musik- und Musikinstrumentengeschichte, insbesondere der Bögen für Streichinstrumente,
+
+c) Musiktheorie;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

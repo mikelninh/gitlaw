@@ -2,7 +2,7 @@
 
 **Abkürzung:** VSVgV
 **Ausfertigungsdatum:** 2012-07-12
-**Stand:** Zuletzt geändert durch Art. 2 V v. 7.2.2024 I Nr. 39
+**Stand:** Zuletzt geändert durch Art. 2 V v. 2.9.2026 I Nr. 250
 
 ---
 
@@ -20,7 +20,7 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (1) Für die Vergabe von verteidigungs- oder sicherheitsspezifischen Liefer- und Dienstleistungsaufträgen sind die Vorschriften dieser Verordnung anzuwenden.
 
-(2) Für die Vergabe von verteidigungs- oder sicherheitsspezifischen Bauaufträgen sind die §§ 1 bis 4, 6 bis 9 und 38 bis 42 sowie 44 und 45 anzuwenden. Im Übrigen ist Abschnitt 3 der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in der Fassung der Bekanntmachung vom 31. Januar 2019 (BAnz AT 19.02.2019 B2), der zuletzt durch die Bekanntmachung vom 6. September 2023 (BAnz AT 25.09.2023 B4) geändert worden ist, anzuwenden.
+(2) Für die Vergabe von verteidigungs- oder sicherheitsspezifischen Bauaufträgen sind die §§ 1 bis 4, 6 bis 9 und 38 bis 42 sowie 44 und 45 anzuwenden. Im Übrigen ist Abschnitt 3 der Vergabe- und Vertragsordnung für Bauleistungen (VOB/A) in der Fassung der Bekanntmachung vom 31. Januar 2019 (BAnz AT 19.02.2019 B2), der zuletzt durch die Bekanntmachung vom 22. Juli 2026 (BAnz AT 24.08.2026 B6) geändert worden ist, anzuwenden. Satz 2 gilt nicht für Planungsleistungen, die als Los eines Bauauftrags vergeben werden; auf ihre Vergabe ist diese Verordnung anzuwenden.
 
 (3) Für die Vergabe von verteidigungs- oder sicherheitsspezifischen Liefer-, Dienstleistungs- und Bauaufträgen gelten bei der Erstellung und Übermittlung von Bekanntmachungen die Anforderungen des § 10a Absatz 1, Absatz 2 Satz 1, Absatz 4 und Absatz 5 Satz 1 und 3 der Vergabeverordnung über die Vorgaben der Durchführungsverordnung (EU) 2019/1780 und des Datenaustauschstandards eForms einschließlich der Regelungen zu verpflichtenden Datenfeldern und der Übermittlung über den Datenservice Öffentlicher Einkauf entsprechend.
 
@@ -66,6 +66,8 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 3. lebensnotwendige Versorgungsmaßnahmen für die Bevölkerung erforderlich macht.
 
+Eine Krise liegt auch vor, wenn konkrete Umstände dafür vorliegen, dass ein solches Schadensereignis unmittelbar bevorsteht. Bewaffnete Konflikte und Kriege sind Krisen im Sinne dieser Verordnung.
+
 (2) Unterauftrag ist ein zwischen einem erfolgreichen Bieter und einem oder mehreren Unternehmen geschlossener entgeltlicher Vertrag über die Ausführung des betreffenden Auftrags oder von Teilen des Auftrags.
 
 (3) Forschung und Entwicklung sind alle Tätigkeiten, die Grundlagenforschung, angewandte Forschung und experimentelle Entwicklung umfassen, wobei letztere die Herstellung von technologischen Demonstrationssystemen einschließen kann. Technologische Demonstrationssysteme sind Vorrichtungen zur Demonstration der Leistungen eines neuen Konzepts oder einer neuen Technologie in einem relevanten oder repräsentativen Umfeld.
@@ -92,9 +94,19 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (2) Auftraggeber müssen insbesondere verlangen, dass der Teilnahmeantrag oder das Angebot folgende Angaben enthält:
 
-1. Wenn der Auftrag Verschlusssachen des Geheimhaltungsgrades „VS-VERTRAULICH“ oder höher umfasst, Erklärungen des Bewerbers oder Bieters und der bereits in Aussicht genommenen Unterauftragnehmer, a)ob und in welchem Umfang für diese Sicherheitsbescheide des Bundesministeriums für Wirtschaft und Energie oder entsprechender Landesbehörden bestehen oderb)dass sie bereit sind, alle notwendigen Maßnahmen und Anforderungen zu erfüllen, die zum Erhalt eines Sicherheitsbescheids zum Zeitpunkt der Auftragsausführung vorausgesetzt werden; ob und in welchem Umfang für diese Sicherheitsbescheide des Bundesministeriums für Wirtschaft und Energie oder entsprechender Landesbehörden bestehen oder dass sie bereit sind, alle notwendigen Maßnahmen und Anforderungen zu erfüllen, die zum Erhalt eines Sicherheitsbescheids zum Zeitpunkt der Auftragsausführung vorausgesetzt werden;
+1. Wenn der Auftrag Verschlusssachen des Geheimhaltungsgrades „VS-VERTRAULICH“ oder höher umfasst, Erklärungen des Bewerbers oder Bieters und der bereits in Aussicht genommenen Unterauftragnehmer,
 
-2. Verpflichtungserklärungen a)des Bewerbers oder Bieters undb)der bereits in Aussicht genommenen Unterauftragnehmerwährend der gesamten Vertragsdauer sowie nach Kündigung, Auflösung oder Ablauf des Vertrags den Schutz aller in ihrem Besitz befindlichen oder ihnen zur Kenntnis gelangter Verschlusssachen gemäß den einschlägigen Rechts- und Verwaltungsvorschriften zu gewährleisten; des Bewerbers oder Bieters und der bereits in Aussicht genommenen Unterauftragnehmer
+a) ob und in welchem Umfang für diese Sicherheitsbescheide des Bundesministeriums für Wirtschaft und Energie oder entsprechender Landesbehörden bestehen oder
+
+b) dass sie bereit sind, alle notwendigen Maßnahmen und Anforderungen zu erfüllen, die zum Erhalt eines Sicherheitsbescheids zum Zeitpunkt der Auftragsausführung vorausgesetzt werden;
+
+2. Verpflichtungserklärungen
+
+a) des Bewerbers oder Bieters und
+
+b) der bereits in Aussicht genommenen Unterauftragnehmer
+
+während der gesamten Vertragsdauer sowie nach Kündigung, Auflösung oder Ablauf des Vertrags den Schutz aller in ihrem Besitz befindlichen oder ihnen zur Kenntnis gelangter Verschlusssachen gemäß den einschlägigen Rechts- und Verwaltungsvorschriften zu gewährleisten;
 
 3. Verpflichtungserklärungen des Bewerbers oder Bieters, von Unterauftragnehmern, an die er im Zuge der Auftragsausführung Unteraufträge vergibt, Erklärungen und Verpflichtungserklärungen gemäß den Nummern 1 und 2 einzuholen und vor der Vergabe des Unterauftrags den Auftraggebern vorzulegen.
 
@@ -106,7 +118,11 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (6) Auftraggeber können Bewerbern, Bietern oder bereits in Aussicht genommenen Unterauftragnehmern, die noch nicht in der Geheimschutzbetreuung des Bundesministeriums für Wirtschaft und Energie oder entsprechender Landesbehörden sind oder deren Personal noch nicht überprüft und ermächtigt ist, zusätzliche Zeit gewähren, um diese Anforderungen zu erfüllen. In diesem Fall müssen Auftraggeber diese Möglichkeit und die Frist in der Bekanntmachung mitteilen.
 
+(7) Das Bundesministerium für Wirtschaft und Energie erkennt Sicherheitsbescheide und Ermächtigungen anderer Mitgliedstaaten an, wenn diese den nach den Bestimmungen des Sicherheitsüberprüfungsgesetzes und des § 21 Absatz 4 und 6 der Allgemeinen Verwaltungsvorschrift des Bundesministeriums des Innern zum materiellen und organisatorischen Schutz von Verschlusssachen erforderlichen Sicherheitsbescheiden und Ermächtigungen gleichwertig sind. Auf begründetes Ersuchen der auftraggebenden Behörde hat das Bundesministerium für Wirtschaft und Energie weitere Untersuchungen zur Sicherstellung des Schutzes von Verschlusssachen zu veranlassen und deren Ergebnisse zu berücksichtigen. Das Bundesministerium für Wirtschaft und Energie kann im Einvernehmen mit der Nationalen Sicherheitsbehörde für den Geheimschutz von weiteren Ermittlungen absehen.
+
 (8) Das Bundesministerium für Wirtschaft und Energie kann die Nationale Sicherheitsbehörde des Landes, in dem der Bewerber oder Bieter oder bereits in Aussicht genommene Unterauftragnehmer ansässig ist, oder die Designierte Sicherheitsbehörde dieses Landes ersuchen, zu überprüfen, ob die voraussichtlich genutzten Räumlichkeiten und Einrichtungen, die vorgesehenen Produktions- und Verwaltungsverfahren, die Verfahren zur Behandlung von Informationen oder die persönliche Lage des im Rahmen des Auftrags voraussichtlich eingesetzten Personals den einzuhaltenden Sicherheitsvorschriften entsprechen.
+
+VS-Anweisung – VSA vom 31. März 2006 in der Fassung vom 26. April 2010 (GMBl 2010 S. 846).
 
 ### § 8 — Versorgungssicherheit
 
@@ -134,9 +150,9 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 ### § 9 — Unteraufträge
 
-(1) Auftraggeber können den Bieter auffordern, in seinem Angebot den Teil des Auftrags, den er im Wege von Unteraufträgen an Dritte zu vergeben beabsichtigt, und die bereits vorgeschlagenen Unterauftragnehmer sowie den Gegenstand der Unteraufträge bekannt zu geben. Sie können außerdem verlangen, dass der Auftragnehmer ihnen jede im Zuge der Ausführung des Auftrags eintretende Änderung auf Ebene der Unterauftragnehmer mitteilt.
+(1) Auftraggeber können den Bieter auffordern, in seinem Angebot den Teil des Auftrags, den er im Wege von Unteraufträgen an Dritte zu vergeben beabsichtigt, und die bereits vorgeschlagenen Unterauftragnehmer sowie den Gegenstand der Unteraufträge bekannt zu geben. Sie können außerdem verlangen, dass der Auftragnehmer ihnen jede im Zuge der Ausführung des Auftrags eintretende Änderung auf Ebene der Unterauftragnehmer mitteilt. Auftraggeber können von Bietern verlangen, in ihrem Angebot keine Unterauftragnehmer vorzusehen, die in einem Staat außerhalb der Europäischen Union ansässig sind, bei dem eine Ungleichbehandlung unionsrechtlich oder aufgrund eines Bundesgesetzes geboten oder gestattet ist.
 
-(2) Auftragnehmer dürfen ihre Unterauftragnehmer für alle Unteraufträge frei wählen, soweit Auftraggeber keine Anforderungen an die Erteilung der Unteraufträge im wettbewerblichen Verfahren gemäß Absatz 3 Nummer 1 und 2 stellen. Von Auftragnehmern darf insbesondere nicht verlangt werden, potenzielle Unterauftragnehmer anderer EU-Mitgliedstaaten aus Gründen der Staatsangehörigkeit zu diskriminieren.
+(2) Auftragnehmer dürfen ihre Unterauftragnehmer für alle Unteraufträge frei wählen, soweit Auftraggeber keine Anforderungen an die Erteilung der Unteraufträge im wettbewerblichen Verfahren gemäß Absatz 3 Nummer 1 und 2 stellen. Von Auftragnehmern darf insbesondere nicht verlangt werden, potenzielle Unterauftragnehmer anderer EU-Mitgliedstaaten aus Gründen der Staatsangehörigkeit zu diskriminieren. Auftraggeber können dem Auftragnehmer vorgeben, keine Unterauftragnehmer zu beauftragen, die in einem Staat außerhalb der Europäischen Union ansässig sind, bei dem eine Ungleichbehandlung unionsrechtlich oder aufgrund eines Bundesgesetzes geboten oder gestattet ist.
 
 (3) Folgende Anforderungen können Auftraggeber an die Erteilung von Unteraufträgen im wettbewerblichen Verfahren stellen:
 
@@ -154,15 +170,29 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 ### § 10 — Grundsätze des Vergabeverfahrens
 
-(1) Für die Berücksichtigung mittelständischer Interessen gilt § 97 Absatz 4 des Gesetzes gegen Wettbewerbsbeschränkungen. Mehrere Teil- oder Fachlose dürfen gemäß § 97 Absatz 4 Satz 3 des Gesetzes gegen Wettbewerbsbeschränkungen zusammen vergeben werden, wenn wirtschaftliche oder technische Gründe dies erfordern, insbesondere weil die Leistungsbeschreibung die Systemfähigkeit der Leistung verlangt und dies durch den Auftragsgegenstand gerechtfertigt ist.
+(1) Für die Berücksichtigung mittelständischer Interessen gelten § 97 Absatz 4, § 97a und § 147 Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen entsprechend. Mehrere Teil- oder Fachlose dürfen gemäß § 97a Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen zusammen vergeben werden, wenn wirtschaftliche oder technische Gründe dies erfordern, insbesondere weil die Leistungsbeschreibung die Systemfähigkeit der Leistung verlangt und dies durch den Auftragsgegenstand gerechtfertigt ist.
 
 (2) Hat ein Bieter oder Bewerber vor Einleitung des Vergabeverfahrens den Auftraggeber beraten oder sonst unterstützt, so hat der Auftraggeber sicherzustellen, dass der Wettbewerb durch die Teilnahme des Bieters oder Bewerbers nicht verfälscht wird.
 
 (3) Die Allgemeinen Vertragsbedingungen für die Ausführung von Leistungen (VOL/B) sind grundsätzlich zum Vertragsgegenstand zu machen.
 
-(4) Die Durchführung von Vergabeverfahren zur Markterkundung und zum Zwecke der Ertragsberechnung ist unzulässig.
+(4) Vor der Einleitung eines Vergabeverfahrens darf der Auftraggeber Markterkundungen zur Vorbereitung der Auftragsvergabe und zur Unterrichtung der Unternehmen über seine Auftragsvergabepläne und -anforderungen durchführen. Die Durchführung von Vergabeverfahren zur Markterkundung und zum Zwecke der Ertragsberechnung ist unzulässig.
 
 (5) Bei der Vergabe sind die Vorschriften über die Preise bei öffentlichen Aufträgen zu beachten.
+
+(6) Bei Vorliegen besonderer Verteidigungs- und Sicherheitsinteressen kann der Auftraggeber ein Vergabeverfahren einleiten, ohne dass dessen Finanzierung gesichert ist. Besondere Verteidigungs- und Sicherheitsinteressen liegen in der Regel vor, wenn der öffentliche Auftrag in unmittelbarem Zusammenhang steht mit
+
+1. einer Krise,
+
+2. einem mandatierten Einsatz der Bundeswehr,
+
+3. einer einsatzgleichen Verpflichtung der Bundeswehr oder
+
+4. einer Bündnisverpflichtung.
+
+Die nicht gesicherte Finanzierung ist in den Vergabeunterlagen transparent zu machen.
+
+(7) Auftraggeber dürfen Leistungen durch zentrale Beschaffungsstellen erwerben, auch durch solche anderer Mitgliedstaaten der Europäischen Union, und als zentrale Beschaffungsstellen tätig werden. Bei Auftraggebern, die Leistungen durch eine zentrale Beschaffungsstelle erwerben, wird widerleglich vermutet, dass sie Kapitel 1 des Teils 4 des Gesetzes gegen Wettbewerbsbeschränkungen, die Vorschriften des Gesetzes zur Beschleunigung von Beschaffungsmaßnahmen für die Bundeswehr und die Vorschriften dieser Verordnung eingehalten haben, sofern die zentrale Beschaffungsstelle sie eingehalten hat. Soweit es sich bei der zentralen Beschaffungsstelle nicht um einen Auftraggeber in der Bundesrepublik Deutschland handelt, gilt Satz 2 entsprechend.
 
 ### § 11 — Arten der Vergabe von Liefer- und Dienstleistungsaufträgen
 
@@ -176,11 +206,55 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (1) Ein Verhandlungsverfahren ohne Teilnahmewettbewerb ist zulässig
 
-1. bei Liefer- und Dienstleistungsaufträgen,a)wenn in einem nicht offenen Verfahren, in einem Verhandlungsverfahren mit Teilnahmewettbewerb oder in einem wettbewerblichen Dialogaa)keine oder keine geeigneten Angebote oder keine Bewerbungen abgegeben worden sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden;bb)keine ordnungsgemäßen Angebote oder nur Angebote abgegeben worden sind, die nach dem geltenden Vergaberecht oder nach den im Vergabeverfahren zu beachtenden Rechtsvorschriften unannehmbar sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden und wenn alle und nur die Bieter einbezogen werden, die die Eignungskriterien erfüllen und im Verlauf des vorangegangenen Vergabeverfahrens Angebote eingereicht haben, die den formalen Voraussetzungen für das Vergabeverfahren entsprechen;b)wenn die Fristen, auch die verkürzten Fristen gemäß § 20 Absatz 2 Satz 2 und Absatz 3 Satz 2, die für das nicht offene Verfahren und das Verhandlungsverfahren mit Teilnahmewettbewerb vorgeschrieben sind, nicht eingehalten werden können, weilaa)dringliche Gründe im Zusammenhang mit einer Krise es nicht zulassen; ein dringlicher Grund liegt in der Regel vor, wenn 1.mandatierte Auslandseinsätze oder einsatzgleiche Verpflichtungen der Bundeswehr,2.friedenssichernde Maßnahmen,3.die Abwehr terroristischer Angriffe oder4.eingetretene oder unmittelbar drohende Großschadenslagenkurzfristig neue Beschaffungen erfordern oder bestehende Beschaffungsbedarfe steigern; oderbb)dringliche, zwingende Gründe im Zusammenhang mit Ereignissen, die die Auftraggeber nicht voraussehen konnten, dies nicht zulassen. Umstände, die die zwingende Dringlichkeit begründen, dürfen nicht dem Verhalten der Auftraggeber zuzuschreiben sein;c)wenn zum Zeitpunkt der Aufforderung zur Abgabe von Angeboten der Auftrag wegen seiner technischen Besonderheiten oder aufgrund des Schutzes von Ausschließlichkeitsrechten wie zum Beispiel des Patent- oder Urheberrechts nur von einem bestimmten Unternehmen durchgeführt werden kann;d)wenn es sich um Forschungs- und Entwicklungsleistungen handelt;e)wenn es sich um Güter handelt, die ausschließlich zum Zwecke von Forschung und Entwicklung hergestellt werden; dies gilt nicht für Serienfertigungen zum Nachweis der Marktfähigkeit oder zur Deckung der Forschungs- und Entwicklungskosten; wenn in einem nicht offenen Verfahren, in einem Verhandlungsverfahren mit Teilnahmewettbewerb oder in einem wettbewerblichen Dialogaa)keine oder keine geeigneten Angebote oder keine Bewerbungen abgegeben worden sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden;bb)keine ordnungsgemäßen Angebote oder nur Angebote abgegeben worden sind, die nach dem geltenden Vergaberecht oder nach den im Vergabeverfahren zu beachtenden Rechtsvorschriften unannehmbar sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden und wenn alle und nur die Bieter einbezogen werden, die die Eignungskriterien erfüllen und im Verlauf des vorangegangenen Vergabeverfahrens Angebote eingereicht haben, die den formalen Voraussetzungen für das Vergabeverfahren entsprechen; keine oder keine geeigneten Angebote oder keine Bewerbungen abgegeben worden sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden; keine ordnungsgemäßen Angebote oder nur Angebote abgegeben worden sind, die nach dem geltenden Vergaberecht oder nach den im Vergabeverfahren zu beachtenden Rechtsvorschriften unannehmbar sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden und wenn alle und nur die Bieter einbezogen werden, die die Eignungskriterien erfüllen und im Verlauf des vorangegangenen Vergabeverfahrens Angebote eingereicht haben, die den formalen Voraussetzungen für das Vergabeverfahren entsprechen; wenn die Fristen, auch die verkürzten Fristen gemäß § 20 Absatz 2 Satz 2 und Absatz 3 Satz 2, die für das nicht offene Verfahren und das Verhandlungsverfahren mit Teilnahmewettbewerb vorgeschrieben sind, nicht eingehalten werden können, weilaa)dringliche Gründe im Zusammenhang mit einer Krise es nicht zulassen; ein dringlicher Grund liegt in der Regel vor, wenn 1.mandatierte Auslandseinsätze oder einsatzgleiche Verpflichtungen der Bundeswehr,2.friedenssichernde Maßnahmen,3.die Abwehr terroristischer Angriffe oder4.eingetretene oder unmittelbar drohende Großschadenslagenkurzfristig neue Beschaffungen erfordern oder bestehende Beschaffungsbedarfe steigern; oderbb)dringliche, zwingende Gründe im Zusammenhang mit Ereignissen, die die Auftraggeber nicht voraussehen konnten, dies nicht zulassen. Umstände, die die zwingende Dringlichkeit begründen, dürfen nicht dem Verhalten der Auftraggeber zuzuschreiben sein; dringliche Gründe im Zusammenhang mit einer Krise es nicht zulassen; ein dringlicher Grund liegt in der Regel vor, wenn 1.mandatierte Auslandseinsätze oder einsatzgleiche Verpflichtungen der Bundeswehr,2.friedenssichernde Maßnahmen,3.die Abwehr terroristischer Angriffe oder4.eingetretene oder unmittelbar drohende Großschadenslagenkurzfristig neue Beschaffungen erfordern oder bestehende Beschaffungsbedarfe steigern; oder mandatierte Auslandseinsätze oder einsatzgleiche Verpflichtungen der Bundeswehr, friedenssichernde Maßnahmen, die Abwehr terroristischer Angriffe oder eingetretene oder unmittelbar drohende Großschadenslagen dringliche, zwingende Gründe im Zusammenhang mit Ereignissen, die die Auftraggeber nicht voraussehen konnten, dies nicht zulassen. Umstände, die die zwingende Dringlichkeit begründen, dürfen nicht dem Verhalten der Auftraggeber zuzuschreiben sein; wenn zum Zeitpunkt der Aufforderung zur Abgabe von Angeboten der Auftrag wegen seiner technischen Besonderheiten oder aufgrund des Schutzes von Ausschließlichkeitsrechten wie zum Beispiel des Patent- oder Urheberrechts nur von einem bestimmten Unternehmen durchgeführt werden kann; wenn es sich um Forschungs- und Entwicklungsleistungen handelt; wenn es sich um Güter handelt, die ausschließlich zum Zwecke von Forschung und Entwicklung hergestellt werden; dies gilt nicht für Serienfertigungen zum Nachweis der Marktfähigkeit oder zur Deckung der Forschungs- und Entwicklungskosten;
+1. bei Liefer- und Dienstleistungsaufträgen,
 
-2. bei Lieferaufträgena)über zusätzliche Lieferungen eines Auftragnehmers, die entweder zur teilweisen Erneuerung von gelieferten marktüblichen Gütern oder zur Erweiterung von Lieferungen oder bestehenden Einrichtungen bestimmt sind, wenn ein Wechsel des Unternehmers dazu führen würde, dass der Auftraggeber Güter mit unterschiedlichen technischen Merkmalen kaufen müsste und dies zu einer technischen Unvereinbarkeit oder unverhältnismäßigen technischen Schwierigkeiten bei Gebrauch und Wartung führen würde. Die Laufzeit solcher Aufträge oder Daueraufträge darf fünf Jahre nicht überschreiten, abgesehen von Ausnahmefällen, die unter Berücksichtigung der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und den durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten bestimmt werden;b)bei auf einer Warenbörse notierten und gekauften Ware;c)wenn Güter zu besonders günstigen Bedingungen bei Lieferanten, die ihre Geschäftstätigkeit endgültig einstellen, oder bei Insolvenzverwaltern im Rahmen eines Insolvenzverfahrens oder eines in den Vorschriften eines anderen Mitgliedstaats vorgesehenen gleichartigen Verfahrens erworben werden; über zusätzliche Lieferungen eines Auftragnehmers, die entweder zur teilweisen Erneuerung von gelieferten marktüblichen Gütern oder zur Erweiterung von Lieferungen oder bestehenden Einrichtungen bestimmt sind, wenn ein Wechsel des Unternehmers dazu führen würde, dass der Auftraggeber Güter mit unterschiedlichen technischen Merkmalen kaufen müsste und dies zu einer technischen Unvereinbarkeit oder unverhältnismäßigen technischen Schwierigkeiten bei Gebrauch und Wartung führen würde. Die Laufzeit solcher Aufträge oder Daueraufträge darf fünf Jahre nicht überschreiten, abgesehen von Ausnahmefällen, die unter Berücksichtigung der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und den durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten bestimmt werden; bei auf einer Warenbörse notierten und gekauften Ware; wenn Güter zu besonders günstigen Bedingungen bei Lieferanten, die ihre Geschäftstätigkeit endgültig einstellen, oder bei Insolvenzverwaltern im Rahmen eines Insolvenzverfahrens oder eines in den Vorschriften eines anderen Mitgliedstaats vorgesehenen gleichartigen Verfahrens erworben werden;
+a) wenn in einem nicht offenen Verfahren, in einem Verhandlungsverfahren mit Teilnahmewettbewerb oder in einem wettbewerblichen Dialog
 
-3. bei Dienstleistungsaufträgena)für zusätzliche Dienstleistungen, die weder in dem der Vergabe zugrunde liegenden Entwurf noch im ursprünglich geschlossenen Vertrag vorgesehen sind, die aber wegen eines unvorhergesehenen Ereignisses zur Ausführung der darin beschriebenen Dienstleistung erforderlich sind, sofern der Auftrag an den Unternehmer vergeben wird, der diese Dienstleistung erbringt, wenn der Gesamtwert der Aufträge für die zusätzlichen Dienstleistungen 50 Prozent des Wertes des ursprünglichen Auftrags nicht überschreitet und aa)sich diese zusätzlichen Dienstleistungen in technischer und wirtschaftlicher Hinsicht nicht ohne wesentlichen Nachteil für den Auftraggeber vom ursprünglichen Auftrag trennen lassen oderbb)diese Dienstleistungen zwar von der Ausführung des ursprünglichen Auftrags getrennt werden können, aber für dessen Vollendung unbedingt erforderlich sind;b)bei neuen Dienstleistungsaufträgen, welche Dienstleistungen wiederholen, die durch denselben Auftraggeber an denselben Auftragnehmer vergeben wurden, sofern sie einem Grundentwurf entsprechen und dieser Entwurf Gegenstand des ursprünglichen Auftrags war, der in einem nicht offenen Verfahren, einem Verhandlungsverfahren mit Teilnahmewettbewerb oder im wettbewerblichen Dialog vergeben wurde. Der Auftraggeber muss die Möglichkeit der Anwendung dieses Verfahrens bereits beim Aufruf zum Wettbewerb für das erste Vorhaben angeben; der für die Fortführung der Dienstleistungen in Aussicht genommene Gesamtauftragswert wird vom Auftraggeber bei der Anwendung des § 106 Absatz 2 Nummer 3 des Gesetzes gegen Wettbewerbsbeschränkungen berücksichtigt. Dieses Verfahren darf nur binnen fünf Jahren nach Abschluss des ursprünglichen Auftrags angewandt werden, abgesehen von Ausnahmefällen, die durch die Berücksichtigung der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und den durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten bestimmt werden; für zusätzliche Dienstleistungen, die weder in dem der Vergabe zugrunde liegenden Entwurf noch im ursprünglich geschlossenen Vertrag vorgesehen sind, die aber wegen eines unvorhergesehenen Ereignisses zur Ausführung der darin beschriebenen Dienstleistung erforderlich sind, sofern der Auftrag an den Unternehmer vergeben wird, der diese Dienstleistung erbringt, wenn der Gesamtwert der Aufträge für die zusätzlichen Dienstleistungen 50 Prozent des Wertes des ursprünglichen Auftrags nicht überschreitet und aa)sich diese zusätzlichen Dienstleistungen in technischer und wirtschaftlicher Hinsicht nicht ohne wesentlichen Nachteil für den Auftraggeber vom ursprünglichen Auftrag trennen lassen oderbb)diese Dienstleistungen zwar von der Ausführung des ursprünglichen Auftrags getrennt werden können, aber für dessen Vollendung unbedingt erforderlich sind; sich diese zusätzlichen Dienstleistungen in technischer und wirtschaftlicher Hinsicht nicht ohne wesentlichen Nachteil für den Auftraggeber vom ursprünglichen Auftrag trennen lassen oder diese Dienstleistungen zwar von der Ausführung des ursprünglichen Auftrags getrennt werden können, aber für dessen Vollendung unbedingt erforderlich sind; bei neuen Dienstleistungsaufträgen, welche Dienstleistungen wiederholen, die durch denselben Auftraggeber an denselben Auftragnehmer vergeben wurden, sofern sie einem Grundentwurf entsprechen und dieser Entwurf Gegenstand des ursprünglichen Auftrags war, der in einem nicht offenen Verfahren, einem Verhandlungsverfahren mit Teilnahmewettbewerb oder im wettbewerblichen Dialog vergeben wurde. Der Auftraggeber muss die Möglichkeit der Anwendung dieses Verfahrens bereits beim Aufruf zum Wettbewerb für das erste Vorhaben angeben; der für die Fortführung der Dienstleistungen in Aussicht genommene Gesamtauftragswert wird vom Auftraggeber bei der Anwendung des § 106 Absatz 2 Nummer 3 des Gesetzes gegen Wettbewerbsbeschränkungen berücksichtigt. Dieses Verfahren darf nur binnen fünf Jahren nach Abschluss des ursprünglichen Auftrags angewandt werden, abgesehen von Ausnahmefällen, die durch die Berücksichtigung der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und den durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten bestimmt werden;
+aa) keine oder keine geeigneten Angebote oder keine Bewerbungen abgegeben worden sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden;
+
+bb) keine ordnungsgemäßen Angebote oder nur Angebote abgegeben worden sind, die nach dem geltenden Vergaberecht oder nach den im Vergabeverfahren zu beachtenden Rechtsvorschriften unannehmbar sind, sofern die ursprünglichen Bedingungen des Auftrags nicht grundlegend geändert werden und wenn alle und nur die Bieter einbezogen werden, die die Eignungskriterien erfüllen und im Verlauf des vorangegangenen Vergabeverfahrens Angebote eingereicht haben, die den formalen Voraussetzungen für das Vergabeverfahren entsprechen;
+
+b) wenn die Fristen, auch die verkürzten Fristen gemäß § 20 Absatz 2 Satz 2 und Absatz 3 Satz 2, die für das nicht offene Verfahren und das Verhandlungsverfahren mit Teilnahmewettbewerb vorgeschrieben sind, nicht eingehalten werden können, weil
+
+aa) dringliche Gründe im Zusammenhang mit einer Krise es nicht zulassen; ein dringlicher Grund liegt in der Regel vor, wenn
+
+1. mandatierte Auslandseinsätze oder einsatzgleiche Verpflichtungen der Bundeswehr,
+
+2. friedenssichernde Maßnahmen,
+
+3. humanitäre Einsätze,
+
+4. die Abwehr terroristischer Angriffe oder
+
+5. eingetretene oder unmittelbar drohende Großschadenslagen
+
+kurzfristig neue Beschaffungen erfordern oder bestehende Beschaffungsbedarfe steigern; oder
+
+bb) dringliche, zwingende Gründe im Zusammenhang mit Ereignissen, die die Auftraggeber nicht voraussehen konnten, dies nicht zulassen. Umstände, die die zwingende Dringlichkeit begründen, dürfen nicht dem Verhalten der Auftraggeber zuzuschreiben sein;
+
+c) wenn zum Zeitpunkt der Aufforderung zur Abgabe von Angeboten der Auftrag wegen seiner technischen Besonderheiten oder aufgrund des Schutzes von Ausschließlichkeitsrechten wie zum Beispiel des Patent- oder Urheberrechts nur von einem bestimmten Unternehmen durchgeführt werden kann;
+
+d) wenn es sich um Forschungs- und Entwicklungsleistungen handelt;
+
+e) wenn es sich um Güter handelt, die ausschließlich zum Zwecke von Forschung und Entwicklung hergestellt werden; dies gilt nicht für Serienfertigungen zum Nachweis der Marktfähigkeit oder zur Deckung der Forschungs- und Entwicklungskosten;
+
+2. bei Lieferaufträgen
+
+a) über zusätzliche Lieferungen eines Auftragnehmers, die entweder zur teilweisen Erneuerung von gelieferten marktüblichen Gütern oder zur Erweiterung von Lieferungen oder bestehenden Einrichtungen bestimmt sind, wenn ein Wechsel des Unternehmers dazu führen würde, dass der Auftraggeber Güter mit unterschiedlichen technischen Merkmalen kaufen müsste und dies zu einer technischen Unvereinbarkeit oder unverhältnismäßigen technischen Schwierigkeiten bei Gebrauch und Wartung führen würde. Die Laufzeit solcher Aufträge oder Daueraufträge darf fünf Jahre nicht überschreiten, abgesehen von Ausnahmefällen, die unter Berücksichtigung der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und den durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten bestimmt werden;
+
+b) bei auf einer Warenbörse notierten und gekauften Ware;
+
+c) wenn Güter zu besonders günstigen Bedingungen bei Lieferanten, die ihre Geschäftstätigkeit endgültig einstellen, oder bei Insolvenzverwaltern im Rahmen eines Insolvenzverfahrens oder eines in den Vorschriften eines anderen Mitgliedstaats vorgesehenen gleichartigen Verfahrens erworben werden;
+
+3. bei Dienstleistungsaufträgen
+
+a) für zusätzliche Dienstleistungen, die weder in dem der Vergabe zugrunde liegenden Entwurf noch im ursprünglich geschlossenen Vertrag vorgesehen sind, die aber wegen eines unvorhergesehenen Ereignisses zur Ausführung der darin beschriebenen Dienstleistung erforderlich sind, sofern der Auftrag an den Unternehmer vergeben wird, der diese Dienstleistung erbringt, wenn der Gesamtwert der Aufträge für die zusätzlichen Dienstleistungen 50 Prozent des Wertes des ursprünglichen Auftrags nicht überschreitet und
+
+aa) sich diese zusätzlichen Dienstleistungen in technischer und wirtschaftlicher Hinsicht nicht ohne wesentlichen Nachteil für den Auftraggeber vom ursprünglichen Auftrag trennen lassen oder
+
+bb) diese Dienstleistungen zwar von der Ausführung des ursprünglichen Auftrags getrennt werden können, aber für dessen Vollendung unbedingt erforderlich sind;
+
+b) bei neuen Dienstleistungsaufträgen, welche Dienstleistungen wiederholen, die durch denselben Auftraggeber an denselben Auftragnehmer vergeben wurden, sofern sie einem Grundentwurf entsprechen und dieser Entwurf Gegenstand des ursprünglichen Auftrags war, der in einem nicht offenen Verfahren, einem Verhandlungsverfahren mit Teilnahmewettbewerb oder im wettbewerblichen Dialog vergeben wurde. Der Auftraggeber muss die Möglichkeit der Anwendung dieses Verfahrens bereits beim Aufruf zum Wettbewerb für das erste Vorhaben angeben; der für die Fortführung der Dienstleistungen in Aussicht genommene Gesamtauftragswert wird vom Auftraggeber bei der Anwendung des § 106 Absatz 2 Nummer 3 des Gesetzes gegen Wettbewerbsbeschränkungen berücksichtigt. Dieses Verfahren darf nur binnen fünf Jahren nach Abschluss des ursprünglichen Auftrags angewandt werden, abgesehen von Ausnahmefällen, die durch die Berücksichtigung der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und den durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten bestimmt werden;
 
 4. für Aufträge im Zusammenhang mit der Bereitstellung von Luft- und Seeverkehrsdienstleistungen für die Streit- oder Sicherheitskräfte, die im Ausland eingesetzt werden oder eingesetzt werden sollen, wenn der Auftraggeber diese Dienste bei Unternehmen beschaffen muss, die die Gültigkeit ihrer Angebote nur für so kurze Zeit garantieren, dass auch die verkürzte Frist für das nicht offene Verfahren oder das Verhandlungsverfahren mit Teilnahmewettbewerb einschließlich der verkürzten Fristen gemäß § 20 Absatz 2 Satz 2 und Absatz 3 Satz 2 nicht eingehalten werden kann.
 
@@ -224,7 +298,15 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 1. alle Bedingungen festgelegt sind, nach den Bedingungen der Rahmenvereinbarung ohne erneuten Aufruf zum Wettbewerb oder
 
-2. nicht alle Bedingungen in der Rahmenvereinbarung festgelegt sind, nach erneutem Aufruf der Parteien zum Wettbewerb zu denselben Bedingungen, die erforderlichenfalls zu präzisieren sind, oder nach anderen in den Vergabeunterlagen zur Rahmenvereinbarung genannten Bedingungen. Dabei ist folgendes Verfahren einzuhalten:a)Vor Vergabe jedes Einzelauftrags konsultieren die Auftraggeber die Unternehmen, die in der Lage sind, den Einzelauftrag auszuführen.b)Auftraggeber setzen eine angemessene Frist für die Abgabe der Angebote für jeden Einzelauftrag; dabei berücksichtigen sie insbesondere die Komplexität des Auftragsgegenstands und die für die Übermittlung der Angebote erforderliche Zeit.c)Auftraggeber geben an, in welcher Form die Angebote einzureichen sind, der Inhalt der Angebote ist bis zum Ablauf der Angebotsfrist geheim zu halten.d)Die Auftraggeber vergeben die einzelnen Aufträge an das Unternehmen, das auf der Grundlage der in der Rahmenvereinbarung aufgestellten Zuschlagskriterien das wirtschaftlichste Angebot abgegeben hat. Vor Vergabe jedes Einzelauftrags konsultieren die Auftraggeber die Unternehmen, die in der Lage sind, den Einzelauftrag auszuführen. Auftraggeber setzen eine angemessene Frist für die Abgabe der Angebote für jeden Einzelauftrag; dabei berücksichtigen sie insbesondere die Komplexität des Auftragsgegenstands und die für die Übermittlung der Angebote erforderliche Zeit. Auftraggeber geben an, in welcher Form die Angebote einzureichen sind, der Inhalt der Angebote ist bis zum Ablauf der Angebotsfrist geheim zu halten. Die Auftraggeber vergeben die einzelnen Aufträge an das Unternehmen, das auf der Grundlage der in der Rahmenvereinbarung aufgestellten Zuschlagskriterien das wirtschaftlichste Angebot abgegeben hat.
+2. nicht alle Bedingungen in der Rahmenvereinbarung festgelegt sind, nach erneutem Aufruf der Parteien zum Wettbewerb zu denselben Bedingungen, die erforderlichenfalls zu präzisieren sind, oder nach anderen in den Vergabeunterlagen zur Rahmenvereinbarung genannten Bedingungen. Dabei ist folgendes Verfahren einzuhalten:
+
+a) Vor Vergabe jedes Einzelauftrags konsultieren die Auftraggeber die Unternehmen, die in der Lage sind, den Einzelauftrag auszuführen.
+
+b) Auftraggeber setzen eine angemessene Frist für die Abgabe der Angebote für jeden Einzelauftrag; dabei berücksichtigen sie insbesondere die Komplexität des Auftragsgegenstands und die für die Übermittlung der Angebote erforderliche Zeit.
+
+c) Auftraggeber geben an, in welcher Form die Angebote einzureichen sind, der Inhalt der Angebote ist bis zum Ablauf der Angebotsfrist geheim zu halten.
+
+d) Die Auftraggeber vergeben die einzelnen Aufträge an das Unternehmen, das auf der Grundlage der in der Rahmenvereinbarung aufgestellten Zuschlagskriterien das wirtschaftlichste Angebot abgegeben hat.
 
 (6) Die Laufzeit einer Rahmenvereinbarung darf sieben Jahre nicht überschreiten. Dies gilt nicht in Sonderfällen, in denen aufgrund der zu erwartenden Nutzungsdauer gelieferter Güter, Anlagen oder Systeme und der durch einen Wechsel des Unternehmens entstehenden technischen Schwierigkeiten eine längere Laufzeit gerechtfertigt ist. Die Auftraggeber begründen die längere Laufzeit in der Bekanntmachung gemäß § 35.
 
@@ -236,11 +318,31 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (3) Unbeschadet zwingender technischer Vorschriften einschließlich solcher zur Produktsicherheit und technischer Anforderungen, die laut internationaler Standardisierungsvereinbarungen zur Gewährleistung der in diesen Vereinbarungen geforderten Interoperabilität zu erfüllen sind, sind technische Anforderungen in der Leistungsbeschreibung wie folgt festzulegen:
 
-1. unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen in folgender Rangfolge, wobei jede dieser Bezugnahmen mit dem Zusatz „oder gleichwertig“ zu versehen ist:a)zivile Normen, mit denen europäische Normen umgesetzt werden,b)europäische technische Zulassungen,c)gemeinsame zivile technische Spezifikationen,d)zivile Normen, mit denen internationale Normen umgesetzt werden,e)andere internationale zivile Normen,f)andere technische Bezugssysteme, die von den europäischen Normungsgremien erarbeitet wurden, oder, falls solche Normen und Spezifikationen fehlen, andere nationale zivile Normen, nationale technische Zulassungen oder nationale technische Spezifikationen für die Planung und Berechnung und Ausführungen von Erzeugnissen sowie den Einsatz von Produkten,g)zivile technische Spezifikationen, die von der Industrie entwickelt wurden und von ihr allgemein anerkannt werden, oderh)wehrtechnische Normen im Sinne des Anhangs III Nummer 3 der Richtlinie 2009/81/EG und Spezifikationen für Verteidigungsgüter, die diesen Normen entsprechen, zivile Normen, mit denen europäische Normen umgesetzt werden, europäische technische Zulassungen, gemeinsame zivile technische Spezifikationen, zivile Normen, mit denen internationale Normen umgesetzt werden, andere internationale zivile Normen, andere technische Bezugssysteme, die von den europäischen Normungsgremien erarbeitet wurden, oder, falls solche Normen und Spezifikationen fehlen, andere nationale zivile Normen, nationale technische Zulassungen oder nationale technische Spezifikationen für die Planung und Berechnung und Ausführungen von Erzeugnissen sowie den Einsatz von Produkten, zivile technische Spezifikationen, die von der Industrie entwickelt wurden und von ihr allgemein anerkannt werden, oder wehrtechnische Normen im Sinne des Anhangs III Nummer 3 der Richtlinie 2009/81/EG und Spezifikationen für Verteidigungsgüter, die diesen Normen entsprechen,
+1. unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen in folgender Rangfolge, wobei jede dieser Bezugnahmen mit dem Zusatz „oder gleichwertig“ zu versehen ist:
+
+a) zivile Normen, mit denen europäische Normen umgesetzt werden,
+
+b) europäische technische Zulassungen,
+
+c) gemeinsame zivile technische Spezifikationen,
+
+d) zivile Normen, mit denen internationale Normen umgesetzt werden,
+
+e) andere internationale zivile Normen,
+
+f) andere technische Bezugssysteme, die von den europäischen Normungsgremien erarbeitet wurden, oder, falls solche Normen und Spezifikationen fehlen, andere nationale zivile Normen, nationale technische Zulassungen oder nationale technische Spezifikationen für die Planung und Berechnung und Ausführungen von Erzeugnissen sowie den Einsatz von Produkten,
+
+g) zivile technische Spezifikationen, die von der Industrie entwickelt wurden und von ihr allgemein anerkannt werden, oder
+
+h) wehrtechnische Normen im Sinne des Anhangs III Nummer 3 der Richtlinie 2009/81/EG und Spezifikationen für Verteidigungsgüter, die diesen Normen entsprechen,
 
 2. oder in Form von Leistungs- oder Funktionsanforderungen, die auch Umwelteigenschaften umfassen können. Diese Anforderungen müssen so klar formuliert werden, dass sie den Bewerbern und Bietern den Auftragsgegenstand eindeutig und abschließend erläutern und den Auftraggebern die Erteilung des Zuschlags ermöglichen,
 
-3. oder als Kombination der Nummern 1 und 2, a)entweder in Form von Leistungs- oder Funktionsanforderungen gemäß Nummer 2 unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen gemäß Nummer 1 als Mittel zur Vermutung der Konformität mit diesen Leistungs- und Funktionsanforderungen oderb)hinsichtlich bestimmter Merkmale unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen gemäß Nummer 1 und hinsichtlich anderer Merkmale unter Bezugnahme auf die Leistungs- und Funktionsanforderungen gemäß Nummer 2. entweder in Form von Leistungs- oder Funktionsanforderungen gemäß Nummer 2 unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen gemäß Nummer 1 als Mittel zur Vermutung der Konformität mit diesen Leistungs- und Funktionsanforderungen oder hinsichtlich bestimmter Merkmale unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen gemäß Nummer 1 und hinsichtlich anderer Merkmale unter Bezugnahme auf die Leistungs- und Funktionsanforderungen gemäß Nummer 2.
+3. oder als Kombination der Nummern 1 und 2,
+
+a) entweder in Form von Leistungs- oder Funktionsanforderungen gemäß Nummer 2 unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen gemäß Nummer 1 als Mittel zur Vermutung der Konformität mit diesen Leistungs- und Funktionsanforderungen oder
+
+b) hinsichtlich bestimmter Merkmale unter Bezugnahme auf die in Anhang III der Richtlinie 2009/81/EG definierten technischen Anforderungen gemäß Nummer 1 und hinsichtlich anderer Merkmale unter Bezugnahme auf die Leistungs- und Funktionsanforderungen gemäß Nummer 2.
 
 (4) Verweisen die Auftraggeber auf die in Absatz 3 Nummer 1 genannten technischen Anforderungen, dürfen sie ein Angebot nicht mit der Begründung ablehnen, die angebotenen Güter und Dienstleistungen entsprächen nicht den von ihnen herangezogenen Anforderungen, sofern die Unternehmen in ihrem Angebot den Auftraggebern mit geeigneten Mitteln nachweisen, dass die von ihnen vorgeschlagenen Lösungen den technischen Anforderungen, auf die Bezug genommen wurde, gleichermaßen entsprechen. Als geeignetes Mittel gelten insbesondere eine technische Beschreibung des Herstellers oder ein Prüfbericht einer anerkannten Stelle.
 
@@ -255,6 +357,8 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 3. die Umweltzeichen im Rahmen eines Verfahrens erlassen werden, an dem interessierte Kreise teilnehmen können und
 
 4. das Umweltzeichen für alle Betroffenen zugänglich und verfügbar ist.
+
+Die Auftraggeber können in der Leistungsbeschreibung angeben, dass bei Gütern oder Dienstleistungen, die mit einem Umweltzeichen ausgestattet sind, vermutet wird, dass diese den in der Leistungsbeschreibung festgelegten technischen Anforderungen genügen. Die Auftraggeber müssen jedes andere geeignete Beweismittel wie technische Unterlagen des Herstellers oder Prüfberichte anerkannter Stellen zulassen.
 
 (7) Anerkannte Stellen sind die Prüf- und Kalibrierlaboratorien sowie die Inspektions- und Zertifizierungsstellen, die den Anforderungen der jeweils anwendbaren europäischen Normen entsprechen. Die Auftraggeber erkennen Bescheinigungen von in anderen Mitgliedstaaten ansässigen anerkannten Stellen an.
 
@@ -281,6 +385,8 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 1. Lieferaufträge sind nach Warengruppen unter Bezugnahme auf das Gemeinsame Vokabular für öffentliche Aufträge gemäß der Verordnung (EG) Nr. 213/2008 der Europäischen Kommission vom 28. November 2007 zur Änderung der Verordnung (EG) Nr. 2195/2002 des Europäischen Parlaments und des Rates über das Gemeinsame Vokabular für öffentliche Aufträge (CPV) und der Vergaberichtlinien des Europäischen Parlaments und des Rates 2004/17/EG und 2004/18/EG im Hinblick auf die Überarbeitung des Vokabulars (ABl. L 74 vom 15.3.2008, S. 1) in der jeweils geltenden Fassung,
 
 2. Dienstleistungsaufträge sind nach den in Anhang I der Richtlinie 2009/81/EG genannten Kategorien
+
+aufzuschlüsseln.
 
 (2) Die Mitteilungen nach Absatz 1 werden unverzüglich nach der Entscheidung über die Genehmigung des Projekts, für das die Auftraggeber beabsichtigen, Aufträge zu erteilen oder Rahmenvereinbarungen abzuschließen, an die Europäische Kommission übermittelt oder im Beschafferprofil veröffentlicht. Die Bekanntmachung der Vorinformation wird nach den Vorgaben der Spalte 6 der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 in Verbindung mit § 2 Absatz 3 in der jeweils geltenden Fassung erstellt. Veröffentlicht ein Auftraggeber eine Vorinformation in seinem Beschafferprofil, so meldet er dies dem Amt für Veröffentlichungen der Europäischen Union über den Datenservice Öffentlicher Einkauf unter Verwendung der Vorgaben von Spalte 3 der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 in Verbindung mit § 2 Absatz 3. Die Vorinformationen dürfen nicht in einem Beschafferprofil veröffentlicht werden, bevor die Ankündigung dieser Veröffentlichung an die Europäische Kommission abgesendet wurde. Das Datum der Absendung muss im Beschafferprofil angegeben werden.
 
@@ -320,7 +426,7 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (4) Bei elektronischen Kommunikationsmitteln müssen die technischen Merkmale allgemein zugänglich, kompatibel mit den allgemein verbreiteten Geräten der Informations- und Kommunikationstechnologie und nicht diskriminierend sein. Die Auftraggeber haben dafür Sorge zu tragen, dass den interessierten Unternehmen die Informationen über die Spezifikationen, die für die elektronische Übermittlung der Anträge auf Teilnahme und der Angebote erforderlich sind, einschließlich der Verschlüsselung, zugänglich sind. Außerdem muss gewährleistet sein, dass die Vorrichtungen für den elektronischen Eingang der Angebote und Teilnahmeanträge den Anforderungen des Anhangs VIII der Richtlinie 2009/81/EG genügen.
 
-(5) Neben den Hinweisen nach Absatz 1 geben die Auftraggeber in der Bekanntmachung an, in welcher Form Anträge auf Teilnahme am Vergabeverfahren oder Angebote einzureichen sind. Insbesondere können sie festlegen, dass die Teilnahmeanträge im Falle der elektronischen Übermittlung zu versehen sind mit
+(5) Neben den Hinweisen nach Absatz 1 geben die Auftraggeber in der Bekanntmachung an, in welcher Form Anträge auf Teilnahme am Vergabeverfahren oder Angebote einzureichen sind. Insbesondere können sie festlegen, dass die Teilnahmeanträge oder Angebote im Falle der elektronischen Übermittlung zu versehen sind mit
 
 1. einer fortgeschrittenen elektronischen Signatur,
 
@@ -330,9 +436,13 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 4. einem qualifizierten elektronischen Siegel.
 
+Anträge auf Teilnahme am Vergabeverfahren können schriftlich oder telefonisch gestellt werden. Wird ein solcher Antrag telefonisch gestellt, ist dieser vor Ablauf der Frist für den Eingang der Anträge in Schriftform zu bestätigen. Die Auftraggeber können verlangen, dass per Telefax gestellte Anträge in Schriftform oder elektronischer Form bestätigt werden, sofern dies für das Vorliegen eines gesetzlich gültigen Nachweises erforderlich ist. In diesem Fall geben die Auftraggeber in der Bekanntmachung diese Anforderung zusammen mit der Frist für die Übermittlung der Bestätigung an.
+
 ### § 20 — Fristen für den Eingang von Anträgen auf Teilnahme und Eingang der Angebote
 
 (1) Bei der Festsetzung der Fristen für den Eingang der Angebote und der Anträge auf Teilnahme berücksichtigen die Auftraggeber unbeschadet der nachstehend festgelegten Mindestfristen insbesondere die Komplexität des Auftrags und die Zeit, die für die Ausarbeitung der Angebote erforderlich ist.
+
+(2) Beim nicht offenen Verfahren, im Verhandlungsverfahren mit Teilnahmewettbewerb und im wettbewerblichen Dialog beträgt die von den Auftraggebern festzusetzende Frist für den Eingang der Anträge auf Teilnahme mindestens 37 Tage ab dem Tag der Absendung der Bekanntmachung. In Fällen besonderer Dringlichkeit (beschleunigtes Verfahren) beim nicht offenen Verfahren und Verhandlungsverfahren mit Teilnahmewettbewerb beträgt diese Frist mindestens 15 Tage oder mindestens zehn Tage bei elektronischer Übermittlung, jeweils gerechnet vom Tag der Absendung der Bekanntmachung an. Wird bei der Übermittlung an das Amt für Veröffentlichungen der Europäischen Union ein späterer Tag zur Veröffentlichung angegeben, kommt es für Fristberechnungen nicht auf den Tag der Absendung oder dessen Bestätigung, sondern auf den angegebenen Tag zur Veröffentlichung an.
 
 (3) Die von den Auftraggebern festzusetzende Angebotsfrist beim nicht offenen Verfahren beträgt mindestens 40 Tage, gerechnet vom Tag der Absendung der Aufforderung zur Angebotsabgabe an. Im beschleunigten Verfahren beträgt die Frist mindestens zehn Tage, gerechnet vom Tag der Absendung der Aufforderung zur Angebotsabgabe an. Haben die Auftraggeber eine Vorinformation gemäß § 17 veröffentlicht, können sie die Frist für den Eingang der Angebote in der Regel auf 36 Tage ab dem Tag der Absendung der Aufforderung zur Angebotsabgabe, jedoch keinesfalls weniger als 22 Tage festsetzen. Diese verkürzte Frist ist zulässig, sofern die Vorinformation alle die für die Bekanntmachung nach Anhang IV der Richtlinie 2009/81/EG geforderten Informationen – soweit diese zum Zeitpunkt der Veröffentlichung der Bekanntmachung vorlagen – enthielt und die Vorinformation spätestens 52 Tage und frühestens zwölf Monate vor dem Tag der Absendung der Bekanntmachung zur Veröffentlichung übermittelt wurde.
 
@@ -343,6 +453,8 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 (6) Können die Angebote nur nach einer Ortsbesichtigung oder Einsichtnahme in nicht übersandte Vergabeunterlagen erstellt werden oder konnten die Fristen nach Absatz 5 nicht eingehalten werden, so sind die Angebotsfristen entsprechend zu verlängern, und zwar so, dass alle betroffenen Unternehmen von allen Informationen, die für die Erstellung des Angebots notwendig sind, Kenntnis nehmen können.
 
 (7) Bis zum Ablauf der Angebotsfrist können Bieter ihre Angebote zurückziehen. Dabei sind die für die Einreichung der Angebote maßgeblichen Formerfordernisse zu beachten.
+
+Das Muster und die Modalitäten für die elektronische Übermittlung der Bekanntmachungen sind unter der Internetadresse http://simap.europa.eu abrufbar, vergleiche Anhang VI Nummer 3 der Richtlinie 2009/81/EG.
 
 ### § 21 — Eignung und Auswahl der Bewerber
 
@@ -362,9 +474,9 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 ### § 22 — Allgemeine Vorgaben zum Nachweis der Eignung und des Nichtvorliegens von Ausschlussgründen
 
-(1) Auftraggeber müssen in der Bekanntmachung oder im Verhandlungsverfahren ohne Teilnahmewettbewerb in den Vergabeunterlagen angeben, mit welchen Nachweisen gemäß den §§ 6, 7, 8 und 23 bis 28 Unternehmen ihre Eignung und das Nichtvorliegen von Ausschlussgründen nachzuweisen haben. Auftraggeber dürfen von den Bewerbern oder Bietern zum Nachweis ihrer Eignung und für das Nichtvorliegen von Ausschlussgründen nur Unterlagen und Angaben fordern, die durch den Gegenstand des Auftrags gerechtfertigt sind.
+(1) Auftraggeber müssen in der Bekanntmachung oder im Verhandlungsverfahren ohne Teilnahmewettbewerb in den Vergabeunterlagen angeben, mit welchen Unterlagen gemäß den §§ 6, 7, 8 und 23 bis 28 Unternehmen ihre Eignung und das Nichtvorliegen von Ausschlussgründen nachzuweisen haben und wann welche Unterlage vorgelegt werden muss. Die Vorlage einer Unterlage kann mit dem Angebot, dem Teilnahmeantrag oder auf Anforderung des Auftraggebers erfolgen. Auftraggeber dürfen von den Bewerbern oder Bietern zum Nachweis ihrer Eignung und für das Nichtvorliegen von Ausschlussgründen nur Unterlagen und Angaben fordern, die durch den Gegenstand des Auftrags gerechtfertigt sind.
 
-(2) Soweit mit den vom Auftragsgegenstand betroffenen Verteidigungs- und Sicherheitsinteressen vereinbar, können Auftraggeber zulassen, dass Bewerber oder Bieter ihre Eignung durch die Vorlage einer Erklärung belegen, dass sie die vom Auftraggeber verlangten Eignungskriterien erfüllen und die festgelegten Nachweise auf Aufforderung unverzüglich beibringen können (Eigenerklärung).
+(2) Soweit mit den vom Auftragsgegenstand betroffenen Verteidigungs- und Sicherheitsinteressen vereinbar, fordern Auftraggeber grundsätzlich, dass Bewerber oder Bieter ihre Eignung durch die Vorlage einer Erklärung belegen, dass sie die vom Auftraggeber verlangten Eignungskriterien erfüllen und die festgelegten Nachweise auf Aufforderung unverzüglich beibringen können (Eigenerklärung).
 
 (3) Erbringen Bewerber oder Bieter den Nachweis für die an die Eignung gestellten Mindestanforderungen nicht, werden sie im Rahmen eines nicht offenen Verfahrens, Verhandlungsverfahrens mit Teilnahmewettbewerb oder wettbewerblichen Dialogs nicht zur Abgabe eines Angebots aufgefordert. Wenn Bewerber oder Bieter im Verhandlungsverfahren ohne Teilnahmewettbewerb ein Angebot abgegeben haben, wird dieses nicht gewertet.
 
@@ -378,9 +490,13 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 4. beim wettbewerblichen Dialog vor Ablauf der Teilnahmefrist
 
-(5) Im nicht offenen Verfahren und Verhandlungsverfahren mit Teilnahmewettbewerb dürfen die Vergabeunterlagen nur an geeignete Unternehmen übersandt werden. Im Verhandlungsverfahren ohne Teilnahmewettbewerb dürfen die Vergabeunterlagen an die Unternehmen übermittelt werden, die vom Auftraggeber unter Beachtung der §§ 6 und 7 ausgewählt wurden.
+vorzulegen, es sei denn, der jeweilige Nachweis ist elektronisch verfügbar.
 
-(6) Erklärungen und sonstige Unterlagen, die als Nachweis im Teilnahmewettbewerb oder mit dem Angebot einzureichen sind und auf Anforderung der Auftraggeber nicht bis zum Ablauf der maßgeblichen Frist vorgelegt wurden, können bis zum Ablauf einer zu bestimmenden Nachfrist nachgefordert werden. Werden die Nachweise und sonstigen Unterlagen nicht innerhalb der Nachfrist vorgelegt, ist der Bewerber oder Bieter auszuschließen.
+(5) In Fällen des § 122 Absatz 3 Satz 2 des Gesetzes gegen Wettbewerbsbeschränkungen fordert der öffentliche Auftraggeber die Unterlagen erst nach vorläufiger Prüfung entweder der Teilnahmeanträge in Verfahren mit Teilnahmewettbewerb oder der Angebote in Verfahren ohne Teilnahmewettbewerb an. Er setzt bei Anforderung der Unterlagen eine angemessene Frist zur Einreichung. Versäumt ein Unternehmen die Einreichung innerhalb der gesetzten Frist, gelten Absatz 7 sowie § 31 entsprechend. Soweit ein erhöhter Aufwand oder sonstige verfahrensbezogene Gründe entgegenstehen, kann der öffentliche Auftraggeber von dem in Satz 1 genannten Zeitpunkt abweichen. Eine Begründung für die Abweichung ist nicht erforderlich.
+
+(6) Im nicht offenen Verfahren und Verhandlungsverfahren mit Teilnahmewettbewerb dürfen die Vergabeunterlagen nur an geeignete Unternehmen übersandt werden. Im Verhandlungsverfahren ohne Teilnahmewettbewerb dürfen die Vergabeunterlagen an die Unternehmen übermittelt werden, die vom Auftraggeber unter Beachtung der §§ 6 und 7 ausgewählt wurden.
+
+(7) Der Auftraggeber kann den Bewerber oder Bieter unter Einhaltung der Grundsätze der Transparenz und der Gleichbehandlung auffordern, unvollständige oder fehlerhafte Erklärungen oder Unterlagen zum Nachweis der Eignung und des Nichtvorliegens von Ausschlussgründen zu ergänzen, zu erläutern, zu vervollständigen oder zu korrigieren. Der Auftraggeber ist berechtigt, von der Nachforderung von Unterlagen abzusehen. Soweit der Auftraggeber plant, von der Möglichkeit nach Satz 2 Gebrauch zu machen, legt er dies in der Auftragsbekanntmachung oder den Vergabeunterlagen fest. Die Unterlagen sind vom Bewerber oder Bieter nach Aufforderung durch den Auftraggeber innerhalb einer von diesem festzulegenden angemessenen, nach dem Kalender bestimmten Frist vorzulegen. Die Entscheidung über und das Ergebnis der Nachforderung sind zu dokumentieren.
 
 ### § 23 — Zwingender Ausschluss
 
@@ -424,7 +540,7 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 3. einer Erklärung über den Gesamtumsatz und den Umsatz für den durch den Auftragsgegenstand vorausgesetzten Tätigkeitsbereich, jedoch höchstens für die letzten drei Geschäftsjahre, entsprechend dem Gründungsdatum oder dem Datum der Tätigkeitsaufnahme des Unternehmens, sofern entsprechende Angaben verfügbar sind.
 
-(2) Können Bewerber oder Bieter aus einem berechtigten Grund die geforderten Nachweise nicht beibringen, so kann der Auftraggeber die Vorlage jedes anderen geeigneten Nachweises zulassen.
+(2) Können Bewerber oder Bieter aus einem berechtigten Grund die geforderten Nachweise nicht beibringen, so kann der Auftraggeber die Vorlage jedes anderen geeigneten Nachweises zulassen. Ein berechtigter Grund kann insbesondere auch in solchen Fällen vorliegen, in denen es sich bei dem Bewerber oder Bieter um ein junges Unternehmen handelt. Der Auftraggeber kann in den Vergabeunterlagen auf die Möglichkeit der Vorlage anderer Unterlagen nach Satz 1 hinweisen.
 
 (3) Bewerber oder Bieter können sich für einen bestimmten Auftrag auf die Leistungsfähigkeit anderer Unternehmen berufen, wenn sie nachweisen, dass ihnen dadurch die erforderlichen Mittel zur Verfügung stehen. Dies gilt auch für Bewerber- oder Bietergemeinschaften.
 
@@ -432,9 +548,45 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (1) Auftraggeber können je nach Art, Verwendungszweck und Menge der zu liefernden Güter oder dem Umfang der zu erbringenden Dienstleistungen angemessene Nachweise der technischen und beruflichen Leistungsfähigkeit verlangen. Insbesondere können die Auftraggeber verlangen:
 
-1. bei Lieferaufträgena)eine Liste der wesentlichen in den letzten fünf Jahren erbrachten Lieferungen;b)Muster, Beschreibungen oder Fotografien der zu liefernden Güter, deren Echtheit nach Aufforderung durch den Auftraggeber nachzuweisen ist;c)Bescheinigungen, die von zuständigen Instituten oder amtlichen Stellen für Qualitätskontrolle ausgestellt wurden, mit denen bestätigt wird, dass die durch entsprechende Bezugnahmen genau bezeichneten Güter bestimmten Spezifikationen oder Normen entsprechen;d)die Angabe der technischen Fachkräfte oder der technischen Stellen, unabhängig davon, ob diese dem Unternehmen angeschlossen sind oder nicht, und zwar insbesondere derjenigen, die mit der Qualitätskontrolle beauftragt sind;e)eine Beschreibung der technischen Ausrüstung, der Maßnahmen des Unternehmens zur Qualitätssicherung und der Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie der internen Vorschriften in Bezug auf gewerbliche Schutzrechte;f)bei komplexer Art der zu liefernden Güter oder solchen, die ausnahmsweise einem besonderen Zweck dienen, eine Kontrolle, die vom Auftraggeber oder in dessen Namen von einer zuständigen amtlichen Stelle im Herkunftsland des Unternehmens durchgeführt wird. Diese Kontrolle betrifft Produktionskapazitäten und erforderlichenfalls die Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie die von diesem für die Qualitätskontrolle getroffenen Vorkehrungen;g)im Falle zusätzlicher Dienst- oder Bauleistungen die Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Erbringung der Dienst- oder Bauleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen;h)eine Erklärung, aus der die durchschnittliche jährliche Beschäftigtenzahl des Unternehmens und die Zahl seiner Führungskräfte in den letzten drei Jahren ersichtlich ist;i)eine Beschreibung der Ausstattung, der Geräte, der technischen Ausrüstung sowie die Angabe der Anzahl der Mitarbeiter und ihrer Kenntnisse sowie die Angabe der Zulieferer, auf die das Unternehmen zurückgreifen kann, um den Auftrag auszuführen und einen etwaigen steigenden Bedarf des Auftraggebers infolge einer Krise zu decken oder die Wartung, Modernisierung oder Anpassung der im Rahmen des Auftrags gelieferten Güter sicherzustellen. Zur Angabe der Zulieferer gehört die Angabe des geografischen Standortes, falls diese Zulieferer außerhalb der Europäischen Union ansässig sind; eine Liste der wesentlichen in den letzten fünf Jahren erbrachten Lieferungen; Muster, Beschreibungen oder Fotografien der zu liefernden Güter, deren Echtheit nach Aufforderung durch den Auftraggeber nachzuweisen ist; Bescheinigungen, die von zuständigen Instituten oder amtlichen Stellen für Qualitätskontrolle ausgestellt wurden, mit denen bestätigt wird, dass die durch entsprechende Bezugnahmen genau bezeichneten Güter bestimmten Spezifikationen oder Normen entsprechen; die Angabe der technischen Fachkräfte oder der technischen Stellen, unabhängig davon, ob diese dem Unternehmen angeschlossen sind oder nicht, und zwar insbesondere derjenigen, die mit der Qualitätskontrolle beauftragt sind; eine Beschreibung der technischen Ausrüstung, der Maßnahmen des Unternehmens zur Qualitätssicherung und der Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie der internen Vorschriften in Bezug auf gewerbliche Schutzrechte; bei komplexer Art der zu liefernden Güter oder solchen, die ausnahmsweise einem besonderen Zweck dienen, eine Kontrolle, die vom Auftraggeber oder in dessen Namen von einer zuständigen amtlichen Stelle im Herkunftsland des Unternehmens durchgeführt wird. Diese Kontrolle betrifft Produktionskapazitäten und erforderlichenfalls die Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie die von diesem für die Qualitätskontrolle getroffenen Vorkehrungen; im Falle zusätzlicher Dienst- oder Bauleistungen die Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Erbringung der Dienst- oder Bauleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen; eine Erklärung, aus der die durchschnittliche jährliche Beschäftigtenzahl des Unternehmens und die Zahl seiner Führungskräfte in den letzten drei Jahren ersichtlich ist; eine Beschreibung der Ausstattung, der Geräte, der technischen Ausrüstung sowie die Angabe der Anzahl der Mitarbeiter und ihrer Kenntnisse sowie die Angabe der Zulieferer, auf die das Unternehmen zurückgreifen kann, um den Auftrag auszuführen und einen etwaigen steigenden Bedarf des Auftraggebers infolge einer Krise zu decken oder die Wartung, Modernisierung oder Anpassung der im Rahmen des Auftrags gelieferten Güter sicherzustellen. Zur Angabe der Zulieferer gehört die Angabe des geografischen Standortes, falls diese Zulieferer außerhalb der Europäischen Union ansässig sind;
+1. bei Lieferaufträgen
 
-2. bei Dienstleistungsaufträgena)eine Liste der wesentlichen in den letzten fünf Jahren erbrachten Dienstleistungen;b)Muster, Beschreibungen oder Fotografien der zu erbringenden Dienstleistungen, deren Echtheit nach Aufforderung durch den Auftraggeber nachzuweisen ist;c)Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Erbringung der Dienstleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen;d)die Angabe der technischen Fachkräfte oder der technischen Stellen, unabhängig davon, ob diese dem Unternehmen angeschlossen sind oder nicht, und zwar insbesondere derjenigen, die mit der Qualitätskontrolle beauftragt sind;e)bei Dienstleistungen komplexer Art oder solchen, die ausnahmsweise einem besonderen Zweck dienen, eine Kontrolle, die vom Auftraggeber oder in dessen Namen von einer zuständigen amtlichen Stelle im Herkunftsland des Unternehmens durchgeführt wird. Diese Kontrolle betrifft die technische Leistungsfähigkeit und erforderlichenfalls die Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie die von diesem für die Qualitätskontrolle getroffenen Vorkehrungen;f)im Falle zusätzlicher Bauleistungen die Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Ausführung der Bauleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen;g)die Angabe der durch den Auftragsgegenstand erforderlichen Umweltmanagementmaßnahmen;h)eine Erklärung, aus der die durchschnittliche jährliche Beschäftigtenzahl des Unternehmens und die Zahl seiner Führungskräfte in den letzten drei Jahren ersichtlich ist;i)eine Beschreibung der Ausstattung, der Geräte, der technischen Ausrüstung sowie die Angabe der Anzahl der Mitarbeiter und ihrer Kenntnisse sowie die Angabe der Zulieferer, auf die das Unternehmen zurückgreifen kann, um den Auftrag auszuführen und einen etwaigen steigenden Bedarf des Auftraggebers infolge einer Krise zu decken. Zur Angabe der Zulieferer gehört die Angabe ihres geografischen Standortes, falls diese Zulieferer außerhalb der Europäischen Union ansässig sind. eine Liste der wesentlichen in den letzten fünf Jahren erbrachten Dienstleistungen; Muster, Beschreibungen oder Fotografien der zu erbringenden Dienstleistungen, deren Echtheit nach Aufforderung durch den Auftraggeber nachzuweisen ist; Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Erbringung der Dienstleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen; die Angabe der technischen Fachkräfte oder der technischen Stellen, unabhängig davon, ob diese dem Unternehmen angeschlossen sind oder nicht, und zwar insbesondere derjenigen, die mit der Qualitätskontrolle beauftragt sind; bei Dienstleistungen komplexer Art oder solchen, die ausnahmsweise einem besonderen Zweck dienen, eine Kontrolle, die vom Auftraggeber oder in dessen Namen von einer zuständigen amtlichen Stelle im Herkunftsland des Unternehmens durchgeführt wird. Diese Kontrolle betrifft die technische Leistungsfähigkeit und erforderlichenfalls die Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie die von diesem für die Qualitätskontrolle getroffenen Vorkehrungen; im Falle zusätzlicher Bauleistungen die Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Ausführung der Bauleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen; die Angabe der durch den Auftragsgegenstand erforderlichen Umweltmanagementmaßnahmen; eine Erklärung, aus der die durchschnittliche jährliche Beschäftigtenzahl des Unternehmens und die Zahl seiner Führungskräfte in den letzten drei Jahren ersichtlich ist; eine Beschreibung der Ausstattung, der Geräte, der technischen Ausrüstung sowie die Angabe der Anzahl der Mitarbeiter und ihrer Kenntnisse sowie die Angabe der Zulieferer, auf die das Unternehmen zurückgreifen kann, um den Auftrag auszuführen und einen etwaigen steigenden Bedarf des Auftraggebers infolge einer Krise zu decken. Zur Angabe der Zulieferer gehört die Angabe ihres geografischen Standortes, falls diese Zulieferer außerhalb der Europäischen Union ansässig sind.
+a) eine Liste der wesentlichen in den letzten fünf Jahren erbrachten Lieferungen;
+
+b) Muster, Beschreibungen oder Fotografien der zu liefernden Güter, deren Echtheit nach Aufforderung durch den Auftraggeber nachzuweisen ist;
+
+c) Bescheinigungen, die von zuständigen Instituten oder amtlichen Stellen für Qualitätskontrolle ausgestellt wurden, mit denen bestätigt wird, dass die durch entsprechende Bezugnahmen genau bezeichneten Güter bestimmten Spezifikationen oder Normen entsprechen;
+
+d) die Angabe der technischen Fachkräfte oder der technischen Stellen, unabhängig davon, ob diese dem Unternehmen angeschlossen sind oder nicht, und zwar insbesondere derjenigen, die mit der Qualitätskontrolle beauftragt sind;
+
+e) eine Beschreibung der technischen Ausrüstung, der Maßnahmen des Unternehmens zur Qualitätssicherung und der Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie der internen Vorschriften in Bezug auf gewerbliche Schutzrechte;
+
+f) bei komplexer Art der zu liefernden Güter oder solchen, die ausnahmsweise einem besonderen Zweck dienen, eine Kontrolle, die vom Auftraggeber oder in dessen Namen von einer zuständigen amtlichen Stelle im Herkunftsland des Unternehmens durchgeführt wird. Diese Kontrolle betrifft Produktionskapazitäten und erforderlichenfalls die Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie die von diesem für die Qualitätskontrolle getroffenen Vorkehrungen;
+
+g) im Falle zusätzlicher Dienst- oder Bauleistungen die Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Erbringung der Dienst- oder Bauleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen;
+
+h) eine Erklärung, aus der die durchschnittliche jährliche Beschäftigtenzahl des Unternehmens und die Zahl seiner Führungskräfte in den letzten drei Jahren ersichtlich ist;
+
+i) eine Beschreibung der Ausstattung, der Geräte, der technischen Ausrüstung sowie die Angabe der Anzahl der Mitarbeiter und ihrer Kenntnisse sowie die Angabe der Zulieferer, auf die das Unternehmen zurückgreifen kann, um den Auftrag auszuführen und einen etwaigen steigenden Bedarf des Auftraggebers infolge einer Krise zu decken oder die Wartung, Modernisierung oder Anpassung der im Rahmen des Auftrags gelieferten Güter sicherzustellen. Zur Angabe der Zulieferer gehört die Angabe des geografischen Standortes, falls diese Zulieferer außerhalb der Europäischen Union ansässig sind;
+
+2. bei Dienstleistungsaufträgen
+
+a) eine Liste der wesentlichen in den letzten fünf Jahren erbrachten Dienstleistungen;
+
+b) Muster, Beschreibungen oder Fotografien der zu erbringenden Dienstleistungen, deren Echtheit nach Aufforderung durch den Auftraggeber nachzuweisen ist;
+
+c) Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Erbringung der Dienstleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen;
+
+d) die Angabe der technischen Fachkräfte oder der technischen Stellen, unabhängig davon, ob diese dem Unternehmen angeschlossen sind oder nicht, und zwar insbesondere derjenigen, die mit der Qualitätskontrolle beauftragt sind;
+
+e) bei Dienstleistungen komplexer Art oder solchen, die ausnahmsweise einem besonderen Zweck dienen, eine Kontrolle, die vom Auftraggeber oder in dessen Namen von einer zuständigen amtlichen Stelle im Herkunftsland des Unternehmens durchgeführt wird. Diese Kontrolle betrifft die technische Leistungsfähigkeit und erforderlichenfalls die Untersuchungs- und Forschungsmöglichkeiten des Unternehmens sowie die von diesem für die Qualitätskontrolle getroffenen Vorkehrungen;
+
+f) im Falle zusätzlicher Bauleistungen die Studien- und Ausbildungsnachweise sowie Bescheinigungen darüber, dass das Unternehmen die Erlaubnis zur Berufsausübung sowie die Führungskräfte des Unternehmens und insbesondere die für die Ausführung der Bauleistung verantwortlichen Personen die erforderliche berufliche Befähigung besitzen;
+
+g) die Angabe der durch den Auftragsgegenstand erforderlichen Umweltmanagementmaßnahmen;
+
+h) eine Erklärung, aus der die durchschnittliche jährliche Beschäftigtenzahl des Unternehmens und die Zahl seiner Führungskräfte in den letzten drei Jahren ersichtlich ist;
+
+i) eine Beschreibung der Ausstattung, der Geräte, der technischen Ausrüstung sowie die Angabe der Anzahl der Mitarbeiter und ihrer Kenntnisse sowie die Angabe der Zulieferer, auf die das Unternehmen zurückgreifen kann, um den Auftrag auszuführen und einen etwaigen steigenden Bedarf des Auftraggebers infolge einer Krise zu decken. Zur Angabe der Zulieferer gehört die Angabe ihres geografischen Standortes, falls diese Zulieferer außerhalb der Europäischen Union ansässig sind.
 
 (2) Verlangt der Auftraggeber Angaben zu erbrachten Liefer- und Dienstleistungen im Sinne des Absatzes 1 Nummer 1 Buchstabe a und Nummer 2 Buchstabe a über erbrachte Leistungen, so sind diese zu erbringen
 
@@ -464,11 +616,15 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 2. von unabhängigen akkreditierten Stellen zertifiziert sind, die den europäischen Normen für die Akkreditierung und Zertifizierung entsprechen.
 
+Auftraggeber erkennen gleichwertige Bescheinigungen von unabhängigen akkreditierten Stellen aus anderen Mitgliedstaaten und andere Nachweise für gleichwertige Qualitätsmanagementsysteme an.
+
 (2) Verlangen Auftraggeber bei der Vergabe von Dienstleistungsaufträgen als Nachweis der technischen Leistungsfähigkeit, dass Bewerber oder Bieter bestimmte Normen für das Umweltmanagement erfüllen, die Vorlage von Bescheinigungen unabhängiger Stellen, so beziehen sich Auftraggeber
 
 1. entweder auf das Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) oder
 
 2. auf Normen für das Umweltmanagement, die auf den einschlägigen europäischen oder internationalen Normen beruhen und von entsprechenden Stellen zertifiziert sind, die dem Gemeinschaftsrecht oder europäischen oder internationalen Zertifizierungsnormen entsprechen.
+
+Gleichwertige Bescheinigungen von Stellen in anderen Mitgliedstaaten sind anzuerkennen. Auftraggeber erkennen auch andere Nachweise für gleichwertige Umweltmanagementmaßnahmen an, die von Bewerbern oder Bietern vorgelegt werden.
 
 ### § 29 — Aufforderung zur Abgabe eines Angebots
 
@@ -514,11 +670,13 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 (1) Die Angebote sind auf Vollständigkeit sowie auf fachliche und rechnerische Richtigkeit zu prüfen.
 
-(2) Ausgeschlossen werden:
+(2) Der Auftraggeber kann Bewerber oder Bieter, unter Einhaltung der Grundsätze der Transparenz und der Gleichbehandlung, auffordern, im Angebot fehlende Unterlagen zu übermitteln oder unvollständige oder fehlerhafte Unterlagen zu ergänzen, zu erläutern, zu vervollständigen oder zu korrigieren. Der Auftraggeber ist berechtigt, von der Nachforderung von Unterlagen abzusehen. Soweit der Auftraggeber plant, von der Möglichkeit nach Satz 2 Gebrauch zu machen, legt er dies in der Auftragsbekanntmachung oder den Vergabeunterlagen fest. Die Nachforderung von leistungsbezogenen Unterlagen, die die Wirtschaftlichkeitsbewertung der Angebote anhand der Zuschlagskriterien betreffen, ist ausgeschlossen. Dies gilt nicht für Preisangaben, wenn es sich um unwesentliche Einzelpositionen handelt, deren Einzelpreise den Gesamtpreis nicht verändern oder die Wertungsreihenfolge und den Wettbewerb nicht beeinträchtigen. Die Unterlagen sind vom Bieter nach Aufforderung durch den Auftraggeber innerhalb einer von diesem festzulegenden angemessenen, nach dem Kalender bestimmten Frist vorzulegen. Die Entscheidung über und das Ergebnis der Nachforderung sind zu dokumentieren.
+
+(3) Ausgeschlossen werden:
 
 1. Angebote, die nicht die geforderten oder nachgeforderten Erklärungen und Nachweise enthalten;
 
-2. Angebote, die nicht unterschrieben sind oder nicht mindestens versehen sind mit einer fortgeschrittenen elektronischen Signatur oder mit einem fortgeschrittenen elektronischen Siegel;
+2. Angebote, die nicht unterschrieben sind oder nicht mindestens versehen sind mit einer fortgeschrittenen elektronischen Signatur oder mit einem fortgeschrittenen elektronischen Siegel, sofern eine solche Signatur oder ein solches Siegel gefordert wurden;
 
 3. Angebote, in denen Änderungen des Bieters an seinen Eintragungen nicht zweifelsfrei sind;
 
@@ -528,13 +686,11 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 6. Angebote von Bietern, die in Bezug auf die Vergabe eine unzulässige, wettbewerbsbeschränkende Abrede getroffen haben;
 
-7. Angebote von Bietern, die auch als Bewerber gemäß § 24 von der Teilnahme am Wettbewerb hätten ausgeschlossen werden können;
-
-8. Angebote, die nicht die erforderlichen Preisangaben enthalten, es sei denn, es handelt sich um unwesentliche Einzelpositionen, deren Einzelpreise den Gesamtpreis nicht verändern oder die Wertungsreihenfolge und den Wettbewerb nicht beeinträchtigen.
+7. Angebote, die nicht die erforderlichen Preisangaben enthalten, es sei denn, es handelt sich um unwesentliche Einzelpositionen, deren Einzelpreise den Gesamtpreis nicht verändern oder die Wertungsreihenfolge und den Wettbewerb nicht beeinträchtigen.
 
 ### § 32 — Nebenangebote
 
-(1) Auftraggeber können Nebenangebote in der Bekanntmachung zulassen. In diesem Fall geben Auftraggeber in den Vergabeunterlagen an, welche Mindestanforderungen für Nebenangebote gelten und in welcher Art und Weise Nebenangebote einzureichen sind. Auftraggeber berücksichtigen nur Nebenangebote, die den in den Vergabeunterlagen festgelegten Mindestanforderungen entsprechen. Nebenangebote sind auszuschließen, wenn sie in der Bekanntmachung nicht ausdrücklich zugelassen sind.
+(1) Der Auftraggeber gibt in der Auftragsbekanntmachung oder in der Aufforderung zur Interessensbestätigung an, ob er Nebenangebote zulässt, vorschreibt oder ausschließt. Eine Begründung ist nicht erforderlich. Auftraggeber berücksichtigen nur Nebenangebote, die den in den Vergabeunterlagen festgelegten Mindestanforderungen entsprechen. Werden Nebenangebote zugelassen oder vorgeschrieben, geben Auftraggeber in den Vergabeunterlagen an, welche Mindestanforderungen für Nebenangebote gelten und in welcher Art und Weise Nebenangebote einzureichen sind.
 
 (2) Auftraggeber dürfen ein Nebenangebot nicht deshalb zurückweisen, weil es im Falle des Zuschlags zu einem Dienstleistungsauftrag anstelle eines Lieferauftrags oder zu einem Lieferauftrag anstelle eines Dienstleistungsauftrags führen würde.
 
@@ -598,9 +754,11 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 2. sich die Grundlagen der Vergabeverfahren wesentlich geändert haben,
 
-3. sie kein wirtschaftliches Ergebnis gehabt haben oder
+3. sie kein wirtschaftliches Ergebnis gehabt haben,
 
-4. andere schwerwiegende Gründe bestehen.
+4. ein Vergabeverfahren gemäß § 10 Absatz 6 Satz 2 ohne bereits gesicherte Finanzierung eingeleitet wurde und die Finanzierung des öffentlichen Auftrags endgültig nicht gesichert ist, ohne dass dies dem Auftraggeber zuzurechnen ist, oder
+
+5. andere schwerwiegende Gründe bestehen.
 
 (2) Die Auftraggeber teilen den Bewerbern oder Bietern nach Aufhebung des Vergabeverfahrens mindestens in Textform im Sinne des § 126b des Bürgerlichen Gesetzbuchs unverzüglich die Gründe für ihre Entscheidung mit, auf die Vergabe eines bekannt gemachten Auftrags zu verzichten oder das Vergabeverfahren erneut einzuleiten.
 
@@ -644,7 +802,13 @@ Diese Verordnung gilt für die Vergabe von verteidigungs- oder sicherheitsspezif
 
 2. einen Bieter oder Bewerber beraten oder sonst unterstützen oder als gesetzlicher Vertreter oder nur in dem Vergabeverfahren vertreten,
 
-3. beschäftigt oder tätig sinda)bei einem Bieter oder Bewerber gegen Entgelt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs,b)für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum Auftraggeber und zum Bieter oder Bewerber hat,es sei denn, dass daraus kein Interessenkonflikt für die Person entsteht oder sich die Tätigkeiten nicht auf die Entscheidungen in dem Vergabeverfahren auswirken. bei einem Bieter oder Bewerber gegen Entgelt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs, für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum Auftraggeber und zum Bieter oder Bewerber hat,
+3. beschäftigt oder tätig sind
+
+a) bei einem Bieter oder Bewerber gegen Entgelt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs,
+
+b) für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum Auftraggeber und zum Bieter oder Bewerber hat,
+
+es sei denn, dass daraus kein Interessenkonflikt für die Person entsteht oder sich die Tätigkeiten nicht auf die Entscheidungen in dem Vergabeverfahren auswirken.
 
 (2) Als voreingenommen gelten auch die Personen, deren Angehörige die Voraussetzungen nach Absatz 1 Nummer 1 bis 3 erfüllen. Angehörige sind der Verlobte, der Ehegatte, Lebenspartner, Verwandte und Verschwägerte gerader Linie, Geschwister, Kinder der Geschwister, Ehegatten und Lebenspartner der Geschwister und Geschwister der Ehegatten und Lebenspartner, Geschwister der Eltern sowie Pflegeeltern und Pflegekinder.
 

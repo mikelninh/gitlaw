@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Martin Luther)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Martin Luther)
 
 **Abkürzung:** Münz5DMBek 1983-09
 **Ausfertigungsdatum:** 1983-09-16
@@ -18,12 +17,28 @@ Deutschen Mark (Gedenkmünze Martin Luther)
 
 (5) Die Bildseite zeigt ein Bildnis Martin Luthers als Prediger (von Lucas Cranach d. Ä. 1528), eingebettet in einem Hintergrund, der mit den Lettern aus Titeln dreier seiner Werke ausgefüllt ist. Die Umschrift lautet:
 
+"MARTIN LUTHER
+
+1483 - 1546".
+
 (6) Die Wertseite trägt einen Adler, die Jahreszahl, das Münzzeichen und die Umschrift:
 
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 Deutsche Mark 1983".
+
 (7) Die in "19" und "83" unterteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "G" der Staatlichen Münze Karlsruhe befindet sich zwischen den Schwanzfedern und dem linken Fang des Adlers. Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"GOTTES WORT BLEIBT IN EWIGKEIT".
 
 (8) Zwischen Ende und Anfang der Randschrift ist eine Arabeske eingeprägt.
 
 (9) Der Entwurf der Münze stammt von Carl Vezerfi-Clemm, München.
 
+(10) Dies wird namens der Bundesregierung bekanntgemacht.
+
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(nicht darstellbare Abbildung) Fundstelle: BGBl I 1983, 1217

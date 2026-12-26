@@ -21,4 +21,11 @@ Der Entwurf der nationalen Seite der Gedenkmünze stammt von dem Künstler Erich
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2014, 253)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

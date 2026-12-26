@@ -2,6 +2,7 @@
 
 **Abkürzung:** WpIPrüfbV
 **Ausfertigungsdatum:** 2023-12-07
+**Stand:** Geändert durch Art. 1 V v. 26.8.2026 I Nr. 256
 
 ---
 
@@ -89,6 +90,8 @@ Soweit erläuternde Darstellungen zu den in dieser Verordnung geforderten Angabe
 
 4. die Einhaltung der weiteren aufsichtlichen Vorgaben.
 
+Hinsichtlich der wirtschaftlichen Lage des Wertpapierinstituts ist insbesondere auf die geschäftliche Entwicklung, die Vermögens-, Liquiditäts- und Ertragslage und die Risiken, denen das Institut ausgesetzt ist, sowie auf Art und Umfang der nicht bilanzwirksamen Geschäfte einzugehen.
+
 (2) Der Schlussbemerkung muss auch zu entnehmen sein, ob die Bilanzposten ordnungsgemäß bewertet wurden, insbesondere ob die gebildeten Wertberichtigungen und Rückstellungen angemessen sind, und ob die Vorschriften des Geldwäschegesetzes sowie die Anzeigevorschriften beachtet wurden.
 
 (3) Zusammenfassend ist darzulegen, welche über die nach § 321 Absatz 1 Satz 3 des Handelsgesetzbuchs vorgeschriebenen Berichtsinhalte hinausgehenden wesentlichen Prüfungsfeststellungen sich auf Grund der Prüfung ergeben haben.
@@ -153,7 +156,7 @@ Der Prüfer hat über die ausländischen Zweigniederlassungen des Wertpapierinst
 
 3. die Verfahren zur Identifizierung, Steuerung, Überwachung und Meldung der Risiken, denen das Wertpapierinstitut ausgesetzt ist oder die das Wertpapierinstitut für andere darstellt, wirksam sind,
 
-4. die Innenrevision nach Artikel 24 der Delegierten Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1; L 246 vom 26.9.2017, S. 12; L 82 vom 26.3.2018, S. 18), die zuletzt durch die Delegierte Verordnung (EU) 2021/1254 (ABl. L 277 vom 2.8.2021, S. 6) geändert worden ist, in einer den getätigten Geschäften angemessenen Weise eingerichtet ist und ihre Aufgaben wirksam wahrnimmt,
+4. die Innenrevision nach Artikel 24 der Delegierten Verordnung (EU) 2017/565 in einer den getätigten Geschäften angemessenen Weise eingerichtet ist und ihre Aufgaben wirksam wahrnimmt,
 
 5. das interne Kontrollsystem angemessen, solide und wirksam ist und insbesondere über wirksame Risikomanagement- und Compliance-Funktionen verfügt,
 
@@ -189,11 +192,25 @@ Der Prüfer hat die Angemessenheit und die Transparenz der Vergütungssysteme de
 
 5. die Mitarbeiter schriftlich über die Ausgestaltung der für sie maßgeblichen Vergütungssysteme und Vergütungsparameter in Kenntnis gesetzt werden.
 
-### § 15 — IT-Systeme
+### § 15 — Berücksichtigung der Informations- und Kommunikationstechnologie des Wertpapierinstituts bei der Prüfung
 
-(1) Der Prüfer hat im Rahmen der Beurteilung nach § 12 Absatz 2 Nummer 7 darzustellen, ob die organisatorischen, personellen und technischen Vorkehrungen zur Sicherstellung der Integrität, Vertraulichkeit, Authentizität und Verfügbarkeit der aufsichtlich relevanten Daten nach Artikel 21 Absatz 2 der Delegierten Verordnung (EU) 2017/565 angemessen sind und wirksam umgesetzt werden. Dabei hat er insbesondere auf den IT-Betrieb einzugehen. Im Rahmen der Beurteilung der Notfallplanung nach § 12 Absatz 2 Nummer 6 hat er insbesondere auf die technischen und betrieblichen Verfahren bei einem Notfall einzugehen.
+(1) Der Prüfer hat im Prüfungsbericht zusammenfassend über die Organisation der Informations- und Kommunikationstechnologie des Wertpapierinstituts und diejenigen Systeme der Informations- und Kommunikationstechnologie, die wesentliche Geschäftsprozesse des Instituts unterstützen oder aufsichtsrechtlich relevante Daten verarbeiten, zu berichten. Wesentliche Änderungen an diesen Systemen sowie die der Änderung dienenden Projekte sind im Prüfungsbericht darzustellen. Der Prüfer hat darzustellen und zu beurteilen, ob die organisatorischen, personellen und technischen Vorkehrungen zur Sicherstellung der Integrität, der Vertraulichkeit, der Authentizität und der Verfügbarkeit dieser Systeme angemessen sind und wirksam umgesetzt werden. Werden externe Ressourcen der Informations- und Kommunikationstechnologie eingesetzt, so erstrecken sich die vorgenannten Berichtspflichten auch auf diese Ressourcen.
 
-(2) Werden externe IT-Dienstleister, externe Rechner oder Speicherplätze eingesetzt, so erstrecken sich die vorgenannten Pflichten des Prüfers auch auf diese IT-Ressourcen sowie deren Einbindung in das berichtspflichtige Wertpapierinstitut.
+(2) Der Prüfer hat im Prüfungsbericht zu beurteilen, ob das Wertpapierinstitut die Anforderungen der Artikel 5 bis 14, 16 bis 19, 24, 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit Rechtsakten, die gemäß den Artikeln 15, 16, 20, 28 oder 30 der Verordnung (EU) 2022/2554 erlassen wurden, unter Berücksichtigung des Grundsatzes der Verhältnismäßigkeit gemäß Artikel 4 der Verordnung (EU) 2022/2254, angemessen und wirksam einhält. Dabei ist insbesondere einzugehen auf
+
+1. das auf die Informations- und Kommunikationstechnologie bezogene Risikomanagement gemäß den Artikeln 5 bis 14 und 16 der Verordnung (EU) 2022/2554,
+
+2. die Dokumentation des auf die Informations- und Kommunikationstechnologie bezogenen Risikomanagementrahmens gemäß Artikel 6 Absatz 5 Satz 1 oder Artikel 16 Absatz 2 Satz 1 der Verordnung (EU) 2022/2554,
+
+3. die auf die Informations- und Kommunikationstechnologie bezogene Geschäftsfortführungsleitlinie gemäß Artikel 11 Absatz 1 der Verordnung (EU) 2022/2554,
+
+4. die Behandlung und Klassifizierung von auf die Informations- und Kommunikationstechnologie bezogenen Vorfällen sowie die Meldung darüber gemäß den Artikeln 17 bis 19 der Verordnung (EU) 2022/2554,
+
+5. das Testen der digitalen operationalen Resilienz gemäß den Artikeln 24 und 25 der Verordnung (EU) 2022/2554,
+
+6. das Management des auf die Informations- und Kommunikationstechnologie bezogenen Drittparteienrisikos gemäß den Artikeln 28 bis 30 der Verordnung (EU) 2022/2554 und
+
+7. die Einhaltung der Mitteilungspflicht in Bezug auf Vereinbarungen über den Austausch von Informationen gemäß Artikel 45 Absatz 3 der Verordnung (EU) 2022/2554.
 
 ### § 16 — Sanierungsplanung
 
@@ -215,7 +232,7 @@ Im Rahmen der Prüfung nach § 78 Absatz 1 Satz 5 und 6 des Wertpapierinstitutsg
 
 ### § 17 — Vorgaben für das Handelsbuch
 
-Es ist zu beurteilen, ob das Wertpapierinstitut nach Artikel 21 Absatz 2 der Verordnung (EU) 2019/2033 des Europäischen Parlaments und des Rates vom 27. November 2019 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014 (ABl. L 314 vom 5.12.2019, S. 1; L 20 vom 24.1.2020, S. 26; L 405 vom 2.12.2020, S. 79; L 261 vom 22.7.2021, S. 60), die zuletzt durch die Delegierte Verordnung (EU) 2022/1455 (ABl. L 229 vom 5.9.2022, S. 1) geändert worden ist, im Berichtszeitraum die Vorgaben nach Teil 3 Titel I Kapitel 3 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 176 vom 27.6.2013, S. 1; L 208 vom 2.8.2013, S. 68; L 321 vom 30.11.2013, S. 6; L 193 vom 21.7.2015, S. 166; L 20 vom 25.1.2017, S. 3; L 92 vom 30.3.2023, S. 29), die zuletzt durch die Verordnung (EU) 2022/2036 (ABl. L 275 vom 25.10.2022, S. 1; L 277 vom 27.10.2022, S. 316) geändert worden ist, in der jeweils geltenden Fassung, insbesondere für die Zurechnung von Positionen zum Handelsbuch und für die Führung des Handelsbuchs, erfüllt hat.
+Es ist zu beurteilen, ob das Wertpapierinstitut nach Artikel 21 Absatz 2 der Verordnung (EU) 2019/2033 im Berichtszeitraum die Vorgaben nach Teil 3 Titel I Kapitel 3 der Verordnung (EU) Nr. 575/2013, insbesondere für die Zurechnung von Positionen zum Handelsbuch und für die Führung des Handelsbuchs, erfüllt hat.
 
 ## Unterabschnitt 2: Eigenmittel, Eigenmittelzusammensetzung und Liquiditätslage
 
@@ -234,6 +251,8 @@ Es ist zu beurteilen, ob das Wertpapierinstitut nach Artikel 21 Absatz 2 der Ver
 ### § 19 — Eigenmittel
 
 (1) Darzustellen sind die Höhe und die Zusammensetzung der Eigenmittel des Wertpapierinstituts nach Artikel 9 der Verordnung (EU) 2019/2033 nach dem Stand bei Geschäftsschluss am Abschlussstichtag und unter der Annahme der Feststellung des geprüften Abschlusses. Die bei anderen Kreditinstituten, Wertpapierinstituten, Finanzunternehmen, Erstversicherungsunternehmen und Rückversicherungsunternehmen aufgenommenen oder gehaltenen Eigenmittelbestände sind unter namentlicher Nennung dieser Unternehmen besonders zu kennzeichnen.
+
+(2) Für die Kapitalinstrumente, die das Wertpapierinstitut dem harten Kernkapital, dem zusätzlichen Kernkapital oder dem Ergänzungskapital zurechnet, ist die Erfüllung der jeweiligen Anforderungen der Verordnung (EU) 2019/2033 zu beurteilen. Hinsichtlich der Posten, die in Artikel 26 Absatz 1 Buchstabe c bis f der Verordnung (EU) Nr. 575/2013 genannt sind und nach Artikel 9 Absatz 1 Ziffer i der Verordnung (EU) 2019/2033 dem harten Kernkapital zugerechnet werden, ist insbesondere zu beurteilen, ob diese dem Wertpapierinstitut uneingeschränkt und unmittelbar zur sofortigen Deckung von Risiken und Verlusten zur Verfügung stehen. Zudem ist über Besonderheiten in der Entwicklung der Eigenmittel oder einzelner Eigenmittelbestandteile während des Berichtszeitraums zu berichten. Entnahmen des Inhabers oder des persönlich haftenden Gesellschafters sind darzustellen. Werden Zwischengewinne nach Artikel 26 Absatz 2 der Verordnung (EU) Nr. 575/2013 in Verbindung mit Artikel 9 Absatz 1 Ziffer i der Verordnung (EU) 2019/2033 unterjährig zugerechnet, so ist darüber zu berichten.
 
 (3) Instrumente des Kernkapitals ohne eigene Emissionen in inländischen Aktien, die erstmals oder weiterhin den Eigenmitteln zugerechnet werden, sind nach den einzelnen Tranchen mit ihren wesentlichen Merkmalen darzustellen; Besonderheiten sind hervorzuheben.
 
@@ -317,15 +336,37 @@ Die Organisation des Anzeige- und Meldewesens ist zu beurteilen. Die Vorkehrunge
 
 2. die Anzahl der Kunden, die unmittelbar über das Institut Geschäfte im Zusammenhang mit Kryptowerten vornehmen, sowie das kumulierte Gesamtvolumen dieser Geschäfte in Euro,
 
-3. die Anzahl der Kunden, die juristische Personen sind, insbesondere a)die Anzahl der Kunden, auf welche die vereinfachten Sorgfaltspflichten nach § 14 des Geldwäschegesetzes angewendet werden,b)die Anzahl der Kunden, auf welche die verstärkten Sorgfaltspflichten nach § 15 des Geldwäschegesetzes oder § 35 des Wertpapierinstitutsgesetzes angewendet werden, sowiec)die Anzahl der Kunden, die in Drittstaaten ansässig sind, und davon die Anzahl der Kunden, die in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675 der Kommission vom 14. Juli 2016 zur Ergänzung der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates durch Ermittlung von Drittländern mit hohem Risiko, die strategische Mängel aufweisen (ABl. L 254 vom 20.9.2016, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2023/1219 (ABl. L 160 vom 26.6.2023, S. 1) geändert worden ist, in der jeweils geltenden Fassung, ansässig sind, die Anzahl der Kunden, auf welche die vereinfachten Sorgfaltspflichten nach § 14 des Geldwäschegesetzes angewendet werden, die Anzahl der Kunden, auf welche die verstärkten Sorgfaltspflichten nach § 15 des Geldwäschegesetzes oder § 35 des Wertpapierinstitutsgesetzes angewendet werden, sowie die Anzahl der Kunden, die in Drittstaaten ansässig sind, und davon die Anzahl der Kunden, die in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675 der Kommission vom 14. Juli 2016 zur Ergänzung der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates durch Ermittlung von Drittländern mit hohem Risiko, die strategische Mängel aufweisen (ABl. L 254 vom 20.9.2016, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2023/1219 (ABl. L 160 vom 26.6.2023, S. 1) geändert worden ist, in der jeweils geltenden Fassung, ansässig sind,
+3. die Anzahl der Kunden, die juristische Personen sind, insbesondere
 
-4. die Anzahl der Kunden, die natürliche Personen sind, insbesondere a)die Anzahl der Kunden, auf welche die vereinfachten Sorgfaltspflichten nach § 14 des Geldwäschegesetzes angewendet werden,b)die Anzahl der Kunden, auf welche die verstärkten Sorgfaltspflichten nach § 15 des Geldwäschegesetzes oder § 35 des Wertpapierinstitutsgesetzes angewendet werden, sowiec)die Anzahl der Kunden, die in Drittstaaten ansässig sind, und davon die Anzahl der Kunden in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675, die Anzahl der Kunden, auf welche die vereinfachten Sorgfaltspflichten nach § 14 des Geldwäschegesetzes angewendet werden, die Anzahl der Kunden, auf welche die verstärkten Sorgfaltspflichten nach § 15 des Geldwäschegesetzes oder § 35 des Wertpapierinstitutsgesetzes angewendet werden, sowie die Anzahl der Kunden, die in Drittstaaten ansässig sind, und davon die Anzahl der Kunden in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675,
+a) die Anzahl der Kunden, auf welche die vereinfachten Sorgfaltspflichten nach § 14 des Geldwäschegesetzes angewendet werden,
+
+b) die Anzahl der Kunden, auf welche die verstärkten Sorgfaltspflichten nach § 15 des Geldwäschegesetzes oder § 35 des Wertpapierinstitutsgesetzes angewendet werden, sowie
+
+c) die Anzahl der Kunden, die in Drittstaaten ansässig sind, und davon die Anzahl der Kunden, die in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675 der Kommission vom 14. Juli 2016 zur Ergänzung der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates durch Ermittlung von Drittländern mit hohem Risiko, die strategische Mängel aufweisen (ABl. L 254 vom 20.9.2016, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2023/1219 (ABl. L 160 vom 26.6.2023, S. 1) geändert worden ist, in der jeweils geltenden Fassung, ansässig sind,
+
+4. die Anzahl der Kunden, die natürliche Personen sind, insbesondere
+
+a) die Anzahl der Kunden, auf welche die vereinfachten Sorgfaltspflichten nach § 14 des Geldwäschegesetzes angewendet werden,
+
+b) die Anzahl der Kunden, auf welche die verstärkten Sorgfaltspflichten nach § 15 des Geldwäschegesetzes oder § 35 des Wertpapierinstitutsgesetzes angewendet werden, sowie
+
+c) die Anzahl der Kunden, die in Drittstaaten ansässig sind, und davon die Anzahl der Kunden in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675,
 
 5. die Anzahl der Geschäftsbeziehungen mit politisch exponierten Personen,
 
-6. zu den Korrespondenzbeziehungen des Wertpapierinstituts im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes: a)die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ansässig sind, sowieb)die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Drittstaat ansässig sind, und davon die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Hochrisikostaat nach der Delegierten Verordnung (EU) 2016/1675 ansässig sind, die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ansässig sind, sowie die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Drittstaat ansässig sind, und davon die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Hochrisikostaat nach der Delegierten Verordnung (EU) 2016/1675 ansässig sind,
+6. zu den Korrespondenzbeziehungen des Wertpapierinstituts im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes:
 
-7. zu den Zweigstellen, den Zweigniederlassungen und den sonstigen nachgeordneten Unternehmen des Wertpapierinstituts, sofern diese selbst Verpflichtete des Geldwäschegesetzes sind: a)deren Anzahl im Inland,b)deren Anzahl in den anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum,c)deren Anzahl in Drittstaaten und von diesen Zweigstellen, Zweigniederlassungen und sonstigen nachgeordneten Unternehmen die Anzahl der Zweigstellen, Zweigniederlassungen und sonstigen nachgeordneten Unternehmen, die in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675 ansässig sind, sowie deren Anzahl im Inland, deren Anzahl in den anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, deren Anzahl in Drittstaaten und von diesen Zweigstellen, Zweigniederlassungen und sonstigen nachgeordneten Unternehmen die Anzahl der Zweigstellen, Zweigniederlassungen und sonstigen nachgeordneten Unternehmen, die in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675 ansässig sind, sowie
+a) die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ansässig sind, sowie
+
+b) die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Drittstaat ansässig sind, und davon die Anzahl der Korrespondenzbeziehungen mit Respondenten im Sinne von § 1 Absatz 21 Nummer 2 des Geldwäschegesetzes, die in einem Hochrisikostaat nach der Delegierten Verordnung (EU) 2016/1675 ansässig sind,
+
+7. zu den Zweigstellen, den Zweigniederlassungen und den sonstigen nachgeordneten Unternehmen des Wertpapierinstituts, sofern diese selbst Verpflichtete des Geldwäschegesetzes sind:
+
+a) deren Anzahl im Inland,
+
+b) deren Anzahl in den anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum,
+
+c) deren Anzahl in Drittstaaten und von diesen Zweigstellen, Zweigniederlassungen und sonstigen nachgeordneten Unternehmen die Anzahl der Zweigstellen, Zweigniederlassungen und sonstigen nachgeordneten Unternehmen, die in Hochrisikostaaten nach der Delegierten Verordnung (EU) 2016/1675 ansässig sind, sowie
 
 8. die Anzahl der vertraglich gebundenen Vermittler, die für das Wertpapierinstitut im Inland tätig sind, und die Anzahl der vertraglich gebundenen Vermittler, die für das Wertpapierinstitut im Ausland tätig sind.
 
@@ -362,6 +403,18 @@ Vergibt das Wertpapierinstitut Darlehen im Sinne von § 2 Absatz 3 Nummer 2 des 
 3. der Delegierten Verordnung (EU) 2016/2251 der Kommission vom 4. Oktober 2016 zur Ergänzung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister durch technische Regulierungsstandards zu Risikominderungstechniken für nicht durch eine zentrale Gegenpartei geclearte OTC-Derivatekontrakte (ABl. L 340 vom 15.12.2016, S. 9; L 40 vom 17.2.2017, S. 79), die zuletzt durch die Delegierte Verordnung (EU) 2023/314 (ABl. L 43 vom 13.2.2023, S. 2) geändert worden ist, in der jeweils geltenden Fassung, sowie
 
 4. in Artikel 11 Absatz 15 Buchstabe a Doppelbuchstabe aa der Verordnung (EU) Nr. 648/2012 benannten technischen Regulierungsstandards.
+
+Dazu hat der Prüfer insbesondere Folgendes zu beurteilen:
+
+1. die Prozesse zur rechtzeitigen Bestätigung der Bedingungen abgeschlossener Geschäfte,
+
+2. die Prozesse zur Abstimmung von Portfolien,
+
+3. den Umfang, in dem das Wertpapierinstitut von der Möglichkeit der Komprimierung von Portfolien nach Artikel 14 der Delegierten Verordnung (EU) Nr. 149/2013 Gebrauch gemacht hat,
+
+4. die Prozesse zur Identifizierung streitbefangener Geschäfte und zur Beilegung solcher Streitigkeiten, einschließlich der Meldung streitbefangener Geschäfte nach Artikel 15 Absatz 2 der Delegierten Verordnung (EU) Nr. 149/2013 sowie
+
+5. die Besicherung nicht zentral geclearter Kontrakte sowie den Umfang der Befreiung von der Besicherungspflicht nach Artikel 11 Absatz 5, 6, 8 und 10 der Verordnung (EU) Nr. 648/2012.
 
 (4) Soweit nach Artikel 11 Absatz 5 der Verordnung (EU) Nr. 648/2012 gruppeninterne Transaktionen von der Besicherungspflicht nach Artikel 11 Absatz 3 der Verordnung (EU) Nr. 648/2012 ausgenommen sind, ist zu beurteilen, ob die Voraussetzungen für die Ausnahme von dieser Besicherungspflicht vorliegen. Wurden gruppeninterne Transaktionen von der Besicherungspflicht unter den Voraussetzungen des Artikels 11 Absatz 6, 8 oder 10 der Verordnung (EU) Nr. 648/2012 befreit, so ist zu beurteilen, ob die organisatorischen Maßnahmen des Wertpapierinstituts gewährleisten können, dass die Voraussetzungen für diese Befreiung eingehalten werden, einschließlich der Veröffentlichungspflicht nach Artikel 11 Absatz 11 der Verordnung (EU) Nr. 648/2012, auch in Verbindung mit Artikel 20 der Delegierten Verordnung (EU) Nr. 149/2013.
 
@@ -447,16 +500,231 @@ Vorbehaltlich des § 37 ist im Bericht über die Prüfung auf die Wertpapierinst
 
 Die auf das jeweilige Wertpapierinstitut anwendbaren Formblätter in den Anlagen 1 bis 4 sind vollständig auszufüllen und dem Prüfungsbericht beizufügen. Die Formblätter in der Anlage 1 sind um die entsprechenden Vorjahresdaten zu ergänzen.
 
-### § 41 — Inkrafttreten
+### § 41 — Übergangsregelung aus Anlass der Verordnung (EU) 2022/2554
 
-Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
+Die Bestimmungen betreffend die Beurteilung, ob die Wertpapierinstitute die Anforderungen der Verordnung (EU) 2022/2554 eingehalten haben, sind erstmals anzuwenden auf Rechnungslegungsunterlagen für ein nach dem 31. Dezember 2024 beginnendes Geschäftsjahr. Auf Rechnungslegungsunterlagen für ein vor dem 1. Januar 2025 beginnendes Geschäftsjahr findet die Wertpapierinstituts-Prüfungsberichtsverordnung in der Fassung vom 7. Dezember 2023 (BGBl. 2023 I Nr. 350) weiterhin Anwendung.
 
 ### Anlage 1 — (zu § 40)
 
+(Fundstelle: BGBl. 2023 I Nr. 350, S. 17 - 19)
+
+SON01W
+
+Datenübersicht für Kleine und Mittlere Wertpapierinstitute
+
+Geldbeträge sind nach kaufmännischer Rundung in Tausend Euro (TEUR) anzugeben. Prozentangaben sind mit einer Nachkommastelle anzugeben. Vor der Bezeichnung „Stk.“ ist die Anzahl der betroffenen Verbindlichkeiten anzugeben.
+
+| Position |  | Berichtsjahr (1) | Vorjahr (2) |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| (1) Daten zu den organisatorischen Grundlagen |  |  |  |  |  |  |
+| 1. | Anwendung der Vorschriften über das Handelsbuch: ja (= 0) / nein (= 1) | 300 |  |  |  |  |
+| 2. | Wertpapierinstitut ist ein kapitalmarktorientiertes Unternehmen: ja (= 0) / nein (= 1) | 428 |  |  |  |  |
+| 3. | Personalbestand gemäß § 267 Absatz 5 HGB | 001 |  |  |  |  |
+| (2) Daten zur Vermögenslage |  |  |  |  |  |  |
+| 1. | Eigenmittel nach Artikel 9 IFR nach dem Stand bei Geschäftsschluss am Abschlussstichtag |  |  |  |  |  |
+|  | a) | Kernkapital | 006 |  |  |  |
+|  |  | aa) | hartes Kernkapital | 426 |  |  |
+|  |  | bb) | zusätzliches Kernkapital | 427 |  |  |
+|  | b) | Ergänzungskapital | 007 |  |  |  |
+| 2. | Bestand Reserven nach § 340f HGB |  |  |  |  |  |
+|  | a) | nicht als Eigenmittel berücksichtigte stille Reserven nach § 340f HGB | 002 |  |  |  |
+|  | b) | aufgrund unterlassener Einzelwertberichtigungen gebundene Reserven nach § 340f HGB | 400 |  |  |  |
+| 3. | Kursreserven bei Schuldverschreibungen und anderen festverzinslichen Wertpapieren |  |  |  |  |  |
+|  | a) | Bruttobetrag der Kursreserven | 301 |  |  |  |
+|  | b) | Nettobetrag der Kursreserven | 302 |  |  |  |
+| 4. | Kursreserven bei Aktien und anderen nicht festverzinslichen Wertpapieren sowie Beteiligungen und Anteilen an verbundenen Unternehmen |  |  |  |  |  |
+|  | a) | Bruttobetrag der Kursreserven | 303 |  |  |  |
+|  | b) | Nettobetrag der Kursreserven | 304 |  |  |  |
+| 5. | Vermiedene Abschreibungen auf Schuldverschreibungen und andere festverzinsliche Wertpapiere durch Übernahme in das Anlagevermögen | 305 |  |  |  |  |
+| 6. | Vermiedene Abschreibungen auf Aktien und andere nicht festverzinsliche Wertpapiere durch Übernahme in das Anlagevermögen | 306 |  |  |  |  |
+| 7. | Beteiligungen an einem Unternehmen der Finanzbranche gemäß Artikel 4 Absatz 1 Nummer 17 IFR | 402 |  |  |  |  |
+| 8. | Gewährte Darlehen und andere Kredite gemäß § 2 Absatz 3 Nummer 2 WpIG | 901 |  |  |  |  |
+| (3) Daten zur Liquidität und zur Refinanzierung |  |  |  |  |  |  |
+| 1. | Verbindlichkeiten gegenüber Kreditinstituten, die 10 Prozent der „Verbindlichkeiten gegenüber Kreditinstituten“ überschreiten | 022 250 | Stk. | Stk. |  |  |
+| 2. | Verbindlichkeiten gegenüber Kunden, die 10 Prozent der „Verbindlichkeiten gegenüber Kunden“ überschreiten | 023 251 | Stk. | Stk. |  |  |
+| 3. | Dem Wertpapierinstitut zugesagte Refinanzierungsmöglichkeiten ohne diejenigen bei der Deutschen Bundesbank |  |  |  |  |  |
+|  | a) | Zusagen | 024 |  |  |  |
+|  | b) | Inanspruchnahme | 025 |  |  |  |
+| (4) Daten zur Ertragslage |  |  |  |  |  |  |
+| 1. | Zinsergebnis |  |  |  |  |  |
+|  | a) | Zinserträge | 029 |  |  |  |
+|  | b) | Zinsaufwendungen | 030 |  |  |  |
+|  | c) | darunter: für stille Einlagen, für Genussrechte und für nachrangige Verbindlichkeiten | 031 |  |  |  |
+|  | d) | Zinsergebnis | 032 |  |  |  |
+| 2. | Provisionsergebnis |  |  |  |  |  |
+|  | a) | Provisionserträge | 313 |  |  |  |
+|  | b) | Provisionsaufwendungen | 314 |  |  |  |
+|  | c) | Provisionsergebnis | 033 |  |  |  |
+| 3. | Aufwendungen und Erträge des Handelsbestandes |  |  |  |  |  |
+|  | a) | Aufwendungen aus Geschäften mit Wertpapieren des Handelsbestandes | 315 |  |  |  |
+|  | b) | Erträge aus Geschäften mit Wertpapieren des Handelsbestandes | 316 |  |  |  |
+|  | c) | Aufwendungen aus Geschäften mit Devisen und Edelmetallen | 317 |  |  |  |
+|  | d) | Erträge aus Geschäften mit Devisen und Edelmetallen | 318 |  |  |  |
+|  | e) | Aufwendungen aus Geschäften mit Derivaten | 319 |  |  |  |
+|  | f) | Erträge aus Geschäften mit Derivaten | 320 |  |  |  |
+| 4. | Ergebnis aus dem sonstigen nicht zinsabhängigen Geschäft | 037 |  |  |  |  |
+| 5. | Allgemeiner Verwaltungsaufwand |  |  |  |  |  |
+|  | a) | Personalaufwand | 038 |  |  |  |
+|  | b) | andere Verwaltungsaufwendungen | 039 |  |  |  |
+| 6. | Sonstige und außerordentliche Erträge und Aufwendungen | 902 |  |  |  |  |
+| 7. | Steuern vom Einkommen und vom Ertrag | 048 |  |  |  |  |
+| 8. | Erträge aus Verlustübernahmen und baren bilanzunwirksamen Ansprüchen | 049 |  |  |  |  |
+| 9. | Aufwendungen aus der Bildung von Vorsorgereserven nach § 340f und § 340g HGB | 050 |  |  |  |  |
+| 10. | Erträge aus der Auflösung von Vorsorgereserven nach § 340f und § 340g HGB | 051 |  |  |  |  |
+| 11. | Aufgrund einer Gewinngemeinschaft, eines Gewinnabführungs- oder eines Teilgewinnabführungsvertrages abgeführte Gewinne | 052 |  |  |  |  |
+| 12. | Gewinnvortrag aus dem Vorjahr | 053 |  |  |  |  |
+| 13. | Verlustvortrag aus dem Vorjahr | 054 |  |  |  |  |
+| 14. | Entnahmen aus Kapital- und Gewinnrücklagen | 055 |  |  |  |  |
+| 15. | Einstellungen in Kapital- und Gewinnrücklagen | 056 |  |  |  |  |
+| 16. | Entnahmen aus Genussrechtskapital | 057 |  |  |  |  |
+| 17. | Wiederauffüllung des Genussrechtskapitals | 058 |  |  |  |  |
+| (5) Ergänzende Angaben |  |  |  |  |  |  |
+| 1. | Abweichungen im Sinne von § 284 Absatz 2 Nummer 2 HGB |  |  |  |  |  |
+|  | a) | von Bilanzierungsmethoden ja (= 0) / nein (= 1) | 095 |  |  |  |
+|  | b) | von Bewertungsmethoden ja (= 0) / nein (= 1) | 096 |  |  |  |
+| 2. | Betrag der nicht mit dem Niederstwert bewerteten börsenfähigen Wertpapiere bei den folgenden Posten (§ 35 Absatz 1 Nummer 2 RechKredV) |  |  |  |  |  |
+|  | a) | Schuldverschreibungen und andere festverzinsliche Wertpapiere (Aktivposten Nr. 5) | 107 |  |  |  |
+|  | b) | Aktien und andere nicht festverzinsliche Wertpapiere (Aktivposten Nr. 6) | 108 |  |  |  |
+| 3. | Nachrangige Vermögensgegenstände |  |  |  |  |  |
+|  | a) | nachrangige Forderungen an Kreditinstitute | 112 |  |  |  |
+|  | b) | nachrangige Forderungen an Kunden | 113 |  |  |  |
+|  | c) | sonstige nachrangige Vermögensgegenstände | 114 |  |  |  |
+| 4. | Bruttogesamteinkünfte aus Wertpapierdienstleistungen und Anlagetätigkeiten nach Artikel 12 Absatz 1 Buchstabe i der Verordnung (EU) 2019/2033 | 900 |  |  |  |  |
+
+Verordnung (EU) 2019/2033.
+
+Hier sind negative Ergebnisbeiträge aus den Sicherungsgeschäften mit den Kursreserven der gesicherten Aktiva zu verrechnen.
+
+Einschließlich laufender Erträge aus Beteiligungen und Erträgen aus Ergebnisabführungsverträgen.
+
+Einschließlich der Gewinne und Verluste aus Devisentermingeschäften unabhängig davon, ob es sich um zins- oder kursbedingte Aufwendungen oder Erträge handelt.
+
+Hier sind die Ergebnisse aus Warenverkehr und Nebenbetrieben sowie alle anderen ordentlichen Ergebnisse aus dem nichtzinsabhängigen Geschäft einzuordnen.
+
+Einschließlich Aufwendungen für vertraglich vereinbarte feste Tätigkeitsvergütungen an die persönlich haftenden Gesellschafter. Aufwendungen für von fremden Arbeitgebern angemietete Arbeitskräfte sind dem anderen Verwaltungsaufwand zuzurechnen.
+
+Hierunter fallen unter anderem Abschreibungen und Wertberichtigungen auf Sachanlagen und immaterielle Anlagewerte, ausgenommen außerordentliche Abschreibungen. Zu erfassen sind hier alle Steuern außer Steuern vom Einkommen und Ertrag.
+
+Hier sind alle Aufwendungen und Erträge anzugeben, die nicht dem ordentlichen Geschäft zuzuordnen sind und daher nicht in das Betriebsergebnis eingehen, nicht jedoch Aufwendungen aus Gewinnabführungen und Erträge aus Verlustübernahmen und aus baren bilanzunwirksamen Ansprüchen.
+
 ### Anlage 2 — (zu § 40)
+
+(Fundstelle: BGBl. 2023 I Nr. 350, S. 20)
+
+SON02W
+
+Datenübersicht für Kleine und Mittlere Wertpapierinstitute, die Bereiche auf ein anderes Unternehmen ausgelagert haben
+
+Wertpapierinstitut:
+
+| Laufende Nummer | Auslagerungsunter- nehmen inklusive Adresse | KN-Ident- Nummer | Ausgelagerte Aktivitäten und Prozesse | Status (geplant zum/ durchgeführt am/ beendet am) | Datum der Auslagerung | Bemerkungen insbesondere zu Weiterverlagerungen |
+| --- | --- | --- | --- | --- | --- | --- |
 
 ### Anlage 3 — (zu §§ 27, 40)
 
+(Fundstelle: BGBl. 2023 I Nr. 350, S. 21 - 23)
+
+Erfassungsbogen nach § 27 WpIPrüfbV
+
+| Wertpapierinstitut: |  |
+| --- | --- |
+| Berichtszeitraum: |  |
+| Prüfungsstichtag: |  |
+| Prüfungsleiter vor Ort: |  |
+
+Erster Teil:
+
+Angaben zu folgenden Risikofaktoren anhand der aktuellen und vollständigen Risikoanalyse des Wertpapierinstituts (§ 27 Absatz 7)
+
+| 1. | Auflistung sämtlicher angebotener Hochrisikoprodukte (laut Risikoanalyse): |  |  |
+| --- | --- | --- | --- |
+| 2. | Anzahl der Kunden, die unmittelbar über das Institut Geschäfte im Zusammenhang mit Kryptowerten vornehmen: | ________ |  |
+|  | a) | Kumuliertes Gesamtvolumen (berechnet mit tagesaktuellen Kursen zum Prüfungsstichtag) in EUR aller für Kunden unmittelbar über das Institut vorgenommenen Geschäfte im Zusammenhang mit Kryptowerten | ________ € |
+|  | b) | – Nicht belegt – |  |
+| 3. | Anzahl der Kunden (juristische Personen): |  |  |
+|  | a) | Anteil der Geschäftsbeziehungen zu juristischen Personen, auf welche die vereinfachten Sorgfaltspflichten nach § 14 GwG angewendet werden | ____,____% |
+|  | b) | Anteil der Geschäftsbeziehungen zu juristischen Personen, auf welche die verstärkten Sorgfaltspflichten nach § 15 GwG oder § 35 WpIG angewendet werden | ____,____% |
+|  | c) | Anzahl der Kunden, die in Drittstaaten ansässig sind: | ________ |
+|  |  | davon in Hochrisikostaaten nach der jeweils aktuellen Fassung der Delegierten Verordnung (EU) 2016/1675 | ________ |
+| 4. | Anzahl der Kunden (natürliche Personen): |  |  |
+|  | a) | Anteil der Geschäftsbeziehungen zu natürlichen Personen, auf welche die vereinfachten Sorgfaltspflichten nach § 14 GwG angewendet werden | ____,____% |
+|  | b) | davon Anteil der Geschäftsbeziehungen zu natürlichen Personen, auf welche die verstärkten Sorgfaltspflichten nach § 15 GwG oder § 35 WpIG angewendet werden | ____,____% |
+|  | c) | Anzahl der Kunden, die in Drittstaaten ansässig sind: | ________ |
+|  |  | davon in Hochrisikostaaten nach der jeweils aktuellen Fassung der Delegierten Verordnung (EU) 2016/1675 | ________ |
+| 5. | Anzahl der politisch exponierten Personen nach § 1 Absatz 12 GwG einschließlich Familienmitglieder und bekanntermaßen nahestehende Personen nach § 1 Absatz 13 und 14 GwG: | ________ |  |
+| 6. | Anzahl der Korrespondenzbeziehungen nach § 1 Absatz 21 GwG mit Unternehmen mit Sitz in: |  |  |
+|  | a) | EU/EWR-Staaten | ________ |
+|  | b) | Drittstaaten | ________ |
+|  |  | davon in Hochrisikostaaten der jeweils aktuellen Fassung der Delegierten Verordnung (EU) 2016/1675 | ________ |
+| 7. | Anzahl der Zweigstellen/Zweigniederlassungen/nachgeordneten Unternehmen, sofern diese selbst Verpflichtete des Geldwäschegesetzes sind: |  |  |
+|  | a) | im Inland | ____/____ |
+|  | b) | im EU-/EWR-Ausland | ___/__/___ |
+|  | c) | in Drittstaaten | ___/__/___ |
+|  |  | davon in Hochrisikostaaten der jeweils aktuellen Fassung der Delegierten Verordnung (EU) 2016/1675 | ___/__/___ |
+| 8. | Anzahl der für das Wertpapierinstitut tätigen gebundenen Vermittler: |  |  |
+|  | a) | im Inland | ________ |
+|  | b) | im Ausland | ________ |
+
+Zweiter Teil:
+
+Klassifizierung von Prüfungsfeststellungen F-0 bis F-5 (§ 6 Absatz 1, § 27 Absatz 8)
+
+| Num- mer | Vorschrift | Prüfungspflichten | Fest- stellung | Fund- stelle |
+| --- | --- | --- | --- | --- |
+| A. Geldwäsche/Terrorismusfinanzierung |  |  |  |  |
+| I. Interne Sicherungsmaßnahmen |  |  |  |  |
+| 1. | § 5 Absatz 1 und 2 GwG | Erstellung, Dokumentation, Überprüfung, ggf. Aktualisierung einer Risikoanalyse in Bezug auf Geldwäsche und Terrorismusfinanzierung |  |  |
+| 2. | § 6 Absatz 2 Nummer 1 und 4, Absatz 5 GwG | Durchführung von internen Sicherungsmaßnahmen in Bezug auf Geldwäsche und Terrorismusfinanzierung |  |  |
+| 3. | § 6 Absatz 2 Nummer 2 i. V. m. § 7 GwG | Erfüllung von Pflichten in Bezug auf die Aufgabenerfüllung des Geldwäschebeauftragten (beispielsweise Bestellung, Mitteilung, Ausstattung, Kontrollen) |  |  |
+| 4. | § 6 Absatz 2 Nummer 5 GwG | Durchführung von Zuverlässigkeitsprüfungen |  |  |
+| 5. | § 6 Absatz 2 Nummer 6 GwG | Durchführung von Schulungen und Unterrichtung von Mitarbeiter/-innen |  |  |
+| 6. | § 6 Absatz 2 Nummer 7 GwG | Durchführung von Prüfungen durch die Innenrevision in Bezug auf Maßnahmen zur Verhinderung von Geldwäsche und Terrorismusfinanzierung |  |  |
+| 7. | – | nicht belegt |  |  |
+| 8. | § 6 Absatz 7 GwG | Vertragliche Auslagerung von internen Sicherungsmaßnahmen |  |  |
+| II. Sorgfaltspflichten in Bezug auf Kunden |  |  |  |  |
+| 9. | § 10 Absatz 2, § 14 Absatz 1, § 15 Absatz 2 GwG | Durchführung von Risikobewertungen von Geschäftsbeziehungen und Transaktionen |  |  |
+| 10. | § 10 Absatz 1 Nummer 1 i. V. m. §§ 11 bis 13 GwG, § 34 WpIG, § 10 Absatz 9 GwG | Identifizierung des Vertragspartners und der für diesen auftretenden Personen (einschl. Nichtdurchführungs-/Beendigungsverpflichtung) |  |  |
+| 11. | § 10 Absatz 1 Nummer 2 i. V. m. § 11 Absatz 1 und 5, § 10 Absatz 9, § 23a Absatz 1 GwG | Abklärung und ggf. Identifizierung der wirtschaftlich Berechtigten (einschl. Nichtdurchführungs-/Beendigungsverpflichtung) |  |  |
+| 12. | § 10 Absatz 1 Nummer 3, § 10 Absatz 9 GwG | Einholung von Informationen zum Zweck/zur Art der Geschäftsbeziehung (einschl. Nichtdurchführungs-/Beendigungsverpflichtung) |  |  |
+| 13. | § 10 Absatz 1 Nummer 4, § 10 Absatz 9 GwG | Abklärung der Politisch exponierte Person-Eigenschaft (einschl. Nichtdurchführungs-/Beendigungsverpflichtung) |  |  |
+| 14. | § 10 Absatz 1 Nummer 5 Satzteil 1 GwG | Laufende Überwachung der Geschäftsbeziehungen |  |  |
+| 15. | § 10 Absatz 1 Nummer 5 Satzteil 2 GwG | Durchführung von Aktualisierungen |  |  |
+| 16. | § 14 Absatz 1 bis 3 GwG i. V. m. § 10 Absatz 9 GwG | Durchführung von vereinfachten Sorgfaltspflichten (Dokumentation, Angemessenheit der Maßnahmen) |  |  |
+| 17. | § 15 Absatz 1 bis 7 und 9 i. V. m. § 10 Absatz 9 GwG, § 35 WpIG | Durchführung von verstärkten Sorgfaltspflichten (Dokumentation, Angemessenheit der Maßnahmen) |  |  |
+| 18. | § 17 Absatz 1 bis 7 GwG | Ausführung von Sorgfaltspflichten durch Dritte und vertragliche Auslagerung |  |  |
+| 19. | – | nicht belegt |  |  |
+| III. Sonstige Pflichten |  |  |  |  |
+| 20. | § 6 Absatz 6 GwG | Organisation und Erfüllung der Auskunftsverpflichtung |  |  |
+| 21. | § 8 GwG | Durchführung von Aufzeichnungen und Aufbewahrung |  |  |
+| 22. | § 9 i. V. m. § 5 Absatz 3 GwG | Durchführung von gruppenweiten Pflichten |  |  |
+| 23. | § 43 i. V. m. § 47 Absatz 1 bis 4 GwG | Durchführung des Verdachtsmeldeverfahrens (einschließlich Beachtung des Verbots der Informationsweitergabe) |  |  |
+| 24. | § 6 Absatz 8 und 9, § 7 Absatz 3, § 9 Absatz 3 Satz 3, § 15 Absatz 5a und 8, § 28 Absatz 1 Satz 2 Nummer 5, § 39 Absatz 3, § 40 Absatz 1 Satz 2 Nummer 3 GwG | Befolgung von Anordnungen |  |  |
+| 25. | § 37 WpIG | Einhaltung von Geschäftsverboten |  |  |
+| B. Strafbare Handlungen im Sinne von § 33 WpIG |  |  |  |  |
+| 26. | § 33 Absatz 1 WpIG | Erstellung, Dokumentation, Überprüfung, ggf. Aktualisierung einer Risikoanalyse in Bezug auf strafbare Handlungen |  |  |
+| 27. | § 33 Absatz 1 WpIG | Durchführung von internen Sicherungsmaßnahmen in Bezug auf strafbare Handlungen |  |  |
+| 28. | § 33 Absatz 1 WpIG | Durchführung von Prüfungen durch die Innenrevision in Bezug auf Maßnahmen zur Verhinderung von strafbaren Handlungen |  |  |
+| 29. | – | – Nicht belegt – |  |  |
+| 30. | § 33 Absatz 2 WpIG i. V. m. § 8 GwG | Durchführung der Untersuchungspflicht |  |  |
+| 31. | § 33 Absatz 3 WpIG | Vertragliche Auslagerung von internen Sicherungsmaßnahmen |  |  |
+| 32. | § 33 Absatz 4 WpIG | Befolgung von Anordnungen |  |  |
+| 33. | § 33 Absatz 5 WpIG i. V. m. § 7 GwG | Wahrnehmung der Aufgaben der zentralen Stelle (ggf. zulässiges Absehen) |  |  |
+
 ### Anlage 4 — (zu §§ 6, 40)
+
+(Fundstelle: BGBl. 2023 I Nr. 350, S. 24)
+
+Erfassungsbogen nach § 6 WpIPrüfbV (übrige festgestellte Mängel)
+
+| Wertpapierfirma: |  |
+| --- | --- |
+| Berichtszeitraum: |  |
+| Prüfungsstichtag: |  |
+| Prüfungsleiter vor Ort: |  |
+
+Liste der Prüfungsfeststellungen F-1 bis F-4 (Mängel)
+
+| Nr. | Vorschrift | Sachverhalt | Klassifizierung nach § 6 Absatz 1 und 2 | Fundstelle | Jahr der Feststellung | Aktueller Stand der Mängelbeseitigung |
+| --- | --- | --- | --- | --- | --- | --- |
 
 (Für jede Prüfungsfeststellung ist eine gesonderte Tabellenzeile zu verwenden. Die Zeilenanzahl ist dementsprechend zu verringern oder zu erhöhen.)

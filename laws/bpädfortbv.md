@@ -38,6 +38,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 3. eine mit Erfolg abgelegte Abschlussprüfung in einem anerkannten Ausbildungsberuf und eine anschließende mindestens fünfjährige Berufspraxis und
 
+eine erfolgreich abgelegte Prüfung nach § 4 der Ausbilder-Eignungsverordnung oder eine vergleichbare berufs- und arbeitspädagogische Qualifikation nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss inhaltlich wesentliche Bezüge zu den in § 1 Absatz 2 genannten Aufgaben sowie zu fachlichen Tätigkeiten der Fortbildungsabschlüsse des Absatzes 1 haben.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen ist zur Prüfung auch zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben zu haben, die die Zulassung zur Prüfung rechtfertigen.
@@ -60,6 +62,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 3. Managementprozesse.
 
+Die Prüfung wird schriftlich durchgeführt.
+
 (3) Im Prüfungsteil „Berufspädagogisches Handeln in Bereichen der beruflichen Bildung“ wird in folgenden Handlungsbereichen geprüft:
 
 1. Berufsausbildung,
@@ -67,6 +71,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 2. Weiterbildung,
 
 3. Personalentwicklung und -beratung.
+
+Die Prüfung wird schriftlich und mündlich durchgeführt.
 
 (4) Im Prüfungsteil „Spezielle berufspädagogische Funktionen“ werden die in § 9 genannten Qualifikationen geprüft. Die Prüfung wird als Projektarbeit, Präsentation und Fachgespräch durchgeführt. Dieser Prüfungsteil kann erst begonnen werden, wenn in den Prüfungsteilen nach Absatz 1 Nummer 1 und 2 mindestens ausreichende Leistungen erbracht wurden; es soll jedoch nicht später als ein Jahr nach deren erfolgreichen Abschluss begonnen werden.
 
@@ -206,6 +212,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 5. prüfende, zertifizierende Funktionen wie Prüfertätigkeiten.
 
+Andere spezialisierte berufs- und betriebspädagogische Funktionen können zugelassen werden, soweit sie nach Breite und Tiefe den vorgenannten gleichwertig sind sowie im Rahmen der unter § 1 Absatz 2 Satz 2 genannten Aufgaben liegen.
+
 ### § 10 — Befreiung von einzelnen Prüfungsbestandteilen
 
 (1) Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder nach § 42c Absatz 2 der Handwerksordnung von der Ablegung einzelner Prüfungsbestandteile befreit, bleiben diese Prüfungsbestandteile für die Anwendung der §§ 11 und 12 außer Betracht. Für die übrigen Prüfungsbestandteile erhöhen sich die Anteile nach § 11 Absatz 2 Satz 2, Absatz 3 Satz 2, Absatz 4 Satz 2 oder Satz 3 oder § 12 Absatz 4 Satz 2 entsprechend ihrem Verhältnis zueinander. Allein diese Prüfungsbestandteile sind den Entscheidungen des Prüfungsausschusses zugrunde zu legen.
@@ -226,7 +234,13 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 1. die Projektarbeit nach § 6 Absatz 1,
 
-2. nach Maßgabe von Satz 2 a)die Präsentation nach § 6 Absatz 2 Satz 1 undb)das Fachgespräch nach § 6 Absatz 2 Satz 2. die Präsentation nach § 6 Absatz 2 Satz 1 und das Fachgespräch nach § 6 Absatz 2 Satz 2.
+2. nach Maßgabe von Satz 2
+
+a) die Präsentation nach § 6 Absatz 2 Satz 1 und
+
+b) das Fachgespräch nach § 6 Absatz 2 Satz 2.
+
+Aus den einzelnen Bewertungen der Präsentation und des Fachgesprächs wird als zusammengefasste Bewertung das arithmetische Mittel berechnet. Aus der Bewertung nach Satz 1 Nummer 1 und der zusammengefassten Bewertung nach Satz 2 ist als Bewertung für den Prüfungsteil das arithmetische Mittel zu berechnen.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -236,9 +250,19 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 1. in jeder Situationsaufgabe des Prüfungsteils „Kernprozesse der beruflichen Bildung“,
 
-2. im Prüfungsteil „Berufspädagogisches Handeln in Bereichen der beruflichen Bildung“ a)in jeder Situationsaufgabe der schriftlichen Prüfung undb)in der mündlichen Prüfung, in jeder Situationsaufgabe der schriftlichen Prüfung und in der mündlichen Prüfung,
+2. im Prüfungsteil „Berufspädagogisches Handeln in Bereichen der beruflichen Bildung“
 
-3. im Prüfungsteil „Spezielle berufspädagogische Funktionen“ a)in der Projektarbeit,b)in der Präsentation undc)im Fachgespräch. in der Projektarbeit, in der Präsentation und im Fachgespräch.
+a) in jeder Situationsaufgabe der schriftlichen Prüfung und
+
+b) in der mündlichen Prüfung,
+
+3. im Prüfungsteil „Spezielle berufspädagogische Funktionen“
+
+a) in der Projektarbeit,
+
+b) in der Präsentation und
+
+c) im Fachgespräch.
 
 (2) Ist die Prüfung bestanden, sind die Bewertungen für alle Prüfungsteile jeweils kaufmännisch auf eine ganze Zahl zu runden.
 
@@ -251,6 +275,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 2. die Bewertung für den Prüfungsteil „Berufspädagogisches Handeln in Bereichen der beruflichen Bildung“ mit 30 Prozent,
 
 3. die Bewertung für den Prüfungsteil „Spezielle berufspädagogische Funktionen“ mit 40 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -290,11 +316,71 @@ Diese Verordnung tritt am 1. September 2009 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 11 und 12)
+### Anlage 1 — (zu den §§ 11 und 12) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2323 – 2324)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 13)
+### Anlage 2 — (zu § 13) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2324 – 2325)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -308,13 +394,33 @@ Diese Verordnung tritt am 1. September 2009 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Kernprozesse der beruflichen Bildung“ a)Benennung und Bewertung dieses Prüfungsteils mit Note sowieb)Benennung und Bewertung jedes Handlungsbereichs mit Punkten, Benennung und Bewertung dieses Prüfungsteils mit Note sowie Benennung und Bewertung jedes Handlungsbereichs mit Punkten,
+1. zum Prüfungsteil „Kernprozesse der beruflichen Bildung“
 
-2. zum Prüfungsteil „Berufspädagogisches Handeln in Bereichen der beruflichen Bildung“ a)Benennung und Bewertung dieses Prüfungsteils mit Note,b)Benennung und Bewertung der Situationsaufgabe in jedem Handlungsbereich mit Punkten sowiec)Benennung und Bewertung der mündlichen Prüfung mit Punkten, Benennung und Bewertung dieses Prüfungsteils mit Note, Benennung und Bewertung der Situationsaufgabe in jedem Handlungsbereich mit Punkten sowie Benennung und Bewertung der mündlichen Prüfung mit Punkten,
+a) Benennung und Bewertung dieses Prüfungsteils mit Note sowie
 
-3. zum Prüfungsteil „Spezielle berufspädagogische Funktionen“ a)Benennung und Bewertung dieses Prüfungsteils mit Note,b)Benennung und Bewertung der Projektarbeit mit Thema und Punkten,c)Benennung und Bewertung der Präsentation mit Punkten sowied)Benennung und Bewertung des Fachgesprächs mit Punkten, Benennung und Bewertung dieses Prüfungsteils mit Note, Benennung und Bewertung der Projektarbeit mit Thema und Punkten, Benennung und Bewertung der Präsentation mit Punkten sowie Benennung und Bewertung des Fachgesprächs mit Punkten,
+b) Benennung und Bewertung jedes Handlungsbereichs mit Punkten,
+
+2. zum Prüfungsteil „Berufspädagogisches Handeln in Bereichen der beruflichen Bildung“
+
+a) Benennung und Bewertung dieses Prüfungsteils mit Note,
+
+b) Benennung und Bewertung der Situationsaufgabe in jedem Handlungsbereich mit Punkten sowie
+
+c) Benennung und Bewertung der mündlichen Prüfung mit Punkten,
+
+3. zum Prüfungsteil „Spezielle berufspädagogische Funktionen“
+
+a) Benennung und Bewertung dieses Prüfungsteils mit Note,
+
+b) Benennung und Bewertung der Projektarbeit mit Thema und Punkten,
+
+c) Benennung und Bewertung der Präsentation mit Punkten sowie
+
+d) Benennung und Bewertung des Fachgesprächs mit Punkten,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

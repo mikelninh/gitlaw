@@ -8,7 +8,11 @@
 
 ### Eingangsformel
 
+Der Parlamentarische Rat hat am 23. Mai 1949 in Bonn am Rhein in öffentlicher Sitzung festgestellt, daß das am 8. Mai des Jahres 1949 vom Parlamentarischen Rat beschlossene Grundgesetz für die Bundesrepublik Deutschland in der Woche vom 16. bis 22. Mai 1949 durch die Volksvertretungen von mehr als Zweidritteln der beteiligten deutschen Länder angenommen worden ist. Auf Grund dieser Feststellung hat der Parlamentarische Rat, vertreten durch seine Präsidenten, das Grundgesetz ausgefertigt und verkündet. Das Grundgesetz wird hiermit gemäß Artikel 145 Abs. 3 im Bundesgesetzblatt veröffentlicht:
+
 ### Präambel
+
+Im Bewußtsein seiner Verantwortung vor Gott und den Menschen, von dem Willen beseelt, als gleichberechtigtes Glied in einem vereinten Europa dem Frieden der Welt zu dienen, hat sich das Deutsche Volk kraft seiner verfassungsgebenden Gewalt dieses Grundgesetz gegeben. Die Deutschen in den Ländern Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein und Thüringen haben in freier Selbstbestimmung die Einheit und Freiheit Deutschlands vollendet. Damit gilt dieses Grundgesetz für das gesamte Deutsche Volk.
 
 ## I.: Die Grundrechte
 
@@ -526,6 +530,10 @@ Die Mitglieder der Bundesregierung haben das Recht und auf Verlangen die Pflicht
 
 Der Bundespräsident leistet bei seinem Amtsantritt vor den versammelten Mitgliedern des Bundestages und des Bundesrates folgenden Eid:
 
+"Ich schwöre, daß ich meine Kraft dem Wohle des deutschen Volkes widmen, seinen Nutzen mehren, Schaden von ihm wenden, das Grundgesetz und die Gesetze des Bundes wahren und verteidigen, meine Pflichten gewissenhaft erfüllen und Gerechtigkeit gegen jedermann üben werde. So wahr mir Gott helfe."
+
+Der Eid kann auch ohne religiöse Beteuerung geleistet werden.
+
 ### Art 57
 
 Die Befugnisse des Bundespräsidenten werden im Falle seiner Verhinderung oder bei vorzeitiger Erledigung des Amtes durch den Präsidenten des Bundesrates wahrgenommen.
@@ -648,6 +656,8 @@ Im Bereiche der ausschließlichen Gesetzgebung des Bundes haben die Länder die 
 
 7. die Grundsteuer.
 
+Bundesgesetze auf diesen Gebieten treten frühestens sechs Monate nach ihrer Verkündung in Kraft, soweit nicht mit Zustimmung des Bundesrates anderes bestimmt ist. Auf den Gebieten des Satzes 1 geht im Verhältnis von Bundes- und Landesrecht das jeweils spätere Gesetz vor.
+
 (4) Durch Bundesgesetz kann bestimmt werden, daß eine bundesgesetzliche Regelung, für die eine Erforderlichkeit im Sinne des Absatzes 2 nicht mehr besteht, durch Landesrecht ersetzt werden kann.
 
 ### Art 73
@@ -678,7 +688,23 @@ Im Bereiche der ausschließlichen Gesetzgebung des Bundes haben die Länder die 
 
 9a. die Abwehr von Gefahren des internationalen Terrorismus durch das Bundeskriminalpolizeiamt in Fällen, in denen eine länderübergreifende Gefahr vorliegt, die Zuständigkeit einer Landespolizeibehörde nicht erkennbar ist oder die oberste Landesbehörde um eine Übernahme ersucht;
 
-10. die Zusammenarbeit des Bundes und der Ländera)in der Kriminalpolizei,b)zum Schutze der freiheitlichen demokratischen Grundordnung, des Bestandes und der Sicherheit des Bundes oder eines Landes (Verfassungsschutz) undc)zum Schutze gegen Bestrebungen im Bundesgebiet, die durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, in der Kriminalpolizei, zum Schutze der freiheitlichen demokratischen Grundordnung, des Bestandes und der Sicherheit des Bundes oder eines Landes (Verfassungsschutz) und zum Schutze gegen Bestrebungen im Bundesgebiet, die durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden, sowie die Einrichtung eines Bundeskriminalpolizeiamtes und die internationale Verbrechensbekämpfung;
+10. die Zusammenarbeit des Bundes und der Länder
+
+a) in der Kriminalpolizei,
+
+b) zum Schutze der freiheitlichen demokratischen Grundordnung, des Bestandes und der Sicherheit des Bundes oder eines Landes (Verfassungsschutz) und
+
+c) zum Schutze gegen Bestrebungen im Bundesgebiet, die durch Anwendung von Gewalt oder darauf gerichtete Vorbereitungshandlungen auswärtige Belange der Bundesrepublik Deutschland gefährden,
+
+sowie die Einrichtung eines Bundeskriminalpolizeiamtes und die internationale Verbrechensbekämpfung;
+
+11. die Statistik für Bundeszwecke;
+
+12. das Waffen- und das Sprengstoffrecht;
+
+13. die Versorgung der Kriegsbeschädigten und Kriegshinterbliebenen und die Fürsorge für die ehemaligen Kriegsgefangenen;
+
+14. die Erzeugung und Nutzung der Kernenergie zu friedlichen Zwecken, die Errichtung und den Betrieb von Anlagen, die diesen Zwecken dienen, den Schutz gegen Gefahren, die bei Freiwerden von Kernenergie oder durch ionisierende Strahlen entstehen, und die Beseitigung radioaktiver Stoffe.
 
 (2) Gesetze nach Absatz 1 Nr. 9a bedürfen der Zustimmung des Bundesrates.
 
@@ -1150,6 +1176,8 @@ Die Todesstrafe ist abgeschafft.
 
 3. zur Förderung des wirtschaftlichen Wachstums
 
+erforderlich sind. Abweichend von Satz 1 kann der Bund im Falle von Naturkatastrophen oder außergewöhnlichen Notsituationen, die sich der Kontrolle des Staates entziehen und die staatliche Finanzlage erheblich beeinträchtigen, auch ohne Gesetzgebungsbefugnisse Finanzhilfen gewähren.
+
 (2) Das Nähere, insbesondere die Arten der zu fördernden Investitionen, wird durch Bundesgesetz, das der Zustimmung des Bundesrates bedarf, oder auf Grund des Bundeshaushaltsgesetzes durch Verwaltungsvereinbarung geregelt. Das Bundesgesetz oder die Verwaltungsvereinbarung kann Bestimmungen über die Ausgestaltung der jeweiligen Länderprogramme zur Verwendung der Finanzhilfen vorsehen. Die Festlegung der Kriterien für die Ausgestaltung der Länderprogramme erfolgt im Einvernehmen mit den betroffenen Ländern. Zur Gewährleistung der zweckentsprechenden Mittelverwendung kann die Bundesregierung Bericht und Vorlage der Akten verlangen und Erhebungen bei allen Behörden durchführen. Die Mittel des Bundes werden zusätzlich zu eigenen Mitteln der Länder bereitgestellt. Sie sind befristet zu gewähren und hinsichtlich ihrer Verwendung in regelmäßigen Zeitabständen zu überprüfen. Die Finanzhilfen sind im Zeitablauf mit fallenden Jahresbeträgen zu gestalten.
 
 (3) Bundestag, Bundesregierung und Bundesrat sind auf Verlangen über die Durchführung der Maßnahmen und die erzielten Verbesserungen zu unterrichten.
@@ -1207,6 +1235,8 @@ Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investit
 1. Im Rahmen der laufenden Einnahmen haben der Bund und die Länder gleichmäßig Anspruch auf Deckung ihrer notwendigen Ausgaben. Dabei ist der Umfang der Ausgaben unter Berücksichtigung einer mehrjährigen Finanzplanung zu ermitteln.
 
 2. Die Deckungsbedürfnisse des Bundes und der Länder sind so aufeinander abzustimmen, daß ein billiger Ausgleich erzielt, eine Überbelastung der Steuerpflichtigen vermieden und die Einheitlichkeit der Lebensverhältnisse im Bundesgebiet gewahrt wird.
+
+Zusätzlich werden in die Festsetzung der Anteile von Bund und Ländern an der Umsatzsteuer Steuermindereinnahmen einbezogen, die den Ländern ab 1. Januar 1996 aus der Berücksichtigung von Kindern im Einkommensteuerrecht entstehen. Das Nähere bestimmt das Bundesgesetz nach Satz 3.
 
 (4) Die Anteile von Bund und Ländern an der Umsatzsteuer sind neu festzusetzen, wenn sich das Verhältnis zwischen den Einnahmen und Ausgaben des Bundes und der Länder wesentlich anders entwickelt; Steuermindereinnahmen, die nach Absatz 3 Satz 5 in die Festsetzung der Umsatzsteueranteile zusätzlich einbezogen werden, bleiben hierbei unberücksichtigt. Werden den Ländern durch Bundesgesetz zusätzliche Ausgaben auferlegt oder Einnahmen entzogen, so kann die Mehrbelastung durch Bundesgesetz, das der Zustimmung des Bundesrates bedarf, auch mit Finanzzuweisungen des Bundes ausgeglichen werden, wenn sie auf einen kurzen Zeitraum begrenzt ist. In dem Gesetz sind die Grundsätze für die Bemessung dieser Finanzzuweisungen und für ihre Verteilung auf die Länder zu bestimmen.
 
@@ -1622,27 +1652,49 @@ Die zur "Befreiung des deutschen Volkes vom Nationalsozialismus und Militarismus
 
 Die Bestimmungen der Artikel 136, 137, 138, 139 und 141 der deutschen Verfassung vom 11. August 1919 sind Bestandteil dieses Grundgesetzes.
 
+> (+++ Nichtamtlicher Hinweis: Die aufgeführten Artikel der deutschen Verfassung vom 11.8.1919 - ebenfalls abgedruckt unter der FNA Nr. 100-2 (siehe juris-Abk: WRV) - lauten wie folgt:
+> 
+> Art. 136
+> 
 > (1) Die bürgerlichen und staatsbürgerlichen Rechte und Pflichten werden durch die Ausübung der Religionsfreiheit weder bedingt noch beschränkt.
-
-(2) Der Genuß bürgerlicher und staatsbürgerlicher Rechte sowie die Zulassung zu öffentlichen Ämtern sind unabhängig von dem religiösen Bekenntnis.
-
-(3) Niemand ist verpflichtet, seine religiöse Überzeugung zu offenbaren. Die Behörden haben nur soweit das Recht, nach der Zugehörigkeit zu einer Religionsgesellschaft zu fragen, als davon Rechte und Pflichten abhängen oder eine gesetzlich angeordnete statistische Erhebung dies erfordert.
-
-(1) Es besteht keine Staatskirche.
-
-(2) Die Freiheit der Vereinigung zu Religionsgesellschaften wird gewährleistet. Der Zusammenschluß von Religionsgesellschaften innerhalb des Reichsgebiets unterliegt keinen Beschränkungen.
-
-(3) Jede Religionsgesellschaft ordnet und verwaltet ihre Angelegenheiten selbständig innerhalb der Schranken des für alle geltenden Gesetzes. Sie verleiht ihre Ämter ohne Mitwirkung des Staates oder der bürgerlichen Gemeinde.
-
-(4) Religionsgesellschaften erwerben die Rechtsfähigkeit nach den allgemeinen Vorschriften des bürgerlichen Rechtes.
-
-(5) Die Religionsgesellschaften bleiben Körperschaften des öffentlichen Rechtes, soweit sie solche bisher waren. Anderen Religionsgesellschaften sind auf ihren Antrag gleiche Rechte zu gewähren, wenn sie durch ihre Verfassung und die Zahl ihrer Mitglieder die Gewähr der Dauer bieten. Schließen sich mehrere derartige öffentlich-rechtliche Religionsgesellschaften zu einem Verbande zusammen, so ist auch dieser Verband eine öffentlich-rechtliche Körperschaft.
-
-(6) Die Religionsgesellschaften, welche Körperschaften des öffentlichen Rechtes sind, sind berechtigt, auf Grund der bürgerlichen Steuerlisten nach Maßgabe der landesrechtlichen Bestimmungen Steuern zu erheben.
-
-(7) Den Religionsgesellschaften werden die Vereinigungen gleichgestellt, die sich die gemeinschaftliche Pflege einer Weltanschauung zur Aufgabe machen.
-
-(1) Die auf Gesetz, Vertrag oder besonderen Rechtstiteln beruhenden Staatsleistungen an die Religionsgesellschaften werden durch die Landesgesetzgebung abgelöst. Die Grundsätze hierfür stellt das Reich auf.
+> 
+> (2) Der Genuß bürgerlicher und staatsbürgerlicher Rechte sowie die Zulassung zu öffentlichen Ämtern sind unabhängig von dem religiösen Bekenntnis.
+> 
+> (3) Niemand ist verpflichtet, seine religiöse Überzeugung zu offenbaren. Die Behörden haben nur soweit das Recht, nach der Zugehörigkeit zu einer Religionsgesellschaft zu fragen, als davon Rechte und Pflichten abhängen oder eine gesetzlich angeordnete statistische Erhebung dies erfordert.
+> 
+> (4) Niemand darf zu einer kirchlichen Handlung oder Feierlichkeit oder zur Teilnahme an religiösen Übungen oder zur Benutzung einer religiösen Eidesform gezwungen werden.
+> 
+> Art. 137
+> 
+> (1) Es besteht keine Staatskirche.
+> 
+> (2) Die Freiheit der Vereinigung zu Religionsgesellschaften wird gewährleistet. Der Zusammenschluß von Religionsgesellschaften innerhalb des Reichsgebiets unterliegt keinen Beschränkungen.
+> 
+> (3) Jede Religionsgesellschaft ordnet und verwaltet ihre Angelegenheiten selbständig innerhalb der Schranken des für alle geltenden Gesetzes. Sie verleiht ihre Ämter ohne Mitwirkung des Staates oder der bürgerlichen Gemeinde.
+> 
+> (4) Religionsgesellschaften erwerben die Rechtsfähigkeit nach den allgemeinen Vorschriften des bürgerlichen Rechtes.
+> 
+> (5) Die Religionsgesellschaften bleiben Körperschaften des öffentlichen Rechtes, soweit sie solche bisher waren. Anderen Religionsgesellschaften sind auf ihren Antrag gleiche Rechte zu gewähren, wenn sie durch ihre Verfassung und die Zahl ihrer Mitglieder die Gewähr der Dauer bieten. Schließen sich mehrere derartige öffentlich-rechtliche Religionsgesellschaften zu einem Verbande zusammen, so ist auch dieser Verband eine öffentlich-rechtliche Körperschaft.
+> 
+> (6) Die Religionsgesellschaften, welche Körperschaften des öffentlichen Rechtes sind, sind berechtigt, auf Grund der bürgerlichen Steuerlisten nach Maßgabe der landesrechtlichen Bestimmungen Steuern zu erheben.
+> 
+> (7) Den Religionsgesellschaften werden die Vereinigungen gleichgestellt, die sich die gemeinschaftliche Pflege einer Weltanschauung zur Aufgabe machen.
+> 
+> (8) Soweit die Durchführung dieser Bestimmungen eine weitere Regelung erfordert, liegt diese der Landesgesetzgebung ob.
+> 
+> Art. 138
+> 
+> (1) Die auf Gesetz, Vertrag oder besonderen Rechtstiteln beruhenden Staatsleistungen an die Religionsgesellschaften werden durch die Landesgesetzgebung abgelöst. Die Grundsätze hierfür stellt das Reich auf.
+> 
+> (2) Das Eigentum und andere Rechte der Religionsgesellschaften und religiösen Vereine an ihren für Kultus-, Unterrichts- und Wohltätigkeitszwecke bestimmten Anstalten, Stiftungen und sonstigen Vermögen werden gewährleistet.
+> 
+> Art. 139
+> 
+> Der Sonntag und die staatlich anerkannten Feiertage bleiben als Tage der Arbeitsruhe und der seelischen Erhebung gesetzlich geschützt.
+> 
+> Art. 141
+> 
+> Soweit das Bedürfnis nach Gottesdienst und Seelsorge im Heer, in Krankenhäusern, Strafanstalten oder sonstigen öffentlichen Anstalten besteht, sind die Religionsgesellschaften zur Vornahme religiöser Handlungen zuzulassen, wobei jeder Zwang fernzuhalten ist. +++)
 
 ### Art 141
 
@@ -1744,15 +1796,13 @@ Dieses Grundgesetz, das nach Vollendung der Einheit und Freiheit Deutschlands f�
 
 ### Anhang EV
 
-- in bezug auf das Verhältnis zwischen Bund und Ländern entsprechend dem Gemeinsamen Beschluß der Ministerpräsidenten vom 5. Juli 1990,
+- EinigVtr v. 31.8.1990 II 889, 890 - 892, - sieht folgende Maßgaben vor:
 
-- in bezug auf die Möglichkeit einer Neugliederung für den Raum Berlin/Brandenburg abweichend von den Vorschriften des Artikels 29 des Grundgesetzes durch Vereinbarung der beteiligten Länder,
+Artikel 3 Inkrafttreten des Grundgesetzes Mit dem Wirksamwerden des Beitritts tritt das Grundgesetz für die Bundesrepublik Deutschland in der im Bundesgesetzblatt Teil III, Gliederungsnummer 100-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Gesetz vom 21. Dezember 1983 (BGBl. I S. 1481), in den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie in dem Teil des Landes Berlin, in dem es bisher nicht galt, mit den sich aus Artikel 4 ergebenden Änderungen in Kraft, soweit in diesem Vertrag nichts anderes bestimmt ist.
 
-- mit den Überlegungen zur Aufnahme von Staatszielbestimmungen in das Grundgesetz sowie
+Artikel 4 Beitrittsbedingte Änderungen des Grundgesetzes ... (betroffen: Präambel, Art. 23, 51, 135a, 143, 146)
 
-- mit der Frage der Anwendung des Artikels 146 des Grundgesetzes und in deren Rahmen einer Volksabstimmung.
-
-- EinigVtr v. 31.8.1990 II 889, 890 - 892, -
+Artikel 5 Künftige Verfassungsänderungen Die Regierungen der beiden Vertragsparteien empfehlen den gesetzgebenden Körperschaften des vereinten Deutschlands, sich innerhalb von zwei Jahren mit den im Zusammenhang mit der deutschen Einigung aufgeworfenen Fragen zur Änderung oder Ergänzung des Grundgesetzes zu befassen, insbesondere
 
 - in bezug auf das Verhältnis zwischen Bund und Ländern entsprechend dem Gemeinsamen Beschluß der Ministerpräsidenten vom 5. Juli 1990,
 
@@ -1761,6 +1811,10 @@ Dieses Grundgesetz, das nach Vollendung der Einheit und Freiheit Deutschlands f�
 - mit den Überlegungen zur Aufnahme von Staatszielbestimmungen in das Grundgesetz sowie
 
 - mit der Frage der Anwendung des Artikels 146 des Grundgesetzes und in deren Rahmen einer Volksabstimmung.
+
+Artikel 6 Ausnahmebestimmung Artikel 131 des Grundgesetzes wird in dem in Artikel 3 genannten Gebiet vorerst nicht in Kraft gesetzt.
+
+Artikel 7 Finanzverfassung (1) Die Finanzverfassung der Bundesrepublik Deutschland wird auf das in Artikel 3 genannte Gebiet erstreckt, soweit in diesem Vertrag nichts anderes bestimmt ist.
 
 (2) Für die Verteilung des Steueraufkommens auf den Bund sowie auf die Länder und Gemeinden (Gemeindeverbände) in dem in Artikel 3 genannten Gebiet gelten die Bestimmungen des Artikels 106 des Grundgesetzes mit der Maßgabe, daß
 
@@ -1769,6 +1823,16 @@ Dieses Grundgesetz, das nach Vollendung der Einheit und Freiheit Deutschlands f�
 2. bis zum 31. Dezember 1996 der Anteil der Gemeinden an dem Aufkommen der Einkommensteuer nach Artikel 106 Abs. 5 des Grundgesetzes von den Ländern an die Gemeinden nicht auf der Grundlage der Einkommensteuerleistung ihrer Einwohner, sondern nach der Einwohnerzahl der Gemeinden weitergeleitet wird;
 
 3. bis zum 31. Dezember 1994 abweichend von Artikel 106 Abs. 7 des Grundgesetzes den Gemeinden (Gemeindeverbänden) von dem Länderanteil am Gesamtaufkommen der Gemeinschaftssteuern und dem gesamten Aufkommen der Landessteuern ein jährlicher Anteil von mindestens 20 vom Hundert sowie vom Länderanteil aus den Mitteln des Fonds "Deutsche Einheit" nach Absatz 5 Nr. 1 ein jährlicher Anteil von 40 vom Hundert zufließt.
+
+(3) Artikel 107 des Grundgesetzes gilt in dem in Artikel 3 genannten Gebiet mit der Maßgabe, daß bis zum 31. Dezember 1994 zwischen den bisherigen Ländern der Bundesrepublik Deutschland und den Ländern in dem in Artikel 3 genannten Gebiet die Regelung des Absatzes 1 Satz 4 nicht angewendet wird und ein gesamtdeutscher Länderfinanzausgleich (Artikel 107 Abs. 2 des Grundgesetzes) nicht stattfindet. Der gesamtdeutsche Länderanteil an der Umsatzsteuer wird so in einen Ost- und Westanteil aufgeteilt, daß im Ergebnis der durchschnittliche Umsatzsteueranteil pro Einwohner in den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen in den Jahren
+
+| 1991 | 55 vom Hundert |
+| --- | --- |
+| 1992 | 60 vom Hundert |
+| 1993 | 65 vom Hundert |
+| 1994 | 70 vom Hundert |
+
+des durchschnittlichen Umsatzsteueranteils pro Einwohner in den Ländern Baden-Württemberg, Bayern, Bremen, Hessen, Hamburg, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Saarland und Schleswig-Holstein beträgt. Der Anteil des Landes Berlin wird vorab nach der Einwohnerzahl berechnet. Die Regelungen dieses Absatzes werden für 1993 in Ansehung der dann vorhandenen Gegebenheiten überprüft.
 
 (4) Das in Artikel 3 genannte Gebiet wird in die Regelungen der Artikel 91a, 91b und 104a Abs. 3 und 4 des Grundgesetzes einschließlich der hierzu ergangenen Ausführungsbestimmungen nach Maßgabe dieses Vertrags mit Wirkung vom 1. Januar 1991 einbezogen.
 

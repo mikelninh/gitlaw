@@ -5,9 +5,7 @@
 
 ---
 
-### Art 1 — Gesetz zur Förderung von Frauen und der Vereinbarkeit
-von Familie und Beruf in der Bundesverwaltung und den
-Gerichten des Bundes (Frauenfördergesetz - FFG)
+### Art 1 — Gesetz zur Förderung von Frauen und der Vereinbarkeit von Familie und Beruf in der Bundesverwaltung und den Gerichten des Bundes (Frauenfördergesetz - FFG)
 
 -
 
@@ -15,14 +13,11 @@ Gerichten des Bundes (Frauenfördergesetz - FFG)
 
 -
 
-### Art 10 — Gesetz zum Schutz der Beschäftigten vor sexueller
-Belästigung am Arbeitsplatz (Beschäftigtenschutzgesetz)
+### Art 10 — Gesetz zum Schutz der Beschäftigten vor sexueller Belästigung am Arbeitsplatz (Beschäftigtenschutzgesetz)
 
 -
 
-### Art 11 — Gesetz über die Berufung und Entsendung von
-Frauen und Männern in Gremien im Einflußbereich des
-Bundes (Bundesgremienbesetzungsgesetz - BGremBG)
+### Art 11 — Gesetz über die Berufung und Entsendung von Frauen und Männern in Gremien im Einflußbereich des Bundes (Bundesgremienbesetzungsgesetz - BGremBG)
 
 -
 

@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Amtstracht bei den
-Bundesdisziplinargerichten
+# Anordnung des Bundespräsidenten über die Amtstracht bei den Bundesdisziplinargerichten
 
 **Abkürzung:** BPräsKldgBDiGAnO
 **Ausfertigungsdatum:** 1953-03-31
@@ -30,7 +29,13 @@ c) die Bundesrichter und der Bundesdisziplinaranwalt zwei karmesinrote Schnüre 
 
 d) die Vorsitzenden der Bundesdisziplinarkammern eine Schnur in Silber,
 
-e) die für den Bundesdisziplinaranwalt auftretenden Beamten eine Spangein Gold, wenn sie vor dem Bundesdisziplinarhof,in Silber, wenn sie vor den Bundesdisziplinarkammern in Gold, wenn sie vor dem Bundesdisziplinarhof, in Silber, wenn sie vor den Bundesdisziplinarkammern tätig werden.
+e) die für den Bundesdisziplinaranwalt auftretenden Beamten eine Spange
+
+in Gold, wenn sie vor dem Bundesdisziplinarhof,
+
+in Silber, wenn sie vor den Bundesdisziplinarkammern
+
+tätig werden.
 
 ### IV.
 

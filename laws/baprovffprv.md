@@ -13,6 +13,8 @@ Auf Grund
 
 – des § 30 Absatz 5 des Berufsbildungsgesetzes in der Fassung der Bekanntmachung vom 4. Mai 2020 (BGBl. I S. 920)
 
+verordnet das Bundesministerium für Bildung und Forschung nach Anhörung des Hauptausschusses des Bundesinstituts für Berufsbildung:
+
 ### § 1 — Ziel der Prüfung und Bezeichnung des Fortbildungsabschlusses
 
 (1) Mit der erfolgreich abgelegten Prüfung nach dieser Verordnung wird die auf einen beruflichen Aufstieg abzielende Erweiterung der beruflichen Handlungsfähigkeit auf der zweiten beruflichen Fortbildungsstufe der höherqualifizierenden Berufsbildung nachgewiesen.
@@ -107,23 +109,75 @@ Im Prüfungsbereich „Lösungen für Gewerbekunden im Kundenbedarfsfeld Sach- u
 
 Im Prüfungsbereich „Kernprozesse gestalten“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, komplexe Aufgaben in den betrieblichen Kernprozessen Produktmanagement, Kundenmanagement sowie Schaden- und Leistungsmanagement eigenständig zu übernehmen, die Zusammenhänge zwischen den Kernprozessen zu verstehen und diese bei Entscheidungen zu berücksichtigen. In diesem Rahmen wird aus den folgenden Qualifikationsinhalten geprüft:
 
-1. Kernprozess Kundenmanagement: a)kundenorientiertes Entwickeln, Planen und Steuern von Prozessen und Schnittstellen im Zusammenhang mit der Neukundenakquise und der Bestandskundenbetreuung,b)Berücksichtigen von rechtlichen Rahmenbedingungen, ökonomischen Anforderungen, Nachhaltigkeitsaspekten sowie digitalen und technologischen Entwicklungen im Kundenmanagement, kundenorientiertes Entwickeln, Planen und Steuern von Prozessen und Schnittstellen im Zusammenhang mit der Neukundenakquise und der Bestandskundenbetreuung, Berücksichtigen von rechtlichen Rahmenbedingungen, ökonomischen Anforderungen, Nachhaltigkeitsaspekten sowie digitalen und technologischen Entwicklungen im Kundenmanagement,
+1. Kernprozess Kundenmanagement:
 
-2. Kernprozess Produktmanagement: a)Entwickeln, Planen und Steuern von Prozessen der Produktentwicklung auf der Grundlage von Kundenbedürfnissen und Marktforschungsergebnissen sowie von versicherungstechnischen Grundlagen,b)Berücksichtigen von Marktgegebenheiten, gesellschaftlichen und rechtlichen Rahmenbedingungen sowie Digitalisierungs- und Nachhaltigkeitsaspekten bei der Gestaltung des Produktentwicklungsprozesses,c)Bewerten von Produktentwicklungen im Hinblick auf Auswirkungen auf die Kernprozesse und Mitgestalten der Annahmerichtlinien,d)Umsetzen der Markteinführung von Produkten zur Neukundenakquise und Kundenbindung unter Berücksichtigung der Vertriebswege, Entwickeln, Planen und Steuern von Prozessen der Produktentwicklung auf der Grundlage von Kundenbedürfnissen und Marktforschungsergebnissen sowie von versicherungstechnischen Grundlagen, Berücksichtigen von Marktgegebenheiten, gesellschaftlichen und rechtlichen Rahmenbedingungen sowie Digitalisierungs- und Nachhaltigkeitsaspekten bei der Gestaltung des Produktentwicklungsprozesses, Bewerten von Produktentwicklungen im Hinblick auf Auswirkungen auf die Kernprozesse und Mitgestalten der Annahmerichtlinien, Umsetzen der Markteinführung von Produkten zur Neukundenakquise und Kundenbindung unter Berücksichtigung der Vertriebswege,
+a) kundenorientiertes Entwickeln, Planen und Steuern von Prozessen und Schnittstellen im Zusammenhang mit der Neukundenakquise und der Bestandskundenbetreuung,
 
-3. Kernprozess Schaden- und Leistungsmanagement: a)Entwickeln, Planen und Steuern von Prozessen im Schaden- und Leistungsmanagement unter Berücksichtigung von rechtlichen Rahmenbedingungen, ökonomischen Anforderungen, Nachhaltigkeitsaspekten sowie digitalen und technologischen Entwicklungen,b)Konzipieren von Service- und Unterstützungsleistungen in Schaden- und Leistungsfällen unter Berücksichtigung rechtlicher und vertraglicher Rahmenbedingungen,c)Evaluieren der Prozesse im Schaden- und Leistungsmanagement sowie Bewerten der Ergebnisse auch im Hinblick auf Auswirkungen auf das Unternehmen, Vertriebswege und Kernprozesse. Entwickeln, Planen und Steuern von Prozessen im Schaden- und Leistungsmanagement unter Berücksichtigung von rechtlichen Rahmenbedingungen, ökonomischen Anforderungen, Nachhaltigkeitsaspekten sowie digitalen und technologischen Entwicklungen, Konzipieren von Service- und Unterstützungsleistungen in Schaden- und Leistungsfällen unter Berücksichtigung rechtlicher und vertraglicher Rahmenbedingungen, Evaluieren der Prozesse im Schaden- und Leistungsmanagement sowie Bewerten der Ergebnisse auch im Hinblick auf Auswirkungen auf das Unternehmen, Vertriebswege und Kernprozesse.
+b) Berücksichtigen von rechtlichen Rahmenbedingungen, ökonomischen Anforderungen, Nachhaltigkeitsaspekten sowie digitalen und technologischen Entwicklungen im Kundenmanagement,
+
+2. Kernprozess Produktmanagement:
+
+a) Entwickeln, Planen und Steuern von Prozessen der Produktentwicklung auf der Grundlage von Kundenbedürfnissen und Marktforschungsergebnissen sowie von versicherungstechnischen Grundlagen,
+
+b) Berücksichtigen von Marktgegebenheiten, gesellschaftlichen und rechtlichen Rahmenbedingungen sowie Digitalisierungs- und Nachhaltigkeitsaspekten bei der Gestaltung des Produktentwicklungsprozesses,
+
+c) Bewerten von Produktentwicklungen im Hinblick auf Auswirkungen auf die Kernprozesse und Mitgestalten der Annahmerichtlinien,
+
+d) Umsetzen der Markteinführung von Produkten zur Neukundenakquise und Kundenbindung unter Berücksichtigung der Vertriebswege,
+
+3. Kernprozess Schaden- und Leistungsmanagement:
+
+a) Entwickeln, Planen und Steuern von Prozessen im Schaden- und Leistungsmanagement unter Berücksichtigung von rechtlichen Rahmenbedingungen, ökonomischen Anforderungen, Nachhaltigkeitsaspekten sowie digitalen und technologischen Entwicklungen,
+
+b) Konzipieren von Service- und Unterstützungsleistungen in Schaden- und Leistungsfällen unter Berücksichtigung rechtlicher und vertraglicher Rahmenbedingungen,
+
+c) Evaluieren der Prozesse im Schaden- und Leistungsmanagement sowie Bewerten der Ergebnisse auch im Hinblick auf Auswirkungen auf das Unternehmen, Vertriebswege und Kernprozesse.
 
 ### § 9 — Prüfungsbereich „Steuerung, Zusammenarbeit und Leadership“
 
 Im Prüfungsbereich „Steuerung, Zusammenarbeit und Leadership“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, Prozesse in Versicherungsunternehmen und Vertriebseinheiten hinsichtlich möglichen Transformationspotenzials zu analysieren und die Arbeit in der Versicherungswirtschaft nachhaltig, kundenorientiert und digital zu gestalten. Dies umfasst die Fähigkeit, die Entwicklung von innovativen Produkt- und Vertriebsstrategien einzuschätzen, anzustoßen und umzusetzen. Dabei sind rechtliche Rahmenbedingungen, ökonomische Anforderungen, Nachhaltigkeitsaspekte sowie digitale und technologische Entwicklungen zu berücksichtigen. Des Weiteren soll die Fähigkeit nachgewiesen werden, Führungs- und Personalentwicklungsaufgaben eigenständig unter Anwendung von Führungsgrundsätzen zu planen und umzusetzen. Darüber hinaus sind Projekte zu konzipieren, zu initiieren, zu organisieren und zu präsentieren unter systematischer und zielorientierter Anwendung von Projektmanagementmethoden und Kommunikationsmodellen. In diesem Rahmen wird aus den folgenden Qualifikationsinhalten geprüft:
 
-1. Steuerung: a)Bewerten der Elemente der Unternehmenssteuerung und Analysieren von Prozessen hinsichtlich möglichen Veränderungspotenzials,b)Planen von Vertriebsmanagementprozessen unter Einsatz von geeigneten Maßnahmen der Vertriebssteuerung, Marketingmaßnahmen und des Controllings,c)Auswählen und Mitgestalten von technischen Anwendungen unter Reflektion von ethischen Grundsätzen und Berücksichtigung von Haftungsfragen,d)Darstellen der Anwendungsfelder, Aktivitäten und Prozesse im Bereich der Nachhaltigkeit sowie deren Einfluss auf Steuerungsentscheidungen, Bewerten der Elemente der Unternehmenssteuerung und Analysieren von Prozessen hinsichtlich möglichen Veränderungspotenzials, Planen von Vertriebsmanagementprozessen unter Einsatz von geeigneten Maßnahmen der Vertriebssteuerung, Marketingmaßnahmen und des Controllings, Auswählen und Mitgestalten von technischen Anwendungen unter Reflektion von ethischen Grundsätzen und Berücksichtigung von Haftungsfragen, Darstellen der Anwendungsfelder, Aktivitäten und Prozesse im Bereich der Nachhaltigkeit sowie deren Einfluss auf Steuerungsentscheidungen,
+1. Steuerung:
 
-2. Zusammenarbeit, Leadership und Personalentwicklung: a)Erkennen von Trends in der Arbeitswelt und Gestalten des strukturellen Wandels im Arbeitsumfeld der Versicherungswirtschaft, dabei situationsgerechtes Einsetzen von Führungsmodellen und -rollen sowie Unterstützen des Kompetenztransfers,b)Gestalten einer situations- und aufgabenbezogenen sowie projektförmigen Arbeitsorganisation,c)Erkennen von physischen und psychischen Auswirkungen von veränderten Arbeitsprozessen auf die Mitarbeitenden und Initiieren präventiver Maßnahmen,d)Erstellen der Personalbedarfsplanung,e)Einsetzen von Methoden für das Personalmarketing, für die Personalbeschaffung, zur Personalauswahl und für einen systematischen Eintritt in das Unternehmen sowie für einen Wechsel oder Austritt aus dem Unternehmen,f)Ermitteln unternehmensbezogener und individueller Personalentwicklungsbedarfe, Ableiten kompetenzbasierter interner und externer Weiterbildungsmaßnahmen sowie Durchführen von Evaluationen und Bildungscontrolling, Erkennen von Trends in der Arbeitswelt und Gestalten des strukturellen Wandels im Arbeitsumfeld der Versicherungswirtschaft, dabei situationsgerechtes Einsetzen von Führungsmodellen und -rollen sowie Unterstützen des Kompetenztransfers, Gestalten einer situations- und aufgabenbezogenen sowie projektförmigen Arbeitsorganisation, Erkennen von physischen und psychischen Auswirkungen von veränderten Arbeitsprozessen auf die Mitarbeitenden und Initiieren präventiver Maßnahmen, Erstellen der Personalbedarfsplanung, Einsetzen von Methoden für das Personalmarketing, für die Personalbeschaffung, zur Personalauswahl und für einen systematischen Eintritt in das Unternehmen sowie für einen Wechsel oder Austritt aus dem Unternehmen, Ermitteln unternehmensbezogener und individueller Personalentwicklungsbedarfe, Ableiten kompetenzbasierter interner und externer Weiterbildungsmaßnahmen sowie Durchführen von Evaluationen und Bildungscontrolling,
+a) Bewerten der Elemente der Unternehmenssteuerung und Analysieren von Prozessen hinsichtlich möglichen Veränderungspotenzials,
 
-3. Projektmanagement: a)Konzipieren und Initiieren von Projekten nach ermitteltem Bedarf, Darstellen von deren strategischer Bedeutung, Erkennen kritischer Entwicklungen im Projektumfeld sowie Planen eines zweckmäßigen Einsatzes von Projektmanagementmethoden, auch in der Personal- und Kostenplanung, unter Berücksichtigung von Kundenzentrierung, Digitalisierungsmöglichkeiten und Nachhaltigkeitsaspekten,b)Gestalten der Kommunikation während Projektdurchführungen und nach Projektabschlüssen, Konzipieren und Initiieren von Projekten nach ermitteltem Bedarf, Darstellen von deren strategischer Bedeutung, Erkennen kritischer Entwicklungen im Projektumfeld sowie Planen eines zweckmäßigen Einsatzes von Projektmanagementmethoden, auch in der Personal- und Kostenplanung, unter Berücksichtigung von Kundenzentrierung, Digitalisierungsmöglichkeiten und Nachhaltigkeitsaspekten, Gestalten der Kommunikation während Projektdurchführungen und nach Projektabschlüssen,
+b) Planen von Vertriebsmanagementprozessen unter Einsatz von geeigneten Maßnahmen der Vertriebssteuerung, Marketingmaßnahmen und des Controllings,
 
-4. Berufsausbildung: a)Planen und Organisieren der Berufsausbildung, wobei Strukturen, Zuständigkeiten und Aufgabenbereiche des dualen Systems der Berufsausbildung berücksichtigt werden, sowie Koordinieren und Abstimmen von Aufgaben und Verantwortungsbereichen für die Durchführung der Ausbildung,b)Erstellen eines betrieblichen Ausbildungsplans und Sicherstellen der Lernortkooperation zwischen Betrieb und Bildungseinrichtung und Umsetzen dazu notwendiger administrativer Maßnahmen,c)Ableiten von Lern- und Arbeitsaufgaben aus dem betrieblichen Ausbildungsplan und methodisches Gestalten von Ausbildungssituationen mit dem Ziel, die fachliche, persönliche und soziale Entwicklung von Auszubildenden zu fördern,d)Schaffen von lernförderlichen Bedingungen und Einholen und Berücksichtigen von Feedback,e)Unterstützen von Auszubildenden bei der Vorbereitung auf Prüfungen. Planen und Organisieren der Berufsausbildung, wobei Strukturen, Zuständigkeiten und Aufgabenbereiche des dualen Systems der Berufsausbildung berücksichtigt werden, sowie Koordinieren und Abstimmen von Aufgaben und Verantwortungsbereichen für die Durchführung der Ausbildung, Erstellen eines betrieblichen Ausbildungsplans und Sicherstellen der Lernortkooperation zwischen Betrieb und Bildungseinrichtung und Umsetzen dazu notwendiger administrativer Maßnahmen, Ableiten von Lern- und Arbeitsaufgaben aus dem betrieblichen Ausbildungsplan und methodisches Gestalten von Ausbildungssituationen mit dem Ziel, die fachliche, persönliche und soziale Entwicklung von Auszubildenden zu fördern, Schaffen von lernförderlichen Bedingungen und Einholen und Berücksichtigen von Feedback, Unterstützen von Auszubildenden bei der Vorbereitung auf Prüfungen.
+c) Auswählen und Mitgestalten von technischen Anwendungen unter Reflektion von ethischen Grundsätzen und Berücksichtigung von Haftungsfragen,
+
+d) Darstellen der Anwendungsfelder, Aktivitäten und Prozesse im Bereich der Nachhaltigkeit sowie deren Einfluss auf Steuerungsentscheidungen,
+
+2. Zusammenarbeit, Leadership und Personalentwicklung:
+
+a) Erkennen von Trends in der Arbeitswelt und Gestalten des strukturellen Wandels im Arbeitsumfeld der Versicherungswirtschaft, dabei situationsgerechtes Einsetzen von Führungsmodellen und -rollen sowie Unterstützen des Kompetenztransfers,
+
+b) Gestalten einer situations- und aufgabenbezogenen sowie projektförmigen Arbeitsorganisation,
+
+c) Erkennen von physischen und psychischen Auswirkungen von veränderten Arbeitsprozessen auf die Mitarbeitenden und Initiieren präventiver Maßnahmen,
+
+d) Erstellen der Personalbedarfsplanung,
+
+e) Einsetzen von Methoden für das Personalmarketing, für die Personalbeschaffung, zur Personalauswahl und für einen systematischen Eintritt in das Unternehmen sowie für einen Wechsel oder Austritt aus dem Unternehmen,
+
+f) Ermitteln unternehmensbezogener und individueller Personalentwicklungsbedarfe, Ableiten kompetenzbasierter interner und externer Weiterbildungsmaßnahmen sowie Durchführen von Evaluationen und Bildungscontrolling,
+
+3. Projektmanagement:
+
+a) Konzipieren und Initiieren von Projekten nach ermitteltem Bedarf, Darstellen von deren strategischer Bedeutung, Erkennen kritischer Entwicklungen im Projektumfeld sowie Planen eines zweckmäßigen Einsatzes von Projektmanagementmethoden, auch in der Personal- und Kostenplanung, unter Berücksichtigung von Kundenzentrierung, Digitalisierungsmöglichkeiten und Nachhaltigkeitsaspekten,
+
+b) Gestalten der Kommunikation während Projektdurchführungen und nach Projektabschlüssen,
+
+4. Berufsausbildung:
+
+a) Planen und Organisieren der Berufsausbildung, wobei Strukturen, Zuständigkeiten und Aufgabenbereiche des dualen Systems der Berufsausbildung berücksichtigt werden, sowie Koordinieren und Abstimmen von Aufgaben und Verantwortungsbereichen für die Durchführung der Ausbildung,
+
+b) Erstellen eines betrieblichen Ausbildungsplans und Sicherstellen der Lernortkooperation zwischen Betrieb und Bildungseinrichtung und Umsetzen dazu notwendiger administrativer Maßnahmen,
+
+c) Ableiten von Lern- und Arbeitsaufgaben aus dem betrieblichen Ausbildungsplan und methodisches Gestalten von Ausbildungssituationen mit dem Ziel, die fachliche, persönliche und soziale Entwicklung von Auszubildenden zu fördern,
+
+d) Schaffen von lernförderlichen Bedingungen und Einholen und Berücksichtigen von Feedback,
+
+e) Unterstützen von Auszubildenden bei der Vorbereitung auf Prüfungen.
 
 ### § 10 — Form und Ablauf der Prüfung
 
@@ -195,7 +249,13 @@ Im Prüfungsbereich „Steuerung, Zusammenarbeit und Leadership“ hat die zu pr
 
 1. in der schriftlichen Prüfung die Prüfungsleistung nach § 12 Absatz 3,
 
-2. in der praxisbezogenen Prüfung jeweils a)die schriftliche Praxistransferarbeit nach § 13 Absatz 2 bis 4,b)die Präsentation nach § 13 Absatz 5 und 6,c)das Fachgespräch nach § 13 Absatz 7 und 8. die schriftliche Praxistransferarbeit nach § 13 Absatz 2 bis 4, die Präsentation nach § 13 Absatz 5 und 6, das Fachgespräch nach § 13 Absatz 7 und 8.
+2. in der praxisbezogenen Prüfung jeweils
+
+a) die schriftliche Praxistransferarbeit nach § 13 Absatz 2 bis 4,
+
+b) die Präsentation nach § 13 Absatz 5 und 6,
+
+c) das Fachgespräch nach § 13 Absatz 7 und 8.
 
 ### § 15 — Bestehen der Prüfung, Gewichtung, Gesamtnote
 
@@ -210,6 +270,8 @@ Im Prüfungsbereich „Steuerung, Zusammenarbeit und Leadership“ hat die zu pr
 2. die Präsentation mit 25 Prozent und
 
 3. das Fachgespräch mit 50 Prozent.
+
+Aus der Bewertung der schriftlichen Prüfung nach § 14 Absatz 3 Nummer 1 und der Bewertung der praxisbezogenen Prüfung nach den Sätzen 1 und 2 wird als Bewertung dieses Prüfungsteils das gewichtete arithmetische Mittel berechnet. Dabei ist die schriftliche Prüfung mit 40 Prozent und die praxisbezogene Prüfung mit 60 Prozent zu gewichten. Das gewichtete arithmetische Mittel ist kaufmännisch auf eine ganze Zahl zu runden.
 
 (4) Für die Bildung einer Gesamtnote ist als Gesamtpunktzahl das gewichtete arithmetische Mittel der Bewertungen nach den Absätzen 2 und 3 Satz 3 bis 5 zu berechnen. Dabei sind die Bewertungen wie folgt zu gewichten:
 
@@ -263,9 +325,69 @@ Mit der erfolgreich abgelegten Prüfung nach dieser Verordnung wurden auch die b
 
 Diese Verordnung tritt am 1. Januar 2025 in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Fachwirt für Versicherungen und Finanzen/Geprüfte Fachwirtin für Versicherungen und Finanzen vom 26. August 2008 (BGBl. I S. 1758), die zuletzt durch Artikel 45 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 14 und 15)
+### Anlage 1 — (zu den §§ 14 und 15) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 17)
+(Fundstelle: BGBl. 2024 I Nr. 378, S. 9 - 10)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 17) Zeugnisinhalte
+
+(Fundstelle: BGBl. 2024 I Nr. 378, S. 11)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -278,6 +400,8 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft. Gleichzeitig tritt die Verord
 5. Bezeichnung und Fundstelle dieser Fortbildungsprüfungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich
 

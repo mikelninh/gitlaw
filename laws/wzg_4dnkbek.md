@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Amtliche Prüf- und Gewährzeichen des Königreichs Dänemark
+
+Fundstelle: BGBl. I 1975, 1947 - 1954)
+
+[Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung] [Abbildung: siehe amtliche Fassung]

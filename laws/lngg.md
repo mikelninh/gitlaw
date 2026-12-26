@@ -2,7 +2,8 @@
 
 **Abkürzung:** LNGG
 **Ausfertigungsdatum:** 2022-05-24
-**Stand:** Zuletzt geändert durch Art. 6 G v. 3.7.2024 I Nr. 225
+**Stand:** Zuletzt geändert durch Art. 5 G v. 12.5.2026 I Nr. 137
+**Hinweis:** Gem. § 14 Abs. 2 Satz 1 treten die §§ 1 bis 10 mit Ausnahme des § 5 Abs. 2 u. § 9 Abs. 2, 3 und 5 mit Ablauf des 30.6.2025 außer Kraft. Gem. § 14 Abs. 2 Satz 2 tritt § 13 mit Ablauf des 30.6.2027 außer Kraft.
 
 ---
 
@@ -26,6 +27,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 3. die Materialien und der innere Aufbau der Lagerstätten unter Beachtung des aktuellen Stands der Sicherheitstechnik so umgerüstet werden können, dass die statischen, sicherheitstechnischen und störfallrechtlichen Anforderungen für die Lagerung und für den Umgang mit verflüssigtem Ammoniak erfüllt werden.
 
+Die zuständige Behörde übermittelt die dem Nachweis nach Satz 1 dienenden Unterlagen unverzüglich an die Bundesanstalt für Materialforschung und -prüfung; diese nimmt innerhalb eines Monats nach Eingang dazu Stellung, ob die Anforderungen nach Satz 2 Nummer 2 und 3 eingehalten werden. Unbeschadet der Nachweisführung kann der Antrag nach Absatz 2 Satz 3 für einen Betrieb mit klimaneutralem Wasserstoff oder Derivaten erfolgen. Abweichend von Satz 1 kann die Umstellung von Anlagen nach § 2 Absatz 1 Nummer 2 auch auf synthetisches Methan oder Biomethan erfolgen, wenn der Antragsteller den Nachweis erbringt, dass am Anlagenstandort eine Abscheidung, Kompression sowie ein Transport von Kohlendioxid technisch möglich ist.
+
 (4) (weggefallen)
 
 ### (XXXX) §§ 6 bis 8 — (weggefallen)
@@ -34,9 +37,9 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (1)(außer Kraft)
 
-(2) Für Nachprüfungsverfahren vor der Vergabekammer sind für Vorhaben nach § 2 die vergaberechtlichen Vorschriften mit folgenden Maßgaben anzuwenden:
+(2) Für Nachprüfungsverfahren vor der Vergabekammer sind für Vorhaben nach § 2 dieses Gesetzes in der vor dem 1. Juli 2025 geltenden Fassung die vergaberechtlichen Vorschriften mit folgenden Maßgaben anzuwenden:
 
-1. Ergänzend zu § 166 Absatz 1 Satz 3 des Gesetzes gegen Wettbewerbsbeschränkungen kann auch nach Lage der Akten entschieden werden, soweit dies der Beschleunigung dient. Die mündliche Verhandlung kann im Wege der Bild- und Tonübertragung nach § 128a der Zivilprozessordnung durchgeführt werden.
+1. Ergänzend zu § 166 Absatz 1 Satz 3 des Gesetzes gegen Wettbewerbsbeschränkungen kann auch nach Lage der Akten entschieden werden, soweit dies der Beschleunigung dient.
 
 2. Abweichend von § 167 Absatz 1 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen trifft und begründet die Vergabekammer ihre Entscheidung innerhalb einer Frist von drei Wochen ab Eingang des Nachprüfungsantrags. Abweichend von § 167 Absatz 1 Satz 2 und 3 des Gesetzes gegen Wettbewerbsbeschränkungen kann die Entscheidungsfrist von drei Wochen nur einmalig und höchstens um zwei Wochen verlängert werden.
 
@@ -46,23 +49,19 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 5. Stellt die Vergabekammer im Nachprüfungsverfahren einen Verstoß des Auftraggebers im Sinne des § 135 Absatz 1 Nummer 1 oder 2 des Gesetzes gegen Wettbewerbsbeschränkungen fest, hat sie den Absatz 1 Nummer 4 bis 6 zu beachten.
 
-(3) Für die sofortige Beschwerde sind für Vorhaben nach § 2 die vergaberechtlichen Vorschriften mit folgenden Maßgaben anzuwenden:
+(3) Für die sofortige Beschwerde sind für Vorhaben nach § 2 dieses Gesetzes in der vor dem 1. Juli 2025 geltenden Fassung die vergaberechtlichen Vorschriften mit folgenden Maßgaben anzuwenden:
 
 1. § 171 Absatz 2 des Gesetzes gegen Wettbewerbsbeschränkungen ist mit der Maßgabe anzuwenden, dass es auf die Frist in ihrer Ausgestaltung nach Absatz 2 Nummer 2 ankommt.
 
 2. Abweichend von § 172 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen ist die sofortige Beschwerde innerhalb von einer Notfrist von einer Woche einzulegen.
 
-3. Abweichend von § 173 Absatz 1 Satz 2 und 3 des Gesetzes gegen Wettbewerbsbeschränkungen entfällt die aufschiebende Wirkung gegenüber der Entscheidung der Vergabekammer bereits eine Woche nach Ablauf der Beschwerdefrist und kann nur für bis zu sechs Wochen verlängert werden. Bei der Abwägung nach § 173 Absatz 2 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen sind zusätzlich der Zweck nach § 1 sowie das besondere Interesse nach § 3 zu berücksichtigen, das in der Regel überwiegt.
+3. Bei der Abwägung nach § 176 Absatz 1 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen sind zusätzlich der Zweck nach § 1 sowie das besondere Interesse nach § 3 zu berücksichtigen, das in der Regel überwiegt. Abweichend von § 176 Absatz 3 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen ist die Vorabentscheidung über den Zuschlag längstens innerhalb von einer Woche nach Eingang des Antrags zu treffen und im Fall einer ausnahmsweisen Verlängerung der Zweck nach § 1 sowie das besondere Interesse nach § 3 zu berücksichtigen, das in der Regel überwiegt.
 
-4. Bei der Abwägung nach § 176 Absatz 1 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen sind zusätzlich der Zweck nach § 1 sowie das besondere Interesse nach § 3 zu berücksichtigen, das in der Regel überwiegt. Abweichend von § 176 Absatz 3 Satz 1 des Gesetzes gegen Wettbewerbsbeschränkungen ist die Vorabentscheidung über den Zuschlag längstens innerhalb von einer Woche nach Eingang des Antrags zu treffen und im Fall einer ausnahmsweisen Verlängerung der Zweck nach § 1 sowie das besondere Interesse nach § 3 zu berücksichtigen, das in der Regel überwiegt.
+4. Ergänzend zu § 175 Absatz 2 in Verbindung mit § 65 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen kann das Gericht im Ausnahmefall nach Lage der Akten entscheiden, insbesondere wenn dies der Beschleunigung dient und kein unmittelbarer Eindruck der Parteien oder direkter Austausch des tatsächlichen und rechtlichen Vortrags erforderlich ist.
 
-5. § 177 des Gesetzes gegen Wettbewerbsbeschränkungen ist nicht anzuwenden.
+5. § 178 des Gesetzes gegen Wettbewerbsbeschränkungen ist mit der Maßgabe anzuwenden, dass die Beschwerdeentscheidung innerhalb einer Frist von fünf Wochen ab Eingang der sofortigen Beschwerde zu treffen und zu begründen ist. Bei besonderen tatsächlichen oder rechtlichen Schwierigkeiten kann der Vorsitzende im Ausnahmefall die Frist durch Mitteilung an die Beteiligten einmalig um höchstens zwei Wochen verlängern. Abweichend von § 178 Satz 2 des Gesetzes gegen Wettbewerbsbeschränkungen entscheidet das Gericht stets in der Sache selbst.
 
-6. Ergänzend zu § 175 Absatz 2 in Verbindung mit § 65 Absatz 1 des Gesetzes gegen Wettbewerbsbeschränkungen kann das Gericht im Ausnahmefall nach Lage der Akten entscheiden, insbesondere wenn dies der Beschleunigung dient und kein unmittelbarer Eindruck der Parteien oder direkter Austausch des tatsächlichen und rechtlichen Vortrags erforderlich ist. Die mündliche Verhandlung kann im Wege der Bild- und Tonübertragung nach § 128a der Zivilprozessordnung durchgeführt werden.
-
-7. § 178 des Gesetzes gegen Wettbewerbsbeschränkungen ist mit der Maßgabe anzuwenden, dass die Beschwerdeentscheidung innerhalb einer Frist von fünf Wochen ab Eingang der sofortigen Beschwerde zu treffen und zu begründen ist. Bei besonderen tatsächlichen oder rechtlichen Schwierigkeiten kann der Vorsitzende im Ausnahmefall die Frist durch Mitteilung an die Beteiligten einmalig um höchstens zwei Wochen verlängern. Abweichend von § 178 Satz 2 des Gesetzes gegen Wettbewerbsbeschränkungen entscheidet das Gericht stets in der Sache selbst.
-
-8. Für das Beschwerdegericht gilt Nummer 5 entsprechend.
+6. Für das Beschwerdegericht gilt Absatz 2 Nummer 5 entsprechend.
 
 (4) (außer Kraft)
 
@@ -107,3 +106,32 @@ Das Bundesverwaltungsgericht entscheidet im ersten und letzten Rechtszug über s
 (2) Die §§ 1 bis 10 treten mit Ausnahme des § 5 Absatz 2 und 3 und des § 9 Absatz 2, 3 und 5 mit Ablauf des 30. Juni 2025 außer Kraft. § 13 tritt mit Ablauf des 30. Juni 2027 außer Kraft.
 
 ### Anlage — (zu § 2)
+
+(Fundstelle: BGBl. I 2022, 809; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Nr. | Vorhabenstandorte |
+| --- | --- |
+| 1. | Brunsbüttel (Schleswig-Holstein) |
+| 1.1 | Anlage nach § 2 Absatz 1 Nr. 1 – FSRU (Standort: Hafen) |
+| 1.2 | Anlage nach § 2 Absatz 1 Nr. 2 – Flüssigerdgas-Terminal (Standort: German LNG Terminal) |
+| 1.3 | Leitungen nach § 2 Absatz 1 Nr. 3 (Standort German LNG Terminal und Standort Hafen – Anschlusspunkt Gasleitungsnetz) |
+| 2. | Wilhelmshaven (Niedersachsen) |
+| 2.1 | Anlage nach § 2 Absatz 1 Nr. 1 – FSRU (Standort: Voslapper Groden Nord 1) |
+| 2.2 | Anlage nach § 2 Absatz 1 Nr. 1 – FSRU (Standort: NWO Terminal) |
+| 2.3 | Anlage nach § 2 Absatz 1 Nr. 1 – FSRU (Standort: Voslapper Groden Nord 2) |
+| 2.4 | Anlage nach § 2 Absatz 1 Nr. 2 – Flüssigerdgas-Terminal (Standort: Voslapper Groden) |
+| 2.5 | Leitungen nach § 2 Absatz 1 Nr. 3 (Standort Voslapper Groden Nord 1 und Nord 2 – Anschlusspunkt Gasfernleitungsnetz) |
+| 2.6 | Leitungen nach § 2 Absatz 1 Nr. 3 (Standort NWO Terminal – Anschlusspunkt Gasfernleitungsnetz) |
+| 2.7 | Leitung nach § 2 Absatz 1 Nr. 3 (mittelbare LNG-Anbindungsleitung Wilhelmshaven – Leer „GWL") |
+| 2.8 | Leitung nach § 2 Absatz 1 Nr. 6 (Gasfernleitung Etzel-Wardenburg-Drohne) |
+| 3. | Stade/Bützfleth (Niedersachsen) |
+| 3.1 | Anlage nach § 2 Absatz 1 Nr. 1 – FSRU (Standort Hafen) |
+| 3.2 | Anlage nach § 2 Absatz 1 Nr. 2 – Flüssigerdgas-Terminal (Standort: Hanseatic Energy Hub) |
+| 3.3 | Leitung nach § 2 Absatz 1 Nr. 3 (Standort Hafen und Hanseatic Energy Hub – Anschlusspunkt Gasfernleitungsnetz) |
+| 3.4 | Leitung nach § 2 Absatz 1 Nr. 6 (Gasfernleitung Elbe Süd-Achim und Verdichter Achim/Embsen) |
+| 4. | Mukran/Hafen (Mecklenburg-Vorpommern) |
+| 4.1 | zwei Anlagen nach § 2 Absatz 1 Nr. 1 – FSRU (Standort 1 und 2 im Hafen) |
+| 4.2 | Leitung nach § 2 Absatz 1 Nr. 3 (Standort Hafen Mukran/Prorer Wiek (auf See) – Anschlusspunkt Lubmin (Gasfernleitungsnetz)) |
+| 5. | Lubmin (Mecklenburg-Vorpommern) |
+| 5.1 | Anlage nach § 2 Absatz 1 Nr. 1 – FSRU (Standort im Hafen) |
+| 5.2 | Leitung nach § 2 Absatz 1 Nr. 3 (Standort im Hafen – Anschlusspunkt Gasfernleitungsnetz) |

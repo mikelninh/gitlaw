@@ -20,6 +20,8 @@ Unbeschadet der Aufgaben der Bundespolizei werden der Zollverwaltung die Aufgabe
 
 3. der Beseitigung von Störungen und der Abwehr von Gefahren, die die Sicherheit der Grenzen beeinträchtigen (§ 2 Abs. 2 Nr. 3 des Bundespolizeigesetzes)
 
+zur Ausübung übertragen.
+
 ### § 2
 
 Unbeschadet der Aufgaben der Bundespolizei werden der Zollverwaltung die Aufgaben
@@ -29,6 +31,8 @@ Unbeschadet der Aufgaben der Bundespolizei werden der Zollverwaltung die Aufgabe
 2. nach den §§ 10 und 19 Abs. 1 Satz 2 des Passgesetzes vom 19. April 1986 (BGBl. I S. 537) in der jeweils geltenden Fassung und
 
 3. nach § 8 Nr. 1 Buchstabe b und Nr. 3 des Freizügigkeitsgesetzes/EU vom 30. Juli 2004 (BGBl. I S. 1950, 1986) in der jeweils geltenden Fassung
+
+zur Ausübung übertragen, soweit sie im Zusammenhang mit der Wahrnehmung der Aufgaben nach § 1 anfallen.
 
 ### § 3
 
@@ -53,3 +57,166 @@ Das Bundesministerium des Innern, für Bau und Heimat benennt dem Bundesminister
 Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 
 ### Anlage — (zu § 1)
+
+(Fundstelle des Originaltextes: BGBl. I 2005, 1868 - 1869; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| 1. | Schleswig-Holstein |
+| --- | --- |
+|  | Niendorf |
+|  | Neustadt |
+|  | Grömitz |
+|  | Heiligenhafen |
+|  | Burgstaaken |
+|  | Orth |
+|  | Laboe |
+|  | Möltenort/Heikendorf |
+|  | Schilksee |
+|  | Strande |
+|  | Rendsburg |
+|  | Eckernförde |
+|  | Ostseebad Damp |
+|  | Schleswig |
+|  | Kappeln |
+|  | Schleimünde |
+|  | Maasholm |
+|  | Gelting |
+|  | Quern-Neukirchen |
+|  | Langballigau |
+|  | Glücksburg |
+|  | Westerland/Sylt (Flugplatz) |
+|  | List/Sylt |
+|  | Hörnum/Sylt |
+|  | Dagebüll |
+|  | Wyk/Föhr |
+|  | Wittdün/Amrum |
+|  | Pellworm |
+|  | Strucklahnungshörn/Nordstrand |
+|  | Süderhafen/Nordstrand |
+|  | Husum |
+|  | Friedrichstadt |
+|  | Tönning |
+|  | Büsum |
+|  | Meldorfer Hafen |
+|  | Friedrichskoog |
+|  | Helgoland |
+|  | Helgoland-Düne (Flugplatz) |
+|  | Itzehoe |
+|  | Wewelsfleth |
+|  | Glückstadt |
+|  | Elmshorn |
+|  | Uetersen |
+|  | Wedel |
+| 2. | Hamburg |
+|  | Hamburg-Neuenfelde |
+| 3. | Niedersachsen |
+|  | Buxtehude |
+|  | Stade |
+|  | Stadersand |
+|  | Bützflether Sand |
+|  | Otterndorf |
+|  | Lemwerder (Hafen) |
+|  | Elsfleth |
+|  | Brake |
+|  | Großensiel |
+|  | Nordenham |
+|  | Fedderwardersiel |
+|  | Eckwarderhörne |
+|  | Varel |
+|  | Wilhelmshaven |
+|  | Hooksiel |
+|  | Horumersiel |
+|  | Carolinensiel (Harlesiel) |
+|  | Neuharlingersiel |
+|  | Bensersiel |
+|  | Westeraccumersiel |
+|  | Norddeich |
+|  | Greetsiel |
+|  | Wangerooge (Hafen) |
+|  | Spiekeroog |
+|  | Langeoog (Hafen) |
+|  | Baltrum (Hafen) |
+|  | Norderney (Hafen) |
+|  | Juist (Hafen) |
+|  | Borkum (Hafen) |
+|  | Leer |
+|  | Weener |
+|  | Papenburg |
+|  | Herbrum |
+| 4. | Baden-Württemberg |
+|  | Weil-Rheinhafen |
+|  | Weil-Schiffsanlegestelle |
+|  | Weil-Friedlingen |
+|  | Basel Bad. Rangierbahnhof in Weil am Rhein |
+|  | Weil-Ost |
+|  | Lörrach-Wiesenuferweg |
+|  | Lörrach-Wiesentalbahn |
+|  | Inzlingen |
+|  | Grenzacherhorn |
+|  | Grenzach (Fa. Hoffmann La Roche AG) |
+|  | Grenzach (Fa. Geigy) |
+|  | Wyhlen (Wyhlen GmbH) |
+|  | Rheinfelden-Rheinhafen |
+|  | Rheinfelden |
+|  | Bad Säckingen (Alte Rheinbrücke) |
+|  | Laufenburg |
+|  | Laufenburg-Stadt |
+|  | Albbruck |
+|  | Dogern |
+|  | Waldshut-Rheinfähre |
+|  | Waldshut Bahnhof |
+|  | Rheinheim |
+|  | Reckingen |
+|  | Rötteln |
+|  | Herdern |
+|  | Günzgen |
+|  | Bühl |
+|  | Dettighofen |
+|  | Baltersweil |
+|  | Lottstetten Bahnhof |
+|  | Lottstetten-Dorf |
+|  | Lottstetten |
+|  | Nack |
+|  | Altenburg-Rheinbrücke |
+|  | Altenburg-Nohl |
+|  | Altenburg-Rheinau Bahnhof |
+|  | Jestetten-Hardt |
+|  | Jestetten Bahnhof |
+|  | Jestetten-Wangental |
+|  | Weisweil |
+|  | Erzingen |
+|  | Erzingen Bahnhof |
+|  | Eggingen |
+|  | Eberfingen |
+|  | Stühlingen |
+|  | Fützen |
+|  | Wiechs-Schlauch |
+|  | Wiechs-Dorf |
+|  | Büßlingen |
+|  | Schlatt am Randen |
+|  | Ebringen |
+|  | Thayngen Bahnhof |
+|  | Randegg |
+|  | Gailingen-West |
+|  | Gailingen-Brücke |
+|  | Gailingen-Ost |
+|  | Murbach |
+|  | Gottmadingen |
+|  | Gasthof "Spießhof" an der B 34 |
+|  | Rielasingen |
+|  | Öhningen |
+|  | Öhningen-Oberstaad |
+|  | Wangen |
+|  | Hemmenhofen |
+|  | Gaienhofen |
+|  | Radolfzell |
+|  | Insel Reichenau |
+|  | Konstanz-Paradieser Tor |
+|  | Konstanz-Wiesenstraße |
+|  | Konstanz-Klein Venedig |
+|  | Konstanz-Schweizer Personen Bahnhof |
+|  | Konstanz-Hafen |
+|  | Mainau |
+|  | Überlingen |
+|  | Meersburg |
+|  | Friedrichshafen-Hafen |
+|  | Langenargen |

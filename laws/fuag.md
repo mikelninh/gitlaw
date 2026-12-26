@@ -2,7 +2,7 @@
 
 **Abkürzung:** FuAG
 **Ausfertigungsdatum:** 2017-06-27
-**Stand:** Zuletzt geändert durch Art. 1 G v. 6.5.2024 I Nr. 148
+**Stand:** Zuletzt geändert durch Art. 2 G v. 20.7.2026 I Nr. 214
 
 ---
 
@@ -20,15 +20,31 @@
 
 (1) Dieses Gesetz gilt nicht für
 
-1. Funkanlagen, die von Funkamateuren im Sinne von § 2 Nummer 1 des Amateurfunkgesetzes vom 23. Juni 1997 (BGBl. I S. 1494), das zuletzt durch Artikel 8 des Gesetzes vom 4. November 2016 (BGBl. I S. 2473) geändert worden ist, verwendet werden, es sei denn, die Anlagen werden auf dem Markt bereitgestellt; als nicht auf dem Markt bereitgestellt gelten a)Bausätze für Funkanlagen, die von Funkamateuren zusammengebaut und für ihre Zwecke verwendet werden,b)Funkanlagen, die von Funkamateuren umgebaut und für ihre Zwecke verwendet werden, sowiec)Funkanlagen, die von Funkamateuren im Rahmen des Amateurfunkdienstes zu experimentellen und wissenschaftlichen Zwecken zusammengebaut wurden, Bausätze für Funkanlagen, die von Funkamateuren zusammengebaut und für ihre Zwecke verwendet werden, Funkanlagen, die von Funkamateuren umgebaut und für ihre Zwecke verwendet werden, sowie Funkanlagen, die von Funkamateuren im Rahmen des Amateurfunkdienstes zu experimentellen und wissenschaftlichen Zwecken zusammengebaut wurden,
+1. Funkanlagen, die von Funkamateuren im Sinne von § 2 Nummer 1 des Amateurfunkgesetzes vom 23. Juni 1997 (BGBl. I S. 1494), das zuletzt durch Artikel 8 des Gesetzes vom 4. November 2016 (BGBl. I S. 2473) geändert worden ist, verwendet werden, es sei denn, die Anlagen werden auf dem Markt bereitgestellt; als nicht auf dem Markt bereitgestellt gelten
+
+a) Bausätze für Funkanlagen, die von Funkamateuren zusammengebaut und für ihre Zwecke verwendet werden,
+
+b) Funkanlagen, die von Funkamateuren umgebaut und für ihre Zwecke verwendet werden, sowie
+
+c) Funkanlagen, die von Funkamateuren im Rahmen des Amateurfunkdienstes zu experimentellen und wissenschaftlichen Zwecken zusammengebaut wurden,
 
 2. Ausrüstung im Sinne der Richtlinie 2014/90/EU des Europäischen Parlaments und des Rates vom 23. Juli 2014 über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates (ABl. L 257 vom 28.8.2014, S. 146), in ihrer jeweiligen Fassung sowie Ausrüstung im Sinne der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 163 vom 25.6.2009, S. 1),
 
-3. die folgende Luftfahrtausrüstung, wenn diese Ausrüstung in den Anwendungsbereich der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates fällt und ausschließlich für die Nutzung in der Luft bestimmt ist: a)Luftfahrzeuge, die keine unbemannten Luftfahrzeuge sind, und die dazugehörigen Motoren, Propeller und Teile und die dazugehörige nicht eingebaute Ausrüstung,b)unbemannte Luftfahrzeuge sowie die dazugehörigen Motoren, Propeller, Teile und die dazugehörige nicht eingebaute Ausrüstung, deren Konstruktion gemäß Artikel 56 Absatz 1 der genannten Verordnung zertifiziert ist und die zum Betrieb ausschließlich auf den durch die Vollzugsordnung für den Funkdienst der Internationalen Fernmeldeunion zugeteilten Frequenzen für den geschützten Flugbetrieb bestimmt sind, Luftfahrzeuge, die keine unbemannten Luftfahrzeuge sind, und die dazugehörigen Motoren, Propeller und Teile und die dazugehörige nicht eingebaute Ausrüstung, unbemannte Luftfahrzeuge sowie die dazugehörigen Motoren, Propeller, Teile und die dazugehörige nicht eingebaute Ausrüstung, deren Konstruktion gemäß Artikel 56 Absatz 1 der genannten Verordnung zertifiziert ist und die zum Betrieb ausschließlich auf den durch die Vollzugsordnung für den Funkdienst der Internationalen Fernmeldeunion zugeteilten Frequenzen für den geschützten Flugbetrieb bestimmt sind,
+3. die folgende Luftfahrtausrüstung, wenn diese Ausrüstung in den Anwendungsbereich der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates fällt und ausschließlich für die Nutzung in der Luft bestimmt ist:
+
+a) Luftfahrzeuge, die keine unbemannten Luftfahrzeuge sind, und die dazugehörigen Motoren, Propeller und Teile und die dazugehörige nicht eingebaute Ausrüstung,
+
+b) unbemannte Luftfahrzeuge sowie die dazugehörigen Motoren, Propeller, Teile und die dazugehörige nicht eingebaute Ausrüstung, deren Konstruktion gemäß Artikel 56 Absatz 1 der genannten Verordnung zertifiziert ist und die zum Betrieb ausschließlich auf den durch die Vollzugsordnung für den Funkdienst der Internationalen Fernmeldeunion zugeteilten Frequenzen für den geschützten Flugbetrieb bestimmt sind,
 
 4. kunden- und anwendungsspezifisch angefertigte Erprobungsmodule, die von Fachleuten ausschließlich in Forschungs- und Entwicklungseinrichtungen für Forschungs- und Entwicklungszwecke verwendet werden,
 
-5. Funkanlagen, die ausschließlich benutzt werden für a)Tätigkeiten im Zusammenhang mit der öffentlichen Sicherheit, der Verteidigung, der Sicherheit des Staates einschließlich seines wirtschaftlichen Wohls, wenn sich die Tätigkeiten auf Angelegenheiten der staatlichen Sicherheit beziehen, oderb)Tätigkeiten des Staates im strafrechtlichen Bereich. Tätigkeiten im Zusammenhang mit der öffentlichen Sicherheit, der Verteidigung, der Sicherheit des Staates einschließlich seines wirtschaftlichen Wohls, wenn sich die Tätigkeiten auf Angelegenheiten der staatlichen Sicherheit beziehen, oder Tätigkeiten des Staates im strafrechtlichen Bereich.
+5. Funkanlagen, die ausschließlich benutzt werden für
+
+a) Tätigkeiten im Zusammenhang mit der öffentlichen Sicherheit, der Verteidigung, der Sicherheit des Staates einschließlich seines wirtschaftlichen Wohls, wenn sich die Tätigkeiten auf Angelegenheiten der staatlichen Sicherheit beziehen, oder
+
+b) Tätigkeiten des Staates im strafrechtlichen Bereich.
+
+Die §§ 32 und 37 Absatz 1 Nummer 14 sind auch auf Funkanlagen und Geräte im Sinne des Satzes 1 Nummer 1 und 3 anzuwenden sowie auf Funkanlagen im Sinne der Nummer 5, soweit diese nicht Zwecken der Verteidigung dienen.
 
 (2) Unberührt durch dieses Gesetz bleiben
 
@@ -42,11 +58,17 @@
 
 5. immissionsschutzrechtliche Anforderungen an Funkanlagen nach dem Bundesimmissionsschutzgesetz und nach aufgrund des Bundesimmissionsschutzgesetzes erlassenen Rechtsverordnungen.
 
+Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates vom 4. Juli 2018 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Agentur der Europäischen Union für Flugsicherheit sowie zur Änderung der Verordnungen (EG) Nr. 2111/2005, (EG) Nr. 1008/2008, (EU) Nr. 996/2010, (EU) Nr. 376/2014 und Richtlinien 2014/30/EU und 2014/53/EU des Europäischen Parlaments und des Rates, und zur Aufhebung der Verordnungen (EG) Nr. 552/2004 und (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG) Nr. 3922/91 des Rates (ABl. L 212 vom 22.8.2018, S. 1).
+
 ### § 3 — Begriffsbestimmungen
 
 (1) Im Sinne dieses Gesetzes ist beziehungsweise sind
 
-1. „Funkanlage“ ein elektrisches oder elektronisches Erzeugnis, das a)bestimmungsgemäß Funkwellen zum Zweck der Funkkommunikation oder der Funkortung ausstrahlt und/oder empfängt oderb)Zubehör, wie zum Beispiel eine Antenne, benötigt, damit es bestimmungsgemäß Funkwellen zum Zweck der Funkkommunikation oder der Funkortung ausstrahlen und/oder empfangen kann; bestimmungsgemäß Funkwellen zum Zweck der Funkkommunikation oder der Funkortung ausstrahlt und/oder empfängt oder Zubehör, wie zum Beispiel eine Antenne, benötigt, damit es bestimmungsgemäß Funkwellen zum Zweck der Funkkommunikation oder der Funkortung ausstrahlen und/oder empfangen kann;
+1. „Funkanlage“ ein elektrisches oder elektronisches Erzeugnis, das
+
+a) bestimmungsgemäß Funkwellen zum Zweck der Funkkommunikation oder der Funkortung ausstrahlt und/oder empfängt oder
+
+b) Zubehör, wie zum Beispiel eine Antenne, benötigt, damit es bestimmungsgemäß Funkwellen zum Zweck der Funkkommunikation oder der Funkortung ausstrahlen und/oder empfangen kann;
 
 2. „Funkkommunikation“ die elektronische Kommunikation mittels Funkwellen;
 
@@ -58,7 +80,11 @@
 
 6. „Funkanlagenklasse“ eine Klassenbezeichnung für bestimmte Kategorien von Funkanlagen, die im Sinne dieses Gesetzes als vergleichbar gelten, und zur Vorgabe der Funkschnittstellen, für die die Funkanlagen ausgelegt wurden;
 
-7. „funktechnische Störung“ ein Störeffekt, der a)für das Funktionieren eines Funknavigationsdienstes oder anderer sicherheitsbezogener Dienste eine Gefahr darstellt oderb)einen Funkdienst, der im Einklang mit den geltenden internationalen, gemeinschaftlichen oder nationalen Vorschriften betrieben wird, anderweitig schwerwiegend beeinträchtigt, behindert oder wiederholt unterbricht; für das Funktionieren eines Funknavigationsdienstes oder anderer sicherheitsbezogener Dienste eine Gefahr darstellt oder einen Funkdienst, der im Einklang mit den geltenden internationalen, gemeinschaftlichen oder nationalen Vorschriften betrieben wird, anderweitig schwerwiegend beeinträchtigt, behindert oder wiederholt unterbricht;
+7. „funktechnische Störung“ ein Störeffekt, der
+
+a) für das Funktionieren eines Funknavigationsdienstes oder anderer sicherheitsbezogener Dienste eine Gefahr darstellt oder
+
+b) einen Funkdienst, der im Einklang mit den geltenden internationalen, gemeinschaftlichen oder nationalen Vorschriften betrieben wird, anderweitig schwerwiegend beeinträchtigt, behindert oder wiederholt unterbricht;
 
 8. „elektromagnetische Störung“ eine Störung im Sinne von § 3 Nummer 5 des Gesetzes über die elektromagnetische Verträglichkeit von Betriebsmitteln vom 16. Dezember 2016 (BGBl. I S. 2879);
 
@@ -90,19 +116,23 @@
 
 22. „Konformitätsbewertungsstelle“ eine Stelle, die Konformitätsbewertungstätigkeiten durchführt;
 
-23. „Rückruf“ jede Maßnahme, die darauf abzielt, die Rückgabe einer dem Endnutzer bereitgestellten Funkanlage zu erwirken;
+23. „notifizierte Stelle“ eine Konformitätsbewertungsstelle, die nach § 22 notifiziert ist;
 
-24. „Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass eine Funkanlage, die sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird;
+24. „Rückruf“ jede Maßnahme, die darauf abzielt, die Rückgabe einer dem Endnutzer bereitgestellten Funkanlage zu erwirken;
 
-25. „Harmonisierungsvorschriften der Europäischen Union“ Rechtsvorschriften der Europäischen Union zur Harmonisierung der Bedingungen für die Vermarktung von Produkten;
+25. „Rücknahme“ jede Maßnahme, mit der verhindert werden soll, dass eine Funkanlage, die sich in der Lieferkette befindet, auf dem Markt bereitgestellt wird;
 
-26. „CE-Kennzeichnung“ die Kennzeichnung, durch die der Hersteller erklärt, dass die Funkanlage den Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Europäischen Union, die ihre Anbringung vorschreiben, festgelegt sind;
+26. „Harmonisierungsvorschriften der Europäischen Union“ Rechtsvorschriften der Europäischen Union zur Harmonisierung der Bedingungen für die Vermarktung von Produkten;
 
-27. „EU-Konformitätserklärung“ eine Erklärung gemäß Artikel 18 in Verbindung mit Anhang VI der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG (ABl. L 153 vom 22.5.2014, S. 62);
+27. „CE-Kennzeichnung“ die Kennzeichnung, durch die der Hersteller erklärt, dass die Funkanlage den Anforderungen genügt, die in den Harmonisierungsrechtsvorschriften der Europäischen Union, die ihre Anbringung vorschreiben, festgelegt sind;
 
-28. „vereinfachte EU-Konformitätserklärung“ eine Erklärung gemäß Artikel 18 in Verbindung mit Anhang VII der Richtlinie 2014/53/EU;
+28. „EU-Konformitätserklärung“ eine Erklärung gemäß Artikel 18 in Verbindung mit Anhang VI der Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG (ABl. L 153 vom 22.5.2014, S. 62);
 
-29. „Senderbetreiber“ derjenige, dem Frequenzen zum Betreiben von Sendefunkgeräten oder Funknetzen zugeteilt sind.
+29. „vereinfachte EU-Konformitätserklärung“ eine Erklärung gemäß Artikel 18 in Verbindung mit Anhang VII der Richtlinie 2014/53/EU;
+
+30. „Senderbetreiber“ derjenige, dem Frequenzen zum Betreiben von Sendefunkgeräten oder Funknetzen zugeteilt sind;
+
+31. „Notfallmodus für den Binnenmarkt“ der Notfallmodus für den Binnenmarkt im Sinne von Artikel 3 Nummer 3 der Verordnung (EU) 2024/2747.
 
 (2) Wenn die Kommission Durchführungsrechtsakte erlässt, in denen sie festlegt, ob bestimmte Kategorien elektrischer oder elektronischer Produkte der Definition in Absatz 1 Nummer 1 entsprechen, sind diese zu berücksichtigen.
 
@@ -178,6 +208,8 @@
 
 (1) Wenn der Hersteller Funkanlagen in Verkehr bringt, hat er sicherzustellen, dass diese so entworfen und gebaut wurden, dass sie den grundlegenden Anforderungen des § 4 Absatz 1 und 2 und, soweit zutreffend, Absatz 3 entsprechen. Zudem hat der Hersteller sicherzustellen, dass diese Funkanlagen so gebaut sind, dass sie in mindestens einem Mitgliedstaat der Europäischen Union betrieben werden können, ohne die Vorschriften über die Nutzung des Funkspektrums zu verletzen.
 
+(2) Der Hersteller darf Funkanlagen nur in Verkehr bringen, wenn zuvor in einem Konformitätsbewertungsverfahren nach § 18 Absatz 1 oder 2 nachgewiesen wurde, dass die Funkanlagen den Anforderungen des § 4 genügen. Der Hersteller stellt für die Funkanlage eine EU-Konformitätserklärung aus und bringt die CE-Kennzeichnung gemäß § 19 an.
+
 (3) Der Hersteller hat die technischen Unterlagen und die EU-Konformitätserklärung nach dem Inverkehrbringen der Funkanlage zehn Jahre für die Bundesnetzagentur zur Einsicht bereitzuhalten.
 
 (4) Der Hersteller hat durch geeignete Verfahren sicherzustellen, dass bei Serienfertigung stets Konformität mit den Anforderungen dieses Gesetzes sichergestellt ist. Änderungen am Entwurf oder an den Merkmalen einer Funkanlage sowie Änderungen der harmonisierten Normen oder anderer technischer Spezifikationen, auf die bei der Erklärung der Konformität einer Funkanlage verwiesen wird, sind angemessen zu berücksichtigen.
@@ -187,6 +219,8 @@
 (6) Hat der Hersteller Kenntnis davon oder Grund zu der Annahme, dass von einer Funkanlage eine Gefahr ausgeht, hat der Hersteller Stichproben von auf dem Markt bereitgestellten Funkanlagen zu nehmen und zu überprüfen, soweit dies zum Schutz der Gesundheit und der Sicherheit der Endnutzer erforderlich ist. Der Hersteller führt ein Verzeichnis der Beschwerden, der nichtkonformen Funkanlagen und der Rückrufe. Der Hersteller unterrichtet die Händler fortlaufend über diese Überwachungstätigkeiten.
 
 ### § 10 — Kennzeichnungs- und Informationspflichten des Herstellers
+
+(1) Der Hersteller hat dafür zu sorgen, dass seine Funkanlagen beim Inverkehrbringen eine Typen-, Chargen- oder Seriennummer oder eine andere Information zu ihrer Identifikation tragen. Falls dies aufgrund der Größe oder der Art der Funkanlage nicht möglich ist, hat der Hersteller dafür zu sorgen, dass die zur Identifikation erforderliche Information auf der Verpackung oder in den der Funkanlage beigefügten Unterlagen angegeben wird.
 
 (2) Der Hersteller hat beim Inverkehrbringen der Funkanlage seinen Namen, seinen eingetragenen Handelsnamen oder seine eingetragene Handelsmarke sowie seine Postanschrift auf der Funkanlage anzugeben. Falls dies aufgrund der Größe oder der Art der Funkanlage nicht möglich ist, müssen die Kontaktdaten auf der Verpackung oder in den der Funkanlage beigefügten Unterlagen angegeben werden. Die Kontaktdaten sind in einer Sprache abzufassen, die von den Endnutzern und der Bundesnetzagentur leicht verstanden werden kann. Die Postanschrift muss eine zentrale Stelle bezeichnen, über die der Hersteller kontaktiert werden kann.
 
@@ -310,6 +344,8 @@ Stimmt eine Funkanlage mit den einschlägigen harmonisierten Normen oder Teilen 
 
 (4) Bei der Konformitätsbewertung sind alle Bedingungen für die bestimmungsgemäße Nutzung zu berücksichtigen. In Bezug auf die Anforderung nach § 4 Absatz 1 Nummer 1 sind zusätzlich die nach vernünftigem Ermessen vorhersehbaren Nutzungen zu berücksichtigen. Kann eine Funkanlage in unterschiedlichen Konfigurationen betrieben werden, so muss sich die Konformitätsbewertung auf alle möglichen Konfigurationen erstrecken.
 
+(5) Wurde mit dem Konformitätsbewertungsverfahren nachgewiesen, dass die Funkanlage den Anforderungen des § 4 genügt, so stellt der Hersteller die EU-Konformitätserklärung aus und bringt die CE-Kennzeichnung nach § 19 an. Die EU-Konformitätserklärung muss immer auf dem aktuellen Stand gehalten werden. Mit dem Ausstellen der EU-Konformitätserklärung übernimmt der Hersteller die Verantwortung dafür, dass die Funkanlage den Anforderungen des § 4 genügt.
+
 (6) Unterliegt eine Funkanlage mehreren Rechtsakten der Europäischen Union, in denen jeweils eine EU-Konformitätserklärung vorgeschrieben ist, so stellt der Hersteller nur eine EU-Konformitätserklärung für sämtliche Rechtsakte der Europäischen Union aus. Diese Erklärung muss alle betroffenen Rechtsakte nebst Fundstelle im Amtsblatt der Europäischen Union enthalten.
 
 ### § 19 — CE-Kennzeichnung von Funkanlagen
@@ -372,6 +408,76 @@ Stimmt eine Funkanlage mit den einschlägigen harmonisierten Normen oder Teilen 
 
 (3) Die Absätze 1 und 2 sind entsprechend auf Konformitätsbewertungsstellen anzuwenden, die Konformitätsbewertungen nach Abkommen mit Drittstaaten durchführen.
 
+## Abschnitt 4a: Notfallverfahren
+
+### § 22a — Anwendung der Notfallverfahren
+
+(1) Die Bestimmungen dieses Abschnitts finden nur Anwendung,
+
+1. wenn die Kommission einen Durchführungsrechtsakt nach Artikel 28 der Verordnung (EU) 2024/2747 in Bezug auf Funkanlagen erlassen hat und
+
+2. in Bezug auf Funkanlagen, die nach Artikel 18 Absatz 4 der Verordnung (EU) 2024/2747 als krisenrelevante Waren eingestuft wurden.
+
+(2) Die Bestimmungen dieses Abschnitts gelten mit Ausnahme des § 22c Absatz 4 nur für die im Durchführungsrechtsakt nach Absatz 1 Nummer 1 festgelegte Dauer des Notfallmodus für den Binnenmarkt, der nach Artikel 18 der Verordnung (EU) 2024/2747 aktiviert wurde.
+
+### § 22b — Vorrangigkeit der Konformitätsbewertung von als krisenrelevante Waren eingestuften Funkanlagen
+
+(1) Die notifizierten Stellen sollen Anträge auf Konformitätsbewertung von Funkanlagen, die im Durchführungsrechtsakt nach § 22a Absatz 1 Nummer 1 aufgeführt sind und den Konformitätsbewertungsverfahren nach § 18 unterliegen, unabhängig davon vorrangig bearbeiten, ob der Antrag vor oder nach der Aktivierung der Notfallverfahren nach § 22a gestellt wurde.
+
+(2) Die vorrangige Bearbeitung dieser Anträge darf für die antragstellenden Hersteller zu keinen unverhältnismäßigen Mehrkosten führen.
+
+(3) Die notifizierten Stellen sollen ihre Prüfkapazitäten für Funkanlagen, die nach der Verordnung (EU) 2024/2747 als krisenrelevante Waren eingestuft wurden, erhöhen.
+
+### § 22c — Ausnahme von den Konformitätsbewertungsverfahren bei Notfallverfahren
+
+(1) Abweichend von § 18 kann die Bundesnetzagentur auf begründeten Antrag eines Wirtschaftsakteurs das Inverkehrbringen einer bestimmten Funkanlage genehmigen,
+
+1. die in einem Durchführungsrechtsakt nach § 22a Absatz 1 Nummer 1 aufgeführt ist und
+
+2. bei der die in § 18 genannten Konformitätsbewertungsverfahren, bei denen die Einschaltung einer notifizierten Stelle vorgeschrieben ist, nicht durchgeführt wurden,
+
+wenn die Erfüllung aller in § 4 festgelegten und einschlägigen grundlegenden Anforderungen im Einklang mit den in der Genehmigung genannten Verfahren nachgewiesen wurde.
+
+(2) Hersteller von Funkanlagen, die dem Genehmigungsverfahren nach Absatz 1 unterliegen, sind für die Durchführung aller von der Bundesnetzagentur vorgegebenen Konformitätsbewertungsverfahren verantwortlich und erklären im Rahmen ihres Antrags nach Absatz 1 auf eigene Verantwortung, dass die betreffenden Funkanlagen alle in § 4 festgelegten und einschlägigen grundlegenden Anforderungen erfüllen.
+
+(3) Genehmigungen nach Absatz 1 müssen die Bedingungen und Anforderungen festlegen, unter denen die Funkanlage in Verkehr gebracht werden darf. Diese Genehmigungen enthalten mindestens
+
+1. eine Beschreibung der Verfahren, mit denen die Einhaltung der einschlägigen grundlegenden Anforderungen nach § 4 erfolgreich nachgewiesen wurde,
+
+2. etwaige besondere Anforderungen in Bezug auf die Rückverfolgbarkeit der betreffenden Funkanlage,
+
+3. ein Enddatum für die Gültigkeit der Genehmigung, das nicht über den letzten Tag des Zeitraums hinausgehen darf, für den der Notfallmodus für den Binnenmarkt nach Artikel 18 der Verordnung (EU) 2024/2747 aktiviert wurde,
+
+4. etwaige besondere Anforderungen in Bezug auf die Notwendigkeit, die fortlaufende Konformitätsbewertung sicherzustellen,
+
+5. Maßnahmen, die bei Auslaufen oder Deaktivierung des Notfallmodus für den Binnenmarkt in Bezug auf die betreffende Funkanlage zu ergreifen sind.
+
+(4) Funkanlagen, die auf Grundlage einer Genehmigung nach Absatz 1 in Verkehr gebracht werden, dürfen abweichend von § 19 nicht mit einer CE-Kennzeichnung versehen werden. Das Verbot nach Satz 1 gilt vorbehaltlich der Durchführung eines Konformitätsbewertungsverfahrens nach § 18 und gilt abweichend von § 22a Absatz 2 nach dem Auslaufen oder der Deaktivierung des Notfallmodus für den Binnenmarkt fort.
+
+(5) Bevor Funkanlagen, für die die Kommission die Gültigkeit einer von einem Mitgliedstaat der Europäischen Union erteilten Genehmigung im Wege eines Durchführungsrechtsakts nach Artikel 43c Absatz 2 Unterabsatz 1 der Richtlinie 2014/53/EU auf das Gebiet der gesamten Europäischen Union erstreckt hat, in Verkehr gebracht werden, muss auf ihnen der Hinweis angebracht werden, dass sie als „krisenrelevante Waren“ in Verkehr gebracht werden. Dieser Hinweis muss in deutscher Sprache abgefasst und klar, verständlich sowie gut lesbar sein.
+
+(6) Die Bundesnetzagentur soll die Kommission und die anderen Mitgliedstaaten der Europäischen Union unverzüglich über jede nach Absatz 1 erteilte Genehmigung unterrichten. Auf Aufforderung der Kommission hat die Bundesnetzagentur der Kommission sachdienliche Informationen zu der technischen Bewertung, die dieser Genehmigung zugrunde lag, bereitzustellen oder dazu Stellung zu nehmen.
+
+(7) Vorbehaltlich einer Erstreckung der Gültigkeit einer Genehmigung nach Absatz 1 durch die Kommission auf das Gebiet der gesamten Europäischen Union auf der Grundlage eines Durchführungsrechtsakts nach Artikel 43c Absatz 2 oder 3 der Richtlinie 2014/53/EU gilt die Genehmigung nach Absatz 1 nur im deutschen Hoheitsgebiet. Die Bundesnetzagentur kann, solange ein solcher Durchführungsrechtsakt nicht durch die Kommission erlassen wurde, auch die Geltung entsprechender nationaler Genehmigungen anderer Mitgliedstaaten auf deutschem Hoheitsgebiet anerkennen. Die Bundesnetzagentur hat die Kommission und die anderen Mitgliedstaaten unverzüglich über jede Entscheidung zu unterrichten, die Gültigkeit einer solchen Genehmigung anzuerkennen.
+
+(8) Die Bundesnetzagentur ist in Bezug auf nach Absatz 1 genehmigte Funkanlagen befugt, alle in der Verordnung (EU) 2019/1020 und in Abschnitt 5 dieses Gesetzes vorgesehenen Abhilfemaßnahmen und beschränkenden Maßnahmen zu ergreifen. Sie hat die Kommission und die Marktüberwachungsbehörden der anderen Mitgliedstaaten unverzüglich über alle Maßnahmen nach Satz 1 zu unterrichten.
+
+(9) Die Regelungen zu den Konformitätsbewertungsverfahren nach § 18 bleiben unberührt.
+
+### § 22d — Konformitätsvermutung im Notfallmodus für den Binnenmarkt
+
+(1) Bei Funkanlagen, die mit den Normen oder gemeinsamen Spezifikationen oder Teilen davon übereinstimmen, die die Kommission im Wege eines Durchführungsrechtsaktes nach Artikel 43d Absatz 1 der Richtlinie 2014/53/EU festgelegt hat, wird widerleglich vermutet, dass diese Funkanlagen insoweit mit den grundlegenden Anforderungen nach § 4 übereinstimmen. Ab dem Tag, der auf das Auslaufen oder die Deaktivierung des Notfallmodus für den Binnenmarkt folgt, können sich Hersteller auf diese Konformitätsvermutung nicht mehr berufen. Die Konformitätsvermutung nach § 17 bleibt unberührt.
+
+(2) Funkanlagen, die während des Notfallmodus für den Binnenmarkt in Verkehr gebracht wurden und den im Durchführungsrechtsakt nach Absatz 1 Satz 1 genannten Normen oder gemeinsamen Spezifikationen entsprechen, gelten auch nach dessen Außerkrafttreten oder Aufhebung und nach dem Auslaufen oder der Deaktivierung des Notfallmodus für den Binnenmarkt als mit den in § 4 festgelegten grundlegenden Anforderungen konform, sofern kein hinreichender Grund zu der Annahme besteht, dass diese Funkanlagen eine Gefahr für die Gesundheit oder Sicherheit von Personen darstellen.
+
+(3) Ist die Bundesnetzagentur der Auffassung, dass eine im Durchführungsrechtsakt nach Absatz 1 Satz 1 genannte Norm oder gemeinsame Spezifikation den in § 4 festgelegten grundlegenden Anforderungen nicht oder nicht in vollem Umfang entspricht, hat sie die Kommission unverzüglich darüber zu unterrichten.
+
+### § 22e — Vorrangigkeit der Marktüberwachung im Notfallmodus für den Binnenmarkt
+
+(1) Die Bundesnetzagentur soll während des Notfallmodus für den Binnenmarkt Marktüberwachungstätigkeiten nach Abschnitt 5 dieses Gesetzes vorrangig an Funkanlagen durchführen, die in einem Durchführungsrechtsakt nach § 22a Absatz 1 Nummer 1 aufgeführt sind.
+
+(2) Während eines Notfallmodus für den Binnenmarkt soll die Bundesnetzagentur auch Marktüberwachungsbehörden anderer Mitgliedstaaten zur Unterstützung zur Verfügung stehen.
+
 ## Unterabschnitt 1: Zuständigkeiten und Befugnisse
 
 ### § 23 — Zuständigkeiten und Befugnisse der Bundesnetzagentur
@@ -405,6 +511,8 @@ Stimmt eine Funkanlage mit den einschlägigen harmonisierten Normen oder Teilen 
 2. andere im öffentlichen Interesse stehende und durch dieses Gesetz geschützte Werte wie die effektive und effiziente Nutzung des Funkspektrums oder die Vermeidung funktechnischer oder elektromagnetischer Störungen gefährdet oder
 
 3. mindestens einer der anwendbaren grundlegenden Anforderungen nach § 4 nicht entspricht,
+
+so prüft sie, ob die Funkanlage den Anforderungen dieses Gesetzes genügt. Die Wirtschaftsakteure sind verpflichtet, zu diesem Zweck im erforderlichen Umfang mit der Bundesnetzagentur zusammenzuarbeiten.
 
 (2) Gelangt die Bundesnetzagentur zu dem Ergebnis, dass die Funkanlage den Anforderungen dieses Gesetzes nicht genügt, so fordert sie unverzüglich den betreffenden Wirtschaftsakteur auf, innerhalb einer von ihr festgesetzten, der Art der Gefahr angemessenen Frist alle geeigneten Maßnahmen zu ergreifen, damit die Funkanlage den Anforderungen dieses Gesetzes genügt oder um die Funkanlage zurückzunehmen oder zurückzurufen. Die Bundesnetzagentur unterrichtet die notifizierte Stelle, die das Konformitätsbewertungsverfahren für die Funkanlage durchgeführt hat, über das Ergebnis ihrer Prüfung.
 
@@ -490,6 +598,8 @@ Stimmt eine Funkanlage mit den einschlägigen harmonisierten Normen oder Teilen 
 
 2. die Kommission nach Artikel 41 Absatz 1 der Richtlinie 2014/53/EU festgestellt hat, dass die Maßnahmen gerechtfertigt sind.
 
+Die Bundesnetzagentur hat die von ihr nach § 25 Absatz 1 getroffenen Maßnahmen in ihrem Amtsblatt zu veröffentlichen.
+
 (6) Die Bundesnetzagentur widerruft die nach § 25 Absatz 1 getroffenen Maßnahmen, wenn die Kommission nach Artikel 41 Absatz 1 der Richtlinie 2014/30/EU feststellt, dass die Maßnahmen nicht gerechtfertigt sind.
 
 ### § 30 — Pflichten der Bundesnetzagentur bei Funkanlagen, von denen eine Gefahr ausgeht, bei Maßnahmen anderer Mitgliedstaaten
@@ -521,6 +631,8 @@ Stimmt eine Funkanlage mit den einschlägigen harmonisierten Normen oder Teilen 
 5. ausgestellt sind oder
 
 6. betrieben werden.
+
+Sie dürfen die Funkanlagen besichtigen und prüfen, zur Prüfung betreiben lassen und unentgeltlich vorübergehend zu Prüf- und Kontrollzwecken entnehmen.
 
 (3) Die Auskunftspflichtigen haben die Maßnahmen nach Absatz 2 zu dulden.
 
@@ -599,6 +711,10 @@ Die Bundesnetzagentur kann zur Durchsetzung der Anordnungen nach § 24 Absatz 2 
 11. entgegen § 14 Absatz 1 eine Funkanlage auf dem Markt bereitstellt,
 
 12. entgegen § 16 Absatz 1 einen Wirtschaftsakteur nicht, nicht richtig oder nicht rechtzeitig nennt,
+
+12a. entgegen § 22c Absatz 4 Satz 1 eine Funkanlage mit einer CE-Kennzeichnung versieht,
+
+12b. entgegen § 22c Absatz 5 einen Hinweis nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig anbringt,
 
 13. einer vollziehbaren Anordnung nach § 31 Absatz 1 Satz 1 zuwiderhandelt oder
 

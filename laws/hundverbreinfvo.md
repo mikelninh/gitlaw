@@ -1,5 +1,4 @@
-# Verordnung über Ausnahmen zum Verbringungs- und
-Einfuhrverbot von gefährlichen Hunden in das Inland
+# Verordnung über Ausnahmen zum Verbringungs- und Einfuhrverbot von gefährlichen Hunden in das Inland
 
 **Abkürzung:** HundVerbrEinfVO
 **Ausfertigungsdatum:** 2002-04-03
@@ -15,9 +14,13 @@ Auf Grund des § 2 Abs. 2 Nr. 2 und 3 des Hundeverbringungs- und -einfuhrbeschr�
 
 Im Sinne dieser Verordnung sind:
 
-1. Begleitperson: eine Person, die einen gefährlichen Hund in das Inland verbringt oder einführt;
+1. Begleitperson:
 
-2. Nämlichkeit: Übereinstimmung des in das Inland verbrachten oder eingeführten gefährlichen Hundes mit dem in Dokumenten oder Bescheinigungen und durch Kennzeichnung nach den jeweiligen landesrechtlichen Vorschriften ausgewiesenen Tier.
+eine Person, die einen gefährlichen Hund in das Inland verbringt oder einführt;
+
+2. Nämlichkeit:
+
+Übereinstimmung des in das Inland verbrachten oder eingeführten gefährlichen Hundes mit dem in Dokumenten oder Bescheinigungen und durch Kennzeichnung nach den jeweiligen landesrechtlichen Vorschriften ausgewiesenen Tier.
 
 ### § 2 — Ausnahmen vom Verbringungs- und Einfuhrverbot
 
@@ -41,6 +44,8 @@ Im Sinne dieser Verordnung sind:
 
 3. im Falle des § 2 Abs. 3 amtliche Bescheinigungen, welche bestätigen, dass der Hund bislang nicht als gefährlich aufgefallen ist,
 
+mitzuführen und auf Verlangen der zuständigen Behörde vorzulegen.
+
 (3) Im Falle des § 2 Abs. 3 hat die Begleitperson glaubhaft zu machen, dass der Aufenthalt vorübergehend ist. Bei der Einfuhr ist eine Bescheinigung der Zollbehörden mit dem Einfuhrdatum erforderlich. Die Bescheinigung ist bei der Ausreise wieder vorzulegen.
 
 (4) Dokumente und Bescheinigungen sind auf Verlangen der zuständigen Behörde im Original vorzulegen. Bescheinigungen und Dokumente in einer fremden Sprache müssen mit einer amtlich beglaubigten deutschen Übersetzung versehen sein.
@@ -54,6 +59,8 @@ Stellt die zuständige Behörde einen Verstoß gegen die Bestimmungen des Gesetz
 2. den Hund beschlagnahmen und unterbringen oder
 
 3. das unverzügliche Zurückbringen an den Ort der Herkunft des Hundes anordnen.
+
+Die Befugnisse der zuständigen Behörde aufgrund anderer Rechtsvorschriften bleiben unberührt.
 
 ### § 5 — Inkrafttreten
 

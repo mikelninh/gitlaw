@@ -1,5 +1,4 @@
-# Verordnung über die Anerkennung von Prüfungen für die Eintragung in die
-Handwerksrolle
+# Verordnung über die Anerkennung von Prüfungen für die Eintragung in die Handwerksrolle
 
 **Abkürzung:** HwREintrV
 **Ausfertigungsdatum:** 2005-06-29
@@ -15,8 +14,7 @@ Auf Grund des § 7 Abs. 2 Satz 6 der Handwerksordnung in der Fassung der Bekannt
 
 Die Verordnung regelt die Eintragung in die Handwerksrolle für den nach § 7 Abs. 2 Satz 1 der Handwerksordnung erfassten Personenkreis, der Prüfungen in Studien- oder Schulschwerpunkten abgelegt hat, deren Inhalte Meisterprüfungen in zulassungspflichtigen Handwerken der Anlage A zur Handwerksordnung entsprechen und die vor einem staatlichen oder staatlich anerkannten Prüfungsausschuss mit Erfolg abgelegt worden sind.
 
-### § 2 — Abschlussprüfungen an Hochschulen und an solchen Bildungseinrichtungen,
-die nach Landesrecht dem tertiären Bereich zugeordnet sind
+### § 2 — Abschlussprüfungen an Hochschulen und an solchen Bildungseinrichtungen, die nach Landesrecht dem tertiären Bereich zugeordnet sind
 
 Abschlussprüfungen in Studiengängen mit technischer Ausrichtung, die an Hochschulen im Sinne des Hochschulrahmengesetzes, insbesondere an Universitäten und Fachhochschulen sowie an Bildungseinrichtungen, die nach Landesrecht dem tertiären Bereich zugeordnet sind, erfolgreich abgelegt worden sind, werden für die Eintragung in die Handwerksrolle in zulassungspflichtigen Handwerken nach Maßgabe der Voraussetzungen des Absatzes 2 anerkannt.
 
@@ -30,10 +28,11 @@ Abschlussprüfungen in Studiengängen mit technischer Ausrichtung, die an Hochsc
 
 4. die erfolgreich absolvierte Abschlussprüfung
 
+maßgeblich.
+
 (3) Als Nachweis über erfolgreich abgelegte Prüfungen gelten insbesondere von Hochschulen ausgestellte Zeugnisse.
 
-### § 3 — Abschlussprüfungen an staatlichen oder staatlich anerkannten
-Fachschulen
+### § 3 — Abschlussprüfungen an staatlichen oder staatlich anerkannten Fachschulen
 
 (1) Abschlussprüfungen, die an staatlichen oder staatlich anerkannten deutschen Fachschulen in den Fachbereichen Technik oder Gestaltung erfolgreich abgelegt worden sind, werden für die Eintragung in die Handwerksrolle in zulassungspflichtigen Handwerken nach Maßgabe der Voraussetzungen des Absatzes 2 anerkannt.
 
@@ -46,6 +45,8 @@ Fachschulen
 3. die erfolgreich angefertigte Abschlussarbeit, soweit eine solche auf Grund Landesregelung vorgesehen ist, und
 
 4. die erfolgreich absolvierte Abschlussprüfung
+
+maßgeblich.
 
 (3) Als Nachweis über erfolgreich abgelegte Prüfungen gelten insbesondere von Fachschulen ausgestellte Zeugnisse.
 

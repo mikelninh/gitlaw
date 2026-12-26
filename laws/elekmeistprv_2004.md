@@ -1,5 +1,4 @@
-# Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter
-Industriemeister/Geprüfte Industriemeisterin - Fachrichtung Elektrotechnik
+# Verordnung über die Prüfung zum anerkannten Abschluss Geprüfter Industriemeister/Geprüfte Industriemeisterin - Fachrichtung Elektrotechnik
 
 **Abkürzung:** ElekMeistPrV 2004
 **Ausfertigungsdatum:** 2004-11-30
@@ -161,33 +160,149 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Handlungsbereiche enthalten folgende Qualifikationsschwerpunkte:
 
-1. Handlungsbereich "Technik":a)Infrastruktursysteme und Betriebstechnik,b)Automatisierungs- und Informationstechnik; Infrastruktursysteme und Betriebstechnik, Automatisierungs- und Informationstechnik;
+1. Handlungsbereich "Technik":
 
-2. Handlungsbereich "Organisation":a)Betriebliches Kostenwesen,b)Planungs-, Steuerungs- und Kommunikationssysteme,c)Arbeits-, Umwelt- und Gesundheitsschutz; Betriebliches Kostenwesen, Planungs-, Steuerungs- und Kommunikationssysteme, Arbeits-, Umwelt- und Gesundheitsschutz;
+a) Infrastruktursysteme und Betriebstechnik,
 
-3. Handlungsbereich "Führung und Personal":a)Personalführung,b)Personalentwicklung,c)Qualitätsmanagement. Personalführung, Personalentwicklung, Qualitätsmanagement.
+b) Automatisierungs- und Informationstechnik;
+
+2. Handlungsbereich "Organisation":
+
+a) Betriebliches Kostenwesen,
+
+b) Planungs-, Steuerungs- und Kommunikationssysteme,
+
+c) Arbeits-, Umwelt- und Gesundheitsschutz;
+
+3. Handlungsbereich "Führung und Personal":
+
+a) Personalführung,
+
+b) Personalentwicklung,
+
+c) Qualitätsmanagement.
 
 (3) In der Situationsaufgabe aus dem Handlungsbereich "Technik" soll einer seiner Qualifikationsschwerpunkte jeweils den Kern bilden. Die zu prüfende Person bestimmt den jeweiligen Qualifikationsschwerpunkt. Die Qualifikationsinhalte dieser Situationsaufgabe sind etwa zur Hälfte aus dem bestimmten Schwerpunkt zu entnehmen. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Schwerpunkten der Handlungsbereiche "Organisation" sowie "Führung und Personal" integrativ mitberücksichtigen. Diese integrativen Qualifikationsinhalte sind in annähernd gleichem Umfang den Absätzen 4 und 5 zu entnehmen; sie sollen sich aus Qualifikationsinhalten von mindestens drei Qualifikationsschwerpunkten zusammensetzen und insgesamt etwa die andere Hälfte aller Qualifikationsinhalte dieser Situationsaufgabe ausmachen. Im Einzelnen kann die Situationsaufgabe folgende Qualifikationsinhalte aus dem Handlungsbereich "Technik" mit den Qualifikationsschwerpunkten gemäß den folgenden Nummern 1 und 2 umfassen:
 
-1. Im Qualifikationsschwerpunkt "Infrastruktursysteme und Betriebstechnik" soll die Fähigkeit nachgewiesen werden, unter Berücksichtigung der einschlägigen Vorschriften elektrotechnische Anlagen und Systeme funktionsgerecht installieren und deren Instandhaltung planen, organisieren und überwachen, die Energieversorgung im Betrieb sicherstellen, beim Einsatz neuer Maschinen, Anlagen und Systeme sowie bei der Be- und Verarbeitung neuer Baugruppen und Bauelemente die Auswirkungen auf den Fertigungsprozess erkennen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Projektieren von elektrotechnischen Systemen, insbesondere von Energieversorgungssystemen sowie Systemen der elektrotechnischen Ausstattung von Gebäuden, Anlagen und anderen Infrastruktursystemen,b)Errichten von elektrotechnischen Systemen, insbesondere von Energieversorgungssystemen sowie Systemen der elektrotechnischen Ausstattung von Gebäuden, Anlagen und anderen Infrastruktursystemen,c)Erstellen von Vorgaben zur Konfiguration von Komponenten, Geräten und elektrotechnischen Systemen,d)Planen, Durchführen und Dokumentieren von Funktions- und Sicherheitsprüfungen,e)Inbetriebnehmen und Abnehmen von Anlagen und Einrichtungen, insbesondere unter Beachtung sicherheitstechnischer und anlagenspezifischer Vorschriften,f)Inbetriebnehmen und Einrichten von Maschinen und Fertigungssystemen,g)Planen und Einleiten von Instandhaltungsmaßnahmen sowie Überwachen und Gewährleisten der Instandhaltungsqualität,h)Aufrechterhalten der elektrischen Energieversorgung. Projektieren von elektrotechnischen Systemen, insbesondere von Energieversorgungssystemen sowie Systemen der elektrotechnischen Ausstattung von Gebäuden, Anlagen und anderen Infrastruktursystemen, Errichten von elektrotechnischen Systemen, insbesondere von Energieversorgungssystemen sowie Systemen der elektrotechnischen Ausstattung von Gebäuden, Anlagen und anderen Infrastruktursystemen, Erstellen von Vorgaben zur Konfiguration von Komponenten, Geräten und elektrotechnischen Systemen, Planen, Durchführen und Dokumentieren von Funktions- und Sicherheitsprüfungen, Inbetriebnehmen und Abnehmen von Anlagen und Einrichtungen, insbesondere unter Beachtung sicherheitstechnischer und anlagenspezifischer Vorschriften, Inbetriebnehmen und Einrichten von Maschinen und Fertigungssystemen, Planen und Einleiten von Instandhaltungsmaßnahmen sowie Überwachen und Gewährleisten der Instandhaltungsqualität, Aufrechterhalten der elektrischen Energieversorgung.
+1. Im Qualifikationsschwerpunkt "Infrastruktursysteme und Betriebstechnik" soll die Fähigkeit nachgewiesen werden, unter Berücksichtigung der einschlägigen Vorschriften elektrotechnische Anlagen und Systeme funktionsgerecht installieren und deren Instandhaltung planen, organisieren und überwachen, die Energieversorgung im Betrieb sicherstellen, beim Einsatz neuer Maschinen, Anlagen und Systeme sowie bei der Be- und Verarbeitung neuer Baugruppen und Bauelemente die Auswirkungen auf den Fertigungsprozess erkennen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
 
-2. Im Qualifikationsschwerpunkt "Automatisierungs- und Informationstechnik" soll die Fähigkeit nachgewiesen werden, unter Berücksichtigung einschlägiger Vorschriften Automatisierungs- und Informationssysteme projektieren, in Betrieb nehmen und instand halten, erforderliche Änderungen der Automatisierungsabläufe durchführen sowie entsprechende Maßnahmen einleiten, Automatisierungs- und Informationssysteme in übergeordnete Systeme einbinden zu können. Dazu gehört, beim Einsatz neuer Maschinen, Anlagen und Systeme sowie bei der Be- und Verarbeitung neuer Baugruppen und Bauelemente die Auswirkungen auf den Fertigungsprozess erkennen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Projektieren sowie Erweitern und Instandhalten von automatisierten Anlagen und Informationssystemen, auch bei laufender Produktion,b)Auswählen und Konfigurieren von Systemen der Mess-, Steuerungs- und Regelungstechnik sowie Komponenten der Sensorik und Aktorik,c)Planen, Durchführen und Dokumentieren von Funktions- und Sicherheitsprüfungen,d)Inbetriebnehmen und Abnehmen von automatisierten Anlagen und Systemen,e)Erstellen und Dokumentieren von Konstruktions- und Schaltungsunterlagen,f)Einleiten, Steuern, Überwachen und Optimieren von Fertigungsprozessen,g)Beurteilen von Auswirkungen des Einsatzes neuer Bauelemente, Baugruppen, Verfahren und Betriebsmittel auf den Fertigungsprozess und Einleiten von Optimierungsprozessen. Projektieren sowie Erweitern und Instandhalten von automatisierten Anlagen und Informationssystemen, auch bei laufender Produktion, Auswählen und Konfigurieren von Systemen der Mess-, Steuerungs- und Regelungstechnik sowie Komponenten der Sensorik und Aktorik, Planen, Durchführen und Dokumentieren von Funktions- und Sicherheitsprüfungen, Inbetriebnehmen und Abnehmen von automatisierten Anlagen und Systemen, Erstellen und Dokumentieren von Konstruktions- und Schaltungsunterlagen, Einleiten, Steuern, Überwachen und Optimieren von Fertigungsprozessen, Beurteilen von Auswirkungen des Einsatzes neuer Bauelemente, Baugruppen, Verfahren und Betriebsmittel auf den Fertigungsprozess und Einleiten von Optimierungsprozessen.
+a) Projektieren von elektrotechnischen Systemen, insbesondere von Energieversorgungssystemen sowie Systemen der elektrotechnischen Ausstattung von Gebäuden, Anlagen und anderen Infrastruktursystemen,
+
+b) Errichten von elektrotechnischen Systemen, insbesondere von Energieversorgungssystemen sowie Systemen der elektrotechnischen Ausstattung von Gebäuden, Anlagen und anderen Infrastruktursystemen,
+
+c) Erstellen von Vorgaben zur Konfiguration von Komponenten, Geräten und elektrotechnischen Systemen,
+
+d) Planen, Durchführen und Dokumentieren von Funktions- und Sicherheitsprüfungen,
+
+e) Inbetriebnehmen und Abnehmen von Anlagen und Einrichtungen, insbesondere unter Beachtung sicherheitstechnischer und anlagenspezifischer Vorschriften,
+
+f) Inbetriebnehmen und Einrichten von Maschinen und Fertigungssystemen,
+
+g) Planen und Einleiten von Instandhaltungsmaßnahmen sowie Überwachen und Gewährleisten der Instandhaltungsqualität,
+
+h) Aufrechterhalten der elektrischen Energieversorgung.
+
+2. Im Qualifikationsschwerpunkt "Automatisierungs- und Informationstechnik" soll die Fähigkeit nachgewiesen werden, unter Berücksichtigung einschlägiger Vorschriften Automatisierungs- und Informationssysteme projektieren, in Betrieb nehmen und instand halten, erforderliche Änderungen der Automatisierungsabläufe durchführen sowie entsprechende Maßnahmen einleiten, Automatisierungs- und Informationssysteme in übergeordnete Systeme einbinden zu können. Dazu gehört, beim Einsatz neuer Maschinen, Anlagen und Systeme sowie bei der Be- und Verarbeitung neuer Baugruppen und Bauelemente die Auswirkungen auf den Fertigungsprozess erkennen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Projektieren sowie Erweitern und Instandhalten von automatisierten Anlagen und Informationssystemen, auch bei laufender Produktion,
+
+b) Auswählen und Konfigurieren von Systemen der Mess-, Steuerungs- und Regelungstechnik sowie Komponenten der Sensorik und Aktorik,
+
+c) Planen, Durchführen und Dokumentieren von Funktions- und Sicherheitsprüfungen,
+
+d) Inbetriebnehmen und Abnehmen von automatisierten Anlagen und Systemen,
+
+e) Erstellen und Dokumentieren von Konstruktions- und Schaltungsunterlagen,
+
+f) Einleiten, Steuern, Überwachen und Optimieren von Fertigungsprozessen,
+
+g) Beurteilen von Auswirkungen des Einsatzes neuer Bauelemente, Baugruppen, Verfahren und Betriebsmittel auf den Fertigungsprozess und Einleiten von Optimierungsprozessen.
 
 (4) In der Situationsaufgabe aus dem Handlungsbereich "Organisation" sollen mindestens zwei seiner Qualifikationsschwerpunkte den Kern bilden. Die Qualifikationsinhalte für diese Situationsaufgabe sind etwa zur Hälfte diesen Qualifikationsschwerpunkten zu entnehmen. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Schwerpunkten der Handlungsbereiche "Technik" sowie "Führung und Personal" integrativ in annähernd gleichem Umfang mitberücksichtigen. Diese integrativen Qualifikationsinhalte sollen etwa die andere Hälfte aller Qualifikationsinhalte der Situationsaufgabe ausmachen. Die integrativen Qualifikationsinhalte aus dem Handlungsbereich "Technik" setzen sich aus Qualifikationsinhalten gemäß Absatz 3 Nr. 1d und 1e oder aus Qualifikationsinhalten gemäß Absatz 3 Nr. 2c und 2d zusammen. Die integrativen Qualifikationsinhalte des Handlungsbereiches "Führung und Personal" sind aus mindestens zwei Qualifikationsschwerpunkten dieses Handlungsbereiches zu entnehmen. Im Einzelnen kann die Situationsaufgabe folgende Qualifikationsinhalte aus dem Handlungsbereich "Organisation" mit den Schwerpunkten gemäß den folgenden Nummern 1 bis 3 umfassen:
 
-1. Im Qualifikationsschwerpunkt "Betriebliches Kostenwesen" soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren erfassen und beurteilen, Möglichkeiten der Kostenbeeinflussung aufzeigen und Maßnahmen für ein kostenbewusstes Handeln planen, organisieren, einleiten und überwachen zu können. Dazu gehört, Kalkulationsverfahren und Methoden der Zeitwirtschaft anwenden, organisatorische und personelle Maßnahmen auch in ihrer Bedeutung als Kostenfaktoren beurteilen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Planen, Erfassen, Analysieren und Bewerten der funktionsfeldbezogenen Kosten nach vorgegebenen Plandaten,b)Überwachen und Einhalten des zugeteilten Budgets,c)Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Fertigungskonzepte und bedarfsgerechter Lagerwirtschaft,d)Beeinflussen des Kostenbewusstseins der Mitarbeiter und Mitarbeiterinnen bei unterschiedlichen Formen der Arbeitsorganisation,e)Erstellen und Auswerten der Betriebsabrechnung durch die Kostenarten-, Kostenstellen- und Kostenträgerzeitrechnung,f)Anwenden der Kalkulationsverfahren in der Kostenträgerstückrechnung einschließlich der Deckungsbeitragsrechnung,g)Anwenden von Methoden der Zeitwirtschaft. Planen, Erfassen, Analysieren und Bewerten der funktionsfeldbezogenen Kosten nach vorgegebenen Plandaten, Überwachen und Einhalten des zugeteilten Budgets, Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Fertigungskonzepte und bedarfsgerechter Lagerwirtschaft, Beeinflussen des Kostenbewusstseins der Mitarbeiter und Mitarbeiterinnen bei unterschiedlichen Formen der Arbeitsorganisation, Erstellen und Auswerten der Betriebsabrechnung durch die Kostenarten-, Kostenstellen- und Kostenträgerzeitrechnung, Anwenden der Kalkulationsverfahren in der Kostenträgerstückrechnung einschließlich der Deckungsbeitragsrechnung, Anwenden von Methoden der Zeitwirtschaft.
+1. Im Qualifikationsschwerpunkt "Betriebliches Kostenwesen" soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren erfassen und beurteilen, Möglichkeiten der Kostenbeeinflussung aufzeigen und Maßnahmen für ein kostenbewusstes Handeln planen, organisieren, einleiten und überwachen zu können. Dazu gehört, Kalkulationsverfahren und Methoden der Zeitwirtschaft anwenden, organisatorische und personelle Maßnahmen auch in ihrer Bedeutung als Kostenfaktoren beurteilen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
 
-2. Im Qualifikationsschwerpunkt "Planungs-, Steuerungs- und Kommunikationssysteme" soll die Fähigkeit nachgewiesen werden, die Bedeutung dieser Systeme erkennen, sie anforderungsgerecht auswählen und entsprechende Systeme zur Überwachung von Planungszielen und Prozessen anwenden zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Optimieren von Aufbau- und Ablaufstrukturen sowie Aktualisieren der Stammdaten für diese Systeme,b)Erstellen, Anpassen und Umsetzen von Produktions-, Mengen-, Termin- und Kapazitätsplanungen,c)Anwenden von Systemen für die Arbeitsablaufplanung, Materialflussgestaltung, Produktionsprogrammplanung und Auftragsdisposition einschließlich der dazugehörenden Zeit- und Datenermittlung,d)Anwenden von Informations- und Kommunikationssystemen,e)Anwenden von Logistiksystemen, insbesondere im Rahmen der Produkt- und Materialdisposition. Optimieren von Aufbau- und Ablaufstrukturen sowie Aktualisieren der Stammdaten für diese Systeme, Erstellen, Anpassen und Umsetzen von Produktions-, Mengen-, Termin- und Kapazitätsplanungen, Anwenden von Systemen für die Arbeitsablaufplanung, Materialflussgestaltung, Produktionsprogrammplanung und Auftragsdisposition einschließlich der dazugehörenden Zeit- und Datenermittlung, Anwenden von Informations- und Kommunikationssystemen, Anwenden von Logistiksystemen, insbesondere im Rahmen der Produkt- und Materialdisposition.
+a) Planen, Erfassen, Analysieren und Bewerten der funktionsfeldbezogenen Kosten nach vorgegebenen Plandaten,
 
-3. Im Qualifikationsschwerpunkt "Arbeits-, Umwelt- und Gesundheitsschutz" soll die Fähigkeit nachgewiesen werden, einschlägige Vorschriften und Bestimmungen in ihrer Bedeutung erkennen und ihre Einhaltung sicherstellen, Gefahren vorbeugen, Störungen erkennen und analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einleiten zu können. Dazu gehört sicherzustellen, dass sich die Mitarbeiter und Mitarbeiterinnen arbeits-, umwelt- und gesundheitsschutzbewusst verhalten und entsprechend handeln können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes im Betrieb,b)Fördern des Mitarbeiter- und Mitarbeiterinnenbewusstseins bezüglich der Arbeitssicherheit und des betrieblichen Arbeits-, Umwelt- und Gesundheitsschutzes,c)Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,d)Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Betriebsmitteln, Einrichtungen, Werk- und Hilfsstoffen,e)Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen. Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes im Betrieb, Fördern des Mitarbeiter- und Mitarbeiterinnenbewusstseins bezüglich der Arbeitssicherheit und des betrieblichen Arbeits-, Umwelt- und Gesundheitsschutzes, Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes, Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Betriebsmitteln, Einrichtungen, Werk- und Hilfsstoffen, Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen.
+b) Überwachen und Einhalten des zugeteilten Budgets,
+
+c) Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Fertigungskonzepte und bedarfsgerechter Lagerwirtschaft,
+
+d) Beeinflussen des Kostenbewusstseins der Mitarbeiter und Mitarbeiterinnen bei unterschiedlichen Formen der Arbeitsorganisation,
+
+e) Erstellen und Auswerten der Betriebsabrechnung durch die Kostenarten-, Kostenstellen- und Kostenträgerzeitrechnung,
+
+f) Anwenden der Kalkulationsverfahren in der Kostenträgerstückrechnung einschließlich der Deckungsbeitragsrechnung,
+
+g) Anwenden von Methoden der Zeitwirtschaft.
+
+2. Im Qualifikationsschwerpunkt "Planungs-, Steuerungs- und Kommunikationssysteme" soll die Fähigkeit nachgewiesen werden, die Bedeutung dieser Systeme erkennen, sie anforderungsgerecht auswählen und entsprechende Systeme zur Überwachung von Planungszielen und Prozessen anwenden zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Optimieren von Aufbau- und Ablaufstrukturen sowie Aktualisieren der Stammdaten für diese Systeme,
+
+b) Erstellen, Anpassen und Umsetzen von Produktions-, Mengen-, Termin- und Kapazitätsplanungen,
+
+c) Anwenden von Systemen für die Arbeitsablaufplanung, Materialflussgestaltung, Produktionsprogrammplanung und Auftragsdisposition einschließlich der dazugehörenden Zeit- und Datenermittlung,
+
+d) Anwenden von Informations- und Kommunikationssystemen,
+
+e) Anwenden von Logistiksystemen, insbesondere im Rahmen der Produkt- und Materialdisposition.
+
+3. Im Qualifikationsschwerpunkt "Arbeits-, Umwelt- und Gesundheitsschutz" soll die Fähigkeit nachgewiesen werden, einschlägige Vorschriften und Bestimmungen in ihrer Bedeutung erkennen und ihre Einhaltung sicherstellen, Gefahren vorbeugen, Störungen erkennen und analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einleiten zu können. Dazu gehört sicherzustellen, dass sich die Mitarbeiter und Mitarbeiterinnen arbeits-, umwelt- und gesundheitsschutzbewusst verhalten und entsprechend handeln können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes im Betrieb,
+
+b) Fördern des Mitarbeiter- und Mitarbeiterinnenbewusstseins bezüglich der Arbeitssicherheit und des betrieblichen Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+c) Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+d) Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Betriebsmitteln, Einrichtungen, Werk- und Hilfsstoffen,
+
+e) Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen.
 
 (5) In der Situationsaufgabe aus dem Handlungsbereich "Führung und Personal" sollen mindestens zwei seiner Qualifikationsschwerpunkte den Kern der Situationsaufgabe bilden. Die Qualifikationsinhalte für diese Situationsaufgabe sind etwa zur Hälfte diesen Qualifikationsschwerpunkten zu entnehmen. Die Situationsaufgabe soll darüber hinaus integrativ in annähernd gleichem Umfang Qualifikationsinhalte aus den Schwerpunkten der Handlungsbereiche "Technik" und "Organisation" mitberücksichtigen. Diese integrativen Qualifikationsinhalte sollen etwa die andere Hälfte aller Qualifikationsinhalte der Situationsaufgabe ausmachen. Die integrativen Qualifikationsinhalte aus dem Handlungsbereich "Technik" setzen sich aus den Qualifikationsinhalten gemäß Absatz 3 Nr. 1d und 1e oder aus den Qualifikationsinhalten gemäß Absatz 3 Nr. 2c und 2d zusammen. Die integrativen Qualifikationsinhalte des Handlungsbereiches "Organisation" sind aus mindestens zwei Qualifikationsschwerpunkten dieses Handlungsbereiches zu entnehmen. Im Einzelnen kann die Situationsaufgabe folgende Qualifikationsinhalte aus dem Handlungsbereich "Führung und Personal" mit den Schwerpunkten gemäß den folgenden Nummern 1 bis 3 umfassen:
 
-1. Im Qualifikationsschwerpunkt "Personalführung" soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen sowie Mitarbeiter und Mitarbeiterinnen nach zielgerichteten Erfordernissen durch die Anwendung geeigneter Methoden zu verantwortlichem Handeln hinführen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen,b)Auswahl und Einsatz der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung ihrer persönlichen Daten, ihrer Eignung und Interessen sowie der betrieblichen Anforderungen,c)Erstellen von Anforderungsprofilen, Stellenplanungen und -beschreibungen sowie von Funktionsbeschreibungen,d)Delegieren von Aufgaben und der damit verbundenen Verantwortung,e)Fördern der Kommunikations- und Kooperationsbereitschaft,f)Anwenden von Führungsmethoden und -mitteln zur Bewältigung betrieblicher Aufgaben und zum Lösen von Problemen und Konflikten,g)Beteiligen der Mitarbeiter und Mitarbeiterinnen am kontinuierlichen Verbesserungsprozess,h)Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen. Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen, Auswahl und Einsatz der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung ihrer persönlichen Daten, ihrer Eignung und Interessen sowie der betrieblichen Anforderungen, Erstellen von Anforderungsprofilen, Stellenplanungen und -beschreibungen sowie von Funktionsbeschreibungen, Delegieren von Aufgaben und der damit verbundenen Verantwortung, Fördern der Kommunikations- und Kooperationsbereitschaft, Anwenden von Führungsmethoden und -mitteln zur Bewältigung betrieblicher Aufgaben und zum Lösen von Problemen und Konflikten, Beteiligen der Mitarbeiter und Mitarbeiterinnen am kontinuierlichen Verbesserungsprozess, Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen.
+1. Im Qualifikationsschwerpunkt "Personalführung" soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen sowie Mitarbeiter und Mitarbeiterinnen nach zielgerichteten Erfordernissen durch die Anwendung geeigneter Methoden zu verantwortlichem Handeln hinführen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
 
-2. Im Qualifikationsschwerpunkt "Personalentwicklung" soll die Fähigkeit nachgewiesen werden, auf der Basis einer qualitativen und quantitativen Personalplanung eine systematische Personalentwicklung durchführen zu können. Dazu gehört, Personalentwicklungspotentiale einschätzen und Personalentwicklungs- und Qualifizierungsziele festlegen, entsprechende Maßnahmen planen, realisieren, deren Ergebnisse überprüfen und die Umsetzung im Betrieb fördern zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Ermitteln des quantitativen und qualitativen Personalentwicklungsbedarfs unter Berücksichtigung der gegenwärtigen und zukünftigen Anforderungen,b)Festlegen der Ziele für eine kontinuierliche und innovationsorientierte Personalentwicklung sowie der Kategorien für den Qualifizierungserfolg,c)Durchführen von Potentialeinschätzungen nach vorgegebenen Kriterien und unter Anwendung entsprechender Instrumente und Methoden,d)Planen, Durchführen und Veranlassen von Maßnahmen der Personalentwicklung zur Qualifizierung und zielgerichteten Motivierung unter Berücksichtigung des betrieblichen Bedarfs und der Interessen der Mitarbeiter und Mitarbeiterinnen,e)Überprüfen der Ergebnisse aus Maßnahmen der Personalentwicklung zur Qualifizierung sowie Fördern ihrer betrieblichen Umsetzungsmaßnahmen,f)Beraten, Fördern und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung. Ermitteln des quantitativen und qualitativen Personalentwicklungsbedarfs unter Berücksichtigung der gegenwärtigen und zukünftigen Anforderungen, Festlegen der Ziele für eine kontinuierliche und innovationsorientierte Personalentwicklung sowie der Kategorien für den Qualifizierungserfolg, Durchführen von Potentialeinschätzungen nach vorgegebenen Kriterien und unter Anwendung entsprechender Instrumente und Methoden, Planen, Durchführen und Veranlassen von Maßnahmen der Personalentwicklung zur Qualifizierung und zielgerichteten Motivierung unter Berücksichtigung des betrieblichen Bedarfs und der Interessen der Mitarbeiter und Mitarbeiterinnen, Überprüfen der Ergebnisse aus Maßnahmen der Personalentwicklung zur Qualifizierung sowie Fördern ihrer betrieblichen Umsetzungsmaßnahmen, Beraten, Fördern und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung.
+a) Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen,
 
-3. Im Qualifikationsschwerpunkt "Qualitätsmanagement" soll die Fähigkeit nachgewiesen werden, Qualitätsziele durch Anwenden entsprechender Methoden und Beeinflussung des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen sichern sowie bei der Realisierung eines Qualitätsmanagementsystems mitwirken und zu dessen Verbesserung und Weiterentwicklung beitragen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen und auf die Handlungen in den Funktionsfeldern,b)Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen,c)Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit,d)kontinuierliches Umsetzen der Qualitätsmanagementziele durch Planen, Sichern und Lenken von qualitätswirksamen Maßnahmen. Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen und auf die Handlungen in den Funktionsfeldern, Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen, Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit, kontinuierliches Umsetzen der Qualitätsmanagementziele durch Planen, Sichern und Lenken von qualitätswirksamen Maßnahmen.
+b) Auswahl und Einsatz der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung ihrer persönlichen Daten, ihrer Eignung und Interessen sowie der betrieblichen Anforderungen,
+
+c) Erstellen von Anforderungsprofilen, Stellenplanungen und -beschreibungen sowie von Funktionsbeschreibungen,
+
+d) Delegieren von Aufgaben und der damit verbundenen Verantwortung,
+
+e) Fördern der Kommunikations- und Kooperationsbereitschaft,
+
+f) Anwenden von Führungsmethoden und -mitteln zur Bewältigung betrieblicher Aufgaben und zum Lösen von Problemen und Konflikten,
+
+g) Beteiligen der Mitarbeiter und Mitarbeiterinnen am kontinuierlichen Verbesserungsprozess,
+
+h) Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen.
+
+2. Im Qualifikationsschwerpunkt "Personalentwicklung" soll die Fähigkeit nachgewiesen werden, auf der Basis einer qualitativen und quantitativen Personalplanung eine systematische Personalentwicklung durchführen zu können. Dazu gehört, Personalentwicklungspotentiale einschätzen und Personalentwicklungs- und Qualifizierungsziele festlegen, entsprechende Maßnahmen planen, realisieren, deren Ergebnisse überprüfen und die Umsetzung im Betrieb fördern zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Ermitteln des quantitativen und qualitativen Personalentwicklungsbedarfs unter Berücksichtigung der gegenwärtigen und zukünftigen Anforderungen,
+
+b) Festlegen der Ziele für eine kontinuierliche und innovationsorientierte Personalentwicklung sowie der Kategorien für den Qualifizierungserfolg,
+
+c) Durchführen von Potentialeinschätzungen nach vorgegebenen Kriterien und unter Anwendung entsprechender Instrumente und Methoden,
+
+d) Planen, Durchführen und Veranlassen von Maßnahmen der Personalentwicklung zur Qualifizierung und zielgerichteten Motivierung unter Berücksichtigung des betrieblichen Bedarfs und der Interessen der Mitarbeiter und Mitarbeiterinnen,
+
+e) Überprüfen der Ergebnisse aus Maßnahmen der Personalentwicklung zur Qualifizierung sowie Fördern ihrer betrieblichen Umsetzungsmaßnahmen,
+
+f) Beraten, Fördern und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung.
+
+3. Im Qualifikationsschwerpunkt "Qualitätsmanagement" soll die Fähigkeit nachgewiesen werden, Qualitätsziele durch Anwenden entsprechender Methoden und Beeinflussung des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen sichern sowie bei der Realisierung eines Qualitätsmanagementsystems mitwirken und zu dessen Verbesserung und Weiterentwicklung beitragen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Berücksichtigen des Einflusses des Qualitätsmanagementsystems auf das Unternehmen und auf die Handlungen in den Funktionsfeldern,
+
+b) Fördern des Qualitätsbewusstseins der Mitarbeiter und Mitarbeiterinnen,
+
+c) Anwenden von Methoden zur Sicherung und Verbesserung der Qualität, insbesondere der Produktqualität und Kundenzufriedenheit,
+
+d) kontinuierliches Umsetzen der Qualitätsmanagementziele durch Planen, Sichern und Lenken von qualitätswirksamen Maßnahmen.
 
 (6) Im situationsbezogenen Fachgespräch soll die Fähigkeit nachgewiesen werden, betriebliche Aufgabenstellungen analysieren, strukturieren und einer begründeten Lösung zuführen zu können. Dazu gehört, Lösungsvorschläge unter Einbeziehung von Präsentationstechniken erläutern und erörtern zu können. Das situationsbezogene Fachgespräch hat die gleiche Struktur wie eine schriftliche Situationsaufgabe. Es stellt den Handlungsbereich in den Mittelpunkt, der nicht Kern einer schriftlichen Situationsaufgabe ist und integriert insbesondere die Qualifikationsschwerpunkte, die nicht schriftlich geprüft werden. Das Fachgespräch soll je zu prüfender Person mindestens 45 Minuten und höchstens 60 Minuten dauern.
 
@@ -215,6 +330,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 3. die Situationsaufgabe nach § 5 Absatz 5.
 
+Bei der Bewertung der Leistungen in den schriftlichen Situationsaufgaben und in der Situationsaufgabe in Form eines Fachgesprächs sind der Kern und die integrierten Qualifikationsinhalte je zur Hälfte in die Leistungsbewertung einzubeziehen. Dabei sind die integrierten Qualifikationsinhalte je Handlungsbereich gleichgewichtig zu bewerten. Aus den einzelnen Bewertungen ist als Bewertung für den Prüfungsteil das arithmetische Mittel zu berechnen.
+
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 8 — Bestehen der Prüfung, Gesamtnote
@@ -223,7 +340,13 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Prüfungsbereich des Prüfungsteils „Fachrichtungsübergreifende Basisqualifikationen“,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)in der Situationsaufgabe nach § 5 Absatz 3,b)in der Situationsaufgabe nach § 5 Absatz 4 undc)in der Situationsaufgabe nach § 5 Absatz 5. in der Situationsaufgabe nach § 5 Absatz 3, in der Situationsaufgabe nach § 5 Absatz 4 und in der Situationsaufgabe nach § 5 Absatz 5.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) in der Situationsaufgabe nach § 5 Absatz 3,
+
+b) in der Situationsaufgabe nach § 5 Absatz 4 und
+
+c) in der Situationsaufgabe nach § 5 Absatz 5.
 
 (2) Ist die Prüfung bestanden, so werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
@@ -240,6 +363,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Bewertung für den Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ mit 25 Prozent,
 
 2. die Bewertung für den Prüfungsteil „Handlungsspezifische Qualifikationen“ mit 75 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -277,11 +402,71 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2261 – 2262)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2263)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -295,11 +480,25 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Fachrichtungsübergreifende Basisqualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Punkten und mit Note,b)Benennung der Situationsaufgabe nach § 5 Absatz 3 und Bewertung mit Note,c)Benennung der Situationsaufgabe nach § 5 Absatz 4 und Bewertung mit Note sowied)Benennung der Situationsaufgabe nach § 5 Absatz 5 und Bewertung mit Note, Benennung dieses Prüfungsteils und Bewertung mit Punkten und mit Note, Benennung der Situationsaufgabe nach § 5 Absatz 3 und Bewertung mit Note, Benennung der Situationsaufgabe nach § 5 Absatz 4 und Bewertung mit Note sowie Benennung der Situationsaufgabe nach § 5 Absatz 5 und Bewertung mit Note,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der fünf Prüfungsbereiche und Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils und Bewertung mit Punkten und mit Note,
+
+b) Benennung der Situationsaufgabe nach § 5 Absatz 3 und Bewertung mit Note,
+
+c) Benennung der Situationsaufgabe nach § 5 Absatz 4 und Bewertung mit Note sowie
+
+d) Benennung der Situationsaufgabe nach § 5 Absatz 5 und Bewertung mit Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

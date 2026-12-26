@@ -3,6 +3,7 @@
 **Abkürzung:** ErdölFrV 6
 **Ausfertigungsdatum:** 2026-03-17
 **Stand:** Die V tritt gem. § 2 dieser V mit Ablauf d. 31.8.2026 außer Kraft
+**Status:** Seit 2026-09-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

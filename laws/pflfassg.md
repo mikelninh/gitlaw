@@ -41,6 +41,8 @@ Mit dem Ziel,
 
 5. wirtschaftliche Ausbildungsstrukturen zu gewährleisten,
 
+werden die Kosten der Pflegefachassistenzausbildung durch Ausgleichsfonds in entsprechender Anwendung von § 26 Absatz 2 bis 7, § 27 Absatz 1 sowie der §§ 28 bis 36 des Pflegeberufegesetzes finanziert. An die Stelle der Mehrkosten der Ausbildungsvergütung treten die Kosten der Ausbildungsvergütung.
+
 ## Abschnitt 1: (zukünftig in Kraft)
 
 ### (XXXX) §§ 25 bis 28 — (zukünftig in Kraft)
@@ -99,6 +101,8 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 
 5. das Nähere zu den Aufgaben des Bundesinstituts für Berufsbildung nach § 45.
 
+Hinsichtlich Satz 1 Nummer 5 erfolgt der Erlass der Rechtsverordnung im Benehmen mit dem Bundesministerium der Finanzen.
+
 (2) In der Rechtsverordnung nach Absatz 1 ist für Inhaberinnen und Inhaber von Ausbildungsnachweisen, die eine Erlaubnis nach § 2 in Verbindung mit § 25 beantragen, Folgendes zu regeln:
 
 1. das Verfahren bei der Prüfung der Voraussetzungen des § 2 Nummer 2 und 3, insbesondere die Vorlage der von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3 in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
@@ -118,6 +122,8 @@ Das Bundesinstitut für Berufsbildung übernimmt die Aufgabe der Beratung und In
 4. die Erbringung und Weiterleitung der Ausgleichszuweisungen entsprechend § 34 Absatz 1 bis 3 des Pflegeberufegesetzes, die Verrechnung entsprechend § 34 Absatz 4 des Pflegeberufegesetzes sowie die Abrechnung, Zurückzahlung und nachträgliche Berücksichtigung entsprechend § 34 Absatz 5 und 6 des Pflegeberufegesetzes und
 
 5. die Rechnungslegung der zuständigen Stelle entsprechend § 35 des Pflegeberufegesetzes,
+
+einschließlich der Beachtung der gesetzlichen Vorgaben zum Schutz personenbezogener Daten und zum Datenschutz, soweit es für das Verfahren zur Finanzierung der Pflegefachassistenzausbildung erforderlich ist.
 
 (4) Abweichungen durch Landesrecht von den Regelungen des Verwaltungsverfahrens in der auf Grundlage der Absätze 1 bis 3 erlassenen Rechtsverordnung sind ausgeschlossen. Abweichend von Satz 1 können die Länder Abweichungen von den durch Rechtsverordnung im Falle des § 81a des Aufenthaltsgesetzes erlassenen Fristenregelungen vorsehen.
 

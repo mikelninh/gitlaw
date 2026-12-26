@@ -3,6 +3,7 @@
 **Abkürzung:** HeilVfV 2020
 **Ausfertigungsdatum:** 2020-11-09
 **Stand:** Zuletzt geändert durch Art. 2 V v. 14.10.2025 I Nr. 240
+**Hinweis:** Ersetzt V 2030-25-3 v. 25.4.1979 I 502 (HeilvfV)
 
 ---
 
@@ -17,6 +18,8 @@ Diese Verordnung gilt für die durch einen Dienstunfall nach § 31 des Beamtenve
 1. Beamtinnen und Beamten des Bundes,
 
 2. Ehrenbeamtinnen und Ehrenbeamten des Bundes (§ 6 Absatz 5 Satz 1 des Bundesbeamtengesetzes).
+
+Für die Richterinnen und Richter im Bundesdienst gilt diese Verordnung nach § 46 des Deutschen Richtergesetzes entsprechend.
 
 ### § 2 — Rechtsanspruch
 
@@ -59,6 +62,8 @@ Sofern nach dieser Verordnung ein ärztliches Gutachten oder ein Gutachten zur F
 2. eine Gutachterin oder einen Gutachter eines medizinischen Gutachteninstituts oder
 
 3. eine andere Fachärztin oder einen anderen Facharzt, die oder der über umfangreiche Erfahrungen auf dem Gebiet der unfallrechtlichen Begutachtung verfügt.
+
+Die Einschränkungen nach Satz 1 gelten nicht in Fällen des § 10 Absatz 1 Satz 2 sowie bei Begutachtungen, die im Ausland erfolgen müssen.
 
 ## Abschnitt 2: Erstattung von Aufwendungen
 
@@ -150,7 +155,11 @@ Sofern nach dieser Verordnung ein ärztliches Gutachten oder ein Gutachten zur F
 
 1. Krankenhausbehandlungen bis zur Höhe der Aufwendungen, wie sie in Krankenhäusern im Sinne der §§ 26 und 26a der Bundesbeihilfeverordnung ohne Abzug von Eigenbehalten entstanden wären,
 
-2. die gesondert berechnete Unterkunfta)bis zur Höhe der Aufwendungen für ein Zweibettzimmer der jeweiligen Abteilung oderb)in einem Einbettzimmer, wenn dies auf Grund besonderer dienstlicher oder medizinischer Gründe erforderlich ist, bis zur Höhe der Aufwendungen für ein Zweibettzimmer der jeweiligen Abteilung oder in einem Einbettzimmer, wenn dies auf Grund besonderer dienstlicher oder medizinischer Gründe erforderlich ist,
+2. die gesondert berechnete Unterkunft
+
+a) bis zur Höhe der Aufwendungen für ein Zweibettzimmer der jeweiligen Abteilung oder
+
+b) in einem Einbettzimmer, wenn dies auf Grund besonderer dienstlicher oder medizinischer Gründe erforderlich ist,
 
 3. ärztlich verordnete Anschlussheilbehandlungen als medizinische Rehabilitationsmaßnahmen bis zur Höhe der Aufwendungen, die in Rehabilitationseinrichtungen, mit denen ein Versorgungsvertrag nach § 111 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch besteht, entstanden wären,
 
@@ -176,6 +185,8 @@ Sofern nach dieser Verordnung ein ärztliches Gutachten oder ein Gutachten zur F
 
 2. werden ihr ab dem Pflegegrad 2 im Sinne des § 15 Absatz 3 Satz 4 Nummer 2 des Elften Buches Sozialgesetzbuch die Kosten für eine notwendige Pflege erstattet.
 
+Die Dienstunfallfürsorgestelle hat bei einer geeigneten Stelle ein Gutachten über die dienstunfallbedingte Pflegebedürftigkeit und über die Zuordnung zu einem Pflegegrad nach § 15 Absatz 1 bis 5 des Elften Buches Sozialgesetzbuch einzuholen.
+
 (2) Bei der häuslichen Pflege durch geeignete Pflegekräfte im Sinne des § 36 Absatz 4 Satz 2 und 3 des Elften Buches Sozialgesetzbuch werden Pflegekosten bis zur Höhe der in § 36 Absatz 3 des Elften Buches Sozialgesetzbuch genannten Beträge erstattet. Nachgewiesene höhere Aufwendungen, die erforderlich sind, um die notwendige häusliche Pflege zu erhalten, können zur Vermeidung unbilliger Härten auf Antrag erstattet werden.
 
 (3) Wird die häusliche Pflege ausschließlich durch andere als durch die in Absatz 2 Satz 1 genannten Personen erbracht, so
@@ -183,6 +194,8 @@ Sofern nach dieser Verordnung ein ärztliches Gutachten oder ein Gutachten zur F
 1. sind Beratungsbesuche nach § 37 Absatz 3 Satz 1 des Elften Buches Sozialgesetzbuch in der eigenen Häuslichkeit abzurufen und gegenüber der Dienstunfallfürsorgestelle nachzuweisen und
 
 2. werden Pflegekosten bis zur Hälfte der in § 36 Absatz 3 des Elften Buches Sozialgesetzbuch genannten Beträge erstattet.
+
+Haben die in Satz 1 genannten Personen ihren Beruf aufgegeben, um die Pflege ausüben zu können, so wird das ausgefallene Arbeitseinkommen bis zur Höhe der in § 36 Absatz 3 des Elften Buches Sozialgesetzbuch genannten Beträge zuzüglich des Arbeitgeberanteils zur Sozialversicherung erstattet. Wird die häusliche Pflege sowohl durch geeignete Pflegekräfte (Absatz 2 Satz 1) als auch durch die in Satz 1 genannten Personen erbracht, werden die Pflegekosten anteilig erstattet.
 
 (4) Ist eine Pflegeperson wegen Erholungsurlaubs, Krankheit oder aus anderen Gründen an der häuslichen Pflege gehindert, so sind die Aufwendungen für eine notwendige Ersatzpflege entsprechend § 39 des Elften Buches Sozialgesetzbuch erstattungsfähig. Kann die häusliche Pflege zeitweise nicht, noch nicht oder nicht im erforderlichen Umfang erbracht werden und reicht auch teilstationäre Pflege nicht aus, sind Aufwendungen für Kurzzeitpflege entsprechend § 42 des Elften Buches Sozialgesetzbuch erstattungsfähig.
 
@@ -208,7 +221,13 @@ Sofern nach dieser Verordnung ein ärztliches Gutachten oder ein Gutachten zur F
 
 2. eine pflegebedürftige Ehegattin oder ein pflegebedürftiger Ehegatte oder
 
-3. ein Kind der verletzten Person, das a)pflegebedürftig ist oderb)wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten. pflegebedürftig ist oder wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten.
+3. ein Kind der verletzten Person, das
+
+a) pflegebedürftig ist oder
+
+b) wegen körperlicher, geistiger oder seelischer Behinderung außerstande ist, sich selbst zu unterhalten.
+
+Einer alleinstehenden verletzten Person werden Aufwendungen für eine Haushaltshilfe nach einem stationären Heilverfahren, nach einer ambulanten Operation oder nach einer ambulanten Krankenhausbehandlung erstattet.
 
 (3) Werden Leistungen nach § 34 des Beamtenversorgungsgesetzes gewährt, besteht kein Anspruch auf Erstattung der Aufwendungen für eine Haushaltshilfe.
 
@@ -230,17 +249,31 @@ Sofern nach dieser Verordnung ein ärztliches Gutachten oder ein Gutachten zur F
 
 3. Aufwendungen für ein Taxi, wenn nach Bescheinigung durch die behandelnde Ärztin oder den behandelnden Arzt aus zwingenden medizinischen Gründen öffentliche Verkehrsmittel oder ein privates Kraftfahrzeug nicht benutzt werden können.
 
+Die Aufwendungen werden nur bis zur Höhe der Aufwendungen für Fahrten zum nächstgelegenen geeigneten Behandlungs- oder Untersuchungsort erstattet.
+
 (2) Aufwendungen für Fahrten zu Begutachtungen oder Untersuchungen, die von der Dienstunfallfürsorgestelle veranlasst worden sind, werden erstattet.
 
 (3) Erstattungsfähig sind ferner
 
 1. Aufwendungen für Rettungsfahrten und -flüge,
 
-2. Aufwendungen für ärztlich verordnete Krankentransportfahrten a)im Zusammenhang mit einem stationären Heilverfahren oderb)bei einer medizinisch notwendigen Verlegung in ein anderes Krankenhaus, im Zusammenhang mit einem stationären Heilverfahren oder bei einer medizinisch notwendigen Verlegung in ein anderes Krankenhaus,
+2. Aufwendungen für ärztlich verordnete Krankentransportfahrten
+
+a) im Zusammenhang mit einem stationären Heilverfahren oder
+
+b) bei einer medizinisch notwendigen Verlegung in ein anderes Krankenhaus,
 
 3. Aufwendungen für Fahrten einer Begleitperson, wenn die Begleitung der verletzten Person nach Stellungnahme durch die behandelnde Ärztin oder den behandelnden Arzt erforderlich war, und
 
 4. bei einer stationären Krankenhausbehandlung Aufwendungen von Angehörigen für Besuchsfahrten, wenn die Besuche nach Stellungnahme der behandelnden Ärztin oder des behandelnden Arztes zur Sicherung des Heilerfolgs dringend erforderlich waren.
+
+Angehörige im Sinne von Satz 1 Nummer 4 sind:
+
+1. die Ehegattin oder der Ehegatte,
+
+2. Kinder,
+
+3. Eltern.
 
 (4) Aufwendungen für eine notwendige Übernachtung der verletzten Person anlässlich notwendiger auswärtiger ambulanter ärztlicher, zahnärztlicher oder psychotherapeutischer Leistungen sind bis zu einem Betrag von 80 Euro erstattungsfähig. Satz 1 gilt entsprechend für Aufwendungen für Übernachtungen einer Begleitperson im Fall des Absatzes 3 Satz 1 Nummer 3 sowie von Angehörigen im Fall des Absatzes 3 Satz 1 Nummer 4.
 

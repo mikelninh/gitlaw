@@ -32,6 +32,8 @@ Auf Grund des § 146a Absatz 3 Satz 1 der Abgabenordnung, der durch Artikel 1 Nu
 
 2. Wegstreckenzähler.
 
+Unter die in Satz 1 genannten Systeme fallen auch app-basierte Systeme, sofern diese die Funktion eines EU-Taxameters oder Wegstreckenzählers übernehmen.
+
 ### § 2 — Protokollierung von digitalen Grundaufzeichnungen
 
 Für jede Aufzeichnung eines Geschäftsvorfalls oder anderen Vorgangs im Sinne des § 146a Absatz 1 Satz 1 der Abgabenordnung muss von einem elektronischen Aufzeichnungssystem unmittelbar eine neue Transaktion gestartet werden. Die Transaktion hat zu enthalten:
@@ -53,6 +55,8 @@ Für jede Aufzeichnung eines Geschäftsvorfalls oder anderen Vorgangs im Sinne d
 8. die Seriennummer des elektronischen Aufzeichnungssystems und die Seriennummer der zertifizierten technischen Sicherheitseinrichtung sowie
 
 9. den Signaturzähler.
+
+Die Zeitpunkte nach Satz 2 Nummer 1 und 6, die Transaktionsnummer nach Satz 2 Nummer 2, die Prüfwerte nach Satz 2 Nummer 7 und der Signaturzähler nach Satz 2 Nummer 9 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in Transaktionsaufzeichnungen erkennbar sind.
 
 > (+++ § 2: Zur Nichtanwendung vgl. § 7 Abs 1 u. § 8 Abs. 1 +++)
 
@@ -80,6 +84,8 @@ Das Bundesamt für Sicherheit in der Informationstechnik legt im Benehmen mit de
 
 3. das Speichermedium.
 
+Die Anforderungen an das Sicherheitsmodul und die einheitliche digitale Schnittstelle umfassen die technischen und organisatorischen Anforderungen an die kryptographischen Schlüssel der technischen Sicherheitseinrichtung, deren zugehörige kryptographische Zertifikate und Zertifikatsinfrastrukturen. Die jeweils aktuellen Versionen werden im Bundessteuerblatt Teil I und auf der Internetseite des Bundesamts für Sicherheit in der Informationstechnik veröffentlicht.
+
 ### § 6 — Anforderungen an den Beleg
 
 Ein Beleg muss mindestens enthalten:
@@ -98,6 +104,16 @@ Ein Beleg muss mindestens enthalten:
 
 7. den Prüfwert der Vorgangsbeendigung im Sinne des § 2 Satz 2 Nummer 7 und den fortlaufenden Signaturzähler, der vom Sicherheitsmodul festgelegt wird.
 
+Die Angaben nach Satz 1 müssen
+
+1. für jedermann ohne maschinelle Unterstützung lesbar sein,
+
+2. aus einem QR-Code auslesbar sein oder
+
+3. in einer elektronischen Rechnung nach § 14 Absatz 1 Satz 3 und 6 des Umsatzsteuergesetzes enthalten sein.
+
+Der QR-Code nach Satz 2 Nummer 2 und der strukturierte Teil nach Satz 2 Nummer 3 haben jeweils der digitalen Schnittstelle der Finanzverwaltung (DSFinV), die für die jeweils zugehörige Art des Aufzeichnungssystems vorgeschrieben ist, zu entsprechen. Die digitale Schnittstelle wird auf der Internetseite des Bundeszentralamtes für Steuern in der jeweils geltenden Fassung veröffentlicht. Ein Beleg kann in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden; andere gesetzliche Vorgaben bleiben unberührt.
+
 > (+++ § 6 Satz 1: Zur Nichtanwendung vgl. § 7 Abs 1 u. § 8 Abs. 1 +++)
 
 ### § 7 — Anforderungen an EU-Taxameter
@@ -114,6 +130,8 @@ Ein Beleg muss mindestens enthalten:
 
 4. die Prüfwerte.
 
+Die Daten nach Satz 2 Nummer 2 bis 4 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in den Transaktionsaufzeichnungen erkennbar sind.
+
 (3) Bei EU-Taxametern hat der Beleg mindestens zu enthalten:
 
 1. die allgemeinen Daten und die Preisdaten einer Fahrt im Sinne des Anhangs IX Nummer 4 der Richtlinie 2014/32/EU,
@@ -125,6 +143,8 @@ Ein Beleg muss mindestens enthalten:
 4. den Prüfwert der Vorgangsbeendigung nach Absatz 2 Satz 2 Nummer 4 und
 
 5. die Seriennummer des Sicherheitsmoduls.
+
+§ 6 Satz 2 bis 4 gilt entsprechend. Ein Beleg kann in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden.
 
 (4) Verfügt ein EU-Taxameter nicht über einen Belegdrucker, so besteht keine Belegausgabepflicht. In diesen Fällen kann der Beleg außerhalb des EU-Taxameters in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden; andere gesetzliche Vorgaben bleiben unberührt. Die umsatzsteuerlichen Anforderungen an eine Rechnung bleiben unberührt.
 
@@ -144,6 +164,8 @@ Ein Beleg muss mindestens enthalten:
 
 4. die Prüfwerte
 
+zu enthalten. Die Daten nach Satz 1 Nummer 1 und 2 sind nur aufzuzeichnen, soweit diese durch den Wegstreckenzähler erzeugt werden. Die Daten nach Satz 1 Nummer 3 und 4 werden manipulationssicher durch das Sicherheitsmodul festgelegt. Die Transaktionsnummer muss so beschaffen sein, dass Lücken in den Transaktionsaufzeichnungen erkennbar sind.
+
 (3) Bei Wegstreckenzählern hat der Beleg mindestens zu enthalten:
 
 1. die allgemeinen Daten und die Preisdaten einer Fahrt nach § 7 Absatz 3 Satz 1 Nummer 1, soweit diese durch den Wegstreckenzähler erzeugt werden,
@@ -153,6 +175,8 @@ Ein Beleg muss mindestens enthalten:
 3. den Prüfwert der Vorgangsbeendigung nach Absatz 2 Satz 1 Nummer 4 und
 
 4. die Seriennummer des Sicherheitsmoduls.
+
+§ 6 Satz 2 bis 4 gilt entsprechend. Ein Beleg kann in Papierform oder mit Zustimmung des Belegempfängers elektronisch in einem standardisierten Datenformat ausgegeben werden.
 
 (4) § 7 Absatz 4 gilt sinngemäß.
 
@@ -171,6 +195,8 @@ Sofern ein EU-Taxameter vor dem 1. Januar 2021 mit der INSIKA-Technik ausgerüst
 1. die über eine digitale Schnittstelle verfügen, über die eine zertifizierte technische Sicherheitseinrichtung angebunden werden kann und
 
 2. die nicht unter Absatz 1 fallen,
+
+ist § 8 ab dem 1. Januar 2027 anzuwenden.
 
 ### § 11 — Zertifizierung
 

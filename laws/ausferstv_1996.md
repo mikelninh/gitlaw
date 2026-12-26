@@ -3,6 +3,7 @@
 **Abkürzung:** AusfErstV 1996
 **Ausfertigungsdatum:** 1996-05-24
 **Stand:** Zuletzt geändert durch Art. 1 V v. 11.2.2020 I 198
+**Hinweis:** Diese V tritt gem. § 20 idF d. Art. 1 Nr. 2 V v. 11.2.2020 I 198 mit Ablauf des 31.12.2030 außer Kraft
 
 ---
 
@@ -21,6 +22,8 @@ Zuständig für die Durchführung der in § 1 genannten Rechtsakte und dieser Ve
 1. die Zulassung der in Artikel 16 Abs. 1 Buchstabe b und Abs. 2 Buchstabe c der Verordnung (EG) Nr. 800/1999 der Kommission vo 15. April 1999 über gemeinsame Durchführungsvorschriften für Ausfuhrerstattungen bei landwirtschaftlichen Erzeugnissen (ABl. EG Nr. L 102 S. 11) in der jeweils geltenden Fassung oder Artikel 3 Abs. 2 der Verordnung (EG) Nr. 693/2003 genannten Kontroll- und Überwachungsgesellschaften nach § 14 sowie
 
 2. die Gewährung der Ausfuhrerstattung nach § 16
+
+ist das Hauptzollamt Hamburg.
 
 ### § 3 — Abfertigung zur Ausfuhr
 
@@ -64,6 +67,8 @@ Zuständig für die Durchführung der in § 1 genannten Rechtsakte und dieser Ve
 
 2. die Zollstelle, der die Waren unter Vorlage des in einem anderen Mitgliedstaat der Europäischen Union erteilten Kontrollexemplars T 5 mit dem Antrag gestellt werden, die Lieferung an die Streitkräfte zu überwachen.
 
+Die zuständige Zollstelle überläßt dem Beteiligten die Waren zur Lieferung an die Streitkräfte. Sie bestätigt im Falle der Nummer 1 in der Ausfuhranmeldung für Erstattungszwecke oder im Falle der Nummer 2 im Kontrollexemplar T 5 die Lieferung, wenn diese durch eine nach vorgeschriebenem Muster ausgestellte Empfangsbestätigung der Streitkräfte nachgewiesen ist.
+
 (4) Auf Antrag kann unter Anwendung des in Artikel 37 der Verordnung (EG) Nr. 800/1999 geregelten Verfahrens das Hauptzollamt, in dessen Bezirk der Antragsteller seinen Sitz hat, den Antragsteller widerruflich von der Pflicht zur Gestellung der Waren befreien. In diesem Fall sind die Lieferungen eines Kalendermonats in einer Ausfuhranmeldung für Erstattungszwecke zusammenzufassen, die unverzüglich nach Ablauf des Liefermonats abzugeben ist. Bei Lieferungen in andere Mitgliedstaaten der Europäischen Union kann die Gestellungsbefreiung nur bewilligt werden, wenn der Antragsteller zugelassener Versender nach Artikel 912g der Verordnung (EWG) Nr. 2454/93 ist. Das Hauptzollamt kann dem Antragsteller Auflagen erteilen, soweit es der Überwachungszweck erfordert.
 
 ### § 6 — Vorratslager für Schiffs- und Luftfahrzeugbedarf
@@ -96,7 +101,15 @@ Für erstattungsfähige Waren, die im Geltungsbereich dieser Verordnung vor ihre
 
 1. Den nach den in § 1 genannten Rechtsakten vorgeschriebenen Meldungen an die zuständige Zollstelle sind eine Beschreibung und Zeichnung der Lagerräume in zwei Stücken beizufügen. Ist derjenige, der die Meldung abgibt, nicht Hersteller und Lagerhalter, so ist die Meldung auch von diesen Personen zu unterzeichnen.
 
-2. Betriebe, in denen Gerste und Malz gelagert werden, die Gegenstand der in Nummer 1 bezeichneten Meldungen sind, unterliegen der Überwachung durch die zuständigen Zollstellen. Die Inhaber der in Nummer 1 genannten Betriebe sind verpflichtet,a)Aufzeichnungen über den Zu- und Abgang oder sonstigen Verbleib sowie den Bestand an Gerste und Malz, die Gegenstand der in Nummer 1 bezeichneten Meldungen sind, zu führen, b)die in Buchstabe a bezeichneten Bestände an Gerste und Malz in den gemeldeten Lagerräumen getrennt von anderen Beständen zu lagern und c)die in Buchstabe a genannten Aufzeichnungen und die Belege, die sich auf die in Buchstabe a bezeichneten Vorgänge beziehen, sechs Jahre lang aufzubewahren. Aufzeichnungen über den Zu- und Abgang oder sonstigen Verbleib sowie den Bestand an Gerste und Malz, die Gegenstand der in Nummer 1 bezeichneten Meldungen sind, zu führen, die in Buchstabe a bezeichneten Bestände an Gerste und Malz in den gemeldeten Lagerräumen getrennt von anderen Beständen zu lagern und die in Buchstabe a genannten Aufzeichnungen und die Belege, die sich auf die in Buchstabe a bezeichneten Vorgänge beziehen, sechs Jahre lang aufzubewahren. Die zuständige Zollstelle kann dem Ausführer, dem Hersteller und dem Lagerhalter Auflagen erteilen, soweit es der Überwachungszweck erfordert.
+2. Betriebe, in denen Gerste und Malz gelagert werden, die Gegenstand der in Nummer 1 bezeichneten Meldungen sind, unterliegen der Überwachung durch die zuständigen Zollstellen. Die Inhaber der in Nummer 1 genannten Betriebe sind verpflichtet,
+
+a) Aufzeichnungen über den Zu- und Abgang oder sonstigen Verbleib sowie den Bestand an Gerste und Malz, die Gegenstand der in Nummer 1 bezeichneten Meldungen sind, zu führen,
+
+b) die in Buchstabe a bezeichneten Bestände an Gerste und Malz in den gemeldeten Lagerräumen getrennt von anderen Beständen zu lagern und
+
+c) die in Buchstabe a genannten Aufzeichnungen und die Belege, die sich auf die in Buchstabe a bezeichneten Vorgänge beziehen, sechs Jahre lang aufzubewahren.
+
+Die zuständige Zollstelle kann dem Ausführer, dem Hersteller und dem Lagerhalter Auflagen erteilen, soweit es der Überwachungszweck erfordert.
 
 3. Zum Zwecke der Überwachung haben der Ausführer, der Hersteller und der Lagerhalter den Zollstellen das Besichtigen der Geschäfts- und Betriebsstätten und die Aufnahme der Bestände an Gerste und Malz, die Gegenstand der in Nummer 1 bezeichneten Meldungen sind, während der Geschäfts- oder Betriebszeit zu gestatten, auf Verlangen die für die Prüfung in Betracht kommenden kaufmännischen Bücher, besondere Aufzeichnungen, Belege und sonstige Schriftstücke zur Einsicht vorzulegen, Auskunft zu erteilen und die erforderliche Unterstützung zu gewähren.
 
@@ -110,6 +123,8 @@ Für erstattungsfähige Waren, die im Geltungsbereich dieser Verordnung vor ihre
 
 2. die Gerste, soweit das Malz erst nach Beginn des Wirtschaftsjahres hergestellt wird,
 
+zu Beginn des Wirtschaftsjahres lagert. Die Oberfinanzdirektion kann eine andere Zollstelle als örtlich zuständige Zollstelle bestimmen.
+
 ### § 13 — Melde- und Aufbewahrungspflichten
 
 (1) Ist eine Ware zum Verfahren nach den Artikeln 412 bis 442 der Verordnung (EWG) Nr. 2454/93 nach einem Bestimmungsbahnhof oder an einen Empfänger außerhalb des Zollgebiets der Gemeinschaft abgefertigt worden, und endet die Beförderung innerhalb des Zollgebiets der Gemeinschaft, so ist dies vom Ausführer der Zollstelle, die diese Ausfuhranmeldung für Erstattungszwecke angenommen hat, unverzüglich anzuzeigen.
@@ -120,8 +135,7 @@ Für erstattungsfähige Waren, die im Geltungsbereich dieser Verordnung vor ihre
 
 Zum Zwecke der Überwachung haben die nach § 33 Abs. 2 des Gesetzes zur Durchführung der Gemeinsamen Marktorganisationen und der Direktzahlungen auskunftspflichtigen Beteiligten den Zollstellen das Betreten der Geschäftsräume und Betriebsstätten während der üblichen Geschäfts- und Betriebszeiten zu gestatten, auf Verlangen die in Betracht kommenden kaufmännischen Bücher, besonderen Aufzeichnungen, Belege und sonstigen Schriftstücke zur Einsicht vorzulegen, Auskunft zu erteilen und die erforderliche Unterstützung zu gewähren. Bei IT-gestützter Buchführung haben die in Satz 1 genannten Beteiligten auf ihre Kosten Listen mit den erforderlichen Angaben auszudrucken, soweit es die zuständige Stelle verlangt.
 
-### § 14 — Kontroll- und Überwachungsgesellschaften; Schutz lebender Rinder beim
-Transport
+### § 14 — Kontroll- und Überwachungsgesellschaften; Schutz lebender Rinder beim Transport
 
 (1) Die in Artikel 16 Abs. 1 Buchstabe b und Abs. 2 Buchstabe c der Verordnung (EG) Nr. 800/1999 sowie Artikel 3 Abs. 2 der Verordnung (EG) Nr. 639/2003 genannten Kontroll- und Überwachungsgesellschaften werden auf schriftlichen Antrag zugelassen.
 

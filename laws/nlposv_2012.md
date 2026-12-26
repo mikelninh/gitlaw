@@ -42,6 +42,8 @@ Der Inhaber einer Netto-Leerverkaufsposition, für die er nach Artikel 5 Absatz 
 
 7. die Kontaktdaten des Positionsinhabers nach Anhang I Tabelle 1 Nummer 4 der Delegierten Verordnung (EU) Nr. 826/2012.
 
+Zur Überprüfung der Identität des Positionsinhabers ist die Kopie eines gültigen amtlichen Ausweises beizufügen, der ein Lichtbild enthält und mit dem er seine Pass- und Ausweispflicht im Inland erfüllt; dazu zählen insbesondere ein inländischer oder nach ausländerrechtlichen Bestimmungen anerkannter oder zugelassener Pass, Personalausweis oder Pass- oder Ausweisersatz.
+
 (3) Ist der Positionsinhaber eine juristische Person, sind mitzuteilen:
 
 1. der Firmenname oder die sonstige Bezeichnung des Rechtsträgers gemäß Anhang I Tabelle 1 Nummer 1 der Delegierten Verordnung (EU) Nr. 826/2012,
@@ -55,6 +57,8 @@ Der Inhaber einer Netto-Leerverkaufsposition, für die er nach Artikel 5 Absatz 
 5. die Kontaktdaten des Positionsinhabers nach Anhang I Tabelle 1 Nummer 4 der Delegierten Verordnung (EU) Nr. 826/2012 und
 
 6. die achtstellige BaFin-Identifikationsnummer (BaFin-ID), sofern die Bundesanstalt diese Nummer bereits zugeteilt hat und kein Bank Identifier Code nach Nummer 2 angeben werden kann.
+
+Zur Überprüfung der Identität ist die Kopie eines Auszugs aus dem Handels- oder Genossenschaftsregister oder einem vergleichbaren amtlichen Register oder Verzeichnis beizufügen, soweit derartige Dokumente ausgestellt werden können.
 
 (4) Jede Änderung der Angaben nach Absatz 2 Satz 1 Nummer 1, 2 und 7 sowie Absatz 3 Satz 1 Nummer 1 bis 3 ist der Bundesanstalt spätestens im Anschluss an die nächste Mitteilung schriftlich mitzuteilen.
 
@@ -78,6 +82,8 @@ Der Inhaber einer Netto-Leerverkaufsposition, für die er nach Artikel 5 Absatz 
 
 6. die Kontaktdaten nach Anhang I Tabelle 1 Nummer 7 der Delegierten Verordnung (EU) Nr. 826/2012.
 
+Die Übermittlung hat nach Maßgabe des § 6 Absatz 1 Satz 2 Nummer 1 und 3 zu erfolgen.
+
 (4) Jede Änderung der Angaben nach Absatz 3 ist der Bundesanstalt mit der nächsten Mitteilung unverzüglich unter Nutzung des elektronischen Meldeverfahrens mitzuteilen.
 
 ## Abschnitt 3: Übermittlung der Mitteilungen
@@ -98,7 +104,13 @@ Der Inhaber einer Netto-Leerverkaufsposition, für die er nach Artikel 5 Absatz 
 
 3. Anmeldung zum Meldeverfahren über die elektronische Meldeplattform der Bundesanstalt; dabei sind die Angaben nach § 3 Absatz 2 Satz 1 oder Absatz 3 Satz 1 und, soweit erforderlich, nach § 4 Absatz 3 Satz 1 in das dortige Formular einzutragen und elektronisch abzusenden;
 
-4. Ausdrucken und Unterzeichnen des Formulars und unverzügliches Absenden an die Bundesanstalt per Telefax oder auf dem Postweg; folgende Unterlagen sind mitzusenden: a)eine Kopie des amtlichen Ausweises (§ 3 Absatz 2 Satz 2),b)eine Kopie eines Auszugs aus dem Handels- oder Genossenschaftsregister oder aus einem vergleichbaren amtlichen Register oder Verzeichnis (§ 3 Absatz 3 Satz 2) undc)die Vollmachtsurkunde (§ 4 Absatz 2 Satz 2), sofern erforderlich. eine Kopie des amtlichen Ausweises (§ 3 Absatz 2 Satz 2), eine Kopie eines Auszugs aus dem Handels- oder Genossenschaftsregister oder aus einem vergleichbaren amtlichen Register oder Verzeichnis (§ 3 Absatz 3 Satz 2) und die Vollmachtsurkunde (§ 4 Absatz 2 Satz 2), sofern erforderlich.
+4. Ausdrucken und Unterzeichnen des Formulars und unverzügliches Absenden an die Bundesanstalt per Telefax oder auf dem Postweg; folgende Unterlagen sind mitzusenden:
+
+a) eine Kopie des amtlichen Ausweises (§ 3 Absatz 2 Satz 2),
+
+b) eine Kopie eines Auszugs aus dem Handels- oder Genossenschaftsregister oder aus einem vergleichbaren amtlichen Register oder Verzeichnis (§ 3 Absatz 3 Satz 2) und
+
+c) die Vollmachtsurkunde (§ 4 Absatz 2 Satz 2), sofern erforderlich.
 
 (2) Sobald die Anmeldung zur Teilnahme am Meldeverfahren elektronisch abgesendet worden ist, kann das Meldeverfahren vorläufig genutzt werden. Nach Prüfung der Unterlagen teilt die Bundesanstalt dem Positionsinhaber und seiner Kontaktperson mit, ob sie zur weiteren Nutzung des Meldeverfahrens zugelassen wurden.
 

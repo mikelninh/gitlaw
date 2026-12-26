@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Beihilfen für die private Lagerhaltung
-bestimmter Fischereierzeugnisse
+# Verordnung über die Gewährung von Beihilfen für die private Lagerhaltung bestimmter Fischereierzeugnisse
 
 **Abkürzung:** FischBeihV
 **Ausfertigungsdatum:** 1975-07-30

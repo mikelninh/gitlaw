@@ -22,6 +22,8 @@ Auf Grund des Artikels 3 des Vierzehnten Gesetzes zur Änderung des Zollgesetzes
 
 2. gelegentlich und ohne gewerbliche Absicht eingeführt werden, sofern der Verwender hinsichtlich dieser Gegenstände nicht oder nicht in vollem Umfang nach § 15 Abs. 1 Nr. 2 des Gesetzes zum Vorsteuerabzug berechtigt ist,
 
+in sinngemäßer Anwendung der genannten Vorschriften sowie der Durchführungsvorschriften dazu; ausgenommen sind die Vorschriften über die vorübergehende Verwendung bei teilweiser Befreiung von Einfuhrabgaben im Sinne des Artikels 4 Nr. 10 Zollkodex.
+
 (2a) Einfuhrumsatzsteuerfrei ist, vorbehaltlich des § 12, die Einfuhr der Gegenstände, die nach den Artikeln 185 bis 187 Zollkodex als Rückwaren frei von Einfuhrabgaben im Sinne des Artikels 4 Nr. 10 Zollkodex eingeführt werden können, in sinngemäßer Anwendung dieser Vorschriften sowie der Durchführungsvorschriften dazu. Die Steuerfreiheit gilt auch für die Gegenstände, die in Artikel 185 Abs. 2 Buchstabe b Zollkodex aufgeführt sind.
 
 (3) Einfuhrumsatzsteuerfrei ist ferner die Einfuhr der Gegenstände, die nach den §§ 12, 14 bis 22 der Zollverordnung vom 23. Dezember 1993 (BGBl. I S. 2449) in der jeweils geltenden Fassung frei von Einfuhrabgaben im Sinne des Artikels 4 Nr. 10 Zollkodex eingeführt werden können, in sinngemäßer Anwendung dieser Vorschriften.
@@ -40,8 +42,7 @@ Die Einfuhrumsatzsteuerfreiheit für Investitionsgüter und andere Ausrüstungsg
 
 Die Einfuhrumsatzsteuerfreiheit für bestimmte landwirtschaftliche Erzeugnisse (Artikel 39 bis 42 der in § 1 Abs. 1 genannten Verordnung) gilt auch für reinrassige Pferde, die nicht älter als sechs Monate und im Drittlandsgebiet von einem Tier geboren sind, das im Inland oder in den österreichischen Gebieten Jungholz und Mittelberg befruchtet und danach vorübergehend ausgeführt worden war.
 
-### § 4 — Gegenstände erzieherischen, wissenschaftlichen
-oder kulturellen Charakters
+### § 4 — Gegenstände erzieherischen, wissenschaftlichen oder kulturellen Charakters
 
 Die Einfuhrumsatzsteuerfreiheit für Gegenstände erzieherischen, wissenschaftlichen oder kulturellen Charakters im Sinne der Artikel 50 und 51 der in § 1 Abs. 1 genannten Verordnung ist auf die von den Buchstaben B der Anhänge I und II der Verordnung erfaßten Einfuhren beschränkt. Die Steuerfreiheit für Sammlungsstücke und Kunstgegenstände (Artikel 51 der Verordnung) hängt davon ab, daß die Gegenstände
 
@@ -98,6 +99,8 @@ Die Einfuhrumsatzsteuerfreiheit von Rückwaren (Artikel 185 bis 187 Zollkodex) i
 2. im Rahmen einer steuerfreien Lieferung (§ 4 Nr. 1 des Gesetzes) ausgeführt worden ist oder
 
 3. im Rahmen des § 4a des Gesetzes von der Umsatzsteuer entlastet worden ist.
+
+Satz 1 Nr. 2 gilt nicht, wenn derjenige, der die Lieferung bewirkt hat, den Gegenstand zurückerhält und hinsichtlich dieses Gegenstandes in vollem Umfang nach § 15 Abs. 1 Nr. 2 des Gesetzes zum Vorsteuerabzug berechtigt ist.
 
 ### § 12a — Freihafenlagerung
 

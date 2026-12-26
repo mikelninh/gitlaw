@@ -1,5 +1,4 @@
-# Gesetz zur Durchführung der Rechtsakte der Europäischen Gemeinschaft über
-die Etikettierung von Fischen und Fischereierzeugnissen
+# Gesetz zur Durchführung der Rechtsakte der Europäischen Gemeinschaft über die Etikettierung von Fischen und Fischereierzeugnissen
 
 **Abkürzung:** FischEtikettG
 **Ausfertigungsdatum:** 2002-08-01
@@ -21,17 +20,41 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 Im Sinne dieses Gesetzes sind
 
-1. Etikettierung:a)die Anbringung eines Etiketts oder sonstigen Kennzeichnung an einen oder mehrere Fische oder Fischereierzeugnisse oder Teile von ihnen oder an ihre Verpackung oder ihre sonstigen Behältnisse oder b)Verwenden eines Lieferscheines oder vergleichbarer Bescheinigungen für eine Sendung von Fischen oder Fischereierzeugnissen auf jeder Handelsstufe - ausgenommen im Falle der Abgabe an den Endverbraucher - oder c)im Falle nicht vorverpackter Fische oder Fischereierzeugnisse auf der Stufe des Einzelhandels schriftliche und deutlich sichtbare Angaben für den Verbraucher am Ort der Abgabe; die Anbringung eines Etiketts oder sonstigen Kennzeichnung an einen oder mehrere Fische oder Fischereierzeugnisse oder Teile von ihnen oder an ihre Verpackung oder ihre sonstigen Behältnisse oder Verwenden eines Lieferscheines oder vergleichbarer Bescheinigungen für eine Sendung von Fischen oder Fischereierzeugnissen auf jeder Handelsstufe - ausgenommen im Falle der Abgabe an den Endverbraucher - oder im Falle nicht vorverpackter Fische oder Fischereierzeugnisse auf der Stufe des Einzelhandels schriftliche und deutlich sichtbare Angaben für den Verbraucher am Ort der Abgabe;
+1. Etikettierung:
 
-2. Produktionsmethode: Fang von Fischen in der See oder in Binnengewässern oder Erzeugung von Fischen in der Aquakultur.
+a) die Anbringung eines Etiketts oder sonstigen Kennzeichnung an einen oder mehrere Fische oder Fischereierzeugnisse oder Teile von ihnen oder an ihre Verpackung oder ihre sonstigen Behältnisse oder
+
+b) Verwenden eines Lieferscheines oder vergleichbarer Bescheinigungen für eine Sendung von Fischen oder Fischereierzeugnissen auf jeder Handelsstufe - ausgenommen im Falle der Abgabe an den Endverbraucher - oder
+
+c) im Falle nicht vorverpackter Fische oder Fischereierzeugnisse auf der Stufe des Einzelhandels schriftliche und deutlich sichtbare Angaben für den Verbraucher am Ort der Abgabe;
+
+2. Produktionsmethode:
+
+Fang von Fischen in der See oder in Binnengewässern oder Erzeugung von Fischen in der Aquakultur.
 
 ### § 3 — Ermächtigungen
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zur Durchführung von Rechtsakten der Europäischen Union im Anwendungsbereich des § 1 Abs. 1 erforderlich ist,
 
-1. vorzuschreiben, dassa)Fische oder Fischereierzeugnisse nur mit einer Etikettierung, insbesondere hinsichtlich der Angabe der Handelsbezeichnung der Fischart, der Produktionsmethode, des Fanggebietes der Seefischerei oder der Binnenfischerei, der Fanggeräte-Kategorie oder des Erzeugungsgebietes der Aquakultur, in den Verkehr gebracht, innergemeinschaftlich verbracht, eingeführt oder ausgeführt werden dürfen,b)bei der Etikettierung zusätzlich der wissenschaftliche Name der Fischart bei der Angabe der Handelsbezeichnung zu verwenden ist,c)bei der Etikettierung von aus bestimmten Fanggebieten stammenden Fischen oder Fischereierzeugnissen eine schriftliche Angabe des Untergebietes oder der Division zu verwenden ist, Fische oder Fischereierzeugnisse nur mit einer Etikettierung, insbesondere hinsichtlich der Angabe der Handelsbezeichnung der Fischart, der Produktionsmethode, des Fanggebietes der Seefischerei oder der Binnenfischerei, der Fanggeräte-Kategorie oder des Erzeugungsgebietes der Aquakultur, in den Verkehr gebracht, innergemeinschaftlich verbracht, eingeführt oder ausgeführt werden dürfen, bei der Etikettierung zusätzlich der wissenschaftliche Name der Fischart bei der Angabe der Handelsbezeichnung zu verwenden ist, bei der Etikettierung von aus bestimmten Fanggebieten stammenden Fischen oder Fischereierzeugnissen eine schriftliche Angabe des Untergebietes oder der Division zu verwenden ist,
+1. vorzuschreiben, dass
 
-2. a)die Art und Weise der Etikettierung nach Nummer 1,b)Ausnahmen von der Etikettierungspflicht für kleine Mengen von Fischen oder Fischereierzeugnissen,c)die Festlegung von Handelsbezeichnungen und die Aufstellung eines Verzeichnisses der Handelsbezeichnungen der Fischarten unter Berücksichtigung der Leitsätze des Deutschen Lebensmittelbuches nach § 15 des Lebensmittel- und Futtermittelgesetzbuchs sowie die Voraussetzungen über die Eintragung in das Verzeichnis und das Verfahren der Aufstellung,d)zum Zwecke der Überprüfung der Richtigkeit der bei der Etikettierung gemachten Angaben die Rückverfolgbarkeit und das Verfahren der Rückverfolgung die Art und Weise der Etikettierung nach Nummer 1, Ausnahmen von der Etikettierungspflicht für kleine Mengen von Fischen oder Fischereierzeugnissen, die Festlegung von Handelsbezeichnungen und die Aufstellung eines Verzeichnisses der Handelsbezeichnungen der Fischarten unter Berücksichtigung der Leitsätze des Deutschen Lebensmittelbuches nach § 15 des Lebensmittel- und Futtermittelgesetzbuchs sowie die Voraussetzungen über die Eintragung in das Verzeichnis und das Verfahren der Aufstellung, zum Zwecke der Überprüfung der Richtigkeit der bei der Etikettierung gemachten Angaben die Rückverfolgbarkeit und das Verfahren der Rückverfolgung zu regeln.
+a) Fische oder Fischereierzeugnisse nur mit einer Etikettierung, insbesondere hinsichtlich der Angabe der Handelsbezeichnung der Fischart, der Produktionsmethode, des Fanggebietes der Seefischerei oder der Binnenfischerei, der Fanggeräte-Kategorie oder des Erzeugungsgebietes der Aquakultur, in den Verkehr gebracht, innergemeinschaftlich verbracht, eingeführt oder ausgeführt werden dürfen,
+
+b) bei der Etikettierung zusätzlich der wissenschaftliche Name der Fischart bei der Angabe der Handelsbezeichnung zu verwenden ist,
+
+c) bei der Etikettierung von aus bestimmten Fanggebieten stammenden Fischen oder Fischereierzeugnissen eine schriftliche Angabe des Untergebietes oder der Division zu verwenden ist,
+
+2. a) die Art und Weise der Etikettierung nach Nummer 1,
+
+b) Ausnahmen von der Etikettierungspflicht für kleine Mengen von Fischen oder Fischereierzeugnissen,
+
+c) die Festlegung von Handelsbezeichnungen und die Aufstellung eines Verzeichnisses der Handelsbezeichnungen der Fischarten unter Berücksichtigung der Leitsätze des Deutschen Lebensmittelbuches nach § 15 des Lebensmittel- und Futtermittelgesetzbuchs sowie die Voraussetzungen über die Eintragung in das Verzeichnis und das Verfahren der Aufstellung,
+
+d) zum Zwecke der Überprüfung der Richtigkeit der bei der Etikettierung gemachten Angaben die Rückverfolgbarkeit und das Verfahren der Rückverfolgung
+
+zu regeln.
+
+In einer Rechtsverordnung nach Satz 1 Nr. 2 Buchstabe c oder d kann die Bundesanstalt für Landwirtschaft und Ernährung als zuständige Behörde bestimmt werden.
 
 (2) Rechtsverordnungen nach Absatz 1 können ohne Zustimmung des Bundesrates erlassen werden, wenn ihr unverzügliches Inkrafttreten zur Durchführung von Regelungen im Sinne des § 1 Abs. 1 erforderlich ist und ihre Geltungsdauer auf einen bestimmten Zeitraum von höchstens sechs Monaten begrenzt wird. Ihre Geltungsdauer kann nur mit Zustimmung des Bundesrates verlängert werden.
 
@@ -42,6 +65,8 @@ Die Überwachung der Einhaltung der Rechtsakte der Europäischen Union im Anwend
 1. der Bundesanstalt für Landwirtschaft und Ernährung außerhalb der verbindlichen Anlandeorte nach Anlage 3 der Seefischereiverordnung, solange die Fische oder Fischereierzeugnisse unter zollamtlicher Überwachung sind,
 
 2. im Übrigen den nach Landesrecht zuständigen Behörden.
+
+§ 3 Abs. 1 Satz 2 bleibt unberührt.
 
 ### § 5 — Befugnisse
 
@@ -71,6 +96,8 @@ Die Überwachung der Einhaltung der Rechtsakte der Europäischen Union im Anwend
 
 2. die Überwachung, einschließlich der Pflicht zur Führung von Büchern oder sonstigen Aufzeichnungen und Aufbewahrung von Büchern und Unterlagen, und das Verfahren der Überwachung von etikettiertem Fisch oder etikettierten Fischereierzeugnissen beim innerstaatlichen Handel, innergemeinschaftlichen Verbringen oder bei der Einfuhr oder Ausfuhr
 
+zu regeln.
+
 ### § 6 — Mitwirkung der Zollstellen
 
 (1) Das Bundesministerium der Finanzen und die von ihm bestimmten Zollstellen wirken bei der Überwachung der Einfuhr oder Ausfuhr von Fischen und Fischereierzeugnissen mit. Die genannten Behörden können Sendungen einschließlich deren Transportmittel zur Überwachung anhalten und den Verdacht von Verstößen gegen Vorschriften in Rechtsakten der Europäischen Union im Anwendungsbereich dieses Gesetzes oder gegen Vorschriften dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen den zuständigen Behörden mitteilen.
@@ -85,7 +112,15 @@ Der Verkehr mit den zuständigen Behörden anderer Mitgliedstaaten und dritter S
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nacha)§ 3 Abs. 1 Satz 1 Nr. 1 Buchstabe a,b)§ 3 Absatz 1 Satz 1 Nummer 1 Buchstabe b oder Buchstabe c oder Nr. 2 Buchstabe a oder d oder § 5 Abs. 5 oderc)§ 6 Abs. 2 Satz 1 § 3 Abs. 1 Satz 1 Nr. 1 Buchstabe a, § 3 Absatz 1 Satz 1 Nummer 1 Buchstabe b oder Buchstabe c oder Nr. 2 Buchstabe a oder d oder § 5 Abs. 5 oder § 6 Abs. 2 Satz 1 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+1. einer Rechtsverordnung nach
+
+a) § 3 Abs. 1 Satz 1 Nr. 1 Buchstabe a,
+
+b) § 3 Absatz 1 Satz 1 Nummer 1 Buchstabe b oder Buchstabe c oder Nr. 2 Buchstabe a oder d oder § 5 Abs. 5 oder
+
+c) § 6 Abs. 2 Satz 1
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. einer vollziehbaren Anordnung nach § 5 Abs. 1 zuwiderhandelt,
 

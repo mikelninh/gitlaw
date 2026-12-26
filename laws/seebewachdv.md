@@ -22,7 +22,15 @@ Auf Grund des § 31 Absatz 4 Satz 2 bis 4 der Gewerbeordnung in Verbindung mit �
 
 1. die Festlegung und Dokumentation der Verantwortlichkeiten innerhalb des Bewachungsunternehmens einschließlich der Einzelheiten zu Weisungsbefugnissen, deren Übertragbarkeit und Regelungen zu Abwesenheitsvertretungen; die Verantwortlichkeiten innerhalb des Bewachungsunternehmens sowie deren Bekanntgabe in Textform gegenüber den Mitarbeitern, insbesondere im Fall von nachträglichen Änderungen,
 
-2. die Sicherstellung durch die Geschäftsleitung des Bewachungsunternehmens, dass die Bewachungsteams an Bord von Seeschiffen personell ausreichend ausgestattet sind, wozu mindestens vier Wachpersonen erforderlich sind; der Einsatz einer höheren Anzahl von Wachpersonen ist von der Risikobewertung im Rahmen der Einsatzplanung abhängig; die Dokumentation der Kriterien für die Festlegung der notwendigen personellen Ausstattung einschließlich der Verteilung der Funktionen innerhalb des Bewachungsteams; die Sicherstellung der Besetzung folgender Funktionen in dem eingesetzten Bewachungsteam, wobei die Positionen b), c) und d) unter Wahrung der Mindestanzahl von vier Wachpersonen auch in Personalunion miteinander ausgeübt werden können:a)Einsatzleiter,b)stellvertretender Einsatzleiter,c)Schützen undd)ein geschulter Sanitätshelfer, Einsatzleiter, stellvertretender Einsatzleiter, Schützen und ein geschulter Sanitätshelfer,
+2. die Sicherstellung durch die Geschäftsleitung des Bewachungsunternehmens, dass die Bewachungsteams an Bord von Seeschiffen personell ausreichend ausgestattet sind, wozu mindestens vier Wachpersonen erforderlich sind; der Einsatz einer höheren Anzahl von Wachpersonen ist von der Risikobewertung im Rahmen der Einsatzplanung abhängig; die Dokumentation der Kriterien für die Festlegung der notwendigen personellen Ausstattung einschließlich der Verteilung der Funktionen innerhalb des Bewachungsteams; die Sicherstellung der Besetzung folgender Funktionen in dem eingesetzten Bewachungsteam, wobei die Positionen b), c) und d) unter Wahrung der Mindestanzahl von vier Wachpersonen auch in Personalunion miteinander ausgeübt werden können:
+
+a) Einsatzleiter,
+
+b) stellvertretender Einsatzleiter,
+
+c) Schützen und
+
+d) ein geschulter Sanitätshelfer,
 
 3. die Sicherstellung durch die Geschäftsleitung des Bewachungsunternehmens, dass an Land eine ausreichende Zahl von Mitarbeitern für die Aufrechterhaltung des operativen Betriebs rund um die Uhr zur Verfügung steht.
 
@@ -56,7 +64,13 @@ Die Zuverlässigkeit und persönliche Eignung der Wachpersonen ist im Abstand vo
 
 (1) Für die Einarbeitung jeder einzelnen Wachperson ist vom Bewachungsunternehmen ein Konzept zu entwickeln, das zu umfassen hat:
 
-1. Vorstellung des Arbeitsumfeldes, insbesondere: a)Schiffstypen,b)Routen undc)örtliche Gegebenheiten, Schiffstypen, Routen und örtliche Gegebenheiten,
+1. Vorstellung des Arbeitsumfeldes, insbesondere:
+
+a) Schiffstypen,
+
+b) Routen und
+
+c) örtliche Gegebenheiten,
 
 2. Klärung der Aufgabenverteilung und Anweisungsstrukturen gemäß § 12 Absatz 2 während eines Einsatzes,
 

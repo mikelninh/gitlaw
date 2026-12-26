@@ -2,11 +2,42 @@
 
 **Abkürzung:** KraftStG
 **Ausfertigungsdatum:** 1927-12-21
-**Stand:** Neugefasst durch Bek. v. 26.9.2002 I 3818;
+**Stand:** zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 342
+**Hinweis:** Neugefasst durch Bek. v. 26.9.2002 I 3818;
 
 ---
 
 ### Inhaltsübersicht
+
+| § 1 | Steuergegenstand |
+| --- | --- |
+| § 2 | Begriffsbestimmungen, Mitwirkung der Verkehrsbehörden |
+| § 3 | Ausnahmen von der Besteuerung |
+| § 3a | Vergünstigungen für Schwerbehinderte |
+| § 3b | Steuerbefreiung für besonders schadstoffreduzierte Personenkraftwagen mit Selbstzündungsmotor |
+| § 3c | (weggefallen) |
+| § 3d | Steuerbefreiung für Elektrofahrzeuge |
+| §§ 3e bis 3h | (weggefallen) |
+| § 4 | Erstattung der Steuer bei Beförderungen von Fahrzeugen mit der Eisenbahn |
+| § 5 | Dauer der Steuerpflicht |
+| § 6 | Entstehung der Steuer |
+| § 7 | Steuerschuldner |
+| § 8 | Bemessungsgrundlage |
+| § 9 | Steuersatz |
+| § 9a | Zuschlag für Personenkraftwagen mit Selbstzündungsmotor |
+| § 10 | Sonderregelung für Kraftfahrzeuganhänger |
+| § 10a | Sonderregelungen für Personenkraftwagen |
+| § 10b | Sonderregelung für besonders emissionsreduzierte Personenkraftwagen |
+| § 11 | Entrichtungszeiträume |
+| § 12 | Steuerfestsetzung |
+| § 12a | Steuererklärungspflicht |
+| § 12b | (weggefallen) |
+| § 13 | Feststellung der Besteuerungsgrundlagen und Nachweis der Besteuerung |
+| § 14 | Außerbetriebsetzung von Amts wegen |
+| § 15 | Ermächtigungen |
+| § 16 | Aussetzung der Steuer |
+| § 17 | Sonderregelung für bestimmte Behinderte |
+| § 18 | Übergangsregelung |
 
 ### § 1 — Steuergegenstand
 
@@ -58,13 +89,45 @@ Von der Steuer befreit ist das Halten von
 
 6. Kraftomnibussen und Personenkraftwagen mit acht oder neun Sitzplätzen einschließlich Führersitz sowie von Kraftfahrzeuganhängern, die hinter diesen Fahrzeugen mitgeführt werden, wenn das Fahrzeug während des Zeitraums, für den die Steuer zu entrichten wäre, zu mehr als 50 vom Hundert der insgesamt gefahrenen Strecke im Linienverkehr verwendet wird. Die Verwendung des Fahrzeugs ist, ausgenommen bei Oberleitungsomnibussen, buchmäßig nachzuweisen;
 
-7. Zugmaschinen (ausgenommen Sattelzugmaschinen), Sonderfahrzeugen, Kraftfahrzeuganhängern hinter Zugmaschinen oder Sonderfahrzeugen und einachsigen Kraftfahrzeuganhängern (ausgenommen Sattelanhänger, aber einschließlich der zweiachsigen Anhänger mit einem Achsabstand von weniger als einem Meter), solange diese Fahrzeuge ausschließlicha)in land- oder forstwirtschaftlichen Betrieben,b)zur Durchführung von Lohnarbeiten für land- oder forstwirtschaftliche Betriebe,c)zu Beförderungen für land- oder forstwirtschaftliche Betriebe, wenn diese Beförderungen in einem land- oder forstwirtschaftlichen Betrieb beginnen oder enden,d)zur Beförderung von Milch, Magermilch, Molke oder Rahm odere)von Land- oder Forstwirten zur Pflege von öffentlichen Grünflächen oder zur Straßenreinigung im Auftrag von Gemeinden oder Gemeindeverbänden in land- oder forstwirtschaftlichen Betrieben, zur Durchführung von Lohnarbeiten für land- oder forstwirtschaftliche Betriebe, zu Beförderungen für land- oder forstwirtschaftliche Betriebe, wenn diese Beförderungen in einem land- oder forstwirtschaftlichen Betrieb beginnen oder enden, zur Beförderung von Milch, Magermilch, Molke oder Rahm oder von Land- oder Forstwirten zur Pflege von öffentlichen Grünflächen oder zur Straßenreinigung im Auftrag von Gemeinden oder Gemeindeverbänden verwendet werden. Als Sonderfahrzeuge gelten Fahrzeuge, die nach ihrer Bauart und ihren besonderen, mit ihnen fest verbundenen Einrichtungen nur für die bezeichneten Verwendungszwecke geeignet und bestimmt sind. Die Steuerbefreiung nach Buchstabe a wird nicht dadurch ausgeschlossen, dass ein Land- oder Forstwirt land- oder forstwirtschaftliche Erzeugnisse von einer örtlichen Sammelstelle zu einem Verwertungs- oder Verarbeitungsbetrieb, land- oder forstwirtschaftliche Bedarfsgüter vom Bahnhof zur örtlichen Lagereinrichtung oder Holz vom forstwirtschaftlichen Betrieb aus befördert. Die Steuerbefreiung nach Buchstabe d wird nicht dadurch ausgeschlossen, dass Untersuchungsproben zur Tierseuchenbekämpfung oder auf dem Rückweg von einer Molkerei Milcherzeugnisse befördert werden;
+7. Zugmaschinen (ausgenommen Sattelzugmaschinen), Sonderfahrzeugen, Kraftfahrzeuganhängern hinter Zugmaschinen oder Sonderfahrzeugen und einachsigen Kraftfahrzeuganhängern (ausgenommen Sattelanhänger, aber einschließlich der zweiachsigen Anhänger mit einem Achsabstand von weniger als einem Meter), solange diese Fahrzeuge ausschließlich
 
-8. a)Zugmaschinen, solange sie ausschließlich für den Betrieb eines Schaustellergewerbes verwendet werden,b)Wohnwagen und Wohnmobile jeweils mit einem zulässigen Gesamtgewicht von mehr als 3 500 Kilogramm und Packwagen mit einem zulässigen Gesamtgewicht von mehr als 2 500 Kilogramm im Gewerbe nach Schaustellerart, solange sie ausschließlich dem Schaustellergewerbe dienen; Zugmaschinen, solange sie ausschließlich für den Betrieb eines Schaustellergewerbes verwendet werden, Wohnwagen und Wohnmobile jeweils mit einem zulässigen Gesamtgewicht von mehr als 3 500 Kilogramm und Packwagen mit einem zulässigen Gesamtgewicht von mehr als 2 500 Kilogramm im Gewerbe nach Schaustellerart, solange sie ausschließlich dem Schaustellergewerbe dienen;
+a) in land- oder forstwirtschaftlichen Betrieben,
 
-9. Fahrzeugen, solange sie ausschließlich für die Zustellung und Abholung von Behältern mit einem Rauminhalt von fünf Kubikmetern oder mehr, von auswechselbaren Aufbauten oder von Kraftfahrzeuganhängern verwendet werden, die im Vor- oder Nachlauf im Kombinierten Verkehra)Schiene/Straße zwischen Be- oder Entladestelle und nächstgelegenem geeigneten Bahnhof oderb)Binnenwasserstraße/Straße zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von höchstens 150 Kilometern Luftlinie gelegenen Binnenhafen oderc)See/Straße mit einer Seestrecke von mehr als 100 Kilometern Luftlinie zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von höchstens 150 Kilometern Luftlinie gelegenen Seehafenbefördert worden sind oder befördert werden. Voraussetzung ist, dass die Fahrzeuge äußerlich als für diese Zwecke bestimmt erkennbar sind; Schiene/Straße zwischen Be- oder Entladestelle und nächstgelegenem geeigneten Bahnhof oder Binnenwasserstraße/Straße zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von höchstens 150 Kilometern Luftlinie gelegenen Binnenhafen oder See/Straße mit einer Seestrecke von mehr als 100 Kilometern Luftlinie zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von höchstens 150 Kilometern Luftlinie gelegenen Seehafen
+b) zur Durchführung von Lohnarbeiten für land- oder forstwirtschaftliche Betriebe,
 
-10. Fahrzeugen, die zugelassen sinda)für eine bei der Bundesrepublik Deutschland beglaubigte diplomatische Vertretung eines anderen Staates,b)für Mitglieder der unter Buchstabe a bezeichneten diplomatischen Vertretungen oder für Personen, die zum Geschäftspersonal dieser Vertretungen gehören und der inländischen Gerichtsbarkeit nicht unterliegen,c)für eine in der Bundesrepublik Deutschland zugelassene konsularische Vertretung eines anderen Staates, wenn der Leiter der Vertretung Angehöriger des Entsendestaates ist und außerhalb seines Amtes in der Bundesrepublik Deutschland keine Erwerbstätigkeit ausübt,d)für einen in der Bundesrepublik Deutschland zugelassenen Konsularvertreter (Generalkonsul, Konsul, Vizekonsul, Konsularagenten) oder für Personen, die zum Geschäftspersonal dieser Konsularvertreter gehören, wenn sie Angehörige des Entsendestaates sind und außerhalb ihres Amtes in der Bundesrepublik Deutschland keine Erwerbstätigkeit ausüben. für eine bei der Bundesrepublik Deutschland beglaubigte diplomatische Vertretung eines anderen Staates, für Mitglieder der unter Buchstabe a bezeichneten diplomatischen Vertretungen oder für Personen, die zum Geschäftspersonal dieser Vertretungen gehören und der inländischen Gerichtsbarkeit nicht unterliegen, für eine in der Bundesrepublik Deutschland zugelassene konsularische Vertretung eines anderen Staates, wenn der Leiter der Vertretung Angehöriger des Entsendestaates ist und außerhalb seines Amtes in der Bundesrepublik Deutschland keine Erwerbstätigkeit ausübt, für einen in der Bundesrepublik Deutschland zugelassenen Konsularvertreter (Generalkonsul, Konsul, Vizekonsul, Konsularagenten) oder für Personen, die zum Geschäftspersonal dieser Konsularvertreter gehören, wenn sie Angehörige des Entsendestaates sind und außerhalb ihres Amtes in der Bundesrepublik Deutschland keine Erwerbstätigkeit ausüben. Die Steuerbefreiung tritt nur ein, wenn Gegenseitigkeit gewährt wird;
+c) zu Beförderungen für land- oder forstwirtschaftliche Betriebe, wenn diese Beförderungen in einem land- oder forstwirtschaftlichen Betrieb beginnen oder enden,
+
+d) zur Beförderung von Milch, Magermilch, Molke oder Rahm oder
+
+e) von Land- oder Forstwirten zur Pflege von öffentlichen Grünflächen oder zur Straßenreinigung im Auftrag von Gemeinden oder Gemeindeverbänden
+
+verwendet werden. Als Sonderfahrzeuge gelten Fahrzeuge, die nach ihrer Bauart und ihren besonderen, mit ihnen fest verbundenen Einrichtungen nur für die bezeichneten Verwendungszwecke geeignet und bestimmt sind. Die Steuerbefreiung nach Buchstabe a wird nicht dadurch ausgeschlossen, dass ein Land- oder Forstwirt land- oder forstwirtschaftliche Erzeugnisse von einer örtlichen Sammelstelle zu einem Verwertungs- oder Verarbeitungsbetrieb, land- oder forstwirtschaftliche Bedarfsgüter vom Bahnhof zur örtlichen Lagereinrichtung oder Holz vom forstwirtschaftlichen Betrieb aus befördert. Die Steuerbefreiung nach Buchstabe d wird nicht dadurch ausgeschlossen, dass Untersuchungsproben zur Tierseuchenbekämpfung oder auf dem Rückweg von einer Molkerei Milcherzeugnisse befördert werden;
+
+8. a) Zugmaschinen, solange sie ausschließlich für den Betrieb eines Schaustellergewerbes verwendet werden,
+
+b) Wohnwagen und Wohnmobile jeweils mit einem zulässigen Gesamtgewicht von mehr als 3 500 Kilogramm und Packwagen mit einem zulässigen Gesamtgewicht von mehr als 2 500 Kilogramm im Gewerbe nach Schaustellerart, solange sie ausschließlich dem Schaustellergewerbe dienen;
+
+9. Fahrzeugen, solange sie ausschließlich für die Zustellung und Abholung von Behältern mit einem Rauminhalt von fünf Kubikmetern oder mehr, von auswechselbaren Aufbauten oder von Kraftfahrzeuganhängern verwendet werden, die im Vor- oder Nachlauf im Kombinierten Verkehr
+
+a) Schiene/Straße zwischen Be- oder Entladestelle und nächstgelegenem geeigneten Bahnhof oder
+
+b) Binnenwasserstraße/Straße zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von höchstens 150 Kilometern Luftlinie gelegenen Binnenhafen oder
+
+c) See/Straße mit einer Seestrecke von mehr als 100 Kilometern Luftlinie zwischen Be- oder Entladestelle und einem innerhalb eines Umkreises von höchstens 150 Kilometern Luftlinie gelegenen Seehafen
+
+befördert worden sind oder befördert werden. Voraussetzung ist, dass die Fahrzeuge äußerlich als für diese Zwecke bestimmt erkennbar sind;
+
+10. Fahrzeugen, die zugelassen sind
+
+a) für eine bei der Bundesrepublik Deutschland beglaubigte diplomatische Vertretung eines anderen Staates,
+
+b) für Mitglieder der unter Buchstabe a bezeichneten diplomatischen Vertretungen oder für Personen, die zum Geschäftspersonal dieser Vertretungen gehören und der inländischen Gerichtsbarkeit nicht unterliegen,
+
+c) für eine in der Bundesrepublik Deutschland zugelassene konsularische Vertretung eines anderen Staates, wenn der Leiter der Vertretung Angehöriger des Entsendestaates ist und außerhalb seines Amtes in der Bundesrepublik Deutschland keine Erwerbstätigkeit ausübt,
+
+d) für einen in der Bundesrepublik Deutschland zugelassenen Konsularvertreter (Generalkonsul, Konsul, Vizekonsul, Konsularagenten) oder für Personen, die zum Geschäftspersonal dieser Konsularvertreter gehören, wenn sie Angehörige des Entsendestaates sind und außerhalb ihres Amtes in der Bundesrepublik Deutschland keine Erwerbstätigkeit ausüben.
+
+Die Steuerbefreiung tritt nur ein, wenn Gegenseitigkeit gewährt wird;
 
 11. (weggefallen)
 
@@ -118,6 +181,8 @@ Von der Steuer befreit ist das Halten von
 
 2. für die bei der Umrüstung verwendeten Fahrzeugteile ist eine Allgemeine Betriebserlaubnis nach § 22 in Verbindung mit § 20 der Straßenverkehrs-Zulassungs-Ordnung erteilt.
 
+Die Steuerbefreiung beginnt an dem Tag, an dem die Zulassungsbehörde die Voraussetzungen nach Satz 2 als erfüllt feststellt.
+
 > (+++ § 3d: Zur Anwendung vgl. § 18 Abs. 4b +++)
 
 ### (XXXX) §§ 3e bis 3h — (weggefallen)
@@ -131,6 +196,8 @@ Von der Steuer befreit ist das Halten von
 2. bei weniger als 94 aber mehr als 62 Fahrten 50 vom Hundert der Jahressteuer,
 
 3. bei weniger als 63 aber mehr als 31 Fahrten 25 vom Hundert der Jahressteuer.
+
+Ist die mit der Eisenbahn zurückgelegte Strecke länger als 400 Kilometer, so wird eine Fahrt zweifach gerechnet, ist die mit der Eisenbahn zurückgelegte Strecke länger als 800 Kilometer, so wird eine Fahrt dreifach gerechnet.
 
 (2) Der Nachweis, dass die Voraussetzungen für die Erstattung der Steuer erfüllt sind, ist für jedes Fahrzeug durch fortlaufende Aufzeichnungen über Beförderungen mit der Eisenbahn zu erbringen, deren Richtigkeit für jede Fahrt von der Eisenbahn zu bescheinigen ist.
 
@@ -176,7 +243,11 @@ Steuerschuldner ist
 
 Die Steuer bemisst sich
 
-1. bei Fahrzeugen der Klasse M1 ohne besondere Zweckbestimmung als Wohnmobil oder Kranken- und Leichenwagen (Personenkraftwagen)a)mit erstmaliger Zulassung bis zum 30. Juni 2009 und bei Krafträdern nach dem Hubraum, soweit diese Fahrzeuge durch Hubkolbenmotoren angetrieben werden, bei Personenkraftwagen mit Hubkolbenmotoren zusätzlich nach den Schadstoff- und Kohlendioxidemissionen;b)mit erstmaliger Zulassung ab dem 1. Juli 2009, soweit es sich nicht um Fahrzeuge im Sinne des § 9 Absatz 2 handelt, nach den Kohlendioxidemissionen und dem Hubraum; mit erstmaliger Zulassung bis zum 30. Juni 2009 und bei Krafträdern nach dem Hubraum, soweit diese Fahrzeuge durch Hubkolbenmotoren angetrieben werden, bei Personenkraftwagen mit Hubkolbenmotoren zusätzlich nach den Schadstoff- und Kohlendioxidemissionen; mit erstmaliger Zulassung ab dem 1. Juli 2009, soweit es sich nicht um Fahrzeuge im Sinne des § 9 Absatz 2 handelt, nach den Kohlendioxidemissionen und dem Hubraum;
+1. bei Fahrzeugen der Klasse M₁ ohne besondere Zweckbestimmung als Wohnmobil oder Kranken- und Leichenwagen (Personenkraftwagen)
+
+a) mit erstmaliger Zulassung bis zum 30. Juni 2009 und bei Krafträdern nach dem Hubraum, soweit diese Fahrzeuge durch Hubkolbenmotoren angetrieben werden, bei Personenkraftwagen mit Hubkolbenmotoren zusätzlich nach den Schadstoff- und Kohlendioxidemissionen;
+
+b) mit erstmaliger Zulassung ab dem 1. Juli 2009, soweit es sich nicht um Fahrzeuge im Sinne des § 9 Absatz 2 handelt, nach den Kohlendioxidemissionen und dem Hubraum;
 
 1a. bei Wohnmobilen nach dem verkehrsrechtlich zulässigen Gesamtgewicht und zusätzlich nach den Schadstoffemissionen;
 
@@ -190,15 +261,178 @@ Die Steuer bemisst sich
 
 1. Krafträder, die durch Hubkolbenmotoren angetrieben werden, für je 25 Kubikzentimeter Hubraum oder einen Teil davon 1,84 EUR;
 
-2. Personenkraftwagen a)mit Hubkolbenmotoren bei erstmaliger Zulassung bis zum 30. Juni 2009 für je 100 Kubikzentimeter Hubraum oder einen Teil davon, wenn sie durch Fremdzündungsmotoren angetrieben werden unddurch Selbstzündungsmotoren angetrieben werden undaa)mindestens die verbindlichen Grenzwerte für Fahrzeuge mit einer zulässigen Gesamtmasse von nicht mehr als 2 500 kg nach Zeile A Fahrzeugklasse M der Tabelle in Nummer 5.3.1.4 des Anhangs I der Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen (ABl. L 76 vom 6.4.1970, S. 1) in der jeweils geltenden Fassung, einhalten oder wenn die Kohlendioxidemissionen, ermittelt nach der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) in der jeweils geltenden Fassung, 90 g/km nicht übersteigen6,75 EUR15,44 EUR,bb)als schadstoffarm anerkannt sind, der Richtlinie 70/220/EWG in der Fassung der Richtlinie 94/12/EG des Europäischen Parlaments und des Rates vom 23. März 1994 über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen und zur Änderung der Richtlinie 70/220/EWG (ABl. L 100 vom 19.4.1994, S. 42) entsprechen und die in der Richtlinie 94/12/EG unter Nummer 5.3.1.4 für die Fahrzeugklasse M genannten Schadstoffgrenzwerte einhalten7,36 EUR16,05 EUR,cc)als schadstoffarm oder bedingt schadstoffarm Stufe C anerkannt sind und für sie ein Verkehrsverbot bei erhöhten Ozonkonzentrationen nach § 40c des Bundes-Immissionsschutzgesetzes in der bis zum 31. Dezember 1999 geltenden Fassung nicht galt15,13 EUR27,35 EUR,dd)nicht als schadstoffarm oder bedingt schadstoffarm anerkannt sind und für sie ein Verkehrsverbot bei erhöhten Ozonkonzentrationen nach § 40c des Bundes-Immissionsschutzgesetzes in der bis zum 31. Dezember 1999 geltenden Fassung nicht galt21,07 EUR33,29 EUR,ee)nicht die Voraussetzungen für die Anwendung der Steuersätze nach den Doppelbuchstaben aa bis dd erfüllen25,36 EUR37,58 EUR;b)bei erstmaliger Zulassung vom 1. Juli 2009 bis 31. Dezember 2020 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich jeweils 2 Euro für jedes Gramm Kohlendioxidemission je Kilometer entsprechend der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) oder die Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typengenehmigung von Kraftfahrzeugen hinsichtlich der Emissionsklassen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EG) Nr. 692/2008 der Kommission vom 18. Juli 2008 (ABl. L 199 vom 28.7.2008, S. 1) geändert worden ist, in der jeweils geltenden Fassung, das bei erstmaliger Zulassung aa)bis zum 31. Dezember 2011120 g/km,bb)ab dem 1. Januar 2012110 g/km,cc)ab dem 1. Januar 201495 g/kmüberschreitet;c)bei erstmaliger Zulassung ab dem 1. Januar 2021 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich für jedes Gramm Kohlendioxidemission je Kilometer, das 95 Gramm je Kilometer überschreitet, vom Emissionswertüber 95 g/km bis zu 115 g/km2,00 EUR,über 115 g/km bis zu 135 g/km2,20 EUR,über 135 g/km bis zu 155 g/km2,50 EUR,über 155 g/km bis zu 175 g/km2,90 EUR,über 175 g/km bis zu 195 g/km3,40 EUR,über 195 g/km4,00 EUR.Maßgebend für die Kohlendioxidemissionen sind die Verordnung (EG) Nr. 715/2007 und die Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1) in der jeweils geltenden Fassung; mit Hubkolbenmotoren bei erstmaliger Zulassung bis zum 30. Juni 2009 für je 100 Kubikzentimeter Hubraum oder einen Teil davon, wenn sie durch Fremdzündungsmotoren angetrieben werden unddurch Selbstzündungsmotoren angetrieben werden undaa)mindestens die verbindlichen Grenzwerte für Fahrzeuge mit einer zulässigen Gesamtmasse von nicht mehr als 2 500 kg nach Zeile A Fahrzeugklasse M der Tabelle in Nummer 5.3.1.4 des Anhangs I der Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen (ABl. L 76 vom 6.4.1970, S. 1) in der jeweils geltenden Fassung, einhalten oder wenn die Kohlendioxidemissionen, ermittelt nach der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) in der jeweils geltenden Fassung, 90 g/km nicht übersteigen6,75 EUR15,44 EUR,bb)als schadstoffarm anerkannt sind, der Richtlinie 70/220/EWG in der Fassung der Richtlinie 94/12/EG des Europäischen Parlaments und des Rates vom 23. März 1994 über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen und zur Änderung der Richtlinie 70/220/EWG (ABl. L 100 vom 19.4.1994, S. 42) entsprechen und die in der Richtlinie 94/12/EG unter Nummer 5.3.1.4 für die Fahrzeugklasse M genannten Schadstoffgrenzwerte einhalten7,36 EUR16,05 EUR,cc)als schadstoffarm oder bedingt schadstoffarm Stufe C anerkannt sind und für sie ein Verkehrsverbot bei erhöhten Ozonkonzentrationen nach § 40c des Bundes-Immissionsschutzgesetzes in der bis zum 31. Dezember 1999 geltenden Fassung nicht galt15,13 EUR27,35 EUR,dd)nicht als schadstoffarm oder bedingt schadstoffarm anerkannt sind und für sie ein Verkehrsverbot bei erhöhten Ozonkonzentrationen nach § 40c des Bundes-Immissionsschutzgesetzes in der bis zum 31. Dezember 1999 geltenden Fassung nicht galt21,07 EUR33,29 EUR,ee)nicht die Voraussetzungen für die Anwendung der Steuersätze nach den Doppelbuchstaben aa bis dd erfüllen25,36 EUR37,58 EUR; bei erstmaliger Zulassung vom 1. Juli 2009 bis 31. Dezember 2020 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich jeweils 2 Euro für jedes Gramm Kohlendioxidemission je Kilometer entsprechend der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) oder die Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typengenehmigung von Kraftfahrzeugen hinsichtlich der Emissionsklassen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EG) Nr. 692/2008 der Kommission vom 18. Juli 2008 (ABl. L 199 vom 28.7.2008, S. 1) geändert worden ist, in der jeweils geltenden Fassung, das bei erstmaliger Zulassung aa)bis zum 31. Dezember 2011120 g/km,bb)ab dem 1. Januar 2012110 g/km,cc)ab dem 1. Januar 201495 g/kmüberschreitet; bei erstmaliger Zulassung ab dem 1. Januar 2021 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich für jedes Gramm Kohlendioxidemission je Kilometer, das 95 Gramm je Kilometer überschreitet, vom Emissionswert über 95 g/km bis zu 115 g/km2,00 EUR, über 115 g/km bis zu 135 g/km2,20 EUR, über 135 g/km bis zu 155 g/km2,50 EUR, über 155 g/km bis zu 175 g/km2,90 EUR, über 175 g/km bis zu 195 g/km3,40 EUR, über 195 g/km4,00 EUR. Maßgebend für die Kohlendioxidemissionen sind die Verordnung (EG) Nr. 715/2007 und die Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1) in der jeweils geltenden Fassung;
+2. Personenkraftwagen
 
-2a. Wohnmobile für je 200 Kilogramm Gesamtgewicht oder einem Teil davon, wenn sie nach Feststellung der Zulassungsbehörde im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassunga)mindestens der Schadstoffklasse S 4 entsprechen, von dem Gesamtgewichtbis zu 2 000 kg16 EUR,über 2 000 kg10 EUR,insgesamt jedoch nicht mehr als 800 EUR,b)der Schadstoffklasse S 3, S 2 oder S 1 entsprechen, von dem Gesamtgewichtbis zu 2 000 kg24 EUR,über 2 000 kg10 EUR,insgesamt jedoch nicht mehr als 1 000 EUR,c)die Voraussetzungen nach Buchstabe a oder b nicht erfüllen, von dem Gesamtgewichtbis zu 2 000 kg40 EUR,über 2 000 kg bis zu 5 000 kg10 EUR,über 5 000 kg bis zu 12 000 kg15 EUR,über 12 000 kg25 EUR;ab dem 1. Januar 2010 auch für die Schadstoffklasse S 1;
+a) mit Hubkolbenmotoren bei erstmaliger Zulassung bis zum 30. Juni 2009 für je 100 Kubikzentimeter Hubraum oder einen Teil davon, wenn sie
 
-2b. dreirädrige und leichte vierrädrige Kraftfahrzeuge mit Hubkolbenmotoren, die unter den Anwendungsbereich der Richtlinie 97/24/EG fallen, für je 100 Kubikzentimeter Hubraum oder einen Teil davon, wenn sie a)die verbindlichen Grenzwerte nach Zeile A (2003) der Tabelle zu Nummer 2.2.1.1.5 in Kapitel 5 Anhang II der Richtlinie 97/24/EG einhalten und angetrieben werden aa)durch Fremdzündungsmotor21,07 EUR,bb)durch Selbstzündungsmotor33,29 EUR,b)die Voraussetzungen nach Buchstabe a nicht erfüllen und angetrieben werden aa)durch Fremdzündungsmotor25,36 EUR,bb)durch Selbstzündungsmotor37,58 EUR; die verbindlichen Grenzwerte nach Zeile A (2003) der Tabelle zu Nummer 2.2.1.1.5 in Kapitel 5 Anhang II der Richtlinie 97/24/EG einhalten und angetrieben werden aa)durch Fremdzündungsmotor21,07 EUR,bb)durch Selbstzündungsmotor33,29 EUR, durch Fremdzündungsmotor21,07 EUR, durch Selbstzündungsmotor33,29 EUR, die Voraussetzungen nach Buchstabe a nicht erfüllen und angetrieben werden aa)durch Fremdzündungsmotor25,36 EUR,bb)durch Selbstzündungsmotor37,58 EUR; durch Fremdzündungsmotor25,36 EUR, durch Selbstzündungsmotor37,58 EUR;
+|  |  | durch Fremdzündungsmotoren angetrieben werden und | durch Selbstzündungsmotoren angetrieben werden und |
+| --- | --- | --- | --- |
+| aa) | mindestens die verbindlichen Grenzwerte für Fahrzeuge mit einer zulässigen Gesamtmasse von nicht mehr als 2 500 kg nach Zeile A Fahrzeugklasse M der Tabelle in Nummer 5.3.1.4 des Anhangs I der Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen (ABl. L 76 vom 6.4.1970, S. 1) in der jeweils geltenden Fassung, einhalten oder wenn die Kohlendioxidemissionen, ermittelt nach der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) in der jeweils geltenden Fassung, 90 g/km nicht übersteigen | 6,75 EUR | 15,44 EUR, |
+| bb) | als schadstoffarm anerkannt sind, der Richtlinie 70/220/EWG in der Fassung der Richtlinie 94/12/EG des Europäischen Parlaments und des Rates vom 23. März 1994 über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugen und zur Änderung der Richtlinie 70/220/EWG (ABl. L 100 vom 19.4.1994, S. 42) entsprechen und die in der Richtlinie 94/12/EG unter Nummer 5.3.1.4 für die Fahrzeugklasse M genannten Schadstoffgrenzwerte einhalten | 7,36 EUR | 16,05 EUR, |
+| cc) | als schadstoffarm oder bedingt schadstoffarm Stufe C anerkannt sind und für sie ein Verkehrsverbot bei erhöhten Ozonkonzentrationen nach § 40c des Bundes-Immissionsschutzgesetzes in der bis zum 31. Dezember 1999 geltenden Fassung nicht galt | 15,13 EUR | 27,35 EUR, |
+| dd) | nicht als schadstoffarm oder bedingt schadstoffarm anerkannt sind und für sie ein Verkehrsverbot bei erhöhten Ozonkonzentrationen nach § 40c des Bundes-Immissionsschutzgesetzes in der bis zum 31. Dezember 1999 geltenden Fassung nicht galt | 21,07 EUR | 33,29 EUR, |
+| ee) | nicht die Voraussetzungen für die Anwendung der Steuersätze nach den Doppelbuchstaben aa bis dd erfüllen | 25,36 EUR | 37,58 EUR; |
 
-3. andere Kraftfahrzeuge mit einem verkehrsrechtlich zulässigen Gesamtgewicht bis 3 500 Kilogramm für je 200 Kilogramm Gesamtgewicht oder einen Teil davon von dem Gesamtgewichtbis zu 2 000 kg11,25 EUR,über 2 000 kg bis zu 3 000 kg12,02 EUR,über 3 000 kg bis zu 3 500 kg12,78 EUR;
+b) bei erstmaliger Zulassung vom 1. Juli 2009 bis 31. Dezember 2020 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich jeweils 2 Euro für jedes Gramm Kohlendioxidemission je Kilometer entsprechend der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) oder die Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typengenehmigung von Kraftfahrzeugen hinsichtlich der Emissionsklassen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge (ABl. L 171 vom 29.6.2007, S. 1), die zuletzt durch die Verordnung (EG) Nr. 692/2008 der Kommission vom 18. Juli 2008 (ABl. L 199 vom 28.7.2008, S. 1) geändert worden ist, in der jeweils geltenden Fassung, das bei erstmaliger Zulassung
 
-4. alle übrigen Kraftfahrzeuge mit einem verkehrsrechtlich zulässigen Gesamtgewicht von mehr als 3 500 Kilogramm für je 200 Kilogramm Gesamtgewicht oder einen Teil davon, wenn sie nach Feststellung der Zulassungsbehördea)mindestens zur Schadstoffklasse S 2 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewichtbis zu 2 000 kg6,42 EUR,über 2 000 kg bis zu 3 000 kg6,88 EUR,über 3 000 kg bis zu 4 000 kg7,31 EUR,über 4 000 kg bis zu 5 000 kg7,75 EUR,über 5 000 kg bis zu 6 000 kg8,18 EUR,über 6 000 kg bis zu 7 000 kg8,62 EUR,über 7 000 kg bis zu 8 000 kg9,36 EUR,über 8 000 kg bis zu 9 000 kg10,07 EUR,über 9 000 kg bis zu 10 000 kg10,97 EUR,über 10 000 kg bis zu 11 000 kg11,84 EUR,über 11 000 kg bis zu 12 000 kg13,01 EUR,über 12 000 kg14,32 EUR,insgesamt jedoch nicht mehr als 556 EUR,b)zur Schadstoffklasse S 1 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewichtbis zu 2 000 kg6,42 EUR,über 2 000 kg bis zu 3 000 kg6,88 EUR,über 3 000 kg bis zu 4 000 kg7,31 EUR,über 4 000 kg bis zu 5 000 kg7,75 EUR,über 5 000 kg bis zu 6 000 kg8,18 EUR,über 6 000 kg bis zu 7 000 kg8,62 EUR,über 7 000 kg bis zu 8 000 kg9,36 EUR,über 8 000 kg bis zu 9 000 kg10,07 EUR,über 9 000 kg bis zu 10 000 kg10,97 EUR,über 10 000 kg bis zu 11 000 kg11,84 EUR,über 11 000 kg bis zu 12 000 kg13,01 EUR,über 12 000 kg bis zu 13 000 kg14,32 EUR,über 13 000 kg bis zu 14 000 kg15,77 EUR,über 14 000 kg bis zu 15 000 kg26,00 EUR,über 15 000 kg36,23 EUR,insgesamt jedoch nicht mehr als 914 EUR,c)zur Geräuschklasse G 1 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewichtbis zu 2 000 kg9,64 EUR,über 2 000 kg bis zu 3 000 kg10,30 EUR,über 3 000 kg bis zu 4 000 kg10,97 EUR,über 4 000 kg bis zu 5 000 kg11,61 EUR,über 5 000 kg bis zu 6 000 kg12,27 EUR,über 6 000 kg bis zu 7 000 kg12,94 EUR,über 7 000 kg bis zu 8 000 kg14,03 EUR,über 8 000 kg bis zu 9 000 kg15,11 EUR,über 9 000 kg bis zu 10 000 kg16,44 EUR,über 10 000 kg bis zu 11 000 kg17,74 EUR,über 11 000 kg bis zu 12 000 kg19,51 EUR,über 12 000 kg bis zu 13 000 kg21,47 EUR,über 13 000 kg bis zu 14 000 kg23,67 EUR,über 14 000 kg bis zu 15 000 kg39,01 EUR,über 15 000 kg54,35 EUR,insgesamt jedoch nicht mehr als 1 425 EUR,d)die Voraussetzungen nach Buchstabe a, b oder c nicht erfüllen, von dem Gesamtgewichtbis zu 2 000 kg11,25 EUR,über 2 000 kg bis zu 3 000 kg12,02 EUR,über 3 000 kg bis zu 4 000 kg12,78 EUR,über 4 000 kg bis zu 5 000 kg13,55 EUR,über 5 000 kg bis zu 6 000 kg14,32 EUR,über 6 000 kg bis zu 7 000 kg15,08 EUR,über 7 000 kg bis zu 8 000 kg16,36 EUR,über 8 000 kg bis zu 9 000 kg17,64 EUR,über 9 000 kg bis zu 10 000 kg19,17 EUR,über 10 000 kg bis zu 11 000 kg20,71 EUR,über 11 000 kg bis zu 12 000 kg22,75 EUR,über 12 000 kg bis zu 13 000 kg25,05 EUR,über 13 000 kg bis zu 14 000 kg27,61 EUR,über 14 000 kg bis zu 15 000 kg45,50 EUR,über 15 000 kg63,40 EUR,insgesamt jedoch nicht mehr als 1 681 EUR; mindestens zur Schadstoffklasse S 2 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewichtbis zu 2 000 kg6,42 EUR,über 2 000 kg bis zu 3 000 kg6,88 EUR,über 3 000 kg bis zu 4 000 kg7,31 EUR,über 4 000 kg bis zu 5 000 kg7,75 EUR,über 5 000 kg bis zu 6 000 kg8,18 EUR,über 6 000 kg bis zu 7 000 kg8,62 EUR,über 7 000 kg bis zu 8 000 kg9,36 EUR,über 8 000 kg bis zu 9 000 kg10,07 EUR,über 9 000 kg bis zu 10 000 kg10,97 EUR,über 10 000 kg bis zu 11 000 kg11,84 EUR,über 11 000 kg bis zu 12 000 kg13,01 EUR,über 12 000 kg14,32 EUR,insgesamt jedoch nicht mehr als 556 EUR, zur Schadstoffklasse S 1 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewichtbis zu 2 000 kg6,42 EUR,über 2 000 kg bis zu 3 000 kg6,88 EUR,über 3 000 kg bis zu 4 000 kg7,31 EUR,über 4 000 kg bis zu 5 000 kg7,75 EUR,über 5 000 kg bis zu 6 000 kg8,18 EUR,über 6 000 kg bis zu 7 000 kg8,62 EUR,über 7 000 kg bis zu 8 000 kg9,36 EUR,über 8 000 kg bis zu 9 000 kg10,07 EUR,über 9 000 kg bis zu 10 000 kg10,97 EUR,über 10 000 kg bis zu 11 000 kg11,84 EUR,über 11 000 kg bis zu 12 000 kg13,01 EUR,über 12 000 kg bis zu 13 000 kg14,32 EUR,über 13 000 kg bis zu 14 000 kg15,77 EUR,über 14 000 kg bis zu 15 000 kg26,00 EUR,über 15 000 kg36,23 EUR,insgesamt jedoch nicht mehr als 914 EUR, zur Geräuschklasse G 1 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewichtbis zu 2 000 kg9,64 EUR,über 2 000 kg bis zu 3 000 kg10,30 EUR,über 3 000 kg bis zu 4 000 kg10,97 EUR,über 4 000 kg bis zu 5 000 kg11,61 EUR,über 5 000 kg bis zu 6 000 kg12,27 EUR,über 6 000 kg bis zu 7 000 kg12,94 EUR,über 7 000 kg bis zu 8 000 kg14,03 EUR,über 8 000 kg bis zu 9 000 kg15,11 EUR,über 9 000 kg bis zu 10 000 kg16,44 EUR,über 10 000 kg bis zu 11 000 kg17,74 EUR,über 11 000 kg bis zu 12 000 kg19,51 EUR,über 12 000 kg bis zu 13 000 kg21,47 EUR,über 13 000 kg bis zu 14 000 kg23,67 EUR,über 14 000 kg bis zu 15 000 kg39,01 EUR,über 15 000 kg54,35 EUR,insgesamt jedoch nicht mehr als 1 425 EUR, die Voraussetzungen nach Buchstabe a, b oder c nicht erfüllen, von dem Gesamtgewichtbis zu 2 000 kg11,25 EUR,über 2 000 kg bis zu 3 000 kg12,02 EUR,über 3 000 kg bis zu 4 000 kg12,78 EUR,über 4 000 kg bis zu 5 000 kg13,55 EUR,über 5 000 kg bis zu 6 000 kg14,32 EUR,über 6 000 kg bis zu 7 000 kg15,08 EUR,über 7 000 kg bis zu 8 000 kg16,36 EUR,über 8 000 kg bis zu 9 000 kg17,64 EUR,über 9 000 kg bis zu 10 000 kg19,17 EUR,über 10 000 kg bis zu 11 000 kg20,71 EUR,über 11 000 kg bis zu 12 000 kg22,75 EUR,über 12 000 kg bis zu 13 000 kg25,05 EUR,über 13 000 kg bis zu 14 000 kg27,61 EUR,über 14 000 kg bis zu 15 000 kg45,50 EUR,über 15 000 kg63,40 EUR,insgesamt jedoch nicht mehr als 1 681 EUR;
+| aa) | bis zum 31. Dezember 2011 | 120 g/km, |
+| --- | --- | --- |
+| bb) | ab dem 1. Januar 2012 | 110 g/km, |
+| cc) | ab dem 1. Januar 2014 | 95 g/km |
+
+überschreitet;
+
+c) bei erstmaliger Zulassung ab dem 1. Januar 2021 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich für jedes Gramm Kohlendioxidemission je Kilometer, das 95 Gramm je Kilometer überschreitet, vom Emissionswert
+
+| über 95 g/km bis zu 115 g/km | 2,00 EUR, |
+| --- | --- |
+
+| über 115 g/km bis zu 135 g/km | 2,20 EUR, |
+| --- | --- |
+
+| über 135 g/km bis zu 155 g/km | 2,50 EUR, |
+| --- | --- |
+
+| über 155 g/km bis zu 175 g/km | 2,90 EUR, |
+| --- | --- |
+
+| über 175 g/km bis zu 195 g/km | 3,40 EUR, |
+| --- | --- |
+
+| über 195 g/km | 4,00 EUR. |
+| --- | --- |
+
+Maßgebend für die Kohlendioxidemissionen sind die Verordnung (EG) Nr. 715/2007 und die Verordnung (EU) 2017/1151 der Kommission vom 1. Juni 2017 zur Ergänzung der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, der Verordnung (EG) Nr. 692/2008 der Kommission sowie der Verordnung (EU) Nr. 1230/2012 der Kommission und zur Aufhebung der Verordnung (EG) Nr. 692/2008 der Kommission (ABl. L 175 vom 7.7.2017, S. 1) in der jeweils geltenden Fassung;
+
+2a. Wohnmobile für je 200 Kilogramm Gesamtgewicht oder einem Teil davon, wenn sie nach Feststellung der Zulassungsbehörde im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung
+
+| a) | mindestens der Schadstoffklasse S 4 entsprechen, von dem Gesamtgewicht |  |  |
+| --- | --- | --- | --- |
+|  | bis zu 2 000 kg |  | 16 EUR, |
+|  | über 2 000 kg |  | 10 EUR, |
+|  | insgesamt jedoch nicht mehr als 800 EUR, |  |  |
+| b) | der Schadstoffklasse S 3, S 2 oder S 1 entsprechen, von dem Gesamtgewicht |  |  |
+|  | bis zu 2 000 kg |  | 24 EUR, |
+|  | über 2 000 kg |  | 10 EUR, |
+|  | insgesamt jedoch nicht mehr als 1 000 EUR, |  |  |
+| c) | die Voraussetzungen nach Buchstabe a oder b nicht erfüllen, von dem Gesamtgewicht |  |  |
+|  | bis zu 2 000 kg |  | 40 EUR, |
+|  | über 2 000 kg bis zu 5 000 kg |  | 10 EUR, |
+|  | über 5 000 kg bis zu 12 000 kg |  | 15 EUR, |
+|  | über 12 000 kg |  | 25 EUR; |
+|  | ab dem 1. Januar 2010 auch für die Schadstoffklasse S 1; |  |  |
+
+2b. dreirädrige und leichte vierrädrige Kraftfahrzeuge mit Hubkolbenmotoren, die unter den Anwendungsbereich der Richtlinie 97/24/EG fallen, für je 100 Kubikzentimeter Hubraum oder einen Teil davon, wenn sie
+
+a) die verbindlichen Grenzwerte nach Zeile A (2003) der Tabelle zu Nummer 2.2.1.1.5 in Kapitel 5 Anhang II der Richtlinie 97/24/EG einhalten und angetrieben werden
+
+aa)
+
+| durch Fremdzündungsmotor | 21,07 EUR, |
+| --- | --- |
+
+bb)
+
+| durch Selbstzündungsmotor | 33,29 EUR, |
+| --- | --- |
+
+b) die Voraussetzungen nach Buchstabe a nicht erfüllen und angetrieben werden
+
+aa)
+
+| durch Fremdzündungsmotor | 25,36 EUR, |
+| --- | --- |
+
+bb)
+
+| durch Selbstzündungsmotor | 37,58 EUR; |
+| --- | --- |
+
+3. andere Kraftfahrzeuge mit einem verkehrsrechtlich zulässigen Gesamtgewicht bis 3 500 Kilogramm für je 200 Kilogramm Gesamtgewicht oder einen Teil davon von dem Gesamtgewicht
+
+| bis zu 2 000 kg | 11,25 EUR, |
+| --- | --- |
+| über 2 000 kg bis zu 3 000 kg | 12,02 EUR, |
+| über 3 000 kg bis zu 3 500 kg | 12,78 EUR; |
+
+4. alle übrigen Kraftfahrzeuge mit einem verkehrsrechtlich zulässigen Gesamtgewicht von mehr als 3 500 Kilogramm für je 200 Kilogramm Gesamtgewicht oder einen Teil davon, wenn sie nach Feststellung der Zulassungsbehörde
+
+a) mindestens zur Schadstoffklasse S 2 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewicht
+
+| bis zu 2 000 kg | 6,42 EUR, |
+| --- | --- |
+| über 2 000 kg bis zu 3 000 kg | 6,88 EUR, |
+| über 3 000 kg bis zu 4 000 kg | 7,31 EUR, |
+| über 4 000 kg bis zu 5 000 kg | 7,75 EUR, |
+| über 5 000 kg bis zu 6 000 kg | 8,18 EUR, |
+| über 6 000 kg bis zu 7 000 kg | 8,62 EUR, |
+| über 7 000 kg bis zu 8 000 kg | 9,36 EUR, |
+| über 8 000 kg bis zu 9 000 kg | 10,07 EUR, |
+| über 9 000 kg bis zu 10 000 kg | 10,97 EUR, |
+| über 10 000 kg bis zu 11 000 kg | 11,84 EUR, |
+| über 11 000 kg bis zu 12 000 kg | 13,01 EUR, |
+| über 12 000 kg | 14,32 EUR, |
+| insgesamt jedoch nicht mehr als 556 EUR, |  |
+
+b) zur Schadstoffklasse S 1 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewicht
+
+| bis zu 2 000 kg | 6,42 EUR, |
+| --- | --- |
+| über 2 000 kg bis zu 3 000 kg | 6,88 EUR, |
+| über 3 000 kg bis zu 4 000 kg | 7,31 EUR, |
+| über 4 000 kg bis zu 5 000 kg | 7,75 EUR, |
+| über 5 000 kg bis zu 6 000 kg | 8,18 EUR, |
+| über 6 000 kg bis zu 7 000 kg | 8,62 EUR, |
+| über 7 000 kg bis zu 8 000 kg | 9,36 EUR, |
+| über 8 000 kg bis zu 9 000 kg | 10,07 EUR, |
+| über 9 000 kg bis zu 10 000 kg | 10,97 EUR, |
+| über 10 000 kg bis zu 11 000 kg | 11,84 EUR, |
+| über 11 000 kg bis zu 12 000 kg | 13,01 EUR, |
+| über 12 000 kg bis zu 13 000 kg | 14,32 EUR, |
+| über 13 000 kg bis zu 14 000 kg | 15,77 EUR, |
+| über 14 000 kg bis zu 15 000 kg | 26,00 EUR, |
+| über 15 000 kg | 36,23 EUR, |
+| insgesamt jedoch nicht mehr als 914 EUR, |  |
+
+c) zur Geräuschklasse G 1 im Sinne der Anlage XIV zu § 48 der Straßenverkehrs-Zulassungs-Ordnung in der am 1. September 2023 geltenden Fassung gehören, von dem Gesamtgewicht
+
+| bis zu 2 000 kg | 9,64 EUR, |
+| --- | --- |
+| über 2 000 kg bis zu 3 000 kg | 10,30 EUR, |
+| über 3 000 kg bis zu 4 000 kg | 10,97 EUR, |
+| über 4 000 kg bis zu 5 000 kg | 11,61 EUR, |
+| über 5 000 kg bis zu 6 000 kg | 12,27 EUR, |
+| über 6 000 kg bis zu 7 000 kg | 12,94 EUR, |
+| über 7 000 kg bis zu 8 000 kg | 14,03 EUR, |
+| über 8 000 kg bis zu 9 000 kg | 15,11 EUR, |
+| über 9 000 kg bis zu 10 000 kg | 16,44 EUR, |
+| über 10 000 kg bis zu 11 000 kg | 17,74 EUR, |
+| über 11 000 kg bis zu 12 000 kg | 19,51 EUR, |
+| über 12 000 kg bis zu 13 000 kg | 21,47 EUR, |
+| über 13 000 kg bis zu 14 000 kg | 23,67 EUR, |
+| über 14 000 kg bis zu 15 000 kg | 39,01 EUR, |
+| über 15 000 kg | 54,35 EUR, |
+| insgesamt jedoch nicht mehr als 1 425 EUR, |  |
+
+d) die Voraussetzungen nach Buchstabe a, b oder c nicht erfüllen, von dem Gesamtgewicht
+
+| bis zu 2 000 kg | 11,25 EUR, |
+| --- | --- |
+| über 2 000 kg bis zu 3 000 kg | 12,02 EUR, |
+| über 3 000 kg bis zu 4 000 kg | 12,78 EUR, |
+| über 4 000 kg bis zu 5 000 kg | 13,55 EUR, |
+| über 5 000 kg bis zu 6 000 kg | 14,32 EUR, |
+| über 6 000 kg bis zu 7 000 kg | 15,08 EUR, |
+| über 7 000 kg bis zu 8 000 kg | 16,36 EUR, |
+| über 8 000 kg bis zu 9 000 kg | 17,64 EUR, |
+| über 9 000 kg bis zu 10 000 kg | 19,17 EUR, |
+| über 10 000 kg bis zu 11 000 kg | 20,71 EUR, |
+| über 11 000 kg bis zu 12 000 kg | 22,75 EUR, |
+| über 12 000 kg bis zu 13 000 kg | 25,05 EUR, |
+| über 13 000 kg bis zu 14 000 kg | 27,61 EUR, |
+| über 14 000 kg bis zu 15 000 kg | 45,50 EUR, |
+| über 15 000 kg | 63,40 EUR, |
+| insgesamt jedoch nicht mehr als 1 681 EUR; |  |
 
 5. Kraftfahrzeuganhänger für je 200 kg Gesamtgewicht oder einen Teil davon 7,46 EUR, jedoch nicht mehr als 373,24 EUR.
 
@@ -206,24 +440,44 @@ Die Steuer bemisst sich
 
 (3) Für ausländische Fahrzeuge beträgt die Steuer für jeden ganz oder teilweise im Inland zugebrachten Kalendertag
 
-1. bei Zwei- und Dreiradkraftfahrzeugen (ausgenommen Zugmaschinen) sowie bei Personenkraftwagen0,51 EUR,
+1.
 
-2. bei allen anderen Kraftfahrzeugen mit einem zulässigen Gesamtgewicht von a)nicht mehr als 7 500 kg1,53 EUR,b)mehr als 7 500 kg und nicht mehr als 15 000 kg4,60 EUR,c)mehr als 15 000 kg6,14 EUR,
+| bei Zwei- und Dreiradkraftfahrzeugen (ausgenommen Zugmaschinen) sowie bei Personenkraftwagen | 0,51 EUR, |
+| --- | --- |
 
-3. bei Kraftfahrzeuganhängern mit einem zulässigen Gesamtgewicht von a)nicht mehr als 7 500 kg1,02 EUR,b)mehr als 7 500 kg und nicht mehr als 15 000 kg2,05 EUR,c)mehr als 15 000 kg3,07 EUR.
+2. bei allen anderen Kraftfahrzeugen mit einem zulässigen Gesamtgewicht von
+
+| a) | nicht mehr als 7 500 kg | 1,53 EUR, |
+| --- | --- | --- |
+| b) | mehr als 7 500 kg und nicht mehr als 15 000 kg | 4,60 EUR, |
+| c) | mehr als 15 000 kg | 6,14 EUR, |
+
+3. bei Kraftfahrzeuganhängern mit einem zulässigen Gesamtgewicht von
+
+| a) | nicht mehr als 7 500 kg | 1,02 EUR, |
+| --- | --- | --- |
+| b) | mehr als 7 500 kg und nicht mehr als 15 000 kg | 2,05 EUR, |
+| c) | mehr als 15 000 kg | 3,07 EUR. |
+
+Für diese Fahrzeuge ist der Nachweis des zulässigen Gesamtgewichts, sofern sich dieses nicht aus dem Zulassungsschein ergibt, durch eine amtliche Bescheinigung zu erbringen. Die Bescheinigung muss die Identität und das zulässige Gesamtgewicht eindeutig nachweisen; sie ist in deutscher Sprache abzufassen.
 
 (4) Für Kennzeichen im Sinne des § 1 Abs. 1 Nr. 4 Satz 1 beträgt die Jahressteuer,
 
-1. wenn sie nur für Krafträder gelten46,02 EUR,
+1.
 
-2. im Übrigen191,73 EUR.
+| wenn sie nur für Krafträder gelten | 46,02 EUR, |
+| --- | --- |
+
+2.
+
+| im Übrigen | 191,73 EUR. |
+| --- | --- |
 
 (5) Bei Berechnung der Steuer zählen angefangene Kalendertage als volle Tage. Der Tag, an dem die Steuerpflicht endet, wird nicht mitgerechnet, ausgenommen in den Fällen der tageweisen Entrichtung nach § 11 Abs. 3 und der Entrichtung für einen nach Tagen berechneten Zeitraum nach § 11 Abs. 4 Nr. 1 sowie nach § 11 Abs. 4 Nr. 2, soweit die Mindestbesteuerung vorgeschrieben ist.
 
 > (+++ § 9: Zur Anwendung vgl. § 18 Abs. 4, 4a u. 12 +++)
 
-### § 9a — Zuschlag für Personenkraftwagen
-mit Selbstzündungsmotor
+### § 9a — Zuschlag für Personenkraftwagen mit Selbstzündungsmotor
 
 (1) Für Personenkraftwagen mit Selbstzündungsmotor erhöht sich in der Zeit vom 1. April 2007 bis zum 31. März 2011 der jeweilige Steuersatz nach § 9 Abs. 1 Nr. 2 um 1,20 Euro je 100 Kubikzentimeter oder einen Teil davon, wenn das Fahrzeug nicht einer der Partikelminderungsstufen PM 01 und PM 0 bis PM 5 oder einer der Partikelminderungsklassen PMK 01 und PMK 0 bis PMK 4 nach der Straßenverkehrs-Zulassungs-Ordnung entspricht.
 
@@ -279,15 +533,21 @@ mit Selbstzündungsmotor
 
 2. wenn sie vierteljährlich entrichtet wird, ein Viertel der Jahressteuer zuzüglich eines Aufgeldes in Höhe von 6 vom Hundert.
 
+Ein Wechsel des Entrichtungszeitraums ist nur zulässig, wenn die Änderung vor oder spätestens mit der Fälligkeit der neu zu entrichtenden Steuer schriftlich angezeigt wird.
+
 (3) Die Steuer ist bei ausländischen Fahrzeugen, die zum vorübergehenden Aufenthalt in das Inland gelangen, tageweise zu entrichten. Die Tage des Aufenthalts im Inland brauchen nicht unmittelbar aufeinander zu folgen.
 
 (4) Die Steuer ist abweichend von den Absätzen 1 und 2 für einen nach Tagen berechneten Zeitraum im Voraus zu entrichten,
 
-1. a)mit Einwilligung oder auf schriftlichen Antrag eines Steuerschuldners, wenn dieser die Steuer für mehr als ein Fahrzeug schuldet und wenn durch die tageweise Entrichtung für mindestens zwei Fahrzeuge ein einheitlicher Fälligkeitstag erreicht wird,b)auf Anordnung der für die Ausübung der Verwaltung der Kraftfahrzeugsteuer zuständigen Behörde für längstens einen Monat, wenn hierdurch für bestimmte Gruppen von Fahrzeugen ein einheitlicher Fälligkeitstermin erreicht wird und diese Maßnahme der Vereinfachung der Verwaltung dient; mit Einwilligung oder auf schriftlichen Antrag eines Steuerschuldners, wenn dieser die Steuer für mehr als ein Fahrzeug schuldet und wenn durch die tageweise Entrichtung für mindestens zwei Fahrzeuge ein einheitlicher Fälligkeitstag erreicht wird, auf Anordnung der für die Ausübung der Verwaltung der Kraftfahrzeugsteuer zuständigen Behörde für längstens einen Monat, wenn hierdurch für bestimmte Gruppen von Fahrzeugen ein einheitlicher Fälligkeitstermin erreicht wird und diese Maßnahme der Vereinfachung der Verwaltung dient;
+1. a) mit Einwilligung oder auf schriftlichen Antrag eines Steuerschuldners, wenn dieser die Steuer für mehr als ein Fahrzeug schuldet und wenn durch die tageweise Entrichtung für mindestens zwei Fahrzeuge ein einheitlicher Fälligkeitstag erreicht wird,
+
+b) auf Anordnung der für die Ausübung der Verwaltung der Kraftfahrzeugsteuer zuständigen Behörde für längstens einen Monat, wenn hierdurch für bestimmte Gruppen von Fahrzeugen ein einheitlicher Fälligkeitstermin erreicht wird und diese Maßnahme der Vereinfachung der Verwaltung dient;
 
 2. wenn die Steuerpflicht für eine bestimmte Zeit besteht,
 
 3. wenn ein Saisonkennzeichen zugeteilt wird; für Fahrzeuge mit Saisonkennzeichen ist die Festlegung eines einheitlichen Fälligkeitstages nicht zulässig.
+
+Die Steuer beträgt in diesen Fällen für jeden Tag des Berechnungszeitraums den auf ihn entfallenden Bruchteil der Jahressteuer. Fällt ein Tag des Berechnungszeitraums in ein Schaltjahr, so beträgt die Steuer für jeden Tag ein Dreihundertsechsundsechzigstel der Jahressteuer. In den Fällen des Satzes 1 Nr. 3 beträgt die Steuer für jeden Tag des Berechnungszeitraumes ein Dreihundertfünfundsechzigstel der Jahressteuer; der 29. Februar wird in Schaltjahren nicht mitgerechnet.
 
 (5) Die zu entrichtende Steuer ist in den Fällen der Absätze 1 bis 4 auf volle Euro nach unten abzurunden.
 
@@ -317,9 +577,23 @@ mit Selbstzündungsmotor
 
 (1) Der Steuerschuldner hat eine Steuererklärung nach amtlich vorgeschriebenem Vordruck abzugeben
 
-1. für ein inländisches Fahrzeug bei der Zulassungsbehörde, wenn das Fahrzeug a)zum Verkehr zugelassen werden soll,b)zum Verkehr zugelassen ist und der Halter wechselt oderc)während der Dauer der Steuerpflicht verändert wird und sich dadurch die Höhe der Steuer ändert;d)wenn für das Fahrzeug ein Kennzeichen im Sinne des § 1 Absatz 1 Nummer 4 zugeteilt werden soll; zum Verkehr zugelassen werden soll, zum Verkehr zugelassen ist und der Halter wechselt oder während der Dauer der Steuerpflicht verändert wird und sich dadurch die Höhe der Steuer ändert; wenn für das Fahrzeug ein Kennzeichen im Sinne des § 1 Absatz 1 Nummer 4 zugeteilt werden soll;
+1. für ein inländisches Fahrzeug bei der Zulassungsbehörde, wenn das Fahrzeug
 
-2. für ein ausländisches Fahrzeug a)am deutschen Teil der Grenze der Europäischen Union bei der Zollstelle, die für die amtliche Abfertigung zuständig ist oderb)im Straßenverkehr innerhalb der Europäischen Union bei der Zollstelle, die von der Generalzolldirektion hierzu bestimmt ist, wobei die Steuererklärung vor dem Eingang des Fahrzeugs in das Inland auch auf dem Postweg abgegeben werden kann, wenn die Steuer gleichzeitig mit der Abgabe der Steuererklärung entrichtet wird;c)wenn der Aufenthalt des Fahrzeugs im Inland über die Zeit, für die die Steuer entrichtet worden ist, hinaus andauern soll (Weiterversteuerung) bei jeder Zollstelle, die mit der Festsetzung der Kraftfahrzeugsteuer befasst ist; am deutschen Teil der Grenze der Europäischen Union bei der Zollstelle, die für die amtliche Abfertigung zuständig ist oder im Straßenverkehr innerhalb der Europäischen Union bei der Zollstelle, die von der Generalzolldirektion hierzu bestimmt ist, wobei die Steuererklärung vor dem Eingang des Fahrzeugs in das Inland auch auf dem Postweg abgegeben werden kann, wenn die Steuer gleichzeitig mit der Abgabe der Steuererklärung entrichtet wird; wenn der Aufenthalt des Fahrzeugs im Inland über die Zeit, für die die Steuer entrichtet worden ist, hinaus andauern soll (Weiterversteuerung) bei jeder Zollstelle, die mit der Festsetzung der Kraftfahrzeugsteuer befasst ist;
+a) zum Verkehr zugelassen werden soll,
+
+b) zum Verkehr zugelassen ist und der Halter wechselt oder
+
+c) während der Dauer der Steuerpflicht verändert wird und sich dadurch die Höhe der Steuer ändert;
+
+d) wenn für das Fahrzeug ein Kennzeichen im Sinne des § 1 Absatz 1 Nummer 4 zugeteilt werden soll;
+
+2. für ein ausländisches Fahrzeug
+
+a) am deutschen Teil der Grenze der Europäischen Union bei der Zollstelle, die für die amtliche Abfertigung zuständig ist oder
+
+b) im Straßenverkehr innerhalb der Europäischen Union bei der Zollstelle, die von der Generalzolldirektion hierzu bestimmt ist, wobei die Steuererklärung vor dem Eingang des Fahrzeugs in das Inland auch auf dem Postweg abgegeben werden kann, wenn die Steuer gleichzeitig mit der Abgabe der Steuererklärung entrichtet wird;
+
+c) wenn der Aufenthalt des Fahrzeugs im Inland über die Zeit, für die die Steuer entrichtet worden ist, hinaus andauern soll (Weiterversteuerung) bei jeder Zollstelle, die mit der Festsetzung der Kraftfahrzeugsteuer befasst ist;
 
 3. bei widerrechtlicher Benutzung nach § 2 Absatz 5 unverzüglich beim zuständigen Hauptzollamt, wobei das zuständige Hauptzollamt vom Eigentümer, Besitzer oder vom Halter des Fahrzeugs ohne Rücksicht darauf, ob er selbst Steuerschuldner ist, die Abgabe einer Steuererklärung innerhalb einer durch das Hauptzollamt festzulegenden Frist verlangen kann.
 
@@ -401,13 +675,32 @@ Behinderte, denen die Kraftfahrzeugsteuer im Zeitpunkt des Inkrafttretens des Ge
 
 2. für die der Feststellungsbescheid nach den verkehrsrechtlichen Bestimmungen bis zum 31. Januar 1999 auf der Grundlage der in § 3b Abs. 1 Nr. 2 festgelegten Grenzwerte in der vor dem 11. Dezember 1999 geltenden Fassung beantragt worden ist,
 
+bleibt § 9 in der vor dem 11. Dezember 1999 geltenden Fassung anwendbar.
+
 (4a) Für Personenkraftwagen ist nach Ablauf einer nach § 10a Absatz 1 und 2 gewährten Steuervergünstigung der § 9 Absatz 1 Nummer 2 Buchstabe b anzuwenden, wenn sich eine niedrigere Steuer als nach § 9 Absatz 1 Nummer 2 Buchstabe a ergibt; dies gilt nicht für Fälle des § 10a Absatz 3. Der Zuschlag im Sinne des § 9a ist jeweils zu berücksichtigen.
 
 (4b) Für Personenkraftwagen, die Elektrofahrzeuge im Sinne des § 9 Absatz 2 sind und bis zum 17. Mai 2011 erstmals zugelassen wurden, bleibt § 3d in der am 5. November 2008 geltenden Fassung weiter anwendbar.
 
 (5) Für Personenkraftwagen, auf die § 8 Nummer 1 Buchstabe b Anwendung findet, ist § 9 Absatz 1 Nummer 2 Buchstabe b bei erstmaliger Zulassung vor dem 1. September 2018 in folgender Fassung anzuwenden:
 
-„b) bei erstmaliger Zulassung ab dem 1. Juli 2009 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich jeweils 2 Euro für jedes Gramm Kohlendioxidemission je Kilometer entsprechend der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) oder der Verordnung (EG) Nr. 715/2007 in der Fassung der Änderung durch die Verordnung (EU) Nr. 459/2012 (ABl. L 142 vom 1.6.2012, S. 16), das bei erstmaliger Zulassung aa)bis zum 31. Dezember 2011120 g/km,bb)ab dem 1. Januar 2012110 g/km,cc)ab dem 1. Januar 201495 g/km überschreitet;“ bis zum 31. Dezember 2011120 g/km, ab dem 1. Januar 2012110 g/km, ab dem 1. Januar 201495 g/km
+„b) bei erstmaliger Zulassung ab dem 1. Juli 2009 für je 100 Kubikzentimeter Hubraum oder einem Teil davon 2 Euro für Fremdzündungsmotoren und 9,50 Euro für Selbstzündungsmotoren zuzüglich jeweils 2 Euro für jedes Gramm Kohlendioxidemission je Kilometer entsprechend der Richtlinie 93/116/EG der Kommission vom 17. Dezember 1993 zur Anpassung der Richtlinie 80/1268/EWG des Rates über den Kraftstoffverbrauch von Kraftfahrzeugen an den technischen Fortschritt (ABl. L 329 vom 30.12.1993, S. 39) oder der Verordnung (EG) Nr. 715/2007 in der Fassung der Änderung durch die Verordnung (EU) Nr. 459/2012 (ABl. L 142 vom 1.6.2012, S. 16), das bei erstmaliger Zulassung
+
+aa)
+
+| bis zum 31. Dezember 2011 | 120 g/km, |
+| --- | --- |
+
+bb)
+
+| ab dem 1. Januar 2012 | 110 g/km, |
+| --- | --- |
+
+cc)
+
+| ab dem 1. Januar 2014 | 95 g/km |
+| --- | --- |
+
+überschreitet;“
 
 (6) In § 9a tritt ab dem Tag des Inkrafttretens der Nachfolgerichtlinie zu der Richtlinie 70/220/EWG des Rates vom 20. März 1970 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Maßnahmen gegen die Verunreinigung der Luft durch Emissionen von Kraftfahrzeugmotoren (ABl. EG Nr. L 76 S. 1), zuletzt geändert durch die Richtlinie 2003/76/EG der Kommission vom 11. August 2003 (ABl. EU Nr. L 206 S. 29), an die Stelle der Partikelminderungsstufe PM 5 der Grenzwert für Partikelmasse der nächsten Schadstoffstufe (Euro 5) für Personenkraftwagen mit Selbstzündungsmotor.
 
@@ -424,5 +717,7 @@ Behinderte, denen die Kraftfahrzeugsteuer im Zeitpunkt des Inkrafttretens des Ge
 (11) Für Personenkraftwagen, die im Zeitraum vom 1. Juli 2009 bis zum 3. Juni 2010 erstmals zugelassen wurden, ist auf schriftlichen Antrag des Halters, auf den das Fahrzeug am 1. Januar 2011 zugelassen ist, oder in den Fällen der Außerbetriebsetzung auf schriftlichen Antrag des Halters, auf den das Fahrzeug danach wieder zugelassen wird, § 3b in der Fassung des Artikels 2 des Gesetzes zur Neuregelung der Kraftfahrzeugsteuer und Änderung anderer Gesetze vom 29. Mai 2009 (BGBl. I S. 1170) anzuwenden. Der Antrag ist bei der für die Ausübung der Verwaltung der Kraftfahrzeugsteuer örtlich zuständigen Behörde zu stellen.
 
 (12) (weggefallen)
+
+(13) (weggefallen)
 
 (14) (weggefallen)

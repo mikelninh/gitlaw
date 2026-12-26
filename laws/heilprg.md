@@ -22,6 +22,8 @@ Die Reichsregierung hat das folgende Gesetz beschlossen, das hiermit verkündet 
 
 (1) Wer die Heilkunde, ohne als Arzt bestallt zu sein, bisher berufsmäßig nicht ausgeübt hat, kann eine Erlaubnis nach § 1 in Zukunft nach Maßgabe der gemäß § 7 erlassenen Rechts- und Verwaltungsvorschriften erhalten, die insbesondere Vorgaben hinsichtlich Kenntnissen und Fähigkeiten als Bestandteil der Entscheidung über die Erteilung der Erlaubnis enthalten sollen.
 
+(2) Wer durch besondere Leistungen seine Fähigkeit zur Ausübung der Heilkunde glaubhaft macht, wird auf Antrag des Reichsministers des Innern durch den Reichsminister für Wissenschaft, Erziehung und Volksbildung unter erleichterten Bedingungen zum Studium der Medizin zugelassen, sofern er seine Eignung für die Durchführung des Medizinstudiums nachweist.
+
 > (+++ § 2 Abs. 2: Nach übereinstimmender Ansicht der Länderkommission zur Rechtsbereinigung gem. Art. 123ff. GG 100-1 kein Bundesrecht +++)
 
 ### § 3
@@ -53,6 +55,8 @@ Wer, ohne zur Ausübung des ärztlichen Berufs berechtigt zu sein und ohne eine 
 > (+++ § 6 Abs. 2: Ergänzungsermächtigung erloschen gem. Art. 129 Abs. 3 GG 100-1 +++)
 
 ### § 7
+
+Der Reichsminister des Innern erläßt ... die zur Durchführung ... dieses Gesetzes erforderlichen Rechts- und Verwaltungsvorschriften.
 
 > (+++ § 7: Auslassung in Zeile 1 durch d. staatsrechtliche Entwicklung überholt, Ergänzungsermächtigung erloschen gem. Art. 129 Abs. 1 GG 100-1 +++)
 

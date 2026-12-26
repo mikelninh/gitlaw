@@ -3,6 +3,7 @@
 **Abkürzung:** PflSchG 2012
 **Ausfertigungsdatum:** 2012-02-06
 **Stand:** Zuletzt geändert durch Art. 1 G v. 22.12.2025 I Nr. 350
+**Hinweis:** Die §§ 42 bis 44 treten gem. § 74 Abs. 9 zukünftig außer Kraft. Das Bundesministerium für Ernährung und Landwirtschaft gibt den Tag des Außerkrafttretens im Bundesgesetzblatt bekannt.
 
 ---
 
@@ -24,45 +25,91 @@ Zweck dieses Gesetzes ist,
 
 ### § 2 — Begriffsbestimmungen
 
-Ergänzend zu den Begriffsbestimmungen der Artikel 2 und 3 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien
+Ergänzend zu den Begriffsbestimmungen der Artikel 2 und 3 der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates (ABl. L 309 vom 24.11.2009, S. 1) in der jeweils geltenden Fassung gelten im Anwendungsbereich dieses Gesetzes folgende Begriffsbestimmungen:
 
-1. Pflanzenschutz:a)der Schutz von Pflanzen vor Schadorganismen und nichtparasitären Beeinträchtigungen,b)der Schutz der Pflanzenerzeugnisse vor Schadorganismen (Vorratsschutz)einschließlich der Verwendung und des Schutzes von Tieren, Pflanzen und Mikroorganismen, durch die Schadorganismen bekämpft werden können; der Schutz von Pflanzen vor Schadorganismen und nichtparasitären Beeinträchtigungen, der Schutz der Pflanzenerzeugnisse vor Schadorganismen (Vorratsschutz)
+1. Pflanzenschutz:
 
-2. integrierter Pflanzenschutz: eine Kombination von Verfahren, bei denen unter vorrangiger Berücksichtigung biologischer, biotechnischer, pflanzenzüchterischer sowie anbau- und kulturtechnischer Maßnahmen die Anwendung chemischer Pflanzenschutzmittel auf das notwendige Maß beschränkt wird;
+a) der Schutz von Pflanzen vor Schadorganismen und nichtparasitären Beeinträchtigungen,
 
-3. Pflanzen: lebende Pflanzen und lebende Teile von Pflanzen einschließlich der Früchte und Samen;
+b) der Schutz der Pflanzenerzeugnisse vor Schadorganismen (Vorratsschutz)
 
-4. Pflanzenerzeugnisse: Erzeugnisse pflanzlichen Ursprungs, die nicht oder nur durch einfache Verfahren, wie Trocknen oder Zerkleinern, be- oder verarbeitet worden sind, ausgenommen verarbeitetes Holz;
+einschließlich der Verwendung und des Schutzes von Tieren, Pflanzen und Mikroorganismen, durch die Schadorganismen bekämpft werden können;
 
-5. Pflanzenarten: Pflanzenarten und Pflanzensorten sowie deren Zusammenfassungen und Unterteilungen;
+2. integrierter Pflanzenschutz:
 
-6. Naturhaushalt: seine Bestandteile Boden, Wasser, Luft, Tier- und Pflanzenarten sowie das Wirkungsgefüge zwischen ihnen;
+eine Kombination von Verfahren, bei denen unter vorrangiger Berücksichtigung biologischer, biotechnischer, pflanzenzüchterischer sowie anbau- und kulturtechnischer Maßnahmen die Anwendung chemischer Pflanzenschutzmittel auf das notwendige Maß beschränkt wird;
 
-7. Befallsgegenstände: Pflanzen, Pflanzenerzeugnisse oder sonstige Gegenstände, die Träger bestimmter Schadorganismen sind oder sein können;
+3. Pflanzen:
 
-8. Einschleppung: Verbringen oder Eindringen eines Schadorganismus in ein Gebiet, in dem dieser noch nicht vorkommt oder aber vorkommt und noch nicht weit verbreitet ist und das zu seiner Ansiedlung in diesem Gebiet führt;
+lebende Pflanzen und lebende Teile von Pflanzen einschließlich der Früchte und Samen;
 
-9. Verschleppung: Verbringen eines Schadorganismus innerhalb eines Gebietes einschließlich seiner Ausbreitung;
+4. Pflanzenerzeugnisse:
 
-10. Pflanzenstärkungsmittel: Stoffe und Gemische einschließlich Mikroorganismen, diea)ausschließlich dazu bestimmt sind, allgemein der Gesunderhaltung der Pflanzen zu dienen, soweit sie nicht Pflanzenschutzmittel nach Artikel 2 Absatz 1 der Verordnung (EG) Nr. 1107/2009, oderb)dazu bestimmt sind, Pflanzen vor nichtparasitären Beeinträchtigungen zu schützen; ausschließlich dazu bestimmt sind, allgemein der Gesunderhaltung der Pflanzen zu dienen, soweit sie nicht Pflanzenschutzmittel nach Artikel 2 Absatz 1 der Verordnung (EG) Nr. 1107/2009, oder dazu bestimmt sind, Pflanzen vor nichtparasitären Beeinträchtigungen zu schützen;
+Erzeugnisse pflanzlichen Ursprungs, die nicht oder nur durch einfache Verfahren, wie Trocknen oder Zerkleinern, be- oder verarbeitet worden sind, ausgenommen verarbeitetes Holz;
 
-11. Pflanzenschutzgeräte: Geräte und Einrichtungen, die zur Anwendung von Pflanzenschutzmitteln bestimmt sind;
+5. Pflanzenarten:
 
-12. Kultursubstrate: Erden und andere Substrate in fester oder flüssiger Form, die Pflanzen als Wurzelraum dienen;
+Pflanzenarten und Pflanzensorten sowie deren Zusammenfassungen und Unterteilungen;
 
-13. Anwendungsgebiet: bestimmte Pflanzen, Pflanzenarten oder Pflanzenerzeugnisse, auch unter Berücksichtigung des jeweiligen Verwendungszweckes, zusammen mit denjenigen Schadorganismen, gegen die die Pflanzen und Pflanzenerzeugnisse geschützt werden sollen, oder der sonstige Zweck, zu dem das Pflanzenschutzmittel angewandt werden soll;
+6. Naturhaushalt:
 
-14. Mitgliedstaat: Mitgliedstaat der Europäischen Union;
+seine Bestandteile Boden, Wasser, Luft, Tier- und Pflanzenarten sowie das Wirkungsgefüge zwischen ihnen;
 
-15. Freilandflächen: die nicht durch Gebäude oder Überdachungen ständig abgedeckten Flächen, unabhängig von ihrer Beschaffenheit oder Nutzung; dazu gehören auch Verkehrsflächen jeglicher Art wie Gleisanlagen, Straßen-, Wege-, Hof- und Betriebsflächen sowie sonstige durch Tiefbaumaßnahmen veränderte Landflächen;
+7. Befallsgegenstände:
 
-16. beruflicher Anwender: jede Person, die im Zuge ihrer beruflichen Tätigkeit Pflanzenschutzmittel anwendet;
+Pflanzen, Pflanzenerzeugnisse oder sonstige Gegenstände, die Träger bestimmter Schadorganismen sind oder sein können;
 
-17. Reimport: in Deutschland zugelassenes Pflanzenschutzmittel in seiner für das Inverkehrbringen in Deutschland bestimmten Originalverpackung und Originaletikettierung, das aus einem anderen Staat wieder eingeführt oder innergemeinschaftlich verbracht wird;
+8. Einschleppung:
 
-18. Einfuhr: Verbringen von Nichtgemeinschaftswaren im Sinne des Artikels 4 Nummer 8 in Verbindung mit Nummer 7 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. L 302 vom 19.10.1992, S. 1), die zuletzt durch die Verordnung (EG) Nr. 1791/2006 (ABl. L 363 vom 20.12.2006, S. 1) geändert worden ist, in den Geltungsbereich dieses Gesetzes;
+Verbringen oder Eindringen eines Schadorganismus in ein Gebiet, in dem dieser noch nicht vorkommt oder aber vorkommt und noch nicht weit verbreitet ist und das zu seiner Ansiedlung in diesem Gebiet führt;
 
-19. innergemeinschaftliches Verbringen: Verbringen von Schadorganismen, Gegenständen oder Stoffen, die sich im zollrechtlich freien Verkehr befinden, von einem anderen Mitgliedstaat in das Inland.
+9. Verschleppung:
+
+Verbringen eines Schadorganismus innerhalb eines Gebietes einschließlich seiner Ausbreitung;
+
+10. Pflanzenstärkungsmittel:
+
+Stoffe und Gemische einschließlich Mikroorganismen, die
+
+a) ausschließlich dazu bestimmt sind, allgemein der Gesunderhaltung der Pflanzen zu dienen, soweit sie nicht Pflanzenschutzmittel nach Artikel 2 Absatz 1 der Verordnung (EG) Nr. 1107/2009, oder
+
+b) dazu bestimmt sind, Pflanzen vor nichtparasitären Beeinträchtigungen zu schützen;
+
+11. Pflanzenschutzgeräte:
+
+Geräte und Einrichtungen, die zur Anwendung von Pflanzenschutzmitteln bestimmt sind;
+
+12. Kultursubstrate:
+
+Erden und andere Substrate in fester oder flüssiger Form, die Pflanzen als Wurzelraum dienen;
+
+13. Anwendungsgebiet:
+
+bestimmte Pflanzen, Pflanzenarten oder Pflanzenerzeugnisse, auch unter Berücksichtigung des jeweiligen Verwendungszweckes, zusammen mit denjenigen Schadorganismen, gegen die die Pflanzen und Pflanzenerzeugnisse geschützt werden sollen, oder der sonstige Zweck, zu dem das Pflanzenschutzmittel angewandt werden soll;
+
+14. Mitgliedstaat:
+
+Mitgliedstaat der Europäischen Union;
+
+15. Freilandflächen:
+
+die nicht durch Gebäude oder Überdachungen ständig abgedeckten Flächen, unabhängig von ihrer Beschaffenheit oder Nutzung; dazu gehören auch Verkehrsflächen jeglicher Art wie Gleisanlagen, Straßen-, Wege-, Hof- und Betriebsflächen sowie sonstige durch Tiefbaumaßnahmen veränderte Landflächen;
+
+16. beruflicher Anwender:
+
+jede Person, die im Zuge ihrer beruflichen Tätigkeit Pflanzenschutzmittel anwendet;
+
+17. Reimport:
+
+in Deutschland zugelassenes Pflanzenschutzmittel in seiner für das Inverkehrbringen in Deutschland bestimmten Originalverpackung und Originaletikettierung, das aus einem anderen Staat wieder eingeführt oder innergemeinschaftlich verbracht wird;
+
+18. Einfuhr:
+
+Verbringen von Nichtgemeinschaftswaren im Sinne des Artikels 4 Nummer 8 in Verbindung mit Nummer 7 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. L 302 vom 19.10.1992, S. 1), die zuletzt durch die Verordnung (EG) Nr. 1791/2006 (ABl. L 363 vom 20.12.2006, S. 1) geändert worden ist, in den Geltungsbereich dieses Gesetzes;
+
+19. innergemeinschaftliches Verbringen:
+
+Verbringen von Schadorganismen, Gegenständen oder Stoffen, die sich im zollrechtlich freien Verkehr befinden, von einem anderen Mitgliedstaat in das Inland.
 
 ## Abschnitt 2: Durchführung von Pflanzenschutzmaßnahmen
 
@@ -72,9 +119,19 @@ Ergänzend zu den Begriffsbestimmungen der Artikel 2 und 3 der Verordnung (EG) N
 
 1. die Einhaltung der allgemeinen Grundsätze des integrierten Pflanzenschutzes des Anhangs III der Richtlinie 2009/128/EG des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden (ABl. L 309 vom 24.11.2009, S. 71) in der jeweils geltenden Fassung,
 
-2. die Gesunderhaltung und Qualitätssicherung von Pflanzen und Pflanzenerzeugnissen durcha)vorbeugende Maßnahmen,b)Verhütung der Einschleppung oder Verschleppung von Schadorganismen,c)Abwehr oder Bekämpfung von Schadorganismen,d)Förderung natürlicher Mechanismen zur Bekämpfung von Schadorganismen und vorbeugende Maßnahmen, Verhütung der Einschleppung oder Verschleppung von Schadorganismen, Abwehr oder Bekämpfung von Schadorganismen, Förderung natürlicher Mechanismen zur Bekämpfung von Schadorganismen und
+2. die Gesunderhaltung und Qualitätssicherung von Pflanzen und Pflanzenerzeugnissen durch
+
+a) vorbeugende Maßnahmen,
+
+b) Verhütung der Einschleppung oder Verschleppung von Schadorganismen,
+
+c) Abwehr oder Bekämpfung von Schadorganismen,
+
+d) Förderung natürlicher Mechanismen zur Bekämpfung von Schadorganismen und
 
 3. Maßnahmen zum Schutz vor sowie die Abwehr von Gefahren, die durch die Anwendung, das Lagern und den sonstigen Umgang mit Pflanzenschutzmitteln oder durch andere Maßnahmen des Pflanzenschutzes, insbesondere für die Gesundheit von Mensch und Tier und für den Naturhaushalt einschließlich des Grundwassers, entstehen können.
+
+Die zuständige Behörde kann die Maßnahmen anordnen, die zur Erfüllung der in Satz 1 in Verbindung mit Satz 2 genannten Anforderungen erforderlich sind.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft erstellt unter Beteiligung der Länder und unter Berücksichtigung des Anhangs III der Richtlinie 2009/128/EG, des Standes der wissenschaftlichen Erkenntnisse sowie unter Berücksichtigung der Erfahrungen der Pflanzenschutzdienste und des Personenkreises, der Pflanzenschutzmaßnahmen durchführt, sowie der in Absatz 1 Satz 2 Nummer 2 und 3 genannten Maßnahmen, Grundsätze für die Durchführung der guten fachlichen Praxis im Pflanzenschutz. Das Bundesministerium für Ernährung und Landwirtschaft gibt diese Grundsätze im Einvernehmen mit den Bundesministerien für Wirtschaft und Energie, für Arbeit und Soziales, für Gesundheit und für Umwelt, Naturschutz und nukleare Sicherheit im Bundesanzeiger oder elektronischen Bundesanzeiger bekannt.
 
@@ -118,7 +175,11 @@ An der Erarbeitung des Aktionsplans im Sinne des § 4 wirken das Bundesamt für 
 
 9. den Anbau bestimmter Pflanzenarten zu verbieten oder zu beschränken;
 
-10. das Inverkehrbringen bestimmter Pflanzen, die für die Erzeugung von Pflanzen oder sonst zum Anbau bestimmt sind (Anbaumaterial),a)bei Befall oder Verdacht des Befalls mit bestimmten Schadorganismen zu verbieten oder zu beschränken,b)von dem Ergebnis einer Untersuchung auf Befall mit bestimmten Schadorganismen oder auf Resistenz gegen bestimmte Schadorganismen oder von einer Genehmigung abhängig zu machen; bei Befall oder Verdacht des Befalls mit bestimmten Schadorganismen zu verbieten oder zu beschränken, von dem Ergebnis einer Untersuchung auf Befall mit bestimmten Schadorganismen oder auf Resistenz gegen bestimmte Schadorganismen oder von einer Genehmigung abhängig zu machen;
+10. das Inverkehrbringen bestimmter Pflanzen, die für die Erzeugung von Pflanzen oder sonst zum Anbau bestimmt sind (Anbaumaterial),
+
+a) bei Befall oder Verdacht des Befalls mit bestimmten Schadorganismen zu verbieten oder zu beschränken,
+
+b) von dem Ergebnis einer Untersuchung auf Befall mit bestimmten Schadorganismen oder auf Resistenz gegen bestimmte Schadorganismen oder von einer Genehmigung abhängig zu machen;
 
 11. anzuordnen, dass befallene, befallsverdächtige oder befallsgefährdete Grundstücke von bestimmten Pflanzen freizumachen oder freizuhalten sind;
 
@@ -128,7 +189,13 @@ An der Erarbeitung des Aktionsplans im Sinne des § 4 wirken das Bundesamt für 
 
 14. anzuordnen, dass Grundstücke, Gebäude, Räume oder Behältnisse, die dem Lagern von Pflanzen oder Pflanzenerzeugnissen dienen, zu entseuchen, zu entwesen oder zu reinigen sind, und bestimmte Mittel, Geräte oder Verfahren hierfür vorzuschreiben oder zu verbieten;
 
-15. Vorschriften zum Schutz von Tieren, Pflanzen oder Mikroorganismena)vor ihrer Gefährdung durch Pflanzenschutzmittel, Pflanzenschutzgeräte oder sonstige Geräte und Einrichtungen, die im Pflanzenschutz benutzt werden, oderb)im Hinblick auf ihren Nutzen für die Bekämpfung von Schadorganismenzu erlassen; vor ihrer Gefährdung durch Pflanzenschutzmittel, Pflanzenschutzgeräte oder sonstige Geräte und Einrichtungen, die im Pflanzenschutz benutzt werden, oder im Hinblick auf ihren Nutzen für die Bekämpfung von Schadorganismen
+15. Vorschriften zum Schutz von Tieren, Pflanzen oder Mikroorganismen
+
+a) vor ihrer Gefährdung durch Pflanzenschutzmittel, Pflanzenschutzgeräte oder sonstige Geräte und Einrichtungen, die im Pflanzenschutz benutzt werden, oder
+
+b) im Hinblick auf ihren Nutzen für die Bekämpfung von Schadorganismen
+
+zu erlassen;
 
 16. Vorschriften über die Einfuhr, das innergemeinschaftliche Verbringen sowie das Verbringen im Inland oder das Verbringen in einen anderen Mitgliedstaat, das Inverkehrbringen und die Verwendung von Tieren, Pflanzen oder Mikroorganismen zur Bekämpfung bestimmter Schadorganismen zu erlassen; dabei kann es die Einfuhr, das innergemeinschaftliche Verbringen sowie das Verbringen im Inland oder in einen anderen Mitgliedstaat, das Inverkehrbringen und die Verwendung von Tieren, Pflanzen oder Mikroorganismen von einer Genehmigung abhängig machen sowie die Voraussetzungen und das Verfahren hierfür regeln.
 
@@ -138,7 +205,13 @@ An der Erarbeitung des Aktionsplans im Sinne des § 4 wirken das Bundesamt für 
 
 1. Rechtsverordnungen nach Absatz 1 zu erlassen, soweit das Bundesministerium für Ernährung und Landwirtschaft von seiner Befugnis keinen Gebrauch macht,
 
-2. durch Rechtsverordnung, soweit es zur Erfüllung der in § 1 genannten Zwecke erforderlich ist,a)in Gebieten, die für den Anbau bestimmter Pflanzenarten besonders geeignet sind, den Anbau bestimmter Pflanzenarten zu verbieten oder die Verwendung bestimmten Saat- oder Pflanzguts sowie bestimmte Anbaumethoden vorzuschreiben,b)vorzuschreiben, dass Pflanzen oder Pflanzenerzeugnisse nur in bestimmter Art und Weise gelagert werden dürfen. in Gebieten, die für den Anbau bestimmter Pflanzenarten besonders geeignet sind, den Anbau bestimmter Pflanzenarten zu verbieten oder die Verwendung bestimmten Saat- oder Pflanzguts sowie bestimmte Anbaumethoden vorzuschreiben, vorzuschreiben, dass Pflanzen oder Pflanzenerzeugnisse nur in bestimmter Art und Weise gelagert werden dürfen.
+2. durch Rechtsverordnung, soweit es zur Erfüllung der in § 1 genannten Zwecke erforderlich ist,
+
+a) in Gebieten, die für den Anbau bestimmter Pflanzenarten besonders geeignet sind, den Anbau bestimmter Pflanzenarten zu verbieten oder die Verwendung bestimmten Saat- oder Pflanzguts sowie bestimmte Anbaumethoden vorzuschreiben,
+
+b) vorzuschreiben, dass Pflanzen oder Pflanzenerzeugnisse nur in bestimmter Art und Weise gelagert werden dürfen.
+
+Sie können durch Rechtsverordnung diese Befugnis auf oberste Landesbehörden übertragen und dabei bestimmen, dass diese ihre Befugnis durch Rechtsverordnung auf nachgeordnete oder ihrer Aufsicht unterstehende Behörden weiter übertragen können.
 
 (4) Über die Begriffsbestimmung des Artikels 3 Nummer 7 der Verordnung (EG) Nr. 1107/2009 hinaus sind Schadorganismen im Sinne des Absatzes 1 und der §§ 8, 57, 59, 60 und 62 Tiere, Pflanzen und Mikroorganismen in allen Entwicklungsstadien, die Schäden an Pflanzen und Pflanzenerzeugnisse verursachen können; Viren und ähnliche Krankheitserreger werden den Mikroorganismen, nicht durch Schadorganismen verursachte Krankheiten werden den Schadorganismen gleichgestellt.
 
@@ -149,6 +222,8 @@ An der Erarbeitung des Aktionsplans im Sinne des § 4 wirken das Bundesamt für 
 2. fremde Pflanzenbestände von bedeutendem Wert oder
 
 3. Pflanzenbestände von bedeutendem Wert für Naturhaushalt oder Landschaftsbild
+
+zu gefährden.
 
 ### § 7 — (weggefallen)
 
@@ -171,6 +246,8 @@ Die zuständige Behörde kann zur Bekämpfung von Schadorganismen oder zur Verh�
 4. Pflanzenschutzmittel gewerbsmäßig in Verkehr bringen oder
 
 5. Pflanzenschutzmittel über das Internet auch außerhalb gewerbsmäßiger Tätigkeiten in Verkehr bringen,
+
+wenn sie über einen von der zuständigen Behörde ausgestellten Sachkundenachweis verfügt.
 
 (2) Die zuständige Behörde stellt auf Antrag den Sachkundenachweis aus, wenn der Antragsteller die dafür erforderliche Zuverlässigkeit besitzt und nachweist, dass er über die erforderlichen fachlichen Kenntnisse und die für die jeweilige Tätigkeit erforderlichen praktischen Fertigkeiten verfügt, um Pflanzenschutzmittel bestimmungsgemäß und sachgerecht anzuwenden. Wer Pflanzenschutzmittel gewerbsmäßig oder im Internet auch außerhalb gewerblicher Tätigkeiten in Verkehr bringt, muss zusätzlich nachweisen, dass er über die erforderlichen fachlichen Kenntnisse verfügt, um sowohl berufliche als auch nichtberufliche Anwender von Pflanzenschutzmitteln über die bestimmungsgemäße und sachgerechte Anwendung von Pflanzenschutzmitteln, mit der Anwendung von Pflanzenschutzmitteln verbundene Risiken, mögliche Risikominderungsmaßnahmen sowie die sachgerechte Lagerung und Entsorgung von Pflanzenschutzmitteln und ihren Resten zu informieren. Der Sachkundenachweis ist der zuständigen Behörde auf Verlangen vorzulegen.
 
@@ -203,6 +280,8 @@ Die zuständige Behörde kann zur Bekämpfung von Schadorganismen oder zur Verh�
 6. die Anerkennungsvoraussetzungen für Fort- und Weiterbildungsmaßnahmen im Sinne des Absatzes 4 sowie
 
 7. über Art und Umfang der Ausübung einfacher Hilfstätigkeiten nach Absatz 5 Nummer 2
+
+zu erlassen.
 
 (7) Die Landesregierungen werden ermächtigt, Rechtsverordnungen nach Absatz 6 zu erlassen, soweit die Bundesregierung von ihrer Befugnis keinen Gebrauch macht. Die Landesregierungen können diese Befugnis durch Rechtsverordnung auf oberste Landesbehörden übertragen.
 
@@ -248,6 +327,8 @@ Wer Pflanzenschutzmittel für andere – außer gelegentlicher Nachbarschaftshil
 
 4. Pflanzenschutzmitteln, für die eine Genehmigung zu Versuchszwecken nach Artikel 54 der Verordnung (EG) Nr. 1107/2009 erteilt worden ist.
 
+Pflanzenschutzmittel, für die eine Genehmigung nach Artikel 53 oder Artikel 54 der Verordnung (EG) Nr. 1107/2009 erteilt worden ist, dürfen nur nach den in der Genehmigung festgesetzten Anwendungsbestimmungen und Anwendungsgebieten angewandt werden.
+
 (5) Abweichend von Absatz 1 Satz 1 darf ein Pflanzenschutzmittel, dessen Zulassung durch Zeitablauf oder durch Widerruf auf Antrag des Zulassungsinhabers beendet ist, noch innerhalb eines Zeitraums von 18 Monaten, gerechnet ab dem Tag des Endes der Zulassung, angewandt werden. Ein Pflanzenschutzmittel, das auf Grund einer Vertriebserweiterung nach § 30 in Verkehr gebracht worden ist, darf noch angewandt werden, soweit das entsprechende zugelassene Pflanzenschutzmittel noch nach Satz 1 oder 3 angewandt werden darf. Für ein Pflanzenschutzmittel, für das eine Verkehrsfähigkeitsbescheinigung oder eine Genehmigung nach Artikel 52 der Verordnung (EG) Nr. 1107/2009 erteilt worden ist, gilt Satz 1 entsprechend. Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit macht die Aufbrauchfrist für das Pflanzenschutzmittel im elektronischen Bundesanzeiger bekannt.
 
 (6) Abweichend von Absatz 1 Satz 1 Nummer 1 dürfen zugelassene Pflanzenschutzmittel auch in einem anderen als mit der Zulassung festgesetzten Anwendungsgebiet angewandt werden, wenn die zuständige Behörde eine Genehmigung nach § 22 Absatz 2 erteilt hat.
@@ -260,6 +341,8 @@ Wer Pflanzenschutzmittel für andere – außer gelegentlicher Nachbarschaftshil
 
 2. sonstige erhebliche schädliche Auswirkungen, insbesondere auf den Naturhaushalt,
 
+hat.
+
 (2) Bei der Anwendung von Pflanzenschutzmitteln ist es verboten,
 
 1. wild lebenden Tieren der besonders geschützten Arten nachzustellen, sie zu fangen, zu verletzen oder zu töten oder ihre Entwicklungsformen aus der Natur zu entnehmen, zu beschädigen oder zu zerstören,
@@ -269,6 +352,8 @@ Wer Pflanzenschutzmittel für andere – außer gelegentlicher Nachbarschaftshil
 3. Fortpflanzungs- oder Ruhestätten der wild lebenden Tiere der besonders geschützten Arten aus der Natur zu entnehmen, zu beschädigen oder zu zerstören,
 
 4. wild lebende Pflanzen der besonders geschützten Arten oder ihre Entwicklungsformen aus der Natur zu entnehmen, sie oder ihre Standorte zu beschädigen oder zu zerstören.
+
+Eine erhebliche Störung im Sinne des Satzes 1 Nummer 2 liegt vor, wenn sich durch die Störung der Erhaltungszustand der lokalen Population einer Art verschlechtert. Die nach den in § 3 bezeichneten Grundsätzen durchgeführten Pflanzenschutzmaßnahmen verstoßen nicht gegen die in Satz 1 genannten Verbote. Soweit in Anhang IV der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wild lebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7) in der jeweils geltenden Fassung aufgeführte Arten oder europäische Vogelarten der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wild lebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7) in der jeweils geltenden Fassung betroffen sind, gilt Satz 3 nur, soweit sich der Erhaltungszustand der lokalen Population einer Art in ihrem natürlichen Verbreitungsgebiet durch die Anwendung von Pflanzenschutzmitteln nicht verschlechtert.
 
 (3) Die zuständige Behörde kann die Maßnahmen anordnen, die zur Erfüllung der in Absatz 1 und Absatz 2 Satz 1 genannten Anforderungen erforderlich sind.
 
@@ -284,11 +369,19 @@ Wer Pflanzenschutzmittel für andere – außer gelegentlicher Nachbarschaftshil
 
 5. aus anderen zwingenden Gründen des überwiegenden öffentlichen Interesses einschließlich solcher sozialer oder wirtschaftlicher Art
 
+genehmigen. Eine Ausnahme nach Satz 1 darf nur genehmigt werden, soweit zumutbare andere Möglichkeiten nicht gegeben sind und sich der Erhaltungszustand der betroffenen Populationen der nach Absatz 2 Satz 1 geschützten Tier- und Pflanzenarten nicht verschlechtert, soweit nicht Artikel 16 Absatz 1 der Richtlinie 92/43/EWG strengere Anforderungen enthält.
+
 ### § 14 — Verbote
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zum Schutz der Gesundheit von Mensch und Tier oder zum Schutz vor Gefahren, insbesondere für den Naturhaushalt, erforderlich ist, im Einvernehmen mit den Bundesministerien für Wirtschaft und Energie und für Arbeit und Soziales sowie im Falle der Nummer 1 auch mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. die Einfuhr, das Inverkehrbringen, das innergemeinschaftliche Verbringen und die Anwendung bestimmter Pflanzenschutzmittel oder von Pflanzenschutzmitteln mit bestimmten Stoffen, a)zu verbieten,b)zu beschränken oder von einer Genehmigung abhängig zu machen,c)von einer Anzeige abhängig zu machen, zu verbieten, zu beschränken oder von einer Genehmigung abhängig zu machen, von einer Anzeige abhängig zu machen,
+1. die Einfuhr, das Inverkehrbringen, das innergemeinschaftliche Verbringen und die Anwendung bestimmter Pflanzenschutzmittel oder von Pflanzenschutzmitteln mit bestimmten Stoffen,
+
+a) zu verbieten,
+
+b) zu beschränken oder von einer Genehmigung abhängig zu machen,
+
+c) von einer Anzeige abhängig zu machen,
 
 2. die Anwendung von Pflanzenschutzmitteln unter Verwendung bestimmter Geräte oder Verfahren zu verbieten, zu beschränken oder von einer Genehmigung oder Anzeige abhängig zu machen,
 
@@ -297,6 +390,8 @@ Wer Pflanzenschutzmittel für andere – außer gelegentlicher Nachbarschaftshil
 4. die Verwendung von Pflanzen oder Pflanzenerzeugnissen, die auf mit bestimmten Pflanzenschutzmitteln behandelten Böden gewonnen worden sind, zu verbieten, zu beschränken oder von einer Genehmigung oder Anzeige abhängig zu machen sofern nicht bereits nach dem Lebensmittel- und Futtermittelgesetzbuch eine entsprechende Regelung getroffen wurde,
 
 5. das Abgeben von Pflanzenschutzmitteln, die unter eine Regelung nach Nummer 1 fallen, an den Anwender zu verbieten, zu beschränken oder von einer Genehmigung oder Anzeige abhängig zu machen;
+
+dabei kann vorgesehen werden, dass die Genehmigung von dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit zu erteilen oder die Anzeige ihm gegenüber zu erstatten ist.
 
 (2) Soweit durch Rechtsverordnung nach Absatz 1 Nummer 1 die Anwendung von Pflanzenschutzmitteln beschränkt wird, können insbesondere Zweck, Art, Zeit, Ort und Verfahren der Anwendung des Pflanzenschutzmittels vorgeschrieben oder verboten sowie die anzuwendende Menge und die nach der Anwendung einzuhaltende Wartezeit vorgeschrieben werden.
 
@@ -318,6 +413,8 @@ Pflanzenschutzmittel,
 
 2. die einen Wirkstoff enthalten, der auf Grund eines Rechtsaktes der Europäischen Gemeinschaft nicht in Anhang I der Richtlinie 91/414/EWG aufgenommen worden ist, dessen Genehmigung nicht nach Artikel 14 der Verordnung (EG) Nr. 1107/2009 erneuert worden ist oder dessen Genehmigung nach Artikel 21 Absatz 3 der Verordnung (EG) Nr. 1107/2009 aufgehoben worden ist und für die die Aufbrauchfrist nach § 12 Absatz 5 abgelaufen ist,
 
+sind nach den Bestimmungen des Kreislaufwirtschafts- und Abfallgesetzes und der auf Grund des Kreislaufwirtschafts- und Abfallgesetzes erlassenen Rechtsverordnungen unverzüglich zu beseitigen.
+
 ### § 16 — Gebrauch von Pflanzenschutzgeräten
 
 (1) Wird ein Pflanzenschutzmittel mit Hilfe eines Pflanzenschutzgerätes angewandt, darf dieses Gerät nur so beschaffen sein, dass bei seiner bestimmungsgemäßen und sachgerechten Verwendung die Anwendung des Pflanzenschutzmittels keine schädlichen Auswirkungen auf die Gesundheit von Mensch und Tier und auf das Grundwasser sowie keine sonstigen nicht vertretbaren Auswirkungen, insbesondere auf den Naturhaushalt, hat, die nach dem Stande der Technik vermeidbar sind.
@@ -334,6 +431,8 @@ Pflanzenschutzmittel,
 
 3. das Verfahren der Prüfung von im Gebrauch befindlichen Pflanzenschutzgeräten zu regeln.
 
+In einer Rechtsverordnung nach Satz 1 Nummer 3 kann auch bestimmt werden, dass Teile des zu prüfenden Pflanzenschutzgerätes, die dem Anwenderschutz oder der Verkehrssicherheit dienen, in die Prüfung einzubeziehen sind.
+
 (5) Die Landesregierungen werden ermächtigt, soweit es zur Erfüllung des in § 1 genannten Zweckes erforderlich ist, Rechtsverordnungen nach Absatz 4 Satz 1 Nummer 1 und 3, auch in Verbindung mit Satz 2 zu erlassen, soweit das Bundesministerium für Ernährung und Landwirtschaft von seiner Befugnis keinen Gebrauch macht. Dabei können sie auch bestimmen, dass die Prüfung durch eine amtlich anerkannte Kontrollwerkstatt oder sonstige Kontrollperson vorzunehmen ist sowie die Anforderung an die Anerkennung, den Verlust der Anerkennung und das Verfahren zur Anerkennung der Kontrollwerkstätten regeln. Die Landesregierungen können durch Rechtsverordnung diese Befugnis auf oberste Landesbehörden übertragen und dabei bestimmen, dass diese ihre Befugnis durch Rechtsverordnung auf nachgeordnete oder ihrer Aufsicht unterstehende Behörden weiter übertragen können.
 
 ### § 17 — Anwendung von Pflanzenschutzmitteln auf Flächen, die für die Allgemeinheit bestimmt sind
@@ -346,11 +445,25 @@ Pflanzenschutzmittel,
 
 3. das auf Grund seiner Eigenschaften vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit für die Anwendung auf Flächen, die für die Allgemeinheit bestimmt sind, nach dem Verfahren nach Absatz 2 genehmigt worden ist.
 
+Zu Flächen, die für die Allgemeinheit bestimmt sind, gehören insbesondere öffentliche Parks und Gärten, Grünanlagen in öffentlich zugänglichen Gebäuden, öffentlich zugängliche Sportplätze einschließlich Golfplätze, Schul- und Kindergartengelände, Spielplätze, Friedhöfe sowie Flächen in unmittelbarer Nähe von Einrichtungen des Gesundheitswesens.
+
 (2) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit genehmigt auf Antrag Pflanzenschutzmittel nach Absatz 1 Nummer 3 im Benehmen mit dem Bundesinstitut für Risikobewertung, dem Julius Kühn-Institut und dem Umweltbundesamt, wenn
 
 1. an der Anwendung ein öffentliches Interesse besteht und
 
 2. eine Prüfung ergibt, dass das Pflanzenschutzmittel auf Grund seiner chemischen Eigenschaften bei bestimmungsgemäßer und sachgerechter Anwendung keine schädlichen Auswirkungen auf die Allgemeinheit hat.
+
+Die Genehmigung können außer dem Zulassungsinhaber beantragen:
+
+1. derjenige, der Pflanzenschutzmittel zu gewerblichen Zwecken oder im Rahmen sonstiger wirtschaftlicher Unternehmungen anwendet,
+
+2. juristische Personen, deren Mitglieder Personen nach Nummer 1 sind,
+
+3. amtliche und wissenschaftliche Einrichtungen, die in den Bereichen Landwirtschaft, Gartenbau oder Forstwirtschaft tätig sind oder
+
+4. Eigentümer oder Besitzer von Flächen im Sinne des Absatzes 1.
+
+Ist der Antragsteller nicht der Zulassungsinhaber, ist vor der Entscheidung über die Genehmigung der Zulassungsinhaber zu hören.
 
 (3) Die Zulassung des Pflanzenschutzmittels oder die Genehmigung nach Absatz 2 kann für alle Flächen, die für die Allgemeinheit bestimmt sind, erteilt werden oder auch auf bestimmte Flächen beschränkt werden. Ist es zur Einhaltung der Anforderungen nach Satz 1 erforderlich, legt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit von der Zulassung des Pflanzenschutzmittels abweichende Anwendungsbestimmungen und Auflagen fest. Die Genehmigung ist zu widerrufen, wenn eine der Voraussetzungen für die Erteilung nachträglich entfallen ist.
 
@@ -370,6 +483,8 @@ Pflanzenschutzmittel,
 
 2. im Kronenbereich von Wäldern.
 
+Die zuständige Behörde verbindet die Genehmigung mit den Auflagen, die erforderlich sind, um eine bestimmungsgemäße und sachgerechte Anwendung einschließlich des Schutzes von Wohngebieten sicherzustellen. Die Genehmigung ist zu widerrufen, wenn eine der Voraussetzungen für die Erteilung nachträglich entfallen ist; im Übrigen bleiben die §§ 48 und 49 des Verwaltungsverfahrensgesetzes unberührt.
+
 (3) Zusätzlich zu den Vorschriften nach § 12 darf eine Genehmigung nach Absatz 2 nur für die Anwendung eines Pflanzenschutzmittels erteilt werden,
 
 1. das vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit im Rahmen eines Zulassungsverfahrens auch für die Anwendung mit Luftfahrzeugen zugelassen worden ist oder
@@ -386,13 +501,23 @@ Pflanzenschutzmittel,
 
 3. amtliche und wissenschaftliche Einrichtungen, die in den Bereichen Landwirtschaft, Gartenbau oder Forstwirtschaft tätig sind.
 
+Ist der Antragsteller nicht der Zulassungsinhaber des Pflanzenschutzmittels, ist vor der Entscheidung über die Genehmigung der Zulassungsinhaber zu hören.
+
 (6) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit veröffentlicht im Bundesanzeiger oder im elektronischen Bundesanzeiger eine Liste der Pflanzenschutzmittel, für die eine Genehmigung zur Anwendung mit Luftfahrzeugen erteilt worden ist.
 
 (7) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates im Einvernehmen mit den Bundesministerien für Wirtschaft und Energie, für Umwelt, Naturschutz und nukleare Sicherheit und für Arbeit und Soziales
 
-1. die Anforderungena)an Pflanzenschutzmittel zur Anwendung mit Luftfahrzeugen,b)an die Anwendung mit Luftfahrzeugen,c)an die zu verwendenden Geräte sowie an Pflanzenschutzmittel zur Anwendung mit Luftfahrzeugen, an die Anwendung mit Luftfahrzeugen, an die zu verwendenden Geräte sowie
+1. die Anforderungen
+
+a) an Pflanzenschutzmittel zur Anwendung mit Luftfahrzeugen,
+
+b) an die Anwendung mit Luftfahrzeugen,
+
+c) an die zu verwendenden Geräte sowie
 
 2. die näheren Einzelheiten zu Voraussetzungen, Inhalt und Verfahren einer Genehmigung nach den Absätzen 2 oder 4
+
+zu regeln.
 
 (8) Die zuständigen Behörden unterrichten das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit
 
@@ -407,6 +532,14 @@ Pflanzenschutzmittel,
 1. es zum Zeitpunkt der Ausbringung oder Verwendung nach § 32 auch in Verbindung mit einer Verordnung nach § 32 Absatz 4 rechtmäßig in Verkehr gebracht werden darf oder
 
 2. es mit einem Pflanzenschutzmittel behandelt worden ist oder ihm ein Pflanzenschutzmittel anhaftet, das noch nach § 12 Absatz 5 angewendet werden darf.
+
+Die Ausbringung oder Verwendung darf nicht erfolgen, wenn der Ausbringer oder Verwender damit rechnen muss, dass die Ausbringung oder Verwendung im Einzelfall
+
+1. schädliche Auswirkungen auf die Gesundheit von Mensch und Tier oder auf das Grundwasser oder
+
+2. sonstige nicht vertretbare Auswirkungen, insbesondere auf den Naturhaushalt,
+
+hat.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zum Schutz der Gesundheit von Mensch und Tier oder zum Schutz vor erheblichen Gefahren insbesondere für den Naturhaushalt erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Vorschriften über die Verwendung oder Ausbringung von Saatgut, Pflanzgut oder Kultursubstrat, das mit einem Pflanzenschutzmittel behandelt wurde oder dem ein Pflanzenschutzmittel anhaftet, zu erlassen.
 
@@ -426,6 +559,8 @@ Pflanzenschutzmittel,
 
 2. die näheren Anforderungen an die Anwendung zu Versuchszwecken
 
+zu regeln.
+
 ### § 21 — Erhebung von Daten über die Anwendung von Pflanzenschutzmitteln
 
 (1) Das Julius Kühn-Institut ist zuständig für die Erhebung von Daten in nicht personenbezogener Form über die Anwendung von Pflanzenschutzmitteln und erstellt Statistiken zur Erfüllung der Anforderungen des Artikel 4 Absatz 1 und 5 Buchstabe b in Verbindung mit Artikel 5 Absatz 1 Buchstabe e und Absatz 2 und mit dem Anhang Buchstabe e der Verordnung (EU) 2022/2379. Die zuständigen Behörden der Länder wirken bei den Erhebungen mit. Die nach Satz 1 erhobenen Daten dürfen nur zur Erfüllung der Verpflichtungen aus Artikel 4 Absatz 1 und 5 Buchstabe b in Verbindung mit Artikel 5 Absatz 1 Buchstabe e und Absatz 2 und mit dem Anhang Buchstabe e der Verordnung (EU) 2022/2379 sowie zur Überprüfung der Maßnahmen nach dem Aktionsplan im Sinne des § 4 verwendet werden. § 63 ist nicht anzuwenden.
@@ -438,15 +573,41 @@ Pflanzenschutzmittel,
 
 (1) Befugnisse der Länder,
 
-1. Vorschriften zu erlassen, übera)die Anwendung von Pflanzenschutzmitteln in Schutzgebieten nach wasserrechtlichen oder naturschutzrechtlichen Bestimmungen, insbesondere unter Berücksichtigung der Zielsetzung von Artikel 12 Buchstabe b der Richtlinie 2009/128/EG,b)Einzelheiten der Anwendung von Pflanzenschutzmitteln an oberirdischen Gewässern oder Küstengewässern oder die Anwendung von Pflanzenschutzmitteln in Schutzgebieten nach wasserrechtlichen oder naturschutzrechtlichen Bestimmungen, insbesondere unter Berücksichtigung der Zielsetzung von Artikel 12 Buchstabe b der Richtlinie 2009/128/EG, Einzelheiten der Anwendung von Pflanzenschutzmitteln an oberirdischen Gewässern oder Küstengewässern oder
+1. Vorschriften zu erlassen, über
 
-2. Vorschriften zu erlassen, uma)die Anwendung von Pflanzenschutzmitteln unter Verwendung bestimmter Geräte oder Verfahren oderb)den Anbau bestimmter Pflanzenarten auf Grundstücken, deren Böden mit bestimmten Pflanzenschutzmitteln behandelt worden sind, sowie die Verwendung bestimmter dort gewonnener Pflanzen oder Pflanzenerzeugnissezu verbieten, zu beschränken oder von einer Genehmigung oder Anzeige abhängig zu machen, die Anwendung von Pflanzenschutzmitteln unter Verwendung bestimmter Geräte oder Verfahren oder den Anbau bestimmter Pflanzenarten auf Grundstücken, deren Böden mit bestimmten Pflanzenschutzmitteln behandelt worden sind, sowie die Verwendung bestimmter dort gewonnener Pflanzen oder Pflanzenerzeugnisse
+a) die Anwendung von Pflanzenschutzmitteln in Schutzgebieten nach wasserrechtlichen oder naturschutzrechtlichen Bestimmungen, insbesondere unter Berücksichtigung der Zielsetzung von Artikel 12 Buchstabe b der Richtlinie 2009/128/EG,
+
+b) Einzelheiten der Anwendung von Pflanzenschutzmitteln an oberirdischen Gewässern oder Küstengewässern oder
+
+2. Vorschriften zu erlassen, um
+
+a) die Anwendung von Pflanzenschutzmitteln unter Verwendung bestimmter Geräte oder Verfahren oder
+
+b) den Anbau bestimmter Pflanzenarten auf Grundstücken, deren Böden mit bestimmten Pflanzenschutzmitteln behandelt worden sind, sowie die Verwendung bestimmter dort gewonnener Pflanzen oder Pflanzenerzeugnisse
+
+zu verbieten, zu beschränken oder von einer Genehmigung oder Anzeige abhängig zu machen,
+
+bleiben unberührt.
 
 (2) Die zuständige Behörde kann nach Maßgabe des Artikels 51 Absatz 1 und 2 der Verordnung (EG) Nr. 1107/2009 auf Antrag im Einzelfall die Anwendung eines zugelassenen Pflanzenschutzmittels in einem anderen als den mit der Zulassung festgesetzten Anwendungsgebieten genehmigen, wenn
 
-1. die Anwendung vorgesehen ista)an Pflanzen, die nur in geringfügigem Umfang angebaut werden, oderb)gegen Schadorganismen, die nur in bestimmten Gebieten erhebliche Schäden verursachen,und an Pflanzen, die nur in geringfügigem Umfang angebaut werden, oder gegen Schadorganismen, die nur in bestimmten Gebieten erhebliche Schäden verursachen,
+1. die Anwendung vorgesehen ist
+
+a) an Pflanzen, die nur in geringfügigem Umfang angebaut werden, oder
+
+b) gegen Schadorganismen, die nur in bestimmten Gebieten erhebliche Schäden verursachen,
+
+und
 
 2. die vorgesehene Anwendung derjenigen in einem mit der Zulassung festgesetzten Anwendungsgebiet entspricht.
+
+Die Genehmigung können außer dem Zulassungsinhaber beantragen:
+
+1. derjenige, der Pflanzenschutzmittel zu gewerblichen Zwecken oder im Rahmen sonstiger wirtschaftlicher Unternehmungen in einem Betrieb der Landwirtschaft, des Gartenbaus oder der Forstwirtschaft anwendet,
+
+2. juristische Personen, deren Mitglieder Personen nach Nummer 1 sind.
+
+Eine Genehmigung darf nicht für die Behandlung von Saatgut erteilt werden, es sei denn, das behandelte Saatgut soll ausschließlich im eigenen Betrieb verwendet werden.
 
 (3) Eine Genehmigung nach Absatz 2 zum Zwecke der Anwendung des Pflanzenschutzmittels an Pflanzen und Pflanzenerzeugnissen, aus denen Lebensmittel gewonnen werden können, darf nur erteilt werden, wenn
 
@@ -461,6 +622,8 @@ Pflanzenschutzmittel,
 1. den erforderlichen Auflagen zum Schutz der Gesundheit von Mensch und Tier und zum Schutz vor sonstigen schädlichen Auswirkungen, insbesondere auf den Naturhaushalt, sowie
 
 2. dem Vorbehalt des Widerrufes
+
+zu verbinden. Die Genehmigung ist zu befristen. Dabei darf die Frist die Dauer der Zulassung des Pflanzenschutzmittels nicht überschreiten. Die Genehmigung ruht, wenn das Ruhen der Zulassung des Pflanzenschutzmittels angeordnet worden ist.
 
 (6) Die zuständigen Behörden unterrichten das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit zum Ende eines jeden Vierteljahres über die erteilten Genehmigungen und deren Anzahl und Inhalt durch Einstellen der Information in eine vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit für diesen Zweck zur Verfügung gestellte Datenbank. In entsprechender Weise unterrichten die zuständigen Behörden über die Rücknahme oder den Widerruf erteilter Genehmigungen. Die zuständigen Behörden unterrichten das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit unverzüglich über Anhaltspunkte auf Gefahren für die Gesundheit von Mensch und Tier sowie für den Naturhaushalt.
 
@@ -492,7 +655,17 @@ Pflanzenschutzmittel,
 
 1. auf den Behältnissen und abgabefertigen Packungen in deutlich sichtbarer, leicht lesbarer Schrift unverwischbar die Bezeichnung des Pflanzenschutzmittels, die Wirkstoffe nach Art und Menge und das Verfallsdatum bei Pflanzenschutzmitteln mit längstens zweijähriger Haltbarkeit angegeben sind und
 
-2. den Behältnissen und abgabefertigen Packungen eine Gebrauchsanleitung mit Angaben beigefügt ist übera)die bestimmungsgemäße und sachgerechte Anwendung,b)mögliche schädliche Auswirkungen auf die Gesundheit von Mensch und Tier sowie auf den Naturhaushalt,c)Vorsichtsmaßnahmen sowie Sofortmaßnahmen bei Unfällen,d)die sachgerechte Entsorgung oder Neutralisierung. die bestimmungsgemäße und sachgerechte Anwendung, mögliche schädliche Auswirkungen auf die Gesundheit von Mensch und Tier sowie auf den Naturhaushalt, Vorsichtsmaßnahmen sowie Sofortmaßnahmen bei Unfällen, die sachgerechte Entsorgung oder Neutralisierung.
+2. den Behältnissen und abgabefertigen Packungen eine Gebrauchsanleitung mit Angaben beigefügt ist über
+
+a) die bestimmungsgemäße und sachgerechte Anwendung,
+
+b) mögliche schädliche Auswirkungen auf die Gesundheit von Mensch und Tier sowie auf den Naturhaushalt,
+
+c) Vorsichtsmaßnahmen sowie Sofortmaßnahmen bei Unfällen,
+
+d) die sachgerechte Entsorgung oder Neutralisierung.
+
+Im Übrigen sind bei der Ausfuhr internationale Vereinbarungen, insbesondere der Verhaltenskodex für das Inverkehrbringen und die Anwendung von Pflanzenschutz- und Schädlingsbekämpfungsmitteln der Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen, zu berücksichtigen.
 
 (2) Verfügungsberechtigte und Besitzer von für die Ausfuhr bestimmten Pflanzenschutzmitteln, die
 
@@ -500,11 +673,15 @@ Pflanzenschutzmittel,
 
 2. nicht nach § 31 Absatz 2 gekennzeichnet sind,
 
+sind verpflichtet, diese von den für die Anwendung innerhalb des Geltungsbereiches dieses Gesetzes bestimmten Pflanzenschutzmitteln getrennt zu halten und entsprechend kenntlich zu machen. Satz 1 Nummer 2 gilt entsprechend für Kultursubstrate, für die die Kennzeichnung in einer Rechtsverordnung nach § 31 Absatz 6 Nummer 5 vorgeschrieben worden ist.
+
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit dies
 
 1. zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union oder
 
 2. zur Abwehr erheblicher, auf andere Weise nicht zu behebender Gefahren für die Gesundheit von Mensch oder Tier oder sonstiger Gefahren, insbesondere für den Naturhaushalt,
+
+erforderlich ist, im Einvernehmen mit den Bundesministerien für Wirtschaft und Energie, für Arbeit und Soziales, für Umwelt, Naturschutz und nukleare Sicherheit und für wirtschaftliche Zusammenarbeit und Entwicklung durch Rechtsverordnung mit Zustimmung des Bundesrates die Ausfuhr bestimmter Pflanzenschutzmittel oder von Pflanzenschutzmitteln mit bestimmten Stoffen in Staaten außerhalb der Europäischen Union zu verbieten oder zu beschränken oder von einer Genehmigung oder Anzeige abhängig zu machen.
 
 ### § 26 — Getrennte Lagerung
 
@@ -519,6 +696,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 2. den Einführer oder dessen Vertreter oder
 
 3. an einen von Personen nach den Nummern 1 oder 2 beauftragten Dritten
+
+zulässig. Die Rückgabe gilt nicht als Inverkehrbringen.
 
 (2) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit soll die Rückgabe eines Pflanzenschutzmittels anordnen, wenn es die Zulassung zurückgenommen, widerrufen oder nach Ablauf der Zulassung festgestellt hat, dass die Voraussetzungen für eine Rücknahme oder einen Widerruf vorgelegen hätten. Der Zulassungsinhaber, der Einführer und dessen Vertreter sind im Falle des Satzes 1 zur unverzüglichen Annahme zurückgegebener Pflanzenschutzmittel verpflichtet.
 
@@ -556,6 +735,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 
 2. zur Anwendung an Befallsgegenständen, die für die Ausfuhr bestimmt sind, sofern für diese im Bestimmungsland abweichende Anforderungen gelten oder die Pflanzenschutzmittel im Bestimmungsland für diese Anwendung zugelassen sind,
 
+für eine bestimmte Menge und für einen bestimmten Zeitraum, der im Falle der Nummer 1 einen Zeitraum von 120 Tage nicht überschreiten darf. Dabei hat es die Anwendungsgebiete sowie die zum Schutz der Gesundheit von Mensch und Tier und die zum Schutz vor sonstigen schädlichen Auswirkungen, insbesondere auf den Naturhaushalt, erforderlichen Anwendungsbestimmungen, einschließlich solcher über die zur Anwendung berechtigten Personen, festzusetzen und die erforderlichen Auflagen zu erteilen. Die Genehmigung kann mit dem Vorbehalt des Widerrufes verbunden werden. Sie kann erneut erteilt werden. Im Falle des Satzes 1 Nummer 1 kann für ein zugelassenes Pflanzenschutzmittel eine Genehmigung auch für ein nicht mit der Zulassung festgesetztes Anwendungsgebiet erteilt werden.
+
 (2) Die Landesregierungen können durch Rechtsverordnung ergänzende Regelungen für die Anwendung eines Pflanzenschutzmittels, für das eine Genehmigung nach Absatz 1 Satz 1 Nummer 1 erteilt worden ist, erlassen, um eine bestimmungsgemäße und sachgerechte Anwendung sicherzustellen. Die Landesregierungen können diese Befugnis durch Rechtsverordnung auf oberste Landesbehörden übertragen.
 
 (3) Im Falle des Absatzes 1 Satz 1 Nummer 2 wird die Genehmigung im Benehmen mit dem Bundesinstitut für Risikobewertung, dem Julius Kühn-Institut und dem Umweltbundesamt erteilt.
@@ -578,6 +759,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 
 2. auf das Inverkehrbringen oder innergemeinschaftliche Verbringen von Pflanzenschutzmitteln auch durch Vertriebsunternehmer
 
+entsprechend anzuwenden.
+
 (2) Pflanzenschutzmittel dürfen nur in den Verkehr gebracht oder innergemeinschaftlich verbracht werden, wenn zusätzlich zu der Kennzeichnung nach den §§ 13 und 14 des Chemikaliengesetzes auf den Behältnissen und abgabefertigen Packungen in deutscher Sprache und in deutlich sichtbarer, leicht lesbarer Schrift unverwischbar die nach Anhang I der Verordnung (EU) Nr. 547/2011 der Kommission vom 8. Juni 2011 zur Durchführung der Verordnung (EG) Nr. 1107/2009 des Europäischen Parlaments und des Rates hinsichtlich der Kennzeichnungsanforderungen für Pflanzenschutzmittel (ABl. L 155 vom 11.6.2011, S. 176) geforderten Angaben angebracht sind. Dabei sind die in Anhang I Nummer 1 Buchstabe h, i, l, m und u der Verordnung (EU) Nr. 547/2011 vorgeschriebenen Angaben unter der Überschrift „Von der Zulassungsbehörde festgesetzte Anwendungsgebiete und -bestimmungen“ deutlich getrennt von den übrigen Angaben und Aufschriften aufzunehmen.
 
 (3) Die Absätze 1 und 2 gelten nicht hinsichtlich der Einfuhr oder des innergemeinschaftlichen Verbringens eines Pflanzenschutzmittels durch den Hersteller oder Vertriebsunternehmer.
@@ -589,6 +772,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 1. hinsichtlich ihrer Identität oder Herkunft falsch gekennzeichnet sind oder
 
 2. in anderer Weise mit irreführender Bezeichnung, Angabe oder Aufmachung versehen sind.
+
+Eine Irreführung liegt insbesondere dann vor, wenn fälschlich der Eindruck erweckt wird, dass es sich um ein zugelassenes Pflanzenschutzmittel oder um ein Pflanzenschutzmittel, für das eine Genehmigung zum Parallelhandel erteilt worden ist, handelt.
 
 (6) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit den Bundesministerien für Arbeit und Soziales und für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zur Erfüllung der in § 1 genannten Zwecke erforderlich ist,
 
@@ -622,6 +807,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 
 3. von einer Kennzeichnung, insbesondere von Angaben zu dem anhaftenden oder enthaltenen Pflanzenschutzmittel, dem Wirkstoff und der Aufwandmenge abhängig zu machen und dabei die Art und Weise der Kennzeichnung zu regeln,
 
+sofern die Europäische Kommission nicht zuvor nach Artikel 49 Absatz 2 der Verordnung (EG) Nr. 1107/2009 eine Regelung getroffen hat.
+
 ### § 33 — Zuständigkeit für die Zulassung von Pflanzenschutzmitteln
 
 (1) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit ist zuständig für
@@ -643,6 +830,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 8. die Zulassung eines Pflanzenschutzmittels, das einen gentechnisch veränderten Organismus enthält, nach Artikel 48 der Verordnung (EG) Nr. 1107/2009 und
 
 9. die Erweiterung einer Zulassung eines Pflanzenschutzmittels nach Artikel 51 der Verordnung (EG) Nr. 1107/2009.
+
+Gibt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit einem Antrag nach Artikel 51 der Verordnung (EG) Nr. 1107/2009 statt, wird die Zulassung des betroffenen Pflanzenschutzmittels erweitert.
 
 (2) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit ist zuständig für die Zusammenarbeit mit den für die Zulassung zuständigen Behörden anderer Mitgliedstaaten sowie für die Übermittlung von Informationen an diese, soweit eine entsprechende Informationspflicht in der Verordnung (EG) Nr. 1107/2009 vorgesehen ist, die Beteiligung an Prüfungen von Zulassungsanträgen durch andere Mitgliedstaaten sowie die Abgabe von Stellungnahmen nach den Artikeln 35 und 36 der Verordnung (EG) Nr. 1107/2009.
 
@@ -672,13 +861,21 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 
 3. im Einvernehmen mit dem Umweltbundesamt hinsichtlich der Vermeidung von Schäden durch Belastung des Naturhaushaltes sowie durch Abfälle des Pflanzenschutzmittels.
 
+Ist nach den Vorschriften der Verordnung (EG) Nr. 1107/2009 ein Zulassungsbericht zu erstellen, erstellt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit den Zulassungsbericht auf der Grundlage der Bewertungsberichte des Bundesinstitutes für Risikobewertung, des Julius Kühn-Institutes und des Umweltbundesamtes.
+
 (2) Ist Deutschland in den Fällen des § 33 Absatz 1 Nummer 1, 2, 4, 7 und 8 sowie im Falle des § 33 Absatz 1 Nummer 6, sofern es sich um eine Ergänzung der bestehenden Zulassung handelt, nicht prüfender Mitgliedstaat und erhält die Möglichkeit zur Stellungnahme durch den prüfenden Mitgliedstaat, gibt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit dem Bundesinstitut für Risikobewertung, dem Julius Kühn-Institut und dem Umweltbundesamt im Rahmen ihrer Zuständigkeit nach Absatz 1 die Möglichkeit zur Stellungnahme und erstellt auf deren Grundlage eine Stellungnahme zu dem Entwurf des Zulassungsberichtes des prüfenden Mitgliedstaates.
 
 (3) Im Falle des § 33 Absatz 1 Nummer 9 fordert das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit folgende Bewertungen an:
 
 1. eine Bewertung des Julius Kühn-Institutes hinsichtlich des geringfügigen Umfanges und öffentlichen Interesses,
 
-2. eine Bewertung des Bundesinstitutes für Risikobewertung hinsichtlich der Gesundheit von Anwendern, Arbeitnehmern und anwesenden Personen, soweit durch das beantragte Anwendungsgebiet erforderlich und hinsichtlich der Rückstandhöchstgehalte, wenn diesea)nach der Verordnung (EG) Nr. 396/2005 oderb)nach der Rückstandshöchstmengenverordnung vom 1. September 1994 (BGBl. I S. 2229) in der jeweils geltenden Fassungangehoben werden müssen. Bei der Absenkung eines Rückstandhöchstgehaltes kann eine Stellungnahme des Bundesinstitutes für Risikobewertung eingeholt werden. nach der Verordnung (EG) Nr. 396/2005 oder nach der Rückstandshöchstmengenverordnung vom 1. September 1994 (BGBl. I S. 2229) in der jeweils geltenden Fassung
+2. eine Bewertung des Bundesinstitutes für Risikobewertung hinsichtlich der Gesundheit von Anwendern, Arbeitnehmern und anwesenden Personen, soweit durch das beantragte Anwendungsgebiet erforderlich und hinsichtlich der Rückstandhöchstgehalte, wenn diese
+
+a) nach der Verordnung (EG) Nr. 396/2005 oder
+
+b) nach der Rückstandshöchstmengenverordnung vom 1. September 1994 (BGBl. I S. 2229) in der jeweils geltenden Fassung
+
+angehoben werden müssen. Bei der Absenkung eines Rückstandhöchstgehaltes kann eine Stellungnahme des Bundesinstitutes für Risikobewertung eingeholt werden.
 
 (4) Im Falle des § 33 Absatz 3 Nummer 1 entscheidet das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit auf der Grundlage der Bewertungsberichte des Bundesinstitutes für Risikobewertung, des Julius Kühn-Institutes und des Umweltbundesamtes. Im Falle des § 33 Absatz 3 Nummer 3 kann das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit im Rahmen des Bewertungsberichtes nach § 33 Absatz 1 eine Stellungnahme des Bundesinstitutes für Risikobewertung, des Julius Kühn-Institutes und des Umweltbundesamtes einholen.
 
@@ -700,6 +897,16 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 
 3. spezifische Risikominderungsmaßnahmen in bestimmten Gebieten
 
+festlegen. In der Zulassung kann das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit außerdem
+
+1. die Art der Verpackung,
+
+2. die Eignung des Pflanzenschutzmittels für nichtberufliche Anwender unter Berücksichtigung insbesondere der Eigenschaften der Wirkstoffe, der Dosierfähigkeit, der Anwendungsform und der Verpackungsgröße oder
+
+3. die Eignung des Pflanzenschutzmittels zur Anwendung auf Flächen im Sinne des § 12 Absatz 3 Satz 2 Nummer 2 und § 17 Absatz 1
+
+festlegen.
+
 (2) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann auf Antrag festlegen, dass ein für berufliche Anwender zugelassenes Pflanzenschutzmittel auf Grund seiner Eigenschaften auch im Haus- und Kleingartenbereich angewendet werden darf, soweit sich das für berufliche Anwender zugelassene Pflanzenschutzmittel nur durch Packungsgröße oder Darreichungsform von einem für nichtberufliche Anwender zugelassenen Pflanzenschutzmittel unterscheidet.
 
 (3) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit verbindet die Zulassung mit den Nebenbestimmungen, insbesondere Auflagen, die
@@ -707,6 +914,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 1. für die bestimmungsgemäße und sachgerechte Anwendung sowie
 
 2. zum Schutz der Gesundheit von Mensch und Tier und zum Schutz vor sonstigen erheblichen schädlichen Auswirkungen, insbesondere für den Naturhaushalt,
+
+erforderlich sind, soweit Regelungen nach Absatz 1 nicht getroffen werden. Ferner verbindet das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit die Zulassung mit dem Vorbehalt der nachträglichen Aufnahme, Änderung oder Ergänzung von Anwendungsbestimmungen oder Auflagen. Unbeschadet des § 31 hat der Zulassungsinhaber die nachträgliche Aufnahme, Änderung oder Ergänzungen von Anwendungsbestimmungen oder Auflagen sowie sonstige Änderungen in der Gebrauchsanleitung unverzüglich in geeigneter Weise bekannt zu machen. Geeignet ist auch eine Veröffentlichung auf einer Internetseite des Zulassungsinhabers.
 
 (4) Rechtsbehelfe gegen die Anordnung von Anwendungsbestimmungen oder Auflagen haben keine aufschiebende Wirkung.
 
@@ -717,6 +926,8 @@ Verfügungsberechtigte und Besitzer von Lebensmitteln, Futtermitteln, Saatgut, P
 1. ein bestimmtes Gebiet dieses Landes und
 
 2. bestimmte Pflanzenschutzmittel
+
+von den mit der jeweiligen Zulassung festgesetzten Auflagen und Anwendungsbestimmungen abweichende Anforderungen hinsichtlich der Anwendung festzulegen, wenn durch geeignete Risikominderungsmaßnahmen und Überwachungsmaßnahmen sichergestellt wird, dass bei bestimmungsgemäßer und sachgerechter Anwendung des jeweiligen Pflanzenschutzmittels keine schädlichen Auswirkungen auf die Gesundheit von Mensch und Tier und auf das Grundwasser und keine sonstigen nicht vertretbaren Auswirkungen, insbesondere auf den Naturhaushalt, entstehen. Die zuständigen Behörden unterrichten das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit einmal jährlich über die in dem abgegrenzten Gebiet getroffenen Überwachungsmaßnahmen.
 
 (7) Das Bundesministerium für Ernährung und Landwirtschaft kann die Ermächtigung nach Absatz 6 Satz 1 im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit übertragen. Rechtsverordnungen des Bundesamtes für Verbraucherschutz und Lebensmittelsicherheit
 
@@ -758,6 +969,8 @@ Ist über einen Antrag auf erneute Zulassung nach Artikel 43 der Verordnung (EG)
 
 2. unter den Voraussetzungen des Artikels 44 Absatz 3 Buchstabe b der Verordnung (EG) Nr. 1107/2009
 
+erwirkt hat. Im Übrigen bleibt § 48 des Verwaltungsverfahrensgesetzes unberührt.
+
 (4) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann, auch in den Fällen der Absätze 2 und 3, an Stelle der Rücknahme oder des Widerrufes bis zur Beseitigung der Rücknahme- oder Widerrufsgründe das Ruhen der Zulassung für einen bestimmten Zeitraum anordnen.
 
 (5) In den Fällen des Absatzes 1 Nummer 1 und des Absatzes 2 Nummer 1 gilt § 49 Absatz 6 des Verwaltungsverfahrensgesetzes entsprechend.
@@ -773,6 +986,8 @@ Ist über einen Antrag auf erneute Zulassung nach Artikel 43 der Verordnung (EG)
 3. das Verfahren der Genehmigung von Zusatzstoffen und der Anmeldung von Pflanzenstärkungsmitteln sowie,
 
 4. soweit es zur Erfüllung der in § 1 genannten Zwecke erforderlich ist, die Voraussetzungen und das Verfahren der Anerkennung von Einrichtungen, die die Wirksamkeit von Pflanzenschutzmitteln zur Erstellung der Angaben und Unterlagen für die Zulassung von Pflanzenschutzmitteln untersuchen,
+
+zu regeln.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Erfüllung der in § 1 genannten Zwecke erforderlich ist, im Einvernehmen mit dem Bundesministerium der Finanzen durch Rechtsverordnung ohne Zustimmung des Bundesrates vorzuschreiben, dass Pflanzenschutzmittel aus anderen Staaten nur über bestimmte Zollstellen in Verkehr gebracht oder ausgeführt werden dürfen.
 
@@ -792,6 +1007,8 @@ Ist über einen Antrag auf erneute Zulassung nach Artikel 43 der Verordnung (EG)
 
 5. die Bewertung der Äquivalenz nach Artikel 38 der Verordnung (EG) Nr. 1107/2009 sowie die Mitwirkung an dem betreffenden Verfahren,
 
+soweit die Bundesrepublik Deutschland als Mitgliedstaat zur Mitwirkung an den unionsrechtlichen Verfahren berufen ist.
+
 (2) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit ist ferner zuständig für die Zusammenarbeit mit den für die Wirkstoffprüfung zuständigen Behörden anderer Mitgliedstaaten, der Europäischen Kommission und der Europäischen Behörde für Lebensmittelsicherheit sowie für die Übermittlung von Informationen, Kommentierungen und die Übermittlung der Bewertungsberichte an diese, soweit eine entsprechende Mitwirkungspflicht oder Mitwirkungsmöglichkeit in der Verordnung (EG) Nr. 1107/2009 vorgesehen ist. Sofern für die Bundesrepublik Deutschland ein Antrag auf Genehmigung eines Grundstoffes nach Artikel 23 Absatz 3 der Verordnung (EG) Nr. 1107/2009 gestellt werden soll, ist hierfür das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit unter vorheriger Beteiligung des Bundesinstitutes für Risikobewertung, des Julius Kühn-Institutes und des Umweltbundesamtes zuständig.
 
 (3) Ist die Bundesrepublik Deutschland bei einem in Absatz 1 Nummer 1, 2 oder 4 bezeichneten Verfahren berichterstattender Mitgliedstaat, erstellt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit den nationalen Bewertungsbericht auf der Grundlage der Bewertungen
@@ -801,6 +1018,8 @@ Ist über einen Antrag auf erneute Zulassung nach Artikel 43 der Verordnung (EG)
 2. des Julius Kühn-Institutes im Hinblick auf die Wirksamkeit sowie nicht zu vertretender Auswirkungen auf Pflanzen, Pflanzenerzeugnisse und die Honigbiene und
 
 3. des Umweltbundesamtes im Hinblick auf die Vermeidung von Schäden durch die Belastung des Naturhaushalts sowie durch Abfälle.
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann für die Abgabe der Bewertungen oder Stellungnahmen eine Frist setzen, wenn dies erforderlich ist, um eine durch die Verordnung (EG) Nr. 1107/2009, durch die Europäische Kommission oder die Europäische Behörde für Lebensmittelsicherheit vorgegebene Frist einzuhalten.
 
 (4) Ist die Bundesrepublik Deutschland in einem in Absatz 1 Nummer 1, 2 oder 4 bezeichneten Verfahren nicht berichterstattender Mitgliedstaat und erhält die Möglichkeit zur Stellungnahme, gibt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit dem Bundesinstitut für Risikobewertung, dem Julius Kühn-Institut und dem Umweltbundesamt im Rahmen ihrer Zuständigkeit nach Absatz 3 die Möglichkeit zur Stellungnahme und erstellt auf der Grundlage dieser Stellungnahmen eine Stellungnahme zu dem Entwurf des Bewertungsberichtes des prüfenden Mitgliedstaates und weitergehender Unterlagen im EU-Verfahren. Die Stellungnahmen nach Satz 1 sind innerhalb einer vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit gesetzten Frist abzugeben.
 
@@ -821,6 +1040,8 @@ Ist über einen Antrag auf erneute Zulassung nach Artikel 43 der Verordnung (EG)
 2. möglicher schädlicher Auswirkungen auf den Naturhaushalt im Einvernehmen mit dem Umweltbundesamt,
 
 3. anderer schädlicher Auswirkungen im Sinne des Absatzes 2 im Benehmen mit dem Julius Kühn-Institut.
+
+Die in Satz 1 Nummer 1 bis 3 genannten Behörden verbinden ihre Entscheidung mit einer schriftlichen Bewertung, die dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vorzulegen ist. Verlangt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vom Antragsteller Unterlagen und Proben zur Überprüfung der Voraussetzungen im Sinne des Absatzes 2, entscheidet es innerhalb von vier Monaten nach Eingang der Unterlagen oder Proben.
 
 (4) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit macht die Genehmigung von Zusatzstoffen und den Widerruf von Genehmigungen im Bundesanzeiger oder im elektronischen Bundesanzeiger bekannt.
 
@@ -868,6 +1089,8 @@ Ein Zusatzstoff darf nur in Verkehr gebracht werden, wenn er auf den Behältniss
 
 ### § 46 — Genehmigung für den Parallelhandel
 
+(1) Ein Pflanzenschutzmittel, das in einem anderen Mitgliedstaat zugelassen ist und mit einem in Deutschland zugelassenen Pflanzenschutzmittel übereinstimmt, darf nur im Geltungsbereich dieses Gesetzes in Verkehr gebracht werden, wenn das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit eine Genehmigung nach Artikel 52 der Verordnung (EG) Nr. 1107/2009 erteilt hat. Eine Genehmigung nach Artikel 52 der Verordnung (EG) Nr. 1107/2009 ist nicht erforderlich für Reimporte.
+
 (2) Ist es zur Feststellung der Identität erforderlich, kann das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vom Antragsteller die Vorlage einer Vergleichsuntersuchung des parallelgehandelten Pflanzenschutzmittels mit dem Referenzmittel durch ein nach Maßgabe einer Rechtsverordnung nach Absatz 4 geeignetes Labor oder durch eine vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit selbst durchgeführte kostenpflichtige Vergleichsuntersuchung verlangen.
 
 (3) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit macht die Liste der Pflanzenschutzmittel, für die eine Genehmigung für den Parallelhandel erteilt worden ist, sowie das jeweilige Referenzmittel im Bundesanzeiger oder elektronischen Bundesanzeiger bekannt.
@@ -900,6 +1123,8 @@ Die Genehmigung für den Parallelhandel ruht, wenn das Ruhen der Zulassung des R
 
 2. eine Vergleichsuntersuchung im Sinne des § 46 Absatz 2 sowie Unterlagen, zu denen er Zugang hat, oder deren Beschaffung ihm zugemutet werden kann,
 
+nachfordern, soweit neue Erkenntnisse eine Überprüfung der Genehmigung erfordern. Besteht der Verdacht eines Missbrauchs im Sinne des § 50 Absatz 2 Satz 1 Nummer 2, kann das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit die Vorlage der in Absatz 1 Satz 1 genannten Unterlagen vom Inhaber der Genehmigung fordern.
+
 (3) Erfährt der Inhaber der Genehmigung zum Parallelhandel von neuen Erkenntnissen über das von ihm in Verkehr gebrachte Pflanzenschutzmittel hinsichtlich der Auswirkungen des Pflanzenschutzmittels auf die Gesundheit von Mensch und Tier sowie den Naturhaushalt, ist er verpflichtet, dies unverzüglich dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit anzuzeigen. Der Anzeige sind die Angaben, Unterlagen und Proben beizufügen, aus denen sich die neuen Erkenntnisse ergeben.
 
 (4) Verwendet der Inhaber der Genehmigung für die Kennzeichnung nach § 47 Absatz 1 nicht die Chargennummer des Zulassungsinhabers des parallel einzuführenden Pflanzenschutzmittels, so hat er Aufzeichnungen zu führen und für die Dauer von mindestens fünf Jahren aufzubewahren, aus denen sich die Entsprechung der von ihm verwendeten Chargennummer mit denen des Zulassungsinhabers des parallel einzuführenden Pflanzenschutzmittels ergibt. Er hat diese Aufzeichnung auf Verlangen dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit zugänglich zu machen, wenn der Verdacht eines Missbrauchs im Sinne des § 50 Absatz 2 Satz 1 Nummer 2 besteht.
@@ -912,11 +1137,21 @@ Die Genehmigung für den Parallelhandel ruht, wenn das Ruhen der Zulassung des R
 
 2. vorsätzlich oder grob fahrlässig durch Angaben, die in wesentlicher Beziehung unrichtig oder unvollständig waren,
 
+erwirkt hat. Im Übrigen bleibt § 48 des Verwaltungsverfahrensgesetzes unberührt.
+
 (2) Die Genehmigung für den Parallelhandel ist zu widerrufen, wenn der Inhaber der Genehmigung
 
 1. wiederholt gegen seine Pflichten nach § 49 verstoßen hat oder
 
 2. eine erteilte Genehmigung dazu missbraucht hat, ein anderes Pflanzenschutzmittel als das, für das die Genehmigung erteilt worden ist, in Verkehr zu bringen.
+
+In den Fällen des Satzes 1 Nummer 2
+
+1. darf dem Inhaber der Genehmigung vor Ablauf von zwei Jahren, im Wiederholungsfall vor Ablauf von fünf Jahren, nach dem Widerruf für kein Pflanzenschutzmittel eine neue Genehmigung erteilt werden, soweit nicht im Einzelfall eine unbillige Härte gegeben wäre,
+
+2. sind im Wiederholungsfall alle Genehmigungen für den Parallelhandel, die dem Inhaber der nach Satz 1 Nummer 2 widerrufenen Genehmigung erteilt worden sind und die sich auf das gleiche Referenzmittel beziehen, zu widerrufen.
+
+Im Übrigen bleibt § 49 des Verwaltungsverfahrensgesetzes unberührt.
 
 (3) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit kann an Stelle der Rücknahme oder des Widerrufes das Ruhen der Genehmigung für den Parallelhandel für einen bestimmten Zeitraum anordnen.
 
@@ -972,7 +1207,13 @@ Wird eine Entschädigung nach § 54 Absatz 1 oder 2 geleistet oder ein Ausgleich
 
 2. Forschung im Rahmen des Zweckes dieses Gesetzes, einschließlich bibliothekarischer und dokumentarischer Erfassung, Auswertung und Bereitstellung von Informationen,
 
-3. Forschunga)in den Bereichen Pflanzenbau, Grünlandwirtschaft und Pflanzenernährung undb)im Bereich der Pflanzengenetik sowieUnterrichtung und Beratung des Bundesministeriums für Ernährung und Landwirtschaft in allen Fragen, die zu den Aufgaben des Julius Kühn-Institutes nach den Buchstaben a und b gehören, in den Bereichen Pflanzenbau, Grünlandwirtschaft und Pflanzenernährung und im Bereich der Pflanzengenetik sowie
+3. Forschung
+
+a) in den Bereichen Pflanzenbau, Grünlandwirtschaft und Pflanzenernährung und
+
+b) im Bereich der Pflanzengenetik sowie
+
+Unterrichtung und Beratung des Bundesministeriums für Ernährung und Landwirtschaft in allen Fragen, die zu den Aufgaben des Julius Kühn-Institutes nach den Buchstaben a und b gehören,
 
 4. Risikoanalyse und -bewertung im Bereich der Ein- und Verschleppung von Schadorganismen sowie Mitwirkung bei der Erarbeitung nationaler und internationaler Normen auf dem Gebiet der Pflanzengesundheit,
 
@@ -1074,6 +1315,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft gibt im Einvernehmen mi
 
 3. geschäftliche Unterlagen einsehen;
 
+sie können dabei von Sachverständigen der Europäischen Kommission oder anderer Mitgliedstaaten begleitet werden. Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung dürfen die Grundstücke, Geschäftsräume, Betriebsräume und Transportmittel auch betreten werden, wenn sie zugleich Wohnzwecken des Auskunftspflichtigen dienen. Der Auskunftspflichtige hat die Maßnahmen zu dulden, die mit der Überwachung beauftragten Personen zu unterstützen und die geschäftlichen Unterlagen vorzulegen.
+
 (3) Die von der zuständigen Behörde mit der Durchführung von Überwachungs- und Bekämpfungsmaßnahmen nach § 6 Absatz 1 Nummer 4 beauftragten Personen dürfen im Rahmen ihres Auftrages tagsüber an Werktagen Grundstücke betreten und dort Überwachungs- und Bekämpfungsmaßnahmen durchführen. Der Verfügungsberechtigte oder Besitzer hat diese Maßnahmen zu dulden.
 
 (4) Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird im Rahmen der Absätze 2 und 3 eingeschränkt.
@@ -1089,6 +1332,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft gibt im Einvernehmen mi
 2. derjenige, der ein Pflanzenschutzmittel erstmals in den Verkehr gebracht hat, und
 
 3. bei der Einfuhr oder dem innergemeinschaftlichen Verbringen von Pflanzenschutzmitteln derjenige, der die Ware in den freien Verkehr überführt oder überführen lässt,
+
+Art und Menge der von ihm an Empfänger mit Wohnsitz oder Sitz im Inland abgegebenen oder ausgeführten Pflanzenschutzmittel und der jeweils in ihnen enthaltenen Wirkstoffe und soweit bekannt der in ihnen enthaltenen Safener und Synergisten. Die Meldung hat für jedes Pflanzenschutzmittel getrennt und unter Angabe der Bezeichnung zu erfolgen. Wird ein Pflanzenschutzmittel sowohl für berufliche als auch für nichtberufliche Verwender angeboten, so hat die Meldung hierzu jeweils getrennt zu erfolgen. Die Sätze 1 und 2 finden keine Anwendung, soweit Pflanzenschutzmittel auf Grund einer Genehmigung nach Artikel 54 der Verordnung (EG) Nr. 1107/2009 abgegeben werden.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit den Bundesministerien für Wirtschaft und Energie und für Umwelt, Naturschutz und nukleare Sicherheit durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Näheres über Inhalt und Form der Meldungen zu regeln.
 
@@ -1270,6 +1515,8 @@ Unberührt bleiben
 
 5. das Gentechnikgesetz
 
+sowie die auf diese Gesetze gestützten Rechtsverordnungen.
+
 ### § 71 — Besondere Vorschriften zur Bekämpfung der Reblaus
 
 Durch Rechtsverordnung des Bundesministeriums für Ernährung und Landwirtschaft mit Zustimmung des Bundesrates nach § 6 Absatz 1 wird die Bekämpfung der Reblaus (Daktulosphaira vitifoliae Fitch) geregelt. Darüber hinaus können, soweit es zur Bekämpfung des Schadorganismus erforderlich ist, die Länder
@@ -1294,7 +1541,11 @@ Durch Rechtsverordnung des Bundesministeriums für Ernährung und Landwirtschaft
 
 2. die erstmalige Zulassung des Pflanzenschutzmittels des Vorantragstellers, auf das sich die beabsichtigte Verwertung bezieht, in einem Mitgliedstaat länger als zehn Jahre zurückliegt.
 
+Ist keiner der in dem Pflanzenschutzmittel enthaltenen Wirkstoffe in Anhang I der Richtlinie 91/414/EWG aufgenommen, so beginnt die Zehnjahresfrist nach Satz 1 Nummer 2 mit der erstmaligen nach dem 1. Juli 1998 erteilten Zulassung.
+
 (2) Pflanzenschutzmittel, die vor dem 14. Februar 2012 zugelassen worden sind, dürfen noch in Verkehr gebracht werden, bis ihre Zulassung durch Zeitablauf endet, es sei denn, die Zulassung endet zu einem früheren Zeitpunkt durch Widerruf oder Rücknahme. Pflanzenschutzmittel, für die eine Verkehrsfähigkeitsbescheinigung vor dem 14. Februar 2012 erteilt worden ist, dürfen noch bis zu dem in Artikel 52 Absatz 6 der Verordnung (EG) Nr. 1107/2009 bestimmten Zeitpunkt in Verkehr gebracht werden.
+
+(3) Anträge auf Zulassung eines Pflanzenschutzmittels, die vor dem 14. Juni 2011 vollständig beim Bundesamt für Verbraucherschutz und Lebensmittelsicherheit eingegangen sind, sind nach den vor dem 14. Februar 2012 geltenden Bestimmungen zu bearbeiten und zu entscheiden. Gleiches gilt für am 14. Februar 2012 geltende Zulassungen, die auf Grund der Entscheidung über die Aufnahme des darin enthaltenen Wirkstoffes in Anhang I der Richtlinie 91/414/EWG oder der Genehmigung des Wirkstoffes nach Artikel 4 der Verordnung (EG) Nr. 1107/2009 zu ändern oder zu widerrufen sind.
 
 (4) Ein Antrag auf vorläufige Zulassung eines Pflanzenschutzmittels, das einen der in Artikel 80 Absatz 1 der Verordnung (EG) Nr. 1107/2009 aufgeführten Wirkstoff enthält, nach § 15c des Pflanzenschutzgesetzes in der Fassung der Bekanntmachung vom 14. Mai 1998 (BGBl. I S. 971, 1527, 3512), das zuletzt durch Artikel 13 des Gesetzes vom 29. Juli 2009 (BGBl. I S. 2542) geändert worden ist, kann noch bis zur Entscheidung über die Genehmigung des Wirkstoffes nach der Verordnung (EG) Nr. 1107/2009 gestellt werden.
 
@@ -1315,6 +1566,8 @@ Durch Rechtsverordnung des Bundesministeriums für Ernährung und Landwirtschaft
 (9) Die §§ 42 bis 44 treten an dem Tag außer Kraft, an dem die in Artikel 58 Absatz 2 der Verordnung (EG) Nr. 1107/2009 bezeichnete Verordnung erstmals wirksam wird. Das Bundesministerium für Ernährung und Landwirtschaft gibt den Tag nach Satz 1 im Bundesgesetzblatt bekannt.
 
 (10) Zusatzstoffe, die vor dem 14. Februar 2012 nach den bis zu diesem Zeitpunkt geltenden Vorschriften in Verkehr gebracht worden sind, dürfen noch bis zum 14. Februar 2022 in Verkehr gebracht und angewendet werden.
+
+(11) Stoffe und Zubereitungen, die vor dem 14. Februar 2012 nach § 6a Absatz 4 Nummer 3 Buchstabe a des Pflanzenschutzgesetzes in der Fassung der Bekanntmachung vom 14. Mai 1998 (BGBl. I S. 971, 1527, 3512), das zuletzt durch Artikel 4 des Gesetzes vom 2. November 2011 (BGBl. I S. 2162) geändert worden ist, in der zu diesem Zeitpunkt geltenden Fassung gelistet sind und die nicht in Anhang I der Richtlinie 91/414/EWG aufgenommen worden sind und die ausschließlich aus einem oder mehreren Stoffen bestehen, welche ab dem 14. Februar 2012 als Grundstoff nach Artikel 23 der Verordnung (EG) Nr. 1107/2009 zu genehmigen sind und für die ein solcher Antrag bis zum 14. Februar 2013 gestellt worden ist, dürfen noch so lange zur Anwendung im eigenen Betrieb hergestellt werden, bis über diesen Antrag auf Genehmigung nach Artikel 23 der Verordnung (EG) Nr.1107/2009 entschieden worden ist.
 
 (12) Pflanzenschutzmittel, die vor dem 14. Februar 2012 für die Anwendung im Haus- und Kleingartenbereich gekennzeichnet worden sind, gelten als zugelassen für nichtberufliche Anwender. Sie dürfen mit dieser Kennzeichnung noch bis zum 14. Juni 2015 in Verkehr gebracht werden.
 

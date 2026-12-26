@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 12. Oktober 1968 zwischen der Bundesrepublik
-Deutschland und der Sozialistischen Föderativen Republik Jugoslawien über
-Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 12. Oktober 1968 zwischen der Bundesrepublik Deutschland und der Sozialistischen Föderativen Republik Jugoslawien über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkYUGG
 **Ausfertigungsdatum:** 1969-07-29

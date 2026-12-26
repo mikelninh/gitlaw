@@ -2,7 +2,8 @@
 
 **Abkürzung:** GräbG
 **Ausfertigungsdatum:** 1965-07-01
-**Stand:** Neugefasst durch Bek. v. 16.1.2012 I 98
+**Stand:** zuletzt geändert durch Art. 3 Abs. 2 G v. 4.12.2018 I 2257; 2019 I 496
+**Hinweis:** Neugefasst durch Bek. v. 16.1.2012 I 98
 
 ---
 
@@ -69,6 +70,8 @@
 2. die Kosten für den Grundstückserwerb nach § 4 oder § 10 Absatz 2 Nummer 2 getragen worden sind,
 
 3. der Bund dem Eigentümer das Grundstück unentgeltlich übertragen hat.
+
+Bei Gräbern nach § 1 auf Friedhöfen mit einer Gebührenordnung gilt die Beeinträchtigung nach Nummer 1 als unwesentlich, wenn die Nutzung des Friedhofs durch die öffentliche Last 5 vom Hundert der im Jahr der Belegung mit Gräbern nach § 1 oder bei einer späteren Antragstellung der in diesem Jahr vereinnahmten Grabgebühren nicht übersteigt. Bei Gräbern nach § 1 Absatz 2 auf sonstigen Grundstücken gilt die Beeinträchtigung nach Nummer 1 als unwesentlich, wenn die Nutzung des Grundstücks durch die öffentliche Last 5 vom Hundert der Gesamtfläche nicht übersteigt.
 
 ### § 4 — Übernahme eines Grundstücks
 
@@ -151,6 +154,8 @@ Zum Zwecke der Identifizierung namentlich unbekannter Toter kann eine Graböffnu
 1. aus dem Bedarf, der bis zum 30. Juni 2011 von den Ländern für die Jahresbeträge nach § 3 Absatz 5 gemeldet wird,
 
 2. auf Antrag aus einem Zuschlag in Höhe von bis zu 10 vom Hundert des am 30. Juni 2011 gemeldeten Bedarfs.
+
+Der Betrag nach Nummer 1 erhöht sich um den Betrag, der aus dem Zuschlag nach Nummer 2 für neu bewilligte Jahresbeträge nach § 3 Absatz 5 ausgezahlt wurde. Zum 31. März des nachfolgenden Jahres haben die Länder dem Bund die Verwendung des Zuschlages nachzuweisen. Nicht verwendete Mittel sind dem Bund zurückzuzahlen.
 
 (8) Die Pauschalen nach Absatz 7 werden den Ländern für das jeweilige Haushaltsjahr zum 1. Oktober des jeweiligen Jahres zur eigenen Bewirtschaftung zugewiesen.
 

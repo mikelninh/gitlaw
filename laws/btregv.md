@@ -41,9 +41,21 @@ Der Antragsteller muss die Gewähr dafür bieten, seine Aufgaben als rechtlicher
 
 (2) Die nach § 23 Absatz 3 Satz 2 Nummer 2 des Betreuungsorganisationsgesetzes erforderliche Sachkunde umfasst folgende Kenntnisse:
 
-1. Kenntnisse des Sozialrechts, insbesondere zu a)Grundlagen und Umfang der Leistungen zur Sicherung des Lebensunterhalts einschließlich der Kosten der Unterkunft, vor allem nach dem Zweiten und Zwölften Buch Sozialgesetzbuch,b)Sozialleistungsansprüchen nach dem Fünften, Sechsten und Elften Buch Sozialgesetzbuch,c)Ermittlung, Geltendmachung und Durchsetzung von sozialrechtlichen Ansprüchen unter Beachtung sozialrechtlicher Mitwirkungspflichten und Grundlagen und Umfang der Leistungen zur Sicherung des Lebensunterhalts einschließlich der Kosten der Unterkunft, vor allem nach dem Zweiten und Zwölften Buch Sozialgesetzbuch, Sozialleistungsansprüchen nach dem Fünften, Sechsten und Elften Buch Sozialgesetzbuch, Ermittlung, Geltendmachung und Durchsetzung von sozialrechtlichen Ansprüchen unter Beachtung sozialrechtlicher Mitwirkungspflichten und
+1. Kenntnisse des Sozialrechts, insbesondere zu
 
-2. Kenntnisse zu Sozial- und Hilfestrukturen in der Praxis, insbesondere zu a)Teilhabeleistungen vor allem nach dem Neunten Buch Sozialgesetzbuch,b)Pflegeleistungen in Kombination mit anderen Leistungen nach dem Sozialgesetzbuch undc)Methoden zur fallbezogenen Erschließung und Nutzung von Sozial- und Hilfestrukturen sowie von Netzwerken. Teilhabeleistungen vor allem nach dem Neunten Buch Sozialgesetzbuch, Pflegeleistungen in Kombination mit anderen Leistungen nach dem Sozialgesetzbuch und Methoden zur fallbezogenen Erschließung und Nutzung von Sozial- und Hilfestrukturen sowie von Netzwerken.
+a) Grundlagen und Umfang der Leistungen zur Sicherung des Lebensunterhalts einschließlich der Kosten der Unterkunft, vor allem nach dem Zweiten und Zwölften Buch Sozialgesetzbuch,
+
+b) Sozialleistungsansprüchen nach dem Fünften, Sechsten und Elften Buch Sozialgesetzbuch,
+
+c) Ermittlung, Geltendmachung und Durchsetzung von sozialrechtlichen Ansprüchen unter Beachtung sozialrechtlicher Mitwirkungspflichten und
+
+2. Kenntnisse zu Sozial- und Hilfestrukturen in der Praxis, insbesondere zu
+
+a) Teilhabeleistungen vor allem nach dem Neunten Buch Sozialgesetzbuch,
+
+b) Pflegeleistungen in Kombination mit anderen Leistungen nach dem Sozialgesetzbuch und
+
+c) Methoden zur fallbezogenen Erschließung und Nutzung von Sozial- und Hilfestrukturen sowie von Netzwerken.
 
 (3) Die nach § 23 Absatz 3 Satz 2 Nummer 3 des Betreuungsorganisationsgesetzes erforderliche Sachkunde umfasst folgende Kenntnisse:
 
@@ -99,7 +111,11 @@ Die erforderliche Sachkunde ist wie folgt nachzuweisen:
 
 1. der Sachkundelehrgang die Voraussetzungen des § 6 Absatz 2 erfüllt,
 
-2. der Anbieter für die Vermittlung der in der Anlage vorgesehenen Inhalte Lehrkräfte einsetzt, die a)über einen Abschluss eines Hochschulstudiums oder einer Berufsausbildung verfügen undb)über die jeweils erforderlichen fachlichen Kenntnisse verfügen, um die in der Anlage aufgeführten Inhalte, für die sie jeweils eingesetzt werden, zu vermitteln, über einen Abschluss eines Hochschulstudiums oder einer Berufsausbildung verfügen und über die jeweils erforderlichen fachlichen Kenntnisse verfügen, um die in der Anlage aufgeführten Inhalte, für die sie jeweils eingesetzt werden, zu vermitteln,
+2. der Anbieter für die Vermittlung der in der Anlage vorgesehenen Inhalte Lehrkräfte einsetzt, die
+
+a) über einen Abschluss eines Hochschulstudiums oder einer Berufsausbildung verfügen und
+
+b) über die jeweils erforderlichen fachlichen Kenntnisse verfügen, um die in der Anlage aufgeführten Inhalte, für die sie jeweils eingesetzt werden, zu vermitteln,
 
 3. der Anbieter die Gewähr für eine ordnungsgemäße Durchführung des Lehrbetriebs und des Prüfungsverfahrens bietet,
 
@@ -109,6 +125,8 @@ Die erforderliche Sachkunde ist wie folgt nachzuweisen:
 
 6. der Anbieter die teilnehmerbezogenen Lehrgangskosten nachvollziehbar darlegt.
 
+Für die Anerkennung örtlich zuständig ist die nach Landesrecht bestimmte Behörde, in deren Zuständigkeitsbereich sich der Hauptsitz des Anbieters befindet.
+
 (2) Die Anerkennung gilt bundesweit. Sie ist auf fünf Jahre befristet. Die Anerkennung kann auch nachträglich mit Nebenbestimmungen verbunden werden.
 
 (3) Die Anerkennung ist unbeschadet der landesrechtlichen Vorschriften, die § 48 des Verwaltungsverfahrensgesetzes entsprechen, zurückzunehmen, wenn der Anbieter die Anerkennung wie folgt erwirkt hat:
@@ -116,6 +134,8 @@ Die erforderliche Sachkunde ist wie folgt nachzuweisen:
 1. durch arglistige Täuschung, Drohung oder Bestechung oder
 
 2. vorsätzlich oder grob fahrlässig durch Angaben, die im Wesentlichen unrichtig oder unvollständig waren.
+
+Die Rücknahme hat keine Auswirkungen auf vor ihrer Bestandskraft erteilte Abschlusszeugnisse.
 
 (4) Die Anerkennung ist unbeschadet der landesrechtlichen Vorschriften, die § 49 des Verwaltungsverfahrensgesetzes entsprechen, zu widerrufen, wenn der Anbieter die Voraussetzungen nach Absatz 1 ganz oder teilweise nicht mehr erfüllt.
 
@@ -144,6 +164,8 @@ Die erforderliche Sachkunde ist wie folgt nachzuweisen:
 3. diese bescheinigen, dass der Inhaber auf die Ausübung des betreffenden Berufs vorbereitet wurde und
 
 4. der Antragsteller den Beruf in diesem Mitgliedstaat in den vorangegangenen zehn Jahren mindestens ein Jahr lang in Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit ausgeübt hat.
+
+Die mindestens einjährige Berufserfahrung darf nicht verlangt werden, wenn durch den Ausbildungsnachweis, über den der Antragsteller verfügt, ein reglementierter Ausbildungsgang belegt wird.
 
 (3) Unterscheiden sich die von einem Antragsteller nach Absatz 1 oder 2 durch ausländische Berufsqualifikationen nachgewiesenen Kenntnisse hinsichtlich der zugrundeliegenden Sachgebiete nach Inhalt und Umfang wesentlich von den in § 6 Absatz 2 vorgesehenen Anforderungen an den Sachkundelehrgang, stellt die Stammbehörde auf Grundlage der in der Anlage bestimmten Module des Sachkundelehrgangs durch gesonderten Bescheid fest, in welchen der in den Modulen aufgeführten Sachgebieten keine ausreichenden Kenntnisse nachgewiesen wurden. Die Registrierung des Antragstellers als beruflicher Betreuer kann in diesen Fällen nur erfolgen, wenn der Antragsteller ein Zeugnis über die erfolgreiche Teilnahme an den durch gesonderten Bescheid benannten Modulen (Eignungsprüfung) vorlegt.
 
@@ -207,4 +229,32 @@ Diese Verordnung tritt am 1. Januar 2023 in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — zu § 3 Absatz 4
+### Anlage — zu § 3 Absatz 4 Inhaltliche Anforderungen an die Sachkunde (Module)
+
+(Fundstelle: BGBl. I 2022, 1159 - 1161)
+
+| Module zu § 3 | Unterrichtsinhalte | Gesamter Zeitaufwand in Zeitstunden |
+| --- | --- | --- |
+| Vorbemerkung: Die Inhalte der Module werden grundsätzlich in Lehrveranstaltungen vermittelt, die in Präsenz oder online durchgeführt werden und praktische Übungen umfassen. Prüfungszeiten sind in den vorgeschriebenen Zeitstunden enthalten. Antragsteller, die über einen Hochschulabschluss verfügen, können bis zu 50 Prozent der Zeitstunden des jeweiligen Moduls mit Ausnahme der Module 10 und 11 in Selbstlernphasen absolvieren. Alle übrigen Antragsteller können bis zu 15 Prozent der Zeitstunden des jeweiligen Moduls mit Ausnahme der Module 10 und 11 in Selbstlernphasen absolvieren. |  |  |
+| Modul 1 | Betreuerbestellung und Zusammenarbeit mit dem Betreuungsgericht | 15 |
+| Zu Absatz 1 Nummer 1 | Betreuerbestellung: Voraussetzungen, Verfahren, Sachverhaltsermittlung Anordnung eines Einwilligungsvorbehalts: Voraussetzungen, Grenzen, Verfahren Aufgabenbereiche Aufsicht durch das Betreuungsgericht Berichts-, Auskunfts- und Mitteilungspflichten Genehmigungsvorbehalte einschließlich Verfahren |  |
+| Modul 2 | Betreuungsführung | 30 |
+| Zu Absatz 1 Nummer 1 | UN-Behindertenrechtskonvention, insbesondere Artikel 12: Unterstützung bei der Ausübung der Rechts- und Handlungsfähigkeit, Bedeutung der Grundrechte Ermittlung der Wohn- und Lebenslage des Betreuten Erarbeitung der Betreuungsziele Vorrang der Unterstützung und Willensvorrang nach § 1821 BGB Wille, Wünsche, Präferenzen Erforderlichkeitsgrundsatz im Innenverhältnis Schutzpflichten |  |
+| Modul 3 | Recht der Unterbringung und der ärztlichen Zwangsmaßnahmen | 15 |
+| Zu Absatz 1 Nummer 1 | Freiheitsentziehende Unterbringung und sonstige freiheitsentziehende Maßnahmen nach Betreuungsrecht und nach öffentlichem Recht: Voraussetzungen und Verfahren Einwilligung in ärztliche Zwangsmaßnahmen: Voraussetzungen und Verfahren Aufgaben des Betreuers während des Vollzugs einer freiheitsentziehenden Unterbringung, sonstiger freiheitsentziehender Maßnahmen und ärztlicher Zwangsmaßnahmen |  |
+| Modul 4 | Personensorge 1 | 15 |
+| Zu Absatz 1 Nummer 2 | Grundkenntnisse über typische betreuungsrelevante Erkrankungen und Behinderungen, deren Auswirkungen, Gefahren und Behandlungsmöglichkeiten Möglichkeiten der Vermeidung einer freiheitsentziehenden Unterbringung, sonstiger freiheitsentziehender Maßnahmen und ärztlicher Zwangsmaßnahmen |  |
+| Modul 5 | Personensorge 2 | 15 |
+| Zu Absatz 1 Nummer 2 | Behandlungsvertragsrecht, Einwilligungsfähigkeit und Patientenrechte Behandlungswünsche, Patientenverfügung, Sterbewunsch Einwilligung des Betreuers bei gefährlichen ärztlichen Maßnahmen: Voraussetzungen und Verfahren Aufgabe von Wohnraum Umgangs- und Aufenthaltsbestimmung |  |
+| Modul 6 | Vermögenssorge 1 | 15 |
+| Zu Absatz 1 Nummer 3 | Grundkenntnisse über Geschäftsfähigkeit Recht der Stellvertretung allgemeines Schuldrecht einschließlich Haftungsfragen Kaufvertragsrecht Schuldenregulierung, Mahn- und Vollstreckungsbescheid, Zwangsvollstreckung, Insolvenzverfahren |  |
+| Modul 7 | Vermögenssorge 2 | 15 |
+| Zu Absatz 1 Nummer 3 | Vermögensverwaltung und Verfügungen über das Betreutenvermögen Vermögensverzeichnis, Rechnungslegung und Genehmigungsvorbehalte Betreuungsrelevante Aspekte des Miet- und Heimrechts Betreuungsrelevante Aspekte des Erb- und Familienrechts |  |
+| Modul 8 | Sozialrecht 1: Kenntnisse des Sozialrechts | 30 |
+| Zu Absatz 2 Nummer 1 | Das Sozialrecht (SGB und SGG) im Überblick, insbesondere Leistungen zur Sicherung des Lebensunterhalts einschließlich der Kosten der Unterkunft, vor allem nach dem SGB II und XII Sozialleistungsansprüche nach dem SGB V, VI und XI Ermittlung, Geltendmachung und Durchsetzung von sozialrechtlichen Ansprüchen sowie sozialrechtliche Mitwirkungspflichten |  |
+| Modul 9 | Sozialrecht 2: Sozial- und Hilfestrukturen in der Praxis | 45 |
+| Zu Absatz 2 Nummer 2 | Teilhabeleistungen vor allem nach SGB IX Teilhabe- und Gesamtplanverfahren Rehabilitations- und Teilhabeleistungen der verschiedenen Rehabilitationsträger Leistungsformen der Eingliederungshilfe (z. B. Teilhabe am Arbeitsleben, medizinische Rehabilitation, Teilhabe an Bildung und Leistungen zur sozialen Teilhabe) Besondere Wohnformen und ambulant betreute Wohngemeinschaften Pflegeleistungen in Kombination mit anderen SGB-Leistungen Leistungen der Pflegeversicherung einschließlich Aufklärung, Auskunft und Pflegeberatung nach den §§ 7 ff. SGB XI sowie das Verhältnis zu anderen Sozialleistungen nach § 13 SGB XI Leistungen der Hilfe zur Pflege nach SGB XII Leistungen der gesetzlichen Krankenversicherung im Pflegefall (z. B. häusliche Krankenpflege und weitere Leistungen nach den §§ 37 ff. SGB V, medizinische Rehabilitation) Leistungen der Eingliederungshilfe im Pflegefall Methoden zur fallbezogenen Erschließung und Nutzung von Beratungs-, Sozial- und Hilfestrukturen sowie von Netzwerken |  |
+| Modul 10 | Grundlagen der Kommunikation und Praxistransfer | 30 |
+| Zu Absatz 3 | Theoretische Konzepte und Methoden der Kommunikation Grundhaltungen und Techniken der Kommunikation Diversitätssensible Kommunikation Ressourcenorientierte Kommunikation Konfliktmanagement in der Kommunikation Selbst- und Machtreflexion |  |
+| Modul 11 | Betreuungsspezifische Kommunikation/Methoden der unterstützten Entscheidungsfindung | 45 |
+| Zu Absatz 3 | Auswirkungen spezifischer krankheits- bzw. beeinträchtigungsbedingter Einschränkungen auf die Fähigkeit der Kommunikation und der Entscheidungsfindung Bedeutung sozialer und umweltbedingter Einflussfaktoren auf Autonomie und Entscheidungsfindung von betreuten Menschen Methoden zur kommunikativen Verhinderung von Ausschlussmechanismen Barrierefreie Kommunikation, leichte Sprache Drei- oder Mehrparteien-Interaktion mit betreuten Menschen Erkennen und Ermitteln von Wunsch, Wille und Präferenzen von betreuten Menschen in der Kommunikation einschließlich biographischer Aspekte und Werthaltungen Methoden der Unterstützung bei der Entscheidungsfindung betreuter Menschen und praktische Erprobung |  |

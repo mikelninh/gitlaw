@@ -3,6 +3,7 @@
 **Abkürzung:** TransparenzG
 **Ausfertigungsdatum:** 2017-01-27
 **Stand:** Zuletzt geändert durch Art. 246 V v. 19.6.2020 I 1328
+**Hinweis:** Das G ist gem. Bek. v. 16.6.2017 I 1676 am 16.6.2017 in Kraft getreten
 
 ---
 
@@ -52,9 +53,9 @@ Die Bundesregierung legt dem Deutschen Bundestag zum 30. November eines jeden Ja
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 1 Absatz 1 eine Information nicht oder nicht rechtzeitig vorlegt oder
 
-2.
+2. einer vollziehbaren Anordnung nach § 1 Absatz 3 zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu hunderttausend Euro geahndet werden.
 

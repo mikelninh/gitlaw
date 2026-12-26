@@ -2,7 +2,8 @@
 
 **Abkürzung:** OGVermNormDV
 **Ausfertigungsdatum:** 2024-11-06
-**Stand:** Ersetzt V 7849-2-2-17 v. 10.6.2009 I 1269 (EG-ObstGemüseV) u. V 7849-2-2-3 v. 17.6.1996 I 857 (QNormBanV)
+**Stand:** geändert durch Art. 2 V v. 21.5.2026 I Nr. 168
+**Hinweis:** Ersetzt V 7849-2-2-17 v. 10.6.2009 I 1269 (EG-ObstGemüseV) u. V 7849-2-2-3 v. 17.6.1996 I 857 (QNormBanV)
 
 ---
 
@@ -24,7 +25,11 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung der Rechtsakte 
 
 Der Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) wird die Zuständigkeit übertragen für:
 
-1. die Überwachung der Einhaltung der Vorschriften des Rates und der Kommission der Europäischen Union beim Verbringen von Obst und Gemüse a)aus Drittländern in den Geltungsbereich dieser Verordnung, solange für die Erzeugnisse die außenwirtschaftsrechtliche Einfuhrabfertigung noch nicht stattgefunden hat,b)aus dem Geltungsbereich dieser Verordnung in Drittländer, sofern die Erzeugnisse zuvor in den Geltungsbereich dieser Verordnung verbracht worden sind, aus Drittländern in den Geltungsbereich dieser Verordnung, solange für die Erzeugnisse die außenwirtschaftsrechtliche Einfuhrabfertigung noch nicht stattgefunden hat, aus dem Geltungsbereich dieser Verordnung in Drittländer, sofern die Erzeugnisse zuvor in den Geltungsbereich dieser Verordnung verbracht worden sind,
+1. die Überwachung der Einhaltung der Vorschriften des Rates und der Kommission der Europäischen Union beim Verbringen von Obst und Gemüse
+
+a) aus Drittländern in den Geltungsbereich dieser Verordnung, solange für die Erzeugnisse die außenwirtschaftsrechtliche Einfuhrabfertigung noch nicht stattgefunden hat,
+
+b) aus dem Geltungsbereich dieser Verordnung in Drittländer, sofern die Erzeugnisse zuvor in den Geltungsbereich dieser Verordnung verbracht worden sind,
 
 2. die Zulassung nach Artikel 4 der Durchführungsverordnung (EU) 2023/2430 von Händlern im Sinne des Artikel 3 Absatz 2 der Durchführungsverordnung (EU) 2023/2430, soweit die von der Bundesanstalt nach Nummer 1 zu überwachende Ein- und Ausfuhr betroffen ist,
 
@@ -64,15 +69,21 @@ Der Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) wird die Zu
 
 5. die erforderliche Unterstützung zu gewähren.
 
+Bei automatischer Buchführung ist der Händler verpflichtet, auf seine Kosten Listen mit den erforderlichen Angaben anzufertigen, sofern die zuständige Behörde dies verlangt.
+
 (2) Die zuständigen Behörden sind jeweils im Rahmen ihrer Zuständigkeit befugt, die in Absatz 1 genannten Maßnahmen vorzunehmen und die Mitwirkung des Händlers zu verlangen.
 
 (3) Der Händler kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Der Händler ist von der zuständigen Behörde vor Aufforderung zur Auskunft oder Mitwirkung über sein Verweigerungsrecht nach Satz 1 aufzuklären.
 
 ### § 6 — Verbot, Sicherstellungspflicht
 
+(1) Es ist verboten, als Händler ein Erzeugnis im Sinne des Artikel 76 Absatz 1 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Artikel 2 Absatz 1, Artikel 4 Absatz 1 und Anhang I sowie Artikel 3 der Delegierten Verordnung (EU) 2023/2429 anzubieten, feilzuhalten, zu bewerben, zu liefern, zu verkaufen oder sonst in den Verkehr zu bringen, wenn es nicht den dort genannten Anforderungen entspricht.
+
 (2) Der Händler hat sicherzustellen, dass eine Ware, die Gegenstand eines Beanstandungsprotokolls nach Artikel 10 Absatz 3 Unterabsatz 1 Satz 1 der Durchführungsverordnung (EU) 2023/2430 ist, nicht ohne Erlaubnis nach Artikel 10 Absatz 3 Unterabsatz 1 Satz 2 der Durchführungsverordnung (EU) 2023/2430 bewegt wird.
 
 ### § 7 — Händlerdatenbank
+
+(1) Die zuständigen Behörden haben im Rahmen ihrer Zuständigkeit jeweils eine Händlerdatenbank zu erstellen und zu pflegen, die den Anforderungen von Artikel 3 Absatz 1, 2, 4 und 5 der Durchführungsverordnung (EU) 2023/2430 entspricht.
 
 (2) Um die Einheitlichkeit der Händlerdatenbanken zu gewährleisten, kann die Bundesanstalt die einheitliche Gestaltung sämtlicher Felder der Datenbanken und Anforderungen an die Kompatibilität bei der Datenübermittlung festlegen.
 
@@ -83,6 +94,8 @@ Der Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt) wird die Zu
 1. den Verkauf eines oder mehrerer Erzeugnisse, die gemäß Artikel 5 der Delegierten Verordnung (EU) 2023/2429 von der Verpflichtung zur Einhaltung der Vermarktungsnormen ausgenommen sind, beschränkt ist oder
 
 2. die Beförderung von Waren beschränkt ist und kein begründeter Verdacht auf einen Verstoß gegen eine Vermarktungsnorm vorliegt.
+
+Ein Händler muss nicht in die Händlerdatenbank eingetragen werden, wenn die Tätigkeit des Händlers auf den Verkauf eines oder mehrerer Erzeugnisse der in Artikel 3 der Delegierten Verordnung (EU) 2023/2429 genannten Erzeugnisgruppen oder den Verkauf im Einzelhandel beschränkt ist und er bereits bei der für die Lebensmittelüberwachung zuständigen Behörde in einer Form registriert ist, die eine Risikoanalyse im Sinne des Artikel 5 Absatz 1 der Durchführungsverordnung (EU) 2023/2430 zulässt.
 
 (5) Wenn ein Händler nicht im Bundesgebiet ansässig ist, aber dort eine Tätigkeit ausübt, und Verstöße gegen die Vermarktungsnormen und Kennzeichnungsvorschriften festgestellt werden, ist er in die Händlerdatenbank aufzunehmen.
 

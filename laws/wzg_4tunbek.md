@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Prüf- und Gewährzeichen der Tunesischen Republik für landwirtschaftliche Produkte
+
+(Inhalt: Nicht darstellbare Muster,
+
+Fundstelle BGBl. I 1984, 1159)

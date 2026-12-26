@@ -1,5 +1,4 @@
-# Dritte Durchführungsverordnung zum Bereinigungsgesetz für deutsche
-Auslandsbonds (Vereinigtes Königreich von Großbritannien und Nordirland)
+# Dritte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Vereinigtes Königreich von Großbritannien und Nordirland)
 
 **Abkürzung:** AuslWBGDV 3
 **Ausfertigungsdatum:** 1953-07-10
@@ -11,6 +10,8 @@ Auslandsbonds (Vereinigtes Königreich von Großbritannien und Nordirland)
 Auf Grund des § 23 Abs. 5, des § 24 Abs. 4, des § 35 Abs. 2 und des § 76 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:
 
 ### § 1 — Geltungsbereich und Begriffsbestimmungen
+
+(1) Diese Verordnung erstreckt sich auf alle Wertpapiere der im Verzeichnis der Auslandsbonds (§ 1 Abs. 1 des Gesetzes) aufgeführten oder bei einer Ergänzung (§ 1 Abs. 2 des Gesetzes) in das Verzeichnis aufgenommenen Art einschließlich der Nebenurkunden (§ 5 des Gesetzes), soweit das Vereinigte Königreich von Großbritannien und Nordirland als Begebungsland angegeben ist (im folgenden "Sterlingbonds" genannt).
 
 (2) Im Sinne dieser Verordnung bezeichnet der Ausdruck "der Auslandsbevollmächtigte" den für das Vereinigte Königreich nach § 8 Abs. 1 des Gesetzes bestellten Auslandsbevollmächtigten sowie einen für ihn nach § 8 Abs. 7 des Gesetzes bestellten ständigen Vertreter.
 

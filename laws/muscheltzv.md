@@ -34,6 +34,8 @@ Für den Mutterschutz von Personen in einem Beamtenverhältnis beim Bund sowie b
 
 9. zum behördlichen Genehmigungsverfahren für eine Beschäftigung zwischen 20 und 22 Uhr (§ 28 des Mutterschutzgesetzes).
 
+Andere Arbeitsschutzvorschriften bleiben unberührt.
+
 (2) In jeder Dienststelle, bei der regelmäßig mehr als drei Personen tätig sind, sind ein Abdruck des Mutterschutzgesetzes sowie ein Abdruck dieser Verordnung an geeigneter Stelle zur Einsicht auszulegen, auszuhändigen oder in einem elektronischen Informationssystem jederzeit zugänglich zu machen.
 
 ### § 3 — Besoldung bei Beschäftigungsverbot, Untersuchungen und Stillen

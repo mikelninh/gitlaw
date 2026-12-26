@@ -18,45 +18,49 @@
 
 Im Sinne dieser Verordnung bedeutet:
 
-1.
+1. „Triebfahrzeugführer“ eine natürliche Person, die die Voraussetzungen erfüllt, um unmittelbar oder mittelbar Triebfahrzeuge eigenständig, verantwortlich und sicher zu führen;
 
-2.
+2. „Triebfahrzeug“ ein Eisenbahnfahrzeug mit eigenem Antrieb;
 
-3.
+3. „Unternehmer“ das Unternehmen, das den Triebfahrzeugführer verantwortlich einsetzt;
 
-4.
+4. „zuständige Behörde“ das Eisenbahn-Bundesamt;
 
-5.
+5. „zuständige Behörde eines anderen Mitgliedstaates“ eine Sicherheitsbehörde eines anderen Mitgliedstaates nach Artikel 16 der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über Eisenbahnsicherheit (ABl. L 138 vom 26.5.2016, S. 102; L 59 vom 7.3.2017, S. 41; L 110 vom 30.4.2018, S. 141; L 317 vom 9.12.2019, S. 114) in der jeweils geltenden Fassung;
 
-6.
+6. „Triebfahrzeugführerschein“ die von einer zuständigen Behörde erteilte Fahrerlaubnis nach Artikel 4 Absatz 1 Buchstabe a der Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über die Zertifizierung von Triebfahrzeugführern, die Lokomotiven und Züge im Eisenbahnsystem in der Gemeinschaft führen (ABl. L 315 vom 3.12.2007, S. 51), die zuletzt durch die Verordnung (EU) 2019/554 (ABl. L 97 vom 8.4.2019, S. 1) geändert worden ist;
 
-7.
+7. „Technische Spezifikationen für die Interoperabilität“ Spezifikationen im Sinne des Kapitels II der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Interoperabilität des Eisenbahnsystems der Europäischen Union (ABl. L 138 vom 26.5.2016, S. 44; L 303 vom 17.9.2020, S. 23; L 458 vom 22.12.2021, S. 539) in der jeweils geltenden Fassung, der Richtlinie 2008/57/EG des Europäischen Parlaments und des Rates vom 17. Juni 2008 über die Interoperabilität des Eisenbahnsystems in der Gemeinschaft (ABl. L 191 vom 18.7.2008, S. 1; L 103 vom 22.4.2015, S. 11), die zuletzt durch die Richtlinie 2014/106/EU (ABl. L 355 vom 12.12.2014, S. 42) geändert worden ist, der Richtlinie 96/48/EG des Rates vom 23. Juli 1996 über die Interoperabilität des transeuropäischen Hochgeschwindigkeitsbahnsystems (ABl. L 235 vom 17.9.1996, S. 6) oder der Richtlinie 2001/16/EG des Europäischen Parlaments und des Rates vom 19. März 2001 über die Interoperabilität des konventionellen transeuropäischen Eisenbahnsystems (ABl. L 110 vom 20.4.2001, S. 1), die jeweils zuletzt durch die Richtlinie 2007/32/EG (ABl. L 141 vom 2.6.2007, S. 63) geändert worden sind, die für jedes Teilsystem oder Teile davon im Hinblick auf die Erfüllung der grundlegenden Anforderungen gelten und die Interoperabilität gewährleisten;
 
-8.
+8. „Rangierfahrt“ Bewegen von Fahrzeugen im Bahnbetrieb, soweit es sich nicht um eine Zugfahrt entsprechend § 34 Absatz 1 der Eisenbahn-Bau- und Betriebsordnung handelt; Fahrten im Baugleis sind stets Rangierfahrten.
 
 ### § 3 — Fahrberechtigung
 
-(1) Wer ein Triebfahrzeug eigenständig führt, bedarf der Fahrberechtigung. Sie ist durch nachzuweisen.
+(1) Wer ein Triebfahrzeug eigenständig führt, bedarf der Fahrberechtigung. Sie ist durch
 
-1.
+1. einen Triebfahrzeugführerschein nach Anlage 1, der die persönlichen Daten des Triebfahrzeugführers, die ausstellende Behörde und die Gültigkeitsdauer enthält, und
 
-2.
+2. eine Zusatzbescheinigung nach Anlage 2, in der festgelegt ist, mit welchen Betriebsverfahren, Zugbeeinflussungssystemen und Signalsystemen der Triebfahrzeugführer auf öffentlichen Schienenwegen (Infrastrukturen) welche Fahrzeuge führen darf,
+
+nachzuweisen.
 
 (2) Die Zusatzbescheinigung nach Absatz 1 Satz 2 Nummer 2 wird für folgende Klassen erteilt:
 
-1.
+1. Klasse A: Rangierfahrten und
 
-2.
+2. Klasse B: Zugfahrten im Personen- und Güterverkehr.
 
-(3) Ein Triebfahrzeugführer darf abweichend von Absatz 1 Satz 2 Nummer 2 Triebfahrzeuge führen und Infrastrukturen befahren, wenn er den Zug unter Aufsicht und nach Weisung eines Triebfahrzeugführers führt, der die erforderliche Zusatzbescheinigung besitzt, und Der Unternehmer entscheidet, ob ein Triebfahrzeugführer nach Satz 1 im Einzelfall ein Triebfahrzeug führen soll.
+(3) Ein Triebfahrzeugführer darf abweichend von Absatz 1 Satz 2 Nummer 2 Triebfahrzeuge führen und Infrastrukturen befahren, wenn er den Zug unter Aufsicht und nach Weisung eines Triebfahrzeugführers führt, der die erforderliche Zusatzbescheinigung besitzt, und
 
-1.
+1. es sich um eine vom Eisenbahninfrastrukturunternehmen festgelegte Umleitung von Zügen auf Grund von Bau- und Instandhaltungsarbeiten an der Infrastruktur oder auf Grund von Betriebsstörungen handelt;
 
-2.
+2. ein Ersatztriebfahrzeug nach einem unterwegs aufgetretenen Schaden an dem ursprünglich eingesetzten Triebfahrzeug gestellt wird;
 
-3.
+3. es sich um Sonderfahrten mit Fahrzeugen, die ausschließlich für historische Zwecke genutzt werden, handelt oder
 
-4.
+4. ein neues Triebfahrzeug ausgeliefert oder vorgeführt wird.
+
+Der Unternehmer entscheidet, ob ein Triebfahrzeugführer nach Satz 1 im Einzelfall ein Triebfahrzeug führen soll.
 
 (4) Der Triebfahrzeugführerschein und die Zusatzbescheinigung sind beim Führen von Triebfahrzeugen mitzuführen und berechtigten Personen auf Verlangen zur Prüfung auszuhändigen.
 
@@ -72,29 +76,35 @@ Im Sinne dieser Verordnung bedeutet:
 
 ### § 5 — Voraussetzungen
 
-(1) Die zuständige Behörde erteilt den Triebfahrzeugführerschein nach Anlage 1 oder den vorläufigen Führerschein nach Anlage 3, wenn der Bewerber Abweichend von Satz 1 Nummer 1 wird Bewerbern, die mindestens 18 Jahre alt sind, ein Triebfahrzeugführerschein für den Einsatz auf Schienenwegen öffentlicher Eisenbahninfrastrukturunternehmen auf dem Gebiet der Bundesrepublik Deutschland ausgestellt, wenn die erforderliche geistige Eignung durch Vorlage des Ergebnisses eines medizinisch-psychologischen Gutachtens nachgewiesen ist. Die Untersuchung nach Satz 1 Nummer 3 kann auch unter Aufsicht eines nach § 16 anerkannten Arztes und die Untersuchung nach Satz 1 Nummer 4 unter Aufsicht eines nach § 16 anerkannten Psychologen durchgeführt worden sein. Sofern der Bewerber eine Prüfung nach § 10 der Verordnung über die Berufsausbildung zum Eisenbahner im Betriebsdienst/zur Eisenbahnerin im Betriebsdienst vom 15. Juli 2004 (BGBl. I S. 1626), die durch Artikel 1 der Verordnung vom 31. August 2016 (BGBl. I S. 2138) geändert worden ist, oder nach § 7 Absatz 1 der Lokführer- und Transportausbildungsverordnung bestanden hat, gilt dies als Nachweis des Erfüllens der Voraussetzung des Satzes 1 Nummer 5. Die erforderliche Zuverlässigkeit ist insbesondere dann nicht gegeben, wenn der Bewerber an einer Suchtkrankheit leidet oder erheblich oder wiederholt gegen verkehrsrechtliche Vorschriften verstoßen hat.
+(1) Die zuständige Behörde erteilt den Triebfahrzeugführerschein nach Anlage 1 oder den vorläufigen Führerschein nach Anlage 3, wenn der Bewerber
 
-1.
+1. mindestens 20 Jahre alt ist;
 
-2.
+2. eine Schulausbildung im Sekundarbereich I erfolgreich abgeschlossen hat;
 
-3.
+3. nach dem Ergebnis einer Untersuchung durch einen nach § 16 anerkannten Arzt, die sich mindestens auf die in Anlage 4 Unterabschnitt 2.1 aufgeführten Themen erstreckt hat, gesundheitlich geeignet ist;
 
-4.
+4. nach dem Ergebnis einer Untersuchung durch einen nach § 16 anerkannten Psychologen, die sich mindestens auf die in Anlage 4 Unterabschnitt 2.2 aufgeführten Themen erstreckt hat, psychologisch geeignet ist;
 
-5.
+5. seine allgemeinen Fachkenntnisse im Rahmen einer Prüfung nachgewiesen hat, die mindestens die in Anlage 5 aufgeführten allgemeinen Themen umfasst;
 
-6.
+6. für seine Tätigkeit zuverlässig ist.
 
-(2) Der Unternehmer darf die Zusatzbescheinigung nach Anlage 2 nur ausstellen, wenn der Triebfahrzeugführer Sofern Teile einer bestandenen Prüfung nach § 10 der Verordnung über die Berufsausbildung zum Eisenbahner im Betriebsdienst/zur Eisenbahnerin im Betriebsdienst vom 15. Juli 2004 (BGBl. I S. 1626), die durch Artikel 1 der Verordnung vom 31. August 2016 (BGBl. I S. 2138) geändert worden ist, oder nach § 7 Absatz 1 der Lokführer- und Transportausbildungsverordnung inhaltsgleich mit Teilen einer Prüfung nach Satz 1 Nummer 2 oder 3 sind, gilt für diese Prüfungsteile die Prüfung nach Satz 1 Nummer 2 oder 3 als bestanden. Die Prüfung nach Satz 1 Nummer 3 muss mindestens die in Anlage 7 Abschnitt 1 bis 5 aufgeführten Themen und erforderlichenfalls auch die Sprachkenntnisse nach Anlage 7 Abschnitt 6 umfassen, wobei der Nachweis der Sprachkenntnis für Infrastrukturen mit Betriebssprache Deutsch mit Vorlage eines in deutscher Sprache abgelegten Schulabschlusses nach Absatz 1 Satz 1 Nummer 2 oder mit Vorlage eines Zertifikats Deutsch auf dem Niveau B 1 des Gemeinsamen europäischen Referenzrahmens für Sprachen als erbracht gilt. Für den Einsatz auf Infrastrukturen mit einer anderen Betriebssprache als Deutsch ist für Triebfahrzeugführer, die die andere Betriebssprache nach den Vorschriften des Mitgliedstaates, in denen diese Sprache Amtssprache ist, als Muttersprache beherrschen, der Nachweis der Sprachkenntnisse durch eine Prüfung nicht erforderlich.
+Abweichend von Satz 1 Nummer 1 wird Bewerbern, die mindestens 18 Jahre alt sind, ein Triebfahrzeugführerschein für den Einsatz auf Schienenwegen öffentlicher Eisenbahninfrastrukturunternehmen auf dem Gebiet der Bundesrepublik Deutschland ausgestellt, wenn die erforderliche geistige Eignung durch Vorlage des Ergebnisses eines medizinisch-psychologischen Gutachtens nachgewiesen ist. Die Untersuchung nach Satz 1 Nummer 3 kann auch unter Aufsicht eines nach § 16 anerkannten Arztes und die Untersuchung nach Satz 1 Nummer 4 unter Aufsicht eines nach § 16 anerkannten Psychologen durchgeführt worden sein. Sofern der Bewerber eine Prüfung nach § 10 der Verordnung über die Berufsausbildung zum Eisenbahner im Betriebsdienst/zur Eisenbahnerin im Betriebsdienst vom 15. Juli 2004 (BGBl. I S. 1626), die durch Artikel 1 der Verordnung vom 31. August 2016 (BGBl. I S. 2138) geändert worden ist, oder nach § 7 Absatz 1 der Lokführer- und Transportausbildungsverordnung bestanden hat, gilt dies als Nachweis des Erfüllens der Voraussetzung des Satzes 1 Nummer 5. Die erforderliche Zuverlässigkeit ist insbesondere dann nicht gegeben, wenn der Bewerber an einer Suchtkrankheit leidet oder erheblich oder wiederholt gegen verkehrsrechtliche Vorschriften verstoßen hat.
 
-1.
+(2) Der Unternehmer darf die Zusatzbescheinigung nach Anlage 2 nur ausstellen, wenn der Triebfahrzeugführer
 
-2.
+1. Inhaber eines Triebfahrzeugführerscheins ist;
 
-3.
+2. durch eine bestandene Prüfung über mindestens die in Anlage 6 aufgeführten allgemeinen Themen seine Kenntnisse und seine Befähigung zum Führen der betreffenden Fahrzeuge nachgewiesen hat;
 
-4.
+3. eine Prüfung seiner Kenntnisse über die Betriebsverfahren, Zugbeeinflussungssysteme und Signalsysteme derjenigen Infrastrukturen bestanden hat, für die die Befähigung in der Zusatzbescheinigung angestrebt wird;
+
+4. vom Unternehmer entsprechend dessen Sicherheitsmanagementsystems geschult ist.
+
+Sofern Teile einer bestandenen Prüfung nach § 10 der Verordnung über die Berufsausbildung zum Eisenbahner im Betriebsdienst/zur Eisenbahnerin im Betriebsdienst vom 15. Juli 2004 (BGBl. I S. 1626), die durch Artikel 1 der Verordnung vom 31. August 2016 (BGBl. I S. 2138) geändert worden ist, oder nach § 7 Absatz 1 der Lokführer- und Transportausbildungsverordnung inhaltsgleich mit Teilen einer Prüfung nach Satz 1 Nummer 2 oder 3 sind, gilt für diese Prüfungsteile die Prüfung nach Satz 1 Nummer 2 oder 3 als bestanden. Die Prüfung nach Satz 1 Nummer 3 muss mindestens die in Anlage 7 Abschnitt 1 bis 5 aufgeführten Themen und erforderlichenfalls auch die Sprachkenntnisse nach Anlage 7 Abschnitt 6 umfassen, wobei der Nachweis der Sprachkenntnis für Infrastrukturen mit Betriebssprache Deutsch mit Vorlage eines in deutscher Sprache abgelegten Schulabschlusses nach Absatz 1 Satz 1 Nummer 2 oder mit Vorlage eines Zertifikats Deutsch auf dem Niveau B 1 des Gemeinsamen europäischen Referenzrahmens für Sprachen als erbracht gilt. Für den Einsatz auf Infrastrukturen mit einer anderen Betriebssprache als Deutsch ist für Triebfahrzeugführer, die die andere Betriebssprache nach den Vorschriften des Mitgliedstaates, in denen diese Sprache Amtssprache ist, als Muttersprache beherrschen, der Nachweis der Sprachkenntnisse durch eine Prüfung nicht erforderlich.
+
+Amtlicher Hinweis: Dieser Referenzrahmen ist erschienen unter dem Titel „Gemeinsamer europäischer Referenzrahmen für Sprachen: lernen, lehren, beurteilen, Begleitband", ISBN: 978-3-12-676999-0, © Ernst Klett Sprachen GmbH, Stuttgart, 2020.
 
 ### § 6 — Ausbildung
 
@@ -112,11 +122,13 @@ Im Sinne dieser Verordnung bedeutet:
 
 ### § 7 — Prüfungen
 
-(1) Die Prüfung für den Triebfahrzeugführerschein besteht aus einer theoretischen Prüfung mit schriftlichem und mündlichem Teil und die Prüfungen für die Zusatzbescheinigung bestehen jeweils aus einer theoretischen Prüfung mit schriftlichem und mündlichem Teil sowie einer praktischen Prüfung mit einer Prüfungsfahrt. Für den erstmaligen Erwerb der Zusatzbescheinigung Klasse B besteht die praktische Prüfung zusätzlich zu Satz 1 aus einer Prüfung unter Einsatz eines Simulators nach Anlage 8, bei der die Anwendung der Betriebsvorschriften und das Verhalten des Prüflings in besonderen und seltenen Betriebssituationen geprüft werden. In den übrigen Fällen der praktischen Prüfung sollen Simulatoren zum Einsatz kommen. Abweichend von den Sätzen 1 und 3 besteht die Prüfung für die Zusatzbescheinigung Wenn der Prüfling im Rahmen der Triebfahrzeugführerschein-Prüfung vergleichbare Prüfungsbestandteile erfolgreich abgelegt hat, sollen diese für die Prüfung der Zusatzbescheinigung anerkannt werden.
+(1) Die Prüfung für den Triebfahrzeugführerschein besteht aus einer theoretischen Prüfung mit schriftlichem und mündlichem Teil und die Prüfungen für die Zusatzbescheinigung bestehen jeweils aus einer theoretischen Prüfung mit schriftlichem und mündlichem Teil sowie einer praktischen Prüfung mit einer Prüfungsfahrt. Für den erstmaligen Erwerb der Zusatzbescheinigung Klasse B besteht die praktische Prüfung zusätzlich zu Satz 1 aus einer Prüfung unter Einsatz eines Simulators nach Anlage 8, bei der die Anwendung der Betriebsvorschriften und das Verhalten des Prüflings in besonderen und seltenen Betriebssituationen geprüft werden. In den übrigen Fällen der praktischen Prüfung sollen Simulatoren zum Einsatz kommen. Abweichend von den Sätzen 1 und 3 besteht die Prüfung für die Zusatzbescheinigung
 
-1.
+1. für weitere Fahrzeugbaureihen aus einer vereinfachten Prüfung in Form einer praktischen Prüfung mit einer Prüfungsfahrt und
 
-2.
+2. für Fahrzeugbaureihen, die sich nur in einzelnen Merkmalen von Fahrzeugbaureihen unterscheiden, die bereits in der Zusatzbescheinigung aufgeführt sind, in Form einer theoretischen Prüfung mit mündlichem Teil.
+
+Wenn der Prüfling im Rahmen der Triebfahrzeugführerschein-Prüfung vergleichbare Prüfungsbestandteile erfolgreich abgelegt hat, sollen diese für die Prüfung der Zusatzbescheinigung anerkannt werden.
 
 (2) Zwischen dem Abschluss der Ausbildung und dem Ablegen der theoretischen Prüfung sollen nicht mehr als sechs Monate liegen. Die praktische Prüfung muss innerhalb von sechs Monaten nach Bestehen der theoretischen Prüfung erfolgreich abgeschlossen sein. Die zuständige Behörde kann wegen außergewöhnlicher Umstände, die der Prüfling nicht zu vertreten hat, Ausnahmen von der Frist nach Satz 2 genehmigen. Die Genehmigung ist zu befristen. Sie gilt längstens für zwölf Monate. Sie kann bei Fortbestehen der außergewöhnlichen Umstände, die der Prüfling nicht zu vertreten hat, um jeweils längstens zwölf Monate verlängert werden.
 
@@ -214,13 +226,13 @@ Im Sinne dieser Verordnung bedeutet:
 
 (5) Der Unternehmer hat unverzüglich eine Überprüfung oder eine Untersuchung des Triebfahrzeugführers nach Absatz 1 Satz 1, Absatz 2 Satz 2 oder Absatz 4 Satz 1 anzuordnen, wenn
 
-1.
+1. der Triebfahrzeugführer eine Überprüfung oder eine Untersuchung nach Absatz 1 Satz 1 oder Absatz 2 versäumt hat,
 
-2.
+2. der Triebfahrzeugführer eine Überprüfung nach Absatz 4 Satz 1 versäumt hat,
 
-3.
+3. der Unternehmer Zweifel am Vorliegen der Voraussetzungen für die Erteilung eines Triebfahrzeugführerscheins aufgrund von Tatsachen hat oder
 
-4.
+4. der Unternehmer Zweifel am Vorliegen der Voraussetzungen für die Ausstellung einer Zusatzbescheinigung aufgrund von Tatsachen hat.
 
 (6) Der Unternehmer teilt der zuständigen Behörde das Ergebnis der Überprüfung der allgemeinen Fachkenntnisse oder der Untersuchung nach Absatz 1 Satz 1, Absatz 2 und 5 Nummer 1 und 3 innerhalb eines Monats nach Abschluss der Überprüfung oder der Untersuchung mit.
 
@@ -232,9 +244,9 @@ Im Sinne dieser Verordnung bedeutet:
 
 (3) Ein Unternehmer hat die zuständige Behörde unverzüglich zu unterrichten, wenn er Kenntnis davon hat, dass
 
-1.
+1. ein Triebfahrzeugführer die Voraussetzungen für die Erteilung eines Triebfahrzeugführerscheins nicht mehr erfüllt oder
 
-2.
+2. eine Arbeitsunfähigkeit von mehr als drei Monaten vorliegt.
 
 (4) Hat ein Triebfahrzeugführer Erkenntnisse, dass auf Grund seines Gesundheitszustands Zweifel an seiner beruflichen Eignung bestehen können, so hat er unverzüglich den Unternehmer zu unterrichten.
 
@@ -256,43 +268,43 @@ Im Sinne dieser Verordnung bedeutet:
 
 (2) Die zuständige Behörde erkennt eine Person auf deren Antrag als Ausbilder an, wenn sie
 
-1.
+1. über die erforderlichen pädagogischen Kenntnisse und Fähigkeiten verfügt,
 
-2.
+2. über die erforderliche Einrichtung und Ausrüstung für die angebotene Ausbildung verfügt,
 
-3.
+3. für die theoretische Ausbildung ein Studium der Ingenieurwissenschaft mindestens an einer Fachhochschule oder Berufsakademie absolviert oder entsprechende Fachkenntnis durch eine mindestens dreijährige berufliche Tätigkeit in dem zu unterrichtenden Fachgebiet erlangt hat,
 
-4.
+4. für die praktische Ausbildung Triebfahrzeugführer mit mindestens dreijähriger Berufserfahrung innerhalb der letzten zehn Jahre ist sowie einen Triebfahrzeugführerschein und eine Zusatzbescheinigung besitzt, die den Gegenstand der Ausbildung abdeckt,
 
-5.
+5. für die Sprachausbildung über deutsche Sprachkenntnisse auf dem Niveau B 2 des Gemeinsamen europäischen Referenzrahmens für Sprachen und über die besonderen eisenbahnbezogenen Sprachkenntnisse verfügt,
 
-6.
+6. die Organisation der angebotenen Ausbildung, wie Inhalt, Organisation und Umfang der Lehrgänge, darlegt,
 
-7.
+7. Systeme zur Erfassung der Ausbildungstätigkeiten, einschließlich der Daten zu Teilnehmenden, zur Anzahl und zum Zweck der Lehrgänge, bereitstellt,
 
-8.
+8. über ein dem Qualitätsmanagementsystem vergleichbares Verfahren verfügt, mit dem sichergestellt wird, dass die Ausbildung den Anforderungen nach § 6 genügt,
 
-9.
+9. darlegt, dass und wie sie sich fortlaufend weiterbilden wird,
 
-10.
+10. zuverlässig ist.
 
 (3) Die zuständige Behörde erkennt eine Stelle auf deren Antrag als Ausbildungsstelle an, wenn
 
-1.
+1. für sie Ausbildungspersonal tätig ist, das über die erforderlichen pädagogischen Kenntnisse und Fähigkeiten verfügt,
 
-2.
+2. sie über die erforderliche Einrichtung und Ausrüstung für die angebotene Ausbildung verfügt,
 
-3.
+3. sie durch ein Kompetenzmanagementsystem sicherstellt, dass das für sie tätige Ausbildungspersonal den Anforderungen nach Absatz 2 Satz 1 Nummer 3, 4, 5 und 10 genügt,
 
-4.
+4. sie die Organisation der angebotenen Ausbildung, wie Inhalt, Organisation und Umfang der Lehrgänge, darlegt,
 
-5.
+5. sie Systeme zur Erfassung der Ausbildungstätigkeiten, einschließlich der Daten zu Teilnehmenden, zum Ausbildungspersonal, zur Anzahl und zum Zweck der Lehrgänge, bereitstellt,
 
-6.
+6. sie über ein Qualitätsmanagementsystem verfügt,
 
-7.
+7. sie darlegt, dass und wie sich ihr Ausbildungspersonal fortlaufend weiterbilden wird,
 
-8.
+8. die zu ihrer gesetzlichen Vertretung berufenen Personen zuverlässig sind.
 
 ### § 14a — Antrag auf Anerkennung als Ausbilder oder als Ausbildungsstelle für Triebfahrzeugführer; Antrag auf Verlängerung oder Änderung der Anerkennung
 
@@ -300,13 +312,13 @@ Im Sinne dieser Verordnung bedeutet:
 
 (2) Anträge können für die folgenden Teilbereiche gestellt werden:
 
-1.
+1. allgemeine Fachkenntnisse nach § 5 Absatz 1 Satz 1 Nummer 5,
 
-2.
+2. fahrzeugbezogene Fachkenntnisse nach § 5 Absatz 2 Satz 1 Nummer 2,
 
-3.
+3. infrastrukturbezogene Fachkenntnisse nach § 5 Absatz 2 Satz 1 Nummer 3 und Satz 3,
 
-4.
+4. Sprachkenntnisse nach § 5 Absatz 2 Satz 3.
 
 (3) Ist der Antragsteller eine Stelle, so gibt diese im Antrag die für sie tätigen Ausbilder und die von ihr betriebenen Ausbildungsstätten an.
 
@@ -334,59 +346,59 @@ Die zuständige Behörde erkennt eine Person oder eine Stelle auf deren Antrag a
 
 (2) Die zuständige Behörde erkennt eine Person auf deren Antrag als Prüfer an, wenn sie
 
-1.
+1. die erforderlichen Vorkehrungen getroffen hat, um ihre notwendige Unabhängigkeit im Sinne von § 7 Absatz 3 Satz 4 und 5, Unparteilichkeit und Weisungsfreiheit sicherzustellen,
 
-2.
+2. über ein dem Qualitätsmanagementsystem vergleichbares Verfahren verfügt,
 
-3.
+3. mindestens 26 Jahre alt ist,
 
-4.
+4. über die körperlichen Voraussetzungen und die pädagogischen Kenntnisse und Fähigkeiten für die Mitwirkung im Prüfungswesen verfügt,
 
-5.
+5. insgesamt mindestens vier Jahre innerhalb der letzten fünf Jahre vor Antragstellung im Eisenbahnbetriebsdienst tätig war und über eine der folgenden Ausbildungen oder entsprechende Berufserfahrung verfügt:
 
-a)
+a) Abschluss eines Studiums des Bauingenieurwesens, des Maschinenbaus, der Elektrotechnik, einer vergleichbaren Ingenieurwissenschaft oder einer Ingenieurwissenschaft des Verkehrswesens an einer
 
-aa)
+aa) deutschen wissenschaftlichen Hochschule,
 
-bb)
+bb) deutschen staatlichen oder staatlich anerkannten Fachhochschule oder
 
-cc)
+cc) ausländischen Hochschule oder Fachhochschule, die von der Zentralstelle für Ausländisches Bildungswesen im Sekretariat der Kultusministerkonferenz als gleichwertig anerkannt ist,
 
-b)
+b) eine Tätigkeit als Leitender oder Aufsichtführender im Betrieb der Bahn nach § 47 Absatz 1 Nummer 1 der Eisenbahn-Bau- und Betriebsordnung mit einer Dauer von insgesamt mindestens einem Jahr,
 
-c)
+c) eine Tätigkeit als Eisenbahnbetriebsleiter oder
 
-d)
+d) eine Tätigkeit als Triebfahrzeugführerausbilder mit einer Dauer von insgesamt mindestens drei Jahren,
 
-6.
+6. als Prüfer der praktischen Fachkenntnisse
 
-a)
+a) einen Triebfahrzeugführerschein und eine Zusatzbescheinigung besitzt und
 
-b)
+b) über eine Berufspraxis als Triebfahrzeugführer von mindestens vierjähriger Dauer innerhalb der letzten fünf Jahre vor Antragstellung verfügt,
 
-7.
+7. über deutsche Sprachkenntnisse auf dem Niveau B 2 des Gemeinsamen europäischen Referenzrahmens für Sprachen verfügt,
 
-8.
+8. über umfassende Kenntnisse der einschlägigen Prüfungsmethoden und Prüfungsgegenstände verfügt,
 
-9.
+9. darlegt, dass und wie sie ihre Kompetenzen bezüglich der von ihr abgedeckten Prüfungsgegenstände auf dem aktuellen Stand hält,
 
-10.
+10. mit der Zulassungsregelung für Triebfahrzeugführer vertraut ist,
 
-11.
+11. zuverlässig ist,
 
-12.
+12. ein Prüfungsverfahren darlegt, das den Regelungen dieser Verordnung und der Triebfahrzeugführerschein-Prüfungsverordnung genügt.
 
 (3) Die zuständige Behörde erkennt eine Stelle auf deren Antrag als Prüfstelle an, wenn
 
-1.
+1. sie die erforderlichen Vorkehrungen getroffen hat, um die notwendige Unabhängigkeit im Sinne von § 7 Absatz 3 Satz 4 und 5, Unparteilichkeit und Weisungsfreiheit der für sie tätigen Prüfer sicherzustellen,
 
-2.
+2. sie über ein Qualitätsmanagementsystem verfügt,
 
-3.
+3. sie sicherstellt, dass das für sie tätige Prüfpersonal den Anforderungen nach Absatz 2 Satz 1 Nummer 3 bis 11 genügt,
 
-4.
+4. die zu ihrer gesetzlichen Vertretung berufenen Personen zuverlässig sind,
 
-5.
+5. sie ein Prüfungsverfahren darlegt, das den Regelungen dieser Verordnung und der Triebfahrzeugführerschein-Prüfungsverordnung genügt.
 
 ### § 15a — Antrag auf Anerkennung als Prüfer oder als Prüfstelle für Triebfahrzeugführer; Antrag auf Verlängerung oder Änderung der Anerkennung
 
@@ -412,31 +424,31 @@ Die Anerkennung als Prüfer oder als Prüfstelle ist zu befristen. Sie gilt län
 
 (2) Die zuständige Behörde erkennt einen Arzt auf dessen Antrag als Arzt für die Durchführung von Untersuchungen nach Anlage 4 Unterabschnitt 2.1 und 3.1 an, wenn er
 
-1.
+1. berechtigt ist, die Gebietsbezeichnung „Arbeitsmedizin“ oder die Zusatzbezeichnung „Betriebsmedizin“ zu führen, oder als Arzt in einer Begutachtungsstelle für Fahreignung gemäß § 11 Absatz 2 Satz 3 Nummer 5 der Fahrerlaubnis-Verordnung tätig ist,
 
-2.
+2. über eine mindestens einjährige Berufserfahrung im Bereich Schienenverkehr innerhalb der letzten drei Jahre vor Antragstellung verfügt,
 
-3.
+3. zuverlässig ist und
 
-4.
+4. über ein dem Qualitätsmanagementsystem vergleichbares Verfahren verfügt.
 
 (3) Die zuständige Behörde erkennt einen Psychologen auf dessen Antrag als Psychologen für die Durchführung von Untersuchungen nach Anlage 4 Unterabschnitt 2.2 und 3.2 an, wenn er
 
-1.
+1. einen Abschluss eines Hochschulstudiums als Diplom-Psychologe oder einen gleichwertigen Master-Abschluss in Psychologie nachweist oder über die Anerkennung als „Fachpsychologe für Verkehrspsychologie“ verfügt,
 
-2.
+2. über eine mindestens einjährige Berufserfahrung im Bereich Schienenverkehr innerhalb der letzten drei Jahre vor Antragstellung verfügt,
 
-3.
+3. zuverlässig ist und
 
-4.
+4. über ein dem Qualitätsmanagementsystem vergleichbares Verfahren verfügt.
 
 (4) Die zuständige Behörde erkennt eine Stelle auf deren Antrag als zuständige Stelle für die Durchführung von Untersuchungen nach Anlage 4 Unterabschnitt 2.1, 2.2, 3.1 oder 3.2 an, wenn
 
-1.
+1. für sie Ärzte oder Psychologen tätig sind, die die für sie geltenden Anforderungen nach Absatz 2 Nummer 1 bis 3 oder Absatz 3 Nummer 1 bis 3 erfüllen,
 
-2.
+2. die zu ihrer gesetzlichen Vertretung berufenen Personen zuverlässig sind und
 
-3.
+3. sie über ein Qualitätsmanagementsystem verfügt.
 
 (5) Wenn sich Inhalte von Rechtsvorschriften zum Triebfahrzeugführerschein ändern, die anerkannte Ärzte und Psychologen betreffen, sind diese auf Verlangen der zuständigen Behörde verpflichtet, an einer von der Behörde organisierten Fortbildung teilzunehmen.
 
@@ -458,25 +470,25 @@ Die Anerkennung als Prüfer oder als Prüfstelle ist zu befristen. Sie gilt län
 
 (1) Die zuständige Behörde führt ein Register der von ihr nach den §§ 14, 14d, 15 und 16 anerkannten Personen und Stellen. Das Register muss die folgenden Angaben enthalten:
 
-1.
+1. Name und Anschrift sowie
 
-2.
+2. die Teilbereiche und gegebenenfalls die Sprachen, auf die sich die Anerkennung erstreckt.
 
 (2) Die zuständige Behörde veröffentlicht auf ihrer Internetseite das Register nach Absatz 1. Personenbezogene Daten werden nur veröffentlicht, wenn eine entsprechende Einwilligung vorliegt.
 
-(3) Die Anerkennung nach den §§ 14, 14d und 16 ist zu widerrufen, wenn die Anerkennungsvoraussetzungen nicht mehr vorliegen. Die Anerkennung nach § 15 ist zu widerrufen, wenn
+(3) Die Anerkennung nach den §§ 14, 14d und 16 ist zu widerrufen, wenn die Anerkennungsvoraussetzungen nicht mehr vorliegen. Die Anerkennung nach § 15 ist zu widerrufen, wenn
 
-1.
+1. die Anerkennungsvoraussetzungen nicht mehr vorliegen oder
 
-2.
+2. die Unabhängigkeit oder die Unparteilichkeit nicht oder nicht mehr vorliegt.
 
 (4) Die Anerkennung nach den §§ 14, 14d, 15 und 16 kann widerrufen werden, wenn die anerkannte Person oder die anerkannte Stelle gegen eine der folgenden Vorschriften verstoßen hat:
 
-1.
+1. § 6 oder § 7 oder
 
-2.
+2. § 3, § 5, § 7, § 9, § 10, § 14, § 17, § 18 oder § 22 der Triebfahrzeugführerschein-Prüfungsverordnung.
 
-(5) Die Rücknahme und der Widerruf der Anerkennung nach den §§ 48 und 49 des Verwaltungsverfahrensgesetzes bleiben neben den Absätzen 3 und 4 anwendbar.
+(5) Die Rücknahme und der Widerruf der Anerkennung nach den §§ 48 und 49 des Verwaltungsverfahrensgesetzes bleiben neben den Absätzen 3 und 4 anwendbar.
 
 (6) Die anerkannte Person und die anerkannte Stelle haben die zuständige Behörde unverzüglich über den Wegfall von Anerkennungsvoraussetzungen zu informieren.
 
@@ -530,35 +542,35 @@ Die Anerkennung als Prüfer oder als Prüfstelle ist zu befristen. Sie gilt län
 
 (2) Ordnungswidrig im Sinne des § 28 Absatz 1 Nummer 6 Buchstabe c des Allgemeinen Eisenbahngesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. ohne Fahrberechtigung nach § 3 Absatz 1 Satz 1 ein Triebfahrzeug führt,
 
-2.
+2. entgegen § 5 Absatz 2 Satz 1 eine Zusatzbescheinigung ausstellt,
 
-3.
+3. entgegen § 9 Absatz 4 eine Zusatzbescheinigung nicht oder nicht rechtzeitig ändert,
 
-4.
+4. entgegen § 10 Absatz 4 Satz 1 ein Register nicht, nicht richtig oder nicht vollständig führt und nicht dafür sorgt, dass ein Register geführt wird,
 
-5.
+5. entgegen § 10 Absatz 6 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt,
 
-6.
+6. entgegen § 11 Absatz 1 Satz 1 oder Absatz 4 Satz 1 nicht sicherstellt, dass sich ein Triebfahrzeugführer einer dort genannten Überprüfung oder Untersuchung unterzieht,
 
-7.
+7. entgegen § 11 Absatz 6 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-8.
+8. entgegen § 12 Absatz 1 einen Triebfahrzeugführer einsetzt,
 
-9.
+9. entgegen § 12 Absatz 4 eine Unterrichtung nicht oder nicht rechtzeitig vornimmt,
 
-10.
+10. entgegen § 12 Absatz 5 Satz 1 eine Untersuchung nicht oder nicht rechtzeitig anordnet,
 
-11.
+11. entgegen § 13 Absatz 1 die zuständige Behörde nicht oder nicht rechtzeitig in Kenntnis setzt,
 
-12.
+12. ohne Anerkennung nach § 15 Absatz 1 einen Triebfahrzeugführer prüft,
 
-13.
+13. ohne Anerkennung nach § 16 Absatz 1 eine dort genannte Untersuchung durchführt,
 
-14.
+14. entgegen § 17 Absatz 6 eine dort genannte Information nicht oder nicht rechtzeitig gibt oder
 
-15.
+15. einer vollziehbaren Anordnung nach § 19b Absatz 3 oder § 19c Absatz 1 Satz 3 oder Absatz 2 Satz 1 zweiter Halbsatz zuwiderhandelt.
 
 ## Sechster Abschnitt: Schlussbestimmungen
 
@@ -566,11 +578,13 @@ Die Anerkennung als Prüfer oder als Prüfstelle ist zu befristen. Sie gilt län
 
 (1) Für Triebfahrzeugführer, die ihre Fahrberechtigung oder ihre Erlaubnis nach der Eisenbahnfahrzeug-Führerschein-Richtlinie des Verbandes Deutscher Verkehrsunternehmen vor dem 1. Januar 2016 erlangt haben, ist die Anlage 4 in der bis zum 31. Dezember 2015 geltenden Fassung weiter anzuwenden.
 
-(2) Für gelten die Verpflichtungen dieser Verordnung ab dem 6. Dezember 2022. Triebfahrzeugführer, denen Erlaubnisse nach der Eisenbahnfahrzeug-Führerschein-Richtlinie des Verbandes Deutscher Verkehrsunternehmen erteilt worden sind, dürfen ihre berufliche Tätigkeit auf Grund ihrer Erlaubnisse bis zum Ablauf des 6. Dezember 2022 weiter ausüben. Die zuständige Behörde stellt für Triebfahrzeugführer nach Satz 1 Nummer 1 die Erlaubnisse nach der Eisenbahnfahrzeug-Führerschein-Richtlinie des Verbandes Deutscher Verkehrsunternehmen auf einen Triebfahrzeugführerschein nach dieser Verordnung um, soweit bis zum Ablauf des 6. Dezember 2021 ein Antrag auf Umstellung gestellt wird. In den Fällen des Satzes 3 gilt die Frist nach § 8 Absatz 3 nicht. Die zuständige Behörde berücksichtigt bei ihrer Entscheidung die gesamten beruflichen Befähigungen, die der Triebfahrzeugführer erworben hat.
+(2) Für
 
-1.
+1. Triebfahrzeugführer, die Triebfahrzeuge auf öffentlichen Eisenbahninfrastrukturen für Eisenbahnen bewegen, die auf Grund des § 7a oder des § 7c des Allgemeinen Eisenbahngesetzes in der Fassung vom 29. März 2019 (BGBl. I S. 347) erstmalig einer Sicherheitsbescheinigung oder einer Sicherheitsgenehmigung bedürfen, und
 
-2.
+2. Unternehmer, die auf Grund des § 7a oder des § 7c des Allgemeinen Eisenbahngesetzes in der Fassung vom 29. März 2019 (BGBl. I S. 347) erstmalig einer Sicherheitsbescheinigung oder einer Sicherheitsgenehmigung bedürfen,
+
+gelten die Verpflichtungen dieser Verordnung ab dem 6. Dezember 2022. Triebfahrzeugführer, denen Erlaubnisse nach der Eisenbahnfahrzeug-Führerschein-Richtlinie des Verbandes Deutscher Verkehrsunternehmen erteilt worden sind, dürfen ihre berufliche Tätigkeit auf Grund ihrer Erlaubnisse bis zum Ablauf des 6. Dezember 2022 weiter ausüben. Die zuständige Behörde stellt für Triebfahrzeugführer nach Satz 1 Nummer 1 die Erlaubnisse nach der Eisenbahnfahrzeug-Führerschein-Richtlinie des Verbandes Deutscher Verkehrsunternehmen auf einen Triebfahrzeugführerschein nach dieser Verordnung um, soweit bis zum Ablauf des 6. Dezember 2021 ein Antrag auf Umstellung gestellt wird. In den Fällen des Satzes 3 gilt die Frist nach § 8 Absatz 3 nicht. Die zuständige Behörde berücksichtigt bei ihrer Entscheidung die gesamten beruflichen Befähigungen, die der Triebfahrzeugführer erworben hat.
 
 (3) Für Ärzte, Psychologen und zuständige Stellen für die Durchführung von Untersuchungen nach Anlage 4 Unterabschnitt 2.1, 2.2, 3.1 und 3.2, die vor dem 1. Januar 2024 anerkannt worden sind, gilt die jeweilige Anerkennung längstens bis einschließlich zum 1. Januar 2029.
 
@@ -580,570 +594,932 @@ Die Anerkennung als Prüfer oder als Prüfstelle ist zu befristen. Sie gilt län
 
 Bis zum Ablauf des 31. Dezember 2024 sind § 6 Absatz 3, § 7 Absatz 1 und Anlage 8 in der am 8. Dezember 2023 geltenden Fassung weiter anzuwenden.
 
-### Anlage 1 — (zu § 3 Absatz 1 Satz 2 Nummer 1, § 5 Absatz 1 und § 8 Absatz 2 und 3)
+### Anlage 1 — (zu § 3 Absatz 1 Satz 2 Nummer 1, § 5 Absatz 1 und § 8 Absatz 2 und 3) Modell der Europäischen Union für den Triebfahrzeugführerschein
 
-1.
+(Fundstelle: BGBl. I 2011, 714 - 715; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-a)
+A. Anfertigung des Triebfahrzeugführerscheins
 
-b)
+Der Triebfahrzeugführerschein wird von der Bundesdruckerei GmbH im Auftrag der zuständigen Behörde gefertigt. Die Herstellung, Personalisierung und Lieferung der Triebfahrzeugführerscheine erfolgt auf der Grundlage eines Vertrages zwischen der zuständigen Behörde und der Bundesdruckerei GmbH.
 
-c)
+B. Gestaltung des Triebfahrzeugführerscheins
 
-d)
+Der Triebfahrzeugführerschein richtet sich nach dem Modell der Europäischen Union und den Referenzfarben Pantone Reflex Blue und Pantone Yellow.
 
-aa)
+1. Die Vorderseite des Triebfahrzeugführerscheins enthält folgende Angaben:
 
-bb)
+a) in Blockbuchstaben die Aufschrift „Triebfahrzeugführerschein“;
 
-cc)
+b) die Aufschrift „Bundesrepublik Deutschland“ als ausstellenden Staat mit deutscher Flagge;
 
-dd)
+c) das Unterscheidungszeichen für die Bundesrepublik Deutschland nach dem Ländercode nach ISO 3166 Alpha-2-Code, erschienen im Beuth Verlag GmbH, Berlin, und archivmäßig gesichert niedergelegt beim Deutschen Patent- und Markenamt in München, im Negativdruck in einem blauen Rechteck, umgeben von zwölf gelben Sternen; das Unterscheidungszeichen lautet: DE;
 
-ee)
+d) Angaben, die bei Erteilung des Triebfahrzeugführerscheins unter Verwendung der folgenden Nummern einzutragen sind:
 
-ff)
+aa) Nummer 1: Name des Inhabers,
 
-gg)
+bb) Nummer 2: Vorname des Inhabers,
 
-hh)
+cc) Nummer 3: Geburtsdatum und Geburtsort des Inhabers,
 
-ii)
+dd) Nummer 4a: Datum der Ausstellung des Triebfahrzeugführerscheins,
 
-2.
+ee) Nummer 4b: Datum des Ablaufs der Gültigkeit,
 
-a)
+ff) Nummer 4c: Bezeichnung der Ausstellungsbehörde,
 
-aa)
+gg) Nummer 5: Nummer des Triebfahrzeugführerscheins, die im nationalen Register Zugriff auf Daten ermöglicht,
 
-bb)
+hh) Nummer 6: Lichtbild des Inhabers und
 
-b)
+ii) Nummer 7: Unterschrift des Inhabers.
 
-aa)
+Die Nummer des Triebfahrzeugführerscheins nach Doppelbuchstabe gg wird gebildet als Europäische Identifikationsnummer nach Artikel 3 Absatz 10 der Durchführungsverordnung (EU) 2018/763 der Kommission vom 9. April 2018 über die praktischen Festlegungen für die Erteilung von einheitlichen Sicherheitsbescheinigungen an Eisenbahnunternehmen gemäß der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 653/2007 der Kommission (ABl. L 129 vom 25.5.2018, S. 49) in der jeweils geltenden Fassung.
 
-bb)
+Die zwei Ziffern der Europäischen Identifikationsnummer für die Art des Dokuments lauten wie folgt:
 
-### Anlage 2 — (zu § 3 Absatz 1 Satz 2 Nummer 2 und § 5 Absatz 2)
+71 für den 1. bis 9 999. Triebfahrzeugführerschein pro Jahr;
 
-A.
+72 für den 10 000. bis 19 999. Triebfahrzeugführerschein pro Jahr;
 
-1.
+73 für den 20 000. bis 29 999. Triebfahrzeugführerschein pro Jahr.
 
-a)
+2. Die Rückseite enthält folgende Angaben unter Verwendung der folgenden Nummern:
 
-b)
+a) Nummer 9a: zusätzliche Angaben in folgende Felder:
 
-c)
+aa) a.1 Muttersprache(n) des Triebfahrzeugführers,
 
-d)
+bb) a.2 Zusatzinformation: Wird der Triebfahrzeugführerschein vor Vollendung des Mindestalters von 20 Jahren erteilt, ist auf Grund der Beschränkung des Geltungsbereichs auf die Bundesrepublik Deutschland folgende Information zu vermerken: bis zum [Datum der Vollendung des Mindestalters] in DE; wird das Feld nicht benötigt, ist ein Strich einzutragen;
 
-e)
+b) Nummer 9b: gesundheitlich bedingte Einschränkungen unter Angabe der folgenden Gemeinschaftskodierung:
 
-2.
+aa) b.1 Vorgeschriebenes Tragen von Brille oder Kontaktlinsen,
 
-a)
+bb) b.2 Vorgeschriebenes Tragen einer Kommunikationshilfe.
 
-aa)
+Wird ein Feld nicht benötigt, ist ein Strich einzutragen.
 
-bb)
+Zudem ist die Aufschrift „Modell der Europäischen Union“ aufzudrucken.
 
-cc)
+C. Nummerierung des Triebfahrzeugführerscheins
 
-dd)
+Die Nummer wird bei Erteilung des Triebfahrzeugführerscheins von der zuständigen Behörde vergeben und bei einer Verlängerung, Änderung oder Ausstellung eines Ersatzführerscheins beibehalten. Bei der Verlängerung nach zehn Jahren wird der Triebfahrzeugführerschein mit einem neuen Lichtbild und einem neuen Datum des Ablaufs der Gültigkeit versehen.
 
-b)
+D. Modell der Europäischen Union für den Triebfahrzeugführerschein
 
-aa)
+[Abbildung: siehe amtliche Fassung]
 
-bb)
+[Abbildung: siehe amtliche Fassung]
 
-cc)
+### Anlage 2 — (zu § 3 Absatz 1 Satz 2 Nummer 2 und § 5 Absatz 2) Europäisches Modell für die Zusatzbescheinigung
 
-dd)
+(Fundstelle: BGBl. I 2011, 716 - 719; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-ee)
+A. Inhalt
 
-c)
+1. Die Zusatzbescheinigung enthält folgende Angaben:
 
-d)
+a) einen Verweis auf die Nummer des Triebfahrzeugführerscheins,
 
-e)
+b) den Namen des Inhabers,
 
-f)
+c) den Vornamen des Inhabers,
 
-g)
+d) Datum der Ausstellung und des Ablaufs der Gültigkeit der Zusatzbescheinigung: ist die Zusatzbescheinigung unbefristet gültig, sind in die Felder, die für das Datum des Ablaufs der Gültigkeitsdauer vorgesehen sind, Striche einzutragen; hat der Unternehmer die Gültigkeitsdauer befristet, ist das Datum des Ablaufs der Gültigkeitsdauer einzutragen sowie
 
-aa)
+e) Angaben zur ausstellenden Organisationseinheit des Unternehmens und Stempel.
 
-bb)
+2. Die Zusatzbescheinigung enthält weiter die folgenden Angaben unter Verwendung der folgenden Nummern:
 
-cc)
+a) Nummer 1: Angaben zum Arbeitgeber, im Einzelnen:
 
-h)
+aa) Name des Unternehmens,
 
-aa)
+bb) die Angabe, ob es sich um ein Eisenbahnverkehrsunternehmen, einen Halter oder um ein Eisenbahninfrastrukturunternehmen handelt,
 
-bb)
+cc) Arbeitsort und
 
-cc)
+dd) Postanschrift des Unternehmens.
 
-B.
+b) Nummer 2: Angaben zum Inhaber; im Einzelnen:
 
-1.
+aa) Geburtsort mit Angabe des Landes,
 
-a)
+bb) Geburtsdatum,
 
-b)
+cc) Staatsangehörigkeit des Triebfahrzeugführers,
 
-c)
+dd) Lichtbild und
 
-d)
+ee) Unterschrift des Inhabers.
 
-2.
+c) Nummer 3: Klassen, die wie folgt anzugeben sind:
 
-a)
+Klasse A: Rangierfahrten
 
-b)
+Klasse B: Zugfahrten im Personen- und Güterverkehr.
 
-3.
+Der Unternehmer kann „B“ als umfassende Klasse für Zugfahrten im Personen- und Güterverkehr verwenden; alternativ kann er den Geltungsbereich der Bescheinigung auf einen Fahrzweck beschränken:
 
-a)
+B1 = bei Beschränkung auf Zugfahrten im Personenverkehr;
 
-b)
+B2 = bei Beschränkung auf Zugfahrten im Güterverkehr.
 
-c)
+Felder, die nicht vergeben werden, sind mit einem Strich zu versehen.
 
-d)
+Beispiele:
 
-4.
+|  | = umfassende Klasse A |
+| --- | --- |
+|  | = umfassende Klasse B |
+|  | = Klasse B, Unterklasse 2 |
 
-C.
+d) Nummer 4: Zusätzliche interne Angaben des Unternehmers.
 
-1.
+e) Nummer 5: Angaben zu Sprachkenntnissen außer der Muttersprache, die für den Betrieb auf der entsprechenden Infrastruktur nötig sind und in denen der Triebfahrzeugführer Kenntnisse besitzt, die den Anforderungen von Anlage 7 Abschnitt 6 entsprechen.
 
-a)
+f) Nummer 6: Einschränkungen des Leistungsvermögens und der Fähigkeiten des Triebfahrzeugführers in Bezug auf den Inhalt der Zusatzbescheinigung, wie „nur für Tagfahrten zugelassen“; beziehen sich die Einschränkungen auf Fahrzeuge oder die Infrastruktur, erfolgen die Angaben in Textform im Feld „Hinweise“ neben den betreffenden Fahrzeugen und Infrastrukturen.
 
-b)
+g) Nummer 7: Angaben zu Fahrzeugen, die der Triebfahrzeugführer führen darf.
 
-c)
+Die Angaben werden in den folgenden Feldern ausgewiesen:
 
-2.
+aa) ein Feld für das Datum, an dem der Triebfahrzeugführer die betreffende Befähigung erworben hat,
 
-D.
+bb) ein Feld für jede Fahrzeugbaureihe,
 
-### Anlage 3 — (zu § 5 Absatz 1 und § 8 Absatz 2)
+cc) ein Feld für Hinweise zur Bestätigung der erworbenen Fachkenntnisse, für das Datum der voraussichtlich nächsten Überprüfung oder andere wesentliche Angaben, wie in Buchstabe f ausgeführt.
 
-### Anlage 4 — (zu § 5 Absatz 1 Satz 1 Nummer 3 und 4, § 11 Absatz 3 Satz 3 und 4, § 12 Absatz 5, §§ 16 bis 16b)
+h) Nummer 8: Angaben zur Infrastruktur, auf der der Triebfahrzeugführer fahren darf.
 
-1.1
+Die Angaben werden in den folgenden Feldern ausgewiesen:
 
-a)
+aa) ein Feld für das Datum, an dem der Triebfahrzeugführer die betreffende Befähigung erworben hat;
 
-b)
+bb) ein Feld für Betriebsverfahren, Zugbeeinflussungssysteme und Signalsysteme, die der Triebfahrzeugführer beherrscht; eine Liste der für die Bundesrepublik Deutschland aktuell geltenden Betriebsverfahren, Zugbeeinflussungssysteme und Signalsysteme wird von der zuständigen Behörde auf ihrer Internetseite veröffentlicht;
 
-c)
+cc) ein Feld für Hinweise zur Bestätigung der erworbenen Fachkenntnisse, für das Datum der voraussichtlich nächsten Überprüfung oder andere wesentliche Angaben, wie in Buchstabe f ausgeführt.
 
-d)
+B. Äußere Merkmale der Zusatzbescheinigung
 
-e)
+Das Europäische Modell der Zusatzbescheinigung ist ein Faltdokument in der Größe 10 cm × 21 cm (ungefaltet) mit drei Außen- und drei Innenseiten.
 
-1.2
+1. Die Vorderseite weist folgende Angaben auf:
 
-a)
+a) Nummer des Triebfahrzeugführerscheins,
 
-b)
+b) Name und Vorname des Inhabers,
 
-c)
+c) Datum der Ausstellung und des Ablaufs der Gültigkeit der Zusatzbescheinigung,
 
-d)
+d) Angaben zur ausstellenden Organisationseinheit des Unternehmens und Stempel.
 
-e)
+2. Seite 2 enthält Angaben zum Arbeitgeber oder Auftraggeber und zusätzliche Angaben zum Inhaber:
 
-f)
+a) Angaben zum Arbeitgeber oder Auftraggeber,
 
-g)
+b) Angaben zum Triebfahrzeugführer.
 
-h)
+3. Seite 3 enthält folgende Angaben:
 
-i)
+a) Klasse,
 
-j)
+b) zusätzliche Angaben,
 
-k)
+c) Sprachkenntnisse und
 
-l)
+d) Einschränkungen.
 
-m)
+4. Die Innenseiten enthalten die Auflistung der Fahrzeuge, die der Triebfahrzeugführer führen darf, und die Auflistung der Infrastruktur, auf der der Triebfahrzeugführer fahren darf.
 
-n)
+Es können weitere Innenseiten hinzugefügt werden, um Angaben aufzunehmen, die den verfügbaren Raum überschreiten.
 
-1.3
+Die Zusatzbescheinigung entspricht dem in Unterabschnitt D dargestellten Modell.
 
-a)
+C. Fälschungsschutz
 
-b)
+Für die Zusatzbescheinigungen sind die folgenden beiden Maßnahmen zum Schutz gegen Fälschungen einzusetzen:
 
-c)
+1. technische Maßnahmen:
 
-d)
+a) ein Unternehmenslogo,
 
-2.1
+b) haltbares Papier und permanente Farbe und
 
-a)
+c) ein Stempel sowie
 
-b)
+2. die Überprüfung im Rahmen der Überwachung des Sicherheitsmanagementsystems, dass die Angaben auf der Zusatzbescheinigung gültig sind und nicht verändert worden sind.
 
-c)
+Alle Änderungen sind mit Datum und Stempel auf dem Dokument zu bestätigen und müssen den Angaben im Register entsprechen.
 
-d)
+D. Europäisches Modell für die Zusatzbescheinigung
 
-e)
+### Anlage 3 — (zu § 5 Absatz 1 und § 8 Absatz 2) Muster eines vorläufigen Führerscheins
 
-2.2
+(Fundstelle: BGBl. 2023 I Nr. 345, S. 12)
 
-a)
+| Vorläufiger Führerschein |  |  |
+| --- | --- | --- |
+| Vorname Nachname |  |  |
+| geboren am __________________________ |  |  |
+| hat die Prüfung für den |  |  |
+| Triebfahrzeugführerschein |  |  |
+| am ________________________ bestanden. |  |  |
+| Dieser vorläufige Führerschein darf auf dem Gebiet der Bundesrepublik Deutschland bis zur Aushändigung eines Triebfahrzeugführerscheins nach Anlage 1 der Triebfahrzeugführerscheinverordnung, längstens jedoch für die Dauer von sechs Wochen ab Ausstellungsdatum, wie ein Triebfahrzeugführerschein verwendet werden. Dieser vorläufige Führerschein stellt während des genannten Zeitraums in Verbindung mit einer Zusatzbescheinigung nach Anlage 2 der Triebfahrzeugführerscheinverordnung und einem auf den Inhaber dieses vorläufigen Führerscheins ausgestellten gültigen Personalausweis oder Reisepass die Berechtigung dar, Triebfahrzeuge auf Schienenwegen der Eisenbahninfrastrukturunternehmen in Deutschland zu führen. |  |  |
+| Triebfahrzeugführerscheinnummer: DE 71 2000 0001 |  |  |
+| Eisenbahn-Bundesamt Zentrale/Referat 34 Triebfahrzeugführerscheinstelle Heinemannstraße 6 53175 Bonn |  |  |
+| Bonn, den ___________________________ |  |  |
+| [Abbildung: siehe amtliche Fassung] | Eisenbahn-Bundesamt |  |
+|  |  | (Unterschrift des Inhabers) |
+| Dieses Schreiben wurde maschinell erstellt und ist ohne Unterschrift gültig. |  |  |
 
-b)
+### Anlage 4 — (zu § 5 Absatz 1 Satz 1 Nummer 3 und 4, § 11 Absatz 3 Satz 3 und 4, § 12 Absatz 5, §§ 16 bis 16b) Medizinische und psychologische Anforderungen
 
-c)
+(Fundstelle: BGBl. I 2011, 721 - 722; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-d)
+1. Allgemeine Anforderungen
 
-3.1
+1.1 Ein Triebfahrzeugführer darf nicht unter gesundheitlichen Störungen leiden oder Arzneimittel oder Stoffe nehmen, die insbesondere Folgendes auslösen können:
 
-a)
+a) plötzliche Bewusstlosigkeit;
 
-b)
+b) Verminderung der Aufmerksamkeit oder der Konzentration;
 
-c)
+c) plötzliche Handlungsunfähigkeit;
 
-d)
+d) Verlust des Gleichgewichts oder der Koordination;
 
-3.2
+e) erhebliche Einschränkung der Mobilität.
 
-a)
+1.2 Sehvermögen
 
-b)
+Folgende Anforderungen an das Sehvermögen müssen erfüllt sein:
 
-c)
+a) Fern-Sehschärfe mit oder ohne Sehhilfe: 1,0; mindestens 0,5 für das schlechtere Auge;
 
-d)
+b) maximale Korrektur-Linsenstärke: Hyperopie +5 / Myopie –8; Abweichungen sind in Ausnahmefällen zulässig; eine Entscheidung erfolgt durch die zuständige Behörde im Rahmen der Erteilung des Triebfahrzeugführerscheins nach Einholung einer Stellungnahme eines Augenarztes;
 
-### Anlage 5 — (zu § 5 Absatz 1 Satz 1 Nummer 5, § 6 Absatz 1, § 7a Absatz 3 Satz 1 und § 11 Absatz 3 Satz 1)
+c) Sehvermögen nahe und mittlere Entfernung: ausreichend, mit oder ohne Sehhilfe;
 
-a)
+d) Kontaktlinsen und Brillen sind zulässig, sofern das Sehvermögen regelmäßig von einem Augenarzt überprüft wird;
 
-b)
+e) normale Farbwahrnehmung: Verwendung eines anerkannten Tests wie des Ishihara-Tests;
 
-c)
+f) Sichtfeld: vollständig;
 
-d)
+g) Sehvermögen beider Augen: effektiv;
 
-2.
+h) binokulares Sehvermögen: effektiv;
 
-a)
+i) Erkennen farbiger Signale: die Prüfung erfolgt auf der Grundlage der Erkennung einzelner Farben, nicht auf der Grundlage relativer Unterschiede;
 
-b)
+j) Kontrastempfindlichkeit: gut;
 
-c)
+k) keine fortschreitenden Augenkrankheiten;
 
-d)
+l) Linsenimplantate, Keratotomien und Keratektomien sind nur zulässig, wenn sie jährlich oder in vom Arzt festgelegten regelmäßigen Abständen überprüft werden;
 
-e)
+m) keine Überempfindlichkeit gegen Blendung;
 
-f)
+n) farbige Kontaktlinsen und fotochromatische Linsen sind nicht zulässig, Linsen mit UV-Filter sind zulässig.
 
-g)
+1.3 Anforderungen an das Hör- und Sprachvermögen
 
-h)
+Ausreichendes, durch ein Audiogramm nachgewiesenes Hörvermögen für ein Telefongespräch und die Fähigkeit, akustische Warnsignale und Funkmeldungen zu hören.
 
-i)
+Dafür gelten folgende Richtwerte:
 
-j)
+a) Es darf kein Hördefizit von über 40 dB bei 500 und 1 000 Hz vorliegen;
 
-k)
+b) es darf kein Hördefizit von über 45 dB bei 2 000 Hz bei dem Ohr, das die schlechtere Schallleitung aufweist, vorliegen;
 
-l)
+c) keine Anomalie des Vestibularapparats;
 
-m)
+d) die Verwendung von Hörhilfen ist in bestimmten Fällen zulässig.
 
-n)
+Es darf keine chronische Sprachstörung vorliegen aufgrund der Notwendigkeit, Mitteilungen laut und deutlich auszutauschen.
 
-o)
+2. Mindestinhalt der Einstellungsuntersuchung
 
-aa)
+2.1 Ärztliche Untersuchungen
 
-bb)
+a) allgemeine ärztliche Untersuchung, die auch die Prüfung der Anforderungen des Unterabschnittes 1.1 umfasst;
 
-cc)
+b) Untersuchung der sensorischen Funktionen (Sehvermögen und Hörvermögen) und des Sprachvermögens, die die Prüfung der Anforderungen der Unterabschnitte 1.2 und 1.3 umfasst;
 
-dd)
+c) Blut- oder Urinanalysen, um unter anderem eine eventuelle Zuckerkrankheit festzustellen, soweit sie zur Beurteilung der körperlichen Eignung des Bewerbers erforderlich sind;
 
-ee)
+d) Ruhe-Elektrokardiogramm (EKG);
 
-ff)
+e) Untersuchung auf psychotrope Stoffe wie beispielsweise verbotene Drogen oder psychotrope Arzneimittel sowie auf Alkoholmissbrauch, die die berufliche Eignung in Frage stellen.
 
-gg)
+2.2 Psychologische Untersuchungen
 
-hh)
+a) kognitive Fähigkeiten: Aufmerksamkeit und Konzentration, Gedächtnis, Wahrnehmungsfähigkeit, Urteilsvermögen;
 
-ii)
+b) Kommunikation;
 
-### Anlage 6 — (zu § 5 Absatz 2 Satz 1 Nummer 2, § 6 Absatz 1, § 7 Absatz 7 und § 7a Absatz 3 Satz 1)
+c) psychomotorische Fähigkeiten: Reaktionsgeschwindigkeit, Koordination der Hände;
 
-a)
+d) tätigkeitsrelevante Persönlichkeits- und Einstellungsfaktoren.
 
-b)
+3. Mindestinhalt der regelmäßigen und anlassbezogenen ärztlichen Untersuchungen sowie der anlassbezogenen psychologischen Untersuchungen
 
-c)
+3.1 Regelmäßige und anlassbezogene ärztliche Untersuchungen
 
-aa)
+Erfüllt ein Triebfahrzeugführer die Anforderungen der Einstellungsuntersuchung, so umfassen die regelmäßigen und die anlassbezogenen Untersuchungen mindestens
 
-bb)
+a) eine allgemeine ärztliche Untersuchung, die auch die Prüfung der Anforderungen des Unterabschnittes 1.1 umfasst;
 
-cc)
+b) eine Untersuchung der sensorischen Funktionen (Sehvermögen und Hörvermögen) und des Sprachvermögens, die die Prüfung der Anforderungen der Unterabschnitte 1.2 und 1.3 umfasst;
 
-d)
+c) eine Blut- oder Urinanalyse zur Feststellung von Diabetes mellitus und anderen Krankheiten entsprechend dem Ergebnis der klinischen Untersuchung;
 
-e)
+d) eine Untersuchung auf Betäubungsmittel, psychotrope Arzneimittel und Alkoholmissbrauch, sofern jeweils klinisch angezeigt.
 
-a)
+Ferner muss bei Triebfahrzeugführern, die älter als 40 Jahre sind, ein Ruhe-EKG durchgeführt werden.
 
-b)
+3.2 Anlassbezogene psychologische Untersuchungen
 
-aa)
+Erfüllt ein Triebfahrzeugführer die Anforderungen der Einstellungsuntersuchung, so umfassen die anlassbezogenen Untersuchungen folgende Bereiche:
 
-bb)
+a) kognitive Fähigkeiten: Aufmerksamkeit und Konzentration, Gedächtnis, Wahrnehmungsfähigkeit, Urteilsvermögen;
 
-c)
+b) Kommunikation;
 
-d)
+c) psychomotorische Fähigkeiten: Reaktionsgeschwindigkeit, Koordination der Hände;
 
-e)
+d) tätigkeitsrelevante Persönlichkeits- und Einstellungsfaktoren.
 
-f)
+### Anlage 5 — (zu § 5 Absatz 1 Satz 1 Nummer 5, § 6 Absatz 1, § 7a Absatz 3 Satz 1 und § 11 Absatz 3 Satz 1) Allgemeine Fachkenntnisse für den Erwerb des Triebfahrzeugführerscheins
 
-a)
+(Fundstelle: BGBl. I 2011, 723; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-b)
+1. Ziele der allgemeinen Ausbildung
 
-a)
+Erwerb von theoretischen und praktischen Grundkenntnissen
 
-b)
+a) der Eisenbahntechnik, einschließlich der Sicherheitsgrundsätze des Eisenbahnbetriebes;
 
-c)
+b) der mit dem Eisenbahnbetrieb verbundenen Risiken und der verschiedenen Möglichkeiten zur Risikovermeidung;
 
-d)
+c) über ein oder mehrere Betriebsverfahren, Zugbeeinflussungssysteme und Signalsysteme;
 
-a)
+d) der technischen Anforderungen an Triebfahrzeuge, Güterwagen, Reisezugwagen und sonstige Fahrzeuge.
 
-b)
+2. Ausbildungsinhalte
 
-c)
+a) Struktur der Rechts- und Beförderungsgrundlagen in Bezug auf den Eisenbahnbetrieb und die Sicherheit, allgemeine Übersicht über das Regelwerk und Grundsätze des Umweltschutzes;
 
-d)
+b) Grundlagen der Eisenbahntechnik, einschließlich der Sicherheitsgrundsätze des Eisenbahnbetriebs;
 
-e)
+c) Besonderheiten des Eisenbahnwesens, wie lange Bremswege, Einflüsse der Witterung, Fahren im Raumabstand, Betriebsstellen, Erfordernis und Zweckdienlichkeit der Signalisierung;
 
-f)
+d) Anforderungen an Bahnanlagen, wie Lichtraumprofil, Spurweite, Gleisabstand, Belastbarkeit des Oberbaus, Oberleitung, Zugbeeinflussung, Fernmeldeanlagen;
 
-g)
+e) Elemente der Bahnhöfe, wie Gleise, Weichen, Signale, und Abgrenzung zur freien Strecke;
 
-### Anlage 7 — (zu § 5 Absatz 2 Satz 2, § 6 Absatz 1, § 7 Absatz 7 und § 7a Absatz 3 Satz 1)
+f) Grundsätze der Betriebsverfahren;
 
-a)
+g) Grundsätze der Leit- und Sicherungstechnik mit Gleisfreimeldeanlagen, Signalisierung, Fahrstraßen, Flankenschutz und Durchrutschwegen, Heißläufer- und Festbremsortungsanlagen;
 
-b)
+h) Grundlagen der Bahnstromversorgung;
 
-c)
+i) Anforderungen an Fahrzeuge und Züge;
 
-d)
+j) Aufgabe und Einrichtungen der Zugbeeinflussung;
 
-e)
+k) Anforderungen im Bahnbetrieb;
 
-f)
+l) Bestimmungen des Arbeitsschutzes und der Unfallverhütung;
 
-g)
+m) Verhaltensregeln bei Unregelmäßigkeiten, Störungen und Unfällen;
 
-a)
+n) Aufgaben der Mitarbeiter im Bahnbetrieb und deren betriebliche Kommunikation;
 
-b)
+o) Spezifische Tätigkeiten des Triebfahrzeugführers:
 
-c)
+aa) Vorbereitungstätigkeiten bei Schichtbeginn,
 
-d)
+bb) Zusammenstellen und auf dem neuesten Stand Halten der notwendigen Unterlagen,
 
-e)
+cc) Vorbereitungsarbeiten am Triebfahrzeug,
 
-f)
+dd) Vorbereiten des Zuges,
 
-g)
+ee) Abfahrt des Zuges,
 
-h)
+ff) Zugfahrt und eventuelle Besonderheiten,
 
-a)
+gg) Ende der Zugfahrt,
 
-b)
+hh) Abschlussarbeiten am Triebfahrzeug,
 
-c)
+ii) Abschlusstätigkeiten bei Schichtende.
 
-d)
+### Anlage 6 — (zu § 5 Absatz 2 Satz 1 Nummer 2, § 6 Absatz 1, § 7 Absatz 7 und § 7a Absatz 3 Satz 1) Fahrzeugbezogene Fachkenntnisse für den Erwerb der Zusatzbescheinigung
 
-e)
+(Fundstelle: BGBl. I 2011, 724 - 725; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-f)
+1. Prüfungen und Kontrollen
 
-g)
+Der Triebfahrzeugführer muss am Triebfahrzeug die Vorbereitungs- und Abschlussarbeiten durchführen und hierbei insbesondere
 
-6.
+a) die Eintragungen in den fahrzeugbezogenen Unterlagen, beispielsweise Übergabebuch, überprüfen und durchführen können;
 
-a)
+b) überprüfen können, ob auf dem Triebfahrzeug die für die zu erbringende Leistung erforderlichen Unterlagen und Ausrüstungsgegenstände vorhanden sind;
 
-b)
+c) die Funktionsfähigkeit
 
-c)
+aa) des Fahrzeuges,
 
-d)
+bb) der Bremseinrichtungen sowie
 
-### Anlage 8 — (zu § 6 Absatz 3 und § 7 Absatz 1 Satz 2)
+cc) der Sicherheitseinrichtungen und Zugbeeinflussungssysteme
 
-1.
+überprüfen können;
 
-a)
+d) festgestellte Mängel und Schäden erkennen und an die zuständige Stelle melden können und
 
-b)
+e) die eventuell vorgesehenen laufenden Wartungsarbeiten vornehmen können.
 
-c)
+2. Kenntnis der Fahrzeuge
 
-d)
+Um ein Triebfahrzeug führen und gegebenenfalls Unregelmäßigkeiten erkennen, orten und die gebotenen Maßnahmen ergreifen zu können, muss der Triebfahrzeugführer insbesondere Folgendes kennen:
 
-e)
+a) den mechanischen Aufbau mit Laufwerk, Zug- und Stoßeinrichtungen, den verschiedenen Leitungssystemen sowie die Bedeutung der an und in den Fahrzeugen angebrachten Kennzeichnungen und der für die Beförderung gefährlicher Güter benutzten Symbole;
 
-2.
+b) das Antriebssystem bestehend aus
 
-a)
+aa) Energieversorgung mit Kraftstoffbehälter, Kraftstoffversorgung, Abgassysteme sowie Stromabnehmer und Hochspannungssysteme sowie
 
-aa)
+bb) Kraftübertragung, Motoren und Getriebe;
 
-bb)
+c) die einzelnen Bremssysteme;
 
-cc)
+d) die Sicherheitseinrichtungen, wie Sicherheitsfahrschaltung und Fahrtverlaufsaufzeichnungen;
 
-dd)
+e) die Zugbeeinflussungssysteme und
 
-ee)
+f) die Kommunikationseinrichtungen, wie Zugfunk, Rangierfunk und leitungsgebundene Fahrzeugeinrichtung.
 
-b)
+3. Bremsberechnung und Bremsprobe
 
-### Anlage 9 — (zu § 10 Absatz 2 und 3)
+Der Triebfahrzeugführer muss
 
-–
+a) vor Fahrtantritt überprüfen und berechnen können, ob der Zug die für die Strecke vorgeschriebene Bremsleistung erreicht, und
 
-–
+b) die Funktionsfähigkeit der verschiedenen Komponenten des Bremssystems des Triebfahrzeuges und des Zuges vor und während der Fahrt überprüfen können.
 
-–
+4. Führen des Zuges ohne Schädigung von Anlagen und Fahrzeugen
 
-–
+Der Triebfahrzeugführer muss
 
-–
+a) alle zur Verfügung stehenden Fahrzeugsysteme regelkonform bedienen können;
 
-–
+b) den Zug unter Berücksichtigung der jeweiligen Reibungs- und Leistungsgrenzen anfahren können;
 
-–
+c) die zulässigen Geschwindigkeiten des Zuges einhalten und
 
-–
+d) die Bremseinrichtungen ohne Schädigung von Fahrzeugen und Anlagen einsetzen können.
 
-–
+5. Unregelmäßigkeiten, Störungen und Unfälle
 
-–
+Der Triebfahrzeugführer muss die Fähigkeit besitzen,
 
-–
+a) Unregelmäßigkeiten und Störungen an Fahrzeugen zu erkennen, auf sie zu reagieren und ihre Behebung zu versuchen, wobei in allen Fällen die Sicherheit des Eisenbahnverkehrs und der Personen Vorrang haben muss;
 
-–
+b) den Eisenbahninfrastrukturunternehmer schnellstmöglich über den Ort und die Art der Störungen zu informieren;
 
-–
+c) Maßnahmen zur Sicherung des Zuges zu ergreifen und gegebenenfalls Hilfe anzufordern;
 
-–
+d) im Falle eines Fahrzeugbrandes unverzüglich alle nützlichen Informationen weiterzuleiten, auch wenn er den Brand selbst unter Kontrolle bringen kann;
 
-–
+e) zu beurteilen, ob und unter welchen Bedingungen das Fahrzeug weiterfahren kann;
 
-–
+f) festzustellen, ob der Zug gefährliche Güter befördert, und diese auf der Grundlage der Unterlagen zu bestimmen und
 
-–
+g) die Verfahren zur Evakuierung eines Zuges im Notfall anzuwenden.
 
-–
+6. Bedingungen für die Weiterfahrt nach einer technischen Unregelmäßigkeit an Fahrzeugen
 
-a)
+Nach einer technischen Unregelmäßigkeit an einem Fahrzeug muss der Triebfahrzeugführer beurteilen können, ob und unter welchen Bedingungen die Fahrt fortgesetzt werden kann, und den Eisenbahninfrastrukturunternehmer unverzüglich über diese Bedingungen unterrichten.
 
-b)
+Der Triebfahrzeugführer muss beurteilen können, ob vor der Weiterfahrt des Zuges eine Untersuchung durch eine hierfür berechtigte Fachkraft notwendig ist.
 
-c)
+7. Stillstand des Zuges
 
-d)
+Der Triebfahrzeugführer muss beim Abstellen von Zügen oder Zugteilen die erforderlichen Maßnahmen treffen können, damit diese sich nicht unbeabsichtigt in Bewegung setzen.
 
-e)
+### Anlage 7 — (zu § 5 Absatz 2 Satz 2, § 6 Absatz 1, § 7 Absatz 7 und § 7a Absatz 3 Satz 1) Infrastrukturbezogene Fachkenntnisse für den Erwerb der Zusatzbescheinigung
 
-f)
+(Fundstelle: BGBl. I 2011, 726 - 727; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anlage 10 — (zu § 10 Absatz 4 und 6)
+1. Bremsberechnung
 
-–
+Der Triebfahrzeugführer muss vor Fahrtantritt feststellen können, dass der Zug die für die Strecke vorgeschriebene Bremsleistung erreicht.
 
-–
+2. Zulässige Geschwindigkeit des Zuges in Bezug auf die Infrastruktur
 
-–
+Der Triebfahrzeugführer muss die vom Eisenbahninfrastrukturunternehmer im Fahrplan des Zuges vorgegebenen Geschwindigkeitsbegrenzungen sowie durch Befehle oder Signale angeordnete Einschränkungen einhalten können.
 
-–
+3. Kenntnis über Bahnanlagen
 
-–
+Der Triebfahrzeugführer muss vorausschauend und energiesparend fahren und in Bezug auf Sicherheit, Pünktlichkeit und Wirtschaftlichkeit angemessen reagieren können.
 
-–
+Folgende Aspekte sind wichtig:
 
-–
+a) Betriebsführung, wie Zweck der Gleisarten, Fahrtrichtungen und Betriebsverfahren;
 
-–
+b) Erkennen der für die unmittelbare Regelung und Sicherung des Betriebs maßgeblichen Stellen der Bahnanlagen (Betriebsstellen), sowie deren Übereinstimmung mit den Planunterlagen;
 
-–
+c) Blocksystem und diesbezügliche Regelungen;
 
-–
+d) geltende Regelwerke und Bedeutung des Signalsystems;
 
-–
+e) Zugbeeinflussungssysteme;
 
-–
+f) Zugfunksysteme;
 
-–
+g) Wechsel von Betriebsverfahren, Signal- oder Energieversorgungssystemen.
 
-–
+Als Ergänzung zu Signalen und Fahrplanunterlagen benötigt der Triebfahrzeugführer die Kenntnis über die Besonderheiten der Strecke, um die Strecke eigenständig, verantwortlich, sicher, fahrplanmäßig und wirtschaftlich befahren zu können (Streckenkenntnis). Dies beinhaltet die Kenntnis der Fahrwege in den Bahnhöfen, die bei Rangierfahrten vor und nach der Zugfahrt befahren werden müssen. Er soll auch über die notwendigen Kenntnisse der Strecken bei gegebenenfalls alternativen Streckenführungen verfügen.
 
-–
+4. Führen des Zuges
 
-–
+Der Triebfahrzeugführer muss die Fähigkeit besitzen,
 
-–
+a) den Zug erst dann in Bewegung zu setzen, wenn alle vorgeschriebenen Bedingungen zur Abfahrt erfüllt sind;
 
-a)
+b) bei einem signalgeführten Zug die Signale an der Strecke und bei einem anzeigegeführten Zug die Führerraumsignalisierung unverzüglich und fehlerfrei zu erkennen, zu beachten und entsprechend zu handeln;
 
-b)
+c) den Zug gemäß der auf der zu befahrenen Strecke gültigen Betriebsverfahren, Zugbeeinflussungssystemen und Signalsystemen sicher zu fahren;
 
-c)
+d) die planmäßigen Halte zu beachten und erforderlichenfalls bei diesen Halten Leistungen für Fahrgäste zu erbringen, wie Freigeben und Schließen der Türen oder Bedienen von Einstiegshilfen für Rollstuhlfahrer;
 
-d)
+e) jederzeit die Position des Zuges auf der befahrenen Strecke zu kennen;
 
-### Anlage 11 — (zu § 11 Absatz 1 Satz 2 und Absatz 4 Satz 2)
+f) die Bremsen so zu bedienen, dass keine Schädigung von Fahrzeugen und Anlagen eintreten;
 
-a)
+g) die Geschwindigkeiten des Zuges nach den Fahrplanangaben unter Berücksichtigung möglicher Energiesparanweisungen einzuhalten und
 
-b)
+h) die vom Eisenbahninfrastrukturunternehmer bekannt gegebenen vorübergehenden Langsamfahrstellen und anderen Besonderheiten zu beachten.
 
-c)
+5. Unregelmäßigkeiten, Störungen und Unfälle
 
-### Anlage 12 — (zu § 13 Absatz 2)
+Der Triebfahrzeugführer muss
 
-1.
+a) Unregelmäßigkeiten und Störungen an der Infrastruktur, wie Signale, Gleise, Oberleitung und Bahnübergänge, erkennen können;
 
-2.
+b) die Entfernung zu sichtbaren Hindernissen einschätzen können;
 
-3.
+c) den Eisenbahninfrastrukturunternehmer schnellstmöglich über den Ort und die Art der beobachteten Störungen unterrichten können;
 
-4.
+d) Maßnahmen durchführen oder veranlassen können, die die Sicherheit des Eisenbahnbetriebes und der Personen gewährleisten;
+
+e) Maßnahmen zur Sicherung des Zuges ergreifen und Hilfe anfordern können;
+
+f) im Falle eines Brandes den Halteort des Zuges bestimmen und erforderlichenfalls bei der Evakuierung der Fahrgäste helfen können und
+
+g) beurteilen können, ob und unter welchen Bedingungen das Fahrzeug weiterfahren kann.
+
+6. Sprachprüfungen
+
+Der Triebfahrzeugführer muss über ausreichende Kenntnisse der deutschen Sprache verfügen. Seine Sprachkenntnisse müssen ihm eine aktive und zielgerichtete Verständigung im Regelbetrieb, bei Unregelmäßigkeiten und in Notfällen erlauben.
+
+Ausreichende deutsche Sprachkenntnisse entsprechen dem Niveau B 1 des Gemeinsamen europäischen Referenzrahmens für Sprachen.
+
+Abweichend von Satz 1 muss der Triebfahrzeugführer auf Grenzbetriebsstrecken und Durchgangsstrecken, auf denen der Eisenbahninfrastrukturunternehmer neben Deutsch eine zweite Betriebssprache zugelassen hat, über Sprachkenntnisse einer der beiden zugelassenen Sprachen auf dem Niveau B 1 des Gemeinsamen europäischen Referenzrahmens für Sprachen verfügen. Von den Anforderungen des Sprachniveaus B 1 nach Satz 3 können Triebfahrzeugführer auf Grenzbetriebsstrecken und Durchgangsstrecken ausgenommen werden, wenn
+
+a) der Unternehmer beim Eisenbahninfrastrukturunternehmer nach dem in dessen Schienennetz-Nutzungsbedingungen veröffentlichten Verfahren eine Ausnahme für dort eingesetzte Triebfahrzeugführer beantragt,
+
+b) der Unternehmer nachweist, dass er in seinem Sicherheitsmanagementsystem ausreichende Vorkehrungen getroffen hat, um sicherzustellen, dass die betreffenden Triebfahrzeugführer und die Mitarbeiter des Eisenbahninfrastrukturunternehmers sich bei Normalbetrieb, gestörtem Betrieb und in Notsituationen untereinander verständigen können,
+
+c) der Eisenbahninfrastrukturunternehmer eine Ausnahme gewährt und
+
+d) eine entsprechende Unterrichtung der betroffenen Triebfahrzeugführer und Mitarbeiter des Eisenbahninfrastrukturunternehmers in den jeweiligen Sicherheitsmanagementsystemen sichergestellt ist.
+
+Auf Grenzbetriebs- und Durchgangsstrecken, für die Vereinbarungen nach § 3a Absatz 4 der Eisenbahn-Bau- und Betriebsordnung bestehen, gilt der Nachweis nach Satz 5 Buchstabe b durch einen Verweis auf die bestehende, in den Schienennetz-Nutzungsbestimmungen des Eisenbahninfrastrukturunternehmers veröffentlichte Regelung als erbracht. Die Ausnahme nach Satz 5 Buchstabe c erfolgt in diesen Fällen durch Abschluss einer Vereinbarung über die Bestimmungen über die Betriebssicherheit nach § 21 Absatz 1 des Eisenbahnregulierungsgesetzes. Abweichend von den Sätzen 1 bis 3 können Unternehmer in Zusammenarbeit mit einem oder mehreren Eisenbahninfrastrukturunternehmern Pilotprojekte nach Maßgabe des Anhangs VI Nummer 8 Absatz 4 bis 10 der Richtlinie 2007/59/EG durchführen, um andere Möglichkeiten zur Gewährleistung einer wirksamen Kommunikation zu erproben.
+
+### Anlage 8 — (zu § 6 Absatz 3 und § 7 Absatz 1 Satz 2) Ausbildungsmethode
+
+(Fundstelle: BGBl. I 2011, 728; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Die Ausbildung ist in einen theoretischen Teil mit Unterricht und Vorführungen und einen praktischen Teil mit Ausbildung am Arbeitsplatz, Fahrten unter Aufsicht und ohne Aufsicht auf Gleisen, die zu Ausbildungszwecken gesperrt sind, aufgeteilt.
+
+Die computergestützte Ausbildung ist für das eigenständige Lernen, wie der Betriebsvorschriften und der Signalsysteme, zulässig.
+
+Der Einsatz von geeigneten Simulatoren ist vorgeschrieben, um in der praktischen Ausbildung für den erstmaligen Erwerb der Zusatzbescheinigung Klasse B insbesondere das Verhalten in außergewöhnlichen Arbeitssituationen und selten anzuwendende Regeln zu üben, die nicht in der Wirklichkeit trainiert werden können. Im Übrigen sollen Simulatoren zum Einsatz kommen. Die Ausstattung des einzusetzenden Simulators hat den zukünftigen Einsatzbereich des Auszubildenden abzubilden. Hierfür sind gemäß dem zukünftigen Einsatzbereich die entsprechenden Funktionen und Anforderungen zu erfüllen:
+
+a) Wiedergabe unterschiedlicher Signalsysteme, insbesondere des Haupt-/Vorsignal- und Kombinations-Signalsystems und des Europäischen Zugbeeinflussungssystems ETCS,
+
+b) Abbildung unterschiedlicher Brems- und Beschleunigungscharakteristiken, insbesondere unter der Berücksichtigung der Extremwerte bei leichten Personenzügen und Güterzügen bei günstigen und ungünstigen Bedingungen, wie beispielsweise Laub, Eis, nasse Schienen,
+
+c) Simulation außergewöhnlicher Situationen, wie beispielsweise Betriebsgefahren, Störungen, Defekte,
+
+d) Abbildung gängiger Wetter- und Sichtbedingungen,
+
+e) Vorhandensein eines realitätsnahen Führerpults mit entsprechenden Bedieneinrichtungen und Zugfunkeinrichtungen.
+
+2. Streckenkenntnis kann erworben werden durch:
+
+a) eigenes Anschauen, wahlweise durch
+
+aa) Fahren in Begleitung einer streckenkundigen Person, auch bei Fahrten im Rahmen der Ausbildung zum Triebfahrzeugführer,
+
+bb) Mitfahren im Führerraum,
+
+cc) Studium von Filmaufnahmen mit originalgetreuer Streckenabbildung,
+
+dd) Simulatorfahrten mit originalgetreuer Streckenabbildung,
+
+ee) Begehen der Infrastruktur
+
+und
+
+b) durch Einsichtnahme in die betrieblichen Unterlagen.
+
+### Anlage 9 — (zu § 10 Absatz 2 und 3) Register der Triebfahrzeugführerscheine
+
+(Fundstelle: BGBl. I 2011, 729 - 732; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Register der Triebfahrzeugführerscheine
+
+Das Register gestaltet sich wie folgt:
+
+| Nr. | Anzuzeigende Daten |  |
+| --- | --- | --- |
+| Inhalt | Format | Status der Angabe |
+
+Teil 1 Aktueller Status des Triebfahrzeugführerscheins
+
+| 1 | Nummer des Triebfahrzeugführerscheins |  |  |
+| --- | --- | --- | --- |
+| 1.1 | Nummer des Triebfahrzeugführerscheins | EIN (12 Ziffern) | Verbindlich |
+| 2 | Aktueller Status des Triebfahrzeugführerscheins |  |  |
+| 2.1 | Angabe des aktuellen Status des Triebfahrzeug- führerscheins – gültig – ausgesetzt – entzogen | Text | Verbindlich |
+| 2.2 | Grund der Aussetzung bzw. der Entziehung – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 3 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 4 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 5 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 6 TfV | Text | Verbindlich |
+
+Teil 2 Informationen über den erteilten Triebfahrzeugführerschein (entsprechend der Anlage 1 TfV)
+
+| 3 | Name des Inhabers |  |  |  |
+| --- | --- | --- | --- | --- |
+| 3.1 | Im Reisepass oder Personalausweis angegebener Name | Text | Verbindlich |  |
+| 4 | Vorname des Inhabers |  |  |  |
+| 4.1 | Im Reisepass oder Personalausweis angegebener Vorname | Text | Verbindlich |  |
+| 5 | Geburtsdatum des Inhabers |  |  |  |
+| 5.1 | Geburtsdatum des Inhabers | JJJJ-MM-TT | Verbindlich |  |
+| 6 | Geburtsort des Inhabers |  |  |  |
+| 6.1 | Geburtsort des Inhabers | Text | Verbindlich |  |
+| 7 | Ausstellungsdatum des Triebfahrzeugführerscheins |  |  |  |
+| 7.1 | Ausstellungsdatum des Triebfahrzeugführerscheins | JJJJ-MM-TT | Verbindlich |  |
+| 8 | Datum des Ablaufs der Gültigkeit des Triebfahrzeugführerscheins |  |  |  |
+| 8.1 | Datum des voraussichtlichen Ablaufs der Gültigkeit des Triebfahrzeugführerscheins | JJJJ-MM-TT | Verbindlich |  |
+| 9 | Bezeichnung der zuständigen Behörde |  |  |  |
+| 9.1 | Bezeichnung der zuständigen Behörde | Text | Verbindlich |  |
+| 11 | Lichtbild des Inhabers |  |  |  |
+| 11.1 | Lichtbild | Original/Fotokopie/ eingescanntes Bild | Verbindlich |  |
+| 12 | Unterschrift des Inhabers |  |  |  |
+| 12.1 | Unterschrift | Original/Fotokopie/ eingescannte Unterschrift | Verbindlich |  |
+| 13 | Anschrift des Inhabers |  |  |  |
+| 13.1 | Anschrift des Inhabers | Straße und Hausnummer | Text | Verbindlich |
+| 13.2 | Ort | Text | Verbindlich |  |
+| 13.3 | Land | Text | Verbindlich |  |
+| 13.4 | Postleitzahl | Alphanumerische Angabe | Verbindlich |  |
+| 14 | Weitere Angaben |  |  |  |
+| 14.1 | Zusätzliche Angaben | Kodierte Information | Verbindlich |  |
+| Feld 9a.1 – Muttersprache(n) des Triebfahrzeugführers | Text |  |  |  |
+| Feld 9a.2 – Zusatzinformation | Text |  |  |  |
+| 15 | Gesundheitlich bedingte Einschränkungen |  |  |  |
+| 15.1 | Angaben zu medizinischen Anforderungen | Kodierte Information | Verbindlich |  |
+| Vorgeschriebenes Tragen von Brille oder Kontakt- linsen | (Gemeinschafts- kodierung b.1) |  |  |  |
+| Vorgeschriebenes Tragen einer Kommunikationshilfe | (Gemeinschafts- kodierung b.2) |  |  |  |
+| 15a | Anschrift des Unternehmers, der den Triebfahrzeugführer verantwortlich einsetzt |  |  |  |
+| 15a.1 | Anschrift des Unternehmers | Straße und Hausnummer | Text | Verbindlich |
+| 15a.2 | Ort | Text | Verbindlich |  |
+| 15a.3 | Land | Text | Verbindlich |  |
+| 15a.4 | Postleitzahl | Alphanumerische Angabe | Verbindlich |  |
+| 15a.5 | Telefonnummer | Text | Verbindlich |  |
+| 15a.6 | Faxnummer | Text | Verbindlich |  |
+| 15a.7 | E-Mail-Adresse | Text | Verbindlich |  |
+
+Teil 3 Angaben zum früheren Status des Triebfahrzeugführerscheins
+
+| 16 | Datum der Ersterteilung |  |  |
+| --- | --- | --- | --- |
+| 16.1 | Datum der Ersterteilung | JJJJ-MM-TT | Verbindlich |
+| 17 | Datum des Ablaufs der Gültigkeit |  |  |
+| 17.1 | Datum des Ablaufs der Gültigkeit (und der voraussichtlichen Verlängerung) des Triebfahrzeugführerscheins | JJJJ-MM-TT | Verbindlich |
+| 19 | Änderung(en) |  |  |
+| 19.1 | Datum der Änderung | JJJJ-MM-TT | Verbindlich |
+| 19.2 | Grund der Änderung | Text | Verbindlich |
+| 20 | Aussetzung(en) nach § 19a Absatz 1 in Verbindung mit § 5 Absatz 1 TfV |  |  |
+| 20.1 | Dauer der Aussetzung | Von (Datum) bis (Datum) | Verbindlich |
+| 20.2 | Grund der Aussetzung – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 3 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 4 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 5 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 6 TfV | Text | Verbindlich |
+| 21 | Entziehung nach § 19a Absatz 1 in Verbindung mit § 5 Absatz 1 TfV |  |  |
+| 21.1 | Datum der Entziehung | JJJJ-MM-TT | Verbindlich |
+| 21.2 | Grund der Entziehung – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 3 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 4 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 5 TfV – Wegfall der Voraussetzung nach § 5 Absatz 1 Satz 1 Nummer 6 TfV | Text | Verbindlich |
+| 22 | Als verloren gemeldeter Triebfahrzeugführerschein |  |  |
+| 22.1 | Datum der Meldung | JJJJ-MM-TT | Verbindlich |
+| 22.2 | Datum der Ausstellung eines Ersatzführerscheins | JJJJ-MM-TT | Verbindlich |
+| 23 | Als entwendet gemeldeter Triebfahrzeugführerschein |  |  |
+| 23.1 | Datum der Meldung | JJJJ-MM-TT | Verbindlich |
+| 23.2 | Datum der Ausstellung eines Ersatzführerscheins | JJJJ-MM-TT | Verbindlich |
+| 24 | Als zerstört gemeldeter Triebfahrzeugführerschein |  |  |
+| 24.1 | Datum der Meldung | JJJJ-MM-TT | Verbindlich |
+| 24.2 | Datum der Ausstellung eines Ersatzführerscheins | JJJJ-MM-TT | Verbindlich |
+
+Teil 4 Angaben zu den grundlegenden Anforderungen bei der Erteilung eines Triebfahrzeugführerscheins und zu den Ergebnissen der regelmäßigen Überprüfungen
+
+| 25 | Ausbildung |  |  |  |
+| --- | --- | --- | --- | --- |
+| 25.1 | Grundlegende Anforderung | Höchstes Zertifizierungsniveau | Text | Verbindlich |
+| 26 | Körperliche Eignung |  |  |  |
+| 26.1 | Grundlegende Anforderung | Bescheinigung über das Erfüllen der Anforderung von § 5 Absatz 1 Satz 1 Nummer 3 TfV | Text | Verbindlich |
+| 26.2 | Datum der Untersuchung |  | JJJJ-MM-TT | Verbindlich |
+| 26.3 | Nachfolgende regel- mäßige Untersuchungen | Bestätigt/nicht bestätigt | Text | Verbindlich |
+| 26.4 | (mehrere Einträge möglich) | Datum der letzten Untersuchung | JJJJ-MM-TT | Verbindlich |
+| 26.5 | Nächste Untersuchung | Voraussichtliches Datum der nächsten Untersuchung | JJJJ-MM-TT | Verbindlich |
+| 26.6 | Anmerkungen | Erläuterung der Anmerkungen – normaler Zeitplan – voraussichtlicher Zeitplan (nach ärztlichem Attest) – Änderung der Be- schränkungskodierung | Text | Verbindlich |
+| 27 | Psychologische Eignung |  |  |  |
+| 27.1 | Grundlegende Anforderung | Bescheinigung über das Erfüllen der Anforderung von § 5 Absatz 1 Satz 1 Nummer 4 TfV | Text | Verbindlich |
+| 27.2 | Datum der Untersuchung |  | JJJJ-MM-TT | Verbindlich |
+| 27.3 | Nächste Untersuchung(en) | Nur falls notwendig | Text | Verbindlich |
+| 27.4 |  | Datum etwaiger Folgeuntersuchungen | JJJJ-MM-TT | Verbindlich |
+| 28 | Allgemeine Fachkenntnisse |  |  |  |
+| 28.1 | Grundlegende Anforderung | Bescheinigung über das Erfüllen der Anforderung von § 5 Absatz 1 Satz 1 Nummer 5 TfV | Text | Verbindlich |
+| 28.2 | Datum der Prüfung |  | JJJJ-MM-TT | Verbindlich |
+| 28.3 | Nachfolgende Überprüfungen |  | JJJJ-MM-TT | Verbindlich |
+
+2. Auskunftsrechte
+
+Auskunft aus dem Register der Triebfahrzeugführerscheine ist den folgenden Berechtigten über den aktuellen Status von Triebfahrzeugführerscheinen zur Echtheits- und Gültigkeitsfeststellung sowie zur Feststellung des Vorliegens der nach § 5 Absatz 1 erforderlichen Voraussetzungen zu erteilen:
+
+a) Unternehmern, die Triebfahrzeugführer beschäftigen oder unter Vertrag genommen haben;
+
+b) jedem Arbeitgeber von Triebfahrzeugführern, die einen Triebfahrzeugführer zu beschäftigen beabsichtigen;
+
+c) den zuständigen Behörden der anderen Mitgliedstaaten zur Kontrolle der im Gebiet ihrer Rechtshoheit verkehrenden Züge oder in Bezug auf die Einhaltung der Richtlinie 2007/59/EG durch alle im Gebiet ihrer Rechtshoheit tätigen Triebfahrzeugführer;
+
+d) der Eisenbahnagentur der Europäischen Union, um die Umsetzung der Richtlinie 2007/59/EG zu untersuchen;
+
+e) der Bundesstelle für Eisenbahnunfalluntersuchung oder jeder Untersuchungsstelle eines anderen Mitgliedstaates der Europäischen Union im Sinne der Richtlinie (EU) 2016/798 zur Untersuchung von gefährlichen Ereignissen im Eisenbahnbetrieb und
+
+f) den Eisenbahnaufsichtsbehörden der Länder.
+
+### Anlage 10 — (zu § 10 Absatz 4 und 6) Register der Zusatzbescheinigungen für Triebfahrzeugführer
+
+(Fundstelle: BGBl. I 2011, 733 - 736; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Register der Zusatzbescheinigungen
+
+Das Register gestaltet sich wie folgt:
+
+| Nr. | Anzuzeigende Daten |  |
+| --- | --- | --- |
+| Inhalt | Format | Status der Angabe |
+
+Teil 1 Angaben zum Triebfahrzeugführerschein
+
+| 1 | Nummer des Triebfahrzeugführerscheins |  |  |
+| --- | --- | --- | --- |
+| 1.1 | Nummer des Triebfahrzeugführerscheins, die den Zugriff auf Daten im Register der Triebfahrzeug- führerscheine ermöglicht | EIN (12 Ziffern) | Verbindlich |
+| 2 | Aktueller Status des Triebfahrzeugführerscheins |  |  |
+| 2.1 | Angabe des aktuellen Status des Triebfahrzeug- führerscheins – gültig – ausgesetzt – entzogen | Text | Verbindlich |
+
+Teil 2 Informationen über die erteilte Zusatzbescheinigung (entsprechend der Anlage 2 TfV)
+
+| 3 | Name des Inhabers (identisch mit dem Namen auf dem Triebfahrzeugführerschein) |  |  |  |
+| --- | --- | --- | --- | --- |
+| 3.1 | Im Reisepass oder Personalausweis angegebener Name | Text | Verbindlich |  |
+| 4 | Vorname des Inhabers (identisch mit dem Vornamen auf dem Triebfahrzeugführerschein) |  |  |  |
+| 4.1 | Im Reisepass oder Personalausweis angegebener Vorname | Text | Verbindlich |  |
+| 5 | Geburtsdatum des Inhabers |  |  |  |
+| 5.1 | Geburtsdatum des Inhabers | JJJJ-MM-TT | Verbindlich |  |
+| 6 | Geburtsort des Inhabers |  |  |  |
+| 6.1 | Geburtsort des Inhabers | Text | Verbindlich |  |
+| 7 | Ausstellungsdatum der Zusatzbescheinigung |  |  |  |
+| 7.1 | Datum der Ausstellung der Zusatzbescheinigung | JJJJ-MM-TT | Verbindlich |  |
+| 8 | Datum des Ablaufs der Gültigkeit der Zusatzbescheinigung |  |  |  |
+| 8.1 | Gültigkeit der Zusatzbescheinigung: unbefristet | Text | Verbindlich |  |
+| 9 | Bezeichnung des ausstellenden Unternehmers |  |  |  |
+| 9.1 | Bezeichnung des ausstellenden Unternehmers | Text | Verbindlich |  |
+| 11 | Lichtbild des Inhabers |  |  |  |
+| 11.1 | Lichtbild | Original oder eingescanntes Bild | Verbindlich |  |
+| 12 | Unterschrift des Inhabers |  |  |  |
+| 12.1 | Unterschrift | Original/Fotokopie/ eingescannte Unterschrift | Verbindlich |  |
+| 14 | Anschrift des Unternehmers, der den Triebfahrzeugführer verantwortlich einsetzt |  |  |  |
+| 14.1 | Anschrift des Unternehmers | Straße und Hausnummer | Text | Verbindlich |
+| 14.2 | Ort | Text | Verbindlich |  |
+| 14.3 | Land | Text | Verbindlich |  |
+| 14.4 | Postleitzahl | Alphanumerische Angabe | Verbindlich |  |
+| 14.6 | Telefonnummer | Text | Verbindlich |  |
+| 14.7 | Faxnummer | Text | Verbindlich |  |
+| 14.8 | E-Mail-Adresse | Text | Verbindlich |  |
+| 15 | Klasse |  |  |  |
+| 15.1 | Entsprechende Kodierung | Text | Verbindlich |  |
+| 16 | Fahrzeuge, die der Triebfahrzeugführer führen darf |  |  |  |
+| 16.1 | (Auflistung) | Text | Verbindlich |  |
+| 16.2 | Für jeden Eintrag ist das Datum der voraussichtlich nächsten Überprüfung anzuführen | JJJJ-MM-TT | Verbindlich |  |
+| 17 | Infrastruktur, auf der der Triebfahrzeugführer fahren darf |  |  |  |
+| 17.1 | (Auflistung) | Text | Verbindlich |  |
+| 17.2 | Für jeden Eintrag ist das Datum der voraussichtlich nächsten Überprüfung anzuführen | JJJJ-MM-TT | Verbindlich |  |
+| 18 | Sprachkenntnisse |  |  |  |
+| 18.1 | (Auflistung) | Text | Verbindlich |  |
+| 18.2 | Für jeden Eintrag ist das Datum der voraussichtlich nächsten Überprüfung anzuführen | JJJJ-MM-TT | Verbindlich |  |
+| 19 | Zusätzliche Angaben |  |  |  |
+| 19.1 | (Auflistung) | Text | Verbindlich |  |
+| 20 | Einschränkungen |  |  |  |
+| 20.1 | (Auflistung) | Text | Verbindlich |  |
+
+Teil 3 Aufzeichnungen zum Status der Zusatzbescheinigung
+
+| 23 | Änderung(en) |  |  |
+| --- | --- | --- | --- |
+| 23.1 | Datum der Änderung | JJJJ-MM-TT | Verbindlich |
+|  | Gründe für Änderungen in Bezug auf bestimmte Teile der Zusatzbescheinigung – Änderungen in Feld 3, „Klasse“ – Änderungen in Feld 4, „Zusätzliche Angaben“ – Änderungen in Feld 5, Erwerb neuer Sprach- kenntnisse oder regelmäßige Überprüfung von Kenntnissen – Änderungen in Feld 6, „Einschränkungen“ – Änderungen in Spalte 7, Erwerb neuer Kenntnisse in Bezug auf Fahrzeuge oder regelmäßige Überprüfung von Kenntnissen – Änderungen in Spalte 8, Erwerb neuer Kenntnisse in Bezug auf Infrastruktur oder regelmäßige Überprüfung von Kenntnissen | Text | Verbindlich |
+| 24 | Aussetzung(en) nach § 12 Absatz 2 Satz 2 in Verbindung mit § 5 Absatz 2 TfV |  |  |
+| 24.1 | Dauer der Aussetzung | Von (Datum) bis (Datum) | Verbindlich |
+| 24.2 | Grund der Aussetzung – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 1 TfV – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 2 TfV – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 3 und Satz 2 TfV – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 4 TfV | Text | Verbindlich |
+| 25 | Entziehung nach § 12 Absatz 2 Satz 2 TfV in Verbindung mit § 5 Absatz 2 TfV |  |  |
+| 25.1 | Datum der Entziehung | JJJJ-MM-TT | Verbindlich |
+| 25.2 | Grund der Entziehung – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 1 TfV – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 2 TfV – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 3 und Satz 2 TfV – Wegfall der Voraussetzung nach § 5 Absatz 2 Satz 1 Nummer 4 TfV | Text | Verbindlich |
+| 26 | Als verloren gemeldete Zusatzbescheinigung |  |  |
+| 26.1 | Datum der Meldung | JJJJ-MM-TT | Verbindlich |
+| 26.2 | Datum der Ausstellung einer Ersatzbescheinigung | JJJJ-MM-TT | Verbindlich |
+| 27 | Als entwendet gemeldete Zusatzbescheinigung |  |  |
+| 27.1 | Datum der Meldung | JJJJ-MM-TT | Verbindlich |
+| 27.2 | Datum der Ausstellung einer Ersatzbescheinigung | JJJJ-MM-TT | Verbindlich |
+| 28 | Als zerstört gemeldete Zusatzbescheinigung |  |  |
+| 28.1 | Datum der Meldung | JJJJ-MM-TT | Verbindlich |
+| 28.2 | Datum der Ausstellung einer Ersatzbescheinigung | JJJJ-MM-TT | Verbindlich |
+
+Teil 4 Aufzeichnungen in Verbindung mit den grundlegenden Anforderungen bei der Erteilung einer Zusatzbescheinigung und den Ergebnissen der regelmäßigen Überprüfungen
+
+| 29 | Sprachkenntnisse |  |  |  |
+| --- | --- | --- | --- | --- |
+| 29.1 | Grundlegende Anforderung | Arbeitssprache(n), für die erklärt wurde, dass die Anforderungen der Anlage 7 Abschnitt 6 TfV erfüllt waren | Text | Verbindlich |
+| 29.2 | Regelmäßige Überprüfung | Datum der Kenntnis- bescheinigung (Prüfung bestanden) für jede Sprache | JJJJ-MM-TT | Verbindlich |
+| 30 | Fahrzeugkenntnis |  |  |  |
+| 30.1 | Grundlegende Anforderung | Fahrzeuge, für die erklärt wurde, dass die Anforderungen der Anlage 6 TfV erfüllt waren | Text | Verbindlich |
+| 30.2 | Regelmäßige Überprüfung | Datum der regelmäßigen Überprüfung (bescheinigte Kenntnisse) | JJJJ-MM-TT | Verbindlich |
+| 31 | Infrastrukturkenntnis |  |  |  |
+| 31.1 | Grundlegende Anforderung | Infrastruktur, für die erklärt wurde, dass Anforderungen der Anlage 7 TfV erfüllt waren | Text | Verbindlich |
+| 31.2 | Regelmäßige Überprüfung | Datum der regelmäßigen Überprüfung (bescheinigte Kenntnisse) | JJJJ-MM-TT | Verbindlich |
+
+2. Auskunftsrechte
+
+Auskunft aus dem Register der Zusatzbescheinigungen ist den folgenden Berechtigten zur Echtheits- und Gültigkeitsfeststellung von Zusatzbescheinigungen sowie zur Feststellung des Vorliegens der nach § 5 Absatz 2 erforderlichen Voraussetzungen zu erteilen:
+
+a) der zuständigen Behörde;
+
+b) den zuständigen Behörden der anderen Mitgliedstaaten, in denen der Unternehmer seiner Geschäftstätigkeit nachgeht und in denen der Triebfahrzeugführer auf mindestens einer Strecke des Netzes Züge führen darf, betreffend der grenzüberschreitenden Tätigkeiten;
+
+c) der Bundesstelle für Eisenbahnunfalluntersuchung oder jeder Untersuchungsstelle eines anderen Mitgliedstaates der Europäischen Union im Sinne der Richtlinie (EU) 2016/798 zur Untersuchung von gefährlichen Ereignissen im Eisenbahnbetrieb und
+
+d) den Eisenbahnaufsichtsbehörden der Länder.
+
+### Anlage 11 — (zu § 11 Absatz 1 Satz 2 und Absatz 4 Satz 2) Häufigkeit der regelmäßigen Untersuchungen und Überprüfungen
+
+(Fundstelle: BGBl. I 2011, 737; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Häufigkeit der regelmäßigen ärztlichen Untersuchungen
+
+Die ärztliche Untersuchung wird bis zum Alter von 55 Jahren alle drei Jahre durchgeführt, danach jährlich.
+
+Abweichend von Satz 1 erhöht der nach § 16 anerkannte Arzt die Häufigkeit der Untersuchungen, wenn der Gesundheitszustand des Triebfahrzeugführers es erfordert.
+
+Der Arbeitgeber muss den nach § 16 anerkannten Arzt auffordern, die körperliche Eignung des Triebfahrzeugführers zu überprüfen, wenn er den Triebfahrzeugführer aus Sicherheitsgründen vom Dienst entbinden musste.
+
+2. Häufigkeit der regelmäßigen Überprüfungen der allgemeinen Fachkenntnisse
+
+Bei regelmäßigen Überprüfungen der allgemeinen Fachkenntnisse ist folgende Mindesthäufigkeit einzuhalten: alle drei Jahre.
+
+3. Häufigkeit der regelmäßigen Überprüfungen zur Aufrechterhaltung der Gültigkeit der Zusatzbescheinigung
+
+Bei regelmäßigen Überprüfungen ist folgende Mindesthäufigkeit einzuhalten:
+
+a) Sprachkenntnisse: alle drei Jahre oder nach jeder Abwesenheit von mehr als einem Jahr;
+
+b) infrastrukturbezogene Fachkenntnisse einschließlich der Kenntnisse von Betriebsverfahren, Zugbeeinflussungssystemen und Signalsystemen: alle drei Jahre und immer dann, wenn eine bestimmte Strecke länger als ein Jahr nicht befahren worden ist;
+
+c) fahrzeugbezogene Fachkenntnisse: alle drei Jahre.
+
+### Anlage 12 — (zu § 13 Absatz 2) Europäisches Modell für den Nachweis einer Zusatzbescheinigung
+
+(Fundstelle: BGBl. I 2011, 737 - 739; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Nachweis einer Zusatzbescheinigung
+
+In der Verfahrensbeschreibung nach § 9 Absatz 1 wird festgelegt, in welcher Sprache der Nachweis einer Zusatzbescheinigung ausgestellt wird; eine mehrsprachige Ausstellung ist möglich.
+
+2. Äußere Merkmale des Europäischen Modells des Nachweises einer Zusatzbescheinigung
+
+Das Europäische Modell des Nachweises einer Zusatzbescheinigung ist auf DIN A4-Papier zu erstellen und umfasst grundsätzlich ein Blatt; bei umfangreichen Angaben kann es auch mehr als ein Blatt umfassen.
+
+3. Fälschungsschutz
+
+Anlage 2 Unterabschnitt C gilt entsprechend.
+
+4. Europäisches Modell für den Nachweis einer Zusatzbescheinigung

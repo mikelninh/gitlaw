@@ -22,9 +22,21 @@ Im Sinne dieser Verordnung bezeichnet:
 
 1. Rückstellung für Beitragsrückerstattung: die Rückstellung für Beitragsrückerstattung gemäß § 139 Absatz 1 des Versicherungsaufsichtsgesetzes;
 
-2. Altbestand: a)bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen: aa)Versicherungsverträge, die in § 336 des Versicherungsaufsichtsgesetzes und in Artikel 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG vom 21. Juli 1994 (BGBl. I S. 1630, 3134) genannt sind, undbb)Versicherungsverträge, bei denen die Prämien und Leistungen bei unverändertem Verfahren der Risikoeinschätzung mit den Prämien und Leistungen der in Doppelbuchstabe aa genannten Versicherungsverträge übereinstimmen, soweit sie nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossen worden sind und die Lebensversicherungsunternehmen sie bis zum 12. April 2008 mit den Versicherungsverträgen nach Doppelbuchstabe aa gemeinsam abgerechnet haben;b)bei Pensionskassen: alle Lebensversicherungsverträge, denen ein genehmigter Geschäftsplan zugrunde liegt; bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen: aa)Versicherungsverträge, die in § 336 des Versicherungsaufsichtsgesetzes und in Artikel 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG vom 21. Juli 1994 (BGBl. I S. 1630, 3134) genannt sind, undbb)Versicherungsverträge, bei denen die Prämien und Leistungen bei unverändertem Verfahren der Risikoeinschätzung mit den Prämien und Leistungen der in Doppelbuchstabe aa genannten Versicherungsverträge übereinstimmen, soweit sie nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossen worden sind und die Lebensversicherungsunternehmen sie bis zum 12. April 2008 mit den Versicherungsverträgen nach Doppelbuchstabe aa gemeinsam abgerechnet haben; Versicherungsverträge, die in § 336 des Versicherungsaufsichtsgesetzes und in Artikel 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG vom 21. Juli 1994 (BGBl. I S. 1630, 3134) genannt sind, und Versicherungsverträge, bei denen die Prämien und Leistungen bei unverändertem Verfahren der Risikoeinschätzung mit den Prämien und Leistungen der in Doppelbuchstabe aa genannten Versicherungsverträge übereinstimmen, soweit sie nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossen worden sind und die Lebensversicherungsunternehmen sie bis zum 12. April 2008 mit den Versicherungsverträgen nach Doppelbuchstabe aa gemeinsam abgerechnet haben; bei Pensionskassen: alle Lebensversicherungsverträge, denen ein genehmigter Geschäftsplan zugrunde liegt;
+2. Altbestand:
 
-3. Neubestand: a)bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen: die nicht unter Nummer 2 Buchstabe a fallenden Lebensversicherungsverträge;b)bei Pensionskassen: die nicht unter Nummer 2 Buchstabe b fallenden Lebensversicherungsverträge. bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen: die nicht unter Nummer 2 Buchstabe a fallenden Lebensversicherungsverträge; bei Pensionskassen: die nicht unter Nummer 2 Buchstabe b fallenden Lebensversicherungsverträge.
+a) bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen:
+
+aa) Versicherungsverträge, die in § 336 des Versicherungsaufsichtsgesetzes und in Artikel 16 § 2 Satz 2 des Dritten Durchführungsgesetzes/EWG zum VAG vom 21. Juli 1994 (BGBl. I S. 1630, 3134) genannt sind, und
+
+bb) Versicherungsverträge, bei denen die Prämien und Leistungen bei unverändertem Verfahren der Risikoeinschätzung mit den Prämien und Leistungen der in Doppelbuchstabe aa genannten Versicherungsverträge übereinstimmen, soweit sie nach dem 31. Dezember 1994 und vor dem 1. Januar 1998 abgeschlossen worden sind und die Lebensversicherungsunternehmen sie bis zum 12. April 2008 mit den Versicherungsverträgen nach Doppelbuchstabe aa gemeinsam abgerechnet haben;
+
+b) bei Pensionskassen: alle Lebensversicherungsverträge, denen ein genehmigter Geschäftsplan zugrunde liegt;
+
+3. Neubestand:
+
+a) bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen: die nicht unter Nummer 2 Buchstabe a fallenden Lebensversicherungsverträge;
+
+b) bei Pensionskassen: die nicht unter Nummer 2 Buchstabe b fallenden Lebensversicherungsverträge.
 
 ### § 3 — Anzurechnende Kapitalerträge
 
@@ -52,6 +64,8 @@ Im Sinne dieser Verordnung bezeichnet:
 
 7. dem Saldo aus den mittleren Abrechnungsverbindlichkeiten und -forderungen aus dem passiven Rückversicherungsgeschäft (berechnet aus dem Saldo der Beträge in Formblatt 100 Seite 5 Zeile 15 Spalte 03 T und Seite 2 Zeile 10 Spalte 03 T der Versicherungsberichterstattungs-Verordnung).
 
+Dabei ist das eingeforderte, noch nicht eingezahlte Kapital (Betrag in Formblatt 100 Seite 2 Zeile 11 Spalte 03 der Versicherungsberichterstattungs-Verordnung) nicht zu berücksichtigen. Für die jeweiligen mittleren zinstragenden Passiva gilt Absatz 4 sinngemäß, wobei ein gemäß § 140 Absatz 4 des Versicherungsaufsichtsgesetzes gebildeter kollektiver Teil der Rückstellung für Beitragsrückerstattung bei den versicherungstechnischen Brutto-Rückstellungen für das selbst abgeschlossene Lebensversicherungsgeschäft einzubeziehen ist. Für die mittleren übrigen Posten gilt Absatz 4 Satz 1 sinngemäß.
+
 (6) Die anzurechnenden Kapitalerträge, die auf einen gemäß § 140 Absatz 4 des Versicherungsaufsichtsgesetzes gebildeten kollektiven Teil der Rückstellung für Beitragsrückerstattung entfallen, ergeben sich aus dem mit der Differenz der Erträge und der Aufwendungen aus den gesamten Kapitalanlagen (Betrag in Formblatt 200 Seite 1 Zeile 12 Spalte 04 der Versicherungsberichterstattungs-Verordnung), ohne die der Lebensversicherung für Rechnung und Risiko der Versicherungsnehmer zuzuordnenden Erträge und Aufwendungen, vervielfachten Verhältnis des arithmetischen Mittels des kollektiven Teils der Rückstellung für Beitragsrückerstattung an den letzten beiden Bilanzstichtagen zu den anzurechnenden mittleren Passiva gemäß Absatz 5.
 
 (7) Der extern finanzierte Rückstellungsteil ist der nach den Sätzen 2 bis 6 ermittelte Teilbetrag einer versicherungstechnischen Rückstellung, die auf Grund nicht mehr ausreichender Sicherheiten im Rechnungszins für die überschussberechtigten Verträge passiviert ist. Alt- und Neubestand werden dabei getrennt betrachtet; Jahresfehlbeträge werden dem Alt- und Neubestand anteilig entsprechend dem Zuwachs der Rückstellung nach Satz 1 zugeordnet. Am Bilanzstichtag im Kalenderjahr 2018 ist der extern finanzierte Rückstellungsteil null. Der extern finanzierte Rückstellungsteil wird am Ende eines Geschäftsjahres in dem Maße erhöht, in dem ein Jahresfehlbetrag
@@ -59,6 +73,18 @@ Im Sinne dieser Verordnung bezeichnet:
 1. den Zuwachs der Rückstellung nach Satz 1 nicht übersteigt und
 
 2. aus Eigenkapital gedeckt wird, das zur Absicherung der Zinsgarantien aus den Versicherungsverträgen von außen zugeführt worden ist und dessen Bereitstellung das Lebensversicherungsunternehmen unverzüglich der Aufsichtsbehörde angezeigt hat.
+
+Ist die Rückstellung nach Satz 1 im Geschäftsjahr zurückgegangen, vermindert das Lebensversicherungsunternehmen den extern finanzierten Rückstellungsteil auf einen Betrag, der die Rückstellung nach Satz 1 zum Bilanzstichtag des Geschäftsjahres nicht übersteigt. Ist der Betrag niedriger als die Rückstellung nach Satz 1, darf die Verminderung des extern finanzierten Rückstellungsteils nicht höher ausfallen als
+
+1. der Rückgang der Rückstellung nach Satz 1 im Geschäftsjahr und
+
+2. der höhere der beiden folgenden Werte:
+
+a) die Verminderung, die sich ergäbe, wenn der extern finanzierte Rückstellungsteil im gleichen Verhältnis wie die Rückstellung nach Satz 1 reduziert würde,
+
+b) 50 Prozent der Mindestzuführung in Abhängigkeit von den Kapitalerträgen nach § 6 Absatz 1.
+
+Lebensversicherungsunternehmen, die einen extern finanzierten Rückstellungsteil führen, erläutern der Aufsichtsbehörde spätestens sieben Monate nach Ende des Geschäftsjahres seine Veränderung im Geschäftsjahr.
 
 ### § 4 — Mindestzuführung zur Rückstellung für Beitragsrückerstattung bei Lebensversicherungsunternehmen mit Ausnahme der Pensionskassen
 
@@ -69,6 +95,8 @@ Im Sinne dieser Verordnung bezeichnet:
 2. am Risikoergebnis (Summe der Beträge in Nachweisung 213 Zeile 04, 05, 12 und 13 jeweils Spalte 01 T der Versicherungsberichterstattungs-Verordnung) und
 
 3. am übrigen Ergebnis (Summe der Beträge in Nachweisung 213 Zeile 06, 09, 10, 11, 14 und 15 jeweils Spalte 01 T der Versicherungsberichterstattungs-Verordnung).
+
+Die Mindestzuführung zur Rückstellung für Beitragsrückerstattung wird berechnet nach Absatz 2 und § 6 Absatz 2. Alt- und Neubestand werden dabei getrennt betrachtet.
 
 (2) Von der Summe der gemäß § 6 Absatz 1, §§ 7 und 8 ermittelten Beträge werden, getrennt für Alt- und Neubestand, die auf die überschussberechtigten Versicherungsverträge entfallende Direktgutschrift (Summe der Beträge in Formblatt 200 Seite 2 Zeile 25 Spalte 03, Seite 3 Zeile 11 Spalte 03 und Seite 3 Zeile 13 Spalte 03 der Versicherungsberichterstattungs-Verordnung) einschließlich der auf die überschussberechtigten Versicherungsverträge entfallenden Schlusszahlungen auf Grund der Beteiligung an den Bewertungsreserven, soweit diese Schlusszahlungen in Form einer Direktgutschrift ausgeschüttet werden, abgezogen. Ergibt sich rechnerisch eine negative Mindestzuführung zur Rückstellung für Beitragsrückerstattung, wird sie durch Null ersetzt.
 
@@ -83,6 +111,8 @@ Im Sinne dieser Verordnung bezeichnet:
 3. den Brutto-Aufwendungen für die erfolgsabhängige Beitragsrückerstattung (Betrag in Formblatt 200 Seite 3 Zeile 16 Spalte 04 der Versicherungsberichterstattungs-Verordnung) und
 
 4. der im Geschäftsjahr gewährten Direktgutschrift (Summe der Beträge in Formblatt 200 Seite 2 Zeile 25, Seite 3 Zeile 11 und 13 jeweils Spalte 03 der Versicherungsberichterstattungs-Verordnung).
+
+Pensionskassen haben die genauen Beträge des Kapitalanlageergebnisses, des Risikoergebnisses und des übrigen Ergebnisses für die überschussberechtigten Verträge im Rahmen des versicherungsmathematischen Gutachtens gemäß § 17 der Versicherungsberichterstattungs-Verordnung im Einzelnen herzuleiten. Die Mindestzuführung zur Rückstellung für Beitragsrückerstattung berechnet sich nach Absatz 2 und § 6 Absatz 2. Alt- und Neubestand werden dabei getrennt betrachtet.
 
 (2) Die Mindestzuführung zur Rückstellung für Beitragsrückerstattung für die überschussberechtigten Versicherungsverträge ergibt sich aus dem nach § 4 Absatz 2 für diese Versicherungsverträge, getrennt für Alt- und Neubestand ermittelten Saldo durch Abzug des Betrages, der zur Beitragssenkung oder zur Finanzierung von Versicherungsleistungen an Beitrags statt verwendet wird, sofern in der Satzung eine entsprechende Verwendung vor Feststellung der Zuführung zur Rückstellung für Beitragsrückerstattung festgelegt ist. Der Betrag, der zur Beitragssenkung oder zur Finanzierung von Versicherungsleistungen an Beitrags statt verwendet wird, ist im Rahmen des versicherungsmathematischen Gutachtens gemäß § 17 der Versicherungsberichterstattungs-Verordnung herzuleiten. Ergibt sich rechnerisch eine negative Mindestzuführung zur Rückstellung für Beitragsrückerstattung, wird diese durch Null ersetzt.
 
@@ -112,6 +142,10 @@ Die Mindestzuführung zur Rückstellung für Beitragsrückerstattung in Abhängi
 
 (2) Die Mindestzuführung kann zur Deckung des Solvabilitätsbedarfs oder unvorhersehbarer Verluste aus dem Kapitalanlageergebnis nur bis auf den folgenden, als Formel dargestellten Betrag reduziert werden:
 
+aKE – Rz – Sv + RE + üE.
+
+Dabei sind:
+
 aKE = die anzurechnenden Kapitalerträge nach § 3 Absatz 1, 2 und 6,
 
 Rz = die rechnungsmäßigen Zinsen ohne die anteilig auf die überschussberechtigten Versicherungsverträge entfallenden Zinsen auf die Pensionsrückstellungen,
@@ -121,6 +155,8 @@ Sv = der zur Deckung des Solvabilitätsbedarfs erforderliche Betrag,
 RE = das Risikoergebnis,
 
 üE = das übrige Ergebnis.
+
+Das Risikoergebnis und das übrige Ergebnis sind dabei durch Null zu ersetzen, wenn sie negativ sind. Ergibt sich rechnerisch ein negativer Betrag, ist er durch Null zu ersetzen. § 139 Absatz 2 des Versicherungsaufsichtsgesetzes bleibt unberührt.
 
 (3) Soweit der Betrag, um den die Mindestzuführung reduziert werden kann, dem Alt- oder Neubestand oder einem kollektiven Teil der Rückstellung für Beitragsrückerstattung ganz oder teilweise zugeordnet werden kann, verringert sich die Mindestzuführung für den Alt- oder Neubestand oder zum kollektiven Teil der Rückstellung für Beitragsrückerstattung um den zugeordneten Teilbetrag. Soweit der genannte Betrag nicht zugeordnet werden kann, verringert sich die Mindestzuführung für den Alt- und Neubestand und zum kollektiven Teil der Rückstellung für Beitragsrückerstattung entsprechend dem jeweiligen Anteil an der gesamten Mindestzuführung. Die Verpflichtung des Unternehmens zur Aufstellung eines Zuführungsplans bleibt hiervon grundsätzlich unberührt.
 
@@ -142,9 +178,15 @@ Zu jedem Ermittlungszeitpunkt ist der nach § 11 bestimmte Bezugszins mit dem h�
 
 2. für den Zeitraum nach Ablauf von 15 Jahren der jeweils maßgebliche Rechnungszins
 
+zugrunde gelegt wird. Im Übrigen sind dieselben Berechnungs- und Bewertungsansätze wie bei der Deckungsrückstellung anzuwenden.
+
 ### § 13 — Höchstbetrag des ungebundenen Teils der Rückstellung für Beitragsrückerstattung
 
 Die Summe aus dem ungebundenen Teil der Rückstellung für Beitragsrückerstattung im Sinne des § 28 Absatz 8 Nummer 2 Buchstabe h der Versicherungsunternehmens-Rechnungslegungsverordnung und einem etwaigen bereits über das Folgejahr hinaus festgelegten Teil der Rückstellung für Beitragsrückerstattung darf nicht höher sein als folgender als Formel dargestellter Betrag:
+
+0,8 x SP + 2 x (FR + DG) + Max {0; (1 – DNZ / 0,05) x SP}.
+
+Dabei sind:
 
 SP = im Fall von Pensionskassen der Betrag gemäß § 17 der Kapitalausstattungs-Verordnung vom 18. April 2016 (BGBl. I S. 795) in der jeweils geltenden Fassung, in allen anderen Fällen der Betrag gemäß den §§ 9 bis 14 der Kapitalausstattungs-Verordnung,
 
@@ -153,6 +195,8 @@ FR = der festgelegte Teil der Rückstellung für Beitragsrückerstattung im Sinn
 DG = der im Folgejahr auf Grund der deklarierten Überschussbeteiligung zu erwartende Betrag der Direktgutschrift (Summe der Beträge in Formblatt 200 Seite 2 Zeile 25, Seite 3 Zeile 11 und 13 jeweils Spalte 03 der Versicherungsberichterstattungs-Verordnung),
 
 DNZ = der Durchschnitt der Nettoverzinsungen der Kapitalanlagen der letzten drei Geschäftsjahre.
+
+Die Nettoverzinsung ist das Nettoergebnis aus Kapitalanlagen (Formblatt 3 der Versicherungsunternehmens-Rechnungslegungsverordnung, Ertragsposten I.3 abzüglich Aufwandsposten I.10, jedoch ohne die auf die Kapitalanlagen für Rechnung und Risiko von Inhabern von Lebensversicherungspolicen entfallenden Beträge), bezogen auf den mittleren Kapitalanlagenbestand des abgelaufenen Geschäftsjahres (Formblatt 1 der Versicherungsunternehmens-Rechnungslegungsverordnung, arithmetisches Mittel des Aktivpostens C am Bilanzstichtag des Geschäftsjahres und des Vorjahres).
 
 ### § 14 — Anzeigepflicht
 
@@ -178,6 +222,38 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage 1 — (zu § 15 Absatz 1)
 
+(Fundstelle: BGBl. I 2016, 837)
+
+Angaben zur Beteiligung der Versicherten an den Erträgen im Geschäftsjahr …
+
+Erträge:
+
+| Kapitalerträge | … Euro |
+| --- | --- |
+| Risikoergebnis | … Euro |
+| übriges Ergebnis | … Euro |
+| Summe | … Euro |
+
+Aufgliederung der Beteiligung der Versicherten an den Erträgen:
+
+| Rechnungszins | … Euro |
+| --- | --- |
+| Direktgutschrift | … Euro |
+| Zuführung zur RfB | … Euro |
+| Summe | … Euro |
+
+Die Ertragsquellen sind die anzurechnenden Kapitalerträge, das Risikoergebnis (soweit positiv) und das übrige Ergebnis (soweit positiv) im Sinne der §§ 6 bis 8 der Mindestzuführungsverordnung für den überschussberechtigten Versicherungsbestand. Der Eintrag „–“ bedeutet, dass die betreffende Ertragsquelle mit einem Verlust abgeschlossen hat.
+
 ### Anlage 2 — (zu § 15 Absatz 3)
 
+(Fundstelle: BGBl. I 2020, 1688)
+
+Durch Einschüsse finanzierte Absicherung der Zinsgarantien im Geschäftsjahr …
+
+| Stand am Anfang des Geschäftsjahres | … Euro |
+| --- | --- |
+| Stand am Ende des Geschäftsjahres | … Euro |
+
 Im Geschäftsjahr ist ein Betrag von … Euro zur Rückerstattung früherer Einschüsse verfügbar.
+
+Das Lebensversicherungsunternehmen hatte die Rückstellungen erhöht, um die Zinsgarantien der Versicherungsverträge gegen das anhaltende Niedrigzinsumfeld abzusichern. Zur Finanzierung der höheren Rückstellungen hat das Unternehmen Einschüsse erhalten. Die Tabelle gibt an, in welchem Umfang dadurch Einschüsse in den Rückstellungen gebunden sind (entspricht dem extern finanzierten Rückstellungsteil im Sinne des § 3 Absatz 7 der Mindestzuführungsverordnung). Wird ein Teil der gebundenen Einschüsse nicht mehr zur Absicherung der Zinsgarantien benötigt, kann er zur Rückerstattung der Einschüsse verwendet werden.

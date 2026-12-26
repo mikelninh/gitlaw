@@ -30,8 +30,7 @@ Ohne Schuld handelt, wer eine Tat nach den §§ 8 bis 15 in Ausführung eines mi
 
 Die Verfolgung von Verbrechen nach diesem Gesetz und die Vollstreckung der wegen ihnen verhängten Strafen verjähren nicht.
 
-## Abschnitt 1: Völkermord und Verbrechen gegen die
-Menschlichkeit
+## Abschnitt 1: Völkermord und Verbrechen gegen die Menschlichkeit
 
 ### § 6 — Völkermord
 
@@ -46,6 +45,8 @@ Menschlichkeit
 4. Maßregeln verhängt, die Geburten innerhalb der Gruppe verhindern sollen,
 
 5. ein Kind der Gruppe gewaltsam in eine andere Gruppe überführt,
+
+wird mit lebenslanger Freiheitsstrafe bestraft.
 
 (2) In minder schweren Fällen des Absatzes 1 Nr. 2 bis 5 ist die Strafe Freiheitsstrafe nicht unter fünf Jahren.
 
@@ -65,13 +66,19 @@ Menschlichkeit
 
 6. einen sexuellen Übergriff auf einen anderen Menschen begeht, ihn sexuell nötigt oder vergewaltigt, ihn zur Prostitution nötigt, ihn sexuell versklavt, ihn der Fortpflanzungsfähigkeit beraubt, einen unter Anwendung von Zwang geschwängerten Menschen in der Absicht, die ethnische Zusammensetzung einer Bevölkerung zu beeinflussen oder Taten nach den §§ 6 bis 13 zu begehen, gefangen hält oder eine Schwangerschaft gegen oder ohne den Willen des schwangeren Menschen abbricht,
 
-7. einen Menschen dadurch zwangsweise verschwinden lässt, dass er in der Absicht, ihn nicht nur kurzzeitig dem Schutz des Gesetzes zu entziehen,a)ihn im Auftrag oder mit Billigung eines Staates oder einer politischen Organisation entführt oder sonst in schwerwiegender Weise der körperlichen Freiheit beraubt, ohne dass im Weiteren unverzüglich wahrheitsgemäß Auskunft über sein Schicksal und seinen Verbleib erteilt wird, oderb)sich im Auftrag des Staates oder der politischen Organisation oder entgegen einer Rechtspflicht weigert, unverzüglich Auskunft über das Schicksal und den Verbleib des Menschen zu erteilen, der unter den Voraussetzungen des Buchstaben a seiner körperlichen Freiheit beraubt wurde, oder eine falsche Auskunft dazu erteilt, ihn im Auftrag oder mit Billigung eines Staates oder einer politischen Organisation entführt oder sonst in schwerwiegender Weise der körperlichen Freiheit beraubt, ohne dass im Weiteren unverzüglich wahrheitsgemäß Auskunft über sein Schicksal und seinen Verbleib erteilt wird, oder sich im Auftrag des Staates oder der politischen Organisation oder entgegen einer Rechtspflicht weigert, unverzüglich Auskunft über das Schicksal und den Verbleib des Menschen zu erteilen, der unter den Voraussetzungen des Buchstaben a seiner körperlichen Freiheit beraubt wurde, oder eine falsche Auskunft dazu erteilt,
+7. einen Menschen dadurch zwangsweise verschwinden lässt, dass er in der Absicht, ihn nicht nur kurzzeitig dem Schutz des Gesetzes zu entziehen,
+
+a) ihn im Auftrag oder mit Billigung eines Staates oder einer politischen Organisation entführt oder sonst in schwerwiegender Weise der körperlichen Freiheit beraubt, ohne dass im Weiteren unverzüglich wahrheitsgemäß Auskunft über sein Schicksal und seinen Verbleib erteilt wird, oder
+
+b) sich im Auftrag des Staates oder der politischen Organisation oder entgegen einer Rechtspflicht weigert, unverzüglich Auskunft über das Schicksal und den Verbleib des Menschen zu erteilen, der unter den Voraussetzungen des Buchstaben a seiner körperlichen Freiheit beraubt wurde, oder eine falsche Auskunft dazu erteilt,
 
 8. einem anderen Menschen schwere körperliche oder seelische Schäden, insbesondere der in § 226 des Strafgesetzbuches bezeichneten Art, zufügt,
 
 9. einen Menschen unter Verstoß gegen eine allgemeine Regel des Völkerrechts in schwerwiegender Weise der körperlichen Freiheit beraubt oder
 
 10. eine identifizierbare Gruppe oder Gemeinschaft verfolgt, indem er ihr aus politischen, rassischen, nationalen, ethnischen, kulturellen oder religiösen Gründen, aus Gründen des Geschlechts, der sexuellen Orientierung oder aus anderen nach den allgemeinen Regeln des Völkerrechts als unzulässig anerkannten Gründen grundlegende Menschenrechte entzieht oder diese wesentlich einschränkt,
+
+wird in den Fällen der Nummern 1 und 2 mit lebenslanger Freiheitsstrafe, in den Fällen der Nummern 3 bis 7 mit Freiheitsstrafe nicht unter fünf Jahren und in den Fällen der Nummern 8 bis 10 mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
 (2) In minder schweren Fällen des Absatzes 1 Nr. 2 ist die Strafe Freiheitsstrafe nicht unter fünf Jahren, in minder schweren Fällen des Absatzes 1 Nr. 3 bis 7 Freiheitsstrafe nicht unter zwei Jahren und in minder schweren Fällen des Absatzes 1 Nr. 8 und 9 Freiheitsstrafe nicht unter einem Jahr.
 
@@ -101,9 +108,17 @@ Menschlichkeit
 
 7. gegen eine nach dem humanitären Völkerrecht zu schützende Person eine erhebliche Strafe, insbesondere die Todesstrafe oder eine Freiheitsstrafe verhängt oder vollstreckt, ohne dass diese Person in einem unparteiischen ordentlichen Gerichtsverfahren, das die völkerrechtlich erforderlichen Rechtsgarantien bietet, abgeurteilt worden ist,
 
-8. eine nach dem humanitären Völkerrecht zu schützende Person in die Gefahr des Todes oder einer schweren Gesundheitsschädigung bringt, indem era)an einer solchen Person Versuche vornimmt, in die sie nicht zuvor freiwillig und ausdrücklich eingewilligt hat oder die weder medizinisch notwendig sind noch in ihrem Interesse durchgeführt werden,b)einer solchen Person Gewebe oder Organe für Übertragungszwecke entnimmt, sofern es sich nicht um die Entnahme von Blut oder Haut zu therapeutischen Zwecken im Einklang mit den allgemein anerkannten medizinischen Grundsätzen handelt und die Person zuvor nicht freiwillig und ausdrücklich eingewilligt hat, oderc)bei einer solchen Person medizinisch nicht anerkannte Behandlungsmethoden anwendet, ohne dass dies medizinisch notwendig ist und die Person zuvor freiwillig und ausdrücklich eingewilligt hat, oder an einer solchen Person Versuche vornimmt, in die sie nicht zuvor freiwillig und ausdrücklich eingewilligt hat oder die weder medizinisch notwendig sind noch in ihrem Interesse durchgeführt werden, einer solchen Person Gewebe oder Organe für Übertragungszwecke entnimmt, sofern es sich nicht um die Entnahme von Blut oder Haut zu therapeutischen Zwecken im Einklang mit den allgemein anerkannten medizinischen Grundsätzen handelt und die Person zuvor nicht freiwillig und ausdrücklich eingewilligt hat, oder bei einer solchen Person medizinisch nicht anerkannte Behandlungsmethoden anwendet, ohne dass dies medizinisch notwendig ist und die Person zuvor freiwillig und ausdrücklich eingewilligt hat, oder
+8. eine nach dem humanitären Völkerrecht zu schützende Person in die Gefahr des Todes oder einer schweren Gesundheitsschädigung bringt, indem er
+
+a) an einer solchen Person Versuche vornimmt, in die sie nicht zuvor freiwillig und ausdrücklich eingewilligt hat oder die weder medizinisch notwendig sind noch in ihrem Interesse durchgeführt werden,
+
+b) einer solchen Person Gewebe oder Organe für Übertragungszwecke entnimmt, sofern es sich nicht um die Entnahme von Blut oder Haut zu therapeutischen Zwecken im Einklang mit den allgemein anerkannten medizinischen Grundsätzen handelt und die Person zuvor nicht freiwillig und ausdrücklich eingewilligt hat, oder
+
+c) bei einer solchen Person medizinisch nicht anerkannte Behandlungsmethoden anwendet, ohne dass dies medizinisch notwendig ist und die Person zuvor freiwillig und ausdrücklich eingewilligt hat, oder
 
 9. eine nach dem humanitären Völkerrecht zu schützende Person in schwerwiegender Weise entwürdigend oder erniedrigend behandelt,
+
+wird in den Fällen der Nummer 1 mit lebenslanger Freiheitsstrafe, in den Fällen der Nummer 2 mit Freiheitsstrafe nicht unter fünf Jahren, in den Fällen der Nummern 3 bis 5 mit Freiheitsstrafe nicht unter drei Jahren, in den Fällen der Nummern 6 bis 8 mit Freiheitsstrafe nicht unter zwei Jahren und in den Fällen der Nummer 9 mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 
 (2) Wer im Zusammenhang mit einem internationalen oder nichtinternationalen bewaffneten Konflikt einen Angehörigen der gegnerischen Streitkräfte oder einen Kämpfer der gegnerischen Partei verwundet, nachdem dieser sich bedingungslos ergeben hat oder sonst außer Gefecht ist, wird mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
@@ -116,6 +131,8 @@ Menschlichkeit
 3. eine geschützte Person im Sinne des Absatzes 6 Nr. 1 mit Gewalt oder durch Drohung mit einem empfindlichen Übel zum Dienst in den Streitkräften einer feindlichen Macht nötigt oder
 
 4. einen Angehörigen der gegnerischen Partei mit Gewalt oder durch Drohung mit einem empfindlichen Übel nötigt, an Kriegshandlungen gegen sein eigenes Land teilzunehmen,
+
+wird mit Freiheitsstrafe nicht unter zwei Jahren bestraft.
 
 (4) Verursacht der Täter durch eine Tat nach Absatz 1 Nr. 2 bis 6 den Tod des Opfers, so ist in den Fällen des Absatzes 1 Nr. 2 die Strafe lebenslange Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren, in den Fällen des Absatzes 1 Nr. 3 bis 5 Freiheitsstrafe nicht unter fünf Jahren, in den Fällen des Absatzes 1 Nr. 6 Freiheitsstrafe nicht unter drei Jahren. Führt eine Handlung nach Absatz 1 Nr. 8 zum Tod oder zu einer schweren Gesundheitsschädigung, so ist die Strafe Freiheitsstrafe nicht unter drei Jahren.
 
@@ -143,6 +160,8 @@ Menschlichkeit
 
 2. einen Angriff gegen Personen, Gebäude, Material, Sanitätseinheiten oder Sanitätstransportmittel richtet, die in Übereinstimmung mit dem humanitären Völkerrecht mit den Schutzzeichen der Genfer Abkommen gekennzeichnet sind,
 
+wird mit Freiheitsstrafe nicht unter drei Jahren bestraft. In minder schweren Fällen, insbesondere wenn der Angriff nicht mit militärischen Mitteln erfolgt, ist die Strafe Freiheitsstrafe nicht unter einem Jahr.
+
 (2) Wer im Zusammenhang mit einem internationalen oder nichtinternationalen bewaffneten Konflikt die Schutzzeichen der Genfer Abkommen, die Parlamentärflagge oder die Flagge, die militärischen Abzeichen oder die Uniform des Feindes oder der Vereinten Nationen missbraucht und dadurch den Tod oder die schwere Verletzung eines Menschen (§ 226 des Strafgesetzbuches) verursacht, wird mit Freiheitsstrafe nicht unter fünf Jahren bestraft.
 
 ### § 11 — Kriegsverbrechen des Einsatzes verbotener Methoden der Kriegsführung
@@ -165,6 +184,8 @@ Menschlichkeit
 
 8. mit militärischen Mitteln einen Angriff durchführt und dabei als sicher erwartet, dass der Angriff weitreichende, langfristige und schwere Schäden an der natürlichen Umwelt verursachen wird, die außer Verhältnis zu dem insgesamt erwarteten konkreten und unmittelbaren militärischen Vorteil stehen,
 
+wird mit Freiheitsstrafe nicht unter drei Jahren bestraft. In minder schweren Fällen der Nummer 2 ist die Strafe Freiheitsstrafe nicht unter einem Jahr.
+
 (2) Verursacht der Täter durch eine Tat nach Absatz 1 Nr. 1 bis 6 den Tod oder die schwere Verletzung einer Zivilperson (§ 226 des Strafgesetzbuches) oder einer nach dem humanitären Völkerrecht zu schützenden Person, wird er mit Freiheitsstrafe nicht unter fünf Jahren bestraft. Führt der Täter den Tod vorsätzlich herbei, ist die Strafe lebenslange Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.
 
 ### § 12 — Kriegsverbrechen des Einsatzes verbotener Mittel der Kriegsführung
@@ -180,6 +201,8 @@ Menschlichkeit
 4. Waffen verwendet, deren Hauptwirkung darin besteht, durch Splitter zu verletzen, die im menschlichen Körper durch Röntgenstrahlen nicht entdeckt werden können, oder
 
 5. Laserwaffen verwendet, die eigens dazu entworfen sind, die dauerhafte Erblindung des unbewehrten Auges zu verursachen,
+
+wird mit Freiheitsstrafe nicht unter drei Jahren bestraft.
 
 (2) Verursacht der Täter durch eine Tat nach Absatz 1 den Tod oder die schwere Verletzung einer Zivilperson (§ 226 des Strafgesetzbuches) oder einer nach dem humanitären Völkerrecht zu schützenden Person, wird er mit Freiheitsstrafe nicht unter fünf Jahren bestraft. Führt der Täter den Tod vorsätzlich herbei, ist die Strafe lebenslange Freiheitsstrafe oder Freiheitsstrafe nicht unter zehn Jahren.
 
@@ -220,3 +243,12 @@ Menschlichkeit
 (2) § 4 Abs. 2 gilt entsprechend.
 
 ### Anlage — (zu § 8 Abs. 6 Nr. 1)
+
+| Die Genfer Abkommen im Sinne des Gesetzes sind: |  |  |
+| --- | --- | --- |
+| - I. | Genfer Abkommen | vom 12. August 1949 zur Verbesserung des Loses der Verwundeten und Kranken der Streitkräfte im Felde (BGBl. 1954 II S. 781, 783), |
+| - II. | Genfer Abkommen | vom 12. August 1949 zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der Streitkräfte zur See (BGBl. 1954 II S. 781, 813), |
+| -III. | Genfer Abkommen | vom 12. August 1949 über die Behandlung der Kriegsgefangenen (BGBl. 1954 II S. 781, 838) und |
+| - IV. | Genfer Abkommen | vom 12. August 1949 zum Schutze von Zivilpersonen in Kriegszeiten (BGBl. 1954 II S. 781, 917). |
+| Das Zusatzprotokoll I im Sinne des Gesetzes ist: |  |  |
+| Zusatzprotokoll zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) vom 8. Juni 1977 (BGBl. 1990 II S. 1550, 1551). |  |  |

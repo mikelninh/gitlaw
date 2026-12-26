@@ -2,7 +2,7 @@
 
 **Abkürzung:** AusbDienstLArbbV 6
 **Ausfertigungsdatum:** 2023-01-24
-**Stand:** Die V tritt gem. § 2 am 31.12.2026 außer Kraft
+**Hinweis:** Die V tritt gem. § 2 am 31.12.2026 außer Kraft
 
 ---
 
@@ -22,4 +22,8 @@ Auf Grund des § 7 Absatz 1 und 2 in Verbindung mit Absatz 4 des Arbeitnehmer-En
 
 Diese Verordnung tritt am 1. Februar 2023 in Kraft und am 31. Dezember 2026 außer Kraft.
 
-### Anlage — (zu § 1 Absatz 1)
+### Anlage — (zu § 1 Absatz 1) Rechtsnormen des Tarifvertrags Nr. 7 zur Regelung des Mindestlohns für pädagogisches Personal vom 27. Juli 2022
+
+(Fundstelle: BGBl 2023 I Nr. 22, S. 3 - 6)
+
+(Text der Anlage siehe: TVMindestlohnPäda 6)

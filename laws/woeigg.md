@@ -2,7 +2,8 @@
 
 **Abkürzung:** WoEigG
 **Ausfertigungsdatum:** 1951-03-15
-**Stand:** Neugefasst durch Bek. v. 12.1.2021 I 34;
+**Stand:** zuletzt geändert durch Art. 1 G v. 10.10.2024 I Nr. 306
+**Hinweis:** Neugefasst durch Bek. v. 12.1.2021 I 34;
 
 ---
 
@@ -73,6 +74,8 @@ Wohnungseigentum wird durch die vertragliche Einräumung von Sondereigentum (§ 
 1. eine von der Baubehörde mit Unterschrift und Siegel oder Stempel versehene Bauzeichnung, aus der die Aufteilung des Gebäudes und des Grundstücks sowie die Lage und Größe der im Sondereigentum und der im gemeinschaftlichen Eigentum stehenden Teile des Gebäudes und des Grundstücks ersichtlich ist (Aufteilungsplan); alle zu demselben Wohnungseigentum gehörenden Einzelräume und Teile des Grundstücks sind mit der jeweils gleichen Nummer zu kennzeichnen;
 
 2. eine Bescheinigung der Baubehörde, dass die Voraussetzungen des § 3 Absatz 3 vorliegen.
+
+Wenn in der Eintragungsbewilligung für die einzelnen Sondereigentumsrechte Nummern angegeben werden, sollen sie mit denen des Aufteilungsplans übereinstimmen.
 
 (5) Für Teileigentumsgrundbücher gelten die Vorschriften über Wohnungsgrundbücher entsprechend.
 
@@ -202,6 +205,8 @@ Wer Wohnungseigentum gebraucht, ohne Wohnungseigentümer zu sein, hat gegenüber
 
 2. eine Benutzung des gemeinschaftlichen Eigentums und des Sondereigentums
 
+verlangen, die dem Interesse der Gesamtheit der Wohnungseigentümer nach billigem Ermessen (ordnungsmäßige Verwaltung und Benutzung) und, soweit solche bestehen, den gesetzlichen Regelungen, Vereinbarungen und Beschlüssen entsprechen.
+
 (3) Jeder Wohnungseigentümer ist berechtigt, ohne Zustimmung der anderen Wohnungseigentümer die Maßnahmen zu treffen, die zur Abwendung eines dem gemeinschaftlichen Eigentum unmittelbar drohenden Schadens notwendig sind.
 
 (4) Jeder Wohnungseigentümer kann von der Gemeinschaft der Wohnungseigentümer Einsicht in die Verwaltungsunterlagen verlangen.
@@ -242,6 +247,8 @@ Wer Wohnungseigentum gebraucht, ohne Wohnungseigentümer zu sein, hat gegenüber
 
 5. der Stromerzeugung durch Steckersolargeräte
 
+dienen. Über die Durchführung ist im Rahmen ordnungsmäßiger Verwaltung zu beschließen.
+
 (3) Unbeschadet des Absatzes 2 kann jeder Wohnungseigentümer verlangen, dass ihm eine bauliche Veränderung gestattet wird, wenn alle Wohnungseigentümer, deren Rechte durch die bauliche Veränderung über das bei einem geordneten Zusammenleben unvermeidliche Maß hinaus beeinträchtigt werden, einverstanden sind.
 
 (4) Bauliche Veränderungen, die die Wohnanlage grundlegend umgestalten oder einen Wohnungseigentümer ohne sein Einverständnis gegenüber anderen unbillig benachteiligen, dürfen nicht beschlossen und gestattet werden; sie können auch nicht verlangt werden.
@@ -255,6 +262,8 @@ Wer Wohnungseigentum gebraucht, ohne Wohnungseigentümer zu sein, hat gegenüber
 1. die mit mehr als zwei Dritteln der abgegebenen Stimmen und der Hälfte aller Miteigentumsanteile beschlossen wurde, es sei denn, die bauliche Veränderung ist mit unverhältnismäßigen Kosten verbunden, oder
 
 2. deren Kosten sich innerhalb eines angemessenen Zeitraums amortisieren.
+
+Für die Nutzungen gilt § 16 Absatz 1.
 
 (3) Die Kosten anderer als der in den Absätzen 1 und 2 bezeichneten baulichen Veränderungen haben die Wohnungseigentümer, die sie beschlossen haben, nach dem Verhältnis ihrer Anteile (§ 16 Absatz 1 Satz 2) zu tragen. Ihnen gebühren die Nutzungen entsprechend § 16 Absatz 1.
 
@@ -299,6 +308,8 @@ Ist das Gebäude zu mehr als der Hälfte seines Wertes zerstört und ist der Sch
 2. der schriftlichen Beschlüsse mit Angabe von Ort und Datum der Verkündung und
 
 3. der Urteilsformeln der gerichtlichen Entscheidungen in einem Rechtsstreit gemäß § 43 mit Angabe ihres Datums, des Gerichts und der Parteien,
+
+soweit diese Beschlüsse und gerichtlichen Entscheidungen nach dem 1. Juli 2007 ergangen sind. Die Beschlüsse und gerichtlichen Entscheidungen sind fortlaufend einzutragen und zu nummerieren. Sind sie angefochten oder aufgehoben worden, so ist dies anzumerken. Im Fall einer Aufhebung kann von einer Anmerkung abgesehen und die Eintragung gelöscht werden. Eine Eintragung kann auch gelöscht werden, wenn sie aus einem anderen Grund für die Wohnungseigentümer keine Bedeutung mehr hat. Die Eintragungen, Vermerke und Löschungen gemäß den Sätzen 3 bis 6 sind unverzüglich zu erledigen und mit Datum zu versehen. Einem Wohnungseigentümer oder einem Dritten, den ein Wohnungseigentümer ermächtigt hat, ist auf sein Verlangen Einsicht in die Beschluss-Sammlung zu geben.
 
 (8) Die Beschluss-Sammlung ist von dem Verwalter zu führen. Fehlt ein Verwalter, so ist der Vorsitzende der Wohnungseigentümerversammlung verpflichtet, die Beschluss-Sammlung zu führen, sofern die Wohnungseigentümer durch Stimmenmehrheit keinen anderen für diese Aufgabe bestellt haben.
 
@@ -395,6 +406,8 @@ Ist das Gebäude zu mehr als der Hälfte seines Wertes zerstört und ist der Sch
 1. eine von der Baubehörde mit Unterschrift und Siegel oder Stempel versehene Bauzeichnung, aus der die Aufteilung des Gebäudes sowie die Lage und Größe der dem Dauerwohnrecht unterliegenden Gebäude- und Grundstücksteile ersichtlich ist (Aufteilungsplan); alle zu demselben Dauerwohnrecht gehörenden Einzelräume sind mit der jeweils gleichen Nummer zu kennzeichnen;
 
 2. eine Bescheinigung der Baubehörde, dass die Voraussetzungen des Absatzes 1 vorliegen.
+
+Wenn in der Eintragungsbewilligung für die einzelnen Dauerwohnrechte Nummern angegeben werden, sollen sie mit denen des Aufteilungsplans übereinstimmen.
 
 (3) Das Grundbuchamt soll die Eintragung des Dauerwohnrechts ablehnen, wenn über die in § 33 Absatz 4 Nummer 1 bis 4 bezeichneten Angelegenheiten, über die Voraussetzungen des Heimfallanspruchs (§ 36 Absatz 1) und über die Entschädigung beim Heimfall (§ 36 Absatz 4) keine Vereinbarungen getroffen sind.
 
@@ -513,6 +526,8 @@ Die Anfechtungsklage muss innerhalb eines Monats nach der Beschlussfassung erhob
 ## Teil 4: Ergänzende Bestimmungen
 
 ### § 46 — Veräußerung ohne erforderliche Zustimmung
+
+Fehlt eine nach § 12 erforderliche Zustimmung, so sind die Veräußerung und das zugrundeliegende Verpflichtungsgeschäft unbeschadet der sonstigen Voraussetzungen wirksam, wenn die Eintragung der Veräußerung oder einer Auflassungsvormerkung in das Grundbuch vor dem 15. Januar 1994 erfolgt ist und es sich um die erstmalige Veräußerung dieses Wohnungseigentums nach seiner Begründung handelt, es sei denn, dass eine rechtskräftige gerichtliche Entscheidung entgegensteht. Das Fehlen der Zustimmung steht in diesen Fällen dem Eintritt der Rechtsfolgen des § 878 des Bürgerlichen Gesetzbuchs nicht entgegen. Die Sätze 1 und 2 gelten entsprechend in den Fällen der §§ 30 und 35 des Wohnungseigentumsgesetzes.
 
 > § 46 Satz 2 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "des" eingefügt
 

@@ -1,7 +1,4 @@
-# Gesetz zu dem Abkommen vom 16. Mai 1991 zwischen der Regierung der
-Bundesrepublik Deutschland und der Regierung der Union der Sozialistischen
-Sowjetrepubliken über die Beendigung der Tätigkeit der Sowjetisch-Deutschen
-Aktiengesellschaft Wismut
+# Gesetz zu dem Abkommen vom 16. Mai 1991 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Union der Sozialistischen Sowjetrepubliken über die Beendigung der Tätigkeit der Sowjetisch-Deutschen Aktiengesellschaft Wismut
 
 **Abkürzung:** WismutAGAbkG
 **Ausfertigungsdatum:** 1991-12-12
@@ -18,8 +15,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 Dem in Chemnitz am 16. Mai 1991 unterzeichneten Abkommen zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Union der Sozialistischen Sowjetrepubliken über die Beendigung der Tätigkeit der Sowjetisch-Deutschen Aktiengesellschaft Wismut wird zugestimmt. Das Abkommen wird nachstehend veröffentlicht.
 
-## Art 2: Umwandlung der Sowjetisch-Deutschen
-Aktiengesellschaft Wismut
+## Art 2: Umwandlung der Sowjetisch-Deutschen Aktiengesellschaft Wismut
 
 ### § 1
 
@@ -71,8 +67,7 @@ Die vorläufigen Geschäftsführer haben beim Handelsregister zur Eintragung anz
 
 Liegen die gesetzlichen Voraussetzungen für die Eintragung der Wismut GmbH vor, löscht das Registergericht den Zusatz "im Aufbau" in der bisherigen Firma der Gesellschaft. Außerdem sind die Höhe des Stammkapitals und die Geschäftsführer einzutragen. Ferner ist einzutragen, welche Vertretungsbefugnis die Geschäftsführer haben. Der Gesellschaftsvertrag und seine Änderungen bedürfen zu ihrer Wirksamkeit keiner Bestätigung durch die nach dem Bergrecht für die Bestätigung des Gesellschaftsvertrages zuständigen Behörde.
 
-## Art 3: Spaltung der Wismut GmbH im Aufbau
-oder der Wismut GmbH
+## Art 3: Spaltung der Wismut GmbH im Aufbau oder der Wismut GmbH
 
 ### § 1
 
@@ -81,6 +76,8 @@ oder der Wismut GmbH
 1. als Aufspaltung zur Neugründung unter Auflösung ohne Abwicklung der übertragenden Gesellschaft durch gleichzeitige Übertragung ihrer Vermögensteile jeweils als Gesamtheit auf andere dadurch gegründete neue Kapitalgesellschaften oder
 
 2. als Abspaltung zur Neugründung unter Fortbestand der übertragenden Gesellschaft durch Übertragung eines Teils oder mehrerer Teile des Vermögens dieser Gesellschaft jeweils als Gesamtheit auf eine oder mehrere dadurch gegründete neue Kapitalgesellschaft oder Kapitalgesellschaften
+
+gegen Gewährung von Geschäftsanteilen an den neuen Gesellschaften an die Bundesrepublik Deutschland.
 
 (2) Die Abspaltung eines Vermögensteils der Wismut GmbH im Aufbau, der die Stillegung der Bergbaubetriebe, die Sanierung und Rekultivierung der Bergbaualtlasten des Unternehmens durchführen soll, soll zum 1. Januar 1992 erfolgen.
 
@@ -104,8 +101,7 @@ Das D-Markbilanzgesetz in der Fassung der Bekanntmachung vom 18. April 1991 (BGB
 
 (4) Für die Mineralölsteuer sind ab dem 1. Juli 1990 das Mineralölsteuerrecht der Deutschen Demokratischen Republik und ab dem 3. Oktober 1990 das Mineralölsteuerrecht der Bundesrepublik Deutschland mit der Maßgabe anzuwenden, daß Mineralöle von der Besteuerung ausgenommen sind, die unbelastet bezogen und im eigenen Unternehmen für betriebliche Zwecke bis zum 31. Dezember 1990 verbraucht worden sind.
 
-## Art 5: Bergbauberechtigung, Strahlenschutzerlaubnisse
-und -zulassungen
+## Art 5: Bergbauberechtigung, Strahlenschutzerlaubnisse und -zulassungen
 
 ### § 1
 

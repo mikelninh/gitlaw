@@ -21,9 +21,25 @@
 
 2. Balkonen, Loggien, Dachgärten und Terrassen,
 
+wenn sie ausschließlich zu der Wohnung oder dem Wohnheim gehören.
+
 (3) Zur Wohnfläche gehören nicht die Grundflächen folgender Räume:
 
-1. Zubehörräume, insbesondere:a)Kellerräume, b)Abstellräume und Kellerersatzräume außerhalb der Wohnung, c)Waschküchen, d)Bodenräume, e)Trockenräume, f)Heizungsräume und g)Garagen, Kellerräume, Abstellräume und Kellerersatzräume außerhalb der Wohnung, Waschküchen, Bodenräume, Trockenräume, Heizungsräume und Garagen,
+1. Zubehörräume, insbesondere:
+
+a) Kellerräume,
+
+b) Abstellräume und Kellerersatzräume außerhalb der Wohnung,
+
+c) Waschküchen,
+
+d) Bodenräume,
+
+e) Trockenräume,
+
+f) Heizungsräume und
+
+g) Garagen,
 
 2. Räume, die nicht den an ihre Nutzung zu stellenden Anforderungen des Bauordnungsrechts der Länder genügen, sowie
 
@@ -62,6 +78,8 @@
 1. für ein Genehmigungs-, Anzeige-, Genehmigungsfreistellungs- oder ähnliches Verfahren nach dem Bauordnungsrecht der Länder gefertigt oder, wenn ein bauordnungsrechtliches Verfahren nicht erforderlich ist, für ein solches geeignet sein und
 
 2. die Ermittlung der lichten Maße zwischen den Bauteilen im Sinne des Absatzes 1 ermöglichen.
+
+Ist die Grundfläche nach einer Bauzeichnung ermittelt worden und ist abweichend von dieser Bauzeichnung gebaut worden, ist die Grundfläche durch Ausmessung im fertig gestellten Wohnraum oder auf Grund einer berichtigten Bauzeichnung neu zu ermitteln.
 
 ### § 4 — Anrechnung der Grundflächen
 

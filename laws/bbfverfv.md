@@ -35,6 +35,8 @@ Diese Verordnung regelt zur Feststellung und Bescheinigung der individuellen ber
 
 2. das Verfahren für die gemeinsame Festlegung und Veröffentlichung von Feststellungsinstrumenten.
 
+Satz 1 gilt nicht für die nur nach § 73 Absatz 1 Nummer 1 Berufsbildungsgesetz zuständigen Stellen.
+
 (3) Das Bundesinstitut für Berufsbildung hat ein Verzeichnis der Verwaltungsvereinbarungen zu führen, um für die obersten Bundes- und Landesbehörden bei deren Aufgabenerledigung Transparenz über die Umsetzung der Verpflichtungen nach Absatz 2 herzustellen. Es hat den obersten Bundes- oder Landesbehörden auf Antrag schriftlich oder elektronisch Auskünfte aus dem Verzeichnis zu erteilen. Die Handwerkskammern oder die sonstigen nach dem Berufsbildungsgesetz zuständigen Stellen haben unverzüglich nach Abschluss einer Verwaltungsvereinbarung nach Absatz 2 die Eintragung in das Verzeichnis beim Bundesinstitut für Berufsbildung zu beantragen. Der Antrag auf Eintragung kann schriftlich oder elektronisch gestellt werden; eine Kopie der Verwaltungsvereinbarung ist beizufügen. Die Sätze 3 und 4 sind bei Änderungen der Verwaltungsvereinbarungen entsprechend anzuwenden.
 
 (4) Die Verwaltungsvereinbarungen müssen bis zum Ablauf des 31. Dezember 2025 geschlossen sein. Die erstmalige bundeseinheitliche Festlegung und Veröffentlichung von Feststellungsinstrumenten für Ausbildungsberufe, für die nach Absatz 1 Satz 1 eine Festlegung zu treffen ist, hat bis zum Ablauf des 31. Dezember 2026 zu erfolgen.
@@ -46,6 +48,8 @@ Diese Verordnung regelt zur Feststellung und Bescheinigung der individuellen ber
 1. für den Bund die oberste Bundesbehörde für ihren Geschäftsbereich oder mehrere oberste Bundesbehörden gemeinsam für ihre Geschäftsbereiche sowie
 
 2. ein Land für seinen Bereich und für die Gemeinden und Gemeindeverbände oder mehrere Länder gemeinsam für ihre Bereiche und für die Gemeinden und Gemeindeverbände
+
+eine oder mehrere zuständige Stellen bestimmen, die die Aufgaben nach den Absätzen 1 bis 5 für die jeweiligen zuständigen Stellen übernehmen.
 
 (7) Liegt für einen Ausbildungsberuf eine bundeseinheitliche Festlegung und Veröffentlichung nach Absatz 1 nicht oder noch nicht vor, legt die Feststellerin oder der Feststeller selbst Feststellungsinstrumente fest. Die Handwerkskammer oder die sonstige nach dem Berufsbildungsgesetz zuständige Stelle unterstützt die Feststellerin oder den Feststeller in geeigneter Weise.
 
@@ -63,6 +67,8 @@ Feststellungsinstrumente
 
 5. können in den Fällen des § 2 Absatz 1 Mindestanforderungen an die Art und den Umfang konkreter Aufgabenstellungen vorsehen.
 
+Regelt eine Ausbildungsordnung keine berufsprofilgebenden Berufsbildpositionen, ist für die Zuordnung von Feststellungsinstrumenten und das Verfahren zur Würdigung der Leistungen eine methodisch mit der Definition berufsprofilgebender Berufsbildpositionen vergleichbare Differenzierung des Berufsbildes vorzunehmen.
+
 ### § 4 — Auswahl der Feststellungsinstrumente
 
 Die Feststellerin oder der Feststeller wählt die Feststellungsinstrumente für ein konkretes Feststellungsverfahren aus, indem sie oder er aus den nach § 2 Absatz 1 bundeseinheitlich festgelegten und veröffentlichten Feststellungsinstrumenten
@@ -72,6 +78,14 @@ Die Feststellerin oder der Feststeller wählt die Feststellungsinstrumente für 
 2. wenn sich der Antrag auf die Feststellung der überwiegenden oder in den Fällen des § 50d des Berufsbildungsgesetzes oder des § 41d der Handwerksordnung auf die Feststellung der teilweisen Vergleichbarkeit der individuellen beruflichen Handlungsfähigkeit richtet, die Feststellungsinstrumente an die im Antrag vorgetragene und somit festzustellende individuelle berufliche Handlungsfähigkeit anpasst, und
 
 3. diese in konkrete Aufgabenstellungen umsetzt.
+
+In den Fällen des § 2 Absatz 7 ist Satz 1 mit folgenden Maßgaben anzuwenden,
+
+1. dass die Nummer 1 ersatzlos entfällt,
+
+2. die Nummer 2 mit der Festlegung zusammen fällt und
+
+3. auf die Auswahl der Feststellungsinstrumente durch die Feststellerin oder den Feststeller § 2 Absatz 7 Satz 2 entsprechend anzuwenden ist.
 
 ### § 5 — Verfahren zur Würdigung der Leistungen
 
@@ -125,8 +139,120 @@ Das Verfahren ist zu dokumentieren. Die Verfahrensdokumentation muss enthalten:
 
 Diese Verordnung tritt am 8. November 2024 in Kraft.
 
-### Anlage 1 — (zu § 7 Absatz 1)
+### Anlage 1 — (zu § 7 Absatz 1) Zeugnis über die Feststellung der vollständigen Vergleichbarkeit der beruflichen Handlungsfähigkeit
 
-### Anlage 2 — (zu § 7 Absatz 2)
+(Fundstelle: BGBl. 2024 I Nr. 346, S. 6)
 
-### Anlage 3 — (zu § 7 Absatz 3)
+[Logo/Bezeichnung der zuständigen Stelle]
+
+Zeugnis
+
+über die Feststellung der vollständigen Vergleichbarkeit der beruflichen Handlungsfähigkeit
+
+nach § 50c Absatz 3 Satz 2 des Berufsbildungsgesetzes/nach § 41c Absatz 3 Satz 2 der Handwerksordnung [Unzutreffendes streichen]
+
+Hiermit wird die Feststellung der vollständigen Vergleichbarkeit der beruflichen Handlungsfähigkeit von
+
+[Vorname, Name, Geburtsdatum der Antragstellerin oder des Antragstellers]
+
+mit der für die Ausübung des Referenzberufs
+
+[konkrete Bezeichnung des Referenzberufs, ggf. Fachrichtung, Datum der Ausbildungsordnung]
+
+erforderlichen beruflichen Handlungsfähigkeit bescheinigt.
+
+[Ort, Datum, Unterschrift(en)]
+
+### Anlage 2 — (zu § 7 Absatz 2) Bescheid über die Feststellung der überwiegenden Vergleichbarkeit der beruflichen Handlungsfähigkeit
+
+(Fundstelle: BGBl. 2024 I Nr. 346, S. 7)
+
+[Logo/Bezeichnung der zuständigen Stelle]
+
+Bescheid
+
+über die Feststellung der überwiegenden Vergleichbarkeit der beruflichen Handlungsfähigkeit
+
+nach § 50c Absatz 3 Satz 1 des Berufsbildungsgesetzes/nach § 41c Absatz 3 Satz 1 der Handwerksordnung [Unzutreffendes streichen]
+
+Hiermit wird die Feststellung der überwiegenden Vergleichbarkeit der beruflichen Handlungsfähigkeit von
+
+[Vorname, Name, Geburtsdatum der Antragstellerin oder des Antragstellers]
+
+mit der für die Ausübung des Referenzberufs
+
+[konkrete Bezeichnung des Referenzberufs, ggf. Fachrichtung, Datum der Ausbildungsordnung]
+
+erforderlichen beruflichen Handlungsfähigkeit bescheinigt.
+
+Im Einzelnen: [nachstehend Unzutreffendes streichen]
+
+1. Eine vollständige Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+2. Eine überwiegende Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+[Einschließlich Erläuterung des jeweiligen Feststellungsergebnisses unter Berücksichtigung berufsprofilgebender Fertigkeiten, Kenntnisse und Fähigkeiten des Ausbildungsrahmenplanes]
+
+3. Eine Vergleichbarkeit ist hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen nicht festgestellt worden:
+
+[Ort, Datum, Unterschrift(en)]
+
+### Anlage 3 — (zu § 7 Absatz 3) Bescheid über die Feststellung der teilweisen Vergleichbarkeit der beruflichen Handlungsfähigkeit
+
+(Fundstelle: BGBl. 2024 I Nr. 346, S. 8 - 9)
+
+[Logo/Bezeichnung der zuständigen Stelle]
+
+Bescheid
+
+über die Feststellung der teilweisen Vergleichbarkeit der beruflichen Handlungsfähigkeit
+
+[und der vollständigen/überwiegenden Vergleichbarkeit mit einer Referenzausbildungsregelung]
+
+nach § 50d des Berufsbildungsgesetzes/nach § 41d der Handwerksordnung[bei entsprechendem Antrag]
+
+Hiermit wird die Feststellung der teilweisen Vergleichbarkeit der beruflichen Handlungsfähigkeit von
+
+[Vorname, Name, Geburtsdatum der Antragstellerin oder des Antragstellers]
+
+mit der für die Ausübung des Referenzberufs
+
+[konkrete Bezeichnung des Referenzberufs, ggf. Fachrichtung, Datum der Ausbildungsordnung]
+
+erforderlichen beruflichen Handlungsfähigkeit bescheinigt.
+
+Im Einzelnen: [nachstehend Unzutreffendes streichen]
+
+1. Eine vollständige Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+2. Eine überwiegende Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+[Einschließlich Erläuterung des jeweiligen Feststellungsergebnisses unter Berücksichtigung berufsprofilgebender Fertigkeiten, Kenntnisse und Fähigkeiten des Ausbildungsrahmenplanes]
+
+3. Eine teilweise Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+[Einschließlich Erläuterung des jeweiligen Feststellungsergebnisses unter Berücksichtigung berufsprofilgebender Fertigkeiten, Kenntnisse und Fähigkeiten des Ausbildungsrahmenplanes]
+
+4. Eine Vergleichbarkeit ist hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen nicht festgestellt worden:
+
+[bei entsprechendem Antrag; dabei je nach Variante der Vergleichbarkeit Unzutreffendes streichen]
+
+Zusätzlich wird hiermit die festgestellte vollständige/überwiegende Vergleichbarkeit mit der Referenzausbildungsregelung
+
+[konkrete Bezeichnung der Referenzausbildungsregelung, Datum]
+
+bescheinigt.
+
+[Im Falle der überwiegenden Vergleichbarkeit mit der Referenzausbildungsregelung zusätzlich:]
+
+Im Einzelnen: [nachstehend Unzutreffendes streichen]
+
+1. Eine vollständige Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+2. Eine überwiegende Vergleichbarkeit besteht hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen:
+
+[Einschließlich Erläuterung des jeweiligen Feststellungsergebnisses unter Berücksichtigung berufsprofilgebender Fertigkeiten, Kenntnisse und Fähigkeiten des Ausbildungsrahmenplanes]
+
+3. Eine Vergleichbarkeit ist hinsichtlich folgender berufsprofilgebender Berufsbildposition/folgender berufsprofilgebender Berufsbildpositionen nicht festgestellt worden:
+
+[Ort, Datum, Unterschrift(en)]

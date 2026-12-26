@@ -2,7 +2,8 @@
 
 **Abkürzung:** MArbV
 **Ausfertigungsdatum:** 1972-04-26
-**Stand:** Neugefasst durch Bek. v. 4.11.2009 I 3701;
+**Stand:** Zuletzt geändert durch Art. 12 G v. 27.2.2025 I Nr. 72
+**Hinweis:** Neugefasst durch Bek. v. 4.11.2009 I 3701;
 
 ---
 
@@ -46,6 +47,12 @@ Vergütungen für Mehrarbeit an Beamtinnen und Beamte des Bundes dürfen nur nac
 
 3. einer Vergütung nach der Sanitätsdienstvergütungsverordnung.
 
+Abweichend von Satz 1 Nummer 2 kann im Geschäftsbereich des Bundesministeriums der Verteidigung neben Auslandsdienstbezügen nach § 52 des Bundesbesoldungsgesetzes eine Vergütung für Mehrarbeit gewährt werden, wenn eine Dienstbefreiung nicht möglich ist wegen
+
+1. einer unmittelbaren Unterstützung soldatischer Tätigkeiten in den Streitkräften zum Zwecke der Sicherstellung der militärischen Einsatzbereitschaft im Rahmen der Landes- und Bündnisverteidigung oder
+
+2. einer unmittelbaren Unterstützung in den Fällen des § 30c Absatz 4 des Soldatengesetzes.
+
 (4) Ist die Gewährung einer Mehrarbeitsvergütung neben einer Zulage ganz oder teilweise ausgeschlossen, gilt dies auch für eine nach Wegfall der Zulage gewährte Ausgleichszulage, solange diese noch nicht bis zur Hälfte aufgezehrt ist.
 
 ### § 3
@@ -66,7 +73,21 @@ Vergütungen für Mehrarbeit an Beamtinnen und Beamte des Bundes dürfen nur nac
 
 ### § 4
 
+(1) Die Vergütung beträgt je Stunde
+
+| 1. | in den Besoldungsgruppen A 3 bis A 4 | 15,42 Euro, |
+| --- | --- | --- |
+| 2. | in den Besoldungsgruppen A 5 bis A 8 | 18,22 Euro, |
+| 3. | in den Besoldungsgruppen A 9 bis A 12 | 25,03 Euro, |
+| 4. | in den Besoldungsgruppen A 13 bis A 16 | 34,46 Euro. |
+
 (2) Diese Beträge gelten auch für Beamtinnen und Beamte vergleichbarer Besoldungsgruppen, die der Bundesbesoldungsordnung C angehören.
+
+(3) Bei Mehrarbeit im Schuldienst beträgt die Vergütung abweichend von Absatz 1 je Unterrichtsstunde für Lehrkräfte an Fachhochschulen und Fachschulen des Bundes
+
+| 1. | im gehobenen Dienst | 34,24 Euro, |
+| --- | --- | --- |
+| 2. | im höheren Dienst | 40,00 Euro. |
 
 (4) Die in den Absätzen 1 und 3 enthaltenen Vergütungssätze gelten nur für Mehrarbeit, die nach dem Inkrafttreten dieser Sätze geleistet wird.
 

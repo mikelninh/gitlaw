@@ -2,7 +2,8 @@
 
 **Abkürzung:** ChemSanktionsV
 **Ausfertigungsdatum:** 2013-04-24
-**Stand:** Neugefasst durch Bek. v. 10.05.2016 I 1175;
+**Stand:** zuletzt geändert durch Art. 1 V v. 15.1.2025 I Nr. 11
+**Hinweis:** Neugefasst durch Bek. v. 10.05.2016 I 1175;
 
 ---
 
@@ -44,7 +45,11 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 15. (weggefallen)
 
-16. entgegen Nummer 23 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 1 Unterabsatz 1, Absatz 2 Unterabsatz 1, Absatz 5 Unterabsatz 2, Absatz 6, Absatz 8 Unterabsatz 1 oder Absatz 10 der zugehörigen Spalte 2 Cadmium oder eine seiner Verbindungen in einem Gemisch, einem Erzeugnis oder in einem Bestandteil eines Erzeugnisses verwendet oderb)Absatz 1 Unterabsatz 2, Absatz 2 Unterabsatz 1 oder 3, Absatz 5 Unterabsatz 3, Absatz 6, Absatz 8 Unterabsatz 2 oder Absatz 10 der zugehörigen Spalte 2 ein Gemisch, ein Erzeugnis oder einen Bestandteil eines Erzeugnisses in Verkehr bringt, Absatz 1 Unterabsatz 1, Absatz 2 Unterabsatz 1, Absatz 5 Unterabsatz 2, Absatz 6, Absatz 8 Unterabsatz 1 oder Absatz 10 der zugehörigen Spalte 2 Cadmium oder eine seiner Verbindungen in einem Gemisch, einem Erzeugnis oder in einem Bestandteil eines Erzeugnisses verwendet oder Absatz 1 Unterabsatz 2, Absatz 2 Unterabsatz 1 oder 3, Absatz 5 Unterabsatz 3, Absatz 6, Absatz 8 Unterabsatz 2 oder Absatz 10 der zugehörigen Spalte 2 ein Gemisch, ein Erzeugnis oder einen Bestandteil eines Erzeugnisses in Verkehr bringt,
+16. entgegen Nummer 23 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 1 Unterabsatz 1, Absatz 2 Unterabsatz 1, Absatz 5 Unterabsatz 2, Absatz 6, Absatz 8 Unterabsatz 1 oder Absatz 10 der zugehörigen Spalte 2 Cadmium oder eine seiner Verbindungen in einem Gemisch, einem Erzeugnis oder in einem Bestandteil eines Erzeugnisses verwendet oder
+
+b) Absatz 1 Unterabsatz 2, Absatz 2 Unterabsatz 1 oder 3, Absatz 5 Unterabsatz 3, Absatz 6, Absatz 8 Unterabsatz 2 oder Absatz 10 der zugehörigen Spalte 2 ein Gemisch, ein Erzeugnis oder einen Bestandteil eines Erzeugnisses in Verkehr bringt,
 
 17. entgegen Nummer 24 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 1 der zugehörigen Spalte 2 Monomethyl-tetrachlordiphenylmethan in Verkehr bringt oder verwendet oder ein dort genanntes Erzeugnis in Verkehr bringt,
 
@@ -82,9 +87,17 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 32. entgegen Nummer 50 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 1 Satz 1 oder Absatz 2 Unterabsatz 1 der zugehörigen Spalte 2 ein Weichmacheröl in Verkehr bringt oder verwendet oder einen dort genannten Reifen oder ein dort genanntes Profil in Verkehr bringt,
 
-32a. entgegen Nummer 50 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 5 Unterabsatz 1 oder Absatz 6 der zugehörigen Spalte 2 ein dort genanntes Erzeugnis, ein dort genanntes Spielzeug oder einen dort genannten Artikel in Verkehr bringt, obwohl ein dort genannter Bestandteil bei unmittelbarer Berührung mit der Haut oder der Mundhöhle einen dort genannten Wert überschreitet, oderb)Absatz 9 oder Absatz 10 der zugehörigen Spalte 2 ein Granulat oder einen Mulch in Verkehr bringt oder verwendet, Absatz 5 Unterabsatz 1 oder Absatz 6 der zugehörigen Spalte 2 ein dort genanntes Erzeugnis, ein dort genanntes Spielzeug oder einen dort genannten Artikel in Verkehr bringt, obwohl ein dort genannter Bestandteil bei unmittelbarer Berührung mit der Haut oder der Mundhöhle einen dort genannten Wert überschreitet, oder Absatz 9 oder Absatz 10 der zugehörigen Spalte 2 ein Granulat oder einen Mulch in Verkehr bringt oder verwendet,
+32a. entgegen Nummer 50 der Spalte 1 des Anhangs XVII in Verbindung mit
 
-33. entgegen Nummer 51 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 1 der zugehörigen Spalte 2 ein dort genanntes Phthalat verwendet oderb)Absatz 2 oder Absatz 3 der zugehörigen Spalte 2 ein dort genanntes Phthalat in einem Spielzeug, in einem Babyartikel oder in einem Erzeugnis in Verkehr bringt, Absatz 1 der zugehörigen Spalte 2 ein dort genanntes Phthalat verwendet oder Absatz 2 oder Absatz 3 der zugehörigen Spalte 2 ein dort genanntes Phthalat in einem Spielzeug, in einem Babyartikel oder in einem Erzeugnis in Verkehr bringt,
+a) Absatz 5 Unterabsatz 1 oder Absatz 6 der zugehörigen Spalte 2 ein dort genanntes Erzeugnis, ein dort genanntes Spielzeug oder einen dort genannten Artikel in Verkehr bringt, obwohl ein dort genannter Bestandteil bei unmittelbarer Berührung mit der Haut oder der Mundhöhle einen dort genannten Wert überschreitet, oder
+
+b) Absatz 9 oder Absatz 10 der zugehörigen Spalte 2 ein Granulat oder einen Mulch in Verkehr bringt oder verwendet,
+
+33. entgegen Nummer 51 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 1 der zugehörigen Spalte 2 ein dort genanntes Phthalat verwendet oder
+
+b) Absatz 2 oder Absatz 3 der zugehörigen Spalte 2 ein dort genanntes Phthalat in einem Spielzeug, in einem Babyartikel oder in einem Erzeugnis in Verkehr bringt,
 
 33a. entgegen Nummer 52 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 1 oder Absatz 2 der zugehörigen Spalte 2 ein dort genanntes Phthalat verwendet oder ein Phthalat enthaltendes Spielzeug oder einen Phthalat enthaltenden Babyartikel in Verkehr bringt,
 
@@ -106,7 +119,15 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 42. entgegen Nummer 62 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 1 oder Absatz 2 der zugehörigen Spalte 2 Phenylquecksilberacetat, -propionat, - -2-ethylhexanoat, -octanoat oder Phenylquecksilberneodecanoat als Stoff oder in einem Gemisch herstellt, in Verkehr bringt oder verwendet oder ein dort genanntes Erzeugnis oder einen seiner Bestandteile in Verkehr bringt,
 
-43. entgegen Nummer 63 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 1, auch in Verbindung mit Absatz 3 oder Absatz 7 Unterabsatz 1, der zugehörigen Spalte 2 Blei oder eine seiner Verbindungen in Verkehr bringt oder verwendet,b)Absatz 11 Unterabsatz 1 Buchstabe a der zugehörigen Spalte 2 Schrotmunition mit einer dort genannten Bleikonzentration verschießt,c)Absatz 15 der zugehörigen Spalte 2 ein dort genanntes Erzeugnis in Verkehr bringt oder verwendet oderd)Absatz 18 Unterabsatz 2 der zugehörigen Spalte 2 Hart-PVC verwendet, Absatz 1, auch in Verbindung mit Absatz 3 oder Absatz 7 Unterabsatz 1, der zugehörigen Spalte 2 Blei oder eine seiner Verbindungen in Verkehr bringt oder verwendet, Absatz 11 Unterabsatz 1 Buchstabe a der zugehörigen Spalte 2 Schrotmunition mit einer dort genannten Bleikonzentration verschießt, Absatz 15 der zugehörigen Spalte 2 ein dort genanntes Erzeugnis in Verkehr bringt oder verwendet oder Absatz 18 Unterabsatz 2 der zugehörigen Spalte 2 Hart-PVC verwendet,
+43. entgegen Nummer 63 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 1, auch in Verbindung mit Absatz 3 oder Absatz 7 Unterabsatz 1, der zugehörigen Spalte 2 Blei oder eine seiner Verbindungen in Verkehr bringt oder verwendet,
+
+b) Absatz 11 Unterabsatz 1 Buchstabe a der zugehörigen Spalte 2 Schrotmunition mit einer dort genannten Bleikonzentration verschießt,
+
+c) Absatz 15 der zugehörigen Spalte 2 ein dort genanntes Erzeugnis in Verkehr bringt oder verwendet oder
+
+d) Absatz 18 Unterabsatz 2 der zugehörigen Spalte 2 Hart-PVC verwendet,
 
 44. entgegen Nummer 64 der Spalte 1 des Anhangs XVII in Verbindung mit der zugehörigen Spalte 2 1,4-Dichlorbenzol in Verkehr bringt oder verwendet,
 
@@ -114,7 +135,11 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 46. entgegen Nummer 66 der Spalte 1 des Anhangs XVII in Verbindung mit der zugehörigen Spalte 2 Bisphenol A in einem Thermopapier in Verkehr bringt,
 
-47. entgegen Nummer 68 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 1 der zugehörigen Spalte 2 einen dort genannten Stoff herstellt oder in Verkehr bringt oderb)Absatz 2, auch in Verbindung mit Absatz 3 Satz 1, Absatz 4, Absatz 10 Satz 1 oder Satz 2 oder Absatz 11 Satz 1, der zugehörigen Spalte 2 einen dort genannten Stoff verwendet oder in Verkehr bringt, Absatz 1 der zugehörigen Spalte 2 einen dort genannten Stoff herstellt oder in Verkehr bringt oder Absatz 2, auch in Verbindung mit Absatz 3 Satz 1, Absatz 4, Absatz 10 Satz 1 oder Satz 2 oder Absatz 11 Satz 1, der zugehörigen Spalte 2 einen dort genannten Stoff verwendet oder in Verkehr bringt,
+47. entgegen Nummer 68 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 1 der zugehörigen Spalte 2 einen dort genannten Stoff herstellt oder in Verkehr bringt oder
+
+b) Absatz 2, auch in Verbindung mit Absatz 3 Satz 1, Absatz 4, Absatz 10 Satz 1 oder Satz 2 oder Absatz 11 Satz 1, der zugehörigen Spalte 2 einen dort genannten Stoff verwendet oder in Verkehr bringt,
 
 48. entgegen Nummer 69 der Spalte 1 des Anhangs XVII in Verbindung mit der zugehörigen Spalte 2 Methanol in den Verkehr bringt,
 
@@ -162,11 +187,19 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 10. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 57 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 3 der zugehörigen Spalte 2 nicht gewährleistet, dass ein dort genannter Kontaktklebstoff mit der dort genannten Aufschrift versehen ist,
 
-11. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 63 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 18 Unterabsatz 3 Satz 1 der zugehörigen Spalte 2 nicht sicherstellt, dass ein dort genanntes PVC-Erzeugnis mit der dort genannten Angabe versehen ist, oderb)Absatz 18 Unterabsatz 3 Satz 2 der zugehörigen Spalte 2 eine dort genannte Kennzeichnung nicht, nicht richtig, nicht vollständig oder nicht vor dem Inverkehrbringen auf der Verpackung anbringt, Absatz 18 Unterabsatz 3 Satz 1 der zugehörigen Spalte 2 nicht sicherstellt, dass ein dort genanntes PVC-Erzeugnis mit der dort genannten Angabe versehen ist, oder Absatz 18 Unterabsatz 3 Satz 2 der zugehörigen Spalte 2 eine dort genannte Kennzeichnung nicht, nicht richtig, nicht vollständig oder nicht vor dem Inverkehrbringen auf der Verpackung anbringt,
+11. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 63 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 18 Unterabsatz 3 Satz 1 der zugehörigen Spalte 2 nicht sicherstellt, dass ein dort genanntes PVC-Erzeugnis mit der dort genannten Angabe versehen ist, oder
+
+b) Absatz 18 Unterabsatz 3 Satz 2 der zugehörigen Spalte 2 eine dort genannte Kennzeichnung nicht, nicht richtig, nicht vollständig oder nicht vor dem Inverkehrbringen auf der Verpackung anbringt,
 
 12. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 73 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 3, auch in Verbindung mit Absatz 5, der zugehörigen Spalte 2 eine dort genannte Verpackung nicht oder nicht richtig kennzeichnet,
 
-13. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 75 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 7 der zugehörigen Spalte 2 nicht sicherstellt, dass ein dort genanntes Gemisch mit der dort genannten Kennzeichnung versehen ist, oderb)Absatz 8 der zugehörigen Spalte 2 ein Gemisch zu Tätowierungszwecken verwendet, dass nicht die dort genannte Angabe trägt, oder Absatz 7 der zugehörigen Spalte 2 nicht sicherstellt, dass ein dort genanntes Gemisch mit der dort genannten Kennzeichnung versehen ist, oder Absatz 8 der zugehörigen Spalte 2 ein Gemisch zu Tätowierungszwecken verwendet, dass nicht die dort genannte Angabe trägt, oder
+13. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 75 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 7 der zugehörigen Spalte 2 nicht sicherstellt, dass ein dort genanntes Gemisch mit der dort genannten Kennzeichnung versehen ist, oder
+
+b) Absatz 8 der zugehörigen Spalte 2 ein Gemisch zu Tätowierungszwecken verwendet, dass nicht die dort genannte Angabe trägt, oder
 
 14. entgegen Artikel 67 Absatz 1 Satz 1 in Verbindung mit Nummer 78 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 9 Satz 1, auch in Verbindung mit Absatz 10 Satz 1, 2 oder Satz 4, der zugehörigen Spalte 2 ein dort genanntes Produkt nicht, nicht richtig oder nicht vollständig mit dem den dort genannten Hinweis versieht.
 
@@ -186,9 +219,21 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 3. entgegen Nummer 73 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 4, auch in Verbindung mit Absatz 5, der zugehörigen Spalte 2 in ein Sicherheitsdatenblatt eine dort genannte Angabe nicht richtig aufnimmt,
 
-4. entgegen Nummer 74 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 7 Satz 1 der zugehörigen Spalte 2 nicht sicherstellt, dass dort genannte Schulungsmaterialien oder Schulungen zur Verfügung gestellt werden oderb)Absatz 8 Satz 1 der zugehörigen Spalte 2 eine Dokumentation nicht, nicht richtig oder nicht unverzüglich nach Abschluss der Schulung vornimmt, Absatz 7 Satz 1 der zugehörigen Spalte 2 nicht sicherstellt, dass dort genannte Schulungsmaterialien oder Schulungen zur Verfügung gestellt werden oder Absatz 8 Satz 1 der zugehörigen Spalte 2 eine Dokumentation nicht, nicht richtig oder nicht unverzüglich nach Abschluss der Schulung vornimmt,
+4. entgegen Nummer 74 der Spalte 1 des Anhangs XVII in Verbindung mit
 
-5. entgegen Nummer 78 der Spalte 1 des Anhangs XVII in Verbindung mit a)Absatz 7 oder Absatz 8, jeweils auch in Verbindung mit Absatz 10 Unterabsatz 1 Satz 1 oder Satz 2 oder Unterabsatz 2, der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise bereitstellt oder eine Anweisung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt,b)Absatz 11 oder Absatz 12 der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,c)Absatz 14 Unterabsatz 2 der zugehörigen Spalte 2 die zuständige Behörde nicht, nicht richtig oder nicht rechtzeitig unterrichtet,d)Absatz 14 Unterabsatz 3 oder Unterabsatz 4 der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig weiterleitet oder Absatz 7 oder Absatz 8, jeweils auch in Verbindung mit Absatz 10 Unterabsatz 1 Satz 1 oder Satz 2 oder Unterabsatz 2, der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise bereitstellt oder eine Anweisung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt, Absatz 11 oder Absatz 12 der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt, Absatz 14 Unterabsatz 2 der zugehörigen Spalte 2 die zuständige Behörde nicht, nicht richtig oder nicht rechtzeitig unterrichtet, Absatz 14 Unterabsatz 3 oder Unterabsatz 4 der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig weiterleitet oder
+a) Absatz 7 Satz 1 der zugehörigen Spalte 2 nicht sicherstellt, dass dort genannte Schulungsmaterialien oder Schulungen zur Verfügung gestellt werden oder
+
+b) Absatz 8 Satz 1 der zugehörigen Spalte 2 eine Dokumentation nicht, nicht richtig oder nicht unverzüglich nach Abschluss der Schulung vornimmt,
+
+5. entgegen Nummer 78 der Spalte 1 des Anhangs XVII in Verbindung mit
+
+a) Absatz 7 oder Absatz 8, jeweils auch in Verbindung mit Absatz 10 Unterabsatz 1 Satz 1 oder Satz 2 oder Unterabsatz 2, der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise bereitstellt oder eine Anweisung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt,
+
+b) Absatz 11 oder Absatz 12 der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
+
+c) Absatz 14 Unterabsatz 2 der zugehörigen Spalte 2 die zuständige Behörde nicht, nicht richtig oder nicht rechtzeitig unterrichtet,
+
+d) Absatz 14 Unterabsatz 3 oder Unterabsatz 4 der zugehörigen Spalte 2 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig weiterleitet oder
 
 6. einer vollziehbaren Anordnung nach Nummer 78 der Spalte 1 des Anhangs XVII in Verbindung mit Absatz 14 Unterabsatz 1 Satz 1 in Verbindung mit Satz 2 oder Absatz 15 der zugehörigen Spalte 2 zuwiderhandelt.
 
@@ -298,7 +343,13 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 1. entgegen Artikel 4 Absatz 7 oder
 
-2. entgegen Artikel 4 Absatz 10 in Verbindung mit a)Anhang VIII Teil A Abschnitt 3.1 Unterabsatz 1 in Verbindung mit Unterabsatz 2, jeweils auch in Verbindung mit Abschnitt 4.4, oderb)Anhang VIII Teil A Abschnitt 3.5 in Verbindung mit Teil B Abschnitt 4.2 Anhang VIII Teil A Abschnitt 3.1 Unterabsatz 1 in Verbindung mit Unterabsatz 2, jeweils auch in Verbindung mit Abschnitt 4.4, oder Anhang VIII Teil A Abschnitt 3.5 in Verbindung mit Teil B Abschnitt 4.2
+2. entgegen Artikel 4 Absatz 10 in Verbindung mit
+
+a) Anhang VIII Teil A Abschnitt 3.1 Unterabsatz 1 in Verbindung mit Unterabsatz 2, jeweils auch in Verbindung mit Abschnitt 4.4, oder
+
+b) Anhang VIII Teil A Abschnitt 3.5 in Verbindung mit Teil B Abschnitt 4.2
+
+ein Gemisch in Verkehr bringt.
 
 (5) Ordnungswidrig im Sinne des § 26 Absatz 2 Nummer 3 Buchstabe i des Chemikaliengesetzes handelt, wer gegen die Verordnung (EG) Nr. 1272/2008 verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -317,6 +368,10 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 2. entgegen Artikel 58 Absatz 2 eine behandelte Ware in den Verkehr bringt, die mit einem Wirkstoff behandelt wurde oder die einen Wirkstoff enthält, der nicht in Anhang I Spalte 2 oder in der Liste nach Artikel 9 Absatz 2 aufgeführt ist, oder
 
 3. entgegen Artikel 95 Absatz 2 in Verbindung mit der Liste nach Artikel 95 Absatz 1 Unterabsatz 1 ein dort genanntes Biozidprodukt nach dem 17. Januar 2025 auf dem Markt bereitstellt.
+
+Liste nach Artikel 9 Absatz 2 der Verordnung (EU) Nr. 528/2012 in der Fassung vom 18. Oktober 2024, in der amtlichen deutschen Übersetzung abrufbar unter: https://www.bmuv.de/DL3343
+
+Liste nach Artikel 95 Absatz 1 der Verordnung (EU) Nr. 528/2012 in der Fassung vom 17.Oktober 2024, in der amtlichen deutschen Übersetzung abrufbar unter: https://www.bmuv.de/DL1796
 
 ### § 5 — Ordnungswidrigkeiten nach der Verordnung (EU) Nr. 528/2012
 
@@ -488,7 +543,7 @@ Nach § 27 Absatz 1 Nummer 3 Satzteil vor Satz 2, Absatz 1a bis 4 des Chemikalie
 
 3. entgegen Artikel 11 Absatz 3 Unterabsatz 1 Satz 1 einen dort genannten nicht wieder auffüllbaren Behälter nach dem 17. Januar 2025 einführt, liefert, für Dritte bereitstellt, verwendet oder ausführt,
 
-4. entgegen Artikel 13 Absatz 1, 2 oder Absatz 7 Unterabsatz 1 SF6 verwendet,
+4. entgegen Artikel 13 Absatz 1, 2 oder Absatz 7 Unterabsatz 1 SF₆ verwendet,
 
 5. entgegen Artikel 13 Absatz 3 Unterabsatz 1, Absatz 4 Unterabsatz 1 oder Absatz 5 Unterabsatz 1 ein dort genanntes fluoriertes Treibhausgas verwendet,
 

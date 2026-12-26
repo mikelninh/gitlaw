@@ -3,6 +3,7 @@
 **Abkürzung:** BauZAusbV 2002
 **Ausfertigungsdatum:** 2002-07-12
 **Stand:** V aufgeh. durch § 11 idF d. Art. 2 V v. 3.9.2025 mWv 1.8.2026
+**Status:** Seit 2026-08-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

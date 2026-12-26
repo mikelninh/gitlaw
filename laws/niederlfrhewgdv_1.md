@@ -1,6 +1,4 @@
-# Erste Verordnung zur Durchführung von Richtlinien über die
-Niederlassungsfreiheit und den freien Dienstleistungsverkehr in der
-Europäischen Wirtschaftsgemeinschaft
+# Erste Verordnung zur Durchführung von Richtlinien über die Niederlassungsfreiheit und den freien Dienstleistungsverkehr in der Europäischen Wirtschaftsgemeinschaft
 
 **Abkürzung:** NiederlFrhEWGDV 1
 **Ausfertigungsdatum:** 1971-05-14
@@ -25,6 +23,8 @@ Der Nachweis der Sachkunde, der Sachkenntnis oder der fachlichen Eignung ist fü
 2. den Handel mit unedlen Metallen (§ 2 Abs. 4 des Gesetzes über den Verkehr mit unedlen Metallen, zuletzt geändert durch das Erste Gesetz zur Reform des Strafrechts);
 
 3. den Vertrieb von Orden, Ehrenzeichen und Ordensbändern (§ 14 Abs. 1 des Gesetzes über Titel, Orden und Ehrenzeichen vom 26. Juli 1957, Bundesgesetzbl. I S. 844), zuletzt geändert durch das Erste Gesetz zur Reform des Strafrechts vom 25. Juni 1969 (Bundesgesetzbl. I S. 645);
+
+unter den in § 3 dieser Verordnung angegebenen Voraussetzungen als erbracht anzusehen.
 
 > § 2 Nr. 1 Kursivdruck: Arzneimittelgesetz vom 16.5.1961 vgl. jetzt Arzneimittelgesetz v. 24.8.1976 I 2445
 
@@ -56,7 +56,7 @@ c) in leitender Stellung mit kaufmännischen Aufgaben und mit der Verantwortung 
 
 ### § 4
 
-(1) Der Nachweis der Sachkunde ist für einen Ausländer, der Staatsangehöriger eines Mitgliedstaates der EWG ist, für die Herstellung von jodiertem Speisesalz (§ 11 Abs. 2 der Verordnung über diätetische Lebensmittel vom 20. Juni 1963, Bundesgesetzbl. I S. 415,
+(1) Der Nachweis der Sachkunde ist für einen Ausländer, der Staatsangehöriger eines Mitgliedstaates der EWG ist, für die Herstellung von jodiertem Speisesalz (§ 11 Abs. 2 der Verordnung über diätetische Lebensmittel vom 20. Juni 1963, Bundesgesetzbl. I S. 415, zuletzt geändert durch die Dritte Änderungsverordnung vom 22. Dezember 1965, Bundesgesetzbl. I S. 2140) als erbracht anzusehen, wenn er diese Tätigkeit in einem anderen Mitgliedstaat nach Maßgabe folgender Voraussetzungen ausgeübt hat:
 
 a) sechs Jahre ununterbrochen als Selbständiger oder als Betriebsleiter,
 

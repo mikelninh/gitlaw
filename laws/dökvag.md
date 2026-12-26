@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vorschriften für deutsche
-Konkursverfahren
+## Erster Abschnitt: Vorschriften für deutsche Konkursverfahren
 
 ### § 1 — Zuständigkeit auf Grund einer Niederlassung
 
@@ -17,8 +16,7 @@ Abweichend von § 238 der Konkursordnung umfaßt ein Konkursverfahren, das in ei
 
 Ist anzunehmen, daß sich Vermögen des Gemeinschuldners in Österreich befindet, sollen im Eröffnungsbeschluß die tatsächlichen Feststellungen und rechtlichen Erwägungen kurz dargestellt werden, aus denen sich eine Zuständigkeit nach Artikel 2 des Vertrags für die deutschen Gerichte ergibt.
 
-### § 3 — Einstellung des Konkursverfahrens zugunsten der
-österreichischen Gerichte
+### § 3 — Einstellung des Konkursverfahrens zugunsten der österreichischen Gerichte
 
 (1) Darf das Konkursgericht ein bereits eröffnetes Konkursverfahren nicht fortsetzen (Artikel 2, 3 Abs. 1 des Vertrags), so stellt es von Amts wegen das Verfahren zugunsten der österreichischen Gerichte ein. Vor der Einstellung hört das Konkursgericht den Konkursverwalter, den Gemeinschuldner und den Gläubigerausschuß; ist ein Gläubigerausschuß nicht bestellt, hört das Gericht, soweit tunlich, die Gläubigerversammlung. § 111 Abs. 2, §§ 112, 113, 191 Abs. 1, § 205 Abs. 1 und, vorbehaltlich des Absatzes 3 Satz 4, § 206 der Konkursordnung gelten entsprechend.
 
@@ -36,8 +34,7 @@ Ist anzunehmen, daß sich Vermögen des Gemeinschuldners in Österreich befindet
 
 (4) Im übrigen gelten für den besonderen Konkursverwalter die den Konkursverwalter betreffenden Vorschriften der Konkursordnung.
 
-## Zweiter Abschnitt: Vorschriften für die Unterstützung
-österreichischer Konkursverfahren
+## Zweiter Abschnitt: Vorschriften für die Unterstützung österreichischer Konkursverfahren
 
 ### § 5 — Eintragungen in öffentliche Bücher oder Register
 
@@ -47,8 +44,7 @@ Dem auf Eintragung in ein öffentliches Buch oder Register gerichteten Ersuchen 
 
 Wird die Eintragung abgelehnt, so kann auch der Masseverwalter das in dem Verfahren gegebene Rechtsmittel einlegen. Das Verfahren über das Rechtsmittel ist kostenfrei.
 
-### § 7 — Löschung einer Eintragung auf Ersuchen des
-österreichischen Gerichts
+### § 7 — Löschung einer Eintragung auf Ersuchen des österreichischen Gerichts
 
 Eine Eintragung in einem öffentlichen Buch oder Register (Artikel 5 Abs. 2 des Vertrags) ist auf Grund des Ersuchens des österreichischen Gerichts, das um die Eintragung ersucht hatte, kostenfrei zu löschen.
 
@@ -108,13 +104,11 @@ Die Behörde der Postverwaltung händigt die für den Schuldner bestimmten Sendu
 
 (2) Zuständig ist das Amtsgericht, in dessen Bezirk die Behörde der Postverwaltung ihren Sitz hat. Der Antrag ist schriftlich oder zu Protokoll der Geschäftsstelle des Gerichts zu stellen. Das Amtsgericht entscheidet nach Anhörung des Masseverwalters oder des besonderen Verwalters durch Beschluß. Die Rechtmäßigkeit der Postsperre darf nicht nachgeprüft werden. Für das Verfahren gelten §§ 570, 572 Abs. 4 der Zivilprozeßordnung entsprechend. Gegen den Beschluß findet die Beschwerde nach der Zivilprozeßordnung statt. § 12 Satz 2 und 3 gilt entsprechend. Das Verfahren über die Beschwerde des Masseverwalters ist kostenfrei.
 
-### § 18 — Zuständigkeit für die eine Vormerkung betreffende
-einstweilige Verfügung
+### § 18 — Zuständigkeit für die eine Vormerkung betreffende einstweilige Verfügung
 
 Wird die konkursrechtliche Anfechtung des Erwerbs eines Rechts an einer unbeweglichen Sache (Artikel 16 des Vertrags), die im Geltungsbereich dieses Gesetzes belegen ist, vor einem österreichischen Gericht geltend gemacht und soll die Anfechtung durch eine Vormerkung im deutschen Grundbuch gesichert werden, so ist für das Verfahren der einstweiligen Verfügung, auf Grund deren die Vormerkung eingetragen werden soll oder eingetragen ist, das Amtsgericht zuständig, in dessen Bezirk die unbewegliche Sache belegen ist.
 
-### § 19 — Erteilung der Vollstreckungsklausel für österreichische
-Entscheidungen
+### § 19 — Erteilung der Vollstreckungsklausel für österreichische Entscheidungen
 
 Für die Erteilung der Vollstreckungsklausel zu Entscheidungen, Anordnungen und zu den ihnen nach Artikel 22 Abs. 3 des Vertrags gleichgestellten Titeln, die in Österreich vollstreckbar und im Geltungsbereich dieses Gesetzes nach Artikel 22 des Vertrags anzuerkennen sind (Artikel 22, 23 des Vertrags), gelten §§ 1 bis 16 des Gesetzes zur Ausführung des Vertrags vom 30. August 1962 zwischen der Bundesrepublik Deutschland und dem Königreich der Niederlande über die gegenseitige Anerkennung und Vollstreckung gerichtlicher Entscheidungen und anderer Schuldtitel in Zivil- und Handelssachen vom 15. Januar 1965 (BGBl. I S. 17), zuletzt geändert durch Artikel 27 des Gesetzes vom 27. Juli 2001 (BGBl. I S. 1887), entsprechend.
 

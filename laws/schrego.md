@@ -2,7 +2,8 @@
 
 **Abkürzung:** SchRegO
 **Ausfertigungsdatum:** 1940-12-19
-**Stand:** Neugefasst durch Bek. v. 26.5.1994 I 1133;
+**Stand:** zuletzt geändert durch Art. 4 G v. 18.6.2026 I Nr. 184
+**Hinweis:** Neugefasst durch Bek. v. 26.5.1994 I 1133;
 
 ---
 
@@ -34,6 +35,8 @@
 
 5. die Erteilung von Bescheinigungen und Zeugnissen mit Ausnahme der Schiffsurkunden an dritte Personen oder Stellen in den gesetzlich vorgesehenen Fällen,
 
+soweit dies aus Gründen der Vereinfachung oder Beschleunigung des Geschäftsablaufs oder zur Entlastung des mit der Führung des Registers Beauftragten zweckmäßig ist. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
+
 (4) Die Vorschrift des § 6 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit ist auf den Urkundsbeamten der Geschäftsstelle sinngemäß anzuwenden. Handlungen des Urkundsbeamten der Geschäftsstelle sind nicht aus dem Grund unwirksam, weil sie von einem örtlich unzuständigen oder von der Ausübung seines Amtes kraft Gesetzes ausgeschlossenen Urkundsbeamten vorgenommen worden sind.
 
 (5) Wird die Änderung einer Entscheidung des Urkundsbeamten der Geschäftsstelle verlangt, so entscheidet, wenn dieser dem Verlangen nicht entspricht, der Richter. Die Beschwerde findet erst gegen seine Entscheidung statt.
@@ -44,7 +47,7 @@
 
 (2) In das Seeschiffsregister werden die Kauffahrteischiffe und andere zur Seefahrt bestimmten Schiffe (Seeschiffe) eingetragen, die nach § 1 oder § 2 des Flaggenrechtsgesetzes die Bundesflagge zu führen haben oder führen dürfen.
 
-(3) In das Binnenschiffsregister werden die zur Schiffahrt auf Flüssen und sonstigen Binnengewässern bestimmten Schiffe (Binnenschiffe) eingetragen.
+(3) In das Binnenschiffsregister werden die zur Schiffahrt auf Flüssen und sonstigen Binnengewässern bestimmten Schiffe (Binnenschiffe) eingetragen. Eingetragen werden können
 
 1. Schiffe, die zur Beförderung von Gütern bestimmt sind, wenn ihre größte Tragfähigkeit mindestens 10 Tonnen beträgt,
 
@@ -58,7 +61,7 @@
 
 (2) Soll die Schiffahrt mit einem Seeschiff von einem ausländischen Hafen aus betrieben werden oder fehlt es für ein Seeschiff an einem Heimathafen, so steht dem Eigentümer die Wahl des Schiffsregisters frei.
 
-(3) Hat der Eigentümer weder seinen Wohnsitz noch seine gewerbliche Niederlassung im Geltungsbereich des Grundgesetzes, so ist er verpflichtet, einen im Bezirk des Registergerichts wohnhaften Vertreter zu bestellen, der die nach §§ 9 bis 22, 62 begründeten Rechte und Pflichten gegenüber dem Registergericht wahrzunehmen hat. Dies gilt nicht in den Fällen des § 2 Absatz 1 Nummer 1 des Flaggenrechtsgesetzes.
+(3) Hat der Eigentümer weder seinen Wohnsitz noch seine gewerbliche Niederlassung im Geltungsbereich des Grundgesetzes, so ist er verpflichtet, einen im Bezirk des Registergerichts wohnhaften Vertreter zu bestellen, der die nach §§ 9 bis 22, 62 begründeten Rechte und Pflichten gegenüber dem Registergericht wahrzunehmen hat. Dies gilt nicht in den Fällen des § 2 Absatz 4 des Flaggenrechtsgesetzes.
 
 ### § 5
 
@@ -76,7 +79,7 @@ Jedes Schiff erhält bei der Eintragung eine besondere Stelle im Schiffsregister
 
 ### § 8
 
-(1) Das Schiffsregister ist öffentlich; die Einsicht in das Register ist jedem gestattet. Auf Verlangen ist eine Abschrift der Eintragung zu erteilen; die Abschrift ist auf Verlangen zu beglaubigen.
+(1) Das Schiffsregister ist öffentlich; die Einsicht in das Register ist jedem gestattet. Auf Verlangen ist eine Abschrift der Eintragung zu erteilen; die Abschrift ist auf Verlangen zu beglaubigen. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die Einsichtnahme in das Schiffsregister zu Informationszwecken durch einzelne Abrufe im Wege eines elektronischen Abrufverfahrens zuzulassen. Sie bestimmen in diesem Fall das Informations- und Kommunikationssystem, über das die Daten aus dem Schiffsregister abrufbar sind, und sind für die Abwicklung des elektronischen Abrufverfahrens zuständig. Die Landesregierungen können die Zuständigkeit durch Rechtsverordnung abweichend regeln. Sie können die Ermächtigungen nach den Sätzen 3 und 5 durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen. Die Länder können ein länderübergreifendes, zentrales elektronisches Informations- und Kommunikationssystem bestimmen. Sie können auch eine Übertragung der Abwicklungsaufgaben auf die zuständige Stelle eines anderen Landes vereinbaren.
 
 (2) Die Einsicht in die Registerakten ist nur gestattet, soweit ein berechtigtes Interesse glaubhaft gemacht wird; Absatz 1 Satz 2 gilt sinngemäß. Das gleiche gilt für die Einsicht in Urkunden, auf die im Schiffsregister zur Ergänzung einer Eintragung Bezug genommen ist, sowie in die noch nicht erledigten Eintragungsanträge.
 
@@ -88,7 +91,7 @@ Ein Schiff, das nach § 3 Abs. 2, 3 in das Schiffsregister eingetragen werden ka
 
 ### § 10
 
-(1) Zur Anmeldung eines Seeschiffs ist der Eigentümer verpflichtet, wenn das Schiff nach § 1 des Flaggenrechtsgesetzes die Bundesflagge zu führen hat. Dies gilt nicht für Seeschiffe, deren Rumpflänge, gemessen zwischen den äußersten Punkten des Vorstevens und des Hinterstevens, 15 Meter nicht übersteigt. Von der Anmeldepflicht kann das Bundesministerium für Verkehr und digitale Infrastruktur durch Verwaltungsanordnung allgemein oder im Einzelfall Ausnahmen zulassen.
+(1) Zur Anmeldung eines Seeschiffs ist der Eigentümer verpflichtet, wenn das Schiff nach § 1 des Flaggenrechtsgesetzes die Bundesflagge zu führen hat. Dies gilt nicht für Seeschiffe, deren Rumpflänge, gemessen zwischen den äußersten Punkten des Vorstevens und des Hinterstevens, 15 Meter nicht übersteigt. Von der Anmeldepflicht kann das Bundesministerium für Verkehr durch Verwaltungsanordnung allgemein oder im Einzelfall Ausnahmen zulassen.
 
 (2) Zur Anmeldung eines Binnenschiffs ist der Eigentümer verpflichtet,
 
@@ -148,7 +151,7 @@ Bei der Anmeldung eines Binnenschiffs sind anzugeben:
 
 (1) Die in § 11 Abs. 1 Nr. 3, 4, 6, 7, Abs. 2, § 12 Nr. 3, 4, 6, 7 bezeichneten Angaben sowie die Maschinenleistung sind glaubhaft zu machen. Der Meßbrief (§ 11 Abs. 1 Nr. 5), der Eichschein oder eine andere zur Bescheinigung der größten Tragfähigkeit oder der Wasserverdrängung bei größter Eintauchung bestimmte und geeignete amtliche Urkunde (§ 12 Nr. 5) ist vorzulegen; ist das Schiff im Inland noch nicht amtlich vermessen (§ 11 Abs. 2) oder geeicht, genügt zu § 11 Abs. 2, § 12 Nr. 5 die Vorlegung der Vermessungsurkunde oder des Eichscheins der ausländischen Behörde oder einer anderen zur Glaubhaftmachung der Angaben geeigneten Urkunde.
 
-(2) Bei der Anmeldung eines Seeschiffs sind die das Recht zur Führung der Bundesflagge begründenden Tatsachen nachzuweisen.
+(2) Bei der Anmeldung eines Seeschiffes sind die das Recht zur Führung der Bundesflagge begründenden Tatsachen nachzuweisen. Der Nachweis über die Benennung einer geeigneten beauftragten Person im Sinne des § 2 Absatz 4 des Flaggenrechtsgesetzes wird durch eine Bescheinigung des Bundesamtes für Seeschifffahrt und Hydrographie geführt.
 
 ### § 14
 
@@ -392,7 +395,7 @@ Ergibt sich, daß das Registergericht unter Verletzung gesetzlicher Vorschriften
 
 (1) Jede Eintragung soll dem Antragsteller und dem eingetragenen Eigentümer sowie allen aus dem Schiffsregister ersichtlichen Personen bekanntgemacht werden, zu deren Gunsten die Eintragung erfolgt ist oder deren Recht durch sie betroffen wird, die Eintragung eines Eigentümers auch denen, für die eine Schiffshypothek oder ein Recht an einer solchen im Schiffsregister eingetragen ist. Auf die Bekanntmachung kann verzichtet werden.
 
-(2) Jede Eintragung in die erste und zweite Abteilung des Seeschiffsregisters und des Binnenschiffsregisters ist dem Bundesamt für Seeschiffahrt und Hydrographie zur Erfüllung der Aufgaben nach dem Seeaufgabengesetz, dem Flaggenrechtsgesetz und dem Binnenschiffahrtsaufgabengesetz sowie der örtlich zuständigen Arbeitsschutzbehörde zur Erfüllung ihrer Aufgaben nach dem Seemannsgesetz bekanntzumachen.
+(2) Jede Eintragung in die erste und zweite Abteilung des Seeschiffsregisters und des Binnenschiffsregisters ist dem Bundesamt für Seeschifffahrt und Hydrographie zur Erfüllung der Aufgaben nach dem Seeaufgabengesetz, dem Flaggenrechtsgesetz und dem Binnenschifffahrtsaufgabengesetz sowie der örtlich zuständigen Arbeitsschutzbehörde zur Erfüllung ihrer Aufgaben nach dem Seearbeitsgesetz bekanntzumachen. Auf Verlangen des Bundesamtes für Seeschifffahrt und Hydrographie sind diesem unverzüglich die entsprechenden Auszüge aus dem Schiffsregister zu übermitteln.
 
 ### § 58
 
@@ -416,6 +419,8 @@ Für die Eintragung der Rechtsverhältnisse an einer Schiffspart gelten die §§
 
 (3) Dem Eigentümer eines Seeschiffs ist auf Antrag ein beglaubigter Auszug aus dem Schiffszertifikat zu erteilen, in den nur die im § 11 Abs. 1 Nr. 1 bis 5 bezeichneten Tatsachen, das Unterscheidungssignal und das im Absatz 2 bezeichnete Zeugnis aufzunehmen sind.
 
+(4) Dem Eigentümer eines Binnenschiffs ist auf Antrag ein beglaubigter Auszug aus dem Schiffsbrief zu erteilen, in den nur die in § 12 Absatz 1 Nummer 1 bis 5 bezeichneten Tatsachen und, soweit vorhanden, die einheitliche Schiffsnummer aufzunehmen sind.
+
 ### § 61
 
 Jede Eintragung in das Schiffsregister ist so bald als tunlich auf dem Schiffszertifikat oder dem Schiffsbrief zu vermerken. Dies gilt nicht für Eintragungen, welche die Belastung einer Schiffspart betreffen.
@@ -438,8 +443,7 @@ Jede Eintragung in das Schiffsregister ist so bald als tunlich auf dem Schiffsze
 
 (weggefallen)
 
-## Fünfter Abschnitt: Register für Schiffsbauwerke
-(Schiffsbauregister)
+## Fünfter Abschnitt: Register für Schiffsbauwerke (Schiffsbauregister)
 
 ### § 65
 
@@ -499,6 +503,8 @@ Die Eintragung des Schiffsbauwerks wird gelöscht,
 
 3. wenn das Schiffsbauwerk untergegangen ist.
 
+In den Fällen der Nummern 1, 2 bedarf es, wenn das Schiffsbauwerk mit einer Schiffshypothek belastet ist, der Löschungsbewilligung des Schiffshypothekengläubigers und der sonst aus dem Schiffsbauregister ersichtlichen Berechtigten.
+
 ### § 73a
 
 Auf im Bau befindliche Schwimmdocks sind die Vorschriften der §§ 66 bis 71, 73 entsprechend anzuwenden. Nach Fertigstellung des eingetragenen Bauwerks ist diese Tatsache sowie der Ort, an dem das Schwimmdock gewöhnlich liegt (Lageort), in das Schiffsbauregister einzutragen.
@@ -509,7 +515,19 @@ Auf fertiggestellte Schwimmdocks, die nicht im Schiffsbauregister des Bauorts ei
 
 1. Das Schwimmdock ist in das Schiffsbauregister des Lageortes einzutragen.
 
-2. Bei der Anmeldung sind anzugebena)der Name oder die Nummer oder sonstige Bezeichnung des Schwimmdocks und die Angabe, daß es sich um ein fertiggestelltes Schwimmdock handelt, b)der Lageort, c)der Bauort, d)der Eigentümer, e)der Rechtsgrund für den Erwerb des Eigentums. der Name oder die Nummer oder sonstige Bezeichnung des Schwimmdocks und die Angabe, daß es sich um ein fertiggestelltes Schwimmdock handelt, der Lageort, der Bauort, der Eigentümer, der Rechtsgrund für den Erwerb des Eigentums. Die unter b) bis e) bezeichneten Angaben sind glaubhaft zu machen.
+2. Bei der Anmeldung sind anzugeben
+
+a) der Name oder die Nummer oder sonstige Bezeichnung des Schwimmdocks und die Angabe, daß es sich um ein fertiggestelltes Schwimmdock handelt,
+
+b) der Lageort,
+
+c) der Bauort,
+
+d) der Eigentümer,
+
+e) der Rechtsgrund für den Erwerb des Eigentums.
+
+Die unter b) bis e) bezeichneten Angaben sind glaubhaft zu machen.
 
 3. Die Eintragung des Schwimmdocks hat die in Nummer 2 Buchstabe a, b, d, e bezeichneten Angaben und den Tag der Eintragung zu enthalten; sie ist von den zuständigen Beamten zu unterschreiben.
 
@@ -569,6 +587,8 @@ Die Entscheidung des Beschwerdegerichts ist mit Gründen zu versehen und dem Bes
 
 2. die Fortbildung des Rechts oder die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Rechtsbeschwerdegerichts erfordert.
 
+Das Rechtsbeschwerdegericht ist an die Zulassung gebunden.
+
 (3) Auf das weitere Verfahren finden § 77 Absatz 2 Satz 2 dieses Gesetzes sowie die §§ 71 bis 74a des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit entsprechende Anwendung.
 
 ### § 84
@@ -617,7 +637,7 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung das Verfahren z
 
 ### § 93
 
-Die Vorschriften des Siebenten Abschnitts der Grundbuchordnung gelten sinngemäß. Die Genehmigung für die Einrichtung eines automatisierten Abrufverfahrens darf dem Bundesamt für Seeschiffahrt und Hydrographie, der See-Berufsgenossenschaft, Strafverfolgungsbehörden, den Gerichten und anderen durch Rechtsverordnung des Bundesministeriums der Justiz und für Verbraucherschutz mit Zustimmung des Bundesrats zugelassenen Personen oder Stellen unter den Voraussetzungen des § 133 Abs. 2 Satz 3 Grundbuchordnung erteilt werden.
+Die Vorschriften des Siebenten Abschnitts der Grundbuchordnung gelten sinngemäß. § 133 der Grundbuchordnung findet auf das elektronische Abrufverfahren keine Anwendung.
 
 ### § 94
 
@@ -629,9 +649,17 @@ Die Vorschriften des Siebenten Abschnitts der Grundbuchordnung gelten sinngemä�
 
 3. die ausschließlich für den Empfang von in elektronischer Form gestellten Eintragungsanträgen und sonstigen elektronischen Dokumenten in Schiffsregister- und Schiffsbauregistersachen vorgesehene direkt adressierbare Einrichtung des Registergerichts zu bestimmen; als adressierbare Einrichtung des Registergerichts kann auch die entsprechende Einrichtung des Grundbuchamtes desselben Gerichts für den Empfang von elektronischen Dokumenten bestimmt werden;
 
-4. zu bestimmen, dass Notare a)Dokumente elektronisch zu übermitteln haben undb)neben den elektronischen Dokumenten bestimmte darin enthaltene Angaben in strukturierter maschinenlesbarer Form zu übermitteln haben;die Verpflichtung kann auf die Übermittlung bei einzelnen Registergerichten, auf einzelne Arten von Eintragungsvorgängen oder auf Dokumente bestimmten Inhalts beschränkt werden; Dokumente elektronisch zu übermitteln haben und neben den elektronischen Dokumenten bestimmte darin enthaltene Angaben in strukturierter maschinenlesbarer Form zu übermitteln haben;
+4. zu bestimmen, dass Notare
+
+a) Dokumente elektronisch zu übermitteln haben und
+
+b) neben den elektronischen Dokumenten bestimmte darin enthaltene Angaben in strukturierter maschinenlesbarer Form zu übermitteln haben;
+
+die Verpflichtung kann auf die Übermittlung bei einzelnen Registergerichten, auf einzelne Arten von Eintragungsvorgängen oder auf Dokumente bestimmten Inhalts beschränkt werden;
 
 5. Maßnahmen für den Fall des Auftretens technischer Störungen anzuordnen.
+
+Ein Verstoß gegen eine nach Satz 2 Nummer 4 begründete Verpflichtung steht dem rechtswirksamen Eingang von Dokumenten beim Registergericht nicht entgegen.
 
 (2) Die Registerakten können elektronisch geführt werden. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung den Zeitpunkt zu bestimmen, von dem an die Registerakten elektronisch geführt werden; die Anordnung kann auf einzelne Registergerichte oder auf Teile des bei einem Registergericht geführten Registeraktenbestands beschränkt werden.
 
@@ -655,6 +683,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 
 5. der Einrichtung automatisierter Verfahren zur Übermittlung von Daten aus den elektronischen Registerakten auch durch Abruf und der Genehmigung hierfür.
 
+Das Bundesministerium der Justiz und für Verbraucherschutz kann in der Rechtsverordnung nach Satz 1 die Regelung weiterer Einzelheiten durch Rechtsverordnung den Landesregierungen übertragen und hierbei auch vorsehen, dass diese ihre Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen können.
+
 ### § 96
 
 (1) Ist die Übernahme elektronischer Dokumente in die elektronische Registerakte vorübergehend nicht möglich, kann die Leitung des Registergerichts anordnen, dass von den Dokumenten ein Ausdruck für die Papierakte zu fertigen ist. Die Ausdrucke sollen in die elektronische Registerakte übernommen werden, sobald dies wieder möglich ist. § 138 Absatz 3 Satz 2 der Grundbuchordnung gilt entsprechend.
@@ -666,6 +696,8 @@ Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, du
 2. der elektronische Rechtsverkehr eingestellt wird oder
 
 3. elektronisch geführte Registerakten wieder in Papierform geführt werden.
+
+Die Rechtsverordnung soll nur erlassen werden, wenn die Voraussetzungen des § 126 der Grundbuchordnung, auch in Verbindung mit § 94 Absatz 4 Satz 1, nicht nur vorübergehend entfallen sind und in absehbarer Zeit nicht wiederhergestellt werden können. Satz 2 gilt nicht, wenn durch Rechtsverordnung nach § 94 Absatz 1 und 2 bestimmt wurde, dass der elektronische Rechtsverkehr und die elektronische Führung der Registerakten lediglich befristet zu Erprobungszwecken zugelassen oder angeordnet wurden. Die Wiederanordnung der maschinellen Registerführung sowie die Wiedereinführung des elektronischen Rechtsverkehrs und die Wiederanordnung der elektronischen Führung der Register bleiben unberührt.
 
 ### § 97
 

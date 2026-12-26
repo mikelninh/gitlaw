@@ -2,7 +2,8 @@
 
 **Abkürzung:** IntMeerSchÜbk1973G
 **Ausfertigungsdatum:** 1981-12-23
-**Stand:** Neugefasst durch Bek. v. 18.9.1998 II 2546;
+**Stand:** Zuletzt geändert durch Art. 2 G v. 25.11.2015 I 2095
+**Hinweis:** Neugefasst durch Bek. v. 18.9.1998 II 2546;
 
 ---
 

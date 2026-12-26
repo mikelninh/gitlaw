@@ -50,6 +50,8 @@ Für die ehemaligen Beschäftigten des Spitzenverbandes der landwirtschaftlichen
 
 2. für Personen, die noch keine Versorgungsleistungen beziehen, verminderte Altersrückstellungen gebildet werden können, wobei der Abzug höchstens 75 Prozent betragen darf.
 
+In den Jahren 2010 bis 2029 können die Altersrückstellungen für die in Satz 1 genannten Personen in Höhe der angesammelten planmäßigen Zuführungen nach den Sätzen 3 bis 5 sowie der hieraus erzielten Kapitalerträge gebildet werden. Die Unfallversicherungsträger ermitteln bis zum 31. Dezember 2010 die voraussichtliche Höhe der Altersrückstellungen zum 31. Dezember 2029, um auf dieser Grundlage durch einen Zuführungsplan die Bildung entsprechender Altersrückstellungen und Deckungsmittel bis zum 31. Dezember 2029 sicherzustellen. Dabei ist anzustreben, dass die Zuführungen in jedem Jahr die gleiche Höhe aufweisen. Im Rahmen der Überprüfungen nach § 2 sind auch die voraussichtliche Höhe der Altersrückstellungen zum 31. Dezember 2029 und der Zuführungsplan zu überprüfen.
+
 (3) Abweichend von § 1 Absatz 5 können die Zuführungen für die Altersrückstellungen für die Jahre 2021 und 2022 ausgesetzt werden.
 
 ### § 5 — Inkrafttreten

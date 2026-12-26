@@ -37,6 +37,8 @@ Auf Grund des § 5 Satz 3 des Bundeswasserstraßengesetzes in der Fassung der Be
 
 2. überwiegende Gründe des Wohls der Allgemeinheit die Befreiung erfordern.
 
+Befreiungen nach Satz 1 Nummer 1 müssen mit dem Schutzzweck dieser Verordnung vereinbar sein. Befreiungen sind zu gewähren, soweit sie erforderlich sind, um eine nach Maßgabe der jeweiligen Schutzgebietsverordnung zulässige Tätigkeit in einem Naturschutzgebiet auszuüben.
+
 (3) Von den Verboten des § 1 Absatz 1 kann abgewichen werden, soweit dies zur Abwehr einer unmittelbar drohenden Gefahr erforderlich ist.
 
 ### § 3 — Ordnungswidrigkeiten
@@ -52,3 +54,5 @@ Ordnungswidrig im Sinne des § 50 Absatz 1 Nummer 2 des Bundeswasserstraßengese
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — (zu § 1 Absatz 1)
+
+(Fundstelle: BGBl. I 2016,2193)

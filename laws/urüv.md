@@ -60,8 +60,7 @@ Wird für die Rückgabe eine Bilanz gefertigt, weil sich die Vermögenslage gege
 
 (6) Bereits begonnene Restrukturierungsmaßnahmen der Treuhandanstalt dürfen nicht vor der Rückübertragung des Unternehmens unterbrochen werden. Dies gilt nicht, wenn der Berechtigte ihrer Fortsetzung widerspricht. § 3 Abs. 3 Satz 7 des Vermögensgesetzes bleibt unberührt.
 
-### § 7 — Verzinsung der Ausgleichsforderungen und
-Ausgleichsverbindlichkeiten
+### § 7 — Verzinsung der Ausgleichsforderungen und Ausgleichsverbindlichkeiten
 
 (1) Ausgleichsforderungen und Ausgleichsverbindlichkeiten nach § 6 Abs. 2 bis 4 des Vermögensgesetzes sind vom Tag der Rückgabe des Unternehmens an zu verzinsen. Der Zinssatz entspricht dem am zweiten Geschäftstag vor dem Beginn einer Zinsperiode ("Zinsfestlegungstag") in Frankfurt am Main von Telerate im FIBOR-Fixing ermittelten und auf der Telerate Bildschirmseite 22 000 veröffentlichten Satz. Im Falle höherer Gewalt, die eine Eingabe und Ermittlung über Telerate ausschließt, sind die an die Deutsche Bundesbank, die ihrerseits für eine entsprechende zeitnahe Veröffentlichung sorgt, gemeldeten Quotierungen maßgebend. Die Zinsen sind vierteljährlich nachträglich fällig. Zwischen dem Gläubiger und dem Schuldner kann eine von Satz 1 bis 4 abweichende Vereinbarung getroffen werden.
 
@@ -107,8 +106,7 @@ Ausgleichsverbindlichkeiten
 
 (2) Wählen die Erben die Rückgabe durch Übertragung der Anteilsrechte an einer Kapitalgesellschaft nach § 6 Abs. 5a Satz 1 Buchstabe c des Vermögensgesetzes, so stehen ihnen diese zur gesamten Hand zu.
 
-## Abschnitt 4: Unternehmensrückgaben nach dem
-Unternehmensgesetz und Beteiligungskäufe
+## Abschnitt 4: Unternehmensrückgaben nach dem Unternehmensgesetz und Beteiligungskäufe
 
 ### § 13 — Wirksamkeit abgeschlossener Verträge
 

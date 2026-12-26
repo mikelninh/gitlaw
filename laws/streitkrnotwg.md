@@ -1,7 +1,4 @@
-# Gesetz zu den Notenwechseln vom 25. September 1990 und vom 23. September
-1991 über die Rechtsstellung der in Deutschland stationierten verbündeten
-Streitkräfte und zu dem Übereinkommen vom 25. September 1990 zur Regelung
-bestimmter Fragen in bezug auf Berlin
+# Gesetz zu den Notenwechseln vom 25. September 1990 und vom 23. September 1991 über die Rechtsstellung der in Deutschland stationierten verbündeten Streitkräfte und zu dem Übereinkommen vom 25. September 1990 zur Regelung bestimmter Fragen in bezug auf Berlin
 
 **Abkürzung:** StreitkrNotWG
 **Ausfertigungsdatum:** 1994-01-03

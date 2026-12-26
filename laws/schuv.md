@@ -1,6 +1,4 @@
-# Verordnung über die Erfüllung von Entschädigungs- und
-Ausgleichsleistungsansprüchen durch Begebung und Zuteilung von
-Schuldverschreibungen des Entschädigungsfonds
+# Verordnung über die Erfüllung von Entschädigungs- und Ausgleichsleistungsansprüchen durch Begebung und Zuteilung von Schuldverschreibungen des Entschädigungsfonds
 
 **Abkürzung:** SchuV
 **Ausfertigungsdatum:** 1995-06-21
@@ -14,8 +12,7 @@ Auf Grund des § 9 Abs. 8 des Entschädigungsgesetzes vom 27. September 1994 (BG
 
 ## Abschnitt 1: Begebung
 
-### § 1 — Begebung, Nennwert, Laufzeit, Tilgung und Verzinsung
-der Schuldverschreibungen
+### § 1 — Begebung, Nennwert, Laufzeit, Tilgung und Verzinsung der Schuldverschreibungen
 
 (1) Für die Schuldverschreibungen wird eine Sammelschuldbuchforderung für die Deutscher Kassenverein AG mit der Maßgabe der Verfügung durch die Deutsche Bundesbank in das Bundesschuldbuch eingetragen. Die Eintragungen werden in Teilbeträgen vorgenommen.
 
@@ -46,6 +43,8 @@ Der Entschädigungsfonds sorgt für die Marktpflege. Hierzu können in Höhe bis
 1. das Kreditinstitut und die Nummer eines Depots oder
 
 2. die Nummer seines bereits bestehenden Einzelschuldbuchkontos im Bundesschuldbuch
+
+der bescheidenden Stelle mitteilt oder dieser erklärt, daß er die Neueröffnung eines Einzelschuldbuchkontos im Bundesschuldbuch wünscht.
 
 (3) Die bescheidende Stelle fertigt eine Anordnung aus, bestätigt deren sachliche und rechnerische Richtigkeit und leitet sie mit den Angaben zur gewählten Verwaltungsart an das Bundesamt für zentrale Dienste und offene Vermögensfragen (nachfolgend Bundesamt genannt) weiter. Diese Daten werden im beleglosen Verfahren übermittelt, sobald über Form und Inhalt des Datensatzes sowie über die Form der Feststellungen der sachlichen und rechnerischen Richtigkeit und der Unterschrift des Anordnungsbefugten eine Vereinbarung mit Zustimmung des Bundesministeriums der Finanzen und des Bundesrechnungshofes getroffen ist. Der Datensatz hat nach Inhalt und Form einem maschinenlesbaren Formblatt (Anlage) zu entsprechen und den Bestimmungen über den Einsatz von automatisierten Verfahren im Haushalts-, Kassen- und Rechnungswesen (Anlage zur Vorläufigen Verwaltungsvorschrift Nr. 2.6 zu § 34 BHO) zu genügen. Bis zur Installierung des beleglosen Verfahrens erfolgt die Datenübermittlung durch Übersendung des maschinenlesbaren Formblattes. Das Verfahren sowie der Inhalt des Formblattes können nur im Einvernehmen mit den neuen Bundesländern und Berlin geändert werden.
 
@@ -86,3 +85,5 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 Der Bundesrat hat zugestimmt.
 
 ### Anlage — (zu § 3 Abs. 3)
+
+(Inhalt: Nicht darstellbares, maschinenlesbares Formblatt, Fundstelle: BGBl. I 1995, S. 848 - 851; bzgl. der einzelnen Änderungen vgl. Fußnote)

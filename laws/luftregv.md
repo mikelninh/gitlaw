@@ -16,15 +16,13 @@ Auf Grund des § 96 Abs. 1 und des § 97 des Gesetzes über Rechte an Luftfahrze
 
 Das Register für Pfandrechte an Luftfahrzeugen enthält Registerblätter für Luftfahrzeuge und Registerblätter für Ersatzteillager. Es wird vorbehaltlich des Abschnitts 4 in Einzelheften mit herausnehmbaren Einlegeblättern auf Papier geführt. Die Registerblätter erhalten fortlaufende Nummern.
 
-## Abschnitt 2: Gestaltung und Benutzung der
-Registerblätter
+## Abschnitt 2: Gestaltung und Benutzung der Registerblätter
 
 ### § 2 — Bestandteile des Registerblatts für ein Luftfahrzeug
 
 Das Registerblatt für ein Luftfahrzeug besteht aus der Aufschrift und zwei Abteilungen. Die Aufschrift enthält die Bezeichnung "Register für Pfandrechte an Luftfahrzeugen" und die Nummer des Registerblatts. Die erste Abteilung trägt die Überschrift "Das Luftfahrzeug", die zweite Abteilung die Überschrift "Registerpfandrechte". Die näheren Einzelheiten ergeben sich aus dem Muster der Anlage 1. Spalte 1 der ersten Abteilung des Registerblatts muß auf der Rückseite des Registerblatts sowie auf Folgeseiten nicht vorgesehen werden.
 
-### § 3 — Inhalt der Abteilungen des Registerblatts für ein
-Luftfahrzeug
+### § 3 — Inhalt der Abteilungen des Registerblatts für ein Luftfahrzeug
 
 (1) In der ersten Abteilung sind einzutragen:
 
@@ -34,7 +32,17 @@ Luftfahrzeug
 
 3. in Spalte 3: die Angabe der Spalte und der Nummer, zu der die Eintragung in Spalte 4 gehört;
 
-4. in Spalte 4:a)der Tag der Eintragung des Luftfahrzeugs und die Löschung der Eintragung des Luftfahrzeugs im Register; b)die Änderungen der in Spalte 1 eingetragenen Tatsachen, die Löschung des Luftfahrzeugs in der Luftfahrzeugrolle und seine Wiedereintragung in diese; c)die Grundlage der Eintragung in Spalte 2 (Anmeldung bei erstmaliger Eintragung; bei späteren Eintragungen in der Regel Ersuchen des Luftfahrt-Bundesamtes). Erfolgt eine neue Eintragung in Spalte 2 nur, weil sich der Name, der Wohnsitz oder der Sitz des bereits eingetragenen Eigentümers oder ein anderes ihn kennzeichnendes Merkmal ändert, so ist dies kenntlich zu machen; d)die Beschränkungen des Eigentümers in der Verfügung über das Eigentum sowie die Löschung dieser Eintragungen. der Tag der Eintragung des Luftfahrzeugs und die Löschung der Eintragung des Luftfahrzeugs im Register; die Änderungen der in Spalte 1 eingetragenen Tatsachen, die Löschung des Luftfahrzeugs in der Luftfahrzeugrolle und seine Wiedereintragung in diese; die Grundlage der Eintragung in Spalte 2 (Anmeldung bei erstmaliger Eintragung; bei späteren Eintragungen in der Regel Ersuchen des Luftfahrt-Bundesamtes). Erfolgt eine neue Eintragung in Spalte 2 nur, weil sich der Name, der Wohnsitz oder der Sitz des bereits eingetragenen Eigentümers oder ein anderes ihn kennzeichnendes Merkmal ändert, so ist dies kenntlich zu machen; die Beschränkungen des Eigentümers in der Verfügung über das Eigentum sowie die Löschung dieser Eintragungen.
+4. in Spalte 4:
+
+a) der Tag der Eintragung des Luftfahrzeugs und die Löschung der Eintragung des Luftfahrzeugs im Register;
+
+b) die Änderungen der in Spalte 1 eingetragenen Tatsachen, die Löschung des Luftfahrzeugs in der Luftfahrzeugrolle und seine Wiedereintragung in diese;
+
+c) die Grundlage der Eintragung in Spalte 2 (Anmeldung bei erstmaliger Eintragung; bei späteren Eintragungen in der Regel Ersuchen des Luftfahrt-Bundesamtes). Erfolgt eine neue Eintragung in Spalte 2 nur, weil sich der Name, der Wohnsitz oder der Sitz des bereits eingetragenen Eigentümers oder ein anderes ihn kennzeichnendes Merkmal ändert, so ist dies kenntlich zu machen;
+
+d) die Beschränkungen des Eigentümers in der Verfügung über das Eigentum sowie die Löschung dieser Eintragungen.
+
+Die Eintragungen sind in Spalte 4 zu unterschreiben.
 
 (2) In der zweiten Abteilung sind einzutragen:
 
@@ -56,8 +64,9 @@ Luftfahrzeug
 
 9. in Spalte 9: die Löschung der eingetragenen Rechte unter Angabe des gelöschten Betrags in Buchstaben. Wird nur ein Teil des Registerpfandrechts gelöscht, so ist ferner in Spalte 2 unter der bisherigen Betragsangabe dieser Teilbetrag in roten Ziffern und darunter in schwarzen Ziffern der verbleibende Betrag zu vermerken.
 
-### § 4 — Eintragung von Vormerkungen, Schutzvermerken und
-Widersprüchen
+Eintragungen in den Spalten 1 bis 3 sind in Spalte 3, Eintragungen in den Spalten 4 bis 6 in Spalte 6 und Eintragungen in den Spalten 7 bis 9 in Spalte 9 zu unterschreiben.
+
+### § 4 — Eintragung von Vormerkungen, Schutzvermerken und Widersprüchen
 
 (1) Schutzvermerke und Widersprüche, die sich auf das Eigentum beziehen, werden in Spalte 4 der ersten Abteilung eingetragen.
 
@@ -67,20 +76,23 @@ Widersprüchen
 
 2. in anderen Fällen in den Spalten 4 bis 6.
 
+Bei der Eintragung der Vormerkung ist die rechte Hälfte der Spalte für die endgültige Eintragung freizulassen. Dies gilt nicht, wenn es sich um eine Vormerkung handelt, die einen Anspruch auf Aufhebung eines Rechts sichert. Die Löschung der Vormerkung erfolgt, sofern diese in den Spalten 1 bis 3 eingetragen ist, in den Spalten 7 und 9, in anderen Fällen in den Spalten 4 bis 6.
+
 (3) Für die Eintragung eines Schutzvermerks nach den §§ 86 und 95 des Gesetzes über Rechte an Luftfahrzeugen in Verbindung mit den §§ 28 und 81 der Schiffsregisterordnung oder eines Widerspruchs gilt Absatz 2 sinngemäß. Eintragungen, die einen Schutzvermerk nach § 77 des Gesetzes über Rechte an Luftfahrzeugen betreffen, erfolgen an derselben Stelle wie die entsprechenden Eintragungen für ein Registerpfandrecht.
 
 ### § 5 — Bestandteile des Registerblatts für ein Ersatzteillager
 
 Das Registerblatt für ein Ersatzteillager besteht aus der Aufschrift und zwei Abteilungen. Die Aufschrift enthält die Bezeichnung "Register für Pfandrechte an Luftfahrzeugen - Ersatzteillager -" und die Nummer des Registerblatts. Die erste Abteilung trägt die Überschrift "Das Ersatzteillager", die zweite Abteilung die Überschrift "Erweiterung von Registerpfandrechten". Die näheren Einzelheiten ergeben sich aus dem Muster der Anlage 2.
 
-### § 6 — Inhalt der Abteilungen des Registerblatts für ein
-Ersatzteillager
+### § 6 — Inhalt der Abteilungen des Registerblatts für ein Ersatzteillager
 
 (1) In der ersten Abteilung sind einzutragen:
 
 1. in Spalte 1: die Bezeichnung der Stelle, an der die Ersatzteile lagern;
 
 2. in Spalte 2: der Tag der Eintragung des Ersatzteillagers und die Löschung der Eintragung des Ersatzteillagers im Register.
+
+Die Eintragungen sind in Spalte 2 zu unterschreiben.
 
 (2) In der zweiten Abteilung sind einzutragen:
 
@@ -96,13 +108,13 @@ Ersatzteillager
 
 6. in Spalte 6: die Löschung der eingetragenen Erweiterungen.
 
+Eintragungen in den Spalten 1 und 2 sind in Spalte 2, Eintragungen in den Spalten 3 und 4 in Spalte 4 und Eintragungen in den Spalten 5 und 6 in Spalte 6 zu unterschreiben.
+
 (3) Für die Eintragung einer Vormerkung, eines Schutzvermerks und eines Widerspruchs gilt § 4 Abs. 2 und 3 Satz 1 sinngemäß.
 
-## Abschnitt 3: Führung des Registers und allgemeine
-Verfahrensvorschriften
+## Abschnitt 3: Führung des Registers und allgemeine Verfahrensvorschriften
 
-### § 7 — Anwendung der Verordnung zur Durchführung der
-Schiffsregisterordnung
+### § 7 — Anwendung der Verordnung zur Durchführung der Schiffsregisterordnung
 
 (1) Für die Führung des Registers und das Verfahren gelten die §§ 7 bis 11, § 13 Abs. 1, 2 und 4, §§ 13a, 14 Abs. 1, §§ 15, 17 bis 24 und, soweit es um die Eintragung anderer Berechtigter als des Eigentümers geht, auch § 16 der Verordnung zur Durchführung der Schiffsregisterordnung sinngemäß.
 
@@ -128,8 +140,7 @@ Sind Abschriften von Urkunden zu den Registerakten zu nehmen, so können in den 
 
 (3) Für Verzeichnisse nach den Absätzen 1 und 2 gilt § 12a Abs. 1 Satz 2 bis 6 der Grundbuchordnung mit der Maßgabe entsprechend, daß an die Stelle des § 12 der Grundbuchordnung § 85 Abs. 1 des Gesetzes über Rechte an Luftfahrzeugen tritt. Auch bei Führung des Registers in Papierform können Verzeichnisse nach den Absätzen 1 und 2 in maschineller Form geführt werden. In diesem Falle gelten für die Verzeichnisse § 11 Abs. 3 und § 15 entsprechend.
 
-## Abschnitt 4: Führung des Registers in
-maschineller Form
+## Abschnitt 4: Führung des Registers in maschineller Form
 
 ### § 11 — Einführung der maschinellen Führung
 
@@ -179,8 +190,7 @@ Für die Einsicht in maschinell geführte Register und die Erteilung von Abschri
 
 (6) Für die Abrufprotokollierung gilt § 83 der Grundbuchverfügung entsprechend.
 
-### § 16 — Zusammenarbeit mit dem Luftfahrt-Bundesamt,
-Datenverarbeitung im Auftrag
+### § 16 — Zusammenarbeit mit dem Luftfahrt-Bundesamt, Datenverarbeitung im Auftrag
 
 (1) Das Registergericht kann die Daten des Luftfahrzeugs nach der Luftfahrzeugrolle und andere zur Führung des Registers benötigte Daten des Luftfahrt-Bundesamtes von diesem anfordern, soweit die Daten dort maschinell geführt werden und der Datenabruf nach dem Luftverkehrsgesetz zulässig ist. Wenn das Register maschinell geführt wird und soweit die Daten für die Aufgabenerfüllung benötigt werden, kann das Luftfahrt-Bundesamt für seine Aufgaben benötigte Angaben aus dem Register von dem Registergericht anfordern. § 71 Abs. 3 der Verordnung zur Durchführung der Schiffsregisterordnung gilt sinngemäß.
 
@@ -204,4 +214,26 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1
 
+(Fundstelle: BGBl. I 1999, S. 283 - 284)
+
+Amtsgericht Einzel- Abteilung Braunschweig blatt Erste Abteilung ------- Das Luftfahrzeug I I I ------- -------------------------------- I 1. Blatt der Luftfahrzeug- I I rolle, auf dem das I I Luftfahrzeug eingetragen I I ist, I I 2. Staatsangehörigkeits- und I I Eintragungszeichen, I I 3. Art, I I 4. Muster, I I 5. Werksnummer der Zelle. I I------------------------------I I 1 I I------------------------------I I I I I I 1. I I I Register I I I 2. I für Pfandrechte an Luftfahrzeugen I I I I Blatt ......... I 3. I I I I I I 4. I I I I I I 5. I I I I I --------------------------------
+
+Einzel- Abteilung blatt Amtsgericht Register für Pfand- Erste Abteilung ------- Braunschweig rechte an Luftfahrzeugen Das Luftfahrzeug I I I Blatt ....... ------- ------------------------------------------------------------------------ I I Tag der Eintragung des I I I Luftfahrzeugs, Grundlage der I I Eigentümer I Eintragung in Spalte 2, I I I Eigentumsbeschränkungen, I I I Veränderungen I I----------------------------------------------------------------------I I Lfd. I I Zu Spalte I I I Nr. I I u. Nummer I I I----------------------------------------------------------------------I I 2 I 3 I 4 I I----------------------------------------------------------------------I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I ------------------------------------------------------------------------
+
+Einzel- Abteilung blatt Amtsgericht Register für Pfand- Zweite Abteilung ------- Braunschweig rechte an Luftfahrzeugen Registerpfand- I I II Blatt ....... rechte ------- ------------------------------------------------------------------------ I Lfd. I I I I Nr. I Betrag I Inhalt der Eintragung I I----------------------------------------------------------------------I I 1 I 2 I 3 I I----------------------------------------------------------------------I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I ------------------------------------------------------------------------
+
+------------------------------------------------------------------------ I Veränderungen I Löschungen I I----------------------------------------------------------------------I I Lfd. Nr. I I I Lfd. Nr. I I I I der I Betrag I I der I Betrag I I I Spalte 1 I I I Spalte 1 I I I I----------------------------------------------------------------------I I 4 I 5 I 6 I 7 I 8 I 9 I I----------------------------------------------------------------------I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I ------------------------------------------------------------------------
+
 ### Anlage 2
+
+(Fundstelle: BGBl. I 1999, S. 285 - 286)
+
+Amtsgericht Einzel- Braunschweig blatt ------- I I -------
+
+Register für Pfandrechte an Luftfahrzeugen - Ersatzteillager - Blatt .............
+
+Erste Abteilung Das Ersatzteillager ------------------------------------------------------------------------ I I Tag der Eintragung, I I Stelle, in der die Ersatzteile I Löschung der Eintragung des I I lagern I Ersatzteillagers I I----------------------------------------------------------------------I I 1 I 2 I I----------------------------------------------------------------------I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I ------------------------------------------------------------------------
+
+Einzel- blatt Amtsgericht Register für Pfandrechte an Zweite Abteilung ------- Braunschweig Luftfahrzeugen Erweiterung von I I - Ersatzteillager - Registerpfandrechten ------- Blatt ............. ------------------------------------------------------------------------ I Lfd. I I I Nr. I Inhalt der Erweiterung I I----------------------------------------------------------------------I I 1 I 2 I I----------------------------------------------------------------------I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I ------------------------------------------------------------------------
+
+------------------------------------------------------------------------ I Veränderungen der Erweiterung I Löschung der Erweiterung I I----------------------------------------------------------------------I I Lfd. Nr. I I Lfd. Nr. I I I der I I der I I I Spalte 1 I I Spalte 1 I I I----------------------------------------------------------------------I I 3 I 4 I 5 I 6 I I----------------------------------------------------------------------I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I I ------------------------------------------------------------------------

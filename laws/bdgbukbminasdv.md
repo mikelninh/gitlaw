@@ -1,6 +1,4 @@
-# Verordnung zur Durchführung des Bundesdisziplinargesetzes bei
-den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im 
-Geschäftsbereich des Bundesministeriums für Arbeit und Soziales
+# Verordnung zur Durchführung des Bundesdisziplinargesetzes bei den bundesunmittelbaren Körperschaften mit Dienstherrnfähigkeit im Geschäftsbereich des Bundesministeriums für Arbeit und Soziales
 
 **Abkürzung:** BDGBuKBMinASDV
 **Ausfertigungsdatum:** 2006-07-13
@@ -34,33 +32,121 @@ Das Bundesministerium für Arbeit und Soziales überträgt seine Befugnisse als 
 
 Dienstvorgesetzte im Sinne des Bundesdisziplinargesetzes sind
 
-1. bei der Bundesagentur für Arbeit a)für die Geschäftsführerinnen und Geschäftsführer der Zentrale und die Mitglieder der Geschäftsführungen der Regionaldirektionen der Vorstand der Bundesagentur für Arbeit,b)für die übrigen Beamtinnen und Beamten der Zentrale und die Leiterinnen und Leiter der besonderen Dienststellen die Geschäftsführerin oder der Geschäftsführer Personal der Zentrale,c)für aa)die übrigen Beamtinnen und Beamten der Regionaldirektionen,bb)die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowiecc)die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind,die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion,d)für die Beamtinnen und Beamten der Agenturen für Arbeit, denen nach § 44g Absatz 1 des Zweiten Buches Sozialgesetzbuch eine Tätigkeit bei einer gemeinsamen Einrichtung zugewiesen worden ist, die Geschäftsführerin oder der Geschäftsführer der gemeinsamen Einrichtung,e)für die übrigen Beamtinnen und Beamten der Agenturen für Arbeit die Geschäftsführerin oder der Geschäftsführer der Agentur für Arbeit oder die Vorsitzende oder der Vorsitzende der Geschäftsführung der Agentur für Arbeit undf)für die übrigen Beamtinnen und Beamten der besonderen Dienststellen die Leiterin oder der Leiter der besonderen Dienststelle; für die Geschäftsführerinnen und Geschäftsführer der Zentrale und die Mitglieder der Geschäftsführungen der Regionaldirektionen der Vorstand der Bundesagentur für Arbeit, für die übrigen Beamtinnen und Beamten der Zentrale und die Leiterinnen und Leiter der besonderen Dienststellen die Geschäftsführerin oder der Geschäftsführer Personal der Zentrale, für aa)die übrigen Beamtinnen und Beamten der Regionaldirektionen,bb)die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowiecc)die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind,die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion, die übrigen Beamtinnen und Beamten der Regionaldirektionen, die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowie die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind, für die Beamtinnen und Beamten der Agenturen für Arbeit, denen nach § 44g Absatz 1 des Zweiten Buches Sozialgesetzbuch eine Tätigkeit bei einer gemeinsamen Einrichtung zugewiesen worden ist, die Geschäftsführerin oder der Geschäftsführer der gemeinsamen Einrichtung, für die übrigen Beamtinnen und Beamten der Agenturen für Arbeit die Geschäftsführerin oder der Geschäftsführer der Agentur für Arbeit oder die Vorsitzende oder der Vorsitzende der Geschäftsführung der Agentur für Arbeit und für die übrigen Beamtinnen und Beamten der besonderen Dienststellen die Leiterin oder der Leiter der besonderen Dienststelle;
+1. bei der Bundesagentur für Arbeit
 
-2. bei der Deutschen Rentenversicherung Bunda)für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Direktoriums die Bundesministerin oder der Bundesminister für Arbeit und Soziales,b)für die Abteilungsleiterinnen und Abteilungsleiter die Präsidentin oder der Präsident der Deutschen Rentenversicherung Bund undc)für die übrigen Beamtinnen und Beamten die Abteilungsleiterin oder der Abteilungsleiter Personal der Deutschen Rentenversicherung Bund; für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Direktoriums die Bundesministerin oder der Bundesminister für Arbeit und Soziales, für die Abteilungsleiterinnen und Abteilungsleiter die Präsidentin oder der Präsident der Deutschen Rentenversicherung Bund und für die übrigen Beamtinnen und Beamten die Abteilungsleiterin oder der Abteilungsleiter Personal der Deutschen Rentenversicherung Bund;
+a) für die Geschäftsführerinnen und Geschäftsführer der Zentrale und die Mitglieder der Geschäftsführungen der Regionaldirektionen der Vorstand der Bundesagentur für Arbeit,
 
-3. bei der Deutschen Rentenversicherung Knappschaft-Bahn-Seea)für die Mitglieder der Geschäftsführung und die oder den für die Künstlersozialkasse zuständige Abteilungsleiterin oder zuständigen Abteilungsleiter die Bundesministerin oder der Bundesminister für Arbeit und Soziales,b)für die übrigen Abteilungsleiterinnen und Abteilungsleiter die oder der Vorsitzende der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See undc)für die übrigen Beamtinnen und Beamten die Abteilungsleiterin oder der Abteilungsleiter Personal der Deutschen Rentenversicherung Knappschaft-Bahn-See; für die Mitglieder der Geschäftsführung und die oder den für die Künstlersozialkasse zuständige Abteilungsleiterin oder zuständigen Abteilungsleiter die Bundesministerin oder der Bundesminister für Arbeit und Soziales, für die übrigen Abteilungsleiterinnen und Abteilungsleiter die oder der Vorsitzende der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See und für die übrigen Beamtinnen und Beamten die Abteilungsleiterin oder der Abteilungsleiter Personal der Deutschen Rentenversicherung Knappschaft-Bahn-See;
+b) für die übrigen Beamtinnen und Beamten der Zentrale und die Leiterinnen und Leiter der besonderen Dienststellen die Geschäftsführerin oder der Geschäftsführer Personal der Zentrale,
 
-4. bei der Unfallversicherung Bund und Bahn a)für die Geschäftsführerin oder den Geschäftsführer, ihre oder seine Vertreterin oder ihren oder seinen Vertreter die Bundesministerin oder der Bundesminister für Arbeit und Soziales undb)für die übrigen Beamtinnen und Beamten die Geschäftsführerin oder der Geschäftsführer der Unfallversicherung Bund und Bahn; für die Geschäftsführerin oder den Geschäftsführer, ihre oder seine Vertreterin oder ihren oder seinen Vertreter die Bundesministerin oder der Bundesminister für Arbeit und Soziales und für die übrigen Beamtinnen und Beamten die Geschäftsführerin oder der Geschäftsführer der Unfallversicherung Bund und Bahn;
+c) für
 
-5. bei der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau a)für die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales undb)für die übrigen Beamtinnen und Beamten die Vorsitzende oder der Vorsitzende der Geschäftsführung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau; für die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und für die übrigen Beamtinnen und Beamten die Vorsitzende oder der Vorsitzende der Geschäftsführung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau;
+aa) die übrigen Beamtinnen und Beamten der Regionaldirektionen,
 
-6. bei den in Anlage 1 des Siebten Buches Sozialgesetzbuch aufgeführten gewerblichen Berufsgenossenschaften a)für die Geschäftsführerin oder den Geschäftsführer oder die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales undb)für die übrigen Beamtinnen und Beamten die Geschäftsführerin oder der Geschäftsführer oder die Vorsitzende oder der Vorsitzende der Geschäftsführung. für die Geschäftsführerin oder den Geschäftsführer oder die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und für die übrigen Beamtinnen und Beamten die Geschäftsführerin oder der Geschäftsführer oder die Vorsitzende oder der Vorsitzende der Geschäftsführung.
+bb) die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowie
+
+cc) die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind,
+
+die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion,
+
+d) für die Beamtinnen und Beamten der Agenturen für Arbeit, denen nach § 44g Absatz 1 des Zweiten Buches Sozialgesetzbuch eine Tätigkeit bei einer gemeinsamen Einrichtung zugewiesen worden ist, die Geschäftsführerin oder der Geschäftsführer der gemeinsamen Einrichtung,
+
+e) für die übrigen Beamtinnen und Beamten der Agenturen für Arbeit die Geschäftsführerin oder der Geschäftsführer der Agentur für Arbeit oder die Vorsitzende oder der Vorsitzende der Geschäftsführung der Agentur für Arbeit und
+
+f) für die übrigen Beamtinnen und Beamten der besonderen Dienststellen die Leiterin oder der Leiter der besonderen Dienststelle;
+
+2. bei der Deutschen Rentenversicherung Bund
+
+a) für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Direktoriums die Bundesministerin oder der Bundesminister für Arbeit und Soziales,
+
+b) für die Abteilungsleiterinnen und Abteilungsleiter die Präsidentin oder der Präsident der Deutschen Rentenversicherung Bund und
+
+c) für die übrigen Beamtinnen und Beamten die Abteilungsleiterin oder der Abteilungsleiter Personal der Deutschen Rentenversicherung Bund;
+
+3. bei der Deutschen Rentenversicherung Knappschaft-Bahn-See
+
+a) für die Mitglieder der Geschäftsführung und die oder den für die Künstlersozialkasse zuständige Abteilungsleiterin oder zuständigen Abteilungsleiter die Bundesministerin oder der Bundesminister für Arbeit und Soziales,
+
+b) für die übrigen Abteilungsleiterinnen und Abteilungsleiter die oder der Vorsitzende der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See und
+
+c) für die übrigen Beamtinnen und Beamten die Abteilungsleiterin oder der Abteilungsleiter Personal der Deutschen Rentenversicherung Knappschaft-Bahn-See;
+
+4. bei der Unfallversicherung Bund und Bahn
+
+a) für die Geschäftsführerin oder den Geschäftsführer, ihre oder seine Vertreterin oder ihren oder seinen Vertreter die Bundesministerin oder der Bundesminister für Arbeit und Soziales und
+
+b) für die übrigen Beamtinnen und Beamten die Geschäftsführerin oder der Geschäftsführer der Unfallversicherung Bund und Bahn;
+
+5. bei der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
+
+a) für die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und
+
+b) für die übrigen Beamtinnen und Beamten die Vorsitzende oder der Vorsitzende der Geschäftsführung der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau;
+
+6. bei den in Anlage 1 des Siebten Buches Sozialgesetzbuch aufgeführten gewerblichen Berufsgenossenschaften
+
+a) für die Geschäftsführerin oder den Geschäftsführer oder die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und
+
+b) für die übrigen Beamtinnen und Beamten die Geschäftsführerin oder der Geschäftsführer oder die Vorsitzende oder der Vorsitzende der Geschäftsführung.
 
 ### § 3 — Höhere Dienstvorgesetzte
 
 Höhere Dienstvorgesetzte im Sinne des Bundesdisziplinargesetzes sind
 
-1. bei der Bundesagentur für Arbeit a)für die Geschäftsführerinnen und die Geschäftsführer der Zentrale und für die Mitglieder der Geschäftsführungen der Regionaldirektionen die Bundesministerin oder der Bundesminister für Arbeit und Soziales,b)für die übrigen Beamtinnen und Beamten der Zentrale und die Leiterinnen und Leiter der besonderen Dienststellen der Vorstand der Bundesagentur für Arbeit,c)für aa)die übrigen Beamtinnen und Beamten der Regionaldirektionen,bb)die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowiecc)die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind,der Vorstand der Bundesagentur für Arbeit,d)für die Beamtinnen und Beamten der Agenturen für Arbeit, denen nach § 44g Absatz 1 des Zweiten Buches Sozialgesetzbuch eine Tätigkeit bei einer gemeinsamen Einrichtung zugewiesen worden ist, die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion,e)für die übrigen Beamtinnen und Beamten der Agenturen für Arbeit die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion undf)für die übrigen Beamtinnen und Beamten der besonderen Dienststellen die Geschäftsführerin oder der Geschäftsführer Personal der Zentrale; für die Geschäftsführerinnen und die Geschäftsführer der Zentrale und für die Mitglieder der Geschäftsführungen der Regionaldirektionen die Bundesministerin oder der Bundesminister für Arbeit und Soziales, für die übrigen Beamtinnen und Beamten der Zentrale und die Leiterinnen und Leiter der besonderen Dienststellen der Vorstand der Bundesagentur für Arbeit, für aa)die übrigen Beamtinnen und Beamten der Regionaldirektionen,bb)die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowiecc)die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind,der Vorstand der Bundesagentur für Arbeit, die übrigen Beamtinnen und Beamten der Regionaldirektionen, die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowie die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind, für die Beamtinnen und Beamten der Agenturen für Arbeit, denen nach § 44g Absatz 1 des Zweiten Buches Sozialgesetzbuch eine Tätigkeit bei einer gemeinsamen Einrichtung zugewiesen worden ist, die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion, für die übrigen Beamtinnen und Beamten der Agenturen für Arbeit die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion und für die übrigen Beamtinnen und Beamten der besonderen Dienststellen die Geschäftsführerin oder der Geschäftsführer Personal der Zentrale;
+1. bei der Bundesagentur für Arbeit
 
-2. bei der Deutschen Rentenversicherung Bunda)für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Direktoriums die Bundesministerin oder der Bundesminister für Arbeit und Soziales,b)für die Abteilungsleiterinnen und Abteilungsleiter der Vorstand der Deutschen Rentenversicherung Bund undc)für die übrigen Beamtinnen und Beamten die Präsidentin oder der Präsident der Deutschen Rentenversicherung Bund; für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Direktoriums die Bundesministerin oder der Bundesminister für Arbeit und Soziales, für die Abteilungsleiterinnen und Abteilungsleiter der Vorstand der Deutschen Rentenversicherung Bund und für die übrigen Beamtinnen und Beamten die Präsidentin oder der Präsident der Deutschen Rentenversicherung Bund;
+a) für die Geschäftsführerinnen und die Geschäftsführer der Zentrale und für die Mitglieder der Geschäftsführungen der Regionaldirektionen die Bundesministerin oder der Bundesminister für Arbeit und Soziales,
 
-3. bei der Deutschen Rentenversicherung Knappschaft-Bahn-See a)für die Mitglieder der Geschäftsführung und die für die Künstlersozialkasse zuständige Abteilungsleiterin oder den zuständigen Abteilungsleiter die Bundesministerin oder der Bundesminister für Arbeit und Soziales,b)für die übrigen Abteilungsleiterinnen und Abteilungsleiter der Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See undc)für die übrigen Beamtinnen und Beamten die oder der Vorsitzende der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See; für die Mitglieder der Geschäftsführung und die für die Künstlersozialkasse zuständige Abteilungsleiterin oder den zuständigen Abteilungsleiter die Bundesministerin oder der Bundesminister für Arbeit und Soziales, für die übrigen Abteilungsleiterinnen und Abteilungsleiter der Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See und für die übrigen Beamtinnen und Beamten die oder der Vorsitzende der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See;
+b) für die übrigen Beamtinnen und Beamten der Zentrale und die Leiterinnen und Leiter der besonderen Dienststellen der Vorstand der Bundesagentur für Arbeit,
 
-4. bei der Unfallversicherung Bund und Bahn a)für die Geschäftsführerin oder den Geschäftsführer, ihre oder seine Vertreterin oder ihren oder seinen Vertreter die Bundesministerin oder der Bundesminister für Arbeit und Soziales,b)für die übrigen Beamtinnen und Beamten der Vorstand der Unfallversicherung Bund und Bahn; für die Geschäftsführerin oder den Geschäftsführer, ihre oder seine Vertreterin oder ihren oder seinen Vertreter die Bundesministerin oder der Bundesminister für Arbeit und Soziales, für die übrigen Beamtinnen und Beamten der Vorstand der Unfallversicherung Bund und Bahn;
+c) für
 
-5. bei der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau a)für die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales undb)für die übrigen Beamtinnen und Beamten der Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau; für die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und für die übrigen Beamtinnen und Beamten der Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau;
+aa) die übrigen Beamtinnen und Beamten der Regionaldirektionen,
 
-6. bei den in Anlage 1 des Siebten Buches Sozialgesetzbuch genannten gewerblichen Berufsgenossenschaften a)für die Geschäftsführerin oder den Geschäftsführer oder die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales undb)für die übrigen Beamtinnen und Beamten der Vorstand. für die Geschäftsführerin oder den Geschäftsführer oder die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und für die übrigen Beamtinnen und Beamten der Vorstand.
+bb) die Mitglieder der Geschäftsführungen der Agenturen für Arbeit sowie
+
+cc) die Geschäftsführerinnen und Geschäftsführer der gemeinsamen Einrichtungen, soweit sie Beamtinnen und Beamte der Bundesagentur für Arbeit sind,
+
+der Vorstand der Bundesagentur für Arbeit,
+
+d) für die Beamtinnen und Beamten der Agenturen für Arbeit, denen nach § 44g Absatz 1 des Zweiten Buches Sozialgesetzbuch eine Tätigkeit bei einer gemeinsamen Einrichtung zugewiesen worden ist, die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion,
+
+e) für die übrigen Beamtinnen und Beamten der Agenturen für Arbeit die Vorsitzende oder der Vorsitzende der Geschäftsführung der Regionaldirektion und
+
+f) für die übrigen Beamtinnen und Beamten der besonderen Dienststellen die Geschäftsführerin oder der Geschäftsführer Personal der Zentrale;
+
+2. bei der Deutschen Rentenversicherung Bund
+
+a) für die Präsidentin oder den Präsidenten und die übrigen Mitglieder des Direktoriums die Bundesministerin oder der Bundesminister für Arbeit und Soziales,
+
+b) für die Abteilungsleiterinnen und Abteilungsleiter der Vorstand der Deutschen Rentenversicherung Bund und
+
+c) für die übrigen Beamtinnen und Beamten die Präsidentin oder der Präsident der Deutschen Rentenversicherung Bund;
+
+3. bei der Deutschen Rentenversicherung Knappschaft-Bahn-See
+
+a) für die Mitglieder der Geschäftsführung und die für die Künstlersozialkasse zuständige Abteilungsleiterin oder den zuständigen Abteilungsleiter die Bundesministerin oder der Bundesminister für Arbeit und Soziales,
+
+b) für die übrigen Abteilungsleiterinnen und Abteilungsleiter der Vorstand der Deutschen Rentenversicherung Knappschaft-Bahn-See und
+
+c) für die übrigen Beamtinnen und Beamten die oder der Vorsitzende der Geschäftsführung der Deutschen Rentenversicherung Knappschaft-Bahn-See;
+
+4. bei der Unfallversicherung Bund und Bahn
+
+a) für die Geschäftsführerin oder den Geschäftsführer, ihre oder seine Vertreterin oder ihren oder seinen Vertreter die Bundesministerin oder der Bundesminister für Arbeit und Soziales,
+
+b) für die übrigen Beamtinnen und Beamten der Vorstand der Unfallversicherung Bund und Bahn;
+
+5. bei der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau
+
+a) für die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und
+
+b) für die übrigen Beamtinnen und Beamten der Vorstand der Sozialversicherung für Landwirtschaft, Forsten und Gartenbau;
+
+6. bei den in Anlage 1 des Siebten Buches Sozialgesetzbuch genannten gewerblichen Berufsgenossenschaften
+
+a) für die Geschäftsführerin oder den Geschäftsführer oder die Mitglieder der Geschäftsführung die Bundesministerin oder der Bundesminister für Arbeit und Soziales und
+
+b) für die übrigen Beamtinnen und Beamten der Vorstand.
 
 ### § 4 — Inkrafttreten, Außerkrafttreten
 

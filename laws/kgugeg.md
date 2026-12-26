@@ -1,7 +1,4 @@
-# Gesetz über die nachträgliche Umstellung von Kontoguthaben, über die
-Tilgung von Anteilrechten an der Altguthaben-Ablösungs-Anleihe, zur Änderung
-lastenausgleichsrechtlicher Bestimmungen und zur Ergänzung des Gesetzes über
-die Errichtung der "Staatlichen Versicherung der DDR in Abwicklung"
+# Gesetz über die nachträgliche Umstellung von Kontoguthaben, über die Tilgung von Anteilrechten an der Altguthaben-Ablösungs-Anleihe, zur Änderung lastenausgleichsrechtlicher Bestimmungen und zur Ergänzung des Gesetzes über die Errichtung der "Staatlichen Versicherung der DDR in Abwicklung"
 
 **Abkürzung:** KGUGEG
 **Ausfertigungsdatum:** 1992-07-24
@@ -12,10 +9,7 @@ die Errichtung der "Staatlichen Versicherung der DDR in Abwicklung"
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-### Art 1 — Gesetz über die nachträgliche Umstellung von Mark
-der Deutschen Demokratischen Republik auf Deutsche Mark
-für Kontoguthaben natürlicher Personen
-(Kontoguthabenumstellungsgesetz - KGUG)
+### Art 1 — Gesetz über die nachträgliche Umstellung von Mark der Deutschen Demokratischen Republik auf Deutsche Mark für Kontoguthaben natürlicher Personen (Kontoguthabenumstellungsgesetz - KGUG)
 
 -
 

@@ -86,6 +86,8 @@
 
 3. sonstige, insbesondere an wissenschaftlichen Einrichtungen tätige Personen.
 
+Auf die den Beschäftigten gleichstehenden Personen finden die Regelungen dieser Verordnung über die Beteiligung der Personalvertretungen keine Anwendung.
+
 (11) Den in dieser Verordnung verwendeten physikalischen Größen sind die in Anhang 1 enthaltenen Definitionen zugrunde zu legen.
 
 ## Abschnitt 2: Gefährdungsbeurteilung; Fachkundige Personen; Messungen, Berechnungen und Bewertungen
@@ -218,11 +220,23 @@ Bei Überschreitung des Expositionsgrenzwertes für sensorische Wirkungen unter 
 
 1. die Exposition am Arbeitsplatz nur die Gliedmaßen der Beschäftigten betrifft und eine gefährdende Exposition von Kopf und Rumpf ausgeschlossen ist oder
 
-2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung nach § 3 a)die Überschreitung der Expositionsgrenzwerte für sensorische Wirkungen nach Anhang 2 Tabellen A2.1 und A2.4 auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist,b)die Expositionsgrenzwerte für kontrollierte Arbeitsbedingungen nach Anhang 2 Tabellen A2.1 und A2.3 eingehalten werden,c)nur speziell unterwiesene und geschulte Beschäftigte Zugang zu den kontrollierten Bereichen haben,d)spezielle Arbeitspraktiken und Maßnahmen, insbesondere kontrollierte Bewegungen der Beschäftigten im Bereich mit hohen räumlichen Magnetfeldgradienten, angewendet werden unde)weitere Maßnahmen nach § 6 Absatz 2 ergriffen werden, wenn vorübergehende Symptome nach § 6 Absatz 7 auftreten. die Überschreitung der Expositionsgrenzwerte für sensorische Wirkungen nach Anhang 2 Tabellen A2.1 und A2.4 auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist, die Expositionsgrenzwerte für kontrollierte Arbeitsbedingungen nach Anhang 2 Tabellen A2.1 und A2.3 eingehalten werden, nur speziell unterwiesene und geschulte Beschäftigte Zugang zu den kontrollierten Bereichen haben, spezielle Arbeitspraktiken und Maßnahmen, insbesondere kontrollierte Bewegungen der Beschäftigten im Bereich mit hohen räumlichen Magnetfeldgradienten, angewendet werden und weitere Maßnahmen nach § 6 Absatz 2 ergriffen werden, wenn vorübergehende Symptome nach § 6 Absatz 7 auftreten.
+2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung nach § 3
 
-### § 8 — Besondere Festlegungen für die Überschreitung der Auslöseschwellen für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohem statischen Magnetfeld (
+a) die Überschreitung der Expositionsgrenzwerte für sensorische Wirkungen nach Anhang 2 Tabellen A2.1 und A2.4 auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist,
 
-(2) Bei Überschreitung der oberen Auslöseschwellen für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohem statischen Magnetfeld (
+b) die Expositionsgrenzwerte für kontrollierte Arbeitsbedingungen nach Anhang 2 Tabellen A2.1 und A2.3 eingehalten werden,
+
+c) nur speziell unterwiesene und geschulte Beschäftigte Zugang zu den kontrollierten Bereichen haben,
+
+d) spezielle Arbeitspraktiken und Maßnahmen, insbesondere kontrollierte Bewegungen der Beschäftigten im Bereich mit hohen räumlichen Magnetfeldgradienten, angewendet werden und
+
+e) weitere Maßnahmen nach § 6 Absatz 2 ergriffen werden, wenn vorübergehende Symptome nach § 6 Absatz 7 auftreten.
+
+### § 8 — Besondere Festlegungen für die Überschreitung der Auslöseschwellen für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohem statischen Magnetfeld (> 100 Millitesla)
+
+(1) Bei Überschreitung der unteren Auslöseschwellen für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohem statischen Magnetfeld (> 100 Millitesla) nach Anhang 2 Tabelle A2.11 hat der Arbeitgeber die betreffenden Arbeitsbereiche nach § 6 Absatz 3 zu kennzeichnen.
+
+(2) Bei Überschreitung der oberen Auslöseschwellen für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohem statischen Magnetfeld (> 100 Millitesla) nach Anhang 2 Tabelle A2.11 hat der Arbeitgeber weitere Maßnahmen nach § 6 Absatz 2 zu ergreifen, um Gefährdungen der Beschäftigten zu beseitigen oder zu minimieren. Dazu zählen insbesondere folgende Maßnahmen:
 
 1. Bereitstellung und Verwendung von geeigneten nichtferromagnetischen Arbeitsmitteln,
 
@@ -250,7 +264,31 @@ Bei Überschreitung der unteren Auslöseschwellen für externe elektrische Felde
 
 1. die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 Hertz nach Anhang 2 Tabelle A2.4 nicht überschritten und Gefährdungen durch direkte und indirekte Wirkungen vermieden oder verringert werden und damit ein sicheres Arbeiten gewährleistet ist oder
 
-2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung a)die Gefährdung durch Entladungen oder Kontaktströme durch spezifische Maßnahmen ausgeschlossen ist. Dazu zählen insbesondere aa)geeignete technische Arbeitsmittel,bb)Maßnahmen zum Potentialausgleich,cc)die Erdung von Arbeitsgegenständen,dd)die spezielle Schulung und Unterweisung der Beschäftigten undee)persönliche Schutzausrüstung wie isolierende Schuhe, Isolierhandschuhe und Schutzkleidung;b)die Gefährdungen in statischen elektrischen Feldern durch spezifische Maßnahmen beseitigt oder minimiert sind. Dazu zählen insbesondere aa)die Nichtüberschreitung des Expositionsgrenzwertes für die externe elektrische Feldstärke Ee von statischen elektrischen Feldern nach Anhang 2 Tabelle A2.2,bb)die Zugangskontrolle zum betreffenden Arbeitsbereich undcc)die spezielle Schulung und Unterweisung der Beschäftigten;c)die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 Megahertz nach Anhang 2 Tabelle A2.3 nicht überschritten werden sowied)die Gefährdungen durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist. die Gefährdung durch Entladungen oder Kontaktströme durch spezifische Maßnahmen ausgeschlossen ist. Dazu zählen insbesondere aa)geeignete technische Arbeitsmittel,bb)Maßnahmen zum Potentialausgleich,cc)die Erdung von Arbeitsgegenständen,dd)die spezielle Schulung und Unterweisung der Beschäftigten undee)persönliche Schutzausrüstung wie isolierende Schuhe, Isolierhandschuhe und Schutzkleidung; geeignete technische Arbeitsmittel, Maßnahmen zum Potentialausgleich, die Erdung von Arbeitsgegenständen, die spezielle Schulung und Unterweisung der Beschäftigten und persönliche Schutzausrüstung wie isolierende Schuhe, Isolierhandschuhe und Schutzkleidung; die Gefährdungen in statischen elektrischen Feldern durch spezifische Maßnahmen beseitigt oder minimiert sind. Dazu zählen insbesondere aa)die Nichtüberschreitung des Expositionsgrenzwertes für die externe elektrische Feldstärke Ee von statischen elektrischen Feldern nach Anhang 2 Tabelle A2.2,bb)die Zugangskontrolle zum betreffenden Arbeitsbereich undcc)die spezielle Schulung und Unterweisung der Beschäftigten; die Nichtüberschreitung des Expositionsgrenzwertes für die externe elektrische Feldstärke Ee von statischen elektrischen Feldern nach Anhang 2 Tabelle A2.2, die Zugangskontrolle zum betreffenden Arbeitsbereich und die spezielle Schulung und Unterweisung der Beschäftigten; die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 Megahertz nach Anhang 2 Tabelle A2.3 nicht überschritten werden sowie die Gefährdungen durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist.
+2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung
+
+a) die Gefährdung durch Entladungen oder Kontaktströme durch spezifische Maßnahmen ausgeschlossen ist. Dazu zählen insbesondere
+
+aa) geeignete technische Arbeitsmittel,
+
+bb) Maßnahmen zum Potentialausgleich,
+
+cc) die Erdung von Arbeitsgegenständen,
+
+dd) die spezielle Schulung und Unterweisung der Beschäftigten und
+
+ee) persönliche Schutzausrüstung wie isolierende Schuhe, Isolierhandschuhe und Schutzkleidung;
+
+b) die Gefährdungen in statischen elektrischen Feldern durch spezifische Maßnahmen beseitigt oder minimiert sind. Dazu zählen insbesondere
+
+aa) die Nichtüberschreitung des Expositionsgrenzwertes für die externe elektrische Feldstärke Ee von statischen elektrischen Feldern nach Anhang 2 Tabelle A2.2,
+
+bb) die Zugangskontrolle zum betreffenden Arbeitsbereich und
+
+cc) die spezielle Schulung und Unterweisung der Beschäftigten;
+
+c) die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 Megahertz nach Anhang 2 Tabelle A2.3 nicht überschritten werden sowie
+
+d) die Gefährdungen durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist.
 
 ### § 11 — Besondere Festlegungen für die Überschreitung der oberen Auslöseschwellen für externe elektrische Felder im Frequenzbereich von 0 Hertz bis 10 Megahertz
 
@@ -262,11 +300,17 @@ Bei Überschreitung der unteren Auslöseschwellen für die Exposition gegenüber
 
 1. die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 Hertz nach Anhang 2 Tabelle A2.4 nicht überschritten werden oder
 
-2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung a)die Überschreitung der Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 Hertz nach Anhang 2 Tabelle A2.4 auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist,b)die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 Megahertz nach Anhang 2 Tabelle A2.3 eingehalten werden undc)die Gefährdungen durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist. die Überschreitung der Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 Hertz nach Anhang 2 Tabelle A2.4 auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist, die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 Megahertz nach Anhang 2 Tabelle A2.3 eingehalten werden und die Gefährdungen durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist.
+2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung
+
+a) die Überschreitung der Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 Hertz nach Anhang 2 Tabelle A2.4 auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist,
+
+b) die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 Megahertz nach Anhang 2 Tabelle A2.3 eingehalten werden und
+
+c) die Gefährdungen durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist.
 
 ### § 13 — Besondere Festlegungen für die Überschreitung der Auslöseschwellen für Kontaktströme bei berührendem Kontakt
 
-Bei Überschreitung der Auslöseschwellen für Kontaktströme
+Bei Überschreitung der Auslöseschwellen für Kontaktströme IK bei berührendem Kontakt nach Anhang 2 Tabelle A2.9 hat der Arbeitgeber, wenn keine geeigneten alternativen Arbeitsverfahren oder Arbeitsmittel zur Verfügung stehen, dafür zu sorgen, dass
 
 1. die Beschäftigten so unterwiesen sind, dass sie immer einen greifenden Kontakt herstellen,
 
@@ -294,9 +338,11 @@ Bei Überschreitung der Expositionsgrenzwerte für sensorische Wirkungen für im
 
 2. nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung Gefährdungen der Beschäftigten durch direkte und indirekte Wirkungen ausgeschlossen sind und damit ein sicheres Arbeiten gewährleistet ist.
 
+(2) Die besonderen Festlegungen für die Überschreitung der Expositionsgrenzwerte der lokalen spezifischen Energieabsorption SA für sensorische Wirkungen bei Exposition gegenüber gepulsten elektromagnetischen Feldern im Frequenzbereich von 0,3 Gigahertz bis 6 Gigahertz (Mikrowellenhören) nach § 17 gelten unabhängig von Absatz 1. Sie sind daher gesondert zu betrachten.
+
 ### § 16 — Besondere Festlegungen für die Überschreitung der Auslöseschwellen für stationäre Kontaktströme oder induzierte Ströme durch die Gliedmaßen im Frequenzbereich von 100 Kilohertz bis 110 Megahertz
 
-Bei Überschreitung der Auslöseschwellen für stationäre Kontaktströme
+Bei Überschreitung der Auslöseschwellen für stationäre Kontaktströme IK oder induzierte Ströme durch die Gliedmaßen IG im Frequenzbereich von 100 Kilohertz bis 110 Megahertz nach Anhang 3 Tabelle A3.5 hat der Arbeitgeber dafür zu sorgen, dass
 
 1. die Expositionsgrenzwerte der spezifischen Absorptionsrate SAR für gesundheitliche Wirkungen bei Exposition gegenüber elektromagnetischen Feldern nach Anhang 3 Tabelle A3.1 im Frequenzbereich von 100 Kilohertz bis 110 Megahertz eingehalten werden und
 
@@ -304,7 +350,7 @@ Bei Überschreitung der Auslöseschwellen für stationäre Kontaktströme
 
 ### § 17 — Besondere Festlegungen für die Überschreitung des Expositionsgrenzwertes der lokalen spezifischen Energieabsorption für sensorische Wirkungen von gepulsten elektromagnetischen Feldern im Frequenzbereich von 0,3 Gigahertz bis 6 Gigahertz (Mikrowellenhören)
 
-Bei Überschreitung des Expositionsgrenzwertes der lokalen spezifischen Energieabsorption
+Bei Überschreitung des Expositionsgrenzwertes der lokalen spezifischen Energieabsorption SA für sensorische Wirkungen bei Exposition gegenüber gepulsten elektromagnetischen Feldern im Frequenzbereich von 0,3 Gigahertz bis 6 Gigahertz (Mikrowellenhören) nach Anhang 3 Tabelle A3.3 hat der Arbeitgeber, wenn keine geeigneten alternativen Arbeitsverfahren zur Verfügung stehen, dafür zu sorgen, dass nach Durchführung der festgelegten Maßnahmen entsprechend der Gefährdungsbeurteilung
 
 1. die Überschreitung auf kurzzeitige Einzelereignisse unter definierten Betriebsbedingungen beschränkt ist,
 
@@ -422,15 +468,17 @@ Das Bundesministerium für Arbeit und Soziales wird in allen Fragen der Sicherhe
 
 ### Anhang 1 — Physikalische Größen im Zusammenhang mit der Exposition gegenüber elektromagnetischen Feldern
 
+(Fundstelle: BGBl. I 2016, 2542)
+
 Die folgenden physikalischen Größen werden zur Beschreibung der Exposition gegenüber elektromagnetischen Feldern verwendet:
 
 1. Die elektrische Feldstärke E ist eine Vektorgröße, die der Kraft entspricht, die auf ein geladenes Teilchen ungeachtet seiner Bewegung im Raum ausgeübt wird. Sie wird ausgedrückt in Volt pro Meter (V/m). Es muss zwischen der externen elektrischen Feldstärke Ee eines in der Umgebung auftretenden elektrischen Feldes und der internen elektrischen Feldstärke Ei, wie sie im Körper (in situ) infolge einer Exposition gegenüber der Umgebungsfeldstärke auftritt, unterschieden werden.
 
 2. Die magnetische Feldstärke H ist eine Vektorgröße, die neben der magnetischen Flussdichte zur Beschreibung des magnetischen Feldes in jedem Raumpunkt dient. Sie wird ausgedrückt in Ampere pro Meter (A/m).
 
-3. Die magnetische Flussdichte B ist eine Vektorgröße, aus der sich eine Kraft auf bewegte Ladungen ergibt; sie wird in Tesla (T) ausgedrückt. Die magnetische Flussdichte B und die magnetische Feldstärke H können in biologischem Material gemäß der Gleichung B = µ0 ·H mit µ0 = 4π · 10–7 · T · m · A–1 ineinander umgerechnet werden.
+3. Die magnetische Flussdichte B ist eine Vektorgröße, aus der sich eine Kraft auf bewegte Ladungen ergibt; sie wird in Tesla (T) ausgedrückt. Die magnetische Flussdichte B und die magnetische Feldstärke H können in biologischem Material gemäß der Gleichung B = µ₀ ·H mit µ₀ = 4π · 10–7 · T · m · A–1 ineinander umgerechnet werden.
 
-4. Die Leistungsdichte S ergibt sich aus dem Betrag des Kreuzproduktes von elektrischer Feldstärke E und magnetischer Feldstärke H. Sie wird ausgedrückt in Watt pro Quadratmeter (W/m2).
+4. Die Leistungsdichte S ergibt sich aus dem Betrag des Kreuzproduktes von elektrischer Feldstärke E und magnetischer Feldstärke H. Sie wird ausgedrückt in Watt pro Quadratmeter (W/m²).
 
 5. Die spezifische Absorption SA ist die je Masseneinheit biologischen Gewebes absorbierte Energie. Sie wird ausgedrückt in Joule pro Kilogramm (J/kg). In dieser Verordnung wird sie zur Festlegung von Grenzen für Wirkungen gepulster elektromagnetischer Felder im Frequenzbereich von 0,3 GHz bis 6 GHz benutzt.
 
@@ -444,14 +492,205 @@ Die folgenden physikalischen Größen werden zur Beschreibung der Exposition geg
 
 10. Die Entladungsenergie W ist die bei einem Entladungspuls eines Kontaktstroms übertragene Energie. Sie wird in Millijoule (mJ) ausgedrückt.
 
+Von den genannten physikalischen Größen lassen sich die externe elektrische Feldstärke Ee, die magnetische Feldstärke H, die magnetische Flussdichte B, die Leistungsdichte S, die elektrische Ladung Q, der Kontaktstrom IK, der Strom durch Gliedmaßen IG sowie die Entladungsenergie W direkt am Arbeitsplatz des Beschäftigten messen.
+
 ### Anhang 2 — Nichtthermische Wirkungen: Expositionsgrenzwerte und Auslöseschwellen für statische und zeitveränderliche elektrische und magnetische Felder im Frequenzbereich bis 10 MHz
 
-1. Expositionsgrenzwerte Tabelle A2.1 Expositionsgrenzwerte für die magnetische Flussdichte B von statischen MagnetfeldernMaximalwert der magnetischen Flussdichte B (T)Sensorische Wirkungen (normale Arbeitsbedingungen)Sensorische Wirkungen (lokale Exposition von Gliedmaßen)Gesundheitliche Wirkungen (kontrollierte Arbeitsbedingungen)288Anmerkung 1:Die Expositionsgrenzwerte in Tabelle A2.1 sind räumliche Maximalwerte für statische Magnetfelder zur Begrenzung der Wirkungen bei Beschäftigten, die in dem statischen Magnetfeld tätig werden. Wirkungen können insbesondere bei Bewegungen in den Bereichen mit hohen räumlichen Magnetfeldgradienten auftreten.Anmerkung 2:Bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 2 T sind die Expositionsgrenzwerte für sensorische Wirkungen nach Tabelle A2.4 für normale Arbeitsbedingungen im Frequenzbereich bis 10 Hz eingehalten.Anmerkung 3:Ist bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 8 T die Exposition nur auf die Gliedmaßen beschränkt, so sind die Expositionsgrenzwerte für sensorische Wirkungen nach Tabelle A2.4 im Frequenzbereich bis 10 Hz eingehalten.Anmerkung 4:Bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 8 T sind die Expositionsgrenzwerte für sensorische und gesundheitliche Wirkungen nach Tabelle A2.3 im Frequenzbereich bis 10 Hz nur für kontrollierte Arbeitsbedingungen eingehalten. Die Expositionsgrenzwerte in Tabelle A2.1 sind räumliche Maximalwerte für statische Magnetfelder zur Begrenzung der Wirkungen bei Beschäftigten, die in dem statischen Magnetfeld tätig werden. Wirkungen können insbesondere bei Bewegungen in den Bereichen mit hohen räumlichen Magnetfeldgradienten auftreten. Bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 2 T sind die Expositionsgrenzwerte für sensorische Wirkungen nach Tabelle A2.4 für normale Arbeitsbedingungen im Frequenzbereich bis 10 Hz eingehalten. Ist bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 8 T die Exposition nur auf die Gliedmaßen beschränkt, so sind die Expositionsgrenzwerte für sensorische Wirkungen nach Tabelle A2.4 im Frequenzbereich bis 10 Hz eingehalten. Bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 8 T sind die Expositionsgrenzwerte für sensorische und gesundheitliche Wirkungen nach Tabelle A2.3 im Frequenzbereich bis 10 Hz nur für kontrollierte Arbeitsbedingungen eingehalten. Tabelle A2.2 Expositionsgrenzwert für die externe elektrische Feldstärke Ee von statischen elektrischen FeldernMaximalwert der externen elektrischen Feldstärke Ee (V/m)2,82 · 104Anmerkung:Der Expositionsgrenzwert in Tabelle A2.2 ist ein räumlicher Maximalwert für statische elektrische Felder zur Begrenzung der Wirkungen bei Beschäftigten, die in dem statischen elektrischen Feld tätig werden. Der Expositionsgrenzwert in Tabelle A2.2 ist ein räumlicher Maximalwert für statische elektrische Felder zur Begrenzung der Wirkungen bei Beschäftigten, die in dem statischen elektrischen Feld tätig werden. Tabelle A2.3 Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 MHzFrequenzbereichSpitzenwert der internen elektrischen Feldstärke Ei (V/m)0 Hz < f < 3 kHz1,13 kHz ≤f≤ 10 MHz0,38 · 10–3 · fAnmerkung 1:f ist die Frequenz in Hertz (Hz).Anmerkung 2:Die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen sind räumliche Maximalwerte im Körper von Beschäftigten. f ist die Frequenz in Hertz (Hz). Die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen sind räumliche Maximalwerte im Körper von Beschäftigten. Tabelle A2.4 Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 HzFrequenzbereichSpitzenwert der internen elektrischen Feldstärke Ei (V/m)0 Hz < f < 25 Hz0,0725 Hz ≤f≤ 400 Hz2,8 · 10–3 · fAnmerkung 1:f ist die Frequenz in Hertz (Hz).Anmerkung 2:Die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen in Tabelle A2.4 sind räumliche Maximalwerte im Kopf von Beschäftigten. f ist die Frequenz in Hertz (Hz). Die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen in Tabelle A2.4 sind räumliche Maximalwerte im Kopf von Beschäftigten. Tabelle A2.5 Expositionsgrenzwerte für kontinuierliche Kontaktströme IK bei greifendem KontaktFrequenzSpitzenwert des stationären zeitveränderlichen Kontaktstroms IK (mA)Bis 3 kHz53 kHz ≤f < 45 kHzf / 60045 kHz ≤f < 100 kHz75100 kHz ≤f≤ 10 MHz75Anmerkung 1:f ist die Frequenz in Hertz (Hz).Anmerkung 2:Durch den greifenden Kontakt wird die Kontaktfläche größer als bei berührendem Kontakt. f ist die Frequenz in Hertz (Hz). Durch den greifenden Kontakt wird die Kontaktfläche größer als bei berührendem Kontakt. Tabelle A2.6 Expositionsgrenzwerte für den Entladungspuls eines KontaktstromsMaximale übertragene Entladungsenergie W (mJ)Maximale übertragene Ladung Q (µC)35050
+(Fundstelle: BGBl. I 2016, 2543 - 2545)
 
-2. Auslöseschwellen Tabelle A2.7 Auslöseschwellen für externe elektrische Felder im Frequenzbereich von 0 Hz bis 10 MHzFrequenzbereichSpitzenwert der externen elektrischen Feldstärke Ee (V/m)Untere AuslöseschwelleObere Auslöseschwelle0 Hz ≤f < 25 Hz2,82 · 1042,82 · 10425 Hz ≤f < 50 Hz7,07 · 105 / f2,82 · 10450 Hz ≤f < 1,635 kHz7,07 · 105 / f1,41 · 106 / f1,635 kHz ≤f < 3 kHz7,07 · 105 / f8,62 · 1023 kHz ≤f≤ 10 MHz2,36 · 1028,62 · 102Anmerkung 1:f ist die Frequenz in Hertz (Hz).Anmerkung 2:Die Auslöseschwellen für die Exposition gegenüber elektrischen Feldern stellen die gemessenen oder berechneten räumlichen Maximalwerte am Arbeitsplatz von Beschäftigten dar.Anmerkung 3:Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittelung nach dem Stand der Technik angewendet werden. f ist die Frequenz in Hertz (Hz). Die Auslöseschwellen für die Exposition gegenüber elektrischen Feldern stellen die gemessenen oder berechneten räumlichen Maximalwerte am Arbeitsplatz von Beschäftigten dar. Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittelung nach dem Stand der Technik angewendet werden. Tabelle A2.8 Auslöseschwellen für magnetische Felder im Frequenzbereich von 0 Hz bis 10 MHzFrequenzbereichSpitzenwert der magnetischen Flussdichte B (T)Untere AuslöseschwelleObere AuslöseschwelleAuslöseschwelle für die Exposition von Gliedmaßen0 Hz ≤f < 0,0175 Hz2280,0175 Hz ≤f < 0,1575 Hz35 · 10–3 / f280,1575 Hz ≤f < 0,21 Hz35 · 10–3 / f21,26 / f0,21 Hz ≤f < 25 Hz35 · 10–3 / f0,42 / f1,26 / f25 Hz ≤f < 300 Hz1,4 · 10–30,42 / f1,26 / f300 Hz ≤f < 3 kHz0,42 / f0,42 / f1,26 / f3 kHz ≤f≤ 10 MHz0,14 · 10–30,14 · 10–30,42 · 10–3Anmerkung 1:f ist die Frequenz in Hertz (Hz).Anmerkung 2:Die Auslöseschwellen für die Exposition gegenüber magnetischen Feldern stellen die gemessenen oder berechneten räumlichen Maximalwerte am Arbeitsplatz von Beschäftigten dar.Anmerkung 3:Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittelung nach dem Stand der Technik angewendet werden. f ist die Frequenz in Hertz (Hz). Die Auslöseschwellen für die Exposition gegenüber magnetischen Feldern stellen die gemessenen oder berechneten räumlichen Maximalwerte am Arbeitsplatz von Beschäftigten dar. Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittelung nach dem Stand der Technik angewendet werden. Tabelle A2.9 Auslöseschwellen für Kontaktströme IK bei berührendem KontaktFrequenzSpitzenwert des stationären zeitveränderlichen Kontaktstroms IK (mA)Bis 3 kHz13 kHz ≤f < 45 kHzf / 3 00045 kHz ≤f < 100 kHz15100 kHz ≤f≤ 10 MHz15Anmerkung:f ist die Frequenz in Hertz (Hz). f ist die Frequenz in Hertz (Hz). Tabelle A2.10 Auslöseschwellen der magnetischen Flussdichte B bei statischen Magnetfeldern für die Beeinflussung von implantierten aktiven oder am Körper getragenen medizinischen Geräten, z. B. HerzschrittmacherMagnetische Flussdichte B (mT)Untere AuslöseschwelleObere Auslöseschwelle0,51 Tabelle A2.11 Auslöseschwellen der magnetischen Flussdichte B für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohen statischen Magnetfeldern (> 100 mT)Magnetische Flussdichte B (mT)Untere AuslöseschwelleObere Auslöseschwelleaktiv geschirmte Magnetesonstige Magnete33060
+1. Expositionsgrenzwerte
+
+Tabelle A2.1 Expositionsgrenzwerte für die magnetische Flussdichte B von statischen Magnetfeldern
+
+| Maximalwert der magnetischen Flussdichte B (T) |  |  |
+| --- | --- | --- |
+| Sensorische Wirkungen (normale Arbeitsbedingungen) | Sensorische Wirkungen (lokale Exposition von Gliedmaßen) | Gesundheitliche Wirkungen (kontrollierte Arbeitsbedingungen) |
+| 2 | 8 | 8 |
+
+Anmerkung 1: Die Expositionsgrenzwerte in Tabelle A2.1 sind räumliche Maximalwerte für statische Magnetfelder zur Begrenzung der Wirkungen bei Beschäftigten, die in dem statischen Magnetfeld tätig werden. Wirkungen können insbesondere bei Bewegungen in den Bereichen mit hohen räumlichen Magnetfeldgradienten auftreten.
+
+Anmerkung 2: Bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 2 T sind die Expositionsgrenzwerte für sensorische Wirkungen nach Tabelle A2.4 für normale Arbeitsbedingungen im Frequenzbereich bis 10 Hz eingehalten.
+
+Anmerkung 3: Ist bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 8 T die Exposition nur auf die Gliedmaßen beschränkt, so sind die Expositionsgrenzwerte für sensorische Wirkungen nach Tabelle A2.4 im Frequenzbereich bis 10 Hz eingehalten.
+
+Anmerkung 4: Bei Tätigkeiten in einem statischen Magnetfeld mit einer magnetischen Flussdichte B bis 8 T sind die Expositionsgrenzwerte für sensorische und gesundheitliche Wirkungen nach Tabelle A2.3 im Frequenzbereich bis 10 Hz nur für kontrollierte Arbeitsbedingungen eingehalten.
+
+Tabelle A2.2 Expositionsgrenzwert für die externe elektrische Feldstärke Ee von statischen elektrischen Feldern
+
+Maximalwert der externen elektrischen Feldstärke Ee (V/m)
+
+2,82 · 10⁴
+
+Anmerkung: Der Expositionsgrenzwert in Tabelle A2.2 ist ein räumlicher Maximalwert für statische elektrische Felder zur Begrenzung der Wirkungen bei Beschäftigten, die in dem statischen elektrischen Feld tätig werden.
+
+Tabelle A2.3 Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen im Frequenzbereich bis 10 MHz
+
+| Frequenzbereich | Spitzenwert der internen elektrischen Feldstärke Ei (V/m) |
+| --- | --- |
+| 0 Hz < f < 3 kHz | 1,1 |
+| 3 kHz ≤f≤ 10 MHz | 0,38 · 10–3 · f |
+
+Anmerkung 1: f ist die Frequenz in Hertz (Hz).
+
+Anmerkung 2: Die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für gesundheitliche Wirkungen sind räumliche Maximalwerte im Körper von Beschäftigten.
+
+Tabelle A2.4 Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen im Frequenzbereich bis 400 Hz
+
+| Frequenzbereich | Spitzenwert der internen elektrischen Feldstärke Ei (V/m) |
+| --- | --- |
+| 0 Hz < f < 25 Hz | 0,07 |
+| 25 Hz ≤f≤ 400 Hz | 2,8 · 10–3 · f |
+
+Anmerkung 1: f ist die Frequenz in Hertz (Hz).
+
+Anmerkung 2: Die Expositionsgrenzwerte der internen elektrischen Feldstärke Ei für sensorische Wirkungen in Tabelle A2.4 sind räumliche Maximalwerte im Kopf von Beschäftigten.
+
+Tabelle A2.5 Expositionsgrenzwerte für kontinuierliche Kontaktströme IK bei greifendem Kontakt
+
+| Frequenz | Spitzenwert des stationären zeitveränderlichen Kontaktstroms IK (mA) |
+| --- | --- |
+| Bis 3 kHz | 5 |
+| 3 kHz ≤f < 45 kHz | f / 600 |
+| 45 kHz ≤f < 100 kHz | 75 |
+| 100 kHz ≤f≤ 10 MHz | 75 |
+
+Anmerkung 1: f ist die Frequenz in Hertz (Hz).
+
+Anmerkung 2: Durch den greifenden Kontakt wird die Kontaktfläche größer als bei berührendem Kontakt.
+
+Tabelle A2.6 Expositionsgrenzwerte für den Entladungspuls eines Kontaktstroms
+
+| Maximale übertragene Entladungsenergie W (mJ) | Maximale übertragene Ladung Q (µC) |
+| --- | --- |
+| 350 | 50 |
+
+2. Auslöseschwellen
+
+Tabelle A2.7 Auslöseschwellen für externe elektrische Felder im Frequenzbereich von 0 Hz bis 10 MHz
+
+| Frequenzbereich | Spitzenwert der externen elektrischen Feldstärke Ee (V/m) |  |
+| --- | --- | --- |
+| Untere Auslöseschwelle | Obere Auslöseschwelle |  |
+| 0 Hz ≤f < 25 Hz | 2,82 · 10⁴ | 2,82 · 10⁴ |
+| 25 Hz ≤f < 50 Hz | 7,07 · 10⁵ / f | 2,82 · 10⁴ |
+| 50 Hz ≤f < 1,635 kHz | 7,07 · 10⁵ / f | 1,41 · 10⁶ / f |
+| 1,635 kHz ≤f < 3 kHz | 7,07 · 10⁵ / f | 8,62 · 10² |
+| 3 kHz ≤f≤ 10 MHz | 2,36 · 10² | 8,62 · 10² |
+
+Anmerkung 1: f ist die Frequenz in Hertz (Hz).
+
+Anmerkung 2: Die Auslöseschwellen für die Exposition gegenüber elektrischen Feldern stellen die gemessenen oder berechneten räumlichen Maximalwerte am Arbeitsplatz von Beschäftigten dar.
+
+Anmerkung 3: Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittelung nach dem Stand der Technik angewendet werden.
+
+Tabelle A2.8 Auslöseschwellen für magnetische Felder im Frequenzbereich von 0 Hz bis 10 MHz
+
+| Frequenzbereich | Spitzenwert der magnetischen Flussdichte B (T) |  |  |
+| --- | --- | --- | --- |
+| Untere Auslöseschwelle | Obere Auslöseschwelle | Auslöseschwelle für die Exposition von Gliedmaßen |  |
+| 0 Hz ≤f < 0,0175 Hz | 2 | 2 | 8 |
+| 0,0175 Hz ≤f < 0,1575 Hz | 35 · 10–3 / f | 2 | 8 |
+| 0,1575 Hz ≤f < 0,21 Hz | 35 · 10–3 / f | 2 | 1,26 / f |
+| 0,21 Hz ≤f < 25 Hz | 35 · 10–3 / f | 0,42 / f | 1,26 / f |
+| 25 Hz ≤f < 300 Hz | 1,4 · 10–3 | 0,42 / f | 1,26 / f |
+| 300 Hz ≤f < 3 kHz | 0,42 / f | 0,42 / f | 1,26 / f |
+| 3 kHz ≤f≤ 10 MHz | 0,14 · 10–3 | 0,14 · 10–3 | 0,42 · 10–3 |
+
+Anmerkung 1: f ist die Frequenz in Hertz (Hz).
+
+Anmerkung 2: Die Auslöseschwellen für die Exposition gegenüber magnetischen Feldern stellen die gemessenen oder berechneten räumlichen Maximalwerte am Arbeitsplatz von Beschäftigten dar.
+
+Anmerkung 3: Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittelung nach dem Stand der Technik angewendet werden.
+
+Tabelle A2.9 Auslöseschwellen für Kontaktströme IK bei berührendem Kontakt
+
+| Frequenz | Spitzenwert des stationären zeitveränderlichen Kontaktstroms IK (mA) |
+| --- | --- |
+| Bis 3 kHz | 1 |
+| 3 kHz ≤f < 45 kHz | f / 3 000 |
+| 45 kHz ≤f < 100 kHz | 15 |
+| 100 kHz ≤f≤ 10 MHz | 15 |
+
+Anmerkung: f ist die Frequenz in Hertz (Hz).
+
+Tabelle A2.10 Auslöseschwellen der magnetischen Flussdichte B bei statischen Magnetfeldern für die Beeinflussung von implantierten aktiven oder am Körper getragenen medizinischen Geräten, z. B. Herzschrittmacher
+
+| Magnetische Flussdichte B (mT) |  |
+| --- | --- |
+| Untere Auslöseschwelle | Obere Auslöseschwelle |
+| 0,5 | 1 |
+
+Tabelle A2.11 Auslöseschwellen der magnetischen Flussdichte B für die Projektilwirkung von ferromagnetischen Gegenständen im Streufeld von Anlagen mit hohen statischen Magnetfeldern (> 100 mT)
+
+| Magnetische Flussdichte B (mT) |  |  |
+| --- | --- | --- |
+| Untere Auslöseschwelle | Obere Auslöseschwelle |  |
+| aktiv geschirmte Magnete | sonstige Magnete |  |
+| 3 | 30 | 60 |
 
 ### Anhang 3 — Thermische Wirkungen: Expositionsgrenzwerte und Auslöseschwellen für zeitveränderliche elektromagnetische Felder im Frequenzbereich von 100 kHz bis 300 GHz
 
-1. Expositionsgrenzwerte Tabelle A3.1 Expositionsgrenzwerte der spezifischen Absorptionsrate SAR für gesundheitliche Wirkungen von elektromagnetischen Feldern im Frequenzbereich von 100 kHz bis 6 GHzExpositionsgrenzwerte für gesundheitliche WirkungenSpezifische Absorptionsrate SAR (W/kg)Ganzkörpermittelwert der SAR0,4Lokale SAR-Wärmebelastung für Kopf und Rumpf10Lokale SAR-Wärmebelastung für Gliedmaßen20Anmerkung 1:Die SAR-Werte sind über ein Sechs-Minuten-Intervall zu mitteln.Anmerkung 2:Lokale SAR-Werte sind über 10 g eines beliebigen zusammenhängenden Körpergewebes zu mitteln. Die SAR-Werte sind über ein Sechs-Minuten-Intervall zu mitteln. Lokale SAR-Werte sind über 10 g eines beliebigen zusammenhängenden Körpergewebes zu mitteln. Tabelle A3.2 Expositionsgrenzwert der Leistungsdichte S für gesundheitliche Wirkungen bei Exposition gegenüber elektromagnetischen Feldern im Frequenzbereich von 6 GHz bis 300 GHzFrequenzbereichExpositionsgrenzwert der Leistungsdichte S (W/m2)6 GHz ≤f≤ 300 GHz50Anmerkung:Die Leistungsdichte wird über jedes Flächenelement von 20 cm2 gemittelt. Die maximale örtliche Leistungsdichte, gemittelt über 1 cm2, darf das 20-fache des Wertes von 50 W/m2, also 1 kW/m2, nicht überschreiten. Leistungsdichten im Frequenzbereich von 6 GHz bis 10 GHz werden über Sechs-Minuten-Intervalle gemittelt. Oberhalb von 10 GHz wird die Leistungsdichte über ein beliebiges Zeitintervall von jeweils 68/f1,05-Minuten gemittelt (wobei f die Frequenz in GHz ist). Die Leistungsdichte wird über jedes Flächenelement von 20 cm2 gemittelt. Die maximale örtliche Leistungsdichte, gemittelt über 1 cm2, darf das 20-fache des Wertes von 50 W/m2, also 1 kW/m2, nicht überschreiten. Leistungsdichten im Frequenzbereich von 6 GHz bis 10 GHz werden über Sechs-Minuten-Intervalle gemittelt. Oberhalb von 10 GHz wird die Leistungsdichte über ein beliebiges Zeitintervall von jeweils 68/f1,05-Minuten gemittelt (wobei f die Frequenz in GHz ist). Tabelle A3.3 Expositionsgrenzwert der lokalen spezifischen Energieabsorption SA für sensorische Wirkungen von gepulsten elektromagnetischen Feldern im Frequenzbereich von 0,3 GHz bis 6 GHz (Mikrowellenhören)FrequenzbereichExpositionsgrenzwert der lokalen spezifischen Energieabsorption SA (mJ/kg)0,3 GHz ≤f≤ 6 GHz10Anmerkung 1:Die zu mittelnde Gewebemasse für lokale SA beträgt 10 g.Anmerkung 2:Die sensorische Wirkung des Mikrowellenhörens kann nur bei Pulsbreiten kleiner als 30 µs auftreten. Die zu mittelnde Gewebemasse für lokale SA beträgt 10 g. Die sensorische Wirkung des Mikrowellenhörens kann nur bei Pulsbreiten kleiner als 30 µs auftreten.
+(Fundstelle: BGBl. I 2016, 2546 - 2547)
 
-2. Auslöseschwellen Tabelle A3.4 Auslöseschwellen für elektromagnetische Felder im Frequenzbereich von 100 kHz bis 300 GHzFrequenzbereichEffektivwert der elektrischen FeldstärkeE (V/m)Effektivwert der magnetischen FeldstärkeH (A/m)Mittelwert der LeistungsdichteS (W/m2)100 kHz ≤f < 1 MHz6141,63 · 106 / f–1 MHz ≤f < 10 MHz614 · 106 / f1,63 · 106 / f–10 MHz ≤f < 400 MHz61,40,16310400 MHz ≤f < 2 GHz3,07 · 10–3 · √f8,14 · 10–6 · √f25 · 10–9 ·f2 GHz ≤f < 300 GHz137,30,36450Anmerkung 1:f ist die Frequenz in Hertz (Hz).Anmerkung 2:Die Auslöseschwellen für E, H und S werden bis 10 GHz über ein Sechs-Minuten-Intervall gemittelt. Über 10 GHz werden die Auslöseschwellen für E, H und S über ein beliebiges Zeitintervall von jeweils 68/f1,05-Minuten gemittelt (wobei f die Frequenz in GHz ist).Anmerkung 3:Die Leistungsdichte wird über ein beliebiges exponiertes Flächenelement von 20 cm2 gemittelt. Die maximale örtliche Leistungsdichte, gemittelt über 1 cm2, sollte das 20-fache des Wertes von 50 W/m2, also 1 kW/m2, nicht überschreiten.Anmerkung 4:Bei Hochfrequenzpulsen im Frequenzbereich zwischen 100 kHz und 10 MHz berechnen sich die Spitzenwerte für die elektrischen Feldstärken E durch Interpolation des 1,5-fachen Wertes der Auslöseschwelle bei 100 kHz und des 32-fachen Wertes bei 10 MHz in Tabelle A3.4. Bei Frequenzen über 10 MHz überschreitet die über die Impulsbreite gemittelte Leistungsdichte Seq nicht das Tausendfache der Auslöseschwellen oder die Feldstärken nicht das 32-fache der entsprechenden Auslöseschwellen.Anmerkung 5:Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittlung nach dem Stand der Technik angewendet werden. f ist die Frequenz in Hertz (Hz). Die Auslöseschwellen für E, H und S werden bis 10 GHz über ein Sechs-Minuten-Intervall gemittelt. Über 10 GHz werden die Auslöseschwellen für E, H und S über ein beliebiges Zeitintervall von jeweils 68/f1,05-Minuten gemittelt (wobei f die Frequenz in GHz ist). Die Leistungsdichte wird über ein beliebiges exponiertes Flächenelement von 20 cm2 gemittelt. Die maximale örtliche Leistungsdichte, gemittelt über 1 cm2, sollte das 20-fache des Wertes von 50 W/m2, also 1 kW/m2, nicht überschreiten. Bei Hochfrequenzpulsen im Frequenzbereich zwischen 100 kHz und 10 MHz berechnen sich die Spitzenwerte für die elektrischen Feldstärken E durch Interpolation des 1,5-fachen Wertes der Auslöseschwelle bei 100 kHz und des 32-fachen Wertes bei 10 MHz in Tabelle A3.4. Bei Frequenzen über 10 MHz überschreitet die über die Impulsbreite gemittelte Leistungsdichte Seq nicht das Tausendfache der Auslöseschwellen oder die Feldstärken nicht das 32-fache der entsprechenden Auslöseschwellen. Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittlung nach dem Stand der Technik angewendet werden. Tabelle A3.5 Auslöseschwellen für stationäre Kontaktströme IK und induzierte Ströme durch die Gliedmaßen IG im Frequenzbereich von 100 kHz bis 110 MHzFrequenzbereichEffektivwert des stationären zeitveränderlichen KontaktstromsIK (mA)Effektivwert des induzierten Stroms durch eine beliebige GliedmaßeIG (mA)100 kHz ≤f < 10 MHz40–10 MHz ≤f≤ 110 MHz40100Anmerkung:Die Auslöseschwellen IK und IG werden jeweils über ein Sechs-Minuten-Intervall gemittelt. Die Auslöseschwellen IK und IG werden jeweils über ein Sechs-Minuten-Intervall gemittelt.
+1. Expositionsgrenzwerte
+
+Tabelle A3.1 Expositionsgrenzwerte der spezifischen Absorptionsrate SAR für gesundheitliche Wirkungen von elektromagnetischen Feldern im Frequenzbereich von 100 kHz bis 6 GHz
+
+| Expositionsgrenzwerte für gesundheitliche Wirkungen | Spezifische Absorptionsrate SAR (W/kg) |
+| --- | --- |
+| Ganzkörpermittelwert der SAR | 0,4 |
+| Lokale SAR-Wärmebelastung für Kopf und Rumpf | 10 |
+| Lokale SAR-Wärmebelastung für Gliedmaßen | 20 |
+
+Anmerkung 1: Die SAR-Werte sind über ein Sechs-Minuten-Intervall zu mitteln.
+
+Anmerkung 2: Lokale SAR-Werte sind über 10 g eines beliebigen zusammenhängenden Körpergewebes zu mitteln.
+
+Tabelle A3.2 Expositionsgrenzwert der Leistungsdichte S für gesundheitliche Wirkungen bei Exposition gegenüber elektromagnetischen Feldern im Frequenzbereich von 6 GHz bis 300 GHz
+
+| Frequenzbereich | Expositionsgrenzwert der Leistungsdichte S (W/m²) |
+| --- | --- |
+| 6 GHz ≤f≤ 300 GHz | 50 |
+
+Anmerkung: Die Leistungsdichte wird über jedes Flächenelement von 20 cm² gemittelt. Die maximale örtliche Leistungsdichte, gemittelt über 1 cm², darf das 20-fache des Wertes von 50 W/m², also 1 kW/m², nicht überschreiten. Leistungsdichten im Frequenzbereich von 6 GHz bis 10 GHz werden über Sechs-Minuten-Intervalle gemittelt. Oberhalb von 10 GHz wird die Leistungsdichte über ein beliebiges Zeitintervall von jeweils 68/f1,05-Minuten gemittelt (wobei f die Frequenz in GHz ist).
+
+Tabelle A3.3 Expositionsgrenzwert der lokalen spezifischen Energieabsorption SA für sensorische Wirkungen von gepulsten elektromagnetischen Feldern im Frequenzbereich von 0,3 GHz bis 6 GHz (Mikrowellenhören)
+
+| Frequenzbereich | Expositionsgrenzwert der lokalen spezifischen Energieabsorption SA (mJ/kg) |
+| --- | --- |
+| 0,3 GHz ≤f≤ 6 GHz | 10 |
+
+Anmerkung 1: Die zu mittelnde Gewebemasse für lokale SA beträgt 10 g.
+
+Anmerkung 2: Die sensorische Wirkung des Mikrowellenhörens kann nur bei Pulsbreiten kleiner als 30 µs auftreten.
+
+2. Auslöseschwellen
+
+Tabelle A3.4 Auslöseschwellen für elektromagnetische Felder im Frequenzbereich von 100 kHz bis 300 GHz
+
+| Frequenzbereich | Effektivwert der elektrischen Feldstärke E (V/m) | Effektivwert der magnetischen Feldstärke H (A/m) | Mittelwert der Leistungsdichte S (W/m²) |
+| --- | --- | --- | --- |
+| 100 kHz ≤f < 1 MHz | 614 | 1,63 · 10⁶ / f | – |
+| 1 MHz ≤f < 10 MHz | 614 · 10⁶ / f | 1,63 · 10⁶ / f | – |
+| 10 MHz ≤f < 400 MHz | 61,4 | 0,163 | 10 |
+| 400 MHz ≤f < 2 GHz | 3,07 · 10–3 · √f | 8,14 · 10–6 · √f | 25 · 10–9 ·f |
+| 2 GHz ≤f < 300 GHz | 137,3 | 0,364 | 50 |
+
+Anmerkung 1: f ist die Frequenz in Hertz (Hz).
+
+Anmerkung 2: Die Auslöseschwellen für E, H und S werden bis 10 GHz über ein Sechs-Minuten-Intervall gemittelt. Über 10 GHz werden die Auslöseschwellen für E, H und S über ein beliebiges Zeitintervall von jeweils 68/f1,05-Minuten gemittelt (wobei f die Frequenz in GHz ist).
+
+Anmerkung 3: Die Leistungsdichte wird über ein beliebiges exponiertes Flächenelement von 20 cm² gemittelt. Die maximale örtliche Leistungsdichte, gemittelt über 1 cm², sollte das 20-fache des Wertes von 50 W/m², also 1 kW/m², nicht überschreiten.
+
+Anmerkung 4: Bei Hochfrequenzpulsen im Frequenzbereich zwischen 100 kHz und 10 MHz berechnen sich die Spitzenwerte für die elektrischen Feldstärken E durch Interpolation des 1,5-fachen Wertes der Auslöseschwelle bei 100 kHz und des 32-fachen Wertes bei 10 MHz in Tabelle A3.4. Bei Frequenzen über 10 MHz überschreitet die über die Impulsbreite gemittelte Leistungsdichte Seq nicht das Tausendfache der Auslöseschwellen oder die Feldstärken nicht das 32-fache der entsprechenden Auslöseschwellen.
+
+Anmerkung 5: Zur Vereinfachung der im Rahmen der Gefährdungsbeurteilung nach § 3 durchzuführenden Bewertung der Exposition können Mess- oder Berechnungsverfahren mit definierter räumlicher Mittlung nach dem Stand der Technik angewendet werden.
+
+Tabelle A3.5 Auslöseschwellen für stationäre Kontaktströme IK und induzierte Ströme durch die Gliedmaßen IG im Frequenzbereich von 100 kHz bis 110 MHz
+
+| Frequenzbereich | Effektivwert des stationären zeitveränderlichen Kontaktstroms IK (mA) | Effektivwert des induzierten Stroms durch eine beliebige Gliedmaße IG (mA) |
+| --- | --- | --- |
+| 100 kHz ≤f < 10 MHz | 40 | – |
+| 10 MHz ≤f≤ 110 MHz | 40 | 100 |
+
+Anmerkung: Die Auslöseschwellen IK und IG werden jeweils über ein Sechs-Minuten-Intervall gemittelt.

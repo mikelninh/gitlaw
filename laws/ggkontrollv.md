@@ -2,7 +2,8 @@
 
 **Abkürzung:** GGKontrollV
 **Ausfertigungsdatum:** 1997-05-27
-**Stand:** Neugefasst durch Bek. v. 26.10.2005 I 3104
+**Stand:** Zuletzt geändert durch Art. 27 G v. 2.3.2023 I Nr. 56
+**Hinweis:** Neugefasst durch Bek. v. 26.10.2005 I 3104; Änderung durch Art. 2 V v. 6.7.2026 I Nr. 200 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -66,25 +67,222 @@ Im Sinne dieser Verordnung bezeichnet der Begriff
 
 (2) Das Bundesamt für Logistik und Mobilität erstellt aufgrund der Berichte nach Absatz 1 einen zusammengefassten Bericht und übersendet diesen dem Bundesministerium für Verkehr und digitale Infrastruktur zur Weiterleitung an die Kommission der Europäischen Gemeinschaften.
 
-### Anlage 1 — (zu § 3 Abs. 3 Satz 1)
+### Anlage 1 — (zu § 3 Absatz 3 Satz 1) Prüfliste für Straßenkontrollen
+
+(Fundstelle: BGBl. 2026 I Nr. 200, S. 5 – 6)
+
+| 1. | Ort und Land der Kontrolle: |  | 2. Datum: |  | 3. Uhrzeit: |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Daten zu Fahrzeug/Ladung |  |  |  |  |  |  |  |  |  |
+| 4. | Länderkennzeichen und Zulassungsnummer(n) des Fahrzeugs/der Fahrzeuge |  |  |  |  |  |  |  |  |
+| 5. | Transportunternehmen/Anschrift: |  |  |  |  |  |  |  |  |
+| 6. | Name(n) der Fahrer/Beifahrer und deren Bescheinigungsnummern (ADR 8.2, falls zutreffend): |  |  |  |  |  |  |  |  |
+| 7. | Anschrift und Datum der letzten Be- oder Entladung: |  |  |  |  |  |  |  |  |
+| 8. | Anschrift und Datum der nächsten Be- oder Entladung: |  |  |  |  |  |  |  |  |
+| 9. | UN-Nummer, Verpackungsgruppe und Menge der Gefahrgüter, bei denen Verstöße festgestellt wurden: |  |  |  |  |  |  |  |  |
+| 10. | Befreiung anwendbar und, wenn ja, welche? | □ | nein | □ | ja |  | Abschnitt: |  |  |
+| 11. | Umschließungsmittel | □ | Schüttgut | □ | Tank | □ | Versandstück | □ | MEMU |
+| Dokumente | Prüfstatus | Verstoß | ADR-Abschnitt + Beteiligte |  |  |  |  |  |  |
+|  | G | n. m. | n. z. | Gefahren- kategorie |  |  |  |  |  |
+| 12. | Beförderungspapiere (wie ADR 8.1.2.1 Buchstabe a, 5.4.1, 5.4.2) | □ |  | □ |  | □ |  |  |  |
+| 13. | Schriftliche Weisungen (ADR 8.1.2.1 Buchstabe b, 5.4.3) | □ |  | □ |  | □ |  |  |  |
+| 14. | Zulassungsbescheinigung für Fahrzeuge (ADR 8.1.2.2 Buchstabe a, 9.1.3) | □ |  | □ |  | □ |  |  |  |
+| 15. | Schulungsbescheinigung des Fahrers (ADR 8.1.2.2 Buchstabe b) und Ausweisdokument (ADR 1.10.1.4, 8.1.2.1 Buchstabe d) | □ |  | □ |  | □ |  |  |  |
+| Beförderung |  |  |  |  |  |  |  |  |  |
+| 16. | Zur Beförderung zugelassene Güter (ADR 1.1.2.1) | □ |  | □ |  | □ |  |  |  |
+| 17. | Umschließungsmittel (wie ADR 4.1 bis 4.7) | □ |  | □ |  | □ |  |  |  |
+| 18. | Beförderungsvorschriften (wie ADR 7.1 bis 7.4) | □ |  | □ |  | □ |  |  |  |
+| 19. | Zusammenladungsverbote und Mengenbegrenzungen (wie ADR 7.5.2, 7.5.4, 7.5.5) | □ |  | □ |  | □ |  |  |  |
+| 20. | Handhabung und Verstauung (wie ADR 7.5.7) | □ |  | □ |  | □ |  |  |  |
+| 21. | Kennzeichnung des Versandstücks/Tanks/Schüttguts (wie ADR Teil 6) | □ |  | □ |  | □ |  |  |  |
+| 22. | Kennzeichnung und Bezettelung von Versandstücken (wie ADR 3.3 bis 3.5, 4.1.4.1, 5.1, 5.2) | □ |  | □ |  | □ |  |  |  |
+| 23. | Großzettel (Placards), organgefarbene Tafeln, Kennzeichnung von Fahrzeugen/Tanks usw. (wie ADR 3.4.13, 5.3, 5.5, 7.3, 7.5.11) | □ |  | □ |  | □ |  |  |  |
+| 24. | Fahrzeuganforderungen (ADR Teil 9) | □ |  | □ |  | □ |  |  |  |
+| Ausrüstung an Bord |  |  |  |  |  |  |  |  |  |
+| 25. | Allgemeine und spezifische Ausrüstung (wie ADR 8.1.4, 8.1.5) | □ |  | □ |  | □ |  |  |  |
+| Sonstiges |  |  |  |  |  |  |  |  |  |
+| 26. | Bilaterale/multilaterale Vereinbarungen (wie ADR 1.5.1), nationale Vorschriften, Genehmigung der zuständigen Behörde (wie ADR 8.1.2.2 Buchstabe c): | □ |  | □ |  | □ |  |  |  |
+| 27. | Sonstige Verstöße: |  |  |  |  |  |  |  |  |
+| Ergebnis |  |  |  |  |  |  |  |  |  |
+| 28. | / Abhilfemaßnahmen vor Ort / □ /
+/ --- / --- / / vor Beendigung der Fahrt / □ /
+/ --- / --- / / auf dem Betriebsgelände / □ /
+/ --- / --- / | / Art der Maßnahme: Anzeige / □ /
+/ --- / --- / / Verwarnung / □ /
+/ --- / --- / / Untersagung d. Weiterfahrt / □ /
+/ --- / --- / |  |  |  |  |  |  |  |
+| 29. | Anmerkungen: |  |  |  |  |  |  |  |  |
+| 30. | Siegel gebrochen/angebracht? | Gebrochen am |  | Angebracht am |  |  |  |  |  |
+| 31. | Behörde/Beamter/delegierte Stelle, die/der die Kontrolle durchgeführt hat |  |  |  |  |  |  |  |  |
+
+Nur auszufüllen, wenn für den Verstoß relevant.
+
+Weitere Angaben unter „Anmerkungen“.
+
+Bezieht sich auf alle Befreiungen oder Ausnahmen gemäß der Richtlinie 2008/68/EG.
+
+Prüfstatus: G = geprüft, n. m. = Prüfung nicht möglich, n. z. = nicht zutreffend.
+
+Gefahrenkategorie des festgestellten Verstoßes gemäß Anhang II.
+
+Bei Feststellung von Verstößen auszufüllen. Geben Sie die Kategorie des/der möglichen verantwortlichen Beteiligten gemäß ADR 1.4 an: Abs = Absender, Befö = Beförderer, Empf = Empfänger, Verl = Verlader, Verp = Verpacker, Befü = Befüller, TB = Tankbetreiber, Entl = Entlader. Die Nennung der Kategorie des Beteiligten in der Prüfliste berührt in keiner Weise die Unschuldsvermutung.
+
+Bitte geben Sie hier die UN-Nummer(n), Verpackungsgruppe, Menge der beförderten gefährlichen Güter, sofern Verstöße festgestellt wurden, Verstöße des Fahrpersonals, Abhilfemaßnahmen und sonstige Bemerkungen an.
 
 ### Anlage 2
 
 (weggefallen)
 
-### Anlage 3 — (zu § 3 Abs. 7)
+### Anlage 3 — (zu § 3 Absatz 7) Verstöße
 
-A. Gefahrenkategorie I Wenn der Verstoß gegen die einschlägigen ADR-Bestimmungen mit einer hohen Lebensgefahr bzw. der Gefahr schwerer gesundheitlicher Schäden oder einer erheblichen Schädigung der Umwelt verbunden ist, so dass in der Regel unverzüglich geeignete Maßnahmen zur Beseitigung der Gefahr ergriffen werden, z. B. Untersagung der Weiterfahrt, Stilllegung des Fahrzeugs. Mängel sind:1.die Beförderung der beförderten Gefahrgüter ist verboten,2.Austreten von gefährlichen Stoffen,3.Beförderung in einer verbotenen Beförderungsart oder einem ungeeigneten Beförderungsmittel,4.Beförderung in loser Schüttung in einem in bautechnischer Hinsicht ungeeigneten Behälter,5.Beförderung in einem Fahrzeug ohne entsprechende Zulassungsbescheinigung,6.das Fahrzeug entspricht nicht mehr den Zulassungsbestimmungen und stellt eine unmittelbare Gefahr dar (sonst Gefahrenkategorie II),7.nicht zulässige Verpackung,8.Verpackung ist nicht mit den gültigen Verpackungsanweisungen konform,9.die besonderen Bestimmungen für die Zusammenpackung wurden nicht eingehalten,10.die Regeln für die Sicherung der Ladung wurden nicht eingehalten,11.die Vorschriften für die Zusammenladung von Versandstücken wurden nicht eingehalten,12.der zulässige Füllungsgrad von Tanks oder Versandstücken wurde nicht eingehalten,13.die Vorschriften zur Begrenzung der in einer Beförderungseinheit beförderten Mengen wurden nicht eingehalten,14.Beförderung von Gefahrgütern ohne Hinweis auf ihr Vorhandensein (z. B. Dokumente, Kennzeichnung und Bezettelung der Versandstücke, Anbringen von Großzetteln (Placards) und Kennzeichnung am Fahrzeug),15.Beförderung ohne Anbringen von Großzetteln (Placards) und Kennzeichnung von Containern, MEGC, Tankcontainern, ortsbeweglichen Tanks und Fahrzeugen,16.relevante Angaben zu dem beförderten Stoff, die die Feststellung eines Verstoßes der Gefahrenkategorie I ermöglichen, fehlen (z. B. UN-Nummer, offizielle Benennung, Verpackungsgruppe),17.der Fahrer ist nicht Inhaber einer gültigen Schulungsbescheinigung,18.Verwendung von Feuer oder offenem Licht oder19.das Rauchverbot bei Ladearbeiten wird nicht beachtet. die Beförderung der beförderten Gefahrgüter ist verboten, Austreten von gefährlichen Stoffen, Beförderung in einer verbotenen Beförderungsart oder einem ungeeigneten Beförderungsmittel, Beförderung in loser Schüttung in einem in bautechnischer Hinsicht ungeeigneten Behälter, Beförderung in einem Fahrzeug ohne entsprechende Zulassungsbescheinigung, das Fahrzeug entspricht nicht mehr den Zulassungsbestimmungen und stellt eine unmittelbare Gefahr dar (sonst Gefahrenkategorie II), nicht zulässige Verpackung, Verpackung ist nicht mit den gültigen Verpackungsanweisungen konform, die besonderen Bestimmungen für die Zusammenpackung wurden nicht eingehalten, die Regeln für die Sicherung der Ladung wurden nicht eingehalten, die Vorschriften für die Zusammenladung von Versandstücken wurden nicht eingehalten, der zulässige Füllungsgrad von Tanks oder Versandstücken wurde nicht eingehalten, die Vorschriften zur Begrenzung der in einer Beförderungseinheit beförderten Mengen wurden nicht eingehalten, Beförderung von Gefahrgütern ohne Hinweis auf ihr Vorhandensein (z. B. Dokumente, Kennzeichnung und Bezettelung der Versandstücke, Anbringen von Großzetteln (Placards) und Kennzeichnung am Fahrzeug), Beförderung ohne Anbringen von Großzetteln (Placards) und Kennzeichnung von Containern, MEGC, Tankcontainern, ortsbeweglichen Tanks und Fahrzeugen, relevante Angaben zu dem beförderten Stoff, die die Feststellung eines Verstoßes der Gefahrenkategorie I ermöglichen, fehlen (z. B. UN-Nummer, offizielle Benennung, Verpackungsgruppe), der Fahrer ist nicht Inhaber einer gültigen Schulungsbescheinigung, Verwendung von Feuer oder offenem Licht oder das Rauchverbot bei Ladearbeiten wird nicht beachtet.
+(BGBl. 2026 I Nr. 200, S. 7 – 9)
 
-B. Gefahrenkategorie II Wenn der Verstoß gegen die einschlägigen ADR-Bestimmungen mit der Gefahr schwerer Verletzungen oder einer erheblichen Schädigung der Umwelt verbunden ist, so dass in der Regel geeignete Maßnahmen zur Beseitigung der Gefahr ergriffen werden, z. B. wenn möglich und angemessen die Behebung am Kontrollort, spätestens jedoch nach Abschluss der laufenden Beförderung. Mängel sind:1.die Beförderungseinheit besteht aus mehr als einem Anhänger/Sattelanhänger,2.das Fahrzeug entspricht nicht mehr den Zulassungsbestimmungen, stellt jedoch keine unmittelbare Gefahr dar,3.im Fahrzeug befinden sich nicht die geforderten funktionsfähigen Feuerlöscher; ein Feuerlöscher gilt noch als funktionsfähig, wenn nur das vorgeschriebene Siegel und/oder das Verfallsdatum fehlen; dies gilt jedoch nicht, wenn der Feuerlöscher offensichtlich nicht länger funktionstüchtig ist, z. B. Manometer auf 0,4.im Fahrzeug befindet sich nicht die im ADR oder den schriftlichen Weisungen vorgeschriebene Ausrüstung,5.Prüffristen und Verwendungszeiträume von Verpackungen, Großpackmitteln (IBC) oder Großverpackungen wurden nicht eingehalten,6.Versandstücke mit beschädigter Verpackung, beschädigtem Großpackmittel (IBC), beschädigter Großverpackung oder beschädigte, ungereinigte leere Verpackungen werden befördert,7.Beförderung verpackter Güter in einem in bautechnischer Hinsicht ungeeigneten Container,8.Tanks/Tankcontainer (einschließlich leerer und ungereinigter) wurden nicht ordnungsgemäß verschlossen,9.Beförderung einer zusammengesetzten Verpackung, bei der die Außenverpackung nicht ordnungsgemäß verschlossen ist,10.falsche Kennzeichnung, Bezettelung oder falsches Anbringen von Großzetteln (Placards),11.keine schriftlichen Weisungen gemäß ADR vorhanden oder die schriftlichen Weisungen betreffen nicht die beförderten Güter oder12.das Fahrzeug ist nicht ordnungsgemäß überwacht oder geparkt. die Beförderungseinheit besteht aus mehr als einem Anhänger/Sattelanhänger, das Fahrzeug entspricht nicht mehr den Zulassungsbestimmungen, stellt jedoch keine unmittelbare Gefahr dar, im Fahrzeug befinden sich nicht die geforderten funktionsfähigen Feuerlöscher; ein Feuerlöscher gilt noch als funktionsfähig, wenn nur das vorgeschriebene Siegel und/oder das Verfallsdatum fehlen; dies gilt jedoch nicht, wenn der Feuerlöscher offensichtlich nicht länger funktionstüchtig ist, z. B. Manometer auf 0, im Fahrzeug befindet sich nicht die im ADR oder den schriftlichen Weisungen vorgeschriebene Ausrüstung, Prüffristen und Verwendungszeiträume von Verpackungen, Großpackmitteln (IBC) oder Großverpackungen wurden nicht eingehalten, Versandstücke mit beschädigter Verpackung, beschädigtem Großpackmittel (IBC), beschädigter Großverpackung oder beschädigte, ungereinigte leere Verpackungen werden befördert, Beförderung verpackter Güter in einem in bautechnischer Hinsicht ungeeigneten Container, Tanks/Tankcontainer (einschließlich leerer und ungereinigter) wurden nicht ordnungsgemäß verschlossen, Beförderung einer zusammengesetzten Verpackung, bei der die Außenverpackung nicht ordnungsgemäß verschlossen ist, falsche Kennzeichnung, Bezettelung oder falsches Anbringen von Großzetteln (Placards), keine schriftlichen Weisungen gemäß ADR vorhanden oder die schriftlichen Weisungen betreffen nicht die beförderten Güter oder das Fahrzeug ist nicht ordnungsgemäß überwacht oder geparkt.
+Für die Zwecke dieser Verordnung stellt die folgende, nicht abschließende Liste mit drei Gefahrenkategorien eine Leitlinie dafür dar, was als Verstoß einzustufen ist, wobei Kategorie I für die höchste Gefahr steht.
 
-C. Gefahrenkategorie III Wenn der Verstoß gegen die einschlägigen ADR-Bestimmungen mit einer geringen Gefahr von Verletzungen oder einer Schädigung der Umwelt verbunden ist und geeignete Maßnahmen zur Beseitigung der Gefahr nicht an der Straße ergriffen werden müssen, sondern zu einem späteren Zeitpunkt auf dem Betriebsgelände getroffen werden können. Mängel sind:1.die Größe der Großzettel (Placards) oder Zettel oder der Buchstaben, Zahlen oder Symbole auf den Großzetteln oder Zetteln entspricht nicht den Vorschriften,2.weitere Angaben als die in Gefahrenkategorie I Nr. 16 sind in den Beförderungsunterlagen nicht verfügbar oder3.die Schulungsbescheinigung befindet sich nicht an Bord des Fahrzeugs, es gibt jedoch Belege dafür, dass der Fahrer sie besitzt. die Größe der Großzettel (Placards) oder Zettel oder der Buchstaben, Zahlen oder Symbole auf den Großzetteln oder Zetteln entspricht nicht den Vorschriften, weitere Angaben als die in Gefahrenkategorie I Nr. 16 sind in den Beförderungsunterlagen nicht verfügbar oder die Schulungsbescheinigung befindet sich nicht an Bord des Fahrzeugs, es gibt jedoch Belege dafür, dass der Fahrer sie besitzt.
+Die angemessene Gefahrenkategorie wird unter Berücksichtigung der besonderen Umstände eines Verstoßes festgelegt und liegt im Ermessen der Vollstreckungsbehörde bzw. des Vollstreckungsbeamten, was bedeutet, dass ein Verstoß in eine höhere oder niedrigere Gefahrenkategorie eingestuft werden kann.
+
+In der Liste nicht aufgeführte Verstöße werden entsprechend den Beschreibungen der Gefahrenkategorien eingestuft.
+
+Bei mehreren Verstößen je Beförderungseinheit wird bei der Berichterstattung (Anlage 5 dieser Verordnung) nur die schwerwiegendste Gefahrenkategorie angewandt.
+
+A. Gefahrenkategorie I
+
+Diese Kategorie betrifft Verstöße gegen ADR-Vorschriften, bei denen ein hohes Sterberisiko bzw. die Gefahr schwerer Verletzungen oder einer erheblichen Schädigung der Umwelt besteht. Werden solche Verstöße bei Straßenkontrollen festgestellt, müssen diese in der Regel zu unverzüglichen und geeigneten Abhilfemaßnahmen führen, beispielsweise zur Stilllegung des Fahrzeugs. Sollten solche Verstöße bei Kontrollen auf dem Betriebsgelände festgestellt werden, sind in der Regel andere geeignete Maßnahmen zu treffen.
+
+Diese Kategorie erfasst folgende Mängel:
+
+1. Beförderung gefährlicher Güter, deren Beförderung verboten ist,
+
+2. Beförderung gefährlicher Güter mit verbotenen oder nicht zugelassenen Umschließungsmitteln, von der eine solche Gefahr für Menschenleben oder Umwelt ausgeht, dass die Stilllegung des Fahrzeugs verfügt wird,
+
+3. Beförderung gefährlicher Güter ohne entsprechende Gefahrgutkennzeichnung am Fahrzeug, von der eine solche Gefahr für Menschenleben oder Umwelt ausgeht, dass die Stilllegung des Fahrzeugs verfügt wird,
+
+4. Austreten gefährlicher Güter,
+
+5. Beförderung in einer verbotenen Beförderungsart oder einem ungeeigneten Beförderungsmittel,
+
+6. Beförderung in loser Schüttung in einem in bautechnischer Hinsicht dafür ungeeigneten Fahrzeug oder Container,
+
+7. Beförderung in einem Fahrzeug ohne angemessene Zulassungsbescheinigung,
+
+8. Betrieb eines Fahrzeugs, das nicht mehr den Zulassungsbestimmungen entspricht und eine unmittelbare Gefahr darstellt; ansonsten Einstufung in Gefahrenkategorie II,
+
+9. Verwendung nicht zugelassener Versandstücke, Tanks, Container oder Fahrzeuge,
+
+10. Verwendung von Verpackungen, die nicht den geltenden Verpackungsanweisungen entsprechen, Verwendung von Tanks, Fahrzeugen und Containern, die nicht den geltenden Vorschriften entsprechen,
+
+11. Nichteinhaltung der besonderen Vorschriften für die Zusammenladung,
+
+12. Nichteinhaltung der Vorschriften für die Sicherung und Verstauung der Ladung,
+
+13. Nichteinhaltung der Vorschriften für Nahrungs-, Genuss- und Futtermittel,
+
+14. Nichteinhaltung der Vorschriften für die Zusammenladung von Versandstücken,
+
+15. Nichteinhaltung der Vorschriften zur Begrenzung der in einer Beförderungseinheit zugelassenen Mengen, einschließlich des zulässigen Füllungsgrads bzw. Füllfaktors von Tanks oder Versandstücken,
+
+16. Beförderung gefährlicher Güter ohne die erforderlichen Dokumente an Bord oder in einem ungeeigneten elektronischen Format, sofern zulässig,
+
+17. Beförderung gefährlicher Güter in Versandstücken, die nicht mit der erforderlichen Kennzeichnung oder Bezettelung versehen sind,
+
+18. Beförderung gefährlicher Güter ohne Anbringung von Großzetteln (Placards) oder Kennzeichen (einschließlich orangefarbener Tafeln) am Fahrzeug,
+
+19. unvollständige oder falsche Angaben zu dem beförderten gefährlichen Gut, die die Feststellung eines in der Gefahrenkategorie I genannten Verstoßes ermöglichen (z. B. UN-Nummer, offizielle Benennung, Verpackungsgruppe),
+
+20. Fahrzeugführer ist nicht im Besitz einer Schulungsbescheinigung nach Kapitel 8.2 ADR,
+
+21. Verwendung von Feuer oder offenem Licht,
+
+22. Nichtbeachtung des Rauchverbots,
+
+23. Nichtbenennung eines Sicherheitsberaters (Gefahrgutbeauftragter) für jedes Unternehmen, sofern erforderlich,
+
+24. Nichteinhaltung der Vorschriften für die Sicherung gemäß Kapitel 1.10 ADR, sofern erforderlich.
+
+B. Gefahrenkategorie II
+
+Diese Kategorie betrifft Verstöße gegen ADR-Vorschriften, bei denen die Gefahr einer Verletzung oder einer Schädigung der Umwelt besteht. Werden solche Verstöße bei Straßenkontrollen festgestellt, müssen diese in der Regel zu geeigneten Abhilfemaßnahmen führen, z. B. wenn möglich die Behebung am Kontrollort, spätestens jedoch nach Abschluss der laufenden Beförderung. Sollten diese Verstöße bei Kontrollen auf dem Betriebsgelände festgestellt werden, sind in der Regel andere geeignete Maßnahmen zu treffen.
+
+Diese Kategorie erfasst folgende Mängel:
+
+1. Betrieb einer Beförderungseinheit, die aus mehr als einem Anhänger oder Sattelanhänger besteht,
+
+2. Betrieb eines Fahrzeugs, das nicht mehr den Zulassungsbestimmungen entspricht, jedoch keine unmittelbare Gefahr darstellt,
+
+3. an Bord der Beförderungseinheit fehlen die geforderten funktionsfähigen Feuerlöschgeräte oder die Feuerlöschausrüstung entspricht nicht den besonderen Vorschriften,
+
+4. die gemäß ADR oder den schriftlichen Weisungen vorgeschriebene Ausrüstung befindet sich nicht an Bord der Beförderungseinheit,
+
+5. Nichteinhaltung der Inspektions- und Prüffristen oder Verwendungsdauer von Verpackungen, Großpackmitteln (IBC), Großverpackungen, Tanks, Fahrzeugen oder Containern,
+
+6. Beförderung von Versandstücken mit beschädigten Verpackungen, Großpackmitteln (IBC) oder Großverpackungen oder Beförderung beschädigter, leerer ungereinigter Verpackungen,
+
+7. Beförderung verpackter gefährlicher Güter in einem in bautechnischer Hinsicht ungeeigneten Fahrzeug oder Container,
+
+8. Tanks, Fahrzeuge, Container oder Versandstücke, einschließlich leerer und ungereinigter Tanks, Fahrzeuge, Container oder Versandstücke, wurden nicht ordnungsgemäß verschlossen,
+
+9. Tanks, Fahrzeuge, Container oder Versandstücke mit falschen Bezettelungen, Kennzeichen (einschließlich orangefarbener Tafeln) oder Großzetteln,
+
+10. schriftliche Weisungen gemäß ADR werden nicht mitgeführt,
+
+11. Fahrzeug wurde nicht ordnungsgemäß überwacht oder abgestellt,
+
+12. Beförderung von anderen Personen als der Fahrzeugbesatzung in Beförderungseinheiten, in denen gefährliche Güter befördert werden,
+
+13. Nichteinhaltung der Vorschriften in Abschnitt 7.5.10 ADR über Vorsichtsmaßnahmen zur Vermeidung elektrostatischer Aufladung bei der Befüllung oder Entleerung,
+
+14. Nichteinhaltung der Vorschriften über die Ankunft an Be- und Entladestellen,
+
+15. Nichteinhaltung der Vorschriften über die Rolle des Gefahrgutbeauftragten, die Verpflichtungen und Bescheinigungen für jedes Unternehmen, sofern erforderlich,
+
+16. Nichteinhaltung der Vorschriften über die Mindestaufbewahrungsfrist für das Beförderungspapier für Gefahrguttransporte und zusätzliche Informationen und Dokumente gemäß ADR,
+
+17. Nichteinhaltung der Vorschriften über die Unterweisung von Personen, die an der Beförderung gefährlicher Güter beteiligt sind,
+
+18. den zuständigen Behörden wurden die erforderlichen Unterlagen oder Berichte nicht vorgelegt.
+
+C. Gefahrenkategorie III
+
+Diese Kategorie betrifft Verstöße gegen ADR-Vorschriften, bei denen eine geringe Gefahr von Verletzungen oder einer Schädigung der Umwelt besteht und geeignete Abhilfemaßnahmen nicht an der Straße ergriffen werden müssen, sondern zu einem späteren Zeitpunkt auf dem Betriebsgelände getroffen werden können. Sollten diese Verstöße bei Kontrollen auf dem Betriebsgelände festgestellt werden, sind in der Regel andere geeignete Maßnahmen zu treffen.
+
+Diese Kategorie erfasst folgende Mängel:
+
+1. Nichteinhaltung der Vorschriften über die Größe von Großzetteln (Placards), Gefahrzetteln oder anderer Kennzeichen oder über die Größe von Buchstaben, Zahlen oder Symbolen auf den Großzetteln, Gefahrzetteln oder anderer Kennzeichen,
+
+2. aus den Beförderungspapieren gehen keine weiteren Angaben als die der Gefahrenkategorie I Nr. 19 hervor,
+
+3. die Schulungsbescheinigung wurde nicht an Bord des Fahrzeugs mitgeführt, es gibt jedoch Belege dafür, dass der Fahrzeugführer über eine solche verfügt,
+
+4. nicht jedes Mitglied der Fahrzeugbesatzung führt ein Ausweisdokument mit Lichtbild mit,
+
+5. nicht ordnungsgemäß angebrachte Großzettel (Placards) oder Kennzeichen (einschließlich orangefarbener Tafeln),
+
+6. den zuständigen Behörden wurden die erforderlichen Unterlagen oder Berichte zu spät vorgelegt.
 
 ### Anlage 4
 
 (weggefallen)
 
-### Anlage 5 — (zu § 5 Abs. 1)
+### Anlage 5 — (zu § 5 Abs. 1) Muster des Formulars für den Bericht an das BMVBW über Verstöße und Maßnahmen
+
+Fundstelle des Originaltextes: BGBl. I 2005, S. 3110
+
+| Bundesland: | Jahr: |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Auf der Straße durchgeführte Kontrollen |  |  |  |  |  |  |  |
+|  | Ort der Zulassung des Fahrzeugs 1) | Insgesamt |  |  |  |  |  |
+|  | Inland | Andere EU-Mitgliedstaaten | Dritt-Länder |  |  |  |  |
+| 1.1 | Anzahl der auf der Grundlage des Inhalts der Ladung (und ADR) kontrollierten Beförderungseinheiten |  |  |  |  |  |  |
+| 1.2 | Anzahl der nicht mit dem ADR konformen Beförderungseinheiten |  |  |  |  |  |  |
+| 1.3 | Untersagung der Weiterfahrt/stillgelegte Beförderungseinheiten |  |  |  |  |  |  |
+| 2. | Anzahl der festgestellten Verstöße nach Gefahrenkategorie 2) | 2.1 | Gefahrenkategorie |  |  |  |  |
+| 2.2 | Gefahrenkategorie II |  |  |  |  |  |  |
+| 2.3 | Gefahrenkategorie III |  |  |  |  |  |  |
+| 3. | Art und Anzahl der veranlassten Maßnahmen | 3.1 | Verwarnungsgeld |  |  |  |  |
+| 3.2 | Anzeigen für Bußgeldverfahren |  |  |  |  |  |  |
+| 3.3 | Sonstige |  |  |  |  |  |  |
+
+-----
 
 1) Im Sinne dieser Anlage bezieht sich das Land der Zulassung auf das Fahrzeug.
 

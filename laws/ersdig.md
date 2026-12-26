@@ -2,11 +2,171 @@
 
 **Abkürzung:** ErsDiG
 **Ausfertigungsdatum:** 1960-01-13
-**Stand:** Neugefasst durch Bek. v. 17.5.2005 I 1346;
+**Stand:** zuletzt geändert durch Art. 8 G v. 22.12.2025 I Nr. 370
+**Hinweis:** Neugefasst durch Bek. v. 17.5.2005 I 1346;
 
 ---
 
 ### Inhaltsübersicht
+
+Abschnitt 1
+
+Aufgaben und Organisation des Zivildienstes
+
+| § 1 | Aufgaben des Zivildienstes |
+| --- | --- |
+| § 1a | Anwendung dieses Gesetzes |
+| § 2 | Organisation des Zivildienstes |
+| § 2a | Beirat für den Zivildienst |
+| § 3 | Dienststellen |
+| § 4 | Anerkennung von Beschäftigungsstellen |
+| § 5 | Aufstellung der Dienstgruppen |
+| § 5a | Übertragung von Verwaltungsaufgaben |
+| § 6 | Kosten |
+
+Abschnitt 2
+
+Tauglichkeit, Zivildienstausnahmen
+
+| § 7 | Tauglichkeit |
+| --- | --- |
+| § 8 | Zivildienstunfähigkeit |
+| § 9 | Ausschluss vom Zivildienst |
+| § 10 | Befreiung vom Zivildienst |
+| § 11 | Zurückstellung vom Zivildienst |
+| § 12 | Befreiungs- und Zurückstellungsanträge |
+| § 13 | Verfahren bei der Zurückstellung |
+| § 14 | Zivilschutz oder Katastrophenschutz |
+| § 14a | Entwicklungsdienst |
+| § 14b | Andere Dienste im Ausland |
+| § 14c | Freiwilligendienst |
+| § 15 | Sondervorschriften für Angehörige des Polizeivollzugsdienstes |
+| § 15a | Freies Arbeitsverhältnis |
+| § 16 | Unabkömmlichstellung |
+| § 17 | Entscheidungen über Wehrdienstausnahmen |
+| § 18 | Erstattung von Auslagen und Verdienstausfall |
+
+Abschnitt 3
+
+Heranziehung zum Zivildienst
+
+| § 19 | Einberufung |
+| --- | --- |
+| § 19a | Verlegung des ständigen Aufenthaltes |
+| § 20 | Vernehmung von Zeuginnen, Zeugen und Sachverständigen |
+| § 21 | Widerruf des Einberufungsbescheides |
+| § 22 | Anrechnung anderen Dienstes |
+| § 22a | Anrechnung von Wehr- und Zivildienst anderer Staaten |
+| § 23 | Zivildienstüberwachung |
+| § 23a | Zuführung |
+
+Abschnitt 4
+
+Rechtsstellung der Dienstpflichtigen
+
+| § 24 | Dauer des Zivildienstes |
+| --- | --- |
+| § 25 | Beginn des Zivildienstes |
+| § 25a | Einweisung in der Dienststelle |
+| § 25b | Einführung und Begleitung |
+| § 25c | Staatsbürgerliche Rechte |
+| § 26 | Achtung der demokratischen Grundordnung |
+| § 27 | Grundpflichten |
+| § 28 | Verschwiegenheit |
+| § 29 | Politische Betätigung |
+| § 30 | Dienstliche Anordnungen |
+| § 30a | Pflichten der Vorgesetzten |
+| § 31 | Dienstliche Unterkunft; Gemeinschaftsverpflegung |
+| § 32 | Arbeitszeit; innerer Dienstbetrieb |
+| § 32a | Verwendung bei Arbeitskämpfen |
+| § 33 | Nebentätigkeit |
+| § 34 | Haftung |
+| § 35 | Fürsorge; Geld- und Sachbezüge; Reisekosten; Urlaub |
+| § 36 | Personalakten und Beurteilungen |
+| § 36a | (weggefallen) |
+| § 37 | Beteiligung der Dienstleistenden |
+| § 38 | Seelsorge |
+| § 39 | Ärztliche Untersuchung |
+| § 40 | Erhaltung der Gesundheit; ärztliche Eingriffe |
+| § 41 | Anträge und Beschwerden |
+| § 41a | Freiwilliger zusätzlicher Zivildienst |
+
+Abschnitt 5
+
+Ende des Zivildienstes; Versorgung
+
+| § 42 | Ende des Zivildienstes |
+| --- | --- |
+| § 43 | Entlassung |
+| § 44 | Zeitpunkt der Beendigung des Zivildienstes |
+| § 45 | Ausschluss |
+| § 45a | Mitteilungen in Strafsachen |
+| § 46 | Dienstzeitbescheinigung und Dienstzeugnis |
+| § 47 | (weggefallen) |
+| § 47a | (weggefallen) |
+| § 47b | (weggefallen) |
+| § 48 | (weggefallen) |
+| § 49 | (weggefallen) |
+| § 50 | (weggefallen) |
+| § 51 | (weggefallen) |
+| § 51a | Überleitungsregelungen aus Anlass der Herstellung der Einheit Deutschlands |
+
+Abschnitt 6
+
+Straf-, Bußgeld- und Disziplinarvorschriften
+
+| § 52 | Eigenmächtige Abwesenheit |
+| --- | --- |
+| § 53 | Dienstflucht |
+| § 54 | Nichtbefolgen von Anordnungen |
+| § 55 | Teilnahme |
+| § 56 | Ausschluss der Geldstrafe |
+| § 57 | Ordnungswidrigkeiten |
+| § 58 | Dienstvergehen |
+| § 58a | Ahndung von Dienstvergehen |
+| § 58b | Verhältnis der Disziplinarmaßnahmen zu Strafen und Ordnungsmaßnahmen |
+| § 58c | Förmliche Anerkennungen |
+| § 59 | Disziplinarmaßnahmen |
+| § 60 | Inhalt und Höhe der Disziplinarmaßnahmen |
+| § 61 | Disziplinarvorgesetzte |
+| § 62 | Ermittlungen |
+| § 62a | Aussetzung des Verfahrens |
+| § 62b | Anhörung |
+| § 63 | Einstellung des Verfahrens |
+| § 64 | Verhängung der Disziplinarmaßnahme |
+| § 65 | Disziplinarverfügung; Beschwerde |
+| § 66 | Anrufung des Verwaltungsgerichts |
+| § 67 | Aufhebung der Disziplinarverfügung |
+| § 68 | Vollstreckung |
+| § 69 | Auskünfte |
+| § 69a | Tilgung |
+| § 70 | Gnadenrecht |
+
+Abschnitt 7
+
+Besondere Verfahrensvorschriften
+
+| § 71 | Form und Bekanntgabe von Verwaltungsakten; Zustellungen |
+| --- | --- |
+| § 72 | Widerspruch |
+| § 73 | Anfechtung des Einberufungsbescheides |
+| § 74 | Ausschluss der aufschiebenden Wirkung des Widerspruchs und der Klage |
+| § 75 | Rechtsmittel gegen Entscheidungen des Verwaltungsgerichts |
+| § 76 | Rechte des gesetzlichen Vertreters |
+| § 77 | Anwendungsbereich |
+
+Abschnitt 8
+
+Schlussvorschriften
+
+| § 78 | Entsprechende Anwendung weiterer Rechtsvorschriften |
+| --- | --- |
+| § 79 | Vorschriften für den Spannungs- oder Verteidigungsfall |
+| § 80 | Einschränkung von Grundrechten |
+| § 81 | Übergangsvorschrift aus Anlass des Wehrrechtsänderungsgesetzes 2010 |
+| § 81a | Weitere Übergangsvorschrift aus Anlass des Wehrrechtsänderungsgesetzes 2010 |
+| § 82 | Übergangsvorschrift aus Anlass des Wehrrechtsänderungsgesetzes 2008 |
+| § 83 | Übergangsvorschrift aus Anlass des Gesetzes zur Einführung eines Bundesfreiwilligendienstes |
 
 ## Abschnitt 1: Aufgaben und Organisation des Zivildienstes
 
@@ -80,6 +240,8 @@ Dienstgruppen werden auf Anordnung des Bundesministeriums für Bildung, Familie,
 
 2. Länder für die Beschäftigungsstellen bei den ihrer Aufsicht unterstehenden öffentlich-rechtlichen Trägern.
 
+Die Verwaltungskosten können in angemessenem Umfang erstattet werden.
+
 ### § 6 — Kosten
 
 (1) Die Beschäftigungsstellen sorgen auf ihre Kosten für Unterkunft, Verpflegung und Arbeitskleidung der Dienstleistenden. Sie tragen die ihnen aus der Beschäftigung der Dienstleistenden entstehenden Verwaltungskosten.
@@ -91,6 +253,8 @@ Dienstgruppen werden auf Anordnung des Bundesministeriums für Bildung, Familie,
 1. um eine für die Heranziehung aller verfügbaren anerkannten Kriegsdienstverweigerer zum Zivildienst ausreichende Anzahl von Zivildienstplätzen oder
 
 2. um für den Zivildienst nach Art der Beschäftigung besonders geeignete Zivildienstplätze
+
+zu erhalten. Das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend erlässt zur Durchführung von Satz 1 im Einvernehmen mit dem Bundesministerium der Finanzen allgemeine Verwaltungsvorschriften zur Durchführung. Die Zuschüsse dürfen nur insoweit gewährt werden, als der Haushaltsplan hierfür Mittel zur Verfügung stellt.
 
 ## Abschnitt 2: Tauglichkeit, Zivildienstausnahmen
 
@@ -130,9 +294,33 @@ Vom Zivildienst ist ausgeschlossen,
 
 1. deren Vater, Mutter, Bruder oder Schwester an den Folgen einer Wehr- oder Zivildienstbeschädigung verstorben ist,
 
-2. deren zwei Geschwistera)Grundwehrdienst von der in § 5 Absatz 2 des Wehrpflichtgesetzes bestimmten Dauer,b)Zivildienst von der in § 24 Abs. 2 bestimmten Dauer,c)Dienst im Zivilschutz oder Katastrophenschutz nach § 14 Abs. 1 dieses Gesetzes oder nach § 13a Abs. 1 Satz 1 des Wehrpflichtgesetzes,d)Entwicklungsdienst nach § 14a Abs. 1 dieses Gesetzes oder nach § 13b Abs. 1 des Wehrpflichtgesetzes,e)einen anderen Dienst im Ausland nach § 14b Abs. 1,f)einen Freiwilligendienst nach dem Jugendfreiwilligendienstegesetz oder dem Bundesfreiwilligendienstgesetz von mindestens sechs Monaten,g)ein freies Arbeitsverhältnis nach § 15a Abs. 1,h)Wehrdienst von höchstens zwei Jahren Dauer als Soldatin auf Zeit oder Soldat auf Zeit Grundwehrdienst von der in § 5 Absatz 2 des Wehrpflichtgesetzes bestimmten Dauer, Zivildienst von der in § 24 Abs. 2 bestimmten Dauer, Dienst im Zivilschutz oder Katastrophenschutz nach § 14 Abs. 1 dieses Gesetzes oder nach § 13a Abs. 1 Satz 1 des Wehrpflichtgesetzes, Entwicklungsdienst nach § 14a Abs. 1 dieses Gesetzes oder nach § 13b Abs. 1 des Wehrpflichtgesetzes, einen anderen Dienst im Ausland nach § 14b Abs. 1, einen Freiwilligendienst nach dem Jugendfreiwilligendienstegesetz oder dem Bundesfreiwilligendienstgesetz von mindestens sechs Monaten, ein freies Arbeitsverhältnis nach § 15a Abs. 1, Wehrdienst von höchstens zwei Jahren Dauer als Soldatin auf Zeit oder Soldat auf Zeit geleistet haben oder
+2. deren zwei Geschwister
 
-3. diea)verheiratet sind,b)eingetragene Lebenspartner sind oderc)die elterliche Sorge gemeinsam oder als Alleinerziehende ausüben. verheiratet sind, eingetragene Lebenspartner sind oder die elterliche Sorge gemeinsam oder als Alleinerziehende ausüben.
+a) Grundwehrdienst von der in § 5 Absatz 2 des Wehrpflichtgesetzes bestimmten Dauer,
+
+b) Zivildienst von der in § 24 Abs. 2 bestimmten Dauer,
+
+c) Dienst im Zivilschutz oder Katastrophenschutz nach § 14 Abs. 1 dieses Gesetzes oder nach § 13a Abs. 1 Satz 1 des Wehrpflichtgesetzes,
+
+d) Entwicklungsdienst nach § 14a Abs. 1 dieses Gesetzes oder nach § 13b Abs. 1 des Wehrpflichtgesetzes,
+
+e) einen anderen Dienst im Ausland nach § 14b Abs. 1,
+
+f) einen Freiwilligendienst nach dem Jugendfreiwilligendienstegesetz oder dem Bundesfreiwilligendienstgesetz von mindestens sechs Monaten,
+
+g) ein freies Arbeitsverhältnis nach § 15a Abs. 1,
+
+h) Wehrdienst von höchstens zwei Jahren Dauer als Soldatin auf Zeit oder Soldat auf Zeit
+
+geleistet haben oder
+
+3. die
+
+a) verheiratet sind,
+
+b) eingetragene Lebenspartner sind oder
+
+c) die elterliche Sorge gemeinsam oder als Alleinerziehende ausüben.
 
 ### § 11 — Zurückstellung vom Zivildienst
 
@@ -150,11 +338,27 @@ Vom Zivildienst ist ausgeschlossen,
 
 (4) Vom Zivildienst soll ein anerkannter Kriegsdienstverweigerer auf Antrag zurückgestellt werden, wenn die Heranziehung für ihn wegen persönlicher, insbesondere häuslicher, wirtschaftlicher oder beruflicher Gründe eine besondere Härte bedeuten würde. Eine solche liegt in der Regel vor,
 
-1. wenn im Falle der Einberufung des anerkannten Kriegsdienstverweigerersa)die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oderb)für Verwandte ersten Grades besondere Notstände zu erwarten sind, die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oder für Verwandte ersten Grades besondere Notstände zu erwarten sind,
+1. wenn im Falle der Einberufung des anerkannten Kriegsdienstverweigerers
+
+a) die Versorgung seiner Familie, hilfsbedürftiger Angehöriger oder anderer hilfsbedürftiger Personen, für deren Lebensunterhalt er aus rechtlicher oder sittlicher Verpflichtung aufzukommen hat, gefährdet würde oder
+
+b) für Verwandte ersten Grades besondere Notstände zu erwarten sind,
 
 2. wenn der anerkannte Kriegsdienstverweigerer für die Erhaltung und Fortführung eines eigenen Betriebes unentbehrlich ist,
 
-3. wenn die Einberufung des anerkannten Kriegsdienstverweigerers a)eine zu einem schulischen Abschluss führende Ausbildung,b)ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist,c)einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird,d)einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt odere)eine bereits begonnene Berufsausbildung eine zu einem schulischen Abschluss führende Ausbildung, ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist, einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird, einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt oder eine bereits begonnene Berufsausbildung unterbrechen oder die Aufnahme einer rechtsverbindlich zugesagten oder vertraglich gesicherten Berufsausbildung verhindern würde.
+3. wenn die Einberufung des anerkannten Kriegsdienstverweigerers
+
+a) eine zu einem schulischen Abschluss führende Ausbildung,
+
+b) ein Hochschulstudium, bei dem zum vorgesehenen Diensteintritt das dritte Semester erreicht ist,
+
+c) einen zum vorgesehenen Diensteintritt begonnenen dualen Bildungsgang (Studium mit studienbegleitender betrieblicher Ausbildung), dessen Regelstudienzeit acht Semester nicht überschreitet und bei dem das Studium spätestens drei Monate nach Beginn der betrieblichen Ausbildung aufgenommen wird,
+
+d) einen zum vorgesehenen Diensteintritt zu einem Drittel absolvierten sonstigen Ausbildungsabschnitt oder
+
+e) eine bereits begonnene Berufsausbildung
+
+unterbrechen oder die Aufnahme einer rechtsverbindlich zugesagten oder vertraglich gesicherten Berufsausbildung verhindern würde.
 
 (5) Vom Zivildienst kann ein anerkannter Kriegsdienstverweigerer zurückgestellt werden, wenn gegen ihn ein Strafverfahren anhängig ist, in dem Freiheitsstrafe, Strafarrest, Jugendstrafe oder eine freiheitsentziehende Maßregel der Besserung und Sicherung zu erwarten ist, oder wenn seine Einberufung die Ordnung oder das Ansehen des Zivildienstes oder einer Dienststelle ernstlich gefährden würde.
 
@@ -208,6 +412,8 @@ Vom Zivildienst ist ausgeschlossen,
 
 2. diesen Dienst unentgeltlich leisten.
 
+Die Träger sind verpflichtet, dem Bundesamt das Vorliegen sowie den Wegfall der Voraussetzungen für die Nichtheranziehung von anerkannten Kriegsdienstverweigerern zum Zivildienst anzuzeigen.
+
 (2) Weisen anerkannte Kriegsdienstverweigerer bis zur Vollendung des 24. Lebensjahres nach, dass sie Dienst von der in Absatz 1 Nr. 1 genannten Mindestdauer geleistet haben, so erlischt ihre Pflicht, Zivildienst zu leisten; das gilt nicht für den Zivildienst im Verteidigungsfall. Wird der Dienst vorzeitig beendet, so ist die in dem Dienst zurückgelegte Zeit, soweit sie zwei Monate übersteigt, auf den Zivildienst anzurechnen.
 
 (3) Als Träger eines Dienstes nach Absatz 1 können juristische Personen anerkannt werden, die
@@ -217,6 +423,8 @@ Vom Zivildienst ist ausgeschlossen,
 2. Gewähr dafür bieten, dass ihre Vorhaben den Interessen der Bundesrepublik Deutschland dienen und
 
 3. ihren Sitz in der Bundesrepublik Deutschland haben.
+
+Über die Anerkennung eines Trägers entscheidet auf dessen Antrag das Bundesministerium für Familie, Senioren, Frauen und Jugend im Einvernehmen mit dem Auswärtigen Amt. Es kann die Anerkennung auf bestimmte Vorhaben des Trägers beschränken. § 4 Abs. 1 Satz 3 und Abs. 2 gelten entsprechend.
 
 ### § 14c — Freiwilligendienst
 
@@ -308,6 +516,8 @@ Geleisteter Wehrdienst und auf Grund der Grenzschutzdienstpflicht geleisteter Gr
 
 6. einer während des Dienstes erlittenen Untersuchungshaft, der eine rechtskräftige Verurteilung gefolgt ist,
 
+keinen Dienst geleistet hat.
+
 ### § 22a — Anrechnung von Wehr- und Zivildienst anderer Staaten
 
 (1) Das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend kann im Einzelfall außerhalb der Bundeswehr geleisteten Wehrdienst oder an Stelle des Wehrdienstes geleisteten anderen Dienst auf den Zivildienst nach diesem Gesetz ganz oder zum Teil anrechnen. Der Wehrdienst oder der an Stelle des Wehrdienstes geleistete andere Dienst soll angerechnet werden, wenn er auf Grund gesetzlicher Vorschriften geleistet worden ist; dies gilt auch, wenn das Bundesministerium der Verteidigung dem Dienst außerhalb der Bundeswehr zugestimmt hat.
@@ -326,6 +536,8 @@ Geleisteter Wehrdienst und auf Grund der Grenzschutzdienstpflicht geleisteter Gr
 
 3. den Abschluss und einen Wechsel ihrer beruflichen Ausbildung sowie einen Wechsel ihres Berufes, wenn sie für besondere Aufgaben im Zivildienst vorgesehen sind.
 
+Die anerkannten Kriegsdienstverweigerer haben Vorsorge zu treffen, dass Mitteilungen des Bundesamtes sie ohne Verzögerung erreichen können.
+
 (3) Die Wehrersatzbehörde teilt dem Bundesamt die ihr von den Meldebehörden nach § 24a des Wehrpflichtgesetzes übermittelten Daten der Personen, die nicht der Wehrüberwachung unterliegen, zum Zweck der Zivildienstüberwachung mit. Das Bundesamt löscht die Daten, die hierzu nicht erforderlich sind.
 
 (4) Während der Zivildienstüberwachung haben anerkannte Kriegsdienstverweigerer ferner eine Genehmigung des Bundesamtes einzuholen, wenn sie die Bundesrepublik Deutschland länger als drei Monate verlassen wollen, ohne dass die Voraussetzungen des § 1 Abs. 2 des Wehrpflichtgesetzes bereits vorliegen. Sie haben eine Genehmigung auch dann einzuholen, wenn sie über einen genehmigten Zeitraum hinaus außerhalb der Bundesrepublik Deutschland verbleiben wollen oder einen nicht genehmigungspflichtigen Aufenthalt außerhalb der Bundesrepublik Deutschland über drei Monate ausdehnen wollen. Die Genehmigung ist für den Zeitraum zu erteilen, in dem der anerkannte Kriegsdienstverweigerer für eine Einberufung zum Zivildienst nicht heransteht. Über diesen Zeitraum hinaus ist sie zu erteilen, soweit die Versagung für den anerkannten Kriegsdienstverweigerer eine besondere - im Verteidigungsfall eine unzumutbare - Härte bedeuten würde; § 13 Abs. 1 ist entsprechend anzuwenden. Das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend kann Ausnahmen von der Genehmigungspflicht zulassen.
@@ -341,6 +553,8 @@ Geleisteter Wehrdienst und auf Grund der Grenzschutzdienstpflicht geleisteter Gr
 3. vom Zivildienst befreit sind,
 
 4. wegen einer der in den §§ 14 bis 15a bezeichneten Zivildienstausnahmen nicht zum Zivildienst herangezogen werden, solange sie für eine Einberufung nicht in Betracht kommen.
+
+Dies gilt nicht für die Meldung der die Zivildienstausnahmen begründenden Tatsachen.
 
 (7) (weggefallen)
 
@@ -366,6 +580,14 @@ Die Polizei kann ersucht werden, Dienstpflichtige, die ihrer Einberufung oder ei
 
 5. wegen Aussetzung der Vollziehung des Einberufungsbescheides oder der Anordnung der aufschiebenden Wirkung des Widerspruchs oder der Klage nicht vor Vollendung des 23. Lebensjahres zum Zivildienst herangezogen werden konnten.
 
+Abweichend von den Sätzen 1 und 2 leisten Zivildienst Dienstpflichtige, die zu dem für den Dienstbeginn festgesetzten Zeitpunkt
+
+1. das 32. Lebensjahr noch nicht vollendet haben, wenn sie wegen ihrer beruflichen Ausbildung während des Grundwehrdienstes vorwiegend militärfachlich verwendet worden wären oder verwendet worden sind, oder
+
+2. das 28. Lebensjahr noch nicht vollendet haben, wenn sie wegen einer Verpflichtung zur Leistung eines Dienstes als Helfer im Zivilschutz oder Katastrophenschutz (§ 14) oder wegen einer Verpflichtung zur Leistung eines Entwicklungsdienstes (§ 14a) vor Vollendung des 23. Lebensjahres nicht zum Zivildienst herangezogen worden sind.
+
+Bei Dienstpflichtigen, die wegen eines Anerkennungsverfahrens nach den Vorschriften des Kriegsdienstverweigerungsgesetzes nicht mehr vor Vollendung des 23. Lebensjahres oder vor Eintritt einer bis dahin bestehen gebliebenen Wehrdienstausnahme zum Grundwehrdienst einberufen werden konnten, verlängert sich der Zeitraum, innerhalb dessen Zivildienst zu leisten ist, um die Dauer des Anerkennungsverfahrens, nicht jedoch über die Vollendung des 25. Lebensjahres hinaus. § 79 Nr. 1 bleibt unberührt.
+
 (2) Die Dauer des Zivildienstes entspricht der Dauer des Grundwehrdienstes (§ 5 Absatz 2 des Wehrpflichtgesetzes). Die §§ 41a und 79 Nummer 1 bleiben unberührt.
 
 (3) Tage, an denen ein Dienstpflichtiger während des Zivildienstverhältnisses infolge
@@ -379,6 +601,8 @@ Die Polizei kann ersucht werden, Dienstpflichtige, die ihrer Einberufung oder ei
 4. Verbüßung von Freiheitsstrafe, Strafarrest, Jugendstrafe oder Jugendarrest oder
 
 5. Untersuchungshaft, der eine rechtskräftige Verurteilung gefolgt ist,
+
+keinen Dienst geleistet hat, sind nachzudienen.
 
 ### § 25 — Beginn des Zivildienstes
 
@@ -398,11 +622,15 @@ Das Zivildienstverhältnis beginnt mit dem Zeitpunkt, der im Einberufungsbeschei
 
 2. einem Seminar zu speziellen Fachthemen, soweit dies erforderlich ist,
 
+teilzunehmen.
+
 (2) Außerdem sind die Dienstleistenden berechtigt, an
 
 1. einem einwöchigen Seminar zur Vertiefung der im Dienst erworbenen persönlichen und sozialen Kompetenzen sowie
 
 2. einem dienstlichen Erfahrungsaustausch, der ihnen die Gelegenheit gibt, das im Dienst Erlebte zu reflektieren,
+
+teilzunehmen. Das Reflexionsangebot gemäß Satz 1 Nr. 2 kann einmalig als dreitägiges Seminar oder dienstbegleitend halb- oder ganztägig in regionalen Gruppen durchgeführt werden.
 
 (3) Mit der Durchführung der in Absatz 1 Satz 2 Nr. 2 genannten Seminare sowie der in Absatz 2 genannten Veranstaltungen können Beschäftigungsstellen und Verbände, denen Beschäftigungsstellen angehören, mit ihrem Einverständnis beauftragt werden. Werden Stellen der Länder beauftragt, handeln diese im Auftrag des Bundes. Die Kosten der Seminare können in angemessenem Umfang erstattet werden. Das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend kann einheitliche Erstattungssätze festsetzen.
 
@@ -514,6 +742,8 @@ Während der Dauer eines Arbeitskampfes, durch den die Beschäftigungsstelle unm
 
 2. für die Einleitung und Durchführung eines Verfahrens zur Rücknahme oder zum Widerruf der Anerkennung als Kriegsdienstverweigerer.
 
+Satz 5 gilt auch für die Verarbeitung von Personalaktendaten in Dateisystemen.
+
 (2) Personenbezogene Daten über Dienstpflichtige dürfen nur erhoben werden, soweit dies zur Begründung, Durchführung, Beendigung oder Abwicklung des Dienstverhältnisses oder zur Durchführung organisatorischer, personeller und sozialer Maßnahmen, insbesondere auch zu Zwecken der Personalplanung und des Personaleinsatzes, erforderlich ist oder eine Rechtsvorschrift dies erlaubt. Fragebogen, mit denen solche personenbezogenen Daten erhoben werden, bedürfen vom 1. Januar 1994 an der Genehmigung durch die zuständige oberste Dienstbehörde.
 
 (3) Zugang zur Personalakte dürfen nur Personen haben, die für Personalangelegenheiten zuständig sind, und nur soweit dies zu Zwecken der Durchführung dieses Gesetzes erforderlich ist, sowie Personen, die mit dem in Absatz 1 genannten Rücknahme- oder Widerrufsverfahren befasst sind, und nur soweit dies zu Zwecken dieser Verfahren erforderlich ist. Ohne Einwilligung des Dienstpflichtigen darf die Personalakte an andere Stellen und an Ärztinnen und Ärzte im Geschäftsbereich des Bundesministeriums für Bildung, Familie, Senioren, Frauen und Jugend weitergegeben werden, soweit dies im Rahmen der Zweckbestimmung des Dienstverhältnisses erforderlich ist. Ärztinnen und Ärzten, die im Auftrag des Bundesamtes ein medizinisches Gutachten erstellen, darf die Personalakte ohne Einwilligung des Dienstpflichtigen vorgelegt werden. Für Auskünfte aus der Personalakte gelten die Sätze 1 bis 3 entsprechend. Soweit eine Auskunft ausreicht, ist von einer Weitergabe abzusehen. Auskünfte an eine dritte Person dürfen ohne besondere gesetzliche Regelung nur mit Einwilligung des Dienstpflichtigen erteilt werden, es sei denn, dass die Abwehr einer erheblichen Beeinträchtigung des Gemeinwohls oder der Schutz berechtigter, höherrangiger Interessen der dritten Person oder die Durchführung des in Absatz 1 genannten Rücknahme- oder Widerrufsverfahrens dies erfordern. Inhalt, Empfängerinnen und Empfänger der Auskunft sind dem Dienstpflichtigen schriftlich mitzuteilen. Eine Pflicht zur Benachrichtigung besteht nicht, wenn die um Auskunft ersuchende Stelle gegenüber dem Bundesamt erklärt, dass die Benachrichtigung die öffentliche Sicherheit und Ordnung gefährden oder das Gemeinwohl beeinträchtigen würde. Ein automatisierter Datenabruf durch andere Behörden ist unzulässig, soweit durch besondere Rechtsvorschrift nichts anderes bestimmt ist.
@@ -558,7 +788,11 @@ Der Dienstleistende hat einen Anspruch auf ungestörte Religionsausübung. Die T
 
 2. unverzüglich nach Dienstantritt;
 
-3. während des Zivildienstes, wenn sich Anhaltspunkte dafür ergeben, dass era)nicht zivildienstfähig oder vorübergehend nicht zivildienstfähig geworden ist oderb)eine Zivildienstbeschädigung erlitten hat; nicht zivildienstfähig oder vorübergehend nicht zivildienstfähig geworden ist oder eine Zivildienstbeschädigung erlitten hat;
+3. während des Zivildienstes, wenn sich Anhaltspunkte dafür ergeben, dass er
+
+a) nicht zivildienstfähig oder vorübergehend nicht zivildienstfähig geworden ist oder
+
+b) eine Zivildienstbeschädigung erlitten hat;
 
 4. vor der Entlassung, wenn sich Anhaltspunkte dafür ergeben, dass er eine Zivildienstbeschädigung erlitten hat oder wenn er es beantragt.
 
@@ -639,6 +873,8 @@ Der Zivildienst endet durch Entlassung oder Ausschluss.
 1. hierüber Einvernehmen mit der Dienststelle besteht oder
 
 2. er Härtegründe nach Absatz 2 Nummer 1 geltend macht; das Bundesamt prüft nicht, ob die geltend gemachten Gründe die Zurückstellung vom Zivildienst nach der Entlassung rechtfertigen.
+
+Er kann auf Antrag der Dienststelle vorzeitig entlassen werden, wenn sich aus seinem Verhalten oder aus Leistungsdefiziten, die auch gesundheitlich bedingt sein können, ergibt, dass er die Eignungs- und Leistungsanforderungen, die an einen Dienstleistenden zu stellen sind, nicht oder nicht mehr erfüllt. § 44 Absatz 3 bleibt unberührt.
 
 ### § 44 — Zeitpunkt der Beendigung des Zivildienstes
 
@@ -890,6 +1126,8 @@ Wird durch die Ermittlung ein Dienstvergehen nicht festgestellt oder hält die o
 
 2. an Verletzte zur Wahrnehmung ihrer Rechte.
 
+Unter diesen Voraussetzungen ist auch die Übermittlung von Unterlagen zulässig. Über förmliche Anerkennungen und Disziplinarmaßnahmen, die getilgt oder tilgungsreif sind, werden Auskünfte nur mit Zustimmung des Dienstleistenden oder des früheren Dienstleistenden erteilt.
+
 (2) Die Empfängerin oder der Empfänger darf die übermittelten Auskünfte nur für den Zweck verarbeiten, zu dessen Erfüllung sie ihm übermittelt wurden.
 
 ### § 69a — Tilgung
@@ -950,7 +1188,11 @@ Die §§ 71 bis 76 finden keine Anwendung, soweit Verwaltungsakte von anderen al
 
 (1) Für anerkannte Kriegsdienstverweigerer gelten entsprechend
 
-1. das Arbeitsplatzschutzgesetz mit der Maßgabe, dass a)in § 14a Absatz 2 an die Stelle des Bundesministeriums der Verteidigung und der von diesem bestimmten Stelle sowie in § 14c Absatz 1 an die Stelle des Bundesamtes für das Personalmanagement der Bundeswehr das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend und die von diesem bestimmte Stelle treten undb)an die Stelle des Grundwehrdienstes der Zivildienst tritt; in § 14a Absatz 2 an die Stelle des Bundesministeriums der Verteidigung und der von diesem bestimmten Stelle sowie in § 14c Absatz 1 an die Stelle des Bundesamtes für das Personalmanagement der Bundeswehr das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend und die von diesem bestimmte Stelle treten und an die Stelle des Grundwehrdienstes der Zivildienst tritt;
+1. das Arbeitsplatzschutzgesetz mit der Maßgabe, dass
+
+a) in § 14a Absatz 2 an die Stelle des Bundesministeriums der Verteidigung und der von diesem bestimmten Stelle sowie in § 14c Absatz 1 an die Stelle des Bundesamtes für das Personalmanagement der Bundeswehr das Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend und die von diesem bestimmte Stelle treten und
+
+b) an die Stelle des Grundwehrdienstes der Zivildienst tritt;
 
 2. das Unterhaltssicherungsgesetz mit der Maßgabe, dass in § 24 an die Stelle des Bundesamtes für das Personalmanagement der Bundeswehr die vom Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend bestimmte Stelle tritt.
 
@@ -993,6 +1235,8 @@ Die Grundrechte der körperlichen Unversehrtheit (Artikel 2 Abs. 2 Satz 1 des Gr
 2. zu einem anderen Dienst im Ausland nach § 14b Absatz 1 Satz 1 oder
 
 3. zu einem freiwilligen Dienst nach dem Jugendfreiwilligendienstegesetz (§ 14c Absatz 1 Satz 1)
+
+verpflichtet haben oder die nach bisherigem Recht ein freies Arbeitsverhältnis nach § 15a Absatz 1 eingegangen sind, erlischt die Pflicht, Zivildienst zu leisten, wenn sie nach dem 30. November 2010 die vom 1. Dezember 2010 an vorgesehene Verpflichtungszeit erbracht haben.
 
 ### § 81a — Weitere Übergangsvorschrift aus Anlass des Wehrrechtsänderungsgesetzes 2010
 

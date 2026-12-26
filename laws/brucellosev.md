@@ -1,9 +1,8 @@
-# Verordnung zum Schutz gegen die Brucellose der Rinder, Schweine, Schafe
-und Ziegen
+# Verordnung zum Schutz gegen die Brucellose der Rinder, Schweine, Schafe und Ziegen
 
 **Abkürzung:** BrucelloseV
 **Ausfertigungsdatum:** 1972-06-26
-**Stand:** Neugefasst durch Bek. v. 17.5.2017 I 1267, 3060;
+**Hinweis:** Neugefasst durch Bek. v. 17.5.2017 I 1267, 3060;; Berichtigung vom 28.7.2017 I 3060 ist berücksichtigt
 
 ---
 
@@ -13,7 +12,19 @@ und Ziegen
 
 Im Sinne dieser Verordnung liegen vor:
 
-1. Brucellose a)im Falle von Rindern, wenn Brucella abortus durch aa)bakteriologische oder molekularbiologische Untersuchung oderbb)mindestens zwei unterschiedliche serologische Untersuchungsverfahren in Verbindung mit klinischen oder pathologisch-anatomischen Untersuchungen oder epidemiologischen Anhaltspunkten,b)im Falle von Hausschweinen, wenn Brucella suis durch eine in Buchstabe a genannte Untersuchung,c)im Falle von Schafen und Ziegen, wenn Brucella melitensis durch eine in Buchstabe a genannte Untersuchung im Falle von Rindern, wenn Brucella abortus durch aa)bakteriologische oder molekularbiologische Untersuchung oderbb)mindestens zwei unterschiedliche serologische Untersuchungsverfahren in Verbindung mit klinischen oder pathologisch-anatomischen Untersuchungen oder epidemiologischen Anhaltspunkten, bakteriologische oder molekularbiologische Untersuchung oder mindestens zwei unterschiedliche serologische Untersuchungsverfahren in Verbindung mit klinischen oder pathologisch-anatomischen Untersuchungen oder epidemiologischen Anhaltspunkten, im Falle von Hausschweinen, wenn Brucella suis durch eine in Buchstabe a genannte Untersuchung, im Falle von Schafen und Ziegen, wenn Brucella melitensis durch eine in Buchstabe a genannte Untersuchung festgestellt ist;
+1. Brucellose
+
+a) im Falle von Rindern, wenn Brucella abortus durch
+
+aa) bakteriologische oder molekularbiologische Untersuchung oder
+
+bb) mindestens zwei unterschiedliche serologische Untersuchungsverfahren in Verbindung mit klinischen oder pathologisch-anatomischen Untersuchungen oder epidemiologischen Anhaltspunkten,
+
+b) im Falle von Hausschweinen, wenn Brucella suis durch eine in Buchstabe a genannte Untersuchung,
+
+c) im Falle von Schafen und Ziegen, wenn Brucella melitensis durch eine in Buchstabe a genannte Untersuchung
+
+festgestellt ist;
 
 2. Verdacht auf Brucellose, wenn das Ergebnis einer klinischen, pathologisch-anatomischen, bakteriologischen, molekularbiologischen oder serologischen Untersuchung in Verbindung mit epidemiologischen Anhaltspunkten den Ausbruch der Brucellose befürchten lässt.
 
@@ -39,6 +50,8 @@ Impfungen gegen die Brucellose der Rinder, Schweine, Schafe und Ziegen und Heilv
 
 2. eine amtliche Beobachtung
 
+anordnen.
+
 ### § 3a
 
 Die zuständige Behörde kann, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist,
@@ -50,6 +63,8 @@ Die zuständige Behörde kann, soweit dies aus Gründen der Tierseuchenbekämpfu
 3. für die Untersuchung eine in der vom Friedrich-Loeffler-Institut nach § 27 Absatz 5 Nummer 1 des Tiergesundheitsgesetzes herausgegebenen amtlichen Methodensammlung beschriebene Methode vorschreiben und
 
 4. das Alter festlegen, in dem die Rinder zu untersuchen sind.
+
+Satz 1 Nummer 1 bis 3 gilt für verendete, für die Seuche empfängliche Tiere sowie Aborte während des letzten Drittels der Trächtigkeit und Totgeburten dieser Tiere entsprechend.
 
 ### § 4
 
@@ -87,7 +102,13 @@ Der Tierhalter hat ansteckungsverdächtige Rinder, Schweine, Schafe oder Ziegen,
 
 4. Behälter, Gerätschaften und sonstige Gegenstände, die an Standorten, in oder auf denen sich seuchenverdächtige Tiere befinden, benutzt worden sind, nach näherer Anweisung der zuständigen Behörde zu reinigen und zu desinfizieren,
 
-5. sicherzustellen, dass die Rinder des Bestandes a)nicht aus dem Bestand verbracht werden undb)nicht gedeckt oder künstlich besamt werden. nicht aus dem Bestand verbracht werden und nicht gedeckt oder künstlich besamt werden.
+5. sicherzustellen, dass die Rinder des Bestandes
+
+a) nicht aus dem Bestand verbracht werden und
+
+b) nicht gedeckt oder künstlich besamt werden.
+
+Artikel 12 der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) (ABl. L 300 vom 14.11.2009, S. 1) in der jeweils geltenden Fassung bleibt unberührt.
 
 (2) Die zuständige Behörde kann, soweit Belange der Tierseuchenbekämpfung dies erfordern, in Bezug auf den Verdachtsbestand anordnen, dass
 
@@ -121,6 +142,8 @@ Der Tierhalter hat ansteckungsverdächtige Rinder, Schweine, Schafe oder Ziegen,
 
 2. für Pferde, Hunde und andere für die Seuche empfängliche Tiere, die mit Schweinen des Bestandes in demselben Stall oder an demselben Standort untergebracht sind oder waren,
 
+anordnen. Sie kann ferner die Einsendung von abgestoßenen oder abgestorbenen Früchten, totgeborenen Tieren oder Teilen davon sowie von Nachgeburtsteilen zur Untersuchung auf Brucellose anordnen.
+
 ### § 11
 
 (1) Ist bei Schweinen der Verdacht auf Brucellose amtlich festgestellt, so hat der Tierhalter des Verdachtsbestandes
@@ -131,7 +154,13 @@ Der Tierhalter hat ansteckungsverdächtige Rinder, Schweine, Schafe oder Ziegen,
 
 3. Behälter, Gerätschaften und sonstige Gegenstände, die an Standorten, in oder auf denen sich seuchenverdächtige Tiere befinden, benutzt worden sind, nach näherer Anweisung der zuständigen Behörde zu reinigen und zu desinfizieren,
 
-4. sicherzustellen, dass die Schweine des Bestandes a)nicht aus dem Bestand verbracht werden undb)nicht gedeckt oder künstlich besamt werden. nicht aus dem Bestand verbracht werden und nicht gedeckt oder künstlich besamt werden.
+4. sicherzustellen, dass die Schweine des Bestandes
+
+a) nicht aus dem Bestand verbracht werden und
+
+b) nicht gedeckt oder künstlich besamt werden.
+
+Artikel 13 der Verordnung (EG) Nr. 1069/2009 bleibt unberührt.
 
 (2) Die zuständige Behörde kann, soweit Belange der Tierseuchenbekämpfung dies erfordern, in Bezug auf den Verdachtsbestand anordnen, dass
 
@@ -145,9 +174,15 @@ Der Tierhalter hat ansteckungsverdächtige Rinder, Schweine, Schafe oder Ziegen,
 
 (3) Die zuständige Behörde kann Ausnahmen zulassen
 
-1. von Absatz 1 Satz 1 Nummer 4 Buchstabe a a)für über vier Monate alte Schweine, bei denen zwei nach Feststellung des Verdachts im Abstand von 28 Tagen entnommene Blutproben vor dem Verbringen im Rahmen einer Untersuchung im Sinne des § 1 Nummer 1 Buchstabe b mit negativem Ergebnis auf Brucellose untersucht worden sind,b)für Schweine, die unmittelbar zur Schlachtung verbracht werden, für über vier Monate alte Schweine, bei denen zwei nach Feststellung des Verdachts im Abstand von 28 Tagen entnommene Blutproben vor dem Verbringen im Rahmen einer Untersuchung im Sinne des § 1 Nummer 1 Buchstabe b mit negativem Ergebnis auf Brucellose untersucht worden sind, für Schweine, die unmittelbar zur Schlachtung verbracht werden,
+1. von Absatz 1 Satz 1 Nummer 4 Buchstabe a
+
+a) für über vier Monate alte Schweine, bei denen zwei nach Feststellung des Verdachts im Abstand von 28 Tagen entnommene Blutproben vor dem Verbringen im Rahmen einer Untersuchung im Sinne des § 1 Nummer 1 Buchstabe b mit negativem Ergebnis auf Brucellose untersucht worden sind,
+
+b) für Schweine, die unmittelbar zur Schlachtung verbracht werden,
 
 2. von Absatz 1 Satz 1 Nummer 4 Buchstabe b für die künstliche Besamung,
+
+soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
 ### § 11a
 
@@ -161,9 +196,17 @@ Der Tierhalter hat ansteckungsverdächtige Rinder, Schweine, Schafe oder Ziegen,
 
 Tritt in einem Gebiet die Brucellose der Schweine in größerem Umfang auf, so verbietet oder beschränkt die zuständige Behörde für die Dauer der Gefahr
 
-1. in dem gefährdeten Gebiet a)das Decken der Schweine anderer Tierhalter,b)den gemeinschaftlichen Weidegang der Schweine aus verschiedenen Beständen,c)Körveranstaltungen, Versteigerungen und Märkte von Schweinen sowie ähnliche Veranstaltungen; das Decken der Schweine anderer Tierhalter, den gemeinschaftlichen Weidegang der Schweine aus verschiedenen Beständen, Körveranstaltungen, Versteigerungen und Märkte von Schweinen sowie ähnliche Veranstaltungen;
+1. in dem gefährdeten Gebiet
+
+a) das Decken der Schweine anderer Tierhalter,
+
+b) den gemeinschaftlichen Weidegang der Schweine aus verschiedenen Beständen,
+
+c) Körveranstaltungen, Versteigerungen und Märkte von Schweinen sowie ähnliche Veranstaltungen;
 
 2. das Verbringen von Schweinen aus dem gefährdeten Gebiet, außer zur unverzüglichen Tötung,
+
+soweit dies zur Verhütung der Verbreitung der Brucellose erforderlich ist.
 
 ## Unterabschnitt 4: Besondere Schutzmaßregeln gegen die Brucellose der Schafe und Ziegen
 
@@ -177,6 +220,8 @@ Tritt in einem Gebiet die Brucellose der Schweine in größerem Umfang auf, so v
 
 2. für Pferde, Hunde und andere für die Seuche empfängliche Tiere, die mit Schafen oder Ziegen des Bestandes in demselben Stall oder an demselben Standort untergebracht sind oder waren,
 
+anordnen. Sie kann ferner die Einsendung von abgestoßenen oder abgestorbenen Früchten, totgeborenen Lämmern oder Teilen davon sowie von Nachgeburtsteilen zur Untersuchung auf Brucellose anordnen.
+
 ### § 14
 
 (1) Ist bei Schafen oder Ziegen der Verdacht auf Brucellose amtlich festgestellt, hat der Tierhalter des Verdachtsbestandes
@@ -189,7 +234,17 @@ Tritt in einem Gebiet die Brucellose der Schweine in größerem Umfang auf, so v
 
 4. Behälter, Gerätschaften und sonstige Gegenstände, die in Ställen oder an sonstigen Standorten, in oder auf denen sich seuchenverdächtige Schafe oder Ziegen befinden, benutzt worden sind, nach näherer Anweisung der zuständigen Behörde zu reinigen und zu desinfizieren,
 
-5. sicherzustellen, dass die Schafe und Ziegen des Bestandes a)nicht aus dem Bestand verbracht,b)nicht geschoren undc)nicht gedeckt oder künstlich besamtwerden. nicht aus dem Bestand verbracht, nicht geschoren und nicht gedeckt oder künstlich besamt
+5. sicherzustellen, dass die Schafe und Ziegen des Bestandes
+
+a) nicht aus dem Bestand verbracht,
+
+b) nicht geschoren und
+
+c) nicht gedeckt oder künstlich besamt
+
+werden.
+
+Artikel 12 der Verordnung (EG) Nr. 1069/2009 bleibt unberührt.
 
 (2) Die zuständige Behörde kann, soweit Belange der Tierseuchenbekämpfung dies erfordern, in Bezug auf den Verdachtsbestand anordnen, dass
 
@@ -223,6 +278,8 @@ Tritt in einem Gebiet die Brucellose der Schweine in größerem Umfang auf, so v
 
 3. bei einem Schaf oder einer Ziege durch den Nachweis von Brucella abortus oder Brucella suis,
 
+amtlich festgestellt, so kann die zuständige Behörde die bei der jeweiligen Tierart vorgesehenen Maßnahmen anordnen, soweit dies zur Tierseuchenbekämpfung erforderlich ist. Für die Aufhebung der Maßnahmen gilt § 17 Absatz 1 entsprechend.
+
 (2) Im Falle des Verdachtes oder des Ausbruchs von Brucella ovis bei einem Schaf kann die zuständige Behörde die für Schafe vorgesehenen Maßnahmen anordnen, soweit dies zur Tierseuchenbekämpfung erforderlich ist. Für die Aufhebung der Maßnahmen gilt § 17 Absatz 1 entsprechend.
 
 (3) Ist der Ausbruch der Brucellose oder der Verdacht auf Brucellose bei anderen als den in § 1 Nummer 1 bezeichneten Haustieren festgestellt, so kann die zuständige Behörde für die seuchenkranken und seuchenverdächtigen Tiere die gleichen Schutzmaßnahmen anordnen, die nach dieser Verordnung zum Schutz gegen die Brucellose der Rinder, Schweine, Schafe oder Ziegen vorgesehen sind, soweit dies zur Tierseuchenbekämpfung erforderlich ist. Für die Aufhebung der Maßnahmen gilt § 17 Absatz 1 entsprechend.
@@ -255,7 +312,17 @@ Tritt in einem Gebiet die Brucellose der Schweine in größerem Umfang auf, so v
 
 1. die Rinder, Schweine, Schafe oder Ziegen des betroffenen Bestandes verendet, getötet oder entfernt worden sind oder
 
-2. bei den im Bestand verbliebenen a)über zwölf Monate alten Rindern zwei im Abstand von drei Monaten entnommene Blutproben und bei den milchgebenden Rindern zwei zugleich entnommene Milchproben,b)über vier Monate alten Schweinen zwei im Abstand von sechs bis acht Wochen entnommene Blutproben,c)über sechs Monate alten Schafen und Ziegen zwei im Abstand von drei Monaten entnommene Blutprobenim Falle von Rindern und Schweinen nach Anlage C der Richtlinie 64/432/EWG und im Falle von Schafen und Ziegen nach Anhang C der Richtlinie 91/68/EWG mit negativem Ergebnis untersucht worden sind und bei diesen Tieren Erscheinungen, die den Ausbruch der Brucellose befürchten lassen, nicht festgestellt sind, über zwölf Monate alten Rindern zwei im Abstand von drei Monaten entnommene Blutproben und bei den milchgebenden Rindern zwei zugleich entnommene Milchproben, über vier Monate alten Schweinen zwei im Abstand von sechs bis acht Wochen entnommene Blutproben, über sechs Monate alten Schafen und Ziegen zwei im Abstand von drei Monaten entnommene Blutproben
+2. bei den im Bestand verbliebenen
+
+a) über zwölf Monate alten Rindern zwei im Abstand von drei Monaten entnommene Blutproben und bei den milchgebenden Rindern zwei zugleich entnommene Milchproben,
+
+b) über vier Monate alten Schweinen zwei im Abstand von sechs bis acht Wochen entnommene Blutproben,
+
+c) über sechs Monate alten Schafen und Ziegen zwei im Abstand von drei Monaten entnommene Blutproben
+
+im Falle von Rindern und Schweinen nach Anlage C der Richtlinie 64/432/EWG und im Falle von Schafen und Ziegen nach Anhang C der Richtlinie 91/68/EWG mit negativem Ergebnis untersucht worden sind und bei diesen Tieren Erscheinungen, die den Ausbruch der Brucellose befürchten lassen, nicht festgestellt sind,
+
+und eine Desinfektion nach näherer Anweisung der zuständigen Behörde und unter amtlicher Überwachung durchgeführt und von der zuständigen Behörde abgenommen worden ist. Die erste Blutprobe nach Satz 1 Nummer 2 darf frühestens drei Wochen nach Entfernung der seuchenkranken und seuchenverdächtigen Tiere, bei trächtigen Kühen außerdem frühestens drei Wochen nach dem Kalben entnommen werden.
 
 (3) Der Verdacht auf Brucellose hat sich als unbegründet erwiesen, wenn
 
@@ -278,6 +345,8 @@ Ein Rinderbestand, der sich im Inland befindet, das nach Artikel 2 Absatz 1 der 
 1. der Verdacht auf Brucellose im Bestand besteht oder
 
 2. Brucellose im Bestand amtlich festgestellt worden ist.
+
+In den Fällen des Verdachts auf Brucellose kann die zuständige Behörde für die Dauer der behördlichen Untersuchungen anstelle des Entzugs das Ruhen der amtlichen Anerkennung anordnen, soweit zu erwarten ist, dass über den Ausbruch der Brucellose in absehbarer Zeit behördlich entschieden werden kann.
 
 (2) Ist die amtliche Anerkennung nach Absatz 1 Satz 1 entzogen worden, erkennt die zuständige Behörde den Rinderbestand erneut amtlich als brucellosefrei an, soweit sich der Verdacht nach § 17 Absatz 3 als unbegründet erwiesen hat oder die Brucellose im Sinne des § 17 Absatz 2 erloschen ist.
 
@@ -306,6 +375,8 @@ Ein Schaf- oder Ziegenbestand, der sich im Inland befindet, das nach Artikel 2 d
 1. der Verdacht auf Brucellose im Bestand besteht oder
 
 2. Brucellose im Bestand amtlich festgestellt worden ist.
+
+In den Fällen des Verdachts auf Brucellose kann die zuständige Behörde für die Dauer der behördlichen Untersuchungen anstelle des Entzugs das Ruhen der amtlichen Anerkennung anordnen, soweit zu erwarten ist, dass über den Ausbruch der Brucellose in absehbarer Zeit behördlich entschieden werden kann.
 
 (2) Ist die amtliche Anerkennung nach Absatz 1 Satz 1 entzogen worden, erkennt die zuständige Behörde den Schaf- oder Ziegenbestand erneut amtlich als brucellosefrei an, soweit sich der Verdacht nach § 17 Absatz 3 als unbegründet erwiesen hat oder die Brucellose im Sinne des § 17 Absatz 2 erloschen ist.
 
@@ -345,17 +416,29 @@ Ordnungswidrig im Sinne des § 32 Absatz 2 Nummer 4 Buchstabe a des Tiergesundhe
 
 § 19 findet keine Anwendung, soweit die zuständige Behörde am 30. Mai 2017
 
-1. wegen des Verdachts auf Brucellose a)eine Untersuchung bei einem Rind des Bestandes oderb)sonstige Schutzmaßregeln im Hinblick auf den Rinderbestand angeordnet hat oder eine Untersuchung bei einem Rind des Bestandes oder sonstige Schutzmaßregeln im Hinblick auf den Rinderbestand angeordnet hat oder
+1. wegen des Verdachts auf Brucellose
+
+a) eine Untersuchung bei einem Rind des Bestandes oder
+
+b) sonstige Schutzmaßregeln im Hinblick auf den Rinderbestand angeordnet hat oder
 
 2. Brucellose in dem Rinderbestand amtlich festgestellt worden ist.
+
+Die zuständige Behörde erkennt den Rinderbestand amtlich als brucellosefrei an, soweit die Voraussetzungen nach § 20 Absatz 2 vorliegen.
 
 ### § 24a
 
 § 22 findet keine Anwendung, soweit die zuständige Behörde am 30. Mai 2017
 
-1. wegen des Verdachts auf Brucellose a)eine Untersuchung bei einem Schaf oder einer Ziege des Bestandes oderb)sonstige Schutzmaßregeln im Hinblick auf den Schaf- oder Ziegenbestand angeordnet hat oder eine Untersuchung bei einem Schaf oder einer Ziege des Bestandes oder sonstige Schutzmaßregeln im Hinblick auf den Schaf- oder Ziegenbestand angeordnet hat oder
+1. wegen des Verdachts auf Brucellose
+
+a) eine Untersuchung bei einem Schaf oder einer Ziege des Bestandes oder
+
+b) sonstige Schutzmaßregeln im Hinblick auf den Schaf- oder Ziegenbestand angeordnet hat oder
 
 2. Brucellose in dem Schaf- oder Ziegenbestand amtlich festgestellt worden ist.
+
+Die zuständige Behörde erkennt den Schaf- oder Ziegenbestand amtlich als brucellosefrei an, soweit die Voraussetzungen nach § 22a Absatz 2 vorliegen.
 
 ### § 25
 

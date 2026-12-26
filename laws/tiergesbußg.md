@@ -2,7 +2,7 @@
 
 **Abkürzung:** TierGesBußG
 **Ausfertigungsdatum:** 2024-12-08
-**Stand:** Änderung durch Art. 4 G v. 4.3.2026 I Nr. 60 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
+**Hinweis:** Änderung durch Art. 4 G v. 4.3.2026 I Nr. 60 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -16,7 +16,13 @@ Dieses Gesetz regelt Ordnungswidrigkeiten nach dem unmittelbar geltenden Tierges
 
 (1) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 576/2013 in Verbindung mit Artikel 277 der Verordnung (EU) 2016/429 verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen a)Artikel 6 Buchstabe a, b oder d oder Artikel 10 Absatz 1 Buchstabe a, b, c oder e oderb)Artikel 10 Absatz 2 in Verbindung mit Artikel 34 Absatz 3 in Verbindung mit einer Rechtsverordnung nach Absatz 2 in Verbindung mit Artikel 13 Absatz 1 in Verbindung mit Anhang II Teil 1 der Durchführungsverordnung (EU) Nr. 577/2013ein Heimtier verbringt, Artikel 6 Buchstabe a, b oder d oder Artikel 10 Absatz 1 Buchstabe a, b, c oder e oder Artikel 10 Absatz 2 in Verbindung mit Artikel 34 Absatz 3 in Verbindung mit einer Rechtsverordnung nach Absatz 2 in Verbindung mit Artikel 13 Absatz 1 in Verbindung mit Anhang II Teil 1 der Durchführungsverordnung (EU) Nr. 577/2013
+1. entgegen
+
+a) Artikel 6 Buchstabe a, b oder d oder Artikel 10 Absatz 1 Buchstabe a, b, c oder e oder
+
+b) Artikel 10 Absatz 2 in Verbindung mit Artikel 34 Absatz 3 in Verbindung mit einer Rechtsverordnung nach Absatz 2 in Verbindung mit Artikel 13 Absatz 1 in Verbindung mit Anhang II Teil 1 der Durchführungsverordnung (EU) Nr. 577/2013
+
+ein Heimtier verbringt,
 
 2. entgegen Artikel 22 Absatz 1 einen dort genannten Ausweis nicht richtig oder nicht vollständig ausstellt,
 
@@ -38,13 +44,49 @@ Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2016/429 verstößt, indem
 
 3. entgegen Artikel 84 Absatz 2, Artikel 87 Absatz 2, Artikel 90 Absatz 2 oder Artikel 96 Absatz 2 eine Behörde nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach Eintritt einer Änderung oder nach Einstellung oder Ende der Tätigkeit informiert,
 
-4. entgegen a)Artikel 102 Absatz 1 Satz 1 Buchstabe a, b, d, e oder f, jeweils in Verbindung mit Satz 2,b)Artikel 103 Absatz 1 Buchstabe a, b, c, e oder f,c)Artikel 104 Absatz 1 Satz 1 in Verbindung mit Satz 2,d)Artikel 105 Absatz 1 Satz 1 Buchstabe a, b, d oder e, jeweils in Verbindung mit Satz 2, odere)Artikel 186 Absatz 1 Satz 1 Buchstabe a, b, d, e oder f, jeweils in Verbindung mit Satz 2eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt, Artikel 102 Absatz 1 Satz 1 Buchstabe a, b, d, e oder f, jeweils in Verbindung mit Satz 2, Artikel 103 Absatz 1 Buchstabe a, b, c, e oder f, Artikel 104 Absatz 1 Satz 1 in Verbindung mit Satz 2, Artikel 105 Absatz 1 Satz 1 Buchstabe a, b, d oder e, jeweils in Verbindung mit Satz 2, oder Artikel 186 Absatz 1 Satz 1 Buchstabe a, b, d, e oder f, jeweils in Verbindung mit Satz 2
+4. entgegen
 
-5. entgegen a)Artikel 102 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oderb)Artikel 103 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Buchstabe a, b, c, e oder f oder Buchstabe d in Verbindung mit Artikel 162 Absatz 1eine Aufzeichnung oder ein Dokument nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt, Artikel 102 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oder Artikel 103 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Buchstabe a, b, c, e oder f oder Buchstabe d in Verbindung mit Artikel 162 Absatz 1
+a) Artikel 102 Absatz 1 Satz 1 Buchstabe a, b, d, e oder f, jeweils in Verbindung mit Satz 2,
 
-6. entgegen a)Artikel 102 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1,b)Artikel 103 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Buchstabe a, b, c, e oder f oder Buchstabe d in Verbindung mit Artikel 162 Absatz 1,c)Artikel 104 Absatz 3 in Verbindung mit Absatz 1 Satz 1,d)Artikel 105 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d oder e oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 odere)Artikel 186 Absatz 3 Buchstabe c in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 208 Absatz 1 oder 2eine Aufzeichnung oder ein Dokument nicht oder nicht für die vorgeschriebene Dauer aufbewahrt, Artikel 102 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1, Artikel 103 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Buchstabe a, b, c, e oder f oder Buchstabe d in Verbindung mit Artikel 162 Absatz 1, Artikel 104 Absatz 3 in Verbindung mit Absatz 1 Satz 1, Artikel 105 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d oder e oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oder Artikel 186 Absatz 3 Buchstabe c in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 208 Absatz 1 oder 2
+b) Artikel 103 Absatz 1 Buchstabe a, b, c, e oder f,
 
-7. entgegen a)Artikel 105 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d oder e oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oderb)Artikel 186 Absatz 3 Satz 1 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 208 Absatz 1 oder 2eine Aufzeichnung oder ein Dokument nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach einer Anfrage zur Verfügung stellt, Artikel 105 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d oder e oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oder Artikel 186 Absatz 3 Satz 1 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 208 Absatz 1 oder 2
+c) Artikel 104 Absatz 1 Satz 1 in Verbindung mit Satz 2,
+
+d) Artikel 105 Absatz 1 Satz 1 Buchstabe a, b, d oder e, jeweils in Verbindung mit Satz 2, oder
+
+e) Artikel 186 Absatz 1 Satz 1 Buchstabe a, b, d, e oder f, jeweils in Verbindung mit Satz 2
+
+eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,
+
+5. entgegen
+
+a) Artikel 102 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oder
+
+b) Artikel 103 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Buchstabe a, b, c, e oder f oder Buchstabe d in Verbindung mit Artikel 162 Absatz 1
+
+eine Aufzeichnung oder ein Dokument nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
+
+6. entgegen
+
+a) Artikel 102 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1,
+
+b) Artikel 103 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Buchstabe a, b, c, e oder f oder Buchstabe d in Verbindung mit Artikel 162 Absatz 1,
+
+c) Artikel 104 Absatz 3 in Verbindung mit Absatz 1 Satz 1,
+
+d) Artikel 105 Absatz 3 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d oder e oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oder
+
+e) Artikel 186 Absatz 3 Buchstabe c in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 208 Absatz 1 oder 2
+
+eine Aufzeichnung oder ein Dokument nicht oder nicht für die vorgeschriebene Dauer aufbewahrt,
+
+7. entgegen
+
+a) Artikel 105 Absatz 3 Buchstabe a in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d oder e oder Buchstabe c in Verbindung mit Artikel 143 Absatz 1 oder 2 Unterabsatz 1 oder
+
+b) Artikel 186 Absatz 3 Satz 1 Buchstabe b in Verbindung mit Absatz 1 Satz 1 Buchstabe a, b, d, e oder f oder Buchstabe c in Verbindung mit Artikel 208 Absatz 1 oder 2
+
+eine Aufzeichnung oder ein Dokument nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach einer Anfrage zur Verfügung stellt,
 
 8. entgegen Artikel 112 Buchstabe c Ziffer ii nicht sicherstellt, dass ein Identifizierungsdokument mitgeführt wird,
 
@@ -56,7 +98,31 @@ Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2016/429 verstößt, indem
 
 12. entgegen Artikel 124 Absatz 2 Buchstabe a Ziffer i oder ii ein dort genanntes Landtier verbringt oder in Empfang nimmt,
 
-13. entgegen Artikel 124 Absatz 2 Buchstabe b in Verbindung mit a)Artikel 112 aa)Buchstabe a in Verbindung mit Artikel 38 Absatz 1 der Delegierten Verordnung (EU) 2019/2035,bb)Buchstabe b in Verbindung mit Artikel 44 der Delegierten Verordnung (EU) 2019/2035 odercc)Buchstabe c,b)Artikel 113 Absatz 1 aa)Buchstabe a in Verbindung mit Artikel 45 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oderbb)Buchstabe b in Verbindung mit Artikel 50 der Delegierten Verordnung (EU) 2019/2035,c)Artikel 114 Absatz 1 Buchstabe c in Verbindung mit Artikel 65 Absatz 1 der Delegierten Verordnung (EU) 2019/2035 oderd)Artikel 115 aa)Buchstabe a in Verbindung mit Artikel 52 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oderbb)Buchstabe b in Verbindung mit Artikel 57 der Delegierten Verordnung (EU) 2019/2035ein dort genanntes Landtier verbringt oder in Empfang nimmt, Artikel 112 aa)Buchstabe a in Verbindung mit Artikel 38 Absatz 1 der Delegierten Verordnung (EU) 2019/2035,bb)Buchstabe b in Verbindung mit Artikel 44 der Delegierten Verordnung (EU) 2019/2035 odercc)Buchstabe c, Buchstabe a in Verbindung mit Artikel 38 Absatz 1 der Delegierten Verordnung (EU) 2019/2035, Buchstabe b in Verbindung mit Artikel 44 der Delegierten Verordnung (EU) 2019/2035 oder Buchstabe c, Artikel 113 Absatz 1 aa)Buchstabe a in Verbindung mit Artikel 45 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oderbb)Buchstabe b in Verbindung mit Artikel 50 der Delegierten Verordnung (EU) 2019/2035, Buchstabe a in Verbindung mit Artikel 45 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oder Buchstabe b in Verbindung mit Artikel 50 der Delegierten Verordnung (EU) 2019/2035, Artikel 114 Absatz 1 Buchstabe c in Verbindung mit Artikel 65 Absatz 1 der Delegierten Verordnung (EU) 2019/2035 oder Artikel 115 aa)Buchstabe a in Verbindung mit Artikel 52 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oderbb)Buchstabe b in Verbindung mit Artikel 57 der Delegierten Verordnung (EU) 2019/2035 Buchstabe a in Verbindung mit Artikel 52 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oder Buchstabe b in Verbindung mit Artikel 57 der Delegierten Verordnung (EU) 2019/2035
+13. entgegen Artikel 124 Absatz 2 Buchstabe b in Verbindung mit
+
+a) Artikel 112
+
+aa) Buchstabe a in Verbindung mit Artikel 38 Absatz 1 der Delegierten Verordnung (EU) 2019/2035,
+
+bb) Buchstabe b in Verbindung mit Artikel 44 der Delegierten Verordnung (EU) 2019/2035 oder
+
+cc) Buchstabe c,
+
+b) Artikel 113 Absatz 1
+
+aa) Buchstabe a in Verbindung mit Artikel 45 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oder
+
+bb) Buchstabe b in Verbindung mit Artikel 50 der Delegierten Verordnung (EU) 2019/2035,
+
+c) Artikel 114 Absatz 1 Buchstabe c in Verbindung mit Artikel 65 Absatz 1 der Delegierten Verordnung (EU) 2019/2035 oder
+
+d) Artikel 115
+
+aa) Buchstabe a in Verbindung mit Artikel 52 Absatz 1 oder 2 der Delegierten Verordnung (EU) 2019/2035 oder
+
+bb) Buchstabe b in Verbindung mit Artikel 57 der Delegierten Verordnung (EU) 2019/2035
+
+ein dort genanntes Landtier verbringt oder in Empfang nimmt,
 
 14. entgegen Artikel 127 Absatz 1 Buchstabe c oder Artikel 158 Absatz 1 Buchstabe b eine Behörde nicht, nicht richtig, nicht vollständig oder nicht unverzüglich nach Überprüfung der Landtiere oder des Zuchtmaterials informiert,
 
@@ -118,7 +184,25 @@ Ordnungswidrig handelt, wer gegen die Delegierte Verordnung (EU) 2019/2035 verst
 
 3. entgegen Artikel 22, Artikel 23 Absatz 1, 2, 4 oder 5 Buchstabe b, Artikel 24, Artikel 25, Artikel 26, Artikel 27, Artikel 28, Artikel 29, Artikel 30, Artikel 31, Artikel 32, Artikel 33, Artikel 34, Artikel 35, Artikel 36 oder Artikel 37 eine Aufzeichnung nicht, nicht richtig oder nicht vollständig macht,
 
-4. entgegen a)Artikel 38 Absatz 1 Buchstabe a oder b, jeweils in Verbindung mit Artikel 13 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,b)Artikel 45 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 14 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,c)Artikel 52 Absatz 1 in Verbindung mit Artikel 15 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,d)Artikel 58 Absatz 1 oder 2 Buchstabe a,e)Artikel 73 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 16 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,f)Artikel 76 Absatz 1,g)Artikel 81 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 17 Absatz 1 der Durchführungsverordnung (EU) 2021/520, oderh)Artikel 83nicht sicherstellt, dass ein Rind, ein Schaf, eine Ziege, ein Schwein, ein Equide, ein Camelidae, ein Cervidae oder ein Papageienvogel gekennzeichnet wird, Artikel 38 Absatz 1 Buchstabe a oder b, jeweils in Verbindung mit Artikel 13 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520, Artikel 45 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 14 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520, Artikel 52 Absatz 1 in Verbindung mit Artikel 15 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520, Artikel 58 Absatz 1 oder 2 Buchstabe a, Artikel 73 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 16 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520, Artikel 76 Absatz 1, Artikel 81 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 17 Absatz 1 der Durchführungsverordnung (EU) 2021/520, oder Artikel 83
+4. entgegen
+
+a) Artikel 38 Absatz 1 Buchstabe a oder b, jeweils in Verbindung mit Artikel 13 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,
+
+b) Artikel 45 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 14 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,
+
+c) Artikel 52 Absatz 1 in Verbindung mit Artikel 15 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,
+
+d) Artikel 58 Absatz 1 oder 2 Buchstabe a,
+
+e) Artikel 73 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 16 Absatz 1 Satz 2 der Durchführungsverordnung (EU) 2021/520,
+
+f) Artikel 76 Absatz 1,
+
+g) Artikel 81 Absatz 1 oder 2, jeweils in Verbindung mit Artikel 17 Absatz 1 der Durchführungsverordnung (EU) 2021/520, oder
+
+h) Artikel 83
+
+nicht sicherstellt, dass ein Rind, ein Schaf, eine Ziege, ein Schwein, ein Equide, ein Camelidae, ein Cervidae oder ein Papageienvogel gekennzeichnet wird,
 
 5. entgegen Artikel 38 Absatz 1 Buchstabe c, Artikel 45 Absatz 3 Buchstabe b, Artikel 52 Absatz 2 Buchstabe b, Artikel 58 Absatz 2 Buchstabe b oder Artikel 73 Absatz 3 Buchstabe b nicht sicherstellt, dass ein Identifizierungsmittel nicht entfernt, verändert oder ersetzt wird,
 
@@ -264,7 +348,9 @@ Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfzigtausend Euro geah
 
 Verweisungen in diesem Gesetz auf Vorschriften in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union beziehen sich auf die in der Anlage angegebenen Fassungen.
 
-### Anlage — (zu § 14)
+### Anlage — (zu § 14) Fundstellenverzeichnis der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union
+
+(Fundstelle: BGBl. 2024 I Nr. 405, S. 8 - 9)
 
 1. Verordnung (EU) Nr. 576/2013 des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die Verbringung von Heimtieren zu anderen als Handelszwecken und zur Aufhebung der Verordnung (EG) Nr. 998/2003 (ABl. L 178 vom 28.6.2013, S. 1; L 115 vom 6.5.2015, S. 43), die zuletzt durch die Delegierte Verordnung (EU) 2024/822 (ABl. L, 2024/822, 6.3.2024) geändert worden ist,
 

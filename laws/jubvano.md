@@ -1,5 +1,4 @@
-# Ausführungsanordnung zur Verordnung über die Gewährung von
-Jubiläumszuwendungen an Beamte und Richter des Bundes
+# Ausführungsanordnung zur Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes
 
 **Abkürzung:** JubVAnO
 **Ausfertigungsdatum:** 1978-09-07
@@ -9,6 +8,22 @@ Jubiläumszuwendungen an Beamte und Richter des Bundes
 ### 1.
 
 (1) Auf Grund des § 8 Abs. 1 letzter Halbsatz und des § 9 der Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes in der Fassung der Bekanntmachung vom 7. Mai 1965 (BGBl. I S. 410) übertrage ich
+
+dem Präsidenten des Bundesgerichtshofes in Karlsruhe,
+
+dem Generalbundesanwalt beim Bundesgerichtshof in Karlsruhe,
+
+dem Präsidenten des Bundesverwaltungsgerichts in Berlin,
+
+dem Präsidenten des Bundesfinanzhofs in München,
+
+dem Präsidenten des Bundespatentgerichts in München,
+
+dem Präsidenten des Deutschen Patentamts in München,
+
+dem Präsidenten des Bundesdisziplinargerichts in Frankfurt
+
+die Ausübung der Befugnis zur Gewährung von Jubiläumszuwendungen an Beamte und Richter sowie die Entscheidung über die Versagung der Zuwendungen je für seinen Geschäftsbereich.
 
 (2)
 

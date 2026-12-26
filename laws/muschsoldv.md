@@ -2,7 +2,8 @@
 
 **Abkürzung:** MuSchSoldV
 **Ausfertigungsdatum:** 1990-12-21
-**Stand:** Neugefasst durch Bek. v. 18.11.2004 I 2858;
+**Stand:** zuletzt geändert durch Art. 4 G v. 24.2.2025 I Nr. 59
+**Hinweis:** Neugefasst durch Bek. v. 18.11.2004 I 2858;
 
 ---
 
@@ -52,11 +53,15 @@ Eine Soldatin darf während der Schwangerschaft nicht zu Dienstleistungen herang
 
 3. wenn vor Ablauf von acht Wochen nach der Entbindung bei dem Kind eine Behinderung im Sinne von § 2 Absatz 1 Satz 1 des Neunten Buches Sozialgesetzbuch ärztlich festgestellt wird.
 
+Bei vorzeitiger Entbindung verlängert sich die Schutzfrist nach der Entbindung nach Satz 1 oder nach Satz 2 um den Zeitraum der Verkürzung der Schutzfrist vor der Entbindung nach Absatz 1 Satz 4. Nach Satz 2 Nummer 3 verlängert sich die Schutzfrist nach der Entbindung nur, wenn die Frau dies beantragt. Satz 2 gilt nicht bei einer Totgeburt.
+
 (3) Die Soldatin darf nach dem Tod ihres Kindes bereits nach Ablauf der ersten zwei Wochen nach der Entbindung zur Dienstleistung herangezogen werden, wenn
 
 1. die Frau dies ausdrücklich verlangt und
 
 2. nach ärztlichem Zeugnis nichts dagegen spricht.
+
+Sie kann ihre Erklärung nach Satz 1 Nummer 1 jederzeit mit Wirkung für die Zukunft widerrufen.
 
 (4) Bei einer Fehlgeburt darf die Frau nicht zur Dienstleistung herangezogen werden, soweit sie sich nicht ausdrücklich dazu bereit erklärt,
 
@@ -65,6 +70,8 @@ Eine Soldatin darf während der Schwangerschaft nicht zu Dienstleistungen herang
 2. bis zum Ablauf von sechs Wochen bei einer Fehlgeburt ab der 17. Schwangerschaftswoche oder
 
 3. bis zum Ablauf von acht Wochen bei einer Fehlgeburt ab der 20. Schwangerschaftswoche.
+
+Sie kann ihre Erklärung nach Satz 1 jederzeit mit Wirkung für die Zukunft widerrufen. Die Absätze 1 bis 3 gelten nicht.
 
 (5) Eine Soldatin, die in den ersten Monaten nach der Entbindung nach ärztlichem Zeugnis nicht voll dienstfähig ist, darf nicht zu einem ihre Leistungsfähigkeit übersteigenden Dienst herangezogen werden.
 

@@ -1,6 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze 25. Jahrestag der Verkündung des Grundgesetzes für
-die Bundesrepublik Deutschland am 23. Mai 1949)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze 25. Jahrestag der Verkündung des Grundgesetzes für die Bundesrepublik Deutschland am 23. Mai 1949)
 
 **Abkürzung:** Münz5DMBek 1974-04
 **Ausfertigungsdatum:** 1974-04-19
@@ -21,12 +19,30 @@ die Bundesrepublik Deutschland am 23. Mai 1949)
 
 (6) Die Bildseite zeigt als Symbol des föderalistischen Prinzips 11 Wappenfelder und ihre Verflechtung als Ausdruck der Beteiligung der Länder. Die Jahreszahlen 1949 und 1974 sind unterhalb und oberhalb der bildlichen Darstellung angebracht. Die Umschrift lautet:
 
+"25 JAHRE GRUNDGESETZ DER BUNDESREPUBLIK DEUTSCHLAND".
+
+(7) Die Wertseite trägt als beherrschendes Motiv den Bundesadler, so wie er im Plenarsaal des Bundestages dargestellt ist mit der Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND 5 DEUTSCHE MARK".
+
+Die in 19 und 74 geteilte Jahreszahl ist unterhalb des Adlers beiderseits des oberen Teils der Wertziffer 5 angebracht.
+
 (8) Das Münzzeichen "F" der Staatlichen Münze Stuttgart befindet sich in dem Bogen der Wertziffer 5.
 
 (9) Der glatte Münzrand trägt die vertiefte Inschrift:
+
+"DIE MENSCHENWÜRDE IST UNANTASTBAR".
+
+Zwischen Anfang und Ende der Inschrift ist eine Arabeske eingeprägt.
 
 (10) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1974, 923

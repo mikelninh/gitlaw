@@ -14,9 +14,9 @@
 
 (1) In bürgerlichen Rechtsstreitigkeiten, die Ansprüche und Rechtsverhältnisse einer Vielzahl von Verbrauchern gegen einen Unternehmer betreffen, können klageberechtigte Stellen folgende Verbandsklagen gegen Unternehmer erheben:
 
-1.
+1. Abhilfeklagen und
 
-2.
+2. Musterfeststellungsklagen.
 
 (2) Kleine Unternehmen gelten als Verbraucher im Sinne dieses Gesetzes. Kleine Unternehmen sind solche, die weniger als 10 Personen beschäftigen und deren Jahresumsatz oder Jahresbilanz 2 Millionen Euro nicht übersteigt.
 
@@ -26,13 +26,13 @@
 
 (1) Klageberechtigte Stellen für Verbandsklagen sind
 
-1.
+1. qualifizierte Verbraucherverbände, die
 
-a)
+a) in der Liste nach § 4 des Unterlassungsklagengesetzes eingetragen sind und
 
-b)
+b) nicht mehr als 5 Prozent ihrer finanziellen Mittel durch Zuwendungen von Unternehmen beziehen, sowie
 
-2.
+2. qualifizierte Einrichtungen aus anderen Mitgliedstaaten der Europäischen Union, die in dem Verzeichnis der Europäischen Kommission nach Artikel 5 Absatz 1 Satz 4 der Richtlinie (EU) 2020/1828 des Europäischen Parlaments und des Rates vom 25. November 2020 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG (ABl. L 409 vom 4.12.2020, S. 1) eingetragen sind.
 
 (2) Bestehen ernsthafte Zweifel daran, dass die Voraussetzung nach Absatz 1 Nummer 1 Buchstabe b vorliegt, so verlangt das Gericht vom Kläger die Offenlegung seiner finanziellen Mittel.
 
@@ -44,29 +44,33 @@ b)
 
 (2) Regelungen in Rechtsakten der Europäischen Union bleiben unberührt. Regelungen in völkerrechtlichen Vereinbarungen, soweit sie unmittelbar anwendbares innerstaatliches Recht sind, gehen den Vorschriften dieses Gesetzes vor.
 
-(3) Die Landesregierungen können durch Rechtsverordnung einem Oberlandesgericht die Entscheidung und Verhandlung für die Bezirke mehrerer Oberlandesgerichte oder dem Obersten Landesgericht zuweisen, sofern Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf ihre Landesjustizverwaltung übertragen.
+(3) Die Landesregierungen können durch Rechtsverordnung einem Oberlandesgericht die Entscheidung und Verhandlung für die Bezirke mehrerer Oberlandesgerichte oder dem Obersten Landesgericht zuweisen, sofern
 
-1.
+1. in dem Land mehrere Oberlandesgerichte errichtet sind und
 
-2.
+2. die Zuweisung für das Verbandsklageverfahren förderlich ist.
+
+Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf ihre Landesjustizverwaltung übertragen.
 
 ### § 4 — Verbraucherquorum; Finanzierung
 
-(1) Eine Verbandsklage ist nur zulässig, wenn die klageberechtigte Stelle nachvollziehbar darlegt, dass Im Fall des § 7 Absatz 1 ist die Gesamtzahl der von der gemeinschaftlichen Klage betroffenen Verbraucher maßgeblich.
+(1) Eine Verbandsklage ist nur zulässig, wenn die klageberechtigte Stelle nachvollziehbar darlegt, dass
 
-1.
+1. von der Abhilfeklage Ansprüche von mindestens 50 Verbrauchern betroffen sein können oder
 
-2.
+2. von den Feststellungszielen der Musterfeststellungsklage die Ansprüche oder Rechtsverhältnisse von mindestens 50 Verbrauchern abhängen können.
+
+Im Fall des § 7 Absatz 1 ist die Gesamtzahl der von der gemeinschaftlichen Klage betroffenen Verbraucher maßgeblich.
 
 (2) Eine Verbandsklage ist unzulässig, wenn sie von einem Dritten finanziert wird,
 
-1.
+1. der ein Wettbewerber des verklagten Unternehmers ist,
 
-2.
+2. der vom verklagten Unternehmer abhängig ist,
 
-3.
+3. dem ein wirtschaftlicher Anteil an der vom verklagten Unternehmer zu erbringenden Leistung von mehr als 10 Prozent versprochen ist oder
 
-4.
+4. von dem zu erwarten ist, dass er die Prozessführung der klageberechtigten Stelle, einschließlich Entscheidungen über Vergleiche, zu Lasten der Verbraucher beeinflussen wird.
 
 (3) Mit Klageeinreichung hat die klageberechtigte Stelle dem Gericht die Herkunft der Mittel, mit denen die Klage finanziert wird, offenzulegen. Wird die Klage durch einen Dritten finanziert, sind darüber hinaus die mit dem finanzierenden Dritten getroffenen Vereinbarungen offenzulegen. Dies gilt auch in den Fällen, in denen die Finanzierung der Klage erst nach Klageeinreichung erfolgt.
 
@@ -74,17 +78,17 @@ b)
 
 (1) Die Klageschrift, mit der eine Verbandsklage erhoben wird, muss Folgendes enthalten:
 
-1.
+1. die Angabe und den Nachweis, dass der Kläger eine klageberechtigte Stelle ist,
 
-2.
+2. die nachvollziehbare Darlegung, dass
 
-a)
+a) von der Abhilfeklage Ansprüche von mindestens 50 Verbrauchern betroffen sein können oder
 
-b)
+b) von den Feststellungszielen der Musterfeststellungsklage die Ansprüche oder Rechtsverhältnisse von mindestens 50 Verbrauchern abhängen können,
 
-3.
+3. die Angabe des Werts des Streitgegenstands und
 
-4.
+4. die Angabe, ob ein Dritter die Verbandsklage finanziert, sowie gegebenenfalls den Namen des Dritten.
 
 (2) Die Klageschrift soll für den Zweck der Bekanntmachung im Verbandsklageregister eine kurze Darstellung des Lebenssachverhalts enthalten, aus dem die geltend gemachten Ansprüche von Verbrauchern hergeleitet werden.
 
@@ -92,7 +96,7 @@ b)
 
 ### § 6 — Offenlegung von Beweismitteln; Androhung und Festsetzung von Ordnungsgeld
 
-(1) Ordnet das Gericht die Vorlage einer Urkunde oder sonstiger Unterlagen (§ 142 der Zivilprozessordnung), die Vorlage von Akten (§ 143 der Zivilprozessordnung) oder die Vorlage eines Gegenstandes (§ 144 der Zivilprozessordnung) an, so kann es der vorlagepflichtigen Partei für den Fall, dass diese der Anordnung nicht nachkommt, die Festsetzung eines Ordnungsgelds in Höhe von bis zu 250 000 Euro androhen.
+(1) Ordnet das Gericht die Vorlage einer Urkunde oder sonstiger Unterlagen (§ 142 der Zivilprozessordnung), die Vorlage von Akten (§ 143 der Zivilprozessordnung) oder die Vorlage eines Gegenstandes (§ 144 der Zivilprozessordnung) an, so kann es der vorlagepflichtigen Partei für den Fall, dass diese der Anordnung nicht nachkommt, die Festsetzung eines Ordnungsgelds in Höhe von bis zu 250 000 Euro androhen.
 
 (2) Kommt die vorlagepflichtige Partei der gerichtlichen Anordnung trotz Androhung eines Ordnungsgelds nicht nach, so ist das angedrohte Ordnungsgeld durch Beschluss festzusetzen. Das Ordnungsgeld kann erneut festgesetzt werden, wenn die vorlagepflichtige Partei der gerichtlichen Anordnung wiederholt nicht nachkommt.
 
@@ -132,13 +136,15 @@ Ab Anhängigkeit einer Verbandsklage kann gegen denselben Unternehmer keine weit
 
 ### § 12 — Informationspflichten
 
-(1) Die klageberechtigte Stelle ist verpflichtet, auf ihrer Internetseite zu informieren über: Auf der Internetseite ist ferner darüber zu informieren, dass Verbraucher nur dann von den Wirkungen einer Verbandsklage erfasst werden, wenn sie Ansprüche oder Rechtsverhältnisse, die Gegenstand der Verbandsklage sind, zur Eintragung in das Verbandsklageregister anmelden.
+(1) Die klageberechtigte Stelle ist verpflichtet, auf ihrer Internetseite zu informieren über:
 
-1.
+1. Verbandsklagen, die sie erheben will,
 
-2.
+2. Verbandsklagen, die sie bereits erhoben hat, und
 
-3.
+3. den Verfahrensstand der Verbandsklagen.
+
+Auf der Internetseite ist ferner darüber zu informieren, dass Verbraucher nur dann von den Wirkungen einer Verbandsklage erfasst werden, wenn sie Ansprüche oder Rechtsverhältnisse, die Gegenstand der Verbandsklage sind, zur Eintragung in das Verbandsklageregister anmelden.
 
 (2) Wird ein Verfahren über eine Verbandsklage durch unanfechtbaren Beschluss, unanfechtbares Urteil oder durch einen Vergleich nach § 9 beendet, so ist der Beschluss, das Urteil oder der Vergleich in veröffentlichungsfähiger anonymisierter Form ab dem Zeitpunkt der Beendigung des Verfahrens mindestens sechs Monate auf der Internetseite der klageberechtigten Stelle zu veröffentlichen.
 
@@ -150,9 +156,9 @@ Ab Anhängigkeit einer Verbandsklage kann gegen denselben Unternehmer keine weit
 
 (2) Die §§ 66 bis 74 der Zivilprozessordnung sind nicht anzuwenden im Verhältnis zwischen den Parteien der Verbandsklage und denjenigen Verbrauchern, die
 
-1.
+1. einen Anspruch oder ein Rechtsverhältnis zum Verbandsklageregister angemeldet haben oder
 
-2.
+2. behaupten, entweder einen Anspruch gegen den verklagten Unternehmer zu haben oder von ihm in Anspruch genommen zu werden oder zu ihm in einem Rechtsverhältnis zu stehen.
 
 (3) § 128 Absatz 2 sowie die §§ 306 und 307 Satz 2 der Zivilprozessordnung sind nicht anzuwenden.
 
@@ -168,9 +174,9 @@ Mit der Abhilfeklage begehrt die klageberechtigte Stelle die Verurteilung des Un
 
 (1) Die Abhilfeklage ist nur zulässig, wenn die von der Klage betroffenen Ansprüche von Verbrauchern im Wesentlichen gleichartig sind. Das ist der Fall, wenn
 
-1.
+1. die Ansprüche auf demselben Sachverhalt oder auf einer Reihe im Wesentlichen vergleichbarer Sachverhalte beruhen und
 
-2.
+2. für die Ansprüche die im Wesentlichen gleichen Tatsachen- und Rechtsfragen entscheidungserheblich sind.
 
 (2) Die Klageschrift muss Angaben zur Gleichartigkeit der betroffenen Ansprüche von Verbrauchern enthalten. Beantragt die klageberechtigte Stelle die Verurteilung des Unternehmers zur Zahlung eines kollektiven Gesamtbetrags, so muss die Klageschrift auch die Höhe des einzelnen Verbraucheranspruchs angeben, wenn alle Ansprüche der betroffenen Verbraucher der Höhe nach gleich sind. Andernfalls soll die Methode angegeben werden, nach der sich die Höhe der jeweiligen einzelnen Ansprüche der betroffenen Verbraucher berechnen lässt.
 
@@ -180,19 +186,23 @@ Mit der Abhilfeklage begehrt die klageberechtigte Stelle die Verurteilung des Un
 
 (1) Hält das Gericht eine Abhilfeklage, die auf Zahlung eines kollektiven Gesamtbetrags oder auf die Verurteilung zu einer anderen Leistung als zur Zahlung gerichtet ist, dem Grunde nach für begründet, so erlässt es ein Abhilfegrundurteil. Wird die Leistung an namentlich benannte Verbraucher begehrt, entscheidet das Gericht im Fall einer Verurteilung zur Zahlung durch Urteil. Hält das Gericht die Abhilfeklage für unzulässig oder unbegründet, weist es die Klage durch Urteil ab.
 
-(2) Die Urteilsformel eines Abhilfegrundurteils enthält folgende Angaben: Wird mit der Abhilfeklage ein kollektiver Gesamtbetrag geltend gemacht, so enthält die Urteilsformel ferner den Betrag, der jedem berechtigten Verbraucher zusteht, oder, wenn die den berechtigten Verbrauchern zustehenden Beträge unterschiedlich hoch sind, die Methode, nach der die den berechtigten Verbrauchern jeweils zustehenden Einzelbeträge zu berechnen sind. Wird mit der Abhilfeklage die Verurteilung zu einer anderen Leistung als zur Zahlung begehrt, so ist die Verurteilung in der Urteilsformel auszusprechen.
+(2) Die Urteilsformel eines Abhilfegrundurteils enthält folgende Angaben:
 
-1.
+1. die konkreten Voraussetzungen, nach denen sich die Anspruchsberechtigung der betroffenen Verbraucher bestimmt, und
 
-2.
+2. die von jedem einzelnen Verbraucher im Umsetzungsverfahren zu erbringenden Berechtigungsnachweise.
+
+Wird mit der Abhilfeklage ein kollektiver Gesamtbetrag geltend gemacht, so enthält die Urteilsformel ferner den Betrag, der jedem berechtigten Verbraucher zusteht, oder, wenn die den berechtigten Verbrauchern zustehenden Beträge unterschiedlich hoch sind, die Methode, nach der die den berechtigten Verbrauchern jeweils zustehenden Einzelbeträge zu berechnen sind. Wird mit der Abhilfeklage die Verurteilung zu einer anderen Leistung als zur Zahlung begehrt, so ist die Verurteilung in der Urteilsformel auszusprechen.
 
 (3) Im Fall des Absatzes 1 Satz 1 bleibt die Kostenentscheidung dem Abhilfeendurteil vorbehalten.
 
-(4) Im Fall des Absatzes 1 Satz 1 entscheidet das Gericht durch Urteil, wenn In diesem Fall enthält die Urteilsformel die Angaben nach Absatz 2 und § 18 Absatz 1; § 18 Absatz 2 und 3 ist entsprechend anzuwenden.
+(4) Im Fall des Absatzes 1 Satz 1 entscheidet das Gericht durch Urteil, wenn
 
-1.
+1. beide Parteien dies beantragen und
 
-2.
+2. Bemühungen um einen Vergleich nach § 17 Absatz 1 aussichtslos erscheinen.
+
+In diesem Fall enthält die Urteilsformel die Angaben nach Absatz 2 und § 18 Absatz 1; § 18 Absatz 2 und 3 ist entsprechend anzuwenden.
 
 (5) Gegen Urteile nach den Absätzen 1 und 4 findet die Revision statt. Diese bedarf keiner Zulassung.
 
@@ -206,13 +216,13 @@ Mit der Abhilfeklage begehrt die klageberechtigte Stelle die Verurteilung des Un
 
 (1) Die Urteilsformel des Abhilfeendurteils enthält folgende Angaben:
 
-1.
+1. die Anordnung des Umsetzungsverfahrens,
 
-2.
+2. die vorläufige Festsetzung der Kosten des Umsetzungsverfahrens,
 
-3.
+3. die Verurteilung des Unternehmers zur Zahlung der nach Nummer 2 vorläufig festgesetzten Kosten des Umsetzungsverfahrens zu Händen des Sachwalters sowie
 
-4.
+4. die Entscheidung über die Kosten des Verfahrens.
 
 (2) Wird mit der Abhilfeklage ein kollektiver Gesamtbetrag geltend gemacht, enthält die Urteilsformel außerdem die Verurteilung des Unternehmers zur Zahlung eines solchen Betrags zu Händen des Sachwalters.
 
@@ -232,9 +242,9 @@ Mit der Abhilfeklage begehrt die klageberechtigte Stelle die Verurteilung des Un
 
 (1) Kosten des Umsetzungsverfahrens im Sinne dieses Gesetzes sind:
 
-1.
+1. die Auslagen des Sachwalters, insbesondere Verbindlichkeiten, die er zur ordnungsgemäßen Erfüllung seiner Aufgaben begründet, und
 
-2.
+2. die Vergütung des Sachwalters.
 
 (2) Die Kosten des Umsetzungsverfahrens trägt der Unternehmer.
 
@@ -270,9 +280,9 @@ Mit der Abhilfeklage begehrt die klageberechtigte Stelle die Verurteilung des Un
 
 Das Gericht beschließt die Eröffnung des Umsetzungsverfahrens, sobald der Unternehmer die folgenden Beträge zu Händen des Sachwalters gezahlt hat:
 
-1.
+1. den vorläufig festgesetzten Kostenbetrag (§ 18 Absatz 1 Nummer 2),
 
-2.
+2. den kollektiven Gesamtbetrag (§ 18 Absatz 2), sofern der Unternehmer zur Zahlung eines solchen verurteilt ist.
 
 ### § 25 — Umsetzungsfonds
 
@@ -292,31 +302,31 @@ An dem Umsetzungsverfahren nehmen alle Verbraucher teil, die ihre Ansprüche wir
 
 Der Sachwalter hat folgende Aufgaben und Befugnisse:
 
-1.
+1. er weist dem Gericht den Erhalt folgender Beträge nach:
 
-a)
+a) den Erhalt des vorläufig festgesetzten Kostenbetrags und
 
-b)
+b) für den Fall der Verurteilung zur Zahlung eines kollektiven Gesamtbetrags den Erhalt des kollektiven Gesamtbetrags sowie gegebenenfalls dessen Erhöhung,
 
-2.
+2. er kann vom Bundesamt für Justiz einen Auszug aus dem Verbandsklageregister verlangen, der die am Umsetzungsverfahren teilnehmenden Verbraucher sowie sämtliche Angaben ausweist, die im Verbandsklageregister zu den geltend gemachten Ansprüchen vermerkt sind,
 
-3.
+3. er prüft die Anspruchsberechtigung der am Umsetzungsverfahren teilnehmenden Verbraucher nach Maßgabe des Abhilfegrundurteils,
 
-4.
+4. er setzt den am Umsetzungsverfahren teilnehmenden Verbrauchern, sofern er dies für erforderlich hält, eine Frist zur Vorlage der Berechtigungsnachweise,
 
-5.
+5. er kann im Einzelfall ergänzende Erklärungen der Verbraucher oder des Unternehmers verlangen und zu diesem Zwecke Fristen setzen,
 
-6.
+6. er kann nicht fristgerecht eingegangene Berechtigungsnachweise und Erklärungen zurückweisen, wenn er den betroffenen Verbraucher zuvor auf diese Rechtsfolge hingewiesen hat,
 
-7.
+7. er stellt die Gesamthöhe der berechtigten Ansprüche aller Verbraucher auf Zahlung in einem Auszahlungsplan zusammen,
 
-8.
+8. er informiert die Parteien, sofern der kollektive Gesamtbetrag nicht zur Erfüllung der berechtigten Zahlungsansprüche aller angemeldeten Verbraucher ausreicht,
 
-9.
+9. er erfüllt berechtigte Ansprüche von Verbrauchern auf Zahlung und sorgt für den Fall, dass nach dem Auszahlungsplan der kollektive Gesamtbetrag nicht zur Erfüllung der berechtigten Ansprüche aller Verbraucher ausreicht, für eine gleichmäßige Verteilung,
 
-10.
+10. er fordert für den Fall der Verurteilung zu einer anderen Leistung als zur Zahlung den Unternehmer zur Erfüllung berechtigter Verbraucheransprüche auf, setzt ihm zu diesem Zweck angemessene Fristen und verlangt die Anzeige der Erfüllung sowie die Vorlage von Nachweisen und
 
-11.
+11. er kann die Erfüllung geltend gemachter Ansprüche von Verbrauchern ganz oder teilweise ablehnen.
 
 ### § 28 — Widerspruchsverfahren
 
@@ -338,41 +348,47 @@ b)
 
 (1) Der Sachwalter untersteht der Aufsicht des Gerichts.
 
-(2) Das Gericht kann dem Sachwalter zur Durchführung des Umsetzungsverfahrens Fristen setzen. Es kann vom Sachwalter jederzeit Zwischenberichte über den Stand des Umsetzungsverfahrens anfordern, insbesondere Auskunft darüber verlangen, Das Gericht kann dem Sachwalter Fristen zur Übermittlung von Zwischenberichten setzen.
+(2) Das Gericht kann dem Sachwalter zur Durchführung des Umsetzungsverfahrens Fristen setzen. Es kann vom Sachwalter jederzeit Zwischenberichte über den Stand des Umsetzungsverfahrens anfordern, insbesondere Auskunft darüber verlangen,
 
-1.
+1. auf welche Art und Weise der Sachwalter die von Verbrauchern zu erbringenden Berechtigungsnachweise prüft und
 
-2.
+2. welche von Verbrauchern geltend gemachten Ansprüche der Sachwalter in welcher Höhe bereits erfüllt hat.
 
-(3) Erfüllt der Sachwalter die ihm nach diesem Gesetz obliegenden Pflichten nicht, so kann das Gericht nach vorheriger Androhung ein Zwangsgeld gegen ihn festsetzen. Das einzelne Zwangsgeld darf den Betrag von 25 000 Euro nicht übersteigen. Nach vorheriger Androhung kann das Gericht den Sachwalter aus wichtigem Grund entlassen.
+Das Gericht kann dem Sachwalter Fristen zur Übermittlung von Zwischenberichten setzen.
+
+(3) Erfüllt der Sachwalter die ihm nach diesem Gesetz obliegenden Pflichten nicht, so kann das Gericht nach vorheriger Androhung ein Zwangsgeld gegen ihn festsetzen. Das einzelne Zwangsgeld darf den Betrag von 25 000 Euro nicht übersteigen. Nach vorheriger Androhung kann das Gericht den Sachwalter aus wichtigem Grund entlassen.
 
 ### § 31 — Haftung des Sachwalters
 
-Verletzt der Sachwalter schuldhaft ihm nach diesem Gesetz obliegende Pflichten, so ist er zum Schadensersatz verpflichtet, und zwar Der Sachwalter hat für die Sorgfalt eines ordentlichen und gewissenhaften Sachwalters einzustehen.
+Verletzt der Sachwalter schuldhaft ihm nach diesem Gesetz obliegende Pflichten, so ist er zum Schadensersatz verpflichtet, und zwar
 
-1.
+1. dem Unternehmer, wenn die verletzte Pflicht den Schutz des Unternehmers bezweckt, und
 
-2.
+2. dem Verbraucher, wenn die verletzte Pflicht den Schutz des Verbrauchers bezweckt.
+
+Der Sachwalter hat für die Sorgfalt eines ordentlichen und gewissenhaften Sachwalters einzustehen.
 
 ### § 32 — Ansprüche des Sachwalters
 
 (1) Der Sachwalter hat Anspruch auf
 
-1.
+1. die Erstattung der Auslagen, die er zur ordnungsgemäßen Erfüllung seiner Aufgaben begründet,
 
-2.
+2. eine angemessene Vergütung für seine Geschäftsführung und
 
-3.
+3. einen Vorschuss auf seine Auslagen und seine Vergütung, soweit dies zur Erfüllung seiner Aufgaben notwendig ist.
 
 (2) Auf Antrag des Sachwalters setzt das Gericht die Höhe der Auslagen, der Vergütung und des Vorschusses fest.
 
 ### § 33 — Schlussrechnung
 
-Der Sachwalter hat dem Gericht bei Beendigung seines Amtes Schlussrechnung zu legen. Die Rechnung einschließlich der Belege muss spätestens einen Monat nach Beendigung des Umsetzungsverfahrens Das Gericht benachrichtigt den Unternehmer unverzüglich vom Eingang der Schlussrechnung. Der Unternehmer ist berechtigt, Einwendungen gegen die Schlussrechnung zu erheben. Soweit binnen zwei Wochen nach der Benachrichtigung keine Einwendungen erhoben werden, gilt die Rechnung als anerkannt.
+Der Sachwalter hat dem Gericht bei Beendigung seines Amtes Schlussrechnung zu legen. Die Rechnung einschließlich der Belege muss spätestens einen Monat nach Beendigung des Umsetzungsverfahrens
 
-1.
+1. elektronisch oder auf der Geschäftsstelle des Gerichts eingereicht werden und
 
-2.
+2. zur Einsicht des Unternehmers zur Verfügung stehen.
+
+Das Gericht benachrichtigt den Unternehmer unverzüglich vom Eingang der Schlussrechnung. Der Unternehmer ist berechtigt, Einwendungen gegen die Schlussrechnung zu erheben. Soweit binnen zwei Wochen nach der Benachrichtigung keine Einwendungen erhoben werden, gilt die Rechnung als anerkannt.
 
 ### § 34 — Schlussbericht
 
@@ -380,21 +396,21 @@ Der Sachwalter hat dem Gericht bei Beendigung seines Amtes Schlussrechnung zu le
 
 (2) Der Schlussbericht enthält folgende Angaben:
 
-1.
+1. eine Auflistung der im Umsetzungsverfahren von Verbrauchern geltend gemachten Ansprüche, die
 
-a)
+a) vom Sachwalter ganz oder teilweise durch Zahlung erfüllt wurden unter Angabe des jeweiligen Namens des Verbrauchers, des jeweiligen Zahlungszeitpunkts und des jeweiligen Zahlungsbetrags oder
 
-b)
+b) vom Unternehmer anders als durch Zahlung erfüllt wurden unter Angabe des jeweiligen Namens des Verbrauchers und des Zeitpunkts der Erbringung der jeweiligen Leistung,
 
-2.
+2. eine Auflistung der vollständig oder teilweise abgelehnten Ansprüche von Verbrauchern unter Angabe
 
-a)
+a) des jeweiligen Namens des Verbrauchers,
 
-b)
+b) der jeweiligen Art oder der jeweiligen Höhe des geltend gemachten Anspruchs sowie
 
-c)
+c) des Umfangs der jeweiligen Ablehnung,
 
-3.
+3. eine zusammenfassende Gegenüberstellung der aus dem Umsetzungsfonds geleisteten Zahlungen und des kollektiven Gesamtbetrags.
 
 (3) Die Parteien erhalten vom Gericht eine formlose Abschrift des Schlussberichts.
 
@@ -406,13 +422,15 @@ c)
 
 ### § 36 — Feststellung der Beendigung des Umsetzungsverfahrens
 
-(1) Das Gericht stellt die Beendigung des Umsetzungsverfahrens fest. Der Beschluss enthält: Der Beschluss steht hinsichtlich seiner Vollstreckbarkeit einem Kostenfestsetzungsbeschluss gleich.
+(1) Das Gericht stellt die Beendigung des Umsetzungsverfahrens fest. Der Beschluss enthält:
 
-1.
+1. die endgültige Festsetzung der Kosten des Umsetzungsverfahrens,
 
-2.
+2. die Festsetzung eines vom Unternehmer noch an den Sachwalter zu zahlenden Kostenbetrags, wenn die Kosten des Umsetzungsverfahrens den vorläufig festgesetzten Kostenbetrag übersteigen, sowie
 
-3.
+3. die Angabe, ob und in welcher Höhe ein Restbetrag verbleibt.
+
+Der Beschluss steht hinsichtlich seiner Vollstreckbarkeit einem Kostenfestsetzungsbeschluss gleich.
 
 (2) Der Beschluss ist den Parteien und dem Sachwalter zuzustellen.
 
@@ -470,43 +488,43 @@ Gegen Musterfeststellungsurteile findet die Revision statt. Diese bedarf keiner 
 
 Die folgenden Angaben zu einer rechtshängigen Verbandsklage sind im Verbandsklageregister öffentlich bekannt zu machen:
 
-1.
+1. Bezeichnung der Parteien,
 
-2.
+2. Bezeichnung des Gerichts und des Aktenzeichens,
 
-3.
+3. Art der Verbandsklage,
 
-4.
+4. Zeitpunkt der Anhängigkeit und der Rechtshängigkeit,
 
-5.
+5. Abhilfeantrag des Klägers, einschließlich der Merkmale, nach denen sich die Gleichartigkeit der von Verbrauchern geltend gemachten Ansprüche bestimmt, oder die Feststellungsziele,
 
-6.
+6. kurze Darstellung des vom Kläger vorgetragenen Lebenssachverhalts,
 
-7.
+7. Zeitpunkt der Bekanntmachung im Verbandsklageregister,
 
-8.
+8. Befugnis der Verbraucher, Ansprüche oder Rechtsverhältnisse, die mit der Abhilfe- oder Musterfeststellungsklage geltend gemacht werden, zur Eintragung in das Verbandsklageregister anzumelden, Form, Frist und Wirkung der Anmeldung sowie ihrer Rücknahme,
 
-9.
+9. Terminsbestimmungen, Hinweise und Zwischenentscheidungen des Gerichts,
 
-10.
+10. gerichtlich genehmigte Vergleiche, Befugnis der angemeldeten Verbraucher zum Austritt aus dem Vergleich, Form, Frist und Wirkung des Austritts,
 
-11.
+11. Urteile im Verbandsklageverfahren,
 
-12.
+12. Einlegung eines Rechtsmittels,
 
-13.
+13. Eintritt der Rechtskraft,
 
-14.
+14. Beschluss über die Bestellung eines Sachwalters, Beschluss, durch den die Ablehnung eines Sachwalters für begründet erklärt wird, sowie Beschluss über die Entlassung eines Sachwalters,
 
-15.
+15. Beschluss über die Eröffnung eines Umsetzungsverfahrens,
 
-16.
+16. Beschluss über die Feststellung der Beendigung des Umsetzungsverfahrens,
 
-17.
+17. sonstige Beendigung des Verbandsklageverfahrens,
 
-18.
+18. die Eröffnung des Insolvenzverfahrens über das Vermögen des Unternehmers,
 
-19.
+19. Verpflichtung des Bundesamts für Justiz, einem angemeldeten Verbraucher auf dessen Verlangen einen Auszug über die Angaben zu überlassen, die im Verbandsklageregister zu ihm und seiner Anmeldung erfasst sind.
 
 ### § 45 — Veranlassung der Bekanntmachung durch das Gericht
 
@@ -516,19 +534,21 @@ Das Gericht übermittelt dem Bundesamt für Justiz unverzüglich veröffentlichu
 
 (1) Verbraucher können Ansprüche oder Rechtsverhältnisse, die Gegenstand einer Verbandsklage sind, bis zum Ablauf von drei Wochen nach dem Schluss der mündlichen Verhandlung zur Eintragung in das Verbandsklageregister anmelden. § 193 des Bürgerlichen Gesetzbuchs findet keine Anwendung.
 
-(2) Die Anmeldung ist nur wirksam, wenn sie frist- und formgerecht erfolgt und folgende Angaben enthält: Wird ein Zahlungsanspruch angemeldet, so soll die Anmeldung auch Angaben zur Höhe dieses Anspruchs enthalten.
+(2) Die Anmeldung ist nur wirksam, wenn sie frist- und formgerecht erfolgt und folgende Angaben enthält:
 
-1.
+1. Name und Anschrift des Verbrauchers,
 
-2.
+2. Angabe, ob die Anmeldung als kleines Unternehmen im Sinne des § 1 Absatz 2 erfolgt,
 
-3.
+3. Bezeichnung des Gerichts und Aktenzeichen,
 
-4.
+4. Bezeichnung des Beklagten,
 
-5.
+5. Gegenstand und Grund des Anspruchs oder des Rechtsverhältnisses des Verbrauchers,
 
-6.
+6. Versicherung der Richtigkeit und Vollständigkeit der Angaben.
+
+Wird ein Zahlungsanspruch angemeldet, so soll die Anmeldung auch Angaben zur Höhe dieses Anspruchs enthalten.
 
 (3) Die Angaben der wirksamen Anmeldung werden ohne inhaltliche Prüfung in das Verbandsklageregister eingetragen.
 

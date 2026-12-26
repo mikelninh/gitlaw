@@ -24,7 +24,13 @@ Auf Grund der §§ 3, 23, 24, 25, 78 und 79 des Zollgesetzes in der Fassung der 
 
 1. Wasserfahrzeuge, die sich zwischen der seewärtigen Begrenzung des Zollgebiets der Gemeinschaft (Seezollgrenze) und der Küste und den Flußmündungen befinden,
 
-2. beim Verbringen aus dem Zollgebiet der Gemeinschaft, soweit Verbote und Beschränkungen nicht entgegenstehen,a)nicht ausfuhrabgabenpflichtige Waren zu nichtkommerziellen Zwecken, die im persönlichen Gepäck von Reisenden enthalten sind;b)Beförderungsmittel, die üblicherweise durch menschliche Kraft bewegt werden;c)Waren im Sinne des Kapitels II der Zollbefreiungsverordnung. nicht ausfuhrabgabenpflichtige Waren zu nichtkommerziellen Zwecken, die im persönlichen Gepäck von Reisenden enthalten sind; Beförderungsmittel, die üblicherweise durch menschliche Kraft bewegt werden; Waren im Sinne des Kapitels II der Zollbefreiungsverordnung.
+2. beim Verbringen aus dem Zollgebiet der Gemeinschaft, soweit Verbote und Beschränkungen nicht entgegenstehen,
+
+a) nicht ausfuhrabgabenpflichtige Waren zu nichtkommerziellen Zwecken, die im persönlichen Gepäck von Reisenden enthalten sind;
+
+b) Beförderungsmittel, die üblicherweise durch menschliche Kraft bewegt werden;
+
+c) Waren im Sinne des Kapitels II der Zollbefreiungsverordnung.
 
 (3) Darüber hinaus kann in Einzelfällen zur Erleichterung des Verkehrs Befreiung vom Zollstraßenzwang im Verwaltungsweg gewährt werden, soweit es die Umstände erfordern, die Möglichkeit der zollamtlichen Überwachung dadurch nicht beeinträchtigt wird sowie Verbote und Beschränkungen nicht entgegenstehen.
 
@@ -68,9 +74,59 @@ Wasserfahrzeuge haben bei der Einfahrt ab der Seezollgrenze ununterbrochen das Z
 
 (1) Nach dem Verbringen in den deutschen Teil des Zollgebietes der Gemeinschaft oder beim Verbringen aus einer Freizone des Kontrolltyps I (§ 1 Abs. 1 Satz 1 des Zollverwaltungsgesetzes) in das übrige Zollgebiet der Gemeinschaft sind von der Beförderungspflicht nach Artikel 38 Abs. 1 Zollkodex und damit auch vom Zollstraßenzwang, Zollflugplatzzwang und den Verkehrsgeboten und -beschränkungen nach § 2 des Zollverwaltungsgesetzes gemäß Artikel 38 Abs. 4 Zollkodex ausgenommen:
 
-1. zur Überführung in den freien Verkehr oder in die vorübergehende Verwendunga)Waren zu nichtkommerziellen Zwecken, die im persönlichen Gepäck von Reisenden enthalten und nach Kapitel I Titel XI der Zollbefreiungsverordnung oder als Rückwaren einfuhrabgabenfrei sind;b)persönliche Gebrauchsgegenstände von Reisenden im Sinne des Artikels 563 der Durchführungsverordnung zum Zollkodex;c)Beförderungsmittel, die üblicherweise durch menschliche Kraft bewegt werden, sofern sie als Rückwaren oder im Rahmen der vorübergehenden Verwendung einfuhrabgabenfrei sind;d)Waren, die nach Kapitel I Titel IX und X der Zollbefreiungsverordnung einfuhrabgabenfrei sind;e)Geräte, Tiere, Fahrzeuge und andere Waren land- und forstwirtschaftlicher Betriebe in unmittelbarer Nähe der Zollgrenze, die als Rückwaren oder im Rahmen der vorübergehenden Verwendung einfuhrabgabenfrei sind;f)als Rückwaren einfuhrabgabenfreie Wasserfahrzeuge inländischer Behörden, der Bundeswehr, der Lotsen und des Seenotdienstes mit ihrem einfuhrabgabenfreien Mundvorrat und ihren einfuhrabgabenfreien Betriebsstoffen;g)Luftfahrzeuge, die zur Personenbeförderung im nichtgewerblichen Verkehr oder Gelegenheitsverkehr einfliegen und auf einem der vom Bundesministerium der Finanzen bestimmten Flugplätze landen; die Befreiung kann von Bedingungen und Auflagen abhängig gemacht werden;h)als Rückwaren einfuhrabgabenfreie Luftfahrzeuge inländischer Behörden und der Bundeswehr mit ihrem einfuhrabgabenfreien Bordvorrat und ihren einfuhrabgabenfreien Betriebsstoffen;i)einfuhrabgabenfreie Gemeinschaftswaren, die im persönlichen Gepäck zu nichtkommerziellen Zwecken aus einer Freizone in das übrige Zollgebiet mitgeführt werden; Waren zu nichtkommerziellen Zwecken, die im persönlichen Gepäck von Reisenden enthalten und nach Kapitel I Titel XI der Zollbefreiungsverordnung oder als Rückwaren einfuhrabgabenfrei sind; persönliche Gebrauchsgegenstände von Reisenden im Sinne des Artikels 563 der Durchführungsverordnung zum Zollkodex; Beförderungsmittel, die üblicherweise durch menschliche Kraft bewegt werden, sofern sie als Rückwaren oder im Rahmen der vorübergehenden Verwendung einfuhrabgabenfrei sind; Waren, die nach Kapitel I Titel IX und X der Zollbefreiungsverordnung einfuhrabgabenfrei sind; Geräte, Tiere, Fahrzeuge und andere Waren land- und forstwirtschaftlicher Betriebe in unmittelbarer Nähe der Zollgrenze, die als Rückwaren oder im Rahmen der vorübergehenden Verwendung einfuhrabgabenfrei sind; als Rückwaren einfuhrabgabenfreie Wasserfahrzeuge inländischer Behörden, der Bundeswehr, der Lotsen und des Seenotdienstes mit ihrem einfuhrabgabenfreien Mundvorrat und ihren einfuhrabgabenfreien Betriebsstoffen; Luftfahrzeuge, die zur Personenbeförderung im nichtgewerblichen Verkehr oder Gelegenheitsverkehr einfliegen und auf einem der vom Bundesministerium der Finanzen bestimmten Flugplätze landen; die Befreiung kann von Bedingungen und Auflagen abhängig gemacht werden; als Rückwaren einfuhrabgabenfreie Luftfahrzeuge inländischer Behörden und der Bundeswehr mit ihrem einfuhrabgabenfreien Bordvorrat und ihren einfuhrabgabenfreien Betriebsstoffen; einfuhrabgabenfreie Gemeinschaftswaren, die im persönlichen Gepäck zu nichtkommerziellen Zwecken aus einer Freizone in das übrige Zollgebiet mitgeführt werden;
+1. zur Überführung in den freien Verkehr oder in die vorübergehende Verwendung
 
-2. zur Überführung in den freien Verkehra)Postkarten und Briefe, ausschließlich mit Mitteilungen, oder Blindenpost sowieb)die nachfolgenden Sendungen, insbesondere Drucksachen, Briefe und Pakete:aa)Sendungen mit Waren, die nicht mehr als 22 Euro wert sind; ausgenommen sind Sendungen, die Alkohol, alkoholische Getränke, Tabakwaren, Röstkaffee oder löslichen Kaffee enthalten,bb)nach den Artikeln 29 bis 31 der Zollbefreiungsverordnung einfuhrabgabenfreie Waren in von einer Privatperson aus einem Drittland an eine andere Privatperson im Zollgebiet der Gemeinschaft gerichteten Sendungen, denen keine kommerziellen Erwägungen zugrunde liegen,cc)Sendungen, die enthalten:aaa)unentgeltlich an öffentliche Dienststellen der Mitgliedstaaten gerichtete Dokumente,bbb)zur unentgeltlichen Weitergabe bestimmte Veröffentlichungen drittländischer Regierungen und offizieller internationaler Organisationen,ccc)an die Zentralbanken der Mitgliedstaaten gerichtete amtliche Drucksachen,ddd)Unterlagen für Prüfungen, die im Zollgebiet der Gemeinschaft von Einrichtungen eines Drittlandes veranstaltet werden,eee)Vordrucke, die im Rahmen internationaler Übereinkommen im internationalen Kraftfahrzeug- oder Warenverkehr verwendet werden,fff)schon benutzte Vordrucke, Fahrtausweise, Konnossemente, Frachtbriefe oder sonstige Geschäftsunterlagen,ggg)amtliche Drucksachen von Behörden dritter Länder oder internationaler Behörden sowie die internationalen Mustern entsprechende Drucke, die von Verbänden in Drittländern an ihre Korrespondenzverbände im Zollgebiet der Gemeinschaft zur Verteilung gerichtet werden,hhh)an Presseagenturen oder Verlage von Zeitungen oder Zeitschriften gerichtete Pressephotographien, Diapositive und Klischees von Pressephotographien, auch mit Bildtext,iii)Steuermarken und ähnliche Marken, die die Entrichtung von Abgaben in einem Drittland bestätigen,jjj)gültige gesetzliche Zahlungsmittel, die an die Bundesbank oder Landeszentralbanken sowie andere Geldinstitute gerichtet sind,dd)als Rückwaren einfuhrabgabenfreie Sendungen, die als unzustellbar an den Absender zurückgehen. Postkarten und Briefe, ausschließlich mit Mitteilungen, oder Blindenpost sowie die nachfolgenden Sendungen, insbesondere Drucksachen, Briefe und Pakete:aa)Sendungen mit Waren, die nicht mehr als 22 Euro wert sind; ausgenommen sind Sendungen, die Alkohol, alkoholische Getränke, Tabakwaren, Röstkaffee oder löslichen Kaffee enthalten,bb)nach den Artikeln 29 bis 31 der Zollbefreiungsverordnung einfuhrabgabenfreie Waren in von einer Privatperson aus einem Drittland an eine andere Privatperson im Zollgebiet der Gemeinschaft gerichteten Sendungen, denen keine kommerziellen Erwägungen zugrunde liegen,cc)Sendungen, die enthalten:aaa)unentgeltlich an öffentliche Dienststellen der Mitgliedstaaten gerichtete Dokumente,bbb)zur unentgeltlichen Weitergabe bestimmte Veröffentlichungen drittländischer Regierungen und offizieller internationaler Organisationen,ccc)an die Zentralbanken der Mitgliedstaaten gerichtete amtliche Drucksachen,ddd)Unterlagen für Prüfungen, die im Zollgebiet der Gemeinschaft von Einrichtungen eines Drittlandes veranstaltet werden,eee)Vordrucke, die im Rahmen internationaler Übereinkommen im internationalen Kraftfahrzeug- oder Warenverkehr verwendet werden,fff)schon benutzte Vordrucke, Fahrtausweise, Konnossemente, Frachtbriefe oder sonstige Geschäftsunterlagen,ggg)amtliche Drucksachen von Behörden dritter Länder oder internationaler Behörden sowie die internationalen Mustern entsprechende Drucke, die von Verbänden in Drittländern an ihre Korrespondenzverbände im Zollgebiet der Gemeinschaft zur Verteilung gerichtet werden,hhh)an Presseagenturen oder Verlage von Zeitungen oder Zeitschriften gerichtete Pressephotographien, Diapositive und Klischees von Pressephotographien, auch mit Bildtext,iii)Steuermarken und ähnliche Marken, die die Entrichtung von Abgaben in einem Drittland bestätigen,jjj)gültige gesetzliche Zahlungsmittel, die an die Bundesbank oder Landeszentralbanken sowie andere Geldinstitute gerichtet sind,dd)als Rückwaren einfuhrabgabenfreie Sendungen, die als unzustellbar an den Absender zurückgehen. Sendungen mit Waren, die nicht mehr als 22 Euro wert sind; ausgenommen sind Sendungen, die Alkohol, alkoholische Getränke, Tabakwaren, Röstkaffee oder löslichen Kaffee enthalten, nach den Artikeln 29 bis 31 der Zollbefreiungsverordnung einfuhrabgabenfreie Waren in von einer Privatperson aus einem Drittland an eine andere Privatperson im Zollgebiet der Gemeinschaft gerichteten Sendungen, denen keine kommerziellen Erwägungen zugrunde liegen, Sendungen, die enthalten:aaa)unentgeltlich an öffentliche Dienststellen der Mitgliedstaaten gerichtete Dokumente,bbb)zur unentgeltlichen Weitergabe bestimmte Veröffentlichungen drittländischer Regierungen und offizieller internationaler Organisationen,ccc)an die Zentralbanken der Mitgliedstaaten gerichtete amtliche Drucksachen,ddd)Unterlagen für Prüfungen, die im Zollgebiet der Gemeinschaft von Einrichtungen eines Drittlandes veranstaltet werden,eee)Vordrucke, die im Rahmen internationaler Übereinkommen im internationalen Kraftfahrzeug- oder Warenverkehr verwendet werden,fff)schon benutzte Vordrucke, Fahrtausweise, Konnossemente, Frachtbriefe oder sonstige Geschäftsunterlagen,ggg)amtliche Drucksachen von Behörden dritter Länder oder internationaler Behörden sowie die internationalen Mustern entsprechende Drucke, die von Verbänden in Drittländern an ihre Korrespondenzverbände im Zollgebiet der Gemeinschaft zur Verteilung gerichtet werden,hhh)an Presseagenturen oder Verlage von Zeitungen oder Zeitschriften gerichtete Pressephotographien, Diapositive und Klischees von Pressephotographien, auch mit Bildtext,iii)Steuermarken und ähnliche Marken, die die Entrichtung von Abgaben in einem Drittland bestätigen,jjj)gültige gesetzliche Zahlungsmittel, die an die Bundesbank oder Landeszentralbanken sowie andere Geldinstitute gerichtet sind, aaa)unentgeltlich an öffentliche Dienststellen der Mitgliedstaaten gerichtete Dokumente,bbb)zur unentgeltlichen Weitergabe bestimmte Veröffentlichungen drittländischer Regierungen und offizieller internationaler Organisationen,ccc)an die Zentralbanken der Mitgliedstaaten gerichtete amtliche Drucksachen,ddd)Unterlagen für Prüfungen, die im Zollgebiet der Gemeinschaft von Einrichtungen eines Drittlandes veranstaltet werden,eee)Vordrucke, die im Rahmen internationaler Übereinkommen im internationalen Kraftfahrzeug- oder Warenverkehr verwendet werden,fff)schon benutzte Vordrucke, Fahrtausweise, Konnossemente, Frachtbriefe oder sonstige Geschäftsunterlagen,ggg)amtliche Drucksachen von Behörden dritter Länder oder internationaler Behörden sowie die internationalen Mustern entsprechende Drucke, die von Verbänden in Drittländern an ihre Korrespondenzverbände im Zollgebiet der Gemeinschaft zur Verteilung gerichtet werden,hhh)an Presseagenturen oder Verlage von Zeitungen oder Zeitschriften gerichtete Pressephotographien, Diapositive und Klischees von Pressephotographien, auch mit Bildtext,iii)Steuermarken und ähnliche Marken, die die Entrichtung von Abgaben in einem Drittland bestätigen,jjj)gültige gesetzliche Zahlungsmittel, die an die Bundesbank oder Landeszentralbanken sowie andere Geldinstitute gerichtet sind, unentgeltlich an öffentliche Dienststellen der Mitgliedstaaten gerichtete Dokumente, zur unentgeltlichen Weitergabe bestimmte Veröffentlichungen drittländischer Regierungen und offizieller internationaler Organisationen, an die Zentralbanken der Mitgliedstaaten gerichtete amtliche Drucksachen, Unterlagen für Prüfungen, die im Zollgebiet der Gemeinschaft von Einrichtungen eines Drittlandes veranstaltet werden, Vordrucke, die im Rahmen internationaler Übereinkommen im internationalen Kraftfahrzeug- oder Warenverkehr verwendet werden, schon benutzte Vordrucke, Fahrtausweise, Konnossemente, Frachtbriefe oder sonstige Geschäftsunterlagen, amtliche Drucksachen von Behörden dritter Länder oder internationaler Behörden sowie die internationalen Mustern entsprechende Drucke, die von Verbänden in Drittländern an ihre Korrespondenzverbände im Zollgebiet der Gemeinschaft zur Verteilung gerichtet werden, an Presseagenturen oder Verlage von Zeitungen oder Zeitschriften gerichtete Pressephotographien, Diapositive und Klischees von Pressephotographien, auch mit Bildtext, Steuermarken und ähnliche Marken, die die Entrichtung von Abgaben in einem Drittland bestätigen, gültige gesetzliche Zahlungsmittel, die an die Bundesbank oder Landeszentralbanken sowie andere Geldinstitute gerichtet sind, als Rückwaren einfuhrabgabenfreie Sendungen, die als unzustellbar an den Absender zurückgehen.
+a) Waren zu nichtkommerziellen Zwecken, die im persönlichen Gepäck von Reisenden enthalten und nach Kapitel I Titel XI der Zollbefreiungsverordnung oder als Rückwaren einfuhrabgabenfrei sind;
+
+b) persönliche Gebrauchsgegenstände von Reisenden im Sinne des Artikels 563 der Durchführungsverordnung zum Zollkodex;
+
+c) Beförderungsmittel, die üblicherweise durch menschliche Kraft bewegt werden, sofern sie als Rückwaren oder im Rahmen der vorübergehenden Verwendung einfuhrabgabenfrei sind;
+
+d) Waren, die nach Kapitel I Titel IX und X der Zollbefreiungsverordnung einfuhrabgabenfrei sind;
+
+e) Geräte, Tiere, Fahrzeuge und andere Waren land- und forstwirtschaftlicher Betriebe in unmittelbarer Nähe der Zollgrenze, die als Rückwaren oder im Rahmen der vorübergehenden Verwendung einfuhrabgabenfrei sind;
+
+f) als Rückwaren einfuhrabgabenfreie Wasserfahrzeuge inländischer Behörden, der Bundeswehr, der Lotsen und des Seenotdienstes mit ihrem einfuhrabgabenfreien Mundvorrat und ihren einfuhrabgabenfreien Betriebsstoffen;
+
+g) Luftfahrzeuge, die zur Personenbeförderung im nichtgewerblichen Verkehr oder Gelegenheitsverkehr einfliegen und auf einem der vom Bundesministerium der Finanzen bestimmten Flugplätze landen; die Befreiung kann von Bedingungen und Auflagen abhängig gemacht werden;
+
+h) als Rückwaren einfuhrabgabenfreie Luftfahrzeuge inländischer Behörden und der Bundeswehr mit ihrem einfuhrabgabenfreien Bordvorrat und ihren einfuhrabgabenfreien Betriebsstoffen;
+
+i) einfuhrabgabenfreie Gemeinschaftswaren, die im persönlichen Gepäck zu nichtkommerziellen Zwecken aus einer Freizone in das übrige Zollgebiet mitgeführt werden;
+
+2. zur Überführung in den freien Verkehr
+
+a) Postkarten und Briefe, ausschließlich mit Mitteilungen, oder Blindenpost sowie
+
+b) die nachfolgenden Sendungen, insbesondere Drucksachen, Briefe und Pakete:
+
+aa) Sendungen mit Waren, die nicht mehr als 22 Euro wert sind; ausgenommen sind Sendungen, die Alkohol, alkoholische Getränke, Tabakwaren, Röstkaffee oder löslichen Kaffee enthalten,
+
+bb) nach den Artikeln 29 bis 31 der Zollbefreiungsverordnung einfuhrabgabenfreie Waren in von einer Privatperson aus einem Drittland an eine andere Privatperson im Zollgebiet der Gemeinschaft gerichteten Sendungen, denen keine kommerziellen Erwägungen zugrunde liegen,
+
+cc) Sendungen, die enthalten:
+
+aaa) unentgeltlich an öffentliche Dienststellen der Mitgliedstaaten gerichtete Dokumente,
+
+bbb) zur unentgeltlichen Weitergabe bestimmte Veröffentlichungen drittländischer Regierungen und offizieller internationaler Organisationen,
+
+ccc) an die Zentralbanken der Mitgliedstaaten gerichtete amtliche Drucksachen,
+
+ddd) Unterlagen für Prüfungen, die im Zollgebiet der Gemeinschaft von Einrichtungen eines Drittlandes veranstaltet werden,
+
+eee) Vordrucke, die im Rahmen internationaler Übereinkommen im internationalen Kraftfahrzeug- oder Warenverkehr verwendet werden,
+
+fff) schon benutzte Vordrucke, Fahrtausweise, Konnossemente, Frachtbriefe oder sonstige Geschäftsunterlagen,
+
+ggg) amtliche Drucksachen von Behörden dritter Länder oder internationaler Behörden sowie die internationalen Mustern entsprechende Drucke, die von Verbänden in Drittländern an ihre Korrespondenzverbände im Zollgebiet der Gemeinschaft zur Verteilung gerichtet werden,
+
+hhh) an Presseagenturen oder Verlage von Zeitungen oder Zeitschriften gerichtete Pressephotographien, Diapositive und Klischees von Pressephotographien, auch mit Bildtext,
+
+iii) Steuermarken und ähnliche Marken, die die Entrichtung von Abgaben in einem Drittland bestätigen,
+
+jjj) gültige gesetzliche Zahlungsmittel, die an die Bundesbank oder Landeszentralbanken sowie andere Geldinstitute gerichtet sind,
+
+dd) als Rückwaren einfuhrabgabenfreie Sendungen, die als unzustellbar an den Absender zurückgehen.
 
 (2) In den Fällen des Absatzes 1 Nr. 1 Buchstabe d und e ist das Verbringen der Waren auf Verlangen des Hauptzollamts anzuzeigen. Das Hauptzollamt kann dazu Anordnungen treffen.
 
@@ -92,7 +148,17 @@ Waren im Postverkehr, die durch das Zollgebiet der Gemeinschaft durchgeführt we
 
 3. im Luftverkehr außer in den Fällen des Artikels 189 der Durchführungsverordnung zum Zollkodex die Zollstelle bei dem ersten angeflogenen Zollflugplatz oder in den Fällen der Artikel 192 bis 194 der Durchführungsverordnung zum Zollkodex die Zollstellen bei den dort für die Kontrolle und Förmlichkeiten bezeichneten Zollflugplätzen, mit deren Zustimmung auch jede andere Zollstelle bei einem Zollflugplatz,
 
-4. im Eisenbahnverkehra)für aufgegebenes Reisegepäck jede Zollstelle, die zur Zollbehandlung im Schienenverkehr befugt ist (Eisenbahnzollstelle),b)für in internationalen Autoreisezügen transportierte Kraftfahrzeuge, die für den Ort der Entladung zuständige Eisenbahnzollstelle,c)für Waren, die aus einer Freizone des Kontrolltyps I in das übrige Zollgebiet der Gemeinschaft verbracht werden, die Zollstelle, die zur Zollbehandlung des Warenverkehrs über die Freizonengrenze befugt ist,d)für aufgegebenes Reisegepäck von Personen, die mit einem Luftfahrzeug, das von einem nicht gemeinschaftlichen Flughafen kommt und auf einem Zollflugplatz im deutschen Teil des Zollgebiets der Gemeinschaft landet, einreisen und die Reise auf der Grundlage desselben Reisedokuments im Eisenbahnverkehr zum Zielort fortsetzen, die für den Zielbahnhof zuständige Flughafenzollstelle,e)für andere Waren die für den Ort des Verbringens zuständige Eisenbahnzollstelle, für aufgegebenes Reisegepäck jede Zollstelle, die zur Zollbehandlung im Schienenverkehr befugt ist (Eisenbahnzollstelle), für in internationalen Autoreisezügen transportierte Kraftfahrzeuge, die für den Ort der Entladung zuständige Eisenbahnzollstelle, für Waren, die aus einer Freizone des Kontrolltyps I in das übrige Zollgebiet der Gemeinschaft verbracht werden, die Zollstelle, die zur Zollbehandlung des Warenverkehrs über die Freizonengrenze befugt ist, für aufgegebenes Reisegepäck von Personen, die mit einem Luftfahrzeug, das von einem nicht gemeinschaftlichen Flughafen kommt und auf einem Zollflugplatz im deutschen Teil des Zollgebiets der Gemeinschaft landet, einreisen und die Reise auf der Grundlage desselben Reisedokuments im Eisenbahnverkehr zum Zielort fortsetzen, die für den Zielbahnhof zuständige Flughafenzollstelle, für andere Waren die für den Ort des Verbringens zuständige Eisenbahnzollstelle,
+4. im Eisenbahnverkehr
+
+a) für aufgegebenes Reisegepäck jede Zollstelle, die zur Zollbehandlung im Schienenverkehr befugt ist (Eisenbahnzollstelle),
+
+b) für in internationalen Autoreisezügen transportierte Kraftfahrzeuge, die für den Ort der Entladung zuständige Eisenbahnzollstelle,
+
+c) für Waren, die aus einer Freizone des Kontrolltyps I in das übrige Zollgebiet der Gemeinschaft verbracht werden, die Zollstelle, die zur Zollbehandlung des Warenverkehrs über die Freizonengrenze befugt ist,
+
+d) für aufgegebenes Reisegepäck von Personen, die mit einem Luftfahrzeug, das von einem nicht gemeinschaftlichen Flughafen kommt und auf einem Zollflugplatz im deutschen Teil des Zollgebiets der Gemeinschaft landet, einreisen und die Reise auf der Grundlage desselben Reisedokuments im Eisenbahnverkehr zum Zielort fortsetzen, die für den Zielbahnhof zuständige Flughafenzollstelle,
+
+e) für andere Waren die für den Ort des Verbringens zuständige Eisenbahnzollstelle,
 
 5. im Postverkehr jede Zollstelle, die zur Zollbehandlung im Postverkehr befugt ist (Postzollstelle),
 
@@ -184,6 +250,8 @@ Schriftlichen Zollwertanmeldungen ist eine Rechnung mit einer Durchschrift oder 
 
 2. nur zum Verbrauch an Bord während des Fluges abgegeben
 
+werden.
+
 (2) Die Einfuhrabgabenfreiheit hängt davon ab, daß das Luftfahrzeug Fluggäste nur im internationalen Fluglinienverkehr befördert.
 
 ### § 17 — Diplomaten- und Konsulargut
@@ -193,6 +261,8 @@ Schriftlichen Zollwertanmeldungen ist eine Rechnung mit einer Durchschrift oder 
 1. bei der Einfuhr, beim Verbringen aus einer Freizone des Kontrolltyps I oder beim Bezug im Anschluss an einen Aufenthalt in einer Freizone im Sinne des Artikels 168a des Zollcodex in Verbindung mit Artikel 799 Buchstabe b der Durchführungsverordnung zum Zollkodex (Freizonen des Kontrolltyps II), an ein Zollagerverfahren oder eine aktive Veredelung zum persönlichen Gebrauch oder Verbrauch durch die Mitglieder der diplomatischen und konsularischen Vertretungen in der Bundesrepublik Deutschland und die in ihrem Haushalt lebenden Familienmitglieder bestimmt sind und entsprechend dieser Bestimmung verwendet werden,
 
 2. den in Nummer 1 bezeichneten Vertretungen in der Bundesrepublik Deutschland aus Drittländern zugehen und als Dienstgegenstände oder zum Bau oder Umbau von Gebäuden der Vertretungen verwendet werden oder als Einrichtungsstück mit den Gebäuden fest verbunden werden sollen.
+
+Der Bezug aus einem Zollager oder aus der aktiven Veredelung ist nur nach Gestellung bei der zuständigen Zollstelle zulässig.
 
 (2) Die Einfuhrabgabenfreiheit ist ausgeschlossen für Waren zum Gebrauch oder Verbrauch durch
 
@@ -234,7 +304,13 @@ Frei von Einfuhrabgaben im Sinne des Artikels 4 Nr. 10 Zollkodex sind folgende B
 
 2. schwimmende Arbeitsgeräte wie Bagger, Krane, Getreideheber,
 
-3. Wasserfahrzeuge, diea)zur wassersportlichen Schulung eingesetzt sind, wie Wasserfahrzeuge von Yacht-, Navigations-, Tauch- und anderen Wassersportschulen,b)zur Ausübung des Wassersports einem Dritten überlassen werden, ohne Rücksicht darauf, von wem sie geführt werden. zur wassersportlichen Schulung eingesetzt sind, wie Wasserfahrzeuge von Yacht-, Navigations-, Tauch- und anderen Wassersportschulen, zur Ausübung des Wassersports einem Dritten überlassen werden, ohne Rücksicht darauf, von wem sie geführt werden.
+3. Wasserfahrzeuge, die
+
+a) zur wassersportlichen Schulung eingesetzt sind, wie Wasserfahrzeuge von Yacht-, Navigations-, Tauch- und anderen Wassersportschulen,
+
+b) zur Ausübung des Wassersports einem Dritten überlassen werden, ohne Rücksicht darauf, von wem sie geführt werden.
+
+Gegen Entrichtung der Einfuhrabgaben kann zugelassen werden, Schweröle und Schmierstoffe eines nach Satz 1 begünstigten Wasserfahrzeuges zu anderen Zwecken zu verwenden, wenn das Fahrzeug gelegentlich zu einem Zweck nach Satz 2 Nr. 1 eingesetzt werden soll.
 
 (2) Frei von Einfuhrabgaben im Sinne des Artikels 4 Nr. 10 Zollkodex sind folgende Betriebsstoffe, die auf anderen als den nach Absatz 1 Satz 1 begünstigten Wasserfahrzeugen aus einem Drittland eingeführt und auf ihnen zum Motorenantrieb und zum Schmieren - als Treibstoff eingeführtes Schweröl auch zum Heizen - verwendet werden:
 
@@ -243,6 +319,8 @@ Frei von Einfuhrabgaben im Sinne des Artikels 4 Nr. 10 Zollkodex sind folgende B
 2. Treibstoffe in Reservebehältern bis zu 30 Litern und
 
 3. Schmierstoffe, Vorräte jedoch nur bis zu insgesamt 2 Kilogramm.
+
+Die Einfuhrabgabenfreiheit für Treibstoffe ist ausgeschlossen, soweit diese zum Antrieb von Arbeitsgeräten verwendet werden. Die Einfuhrabgabenfreiheit hängt davon ab, daß die Betriebsstoffe nicht im deutschen Teil des Zollgebiets der Gemeinschaft einfuhrabgabenfrei oder mit dem Anspruch auf Erlaß, Erstattung oder Vergütung von Einfuhrabgaben bezogen worden sind oder die Fahrt nach den Umständen nicht zum Erwerb der Betriebsstoffe unternommen worden ist.
 
 (3) Die aus einem anderen Mitgliedstaat der Europäischen Gemeinschaft auf Binnenwasserstraßen verbrachten Betriebsstoffe sind vom Schiffsführer in den in Artikel 293 der Durchführungsverordnung zum Zollkodex genannten Unterlagen nach Art und Menge unverzüglich anzuschreiben. Mit der Anschreibung gelten sie als in den freien Verkehr zur besonderen Verwendung übergeführt. Dies gilt auch für Betriebsstoffe, die in einem anderen Mitgliedstaat unter zollamtliche Überwachung gestellt worden sind.
 
@@ -340,6 +418,8 @@ Für die Erteilung von verbindlichen Zolltarifauskünften und verbindlichen Ursp
 
 3. über das Küstengebiet (Anlage 1) hinausfahren.
 
+Für Wassersportfahrzeuge hängt die Bezugsberechtigung auch davon ab, dass mit ihnen eine Reise von mindestens 72 Stunden Dauer angetreten wird. Die Bezugsberechtigung für Wassersportfahrzeuge umfasst nur die Menge an Schiffsbedarf, die dem Bedarf dieser Reise entspricht. Als Wassersportfahrzeuge gelten alle Schiffe, die weder in der gewerblichen Schifffahrt eingesetzt noch Behördenfahrzeuge einschließlich Kriegsschiffe sind.
+
 (4) Die Bezugsberechtigung für Reisebedarf im Seeverkehr ist gegeben für Schiffe, ausgenommen Wassersportfahrzeuge, die nachweisbar unmittelbar einen Hafen in einem Drittland oder einen Hafen außerhalb des Verbrauchsteuergebiets der Europäischen Gemeinschaft anlaufen. Bei Fahrten zu den zuletzt genannten Häfen umfasst die Bezugsberechtigung nur unversteuerte verbrauchsteuerpflichtige Gemeinschaftswaren. Absatz 3 Satz 2 gilt entsprechend.
 
 (5) Von der Bezugsberechtigung nach den Absätzen 3 und 4 sind ausgenommen:
@@ -358,6 +438,8 @@ Für die Erteilung von verbindlichen Zolltarifauskünften und verbindlichen Ursp
 
 2. für vom Hauptzollamt zugelassene Verkaufsstellen auf Zollflugplätzen zur Abgabe vor dem Abflug.
 
+Die Bezugsberechtigung für Reisebedarf ist auch gegeben für unversteuerte verbrauchsteuerpflichtige Gemeinschaftswaren zur Abgabe im Flugverkehr mit Gebieten außerhalb des Verbrauchsteuergebiets der Europäischen Gemeinschaft.
+
 (8) Nichtgemeinschaftswaren, die als Schiffs- und Reisebedarf im Seeverkehr nach den Absätzen 2 bis 5 abgegeben und bezogen wurden, gelten zur Ausfuhr oder Wiederausfuhr überlassen mit der Maßgabe, dass sie mit Beginn der seewärtigen Fahrt ge- oder verbraucht werden dürfen.
 
 (9) In den Fällen, in denen nach zollrechtlichen Vorschriften ein Ausfuhrverfahren durchgeführt wird, sind die unversteuerten verbrauchsteuerpflichtigen Gemeinschaftswaren, die als Schiffs- und Reisebedarf im Seeverkehr nach den Absätzen 2 bis 5 abgegeben und bezogen werden, nach den verbrauchsteuerrechtlichen Vorschriften über die Ausfuhr unter Steueraussetzung an eine der in Absatz 2 genannten Personen abzugeben und von dieser aus dem Verbrauchsteuergebiet der Europäischen Gemeinschaft zu befördern. Die Steuer entsteht bei Unregelmäßigkeiten nach den verbrauchsteuerrechtlichen Vorschriften über Unregelmäßigkeiten während der Beförderung unter Steueraussetzung. Ein Ge- oder Verbrauch der Waren nach Beginn der seewärtigen Fahrt ist keine Unregelmäßigkeit nach Satz 2. In den übrigen Fällen sind die unversteuerten verbrauchsteuerpflichtigen Gemeinschaftswaren nach den verbrauchsteuerrechtlichen Vorschriften über Beförderungen im Steuergebiet an Verwender an eine der in Absatz 2 genannten Personen zu befördern. Die in Absatz 2 genannten Personen gelten insoweit als Verwender im Sinne der Verbrauchsteuergesetze. Die Steuer entsteht bei zweckwidriger Verwendung nach den verbrauchsteuerrechtlichen Vorschriften über die zweckwidrige Verwendung verbrauchsteuerpflichtiger Waren. Satz 3 gilt entsprechend. Werden unversteuerte verbrauchsteuerpflichtige Gemeinschaftswaren, die als Schiffs- und Reisebedarf im Seeverkehr bezogen wurden, von einer der in Absatz 2 genannten Personen in das Steuergebiet verbracht, gelten die Sätze 5 bis 7 entsprechend. Die Waren sind dem für den Ort des Verbringens zuständigen Hauptzollamt zu melden und auf Verlangen vorzuführen, es sei denn, sie sind bereits nach Maßgabe des Zollkodex und der Durchführungsverordnung zum Zollkodex zu gestellen. Das Hauptzollamt kann dazu Anordnungen treffen.
@@ -373,6 +455,8 @@ Für die Erteilung von verbindlichen Zolltarifauskünften und verbindlichen Ursp
 2. der Name, die Art und das Fahrtziel des Schiffs,
 
 3. bei Wassersportfahrzeugen auch die Dauer der Reise und die Zahl der Teilnehmerinnen und Teilnehmer.
+
+Der Bezieher nach Absatz 2 hat den Empfang der Waren auf allen Ausfertigungen des Lieferzettels zu bestätigen. Je eine Ausfertigung verbleibt bei diesem und beim Händler. Eine dritte Ausfertigung hat der Händler nach der Lieferung bei dem für den Ort des Bezugs der Waren zuständigen Hauptzollamt vorzulegen. Unversteuerte verbrauchsteuerpflichtige Gemeinschaftswaren sind dem für den Ort des Bezugs zuständigen Hauptzollamt vorzuführen. Die Generalzolldirektion regelt weitere Einzelheiten des Überwachungsverfahrens und veröffentlicht diese Regelung unter www.zoll.de.
 
 (13) Die Absätze 8, 9 und 11 gelten für Flugzeugbedarf und im Flugverkehr bezogenen und abgegebenen Reisebedarf entsprechend. Im Übrigen regelt das für den Ort des Bezugs des Flugzeug- und Reisebedarfs im Luftverkehr zuständige Hauptzollamt das Verfahren, nach dem die Lieferung und der Bezug von Flugzeug- und Reisebedarf zollamtlich überwacht werden.
 
@@ -391,6 +475,32 @@ Auf Verlangen mittels der in Anlage 3 aufgeführten Zeichen sind Schiffsführer 
 1. von Reisenden gelegentlich und ausschließlich zum persönlichen Gebrauch oder Verbrauch, für ihren Haushalt oder als Geschenk in ihrem persönlichen Gepäck eingeführt werden oder
 
 2. in gelegentlichen Sendungen nichtkommerzieller Art von natürlichen Personen aus Gebieten, die weder zum Zollgebiet der Gemeinschaft noch zu der Insel Helgoland gehören, unentgeltlich an andere natürliche Personen gesandt werden und ausschließlich zum persönlichen Gebrauch oder Verbrauch im Haushalt des Empfängers bestimmt sind
+
+und deren Wert je Reisender oder je Sendung 700 Euro nicht übersteigt, werden die Einfuhrabgaben nach den in Absatz 2 festgesetzten pauschalierten Sätzen erhoben. Den Reisenden im Sinne der Nummer 1 werden Personen gleichgestellt, die aus einer Freizone des Kontrolltyps I einreisen.
+
+(2) Es gelten folgende pauschalierte Einfuhrabgabensätze:
+
+|  |  |  | präferenz- berechtigte Waren | andere Waren |
+| --- | --- | --- | --- | --- |
+|  |  |  | EUR je Liter | EUR je Liter |
+| 1. | Schaumwein | 2,20 | 2,30 |  |
+| 2. | Likörwein, Wermutwein und anderer aromatisierter Wein | 2,10 | 2,10 |  |
+| 3. | a) | Ethylalkohol mit einem Alkoholgehalt von 80 % vol oder mehr, unvergällt, bis zu 5 Liter | 14,40 | 14,50 |
+|  | b) | Ethylalkohol mit einem Alkoholgehalt von weniger als 80 % vol, unvergällt, bis zu 5 Liter | 9,80 | 9,90 |
+|  | c) | zusammengesetzte alkohol- haltige Zubereitungen sowie Branntwein, Likör und andere Spirituosen der Unterpositionen 2208 2012 bis 2208 9078 des Zolltarifs | 6,60 | 6,80 |
+| 4. | a) | Zigaretten | 0,18 je Stück | 0,19 je Stück |
+|  | b) | Zigarren und Zigarillos bis zu 250 Stück | 27 % | 42 % |
+|  |  |  | des inländischen Kleinverkaufspreises für Zigarren oder Zigarillos derselben Marke oder gleichartiger Beschaffenheit |  |
+|  |  |  | EUR je kg | EUR je kg |
+|  | c) | Feinschnitt bis zu 1 Kilogramm | 70,30 | 82,80 |
+|  | d) | Pfeifentabak bis zu 1 Kilogramm | 35,40 | 49,30 |
+|  |  |  | EUR je Liter | EUR je Liter |
+| 5. | a) | Vergaserkraftstoff | 0,90 | 0,90 |
+|  | b) | Dieselkraftstoff | 0,70 | 0,70 |
+|  |  |  | % des Wertes | % des Wertes |
+| 6. | andere Waren, ausgenommen Bier im Sinne des § 1 Abs. 2 des Biersteuergesetzes 1993 vom 21. Dezember 1992 (BGBl. I S. 2150, 2158; 1993 I S. 169), das zuletzt durch Artikel 15 des Gesetzes vom 29. Dezember 2003 (BGBl. I S. 3076) geändert worden ist, in der jeweils geltenden Fassung | 15 | 17,5. |  |
+
+Alle Gewichtsangaben dieses Absatzes beziehen sich auf das Eigengewicht.
 
 (3) Die pauschalierten Abgabensätze sind für Waren, die tariflich zollfrei sind, nur auf Antrag desjenigen, der zur Zahlung der Einfuhrabgaben herangezogen wird, anzuwenden. Die pauschalierten Abgabensätze sind nicht anzuwenden, wenn derjenige, der zur Zahlung der Einfuhrabgaben herangezogen wird, ihre Erhebung nach dem Zolltarif und nach den in Betracht kommenden Steuergesetzen vor der buchmäßigen Erfassung der Einfuhrabgaben beantragt.
 
@@ -520,7 +630,17 @@ Der buchmäßig erfaßte Einfuhr- oder Ausfuhrabgabenbetrag kann dem Zollschuldn
 
 15. entgegen Artikel 359 Abs. 2, auch in Verbindung mit Artikel 358 Abs. 5, bei einer Durchgangszollstelle einen Grenzübergangsschein nach dem Muster in Anhang 46 nicht abgibt,
 
-16. entgegen Artikel 360 Abs. 1 Buchstabe a bis d oder e, jeweils auch in Verbindung mit Artikel 358 Abs. 5,a)bei einer Änderung der verbindlichen Beförderungsstrecke,b)wenn der Verschluss während der Beförderung aus nicht vom Beförderer zu vertretenen Gründen verletzt wird,c)wenn die Waren auf ein anderes Beförderungsmittel umgeladen werden oderd)wenn eine unmittelbar drohende Gefahr zum teilweisen oder vollständigen Entladen des Beförderungsmittels zwingt, bei einer Änderung der verbindlichen Beförderungsstrecke, wenn der Verschluss während der Beförderung aus nicht vom Beförderer zu vertretenen Gründen verletzt wird, wenn die Waren auf ein anderes Beförderungsmittel umgeladen werden oder wenn eine unmittelbar drohende Gefahr zum teilweisen oder vollständigen Entladen des Beförderungsmittels zwingt, die Exemplare Nummer 4 und 5 der Versandanmeldung oder das Versandbegleitdokument nicht mit einem entsprechenden Vermerk versieht oder sie der nächsten Zollbehörde nicht unter Vorführung der Sendung vorlegt,
+16. entgegen Artikel 360 Abs. 1 Buchstabe a bis d oder e, jeweils auch in Verbindung mit Artikel 358 Abs. 5,
+
+a) bei einer Änderung der verbindlichen Beförderungsstrecke,
+
+b) wenn der Verschluss während der Beförderung aus nicht vom Beförderer zu vertretenen Gründen verletzt wird,
+
+c) wenn die Waren auf ein anderes Beförderungsmittel umgeladen werden oder
+
+d) wenn eine unmittelbar drohende Gefahr zum teilweisen oder vollständigen Entladen des Beförderungsmittels zwingt,
+
+die Exemplare Nummer 4 und 5 der Versandanmeldung oder das Versandbegleitdokument nicht mit einem entsprechenden Vermerk versieht oder sie der nächsten Zollbehörde nicht unter Vorführung der Sendung vorlegt,
 
 17. entgegen Artikel 379 Abs. 4 Satz 2 bei einem unzureichenden Referenzbetrag die Stelle der Bürgschaftsleistung nicht benachrichtigt,
 
@@ -554,22 +674,128 @@ Der buchmäßig erfaßte Einfuhr- oder Ausfuhrabgabenbetrag kann dem Zollschuldn
 
 Diese Verordnung tritt am 1. Januar 1994 in Kraft.
 
-### Anlage 1 — (zu § 14 Abs. 3, § 27 Abs. 3 Satz 3)
+### Anlage 1 — (zu § 14 Abs. 3, § 27 Abs. 3 Satz 3) Küstengebiet
+
+(Fundstelle: BGBl. I 1993, 2460; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Das Gebiet vor der deutschen Küste (Küstengebiet) wird seewärts wie folgt begrenzt:
 
-I. in der Nordsee:a)durch die Gerade 53 Grad 35'18" N-Breite, 6 Grad 12'00" O-Länge und 53 Grad 51'21" N-Breite, 6 Grad 20'18" O-Länge,b)durch die Gerade 53 Grad 51'21" N-Breite, 6 Grad 20'18" O-Länge und 54 Grad 01'39" N-Breite, 7 Grad 33'04" O-Länge,c)durch die Gerade 54 Grad 01'39" N-Breite, 7 Grad 33'04" O-Länge und 54 Grad 08'40" N-Breite, 7 Grad 52'55" O-Länge,d)durch die Gerade 54 Grad 08'40" N-Breite, 7 Grad 52'55" O-Länge und 54 Grad 10'39" N-Breite, 7 Grad 48'15" O-Länge,e)durch die Gerade 54 Grad 10'39" N-Breite, 7 Grad 48'15" O-Länge und 54 Grad 14'26" N-Breite, 7 Grad 49'50" O-Länge,f)durch die Gerade 54 Grad 14'26" N-Breite, 7 Grad 49'50" O-Länge und 54 Grad 12'18" N-Breite, 8 Grad 07'54" O-Länge,g)durch die Gerade 54 Grad 12'18" N-Breite, 8 Grad 07'54" O-Länge und 54 Grad 33'48" N-Breite, 8 Grad 04'00" O-Länge,h)durch die Gerade 54 Grad 33'48" N-Breite, 8 Grad 04'00" O-Länge und 54 Grad 54'27" N-Breite, 8 Grad 04'12" O-Länge,i)durch die Gerade 54 Grad 54'27" N-Breite, 8 Grad 04'12" O-Länge und 55 Grad 03'45" N-Breite, 8 Grad 02'55" O-Länge und nördlich bis zur Höhe der deutsch-dänischen Grenze; durch die Gerade 53 Grad 35'18" N-Breite, 6 Grad 12'00" O-Länge und 53 Grad 51'21" N-Breite, 6 Grad 20'18" O-Länge, durch die Gerade 53 Grad 51'21" N-Breite, 6 Grad 20'18" O-Länge und 54 Grad 01'39" N-Breite, 7 Grad 33'04" O-Länge, durch die Gerade 54 Grad 01'39" N-Breite, 7 Grad 33'04" O-Länge und 54 Grad 08'40" N-Breite, 7 Grad 52'55" O-Länge, durch die Gerade 54 Grad 08'40" N-Breite, 7 Grad 52'55" O-Länge und 54 Grad 10'39" N-Breite, 7 Grad 48'15" O-Länge, durch die Gerade 54 Grad 10'39" N-Breite, 7 Grad 48'15" O-Länge und 54 Grad 14'26" N-Breite, 7 Grad 49'50" O-Länge, durch die Gerade 54 Grad 14'26" N-Breite, 7 Grad 49'50" O-Länge und 54 Grad 12'18" N-Breite, 8 Grad 07'54" O-Länge, durch die Gerade 54 Grad 12'18" N-Breite, 8 Grad 07'54" O-Länge und 54 Grad 33'48" N-Breite, 8 Grad 04'00" O-Länge, durch die Gerade 54 Grad 33'48" N-Breite, 8 Grad 04'00" O-Länge und 54 Grad 54'27" N-Breite, 8 Grad 04'12" O-Länge, durch die Gerade 54 Grad 54'27" N-Breite, 8 Grad 04'12" O-Länge und 55 Grad 03'45" N-Breite, 8 Grad 02'55" O-Länge und nördlich bis zur Höhe der deutsch-dänischen Grenze;
+I. in der Nordsee:
 
-II. in der Ostsee:a)durch die deutsch-dänische Grenze,b)weiter durch die Gerade zum Punkt 54 Grad 49'12" N-Breite, 09 Grad 56'36" O-Länge,c)durch die Gerade 54 Grad 49'12" N-Breite, 09 Grad 56'36" O-Länge und 54 Grad 46'12" N-Breite, 10 Grad 05'54" O-Länge,d)durch die Gerade 54 Grad 46'12" N-Breite, 10 Grad 05'54" O-Länge und 54 Grad 39'42" N-Breite, 10 Grad 09'00" O-Länge,e)durch die Gerade 54 Grad 39'42" N-Breite, 10 Grad 09'00" O-Länge und 54 Grad 31'00" N-Breite, 10 Grad 18'24" O-Länge,f)durch die Gerade 54 Grad 31'00" N-Breite, 10 Grad 18'24" O-Länge und 54 Grad 35'00" N-Breite, 10 Grad 33'24" O-Länge,g)durch die Gerade 54 Grad 35'00" N-Breite, 10 Grad 33'24" O-Länge und 54 Grad 37'06" N-Breite, 11 Grad 09'18" O-Länge,h)durch die Gerade 54 Grad 37'06" N-Breite, 11 Grad 09'18" O-Länge und 54 Grad 31'24" N-Breite, 11 Grad 26'00" O-Länge,i)durch die Gerade 54 Grad 31'24" N-Breite, 11 Grad 26'00" O-Länge und 54 Grad 18'18" N-Breite, 11 Grad 24'18" O-Länge,k)durch die Gerade 54 Grad 18'18" N-Breite, 11 Grad 24'18" O-Länge und 54 Grad 12'48" N-Breite, 11 Grad 24'18" O-Länge,l)durch die Gerade 54 Grad 12'48" N-Breite, 11 Grad 24'18" O-Länge und 54 Grad 21'10" N-Breite, 11 Grad 48'00" O-Länge,m)durch die Gerade 54 Grad 21'10" N-Breite, 11 Grad 48'00" O-Länge und 54 Grad 21'10" N-Breite, 12 Grad 08'40" O-Länge,n)durch die Gerade 54 Grad 21'10" N-Breite, 12 Grad 08'40" O-Länge und 54 Grad 28'40" N-Breite, 12 Grad 16'45" O-Länge,o)durch die Gerade 54 Grad 26'40" N-Breite, 12 Grad 16'45" O-Länge und 54 Grad 36'40" N-Breite, 12 Grad 23'18" O-Länge,p)durch die Gerade 54 Grad 36'40" N-Breite, 12 Grad 23'18" O-Länge und 54 Grad 44'02" N-Breite, 12 Grad 41'54" O-Länge,q)weiter in einem Abstand von 12 sm von der Basislinie gemessen bis zu dem Punkt 54 Grad 26'34" N-Breite, 14 Grad 04'49" O-Länge,r)durch die Gerade 54 Grad 26'34" N-Breite, 14 Grad 04'49" O-Länge und 54 Grad 16'45" N-Breite, 14 Grad 04'18" O-Länge,s)durch die Gerade 54 Grad 18'45" N-Breite, 14 Grad 04'18" O-Länge und 54 Grad 14'25" N-Breite, 14 Grad 10'12" O-Länge,t)durch die Gerade 54 Grad 14'25" N-Breite, 14 Grad 10'12" O-Länge und 54 Grad 07'40" N-Breite, 14 Grad 12'12" O-Länge,u)durch die Gerade 54 Grad 07'40" N-Breite, 14 Grad 12'12" O-Länge und 53 Grad 59'21" N-Breite, 14 Grad 14'39" O-Länge,v)durch die Gerade 53 Grad 59'21" N-Breite, 14 Grad 14'39" O-Länge und 53 Grad 55'45" N-Breite, 14 Grad 13'41" O-Länge. durch die deutsch-dänische Grenze, weiter durch die Gerade zum Punkt 54 Grad 49'12" N-Breite, 09 Grad 56'36" O-Länge, durch die Gerade 54 Grad 49'12" N-Breite, 09 Grad 56'36" O-Länge und 54 Grad 46'12" N-Breite, 10 Grad 05'54" O-Länge, durch die Gerade 54 Grad 46'12" N-Breite, 10 Grad 05'54" O-Länge und 54 Grad 39'42" N-Breite, 10 Grad 09'00" O-Länge, durch die Gerade 54 Grad 39'42" N-Breite, 10 Grad 09'00" O-Länge und 54 Grad 31'00" N-Breite, 10 Grad 18'24" O-Länge, durch die Gerade 54 Grad 31'00" N-Breite, 10 Grad 18'24" O-Länge und 54 Grad 35'00" N-Breite, 10 Grad 33'24" O-Länge, durch die Gerade 54 Grad 35'00" N-Breite, 10 Grad 33'24" O-Länge und 54 Grad 37'06" N-Breite, 11 Grad 09'18" O-Länge, durch die Gerade 54 Grad 37'06" N-Breite, 11 Grad 09'18" O-Länge und 54 Grad 31'24" N-Breite, 11 Grad 26'00" O-Länge, durch die Gerade 54 Grad 31'24" N-Breite, 11 Grad 26'00" O-Länge und 54 Grad 18'18" N-Breite, 11 Grad 24'18" O-Länge, durch die Gerade 54 Grad 18'18" N-Breite, 11 Grad 24'18" O-Länge und 54 Grad 12'48" N-Breite, 11 Grad 24'18" O-Länge, durch die Gerade 54 Grad 12'48" N-Breite, 11 Grad 24'18" O-Länge und 54 Grad 21'10" N-Breite, 11 Grad 48'00" O-Länge, durch die Gerade 54 Grad 21'10" N-Breite, 11 Grad 48'00" O-Länge und 54 Grad 21'10" N-Breite, 12 Grad 08'40" O-Länge, durch die Gerade 54 Grad 21'10" N-Breite, 12 Grad 08'40" O-Länge und 54 Grad 28'40" N-Breite, 12 Grad 16'45" O-Länge, durch die Gerade 54 Grad 26'40" N-Breite, 12 Grad 16'45" O-Länge und 54 Grad 36'40" N-Breite, 12 Grad 23'18" O-Länge, durch die Gerade 54 Grad 36'40" N-Breite, 12 Grad 23'18" O-Länge und 54 Grad 44'02" N-Breite, 12 Grad 41'54" O-Länge, weiter in einem Abstand von 12 sm von der Basislinie gemessen bis zu dem Punkt 54 Grad 26'34" N-Breite, 14 Grad 04'49" O-Länge, durch die Gerade 54 Grad 26'34" N-Breite, 14 Grad 04'49" O-Länge und 54 Grad 16'45" N-Breite, 14 Grad 04'18" O-Länge, durch die Gerade 54 Grad 18'45" N-Breite, 14 Grad 04'18" O-Länge und 54 Grad 14'25" N-Breite, 14 Grad 10'12" O-Länge, durch die Gerade 54 Grad 14'25" N-Breite, 14 Grad 10'12" O-Länge und 54 Grad 07'40" N-Breite, 14 Grad 12'12" O-Länge, durch die Gerade 54 Grad 07'40" N-Breite, 14 Grad 12'12" O-Länge und 53 Grad 59'21" N-Breite, 14 Grad 14'39" O-Länge, durch die Gerade 53 Grad 59'21" N-Breite, 14 Grad 14'39" O-Länge und 53 Grad 55'45" N-Breite, 14 Grad 13'41" O-Länge.
+a) durch die Gerade 53 Grad 35'18" N-Breite, 6 Grad 12'00" O-Länge und 53 Grad 51'21" N-Breite, 6 Grad 20'18" O-Länge,
+
+b) durch die Gerade 53 Grad 51'21" N-Breite, 6 Grad 20'18" O-Länge und 54 Grad 01'39" N-Breite, 7 Grad 33'04" O-Länge,
+
+c) durch die Gerade 54 Grad 01'39" N-Breite, 7 Grad 33'04" O-Länge und 54 Grad 08'40" N-Breite, 7 Grad 52'55" O-Länge,
+
+d) durch die Gerade 54 Grad 08'40" N-Breite, 7 Grad 52'55" O-Länge und 54 Grad 10'39" N-Breite, 7 Grad 48'15" O-Länge,
+
+e) durch die Gerade 54 Grad 10'39" N-Breite, 7 Grad 48'15" O-Länge und 54 Grad 14'26" N-Breite, 7 Grad 49'50" O-Länge,
+
+f) durch die Gerade 54 Grad 14'26" N-Breite, 7 Grad 49'50" O-Länge und 54 Grad 12'18" N-Breite, 8 Grad 07'54" O-Länge,
+
+g) durch die Gerade 54 Grad 12'18" N-Breite, 8 Grad 07'54" O-Länge und 54 Grad 33'48" N-Breite, 8 Grad 04'00" O-Länge,
+
+h) durch die Gerade 54 Grad 33'48" N-Breite, 8 Grad 04'00" O-Länge und 54 Grad 54'27" N-Breite, 8 Grad 04'12" O-Länge,
+
+i) durch die Gerade 54 Grad 54'27" N-Breite, 8 Grad 04'12" O-Länge und 55 Grad 03'45" N-Breite, 8 Grad 02'55" O-Länge und nördlich bis zur Höhe der deutsch-dänischen Grenze;
+
+II. in der Ostsee:
+
+a) durch die deutsch-dänische Grenze,
+
+b) weiter durch die Gerade zum Punkt 54 Grad 49'12" N-Breite, 09 Grad 56'36" O-Länge,
+
+c) durch die Gerade 54 Grad 49'12" N-Breite, 09 Grad 56'36" O-Länge und 54 Grad 46'12" N-Breite, 10 Grad 05'54" O-Länge,
+
+d) durch die Gerade 54 Grad 46'12" N-Breite, 10 Grad 05'54" O-Länge und 54 Grad 39'42" N-Breite, 10 Grad 09'00" O-Länge,
+
+e) durch die Gerade 54 Grad 39'42" N-Breite, 10 Grad 09'00" O-Länge und 54 Grad 31'00" N-Breite, 10 Grad 18'24" O-Länge,
+
+f) durch die Gerade 54 Grad 31'00" N-Breite, 10 Grad 18'24" O-Länge und 54 Grad 35'00" N-Breite, 10 Grad 33'24" O-Länge,
+
+g) durch die Gerade 54 Grad 35'00" N-Breite, 10 Grad 33'24" O-Länge und 54 Grad 37'06" N-Breite, 11 Grad 09'18" O-Länge,
+
+h) durch die Gerade 54 Grad 37'06" N-Breite, 11 Grad 09'18" O-Länge und 54 Grad 31'24" N-Breite, 11 Grad 26'00" O-Länge,
+
+i) durch die Gerade 54 Grad 31'24" N-Breite, 11 Grad 26'00" O-Länge und 54 Grad 18'18" N-Breite, 11 Grad 24'18" O-Länge,
+
+k) durch die Gerade 54 Grad 18'18" N-Breite, 11 Grad 24'18" O-Länge und 54 Grad 12'48" N-Breite, 11 Grad 24'18" O-Länge,
+
+l) durch die Gerade 54 Grad 12'48" N-Breite, 11 Grad 24'18" O-Länge und 54 Grad 21'10" N-Breite, 11 Grad 48'00" O-Länge,
+
+m) durch die Gerade 54 Grad 21'10" N-Breite, 11 Grad 48'00" O-Länge und 54 Grad 21'10" N-Breite, 12 Grad 08'40" O-Länge,
+
+n) durch die Gerade 54 Grad 21'10" N-Breite, 12 Grad 08'40" O-Länge und 54 Grad 28'40" N-Breite, 12 Grad 16'45" O-Länge,
+
+o) durch die Gerade 54 Grad 26'40" N-Breite, 12 Grad 16'45" O-Länge und 54 Grad 36'40" N-Breite, 12 Grad 23'18" O-Länge,
+
+p) durch die Gerade 54 Grad 36'40" N-Breite, 12 Grad 23'18" O-Länge und 54 Grad 44'02" N-Breite, 12 Grad 41'54" O-Länge,
+
+q) weiter in einem Abstand von 12 sm von der Basislinie gemessen bis zu dem Punkt 54 Grad 26'34" N-Breite, 14 Grad 04'49" O-Länge,
+
+r) durch die Gerade 54 Grad 26'34" N-Breite, 14 Grad 04'49" O-Länge und 54 Grad 16'45" N-Breite, 14 Grad 04'18" O-Länge,
+
+s) durch die Gerade 54 Grad 18'45" N-Breite, 14 Grad 04'18" O-Länge und 54 Grad 14'25" N-Breite, 14 Grad 10'12" O-Länge,
+
+t) durch die Gerade 54 Grad 14'25" N-Breite, 14 Grad 10'12" O-Länge und 54 Grad 07'40" N-Breite, 14 Grad 12'12" O-Länge,
+
+u) durch die Gerade 54 Grad 07'40" N-Breite, 14 Grad 12'12" O-Länge und 53 Grad 59'21" N-Breite, 14 Grad 14'39" O-Länge,
+
+v) durch die Gerade 53 Grad 59'21" N-Breite, 14 Grad 14'39" O-Länge und 53 Grad 55'45" N-Breite, 14 Grad 13'41" O-Länge.
+
+Anmerkung: Die Basislinie im Sinne des Buchstabens a wird durch den Verlauf der Küstenlinie sowie der Verbindungslinien zwischen folgenden Punkten bestimmt:
+
+| 1. | Darßer Ort | 54 Grad 29'00" N-Breite, |
+| --- | --- | --- |
+| 12 Grad 30'48" O-Länge, |  |  |
+| 2. | Bernsteininsel (Darßer Ort) | 54 Grad 29'27" N-Breite, |
+| 12 Grad 32'06" O-Länge, |  |  |
+| 3. | Dornbusch (Insel Hiddensee) | 54 Grad 36'28" N-Breite, |
+| 13 Grad 08'05" O-Länge, |  |  |
+| 4. | Rehbergart | 54 Grad 38'42" N-Breite, |
+| entlang der Küstenlinie bis |  |  |
+| 13 Grad 13'27" O-Länge, |  |  |
+| 5. | Kap Arkona | 54 Grad 41'12" N-Breite, |
+| 13 Grad 25'45" O-Länge, |  |  |
+| 6. | Ranzow | 54 Grad 35'11" N-Breite, |
+| entlang der Küstenlinie bis |  |  |
+| 13 Grad 38'21" O-Länge, |  |  |
+| 7. | Kollicker Ort | 54 Grad 33'49" N-Breite, |
+| 13 Grad 40'51" O-Länge, |  |  |
+| 8. | Nordperd | 54 Grad 20'33" N-Breite, |
+| 13 Grad 46'08" O-Länge. |  |  |
 
 ### Anlage 2 — Zollzeichen
+
+(Fundstelle: BGBl. I 1993, S. 2461; 1994, S. 162; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 (1) Das Zollzeichen besteht bei Tag aus einer weißen dreieckigen Flagge mit einem waagerechten schwarzen Mittelstreifen (3. Hilfsstander der amtlichen deutschen Ausgabe des internationalen Signalhandbuches 1969). Die Flagge ist am Signalstag oberhalb der Kommandobrücke oder am Vor- oder Hintermast bis zur Höhe der Saling zu hissen.
 
 (2) Das Zollzeichen besteht bei Nacht aus einem weißen Zollicht. Dieses Licht muß mindestens 1 m, höchstens 2 m senkrecht unter dem nach Regel 23 der Internationalen Regeln von 1972 zur Verhütung von Zusammenstößen auf See (Anlage zu § 1 der Verordnung zur Seestraßenordnung vom 13. Juni 1977 - BGBl. I S. 813) - in der Fassung des Artikels 4 der Verordnung vom 7. Dezember 1994 - BGBl. I S. 3744 - vorgeschriebenen Hecklicht geführt werden. Es muß so eingerichtet und angebracht sein, daß es ein ununterbrochenes Licht über einen Bogen von mindestens 10, höchstens 12 Kompaßstrichen - je 5 oder 6 Strich von recht achteraus nach jeder Seite des Schiffes - wirft. Das Licht muß auf eine Entfernung von mindestens 1 sm sichtbar sein.
 
-### Anlage 3 — (zu § 28)
+### Anlage 3 — (zu § 28) Halte- und Bordezeichen
 
-1. auf Seeschiffahrtsstraßen im Sinne des § 1 Abs. 1 der Seeschiffahrtstraßen-Ordnung vom 3. Mai 1971 (BGBl. I S. 641) in der jeweiligen geltenden Fassung und in den Seehäfen:a)bei Tag:die Flagge "L" des Internationalen Signalbuchs oder das Schallsignal: ein kurzer Ton, ein langer Ton, zwei kurze Töne (.-..),b)bei Nacht:der als Lichtsignal gegebene Buchstabe "L" des Internationalen Signalbuchs oder das Schallsignal: ein kurzer Ton, ein langer Ton, zwei kurze Töne (.-..), bei Tag: die Flagge "L" des Internationalen Signalbuchs oder das Schallsignal: ein kurzer Ton, ein langer Ton, zwei kurze Töne (.-..), bei Nacht: der als Lichtsignal gegebene Buchstabe "L" des Internationalen Signalbuchs oder das Schallsignal: ein kurzer Ton, ein langer Ton, zwei kurze Töne (.-..),
+(Fundstelle: BGBl. I 1993, S. 2462)
 
-2. auf Binnengewässern:a)bei Tag:das Zeichen eines weißen Standers mit der Aufschrift "Zoll" und darunter eine rechteckige grüne Flagge oder das Schallsignal "Achtung": ein langer Ton (-),b)bei Nacht:das Schallsignal "Achtung": ein langer Ton (-). bei Tag: das Zeichen eines weißen Standers mit der Aufschrift "Zoll" und darunter eine rechteckige grüne Flagge oder das Schallsignal "Achtung": ein langer Ton (-), bei Nacht: das Schallsignal "Achtung": ein langer Ton (-).
+Halte- und Bordezeichen bei Zollbooten sind neben dem eingeschalteten blauen Funkellicht:
+
+1. auf Seeschiffahrtsstraßen im Sinne des § 1 Abs. 1 der Seeschiffahrtstraßen-Ordnung vom 3. Mai 1971 (BGBl. I S. 641) in der jeweiligen geltenden Fassung und in den Seehäfen:
+
+a) bei Tag:
+
+die Flagge "L" des Internationalen Signalbuchs oder das Schallsignal: ein kurzer Ton, ein langer Ton, zwei kurze Töne (.-..),
+
+b) bei Nacht:
+
+der als Lichtsignal gegebene Buchstabe "L" des Internationalen Signalbuchs oder das Schallsignal: ein kurzer Ton, ein langer Ton, zwei kurze Töne (.-..),
+
+2. auf Binnengewässern:
+
+a) bei Tag:
+
+das Zeichen eines weißen Standers mit der Aufschrift "Zoll" und darunter eine rechteckige grüne Flagge oder das Schallsignal "Achtung": ein langer Ton (-),
+
+b) bei Nacht:
+
+das Schallsignal "Achtung": ein langer Ton (-).

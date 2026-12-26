@@ -3,6 +3,7 @@
 **Abkürzung:** OGErzeugerOrgDV 2022
 **Ausfertigungsdatum:** 2022-07-22
 **Stand:** Zuletzt geändert durch Art. 1 V v. 4.6.2024 I Nr. 182
+**Hinweis:** Ersetzt V 7840-4-2 v. 25.9.2014 I 1561 (OGErzeugerOrgDV)
 
 ---
 
@@ -24,6 +25,8 @@
 
 2. die Koordinierung der Länder bei der administrativen Zusammenarbeit mit anderen Mitgliedstaaten der Europäischen Union im Hinblick auf die Einhaltung der Anerkennungsvoraussetzungen und die Kontrollen und Verwaltungssanktionen gegenüber mitgliedstaatenübergreifenden anerkannten Erzeugerorganisationen und anerkannten Vereinigungen von Erzeugerorganisationen.
 
+Im Übrigen sind für die Durchführung des Unionsrechts und dieser Verordnung die nach Landesrecht zuständigen Stellen (Landesstellen) zuständig.
+
 ## Abschnitt 2: Anerkennung von Erzeugerorganisationen, Vereinigungen von Erzeugerorganisationen und Branchenverbänden
 
 ### § 2 — Rechtsform
@@ -38,7 +41,7 @@ Als Erzeugerorganisation oder Vereinigung von Erzeugerorganisationen wird auf An
 
 2. der Mindestwert der vermarktbaren Erzeugung auf 5 000 000 Euro oder die Mindestmenge der vermarktbaren Erzeugung auf 10 000 Tonnen.
 
-(2) Abweichend von Absatz 1 Nummer 2 wird der Mindestwert der vermarktbaren Erzeugung auf
+(2) Abweichend von Absatz 1 Nummer 2 wird der Mindestwert der vermarktbaren Erzeugung auf 1 250 000 Euro festgesetzt im Fall
 
 1. einer Erzeugerorganisation, die ausschließlich Erzeugnisse vermarktet, die nach den gemeinschafts- oder unionsrechtlichen Regelungen über die ökologische oder biologische Produktion und Kennzeichnung erzeugt werden, und
 
@@ -60,9 +63,15 @@ Als Erzeugerorganisation oder Vereinigung von Erzeugerorganisationen wird auf An
 
 (1) Mitglied einer anerkannten Erzeugerorganisation kann auch sein:
 
-1. wer a)Erzeugnisse erzeugt hat, die vom Unionsrecht im Rahmen der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse hinsichtlich des Sektors Obst und Gemüse erfasst werden, oderb)andere landwirtschaftliche Erzeugnisse als die Erzeugnisse, für die eine Anerkennung als Erzeugerorganisation erfolgt, erzeugt oder erzeugt hat, Erzeugnisse erzeugt hat, die vom Unionsrecht im Rahmen der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse hinsichtlich des Sektors Obst und Gemüse erfasst werden, oder andere landwirtschaftliche Erzeugnisse als die Erzeugnisse, für die eine Anerkennung als Erzeugerorganisation erfolgt, erzeugt oder erzeugt hat,
+1. wer
+
+a) Erzeugnisse erzeugt hat, die vom Unionsrecht im Rahmen der gemeinsamen Marktorganisation für landwirtschaftliche Erzeugnisse hinsichtlich des Sektors Obst und Gemüse erfasst werden, oder
+
+b) andere landwirtschaftliche Erzeugnisse als die Erzeugnisse, für die eine Anerkennung als Erzeugerorganisation erfolgt, erzeugt oder erzeugt hat,
 
 2. wer Mitglied eines Organs der jeweiligen anerkannten Erzeugerorganisation ist.
+
+Durch die Mitgliedschaft der in Satz 1 genannten Person darf das Erreichen der im Unionsrecht festgelegten Ziele der anerkannten Erzeugerorganisation nicht beeinträchtigt werden. Die Satzung der anerkannten Erzeugerorganisation muss vorsehen, dass die in Satz 1 genannte Person von den Entscheidungen bezüglich des Betriebsfonds ausgeschlossen ist.
 
 (2) Eine natürliche oder juristische Person sowie Personengesellschaft, die ausschließlich gewerblichen Handel mit Obst und Gemüse betreibt, kann nicht Mitglied einer anerkannten Erzeugerorganisation sein.
 
@@ -74,13 +83,19 @@ Als Erzeugerorganisation oder Vereinigung von Erzeugerorganisationen wird auf An
 
 1. jedes Mitglied nur weniger als 50 Prozent der Stimmrechte ausüben kann und
 
-2. bei einer anerkannten Erzeugerorganisation, a)die bis zu 15 Mitglieder hat, zwei Mitglieder zusammen nur weniger als 75 Prozent der Stimmrechte ausüben können, oderb)die mehr als 15 Mitglieder hat, drei oder weniger Mitglieder zusammen nur weniger als 75 Prozent der Stimmrechte ausüben können. die bis zu 15 Mitglieder hat, zwei Mitglieder zusammen nur weniger als 75 Prozent der Stimmrechte ausüben können, oder die mehr als 15 Mitglieder hat, drei oder weniger Mitglieder zusammen nur weniger als 75 Prozent der Stimmrechte ausüben können.
+2. bei einer anerkannten Erzeugerorganisation,
+
+a) die bis zu 15 Mitglieder hat, zwei Mitglieder zusammen nur weniger als 75 Prozent der Stimmrechte ausüben können, oder
+
+b) die mehr als 15 Mitglieder hat, drei oder weniger Mitglieder zusammen nur weniger als 75 Prozent der Stimmrechte ausüben können.
 
 (2) Die Satzung muss ferner sicherstellen, dass bei einer anerkannten Erzeugerorganisation,
 
 1. die bis zu 15 Mitglieder hat, jedes Mitglied nur weniger als 50 Prozent der Geschäftsanteile hält, und
 
 2. die mehr als 15 Mitglieder hat, auch zwei Mitglieder zusammen nur weniger als 50 Prozent der Geschäftsanteile halten.
+
+Die zuständige Stelle kann auf Antrag eine Überschreitung der Obergrenzen nach Satz 1 zulassen, sofern sichergestellt ist, dass die Rechte und Interessen der Minderheit gewahrt sind.
 
 (3) Ist eine juristische Person oder Personengesellschaft Mitglied einer anerkannten Erzeugerorganisation, so gilt für die Feststellung der Obergrenzen nach den Absätzen 1 und 2:
 
@@ -154,7 +169,19 @@ Auf Branchenverbände im Geltungsbereich dieser Verordnung sind die einschlägig
 
 9. für jedes Durchführungsjahr des Programms den Finanzierungs- und Zeitplan für die Vorhaben,
 
-10. die schriftliche oder elektronische Zusicherung der anerkannten Erzeugerorganisation oder anerkannten Vereinigung von Erzeugerorganisationen, dass sie einhalten wird die Bestimmungen a)der Verordnung (EU) 2021/2115,b)der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608; L 130 vom 19.5.2016, S. 14), die zuletzt durch die Delegierte Verordnung (EU) 2022/42 (ABl. L 9 vom 14.1.2022, S. 3) geändert worden ist,c)der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates (ABl. L 347 vom 20.12.2013, S. 671; L 189 vom 27.6.2014, S. 261; L 130 vom 19.5.2016, S. 18; L 34 vom 9.2.2017, S. 41; L 106 vom 6.4.2020, S. 12), die zuletzt durch die Verordnung (EU) 2021/2117 (ABl. L 435 vom 6.12.2021, S. 262) geändert worden ist,d)der Delegierten Verordnung (EU) 2022/126,e)der Delegierten Verordnung (EU) 2017/891 der Kommission vom 13. März 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Sektoren Obst und Gemüse sowie Verarbeitungserzeugnisse aus Obst und Gemüse und zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf die in diesen Sektoren anzuwendenden Sanktionen und zur Änderung der Durchführungsverordnung (EU) Nr. 543/2011 der Kommission undf)der vorliegenden Verordnung, und der Verordnung (EU) 2021/2115, der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608; L 130 vom 19.5.2016, S. 14), die zuletzt durch die Delegierte Verordnung (EU) 2022/42 (ABl. L 9 vom 14.1.2022, S. 3) geändert worden ist, der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates (ABl. L 347 vom 20.12.2013, S. 671; L 189 vom 27.6.2014, S. 261; L 130 vom 19.5.2016, S. 18; L 34 vom 9.2.2017, S. 41; L 106 vom 6.4.2020, S. 12), die zuletzt durch die Verordnung (EU) 2021/2117 (ABl. L 435 vom 6.12.2021, S. 262) geändert worden ist, der Delegierten Verordnung (EU) 2022/126, der Delegierten Verordnung (EU) 2017/891 der Kommission vom 13. März 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Sektoren Obst und Gemüse sowie Verarbeitungserzeugnisse aus Obst und Gemüse und zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf die in diesen Sektoren anzuwendenden Sanktionen und zur Änderung der Durchführungsverordnung (EU) Nr. 543/2011 der Kommission und der vorliegenden Verordnung, und
+10. die schriftliche oder elektronische Zusicherung der anerkannten Erzeugerorganisation oder anerkannten Vereinigung von Erzeugerorganisationen, dass sie einhalten wird die Bestimmungen
+
+a) der Verordnung (EU) 2021/2115,
+
+b) der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608; L 130 vom 19.5.2016, S. 14), die zuletzt durch die Delegierte Verordnung (EU) 2022/42 (ABl. L 9 vom 14.1.2022, S. 3) geändert worden ist,
+
+c) der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 des Rates (ABl. L 347 vom 20.12.2013, S. 671; L 189 vom 27.6.2014, S. 261; L 130 vom 19.5.2016, S. 18; L 34 vom 9.2.2017, S. 41; L 106 vom 6.4.2020, S. 12), die zuletzt durch die Verordnung (EU) 2021/2117 (ABl. L 435 vom 6.12.2021, S. 262) geändert worden ist,
+
+d) der Delegierten Verordnung (EU) 2022/126,
+
+e) der Delegierten Verordnung (EU) 2017/891 der Kommission vom 13. März 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Sektoren Obst und Gemüse sowie Verarbeitungserzeugnisse aus Obst und Gemüse und zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf die in diesen Sektoren anzuwendenden Sanktionen und zur Änderung der Durchführungsverordnung (EU) Nr. 543/2011 der Kommission und
+
+f) der vorliegenden Verordnung, und
 
 11. die schriftliche oder elektronische Zusicherung der anerkannten Erzeugerorganisation oder anerkannten Vereinigung von Erzeugerorganisationen, dass sie weder mittelbar noch unmittelbar eine andere Unions- oder nationale Finanzierung für Maßnahmen beantragt oder erhalten hat oder beantragen oder erhalten wird, die im Rahmen der Verordnung (EU) 2021/2115 in Betracht kommen.
 
@@ -192,7 +219,9 @@ Auf Branchenverbände im Geltungsbereich dieser Verordnung sind die einschlägig
 
 2. die in dem genehmigten Programm für die Jahrestranche aufgeführten Ausgaben für einzelne Maßnahmen um bis zu 30 Prozent zu überschreiten, sofern es sich nicht um inhaltliche Änderungen der Maßnahmen handelt,
 
-3. den Betriebsfonds um höchstens 40 Prozent zu unterschreiten. In besonderen Fällen kann die Landesstelle abweichend von Satz 1 Nummer 3 genehmigen, dass der Betriebsfonds um mehr als 40 Prozent unterschritten werden darf.
+3. den Betriebsfonds um höchstens 40 Prozent zu unterschreiten.
+
+In besonderen Fällen kann die Landesstelle abweichend von Satz 1 Nummer 3 genehmigen, dass der Betriebsfonds um mehr als 40 Prozent unterschritten werden darf.
 
 (3) Anträge auf Änderungen eines operationellen Programms für nachfolgende Jahre sind bis zum 15. September des laufenden Jahres zu stellen. Zur Vermeidung unbilliger Härte kann die Frist nach Satz 1 bis zum 31. Oktober des laufenden Jahres verlängert werden.
 
@@ -230,7 +259,11 @@ Auf Branchenverbände im Geltungsbereich dieser Verordnung sind die einschlägig
 
 (4) Ein Beihilfeantrag kann sich auf geplante, noch nicht getätigte Ausgaben beziehen, wenn nachgewiesen wird, dass
 
-1. die Ausgaben Vorhaben betreffen, die a)aus Gründen, die nicht von der anerkannten Erzeugerorganisation zu vertreten sind, nicht bis zum 31. Dezember des Durchführungsjahres des operationellen Programms durchgeführt werden konnten undb)bis zum 30. April des Jahres, das auf das Jahr folgt, auf das sich der Antrag bezieht, abgeschlossen werden können, sowie aus Gründen, die nicht von der anerkannten Erzeugerorganisation zu vertreten sind, nicht bis zum 31. Dezember des Durchführungsjahres des operationellen Programms durchgeführt werden konnten und bis zum 30. April des Jahres, das auf das Jahr folgt, auf das sich der Antrag bezieht, abgeschlossen werden können, sowie
+1. die Ausgaben Vorhaben betreffen, die
+
+a) aus Gründen, die nicht von der anerkannten Erzeugerorganisation zu vertreten sind, nicht bis zum 31. Dezember des Durchführungsjahres des operationellen Programms durchgeführt werden konnten und
+
+b) bis zum 30. April des Jahres, das auf das Jahr folgt, auf das sich der Antrag bezieht, abgeschlossen werden können, sowie
 
 2. ein entsprechender Beitrag der anerkannten Erzeugerorganisation im Betriebsfonds verbleibt.
 
@@ -359,6 +392,8 @@ Von den Maßnahmen zur Krisenprävention und zum Risikomanagement nach Artikel 4
 3. Auskunft zu erteilen und
 
 4. die erforderliche Unterstützung zu gewähren.
+
+Bei automatischer Buchführung sind die in Satz 1 genannten Auskunftspflichtigen verpflichtet, auf ihre Kosten Listen mit den erforderlichen Angaben auszudrucken, sofern die Landesstelle dies verlangt.
 
 (2) Sofern nach anderen Rechtsvorschriften keine längeren Aufbewahrungspflichten bestehen, sind die nach dieser Verordnung und die im Unionsrecht vorgeschriebenen Unterlagen, Aufzeichnungen, Belege oder Bücher für die Dauer von sieben Jahren nach Abschluss des jeweiligen operationellen Programms aufzubewahren. Auf Anforderung sind die nach Satz 1 erforderlichen Unterlagen, Aufzeichnungen, Belege oder Bücher den Landesstellen vorzulegen, sofern diese für die Durchführung von Kontrollen nach Abschnitt 6 erforderlich sind.
 
@@ -514,11 +549,15 @@ Von den Maßnahmen zur Krisenprävention und zum Risikomanagement nach Artikel 4
 
 2. eine Aufsichtspflichtverletzung nach § 130 Absatz 1 des Gesetzes über Ordnungswidrigkeiten begangen hat und die Zuwiderhandlung eine mit der Anerkennung einer Erzeugerorganisation oder Vereinigung von Erzeugerorganisationen im Zusammenhang stehenden Straftat ist, die Pflichten verletzt, welche die anerkannte Erzeugerorganisation oder anerkannte Vereinigung von Erzeugerorganisationen treffen,
 
+so setzt die Landesstelle die Anerkennung der Erzeugerorganisation oder Vereinigung von Erzeugerorganisationen aus, solange der hinreichende Verdacht besteht.
+
 (2) Ergibt sich aus Ermittlungen der Staatsanwaltschaft, der Europäischen Staatsanwaltschaft, der Landesstelle oder einer anderen Behörde der hinreichende Verdacht, dass eine im Sinne des § 30 Absatz 1 Nummer 1 bis 5 des Gesetzes über Ordnungswidrigkeiten für eine anerkannte Erzeugerorganisation oder eine anerkannte Vereinigung von Erzeugerorganisationen tätige Person in dieser Eigenschaft
 
 1. eine mit der Gewährung einer unter die Verordnung (EU) 2021/2115 und die Verordnung (EU) Nr. 1308/2013 fallenden Beihilfe an eine anerkannte Erzeugerorganisation oder eine anerkannte Vereinigung von Erzeugerorganisationen im Zusammenhang stehenden Straftat begangen hat, durch die Pflichten, welche die anerkannte Erzeugerorganisation oder anerkannte Vereinigung von Erzeugerorganisationen treffen, verletzt worden sind oder die anerkannte Erzeugerorganisation oder anerkannte Vereinigung von Erzeugerorganisationen bereichert worden ist oder werden sollte, oder
 
 2. eine Aufsichtspflichtverletzung nach § 130 Absatz 1 des Gesetzes über Ordnungswidrigkeiten begangen hat und die Zuwiderhandlung eine mit der Gewährung einer unter die Verordnung (EU) 2021/2115 und die Verordnung (EU) Nr. 1308/2013 fallenden Beihilfe an eine anerkannte Erzeugerorganisation oder eine anerkannte Vereinigung von Erzeugerorganisationen im Zusammenhang stehenden Straftat ist, die Pflichten verletzt, welche die anerkannte Erzeugerorganisation oder anerkannte Vereinigung von Erzeugerorganisationen treffen,
+
+so hat die Landesstelle die Auszahlungen an die anerkannte Erzeugerorganisation oder die anerkannte Vereinigung von Erzeugerorganisationen auszusetzen, solange der hinreichende Verdacht besteht.
 
 (3) Hat eine im Sinne des § 30 Absatz 1 Nummer 1 bis 5 des Gesetzes über Ordnungswidrigkeiten für eine anerkannte Erzeugerorganisation oder eine anerkannte Vereinigung von Erzeugerorganisationen tätige Person in dieser Eigenschaft im Zusammenhang mit der Gewährung einer unter die Verordnung (EU) 2021/2115 und die Verordnung (EU) Nr. 1308/2013 fallenden Beihilfe an eine anerkannte Erzeugerorganisation oder eine anerkannte Vereinigung von Erzeugerorganisationen eine Straftat im Sinne des Absatzes 1 Nummer 1 oder eine Ordnungswidrigkeit im Sinne des Absatzes 1 Nummer 2 begangen, so schließt die Landesstelle die betreffenden Maßnahmen von der Beihilfe im Rahmen des betreffenden operationellen Programms aus.
 

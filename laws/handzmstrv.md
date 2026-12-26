@@ -1,7 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im
-fachtheoretischen Teil der Meisterprüfung für das
-Handzuginstrumentenmacher-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Handzuginstrumentenmacher-Handwerk
 
 **Abkürzung:** HandzMstrV
 **Ausfertigungsdatum:** 1998-03-06
@@ -16,6 +13,8 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 ## 1. Abschnitt: Berufsbild
 
 ### § 1 — Berufsbild
+
+(1) Dem Handzuginstrumentenmacher-Handwerk sind folgende Tätigkeiten zuzurechnen: Entwurf, Herstellung, Instandhaltung und Restaurierung von Handzuginstrumenten, insbesondere von Akkordeons, Harmonikas und Bandonien.
 
 (2) Dem Handzuginstrumentenmacher-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -83,11 +82,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 32. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsordnungen in den Teilen
-I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsordnungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -135,15 +132,41 @@ Prüfung (Teil I)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Verschnittberechnungen, b)Berechnen von Mensuren, c)Flächen-, Längen-, Gewichts-, Volumen- und Körperberechnungen, d)Berechnen von Tonintervallen; Verschnittberechnungen, Berechnen von Mensuren, Flächen-, Längen-, Gewichts-, Volumen- und Körperberechnungen, Berechnen von Tonintervallen;
+1. Technische Mathematik:
 
-2. Fachtechnologie:a)Herstellung, Instandhaltung und Restaurierung von Handzuginstrumenten, b)berufsbezogene Physik, insbesondere Akustik und Statik, c)Intonation, d)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; Herstellung, Instandhaltung und Restaurierung von Handzuginstrumenten, berufsbezogene Physik, insbesondere Akustik und Statik, Intonation, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+a) Verschnittberechnungen,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Werk- und Hilfsstoffe;
+b) Berechnen von Mensuren,
 
-4. Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:a)Stilkunde, b)Musik- und Musikinstrumentengeschichte, insbesondere der Handzuginstrumente, c)Musiktheorie; Stilkunde, Musik- und Musikinstrumentengeschichte, insbesondere der Handzuginstrumente, Musiktheorie;
+c) Flächen-, Längen-, Gewichts-, Volumen- und Körperberechnungen,
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+d) Berechnen von Tonintervallen;
+
+2. Fachtechnologie:
+
+a) Herstellung, Instandhaltung und Restaurierung von Handzuginstrumenten,
+
+b) berufsbezogene Physik, insbesondere Akustik und Statik,
+
+c) Intonation,
+
+d) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Werk- und Hilfsstoffe;
+
+4. Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:
+
+a) Stilkunde,
+
+b) Musik- und Musikinstrumentengeschichte, insbesondere der Handzuginstrumente,
+
+c) Musiktheorie;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

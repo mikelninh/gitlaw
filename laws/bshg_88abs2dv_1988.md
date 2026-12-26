@@ -18,6 +18,8 @@ Kleinere Barbeträge oder sonstige Geldwerte im Sinne des § 90 Absatz 2 Nummer 
 
 2. für jede Person, die von einer Person nach Nummer 1 überwiegend unterhalten wird, 500 Euro.
 
+Eine minderjährige Person ist alleinstehend im Sinne des Satzes 1 Nummer 1, wenn sie unverheiratet und ihr Anspruch auf Leistungen nach dem Zwölften Buch Sozialgesetzbuch nicht vom Vermögen ihrer Eltern oder eines Elternteils abhängig ist.
+
 ### § 2
 
 (1) Der nach § 1 maßgebende Betrag ist angemessen zu erhöhen, wenn im Einzelfall eine besondere Notlage der nachfragenden Person besteht. Bei der Prüfung, ob eine besondere Notlage besteht, sowie bei der Entscheidung über den Umfang der Erhöhung sind vor allem Art und Dauer des Bedarfs sowie besondere Belastungen zu berücksichtigen.
@@ -33,3 +35,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am 1. April 1988 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie, Frauen und Gesundheit

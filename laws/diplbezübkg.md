@@ -1,5 +1,4 @@
-# Gesetz zu dem Wiener Übereinkommen vom 18. April 1961 über diplomatische
-Beziehungen
+# Gesetz zu dem Wiener Übereinkommen vom 18. April 1961 über diplomatische Beziehungen
 
 **Abkürzung:** DiplBezÜbkG
 **Ausfertigungsdatum:** 1964-08-06

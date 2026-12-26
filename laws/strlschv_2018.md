@@ -3,6 +3,7 @@
 **Abkürzung:** StrlSchV 2018
 **Ausfertigungsdatum:** 2018-11-29
 **Stand:** Zuletzt geändert durch Art. 10 G v. 23.10.2024 I Nr. 324
+**Hinweis:** Ersetzt V 751-1-8 v. 20.7.2001 I 1714; 2002 I 1459 (StrlSchV 2001)
 
 ---
 
@@ -23,6 +24,8 @@
 1. Dosiswerte bei Anwendung ionisierender Strahlung am Menschen oder
 
 2. Aktivitätswerte bei Anwendung radioaktiver Stoffe am Menschen,
+
+für typische Untersuchungen, bezogen auf Standardphantome oder auf Patientengruppen, für einzelne Gerätekategorien.
 
 (5) Dosisrichtwert: eine effektive Dosis oder Organ-Äquivalentdosis, die bei der Planung und der Optimierung von Schutzmaßnahmen für Personen in geplanten Expositionssituationen als oberer Wert für die in Betracht zu ziehende Exposition dient.
 
@@ -98,6 +101,8 @@ Tätigkeiten, die den in Anlage 1 genannten nicht gerechtfertigten Tätigkeitsar
 
 2. die Unterlagen, die zur Prüfung der Rechtfertigung der Tätigkeitsart erforderlich sind, insbesondere die in Anlage 2 aufgeführten Unterlagen.
 
+Das Bundesamt für Strahlenschutz kann für die Prüfung erforderliche Unterlagen nachfordern; die Frist nach § 38 Absatz 1 Satz 1 des Strahlenschutzgesetzes bleibt davon unberührt.
+
 (2) Das Bundesamt für Strahlenschutz informiert das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, die für die Erteilung der Genehmigung nach § 40 oder § 42 des Strahlenschutzgesetzes oder der Bauartzulassung nach § 45 Absatz 1 Nummer 1, 3, 4, 5, 6 oder 7 des Strahlenschutzgesetzes zuständige Behörde sowie die für den Strahlenschutz zuständigen obersten Landesbehörden über den Beginn einer Prüfung.
 
 (3) Das Bundesamt für Strahlenschutz bewertet bei der Prüfung der Rechtfertigung der Tätigkeitsart insbesondere, ob
@@ -116,6 +121,8 @@ Tätigkeiten, die den in Anlage 1 genannten nicht gerechtfertigten Tätigkeitsar
 
 3. im Falle eines Antrags nach § 40 oder § 42 des Strahlenschutzgesetzes den zuständigen Kontaktstellen der anderen Mitgliedstaaten nach Artikel 76 Absatz 2 Satz 1 der Richtlinie 2013/59 Euratom.
 
+Die für die Erteilung einer Genehmigung nach § 40 oder § 42 des Strahlenschutzgesetzes oder einer Bauartzulassung nach § 45 Absatz 1 Nummer 1, 3, 4, 5, 6 oder 7 des Strahlenschutzgesetzes zuständigen Behörden übermitteln dem Bundesamt für Strahlenschutz Informationen über erteilte Genehmigungen für Konsumgüter sowie über Bauartzulassungen. Das Bundesamt für Strahlenschutz veröffentlicht eine Liste mit den wesentlichen Angaben über den Gegenstand dieser Genehmigungen oder Bauartzulassungen.
+
 ## Abschnitt 1: Ausnahmen von der Genehmigungs- und Anzeigebedürftigkeit einer Tätigkeit; Ausnahmen von Genehmigungsvoraussetzungen
 
 ### § 5 — Genehmigungsfreier Umgang
@@ -132,9 +139,21 @@ Eine Genehmigung nach § 40 Absatz 1 des Strahlenschutzgesetzes ist in den in An
 
 (1) Die Vorschriften des § 5 Absatz 2 bis 4 des Atomgesetzes sind auf denjenigen nicht anzuwenden, der
 
-1. mit Kernbrennstoffen a)nach § 5 Absatz 1 in Verbindung mit Anlage 3 Teil B Nummer 1 oder 2 ohne Genehmigung oderb)auf Grund einer Genehmigung nach § 12 Absatz 1 Nummer 3 oder Absatz 2 des Strahlenschutzgesetzesumgehen darf oder nach § 5 Absatz 1 in Verbindung mit Anlage 3 Teil B Nummer 1 oder 2 ohne Genehmigung oder auf Grund einer Genehmigung nach § 12 Absatz 1 Nummer 3 oder Absatz 2 des Strahlenschutzgesetzes
+1. mit Kernbrennstoffen
 
-2. Kernbrennstoffe a)auf Grund von § 28 des Strahlenschutzgesetzes ohne Genehmigung oderb)auf Grund einer Genehmigung nach § 27 Absatz 1 des Strahlenschutzgesetzesbefördern darf. auf Grund von § 28 des Strahlenschutzgesetzes ohne Genehmigung oder auf Grund einer Genehmigung nach § 27 Absatz 1 des Strahlenschutzgesetzes
+a) nach § 5 Absatz 1 in Verbindung mit Anlage 3 Teil B Nummer 1 oder 2 ohne Genehmigung oder
+
+b) auf Grund einer Genehmigung nach § 12 Absatz 1 Nummer 3 oder Absatz 2 des Strahlenschutzgesetzes
+
+umgehen darf oder
+
+2. Kernbrennstoffe
+
+a) auf Grund von § 28 des Strahlenschutzgesetzes ohne Genehmigung oder
+
+b) auf Grund einer Genehmigung nach § 27 Absatz 1 des Strahlenschutzgesetzes
+
+befördern darf.
 
 (2) Die Herausgabe von Kernbrennstoffen aus der staatlichen Verwahrung nach § 5 Absatz 6 des Atomgesetzes oder aus der genehmigten Aufbewahrung nach § 6 des Atomgesetzes oder § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes ist auch zulässig, wenn der Empfänger zum Besitz der Kernbrennstoffe nach Absatz 1 berechtigt ist oder wenn diese Kernbrennstoffe zum Zweck der Ausfuhr befördert werden sollen.
 
@@ -158,15 +177,17 @@ Eine Anzeige nach § 22 Absatz 1 des Strahlenschutzgesetzes haben folgende Perso
 
 (1) Keiner Deckungsvorsorge nach § 13 Absatz 2 des Strahlenschutzgesetzes für die Erteilung einer Umgangsgenehmigung nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes sowie nach § 6 Absatz 2 Nummer 3 und § 9 Absatz 2 Nummer 4 des Atomgesetzes bedarf es, wenn
 
-1. die Gesamtaktivität der radioaktiven Stoffe, mit denen in dem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, umgegangen wird, das 106fache der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 und bei angereichertem Uran die Masse an Uran-235 den Wert von 350 Gramm nicht überschreitet und
+1. die Gesamtaktivität der radioaktiven Stoffe, mit denen in dem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, umgegangen wird, das 10⁶fache der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 und bei angereichertem Uran die Masse an Uran-235 den Wert von 350 Gramm nicht überschreitet und
 
 2. ausreichend sichergestellt ist, dass die sonstigen radioaktiven Stoffe aus den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen nicht zusammenwirken können.
 
 (2) Keiner Deckungsvorsorge nach § 13 Absatz 2 des Strahlenschutzgesetzes für die Erteilung einer Umgangsgenehmigung nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes bedarf es ferner, wenn in dem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, mit sonstigen radioaktiven Stoffen in mehreren räumlich voneinander getrennten Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen umgegangen wird und wenn
 
-1. die Aktivität der sonstigen radioaktiven Stoffe in den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen das 106fache der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 nicht überschreitet und
+1. die Aktivität der sonstigen radioaktiven Stoffe in den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen das 10⁶fache der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 nicht überschreitet und
 
 2. ausreichend sichergestellt ist, dass die sonstigen radioaktiven Stoffe aus den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen nicht zusammenwirken können.
+
+(3) Bei der Anwendung des Absatzes 1 oder 2 darf der Anteil an offenen radioaktiven Stoffen das 10⁵fache der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 nicht überschreiten.
 
 (4) Die Absätze 1 und 2 gelten nicht für hochradioaktive Strahlenquellen.
 
@@ -188,7 +209,17 @@ Die Radionuklide, für die Freigrenzen bestehen, und die nach dem Strahlenschutz
 
 (2) Einer Genehmigung bedarf, wer folgende radioaktive Stoffe nicht nur vorübergehend zur eigenen Nutzung im Rahmen eines genehmigten Umgangs aus dem Geltungsbereich dieser Verordnung in einen Staat verbringt, der nicht Mitgliedstaat der Europäischen Union ist:
 
-1. hochradioaktive Strahlenquellen, a)deren Aktivität jeweils das Zehnfache des Wertes für hochradioaktive Strahlenquellen der Anlage 4 Tabelle 1 Spalte 4 beträgt oder überschreitet,b)die ebenso wie ihre Schutzbehälter oder Aufbewahrungsbehältnisse keine Kennzeichnung nach § 92 Absatz 1 Satz 1 Nummer 1 und § 92 Absatz 1 Satz 2 aufweisen oderc)denen keine Dokumentation nach § 94 Absatz 3 beigefügt ist, deren Aktivität jeweils das Zehnfache des Wertes für hochradioaktive Strahlenquellen der Anlage 4 Tabelle 1 Spalte 4 beträgt oder überschreitet, die ebenso wie ihre Schutzbehälter oder Aufbewahrungsbehältnisse keine Kennzeichnung nach § 92 Absatz 1 Satz 1 Nummer 1 und § 92 Absatz 1 Satz 2 aufweisen oder denen keine Dokumentation nach § 94 Absatz 3 beigefügt ist,
+1. hochradioaktive Strahlenquellen,
+
+a) deren Aktivität jeweils das Zehnfache des Wertes für hochradioaktive Strahlenquellen der Anlage 4 Tabelle 1 Spalte 4 beträgt oder überschreitet,
+
+b) die ebenso wie ihre Schutzbehälter oder Aufbewahrungsbehältnisse keine Kennzeichnung nach § 92 Absatz 1 Satz 1 Nummer 1 und § 92 Absatz 1 Satz 2 aufweisen oder
+
+c) denen keine Dokumentation nach § 94 Absatz 3 beigefügt ist,
+
+oder
+
+2. sonstige radioaktive Stoffe nach § 3 Absatz 1 des Strahlenschutzgesetzes oder Kernbrennstoffe nach § 3 Absatz 3 des Strahlenschutzgesetzes, deren Aktivität je Versandstück das 10⁸fache der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 beträgt oder überschreitet.
 
 (3) (weggefallen)
 
@@ -200,11 +231,15 @@ Die Radionuklide, für die Freigrenzen bestehen, und die nach dem Strahlenschutz
 
 2. aus dem Geltungsbereich dieser Verordnung in einen Staat verbringt, der nicht Mitgliedstaat der Europäischen Union ist,
 
+und keiner Genehmigung nach § 12 Absatz 1 oder 2 bedarf, hat die Verbringung der nach § 188 Absatz 1 Satz 2 des Strahlenschutzgesetzes zuständigen Behörde elektronisch anzumelden. Das Verfahren der elektronischen Anmeldung bestimmt die nach § 188 Absatz 1 Satz 2 des Strahlenschutzgesetzes zuständige Behörde. Der im Verfahren der elektronischen Anmeldung erzeugte Ausdruck des Anmeldeformulars ist den Zollbehörden bei der Zollabfertigung als Nachweis der elektronischen Anmeldung vorzulegen.
+
 (2) Wer Kernbrennstoffe nach § 3 Absatz 1 des Strahlenschutzgesetzes in Form von
 
 1. bis zu 1 Kilogramm Uran, das auf 10 Prozent oder mehr, jedoch weniger als 20 Prozent an Uran-235 angereichert ist, oder
 
 2. weniger als 10 Kilogramm Uran, das auf weniger als 10 Prozent an Uran-235 angereichert ist,
+
+aus einem Staat, der nicht Mitgliedstaat der Europäischen Union ist, in den Geltungsbereich dieser Verordnung verbringt, hat die Verbringung abweichend von § 3 Absatz 1 des Atomgesetzes nach Absatz 1 anzumelden.
 
 (3) Bei einer nach Absatz 1 Satz 1 oder Absatz 2 anmeldebedürftigen Verbringung in den Geltungsbereich dieser Verordnung hat der Verbringer Vorsorge zu treffen, dass die zu verbringenden radioaktiven Stoffe nach der Verbringung erstmals nur an Personen abgegeben werden, die eine Genehmigung nach § 12 Absatz 1 Nummer 1 oder 3, jeweils auch in Verbindung mit Absatz 2, des Strahlenschutzgesetzes oder § 6 Absatz 1, § 7 Absatz 1 Satz 1 oder Absatz 3 Satz 1 oder § 9 Absatz 1 des Atomgesetzes besitzen.
 
@@ -234,11 +269,19 @@ Die Radionuklide, für die Freigrenzen bestehen, und die nach dem Strahlenschutz
 
 2. der Antragsteller Vorsorge getroffen hat, dass die radioaktiven Stoffe nach der Verbringung erstmals nur an Personen abgegeben werden, die die für den Umgang erforderliche Genehmigung besitzen.
 
+Für hochradioaktive Strahlenquellen darf die Genehmigung nach Satz 1 nur erteilt werden, wenn gewährleistet ist, dass
+
+1. sie und ihr Schutzbehälter oder Aufbewahrungsbehältnis eine Kennzeichnung nach § 92 Absatz 1 Satz 1 Nummer 1 und § 92 Absatz 1 Satz 2 aufweisen und
+
+2. die schriftlichen Unterlagen nach § 94 Absatz 3 beigefügt sind.
+
 (2) Die Genehmigung für eine grenzüberschreitende Verbringung nach § 12 Absatz 2 ist zu erteilen, wenn
 
 1. keine Tatsachen vorliegen, aus denen sich Bedenken gegen die Zuverlässigkeit des Antragstellers, seines gesetzlichen Vertreters oder, bei juristischen Personen oder nicht rechtsfähigen Personenvereinigungen, der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigten ergeben, und
 
 2. gewährleistet ist, dass die zu verbringenden radioaktiven Stoffe nicht in einer Weise verwendet werden, die die innere oder äußere Sicherheit der Bundesrepublik Deutschland oder die Erfüllung ihrer internationalen Verpflichtungen auf dem Gebiet der Kernenergie und des Strahlenschutzes gefährden.
+
+Absatz 1 Satz 2 gilt entsprechend.
 
 ## Abschnitt 3: Bauartzulassung
 
@@ -246,7 +289,11 @@ Die Radionuklide, für die Freigrenzen bestehen, und die nach dem Strahlenschutz
 
 (1) Die Bauart einer Vorrichtung, die sonstige radioaktive Stoffe nach § 3 Absatz 1 des Strahlenschutzgesetzes enthält, darf nach § 45 Absatz 1 Nummer 1 des Strahlenschutzgesetzes nur dann zugelassen werden, wenn sichergestellt ist, dass
 
-1. sie nur sonstige radioaktive Stoffe nach § 3 Absatz 1 des Strahlenschutzgesetzes enthält, die a)umschlossen sind undb)berührungssicher abgedeckt sind, umschlossen sind und berührungssicher abgedeckt sind,
+1. sie nur sonstige radioaktive Stoffe nach § 3 Absatz 1 des Strahlenschutzgesetzes enthält, die
+
+a) umschlossen sind und
+
+b) berührungssicher abgedeckt sind,
 
 2. die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche der Vorrichtung 1 Mikrosievert durch Stunde bei normalen Betriebsbedingungen nicht überschreitet,
 
@@ -270,7 +317,11 @@ Die Bauart eines Störstrahlers darf nach § 45 Absatz 1 Nummer 1 des Strahlensc
 
 1. im Falle eines Röntgenstrahlers für Röntgenfeinstrukturuntersuchungen die Ortsdosisleistung bei geschlossenen Strahlenaustrittsfenstern und den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen in 1 Meter Abstand vom Brennfleck 3 Mikrosievert durch Stunde nicht überschreitet, oder
 
-2. im Falle eines Röntgenstrahlers, der nicht unter Nummer 1 fällt, die über einen je nach Anwendung geeigneten Zeitraum gemittelte Ortsdosisleistung bei geschlossenen Strahlenaustrittsfenstern und den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen in 1 Meter Abstand vom Brennfleck folgende Werte nicht überschreitet: a)bei Nennspannungen bis 200 Kilovolt 2,5 Millisievert durch Stunde,b)bei Nennspannungen über 200 Kilovolt 10 Millisievert durch Stunde und nach Herunterregeln auf eine Röntgenspannung von 200 Kilovolt 2,5 Millisievert durch Stunde. bei Nennspannungen bis 200 Kilovolt 2,5 Millisievert durch Stunde, bei Nennspannungen über 200 Kilovolt 10 Millisievert durch Stunde und nach Herunterregeln auf eine Röntgenspannung von 200 Kilovolt 2,5 Millisievert durch Stunde.
+2. im Falle eines Röntgenstrahlers, der nicht unter Nummer 1 fällt, die über einen je nach Anwendung geeigneten Zeitraum gemittelte Ortsdosisleistung bei geschlossenen Strahlenaustrittsfenstern und den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen in 1 Meter Abstand vom Brennfleck folgende Werte nicht überschreitet:
+
+a) bei Nennspannungen bis 200 Kilovolt 2,5 Millisievert durch Stunde,
+
+b) bei Nennspannungen über 200 Kilovolt 10 Millisievert durch Stunde und nach Herunterregeln auf eine Röntgenspannung von 200 Kilovolt 2,5 Millisievert durch Stunde.
 
 (2) Die Bauart eines Röntgenstrahlers, der zur Anwendung von Röntgenstrahlung am Tier bestimmt ist, darf nach § 45 Absatz 1 Nummer 2 des Strahlenschutzgesetzes nur dann zugelassen werden, wenn sichergestellt ist, dass die über einen je nach Anwendung geeigneten Zeitraum gemittelte Ortsdosisleistung bei geschlossenem Strahlenaustrittsfenster und bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen
 
@@ -286,7 +337,11 @@ Die Bauart einer Röntgeneinrichtung, die weder zur Anwendung am Menschen noch z
 
 2. die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses und im Abstand von 0,1 Meter vor den Öffnungen 10 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen nicht überschreitet und
 
-3. die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann; dies gilt nicht für a)Öffnungen im Schutzgehäuse gemäß Nummer 1, wenn das Ein- und Ausbringen des zu behandelnden oder zu untersuchenden Gegenstandes ausschließlich mittels Probenwechsler oder Fördereinrichtung geschieht und die Abmessungen der Öffnungen diesem Zweck angepasst sind, oderb)Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, wenn die Ortsdosisleistung im Innern des geöffneten Schutzgehäuses 10 Mikrosievert durch Stunde nicht überschreitet. Öffnungen im Schutzgehäuse gemäß Nummer 1, wenn das Ein- und Ausbringen des zu behandelnden oder zu untersuchenden Gegenstandes ausschließlich mittels Probenwechsler oder Fördereinrichtung geschieht und die Abmessungen der Öffnungen diesem Zweck angepasst sind, oder Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, wenn die Ortsdosisleistung im Innern des geöffneten Schutzgehäuses 10 Mikrosievert durch Stunde nicht überschreitet.
+3. die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann; dies gilt nicht für
+
+a) Öffnungen im Schutzgehäuse gemäß Nummer 1, wenn das Ein- und Ausbringen des zu behandelnden oder zu untersuchenden Gegenstandes ausschließlich mittels Probenwechsler oder Fördereinrichtung geschieht und die Abmessungen der Öffnungen diesem Zweck angepasst sind, oder
+
+b) Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, wenn die Ortsdosisleistung im Innern des geöffneten Schutzgehäuses 10 Mikrosievert durch Stunde nicht überschreitet.
 
 ### § 20 — Technische Anforderungen an die Bauartzulassung von Hochschutzgeräten
 
@@ -296,15 +351,27 @@ Die Bauart einer Röntgeneinrichtung, die weder zur Anwendung am Menschen noch z
 
 2. die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses – ausgenommen Innenräume nach Nummer 3 Buchstabe a – bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen 10 Mikrosievert durch Stunde nicht überschreitet,
 
-3. die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann; dies gilt nicht für a)Schutzgehäuse, in die ausschließlich hineingefasst werden kann, wenn die Ortsdosisleistung im erreichbaren Teil des Innenraumes bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen 250 Mikrosievert durch Stunde nicht überschreitet, oderb)Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, wenn die Ortsdosisleistung im Innern des geöffneten Schutzgehäuses 10 Mikrosievert durch Stunde nicht überschreitet. Schutzgehäuse, in die ausschließlich hineingefasst werden kann, wenn die Ortsdosisleistung im erreichbaren Teil des Innenraumes bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen 250 Mikrosievert durch Stunde nicht überschreitet, oder Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, wenn die Ortsdosisleistung im Innern des geöffneten Schutzgehäuses 10 Mikrosievert durch Stunde nicht überschreitet.
+3. die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann; dies gilt nicht für
+
+a) Schutzgehäuse, in die ausschließlich hineingefasst werden kann, wenn die Ortsdosisleistung im erreichbaren Teil des Innenraumes bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen 250 Mikrosievert durch Stunde nicht überschreitet, oder
+
+b) Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, wenn die Ortsdosisleistung im Innern des geöffneten Schutzgehäuses 10 Mikrosievert durch Stunde nicht überschreitet.
 
 ### § 21 — Technische Anforderungen an die Bauartzulassung von Vollschutzgeräten
 
 Die Bauart einer Röntgeneinrichtung, die weder zur Anwendung am Menschen noch zur Anwendung am Tier in der Tierheilkunde bestimmt ist, darf als Vollschutzgerät nach § 45 Absatz 1 Nummer 5 des Strahlenschutzgesetzes nur dann zugelassen werden,
 
-1. wenn sichergestellt ist, dass a)das Schutzgehäuse außer der Röntgenröhre oder dem Röntgenstrahler auch den zu behandelnden oder zu untersuchenden Gegenstand vollständig umschließt,b)die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses 3 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen nicht überschreitet, und das Schutzgehäuse außer der Röntgenröhre oder dem Röntgenstrahler auch den zu behandelnden oder zu untersuchenden Gegenstand vollständig umschließt, die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses 3 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen nicht überschreitet, und
+1. wenn sichergestellt ist, dass
 
-2. wenn durch zwei voneinander unabhängige Sicherheitseinrichtungen sichergestellt ist, dass a)die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann oderb)bei Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, das Schutzgehäuse während des Betriebes des Röntgenstrahlers nur bei geschlossenem Strahlenaustrittsfenster geöffnet werden kann und hierbei im Inneren des Schutzgehäuses die Ortsdosisleistung 3 Mikrosievert durch Stunde nicht überschreitet. die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann oder bei Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, das Schutzgehäuse während des Betriebes des Röntgenstrahlers nur bei geschlossenem Strahlenaustrittsfenster geöffnet werden kann und hierbei im Inneren des Schutzgehäuses die Ortsdosisleistung 3 Mikrosievert durch Stunde nicht überschreitet.
+a) das Schutzgehäuse außer der Röntgenröhre oder dem Röntgenstrahler auch den zu behandelnden oder zu untersuchenden Gegenstand vollständig umschließt,
+
+b) die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses 3 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen Betriebsbedingungen nicht überschreitet, und
+
+2. wenn durch zwei voneinander unabhängige Sicherheitseinrichtungen sichergestellt ist, dass
+
+a) die Röntgenröhre oder der Röntgenstrahler nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann oder
+
+b) bei Untersuchungsverfahren, die einen kontinuierlichen Betrieb des Röntgenstrahlers erfordern, das Schutzgehäuse während des Betriebes des Röntgenstrahlers nur bei geschlossenem Strahlenaustrittsfenster geöffnet werden kann und hierbei im Inneren des Schutzgehäuses die Ortsdosisleistung 3 Mikrosievert durch Stunde nicht überschreitet.
 
 ### § 22 — Technische Anforderungen an die Bauartzulassung von Schulröntgeneinrichtungen
 
@@ -318,7 +385,13 @@ Die Bauart einer Röntgeneinrichtung, die weder zur Anwendung am Menschen noch z
 
 Die Bauart einer Anlage zur Erzeugung ionisierender Strahlung, die nicht zur Anwendung am Menschen bestimmt ist, darf als Vollschutzanlage nach § 45 Absatz 1 Nummer 7 des Strahlenschutzgesetzes nur dann zugelassen werden,
 
-1. wenn sichergestellt ist, dass a)die Erzeugung radioaktiver Stoffe durch Aktivierung beim Betrieb der Vollschutzanlage ausgeschlossen ist,b)ein Schutzgehäuse den Ort, an dem die ionisierende Strahlung entsteht, und den zu behandelnden oder zu untersuchenden Gegenstand vollständig umschließt,c)die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses 3 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen normalen Betriebsbedingungen nicht überschreitet, und die Erzeugung radioaktiver Stoffe durch Aktivierung beim Betrieb der Vollschutzanlage ausgeschlossen ist, ein Schutzgehäuse den Ort, an dem die ionisierende Strahlung entsteht, und den zu behandelnden oder zu untersuchenden Gegenstand vollständig umschließt, die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses 3 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen normalen Betriebsbedingungen nicht überschreitet, und
+1. wenn sichergestellt ist, dass
+
+a) die Erzeugung radioaktiver Stoffe durch Aktivierung beim Betrieb der Vollschutzanlage ausgeschlossen ist,
+
+b) ein Schutzgehäuse den Ort, an dem die ionisierende Strahlung entsteht, und den zu behandelnden oder zu untersuchenden Gegenstand vollständig umschließt,
+
+c) die Ortsdosisleistung im Abstand von 0,1 Meter von der berührbaren Oberfläche des Schutzgehäuses 3 Mikrosievert durch Stunde bei den vom Hersteller oder Verbringer angegebenen maximalen normalen Betriebsbedingungen nicht überschreitet, und
 
 2. wenn durch zwei voneinander unabhängige Sicherheitseinrichtungen sichergestellt ist, dass die Vollschutzanlage nur bei vollständig geschlossenem Schutzgehäuse betrieben werden kann.
 
@@ -332,9 +405,21 @@ Der Inhaber einer Bauartzulassung hat
 
 3. die Qualitätskontrolle nach Nummer 2 durch eine von der für die Zulassung der Bauart zuständigen Behörde zu benennende sachverständige Person überwachen zu lassen,
 
-4. vor einer Abgabe der gefertigten bauartzugelassenen Vorrichtung a)das Bauartzeichen und weitere von der für die Zulassung der Bauart zuständigen Behörde zu bestimmende Angaben anzubringen und,b)im Falle einer bauartzugelassenen Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative oder Nummer 7 des Strahlenschutzgesetzes diese entsprechend § 91 Absatz 1 zu kennzeichnen undc)im Falle einer bauartzugelassenen Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative des Strahlenschutzgesetzes die Vorrichtung zusätzlich so zu kennzeichnen, dass die enthaltenen Radionuklide und deren Aktivität zum Zeitpunkt der Herstellung ersichtlich sind, soweit dies nach Größe und Beschaffenheit der Vorrichtung möglich ist, das Bauartzeichen und weitere von der für die Zulassung der Bauart zuständigen Behörde zu bestimmende Angaben anzubringen und, im Falle einer bauartzugelassenen Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative oder Nummer 7 des Strahlenschutzgesetzes diese entsprechend § 91 Absatz 1 zu kennzeichnen und im Falle einer bauartzugelassenen Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative des Strahlenschutzgesetzes die Vorrichtung zusätzlich so zu kennzeichnen, dass die enthaltenen Radionuklide und deren Aktivität zum Zeitpunkt der Herstellung ersichtlich sind, soweit dies nach Größe und Beschaffenheit der Vorrichtung möglich ist,
+4. vor einer Abgabe der gefertigten bauartzugelassenen Vorrichtung
 
-5. dem Erwerber einer bauartzugelassenen Vorrichtung zusammen mit der Vorrichtung folgende Unterlagen auszuhändigen: a)einen Abdruck des Zulassungsscheins,b)einen Nachweis über das Ergebnis der Qualitätskontrolle nach Nummer 2 unter Angabe des Datums der Durchführung,c)eine Betriebsanleitung in deutscher Sprache, in der auf die dem Strahlenschutz dienenden Maßnahmen hingewiesen wird, und einen Abdruck des Zulassungsscheins, einen Nachweis über das Ergebnis der Qualitätskontrolle nach Nummer 2 unter Angabe des Datums der Durchführung, eine Betriebsanleitung in deutscher Sprache, in der auf die dem Strahlenschutz dienenden Maßnahmen hingewiesen wird, und
+a) das Bauartzeichen und weitere von der für die Zulassung der Bauart zuständigen Behörde zu bestimmende Angaben anzubringen und,
+
+b) im Falle einer bauartzugelassenen Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative oder Nummer 7 des Strahlenschutzgesetzes diese entsprechend § 91 Absatz 1 zu kennzeichnen und
+
+c) im Falle einer bauartzugelassenen Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative des Strahlenschutzgesetzes die Vorrichtung zusätzlich so zu kennzeichnen, dass die enthaltenen Radionuklide und deren Aktivität zum Zeitpunkt der Herstellung ersichtlich sind, soweit dies nach Größe und Beschaffenheit der Vorrichtung möglich ist,
+
+5. dem Erwerber einer bauartzugelassenen Vorrichtung zusammen mit der Vorrichtung folgende Unterlagen auszuhändigen:
+
+a) einen Abdruck des Zulassungsscheins,
+
+b) einen Nachweis über das Ergebnis der Qualitätskontrolle nach Nummer 2 unter Angabe des Datums der Durchführung,
+
+c) eine Betriebsanleitung in deutscher Sprache, in der auf die dem Strahlenschutz dienenden Maßnahmen hingewiesen wird, und
 
 6. sicherzustellen, dass eine bauartzugelassene Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative des Strahlenschutzgesetzes nach Beendigung der Nutzung wieder von ihm zurückgenommen werden kann.
 
@@ -349,6 +434,8 @@ Der Inhaber einer Bauartzulassung hat
 3. den Nachweis nach § 24 Nummer 5 Buchstabe b und
 
 4. im Falle einer Vorrichtung nach § 45 Absatz 1 Nummer 1 erste Alternative des Strahlenschutzgesetzes die Befunde der Dichtheitsprüfung nach Absatz 4 Satz 1.
+
+Bei einer Abgabe der bauartzugelassenen Vorrichtung gilt § 24 Nummer 5 entsprechend.
 
 (2) An der bauartzugelassenen Vorrichtung dürfen keine Änderungen vorgenommen werden, die für den Strahlenschutz wesentliche Merkmale betreffen.
 
@@ -418,6 +505,14 @@ Die von Rückständen verursachten Expositionen sind nach den in Anlage 6 festge
 
 2. bewegliche Gegenstände, Gebäude, Räume, Raumteile und Bauteile, Bodenflächen, Anlagen oder Anlagenteile (Gegenstände), die mit radioaktiven Stoffen, die aus Tätigkeiten nach § 4 Absatz 1 Satz 1 Nummer 1 in Verbindung mit § 5 Absatz 39 Nummer 1 oder 2, oder aus Tätigkeiten nach § 4 Absatz 1 Satz 1 Nummer 3 bis 7 des Strahlenschutzgesetzes stammen, kontaminiert sind oder durch die genannten Tätigkeiten aktiviert wurden.
 
+Einer Freigabe bedürfen insbesondere Stoffe und Gegenstände, die aus Kontrollbereichen stammen, in denen
+
+1. mit offenen radioaktiven Stoffen umgegangen wird oder wurde,
+
+2. offene radioaktive Stoffe vorhanden sind oder waren, oder
+
+3. die Möglichkeit einer Aktivierung bestand.
+
 (2) Dosiskriterium für die Freigabe ist, dass für Einzelpersonen der Bevölkerung durch die freizugebenden Stoffe und Gegenstände nur eine effektive Dosis im Bereich von 10 Mikrosievert im Kalenderjahr auftreten kann.
 
 (3) Eine Freigabe ersetzt keine Genehmigung nach § 7 Absatz 3 des Atomgesetzes.
@@ -476,19 +571,61 @@ Die zuständige Behörde kann davon ausgehen, dass das Dosiskriterium für die F
 
 (1) Die zuständige Behörde kann davon ausgehen, dass das Dosiskriterium für die Freigabe eingehalten wird, wenn der Antragsteller nachweist, dass für eine spezifische Freigabe
 
-1. von Bauschutt bei einer zu erwartenden Masse von mehr als 1 000 Megagramm im Kalenderjahr a)die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 6 eingehalten werden undb)die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil F eingehalten werden, die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 6 eingehalten werden und die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil F eingehalten werden,
+1. von Bauschutt bei einer zu erwartenden Masse von mehr als 1 000 Megagramm im Kalenderjahr
 
-2. von Bodenflächen a)die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 7 eingehalten werden undb)Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil E eingehalten werden, die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 7 eingehalten werden und Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil E eingehalten werden,
+a) die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 6 eingehalten werden und
 
-3. von festen Stoffen zur Beseitigung auf Deponien a)die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil C eingehalten werden,b)in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden undc)bei einer zu erwartenden Masse aa)von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 8 eingehalten werden oderbb)von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 10 eingehalten werden, die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil C eingehalten werden, in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden und bei einer zu erwartenden Masse aa)von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 8 eingehalten werden oderbb)von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 10 eingehalten werden, von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 8 eingehalten werden oder von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 10 eingehalten werden,
+b) die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil F eingehalten werden,
 
-4. von Stoffen zur Beseitigung in einer Verbrennungsanlage a)die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil C eingehalten werden undb)in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden undc)bei einer zu erwartenden Masse aa)von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 9 eingehalten werden oderbb)von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 11 eingehalten werden, die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil C eingehalten werden und in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden und bei einer zu erwartenden Masse aa)von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 9 eingehalten werden oderbb)von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 11 eingehalten werden, von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 9 eingehalten werden oder von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 11 eingehalten werden,
+2. von Bodenflächen
 
-5. von Gebäuden, Räumen, Raumteilen und Bauteilen zur Wieder- und Weiterverwendung a)die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 12 eingehalten werden undb)die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil D eingehalten werden, die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 12 eingehalten werden und die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil D eingehalten werden,
+a) die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 7 eingehalten werden und
 
-6. von Gebäuden, Räumen, Raumteilen und Bauteilen zum Abriss a)die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 13 eingehalten werden undb)die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil D eingehalten werden, die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 13 eingehalten werden und die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil D eingehalten werden,
+b) Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil E eingehalten werden,
 
-7. von Metallschrott zum Recycling a)die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 14 eingehalten werden,b)die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil G eingehalten werden undc)in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden. die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 14 eingehalten werden, die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil G eingehalten werden und in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden.
+3. von festen Stoffen zur Beseitigung auf Deponien
+
+a) die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil C eingehalten werden,
+
+b) in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden und
+
+c) bei einer zu erwartenden Masse
+
+aa) von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 8 eingehalten werden oder
+
+bb) von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 10 eingehalten werden,
+
+4. von Stoffen zur Beseitigung in einer Verbrennungsanlage
+
+a) die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil C eingehalten werden und
+
+b) in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden und
+
+c) bei einer zu erwartenden Masse
+
+aa) von bis zu 100 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 9 eingehalten werden oder
+
+bb) von mehr als 100 Megagramm bis zu 1 000 Megagramm im Kalenderjahr die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 11 eingehalten werden,
+
+5. von Gebäuden, Räumen, Raumteilen und Bauteilen zur Wieder- und Weiterverwendung
+
+a) die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 12 eingehalten werden und
+
+b) die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil D eingehalten werden,
+
+6. von Gebäuden, Räumen, Raumteilen und Bauteilen zum Abriss
+
+a) die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 13 eingehalten werden und
+
+b) die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil D eingehalten werden,
+
+7. von Metallschrott zum Recycling
+
+a) die Freigabewerte nach Anlage 4 Tabelle 1 Spalte 14 eingehalten werden,
+
+b) die Festlegungen nach Anlage 8 Teil A Nummer 1 und Teil G eingehalten werden und
+
+c) in den Fällen, in denen eine feste Oberfläche vorhanden ist, an der eine Messung der Kontamination möglich ist, die Werte der Oberflächenkontamination nach Anlage 4 Tabelle 1 Spalte 5 eingehalten werden.
 
 (2) Bei einer spezifischen Freigabe zur Beseitigung und bei einer spezifischen Freigabe von Metallschrott zum Recycling dürfen der zuständigen Behörde darüber hinaus keine Anhaltspunkte dafür vorliegen, dass das Dosiskriterium für die Freigabe am Standort der Entsorgungsanlage nicht eingehalten wird.
 
@@ -505,6 +642,8 @@ Die zuständige Behörde kann davon ausgehen, dass das Dosiskriterium für die F
 3. es sich um andere als die in Anlage 8 Teil B genannten flüssigen Stoffe handelt oder
 
 4. der zuständigen Behörde Anhaltpunkte dafür vorliegen, dass am Standort der Entsorgungsanlage bei Heranziehung der Freigabewerte nach Anlage 4 Tabelle 1 Spalte 8, 9, 10, 11 oder 14 das Dosiskriterium für die Freigabe nicht eingehalten ist.
+
+Satz 1 gilt auch, soweit die Freigabe zum Einsatz in einem Grubenbau nach § 1 Absatz 1 der Versatzverordnung vom 24. Juli 2002 (BGBl. I S. 2833), die zuletzt durch Artikel 5 Absatz 25 des Gesetzes vom 24. Februar 2012 (BGBl. I S. 212) geändert worden ist, in der jeweils geltenden Fassung erfolgt.
 
 (2) Bei der Nachweisführung sind die Festlegungen nach Anlage 8 Teil A Nummer 2 zu berücksichtigen.
 
@@ -538,7 +677,13 @@ Ist kein Genehmigungsinhaber vorhanden, so kann eine Freigabe auch von Amts wege
 
 (1) Die zuständige Behörde kann in einer Genehmigung nach § 6, § 7 oder § 9 des Atomgesetzes, in einem Planfeststellungsbeschluss oder einer Genehmigung nach § 9b des Atomgesetzes, in einer Genehmigung nach § 12 Absatz 1 Nummer 1 bis 3 des Strahlenschutzgesetzes oder in einem gesonderten Bescheid das Verfahren festlegen
 
-1. zur Erfüllung der Anforderungen und Festlegungen zum Nachweis für a)eine uneingeschränkte Freigabe,b)eine spezifische Freigabe oderc)eine Freigabe im Einzelfall und eine uneingeschränkte Freigabe, eine spezifische Freigabe oder eine Freigabe im Einzelfall und
+1. zur Erfüllung der Anforderungen und Festlegungen zum Nachweis für
+
+a) eine uneingeschränkte Freigabe,
+
+b) eine spezifische Freigabe oder
+
+c) eine Freigabe im Einzelfall und
 
 2. zur Feststellung der Übereinstimmung mit dem Inhalt des Freigabebescheides.
 
@@ -553,6 +698,8 @@ Ist kein Genehmigungsinhaber vorhanden, so kann eine Freigabe auch von Amts wege
 3. in einer Genehmigung nach § 12 Absatz 1 Nummer 1 bis 3 des Strahlenschutzgesetzes oder
 
 4. in einem gesonderten Bescheid.
+
+Die Feststellung ist dem Freigabeverfahren zugrunde zu legen.
 
 ### § 42 — Pflichten des Inhabers einer Freigabe
 
@@ -622,6 +769,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 
 3. Nachweise über die erfolgreiche Teilnahme an anerkannten Kursen.
 
+Die Kursteilnahme soll insgesamt nicht länger als fünf Jahre zurückliegen.
+
 (2) Der Nachweis der praktischen Erfahrung erfolgt durch Vorlage einer schriftlichen Bestätigung derjenigen Person, in deren Verantwortungsbereich oder unter deren Aufsicht die praktische Erfahrung erworben wurde. Der Nachweis soll insbesondere folgende Angaben enthalten:
 
 1. Angaben zur Person,
@@ -630,6 +779,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 
 3. den Namen der Einrichtung, in der die Tätigkeiten erbracht wurden.
 
+Dauer, Art und Umfang der zu erwerbenden praktischen Erfahrung sind abhängig von der Ausbildung und dem jeweiligen Anwendungsgebiet. Die praktische Erfahrung darf nur an einer Einrichtung erworben werden, die auf Grund ihrer technischen und personellen Ausstattung in der Lage ist, die erforderlichen praktischen Fähigkeiten zu vermitteln.
+
 (3) In den Kursen zum Erwerb der erforderlichen Fachkunde im Strahlenschutz ist das für das jeweilige Anwendungsgebiet erforderliche Wissen zu vermitteln. Neben den rechtlichen Grundlagen soll in Abhängigkeit von dem jeweiligen Anwendungsgebiet insbesondere Folgendes vermittelt werden:
 
 1. naturwissenschaftliche und technische Grundlagen,
@@ -637,6 +788,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 2. angewandter Strahlenschutz und
 
 3. allgemeine und anwendungsspezifische Strahlenschutzmaßnahmen.
+
+Die Kurse sollen Praktika und Übungen im Strahlenschutz beinhalten. Von einer erfolgreichen Teilnahme an einem anerkannten Kurs kann ausgegangen werden, wenn die Abschlussprüfung über die Inhalte des Kurses erfolgreich absolviert wurde.
 
 (4) Die zuständige Stelle kann eine im Ausland erworbene Qualifikation im Strahlenschutz vollständig oder teilweise als erforderliche Fachkunde im Strahlenschutz anerkennen, wenn diese mit der für das jeweilige Anwendungsgebiet erforderlichen Fachkunde im Strahlenschutz vergleichbar ist. Zur Feststellung der Vergleichbarkeit sind der zuständigen Stelle im Ausland erworbene Ausbildungsnachweise und Nachweise über einschlägige Berufserfahrung und sonstige Befähigungsnachweise vorzulegen, sofern diese zur Feststellung der Vergleichbarkeit erforderlich sind.
 
@@ -702,6 +855,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 
 3. Tätigkeiten, die anzeigepflichtig nach §§ 17 oder 19 des Strahlenschutzgesetzes sind.
 
+Strahlenschutzbereiche sind bei diesen Tätigkeiten auch einzurichten, wenn zu erwarten ist, dass die nicht festhaftende, flächenspezifische Aktivität von Oberflächen in einem Bereich die Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet.
+
 (2) Strahlenschutzbereiche sind einzurichten als
 
 1. Überwachungsbereich, wenn in betrieblichen Bereichen, die nicht zum Kontrollbereich gehören, Personen im Kalenderjahr eine effektive Dosis von mehr als 1 Millisievert oder eine Organ-Äquivalentdosis von mehr als 50 Millisievert für die Hände, die Unterarme, die Füße oder Knöchel oder eine lokale Hautdosis von mehr als 50 Millisievert erhalten können,
@@ -709,6 +864,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 2. Kontrollbereich, wenn Personen im Kalenderjahr eine effektive Dosis von mehr als 6 Millisievert oder eine Organ-Äquivalentdosis von mehr als 15 Millisievert für die Augenlinse oder 150 Millisievert für die Hände, die Unterarme, die Füße oder Knöchel oder eine lokale Hautdosis von mehr als 150 Millisievert erhalten können, und
 
 3. Sperrbereich, wenn in einem Bereich die Ortsdosisleistung höher als 3 Millisievert durch Stunde sein kann; ein Sperrbereich ist Teil des Kontrollbereichs.
+
+Maßgebend bei der Festlegung der Grenze von Kontrollbereich oder Überwachungsbereich ist eine Aufenthaltszeit von 40 Stunden je Woche und 50 Wochen im Kalenderjahr, soweit keine anderen begründeten Angaben über die Aufenthaltszeit vorliegen. Die zuständige Behörde kann bestimmen, dass weitere Bereiche als Strahlenschutzbereiche zu behandeln sind, wenn dies zum Schutz Einzelner oder der Allgemeinheit erforderlich ist. Satz 1 Nummer 3 findet keine Anwendung beim Betrieb von Röntgeneinrichtungen zum Zwecke der Untersuchung von Menschen und der Untersuchung von Tieren in der Tierheilkunde.
 
 (3) Bereiche, in denen nur Röntgeneinrichtungen oder Störstrahler betrieben werden, gelten nur während der Einschaltzeit als Strahlenschutzbereiche. Beim Betrieb von Anlagen zur Erzeugung ionisierender Strahlung oder Bestrahlungsvorrichtungen kann die zuständige Behörde zulassen, dass Bereiche nur während der Einschaltzeit dieser Anlagen oder Vorrichtungen als Kontrollbereiche oder Sperrbereiche gelten, wenn dadurch Einzelne oder die Allgemeinheit nicht gefährdet werden.
 
@@ -740,25 +897,53 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 
 3. nur mit einer Sonderausrüstung und unter Hinzuziehung einer Person mit der erforderlichen Fachkunde, um die beim Einsatz in diesem Bereich entstehende Gefährdung durch ionisierende Strahlung sowie die notwendigen Schutzmaßnahmen beurteilen zu können, tätig werden kann (Gefahrengruppe III).
 
+Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die betroffenen Bereiche jeweils am Zugang deutlich sichtbar und dauerhaft mit dem Zeichen „Gefahrengruppe I“, „Gefahrengruppe II“ oder „Gefahrengruppe III“ gekennzeichnet werden.
+
 (2) Absatz 1 gilt nicht beim ausschließlichen Betrieb von Röntgeneinrichtungen oder Störstrahlern.
 
 ### § 55 — Zutritt zu Strahlenschutzbereichen
 
 (1) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass Personen der Zutritt
 
-1. zu einem Überwachungsbereich nur erlaubt wird, wenn a)sie in diesem Bereich eine dem Betrieb dienende Aufgabe wahrnehmen,b)ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs-, Begleit- oder Tierbegleitperson erforderlich ist,c)sie Auszubildende oder Studierende sind und der Aufenthalt in diesem Bereich zur Erreichung ihres Ausbildungszieles erforderlich ist oderd)sie Besucher sind, sie in diesem Bereich eine dem Betrieb dienende Aufgabe wahrnehmen, ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs-, Begleit- oder Tierbegleitperson erforderlich ist, sie Auszubildende oder Studierende sind und der Aufenthalt in diesem Bereich zur Erreichung ihres Ausbildungszieles erforderlich ist oder sie Besucher sind,
+1. zu einem Überwachungsbereich nur erlaubt wird, wenn
 
-2. zu einem Kontrollbereich nur erlaubt wird, wenn a)sie zur Durchführung oder Aufrechterhaltung der in diesem Bereich vorgesehenen Betriebsvorgänge tätig werden müssen,b)ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs-, Begleit- oder Tierbegleitperson erforderlich ist und eine zur Ausübung des ärztlichen, zahnärztlichen oder tierärztlichen Berufs berechtigte Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, zugestimmt hat oderc)bei Auszubildenden oder Studierenden dies zur Erreichung ihres Ausbildungszieles erforderlich ist, sie zur Durchführung oder Aufrechterhaltung der in diesem Bereich vorgesehenen Betriebsvorgänge tätig werden müssen, ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs-, Begleit- oder Tierbegleitperson erforderlich ist und eine zur Ausübung des ärztlichen, zahnärztlichen oder tierärztlichen Berufs berechtigte Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, zugestimmt hat oder bei Auszubildenden oder Studierenden dies zur Erreichung ihres Ausbildungszieles erforderlich ist,
+a) sie in diesem Bereich eine dem Betrieb dienende Aufgabe wahrnehmen,
 
-3. zu einem Sperrbereich nur erlaubt wird, wenn a)sie zur Durchführung der in diesem Bereich vorgesehenen Betriebsvorgänge oder aus zwingenden Gründen tätig werden müssen und sie unter der Kontrolle eines Strahlenschutzbeauftragten oder einer von ihm beauftragten Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, stehen oderb)ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs- oder Begleitperson erforderlich ist und eine zur Ausübung des ärztlichen oder zahnärztlichen Berufs berechtigte Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, schriftlich zugestimmt hat. sie zur Durchführung der in diesem Bereich vorgesehenen Betriebsvorgänge oder aus zwingenden Gründen tätig werden müssen und sie unter der Kontrolle eines Strahlenschutzbeauftragten oder einer von ihm beauftragten Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, stehen oder ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs- oder Begleitperson erforderlich ist und eine zur Ausübung des ärztlichen oder zahnärztlichen Berufs berechtigte Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, schriftlich zugestimmt hat.
+b) ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs-, Begleit- oder Tierbegleitperson erforderlich ist,
+
+c) sie Auszubildende oder Studierende sind und der Aufenthalt in diesem Bereich zur Erreichung ihres Ausbildungszieles erforderlich ist oder
+
+d) sie Besucher sind,
+
+2. zu einem Kontrollbereich nur erlaubt wird, wenn
+
+a) sie zur Durchführung oder Aufrechterhaltung der in diesem Bereich vorgesehenen Betriebsvorgänge tätig werden müssen,
+
+b) ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs-, Begleit- oder Tierbegleitperson erforderlich ist und eine zur Ausübung des ärztlichen, zahnärztlichen oder tierärztlichen Berufs berechtigte Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, zugestimmt hat oder
+
+c) bei Auszubildenden oder Studierenden dies zur Erreichung ihres Ausbildungszieles erforderlich ist,
+
+3. zu einem Sperrbereich nur erlaubt wird, wenn
+
+a) sie zur Durchführung der in diesem Bereich vorgesehenen Betriebsvorgänge oder aus zwingenden Gründen tätig werden müssen und sie unter der Kontrolle eines Strahlenschutzbeauftragten oder einer von ihm beauftragten Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, stehen oder
+
+b) ihr Aufenthalt in diesem Bereich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs- oder Begleitperson erforderlich ist und eine zur Ausübung des ärztlichen oder zahnärztlichen Berufs berechtigte Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, schriftlich zugestimmt hat.
+
+Die zuständige Behörde kann gestatten, dass auch anderen Personen der Zutritt zu Strahlenschutzbereichen erlaubt werden kann, wenn ein angemessener Schutz dieser Personen gewährleistet ist. Betretungsrechte auf Grund anderer gesetzlicher Regelungen bleiben unberührt.
 
 (2) Einer schwangeren Person darf der Zutritt
 
 1. zu einem Sperrbereich abweichend zu Absatz 1 Satz 1 Nummer 3 nur erlaubt werden, wenn ihr Aufenthalt in diesem Bereich für ihre eigene Untersuchung oder Behandlung erforderlich ist,
 
-2. zu einem Kontrollbereich abweichend zu Absatz 1 Satz 1 Nummer 2 Buchstabe a und c nur erlaubt werden, wenn der Strahlenschutzbeauftragte oder, wenn er die erforderliche Fachkunde im Strahlenschutz besitzt, der Strahlenschutzverantwortliche a)ihr den Zutritt gestattet undb)durch geeignete Überwachungsmaßnahmen sicherstellt, dass der besondere Dosisgrenzwert nach § 78 Absatz 4 Satz 2 des Strahlenschutzgesetzes eingehalten und dies dokumentiert wird, ihr den Zutritt gestattet und durch geeignete Überwachungsmaßnahmen sicherstellt, dass der besondere Dosisgrenzwert nach § 78 Absatz 4 Satz 2 des Strahlenschutzgesetzes eingehalten und dies dokumentiert wird,
+2. zu einem Kontrollbereich abweichend zu Absatz 1 Satz 1 Nummer 2 Buchstabe a und c nur erlaubt werden, wenn der Strahlenschutzbeauftragte oder, wenn er die erforderliche Fachkunde im Strahlenschutz besitzt, der Strahlenschutzverantwortliche
+
+a) ihr den Zutritt gestattet und
+
+b) durch geeignete Überwachungsmaßnahmen sicherstellt, dass der besondere Dosisgrenzwert nach § 78 Absatz 4 Satz 2 des Strahlenschutzgesetzes eingehalten und dies dokumentiert wird,
 
 3. zu einem Kontrollbereich abweichend von Absatz 1 Satz 1 Nummer 2 Buchstabe b als Betreuungs- oder Begleitperson nur erlaubt werden, wenn zwingende Gründe dies erfordern.
+
+Die Zutrittserlaubnis für schwangere Personen zu Kontrollbereichen nach Satz 1 Nummer 2 oder 3 ist zu dokumentieren. Die Aufzeichnungen sind ab dem Zutritt fünf Jahre aufzubewahren.
 
 (3) Einer stillenden Person darf der Zutritt zu Kontrollbereichen, in denen mit offenen radioaktiven Stoffen umgegangen wird, abweichend von Absatz 1 Satz 1 Nummer 2 Buchstabe b nicht als Tierbegleitperson erlaubt werden.
 
@@ -788,6 +973,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 
 3. außerhalb eines Strahlenschutzbereichs auf dem Betriebsgelände die Oberflächenkontamination von Bodenflächen, Gebäuden und beweglichen Gegenständen, insbesondere Kleidung, die Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet.
 
+Satz 1 gilt nicht für die Gegenstände, die als gefährliche Güter nach § 2 des Gefahrgutbeförderungsgesetzes befördert oder nach § 94 abgegeben werden.
+
 (3) Werden die Werte der Oberflächenkontamination nach Absatz 2 Satz 1 Nummer 3 überschritten, hat der Strahlenschutzverantwortliche dafür zu sorgen, dass die Ergebnisse der Messungen und Ermittlungen unverzüglich aufgezeichnet werden. Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass diese Aufzeichnungen mindestens zehn Jahre aufbewahrt und der zuständigen Behörde auf Verlangen vorgelegt werden.
 
 (4) Können die in Absatz 2 Satz 1 Nummer 1 oder 2 genannten Werte der Oberflächenkontamination dauerhaft nicht eingehalten werden, so hat der Strahlenschutzverantwortliche dafür zu sorgen, dass die in solchen Arbeitsbereichen beschäftigten Personen durch besondere Maßnahmen geschützt werden.
@@ -803,6 +990,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass das Strahlenschutzg
 1. im Falle ihrer Aktivierung die Werte der Anlage 4 Tabelle 1 Spalte 3 überschritten sind oder
 
 2. im Falle ihrer Kontamination die Werte der Anlage 4 Tabelle 1 Spalte 3 oder Spalte 5 überschritten sind.
+
+Wenn in einem Überwachungsbereich eine Kontamination oder eine Aktivierung nicht ausgeschlossen ist, kann die zuständige Behörde festlegen, dass die Sätze 1 und 2 auch auf Überwachungsbereiche anzuwenden sind. Die Sätze 1 und 2 gelten nicht für die Gegenstände, die als gefährliche Güter nach § 2 des Gefahrgutbeförderungsgesetzes befördert oder nach § 94 abgegeben werden. Die Prüfung nach den Sätzen 1 und 2 ist nicht erforderlich für Kontrollbereiche, in denen es keine offenen radioaktiven Stoffe gibt und in denen keine Aktivierung erfolgen kann. § 31 findet keine Anwendung.
 
 (3) Die Absätze 1 und 2 gelten nicht für Personen, die sich zur Anwendung ionisierender Strahlung oder radioaktiver Stoffe an ihnen selbst oder als Betreuungs- oder Begleitpersonen in einem Strahlenschutzbereich aufhalten.
 
@@ -836,7 +1025,11 @@ Bei einer nach § 56 oder § 59 des Strahlenschutzgesetzes angezeigten Tätigkei
 
 2. Anlagen zur Erzeugung ionisierender Strahlung sowie
 
-3. Bestrahlungsvorrichtungen, a)die hochradioaktive Strahlenquellen enthalten oderb)bei denen die Gesamtaktivität der radioaktiven Stoffe den Wert von Anlage 4 Tabelle 1 Spalte 4 überschreitet. die hochradioaktive Strahlenquellen enthalten oder bei denen die Gesamtaktivität der radioaktiven Stoffe den Wert von Anlage 4 Tabelle 1 Spalte 4 überschreitet.
+3. Bestrahlungsvorrichtungen,
+
+a) die hochradioaktive Strahlenquellen enthalten oder
+
+b) bei denen die Gesamtaktivität der radioaktiven Stoffe den Wert von Anlage 4 Tabelle 1 Spalte 4 überschreitet.
 
 (2) Bestrahlungsräume müssen
 
@@ -846,7 +1039,11 @@ Bei einer nach § 56 oder § 59 des Strahlenschutzgesetzes angezeigten Tätigkei
 
 3. über eine geeignete Ausstattung zur Überwachung der Person verfügen, an der ionisierende Strahlung angewendet wird, und
 
-4. so bemessen sein, dass sich bei Anlagen zur Erzeugung ionisierender Strahlung und bei Bestrahlungsvorrichtungen nach Absatz 1 Nummer 3 a)die Bedienungsvorrichtungen, die die Strahlung freigeben, in einem Nebenraum außerhalb des Kontrollbereichs befinden, undb)in dem Bestrahlungsraum mindestens ein Notschalter befindet, mit dem die Anlage abgeschaltet, der Strahlerkopf der Bestrahlungsvorrichtung geschlossen oder der radioaktive Stoff in die Abschirmung eingefahren werden kann. die Bedienungsvorrichtungen, die die Strahlung freigeben, in einem Nebenraum außerhalb des Kontrollbereichs befinden, und in dem Bestrahlungsraum mindestens ein Notschalter befindet, mit dem die Anlage abgeschaltet, der Strahlerkopf der Bestrahlungsvorrichtung geschlossen oder der radioaktive Stoff in die Abschirmung eingefahren werden kann.
+4. so bemessen sein, dass sich bei Anlagen zur Erzeugung ionisierender Strahlung und bei Bestrahlungsvorrichtungen nach Absatz 1 Nummer 3
+
+a) die Bedienungsvorrichtungen, die die Strahlung freigeben, in einem Nebenraum außerhalb des Kontrollbereichs befinden, und
+
+b) in dem Bestrahlungsraum mindestens ein Notschalter befindet, mit dem die Anlage abgeschaltet, der Strahlerkopf der Bestrahlungsvorrichtung geschlossen oder der radioaktive Stoff in die Abschirmung eingefahren werden kann.
 
 ### § 62 — Räume für den Betrieb von Störstrahlern
 
@@ -860,6 +1057,8 @@ Die zuständige Behörde kann für genehmigungsbedürftige Störstrahler zum Sch
 
 2. Personen, denen nach § 55 Absatz 1 Satz 1 Nummer 2 Buchstabe a oder c der Zutritt zu einem Kontrollbereich erlaubt wird.
 
+Die Unterweisung ist erstmals vor Aufnahme der Betätigung oder vor dem erstmaligen Zutritt zu einem Kontrollbereich durchzuführen. Danach ist die Unterweisung mindestens einmal im Jahr zu wiederholen. Satz 1 Nummer 1 gilt nicht für Personen, die bei der Errichtung von Anlagen zur Erzeugung ionisierender Strahlung tätig sind.
+
 (2) Die Unterweisung hat insbesondere Informationen zu umfassen über
 
 1. die Arbeitsmethoden,
@@ -871,6 +1070,8 @@ Die zuständige Behörde kann für genehmigungsbedürftige Störstrahler zum Sch
 4. die für ihre Beschäftigung oder ihre Anwesenheit wesentlichen Inhalte des Strahlenschutzrechts, der Genehmigung oder Anzeige, der Strahlenschutzanweisung und
 
 5. die zum Zweck der Überwachung von Dosisgrenzwerten und der Beachtung der Strahlenschutzgrundsätze erfolgende Verarbeitung und Nutzung personenbezogener Daten.
+
+Diese Unterweisung kann Bestandteil sonstiger erforderlicher Unterweisungen insbesondere nach arbeitsschutz-, immissionsschutz-, gefahrgut- oder gefahrstoffrechtlichen Vorschriften sein.
 
 (3) Die Unterweisung muss in einer für die Unterwiesenen verständlichen Form und Sprache erfolgen. Die Unterweisung hat mündlich zu erfolgen. Die zuständige Behörde kann zulassen, dass die Unterweisung durch Nutzung von E-Learning-Angeboten oder von audiovisuellen Medien erfolgt, wenn dabei eine Erfolgskontrolle durchgeführt wird und die Möglichkeit für Nachfragen gewährleistet ist.
 
@@ -910,6 +1111,8 @@ Die zuständige Behörde kann für genehmigungsbedürftige Störstrahler zum Sch
 
 2. die Dosis abgeschätzt wird.
 
+Die zuständige Behörde legt eine Ersatzdosis fest und veranlasst, dass die Ersatzdosis an das Strahlenschutzregister nach § 170 des Strahlenschutzgesetzes übermittelt wird. Die zuständige Behörde kann im Einzelfall von der Festlegung einer Ersatzdosis absehen, wenn die festzusetzende Dosis 0 Millisievert beträgt und sie diesen Wert an das Strahlenschutzregister nach § 170 des Strahlenschutzgesetzes übermittelt. Die Übermittlung nach Satz 2 oder 3 kann über eine nach § 169 des Strahlenschutzgesetzes bestimmte Messstelle erfolgen.
+
 (3) Besteht auf Grund der Ermittlung der Körperdosis der Verdacht, dass einer der Dosisgrenzwerte des § 78 des Strahlenschutzgesetzes überschritten wurde, hat der Strahlenschutzverantwortliche dafür zu sorgen, dass die Körperdosis unter Berücksichtigung der Expositionsbedingungen ermittelt wird. Er hat dafür zu sorgen, dass die ermittelte Körperdosis unverzüglich der betroffenen Person mitgeteilt und zusammen mit den Angaben zu den Expositionsbedingungen an die zuständige Behörde übermittelt wird. Die zuständige Behörde veranlasst, dass die ermittelte Körperdosis und die Angaben über die Expositionsbedingungen an das Strahlenschutzregister nach § 170 des Strahlenschutzgesetzes übermittelt werden. Dies kann über eine nach § 169 des Strahlenschutzgesetzes bestimmte Messstelle erfolgen.
 
 (4) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Messung der Körperaktivität oder der Aktivität der Ausscheidungen sowie die auf Grund dieser Messung durchzuführende Ermittlung der Körperdosis durch eine nach § 169 des Strahlenschutzgesetzes bestimmte Messstelle durchgeführt wird.
@@ -932,9 +1135,13 @@ Die zuständige Behörde kann für genehmigungsbedürftige Störstrahler zum Sch
 
 2. im Falle des Absatzes 1 Nummer 2 die Messwerte der Messstelle zur Prüfung und Feststellung bereitgestellt werden.
 
+Die zuständige Behörde kann gestatten, dass Dosimeter in Zeitabständen bis zu drei Monaten bei der Messstelle einzureichen sind, wenn die Expositionsbedingungen dem nicht entgegenstehen.
+
 (4) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Qualität der Messungen nach Absatz 1 Nummer 2 durch regelmäßige interne Prüfungen sichergestellt wird. Er hat dafür zu sorgen, dass die Ergebnisse der Prüfungen der zuständigen Behörde auf Verlangen mitgeteilt werden.
 
 (5) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass einer zu überwachenden Person auf ihr Verlangen ein Dosimeter zur Verfügung gestellt wird, mit dem die Personendosis gemessen und jederzeit festgestellt werden kann.
+
+> (+++ § 66 Abs. 1 u. 2 Satz 1 und 2: Zur Anwendung vgl. § 150 Abs. 4 Satz 1 +++) (+++ § 66 Abs. 4: Zur Anwendung vgl. § 67 Abs. 2 +++)
 
 ### § 67 — Ermittlung der Körperdosis des fliegenden Personals
 
@@ -972,6 +1179,8 @@ Die zuständige Behörde kann für genehmigungsbedürftige Störstrahler zum Sch
 
 2. ein Verhalten, durch das sie radioaktive Stoffe aufnehmen können, insbesondere Essen, Trinken, Rauchen und die Verwendung von Gesundheitspflegemitteln und kosmetischen Mitteln, untersagt wird.
 
+Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass Personen unter 18 Jahren nicht mit offenen radioaktiven Stoffen, deren Aktivität und spezifische Aktivität die Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 und 3 überschreitet, umgehen, wenn der Umgang genehmigungsbedürftig ist. Satz 1 Nummer 1 und 2 gilt entsprechend beim Aufenthalt in Bereichen, in denen mit den in Satz 1 genannten Stoffen umgegangen wird, es sei denn, dies ist bei Patienten oder Betreuungs-und Begleitpersonen auf Grund der Aufenthaltsdauer nicht zumutbar.
+
 (2) Die zuständige Behörde kann für Auszubildende und Studierende im Alter zwischen 16 und 18 Jahren Ausnahmen von Absatz 1 Satz 2 zulassen, wenn dies für die Erreichung des Ausbildungsziels notwendig ist und eine ständige Aufsicht und Anleitung durch eine Person, die die erforderliche Fachkunde im Strahlenschutz besitzt, gewährleistet wird.
 
 ## Abschnitt 2: Besondere Vorschriften zum Schutz beruflich exponierter Personen
@@ -989,6 +1198,8 @@ Die zuständige Behörde kann für genehmigungsbedürftige Störstrahler zum Sch
 1. Beruflich exponierte Personen der Kategorie A: Personen, deren Einsatz als fliegendes Personal während des Fluges zu einer effektiven Dosis durch kosmische Strahlung von mehr als 6 Millisievert im Kalenderjahr führen kann;
 
 2. Beruflich exponierte Personen der Kategorie B: Personen, die nicht in die Kategorie A eingestuft sind und deren Einsatz als fliegendes Personal während des Fluges zu einer effektiven Dosis durch kosmische Strahlung von mehr als 1 Millisievert im Kalenderjahr führen kann.
+
+Der Flug umfasst auch die aufgewendete Zeit für die Positionierung nach § 13 Satz 1 der Zweiten Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät.
 
 (3) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Zuordnung angepasst wird, wenn abzusehen ist, dass eine Person, die in die Kategorie B eingestuft wurde, die Werte für eine Einstufung in Kategorie A erreicht.
 
@@ -1017,6 +1228,8 @@ Wurde unter Verstoß gegen § 78 des Strahlenschutzgesetzes ein Grenzwert im Kal
 3. der Grenzwert der Organ-Äquivalentdosis für die Hände, die Unterarme, die Füße und Knöchel jeweils 1 Sievert,
 
 4. der Grenzwert der lokalen Hautdosis 1 Sievert.
+
+Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Grenzwerte nach Satz 2 eingehalten werden.
 
 (2) Einer besonders zugelassenen Exposition dürfen nur Freiwillige ausgesetzt werden, die beruflich exponierte Personen der Kategorie A sind. Ausgenommen von solchen Expositionen sind Auszubildende und Studierende sowie schwangere Personen und, wenn die Möglichkeit einer Inkorporation radioaktiver Stoffe oder Kontamination nicht ausgeschlossen werden kann, stillende Personen.
 
@@ -1062,6 +1275,8 @@ Beim anzeigebedürftigen Betrieb eines Raumfahrzeugs ist abweichend von den §§
 
 (2) Die Verpflichtung zum Angebot nachgehender Untersuchungen besteht nicht mehr, wenn nach Beendigung des Beschäftigungsverhältnisses die nachgehende Untersuchung mit Einwilligung der betroffenen Person auf Veranlassung des zuständigen gesetzlichen Unfallversicherungsträgers durchgeführt wird. Voraussetzung hierfür ist, dass dem Unfallversicherungsträger die erforderlichen Unterlagen in Kopie überlassen werden; auf diese Voraussetzung ist die betroffene Person vor Abgabe der Einwilligung schriftlich hinzuweisen.
 
+> (+++ § 78: Zur Anwendung vgl. § 81 Abs. 4 +++) (+++ § 78 Abs. 1: Zur Anwendung vgl. § 143 Abs. 1 Satz 3 +++)
+
 ### § 79 — Ärztliche Bescheinigung
 
 (1) Zur Erteilung der ärztlichen Bescheinigung nach § 77 Absatz 1, 2 oder 3 hat der nach § 175 Absatz 1 Satz 1 ermächtigte Arzt folgende Unterlagen anzufordern:
@@ -1073,6 +1288,8 @@ Beim anzeigebedürftigen Betrieb eines Raumfahrzeugs ist abweichend von den §§
 3. die behördlichen Entscheidungen nach § 80 und
 
 4. die Gutachten, die den behördlichen Entscheidungen zugrunde liegen.
+
+Die angeforderten Unterlagen sind dem anfordernden ermächtigten Arzt unverzüglich zu übergeben.
 
 (2) In der ärztlichen Bescheinigung ist die Tauglichkeit der beruflich exponierten Person für die Wahrnehmung der jeweiligen Aufgabe in den Stufen „tauglich“, „bedingt tauglich“ und „nicht tauglich“ anzugeben. Im Falle einer bedingten Tauglichkeit sind die mit der Einstufung verbundenen tätigkeitsbezogenen Beschränkungen für die beruflich exponierte Person darzulegen.
 
@@ -1086,6 +1303,8 @@ Beim anzeigebedürftigen Betrieb eines Raumfahrzeugs ist abweichend von den §§
 
 4. der Inhalt der letzten ärztlichen Bescheinigung, soweit sie nicht von ihm ausgestellt wurde.
 
+Die beruflich exponierte Person kann vom Strahlenschutzverantwortlichen eine Kopie der Mitteilungen verlangen.
+
 (4) Der nach § 175 Absatz 1 Satz 1 ermächtigte Arzt hat die ärztliche Bescheinigung unverzüglich dem Strahlenschutzverantwortlichen, der beruflich exponierten Person und, wenn gesundheitliche Bedenken bestehen, auch der zuständigen Behörde zu übersenden. Die Übersendung an die beruflich exponierte Person kann durch Eintragung des Inhalts der Bescheinigung in den Strahlenpass ersetzt werden.
 
 (5) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die ärztliche Bescheinigung während der Dauer der Aufgabenwahrnehmung als beruflich exponierte Person aufbewahrt und der zuständigen Behörde auf Verlangen vorgelegt wird.
@@ -1098,6 +1317,8 @@ Beim anzeigebedürftigen Betrieb eines Raumfahrzeugs ist abweichend von den §§
 
 (2) Die zuständige Behörde kann vor ihrer Entscheidung das Gutachten eines ärztlichen Sachverständigen einholen. Die Kosten des Gutachtens sind vom Strahlenschutzverantwortlichen zu tragen.
 
+> (+++ § 80: Zur Anwendung vgl. § 158 Abs. 3 Satz 3 +++) (+++ § 80 Abs. 1 Satz 1: Zur Anwendung vgl. § 81 Abs. 3 Satz 2 +++) (+++ § 80 Abs. 2: Zur Anwendung vgl. § 81 Abs. 2 Satz 2 und § 81 Abs. 3 Satz 2 +++)
+
 ### § 81 — Besondere ärztliche Überwachung
 
 (1) Ist nicht auszuschließen, dass eine Person durch eine Exposition nach § 74 oder auf Grund anderer außergewöhnlicher Umstände Expositionen erhalten hat, die im Kalenderjahr die effektive Dosis von 20 Millisievert, die Organ-Äquivalentdosis von 20 Millisievert für die Augenlinse oder von 500 Millisievert für die Hände, die Unterarme, die Füße oder Knöchel oder die lokale Hautdosis von 500 Millisievert überschreiten, so hat der Strahlenschutzverantwortliche dafür zu sorgen, dass die Person unverzüglich von einem nach § 175 Absatz 1 Satz 1 ermächtigten Arzt untersucht wird und von diesem eine Bescheinigung darüber ausgestellt wird, ob der Aufgabenwahrnehmung weiterhin keine gesundheitlichen Bedenken entgegenstehen.
@@ -1107,6 +1328,8 @@ Beim anzeigebedürftigen Betrieb eines Raumfahrzeugs ist abweichend von den §§
 (3) Hält der Strahlenschutzverantwortliche oder die beruflich exponierte Person das Ergebnis der besonderen ärztlichen Überwachung nach Absatz 1 für unzutreffend, so kann er oder sie eine Entscheidung der zuständigen Behörde beantragen. § 80 Absatz 1 Satz 1 und Absatz 2 gilt entsprechend.
 
 (4) Für die Fortsetzung der ärztlichen Überwachung nach der Beendigung der Aufgabenwahrnehmung gilt § 78 entsprechend.
+
+> (+++ § 81: Zur Nichtanwendung vgl. § 76 Satz 4 +++) (+++ § 81: Zur Anwendung vgl. § 151 +++)
 
 ## Abschnitt 4: Besondere Regelungen zum Strahlenschutz in Schulen und bei Lehr- und Ausbildungsverhältnissen
 
@@ -1121,6 +1344,8 @@ Beim anzeigebedürftigen Betrieb eines Raumfahrzeugs ist abweichend von den §§
 2. beim Betrieb einer anderen Röntgeneinrichtung oder eines genehmigungsbedürftigen Störstrahlers und
 
 3. beim genehmigungsbedürftigen Umgang mit radioaktiven Stoffen.
+
+Bei Tätigkeiten nach Satz 1 Nummer 2 und 3 hat der Strahlenschutzverantwortliche zudem dafür zu sorgen, dass die Lehrkraft nach Satz 1 die erforderliche Fachkunde im Strahlenschutz besitzt.
 
 (3) Der für ein Lehr- oder Ausbildungsverhältnis Verantwortliche hat dafür zu sorgen, dass durch geeignete Schutzmaßnahmen eine innere Exposition durch Stoffe, bei denen der Umgang nach Anlage 3 Teil B Nummer 8 genehmigungsfrei ist, ausgeschlossen wird.
 
@@ -1148,7 +1373,11 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 1. das für die kerntechnische Sicherheit und den Strahlenschutz zuständige Bundesministerium und das Bundeskriminalamt über den Eingang einer dem Register über hochradioaktive Strahlenquellen nach § 167 Absatz 2 oder § 168 Absatz 2 übermittelten Mitteilung über Fund, Erlangung, Verlust, widerrechtliche Entwendung oder Wiederauffinden einer hochradioaktiven Strahlenquelle,
 
-2. die zuständige Behörde a)in den Fällen, in denen übermittelte Daten nicht vollständig sind oder eine hochradioaktive Strahlenquelle gefunden wurde, undb)über Mitteilungen nach § 85 Absatz 4 Satz 1. in den Fällen, in denen übermittelte Daten nicht vollständig sind oder eine hochradioaktive Strahlenquelle gefunden wurde, und über Mitteilungen nach § 85 Absatz 4 Satz 1.
+2. die zuständige Behörde
+
+a) in den Fällen, in denen übermittelte Daten nicht vollständig sind oder eine hochradioaktive Strahlenquelle gefunden wurde, und
+
+b) über Mitteilungen nach § 85 Absatz 4 Satz 1.
 
 (5) Das Bundesamt für Strahlenschutz bestimmt das Datenformat und legt die technischen Rahmenbedingungen der Datenübermittlung im Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik fest.
 
@@ -1163,6 +1392,8 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 2. über Gewinnung, Erzeugung, Erwerb, Abgabe und den sonstigen Verbleib von radioaktiven Stoffen Buch geführt wird; Art und Aktivität der Stoffe sind dabei zu verzeichnen, und
 
 3. der zuständigen Behörde der Bestand an radioaktiven Stoffen mit Halbwertszeiten von mehr als 100 Tagen am Ende eines Kalenderjahres bis zum 31. Januar des folgenden Jahres mitgeteilt wird.
+
+Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass der Mitteilung über den Erwerb umschlossener radioaktiver Stoffe die Bescheinigung nach § 94 Absatz 2 beigefügt wird. Satz 1 gilt nicht für Tätigkeiten, die nach § 5 Absatz 1 keiner Genehmigung bedürfen.
 
 (2) Die zuständige Behörde kann im Einzelfall ganz oder teilweise von der Pflicht zur Buchführung und Mitteilung nach Absatz 1 befreien, wenn durch Art und Aktivität der radioaktiven Stoffe keine Gefährdung von Mensch und Umwelt eintreten kann. Besteht eine Befreiung von der Pflicht zur Mitteilung nach Absatz 1 Satz 1 Nummer 1, kann die zuständige Behörde im Einzelfall festlegen, dass der am Ende eines Kalenderjahres vorhandene Bestand an radioaktiven Stoffen mit Halbwertszeiten unter 100 Tagen bis zum 31. Januar des folgenden Jahres der zuständigen Behörde mitgeteilt wird.
 
@@ -1188,9 +1419,23 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 (1) Der Strahlenschutzverantwortliche, der Inhaber der Freigabe nach § 33 Absatz 1 ist, hat dafür zu sorgen, dass über die Stoffe, für die die Übereinstimmung mit dem Inhalt des Freigabebescheides festgestellt wurde,
 
-1. Buch geführt wird; dabei sind die folgenden Angaben zu machen: a)die getroffenen Festlegungen nach den Anlagen 4 und 8, insbesondere die spezifische Aktivität, die Radionuklide, die Mittelungsmasse und die Mittelungsfläche,b)die Masse der Stoffe,c)das Verfahren der Freimessung undd)der Zeitpunkt der Feststellung und die getroffenen Festlegungen nach den Anlagen 4 und 8, insbesondere die spezifische Aktivität, die Radionuklide, die Mittelungsmasse und die Mittelungsfläche, die Masse der Stoffe, das Verfahren der Freimessung und der Zeitpunkt der Feststellung und
+1. Buch geführt wird; dabei sind die folgenden Angaben zu machen:
 
-2. der zuständigen Behörde mindestens jährlich folgende Angaben mitgeteilt werden: a)die Masse der Stoffe,b)die jeweilige Art der Freigabe nach § 35, § 36 oder § 37 Absatz 1 undc)bei einer spezifischen Freigabe zur Beseitigung sowie einer spezifischen Freigabe von Metallschrott zum Recycling der tatsächliche Verbleib. die Masse der Stoffe, die jeweilige Art der Freigabe nach § 35, § 36 oder § 37 Absatz 1 und bei einer spezifischen Freigabe zur Beseitigung sowie einer spezifischen Freigabe von Metallschrott zum Recycling der tatsächliche Verbleib.
+a) die getroffenen Festlegungen nach den Anlagen 4 und 8, insbesondere die spezifische Aktivität, die Radionuklide, die Mittelungsmasse und die Mittelungsfläche,
+
+b) die Masse der Stoffe,
+
+c) das Verfahren der Freimessung und
+
+d) der Zeitpunkt der Feststellung und
+
+2. der zuständigen Behörde mindestens jährlich folgende Angaben mitgeteilt werden:
+
+a) die Masse der Stoffe,
+
+b) die jeweilige Art der Freigabe nach § 35, § 36 oder § 37 Absatz 1 und
+
+c) bei einer spezifischen Freigabe zur Beseitigung sowie einer spezifischen Freigabe von Metallschrott zum Recycling der tatsächliche Verbleib.
 
 (2) Der Strahlenschutzverantwortliche, der Inhaber der Freigabe nach § 33 Absatz 1 ist, hat dafür zu sorgen, dass die Unterlagen nach Absatz 1 Nummer 1
 
@@ -1220,9 +1465,15 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 (1) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass
 
-1. Anlagen zur Erzeugung ionisierender Strahlung, Bestrahlungsvorrichtungen und Geräte für die Gammaradiographie a)mindestens einmal jährlich gewartet werden undb)zwischen den Wartungen durch einen nach § 172 Absatz 1 Satz 1 Nummer 3 des Strahlenschutzgesetzes bestimmten Sachverständigen auf sicherheitstechnische Funktion, Sicherheit und Strahlenschutz geprüft werden und mindestens einmal jährlich gewartet werden und zwischen den Wartungen durch einen nach § 172 Absatz 1 Satz 1 Nummer 3 des Strahlenschutzgesetzes bestimmten Sachverständigen auf sicherheitstechnische Funktion, Sicherheit und Strahlenschutz geprüft werden und
+1. Anlagen zur Erzeugung ionisierender Strahlung, Bestrahlungsvorrichtungen und Geräte für die Gammaradiographie
+
+a) mindestens einmal jährlich gewartet werden und
+
+b) zwischen den Wartungen durch einen nach § 172 Absatz 1 Satz 1 Nummer 3 des Strahlenschutzgesetzes bestimmten Sachverständigen auf sicherheitstechnische Funktion, Sicherheit und Strahlenschutz geprüft werden und
 
 2. der Prüfbericht nach Nummer 1 Buchstabe b der zuständigen Behörde auf Verlangen vorgelegt wird.
+
+Satz 1 gilt nicht für die in § 17 Absatz 1 des Strahlenschutzgesetzes und § 7 genannten Anlagen.
 
 (2) Die zuständige Behörde kann die Frist für die Prüfung durch einen Sachverständigen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b bis auf drei Jahre verlängern bei
 
@@ -1268,13 +1519,23 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 (2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass Messgeräte für Photonenstrahlung der in § 1 Absatz 1 Nummer 13 der Mess- und Eichverordnung bezeichneten Art für nachfolgende Zwecke nur verwendet werden, wenn sie dem Mess- und Eichgesetz entsprechen:
 
-1. für die physikalische Strahlenschutzkontrolle mittels Messung a)der Personendosis nach § 65 Absatz 1 Satz 1, § 66 Absatz 2 Satz 4 oder Absatz 5 oderb)der Ortsdosis oder Ortsdosisleistung nach § 65 Absatz 1 Satz 2 Nummer 1, der Personendosis nach § 65 Absatz 1 Satz 1, § 66 Absatz 2 Satz 4 oder Absatz 5 oder der Ortsdosis oder Ortsdosisleistung nach § 65 Absatz 1 Satz 2 Nummer 1,
+1. für die physikalische Strahlenschutzkontrolle mittels Messung
+
+a) der Personendosis nach § 65 Absatz 1 Satz 1, § 66 Absatz 2 Satz 4 oder Absatz 5 oder
+
+b) der Ortsdosis oder Ortsdosisleistung nach § 65 Absatz 1 Satz 2 Nummer 1,
 
 2. für Messungen zur Abgrenzung von Strahlenschutzbereichen oder zur Festlegung von Aufenthaltszeiten von Personen in Strahlenschutzbereichen,
 
-3. bei Röntgeneinrichtungen für Messungen zum Nachweis des Vorliegens a)der Genehmigungsvoraussetzungen nach § 13 Absatz 1 Nummer 6 Buchstabe b des Strahlenschutzgesetzes oderb)der Anzeigevoraussetzungen nach § 19 Absatz 3 Nummer 1 Buchstabe c des Strahlenschutzgesetzes oder der Genehmigungsvoraussetzungen nach § 13 Absatz 1 Nummer 6 Buchstabe b des Strahlenschutzgesetzes oder der Anzeigevoraussetzungen nach § 19 Absatz 3 Nummer 1 Buchstabe c des Strahlenschutzgesetzes oder
+3. bei Röntgeneinrichtungen für Messungen zum Nachweis des Vorliegens
+
+a) der Genehmigungsvoraussetzungen nach § 13 Absatz 1 Nummer 6 Buchstabe b des Strahlenschutzgesetzes oder
+
+b) der Anzeigevoraussetzungen nach § 19 Absatz 3 Nummer 1 Buchstabe c des Strahlenschutzgesetzes oder
 
 4. für Messungen im Rahmen der Qualitätssicherung vor Inbetriebnahme nach § 115 bei Röntgeneinrichtungen zur Untersuchung von Menschen.
+
+Sind für bestimmte Messzwecke keine dem Mess- und Eichgesetz entsprechenden Messgeräte für Photonenstrahlung nach Satz 1 erhältlich, kann die zuständige Behörde im Einzelfall die Verwendung anderer Strahlungsmessgeräte gestatten, wenn diese für den Messzweck geeignet sind.
 
 (3) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass Strahlungsmessgeräte, die dazu bestimmt sind, fortlaufend zu messen, um bei Notfällen, Störfällen oder sonstigen bedeutsamen Vorkommnissen vor Gefahren für Mensch und Umwelt zu warnen, nur verwendet werden, wenn ihr Versagen durch ein deutlich wahrnehmbares Signal angezeigt wird, sofern nicht zwei oder mehrere voneinander unabhängige Messvorrichtungen dem gleichen Messzweck dienen.
 
@@ -1282,11 +1543,19 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 (5) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass
 
-1. die Strahlungsmessgeräte nach den Absätzen 1 bis 4 a)den Anforderungen des Messzwecks genügen,b)in ausreichender Zahl vorhanden sind undc)regelmäßig auf ihre Funktionstüchtigkeit geprüft und gewartet werden, den Anforderungen des Messzwecks genügen, in ausreichender Zahl vorhanden sind und regelmäßig auf ihre Funktionstüchtigkeit geprüft und gewartet werden,
+1. die Strahlungsmessgeräte nach den Absätzen 1 bis 4
+
+a) den Anforderungen des Messzwecks genügen,
+
+b) in ausreichender Zahl vorhanden sind und
+
+c) regelmäßig auf ihre Funktionstüchtigkeit geprüft und gewartet werden,
 
 2. Zeitpunkt und Ergebnis der Funktionsprüfung und Wartung aufgezeichnet werden,
 
 3. die Aufzeichnungen zehn Jahre ab dem Zeitpunkt der Funktionsprüfung oder Wartung aufbewahrt und der zuständigen Behörde auf Verlangen vorgelegt oder bei einer von ihr zu bestimmenden Stelle hinterlegt werden.
+
+Im Falle der Freimessung nach § 42 Absatz 2 hat der Strahlenschutzverantwortliche, der Inhaber der Freigabe nach § 33 Absatz 1 ist, für die Erfüllung der Pflichten nach Satz 1 zu sorgen.
 
 ### § 91 — Kennzeichnungspflicht
 
@@ -1300,11 +1569,15 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 4. Bereiche, in denen die Kontamination die in § 57 Absatz 2 Satz 1 genannten Werte überschreitet.
 
+Die Strahlenzeichen sind in ausreichender Anzahl deutlich sichtbar und dauerhaft anzubringen. Die Kennzeichnung muss mit Ausnahme von Kontrollbereichen und Sperrbereichen die Worte „Vorsicht – Strahlung“, „Radioaktiv“, „Kernbrennstoffe“ oder „Kontamination“ enthalten, soweit dies nach Größe und Beschaffenheit des zu kennzeichnenden Gegenstandes möglich ist.
+
 (2) Die Kennzeichnung ist nicht erforderlich bei Behältnissen oder Geräten, die innerhalb eines Kontrollbereichs in dafür vorgesehenen Bereichen verwendet werden, solange
 
 1. die Person, die mit dieser Verwendung betraut ist, in diesen Bereichen anwesend ist oder
 
 2. diese Bereiche gegen unbeabsichtigten Zutritt gesichert sind.
+
+Satz 1 gilt nicht für Behältnisse und Geräte, die hochradioaktive Strahlenquellen enthalten.
 
 (3) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass Schutzbehälter und Aufbewahrungsbehältnisse, die gemäß Absatz 1 gekennzeichnet sind, nur zur Aufbewahrung von radioaktiven Stoffen verwendet werden.
 
@@ -1316,7 +1589,9 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 2. die aufgebrachte Identifizierungsnummer dem Bundesamt für Strahlenschutz innerhalb Monatsfrist mitgeteilt wird.
 
-(2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass alle Vorratsbehälter, die offene radioaktive Stoffe enthalten, deren Aktivität das 10
+Ist die zusätzliche Kennzeichnung der hochradioaktiven Strahlenquelle technisch nicht möglich oder werden wiederverwendbare Schutzbehälter oder Aufbewahrungsbehältnisse verwendet, so sind diese neben der Kennzeichnung mit dem Strahlenzeichen zusätzlich mit der Angabe „hochradioaktive Strahlenquelle“ zu versehen.
+
+(2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass alle Vorratsbehälter, die offene radioaktive Stoffe enthalten, deren Aktivität das 10⁴fache der Werte der Anlage 4 Tabelle 1 Spalte 2 überschreitet, so gekennzeichnet werden, dass folgende Einzelheiten feststellbar sind:
 
 1. Radionuklid,
 
@@ -1329,6 +1604,8 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 5. Strahlenschutzverantwortlicher zum Zeitpunkt der Abfüllung und
 
 6. Name desjenigen, der die radioaktiven Stoffe abgefüllt hat.
+
+Kennnummern, Zeichen und sonstige Abkürzungen dürfen dabei nur verwendet werden, wenn diese allgemein bekannt oder ohne weiteres aus der Buchführung nach § 85 Absatz 1 Satz 1 Nummer 2 zu entnehmen sind.
 
 (3) Für Vorrichtungen, die umschlossene radioaktive Stoffe oder festhaftend in offener Form enthalten, deren Aktivität die Werte der Anlage 4 Tabelle 1 Spalte 4 überschreitet, gilt Absatz 2 entsprechend.
 
@@ -1352,7 +1629,15 @@ Für die Bestimmung, ab welcher Aktivität ein umschlossener radioaktiver Stoff 
 
 2. Angaben über die Art und die Aktivität der Strahlenquelle und
 
-3. Fotografien oder technische Zeichnungen a)des Typs der Strahlenquelle,b)eines typischen Schutzbehälters oder Aufbewahrungsbehältnisses undc)eines geeigneten Transportbehälters. des Typs der Strahlenquelle, eines typischen Schutzbehälters oder Aufbewahrungsbehältnisses und eines geeigneten Transportbehälters.
+3. Fotografien oder technische Zeichnungen
+
+a) des Typs der Strahlenquelle,
+
+b) eines typischen Schutzbehälters oder Aufbewahrungsbehältnisses und
+
+c) eines geeigneten Transportbehälters.
+
+Liegt eine Dokumentation des Herstellers nach Satz 1 nicht vor, hat der Strahlenschutzverantwortliche dafür zu sorgen, dass hochradioaktive Strahlenquellen nur abgegeben werden, wenn ihnen die Bescheinigung eines Sachverständigen, die die Angaben nach Satz 1 Nummer 1 und 2 enthält, sowie eigene Fotografien oder technische Zeichnungen, die Satz 1 Nummer 3 entsprechen, beigefügt werden.
 
 (4) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass hochradioaktive Strahlenquellen, mit denen nicht mehr umgegangen wird oder umgegangen werden soll, nach Beendigung des Gebrauchs
 
@@ -1400,7 +1685,13 @@ Wer hochradioaktive Strahlenquellen hergestellt oder aus einem Staat, der nicht 
 
 4. bei genehmigungsbedürftigen Röntgeneinrichtungen der letzte Prüfbericht nach § 88 Absatz 4 Nummer 1,
 
-5. bei anzeigebedürftigen Röntgeneinrichtungen a)die Bescheinigung eines behördlich bestimmten Sachverständigen nach § 19 Absatz 3 Satz 1 Nummer 1 des Strahlenschutzgesetzes,b)der letzte Prüfbericht nach § 88 Absatz 4 Nummer 1 undc)die Bescheinigungen über Sachverständigenprüfungen nach wesentlichen Änderungen des Betriebes der Röntgeneinrichtung und die Bescheinigung eines behördlich bestimmten Sachverständigen nach § 19 Absatz 3 Satz 1 Nummer 1 des Strahlenschutzgesetzes, der letzte Prüfbericht nach § 88 Absatz 4 Nummer 1 und die Bescheinigungen über Sachverständigenprüfungen nach wesentlichen Änderungen des Betriebes der Röntgeneinrichtung und
+5. bei anzeigebedürftigen Röntgeneinrichtungen
+
+a) die Bescheinigung eines behördlich bestimmten Sachverständigen nach § 19 Absatz 3 Satz 1 Nummer 1 des Strahlenschutzgesetzes,
+
+b) der letzte Prüfbericht nach § 88 Absatz 4 Nummer 1 und
+
+c) die Bescheinigungen über Sachverständigenprüfungen nach wesentlichen Änderungen des Betriebes der Röntgeneinrichtung und
 
 6. bei genehmigungsbedürftigen Störstrahlern der letzte Prüfbericht nach § 88 Absatz 5.
 
@@ -1415,6 +1706,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 3. über die Einweisung unverzüglich Aufzeichnungen angefertigt werden und
 
 4. die Aufzeichnungen für die Dauer des Betriebes aufbewahrt werden.
+
+Satz 1 ist auch anzuwenden bei der Anwendung von Röntgenstrahlung außerhalb der Anwendung am Menschen oder der Anwendung am Tier in der Tierheilkunde sowie im Zusammenhang mit dem Betrieb von Störstrahlern.
 
 ## Abschnitt 6: Schutz der Bevölkerung und der Umwelt
 
@@ -1436,7 +1729,13 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 
 1. bei Tätigkeiten nach § 4 Absatz 1 Nummer 7 des Strahlenschutzgesetzes, die einer Anzeige nach § 17 Absatz 1 des Strahlenschutzgesetzes bedürfen,
 
-2. bei Tätigkeiten nach § 4 Absatz 1 Nummer 8 des Strahlenschutzgesetzes, a)die im Zusammenhang mit der Anwendung am Menschen oder der Anwendung am Tier in der Tierheilkunde ausgeübt werden oderb)die einer Anzeige nach § 19 Absatz 1 Nummer 2 des Strahlenschutzgesetzes bedürfen, oderc)die nicht von den Buchstaben a oder b erfasst werden, sofern keine Anhaltspunkte vorliegen, dass die in § 99 Absatz 1 genannten Grenzwerte oder die Grenzwerte des § 80 Absatz 1 und 2 des Strahlenschutzgesetzes auf Grund von Tätigkeiten nach § 4 Absatz 1 Satz 1 des Strahlenschutzgesetzes an diesem Standort oder anderen nach § 99 Absatz 2 einzubeziehenden Standorten überschritten werden können, oder die im Zusammenhang mit der Anwendung am Menschen oder der Anwendung am Tier in der Tierheilkunde ausgeübt werden oder die einer Anzeige nach § 19 Absatz 1 Nummer 2 des Strahlenschutzgesetzes bedürfen, oder die nicht von den Buchstaben a oder b erfasst werden, sofern keine Anhaltspunkte vorliegen, dass die in § 99 Absatz 1 genannten Grenzwerte oder die Grenzwerte des § 80 Absatz 1 und 2 des Strahlenschutzgesetzes auf Grund von Tätigkeiten nach § 4 Absatz 1 Satz 1 des Strahlenschutzgesetzes an diesem Standort oder anderen nach § 99 Absatz 2 einzubeziehenden Standorten überschritten werden können, oder
+2. bei Tätigkeiten nach § 4 Absatz 1 Nummer 8 des Strahlenschutzgesetzes,
+
+a) die im Zusammenhang mit der Anwendung am Menschen oder der Anwendung am Tier in der Tierheilkunde ausgeübt werden oder
+
+b) die einer Anzeige nach § 19 Absatz 1 Nummer 2 des Strahlenschutzgesetzes bedürfen, oder
+
+c) die nicht von den Buchstaben a oder b erfasst werden, sofern keine Anhaltspunkte vorliegen, dass die in § 99 Absatz 1 genannten Grenzwerte oder die Grenzwerte des § 80 Absatz 1 und 2 des Strahlenschutzgesetzes auf Grund von Tätigkeiten nach § 4 Absatz 1 Satz 1 des Strahlenschutzgesetzes an diesem Standort oder anderen nach § 99 Absatz 2 einzubeziehenden Standorten überschritten werden können, oder
 
 3. wenn die zuständige Behörde nach § 102 Absatz 2 Satz 1 von der Festlegung von Aktivitätsmengen und Aktivitätskonzentrationen absieht.
 
@@ -1457,6 +1756,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 1. Tätigkeiten nach § 4 Absatz 1 Nummer 1 und 3 bis 7 des Strahlenschutzgesetzes,
 
 2. Beseitigung oder Verwertung von in der Überwachung verbleibenden Rückständen nach § 63 Absatz 1 des Strahlenschutzgesetzes.
+
+Die Ermittlung der Exposition hat realitätsnah zu erfolgen. Die Bundesregierung erlässt mit Zustimmung des Bundesrates Allgemeine Verwaltungsvorschriften über weitere zu treffende Annahmen und über anzuwendende Berechnungsverfahren für die Ermittlung der von einer repräsentativen Person erhaltenen Exposition.
 
 (2) Die Ermittlung nach Absatz 1 ist nicht erforderlich bei
 
@@ -1494,6 +1795,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 
 2. der zuständigen Behörde mindestens jährlich mitgeteilt werden; die Ableitungen sind nach Art und Aktivität zu spezifizieren.
 
+Die zuständige Behörde kann von der Überwachungspflicht nach Satz 1 Nummer 1 befreien, wenn einer Bewertung durch den Strahlenschutzverantwortlichen zufolge sichergestellt ist, dass die effektive Dosis durch Ableitungen radioaktiver Stoffe mit Luft oder Wasser den Bereich von 10 Mikrosievert im Kalenderjahr jeweils nicht überschreiten wird. Der Strahlenschutzverantwortliche hat der zuständigen Behörde die entsprechende Bewertung mindestens jährlich mitzuteilen. Satz 2 gilt nicht für Anlagen zur Spaltung von Kernbrennstoffen zur gewerblichen Erzeugung von Elektrizität und für Anlagen zur Aufarbeitung bestrahlter Kernbrennstoffe.
+
 (2) Die zuständige Behörde kann anordnen, dass bei dem Betrieb, der Stilllegung, dem sicheren Einschluss und dem Abbau von kerntechnischen Anlagen, Anlagen im Sinne des § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes, Anlagen zur Erzeugung ionisierender Strahlung und Einrichtungen die Aktivität von Proben aus der Umgebung sowie Ortsdosen zur Überwachung der Exposition durch Direktstrahlung nach einem festzulegenden Plan durch Messung bestimmt werden und dass die Messergebnisse aufzuzeichnen, der zuständigen Behörde auf Verlangen vorzulegen und der Öffentlichkeit zugänglich zu machen sind. Die zuständige Behörde kann die Stelle bestimmen, die die Messungen vorzunehmen hat.
 
 (3) Zur Sicherstellung eines bundeseinheitlichen Qualitätsstandards bei der Emissions- und Immissionsüberwachung führen die in Anlage 12 genannten Verwaltungsbehörden des Bundes als Leitstellen Vergleichsmessungen und Vergleichsanalysen durch. Die Leitstellen haben ferner die Aufgabe, Probenahme-, Analyse- und Messverfahren zu entwickeln und festzulegen sowie die Daten der Emissions- und Immissionsüberwachung zusammenzufassen, aufzubereiten und zu dokumentieren. Die Physikalisch-Technische Bundesanstalt stellt Radioaktivitätsstandards für Vergleichsmessungen und Referenzmessfelder zur Messung der Gamma-Ortsdosisleistung der Umgebungsstrahlung bereit.
@@ -1518,6 +1821,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 
 6. eine Organ-Äquivalentdosis des Dickdarms, der Lunge, des Magens, der Blase, der Brust, der Leber, der Speiseröhre, der anderen Organe oder Gewebe gemäß Anlage 18 Teil C Nummer 2 Fußnote 1, soweit nicht unter Nummer 4 genannt, von jeweils 150 Millisievert.
 
+Maßgebend für eine ausreichende Vorsorge gegen Störfälle nach Satz 1 ist der Stand von Wissenschaft und Technik. Die Genehmigungsbehörde kann diese Vorsorge insbesondere dann als getroffen ansehen, wenn der Antragsteller bei der Auslegung des Kernkraftwerks die Störfälle zugrunde gelegt hat, die nach den veröffentlichten Sicherheitsanforderungen an Kernkraftwerke und den Interpretationen zu den Sicherheitsanforderungen an Kernkraftwerke die Auslegung eines Kernkraftwerks bestimmen müssen.
+
 (2) Absatz 1 Satz 1 und 2 gilt auch für die Aufbewahrung bestrahlter Kernbrennstoffe nach § 6 des Atomgesetzes an den jeweiligen Standorten der nach § 7 des Atomgesetzes genehmigten Kernkraftwerke sowie für Anlagen des Bundes zur Sicherstellung und zur Endlagerung radioaktiver Abfälle nach § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes.
 
 (3) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Planung von anderen als in Absatz 1 Satz 1 genannten Anlagen nach § 7 Absatz 1 des Atomgesetzes sowie bei der Planung der Stilllegung, des sicheren Einschlusses der endgültig stillgelegten Anlagen und des Abbaus der Anlagen oder von Anlagenteilen nach § 7 Absatz 3 Satz 1 des Atomgesetzes bauliche oder technische Schutzmaßnahmen unter Berücksichtigung des potenziellen Schadensausmaßes getroffen werden, um die Exposition bei Störfällen durch die Freisetzung radioaktiver Stoffe in die Umgebung zu begrenzen. Die Genehmigungsbehörde legt Art und Umfang der Schutzmaßnahmen unter Berücksichtigung des Einzelfalls, insbesondere des Gefährdungspotenzials der Anlage und der Wahrscheinlichkeit des Eintritts eines Störfalls, fest.
@@ -1528,7 +1833,13 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 
 2. Abbau- und Stilllegungsmaßnahmen im Rahmen von Tätigkeiten nach § 6 Absatz 1 und § 9 Absatz 1 des Atomgesetzes,
 
-3. Tätigkeiten nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes in Verbindung mit § 12 Absatz 4 des Strahlenschutzgesetzes, bei denen mit mehr als dem 107fachen der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 als offener radioaktiver Stoff oder mit mehr als dem 1010fachen der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 als umschlossener radioaktiver Stoff umgegangen wird, es sei denn, a)der Umgang mit den radioaktiven Stoffen in einem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, erfolgt in mehreren räumlich voneinander getrennten Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen,b)die Aktivität der radioaktiven Stoffe in den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen überschreitet die genannten Vielfachen der Freigrenzen nicht undc)es ist ausreichend sichergestellt, dass die radioaktiven Stoffe aus den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen nicht zusammenwirken können. der Umgang mit den radioaktiven Stoffen in einem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, erfolgt in mehreren räumlich voneinander getrennten Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen, die Aktivität der radioaktiven Stoffe in den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen überschreitet die genannten Vielfachen der Freigrenzen nicht und es ist ausreichend sichergestellt, dass die radioaktiven Stoffe aus den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen nicht zusammenwirken können.
+3. Tätigkeiten nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes in Verbindung mit § 12 Absatz 4 des Strahlenschutzgesetzes, bei denen mit mehr als dem 10⁷fachen der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 als offener radioaktiver Stoff oder mit mehr als dem 10¹⁰fachen der Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 als umschlossener radioaktiver Stoff umgegangen wird, es sei denn,
+
+a) der Umgang mit den radioaktiven Stoffen in einem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, erfolgt in mehreren räumlich voneinander getrennten Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen,
+
+b) die Aktivität der radioaktiven Stoffe in den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen überschreitet die genannten Vielfachen der Freigrenzen nicht und
+
+c) es ist ausreichend sichergestellt, dass die radioaktiven Stoffe aus den einzelnen Gebäuden, Gebäudeteilen, Anlagen oder Einrichtungen nicht zusammenwirken können.
 
 (5) Die Absätze 1 bis 4 gelten nicht für Güter, die als gefährliche Güter nach § 2 des Gefahrgutbeförderungsgesetzes befördert werden.
 
@@ -1556,9 +1867,15 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 
 (3) Die Absätze 1 und 2 sind nicht anzuwenden
 
-1. auf den Umgang mit radioaktiven Stoffen, deren Aktivitäten die Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 um nicht mehr überschreiten als das a)107fache, wenn es sich um offene radioaktive Stoffe handelt,b)1010fache, wenn es sich um umschlossene radioaktive Stoffe handelt, und 107fache, wenn es sich um offene radioaktive Stoffe handelt, 1010fache, wenn es sich um umschlossene radioaktive Stoffe handelt, und
+1. auf den Umgang mit radioaktiven Stoffen, deren Aktivitäten die Freigrenzen der Anlage 4 Tabelle 1 Spalte 2 um nicht mehr überschreiten als das
+
+a) 10⁷fache, wenn es sich um offene radioaktive Stoffe handelt,
+
+b) 10¹⁰fache, wenn es sich um umschlossene radioaktive Stoffe handelt, und
 
 2. auf den Betrieb von Röntgeneinrichtungen, Störstrahlern sowie Anlagen zur Erzeugung ionisierender Strahlung, falls deren Errichtung keiner Genehmigung nach § 10 des Strahlenschutzgesetzes bedarf.
+
+Satz 1 ist auch anzuwenden, wenn in dem einzelnen Betrieb oder selbständigen Zweigbetrieb, bei Nichtgewerbetreibenden am Ort der Tätigkeit des Antragstellers, mit radioaktiven Stoffen in mehreren räumlich voneinander getrennten Anlagen oder Einrichtungen umgegangen wird, die Aktivität der radioaktiven Stoffe in den einzelnen Anlagen oder Einrichtungen die Werte des Satzes 1 nicht überschreitet und ausreichend sichergestellt ist, dass die radioaktiven Stoffe aus den einzelnen Anlagen oder Einrichtungen nicht zusammenwirken können.
 
 (4) Soweit die für den Katastrophenschutz oder die für die öffentliche Sicherheit zuständige Behörde einen externen Notfallplan nach § 101 Absatz 1 des Strahlenschutzgesetzes für den Fall eines Notfalls aufgestellt hat, hat der Strahlenschutzverantwortliche des Weiteren dafür zu sorgen, dass die Bevölkerung, die bei einem Notfall betroffen sein könnte, in geeigneter Weise und unaufgefordert mindestens alle fünf Jahre über die Sicherheitsmaßnahmen, geplante Maßnahmen zur Warnung und zum Schutz der Bevölkerung sowie Empfehlungen für das Verhalten bei möglichen Notfällen informiert wird. Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass diese Informationen jedermann zugänglich gemacht werden und jederzeit im Internet abrufbar sind. Die Informationen ergänzen die Informationen der zuständigen Stellen des Bundes und der Länder nach § 105 des Strahlenschutzgesetzes und müssen sich auf die in Anlage 13 aufgeführten Angaben erstrecken. Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass seine Informationen bei wesentlichen Änderungen, die Auswirkungen auf die Sicherheit oder den Schutz der Bevölkerung haben, auf den neuesten Stand gebracht werden. Soweit die Informationen zum Schutz der Öffentlichkeit bestimmt sind, hat der Strahlenschutzverantwortliche sie mit den für den Katastrophenschutz und den für die öffentliche Sicherheit zuständigen Behörden abzustimmen. Der Strahlenschutzverantwortliche hat die Art und Weise, in der die Informationen zu geben, zu wiederholen und auf den neuesten Stand zu bringen sind, mit den für den Katastrophenschutz und den für die öffentliche Sicherheit zuständigen Behörden abzustimmen.
 
@@ -1595,6 +1912,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei der Anwendung a
 1. informiert unverzüglich das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit über ein bedeutsames Vorkommnis und
 
 2. übermittelt bei einem bedeutsamen Vorkommnis bei medizinischer Exposition und bei Exposition der untersuchten Person bei einer nichtmedizinischen Anwendung unverzüglich die Informationen über das bedeutsame Vorkommnis in pseudonymisierter Form an die zentrale Stelle nach § 111.
+
+Im Falle der Zuständigkeit einer Landesbehörde erfolgt die Information nach Satz 1 Nummer 1 durch die zuständige oberste Landesbehörde.
 
 (3) Betrifft ein bedeutsames Vorkommnis bei medizinischer Exposition eine Anwendung radioaktiver Stoffe oder ionisierender Strahlung zum Zweck der medizinischen Forschung, so informiert die zuständige Behörde unverzüglich die für die Genehmigung oder Anzeige der Anwendung zuständige Behörde über den Sachverhalt. Sie übermittelt hierbei auch die Information über den Strahlenschutzverantwortlichen und die Genehmigung nach § 31 Absatz 1 oder die Anzeige nach § 32 Absatz 1 des Strahlenschutzgesetzes.
 
@@ -1642,6 +1961,8 @@ Dieser Abschnitt findet keine Anwendung beim anzeigebedürftigen Betrieb eines L
 
 4. im Falle der Verwendung zur Durchleuchtung bei Interventionen neben der Vorrichtung oder Funktion nach Nummer 1 über eine Funktion verfügt, die der Person nach § 145 durchgängig während der Anwendung die Parameter zur Ermittlung der Exposition der untersuchten Person anzeigt.
 
+Abweichend von Satz 1 Nummer 2 ist die dort genannte Funktion für Dentalaufnahmegeräte mit Tubus und für Panoramaschichtgeräte nicht erforderlich.
+
 (2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass eine Anlage zur Erzeugung ionisierender Strahlung oder eine Bestrahlungsvorrichtung, die jeweils eine Photonen- oder Teilchenenergie von mindestens 1 Megaelektronenvolt bereitstellt, zur Behandlung von Personen nur verwendet wird, wenn sie die Überprüfung der Parameter zur Bestimmung der Dosisverteilung ermöglicht.
 
 (3) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass eine Anlage zur Erzeugung ionisierender Strahlung zur Untersuchung von Personen nur verwendet wird, wenn sie über eine Funktion verfügt, die der Person nach § 145 die Parameter zur Ermittlung der Exposition der untersuchten Person anzeigt, oder, falls dies nach dem Stand der Technik nicht möglich ist, mit der die erhaltene Exposition der untersuchten Person auf andere Weise unmittelbar ermittelt werden kann.
@@ -1654,7 +1975,11 @@ Dieser Abschnitt findet keine Anwendung beim anzeigebedürftigen Betrieb eines L
 
 1. als Teil der Abnahmeprüfung oder
 
-2. im Rahmen sonstiger gleichwertiger qualitätssichernder Maßnahmen durch eine Person mit der erforderlichen Fachkunde im Strahlenschutz, soweit a)eine Bestimmung gemäß Nummer 1 nicht sachgerecht ist oderb)eine Bezugswertfestlegung notwendig ist, aber keine Pflicht zur Durchführung einer Abnahmeprüfung besteht. eine Bestimmung gemäß Nummer 1 nicht sachgerecht ist oder eine Bezugswertfestlegung notwendig ist, aber keine Pflicht zur Durchführung einer Abnahmeprüfung besteht.
+2. im Rahmen sonstiger gleichwertiger qualitätssichernder Maßnahmen durch eine Person mit der erforderlichen Fachkunde im Strahlenschutz, soweit
+
+a) eine Bestimmung gemäß Nummer 1 nicht sachgerecht ist oder
+
+b) eine Bezugswertfestlegung notwendig ist, aber keine Pflicht zur Durchführung einer Abnahmeprüfung besteht.
 
 (3) Ist die Anlage zur Erzeugung ionisierender Strahlung, die Bestrahlungsvorrichtung, die Röntgeneinrichtung oder eine sonstige Vorrichtung oder ein Gerät Teil eines Gesamtsystems für die Anwendung am Menschen, so hat der Strahlenschutzverantwortliche auch für das Gesamtsystem durch eine Prüfung sicherzustellen, dass die für die Anwendung erforderliche Qualität im Sinne des § 14 Absatz 1 Nummer 5 des Strahlenschutzgesetzes erreicht wird.
 
@@ -1679,6 +2004,8 @@ Dieser Abschnitt findet keine Anwendung beim anzeigebedürftigen Betrieb eines L
 1. bei Prüfungen nach § 115 für die Dauer des Betriebes, mindestens jedoch drei Jahre nach dem Abschluss der nächsten vollständigen Abnahmeprüfung,
 
 2. bei Prüfungen nach § 116 fünf Jahre nach Abschluss der Prüfung.
+
+Die zuständige Behörde kann Abweichungen von den Aufbewahrungsfristen festlegen.
 
 (3) Der Strahlenschutzverantwortliche hat die Aufzeichnungen der zuständigen Behörde und der ärztlichen oder zahnärztlichen Stelle auf Verlangen vorzulegen.
 
@@ -1804,6 +2131,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass ein aktuelles Besta
 
 2. Daten, die den Prozess der Erzeugung und Verarbeitung der Röntgenbilder, digitalen Bilddaten und sonstigen Untersuchungsdaten beschreiben, aufbewahrt werden, sofern sie dazu dienen, den Inhalt der in Nummer 1 genannten Daten nachzuvollziehen.
 
+Daten können komprimiert werden, wenn sichergestellt ist, dass die diagnostische Aussagekraft erhalten bleibt.
+
 (4) Der Strahlenschutzverantwortliche hat bei der Weitergabe oder Übermittlung von Daten nach § 85 Absatz 3 des Strahlenschutzgesetzes dafür zu sorgen, dass die Daten mit den Ursprungsdaten übereinstimmen und für den Adressaten lesbar sind. Die Röntgenbilder, digitalen Bilddaten und sonstigen Untersuchungsdaten müssen zur Befundung geeignet sein.
 
 > (+++ § 127: Zur Anwendung vgl. § 140 Abs. 2 iVm §§ 135 Abs. 2 Satz 4, 136 Abs. 3, 138 Abs. 4 Satz 2 u. Abs. 5 Satz 3 +++)
@@ -1832,6 +2161,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass ein aktuelles Besta
 
 2. ein Abdruck der Mitteilung der zuständigen Behörde übersandt wird.
 
+Bei einer wesentlichen Änderung einer Tätigkeit gilt Satz 1 entsprechend.
+
 (2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass
 
 1. die Beendigung einer Tätigkeit nach Absatz 1 Satz 1 Nummer 1 unverzüglich einer von der zuständigen Behörde bestimmten ärztlichen oder zahnärztlichen Stelle mitgeteilt wird und
@@ -1854,6 +2185,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass ein aktuelles Besta
 
 6. schriftliche Arbeitsanweisungen gemäß § 121 Absatz 1 Satz 1 erstellt wurden.
 
+Sofern bei dem Strahlenschutzverantwortlichen radioaktive Stoffe oder ionisierende Strahlung zum Zweck der medizinischen Forschung angewendet werden, prüfen die ärztlichen und zahnärztlichen Stellen, ob das Forschungsvorhaben unter Beachtung der Erfordernisse der medizinischen Wissenschaft im Hinblick auf den Strahlenschutz ordnungsgemäß durchgeführt worden ist.
+
 (2) Die ärztlichen und zahnärztlichen Stellen schlagen dem Strahlenschutzverantwortlichen Möglichkeiten zur Optimierung der Anwendung ionisierender Strahlung oder radioaktiver Stoffe am Menschen vor und prüfen, ob und wieweit die Vorschläge umgesetzt werden.
 
 (3) Die ärztlichen und zahnärztlichen Stellen haben der zuständigen Behörde Folgendes mitzuteilen:
@@ -1865,6 +2198,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass ein aktuelles Besta
 3. eine ständige, ungerechtfertigte Überschreitung der bei der Untersuchung zugrunde zu legenden diagnostischen Referenzwerte und
 
 4. eine Nichtbeachtung der Optimierungsvorschläge.
+
+Personenbezogene Daten der untersuchten oder behandelten Personen dürfen nicht übermittelt werden.
 
 (4) Die ärztlichen und zahnärztlichen Stellen dürfen die Ergebnisse der Prüfungen, einschließlich des Namens und der Anschrift des Strahlenschutzverantwortlichen, der Stelle übermitteln, die für die Qualitätsprüfung nach dem Neunten Abschnitt des Vierten Kapitels des Fünften Buches Sozialgesetzbuch zuständig ist. Personenbezogene Daten der untersuchten oder behandelten Personen dürfen nicht übermittelt werden.
 
@@ -1887,6 +2222,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass ein aktuelles Besta
 3. Untersuchungen mit ionisierender Strahlung, die mit einem Computertomographen oder mit Geräten zur dreidimensionalen Bildgebung von Objekten mit niedrigem Röntgenkontrast durchgeführt werden mit Ausnahme der Tomosynthese, und
 
 4. Interventionen, bei denen die Röntgeneinrichtungen zur Durchleuchtung eingesetzt werden und die mit einer erheblichen Exposition verbunden sind.
+
+Der Umfang, in dem der Medizinphysik-Experte hinzuzuziehen ist, richtet sich nach der Art und Anzahl der Untersuchungen oder Behandlungen sowie der Anzahl der eingesetzten Geräte.
 
 (3) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass bei allen weiteren Anwendungen mit radioaktiven Stoffen oder ionisierender Strahlung ein Medizinphysik-Experte zur Beratung hinzugezogen wird, soweit dies zur Optimierung des Strahlenschutzes oder zur Gewährleistung der erforderlichen Qualität geboten ist.
 
@@ -1922,6 +2259,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Anwendung radio
 
 2. den Untersuchungen, die vor, während und nach der Anwendung radioaktiver Stoffe oder ionisierender Strahlung an ihrer Person zur Kontrolle und zur Erhaltung ihrer Gesundheit erforderlich sind.
 
+Die Einwilligung nach Satz 1 kann von der in das Forschungsvorhaben eingeschlossenen Person jederzeit widerrufen werden.
+
 (2) Des Weiteren hat der Strahlenschutzverantwortliche dafür zu sorgen, dass die Einwilligung der in das Forschungsvorhaben eingeschlossenen Person in Folgendes eingeholt und nachgewiesen wird:
 
 1. die Mitteilung ihrer Teilnahme an dem Forschungsvorhaben an die zuständige Behörde und
@@ -1938,7 +2277,11 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Anwendung radio
 
 2. die Verarbeitung der Daten erforderlich ist, um sicherzustellen, dass schutzwürdige Interessen der in das Forschungsvorhaben eingeschlossenen Person nicht beeinträchtigt werden oder
 
-3. die Verarbeitung der Daten für die Nachvollziehbarkeit der Exposition der in das Forschungsvorhaben eingeschlossenen Person erforderlich ist um a)der Pflicht zur Erstellung des Abschlussberichts zu genügen oderb)strahlenschutzrechtliche Aufsicht und Qualitätssicherung durch ärztliche und zahnärztliche Stellen zu ermöglichen. der Pflicht zur Erstellung des Abschlussberichts zu genügen oder strahlenschutzrechtliche Aufsicht und Qualitätssicherung durch ärztliche und zahnärztliche Stellen zu ermöglichen.
+3. die Verarbeitung der Daten für die Nachvollziehbarkeit der Exposition der in das Forschungsvorhaben eingeschlossenen Person erforderlich ist um
+
+a) der Pflicht zur Erstellung des Abschlussberichts zu genügen oder
+
+b) strahlenschutzrechtliche Aufsicht und Qualitätssicherung durch ärztliche und zahnärztliche Stellen zu ermöglichen.
 
 > (+++ § 134 Abs. 1 Satz 2, Abs. 4 u. 5: Zur Anwendung vgl. § 136 Abs. 3 +++)
 
@@ -1963,6 +2306,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Anwendung radio
 4. der gesetzliche Vertreter oder der Bevollmächtigte die Einwilligungen nach § 134 Absatz 1 Satz 1 und Absatz 2 erklärt hat, nachdem ihm die schriftliche Information nach § 135 Absatz 1 ausgehändigt wurde und er entsprechend § 135 Absatz 2 Satz 1 bis 3 aufgeklärt und befragt worden ist, und
 
 5. die Erklärung der Person oder deren in sonstiger Weise zum Ausdruck gebrachte Wille, nicht an dem Forschungsvorhaben teilnehmen zu wollen, beachtet wird.
+
+Satz 1 Nummer 3 und 5 gilt nicht für ein Forschungsvorhaben, für das eine Genehmigung nach dem Arzneimittelrecht oder dem Medizinprodukterecht erforderlich ist.
 
 (2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass neben dem gesetzlichen Vertreter oder dem Bevollmächtigten die Person, die in das Forschungsvorhaben eingeschlossen werden soll, in angemessener Weise aufgeklärt wird. Ist die minderjährige Person in der Lage, Art, Bedeutung, Tragweite und Risiken der Anwendung für sich zu erkennen und ihren Willen hiernach auszurichten, sind zusätzlich deren persönliche Einwilligungen nach § 134 Absatz 1 Satz 1 und Absatz 2 erforderlich.
 
@@ -1997,6 +2342,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Anwendung radio
 2. bei genehmigungsbedürftigen Anwendungen die Exposition für jede in das Forschungsvorhaben eingeschlossene Person durch geeignete Verfahren individuell abgeschätzt wird und
 
 3. bei anzeigebedürftigen Anwendungen die Exposition für die in das Forschungsvorhaben eingeschlossenen Personen durch geeignete Verfahren abgeschätzt wird.
+
+Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Exposition für jede in das Forschungsvorhaben eingeschlossene Person durch geeignete Verfahren überwacht und im Hinblick auf die Abschätzung bewertet wird. Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Ergebnisse der Abschätzung sowie Art und Ergebnis der Überwachungsmaßnahmen unverzüglich aufgezeichnet werden.
 
 (6) § 122 Absatz 3 gilt für Anwendungen zur Untersuchung zum Zweck der medizinischen Forschung entsprechend. Bei genehmigungsbedürftigen Anwendungen zur Untersuchung zum Zweck der medizinischen Forschung kann die Genehmigungsbehörde Abweichendes festlegen, sofern die Anwendung der diagnostischen Referenzwerte für das Forschungsvorhaben nicht angemessen ist.
 
@@ -2116,6 +2463,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Anwendung radio
 
 6. Medizinphysik-Experten, wenn sie unter ständiger Aufsicht und Verantwortung einer Person nach Absatz 1 Nummer 1 tätig sind.
 
+Die berechtigten Personen nach Satz 1 müssen am Ort der technischen Durchführung anwesend sein.
+
 ### § 146 — Berechtigte Personen in der Tierheilkunde
 
 (1) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass ionisierende Strahlung und radioaktive Stoffe in der Tierheilkunde nur angewendet werden von
@@ -2136,6 +2485,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Anwendung radio
 
 5. Personen, die über die erforderlichen Kenntnisse im Strahlenschutz verfügen, wenn sie unter ständiger Aufsicht und Verantwortung einer Person nach Absatz 1 Nummer 1 tätig sind.
 
+Die berechtigten Personen nach Satz 1 müssen am Ort der technischen Durchführung anwesend sein.
+
 ### § 147 — Berechtigte Personen außerhalb der Anwendung am Menschen oder der Tierheilkunde
 
 Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass in anderen Fällen als zur Anwendung am Menschen oder zur Anwendung am Tier in der Tierheilkunde nur solche Personen Röntgenstrahlung anwenden, die
@@ -2143,6 +2494,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass in anderen Fällen 
 1. die erforderliche Fachkunde im Strahlenschutz besitzen oder
 
 2. auf ihrem Arbeitsgebiet über die für den Anwendungsfall erforderlichen Kenntnisse im Strahlenschutz verfügen.
+
+Satz 1 gilt nicht für den Betrieb eines Vollschutzgerätes nach § 45 Absatz 1 Nummer 5 des Strahlenschutzgesetzes.
 
 ## Kapitel 7: Informationspflichten des Herstellers
 
@@ -2153,6 +2506,8 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass in anderen Fällen 
 1. geeignete Informationen zu den möglichen radiologischen Gefahren im Zusammenhang mit dem Betrieb oder der Verwendung des Gerätes und zur ordnungsgemäßen Nutzung, Prüfung, Wartung und Instandsetzung sowie
 
 2. den Nachweis, dass es die Auslegung des Gerätes ermöglicht, die Exposition auf ein Maß zu beschränken, das nach dem Stand der Technik so niedrig wie vernünftigerweise erreichbar ist.
+
+Satz 1 Nummer 2 gilt nicht für Störstrahler, deren Betrieb keiner Genehmigung bedarf, und auch nicht für Anlagen zur Erzeugung ionisierender Strahlung, die genehmigungs- und anzeigefrei betrieben werden dürfen.
 
 (2) Sind die in § 91 Satz 1 des Strahlenschutzgesetzes genannten Geräte zum Einsatz bei der Anwendung am Menschen bestimmt, müssen zusätzlich geeignete Informationen einschließlich verfügbarer Ergebnisse der klinischen Bewertung beigefügt werden, die eine Bewertung der Risiken für untersuchte oder behandelte Personen ermöglichen.
 
@@ -2170,7 +2525,11 @@ Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass in anderen Fällen 
 
 1. Tätigkeiten nach § 4 Absatz 1 Satz 1 Nummer 1 des Strahlenschutzgesetzes, soweit sich der Umgang auf natürlich vorkommende radioaktive Stoffe zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen oder den Umgang mit radioaktiven Stoffen zum Zweck der Lagerung, Bearbeitung oder Verarbeitung als radioaktive Abfälle, mit dem Ziel, diese radioaktiven Abfälle geordnet zu beseitigen, bezieht,
 
-2. Tätigkeiten nach § 4 Absatz 1 Satz 1 Nummer 2 des Strahlenschutzgesetzes, soweit diese sich auf a)natürlich vorkommende radioaktive Stoffe beziehen, die als Kernbrennstoff oder zur Erzeugung von Kernbrennstoff genutzt werden, oderb)die Beförderung oder grenzüberschreitende Verbringung radioaktiver Abfälle beziehen, natürlich vorkommende radioaktive Stoffe beziehen, die als Kernbrennstoff oder zur Erzeugung von Kernbrennstoff genutzt werden, oder die Beförderung oder grenzüberschreitende Verbringung radioaktiver Abfälle beziehen,
+2. Tätigkeiten nach § 4 Absatz 1 Satz 1 Nummer 2 des Strahlenschutzgesetzes, soweit diese sich auf
+
+a) natürlich vorkommende radioaktive Stoffe beziehen, die als Kernbrennstoff oder zur Erzeugung von Kernbrennstoff genutzt werden, oder
+
+b) die Beförderung oder grenzüberschreitende Verbringung radioaktiver Abfälle beziehen,
 
 3. Tätigkeiten nach § 4 Absatz 1 Satz 1 Nummer 3 bis 6 des Strahlenschutzgesetzes.
 
@@ -2212,11 +2571,17 @@ Ist nicht auszuschließen, dass eine Person durch eine Exposition nach § 114 de
 
 4. bei einem überregionalen oder regionalen Notfall dem radiologischen Lagezentrum des Bundes nach § 106 des Strahlenschutzgesetzes.
 
+Der Strahlenschutzverantwortliche hat des Weiteren dafür zu sorgen, dass neue oder veränderte relevante Daten oder Abschätzungen unverzüglich nach Kenntnis den in Satz 1 genannten Behörden übermittelt werden.
+
 (3) Bei einem überregionalen oder regionalen Notfall hat der Strahlenschutzverantwortliche dafür zu sorgen, dass die vorläufige erste Bewertung nach Absatz 2 Satz 1 und deren Aktualisierungen nach Absatz 2 Satz 2 soweit wie möglich auch diejenigen Daten zur Anlage oder Strahlungsquelle, zum radiologischen Inventar und zu Freisetzungen sowie Freisetzungsabschätzungen und ‑prognosen umfassen, die nach den §§ 107 und 108 des Strahlenschutzgesetzes für die Bewertung der radiologischen Lage relevant sind. Bei den in § 106 Absatz 3 genannten Tätigkeiten ist der Strahlenschutzverantwortliche nicht zur Übermittlung von Freisetzungsabschätzungen und -prognosen verpflichtet.
 
 (4) Der Strahlenschutzverantwortliche hat gemäß Absatz 1 des Weiteren insbesondere dafür zu sorgen, dass
 
-1. den für den Katastrophenschutz und den für die öffentliche Sicherheit zuständigen Behörden sowie den bei der Notfallreaktion mitwirkenden Behörden und Organisationen jede Information und Beratung gegeben wird, die notwendig ista)zur Abwendung von Gefahren für Mensch oder Umwelt oderb)zur Eindämmung oder Beseitigung von nachteiligen Auswirkungen, und zur Abwendung von Gefahren für Mensch oder Umwelt oder zur Eindämmung oder Beseitigung von nachteiligen Auswirkungen, und
+1. den für den Katastrophenschutz und den für die öffentliche Sicherheit zuständigen Behörden sowie den bei der Notfallreaktion mitwirkenden Behörden und Organisationen jede Information und Beratung gegeben wird, die notwendig ist
+
+a) zur Abwendung von Gefahren für Mensch oder Umwelt oder
+
+b) zur Eindämmung oder Beseitigung von nachteiligen Auswirkungen, und
 
 2. den nach § 115 Absatz 2 Nummer 2 des Strahlenschutzgesetzes für den Schutz der Einsatzkräfte verantwortlichen Behörden und Organisationen, den am Notfalleinsatz beteiligten Behörden und Organisationen sowie der Einsatzleitung am Einsatzort jede Information und Beratung gegeben wird, die für die Unterrichtung der Einsatzkräfte nach § 114 Absatz 2 Satz 2 oder 3 des Strahlenschutzgesetzes notwendig ist.
 
@@ -2266,6 +2631,8 @@ In den Gebieten nach § 121 Absatz 1 Satz 1 des Strahlenschutzgesetzes gilt die 
 
 6. Art des jeweils verwendeten Messgerätes und das jeweilige Messverfahren.
 
+Die Aufzeichnungen sind der zuständigen Behörde zusammen mit den Aufzeichnungen nach § 127 Absatz 3 Satz 1 und § 128 Absatz 2 Satz 3 des Strahlenschutzgesetzes auf Verlangen vorzulegen.
+
 (3) Die für die Ermittlung der Radon-222-Aktivitätskonzentration notwendigen Messgeräte sind bei einer vom Bundesamt für Strahlenschutz für die Messung der Radon-222-Aktivitätskonzentration anerkannten Stelle anzufordern und nach deren Vorgaben einzusetzen. Die Auswertung der Messgeräte hat durch die anerkannte Stelle zu erfolgen. Hierzu sind der anerkannten Stelle nach der Messung die Messgeräte und die Informationen aus den Aufzeichnungen nach Absatz 2 Satz 2 zu übermitteln. Die Sätze 2 und 3 gelten nicht, wenn das Messergebnis unter der Verantwortung des Verantwortlichen nach § 127 Absatz 1 des Strahlenschutzgesetzes ausgewertet werden kann.
 
 (4) Das Bundesamt für Strahlenschutz erkennt eine Stelle für die Messung der Radon-222-Aktivitätskonzentration an, wenn die Stelle
@@ -2277,6 +2644,8 @@ In den Gebieten nach § 121 Absatz 1 Satz 1 des Strahlenschutzgesetzes gilt die 
 3. über ein geeignetes System zur Qualitätssicherung verfügt und
 
 4. die Teilnahme an Maßnahmen zur Qualitätssicherung durch das Bundesamt für Strahlenschutz sicherstellt.
+
+Die Maßnahmen zur Qualitätssicherung nach Satz 1 Nummer 4 werden von dem Bundesamt für Strahlenschutz durchgeführt. Für die Anerkennung als Stelle für die Messung der Radon-222-Aktivitätskonzentration und für die Teilnahme an den Maßnahmen zur Qualitätssicherung nach Satz 1 Nummer 4 werden Gebühren und Auslagen erhoben. Das Bundesamt für Strahlenschutz veröffentlicht eine Liste der anerkannten Stellen.
 
 (5) Die anerkannte Stelle übermittelt das Messergebnis und die ihr nach Absatz 3 Satz 3 übermittelten Informationen aus den Aufzeichnungen an das Bundesamt für Strahlenschutz, soweit dies zur Erfüllung der Aufgaben des Bundesamtes für Strahlenschutz erforderlich ist. Das Bundesamt für Strahlenschutz bestimmt das Datenformat sowie das technische Verfahren der Übermittlung.
 
@@ -2300,6 +2669,8 @@ Die zuständige Behörde kann Vorgaben für die Durchführung der Abschätzung n
 
 2. im Falle des Absatzes 2 Nummer 2, die Messwerte zusammen mit den Aufzeichnungen nach Satz 1 bereitgestellt werden.
 
+Die zuständige Behörde kann gestatten, dass die Messgeräte in Zeitabständen bis zu sechs Monaten der Messstelle einzureichen sind, wenn die Expositionsbedingungen dem nicht entgegenstehen.
+
 (4) Der nach § 131 Absatz 1 des Strahlenschutzgesetzes Verpflichtete hat darauf hinzuwirken, dass die Ergebnisse der Ermittlung der Körperdosis spätestens neun Monate nach erfolgter Exposition der an einem anmeldungsbedürftigen Arbeitsplatz beschäftigten Arbeitskraft vorliegen.
 
 (5) Der nach § 131 Absatz 1 des Strahlenschutzgesetzes Verpflichtete hat dafür zu sorgen, dass bei einer unterbliebenen oder fehlerhaften Messung
@@ -2307,6 +2678,8 @@ Die zuständige Behörde kann Vorgaben für die Durchführung der Abschätzung n
 1. die zuständige Behörde informiert wird und
 
 2. die Dosis abgeschätzt wird.
+
+Die zuständige Behörde legt eine Ersatzdosis fest und veranlasst, dass die Ersatzdosis an das Strahlenschutzregister nach § 170 des Strahlenschutzgesetzes übermittelt wird. Die zuständige Behörde kann im Einzelfall von der Festlegung einer Ersatzdosis absehen, wenn die festzusetzende Dosis 0 Millisievert beträgt und sie diesen Wert an das Strahlenschutzregister nach § 170 des Strahlenschutzgesetzes übermittelt. Die Übermittlung nach Satz 2 oder 3 kann über eine nach § 169 des Strahlenschutzgesetzes bestimmte Messstelle erfolgen.
 
 ### § 158 — Weitere Anforderungen des beruflichen Strahlenschutzes
 
@@ -2340,6 +2713,8 @@ Der Verpflichtete nach § 135 Absatz 1 des Strahlenschutzgesetzes hat zum Nachwe
 
 2. die das zu erwartende Maximum der Exposition einschließen.
 
+Ist die Abschätzung der Exposition für den sich aus Satz 2 ergebenden Zeitraum nicht mit hinreichender Zuverlässigkeit möglich, so ist eine Abschätzung für den Zeitraum ausreichend, für den hinreichend zuverlässige Aussagen getroffen werden können. Eine Abschätzung ist höchstens für einen Zeitraum von 1 000 Jahren durchzuführen.
+
 (3) Für Einzelpersonen der Bevölkerung sind die in Anlage 18 Teil B Nummer 4 Satz 2 genannten Dosiskoeffizienten zu verwenden. Für Personen, die einer beruflichen Exposition ausgesetzt sind, sind die in Anlage 18 Teil B Nummer 4 Satz 3 genannten Dosiskoeffizienten zu verwenden. Zur Abschätzung der Körperdosis der Arbeitskräfte gemäß § 145 Absatz 1 des Strahlenschutzgesetzes sind stets die Dosiskoeffizienten für die berufliche Exposition gemäß Satz 2 zu verwenden.
 
 (4) Bei der Nutzung, Stilllegung, Sanierung und Folgenutzung bergbaulicher Anlagen und Einrichtungen, insbesondere der Betriebsanlagen und Betriebsstätten des Uranerzbergbaus, sowie anderer Grundstücke, die durch bergbauliche Hinterlassenschaften kontaminiert sind, kann die zuständige Behörde davon ausgehen, dass die Anforderungen nach Absatz 1 erfüllt sind, wenn der Ermittlung der Exposition die Berechnungsgrundlagen zur Ermittlung der Exposition infolge bergbaubedingter Umweltradioaktivität (Berechnungsgrundlagen – Bergbau) zugrunde gelegt worden sind.
@@ -2356,6 +2731,8 @@ Der Verpflichtete nach § 135 Absatz 1 des Strahlenschutzgesetzes hat zum Nachwe
 
 3. der Verzehr von auf der Altlastenfläche landwirtschaftlich oder gärtnerisch erzeugten Produkten.
 
+Satz 1 gilt nicht für bergbauliche Altlasten.
+
 (3) Der Bestimmung sind repräsentative Werte der größten spezifischen Aktivitäten zugrunde zu legen.
 
 (4) Werden die in Absatz 1 oder 2 Satz 1 genannten Prüfwerte nicht überschritten, kann die zuständige Behörde davon ausgehen, dass keine radioaktive Altlast vorliegt. Bei künstlichen Radionukliden ist das Vorliegen einer radioaktiven Altlast im Einzelfall zu prüfen.
@@ -2369,6 +2746,8 @@ Der Verpflichtete nach § 135 Absatz 1 des Strahlenschutzgesetzes hat zum Nachwe
 1. überwacht werden und
 
 2. der zuständigen Behörde mindestens einmal jährlich mitgeteilt werden.
+
+Der Genehmigungsinhaber hat insbesondere ein Messprogramm zur Immissionsüberwachung aufzustellen.
 
 (2) Die zuständige Behörde bestimmt Messstellen für die Emissions- und Immissionsüberwachung. Diese haben folgende Aufgaben:
 
@@ -2490,6 +2869,8 @@ Der Verpflichtete nach § 135 Absatz 1 des Strahlenschutzgesetzes hat zum Nachwe
 
 3. die tatsächliche Gewalt über einen radioaktiven Stoff nach § 3 des Strahlenschutzgesetzes erlangt hat, ohne zu wissen, dass dieser Stoff radioaktiv ist,
 
+hat dies der atom- oder strahlenschutzrechtlichen Aufsichtsbehörde oder der nach Landesrecht zuständigen Polizeibehörde unverzüglich mitzuteilen, sobald er von der Radioaktivität dieses Stoffes Kenntnis erlangt. Satz 1 gilt entsprechend für denjenigen, der vermutet, einen radioaktiven Stoff nach § 3 des Strahlenschutzgesetzes gefunden oder die tatsächliche Gewalt über einen radioaktiven Stoff nach § 3 des Strahlenschutzgesetzes erlangt zu haben. Die in Satz 1 genannten Behörden unterrichten sich nach pflichtgemäßem Ermessen jeweils wechselseitig unverzüglich über die von ihnen entgegengenommene Mitteilung.
+
 (2) Die zuständige Behörde teilt den Fund oder die Erlangung einer hochradioaktiven Strahlenquelle dem Register über hochradioaktive Strahlenquellen beim Bundesamt für Strahlenschutz in gesicherter elektronischer Form entsprechend Anlage 9 Nummer 11 unverzüglich, spätestens an dem auf die Kenntnisnahme folgenden zweiten Werktag, mit.
 
 (3) Die Mitteilungspflicht nach Absatz 1 Satz 1 gilt auch für denjenigen, der als Inhaber einer Wasserversorgungsanlage, die nicht in den Anwendungsbereich der Trinkwasserverordnung fällt, oder als Inhaber einer Abwasseranlage die tatsächliche Gewalt über Wasser erlangt, das radioaktive Stoffe enthält, wenn deren Aktivitätskonzentration im Kubikmeter Wasser von
@@ -2497,6 +2878,8 @@ Der Verpflichtete nach § 135 Absatz 1 des Strahlenschutzgesetzes hat zum Nachwe
 1. Wasserversorgungsanlagen das Dreifache der Werte der Anlage 11 Teil D Nummer 2 übersteigt oder
 
 2. Abwasseranlagen das 60fache der Werte der Anlage 11 Teil D Nummer 2 übersteigt.
+
+Absatz 1 Satz 3 gilt entsprechend.
 
 (4) Einer Genehmigung nach den §§ 4, 6 oder 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3, auch in Verbindung mit Absatz 2, oder § 27 Absatz 1 des Strahlenschutzgesetzes bedarf nicht, wer in den Fällen des Absatzes 1 den Stoff oder in den Fällen des Absatzes 3 das Wasser nach unverzüglicher Mitteilung bis zur Entscheidung der zuständigen Behörde oder auf deren Anordnung lagert oder aus zwingenden Gründen zum Schutz von Leben und Gesundheit befördert oder handhabt.
 
@@ -2540,6 +2923,8 @@ Die für die Messungen und Ermittlungen von Expositionen maßgeblichen Messgrö�
 
 2. für die Feststellung der Körperdosis nach § 65 Absatz 4 und § 157 Absatz 3 von dem Bundesamt für Strahlenschutz.
 
+Für die Teilnahme an den Maßnahmen zur Qualitätssicherung, die vom Bundesamt für Strahlenschutz durchgeführt werden, werden Gebühren und Auslagen erhoben.
+
 ### § 173 — Strahlenschutzregister
 
 (1) Das Bundesamt für Strahlenschutz bestimmt das technische Verfahren der Erzeugung und den Aufbau der persönlichen Kennnummer nach § 170 Absatz 3 des Strahlenschutzgesetzes.
@@ -2566,17 +2951,31 @@ Die für die Messungen und Ermittlungen von Expositionen maßgeblichen Messgrö�
 
 3. in dem Strahlenpass ausreichend Raum für die weiteren nach Absatz 3 erforderlichen Eintragungen vorgesehen ist.
 
+Die zuständige Behörde kann davon ausgehen, dass die Anforderung nach Satz 1 Nummer 3 erfüllt ist, wenn der Pass dem Muster eines Strahlenpasses nach Allgemeinen Verwaltungsvorschriften entspricht.
+
 (2a) Die zuständige Behörde kann die Gültigkeit eines registrierten Strahlenpasses um bis zu fünf Jahre verlängern, wenn die Anforderungen nach Absatz 2 Satz 1 erfüllt sind.
 
 (3) Die nachfolgend genannten Personen oder die Behörde nach Absatz 2 haben dafür zu sorgen, dass in den Strahlenpass mindestens die folgenden Angaben eingetragen werden:
 
-1. der zur Führung des Strahlenpasses Verpflichtete: a)die Personendaten des Strahlenpassinhabers und persönliche Kennnummer nach § 170 Absatz 3 des Strahlenschutzgesetzes,b)die Angaben über den zum Führen des Strahlenpasses Verpflichteten, einschließlich Betriebsnummer und Kontaktdaten,c)die Bilanzierung der amtlichen Dosiswerte aus beruflicher Exposition für jedes Kalenderjahr sowie jeden Monat des Kalenderjahres,d)die Überschreitung von Grenzwerten der Körperdosis, die Personendaten des Strahlenpassinhabers und persönliche Kennnummer nach § 170 Absatz 3 des Strahlenschutzgesetzes, die Angaben über den zum Führen des Strahlenpasses Verpflichteten, einschließlich Betriebsnummer und Kontaktdaten, die Bilanzierung der amtlichen Dosiswerte aus beruflicher Exposition für jedes Kalenderjahr sowie jeden Monat des Kalenderjahres, die Überschreitung von Grenzwerten der Körperdosis,
+1. der zur Führung des Strahlenpasses Verpflichtete:
+
+a) die Personendaten des Strahlenpassinhabers und persönliche Kennnummer nach § 170 Absatz 3 des Strahlenschutzgesetzes,
+
+b) die Angaben über den zum Führen des Strahlenpasses Verpflichteten, einschließlich Betriebsnummer und Kontaktdaten,
+
+c) die Bilanzierung der amtlichen Dosiswerte aus beruflicher Exposition für jedes Kalenderjahr sowie jeden Monat des Kalenderjahres,
+
+d) die Überschreitung von Grenzwerten der Körperdosis,
 
 2. der für die fremde Anlage oder Einrichtung oder die fremde Betriebsstätte Verantwortliche: die Angaben zur Exposition in der fremden Anlage, Einrichtung oder Betriebsstätte,
 
 3. der zur Führung des Strahlenpasses nach Absatz 1 Verpflichtete oder der ermächtigte Arzt: die Angaben zur erfolgten ärztlichen Überwachung, insbesondere den Inhalt der Bescheinigung nach § 79 Absatz 1,
 
-4. die Behörde nach Absatz 2: a)die Angaben zur Ausstellung des Strahlenpasses undb)die Angaben zu der Behörde. die Angaben zur Ausstellung des Strahlenpasses und die Angaben zu der Behörde.
+4. die Behörde nach Absatz 2:
+
+a) die Angaben zur Ausstellung des Strahlenpasses und
+
+b) die Angaben zu der Behörde.
 
 (4) Der zum Führen des Strahlenpasses Verpflichtete hat dafür zu sorgen, dass die Eintragungen im Strahlenpass vor Beginn der Betätigung des Strahlenpassinhabers in einer fremden Anlage oder Einrichtung oder einer fremden Betriebsstätte vollständig sind.
 
@@ -2678,6 +3077,8 @@ Das Hinzukommen einer prüfenden Person in einer Sachverständigenorganisation o
 
 3. die jeweilige Prüfberichtsnummer.
 
+Darüber hinaus ist eine abschließende Beurteilung vorzulegen, aus der hervorgeht, dass die erforderliche fachliche Qualifikation für die Ausübung der Sachverständigentätigkeit vorhanden ist.
+
 (3) Für die Prüfung von Systemen, die nicht in Anlage 19 aufgeführt sind, sind mindestens fünf Jahre Erfahrung mit der Prüfung technisch verwandter Systeme erforderlich. Absatz 1 Nummer 3 und 4 ist nicht anzuwenden. Für den Nachweis der Prüfungen gilt Absatz 2 Satz 1 entsprechend.
 
 (4) Wird eine erneute Bestimmung zum Sachverständigen beantragt und deckt sich der Tätigkeitsumfang der beantragten Bestimmung mit dem der letzten Bestimmung, soll der Einzelsachverständige oder die prüfende Person
@@ -2685,6 +3086,8 @@ Das Hinzukommen einer prüfenden Person in einer Sachverständigenorganisation o
 1. im Falle von § 172 Absatz 1 Satz 1 Nummer 1, 3 und 4 des Strahlenschutzgesetzes im Rahmen der letzten Bestimmung Prüfungen nach Anlage 19 Teil 1 Tabelle 1 Spalte 3 und Tabelle 2 Spalte 3 durchgeführt haben und
 
 2. im Falle von § 172 Absatz 1 Satz 1 Nummer 2 des Strahlenschutzgesetzes im Rahmen der letzten Bestimmung mindestens zwei Prüfungen in einem oder mehreren Tätigkeitsfeldern nach Anlage 3 des Strahlenschutzgesetzes durchgeführt haben.
+
+Absatz 1 Nummer 3 und 4 ist nicht anzuwenden. Für den Nachweis der Prüfungen gilt Absatz 2 Satz 1 entsprechend.
 
 ### § 182 — Prüfmaßstab
 
@@ -2710,11 +3113,19 @@ Das Hinzukommen einer prüfenden Person in einer Sachverständigenorganisation o
 
 6. derjenigen Behörde, die für den zur Veranlassung der Sachverständigenprüfung Verpflichteten zuständig ist, innerhalb von vier Wochen nach einer Prüfung eine Kopie des Prüfberichts vorzulegen,
 
-7. der Behörde, in deren Zuständigkeitsbereich er tätig ist, über Gegenstand und Umfang seiner Sachverständigentätigkeit regelmäßig oder aus besonderem Anlass zu berichten; insbesondere sind a)die im Rahmen jeder Prüfung angefertigten Aufzeichnungen einmal jährlich zusammenzufassen und der Behörde auf Verlangen vorzulegen,b)Aufzeichnungen über die messtechnische Ausstattung bereitzuhalten,c)der Behörde innerhalb von drei Monaten nach Ablauf eines Kalenderjahres eine Zusammenfassung der grundlegenden Folgerungen für die Verbesserung der Sicherheit der geprüften Geräte, Vorrichtungen und radioaktiven Stoffe oder der Arbeitsplätze mit Exposition durch natürlich vorkommende Radioaktivität vorzulegen, die im Rahmen jeder Prüfung angefertigten Aufzeichnungen einmal jährlich zusammenzufassen und der Behörde auf Verlangen vorzulegen, Aufzeichnungen über die messtechnische Ausstattung bereitzuhalten, der Behörde innerhalb von drei Monaten nach Ablauf eines Kalenderjahres eine Zusammenfassung der grundlegenden Folgerungen für die Verbesserung der Sicherheit der geprüften Geräte, Vorrichtungen und radioaktiven Stoffe oder der Arbeitsplätze mit Exposition durch natürlich vorkommende Radioaktivität vorzulegen,
+7. der Behörde, in deren Zuständigkeitsbereich er tätig ist, über Gegenstand und Umfang seiner Sachverständigentätigkeit regelmäßig oder aus besonderem Anlass zu berichten; insbesondere sind
+
+a) die im Rahmen jeder Prüfung angefertigten Aufzeichnungen einmal jährlich zusammenzufassen und der Behörde auf Verlangen vorzulegen,
+
+b) Aufzeichnungen über die messtechnische Ausstattung bereitzuhalten,
+
+c) der Behörde innerhalb von drei Monaten nach Ablauf eines Kalenderjahres eine Zusammenfassung der grundlegenden Folgerungen für die Verbesserung der Sicherheit der geprüften Geräte, Vorrichtungen und radioaktiven Stoffe oder der Arbeitsplätze mit Exposition durch natürlich vorkommende Radioaktivität vorzulegen,
 
 8. diejenige Behörde, die für den zur Veranlassung der Sachverständigenprüfung Verpflichteten zuständig ist, sowie den Strahlenschutzverantwortlichen oder Strahlenschutzbeauftragten unverzüglich zu unterrichten, wenn er festgestellt hat oder der begründete Verdacht besteht, dass Leben oder Gesundheit von Personen oder die Umwelt durch das geprüfte Gerät, die geprüfte Vorrichtung, die geprüften umschlossenen radioaktiven Stoffe oder den geprüften Arbeitsplatz mit Exposition durch natürlich vorkommende Radioaktivität gefährdet sind, und
 
 9. durch geeignete Maßnahmen unter Berücksichtigung bestehender geheimschutzrechtlicher Vorschriften sicherzustellen, dass die Wahrung von Betriebs- und Geschäftsgeheimnissen sowie von Geheimnissen aus Gründen der öffentlichen Sicherheit, die ihm im Zusammenhang mit seiner Tätigkeit bekannt geworden sind, gewährleistet ist.
+
+Der für die Bestimmung zuständigen Behörde sind auf Verlangen geeignete Nachweise darüber vorzulegen, dass die Pflichten nach Satz 1 Nummer 2 bis 5 erfüllt worden sind.
 
 (2) Übt der Einzelsachverständige eine Sachverständigentätigkeit außerhalb des Zuständigkeitsbereichs der Behörde aus, die ihn bestimmt hat, so hat er der Behörde, in deren Zuständigkeitsbereich er tätig wird,
 
@@ -2732,7 +3143,11 @@ Das Hinzukommen einer prüfenden Person in einer Sachverständigenorganisation o
 
 2. die Teilnahme prüfender Personen an den im Bestimmungsbescheid festgelegten Maßnahmen des Meinungs- und Erfahrungsaustauschs sicherzustellen,
 
-3. für jede prüfende Person Buch zu führen über a)Art und Anzahl der durchgeführten Prüfungen undb)die Teilnahme an Maßnahmen des Meinungs- und Erfahrungsaustauschs, Art und Anzahl der durchgeführten Prüfungen und die Teilnahme an Maßnahmen des Meinungs- und Erfahrungsaustauschs,
+3. für jede prüfende Person Buch zu führen über
+
+a) Art und Anzahl der durchgeführten Prüfungen und
+
+b) die Teilnahme an Maßnahmen des Meinungs- und Erfahrungsaustauschs,
 
 4. der für die Bestimmung zuständigen Behörde die Aufzeichnungen nach Nummer 3 auf Verlangen vorzulegen,
 
@@ -2741,6 +3156,8 @@ Das Hinzukommen einer prüfenden Person in einer Sachverständigenorganisation o
 6. eine prüfende Person unverzüglich von ihrer Funktion zu entbinden, nachdem sie Kenntnis davon erlangt hat, dass eine der in § 177 Absatz 2 Nummer 3 oder 4 genannten Voraussetzungen von Anfang an nicht gegeben war oder später weggefallen ist, und
 
 7. das Personal zur Geheimhaltung von Betriebs- und Geschäftsgeheimnissen sowie von Geheimnissen aus Gründen der öffentlichen Sicherheit, die dem Personal im Zusammenhang mit seiner Tätigkeit bekannt geworden sind, zu verpflichten.
+
+Der für die Bestimmung zuständigen Behörde sind auf Verlangen geeignete Nachweise darüber vorzulegen, dass die Pflichten nach Satz 1 in Verbindung mit Absatz 1 Satz 1 Nummer 2, 3 und 5 erfüllt worden sind.
 
 (4) Übt eine prüfende Person eine Sachverständigentätigkeit außerhalb des Zuständigkeitsbereichs der Behörde aus, die die Sachverständigenorganisation bestimmt hat, so hat die Sachverständigenorganisation der Behörde, in deren Zuständigkeitsbereich die prüfende Person tätig wird,
 
@@ -3010,6 +3427,8 @@ Eine nach § 98 Absatz 1 Satz 1 der Strahlenschutzverordnung in der bis zum 31. 
 
 3. einem gesonderten Bescheid nach § 29 Absatz 4 der Strahlenschutzverordnung in der bis zum 31. Dezember 2018 geltenden Fassung
 
+erteilt worden sind und bei denen die Werte der Anlage III Tabelle 1 Spalte 5 der Strahlenschutzverordnung in der bis zum 31. Dezember 2018 geltenden Fassung zugrunde gelegt wurden, gelten mit der Maßgabe fort, dass die Werte der Anlage 4 Tabelle 1 Spalte 3 ab dem 1. Januar 2021 einzuhalten sind.
+
 ### § 188 — Betriebliche Organisation des Strahlenschutzes (§§ 44 und 45)
 
 (1) Für eine Anlage zur Erzeugung ionisierender Strahlung, eine Röntgeneinrichtung oder einen genehmigungsbedürftigen Störstrahler, die oder der bereits vor dem 31. Dezember 2018 von mehreren Strahlenschutzverantwortlichen betrieben wurde, ist der Vertrag nach § 44 Absatz 2 Satz 1 bis zum 31. Dezember 2019 abzuschließen. Satz 1 gilt entsprechend für den vor dem 31. Dezember 2018 genehmigten Umgang mit radioaktiven Stoffen.
@@ -3023,6 +3442,8 @@ Eine nach § 98 Absatz 1 Satz 1 der Strahlenschutzverordnung in der bis zum 31. 
 1. vor dem 1. August 2001 nach der Strahlenschutzverordnung in der bis zum 30. Juli 2001 geltenden Fassung bestellt wurden, oder
 
 2. vor dem 1. Juli 2002 nach der Röntgenverordnung in der bis zum 30. Juni 2002 geltenden Fassung bestellt wurden,
+
+gilt die erforderliche Fachkunde im Strahlenschutz als erworben und bescheinigt nach § 47 Absatz 1 Satz 1. Satz 1 gilt entsprechend für Personen, die die erforderliche Fachkunde im Strahlenschutz vor dem 1. August 2001 nach der Strahlenschutzverordnung vom 30. Juni 1989 (BGBl. I S. 1321) in der bis zum 31. Juli 2001 geltenden Fassung oder vor dem 1. Juli 2002 nach der Röntgenverordnung vom 8. Januar 1987 (BGBl. I S. 114) in der bis zum 30. Juni 2002 geltenden Fassung erworben haben, aber nicht als Strahlenschutzbeauftragte bestellt waren. Für Einzelsachverständige oder prüfende Personen einer Sachverständigenorganisation, die nach § 66 der Strahlenschutzverordnung in der bis zum 31. Dezember 2018 geltenden Fassung oder § 4a der Röntgenverordnung in der bis zum 31. Dezember 2018 geltenden Fassung bestimmt wurden und die bis zum 31. Dezember 2018 noch als solche tätig waren, gilt die erforderliche Fachkunde im Strahlenschutz als erworben und bescheinigt nach § 47 Absatz 1 Satz 1. § 48 Absatz 1 Satz 1 bleibt unberührt. Im Übrigen gilt eine vor dem 31. Dezember 2018 erteilte Fachkundebescheinigung als Bescheinigung nach § 47 Absatz 1 Satz 1 fort.
 
 (2) Hat die zuständige Behörde nach § 18a Absatz 1 Satz 5 der Röntgenverordnung in der bis zum 31. Dezember 2018 geltenden Fassung festgestellt, dass in einer staatlichen oder staatlich anerkannten Berufsausbildung die für den jeweiligen Anwendungsbereich geeignete Ausbildung und praktische Erfahrung im Strahlenschutz sowie den anerkannten Kursen entsprechendes theoretisches Wissen vermittelt wurde, so gilt diese Feststellung als Feststellung nach § 47 Absatz 5 Satz 1 fort. Galt die erforderliche Fachkunde im Strahlenschutz nach § 18a Absatz 1 Satz 5 der Röntgenverordnung in der bis zum 31. Dezember 2018 geltenden Fassung als geprüft und bescheinigt, so gilt sie als geprüft und bescheinigt fort. § 48 Absatz 1 Satz 1 bleibt unberührt.
 
@@ -3055,6 +3476,8 @@ Bei hochradioaktiven Strahlenquellen, die bis zum 31. Dezember 2018 im Register 
 1. Genehmigungsverfahren, für die ein Genehmigungsantrag ab dem ersten Tag des 13. Kalendermonats gestellt wird, der auf das Inkrafttreten Allgemeiner Verwaltungsvorschriften nach § 100 Absatz 3 folgt,
 
 2. Anzeigeverfahren, für die eine Anzeige ab dem ersten Tag des 19. Kalendermonats erstattet wird, der auf das Inkrafttreten Allgemeiner Verwaltungsvorschriften nach § 100 Absatz 3 folgt.
+
+Bis zu dem in Satz 1 Nummer 1 und 2 jeweils genannten Zeitpunkt ist § 47 Absatz 2 in Verbindung mit Absatz 1 und Anlage VII der Strahlenschutzverordnung in der bis zum 31. Dezember 2018 geltenden Fassung weiter anzuwenden.
 
 (2) Die Ermittlung der von Einzelpersonen der Bevölkerung erhaltenen Exposition ist
 
@@ -3110,7 +3533,11 @@ Eine Ermächtigung eines Arztes zur Durchführung der arbeitsmedizinischen Vorso
 
 (2) Personen oder Organisationen, die erstmals einen Antrag auf Bestimmung zum Sachverständigen nach § 172 Absatz 1 Satz 1 Nummer 2 des Strahlenschutzgesetzes stellen, können abweichend von § 181 Absatz 1 Nummer 2 bis 4 bis zum 1. Januar 2022 die fachliche Qualifikation dadurch nachweisen, dass sie belegen, dass die Person, die Prüfungen durchführen soll, über umfangreiche Kenntnisse im allgemeinen Strahlenschutz und vertiefte Kenntnisse im Strahlenschutz bei Arbeitsplätzen mit Exposition durch natürlich vorkommende Radioaktivität verfügt.
 
-### Anlage 1 — (zu § 2)
+### Anlage 1 — (zu § 2) Liste der nicht gerechtfertigten Tätigkeitsarten
+
+(Fundstelle: BGBl. I 2018, 2104)
+
+Teil A: Nicht gerechtfertigte Anwendung radioaktiver Stoffe oder ionisierender Strahlung – ohne Anwendung radioaktiver Stoffe oder ionisierender Strahlung am Menschen
 
 Nicht gerechtfertigt ist die
 
@@ -3124,15 +3551,25 @@ Nicht gerechtfertigt ist die
 
 5. Verwendung von Tritium-Gaslichtquellen in Nachtsichtgeräten, Zieleinrichtungen und Ferngläsern, sofern die Verwendung nicht unter Berücksichtigung aller Umstände des Einzelfalls zur Erledigung hoheitlicher Aufgaben notwendig ist,
 
-6. Verwendung von Vorrichtungen mit fest haftenden radioaktiven Leuchtfarben, ausgenommen a)Plaketten mit tritiumhaltigen Leuchtfarben im beruflichen, der Öffentlichkeit nicht zugänglichen Bereich,b)Notausganghinweise in Fluggeräten mit einer luftfahrtrechtlichen Baumusterzulassung, Plaketten mit tritiumhaltigen Leuchtfarben im beruflichen, der Öffentlichkeit nicht zugänglichen Bereich, Notausganghinweise in Fluggeräten mit einer luftfahrtrechtlichen Baumusterzulassung,
+6. Verwendung von Vorrichtungen mit fest haftenden radioaktiven Leuchtfarben, ausgenommen
+
+a) Plaketten mit tritiumhaltigen Leuchtfarben im beruflichen, der Öffentlichkeit nicht zugänglichen Bereich,
+
+b) Notausganghinweise in Fluggeräten mit einer luftfahrtrechtlichen Baumusterzulassung,
 
 7. Verwendung von hochradioaktiven Strahlenquellen bei der Untersuchung von Containern und Fahrzeugen außerhalb der Materialprüfung,
 
 8. Verwendung von Ionisationsrauchmeldern mit einer Bauartzulassung nach Anlage VI Nummer 1 der Strahlenschutzverordnung in der Fassung der Bekanntmachung vom 30. Juni 1989 (BGBl. I S. 1321) in der bis zum 30. Juli 2001 geltenden Fassung.
 
+Teil B: Nicht gerechtfertigte Anwendung radioaktiver Stoffe oder ionisierender Strahlung am Menschen
+
 Nicht gerechtfertigt ist die
 
-1. Verwendung von a)Iod-131 in der Form von I-131-Orthoiodhippursäure (OIH) undb)Iod-125 in der Form von I-125-Iothalamat (IOT), I-125-Orthoiodhippursäure und I-125-Diethylentriaminpentaessigsäure (DTPA) zur Untersuchung der Nieren, Iod-131 in der Form von I-131-Orthoiodhippursäure (OIH) und Iod-125 in der Form von I-125-Iothalamat (IOT), I-125-Orthoiodhippursäure und I-125-Diethylentriaminpentaessigsäure (DTPA) zur Untersuchung der Nieren,
+1. Verwendung von
+
+a) Iod-131 in der Form von I-131-Orthoiodhippursäure (OIH) und
+
+b) Iod-125 in der Form von I-125-Iothalamat (IOT), I-125-Orthoiodhippursäure und I-125-Diethylentriaminpentaessigsäure (DTPA) zur Untersuchung der Nieren,
 
 2. Verwendung von Iod-125 in der Form von I-125-Fibrinogen zur Untersuchung der tiefen Venenthrombose,
 
@@ -3144,9 +3581,17 @@ Nicht gerechtfertigt ist die
 
 6. Anwendung von Röntgenstrahlung am Menschen zur Überprüfung der Passfähigkeit von Kleidungsstücken und Schuhen,
 
-7. Anwendung von umschlossenen radioaktiven Stoffen oder ionisierender Strahlung am Menschen zur Zutrittskontrolle oder Suche von Gegenständen, die eine Person an oder in ihrem Körper verbirgt, sofern die Anwendung nicht a)auf Grund eines Gesetzes erfolgt und unter Berücksichtigung aller Umstände des Einzelfalls zur Erledigung hoheitlicher Aufgaben notwendig ist oderb)im Geschäftsbereich des Bundesministeriums der Verteidigung zum Zweck der Verteidigung oder der Erfüllung zwischenstaatlicher Verpflichtungen zwingend erforderlich ist. auf Grund eines Gesetzes erfolgt und unter Berücksichtigung aller Umstände des Einzelfalls zur Erledigung hoheitlicher Aufgaben notwendig ist oder im Geschäftsbereich des Bundesministeriums der Verteidigung zum Zweck der Verteidigung oder der Erfüllung zwischenstaatlicher Verpflichtungen zwingend erforderlich ist.
+7. Anwendung von umschlossenen radioaktiven Stoffen oder ionisierender Strahlung am Menschen zur Zutrittskontrolle oder Suche von Gegenständen, die eine Person an oder in ihrem Körper verbirgt, sofern die Anwendung nicht
 
-### Anlage 2 — (zu den §§ 3 und 4)
+a) auf Grund eines Gesetzes erfolgt und unter Berücksichtigung aller Umstände des Einzelfalls zur Erledigung hoheitlicher Aufgaben notwendig ist oder
+
+b) im Geschäftsbereich des Bundesministeriums der Verteidigung zum Zweck der Verteidigung oder der Erfüllung zwischenstaatlicher Verpflichtungen zwingend erforderlich ist.
+
+### Anlage 2 — (zu den §§ 3 und 4) Erforderliche Unterlagen zur Prüfung der Rechtfertigung von Tätigkeitsarten
+
+(Fundstelle: BGBl. I 2018, 2105)
+
+Teil A: Erforderliche Unterlagen für die Prüfung der Rechtfertigung nach den §§ 7 und 38 des Strahlenschutzgesetzes
 
 Erforderlich sind
 
@@ -3160,17 +3605,29 @@ Erforderlich sind
 
 5. Informationen über vorliegende Zulassungen oder Genehmigungen auf Grund anderer nationaler oder internationaler Vorschriften, die in engem Zusammenhang mit der zu prüfenden Tätigkeitsart stehen.
 
+Teil B: Zusätzliche Unterlagen für die Prüfung der Rechtfertigung nach § 38 des Strahlenschutzgesetzes
+
 Erforderlich sind
 
 1. Angaben zum vorgesehenen Anwendungsbereich, zu den vorgesehenen Einsatzbedingungen und zur Häufigkeit der Nutzung, zur erwarteten Nutzungsdauer und zur erwarteten Verbreitung der Konsumgüter oder der bauartzuzulassenden Vorrichtungen,
 
 2. Begründung zur Auswahl des verwendeten Radionuklids, insbesondere in Bezug auf die damit verbundenen Gefahren, sowie Informationen zu weiteren ggf. vorhandenen Radionukliden, die nicht zielgerichtet genutzt werden,
 
-3. Angaben, die es ermöglichen zu prüfen, a)ob und wie das Konsumgut oder die bauartzuzulassende Vorrichtung auch außerhalb des Rahmens der bestimmungsgemäßen Nutzung verwendet werden kann,b)ob die Integrität von Konsumgütern oder bauartzuzulassenden Vorrichtungen bei bestimmungsgemäßer Verwendung sowie für den Fall eines möglichen Missbrauchs oder eines unfallbedingten Schadens ausreichend ist. ob und wie das Konsumgut oder die bauartzuzulassende Vorrichtung auch außerhalb des Rahmens der bestimmungsgemäßen Nutzung verwendet werden kann, ob die Integrität von Konsumgütern oder bauartzuzulassenden Vorrichtungen bei bestimmungsgemäßer Verwendung sowie für den Fall eines möglichen Missbrauchs oder eines unfallbedingten Schadens ausreichend ist.
+3. Angaben, die es ermöglichen zu prüfen,
 
-### Anlage 3 — (zu den §§ 5, 5a, 6, 7, 8, 9, 14, 82, 96)
+a) ob und wie das Konsumgut oder die bauartzuzulassende Vorrichtung auch außerhalb des Rahmens der bestimmungsgemäßen Nutzung verwendet werden kann,
+
+b) ob die Integrität von Konsumgütern oder bauartzuzulassenden Vorrichtungen bei bestimmungsgemäßer Verwendung sowie für den Fall eines möglichen Missbrauchs oder eines unfallbedingten Schadens ausreichend ist.
+
+### Anlage 3 — (zu den §§ 5, 5a, 6, 7, 8, 9, 14, 82, 96) Genehmigungsfreie Tätigkeiten
+
+(Fundstelle: BGBl. I 2018, 2106 - 2107 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil A:
 
 Genehmigungsfrei nach § 5 Absatz 1 ist die Anwendung von Stoffen am Menschen, wenn die spezifische Aktivität der Stoffe 500 Mikrobecquerel je Gramm nicht überschreitet.
+
+Teil B:
 
 Genehmigungsfrei nach § 5 Absatz 1 ist
 
@@ -3192,15 +3649,31 @@ Genehmigungsfrei nach § 5 Absatz 1 ist
 
 9. der Umgang mit abgereichertem Uran in Form von Uranylverbindungen zu chemisch-analytischen oder zu chemisch-präparativen Zwecken mit einer Gesamtmasse des Urans von bis zu 30 Gramm.
 
+Teil C:
+
+Genehmigungs- und anzeigefrei nach § 7 ist der Betrieb von Anlagen zur Erzeugung ionisierender Strahlung, deren Potenzialdifferenz nicht mehr als 30 Kilovolt beträgt und bei denen unter normalen Betriebsbedingungen die Ortsdosisleistung in 0,1 Meter Abstand von der berührbaren Oberfläche 1 Mikrosievert durch Stunde nicht überschreitet. Genehmigungs- und anzeigefrei ist der Betrieb von Anlagen zur Erzeugung ionisierender Strahlung, in denen durch das Auftreffen von Laserstrahlung nach § 2 Absatz 3 Satz 1 der Arbeitsschutzverordnung zu künstlicher optischer Strahlung auf Material ionisierende Strahlung erzeugt werden kann, falls die Bestrahlungsstärke der Laserstrahlung 1 x 10¹³ Watt pro Quadratzentimeter nicht überschreitet und die Ortsdosisleistung in 0,1 Meter Abstand von der berührbaren Oberfläche 1 Mikrosievert durch Stunde nicht überschreitet.
+
+Teil D:
+
 Genehmigungsfrei nach § 8 ist der Betrieb von Störstrahlern,
 
-1. bei denen die Spannung zur Beschleunigung der Elektronen 30 Kilovolt nicht überschreitet, wenn a)die Ortsdosisleistung bei normalen Betriebsbedingungen im Abstand von 0,1 Metern von der berührbaren Oberfläche 1 Mikrosievert durch Stunde nicht überschreitet undb)auf dem Störstrahler ausreichend darauf hingewiesen ist, dass aa)Röntgenstrahlung erzeugt wird undbb)die Spannung zur Beschleunigung der Elektronen den vom Hersteller oder Einführer bezeichneten Höchstwert nicht überschreiten darf, die Ortsdosisleistung bei normalen Betriebsbedingungen im Abstand von 0,1 Metern von der berührbaren Oberfläche 1 Mikrosievert durch Stunde nicht überschreitet und auf dem Störstrahler ausreichend darauf hingewiesen ist, dass aa)Röntgenstrahlung erzeugt wird undbb)die Spannung zur Beschleunigung der Elektronen den vom Hersteller oder Einführer bezeichneten Höchstwert nicht überschreiten darf, Röntgenstrahlung erzeugt wird und die Spannung zur Beschleunigung der Elektronen den vom Hersteller oder Einführer bezeichneten Höchstwert nicht überschreiten darf,
+1. bei denen die Spannung zur Beschleunigung der Elektronen 30 Kilovolt nicht überschreitet, wenn
+
+a) die Ortsdosisleistung bei normalen Betriebsbedingungen im Abstand von 0,1 Metern von der berührbaren Oberfläche 1 Mikrosievert durch Stunde nicht überschreitet und
+
+b) auf dem Störstrahler ausreichend darauf hingewiesen ist, dass
+
+aa) Röntgenstrahlung erzeugt wird und
+
+bb) die Spannung zur Beschleunigung der Elektronen den vom Hersteller oder Einführer bezeichneten Höchstwert nicht überschreiten darf,
 
 2. bei denen die Spannung zur Beschleunigung der Elektronen 30 Kilovolt überschreitet, wenn die Bauart nach § 45 Absatz 1 Nummer 1 des Strahlenschutzgesetzes zugelassen ist,
 
 3. wenn eine Kathodenstrahlröhre für die Darstellung von Bildern betrieben wird, bei der die Spannung zur Beschleunigung von Elektronen 40 Kilovolt nicht überschreitet, wenn die Ortsdosisleistung bei normalen Betriebsbedingungen im Abstand von 0,1 Metern von der berührbaren Oberfläche 1 Mikrosievert durch Stunde nicht überschreitet, oder
 
 4. die als Bildverstärker im Zusammenhang mit einer genehmigungs- oder anzeigebedürftigen Röntgeneinrichtung betrieben werden.
+
+Teil E:
 
 Genehmigungs- und anmeldefrei nach § 14 ist die Verbringung von
 
@@ -3214,27 +3687,1046 @@ Genehmigungs- und anmeldefrei nach § 14 ist die Verbringung von
 
 5. aus der Luft gewonnenen Edelgasen, wenn das Isotopenverhältnis im Gas demjenigen in der Luft entspricht.
 
+Teil F:
+
 Genehmigungsfrei nach § 5a ist der Zusatz von Kalium-40 als natürlich vorkommendes Radionuklid zu Stoffen nach § 2 Satz 1 Nummer 1 bis 8 des Düngegesetzes vom 9. Januar 2009 (BGBl. I S. 54, 136), das zuletzt durch Artikel 2 Absatz 13 des Gesetzes vom 20. Dezember 2022 (BGBl. I S. 2752) geändert worden ist, bis zu 10 Becquerel je Gramm im Produkt.
 
-### Anlage 4 — (zu den §§ 5, 10, 11, 12, 16, 31, 35, 36, 37, 52, 57, 58,
+### Anlage 4 — (zu den §§ 5, 10, 11, 12, 16, 31, 35, 36, 37, 52, 57, 58, 61, 70, 83, 87, 88, 89, 92, 104, 106, 167, 187 und Anlage 3) Freigrenzen, Freigabewerte für verschiedene Freigabearten, Werte für hochradioaktive Strahlenquellen, Werte der Oberflächenkontamination, Liste der Radionuklide und bei den Berechnungen berücksichtigte Tochternuklide
 
-1. Bei mehreren Radionukliden ist die Summe der Verhältniszahlen aus der vorhandenen Aktivität (Ai) oder aus der vorhandenen spezifischen Aktivität (Ci) und den jeweiligen Freigrenzen FGi der einzelnen Radionuklide gemäß Spalte 2 oder 3 zu berechnen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten:
+(Fundstelle: BGBl. I 2018, 2108 - 2124 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Zu Tabelle 1:
+
+Freigrenzen, Freigabewerte für verschiedene Freigabearten, Werte für hochradioaktive Strahlenquellen, Werte der Oberflächenkontamination
+
+| Erläuterung zu Spalte 1: | Kennzeichnung von Radionukliden: „+“ kennzeichnet Mutternuklide, für die die in Tabelle 2 gelisteten Tochternuklide vollständig durch das Mutternuklid abgedeckt sind; die Expositionen durch diese Tochternuklide sind bei den Freigrenzen, Freigabewerten oder Werten der Oberflächenkontamination bereits berücksichtigt, |  |  |
+| --- | --- | --- | --- |
+| Erläuterung zu den Spalten 2 und 3 (Freigrenzen): | 1. Bei mehreren Radionukliden ist die Summe der Verhältniszahlen aus der vorhandenen Aktivität (Ai) oder aus der vorhandenen spezifischen Aktivität (Ci) und den jeweiligen Freigrenzen FGi der einzelnen Radionuklide gemäß Spalte 2 oder 3 zu berechnen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten: |  |  |
+|  | [Abbildung: siehe amtliche Fassung] | oder | [Abbildung: siehe amtliche Fassung] |
+|  | 2. Radionuklide brauchen bei der Summenbildung nicht berücksichtigt zu werden, wenn der Anteil der unberücksichtigten Nuklide an der Summe aller Verhältniszahlen Ai/FGi oder Ci/FGi 10 Prozent nicht überschreitet. |  |  |
+| Erläuterung zu Spalte 3: | Bei Messungen nach § 58 gilt für die zugrunde zu legende Mittelungsmasse M: 3 kg ≤ M ≤ 300 kg. Bei einer Masse M < 3 kg ist die spezifische Aktivität nicht gesondert zu bestimmen, wenn die Oberflächenkontamination nach § 58 Absatz 2 Satz 2 Nummer 2 ermittelt wird. |  |  |
+| Erläuterung zu Spalte 4: | Die Angabe „TBq“ wird als Abkürzung für „Terabecquerel“ verwendet. Die Angabe „UL“ als Abkürzung für „unbegrenzt“ (unlimited) wird für Radionuklide verwendet, bei denen auch hohe Aktivitäten nicht zu einer Einstufung als hochradioaktive Strahlenquelle führen. |  |  |
+| Erläuterung zu Spalte 5: | Bei Messungen nach den §§ 57 und 58 darf die Mittelungsfläche bis zu 300 cm² betragen. |  |  |
+|  | Bei mehreren Radionukliden ist die Summe der Verhältniszahlen aus der vorhandenen Aktivität je Flächeneinheit (As,i) und den jeweiligen Werten der Oberflächenkontamination (Oi) der einzelnen Radionuklide gemäß Tabelle 1 Spalte 5 zu berechnen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten: |  |  |
+|  | [Abbildung: siehe amtliche Fassung] |  |  |
+|  | Radionuklide brauchen bei der Summenbildung nicht berücksichtigt zu werden, wenn der Anteil der unberücksichtigten Nuklide an der Summe aller Verhältniszahlen As,i/Oi 10 Prozent nicht überschreitet. |  |  |
+|  | Bei der Bestimmung der Oberflächenkontamination für Verkehrsflächen oder Arbeitsplätze nach § 57 Absatz 2 Nummer 1 und 2 sind die festhaftende Oberflächenaktivität und die über die Oberfläche eingedrungene Aktivität nicht einzubeziehen, sofern sichergestellt ist, dass durch diese Aktivitätsanteile keine Gefährdung durch Weiterverbreitung oder Inkorporation möglich ist. |  |  |
+|  | Soweit für Radionuklide keine maximal zulässigen Oberflächenkontaminationswerte angegeben sind, sind diese im Einzelfall zu berechnen. Anderenfalls können folgende Werte der Oberflächenkontamination zugrunde gelegt werden: a) für Alphastrahler oder Radionuklide, die durch Spontanspaltung zerfallen: 0,1 Bq/cm², b) für Beta- und Gammastrahler, soweit nicht unter Buchstabe c genannt: 1 Bq/cm², c) für Elektroneneinfangstrahler und Betastrahler mit einer maximalen Betagrenzenergie von 0,2 Megaelektronvolt: 100 Bq/cm². |  |  |
+| Erläuterung zu den Spalten 6 und 8 bis 11: | Die Angabe „Mg/a“ wird als Abkürzung für „Megagramm im Kalenderjahr“ verwendet. Siehe auch Anlage 8 Teil F Nummer 3. |  |  |
+| Erläuterung zu den Spalten 12 und 13: | Die Werte der Oberflächenkontamination berücksichtigen die in die oberste Schicht des Bodens oder des Gebäudes eingedrungene Aktivität; es handelt sich um auf die Oberfläche projizierte Aktivitätswerte. |  |  |
+| Erläuterung zu Spalte 15: | Die Angabe „a“ bedeutet „Jahr“, die Angabe „d“ bedeutet „Tag“, die Angabe „h“ bedeutet „Stunde“ und die Angabe „m“ bedeutet „Minute“. |  |  |
+| Die Regelungen und Erläuterungen zur Freigabe (Spalten 3 und 5 bis 14) finden sich in den §§ 31 bis 42 und Anlage 8. |  |  |  |
+
+Tabelle 1
+
+Freigrenzen, Freigabewerte für verschiedene Freigabearten, Werte der Oberflächenkontamination
+
+| Radionuklid | Freigrenze in Bq | Freigrenze, uneingeschränkte Freigabe von festen u. flüssigen Stoffen in Bq/g | Aktivität HRQ in TBq | Oberflächenkontamination in Bq/cm² | spezifische Freigabe von |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Bauschutt von mehr als 1000 Mg/a in Bq/g | Bodenflächen in Bq/g | festen Stoffen bis zu 100 Mg/a zur Beseitigung auf Deponien in Bq/g | Stoffen bis zu 100 Mg/a zur Beseitigung in Verbrennungsanlagen in Bq/g | festen Stoffen bis zu 1000 Mg/a zur Beseitigung auf Deponien in Bq/g | Stoffen bis zu 1000 Mg/a zur Beseitigung in Verbrennungsanlagen in Bq/g | Gebäuden zur Wieder- und Weiterverwendung in Bq/cm² | Gebäuden zum Abriss in Bq/cm² | Metallschrott zum Recycling in Bq/g | Halbwertszeit |  |  |  |  |  |  |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |  |
+| H-3 | 1 E+9 | 1 E+2 | 2 E+3 | 1 E+2 | 6 E+1 | 3 | 6 E+4 | 1 E+5 | 6 E+3 | 1 E+4 | 1 E+3 | 4 E+3 | 1 E+3 | 12,3 | a |
+| Be-7 | 1 E+7 | 1 E+1 | 1 | 1 E+2 | 3 E+1 | 2 | 3 E+2 | 4 E+2 | 9 E+1 | 4 E+1 | 8 E+1 | 6 E+2 | 3 E+2 | 53,2 | d |
+| Be-10 | 1 E+6 | 1 E+2 | 3 E+1 |  |  |  |  |  |  |  |  |  |  | 1,6 E+6 | a |
+| C-11 | 1 E+6 | 1 E+1 | 6 E-2 |  |  |  |  |  |  |  |  |  |  | 20,4 | m |
+| C-11 Monoxid, Dioxid | 1 E+9 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 20,4 | m |
+| C-14 | 1 E+7 | 1 | 5 E+1 | 1 E+2 | 1 E+1 | 4 E-2 | 4 E+3 | 4 E+3 | 4 E+2 | 4 E+2 | 1 E+3 | 6 E+3 | 8 E+1 | 5,7 E+3 | a |
+| C-14 Monoxid, Dioxid | 1 E+11 | 1 |  |  |  |  |  |  |  |  |  |  |  | 5,7 E+3 | a |
+| N-13 | 1 E+9 | 1 E+2 | 6 E-2 |  |  |  |  |  |  |  |  |  |  | 10,0 | m |
+| O-15 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,0 | m |
+| F-18 | 1 E+6 | 1 E+1 | 6 E-2 | 1 |  |  |  |  |  |  | 1 | 2 E+4 | 1 E+1 | 109,7 | m |
+| Na-22 | 1 E+6 | 1 E-1 | 3 E-2 | 1 | 1 E-1 | 4 E-3 | 7 | 9 | 2 | 2 | 4 E-1 | 4 | 1 E-1 | 2,6 | a |
+| Na-24 | 1 E+5 | 1 | 2 E-2 | 1 |  |  |  |  |  |  | 1 | 7 E+2 | 1 E+1 | 15,0 | h |
+| Mg-28+ | 1 E+5 | 1 | 2 E-2 |  |  |  |  |  |  |  |  |  |  | 20,9 | h |
+| Al-26 | 1 E+5 | 1 E-2 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 7,2 E+5 | a |
+| Si-31 | 1 E+6 | 1 E+3 | 1 E+1 | 1 E+2 |  |  |  |  |  |  | 1 E+2 | 2 E+7 | 1 E+3 | 2,6 | h |
+| Si-32+ | 1 E+6 | 1 E+2 | 7 |  |  |  | 1 E+3 | 1 E+3 | 4 E+2 | 9 E+2 |  |  | 5 E+2 | 132,0 | a |
+| P-32 | 1 E+5 | 1 E+3 | 1 E+1 | 1 E+2 | 2 E+1 | 2 E-2 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+2 | 4 E+5 | 2 E+1 | 14,3 | d |
+| P-33 | 1 E+8 | 1 E+3 | 2 E+2 | 1 E+2 | 2 E+2 | 8 E-2 | 1 E+5 | 1 E+5 | 2 E+4 | 1 E+5 | 1 E+3 | 6 E+5 | 2 E+2 | 25,4 | d |
+| S-35 | 1 E+8 | 1 E+2 | 6 E+1 | 1 E+2 | 5 E+2 | 1 E-2 | 5 E+3 | 2 E+4 | 5 E+2 | 2 E+3 | 1 E+3 | 2 E+5 | 6 E+2 | 87,3 | d |
+| S-35 Gas | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 87,3 | d |
+| Cl-36 | 1 E+6 | 1 | 2 E+1 | 1 E+2 | 3 E-1 |  | 3 | 3 | 3 E-1 | 3 E-1 | 3 E+1 | 3 E+1 | 1 E+1 | 3,0 E+5 | a |
+| Cl-38 | 1 E+5 | 1 E+1 | 5 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 4 E+4 | 1 E+1 | 37,2 | m |
+| Cl-39 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 55,6 | m |
+| Ar-37 | 1 E+8 | 1 E+6 | UL |  |  |  |  |  |  |  |  |  |  | 35,0 | d |
+| Ar-39 | 1 E+4 | 1 E+7 | 3 E+2 |  |  |  |  |  |  |  |  |  |  | 269,0 | a |
+| Ar-41 | 1 E+9 | 1 E+2 | 5 E-2 |  |  |  |  |  |  |  |  |  |  | 1,8 | h |
+| K-40 | 1 E+6 | 1 | UL | 1 E+1 | 8 E-1 |  |  |  |  |  | 6 | 2 E+1 |  | 1,3 E+9 | a |
+| K-42 | 1 E+6 | 1 E+2 | 2 E-1 | 1 E+1 | 8 E-1 |  |  |  |  |  | 1 E+1 | 1 E+4 | 1 E+2 | 12,4 | h |
+| K-43 | 1 E+6 | 1 E+1 | 7 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 2 E+3 | 1 E+1 | 22,2 | h |
+| K-44 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 22,1 | m |
+| K-45 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 17,3 | m |
+| Ca-41 | 1 E+7 | 1 E+2 | UL |  |  |  | 2 E+2 | 1 E+3 | 2 E+1 | 1 E+2 |  |  |  | 1,0 E+5 | a |
+| Ca-45+ | 1 E+7 | 1 E+2 | 1 E+2 | 1 E+2 | 4 E+2 | 4 E-2 | 5 E+3 | 1 E+4 | 5 E+2 | 4 E+3 | 1 E+3 | 6 E+4 | 6 E+2 | 163,0 | d |
+| Ca-47 | 1 E+6 | 1 E+1 | 6 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 4 E+2 | 1 E+1 | 4,5 | d |
+| Sc-43 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,9 | h |
+| Sc-44 | 1 E+5 | 1 E+2 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 4,0 | h |
+| Sc-44m+ | 1 E+7 | 1 |  |  |  |  |  |  |  |  |  |  |  | 2,4 | d |
+| Sc-46 | 1 E+6 | 1 E-1 | 3 E-2 | 1 | 1 E-1 | 4 E-2 | 8 | 9 | 2 | 2 | 1 | 1 E+1 | 3 E-1 | 83,8 | d |
+| Sc-47 | 1 E+6 | 1 E+2 | 7 E-1 | 1 E+1 | 3 |  |  |  |  |  | 1 E+1 | 6 E+3 | 1 E+2 | 3,4 | d |
+| Sc-48 | 1 E+5 | 1 | 2 E-2 | 1 | 7 E-2 |  |  |  |  |  | 1 | 3 E+2 | 1 E+1 | 43,7 | h |
+| Sc-49 | 1 E+5 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 57,2 | m |
+| Ti-44+ | 1 E+5 | 1 E-1 | 3 E-2 |  |  |  |  | 7 |  | 7 E-1 |  |  |  | 60,0 | a |
+| Ti-45 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,1 | h |
+| V-47 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 32,6 | m |
+| V-48 | 1 E+5 | 1 | 2 E-2 | 1 | 8 E-2 | 3 E-2 | 6 | 7 | 2 | 2 | 1 | 4 E+1 | 1 | 16,0 | d |
+| V-49 | 1 E+7 | 1 E+4 | 2 E+3 |  |  |  |  |  |  |  |  |  |  | 330,0 | d |
+| Cr-48 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 21,6 | h |
+| Cr-49 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 41,9 | m |
+| Cr-51 | 1 E+7 | 1 E+2 | 2 | 1 E+2 | 8 | 3 | 5 E+2 | 9 E+2 | 1 E+2 | 1 E+2 | 1 E+2 | 2 E+3 | 1 E+3 | 27,7 | d |
+| Mn-51 | 1 E+5 | 1 E+1 |  | 1 | 2 E-1 |  |  |  |  |  | 1 | 5 E+4 | 1 E+1 | 46,2 | m |
+| Mn-52 | 1 E+5 | 1 | 2 E-2 | 1 | 6 E-2 |  |  |  |  |  | 1 | 9 E+1 | 1 E+1 | 5,6 | d |
+| Mn-52m | 1 E+5 | 1 E+1 |  | 1 | 9 E-2 |  |  |  |  |  | 1 | 5 E+4 | 1 E+1 | 21,2 | m |
+| Mn-53 | 1 E+9 | 1 E+2 | UL | 1 E+2 | 6 E+1 | 3 | 6 E+2 | 4 E+3 | 6 E+1 | 4 E+2 | 1 E+3 | 2 E+4 | 1 E+4 | 3,7 E+6 | a |
+| Mn-54 | 1 E+6 | 1 E-1 | 8 E-2 | 1 | 3 E-1 | 9 E-2 | 1 E+1 | 1 E+1 | 6 | 6 | 1 | 1 E+1 | 2 | 312,1 | d |
+| Mn-56 | 1 E+5 | 1 E+1 | 4 E-2 | 1 | 1 E-1 |  |  |  |  |  | 1 | 9 E+3 | 1 E+1 | 2,6 | h |
+| Fe-52+ | 1 E+6 | 1 E+1 | 2 E-2 | 1 E+2 | 7 E-2 |  |  |  |  |  | 1 | 2 E+3 | 1 E+1 | 8,3 | h |
+| Fe-55 | 1 E+6 | 1 E+3 | 8 E+2 | 1 E+2 | 2 E+2 | 6 | 1 E+4 | 1 E+4 | 7 E+3 | 1 E+4 | 1 E+3 | 2 E+4 | 1 E+4 | 2,7 | a |
+| Fe-59 | 1 E+6 | 1 | 6 E-2 | 1 | 2 E-1 | 6 E-2 | 1 E+1 | 1 E+1 | 4 | 4 | 1 | 3 E+1 | 1 E+1 | 44,5 | d |
+| Fe-60+ | 1 E+5 | 1 E+1 | 6 E-2 |  |  |  |  |  |  |  |  |  |  | 1,5 E+6 | a |
+| Co-55 | 1 E+6 | 1 E+1 | 3 E-2 | 1 | 1 E-1 |  |  |  |  |  | 1 | 1 E+3 | 1 E+1 | 17,5 | h |
+| Co-56 | 1 E+5 | 1 E-1 | 2 E-2 | 1 | 6 E-2 | 2 E-2 | 4 | 5 | 1 | 1 | 1 | 6 | 4 E-1 | 77,3 | d |
+| Co-57 | 1 E+6 | 1 | 7 E-1 | 1 E+1 | 3 | 8 E-1 | 1 E+2 | 1 E+2 | 5 E+1 | 5 E+1 | 1 E+1 | 1 E+2 | 2 E+1 | 271,8 | d |
+| Co-58 | 1 E+6 | 1 | 7 E-2 | 1 | 2 E-1 | 8 E-2 | 1 E+1 | 1 E+1 | 5 | 5 | 1 | 3 E+1 | 1 | 70,9 | d |
+| Co-58m | 1 E+7 | 1 E+4 | 7 E-2 | 1 E+2 | 1 E+4 |  |  |  |  |  | 1 E+3 | 1 E+9 | 1 E+4 | 8,9 | h |
+| Co-60 | 1 E+5 | 1 E-1 | 3 E-2 | 1 | 9 E-2 | 3 E-2 | 6 | 7 | 2 | 2 | 4 E-1 | 3 | 6 E-1 | 5,3 | a |
+| Co-60m | 1 E+6 | 1 E+3 |  | 1 E+2 | 6 E+1 |  |  |  |  |  | 1 E+3 | 7 E+7 | 1 E+3 | 10,5 | m |
+| Co-61 | 1 E+6 | 1 E+2 |  | 1 E+1 | 4 |  |  |  |  |  | 1 E+1 | 5 E+5 | 1 E+2 | 1,7 | h |
+| Co-62m+ | 1 E+5 | 1 E+1 |  | 1 | 8 E-2 |  |  |  |  |  | 1 | 7 E+4 | 1 E+1 | 13,9 | m |
+| Ni-56 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 6,1 | d |
+| Ni-57 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 35,9 | h |
+| Ni-59 | 1 E+8 | 1 E+2 | 1 E+3 | 1 E+2 | 3 E+2 | 8 | 3 E+3 | 1 E+4 | 3 E+2 | 3 E+3 | 1 E+3 | 9 E+4 | 1 E+4 | 7,6 E+4 | a |
+| Ni-63 | 1 E+8 | 1 E+2 | 6 E+1 | 1 E+2 | 3 E+2 | 3 | 1 E+4 | 6 E+4 | 1 E+3 | 6 E+3 | 1 E+3 | 4 E+4 | 1 E+4 | 100,6 | a |
+| Ni-65 | 1 E+6 | 1 E+1 | 1 E-1 | 1 E+1 | 4 E-1 |  |  |  |  |  | 1 E+1 | 3 E+4 | 1 E+1 | 2,5 | h |
+| Ni-66+ | 1 E+7 | 1 E+4 |  |  |  |  |  |  |  |  |  |  |  | 54,4 | h |
+| Cu-60 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 23,7 | m |
+| Cu-61 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,3 | h |
+| Cu-64 | 1 E+6 | 1 E+2 | 3 E-1 | 1 E+1 | 1 |  |  |  |  |  | 1 E+1 | 2 E+4 | 1 E+2 | 12,7 | h |
+| Cu-67 | 1 E+6 | 1 E+2 | 7 E-1 |  |  |  |  |  |  |  |  |  |  | 61,9 | h |
+| Zn-62+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 9,3 | h |
+| Zn-63 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 38,4 | m |
+| Zn-65 | 1 E+6 | 1 E-1 | 1 E-1 | 1 | 4 E-1 | 1 E-2 | 1 E+1 | 1 E+1 | 8 | 3 | 2 | 2 E+1 | 5 E-1 | 244,2 | d |
+| Zn-69 | 1 E+6 | 1 E+3 | 3 E+1 | 1 E+2 | 1 E+4 |  |  |  |  |  | 1 E+2 | 7 E+9 | 1 E+4 | 56,4 | m |
+| Zn-69m+ | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 6 E-1 |  |  |  |  |  | 1 E+1 | 7 E+3 | 1 E+2 | 13,8 | h |
+| Zn-71m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,0 | h |
+| Zn-72+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 46,5 | h |
+| Ga-65 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,2 | m |
+| Ga-66 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 9,5 | h |
+| Ga-67 | 1 E+6 | 1 E+2 | 5 E-1 |  |  |  |  |  |  |  |  |  |  | 3,3 | d |
+| Ga-68 | 1 E+5 | 1 E+1 | 7 E-2 |  |  |  |  |  |  |  |  |  |  | 67,7 | m |
+| Ga-70 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 21,1 | m |
+| Ga-72 | 1 E+5 | 1 E+1 | 3 E-2 | 1 | 8 E-2 |  |  |  |  |  | 1 | 1 E+3 | 1 E+1 | 14,1 | h |
+| Ga-73+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 4,9 | h |
+| Ge-66 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,3 | h |
+| Ge-67 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 18,9 | m |
+| Ge-68+ | 1 E+5 | 1 E-1 | 7 E-2 | 1 | 2 E-1 |  | 1 E+1 | 1 E+1 | 5 | 2 | 1 | 1 E+1 |  | 271,0 | d |
+| Ge-69 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 39,1 | h |
+| Ge-71 | 1 E+8 | 1 E+4 | 1 E+3 | 1 E+2 | 4 E+3 | 5 E+1 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+3 | 9 E+7 | 4 E+3 | 11,4 | d |
+| Ge-75 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 82,8 | m |
+| Ge-77 | 1 E+5 | 1 E+1 | 6 E-2 |  |  |  |  |  |  |  |  |  |  | 11,3 | h |
+| Ge-78 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 88,0 | m |
+| As-69 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,2 | m |
+| As-70 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 52,6 | m |
+| As-71 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 65,3 | h |
+| As-72 | 1 E+5 | 1 E+1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 26,0 | h |
+| As-73+ | 1 E+7 | 1 E+3 | 4 E+1 | 1 E+2 | 1 E+2 | 4 E+1 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 4 E+2 | 2 E+4 | 1 E+2 | 80,3 | d |
+| As-74 | 1 E+6 | 1 E+1 | 9 E-2 | 1 | 3 E-1 | 1 E-1 | 1 E+1 | 1 E+1 | 7 | 3 | 1 | 1 E+2 | 1 E+1 | 17,8 | d |
+| As-76 | 1 E+5 | 1 E+1 | 2 E-1 | 1 E+1 | 5 E-1 |  |  |  |  |  | 1 E+1 | 4 E+3 | 1 E+2 | 26,2 | h |
+| As-77 | 1 E+6 | 1 E+3 | 8 | 1 E+2 | 3 E+1 |  |  |  |  |  | 1 E+2 | 1 E+5 | 1 E+3 | 38,8 | h |
+| As-78 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,5 | h |
+| Se-70 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 41,1 | m |
+| Se-73 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 7,2 | h |
+| Se-73m | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 39,8 | m |
+| Se-75 | 1 E+6 | 1 | 2 E-1 | 1 E+1 | 7 E-1 | 4 E-3 | 4 E+1 | 7 E+1 | 1 E+1 | 7 | 5 | 5 E+1 | 3 | 119,6 | d |
+| Se-79 | 1 E+7 | 1 E-1 | 2 E+2 |  |  |  |  |  |  |  |  |  |  | 3,8 E+5 | a |
+| Se-81 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 18,4 | m |
+| Se-81m+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 57,3 | m |
+| Se-83 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 22,3 | m |
+| Br-74 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 25,4 | m |
+| Br-74m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 46,0 | m |
+| Br-75 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,6 | h |
+| Br-76 | 1 E+5 | 1 E+1 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 16,2 | h |
+| Br-77 | 1 E+6 | 1 E+2 | 2 E-1 |  |  |  |  |  |  |  |  |  |  | 57,0 | h |
+| Br-80 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 17,6 | m |
+| Br-80m+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 4,4 | h |
+| Br-82 | 1 E+6 | 1 | 3 E-2 | 1 | 1 E+1 |  |  |  |  |  | 1 | 4 E+2 | 1 E+1 | 35,3 | h |
+| Br-83+ | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 2,4 | h |
+| Br-84 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 31,8 | m |
+| Kr-74 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 11,5 | m |
+| Kr-76 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 14,6 | h |
+| Kr-77 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 1,2 | h |
+| Kr-79 | 1 E+5 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 34,9 | h |
+| Kr-81 | 1 E+7 | 1 E+4 | 3 E+1 |  |  |  |  |  |  |  |  |  |  | 2,1 E+5 | a |
+| Kr-81m | 1 E+10 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 13,3 | s |
+| Kr-83m | 1 E+12 | 1 E+5 |  |  |  |  |  |  |  |  |  |  |  | 1,8 | h |
+| Kr-85 | 1 E+4 | 1 E+5 | 3 E+1 |  |  |  |  |  |  |  |  |  |  | 10,8 | a |
+| Kr-85m | 1 E+10 | 1 E+3 | 5 E-1 |  |  |  |  |  |  |  |  |  |  | 4,5 | h |
+| Kr-87 | 1 E+9 | 1 E+2 | 9 E-2 |  |  |  |  |  |  |  |  |  |  | 76,3 | m |
+| Kr-88+ | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,8 | h |
+| Rb-79 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 22,9 | m |
+| Rb-81+ | 1 E+6 | 1 E+1 | 1 E-1 |  |  |  |  |  |  |  |  |  |  | 4,6 | h |
+| Rb-81m+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 30,3 | m |
+| Rb-82m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 6,5 | h |
+| Rb-83+ | 1 E+6 | 1 | 1 E-1 | 1 E+1 | 4 E-1 |  | 3 E+1 | 4 E+1 | 9 | 9 | 5 | 4 E+1 | 7 E-1 | 86,2 | d |
+| Rb-84 | 1 E+6 | 1 | 7 E-2 |  |  |  |  | 2 E+1 |  | 6 |  |  |  | 33,5 | d |
+| Rb-86 | 1 E+5 | 1 E+2 | 7 E-1 | 1 E+1 | 2 | 5 E-2 | 1 E+2 | 1 E+2 | 6 E+1 | 6 E+1 | 1 E+1 | 1 E+3 | 2 E+1 | 18,6 | d |
+| Rb-87 | 1 E+7 | 1 E+1 | UL |  |  |  |  |  |  |  |  |  |  | 4,8 E+10 | a |
+| Rb-88 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 17,8 | m |
+| Rb-89 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,4 | m |
+| Sr-80+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 1,8 | h |
+| Sr-81 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 22,3 | m |
+| Sr-82+ | 1 E+5 | 1 | 6 E-2 |  |  |  |  |  |  |  |  |  |  | 25,4 | d |
+| Sr-83 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 32,4 | h |
+| Sr-85 | 1 E+6 | 1 | 1 E-1 | 1 | 4 E-1 | 1 E-1 | 3 E+1 | 4 E+1 | 9 | 9 | 6 | 5 E+1 | 1 | 64,8 | d |
+| Sr-85m | 1 E+7 | 1 E+2 | 1 E-1 | 1 E+1 | 1 |  |  |  |  |  | 1 E+1 | 2 E+5 | 1 E+2 | 67,6 | m |
+| Sr-87m | 1 E+6 | 1 E+2 | 2 E-1 | 1 E+1 | 7 E-1 |  |  |  |  |  | 1 E+1 | 5 E+4 | 1 E+2 | 2,8 | h |
+| Sr-89+ | 1 E+6 | 1 E+3 | 2 E+1 | 1 E+2 | 2 E+1 | 3 E-2 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+1 | 7 E+4 | 2 E+1 | 50,6 | d |
+| Sr-90+ | 1 E+4 | 1 | 1 | 1 | 6 E-1 | 2 E-3 | 6 | 4 E+1 | 6 E-1 | 4 | 3 E+1 | 3 E+1 | 9 | 28,8 | a |
+| Sr-91+ | 1 E+5 | 1 E+1 | 6 E-2 | 1 | 3 E-1 |  |  |  |  |  | 1 E+1 | 6 E+3 | 1 E+1 | 9,6 | h |
+| Sr-92 | 1 E+6 | 1 E+1 | 4 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 1 E+4 | 1 E+1 | 2,7 | h |
+| Y-86 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 14,7 | h |
+| Y-86m | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 48,0 | m |
+| Y-87+ | 1 E+6 | 1 E+1 | 9 E-2 |  |  |  |  |  |  |  |  |  |  | 79,8 | h |
+| Y-88 | 1 E+6 | 1 E-1 | 3 E-2 | 1 | 8 E-2 |  | 6 | 7 | 2 | 2 | 9 E-1 | 7 | 2 E-1 | 106,6 | d |
+| Y-90 | 1 E+5 | 1 E+3 | 5 | 1 E+2 | 6 E+2 |  |  |  |  |  | 1 E+2 | 2 E+6 | 1 E+3 | 64,1 | h |
+| Y-91 | 1 E+6 | 1 E+2 | 8 | 1 E+2 | 2 E+1 | 5 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+2 | 5 E+4 | 3 E+1 | 58,5 | d |
+| Y-91m | 1 E+6 | 1 E+2 | 1 E-1 | 1 | 4 E-1 |  |  |  |  |  | 1 E+1 | 9 E+4 | 1 E+2 | 49,7 | m |
+| Y-92 | 1 E+5 | 1 E+2 | 2 E-1 | 1 E+1 | 9 E-1 |  |  |  |  |  | 1 E+1 | 5 E+4 | 1 E+2 | 3,5 | h |
+| Y-93 | 1 E+5 | 1 E+2 | 6 E-1 | 1 E+1 | 3 |  |  |  |  |  | 1 E+1 | 4 E+4 | 1 E+2 | 10,2 | h |
+| Y-94 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 18,7 | m |
+| Y-95 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 10,3 | m |
+| Zr-86+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 16,5 | h |
+| Zr-88 | 1 E+6 | 1 | 2 E-2 |  |  |  |  |  |  |  |  |  |  | 83,0 | d |
+| Zr-89+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 78,4 | h |
+| Zr-93 | 1 E+7 | 1 E+1 | UL | 1 E+2 | 1 E+1 | 2 E+1 | 8 E+2 | 8 E+3 | 8 E+1 | 8 E+2 | 1 E+2 | 3 E+3 | 1 E+1 | 1,5 E+6 | a |
+| Zr-95+ | 1 E+6 | 1 | 4 E-2 | 1 | 9 E-2 | 1 E-1 | 1 E+1 | 1 E+1 | 4 | 4 | 1 | 2 E+1 | 6 E-1 | 64,0 | d |
+| Zr-97 |  | 1 E+1 |  |  | 1 E-1 |  |  |  |  |  | 1 | 1 E+3 |  | 16,8 | h |
+| Zr-97+ | 1 E+5 | 1 E+1 | 4 E-2 | 1 |  |  |  |  |  |  |  |  | 1 E+1 | 16,8 | h |
+| Nb-88 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 14,5 | m |
+| Nb-89+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,0 | h |
+| Nb-90+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 14,6 | h |
+| Nb-91 |  | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 6,8 E+2 | a |
+| Nb-91m |  | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 6 E+1 | d |
+| Nb-93m | 1 E+7 | 1 E+1 | 3 E+2 | 1 E+2 | 4 E+2 | 4 | 1 E+4 | 1 E+4 | 4 E+3 | 1 E+4 | 5 E+2 | 4 E+4 | 4 E+2 | 16,1 | a |
+| Nb-94 | 1 E+6 | 1 E-1 | 4 E-2 | 1 | 1 E-1 | 5 E-2 | 1 E+1 | 1 E+1 | 3 | 3 | 5 E-1 | 4 | 4 E-1 | 2,0 E+4 | a |
+| Nb-95 | 1 E+6 | 1 | 9 E-2 | 1 | 3 E-1 | 1 E-1 | 1 E+1 | 1 E+1 | 6 | 6 | 1 | 6 E+1 | 1 E+1 | 35,0 | d |
+| Nb-97 | 1 E+6 | 1 E+1 | 1 E-1 | 1 | 3 E-1 |  |  |  |  |  | 1 E+1 | 5 E+4 | 1 E+1 | 72,1 | m |
+| Nb-98m | 1 E+5 | 1 E+1 |  | 1 | 9 E-2 |  |  |  |  |  | 1 | 2 E+4 | 1 E+1 | 51,3 | m |
+| Mo-90+ | 1 E+6 | 1 E+1 |  | 1 | 3 E-1 |  |  |  |  |  | 1 | 9 E+3 | 1 E+1 | 5,6 | h |
+| Mo-93 | 1 E+8 | 1 E+1 | 3 E+2 | 1 E+2 | 4 | 2 E-1 | 4 E+1 | 3 E+2 | 4 | 3 E+1 | 8 E+1 | 2 E+3 | 2 E+2 | 4,0 E+3 | a |
+| Mo-99+ | 1 E+6 | 1 E+1 | 3 E-1 | 1 E+1 | 2 |  |  |  |  |  | 1 E+1 | 4 E+3 | 1 E+2 | 65,9 | h |
+| Mo-101+ | 1 E+6 | 1 E+1 |  | 1 | 2 E-2 |  |  |  |  |  | 1 | 2 E+4 | 1 E+1 | 14,6 | m |
+| Tc-93 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,8 | h |
+| Tc-93m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 43,5 | m |
+| Tc-94 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,9 | h |
+| Tc-94m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 52,0 | m |
+| Tc-95m+ | 1 E+6 | 1 | 1 E-1 |  |  |  |  |  |  |  |  |  |  | 61,0 | d |
+| Tc-96 | 1 E+6 | 1 | 3 E-2 | 1 | 9 E-2 |  |  |  |  |  | 1 | 2 E+2 | 1 E+1 | 4,3 | d |
+| Tc-96m | 1 E+7 | 1 E+3 | 3 E-2 | 1 E+2 | 5 |  |  |  |  |  | 1 E+2 | 1 E+6 | 1 E+3 | 51,5 | m |
+| Tc-97 | 1 E+8 | 1 E+1 | UL | 1 E+2 | 6 | 8 E-2 | 7 E+1 | 6 E+1 | 7 | 6 | 8 E+1 | 7 E+2 | 4 E+2 | 2,6 E+6 | a |
+| Tc-97m | 1 E+7 | 1 E+2 | 4 E+1 | 1 E+2 | 9 | 1 E-2 | 1 E+3 | 1 E+3 | 2 E+2 | 3 E+2 | 1 E+2 | 5 E+2 | 1 E+3 | 90,2 | d |
+| Tc-98 |  | 1 E-1 | 5 E-2 |  |  |  |  |  |  |  |  |  |  | 4,2 E+6 | a |
+| Tc-99 | 1 E+7 | 1 | 3 E+1 | 1 E+2 | 6 E-1 |  | 7 | 6 | 7 E-1 | 6 E-1 | 7 E+1 | 7 E+1 | 4 E+1 | 2,1 E+5 | a |
+| Tc-99m | 1 E+7 | 1 E+2 | 7 E-1 | 1 E+1 | 2 |  |  |  |  |  | 1 E+1 | 7 E+4 | 1 E+2 | 6,0 | h |
+| Tc-101 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 14,2 | m |
+| Tc-104 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 18,3 | m |
+| Ru-94 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 51,8 | m |
+| Ru-97 | 1 E+7 | 1 E+1 | 3 E-1 | 1 E+1 | 1 |  |  |  |  |  | 1 E+1 | 3 E+3 | 1 E+2 | 2,9 | d |
+| Ru-103+ | 1 E+6 | 1 | 1 E-1 | 1 E+1 | 4 | 2 E-1 | 3 E+1 | 5 E+1 | 1 E+1 | 1 E+1 | 1 E+1 | 9 E+1 | 4 E+1 | 39,3 | d |
+| Ru-105+ | 1 E+6 | 1 E+1 | 8 E-2 | 1 | 3 E-1 |  |  |  |  |  | 1 | 1 E+4 | 1 E+1 | 4,4 | h |
+| Ru-106+ | 1 E+5 | 1 E-1 | 3 E-1 | 1 E+1 | 1 | 3 E-1 | 7 E+1 | 1 E+2 | 2 E+1 | 2 E+1 | 6 | 5 E+1 | 1 | 372,6 | d |
+| Rh-99 | 1 E+6 | 1 E+1 | 1 E-1 |  |  |  |  |  |  |  |  |  |  | 16,1 | d |
+| Rh-99m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,7 | h |
+| Rh-100 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 20,8 | h |
+| Rh-101 | 1 E+7 | 1 | 3 E-1 |  |  |  |  | 1 E+2 |  | 2 E+1 |  |  |  | 3,2 | a |
+| Rh-101m | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 4,3 | d |
+| Rh-102 | 1 E+6 | 1 E-1 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 2,9 | a |
+| Rh-102m | 1 E+6 | 1 | 1 E-1 |  |  |  |  | 4 E+1 |  | 9 |  |  |  | 219,0 | d |
+| Rh-103m | 1 E+8 | 1 E+4 | 9 E+2 | 1 E+2 | 7 E+3 |  |  |  |  |  | 1 E+3 | 1 E+9 | 1 E+4 | 56,1 | m |
+| Rh-105 | 1 E+7 | 1 E+2 | 9 E-1 | 1 E+1 | 3 |  |  |  |  |  | 1 E+1 | 2 E+4 | 1 E+2 | 35,4 | h |
+| Rh-106m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,2 | h |
+| Rh-107 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 21,7 | m |
+| Pd-100+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 3,6 | d |
+| Pd-101 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 8,5 | h |
+| Pd-103+ | 1 E+8 | 1 E+3 | 9 E+1 | 1 E+2 | 3 E+2 | 2 E+1 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+2 | 2 E+5 | 3 E+2 | 17,0 | d |
+| Pd-107 | 1 E+8 | 1 E+3 | UL |  |  |  |  |  |  |  |  |  |  | 6,5 E+6 | a |
+| Pd-109+ | 1 E+6 | 1 E+2 | 2 E+1 | 1 E+2 | 3 E+2 |  |  |  |  |  | 1 E+2 | 5 E+6 | 1 E+3 | 13,7 | h |
+| Ag-102 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 12,9 | m |
+| Ag-103 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,1 | h |
+| Ag-104 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 69,2 | m |
+| Ag-104m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 33,5 | m |
+| Ag-105 | 1 E+6 | 1 | 1 E-1 | 1 | 5 E-1 | 1 E-1 | 3 E+1 | 4 E+1 | 9 | 4 | 1 E+1 | 9 E+1 | 4 E+1 | 41,3 | d |
+| Ag-106 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 24,0 | m |
+| Ag-106m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 8,5 | d |
+| Ag-108m+ | 1 E+6 | 1 E-1 | 4 E-2 | 1 | 1 E-1 | 7 E-3 | 9 | 1 E+1 | 1 | 1 | 5 E-1 | 4 | 8 E-1 | 418,0 | a |
+| Ag-110m+ | 1 E+6 | 1 E-1 | 2 E-2 | 1 | 8 E-2 | 7 E-3 | 6 | 6 | 2 | 6 E-1 | 5 E-1 | 4 | 5 E-1 | 249,8 | d |
+| Ag-111 | 1 E+6 | 1 E+2 | 2 | 1 E+2 | 9 | 4 E-1 | 7 E+2 | 1 E+3 | 2 E+2 | 2 E+2 | 1 E+2 | 9 E+3 | 4 E+1 | 7,5 | d |
+| Ag-112 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,1 | h |
+| Ag-115 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 20,0 | m |
+| Cd-104+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 57,7 | m |
+| Cd-107+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 6,5 | h |
+| Cd-109+ | 1 E+6 | 1 | 2 E+1 | 1 E+2 | 2 E+1 | 3 E-2 | 8 E+2 | 4 E+3 | 8 E+1 | 4 E+2 | 4 E+1 | 4 E+3 | 2 E+1 | 462,6 | d |
+| Cd-113 | 1 E+6 | 1 E-1 |  |  |  |  |  |  |  |  |  |  |  | 7,7 E+15 | a |
+| Cd-113m | 1 E+6 | 1 E-1 | 4 E+1 |  |  |  |  | 8 E+2 |  | 8 |  |  |  | 14,6 | a |
+| Cd-115+ | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 6 E-1 |  |  |  |  |  | 1 E+1 | 2 E+3 | 1 E+2 | 53,5 | h |
+| Cd-115m+ | 1 E+6 | 1 E+2 | 3 | 1 E+2 | 1 E+1 | 4 E-2 | 7 E+2 | 7 E+2 | 2 E+2 | 7 E+1 | 1 E+2 | 2 E+3 | 2 E+1 | 44,6 | d |
+| Cd-117+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,5 | h |
+| Cd-117m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,4 | h |
+| In-109 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,2 | h |
+| In-110m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 69,1 | m |
+| In-111+ | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 7 E-1 |  |  |  |  |  | 1 E+1 | 2 E+3 | 1 E+2 | 2,8 | d |
+| In-112 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 14,7 | m |
+| In-113m | 1 E+6 | 1 E+2 | 3 E-1 | 1 E+1 | 9 E-1 |  |  |  |  |  | 1 E+1 | 1 E+5 | 1 E+2 | 99,5 | m |
+| In-114 | 1 E+5 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 1,2 | m |
+| In-114m+ | 1 E+6 | 1 E+1 | 8 E-1 | 1 E+1 | 2 | 3 E-2 | 1 E+2 | 1 E+2 | 4 E+1 | 2 E+1 | 1 E+1 | 3 E+2 | 1 E+1 | 50,0 | d |
+| In-115 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,4 E+14 | a |
+| In-115m | 1 E+6 | 1 E+2 | 4 E-1 | 1 E+1 | 2 |  |  |  |  |  | 1 E+1 | 6 E+4 | 1 E+2 | 4,5 | h |
+| In-116m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 54,6 | m |
+| In-117 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 43,2 | m |
+| In-117m+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 1,9 | h |
+| In-119m+ | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 18,0 | m |
+| Sn-110+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 4,1 | h |
+| Sn-111+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 35,3 | m |
+| Sn-113+ | 1 E+7 | 1 | 3 E-1 | 1 E+1 | 9 E-1 | 1 E-1 | 6 E+1 | 8 E+1 | 2 E+1 | 8 | 7 | 7 E+1 | 2 | 115,1 | d |
+| Sn-117m | 1 E+6 | 1 E+2 | 5 E-1 |  |  |  |  |  |  |  |  |  |  | 13,6 | d |
+| Sn-119m | 1 E+7 | 1 E+1 | 7 E+1 |  |  |  |  |  |  |  |  |  |  | 293,0 | d |
+| Sn-121 | 1 E+7 | 1 E+5 |  |  |  |  |  |  |  |  |  |  |  | 27,0 | h |
+| Sn-121m+ | 1 E+7 | 1 | 7 E+1 |  |  |  |  |  |  |  |  |  |  | 55,0 | a |
+| Sn-123 | 1 E+6 | 1 E+2 | 7 |  |  |  |  | 2 E+3 |  | 2 E+2 |  |  |  | 129,2 | d |
+| Sn-123m | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 40,1 | m |
+| Sn-125 | 1 E+5 | 1 E+1 | 1 E-1 | 1 E+1 | 7 E-1 | 2 E-1 | 6 E+1 | 6 E+1 | 2 E+1 | 8 | 1 E+1 | 6 E+2 | 2 E+1 | 9,6 | d |
+| Sn-126+ | 1 E+5 | 1 E-1 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 2,3 E+5 | a |
+| Sn-127 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,1 | h |
+| Sn-128+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 59,1 | m |
+| Sb-115 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 32,1 | m |
+| Sb-116 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,8 | m |
+| Sb-116m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 60,3 | m |
+| Sb-117 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,8 | h |
+| Sb-118m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,0 | h |
+| Sb-119 | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 38,3 | h |
+| Sb-120m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,8 | d |
+| Sb-122 | 1 E+4 | 1 E+1 | 1 E-1 | 1 E+1 | 5 E-1 |  |  |  |  |  | 1 E+1 | 1 E+3 | 1 E+2 | 2,7 | d |
+| Sb-124 | 1 E+6 | 1 | 4 E-2 | 1 | 5 E-1 | 4 E-2 | 9 | 9 | 3 | 9 E-1 | 1 | 2 E+1 | 5 E-1 | 60,2 | d |
+| Sb-125+ | 1 E+6 | 1 E-1 | 2 E-1 | 1 E+1 | 5 E-1 | 8 E-2 | 4 E+1 | 4 E+1 | 1 E+1 | 4 | 2 | 2 E+1 | 3 | 2,8 | a |
+| Sb-126 | 1 E+5 | 1 E+1 | 2 E-2 |  |  |  |  |  |  |  |  |  |  | 12,4 | d |
+| Sb-126m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 19,1 | m |
+| Sb-127+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,9 | d |
+| Sb-128m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 9,0 | h |
+| Sb-129+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,4 | h |
+| Sb-130 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 39,5 | m |
+| Sb-131 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 23,0 | m |
+| Te-116+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,5 | h |
+| Te-121 | 1 E+6 | 1 E+1 | 1 E-1 |  |  |  |  |  |  |  |  |  |  | 19,2 | d |
+| Te-121m | 1 E+6 | 1 | 1 E-1 |  |  |  |  |  |  |  |  |  |  | 154,0 | d |
+| Te-123 | 1 E+6 | 1 E-1 |  |  |  |  |  |  |  |  |  |  |  | >9,2 E+16 | a |
+| Te-123m | 1 E+7 | 1 | 6 E-1 | 1 E+1 | 2 | 7 E-3 | 1 E+2 | 1 E+2 | 4 E+1 | 3 E+1 | 1 E+1 | 2 E+2 | 1 E+1 | 119,5 | d |
+| Te-125m | 1 E+7 | 1 E+3 | 1 E+1 | 1 E+2 | 6 E+1 | 2 E-2 | 1 E+3 | 1 E+3 | 5 E+2 | 1 E+3 | 1 E+2 | 2 E+4 | 6 E+1 | 57,4 | d |
+| Te-127 | 1 E+6 | 1 E+3 | 1 E+1 | 1 E+2 | 5 E+1 |  |  |  |  |  | 1 E+2 | 9 E+5 | 1 E+3 | 9,4 | h |
+| Te-127m+ | 1 E+7 | 1 E+1 | 3 | 1 E+2 | 3 E+1 |  | 3 E+2 | 1 E+3 | 3 E+1 | 3 E+2 | 1 E+2 | 3 E+3 | 5 E+1 | 109,0 | d |
+| Te-129 | 1 E+6 | 1 E+2 | 1 | 1 E+1 | 4 |  |  |  |  |  | 1 E+2 | 7 E+5 | 1 E+2 | 69,6 | m |
+| Te-129m+ | 1 E+6 | 1 E+1 | 1 | 1 E+1 | 3 | 2 | 2 E+2 | 3 E+2 | 7 E+1 | 3 E+1 | 1 E+1 | 8 E+2 | 2 E+1 | 33,6 | d |
+| Te-131 | 1 E+5 | 1 E+2 |  | 1 E+1 | 6 E-1 |  |  |  |  |  | 1 E+1 | 3 E+5 | 1 E+2 | 25,0 | m |
+| Te-131m+ | 1 E+6 | 1 E+1 | 4 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 1 E+3 | 1 E+1 | 30,0 | h |
+| Te-132+ | 1 E+7 | 1 | 3 E-2 | 1 | 9 E-2 |  |  |  |  |  | 1 | 2 E+2 | 1 E+2 | 76,3 | h |
+| Te-133 | 1 E+5 | 1 E+1 |  | 1 | 2 E-1 |  |  |  |  |  | 1 | 2 E+5 | 1 E+1 | 12,5 | m |
+| Te-133m+ | 1 E+5 | 1 E+1 |  | 1 | 9 E-2 |  |  |  |  |  | 1 | 2 E+4 | 1 E+1 | 55,4 | m |
+| Te-134 | 1 E+6 | 1 E+1 |  | 1 | 3 E-1 |  |  |  |  |  | 1 | 7 E+4 | 1 E+1 | 41,8 | m |
+| I-120 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,4 | h |
+| I-120m | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 53,0 | m |
+| I-121 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,1 | h |
+| I-123 | 1 E+7 | 1 E+2 | 5 E-1 | 1 E+1 | 2 |  |  |  |  |  | 1 E+1 | 3 E+4 | 1 E+2 | 13,2 | h |
+| I-124 | 1 E+6 | 1 E+1 | 6 E-2 |  |  |  |  |  |  |  | 1 E+1 |  |  | 4,2 | d |
+| I-125 | 1 E+6 | 1 E+2 | 2 E-1 | 1 E+1 | 3 | 9 E-2 | 8 E+2 | 1 E+3 | 8 E+1 | 1 E+2 | 1 E+1 | 1 E+4 | 3 | 59,4 | d |
+| I-126 | 1 E+6 | 1 E+1 | 1 E-1 | 1 E+1 | 5 E-1 | 2 E-1 | 4 E+1 | 5 E+1 | 1 E+1 | 5 | 1 E+1 | 3 E+2 | 2 | 13,0 | d |
+| I-128 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 25,0 | m |
+| I-129 | 1 E+5 | 1 E-2 | UL | 1 | 6 E-2 |  | 6 E-1 | 6 E-1 | 6 E-2 | 6 E-2 | 8 | 8 | 4 E-1 | 1,6 E+7 | a |
+| I-130 | 1 E+6 | 1 E+1 |  | 1 | 1 E+1 |  |  |  |  |  | 1 | 2 E+3 | 1 E+1 | 12,4 | h |
+| I-131 | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 6 E-1 | 2 E-1 | 5 E+1 | 7 E+1 | 2 E+1 | 9 | 1 E+1 | 6 E+2 | 2 | 8,0 | d |
+| I-132 | 1 E+5 | 1 E+1 | 3 E-2 | 1 | 1 E-1 |  |  |  |  |  | 1 | 8 E+3 | 1 E+1 | 2,3 | h |
+| I-132m | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 83,0 | m |
+| I-133 | 1 E+6 | 1 E+1 | 1 E-1 | 1 E+1 | 4 E-1 |  |  |  |  |  | 1 E+1 | 3 E+3 | 1 E+1 | 20,8 | h |
+| I-134 | 1 E+5 | 1 E+1 | 3 E-2 | 1 | 8 E-2 |  |  |  |  |  | 1 | 2 E+4 | 1 E+1 | 52,5 | m |
+| I-135+ | 1 E+6 | 1 E+1 | 4 E-2 | 1 | 1 E-1 |  |  |  |  |  | 1 | 4 E+3 | 1 E+1 | 6,6 | h |
+| Xe-120 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 40,0 | m |
+| Xe-121 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 38,8 | m |
+| Xe-122+ | 1 E+9 | 1 E+2 | 6 E-2 |  |  |  |  |  |  |  |  |  |  | 20,1 | h |
+| Xe-123 | 1 E+9 | 1 E+2 | 9 E-2 |  |  |  |  |  |  |  |  |  |  | 2,1 | h |
+| Xe-125 | 1 E+9 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 16,8 | h |
+| Xe-127 | 1 E+5 | 1 E+3 | 3 E-1 |  |  |  |  |  |  |  |  |  |  | 36,4 | d |
+| Xe-129m | 1 E+4 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 8,9 | d |
+| Xe-131m | 1 E+4 | 1 E+4 | 1 E+1 |  |  |  |  |  |  |  |  |  |  | 11,9 | d |
+| Xe-133 | 1 E+4 | 1 E+3 | 3 |  |  |  |  |  |  |  |  |  |  | 5,3 | d |
+| Xe-133m | 1 E+4 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 2,2 | d |
+| Xe-135 | 1 E+10 | 1 E+3 | 3 E-1 |  |  |  |  |  |  |  |  |  |  | 9,1 | h |
+| Xe-135m | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 15,3 | m |
+| Xe-138 | 1 E+9 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 14,1 | m |
+| Cs-125 | 1 E+4 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 46,7 | m |
+| Cs-127 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 6,3 | h |
+| Cs-129 | 1 E+5 | 1 E+1 | 3 E-1 | 1 E+1 | 9 E-1 |  |  |  |  |  | 1 E+1 | 5 E+3 | 1 E+2 | 32,2 | h |
+| Cs-130 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 29,2 | m |
+| Cs-131 | 1 E+6 | 1 E+3 | 2 E+1 | 1 E+2 | 2 E+2 | 3 E+1 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+2 | 2 E+5 | 9 E+2 | 9,7 | d |
+| Cs-132 | 1 E+5 | 1 E+1 | 1 E-1 | 1 | 3 E-1 |  |  |  |  |  | 1 E+1 | 4 E+2 | 1 E+1 | 6,5 | d |
+| Cs-134 | 1 E+4 | 1 E-1 | 4 E-2 | 1 | 1 E-1 | 5 E-2 | 1 E+1 | 1 E+1 | 3 | 1 | 6 E-1 | 5 | 2 E-1 | 2,1 | a |
+| Cs-134m | 1 E+5 | 1 E+3 | 4 E-2 | 1 E+2 | 2 E+1 |  |  |  |  |  | 1 E+2 | 1 E+6 | 1 E+3 | 2,9 | h |
+| Cs-135 | 1 E+7 | 1 E+2 | UL | 1 E+2 | 2 E+1 | 4 E-1 | 3 E+2 | 3 E+3 | 3 E+1 | 3 E+2 | 1 E+2 | 9 E+3 | 2 E+1 | 2,3 E+6 | a |
+| Cs-136 | 1 E+5 | 1 | 3 E-2 | 1 | 1 E-1 | 4 E-2 | 9 | 9 | 3 | 1 | 1 | 6 E+1 | 1 E+1 | 13,0 | d |
+| Cs-137+ | 1 E+4 | 1 E-1 | 1 E-1 | 1 | 4 E-1 | 6 E-2 | 1 E+1 | 1 E+1 | 8 | 3 | 2 | 1 E+1 | 6 E-1 | 30,0 | a |
+| Cs-138 | 1 E+4 | 1 E+1 |  | 1 | 9 E-2 |  |  |  |  |  | 1 | 3 E+4 | 1 E+1 | 33,4 | m |
+| Ba-126+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 100,0 | m |
+| Ba-128+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,4 | d |
+| Ba-131 | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 5 E-1 | 2 E-1 | 4 E+1 | 6 E+1 | 1 E+1 | 1 E+1 | 1 E+1 | 3 E+2 | 9 E+1 | 11,6 | d |
+| Ba-131m | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 14,6 | m |
+| Ba-133 | 1 E+6 | 1 E-1 | 2 E-1 | 1 |  |  | 4 E+1 | 8 E+1 | 1 E+1 | 1 E+1 |  |  | 2 | 10,5 | a |
+| Ba-133m | 1 E+6 | 1 E+2 | 3 E-1 |  |  |  |  |  |  |  |  |  |  | 38,9 | h |
+| Ba-135m | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 28,7 | h |
+| Ba-137m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,6 | m |
+| Ba-139 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 83,1 | m |
+| Ba-140 | 1 E+5 | 1 | 3 E-2 | 1 | 8 E-2 | 3 E-2 | 1 E+1 | 1 E+1 | 3 | 3 | 1 | 5 E+1 | 1 E+1 | 12,8 | d |
+| Ba-141 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 18,3 | m |
+| Ba-142 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 10,6 | m |
+| La-131 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 59,0 | m |
+| La-132 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,8 | h |
+| La-135 | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 19,5 | h |
+| La-137 | 1 E+7 | 1 E+2 | 2 E+1 |  |  |  |  |  |  |  |  |  |  | 6,0 E+4 | a |
+| La-138 | 1 E+7 | 1 E-1 |  |  |  |  |  |  |  |  |  |  |  | 1,0 E+11 | a |
+| La-140 | 1 E+5 | 1 | 3 E-2 | 1 | 1 E-1 |  |  |  |  |  | 1 | 4 E+2 | 1 E+1 | 40,3 | h |
+| La-141 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 3,9 | h |
+| La-142 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 91,1 | m |
+| La-143 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 14,1 | m |
+| Ce-134+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 75,8 | h |
+| Ce-135 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 17,7 | h |
+| Ce-137 | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 9,0 | h |
+| Ce-137m+ | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 34,4 | h |
+| Ce-139 | 1 E+6 | 1 | 6 E-1 | 1 E+1 | 2 | 7 E-1 | 1 E+2 | 1 E+2 | 4 E+1 | 4 E+1 | 1 E+1 | 1 E+2 | 9 | 137,6 | d |
+| Ce-141 | 1 E+7 | 1 E+2 | 1 | 1 E+1 | 4 | 1 | 1 E+2 | 1 E+2 | 8 E+1 | 8 E+1 | 1 E+1 | 1 E+3 | 7 E+1 | 32,5 | d |
+| Ce-143 | 1 E+6 | 1 E+1 | 3 E-1 | 1 E+1 | 9 E-1 |  |  |  |  |  | 1 E+1 | 5 E+3 | 1 E+2 | 33,0 | h |
+| Ce-144+ | 1 E+5 | 1 E+1 | 9 E-1 | 1 E+2 | 5 | 4 E-1 | 1 E+2 | 1 E+2 | 1 E+2 | 1 E+2 | 3 E+1 | 2 E+2 | 1 E+1 | 285,0 | d |
+| Pr-136 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 13,1 | m |
+| Pr-137 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 76,8 | m |
+| Pr-138m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,1 | h |
+| Pr-139+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 4,4 | h |
+| Pr-142 | 1 E+5 | 1 E+2 | 1 | 1 E+1 | 4 |  |  |  |  |  | 1 E+2 | 4 E+4 | 1 E+2 | 19,1 | h |
+| Pr-142m | 1 E+9 | 1 E+7 |  |  |  |  |  |  |  |  |  |  |  | 14,6 | m |
+| Pr-143 | 1 E+6 | 1 E+3 | 3 E+1 | 1 E+2 | 4 E+1 | 2 E+1 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+2 | 6 E+5 | 4 E+1 | 13,6 | d |
+| Pr-144 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 17,3 | m |
+| Pr-145 | 1 E+5 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 6,0 | h |
+| Pr-147 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 13,4 | m |
+| Nd-136+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 50,7 | m |
+| Nd-138+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 5,0 | h |
+| Nd-139 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 29,7 | m |
+| Nd-139m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,5 | h |
+| Nd-140+ |  | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,4 | d |
+| Nd-141 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,5 | h |
+| Nd-147 | 1 E+6 | 1 E+2 | 6 E-1 | 1 E+1 | 2 | 7 E-1 | 1 E+2 | 1 E+2 | 5 E+1 | 5 E+1 | 1 E+1 | 1 E+3 | 5 E+1 | 11 | d |
+| Nd-149 | 1 E+6 | 1 E+2 | 2 E-1 | 1 E+1 | 7 E-1 |  |  |  |  |  | 1 E+1 | 7 E+4 | 1 E+2 | 1,7 | h |
+| Nd-151 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 12,4 | m |
+| Pm-141+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 20,9 | m |
+| Pm-143 | 1 E+6 | 1 | 2 E-1 |  |  |  |  |  |  |  |  |  |  | 266,0 | d |
+| Pm-144 | 1 E+6 | 1 E-1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 1,0 | a |
+| Pm-145 | 1 E+7 | 1 E+1 | 1 E+1 |  |  |  |  |  |  |  |  |  |  | 17,7 | a |
+| Pm-146 | 1 E+6 | 1 E-1 |  |  |  |  |  | 3 E+1 |  | 6 |  |  |  | 5,5 | a |
+| Pm-147 | 1 E+7 | 1 E+3 | 4 E+1 | 1 E+2 | 2 E+2 | 2 E+1 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+3 | 2 E+4 | 6 E+3 | 2,6 | a |
+| Pm-148 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,4 | d |
+| Pm-148m | 1 E+6 | 1 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 41,1 | d |
+| Pm-149 | 1 E+6 | 1 E+3 | 6 | 1 E+2 | 2 E+1 |  |  |  |  |  | 1 E+2 | 7 E+4 | 1 E+3 | 53,1 | h |
+| Pm-150 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,7 | h |
+| Pm-151 | 1 E+6 | 1 E+2 | 2 E-1 |  |  |  |  |  |  |  |  |  |  | 28,4 | h |
+| Sm-141 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 10,2 | m |
+| Sm-141m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 22,6 | m |
+| Sm-142+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 72,5 | m |
+| Sm-145 | 1 E+7 | 1 E+1 | 4 |  |  |  |  |  |  |  |  |  |  | 340,0 | d |
+| Sm-146 | 1 E+5 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1,0 E+8 | a |
+| Sm-147 | 1 E+4 | 1 | UL |  |  |  |  |  |  |  |  |  |  | 1,1 E+11 | a |
+| Sm-151 | 1 E+8 | 1 E+3 | 5 E+2 | 1 E+2 | 5 E+2 | 4 E+1 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+3 | 3 E+4 | 7 E+3 | 90,0 | a |
+| Sm-153 | 1 E+6 | 1 E+2 | 2 | 1 E+1 | 1 E+1 |  |  |  |  |  | 1 E+2 | 4 E+4 | 1 E+2 | 46,3 | h |
+| Sm-155 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 22,3 | m |
+| Sm-156 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 9,4 | h |
+| Eu-145 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,9 | d |
+| Eu-146 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,6 | d |
+| Eu-147 | 1 E+6 | 1 E+1 | 2 E-1 |  |  |  |  |  |  |  |  |  |  | 24,0 | d |
+| Eu-148 | 1 E+6 | 1 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 54,5 | d |
+| Eu-149 | 1 E+7 | 1 E+1 | 2 |  |  |  |  |  |  |  |  |  |  | 93,1 | d |
+| Eu-150 | 1 E+6 | 1 E-1 | 2 |  |  |  |  |  |  |  |  |  |  | 36,4 | a |
+| Eu-150m |  |  | 5 E-2 |  |  |  |  |  |  |  |  |  |  | 12,8 | h |
+| Eu-152 | 1 E+6 | 1 E-1 | 6 E-2 | 1 | 2 E-1 | 7 E-2 | 1 E+1 | 1 E+1 | 4 | 4 | 8 E-1 | 6 | 5 E-1 | 13,5 | a |
+| Eu-152m | 1 E+6 | 1 E+2 | 2 E-1 | 1 E+1 | 7 E-1 |  |  |  |  |  | 1 E+1 | 1 E+4 | 1 E+2 | 9,3 | h |
+| Eu-154 | 1 E+6 | 1 E-1 | 6 E-2 | 1 | 2 E-1 | 6 E-2 | 1 E+1 | 1 E+1 | 4 | 4 | 7 E-1 | 6 | 5 E-1 | 8,6 | a |
+| Eu-155 | 1 E+7 | 1 | 2 | 1 E+1 | 8 | 2 | 1 E+2 | 1 E+2 | 1 E+2 | 1 E+2 | 2 E+1 | 3 E+2 | 3 E+1 | 4,8 | a |
+| Eu-156 | 1 E+6 | 1 E+1 | 5 E-2 |  |  |  |  |  |  |  |  |  |  | 15,2 | d |
+| Eu-157 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 15,2 | h |
+| Eu-158 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 45,9 | m |
+| Gd-145 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 23,0 | m |
+| Gd-146+ | 1 E+6 | 1 | 3 E-2 |  |  |  |  |  |  |  |  |  |  | 48,3 | d |
+| Gd-147 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 38,1 | h |
+| Gd-148 | 1 E+4 | 1 | 4 E-1 |  |  |  |  | 3 E+1 |  | 8 |  |  |  | 74,6 | a |
+| Gd-149 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 9,3 | d |
+| Gd-151 | 1 E+7 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 124,0 | d |
+| Gd-152 | 1 E+4 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1,1 E+14 | a |
+| Gd-153 | 1 E+7 | 1 E+1 | 1 | 1 E+1 | 6 | 1 | 1 E+2 | 1 E+2 | 1 E+2 | 1 E+2 | 1 E+1 | 3 E+2 | 2 E+1 | 240,4 | d |
+| Gd-159 | 1 E+6 | 1 E+2 | 2 | 1 E+2 | 7 |  |  |  |  |  | 1 E+2 | 7 E+4 | 1 E+3 | 18,5 | h |
+| Tb-147 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,7 | h |
+| Tb-149 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,1 | h |
+| Tb-150 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,5 | h |
+| Tb-151 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 17,6 | h |
+| Tb-153 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,3 | d |
+| Tb-154 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 21,5 | h |
+| Tb-155 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 5,3 | d |
+| Tb-156 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,2 | d |
+| Tb-156n | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 5,3 | h |
+| Tb-157 | 1 E+7 | 1 E+2 | 1 E+2 |  |  |  |  |  |  |  |  |  |  | 99,0 | a |
+| Tb-158 | 1 E+6 | 1 E-1 | 9 E-2 |  |  |  |  | 2 E+1 |  | 6 |  |  |  | 180,0 | a |
+| Tb-160 | 1 E+6 | 1 | 6 E-2 | 1 | 2 E-1 | 7 E-2 | 1 E+1 | 1 E+1 | 4 | 4 | 1 | 2 E+1 | 6 E-1 | 72,3 | d |
+| Tb-161 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 6,9 | d |
+| Dy-155 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 9,9 | h |
+| Dy-157 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 8,1 | h |
+| Dy-159 | 1 E+7 | 1 E+2 | 6 |  |  |  |  |  |  |  |  |  |  | 144,4 | d |
+| Dy-165 | 1 E+6 | 1 E+3 | 3 | 1 E+2 | 1 E+1 |  |  |  |  |  | 1 E+2 | 9 E+5 | 1 E+3 | 2,3 | h |
+| Dy-166 | 1 E+6 | 1 E+2 | 1 | 1 E+1 | 5 |  |  |  |  |  | 1 E+1 | 1 E+4 | 1 E+3 | 81,6 | h |
+| Ho-155 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 48,0 | m |
+| Ho-157+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 12,6 | m |
+| Ho-159 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 33,1 | m |
+| Ho-161 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,5 | h |
+| Ho-162 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 15,0 | m |
+| Ho-162m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 67,0 | m |
+| Ho-164 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 28,6 | m |
+| Ho-164m+ | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 37,0 | m |
+| Ho-166 | 1 E+5 | 1 E+2 | 2 | 1 E+2 | 1 E+1 |  |  |  |  |  | 1 E+2 | 7 E+4 | 1 E+3 | 26,8 | h |
+| Ho-166m | 1 E+6 | 1 E-1 | 4 E-2 |  |  |  |  | 1 E+1 |  | 3 |  |  |  | 1,2 E+3 | a |
+| Ho-167+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 3,1 | h |
+| Er-161+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,2 | h |
+| Er-165 | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 10,4 | h |
+| Er-169 | 1 E+7 | 1 E+3 | 2 E+2 | 1 E+2 | 1 E+2 | 5 E+1 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+3 | 2 E+6 | 1 E+2 | 9,4 | d |
+| Er-171 | 1 E+6 | 1 E+2 | 2 E-1 | 1 E+1 | 7 E-1 |  |  |  |  |  | 1 E+1 | 2 E+4 | 1 E+2 | 7,5 | h |
+| Er-172 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 49,3 | h |
+| Tm-162 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 21,7 | m |
+| Tm-166 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 7,7 | h |
+| Tm-167+ | 1 E+6 | 1 E+2 | 6 E-1 |  |  |  |  |  |  |  |  |  |  | 9,2 | d |
+| Tm-170 | 1 E+6 | 1 E+2 | 2 E+1 | 1 E+2 | 4 E+1 | 6 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+3 | 1 E+2 | 9 E+3 | 7 E+1 | 128,6 | d |
+| Tm-171 | 1 E+8 | 1 E+3 | 3 E+2 | 1 E+2 | 5 E+2 | 6 E+1 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+4 | 1 E+3 | 6 E+4 | 7 E+2 | 1,9 | a |
+| Tm-172 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 63,6 | h |
+| Tm-173 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 8,2 | h |
+| Tm-175+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,2 | m |
+| Yb-162 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 18,9 | m |
+| Yb-166+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 56,7 | h |
+| Yb-167 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 17,5 | m |
+| Yb-169 | 1 E+7 | 1 E+1 | 3 E-1 |  |  |  |  | 2 E+2 |  | 2 E+1 |  |  |  | 32,0 | d |
+| Yb-175 | 1 E+7 | 1 E+2 | 2 | 1 E+2 | 6 |  |  |  |  |  | 1 E+2 | 1 E+4 | 1 E+3 | 4,2 | d |
+| Yb-177 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 1,9 | h |
+| Yb-178+ | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 74,0 | m |
+| Lu-169+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,4 | d |
+| Lu-170 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,0 | d |
+| Lu-171 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 8,3 | d |
+| Lu-172 | 1 E+6 | 1 E+1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 6,7 | d |
+| Lu-173 | 1 E+7 | 1 | 9 E-1 |  |  |  |  |  |  |  |  |  |  | 1,3 | a |
+| Lu-174 | 1 E+7 | 1 | 8 E-1 |  |  |  |  |  |  |  |  |  |  | 3,6 | a |
+| Lu-174m | 1 E+7 | 1 E+1 | 6 E-1 |  |  |  |  |  |  |  |  |  |  | 142,0 | d |
+| Lu-176 | 1 E+6 | 1 E-1 |  |  |  |  |  |  |  |  |  |  |  | 4,0 E+10 | a |
+| Lu-176m | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 3,6 | h |
+| Lu-177 | 1 E+7 | 1 E+2 | 2 | 1 E+2 | 9 |  |  |  |  |  | 1 E+2 | 1 E+4 | 1 E+3 | 6,6 | d |
+| Lu-177m+ | 1 E+6 | 1 E-1 |  |  |  |  |  | 3 E+1 |  | 5 |  |  |  | 160,3 | d |
+| Lu-178 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 28,4 | m |
+| Lu-178m+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 23,1 | m |
+| Lu-179 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 4,6 | h |
+| Hf-170+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 16,0 | h |
+| Hf-172+ | 1 E+6 | 1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 1,9 | a |
+| Hf-173 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 23,9 | h |
+| Hf-175 | 1 E+6 | 1 | 2 E-1 |  |  |  |  | 8 E+1 |  | 1 E+1 |  |  |  | 70,0 | d |
+| Hf-177n+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 51,4 | m |
+| Hf-178n+ | 1 E+6 | 1 E-1 |  |  |  |  |  |  |  |  |  |  |  | 31,0 | a |
+| Hf-179n | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 25,0 | d |
+| Hf-180m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,5 | h |
+| Hf-181 | 1 E+6 | 1 | 1 E-1 | 1 | 4 E-1 | 2 E-1 | 1 E+1 | 1 E+1 | 9 | 9 | 9 | 8 E+1 | 1 E+1 | 42,4 | d |
+| Hf-182+ | 1 E+6 | 1 E-1 | 5 E-2 |  |  |  |  |  |  |  |  |  |  | 9,0 E+6 | a |
+| Hf-182m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 61,5 | m |
+| Hf-183 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 64,0 | m |
+| Hf-184 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 4,1 | h |
+| Ta-172 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 36,8 | m |
+| Ta-173 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,1 | h |
+| Ta-174 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,1 | h |
+| Ta-175 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 10,5 | h |
+| Ta-176 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 8,1 | h |
+| Ta-177 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 56,4 | h |
+| Ta-178m+ | 1 E+6 | 1 E+1 | 7 E-2 |  |  |  |  |  |  |  |  |  |  | 2,4 | h |
+| Ta-179 | 1 E+7 | 1 E+1 | 6 |  |  |  |  |  |  |  |  |  |  | 558,0 | d |
+| Ta-180 | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 8,1 | h |
+| Ta-180m | 1 E+6 | 1 E-1 |  |  |  |  |  |  |  |  |  |  |  | 1,8 E+15 | a |
+| Ta-182 | 1 E+4 | 1 E-1 | 6 E-2 | 1 | 2 E-1 | 6 E-2 | 1 E+1 | 1 E+1 | 4 | 4 | 1 | 1 E+1 | 5 E-1 | 114,7 | d |
+| Ta-182n+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 15,8 | m |
+| Ta-183+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 5,1 | d |
+| Ta-184 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 8,7 | h |
+| Ta-185 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 49,0 | m |
+| Ta-186 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 10,5 | m |
+| W-176 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,5 | h |
+| W-177 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,2 | h |
+| W-178+ | 1 E+6 | 1 E+2 | 9 E-1 |  |  |  |  |  |  |  |  |  |  | 21,6 | d |
+| W-179 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 37,1 | m |
+| W-181 | 1 E+7 | 1 E+1 | 5 | 1 E+2 | 2 E+1 | 4 | 1 E+3 | 1 E+3 | 4 E+2 | 4 E+2 | 5 E+1 | 2 E+3 | 6 E+1 | 121,0 | d |
+| W-185 | 1 E+7 | 1 E+3 | 1 E+2 | 1 E+2 | 1 E+2 | 3 | 1 E+4 | 1 E+4 | 3 E+3 | 1 E+4 | 8 E+2 | 4 E+5 | 7 E+2 | 75,1 | d |
+| W-187 | 1 E+6 | 1 E+1 | 1 E-1 | 1 E+1 | 5 E-1 |  |  |  |  |  | 1 E+1 | 4 E+3 | 1 E+2 | 23,9 | h |
+| W-188+ | 1 E+5 | 1 E+1 | 1 | 1 E+2 | 2 |  | 1 E+2 | 1 E+2 | 8 E+1 | 8 E+1 | 5 E+1 | 1 E+2 |  | 69,8 | d |
+| Re-177 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 14,0 | m |
+| Re-178 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 13,2 | m |
+| Re-181 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 19,9 | h |
+| Re-182 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 64,0 | h |
+| Re-183 |  | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 70,1 | d |
+| Re-184 | 1 E+6 | 1 | 8 E-2 |  |  |  |  | 2 E+1 |  | 6 |  |  |  | 37,9 | d |
+| Re-184m | 1 E+6 | 1 E-1 | 7 E-2 |  |  |  |  |  |  |  |  |  |  | 168,0 | d |
+| Re-186 | 1 E+6 | 1 E+3 | 4 | 1 E+2 | 2 E+1 |  |  |  |  |  | 1 E+2 | 4 E+4 | 1 E+3 | 90,0 | h |
+| Re-186m+ | 1 E+7 | 1 |  |  |  |  |  |  |  |  |  |  |  | 1,9 E+5 | a |
+| Re-187 | 1 E+9 | 1 E+3 | UL |  |  |  |  |  |  |  |  |  |  | 4,4 E+10 | a |
+| Re-188 | 1 E+5 | 1 E+2 | 1 | 1 E+1 | 4 |  |  |  |  |  | 1 E+2 | 5 E+4 | 1 E+2 | 17,0 | h |
+| Re-188m | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 18,6 | m |
+| Re-189+ | 1 E+6 | 1 E+2 | 1 |  |  |  |  |  |  |  |  |  |  | 24,3 | h |
+| Os-180+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 21,5 | m |
+| Os-181 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,8 | h |
+| Os-182 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 22,1 | h |
+| Os-185 | 1 E+6 | 1 | 1 E-1 | 1 | 3 E-1 | 1 E-1 | 1 E+1 | 1 E+1 | 7 | 7 | 3 | 3 E+1 | 5 E-1 | 93,8 | d |
+| Os-189m | 1 E+7 | 1 E+4 |  |  |  |  |  |  |  |  |  |  |  | 5,8 | h |
+| Os-191+ | 1 E+7 | 1 E+2 | 2 | 1 E+1 | 7 | 2 | 1 E+2 | 1 E+2 | 1 E+2 | 1 E+2 | 1 E+1 | 3 E+3 | 9 E+1 | 15,3 | d |
+| Os-191m | 1 E+7 | 1 E+3 | 1 | 1 E+2 | 2 E+2 |  |  |  |  |  | 1 E+3 | 2 E+6 | 1 E+3 | 13,1 | h |
+| Os-193 | 1 E+6 | 1 E+2 | 1 | 1 E+1 | 4 |  |  |  |  |  | 1 E+2 | 3 E+4 | 1 E+2 | 30,1 | h |
+| Os-194+ | 1 E+5 | 1 | 7 E-1 |  |  |  |  | 2 E+2 |  | 5 E+1 |  |  |  | 6,0 | a |
+| Ir-182 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,0 | m |
+| Ir-184 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,1 | h |
+| Ir-185 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 14,4 | h |
+| Ir-186 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 16,6 | h |
+| Ir-187 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 10,5 | h |
+| Ir-188 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 41,5 | h |
+| Ir-189+ | 1 E+7 | 1 E+2 | 1 |  |  |  |  |  |  |  |  |  |  | 13,2 | d |
+| Ir-190 | 1 E+6 | 1 | 5 E-2 | 1 | 8 E-2 | 6 E-2 | 6 | 8 | 2 | 2 | 1 | 5 E+1 | 1 E+1 | 11,8 | d |
+| Ir-192 | 1 E+4 | 1 | 8 E-2 | 1 | 3 E-1 | 1 E-1 | 1 E+1 | 1 E+1 | 6 | 6 | 1 | 3 E+1 | 2 | 73,8 | d |
+| Ir-192m | 1 E+7 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 1,4 | m |
+| Ir-193m | 1 E+7 | 1 E+4 |  |  |  |  |  |  |  |  |  |  |  | 10,5 | d |
+| Ir-194 | 1 E+5 | 1 E+2 | 7 E-1 | 1 E+1 | 2 |  |  |  |  |  | 1 E+1 | 2 E+4 | 1 E+2 | 19,3 | h |
+| Ir-194n | 1 E+6 | 1 E-1 |  |  |  |  | 6 | 1 E+1 | 2 | 2 |  |  |  | 171,0 | d |
+| Ir-195 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,5 | h |
+| Ir-195m+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 3,8 | h |
+| Pt-186+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,1 | h |
+| Pt-188 | 1 E+6 | 1 E+1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 10,2 | d |
+| Pt-189 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 10,9 | h |
+| Pt-190 |  | 1 |  |  |  |  |  |  |  |  |  |  |  | 6,5 E+11 | a |
+| Pt-191+ | 1 E+6 | 1 E+1 | 3 E-1 | 1 E+1 | 1 |  |  |  |  |  | 1 E+1 | 3 E+3 | 1 E+2 | 2,8 | d |
+| Pt-193 | 1 E+7 | 1 E+1 | 3 E+3 |  |  |  |  |  |  |  |  |  |  | 50,0 | a |
+| Pt-193m | 1 E+7 | 1 E+3 | 1 E+1 | 1 E+2 | 7 E+1 |  |  |  |  |  | 1 E+2 | 1 E+5 | 1 E+3 | 4,3 | d |
+| Pt-195m | 1 E+6 | 1 E+2 | 2 |  |  |  |  |  |  |  |  |  |  | 4,1 | d |
+| Pt-197 | 1 E+6 | 1 E+3 | 4 | 1 E+2 | 2 E+1 |  |  |  |  |  | 1 E+2 | 2 E+5 | 1 E+3 | 19,9 | h |
+| Pt-197m+ | 1 E+6 | 1 E+2 | 9 E-1 | 1 E+1 | 4 |  |  |  |  |  | 1 E+1 | 5 E+5 | 1 E+2 | 95,3 | m |
+| Pt-199 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 30,8 | m |
+| Pt-200+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 12,5 | h |
+| Au-193 | 1 E+7 | 1 E+2 | 6 E-1 |  |  |  |  |  |  |  |  |  |  | 17,7 | h |
+| Au-194 | 1 E+6 | 1 E+1 | 7 E-2 |  |  |  |  |  |  |  |  |  |  | 38,0 | h |
+| Au-195 | 1 E+7 | 1 E+1 | 2 |  |  |  |  | 1 E+3 |  | 1 E+2 |  |  |  | 186,1 | d |
+| Au-196 |  | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 6,2 | d |
+| Au-198 | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 6 E-1 |  |  |  |  |  | 1 E+1 | 2 E+3 | 1 E+2 | 2,7 | d |
+| Au-198m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 2,3 | d |
+| Au-199 | 1 E+6 | 1 E+2 | 9 E-1 | 1 E+1 | 6 E-1 |  |  |  |  |  | 1 E+1 | 9 E+3 | 1 E+2 | 3,1 | d |
+| Au-200 | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 48,4 | m |
+| Au-200m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 18,7 | h |
+| Au-201 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 26,0 | m |
+| Hg-193+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 3,8 | h |
+| Hg-193m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 11,8 | h |
+| Hg-194+ | 1 E+6 | 1 E-1 | 7 E-2 |  |  |  |  |  |  |  |  |  |  | 444,0 | a |
+| Hg-195+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 9,9 | h |
+| Hg-195m+ | 1 E+6 | 1 E+2 | 2 E-1 |  |  |  |  |  |  |  |  |  |  | 41,6 | h |
+| Hg-197 | 1 E+7 | 1 E+2 | 2 | 1 E+1 | 9 |  |  |  |  |  | 1 E+2 | 3 E+4 | 1 E+2 | 64,6 | h |
+| Hg-197m+ | 1 E+6 | 1 E+2 | 7 E-1 | 1 E+1 | 4 |  |  |  |  |  | 1 E+1 | 3 E+4 | 1 E+2 | 23,8 | h |
+| Hg-203 | 1 E+5 | 1 E+1 | 3 E-1 | 1 E+1 | 1 |  | 7 E+1 | 1 E+2 | 2 E+1 | 1 E+1 | 1 E+1 | 2 E+2 | 2 | 46,6 | d |
+| Tl-194 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 33,0 | m |
+| Tl-194m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 32,8 | m |
+| Tl-195 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,2 | h |
+| Tl-197 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,8 | h |
+| Tl-198 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 5,3 | h |
+| Tl-198m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,9 | h |
+| Tl-199 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 7,4 | h |
+| Tl-200 | 1 E+6 | 1 E+1 | 5 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 1 E+3 | 1 E+1 | 26,1 | h |
+| Tl-201 | 1 E+6 | 1 E+2 | 1 | 1 E+1 | 6 |  |  |  |  |  | 1 E+1 | 1 E+4 | 1 E+2 | 73,0 | h |
+| Tl-202 | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 5 E-1 | 2 E-1 | 4 E+1 | 6 E+1 | 1 E+1 | 7 | 1 E+1 | 3 E+2 | 1 E+2 | 12,2 | d |
+| Tl-204 | 1 E+4 | 1 | 2 E+1 | 1 E+2 | 4 E+1 | 4 E-2 | 9 E+2 | 9 E+3 | 9 E+1 | 9 E+2 | 1 E+2 | 3 E+3 | 3 E+2 | 3,8 | a |
+| Pb-195m+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 15,0 | m |
+| Pb-198 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,4 | h |
+| Pb-199 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,5 | h |
+| Pb-200 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 21,5 | h |
+| Pb-201 | 1 E+6 | 1 E+1 | 9 E-2 |  |  |  |  |  |  |  |  |  |  | 9,4 | h |
+| Pb-202+ | 1 E+6 | 1 E-1 | 2 E-1 |  |  |  |  |  |  |  |  |  |  | 5,3 E+4 | a |
+| Pb-202m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,6 | h |
+| Pb-203 | 1 E+6 | 1 E+1 | 2 E-1 | 1 E+1 | 9 E-1 |  |  |  |  |  | 1 E+1 | 3 E+3 | 1 E+2 | 51,9 | h |
+| Pb-205 | 1 E+7 | 1 E+1 | UL |  |  |  |  |  |  |  |  |  |  | 1,5 E+7 | a |
+| Pb-209 | 1 E+6 | 1 E+5 |  |  |  |  |  |  |  |  |  |  |  | 3,3 | h |
+| Pb-210+ | 1 E+4 | 1 E-1 | 3 E-1 | 1 | 3 E-2 |  | 3 E+1 | 8 E+1 | 3 | 8 | 1 | 1 | 6 E-2 | 22,2 | a |
+| Pb-211+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 36,1 | m |
+| Pb-212 | 1 E+7 | 1 E+1 |  | 1 | 1 E-1 |  |  |  |  |  | 1 | 2 E+3 | 1 E+1 | 10,6 | h |
+| Pb-212+ | 1 E+5 | 1 E+1 | 5 E-2 | 1 |  |  |  |  |  |  |  |  |  | 10,6 | h |
+| Pb-214+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 26,8 | m |
+| Bi-200 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 36,4 | m |
+| Bi-201+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,8 | h |
+| Bi-202 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,7 | h |
+| Bi-203+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 11,8 | h |
+| Bi-205+ | 1 E+6 | 1 E+1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 15,3 | d |
+| Bi-206 | 1 E+5 | 1 | 2 E-2 | 1 | 7 E-2 |  |  |  |  |  | 1 | 9 E+1 | 1 E+1 | 6,2 | d |
+| Bi-207 | 1 E+6 | 1 E-1 | 5 E-2 | 1 | 2 E-1 | 5 E-2 | 1 E+1 | 1 E+1 | 3 | 1 | 5 E-1 | 5 | 6 E-1 | 31,8 | a |
+| Bi-208 |  | 1 E-2 |  |  |  |  |  |  |  |  |  |  |  | 3,7 E+5 | a |
+| Bi-210 | 1 E+6 | 1 E+3 | 8 | 1 E+2 | 9 |  |  |  |  |  | 3 E+1 | 1 E+4 | 1 E+3 | 5,0 | d |
+| Bi-210m+ | 1 E+5 | 1 E-1 | 3 E-1 |  |  |  |  |  |  |  |  |  |  | 3,0 E+6 | a |
+| Bi-212+ | 1 E+5 | 1 E+1 | 5 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 3 E+4 | 1 E+1 | 60,5 | m |
+| Bi-213+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 45,6 | m |
+| Bi-214+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 19,9 | m |
+| Po-203 | 1 E+6 | 1 E+1 |  | 1 | 1 E-1 |  |  |  |  |  | 1 | 4 E+4 | 1 E+1 | 36,7 | m |
+| Po-205 | 1 E+6 | 1 E+1 |  | 1 | 1 E-1 |  |  |  |  |  | 1 | 1 E+4 | 1 E+1 | 1,7 | h |
+| Po-206 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 8,8 | d |
+| Po-207 | 1 E+6 | 1 E+1 |  | 1 | 2 E-1 |  |  |  |  |  | 1 | 5 E+3 | 1 E+1 | 5,8 | h |
+| Po-208 | 1 E+4 | 1 |  |  |  |  |  | 5 E+1 |  | 5 |  |  |  | 2,9 | a |
+| Po-209 | 1 E+4 | 1 |  |  |  |  |  |  |  |  |  |  |  | 102,0 | a |
+| Po-210 | 1 E+4 | 1 | 6 E-2 | 1 | 4 E-2 |  | 1 E+1 | 1 E+1 | 3 | 1 E+1 | 1 | 7 | 1 | 138,4 | d |
+| At-207 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,8 | h |
+| At-211+ | 1 E+7 | 1 E+3 | 5 E-1 | 1 E+1 | 1 E+1 |  |  |  |  |  | 8 | 3 E+5 | 1 E+3 | 7,2 | h |
+| Rn-220+ | 1 E+7 | 1 E+4 |  |  |  |  |  |  |  |  |  |  |  | 55,8 | s |
+| Rn-222+ | 1 E+8 | 1 E+1 | 4 E-2 |  |  |  |  |  |  |  |  |  |  | 3,8 | d |
+| Fr-222+ | 1 E+5 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 14,2 | m |
+| Fr-223+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 21,8 | m |
+| Ra-223+ | 1 E+5 | 1 E+2 | 1 E-1 | 1 | 4 E-1 | 1 E-2 | 3 E+1 | 6 E+1 | 1 E+1 | 2 E+1 | 1 | 3 E+2 | 5 E-1 | 11,4 | d |
+| Ra-224+ | 1 E+5 | 1 E+1 | 5 E-2 | 1 | 1 E-1 |  |  |  |  |  | 1 | 3 E+2 | 1 E+1 | 3,6 | d |
+| Ra-225 | 1 E+5 | 1 E+1 | 1 E-1 | 1 E-1 | 2 E-1 |  | 5 E+1 | 9 E+1 | 1 E+1 | 3 E+1 | 1 E-1 | 8 E+1 | 4 E-1 | 14,8 | d |
+| Ra-226+ | 1 E+4 | 1 E-2 | 4 E-2 | 1 | 3 E-2 |  | 4 E-1 | 5 | 4 E-2 | 5 E-1 | 5 E-1 | 9 E-1 | 5 E-2 | 1,6 E+3 | a |
+| Ra-227 | 1 E+6 | 1 E+2 |  | 1 E+1 | 1 |  |  |  |  |  | 1 E+1 | 3 E+5 | 1 E+2 | 42,2 | m |
+| Ra-228+ | 1 E+5 | 1 E-1 | 3 E-2 | 1 | 1 E-1 |  | 5 | 8 | 2 | 2 | 4 E-1 | 4 | 7 E-1 | 5,8 | a |
+| Ac-224+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,8 | h |
+| Ac-225+ | 1 E+4 | 1 E+1 | 9 E-2 |  |  |  |  | 7 E+1 |  | 2 E+1 |  |  |  | 10,0 | d |
+| Ac-226+ | 1 E+5 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 29,4 | h |
+| Ac-227+ | 1 E+3 | 1 E-2 | 4 E-2 | 1 |  |  | 1 E-1 | 1 E-1 | 1 E-1 | 1 E-1 |  |  | 3 E-2 | 21,8 | a |
+| Ac-228 | 1 E+6 | 1 E+1 | 3 E-2 | 1 | 2 E-1 |  |  |  |  |  | 1 | 7 E+3 | 1 E+1 | 6,2 | h |
+| Th-226+ | 1 E+7 | 1 E+3 |  | 1 E+1 | 3 E+1 |  |  |  |  |  | 1 E+2 | 1 E+7 | 1 E+3 | 30,6 | m |
+| Th-227 | 1 E+4 | 1 E+1 | 8 E-2 | 1 E-1 | 2 E-1 |  | 1 E+1 | 1 E+1 | 7 | 1 E+1 | 1 E-1 | 6 E+1 | 3 E-1 | 18,7 | d |
+| Th-228+ | 1 E+4 | 1 E-1 | 4 E-2 | 1 E-1 | 7 E-2 |  | 1 | 1 | 1 | 1 | 1 E-1 | 3 | 4 E-1 | 1,9 | a |
+| Th-229+ | 1 E+3 | 1 E-1 | 1 E-2 | 1 E-1 | 2 E-2 |  | 1 | 1 | 1 | 1 | 1 E-1 | 9 E-1 | 1 E-1 | 7,3 E+3 | a |
+| Th-230 | 1 E+4 | 1 E-1 | 7 E-2 | 1 E-1 | 5 E-2 |  | 5 E-1 | 1 | 5 E-2 | 3 E-1 | 1 E-1 | 3 | 3 E-1 | 7,5 E+4 | a |
+| Th-231 | 1 E+7 | 1 E+3 | 1 E+1 | 1 E+2 | 4 E+1 |  |  |  |  |  | 1 E+2 | 3 E+5 | 1 E+3 | 25,5 | h |
+| Th-232 | 1 E+4 | 1 E+1 |  | 1 E-1 | 3 E-2 |  | 7 E-1 | 5 | 7 E-2 | 7 E-1 | 1 E-1 | 1 | 3 E-1 | 1,4 E+10 | a |
+| Th-232+ | 1 E+3 | 1 E-2 | UL | 1 E-1 |  |  | 7 E-1 | 1 | 7 E-2 | 1 E-1 |  |  | 1 E-1 | 1,4 E+10 | a |
+| Th-234+ | 1 E+5 | 1 E+2 | 2 | 1 E+2 | 1 E+1 |  | 9 E+2 | 1 E+3 | 3 E+2 | 3 E+2 | 1 E+2 | 4 E+3 | 1 E+1 | 24,1 | d |
+| Pa-227+ | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 38,3 | m |
+| Pa-228+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 22,0 | h |
+| Pa-230+ | 1 E+6 | 1 E+1 | 1 E-1 | 1 | 4 E-1 | 1 E-1 | 1 E+1 | 1 E+1 | 8 | 8 | 1 E+1 | 2 E+2 | 1 E+1 | 17,4 | d |
+| Pa-231 | 1 E+3 | 1 E-2 | 6 E-2 | 1 E-2 | 4 E-3 |  | 1 E-1 | 1 | 1 E-2 | 1 E-1 | 1 E-2 | 1 E-1 | 2 E-1 | 3,3 E+4 | a |
+| Pa-232 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,3 | d |
+| Pa-233 | 1 E+7 | 1 E+1 | 4 E-1 | 1 E+1 | 1 | 4 E-1 | 8 E+1 | 1 E+2 | 2 E+1 | 2 E+1 | 1 E+1 | 4 E+2 | 6 E+1 | 27,0 | d |
+| Pa-234 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 6,8 | h |
+| U-230+ | 1 E+5 | 1 E+1 | 4 E-2 | 1 E-1 | 2 E-1 |  | 1 E+1 | 1 E+1 | 9 | 1 E+1 | 1 E-1 | 8 E+1 | 9 E-1 | 20,8 | d |
+| U-231 | 1 E+7 | 1 E+2 |  | 1 E+1 | 6 |  |  |  |  |  | 1 E+1 | 1 E+4 | 1 E+2 | 4,2 | d |
+| U-232+ | 1 E+3 | 1 E-1 | 6 E-2 | 1 E-1 | 5 E-2 |  | 1 | 1 | 5 E-1 | 1 | 1 E-1 | 1 | 3 E-1 | 69,8 | a |
+| U-233 | 1 E+4 | 1 | 7 E-2 | 1 | 3 E-1 |  | 5 | 1 E+1 | 5 E-1 | 4 | 1 | 1 E+1 | 3 | 1,6 E+5 | a |
+| U-234 | 1 E+4 | 1 | 1 E-1 | 1 | 4 E-1 |  | 6 | 1 E+1 | 6 E-1 | 2 | 1 | 1 E+1 | 2 | 2,5 E+5 | a |
+| U-235+ | 1 E+4 | 1 | 8 E-5 | 1 | 3 E-1 |  | 3 | 4 | 3 E-1 | 4 E-1 | 1 | 1 E+1 | 8 E-1 | 7,0 E+8 | a |
+| U-236 | 1 E+4 | 1 E+1 | 2 E-1 | 1 | 4 E-1 |  | 6 | 1 E+1 | 6 E-1 | 6 | 2 | 1 E+1 | 3 | 2,4 E+7 | a |
+| U-237 | 1 E+6 | 1 E+2 |  | 1 E+1 | 3 |  |  |  |  |  | 1 E+1 | 3 E+3 | 1 E+2 | 6,8 | d |
+| U-238+ | 1 E+4 | 1 | UL | 1 | 4 E-1 |  | 6 | 1 E+1 | 6 E-1 | 5 | 2 | 1 E+1 | 2 | 4,5 E+9 | a |
+| U-239 | 1 E+6 | 1 E+2 |  | 1 E+2 | 9 |  |  |  |  |  | 1 E+2 | 4 E+6 | 1 E+2 | 23,5 | m |
+| U-240+ | 1 E+6 | 1 E+2 |  | 1 E+1 | 7 E-1 |  |  |  |  |  | 1 E+1 | 9 E+3 | 1 E+3 | 14,1 | h |
+| Np-232 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 14,7 | m |
+| Np-233 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 36,2 | m |
+| Np-234 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 4,4 | d |
+| Np-235 | 1 E+7 | 1 E+2 | 1 E+2 |  |  |  |  |  |  |  |  |  |  | 395,9 | d |
+| Np-236 | 1 E+5 | 1 | 7 E-3 |  |  |  |  |  |  |  |  |  |  | 1,5 E+5 | a |
+| Np-236m | 1 E+7 | 1 E+3 | 8 E-1 |  |  |  |  |  |  |  |  |  |  | 22,5 | h |
+| Np-237+ | 1 E+3 | 1 | 7 E-2 | 1 E-1 | 1 E-1 |  | 1 | 1 | 1 E-1 | 1 | 1 E-1 | 5 | 6 E-1 | 2,1 E+6 | a |
+| Np-238 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,1 | d |
+| Np-239 | 1 E+7 | 1 E+2 | 5 E-1 | 1 E+1 | 2 |  |  |  |  |  | 1 E+1 | 6 E+3 | 1 E+2 | 2,4 | d |
+| Np-240 | 1 E+6 | 1 E+1 |  | 1 | 2 E-1 |  |  |  |  |  | 1 | 4 E+4 | 1 E+1 | 65,0 | m |
+| Pu-234 | 1 E+7 | 1 E+2 |  | 1 E+1 | 4 |  |  |  |  |  | 1 E+1 | 8 E+4 | 1 E+2 | 8,8 | h |
+| Pu-235 | 1 E+7 | 1 E+2 |  | 1 E+1 | 3 |  |  |  |  |  | 1 E+1 | 1 E+6 | 1 E+2 | 25,3 | m |
+| Pu-236 | 1 E+4 | 1 | 1 E-1 | 1 E-1 | 2 E-1 | 1 E-1 | 1 E+1 | 1 E+1 | 6 | 1 E+1 | 1 E-1 | 7 | 7 E-1 | 2,9 | a |
+| Pu-237 | 1 E+7 | 1 E+2 | 2 | 1 E+2 | 9 | 2 | 5 E+2 | 1 E+3 | 1 E+2 | 1 E+2 | 1 E+2 | 2 E+3 | 5 E+2 | 45,3 | d |
+| Pu-238 | 1 E+4 | 1 E-1 | 6 E-2 | 1 E-1 | 8 E-2 | 6 E-2 | 1 | 1 | 1 | 1 | 1 E-1 | 3 | 3 E-1 | 87,7 | a |
+| Pu-239+ | 1 E+4 | 1 E-1 | 6 E-2 | 1 E-1 | 8 E-2 | 4 E-2 | 1 | 1 | 5 E-1 | 1 | 1 E-1 | 2 | 2 E-1 | 2,4 E+4 | a |
+| Pu-240 | 1 E+3 | 1 E-1 | 6 E-2 | 1 E-1 | 8 E-2 | 4 E-2 | 1 | 1 | 6 E-1 | 1 | 1 E-1 | 2 | 2 E-1 | 6,6 E+3 | a |
+| Pu-241+ | 1 E+5 | 1 E+1 | 3 | 1 E+1 | 2 | 4 | 1 E+2 | 1 E+2 | 4 E+1 | 1 E+2 | 1 E+1 | 9 E+1 | 1 E+1 | 14,3 | a |
+| Pu-242 | 1 E+4 | 1 E-1 | 7 E-2 | 1 E-1 | 4 E-2 | 4 E-2 | 1 | 1 | 5 E-1 | 1 | 1 E-1 | 2 | 3 E-1 | 3,7 E+5 | a |
+| Pu-243 | 1 E+7 | 1 E+3 |  | 1 E+2 | 2 E+1 |  |  |  |  |  | 1 E+2 | 7 E+5 | 1 E+3 | 5,0 | h |
+| Pu-244+ | 1 E+4 | 1 E-1 | 3 E-4 | 1 E-1 | 4 E-2 | 4 E-2 | 1 | 1 | 3 E-1 | 1 | 1 E-1 | 3 | 3 E-1 | 8,0 E+7 | a |
+| Pu-245+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 10,5 | h |
+| Pu-246+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 10,9 | d |
+| Am-237+ | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 73,0 | m |
+| Am-238 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,6 | h |
+| Am-239 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 11,9 | h |
+| Am-240 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 50,8 | h |
+| Am-241 | 1 E+4 | 1 E-1 | 6 E-2 | 1 E-1 | 5 E-2 | 6 E-2 | 1 | 1 | 1 | 1 | 1 E-1 | 3 | 3 E-1 | 432,8 | a |
+| Am-242 | 1 E+6 | 1 E+3 |  | 1 E+2 | 3 E+1 |  |  |  |  |  | 1 E+2 | 3 E+5 | 1 E+3 | 16,0 | h |
+| Am-242m+ | 1 E+4 | 1 E-1 | 3 E-1 | 1 E-1 | 9 E-2 | 7 E-2 | 1 | 1 | 1 | 1 | 1 E-1 | 3 | 3 E-1 | 141,0 | a |
+| Am-243+ | 1 E+3 | 1 E-1 | 2 E-1 | 1 E-1 | 9 E-2 | 5 E-2 | 1 | 1 | 9 E-1 | 1 | 1 E-1 | 3 | 3 E-1 | 7,4 E+3 | a |
+| Am-244 | 1 E+6 | 1 E+1 | 9 E-2 |  |  |  |  |  |  |  |  |  |  | 10,1 | h |
+| Am-244m | 1 E+7 | 1 E+4 |  |  |  |  |  |  |  |  |  |  |  | 26,0 | m |
+| Am-245 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 2,1 | h |
+| Am-246 | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 39,0 | m |
+| Am-246m | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 25,0 | m |
+| Cm-238+ | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 2,4 | h |
+| Cm-240 | 1 E+5 | 1 E+2 | 3 E-1 |  |  |  |  |  |  |  |  |  |  | 27,0 | d |
+| Cm-241 | 1 E+6 | 1 E+1 | 1 E-1 |  |  |  |  |  |  |  |  |  |  | 32,8 | d |
+| Cm-242 | 1 E+5 | 1 E+1 | 4 E-2 | 1 | 7 E-1 | 4 E-1 | 8 E+1 | 1 E+2 | 2 E+1 | 5 E+1 | 1 | 4 E+1 | 5 | 162,9 | d |
+| Cm-243 | 1 E+4 | 1 | 2 E-1 | 1 E-1 | 1 E-1 | 7 E-2 | 1 | 1 | 1 | 1 | 1 E-1 | 4 | 4 E-1 | 30,0 | a |
+| Cm-244 | 1 E+4 | 1 | 5 E-2 | 1 E-1 | 8 E-2 | 8 E-2 | 1 E+1 | 1 E+1 | 5 | 1 E+1 | 1 E-1 | 5 | 5 E-1 | 18,0 | a |
+| Cm-245 | 1 E+3 | 1 E-1 | 9 E-2 | 1 E-1 | 4 E-2 | 5 E-2 | 1 | 1 | 6 E-1 | 1 | 1 E-1 | 2 | 3 E-1 | 8,5 E+3 | a |
+| Cm-246 | 1 E+3 | 1 E-1 | 2 E-1 | 1 E-1 | 5 E-2 | 5 E-2 | 1 | 1 | 1 | 1 | 1 E-1 | 3 | 3 E-1 | 4,7 E+3 | a |
+| Cm-247+ | 1 E+4 | 1 E-1 | 1 E-3 | 1 E-1 | 1 E-1 | 4 E-2 | 1 | 1 | 3 E-1 | 1 | 1 E-1 | 3 | 3 E-1 | 1,6 E+7 | a |
+| Cm-248 | 1 E+3 | 1 E-1 | 5 E-3 | 1 E-2 | 3 E-2 | 1 E-2 | 1 | 1 | 2 E-1 | 1 | 1 E-1 | 1 | 8 E-2 | 3,4 E+5 | a |
+| Cm-249 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 64,2 | m |
+| Cm-250+ | 1 E+3 | 1 E-2 |  |  |  |  |  |  |  |  |  |  |  | 8,0 E+3 | a |
+| Bk-245 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 4,9 | d |
+| Bk-246+ | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 1,8 | d |
+| Bk-247 | 1 E+4 | 1 E-1 | 8 E-2 |  |  |  |  |  |  |  |  |  |  | 1,4 E+3 | a |
+| Bk-249+ | 1 E+6 | 1 E+2 | 1 E+1 | 1 E+1 | 2 E+1 |  | 9 E+2 | 1 E+3 | 3 E+2 | 7 E+2 | 8 E+1 | 1 E+3 | 2 E+2 | 320,0 | d |
+| Bk-250 | 1 E+6 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 3,2 | h |
+| Cf-244 | 1 E+7 | 1 E+4 |  |  |  |  |  |  |  |  |  |  |  | 19,4 | m |
+| Cf-246 | 1 E+6 | 1 E+3 |  | 1 E+1 |  |  |  |  |  |  | 1 E+1 | 4 E+4 | 1 E+3 | 35,7 | h |
+| Cf-248 | 1 E+4 | 1 | 1 E-1 | 1 | 4 E-1 |  | 1 E+1 | 1 E+1 | 1 E+1 | 1 E+1 | 1 | 2 E+1 | 3 | 333,5 | d |
+| Cf-249 | 1 E+3 | 1 E-1 | 1 E-1 | 1 E-1 | 6 E-2 |  | 1 | 1 | 1 | 1 | 1 E-1 | 2 | 4 E-1 | 351,0 | a |
+| Cf-250 | 1 E+4 | 1 | 1 E-1 | 1 E-1 | 1 E-1 |  | 1 E+1 | 1 E+1 | 4 | 8 | 1 E-1 | 4 | 9 E-1 | 13,1 | a |
+| Cf-251 | 1 E+3 | 1 E-1 | 1 E-1 | 1 E-1 | 5 E-2 |  | 1 | 1 | 1 | 1 | 1 E-1 | 2 | 4 E-1 | 898,0 | a |
+| Cf-252 | 1 E+4 | 1 | 2 E-2 | 1 E-1 | 2 E-1 |  | 1 E+1 | 1 E+1 | 7 | 1 E+1 | 1 E-1 | 7 | 1 | 2,6 | a |
+| Cf-253+ | 1 E+5 | 1 E+2 | 4 E-1 | 1 | 1 E-1 |  | 1 E+2 | 1 E+2 | 7 E+1 | 1 E+2 | 9 | 1 E+3 | 4 E+1 | 17,8 | d |
+| Cf-254 | 1 E+3 | 1 | 3 E-4 | 1 E-1 | 1 E-1 |  | 1 | 1 | 1 | 1 | 1 E-1 | 1 E+1 | 7 E-1 | 60,5 | d |
+| Es-250 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 8,6 | h |
+| Es-251 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 33,0 | h |
+| Es-253 | 1 E+5 | 1 E+2 |  | 1 | 1 |  | 1 E+2 | 1 E+2 | 5 E+1 | 1 E+2 | 1 | 4 E+2 | 8 | 20,5 | d |
+| Es-254+ | 1 E+4 | 1 E-1 |  | 1 | 3 E-1 |  | 1 E+1 | 1 E+1 | 4 | 5 | 1 | 1 E+1 | 3 | 275,7 | d |
+| Es-254m+ | 1 E+6 | 1 E+1 |  | 1 | 4 E-1 |  |  |  |  |  | 2 | 2 E+3 | 1 E+2 | 39,3 | h |
+| Fm-252 | 1 E+6 | 1 E+3 |  |  |  |  |  |  |  |  |  |  |  | 25,4 | h |
+| Fm-253 | 1 E+6 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 3,0 | d |
+| Fm-254 | 1 E+7 | 1 E+4 |  | 1 E+2 | 3 E+1 |  |  |  |  |  | 1 E+2 | 2 E+6 | 1 E+4 | 3,2 | h |
+| Fm-255 | 1 E+6 | 1 E+2 |  | 1 E+1 | 1 E+1 |  |  |  |  |  | 1 E+1 | 9 E+4 | 1 E+4 | 20,1 | h |
+| Fm-257 | 1 E+5 | 1 |  |  |  |  |  |  |  |  |  |  |  | 100,5 | d |
+| Md-257 | 1 E+7 | 1 E+2 |  |  |  |  |  |  |  |  |  |  |  | 5,5 | h |
+| Md-258+ | 1 E+5 | 1 E+1 |  |  |  |  |  |  |  |  |  |  |  | 51,5 | d |
+
+Tabelle 2
+
+Liste der Radionuklide und der bei der Berechnung berücksichtigten Tochternuklide
+
+| Mutternuklid | Tochternuklide |
+| --- | --- |
+| Mg-28+ | Al-28 |
+| Si-32+ | P-32 |
+| Ca-45+ | Sc-45m |
+| Sc-44m+ | Sc-44 |
+| Ti-44+ | Sc-44 |
+| Fe-52+ | Mn-52m |
+| Fe-60+ | Co-60, Co-60m |
+| Co-62m+ | Co-62 |
+| Ni-66+ | Cu-66 |
+| Zn-62+ | Cu-62 |
+| Zn-69m+ | Zn-69 |
+| Zn-72+ | Ga-72, Ga-72m |
+| Ga-73+ | Ge-73m |
+| Ge-68+ | Ga-68 |
+| As-73+ | Ge-73m |
+| Se-81m+ | Se-81 |
+| Br-80m+ | Br-80 |
+| Br-83+ | Kr-83m |
+| Kr-88+ | Rb-88 |
+| Rb-81+ | Kr-81m |
+| Rb-81m+ | Kr-81m |
+| Rb-83+ | Kr-83m |
+| Sr-80+ | Rb-80 |
+| Sr-82+ | Rb-82 |
+| Sr-89+ | Y-89m |
+| Sr-90+ | Y-90 |
+| Sr-91+ | Y-91m |
+| Y-87+ | Sr-87m |
+| Zr-86+ | Y-86, Y-86m |
+| Zr-89+ | Y-89m |
+| Zr-95+ | Nb-95m |
+| Zr-97+ | Nb-97, Nb-97m |
+| Nb-89+ | Zr-89m |
+| Nb-90+ | Zr-90m |
+| Mo-90+ | Nb-90m, Nb-90n |
+| Mo-99+ | Tc-99m |
+| Mo-101+ | Tc-101 |
+| Tc-95m+ | Tc-95 |
+| Ru-103+ | Rh-103m |
+| Ru-105+ | Rh-105m |
+| Ru-106+ | Rh-106 |
+| Pd-100+ | Rh-100 |
+| Pd-103+ | Rh-103m |
+| Pd-109+ | Ag-109m |
+| Ag-108m+ | Ag-108 |
+| Ag-110m+ | Ag-110 |
+| Cd-104+ | Ag-104m |
+| Cd-107+ | Ag-107m |
+| Cd-109+ | Ag-109m |
+| Cd-115+ | In-115m |
+| Cd-115m+ | In-115m |
+| Cd-117+ | In-117, In-117m |
+| Cd-117m+ | In-117, In-117m |
+| In-111+ | Cd-111m |
+| In-114m+ | In-114 |
+| In-117m+ | In-117 |
+| In-119m+ | In-119 |
+| Sn-110+ | In-110m |
+| Sn-111+ | In-111m |
+| Sn-113+ | In-113m |
+| Sn-121m+ | Sn-121 |
+| Sn-126+ | Sb-126, Sb-126m, Sb-126n |
+| Sn-128+ | Sb-128m |
+| Sb-125+ | Te-125m |
+| Sb-127+ | Te-127 |
+| Sb-129+ | Te-129 |
+| Te-116+ | Sb-116 |
+| Te-127m+ | Te-127 |
+| Te-129m+ | Te-129 |
+| Te-131m+ | Te-131 |
+| Te-132+ | I-132 |
+| Te-133m+ | Te-133 |
+| I-135+ | Xe-135m |
+| Xe-122+ | I-122 |
+| Cs-137+ | Ba-137m |
+| Ba-126+ | Cs-126 |
+| Ba-128+ | Cs-128 |
+| Ce-134+ | La-134 |
+| Ce-137m+ | Ce-137 |
+| Ce-144+ | Pr-144, Pr-144m |
+| Pr-139+ | Ce-139m |
+| Nd-136+ | Pr-136 |
+| Nd-138+ | Pr-138 |
+| Nd-139m+ | Ce-139m, Pr-139, Nd-139 |
+| Nd-140+ | Pr-140 |
+| Pm-141+ | Nd-141m |
+| Sm-141m+ | Nd-141m, Pm-141, Sm-141 |
+| Sm-142+ | Pm-142 |
+| Gd-146+ | Eu-146 |
+| Ho-157+ | Dy-157m |
+| Ho-162m+ | Ho-162 |
+| Ho-164m+ | Ho-164 |
+| Ho-167+ | Er-167m |
+| Er-161+ | Ho-161, Ho-161m |
+| Tm-167+ | Er-167m |
+| Tm-175+ | Yb-175m |
+| Yb-166+ | Tm-166, Tm-166m |
+| Yb-178+ | Lu-178 |
+| Lu-169+ | Yb-169m |
+| Lu-177m+ | Lu-177, Hf-177m |
+| Lu-178m+ | Hf-178m |
+| Hf-170+ | Lu-170m |
+| Hf-172+ | Lu-172, Lu-172m |
+| Hf-177n+ | Hf-177m |
+| Hf-178n+ | Hf-178m |
+| Hf-182+ | Ta-182 |
+| Hf-182m+ | Ta-182m, Ta-182n |
+| Ta-178m+ | Hf-178m |
+| Ta-182n+ | Ta-182m |
+| Ta-183+ | W-183m |
+| W-178+ | Ta-178 |
+| W-188+ | Re-188 |
+| Re-186m+ | Re-186 |
+| Re-189+ | Os-189m |
+| Os-180+ | Re-180 |
+| Os-191+ | Ir-191m |
+| Os-194+ | Ir-194 |
+| Ir-189+ | Os-189m |
+| Ir-195m+ | Ir-195 |
+| Pt-186+ | Ir-186m |
+| Pt-191+ | Ir-191m |
+| Pt-197m+ | Au-197m |
+| Pt-200+ | Au-200 |
+| Au-200m+ | Au-200 |
+| Hg-193+ | Au-193m |
+| Hg-193m+ | Au-193m, Hg-193 |
+| Hg-194+ | Au-194 |
+| Hg-195+ | Au-195m |
+| Hg-195m+ | Au-195m, Hg-195 |
+| Hg-197m+ | Au-197m |
+| Pb-195m+ | Tl-195m |
+| Pb-202+ | Tl-202 |
+| Pb-210+ | Hg-206, Tl-206, Bi-210, Po-210 |
+| Pb-211+ | Tl-207, Bi-211, Po-211 |
+| Pb-212+ | Tl-208, Bi-212, Po-212 |
+| Pb-214+ | Tl-210, Bi-214, Po-214 |
+| Bi-201+ | Tl-197m, Pb-201m |
+| Bi-203+ | Tl-199, Tl-199m, Pb-203m |
+| Bi-205+ | Pb-205m |
+| Bi-210m+ | Tl-206 |
+| Bi-212+ | Tl-208, Po-212 |
+| Bi-213+ | Tl-209, Po-213 |
+| Bi-214+ | Tl-210, Po-214 |
+| At-211+ | Po-211 |
+| Rn-220+ | Po-216 |
+| Rn-222+ | Tl-210, Pb-209, Pb-214, Bi-214, Po-214, Po-218, At-218, Rn-218 |
+| Fr-222+ | Po-214, Rn-218, Ra-222 |
+| Fr-223+ | Tl-207, Bi-211, Bi-215, Po-211, Po-215, At-215, At-219, Rn-219 |
+| Ra-223+ | Tl-207, Pb-211, Bi-211, Po-211, Po-215, At-215, Rn-219 |
+| Ra-224+ | Tl-208, Pb-212, Bi-212, Po-212, Po-216, Rn-220 |
+| Ra-226+ | Tl-210, Pb-209, Pb-214, Bi-214, Po-214, Po-218, At-218, Rn-218, Rn-222 |
+| Ra-228+ | Ac-228 |
+| Ac-224+ | Tl-208, Bi-212, Po-212, At-216, Rn-216, Fr-220, Ra-220 |
+| Ac-225+ | Tl-209, Pb-209, Bi-213, Po-213, At-217, Rn-217, Fr-221 |
+| Ac-226+ | Po-214, Rn-218, Fr-222, Ra-222, Th-226 |
+| Ac-227+ | Tl-207, Pb-211, Bi-211, Bi-215, Po-211, Po-215, At-215, At-219, Rn-219, Fr-223, Ra-223, Th-227 |
+| Th-226+ | Po-214, Rn-218, Ra-222 |
+| Th-228+ | Tl-208, Pb-212, Bi-212, Po-212, Po-216, Rn-220, Ra-224 |
+| Th-229+ | Tl-209, Pb-209, Bi-213, Po-213, At-217, Rn-217, Fr-221, Ra-225, Ac-225 |
+| Th-232+ | Tl-208, Pb-212, Bi-212, Po-212, Po-216, Rn-220, Ra-224, Ra-228, Ac-228, Th-228 |
+| Th-234+ | Pa-234, Pa-234m |
+| Pa-227+ | Tl-207, Bi-211, Po-211, At-215, Fr-219, Ac-223 |
+| Pa-228+ | Tl-208, Bi-212, Po-212, At-216, Rn-216, Fr-220, Ra-220, Ac-224 |
+| Pa-230+ | Po-214, Rn-218, Fr-222, Ra-222, Ac-226, Th-226 |
+| U-230+ | Po-214, Rn-218, Ra-222, Th-226 |
+| U-232+ | Tl-208, Pb-212, Bi-212, Po-212, Po-216, Rn-220, Ra-224, Th-228 |
+| U-235+ | Th-231 |
+| U-238+ | Th-234, Pa-234, Pa-234m |
+| U-240+ | Np-240 |
+| Np-237+ | Pa-233 |
+| Pu-239+ | U-235m |
+| Pu-241+ | U-237 |
+| Pu-244+ | U-240, Np-240 |
+| Pu-245+ | Am-245 |
+| Pu-246+ | Am-246m |
+| Am-237+ | Np-233, Pu-237m |
+| Am-242m+ | Np-238, Am-242, Cm-242 |
+| Am-243+ | Np-239 |
+| Cm-238+ | Am-238 |
+| Cm-247+ | Pu-243 |
+| Cm-250+ | Pu-246, Am-246m |
+| Bk-246+ | Am-242, Am-242n |
+| Bk-249+ | Am-245 |
+| Cf-253+ | Cm-249 |
+| Es-254+ | Bk-250 |
+| Es-254m+ | Bk-250, Fm-254 |
+| Md-258+ | Fm-254, Fm-258, No-258 |
 
 > (+++ Anlage 4 Tabelle 1 Spalte 4: Zur Anwendung vgl. § 83 +++)
 
-### Anlage 5 — (zu § 27 und Anlage 7)
+### Anlage 5 — (zu § 27 und Anlage 7) Überwachungsgrenzen sowie Verwertungs- und Beseitigungswege für die Bestimmung der Überwachungsbedürftigkeit von Rückständen
 
-1. Bei der Verwertung oder Beseitigung von Rückständen gilt für repräsentativ ermittelte Werte CU238max und CTh232max der größten spezifischen Aktivitäten der Radionuklide der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe in Becquerel durch Gramm (Bq/g), jeweils bezogen auf Trockenmasse, die folgende Summenformel: CU238max + CTh232max≤ C mit der Überwachungsgrenze C = 1 Bq/g. Für Stoffe, für die keine Trockenmasse bestimmt werden kann, insbesondere für Öle, ist ein geeignetes Verfahren zur Bestimmung der spezifischen Aktivitäten anzuwenden.
+(Fundstelle: BGBl. I 2018, 2125 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-2. Abweichend von Nummer 1 gilt CU238max + CTh232max≤ 0,5 Bq/g, wenn a)im Einzugsbereich eines nutzbaren Grundwasserleiters im Kalenderjahr mehr als 5 000 Megagramm Rückstände deponiert werden oderb)bei Baustoffen bei der Verwertung im Straßen-, Wege-, Landschafts- oder Wasserbau im Bereich von Sport- und Spielplätzen oder in sonstigen Bereichen mehr als 50 Prozent Rückstände zugesetzt werden. im Einzugsbereich eines nutzbaren Grundwasserleiters im Kalenderjahr mehr als 5 000 Megagramm Rückstände deponiert werden oder bei Baustoffen bei der Verwertung im Straßen-, Wege-, Landschafts- oder Wasserbau im Bereich von Sport- und Spielplätzen oder in sonstigen Bereichen mehr als 50 Prozent Rückstände zugesetzt werden. Satz 1 gilt nicht für die Verwertung von Schlacken im Straßen-, Wege-, Landschafts- oder Wasserbau in sonstigen Bereichen.
+1. Bei der Verwertung oder Beseitigung von Rückständen gilt für repräsentativ ermittelte Werte CU238max und CTh232max der größten spezifischen Aktivitäten der Radionuklide der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe in Becquerel durch Gramm (Bq/g), jeweils bezogen auf Trockenmasse, die folgende Summenformel:
+
+CU238max + CTh232max≤ C mit der Überwachungsgrenze C = 1 Bq/g.
+
+Für Stoffe, für die keine Trockenmasse bestimmt werden kann, insbesondere für Öle, ist ein geeignetes Verfahren zur Bestimmung der spezifischen Aktivitäten anzuwenden.
+
+2. Abweichend von Nummer 1 gilt CU238max + CTh232max≤ 0,5 Bq/g, wenn
+
+a) im Einzugsbereich eines nutzbaren Grundwasserleiters im Kalenderjahr mehr als 5 000 Megagramm Rückstände deponiert werden oder
+
+b) bei Baustoffen bei der Verwertung im Straßen-, Wege-, Landschafts- oder Wasserbau im Bereich von Sport- und Spielplätzen oder in sonstigen Bereichen mehr als 50 Prozent Rückstände zugesetzt werden.
+
+Satz 1 gilt nicht für die Verwertung von Schlacken im Straßen-, Wege-, Landschafts- oder Wasserbau in sonstigen Bereichen.
 
 3. Abweichend von Nummer 1 gilt CU238max + CTh232max≤ 5 Bq/g bei der untertägigen Verwertung oder Deponierung von Rückständen.
 
-4. Ist die größte spezifische Aktivität der Radionuklide des Pb-210 und seiner relevanten Folgeprodukte Bi-210 und Po-210 gegenüber der größten spezifischen Aktivität der übrigen Radionuklide der U-238-Zerfallsreihe um einen Faktor A größer 5 erhöht, so gilt abweichend von den Nummern 1 bis 3: R ∙ CU238max + CTh232max≤ C. Der Faktor R nimmt bei der übertägigen Verwertung oder Beseitigung den Wert 0,5 an. Für die untertägige Verwertung oder Beseitigung ist der Faktor R aus der folgenden Tabelle zu entnehmen.Faktor AFaktor R5 < A ≤ 100,310 < A ≤ 200,220 < A0,1
+4. Ist die größte spezifische Aktivität der Radionuklide des Pb-210 und seiner relevanten Folgeprodukte Bi-210 und Po-210 gegenüber der größten spezifischen Aktivität der übrigen Radionuklide der U-238-Zerfallsreihe um einen Faktor A größer 5 erhöht, so gilt abweichend von den Nummern 1 bis 3: R ∙ CU238max + CTh232max≤ C. Der Faktor R nimmt bei der übertägigen Verwertung oder Beseitigung den Wert 0,5 an. Für die untertägige Verwertung oder Beseitigung ist der Faktor R aus der folgenden Tabelle zu entnehmen.
+
+| Faktor A | Faktor R |
+| --- | --- |
+| 5 < A ≤ 10 | 0,3 |
+| 10 < A ≤ 20 | 0,2 |
+| 20 < A | 0,1 |
 
 5. Abweichend von den Nummern 1 und 2 gelten die Bedingungen CU238max≤ 0,2 Bq/g und CTh232max≤ 0,2 Bq/g, wenn bei der Deponierung oder Verwertung im Straßen-, Wege- oder Landschaftsbau, auch im Bereich von Sport- und Spielplätzen, im Einzugsbereich eines nutzbaren Grundwasserleiters eine Fläche von mehr als 1 Hektar mit Nebengestein belegt wird.
 
-### Anlage 6 — (zu den §§ 28, 100, 101)
+Expositionen durch Radionuklide der U-235-Zerfallsreihe sind in der U-238-Zerfallsreihe berücksichtigt und müssen nicht gesondert betrachtet werden. Liegt zudem die spezifische Aktivität für jedes Radionuklid der U-238-Zerfallsreihe oder der Th-232-Zerfallsreihe unter 0,2 Bq/g, bleibt die jeweilige Nuklidkette unberücksichtigt.
+
+### Anlage 6 — (zu den §§ 28, 100, 101) Grundsätze für die Ermittlung von Expositionen bei Rückständen
+
+(Fundstelle: BGBl. I 2018, 2126 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Bei der Ermittlung der Exposition von Einzelpersonen der Bevölkerung und von beruflich tätigen Personen sind jeweils realistische Expositionspfade und Expositionsannahmen zu verwenden. Soweit dabei die Expositionspfade nach Anlage 11 Teil A Berücksichtigung finden, sind die Annahmen der Anlage 11 Teil B Tabelle 1 Spalte 1 bis 7 und Tabelle 2 zugrunde zu legen.
 
@@ -3244,19 +4736,59 @@ Genehmigungsfrei nach § 5a ist der Zusatz von Kalium-40 als natürlich vorkomme
 
 4. Bei Grundstücken, die durch Rückstände verunreinigt sind, sind in die Ermittlung der Exposition nach § 64 Absatz 1 Satz 2 des Strahlenschutzgesetzes alle Expositionsszenarien einzubeziehen, die bei realistischen Nutzungsannahmen unter Berücksichtigung der natürlichen Standortverhältnisse auftreten können.
 
-### Anlage 7 — (zu § 29 Absatz 4)
+Für Einzelpersonen der Bevölkerung sind die in Anlage 18 Teil B Nummer 4 Satz 2 genannten Dosiskoeffizienten zu verwenden. Für beruflich tätige Personen sind die in Anlage 18 Teil B Nummer 4 Satz 3 genannten Dosiskoeffizienten zu verwenden.
+
+### Anlage 7 — (zu § 29 Absatz 4) Voraussetzungen für die Entlassung aus der Überwachung bei gemeinsamer Deponierung von überwachungsbedürftigen Rückständen mit anderen Rückständen und Abfällen
+
+(Fundstelle: BGBl. I 2018, 2127 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Bei der Entlassung von Rückständen aus der Überwachung zum Zwecke einer gemeinsamen Deponierung mit anderen Rückständen und Abfällen kann die zuständige Behörde unter den folgenden Voraussetzungen davon ausgehen, dass Expositionen, die infolge dieser gemeinsamen Deponierung auftreten können, auch ohne weitere Maßnahmen für Einzelpersonen der Bevölkerung den Richtwert einer effektiven Dosis von 1 Millisievert im Kalenderjahr nicht überschreiten werden:
 
-1. Für die Mittelwerte CMU238max und CMTh232max der spezifischen Aktivitäten der Radionuklide der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe in Becquerel durch Gramm (Bq/g) gilt nachfolgende Summenformel: CMU238max + CMTh232max ≤ CM. Die Mittelwerte CMU238max und CMTh232max der spezifischen Aktivitäten dürfen als Gesamtaktivität der innerhalb von 12 Monaten auf der Deponie beseitigten überwachungsbedürftigen Rückstände nach Anlage 1 des Strahlenschutzgesetzes und Anlage 5 dieser Verordnung geteilt durch die Gesamtmasse aller innerhalb dieses Zeitraums auf der Deponie beseitigten Rückstände und Abfälle bestimmt werden. Bei der Ermittlung der Gesamtaktivität ist jeweils die größte Aktivität der Radionuklide der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe zugrunde zu legen. CM nimmt folgende Werte an: a)CM = 0,05 Bq/g für Deponien mit einer Fläche von mehr als 15 Hektar,b)CM = 0,1 Bq/g für Deponien mit einer Fläche bis zu 15 Hektar,c)CM = 1 Bq/g unabhängig von der Deponiefläche für Deponien, bei denen auf Grund der spezifischen Standortbedingungen Grundwasserbelastungen ausgeschlossen werden können, undd)CM = 5 Bq/g bei der untertägigen Beseitigung.Dabei darf die spezifische Aktivität keines Radionuklids der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe 10 Bq/g bzw. bei der Deponierung auf Deponien für gefährliche Abfälle 50 Bq/g überschreiten. CM = 0,05 Bq/g für Deponien mit einer Fläche von mehr als 15 Hektar, CM = 0,1 Bq/g für Deponien mit einer Fläche bis zu 15 Hektar, CM = 1 Bq/g unabhängig von der Deponiefläche für Deponien, bei denen auf Grund der spezifischen Standortbedingungen Grundwasserbelastungen ausgeschlossen werden können, und CM = 5 Bq/g bei der untertägigen Beseitigung.
+1. Für die Mittelwerte CMU238max und CMTh232max der spezifischen Aktivitäten der Radionuklide der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe in Becquerel durch Gramm (Bq/g) gilt nachfolgende Summenformel: CMU238max + CMTh232max ≤ CM. Die Mittelwerte CMU238max und CMTh232max der spezifischen Aktivitäten dürfen als Gesamtaktivität der innerhalb von 12 Monaten auf der Deponie beseitigten überwachungsbedürftigen Rückstände nach Anlage 1 des Strahlenschutzgesetzes und Anlage 5 dieser Verordnung geteilt durch die Gesamtmasse aller innerhalb dieses Zeitraums auf der Deponie beseitigten Rückstände und Abfälle bestimmt werden. Bei der Ermittlung der Gesamtaktivität ist jeweils die größte Aktivität der Radionuklide der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe zugrunde zu legen. CM nimmt folgende Werte an:
+
+a) CM = 0,05 Bq/g für Deponien mit einer Fläche von mehr als 15 Hektar,
+
+b) CM = 0,1 Bq/g für Deponien mit einer Fläche bis zu 15 Hektar,
+
+c) CM = 1 Bq/g unabhängig von der Deponiefläche für Deponien, bei denen auf Grund der spezifischen Standortbedingungen Grundwasserbelastungen ausgeschlossen werden können, und
+
+d) CM = 5 Bq/g bei der untertägigen Beseitigung.
+
+Dabei darf die spezifische Aktivität keines Radionuklids der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe 10 Bq/g bzw. bei der Deponierung auf Deponien für gefährliche Abfälle 50 Bq/g überschreiten.
 
 2. Ist in einer Rückstandscharge die größte spezifische Aktivität der Radionuklide des Pb-210 und seiner relevanten Folgeprodukte Bi-210 und Po-210 gegenüber der spezifischen Aktivität der übrigen Radionuklide der U-238-Zerfallsreihe um einen Faktor A größer 5 erhöht, darf bei der Ermittlung der Gesamtaktivität entsprechend Nummer 1 die Aktivität der Radionuklide der U-238-Zerfallsreihe für diese Charge mit einem Faktor R multipliziert werden. Bei der Beseitigung auf Deponien nimmt der Faktor R den Wert 0,3 an. Bei der untertägigen Beseitigung ist der Faktor R aus der Tabelle in Anlage 5 Nummer 4 zu entnehmen.
 
-### Anlage 8 — (zu den §§ 35, 36, 37, 39 sowie Anlage 4)
+Expositionen durch Radionuklide der U-235-Zerfallsreihe sind in der U-238-Zerfallsreihe berücksichtigt und müssen nicht gesondert betrachtet werden. Liegt zudem die spezifische Aktivität für jedes Radionuklid der U-238-Zerfallsreihe oder der Th-232-Zerfallsreihe in einzelnen Rückstandschargen unter 0,2 Bq/g, bleibt die jeweilige Nuklidkette für diese Charge bei der Berechnung der Gesamtaktivität nach Nummer 1 unberücksichtigt.
 
-1. Sofern in den folgenden Teilen B bis G nichts anderes bestimmt ist, gilt Folgendes: a)Das Verfahren zum Nachweis der Einhaltung der Freigabewerte richtet sich nach der Art und Beschaffenheit der Stoffe.b)Der Nachweis der Einhaltung der Freigabewerte ist anhand von Messungen zu erbringen. Zusätzlich ist die Einhaltung der Oberflächenkontaminationswerte nachzuweisen, wenn eine feste Oberfläche vorhanden ist, an der eine Kontaminationsmessung möglich ist; auch dieser Nachweis ist anhand von Messungen zu erbringen. Im Einzelfall kann die zuständige Behörde auch andere Nachweisverfahren zulassen.c)Die zugrunde zu legende Mittelungsmasse für die Ermittlung der spezifischen Aktivität darf 300 kg nicht wesentlich überschreiten.d)Die Mittelungsfläche für die Oberflächenkontamination darf bis zu 1 000 cm2 betragen.e)Bei mehreren Radionukliden ist die Summe der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide gemäß Anlage 4 Tabelle 1 Spalte 3, 6 bis 11 und 14 zu berechnen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten: Das Verfahren zum Nachweis der Einhaltung der Freigabewerte richtet sich nach der Art und Beschaffenheit der Stoffe. Der Nachweis der Einhaltung der Freigabewerte ist anhand von Messungen zu erbringen. Zusätzlich ist die Einhaltung der Oberflächenkontaminationswerte nachzuweisen, wenn eine feste Oberfläche vorhanden ist, an der eine Kontaminationsmessung möglich ist; auch dieser Nachweis ist anhand von Messungen zu erbringen. Im Einzelfall kann die zuständige Behörde auch andere Nachweisverfahren zulassen. Die zugrunde zu legende Mittelungsmasse für die Ermittlung der spezifischen Aktivität darf 300 kg nicht wesentlich überschreiten. Die Mittelungsfläche für die Oberflächenkontamination darf bis zu 1 000 cm2 betragen. Bei mehreren Radionukliden ist die Summe der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide gemäß Anlage 4 Tabelle 1 Spalte 3, 6 bis 11 und 14 zu berechnen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten: Bei mehreren Radionukliden ist die Summe der Verhältniszahlen As,i/Oi aus der vorhandenen Aktivität je Flächeneinheit (As,i) und den jeweiligen Werten der Oberflächenkontamination (Oi) der einzelnen Radionuklide gemäß Anlage 4 Tabelle 1 Spalte 5, 12 und 13 zu berechnen (Summenformel): Radionuklide brauchen bei der Summenbildung nicht berücksichtigt zu werden, wenn der Anteil der unberücksichtigten Nuklide an der Summe aller Verhältniszahlen Ci/Ri oder As,i/Oi 10 Prozent nicht überschreitet.
+### Anlage 8 — (zu den §§ 35, 36, 37, 39 sowie Anlage 4) Festlegungen zur Freigabe
+
+(Fundstelle: BGBl. I 2018, 2128 - 2130 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil A: Allgemeines
+
+1. Sofern in den folgenden Teilen B bis G nichts anderes bestimmt ist, gilt Folgendes:
+
+a) Das Verfahren zum Nachweis der Einhaltung der Freigabewerte richtet sich nach der Art und Beschaffenheit der Stoffe.
+
+b) Der Nachweis der Einhaltung der Freigabewerte ist anhand von Messungen zu erbringen. Zusätzlich ist die Einhaltung der Oberflächenkontaminationswerte nachzuweisen, wenn eine feste Oberfläche vorhanden ist, an der eine Kontaminationsmessung möglich ist; auch dieser Nachweis ist anhand von Messungen zu erbringen. Im Einzelfall kann die zuständige Behörde auch andere Nachweisverfahren zulassen.
+
+c) Die zugrunde zu legende Mittelungsmasse für die Ermittlung der spezifischen Aktivität darf 300 kg nicht wesentlich überschreiten.
+
+d) Die Mittelungsfläche für die Oberflächenkontamination darf bis zu 1 000 cm² betragen.
+
+e) Bei mehreren Radionukliden ist die Summe der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide gemäß Anlage 4 Tabelle 1 Spalte 3, 6 bis 11 und 14 zu berechnen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten:
+
+[Abbildung: siehe amtliche Fassung]
+
+Bei mehreren Radionukliden ist die Summe der Verhältniszahlen As,i/Oi aus der vorhandenen Aktivität je Flächeneinheit (As,i) und den jeweiligen Werten der Oberflächenkontamination (Oi) der einzelnen Radionuklide gemäß Anlage 4 Tabelle 1 Spalte 5, 12 und 13 zu berechnen (Summenformel):
+
+[Abbildung: siehe amtliche Fassung]
+
+Radionuklide brauchen bei der Summenbildung nicht berücksichtigt zu werden, wenn der Anteil der unberücksichtigten Nuklide an der Summe aller Verhältniszahlen Ci/Ri oder As,i/Oi 10 Prozent nicht überschreitet.
 
 2. Wenn der Nachweis der Einhaltung des Dosiskriteriums der Freigabe nach § 31 Absatz 2 im Einzelfall geführt wird, sind die Annahmen der Anlage 11 Teil B und C Nummer 1, insbesondere die Festlegungen der Anlage 11 Teil B Tabelle 1 Spalte 1 bis 7, zugrunde zu legen, soweit die Expositionspfade nach Anlage 11 Teil A für den Einzelfall nach § 37 von Bedeutung sind. Der Freigabe flüssiger Stoffe im Einzelfall gemäß § 37 sind, soweit sie abgeleitet werden könnten, höchstens die Werte der Anlage 11 Teil D Tabelle 6 Spalte 3 zugrunde zu legen. Bei einer Freigabe von Bodenflächen dürfen nur solche Expositionspfade unberücksichtigt bleiben, die auf Grund der vorhandenen Standorteigenschaften, insbesondere auf Grund der geografischen Lage und der geogenen Verhältnisse, ausgeschlossen sind.
+
+Teil B: Uneingeschränkte Freigabe von festen Stoffen, Ölen und ölhaltigen Flüssigkeiten, organischen Lösungs- und Kühlmitteln
 
 Die Werte der Anlage 4 Tabelle 1 Spalte 3 gelten für
 
@@ -3268,27 +4800,55 @@ Die Werte der Anlage 4 Tabelle 1 Spalte 3 gelten für
 
 4. Öle und ölhaltige Flüssigkeiten, organische Lösungs- und Kühlmittel.
 
+Teil C: Spezifische Freigabe zur Beseitigung
+
 1. Eine spezifische Freigabe zur Beseitigung setzt voraus, dass die Stoffe, für die eine wirksame Feststellung nach § 42 Absatz 1 getroffen wurde, auf einer Deponie abgelagert oder in einer Verbrennungsanlage beseitigt werden. Eine Verwertung oder Wiederverwendung außerhalb einer Deponie oder Verbrennungsanlage sowie der Wiedereintritt der Stoffe in den Wirtschaftskreislauf muss ausgeschlossen sein.
 
 2. Die Werte der Anlage 4 Tabelle 1 Spalte 8 bis 11 gelten nicht für Bauschutt und Bauschutt einschließlich anhaftenden Bodens, wenn die freizugebende Masse mehr als 1 000 Megagramm im Kalenderjahr betragen kann.
 
-3. Als Deponien für die Beseitigung freigegebener Stoffe sind nur solche Entsorgungsanlagen geeignet, die a)mindestens den Anforderungen der Deponieklassen nach § 2 Nummer 7 bis 10 der Deponieverordnung vom 27. April 2009 (BGBl. I S. 900), die zuletzt durch Artikel 2 der Verordnung vom 27. September 2017 (BGBl. I S. 3465) geändert worden ist, entsprechen undb)eine Jahreskapazität von mindestens 10 000 Megagramm im Kalenderjahr (Mg/a) oder 7 600 Kubikmeter im Kalenderjahr (m3/a) für die eingelagerte Menge von Abfällen, gemittelt über die letzten drei Jahre, aufweisen. mindestens den Anforderungen der Deponieklassen nach § 2 Nummer 7 bis 10 der Deponieverordnung vom 27. April 2009 (BGBl. I S. 900), die zuletzt durch Artikel 2 der Verordnung vom 27. September 2017 (BGBl. I S. 3465) geändert worden ist, entsprechen und eine Jahreskapazität von mindestens 10 000 Megagramm im Kalenderjahr (Mg/a) oder 7 600 Kubikmeter im Kalenderjahr (m3/a) für die eingelagerte Menge von Abfällen, gemittelt über die letzten drei Jahre, aufweisen.
+3. Als Deponien für die Beseitigung freigegebener Stoffe sind nur solche Entsorgungsanlagen geeignet, die
 
-4. Sollen in einem Kalenderjahr mehr als 1 000 Megagramm freigegeben und über eine Entsorgungsanlage beseitigt werden, so ist abweichend von Nummer 2 und Teil A Nummer 1 Buchstabe e Satz 1 bei mehreren Radionukliden die Summe der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide i gemäß Anlage 4 Tabelle 1 Spalte 10 oder 11, multipliziert mit einem Tausendstel der freizugebenden Masse, zu berechnen. Diese Summe darf den Wert 1 nicht überschreiten: Sollen in einem Kalenderjahr sowohl Massen mit Radionukliden unter der Maßgabe der Anlage 4 Tabelle 1 Spalte 8 als auch der Anlage 4 Tabelle 1 Spalte 10 zur Beseitigung auf einer Deponie freigegeben werden, so ist abweichend von Teil A Nummer 1 Buchstabe e Satz 1 bei mehreren Radionukliden die Summe der Produkte der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide i nach Anlage 4 Tabelle 1 Spalte 8, multipliziert mit einem Hundertstel der freizugebenden Masse und dem Produkt der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide nach Anlage 4 Tabelle 1 Spalte 10, multipliziert mit einem Tausendstel der freizugebenden Masse, zu berechnen. Diese Summe darf den Wert 1 nicht überschreiten: Für eine Freigabe zur Beseitigung in einer Verbrennungsanlage nach der Maßgabe der Anlage 4 Tabelle 1 Spalte 9 oder Spalte 11 gelten die Sätze 3 und 4 entsprechend, d. h. für die Summe gilt: Dabei ist Cidie mittlere spezifische Aktivität des im laufenden Kalenderjahr freigegebenen und freizugebenden Radionuklids i in Bq/g und Ci < Rimdie Masse der im laufenden Kalenderjahr freigegebenen und freizugebenden Stoffe in MegagrammRider Freigabewert nach Anlage 4 Tabelle 1 Spalte 8, 9, 10 oder 11 für das jeweilige Radionuklid i in Bq/g. die mittlere spezifische Aktivität des im laufenden Kalenderjahr freigegebenen und freizugebenden Radionuklids i in Bq/g und Ci < Ri die Masse der im laufenden Kalenderjahr freigegebenen und freizugebenden Stoffe in Megagramm der Freigabewert nach Anlage 4 Tabelle 1 Spalte 8, 9, 10 oder 11 für das jeweilige Radionuklid i in Bq/g.
+a) mindestens den Anforderungen der Deponieklassen nach § 2 Nummer 7 bis 10 der Deponieverordnung vom 27. April 2009 (BGBl. I S. 900), die zuletzt durch Artikel 2 der Verordnung vom 27. September 2017 (BGBl. I S. 3465) geändert worden ist, entsprechen und
+
+b) eine Jahreskapazität von mindestens 10 000 Megagramm im Kalenderjahr (Mg/a) oder 7 600 Kubikmeter im Kalenderjahr (m³/a) für die eingelagerte Menge von Abfällen, gemittelt über die letzten drei Jahre, aufweisen.
+
+4. Sollen in einem Kalenderjahr mehr als 1 000 Megagramm freigegeben und über eine Entsorgungsanlage beseitigt werden, so ist abweichend von Nummer 2 und Teil A Nummer 1 Buchstabe e Satz 1 bei mehreren Radionukliden die Summe der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide i gemäß Anlage 4 Tabelle 1 Spalte 10 oder 11, multipliziert mit einem Tausendstel der freizugebenden Masse, zu berechnen. Diese Summe darf den Wert 1 nicht überschreiten:
+
+[Abbildung: siehe amtliche Fassung]
+
+Sollen in einem Kalenderjahr sowohl Massen mit Radionukliden unter der Maßgabe der Anlage 4 Tabelle 1 Spalte 8 als auch der Anlage 4 Tabelle 1 Spalte 10 zur Beseitigung auf einer Deponie freigegeben werden, so ist abweichend von Teil A Nummer 1 Buchstabe e Satz 1 bei mehreren Radionukliden die Summe der Produkte der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide i nach Anlage 4 Tabelle 1 Spalte 8, multipliziert mit einem Hundertstel der freizugebenden Masse und dem Produkt der Verhältniszahlen Ci/Ri aus der freizugebenden spezifischen Aktivität (Ci) und den jeweiligen Freigabewerten (Ri) der einzelnen Radionuklide nach Anlage 4 Tabelle 1 Spalte 10, multipliziert mit einem Tausendstel der freizugebenden Masse, zu berechnen. Diese Summe darf den Wert 1 nicht überschreiten:
+
+[Abbildung: siehe amtliche Fassung]
+
+Für eine Freigabe zur Beseitigung in einer Verbrennungsanlage nach der Maßgabe der Anlage 4 Tabelle 1 Spalte 9 oder Spalte 11 gelten die Sätze 3 und 4 entsprechend, d. h. für die Summe gilt:
+
+[Abbildung: siehe amtliche Fassung]
+
+Dabei ist
+
+Ci die mittlere spezifische Aktivität des im laufenden Kalenderjahr freigegebenen und freizugebenden Radionuklids i in Bq/g und Ci < Ri
+
+m die Masse der im laufenden Kalenderjahr freigegebenen und freizugebenden Stoffe in Megagramm
+
+Ri der Freigabewert nach Anlage 4 Tabelle 1 Spalte 8, 9, 10 oder 11 für das jeweilige Radionuklid i in Bq/g.
+
+Teil D: Spezifische Freigabe von Gebäuden, Räumen, Raumteilen und Bauteilen
 
 1. Die Freimessung eines Gebäudes, eines Raumes, von Raumteilen oder von Bauteilen soll grundsätzlich an der stehenden Struktur erfolgen. Die Messungen können anhand eines geeigneten Stichprobenverfahrens durchgeführt werden.
 
-2. Die zugrunde zu legende Mittelungsfläche darf bis zu 1 m2 betragen.
+2. Die zugrunde zu legende Mittelungsfläche darf bis zu 1 m² betragen.
 
 3. Ist eine spätere Wieder- oder Weiterverwendung des Gebäudes oder Raumes nicht auszuschließen, so dürfen die Oberflächenkontaminationswerte die Werte der Anlage 4 Tabelle 1 Spalte 12 nicht überschreiten.
 
-4. Soll das Gebäude oder sollen Teile hiervon nach der Freimessung abgerissen werden, so dürfen die Oberflächenkontaminationswerte die Werte der Anlage 4 Tabelle 1 Spalte 13 nicht überschreiten. Die zuständige Behörde kann auf Antrag größere Mittelungsflächen als 1 m2 zulassen, wenn nachgewiesen wird, dass die erforderliche Nachweisgrenze bei der größeren Mittelungsfläche erreicht wird. Eine Freigabe von Gebäuden, Räumen, Raumteilen und Bauteilen zum Abriss setzt voraus, dass diese nach der Freigabe zu Bauschutt verarbeitet werden.
+4. Soll das Gebäude oder sollen Teile hiervon nach der Freimessung abgerissen werden, so dürfen die Oberflächenkontaminationswerte die Werte der Anlage 4 Tabelle 1 Spalte 13 nicht überschreiten. Die zuständige Behörde kann auf Antrag größere Mittelungsflächen als 1 m² zulassen, wenn nachgewiesen wird, dass die erforderliche Nachweisgrenze bei der größeren Mittelungsfläche erreicht wird. Eine Freigabe von Gebäuden, Räumen, Raumteilen und Bauteilen zum Abriss setzt voraus, dass diese nach der Freigabe zu Bauschutt verarbeitet werden.
 
 5. Bauschutt, der nach der Freigabe eines Gebäudes, eines Raumes, von Raumteilen oder Bauteilen durch Abriss anfällt, bedarf keiner gesonderten Freigabe.
 
 6. Bei volumengetragener Aktivität durch Aktivierung sind die Teile B, C oder F anzuwenden.
 
-1. Bei der Anwendung flächenbezogener Freigabewerte darf die Mittelungsfläche für die Oberflächenkontamination bis zu 100 m2 betragen. Alternativ darf bei der Anwendung massenbezogener Freigabewerte die zugrunde zu legende Mittelungsmasse für die Ermittlung der spezifischen Aktivität bis zu einem Megagramm betragen.
+Teil E: Spezifische Freigabe von Bodenflächen
+
+1. Bei der Anwendung flächenbezogener Freigabewerte darf die Mittelungsfläche für die Oberflächenkontamination bis zu 100 m² betragen. Alternativ darf bei der Anwendung massenbezogener Freigabewerte die zugrunde zu legende Mittelungsmasse für die Ermittlung der spezifischen Aktivität bis zu einem Megagramm betragen.
 
 2. Es sind nur diejenigen Kontaminationen zu berücksichtigen, die durch die Anlagen oder Einrichtungen auf dem Betriebsgelände verursacht worden sind.
 
@@ -3296,13 +4856,29 @@ Die Werte der Anlage 4 Tabelle 1 Spalte 3 gelten für
 
 4. Der Nachweis nach Nummer 3 ist durch Dosisberechnungen auf der Grundlage von Messungen zu erbringen.
 
-5. Die Freigabewerte der Anlage 4 Tabelle 1 Spalte 7 können in flächenbezogene Freigabewerte gemäß folgender Beziehung umgerechnet werden: Oi = Ri × ρ × d. Dabei ist: Oider Freigabewert für Bodenflächen für das jeweilige Radionuklid i in Bq/cm2,Rider Freigabewert für Bodenflächen für das jeweilige Radionuklid i in Bq/g gemäß Anlage 4 Tabelle 1 Spalte 7ρdie mittlere Bodendichte in g/cm3 in der Tiefe d undddie mittlere Eindringtiefe in cm. der Freigabewert für Bodenflächen für das jeweilige Radionuklid i in Bq/cm2, der Freigabewert für Bodenflächen für das jeweilige Radionuklid i in Bq/g gemäß Anlage 4 Tabelle 1 Spalte 7 die mittlere Bodendichte in g/cm3 in der Tiefe d und die mittlere Eindringtiefe in cm.
+5. Die Freigabewerte der Anlage 4 Tabelle 1 Spalte 7 können in flächenbezogene Freigabewerte gemäß folgender Beziehung umgerechnet werden:
+
+Oi = Ri × ρ × d.
+
+Dabei ist:
+
+Oi der Freigabewert für Bodenflächen für das jeweilige Radionuklid i in Bq/cm²,
+
+Ri der Freigabewert für Bodenflächen für das jeweilige Radionuklid i in Bq/g gemäß Anlage 4 Tabelle 1 Spalte 7
+
+ρ die mittlere Bodendichte in g/cm³ in der Tiefe d und
+
+d die mittlere Eindringtiefe in cm.
+
+Teil F: Spezifische Freigabe von Bauschutt
 
 1. Die Werte der Anlage 4 Tabelle 1 Spalte 6 gelten für Bauschutt, der bei laufenden Betriebsarbeiten anfällt oder nach Abriss von Gebäuden oder Anlagenteilen, sofern die Voraussetzungen einer Freimessung an der stehenden Struktur nach Teil D nicht erfüllt sind. An Bauschutt anhaftender Boden kann als Bauschutt angesehen werden.
 
 2. Bei einer Freimessung von Bauschutt darf die Mittelungsmasse bis zu einem Megagramm betragen. Die zuständige Behörde kann auf Antrag größere Mittelungsmassen zulassen, wenn nachgewiesen wird, dass das Dosiskriterium der Freigabe auch bei der größeren Mittelungsmasse eingehalten wird.
 
 3. Abweichend von der Anwendbarkeit der Freigabewerte der Anlage 4 Tabelle 1 Spalte 6 auf jährliche Bauschuttmassen von mehr als 1 000 Megagramm kann der Freigabewert für Cs-137 für Massen zwischen Null und 10 000 Megagramm pro Kalenderjahr einer Freigabe zugrunde gelegt werden.
+
+Teil G: Spezifische Freigabe von Metallschrott zum Recycling
 
 1. Eine Freigabe von Metallschrott zum Recycling setzt voraus, dass der Metallschrott, für den eine Feststellung nach § 42 Absatz 1 getroffen wurde, eingeschmolzen wird.
 
@@ -3312,19 +4888,177 @@ Die Werte der Anlage 4 Tabelle 1 Spalte 3 gelten für
 
 4. Bei einer Freigabe von Metallschrott zum Recycling, der nur mit einem einzelnen der Radionuklide Be-7, C-14, Mn-53, Mn-54, Co-57, Ni-59, Ni-63, Nb-93m, Mo-93, Tc-97, Tc-99, Ru-103, Ag-105, Ag-108m, Cd-109, Sb-125, Te-132, I-129, Eu-155, Ti-204, Pa-231, Es-254 oder Fm-255 kontaminiert ist, ist die Masse auf 10 Megagramm im Kalenderjahr beschränkt. Eine Kontamination mit einem einzelnen Radionuklid liegt dann vor, wenn alle anderen Radionuklide zusammen einen Aktivitätsanteil von einem Tausendstel nicht überschreiten.
 
-### Anlage 9 — (zu den §§ 84, 85, 167, 168, 192)
+### Anlage 9 — (zu den §§ 84, 85, 167, 168, 192) Liste der Daten über hochradioaktive Strahlenquellen (HRQ), die im Register über hochradioaktive Strahlenquellen (HRQ-Register) erfasst werden
 
-### Anlage 10 — (zu den §§ 91, 92)
+(Fundstelle: BGBl. I 2018, 2131 - 2133)
 
-### Anlage 11 — (zu den §§ 100, 101, 102, 160, 168, Anlage 6 und Anlage 8)
+| 1 | Inhaber der Genehmigung (Besitzer) |  |
+| --- | --- | --- |
+|  | Hersteller, Nutzer oder Lieferant | Inhaber einer Genehmigung zum Umgang mit hochradioaktiven Strahlenquellen nach § 9 AtG oder nach § 12 Absatz 1 Nummer 3 StrlSchG oder nach den §§ 6, 7 und 9b AtG (auf Grund der Erstreckungswirkung gemäß § 10a Absatz 2 AtG) Inhaber einer Genehmigung nach § 3 AtG oder nach § 12 |
+|  | Name | Name der Firma oder der Institution |
+|  | Anschrift | vollständige Postadresse |
+|  | Ansprechpartner | Name, Telefonnummer, E-Mail-Adresse |
+|  | Land |  |
+| 2 | Angaben zur Genehmigung |  |
+|  | Nummer |  |
+|  | Datum der Erteilung |  |
+|  | Ablaufdatum |  |
+|  | Genehmigungsbehörde/ zuständige Aufsichtsbehörde |  |
+| 3 | Angaben zur HRQ |  |
+|  | HRQ-Identifzierungsnummer | Identifizierungsnummer der hochradioaktiven Strahlenquelle nach § 92 Absatz 1 |
+|  | Verwendung | Angabe über die Verwendung der hochradioaktiven Strahlenquelle, z. B. Blutbestrahlung oder industrielle Radiographie |
+|  | Gerätenummer des Herstellers |  |
+| 4 | Angaben zum Hersteller/Lieferant |  |
+|  |  | Ist der Hersteller der hochradioaktiven Strahlenquelle außerhalb der Europäischen Atomgemeinschaft niedergelassen, so ist zusätzlich der Name und die Anschrift des Verbringers oder des Lieferanten anzugeben. |
+|  | Name | Name der Firma oder der Institution |
+|  | Anschrift | vollständige Postadresse |
+|  | Land |  |
+| 5 | HRQ-Merkmale |  |
+|  | Radionuklid |  |
+|  | Zeitpunkt der Herstellung oder des ersten Inverkehrbringens |  |
+|  | Aktivität zum Zeitpunkt der Herstellung oder anderes Referenzdatum für die Aktivität | ggf. Aktivität zum Zeitpunkt des ersten Inverkehrbringens der hochradioaktiven Strahlenquelle oder bzgl. eines anderen Referenzdatums, falls Aktivität zum Zeitpunkt der Herstellung nicht bekannt |
+|  | Quellentyp |  |
+|  | Kapseltyp |  |
+|  | chemikalische/ physikalische Eigenschaften |  |
+|  | ISO-Einstufung |  |
+|  | ANSI-Einstufung |  |
+|  | Bescheinigung über besondere Form | Angaben über das Datum der Erteilung einer „special Form“-Zulassung und ggf. über deren Verlängerungen |
+|  | IAEA-Quellenkategorie | Cat 1, 2 oder 3 |
+|  | Neutronenquelle | ja/nein |
+|  | Neutronenquellentarget |  |
+|  | Neutronenfluss |  |
+| 6 | Art der Nutzung |  |
+|  | ortsfeste Nutzung, Lagerung oder mobile Nutzung | Angabe, sofern es sich um einen ortsveränderlichen Umgang handelt und die hochradioaktive Strahlenquelle nicht länger als vier Wochen an einem anderen Ort verbleibt |
+| 7 | Standort der HRQ (Nutzung, Lagerung oder ständiger Lagerort bei mobiler Nutzung) |  |
+|  |  | falls abweichend von 1 |
+|  | Name | Name der Firma oder der Institution |
+|  | Anschrift | vollständige Postadresse |
+|  | Land |  |
+|  | zuständige Aufsichtsbehörde |  |
+|  | ggf. Genehmigungsnummer |  |
+| 8 | Eingang der HRQ |  |
+|  | Eingangsdatum | Datum des Erlangens der Sachherrschaft |
+|  | erhalten von: Hersteller, anderer Nutzer oder Lieferant |  |
+|  | Name | Name der Firma oder der Institution |
+|  | Anschrift | vollständige Postadresse |
+|  | Ansprechpartner | Name, Telefonnummer, E-Mail-Adresse |
+|  | Land |  |
+| 9 | Weitergabe der HRQ |  |
+|  | Datum der Weitergabe | Datum der Aufgabe der Sachherrschaft |
+|  | Weitergabe an: Hersteller, anderer Nutzer, Lieferant oder Entsorgungseinrichtung | Landessammelstelle oder Anlage des Bundes zur Sicherstellung und zur Endlagerung radioaktiver Abfälle nach § 9a Absatz 3 Satz 1 AtG |
+|  | Name | Name der Firma oder der Institution |
+|  | Anschrift | vollständige Postadresse |
+|  | Ansprechpartner | Name, Telefonnummer, E-Mail-Adresse |
+|  | Land |  |
+|  | Genehmigungsnummer |  |
+|  | Datum der Erteilung der Genehmigung |  |
+|  | Ablaufdatum der Genehmigung |  |
+| 10 | Prüfung der HRQ |  |
+|  | jeweils Art und Datum der Kontrolle auf Unversehrtheit und Dichtheit | Datum der Prüfung auf Unversehrtheit und Dichtheit nach § 89 Absatz 2 |
+| 11 | Sonstige Angaben |  |
+|  | Verlust einer HRQ: Datum |  |
+|  | Widerrechtliche Entwendung einer HRQ – (z. B. Diebstahl): Datum |  |
+|  | Wiederauffinden einer HRQ: Datum Ort |  |
+|  | Fund einer HRQ: Datum Ort |  |
+| 12 | Weitere Bemerkungen |  |
 
-1. Bei Ableitung mit Luft: 1.1Exposition durch Betastrahlung innerhalb der Abluftfahne (Betasubmersion)1.2Exposition durch Gammastrahlung aus der Abluftfahne (Gammasubmersion)1.3Exposition durch Gammastrahlung der am Boden abgelagerten radioaktiven Stoffe (Gammabodenstrahlung)1.4Exposition durch Aufnahme radioaktiver Stoffe mit der Atemluft (Inhalation)1.5Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln (Ingestion) auf dem Weg 1.5.1Luft – Pflanze1.5.2Luft – Futterpflanze – Kuh – Milch1.5.3Luft – Futterpflanze – Tier – Fleisch1.5.4Luft – Muttermilch1.5.5Luft – Nahrung – Muttermilch Exposition durch Betastrahlung innerhalb der Abluftfahne (Betasubmersion) Exposition durch Gammastrahlung aus der Abluftfahne (Gammasubmersion) Exposition durch Gammastrahlung der am Boden abgelagerten radioaktiven Stoffe (Gammabodenstrahlung) Exposition durch Aufnahme radioaktiver Stoffe mit der Atemluft (Inhalation) Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln (Ingestion) auf dem Weg 1.5.1Luft – Pflanze1.5.2Luft – Futterpflanze – Kuh – Milch1.5.3Luft – Futterpflanze – Tier – Fleisch1.5.4Luft – Muttermilch1.5.5Luft – Nahrung – Muttermilch Luft – Pflanze Luft – Futterpflanze – Kuh – Milch Luft – Futterpflanze – Tier – Fleisch Luft – Muttermilch Luft – Nahrung – Muttermilch
+### Anlage 10 — (zu den §§ 91, 92) Strahlenzeichen
 
-2. Bei Ableitung mit Wasser: 2.1Exposition durch Aufenthalt auf Sediment (Gammabodenstrahlung)2.2Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln (Ingestion) auf dem Weg 2.2.1Trinkwasser2.2.2Wasser – Fisch2.2.3Viehtränke – Kuh – Milch2.2.4Viehtränke – Tier – Fleisch2.2.5Beregnung – Futterpflanze – Kuh – Milch2.2.6Beregnung – Futterpflanze – Tier – Fleisch2.2.7Beregnung – Pflanze2.2.8Muttermilch infolge der Aufnahme radioaktiver Stoffe durch die Mutter über die oben genannten Ingestionspfade Exposition durch Aufenthalt auf Sediment (Gammabodenstrahlung) Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln (Ingestion) auf dem Weg 2.2.1Trinkwasser2.2.2Wasser – Fisch2.2.3Viehtränke – Kuh – Milch2.2.4Viehtränke – Tier – Fleisch2.2.5Beregnung – Futterpflanze – Kuh – Milch2.2.6Beregnung – Futterpflanze – Tier – Fleisch2.2.7Beregnung – Pflanze2.2.8Muttermilch infolge der Aufnahme radioaktiver Stoffe durch die Mutter über die oben genannten Ingestionspfade Trinkwasser Wasser – Fisch Viehtränke – Kuh – Milch Viehtränke – Tier – Fleisch Beregnung – Futterpflanze – Kuh – Milch Beregnung – Futterpflanze – Tier – Fleisch Beregnung – Pflanze Muttermilch infolge der Aufnahme radioaktiver Stoffe durch die Mutter über die oben genannten Ingestionspfade
+(Fundstelle: BGBl. I 2018, 2134)
 
-3. Ionisierende Strahlung aus kerntechnischen Anlagen, aus Anlagen im Sinne des § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes, aus Anlagen zur Erzeugung ionisierender Strahlung und aus anderen Einrichtungen: 3.1Gammastrahlung3.2Röntgenstrahlung3.3Neutronenstrahlung Gammastrahlung Röntgenstrahlung Neutronenstrahlung
+[Abbildung: siehe amtliche Fassung]
 
-4. Bei Bodenflächen, die auf sonstigen Wegen kontaminiert wurden: 4.1Exposition durch Aufenthalt auf kontaminierten Böden oder neben kontaminierten Ablagerungen (Gammabodenstrahlung)4.2Exposition durch Aufnahme resuspendierten Bodens oder Materials von Ablagerungen mit der Atemluft (Staubinhalation)4.3Exposition durch Aufnahme kontaminierten Bodens oder Materials von Ablagerungen über den Mund (Bodeningestion)4.4Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln, die in Privatgärten neben kontaminierten Ablagerungen (Staubpfad) oder auf kontaminierten Böden erzeugt werden Exposition durch Aufenthalt auf kontaminierten Böden oder neben kontaminierten Ablagerungen (Gammabodenstrahlung) Exposition durch Aufnahme resuspendierten Bodens oder Materials von Ablagerungen mit der Atemluft (Staubinhalation) Exposition durch Aufnahme kontaminierten Bodens oder Materials von Ablagerungen über den Mund (Bodeningestion) Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln, die in Privatgärten neben kontaminierten Ablagerungen (Staubpfad) oder auf kontaminierten Böden erzeugt werden
+Kennzeichen: schwarz Untergrund: gelb
+
+### Anlage 11 — (zu den §§ 100, 101, 102, 160, 168, Anlage 6 und Anlage 8) Annahmen bei der Berechnung der Exposition
+
+(Fundstelle: BGBl. I 2018, 2135 - 2158 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil A: Expositionspfade
+
+1. Bei Ableitung mit Luft:
+
+1.1 Exposition durch Betastrahlung innerhalb der Abluftfahne (Betasubmersion)
+
+1.2 Exposition durch Gammastrahlung aus der Abluftfahne (Gammasubmersion)
+
+1.3 Exposition durch Gammastrahlung der am Boden abgelagerten radioaktiven Stoffe (Gammabodenstrahlung)
+
+1.4 Exposition durch Aufnahme radioaktiver Stoffe mit der Atemluft (Inhalation)
+
+1.5 Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln (Ingestion) auf dem Weg
+
+1.5.1 Luft – Pflanze
+
+1.5.2 Luft – Futterpflanze – Kuh – Milch
+
+1.5.3 Luft – Futterpflanze – Tier – Fleisch
+
+1.5.4 Luft – Muttermilch
+
+1.5.5 Luft – Nahrung – Muttermilch
+
+2. Bei Ableitung mit Wasser:
+
+2.1 Exposition durch Aufenthalt auf Sediment (Gammabodenstrahlung)
+
+2.2 Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln (Ingestion) auf dem Weg
+
+2.2.1 Trinkwasser
+
+2.2.2 Wasser – Fisch
+
+2.2.3 Viehtränke – Kuh – Milch
+
+2.2.4 Viehtränke – Tier – Fleisch
+
+2.2.5 Beregnung – Futterpflanze – Kuh – Milch
+
+2.2.6 Beregnung – Futterpflanze – Tier – Fleisch
+
+2.2.7 Beregnung – Pflanze
+
+2.2.8 Muttermilch infolge der Aufnahme radioaktiver Stoffe durch die Mutter über die oben genannten Ingestionspfade
+
+3. Ionisierende Strahlung aus kerntechnischen Anlagen, aus Anlagen im Sinne des § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes, aus Anlagen zur Erzeugung ionisierender Strahlung und aus anderen Einrichtungen:
+
+3.1 Gammastrahlung
+
+3.2 Röntgenstrahlung
+
+3.3 Neutronenstrahlung
+
+4. Bei Bodenflächen, die auf sonstigen Wegen kontaminiert wurden:
+
+4.1 Exposition durch Aufenthalt auf kontaminierten Böden oder neben kontaminierten Ablagerungen (Gammabodenstrahlung)
+
+4.2 Exposition durch Aufnahme resuspendierten Bodens oder Materials von Ablagerungen mit der Atemluft (Staubinhalation)
+
+4.3 Exposition durch Aufnahme kontaminierten Bodens oder Materials von Ablagerungen über den Mund (Bodeningestion)
+
+4.4 Exposition durch Aufnahme radioaktiver Stoffe mit Lebensmitteln, die in Privatgärten neben kontaminierten Ablagerungen (Staubpfad) oder auf kontaminierten Böden erzeugt werden
+
+Expositionspfade bleiben unberücksichtigt oder zusätzliche Expositionspfade (z. B. der Sickerwasserpfad bei kontaminierten Ablagerungen) sind zu berücksichtigen, wenn dies auf Grund der örtlichen Besonderheiten des Standortes oder auf Grund der Art der kerntechnischen Anlage, der Art der Anlage im Sinne des § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes, der Art der Anlage zur Erzeugung ionisierender Strahlung, der Art der anderen Einrichtung oder der Besonderheit der auf sonstigem Weg kontaminierten Bodenfläche begründet ist.
+
+Teil B: Lebensgewohnheiten
+
+Tabelle 1 Verzehrsraten
+
+| Mittlere Verzehrsraten der repräsentativen Personen in kg/a |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+| Alters- gruppe | ≤ 1 Jahr | > 1 – ≤ 2 Jahre | > 2 – ≤ 7 Jahre | > 7 – ≤ 12 Jahre | > 12 – ≤ 17 Jahre | > 17 Jahre |  |
+| Lebensmittel |  |  |  |  |  |  |  |
+| Trinkwasser | 55¹ | 100 | 100 | 150 | 200 | 350 | 2 |
+| Muttermilch, Milchfertigprodukte mit Trinkwasser | 200, | – | – | – | – | – | 1,6 |
+| Milch, Milchprodukte | 45 | 160 | 160 | 170 | 170 | 130 | 3 |
+| Fisch | 0,5 | 3 | 3 | 4,5 | 5 | 7,5 | 5 |
+| Fleisch, Wurst, Eier | 5 | 13 | 50 | 65 | 80 | 90 | 2 |
+| Getreide, Getreideprodukte | 12 | 30 | 80 | 95 | 110 | 110 | 2 |
+| Einheimisches Frischobst, Obstprodukte, Säfte | 25 | 45 | 65 | 65 | 60 | 35 | 3 |
+| Kartoffeln, Wurzelgemüse, Säfte | 30 | 40 | 45 | 55 | 55 | 55 | 3 |
+| Blattgemüse | 3 | 6 | 7 | 9 | 11 | 13 | 3 |
+| Gemüse, Gemüseprodukte, Säfte | 5 | 17 | 30 | 35 | 35 | 40 | 3 |
 
 Für die Lebensmittelgruppen „Trinkwasser“ und „Muttermilch, Milchfertigprodukte mit Trinkwasser“ ist anzunehmen, dass 100 Prozent der Produkte kontaminiert sind. Für alle anderen Lebensmittelgruppen ist von 50 Prozent auszugehen. Die Lebensmittelgruppe „Getreide“ sowie Kontaminationen über den Staubpfad für die Lebensmittelgruppe „Kartoffeln, Wurzelgemüse“ können bei Radionukliden der natürlichen Zerfallsreihen Uran-238 und Thorium-232 grundsätzlich unberücksichtigt bleiben.
 
@@ -3332,9 +5066,37 @@ Bei der Ermittlung der zu erwartenden Exposition nach § 100 Absatz 1 im Rahmen 
 
 _____________
 
+Tabelle 2 Atemraten
+
+| Altersgruppe | ≤ 1 Jahr | > 1 – ≤ 2 Jahre | > 2 – ≤ 7 Jahre | > 7 – ≤ 12 Jahre | > 12 – ≤ 17 Jahre | > 17 Jahre |
+| --- | --- | --- | --- | --- | --- | --- |
+| Atemrate in m³/Jahr | 1 100 | 1 900 | 3 200 | 5 640 | 7 300 | 8 100 |
+
+Tabelle 3 Aufenthaltsdauern, Aufenthaltsorte und Reduktionsfaktoren
+
+| Expositionspfade | Aufenthaltsdauern und -orte | Reduktionsfaktor |
+| --- | --- | --- |
+| Betastrahlung innerhalb der Abluftfahne | 1 760 Stunden pro Kalenderjahr im Freien | – |
+|  | 7 000 Stunden pro Kalenderjahr in Gebäuden | – |
+| Gammastrahlung aus der Abluftfahne | 1 760 Stunden pro Kalenderjahr im Freien | – |
+|  | 7 000 Stunden pro Kalenderjahr in Gebäuden | 0,3 |
+| Gammastrahlung der am Boden abgelagerten radioaktiven Stoffe | 1 760 Stunden pro Kalenderjahr im Freien | – |
+| 7 000 Stunden pro Kalenderjahr in Gebäuden | 0,3 |  |
+| Inhalation radioaktiver Stoffe | 1 760 Stunden pro Kalenderjahr im Freien | – |
+|  | 7 000 Stunden pro Kalenderjahr in Gebäuden | – |
+| Aufenthalt auf Sediment | 760 Stunden pro Kalenderjahr | – |
+| Direktstrahlung | 1 760 Stunden pro Kalenderjahr im Freien | – |
+|  | 7 000 Stunden pro Kalenderjahr in Gebäuden | fallspezifisch |
+
 Für die prospektive Berechnung der Exposition sind die in Tabelle 3 genannten Zahlenwerte für die jeweiligen Expositionspfade zu verwenden. Für den Aufenthalt im Freien sind folgende Fälle zu betrachten:
 
 Die repräsentative Person hält sich im Freien entweder 760 Stunden pro Kalenderjahr auf Sediment und die restlichen 1 000 Stunden pro Kalenderjahr an anderen Stellen oder 1 760 Stunden pro Kalenderjahr an anderen Stellen im Freien auf. Für die prospektive Berechnung der Exposition ist die insgesamt ungünstigste Variante zugrunde zu legen.
+
+Für die retrospektive Berechnung der Exposition sind, falls bekannt oder mit vertretbarem Aufwand ermittelbar, die tatsächlichen Aufenthaltsdauern und -orte während des betrachteten Zeitraums zugrunde zu legen. Andernfalls ist wie bei der prospektiven Berechnung der Exposition zu verfahren.
+
+_____________
+
+Teil C: Übrige Annahmen
 
 1. Zur Berechnung der Exposition sind die in Anlage 18 Teil B Nummer 4 genannten Dosiskoeffizienten und Vorgaben sowie weitere in den Allgemeinen Verwaltungsvorschriften genannte Dosiskoeffizienten zu verwenden.
 
@@ -3346,19 +5108,899 @@ Die repräsentative Person hält sich im Freien entweder 760 Stunden pro Kalende
 
 5. Die Festlegung von Parameterwerten ist in Verbindung mit den Berechnungsmodellen so zu treffen, dass bei dem Gesamtergebnis eine Unterschätzung der Exposition der repräsentativen Person nicht zu erwarten ist. Sind zur Berechnung der Exposition Parameter zu berücksichtigen, deren Zahlenwerte einer Schwankungsbreite unterliegen, dürfen nur in begründeten Ausnahmefällen Extremwerte der Einzelparameter gewählt werden.
 
-6. Bei der retrospektiven Berechnung der Exposition sind die standortspezifischen Verhältnisse, gegebenenfalls auch standortspezifische Modellparameter sowie aktuelle repräsentative statistische Daten, im betrachteten Zeitraum zu berücksichtigen. Es ist wie folgt vorzugehen: a)Es werden die gemessenen oder bilanzierten tatsächlichen Emissionen sowie die gemessene oder berechnete Direktstrahlung in der Umgebung des Standortes berücksichtigt.b)Es werden nur diejenigen Expositionspfade zugrunde gelegt, die auf Grund der realen Gegebenheiten in der Umgebung des Standortes tatsächlich zur Exposition beitrugen. Dabei ist insbesondere die tatsächliche Nutzung (nicht die Nutzungsmöglichkeiten) in der Umgebung maßgebend.c)Zur Berechnung der Ingestionsdosis durch Lebensmittel sind bevorzugt nur diejenigen Lebensmittelgruppen zu berücksichtigen, die im betrachteten Zeitraum in der Umgebung des Standortes erzeugt wurden. Soweit diese Informationen nicht mit vertretbarem Aufwand beschafft werden können, ist wie bei der prospektiven Berechnung der Exposition zu verfahren.d)Für die Anreicherung radioaktiver Stoffe im Boden und in anderen Umweltmedien wird einzelfallbezogen die tatsächliche Gesamtdauer der Emissionen unterstellt (Betriebsphase und gegebenenfalls auch Nachbetriebsphase).e)Es sind bevorzugt die realen Aufenthaltsdauern und -orte während des betrachteten Zeitraums zu berücksichtigen. Soweit diese Informationen nicht mit vertretbarem Aufwand beschafft werden können, ist wie bei der prospektiven Berechnung der Exposition zu verfahren. Es werden die gemessenen oder bilanzierten tatsächlichen Emissionen sowie die gemessene oder berechnete Direktstrahlung in der Umgebung des Standortes berücksichtigt. Es werden nur diejenigen Expositionspfade zugrunde gelegt, die auf Grund der realen Gegebenheiten in der Umgebung des Standortes tatsächlich zur Exposition beitrugen. Dabei ist insbesondere die tatsächliche Nutzung (nicht die Nutzungsmöglichkeiten) in der Umgebung maßgebend. Zur Berechnung der Ingestionsdosis durch Lebensmittel sind bevorzugt nur diejenigen Lebensmittelgruppen zu berücksichtigen, die im betrachteten Zeitraum in der Umgebung des Standortes erzeugt wurden. Soweit diese Informationen nicht mit vertretbarem Aufwand beschafft werden können, ist wie bei der prospektiven Berechnung der Exposition zu verfahren. Für die Anreicherung radioaktiver Stoffe im Boden und in anderen Umweltmedien wird einzelfallbezogen die tatsächliche Gesamtdauer der Emissionen unterstellt (Betriebsphase und gegebenenfalls auch Nachbetriebsphase). Es sind bevorzugt die realen Aufenthaltsdauern und -orte während des betrachteten Zeitraums zu berücksichtigen. Soweit diese Informationen nicht mit vertretbarem Aufwand beschafft werden können, ist wie bei der prospektiven Berechnung der Exposition zu verfahren.
+6. Bei der retrospektiven Berechnung der Exposition sind die standortspezifischen Verhältnisse, gegebenenfalls auch standortspezifische Modellparameter sowie aktuelle repräsentative statistische Daten, im betrachteten Zeitraum zu berücksichtigen. Es ist wie folgt vorzugehen:
+
+a) Es werden die gemessenen oder bilanzierten tatsächlichen Emissionen sowie die gemessene oder berechnete Direktstrahlung in der Umgebung des Standortes berücksichtigt.
+
+b) Es werden nur diejenigen Expositionspfade zugrunde gelegt, die auf Grund der realen Gegebenheiten in der Umgebung des Standortes tatsächlich zur Exposition beitrugen. Dabei ist insbesondere die tatsächliche Nutzung (nicht die Nutzungsmöglichkeiten) in der Umgebung maßgebend.
+
+c) Zur Berechnung der Ingestionsdosis durch Lebensmittel sind bevorzugt nur diejenigen Lebensmittelgruppen zu berücksichtigen, die im betrachteten Zeitraum in der Umgebung des Standortes erzeugt wurden. Soweit diese Informationen nicht mit vertretbarem Aufwand beschafft werden können, ist wie bei der prospektiven Berechnung der Exposition zu verfahren.
+
+d) Für die Anreicherung radioaktiver Stoffe im Boden und in anderen Umweltmedien wird einzelfallbezogen die tatsächliche Gesamtdauer der Emissionen unterstellt (Betriebsphase und gegebenenfalls auch Nachbetriebsphase).
+
+e) Es sind bevorzugt die realen Aufenthaltsdauern und -orte während des betrachteten Zeitraums zu berücksichtigen. Soweit diese Informationen nicht mit vertretbarem Aufwand beschafft werden können, ist wie bei der prospektiven Berechnung der Exposition zu verfahren.
 
 7. Bei der Ermittlung der zu erwartenden Exposition nach § 100 Absatz 1 im Rahmen des Genehmigungs- oder Anzeigeverfahrens für Tätigkeiten nach § 4 Absatz 1 Nummer 1 und Nummer 3 bis 8 des Strahlenschutzgesetzes sind die berechneten effektiven Dosen infolge der Ableitung radioaktiver Stoffe mit Luft oder Wasser mit den nachstehenden generischen radionuklidspezifischen Faktoren und expositionspfadspezifischen Faktoren zu multiplizieren.
 
+Tabelle 4 Generische radionuklidspezifische Faktoren
+
+| Expositionspfad | Faktor | Radionuklide |
+| --- | --- | --- |
+| Gammabodenstrahlung | 2 1 | I-125 I-131 |
+| Gammasubmersion | 2 | I-125, I-131 |
+| Ingestion | 7 | I-125, I-131 |
+| Betasubmersion und Inhalation | 7 | I-125, I-131 |
+
+Tabelle 5 Expositionspfadspezifische Faktoren
+
+| Expositionspfad | Faktor |
+| --- | --- |
+| Bei Ableitung mit Luft: |  |
+| – Betasubmersion | 1 |
+| – Gammasubmersion | 2 |
+| – Gammabodenstrahlung | 2 |
+| – Inhalation | 1 |
+| – Ingestion von Lebensmitteln | 3 |
+| Bei Ableitung mit Wasser: |  |
+| – Gammabodenstrahlung auf Sediment | 1 |
+| – Ingestion von Lebensmitteln | 3 |
+
+Teil D: Maximal zulässige Aktivitätskonzentrationen aus Strahlenschutzbereichen
+
+Bei mehreren Radionukliden ist die Summe der Verhältniszahlen aus der mittleren, jährlichen Konzentration der Radionuklide in Luft bzw. in Wasser in Bq/m³ (Cˉi,a) und dem jeweiligen berechneten, mittleren, jährlichen Konzentrationswert des jeweiligen Radionuklids (Ci) der Tabelle 6 oder 7 zu bestimmen (Summenformel), wobei i das jeweilige Radionuklid ist. Diese Summe darf den Wert 1 nicht überschreiten:
+
+[Abbildung: siehe amtliche Fassung]
+
 Tochternuklide sind zu berücksichtigen.
 
-1. Maximal zulässige Aktivitätskonzentration in der Luft aus Strahlenschutzbereichen 1.1InhalationDie Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Luft darf 1.1.1für Fortluftströme Q ≤ 104 m3 h-1 nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 2 oder Tabelle 8 Spalte 2 oder1.1.2für Fortluftströme 104 m3 h-1< Q ≤ 105 m3 h-1 nicht höher sein als die jeweiligen Werte der Spalte 2 der Tabellen 6 oder 8;1.2SubmersionDie Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Luft darf1.2.1für Fortluftströme Q ≤ 104 m3 h-1 nicht höher sein als das Zehnfache der Werte der Tabelle 7 Spalte 2 oder1.2.2für Fortluftströme 104 m3 h-1< Q ≤ 105 m3 h-1 nicht höher sein als die Werte der Tabelle 7 Spalte 2. Inhalation Die Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Luft darf 1.1.1für Fortluftströme Q ≤ 104 m3 h-1 nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 2 oder Tabelle 8 Spalte 2 oder1.1.2für Fortluftströme 104 m3 h-1< Q ≤ 105 m3 h-1 nicht höher sein als die jeweiligen Werte der Spalte 2 der Tabellen 6 oder 8; für Fortluftströme Q ≤ 104 m3 h-1 nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 2 oder Tabelle 8 Spalte 2 oder für Fortluftströme 104 m3 h-1< Q ≤ 105 m3 h-1 nicht höher sein als die jeweiligen Werte der Spalte 2 der Tabellen 6 oder 8; Submersion Die Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Luft darf1.2.1für Fortluftströme Q ≤ 104 m3 h-1 nicht höher sein als das Zehnfache der Werte der Tabelle 7 Spalte 2 oder1.2.2für Fortluftströme 104 m3 h-1< Q ≤ 105 m3 h-1 nicht höher sein als die Werte der Tabelle 7 Spalte 2. für Fortluftströme Q ≤ 104 m3 h-1 nicht höher sein als das Zehnfache der Werte der Tabelle 7 Spalte 2 oder für Fortluftströme 104 m3 h-1< Q ≤ 105 m3 h-1 nicht höher sein als die Werte der Tabelle 7 Spalte 2.
+1. Maximal zulässige Aktivitätskonzentration in der Luft aus Strahlenschutzbereichen
 
-2. Maximal zulässige Aktivitätskonzentration im Wasser, das aus Strahlenschutzbereichen in Abwasserkanäle eingeleitet wird 2.1IngestionDie Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Wasser darf 2.1.1für Abwassermengen ≤ 105 m3 a-1 nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4 oder2.1.2für Abwassermengen 105 m3 a-1< Q ≤ 106 m3 a-1 nicht höher sein als die jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4. Ingestion Die Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Wasser darf 2.1.1für Abwassermengen ≤ 105 m3 a-1 nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4 oder2.1.2für Abwassermengen 105 m3 a-1< Q ≤ 106 m3 a-1 nicht höher sein als die jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4. für Abwassermengen ≤ 105 m3 a-1 nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4 oder für Abwassermengen 105 m3 a-1< Q ≤ 106 m3 a-1 nicht höher sein als die jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4.
+1.1 Inhalation
 
-### Anlage 12 — (zu § 103 Absatz 3)
+Die Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Luft darf
 
-### Anlage 13 — (zu § 106 Absatz 4)
+1.1.1 für Fortluftströme Q ≤ 10⁴ m³ h⁻¹ nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 2 oder Tabelle 8 Spalte 2 oder
+
+1.1.2 für Fortluftströme 10⁴ m³ h⁻¹< Q ≤ 10⁵ m³ h⁻¹ nicht höher sein als die jeweiligen Werte der Spalte 2 der Tabellen 6 oder 8;
+
+1.2 Submersion
+
+Die Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Luft darf
+
+1.2.1 für Fortluftströme Q ≤ 10⁴ m³ h⁻¹ nicht höher sein als das Zehnfache der Werte der Tabelle 7 Spalte 2 oder
+
+1.2.2 für Fortluftströme 10⁴ m³ h⁻¹< Q ≤ 10⁵ m³ h⁻¹ nicht höher sein als die Werte der Tabelle 7 Spalte 2.
+
+2. Maximal zulässige Aktivitätskonzentration im Wasser, das aus Strahlenschutzbereichen in Abwasserkanäle eingeleitet wird
+
+2.1 Ingestion
+
+Die Aktivität des Radionuklids i im Jahresdurchschnitt im Kubikmeter Wasser darf
+
+2.1.1 für Abwassermengen ≤ 10⁵ m³ a⁻¹ nicht höher sein als das Zehnfache der jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4 oder
+
+2.1.2 für Abwassermengen 10⁵ m³ a⁻¹< Q ≤ 10⁶ m³ a⁻¹ nicht höher sein als die jeweiligen Werte der Tabelle 6 Spalte 3 oder Tabelle 8 Spalte 4.
+
+Tabelle 6 Aktivitätskonzentration Ci aus Strahlenschutzbereichen (zu Teil D Nummer 1.1 und 2)
+
+| Radionuklid | Ci |  |  |
+| --- | --- | --- | --- |
+| A = an Schwebstoffe gebunden (Luft) E = elementar (Luft) O = organisch | in der Luft in Bq/m³ | im Wasser in Bq/m³ |  |
+| 1 | 2 | 3 |  |
+| H-3 | A | 1 E+2 | 1 E+7 |
+| H-3 | O |  | 7 E+6 |
+| Be-7 | A | 6 E+2 | 5 E+6 |
+| Be-10 | A | 1 | 6 E+4 |
+| C-11 | A | 6 E+2 | 3 E+6 |
+| C-14 | A | 6 | 6 E+5 |
+| F-18 | A | 5 E+2 | 2 E+6 |
+| Na-22 | A | 1 | 4 E+4 |
+| Na-24 | A | 9 E+1 | 3 E+5 |
+| Mg-28 | A | 2 E+1 | 7 E+4 |
+| Al-26 | A | 5 E-1 | 1 E+4 |
+| Si-31 | A | 3 E+2 | 5 E+5 |
+| Si-32 | A | 3 E-1 | 1 E+5 |
+| P-32 | A | 1 | 3 E+4 |
+| P-33 | A | 2 E+1 | 3 E+5 |
+| S-35 | A | 2 E+1 | 7 E+5 |
+| S-35 | O |  | 1 E+5 |
+| Cl-36 | A | 1 E-1 | 1 E+4 |
+| Cl-38 | A | 5 E+2 | 6 E+5 |
+| Cl-39 | A | 6 E+2 | 9 E+5 |
+| K-42 | A | 2 E+2 | 2 E+5 |
+| K-43 | A | 2 E+2 | 4 E+5 |
+| K-44 | A | 1 E+3 | 9 E+5 |
+| K-45 | A | 2 E+3 | 1 E+6 |
+| Ca-41 | A | 3 | 3 E+5 |
+| Ca-45 | A | 2 | 8 E+4 |
+| Ca-47 | A | 2 E+1 | 7 E+4 |
+| Sc-43 | A | 2 E+2 | 5 E+5 |
+| Sc-44 | A | 1 E+2 | 3 E+5 |
+| Sc-44m | A | 2 E+1 | 4 E+4 |
+| Sc-46 | A | 5 | 8 E+4 |
+| Sc-47 | A | 4 E+1 | 1 E+5 |
+| Sc-48 | A | 3 E+1 | 7 E+4 |
+| Sc-49 | A | 7 E+2 | 9 E+5 |
+| Ti-44 | A | 3 E-1 | 2 E+4 |
+| Ti-45 | A | 3 E+2 | 6 E+5 |
+| V-47 | A | 8 E+2 | 1 E+6 |
+| V-48 | A | 1 E+1 | 6 E+4 |
+| V-49 | A | 8 E+2 | 2 E+6 |
+| Cr-48 | A | 1 E+2 | 6 E+5 |
+| Cr-49 | A | 8 E+2 | 1 E+6 |
+| Cr-51 | A | 8 E+2 | 3 E+6 |
+| Mn-51 | A | 6 E+2 | 8 E+5 |
+| Mn-52 | A | 2 E+1 | 7 E+4 |
+| Mn-52m | A | 8 E+2 | 1 E+6 |
+| Mn-53 | A | 2 E+2 | 2 E+6 |
+| Mn-54 | A | 2 E+1 | 2 E+5 |
+| Mn-56 | A | 2 E+2 | 3 E+5 |
+| Fe-52 | A | 4 E+1 | 7 E+4 |
+| Fe-55 | A | 2 E+1 | 1 E+5 |
+| Fe-59 | A | 8 | 2 E+4 |
+| Fe-60 | A | 1 E-1 | 1 E+3 |
+| Co-55 | A | 5 E+1 | 2 E+5 |
+| Co-56 | A | 5 | 4 E+4 |
+| Co-57 | A | 3 E+1 | 3 E+5 |
+| Co-58 | A | 2 E+1 | 1 E+5 |
+| Co-58m | A | 2 E+3 | 4 E+6 |
+| Co-60 | A | 1 | 2 E+4 |
+| Co-60m | A | 2 E+4 | 4 E+7 |
+| Co-61 | A | 6 E+2 | 1 E+6 |
+| Co-62m | A | 1 E+3 | 1 E+6 |
+| Ni-56 | A | 3 E+1 | 2 E+5 |
+| Ni-57 | A | 5 E+1 | 1 E+5 |
+| Ni-59 | A | 8 E+1 | 1 E+6 |
+| Ni-63 | A | 3 E+1 | 6 E+5 |
+| Ni-65 | A | 3 E+2 | 4 E+5 |
+| Ni-66 | A | 2 E+1 | 3 E+4 |
+| Cu-60 | A | 7 E+2 | 1 E+6 |
+| Cu-61 | A | 4 E+2 | 1 E+6 |
+| Cu-64 | A | 3 E+2 | 2 E+6 |
+| Cu-67 | A | 5 E+1 | 4 E+5 |
+| Zn-62 | A | 5 E+1 | 2 E+5 |
+| Zn-63 | A | 7 E+2 | 1 E+6 |
+| Zn-65 | A | 3 | 3 E+4 |
+| Zn-69 | A | 1 E+3 | 3 E+6 |
+| Zn-69m | A | 9 E+1 | 7 E+5 |
+| Zn-71m | A | 2 E+2 | 6 E+5 |
+| Zn-72 | A | 2 E+1 | 1 E+5 |
+| Ga-65 | A | 1 E+3 | 2 E+6 |
+| Ga-66 | A | 5 E+1 | 7 E+4 |
+| Ga-67 | A | 1 E+2 | 5 E+5 |
+| Ga-68 | A | 5 E+2 | 7 E+5 |
+| Ga-70 | A | 2 E+3 | 2 E+6 |
+| Ga-72 | A | 5 E+1 | 9 E+4 |
+| Ga-73 | A | 2 E+2 | 3 E+5 |
+| Ge-66 | A | 3 E+2 | 1 E+6 |
+| Ge-67 | A | 1 E+3 | 1 E+6 |
+| Ge-68 | A | 3 | 7 E+4 |
+| Ge-69 | A | 1 E+2 | 4 E+5 |
+| Ge-71 | A | 2 E+3 | 7 E+6 |
+| Ge-75 | A | 8 E+2 | 2 E+6 |
+| Ge-77 | A | 9 E+1 | 3 E+5 |
+| Ge-78 | A | 3 E+2 | 7 E+5 |
+| As-69 | A | 1 E+3 | 1 E+6 |
+| As-70 | A | 4 E+2 | 7 E+5 |
+| As-71 | A | 8 E+1 | 3 E+5 |
+| As-72 | A | 3 E+1 | 8 E+4 |
+| As-73 | A | 3 E+1 | 3 E+5 |
+| As-74 | A | 2 E+1 | 9 E+4 |
+| As-76 | A | 3 E+1 | 9 E+4 |
+| As-77 | A | 8 E+1 | 3 E+5 |
+| As-78 | A | 3 E+2 | 4 E+5 |
+| Se-70 | A | 3 E+2 | 9 E+5 |
+| Se-73 | A | 1 E+2 | 6 E+5 |
+| Se-73m | A | 1 E+3 | 3 E+6 |
+| Se-75 | A | 2 | 4 E+4 |
+| Se-79 | A | 4 E-2 | 5 E+3 |
+| Se-81 | A | 2 E+3 | 3 E+6 |
+| Se-81m | A | 6 E+2 | 2 E+6 |
+| Se-83 | A | 8 E+2 | 2 E+6 |
+| Br-74 | A | 6 E+2 | 1 E+6 |
+| Br-74m | A | 4 E+2 | 6 E+5 |
+| Br-75 | A | 5 E+2 | 1 E+6 |
+| Br-76 | A | 7 E+1 | 2 E+5 |
+| Br-77 | A | 3 E+2 | 1 E+6 |
+| Br-80 | A | 2 E+3 | 2 E+6 |
+| Br-80m | A | 4 E+2 | 6 E+5 |
+| Br-82 | A | 5 E+1 | 1 E+5 |
+| Br-83 | A | 7 E+2 | 2 E+6 |
+| Br-84 | A | 7 E+2 | 9 E+5 |
+| Rb-79 | A | 1 E+3 | 2 E+6 |
+| Rb-81 | A | 6 E+2 | 2 E+6 |
+| Rb-81m | A | 3 E+3 | 8 E+6 |
+| Rb-82m | A | 2 E+2 | 1 E+6 |
+| Rb-83 | A | 2 E+1 | 8 E+4 |
+| Rb-84 | A | 2 E+1 | 4 E+4 |
+| Rb-86 | A | 1 E+1 | 3 E+4 |
+| Rb-87 | A | 8 E-1 | 6 E+4 |
+| Rb-88 | A | 1 E+3 | 8 E+5 |
+| Rb-89 | A | 2 E+3 | 2 E+6 |
+| Sr-80 | A | 2 E+2 | 2 E+5 |
+| Sr-81 | A | 7 E+2 | 1 E+6 |
+| Sr-82 | A | 3 | 1 E+4 |
+| Sr-83 | A | 8 E+1 | 3 E+5 |
+| Sr-85 | A | 4 E+1 | 1 E+5 |
+| Sr-85m | A | 6 E+3 | 2 E+7 |
+| Sr-87m | A | 1 E+3 | 4 E+6 |
+| Sr-89 | A | 4 | 3 E+4 |
+| Sr-90 | A | 1 E-1 | 4 E+3 |
+| Sr-91 | A | 6 E+1 | 2 E+5 |
+| Sr-92 | A | 1 E+2 | 3 E+5 |
+| Y-86 | A | 5 E+1 | 1 E+5 |
+| Y-86m | A | 9 E+2 | 2 E+6 |
+| Y-87 | A | 7 E+1 | 2 E+5 |
+| Y-88 | A | 8 | 1 E+5 |
+| Y-90 | A | 2 E+1 | 3 E+4 |
+| Y-90m | A | 3 E+2 | 5 E+5 |
+| Y-91 | A | 4 | 3 E+4 |
+| Y-91m | A | 3 E+3 | 1 E+7 |
+| Y-92 | A | 1 E+2 | 2 E+5 |
+| Y-93 | A | 5 E+1 | 6 E+4 |
+| Y-94 | A | 8 E+2 | 9 E+5 |
+| Y-95 | A | 2 E+3 | 2 E+6 |
+| Zr-86 | A | 6 E+1 | 1 E+5 |
+| Zr-88 | A | 1 E+1 | 3 E+5 |
+| Zr-89 | A | 5 E+1 | 1 E+5 |
+| Zr-93 | A | 1 | 4 E+5 |
+| Zr-95 | A | 6 | 1 E+5 |
+| Zr-97 | A | 3 E+1 | 4 E+4 |
+| Nb-88 | A | 9 E+2 | 1 E+6 |
+| Nb-89 | A | 2 E+2 | 3 E+5 |
+| Nb-90 | A | 4 E+1 | 8 E+4 |
+| Nb-93m | A | 2 E+1 | 6 E+5 |
+| Nb-94 | A | 8 E-1 | 6 E+4 |
+| Nb-95 | A | 2 E+1 | 2 E+5 |
+| Nb-95m | A | 4 E+1 | 1 E+5 |
+| Nb-96 | A | 4 E+1 | 1 E+5 |
+| Nb-97 | A | 6 E+2 | 1 E+6 |
+| Nb-98m | A | 4 E+2 | 7 E+5 |
+| Mo-90 | A | 8 E+1 | 5 E+5 |
+| Mo-93 | A | 2 E+1 | 1 E+5 |
+| Mo-93m | A | 2 E+2 | 1 E+6 |
+| Mo-99 | A | 3 E+1 | 2 E+5 |
+| Mo-101 | A | 1 E+3 | 2 E+6 |
+| Tc-93 | A | 7 E+2 | 3 E+6 |
+| Tc-93m | A | 1 E+3 | 4 E+6 |
+| Tc-94 | A | 2 E+2 | 7 E+5 |
+| Tc-94m | A | 5 E+2 | 7 E+5 |
+| Tc-95 | A | 2 E+2 | 9 E+5 |
+| Tc-95m | A | 3 E+1 | 2 E+5 |
+| Tc-96 | A | 4 E+1 | 1 E+5 |
+| Tc-96m | A | 4 E+3 | 9 E+6 |
+| Tc-97m | A | 8 | 1 E+5 |
+| Tc-97 | A | 2 E+1 | 9 E+5 |
+| Tc-98 | A | 8 E-1 | 4 E+4 |
+| Tc-99 | A | 3 | 9 E+4 |
+| Tc-99m | A | 2 E+3 | 4 E+6 |
+| Tc-101 | A | 2 E+3 | 4 E+6 |
+| Tc-104 | A | 8 E+2 | 9 E+5 |
+| Ru-94 | A | 5 E+2 | 1 E+6 |
+| Ru-97 | A | 3 E+2 | 7 E+5 |
+| Ru-103 | A | 1 E+1 | 1 E+5 |
+| Ru-105 | A | 2 E+2 | 3 E+5 |
+| Ru-106 | A | 6 E-1 | 1 E+4 |
+| Rh-99 | A | 4 E+1 | 2 E+5 |
+| Rh-99m | A | 6 E+2 | 2 E+6 |
+| Rh-100 | A | 7 E+1 | 2 E+5 |
+| Rh-101 | A | 7 | 2 E+5 |
+| Rh-101m | A | 1 E+2 | 5 E+5 |
+| Rh-102 | A | 2 | 5 E+4 |
+| Rh-102m | A | 5 | 7 E+4 |
+| Rh-103m | A | 1 E+4 | 2 E+7 |
+| Rh-105 | A | 9 E+1 | 2 E+5 |
+| Rh-106m | A | 2 E+2 | 6 E+5 |
+| Rh-107 | A | 2 E+3 | 3 E+6 |
+| Pd-100 | A | 4 E+1 | 1 E+5 |
+| Pd-101 | A | 4 E+2 | 1 E+6 |
+| Pd-103 | A | 8 E+1 | 4 E+5 |
+| Pd-107 | A | 6 E+1 | 2 E+6 |
+| Pd-109 | A | 8 E+1 | 1 E+5 |
+| Ag-102 | A | 1 E+3 | 2 E+6 |
+| Ag-103 | A | 1 E+3 | 2 E+6 |
+| Ag-104 | A | 7 E+2 | 2 E+6 |
+| Ag-104m | A | 9 E+2 | 2 E+6 |
+| Ag-105 | A | 1 E+1 | 2 E+5 |
+| Ag-106 | A | 2 E+3 | 2 E+6 |
+| Ag-106m | A | 9 | 9 E+4 |
+| Ag-108m | A | 4 E-1 | 4 E+4 |
+| Ag-110m | A | 1 | 4 E+4 |
+| Ag-111 | A | 3 | 6 E+4 |
+| Ag-112 | A | 1 E+2 | 2 E+5 |
+| Ag-115 | A | 9 E+2 | 1 E+6 |
+| Cd-104 | A | 7 E+2 | 2 E+6 |
+| Cd-107 | A | 4 E+2 | 1 E+6 |
+| Cd-109 | A | 4 | 4 E+4 |
+| Cd-113 | A | 1 E-1 | 9 E+3 |
+| Cd-113m | A | 2 E-1 | 7 E+3 |
+| Cd-115 | A | 3 E+1 | 6 E+4 |
+| Cd-115m | A | 5 | 2 E+4 |
+| Cd-117 | A | 2 E+2 | 3 E+5 |
+| Cd-117m | A | 1 E+2 | 3 E+5 |
+| In-109 | A | 6 E+2 | 2 E+6 |
+| In-110 | A | 2 E+2 | 6 E+5 |
+| In-111 | A | 1 E+2 | 4 E+5 |
+| In-112 | A | 4 E+3 | 7 E+6 |
+| In-113m | A | 1 E+3 | 3 E+6 |
+| In-114m | A | 2 | 2 E+4 |
+| In-115m | A | 5 E+2 | 9 E+5 |
+| In-116m | A | 6 E+2 | 2 E+6 |
+| In-117 | A | 1 E+3 | 3 E+6 |
+| In-117m | A | 4 E+2 | 6 E+5 |
+| In-119m | A | 1 E+3 | 2 E+6 |
+| Sn-110 | A | 1 E+2 | 3 E+5 |
+| Sn-111 | A | 2 E+3 | 4 E+6 |
+| Sn-113 | A | 1 E+1 | 1 E+5 |
+| Sn-117m | A | 1 E+1 | 1 E+5 |
+| Sn-119m | A | 2 E+1 | 2 E+5 |
+| Sn-121 | A | 1 E+2 | 3 E+5 |
+| Sn-121m | A | 4 | 2 E+5 |
+| Sn-123 | A | 3 | 4 E+4 |
+| Sn-123m | A | 1 E+3 | 2 E+6 |
+| Sn-125 | A | 1 E+1 | 3 E+4 |
+| Sn-126 | A | 1 | 2 E+4 |
+| Sn-127 | A | 2 E+2 | 4 E+5 |
+| Sn-128 | A | 3 E+2 | 6 E+5 |
+| Sb-115 | A | 2 E+3 | 4 E+6 |
+| Sb-116 | A | 2 E+3 | 3 E+6 |
+| Sb-116m | A | 5 E+2 | 2 E+6 |
+| Sb-117 | A | 2 E+3 | 6 E+6 |
+| Sb-118m | A | 2 E+2 | 7 E+5 |
+| Sb-119 | A | 5 E+2 | 1 E+6 |
+| Sb-120 | A | 3 E+1 | 1 E+5 |
+| Sb-122 | A | 3 E+1 | 5 E+4 |
+| Sb-124 | A | 4 | 4 E+4 |
+| Sb-124m | A | 5 E+3 | 1 E+7 |
+| Sb-125 | A | 3 | 8 E+4 |
+| Sb-126 | A | 4 E-1 | 4 E+4 |
+| Sb-126m | A | 1 E+3 | 2 E+6 |
+| Sb-127 | A | 2 E+1 | 5 E+4 |
+| Sb-128 | A | 6 E+1 | 1 E+5 |
+| Sb-129 | A | 1 E+2 | 2 E+5 |
+| Sb-130 | A | 5 E+2 | 1 E+6 |
+| Sb-131 | A | 6 E+2 | 8 E+5 |
+| Te-116 | A | 2 E+2 | 6 E+5 |
+| Te-121 | A | 7 E+1 | 3 E+5 |
+| Te-121m | A | 4 | 3 E+4 |
+| Te-123 | A | 7 E-2 | 3 E+4 |
+| Te-123m | A | 6 | 5 E+4 |
+| Te-125m | A | 8 | 7 E+4 |
+| Te-127 | A | 2 E+2 | 6 E+5 |
+| Te-127m | A | 2 | 2 E+4 |
+| Te-129 | A | 7 E+2 | 1 E+6 |
+| Te-129m | A | 4 | 2 E+4 |
+| Te-131 | A | 8 E+2 | 1 E+6 |
+| Te-131m | A | 2 E+1 | 4 E+4 |
+| Te-132 | A | 9 | 2 E+4 |
+| Te-133 | A | 8 E+2 | 1 E+6 |
+| Te-133m | A | 2 E+2 | 3 E+5 |
+| Te-134 | A | 4 E+2 | 8 E+5 |
+| I-120 | E | 5 E+1 | 2 E+5 |
+| I-120m | E | 1 E+2 | 4 E+5 |
+| I-121 | E | 2 E+2 | 1 E+6 |
+| I-123 | E | 7 E+1 | 4 E+5 |
+| I-124 | E | 1 | 7 E+3 |
+| I-125 | E | 5 E-1 | 2 E+4 |
+| I-126 | E | 3 E-1 | 4 E+3 |
+| I-128 | E | 4 E+2 | 2 E+6 |
+| I-129 | E | 3 E-2 | 4 E+3 |
+| I-130 | E | 8 | 4 E+4 |
+| I-131 | E | 5 E-1 | 5 E+3 |
+| I-132 | E | 5 E+1 | 3 E+5 |
+| I-132m | E | 5 E+1 | 4 E+5 |
+| I-133 | E | 3 | 2 E+4 |
+| I-134 | E | 2 E+2 | 8 E+5 |
+| I-135 | E | 1 E+1 | 9 E+4 |
+| Cs-125 | A | 1 E+3 | 2 E+6 |
+| Cs-127 | A | 7 E+2 | 5 E+6 |
+| Cs-129 | A | 3 E+2 | 2 E+6 |
+| Cs-130 | A | 2 E+3 | 3 E+6 |
+| Cs-131 | A | 6 E+2 | 2 E+6 |
+| Cs-132 | A | 1 E+2 | 3 E+5 |
+| Cs-134 | A | 2 | 2 E+4 |
+| Cs-134m | A | 6 E+2 | 4 E+6 |
+| Cs-135 | A | 4 | 2 E+5 |
+| Cs-135m | A | 2 E+3 | 7 E+6 |
+| Cs-136 | A | 1 E+1 | 6 E+4 |
+| Cs-137 | A | 9 E-1 | 3 E+4 |
+| Cs-138 | A | 6 E+2 | 8 E+5 |
+| Ba-126 | A | 2 E+2 | 3 E+5 |
+| Ba-128 | A | 2 E+1 | 4 E+4 |
+| Ba-131 | A | 4 E+1 | 2 E+5 |
+| Ba-131m | A | 4 E+3 | 2 E+7 |
+| Ba-133 | A | 4 | 4 E+4 |
+| Ba-133m | A | 7 E+1 | 2 E+5 |
+| Ba-135m | A | 8 E+1 | 3 E+5 |
+| Ba-139 | A | 4 E+2 | 6 E+5 |
+| Ba-140 | A | 6 | 3 E+4 |
+| Ba-141 | A | 8 E+2 | 1 E+6 |
+| Ba-142 | A | 1 E+3 | 3 E+6 |
+| La-131 | A | 1 E+3 | 3 E+6 |
+| La-132 | A | 1 E+2 | 2 E+5 |
+| La-135 | A | 2 E+3 | 3 E+6 |
+| La-137 | A | 4 | 8 E+5 |
+| La-138 | A | 2 E-1 | 1 E+4 |
+| La-140 | A | 3 E+1 | 4 E+4 |
+| La-141 | A | 2 E+2 | 2 E+5 |
+| La-142 | A | 3 E+2 | 5 E+5 |
+| La-143 | A | 1 E+3 | 1 E+6 |
+| Ce-134 | A | 2 E+1 | 3 E+4 |
+| Ce-135 | A | 6 E+1 | 1 E+5 |
+| Ce-137 | A | 2 E+3 | 3 E+6 |
+| Ce-137m | A | 7 E+1 | 1 E+5 |
+| Ce-139 | A | 2 E+1 | 3 E+5 |
+| Ce-141 | A | 9 | 1 E+5 |
+| Ce-143 | A | 4 E+1 | 7 E+4 |
+| Ce-144 | A | 6 E-1 | 1 E+4 |
+| Pr-136 | A | 2 E+3 | 2 E+6 |
+| Pr-137 | A | 1 E+3 | 2 E+6 |
+| Pr-138m | A | 3 E+2 | 9 E+5 |
+| Pr-139 | A | 1 E+3 | 3 E+6 |
+| Pr-142 | A | 4 E+1 | 6 E+4 |
+| Pr-142m | A | 3 E+3 | 4 E+6 |
+| Pr-143 | A | 1 E+1 | 6 E+4 |
+| Pr-144 | A | 1 E+3 | 1 E+6 |
+| Pr-145 | A | 1 E+2 | 2 E+5 |
+| Pr-147 | A | 1 E+3 | 2 E+6 |
+| Nd-136 | A | 5 E+2 | 9 E+5 |
+| Nd-138 | A | 9 E+1 | 1 E+5 |
+| Nd-139 | A | 2 E+3 | 4 E+6 |
+| Nd-139m | A | 2 E+2 | 4 E+5 |
+| Nd-141 | A | 5 E+3 | 1 E+7 |
+| Nd-147 | A | 1 E+1 | 7 E+4 |
+| Nd-149 | A | 3 E+2 | 6 E+5 |
+| Nd-151 | A | 2 E+3 | 3 E+6 |
+| Pm-141 | A | 2 E+3 | 2 E+6 |
+| Pm-143 | A | 2 E+1 | 5 E+5 |
+| Pm-144 | A | 4 | 1 E+5 |
+| Pm-145 | A | 1 E+1 | 6 E+5 |
+| Pm-146 | A | 2 | 9 E+4 |
+| Pm-147 | A | 7 | 3 E+5 |
+| Pm-148 | A | 1 E+1 | 3 E+4 |
+| Pm-148m | A | 6 | 6 E+4 |
+| Pm-149 | A | 4 E+1 | 7 E+4 |
+| Pm-150 | A | 2 E+2 | 3 E+5 |
+| Pm-151 | A | 6 E+1 | 1 E+5 |
+| Sm-141 | A | 2 E+3 | 2 E+6 |
+| Sm-141m | A | 8 E+2 | 1 E+6 |
+| Sm-142 | A | 3 E+2 | 4 E+5 |
+| Sm-145 | A | 2 E+1 | 4 E+5 |
+| Sm-146 | A | 3 E-3 | 6 E+2 |
+| Sm-151 | A | 9 | 6 E+5 |
+| Sm-153 | A | 5 E+1 | 1 E+5 |
+| Sm-155 | A | 2 E+3 | 3 E+6 |
+| Sm-156 | A | 1 E+2 | 3 E+5 |
+| Eu-145 | A | 5 E+1 | 2 E+5 |
+| Eu-146 | A | 4 E+1 | 1 E+5 |
+| Eu-147 | A | 3 E+1 | 2 E+5 |
+| Eu-148 | A | 1 E+1 | 1 E+5 |
+| Eu-149 | A | 1 E+2 | 9 E+5 |
+| Eu-150 | A | 7 E-1 | 3 E+4 |
+| Eu-152 | A | 9 E-1 | 5 E+4 |
+| Eu-152m | A | 1 E+2 | 2 E+5 |
+| Eu-154 | A | 7 E-1 | 4 E+4 |
+| Eu-155 | A | 5 | 2 E+5 |
+| Eu-156 | A | 1 E+1 | 4 E+4 |
+| Eu-157 | A | 8 E+1 | 1 E+5 |
+| Eu-158 | A | 5 E+2 | 8 E+5 |
+| Gd-145 | A | 1 E+3 | 2 E+6 |
+| Gd-146 | A | 5 | 9 E+4 |
+| Gd-147 | A | 7 E+1 | 2 E+5 |
+| Gd-148 | A | 1 E-3 | 5 E+2 |
+| Gd-149 | A | 4 E+1 | 2 E+5 |
+| Gd-151 | A | 3 E+1 | 4 E+5 |
+| Gd-153 | A | 1 E+1 | 3 E+5 |
+| Gd-159 | A | 1 E+2 | 2 E+5 |
+| Tb-147 | A | 3 E+2 | 6 E+5 |
+| Tb-149 | A | 7 | 4 E+5 |
+| Tb-150 | A | 2 E+2 | 4 E+5 |
+| Tb-151 | A | 1 E+2 | 3 E+5 |
+| Tb-153 | A | 1 E+2 | 4 E+5 |
+| Tb-154 | A | 8 E+1 | 2 E+5 |
+| Tb-155 | A | 2 E+2 | 5 E+5 |
+| Tb-156 | A | 3 E+1 | 1 E+5 |
+| Tb-156m | A | 2 E+2 | 6 E+5 |
+| Tb-157 | A | 3 E+1 | 2 E+6 |
+| Tb-158 | A | 8 E-1 | 4 E+4 |
+| Tb-160 | A | 5 | 6 E+4 |
+| Tb-161 | A | 3 E+1 | 1 E+5 |
+| Dy-155 | A | 4 E+2 | 9 E+5 |
+| Dy-157 | A | 8 E+2 | 2 E+6 |
+| Dy-159 | A | 9 E+1 | 9 E+5 |
+| Dy-165 | A | 5 E+2 | 7 E+5 |
+| Dy-166 | A | 2 E+1 | 5 E+4 |
+| Ho-155 | A | 1 E+3 | 2 E+6 |
+| Ho-157 | A | 6 E+3 | 2 E+7 |
+| Ho-159 | A | 5 E+3 | 1 E+7 |
+| Ho-161 | A | 4 E+3 | 6 E+6 |
+| Ho-162 | A | 1 E+4 | 3 E+7 |
+| Ho-162m | A | 1 E+3 | 4 E+6 |
+| Ho-164 | A | 4 E+3 | 7 E+6 |
+| Ho-164m | A | 3 E+3 | 4 E+6 |
+| Ho-166 | A | 4 E+1 | 6 E+4 |
+| Ho-166m | A | 3 E-1 | 2 E+4 |
+| Ho-167 | A | 4 E+2 | 1 E+6 |
+| Er-161 | A | 5 E+2 | 1 E+6 |
+| Er-165 | A | 3 E+3 | 5 E+6 |
+| Er-169 | A | 3 E+1 | 2 E+5 |
+| Er-171 | A | 1 E+2 | 2 E+5 |
+| Er-172 | A | 3 E+1 | 9 E+4 |
+| Tm-162 | A | 2 E+3 | 3 E+6 |
+| Tm-166 | A | 2 E+2 | 4 E+5 |
+| Tm-167 | A | 3 E+1 | 2 E+5 |
+| Tm-170 | A | 5 | 6 E+4 |
+| Tm-171 | A | 3 E+1 | 6 E+5 |
+| Tm-172 | A | 3 E+1 | 5 E+4 |
+| Tm-173 | A | 2 E+2 | 3 E+5 |
+| Tm-175 | A | 1 E+3 | 3 E+6 |
+| Yb-162 | A | 2 E+3 | 4 E+6 |
+| Yb-166 | A | 4 E+1 | 1 E+5 |
+| Yb-167 | A | 5 E+3 | 1 E+7 |
+| Yb-169 | A | 1 E+1 | 1 E+5 |
+| Yb-175 | A | 4 E+1 | 2 E+5 |
+| Yb-177 | A | 4 E+2 | 9 E+5 |
+| Yb-178 | A | 4 E+2 | 6 E+5 |
+| Lu-169 | A | 8 E+1 | 3 E+5 |
+| Lu-170 | A | 4 E+1 | 1 E+5 |
+| Lu-171 | A | 4 E+1 | 2 E+5 |
+| Lu-172 | A | 2 E+1 | 9 E+4 |
+| Lu-173 | A | 1 E+1 | 3 E+5 |
+| Lu-174 | A | 8 | 3 E+5 |
+| Lu-174m | A | 8 | 1 E+5 |
+| Lu-176m | A | 3 E+2 | 4 E+5 |
+| Lu-177 | A | 3 E+1 | 1 E+5 |
+| Lu-177m | A | 2 | 5 E+4 |
+| Lu-178 | A | 1 E+3 | 2 E+6 |
+| Lu-178m | A | 8 E+2 | 2 E+6 |
+| Lu-179 | A | 2 E+2 | 4 E+5 |
+| Hf-170 | A | 9 E+1 | 2 E+5 |
+| Hf-172 | A | 1 | 5 E+4 |
+| Hf-173 | A | 2 E+2 | 5 E+5 |
+| Hf-175 | A | 3 E+1 | 2 E+5 |
+| Hf-177m | A | 3 E+2 | 1 E+6 |
+| Hf-178m | A | 1 E-1 | 1 E+4 |
+| Hf-179m | A | 9 | 7 E+4 |
+| Hf-180m | A | 2 E+2 | 6 E+5 |
+| Hf-181 | A | 7 | 7 E+4 |
+| Hf-182 | A | 1 E-1 | 2 E+4 |
+| Hf-182m | A | 7 E+2 | 2 E+6 |
+| Hf-183 | A | 5 E+2 | 1 E+6 |
+| Hf-184 | A | 9 E+1 | 2 E+5 |
+| Ta-172 | A | 8 E+2 | 2 E+6 |
+| Ta-173 | A | 2 E+2 | 4 E+5 |
+| Ta-174 | A | 7 E+2 | 1 E+6 |
+| Ta-175 | A | 2 E+2 | 6 E+5 |
+| Ta-176 | A | 1 E+2 | 4 E+5 |
+| Ta-177 | A | 3 E+2 | 9 E+5 |
+| Ta-178 | A | 4 E+2 | 1 E+6 |
+| Ta-179 | A | 6 E+1 | 1 E+6 |
+| Ta-180m | A | 7 E+2 | 2 E+6 |
+| Ta-182 | A | 3 | 6 E+4 |
+| Ta-182m | A | 1 E+3 | 6 E+6 |
+| Ta-183 | A | 2 E+1 | 6 E+4 |
+| Ta-184 | A | 7 E+1 | 2 E+6 |
+| Ta-185 | A | 6 E+2 | 1 E+6 |
+| Ta-186 | A | 1 E+3 | 2 E+6 |
+| W-176 | A | 6 E+2 | 1 E+6 |
+| W-177 | A | 1 E+3 | 2 E+6 |
+| W-178 | A | 3 E+2 | 5 E+5 |
+| W-179 | A | 2 E+4 | 3 E+7 |
+| W-181 | A | 4 E+2 | 1 E+6 |
+| W-185 | A | 6 E+1 | 2 E+5 |
+| W-187 | A | 1 E+2 | 2 E+5 |
+| W-188 | A | 3 E+1 | 4 E+4 |
+| Re-177 | A | 2 E+3 | 4 E+6 |
+| Re-178 | A | 2 E+3 | 3 E+6 |
+| Re-181 | A | 1 E+2 | 2 E+5 |
+| Re-182 | A | 2 E+1 | 6 E+4 |
+| Re-184 | A | 2 E+1 | 1 E+5 |
+| Re-184m | A | 5 | 5 E+4 |
+| Re-186 | A | 3 E+1 | 5 E+4 |
+| Re-186m | A | 1 | 3 E+4 |
+| Re-187 | A | 7 E+2 | 1 E+7 |
+| Re-188 | A | 4 E+1 | 5 E+4 |
+| Re-188m | A | 2 E+3 | 2 E+6 |
+| Re-189 | A | 6 E+1 | 9 E+4 |
+| Os-180 | A | 2 E+3 | 6 E+6 |
+| Os-181 | A | 4 E+2 | 1 E+6 |
+| Os-182 | A | 8 E+1 | 2 E+5 |
+| Os-185 | A | 2 E+1 | 2 E+5 |
+| Os-189m | A | 4 E+3 | 4 E+6 |
+| Os-191 | A | 2 E+1 | 1 E+5 |
+| Os-191m | A | 2 E+2 | 8 E+5 |
+| Os-193 | A | 6 E+1 | 1 E+5 |
+| Os-194 | A | 4 E-1 | 3 E+4 |
+| Ir-182 | A | 1 E+3 | 2 E+6 |
+| Ir-184 | A | 2 E+2 | 6 E+5 |
+| Ir-185 | A | 2 E+2 | 4 E+5 |
+| Ir-186 | A | 9 E+1 | 2 E+5 |
+| Ir-187 | A | 4 E+2 | 8 E+5 |
+| Ir-188 | A | 7 E+1 | 2 E+5 |
+| Ir-189 | A | 6 E+1 | 4 E+5 |
+| Ir-190 | A | 1 E+1 | 9 E+4 |
+| Ir-190m | A | 3 E+2 | 9 E+5 |
+| Ir-192 | A | 5 | 7 E+4 |
+| Ir-192m | A | 9 E-1 | 7 E+4 |
+| Ir-193m | A | 3 E+1 | 3 E+5 |
+| Ir-194 | A | 4 E+1 | 6 E+4 |
+| Ir-194m | A | 3 | 5 E+4 |
+| Ir-195 | A | 4 E+2 | 7 E+5 |
+| Ir-195m | A | 2 E+2 | 4 E+5 |
+| Pt-186 | A | 7 E+2 | 1 E+6 |
+| Pt-188 | A | 6 E+1 | 1 E+5 |
+| Pt-189 | A | 5 E+2 | 8 E+5 |
+| Pt-191 | A | 2 E+2 | 3 E+5 |
+| Pt-193 | A | 2 E+1 | 2 E+6 |
+| Pt-193m | A | 1 E+2 | 2 E+5 |
+| Pt-195m | A | 9 E+1 | 1 E+5 |
+| Pt-197 | A | 2 E+2 | 2 E+5 |
+| Pt-197m | A | 9 E+2 | 9 E+5 |
+| Pt-199 | A | 2 E+3 | 2 E+6 |
+| Pt-200 | A | 9 E+1 | 6 E+4 |
+| Au-193 | A | 3 E+2 | 7 E+5 |
+| Au-194 | A | 1 E+2 | 3 E+5 |
+| Au-195 | A | 2 E+1 | 4 E+5 |
+| Au-198 | A | 4 E+1 | 9 E+4 |
+| Au-198m | A | 2 E+1 | 7 E+4 |
+| Au-199 | A | 4 E+1 | 2 E+5 |
+| Au-200 | A | 8 E+2 | 1 E+6 |
+| Au-200m | A | 4 E+1 | 1 E+5 |
+| Au-201 | A | 2 E+3 | 3 E+6 |
+| Hg-193 | A | 4 E+2 | 3 E+6 |
+| Hg-193 | O | 9 E+2 | 1 E+6 |
+| Hg-193m | A | 1 E+2 | 3 E+5 |
+| Hg-193m | O | 2 E+2 | 8 E+5 |
+| Hg-194 | A | 1 | 1 E+5 |
+| Hg-194 | O | 4 E-1 | 7 E+3 |
+| Hg-195 | A | 4 E+2 | 9 E+5 |
+| Hg-195 | O | 9 E+2 | 3 E+6 |
+| Hg-195m | A | 6 E+1 | 2 E+5 |
+| Hg-195m | O | 2 E+2 | 4 E+5 |
+| Hg-197 | A | 1 E+2 | 4 E+5 |
+| Hg-197 | O | 4 E+2 | 9 E+5 |
+| Hg-197m | A | 6 E+1 | 2 E+5 |
+| Hg-197m | O | 2 E+2 | 6 E+5 |
+| Hg-199m | A | 9 E+2 | 2 E+6 |
+| Hg-199m | O | 2 E+3 | 3 E+6 |
+| Hg-203 | A | 1 E+1 | 2 E+5 |
+| Hg-203 | O | 1 E+1 | 6 E+4 |
+| Tl-194 | A | 5 E+3 | 1 E+7 |
+| Tl-194m | A | 1 E+3 | 2 E+6 |
+| Tl-195 | A | 2 E+3 | 4 E+6 |
+| Tl-197 | A | 2 E+3 | 4 E+6 |
+| Tl-198 | A | 4 E+2 | 2 E+6 |
+| Tl-198m | A | 6 E+2 | 2 E+6 |
+| Tl-199 | A | 1 E+3 | 4 E+6 |
+| Tl-200 | A | 2 E+2 | 7 E+5 |
+| Tl-201 | A | 5 E+2 | 1 E+6 |
+| Tl-202 | A | 1 E+2 | 3 E+5 |
+| Tl-204 | A | 1 E+1 | 7 E+4 |
+| Pb-195m | A | 1 E+3 | 3 E+6 |
+| Pb-198 | A | 4 E+2 | 2 E+6 |
+| Pb-199 | A | 7 E+2 | 3 E+6 |
+| Pb-200 | A | 9 E+1 | 4 E+5 |
+| Pb-201 | A | 2 E+2 | 9 E+5 |
+| Pb-202 | A | 2 | 3 E+4 |
+| Pb-202m | A | 3 E+2 | 1 E+6 |
+| Pb-203 | A | 1 E+2 | 6 E+5 |
+| Pb-205 | A | 4 E+1 | 4 E+5 |
+| Pb-209 | A | 5 E+2 | 2 E+6 |
+| Pb-210 | A | 7 E-3 | 1 E+2 |
+| Pb-211 | A | 3 | 3 E+5 |
+| Pb-212 | A | 2 E-1 | 6 E+3 |
+| Pb-214 | A | 2 | 3 E+5 |
+| Bi-200 | A | 8 E+2 | 2 E+6 |
+| Bi-201 | A | 4 E+2 | 9 E+5 |
+| Bi-202 | A | 5 E+2 | 1 E+6 |
+| Bi-203 | A | 1 E+2 | 3 E+5 |
+| Bi-205 | A | 3 E+1 | 1 E+5 |
+| Bi-206 | A | 2 E+1 | 6 E+4 |
+| Bi-207 | A | 1 | 9 E+4 |
+| Bi-210 | A | 4 E-1 | 6 E+4 |
+| Bi-210m | A | 1 E-2 | 4 E+3 |
+| Bi-212 | A | 1 | 3 E+5 |
+| Bi-213 | A | 1 | 4 E+5 |
+| Bi-214 | A | 2 | 6 E+5 |
+| Po-203 | A | 7 E+2 | 3 E+6 |
+| Po-205 | A | 4 E+2 | 3 E+6 |
+| Po-207 | A | 3 E+2 | 2 E+6 |
+| Po-210 | A | 8 E-3 | 3 E+1 |
+| At-207 | A | 1 E+1 | 4 E+5 |
+| At-211 | A | 3 E-1 | 7 E+3 |
+| Fr-222 | A | 3 | 1 E+5 |
+| Fr-223 | A | 2 E+1 | 3 E+4 |
+| Ra-223 | A | 4 E-3 | 2 E+2 |
+| Ra-224 | A | 1 E-2 | 3 E+2 |
+| Ra-225 | A | 4 E-3 | 1 E+2 |
+| Ra-226 | A | 4 E-3 | 2 E+2 |
+| Ra-227 | A | 8 E+1 | 8 E+5 |
+| Ra-228 | A | 2 E-3 | 3 E+1 |
+| Ac-224 | A | 3 E-1 | 9 E+4 |
+| Ac-225 | A | 4 E-3 | 2 E+3 |
+| Ac-226 | A | 3 E-2 | 6 E+3 |
+| Ac-227 | A | 7 E-5 | 3 E+1 |
+| Ac-228 | A | 9 E-1 | 1 E+5 |
+| Th-226 | A | 5 E-1 | 2 E+5 |
+| Th-227 | A | 3 E-3 | 3 E+1 |
+| Th-228 | A | 9 E-4 | 2 E+2 |
+| Th-229 | A | 2 E-4 | 8 E+1 |
+| Th-230 | A | 4 E-4 | 2 E+2 |
+| Th-231 | A | 9 E+1 | 2 E+5 |
+| Th-232 | A | 3 E-4 | 2 E+2 |
+| Th-234 | A | 5 | 2 E+4 |
+| Pa-227 | A | 5 E-1 | 2 E+5 |
+| Pa-228 | A | 5 E-1 | 7 E+4 |
+| Pa-230 | A | 4 E-2 | 3 E+4 |
+| Pa-231 | A | 3 E-4 | 7 E+1 |
+| Pa-232 | A | 4 | 1 E+5 |
+| Pa-233 | A | 8 | 9 E+4 |
+| Pa-234 | A | 8 E+1 | 2 E+5 |
+| U-230 | A | 2 E-3 | 1 E+3 |
+| U-231 | A | 8 E+1 | 3 E+5 |
+| U-232 | A | 1 E-3 | 4 E+2 |
+| U-233 | A | 4 E-3 | 2 E+3 |
+| U-234 | A | 4 E-3 | 2 E+3 |
+| U-235 | A | 4 E-3 | 3 E+3 |
+| U-236 | A | 4 E-3 | 3 E+3 |
+| U-237 | A | 2 E+1 | 1 E+5 |
+| U-238 | A | 5 E-3 | 3 E+3 |
+| U-239 | A | 1 E+3 | 3 E+6 |
+| U-240 | A | 5 E+1 | 7 E+4 |
+| Np-232 | A | 3 E+2 | 1 E+7 |
+| Np-233 | A | 1 E+4 | 4 E+7 |
+| Np-234 | A | 5 E+1 | 1 E+5 |
+| Np-235 | A | 5 E+1 | 1 E+6 |
+| Np-236 | A | 5 E-3 | 5 E+3 |
+| Np-237 | A | 7 E-4 | 4 E+2 |
+| Np-238 | A | 1 E+1 | 9 E+4 |
+| Np-239 | A | 3 E+1 | 1 E+5 |
+| Np-240 | A | 3 E+2 | 1 E+6 |
+| Pu-234 | A | 1 | 4 E+5 |
+| Pu-235 | A | 2 E+4 | 4 E+7 |
+| Pu-236 | A | 9 E-4 | 4 E+2 |
+| Pu-237 | A | 9 E+1 | 8 E+5 |
+| Pu-238 | A | 3 E-4 | 2 E+2 |
+| Pu-239 | A | 3 E-4 | 2 E+2 |
+| Pu-240 | A | 3 E-4 | 2 E+2 |
+| Pu-241 | A | 2 E-2 | 2 E+4 |
+| Pu-242 | A | 3 E-4 | 2 E+2 |
+| Pu-243 | A | 4 E+2 | 9 E+5 |
+| Pu-244 | A | 3 E-4 | 2 E+2 |
+| Pu-245 | A | 6 E+1 | 1 E+5 |
+| Pu-246 | A | 4 | 3 E+4 |
+| Am-237 | A | 1 E+3 | 5 E+6 |
+| Am-238 | A | 2 E+2 | 4 E+6 |
+| Am-239 | A | 1 E+2 | 3 E+5 |
+| Am-240 | A | 7 E+1 | 2 E+5 |
+| Am-241 | A | 4 E-4 | 2 E+2 |
+| Am-242 | A | 2 | 2 E+5 |
+| Am-242m | A | 4 E-4 | 3 E+2 |
+| Am-243 | A | 4 E-4 | 3 E+2 |
+| Am-244 | A | 1 E+1 | 2 E+5 |
+| Am-244m | A | 2 E+2 | 2 E+6 |
+| Am-245 | A | 6 E+2 | 1 E+6 |
+| Am-246 | A | 4 E+2 | 1 E+6 |
+| Am-246m | A | 1 E+3 | 2 E+6 |
+| Cm-238 | A | 7 | 1 E+6 |
+| Cm-240 | A | 1 E-2 | 4 E+3 |
+| Cm-241 | A | 9 E-1 | 8 E+4 |
+| Cm-242 | A | 6 E-3 | 2 E+3 |
+| Cm-243 | A | 5 E-4 | 3 E+2 |
+| Cm-244 | A | 6 E-4 | 3 E+2 |
+| Cm-245 | A | 4 E-4 | 2 E+2 |
+| Cm-246 | A | 4 E-4 | 2 E+2 |
+| Cm-247 | A | 4 E-4 | 3 E+2 |
+| Cm-248 | A | 1 E-4 | 6 E+1 |
+| Cm-249 | A | 9 E+2 | 2 E+6 |
+| Cm-250 | A | 2 E-5 | 1 E+1 |
+| Bk-245 | A | 2 E+1 | 1 E+5 |
+| Bk-246 | A | 9 E+1 | 2 E+5 |
+| Bk-247 | A | 5 E-4 | 1 E+2 |
+| Bk-249 | A | 2 E-1 | 4 E+4 |
+| Bk-250 | A | 4 E+1 | 6 E+5 |
+| Cf-244 | A | 3 | 9 E+5 |
+| Cf-246 | A | 7 E-2 | 2 E+4 |
+| Cf-248 | A | 4 E-3 | 6 E+2 |
+| Cf-249 | A | 5 E-4 | 1 E+2 |
+| Cf-250 | A | 1 E-3 | 2 E+2 |
+| Cf-251 | A | 5 E-4 | 1 E+2 |
+| Cf-252 | A | 2 E-3 | 2 E+2 |
+| Cf-253 | A | 2 E-2 | 9 E+3 |
+| Cf-254 | A | 8 E-4 | 8 E+1 |
+| Es-250 | A | 6 E+1 | 4 E+6 |
+| Es-251 | A | 2 E+1 | 5 E+5 |
+| Es-253 | A | 1 E-2 | 5 E+3 |
+| Es-254 | A | 4 E-3 | 6 E+2 |
+| Es-254m | A | 7 E-2 | 2 E+4 |
+| Fm-252 | A | 1 E-1 | 2 E+4 |
+| Fm-253 | A | 8 E-2 | 4 E+4 |
+| Fm-254 | A | 5 E-1 | 2 E+5 |
+| Fm-255 | A | 1 E-1 | 3 E+4 |
+| Fm-257 | A | 5 E-3 | 9 E+2 |
+| Md-257 | A | 1 | 3 E+5 |
+| Md-258 | A | 6 E-3 | 1 E+3 |
+
+Tabelle 7 Aktivitätskonzentration Ci aus Strahlenschutzbereichen (zu Teil D Nr. 1.2)
+
+| Radionuklid | Ci in der Luft in Bq/m³ |
+| --- | --- |
+| 1 | 2 |
+| C-11 | 3 E+3 |
+| N-13 | 2 E+3 |
+| O-15 | 1 E+3 |
+| Ar-37 | 2 E+8 |
+| Ar-39 | 6 E+3 |
+| Ar-41 | 2 E+2 |
+| Kr-74 | 2 E+2 |
+| Kr-76 | 5 E+2 |
+| Kr-77 | 2 E+2 |
+| Kr-79 | 9 E+2 |
+| Kr-81m | 5 E+6 |
+| Kr-81 | 4 E+4 |
+| Kr-83m | 4 E+6 |
+| Kr-85 | 4 E+3 |
+| Kr-85m | 1 E+3 |
+| Kr-87 | 2 E+2 |
+| Kr-88 | 1 E+2 |
+| Xe-120 | 6 E+2 |
+| Xe-121 | 1 E+2 |
+| Xe-122 | 3 E+3 |
+| Xe-123 | 3 E+2 |
+| Xe-125 | 9 E+2 |
+| Xe-127 | 9 E+2 |
+| Xe-129m | 1 E+4 |
+| Xe-131m | 2 E+4 |
+| Xe-133 | 7 E+3 |
+| Xe-133m | 7 E+3 |
+| Xe-135m | 5 E+2 |
+| Xe-135 | 9 E+2 |
+| Xe-138 | 2 E+2 |
+
+Tabelle 8 Aktivitätskonzentration Ci aus Strahlenschutzbereichen (zu Teil D Nummer 1.1 und 2)
+
+| Radionuklidgemisch | Ci in der Luft in Bq/m³ |
+| --- | --- |
+| 1 | 2 |
+| Beliebiges Gemisch | 1 E-5 |
+| Beliebiges Gemisch, wenn Ac-227 und Cm-250 unberücksichtigt bleiben können | 1 E-4 |
+| Beliebiges Gemisch, wenn Ac-227, Th-229, Th-230, Th-232, Pa-231, Pu-238, Pu-239, Pu-240, Pu-242, Pu-244, Am-241, Am-242m, Am-243, Cm-245, Cm-246, Cm-247, Cm-248 und Cm-250 unberücksichtigt bleiben können | 5 E-4 |
+| Beliebiges Gemisch, wenn Ac-227, Th-228, Th-229, Th-230, Th-232, Pa-231, U-232, Np-237, Pu-236, Pu-238, Pu-239, Pu-240, Pu-242, Pu-244, Am-241, Am-242m, Am-243, Cm-243, Cm-244, Cm-245, Cm-246, Cm-247, Cm-248, Cm-250, Bk-247, Cf-249, Cf-251 und Cf-254 unberücksichtigt bleiben können | 1 E-3 |
+
+| Radionuklidgemisch | Ci im Wasser in Bq/m³ |
+| --- | --- |
+| 3 | 4 |
+| Beliebiges Gemisch | 1 E+1 |
+| Beliebiges Gemisch, wenn Po-210, Ra-228, Ac-227 und Cm-250 unberücksichtigt bleiben können | 5 E+1 |
+| Beliebiges Gemisch, wenn Po-210, Ra-228, Ac-227, Th-229, Pa-231, Cm-248, Cm-250, Bk-247, Cf-249, Cf-251 und Cf-254 unberücksichtigt bleiben können | 1 E+2 |
+| Beliebiges Gemisch, wenn Sm-146, Gd-148, Pb-210, Po-210, Ra-223, Ra-224, Ra-225, Ra-226, Ra-228, Ac-227, Th-228, Th-229, Th-230, Th-232, Pa-231, U-232, Np-237, Pu-236, Pu-238, Pu-239, Pu-240, Pu-242, Pu-244, Am-241, Am-242m, Am-243, Cm-243, Cm-244, Cm-245, Cm-246, Cm-247, Cm-248, Cm-250, Bk-247, Cf-248, Cf-249, Cf-250, Cf-251, Cf-252, Cf-254, Es-254 und Fm-257 unberücksichtigt bleiben können | 1 E+3 |
+
+Mengenangabe in [l/a]. Zur jährlichen Trinkwassermenge des Säuglings von 55 l/a kommen 160 l/a, wenn angenommen wird, dass der Säugling nicht gestillt wird, sondern nur Milchfertigprodukte erhält, die überregional erzeugt werden und als nicht kontaminiert anzusetzen sind. Dabei wird angenommen, dass 0,2 kg Konzentrat (entspricht 1 l Milch) in 0,8 l Wasser aufgelöst werden.
+
+Je nach Nuklidzusammensetzung ist die ungünstigste Ernährungsvariante zugrunde zu legen.
+
+Der Anteil von Süßwasserfisch am Gesamtfischverzehr beträgt im Mittel ca. 17 Prozent und ist den regionalen Besonderheiten anzupassen.
+
+Ionisierende Strahlung aus kerntechnischen Anlagen, Anlagen im Sinne des § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes, Anlagen zur Erzeugung ionisierender Strahlung und anderer Einrichtungen.
+
+Fallspezifische Reduktionsfaktoren für Direktstrahlung (Gammadirektstrahlung und Röntgendirektstrahlung) bei Aufenthalt in Gebäuden: 0,3 bei kerntechnischen Anlagen, Anlagen im Sinne des § 9a Absatz 3 Satz 1 erster Halbsatz zweiter Satzteil des Atomgesetzes, 0,3 bei Anlagen zur Erzeugung ionisierender Strahlung und anderen Einrichtungen, die sich nicht in demselben Wohngebäude wie die repräsentative Person befinden, 1 bei Anlagen zur Erzeugung ionisierender Strahlung und anderen Einrichtungen, die sich in demselben Wohngebäude wie die repräsentative Person befinden. Bei Neutronendirektstrahlung ist der Reduktionsfaktor 1 zu verwenden.
+
+### Anlage 12 — (zu § 103 Absatz 3) Leitstellen des Bundes für die Emissions- und Immissionsüberwachung
+
+(Fundstelle: BGBl. I 2018, 2159)
+
+| Leitstelle | Umweltbereich |
+| --- | --- |
+| Deutscher Wetterdienst | Luft, Niederschlag |
+| Bundesanstalt für Gewässerkunde | Binnengewässer: Oberflächenwasser, Sediment |
+| Bundesamt für Seeschifffahrt und Hydrographie | Küstengewässer: Oberflächenwasser, Sediment |
+| Max Rubner-Institut, Bundesforschungsinstitut für Ernährung und Lebensmittel | Boden, Pflanzen, Bewuchs, Futtermittel, Nahrungsmittel pflanzlicher und tierischer Herkunft |
+| Johann Heinrich von Thünen-Institut, Bundesforschungsinstitut für Ländliche Räume, Wald und Fischerei | Fisch und Fischereierzeugnisse |
+| Bundesamt für Strahlenschutz | Ortsdosis, Ortsdosisleistung, Bodenoberfläche, Grundwasser, Trinkwasser, Abwasser, Klärschlamm, Fortluft |
+
+### Anlage 13 — (zu § 106 Absatz 4) Information der Bevölkerung zur Vorbereitung auf einen Notfall
+
+(Fundstelle: BGBl. I 2018, 2160)
 
 Die Information der Bevölkerung muss Folgendes umfassen:
 
@@ -3388,23 +6030,99 @@ Die Information der Bevölkerung muss Folgendes umfassen:
 
 13. den Hinweis, dass die Informationen des Genehmigungsinhabers bei wesentlichen Änderungen, die Auswirkungen auf die Sicherheit oder auf den Schutz der Bevölkerung haben, auf den neuesten Stand gebracht werden, und die Angabe, wie diese Informationen in ihrer jeweils aktuellen Fassung jedermann zugänglich und jederzeit im Internet abrufbar sind.
 
-### Anlage 14 — (zu § 108)
+### Anlage 14 — (zu § 108) Kriterien für die Bedeutsamkeit eines Vorkommnisses bei medizinischer Exposition und bei Exposition der untersuchten Person bei einer nichtmedizinischen Anwendung
 
-I. Untersuchungen mit ionisierender Strahlung und radioaktiven Stoffen – ohne Interventionen – mit Ausnahme von Untersuchungen mittels konventioneller Projektionsradiographie und mittels digitaler Volumentomographie der Zähne und des Kiefers1)Bezogen auf eine Gruppe von PersonenJede Überschreitung des Mittelwertes über die letzten 20 aufeinanderfolgenden Untersuchungen gleicher Untersuchungsart am selben Gerät um mehr als 100 Prozent des jeweiligen diagnostischen Referenzwertes, sobald der diagnostische Referenzwert einer einzelnen Untersuchung um 200 Prozent überschritten wurde.2)Bezogen auf eine einzelne Persona)Jede Überschreitung des volumenbezogenen Computertomographie-Dosisindex einer computertomographischen Anwendung am Gehirn von 120 Milligray und einer sonstigen computertomographischen Anwendung am Körper von 80 Milligray sowie jede Überschreitung des Gesamt-Dosisflächenproduktes einer Röntgendurchleuchtung von 20 000 Zentigray mal Quadratzentimeter. Für Anwendungen mit Geräten zur digitalen Volumentomographie gilt der zuerst überschrittene Wert von Computertomographie oder Durchleuchtung.Jede durch radioaktive Stoffe verursachte Überschreitung der vorgesehenen effektiven Dosis um mehr als 20 Millisievert oder einer Organdosis um mehr als 100 Millisievert bei einer einzelnen Untersuchung; zur Überprüfung der Einhaltung dieser Werte kann der Strahlenschutzverantwortliche die vom Bundesamt für Strahlenschutz veröffentlichten Aktionsschwellen für Aktivitäten in Megabecquerel für Untersuchungen mit radioaktiven Stoffen heranziehen.b)Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.c)Jede Personenverwechslung, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.d)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Untersuchung nicht zu erwarten war.e)Jede Verwechslung des radioaktiven Stoffs, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist. Bezogen auf eine Gruppe von Personen Jede Überschreitung des Mittelwertes über die letzten 20 aufeinanderfolgenden Untersuchungen gleicher Untersuchungsart am selben Gerät um mehr als 100 Prozent des jeweiligen diagnostischen Referenzwertes, sobald der diagnostische Referenzwert einer einzelnen Untersuchung um 200 Prozent überschritten wurde. Bezogen auf eine einzelne Persona)Jede Überschreitung des volumenbezogenen Computertomographie-Dosisindex einer computertomographischen Anwendung am Gehirn von 120 Milligray und einer sonstigen computertomographischen Anwendung am Körper von 80 Milligray sowie jede Überschreitung des Gesamt-Dosisflächenproduktes einer Röntgendurchleuchtung von 20 000 Zentigray mal Quadratzentimeter. Für Anwendungen mit Geräten zur digitalen Volumentomographie gilt der zuerst überschrittene Wert von Computertomographie oder Durchleuchtung.Jede durch radioaktive Stoffe verursachte Überschreitung der vorgesehenen effektiven Dosis um mehr als 20 Millisievert oder einer Organdosis um mehr als 100 Millisievert bei einer einzelnen Untersuchung; zur Überprüfung der Einhaltung dieser Werte kann der Strahlenschutzverantwortliche die vom Bundesamt für Strahlenschutz veröffentlichten Aktionsschwellen für Aktivitäten in Megabecquerel für Untersuchungen mit radioaktiven Stoffen heranziehen.b)Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.c)Jede Personenverwechslung, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.d)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Untersuchung nicht zu erwarten war.e)Jede Verwechslung des radioaktiven Stoffs, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist. Jede Überschreitung des volumenbezogenen Computertomographie-Dosisindex einer computertomographischen Anwendung am Gehirn von 120 Milligray und einer sonstigen computertomographischen Anwendung am Körper von 80 Milligray sowie jede Überschreitung des Gesamt-Dosisflächenproduktes einer Röntgendurchleuchtung von 20 000 Zentigray mal Quadratzentimeter. Für Anwendungen mit Geräten zur digitalen Volumentomographie gilt der zuerst überschrittene Wert von Computertomographie oder Durchleuchtung. Jede durch radioaktive Stoffe verursachte Überschreitung der vorgesehenen effektiven Dosis um mehr als 20 Millisievert oder einer Organdosis um mehr als 100 Millisievert bei einer einzelnen Untersuchung; zur Überprüfung der Einhaltung dieser Werte kann der Strahlenschutzverantwortliche die vom Bundesamt für Strahlenschutz veröffentlichten Aktionsschwellen für Aktivitäten in Megabecquerel für Untersuchungen mit radioaktiven Stoffen heranziehen. Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist. Jede Personenverwechslung, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist. Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Untersuchung nicht zu erwarten war. Jede Verwechslung des radioaktiven Stoffs, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.
+(Fundstelle: BGBl. I 2018, 2161 - 2162 bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-II. Interventionen1)Bezogen auf eine Gruppe von PersonenJede Überschreitung des Mittelwertes über die letzten 20 aufeinanderfolgenden Interventionen gleicher Untersuchungsart um mehr als 100 Prozent des jeweiligen diagnostischen Referenzwertes, sobald der diagnostische Referenzwert einer einzelnen Untersuchung um 200 Prozent überschritten wurde.2)Bezogen auf eine einzelne Person, wenn die Intervention zum Zweck der Untersuchung der Person erfolgt a)Jede Überschreitung des Gesamt-Dosisflächenproduktes von 20 000 Zentigray mal Quadratzentimeter.b)Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.c)Jede Personenverwechslung.d)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war.3)bezogen auf eine einzelne Person, wenn die Intervention zum Zweck der Behandlung der Person erfolgt a)Jede Überschreitung des Gesamt-Dosisflächenproduktes von 50 000 Zentigray mal Quadratzentimeter, wenn akut oder innerhalb von 21 Tagen nach der interventionellen Untersuchung ein deterministischer Hautschaden zweiten oder höheren Grades auftritt.b)Jede Personen- oder Körperteilverwechslung.c)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war. Bezogen auf eine Gruppe von Personen Jede Überschreitung des Mittelwertes über die letzten 20 aufeinanderfolgenden Interventionen gleicher Untersuchungsart um mehr als 100 Prozent des jeweiligen diagnostischen Referenzwertes, sobald der diagnostische Referenzwert einer einzelnen Untersuchung um 200 Prozent überschritten wurde. Bezogen auf eine einzelne Person, wenn die Intervention zum Zweck der Untersuchung der Person erfolgt a)Jede Überschreitung des Gesamt-Dosisflächenproduktes von 20 000 Zentigray mal Quadratzentimeter.b)Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.c)Jede Personenverwechslung.d)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war. Jede Überschreitung des Gesamt-Dosisflächenproduktes von 20 000 Zentigray mal Quadratzentimeter. Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist. Jede Personenverwechslung. Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war. bezogen auf eine einzelne Person, wenn die Intervention zum Zweck der Behandlung der Person erfolgt a)Jede Überschreitung des Gesamt-Dosisflächenproduktes von 50 000 Zentigray mal Quadratzentimeter, wenn akut oder innerhalb von 21 Tagen nach der interventionellen Untersuchung ein deterministischer Hautschaden zweiten oder höheren Grades auftritt.b)Jede Personen- oder Körperteilverwechslung.c)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war. Jede Überschreitung des Gesamt-Dosisflächenproduktes von 50 000 Zentigray mal Quadratzentimeter, wenn akut oder innerhalb von 21 Tagen nach der interventionellen Untersuchung ein deterministischer Hautschaden zweiten oder höheren Grades auftritt. Jede Personen- oder Körperteilverwechslung. Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war.
+I. Untersuchungen mit ionisierender Strahlung und radioaktiven Stoffen – ohne Interventionen – mit Ausnahme von Untersuchungen mittels konventioneller Projektionsradiographie und mittels digitaler Volumentomographie der Zähne und des Kiefers
 
-III. Behandlungen mit ionisierender Strahlung und umschlossenen radioaktiven Stoffen1)Jede Abweichung der Gesamtdosis im Zielvolumen oder am Referenzpunkt um mehr als 10 Prozent von der im Bestrahlungsplan festgelegten Dosis, sofern die Abweichung mindestens 4 Gray beträgt.2)Jede ungeplante Überschreitung der in der Arbeitsanweisung festgelegten Dosisbeschränkung für Risikoorgane, sofern die Überschreitung mehr als 10 Prozent beträgt.3)Jede Abweichung der mittleren Gesamtdosis um mehr als 10 Prozent von der festgelegten mittleren Dosis im Zielvolumen oder für Risikoorgane.4)Jede Abweichung von der im Bestrahlungsplan festgelegten Gesamtbehandlungszeit um mehr als eine Woche, sofern die Abweichung nicht durch die behandelte Person bedingt ist.5)Jede Personen- oder Bestrahlungsplanverwechslung.6)Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Behandlung nicht zu erwarten war. Jede Abweichung der Gesamtdosis im Zielvolumen oder am Referenzpunkt um mehr als 10 Prozent von der im Bestrahlungsplan festgelegten Dosis, sofern die Abweichung mindestens 4 Gray beträgt. Jede ungeplante Überschreitung der in der Arbeitsanweisung festgelegten Dosisbeschränkung für Risikoorgane, sofern die Überschreitung mehr als 10 Prozent beträgt. Jede Abweichung der mittleren Gesamtdosis um mehr als 10 Prozent von der festgelegten mittleren Dosis im Zielvolumen oder für Risikoorgane. Jede Abweichung von der im Bestrahlungsplan festgelegten Gesamtbehandlungszeit um mehr als eine Woche, sofern die Abweichung nicht durch die behandelte Person bedingt ist. Jede Personen- oder Bestrahlungsplanverwechslung. Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Behandlung nicht zu erwarten war.
+1) Bezogen auf eine Gruppe von Personen
 
-IV. Behandlungen mit offenen radioaktiven Stoffen1)Jede Abweichung der verabreichten Gesamtaktivität von der festgelegten Aktivität um mehr als 10 Prozent.2)Jedes Auftreten einer deterministischen Wirkung, die bei der festgelegten Behandlung nicht zu erwarten war.3)Jede Personen- oder Körperteilverwechslung oder Verwechslung des radioaktiven Stoffes.4)Jedes Auftreten eines Paravasates nach Injektion des radioaktiven Stoffes, sofern mehr als 15 Prozent der vorgesehenen Aktivität fehlappliziert wurde.5)Jede Kontamination durch einen radioaktiven Stoff, wenn es zu einer unbeabsichtigten Exposition der behandelten Person gekommen ist und die daraus resultierende effektive Dosis 20 Millisievert oder die Organ-Äquivalentdosis 100 Millisievert überschreitet. Jede Abweichung der verabreichten Gesamtaktivität von der festgelegten Aktivität um mehr als 10 Prozent. Jedes Auftreten einer deterministischen Wirkung, die bei der festgelegten Behandlung nicht zu erwarten war. Jede Personen- oder Körperteilverwechslung oder Verwechslung des radioaktiven Stoffes. Jedes Auftreten eines Paravasates nach Injektion des radioaktiven Stoffes, sofern mehr als 15 Prozent der vorgesehenen Aktivität fehlappliziert wurde. Jede Kontamination durch einen radioaktiven Stoff, wenn es zu einer unbeabsichtigten Exposition der behandelten Person gekommen ist und die daraus resultierende effektive Dosis 20 Millisievert oder die Organ-Äquivalentdosis 100 Millisievert überschreitet.
+Jede Überschreitung des Mittelwertes über die letzten 20 aufeinanderfolgenden Untersuchungen gleicher Untersuchungsart am selben Gerät um mehr als 100 Prozent des jeweiligen diagnostischen Referenzwertes, sobald der diagnostische Referenzwert einer einzelnen Untersuchung um 200 Prozent überschritten wurde.
 
-V. Betreuungs- und Begleitpersonen nach § 2 Absatz 8 Nummer 3 des Strahlenschutzgesetzes Jede unbeabsichtigte Überschreitung der effektiven Dosis von 1 Millisievert für eine Betreuungs- und Begleitperson.
+2) Bezogen auf eine einzelne Person
 
-VI. Anwendung ionisierender Strahlung oder radioaktiver Stoffe am Menschen zum Zweck der medizinischen Forschung1)Für nach § 31 des Strahlenschutzgesetzes genehmigte Anwendungen jedes nach den in den Abschnitten I bis V genannten Kriterien bedeutsame Vorkommnis; sofern nach § 138 Absatz 6 Satz 2 die Genehmigungsbehörde abweichende Werte festlegt, sind bei der Anwendung von Abschnitt I Nummer 1 und Abschnitt II Nummer 1 diese Werte anstelle der diagnostischen Referenzwerte heranzuziehen.2)Für nach § 32 des Strahlenschutzgesetzes angezeigte Anwendungen jedes nach den in den Abschnitten I, II und V genannten Kriterien bedeutsame Vorkommnis.3)Für Untersuchungen zum Zweck der medizinischen Forschung jede Überschreitung der Dosisgrenzwerte nach § 137 Absatz 2 oder 3. Für nach § 31 des Strahlenschutzgesetzes genehmigte Anwendungen jedes nach den in den Abschnitten I bis V genannten Kriterien bedeutsame Vorkommnis; sofern nach § 138 Absatz 6 Satz 2 die Genehmigungsbehörde abweichende Werte festlegt, sind bei der Anwendung von Abschnitt I Nummer 1 und Abschnitt II Nummer 1 diese Werte anstelle der diagnostischen Referenzwerte heranzuziehen. Für nach § 32 des Strahlenschutzgesetzes angezeigte Anwendungen jedes nach den in den Abschnitten I, II und V genannten Kriterien bedeutsame Vorkommnis. Für Untersuchungen zum Zweck der medizinischen Forschung jede Überschreitung der Dosisgrenzwerte nach § 137 Absatz 2 oder 3.
+a) Jede Überschreitung des volumenbezogenen Computertomographie-Dosisindex einer computertomographischen Anwendung am Gehirn von 120 Milligray und einer sonstigen computertomographischen Anwendung am Körper von 80 Milligray sowie jede Überschreitung des Gesamt-Dosisflächenproduktes einer Röntgendurchleuchtung von 20 000 Zentigray mal Quadratzentimeter. Für Anwendungen mit Geräten zur digitalen Volumentomographie gilt der zuerst überschrittene Wert von Computertomographie oder Durchleuchtung.
 
-VII. Ereignisse mit beinahe erfolgter Exposition Jedes außerhalb der qualitätssichernden Maßnahmen entdeckte Ereignis mit beinahe erfolgter Exposition, für das eines der Kriterien der Abschnitte I bis VI zutreffen würde, wenn die Exposition tatsächlich aufgetreten wäre.
+Jede durch radioaktive Stoffe verursachte Überschreitung der vorgesehenen effektiven Dosis um mehr als 20 Millisievert oder einer Organdosis um mehr als 100 Millisievert bei einer einzelnen Untersuchung; zur Überprüfung der Einhaltung dieser Werte kann der Strahlenschutzverantwortliche die vom Bundesamt für Strahlenschutz veröffentlichten Aktionsschwellen für Aktivitäten in Megabecquerel für Untersuchungen mit radioaktiven Stoffen heranziehen.
 
-### Anlage 15 — (zu § 108)
+b) Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.
+
+c) Jede Personenverwechslung, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.
+
+d) Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Untersuchung nicht zu erwarten war.
+
+e) Jede Verwechslung des radioaktiven Stoffs, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.
+
+II. Interventionen
+
+1) Bezogen auf eine Gruppe von Personen
+
+Jede Überschreitung des Mittelwertes über die letzten 20 aufeinanderfolgenden Interventionen gleicher Untersuchungsart um mehr als 100 Prozent des jeweiligen diagnostischen Referenzwertes, sobald der diagnostische Referenzwert einer einzelnen Untersuchung um 200 Prozent überschritten wurde.
+
+2) Bezogen auf eine einzelne Person, wenn die Intervention zum Zweck der Untersuchung der Person erfolgt
+
+a) Jede Überschreitung des Gesamt-Dosisflächenproduktes von 20 000 Zentigray mal Quadratzentimeter.
+
+b) Jede Wiederholung einer Anwendung, insbesondere auf Grund einer Körperteilverwechslung, eines Einstellungsfehlers oder eines vorausgegangenen Gerätedefekts, wenn für die daraus resultierende gesamte zusätzliche Exposition das Kriterium nach Buchstabe a erfüllt ist.
+
+c) Jede Personenverwechslung.
+
+d) Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war.
+
+3) bezogen auf eine einzelne Person, wenn die Intervention zum Zweck der Behandlung der Person erfolgt
+
+a) Jede Überschreitung des Gesamt-Dosisflächenproduktes von 50 000 Zentigray mal Quadratzentimeter, wenn akut oder innerhalb von 21 Tagen nach der interventionellen Untersuchung ein deterministischer Hautschaden zweiten oder höheren Grades auftritt.
+
+b) Jede Personen- oder Körperteilverwechslung.
+
+c) Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Intervention nicht zu erwarten war.
+
+III. Behandlungen mit ionisierender Strahlung und umschlossenen radioaktiven Stoffen
+
+1) Jede Abweichung der Gesamtdosis im Zielvolumen oder am Referenzpunkt um mehr als 10 Prozent von der im Bestrahlungsplan festgelegten Dosis, sofern die Abweichung mindestens 4 Gray beträgt.
+
+2) Jede ungeplante Überschreitung der in der Arbeitsanweisung festgelegten Dosisbeschränkung für Risikoorgane, sofern die Überschreitung mehr als 10 Prozent beträgt.
+
+3) Jede Abweichung der mittleren Gesamtdosis um mehr als 10 Prozent von der festgelegten mittleren Dosis im Zielvolumen oder für Risikoorgane.
+
+4) Jede Abweichung von der im Bestrahlungsplan festgelegten Gesamtbehandlungszeit um mehr als eine Woche, sofern die Abweichung nicht durch die behandelte Person bedingt ist.
+
+5) Jede Personen- oder Bestrahlungsplanverwechslung.
+
+6) Jedes Auftreten einer deterministischen Wirkung, die für die festgelegte Behandlung nicht zu erwarten war.
+
+IV. Behandlungen mit offenen radioaktiven Stoffen
+
+1) Jede Abweichung der verabreichten Gesamtaktivität von der festgelegten Aktivität um mehr als 10 Prozent.
+
+2) Jedes Auftreten einer deterministischen Wirkung, die bei der festgelegten Behandlung nicht zu erwarten war.
+
+3) Jede Personen- oder Körperteilverwechslung oder Verwechslung des radioaktiven Stoffes.
+
+4) Jedes Auftreten eines Paravasates nach Injektion des radioaktiven Stoffes, sofern mehr als 15 Prozent der vorgesehenen Aktivität fehlappliziert wurde.
+
+5) Jede Kontamination durch einen radioaktiven Stoff, wenn es zu einer unbeabsichtigten Exposition der behandelten Person gekommen ist und die daraus resultierende effektive Dosis 20 Millisievert oder die Organ-Äquivalentdosis 100 Millisievert überschreitet.
+
+V. Betreuungs- und Begleitpersonen nach § 2 Absatz 8 Nummer 3 des Strahlenschutzgesetzes
+
+Jede unbeabsichtigte Überschreitung der effektiven Dosis von 1 Millisievert für eine Betreuungs- und Begleitperson.
+
+VI. Anwendung ionisierender Strahlung oder radioaktiver Stoffe am Menschen zum Zweck der medizinischen Forschung
+
+1) Für nach § 31 des Strahlenschutzgesetzes genehmigte Anwendungen jedes nach den in den Abschnitten I bis V genannten Kriterien bedeutsame Vorkommnis; sofern nach § 138 Absatz 6 Satz 2 die Genehmigungsbehörde abweichende Werte festlegt, sind bei der Anwendung von Abschnitt I Nummer 1 und Abschnitt II Nummer 1 diese Werte anstelle der diagnostischen Referenzwerte heranzuziehen.
+
+2) Für nach § 32 des Strahlenschutzgesetzes angezeigte Anwendungen jedes nach den in den Abschnitten I, II und V genannten Kriterien bedeutsame Vorkommnis.
+
+3) Für Untersuchungen zum Zweck der medizinischen Forschung jede Überschreitung der Dosisgrenzwerte nach § 137 Absatz 2 oder 3.
+
+VII. Ereignisse mit beinahe erfolgter Exposition
+
+Jedes außerhalb der qualitätssichernden Maßnahmen entdeckte Ereignis mit beinahe erfolgter Exposition, für das eines der Kriterien der Abschnitte I bis VI zutreffen würde, wenn die Exposition tatsächlich aufgetreten wäre.
+
+### Anlage 15 — (zu § 108) Kriterien für die Bedeutsamkeit eines Vorkommnisses in einer geplanten Expositionssituation
+
+(Fundstelle: BGBl. I 2018, 2163)
 
 1. Exposition einer beruflich exponierten Person, die einen Grenzwert der Körperdosis – effektive Dosis oder Organ-Äquivalentdosis – nach § 78 des Strahlenschutzgesetzes überschreitet, sofern die Exposition nicht eine besonders zugelassene Exposition nach § 74 darstellt.
 
@@ -3412,13 +6130,27 @@ VII. Ereignisse mit beinahe erfolgter Exposition Jedes außerhalb der qualitäts
 
 3. Überschreitung der zulässigen Ableitung radioaktiver Stoffe mit Luft oder Wasser.
 
-4. Freisetzungen radioaktiver Stoffe: a)innerhalb eines als Kontrollbereich gekennzeichneten Bereichs, soweit dieser nicht als Sperrbereich gekennzeichnet ist, wenn die Ortsdosisleistung den Wert von 3 Millisievert pro Stunde für mehr als 24 Stunden überschreitet,b)innerhalb eines Überwachungsbereichs, so dass die Einrichtung eines neuen Kontrollbereichs erforderlich ist, oderc)in die Umgebung mit Aktivitäten über den Freigrenzen nach Anlage 4 Tabelle 1 Spalte 2. innerhalb eines als Kontrollbereich gekennzeichneten Bereichs, soweit dieser nicht als Sperrbereich gekennzeichnet ist, wenn die Ortsdosisleistung den Wert von 3 Millisievert pro Stunde für mehr als 24 Stunden überschreitet, innerhalb eines Überwachungsbereichs, so dass die Einrichtung eines neuen Kontrollbereichs erforderlich ist, oder in die Umgebung mit Aktivitäten über den Freigrenzen nach Anlage 4 Tabelle 1 Spalte 2.
+4. Freisetzungen radioaktiver Stoffe:
 
-5. Kontaminationen: a)Kontamination innerhalb eines Kontrollbereichs, in einem Bereich, der bestimmungsgemäß nicht kontaminiert sein kann, die das Tausendfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel mehr als das Hundertfache der Werte der Anlage 4 Tabelle 1 Spalte 2 beträgt,b)Kontamination innerhalb eines Überwachungsbereichs, in einem Bereich, der bestimmungsgemäß nicht kontaminiert sein kann, die das Hundertfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel mehr als das Zehnfache der Werte der Anlage 4 Tabelle 1 Spalte 2 beträgt oderc)Kontamination, die nicht durch Buchstabe a oder b erfasst ist, die das Zehnfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel die Werte der Anlage 4 Tabelle 1 Spalte 2 überschreitet. Kontamination innerhalb eines Kontrollbereichs, in einem Bereich, der bestimmungsgemäß nicht kontaminiert sein kann, die das Tausendfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel mehr als das Hundertfache der Werte der Anlage 4 Tabelle 1 Spalte 2 beträgt, Kontamination innerhalb eines Überwachungsbereichs, in einem Bereich, der bestimmungsgemäß nicht kontaminiert sein kann, die das Hundertfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel mehr als das Zehnfache der Werte der Anlage 4 Tabelle 1 Spalte 2 beträgt oder Kontamination, die nicht durch Buchstabe a oder b erfasst ist, die das Zehnfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel die Werte der Anlage 4 Tabelle 1 Spalte 2 überschreitet.
+a) innerhalb eines als Kontrollbereich gekennzeichneten Bereichs, soweit dieser nicht als Sperrbereich gekennzeichnet ist, wenn die Ortsdosisleistung den Wert von 3 Millisievert pro Stunde für mehr als 24 Stunden überschreitet,
+
+b) innerhalb eines Überwachungsbereichs, so dass die Einrichtung eines neuen Kontrollbereichs erforderlich ist, oder
+
+c) in die Umgebung mit Aktivitäten über den Freigrenzen nach Anlage 4 Tabelle 1 Spalte 2.
+
+5. Kontaminationen:
+
+a) Kontamination innerhalb eines Kontrollbereichs, in einem Bereich, der bestimmungsgemäß nicht kontaminiert sein kann, die das Tausendfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel mehr als das Hundertfache der Werte der Anlage 4 Tabelle 1 Spalte 2 beträgt,
+
+b) Kontamination innerhalb eines Überwachungsbereichs, in einem Bereich, der bestimmungsgemäß nicht kontaminiert sein kann, die das Hundertfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel mehr als das Zehnfache der Werte der Anlage 4 Tabelle 1 Spalte 2 beträgt oder
+
+c) Kontamination, die nicht durch Buchstabe a oder b erfasst ist, die das Zehnfache der Werte der Anlage 4 Tabelle 1 Spalte 5 überschreitet und deren Gesamtaktivität in Becquerel die Werte der Anlage 4 Tabelle 1 Spalte 2 überschreitet.
 
 6. Außergewöhnlicher Ereignisablauf oder Betriebszustand von erheblich sicherheitstechnischer Bedeutung beim Betrieb einer Röntgeneinrichtung, eines genehmigungsbedürftigen Störstrahlers, bei Anlagen zur Erzeugung ionisierender Strahlung oder beim Umgang mit oder der Beförderung von radioaktiven Stoffen.
 
-### Anlage 16 — (zu § 149)
+### Anlage 16 — (zu § 149) Kriterien zur Bestimmung der Art und des Ausmaßes des mit einer Tätigkeit verbundenen Risikos
+
+(Fundstelle: BGBl. I 2018, 2164)
 
 In welchen zeitlichen Abständen regelmäßige Vor-Ort-Prüfungen bei einem Strahlenschutzverantwortlichen durchzuführen sind, richtet sich nach einer systematischen Beurteilung der mit der Tätigkeit verbundenen Risiken, insbesondere anhand folgender Kriterien:
 
@@ -3436,19 +6168,43 @@ In welchen zeitlichen Abständen regelmäßige Vor-Ort-Prüfungen bei einem Stra
 
 7. weitere risikorelevante Bedingungen bei Tätigkeiten nach § 4 Absatz 1 des Strahlenschutzgesetzes in geplanten Expositionssituationen.
 
-### Anlage 17 — (zu § 159)
+### Anlage 17 — (zu § 159) Aktivitätsindex und nicht zu überschreitende Werte nach § 135 Absatz 1 Satz 3 des Strahlenschutzgesetzes
+
+(Fundstelle: BGBl. I 2018, 2165)
+
+Unter Berücksichtigung der Baustoffflächendichte ρ ⋅ d mit der Baustoffdichte ρ in der Einheit Kilogramm je Kubikmeter und der Baustoffdicke im Bauwerk d in der Einheit Meter mit den spezifischen Aktivitäten der Radionuklide Radium-226 CRa226, Thorium-232 (oder seines Zerfallsprodukts Radium-228) CTh232 und Kalium-40 CK40 im Baustoff in der Einheit Becquerel pro Kilogramm ergibt sich der Aktivitätsindex I zu:
+
+[Abbildung: siehe amtliche Fassung]
+
+Überschreitet die Flächendichte ρ ⋅ d den Wert von 500 Kilogramm je Quadratmeter, so ist stattdessen in der Formel der Wert ρ ⋅ d mit 500 Kilogramm je Quadratmeter anzusetzen. Der Referenzwert in Höhe von 1 Millisievert pro Jahr gilt als eingehalten, wenn der Aktivitätsindex I den Wert 1 nicht überschreitet.
 
 Für Dünnschichtmaterialien, also Baustoffe mit einer Dicke von bis zu 0,03 Meter, die nur in Kombination mit einer sie stützenden oder sie tragenden den Raum begrenzenden Oberfläche – Wand, Decke, Boden – verwendet werden – zum Beispiel Fliesen –, ist zur generischen Berücksichtigung der dahinterliegenden Oberfläche ein Beitrag von 0,48 zum Index zu addieren.
 
 Ist die Baustoffdicke im Bauwerk nicht bekannt, so ist d = 0,2 Meter zu setzen.
 
-### Anlage 18 — (zu den §§ 171, 197)
+### Anlage 18 — (zu den §§ 171, 197) Dosis- und Messgrößen
+
+(Fundstelle: BGBl. I 2018, 2166 - 2168 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil A: Messgrößen für äußere Strahlung
 
 Messgrößen für äußere Strahlung sind
 
-1. für die Personendosis die Tiefen-Personendosis Hp(10), die Augenlinsen-Personendosis Hp(3) und die Oberflächen-Personendosis Hp(0,07): a)die Tiefen-Personendosis Hp(10) ist die Äquivalentdosis in 10 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters;b)die Augenlinsen-Personendosis Hp(3) ist die Äquivalentdosis in 3 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters;c)die Oberflächen-Personendosis Hp(0,07) ist die Äquivalentdosis in 0,07 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters; die Tiefen-Personendosis Hp(10) ist die Äquivalentdosis in 10 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters; die Augenlinsen-Personendosis Hp(3) ist die Äquivalentdosis in 3 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters; die Oberflächen-Personendosis Hp(0,07) ist die Äquivalentdosis in 0,07 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters;
+1. für die Personendosis die Tiefen-Personendosis Hp(10), die Augenlinsen-Personendosis Hp(3) und die Oberflächen-Personendosis Hp(0,07):
 
-2. für die Ortsdosis die Umgebungs-Äquivalentdosis H*(10), die Richtungs-Äquivalentdosis in 3 Millimeter Tiefe H'(3,Ω) und die Richtungs-Äquivalentdosis in 0,07 Millimeter Tiefe H'(0,07,Ω): a)die Umgebungs-Äquivalentdosis H*(10) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen ausgerichteten und aufgeweiteten Strahlungsfeld in 10 Millimeter Tiefe auf dem der Einfallsrichtung der Strahlung entgegengesetzt orientierten Radius der ICRU-Kugel erzeugt würde;b)die Richtungs-Äquivalentdosis H'(3,Ω) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen aufgeweiteten Strahlungsfeld in 3 Millimeter Tiefe auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel erzeugt würde;c)die Richtungs-Äquivalentdosis H'(0,07,Ω) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen aufgeweiteten Strahlungsfeld in 0,07 Millimeter Tiefe auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel erzeugt würde. die Umgebungs-Äquivalentdosis H*(10) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen ausgerichteten und aufgeweiteten Strahlungsfeld in 10 Millimeter Tiefe auf dem der Einfallsrichtung der Strahlung entgegengesetzt orientierten Radius der ICRU-Kugel erzeugt würde; die Richtungs-Äquivalentdosis H'(3,Ω) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen aufgeweiteten Strahlungsfeld in 3 Millimeter Tiefe auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel erzeugt würde; die Richtungs-Äquivalentdosis H'(0,07,Ω) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen aufgeweiteten Strahlungsfeld in 0,07 Millimeter Tiefe auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel erzeugt würde.
+a) die Tiefen-Personendosis Hp(10) ist die Äquivalentdosis in 10 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters;
+
+b) die Augenlinsen-Personendosis Hp(3) ist die Äquivalentdosis in 3 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters;
+
+c) die Oberflächen-Personendosis Hp(0,07) ist die Äquivalentdosis in 0,07 Millimeter Tiefe im Körper an der Tragestelle des für die Messung vorgesehenen Dosimeters;
+
+2. für die Ortsdosis die Umgebungs-Äquivalentdosis H*(10), die Richtungs-Äquivalentdosis in 3 Millimeter Tiefe H'(3,Ω) und die Richtungs-Äquivalentdosis in 0,07 Millimeter Tiefe H'(0,07,Ω):
+
+a) die Umgebungs-Äquivalentdosis H*(10) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen ausgerichteten und aufgeweiteten Strahlungsfeld in 10 Millimeter Tiefe auf dem der Einfallsrichtung der Strahlung entgegengesetzt orientierten Radius der ICRU-Kugel erzeugt würde;
+
+b) die Richtungs-Äquivalentdosis H'(3,Ω) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen aufgeweiteten Strahlungsfeld in 3 Millimeter Tiefe auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel erzeugt würde;
+
+c) die Richtungs-Äquivalentdosis H'(0,07,Ω) am interessierenden Punkt im tatsächlichen Strahlungsfeld ist die Äquivalentdosis, die im zugehörigen aufgeweiteten Strahlungsfeld in 0,07 Millimeter Tiefe auf einem in festgelegter Richtung Ω orientierten Radius der ICRU-Kugel erzeugt würde.
 
 Dabei ist
 
@@ -3456,24 +6212,177 @@ Dabei ist
 
 2. ein aufgeweitetes und ausgerichtetes Feld ein idealisiertes Strahlungsfeld, das aufgeweitet ist und in dem die Strahlung zusätzlich in eine Richtung ausgerichtet ist,
 
-3. die ICRU-Kugel ein kugelförmiges Phantom von 30 Zentimeter Durchmesser aus ICRU-Weichteilgewebe (gewebeäquivalentes Material der Dichte 1 g/cm3, Zusammensetzung: 76,2 Prozent Sauerstoff, 11,1 Prozent Kohlenstoff, 10,1 Prozent Wasserstoff, 2,6 Prozent Stickstoff).
+3. die ICRU-Kugel ein kugelförmiges Phantom von 30 Zentimeter Durchmesser aus ICRU-Weichteilgewebe (gewebeäquivalentes Material der Dichte 1 g/cm³, Zusammensetzung: 76,2 Prozent Sauerstoff, 11,1 Prozent Kohlenstoff, 10,1 Prozent Wasserstoff, 2,6 Prozent Stickstoff).
 
-1. Berechnung der Organ-Äquivalentdosis HT: Die durch die Strahlung R erzeugte Organ-Äquivalentdosis HT,R ist das Produkt aus der über das Gewebe oder Organ T gemittelten Energiedosis, der Organ-Energiedosis DT,R, die durch die Strahlung R erzeugt wird, und dem Strahlungs-Wichtungsfaktor wR nach Teil C Nummer 1: HT,R = wRDT,R Bei Vorliegen mehrerer Strahlungsarten oder -energien mit unterschiedlichen Werten von wR werden die einzelnen Beiträge addiert. Für die gesamte Organ-Äquivalentdosis HT gilt dann: Organ-Äquivalentdosiswerte werden für eine idealisierte Person (Referenzperson) errechnet und sind separat für die männliche und die weibliche Referenzperson auf Grund deren unterschiedlicher Merkmale zu ermitteln. Zur Berechnung der lokalen Hautdosis wird die gemittelte Energiedosis der Haut in 0,07 Millimeter Gewebetiefe herangezogen. Bei einer inneren Exposition berücksichtigt die Organ-Äquivalentdosis auch die nach dem Bezugszeitpunkt auftretende Exposition auf Grund des Verbleibs der Radionuklide im Körper (Folge-Organ-Äquivalentdosis). Die Folge-Organ-Äquivalentdosis HT(τ) ist das Zeitintegral der Organ-Äquivalentdosisleistung im Gewebe oder Organ T, die eine Person infolge einer Inkorporation radioaktiver Stoffe zum Zeitpunkt t0 erhält: ḢT(t) bezeichnet die mittlere Organ-Äquivalentdosisleistung im Gewebe oder Organ T zum Zeitpunkt t. Hierbei bezeichnet τ den Zeitraum, über den die Integration erfolgt. Für Erwachsene ist ein Zeitraum von 50 Jahren und für Kinder der Zeitraum vom jeweiligen Alter bis zum Alter von 70 Jahren zugrunde zu legen, sofern kein anderer Wert angegeben wird.
+Teil B: Berechnung der Körperdosis
 
-2. Berechnung der effektiven Dosis E: Die effektive Dosis nach § 5 Absatz 11 des Strahlenschutzgesetzes ist das zur Berücksichtigung der Strahlenwirkung auf verschiedene Organe oder Gewebe gewichtete Mittel von Organ-Äquivalentdosen; die Strahlenempfindlichkeiten der verschiedenen Organe oder Gewebe werden durch die Wichtungsfaktoren wT nach Teil C Nummer 2 berücksichtigt. Dabei ist über alle in Teil C Nummer 2 aufgeführten Organe und Gewebe zu summieren und über die Organ-Äquivalentdosiswerte für die männliche und weibliche Referenzperson zu mitteln: Bei einer inneren Exposition berücksichtigt die effektive Dosis auch die nach dem Bezugszeitpunkt auftretende Exposition auf Grund des Verbleibs der Radionuklide im Körper (effektive Folgedosis). Die effektive Folgedosis E(τ) ist die Summe der Folge-Organ-Äquivalentdosen HT(τ) nach Nummer 1, jeweils multipliziert mit dem zugehörigen Gewebe-Wichtungsfaktor wT nach Teil C Nummer 2. Dabei ist über alle in Teil C Nummer 2 aufgeführten Organe und Gewebe zu summieren: Hierbei bezeichnet τ den Zeitraum, über den die Integration erfolgt. Für Erwachsene ist ein Zeitraum von 50 Jahren und für Kinder der Zeitraum vom jeweiligen Alter bis zum Alter von 70 Jahren zugrunde zu legen, sofern kein anderer Wert angegeben wird. Bei der Berechnung der effektiven Dosis ist die Energiedosis der Haut in 0,07 Millimeter Gewebetiefe über die ganze Haut zu mitteln.
+1. Berechnung der Organ-Äquivalentdosis HT:
 
-3. Berechnung der effektiven Dosis durch Inhalation von Radon an Arbeitsplätzen in Innenräumen: Es ist davon auszugehen, dass eine effektive Dosis von 1 Millisievert verursacht wird durch a)eine Radon-222-Exposition von 0,32 Megabecquerel je Kubikmeter mal Stunde; dabei wird ein Wert des Gleichgewichtsfaktors zwischen Radon-222 und seinen kurzlebigen Zerfallsprodukten von 0,4 zugrunde gelegt, oderb)eine potenzielle Alphaenergie-Exposition von 0,71 Millijoule durch Kubikmeter mal Stunde. eine Radon-222-Exposition von 0,32 Megabecquerel je Kubikmeter mal Stunde; dabei wird ein Wert des Gleichgewichtsfaktors zwischen Radon-222 und seinen kurzlebigen Zerfallsprodukten von 0,4 zugrunde gelegt, oder eine potenzielle Alphaenergie-Exposition von 0,71 Millijoule durch Kubikmeter mal Stunde. Die zuständige Behörde kann auf Grund der Expositionsbedingungen von Satz 1 Buchstabe a abweichende Umrechnungsfaktoren festlegen.
+Die durch die Strahlung R erzeugte Organ-Äquivalentdosis HT,R ist das Produkt aus der über das Gewebe oder Organ T gemittelten Energiedosis, der Organ-Energiedosis DT,R, die durch die Strahlung R erzeugt wird, und dem Strahlungs-Wichtungsfaktor wR nach Teil C Nummer 1:
+
+HT,R = wRDT,R
+
+Bei Vorliegen mehrerer Strahlungsarten oder -energien mit unterschiedlichen Werten von wR werden die einzelnen Beiträge addiert. Für die gesamte Organ-Äquivalentdosis HT gilt dann:
+
+[Abbildung: siehe amtliche Fassung]
+
+Organ-Äquivalentdosiswerte werden für eine idealisierte Person (Referenzperson) errechnet und sind separat für die männliche und die weibliche Referenzperson [Abbildung: siehe amtliche Fassung] auf Grund deren unterschiedlicher Merkmale zu ermitteln.
+
+Zur Berechnung der lokalen Hautdosis wird die gemittelte Energiedosis der Haut in 0,07 Millimeter Gewebetiefe herangezogen.
+
+Bei einer inneren Exposition berücksichtigt die Organ-Äquivalentdosis auch die nach dem Bezugszeitpunkt auftretende Exposition auf Grund des Verbleibs der Radionuklide im Körper (Folge-Organ-Äquivalentdosis).
+
+Die Folge-Organ-Äquivalentdosis HT(τ) ist das Zeitintegral der Organ-Äquivalentdosisleistung im Gewebe oder Organ T, die eine Person infolge einer Inkorporation radioaktiver Stoffe zum Zeitpunkt t₀ erhält:
+
+[Abbildung: siehe amtliche Fassung]
+
+ḢT(t) bezeichnet die mittlere Organ-Äquivalentdosisleistung im Gewebe oder Organ T zum Zeitpunkt t.
+
+Hierbei bezeichnet τ den Zeitraum, über den die Integration erfolgt. Für Erwachsene ist ein Zeitraum von 50 Jahren und für Kinder der Zeitraum vom jeweiligen Alter bis zum Alter von 70 Jahren zugrunde zu legen, sofern kein anderer Wert angegeben wird.
+
+2. Berechnung der effektiven Dosis E:
+
+Die effektive Dosis nach § 5 Absatz 11 des Strahlenschutzgesetzes ist das zur Berücksichtigung der Strahlenwirkung auf verschiedene Organe oder Gewebe gewichtete Mittel von Organ-Äquivalentdosen; die Strahlenempfindlichkeiten der verschiedenen Organe oder Gewebe werden durch die Wichtungsfaktoren wT nach Teil C Nummer 2 berücksichtigt. Dabei ist über alle in Teil C Nummer 2 aufgeführten Organe und Gewebe zu summieren und über die Organ-Äquivalentdosiswerte für die männliche und weibliche Referenzperson zu mitteln:
+
+[Abbildung: siehe amtliche Fassung]
+
+Bei einer inneren Exposition berücksichtigt die effektive Dosis auch die nach dem Bezugszeitpunkt auftretende Exposition auf Grund des Verbleibs der Radionuklide im Körper (effektive Folgedosis).
+
+Die effektive Folgedosis E(τ) ist die Summe der Folge-Organ-Äquivalentdosen HT(τ) nach Nummer 1, jeweils multipliziert mit dem zugehörigen Gewebe-Wichtungsfaktor wT nach Teil C Nummer 2. Dabei ist über alle in Teil C Nummer 2 aufgeführten Organe und Gewebe zu summieren:
+
+[Abbildung: siehe amtliche Fassung]
+
+Hierbei bezeichnet τ den Zeitraum, über den die Integration erfolgt. Für Erwachsene ist ein Zeitraum von 50 Jahren und für Kinder der Zeitraum vom jeweiligen Alter bis zum Alter von 70 Jahren zugrunde zu legen, sofern kein anderer Wert angegeben wird.
+
+Bei der Berechnung der effektiven Dosis ist die Energiedosis der Haut in 0,07 Millimeter Gewebetiefe über die ganze Haut zu mitteln.
+
+3. Berechnung der effektiven Dosis durch Inhalation von Radon an Arbeitsplätzen in Innenräumen:
+
+Es ist davon auszugehen, dass eine effektive Dosis von 1 Millisievert verursacht wird durch
+
+a) eine Radon-222-Exposition von 0,32 Megabecquerel je Kubikmeter mal Stunde; dabei wird ein Wert des Gleichgewichtsfaktors zwischen Radon-222 und seinen kurzlebigen Zerfallsprodukten von 0,4 zugrunde gelegt, oder
+
+b) eine potenzielle Alphaenergie-Exposition von 0,71 Millijoule durch Kubikmeter mal Stunde.
+
+Die zuständige Behörde kann auf Grund der Expositionsbedingungen von Satz 1 Buchstabe a abweichende Umrechnungsfaktoren festlegen.
 
 4. Berechnung der effektiven Dosis bei Inkorporation, Submersion oder Bodenkontamination: Für die Berechnung der Exposition sind jeweils die Dosiskoeffizienten und Vorgaben aus den Zusammenstellungen im Bundesanzeiger Nummer 160 a und b vom 28. August 2001 Teil I und Teil II sowie im Bundesanzeiger vom 10. Mai 2023 (Bekanntmachung des Bundesamtes für Strahlenschutz vom 17. April 2023, BAnz AT 10. Mai 2023 B7) heranzuziehen. Für die Ermittlung der Exposition für Einzelpersonen der Bevölkerung sind die Dosiskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger Nummer 160 a und b vom 28. August 2001 Teil I und Teil II heranzuziehen. Für Personen, die einer beruflichen Exposition ausgesetzt sind, oder für beruflich tätige Personen sind die Dosiskoeffizienten und Vorgaben aus den Zusammenstellungen im Bundesanzeiger Nummer 160 a und b vom 28. August 2001 Teil I und im Bundesanzeiger vom 10. Mai 2023 (Bekanntmachung des Bundesamtes für Strahlenschutz vom 17. April 2023, BAnz AT 10. Mai 2023 B7) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosiskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen.
 
-5. Berechnung der effektiven Dosis des ungeborenen Kindes: a)Berechnung des Beitrags für das ungeborene Kind bei äußerer Exposition der schwangeren Person: Für die Berechnung der Exposition sind jeweils die Dosisleistungskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger (Bekanntmachung des Bundesamtes für Strahlenschutz vom 17. April 2023, BAnz AT 10. Mai 2023 B6) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosisleistungskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen.b)Berechnung des Beitrags für das ungeborene Kind aus einer inneren Exposition des ungeborenen Kindes auf Grund der Inkorporation von Radionukliden einer schwangeren Person: Für die Berechnung der Exposition sind jeweils die Dosiskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger (Bekanntmachung des Bundesamtes für Strahlenschutz vom 27. Juni 2022, BAnz AT 4. Juli 2022 B13) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosiskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen. Berechnung des Beitrags für das ungeborene Kind bei äußerer Exposition der schwangeren Person: Für die Berechnung der Exposition sind jeweils die Dosisleistungskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger (Bekanntmachung des Bundesamtes für Strahlenschutz vom 17. April 2023, BAnz AT 10. Mai 2023 B6) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosisleistungskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen. Berechnung des Beitrags für das ungeborene Kind aus einer inneren Exposition des ungeborenen Kindes auf Grund der Inkorporation von Radionukliden einer schwangeren Person: Für die Berechnung der Exposition sind jeweils die Dosiskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger (Bekanntmachung des Bundesamtes für Strahlenschutz vom 27. Juni 2022, BAnz AT 4. Juli 2022 B13) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosiskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen.
+5. Berechnung der effektiven Dosis des ungeborenen Kindes:
 
-1. Strahlungs-Wichtungsfaktor wR: Die Werte des Strahlungs-Wichtungsfaktors wR richten sich nach Art und Qualität des äußeren Strahlungsfeldes oder nach Art und Qualität der von einem inkorporierten Radionuklid emittierten Strahlung. StrahlungsartStrahlungs-Wichtungsfaktor wRPhotonen1Elektronen und Myonen1Protonen und geladene Pionen2Alphateilchen, Spaltfragmente, Schwerionen20Neutronen, Energie En< 1Neutronen, 1 ≤ Energie En≤ 50Neutronen, Energie En> 50 En ist der Zahlenwert der Neutronenenergie in MeV.
+a) Berechnung des Beitrags für das ungeborene Kind bei äußerer Exposition der schwangeren Person: Für die Berechnung der Exposition sind jeweils die Dosisleistungskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger (Bekanntmachung des Bundesamtes für Strahlenschutz vom 17. April 2023, BAnz AT 10. Mai 2023 B6) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosisleistungskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen.
 
-2. Gewebe-Wichtungsfaktor wTGewebe oder OrganeGewebe-Wichtungsfaktor wT 1. Knochenmark (rot)0,12 2. Dickdarm0,12 3. Lunge0,12 4. Magen0,12 5. Brust0,12 6. Keimdrüsen0,08 7. Blase0,04 8. Speiseröhre0,04 9. Leber0,0410. Schilddrüse0,0411. Haut0,0112. Knochenoberfläche0,0113. Gehirn0,0114. Speicheldrüsen0,0115. Andere Organe oder Gewebe0,12 _________
+b) Berechnung des Beitrags für das ungeborene Kind aus einer inneren Exposition des ungeborenen Kindes auf Grund der Inkorporation von Radionukliden einer schwangeren Person: Für die Berechnung der Exposition sind jeweils die Dosiskoeffizienten und Vorgaben aus der Zusammenstellung im Bundesanzeiger (Bekanntmachung des Bundesamtes für Strahlenschutz vom 27. Juni 2022, BAnz AT 4. Juli 2022 B13) heranzuziehen. Die zuständige Behörde kann unter Berücksichtigung der Expositionsbedingungen andere Dosiskoeffizienten und Vorgaben nach dem Stand von Wissenschaft und Technik festlegen.
 
-### Anlage 19 — (zu § 181)
+Teil C: Werte des Strahlungs-Wichtungsfaktors und des Gewebe-Wichtungsfaktors
+
+1. Strahlungs-Wichtungsfaktor wR:
+
+Die Werte des Strahlungs-Wichtungsfaktors wR richten sich nach Art und Qualität des äußeren Strahlungsfeldes oder nach Art und Qualität der von einem inkorporierten Radionuklid emittierten Strahlung.
+
+| Strahlungsart | Strahlungs-Wichtungsfaktor wR |
+| --- | --- |
+| Photonen | 1 |
+| Elektronen und Myonen | 1 |
+| Protonen und geladene Pionen | 2 |
+| Alphateilchen, Spaltfragmente, Schwerionen | 20 |
+| Neutronen, Energie En< 1 | [Abbildung: siehe amtliche Fassung] |
+| Neutronen, 1 ≤ Energie En≤ 50 | [Abbildung: siehe amtliche Fassung] |
+| Neutronen, Energie En> 50 | [Abbildung: siehe amtliche Fassung] |
+
+En ist der Zahlenwert der Neutronenenergie in MeV.
+
+2. Gewebe-Wichtungsfaktor wT
+
+| Gewebe oder Organe | Gewebe-Wichtungsfaktor wT |
+| --- | --- |
+| 1. Knochenmark (rot) | 0,12 |
+| 2. Dickdarm | 0,12 |
+| 3. Lunge | 0,12 |
+| 4. Magen | 0,12 |
+| 5. Brust | 0,12 |
+| 6. Keimdrüsen | 0,08 |
+| 7. Blase | 0,04 |
+| 8. Speiseröhre | 0,04 |
+| 9. Leber | 0,04 |
+| 10. Schilddrüse | 0,04 |
+| 11. Haut | 0,01 |
+| 12. Knochenoberfläche | 0,01 |
+| 13. Gehirn | 0,01 |
+| 14. Speicheldrüsen | 0,01 |
+| 15. Andere Organe oder Gewebe | 0,12 |
+
+_________
+
+Teil D: Qualitätsfaktor Q
+
+Die Werte des Qualitätsfaktors Q der ICRU in Abhängigkeit von dem unbeschränkten linearen Energieübertragungsvermögen L in Wasser bestimmen sich nach den Empfehlungen der Internationalen Strahlenschutzkommission (ICRP) von 2007: ICRP-Veröffentlichung 103, die im digitalen Online Repositorium und Informations-System (DORIS) des Bundesamtes für Strahlenschutz unter der Kennung urn:nbn:de:0221-2009082154 veröffentlicht sind, wie folgt:
+
+| L | Q(L) |
+| --- | --- |
+| < 10 | 1 |
+| 10 ≤ L ≤ 100 | 0,32*L – 2,2 |
+| L > 100 | 300/√Lˉ |
+
+L ist der Zahlenwert des linearen Energieübertragungsvermögens in Wasser in keV/µm.
+
+Der Gewebe-Wichtungsfaktor für andere Organe oder Gewebe bezieht sich auf das arithmetische Mittel der Dosen der 13 Organe und Gewebe für jedes Geschlecht, die nachfolgend aufgelistet sind. Restliche Gewebe: Nebennieren, obere Atemwege, Gallenblase, Herz, Nieren, Lymphknoten, Muskelgewebe, Mundschleimhaut, Bauchspeicheldrüse, Prostata (Männer), Dünndarm, Milz, Thymus, Gebärmutter/Gebärmutterhals (Frauen).
+
+### Anlage 19 — (zu § 181) Prüfungen zum Erwerb und Erhalt der erforderlichen fachlichen Qualifikation für die Ausübung einer Tätigkeit als behördlich bestimmter Sachverständiger nach § 172 Absatz 1 des Strahlenschutzgesetzes
+
+(Fundstelle: BGBl. I 2018, 2169 - 2171 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Teil 1: Sachverständige nach § 172 Absatz 1 Satz 1 Nummer 1, 3 und 4 StrlSchG
 
 Für den Erwerb der erforderlichen fachlichen Qualifikation nach § 181 Absatz 1 Nummer 4 für Prüfungen nach § 172 Absatz 1 Satz 1 Nummer 1, 3 und 4 des Strahlenschutzgesetzes ist für Prüfungen an Systemen nach Spalte 1 der Tabellen 1 und 2 die Durchführung von Prüfungen nach Spalte 2 der Tabellen 1 und 2 unter Aufsicht einer Person nach § 181 Absatz 1 Nummer 3 erforderlich.
 
+Tabelle 1 Prüfungen nach § 172 Absatz 1 Satz 1 Nummer 1 StrlSchG
+
+| 1 | 2 | 3 | 4 |  |
+| --- | --- | --- | --- | --- |
+| System | Zahl der zum Erwerb der Qualifikation zu prüfenden Systeme | Zahl der zum Erhalt der Qualifikation zu prüfenden Systeme | Anmerkungen |  |
+| A | Medizinische und zahnmedizinische Röntgeneinrichtungen |  |  |  |
+| A 1 | Aufnahmegeräte |  |  |  |
+| A 1.1 | Aufnahmegeräte | 20 | 10 | Bei Erwerb der Qualifikation müssen ortsfeste – mindestens fünf – und ortsveränderliche Aufnahmegeräte geprüft werden. |
+| A 1.2 | Mammographiegeräte | 10 | 5 | Die Qualifikation kann nur im Zusammenhang mit der erforderlichen Zahl von Systemen nach A 1.1 erworben werden. |
+| A 2 | Durchleuchtungsgeräte |  |  |  |
+| A 2.1 | Durchleuchtungsgeräte | 30 | 15 | Dazu gehören auch Angiographie-, digitale Subtraktionsangiographie- (DSA) und Herzkatheterarbeitsplätze sowie C-Bogengeräte, die für die Herzkatheter, DSA oder Interventionen genutzt werden. |
+| A 2.2 | C-Bogengeräte | 10 | 5 | Dazu gehören ortsveränderliche C-Bogengeräte, mit denen Untersuchungen zur Lokalisation am Körperstamm, an Extremitäten, Schultern und Hüftgelenken sowie Implantation von Katheter- und Portsystemen durchgeführt werden. |
+| A 3 | Computertomographiegeräte | 10 | 5 | Die Qualifikation kann nur im Zusammenhang mit der erforderlichen Zahl von Systemen nach A 2.1 erworben werden. |
+| A 4 | Zahnmedizinische Röntgeneinrichtungen |  |  |  |
+| A 4.1 | Dentalaufnahmegeräte mit Tubus | 10 | 5 |  |
+| A 4.2 | Spezial-Dentalaufnahmegeräte | 10 | 5 | Beim Erwerb der Qualifikation müssen Panoramaschicht-, Fernröntgengeräte sowie mindestens drei DVT-Geräte geprüft werden. |
+| A 5 | Therapiegeräte | 5 | 2 | Beim Erwerb der Qualifikation können bis zu drei Systeme nach D 1 angerechnet werden. |
+| B | Nichtmedizinische Röntgeneinrichtungen und Störstrahler |  |  |  |
+| B 1 | Feinstruktur- und Grobstrukturuntersuchungsgeräte | 20 | 10 | Beim Erwerb der Qualifikation müssen jeweils mindestens drei Feinstrukturgeräte, ortsfeste und ortsveränderliche Grobstrukturuntersuchungsgeräte geprüft werden. |
+| B 2 | Hoch-, Vollschutz- und Basisschutzgeräte und Schulröntgeneinrichtungen | 5 | 2 | Die Qualifikation für die Prüfung von Systemen nach B 2 kann nur im Zusammenhang mit der erforderlichen Zahl von Systemen nach B 1 erworben werden. |
+| B 3 | Störstrahler | 5 | 2 | Dazu gehören z. B. Elektronenmikroskope und Excimer-Laser. Elektronenstrahlschweißanlagen sind der Geräteart B 1 zuzuordnen. |
+| C | Tiermedizinische Röntgeneinrichtungen |  |  |  |
+| C 1 | Ortsfeste und mobile Aufnahme- und Durchleuchtungsgeräte | 10 | 5 | Humanmedizinische Systeme nach A 1 und A 2 können als vergleichbare Systeme gezählt werden. |
+| C 2 | Computertomographiegeräte | 5 | 2 | Humanmedizinische Systeme nach A 3 können als vergleichbare Systeme gezählt werden. |
+
+Tabelle 2 Prüfungen nach § 172 Absatz 1 Satz 1 Nummern 3 und 4 StrlSchG
+
+Die Prüfungen sind an unterschiedlichen Systemen oder in unterschiedlichen Einsatzbereichen durchzuführen.
+
+| 1 | 2 | 3 | 4 |  |
+| --- | --- | --- | --- | --- |
+| System | Zahl der zum Erwerb der Qualifikation zu prüfenden Systeme | Zahl der zum Erhalt der Qualifikation zu prüfenden Systeme | Anmerkungen |  |
+| D | Medizinisch genutzte Systeme (Anwendungen am Menschen) |  |  |  |
+| D 1 | Anlagen zur Erzeugung ionisierender Strahlung, die keiner Errichtungsgenehmigung bedürfen | 10 | 5 | Beschleuniger Beim Erwerb der Qualifikation müssen drei Prüfungen den Umfang einer Erstprüfung inklusive des baulichen Strahlenschutzes umfassen. |
+| D 2 | Bestrahlungsvorrichtungen für Brachytherapie | 5 | 2 | Falls die Qualifikation unabhängig von D 1 erworben wird, müssen beim Erwerb der Qualifikation zwei Prüfungen den Umfang einer Erstprüfung inklusive des baulichen Strahlenschutzes umfassen. |
+| E | Nichtmedizinisch genutzte Systeme |  |  |  |
+| E 1 | Anlagen zur Erzeugung ionisierender Strahlung, die einer Errichtungsgenehmigung bedürfen | 2 | 2 | Beim Erwerb der Qualifikation muss eine Prüfung den Umfang einer Erstprüfung inklusive des baulichen Strahlenschutzes umfassen. |
+| E 2 | Anlagen zur Erzeugung ionisierender Strahlung, ausgenommen E 1 und E 2a | 5 | 2 | Beim Erwerb der Qualifikation müssen zwei Prüfungen den Umfang einer Erstprüfung inklusive des baulichen Strahlenschutzes umfassen. |
+| E 2a | Laseranlagen mit Bestrahlungsstärken bis 10¹⁶ W/cm² | 5 | 2 | Bei Erwerb oder Erhalt einer Qualifikation zusätzlich zu der Qualifikation für Prüfungen von Anlagen nach E 2 reduzieren sich die Zahlen der zu prüfenden Systeme auf 2 (Spalte 2) und 1 (Spalte 3). |
+| E 3 | Bestrahlungsvorrichtungen mit radioaktiven Quellen | 2 | 2 | Beim Erwerb der Qualifikation müssen beide Prüfungen den Umfang einer Erstprüfung inklusive des baulichen Strahlenschutzes umfassen. Entsprechende Prüfungen nach D 1, D 2 oder E 1 werden angerechnet. |
+| E 4 | Geräte für die Gammaradiographie | 5 | 2 |  |
+| F | Umschlossene radioaktive Stoffe (Dichtheitsprüfungen) | 100 | 50 | Beim Erwerb der Qualifikation müssen die Dichtheitsprüfungen alle relevanten Prüfverfahren abdecken. |
+
+________
+
+Teil 2 Sachverständige nach § 172 Absatz 1 Satz 1 Nummer 2 StrlSchG
+
 Für den Erwerb der erforderlichen fachlichen Qualifikation nach § 181 Absatz 1 Nummer 4 für Prüfungen nach § 172 Absatz 1 Satz 1 Nummer 2 des Strahlenschutzgesetzes sind fünf Prüfungen unter Aufsicht einer Person nach § 181 Absatz 1 Nummer 3 in zwei oder mehreren Tätigkeitsfeldern nach Anlage 3 des Strahlenschutzgesetzes durchzuführen.
+
+Dazu gehören auch vergleichbare Geräte zur Anwendung am Tier.

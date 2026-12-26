@@ -2,7 +2,8 @@
 
 **Abkürzung:** BtOG
 **Ausfertigungsdatum:** 2021-05-04
-**Stand:** Ersetzt G 404-24 v. 12.9.1990 I 2002, 2025 (BtBG)
+**Stand:** Zuletzt geändert durch Art. 2 G v. 20.12.2023 I Nr. 391
+**Hinweis:** Ersetzt G 404-24 v. 12.9.1990 I 2002, 2025 (BtBG)
 
 ---
 
@@ -170,6 +171,8 @@ Die Aufgaben, die der Behörde nach anderen Vorschriften obliegen, bleiben unber
 
 5. Bevollmächtigte bei der Wahrnehmung ihrer Aufgaben zu beraten und zu unterstützen.
 
+Der Betreuungsverein erteilt dem ehrenamtlichen Betreuer auf dessen Aufforderung Nachweise über die Teilnahme an Einführungs- und Fortbildungsveranstaltungen nach Satz 1 Nummer 3.
+
 (2) Eine Vereinbarung nach Absatz 1 Satz 1 Nummer 4 hat mindestens zu umfassen:
 
 1. die Verpflichtung des ehrenamtlichen Betreuers zur Teilnahme an einer Einführung über die Grundlagen der Betreuungsführung,
@@ -264,6 +267,8 @@ Anerkannte Betreuungsvereine haben Anspruch auf eine bedarfsgerechte finanzielle
 
 2. der Betreuungsverein sicherstellt, dass die Person bis zum vollständigen Nachweis ihrer Sachkunde durch einen Mitarbeiter, der als beruflicher Betreuer registriert ist, bei den von ihr geführten Betreuungen angeleitet und kontrolliert wird.
 
+Die Sachkunde ist gegenüber der Stammbehörde bis zum Ablauf eines Jahres ab Registrierung vollständig nachzuweisen. Die Behörde kann die Frist für die Erbringung des Nachweises verlängern, wenn die registrierte Person nachweist, dass sie ohne ihr Verschulden verhindert ist, die Frist einzuhalten.
+
 (5) Das Bundesministerium der Justiz bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates Einzelheiten zu den Voraussetzungen der Registrierung nach den Absätzen 1 bis 4, insbesondere die Anforderungen an die Sachkunde und ihren Nachweis einschließlich der Anerkennung und Zertifizierung von Anbietern von Sachkundelehrgängen und betreuungsspezifischen Studien-, Aus- oder Weiterbildungsgängen, an die Anerkennung ausländischer Berufsqualifikationen sowie, auch abweichend von den Vorschriften des Versicherungsvertragsgesetzes für die Pflichtversicherung, an Inhalt und Ausgestaltung der Berufshaftpflichtversicherung einschließlich möglicher Gründe für den Ausschluss der Haftung, die den Zweck der Haftpflichtversicherung nicht gefährden, und der Bestimmung der zuständigen Stelle im Sinne des § 117 Absatz 2 des Versicherungsvertragsgesetzes.
 
 ### § 24 — Registrierungsverfahren; Verordnungsermächtigung; Registrierungsgebühr
@@ -279,6 +284,8 @@ Anerkannte Betreuungsvereine haben Anspruch auf eine bedarfsgerechte finanzielle
 4. eine Erklärung, ob in den letzten drei Jahren vor Antragstellung eine Registrierung als Berufsbetreuer versagt, zurückgenommen oder widerrufen wurde, und
 
 5. geeignete Nachweise über den Erwerb der nach § 23 Absatz 1 Nummer 2 und Absatz 3 erforderlichen Sachkunde.
+
+Zudem hat der Antragsteller der Stammbehörde den beabsichtigten zeitlichen Gesamtumfang und die Organisationsstruktur seiner beruflichen Betreuertätigkeit mitzuteilen.
 
 (2) Zur Feststellung der persönlichen Eignung nach § 23 Absatz 1 Nummer 1 hat die Stammbehörde mit dem Antragsteller ein persönliches Gespräch zu führen.
 
@@ -366,6 +373,8 @@ Der berufliche Betreuer stellt in eigener Verantwortung seine regelmäßige beru
 
 4. staatlich anerkannten Sozialarbeitern oder staatlich anerkannten Sozialpädagogen
 
+in Ausübung ihrer beruflichen Tätigkeit gewichtige Anhaltspunkte für eine Gefährdung der Person des Betreuten bekannt, so sollen sie dies mit diesem und dem Betreuer erörtern und, soweit erforderlich, auf die Inanspruchnahme von Hilfen hinwirken, soweit hierdurch der wirksame Schutz des Betreuten nicht in Frage gestellt wird.
+
 (2) Die in Absatz 1 Nummer 1 bis 4 genannten Personen haben gegenüber der Betreuungsbehörde zur Einschätzung einer Gefährdung der Person des Betreuten Anspruch auf Beratung durch eine Fachkraft. Sie sind zu diesem Zweck befugt, dieser Fachkraft die zur Einschätzung einer Gefährdung erforderlichen Daten zu übermitteln; vor der Übermittlung sind diese Daten zu pseudonymisieren.
 
 (3) Kann eine Gefährdung des Betreuten durch eine Erörterung nach Absatz 1 nicht abgewendet werden oder ist die Erörterung erfolglos geblieben und halten die in Absatz 1 Nummer 1 bis 4 genannten Personen ein Tätigwerden des Betreuungsgerichts für erforderlich, um eine Gefährdung der Person des Betreuten abzuwenden, so sind sie befugt, das Betreuungsgericht zu informieren. Auf die Möglichkeit einer solchen Information ist der Betreuer vorab hinzuweisen, es sei denn, dass damit der wirksame Schutz des Betreuten in Frage gestellt wird. Zum Zweck der Information des Betreuungsgerichts sind die in Absatz 1 Nummer 1 bis 4 genannten Personen befugt, diesem die erforderlichen Daten zu übermitteln.
@@ -385,6 +394,8 @@ Antragsteller, die die Voraussetzungen für eine Registrierung nach § 23 Absatz
 1. die nach § 23 Absatz 1 Nummer 2 erforderliche Sachkunde teilweise nachweisen können und
 
 2. den vollständigen Nachweis der Sachkunde nach § 24 Absatz 1 Satz 2 Nummer 5 nur noch nicht erbringen können, weil die hierfür notwendigen Studien-, Aus- oder Weiterbildungsangebote nicht verfügbar sind.
+
+Mit der vorläufigen Registrierung werden die Antragsteller berufliche Betreuer. Die vorläufige Registrierung endet spätestens mit Ablauf des 30. Juni 2025. § 27 Absatz 4 Satz 2 gilt entsprechend.
 
 ### § 34 — Anwendungsvorschrift zu § 7
 

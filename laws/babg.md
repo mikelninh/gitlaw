@@ -1,9 +1,9 @@
-# Gesetz über die vermögensrechtlichen Verhältnisse der Bundesautobahnen
-und sonstigen Bundesstraßen des Fernverkehrs
+# Gesetz über die vermögensrechtlichen Verhältnisse der Bundesautobahnen und sonstigen Bundesstraßen des Fernverkehrs
 
 **Abkürzung:** BABG
 **Ausfertigungsdatum:** 1951-03-02
 **Stand:** Zuletzt geändert durch Art. 7 G v. 29.11.2018 I 2237
+**Hinweis:** Mittelbare Änderung durch Art. 8 Nr. 1 G v. 29.11.2018 I 2237 berücksichtigt
 
 ---
 

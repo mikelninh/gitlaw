@@ -13,9 +13,33 @@ Auf Grund des § 1 Absatz 5 Nummer 2 und 3 des Auswandererschutzgesetzes in der 
 
 (1) Der Antrag auf Erteilung der Erlaubnis zur Auswandererberatung muss enthalten:
 
-1. personenbezogene Daten des Antragstellers: a)Familienname,b)Geburtsname,c)Vornamen,d)Geschlecht,e)Geburtsdatum,f)Geburtsort,g)Staatsangehörigkeit,h)Beruf,i)Wohnsitz oder gewöhnlicher Aufenthalt,j)Telekommunikationsdaten; Familienname, Geburtsname, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Beruf, Wohnsitz oder gewöhnlicher Aufenthalt, Telekommunikationsdaten;
+1. personenbezogene Daten des Antragstellers:
 
-2. geschäftsbezogene Daten: a)Anschrift der Hauptniederlassung,b)Anschrift jeder Zweigniederlassung. Anschrift der Hauptniederlassung, Anschrift jeder Zweigniederlassung.
+a) Familienname,
+
+b) Geburtsname,
+
+c) Vornamen,
+
+d) Geschlecht,
+
+e) Geburtsdatum,
+
+f) Geburtsort,
+
+g) Staatsangehörigkeit,
+
+h) Beruf,
+
+i) Wohnsitz oder gewöhnlicher Aufenthalt,
+
+j) Telekommunikationsdaten;
+
+2. geschäftsbezogene Daten:
+
+a) Anschrift der Hauptniederlassung,
+
+b) Anschrift jeder Zweigniederlassung.
 
 (2) Für den Antrag ist das Muster nach der Anlage zu verwenden.
 
@@ -28,6 +52,8 @@ Auf Grund des § 1 Absatz 5 Nummer 2 und 3 des Auswandererschutzgesetzes in der 
 1. Lebenslauf,
 
 2. Kopie des Personalausweises oder des Reisepasses oder im Falle der Staatsangehörigkeit eines anderen Staates eine gleichwertige Unterlage.
+
+Mit dem Antrag auf die Erlaubnis ist nach § 30, auch in Verbindung mit § 30b, des Bundeszentralregistergesetzes ein Führungszeugnis zur Vorlage beim Bundesverwaltungsamt zu beantragen.
 
 (2) Wird der Antrag auf die Erlaubnis von einer selbständig tätigen Person oder von einer juristischen Person für unselbständig beschäftigte Mitarbeiter gestellt, so kann das Bundesverwaltungsamt zusätzlich eine Unbedenklichkeitsbescheinigung des zuständigen Finanzamtes oder bei ausländischen Antragstellern ein vergleichbares Dokument verlangen.
 
@@ -55,14 +81,114 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — (zu § 1 Absatz 2)
 
-Ort, Datum
-
-Absender
+(Fundstelle: BGBl. I 2013, 807 - 810)
 
 Ort, Datum
 
 Absender
+
+Bundesverwaltungsamt Referat II B 6 50728 Köln
+
+Antrag/Anträge auf Erlaubnis zur Auswanderungsberatung gemäß § 1 des Auswandererschutzgesetzes (AuswSG)
+
+Sehr geehrte Damen und Herren,
+
+in der Anlage übersende(n) ich/wir Ihnen den Antrag/die Anträge für folgende Personen mit der Bitte um weitere Veranlassung.
+
+| Unterschrift, (ggf. Stempel) |  |
+| --- | --- |
+
+Ort, Datum
+
+Absender
+
+Bundesverwaltungsamt Referat II B 6 50728 Köln
+
+Antrag auf Erlaubnis zur Auswanderungsberatung gemäß § 1 des Auswandererschutzgesetzes (AuswSG)
+
+Sehr geehrte Damen und Herren,
+
+ich beantrage die Erlaubnis zur Auswanderungsberatung.
+
+Antragsbegründende Unterlagen habe ich diesem Antrag beigefügt:
+
+| ☐ | Ja | ☐ | weitere Unterlagen sind noch nachzureichen |
+| --- | --- | --- | --- |
+| ☐ | Nein |  |  |
+| (Zutreffendes bitte ankreuzen) |  |  |  |
+
+Änderungen zu den genannten Daten sind unverzüglich zur Kenntnis zu bringen bzw. nachzureichen.
+
+| Unterschrift, (ggf. Stempel) |  |
+| --- | --- |
+
+I. Personenbezogene Daten
+
+Anrede (Titel, Frau, Herr):
+
+Familienname:
+
+Geburtsname:
+
+Vorname(n):
+
+Geschlecht:
+
+Geburtsdatum:
+
+Geburtsort/Land:
+
+Staatsangehörigkeit(en):
+
+Beruf(e):
+
+Wohnsitz oder gewöhnlicher Aufenthalt:
 
 Telekommunikationsdaten:
+
+Telefon
+
+E-Mail-Adresse (optional)
+
+II. Geschäftsbezogene Daten
+
+Hauptniederlassung (Adresse):
+
+Zweigniederlassung (Adresse):
+
+III. Nachweis der persönlichen Zuverlässigkeit
+
+(Zutreffendes bitte ankreuzen)
+
+| Polizeiliches Führungszeugnis (Original) | ☐ | Ja | ☐ | Nein |
+| --- | --- | --- | --- | --- |
+| Lebenslauf | ☐ | Ja | ☐ | Nein |
+| Kopie des Personalausweises/Reisepasses | ☐ | Ja | ☐ | Nein |
+
+IV. Nachweis der Sachkunde
+
+(Zutreffendes bitte ankreuzen)
+
+| Berufstätigkeit/ Berufserfahrung | ☐ | Ja | ☐ | Nein |
+| --- | --- | --- | --- | --- |
+
+Wenn ja, Nachweise (Kopien):
+
+| Auslandsaufenthalte | ☐ | Ja | ☐ | Nein |
+| --- | --- | --- | --- | --- |
+
+Wenn ja, Nachweise (Kopien):
+
+| Kenntnisse des einschlägigen deutschen Rechts (z. B. Sozialgesetzbuch, Bürgerliches Gesetzbuch, etc…) | ☐ | Ja | ☐ | Nein |
+| --- | --- | --- | --- | --- |
+
+Wenn ja, Nachweise (Kopien):
+
+| Kenntnisse des einschlägigen ausländischen Rechts (insbesondere Einwanderungsrecht, Staatsangehörigkeitsrecht, Arbeitsrecht, Sozialversicherungsrecht, etc…) | ☐ | Ja | ☐ | Nein |
+| --- | --- | --- | --- | --- |
+
+Wenn ja, Nachweise (Kopien):
+
+Hinweis:
 
 Gegebenenfalls können weitere Unterlagen gefordert werden.

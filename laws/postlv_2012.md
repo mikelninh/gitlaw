@@ -2,7 +2,7 @@
 
 **Abkürzung:** PostLV 2012
 **Ausfertigungsdatum:** 2012-01-12
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 1 V v. 11.3.2026 I Nr. 67
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 1 V v. 11.3.2026 I Nr. 67, Nr. 115
 
 ---
 
@@ -68,9 +68,9 @@ Wenn die Anforderungen der Laufbahnen es rechtfertigen, kann die oberste Dienstb
 
 1. die Dauer der fachtheoretischen Ausbildung abweichend von § 46 Absatz 3 Satz 1 der Bundeslaufbahnverordnung festlegen,
 
-2. abweichend von § 38 Absatz 2 Satz 2 der Bundeslaufbahnverordnung festlegen, dass die fachtheoretische Ausbildung auch für den Aufstieg in den mittleren Dienst zum Teil berufsbegleitend durchgeführt werden kann, und
+2. abweichend von § 46 Absatz 3 Satz 2 der Bundeslaufbahnverordnung festlegen, dass die fachtheoretische Ausbildung auch für den Aufstieg in den mittleren Dienst zum Teil berufsbegleitend durchgeführt werden kann, und
 
-3. die Inhalte der fachtheoretischen Ausbildung abweichend von § 38 Absatz 2 Satz 3 der Bundeslaufbahnverordnung festlegen.
+3. die Inhalte der fachtheoretischen Ausbildung abweichend von § 46 Absatz 4 Satz 1 der Bundeslaufbahnverordnung festlegen.
 
 ### § 8 — Überleitungs- und Übergangsvorschriften
 
@@ -110,6 +110,93 @@ Wenn die Anforderungen der Laufbahnen es rechtfertigen, kann die oberste Dienstb
 
 ### Anlage 1 — (zu § 2 Absatz 2)
 
+(Fundstelle: BGBl. I 2012, 93 - 94)
+
 Die in § 2 Absatz 1 aufgeführten Laufbahnen umfassen folgende Ämter:
 
-### Anlage 2 — (zu § 8 Absatz 1 und 3)
+Einfacher Dienst
+
+|  | Amtsbezeichnungen |  |
+| --- | --- | --- |
+| Zu der Laufbahn gehörende Ämter | im nichttechnischen Postverwaltungsdienst | im technischen Postverwaltungsdienst |
+| Ämter der Besoldungsgruppe A 3 | Postoberschaffnerin/ Postoberschaffner |  |
+| Ämter der Besoldungsgruppe A 4 | Posthauptschaffnerin/ Posthauptschaffner | Postoberwartin/Postoberwart |
+| Ämter der Besoldungsgruppe A 5 | Postbetriebsassistentin/ Postbetriebsassistent | Posthauptwartin/Posthauptwart |
+| Ämter der Besoldungsgruppe A 6 | Postbetriebsassistentin/ Postbetriebsassistent | Posthauptwartin/Posthauptwart |
+
+Mittlerer Dienst
+
+|  | Amtsbezeichnungen |  |
+| --- | --- | --- |
+| Zu der Laufbahn gehörende Ämter | im nichttechnischen Postverwaltungsdienst | im technischen Postverwaltungsdienst |
+| Ämter der Besoldungsgruppe A 6 | Postsekretärin/Postsekretär |  |
+| Ämter der Besoldungsgruppe A 7 | Postobersekretärin/ Postobersekretär | Technische Postobersekretärin/ Technischer Postobersekretär |
+| Ämter der Besoldungsgruppe A 8 | Posthauptsekretärin/ Posthauptsekretär | Technische Posthauptsekretärin/Technischer Posthauptsekretär |
+| Ämter der Besoldungsgruppe A 9 | Postbetriebsinspektorin/ Postbetriebsinspektor | Technische Postbetriebsinspektorin/Technischer Postbetriebsinspektor |
+
+Gehobener Dienst
+
+|  | Amtsbezeichnungen |  |
+| --- | --- | --- |
+| Zu der Laufbahn gehörende Ämter | im nichttechnischen Postverwaltungsdienst | im technischen Postverwaltungsdienst |
+| Ämter der Besoldungsgruppe A 9 | Postinspektorin/Postinspektor | Technische Postinspektorin/ Technischer Postinspektor |
+| Ämter der Besoldungsgruppe A 10 | Postoberinspektorin/ Postoberinspektor | Technische Postoberinspektorin/Technischer Postoberinspektor |
+| Ämter der Besoldungsgruppe A 11 | Postamtfrau/Postamtmann | Technische Postamtfrau/ Technischer Postamtmann |
+| Ämter der Besoldungsgruppe A 12 | Postamtsrätin/Postamtsrat | Technische Postamtsrätin/ Technischer Postamtsrat |
+| Ämter der Besoldungsgruppe A 13 | Postoberamtsrätin/Postoberamtsrat | Technische Postoberamtsrätin/ Technischer Postoberamtsrat |
+
+Höherer Dienst
+
+|  | Amtsbezeichnungen |  |
+| --- | --- | --- |
+| Zu der Laufbahn gehörende Ämter | im nichttechnischen Postverwaltungsdienst | im technischen Postverwaltungsdienst |
+| Ämter der Besoldungsgruppe A 13 | Posträtin/Postrat | Posträtin/Postrat |
+| Ämter der Besoldungsgruppe A 14 | Postoberrätin/Postoberrat | Postoberrätin/Postoberrat |
+| Ämter der Besoldungsgruppe A 15 | Postdirektorin/Postdirektor | Postdirektorin/Postdirektor |
+| Ämter der Besoldungsgruppe A 16 | Leitende Postdirektorin/ Leitender Postdirektor; Abteilungspräsidentin/ Abteilungspräsident | Leitende Postdirektorin/ Leitender Postdirektor; Abteilungspräsidentin/ Abteilungspräsident |
+| Ämter der Besoldungsgruppe B 2 | Abteilungspräsidentin/ Abteilungspräsident | Abteilungspräsidentin/ Abteilungspräsident |
+| Ämter der Besoldungsgruppe B 3 | Leitende Postdirektorin/ Leitender Postdirektor | Leitende Postdirektorin/ Leitender Postdirektor |
+
+Eingangsamt des einfachen nichttechnischen Postverwaltungsdienstes.
+
+Eingangsamt des einfachen technischen Postverwaltungsdienstes.
+
+Eingangsamt des mittleren nichttechnischen Postverwaltungsdienstes.
+
+Eingangsamt des mittleren technischen Postverwaltungsdienstes.
+
+Eingangsamt des gehobenen nichttechnischen Postverwaltungsdienstes.
+
+Eingangsamt des gehobenen technischen Postverwaltungsdienstes (sofern mit Bachelor abgeschlossenes Hochschulstudium oder gleichwertiger Abschluss).
+
+Eingangsamt des höheren nichttechnischen und des höheren technischen Postverwaltungsdienstes.
+
+### Anlage 2 — (zu § 8 Absatz 1 und 3) Zuordnung der bei der Deutschen Bundespost eingerichteten Laufbahnen des Post- und Fernmeldedienstes zu den Laufbahnen nach § 2 dieser Verordnung sowie zu den Laufbahnen nach § 6 der Bundeslaufbahnverordnung
+
+(Fundstelle: BGBl. I 2012, 95)
+
+| Bei der Deutschen Bundespost eingerichtete Laufbahnen | Laufbahnen nach § 2 dieser Verordnung | Laufbahnen nach § 6 der Bundeslaufbahnverordnung |
+| --- | --- | --- |
+| Einfacher Postdienst (AP) | Einfacher nichttechnischer Postverwaltungsdienst | Einfacher nichttechnischer Verwaltungsdienst |
+| Einfacher posttechnischer Dienst (APt) | Einfacher technischer Postverwaltungsdienst | Einfacher technischer Verwaltungsdienst |
+| Einfacher fernmeldetechnischer Dienst (AFt) | Einfacher technischer Postverwaltungsdienst | Einfacher technischer Verwaltungsdienst |
+
+| Mittlerer Postdienst (BP) | Mittlerer nichttechnischer Postverwaltungsdienst | Mittlerer nichttechnischer Verwaltungsdienst |
+| --- | --- | --- |
+| Mittlerer Fernmeldedienst (BF) | Mittlerer nichttechnischer Postverwaltungsdienst | Mittlerer nichttechnischer Verwaltungsdienst |
+| Mittlerer Posttechnischer Dienst (BPt) | Mittlerer technischer Postverwaltungsdienst | Mittlerer technischer Verwaltungsdienst |
+| Mittlerer fernmeldetechnischer Dienst (BFt) | Mittlerer technischer Postverwaltungsdienst | Mittlerer technischer Verwaltungsdienst |
+
+| Gehobener Post- und Fernmeldedienst (CPF) | Gehobener nichttechnischer Postverwaltungsdienst | Gehobener nichttechnischer Verwaltungsdienst |
+| --- | --- | --- |
+| Gehobener Postdienst (CP) | Gehobener nichttechnischer Postverwaltungsdienst | Gehobener nichttechnischer Verwaltungsdienst |
+| Gehobener Fernmeldedienst (CF) | Gehobener nichttechnischer Postverwaltungsdienst | Gehobener nichttechnischer Verwaltungsdienst |
+| Gehobener Posttechnischer Dienst (CPt) | Gehobener technischer Postverwaltungsdienst | Gehobener technischer Verwaltungsdienst |
+| Gehobener Fernmeldetechnischer Dienst (CFt) | Gehobener technischer Postverwaltungsdienst | Gehobener technischer Verwaltungsdienst |
+| Gehobener Hochbautechnischer Dienst (CHt) | Gehobener technischer Postverwaltungsdienst | Gehobener technischer Verwaltungsdienst |
+
+| Höherer Post- und Fernmeldedienst (DPF) | Höherer nichttechnischer Postverwaltungsdienst | Höherer nichttechnischer Verwaltungsdienst |
+| --- | --- | --- |
+| Höherer Posttechnischer Dienst (DPt) | Höherer technischer Postverwaltungsdienst | Höherer technischer Verwaltungsdienst |
+| Höherer Fernmeldetechnischer Dienst (DFt) | Höherer technischer Postverwaltungsdienst | Höherer technischer Verwaltungsdienst |
+| Höherer Hochbautechnischer Dienst (DHt) | Höherer technischer Postverwaltungsdienst | Höherer technischer Verwaltungsdienst |

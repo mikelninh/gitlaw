@@ -3,6 +3,7 @@
 **Abkürzung:** WpDVerOV 2018
 **Ausfertigungsdatum:** 2017-10-17
 **Stand:** Zuletzt geändert durch Art. 11 G v. 4.2.2026 I Nr. 33
+**Hinweis:** Ersetzt V 4110-4-13 v. 20.7.2007 I 1432 (WpDVerOV)
 
 ---
 
@@ -12,19 +13,53 @@ Es verordnet
 
 – das Bundesministerium der Finanzen im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz auf Grund des § 64 Absatz 10 Satz 1 Nummer 1 des Wertpapierhandelsgesetzes, der durch Artikel 3a Nummer 3 Buchstabe b des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,
 
-– das Bundesministerium der Finanzen auf Grund –des § 64 Absatz 10 Satz 1 Nummer 2 und 3 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 64 des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) angefügt worden ist,–des § 31a Absatz 7 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 66 Buchstabe g des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,–des § 31c Absatz 4 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 68 Buchstabe e des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,–des § 31d Absatz 9 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 69 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) angefügt worden ist,–des § 33 Absatz 14 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 80 Buchstabe i des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,–des § 34 Absatz 10 Satz 1 des Wertpapierhandelsgesetzes, der zuletzt durch Artikel 3 Nummer 84 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) geändert worden ist, und–des § 34a Absatz 10 Satz 1 des Wertpapierhandelsgesetzes, der zuletzt durch Artikel 3 Nummer 85 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) geändert worden ist: des § 64 Absatz 10 Satz 1 Nummer 2 und 3 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 64 des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) angefügt worden ist, des § 31a Absatz 7 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 66 Buchstabe g des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist, des § 31c Absatz 4 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 68 Buchstabe e des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist, des § 31d Absatz 9 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 69 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) angefügt worden ist, des § 33 Absatz 14 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 80 Buchstabe i des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist, des § 34 Absatz 10 Satz 1 des Wertpapierhandelsgesetzes, der zuletzt durch Artikel 3 Nummer 84 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) geändert worden ist, und des § 34a Absatz 10 Satz 1 des Wertpapierhandelsgesetzes, der zuletzt durch Artikel 3 Nummer 85 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) geändert worden ist:
+– das Bundesministerium der Finanzen auf Grund
+
+– des § 64 Absatz 10 Satz 1 Nummer 2 und 3 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 64 des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) angefügt worden ist,
+
+– des § 31a Absatz 7 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 66 Buchstabe g des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,
+
+– des § 31c Absatz 4 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 68 Buchstabe e des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,
+
+– des § 31d Absatz 9 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 69 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) angefügt worden ist,
+
+– des § 33 Absatz 14 Satz 1 des Wertpapierhandelsgesetzes, der durch Artikel 3 Nummer 80 Buchstabe i des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) neu gefasst worden ist,
+
+– des § 34 Absatz 10 Satz 1 des Wertpapierhandelsgesetzes, der zuletzt durch Artikel 3 Nummer 84 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) geändert worden ist, und
+
+– des § 34a Absatz 10 Satz 1 des Wertpapierhandelsgesetzes, der zuletzt durch Artikel 3 Nummer 85 Buchstabe h des Gesetzes vom 23. Juni 2017 (BGBl. I S. 1693) geändert worden ist:
 
 ### § 1 — Anwendungsbereich
 
 (1) Die Vorschriften dieser Verordnung sind anzuwenden auf
 
-1. die Kundeneigenschaft, soweit diese betrifft a)die Vorgaben an eine Einstufung als professioneller Kunde im Sinne des § 67 Absatz 2 Satz 2 Nummer 2 des Wertpapierhandelsgesetzes,b)die Kriterien, das Verfahren und die organisatorischen Vorkehrungen bei einer Einstufung eines professionellen Kunden als Privatkunde nach § 67 Absatz 5 des Wertpapierhandelsgesetzes und eines Privatkunden als professioneller Kunde nach § 67 Absatz 6 des Wertpapierhandelsgesetzes, die Vorgaben an eine Einstufung als professioneller Kunde im Sinne des § 67 Absatz 2 Satz 2 Nummer 2 des Wertpapierhandelsgesetzes, die Kriterien, das Verfahren und die organisatorischen Vorkehrungen bei einer Einstufung eines professionellen Kunden als Privatkunde nach § 67 Absatz 5 des Wertpapierhandelsgesetzes und eines Privatkunden als professioneller Kunde nach § 67 Absatz 6 des Wertpapierhandelsgesetzes,
+1. die Kundeneigenschaft, soweit diese betrifft
 
-2. die allgemeinen Verhaltensregeln, a)soweit diese die Gestaltung der Information für die Kunden nach § 64 Absatz 6 des Wertpapierhandelsgesetzes nach Art, Inhalt und Zeitpunkt und die Anforderungen an den Datenträger betreffen,b)zu Inhalt und Aufbau der Informationsblätter im Sinne des § 64 Absatz 2 Satz 1 und zur Art und Weise ihrer Zurverfügungstellung, soweit diese die Gestaltung der Information für die Kunden nach § 64 Absatz 6 des Wertpapierhandelsgesetzes nach Art, Inhalt und Zeitpunkt und die Anforderungen an den Datenträger betreffen, zu Inhalt und Aufbau der Informationsblätter im Sinne des § 64 Absatz 2 Satz 1 und zur Art und Weise ihrer Zurverfügungstellung,
+a) die Vorgaben an eine Einstufung als professioneller Kunde im Sinne des § 67 Absatz 2 Satz 2 Nummer 2 des Wertpapierhandelsgesetzes,
+
+b) die Kriterien, das Verfahren und die organisatorischen Vorkehrungen bei einer Einstufung eines professionellen Kunden als Privatkunde nach § 67 Absatz 5 des Wertpapierhandelsgesetzes und eines Privatkunden als professioneller Kunde nach § 67 Absatz 6 des Wertpapierhandelsgesetzes,
+
+2. die allgemeinen Verhaltensregeln,
+
+a) soweit diese die Gestaltung der Information für die Kunden nach § 64 Absatz 6 des Wertpapierhandelsgesetzes nach Art, Inhalt und Zeitpunkt und die Anforderungen an den Datenträger betreffen,
+
+b) zu Inhalt und Aufbau der Informationsblätter im Sinne des § 64 Absatz 2 Satz 1 und zur Art und Weise ihrer Zurverfügungstellung,
 
 3. die Bearbeitung von Kundenaufträgen hinsichtlich der Voraussetzungen, unter denen die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) die Verpflichtung zur Bekanntmachung limitierter Kundenaufträge nach § 69 Absatz 2 Satz 1 des Wertpapierhandelsgesetzes, die den marktüblichen Geschäftsumfang im Sinne des § 69 Absatz 2 Satz 3 des Wertpapierhandelsgesetzes erheblich überschreiten, aufheben kann,
 
-4. Zuwendungen hinsichtlich a)der Frage, ob es sich um geringfügige nichtmonetäre Vorteile im Sinne des § 64 Absatz 7 des Wertpapierhandelsgesetzes handelt,b)der Art und Bestimmung einer Qualitätsverbesserung im Sinne des § 70 Absatz 1 Satz 1 Nummer 1 des Wertpapierhandelsgesetzes,c)Art, Inhalt und Aufzeichnung eines Nachweises nach § 70 Absatz 1 Satz 2 des Wertpapierhandelsgesetzes,d)Art, Inhalt und Verfahren betreffend eine Analysegebühr oder ein Analysebudget nach § 70 Absatz 2 Satz 2 Nummer 2 Buchstabe a und b des Wertpapierhandelsgesetzes,e)Art, Inhalt und Verfahren betreffend das vom Wertpapierdienstleistungsunternehmen geführte Analysekonto nach § 70 Absatz 2 Nummer 2 des Wertpapierhandelsgesetzes sowie dessen Verwaltung,f)Art, Inhalt und Umfang der schriftlichen Grundsätze nach § 70 Absatz 2 Satz 4 des Wertpapierhandelsgesetzes, der Frage, ob es sich um geringfügige nichtmonetäre Vorteile im Sinne des § 64 Absatz 7 des Wertpapierhandelsgesetzes handelt, der Art und Bestimmung einer Qualitätsverbesserung im Sinne des § 70 Absatz 1 Satz 1 Nummer 1 des Wertpapierhandelsgesetzes, Art, Inhalt und Aufzeichnung eines Nachweises nach § 70 Absatz 1 Satz 2 des Wertpapierhandelsgesetzes, Art, Inhalt und Verfahren betreffend eine Analysegebühr oder ein Analysebudget nach § 70 Absatz 2 Satz 2 Nummer 2 Buchstabe a und b des Wertpapierhandelsgesetzes, Art, Inhalt und Verfahren betreffend das vom Wertpapierdienstleistungsunternehmen geführte Analysekonto nach § 70 Absatz 2 Nummer 2 des Wertpapierhandelsgesetzes sowie dessen Verwaltung, Art, Inhalt und Umfang der schriftlichen Grundsätze nach § 70 Absatz 2 Satz 4 des Wertpapierhandelsgesetzes,
+4. Zuwendungen hinsichtlich
+
+a) der Frage, ob es sich um geringfügige nichtmonetäre Vorteile im Sinne des § 64 Absatz 7 des Wertpapierhandelsgesetzes handelt,
+
+b) der Art und Bestimmung einer Qualitätsverbesserung im Sinne des § 70 Absatz 1 Satz 1 Nummer 1 des Wertpapierhandelsgesetzes,
+
+c) Art, Inhalt und Aufzeichnung eines Nachweises nach § 70 Absatz 1 Satz 2 des Wertpapierhandelsgesetzes,
+
+d) Art, Inhalt und Verfahren betreffend eine Analysegebühr oder ein Analysebudget nach § 70 Absatz 2 Satz 2 Nummer 2 Buchstabe a und b des Wertpapierhandelsgesetzes,
+
+e) Art, Inhalt und Verfahren betreffend das vom Wertpapierdienstleistungsunternehmen geführte Analysekonto nach § 70 Absatz 2 Nummer 2 des Wertpapierhandelsgesetzes sowie dessen Verwaltung,
+
+f) Art, Inhalt und Umfang der schriftlichen Grundsätze nach § 70 Absatz 2 Satz 4 des Wertpapierhandelsgesetzes,
 
 5. die Organisationspflichten der Wertpapierdienstleistungsunternehmen bezüglich der Vorkehrungen und Maßnahmen nach § 80 Absatz 1 Satz 2 Nummer 3 sowie Absatz 7 des Wertpapierhandelsgesetzes,
 
@@ -47,6 +82,8 @@ Es verordnet
 2. vom Wertpapierdienstleistungsunternehmen auf einem dauerhaften Datenträger im Sinne des § 2 Absatz 43 des Wertpapierhandelsgesetzes eindeutig auf die rechtlichen Folgen der Änderung der Einstufung hingewiesen worden ist,
 
 3. in einem gesonderten Dokument bestätigt hat, die nach Nummer 2 gegebenen Hinweise zur Kenntnis genommen zu haben.
+
+Beabsichtigt das Wertpapierdienstleistungsunternehmen, einen Kunden nach § 67 Absatz 6 Satz 1 zweite Alternative des Wertpapierhandelsgesetzes als professionellen Kunden einzustufen, gilt Satz 1 entsprechend mit der Maßgabe, dass der Kunde sein Einverständnis zumindest in Textform erklären muss.
 
 (3) Bei rechtsfähigen Personengesellschaften und Kapitalgesellschaften, die die Kriterien des § 67 Absatz 2 Satz 2 Nummer 2 des Wertpapierhandelsgesetzes nicht erfüllen, ist es für die Änderung der Einstufung nach § 67 Absatz 6 Satz 3 des Wertpapierhandelsgesetzes ausreichend, wenn die in § 67 Absatz 6 Satz 3 Nummer 1 oder 3 des Wertpapierhandelsgesetzes genannten Kriterien durch eine von der Gesellschaft benannte Person erfüllt werden, die dazu befugt ist, die von der Änderung der Einstufung umfassten Geschäfte im Namen der Gesellschaft zu tätigen.
 
@@ -72,6 +109,8 @@ Es verordnet
 
 5. die mit der Anlage verbundenen Kosten
 
+einschätzen und bestmöglich mit den Merkmalen anderer Finanzinstrumente vergleichen kann. Das Informationsblatt darf sich jeweils nur auf ein Finanzinstrument beziehen und keine werbenden oder sonstigen, nicht dem vorgenannten Zweck dienenden Informationen enthalten.
+
 (2) Das Informationsblatt kann auch als elektronisches Dokument zur Verfügung gestellt werden.
 
 (3) Für Aktien, die zum Zeitpunkt der Anlageberatung am organisierten Markt gehandelt werden, kann anstelle des Informationsblattes nach § 64 Absatz 2 Satz 1 Nummer 1 des Wertpapierhandelsgesetzes ein standardisiertes Informationsblatt nach § 64 Absatz 2 Satz 3 des Wertpapierhandelsgesetzes zur Verfügung gestellt werden. Das standardisierte Informationsblatt erhält die aus der Anlage zu dieser Verordnung ersichtliche Form.
@@ -86,7 +125,11 @@ Eine Aufhebung der Bekanntmachungspflicht nach § 69 Absatz 2 Satz 3 des Wertpap
 
 1. Informationen oder Dokumentationen zu einem Finanzinstrument oder einer Wertpapierdienstleistung, sofern sie allgemein angelegt oder individuell auf die Situation eines bestimmten Kunden abgestimmt sind;
 
-2. von einem Dritten erstellte schriftliche Materialien, die von einem Emittenten oder potenziellen Emittenten aus dem Unternehmenssektor in Auftrag gegeben und vergütet werden, um eine Neuemission des betreffenden Emittenten zu bewerben, oder bei dem der Dritte vom Emittenten oder potentiellen Emittenten vertraglich dazu verpflichtet ist und dafür vergütet wird, derartiges Material fortlaufend zu erstellen, sofern a)die Beziehung zwischen dem Dritten und dem Emittenten in dem betreffenden Material unmissverständlich offengelegt wird undb)das Material gleichzeitig allen Wertpapierdienstleistungsunternehmen, die daran interessiert sind, oder dem Publikum zur Verfügung gestellt wird; die Beziehung zwischen dem Dritten und dem Emittenten in dem betreffenden Material unmissverständlich offengelegt wird und das Material gleichzeitig allen Wertpapierdienstleistungsunternehmen, die daran interessiert sind, oder dem Publikum zur Verfügung gestellt wird;
+2. von einem Dritten erstellte schriftliche Materialien, die von einem Emittenten oder potenziellen Emittenten aus dem Unternehmenssektor in Auftrag gegeben und vergütet werden, um eine Neuemission des betreffenden Emittenten zu bewerben, oder bei dem der Dritte vom Emittenten oder potentiellen Emittenten vertraglich dazu verpflichtet ist und dafür vergütet wird, derartiges Material fortlaufend zu erstellen, sofern
+
+a) die Beziehung zwischen dem Dritten und dem Emittenten in dem betreffenden Material unmissverständlich offengelegt wird und
+
+b) das Material gleichzeitig allen Wertpapierdienstleistungsunternehmen, die daran interessiert sind, oder dem Publikum zur Verfügung gestellt wird;
 
 3. die Teilnahme an Konferenzen, Seminaren und anderen Bildungsveranstaltungen, die zu den Vorteilen und Merkmalen eines bestimmten Finanzinstruments oder einer bestimmten Wertpapierdienstleistung abgehalten werden;
 
@@ -94,17 +137,39 @@ Eine Aufhebung der Bekanntmachungspflicht nach § 69 Absatz 2 Satz 3 des Wertpap
 
 (2) Eine Zuwendung ist darauf ausgelegt, die Qualität der Dienstleistung für den Kunden im Sinne des § 70 Absatz 1 Satz 1 Nummer 1 des Wertpapierhandelsgesetzes zu verbessern, wenn
 
-1. sie durch die Erbringung einer zusätzlichen oder höherwertigen Dienstleistung für den jeweiligen Kunden gerechtfertigt ist, die in angemessenem Verhältnis zum Umfang der erhaltenen Zuwendung steht, wie beispielsweise a)die Erbringung einer Anlageberatung, bei der es sich nicht um eine Unabhängige Honorar-Anlageberatung handelt, auf Basis einer breiten Palette geeigneter Finanzinstrumente und unter Zugang zu einer solchen, einschließlich einer angemessenen Zahl von Instrumenten, die von Anbietern oder Emittenten stammen, die in keiner engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen,b)die Erbringung einer Anlageberatung, bei der es sich nicht um eine Unabhängige Honorar-Anlageberatung handelt, in Kombination mit aa)dem Angebot an den Kunden, mindestens einmal jährlich zu beurteilen, ob die Finanzinstrumente, in die der Kunde investiert hat, weiterhin für diesen geeignet sind, oderbb)einer anderen fortlaufenden Dienstleistung mit wahrscheinlichem Wert für den Kunden, beispielsweise einer Beratung über die optimale Strukturierung des Vermögens des Kunden,c)die zu einem wettbewerbsfähigen Preis erfolgende Gewährung von Zugang zu einer breiten Palette von Finanzinstrumenten, die geeignet sind, den Bedürfnissen des Kunden zu entsprechen, darunter eine angemessene Zahl von Instrumenten, die von Anbietern oder Emittenten stammen, die in keiner engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen, in Kombination mit aa)der Bereitstellung von Hilfsmitteln, die einen Mehrwert aufweisen, wie etwa objektiven Informationsinstrumenten, die dem betreffenden Kunden bei Anlageentscheidungen helfen oder ihm die Möglichkeit geben, die Palette der Finanzinstrumente, in die er investiert hat, zu beobachten und anzupassen, oderbb)der Übermittlung periodischer Berichte über die Wertentwicklung sowie die Kosten und Gebühren der Finanzinstrumente,d)das Ermöglichen eines verbesserten Zugangs zu Beratungsdienstleistungen, etwa durch die Bereitstellung eines weitverzweigten Filialberaternetzwerkes, das für den Kunden die Vor-Ort-Verfügbarkeit qualifizierter Anlageberater auch in ländlichen Regionen sicherstellt, die Erbringung einer Anlageberatung, bei der es sich nicht um eine Unabhängige Honorar-Anlageberatung handelt, auf Basis einer breiten Palette geeigneter Finanzinstrumente und unter Zugang zu einer solchen, einschließlich einer angemessenen Zahl von Instrumenten, die von Anbietern oder Emittenten stammen, die in keiner engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen, die Erbringung einer Anlageberatung, bei der es sich nicht um eine Unabhängige Honorar-Anlageberatung handelt, in Kombination mit aa)dem Angebot an den Kunden, mindestens einmal jährlich zu beurteilen, ob die Finanzinstrumente, in die der Kunde investiert hat, weiterhin für diesen geeignet sind, oderbb)einer anderen fortlaufenden Dienstleistung mit wahrscheinlichem Wert für den Kunden, beispielsweise einer Beratung über die optimale Strukturierung des Vermögens des Kunden, dem Angebot an den Kunden, mindestens einmal jährlich zu beurteilen, ob die Finanzinstrumente, in die der Kunde investiert hat, weiterhin für diesen geeignet sind, oder einer anderen fortlaufenden Dienstleistung mit wahrscheinlichem Wert für den Kunden, beispielsweise einer Beratung über die optimale Strukturierung des Vermögens des Kunden, die zu einem wettbewerbsfähigen Preis erfolgende Gewährung von Zugang zu einer breiten Palette von Finanzinstrumenten, die geeignet sind, den Bedürfnissen des Kunden zu entsprechen, darunter eine angemessene Zahl von Instrumenten, die von Anbietern oder Emittenten stammen, die in keiner engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen, in Kombination mit aa)der Bereitstellung von Hilfsmitteln, die einen Mehrwert aufweisen, wie etwa objektiven Informationsinstrumenten, die dem betreffenden Kunden bei Anlageentscheidungen helfen oder ihm die Möglichkeit geben, die Palette der Finanzinstrumente, in die er investiert hat, zu beobachten und anzupassen, oderbb)der Übermittlung periodischer Berichte über die Wertentwicklung sowie die Kosten und Gebühren der Finanzinstrumente, der Bereitstellung von Hilfsmitteln, die einen Mehrwert aufweisen, wie etwa objektiven Informationsinstrumenten, die dem betreffenden Kunden bei Anlageentscheidungen helfen oder ihm die Möglichkeit geben, die Palette der Finanzinstrumente, in die er investiert hat, zu beobachten und anzupassen, oder der Übermittlung periodischer Berichte über die Wertentwicklung sowie die Kosten und Gebühren der Finanzinstrumente, das Ermöglichen eines verbesserten Zugangs zu Beratungsdienstleistungen, etwa durch die Bereitstellung eines weitverzweigten Filialberaternetzwerkes, das für den Kunden die Vor-Ort-Verfügbarkeit qualifizierter Anlageberater auch in ländlichen Regionen sicherstellt,
+1. sie durch die Erbringung einer zusätzlichen oder höherwertigen Dienstleistung für den jeweiligen Kunden gerechtfertigt ist, die in angemessenem Verhältnis zum Umfang der erhaltenen Zuwendung steht, wie beispielsweise
+
+a) die Erbringung einer Anlageberatung, bei der es sich nicht um eine Unabhängige Honorar-Anlageberatung handelt, auf Basis einer breiten Palette geeigneter Finanzinstrumente und unter Zugang zu einer solchen, einschließlich einer angemessenen Zahl von Instrumenten, die von Anbietern oder Emittenten stammen, die in keiner engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen,
+
+b) die Erbringung einer Anlageberatung, bei der es sich nicht um eine Unabhängige Honorar-Anlageberatung handelt, in Kombination mit
+
+aa) dem Angebot an den Kunden, mindestens einmal jährlich zu beurteilen, ob die Finanzinstrumente, in die der Kunde investiert hat, weiterhin für diesen geeignet sind, oder
+
+bb) einer anderen fortlaufenden Dienstleistung mit wahrscheinlichem Wert für den Kunden, beispielsweise einer Beratung über die optimale Strukturierung des Vermögens des Kunden,
+
+c) die zu einem wettbewerbsfähigen Preis erfolgende Gewährung von Zugang zu einer breiten Palette von Finanzinstrumenten, die geeignet sind, den Bedürfnissen des Kunden zu entsprechen, darunter eine angemessene Zahl von Instrumenten, die von Anbietern oder Emittenten stammen, die in keiner engen Verbindung zum Wertpapierdienstleistungsunternehmen stehen, in Kombination mit
+
+aa) der Bereitstellung von Hilfsmitteln, die einen Mehrwert aufweisen, wie etwa objektiven Informationsinstrumenten, die dem betreffenden Kunden bei Anlageentscheidungen helfen oder ihm die Möglichkeit geben, die Palette der Finanzinstrumente, in die er investiert hat, zu beobachten und anzupassen, oder
+
+bb) der Übermittlung periodischer Berichte über die Wertentwicklung sowie die Kosten und Gebühren der Finanzinstrumente,
+
+d) das Ermöglichen eines verbesserten Zugangs zu Beratungsdienstleistungen, etwa durch die Bereitstellung eines weitverzweigten Filialberaternetzwerkes, das für den Kunden die Vor-Ort-Verfügbarkeit qualifizierter Anlageberater auch in ländlichen Regionen sicherstellt,
 
 2. sie nicht unmittelbar dem annehmenden oder gewährenden Wertpapierdienstleistungsunternehmen, dessen Gesellschaftern oder Beschäftigten zugutekommt, ohne zugleich einen konkreten Vorteil für den jeweiligen Kunden darzustellen, und
 
 3. sie durch die Gewährung eines fortlaufenden Vorteils für den betreffenden Kunden in Relation zu einer laufenden Zuwendung gerechtfertigt ist.
 
+Eine Zuwendung verbessert die Qualität der Dienstleistung für den Kunden nicht, wenn die Dienstleistung dadurch in voreingenommener Weise oder nicht im besten Kundeninteresse erbracht wird. Wertpapierdienstleistungsunternehmen müssen die Vorgaben nach Satz 1 und 2 fortlaufend erfüllen, solange sie die Zuwendung erhalten oder gewähren.
+
 (3) Zur Erfüllung der Voraussetzungen des § 70 Absatz 1 Satz 2 des Wertpapierhandelsgesetzes müssen Wertpapierdienstleistungsunternehmen
 
 1. ein internes Verzeichnis aller Zuwendungen führen, die sie im Zusammenhang mit der Erbringung von Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen von einem Dritten erhalten, und
 
-2. aufzeichnen, a)wie die erhaltenen oder gewährten Zuwendungen, oder Zuwendungen, deren Erhalt oder Gewährung beabsichtigt ist, die Qualität der Dienstleistungen für die betreffenden Kunden verbessern undb)welche Schritte unternommen wurden, um die Erfüllung der Pflicht des Wertpapierdienstleistungsunternehmens, ehrlich, redlich und professionell im bestmöglichen Interesse der Kunden zu handeln, nicht zu beeinträchtigen. wie die erhaltenen oder gewährten Zuwendungen, oder Zuwendungen, deren Erhalt oder Gewährung beabsichtigt ist, die Qualität der Dienstleistungen für die betreffenden Kunden verbessern und welche Schritte unternommen wurden, um die Erfüllung der Pflicht des Wertpapierdienstleistungsunternehmens, ehrlich, redlich und professionell im bestmöglichen Interesse der Kunden zu handeln, nicht zu beeinträchtigen.
+2. aufzeichnen,
+
+a) wie die erhaltenen oder gewährten Zuwendungen, oder Zuwendungen, deren Erhalt oder Gewährung beabsichtigt ist, die Qualität der Dienstleistungen für die betreffenden Kunden verbessern und
+
+b) welche Schritte unternommen wurden, um die Erfüllung der Pflicht des Wertpapierdienstleistungsunternehmens, ehrlich, redlich und professionell im bestmöglichen Interesse der Kunden zu handeln, nicht zu beeinträchtigen.
 
 ### § 7 — Zuwendungen im Zusammenhang mit Analysen
 
@@ -113,6 +178,8 @@ Eine Aufhebung der Bekanntmachungspflicht nach § 69 Absatz 2 Satz 3 des Wertpap
 1. ausschließlich auf einem Analysebudget basieren, das von dem Wertpapierdienstleistungsunternehmen festgelegt wird, um den Bedarf an Analysen Dritter hinsichtlich der für die Kunden erbrachten Wertpapierdienstleistungen zu ermitteln und
 
 2. nicht an das Volumen oder den Wert der im Kundenauftrag ausgeführten Geschäfte gebunden sein.
+
+Wird die Analysegebühr zusammen mit dem Entgelt für ein Geschäft erhoben, muss jede operative Regelung für die Erhebung die Analysegebühr separat ermittelbar ausweisen; zudem muss die Regelung die Bedingungen nach § 70 Absatz 2 Satz 2 Nummer 2 und Satz 3 des Wertpapierhandelsgesetzes erfüllen. Der Gesamtbetrag der eingenommenen Analysegebühren darf das Analysebudget nicht übersteigen.
 
 (2) Das Wertpapierdienstleistungsunternehmen muss im Vertrag über die Finanzportfolioverwaltung oder in den Allgemeinen Geschäftsbedingungen mit den Kunden eine Vereinbarung über die Analysegebühr treffen, die auf dem Analysebudget basiert. Die Vereinbarung muss eine Regelung zu den zeitlichen Abständen enthalten, in denen die Analysegebühr während des Jahres von den Kundenmitteln einbehalten wird. Eine Erhöhung des Analysebudgets darf erst erfolgen, nachdem die Kunden unmissverständlich über die beabsichtigte Erhöhung unterrichtet wurden.
 
@@ -168,6 +235,8 @@ Um die Unabhängige Honorar-Anlageberatung von der übrigen Anlageberatung nach 
 
 5. organisatorische Vorkehrungen zu treffen, um das Risiko eines Verlustes oder Teilverlustes von Kundengeldern oder Finanzinstrumenten der Kunden oder damit verbundenen Rechten durch Pflichtverletzungen so gering wie möglich zu halten.
 
+Vertraut ein Wertpapierdienstleistungsunternehmen, das über eine Erlaubnis zum Betreiben des Depotgeschäfts nach § 1 Absatz 1 Satz 2 Nummer 5 des Kreditwesengesetzes verfügt, Kundenfinanzinstrumente einem Kreditinstitut mit Sitz im Inland, das über eine Erlaubnis zum Betreiben des Depotgeschäfts nach § 1 Absatz 1 Satz 2 Nummer 5 des Kreditwesengesetzes verfügt oder das nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1) als Zentralverwahrer zugelassen ist, zur Verwahrung an, so gilt das Kreditinstitut nicht als Dritter im Sinne des Satzes 1 Nummer 4.
+
 (5) Ist ein Wertpapierdienstleistungsunternehmen im Einzelfall auf Grund anwendbarer Vorschriften, insbesondere sachenrechtlicher und insolvenzrechtlicher Vorschriften, nicht in der Lage, die Anforderungen nach Absatz 4 einzuhalten, kann die Bundesanstalt von dem Wertpapierdienstleistungsunternehmen verlangen, geeignete Vorkehrungen zu treffen, um zu gewährleisten, dass die Vermögensgegenstände der Kunden geschützt sind.
 
 (6) Sicherungsrechte, Pfandrechte oder Aufrechnungsrechte für Forderungen zugunsten Dritter, die nicht aus der Geschäftsbeziehung mit dem Kunden erwachsen oder auf der Erbringung von Dienstleistungen des Dritten an den Kunden beruhen, dürfen von dem Wertpapierdienstleistungsunternehmen nicht bestellt oder vereinbart werden, es sei denn, sie sind von dem anzuwendenden Recht eines Drittstaats vorgeschrieben, in dem die Gelder oder Finanzinstrumente der Kunden gehalten werden. Ein Wertpapierdienstleistungsunternehmen hat seine Kunden unverzüglich zu unterrichten, wenn es zum Abschluss von Vereinbarungen verpflichtet ist, die Sicherungsrechte, Pfandrechte oder Aufrechnungsrechte nach Satz 1 begründen. Die Kunden sind auf die mit den Vereinbarungen verbundenen Risiken hinzuweisen. Vereinbart oder bestellt das Wertpapierdienstleistungsunternehmen Sicherungsrechte, Pfandrechte oder Aufrechnungsrechte in Bezug auf Finanzinstrumente oder Gelder von Kunden oder wird ihm mitgeteilt, dass solche Rechte kraft Gesetzes bestehen, hat das Wertpapierdienstleistungsunternehmen die jeweiligen Rechte in die Kundenverträge und in seinen Büchern aufzunehmen, um die Eigentumsverhältnisse in Bezug auf die Vermögensgegenstände der Kunden, insbesondere für den Fall einer Insolvenz, klarzustellen.
@@ -192,9 +261,19 @@ Um die Unabhängige Honorar-Anlageberatung von der übrigen Anlageberatung nach 
 
 1. die im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32; L 269 vom 13.10.2010, S. 27), die zuletzt durch die Richtlinie 2014/91/EU (ABl. L 257 vom 28.8.2014, S. 186) geändert worden ist, oder einer Aufsicht über Vermögen zur gemeinschaftlichen Kapitalanlage unterstellt sind,
 
-2. die zur Erreichung ihres primären Anlageziels, das eingezahlte Kapital oder das eingezahlte Kapital zuzüglich der Erträge zu erhalten, ausschließlich in Geldmarktinstrumente angelegt sind, wenn a)sie über eine Restlaufzeit von nicht mehr als 397 Tagen verfügen oder ihre Rendite regelmäßig, mindestens jedoch alle 397 Tage, an die Bedingungen des Geldmarktes angepasst wird,b)sie eine gewichtete durchschnittliche Restlaufzeit von 60 Tagen haben undc)die Investition ausschließlich in erstklassige Geldmarktinstrumente erfolgt,wobei ergänzend die Anlage in Guthaben bei einem Kreditinstitut, einer Zweigniederlassung von Kreditinstituten im Sinne des § 53b Absatz 1 Satz 1 des Kreditwesengesetzes oder vergleichbaren Instituten mit Sitz in einem Drittstaat zulässig ist, und sie über eine Restlaufzeit von nicht mehr als 397 Tagen verfügen oder ihre Rendite regelmäßig, mindestens jedoch alle 397 Tage, an die Bedingungen des Geldmarktes angepasst wird, sie eine gewichtete durchschnittliche Restlaufzeit von 60 Tagen haben und die Investition ausschließlich in erstklassige Geldmarktinstrumente erfolgt,
+2. die zur Erreichung ihres primären Anlageziels, das eingezahlte Kapital oder das eingezahlte Kapital zuzüglich der Erträge zu erhalten, ausschließlich in Geldmarktinstrumente angelegt sind, wenn
+
+a) sie über eine Restlaufzeit von nicht mehr als 397 Tagen verfügen oder ihre Rendite regelmäßig, mindestens jedoch alle 397 Tage, an die Bedingungen des Geldmarktes angepasst wird,
+
+b) sie eine gewichtete durchschnittliche Restlaufzeit von 60 Tagen haben und
+
+c) die Investition ausschließlich in erstklassige Geldmarktinstrumente erfolgt,
+
+wobei ergänzend die Anlage in Guthaben bei einem Kreditinstitut, einer Zweigniederlassung von Kreditinstituten im Sinne des § 53b Absatz 1 Satz 1 des Kreditwesengesetzes oder vergleichbaren Instituten mit Sitz in einem Drittstaat zulässig ist, und
 
 3. deren Wertstellung spätestens an dem auf den Rücknahmeauftrag des Anlegers folgenden Bankarbeitstag erfolgt.
+
+Ein Geldmarktinstrument ist erstklassig im Sinne des Satzes 1 Nummer 2 Buchstabe c, wenn die Kapitalverwaltungsgesellschaft des Geldmarktfonds eine eigene dokumentierte Bewertung der Kreditliquidität des betreffenden Geldmarktinstruments durchgeführt hat, die es ihr ermöglicht, ein Geldmarktinstrument als erstklassig anzusehen. Sofern eine oder mehrere von der Europäischen Wertpapier- und Marktaufsichtsbehörde registrierte und beaufsichtigte Ratingagenturen ein Rating in Bezug auf das Geldmarktinstrument abgegeben haben, sollen die verfügbaren Kreditratings bei der internen Bewertung der Kapitalverwaltungsgesellschaft berücksichtigt werden.
 
 (10) Ein Wertpapierdienstleistungsunternehmen hat der Bundesanstalt, einem bestellten Insolvenzverwalter und, sofern zutreffend, der zuständigen Abwicklungsbehörde auf Anfrage zur Verfügung zu stellen:
 
@@ -288,6 +367,8 @@ Um die Unabhängige Honorar-Anlageberatung von der übrigen Anlageberatung nach 
 
 8. die Bundesanstalt unverzüglich darüber zu unterrichten.
 
+> (+++ § 11: zur Anwendung vgl. § 13 +++) (+++ § 11 Abs. 5: zur Anwendung vgl. § 12 Abs. 10 +++)
+
 ### § 12 — Produktfreigabeverfahren für Vertriebsunternehmen
 
 (1) Ein Wertpapierdienstleistungsunternehmen hat bei der Auswahl derjenigen Finanzinstrumente, die von diesem oder anderen Wertpapierdienstleistungsunternehmen begeben werden, und der Dienstleistungen, die es Kunden anzubieten oder zu empfehlen beabsichtigt, die Anforderungen der Absätze 2 bis 12 sowie des § 80 Absatz 12 und 13 und des § 81 Absatz 4 des Wertpapierhandelsgesetzes so zu erfüllen, wie es angesichts der Art des Finanzinstruments, der Wertpapierdienstleistung und des Zielmarkts des Produkts angemessen und verhältnismäßig ist.
@@ -302,6 +383,8 @@ Um die Unabhängige Honorar-Anlageberatung von der übrigen Anlageberatung nach 
 
 2. die beabsichtigte Vertriebsstrategie dem bestimmten Zielmarkt entspricht.
 
+Das Wertpapierdienstleistungsunternehmen hat die Umstände und Bedürfnisse der von ihm ausgewählten Kunden angemessen zu ermitteln und zu bewerten, um sicherzustellen, dass die Kundeninteressen nicht auf Grund von wirtschaftlichem oder finanziellem Druck beeinträchtigt werden. Dabei hat das Wertpapierdienstleistungsunternehmen auch sämtliche Kundengruppen zu ermitteln, mit deren Bedürfnissen, Merkmalen und Zielen das Produkt oder die Dienstleistung nicht vereinbar ist. Für nachhaltigkeitsbezogene Ziele gilt Satz 3 nicht im Falle der Berücksichtigung von Nachhaltigkeitsfaktoren.
+
 (5) Ein Wertpapierdienstleistungsunternehmen, das Finanzinstrumente vertreibt, die von einem anderen Unternehmen konzipiert worden sind, das der Richtlinie 2014/65/EU unterliegt, hat diejenigen Informationen über die Finanzinstrumente, die es zu empfehlen oder zu verkaufen beabsichtigt, bei dem Konzepteur des jeweiligen Finanzinstruments einzuholen, die sicherstellen, dass die Produkte entsprechend den Bedürfnissen, Merkmalen und Zielen des bestimmten Zielmarkts vertrieben werden. Der Konzepteur hat dem Vertriebsunternehmen die in Satz 1 genannten Informationen auf Verlangen zur Verfügung zu stellen.
 
 (6) Das Wertpapierdienstleistungsunternehmen hat zudem alle zumutbaren Schritte einzuleiten, um von Konzepteuren, die der Richtlinie 2014/65/EU nicht unterfallen, alle Informationen zu erhalten, die nötig sind, um sicherzustellen, dass die Produkte entsprechend den Bedürfnissen, Merkmalen und Zielen des Zielmarkts vertrieben werden. Dies gilt auch dann, wenn die erforderlichen Informationen nicht öffentlich verfügbar sind. Das vertreibende Wertpapierdienstleistungsunternehmen hat in diesem Fall alle zumutbaren Schritte einzuleiten, um die erforderlichen Informationen von dem Konzepteur oder seinem Vertreter zu erhalten. Öffentlich zugängliche Informationen sind hierfür ausreichend, wenn sie klar, zuverlässig und im Einklang mit den gesetzlichen Vorgaben und den regulatorischen Anforderungen erstellt worden sind, etwa wenn sie den Offenlegungsanforderungen entsprechen, die festgelegt sind in der
@@ -309,6 +392,8 @@ Um die Unabhängige Honorar-Anlageberatung von der übrigen Anlageberatung nach 
 1. Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12) und
 
 2. Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates vom 15. Dezember 2004 zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG (ABl. L 390 vom 31.12.2004, S. 38), die zuletzt durch die Richtlinie 2013/50/EU (ABl. L 294 vom 6.11.2013, S. 13) geändert worden ist.
+
+Die vorstehenden Pflichten gelten sowohl für Produkte, die auf dem Primärmarkt als auch für solche, die auf dem Sekundärmarkt vertrieben werden sollen und stehen unter dem Vorbehalt der Verhältnismäßigkeit. Das Ausmaß der Pflichten hängt insbesondere von dem Grad der öffentlich verfügbaren Informationen und der Komplexität des betreffenden Produkts ab.
 
 (7) Das Wertpapierdienstleistungsunternehmen hat die vom Konzepteur erhaltenen Informationen und seine eigenen Informationen in Bezug auf seinen Kundenstamm zu verwenden, um den Zielmarkt und die Vertriebsstrategie zu bestimmen.
 
@@ -340,11 +425,39 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 
 (2) Die Sachkunde umfasst insbesondere Kenntnisse in folgenden Sachgebieten und ihre praktische Anwendung:
 
-1. Kundenberatung: a)Bedarfsermittlung,b)Lösungsmöglichkeiten,c)Produkterstellung und -information undd)Serviceerwartungen des Kunden, Besuchsvorbereitung, Kundenkontakte, Kundengespräch, Kundenbetreuung; Bedarfsermittlung, Lösungsmöglichkeiten, Produkterstellung und -information und Serviceerwartungen des Kunden, Besuchsvorbereitung, Kundenkontakte, Kundengespräch, Kundenbetreuung;
+1. Kundenberatung:
 
-2. rechtliche Grundlagen: a)Vertragsrecht,b)Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Anlageberatung oder der Anbahnung einer Anlageberatung zu beachten sind, undc)Verwaltungsvorschriften, die von der Bundesanstalt zur Konkretisierung von § 64 Absatz 3 und 4 des Wertpapierhandelsgesetzes erlassen worden sind; Vertragsrecht, Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Anlageberatung oder der Anbahnung einer Anlageberatung zu beachten sind, und Verwaltungsvorschriften, die von der Bundesanstalt zur Konkretisierung von § 64 Absatz 3 und 4 des Wertpapierhandelsgesetzes erlassen worden sind;
+a) Bedarfsermittlung,
 
-3. fachliche Grundlagen: a)Funktionsweise des Finanzmarktes einschließlich der Auswirkungen des Finanzmarktes auf den Wert und die Preisbildung von Finanzinstrumenten sowie des Einflusses von wirtschaftlichen Kennzahlen oder von regionalen, nationalen oder globalen Ereignissen auf die Märkte und auf den Wert von Finanzinstrumenten,b)Merkmale, Risiken und Funktionsweise der Finanzinstrumente einschließlich allgemeiner steuerlicher Auswirkungen für Kunden im Zusammenhang mit den Geschäften, der Bewertung von für die Finanzinstrumente relevanten Daten sowie der spezifischen Marktstrukturen, Handelsplätze und der Existenz von Sekundärmärkten,c)Wertentwicklung von Finanzinstrumenten einschließlich der Unterschiede zwischen vergangenen und zukünftigen Wertentwicklungsszenarien und die Grenzen vorausschauender Prognosen,d)Grundzüge der Bewertungsgrundsätze für Finanzinstrumente,e)Kosten und Gebühren, die für den Kunden im Zusammenhang mit Finanzinstrumenten insgesamt anfallen und die in Bezug auf die Anlageberatung und andere damit zusammenhängende Dienstleistungen entstehen,f)Grundzüge des Portfoliomanagements einschließlich der Auswirkungen der Diversifikation bezogen auf individuelle Anlagealternativen undg)Aspekte des Marktmissbrauchs und der Bekämpfung der Geldwäsche. Funktionsweise des Finanzmarktes einschließlich der Auswirkungen des Finanzmarktes auf den Wert und die Preisbildung von Finanzinstrumenten sowie des Einflusses von wirtschaftlichen Kennzahlen oder von regionalen, nationalen oder globalen Ereignissen auf die Märkte und auf den Wert von Finanzinstrumenten, Merkmale, Risiken und Funktionsweise der Finanzinstrumente einschließlich allgemeiner steuerlicher Auswirkungen für Kunden im Zusammenhang mit den Geschäften, der Bewertung von für die Finanzinstrumente relevanten Daten sowie der spezifischen Marktstrukturen, Handelsplätze und der Existenz von Sekundärmärkten, Wertentwicklung von Finanzinstrumenten einschließlich der Unterschiede zwischen vergangenen und zukünftigen Wertentwicklungsszenarien und die Grenzen vorausschauender Prognosen, Grundzüge der Bewertungsgrundsätze für Finanzinstrumente, Kosten und Gebühren, die für den Kunden im Zusammenhang mit Finanzinstrumenten insgesamt anfallen und die in Bezug auf die Anlageberatung und andere damit zusammenhängende Dienstleistungen entstehen, Grundzüge des Portfoliomanagements einschließlich der Auswirkungen der Diversifikation bezogen auf individuelle Anlagealternativen und Aspekte des Marktmissbrauchs und der Bekämpfung der Geldwäsche.
+b) Lösungsmöglichkeiten,
+
+c) Produkterstellung und -information und
+
+d) Serviceerwartungen des Kunden, Besuchsvorbereitung, Kundenkontakte, Kundengespräch, Kundenbetreuung;
+
+2. rechtliche Grundlagen:
+
+a) Vertragsrecht,
+
+b) Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Anlageberatung oder der Anbahnung einer Anlageberatung zu beachten sind, und
+
+c) Verwaltungsvorschriften, die von der Bundesanstalt zur Konkretisierung von § 64 Absatz 3 und 4 des Wertpapierhandelsgesetzes erlassen worden sind;
+
+3. fachliche Grundlagen:
+
+a) Funktionsweise des Finanzmarktes einschließlich der Auswirkungen des Finanzmarktes auf den Wert und die Preisbildung von Finanzinstrumenten sowie des Einflusses von wirtschaftlichen Kennzahlen oder von regionalen, nationalen oder globalen Ereignissen auf die Märkte und auf den Wert von Finanzinstrumenten,
+
+b) Merkmale, Risiken und Funktionsweise der Finanzinstrumente einschließlich allgemeiner steuerlicher Auswirkungen für Kunden im Zusammenhang mit den Geschäften, der Bewertung von für die Finanzinstrumente relevanten Daten sowie der spezifischen Marktstrukturen, Handelsplätze und der Existenz von Sekundärmärkten,
+
+c) Wertentwicklung von Finanzinstrumenten einschließlich der Unterschiede zwischen vergangenen und zukünftigen Wertentwicklungsszenarien und die Grenzen vorausschauender Prognosen,
+
+d) Grundzüge der Bewertungsgrundsätze für Finanzinstrumente,
+
+e) Kosten und Gebühren, die für den Kunden im Zusammenhang mit Finanzinstrumenten insgesamt anfallen und die in Bezug auf die Anlageberatung und andere damit zusammenhängende Dienstleistungen entstehen,
+
+f) Grundzüge des Portfoliomanagements einschließlich der Auswirkungen der Diversifikation bezogen auf individuelle Anlagealternativen und
+
+g) Aspekte des Marktmissbrauchs und der Bekämpfung der Geldwäsche.
 
 (3) Die Sachkunde umfasst darüber hinaus die Kenntnis der internen Anweisungen des Wertpapierdienstleistungsunternehmens, die der Einhaltung der in Absatz 2 Nummer 2 Buchstabe b und c genannten Vorschriften dienen.
 
@@ -360,6 +473,8 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 
 4. die Anlageberatung gegenüber dem Kunden verantwortlich erbringt.
 
+Die Tätigkeit unter Aufsicht nach Satz 3 darf nicht länger als über einen Zeitraum von vier Jahren ausgeübt werden.
+
 (6) Die nach den Absätzen 1 bis 5 erforderliche Sachkunde muss durch Abschluss- oder Arbeitszeugnisse, gegebenenfalls in Verbindung mit Stellenbeschreibungen, durch Schulungs- oder Weiterbildungsnachweise oder in anderer geeigneter Weise nachgewiesen sein.
 
 (7) Die Absätze 1 bis 6 gelten für die Sachkunde von Mitarbeitern von Wertpapierdienstleistungsunternehmen entsprechend, wenn diese Mitarbeiter strukturierte Einlagen an Kunden verkaufen oder Kunden über solche beraten.
@@ -370,9 +485,17 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 
 (2) Die Sachkunde umfasst insbesondere Kenntnisse in folgenden Sachgebieten und ihre praktische Anwendung:
 
-1. rechtliche Grundlagen: a)Vorschriften des Wertpapierhandelsgesetzes über Merkmale und Umfang von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen undb)Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Erteilung von Informationen über Finanzinstrumente, strukturierte Einlagen sowie der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen an Kunden von Wertpapierdienstleistungsunternehmen zu beachten sind; Vorschriften des Wertpapierhandelsgesetzes über Merkmale und Umfang von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen und Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Erteilung von Informationen über Finanzinstrumente, strukturierte Einlagen sowie der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen an Kunden von Wertpapierdienstleistungsunternehmen zu beachten sind;
+1. rechtliche Grundlagen:
 
-2. fachliche Grundlagen: a)Kenntnisse und ihre praktische Anwendung nach § 14 Absatz 2 Nummer 3 Buchstabe a bis d und g, jeweils auch in Bezug auf strukturierte Einlagen, undb)Kenntnisse über die Summe der Kosten und Gebühren, die für den Kunden im Zusammenhang mit den Geschäften anfallen und die im Zusammenhang mit der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen entstehen. Kenntnisse und ihre praktische Anwendung nach § 14 Absatz 2 Nummer 3 Buchstabe a bis d und g, jeweils auch in Bezug auf strukturierte Einlagen, und Kenntnisse über die Summe der Kosten und Gebühren, die für den Kunden im Zusammenhang mit den Geschäften anfallen und die im Zusammenhang mit der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen entstehen.
+a) Vorschriften des Wertpapierhandelsgesetzes über Merkmale und Umfang von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen und
+
+b) Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Erteilung von Informationen über Finanzinstrumente, strukturierte Einlagen sowie der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen an Kunden von Wertpapierdienstleistungsunternehmen zu beachten sind;
+
+2. fachliche Grundlagen:
+
+a) Kenntnisse und ihre praktische Anwendung nach § 14 Absatz 2 Nummer 3 Buchstabe a bis d und g, jeweils auch in Bezug auf strukturierte Einlagen, und
+
+b) Kenntnisse über die Summe der Kosten und Gebühren, die für den Kunden im Zusammenhang mit den Geschäften anfallen und die im Zusammenhang mit der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen entstehen.
 
 (3) Die Sachkunde umfasst darüber hinaus die Kenntnis der internen Anweisungen des Wertpapierdienstleistungsunternehmens, die der Einhaltung der in Absatz 2 Nummer 1 genannten Vorschriften dienen.
 
@@ -388,6 +511,8 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 
 4. die Erteilung von Informationen über Finanzinstrumente, strukturierte Einlagen, Wertpapierdienstleistungen und Wertpapiernebendienstleistungen gegenüber dem Kunden verantwortlich erbringt.
 
+Die Tätigkeit unter Aufsicht nach Satz 3 darf nicht länger als über einen Zeitraum von vier Jahren ausgeübt werden.
+
 (6) Die nach den Absätzen 1 bis 5 erforderliche Sachkunde muss durch Abschluss- oder Arbeitszeugnisse, gegebenenfalls in Verbindung mit Stellenbeschreibungen, durch Schulungs- oder Weiterbildungsnachweise oder in anderer geeigneter Weise nachgewiesen sein.
 
 ### § 16 — Sachkunde des Mitarbeiters in der Finanzportfolioverwaltung
@@ -400,7 +525,11 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 
 1. rechtliche Grundlagen: Vorschriften des Wertpapierhandelsgesetzes und des Kapitalanlagegesetzbuchs, die bei der Finanzportfolioverwaltung oder bei der Anbahnung einer Finanzportfolioverwaltung zu beachten sind;
 
-2. fachliche Grundlagen: a)Portfoliomanagement undb)Portfolioanalyse. Portfoliomanagement und Portfolioanalyse.
+2. fachliche Grundlagen:
+
+a) Portfoliomanagement und
+
+b) Portfolioanalyse.
 
 (4) Die Sachkunde umfasst darüber hinaus die Kenntnis der internen Anweisungen des Wertpapierdienstleistungsunternehmens, die der Einhaltung der in Absatz 3 Nummer 1 genannten Vorschriften sowie der Verwaltungsvorschriften dienen, die von der Bundesanstalt zur Konkretisierung von § 64 Absatz 3 des Wertpapierhandelsgesetzes erlassen worden sind.
 
@@ -413,6 +542,8 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 3. die notwendigen Mittel für eine Aufsicht zur Verfügung hat und
 
 4. die Finanzportfolioverwaltung gegenüber dem Kunden verantwortlich erbringt.
+
+Die Tätigkeit unter Aufsicht nach Satz 3 darf nicht länger als über einen Zeitraum von vier Jahren ausgeübt werden.
 
 (6) Die nach den Absätzen 1 bis 5 erforderliche Sachkunde muss durch Abschluss- oder Arbeitszeugnisse, gegebenenfalls in Verbindung mit Stellenbeschreibungen, durch Schulungs- oder Weiterbildungsnachweise oder in anderer geeigneter Weise nachgewiesen sein.
 
@@ -430,9 +561,31 @@ Die §§ 11 und 12 dieser Verordnung gelten entsprechend für den Verkauf von un
 
 (1) Der Compliance-Beauftragte im Sinne des § 87 Absatz 5 des Wertpapierhandelsgesetzes muss die für seine Tätigkeit erforderliche Sachkunde haben. Er hat die erforderliche Sachkunde nach Satz 1 kontinuierlich zu wahren und anhand geeigneter Fortbildungsmaßnahmen regelmäßig auf den neuesten Stand zu bringen. Die Sachkunde umfasst insbesondere Kenntnisse in folgenden Sachgebieten und ihre praktische Anwendung:
 
-1. rechtliche Kenntnisse: a)Kenntnisse der Rechtsvorschriften, die vom Wertpapierdienstleistungsunternehmen bei der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen einzuhalten sind,b)Kenntnisse der Verwaltungsvorschriften, die von der Bundesanstalt zur Konkretisierung des Wertpapierhandelsgesetzes erlassen worden sind,c)Kenntnisse der Anforderungen und Ausgestaltung angemessener Prozesse von Wertpapierdienstleistungsunternehmen zur Verhinderung und zur Aufdeckung von Verstößen gegen aufsichtsrechtliche Bestimmungen,d)Kenntnisse der Aufgaben und Verantwortlichkeiten und Befugnisse der Compliance-Funktion und des Compliance-Beauftragten,e)soweit Mitarbeiter des Wertpapierdienstleistungsunternehmens auf Grund ihrer Tätigkeit Kenntnis von Insiderinformationen im Sinne des Artikels 7 der Verordnung (EU) Nr. 596/2014 erlangen können, Kenntnisse der Handelsüberwachung und der Vorschriften des Abschnitts 3 des Wertpapierhandelsgesetzes undf)soweit von dem Wertpapierdienstleistungsunternehmen Wertpapierdienstleistungen mit Auslandsbezug erbracht werden, Kenntnisse der hierbei zu beachtenden besonderen rechtlichen Anforderungen; Kenntnisse der Rechtsvorschriften, die vom Wertpapierdienstleistungsunternehmen bei der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen einzuhalten sind, Kenntnisse der Verwaltungsvorschriften, die von der Bundesanstalt zur Konkretisierung des Wertpapierhandelsgesetzes erlassen worden sind, Kenntnisse der Anforderungen und Ausgestaltung angemessener Prozesse von Wertpapierdienstleistungsunternehmen zur Verhinderung und zur Aufdeckung von Verstößen gegen aufsichtsrechtliche Bestimmungen, Kenntnisse der Aufgaben und Verantwortlichkeiten und Befugnisse der Compliance-Funktion und des Compliance-Beauftragten, soweit Mitarbeiter des Wertpapierdienstleistungsunternehmens auf Grund ihrer Tätigkeit Kenntnis von Insiderinformationen im Sinne des Artikels 7 der Verordnung (EU) Nr. 596/2014 erlangen können, Kenntnisse der Handelsüberwachung und der Vorschriften des Abschnitts 3 des Wertpapierhandelsgesetzes und soweit von dem Wertpapierdienstleistungsunternehmen Wertpapierdienstleistungen mit Auslandsbezug erbracht werden, Kenntnisse der hierbei zu beachtenden besonderen rechtlichen Anforderungen;
+1. rechtliche Kenntnisse:
 
-2. fachliche Kenntnisse: a)Kenntnisse der Grundzüge der Organisation und Zuständigkeiten der Bundesanstalt,b)Kenntnisse sämtlicher Arten von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen, die durch das Wertpapierdienstleistungsunternehmen erbracht werden, sowie der von ihnen ausgehenden Risiken,c)Kenntnisse der Funktionsweisen und Risiken der Arten von Finanzinstrumenten, in denen das Wertpapierdienstleistungsunternehmen Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt,d)Erkennen möglicher Interessenkonflikte und ihrer Ursachen unde)Kenntnisse verschiedener Ausgestaltungsmöglichkeiten von Vertriebsvorgaben sowie der Aufbau- und Ablauforganisation des Wertpapierdienstleistungsunternehmens und von Wertpapierdienstleistungsunternehmen im Allgemeinen. Kenntnisse der Grundzüge der Organisation und Zuständigkeiten der Bundesanstalt, Kenntnisse sämtlicher Arten von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen, die durch das Wertpapierdienstleistungsunternehmen erbracht werden, sowie der von ihnen ausgehenden Risiken, Kenntnisse der Funktionsweisen und Risiken der Arten von Finanzinstrumenten, in denen das Wertpapierdienstleistungsunternehmen Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt, Erkennen möglicher Interessenkonflikte und ihrer Ursachen und Kenntnisse verschiedener Ausgestaltungsmöglichkeiten von Vertriebsvorgaben sowie der Aufbau- und Ablauforganisation des Wertpapierdienstleistungsunternehmens und von Wertpapierdienstleistungsunternehmen im Allgemeinen.
+a) Kenntnisse der Rechtsvorschriften, die vom Wertpapierdienstleistungsunternehmen bei der Erbringung von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen einzuhalten sind,
+
+b) Kenntnisse der Verwaltungsvorschriften, die von der Bundesanstalt zur Konkretisierung des Wertpapierhandelsgesetzes erlassen worden sind,
+
+c) Kenntnisse der Anforderungen und Ausgestaltung angemessener Prozesse von Wertpapierdienstleistungsunternehmen zur Verhinderung und zur Aufdeckung von Verstößen gegen aufsichtsrechtliche Bestimmungen,
+
+d) Kenntnisse der Aufgaben und Verantwortlichkeiten und Befugnisse der Compliance-Funktion und des Compliance-Beauftragten,
+
+e) soweit Mitarbeiter des Wertpapierdienstleistungsunternehmens auf Grund ihrer Tätigkeit Kenntnis von Insiderinformationen im Sinne des Artikels 7 der Verordnung (EU) Nr. 596/2014 erlangen können, Kenntnisse der Handelsüberwachung und der Vorschriften des Abschnitts 3 des Wertpapierhandelsgesetzes und
+
+f) soweit von dem Wertpapierdienstleistungsunternehmen Wertpapierdienstleistungen mit Auslandsbezug erbracht werden, Kenntnisse der hierbei zu beachtenden besonderen rechtlichen Anforderungen;
+
+2. fachliche Kenntnisse:
+
+a) Kenntnisse der Grundzüge der Organisation und Zuständigkeiten der Bundesanstalt,
+
+b) Kenntnisse sämtlicher Arten von Wertpapierdienstleistungen und Wertpapiernebendienstleistungen, die durch das Wertpapierdienstleistungsunternehmen erbracht werden, sowie der von ihnen ausgehenden Risiken,
+
+c) Kenntnisse der Funktionsweisen und Risiken der Arten von Finanzinstrumenten, in denen das Wertpapierdienstleistungsunternehmen Wertpapierdienstleistungen oder Wertpapiernebendienstleistungen erbringt,
+
+d) Erkennen möglicher Interessenkonflikte und ihrer Ursachen und
+
+e) Kenntnisse verschiedener Ausgestaltungsmöglichkeiten von Vertriebsvorgaben sowie der Aufbau- und Ablauforganisation des Wertpapierdienstleistungsunternehmens und von Wertpapierdienstleistungsunternehmen im Allgemeinen.
 
 (2) Die nach Absatz 1 erforderliche Sachkunde muss durch Abschluss- oder Arbeitszeugnisse, gegebenenfalls in Verbindung mit Stellenbeschreibungen, durch Schulungs- oder Weiterbildungsnachweise oder in anderer geeigneter Weise nachgewiesen sein.
 
@@ -442,11 +595,27 @@ Die erforderliche Sachkunde gilt insbesondere durch die folgenden Berufsqualifik
 
 1. für die Sachkunde im Sinne des § 14 Absatz 2, auch in Verbindung mit § 14 Absatz 7, des § 15 Absatz 2, § 16 Absatz 2 und § 17 Absatz 2 ein Abschlusszeugnis eines wirtschaftswissenschaftlichen Studiengangs der Fachrichtung Banken, Finanzdienstleistungen oder Kapitalmarkt (Hochschul- oder Fachhochschulabschluss oder gleichwertiger Abschluss), wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt;
 
-2. für die Sachkunde im Sinne des § 14 Absatz 2, auch in Verbindung mit § 14 Absatz 7, § 16 Absatz 2 und § 17 Absatz 2 über Nummer 1 hinaus: a)Abschlusszeugnis als Bank- oder Sparkassenbetriebswirt oder -wirtin einer Bank- oder Sparkassenakademie,b)Abschlusszeugnis als Sparkassenfachwirt oder -wirtin (Sparkassenakademie) oder Bankfachwirt oder -wirtin (Sparkassenakademie),c)Abschlusszeugnis als Geprüfter Bankfachwirt oder Geprüfte Bankfachwirtin, Fachwirt oder -wirtin für Finanzberatung (IHK), Investment-Fachwirt oder -wirtin (IHK), Fachberater oder -beraterin für Finanzdienstleistungen (IHK) oder als Geprüfter Fachwirt oder Geprüfte Fachwirtin für Versicherungen und Finanzen oderd)Abschlusszeugnis als Bank- oder Sparkassenkaufmann oder -frau, Investmentfondskaufmann oder -frau oder als Kaufmann oder -frau für Versicherungen und Finanzen Fachrichtung Finanzdienstleistungen,sofern bei diesen Ausbildungen die in § 14 Absatz 2, auch in Verbindung mit § 14 Absatz 7, genannten Kenntnisse vermittelt werden; Abschlusszeugnis als Bank- oder Sparkassenbetriebswirt oder -wirtin einer Bank- oder Sparkassenakademie, Abschlusszeugnis als Sparkassenfachwirt oder -wirtin (Sparkassenakademie) oder Bankfachwirt oder -wirtin (Sparkassenakademie), Abschlusszeugnis als Geprüfter Bankfachwirt oder Geprüfte Bankfachwirtin, Fachwirt oder -wirtin für Finanzberatung (IHK), Investment-Fachwirt oder -wirtin (IHK), Fachberater oder -beraterin für Finanzdienstleistungen (IHK) oder als Geprüfter Fachwirt oder Geprüfte Fachwirtin für Versicherungen und Finanzen oder Abschlusszeugnis als Bank- oder Sparkassenkaufmann oder -frau, Investmentfondskaufmann oder -frau oder als Kaufmann oder -frau für Versicherungen und Finanzen Fachrichtung Finanzdienstleistungen,
+2. für die Sachkunde im Sinne des § 14 Absatz 2, auch in Verbindung mit § 14 Absatz 7, § 16 Absatz 2 und § 17 Absatz 2 über Nummer 1 hinaus:
+
+a) Abschlusszeugnis als Bank- oder Sparkassenbetriebswirt oder -wirtin einer Bank- oder Sparkassenakademie,
+
+b) Abschlusszeugnis als Sparkassenfachwirt oder -wirtin (Sparkassenakademie) oder Bankfachwirt oder -wirtin (Sparkassenakademie),
+
+c) Abschlusszeugnis als Geprüfter Bankfachwirt oder Geprüfte Bankfachwirtin, Fachwirt oder -wirtin für Finanzberatung (IHK), Investment-Fachwirt oder -wirtin (IHK), Fachberater oder -beraterin für Finanzdienstleistungen (IHK) oder als Geprüfter Fachwirt oder Geprüfte Fachwirtin für Versicherungen und Finanzen oder
+
+d) Abschlusszeugnis als Bank- oder Sparkassenkaufmann oder -frau, Investmentfondskaufmann oder -frau oder als Kaufmann oder -frau für Versicherungen und Finanzen Fachrichtung Finanzdienstleistungen,
+
+sofern bei diesen Ausbildungen die in § 14 Absatz 2, auch in Verbindung mit § 14 Absatz 7, genannten Kenntnisse vermittelt werden;
 
 3. über Nummer 1 hinaus für die Sachkunde im Sinne des § 15 Absatz 2 die Abschlusszeugnisse nach Nummer 2 Buchstabe a bis d, sofern bei diesen Ausbildungen die in § 15 Absatz 2 genannten Kenntnisse vermittelt werden;
 
-4. für die Sachkunde im Sinne des § 18 Absatz 1 Satz 2: a)ein Abschlusszeugnis eines Studiums der Rechtswissenschaft, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt,b)ein Abschlusszeugnis nach Nummer 1, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt, oderc)ein Abschlusszeugnis nach Nummer 2 Buchstabe a. ein Abschlusszeugnis eines Studiums der Rechtswissenschaft, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt, ein Abschlusszeugnis nach Nummer 1, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt, oder ein Abschlusszeugnis nach Nummer 2 Buchstabe a.
+4. für die Sachkunde im Sinne des § 18 Absatz 1 Satz 2:
+
+a) ein Abschlusszeugnis eines Studiums der Rechtswissenschaft, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt,
+
+b) ein Abschlusszeugnis nach Nummer 1, wenn darüber hinaus eine fachspezifische Berufspraxis nachgewiesen werden kann, die gewährleistet, dass der Mitarbeiter den an die Sachkunde zu stellenden Anforderungen genügt, oder
+
+c) ein Abschlusszeugnis nach Nummer 2 Buchstabe a.
 
 ### § 20 — Anerkennung ausländischer Berufsbefähigungsnachweise im Rahmen der Niederlassungsfreiheit
 
@@ -466,7 +635,9 @@ Die erforderliche Zuverlässigkeit nach § 87 Absatz 1 bis 4, jeweils auch in Ve
 
 Diese Verordnung tritt am 3. Januar 2018 in Kraft. Gleichzeitig tritt die Wertpapierdienstleistungs-Verhaltens- und Organisationsverordnung vom 20. Juli 2007 (BGBl. I S. 1432), die zuletzt durch Artikel 16 Absatz 4 des Gesetzes vom 30. Juni 2016 (BGBl. I S. 1514) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 4 Absatz 3)
+### Anlage — (zu § 4 Absatz 3) Standardisiertes Informationsblatt für Aktien am organisierten Markt nach § 64 Absatz 2 Satz 3 des Wertpapierhandelsgesetzes
+
+(Fundstelle: BGBl. I 2018, 542 – 543)
 
 Dieses Informationsblatt informiert Sie in allgemeiner Weise über die wesentlichen Eigenschaften einer Aktie, die an einem organisierten Markt gehandelt wird.
 
@@ -474,7 +645,11 @@ Unter einem organisierten Markt versteht man deutsche oder europäische Handelsp
 
 Bitte informieren Sie sich über die speziellen Chancen und Risiken einer bestimmten Aktie, zum Beispiel auf den Internetseiten der jeweiligen Aktiengesellschaft, oder fragen Sie Ihre Anlageberaterin oder Ihren Anlageberater.
 
+Was ist eine Aktie?
+
 Eine Aktie ist ein Wertpapier, mit dem Sie einen Anteil am Grundkapital einer Aktiengesellschaft erwerben. Mit dem Kauf einer Aktie werden Sie Aktionärin bzw. Aktionär dieser Aktiengesellschaft in Höhe des Kapitalanteils Ihrer Aktien. Sie nehmen durch Ihre Aktien an der wirtschaftlichen Entwicklung des Unternehmens über Kurssteigerungen und Dividendenzahlungen teil, tragen aber auch Verluste mit, im Extremfall bis zur Höhe Ihrer Anlage.
+
+Für wen sind Aktien eine mögliche Anlageform?
 
 Aktien kommen für Sie als Anlage in Betracht, wenn Sie
 
@@ -485,6 +660,8 @@ Aktien kommen für Sie als Anlage in Betracht, wenn Sie
 – die mit einer Aktie verbundenen Chancen nutzen möchten sowie
 
 – bereit und in der Lage sind, die Risiken einer Aktienanlage zu tragen.
+
+Welche Rechte sind mit einer Aktie verbunden?
 
 Wenn Sie eine Aktie kaufen, überlassen Sie der Aktiengesellschaft Ihr Geld auf unbestimmte Zeit, es wird Ihnen also nicht etwa zu einem bestimmten Fälligkeitstermin zurückgezahlt. Durch den Verkauf Ihrer Aktien können Sie sich aus Ihrer Beteiligung an einer Aktiengesellschaft lösen.
 
@@ -504,7 +681,11 @@ Erwirtschaftet das Unternehmen einen (Bilanz-)Gewinn, kann die Hauptversammlung 
 
 Wird das Grundkapital einer Aktiengesellschaft erhöht, werden neue Aktien ausgegeben. Wenn Sie bereits Aktien dieser Aktiengesellschaft haben, sind Sie berechtigt, neue Aktien zu kaufen. Damit können Sie Ihren Anteil am Grundkapital konstant halten. Allerdings kann dieses Bezugsrecht durch einen Beschluss der Hauptversammlung ausgeschlossen werden.
 
+Welche Chancen bietet eine Aktie?
+
 Durch den Kauf einer Aktie haben Sie die Möglichkeit, Kursgewinne zu erzielen. Liegt der Kurs zum Zeitpunkt des Verkaufs der Aktie höher als zum Zeitpunkt des Kaufs, können Sie einen Gewinn erzielen. Außerdem erhalten Sie eine Dividende, wenn die Hauptversammlung beschließt, eine Dividende auszuzahlen.
+
+Welche Risiken gehen Sie ein, wenn Sie eine Aktie kaufen?
 
 1. Bonitäts-/Emittentenrisiko:
 
@@ -526,8 +707,12 @@ Wenn eine Aktie in einer anderen Währung als in Euro an der Börse notiert ist,
 
 Die Aktiengesellschaft kann die Börsennotierung einstellen oder die Zulassung zum Börsenhandel widerrufen. Dann können Sie die Aktie unter Umständen gar nicht mehr oder nur mit großen Preisabschlägen verkaufen.
 
+Wann können Sie Aktien kaufen oder verkaufen?
+
 Aktien, die an einem organisierten Markt gehandelt werden, können in der Regel an jedem Börsentag ge- oder verkauft werden.
 
 Es kann zu Schwierigkeiten beim Verkauf oder zu größeren Preisabschlägen kommen, wenn es keinen ausreichenden börslichen Handel der Aktie gibt.
+
+Welche Kosten fallen an?
 
 Sie erhalten neben diesem Informationsblatt eine formalisierte Kostenaufstellung. Diese enthält Informationen zu den anfallenden Kosten und Nebenkosten für den Kauf oder Verkauf einer Aktie und gegebenenfalls für ein Wertpapierdepot (Depotentgelt). Durch einen Vergleich von Preisverzeichnissen können Kosten vermieden oder reduziert werden. Die Kosten vermindern eine sich möglicherweise ergebende Rendite.

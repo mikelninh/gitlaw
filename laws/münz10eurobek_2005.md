@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im
-Nennwert von 10 Euro (Gedenkmünze "Nationalpark Bayerischer Wald")
+# Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 10 Euro (Gedenkmünze "Nationalpark Bayerischer Wald")
 
 **Abkürzung:** Münz10EuroBek 2005
 **Ausfertigungsdatum:** 2005-01-21
@@ -21,3 +20,7 @@ Der glatte Münzrand enthält in vertiefter Prägung die Inschrift: "GRENZENLOSE
 Der Bundesminister der Finanzen
 
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2005, 197)
+
+[Abbildung: siehe amtliche Fassung]

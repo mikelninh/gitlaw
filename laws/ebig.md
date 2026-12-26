@@ -56,7 +56,11 @@ Eine Unterstützungsbekundung ist ungültig, wenn
 
 2. die unterzeichnende Person noch nicht 16 Jahre alt ist,
 
-3. sie a)durch Unterzeichnung mit einer elektronischen Signatur im Sinne der Verordnung (EU) Nr. 910/2014 oder in Papierform abgegeben wurde und nicht den in Artikel 9 Absatz 2 in Verbindung mit Anhang III der Verordnung (EU) 2019/788 vorgesehenen Anforderungen entspricht oderb)per notifiziertem elektronischem Identifizierungsmittel abgegeben wurde und nicht den Anforderungen nach Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG in Verbindung mit Artikel 10 Absatz 4 der Verordnung (EU) 2019/788 entspricht, durch Unterzeichnung mit einer elektronischen Signatur im Sinne der Verordnung (EU) Nr. 910/2014 oder in Papierform abgegeben wurde und nicht den in Artikel 9 Absatz 2 in Verbindung mit Anhang III der Verordnung (EU) 2019/788 vorgesehenen Anforderungen entspricht oder per notifiziertem elektronischem Identifizierungsmittel abgegeben wurde und nicht den Anforderungen nach Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG in Verbindung mit Artikel 10 Absatz 4 der Verordnung (EU) 2019/788 entspricht,
+3. sie
+
+a) durch Unterzeichnung mit einer elektronischen Signatur im Sinne der Verordnung (EU) Nr. 910/2014 oder in Papierform abgegeben wurde und nicht den in Artikel 9 Absatz 2 in Verbindung mit Anhang III der Verordnung (EU) 2019/788 vorgesehenen Anforderungen entspricht oder
+
+b) per notifiziertem elektronischem Identifizierungsmittel abgegeben wurde und nicht den Anforderungen nach Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG in Verbindung mit Artikel 10 Absatz 4 der Verordnung (EU) 2019/788 entspricht,
 
 4. sie unleserliche oder unvollständige Angaben in den Pflichtfeldern des Formulars enthält, die die unterzeichnende Person nicht zweifelsfrei erkennen lassen,
 
@@ -69,6 +73,8 @@ Eine Unterstützungsbekundung ist ungültig, wenn
 8. sie nicht innerhalb der Sammlungsfrist gemäß Artikel 8 Absatz 1 Unterabsatz 1 der Verordnung (EU) 2019/788 gesammelt wurde oder der Sammelzeitraum vor der Abgabe durch die Organisatorengruppe bereits beendet wurde oder
 
 9. sie nicht von der Person abgegeben worden ist, deren persönliche Daten für die Unterstützung verwendet wurden.
+
+Für die Gültigkeit einer Unterstützungsbekundung ist der Tag ihrer Abgabe maßgeblich.
 
 ### § 5 — Bußgeldvorschriften
 
@@ -91,3 +97,5 @@ Für Anträge auf Bescheinigungen über die Übereinstimmung eines individuellen
 1. beim Bundesamt für Sicherheit in der Informationstechnik für Europäische Bürgerinitiativen eingereicht werden und
 
 2. bis einschließlich 31. Dezember 2022 durch die Europäische Kommission registriert worden sind,
+
+ist § 1 Absatz 2 in seiner bis dahin geltenden Fassung in Verbindung mit Artikel 11 der Verordnung (EU) 2019/788 weiter anzuwenden. Das Bundesamt für Sicherheit in der Informationstechnik ist für diese individuellen Online-Sammelsysteme über den 1. Januar 2023 hinaus zuständige Behörde im Sinne von Artikel 20 Absatz 1 in Verbindung mit Artikel 11 Absatz 3 der Verordnung (EU) 2019/788.

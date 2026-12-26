@@ -2,7 +2,8 @@
 
 **Abkürzung:** LuftPersV
 **Ausfertigungsdatum:** 1976-01-09
-**Stand:** Neugefasst durch Bek. v. 13.2.1984 I 265;
+**Stand:** zuletzt geändert durch Art. 2 V v. 7.12.2021 I 5190
+**Hinweis:** Neugefasst durch Bek. v. 13.2.1984 I 265;
 
 ---
 
@@ -76,7 +77,15 @@ Das Mindestalter zum Erlangen eines Luftfahrerscheins oder eines Ausweises betr�
 
 3. 18 Jahre für Flugtechniker auf Hubschraubern der Polizeien des Bundes und der Länder sowie
 
-4. 21 Jahre für a)Steuerer von Flugmodellen nach § 6 Absatz 1 Nummer 8 der Luftverkehrs-Zulassungs-Ordnung und Steuerer von sonstigem zulassungspflichtigem Luftfahrtgerät nach § 6 Absatz 1 Nummer 9 der Luftverkehrs-Zulassungs-Ordnung,b)Flugingenieure,c)Prüfer von Luftfahrtgerät undd)Flugdienstberater. Steuerer von Flugmodellen nach § 6 Absatz 1 Nummer 8 der Luftverkehrs-Zulassungs-Ordnung und Steuerer von sonstigem zulassungspflichtigem Luftfahrtgerät nach § 6 Absatz 1 Nummer 9 der Luftverkehrs-Zulassungs-Ordnung, Flugingenieure, Prüfer von Luftfahrtgerät und Flugdienstberater.
+4. 21 Jahre für
+
+a) Steuerer von Flugmodellen nach § 6 Absatz 1 Nummer 8 der Luftverkehrs-Zulassungs-Ordnung und Steuerer von sonstigem zulassungspflichtigem Luftfahrtgerät nach § 6 Absatz 1 Nummer 9 der Luftverkehrs-Zulassungs-Ordnung,
+
+b) Flugingenieure,
+
+c) Prüfer von Luftfahrtgerät und
+
+d) Flugdienstberater.
 
 ### § 5 — Zuständige Stellen für die Erteilung von Erlaubnissen
 
@@ -89,6 +98,8 @@ Das Mindestalter zum Erlangen eines Luftfahrerscheins oder eines Ausweises betr�
 3. die Beauftragten nach § 31c des Luftverkehrsgesetzes für die Erteilung des Luftfahrerscheins für Luftsportgeräteführer, des Ausweises für Steuerer von Flugmodellen mit einer höchstzulässigen Startmasse bis zu 150 Kilogramm nach § 1 Nummer 6 und des Ausweises für Prüfer von Luftsportgerät (Prüfer von Luftfahrtgerät der Klasse 5),
 
 4. das Luftfahrt-Bundesamt für die Erteilung aller weiteren Erlaubnisse.
+
+Satz 1 gilt auch für die Anerkennung von Prüfern nach § 128a.
 
 (2) Für die Erteilung der Instrumentenflugberechtigung ist das Luftfahrt-Bundesamt zuständig. Wird eine Lizenz, deren Erteilung nach Absatz 1 Satz 1 Nummer 1 in die Zuständigkeit des Landes fällt, um die Instrumentenflugberechtigung erweitert, geht die Zuständigkeit auf das Luftfahrt-Bundesamt über. Erlischt eine Instrumentenflugberechtigung, wird für die verbleibende Lizenz die betreffende Stelle nach Absatz 1 Satz 1 Nummer 1 zuständig.
 
@@ -124,7 +135,11 @@ Das Luftfahrt-Bundesamt wird ermächtigt, soweit dies zur Gewährleistung der Si
 
 3. ein vom Ausbildungsbetrieb oder von dem beauftragten Unternehmen ausgestellter Nachweis über die theoretische und praktische Ausbildung des Bewerbers sowie die Nachweise über die bestandene theoretische und praktische Prüfung und
 
-4. wenn am Flugfunk teilgenommen wird, a)ein Nachweis über die Berechtigung zur Ausübung des Flugfunkdienstes nach der Verordnung über Flugfunkzeugnisse undb)ein Nachweis über das Niveau der Sprachkenntnisse; davon ausgenommen sind Bewerber um Erlaubnisse zum Führen von Segelflugzeugen (LAPL(S) und SPL), Ballonen (LAPL(B) und BPL), Motorseglern und Luftsportgeräten. ein Nachweis über die Berechtigung zur Ausübung des Flugfunkdienstes nach der Verordnung über Flugfunkzeugnisse und ein Nachweis über das Niveau der Sprachkenntnisse; davon ausgenommen sind Bewerber um Erlaubnisse zum Führen von Segelflugzeugen (LAPL(S) und SPL), Ballonen (LAPL(B) und BPL), Motorseglern und Luftsportgeräten.
+4. wenn am Flugfunk teilgenommen wird,
+
+a) ein Nachweis über die Berechtigung zur Ausübung des Flugfunkdienstes nach der Verordnung über Flugfunkzeugnisse und
+
+b) ein Nachweis über das Niveau der Sprachkenntnisse; davon ausgenommen sind Bewerber um Erlaubnisse zum Führen von Segelflugzeugen (LAPL(S) und SPL), Ballonen (LAPL(B) und BPL), Motorseglern und Luftsportgeräten.
 
 (3) Dem Antrag auf Erteilung einer Erlaubnis nach § 2 Absatz 1 Nummer 4 oder 5 sind folgende Unterlagen beizufügen:
 
@@ -204,6 +219,8 @@ Nutzen Ausbildungsbetriebe zum Zweck der Ausbildung von erlaubnispflichtigem Per
 
 3. der zuständigen Stelle Tatsachen bekannt werden, die erkennen lassen, dass der Inhaber das ausreichende praktische Können oder fachliche Wissen nicht mehr besitzt.
 
+Die zuständige Stelle nimmt den Luftfahrerschein oder den Ausweis für die Zeit des Ruhens in Verwahrung, bis der Inhaber dieser Erlaubnis seine Tauglichkeit, seine Zuverlässigkeit oder sein ausreichendes praktisches Können oder fachliches Wissen im Rahmen einer von der zuständigen Stelle angeordneten Überprüfung nachgewiesen hat.
+
 ### § 16 — Voraussetzungen für die Ausbildung
 
 (1) Die Ausbildung von erlaubnispflichtigem Personal nach § 1 Nummer 1 bis 6 und 9 ist nur zulässig, wenn
@@ -224,9 +241,19 @@ Nutzen Ausbildungsbetriebe zum Zweck der Ausbildung von erlaubnispflichtigem Per
 
 3. Erklärung über laufende Ermittlungs- oder Strafverfahren und darüber, dass eine Auskunft nach § 30 Absatz 8 des Straßenverkehrsgesetzes beantragt worden ist,
 
-4. bei Personen, a)die sich erstmals um eine Erlaubnis für das Führen eines Luftfahrzeugs nach § 1 Absatz 2 Satz 1 Nummer 1 bis 3 und 5 des Luftverkehrsgesetzes bewerben, aa)eine Bescheinigung der zuständigen Luftsicherheitsbehörde über die Feststellung der Zuverlässigkeit nach § 7 Absatz 1 des Luftsicherheitsgesetzes oderbb)eine Bescheinigung über eine gleichwertige Überprüfung nach § 7 Absatz 2 des Luftsicherheitsgesetzes, oderb)die sich erstmals um eine andere Erlaubnis bewerben, eine Bescheinigung, dass ein Führungszeugnis nach § 30 Absatz 5 des Bundeszentralregistergesetzes beantragt worden ist, und die sich erstmals um eine Erlaubnis für das Führen eines Luftfahrzeugs nach § 1 Absatz 2 Satz 1 Nummer 1 bis 3 und 5 des Luftverkehrsgesetzes bewerben, aa)eine Bescheinigung der zuständigen Luftsicherheitsbehörde über die Feststellung der Zuverlässigkeit nach § 7 Absatz 1 des Luftsicherheitsgesetzes oderbb)eine Bescheinigung über eine gleichwertige Überprüfung nach § 7 Absatz 2 des Luftsicherheitsgesetzes, oder eine Bescheinigung der zuständigen Luftsicherheitsbehörde über die Feststellung der Zuverlässigkeit nach § 7 Absatz 1 des Luftsicherheitsgesetzes oder eine Bescheinigung über eine gleichwertige Überprüfung nach § 7 Absatz 2 des Luftsicherheitsgesetzes, oder die sich erstmals um eine andere Erlaubnis bewerben, eine Bescheinigung, dass ein Führungszeugnis nach § 30 Absatz 5 des Bundeszentralregistergesetzes beantragt worden ist, und
+4. bei Personen,
+
+a) die sich erstmals um eine Erlaubnis für das Führen eines Luftfahrzeugs nach § 1 Absatz 2 Satz 1 Nummer 1 bis 3 und 5 des Luftverkehrsgesetzes bewerben,
+
+aa) eine Bescheinigung der zuständigen Luftsicherheitsbehörde über die Feststellung der Zuverlässigkeit nach § 7 Absatz 1 des Luftsicherheitsgesetzes oder
+
+bb) eine Bescheinigung über eine gleichwertige Überprüfung nach § 7 Absatz 2 des Luftsicherheitsgesetzes, oder
+
+b) die sich erstmals um eine andere Erlaubnis bewerben, eine Bescheinigung, dass ein Führungszeugnis nach § 30 Absatz 5 des Bundeszentralregistergesetzes beantragt worden ist, und
 
 5. bei einem minderjährigen Bewerber die Zustimmungserklärung des gesetzlichen Vertreters.
+
+Satz 1 Nummer 2 bis 4 gilt nicht für Bewerber um einen Luftfahrerschein für Luftsportgeräte, um einen Luftfahrerschein als Flugdienstberater oder um einen Ausweis für Steuerer von Flugmodellen. Abweichend von Satz 2 müssen Bewerber um einen Luftfahrerschein für Luftsportgeräte, die eine höchstzulässige Leermasse von 120 Kilogramm einschließlich Gurtzeug und Rettungsgerät überschreiten, spätestens zum ersten Alleinflug ein Tauglichkeitszeugnis entsprechend Anhang IV MED.A.030 Buchstabe b der Verordnung (EU) Nr. 1178/2011 vorlegen.
 
 (3) Inhaber einer Pilotenlizenz für Segelflugzeuge mit dem Ziel der Erweiterung der Lizenz auf Reisemotorsegler nach der Verordnung (EU) Nr. 1178/2011 haben vor Beginn der entsprechenden Ausbildung durch Vorlage einer Mitteilung der zuständigen Luftsicherheitsbehörde nachzuweisen, dass keine Zweifel an ihrer Zuverlässigkeit nach § 7 des Luftsicherheitsgesetzes bestehen.
 
@@ -242,7 +269,19 @@ Das Mindestalter für den Beginn der Ausbildung beträgt
 
 3. 16 Jahre für Führer motorgetriebener Luftsportgeräte,
 
-4. 17 Jahre für a)Steuerer von Flugmodellen nach § 6 Absatz 1 Nummer 8 der Luftverkehrs-Zulassungs-Ordnung,b)Flugingenieure,c)Flugtechniker auf Hubschraubern der Polizeien des Bundes und der Länder,d)Prüfer von Luftfahrtgerät unde)Flugdienstberater. Steuerer von Flugmodellen nach § 6 Absatz 1 Nummer 8 der Luftverkehrs-Zulassungs-Ordnung, Flugingenieure, Flugtechniker auf Hubschraubern der Polizeien des Bundes und der Länder, Prüfer von Luftfahrtgerät und Flugdienstberater.
+4. 17 Jahre für
+
+a) Steuerer von Flugmodellen nach § 6 Absatz 1 Nummer 8 der Luftverkehrs-Zulassungs-Ordnung,
+
+b) Flugingenieure,
+
+c) Flugtechniker auf Hubschraubern der Polizeien des Bundes und der Länder,
+
+d) Prüfer von Luftfahrtgerät und
+
+e) Flugdienstberater.
+
+Die nach § 5 zuständige Stelle kann im Einzelfall einen früheren Ausbildungsbeginn zulassen.
 
 ### § 18 — Zuverlässigkeit
 
@@ -250,13 +289,19 @@ Das Mindestalter für den Beginn der Ausbildung beträgt
 
 (2) Die Zuverlässigkeit besitzt der Bewerber um eine Erlaubnis nach § 2 Absatz 1 in der Regel nicht,
 
-1. der rechtskräftig verurteilt worden ist a)wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,b)wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind, wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind, wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
+1. der rechtskräftig verurteilt worden ist
+
+a) wegen eines Verbrechens, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung zehn Jahre noch nicht verstrichen sind,
+
+b) wegen sonstiger vorsätzlicher Straftaten zu einer Freiheitsstrafe oder Jugendstrafe von mindestens einem Jahr, wenn seit dem Eintritt der Rechtskraft der letzten Verurteilung fünf Jahre noch nicht verstrichen sind,
 
 2. der erheblich oder wiederholt gegen verkehrsrechtliche Vorschriften verstoßen hat, wenn diese Verstöße für die Beurteilung der Zuverlässigkeit von Personen im Umgang mit Luftfahrzeugen von Bedeutung sind,
 
 3. der regelmäßig Alkohol, Rauschmittel oder Medikamente missbraucht,
 
 4. für den eine rechtliche Betreuung nach den §§ 1814 bis 1881 des Bürgerlichen Gesetzbuchs besteht.
+
+Die Zuverlässigkeit kann auch im Fall von Verurteilungen, die nicht von Satz 2 Nummer 1 erfasst sind, oder im Fall von Entscheidungen der Gerichte oder Staatsanwaltschaften nach § 153a der Strafprozessordnung verneint werden, wenn der zugrunde liegende Sachverhalt für die Beurteilung der Zuverlässigkeit von Personen im Umgang mit Luftfahrzeugen von Bedeutung ist und seit dem Eintritt der Rechtskraft der letzten Verurteilung oder der Entscheidung fünf Jahre noch nicht verstrichen sind. Die Sätze 1 bis 3 gelten auch für Bewerber um eine Erlaubnis für erlaubnispflichtiges Personal nach § 1 Nummer 7 und 8.
 
 ### § 19 — Bewerbermeldung
 
@@ -294,7 +339,11 @@ Ergeben sich Zweifel an der Tauglichkeit oder Zuverlässigkeit des Bewerbers um 
 
 (1) Die Ausbildung von fliegendem Personal nach § 1 Nummer 1 bis 6 und 9 darf nur durch die folgenden Ausbildungsbetriebe durchgeführt werden:
 
-1. die Ausbildung von erlaubnispflichtigem Personal nach § 1 Nummer 1 durch a)Ausbildungsbetriebe, die dafür ein Zeugnis nach Anhang VI ARA.GEN.310 der Verordnung (EU) Nr. 1178/2011 besitzen (zugelassene Ausbildungsorganisationen), oderb)Ausbildungseinrichtungen nach Anhang VIII der Verordnung (EU) Nr. 1178/2011 (erklärte Ausbildungsorganisationen) nach Abgabe einer Erklärung der Ausbildungsorganisation gemäß Anhang VIII DTO.GEN.115 gegenüber der nach § 26a zuständigen Behörde; soll in der erklärten Ausbildungsorganisation eine Ausbildung von Prüfern von Personal nach § 1 Nummer 1 erfolgen, so bedarf das Ausbildungsprogramm gemäß Anhang VIII DTO.GEN.230 Buchstabe c der Genehmigung durch die nach § 26a zuständige Behörde, Ausbildungsbetriebe, die dafür ein Zeugnis nach Anhang VI ARA.GEN.310 der Verordnung (EU) Nr. 1178/2011 besitzen (zugelassene Ausbildungsorganisationen), oder Ausbildungseinrichtungen nach Anhang VIII der Verordnung (EU) Nr. 1178/2011 (erklärte Ausbildungsorganisationen) nach Abgabe einer Erklärung der Ausbildungsorganisation gemäß Anhang VIII DTO.GEN.115 gegenüber der nach § 26a zuständigen Behörde; soll in der erklärten Ausbildungsorganisation eine Ausbildung von Prüfern von Personal nach § 1 Nummer 1 erfolgen, so bedarf das Ausbildungsprogramm gemäß Anhang VIII DTO.GEN.230 Buchstabe c der Genehmigung durch die nach § 26a zuständige Behörde,
+1. die Ausbildung von erlaubnispflichtigem Personal nach § 1 Nummer 1 durch
+
+a) Ausbildungsbetriebe, die dafür ein Zeugnis nach Anhang VI ARA.GEN.310 der Verordnung (EU) Nr. 1178/2011 besitzen (zugelassene Ausbildungsorganisationen), oder
+
+b) Ausbildungseinrichtungen nach Anhang VIII der Verordnung (EU) Nr. 1178/2011 (erklärte Ausbildungsorganisationen) nach Abgabe einer Erklärung der Ausbildungsorganisation gemäß Anhang VIII DTO.GEN.115 gegenüber der nach § 26a zuständigen Behörde; soll in der erklärten Ausbildungsorganisation eine Ausbildung von Prüfern von Personal nach § 1 Nummer 1 erfolgen, so bedarf das Ausbildungsprogramm gemäß Anhang VIII DTO.GEN.230 Buchstabe c der Genehmigung durch die nach § 26a zuständige Behörde,
 
 2. die Ausbildung von erlaubnispflichtigem Personal nach § 1 Nummer 2 bis 6 durch Ausbildungsbetriebe, die dafür eine Zulassung besitzen (genehmigte Ausbildungseinrichtungen),
 
@@ -334,7 +383,27 @@ Die Ausbildungserlaubnis wird
 
 Zuständige Stellen für die Erteilung der Ausbildungserlaubnis sind:
 
-1. die Luftfahrtbehörde des jeweiligen Landes für die Erteilung des Zeugnisses an zugelassene Ausbildungsorganisationen mit Hauptgeschäftssitz in ihrem Zuständigkeitsbereich, in denen Bewerber um folgende Lizenzen und Berechtigungen ausgebildet werden, sofern nicht das Luftfahrt-Bundesamt zuständig ist: a)Leichtluftfahrzeug-Pilotenlizenzen (LAPL),b)Segelflugzeugpilotenlizenzen (SPL),c)Ballonpilotenlizenzen (BPL),d)Privatpilotenlizenzen für Flugzeuge (PPL (A)), einschließlich der Klassenberechtigungen für technisch nicht komplizierte Land- und Wasserflugzeuge mit einem Piloten, die keine Hochleistungsluftfahrzeuge sind, und für Reisemotorsegler,e)Privatpilotenlizenzen für Hubschrauber (PPL (H)), einschließlich der Musterberechtigungen für technisch nicht komplizierte, einmotorige Hubschrauber mit einem Piloten, die keine Hochleistungsluftfahrzeuge sind,f)Lehrberechtigungen für die Ausbildung zum Erwerb der Privat- und Leichtluftfahrzeug-Pilotenlizenzen für Luftfahrzeuge, einschließlich Reisemotorsegler, sowie für Segelflugzeuge und Ballone zum Erwerb der Segelflugzeugpilotenlizenzen (SPL) und der Ballonpilotenlizenzen (BPL),g)Lehrberechtigungen für die Ausbildung für den Erwerb von Klassen- und Musterberechtigungen gemäß Anhang I FCL.905.CRI der Verordnung (EU) Nr. 1178/2011,h)Berechtigungen nach Anhang I FCL.800 (Kunstflugberechtigung), FCL.805 (Schleppberechtigung), FCL.810 (Nachtflugberechtigung) und FCL.815 (Bergflugberechtigung) der Verordnung (EU) Nr. 1178/2011,i)Berechtigungen nach Anhang III SFCL.200 (Kunstflugrechte), SFCL.205 (Berechtigung zum Schleppen von Segelflugzeugen und Bannern), SFCL.210 (TMG-Nachtflugberechtigung) und SFCL.215 (Rechte für den Wolkenflug mit Segelflugzeugen) der Durchführungsverordnung (EU) 2018/1976 der Kommission vom 14. Dezember 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Segelflugzeugen sowie für die Lizenzerteilung für die Flugbesatzung von Segelflugzeugen gemäß der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates (ABl. L 326 vom 20.12.2018, S. 64), die zuletzt durch die Durchführungsverordnung (EU) 2020/358 (ABl. L 67 vom 5.3.2020, S. 57) geändert worden ist,j)Berechtigungen nach Anhang III BFCL.150 c) 1 der Verordnung (EU) 2018/395 der Kommission vom 13. März 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Ballonen sowie für die Lizenzerteilung für die Flugbesatzungen von Ballonen gemäß der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates (ABl. L 71 vom 14.3.2018, S. 10), die durch die Durchführungsverordnung (EU) 2020/357 (ABl. L 67 vom 5.3.2020, S. 34) geändert worden ist; Leichtluftfahrzeug-Pilotenlizenzen (LAPL), Segelflugzeugpilotenlizenzen (SPL), Ballonpilotenlizenzen (BPL), Privatpilotenlizenzen für Flugzeuge (PPL (A)), einschließlich der Klassenberechtigungen für technisch nicht komplizierte Land- und Wasserflugzeuge mit einem Piloten, die keine Hochleistungsluftfahrzeuge sind, und für Reisemotorsegler, Privatpilotenlizenzen für Hubschrauber (PPL (H)), einschließlich der Musterberechtigungen für technisch nicht komplizierte, einmotorige Hubschrauber mit einem Piloten, die keine Hochleistungsluftfahrzeuge sind, Lehrberechtigungen für die Ausbildung zum Erwerb der Privat- und Leichtluftfahrzeug-Pilotenlizenzen für Luftfahrzeuge, einschließlich Reisemotorsegler, sowie für Segelflugzeuge und Ballone zum Erwerb der Segelflugzeugpilotenlizenzen (SPL) und der Ballonpilotenlizenzen (BPL), Lehrberechtigungen für die Ausbildung für den Erwerb von Klassen- und Musterberechtigungen gemäß Anhang I FCL.905.CRI der Verordnung (EU) Nr. 1178/2011, Berechtigungen nach Anhang I FCL.800 (Kunstflugberechtigung), FCL.805 (Schleppberechtigung), FCL.810 (Nachtflugberechtigung) und FCL.815 (Bergflugberechtigung) der Verordnung (EU) Nr. 1178/2011, Berechtigungen nach Anhang III SFCL.200 (Kunstflugrechte), SFCL.205 (Berechtigung zum Schleppen von Segelflugzeugen und Bannern), SFCL.210 (TMG-Nachtflugberechtigung) und SFCL.215 (Rechte für den Wolkenflug mit Segelflugzeugen) der Durchführungsverordnung (EU) 2018/1976 der Kommission vom 14. Dezember 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Segelflugzeugen sowie für die Lizenzerteilung für die Flugbesatzung von Segelflugzeugen gemäß der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates (ABl. L 326 vom 20.12.2018, S. 64), die zuletzt durch die Durchführungsverordnung (EU) 2020/358 (ABl. L 67 vom 5.3.2020, S. 57) geändert worden ist, Berechtigungen nach Anhang III BFCL.150 c) 1 der Verordnung (EU) 2018/395 der Kommission vom 13. März 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Ballonen sowie für die Lizenzerteilung für die Flugbesatzungen von Ballonen gemäß der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates (ABl. L 71 vom 14.3.2018, S. 10), die durch die Durchführungsverordnung (EU) 2020/357 (ABl. L 67 vom 5.3.2020, S. 34) geändert worden ist;
+1. die Luftfahrtbehörde des jeweiligen Landes für die Erteilung des Zeugnisses an zugelassene Ausbildungsorganisationen mit Hauptgeschäftssitz in ihrem Zuständigkeitsbereich, in denen Bewerber um folgende Lizenzen und Berechtigungen ausgebildet werden, sofern nicht das Luftfahrt-Bundesamt zuständig ist:
+
+a) Leichtluftfahrzeug-Pilotenlizenzen (LAPL),
+
+b) Segelflugzeugpilotenlizenzen (SPL),
+
+c) Ballonpilotenlizenzen (BPL),
+
+d) Privatpilotenlizenzen für Flugzeuge (PPL (A)), einschließlich der Klassenberechtigungen für technisch nicht komplizierte Land- und Wasserflugzeuge mit einem Piloten, die keine Hochleistungsluftfahrzeuge sind, und für Reisemotorsegler,
+
+e) Privatpilotenlizenzen für Hubschrauber (PPL (H)), einschließlich der Musterberechtigungen für technisch nicht komplizierte, einmotorige Hubschrauber mit einem Piloten, die keine Hochleistungsluftfahrzeuge sind,
+
+f) Lehrberechtigungen für die Ausbildung zum Erwerb der Privat- und Leichtluftfahrzeug-Pilotenlizenzen für Luftfahrzeuge, einschließlich Reisemotorsegler, sowie für Segelflugzeuge und Ballone zum Erwerb der Segelflugzeugpilotenlizenzen (SPL) und der Ballonpilotenlizenzen (BPL),
+
+g) Lehrberechtigungen für die Ausbildung für den Erwerb von Klassen- und Musterberechtigungen gemäß Anhang I FCL.905.CRI der Verordnung (EU) Nr. 1178/2011,
+
+h) Berechtigungen nach Anhang I FCL.800 (Kunstflugberechtigung), FCL.805 (Schleppberechtigung), FCL.810 (Nachtflugberechtigung) und FCL.815 (Bergflugberechtigung) der Verordnung (EU) Nr. 1178/2011,
+
+i) Berechtigungen nach Anhang III SFCL.200 (Kunstflugrechte), SFCL.205 (Berechtigung zum Schleppen von Segelflugzeugen und Bannern), SFCL.210 (TMG-Nachtflugberechtigung) und SFCL.215 (Rechte für den Wolkenflug mit Segelflugzeugen) der Durchführungsverordnung (EU) 2018/1976 der Kommission vom 14. Dezember 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Segelflugzeugen sowie für die Lizenzerteilung für die Flugbesatzung von Segelflugzeugen gemäß der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates (ABl. L 326 vom 20.12.2018, S. 64), die zuletzt durch die Durchführungsverordnung (EU) 2020/358 (ABl. L 67 vom 5.3.2020, S. 57) geändert worden ist,
+
+j) Berechtigungen nach Anhang III BFCL.150 c) 1 der Verordnung (EU) 2018/395 der Kommission vom 13. März 2018 zur Festlegung detaillierter Vorschriften für den Flugbetrieb mit Ballonen sowie für die Lizenzerteilung für die Flugbesatzungen von Ballonen gemäß der Verordnung (EU) 2018/1139 des Europäischen Parlaments und des Rates (ABl. L 71 vom 14.3.2018, S. 10), die durch die Durchführungsverordnung (EU) 2020/357 (ABl. L 67 vom 5.3.2020, S. 34) geändert worden ist;
 
 2. die Beauftragten nach § 31c Satz 1 Nummer 3 des Luftverkehrsgesetzes für die Erteilung der Zulassung an genehmigte Ausbildungseinrichtungen und für die Erteilung der Genehmigung an Betriebe für die Ausbildung von Personal nach § 106 Absatz 2;
 
@@ -356,6 +425,8 @@ Der Antrag auf Erteilung der Zulassung für genehmigte Ausbildungseinrichtungen 
 
 3. bei juristischen Personen und rechtsfähigen Personengesellschaften außerdem den Namen und die Anschrift der vertretungsberechtigten Personen.
 
+Für den Antrag auf Erteilung einer Genehmigung als Ausbildungsbetrieb nach § 106 Absatz 3 gelten die Vorgaben des Anhangs IV 147.A.15 der Verordnung (EU) Nr. 1321/2014 entsprechend.
+
 ### § 28 — Erteilung und Umfang der Ausbildungserlaubnis
 
 (1) Die nach § 26 zuständige Stelle erteilt dem Ausbildungsbetrieb die Ausbildungserlaubnis, wenn
@@ -375,6 +446,12 @@ Der Antrag auf Erteilung der Zulassung für genehmigte Ausbildungseinrichtungen 
 2. bei zugelassenen Ausbildungsorganisationen die Festlegungen gemäß Anhang VII ORA.GEN.130 Buchstabe a der Verordnung (EU) Nr. 1178/2011,
 
 3. bei Ausbildungsbetrieben für Prüfer von Luftfahrtgerät und freigabeberechtigtem Personal Änderungen nach den Festlegungen durch das Luftfahrt-Bundesamt, die bekannt zu machen sind.
+
+Die folgenden Änderungen sind meldepflichtig:
+
+1. bei genehmigten Ausbildungseinrichtungen Änderungen des Namens des Inhabers oder der Firma des Inhabers der Ausbildungserlaubnis und
+
+2. bei zugelassenen Ausbildungsorganisationen die Änderungen nach Anhang VII ORA.GEN.130 Buchstabe c der Verordnung (EU) Nr. 1178/2011.
 
 (4) Die Ausbildungserlaubnis ist gültig, bis der Inhaber der Erlaubnis der zuständigen Stelle mitteilt, dass die Ausbildungstätigkeit eingestellt wird, oder die zuständige Stelle feststellt, dass die Ausbildung nicht sicher durchgeführt wird oder nicht in Übereinstimmung mit Absatz 1 erfolgt. In diesen Fällen wird die Ausbildungserlaubnis widerrufen und ist unverzüglich an die nach § 26 zuständige Stelle zurückzugeben.
 
@@ -480,7 +557,9 @@ Die Zulassung für genehmigte Ausbildungseinrichtungen oder die Genehmigung für
 
 1. für Führer von nicht motorisierten und motorisierten Luftsportgeräten: Vorbereitungs-, Start-, Steuer-, Lande- und Flugübungen mit unterschiedlichen Höhen sowie Überlandflugübungen unter Anleitung und Aufsicht eines Fluglehrers oder mit dessen Flugauftrag bis zur sicheren Beherrschung des Luftsportgerätes,
 
-2. für Sprungfallschirmführer: Packen von Sprungfallschirmen, Bodenübungen, Ausbildungssprünge unter Anleitung und Aufsicht eines Sprunglehrers bis zur sicheren Beherrschung unter besonderer Berücksichtigung der Auslöseart von Sprungfallschirmen.
+2. für Sprungfallschirmführer:
+
+Packen von Sprungfallschirmen, Bodenübungen, Ausbildungssprünge unter Anleitung und Aufsicht eines Sprunglehrers bis zur sicheren Beherrschung unter besonderer Berücksichtigung der Auslöseart von Sprungfallschirmen.
 
 ### § 42a
 
@@ -692,6 +771,8 @@ Die fachlichen Voraussetzungen für den Erwerb, die Erteilung, den Umfang, die G
 
 4. eine entsprechende Musterberechtigung.
 
+Die Einzelheiten zu den fachlichen Voraussetzungen nach Satz 1 richten sich nach JAR-FCL 4 deutsch.
+
 ### § 88a — (weggefallen)
 
 ### § 89 — (weggefallen)
@@ -716,6 +797,8 @@ Die fachlichen Voraussetzungen für den Erwerb, die Erteilung, den Umfang, die G
 
 5. eine an den Ausbildungslehrgang anschließende Ausbildungstätigkeit.
 
+Der Beauftragte nach § 31c des Luftverkehrsgesetzes legt Inhalt und Umfang des Ausbildungslehrgangs nach Satz 1 Nr. 4 für die betreffende Luftsportgeräteart und der Ausbildungstätigkeit nach Satz 1 Nr. 5 fest. Er kann Bewerber, die eine Lehrberechtigung für Flugzeugführer, Segelflugzeugführer oder einer anderen Art von Luftsportgerät besitzen, teilweise oder ganz von den Anforderungen nach Satz 1 Nr. 4 und 5 befreien.
+
 (2) Die praktische Tätigkeit nach Absatz 1 Satz 1 Nr. 2 muss für den Erwerb der Berechtigung
 
 1. für die praktische Ausbildung von Führern schwerkraftgesteuerter Ultraleichtflugzeuge eine Flugzeit von 70 Stunden innerhalb der letzten 24 Monate mit mindestens 15 Stunden Überlandflugerfahrung,
@@ -725,6 +808,8 @@ Die fachlichen Voraussetzungen für den Erwerb, die Erteilung, den Umfang, die G
 3. für die praktische Ausbildung von Führern von Ultraleichthubschraubern eine Gesamtflugzeit von 150 Flugstunden als verantwortlicher Führer von Ultraleichthubschraubern oder Hubschraubern,
 
 4. für die praktische Ausbildung von Führern von nicht motorisierten und motorisierten Luftsportgeräten nach § 1 Absatz 4 der Luftverkehrs-Zulassungs-Ordnung oder Sprungfallschirmen eine ausreichende Flug-/Sprungerfahrung, um eine Lehrtätigkeit ausüben zu können,
+
+umfassen. § 42 Abs. 2 gilt entsprechend.
 
 (3) Der Bewerber hat in einer Prüfung nachzuweisen, dass er nach seinem fachlichen Wissen und praktischen Können die an einen Fluglehrer für die Ausbildung von Luftsportgeräteführern zu stellenden Anforderungen erfüllt.
 
@@ -814,7 +899,11 @@ Die Voraussetzungen für die Verlängerung der Berechtigung nach § 88 richten s
 
 2. eine beruflich ausgeübte praktische Tätigkeit von zwei Jahren im Bereich der Instandhaltung von Ultraleichtflugzeugen oder Ultraleichthubschraubern, davon sechs Monate innerhalb der letzten 24 Monate vor Stellung des Antrags auf Erteilung der Erlaubnis in einem Instandhaltungsbetrieb,
 
-3. eine theoretische Ausbildung, die sich erstreckt auf a)Rechts- und Verwaltungsvorschriften, die das Prüfwesen betreffen,b)Luftfahrttechnik betreffend die Funktion und den Aufbau der Art von Luftfahrtgerät, für das die Erlaubnis erteilt werden soll, und Rechts- und Verwaltungsvorschriften, die das Prüfwesen betreffen, Luftfahrttechnik betreffend die Funktion und den Aufbau der Art von Luftfahrtgerät, für das die Erlaubnis erteilt werden soll, und
+3. eine theoretische Ausbildung, die sich erstreckt auf
+
+a) Rechts- und Verwaltungsvorschriften, die das Prüfwesen betreffen,
+
+b) Luftfahrttechnik betreffend die Funktion und den Aufbau der Art von Luftfahrtgerät, für das die Erlaubnis erteilt werden soll, und
 
 4. eine praktische Ausbildung, die sich auf Prüf- und Arbeitsverfahren erstreckt, die der Prüfer bei der Instandhaltung von Luftfahrtgerät anzuwenden oder zu beurteilen hat.
 
@@ -824,9 +913,19 @@ Die Voraussetzungen für die Verlängerung der Berechtigung nach § 88 richten s
 
 Die Berufsausbildung nach § 106 Absatz 1 Nummer 1 oder Absatz 2 Nummer 1 kann ersetzt werden
 
-1. bei der Erlaubnis für Prüfer von Luftfahrtgerät der Klasse 4 durch a)den Abschluss einer staatlichen oder staatlich anerkannten Technikerschule,b)den Abschluss einer Fachhochschule oder wissenschaftlichen Hochschule einschlägiger Fachrichtung oderc)mindestens zwei zusätzliche Jahre relevante Erfahrung in der Instandhaltung oder Prüfung von Luftfahrtgerät zusätzlich zu der nach § 106 Absatz 1 Nummer 2 geforderten Erfahrung, den Abschluss einer staatlichen oder staatlich anerkannten Technikerschule, den Abschluss einer Fachhochschule oder wissenschaftlichen Hochschule einschlägiger Fachrichtung oder mindestens zwei zusätzliche Jahre relevante Erfahrung in der Instandhaltung oder Prüfung von Luftfahrtgerät zusätzlich zu der nach § 106 Absatz 1 Nummer 2 geforderten Erfahrung,
+1. bei der Erlaubnis für Prüfer von Luftfahrtgerät der Klasse 4 durch
 
-2. bei der Erlaubnis für Prüfer von Luftfahrtgerät der Klasse 5 durch a)den Abschluss einer staatlichen oder staatlich anerkannten Technikerschule oderb)den Abschluss einer Fachhochschule oder wissenschaftlichen Hochschule einschlägiger Fachrichtung. den Abschluss einer staatlichen oder staatlich anerkannten Technikerschule oder den Abschluss einer Fachhochschule oder wissenschaftlichen Hochschule einschlägiger Fachrichtung.
+a) den Abschluss einer staatlichen oder staatlich anerkannten Technikerschule,
+
+b) den Abschluss einer Fachhochschule oder wissenschaftlichen Hochschule einschlägiger Fachrichtung oder
+
+c) mindestens zwei zusätzliche Jahre relevante Erfahrung in der Instandhaltung oder Prüfung von Luftfahrtgerät zusätzlich zu der nach § 106 Absatz 1 Nummer 2 geforderten Erfahrung,
+
+2. bei der Erlaubnis für Prüfer von Luftfahrtgerät der Klasse 5 durch
+
+a) den Abschluss einer staatlichen oder staatlich anerkannten Technikerschule oder
+
+b) den Abschluss einer Fachhochschule oder wissenschaftlichen Hochschule einschlägiger Fachrichtung.
 
 ### § 108 — Anrechenbarkeit praktischer Erfahrung, Ersetzbarkeit der beruflichen Tätigkeit
 
@@ -984,6 +1083,8 @@ Der Luftfahrerschein für Flugdienstberater wird unbefristet erteilt. Der Luftfa
 
 7. die Gesamtdauer des Fluges (Flugzeit nach Anhang I FCL.010 der Verordnung (EU) Nr. 1178/2011) und die Gesamtflugzeit.
 
+Das Flug-, Fahrten- oder Sprungbuch ist vom Tag der letzten Eintragung an gerechnet zwei Jahre aufzubewahren und während der erlaubnispflichtigen Tätigkeit mitzuführen. Auf Anforderung ist es der nach § 5 zuständigen Stelle oder der Luftaufsicht unverzüglich vorzulegen. Angaben zum Nachweis von Voraussetzungen zum Erwerb, zur Erneuerung oder Erweiterung der Erlaubnis oder der Berechtigung oder zur Ausübung der Rechte aus der Erlaubnis oder der Berechtigung, die mit Prüfer, mit Fluglehrer oder unter dessen Aufsicht zu erfüllen sind, müssen von dem Prüfer oder Fluglehrer unter Angabe der Art und Nummer seines Luftfahrerscheins als richtig bescheinigt werden. Der Nachweis der fliegerischen Voraussetzungen kann durch Auszüge aus dem Flug-, Fahrten- oder Sprungbuch erbracht werden, wenn die Angaben des Flug-, Fahrten- oder Sprungbuches durch einen Beauftragten für Luftaufsicht, einen Ausbildungs- oder Flugbetriebsleiter, einen Prüfer oder einen Fluglehrer bestätigt worden sind.
+
 (2) Bei Ausbildungsbetrieben, Luftfahrtunternehmen oder im Werkluftverkehr kann die zuständige Stelle Ausnahmen von Absatz 1 zulassen, wenn die Erfüllung der Anforderungen nach Absatz 1 auf andere Weise gewährleistet ist.
 
 (3) Für Luftsportgeräteführer kann der Beauftragte nach § 31c des Luftverkehrsgesetzes Ausnahmen von Absatz 1 zulassen oder weitere Angaben im Flug- oder Sprungbuch verlangen, wenn die Erfüllung der Anforderungen nach Absatz 1 auf andere Weise gewährleistet ist.
@@ -1049,6 +1150,8 @@ Der Luftfahrerschein für Flugdienstberater wird unbefristet erteilt. Der Luftfa
 2. Prüferberechtigung mit Ablaufdatum der Gültigkeit und
 
 3. Muster- oder Prüferkategorie.
+
+Der Prüfer kann der Veröffentlichung dieser Daten widersprechen.
 
 (5) Praktische Prüfungen nach dieser Verordnung dürfen erst dann abgenommen werden, wenn der Bewerber die theoretische Prüfung abgeschlossen hat und von der genehmigten Ausbildungseinrichtung oder dem für die Ausbildung Verantwortlichen für die Durchführung der Prüfung die Bestätigung seiner Prüfungsreife erhalten hat.
 
@@ -1132,13 +1235,55 @@ Zuständige Stellen für Verwaltungstätigkeiten nach dieser Verordnung sind die
 
 (2) Ordnungswidrig im Sinne des § 58 Absatz 1 Nummer 13 des Luftverkehrsgesetzes handelt, wer gegen die Verordnung (EU) Nr. 1178/2011 der Kommission vom 3. November 2011 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf das fliegende Personal in der Zivilluftfahrt gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates (ABl. L 311 vom 25.11.2011, S. 1), die zuletzt durch die Verordnung (EU) Nr. 245/2014 (ABl. L 74 vom 14.3.2014, S. 33) geändert worden ist, verstößt, indem er vorsätzlich oder fahrlässig
 
-1. entgegen Anhang I a)FCL.020 Buchstabe a als Flugschüler alleine fliegt, ohne ermächtigt worden zu sein,b)FCL.045 Buchstabe a, b oder Buchstabe d ein dort genanntes Dokument nicht oder nicht vollständig mitführt,c)FCL.050 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,d)FCL.055 Buchstabe a Satz 1 oder FCL.810 Buchstabe a Absatz 1 Satz 1 ein dort genanntes Recht oder eine dort genannte Berechtigung ausübt,e)FCL.060 Buchstabe a oder Buchstabe b oder FCL.105.A Buchstabe b oder FCL.105.S Buchstabe b ein dort genanntes Luftfahrzeug im gewerblichen Luftverkehr oder zum Transport von Fluggästen als Pilot betreibt, ohne die dort genannte fortlaufende Flugerfahrung zu haben,f)FCL.065 im gewerblichen Luftverkehr tätig ist,g)FCL.140.A Buchstabe a, FCL.140.H Buchstabe a, FCL.140.S Buchstabe a oder Buchstabe b, FCL.140.B Buchstabe a, FCL.230.S oder FCL.230.B Buchstabe a ein mit der Lizenz verbundenes Recht ausübt, ohne die dort genannte fortlaufende Flugerfahrung zu haben,h)FCL.600 ein Flugzeug, einen Hubschrauber, ein Luftschiff oder ein dort genanntes Luftfahrzeug nach Instrumentenflugregeln betreibt,i)FCL.700 Buchstabe a als Pilot eines Luftfahrzeugs tätig ist, ohne über eine gültige oder entsprechende Klassen- oder Musterberechtigung zu verfügen,j)FCL.800 Buchstabe a einen Flug unternimmt, ohne Inhaber der entsprechenden Berechtigung zu sein,k)FCL.805 Buchstabe a ein Segelflugzeug oder ein Banner schleppt, ohne Inhaber einer entsprechenden Berechtigung zu sein,l)FCL.820 Buchstabe a bei den dort genannten Testflügen als verantwortlicher Luftfahrzeugführer tätig ist, ohne Inhaber einer Testflugberechtigung zu sein oderm)FCL.830 Buchstabe a ein Segelflugzeug oder einen Motorsegler in Wolken betreibt, FCL.020 Buchstabe a als Flugschüler alleine fliegt, ohne ermächtigt worden zu sein, FCL.045 Buchstabe a, b oder Buchstabe d ein dort genanntes Dokument nicht oder nicht vollständig mitführt, FCL.050 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt, FCL.055 Buchstabe a Satz 1 oder FCL.810 Buchstabe a Absatz 1 Satz 1 ein dort genanntes Recht oder eine dort genannte Berechtigung ausübt, FCL.060 Buchstabe a oder Buchstabe b oder FCL.105.A Buchstabe b oder FCL.105.S Buchstabe b ein dort genanntes Luftfahrzeug im gewerblichen Luftverkehr oder zum Transport von Fluggästen als Pilot betreibt, ohne die dort genannte fortlaufende Flugerfahrung zu haben, FCL.065 im gewerblichen Luftverkehr tätig ist, FCL.140.A Buchstabe a, FCL.140.H Buchstabe a, FCL.140.S Buchstabe a oder Buchstabe b, FCL.140.B Buchstabe a, FCL.230.S oder FCL.230.B Buchstabe a ein mit der Lizenz verbundenes Recht ausübt, ohne die dort genannte fortlaufende Flugerfahrung zu haben, FCL.600 ein Flugzeug, einen Hubschrauber, ein Luftschiff oder ein dort genanntes Luftfahrzeug nach Instrumentenflugregeln betreibt, FCL.700 Buchstabe a als Pilot eines Luftfahrzeugs tätig ist, ohne über eine gültige oder entsprechende Klassen- oder Musterberechtigung zu verfügen, FCL.800 Buchstabe a einen Flug unternimmt, ohne Inhaber der entsprechenden Berechtigung zu sein, FCL.805 Buchstabe a ein Segelflugzeug oder ein Banner schleppt, ohne Inhaber einer entsprechenden Berechtigung zu sein, FCL.820 Buchstabe a bei den dort genannten Testflügen als verantwortlicher Luftfahrzeugführer tätig ist, ohne Inhaber einer Testflugberechtigung zu sein oder FCL.830 Buchstabe a ein Segelflugzeug oder einen Motorsegler in Wolken betreibt,
+1. entgegen Anhang I
 
-2. entgegen Anhang IV a)MED.A.020 Buchstabe a die mit der Lizenz oder mit einer zugehörigen Berechtigung oder einem zugehörigen Zeugnis verbundenen Rechte ausübt,b)MED.A.020 Buchstabe d als Flugbegleiter seine Aufgaben an Bord eines Luftfahrzeugs wahrnimmt oderc)MED.A.030 Buchstabe b, c, d oder Buchstabe f als Bewerber um eine dort genannte Lizenz oder als Inhaber einer dort genannten Lizenz nicht über ein dort genanntes Tauglichkeitszeugnis verfügt, MED.A.020 Buchstabe a die mit der Lizenz oder mit einer zugehörigen Berechtigung oder einem zugehörigen Zeugnis verbundenen Rechte ausübt, MED.A.020 Buchstabe d als Flugbegleiter seine Aufgaben an Bord eines Luftfahrzeugs wahrnimmt oder MED.A.030 Buchstabe b, c, d oder Buchstabe f als Bewerber um eine dort genannte Lizenz oder als Inhaber einer dort genannten Lizenz nicht über ein dort genanntes Tauglichkeitszeugnis verfügt,
+a) FCL.020 Buchstabe a als Flugschüler alleine fliegt, ohne ermächtigt worden zu sein,
+
+b) FCL.045 Buchstabe a, b oder Buchstabe d ein dort genanntes Dokument nicht oder nicht vollständig mitführt,
+
+c) FCL.050 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,
+
+d) FCL.055 Buchstabe a Satz 1 oder FCL.810 Buchstabe a Absatz 1 Satz 1 ein dort genanntes Recht oder eine dort genannte Berechtigung ausübt,
+
+e) FCL.060 Buchstabe a oder Buchstabe b oder FCL.105.A Buchstabe b oder FCL.105.S Buchstabe b ein dort genanntes Luftfahrzeug im gewerblichen Luftverkehr oder zum Transport von Fluggästen als Pilot betreibt, ohne die dort genannte fortlaufende Flugerfahrung zu haben,
+
+f) FCL.065 im gewerblichen Luftverkehr tätig ist,
+
+g) FCL.140.A Buchstabe a, FCL.140.H Buchstabe a, FCL.140.S Buchstabe a oder Buchstabe b, FCL.140.B Buchstabe a, FCL.230.S oder FCL.230.B Buchstabe a ein mit der Lizenz verbundenes Recht ausübt, ohne die dort genannte fortlaufende Flugerfahrung zu haben,
+
+h) FCL.600 ein Flugzeug, einen Hubschrauber, ein Luftschiff oder ein dort genanntes Luftfahrzeug nach Instrumentenflugregeln betreibt,
+
+i) FCL.700 Buchstabe a als Pilot eines Luftfahrzeugs tätig ist, ohne über eine gültige oder entsprechende Klassen- oder Musterberechtigung zu verfügen,
+
+j) FCL.800 Buchstabe a einen Flug unternimmt, ohne Inhaber der entsprechenden Berechtigung zu sein,
+
+k) FCL.805 Buchstabe a ein Segelflugzeug oder ein Banner schleppt, ohne Inhaber einer entsprechenden Berechtigung zu sein,
+
+l) FCL.820 Buchstabe a bei den dort genannten Testflügen als verantwortlicher Luftfahrzeugführer tätig ist, ohne Inhaber einer Testflugberechtigung zu sein oder
+
+m) FCL.830 Buchstabe a ein Segelflugzeug oder einen Motorsegler in Wolken betreibt,
+
+2. entgegen Anhang IV
+
+a) MED.A.020 Buchstabe a die mit der Lizenz oder mit einer zugehörigen Berechtigung oder einem zugehörigen Zeugnis verbundenen Rechte ausübt,
+
+b) MED.A.020 Buchstabe d als Flugbegleiter seine Aufgaben an Bord eines Luftfahrzeugs wahrnimmt oder
+
+c) MED.A.030 Buchstabe b, c, d oder Buchstabe f als Bewerber um eine dort genannte Lizenz oder als Inhaber einer dort genannten Lizenz nicht über ein dort genanntes Tauglichkeitszeugnis verfügt,
 
 3. entgegen Anhang VI ARA.FCL.210 Buchstabe c als Prüfer die von der zuständigen Behörde vorgegebenen Sicherheitskriterien nicht befolgt oder
 
-4. entgegen Anhang VII a)ORA.GEN.125 als zertifizierte Organisation den dort genannten Aufgabenbereich oder ein dort genanntes Recht nicht, nicht richtig oder nicht vollständig einhält,b)ORA.GEN.130 Buchstabe a als Organisation bei einer dort genannten Änderung eine vorherige Genehmigung der zuständigen Stelle nicht oder nicht rechtzeitig einholt,c)ORA.GEN.140 für die dort bestimmten Zwecke einer dort genannten Person den Zugang nicht oder nicht vollständig gewährt,d)ORA.GEN.155 Buchstabe a eine auferlegte Sicherheitsmaßnahme nicht oder nicht unverzüglich umsetzt odere)ORA.GEN.160 Buchstabe a oder Buchstabe b, jeweils in Verbindung mit Buchstabe c oder Buchstabe d, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht. ORA.GEN.125 als zertifizierte Organisation den dort genannten Aufgabenbereich oder ein dort genanntes Recht nicht, nicht richtig oder nicht vollständig einhält, ORA.GEN.130 Buchstabe a als Organisation bei einer dort genannten Änderung eine vorherige Genehmigung der zuständigen Stelle nicht oder nicht rechtzeitig einholt, ORA.GEN.140 für die dort bestimmten Zwecke einer dort genannten Person den Zugang nicht oder nicht vollständig gewährt, ORA.GEN.155 Buchstabe a eine auferlegte Sicherheitsmaßnahme nicht oder nicht unverzüglich umsetzt oder ORA.GEN.160 Buchstabe a oder Buchstabe b, jeweils in Verbindung mit Buchstabe c oder Buchstabe d, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht.
+4. entgegen Anhang VII
+
+a) ORA.GEN.125 als zertifizierte Organisation den dort genannten Aufgabenbereich oder ein dort genanntes Recht nicht, nicht richtig oder nicht vollständig einhält,
+
+b) ORA.GEN.130 Buchstabe a als Organisation bei einer dort genannten Änderung eine vorherige Genehmigung der zuständigen Stelle nicht oder nicht rechtzeitig einholt,
+
+c) ORA.GEN.140 für die dort bestimmten Zwecke einer dort genannten Person den Zugang nicht oder nicht vollständig gewährt,
+
+d) ORA.GEN.155 Buchstabe a eine auferlegte Sicherheitsmaßnahme nicht oder nicht unverzüglich umsetzt oder
+
+e) ORA.GEN.160 Buchstabe a oder Buchstabe b, jeweils in Verbindung mit Buchstabe c oder Buchstabe d, eine Meldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht.
 
 ### § 135 — Übergangsvorschriften
 
@@ -1160,6 +1305,10 @@ Zuständige Stellen für Verwaltungstätigkeiten nach dieser Verordnung sind die
 
 ### Anlage 1 — Luftfahrerscheine (Muster 1 bis 11)
 
+(Fundstelle: BGBl. I 2003, 218 - 227)
+
+Text siehe: Muster 1 bis 11; bzgl. der einzelnen Änderungen vgl. jeweilige Fußnote
+
 ### Muster 1 — (weggefallen)
 
 ### Muster 2 — (weggefallen)
@@ -1170,6 +1319,8 @@ Zuständige Stellen für Verwaltungstätigkeiten nach dieser Verordnung sind die
 
 ### Muster 5 — Luftfahrerschein für Luftsportgeräteführer
 
+(Inhalt: nicht darstellbares Muster eines Luftfahrerscheins für Luftsportgeräteführer, Fundstelle: BGBl. I 2003, 223)
+
 ### Muster 6 — (weggefallen)
 
 ### Muster 7
@@ -1178,15 +1329,69 @@ Zuständige Stellen für Verwaltungstätigkeiten nach dieser Verordnung sind die
 
 ### Muster 8 — Luftfahrerschein für Flugtechniker auf Hubschraubern
 
+(Inhalt: nicht darstellbares Muster eines Luftfahrerscheins, Fundstelle: BGBl. I 2003, 225)
+
 ### Muster 9a — Ausweis für Prüfer von Luftsportgerät
+
+(Fundstelle: BGBl. I 1993, 768; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Muster 10 — Luftfahrerschein für Flugdienstberater
 
+(Inhalt: nicht darstellbares Muster eines Luftfahrerscheins, Fundstelle: BGBl. I 2003, 226)
+
 ### Muster 11 — Ausweis für Steuerer von Flugmodellen und von sonstigem für die Benutzung des Luftraums bestimmten Luftfahrtgerät
+
+(Inhalt: nicht darstellbares Muster eines Ausweises, Fundstelle: BGBl. I 2003, 227)
 
 ### Anlage 2 — (zu § 125a)
 
-1. Stellen, die vom Luftfahrt-Bundesamt oder vom Luftfahrtamt der Bundeswehr für die Abnahme von Sprachprüfungen anerkannt werden, müssen über Folgendes verfügen: a)eine angemessene Anzahl qualifizierten Personals,b)eine Beschreibung der Verfahren, mit denen sichergestellt wird, dass bei der Prüfung die Vorgaben nach § 125 und § 125a eingehalten werden, die mindestens Angaben zu folgenden Punkten umfasst: (1)anzuwendende Vorschriften,(2)Prüfungsverfahren,(3)Organisationsstruktur der beantragenden Stelle,(4)zuständige Personen für die Entwicklung und Überwachung der beschriebenen Verfahren,(5)Aufzeichnung der Prüfungsergebnisse,(6)Qualitätssicherung bezüglich des Personals, dessen Qualifikation und Schulung und bezüglich der Einhaltung der Bewertungsanforderungen,(7)Angaben zu der Qualifizierungsmaßnahme, mit der das für die Prüfung eingesetzte Personal auf die Prüfung nach § 125 Abs. 2 vorbereitet wird,c)festgelegte und dokumentierte Verfahren, anhand derer die Bewertung der Kandidaten vorgenommen wird und die mindestens Folgendes umfassen: (1)Ziele der Bewertung,(2)Bestandteile des Bewertungsverfahrens, zeitlicher Umfang, technische Hilfsmittel, Beispiele, Sprachproben, verwendete Vordrucke,(3)Bewertungskriterien und -standards nach Anlage 2 zu Anhang I der Verordnung (EU) Nr. 1178/2011,(4)Unterlagen, aus denen die Gültigkeit, Bedeutung und Zuverlässigkeit des Bewertungsverfahrens hervorgeht,(5)Bewertungsverfahren und Zuständigkeiten,(6)Angaben zur Verwaltung einschließlich Prüfungsort(e), Identitätsüberprüfung und Kontrolle, Prüfungsdisziplin, Vertraulichkeit/Datenschutz,(7)an die zuständige Stelle und/oder den Bewerber übermittelte Meldungen und Unterlagen, einschließlich eines Musters des Zeugnisses und(8)Angaben zur Aufbewahrung von Bescheinigungen und Aufzeichnungen,d)Räumlichkeiten zur Abnahme der Prüfungen mit einer angemessenen Ausstattung innerhalb der Bundesrepublik Deutschland. eine angemessene Anzahl qualifizierten Personals, eine Beschreibung der Verfahren, mit denen sichergestellt wird, dass bei der Prüfung die Vorgaben nach § 125 und § 125a eingehalten werden, die mindestens Angaben zu folgenden Punkten umfasst: (1)anzuwendende Vorschriften,(2)Prüfungsverfahren,(3)Organisationsstruktur der beantragenden Stelle,(4)zuständige Personen für die Entwicklung und Überwachung der beschriebenen Verfahren,(5)Aufzeichnung der Prüfungsergebnisse,(6)Qualitätssicherung bezüglich des Personals, dessen Qualifikation und Schulung und bezüglich der Einhaltung der Bewertungsanforderungen,(7)Angaben zu der Qualifizierungsmaßnahme, mit der das für die Prüfung eingesetzte Personal auf die Prüfung nach § 125 Abs. 2 vorbereitet wird, anzuwendende Vorschriften, Prüfungsverfahren, Organisationsstruktur der beantragenden Stelle, zuständige Personen für die Entwicklung und Überwachung der beschriebenen Verfahren, Aufzeichnung der Prüfungsergebnisse, Qualitätssicherung bezüglich des Personals, dessen Qualifikation und Schulung und bezüglich der Einhaltung der Bewertungsanforderungen, Angaben zu der Qualifizierungsmaßnahme, mit der das für die Prüfung eingesetzte Personal auf die Prüfung nach § 125 Abs. 2 vorbereitet wird, festgelegte und dokumentierte Verfahren, anhand derer die Bewertung der Kandidaten vorgenommen wird und die mindestens Folgendes umfassen: (1)Ziele der Bewertung,(2)Bestandteile des Bewertungsverfahrens, zeitlicher Umfang, technische Hilfsmittel, Beispiele, Sprachproben, verwendete Vordrucke,(3)Bewertungskriterien und -standards nach Anlage 2 zu Anhang I der Verordnung (EU) Nr. 1178/2011,(4)Unterlagen, aus denen die Gültigkeit, Bedeutung und Zuverlässigkeit des Bewertungsverfahrens hervorgeht,(5)Bewertungsverfahren und Zuständigkeiten,(6)Angaben zur Verwaltung einschließlich Prüfungsort(e), Identitätsüberprüfung und Kontrolle, Prüfungsdisziplin, Vertraulichkeit/Datenschutz,(7)an die zuständige Stelle und/oder den Bewerber übermittelte Meldungen und Unterlagen, einschließlich eines Musters des Zeugnisses und(8)Angaben zur Aufbewahrung von Bescheinigungen und Aufzeichnungen, Ziele der Bewertung, Bestandteile des Bewertungsverfahrens, zeitlicher Umfang, technische Hilfsmittel, Beispiele, Sprachproben, verwendete Vordrucke, Bewertungskriterien und -standards nach Anlage 2 zu Anhang I der Verordnung (EU) Nr. 1178/2011, Unterlagen, aus denen die Gültigkeit, Bedeutung und Zuverlässigkeit des Bewertungsverfahrens hervorgeht, Bewertungsverfahren und Zuständigkeiten, Angaben zur Verwaltung einschließlich Prüfungsort(e), Identitätsüberprüfung und Kontrolle, Prüfungsdisziplin, Vertraulichkeit/Datenschutz, an die zuständige Stelle und/oder den Bewerber übermittelte Meldungen und Unterlagen, einschließlich eines Musters des Zeugnisses und Angaben zur Aufbewahrung von Bescheinigungen und Aufzeichnungen, Räumlichkeiten zur Abnahme der Prüfungen mit einer angemessenen Ausstattung innerhalb der Bundesrepublik Deutschland.
+(Fundstelle: BGBl. I 2008, 1837 - 1838)
+
+Voraussetzungen für die Anerkennung von Stellen für die Abnahme von Sprachprüfungen
+
+1. Stellen, die vom Luftfahrt-Bundesamt oder vom Luftfahrtamt der Bundeswehr für die Abnahme von Sprachprüfungen anerkannt werden, müssen über Folgendes verfügen:
+
+a) eine angemessene Anzahl qualifizierten Personals,
+
+b) eine Beschreibung der Verfahren, mit denen sichergestellt wird, dass bei der Prüfung die Vorgaben nach § 125 und § 125a eingehalten werden, die mindestens Angaben zu folgenden Punkten umfasst:
+
+(1) anzuwendende Vorschriften,
+
+(2) Prüfungsverfahren,
+
+(3) Organisationsstruktur der beantragenden Stelle,
+
+(4) zuständige Personen für die Entwicklung und Überwachung der beschriebenen Verfahren,
+
+(5) Aufzeichnung der Prüfungsergebnisse,
+
+(6) Qualitätssicherung bezüglich des Personals, dessen Qualifikation und Schulung und bezüglich der Einhaltung der Bewertungsanforderungen,
+
+(7) Angaben zu der Qualifizierungsmaßnahme, mit der das für die Prüfung eingesetzte Personal auf die Prüfung nach § 125 Abs. 2 vorbereitet wird,
+
+c) festgelegte und dokumentierte Verfahren, anhand derer die Bewertung der Kandidaten vorgenommen wird und die mindestens Folgendes umfassen:
+
+(1) Ziele der Bewertung,
+
+(2) Bestandteile des Bewertungsverfahrens, zeitlicher Umfang, technische Hilfsmittel, Beispiele, Sprachproben, verwendete Vordrucke,
+
+(3) Bewertungskriterien und -standards nach Anlage 2 zu Anhang I der Verordnung (EU) Nr. 1178/2011,
+
+(4) Unterlagen, aus denen die Gültigkeit, Bedeutung und Zuverlässigkeit des Bewertungsverfahrens hervorgeht,
+
+(5) Bewertungsverfahren und Zuständigkeiten,
+
+(6) Angaben zur Verwaltung einschließlich Prüfungsort(e), Identitätsüberprüfung und Kontrolle, Prüfungsdisziplin, Vertraulichkeit/Datenschutz,
+
+(7) an die zuständige Stelle und/oder den Bewerber übermittelte Meldungen und Unterlagen, einschließlich eines Musters des Zeugnisses und
+
+(8) Angaben zur Aufbewahrung von Bescheinigungen und Aufzeichnungen,
+
+d) Räumlichkeiten zur Abnahme der Prüfungen mit einer angemessenen Ausstattung innerhalb der Bundesrepublik Deutschland.
 
 2. Die Unterlagen und Aufzeichnungen über die Bewertung werden für einen vom Luftfahrt-Bundesamt oder vom Luftfahrtamt der Bundeswehr für ihren jeweiligen Zuständigkeitsbereich festgelegten Zeitraum aufbewahrt. Die vom Luftfahrt-Bundesamt anerkannten Stellen erklären sich bereit, es dem Luftfahrt-Bundesamt jederzeit zu ermöglichen, bei einer Prüfung anwesend zu sein.
 
@@ -1195,5 +1400,21 @@ Zuständige Stellen für Verwaltungstätigkeiten nach dieser Verordnung sind die
 4. Das Luftfahrt-Bundesamt kann Ausnahmen von dem Erfordernis nach Nummer 1 d) zulassen, wenn die beantragende Stelle bereits über eine Anerkennung zur Ausbildung von Luftfahrern nach § 24 verfügt.
 
 ### Anlage 3 — (zu § 27)
+
+(BGBl. I 2014, 2256 — 2257)
+
+Angaben zum Antrag auf Genehmigung einer Ausbildungseinrichtung
+
+| A | Name und Anschrift der Ausbildungseinrichtung |
+| --- | --- |
+| B | Beabsichtigter Beginn der Ausbildungstätigkeit |
+| C | Name, Anschrift und Telefonnummer des Ausbildungsleiters sowie der Lehrberechtigten, bei Lehrberechtigten zusätzlich die Angabe der Qualifikationen inklusive der Bereiche, in denen die Lehrberechtigten tätig sind (Theorie, Simulator etc.) |
+| D | Name und Anschrift des Flugplatzes oder der Betriebsstätte, auf dem oder in der die Ausbildung durchgeführt werden soll |
+| E | Auflistung der Luftfahrzeuge, die in der Ausbildungseinrichtung verwendet werden sollen, einschließlich aller synthetischen Flugübungsgeräte (falls zutreffend), unter Angabe: – der Luftfahrzeugklasse/-art und ggf. des Luftfahrzeugmusters, – von Eintragung(en) im Luftfahrzeugregister, – des/der eingetragenen Halter(s), – der Kategorie des Lufttüchtigkeitszeugnisses |
+| F | Art der Ausbildung, die in der Ausbildungseinrichtung durchgeführt werden soll: Theoretische Ausbildung Praktische Flugausbildung Klassenberechtigungen Weitere Berechtigungen (z. B. Schleppberechtigung) |
+| G | Angaben zur Versicherung der Luftfahrzeuge und der Auszubildenden |
+| H | Angaben über Voll- oder Teilzeitbetrieb der Ausbildungseinrichtung |
+| I | Erklärung, dass 1. die Angaben zu A bis H richtig sind, 2. die Ausbildung in Übereinstimmung mit den in § 2 Absatz 1 genannten Vorschriften durchgeführt wird. |
+| Datum Unterschrift |  |
 
 ### Muster 9 — (weggefallen)

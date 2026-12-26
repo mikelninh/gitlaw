@@ -40,6 +40,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 2. in einem sonstigen anerkannten Ausbildungsberuf und eine anschließende mindestens zweijährige Berufspraxis und
 
+eine erfolgreich abgelegte Prüfung nach § 4 der Ausbilder-Eignungsverordnung oder eine vergleichbare berufs- und arbeitspädagogische Qualifikation nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss inhaltlich wesentliche Bezüge zu den in § 1 Absatz 2 genannten Aufgaben sowie zu fachlichen Tätigkeiten der Ausbildungsberufe des Absatzes 1 haben.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen ist zur Prüfung auch zuzulassen, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben zu haben, die die Zulassung zur Prüfung rechtfertigen.
@@ -64,6 +66,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 
 4. Lern- und Entwicklungsberatung.
 
+Die Prüfung wird schriftlich und mündlich durchgeführt.
+
 (3) Im Prüfungsteil „Planungsprozesse in der beruflichen Bildung“ wird in folgenden Handlungsbereichen geprüft:
 
 1. Organisation und Planung beruflicher Bildungsprozesse,
@@ -75,6 +79,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 des Berufsbildungsgesetz
 4. Berufspädagogische Begleitung von Fachkräften in der Aus- und Weiterbildung,
 
 5. Qualitätssicherung von beruflichen Bildungsprozessen.
+
+Die Prüfung wird schriftlich durchgeführt.
 
 (4) (weggefallen)
 
@@ -218,7 +224,13 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder
 
 1. die Projektarbeit,
 
-2. nach Maßgabe der Sätze 2 und 3 a)die Präsentation sowieb)das Fachgespräch. die Präsentation sowie das Fachgespräch.
+2. nach Maßgabe der Sätze 2 und 3
+
+a) die Präsentation sowie
+
+b) das Fachgespräch.
+
+Aus den einzelnen Bewertungen der Präsentation und des Fachgesprächs ist das arithmetische Mittel zu berechnen. Aus diesem und der Bewertung der Projektarbeit ist als Bewertung für diesen Prüfungsteil das arithmetische Mittel zu berechnen.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -270,11 +282,71 @@ Diese Verordnung tritt am 1. September 2009 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 11 und 12)
+### Anlage 1 — (zu den §§ 11 und 12) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2326 – 2327)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 13)
+### Anlage 2 — (zu § 13) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2328)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -288,13 +360,23 @@ Diese Verordnung tritt am 1. September 2009 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Lernprozesse und Lernbegleitung“ a)Benennung und Bewertung dieses Prüfungsteils mit Note sowieb)Benennung und Bewertung der schriftlichen Prüfungsleistungen und des Fachgesprächs mit Punkten, Benennung und Bewertung dieses Prüfungsteils mit Note sowie Benennung und Bewertung der schriftlichen Prüfungsleistungen und des Fachgesprächs mit Punkten,
+1. zum Prüfungsteil „Lernprozesse und Lernbegleitung“
+
+a) Benennung und Bewertung dieses Prüfungsteils mit Note sowie
+
+b) Benennung und Bewertung der schriftlichen Prüfungsleistungen und des Fachgesprächs mit Punkten,
 
 2. zum Prüfungsteil „Planungsprozesse in der beruflichen Bildung“ die Benennung und Bewertung dieses Prüfungsteils mit Punkten und Note,
 
-3. zum Prüfungsteil „Berufspädagogisches Handeln“ a)Benennung und Bewertung dieses Prüfungsteils mit Note sowieb)Benennung und Bewertung der Projektarbeit, der Präsentation und des Fachgesprächs mit Punkten, Benennung und Bewertung dieses Prüfungsteils mit Note sowie Benennung und Bewertung der Projektarbeit, der Präsentation und des Fachgesprächs mit Punkten,
+3. zum Prüfungsteil „Berufspädagogisches Handeln“
+
+a) Benennung und Bewertung dieses Prüfungsteils mit Note sowie
+
+b) Benennung und Bewertung der Projektarbeit, der Präsentation und des Fachgesprächs mit Punkten,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

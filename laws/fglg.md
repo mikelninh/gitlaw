@@ -1,5 +1,4 @@
-# Gesetz zur Gleichstellung stillgelegter und landwirtschaftlich genutzter
-Flächen
+# Gesetz zur Gleichstellung stillgelegter und landwirtschaftlich genutzter Flächen
 
 **Abkürzung:** FGlG
 **Ausfertigungsdatum:** 1995-07-10
@@ -14,6 +13,8 @@ Flächen
 1. für den Anbau von Kurzumtriebswäldern genutzt oder
 
 2. nicht mehr für die Erzeugung genutzt werden,
+
+soweit diese Flächen für die Nutzung von Zahlungsansprüchen für die einheitliche Betriebsprämie oder die Basisprämie angemeldet worden sind.
 
 (2) Die für die Landwirtschaft in anderen Rechtsgebieten geltenden Rechtsvorschriften, insbesondere im Bereich des Bürgerlichen Rechts, des Grundstücksverkehrsrechts, des Landpachtverkehrsrechts, des Baurechts, des Naturschutzrechts, der Statistik und des Wasserrechts, finden auf diesen Flächen weiterhin Anwendung. § 1 Abs. 4 Satz 3 und § 21 Abs. 4 des Gesetzes über die Alterssicherung der Landwirte bleiben unberührt.
 

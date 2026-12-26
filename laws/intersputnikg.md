@@ -1,8 +1,4 @@
-# Gesetz zu dem Abkommen vom 15. November 1971 über die Schaffung
-des internationalen Systems und der Organisation für kosmische
-Fernmeldeverbindungen "INTERSPUTNIK" und zu dem Protokoll vom
-30. November 1996 über die Einbringung von Korrekturen
-in dieses Abkommen
+# Gesetz zu dem Abkommen vom 15. November 1971 über die Schaffung des internationalen Systems und der Organisation für kosmische Fernmeldeverbindungen "INTERSPUTNIK" und zu dem Protokoll vom 30. November 1996 über die Einbringung von Korrekturen in dieses Abkommen
 
 **Abkürzung:** INTERSPUTNIKG
 **Ausfertigungsdatum:** 1998-09-10

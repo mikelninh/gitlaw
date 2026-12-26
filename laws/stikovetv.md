@@ -15,13 +15,23 @@ Die Ständige Impfkommission Veterinärmedizin beim Friedrich-Loeffler-Institut 
 
 1. gibt Empfehlungen zur Durchführung von Impfungen mit immunologischen Tierarzneimitteln im Sinne des § 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes,
 
-2. kann Empfehlungen abgeben zur Durchführung von Impfungen mit immunologischen Tierarzneimitteln, a)die nach § 11 Absatz 1 Satz 2 des Tiergesundheitsgesetzes keiner Zulassung oder Genehmigung nach § 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes bedürfen,b)bei denen nach § 11 Absatz 4 Satz 1 Nummer 1 des Tiergesundheitsgesetzes von der Zulassung abgesehen wurde oderc)bei denen nach § 11 Absatz 4 Satz 1 Nummer 2 des Tiergesundheitsgesetzes eine vorläufige Zulassung erteilt wurde, die nach § 11 Absatz 1 Satz 2 des Tiergesundheitsgesetzes keiner Zulassung oder Genehmigung nach § 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes bedürfen, bei denen nach § 11 Absatz 4 Satz 1 Nummer 1 des Tiergesundheitsgesetzes von der Zulassung abgesehen wurde oder bei denen nach § 11 Absatz 4 Satz 1 Nummer 2 des Tiergesundheitsgesetzes eine vorläufige Zulassung erteilt wurde,
+2. kann Empfehlungen abgeben zur Durchführung von Impfungen mit immunologischen Tierarzneimitteln,
+
+a) die nach § 11 Absatz 1 Satz 2 des Tiergesundheitsgesetzes keiner Zulassung oder Genehmigung nach § 11 Absatz 1 Satz 1 des Tiergesundheitsgesetzes bedürfen,
+
+b) bei denen nach § 11 Absatz 4 Satz 1 Nummer 1 des Tiergesundheitsgesetzes von der Zulassung abgesehen wurde oder
+
+c) bei denen nach § 11 Absatz 4 Satz 1 Nummer 2 des Tiergesundheitsgesetzes eine vorläufige Zulassung erteilt wurde,
 
 3. prüft und bewertet Fragen im Zusammenhang mit Impfungen von Tieren, insbesondere zu Kreuzimmunitäten, und
 
 4. berät die Bundesregierung zu Fragen im Zusammenhang mit Impfungen von Tieren.
 
+Die Aufgaben nach Satz 1 sind auf die Tierarten Einhufer, Rinder, kleine Wiederkäuer, Schweine, Hunde, Katzen, Geflügel und Fische beschränkt. Die Befassung mit weiteren Tierarten bedarf der Zustimmung des Bundesministeriums für Ernährung und Landwirtschaft (Bundesministerium). Die Kommission berücksichtigt bei der Erfüllung ihrer Aufgaben den Stand der Wissenschaft und Technik und hält ihre Empfehlungen auf diesem Stand.
+
 ### § 2 — Berufung der Mitglieder
+
+(1) Das Friedrich-Loeffler-Institut beruft acht Mitglieder und für jedes dieser Mitglieder jeweils ein stellvertretendes Mitglied aus dem gleichen Fachbereich wie das Mitglied in die Kommission. Soweit es zur sachgerechten Erledigung der Aufgaben nach § 1 Satz 1 erforderlich ist, können zusätzlich bis zu vier ordentliche Mitglieder und für jedes dieser Mitglieder jeweils ein stellvertretendes Mitglied aus dem gleichen Fachbereich wie das Mitglied berufen werden.
 
 (2) Als Mitglied oder stellvertretendes Mitglied im Sinne des Absatzes 1 Satz 1 oder 2 kann berufen werden, wer über die für die Tätigkeit in der Kommission erforderlichen Kenntnisse und Fähigkeiten verfügt. Die Sachkunde der Kommission soll die in § 1 Satz 2 genannten Tierarten und bei Erweiterung dieser um weitere Tierarten auch diese Tierarten umfassen. Das Friedrich-Loeffler-Institut macht die Namen der Mitglieder und stellvertretenden Mitglieder im Bundesanzeiger bekannt; es kann die Namen auf seiner Internetseite zusätzlich nachrichtlich veröffentlichen.
 
@@ -65,6 +75,8 @@ Auf Einladung der Kommission können nicht der Kommission angehörende Personen,
 
 ### § 9 — Geschäftsstelle
 
+(1) Die Kommission hat eine in Angelegenheiten der Kommission fachlich unabhängige Geschäftsstelle beim Friedrich-Loeffler-Institut.
+
 (2) Die Geschäftsstelle führt die laufenden Geschäfte der Kommission einschließlich der Vorbereitung der Sitzungen und der Vorbereitung, Weiterleitung und Bekanntmachung ihrer Beschlüsse und unterstützt die Kommission, die Arbeitskreise und die Berichterstatter bei der Wahrnehmung ihren Aufgaben.
 
 > (+++ § 9 Abs. 2: Zur Anwendung vgl. § 7 Abs. 2 Satz 2 +++)
@@ -102,6 +114,8 @@ Auf Einladung der Kommission können nicht der Kommission angehörende Personen,
 (2) Beschlüsse können auch im schriftlichen Verfahren gefasst werden, wenn innerhalb von zwei Wochen kein Mitglied widerspricht. Absatz 1 Satz 2 und 3 gilt entsprechend.
 
 (3) Überstimmte Mitglieder können verlangen, dass ein Minderheitsvotum bei der Veröffentlichung von Beschlüssen der Kommission mitveröffentlicht wird. Ein Minderheitsvotum ist zulässig, wenn das Mitglied die Stellungnahme als Ganzes ablehnt und der Gegenstand des Minderheitsvotums in die Beratung eingeführt worden ist. Das Minderheitsvotum ist zu begründen. Aus der Begründung muss sich ergeben, auf welchen Erwägungen die Ablehnung des Beschlusses beruht.
+
+(4) Mitglieder, deren Befangenheit zu besorgen ist, dürfen nicht an der Beschlussfassung und an den mit ihr zusammenhängenden Beratungen teilnehmen. Besorgnis der Befangenheit liegt vor, wenn ein Grund gegeben ist, der geeignet ist, Misstrauen gegen die Unparteilichkeit eines Mitgliedes zu rechtfertigen.
 
 (5) Hält sich ein Mitglied für befangen, unterrichtet es unverzüglich den Vorsitz. Über den Ausschluss wegen Befangenheit entscheiden die Mitglieder mit Ausnahme des Mitglieds, das sich für befangen erklärt hat.
 

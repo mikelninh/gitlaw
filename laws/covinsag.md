@@ -24,7 +24,17 @@
 
 3. sind Kreditgewährungen und Besicherungen im Aussetzungszeitraum nicht als sittenwidriger Beitrag zur Insolvenzverschleppung anzusehen;
 
-4. sind Rechtshandlungen, die dem anderen Teil eine Sicherung oder Befriedigung gewährt oder ermöglicht haben, die dieser in der Art und zu der Zeit beanspruchen konnte, in einem späteren Insolvenzverfahren nicht anfechtbar; dies gilt nicht, wenn dem anderen Teil bekannt war, dass die Sanierungs- und Finanzierungsbemühungen des Schuldners nicht zur Beseitigung einer eingetretenen Zahlungsunfähigkeit geeignet gewesen sind. Entsprechendes gilt für a)Leistungen an Erfüllungs statt oder erfüllungshalber;b)Zahlungen durch einen Dritten auf Anweisung des Schuldners;c)die Bestellung einer anderen als der ursprünglich vereinbarten Sicherheit, wenn diese nicht werthaltiger ist;d)die Verkürzung von Zahlungszielen;e)(weggefallen) Leistungen an Erfüllungs statt oder erfüllungshalber; Zahlungen durch einen Dritten auf Anweisung des Schuldners; die Bestellung einer anderen als der ursprünglich vereinbarten Sicherheit, wenn diese nicht werthaltiger ist; die Verkürzung von Zahlungszielen; (weggefallen)
+4. sind Rechtshandlungen, die dem anderen Teil eine Sicherung oder Befriedigung gewährt oder ermöglicht haben, die dieser in der Art und zu der Zeit beanspruchen konnte, in einem späteren Insolvenzverfahren nicht anfechtbar; dies gilt nicht, wenn dem anderen Teil bekannt war, dass die Sanierungs- und Finanzierungsbemühungen des Schuldners nicht zur Beseitigung einer eingetretenen Zahlungsunfähigkeit geeignet gewesen sind. Entsprechendes gilt für
+
+a) Leistungen an Erfüllungs statt oder erfüllungshalber;
+
+b) Zahlungen durch einen Dritten auf Anweisung des Schuldners;
+
+c) die Bestellung einer anderen als der ursprünglich vereinbarten Sicherheit, wenn diese nicht werthaltiger ist;
+
+d) die Verkürzung von Zahlungszielen;
+
+e) (weggefallen)
 
 5. gelten die bis zum 31. März 2022 erfolgten Zahlungen auf Forderungen aufgrund von bis zum 28. Februar 2021 gewährten Stundungen als nicht gläubigerbenachteiligend, sofern über das Vermögen des Schuldners ein Insolvenzverfahren bis zum Ablauf des 18. Februar 2021 noch nicht eröffnet worden ist.
 
@@ -58,6 +68,8 @@ Bei zwischen dem 28. März 2020 und dem 28. Juni 2020 gestellten Gläubigerinsol
 
 3. § 50 Absatz 2 Nummer 2 des Unternehmensstabilisierungs- und -restrukturierungsgesetzes genannten Zeitraums von sechs Monaten
 
+ein Zeitraum von vier Monaten. Satz 1 gilt auch, wenn vor dem 9. November 2022 eine Überschuldung nach § 19 Absatz 2 Satz 1 der Insolvenzordnung vorlag, es sei denn, dass der für eine rechtzeitige Antragstellung maßgebliche Zeitpunkt nach § 15a Absatz 1 Satz 1 und 2 der Insolvenzordnung bereits verstrichen ist.
+
 ### § 4a — Höchstfrist für die Antragstellung bei Überschuldung
 
 In dem Zeitraum vom 9. November 2022 bis einschließlich 31. Dezember 2023 tritt an die Stelle des in § 15a Absatz 1 Satz 2 der Insolvenzordnung genannten Zeitraums von sechs Wochen ein Zeitraum von acht Wochen.
@@ -73,6 +85,8 @@ In dem Zeitraum vom 9. November 2022 bis einschließlich 31. Dezember 2023 tritt
 2. der Schuldner in dem letzten vor dem 1. Januar 2020 abgeschlossenen Geschäftsjahr ein positives Ergebnis aus der gewöhnlichen Geschäftstätigkeit erwirtschaftet hat und
 
 3. der Umsatz aus der gewöhnlichen Geschäftstätigkeit im Kalenderjahr 2020 im Vergleich zum Vorjahr um mehr als 30 Prozent eingebrochen ist.
+
+Satz 1 gilt entsprechend, wenn die nach Satz 1 Nummer 2 und 3 zu bescheinigenden Voraussetzungen zwar nicht oder nicht vollständig vorliegen, aus der Bescheinigung jedoch hervorgeht, dass aufgrund von Besonderheiten, die im Schuldner oder in der Branche, der er angehört, begründet sind oder aufgrund sonstiger Umstände oder Verhältnisse, dennoch davon ausgegangen werden kann, dass die Insolvenzreife auf die COVID-19-Pandemie zurückzuführen ist.
 
 (3) Die Insolvenzreife gilt auch als auf die COVID-19-Pandemie zurückführbar, wenn der Schuldner im Eröffnungsantrag darlegt, dass keine Verbindlichkeiten bestehen, die am 31. Dezember 2019 bereits fällig und zu diesem Zeitpunkt noch nicht bestritten waren. Die Erklärung zur Richtigkeit und Vollständigkeit der Angaben nach § 13 Absatz 1 Satz 7 der Insolvenzordnung muss sich auch auf die Angaben nach Satz 1 beziehen.
 
@@ -99,6 +113,8 @@ Die Zahlungsunfähigkeit eines Schuldners steht der Anwendung des § 270b der In
 2. der Schuldner in dem letzten, vor dem 1. Januar 2020 abgeschlossenen Geschäftsjahr ein positives Ergebnis aus der gewöhnlichen Geschäftstätigkeit erwirtschaftet hat und
 
 3. der Umsatz aus der gewöhnlichen Geschäftstätigkeit im Kalenderjahr 2020 im Vergleich zum Vorjahr um mehr als 30 Prozent eingebrochen ist.
+
+Satz 1 gilt entsprechend, wenn die nach Satz 1 Nummer 2 und 3 zu bescheinigenden Voraussetzungen zwar nicht oder nicht vollständig vorliegen, aus der Bescheinigung jedoch hervorgeht, dass aufgrund von Besonderheiten, die im Schuldner oder in der Branche, der er angehört, begründet sind oder aufgrund sonstiger Umstände oder Verhältnisse, dennoch davon ausgegangen werden kann, dass die Zahlungsunfähigkeit auf die COVID-19-Pandemie zurückzuführen ist. § 5 Absatz 7 gilt entsprechend.
 
 ### § 7 — Sicherstellung der Gläubigergleichbehandlung bei Stützungsmaßnahmen anlässlich der COVID-19-Pandemie
 

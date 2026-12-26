@@ -1,5 +1,4 @@
-# Gesetz zu dem Europäischen Übereinkommen vom 30. September 1957 über die
-internationale Beförderung gefährlicher Güter auf der Straße (ADR)
+# Gesetz zu dem Europäischen Übereinkommen vom 30. September 1957 über die internationale Beförderung gefährlicher Güter auf der Straße (ADR)
 
 **Abkürzung:** ADRG
 **Ausfertigungsdatum:** 1969-08-18

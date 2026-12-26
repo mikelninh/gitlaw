@@ -1,6 +1,4 @@
-# Verordnung zur Zugänglichmachung von Dokumenten für blinde und
-sehbehinderte Menschen im Verwaltungsverfahren nach dem
-Behindertengleichstellungsgesetz
+# Verordnung zur Zugänglichmachung von Dokumenten für blinde und sehbehinderte Menschen im Verwaltungsverfahren nach dem Behindertengleichstellungsgesetz
 
 **Abkürzung:** VBD
 **Ausfertigungsdatum:** 2002-07-17

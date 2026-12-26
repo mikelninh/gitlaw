@@ -1,5 +1,4 @@
-# Verordnung über die Ausbildungsförderung für die Teilnahme an Vorkursen
-zur Vorbereitung des Besuchs von Kollegs und Hochschulen
+# Verordnung über die Ausbildungsförderung für die Teilnahme an Vorkursen zur Vorbereitung des Besuchs von Kollegs und Hochschulen
 
 **Abkürzung:** AfögVorkHSV
 **Ausfertigungsdatum:** 1971-09-06
@@ -17,6 +16,8 @@ Auf Grund des § 2 Abs. 2 des Ausbildungsförderungsgesetzes vom 19. September 1
 1. zu einem Kolleg oder
 
 2. zu einer Hochschule
+
+ermöglichen oder in geeigneter Weise vorbereiten. Werden Vorkurse nach Nummer 2 in Volkshochschulen durchgeführt, müssen sie von den anderen Lehrveranstaltungen organisatorisch getrennt sein.
 
 (2) Ausbildungsförderung wird nur geleistet, wenn die Ausbildung an einer öffentlichen oder an einer durch die zuständige Landesbehörde staatlich anerkannten oder genehmigten Einrichtung durchgeführt wird. Dasselbe gilt, wenn die zuständige Landesbehörde anerkennt, daß der Besuch der Einrichtung dem Besuch der in Satz 1 bezeichneten Einrichtungen gleichwertig ist.
 

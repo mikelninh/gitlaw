@@ -2,7 +2,7 @@
 
 **Abkürzung:** StrlSchG
 **Ausfertigungsdatum:** 2017-06-27
-**Stand:** Zuletzt geändert durch Art. 4 G v. 23.10.2024 I Nr. 324
+**Stand:** Zuletzt geändert durch Art. 12 Abs. 4 G v. 22.10.2026 I Nr. 318
 
 ---
 
@@ -64,6 +64,8 @@
 
 5. einer Einsatzkraft während ihres Einsatzes in einer Notfallexpositionssituation oder einer anderen Gefahrenlage.
 
+Einem Beschäftigungsverhältnis gleich steht ein Ausbildungsverhältnis oder eine freiwillige oder ehrenamtliche Ausübung vergleichbarer Handlungen.
+
 (8) Medizinische Exposition ist die Exposition
 
 1. eines Patienten oder einer asymptomatischen Person, an dem oder der im Rahmen seiner oder ihrer medizinischen oder zahnmedizinischen Untersuchung oder Behandlung, die seiner oder ihrer Gesundheit zugutekommen soll, radioaktive Stoffe oder ionisierende Strahlung angewendet werden,
@@ -86,6 +88,8 @@
 
 4. Stoffen, mit deren Hilfe in einer geeigneten Anlage eine sich selbst tragende Kettenreaktion aufrechterhalten werden kann und die in einer durch die Bundesregierung mit Zustimmung des Bundesrates erlassenen Rechtsverordnung bestimmt werden.
 
+Der Ausdruck „mit den Isotopen 235 und 233 angereichertem Uran“ bedeutet Uran, das die Isotope 235 oder 233 oder diese beiden Isotope in einer solchen Menge enthält, dass die Summe der Mengen dieser beiden Isotope größer ist als die Menge des Isotops 238 multipliziert mit dem in der Natur auftretenden Verhältnis des Isotops 235 zum Isotop 238.
+
 (2) Die Aktivität oder spezifische Aktivität eines Stoffes kann im Sinne des Absatzes 1 Satz 1 außer Acht gelassen werden, wenn dieser nach diesem Gesetz oder einer auf Grund dieses Gesetzes durch die Bundesregierung mit Zustimmung des Bundesrates erlassenen Rechtsverordnung
 
 1. festgelegte Freigrenzen unterschreitet,
@@ -93,6 +97,8 @@
 2. soweit es sich um einen im Rahmen einer genehmigungspflichtigen Tätigkeit nach diesem Gesetz, dem Atomgesetz oder nach einer auf Grund eines dieser Gesetze erlassenen Rechtsverordnung anfallenden Stoff handelt, festgelegte Freigabewerte unterschreitet und der Stoff freigegeben worden ist,
 
 3. soweit es sich um einen Stoff natürlichen Ursprungs handelt, der nicht auf Grund seiner Radioaktivität, als Kernbrennstoff oder zur Erzeugung von Kernbrennstoff genutzt wird, nicht der Überwachung nach dem Atomgesetz, nach diesem Gesetz oder einer auf Grund dieses Gesetzes mit Zustimmung des Bundesrates erlassenen Rechtsverordnung unterliegt.
+
+Abweichend von Satz 1 kann eine auf Grund dieses Gesetzes erlassene Rechtsverordnung, die von der Bundesregierung mit Zustimmung des Bundesrates erlassen wird, für die Verwendung von Stoffen am Menschen oder für den zweckgerichteten Zusatz von Stoffen bei der Herstellung von Arzneimitteln, Medizinprodukten, Pflanzenschutzmitteln, Schädlingsbekämpfungsmitteln, Stoffen nach § 2 Satz 1 Nummer 1 bis 8 des Düngegesetzes oder Konsumgütern oder deren Aktivierung festlegen, in welchen Fällen die Aktivität oder spezifische Aktivität eines Stoffes nicht außer Acht gelassen werden kann.
 
 (3) Für die Anwendung von Genehmigungsvorschriften nach diesem Gesetz oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen gelten Stoffe, in denen der Anteil der Isotope Uran 233, Uran 235, Plutonium 239 und Plutonium 241 insgesamt 15 Gramm oder die Konzentration der genannten Isotope 15 Gramm pro 100 Kilogramm nicht überschreitet, als sonstige radioaktive Stoffe. Satz 1 gilt nicht für verfestigte hochradioaktive Spaltproduktlösungen aus der Aufarbeitung von Kernbrennstoffen.
 
@@ -122,9 +128,19 @@
 
 9. der Zusatz radioaktiver Stoffe bei der Herstellung von Konsumgütern, von Arzneimitteln im Sinne des Arzneimittelgesetzes, von Pflanzenschutzmitteln im Sinne des Pflanzenschutzgesetzes, von Schädlingsbekämpfungsmitteln und von Stoffen nach § 2 Satz 1 Nummer 1 bis 8 des Düngegesetzes sowie die Aktivierung der vorgenannten Produkte und
 
-10. Handlungen, die, ohne unter die Nummern 1 bis 9 zu fallen, bei natürlich vorkommender Radioaktivität die Exposition oder Kontamination erhöhen können, a)soweit sie im Zusammenhang mit dem Aufsuchen, der Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung und sonstigen Verwendung von Materialien durchgeführt werden,b)soweit sie im Zusammenhang mit Materialien durchgeführt werden, die bei betrieblichen Abläufen anfallen, soweit diese Handlungen nicht bereits unter Buchstabe a fallen,c)soweit sie im Zusammenhang mit der Verwertung oder Beseitigung von Materialien durchgeführt werden, die durch Handlungen nach Buchstaben a oder b anfallen,d)soweit in ihrer Folge natürliche terrestrische Strahlungsquellen einwirken, ausgenommen die Exposition durch Radon, das aus dem Boden in die freie Atmosphäre austritt oder aus dem geogenen Untergrund herrührt und in Aufenthaltsräume eintritt, und soweit diese Handlungen nicht bereits unter die Buchstaben a bis c fallen und nicht zu einem unter Buchstabe a genannten Zweck erfolgen, oder soweit sie im Zusammenhang mit dem Aufsuchen, der Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung und sonstigen Verwendung von Materialien durchgeführt werden, soweit sie im Zusammenhang mit Materialien durchgeführt werden, die bei betrieblichen Abläufen anfallen, soweit diese Handlungen nicht bereits unter Buchstabe a fallen, soweit sie im Zusammenhang mit der Verwertung oder Beseitigung von Materialien durchgeführt werden, die durch Handlungen nach Buchstaben a oder b anfallen, soweit in ihrer Folge natürliche terrestrische Strahlungsquellen einwirken, ausgenommen die Exposition durch Radon, das aus dem Boden in die freie Atmosphäre austritt oder aus dem geogenen Untergrund herrührt und in Aufenthaltsräume eintritt, und soweit diese Handlungen nicht bereits unter die Buchstaben a bis c fallen und nicht zu einem unter Buchstabe a genannten Zweck erfolgen, oder
+10. Handlungen, die, ohne unter die Nummern 1 bis 9 zu fallen, bei natürlich vorkommender Radioaktivität die Exposition oder Kontamination erhöhen können,
+
+a) soweit sie im Zusammenhang mit dem Aufsuchen, der Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung und sonstigen Verwendung von Materialien durchgeführt werden,
+
+b) soweit sie im Zusammenhang mit Materialien durchgeführt werden, die bei betrieblichen Abläufen anfallen, soweit diese Handlungen nicht bereits unter Buchstabe a fallen,
+
+c) soweit sie im Zusammenhang mit der Verwertung oder Beseitigung von Materialien durchgeführt werden, die durch Handlungen nach Buchstaben a oder b anfallen,
+
+d) soweit in ihrer Folge natürliche terrestrische Strahlungsquellen einwirken, ausgenommen die Exposition durch Radon, das aus dem Boden in die freie Atmosphäre austritt oder aus dem geogenen Untergrund herrührt und in Aufenthaltsräume eintritt, und soweit diese Handlungen nicht bereits unter die Buchstaben a bis c fallen und nicht zu einem unter Buchstabe a genannten Zweck erfolgen, oder
 
 11. der Betrieb von Luft- und Raumfahrzeugen im Zusammenhang mit der Berufsausübung des fliegenden und raumfahrenden Personals.
+
+Zu den Tätigkeiten nach Satz 1 Nummer 1 bis 10 zählen auch die Beschäftigung von Personen, die diese Tätigkeit für Dritte ausüben, sowie sonstige Handlungen, die im Zusammenhang mit diesen Tätigkeiten die Exposition oder Kontamination erhöhen können. Nicht als Tätigkeit im Sinne von Satz 1 Nummer 10 gilt die landwirtschaftliche, forstwirtschaftliche und bautechnische Bearbeitung der Erdoberfläche, soweit diese Handlungen nicht zum Zweck der Entfernung von Kontaminationen nach § 64 Absatz 1 erfolgen.
 
 (2) Tätigkeitsart ist die Gesamtheit von Tätigkeiten, die unter dem Aspekt des Grundsatzes der Rechtfertigung wesentlich gleich zu beurteilen sind.
 
@@ -156,11 +172,15 @@
 
 3. eine Organ-Äquivalentdosis für die Haut, gemittelt über jede beliebige Hautfläche von 1 Quadratzentimeter unabhängig von der exponierten Fläche, von 50 Millisievert im Kalenderjahr überschreitet.
 
+Berufliche Expositionen aus Notfallexpositionssituationen werden dabei nicht berücksichtigt. Eine Person, die eine berufliche Exposition ausschließlich in einer Notfallexpositionssituation oder einer anderen Gefahrenlage erhält, ist keine beruflich exponierte Person.
+
 (8) Bestrahlungsvorrichtung: Gerät mit Abschirmung, das umschlossene radioaktive Stoffe enthält oder Bestandteil einer Anlage zur Spaltung von Kernbrennstoffen ist und das zeitweise durch Öffnen der Abschirmung oder Ausfahren dieser radioaktiven Stoffe ionisierende Strahlung aussendet,
 
 1. die im Zusammenhang mit der Anwendung am Menschen oder der Anwendung am Tier in der Tierheilkunde verwendet wird oder
 
 2. mit der zu anderen Zwecken eine Wirkung in den zu bestrahlenden Objekten hervorgerufen werden soll, wenn die Aktivität der radioaktiven Stoffe 20 Terabecquerel überschreitet.
+
+Eine Bestrahlungsvorrichtung umfasst im Zusammenhang mit der Anwendung am Menschen auch Anwendungsgeräte, Zusatzgeräte und Zubehör, die erforderliche Software sowie die Vorrichtungen zur Befundung einer Untersuchung oder zur Überprüfung und Beurteilung der Ergebnisse einer Behandlung.
 
 (9) Betrieb einer Röntgeneinrichtung: Eigenverantwortliches Verwenden oder Bereithalten einer Röntgeneinrichtung zur Erzeugung von Röntgenstrahlung. Nicht zum Betrieb gehört die Erzeugung von Röntgenstrahlung im Zusammenhang mit der geschäftsmäßigen Prüfung, Erprobung, Wartung oder Instandsetzung der Röntgeneinrichtung. Röntgeneinrichtungen werden ferner nicht betrieben, soweit sie im Bereich der Bundeswehr oder des Zivilschutzes ausschließlich für den Einsatzfall geprüft, erprobt, gewartet, instand gesetzt oder bereitgehalten werden.
 
@@ -226,6 +246,8 @@
 
 2. die oder das zum Zweck der Erzeugung von Röntgenstrahlung betrieben wird.
 
+Eine Röntgeneinrichtung umfasst auch Anwendungsgeräte, Zusatzgeräte und Zubehör, die erforderliche Software sowie Vorrichtungen zur medizinischen Befundung.
+
 (31) Röntgenstrahler: Bestandteil einer Röntgeneinrichtung, der aus einer Röntgenröhre und einem Röhrenschutzgehäuse besteht und bei einem Eintankgerät auch die Hochspannungserzeugung umfasst.
 
 (32) Rückstände: Materialien, die in den in Anlage 1 genannten industriellen und bergbaulichen Prozessen anfallen und die dort genannten Voraussetzungen erfüllen.
@@ -248,7 +270,11 @@
 
 (39) Umgang:
 
-1. die Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung, sonstige Verwendung und Beseitigung von a)künstlich erzeugten radioaktiven Stoffen undb)natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen, künstlich erzeugten radioaktiven Stoffen und natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen,
+1. die Gewinnung, Erzeugung, Lagerung, Bearbeitung, Verarbeitung, sonstige Verwendung und Beseitigung von
+
+a) künstlich erzeugten radioaktiven Stoffen und
+
+b) natürlich vorkommenden radioaktiven Stoffen auf Grund ihrer Radioaktivität, zur Nutzung als Kernbrennstoff oder zur Erzeugung von Kernbrennstoffen,
 
 2. der Betrieb von Bestrahlungsvorrichtungen und
 
@@ -259,6 +285,8 @@
 1. der Zusatz künstlich erzeugter Radionuklide dazu führt, dass deren spezifische Aktivität im Produkt 500 Mikrobecquerel je Gramm überschreitet, oder
 
 2. der Zusatz natürlich vorkommender Radionuklide dazu führt, dass deren spezifische Aktivität im Produkt ein Fünftel der Freigrenzen, die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegt sind, überschreitet.
+
+Es ist unerheblich, ob der Zusatz auf Grund der Radioaktivität oder auf Grund anderer Eigenschaften erfolgt.
 
 ## Kapitel 1: Strahlenschutzgrundsätze
 
@@ -304,7 +332,7 @@ Wer eine Tätigkeit plant, ausübt oder ausüben lässt, ist verpflichtet, dafü
 
 (1) Wer eine Anlage zur Erzeugung ionisierender Strahlung der folgenden Art errichtet, bedarf der Genehmigung:
 
-1. Beschleuniger- oder Plasmaanlage, in der je Sekunde mehr als 1012 Neutronen erzeugt werden können,
+1. Beschleuniger- oder Plasmaanlage, in der je Sekunde mehr als 10¹² Neutronen erzeugt werden können,
 
 2. Elektronenbeschleuniger mit einer Endenergie der Elektronen von mehr als 10 Megaelektronenvolt, sofern die mittlere Strahlleistung 1 Kilowatt übersteigen kann,
 
@@ -331,6 +359,8 @@ Wer eine Tätigkeit plant, ausübt oder ausüben lässt, ist verpflichtet, dafü
 5. der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist,
 
 6. es sich nicht um eine nicht gerechtfertigte Tätigkeitsart nach einer Rechtsverordnung nach § 6 Absatz 3 handelt oder wenn unter Berücksichtigung eines nach § 7 Absatz 2 veröffentlichten Berichts keine erheblichen Zweifel an der Rechtfertigung der Tätigkeitsart bestehen.
+
+Satz 1 Nummer 2 ist nicht anzuwenden, wenn eine der in Satz 1 Nummer 1 genannten Personen die erforderliche Fachkunde im Strahlenschutz besitzt und die Anlage entsprechend der Genehmigung errichten oder errichten lassen kann.
 
 (2) Leitet die zuständige Behörde ein Verfahren zur Prüfung der Rechtfertigung nach § 7 ein, so setzt sie das Verfahren zur Erteilung der Genehmigung für die Dauer des Verfahrens zur Prüfung der Rechtfertigung aus.
 
@@ -366,6 +396,8 @@ Wer eine Tätigkeit plant, ausübt oder ausüben lässt, ist verpflichtet, dafü
 
 2. wenn die Voraussetzungen für alle Genehmigungen erfüllt sind.
 
+Satz 1 gilt entsprechend für Tätigkeiten, die sowohl genehmigungsbedürftig als auch anzeigebedürftig nach diesem Gesetz sind, wenn die mit der Anzeige einzureichenden Unterlagen im Genehmigungsverfahren vorgelegt werden und kein Grund für die Untersagung der anzeigebedürftigen Tätigkeit vorliegt. Bei wesentlichen Änderungen gelten die Sätze 1 und 2 entsprechend.
+
 ### § 13 — Allgemeine Voraussetzungen für die Erteilung der Genehmigung; Aussetzung des Genehmigungsverfahrens
 
 (1) Die zuständige Behörde hat eine Genehmigung für Tätigkeiten nach § 12 Absatz 1 zu erteilen, wenn
@@ -380,7 +412,11 @@ Wer eine Tätigkeit plant, ausübt oder ausüben lässt, ist verpflichtet, dafü
 
 5. keine Tatsachen vorliegen, aus denen sich Bedenken ergeben, ob das für die sichere Ausführung der Tätigkeit notwendige Personal vorhanden ist,
 
-6. gewährleistet ist, dass die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, a)die, bei einer Tätigkeit nach § 12 Absatz 1 Nummer 1 bis 3, nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, oderb)die, bei einer Tätigkeit nach § 12 Absatz 1 Nummer 4 oder 5, nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, die, bei einer Tätigkeit nach § 12 Absatz 1 Nummer 1 bis 3, nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, oder die, bei einer Tätigkeit nach § 12 Absatz 1 Nummer 4 oder 5, nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+6. gewährleistet ist, dass die Ausrüstungen vorhanden und die Maßnahmen getroffen sind,
+
+a) die, bei einer Tätigkeit nach § 12 Absatz 1 Nummer 1 bis 3, nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, oder
+
+b) die, bei einer Tätigkeit nach § 12 Absatz 1 Nummer 4 oder 5, nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
 
 7. es sich nicht um eine nicht gerechtfertigte Tätigkeitsart nach einer Rechtsverordnung nach § 6 Absatz 3 handelt oder wenn unter Berücksichtigung eines nach § 7 Absatz 2 veröffentlichten Berichts keine erheblichen Zweifel an der Rechtfertigung der Tätigkeitsart bestehen sowie
 
@@ -404,13 +440,27 @@ Wer eine Tätigkeit plant, ausübt oder ausüben lässt, ist verpflichtet, dafü
 
 1. der Antragsteller oder der von ihm bestellte Strahlenschutzbeauftragte als Arzt oder Zahnarzt approbiert oder ihm die vorübergehende Ausübung des ärztlichen oder zahnärztlichen Berufs erlaubt ist,
 
-2. gewährleistet ist, dass a)bei einer Behandlung mit radioaktiven Stoffen oder ionisierender Strahlung, der ein individueller Bestrahlungsplan zugrunde liegt, ein Medizinphysik-Experte zur engen Mitarbeit nach der Rechtsverordnung nach § 86 Satz 2 Nummer 10 hinzugezogen werden kann,b)bei einer Behandlung mit radioaktiven Stoffen oder ionisierender Strahlung, der kein individueller Bestrahlungsplan zugrunde liegt (standardisierte Behandlung), und bei einer Untersuchung mit radioaktiven Stoffen oder ionisierender Strahlung, die mit einer erheblichen Exposition der untersuchten Person verbunden sein kann, ein Medizinphysik-Experte zur Mitarbeit nach der Rechtsverordnung nach § 86 Satz 2 Nummer 10 hinzugezogen werden kann,c)bei allen weiteren Anwendungen mit ionisierender Strahlung oder radioaktiven Stoffen am Menschen sichergestellt ist, dass ein Medizinphysik-Experte zur Beratung hinzugezogen werden kann, soweit es die jeweilige Anwendung erfordert, bei einer Behandlung mit radioaktiven Stoffen oder ionisierender Strahlung, der ein individueller Bestrahlungsplan zugrunde liegt, ein Medizinphysik-Experte zur engen Mitarbeit nach der Rechtsverordnung nach § 86 Satz 2 Nummer 10 hinzugezogen werden kann, bei einer Behandlung mit radioaktiven Stoffen oder ionisierender Strahlung, der kein individueller Bestrahlungsplan zugrunde liegt (standardisierte Behandlung), und bei einer Untersuchung mit radioaktiven Stoffen oder ionisierender Strahlung, die mit einer erheblichen Exposition der untersuchten Person verbunden sein kann, ein Medizinphysik-Experte zur Mitarbeit nach der Rechtsverordnung nach § 86 Satz 2 Nummer 10 hinzugezogen werden kann, bei allen weiteren Anwendungen mit ionisierender Strahlung oder radioaktiven Stoffen am Menschen sichergestellt ist, dass ein Medizinphysik-Experte zur Beratung hinzugezogen werden kann, soweit es die jeweilige Anwendung erfordert,
+2. gewährleistet ist, dass
 
-3. gewährleistet ist, dass a)bei einer Behandlung nach Nummer 2 Buchstabe a Medizinphysik-Experten in ausreichender Anzahl als weitere Strahlenschutzbeauftragte bestellt sind,b)bei einer Behandlung oder Untersuchung nach Nummer 2 Buchstabe b ein Medizinphysik-Experte als weiterer Strahlenschutzbeauftragter bestellt ist, sofern dies aus organisatorischen oder strahlenschutzfachlichen Gründen geboten ist, bei einer Behandlung nach Nummer 2 Buchstabe a Medizinphysik-Experten in ausreichender Anzahl als weitere Strahlenschutzbeauftragte bestellt sind, bei einer Behandlung oder Untersuchung nach Nummer 2 Buchstabe b ein Medizinphysik-Experte als weiterer Strahlenschutzbeauftragter bestellt ist, sofern dies aus organisatorischen oder strahlenschutzfachlichen Gründen geboten ist,
+a) bei einer Behandlung mit radioaktiven Stoffen oder ionisierender Strahlung, der ein individueller Bestrahlungsplan zugrunde liegt, ein Medizinphysik-Experte zur engen Mitarbeit nach der Rechtsverordnung nach § 86 Satz 2 Nummer 10 hinzugezogen werden kann,
+
+b) bei einer Behandlung mit radioaktiven Stoffen oder ionisierender Strahlung, der kein individueller Bestrahlungsplan zugrunde liegt (standardisierte Behandlung), und bei einer Untersuchung mit radioaktiven Stoffen oder ionisierender Strahlung, die mit einer erheblichen Exposition der untersuchten Person verbunden sein kann, ein Medizinphysik-Experte zur Mitarbeit nach der Rechtsverordnung nach § 86 Satz 2 Nummer 10 hinzugezogen werden kann,
+
+c) bei allen weiteren Anwendungen mit ionisierender Strahlung oder radioaktiven Stoffen am Menschen sichergestellt ist, dass ein Medizinphysik-Experte zur Beratung hinzugezogen werden kann, soweit es die jeweilige Anwendung erfordert,
+
+3. gewährleistet ist, dass
+
+a) bei einer Behandlung nach Nummer 2 Buchstabe a Medizinphysik-Experten in ausreichender Anzahl als weitere Strahlenschutzbeauftragte bestellt sind,
+
+b) bei einer Behandlung oder Untersuchung nach Nummer 2 Buchstabe b ein Medizinphysik-Experte als weiterer Strahlenschutzbeauftragter bestellt ist, sofern dies aus organisatorischen oder strahlenschutzfachlichen Gründen geboten ist,
 
 4. gewährleistet ist, dass das für die sichere Ausführung der Tätigkeit notwendige Personal in ausreichender Anzahl zur Verfügung steht,
 
-5. gewährleistet ist, dass die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die erforderlich sind, damit die für die Anwendung erforderliche Qualität a)bei Untersuchungen mit möglichst geringer Exposition erreicht wird,b)bei Behandlungen mit der für die vorgesehenen Zwecke erforderlichen Dosisverteilung erreicht wird. bei Untersuchungen mit möglichst geringer Exposition erreicht wird, bei Behandlungen mit der für die vorgesehenen Zwecke erforderlichen Dosisverteilung erreicht wird.
+5. gewährleistet ist, dass die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die erforderlich sind, damit die für die Anwendung erforderliche Qualität
+
+a) bei Untersuchungen mit möglichst geringer Exposition erreicht wird,
+
+b) bei Behandlungen mit der für die vorgesehenen Zwecke erforderlichen Dosisverteilung erreicht wird.
 
 (2) Die Genehmigung für eine Tätigkeit nach § 12 Absatz 1 Nummer 4 zur Teleradiologie wird nur erteilt, wenn neben dem Vorliegen der Voraussetzungen des Absatzes 1 und des § 13 Absatz 1
 
@@ -420,13 +470,23 @@ Wer eine Tätigkeit plant, ausübt oder ausüben lässt, ist verpflichtet, dafü
 
 3. gewährleistet ist, dass am Ort der technischen Durchführung ein Arzt mit den erforderlichen Kenntnissen im Strahlenschutz anwesend ist,
 
-4. ein Gesamtkonzept für den teleradiologischen Betrieb vorliegt, das a)die erforderliche Verfügbarkeit des Teleradiologiesystems gewährleistet,b)eine im Einzelfall erforderliche persönliche Anwesenheit des Teleradiologen am Ort der technischen Durchführung innerhalb eines für eine Notfallversorgung erforderlichen Zeitraums ermöglicht; in begründeten Fällen kann auch ein anderer Arzt persönlich anwesend sein, der die erforderliche Fachkunde im Strahlenschutz besitzt,c)eine regelmäßige und enge Einbindung des Teleradiologen in den klinischen Betrieb des Strahlenschutzverantwortlichen gewährleistet. die erforderliche Verfügbarkeit des Teleradiologiesystems gewährleistet, eine im Einzelfall erforderliche persönliche Anwesenheit des Teleradiologen am Ort der technischen Durchführung innerhalb eines für eine Notfallversorgung erforderlichen Zeitraums ermöglicht; in begründeten Fällen kann auch ein anderer Arzt persönlich anwesend sein, der die erforderliche Fachkunde im Strahlenschutz besitzt, eine regelmäßige und enge Einbindung des Teleradiologen in den klinischen Betrieb des Strahlenschutzverantwortlichen gewährleistet.
+4. ein Gesamtkonzept für den teleradiologischen Betrieb vorliegt, das
+
+a) die erforderliche Verfügbarkeit des Teleradiologiesystems gewährleistet,
+
+b) eine im Einzelfall erforderliche persönliche Anwesenheit des Teleradiologen am Ort der technischen Durchführung innerhalb eines für eine Notfallversorgung erforderlichen Zeitraums ermöglicht; in begründeten Fällen kann auch ein anderer Arzt persönlich anwesend sein, der die erforderliche Fachkunde im Strahlenschutz besitzt,
+
+c) eine regelmäßige und enge Einbindung des Teleradiologen in den klinischen Betrieb des Strahlenschutzverantwortlichen gewährleistet.
+
+Die Genehmigung für den Betrieb einer Röntgeneinrichtung zur Teleradiologie wird auf den Nacht-, Wochenend- und Feiertagsdienst beschränkt. Sie kann über den Nacht-, Wochenend- und Feiertagsdienst hinaus erteilt werden, wenn ein Bedürfnis im Hinblick auf die Patientenversorgung besteht. Die Genehmigung nach Satz 3 wird auf längstens fünf Jahre befristet.
 
 (3) Die Genehmigung für eine Tätigkeit nach § 12 Absatz 1 Nummer 3 und 4 im Zusammenhang mit der Früherkennung wird nur erteilt, wenn neben dem Vorliegen der jeweiligen Voraussetzungen des § 13 sowie des Absatzes 1
 
 1. die Früherkennung nach § 84 Absatz 1 oder 4 zulässig ist und
 
 2. die Einhaltung derjenigen Maßnahmen gewährleistet ist, die unter Berücksichtigung der Erfordernisse der medizinischen Wissenschaft erforderlich sind, damit bei der Früherkennung die erforderliche Qualität mit möglichst geringer Exposition erreicht wird.
+
+Die Genehmigung wird auf längstens fünf Jahre befristet.
 
 ### § 15 — Besondere Voraussetzungen bei Tätigkeiten im Zusammenhang mit der Anwendung am Tier in der Tierheilkunde
 
@@ -447,6 +507,8 @@ Einem Genehmigungsantrag für eine Tätigkeit nach § 12 Absatz 1 sind die zur P
 3. eine Laseranlage, bei deren Betrieb die Ortsdosisleistung von 10 Mikrosievert durch Stunde im Abstand von 0,1 Metern von der berührbaren Oberfläche nicht überschritten wird, oder
 
 4. eine nach § 45 Absatz 1 Nummer 7 bauartzugelassene Vollschutzanlage.
+
+Nach Ablauf dieser Frist darf der Anzeigende die Anlage zur Erzeugung ionisierender Strahlung betreiben, es sei denn, die zuständige Behörde hat das Verfahren nach § 18 Absatz 2 ausgesetzt oder den Betrieb untersagt. Abweichend von Satz 1 bedarf einer Genehmigung nach § 12 Absatz 1 Nummer 1, wer beabsichtigt, eine der in Satz 1 genannten Anlagen zur Erzeugung ionisierender Strahlung im Zusammenhang mit der Anwendung am Menschen zu betreiben.
 
 (2) Der Anzeige nach Absatz 1 Satz 1 Nummer 1, 2 oder 3 sind die folgenden Unterlagen beizufügen:
 
@@ -492,9 +554,21 @@ Einem Genehmigungsantrag für eine Tätigkeit nach § 12 Absatz 1 sind die zur P
 
 (1) Wer beabsichtigt,
 
-1. eine Röntgeneinrichtung zu betreiben, a)deren Röntgenstrahler nach § 45 Absatz 1 Nummer 2 bauartzugelassen ist,b)deren Herstellung und erstmaliges Inverkehrbringen unter den Anwendungsbereich des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung fällt,c)deren Herstellung und Inverkehrbringen unter den Anwendungsbereich der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die zuletzt durch die Verordnung (EU) 2024/568 (ABl. L, 2024/568, 14.2.2024) geändert worden ist, in der jeweils geltenden Fassung fällt,d)die nach den Vorschriften des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung erstmalig in Verkehr gebracht worden ist und nicht im Zusammenhang mit medizinischen Expositionen eingesetzt wird odere)die nach den Vorschriften der Verordnung (EU) 2017/745 in Verkehr gebracht worden ist und nicht im Zusammenhang mit medizinischen Expositionen eingesetzt wird, deren Röntgenstrahler nach § 45 Absatz 1 Nummer 2 bauartzugelassen ist, deren Herstellung und erstmaliges Inverkehrbringen unter den Anwendungsbereich des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung fällt, deren Herstellung und Inverkehrbringen unter den Anwendungsbereich der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die zuletzt durch die Verordnung (EU) 2024/568 (ABl. L, 2024/568, 14.2.2024) geändert worden ist, in der jeweils geltenden Fassung fällt, die nach den Vorschriften des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung erstmalig in Verkehr gebracht worden ist und nicht im Zusammenhang mit medizinischen Expositionen eingesetzt wird oder die nach den Vorschriften der Verordnung (EU) 2017/745 in Verkehr gebracht worden ist und nicht im Zusammenhang mit medizinischen Expositionen eingesetzt wird,
+1. eine Röntgeneinrichtung zu betreiben,
+
+a) deren Röntgenstrahler nach § 45 Absatz 1 Nummer 2 bauartzugelassen ist,
+
+b) deren Herstellung und erstmaliges Inverkehrbringen unter den Anwendungsbereich des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung fällt,
+
+c) deren Herstellung und Inverkehrbringen unter den Anwendungsbereich der Verordnung (EU) 2017/745 des Europäischen Parlaments und des Rates vom 5. April 2017 über Medizinprodukte, zur Änderung der Richtlinie 2001/83/EG, der Verordnung (EG) Nr. 178/2002 und der Verordnung (EG) Nr. 1223/2009 und zur Aufhebung der Richtlinien 90/385/EWG und 93/42/EWG des Rates (ABl. L 117 vom 5.5.2017, S. 1; L 117 vom 3.5.2019, S. 9; L 334 vom 27.12.2019, S. 165), die zuletzt durch die Verordnung (EU) 2024/568 (ABl. L, 2024/568, 14.2.2024) geändert worden ist, in der jeweils geltenden Fassung fällt,
+
+d) die nach den Vorschriften des Medizinproduktegesetzes in der bis einschließlich 25. Mai 2021 geltenden Fassung erstmalig in Verkehr gebracht worden ist und nicht im Zusammenhang mit medizinischen Expositionen eingesetzt wird oder
+
+e) die nach den Vorschriften der Verordnung (EU) 2017/745 in Verkehr gebracht worden ist und nicht im Zusammenhang mit medizinischen Expositionen eingesetzt wird,
 
 2. ein Basis-, Hoch- oder Vollschutzgerät oder eine Schulröntgeneinrichtung zu betreiben,
+
+hat dies der zuständigen Behörde spätestens zwei Wochen vor dem beabsichtigten Beginn schriftlich anzuzeigen, sofern der Betrieb nicht nach Absatz 2 der Genehmigungspflicht unterliegt. Nach Ablauf dieser Frist darf der Anzeigende die Röntgeneinrichtung betreiben, es sei denn, die zuständige Behörde hat das Verfahren nach § 20 Absatz 2 ausgesetzt oder den Betrieb untersagt.
 
 (2) Abweichend von Absatz 1 Satz 1 Nummer 1 bedarf einer Genehmigung nach § 12 Absatz 1 Nummer 4, wer eine Röntgeneinrichtung
 
@@ -514,7 +588,17 @@ Einem Genehmigungsantrag für eine Tätigkeit nach § 12 Absatz 1 sind die zur P
 
 (3) Der Anzeige nach Absatz 1 Satz 1 Nummer 1 sind die folgenden Unterlagen beizufügen:
 
-1. ein Abdruck der Bescheinigung eines behördlich bestimmten Sachverständigen nach § 172 einschließlich des Prüfberichtes, in der a)die Röntgeneinrichtung und der vorgesehene Betrieb beschrieben sind,b)festgestellt ist, dass der Röntgenstrahler bauartzugelassen oder die Röntgeneinrichtung als Medizinprodukt nach dem Medizinproduktegesetz in der bis einschließlich 25. Mai 2021 geltenden Fassung oder nach den Vorschriften der Verordnung (EU) 2017/745 gekennzeichnet ist,c)festgestellt ist, dass für den vorgesehenen Betrieb die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,d)bei einer Röntgeneinrichtung zur Anwendung von Röntgenstrahlung am Menschen festgestellt ist, dass die Voraussetzungen nach § 14 Absatz 1 Nummer 5 Buchstabe a vorliegen und die nach einer Rechtsverordnung nach § 86 Satz 2 Nummer 13 erforderliche Abnahmeprüfung durchgeführt wurde,e)bei einer Röntgeneinrichtung zur Untersuchung, deren Betrieb gemäß Absatz 2 Nummer 5 außerhalb eines Röntgenraums im Einzelfall zwingend erforderlich ist, festgestellt ist, dass besondere Vorkehrungen zum Schutz Dritter vor Röntgenstrahlung getroffen worden sind; die Röntgeneinrichtung und der vorgesehene Betrieb beschrieben sind, festgestellt ist, dass der Röntgenstrahler bauartzugelassen oder die Röntgeneinrichtung als Medizinprodukt nach dem Medizinproduktegesetz in der bis einschließlich 25. Mai 2021 geltenden Fassung oder nach den Vorschriften der Verordnung (EU) 2017/745 gekennzeichnet ist, festgestellt ist, dass für den vorgesehenen Betrieb die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, bei einer Röntgeneinrichtung zur Anwendung von Röntgenstrahlung am Menschen festgestellt ist, dass die Voraussetzungen nach § 14 Absatz 1 Nummer 5 Buchstabe a vorliegen und die nach einer Rechtsverordnung nach § 86 Satz 2 Nummer 13 erforderliche Abnahmeprüfung durchgeführt wurde, bei einer Röntgeneinrichtung zur Untersuchung, deren Betrieb gemäß Absatz 2 Nummer 5 außerhalb eines Röntgenraums im Einzelfall zwingend erforderlich ist, festgestellt ist, dass besondere Vorkehrungen zum Schutz Dritter vor Röntgenstrahlung getroffen worden sind;
+1. ein Abdruck der Bescheinigung eines behördlich bestimmten Sachverständigen nach § 172 einschließlich des Prüfberichtes, in der
+
+a) die Röntgeneinrichtung und der vorgesehene Betrieb beschrieben sind,
+
+b) festgestellt ist, dass der Röntgenstrahler bauartzugelassen oder die Röntgeneinrichtung als Medizinprodukt nach dem Medizinproduktegesetz in der bis einschließlich 25. Mai 2021 geltenden Fassung oder nach den Vorschriften der Verordnung (EU) 2017/745 gekennzeichnet ist,
+
+c) festgestellt ist, dass für den vorgesehenen Betrieb die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+
+d) bei einer Röntgeneinrichtung zur Anwendung von Röntgenstrahlung am Menschen festgestellt ist, dass die Voraussetzungen nach § 14 Absatz 1 Nummer 5 Buchstabe a vorliegen und die nach einer Rechtsverordnung nach § 86 Satz 2 Nummer 13 erforderliche Abnahmeprüfung durchgeführt wurde,
+
+e) bei einer Röntgeneinrichtung zur Untersuchung, deren Betrieb gemäß Absatz 2 Nummer 5 außerhalb eines Röntgenraums im Einzelfall zwingend erforderlich ist, festgestellt ist, dass besondere Vorkehrungen zum Schutz Dritter vor Röntgenstrahlung getroffen worden sind;
 
 2. bei einer Röntgeneinrichtung nach Absatz 1 Satz 1 Nummer 1 Buchstabe a ein Abdruck des Zulassungsscheins nach § 47 für die Bauart des Röntgenstrahlers,
 
@@ -527,6 +611,8 @@ Einem Genehmigungsantrag für eine Tätigkeit nach § 12 Absatz 1 sind die zur P
 6. bei einer Röntgeneinrichtung zur Anwendung am Menschen der Nachweis, dass die in § 14 Absatz 1 Nummer 1, 2 Buchstabe b oder c, Nummer 3 Buchstabe b und Nummer 4 genannten Voraussetzungen erfüllt sind und
 
 7. bei einer Röntgeneinrichtung zur Anwendung am Tier in der Tierheilkunde der Nachweis, dass die in § 15 genannten Voraussetzungen erfüllt sind.
+
+Verweigert der Sachverständige die Erteilung der Bescheinigung nach Satz 1 Nummer 1, so entscheidet auf Antrag die zuständige Behörde, ob die nach Satz 1 Nummer 1 nachzuweisenden Anforderungen erfüllt sind. Sie kann in diesem Fall Auflagen für den Betrieb vorsehen.
 
 (4) Der Anzeige nach Absatz 1 Satz 1 Nummer 2 sind die folgenden Unterlagen beizufügen:
 
@@ -580,6 +666,8 @@ Wer den genehmigten oder angezeigten Betrieb einer Anlage zur Erzeugung ionisier
 
 2. Röntgeneinrichtungen oder Störstrahler im Zusammenhang mit ihrer Herstellung prüft oder erprobt,
 
+hat dies der zuständigen Behörde vor Beginn der Tätigkeit schriftlich anzuzeigen.
+
 (2) Der Anzeige sind die folgenden Unterlagen beizufügen:
 
 1. Nachweis, dass jeder Strahlenschutzbeauftragte die erforderliche Fachkunde im Strahlenschutz besitzt oder, falls ein Strahlenschutzbeauftragter nicht notwendig ist, dass die zur Anzeige verpflichtete Person, ihr gesetzlicher Vertreter oder, bei juristischen Personen oder sonstigen Personenvereinigungen, der nach Gesetz, Satzung oder Gesellschaftsvertrag zur Vertretung oder Geschäftsführung Berechtigte die erforderliche Fachkunde im Strahlenschutz besitzt,
@@ -618,15 +706,27 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 6. dass in den Fällen, in denen der Umgang mit radioaktiven Stoffen oder der Betrieb einer Anlage zur Erzeugung ionisierender Strahlung, einer Röntgeneinrichtung oder eines Störstrahlers in der Verantwortung mehrerer Strahlenschutzverantwortlicher liegt, dies den zuständigen Behörden mitzuteilen ist, durch wen dies zu erfolgen hat und welche Unterlagen dabei vorzulegen sind,
 
-7. dass radioaktive Stoffe a)in bestimmter Art und Weise oder für bestimmte Zwecke nicht verwendet oder nicht in Verkehr gebracht werden dürfen oderb)nicht grenzüberschreitend verbracht werden dürfen,soweit das Verbot zum Schutz von Leben und Gesundheit der Bevölkerung vor den Gefahren radioaktiver Stoffe oder zur Durchsetzung von Beschlüssen internationaler Organisationen, deren Mitglied die Bundesrepublik Deutschland ist, erforderlich ist, in bestimmter Art und Weise oder für bestimmte Zwecke nicht verwendet oder nicht in Verkehr gebracht werden dürfen oder nicht grenzüberschreitend verbracht werden dürfen,
+7. dass radioaktive Stoffe
+
+a) in bestimmter Art und Weise oder für bestimmte Zwecke nicht verwendet oder nicht in Verkehr gebracht werden dürfen oder
+
+b) nicht grenzüberschreitend verbracht werden dürfen,
+
+soweit das Verbot zum Schutz von Leben und Gesundheit der Bevölkerung vor den Gefahren radioaktiver Stoffe oder zur Durchsetzung von Beschlüssen internationaler Organisationen, deren Mitglied die Bundesrepublik Deutschland ist, erforderlich ist,
 
 8. dass und in welcher Weise der Schutz von radioaktiven Stoffen, von Anlagen zur Erzeugung ionisierender Strahlung, von Röntgeneinrichtungen und von Störstrahlern gegen Störmaßnahmen und sonstige Einwirkungen Dritter zu gewährleisten ist,
 
-9. unter welchen Voraussetzungen eine Genehmigung nach § 12 Absatz 1 Nummer 3 a)für eine Zwischenlagerung von radioaktiven Abfällen, die von der Ablieferungspflicht von radioaktiven Abfällen an die Landessammelstellen und an die Anlagen des Bundes nach § 9a Absatz 3 des Atomgesetzes im Hinblick auf das Ausmaß der damit verbundenen Gefahr abweicht, erteilt werden kann oderb)unter Zulassung sonstiger Ausnahmen von der Ablieferungspflicht erteilt werden kann, für eine Zwischenlagerung von radioaktiven Abfällen, die von der Ablieferungspflicht von radioaktiven Abfällen an die Landessammelstellen und an die Anlagen des Bundes nach § 9a Absatz 3 des Atomgesetzes im Hinblick auf das Ausmaß der damit verbundenen Gefahr abweicht, erteilt werden kann oder unter Zulassung sonstiger Ausnahmen von der Ablieferungspflicht erteilt werden kann,
+9. unter welchen Voraussetzungen eine Genehmigung nach § 12 Absatz 1 Nummer 3
+
+a) für eine Zwischenlagerung von radioaktiven Abfällen, die von der Ablieferungspflicht von radioaktiven Abfällen an die Landessammelstellen und an die Anlagen des Bundes nach § 9a Absatz 3 des Atomgesetzes im Hinblick auf das Ausmaß der damit verbundenen Gefahr abweicht, erteilt werden kann oder
+
+b) unter Zulassung sonstiger Ausnahmen von der Ablieferungspflicht erteilt werden kann,
 
 10. welche Werte der Aktivität und spezifischen Aktivität radioaktiver Stoffe als Freigrenzen gelten,
 
 11. ab welcher Aktivität ein umschlossener radioaktiver Stoff eine hochradioaktive Strahlenquelle ist.
+
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
 
 > (+++ § 24: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
@@ -643,6 +743,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 1. die Voraussetzungen nach § 13 Absatz 1 Nummer 1 bis 4 und 6 Buchstabe a erfüllt sind und
 
 2. gewährleistet ist, dass die in den Anlagen und Einrichtungen beschäftigten Personen den Anordnungen der Strahlenschutzverantwortlichen und der Strahlenschutzbeauftragten dieser Anlagen oder Einrichtungen Folge zu leisten haben, die diese in Erfüllung ihrer Pflichten nach diesem Gesetz und nach den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen treffen.
+
+Die Genehmigung wird auf längstens fünf Jahre befristet.
 
 ### § 26 — Anzeigebedürftige Beschäftigung im Zusammenhang mit dem Betrieb fremder Röntgeneinrichtungen oder Störstrahler
 
@@ -684,7 +786,15 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. Stoffe, die von der Anwendung der für radioaktive Stoffe geltenden Vorschriften für die Beförderung gefährlicher Güter befreit sind,
 
-3. sonstige radioaktive Stoffe a)unter den Voraussetzungen für freigestellte Versandstücke nach den Vorschriften für die Beförderung gefährlicher Güter,b)nach den Vorschriften der Gefahrgutverordnung See oderc)mit Luftfahrzeugen und der hierfür erforderlichen Erlaubnis nach § 27 des Luftverkehrsgesetzes. unter den Voraussetzungen für freigestellte Versandstücke nach den Vorschriften für die Beförderung gefährlicher Güter, nach den Vorschriften der Gefahrgutverordnung See oder mit Luftfahrzeugen und der hierfür erforderlichen Erlaubnis nach § 27 des Luftverkehrsgesetzes.
+3. sonstige radioaktive Stoffe
+
+a) unter den Voraussetzungen für freigestellte Versandstücke nach den Vorschriften für die Beförderung gefährlicher Güter,
+
+b) nach den Vorschriften der Gefahrgutverordnung See oder
+
+c) mit Luftfahrzeugen und der hierfür erforderlichen Erlaubnis nach § 27 des Luftverkehrsgesetzes.
+
+Satz 1 gilt nicht für die Beförderung von Großquellen im Sinne des § 186 Absatz 1 Satz 2. Satz 1 Nummer 3 Buchstabe a gilt nicht für die Beförderung hochradioaktiver Strahlenquellen.
 
 (2) Wer radioaktive Erzeugnisse oder Abfälle befördert, die Kernmaterialien im Sinne von § 2 Absatz 4 Satz 1 des Atomgesetzes sind, ohne hierfür der Genehmigung nach § 27 Absatz 1 zu bedürfen, darf die Kernmaterialien zur Beförderung oder Weiterbeförderung nur dann übernehmen, wenn ihm gleichzeitig eine Bescheinigung der zuständigen Behörde darüber vorgelegt wird, dass sich die Vorsorge der Person, die ihm die Kernmaterialien übergibt, auch auf die Erfüllung gesetzlicher Schadensersatzverpflichtungen im Zusammenhang mit der Beförderung oder Weiterbeförderung erstreckt. Die Vorlage ist entbehrlich, falls er nicht selbst den Nachweis der erforderlichen Vorsorge für die Erfüllung gesetzlicher Schadensersatzverpflichtungen nach § 4b des Atomgesetzes zu erbringen hat.
 
@@ -702,11 +812,15 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 5. gewährleistet ist, dass die sonstigen radioaktiven Stoffe unter Beachtung der für den jeweiligen Verkehrsträger geltenden Rechtsvorschriften über die Beförderung gefährlicher Güter befördert werden oder, soweit solche Vorschriften fehlen, auf andere Weise die nach dem Stand von Wissenschaft und Technik erforderliche Vorsorge gegen Schäden durch die Beförderung der sonstigen radioaktiven Stoffe getroffen ist,
 
-6. die erforderliche Vorsorge für die Erfüllung gesetzlicher Schadensersatzverpflichtungen getroffen ist bei der Beförderung a)von sonstigen radioaktiven Stoffen nach § 3 Absatz 1, deren Aktivität je Versandstück das 109fache der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität oder 1015 Becquerel überschreitet, oderb)von Kernbrennstoffen nach § 3 Absatz 3, deren Aktivität je Versandstück das 105fache der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität oder 1015 Becquerel überschreitet, von sonstigen radioaktiven Stoffen nach § 3 Absatz 1, deren Aktivität je Versandstück das 109fache der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität oder 1015 Becquerel überschreitet, oder von Kernbrennstoffen nach § 3 Absatz 3, deren Aktivität je Versandstück das 105fache der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität oder 1015 Becquerel überschreitet,
+6. die erforderliche Vorsorge für die Erfüllung gesetzlicher Schadensersatzverpflichtungen getroffen ist bei der Beförderung
+
+a) von sonstigen radioaktiven Stoffen nach § 3 Absatz 1, deren Aktivität je Versandstück das 10⁹fache der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität oder 10¹⁵ Becquerel überschreitet, oder
+
+b) von Kernbrennstoffen nach § 3 Absatz 3, deren Aktivität je Versandstück das 10⁵fache der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität oder 10¹⁵ Becquerel überschreitet,
 
 7. der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist,
 
-8. gewährleistet ist, dass bei der Beförderung von sonstigen radioaktiven Stoffen mit einer Aktivität von mehr als dem 1010fachen der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität nach Maßgabe einer nach § 82 Absatz 1 Nummer 1 erlassenen Rechtsverordnung das erforderliche Personal und die erforderlichen Hilfsmittel vorgehalten werden, um Gefahren einzudämmen und zu beseitigen, die in Zusammenhang mit der Beförderung durch Störfälle oder Notfälle entstehen können,
+8. gewährleistet ist, dass bei der Beförderung von sonstigen radioaktiven Stoffen mit einer Aktivität von mehr als dem 10¹⁰fachen der in einer nach § 24 Satz 1 Nummer 10 erlassenen Rechtsverordnung festgelegten Freigrenzen der Aktivität nach Maßgabe einer nach § 82 Absatz 1 Nummer 1 erlassenen Rechtsverordnung das erforderliche Personal und die erforderlichen Hilfsmittel vorgehalten werden, um Gefahren einzudämmen und zu beseitigen, die in Zusammenhang mit der Beförderung durch Störfälle oder Notfälle entstehen können,
 
 9. die Wahl der Art, der Zeit und des Weges der Beförderung dem Schutz der Bevölkerung vor der schädlichen Wirkung ionisierender Strahlung nicht entgegensteht.
 
@@ -726,6 +840,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 4. die Anforderungen an die Person, die die eingeführten radioaktiven Stoffe erstmals erwirbt.
 
+In der Rechtsverordnung kann ebenfalls festgelegt werden, unter welchen Voraussetzungen die grenzüberschreitende Verbringung genehmigungsfrei ist.
+
 > (+++ § 30: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ## Unterabschnitt 1: Genehmigung einer Anwendung radioaktiver Stoffe oder ionisierender Strahlung am Menschen zum Zweck der medizinischen Forschung
@@ -744,6 +860,8 @@ Wer zum Zweck der medizinischen Forschung radioaktive Stoffe oder ionisierende S
 
 3. in allen anderen Fällen unmittelbar beim Bundesamt für Strahlenschutz.
 
+Der Genehmigungsantrag gilt im Fall von Satz 1 Nummer 1 erst als eingereicht, wenn im Anschreiben gemäß Anhang I Nummer 6 der Verordnung (EU) Nr. 536/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über klinische Prüfungen mit Humanarzneimitteln und zur Aufhebung der Richtlinie 2001/20/EG (ABl. L 158 vom 27.5.2014, S. 1; L 311 vom 17.11.2016, S. 25), die zuletzt durch die Delegierte Verordnung (EU) 2022/2239 (ABl. L 294 vom 15.11.2022, S. 5) geändert worden ist, oder gemäß Anhang II Nummer 3 Buchstabe d der Verordnung (EU) Nr. 536/2014 darauf hingewiesen wird, dass eine strahlenschutzrechtliche Genehmigung beantragt wird. Ist ein in Satz 2 genannter Hinweis nicht möglich, gilt der Genehmigungsantrag erst mit Zugang eines Hinweises auf den strahlenschutzrechtlichen Genehmigungsantrag in Schriftform, in elektronischer Form oder in Textform bei dem Bundesinstitut für Arzneimittel und Medizinprodukte als eingereicht.
+
 (2) Der Genehmigungsantrag ist in deutscher oder englischer Sprache einzureichen. Die Unterlagen, die für die an dem Forschungsvorhaben teilnehmende Person oder für ihren gesetzlichen Vertreter bestimmt sind, sind in deutscher Sprache einzureichen.
 
 (3) Dem Genehmigungsantrag sind die zur Prüfung erforderlichen Unterlagen mit Ausnahme der zustimmenden Stellungnahme der zuständigen Ethik-Kommission beizufügen. Abweichend von Satz 1 muss die zustimmende Stellungnahme der zuständigen Ethik-Kommission dem Genehmigungsantrag beigefügt werden, wenn die nach § 31 genehmigungsbedürftige Anwendung im Rahmen einer klinischen Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder einer sonstigen klinischen Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes erfolgen soll.
@@ -760,11 +878,15 @@ Wer zum Zweck der medizinischen Forschung radioaktive Stoffe oder ionisierende S
 
 2. bei einem Antrag auf Genehmigung einer wesentlichen Abweichung von einer genehmigten Anwendung nach § 31 Satz 2 innerhalb von sechs Kalendertagen nach Eingang des Antrags.
 
+Sind die Unterlagen unvollständig, so fordert die zuständige Behörde den Antragsteller auf, die von ihr benannten Mängel durch ergänzende Angaben oder Unterlagen innerhalb einer einmaligen Frist von zehn Kalendertagen nach Zugang der Aufforderung zu beheben. Im Fall von Satz 2 schließt die zuständige Behörde die Vollständigkeitsprüfung innerhalb von fünf Kalendertagen nach Eingang der ergänzenden Angaben oder Unterlagen ab. Der Tag des Abschlusses der Vollständigkeitsprüfung ist dem Antragsteller sowohl im Fall von Satz 1 als auch von Satz 3 mitzuteilen. Unterbleibt eine Mitteilung, gilt der letzte Tag der jeweiligen Frist nach Satz 1 oder Satz 3 als Tag des Abschlusses der Vollständigkeitsprüfung.
+
 (2) Die zuständige Behörde entscheidet nach Abschluss der Vollständigkeitsprüfung gemäß Absatz 1 innerhalb der folgenden Fristen:
 
 1. bei einem Antrag auf Genehmigung einer Anwendung nach § 31 Satz 1 innerhalb von 50 Kalendertagen,
 
 2. bei einem Antrag auf Genehmigung einer wesentlichen Abweichung von einer genehmigten Anwendung nach § 31 Satz 2 innerhalb von 43 Kalendertagen.
+
+Abweichend von Satz 1 Nummer 1 beträgt die Frist bei in § 40 Absatz 4 Satz 2 des Arzneimittelgesetzes genannten klinischen Prüfungen 31 Kalendertage.
 
 (3) Innerhalb der jeweils einschlägigen Frist nach Absatz 2 Satz 1 oder Satz 2 kann die zuständige Behörde den Antragsteller auffordern, innerhalb einer angemessenen Frist von höchstens zwölf Kalendertagen Rückfragen zu beantworten oder Einwände auszuräumen. Im Fall einer Rückfrage oder eines Einwands kann die zuständige Behörde die in Absatz 2 Satz 1 oder Satz 2 genannte Frist einmalig um bis zu 31 Kalendertage verlängern. Die Fristverlängerung ist dem Antragsteller rechtzeitig mitzuteilen.
 
@@ -774,9 +896,13 @@ Wer zum Zweck der medizinischen Forschung radioaktive Stoffe oder ionisierende S
 
 2. im Fall einer Verlängerung einer Frist in dem dasselbe Forschungsvorhaben betreffenden Verfahren zur Genehmigung der klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes oder in dem dasselbe Forschungsvorhaben betreffenden Verfahren zur Genehmigung einer wesentlichen Änderung einer klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes jeweils um denselben Zeitraum, um den diese Frist verlängert worden ist, längstens jedoch bis zum Ende dieser verlängerten Frist.
 
+Die Fristverlängerung ist zu begründen und dem Antragsteller rechtzeitig mitzuteilen.
+
 (5) Die Genehmigung gilt als erteilt, wenn die zuständige Behörde nicht innerhalb der jeweils einschlägigen Frist nach Absatz 2, 3 Satz 2 oder Absatz 4 Satz 1 über den Genehmigungsantrag entschieden hat. Mit der beantragten Anwendung radioaktiver Stoffe oder ionisierender Strahlung am Menschen zum Zweck der medizinischen Forschung darf erst begonnen werden, wenn die zuständige Behörde dem Antragsteller den Eingang der zustimmenden Stellungnahme der zuständigen Ethik-Kommission zu dem Forschungsvorhaben bestätigt hat.
 
 (6) Legt der Antragsteller innerhalb der Frist nach Absatz 1 Satz 2 keine ergänzenden Angaben oder Unterlagen vor oder beantwortet er die Rückfragen oder die Aufforderung, Einwände auszuräumen, innerhalb der Frist nach Absatz 3 Satz 1 nicht, gilt der Genehmigungsantrag als zurückgenommen.
+
+> (+++ § 31b Abs. 1 Satz 4 u. 5: Zur Geltung vgl. § 36a Abs. 2 Satz 2 u. § 36c Abs. 2 Satz 2 +++) (+++ § 31b Abs. 3 Satz 3, Abs. 4 Satz 2, Abs. 6: Zur Geltung vgl. § 36a Abs. 2 Satz 4 u. § 36c Abs. 2 Satz 4 +++)
 
 ### § 31c — Voraussetzungen für die Erteilung der Genehmigung
 
@@ -812,19 +938,33 @@ Wer zum Zweck der medizinischen Forschung radioaktive Stoffe oder ionisierende S
 
 (1) Wer beabsichtigt, radioaktive Stoffe oder ionisierende Strahlung am Menschen zum Zweck der medizinischen Forschung anzuwenden, hat dies der zuständigen Behörde vorher anzuzeigen, wenn
 
-1. das Forschungsvorhaben die Prüfung von Sicherheit und Wirksamkeit eines Verfahrens zur Behandlung ausschließlich folgender Personengruppen zum Gegenstand hat: a)volljähriger, kranker Menschen oderb)minderjähriger, kranker Menschen, wenn die Summe der studienbedingten effektiven Dosen aller Strahlenanwendungen, die im Rahmen des Forschungsvorhabens erfolgen, voraussichtlich 6 Millisievert pro Person nicht überschreitet, volljähriger, kranker Menschen oder minderjähriger, kranker Menschen, wenn die Summe der studienbedingten effektiven Dosen aller Strahlenanwendungen, die im Rahmen des Forschungsvorhabens erfolgen, voraussichtlich 6 Millisievert pro Person nicht überschreitet,
+1. das Forschungsvorhaben die Prüfung von Sicherheit und Wirksamkeit eines Verfahrens zur Behandlung ausschließlich folgender Personengruppen zum Gegenstand hat:
+
+a) volljähriger, kranker Menschen oder
+
+b) minderjähriger, kranker Menschen, wenn die Summe der studienbedingten effektiven Dosen aller Strahlenanwendungen, die im Rahmen des Forschungsvorhabens erfolgen, voraussichtlich 6 Millisievert pro Person nicht überschreitet,
 
 2. in dem Forschungsvorhaben ausschließlich Anwendungen radioaktiver Stoffe oder ionisierender Strahlung durchgeführt werden, die nicht selbst Gegenstand des Forschungsvorhabens sind,
 
 3. die Art der Anwendung anerkannten Standardverfahren zur Untersuchung von Menschen entspricht und
 
-4. es sich bei dem Forschungsvorhaben handelt um a)eine klinische Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes,b)eine klinische Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oderc)eine sonstige klinische Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes. eine klinische Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes, eine klinische Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder eine sonstige klinische Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes.
+4. es sich bei dem Forschungsvorhaben handelt um
+
+a) eine klinische Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes,
+
+b) eine klinische Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder
+
+c) eine sonstige klinische Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes.
+
+Anzeigepflichtig ist ferner, wer beabsichtigt, von einer nach dieser Vorschrift angezeigten Anwendung wesentlich abzuweichen.
 
 (1a) Die Anzeige ist wie folgt einzureichen:
 
 1. über das EU-Portal im Sinne des § 4 Absatz 42 des Arzneimittelgesetzes, sofern die nach Absatz 1 anzeigebedürftige Anwendung im Rahmen einer klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes erfolgen soll,
 
 2. über das Deutsche Medizinprodukteinformations- und Datenbanksystem nach § 86 des Medizinprodukterecht-Durchführungsgesetzes, sofern die nach Absatz 1 anzeigebedürftige Anwendung im Rahmen einer klinischen Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder einer sonstigen klinischen Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes erfolgen soll.
+
+Die Anzeige gilt im Fall von Satz 1 Nummer 1 erst als eingereicht, wenn im Anschreiben gemäß Anhang I Nummer 6 der Verordnung (EU) Nr. 536/2014 oder gemäß Anhang II Nummer 3 Buchstabe d der Verordnung (EU) Nr. 536/2014 darauf hingewiesen wird, dass eine strahlenschutzrechtliche Anzeige eingereicht wird. Ist ein in Satz 2 genannter Hinweis nicht möglich, gilt die Anzeige erst mit Zugang eines Hinweises auf die strahlenschutzrechtliche Anzeige in Schriftform, in elektronischer Form oder in Textform bei dem Bundesinstitut für Arzneimittel und Medizinprodukte als eingereicht.
 
 (1b) Die Anzeige ist in deutscher oder englischer Sprache einzureichen. Die Unterlagen, die für die an dem Forschungsvorhaben teilnehmende Person oder für ihren gesetzlichen Vertreter bestimmt sind, sind in deutscher Sprache einzureichen.
 
@@ -848,11 +988,17 @@ Wer zum Zweck der medizinischen Forschung radioaktive Stoffe oder ionisierende S
 
 (1) Mit der angezeigten Anwendung radioaktiver Stoffe oder ionisierender Strahlung am Menschen zum Zweck der medizinischen Forschung darf begonnen werden, wenn
 
-1. das arzneimittelrechtliche oder medizinprodukterechtliche Genehmigungs- oder Anzeigeverfahren wie folgt abgeschlossen wurde: a)für die klinische Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes oder die wesentliche Änderung einer klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes wurde eine Genehmigung erteilt oder gilt eine Genehmigung als erteilt oderb)die klinische Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder die sonstige klinische Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes darf begonnen werden oder eine wesentliche Änderung der vorgenannten Prüfungen darf vorgenommen werden, für die klinische Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes oder die wesentliche Änderung einer klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes wurde eine Genehmigung erteilt oder gilt eine Genehmigung als erteilt oder die klinische Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder die sonstige klinische Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes darf begonnen werden oder eine wesentliche Änderung der vorgenannten Prüfungen darf vorgenommen werden,
+1. das arzneimittelrechtliche oder medizinprodukterechtliche Genehmigungs- oder Anzeigeverfahren wie folgt abgeschlossen wurde:
+
+a) für die klinische Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes oder die wesentliche Änderung einer klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes wurde eine Genehmigung erteilt oder gilt eine Genehmigung als erteilt oder
+
+b) die klinische Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder die sonstige klinische Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes darf begonnen werden oder eine wesentliche Änderung der vorgenannten Prüfungen darf vorgenommen werden,
 
 2. die zuständige Behörde dem Anzeigenden den Eingang der zustimmenden Stellungnahme der zuständigen Ethik-Kommission zu dem Forschungsvorhaben bestätigt hat und
 
 3. die Anwendung nicht nach § 34 untersagt wurde.
+
+Die zuständige Behörde hat dem Anzeigenden den Eingang der zustimmenden Stellungnahme der zuständigen Ethik-Kommission zu dem Forschungsvorhaben unverzüglich zu bestätigen.
 
 (2) Sobald nach Absatz 1 mit der Anwendung begonnen werden darf, gibt die für die Anzeige zuständige Behörde der zuständigen Aufsichtsbehörde den wesentlichen Inhalt der Anzeige unverzüglich zur Kenntnis.
 
@@ -907,6 +1053,8 @@ Die zuständige Behörde untersagt die angezeigte Anwendung, wenn
 5. die schriftliche Information über das Forschungsvorhaben, die die in das Forschungsvorhaben eingeschlossene Person, ihr gesetzlicher Vertreter oder der Bevollmächtigte erhält, ausreichend über Nutzen und Risiken aufklärt und somit eine informierte Einwilligung ermöglicht und
 
 6. bei einer nach § 32 anzeigebedürftigen Anwendung die in § 32 Absatz 1, 2 und 3 genannten Anforderungen erfüllt sind.
+
+Im Fall einer nach § 32 anzeigebedürftigen Anwendung ist die zuständige Behörde an die Stellungnahme der zuständigen Ethik-Kommission gebunden.
 
 (3a) Die Stellungnahme der zuständigen Ethik-Kommission muss ein klares Votum im Sinne einer Zustimmung, einer Zustimmung unter einer Bedingung, Befristung oder Auflage oder einer Ablehnung der anzeige- oder genehmigungsbedürftigen Anwendung enthalten.
 
@@ -968,6 +1116,8 @@ Die zuständige Behörde untersagt die angezeigte Anwendung, wenn
 
 8. Mitteilungs- und Berichtspflichten.
 
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
+
 (1a) Das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates weitere Regelungen für das Verfahren der Anzeige und Genehmigung von Anwendungen radioaktiver Stoffe oder ionisierender Strahlung am Menschen zum Zweck der medizinischen Forschung, insbesondere hinsichtlich der Zusammenarbeit zwischen den für die Prüfung dieser Anzeigen und Genehmigungen zuständigen Behörden und den Ethik-Kommissionen und hinsichtlich der technischen Umsetzung des Verfahrens, festzulegen. Die Rechtsverordnung nach Satz 1 bedarf des Einvernehmens mit dem Bundesministerium für Gesundheit, soweit die Rechtsverordnung nach § 31 genehmigungsbedürftige oder nach § 32 anzeigebedürftige Anwendungen radioaktiver Stoffe oder ionisierender Strahlung betrifft, die im Rahmen einer klinischen Prüfung im Sinne des § 4 Absatz 23 des Arzneimittelgesetzes, einer klinischen Prüfung im Sinne des Artikels 2 Nummer 45 der Verordnung (EU) 2017/745 oder einer sonstigen klinischen Prüfung im Sinne des § 3 Nummer 4 des Medizinprodukterecht-Durchführungsgesetzes erfolgen sollen. Die Rechtverordnung bedarf des Benehmens mit dem Bundesministerium für Bildung und Forschung.
 
 (2) Das Grundrecht auf körperliche Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des Grundgesetzes) wird nach Maßgabe des Absatzes 1 Satz 2 Nummer 3 und 4 eingeschränkt.
@@ -1020,6 +1170,8 @@ Die zuständige Behörde untersagt die angezeigte Anwendung, wenn
 
 10. Lebensmittelbedarfsgegenstände im Sinne des § 2 Absatz 6 Nummer 1 des Lebensmittel- und Futtermittelgesetzbuchs.
 
+Die grenzüberschreitende Verbringung nach § 42 Absatz 1 von Produkten nach Satz 1, denen radioaktive Stoffe zugesetzt worden sind, sowie das Inverkehrbringen von solchen Produkten sind ebenfalls unzulässig. Die Sätze 1 und 2 gelten nicht für den Zusatz von Radionukliden, für die keine Freigrenzen festgelegt sind.
+
 (2) Absatz 1 Satz 1 und 2 gilt entsprechend für die Aktivierung derartiger Produkte, wenn dies zu einer spezifischen Aktivität im Produkt von mehr als 500 Mikrobecquerel je Gramm führt oder wenn bei Schmuck die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen für die spezifische Aktivität überschritten werden.
 
 (3) Im Übrigen bleiben die Rechtsvorschriften für die in Absatz 1 Satz 1 Nummer 1 bis 10 genannten Produkte unberührt.
@@ -1044,13 +1196,29 @@ Die zuständige Behörde untersagt die angezeigte Anwendung, wenn
 
 1. die Aktivität der zugesetzten radioaktiven Stoffe nach dem Stand der Technik so gering wie möglich ist,
 
-2. nachgewiesen ist, dass a)in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der Aktivität nicht überschritten werden oderb)für Einzelpersonen der Bevölkerung nur eine effektive Dosis im Bereich von 10 Mikrosievert im Kalenderjahr auftreten kann, in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der Aktivität nicht überschritten werden oder für Einzelpersonen der Bevölkerung nur eine effektive Dosis im Bereich von 10 Mikrosievert im Kalenderjahr auftreten kann,
+2. nachgewiesen ist, dass
 
-3. in einem Rücknahmekonzept dargelegt ist, dass das Konsumgut nach Gebrauch kostenlos dem Antragsteller oder einer von ihm benannten Stelle zurückgegeben werden kann, wenn a)die spezifische Aktivität der zugesetzten künstlichen radioaktiven Stoffe in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der spezifischen Aktivität überschreitet oderb)die spezifische Aktivität der zugesetzten natürlichen radioaktiven Stoffe in dem Konsumgut 0,5 Becquerel je Gramm überschreitet, die spezifische Aktivität der zugesetzten künstlichen radioaktiven Stoffe in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der spezifischen Aktivität überschreitet oder die spezifische Aktivität der zugesetzten natürlichen radioaktiven Stoffe in dem Konsumgut 0,5 Becquerel je Gramm überschreitet,
+a) in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der Aktivität nicht überschritten werden oder
+
+b) für Einzelpersonen der Bevölkerung nur eine effektive Dosis im Bereich von 10 Mikrosievert im Kalenderjahr auftreten kann,
+
+3. in einem Rücknahmekonzept dargelegt ist, dass das Konsumgut nach Gebrauch kostenlos dem Antragsteller oder einer von ihm benannten Stelle zurückgegeben werden kann, wenn
+
+a) die spezifische Aktivität der zugesetzten künstlichen radioaktiven Stoffe in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der spezifischen Aktivität überschreitet oder
+
+b) die spezifische Aktivität der zugesetzten natürlichen radioaktiven Stoffe in dem Konsumgut 0,5 Becquerel je Gramm überschreitet,
 
 4. das Material, das die radioaktiven Stoffe enthält, berührungssicher abgedeckt ist oder der radioaktive Stoff fest in das Konsumgut eingebettet ist und die Ortsdosisleistung im Abstand von 0,1 Metern von der berührbaren Oberfläche des Konsumguts 1 Mikrosievert durch Stunde unter normalen Nutzungsbedingungen nicht überschreitet,
 
-5. gewährleistet ist, dass dem Konsumgut eine Information beigefügt wird, die a)den radioaktiven Zusatz erläutert,b)den bestimmungsgemäßen Gebrauch beschreibt undc)auf die Rückführungspflicht nach § 44 und die zur Rücknahme verpflichtete Stelle hinweist,falls die spezifische Aktivität der zugesetzten künstlichen radioaktiven Stoffe in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der spezifischen Aktivität oder die spezifische Aktivität der zugesetzten natürlichen radioaktiven Stoffe in dem Konsumgut 0,5 Becquerel je Gramm überschreitet, den radioaktiven Zusatz erläutert, den bestimmungsgemäßen Gebrauch beschreibt und auf die Rückführungspflicht nach § 44 und die zur Rücknahme verpflichtete Stelle hinweist,
+5. gewährleistet ist, dass dem Konsumgut eine Information beigefügt wird, die
+
+a) den radioaktiven Zusatz erläutert,
+
+b) den bestimmungsgemäßen Gebrauch beschreibt und
+
+c) auf die Rückführungspflicht nach § 44 und die zur Rücknahme verpflichtete Stelle hinweist,
+
+falls die spezifische Aktivität der zugesetzten künstlichen radioaktiven Stoffe in dem Konsumgut die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der spezifischen Aktivität oder die spezifische Aktivität der zugesetzten natürlichen radioaktiven Stoffe in dem Konsumgut 0,5 Becquerel je Gramm überschreitet,
 
 6. es sich bei dem Zusatz um sonstige radioaktive Stoffe nach § 3 Absatz 1 handelt,
 
@@ -1084,6 +1252,8 @@ Die zuständige Behörde untersagt die angezeigte Anwendung, wenn
 
 2. aus dem Geltungsbereich dieses Gesetzes in einen Staat, der nicht Mitgliedstaat der Europäischen Union ist,
 
+verbringt, bedarf der Genehmigung.
+
 (2) Absatz 1 gilt nicht für
 
 1. die Verbringung von Waren im Reiseverkehr, die weder zum Handel noch zur gewerblichen Verwendung bestimmt sind,
@@ -1094,7 +1264,11 @@ Die zuständige Behörde untersagt die angezeigte Anwendung, wenn
 
 4. Produkte, in die Konsumgüter eingebaut sind, wenn die Herstellung der Konsumgüter nach § 40 oder deren Verbringung nach Absatz 1 genehmigt ist,
 
-5. Konsumgüter, denen a)aus der Luft gewonnene Edelgase zugesetzt sind, wenn das Isotopenverhältnis im Zusatz demjenigen in der Luft entspricht, oderb)Radionuklide zugesetzt sind, für die keine Freigrenzen nach der Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegt sind. aus der Luft gewonnene Edelgase zugesetzt sind, wenn das Isotopenverhältnis im Zusatz demjenigen in der Luft entspricht, oder Radionuklide zugesetzt sind, für die keine Freigrenzen nach der Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegt sind.
+5. Konsumgüter, denen
+
+a) aus der Luft gewonnene Edelgase zugesetzt sind, wenn das Isotopenverhältnis im Zusatz demjenigen in der Luft entspricht, oder
+
+b) Radionuklide zugesetzt sind, für die keine Freigrenzen nach der Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegt sind.
 
 (3) Dem Genehmigungsantrag sind die zur Prüfung erforderlichen Unterlagen, bei Verbringung in den Geltungsbereich dieses Gesetzes insbesondere die in Anlage 2 Teil F genannten Unterlagen, beizufügen.
 
@@ -1144,7 +1318,11 @@ Wer als Hersteller eines Konsumguts einer Genehmigung nach § 40 bedarf und nach
 
 1. die Vorrichtung die in der Rechtsverordnung nach § 49 Nummer 1 und 2 festgelegten Anforderungen erfüllt,
 
-2. keine Tatsachen vorliegen, aus denen sich Bedenken ergeben a)gegen die Zuverlässigkeit des Herstellers oder Verbringers oder des für die Leitung der Herstellung Verantwortlichen oderb)gegen die für die Herstellung erforderliche technische Erfahrung des für die Leitung der Herstellung Verantwortlichen, gegen die Zuverlässigkeit des Herstellers oder Verbringers oder des für die Leitung der Herstellung Verantwortlichen oder gegen die für die Herstellung erforderliche technische Erfahrung des für die Leitung der Herstellung Verantwortlichen,
+2. keine Tatsachen vorliegen, aus denen sich Bedenken ergeben
+
+a) gegen die Zuverlässigkeit des Herstellers oder Verbringers oder des für die Leitung der Herstellung Verantwortlichen oder
+
+b) gegen die für die Herstellung erforderliche technische Erfahrung des für die Leitung der Herstellung Verantwortlichen,
 
 3. überwiegende öffentliche Interessen der Bauartzulassung nicht entgegenstehen,
 
@@ -1184,6 +1362,8 @@ Eine bauartzugelassene Vorrichtung darf
 
 3. bei einer Bauart nach § 45 Absatz 1 Nummer 7 nach Maßgabe der Voraussetzungen, die für den anzeigebedürftigen Betrieb von Anlagen zur Erzeugung ionisierender Strahlung nach § 17 gelten, betrieben werden.
 
+Ist die bauartzugelassene Vorrichtung vor Ablauf der Frist der Bauartzulassung in Verkehr gebracht worden, so darf sie auch nach Ablauf dieser Frist verwendet oder betrieben werden. Satz 2 gilt nicht, wenn die für die Zulassung der Bauart zuständige Behörde bekannt gemacht hat, dass die Vorrichtung nicht weiter betrieben werden darf, weil ein ausreichender Schutz gegen Strahlenschäden nicht gewährleistet ist.
+
 ### § 49 — Verordnungsermächtigung
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
@@ -1192,7 +1372,11 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. festzulegen, unter welchen Voraussetzungen die für die Zulassung der Bauart zuständige Behörde Ausnahmen von den technischen Anforderungen nach Nummer 1 zulassen kann,
 
-3. zu bestimmen, dass und auf welche Weise a)Angaben über eine Bauartzulassung bekannt zu machen sind undb)die Festlegung, dass eine bauartzugelassene Vorrichtung nicht weiter betrieben werden darf, bekannt zu machen ist, Angaben über eine Bauartzulassung bekannt zu machen sind und die Festlegung, dass eine bauartzugelassene Vorrichtung nicht weiter betrieben werden darf, bekannt zu machen ist,
+3. zu bestimmen, dass und auf welche Weise
+
+a) Angaben über eine Bauartzulassung bekannt zu machen sind und
+
+b) die Festlegung, dass eine bauartzugelassene Vorrichtung nicht weiter betrieben werden darf, bekannt zu machen ist,
 
 4. die Pflichten des Inhabers einer Bauartzulassung festzulegen, einschließlich der Pflicht, die bauartzugelassene Vorrichtung, die radioaktive Stoffe enthält, nach Beendigung der Nutzung zurückzunehmen, und
 
@@ -1288,13 +1472,21 @@ Wer eine nach § 50 Absatz 1 oder § 52 Absatz 1 angezeigte Tätigkeit beendet o
 
 (3) Der zur Abschätzung Verpflichtete hat die Ergebnisse der Abschätzung unverzüglich aufzuzeichnen. Er hat die Aufzeichnungen bis zum Ende der Tätigkeit oder bis zum Vorliegen einer neuen Abschätzung aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen.
 
+> (+++ § 55 Abs. 1: zur Geltung vgl. § 59 Abs. 1 Satz 1 +++) (+++ § 55 Abs. 2 u. 3: zur Anwendung vgl. § 59 Abs. 1 Satz 3 +++)
+
 ### § 56 — Anzeige
 
 (1) Ergibt die Abschätzung, dass die Körperdosis einen der Werte für die Einstufung als beruflich exponierte Person überschreiten kann, so hat der zur Abschätzung Verpflichtete der zuständigen Behörde die Tätigkeit schriftlich anzuzeigen. Die Anzeige auf Grund einer Abschätzung nach § 55 Absatz 1 Satz 1 hat spätestens vier Wochen vor der beabsichtigten Aufnahme der Tätigkeit zu erfolgen; nach Ablauf dieser Frist darf der Anzeigende die Tätigkeit aufnehmen, es sei denn, die zuständige Behörde hat das Verfahren nach § 57 Absatz 2 ausgesetzt oder die Tätigkeit untersagt. Die Anzeige auf Grund einer Abschätzung nach § 55 Absatz 1 Satz 2 oder nach § 55 Absatz 2 hat unverzüglich nach der Abschätzung zu erfolgen.
 
 (2) Der Anzeige sind die folgenden Unterlagen beizufügen:
 
-1. Prüfbericht eines behördlich bestimmten Sachverständigen nach § 172, in dem a)die angezeigte Tätigkeit und die vorgesehenen Strahlenschutzmaßnahmen beschrieben sind,b)die mögliche Körperdosis der beruflich exponierten Personen bestimmt ist undc)nachgewiesen ist, dass bei der Tätigkeit die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, die angezeigte Tätigkeit und die vorgesehenen Strahlenschutzmaßnahmen beschrieben sind, die mögliche Körperdosis der beruflich exponierten Personen bestimmt ist und nachgewiesen ist, dass bei der Tätigkeit die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+1. Prüfbericht eines behördlich bestimmten Sachverständigen nach § 172, in dem
+
+a) die angezeigte Tätigkeit und die vorgesehenen Strahlenschutzmaßnahmen beschrieben sind,
+
+b) die mögliche Körperdosis der beruflich exponierten Personen bestimmt ist und
+
+c) nachgewiesen ist, dass bei der Tätigkeit die Ausrüstungen vorhanden und die Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
 
 2. Nachweis, dass die für die sichere Durchführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,
 
@@ -1302,7 +1494,11 @@ Wer eine nach § 50 Absatz 1 oder § 52 Absatz 1 angezeigte Tätigkeit beendet o
 
 4. Nachweis, dass die bei der Tätigkeit sonst tätigen Personen das notwendige Wissen und die notwendigen Fertigkeiten im Hinblick auf die mögliche Strahlengefährdung und die anzuwendenden Schutzmaßnahmen besitzen.
 
+Erfolgt die Anzeige auf Grund einer Abschätzung nach § 55 Absatz 1 Satz 2 oder nach § 55 Absatz 2, so kann die zuständige Behörde im Einzelfall eine Frist für eine spätere Vorlage aller oder einzelner Unterlagen bestimmen.
+
 (3) Die Absätze 1 und 2 sind entsprechend anzuwenden, wenn die angezeigte Tätigkeit wesentlich verändert wird.
+
+> (+++ § 56 Abs. 1 Satz 1: zur Geltung vgl. § 210 Abs. 2 Satz 1 +++) (+++ § 56 Abs. 2 Satz 2: zur Geltung vgl. § 210 Abs. 2 Satz 2 +++) (+++ § 56 Abs. 3: zur Geltung vgl. § 59 Abs. 4 +++)
 
 ### § 57 — Prüfung der angezeigten Tätigkeit
 
@@ -1370,6 +1566,8 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 
 (5) Die zuständige Behörde kann verlangen, dass Form und Inhalt des Rückstandskonzeptes und der Rückstandsbilanz bestimmten Anforderungen genügen, und die sachliche Richtigkeit überprüfen.
 
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
+
 ### § 61 — Anfall und Lagerung überwachungsbedürftiger Rückstände; Verordnungsermächtigung
 
 (1) Wer in eigener Verantwortung industrielle und bergbauliche Prozesse durchführt oder durchführen lässt, bei denen überwachungsbedürftige Rückstände anfallen, durch deren Lagerung, Verwertung oder Beseitigung für Einzelpersonen der Bevölkerung der Richtwert der effektiven Dosis von 1 Millisievert im Kalenderjahr überschritten werden kann, hat Maßnahmen zum Schutz der Bevölkerung zu ergreifen, um sicherzustellen, dass der Richtwert nicht überschritten wird, und sich hierzu von einer Person mit der erforderlichen Fachkunde im Strahlenschutz beraten zu lassen. Satz 1 gilt entsprechend für denjenigen, der überwachungsbedürftige Rückstände, die im Ausland angefallen und ins Inland verbracht worden sind, verwertet oder zur Verwertung annimmt.
@@ -1386,6 +1584,8 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 
 (7) Die grenzüberschreitende Verbringung von Rückständen ins Inland zur Beseitigung ist verboten.
 
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
+
 ### § 62 — Entlassung von Rückständen aus der Überwachung; Verordnungsermächtigung
 
 (1) Der nach § 61 Absatz 1 Satz 1 Verpflichtete hat unter Angabe von Art, Masse und spezifischer Aktivität die beabsichtigte Verwertung oder Beseitigung der Rückstände bei der zuständigen Behörde unverzüglich anzumelden, sobald er deren Überwachungsbedürftigkeit nach § 61 Absatz 2 festgestellt hat. Eine Anmeldung nach Satz 1 ist entbehrlich, wenn wegen der Art und spezifischen Aktivität der überwachungsbedürftigen Rückstände eine Anzeige nach § 63 Absatz 1 erstattet wird.
@@ -1397,6 +1597,8 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 2. bei der Beseitigung oder Verwertung die Körperdosis der beruflich tätigen Personen die Werte für die Einstufung als beruflich exponierte Person nicht überschreiten kann und
 
 3. keine Bedenken gegen die abfallrechtliche Zulässigkeit des vorgesehenen Verwertungs- oder Beseitigungsweges und seine Einhaltung bestehen.
+
+Die Entlassung aus der Überwachung erfolgt durch schriftlichen Bescheid.
 
 (3) Maßstab für den Schutz der Bevölkerung ist, dass als Richtwert für die Exposition von Einzelpersonen der Bevölkerung, die durch die Beseitigung oder Verwertung bedingt ist, eine effektive Dosis von 1 Millisievert im Kalenderjahr auch ohne weitere Maßnahmen nach Abschluss der Verwertung oder Beseitigung nicht überschritten wird. Sollen die überwachungsbedürftigen Rückstände als Bauprodukt verwertet werden, so ist Maßstab für den Schutz der Bevölkerung, dass die Anforderungen der §§ 133 bis 135 erfüllt sind.
 
@@ -1418,6 +1620,8 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 
 (7) Sofern eine Entlassung überwachungsbedürftiger Rückstände aus der Überwachung nach diesem Gesetz, dem Atomgesetz oder nach einer auf Grund dieses Gesetzes oder des Atomgesetzes erlassenen Rechtsverordnung die Beseitigung nach den Vorschriften des Kreislaufwirtschaftsgesetzes oder den auf dessen Grundlage oder auf der Grundlage des bis zum 1. Juni 2012 geltenden Kreislaufwirtschafts- und Abfallgesetzes erlassenen Rechtsverordnungen vorsieht, dürfen diese Rückstände nach den genannten Vorschriften nicht wieder verwendet oder verwertet werden.
 
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
+
 ### § 63 — In der Überwachung verbleibende Rückstände; Verordnungsermächtigung
 
 (1) Ist eine Entlassung aus der Überwachung nach § 62 Absatz 2 nicht möglich, so hat der nach § 61 Absatz 1 Satz 1 Verpflichtete der zuständigen Behörde Art, Masse und spezifische Aktivität der in der Überwachung verbleibenden Rückstände sowie eine geplante Beseitigung oder Verwertung dieser Rückstände oder die Abgabe zu diesem Zweck innerhalb der Frist nach Satz 2 anzuzeigen. Die Anzeige hat nach Ablehnung eines Antrags nach § 62 Absatz 2 innerhalb eines Monats, anderenfalls unverzüglich, nachdem der Verpflichtete die Überwachungsbedürftigkeit nach § 61 Absatz 2 festgestellt hat, zu erfolgen.
@@ -1426,6 +1630,8 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 
 (3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, auf welche Weise in der Überwachung verbleibende Rückstände zu beseitigen sind.
 
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
+
 ### § 64 — Entfernung von Kontaminationen von Grundstücken
 
 (1) Wer industrielle oder bergbauliche Prozesse, bei denen überwachungsbedürftige Rückstände angefallen sind, beendet, hat Kontaminationen durch überwachungsbedürftige Rückstände vor Nutzung des Grundstücks durch Dritte, spätestens jedoch fünf Jahre nach Beendigung der Nutzung, so zu entfernen, dass die Rückstände keine Einschränkung der Nutzung begründen. Maßstab für eine Grundstücksnutzung ohne Einschränkungen ist, dass die Exposition, der Einzelpersonen der Bevölkerung durch die nicht entfernten Rückstände ausgesetzt sind, den Richtwert einer effektiven Dosis von 1 Millisievert im Kalenderjahr nicht überschreitet.
@@ -1433,6 +1639,8 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 (2) Der nach Absatz 1 Satz 1 Verpflichtete hat der zuständigen Behörde den Abschluss der Entfernung der Kontaminationen unter Beifügung geeigneter Nachweise nach Satz 2 innerhalb von drei Monaten mitzuteilen. Der Nachweis nach Satz 1 ist unter Anwendung der Grundsätze, die in einer Rechtsverordnung nach § 62 Absatz 6 Nummer 1 festgelegt werden, zu erbringen. Die Behörde kann verlangen, dass der Verbleib der entfernten Kontaminationen nachgewiesen wird.
 
 (3) Die zuständige Behörde kann im Einzelfall ganz oder teilweise von der Pflicht nach Absatz 1 befreien, wenn die vorgesehene Nutzung des Grundstücks oder Schutzmaßnahmen eine Exposition von mehr als 1 Millisievert effektive Dosis im Kalenderjahr für Einzelpersonen der Bevölkerung auch ohne Entfernung der Kontaminationen verhindern. Sie kann die Durchführung der Pflicht nach Absatz 1 auch zu einem späteren Zeitpunkt gestatten, wenn auf dem Grundstück weiterhin industrielle oder bergbauliche Prozesse nach § 61 Absatz 1 durchgeführt werden sollen.
+
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
 
 ### § 65 — Überwachung sonstiger Materialien; Verordnungsermächtigung
 
@@ -1446,9 +1654,13 @@ Wer eine nach § 56 Absatz 1 Satz 1 angezeigte Tätigkeit beendet oder derart ve
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, auf welche Weise Materialien zu beseitigen sind.
 
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
+
 ### § 66 — Mitteilungspflichten zur Betriebsorganisation
 
 Besteht bei juristischen Personen das vertretungsberechtigte Organ aus mehreren Mitgliedern oder sind bei sonstigen Personenvereinigungen mehrere vertretungsberechtigte Personen vorhanden, so ist der zuständigen Behörde mitzuteilen, wer von ihnen die Verpflichtungen nach diesem Unterabschnitt wahrnimmt. Die Gesamtverantwortung aller Organmitglieder oder vertretungsberechtigter Mitglieder der Personenvereinigung bleibt hiervon unberührt.
+
+> (+++ Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 (§§ 60 bis 66): zur Anwendung vgl. § 141 +++)
 
 ## Abschnitt 9: Ausnahme
 
@@ -1467,6 +1679,8 @@ Wer als Arbeitnehmer oder Arbeitnehmerin oder anderweitig unter der Aufsicht ste
 2. wer die Freigabe beantragen kann und
 
 3. welche Pflichten im Zusammenhang mit der Freigabe zu beachten sind, insbesondere dass und auf welche Weise über diese Stoffe Buch zu führen und der zuständigen Behörde Mitteilung zu erstatten ist.
+
+In der Rechtsverordnung können auch das Verfahren und die Mitteilungspflichten für die Fälle geregelt werden, in denen die Voraussetzungen für die Freigabe nicht mehr bestehen.
 
 (2) Sofern eine Freigabe radioaktiver Stoffe nach einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung die Beseitigung nach den Vorschriften des Kreislaufwirtschaftsgesetzes oder den auf dessen Grundlage oder auf der Grundlage des bis zum 1. Juni 2012 geltenden Kreislaufwirtschafts- und Abfallgesetzes erlassenen Rechtsverordnungen vorsieht, dürfen diese Stoffe nach den genannten Vorschriften nicht wieder verwendet oder verwertet werden.
 
@@ -1522,19 +1736,35 @@ Wer als Arbeitnehmer oder Arbeitnehmerin oder anderweitig unter der Aufsicht ste
 
 1. im Sinne des § 8 Absatz 1 jede unnötige Exposition oder Kontamination von Mensch und Umwelt vermieden wird und im Sinne des § 8 Absatz 2 jede Exposition oder Kontamination von Mensch und Umwelt unter Berücksichtigung aller Umstände des Einzelfalls auch unterhalb der Grenzwerte so gering wie möglich gehalten wird;
 
-2. die folgenden Vorschriften eingehalten werden: a)§ 27 Absatz 3, § 77 Satz 1, § 78 Absatz 1 bis 4, § 80 Absatz 1 und 2, § 83 Absatz 1, 3 Satz 1 und 4 und Absatz 5 und § 166 sowie nach Maßgabe des § 115 Absatz 1 Nummer 1 und Absatz 2 Nummer 1 die Vorschriften der §§ 113, 114 und 116 undb)§ 76 Absatz 2, § 85 Absatz 1 bis 3, § 90 Absatz 2, die §§ 167 und 168; § 27 Absatz 3, § 77 Satz 1, § 78 Absatz 1 bis 4, § 80 Absatz 1 und 2, § 83 Absatz 1, 3 Satz 1 und 4 und Absatz 5 und § 166 sowie nach Maßgabe des § 115 Absatz 1 Nummer 1 und Absatz 2 Nummer 1 die Vorschriften der §§ 113, 114 und 116 und § 76 Absatz 2, § 85 Absatz 1 bis 3, § 90 Absatz 2, die §§ 167 und 168;
+2. die folgenden Vorschriften eingehalten werden:
+
+a) § 27 Absatz 3, § 77 Satz 1, § 78 Absatz 1 bis 4, § 80 Absatz 1 und 2, § 83 Absatz 1, 3 Satz 1 und 4 und Absatz 5 und § 166 sowie nach Maßgabe des § 115 Absatz 1 Nummer 1 und Absatz 2 Nummer 1 die Vorschriften der §§ 113, 114 und 116 und
+
+b) § 76 Absatz 2, § 85 Absatz 1 bis 3, § 90 Absatz 2, die §§ 167 und 168;
 
 3. die Vorschriften und Schutzvorschriften einer auf Grund der §§ 24, 37 Absatz 1, von § 68 Absatz 1, der §§ 73, 76 Absatz 1, von § 79 Absatz 1, der §§ 81, 82, 85 Absatz 4, der §§ 86, 87, 89, 90 Absatz 1, von § 170 Absatz 9, § 171 erlassenen Rechtsverordnung eingehalten werden, soweit die Rechtsverordnung dies bestimmt, und
 
 4. die erforderlichen Maßnahmen gegen ein unbeabsichtigtes Kritischwerden von Kernbrennstoffen getroffen werden.
 
+Für Tätigkeiten nach § 4 Absatz 1 Satz 2 gilt Satz 1 entsprechend.
+
 (2) Der Strahlenschutzbeauftragte hat dafür zu sorgen, dass
 
-1. im Rahmen der ihm nach § 70 Absatz 2 übertragenen Aufgaben und Befugnisse a)die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Vorschriften eingehalten werden,b)die in Absatz 1 Satz 1 Nummer 3 genannten Vorschriften und Schutzvorschriften eingehalten werden,soweit nicht auf Grund der Rechtsverordnung nach Satz 2 allein der Strahlenschutzverantwortliche für die Einhaltung zu sorgen hat, und die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Vorschriften eingehalten werden, die in Absatz 1 Satz 1 Nummer 3 genannten Vorschriften und Schutzvorschriften eingehalten werden,
+1. im Rahmen der ihm nach § 70 Absatz 2 übertragenen Aufgaben und Befugnisse
+
+a) die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Vorschriften eingehalten werden,
+
+b) die in Absatz 1 Satz 1 Nummer 3 genannten Vorschriften und Schutzvorschriften eingehalten werden,
+
+soweit nicht auf Grund der Rechtsverordnung nach Satz 2 allein der Strahlenschutzverantwortliche für die Einhaltung zu sorgen hat, und
 
 2. die Bestimmungen des Bescheides über die Genehmigung, Freigabe oder Bauartzulassung und die von der zuständigen Behörde erlassenen Anordnungen und Auflagen eingehalten werden, soweit ihm deren Durchführung und Erfüllung nach § 70 Absatz 2 übertragen worden sind.
 
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, dass für die Einhaltung bestimmter in Absatz 1 Satz 1 Nummer 3 genannter Vorschriften und Schutzvorschriften allein der Strahlenschutzverantwortliche zu sorgen hat. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen, wie die Befugnisse des nach § 29 Absatz 1 Satz 1 Nummer 3 erforderlichen Strahlenschutzbeauftragten auszugestalten sind.
+
 (3) Der Strahlenschutzverantwortliche und der Strahlenschutzbeauftragte haben dafür zu sorgen, dass bei Gefahr für Mensch und Umwelt unverzüglich geeignete Maßnahmen zur Abwendung dieser Gefahr getroffen werden.
+
+> (+++ § 72: zur Anwendung vgl. § 208 Abs. 3 Halbsatz 3 +++) (+++ § 72 Abs. 1: zur Geltung vgl. § 172 Abs. 3 Satz 1 u. 3 +++) (+++ § 72 Abs. 2: zur Anwendung vgl. § 149 Abs. 5 Nr. 3 +++)
 
 ### § 73 — Verordnungsermächtigung für den Erlass einer Strahlenschutzanweisung
 
@@ -1614,6 +1844,8 @@ Für die Überprüfung der Zuverlässigkeit von Personen zum Schutz gegen unbefu
 
 17. welche weiteren Aufzeichnungs-, Aufbewahrungs-, Mitteilungs- und Vorlagepflichten im Zusammenhang mit den Pflichten nach den Nummern 1 bis 16 bestehen.
 
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
+
 (2) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass die Ergebnisse der nach der Rechtsverordnung nach Absatz 1 Satz 2 Nummer 11 ermittelten Daten zur Körperdosis von Personen, die der physikalischen Strahlenschutzkontrolle unterliegen oder sich in Strahlenschutzbereichen aufgehalten haben und weder einer beruflichen Exposition unterliegen noch Betreuungs- und Begleitpersonen sind, unverzüglich aufgezeichnet werden. Die Aufzeichnungen sind zehn Jahre ab dem Zeitpunkt der Erstellung aufzubewahren und der zuständigen Behörde auf Verlangen vorzulegen.
 
 (3) Das Grundrecht auf körperliche Unversehrtheit (Artikel 2 Absatz 2 Satz 1 des Grundgesetzes) wird nach Maßgabe des Absatzes 1 Satz 2 Nummer 10 eingeschränkt.
@@ -1634,6 +1866,8 @@ Der Grenzwert für die Summe der in allen Kalenderjahren ermittelten effektiven 
 
 3. für die Hände, die Unterarme, die Füße und Knöchel jeweils 500 Millisievert im Kalenderjahr.
 
+Für die Organ-Äquivalentdosis der Augenlinse gilt Absatz 1 Satz 2 entsprechend.
+
 (3) Für beruflich exponierte Personen unter 18 Jahren beträgt der Grenzwert der effektiven Dosis 1 Millisievert im Kalenderjahr. Der Grenzwert der Organ-Äquivalentdosis beträgt
 
 1. für die Augenlinse 15 Millisievert im Kalenderjahr,
@@ -1641,6 +1875,8 @@ Der Grenzwert für die Summe der in allen Kalenderjahren ermittelten effektiven 
 2. für die lokale Hautdosis 50 Millisievert im Kalenderjahr,
 
 3. für die Hände, die Unterarme, die Füße und Knöchel jeweils 50 Millisievert im Kalenderjahr.
+
+Abweichend davon kann die zuständige Behörde für Auszubildende und Studierende im Alter zwischen 16 und 18 Jahren einen Grenzwert von 6 Millisievert im Kalenderjahr für die effektive Dosis und jeweils 150 Millisievert im Kalenderjahr für die Organ-Äquivalentdosis der Haut, der Hände, der Unterarme, der Füße und Knöchel zulassen, wenn dies zur Erreichung des Ausbildungszieles notwendig ist.
 
 (4) Bei gebärfähigen Frauen beträgt der Grenzwert für die Organ-Äquivalentdosis der Gebärmutter 2 Millisievert im Monat. Für ein ungeborenes Kind, das auf Grund der Beschäftigung der Mutter einer Exposition ausgesetzt ist, beträgt der Grenzwert der effektiven Dosis vom Zeitpunkt der Mitteilung über die Schwangerschaft bis zu deren Ende 1 Millisievert.
 
@@ -1666,15 +1902,25 @@ Der Grenzwert für die Summe der in allen Kalenderjahren ermittelten effektiven 
 
 8. in welchen Fällen bei einer Person eine besondere ärztliche Überwachung durchzuführen ist und wie diese durchzuführen ist,
 
-9. dass und unter welchen Voraussetzungen a)die zuständige Behörde Ärzte zur ärztlichen Überwachung exponierter Personen ermächtigen darf (ermächtigte Ärzte),b)die Ermächtigung befristet werden kann, die zuständige Behörde Ärzte zur ärztlichen Überwachung exponierter Personen ermächtigen darf (ermächtigte Ärzte), die Ermächtigung befristet werden kann,
+9. dass und unter welchen Voraussetzungen
+
+a) die zuständige Behörde Ärzte zur ärztlichen Überwachung exponierter Personen ermächtigen darf (ermächtigte Ärzte),
+
+b) die Ermächtigung befristet werden kann,
 
 10. welche Aufgaben und Verpflichtungen, einschließlich der Pflicht zur Führung von Gesundheitsakten, die ermächtigten Ärzte haben,
 
-11. dass und unter welchen Voraussetzungen ein ermächtigter Arzt a)die Bescheinigung nach Nummer 6 dem Strahlenschutzverantwortlichen, der untersuchten Person, einem anderen ermächtigten Arzt und der zuständigen Behörde zu übermitteln hat,b)die Gesundheitsakte einem anderen ermächtigten Arzt und, bei Beendigung der Ermächtigung, einer von der zuständigen Behörde benannten Stelle zu übermitteln hat, die Bescheinigung nach Nummer 6 dem Strahlenschutzverantwortlichen, der untersuchten Person, einem anderen ermächtigten Arzt und der zuständigen Behörde zu übermitteln hat, die Gesundheitsakte einem anderen ermächtigten Arzt und, bei Beendigung der Ermächtigung, einer von der zuständigen Behörde benannten Stelle zu übermitteln hat,
+11. dass und unter welchen Voraussetzungen ein ermächtigter Arzt
+
+a) die Bescheinigung nach Nummer 6 dem Strahlenschutzverantwortlichen, der untersuchten Person, einem anderen ermächtigten Arzt und der zuständigen Behörde zu übermitteln hat,
+
+b) die Gesundheitsakte einem anderen ermächtigten Arzt und, bei Beendigung der Ermächtigung, einer von der zuständigen Behörde benannten Stelle zu übermitteln hat,
 
 12. dass bei der Aufstellung der Arbeitspläne für das fliegende Personal der ermittelten Exposition im Hinblick auf eine Verringerung der Dosen Rechnung zu tragen ist,
 
 13. welche weiteren Aufzeichnungs-, Aufbewahrungs-, Mitteilungs- und Vorlagepflichten im Zusammenhang mit den Pflichten nach den Nummern 1 bis 12 bestehen.
+
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
 
 (2) Die Gesundheitsakte nach der Rechtsverordnung nach Absatz 1 Satz 2 Nummer 10 hat die folgenden Angaben zu enthalten:
 
@@ -1686,7 +1932,11 @@ Der Grenzwert für die Summe der in allen Kalenderjahren ermittelten effektiven 
 
 4. Angaben über die Ergebnisse der besonderen ärztlichen Überwachung nach Absatz 1 Satz 2 Nummer 8,
 
-5. Angaben über die Entscheidung der zuständigen Behörde auf Grund der Rechtsverordnung nach Absatz 1 Satz 2 Nummer 6, a)dass die ärztliche Überwachung innerhalb eines kürzeren Zeitraums als dem in der Rechtsverordnung festgelegten Zeitraum durchzuführen ist,b)bei gesundheitlichen Bedenken gegen eine Beschäftigung, einschließlich des Gutachtens des ärztlichen Sachverständigen, und dass die ärztliche Überwachung innerhalb eines kürzeren Zeitraums als dem in der Rechtsverordnung festgelegten Zeitraum durchzuführen ist, bei gesundheitlichen Bedenken gegen eine Beschäftigung, einschließlich des Gutachtens des ärztlichen Sachverständigen, und
+5. Angaben über die Entscheidung der zuständigen Behörde auf Grund der Rechtsverordnung nach Absatz 1 Satz 2 Nummer 6,
+
+a) dass die ärztliche Überwachung innerhalb eines kürzeren Zeitraums als dem in der Rechtsverordnung festgelegten Zeitraum durchzuführen ist,
+
+b) bei gesundheitlichen Bedenken gegen eine Beschäftigung, einschließlich des Gutachtens des ärztlichen Sachverständigen, und
 
 6. Angaben über die erhaltene Körperdosis.
 
@@ -1744,6 +1994,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 10. bei der Planung welcher Tätigkeiten bauliche oder sonstige technische Schutzmaßnahmen zur Begrenzung der Exposition durch Störfälle zu treffen und welche Grundsätze und welche Höchstwerte für Expositionen dabei zu beachten sind.
 
+In der Rechtsverordnung können Verwaltungsbehörden des Bundes Aufgaben zur Qualitätssicherung, zur Verfahrensentwicklung für Probenahme, Analyse und Messung sowie zur Behandlung der Daten zugewiesen werden. Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
+
 > (+++ § 81: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ### § 82 — Verordnungsermächtigung für Pflichten des Strahlenschutzverantwortlichen im Zusammenhang mit Störfällen und Notfällen
@@ -1798,11 +2050,17 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. den Zeitpunkt und die Art der Anwendung,
 
-3. Angaben zur Exposition a)der untersuchten oder behandelten Person oder zur Ermittlung dieser Exposition sowieb)von Betreuungs- und Begleitpersonen, sofern nach der Rechtsverordnung nach § 86 Satz 2 Nummer 3 ihre Körperdosis zu ermitteln ist, der untersuchten oder behandelten Person oder zur Ermittlung dieser Exposition sowie von Betreuungs- und Begleitpersonen, sofern nach der Rechtsverordnung nach § 86 Satz 2 Nummer 3 ihre Körperdosis zu ermitteln ist,
+3. Angaben zur Exposition
+
+a) der untersuchten oder behandelten Person oder zur Ermittlung dieser Exposition sowie
+
+b) von Betreuungs- und Begleitpersonen, sofern nach der Rechtsverordnung nach § 86 Satz 2 Nummer 3 ihre Körperdosis zu ermitteln ist,
 
 4. den erhobenen Befund einer Untersuchung,
 
 5. den Bestrahlungsplan und das Bestrahlungsprotokoll einer Behandlung.
+
+Die Aufzeichnungen sind gegen unbefugten Zugriff und unbefugte Änderung zu sichern.
 
 (1a) Der Strahlenschutzverantwortliche hat dafür zu sorgen, dass eine Überschreitung diagnostischer Referenzwerte sowie die Gründe für diese Überschreitung aufgezeichnet werden.
 
@@ -1810,7 +2068,13 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 1. im Falle von Behandlungen für eine Dauer von 30 Jahren,
 
-2. im Falle von Untersuchungen a)einer volljährigen Person für eine Dauer von zehn Jahren,b)bei einer minderjährigen Person bis zur Vollendung ihres 28. Lebensjahres. einer volljährigen Person für eine Dauer von zehn Jahren, bei einer minderjährigen Person bis zur Vollendung ihres 28. Lebensjahres.
+2. im Falle von Untersuchungen
+
+a) einer volljährigen Person für eine Dauer von zehn Jahren,
+
+b) bei einer minderjährigen Person bis zur Vollendung ihres 28. Lebensjahres.
+
+Die zuständige Behörde kann verlangen, dass im Falle der Praxisaufgabe oder sonstigen Einstellung des Betriebes die Aufzeichnungen sowie die Röntgenbilder, die digitalen Bilddaten und die sonstigen Untersuchungsdaten unverzüglich bei einer von ihr bestimmten Stelle zu hinterlegen sind; dabei ist durch geeignete Maßnahmen sicherzustellen, dass die Wahrung des Patientengeheimnisses durch die bestimmte Stelle gewährleistet ist.
 
 (3) Der Strahlenschutzverantwortliche hat
 
@@ -1820,6 +2084,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. einem weiter untersuchenden oder behandelnden Arzt oder Zahnarzt Auskünfte über die Aufzeichnungen zu erteilen und ihm die Aufzeichnungen sowie die Röntgenbilder, die digitalen Bilddaten und die sonstigen Untersuchungsdaten vorübergehend zu überlassen.
 
+Bei der Weitergabe oder Übermittlung sind geeignete Maßnahmen zur Einhaltung der ärztlichen Schweigepflicht zu treffen. Der untersuchten oder behandelten Person ist auf deren Wunsch eine Abschrift der Aufzeichnungen zu überlassen.
+
 (4) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates festzulegen,
 
 1. dass einer Person, die unter Anwendung von ionisierender Strahlung oder radioaktiven Stoffen untersucht wurde, Informationen über die durchgeführte Untersuchung anzubieten sind, welchen Inhalt diese Informationen haben müssen und in welcher Form diese Informationen zur Verfügung zu stellen sind,
@@ -1827,6 +2093,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 2. welche Anforderungen an die Aufbewahrung von Aufzeichnungen, Röntgenbildern, digitalen Bilddaten und sonstigen Untersuchungsdaten zu stellen sind, insbesondere zur Sicherung ihrer Verfügbarkeit und Verhinderung von Datenverlusten,
 
 3. welche Anforderungen an die Weitergabe und Übermittlung von Aufzeichnungen, Röntgenbildern, digitalen Bilddaten und sonstigen Untersuchungsdaten zu stellen sind.
+
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
 
 ### § 86 — Verordnungsermächtigungen zum Schutz von Personen bei der Anwendung ionisierender Strahlung oder radioaktiver Stoffe am Menschen
 
@@ -1870,6 +2138,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 19. auf welche Weise Früherkennung durchzuführen ist und welche besonderen Anforderungen an die Ausrüstung, Geräte und Vorrichtungen sowie an das notwendige Wissen und die notwendigen Fertigkeiten im Hinblick auf die mögliche Strahlengefährdung und die anzuwendenden Schutzmaßnahmen des Personals zu stellen und Maßnahmen zur Qualitätssicherung erforderlich sind.
 
+In der Rechtsverordnung kann auch bestimmt werden, welche Informationen und personenbezogenen Daten der Strahlenschutzverantwortliche der ärztlichen und zahnärztlichen Stelle zur Wahrnehmung ihrer Aufgabe nach Satz 2 Nummer 9 zur Verfügung zu stellen hat sowie ob und unter welchen Voraussetzungen die ärztliche und die zahnärztliche Stelle diese Informationen und personenbezogenen Daten verarbeiten und aufbewahren und der zuständigen Behörde und anderen ärztlichen und zahnärztlichen Stellen übermitteln dürfen. In der Rechtsverordnung kann auch bestimmt werden, dass und auf welche Weise die ärztliche oder zahnärztliche Stelle die Ergebnisse ihrer Prüfungen, einschließlich des Namens und der Anschrift des Strahlenschutzverantwortlichen, an die Stelle übermitteln darf, die für die Qualitätsprüfung nach dem Neunten Abschnitt des Vierten Kapitels des Fünften Buches Sozialgesetzbuch zuständig ist; personenbezogene Daten der untersuchten oder behandelten Personen dürfen nicht übermittelt werden. Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
+
 ### § 87 — Verordnungsermächtigungen zum Schutz von Personen bei der Anwendung radioaktiver Stoffe oder ionisierender Strahlung am Tier in der Tierheilkunde
 
 Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zum Schutz der bei der Anwendung radioaktiver Stoffe oder ionisierender Strahlung in der Tierheilkunde anwesenden Personen festzulegen,
@@ -1877,6 +2147,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 1. welche Personen radioaktive Stoffe oder ionisierende Strahlung in der Tierheilkunde anwenden dürfen oder die Anwendung technisch durchführen dürfen und
 
 2. dass und auf welche Weise die Exposition von Tierbegleitpersonen zu beschränken ist.
+
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
 
 > (+++ § 87: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
@@ -1898,7 +2170,7 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 6. Verlust, Diebstahl oder Fund der hochradioaktiven Strahlenquelle.
 
-(3) Lesenden Zugriff auf das Register haben die nach den §§ 184, 185, 188, 190 und 191 zuständigen Behörden, die nach § 24 des Atomgesetzes zuständigen Behörden, das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe. Lesenden Zugriff haben zum Zweck der sofortigen Ermittlung eines Inhabers und der Eigenschaften einer hochradioaktiven Strahlenquelle auf Grund von Fund, Verlust oder der Gefahr missbräuchlicher Verwendung und bei Hinweisen und Ermittlungen im Zusammenhang mit der Bekämpfung des Nuklearterrorismus oder der Nuklearkriminalität sowie des Nuklearschmuggels oder des sonstigen illegalen grenzüberschreitenden Verbringens hochradioaktiver Strahlenquellen auch das Bundeskriminalamt und die Landeskriminalämter, die in der Rechtsverordnung nach § 58 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde, das Zollkriminalamt und die Verfassungsschutzbehörden des Bundes und der Länder gemäß ihren jeweiligen gesetzlichen Zuständigkeiten.
+(3) Lesenden Zugriff auf das Register haben die nach den §§ 184, 185, 188, 190 und 191 zuständigen Behörden, die nach § 24 des Atomgesetzes zuständigen Behörden, das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit und das Bundesamt für Bevölkerungsschutz und Katastrophenhilfe. Lesenden Zugriff haben zum Zweck der sofortigen Ermittlung eines Inhabers und der Eigenschaften einer hochradioaktiven Strahlenquelle auf Grund von Fund, Verlust oder der Gefahr missbräuchlicher Verwendung und bei Hinweisen und Ermittlungen im Zusammenhang mit der Bekämpfung des Nuklearterrorismus oder der Nuklearkriminalität sowie des Nuklearschmuggels oder des sonstigen illegalen grenzüberschreitenden Verbringens hochradioaktiver Strahlenquellen auch das Bundeskriminalamt und die Landeskriminalämter, die in der Rechtsverordnung nach § 93 Absatz 1 des Bundespolizeigesetzes bestimmte Bundespolizeibehörde, das Zollkriminalamt und die Verfassungsschutzbehörden des Bundes und der Länder gemäß ihren jeweiligen gesetzlichen Zuständigkeiten.
 
 (4) Auskünfte aus dem Register dürfen erteilt werden
 
@@ -1944,6 +2216,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 12. welche weiteren Aufzeichnungs-, Aufbewahrungs-, Mitteilungs-, Vorlage- und Hinterlegungspflichten im Zusammenhang mit den Pflichten nach den Nummern 1 bis 11 bestehen.
 
+Die Rechtsverordnung kann auch diejenigen Vorschriften der Rechtsverordnung festlegen, für deren Einhaltung der Strahlenschutzverantwortliche zu sorgen hat.
+
 ## Kapitel 6: Melde- und Informationspflichten
 
 ### § 90 — Verordnungsermächtigung für Pflichten, Aufgaben und Befugnisse bei Vorkommnissen; Aufzeichnungs-, Übermittlungs- und Aufbewahrungspflichten
@@ -1956,7 +2230,13 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. dass und auf welche Weise der Strahlenschutzverantwortliche ein Vorkommnis aufzuzeichnen und zu untersuchen hat, dass und für welchen Zeitraum er diesbezügliche Aufzeichnungen aufzubewahren hat,
 
-4. dass und auf welche Weise der Strahlenschutzverantwortliche der Aufsichtsbehörde a)ein Vorkommnis zu melden hat,b)Informationen und Erkenntnisse über Ursachen und Auswirkungen des Vorkommnisses sowie Maßnahmen zur Behebung oder Begrenzung der Auswirkungen des Vorkommnisses zu melden hat undc)Maßnahmen zur Vermeidung von Vorkommnissen zu melden hat, ein Vorkommnis zu melden hat, Informationen und Erkenntnisse über Ursachen und Auswirkungen des Vorkommnisses sowie Maßnahmen zur Behebung oder Begrenzung der Auswirkungen des Vorkommnisses zu melden hat und Maßnahmen zur Vermeidung von Vorkommnissen zu melden hat,
+4. dass und auf welche Weise der Strahlenschutzverantwortliche der Aufsichtsbehörde
+
+a) ein Vorkommnis zu melden hat,
+
+b) Informationen und Erkenntnisse über Ursachen und Auswirkungen des Vorkommnisses sowie Maßnahmen zur Behebung oder Begrenzung der Auswirkungen des Vorkommnisses zu melden hat und
+
+c) Maßnahmen zur Vermeidung von Vorkommnissen zu melden hat,
 
 5. dass und auf welche Weise die Aufsichtsbehörde Meldungen nach Nummer 4 erfasst, prüft und bewertet,
 
@@ -1996,6 +2276,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (3) Die Exposition der Bevölkerung und der Einsatzkräfte sowie die Kontamination der Umwelt sind bei Notfällen unter Beachtung des Standes der Wissenschaft und unter Berücksichtigung aller Umstände des jeweiligen Notfalls durch angemessene Maßnahmen auch unterhalb der Referenzwerte so gering wie möglich zu halten.
 
+> (+++ § 92: zur Anwendung vgl. § 119 +++) (+++ § 92: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
+
 ## Abschnitt 2: Referenz-, Dosis- und Kontaminationswerte; Abfälle und Anlagen
 
 ### § 93 — Referenzwerte für den Schutz der Bevölkerung; Verordnungsermächtigungen
@@ -2016,6 +2298,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 3. Evakuierung.
 
+Diese Werte beziehen sich auf die Dosis, die betroffene Personen in einem bestimmten Zeitraum nach Eintritt des Notfalls ohne Schutzmaßnahmen erhalten würden.
+
 (2) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, für mögliche Notfälle, für einen bereits eingetretenen Notfall und für eine nach einem Notfall bestehende Expositionssituation durch Rechtsverordnung mit Zustimmung des Bundesrates Grenzwerte für notfallbedingte Kontaminationen oder Dosisleistungen festzulegen
 
 1. für Einzelpersonen der Bevölkerung,
@@ -2031,6 +2315,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 6. für Fahrzeuge, Güter oder Gepäck und
 
 7. für kontaminierte Gebiete, insbesondere für kontaminierte Grundstücke und Gewässer,
+
+bei deren Überschreitung davon auszugehen ist, dass eine Gefahr für Einzelpersonen der Bevölkerung durch ionisierende Strahlung besteht. Diese Grenzwerte dienen der Durchführung optimierter Schutzstrategien nach § 98 Absatz 3 Satz 1 Nummer 1.
 
 (3) Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Rechtsverordnungen nach Absatz 2 aufzuheben, zeitlich befristet für unanwendbar zu erklären oder in ihrem Wortlaut einem verbleibenden Anwendungsbereich anzupassen, soweit sie durch den Erlass entsprechender Vorschriften in unmittelbar geltenden Rechtsakten der Europäischen Atomgemeinschaft oder der Europäischen Union unbefristet oder befristet unanwendbar geworden sind.
 
@@ -2059,6 +2345,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 1. zum Kreislaufwirtschaftsgesetz und zu den sonstigen für Abfälle geltenden Bundesgesetzen und zu den auf diese Gesetze gestützten Rechtsverordnungen und
 
 2. zu Bundesgesetzen, die für die Errichtung und den Betrieb der in Absatz 1 Satz 2 genannten Anlagen gelten, und zu den auf diese Gesetze gestützten Rechtsverordnungen.
+
+Ausnahmen dürfen nur geregelt, zugelassen oder erteilt werden, soweit Gefahren für die menschliche Gesundheit hierdurch nicht zu erwarten sind und Rechtsakte der Europäischen Union oder der Europäischen Atomgemeinschaft nicht entgegenstehen. Bei solchen Ausnahmen sind erhebliche Nachteile für die Allgemeinheit oder die Nachbarschaft zu vermeiden oder zu vermindern, soweit dies unter Berücksichtigung der radiologischen Lage und der anderen für die Ausnahme erheblichen Umstände des jeweiligen Notfalls möglich und angemessen ist. Bei den Ausnahmen und den ergänzenden Regelungen sind Anforderungen an die Vorsorge gegen schädliche Umwelteinwirkungen und sonstige Gefahren sowie gegen erhebliche Nachteile und erhebliche Belästigungen zu berücksichtigen, insbesondere dadurch, dass die dem Stand der Technik entsprechenden Maßnahmen ergriffen werden.
 
 (3) Die Regelungen nach Absatz 2 beziehen sich insbesondere auf
 
@@ -2106,7 +2394,11 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. zur Entsorgung von Abfällen, die durch einen Notfall kontaminiert sind oder kontaminiert sein können, Verpflichtete,
 
-3. Eigentümer und Betreiber sowie frühere Betreiber a)von Unternehmen, die solche Abfälle entsorgen oder entsorgt haben,b)der in § 95 Absatz 1 Satz 2 genannten Anlagen, auch wenn diese Anlagen stillgelegt sind, von Unternehmen, die solche Abfälle entsorgen oder entsorgt haben, der in § 95 Absatz 1 Satz 2 genannten Anlagen, auch wenn diese Anlagen stillgelegt sind,
+3. Eigentümer und Betreiber sowie frühere Betreiber
+
+a) von Unternehmen, die solche Abfälle entsorgen oder entsorgt haben,
+
+b) der in § 95 Absatz 1 Satz 2 genannten Anlagen, auch wenn diese Anlagen stillgelegt sind,
 
 4. Eigentümer und Besitzer von Grundstücken, auf denen die in § 95 Absatz 1 Satz 2 genannten Anlagen betrieben werden oder wurden, sowie
 
@@ -2134,6 +2426,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 2. das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit oder das Bundesministerium, das jeweils für abfallwirtschaftliche Regelungen außerhalb des Geltungsbereichs des Kreislaufwirtschaftsgesetzes oder für Regelungen über die Errichtung und den Betrieb der in § 95 Absatz 1 Satz 2 Nummer 2 genannten Anlagen zuständig ist, Regelungen nach § 95 Absatz 2 und 3
 
+durch Rechtsverordnung ohne die Zustimmung des Bundesrates und ohne das Einvernehmen der zu beteiligenden Bundesministerien erlassen (Eilverordnungen), soweit noch keine entsprechenden Regelungen bestehen oder die bestehenden Regelungen nicht angemessen sind.
+
 (2) Eilverordnungen treten spätestens sechs Monate nach ihrem Inkrafttreten außer Kraft. Ihre Geltungsdauer kann nur durch eine Rechtsverordnung mit Zustimmung des Bundesrates und im Einvernehmen mit den zu beteiligenden Bundesministerien verlängert werden. Eilverordnungen, die bestehende Regelungen ändern, sind unverzüglich aufzuheben, wenn der Bundesrat dies verlangt.
 
 ## Abschnitt 3: Notfallvorsorge
@@ -2142,7 +2436,11 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 (1) Bund und Länder stellen Notfallpläne nach den §§ 98, 99, 100 und 101 auf. In diesen Notfallplänen sind die geplanten angemessenen Reaktionen auf mögliche Notfälle anhand bestimmter Referenzszenarien darzustellen. Die darzustellenden Notfallreaktionen umfassen
 
-1. die Schutzmaßnahmen, die Folgendes beinhalten: a)Maßnahmen zur Vermeidung oder Verringerung einer Exposition und Kontamination von Mensch oder Umwelt undb)Maßnahmen zur medizinischen Behandlung oder Vorsorge nach einer Exposition, Maßnahmen zur Vermeidung oder Verringerung einer Exposition und Kontamination von Mensch oder Umwelt und Maßnahmen zur medizinischen Behandlung oder Vorsorge nach einer Exposition,
+1. die Schutzmaßnahmen, die Folgendes beinhalten:
+
+a) Maßnahmen zur Vermeidung oder Verringerung einer Exposition und Kontamination von Mensch oder Umwelt und
+
+b) Maßnahmen zur medizinischen Behandlung oder Vorsorge nach einer Exposition,
 
 2. andere Maßnahmen, die bei einem Notfall von den beteiligten Behörden und sonstigen Organisationen ergriffen werden sollen, um nachteilige Auswirkungen des Notfalls für die menschliche Gesundheit oder die Umwelt zu verhindern oder so gering wie möglich zu halten, insbesondere Maßnahmen zur Prüfung, Vorbereitung, Durchführung, Überwachung, Änderung oder Aufhebung von Schutzmaßnahmen sowie zur Zusammenarbeit und Abstimmung bei Notfällen.
 
@@ -2168,13 +2466,21 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 
 1. Referenzszenarien festzulegen, die dem Bund und den Ländern als Grundlage ihrer Planungen für Notfallreaktionen dienen, und
 
-2. folgende allgemeine Planungen für mögliche Notfälle innerhalb oder außerhalb des Geltungsbereichs dieses Gesetzes darzustellen: a)die Planungen des Bundes,b)die Planungen der Europäischen Union und der Europäischen Atomgemeinschaft, ihrer Mitgliedstaaten und von Drittstaaten sowiec)die Planungen internationaler Organisationen und die Planungen im Rahmen internationaler Verträge. die Planungen des Bundes, die Planungen der Europäischen Union und der Europäischen Atomgemeinschaft, ihrer Mitgliedstaaten und von Drittstaaten sowie die Planungen internationaler Organisationen und die Planungen im Rahmen internationaler Verträge.
+2. folgende allgemeine Planungen für mögliche Notfälle innerhalb oder außerhalb des Geltungsbereichs dieses Gesetzes darzustellen:
+
+a) die Planungen des Bundes,
+
+b) die Planungen der Europäischen Union und der Europäischen Atomgemeinschaft, ihrer Mitgliedstaaten und von Drittstaaten sowie
+
+c) die Planungen internationaler Organisationen und die Planungen im Rahmen internationaler Verträge.
 
 (3) Der allgemeine Notfallplan des Bundes umfasst insbesondere
 
 1. auf das jeweilige Referenzszenario optimal abgestimmte Strategien zum Schutz der Bevölkerung und der Einsatzkräfte, die auch besonders schutzbedürftige Personen berücksichtigen (optimierte Schutzstrategien), und
 
 2. die weiteren in Anlage 5 genannten Elemente.
+
+Der allgemeine Notfallplan des Bundes kann auch Hinweise auf die Notfallpläne der Länder, von Gemeinden und Gemeindeverbänden sowie von weiteren Organisationen, die an der Notfallvorsorge und -reaktion beteiligt sind, enthalten oder diese Notfallpläne zusammenfassend darstellen.
 
 > (+++ § 98 Abs. 3 Satz 2: zur Anwendung vgl. § 99 Abs. 3 +++)
 
@@ -2228,7 +2534,13 @@ Die Länder stellen allgemeine und besondere Notfallpläne auf. Diese Notfallpl�
 
 1. die organisatorischen Vorkehrungen für die Notfallreaktion und
 
-2. entsprechend den Notfallplänen der Informationsaustausch und die Zusammenarbeit der an der Notfallreaktion beteiligten Behörden, Organisationen und Strahlenschutzverantwortlichen bei a)der Lageerfassung und Lagebewertung,b)der Abstimmung der Entscheidungen der zuständigen Behörden undc)der Durchführung von angemessenen Schutzmaßnahmen. der Lageerfassung und Lagebewertung, der Abstimmung der Entscheidungen der zuständigen Behörden und der Durchführung von angemessenen Schutzmaßnahmen.
+2. entsprechend den Notfallplänen der Informationsaustausch und die Zusammenarbeit der an der Notfallreaktion beteiligten Behörden, Organisationen und Strahlenschutzverantwortlichen bei
+
+a) der Lageerfassung und Lagebewertung,
+
+b) der Abstimmung der Entscheidungen der zuständigen Behörden und
+
+c) der Durchführung von angemessenen Schutzmaßnahmen.
 
 > (+++ § 102: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
@@ -2258,13 +2570,23 @@ Die Länder stellen allgemeine und besondere Notfallpläne auf. Diese Notfallpl�
 
 (2) Die zuständigen Stellen des Bundes
 
-1. informieren die Bevölkerung nach Maßgabe des § 10 des Umweltinformationsgesetzes in geeigneter Weise a)über die Grundbegriffe der Radioaktivität und die Auswirkungen der Radioaktivität auf den Menschen und die Umwelt,b)über die in den Notfallplänen berücksichtigten Notfälle und ihre Folgen für Bevölkerung und Umwelt,c)über geplante Maßnahmen zur Warnung und zum Schutz der Bevölkerung bei möglichen Notfällenund über die Grundbegriffe der Radioaktivität und die Auswirkungen der Radioaktivität auf den Menschen und die Umwelt, über die in den Notfallplänen berücksichtigten Notfälle und ihre Folgen für Bevölkerung und Umwelt, über geplante Maßnahmen zur Warnung und zum Schutz der Bevölkerung bei möglichen Notfällen
+1. informieren die Bevölkerung nach Maßgabe des § 10 des Umweltinformationsgesetzes in geeigneter Weise
+
+a) über die Grundbegriffe der Radioaktivität und die Auswirkungen der Radioaktivität auf den Menschen und die Umwelt,
+
+b) über die in den Notfallplänen berücksichtigten Notfälle und ihre Folgen für Bevölkerung und Umwelt,
+
+c) über geplante Maßnahmen zur Warnung und zum Schutz der Bevölkerung bei möglichen Notfällen
+
+und
 
 2. geben der Bevölkerung Empfehlungen für das Verhalten bei möglichen Notfällen.
 
 (3) Die Länder informieren die Bevölkerung über die in Absatz 2 Nummer 1 genannten Angelegenheiten nach Maßgabe der landesrechtlichen Vorschriften und geben der Bevölkerung Empfehlungen für das Verhalten bei möglichen Notfällen, die die Empfehlungen nach Absatz 2 Nummer 2 ergänzen und konkretisieren.
 
 (4) Die Informationen und die Verhaltensempfehlungen sind regelmäßig und bei wesentlichen Änderungen zu aktualisieren und in aktualisierter Fassung unaufgefordert zu veröffentlichen. Sie müssen der Öffentlichkeit ständig zugänglich sein.
+
+> (+++ § 105 Abs. 2, 3 u. 4: zur Anwendung vgl. § 120 Abs. 2, 3 u. 5 +++) (+++ § 105: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ## Abschnitt 4: Radiologische Lage, Notfallreaktion
 
@@ -2312,6 +2634,8 @@ Die Länder übermitteln dem radiologischen Lagezentrum des Bundes unverzüglich
 
 7. Mitteilungen über die Wirksamkeit dieser Schutzmaßnahmen und Verhaltensempfehlungen.
 
+> (+++ §§ 107: zur Anwendung vgl. § 119 +++) (+++ § 107: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
+
 ### § 108 — Radiologisches Lagebild
 
 (1) Nach Eintritt eines überregionalen oder regionalen Notfalls wird ein radiologisches Lagebild erstellt. In dem radiologischen Lagebild werden die Informationen nach den §§ 106, 107 und 161 bis 163 und weitere relevante Informationen zu Art, Umfang und zu erwartender Entwicklung der radiologischen Lage aufbereitet, dargestellt und bewertet. Das radiologische Lagebild ist entsprechend der weiteren Entwicklung des Notfalls und der relevanten Informationen zu aktualisieren. Soweit eine Dosisabschätzung nach § 111 Absatz 1 vorliegt, ist auch diese in das radiologische Lagebild aufzunehmen.
@@ -2332,13 +2656,19 @@ Die Länder übermitteln dem radiologischen Lagezentrum des Bundes unverzüglich
 
 2. unmittelbar anwendbarer Rechtsakte der Europäischen Union und der Europäischen Atomgemeinschaft,
 
+soweit diese Rechtsvorschriften und Rechtsakte auch bei radiologischen Gefahren anwendbar sind. Bei den Entscheidungen sind die Notfallpläne zu beachten sowie die radiologische Lage und die anderen entscheidungserheblichen Umstände des jeweiligen Notfalls zu berücksichtigen.
+
 (2) Für die Bewertung der radiologischen Lage ist bei überregionalen und regionalen Notfällen das radiologische Lagebild nach § 108 maßgeblich.
 
 (3) Im weiteren Verlauf des Notfalls prüfen die zuständigen Behörden, ob die Schutzmaßnahmen geändert, ergänzt oder beendet werden sollen. Sie berücksichtigen dabei die Wirksamkeit der getroffenen Schutzmaßnahmen sowie Veränderungen der radiologischen Lage und der anderen Umstände des Notfalls.
 
+> (+++ §§ 109: zur Anwendung vgl. § 119 +++) (+++ § 109: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
+
 ### § 110 — Zusammenarbeit und Abstimmung bei Notfällen
 
 Die Behörden und Organisationen, die an Entscheidungen über Schutzmaßnahmen oder deren Durchführung beteiligt sind, arbeiten nach Maßgabe der Notfallpläne zusammen. Die Entscheidungen und Schutzmaßnahmen sind im erforderlichen Umfang aufeinander abzustimmen, soweit die rechtzeitige Durchführung angemessener Schutzmaßnahmen dadurch nicht verhindert oder unangemessen verzögert wird.
+
+> (+++ §§ 110: zur Anwendung vgl. § 119 +++) (+++ § 110: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ### § 111 — Dosisabschätzung, Abschätzung der Wirksamkeit der Schutzmaßnahmen, Anpassung der Notfallplanungen bei überregionalen und regionalen Notfällen
 
@@ -2386,7 +2716,11 @@ Die Behörden und Organisationen, die an Entscheidungen über Schutzmaßnahmen o
 
 3. für die Unterrichtung der Einsatzkräfte im Notfalleinsatz vorgesehen sind,
 
+sind über die gesundheitlichen Risiken, die ein Einsatz bei einem Notfall mit sich bringen kann, und über die bei einem Einsatz zu treffenden Schutz- und Überwachungsmaßnahmen angemessen zu unterrichten und entsprechend aus- und fortzubilden.
+
 (2) Die Unterrichtung, Aus- und Fortbildung berücksichtigt die in den Notfallplänen berücksichtigten Notfälle sowie die entsprechenden Arten des Einsatzes oder der Mitwirkungs- oder Unterrichtungsaufgaben. Die Inhalte der Unterrichtung, Aus- und Fortbildung und die Lehr- und Lernmittel werden regelmäßig auf den neuesten Stand gebracht. Soweit es zweckdienlich ist, soll die Aus- und Fortbildung auch die Teilnahme an Notfallübungen umfassen.
+
+> (+++ § 113: zur Anwendung vgl. § 116 +++) (+++ § 113: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ### § 114 — Schutz der Einsatzkräfte bei Notfalleinsätzen
 
@@ -2399,6 +2733,8 @@ Die Behörden und Organisationen, die an Entscheidungen über Schutzmaßnahmen o
 (4) Es ist anzustreben, dass Einsatzkräfte, die bei einem Notfall bereits eine effektive Dosis von mehr als 250 Millisievert erhalten haben oder bei denen der Grenzwert der Berufslebensdosis nach § 77 erreicht ist, bei weiteren Notfällen nicht in Situationen nach Absatz 3 eingesetzt werden.
 
 (5) Bei der Ermittlung oder Abschätzung der Exposition einer Einsatzkraft in einer Notfallexpositionssituation sind die ermittelten oder abgeschätzten Körperdosen aus allen Einsätzen zu addieren, die von der Einsatzkraft in dieser Notfallexpositionssituation ausgeführt werden. Die Exposition einer Einsatzkraft während ihres Einsatzes in einer Notfallexpositionssituation ist hinsichtlich des Grenzwertes für die Berufslebensdosis nach § 77 zu berücksichtigen.
+
+> (+++ § 114: zur Anwendung vgl. § 116 +++) (+++ § 114: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ### § 115 — Verantwortlichkeit für den Schutz der Einsatzkräfte
 
@@ -2414,7 +2750,13 @@ Die Behörden und Organisationen, die an Entscheidungen über Schutzmaßnahmen o
 
 1. die Strahlenschutzverantwortlichen hinsichtlich ihrer eigenen und der in ihrem Auftrag tätigen Einsatzkräfte,
 
-2. hinsichtlich der anderen Einsatzkräfte a)die Behörde, die den Notfalleinsatz mehrerer Behörden oder mitwirkender Organisationen leitet oderb)die Behörden und Organisationen, die für Maßnahmen der Notfallreaktion zuständig sind oder an diesen Maßnahmen mitwirken, soweit die Einsatzkräfte nicht einer den Notfalleinsatz leitenden Behörde unterstellt sind. die Behörde, die den Notfalleinsatz mehrerer Behörden oder mitwirkender Organisationen leitet oder die Behörden und Organisationen, die für Maßnahmen der Notfallreaktion zuständig sind oder an diesen Maßnahmen mitwirken, soweit die Einsatzkräfte nicht einer den Notfalleinsatz leitenden Behörde unterstellt sind.
+2. hinsichtlich der anderen Einsatzkräfte
+
+a) die Behörde, die den Notfalleinsatz mehrerer Behörden oder mitwirkender Organisationen leitet oder
+
+b) die Behörden und Organisationen, die für Maßnahmen der Notfallreaktion zuständig sind oder an diesen Maßnahmen mitwirken, soweit die Einsatzkräfte nicht einer den Notfalleinsatz leitenden Behörde unterstellt sind.
+
+> (+++ § 115: zur Anwendung vgl. § 116 +++) (+++ § 115: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
 ### § 116 — Schutz der Einsatzkräfte bei anderen Gefahrenlagen
 
@@ -2433,6 +2775,8 @@ Bei der Vorbereitung und Durchführung von Einsätzen, die nicht der Bekämpfung
 3. die in § 76 Absatz 1 und § 79 genannten weiteren Regelungen über die physikalische Strahlenschutzkontrolle, Schutzbereiche, Schutz-, Vorsorge- und Überwachungsmaßnahmen zum Schutz der Einsatzkräfte zu treffen,
 
 4. zu bestimmen, welche Personen, Behörden oder Organisationen für die nach Nummer 3 geregelten Maßnahmen zum Schutz der Einsatzkräfte verantwortlich sind.
+
+Rechtsverordnungen nach Satz 1 Nummer 2 bis 4 bedürfen der Zustimmung des Bundesrates.
 
 (2) Bei Eilbedürftigkeit nach Eintritt eines Notfalls kann das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit Regelungen nach Absatz 1 Satz 1 Nummer 2 bis 4 durch Rechtsverordnung ohne die Zustimmung des Bundesrates erlassen (Eilverordnungen), soweit noch keine entsprechenden Regelungen bestehen. Eilverordnungen treten spätestens sechs Monate nach ihrem Inkrafttreten außer Kraft. Ihre Geltungsdauer kann nur durch eine Rechtsverordnung mit Zustimmung des Bundesrates und im Einvernehmen mit den zu beteiligenden Bundesministerien verlängert werden. Eilverordnungen, die bestehende Regelungen ändern, sind unverzüglich aufzuheben, wenn der Bundesrat dies verlangt.
 
@@ -2502,6 +2846,8 @@ In einer nach einem Notfall bestehenden Expositionssituation sind die §§ 92 un
 
 2. in den nach § 121 Absatz 1 Satz 1 festgelegten Gebieten zusätzlich die in der Rechtsverordnung nach Absatz 2 bestimmten Maßnahmen eingehalten werden.
 
+Die Pflicht nach Satz 1 kann auch auf andere Weise erfüllt werden.
+
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Maßnahmen zum Schutz vor Radon für zu errichtende Gebäude innerhalb der nach § 121 Absatz 1 Satz 1 festgelegten Gebiete zu bestimmen.
 
 (3) Die zuständige Behörde kann von der Pflicht nach Absatz 1 Satz 1 auf Antrag befreien, soweit die Anforderungen im Einzelfall durch einen unangemessenen Aufwand oder in sonstiger Weise zu einer unbilligen Härte führen. Eine unbillige Härte kann insbesondere vorliegen, wenn eine Überschreitung des Referenzwerts in dem Gebäude auch ohne Maßnahmen nicht zu erwarten ist.
@@ -2534,6 +2880,8 @@ Der Referenzwert für die über das Jahr gemittelte Radon-222-Aktivitätskonzent
 
 2. die Art des Arbeitsplatzes einem der Arbeitsfelder nach Anlage 8 zuzuordnen ist.
 
+Im Falle des Satzes 1 Nummer 1 muss die Messung innerhalb von 18 Monaten nach der Festlegung des Gebiets und Aufnahme der beruflichen Betätigung an dem Arbeitsplatz und im Falle des Satzes 1 Nummer 2 innerhalb von 18 Monaten nach Aufnahme der beruflichen Betätigung an dem Arbeitsplatz erfolgt sein. Der für den Arbeitsplatz Verantwortliche hat erneute Messungen der Radon-222-Aktivitätskonzentration in der Luft zu veranlassen, wenn Änderungen am Arbeitsplatz vorgenommen werden, die dazu führen können, dass die Radon-222-Aktivitätskonzentration in der Luft über dem Referenzwert nach § 126 liegt; Satz 2 gilt in diesem Fall entsprechend. Die zuständige Behörde kann anordnen, dass der für den Arbeitsplatz Verantwortliche auch für andere Arbeitsplätze in Innenräumen Messungen der Radon-222-Aktivitätskonzentration in der Luft zu veranlassen hat, wenn Anhaltspunkte dafür vorliegen, dass die Radon-222-Aktivitätskonzentration in der Luft über dem Referenzwert nach § 126 liegt. Die zuständige Behörde kann im Einzelfall die Frist nach Satz 2 um längstens sechs Monate verlängern, wenn die Frist auf Grund von Umständen, die von dem für den Arbeitsplatz Verantwortlichen nicht zu vertreten sind, nicht eingehalten werden kann.
+
 (2) Verantwortlich für einen Arbeitsplatz ist,
 
 1. wer in seiner Betriebsstätte eine Betätigung beruflich ausübt oder ausüben lässt oder
@@ -2557,6 +2905,8 @@ Der Referenzwert für die über das Jahr gemittelte Radon-222-Aktivitätskonzent
 1. aus überwiegenden Belangen des Arbeits- oder Gesundheitsschutzes oder
 
 2. aus der Natur des Arbeitsplatzes.
+
+Im Falle der Verantwortlichkeit nach § 127 Absatz 2 Nummer 2 hat der für den Arbeitsplatz Verantwortliche den Dritten unverzüglich nach Bekanntwerden der Gründe darüber zu unterrichten.
 
 ### § 129 — Anmeldung
 
@@ -2656,6 +3006,8 @@ Der Referenzwert für die effektive Dosis aus äußerer Exposition von Einzelper
 
 2. die Verwendung des Bauprodukts zur Herstellung von Gebäuden mit Aufenthaltsräumen untersagen, wenn der Referenzwert nicht eingehalten werden kann.
 
+Das Bauprodukt darf erst nach Ablauf der Monatsfrist oder nach Maßgabe der behördlichen Entscheidung in Verkehr gebracht werden.
+
 (4) Der Verpflichtete hat den Bauherrn, den Entwurfsverfasser und den Unternehmer im Sinne der jeweils anwendbaren Landesbauordnungen hinsichtlich der getroffenen Einschränkungen zu informieren. Soweit diese Personen nicht bekannt sind, ist das Bauprodukt mit Begleitpapieren zu versehen, aus denen die Verwendungseinschränkungen hervorgehen.
 
 ## Abschnitt 1: Radioaktive Altlasten
@@ -2669,6 +3021,8 @@ Der Referenzwert für die effektive Dosis aus äußerer Exposition von Einzelper
 (3) Bei der Ermittlung der Exposition zur Bestimmung einer radioaktiven Altlast ist die planungsrechtlich zulässige Nutzung der Grundstücke und ihrer Umgebung sowie das sich daraus ergebende Schutzbedürfnis zu beachten. Fehlen planungsrechtliche Festsetzungen, so ist die Prägung des Gebiets unter Berücksichtigung der absehbaren Entwicklung zugrunde zu legen. Liegen auf Teilflächen gegenüber der nach den Sätzen 1 oder 2 zugrunde zu legenden Nutzung abweichende Nutzungen vor, die zu höheren Expositionen führen können, sind diese zu berücksichtigen.
 
 (4) Besteht die Besorgnis, dass eine radioaktive Altlast einen Grundwasserleiter beeinflusst, ist abweichend von Absatz 3 grundsätzlich eine Nutzung des Grundwassers zu unterstellen.
+
+> (+++ § 136: zur Nichtanwendung vgl. § 150 Abs. 1 +++) (+++ § 136 Abs. 3 u. 4: zur Anwendung vgl. § 143 Abs. 2 u. § 149 Abs. 4 +++)
 
 ### § 137 — Verantwortlichkeit für radioaktive Altlasten
 
@@ -2716,6 +3070,8 @@ Der Referenzwert für die effektive Dosis aus äußerer Exposition von Einzelper
 
 6. die von der radioaktiven Altlast ausgehenden, Radionuklide enthaltenden Emissionen und Immissionen, einschließlich der Direktstrahlung, zu überwachen.
 
+§ 13 Absatz 2 und § 18 Satz 1 des Bundes-Bodenschutzgesetzes gelten entsprechend.
+
 (2) Die nach Absatz 1 Satz 1 Nummer 3 und 5 durchzuführenden Maßnahmen sollen auf wissenschaftlich begründeten, technisch und wirtschaftlich durchführbaren Verfahren beruhen, die in der praktischen Anwendung erprobt und bewährt sind oder die ihre praktische Eignung als gesichert erscheinen lassen. Art, Umfang und Dauer der Maßnahmen sind zu optimieren.
 
 (3) Wird während der Sanierungsmaßnahmen vorübergehend die Exposition erhöht, so soll diese einen Richtwert für die effektive Dosis von 6 Millisievert im Kalenderjahr für Einzelpersonen der Bevölkerung nicht überschreiten. Dabei soll infolge von Einleitungen in oberirdische Gewässer der Richtwert für die effektive Dosis von 1 Millisievert im Kalenderjahr für Einzelpersonen der Bevölkerung nicht überschritten werden.
@@ -2726,21 +3082,29 @@ Der Referenzwert für die effektive Dosis aus äußerer Exposition von Einzelper
 
 2. Anforderungen an die Optimierung der Maßnahmen nach Absatz 2 Satz 2 festzulegen.
 
+> (+++ § 139: zur Nichtanwendung vgl. § 150 Abs. 1 +++) (+++ § 139 Abs. 2: zur Anwendung vgl. § 143 Abs. 2 +++)
+
 ### § 140 — Weitere Pflichten im Zusammenhang mit der Durchführung von Maßnahmen
 
 (1) Der für die radioaktive Altlast Verantwortliche hat der zuständigen Behörde unverzüglich den Beginn und den Abschluss der Maßnahmen mitzuteilen und geeignete Nachweise über die Wirksamkeit der durchgeführten Maßnahmen vorzulegen.
 
 (2) Wer nach Durchführung von Maßnahmen nach § 139 Absatz 1 Satz 1 Nummer 3 und 5 beabsichtigt, Veränderungen an dem betroffenen Grundstück vorzunehmen, insbesondere Änderungen der Nutzung sowie das Aufbringen oder Entfernen von Stoffen, hat dies vier Wochen vor dem beabsichtigten Beginn der zuständigen Behörde mitzuteilen und nachzuweisen, dass infolge der Veränderung die Exposition nicht erhöht wird.
 
+> (+++ § 140: zur Anwendung vgl. § 149 Abs. 4 +++) (+++ § 140: zur Nichtanwendung vgl. § 150 Abs. 1 +++)
+
 ### § 141 — Anwendung der Vorschriften für Tätigkeiten mit Rückständen
 
 Abweichend von den §§ 138 bis 140 finden die Vorschriften von Teil 2 Kapitel 2 Abschnitt 8 Unterabschnitt 2 dieses Gesetzes entsprechende Anwendung, wenn Rückstände oder sonstige Materialien vom verunreinigten Grundstück, auch zum Zweck der Sanierung des Grundstücks, entfernt werden, es sei denn, die Rückstände oder Materialien werden bei der Sanierung anderer radioaktiver Altlasten verwendet.
+
+> (+++ § 141: zur Anwendung vgl. § 149 Abs. 4 +++) (+++ § 141: zur Nichtanwendung vgl. § 150 Abs. 1 +++)
 
 ### § 142 — Information der Öffentlichkeit; Erfassung
 
 (1) Die zuständige Behörde informiert die betroffene Öffentlichkeit über die radioaktive Altlast und die von ihr ausgehende Exposition sowie über die getroffenen Sanierungsmaßnahmen, sonstigen Maßnahmen zur Verhinderung oder Verminderung der Exposition und Nachsorgemaßnahmen.
 
 (2) Die zuständigen Behörden erfassen die festgestellten radioaktiven Altlasten und altlastverdächtigen Flächen.
+
+> (+++ § 142: zur Anwendung vgl. § 149 Abs. 4 +++) (+++ § 142: zur Nichtanwendung vgl. § 150 Abs. 1 +++)
 
 ### § 143 — Sanierungsplanung; Verordnungsermächtigung
 
@@ -2751,6 +3115,8 @@ Abweichend von den §§ 138 bis 140 finden die Vorschriften von Teil 2 Kapitel 2
 2. Angaben über die bisherige und künftige Nutzung der zu sanierenden Grundstücke und
 
 3. die Darstellung der vorgesehenen Sanierungsmaßnahmen, sonstigen Maßnahmen zur Verhinderung oder Verminderung der Exposition und Nachsorgemaßnahmen.
+
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über den Inhalt von Sanierungsplänen zu erlassen.
 
 (2) § 136 Absatz 3 und 4 und § 139 Absatz 2 dieses Gesetzes sowie § 13 Absatz 2 und 4 und § 18 Satz 1 des Bundes-Bodenschutzgesetzes gelten entsprechend. Die zuständige Behörde kann den Sanierungsplan, auch mit Abänderungen oder mit Nebenbestimmungen, für verbindlich erklären.
 
@@ -2765,6 +3131,8 @@ Abweichend von den §§ 138 bis 140 finden die Vorschriften von Teil 2 Kapitel 2
 2. ein für die radioaktive Altlast Verantwortlicher nicht oder nicht rechtzeitig herangezogen werden kann oder
 
 3. auf Grund der Komplexität der Altlastensituation, insbesondere auf Grund der großflächigen Ausdehnung der Kontamination oder der Anzahl der betroffenen Verpflichteten, ein koordiniertes Vorgehen erforderlich ist.
+
+Für den Sachverständigen gilt § 18 Satz 1 des Bundes-Bodenschutzgesetzes entsprechend.
 
 (2) Die zuständige Behörde kann den Sanierungsplan, auch mit Abänderungen oder mit Nebenbestimmungen, für verbindlich erklären.
 
@@ -2807,6 +3175,8 @@ Abweichend von den §§ 138 bis 140 finden die Vorschriften von Teil 2 Kapitel 2
 (1) Die Kosten der nach § 138 Absatz 3, § 139 Absatz 1, den §§ 143 und 144 Absatz 1 Nummer 1 angeordneten Maßnahmen tragen die zur Durchführung Verpflichteten. Bestätigen im Falle des § 138 Absatz 3 die Untersuchungen den Verdacht nicht, sind den zur Untersuchung Herangezogenen die Kosten zu erstatten, wenn sie die den Verdacht begründenden Umstände nicht zu vertreten haben. In den Fällen des § 144 Absatz 1 Nummer 2 und 3 trägt derjenige die Kosten, von dem die Erstellung eines Sanierungsplans hätte verlangt werden können.
 
 (2) Mehrere Verantwortliche haben unabhängig von ihrer Heranziehung untereinander einen Ausgleichsanspruch. Soweit nichts anderes vereinbart wird, bestimmt sich der Umfang des zu leistenden Ausgleichs danach, inwieweit der die Sanierungspflicht begründende Zustand den einzelnen Verpflichteten zuzuordnen ist; § 426 Absatz 1 Satz 2 des Bürgerlichen Gesetzbuches findet entsprechend Anwendung. Der Ausgleichsanspruch verjährt in drei Jahren; die §§ 438, 548 und 606 des Bürgerlichen Gesetzbuches sind nicht anzuwenden. Die Verjährung beginnt nach der Beitreibung der Kosten, wenn eine Behörde Maßnahmen selbst ausführt, im Übrigen nach der Beendigung der Maßnahmen durch den Verpflichteten zu dem Zeitpunkt, zu dem der Verpflichtete von der Person des Ersatzpflichtigen Kenntnis erlangt. Der Ausgleichsanspruch verjährt ohne Rücksicht auf diese Kenntnis 30 Jahre nach der Beendigung der Maßnahmen. Für Streitigkeiten steht der Rechtsweg vor den ordentlichen Gerichten offen.
+
+> (+++ § 146: zur Nichtanwendung vgl. § 150 Abs. 1 +++) (+++ § 146 Abs. 2: zur Anwendung vgl. § 157 +++)
 
 ### § 147 — Wertausgleich; Verordnungsermächtigung
 
@@ -2904,6 +3274,8 @@ Auf die infolge eines Notfalls kontaminierten Grundstücke, Teile von Grundstüc
 
 3. die gesammelten Erkenntnisse insgesamt zu bewerten.
 
+§ 53 des Atomgesetzes bleibt unberührt.
+
 (2) Sofern es sich bei der sonstigen bestehenden Expositionssituation um kontaminierte Konsumgüter oder sonstige im Wirtschaftskreislauf befindliche Waren handelt, kann die Expositionssituation nicht außer Acht gelassen werden, wenn diese Konsumgüter oder sonstigen Waren
 
 1. künstlich erzeugte Radionuklide enthalten, deren Aktivität und spezifische Aktivität die Freigrenzen, die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegt sind, überschreiten oder
@@ -2933,6 +3305,8 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird erm�
 1. die festgelegten Sanierungs- und sonstigen Maßnahmen zur Verhinderung oder Verminderung der Exposition durchzuführen und
 
 2. nach Abschluss der Maßnahmen die effektive Dosis der Arbeitskräfte, die einer beruflichen Exposition ausgesetzt waren, und von Einzelpersonen der Bevölkerung zu ermitteln.
+
+Die zuständige Behörde koordiniert die Maßnahmen nach Satz 1.
 
 (4) Die zuständige Behörde bewertet in regelmäßigen Abständen die ergriffenen Maßnahmen. Sie kann von einem oder mehreren für die Expositionssituation Verantwortlichen die Übermittlung von Unterlagen verlangen, die zur Bewertung erforderlich sind.
 
@@ -2986,7 +3360,17 @@ Die Bestimmungen dieses Kapitels gelten nicht für nach einem Notfall bestehende
 
 (1) Aufgaben des Bundes sind
 
-1. die großräumige Ermittlung a)der Radioaktivität in der Luft,b)der Radioaktivität in Niederschlägen,c)der Radioaktivität in Bundeswasserstraßen und in der Nord- und Ostsee außerhalb der Bundeswasserstraßen sowie in Meeresorganismen,d)der Radioaktivität auf der Bodenoberfläche unde)der Gamma-Ortsdosisleistung, der Radioaktivität in der Luft, der Radioaktivität in Niederschlägen, der Radioaktivität in Bundeswasserstraßen und in der Nord- und Ostsee außerhalb der Bundeswasserstraßen sowie in Meeresorganismen, der Radioaktivität auf der Bodenoberfläche und der Gamma-Ortsdosisleistung,
+1. die großräumige Ermittlung
+
+a) der Radioaktivität in der Luft,
+
+b) der Radioaktivität in Niederschlägen,
+
+c) der Radioaktivität in Bundeswasserstraßen und in der Nord- und Ostsee außerhalb der Bundeswasserstraßen sowie in Meeresorganismen,
+
+d) der Radioaktivität auf der Bodenoberfläche und
+
+e) der Gamma-Ortsdosisleistung,
 
 2. die Entwicklung und Festlegung von Probenahme-, Analyse-, Mess- und Berechnungsverfahren zur Ermittlung der Umweltradioaktivität sowie die Durchführung von Vergleichsmessungen und Vergleichsanalysen,
 
@@ -3060,6 +3444,8 @@ Die Beauftragten der zuständigen Behörden sind berechtigt, Grundstücke und Be
 
 4. bei anmeldebedürftigen sonstigen bestehenden Expositionssituationen.
 
+Für den Nachweis, dass die jeweils geltenden Grenzwerte nicht überschritten wurden, ist die Summe entscheidend.
+
 (2) Außerhalb des räumlichen Geltungsbereichs dieses Gesetzes erfolgte Expositionen, die denen nach Absatz 1 entsprechen, sind bei der Ermittlung der beruflichen Exposition zu berücksichtigen.
 
 ### § 167 — Aufzeichnungs-, Aufbewahrungs- und behördliche Mitteilungspflichten für die ermittelte Körperdosis bei beruflicher Exposition
@@ -3076,6 +3462,8 @@ Die Beauftragten der zuständigen Behörden sind berechtigt, Grundstücke und Be
 
 5. die Beschäftigungsmerkmale und die Expositionsverhältnisse
 
+unverzüglich aufzuzeichnen.
+
 (2) Die zur Aufzeichnung Verpflichteten haben die Aufzeichnungen so lange aufzubewahren, bis die überwachte Person das 75. Lebensjahr vollendet hat oder vollendet hätte, mindestens jedoch 30 Jahre nach Beendigung der jeweiligen Beschäftigung.
 
 (3) Die zur Aufzeichnung Verpflichteten haben die Aufzeichnungen auf Verlangen der zuständigen Behörde vorzulegen oder bei einer von dieser zu bestimmenden Stelle zu hinterlegen. § 168 Absatz 2 bleibt unberührt. Die zur Aufzeichnung Verpflichteten haben die Ermittlungsergebnisse bei einem Wechsel des Beschäftigungsverhältnisses dem neuen Arbeitgeber auf Verlangen mitzuteilen, wenn weiterhin eine Beschäftigung mit beruflicher Exposition ausgeübt wird. Satz 3 gilt entsprechend für fliegendes Personal, das in einem Luftfahrzeug eines anderen Strahlenschutzverantwortlichen tätig wird. Die zur Aufzeichnung Verpflichteten haben die Aufzeichnungen, die infolge einer Beendigung der Beschäftigung nicht mehr benötigt werden, der nach Landesrecht zuständigen Stelle zu übergeben.
@@ -3085,6 +3473,8 @@ Die Beauftragten der zuständigen Behörden sind berechtigt, Grundstücke und Be
 1. Überschreitungen der Grenzwerte der Körperdosis und
 
 2. die Körperdosen bei besonders zugelassenen Expositionen nach der Rechtsverordnung nach § 79 Absatz 1 Satz 2 Nummer 1.
+
+Dabei sind die Personendaten der betroffenen Personen und die ermittelte Körperdosis sowie die Gründe für eine Überschreitung der Grenzwerte der Körperdosis anzugeben. Die zur Aufzeichnung Verpflichteten sind verpflichtet, den betroffenen Personen unverzüglich die Körperdosis mitzuteilen.
 
 ### § 168 — Übermittlung der Ergebnisse der Ermittlung der Körperdosis
 
@@ -3168,6 +3558,8 @@ Die Beauftragten der zuständigen Behörden sind berechtigt, Grundstücke und Be
 
 3. den Strahlenschutzverantwortlichen, den Verpflichteten nach § 131 Absatz 1 oder § 145 Absatz 1 Satz 1, den Verantwortlichen nach § 115 Absatz 2 oder § 153 Absatz 1.
 
+Die Personen nach Nummer 4 übermitteln dem Strahlenschutzregister zur Erzeugung der persönlichen Kennnummer die Versicherungsnummer oder Identifikationsnummer nach Absatz 3 zusätzlich zu den für die Zuordnung erforderlichen Daten nach Absatz 2.
+
 (5) Auskünfte aus dem Strahlenschutzregister werden erteilt, soweit dies für die Wahrnehmung der Aufgaben des Empfängers erforderlich ist,
 
 1. einer zuständigen Behörde,
@@ -3179,6 +3571,8 @@ Die Beauftragten der zuständigen Behörden sind berechtigt, Grundstücke und Be
 4. auf Antrag einem Verantwortlichen nach § 115 Absatz 2 über Daten für Personen, für die er verantwortlich ist,
 
 5. auf Antrag einem Träger der gesetzlichen Unfallversicherung über Daten, die bei ihm versicherte Personen betreffen.
+
+Das Bundesamt für Strahlenschutz kann den in Satz 1 Nummer 1 und 2 genannten Behörden und Messstellen die Daten nach Absatz 2 sowie Auswertungen aus diesen Daten auch durch automatisierte Abrufverfahren übermitteln, soweit die Daten zur Wahrnehmung der Aufgaben der abrufenden Behörden und Messstellen erforderlich sind. Die in Satz 1 Nummer 1 und 2 genannten Behörden dürfen die Daten nach Satz 2 im automatisierten Verfahren beim Bundesamt für Strahlenschutz abrufen, soweit dies für die Wahrnehmung ihrer Aufgaben erforderlich ist. Die zuständige Behörde kann Auskünfte aus dem Strahlenschutzregister an einen Strahlenschutzverantwortlichen, Verpflichteten oder Verantwortlichen, an deren Strahlenschutzbeauftragten sowie an ermächtigte Ärzte nach § 79 Absatz 1 Satz 2 Nummer 9 Buchstabe a weitergeben, soweit dies zur Wahrnehmung ihrer Aufgaben erforderlich ist.
 
 (6) Die Übermittlung der im Strahlenschutzregister gespeicherten personenbezogenen Daten zu Zwecken der wissenschaftlichen Forschung (Forschungszwecken) an Dritte ist nur unter den Voraussetzungen der Absätze 7 und 8 zulässig. Soweit die betroffenen Personen nicht in die Veröffentlichung der sie betreffenden Daten eingewilligt haben, dürfen Forschungsergebnisse nur anonymisiert veröffentlicht werden. Auch nach dem Tod der betroffenen Personen sind die Bestimmungen des Bundesdatenschutzgesetzes und der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung einzuhalten.
 
@@ -3215,6 +3609,8 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des 
 3. Prüfung von Anlagen zur Erzeugung ionisierender Strahlung, von Bestrahlungsvorrichtungen und von Geräten für die Gammaradiographie,
 
 4. Dichtheitsprüfung von umschlossenen radioaktiven Stoffen sowie von bauartzugelassenen Vorrichtungen, die radioaktive Stoffe enthalten.
+
+Der behördlich bestimmte Sachverständige bedarf für die Ausübung der Sachverständigentätigkeit weder einer Genehmigung noch muss er sie anzeigen.
 
 (2) Der behördlich bestimmte Sachverständige muss unabhängig sein von Personen, die an der Herstellung, am Vertrieb oder an der Instandhaltung von Anlagen zur Erzeugung ionisierender Strahlung, Bestrahlungsvorrichtungen, Röntgeneinrichtungen, Störstrahlern oder umschlossenen radioaktiven Stoffen beteiligt sind. Der behördlich bestimmte Sachverständige oder, bei juristischen Personen oder sonstigen Personenvereinigungen, die Personen, die Aufgaben als behördlich bestimmte Sachverständige wahrnehmen, müssen die erforderliche Fachkunde im Strahlenschutz besitzen. Der behördlich bestimmte Sachverständige darf keinen fachlichen Weisungen im Hinblick auf die Sachverständigentätigkeit unterliegen.
 
@@ -3296,6 +3692,8 @@ Die Durchführung dieses Gesetzes und der auf dieses Gesetz gestützten Rechtsve
 
 3. § 20 des Atomgesetzes über Sachverständige.
 
+§ 31c Absatz 2 bleibt unberührt.
+
 (2) Die zuständige Behörde kann im Einzelfall diejenigen Maßnahmen zur Durchführung der Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen anordnen, die zum Schutz vor der schädlichen Wirkung ionisierender Strahlung erforderlich sind. Satz 1 gilt nicht, soweit Absatz 1 Nummer 2 in Verbindung mit § 19 Absatz 3 des Atomgesetzes oder die in diesem Gesetz oder den auf dieses Gesetz gestützten Rechtsverordnungen vorgesehenen speziellen Anordnungsbefugnisse anwendbar sind. Satz 1 gilt zudem nicht für Teil 3 Kapitel 1 und Teil 4 Kapitel 1 mit Ausnahme
 
 1. der §§ 95 und 95a,
@@ -3358,7 +3756,11 @@ Die Durchführung dieses Gesetzes und der auf dieses Gesetz gestützten Rechtsve
 
 6. für sonstige Amtshandlungen einschließlich Prüfungen und Untersuchungen des Luftfahrt-Bundesamtes, soweit es nach § 189 zuständig ist,
 
-7. für folgende Leistungen der Physikalisch-Technischen Bundesanstalt: a)Amtshandlungen einschließlich Prüfungen und Untersuchungen nach § 187 Absatz 1 Nummer 1 oder 2,b)die Bereitstellung von Radioaktivitätsstandards nach § 187 Absatz 1 Nummer 3 für Vergleichsmessungen des Bundesamtes für Strahlenschutz, an denen der Strahlenschutzverantwortliche zur Sicherung der Qualität der von ihm nach Maßgabe der Rechtsverordnung nach § 81 Satz 2 Nummer 7 durchzuführenden Emissionsmessungen teilzunehmen hat, Amtshandlungen einschließlich Prüfungen und Untersuchungen nach § 187 Absatz 1 Nummer 1 oder 2, die Bereitstellung von Radioaktivitätsstandards nach § 187 Absatz 1 Nummer 3 für Vergleichsmessungen des Bundesamtes für Strahlenschutz, an denen der Strahlenschutzverantwortliche zur Sicherung der Qualität der von ihm nach Maßgabe der Rechtsverordnung nach § 81 Satz 2 Nummer 7 durchzuführenden Emissionsmessungen teilzunehmen hat,
+7. für folgende Leistungen der Physikalisch-Technischen Bundesanstalt:
+
+a) Amtshandlungen einschließlich Prüfungen und Untersuchungen nach § 187 Absatz 1 Nummer 1 oder 2,
+
+b) die Bereitstellung von Radioaktivitätsstandards nach § 187 Absatz 1 Nummer 3 für Vergleichsmessungen des Bundesamtes für Strahlenschutz, an denen der Strahlenschutzverantwortliche zur Sicherung der Qualität der von ihm nach Maßgabe der Rechtsverordnung nach § 81 Satz 2 Nummer 7 durchzuführenden Emissionsmessungen teilzunehmen hat,
 
 8. für Entscheidungen des Eisenbahn-Bundesamtes über Anträge nach § 27 Absatz 1, soweit es nach § 190 Satz 1 zuständig ist.
 
@@ -3372,7 +3774,13 @@ Die Durchführung dieses Gesetzes und der auf dieses Gesetz gestützten Rechtsve
 
 3. der Zurücknahme eines Antrags auf Vornahme einer Amtshandlung oder einer Anzeige nach Absatz 1 oder 2 nach Beginn der sachlichen Bearbeitung, jedoch vor deren Beendigung,
 
-4. der vollständigen oder teilweisen Zurückweisung oder der Zurücknahme eines Widerspruchs gegen a)eine Amtshandlung nach Absatz 1 oder 2 oderb)eine nach Absatz 1 oder 2 in Verbindung mit der Kostenverordnung zum Atomgesetz und zum Strahlenschutzgesetz festgesetzte Kostenentscheidung. eine Amtshandlung nach Absatz 1 oder 2 oder eine nach Absatz 1 oder 2 in Verbindung mit der Kostenverordnung zum Atomgesetz und zum Strahlenschutzgesetz festgesetzte Kostenentscheidung.
+4. der vollständigen oder teilweisen Zurückweisung oder der Zurücknahme eines Widerspruchs gegen
+
+a) eine Amtshandlung nach Absatz 1 oder 2 oder
+
+b) eine nach Absatz 1 oder 2 in Verbindung mit der Kostenverordnung zum Atomgesetz und zum Strahlenschutzgesetz festgesetzte Kostenentscheidung.
+
+Die Gebühr darf in den Fällen des Satzes 1 Nummer 1, 2 und 4 Buchstabe a bis zur Höhe der für eine Amtshandlung festzusetzenden Gebühr, in den Fällen des Satzes 1 Nummer 3 bis zur Höhe von drei Vierteln der für die Amtshandlung festzusetzenden Gebühr und in den Fällen des Satzes 1 Nummer 4 Buchstabe b bis zur Höhe von 10 Prozent des streitigen Betrags festgesetzt werden.
 
 (4) Die Bundesregierung wird ermächtigt, das Nähere durch Rechtsverordnung mit Zustimmung des Bundesrates nach den Grundsätzen des Verwaltungskostengesetzes in der bis zum 14. August 2013 geltenden Fassung zu regeln. Dabei sind die gebührenpflichtigen Tatbestände näher zu bestimmen und die Gebühren durch feste Sätze, Rahmensätze oder nach dem Wert des Gegenstandes zu bestimmen. Die Gebührensätze sind so zu bemessen, dass der mit den Amtshandlungen, Prüfungen oder Untersuchungen verbundene Personal- und Sachaufwand gedeckt wird; bei begünstigenden Amtshandlungen kann daneben die Bedeutung, der wirtschaftliche Wert oder der sonstige Nutzen für den Gebührenschuldner angemessen berücksichtigt werden. In der Verordnung können die Kostenbefreiung des Bundesamtes für Strahlenschutz und die Verpflichtung zur Zahlung von Gebühren für die Amtshandlungen bestimmter Behörden abweichend von § 8 des Verwaltungskostengesetzes in der bis zum 14. August 2013 geltenden Fassung geregelt werden. Die Verjährungsfrist der Kostenschuld kann abweichend von § 20 des Verwaltungskostengesetzes in der bis zum 14. August 2013 geltenden Fassung verlängert werden. Es kann bestimmt werden, dass die Verordnung auch auf die bei ihrem Inkrafttreten anhängigen Verwaltungsverfahren anzuwenden ist, soweit in diesem Zeitpunkt die Kosten nicht bereits festgesetzt sind.
 
@@ -3397,6 +3805,8 @@ Die Durchführung dieses Gesetzes und der auf dieses Gesetz gestützten Rechtsve
 6. Teil 4 Kapitel 4 mit Ausnahme der §§ 145, 149 Absatz 5 und der in § 152 Satz 1 vorgesehenen entsprechenden Anwendung des § 145,
 
 7. die Rechtsverordnungen, die auf Grund der Ermächtigungen in den unter den Nummern 1 bis 6 genannten Vorschriften erlassen werden,
+
+soweit nicht der Bund nach den aufgeführten Vorschriften dieses Gesetzes oder den hierzu jeweils ergehenden Rechtsverordnungen für die Ausführung zuständig ist.
 
 (2) Vorbehaltlich des § 81 Satz 3, der §§ 185 bis 192 sowie des Absatzes 1 werden die Verwaltungsaufgaben nach diesem Gesetz und den hierzu ergehenden Rechtsverordnungen im Auftrag des Bundes durch die Länder ausgeführt.
 
@@ -3456,7 +3866,13 @@ Die Aufgaben der Ethik-Kommission nach diesem Gesetz nehmen folgende Ethik-Kommi
 
 (2) Das Bundesamt für die Sicherheit der nuklearen Entsorgung nimmt auch die in § 184 bezeichneten Zuständigkeiten wahr als
 
-1. Zulassungs- und Aufsichtsbehörde im Rahmen a)der übertägigen Erkundung nach § 16 Absatz 1 des Standortauswahlgesetzes,b)der untertägigen Erkundung nach § 18 Absatz 1 des Standortauswahlgesetzes,c)der Errichtung, des Betriebs und der Stilllegung von Anlagen des Bundes nach § 9a Absatz 3 Satz 1 des Atomgesetzes und der übertägigen Erkundung nach § 16 Absatz 1 des Standortauswahlgesetzes, der untertägigen Erkundung nach § 18 Absatz 1 des Standortauswahlgesetzes, der Errichtung, des Betriebs und der Stilllegung von Anlagen des Bundes nach § 9a Absatz 3 Satz 1 des Atomgesetzes und
+1. Zulassungs- und Aufsichtsbehörde im Rahmen
+
+a) der übertägigen Erkundung nach § 16 Absatz 1 des Standortauswahlgesetzes,
+
+b) der untertägigen Erkundung nach § 18 Absatz 1 des Standortauswahlgesetzes,
+
+c) der Errichtung, des Betriebs und der Stilllegung von Anlagen des Bundes nach § 9a Absatz 3 Satz 1 des Atomgesetzes und
 
 2. für die Schachtanlage Asse II zuständige Aufsichtsbehörde.
 
@@ -3483,6 +3899,8 @@ Die Aufgaben der Ethik-Kommission nach diesem Gesetz nehmen folgende Ethik-Kommi
 2. einen auf Grund tatsächlicher Anhaltspunkte bestehenden Verdacht von Verstößen gegen Verbote und Beschränkungen nach diesem Gesetz oder den auf Grund von § 24 Satz 1 Nummer 7 und § 30 ergehenden Rechtsverordnungen, der sich bei der Wahrnehmung ihrer Aufgaben ergibt, den zuständigen Behörden mitteilen und
 
 3. in den Fällen der Nummer 2 anordnen, dass Sendungen nach Nummer 1 auf Kosten und Gefahr des Verfügungsberechtigten den zuständigen Behörden vorgeführt werden.
+
+Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird nach Maßgabe der Sätze 1 und 2 eingeschränkt.
 
 (3) Absatz 2 gilt vorbehaltlich anderweitiger Bestimmungen in nationalen oder europäischen Rechtsvorschriften entsprechend für die grenzüberschreitende Verbringung von Stoffen, bei denen zu besorgen ist, dass deren Aktivität oder spezifische Aktivität die nach einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Werte überschreitet.
 
@@ -3538,6 +3956,8 @@ Das Luftfahrt-Bundesamt ist zuständig für
 
 3. den wesentlichen Inhalt der Genehmigung.
 
+Reichen diese Informationen im Einzelfall nicht aus, können weitere Informationen aus der strahlenschutzrechtlichen Genehmigung übermittelt werden.
+
 (2) Die Empfänger dürfen die übermittelten Informationen, soweit gesetzlich nichts anderes bestimmt ist, nur zu dem Zweck verarbeiten, zu dem sie übermittelt worden sind.
 
 ### § 193a — Ausstattung der zuständigen Behörden
@@ -3550,9 +3970,41 @@ Die zuständigen Behörden verfügen über die zur Erfüllung ihrer gesetzlichen
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung nach a)§ 6 Absatz 3, § 24 Satz 1 Nummer 3, 4, 7 Buchstabe a oder Nummer 8 oder Satz 2, § 37 Absatz 1 Satz 1, 2 Nummer 2 bis 5 oder 6 oder Satz 3, § 49 Nummer 4 oder 5, § 61 Absatz 2 Satz 2, § 62 Absatz 6 Nummer 3, § 63 Absatz 3, § 65 Absatz 2, § 68 Absatz 1 Satz 1, § 72 Absatz 2 Satz 2, § 76 Absatz 1 Satz 1, 2 Nummer 1, 2, 6, 7, 8, 10, 11, 13, 15 oder 16 oder Satz 3, § 79 Absatz 1 Satz 1, 2 Nummer 1 bis 3 oder 4, 6, 8 oder 12 oder Satz 3, § 81 Satz 1, 2 Nummer 5, 7, 8, 9 oder 10 oder Satz 4, § 82 Absatz 1 Nummer 1 oder 3, § 84 Absatz 2, § 86 Satz 1, 2 Nummer 2, 4, 5, 6, 9 bis 14 oder 15 oder 19 oder Satz 5, den §§ 87, 89 Satz 1 Nummer 2, 3, 4, 5, 7, 8, 9 oder 11 oder Satz 2, § 90 Absatz 1 Satz 1 oder Satz 2 Nummer 1 oder 2, § 95 Absatz 2 Satz 1 oder Absatz 3, § 123 Absatz 2, § 143 Absatz 1 Satz 3, § 169 Absatz 4 Nummer 1, 2 oder 3, § 174,b)§ 24 Satz 1 Nummer 1, 2, 5, 6 oder 9, § 37 Absatz 1 Satz 2 Nummer 1, 7 oder Nummer 8 oder Absatz 1a Satz 1, § 38 Absatz 2 Nummer 1, § 68 Absatz 1 Satz 2, den §§ 73, 74 Absatz 3 oder 4 Nummer 1, 2, 4, 5 oder 6, § 76 Absatz 1 Satz 2 Nummer 3, 4, 5, 9, 12 oder 17, § 79 Absatz 1 Satz 2 Nummer 5, 7, 10, 11 oder 12, § 81 Satz 2 Nummer 1, 2, 3 oder 4, § 82 Absatz 1 Nummer 2 oder 4, § 85 Absatz 4, § 86 Satz 2 Nummer 1, 3, 7, 8, 16, 17 oder 18 oder Satz 3 oder 4, § 88 Absatz 6, § 89 Satz 1 Nummer 1, 6, 10 oder 12, § 90 Absatz 1 Satz 2 Nummer 3 oder 4, den §§ 91, 124 Satz 3, den §§ 132, 135 Absatz 1 Satz 3, § 136 Absatz 2, § 139 Absatz 4, § 169 Absatz 4 Nummer 4, 5 oder 6, § 170 Absatz 9 Nummer 2 oder 3, den §§ 171, 172 Absatz 4, § 173 oder § 175 Absatz 2,c)§ 24 Satz 1 Nummer 7 Buchstabe b oder § 30 Satz 1 oder 2oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 6 Absatz 3, § 24 Satz 1 Nummer 3, 4, 7 Buchstabe a oder Nummer 8 oder Satz 2, § 37 Absatz 1 Satz 1, 2 Nummer 2 bis 5 oder 6 oder Satz 3, § 49 Nummer 4 oder 5, § 61 Absatz 2 Satz 2, § 62 Absatz 6 Nummer 3, § 63 Absatz 3, § 65 Absatz 2, § 68 Absatz 1 Satz 1, § 72 Absatz 2 Satz 2, § 76 Absatz 1 Satz 1, 2 Nummer 1, 2, 6, 7, 8, 10, 11, 13, 15 oder 16 oder Satz 3, § 79 Absatz 1 Satz 1, 2 Nummer 1 bis 3 oder 4, 6, 8 oder 12 oder Satz 3, § 81 Satz 1, 2 Nummer 5, 7, 8, 9 oder 10 oder Satz 4, § 82 Absatz 1 Nummer 1 oder 3, § 84 Absatz 2, § 86 Satz 1, 2 Nummer 2, 4, 5, 6, 9 bis 14 oder 15 oder 19 oder Satz 5, den §§ 87, 89 Satz 1 Nummer 2, 3, 4, 5, 7, 8, 9 oder 11 oder Satz 2, § 90 Absatz 1 Satz 1 oder Satz 2 Nummer 1 oder 2, § 95 Absatz 2 Satz 1 oder Absatz 3, § 123 Absatz 2, § 143 Absatz 1 Satz 3, § 169 Absatz 4 Nummer 1, 2 oder 3, § 174, § 24 Satz 1 Nummer 1, 2, 5, 6 oder 9, § 37 Absatz 1 Satz 2 Nummer 1, 7 oder Nummer 8 oder Absatz 1a Satz 1, § 38 Absatz 2 Nummer 1, § 68 Absatz 1 Satz 2, den §§ 73, 74 Absatz 3 oder 4 Nummer 1, 2, 4, 5 oder 6, § 76 Absatz 1 Satz 2 Nummer 3, 4, 5, 9, 12 oder 17, § 79 Absatz 1 Satz 2 Nummer 5, 7, 10, 11 oder 12, § 81 Satz 2 Nummer 1, 2, 3 oder 4, § 82 Absatz 1 Nummer 2 oder 4, § 85 Absatz 4, § 86 Satz 2 Nummer 1, 3, 7, 8, 16, 17 oder 18 oder Satz 3 oder 4, § 88 Absatz 6, § 89 Satz 1 Nummer 1, 6, 10 oder 12, § 90 Absatz 1 Satz 2 Nummer 3 oder 4, den §§ 91, 124 Satz 3, den §§ 132, 135 Absatz 1 Satz 3, § 136 Absatz 2, § 139 Absatz 4, § 169 Absatz 4 Nummer 4, 5 oder 6, § 170 Absatz 9 Nummer 2 oder 3, den §§ 171, 172 Absatz 4, § 173 oder § 175 Absatz 2, § 24 Satz 1 Nummer 7 Buchstabe b oder § 30 Satz 1 oder 2
+1. einer Rechtsverordnung nach
 
-2. ohne Genehmigung nach a)§ 10 eine dort genannte Anlage errichtet,b)§ 12 Absatz 1 Nummer 1 erster Halbsatz eine dort genannte Anlage betreibt,c)§ 12 Absatz 1 Nummer 2 ionisierende Strahlung aus einer dort genannten Bestrahlungsvorrichtung verwendet,d)§ 12 Absatz 1 Nummer 3 erster Halbsatz mit sonstigen radioaktiven Stoffen umgeht,e)§ 12 Absatz 1 Nummer 4 erster Halbsatz eine Röntgeneinrichtung betreibt,f)§ 12 Absatz 1 Nummer 5 erster Halbsatz einen Störstrahler betreibt,g)§ 12 Absatz 2 eine genehmigungsbedürftige Tätigkeit ändert,h)§ 25 Absatz 1 Satz 1 in einer dort genannten Anlage eine Person beschäftigt oder eine Aufgabe selbst wahrnimmt,i)§ 27 Absatz 1 Satz 1 sonstige radioaktive Stoffe auf öffentlichen oder der Öffentlichkeit zugänglichen Verkehrswegen befördert,j)§ 31 Satz 1, auch in Verbindung mit Satz 2, radioaktive Stoffe oder ionisierende Strahlung am Menschen anwendet,k)§ 40 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, radioaktive Stoffe zusetzt,l)§ 42 Absatz 1 ein dort genanntes Konsumgut verbringt, § 10 eine dort genannte Anlage errichtet, § 12 Absatz 1 Nummer 1 erster Halbsatz eine dort genannte Anlage betreibt, § 12 Absatz 1 Nummer 2 ionisierende Strahlung aus einer dort genannten Bestrahlungsvorrichtung verwendet, § 12 Absatz 1 Nummer 3 erster Halbsatz mit sonstigen radioaktiven Stoffen umgeht, § 12 Absatz 1 Nummer 4 erster Halbsatz eine Röntgeneinrichtung betreibt, § 12 Absatz 1 Nummer 5 erster Halbsatz einen Störstrahler betreibt, § 12 Absatz 2 eine genehmigungsbedürftige Tätigkeit ändert, § 25 Absatz 1 Satz 1 in einer dort genannten Anlage eine Person beschäftigt oder eine Aufgabe selbst wahrnimmt, § 27 Absatz 1 Satz 1 sonstige radioaktive Stoffe auf öffentlichen oder der Öffentlichkeit zugänglichen Verkehrswegen befördert, § 31 Satz 1, auch in Verbindung mit Satz 2, radioaktive Stoffe oder ionisierende Strahlung am Menschen anwendet, § 40 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, radioaktive Stoffe zusetzt, § 42 Absatz 1 ein dort genanntes Konsumgut verbringt,
+a) § 6 Absatz 3, § 24 Satz 1 Nummer 3, 4, 7 Buchstabe a oder Nummer 8 oder Satz 2, § 37 Absatz 1 Satz 1, 2 Nummer 2 bis 5 oder 6 oder Satz 3, § 49 Nummer 4 oder 5, § 61 Absatz 2 Satz 2, § 62 Absatz 6 Nummer 3, § 63 Absatz 3, § 65 Absatz 2, § 68 Absatz 1 Satz 1, § 72 Absatz 2 Satz 2, § 76 Absatz 1 Satz 1, 2 Nummer 1, 2, 6, 7, 8, 10, 11, 13, 15 oder 16 oder Satz 3, § 79 Absatz 1 Satz 1, 2 Nummer 1 bis 3 oder 4, 6, 8 oder 12 oder Satz 3, § 81 Satz 1, 2 Nummer 5, 7, 8, 9 oder 10 oder Satz 4, § 82 Absatz 1 Nummer 1 oder 3, § 84 Absatz 2, § 86 Satz 1, 2 Nummer 2, 4, 5, 6, 9 bis 14 oder 15 oder 19 oder Satz 5, den §§ 87, 89 Satz 1 Nummer 2, 3, 4, 5, 7, 8, 9 oder 11 oder Satz 2, § 90 Absatz 1 Satz 1 oder Satz 2 Nummer 1 oder 2, § 95 Absatz 2 Satz 1 oder Absatz 3, § 123 Absatz 2, § 143 Absatz 1 Satz 3, § 169 Absatz 4 Nummer 1, 2 oder 3, § 174,
+
+b) § 24 Satz 1 Nummer 1, 2, 5, 6 oder 9, § 37 Absatz 1 Satz 2 Nummer 1, 7 oder Nummer 8 oder Absatz 1a Satz 1, § 38 Absatz 2 Nummer 1, § 68 Absatz 1 Satz 2, den §§ 73, 74 Absatz 3 oder 4 Nummer 1, 2, 4, 5 oder 6, § 76 Absatz 1 Satz 2 Nummer 3, 4, 5, 9, 12 oder 17, § 79 Absatz 1 Satz 2 Nummer 5, 7, 10, 11 oder 12, § 81 Satz 2 Nummer 1, 2, 3 oder 4, § 82 Absatz 1 Nummer 2 oder 4, § 85 Absatz 4, § 86 Satz 2 Nummer 1, 3, 7, 8, 16, 17 oder 18 oder Satz 3 oder 4, § 88 Absatz 6, § 89 Satz 1 Nummer 1, 6, 10 oder 12, § 90 Absatz 1 Satz 2 Nummer 3 oder 4, den §§ 91, 124 Satz 3, den §§ 132, 135 Absatz 1 Satz 3, § 136 Absatz 2, § 139 Absatz 4, § 169 Absatz 4 Nummer 4, 5 oder 6, § 170 Absatz 9 Nummer 2 oder 3, den §§ 171, 172 Absatz 4, § 173 oder § 175 Absatz 2,
+
+c) § 24 Satz 1 Nummer 7 Buchstabe b oder § 30 Satz 1 oder 2
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+2. ohne Genehmigung nach
+
+a) § 10 eine dort genannte Anlage errichtet,
+
+b) § 12 Absatz 1 Nummer 1 erster Halbsatz eine dort genannte Anlage betreibt,
+
+c) § 12 Absatz 1 Nummer 2 ionisierende Strahlung aus einer dort genannten Bestrahlungsvorrichtung verwendet,
+
+d) § 12 Absatz 1 Nummer 3 erster Halbsatz mit sonstigen radioaktiven Stoffen umgeht,
+
+e) § 12 Absatz 1 Nummer 4 erster Halbsatz eine Röntgeneinrichtung betreibt,
+
+f) § 12 Absatz 1 Nummer 5 erster Halbsatz einen Störstrahler betreibt,
+
+g) § 12 Absatz 2 eine genehmigungsbedürftige Tätigkeit ändert,
+
+h) § 25 Absatz 1 Satz 1 in einer dort genannten Anlage eine Person beschäftigt oder eine Aufgabe selbst wahrnimmt,
+
+i) § 27 Absatz 1 Satz 1 sonstige radioaktive Stoffe auf öffentlichen oder der Öffentlichkeit zugänglichen Verkehrswegen befördert,
+
+j) § 31 Satz 1, auch in Verbindung mit Satz 2, radioaktive Stoffe oder ionisierende Strahlung am Menschen anwendet,
+
+k) § 40 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, radioaktive Stoffe zusetzt,
+
+l) § 42 Absatz 1 ein dort genanntes Konsumgut verbringt,
 
 3. entgegen § 17 Absatz 1 Satz 1, § 19 Absatz 1 Satz 1, § 22 Absatz 1, § 26 Absatz 1 Satz 1, § 32 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, § 50 Absatz 1, auch in Verbindung mit Absatz 2, § 52 Absatz 1, auch in Verbindung mit Absatz 3 Satz 1, § 56 Absatz 1, auch in Verbindung mit Absatz 3, § 59 Absatz 2, auch in Verbindung mit Absatz 4, oder § 63 Absatz 1 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
 
@@ -3642,7 +4094,13 @@ Die zuständigen Behörden verfügen über die zur Erfüllung ihrer gesetzlichen
 
 2. in den Fällen des Absatzes 1 Nummer 1 Buchstabe c und Nummer 2 Buchstabe l das Bundesamt für Wirtschaft und Ausfuhrkontrolle,
 
-3. in den Fällen des Absatzes 1 Nummer 3 und 4 a)das Bundesamt für Strahlenschutz im Zusammenhang mit dem Betrieb von Raumfahrzeugen,b)das Luftfahrt-Bundesamt im Zusammenhang mit dem Betrieb von Luftfahrzeugen,c)das Bundesamt für die Sicherheit der nuklearen Entsorgung für seinen in § 186 bezeichneten Bereich. das Bundesamt für Strahlenschutz im Zusammenhang mit dem Betrieb von Raumfahrzeugen, das Luftfahrt-Bundesamt im Zusammenhang mit dem Betrieb von Luftfahrzeugen, das Bundesamt für die Sicherheit der nuklearen Entsorgung für seinen in § 186 bezeichneten Bereich.
+3. in den Fällen des Absatzes 1 Nummer 3 und 4
+
+a) das Bundesamt für Strahlenschutz im Zusammenhang mit dem Betrieb von Raumfahrzeugen,
+
+b) das Luftfahrt-Bundesamt im Zusammenhang mit dem Betrieb von Luftfahrzeugen,
+
+c) das Bundesamt für die Sicherheit der nuklearen Entsorgung für seinen in § 186 bezeichneten Bereich.
 
 (4) Für einen Verstoß gegen eine Bestimmung nach Absatz 1 ist, soweit sie dem Schutz personenbezogener Daten dient, abweichend von den Absätzen 1 bis 3 ausschließlich Artikel 83 der Verordnung (EU) 2016/679 anzuwenden.
 
@@ -3671,6 +4129,8 @@ Eine Genehmigung für die Errichtung von Anlagen zur Erzeugung ionisierender Str
 2. im Zusammenhang mit der Anwendung am Menschen für eine Behandlung mit radioaktiven Stoffen und ionisierender Strahlung, der jeweils ein individueller Bestrahlungsplan zugrunde liegt, wenn bis zum 31. Dezember 2020 bei der zuständigen Behörde nachgewiesen ist, dass die Voraussetzungen nach § 14 Absatz 1 Nummer 2 Buchstabe a, Nummer 3 Buchstabe a und Nummer 4 erfüllt sind,
 
 3. im Zusammenhang mit der Anwendung am Menschen für eine standardisierte Behandlung mit radioaktiven Stoffen sowie zur Untersuchung mit radioaktiven Stoffen, die mit einer erheblichen Exposition der untersuchten Person verbunden sein kann, wenn bis zum 31. Dezember 2022 bei der zuständigen Behörde nachgewiesen ist, dass die Voraussetzungen nach § 14 Absatz 1 Nummer 2 Buchstabe b, Nummer 3 Buchstabe b und Nummer 4 erfüllt sind.
+
+Die zuständige Behörde kann von dem Inhaber einer Genehmigung nach Satz 1 innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes die Erbringung einer Sicherheitsleistung gemäß § 13 Absatz 7 verlangen.
 
 (3) Hat sich eine Genehmigung nach den §§ 6, 7 oder § 9 des Atomgesetzes oder ein Planfeststellungsbeschluss nach § 9b des Atomgesetzes, die oder der vor dem 31. Dezember 2018 erteilt worden ist, auf einen genehmigungsbedürftigen Umgang mit radioaktiven Stoffen erstreckt, so gilt diese Erstreckung als Erstreckung auf einen genehmigungsbedürftigen Umgang nach § 12 Absatz 1 Nummer 3 dieses Gesetzes fort.
 
@@ -3794,6 +4254,8 @@ Eine Zulassung freiwilliger Röntgenreihenuntersuchungen zur Ermittlung übertra
 
 2. der Anordnung zur Gewährleistung des Strahlenschutzes bei Halden und industriellen Absetzanlagen und bei der Verwendung darin abgelagerter Materialien vom 17. November 1980 (GBl. I Nr. 34 S. 347),
 
+gelten fort, soweit sie nach Inkrafttreten des Einigungsvertrags erteilt wurden oder vor diesem Zeitpunkt erteilt wurden, aber noch fortgelten.
+
 (2) Die auf den Erlaubnissen beruhenden Maßnahmen können nach Maßgabe der jeweiligen Erlaubnis beendet werden.
 
 ### § 216 — Bestimmung von Messstellen (§ 169)
@@ -3810,7 +4272,9 @@ Behördliche Bestimmungen von Sachverständigen, die vor dem 31. Dezember 2018 e
 
 (2) Sonstige Produkte, die den Anforderungen der Anlage III Teil A Nummer 5, 6 oder 7 zur Strahlenschutzverordnung in der Fassung vom 30. Juni 1989 entsprechen und vor dem 1. August 2001 erworben worden sind, können weiter genehmigungs- und anzeigefrei verwendet, gelagert oder beseitigt werden.
 
-### Anlage 1 — (zu § 5 Absatz 32)
+### Anlage 1 — (zu § 5 Absatz 32) Rückstände nach § 5 Absatz 32
+
+(Fundstelle: BGBl. I 2017, 2046)
 
 Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
@@ -3820,19 +4284,53 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 3. nicht aufbereitete Phosphorgipse, Schlämme aus deren Aufbereitung sowie Stäube und Schlacken aus der Verarbeitung von Rohphosphat (Phosphorit);
 
-4. Nebengestein, Schlämme, Sande, Schlacken und Stäube a)aus der Gewinnung und Aufbereitung von Bauxit, Columbit, Pyrochlor, Mikrolyth, Euxenit, Kupferschiefer-, Zinn-, Seltene-Erden- und Uranerzen,b)aus der Weiterverarbeitung von Konzentraten und Rückständen, die bei der Gewinnung und Aufbereitung dieser Erze und Mineralien anfallen; aus der Gewinnung und Aufbereitung von Bauxit, Columbit, Pyrochlor, Mikrolyth, Euxenit, Kupferschiefer-, Zinn-, Seltene-Erden- und Uranerzen, aus der Weiterverarbeitung von Konzentraten und Rückständen, die bei der Gewinnung und Aufbereitung dieser Erze und Mineralien anfallen;
+4. Nebengestein, Schlämme, Sande, Schlacken und Stäube
+
+a) aus der Gewinnung und Aufbereitung von Bauxit, Columbit, Pyrochlor, Mikrolyth, Euxenit, Kupferschiefer-, Zinn-, Seltene-Erden- und Uranerzen,
+
+b) aus der Weiterverarbeitung von Konzentraten und Rückständen, die bei der Gewinnung und Aufbereitung dieser Erze und Mineralien anfallen;
 
 5. Materialien, die den in Nummer 4 genannten Erzen entsprechen und die bei der Gewinnung und Aufbereitung anderer Rohstoffe anfallen;
 
 6. Stäube und Schlämme aus der Rauchgasreinigung bei der Primärverhüttung in der Roheisen- und Nichteisenmetallurgie.
 
-### Anlage 2 — (zu § 16, § 25 Absatz 2, § 40 Absatz 4, § 46 Absatz 1)
+Rückstände im Sinne dieses Gesetzes sind auch
 
-1. Sicherheitsbericht, der a)die Anlage und ihren Betrieb beschreibt und anhand von Lageplänen und Übersichtszeichnungen darstellt,b)die Auswirkungen und Gefahren beschreibt, die mit der Anlage und dem Betrieb verbunden sind, undc)die Ausrüstungen und Maßnahmen darlegt, die nach § 13 Absatz 1 Nummer 6 Buchstabe a vorzusehen sind, die Anlage und ihren Betrieb beschreibt und anhand von Lageplänen und Übersichtszeichnungen darstellt, die Auswirkungen und Gefahren beschreibt, die mit der Anlage und dem Betrieb verbunden sind, und die Ausrüstungen und Maßnahmen darlegt, die nach § 13 Absatz 1 Nummer 6 Buchstabe a vorzusehen sind,
+1. Materialien nach Satz 1, wenn das Anfallen dieser Materialien zweckgerichtet herbeigeführt wird,
+
+2. Formstücke aus den in Satz 1 genannten Materialien sowie
+
+3. ausgehobener oder abgetragener Boden und Bauschutt aus dem Abbruch von Gebäuden oder sonstigen baulichen Anlagen, wenn dieser Boden und Bauschutt Rückstände nach Satz 1 enthält und gemäß § 64 nach der Beendigung von Tätigkeiten oder gemäß § 141 von Grundstücken entfernt wird.
+
+Keine Rückstände im Sinne dieses Gesetzes sind Materialien nach Satz 1,
+
+1. deren spezifische Aktivität für jedes Radionuklid der U-238-Zerfallsreihe und der Th-232-Zerfallsreihe unter 0,2 Becquerel durch Gramm (Bq/g) liegt und die nicht als Bauprodukte verwertet werden, oder
+
+2. die in dort genannte technologische Prozesse als Rohstoffe eingebracht werden.
+
+### Anlage 2 — (zu § 16, § 25 Absatz 2, § 40 Absatz 4, § 46 Absatz 1) Erforderliche Unterlagen zur Prüfung von Genehmigungsanträgen
+
+(Fundstelle: BGBl. I 2017, 2047 - 2048)
+
+Teil A: Erforderliche Unterlagen für den Antrag auf Genehmigungen nach § 12 Absatz 1 Nummer 1 und 2
+
+1. Sicherheitsbericht, der
+
+a) die Anlage und ihren Betrieb beschreibt und anhand von Lageplänen und Übersichtszeichnungen darstellt,
+
+b) die Auswirkungen und Gefahren beschreibt, die mit der Anlage und dem Betrieb verbunden sind, und
+
+c) die Ausrüstungen und Maßnahmen darlegt, die nach § 13 Absatz 1 Nummer 6 Buchstabe a vorzusehen sind,
 
 2. ergänzende Pläne, Zeichnungen und Beschreibungen der Anlage und ihrer Teile,
 
-3. Angaben, die es ermöglichen zu prüfen, ob a)die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,b)gewährleistet ist, dass die Ausrüstung vorhanden und die Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,c)der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist, soweit die Errichtung der Anlage der Genehmigung nach § 10 bedarf, die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind, gewährleistet ist, dass die Ausrüstung vorhanden und die Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist, soweit die Errichtung der Anlage der Genehmigung nach § 10 bedarf,
+3. Angaben, die es ermöglichen zu prüfen, ob
+
+a) die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,
+
+b) gewährleistet ist, dass die Ausrüstung vorhanden und die Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+
+c) der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist, soweit die Errichtung der Anlage der Genehmigung nach § 10 bedarf,
 
 4. Angaben, die es ermöglichen zu prüfen, ob der Strahlenschutzverantwortliche und die Strahlenschutzbeauftragten zuverlässig sind und die erforderliche Fachkunde im Strahlenschutz besitzen,
 
@@ -3840,11 +4338,25 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 6. Nachweis über die erforderliche Vorsorge für die Erfüllung gesetzlicher Schadensersatzverpflichtungen,
 
-7. im Zusammenhang mit a)der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind,b)der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind,c)dem Betrieb von Anlagen zur Erzeugung ionisierender Strahlung in der Medizin im Sinne der Verordnung (EU) 2017/745: Angaben zur Zweckbestimmung der Anlage, die es ermöglichen zu prüfen, ob das Medizinprodukt für die vorgesehene Anwendung geeignet ist. der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind, der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind, dem Betrieb von Anlagen zur Erzeugung ionisierender Strahlung in der Medizin im Sinne der Verordnung (EU) 2017/745: Angaben zur Zweckbestimmung der Anlage, die es ermöglichen zu prüfen, ob das Medizinprodukt für die vorgesehene Anwendung geeignet ist.
+7. im Zusammenhang mit
+
+a) der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind,
+
+b) der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind,
+
+c) dem Betrieb von Anlagen zur Erzeugung ionisierender Strahlung in der Medizin im Sinne der Verordnung (EU) 2017/745: Angaben zur Zweckbestimmung der Anlage, die es ermöglichen zu prüfen, ob das Medizinprodukt für die vorgesehene Anwendung geeignet ist.
+
+Teil B: Erforderliche Unterlagen für den Antrag auf Genehmigungen nach § 12 Absatz 1 Nummer 3 und § 40
 
 1. Pläne, Zeichnungen und Beschreibungen, die zur Prüfung der Genehmigungsvoraussetzungen erforderlich sind,
 
-2. Angaben, die es ermöglichen zu prüfen, ob a)die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,b)gewährleistet ist, dass die Ausrüstung vorhanden und die Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,c)der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist, die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind, gewährleistet ist, dass die Ausrüstung vorhanden und die Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist,
+2. Angaben, die es ermöglichen zu prüfen, ob
+
+a) die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,
+
+b) gewährleistet ist, dass die Ausrüstung vorhanden und die Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+
+c) der erforderliche Schutz gegen Störmaßnahmen oder sonstige Einwirkungen Dritter gewährleistet ist,
 
 3. Angaben, die es ermöglichen zu prüfen, ob der Strahlenschutzverantwortliche und die Strahlenschutzbeauftragten zuverlässig sind und die erforderliche Fachkunde im Strahlenschutz besitzen,
 
@@ -3852,23 +4364,57 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 5. Nachweis über die Vorsorge für die Erfüllung der gesetzlichen Schadensersatzverpflichtungen,
 
-6. im Zusammenhang mit a)der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind,b)der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind,c)der Verwendung von radioaktiven Stoffen in Bestrahlungsvorrichtungen in der Medizin im Sinne der Verordnung (EU) 2017/745: Angaben zur Zweckbestimmung der Anlage, die es ermöglichen zu prüfen, ob das Medizinprodukt für die vorgesehene Anwendung geeignet ist,d)der Früherkennung von Krankheiten: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 3 Nummer 2 erfüllt sind. der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind, der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind, der Verwendung von radioaktiven Stoffen in Bestrahlungsvorrichtungen in der Medizin im Sinne der Verordnung (EU) 2017/745: Angaben zur Zweckbestimmung der Anlage, die es ermöglichen zu prüfen, ob das Medizinprodukt für die vorgesehene Anwendung geeignet ist, der Früherkennung von Krankheiten: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 3 Nummer 2 erfüllt sind.
+6. im Zusammenhang mit
+
+a) der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind,
+
+b) der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind,
+
+c) der Verwendung von radioaktiven Stoffen in Bestrahlungsvorrichtungen in der Medizin im Sinne der Verordnung (EU) 2017/745: Angaben zur Zweckbestimmung der Anlage, die es ermöglichen zu prüfen, ob das Medizinprodukt für die vorgesehene Anwendung geeignet ist,
+
+d) der Früherkennung von Krankheiten: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 3 Nummer 2 erfüllt sind.
+
+Teil C: Erforderliche Unterlagen für den Antrag auf Genehmigungen nach § 12 Absatz 1 Nummer 4
 
 1. Pläne, Zeichnungen und Beschreibungen, die zur Prüfung der Genehmigungsvoraussetzungen erforderlich sind,
 
-2. Angaben, die es ermöglichen zu prüfen, ob a)die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,b)gewährleistet ist, dass die Ausrüstung vorhanden und Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind, gewährleistet ist, dass die Ausrüstung vorhanden und Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+2. Angaben, die es ermöglichen zu prüfen, ob
+
+a) die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,
+
+b) gewährleistet ist, dass die Ausrüstung vorhanden und Maßnahmen getroffen sind, die nach dem Stand der Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
 
 3. Angaben, die es ermöglichen zu prüfen, ob der Strahlenschutzverantwortliche und die Strahlenschutzbeauftragten zuverlässig sind und die erforderliche Fachkunde im Strahlenschutz besitzen,
 
 4. Exemplar einer Strahlenschutzanweisung gemäß der Rechtsverordnung nach § 73, wenn der Erlass einer Strahlenschutzanweisung erforderlich ist,
 
-5. im Zusammenhang mit a)der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind,b)der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind,c)dem Einsatz einer Röntgeneinrichtung in der Teleradiologie: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 2 erfüllt sind,d)der Früherkennung von Krankheiten: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 3 Nummer 2 erfüllt sind. der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind, der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind, dem Einsatz einer Röntgeneinrichtung in der Teleradiologie: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 2 erfüllt sind, der Früherkennung von Krankheiten: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 3 Nummer 2 erfüllt sind.
+5. im Zusammenhang mit
 
-1. Angaben, die es ermöglichen zu prüfen, ob a)die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,b)gewährleistet ist, dass die Ausrüstung vorhanden und Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden, die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind, gewährleistet ist, dass die Ausrüstung vorhanden und Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
+a) der Anwendung am Menschen: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 1 erfüllt sind,
+
+b) der Anwendung am Tier in der Tierheilkunde: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 15 erfüllt sind,
+
+c) dem Einsatz einer Röntgeneinrichtung in der Teleradiologie: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 2 erfüllt sind,
+
+d) der Früherkennung von Krankheiten: Angaben, die es ermöglichen zu prüfen, ob die Voraussetzungen des § 14 Absatz 3 Nummer 2 erfüllt sind.
+
+Teil D: Erforderliche Unterlagen für den Antrag auf Genehmigungen nach § 12 Absatz 1 Nummer 5
+
+Teil C Nummer 1 bis 4 ist entsprechend auf Genehmigungen nach § 12 Absatz 1 Nummer 5 anzuwenden.
+
+Teil E: Erforderliche Unterlagen für den Antrag auf Genehmigungen nach § 25
+
+1. Angaben, die es ermöglichen zu prüfen, ob
+
+a) die für eine sichere Ausführung der Tätigkeit notwendige Anzahl von Strahlenschutzbeauftragten bestellt ist und ihnen die für die Erfüllung ihrer Aufgaben erforderlichen Befugnisse eingeräumt sind,
+
+b) gewährleistet ist, dass die Ausrüstung vorhanden und Maßnahmen getroffen sind, die nach dem Stand von Wissenschaft und Technik erforderlich sind, damit die Schutzvorschriften eingehalten werden,
 
 2. Angaben, die es ermöglichen zu prüfen, ob der Strahlenschutzverantwortliche und die Strahlenschutzbeauftragten zuverlässig sind und die erforderliche Fachkunde im Strahlenschutz besitzen,
 
 3. Angaben, die die Aufgabenverteilung zwischen dem Strahlenschutzbeauftragten des Genehmigungsinhabers und dem Strahlenschutzbeauftragten der fremden Anlage oder Einrichtung darlegen; dies kann beispielsweise der Entwurf eines Abgrenzungsvertrags sein.
+
+Teil F: Erforderliche Unterlagen für den Antrag auf Genehmigungen nach § 40 Absatz 1 und § 42 Absatz 1
 
 1. Angaben zur beabsichtigten Verwendung des Konsumguts,
 
@@ -3884,6 +4430,8 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 7. sofern die spezifische Aktivität der zugesetzten künstlichen radioaktiven Stoffe die in einer Rechtsverordnung nach § 24 Satz 1 Nummer 10 festgelegten Freigrenzen der spezifischen Aktivität oder die spezifische Aktivität der zugesetzten natürlichen radioaktiven Stoffe in dem Konsumgut 0,5 Becquerel je Gramm überschreitet, Angaben zum Rücknahmekonzept sowie die Information nach § 41 Absatz 1 Nummer 5.
 
+Teil G: Erforderliche Unterlagen für den Antrag auf Zulassungen nach § 45 Absatz 1 Nummer 1
+
 1. Zeichnungen, die für die Bauartprüfung erforderlich sind,
 
 2. Beschreibungen der Bauart, der Betriebsweise und des Verwendungszwecks und erforderlichenfalls Hinweise zur Art der wiederkehrenden Dichtheitsprüfung nach der Rechtsverordnung nach § 89 Satz 1 Nummer 3,
@@ -3892,7 +4440,9 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 4. Angaben zur Rückführung der Vorrichtung, die radioaktive Stoffe enthält, an den Zulassungsinhaber oder Angaben zur Entsorgung der Vorrichtung.
 
-### Anlage 3 — (zu § 55 Absatz 1)
+### Anlage 3 — (zu § 55 Absatz 1) Tätigkeitsfelder nach § 55 Absatz 1
+
+(Fundstelle: BGBl. I 2017, 2049)
 
 1. Schleifen thorierter Schweißelektroden und Wechselstromschweißen mit thorierten Schweißelektroden,
 
@@ -3918,7 +4468,9 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 12. Lagerung überwachungsbedürftiger Rückstände und Entfernung von Kontaminationen von Grundstücken nach § 64.
 
-### Anlage 4 — (zu § 97 Absatz 5)
+### Anlage 4 — (zu § 97 Absatz 5) Vorläufig als Notfallpläne des Bundes geltende Dokumente
+
+(Fundstelle: BGBl. I 2017, 2050 - 2051)
 
 1. Bundesministerium für Umwelt, Naturschutz, Bau und Reaktorsicherheit: Bekanntmachung einer Empfehlung der Strahlenschutzkommission (Rahmenempfehlungen für den Katastrophenschutz in der Umgebung kerntechnischer Anlagen – vom 19. Februar 2015), verabschiedet in der 274. Sitzung der Kommission am 19./20. Februar 2015, vom Hauptausschuss des Länderausschusses für Atomkernenergie am 25./26. Juni 2015 zustimmend zur Kenntnis genommen, von der Ständigen Konferenz der Innenminister und -senatoren der Länder in deren 203. Sitzung am 3./4. Dezember 2015 zur Kenntnis genommen, veröffentlicht im BAnz AT 04.01.2016 B4;
 
@@ -3956,11 +4508,17 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 > (+++ Anlage 4: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
-### Anlage 5 — (zu § 98)
+### Anlage 5 — (zu § 98) Wesentliche Elemente des allgemeinen Notfallplans des Bundes
+
+(Fundstelle: BGBl. I 2017, 2052 - 2053)
 
 1. Eine allgemeine Darstellung der Rechtsgrundlagen, Aufgaben und Zuständigkeiten des Bundes und der Länder, ihrer für Maßnahmen der Notfallreaktion zuständigen Behörden und der bei der Notfallreaktion mitwirkenden Behörden sowie der bei der Notfallreaktion mitwirkenden privaten und öffentlich-rechtlichen Organisationen und Personen;
 
-2. eine Darstellung a)der Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion auf Bundesebene, zwischen Bund und Ländern, mit Organen, Dienststellen, Einrichtungen und anderen Mitgliedstaaten der Europäischen Union, mit Drittstaaten und mit internationalen Organisationen undb)der Gremien und Einrichtungen, die für diesen Informationsaustausch und diese Zusammenarbeit, Hilfeleistung und Koordinierung zuständig sind; der Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion auf Bundesebene, zwischen Bund und Ländern, mit Organen, Dienststellen, Einrichtungen und anderen Mitgliedstaaten der Europäischen Union, mit Drittstaaten und mit internationalen Organisationen und der Gremien und Einrichtungen, die für diesen Informationsaustausch und diese Zusammenarbeit, Hilfeleistung und Koordinierung zuständig sind;
+2. eine Darstellung
+
+a) der Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion auf Bundesebene, zwischen Bund und Ländern, mit Organen, Dienststellen, Einrichtungen und anderen Mitgliedstaaten der Europäischen Union, mit Drittstaaten und mit internationalen Organisationen und
+
+b) der Gremien und Einrichtungen, die für diesen Informationsaustausch und diese Zusammenarbeit, Hilfeleistung und Koordinierung zuständig sind;
 
 3. die nach § 93 bestimmten Referenzwerte für die Exposition der Bevölkerung;
 
@@ -3968,13 +4526,55 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 5. die in § 114 Absatz 1 genannten Expositionswerte, die bei einer Exposition der Einsatzkräfte unterschritten werden sollen, und die Referenzwerte nach § 114 Absatz 2 und 3;
 
-6. szenarienspezifische optimierte Schutzstrategien, die insbesondere Folgendes enthalten: a)Darstellung der prioritären und der sonstigen in Betracht kommenden Maßnahmen zum Schutz der Bevölkerung und der Einsatzkräfte,b)Angabe der Dosiswerte, die als radiologisches Kriterium für die Angemessenheit bestimmter Schutzmaßnahmen dienen,c)Angabe der Kriterien für das Auslösen der Alarmierung und für das Ergreifen bestimmter Schutzmaßnahmen (Auslösekriterien), insbesondere Messgrößen oder Indikatoren der Bedingungen am Ort der Strahlungsquelle,d)Angabe von Grenz- oder Richtwerten, die sich auf bestimmte, unmittelbar messbare Folgen des Notfalls beziehen, z. B. Dosisleistungen, Kontaminationswerte oder Aktivitätskonzentrationen,e)Angabe der Berechnungsverfahren und Annahmen, die der jeweiligen optimierten Schutzstrategie zugrunde liegen; Darstellung der prioritären und der sonstigen in Betracht kommenden Maßnahmen zum Schutz der Bevölkerung und der Einsatzkräfte, Angabe der Dosiswerte, die als radiologisches Kriterium für die Angemessenheit bestimmter Schutzmaßnahmen dienen, Angabe der Kriterien für das Auslösen der Alarmierung und für das Ergreifen bestimmter Schutzmaßnahmen (Auslösekriterien), insbesondere Messgrößen oder Indikatoren der Bedingungen am Ort der Strahlungsquelle, Angabe von Grenz- oder Richtwerten, die sich auf bestimmte, unmittelbar messbare Folgen des Notfalls beziehen, z. B. Dosisleistungen, Kontaminationswerte oder Aktivitätskonzentrationen, Angabe der Berechnungsverfahren und Annahmen, die der jeweiligen optimierten Schutzstrategie zugrunde liegen;
+6. szenarienspezifische optimierte Schutzstrategien, die insbesondere Folgendes enthalten:
 
-7. Angaben zur Ermittlung und Bewertung der radiologischen Lage, insbesondere a)zum Austausch von Informationen mit dem radiologischen Lagezentrum des Bundes,b)zu den Aufgaben des radiologischen Lagezentrums des Bundes,c)zu Aufgaben, Zuständigkeiten und Überwachungsmaßnahmen des Bundes und der Länder nach den §§ 107, 161 bis 163 und 165, insbesondere Messstrategien, in einem Notfall undd)zum radiologischen Lagebild nach § 108; zum Austausch von Informationen mit dem radiologischen Lagezentrum des Bundes, zu den Aufgaben des radiologischen Lagezentrums des Bundes, zu Aufgaben, Zuständigkeiten und Überwachungsmaßnahmen des Bundes und der Länder nach den §§ 107, 161 bis 163 und 165, insbesondere Messstrategien, in einem Notfall und zum radiologischen Lagebild nach § 108;
+a) Darstellung der prioritären und der sonstigen in Betracht kommenden Maßnahmen zum Schutz der Bevölkerung und der Einsatzkräfte,
 
-8. Angaben zur Anwendung der optimierten Schutzstrategie unter Berücksichtigung der tatsächlichen Lage, insbesondere a)zum Verhältnis der strahlenschutzrechtlichen Vorschriften, Notfallschutzgrundsätze und Schutzstrategien zu den Vorschriften und Zielen aa)anderer Rechtsvorschriften des Bundes und der Länder zur Abwehr von Gefahren für die menschliche Gesundheit, für die Umwelt oder für die öffentliche Sicherheit sowiebb)unmittelbar anwendbarer Rechtsakte der Europäischen Union und der Europäischen Atomgemeinschaft,b)zur Auswahl und Anpassung der Schutzstrategie bei einer von den Referenzszenarien abweichenden tatsächlichen Lage,c)zur Prüfung der Eignung, Durchführbarkeit, Priorisierung, Erforderlichkeit und Angemessenheit der Schutzmaßnahmen unter Berücksichtigung aller relevanten nichtradiologischen Entscheidungskriterien, insbesondere der Schäden und sonstigen Nachteile, die beim jeweiligen Notfall durch die Schutzmaßnahmen entstehen können; zum Verhältnis der strahlenschutzrechtlichen Vorschriften, Notfallschutzgrundsätze und Schutzstrategien zu den Vorschriften und Zielen aa)anderer Rechtsvorschriften des Bundes und der Länder zur Abwehr von Gefahren für die menschliche Gesundheit, für die Umwelt oder für die öffentliche Sicherheit sowiebb)unmittelbar anwendbarer Rechtsakte der Europäischen Union und der Europäischen Atomgemeinschaft, anderer Rechtsvorschriften des Bundes und der Länder zur Abwehr von Gefahren für die menschliche Gesundheit, für die Umwelt oder für die öffentliche Sicherheit sowie unmittelbar anwendbarer Rechtsakte der Europäischen Union und der Europäischen Atomgemeinschaft, zur Auswahl und Anpassung der Schutzstrategie bei einer von den Referenzszenarien abweichenden tatsächlichen Lage, zur Prüfung der Eignung, Durchführbarkeit, Priorisierung, Erforderlichkeit und Angemessenheit der Schutzmaßnahmen unter Berücksichtigung aller relevanten nichtradiologischen Entscheidungskriterien, insbesondere der Schäden und sonstigen Nachteile, die beim jeweiligen Notfall durch die Schutzmaßnahmen entstehen können;
+b) Angabe der Dosiswerte, die als radiologisches Kriterium für die Angemessenheit bestimmter Schutzmaßnahmen dienen,
 
-9. Vorgaben zur Überprüfung und Anpassung der Schutzstrategie und -maßnahmen (§§ 111 und 109 Absatz 3); dies umfasst Vorgaben a)zur Dosisabschätzung,b)zum Vergleich der Ergebnisse der Dosisabschätzung mit dem geltenden Referenzwert,c)zur Abschätzung der Wirksamkeit der Schutzstrategien und -maßnahmen,d)zur Anpassung der Schutzstrategien und -maßnahmen an die sich weiterentwickelnden Umstände des jeweiligen Notfalls und an die Ergebnisse der Abschätzung der Wirksamkeit,e)zu Kriterien und Verfahren für die Änderung von Referenzwerten,f)zur Anpassung der Schutzstrategien und -maßnahmen an einen geänderten Referenzwert oder andere geänderte oder neue Rechtsvorschriften,g)zu Kriterien und Verfahren für die Aufhebung von Schutzmaßnahmen; zur Dosisabschätzung, zum Vergleich der Ergebnisse der Dosisabschätzung mit dem geltenden Referenzwert, zur Abschätzung der Wirksamkeit der Schutzstrategien und -maßnahmen, zur Anpassung der Schutzstrategien und -maßnahmen an die sich weiterentwickelnden Umstände des jeweiligen Notfalls und an die Ergebnisse der Abschätzung der Wirksamkeit, zu Kriterien und Verfahren für die Änderung von Referenzwerten, zur Anpassung der Schutzstrategien und -maßnahmen an einen geänderten Referenzwert oder andere geänderte oder neue Rechtsvorschriften, zu Kriterien und Verfahren für die Aufhebung von Schutzmaßnahmen;
+c) Angabe der Kriterien für das Auslösen der Alarmierung und für das Ergreifen bestimmter Schutzmaßnahmen (Auslösekriterien), insbesondere Messgrößen oder Indikatoren der Bedingungen am Ort der Strahlungsquelle,
+
+d) Angabe von Grenz- oder Richtwerten, die sich auf bestimmte, unmittelbar messbare Folgen des Notfalls beziehen, z. B. Dosisleistungen, Kontaminationswerte oder Aktivitätskonzentrationen,
+
+e) Angabe der Berechnungsverfahren und Annahmen, die der jeweiligen optimierten Schutzstrategie zugrunde liegen;
+
+7. Angaben zur Ermittlung und Bewertung der radiologischen Lage, insbesondere
+
+a) zum Austausch von Informationen mit dem radiologischen Lagezentrum des Bundes,
+
+b) zu den Aufgaben des radiologischen Lagezentrums des Bundes,
+
+c) zu Aufgaben, Zuständigkeiten und Überwachungsmaßnahmen des Bundes und der Länder nach den §§ 107, 161 bis 163 und 165, insbesondere Messstrategien, in einem Notfall und
+
+d) zum radiologischen Lagebild nach § 108;
+
+8. Angaben zur Anwendung der optimierten Schutzstrategie unter Berücksichtigung der tatsächlichen Lage, insbesondere
+
+a) zum Verhältnis der strahlenschutzrechtlichen Vorschriften, Notfallschutzgrundsätze und Schutzstrategien zu den Vorschriften und Zielen
+
+aa) anderer Rechtsvorschriften des Bundes und der Länder zur Abwehr von Gefahren für die menschliche Gesundheit, für die Umwelt oder für die öffentliche Sicherheit sowie
+
+bb) unmittelbar anwendbarer Rechtsakte der Europäischen Union und der Europäischen Atomgemeinschaft,
+
+b) zur Auswahl und Anpassung der Schutzstrategie bei einer von den Referenzszenarien abweichenden tatsächlichen Lage,
+
+c) zur Prüfung der Eignung, Durchführbarkeit, Priorisierung, Erforderlichkeit und Angemessenheit der Schutzmaßnahmen unter Berücksichtigung aller relevanten nichtradiologischen Entscheidungskriterien, insbesondere der Schäden und sonstigen Nachteile, die beim jeweiligen Notfall durch die Schutzmaßnahmen entstehen können;
+
+9. Vorgaben zur Überprüfung und Anpassung der Schutzstrategie und -maßnahmen (§§ 111 und 109 Absatz 3); dies umfasst Vorgaben
+
+a) zur Dosisabschätzung,
+
+b) zum Vergleich der Ergebnisse der Dosisabschätzung mit dem geltenden Referenzwert,
+
+c) zur Abschätzung der Wirksamkeit der Schutzstrategien und -maßnahmen,
+
+d) zur Anpassung der Schutzstrategien und -maßnahmen an die sich weiterentwickelnden Umstände des jeweiligen Notfalls und an die Ergebnisse der Abschätzung der Wirksamkeit,
+
+e) zu Kriterien und Verfahren für die Änderung von Referenzwerten,
+
+f) zur Anpassung der Schutzstrategien und -maßnahmen an einen geänderten Referenzwert oder andere geänderte oder neue Rechtsvorschriften,
+
+g) zu Kriterien und Verfahren für die Aufhebung von Schutzmaßnahmen;
 
 10. Vorgaben für die Information der Bevölkerung und Verhaltensempfehlungen;
 
@@ -3982,29 +4582,69 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 > (+++ Anlage 5: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
-### Anlage 6 — (zu § 99)
+### Anlage 6 — (zu § 99) Wesentliche Elemente der besonderen Notfallpläne des Bundes
+
+(Fundstelle: BGBl. I 2017, 2054)
 
 1. Eine Darstellung der im Anwendungsbereich des besonderen Notfallplans anwendbaren Rechtsgrundlagen, Aufgaben und Zuständigkeiten des Bundes und der Länder, ihrer für Maßnahmen der Notfallreaktion zuständigen Behörden sowie der bei der Notfallreaktion mitwirkenden Behörden sowie der bei der Notfallreaktion mitwirkenden privaten und öffentlich-rechtlichen Organisationen und Personen;
 
-2. eine Darstellung a)der im Anwendungsbereich des besonderen Notfallplans anwendbaren Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion auf Bundesebene, zwischen Bund und Ländern, mit Organen, Dienststellen, Einrichtungen und anderen Mitgliedstaaten der Europäischen Union, mit Drittstaaten und mit internationalen Organisationen undb)der Gremien und Einrichtungen, die für diesen Informationsaustausch und diese Zusammenarbeit, Hilfeleistung und Koordinierung zuständig sind; der im Anwendungsbereich des besonderen Notfallplans anwendbaren Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion auf Bundesebene, zwischen Bund und Ländern, mit Organen, Dienststellen, Einrichtungen und anderen Mitgliedstaaten der Europäischen Union, mit Drittstaaten und mit internationalen Organisationen und der Gremien und Einrichtungen, die für diesen Informationsaustausch und diese Zusammenarbeit, Hilfeleistung und Koordinierung zuständig sind;
+2. eine Darstellung
 
-3. Angabe und Erläuterung der Schnittstellen zu a)anderen Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion, die in den weiteren Notfallplänen des Bundes und der Länder aufgeführt sind,b)anderen Gremien und Einrichtungen, die auch für den Informationsaustausch und die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion zuständig sind; anderen Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion, die in den weiteren Notfallplänen des Bundes und der Länder aufgeführt sind, anderen Gremien und Einrichtungen, die auch für den Informationsaustausch und die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion zuständig sind;
+a) der im Anwendungsbereich des besonderen Notfallplans anwendbaren Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion auf Bundesebene, zwischen Bund und Ländern, mit Organen, Dienststellen, Einrichtungen und anderen Mitgliedstaaten der Europäischen Union, mit Drittstaaten und mit internationalen Organisationen und
 
-4. zur Konkretisierung, Ergänzung und Anwendung der im allgemeinen Notfallplan des Bundes festgelegten optimierten Schutzstrategien unter anderem eine Darstellung a)der im Anwendungsbereich des besonderen Notfallplans in Betracht kommenden prioritären und der sonstigen Maßnahmen zum Schutz der Bevölkerung und der Einsatzkräfte sowieb)der Vorkehrungen und Kriterien für eine bereichsspezifische Konkretisierung, Anwendung und Anpassung der im allgemeinen Notfallplan angegebenen Auslösekriterien und Grenz- oder Richtwerte unter Berücksichtigung der für die jeweilige Schutzmaßnahme geltenden Rechtsvorschriften und der tatsächlichen Merkmale des Notfalls, soweit eine solche Darstellung im Rahmen der Notfallplanung im Voraus möglich ist. der im Anwendungsbereich des besonderen Notfallplans in Betracht kommenden prioritären und der sonstigen Maßnahmen zum Schutz der Bevölkerung und der Einsatzkräfte sowie der Vorkehrungen und Kriterien für eine bereichsspezifische Konkretisierung, Anwendung und Anpassung der im allgemeinen Notfallplan angegebenen Auslösekriterien und Grenz- oder Richtwerte unter Berücksichtigung der für die jeweilige Schutzmaßnahme geltenden Rechtsvorschriften und der tatsächlichen Merkmale des Notfalls, soweit eine solche Darstellung im Rahmen der Notfallplanung im Voraus möglich ist.
+b) der Gremien und Einrichtungen, die für diesen Informationsaustausch und diese Zusammenarbeit, Hilfeleistung und Koordinierung zuständig sind;
+
+3. Angabe und Erläuterung der Schnittstellen zu
+
+a) anderen Verfahren und Vorkehrungen für den Informationsaustausch, die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion, die in den weiteren Notfallplänen des Bundes und der Länder aufgeführt sind,
+
+b) anderen Gremien und Einrichtungen, die auch für den Informationsaustausch und die Zusammenarbeit, Hilfeleistung und Koordinierung bei der Notfallreaktion zuständig sind;
+
+4. zur Konkretisierung, Ergänzung und Anwendung der im allgemeinen Notfallplan des Bundes festgelegten optimierten Schutzstrategien unter anderem eine Darstellung
+
+a) der im Anwendungsbereich des besonderen Notfallplans in Betracht kommenden prioritären und der sonstigen Maßnahmen zum Schutz der Bevölkerung und der Einsatzkräfte sowie
+
+b) der Vorkehrungen und Kriterien für eine bereichsspezifische Konkretisierung, Anwendung und Anpassung der im allgemeinen Notfallplan angegebenen Auslösekriterien und Grenz- oder Richtwerte unter Berücksichtigung der für die jeweilige Schutzmaßnahme geltenden Rechtsvorschriften und der tatsächlichen Merkmale des Notfalls, soweit eine solche Darstellung im Rahmen der Notfallplanung im Voraus möglich ist.
 
 > (+++ Anlage 6: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
-### Anlage 7 — (zu § 112)
+### Anlage 7 — (zu § 112) Information der Bevölkerung und Empfehlungen für das Verhalten bei Notfällen
 
-1. In einem Notfall bereitzustellende Informationen und Verhaltensempfehlungen für die betroffene Bevölkerung Entsprechend der im jeweiligen Notfall anwendbaren Notfallpläne erhält die betroffene Bevölkerung im Falle eines Notfalls rasch und wiederholt Folgendes: a)Informationen über den eingetretenen Notfall und nach Möglichkeit über dessen Merkmale wie Ursprung, Ausbreitung und voraussichtliche Entwicklung;b)Verhaltensempfehlungen, die nach den Umständen des jeweiligen Notfalls aa)insbesondere folgende Punkte umfassen können: Beschränkung des Verzehrs bestimmter möglicherweise kontaminierter Nahrungsmittel und von möglicherweise kontaminiertem Wasser, einfache Hygiene- und Dekontaminationsregeln, Empfehlungen zum Verbleiben im Haus, zur Abholung und Verwendung von Jodtabletten oder anderen Schutzwirkstoffen, Vorkehrungen für den Fall der Evakuierung;bb)mit speziellen Warnhinweisen für bestimmte Bevölkerungsgruppen verbunden werden können;c)Ankündigungen, in denen empfohlen wird, den Anweisungen und Aufrufen der zuständigen Behörden Folge zu leisten. Informationen über den eingetretenen Notfall und nach Möglichkeit über dessen Merkmale wie Ursprung, Ausbreitung und voraussichtliche Entwicklung; Verhaltensempfehlungen, die nach den Umständen des jeweiligen Notfalls aa)insbesondere folgende Punkte umfassen können: Beschränkung des Verzehrs bestimmter möglicherweise kontaminierter Nahrungsmittel und von möglicherweise kontaminiertem Wasser, einfache Hygiene- und Dekontaminationsregeln, Empfehlungen zum Verbleiben im Haus, zur Abholung und Verwendung von Jodtabletten oder anderen Schutzwirkstoffen, Vorkehrungen für den Fall der Evakuierung;bb)mit speziellen Warnhinweisen für bestimmte Bevölkerungsgruppen verbunden werden können; insbesondere folgende Punkte umfassen können: Beschränkung des Verzehrs bestimmter möglicherweise kontaminierter Nahrungsmittel und von möglicherweise kontaminiertem Wasser, einfache Hygiene- und Dekontaminationsregeln, Empfehlungen zum Verbleiben im Haus, zur Abholung und Verwendung von Jodtabletten oder anderen Schutzwirkstoffen, Vorkehrungen für den Fall der Evakuierung; mit speziellen Warnhinweisen für bestimmte Bevölkerungsgruppen verbunden werden können; Ankündigungen, in denen empfohlen wird, den Anweisungen und Aufrufen der zuständigen Behörden Folge zu leisten.
+(Fundstelle: BGBl. I 2017, 2055)
 
-2. Informationen und Empfehlungen in der Vorwarnphase Soweit dem Notfall eine Vorwarnphase vorausgeht, erhält die bei dem jeweiligen Notfall möglicherweise betroffene Bevölkerung bereits in dieser Phase relevante Informationen und Empfehlungen wie a)eine Aufforderung, die relevanten Kommunikationskanäle einzuschalten;b)vorbereitende Empfehlungen für Einrichtungen, die öffentliche Aufgaben haben;c)Empfehlungen für besonders betroffene Berufszweige. eine Aufforderung, die relevanten Kommunikationskanäle einzuschalten; vorbereitende Empfehlungen für Einrichtungen, die öffentliche Aufgaben haben; Empfehlungen für besonders betroffene Berufszweige.
+1. In einem Notfall bereitzustellende Informationen und Verhaltensempfehlungen für die betroffene Bevölkerung
 
-3. Ergänzende Informationen über Grundbegriffe der Radioaktivität und ihre Auswirkungen auf den Menschen und die Umwelt Wenn die Zeit es erlaubt, wird die möglicherweise betroffene Bevölkerung erneut über die Grundbegriffe der Radioaktivität und ihre Auswirkungen auf den Menschen und die Umwelt informiert. Zu diesem Zwecke kann auch auf die nach § 105 hierzu veröffentlichten Informationen hingewiesen werden.
+Entsprechend der im jeweiligen Notfall anwendbaren Notfallpläne erhält die betroffene Bevölkerung im Falle eines Notfalls rasch und wiederholt Folgendes:
+
+a) Informationen über den eingetretenen Notfall und nach Möglichkeit über dessen Merkmale wie Ursprung, Ausbreitung und voraussichtliche Entwicklung;
+
+b) Verhaltensempfehlungen, die nach den Umständen des jeweiligen Notfalls
+
+aa) insbesondere folgende Punkte umfassen können: Beschränkung des Verzehrs bestimmter möglicherweise kontaminierter Nahrungsmittel und von möglicherweise kontaminiertem Wasser, einfache Hygiene- und Dekontaminationsregeln, Empfehlungen zum Verbleiben im Haus, zur Abholung und Verwendung von Jodtabletten oder anderen Schutzwirkstoffen, Vorkehrungen für den Fall der Evakuierung;
+
+bb) mit speziellen Warnhinweisen für bestimmte Bevölkerungsgruppen verbunden werden können;
+
+c) Ankündigungen, in denen empfohlen wird, den Anweisungen und Aufrufen der zuständigen Behörden Folge zu leisten.
+
+2. Informationen und Empfehlungen in der Vorwarnphase
+
+Soweit dem Notfall eine Vorwarnphase vorausgeht, erhält die bei dem jeweiligen Notfall möglicherweise betroffene Bevölkerung bereits in dieser Phase relevante Informationen und Empfehlungen wie
+
+a) eine Aufforderung, die relevanten Kommunikationskanäle einzuschalten;
+
+b) vorbereitende Empfehlungen für Einrichtungen, die öffentliche Aufgaben haben;
+
+c) Empfehlungen für besonders betroffene Berufszweige.
+
+3. Ergänzende Informationen über Grundbegriffe der Radioaktivität und ihre Auswirkungen auf den Menschen und die Umwelt
+
+Wenn die Zeit es erlaubt, wird die möglicherweise betroffene Bevölkerung erneut über die Grundbegriffe der Radioaktivität und ihre Auswirkungen auf den Menschen und die Umwelt informiert. Zu diesem Zwecke kann auch auf die nach § 105 hierzu veröffentlichten Informationen hingewiesen werden.
 
 > (+++ Anlage 7: Inkraft gem. Art. 32 Abs. 1 Satz 2 G. v. 27.6.2017 I, 1966 mWv 1.10.2017 +++)
 
-### Anlage 8 — (zu § 127 Absatz 1 Nummer 2)
+### Anlage 8 — (zu § 127 Absatz 1 Nummer 2) Arbeitsfelder mit erhöhter Exposition durch Radon
+
+(Fundstelle: BGBl. I 2017, 2056)
 
 1. Arbeitsplätze in untertägigen Bergwerken, Schächten und Höhlen, einschließlich Besucherbergwerken,
 
@@ -4012,7 +4652,9 @@ Rückstände im Sinne dieses Gesetzes sind die folgenden Materialien:
 
 3. Arbeitsplätze in Anlagen der Wassergewinnung, -aufbereitung und -verteilung.
 
-### Anlage 9 — (zu § 134 Absatz 1)
+### Anlage 9 — (zu § 134 Absatz 1) Radiologisch relevante mineralische Primärrohstoffe für die Herstellung von Gebäuden mit Aufenthaltsräumen
+
+(Fundstelle: BGBl. I 2017, 2057)
 
 1. Saure magmatische Gesteine sowie daraus entstandene metamorphe und sedimentäre Gesteine,
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** GasSpFüllstV 2025
 **Ausfertigungsdatum:** 2025-05-05
-**Stand:** V aufgeh. durch § 2 dieser V mit Ablauf d. 31.3.2027
+**Hinweis:** V aufgeh. durch § 2 dieser V mit Ablauf d. 31.3.2027
 
 ---
 
@@ -14,9 +14,17 @@ Das Bundesministerium für Wirtschaft und Klimaschutz verordnet aufgrund des § 
 
 Abweichend von § 35b Absatz 1 Satz 2 des Energiewirtschaftsgesetzes ist zu den folgenden Stichtagen in jeder der genannten Gasspeicheranlagen im Sinne des § 35a Absatz 2 des Energiewirtschaftsgesetzes der jeweils genannte Füllstand als prozentualer Anteil am Arbeitsgasvolumen der jeweiligen Gasspeicheranlage vorzuhalten:
 
-1. am 1. November jeweils ein Füllstand von a)80 Prozent in jeder Gasspeicheranlage, die nicht von Buchstabe b erfasst ist,b)45 Prozent in jeder der Gasspeicheranlagen Bad Lauchstädt, Frankenthal, Hähnlein, Rehden, Stockstadt und Uelsen aufgrund ihrer deutlich geschwindigkeitsreduzierten Ein- und Ausspeicherleistung sowie ihrer geografischen Lage, 80 Prozent in jeder Gasspeicheranlage, die nicht von Buchstabe b erfasst ist, 45 Prozent in jeder der Gasspeicheranlagen Bad Lauchstädt, Frankenthal, Hähnlein, Rehden, Stockstadt und Uelsen aufgrund ihrer deutlich geschwindigkeitsreduzierten Ein- und Ausspeicherleistung sowie ihrer geografischen Lage,
+1. am 1. November jeweils ein Füllstand von
 
-2. am 1. Februar jeweils ein Füllstand von a)30 Prozent in jeder Gasspeicheranlage, die nicht von Buchstabe b erfasst ist,b)40 Prozent in jeder der Gasspeicheranlagen Bierwang, Breitbrunn, Inzenham-West und Wolfersberg. 30 Prozent in jeder Gasspeicheranlage, die nicht von Buchstabe b erfasst ist, 40 Prozent in jeder der Gasspeicheranlagen Bierwang, Breitbrunn, Inzenham-West und Wolfersberg.
+a) 80 Prozent in jeder Gasspeicheranlage, die nicht von Buchstabe b erfasst ist,
+
+b) 45 Prozent in jeder der Gasspeicheranlagen Bad Lauchstädt, Frankenthal, Hähnlein, Rehden, Stockstadt und Uelsen aufgrund ihrer deutlich geschwindigkeitsreduzierten Ein- und Ausspeicherleistung sowie ihrer geografischen Lage,
+
+2. am 1. Februar jeweils ein Füllstand von
+
+a) 30 Prozent in jeder Gasspeicheranlage, die nicht von Buchstabe b erfasst ist,
+
+b) 40 Prozent in jeder der Gasspeicheranlagen Bierwang, Breitbrunn, Inzenham-West und Wolfersberg.
 
 ### § 2 — Außerkrafttreten
 

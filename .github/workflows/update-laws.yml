@@ -1,51 +1,105 @@
-name: Weekly Law Update
+name: Law Update
+
+# Brings laws/ in line with the official text and publishes the change log.
+# gesetze-im-internet.de often times out for GitHub runners, so there are three
+# tries a day. A run ends early if the live site was read in the last 20 hours.
+# If the site cannot be reached, the public daily XML archive is used.
 
 on:
   schedule:
-    - cron: '0 6 * * 1'  # Every Monday at 6:00 UTC
-  workflow_dispatch:  # Manual trigger
+    - cron: '23 4,11,19 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: Run even if the corpus was checked recently
+        type: boolean
+        default: true
 
 permissions:
   contents: write
+  actions: write # start the deployments
+  issues: write # report a stale corpus
+
+concurrency:
+  group: update-laws
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # a rebase needs the common history
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests lxml
+        run: pip install -r parser/requirements.txt
 
-      - name: Fetch index
-        run: python parser/fetch_index.py
+      - name: Is a check due?
+        id: due
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force }}
+        run: python parser/corpus_health.py --due >> "$GITHUB_OUTPUT"
 
-      - name: Re-parse all laws
-        run: python parser/fetch_fast.py
-
-      - name: Build viewer index
-        run: python parser/build_index.py
-
-      - name: Check for changes
-        id: changes
+      - name: Update laws and change log
+        id: update
+        if: steps.due.outputs.due == 'true'
         run: |
-          git add laws/ viewer/public/law-index.json
-          if git diff --cached --quiet; then
-            echo "changed=false" >> $GITHUB_OUTPUT
+          set +e
+          python parser/update_corpus.py
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 2 = part of the laws failed. Save the rest, report the failure at the end.
+          [ "$code" -eq 1 ] && exit 1 || exit 0
+
+      - name: Rebuild index, manifest and citation graph
+        if: steps.due.outputs.due == 'true'
+        run: |
+          git add laws
+          if git diff --cached --quiet -- laws; then exit 0; fi
+          python parser/build_index.py
+          python -m gitlaw_mcp.freshness.build_manifest
+          python -m gitlaw_mcp.graph_builder
+
+      - name: Commit and deploy
+        if: steps.due.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add laws parser/corpus_state.json viewer/public/law-index.json viewer/public/data gitlaw_mcp/data gitlaw_mcp/freshness/manifest.json
+          if git diff --cached --quiet; then exit 0; fi
+          COUNT=$(git diff --cached --name-only -- laws | wc -l)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$COUNT" -eq 0 ]; then
+            git commit -q -m "chore(corpus): checked $(date -u +%F), no changes"
           else
-            ADDED=$(git diff --cached --numstat | wc -l)
-            echo "changed=true" >> $GITHUB_OUTPUT
-            echo "count=$ADDED" >> $GITHUB_OUTPUT
+            git commit -q -m "Auto-update: $(date -u +%F), $COUNT laws changed"
+          fi
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"
+          if [ "$COUNT" -gt 0 ] && [ "$GITHUB_REF_NAME" = main ]; then
+            gh workflow run deploy.yml --ref main
+            gh workflow run fly-deploy.yml --ref main
           fi
 
-      - name: Commit and push
-        if: steps.changes.outputs.changed == 'true'
+      - name: Report a stale corpus
+        if: always() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "mikelninh"
-          git config user.email "noreply@github.com"
-          git commit -m "Auto-update: $(date +%Y-%m-%d) — laws refreshed from gesetze-im-internet.de"
-          git push
+          python parser/corpus_health.py --max-age-days 7 > health.txt && exit 0
+          TITLE="Law corpus is out of date"
+          OPEN=$(gh issue list --state open --search "in:title \"$TITLE\"" --json number -q length)
+          [ "$OPEN" = 0 ] && gh issue create --title "$TITLE" --body-file health.txt
+          cat health.txt
+          exit 1
+
+      - name: Fail if some laws could not be read
+        if: steps.update.outputs.code == '2'
+        run: exit 1

@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vollstreckbarerklärung von gerichtlichen
-Entscheidungen, Schiedssprüchen und öffentlichen Urkunden
+## Erster Abschnitt: Vollstreckbarerklärung von gerichtlichen Entscheidungen, Schiedssprüchen und öffentlichen Urkunden
 
 ### § 1
 
@@ -41,14 +40,15 @@ Hängt die Vollstreckung nach dem Inhalt der gerichtlichen Entscheidung, des Sch
 
 (2) In dem Verfahren der Vollstreckbarerklärung einer öffentlichen Urkunde kann der Schuldner Einwendungen gegen den Anspruch selbst ungeachtet der in Absatz 1 enthaltenen Beschränkung geltend machen.
 
-(3) Ist eine gerichtliche Entscheidung, ein Schiedsspruch oder eine öffentliche Urkunde für vollstreckbar erklärt, so kann der Schuldner Einwendungen gegen den Anspruch selbst in einem Verfahren nach § 767 der Zivilprozeßordnung nur geltend machen, wenn die Gründe, auf denen sie beruhen, erst entstanden sind.
+(3) Ist eine gerichtliche Entscheidung, ein Schiedsspruch oder eine öffentliche Urkunde für vollstreckbar erklärt, so kann der Schuldner Einwendungen gegen den Anspruch selbst in einem Verfahren nach § 767 der Zivilprozeßordnung nur geltend machen, wenn die Gründe, auf denen sie beruhen, erst
 
-1.
+1. nach Ablauf der Frist, innerhalb derer er Beschwerde hätte einlegen können, oder
 
-2.
+2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
 
-## Zweiter Abschnitt: Aufhebung oder Abänderung der
-Vollstreckbarerklärung
+entstanden sind.
+
+## Zweiter Abschnitt: Aufhebung oder Abänderung der Vollstreckbarerklärung
 
 ### § 6
 
@@ -64,8 +64,7 @@ Vollstreckbarerklärung
 
 (2) Für den Anspruch ist das Gericht ausschließlich zuständig, das in dem Verfahren der Vollstreckbarerklärung im ersten Rechtszug entschieden hat.
 
-## Dritter Abschnitt: Besondere Vorschriften für deutsche
-gerichtliche Entscheidungen
+## Dritter Abschnitt: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 8
 

@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 19. Dezember 1984 zwischen der Bundesrepublik
-Deutschland und dem Großherzogtum Luxemburg über den Verlauf der gemeinsamen
-Staatsgrenze
+# Gesetz zu dem Vertrag vom 19. Dezember 1984 zwischen der Bundesrepublik Deutschland und dem Großherzogtum Luxemburg über den Verlauf der gemeinsamen Staatsgrenze
 
 **Abkürzung:** StGrenzVtrLUXG
 **Ausfertigungsdatum:** 1988-04-14

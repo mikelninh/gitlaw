@@ -2,11 +2,351 @@
 
 **Abkürzung:** GWB
 **Ausfertigungsdatum:** 1998-08-26
-**Stand:** Neugefasst durch Bek. v. 26.6.2013 I 1750, 3245;
+**Stand:** Zuletzt geändert durch Art. 9 G v. 20.7.2026 I Nr. 215
+**Hinweis:** Neugefasst durch Bek. v. 26.6.2013 I 1750, 3245;; Mittelbare Änderung gem. Art. 10 G v. 20.7.2026 I Nr. 215 ist berücksichtigt
 
 ---
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |
+| --- | --- |
+| Wettbewerbsbeschränkungen |  |
+| Kapitel 1 |  |
+| Wettbewerbsbeschränkende Vereinbarungen, Beschlüsse und abgestimmte Verhaltensweisen |  |
+| § 1 | Verbot wettbewerbsbeschränkender Vereinbarungen |
+| § 2 | Freigestellte Vereinbarungen |
+| § 3 | Mittelstandskartelle |
+| §§ 4 bis 17 | (weggefallen) |
+| Kapitel 2 |  |
+| Marktbeherrschung, sonstiges wettbewerbsbeschränkendes Verhalten |  |
+| § 18 | Marktbeherrschung |
+| § 19 | Verbotenes Verhalten von marktbeherrschenden Unternehmen |
+| § 19a | Missbräuchliches Verhalten von Unternehmen mit überragender marktübergreifender Bedeutung für den Wettbewerb |
+| § 20 | Verbotenes Verhalten von Unternehmen mit relativer oder überlegener Marktmacht |
+| § 21 | Boykottverbot, Verbot sonstigen wettbewerbsbeschränkenden Verhaltens |
+| Kapitel 3 |  |
+| Anwendung des europäischen Wettbewerbsrechts |  |
+| § 22 | Verhältnis dieses Gesetzes zu den Artikeln 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union |
+| § 23 | (weggefallen) |
+| Kapitel 4 |  |
+| Wettbewerbsregeln |  |
+| § 24 | Begriff, Antrag auf Anerkennung |
+| § 25 | Stellungnahme Dritter |
+| § 26 | Anerkennung |
+| § 27 | Veröffentlichung von Wettbewerbsregeln, Bekanntmachungen |
+| Kapitel 5 |  |
+| Sonderregeln für bestimmte Wirtschaftsbereiche |  |
+| § 28 | Landwirtschaft |
+| § 29 | Energiewirtschaft |
+| § 29a | Kraftstoffmärkte |
+| § 30 | Presse |
+| § 31 | Verträge der Wasserwirtschaft |
+| § 31a | Wasserwirtschaft, Meldepflicht |
+| § 31b | Wasserwirtschaft, Aufgaben und Befugnisse der Kartellbehörde, Sanktionen |
+| Kapitel 6 |  |
+| Befugnisse der Kartellbehörden, Schadensersatz und Vorteilsabschöpfung |  |
+| Abschnitt 1 |  |
+| Befugnisse der Kartellbehörden |  |
+| § 32 | Abstellung und nachträgliche Feststellung von Zuwiderhandlungen |
+| § 32a | Einstweilige Maßnahmen |
+| § 32b | Verpflichtungszusagen |
+| § 32c | Kein Anlass zum Tätigwerden |
+| § 32d | Entzug der Freistellung |
+| § 32e | Untersuchungen einzelner Wirtschaftszweige und einzelner Arten von Vereinbarungen |
+| § 32f | Maßnahmen nach einer Sektoruntersuchung |
+| § 32g | Untersuchung von möglichen Verstößen gegen die Verordnung (EU) 2022/1925 (Digital Markets Act) |
+| Abschnitt 2 |  |
+| Schadensersatz und Vorteilsabschöpfung |  |
+| § 33 | Unterlassungsanspruch, Schadensersatzpflicht |
+| § 33a | Schadensersatzpflicht |
+| § 33b | Bindungswirkung von Entscheidungen einer Wettbewerbsbehörde |
+| § 33c | Schadensabwälzung |
+| § 33d | Gesamtschuldnerische Haftung |
+| § 33e | Kronzeuge |
+| § 33f | Wirkungen des Vergleichs |
+| § 33g | Anspruch auf Herausgabe von Beweismitteln und Erteilung von Auskünften |
+| § 33h | Verjährung |
+| § 34 | Vorteilsabschöpfung durch die Kartellbehörde |
+| § 34a | Vorteilsabschöpfung durch Verbände |
+| Kapitel 7 |  |
+| Zusammenschlusskontrolle |  |
+| § 35 | Geltungsbereich der Zusammenschlusskontrolle |
+| § 36 | Grundsätze für die Beurteilung von Zusammenschlüssen |
+| § 37 | Zusammenschluss |
+| § 38 | Berechnung der Umsatzerlöse und der Marktanteile und des Wertes der Gegenleistung |
+| § 39 | Anmelde- und Anzeigepflicht |
+| § 39a | (weggefallen) |
+| § 40 | Verfahren der Zusammenschlusskontrolle |
+| § 41 | Vollzugsverbot, Entflechtung |
+| § 42 | Ministererlaubnis |
+| § 43 | Bekanntmachungen |
+| § 43a | Evaluierung |
+| Kapitel 8 |  |
+| Monopolkommission |  |
+| § 44 | Aufgaben |
+| § 45 | Mitglieder |
+| § 46 | Beschlüsse, Organisation, Rechte und Pflichten der Mitglieder |
+| § 47 | Übermittlung statistischer Daten |
+| Kapitel 9 |  |
+| Markttransparenzstellen für den Großhandel mit Strom und Gas und für Kraftstoffe |  |
+| Abschnitt 1 |  |
+| Markttransparenzstelle für den Großhandel im Bereich Strom und Gas |  |
+| § 47a | Einrichtung, Zuständigkeit, Organisation |
+| § 47b | Aufgaben |
+| § 47c | Datenverwendung |
+| § 47d | Befugnisse |
+| § 47e | Mitteilungspflichten |
+| § 47f | Verordnungsermächtigung |
+| § 47g | Festlegungsbereiche |
+| § 47h | Berichtspflichten, Veröffentlichungen |
+| § 47i | Zusammenarbeit mit anderen Behörden und Aufsichtsstellen |
+| § 47j | Vertrauliche Informationen, operationelle Zuverlässigkeit, Datenschutz |
+| Abschnitt 2 |  |
+| Markttransparenzstelle für Kraftstoffe |  |
+| § 47k | Marktbeobachtung im Bereich Kraftstoffe |
+| Abschnitt 3 |  |
+| Evaluierung |  |
+| § 47l | Evaluierung der Markttransparenzstellen |
+| Teil 2 |  |
+| Kartellbehörden |  |
+| Kapitel 1 |  |
+| Allgemeine Vorschriften |  |
+| § 48 | Zuständigkeit |
+| § 49 | Bundeskartellamt und oberste Landesbehörde |
+| § 50 | Vollzug des europäischen Rechts |
+| Kapitel 2 |  |
+| Behördenzusammenarbeit |  |
+| § 50a | Ermittlungen im Netzwerk der europäischen Wettbewerbsbehörden |
+| § 50b | Zustellung im Netzwerk der europäischen Wettbewerbsbehörden |
+| § 50c | Vollstreckung im Netzwerk der europäischen Wettbewerbsbehörden |
+| § 50d | Informationsaustausch im Netzwerk der europäischen Wettbewerbsbehörden |
+| § 50e | Sonstige Zusammenarbeit mit ausländischen Wettbewerbsbehörden |
+| § 50f | Zusammenarbeit mit anderen Behörden |
+| Kapitel 3 |  |
+| Bundeskartellamt |  |
+| § 51 | Sitz, Organisation |
+| § 52 | Veröffentlichung allgemeiner Weisungen |
+| § 53 | Tätigkeitsbericht und Monitoringberichte |
+| Teil 3 |  |
+| Verfahren |  |
+| Kapitel 1 |  |
+| Verwaltungssachen |  |
+| Abschnitt 1 |  |
+| Verfahren vor den Kartellbehörden |  |
+| § 54 | Einleitung des Verfahrens, Beteiligte, Beteiligtenfähigkeit |
+| § 55 | Vorabentscheidung über Zuständigkeit |
+| § 56 | Anhörung, Akteneinsicht, mündliche Verhandlung |
+| § 57 | Ermittlungen, Beweiserhebung |
+| § 58 | Beschlagnahme |
+| § 59 | Auskunftsverlangen |
+| § 59a | Prüfung von geschäftlichen Unterlagen |
+| § 59b | Durchsuchungen |
+| § 60 | Einstweilige Anordnungen |
+| § 61 | Verfahrensabschluss, Begründung der Verfügung, Zustellung |
+| § 62 | Gebührenpflichtige Handlungen |
+| Abschnitt 2 |  |
+| Gemeinsame Bestimmungen für Rechtsbehelfsverfahren |  |
+| § 63 | Beteiligte am Rechtsbehelfsverfahren, Beteiligtenfähigkeit |
+| § 64 | Anwaltszwang |
+| § 65 | Mündliche Verhandlung |
+| § 66 | Aufschiebende Wirkung |
+| § 67 | Anordnung der sofortigen Vollziehung |
+| § 68 | Einstweilige Anordnungen im Rechtsbehelfsverfahren |
+| § 69 | Abhilfe bei Verletzung des Anspruchs auf rechtliches Gehör |
+| § 70 | Akteneinsicht |
+| § 71 | Kostentragung und -festsetzung |
+| § 72 | Geltung von Vorschriften des Gerichtsverfassungsgesetzes und der Zivilprozessordnung |
+| Abschnitt 3 |  |
+| Beschwerde |  |
+| § 73 | Zulässigkeit, Zuständigkeit |
+| § 74 | Frist und Form |
+| § 75 | Untersuchungsgrundsatz |
+| § 76 | Beschwerdeentscheidung |
+| Abschnitt 4 |  |
+| Rechtsbeschwerde und Nichtzulassungsbeschwerde |  |
+| § 77 | Zulassung, absolute Rechtsbeschwerdegründe |
+| § 78 | Nichtzulassungsbeschwerde |
+| § 79 | Rechtsbeschwerdeberechtigte, Form und Frist |
+| § 80 | Rechtsbeschwerdeentscheidung |
+| Kapitel 2 |  |
+| Bußgeldsachen |  |
+| Abschnitt 1 |  |
+| Bußgeldvorschriften |  |
+| § 81 | Bußgeldtatbestände |
+| § 81a | Geldbußen gegen Unternehmen |
+| § 81b | Geldbußen gegen Unternehmensvereinigungen |
+| § 81c | Höhe der Geldbuße |
+| § 81d | Zumessung der Geldbuße |
+| § 81e | Ausfallhaftung im Übergangszeitraum |
+| § 81f | Verzinsung der Geldbuße |
+| § 81g | Verjährung der Geldbuße |
+| Abschnitt 2 |  |
+| Kronzeugenprogramm |  |
+| § 81h | Ziel und Anwendungsbereich |
+| § 81i | Antrag auf Kronzeugenbehandlung |
+| § 81j | Allgemeine Voraussetzungen für die Kronzeugenbehandlung |
+| § 81k | Erlass der Geldbuße |
+| § 81l | Ermäßigung der Geldbuße |
+| § 81m | Marker |
+| § 81n | Kurzantrag |
+| Abschnitt 3 |  |
+| Bußgeldverfahren |  |
+| § 82 | Zuständigkeiten in Kartellbußgeldsachen |
+| § 82a | Befugnisse und Zuständigkeiten im Verfahren nach Einspruchseinlegung |
+| § 82b | Besondere Ermittlungsbefugnisse |
+| § 83 | Zuständigkeit des Oberlandesgerichts im gerichtlichen Verfahren |
+| § 84 | Rechtsbeschwerde zum Bundesgerichtshof |
+| § 85 | Wiederaufnahmeverfahren gegen Bußgeldbescheid |
+| § 86 | Gerichtliche Entscheidung bei der Vollstreckung |
+| Kapitel 3 |  |
+| Vollstreckung |  |
+| § 86a | Vollstreckung |
+| Kapitel 4 |  |
+| Bürgerliche Rechtsstreitigkeiten |  |
+| § 87 | Ausschließliche Zuständigkeit der Landgerichte |
+| § 88 | Klageverbindung |
+| § 89 | Zuständigkeit eines Landgerichts für mehrere Gerichtsbezirke |
+| § 89a | Streitwertanpassung, Kostenerstattung |
+| § 89b | Verfahren |
+| § 89c | Offenlegung aus der Behördenakte |
+| § 89d | Beweisregeln |
+| § 89e | Gemeinsame Vorschriften für die §§ 33g und 89b bis 89d |
+| Kapitel 5 |  |
+| Gemeinsame Bestimmungen |  |
+| § 90 | Benachrichtigung und Beteiligung der Kartellbehörden |
+| § 90a | Zusammenarbeit der Gerichte mit der Europäischen Kommission und den Kartellbehörden |
+| § 91 | Kartellsenat beim Oberlandesgericht |
+| § 92 | Zuständigkeit eines Oberlandesgerichts oder des Obersten Landesgerichts für mehrere Gerichtsbezirke in Verwaltungs- und Bußgeldsachen |
+| § 93 | Zuständigkeit für Berufung und Beschwerde |
+| § 94 | Kartellsenat beim Bundesgerichtshof |
+| § 95 | Ausschließliche Zuständigkeit |
+| § 96 | (weggefallen) |
+| Teil 4 |  |
+| Vergabe von öffentlichen Aufträgen und Konzessionen |  |
+| Kapitel 1 |  |
+| Vergabeverfahren |  |
+| Abschnitt 1 |  |
+| Grundsätze, Definitionen und Anwendungsbereich |  |
+| § 97 | Grundsätze der Vergabe |
+| § 97a | Losgrundsatz |
+| § 98 | Auftraggeber |
+| § 99 | Öffentliche Auftraggeber |
+| § 100 | Sektorenauftraggeber |
+| § 101 | Konzessionsgeber |
+| § 102 | Sektorentätigkeiten |
+| § 103 | Öffentliche Aufträge, Rahmenvereinbarungen und Wettbewerbe |
+| § 104 | Verteidigungs- oder sicherheitsspezifische öffentliche Aufträge |
+| § 105 | Konzessionen |
+| § 106 | Schwellenwerte |
+| § 107 | Allgemeine Ausnahmen |
+| § 108 | Anwendbarkeit bei öffentlich-öffentlicher Zusammenarbeit |
+| § 109 | Ausnahmen für Vergaben auf der Grundlage internationaler Verfahrensregeln |
+| § 110 | Vergabe von öffentlichen Aufträgen und Konzessionen, die verschiedene Leistungen zum Gegenstand haben |
+| § 111 | Vergabe von öffentlichen Aufträgen und Konzessionen, deren Teile unterschiedlichen rechtlichen Regelungen unterliegen |
+| § 112 | Vergabe von öffentlichen Aufträgen und Konzessionen, die verschiedene Tätigkeiten umfassen |
+| § 113 | Verordnungsermächtigung |
+| § 114 | Monitoring; Vergabestatistik; Datenservice Öffentlicher Einkauf |
+| Abschnitt 2 |  |
+| Vergabe von öffentlichen Aufträgen durch öffentliche Auftraggeber |  |
+| Unterabschnitt 1 |  |
+| Anwendungsbereich |  |
+| § 115 | Anwendungsbereich |
+| § 116 | Besondere Ausnahmen |
+| § 117 | Besondere Ausnahmen für Vergaben, die Verteidigungs- oder Sicherheitsaspekte umfassen |
+| § 118 | Bestimmten Auftragnehmern vorbehaltene öffentliche Aufträge |
+| Unterabschnitt 2 |  |
+| Vergabeverfahren und Auftragsausführung |  |
+| § 119 | Verfahrensarten |
+| § 120 | Besondere Methoden und Instrumente in Vergabeverfahren |
+| § 121 | Leistungsbeschreibung |
+| § 122 | Eignung |
+| § 123 | Zwingende Ausschlussgründe |
+| § 124 | Fakultative Ausschlussgründe |
+| § 125 | Selbstreinigung |
+| § 126 | Zulässiger Zeitraum für Ausschlüsse |
+| § 127 | Zuschlag |
+| § 128 | Auftragsausführung |
+| § 129 | Zwingend zu berücksichtigende Ausführungsbedingungen |
+| § 130 | Vergabe von öffentlichen Aufträgen über soziale und andere besondere Dienstleistungen |
+| § 131 | Vergabe von öffentlichen Aufträgen über Personenverkehrsleistungen im Eisenbahnverkehr |
+| § 132 | Auftragsänderungen während der Vertragslaufzeit |
+| § 133 | Kündigung von öffentlichen Aufträgen in besonderen Fällen |
+| § 134 | Informations- und Wartepflicht |
+| § 135 | Unwirksamkeit |
+| Abschnitt 3 |  |
+| Vergabe von öffentlichen Aufträgen in besonderen Bereichen und von Konzessionen |  |
+| Unterabschnitt 1 |  |
+| Vergabe von öffentlichen Aufträgen durch Sektorenauftraggeber |  |
+| § 136 | Anwendungsbereich |
+| § 137 | Besondere Ausnahmen |
+| § 138 | Besondere Ausnahme für die Vergabe an verbundene Unternehmen |
+| § 139 | Besondere Ausnahme für die Vergabe durch oder an ein Gemeinschaftsunternehmen |
+| § 140 | Besondere Ausnahme für unmittelbar dem Wettbewerb ausgesetzte Tätigkeiten |
+| § 141 | Verfahrensarten |
+| § 142 | Sonstige anwendbare Vorschriften |
+| § 143 | Regelung für Auftraggeber nach dem Bundesberggesetz |
+| Unterabschnitt 2 |  |
+| Vergabe von verteidigungs- oder sicherheitsspezifischen öffentlichen Aufträgen |  |
+| § 144 | Anwendungsbereich |
+| § 145 | Besondere Ausnahmen für die Vergabe von verteidigungs- oder sicherheitsspezifischen öffentlichen Aufträgen |
+| § 146 | Verfahrensarten |
+| § 147 | Sonstige anwendbare Vorschriften |
+| Unterabschnitt 3 |  |
+| Vergabe von Konzessionen |  |
+| § 148 | Anwendungsbereich |
+| § 149 | Besondere Ausnahmen |
+| § 150 | Besondere Ausnahmen für die Vergabe von Konzessionen in den Bereichen Verteidigung und Sicherheit |
+| § 151 | Verfahren |
+| § 152 | Anforderungen im Konzessionsvergabeverfahren |
+| § 153 | Vergabe von Konzessionen über soziale und andere besondere Dienstleistungen |
+| § 154 | Sonstige anwendbare Vorschriften |
+| Kapitel 2 |  |
+| Nachprüfungsverfahren |  |
+| Abschnitt 1 |  |
+| Nachprüfungsbehörden |  |
+| § 155 | Grundsatz |
+| § 156 | Vergabekammern |
+| § 157 | Besetzung, Unabhängigkeit |
+| § 158 | Einrichtung, Organisation, Form |
+| § 159 | Abgrenzung der Zuständigkeit der Vergabekammern |
+| Abschnitt 2 |  |
+| Verfahren vor der Vergabekammer |  |
+| § 160 | Einleitung, Antrag |
+| § 161 | Form, Inhalt |
+| § 162 | Verfahrensbeteiligte, Beiladung |
+| § 163 | Untersuchungsgrundsatz |
+| § 164 | Aufbewahrung vertraulicher Unterlagen |
+| § 165 | Akteneinsicht |
+| § 166 | Mündliche Verhandlung |
+| § 167 | Beschleunigung |
+| § 168 | Entscheidung der Vergabekammer |
+| § 169 | Aussetzung des Vergabeverfahrens |
+| § 170 | Ausschluss von abweichendem Landesrecht |
+| Abschnitt 3 |  |
+| Sofortige Beschwerde |  |
+| § 171 | Zulässigkeit, Zuständigkeit |
+| § 172 | Frist, Form, Inhalt |
+| § 173 | Wirkung |
+| § 174 | Beteiligte am Beschwerdeverfahren |
+| § 175 | Verfahrensvorschriften |
+| § 176 | Vorabentscheidung über den Zuschlag |
+| § 177 | (weggefallen) |
+| § 178 | Beschwerdeentscheidung |
+| § 179 | Bindungswirkung und Vorlagepflicht |
+| § 180 | Schadensersatz bei Rechtsmissbrauch |
+| § 181 | Anspruch auf Ersatz des Vertrauensschadens |
+| § 182 | Kosten des Verfahrens vor der Vergabekammer |
+| § 183 | Korrekturmechanismus der Kommission |
+| § 184 | Unterrichtungspflichten der Nachprüfungsinstanzen |
+| Teil 5 |  |
+| Anwendungsbereich der Teile 1 bis 3 |  |
+| § 185 | Unternehmen der öffentlichen Hand, Geltungsbereich |
+| Teil 6 |  |
+| Übergangs- und Schlussbestimmungen |  |
+| § 186 | Anwendungsbestimmung zu § 47k |
+| § 186a | Fusionskontrolle im Krankenhausbereich |
+| § 187 | Übergangs- und Schlussbestimmungen |
 
 ## Kapitel 1: Wettbewerbsbeschränkende Vereinbarungen, Beschlüsse und abgestimmte Verhaltensweisen
 
@@ -138,21 +478,45 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 
 5. die Bedeutung seiner Tätigkeit für den Zugang Dritter zu Beschaffungs- und Absatzmärkten sowie sein damit verbundener Einfluss auf die Geschäftstätigkeit Dritter.
 
+Die Verfügung nach Satz 1 ist auf fünf Jahre nach Eintritt der Bestandskraft zu befristen.
+
 (2) Das Bundeskartellamt kann im Falle einer Feststellung nach Absatz 1 dem Unternehmen untersagen,
 
-1. beim Vermitteln des Zugangs zu Beschaffungs- und Absatzmärkten die eigenen Angebote gegenüber denen von Wettbewerbern bevorzugt zu behandeln, insbesondere a)die eigenen Angebote bei der Darstellung zu bevorzugen;b)ausschließlich eigene Angebote auf Geräten vorzuinstallieren oder in anderer Weise in Angebote des Unternehmens zu integrieren; die eigenen Angebote bei der Darstellung zu bevorzugen; ausschließlich eigene Angebote auf Geräten vorzuinstallieren oder in anderer Weise in Angebote des Unternehmens zu integrieren;
+1. beim Vermitteln des Zugangs zu Beschaffungs- und Absatzmärkten die eigenen Angebote gegenüber denen von Wettbewerbern bevorzugt zu behandeln, insbesondere
 
-2. Maßnahmen zu ergreifen, die andere Unternehmen in ihrer Geschäftstätigkeit auf Beschaffungs- oder Absatzmärkten behindern, wenn die Tätigkeit des Unternehmens für den Zugang zu diesen Märkten Bedeutung hat, insbesondere a)Maßnahmen zu ergreifen, die zu einer ausschließlichen Vorinstallation oder Integration von Angeboten des Unternehmens führen;b)andere Unternehmen daran zu hindern oder es ihnen zu erschweren, ihre eigenen Angebote zu bewerben oder Abnehmer auch über andere als die von dem Unternehmen bereitgestellten oder vermittelten Zugänge zu erreichen; Maßnahmen zu ergreifen, die zu einer ausschließlichen Vorinstallation oder Integration von Angeboten des Unternehmens führen; andere Unternehmen daran zu hindern oder es ihnen zu erschweren, ihre eigenen Angebote zu bewerben oder Abnehmer auch über andere als die von dem Unternehmen bereitgestellten oder vermittelten Zugänge zu erreichen;
+a) die eigenen Angebote bei der Darstellung zu bevorzugen;
 
-3. Wettbewerber auf einem Markt, auf dem das Unternehmen seine Stellung, auch ohne marktbeherrschend zu sein, schnell ausbauen kann, unmittelbar oder mittelbar zu behindern, insbesondere a)die Nutzung eines Angebots des Unternehmens mit einer dafür nicht erforderlichen automatischen Nutzung eines weiteren Angebots des Unternehmens zu verbinden, ohne dem Nutzer des Angebots ausreichende Wahlmöglichkeiten hinsichtlich des Umstands und der Art und Weise der Nutzung des anderen Angebots einzuräumen;b)die Nutzung eines Angebots des Unternehmens von der Nutzung eines anderen Angebots des Unternehmens abhängig zu machen; die Nutzung eines Angebots des Unternehmens mit einer dafür nicht erforderlichen automatischen Nutzung eines weiteren Angebots des Unternehmens zu verbinden, ohne dem Nutzer des Angebots ausreichende Wahlmöglichkeiten hinsichtlich des Umstands und der Art und Weise der Nutzung des anderen Angebots einzuräumen; die Nutzung eines Angebots des Unternehmens von der Nutzung eines anderen Angebots des Unternehmens abhängig zu machen;
+b) ausschließlich eigene Angebote auf Geräten vorzuinstallieren oder in anderer Weise in Angebote des Unternehmens zu integrieren;
 
-4. durch die Verarbeitung wettbewerbsrelevanter Daten, die das Unternehmen gesammelt hat, Marktzutrittsschranken zu errichten oder spürbar zu erhöhen, oder andere Unternehmen in sonstiger Weise zu behindern, oder Geschäftsbedingungen zu fordern, die eine solche Verarbeitung zulassen, insbesondere a)die Nutzung von Diensten davon abhängig zu machen, dass Nutzer der Verarbeitung von Daten aus anderen Diensten des Unternehmens oder eines Drittanbieters zustimmen, ohne den Nutzern eine ausreichende Wahlmöglichkeit hinsichtlich des Umstands, des Zwecks und der Art und Weise der Verarbeitung einzuräumen;b)von anderen Unternehmen erhaltene wettbewerbsrelevante Daten zu anderen als für die Erbringung der eigenen Dienste gegenüber diesen Unternehmen erforderlichen Zwecken zu verarbeiten, ohne diesen Unternehmen eine ausreichende Wahlmöglichkeit hinsichtlich des Umstands, des Zwecks und der Art und Weise der Verarbeitung einzuräumen; die Nutzung von Diensten davon abhängig zu machen, dass Nutzer der Verarbeitung von Daten aus anderen Diensten des Unternehmens oder eines Drittanbieters zustimmen, ohne den Nutzern eine ausreichende Wahlmöglichkeit hinsichtlich des Umstands, des Zwecks und der Art und Weise der Verarbeitung einzuräumen; von anderen Unternehmen erhaltene wettbewerbsrelevante Daten zu anderen als für die Erbringung der eigenen Dienste gegenüber diesen Unternehmen erforderlichen Zwecken zu verarbeiten, ohne diesen Unternehmen eine ausreichende Wahlmöglichkeit hinsichtlich des Umstands, des Zwecks und der Art und Weise der Verarbeitung einzuräumen;
+2. Maßnahmen zu ergreifen, die andere Unternehmen in ihrer Geschäftstätigkeit auf Beschaffungs- oder Absatzmärkten behindern, wenn die Tätigkeit des Unternehmens für den Zugang zu diesen Märkten Bedeutung hat, insbesondere
+
+a) Maßnahmen zu ergreifen, die zu einer ausschließlichen Vorinstallation oder Integration von Angeboten des Unternehmens führen;
+
+b) andere Unternehmen daran zu hindern oder es ihnen zu erschweren, ihre eigenen Angebote zu bewerben oder Abnehmer auch über andere als die von dem Unternehmen bereitgestellten oder vermittelten Zugänge zu erreichen;
+
+3. Wettbewerber auf einem Markt, auf dem das Unternehmen seine Stellung, auch ohne marktbeherrschend zu sein, schnell ausbauen kann, unmittelbar oder mittelbar zu behindern, insbesondere
+
+a) die Nutzung eines Angebots des Unternehmens mit einer dafür nicht erforderlichen automatischen Nutzung eines weiteren Angebots des Unternehmens zu verbinden, ohne dem Nutzer des Angebots ausreichende Wahlmöglichkeiten hinsichtlich des Umstands und der Art und Weise der Nutzung des anderen Angebots einzuräumen;
+
+b) die Nutzung eines Angebots des Unternehmens von der Nutzung eines anderen Angebots des Unternehmens abhängig zu machen;
+
+4. durch die Verarbeitung wettbewerbsrelevanter Daten, die das Unternehmen gesammelt hat, Marktzutrittsschranken zu errichten oder spürbar zu erhöhen, oder andere Unternehmen in sonstiger Weise zu behindern, oder Geschäftsbedingungen zu fordern, die eine solche Verarbeitung zulassen, insbesondere
+
+a) die Nutzung von Diensten davon abhängig zu machen, dass Nutzer der Verarbeitung von Daten aus anderen Diensten des Unternehmens oder eines Drittanbieters zustimmen, ohne den Nutzern eine ausreichende Wahlmöglichkeit hinsichtlich des Umstands, des Zwecks und der Art und Weise der Verarbeitung einzuräumen;
+
+b) von anderen Unternehmen erhaltene wettbewerbsrelevante Daten zu anderen als für die Erbringung der eigenen Dienste gegenüber diesen Unternehmen erforderlichen Zwecken zu verarbeiten, ohne diesen Unternehmen eine ausreichende Wahlmöglichkeit hinsichtlich des Umstands, des Zwecks und der Art und Weise der Verarbeitung einzuräumen;
 
 5. die Interoperabilität von Produkten oder Leistungen oder die Portabilität von Daten zu verweigern oder zu erschweren und damit den Wettbewerb zu behindern;
 
 6. andere Unternehmen unzureichend über den Umfang, die Qualität oder den Erfolg der erbrachten oder beauftragten Leistung zu informieren oder ihnen in anderer Weise eine Beurteilung des Wertes dieser Leistung zu erschweren;
 
-7. für die Behandlung von Angeboten eines anderen Unternehmens Vorteile zu fordern, die in keinem angemessenen Verhältnis zum Grund der Forderung stehen, insbesondere a)für deren Darstellung die Übertragung von Daten oder Rechten zu fordern, die dafür nicht zwingend erforderlich sind;b)die Qualität der Darstellung dieser Angebote von der Übertragung von Daten oder Rechten abhängig zu machen, die hierzu in keinem angemessenen Verhältnis stehen. für deren Darstellung die Übertragung von Daten oder Rechten zu fordern, die dafür nicht zwingend erforderlich sind; die Qualität der Darstellung dieser Angebote von der Übertragung von Daten oder Rechten abhängig zu machen, die hierzu in keinem angemessenen Verhältnis stehen.
+7. für die Behandlung von Angeboten eines anderen Unternehmens Vorteile zu fordern, die in keinem angemessenen Verhältnis zum Grund der Forderung stehen, insbesondere
+
+a) für deren Darstellung die Übertragung von Daten oder Rechten zu fordern, die dafür nicht zwingend erforderlich sind;
+
+b) die Qualität der Darstellung dieser Angebote von der Übertragung von Daten oder Rechten abhängig zu machen, die hierzu in keinem angemessenen Verhältnis stehen.
+
+Dies gilt nicht, soweit die jeweilige Verhaltensweise sachlich gerechtfertigt ist. Die Darlegungs- und Beweislast obliegt insoweit dem Unternehmen. § 32 Absatz 2 und 3, die §§ 32a und 32b gelten entsprechend. Die Verfügung nach Absatz 2 kann mit der Feststellung nach Absatz 1 verbunden werden.
 
 (3) Die §§ 19 und 20 bleiben unberührt.
 
@@ -173,6 +537,8 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 2. andere Waren oder gewerbliche Leistungen nicht nur gelegentlich unter Einstandspreis oder
 
 3. von kleinen oder mittleren Unternehmen, mit denen es auf dem nachgelagerten Markt beim Vertrieb von Waren oder gewerblichen Leistungen im Wettbewerb steht, für deren Lieferung einen höheren Preis fordert, als es selbst auf diesem Markt
+
+anbietet, es sei denn, dies ist jeweils sachlich gerechtfertigt. Einstandspreis im Sinne des Satzes 2 ist der zwischen dem Unternehmen mit überlegener Marktmacht und seinem Lieferanten vereinbarte Preis für die Beschaffung der Ware oder Leistung, auf den allgemein gewährte und im Zeitpunkt des Angebots bereits mit hinreichender Sicherheit feststehende Bezugsvergünstigungen anteilig angerechnet werden, soweit nicht für bestimmte Waren oder Leistungen ausdrücklich etwas anderes vereinbart ist. Das Anbieten von Lebensmitteln unter Einstandspreis ist sachlich gerechtfertigt, wenn es geeignet ist, den Verderb oder die drohende Unverkäuflichkeit der Waren beim Händler durch rechtzeitigen Verkauf zu verhindern sowie in vergleichbar schwerwiegenden Fällen. Werden Lebensmittel an gemeinnützige Einrichtungen zur Verwendung im Rahmen ihrer Aufgaben abgegeben, liegt keine unbillige Behinderung vor.
 
 (3a) Eine unbillige Behinderung im Sinne des Absatzes 3 Satz 1 liegt auch vor, wenn ein Unternehmen mit überlegener Marktmacht auf einem Markt im Sinne des § 18 Absatz 3a die eigenständige Erzielung von Netzwerkeffekten durch Wettbewerber behindert und hierdurch die ernstliche Gefahr begründet, dass der Leistungswettbewerb in nicht unerheblichem Maße eingeschränkt wird.
 
@@ -216,6 +582,8 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 
 3. durch eine Verordnung zur Anwendung des Artikels 101 Absatz 3 des Vertrages über die Arbeitsweise der Europäischen Union erfasst sind.
 
+Die Vorschriften des Kapitels 2 bleiben unberührt. In anderen Fällen richtet sich der Vorrang von Artikel 101 des Vertrages über die Arbeitsweise der Europäischen Union nach dem insoweit maßgeblichen Recht der Europäischen Union.
+
 (3) Auf Handlungen, die einen nach Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union verbotenen Missbrauch darstellen, können auch die Vorschriften dieses Gesetzes angewandt werden. Ist dies der Fall, ist daneben gemäß Artikel 3 Absatz 1 Satz 2 der Verordnung (EG) Nr. 1/2003 auch Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union anzuwenden. Die Anwendung weitergehender Vorschriften dieses Gesetzes bleibt unberührt.
 
 (4) Die Absätze 1 bis 3 gelten unbeschadet des Rechts der Europäischen Union nicht, soweit die Vorschriften über die Zusammenschlusskontrolle angewandt werden. Vorschriften, die überwiegend ein von den Artikeln 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union abweichendes Ziel verfolgen, bleiben von den Vorschriften dieses Abschnitts unberührt.
@@ -241,6 +609,16 @@ Vereinbarungen zwischen miteinander im Wettbewerb stehenden Unternehmen und Besc
 3. die Angabe des sachlichen und örtlichen Anwendungsbereichs der Wettbewerbsregeln;
 
 4. den Wortlaut der Wettbewerbsregeln.
+
+Dem Antrag sind beizufügen:
+
+1. die Satzung der Wirtschafts- oder Berufsvereinigung;
+
+2. der Nachweis, dass die Wettbewerbsregeln satzungsmäßig aufgestellt sind;
+
+3. eine Aufstellung von außenstehenden Wirtschafts- oder Berufsvereinigungen und Unternehmen der gleichen Wirtschaftsstufe sowie der Lieferanten- und Abnehmervereinigungen und der Bundesorganisationen der beteiligten Wirtschaftsstufen des betreffenden Wirtschaftszweiges.
+
+In dem Antrag dürfen keine unrichtigen oder unvollständigen Angaben gemacht oder benutzt werden, um für den Antragsteller oder einen anderen die Anerkennung einer Wettbewerbsregel zu erschleichen.
 
 (5) Änderungen und Ergänzungen anerkannter Wettbewerbsregeln sind der Kartellbehörde mitzuteilen.
 
@@ -288,6 +666,8 @@ Die Kartellbehörde hat nichtbeteiligten Unternehmen der gleichen Wirtschaftsstu
 
 2. die Benutzung gemeinschaftlicher Einrichtungen für die Lagerung, Be- oder Verarbeitung landwirtschaftlicher Erzeugnisse,
 
+sofern sie keine Preisbindung enthalten und den Wettbewerb nicht ausschließen. Als landwirtschaftliche Erzeugerbetriebe gelten auch Pflanzen- und Tierzuchtbetriebe und die auf der Stufe dieser Betriebe tätigen Unternehmen.
+
 (2) Für vertikale Preisbindungen, die die Sortierung, Kennzeichnung oder Verpackung von landwirtschaftlichen Erzeugnissen betreffen, gilt § 1 nicht.
 
 (3) Landwirtschaftliche Erzeugnisse sind die in Anhang I des Vertrages über die Arbeitsweise der Europäischen Union aufgeführten Erzeugnisse sowie die durch Be- oder Verarbeitung dieser Erzeugnisse gewonnenen Waren, deren Be- oder Verarbeitung durch landwirtschaftliche Erzeugerbetriebe oder ihre Vereinigungen durchgeführt zu werden pflegt.
@@ -299,6 +679,8 @@ Einem Unternehmen ist es verboten, als Anbieter von Elektrizität, Fernwärme od
 1. Entgelte oder sonstige Geschäftsbedingungen fordert, die ungünstiger sind als diejenigen anderer Versorgungsunternehmen oder von Unternehmen auf vergleichbaren Märkten, es sei denn, das Versorgungsunternehmen weist nach, dass die Abweichung sachlich gerechtfertigt ist, wobei die Umkehr der Darlegungs- und Beweislast nur in Verfahren vor den Kartellbehörden gilt, oder
 
 2. Entgelte fordert, die die Kosten in unangemessener Weise überschreiten.
+
+Kosten, die sich ihrem Umfang nach im Wettbewerb nicht einstellen würden, dürfen bei der Feststellung eines Missbrauchs im Sinne des Satzes 1 nicht berücksichtigt werden. Die §§ 19 und 20 bleiben unberührt.
 
 ### § 29a — Kraftstoffmärkte
 
@@ -324,11 +706,15 @@ Einem Unternehmen ist es verboten, als Anbieter von Elektrizität, Fernwärme od
 
 2. die Antragsteller ein erhebliches rechtliches und wirtschaftliches Interesse an dieser Entscheidung haben.
 
+Die §§ 19 und 20 bleiben unberührt.
+
 (3) Das Bundeskartellamt kann von Amts wegen oder auf Antrag eines gebundenen Abnehmers die Preisbindung für unwirksam erklären und die Anwendung einer neuen gleichartigen Preisbindung verbieten, wenn
 
 1. die Preisbindung missbräuchlich gehandhabt wird oder
 
 2. die Preisbindung oder ihre Verbindung mit anderen Wettbewerbsbeschränkungen geeignet ist, die gebundenen Waren zu verteuern oder ein Sinken ihrer Preise zu verhindern oder ihre Erzeugung oder ihren Absatz zu beschränken.
+
+Soweit eine Branchenvereinbarung nach Absatz 2a oder eine Vereinbarung nach Absatz 2b einen Missbrauch der Freistellung darstellt, kann das Bundeskartellamt diese ganz oder teilweise für unwirksam erklären.
 
 (4) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von fünf Jahren nach Inkrafttreten der Regelung in den Absätzen 2b und 3 Satz 2 über die Erfahrungen mit der Vorschrift.
 
@@ -476,6 +862,8 @@ Haben Vereinbarungen, Beschlüsse von Unternehmensvereinigungen oder aufeinander
 
 6. die buchhalterische oder organisatorische Trennung von Unternehmens- oder Geschäftsbereichen.
 
+§ 32 Absatz 2 gilt entsprechend.
+
 (4) Das Bundeskartellamt kann unter den Voraussetzungen des Absatzes 3 marktbeherrschende Unternehmen sowie Unternehmen mit einer überragenden marktübergreifenden Bedeutung für den Wettbewerb nach § 19a Absatz 1 durch Verfügung dazu verpflichten, Unternehmensanteile oder Vermögen zu veräußern, wenn zu erwarten ist, dass durch diese Maßnahme die erhebliche und fortwährende Störung des Wettbewerbs beseitigt oder erheblich verringert wird. Abhilfemaßnahmen nach Satz 1 dürfen nur angeordnet werden, wenn Abhilfemaßnahmen nach Absatz 3 Satz 1 nicht möglich sind, nicht von gleicher Wirksamkeit oder im Vergleich zu Abhilfemaßnahmen nach Satz 1 mit einer größeren Belastung für das Unternehmen verbunden wären. Vor Erlass der Verfügung ist der Monopolkommission und den nach § 48 Absatz 1 zuständigen obersten Landesbehörden, in deren Gebiet das Unternehmen seinen Sitz hat, Gelegenheit zur Stellungnahme zu geben. Die Verfügung nach Satz 1 ist im Bundesanzeiger bekannt zu machen. § 43 Absatz 3 ist entsprechend anzuwenden mit der Maßgabe, dass nur die Angaben nach § 39 Absatz 3 Satz 2 Nummer 1 und 2 bekannt zu machen sind. Die Verfügung kann mit Nebenbestimmungen verbunden werden. § 41 Absatz 3 Satz 2 und Absatz 4 gilt entsprechend. Der Vermögensteil muss nur veräußert werden, wenn der Erlös mindestens 50 Prozent desjenigen Wertes beträgt, den ein vom Bundeskartellamt beauftragter Wirtschaftsprüfer für den Zeitpunkt des der Entflechtungsanordnung nach Satz 1 vorangegangenen Jahresabschlusses festgestellt hat. Soweit der tatsächliche Verkaufserlös den vom beauftragten Wirtschaftsprüfer festgestellten Wert unterschreitet, erhält das veräußernde Unternehmen eine zusätzliche Zahlung in Höhe der Hälfte der Differenz zwischen dem festgestellten Wert und dem tatsächlichen Verkaufserlös. Erstreckt sich die Verfügung auf Vermögensteile, die vor der Einleitung eines Verfahrens nach diesem Absatz Gegenstand einer bestandskräftigen Freigabe eines Zusammenschlusses durch das Bundeskartellamt oder die Europäische Kommission waren oder nach der Erteilung einer bestandskräftigen Ministererlaubnis erworben wurden, so ist die Verfügung nur zulässig, wenn der Zeitraum zwischen ihrer Zustellung und der Zustellung der fusionskontrollrechtlichen Verfügung größer als zehn Jahre ist. Ist kein Hauptprüfverfahren eingeleitet worden, so tritt an die Stelle der Zustellung der Verfügung der Ablauf der Frist nach § 40 Absatz 1 Satz 1. Teile des Vermögens, die ein Unternehmen aufgrund einer Verpflichtung nach diesem Absatz oder aufgrund einer Verpflichtungszusage nach Absatz 6 veräußert hat, darf das Unternehmen innerhalb von fünf Jahren nach der Veräußerung nicht zurückerwerben, es sei denn, es weist nach, dass sich die Marktverhältnisse so geändert haben, dass eine erhebliche und fortwährende Störung des Wettbewerbs nicht mehr vorliegt.
 
 (5) Eine Störung des Wettbewerbs kann insbesondere in folgenden Fällen vorliegen:
@@ -488,13 +876,31 @@ Haben Vereinbarungen, Beschlüsse von Unternehmensvereinigungen oder aufeinander
 
 4. Abschottung von Einsatzfaktoren oder Kunden durch vertikale Beziehungen.
 
+Bei der Prüfung, ob eine Störung des Wettbewerbs vorliegt, soll insbesondere Folgendes berücksichtigt werden:
+
+1. Anzahl, Größe, Finanzkraft und Umsätze der auf den betroffenen Märkten oder marktübergreifend tätigen Unternehmen, die Marktanteilsverhältnisse sowie der Grad der Unternehmenskonzentration,
+
+2. Verflechtungen der Unternehmen auf den betroffenen, den vor- und nachgelagerten oder in sonstiger Weise miteinander verbundenen Märkten,
+
+3. Preise, Mengen, Auswahl und Qualität der angebotenen Produkte oder Dienstleistungen auf den betroffenen Märkten,
+
+4. Transparenz und Homogenität der Güter auf den betroffenen Märkten,
+
+5. Verträge und Vereinbarungen zwischen Unternehmen auf den betroffenen Märkten,
+
+6. Grad der Dynamik auf den betroffenen Märkten sowie
+
+7. dargelegte Effizienzvorteile, insbesondere Kosteneinsparungen oder Innovationen, bei angemessener Beteiligung der Verbraucher.
+
+Eine Störung des Wettbewerbs ist fortwährend, wenn diese über einen Zeitraum von drei Jahren dauerhaft vorgelegen hat oder wiederholt aufgetreten ist und zum Zeitpunkt der Verfügung nach Absatz 3 keine Anhaltspunkte bestehen, dass die Störung innerhalb von zwei Jahren mit überwiegender Wahrscheinlichkeit entfallen wird.
+
 (6) § 32b gilt für Verfahren nach den Absätzen 3 und 4 entsprechend.
 
 (7) Verfügungen nach den Absätzen 2 bis 4 sollen innerhalb von 18 Monaten nach der Veröffentlichung des Abschlussberichts nach § 32e Absatz 4 ergehen.
 
 (8) Auf Märkten in den von der Bundesnetzagentur regulierten Sektoren Eisenbahn, Post und Telekommunikation, für die sektorspezifisches Wettbewerbsrecht gilt, sowie den regulierten Elektrizitäts- und Gasversorgungsnetzen gemäß dem Energiewirtschaftsgesetz bedarf das Bundeskartellamt zur Ergreifung von Abhilfemaßnahmen nach den Absätzen 3 und 4 des Einvernehmens der Bundesnetzagentur; die Bundesnetzagentur veröffentlicht hierzu jeweils eine Stellungnahme. Mögliche Abhilfemaßnahmen nach den Absätzen 3 und 4 sind bei der Prüfung im Rahmen der Marktanalyse nach § 37 Absatz 2 Nummer 3 des Postgesetzes und § 11 Absatz 2 Nummer 3 des Telekommunikationsgesetzes nicht zu berücksichtigen.
 
-(9) Das Bundesministerium für Wirtschaft und Klimaschutz berichtet den gesetzgebenden Körperschaften nach Ablauf von zehn Jahren nach Inkrafttreten der Regelungen in den Absätzen 1 bis 8 über die Erfahrungen mit der Vorschrift.
+(9) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von zehn Jahren nach Inkrafttreten der Regelungen in den Absätzen 1 bis 8 über die Erfahrungen mit der Vorschrift.
 
 (10) Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden Körperschaften nach Ablauf von fünf Jahren nach dem 1. April 2026 über die Erfahrung mit dem neuen Absatz 3 Satz 1.
 
@@ -518,7 +924,11 @@ Haben Vereinbarungen, Beschlüsse von Unternehmensvereinigungen oder aufeinander
 
 (4) Die Ansprüche aus Absatz 1 können auch geltend gemacht werden von
 
-1. rechtsfähigen Verbänden zur Förderung gewerblicher oder selbstständiger beruflicher Interessen, wenn a)ihnen eine erhebliche Anzahl betroffener Unternehmen im Sinne des Absatzes 3 angehört undb)sie insbesondere nach ihrer personellen, sachlichen und finanziellen Ausstattung imstande sind, ihre satzungsmäßigen Aufgaben der Verfolgung gewerblicher oder selbstständiger beruflicher Interessen tatsächlich wahrzunehmen; ihnen eine erhebliche Anzahl betroffener Unternehmen im Sinne des Absatzes 3 angehört und sie insbesondere nach ihrer personellen, sachlichen und finanziellen Ausstattung imstande sind, ihre satzungsmäßigen Aufgaben der Verfolgung gewerblicher oder selbstständiger beruflicher Interessen tatsächlich wahrzunehmen;
+1. rechtsfähigen Verbänden zur Förderung gewerblicher oder selbstständiger beruflicher Interessen, wenn
+
+a) ihnen eine erhebliche Anzahl betroffener Unternehmen im Sinne des Absatzes 3 angehört und
+
+b) sie insbesondere nach ihrer personellen, sachlichen und finanziellen Ausstattung imstande sind, ihre satzungsmäßigen Aufgaben der Verfolgung gewerblicher oder selbstständiger beruflicher Interessen tatsächlich wahrzunehmen;
 
 2. qualifizierten Verbraucherverbänden, die in der Liste nach § 4 des Unterlassungsklagengesetzes eingetragen sind, und qualifizierten Einrichtungen aus anderen Mitgliedstaaten der Europäischen Union, die in dem Verzeichnis der Europäischen Kommission nach Artikel 5 Absatz 1 Satz 4 der Richtlinie (EU) 2020/1828 des Europäischen Parlaments und des Rates vom 25. November 2020 über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG (ABl. L 409 vom 4.12.2020, S. 1) eingetragen sind.
 
@@ -535,6 +945,8 @@ Haben Vereinbarungen, Beschlüsse von Unternehmensvereinigungen oder aufeinander
 3. die Aufteilung von Märkten und Kunden einschließlich Angebotsabsprachen, Einfuhr- und Ausfuhrbeschränkungen oder
 
 4. gegen andere Wettbewerber gerichtete wettbewerbsschädigende Maßnahmen.
+
+Es wird widerleglich vermutet, dass Rechtsgeschäfte über Waren oder Dienstleistungen mit kartellbeteiligten Unternehmen, die sachlich, zeitlich und räumlich in den Bereich eines Kartells fallen, von diesem Kartell erfasst waren.
 
 (3) Für die Bemessung des Schadens gilt § 287 der Zivilprozessordnung. Dabei kann insbesondere der anteilige Gewinn, den der Rechtsverletzer durch den Verstoß gegen Absatz 1 erlangt hat, berücksichtigt werden.
 
@@ -554,7 +966,13 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 2. der Verstoß einen Preisaufschlag für den unmittelbaren Abnehmer des Rechtsverletzers zur Folge hatte und
 
-3. der mittelbare Abnehmer Waren oder Dienstleistungen erworben hat, die a)Gegenstand des Verstoßes waren,b)aus Waren oder Dienstleistungen hervorgegangen sind, die Gegenstand des Verstoßes waren, oderc)Waren oder Dienstleistungen enthalten haben, die Gegenstand des Verstoßes waren. Gegenstand des Verstoßes waren, aus Waren oder Dienstleistungen hervorgegangen sind, die Gegenstand des Verstoßes waren, oder Waren oder Dienstleistungen enthalten haben, die Gegenstand des Verstoßes waren.
+3. der mittelbare Abnehmer Waren oder Dienstleistungen erworben hat, die
+
+a) Gegenstand des Verstoßes waren,
+
+b) aus Waren oder Dienstleistungen hervorgegangen sind, die Gegenstand des Verstoßes waren, oder
+
+c) Waren oder Dienstleistungen enthalten haben, die Gegenstand des Verstoßes waren.
 
 (3) Die Vermutung einer Schadensabwälzung nach Absatz 2 findet keine Anwendung, wenn glaubhaft gemacht wird, dass der Preisaufschlag nicht oder nicht vollständig an den mittelbaren Abnehmer weitergegeben wurde. Für mittelbare Abnehmer gilt § 33a Absatz 2 Satz 4 in Bezug auf Waren oder Dienstleistungen nach Absatz 2 Satz 1 Nummer 3 entsprechend.
 
@@ -573,6 +991,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 1. sein Anteil an dem relevanten Markt während des Zeitraums, in dem der Verstoß begangen wurde, stets weniger als 5 Prozent betrug und
 
 2. die regelmäßige Ersatzpflicht nach Absatz 1 seine wirtschaftliche Lebensfähigkeit unwiederbringlich gefährden und seine Aktiva jeden Werts berauben würde.
+
+Anderen Geschädigten ist das kleine oder mittlere Unternehmen nur zum Ersatz des aus dem Verstoß gemäß § 33a Absatz 1 entstehenden Schadens verpflichtet, wenn sie von den übrigen Rechtsverletzern mit Ausnahme des Kronzeugen keinen vollständigen Ersatz erlangen konnten. § 33e Absatz 2 findet entsprechende Anwendung.
 
 (4) Die übrigen Rechtsverletzer können von dem kleinen oder mittleren Unternehmen im Sinne von Absatz 3 Satz 1 Ausgleichung nach Absatz 2 nur bis zur Höhe des Schadens verlangen, den dieses seinen unmittelbaren und mittelbaren Abnehmern oder Lieferanten verursacht hat. Satz 1 gilt nicht für die Ausgleichung von Schäden, die anderen als den unmittelbaren oder mittelbaren Abnehmern oder Lieferanten der beteiligten Rechtsverletzer aus dem Verstoß entstehen.
 
@@ -618,11 +1038,15 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 6. der Schutz von Betriebs- und Geschäftsgeheimnissen und sonstiger vertraulicher Informationen und welche Vorkehrungen zu deren Schutz bestehen.
 
+Das Interesse desjenigen, gegen den der Anspruch nach § 33a Absatz 1 geltend gemacht wird, die Durchsetzung des Anspruchs zu vermeiden, ist nicht zu berücksichtigen.
+
 (4) Ausgeschlossen ist die Herausgabe eines Dokuments oder einer Aufzeichnung, auch über den Inhalt einer Vernehmung im wettbewerbsbehördlichen Verfahren, wenn und soweit darin eine freiwillige Erklärung seitens oder im Namen eines Unternehmens oder einer natürlichen Person gegenüber einer Wettbewerbsbehörde enthalten ist,
 
 1. in der das Unternehmen oder die natürliche Person die Kenntnis von einem Kartell und seine beziehungsweise ihre Beteiligung daran darlegt und die eigens zu dem Zweck formuliert wurde, im Rahmen eines Kronzeugenprogramms bei der Wettbewerbsbehörde den Erlass oder die Ermäßigung der Geldbuße zu erwirken (Kronzeugenerklärung) oder
 
 2. die ein Anerkenntnis oder den Verzicht auf das Bestreiten seiner Beteiligung an einer Zuwiderhandlung gegen das Kartellrecht und seiner Verantwortung für diese Zuwiderhandlung enthält und die eigens für den Zweck formuliert wurde, der Wettbewerbsbehörde die Anwendung eines vereinfachten oder beschleunigten Verfahrens zu ermöglichen (Vergleichsausführungen).
+
+Nicht von der Kronzeugenerklärung umfasst sind Beweismittel, die unabhängig von einem wettbewerbsbehördlichen Verfahren vorliegen, unabhängig davon, ob diese Informationen in den Akten einer Wettbewerbsbehörde enthalten sind oder nicht. Behauptet ein Verpflichteter, ein Beweismittel oder Teile davon seien nach Satz 1 von der Herausgabe ausgeschlossen, kann der Anspruchsteller insoweit die Herausgabe an das zuständige Gericht nach § 89b Absatz 8 allein zum Zweck der Prüfung verlangen.
 
 (5) Bis zum vollständigen Abschluss des wettbewerbsbehördlichen Verfahrens oder des Verfahrens zur Durchsetzung der Verordnung (EU) 2022/1925 gegen alle Beteiligten ist die Herausgabe von Beweismitteln ausgeschlossen, soweit sie Folgendes enthalten:
 
@@ -637,6 +1061,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 1. Personen im Sinne des § 383 Absatz 1 Nummer 4 und 5 der Zivilprozessordnung, soweit sie nach dieser Vorschrift zur Zeugnisverweigerung berechtigt wären, und
 
 2. Personen im Sinne des § 203 Absatz 1 Nummer 1 bis 5, Absatz 2 und 3 des Strafgesetzbuchs, soweit sie nach § 383 Absatz 1 Nummer 6 der Zivilprozessordnung zur Zeugnisverweigerung berechtigt wären.
+
+Geistlichen stehen ihre berufsmäßig tätigen Gehilfen und die Personen gleich, die bei ihnen zur Vorbereitung auf den Beruf tätig sind.
 
 (7) Macht der nach Absatz 1 oder Absatz 2 Verpflichtete zu der Herausgabe der Beweismittel Aufwendungen, die er den Umständen nach für erforderlich halten darf, kann er von dem anderen Teil den Ersatz dieser Aufwendungen verlangen.
 
@@ -654,7 +1080,11 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 1. der Anspruch entstanden ist,
 
-2. der Anspruchsberechtigte Kenntnis erlangt hat oder ohne grobe Fahrlässigkeit hätte erlangen müssen a)von den Umständen, die den Anspruch begründen, und davon, dass sich daraus ein Verstoß nach § 33 Absatz 1 ergibt, sowieb)von der Identität des Rechtsverletzers und von den Umständen, die den Anspruch begründen, und davon, dass sich daraus ein Verstoß nach § 33 Absatz 1 ergibt, sowie von der Identität des Rechtsverletzers und
+2. der Anspruchsberechtigte Kenntnis erlangt hat oder ohne grobe Fahrlässigkeit hätte erlangen müssen
+
+a) von den Umständen, die den Anspruch begründen, und davon, dass sich daraus ein Verstoß nach § 33 Absatz 1 ergibt, sowie
+
+b) von der Identität des Rechtsverletzers und
 
 3. der den Anspruch begründende Verstoß nach § 33 Absatz 1 beendet worden ist.
 
@@ -678,6 +1108,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 4. der Anspruchsberechtigte gegen den Rechtsverletzer Klage auf Auskunft oder Herausgabe von Beweismitteln nach § 33g erhoben hat.
 
+Die Hemmung endet ein Jahr nach der bestands- und rechtskräftigen Entscheidung oder der anderweitigen Erledigung des Verfahrens. § 204 Absatz 2 Satz 2 und 3 des Bürgerlichen Gesetzbuchs findet entsprechende Anwendung.
+
 (7) Die Verjährungsfrist eines Anspruchs auf Ausgleichung nach § 33d Absatz 2 wegen der Befriedigung eines Schadensersatzanspruchs nach § 33a Absatz 1 beginnt mit der Befriedigung dieses Schadensersatzanspruchs.
 
 (8) Abweichend von Absatz 2 beginnt die Verjährungsfrist des Schadensersatzanspruchs nach § 33a Absatz 1 von Geschädigten,
@@ -685,6 +1117,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 1. die nicht unmittelbare oder mittelbare Abnehmer oder Lieferanten des Kronzeugen sind, gegen den Kronzeugen mit dem Schluss des Jahres, in dem der Geschädigte von den übrigen Rechtsverletzern keinen vollständigen Ersatz seines aus dem Verstoß entstehenden Schadens erlangen konnte;
 
 2. die nicht unmittelbare oder mittelbare Abnehmer oder Lieferanten eines kleinen oder mittleren Unternehmens nach § 33d Absatz 3 Satz 1 sind, gegen dieses Unternehmen mit dem Schluss des Jahres, in dem der Geschädigte nach § 33d Absatz 3 Satz 2 von den übrigen Rechtsverletzern mit Ausnahme des Kronzeugen keinen vollständigen Ersatz seines aus dem Verstoß entstehenden Schadens erlangen konnte.
+
+Absatz 3 findet keine Anwendung auf Schadensersatzansprüche, deren Verjährungsfrist nach Maßgabe dieses Absatzes beginnt.
 
 ### § 34 — Vorteilsabschöpfung durch die Kartellbehörde
 
@@ -699,6 +1133,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 3. Anordnung der Einziehung von Taterträgen oder
 
 4. Rückerstattung.
+
+Soweit das Unternehmen Leistungen nach Satz 1 erst nach der Vorteilsabschöpfung erbringt, ist der abgeführte Geldbetrag in Höhe der nachgewiesenen Zahlungen an das Unternehmen zurückzuerstatten.
 
 (3) Wäre die Durchführung der Vorteilsabschöpfung eine unbillige Härte, soll die Anordnung auf einen angemessenen Geldbetrag beschränkt werden oder ganz unterbleiben. Sie soll auch unterbleiben, wenn der wirtschaftliche Vorteil gering ist.
 
@@ -728,11 +1164,17 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 2. im Inland mindestens ein beteiligtes Unternehmen Umsatzerlöse von mehr als 50 Millionen Euro und ein anderes beteiligtes Unternehmen Umsatzerlöse von mehr als 17,5 Millionen Euro
 
+erzielt haben.
+
 (1a) Die Vorschriften über die Zusammenschlusskontrolle finden auch Anwendung, wenn
 
 1. die Voraussetzungen des Absatzes 1 Nummer 1 erfüllt sind,
 
-2. im Inland im letzten Geschäftsjahr vor dem Zusammenschluss a)ein beteiligtes Unternehmen Umsatzerlöse von mehr als 50 Millionen Euro erzielt hat undb)weder das zu erwerbende Unternehmen noch ein anderes beteiligtes Unternehmen Umsatzerlöse von jeweils mehr als 17,5 Millionen Euro erzielt haben, ein beteiligtes Unternehmen Umsatzerlöse von mehr als 50 Millionen Euro erzielt hat und weder das zu erwerbende Unternehmen noch ein anderes beteiligtes Unternehmen Umsatzerlöse von jeweils mehr als 17,5 Millionen Euro erzielt haben,
+2. im Inland im letzten Geschäftsjahr vor dem Zusammenschluss
+
+a) ein beteiligtes Unternehmen Umsatzerlöse von mehr als 50 Millionen Euro erzielt hat und
+
+b) weder das zu erwerbende Unternehmen noch ein anderes beteiligtes Unternehmen Umsatzerlöse von jeweils mehr als 17,5 Millionen Euro erzielt haben,
 
 3. der Wert der Gegenleistung für den Zusammenschluss mehr als 400 Millionen Euro beträgt und
 
@@ -745,6 +1187,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 2. im Wesentlichen für die Unternehmen der kreditwirtschaftlichen Verbundgruppe, deren Mitglied sie sind, Dienstleistungen erbringen und
 
 3. bei der Tätigkeit nach Nummer 2 keine eigenen vertraglichen Endkundenbeziehungen unterhalten.
+
+Satz 2 gilt nicht für Zusammenschlüsse von Zentralbanken und Girozentralen im Sinne des § 21 Absatz 2 Nummer 2 des Kreditwesengesetzes.
 
 (3) Die Vorschriften dieses Gesetzes finden keine Anwendung, soweit die Europäische Kommission nach der Verordnung (EG) Nr. 139/2004 des Rates vom 20. Januar 2004 über die Kontrolle von Unternehmenszusammenschlüssen in ihrer jeweils geltenden Fassung ausschließlich zuständig ist.
 
@@ -768,9 +1212,21 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 1. Erwerb des Vermögens eines anderen Unternehmens ganz oder zu einem wesentlichen Teil; das gilt auch, wenn ein im Inland tätiges Unternehmen, dessen Vermögen erworben wird, noch keine Umsatzerlöse erzielt hat;
 
-2. Erwerb der unmittelbaren oder mittelbaren Kontrolle durch ein oder mehrere Unternehmen über die Gesamtheit oder Teile eines oder mehrerer anderer Unternehmen. Die Kontrolle wird durch Rechte, Verträge oder andere Mittel begründet, die einzeln oder zusammen unter Berücksichtigung aller tatsächlichen und rechtlichen Umstände die Möglichkeit gewähren, einen bestimmenden Einfluss auf die Tätigkeit eines Unternehmens auszuüben, insbesondere durch a)Eigentums- oder Nutzungsrechte an einer Gesamtheit oder an Teilen des Vermögens des Unternehmens,b)Rechte oder Verträge, die einen bestimmenden Einfluss auf die Zusammensetzung, die Beratungen oder Beschlüsse der Organe des Unternehmens gewähren;das gilt auch, wenn ein im Inland tätiges Unternehmen noch keine Umsatzerlöse erzielt hat; Eigentums- oder Nutzungsrechte an einer Gesamtheit oder an Teilen des Vermögens des Unternehmens, Rechte oder Verträge, die einen bestimmenden Einfluss auf die Zusammensetzung, die Beratungen oder Beschlüsse der Organe des Unternehmens gewähren;
+2. Erwerb der unmittelbaren oder mittelbaren Kontrolle durch ein oder mehrere Unternehmen über die Gesamtheit oder Teile eines oder mehrerer anderer Unternehmen. Die Kontrolle wird durch Rechte, Verträge oder andere Mittel begründet, die einzeln oder zusammen unter Berücksichtigung aller tatsächlichen und rechtlichen Umstände die Möglichkeit gewähren, einen bestimmenden Einfluss auf die Tätigkeit eines Unternehmens auszuüben, insbesondere durch
 
-3. Erwerb von Anteilen an einem anderen Unternehmen, wenn die Anteile allein oder zusammen mit sonstigen, dem Unternehmen bereits gehörenden Anteilen a)50 vom Hundert oderb)25 vom Hundertdes Kapitals oder der Stimmrechte des anderen Unternehmens erreichen. Zu den Anteilen, die dem Unternehmen gehören, rechnen auch die Anteile, die einem anderen für Rechnung dieses Unternehmens gehören und, wenn der Inhaber des Unternehmens ein Einzelkaufmann ist, auch die Anteile, die sonstiges Vermögen des Inhabers sind. Erwerben mehrere Unternehmen gleichzeitig oder nacheinander Anteile im vorbezeichneten Umfang an einem anderen Unternehmen, gilt dies hinsichtlich der Märkte, auf denen das andere Unternehmen tätig ist, auch als Zusammenschluss der sich beteiligenden Unternehmen untereinander; 50 vom Hundert oder 25 vom Hundert
+a) Eigentums- oder Nutzungsrechte an einer Gesamtheit oder an Teilen des Vermögens des Unternehmens,
+
+b) Rechte oder Verträge, die einen bestimmenden Einfluss auf die Zusammensetzung, die Beratungen oder Beschlüsse der Organe des Unternehmens gewähren;
+
+das gilt auch, wenn ein im Inland tätiges Unternehmen noch keine Umsatzerlöse erzielt hat;
+
+3. Erwerb von Anteilen an einem anderen Unternehmen, wenn die Anteile allein oder zusammen mit sonstigen, dem Unternehmen bereits gehörenden Anteilen
+
+a) 50 vom Hundert oder
+
+b) 25 vom Hundert
+
+des Kapitals oder der Stimmrechte des anderen Unternehmens erreichen. Zu den Anteilen, die dem Unternehmen gehören, rechnen auch die Anteile, die einem anderen für Rechnung dieses Unternehmens gehören und, wenn der Inhaber des Unternehmens ein Einzelkaufmann ist, auch die Anteile, die sonstiges Vermögen des Inhabers sind. Erwerben mehrere Unternehmen gleichzeitig oder nacheinander Anteile im vorbezeichneten Umfang an einem anderen Unternehmen, gilt dies hinsichtlich der Märkte, auf denen das andere Unternehmen tätig ist, auch als Zusammenschluss der sich beteiligenden Unternehmen untereinander;
 
 4. jede sonstige Verbindung von Unternehmen, auf Grund deren ein oder mehrere Unternehmen unmittelbar oder mittelbar einen wettbewerblich erheblichen Einfluss auf ein anderes Unternehmen ausüben können.
 
@@ -800,13 +1256,11 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 (1) Zusammenschlüsse sind vor dem Vollzug beim Bundeskartellamt gemäß den Absätzen 2 und 3 anzumelden. Elektronische Anmeldungen sind zulässig über:
 
-1. die vom Bundeskartellamt eingerichtete zentrale De-Mail-Adresse im Sinne des De-Mail-Gesetzes,
+1. (weggefallen)
 
-2. die vom Bundeskartellamt eingerichtete zentrale E-Mail-Adresse für Dokumente mit qualifizierter elektronischer Signatur,
+2. das besondere elektronische Behördenpostfach gegen ein elektronisches oder ein mit Datum und Unterschrift versehenes schriftliches Empfangsbekenntnis sowie
 
-3. das besondere elektronische Behördenpostfach gegen ein elektronisches oder ein mit Datum und Unterschrift versehenes schriftliches Empfangsbekenntnis sowie
-
-4. eine hierfür bestimmte Internetplattform.
+3. eine hierfür bestimmte Internetplattform.
 
 (2) Zur Anmeldung sind verpflichtet:
 
@@ -830,6 +1284,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 
 6. eine zustellungsbevollmächtigte Person im Inland, sofern sich der Sitz des Unternehmens nicht im Geltungsbereich dieses Gesetzes befindet.
 
+In den Fällen des § 37 Absatz 1 Nummer 1 oder 3 sind die Angaben nach Satz 2 Nummer 1 und 6 auch für den Veräußerer zu machen. Ist ein beteiligtes Unternehmen ein verbundenes Unternehmen, sind die Angaben nach Satz 2 Nummer 1 und 2 auch über die verbundenen Unternehmen und die Angaben nach Satz 2 Nummer 3 und Nummer 4 über jedes am Zusammenschluss beteiligte Unternehmen und die mit ihm verbundenen Unternehmen insgesamt zu machen sowie die Konzernbeziehungen, Abhängigkeits- und Beteiligungsverhältnisse zwischen den verbundenen Unternehmen mitzuteilen. In der Anmeldung dürfen keine unrichtigen oder unvollständigen Angaben gemacht oder benutzt werden, um die Kartellbehörde zu veranlassen, eine Untersagung nach § 36 Absatz 1 oder eine Mitteilung nach § 40 Absatz 1 zu unterlassen.
+
 (4) Eine Anmeldung ist nicht erforderlich, wenn die Europäische Kommission einen Zusammenschluss an das Bundeskartellamt verwiesen hat und dem Bundeskartellamt die nach Absatz 3 erforderlichen Angaben in deutscher Sprache vorliegen. Das Bundeskartellamt teilt den beteiligten Unternehmen unverzüglich den Zeitpunkt des Eingangs der Verweisungsentscheidung mit und unterrichtet sie zugleich darüber, inwieweit die nach Absatz 3 erforderlichen Angaben in deutscher Sprache vorliegen.
 
 (5) Das Bundeskartellamt kann von jedem beteiligten Unternehmen Auskunft über Marktanteile einschließlich der Grundlagen für die Berechnung oder Schätzung sowie über den Umsatzerlös bei einer bestimmten Art von Waren oder gewerblichen Leistungen, den das Unternehmen im letzten Geschäftsjahr vor dem Zusammenschluss erzielt hat, sowie über die Tätigkeit eines Unternehmens im Inland einschließlich von Angaben zu Zahlen und Standorten seiner Kunden sowie der Orte, an denen seine Angebote erbracht und bestimmungsgemäß genutzt werden, verlangen.
@@ -849,6 +1305,8 @@ Wird wegen eines Verstoßes gegen eine Vorschrift dieses Teils oder gegen Artike
 2. das Bundeskartellamt wegen unrichtiger Angaben oder wegen einer nicht rechtzeitig erteilten Auskunft nach § 39 Absatz 5 oder § 59 die Mitteilung nach Absatz 1 oder die Untersagung des Zusammenschlusses unterlassen hat,
 
 3. eine zustellungsbevollmächtigte Person im Inland entgegen § 39 Absatz 3 Satz 2 Nummer 6 nicht mehr benannt ist.
+
+Die Frist nach Satz 2 wird gehemmt, wenn das Bundeskartellamt von einem am Zusammenschluss beteiligten Unternehmen eine Auskunft nach § 59 erneut anfordern muss, weil das Unternehmen ein vorheriges Auskunftsverlangen nach § 59 aus Umständen, die von ihm zu vertreten sind, nicht rechtzeitig oder nicht vollständig beantwortet hat. Die Hemmung endet, wenn das Unternehmen dem Bundeskartellamt die Auskunft vollständig übermittelt hat. Die Frist verlängert sich um einen Monat, wenn ein anmeldendes Unternehmen in einem Verfahren dem Bundeskartellamt erstmals Vorschläge für Bedingungen oder Auflagen nach Absatz 3 unterbreitet.
 
 (3) Die Freigabe kann mit Bedingungen und Auflagen verbunden werden, um sicherzustellen, dass die beteiligten Unternehmen den Verpflichtungen nachkommen, die sie gegenüber dem Bundeskartellamt eingegangen sind, um eine Untersagung abzuwenden. Die Bedingungen und Auflagen dürfen sich nicht darauf richten, die beteiligten Unternehmen einer laufenden Verhaltenskontrolle zu unterstellen.
 
@@ -972,6 +1430,8 @@ g) an der Wertschöpfung oder dem Rohertrag,
 
 h) an der Zahl der jeweiligen Einheiten
 
+übermittelt. Satz 1 gilt entsprechend für die Übermittlung von Angaben über die Vomhundertanteile der größten Unternehmensgruppen. Für die Zuordnung der Angaben zu Unternehmensgruppen übermittelt die Monopolkommission dem Statistischen Bundesamt Namen und Anschriften der Unternehmen, deren Zugehörigkeit zu einer Unternehmensgruppe sowie Kennzeichen zur Identifikation. Die zusammengefassten Einzelangaben dürfen nicht weniger als drei Unternehmensgruppen, Unternehmen, Betriebe oder fachliche Teile von Unternehmen betreffen. Durch Kombination oder zeitliche Nähe mit anderen übermittelten oder allgemein zugänglichen Angaben darf kein Rückschluss auf zusammengefasste Angaben von weniger als drei Unternehmensgruppen, Unternehmen, Betrieben oder fachlichen Teile von Unternehmen möglich sein. Für die Berechnung von summarischen Konzentrationsmaßen, insbesondere Herfindahl-Indizes und Gini-Koeffizienten, gilt dies entsprechend. Die statistischen Ämter der Länder stellen die hierfür erforderlichen Einzelangaben dem Statistischen Bundesamt zur Verfügung.
+
 (2) Personen, die zusammengefasste Einzelangaben nach Absatz 1 erhalten sollen, sind vor der Übermittlung zur Geheimhaltung besonders zu verpflichten, soweit sie nicht Amtsträger oder für den öffentlichen Dienst besonders Verpflichtete sind. § 1 Absatz 2, 3 und 4 Nummer 2 des Verpflichtungsgesetzes gilt entsprechend. Personen, die nach Satz 1 besonders verpflichtet worden sind, stehen für die Anwendung der Vorschriften des Strafgesetzbuches über die Verletzung von Privatgeheimnissen (§ 203 Absatz 2, 5 und 6; §§ 204, 205) und des Dienstgeheimnisses (§ 353b Absatz 1) den für den öffentlichen Dienst besonders Verpflichteten gleich.
 
 (3) Die zusammengefassten Einzelangaben dürfen nur für die Zwecke verwendet werden, für die sie übermittelt wurden. Sie sind zu löschen, sobald der in Absatz 1 genannte Zweck erfüllt ist.
@@ -1028,7 +1488,13 @@ h) an der Zahl der jeweiligen Einheiten
 
 3. der zuständigen Beschlussabteilung im Bundeskartellamt für Fusionskontrollverfahren nach den §§ 35 bis 41 und für Sektoruntersuchungen nach § 32e sowie
 
-4. der Bundesnetzagentur zur Erfüllung ihrer weiteren Aufgaben nach dem Energiewirtschaftsgesetz, insbesondere zur Überwachung von Transparenzverpflichtungen nach den Anhängen der folgenden Verordnungen: a)Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15),b)Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36) undc)Verordnung (EU) Nr. 994/2010 des Europäischen Parlaments und des Rates vom 20. Oktober 2010 über Maßnahmen zur Gewährleistung der sicheren Erdgasversorgung und zur Aufhebung der Richtlinie 2004/67/EG des Rates (ABl. L 295 vom 12.11.2010, S. 1). Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36) und Verordnung (EU) Nr. 994/2010 des Europäischen Parlaments und des Rates vom 20. Oktober 2010 über Maßnahmen zur Gewährleistung der sicheren Erdgasversorgung und zur Aufhebung der Richtlinie 2004/67/EG des Rates (ABl. L 295 vom 12.11.2010, S. 1).
+4. der Bundesnetzagentur zur Erfüllung ihrer weiteren Aufgaben nach dem Energiewirtschaftsgesetz, insbesondere zur Überwachung von Transparenzverpflichtungen nach den Anhängen der folgenden Verordnungen:
+
+a) Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15),
+
+b) Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36) und
+
+c) Verordnung (EU) Nr. 994/2010 des Europäischen Parlaments und des Rates vom 20. Oktober 2010 über Maßnahmen zur Gewährleistung der sicheren Erdgasversorgung und zur Aufhebung der Richtlinie 2004/67/EG des Rates (ABl. L 295 vom 12.11.2010, S. 1).
 
 (2) Die Markttransparenzstelle stellt die Daten ferner dem Bundesministerium für Wirtschaft und Energie und der Bundesnetzagentur zur Erfüllung ihrer Aufgaben nach § 54a des Energiewirtschaftsgesetzes zur Verfügung.
 
@@ -1066,7 +1532,7 @@ h) an der Zahl der jeweiligen Einheiten
 
 3. im Bereich der Elektrizitätserzeugung, die eine Identifikation einzelner Erzeugungseinheiten ermöglichen,
 
-4. zu Kosten, die im Zusammenhang mit dem Betrieb der meldepflichtigen Erzeugungseinheiten entstehen, insbesondere zu Grenzkosten, Brennstoffkosten, CO2-Kosten, Opportunitätskosten und Anfahrkosten,
+4. zu Kosten, die im Zusammenhang mit dem Betrieb der meldepflichtigen Erzeugungseinheiten entstehen, insbesondere zu Grenzkosten, Brennstoffkosten, CO₂-Kosten, Opportunitätskosten und Anfahrkosten,
 
 5. zu technischen Informationen, die für den Betrieb der meldepflichtigen Erzeugungsanlagen relevant sind, insbesondere zu Mindeststillstandszeiten, Mindestlaufzeiten und zur Mindestproduktion,
 
@@ -1100,7 +1566,15 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 2. nähere Bestimmungen zu Art, Inhalt und Umfang derjenigen Daten und Informationen, die nach § 47d Absatz 1 Satz 5 an beauftragte Dritte geliefert werden sollen, zu erlassen sowie zum Zeitpunkt und zur Form der Übermittlung und zu den Adressaten dieser Daten,
 
-3. vorzusehen, dass folgende Stellen der Markttransparenzstelle laufend Aufzeichnungen der Energiegroßhandelstransaktionen übermitteln: a)organisierte Märkte,b)Systeme zur Zusammenführung von Kauf- und Verkaufsaufträgen oder Meldesysteme,c)Handelsüberwachungsstellen an Börsen, an denen mit Strom und Gas gehandelt wird, sowied)die in § 47i genannten Behörden, organisierte Märkte, Systeme zur Zusammenführung von Kauf- und Verkaufsaufträgen oder Meldesysteme, Handelsüberwachungsstellen an Börsen, an denen mit Strom und Gas gehandelt wird, sowie die in § 47i genannten Behörden,
+3. vorzusehen, dass folgende Stellen der Markttransparenzstelle laufend Aufzeichnungen der Energiegroßhandelstransaktionen übermitteln:
+
+a) organisierte Märkte,
+
+b) Systeme zur Zusammenführung von Kauf- und Verkaufsaufträgen oder Meldesysteme,
+
+c) Handelsüberwachungsstellen an Börsen, an denen mit Strom und Gas gehandelt wird, sowie
+
+d) die in § 47i genannten Behörden,
 
 4. vorzusehen, dass eine Börse oder ein geeigneter Dritter die Angaben nach § 47e Absatz 2 in Verbindung mit § 47g auf Kosten der Mitteilungsverpflichteten übermitteln darf oder zu übermitteln hat, und die Einzelheiten hierzu festzulegen oder die Markttransparenzstelle zu entsprechenden Festlegungen zu ermächtigen,
 
@@ -1210,6 +1684,8 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 4. den Regulierungsbehörden anderer Mitgliedstaaten.
 
+Diese Stellen können unabhängig von der jeweils gewählten Verfahrensart untereinander Informationen einschließlich personenbezogener Daten und Betriebs- und Geschäftsgeheimnisse austauschen, soweit dies zur Erfüllung ihrer jeweiligen Aufgaben erforderlich ist. Sie können diese Informationen in ihren Verfahren verwerten. Beweisverwertungsverbote bleiben unberührt. Die Regelungen über die Rechtshilfe in Strafsachen sowie Amts- und Rechtshilfeabkommen bleiben unberührt.
+
 (2) Die Markttransparenzstelle kann mit Zustimmung des Bundesministeriums für Wirtschaft und Energie Kooperationsvereinbarungen mit der Bundesanstalt für Finanzdienstleistungsaufsicht, den Börsenaufsichtsbehörden sowie Handelsüberwachungsstellen derjenigen Börsen, an denen Elektrizität und Gas sowie Energiederivate im Sinne des § 3 Nummer 33 des Energiewirtschaftsgesetzes gehandelt werden, und der Agentur für die Zusammenarbeit der Energieregulierungsbehörden schließen.
 
 ### § 47j — Vertrauliche Informationen, operationelle Zuverlässigkeit, Datenschutz
@@ -1236,6 +1712,8 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 2. die im Laufe eines bestimmten Zeitraums abgegebenen Kraftstoffmengen unterschieden nach der jeweiligen Kraftstoffsorte
 
+an die Markttransparenzstelle für Kraftstoffe zu übermitteln. Werden dem Betreiber die Verkaufspreise von einem anderen Unternehmen vorgegeben, so ist das Unternehmen, das über die Preissetzungshoheit verfügt, zur Übermittlung verpflichtet.
+
 (3) Kraftstoffe im Sinne dieser Vorschrift sind Ottokraftstoffe und Dieselkraftstoffe. Öffentliche Tankstellen sind Tankstellen, die sich an öffentlich zugänglichen Orten befinden und die ohne Beschränkung des Personenkreises aufgesucht werden können.
 
 (4) Bestehen Anhaltspunkte dafür, dass ein Unternehmen gegen die in Absatz 1 genannten gesetzlichen Bestimmungen oder gegen § 2 Absatz 1 des Kraftstoffpreisanpassungsgesetzes verstößt, muss die Markttransparenzstelle für Kraftstoffe in den Fällen eines Verstoßes gegen die in Absatz 1 genannten Bestimmungen umgehend die zuständige Kartellbehörde und in den Fällen eines Verstoßes gegen § 2 Absatz 1 des Kraftstoffpreisanpassungsgesetzes umgehend die Landesbehörde, die für die Verfolgung und Ahndung einer Ordnungswidrigkeit nach § 3 Absatz 1 des Kraftstoffpreisanpassungsgesetzes zuständig ist, informieren und den Vorgang an sie abgeben. In den Fällen des Satzes 1 leitet die Markttransparenzstelle für Kraftstoffe alle bei ihr vorhandenen und von der jeweils zuständigen Behörde für deren Aufgaben nach diesem Gesetz oder nach dem Kraftstoffpreisanpassungsgesetz benötigten Informationen und Daten unverzüglich an diese weiter. Die Markttransparenzstelle für Kraftstoffe stellt die von ihr nach Absatz 2 erhobenen Daten ferner den folgenden Behörden und Stellen zur Verfügung:
@@ -1244,7 +1722,9 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 
 2. der Monopolkommission für deren Aufgaben nach diesem Gesetz.
 
-(5) Die Markttransparenzstelle für Kraftstoffe wird nach Maßgabe der Rechtsverordnung nach Absatz 8 ermächtigt, die nach Absatz 2 erhobenen Preisdaten elektronisch an Anbieter von Verbraucher-Informationsdiensten zum Zweck der Verbraucherinformation weiterzugeben. Bei der Veröffentlichung oder Weitergabe dieser Preisdaten an Verbraucherinnen und Verbraucher müssen die Anbieter von Verbraucher-Informationsdiensten die in der Rechtsverordnung nach Absatz 8 Nummer 5 näher geregelten Vorgaben einhalten. Die Markttransparenzstelle für Kraftstoffe ist befugt, bei Nichteinhaltung dieser Vorgaben von einer Weitergabe der Daten abzusehen.
+Standortinformationen, aggregierte oder ältere Daten kann die Markttransparenzstelle für Kraftstoffe auch an weitere Behörden und Stellen der unmittelbaren Bundes- und Landesverwaltung für deren gesetzliche Aufgaben weitergeben, Mengendaten jedoch nur derart aggregiert, dass die Betriebs- und Geschäftsgeheimnisse der einzelnen Betreiber gewahrt bleiben.
+
+(5) Die Markttransparenzstelle für Kraftstoffe wird nach Maßgabe der Rechtsverordnung nach Absatz 8 ermächtigt, die nach Absatz 2 erhobenen Preisdaten elektronisch an Anbieter von Verbraucher-Informationsdiensten ausschließlich zum Zweck der Verbraucherinformation weiterzugeben. Bei der Veröffentlichung oder Weitergabe dieser Preisdaten an Verbraucherinnen und Verbraucher müssen die Anbieter von Verbraucher-Informationsdiensten die in der Rechtsverordnung nach Absatz 8 Nummer 5 näher geregelten Vorgaben einhalten. Die Markttransparenzstelle für Kraftstoffe ist befugt, bei Nichteinhaltung dieser Vorgaben von einer Weitergabe der Daten abzusehen.
 
 (6) Die Markttransparenzstelle für Kraftstoffe stellt die operationelle Zuverlässigkeit der Datenbeobachtung sicher und gewährleistet Vertraulichkeit, Integrität und Schutz der eingehenden Informationen.
 
@@ -1261,6 +1741,8 @@ Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Wege der 
 4. nähere Bestimmungen zu Inhalt, Art, Form und Umfang der Weitergabe der Preisdaten durch die Markttransparenzstelle für Kraftstoffe an die Anbieter nach Absatz 5 zu erlassen sowie
 
 5. nähere Bestimmungen zu Inhalt, Art, Form und Umfang der Veröffentlichung oder Weitergabe der Preisdaten an Verbraucherinnen und Verbraucher durch die Anbieter von Verbraucher-Informationsdiensten nach Absatz 5 zu erlassen.
+
+Die Rechtsverordnung ist dem Bundestag vom Bundesministerium für Wirtschaft und Energie zuzuleiten. Sie kann durch Beschluss des Bundestages geändert oder abgelehnt werden. Änderungen oder die Ablehnung sind dem Bundesministerium für Wirtschaft und Energie vom Bundestag zuzuleiten. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen nach Eingang der Rechtsverordnung nicht mit ihr befasst, gilt die Zustimmung des Bundestages als erteilt.
 
 (9) Entscheidungen der Markttransparenzstelle für Kraftstoffe trifft die Person, die sie leitet. § 51 Absatz 5 gilt für alle Mitarbeiterinnen und Mitarbeiter der Markttransparenzstelle für Kraftstoffe entsprechend.
 
@@ -1364,6 +1846,8 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 4. im Fall des Absatzes 1 Nachweise, dass die ersuchende Behörde ausreichende Anstrengungen unternommen hat, die Forderung in ihrem Hoheitsgebiet zu vollstrecken.
 
+Die Vollstreckung erfolgt auf Grundlage des einheitlichen Titels, der zur Vollstreckung im ersuchten Mitgliedstaat ermächtigt, ohne dass es eines Anerkennungsaktes bedarf.
+
 (4) Das Bundeskartellamt kann die Vollstreckung im Fall des Absatzes 1 nur verweigern, wenn das Ersuchen den Anforderungen nach Absatz 3 nicht entspricht oder die Durchführung der Vollstreckung der öffentlichen Ordnung offensichtlich widersprechen würde. Will das Bundeskartellamt die Vollstreckung verweigern oder benötigt es weitere Informationen, informiert es die ersuchende Behörde hierüber. Anderenfalls leitet es unverzüglich die Vollstreckung ein.
 
 (5) Soweit dieses Gesetz keine abweichenden Regelungen trifft, richtet sich die Vollstreckung von Bußgeldern nach §§ 89 ff. des Gesetzes über Ordnungswidrigkeiten und die Vollstreckung von Zwangsgeldern nach den Vorschriften des Verwaltungsvollstreckungsgesetzes. Geldbußen oder Zwangsgelder, die in einer anderen Währung verhängt wurden, werden vom Bundeskartellamt nach dem im Zeitpunkt der ausländischen Entscheidung maßgeblichen Kurswert in Euro umgerechnet. Der Erlös aus der Vollstreckung fließt der Bundeskasse zu.
@@ -1402,6 +1886,8 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 2. den Schutz vertraulicher Informationen wahrt und diese nur an Dritte übermittelt, wenn das Bundeskartellamt der Übermittlung zustimmt; das gilt auch für die Offenlegung von vertraulichen Informationen in Gerichts- oder Verwaltungsverfahren.
 
+Vertrauliche Angaben, einschließlich Betriebs- und Geschäftsgeheimnisse, aus Verfahren der Zusammenschlusskontrolle dürfen durch das Bundeskartellamt nur mit Zustimmung des Unternehmens übermittelt werden, das diese Angaben vorgelegt hat.
+
 (3) Die Regelungen über die Rechtshilfe in Strafsachen sowie Amts- und Rechtshilfeabkommen bleiben unberührt.
 
 ### § 50f — Zusammenarbeit mit anderen Behörden
@@ -1414,6 +1900,8 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 2. für Informationen, die nach § 50d dieses Gesetzes, nach der Verordnung (EU) 2022/1925 nach der Verordnung (EU) 2022/2560 oder nach Artikel 12 der Verordnung (EG) Nr. 1/2003 erlangt worden sind.
 
+Die Sätze 2 und 3 Nummer 1 lassen die Regelungen des Wertpapiererwerbs- und Übernahmegesetzes sowie des Gesetzes über den Wertpapierhandel über die Zusammenarbeit mit anderen Behörden unberührt.
+
 (3) Das Bundeskartellamt kann Angaben der an einem Zusammenschluss beteiligten Unternehmen, die ihm nach § 39 Absatz 3 gemacht worden sind, an andere Behörden übermitteln, soweit dies zur Verfolgung der in § 4 Absatz 1 Nummer 1 bzw. Nummern 4, 4a und § 5 Absatz 2, 3 des Außenwirtschaftsgesetzes genannten Zwecke erforderlich ist. Bei Zusammenschlüssen mit gemeinschaftsweiter Bedeutung im Sinne des Artikels 1 Absatz 1 der Verordnung (EG) Nr. 139/2004 des Rates vom 20. Januar 2004 über die Kontrolle von Unternehmenszusammenschlüssen in ihrer jeweils geltenden Fassung steht dem Bundeskartellamt die Befugnis nach Satz 1 nur hinsichtlich solcher Angaben zu, welche von der Europäischen Kommission nach Artikel 4 Absatz 3 dieser Verordnung veröffentlicht worden sind.
 
 ## Kapitel 3: Bundeskartellamt
@@ -1424,7 +1912,7 @@ Das Bundesministerium für Wirtschaft und Energie berichtet den gesetzgebenden K
 
 (2) Die Entscheidungen des Bundeskartellamts werden von den Beschlussabteilungen getroffen, die nach Bestimmung des Bundesministeriums für Wirtschaft und Energie gebildet werden. Im Übrigen regelt der Präsident die Verteilung und den Gang der Geschäfte des Bundeskartellamts durch eine Geschäftsordnung; sie bedarf der Bestätigung durch das Bundesministerium für Wirtschaft und Energie.
 
-(3) Die Beschlussabteilungen entscheiden in der Besetzung mit einem oder einer Vorsitzenden und zwei Beisitzenden.
+(3) Die Beschlussabteilungen entscheiden in der Besetzung mit einem oder einer Vorsitzenden und zwei Beisitzenden. Die Mitglieder der Beschlussabteilungen haften gegenüber dem Dienstherrn im Falle der Verletzung einer Amtspflicht nur bei Vorsatz.
 
 (4) Vorsitzende und Beisitzende der Beschlussabteilungen müssen Beamte auf Lebenszeit sein und die Befähigung zum Richteramt oder zum höheren Verwaltungsdienst haben.
 
@@ -1498,7 +1986,7 @@ Soweit das Bundesministerium für Wirtschaft und Energie dem Bundeskartellamt al
 
 (6) Die Kartellbehörde kann von den Beteiligten sowie von Dritten verlangen, mit der Übersendung von Anmeldungen, Stellungnahmen, Unterlagen oder sonstigen Auskünften oder im Anschluss an die Übersendung auf die in Absatz 4 genannten Geheimnisse hinzuweisen und diese in den Unterlagen entsprechend kenntlich zu machen. Erfolgt dies trotz entsprechenden Verlangens nicht, darf die Kartellbehörde von der Zustimmung zur Offenlegung im Rahmen der Gewährung von Akteneinsicht ausgehen.
 
-(7) Auf Antrag eines Beteiligten oder von Amts wegen kann die Kartellbehörde eine öffentliche mündliche Verhandlung durchführen. Für die Verhandlung oder für einen Teil davon ist die Öffentlichkeit auszuschließen, wenn sie eine Gefährdung der öffentlichen Ordnung, insbesondere des Wohls des Bundes oder eines Landes, oder eine Gefährdung eines wichtigen Betriebs- oder Geschäftsgeheimnisses besorgen lässt. In den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 hat das Bundeskartellamt nach Einleitung des Verfahrens eine öffentliche mündliche Verhandlung durchzuführen. In den Fällen des § 42 hat das Bundesministerium für Wirtschaft und Klimaschutz eine öffentliche mündliche Verhandlung durchzuführen. Mit Einverständnis der Beteiligten kann in den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 sowie des § 42 ohne mündliche Verhandlung entschieden werden. In der öffentlichen mündlichen Verhandlung hat die Monopolkommission in den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 sowie des § 42 das Recht, gehört zu werden; in den Fällen des § 42 hat sie das Recht, die Stellungnahme, die sie nach § 42 Absatz 5 erstellt hat, zu erläutern.
+(7) Auf Antrag eines Beteiligten oder von Amts wegen kann die Kartellbehörde eine öffentliche mündliche Verhandlung durchführen. Für die Verhandlung oder für einen Teil davon ist die Öffentlichkeit auszuschließen, wenn sie eine Gefährdung der öffentlichen Ordnung, insbesondere des Wohls des Bundes oder eines Landes, oder eine Gefährdung eines wichtigen Betriebs- oder Geschäftsgeheimnisses besorgen lässt. In den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 hat das Bundeskartellamt nach Einleitung des Verfahrens eine öffentliche mündliche Verhandlung durchzuführen. In den Fällen des § 42 hat das Bundesministerium für Wirtschaft und Energie eine öffentliche mündliche Verhandlung durchzuführen. Mit Einverständnis der Beteiligten kann in den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 sowie des § 42 ohne mündliche Verhandlung entschieden werden. In der öffentlichen mündlichen Verhandlung hat die Monopolkommission in den Fällen des § 32f Absatz 3 Satz 1 und Absatz 4 sowie des § 42 das Recht, gehört zu werden; in den Fällen des § 42 hat sie das Recht, die Stellungnahme, die sie nach § 42 Absatz 5 erstellt hat, zu erläutern.
 
 (8) Die §§ 45 und 46 des Verwaltungsverfahrensgesetzes sind anzuwenden.
 
@@ -1564,6 +2052,8 @@ Soweit das Bundesministerium für Wirtschaft und Energie dem Bundeskartellamt al
 
 3. bei der Durchsuchung von Unternehmen oder Unternehmensvereinigungen von allen Vertretern oder Mitarbeitern des Unternehmens oder der Unternehmensvereinigung Informationen, die den Zugang zu Beweismitteln ermöglichen könnten, sowie Erläuterungen zu Fakten oder Unterlagen, die mit dem Gegenstand und dem Zweck der Durchsuchung in Verbindung stehen könnten, zu verlangen und ihre Antworten zu Protokoll zu nehmen; das Verlangen muss unter ausdrücklichem Hinweis auf die Pflicht zur Mitwirkung erfolgen und ist in das Protokoll aufzunehmen.
 
+Soweit natürliche Personen nach Satz 1 Nummer 3 zur Mitwirkung in Form der Erteilung von Informationen verpflichtet sind, müssen sie, falls die Informationserlangung auf andere Weise wesentlich erschwert oder nicht zu erwarten ist, auch Tatsachen offenbaren, die geeignet sind, eine Verfolgung wegen einer Straftat oder einer Ordnungswidrigkeit herbeizuführen. Jedoch darf eine Auskunft, die die natürliche Person infolge ihrer Verpflichtung nach Satz 1 Nummer 3 erteilt, in einem Strafverfahren oder in einem Verfahren nach diesem Gesetz oder dem Gesetz über Ordnungswidrigkeiten nur mit Zustimmung der betreffenden natürlichen Person gegen diese oder einen in § 52 Absatz 1 der Strafprozessordnung bezeichneten Angehörigen verwendet werden.
+
 (4) An Ort und Stelle ist eine Niederschrift über die Durchsuchung und ihr wesentliches Ergebnis aufzunehmen, aus der sich, falls keine richterliche Anordnung ergangen ist, auch die Tatsachen ergeben, die zur Annahme einer Gefahr im Verzuge geführt haben.
 
 (5) § 108 Absatz 1 und § 110 der Strafprozessordnung gelten entsprechend. Die Betroffenen haben die Durchsuchung zu dulden. Die Duldung kann im Fall der Durchsuchung von Geschäftsräumen sowie geschäftlich genutzten Grundstücken und Sachen gegenüber Unternehmen und Unternehmensvereinigungen mit einem Zwangsgeld entsprechend § 86a durchgesetzt werden.
@@ -1577,6 +2067,8 @@ Die Kartellbehörde kann bis zur endgültigen Entscheidung über
 2. eine Erlaubnis nach § 42 Absatz 1, ihren Widerruf oder ihre Änderung nach § 42 Absatz 2 Satz 2 in Verbindung mit § 40 Absatz 3a,
 
 3. eine Verfügung nach § 26 Absatz 4, § 30 Absatz 3 oder § 34 Absatz 1
+
+einstweilige Anordnungen zur Regelung eines einstweiligen Zustandes treffen.
 
 ### § 61 — Verfahrensabschluss, Begründung der Verfügung, Zustellung
 
@@ -1600,6 +2092,8 @@ Die Kartellbehörde kann bis zur endgültigen Entscheidung über
 
 5. Gewährung von Einsicht in kartellbehördliche Akten oder die Erteilung von Auskünften daraus nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung.
 
+Daneben werden als Auslagen die Kosten der Veröffentlichungen, der öffentlichen Bekanntmachungen und von weiteren Ausfertigungen, Kopien und Auszügen sowie die in entsprechender Anwendung des Justizvergütungs- und -entschädigungsgesetzes zu zahlenden Beträge erhoben. Auf die Gebühr für die Freigabe oder Untersagung eines Zusammenschlusses nach § 36 Absatz 1 sind die Gebühren für die Anmeldung eines Zusammenschlusses nach § 39 Absatz 1 anzurechnen.
+
 (2) Die Höhe der Gebühren bestimmt sich nach dem personellen und sachlichen Aufwand der Kartellbehörde unter Berücksichtigung der wirtschaftlichen Bedeutung, die der Gegenstand der gebührenpflichtigen Handlung hat. Die Gebührensätze dürfen jedoch nicht übersteigen:
 
 1. 50 000 Euro in den Fällen der §§ 36, 39, 40, 41 Absatz 3 und 4 und des § 42;
@@ -1612,7 +2106,17 @@ Die Kartellbehörde kann bis zur endgültigen Entscheidung über
 
 5. 17,50 Euro für die Erteilung beglaubigter Abschriften nach Absatz 1 Satz 2 Nummer 4 sowie
 
-6. folgende Beträge: a)in den Fällen des § 40 Absatz 3a auch in Verbindung mit § 41 Absatz 2 Satz 3 und § 42 Absatz 2 Satz 2 den Betrag für die Freigabe, Befreiung oder Erlaubnis,b)250 Euro für Verfügungen in Bezug auf Vereinbarungen oder Beschlüsse der in § 28 Absatz 1 bezeichneten Art,c)im Fall des § 26 Absatz 4 den Betrag für die Entscheidung nach § 26 Absatz 1,d)in den Fällen der §§ 32a und 60 ein Fünftel der Gebühr in der Hauptsache. in den Fällen des § 40 Absatz 3a auch in Verbindung mit § 41 Absatz 2 Satz 3 und § 42 Absatz 2 Satz 2 den Betrag für die Freigabe, Befreiung oder Erlaubnis, 250 Euro für Verfügungen in Bezug auf Vereinbarungen oder Beschlüsse der in § 28 Absatz 1 bezeichneten Art, im Fall des § 26 Absatz 4 den Betrag für die Entscheidung nach § 26 Absatz 1, in den Fällen der §§ 32a und 60 ein Fünftel der Gebühr in der Hauptsache.
+6. folgende Beträge:
+
+a) in den Fällen des § 40 Absatz 3a auch in Verbindung mit § 41 Absatz 2 Satz 3 und § 42 Absatz 2 Satz 2 den Betrag für die Freigabe, Befreiung oder Erlaubnis,
+
+b) 250 Euro für Verfügungen in Bezug auf Vereinbarungen oder Beschlüsse der in § 28 Absatz 1 bezeichneten Art,
+
+c) im Fall des § 26 Absatz 4 den Betrag für die Entscheidung nach § 26 Absatz 1,
+
+d) in den Fällen der §§ 32a und 60 ein Fünftel der Gebühr in der Hauptsache.
+
+Ist der personelle oder sachliche Aufwand der Kartellbehörde unter Berücksichtigung des wirtschaftlichen Wertes der gebührenpflichtigen Handlung im Einzelfall außergewöhnlich hoch, kann die Gebühr bis auf das Doppelte erhöht werden. Aus Gründen der Billigkeit kann die unter Berücksichtigung der Sätze 1 bis 3 ermittelte Gebühr bis auf ein Zehntel ermäßigt werden.
 
 (3) Zur Abgeltung mehrfacher gleichartiger Amtshandlungen oder gleichartiger Anmeldungen desselben Gebührenschuldners können Pauschgebührensätze, die den geringen Umfang des Verwaltungsaufwandes berücksichtigen, vorgesehen werden.
 
@@ -1623,6 +2127,8 @@ Die Kartellbehörde kann bis zur endgültigen Entscheidung über
 2. wenn sie bei richtiger Behandlung der Sache nicht entstanden wären;
 
 3. in den Fällen des § 42, wenn die vorangegangene Verfügung des Bundeskartellamts nach § 36 Absatz 1 oder § 41 Absatz 3 aufgehoben worden ist.
+
+Nummer 1 findet keine Anwendung, soweit Auskünfte aus einer kartellbehördlichen Akte nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung erteilt werden.
 
 (5) Wird ein Antrag zurückgenommen, bevor darüber entschieden ist, so ist die Hälfte der Gebühr zu entrichten. Das gilt auch, wenn die Anmeldung eines Zusammenschlusses zurückgenommen wird, bevor ein Hauptprüfverfahren eingeleitet wurde.
 
@@ -1637,6 +2143,8 @@ Die Kartellbehörde kann bis zur endgültigen Entscheidung über
 4. in den Fällen des Absatzes 1 Satz 2 Nummer 4, wer die Herstellung der Abschriften veranlasst hat;
 
 5. in den Fällen des Absatzes 1 Satz 2 Nummer 5, wer die Gewährung von Einsicht in kartellbehördliche Akten oder die Erteilung von Auskünften daraus nach § 56 Absatz 5 oder nach § 406e oder 475 der Strafprozessordnung beantragt hat.
+
+Kostenschuldner ist auch, wer die Zahlung der Kosten durch eine vor der Kartellbehörde abgegebene oder ihr mitgeteilte Erklärung übernommen hat oder wer für die Kostenschuld eines anderen kraft Gesetzes haftet. Mehrere Kostenschuldner haften als Gesamtschuldner.
 
 (7) Der Anspruch auf Zahlung der Gebühren verjährt in vier Jahren nach der Gebührenfestsetzung. Der Anspruch auf Erstattung der Auslagen verjährt in vier Jahren nach ihrer Entstehung.
 
@@ -1678,6 +2186,8 @@ Die Beteiligten müssen sich durch einen Rechtsanwalt als Bevollmächtigten vert
 
 2. eine Erlaubnis nach § 42 Absatz 2 Satz 2 in Verbindung mit § 40 Absatz 3a widerrufen oder geändert wird,
 
+oder soweit der angefochtene Beschluss des Beschwerdegerichts eine solche Verfügung betrifft.
+
 (2) Wird eine Verfügung, durch die eine einstweilige Anordnung nach § 60 getroffen wurde, angefochten, so kann das Gericht im Rechtsbehelfsverfahren anordnen, dass die Vollziehung der angefochtenen Verfügung ganz oder teilweise ausgesetzt wird. Die Anordnung kann jederzeit aufgehoben oder geändert werden.
 
 ### § 67 — Anordnung der sofortigen Vollziehung
@@ -1694,6 +2204,8 @@ Die Beteiligten müssen sich durch einen Rechtsanwalt als Bevollmächtigten vert
 
 3. die Vollziehung für den Betroffenen eine unbillige, nicht durch überwiegende öffentliche Interessen gebotene Härte zur Folge hätte.
 
+In den Fällen, in denen der Rechtsbehelf keine aufschiebende Wirkung hat, kann die Kartellbehörde die Vollziehung aussetzen; die Aussetzung soll erfolgen, wenn die Voraussetzungen des Satzes 1 Nummer 3 vorliegen. Das Gericht der Hauptsache kann auf Antrag die aufschiebende Wirkung ganz oder teilweise anordnen, wenn die Voraussetzungen des Satzes 1 Nummer 2 oder 3 vorliegen. Hat ein Dritter einen Rechtsbehelf gegen eine Verfügung nach § 40 Absatz 2 eingelegt, ist der Antrag des Dritten auf Erlass einer Anordnung nach Satz 3 nur zulässig, wenn dieser geltend macht, durch die Verfügung in seinen Rechten verletzt zu sein.
+
 (4) Der Antrag nach Absatz 3 Satz 1 oder 3 ist schon vor Einreichung der Beschwerde zulässig. Die Tatsachen, auf die der Antrag gestützt wird, sind vom Antragsteller glaubhaft zu machen. Ist die Verfügung im Zeitpunkt der Entscheidung schon vollzogen, kann das Gericht auch die Aufhebung der Vollziehung anordnen. Die Wiederherstellung und die Anordnung der aufschiebenden Wirkung können von der Leistung einer Sicherheit oder von anderen Auflagen abhängig gemacht werden. Sie können auch befristet werden.
 
 (5) Beschlüsse über Anträge nach Absatz 3 können jederzeit geändert oder aufgehoben werden.
@@ -1709,6 +2221,8 @@ Die Beteiligten müssen sich durch einen Rechtsanwalt als Bevollmächtigten vert
 1. ein Rechtsmittel oder ein anderer Rechtsbehelf gegen die Entscheidung nicht gegeben ist und
 
 2. das Gericht den Anspruch dieses Beteiligten auf rechtliches Gehör in entscheidungserheblicher Weise verletzt hat.
+
+Gegen eine der Endentscheidung vorausgehende Entscheidung findet die Rüge nicht statt.
 
 (2) Die Rüge ist innerhalb von zwei Wochen nach Kenntnis von der Verletzung des rechtlichen Gehörs zu erheben; der Zeitpunkt der Kenntniserlangung ist glaubhaft zu machen. Nach Ablauf eines Jahres seit Bekanntgabe der angegriffenen Entscheidung kann die Rüge nicht mehr erhoben werden. Formlos mitgeteilte Entscheidungen gelten mit dem vierten Tage nach Aufgabe zur Post als bekannt gegeben. Die Rüge ist schriftlich oder zur Niederschrift des Urkundsbeamten der Geschäftsstelle bei dem Gericht zu erheben, dessen Entscheidung angegriffen wird. Die Rüge soll die angegriffene Entscheidung bezeichnen und das Vorliegen der in Absatz 1 Satz 1 Nummer 2 genannten Voraussetzung darlegen.
 
@@ -1757,6 +2271,8 @@ Soweit nichts anderes bestimmt ist, gelten entsprechend
 1. nach § 19a, auch in Verbindung mit §§ 19, 20 und Artikel 102 des Vertrages über die Arbeitsweise der Europäischen Union sowie § 32 Absatz 1, 2 und 3,
 
 2. nach den §§ 32a und 32b, soweit diese Vorschriften auf Sachverhalte im Sinne des § 19a angewendet werden,
+
+jeweils einschließlich aller selbständig anfechtbaren Verfahrenshandlungen.
 
 ### § 74 — Frist und Form
 
@@ -1870,6 +2386,8 @@ Soweit nichts anderes bestimmt ist, gelten entsprechend
 
 2. den angefochtenen Beschluss aufheben und die Sache zur anderweitigen Verhandlung und Entscheidung zurückverweisen.
 
+Der Bundesgerichtshof verweist den Rechtsstreit zurück, wenn der im Rechtsbeschwerdeverfahren entsprechend § 142 Absatz 1 Satz 2 in Verbindung mit § 65 Absatz 2 der Verwaltungsgerichtsordnung Beigeladene ein berechtigtes Interesse daran hat.
+
 (5) Ergibt die Begründung der Beschwerdeentscheidung zwar eine Rechtsverletzung, stellt sich die Beschwerdeentscheidung selbst aber aus anderen Gründen als richtig dar, so ist die Rechtsbeschwerde zurückzuweisen.
 
 (6) Das Beschwerdegericht hat seiner Entscheidung nach einer Zurückverweisung die rechtliche Beurteilung des Bundesgerichtshofs zugrunde zu legen.
@@ -1890,7 +2408,15 @@ Soweit nichts anderes bestimmt ist, gelten entsprechend
 
 1. einer Vorschrift der §§ 1, 19, 20 Absatz 1 bis 3 Satz 1, Absatz 3a oder Absatz 5, des § 21 Absatz 3 oder 4, des § 29 Satz 1, des § 29a Absatz 1 Satz 1 oder des § 41 Absatz 1 Satz 1 über das Verbot einer dort genannten Vereinbarung, eines dort genannten Beschlusses, einer aufeinander abgestimmten Verhaltensweise, des Missbrauchs einer marktbeherrschenden Stellung, des Missbrauchs einer Marktstellung oder einer überlegenen Marktmacht, einer unbilligen Behinderung oder unterschiedlichen Behandlung, der Ablehnung der Aufnahme eines Unternehmens, der Ausübung eines Zwangs, der Zufügung eines wirtschaftlichen Nachteils, der missbräuchlichen Ausnutzung einer marktbeherrschenden Stellung oder relativer Marktmacht oder des Vollzugs eines Zusammenschlusses zuwiderhandelt,
 
-2. einer vollziehbaren Anordnung nach a)§ 19a Absatz 2, § 30 Absatz 3, § 31b Absatz 3 Nummer 1 und 3, § 32 Absatz 1, § 32a Absatz 1, § 32b Absatz 1 Satz 1, § 32f Absatz 3 Satz 1 oder Absatz 4 Satz 1, § 41 Absatz 4 Nummer 2, auch in Verbindung mit § 40 Absatz 3a Satz 2, auch in Verbindung mit § 41 Absatz 2 Satz 3 oder § 42 Absatz 2 Satz 2, oder § 60 oderb)§ 39 Absatz 5 oderc)§ 47d Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 1 oderd)§ 47d Absatz 1 Satz 5 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 2 zuwiderhandelt, § 19a Absatz 2, § 30 Absatz 3, § 31b Absatz 3 Nummer 1 und 3, § 32 Absatz 1, § 32a Absatz 1, § 32b Absatz 1 Satz 1, § 32f Absatz 3 Satz 1 oder Absatz 4 Satz 1, § 41 Absatz 4 Nummer 2, auch in Verbindung mit § 40 Absatz 3a Satz 2, auch in Verbindung mit § 41 Absatz 2 Satz 3 oder § 42 Absatz 2 Satz 2, oder § 60 oder § 39 Absatz 5 oder § 47d Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 1 oder § 47d Absatz 1 Satz 5 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 2 zuwiderhandelt,
+2. einer vollziehbaren Anordnung nach
+
+a) § 19a Absatz 2, § 30 Absatz 3, § 31b Absatz 3 Nummer 1 und 3, § 32 Absatz 1, § 32a Absatz 1, § 32b Absatz 1 Satz 1, § 32f Absatz 3 Satz 1 oder Absatz 4 Satz 1, § 41 Absatz 4 Nummer 2, auch in Verbindung mit § 40 Absatz 3a Satz 2, auch in Verbindung mit § 41 Absatz 2 Satz 3 oder § 42 Absatz 2 Satz 2, oder § 60 oder
+
+b) § 39 Absatz 5 oder
+
+c) § 47d Absatz 1 Satz 2 in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 1 oder
+
+d) § 47d Absatz 1 Satz 5 erster Halbsatz in Verbindung mit einer Rechtsverordnung nach § 47f Nummer 2 zuwiderhandelt,
 
 3. entgegen § 39 Absatz 1 einen Zusammenschluss nicht richtig oder nicht vollständig anmeldet,
 
@@ -1982,6 +2508,8 @@ Soweit nichts anderes bestimmt ist, gelten entsprechend
 
 5. das Bemühen des Unternehmens, die Zuwiderhandlung aufzudecken und den Schaden wiedergutzumachen sowie nach der Zuwiderhandlung getroffene Vorkehrungen zur Vermeidung und Aufdeckung von Zuwiderhandlungen.
 
+Bei der Berücksichtigung des Ausmaßes, der Größenordnung und der Bedeutung im Sinne des Satzes 2 Nummer 1 und 2 können Schätzungen zugrunde gelegt werden.
+
 (2) Bei der Zumessung der Geldbuße sind die wirtschaftlichen Verhältnisse des Unternehmens oder der Unternehmensvereinigung maßgeblich. Haben sich diese während oder nach der Tat infolge des Erwerbs durch einen Dritten verändert, so ist eine geringere Höhe der gegenüber dem Unternehmen oder der Unternehmensvereinigung zuvor angemessenen Geldbuße zu berücksichtigen.
 
 (3) § 17 Absatz 4 des Gesetzes über Ordnungswidrigkeiten findet mit der Maßgabe Anwendung, dass der wirtschaftliche Vorteil, der aus der Ordnungswidrigkeit gezogen wurde, durch die Geldbuße nach § 81c abgeschöpft werden kann. Dient die Geldbuße allein der Ahndung, ist dies bei der Zumessung entsprechend zu berücksichtigen.
@@ -2040,9 +2568,23 @@ Im Bußgeldbescheid festgesetzte Geldbußen gegen juristische Personen und Perso
 
 2. seine Beteiligung an dem Kartell unmittelbar nach Stellung des Antrags auf Kronzeugenbehandlung beendet, soweit nicht einzelne Handlungen nach Auffassung der Kartellbehörde möglicherweise erforderlich sind, um die Integrität ihrer Untersuchung zu wahren;
 
-3. ab dem Zeitpunkt der Stellung des Antrags auf Kronzeugenbehandlung bis zur Beendigung des kartellbehördlichen Verfahrens gegenüber allen Kartellbeteiligten der Pflicht zur ernsthaften, fortgesetzten und zügigen Kooperation genügt; diese beinhaltet insbesondere, dass er a)unverzüglich alle ihm zugänglichen Informationen über und Beweise für das Kartell zur Verfügung stellt,b)jede Anfrage beantwortet, die zur Feststellung des Sachverhalts beitragen kann,c)dafür sorgt, dass Mitglieder der Aufsichts- und Leitungsorgane sowie sonstige Mitarbeiter für Befragungen zur Verfügung stehen; bei früheren Mitgliedern der Aufsichts- und Leitungsorgane sowie sonstigen früheren Mitarbeitern genügt es, hierauf hinzuwirken,d)Informationen über und Beweise für das Kartell nicht vernichtet, verfälscht oder unterdrückt unde)weder die Tatsache der Stellung eines Antrags auf Kronzeugenbehandlung noch dessen Inhalt offenlegt, bis die Kartellbehörde ihn von dieser Pflicht entbindet; unverzüglich alle ihm zugänglichen Informationen über und Beweise für das Kartell zur Verfügung stellt, jede Anfrage beantwortet, die zur Feststellung des Sachverhalts beitragen kann, dafür sorgt, dass Mitglieder der Aufsichts- und Leitungsorgane sowie sonstige Mitarbeiter für Befragungen zur Verfügung stehen; bei früheren Mitgliedern der Aufsichts- und Leitungsorgane sowie sonstigen früheren Mitarbeitern genügt es, hierauf hinzuwirken, Informationen über und Beweise für das Kartell nicht vernichtet, verfälscht oder unterdrückt und weder die Tatsache der Stellung eines Antrags auf Kronzeugenbehandlung noch dessen Inhalt offenlegt, bis die Kartellbehörde ihn von dieser Pflicht entbindet;
+3. ab dem Zeitpunkt der Stellung des Antrags auf Kronzeugenbehandlung bis zur Beendigung des kartellbehördlichen Verfahrens gegenüber allen Kartellbeteiligten der Pflicht zur ernsthaften, fortgesetzten und zügigen Kooperation genügt; diese beinhaltet insbesondere, dass er
 
-4. während er die Stellung des Antrags auf Kronzeugenbehandlung erwogen hat, a)Informationen über oder Beweise für das Kartell weder vernichtet, noch verfälscht oder unterdrückt undb)weder die beabsichtigte Stellung des Antrags auf Kronzeugenbehandlung noch dessen beabsichtigten Inhalt offengelegt hat; dies gilt mit Ausnahme der Offenlegung gegenüber anderen Wettbewerbsbehörden. Informationen über oder Beweise für das Kartell weder vernichtet, noch verfälscht oder unterdrückt und weder die beabsichtigte Stellung des Antrags auf Kronzeugenbehandlung noch dessen beabsichtigten Inhalt offengelegt hat; dies gilt mit Ausnahme der Offenlegung gegenüber anderen Wettbewerbsbehörden.
+a) unverzüglich alle ihm zugänglichen Informationen über und Beweise für das Kartell zur Verfügung stellt,
+
+b) jede Anfrage beantwortet, die zur Feststellung des Sachverhalts beitragen kann,
+
+c) dafür sorgt, dass Mitglieder der Aufsichts- und Leitungsorgane sowie sonstige Mitarbeiter für Befragungen zur Verfügung stehen; bei früheren Mitgliedern der Aufsichts- und Leitungsorgane sowie sonstigen früheren Mitarbeitern genügt es, hierauf hinzuwirken,
+
+d) Informationen über und Beweise für das Kartell nicht vernichtet, verfälscht oder unterdrückt und
+
+e) weder die Tatsache der Stellung eines Antrags auf Kronzeugenbehandlung noch dessen Inhalt offenlegt, bis die Kartellbehörde ihn von dieser Pflicht entbindet;
+
+4. während er die Stellung des Antrags auf Kronzeugenbehandlung erwogen hat,
+
+a) Informationen über oder Beweise für das Kartell weder vernichtet, noch verfälscht oder unterdrückt und
+
+b) weder die beabsichtigte Stellung des Antrags auf Kronzeugenbehandlung noch dessen beabsichtigten Inhalt offengelegt hat; dies gilt mit Ausnahme der Offenlegung gegenüber anderen Wettbewerbsbehörden.
 
 (2) Die Voraussetzungen des Absatzes 1 finden entsprechend Anwendung auf diejenigen Kartellbeteiligten, zu deren Gunsten der Antrag auf Kronzeugenbehandlung gemäß § 81i Absatz 2 gestellt ist.
 
@@ -2121,6 +2663,8 @@ Im Bußgeldbescheid festgesetzte Geldbußen gegen juristische Personen und Perso
 1. eine Straftat, die auch den Tatbestand des § 81 Absatz 1, 2 Nummer 1 und Absatz 3 verwirklicht, oder
 
 2. eine vorsätzliche oder fahrlässige Ordnungswidrigkeit nach § 130 des Gesetzes über Ordnungswidrigkeiten, bei der eine mit Strafe bedrohte Pflichtverletzung auch den Tatbestand des § 81 Absatz 1, 2 Nummer 1 und Absatz 3 verwirklicht,
+
+zugrunde liegt. Dies gilt nicht, wenn die Behörde das § 30 des Gesetzes über Ordnungswidrigkeiten betreffende Verfahren an die Staatsanwaltschaft abgibt. In den Fällen des Satzes 1 sollen sich die Staatsanwaltschaft und die Kartellbehörde gegenseitig frühzeitig über geplante Ermittlungsschritte mit Außenwirkung, insbesondere über Durchsuchungen, unterrichten.
 
 ### § 82a — Befugnisse und Zuständigkeiten im Verfahren nach Einspruchseinlegung
 
@@ -2208,6 +2752,8 @@ Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden 
 
 2. nach Abwägung aller Umstände des Einzelfalles das Interesse des Anspruchstellers an der Offenlegung das Interesse des Betroffenen an der Geheimhaltung überwiegt.
 
+Der Beschluss ist zu begründen. Gegen den Beschluss findet sofortige Beschwerde statt.
+
 (7) Das Gericht trifft die erforderlichen Maßnahmen, um den im Einzelfall gebotenen Schutz von Betriebs- und Geschäftsgeheimnissen und anderen vertraulichen Informationen zu gewährleisten. Insbesondere kann das Gericht einen öffentlich bestellten Sachverständigen mit einem Gutachten zu dem erforderlichen Umfang des im Einzelfall gebotenen Schutzes beauftragen, sofern dieser Sachverständige berufsrechtlich zur Verschwiegenheit verpflichtet worden ist.
 
 (8) Auf begründeten Antrag einer Partei in einem Rechtsstreit über den Anspruch nach § 33a Absatz 1, § 33g Absatz 1 oder 2 prüft das Gericht die ihm aufgrund des Anspruchs nach § 33g Absatz 4 allein zum Zweck der Prüfung vorgelegten Beweismittel darauf, ob sie Kronzeugenerklärungen oder Vergleichsausführungen, die nicht zurückgezogen wurden, enthalten. Das Gericht legt die Beweismittel den Parteien vor, soweit
@@ -2215,6 +2761,8 @@ Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden 
 1. sie keine Kronzeugenerklärungen oder Vergleichsausführungen, die nicht zurückgezogen wurden, enthalten und
 
 2. im Übrigen die Voraussetzungen für die Herausgabe nach § 33g vorliegen.
+
+Hierüber entscheidet das Gericht durch Beschluss. Vor Beschlüssen nach diesem Absatz ist die Wettbewerbsbehörde anzuhören, gegenüber der die Kronzeugenerklärung oder Vergleichsausführung abgegeben worden ist. Die Mitglieder des Gerichts sind zur Geheimhaltung verpflichtet; die Entscheidungsgründe dürfen den Inhalt der geheim gehaltenen Beweismittel nicht erkennen lassen. Gegen Beschlüsse nach diesem Absatz findet sofortige Beschwerde statt.
 
 ### § 89c — Offenlegung aus der Behördenakte
 
@@ -2224,6 +2772,8 @@ Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden 
 
 2. die in der Akte vermuteten Informationen nicht mit zumutbarem Aufwand von einer anderen Partei oder einem Dritten erlangen kann.
 
+Das Gericht entscheidet über den Antrag durch Beschluss. Gegen den Beschluss findet sofortige Beschwerde statt.
+
 (2) Das Gericht kann dem Antragsteller die vorgelegten Urkunden und Gegenstände zugänglich machen oder ihm Auskünfte daraus erteilen, soweit
 
 1. es seinem Antrag entspricht,
@@ -2231,6 +2781,8 @@ Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden 
 2. die Tatsachen oder Beweismittel zur Erhebung eines Anspruchs nach § 33a Absatz 1 oder zur Verteidigung gegen diesen Anspruch erforderlich sind und
 
 3. die Zugänglichmachung oder Auskunftserteilung nicht unverhältnismäßig ist.
+
+Das Gericht hat von der Offenlegung Betroffene und die Wettbewerbsbehörde vor der Zugänglichmachung oder Auskunftserteilung anzuhören. Tatsachen und Beweismittel, deren Geheimhaltung aus wichtigen Gründen verlangt wird, sind von der Zugänglichmachung oder Auskunftserteilung auszunehmen. § 89b Absatz 6 findet entsprechende Anwendung.
 
 (3) Das Ersuchen nach Absatz 1 oder um die Erteilung amtlicher Auskünfte von der Wettbewerbsbehörde ist ausgeschlossen, soweit es unverhältnismäßig ist. Bei der Entscheidung über das Ersuchen nach Absatz 1, über das Ersuchen um die Erteilung amtlicher Auskünfte von der Wettbewerbsbehörde sowie über die Zugänglichmachung oder Auskunftserteilung nach Absatz 2 berücksichtigt das Gericht neben § 33g Absatz 3 insbesondere auch
 
@@ -2249,6 +2801,8 @@ Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden 
 3. interne Vermerke der Behörden oder
 
 4. Kommunikation der Wettbewerbsbehörden untereinander oder mit der Generalstaatsanwaltschaft am Sitz des für die Wettbewerbsbehörde zuständigen Oberlandesgerichts oder dem Generalbundesanwalt beim Bundesgerichtshof.
+
+§ 33g Absatz 5 und § 89b Absatz 8 finden entsprechende Anwendung; letztere Regelung mit der Maßgabe, dass sie auch für die Überprüfung von Urkunden und Gegenständen im Sinne des Satzes 1 Nummer 3 und 4 gilt.
 
 (5) Die §§ 406e und 475 der Strafprozessordnung finden neben den Absätzen 1 bis 3 keine Anwendung, soweit die Einsicht in die kartellbehördliche Akte oder die Auskunft der Erhebung eines Schadensersatzanspruchs wegen eines Verstoßes nach § 33 Absatz 1 oder der Vorbereitung dieser Erhebung dienen soll. Das Recht, aufgrund dieser Vorschriften Einsicht in Bußgeldbescheide zu begehren, die eine Kartellbehörde erlassen hat, bleibt unberührt. § 33g Absatz 1 und 2 findet keine Anwendung auf Wettbewerbsbehörden, die im Besitz von Beweismitteln sind.
 
@@ -2276,11 +2830,15 @@ Mit der Klage nach § 87 kann die Klage wegen eines anderen Anspruchs verbunden 
 
 4. die Wettbewerbsbehörden anderer Mitgliedstaaten der Europäischen Union.
 
+Im Rahmen der Anwendung der §§ 33g und 89b bis 89d auf Verstöße nach der Verordnung (EU) 2022/1925 gelten als Wettbewerbsbehörden die Europäische Kommission sowie Behörden, die die in Artikel 1 Absatz 6 der Verordnung (EU) 2022/1925 genannten Vorschriften anwenden.
+
 (2) Absatz 1 sowie die §§ 33g, 89b bis 89d finden entsprechende Anwendung auf die Durchsetzung von Schadensersatzansprüchen oder Verteidigung gegen Schadensersatzansprüche wegen Zuwiderhandlungen gegen Bestimmungen des nationalen Rechts eines anderen Mitgliedstaates der Europäischen Union,
 
 1. mit denen überwiegend das gleiche Ziel verfolgt wird wie mit den Artikeln 101 und 102 des Vertrages über die Arbeitsweise der Europäischen Union und
 
 2. die nach Artikel 3 Absatz 1 der Verordnung (EG) Nr. 1/2003 auf denselben Fall und parallel zum Wettbewerbsrecht der Europäischen Union angewandt werden.
+
+Davon ausgenommen sind nationale Rechtsvorschriften, mit denen natürlichen Personen strafrechtliche Sanktionen auferlegt werden, es sei denn, solche strafrechtlichen Sanktionen dienen als Mittel, um das für Unternehmen geltende Wettbewerbsrecht durchzusetzen.
 
 ## Kapitel 5: Gemeinsame Bestimmungen
 
@@ -2332,9 +2890,19 @@ Bei den Oberlandesgerichten wird ein Kartellsenat gebildet. Er entscheidet über
 
 2. in Bußgeldverfahren über die Rechtsbeschwerde gegen Entscheidungen der Oberlandesgerichte (§ 84);
 
-3. in bürgerlichen Rechtsstreitigkeiten nach § 87 a)über die Revision einschließlich der Nichtzulassungsbeschwerde gegen Endurteile der Oberlandesgerichte,b)über die Sprungrevision gegen Endurteile der Landgerichte,c)über die Rechtsbeschwerde gegen Beschlüsse der Oberlandesgerichte in den Fällen des § 574 Absatz 1 der Zivilprozessordnung; über die Revision einschließlich der Nichtzulassungsbeschwerde gegen Endurteile der Oberlandesgerichte, über die Sprungrevision gegen Endurteile der Landgerichte, über die Rechtsbeschwerde gegen Beschlüsse der Oberlandesgerichte in den Fällen des § 574 Absatz 1 der Zivilprozessordnung;
+3. in bürgerlichen Rechtsstreitigkeiten nach § 87
 
-4. in Verbandsklageverfahren nach dem Verbraucherrechtedurchsetzungsgesetz, die Ansprüche und Rechtsverhältnisse in den in § 87 aufgeführten bürgerlichen Rechtsstreitigkeiten betreffen, a)über die Revision gegen Urteile der Oberlandesgerichte undb)über die Rechtsbeschwerde gegen Beschlüsse der Oberlandesgerichte in den Fällen des § 574 Absatz 1 der Zivilprozessordnung. über die Revision gegen Urteile der Oberlandesgerichte und über die Rechtsbeschwerde gegen Beschlüsse der Oberlandesgerichte in den Fällen des § 574 Absatz 1 der Zivilprozessordnung.
+a) über die Revision einschließlich der Nichtzulassungsbeschwerde gegen Endurteile der Oberlandesgerichte,
+
+b) über die Sprungrevision gegen Endurteile der Landgerichte,
+
+c) über die Rechtsbeschwerde gegen Beschlüsse der Oberlandesgerichte in den Fällen des § 574 Absatz 1 der Zivilprozessordnung;
+
+4. in Verbandsklageverfahren nach dem Verbraucherrechtedurchsetzungsgesetz, die Ansprüche und Rechtsverhältnisse in den in § 87 aufgeführten bürgerlichen Rechtsstreitigkeiten betreffen,
+
+a) über die Revision gegen Urteile der Oberlandesgerichte und
+
+b) über die Rechtsbeschwerde gegen Beschlüsse der Oberlandesgerichte in den Fällen des § 574 Absatz 1 der Zivilprozessordnung.
 
 (2) Der Kartellsenat gilt im Sinne des § 132 des Gerichtsverfassungsgesetzes in Bußgeldsachen als Strafsenat, in allen übrigen Sachen als Zivilsenat.
 
@@ -2350,17 +2918,43 @@ Die Zuständigkeit der nach diesem Gesetz zur Entscheidung berufenen Gerichte is
 
 (1) Öffentliche Aufträge und Konzessionen werden im Wettbewerb und im Wege transparenter Verfahren vergeben. Dabei werden die Grundsätze der Wirtschaftlichkeit und der Verhältnismäßigkeit gewahrt.
 
-(2) Die Teilnehmer an einem Vergabeverfahren sind gleich zu behandeln, es sei denn, eine Ungleichbehandlung ist aufgrund dieses Gesetzes ausdrücklich geboten oder gestattet.
+(2) Die Teilnehmer an einem Vergabeverfahren sind gleich zu behandeln, es sei denn, eine Ungleichbehandlung ist unionsrechtlich oder aufgrund eines Bundesgesetzes geboten oder gestattet.
 
 (3) Bei der Vergabe werden Aspekte der Qualität und der Innovation sowie soziale und umweltbezogene Aspekte nach Maßgabe dieses Teils berücksichtigt.
 
-(4) Mittelständische Interessen sind bei der Vergabe öffentlicher Aufträge vornehmlich zu berücksichtigen. Leistungen sind in der Menge aufgeteilt (Teillose) und getrennt nach Art oder Fachgebiet (Fachlose) zu vergeben. Mehrere Teil- oder Fachlose dürfen zusammen vergeben werden, wenn wirtschaftliche oder technische Gründe dies erfordern. Wird ein Unternehmen, das nicht öffentlicher Auftraggeber oder Sektorenauftraggeber ist, mit der Wahrnehmung oder Durchführung einer öffentlichen Aufgabe betraut, verpflichtet der öffentliche Auftraggeber oder Sektorenauftraggeber das Unternehmen, sofern es Unteraufträge vergibt, nach den Sätzen 1 bis 3 zu verfahren.
+(4) Mittelständische Interessen sind bei der Vergabe öffentlicher Aufträge vornehmlich zu berücksichtigen.
 
 (5) Für das Senden, Empfangen, Weiterleiten und Speichern von Daten in einem Vergabeverfahren verwenden Auftraggeber und Unternehmen grundsätzlich elektronische Mittel nach Maßgabe der aufgrund des § 113 erlassenen Verordnungen.
 
 (6) Unternehmen haben Anspruch darauf, dass die Bestimmungen über das Vergabeverfahren eingehalten werden.
 
 > (+++ § 97: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
+
+### § 97a — Losgrundsatz
+
+(1) Leistungen sind in der Menge aufgeteilt (Teillose) und getrennt nach Art oder Fachgebiet (Fachlose) zu vergeben.
+
+(2) Mehrere Teil- oder Fachlose dürfen zusammen vergeben werden, wenn wirtschaftliche oder technische Gründe dies erfordern.
+
+(3) Mehrere Teil- oder Fachlose dürfen auch zusammen vergeben werden, wenn zeitliche Gründe dies erfordern bei der Durchführung von Infrastrukturvorhaben, deren geschätzter Auftrags- oder Vertragswert ohne Umsatzsteuer das Zweifache des jeweiligen Schwellenwertes nach § 106 Absatz 2 erreicht oder überschreitet und die
+
+1. aus dem Sondervermögen Infrastruktur und Klimaneutralität (Gesetz zur Errichtung eines Sondervermögens Infrastruktur und Klimaneutralität, BGBl. 2025 I Nr. 230) finanziert werden oder
+
+2. zur Verkehrsinfrastruktur nach Absatz 4 gehören.
+
+(4) Verkehrsinfrastruktur im Sinne des Absatzes 3 Nummer 2 umfasst
+
+1. Eisenbahninfrastruktur nach § 2 Absatz 6 des Allgemeinen Eisenbahngesetzes,
+
+2. Bundesfernstraßen nach § 1 Absatz 1 des Bundesfernstraßengesetzes,
+
+3. Bundeswasserstraßen nach § 1 Absatz 1 des Bundeswasserstraßengesetzes und
+
+4. Flugplätze nach § 6 Absatz 1 des Luftverkehrsgesetzes.
+
+(5) Auftraggeber können im Fall einer Gesamtvergabe nach den Absätzen 2 bis 4 Auftragnehmer verpflichten, bei der Erteilung von Unteraufträgen die Interessen von kleinen und mittleren Unternehmen besonders zu berücksichtigen. Wird ein Unternehmen, das nicht öffentlicher Auftraggeber oder Sektorenauftraggeber ist, mit der Wahrnehmung oder Durchführung einer öffentlichen Aufgabe betraut, verpflichtet der öffentliche Auftraggeber oder Sektorenauftraggeber das Unternehmen, sofern es Unteraufträge vergibt, nach § 97 Absatz 4 sowie den Absätzen 1 bis 4 zu verfahren.
+
+(6) Die Bundesregierung berichtet dem Bundestag bis zum 30. September 2027 über die Auswirkungen des § 97a Absatz 3. Dabei sollen insbesondere die Auswirkungen der Ausnahmetatbestände auf die Abflüsse aus dem Sondervermögen Infrastruktur und Klimaneutralität nach dem Gesetz zur Errichtung eines Sondervermögens Infrastruktur und Klimaneutralität (BGBl. 2025 I Nr. 230), die Anwendbarkeit in den Kommunen und die Beteiligung von kleinen und mittleren Unternehmen an öffentlichen Aufträgen und Gesamtvergaben auf die Beschleunigung und die Wirtschaftlichkeit von darunter fallenden Baumaßnahmen sowie deren Anwendbarkeit wirkungsorientiert untersucht werden.
 
 ### § 98 — Auftraggeber
 
@@ -2374,7 +2968,15 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 1. Gebietskörperschaften sowie deren Sondervermögen,
 
-2. andere juristische Personen des öffentlichen und des privaten Rechts, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, sofern a)sie überwiegend von Stellen nach Nummer 1 oder 3 einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden,b)ihre Leitung der Aufsicht durch Stellen nach Nummer 1 oder 3 unterliegt oderc)mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Nummer 1 oder 3 bestimmt worden sind;dasselbe gilt, wenn diese juristische Person einer anderen juristischen Person des öffentlichen oder privaten Rechts einzeln oder gemeinsam mit anderen die überwiegende Finanzierung gewährt, über deren Leitung die Aufsicht ausübt oder die Mehrheit der Mitglieder eines zur Geschäftsführung oder Aufsicht berufenen Organs bestimmt hat, sie überwiegend von Stellen nach Nummer 1 oder 3 einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden, ihre Leitung der Aufsicht durch Stellen nach Nummer 1 oder 3 unterliegt oder mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Nummer 1 oder 3 bestimmt worden sind;
+2. andere juristische Personen des öffentlichen und des privaten Rechts, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, sofern
+
+a) sie überwiegend von Stellen nach Nummer 1 oder 3 einzeln oder gemeinsam durch Beteiligung oder auf sonstige Weise finanziert werden,
+
+b) ihre Leitung der Aufsicht durch Stellen nach Nummer 1 oder 3 unterliegt oder
+
+c) mehr als die Hälfte der Mitglieder eines ihrer zur Geschäftsführung oder zur Aufsicht berufenen Organe durch Stellen nach Nummer 1 oder 3 bestimmt worden sind;
+
+dasselbe gilt, wenn diese juristische Person einer anderen juristischen Person des öffentlichen oder privaten Rechts einzeln oder gemeinsam mit anderen die überwiegende Finanzierung gewährt, über deren Leitung die Aufsicht ausübt oder die Mehrheit der Mitglieder eines zur Geschäftsführung oder Aufsicht berufenen Organs bestimmt hat,
 
 3. Verbände, deren Mitglieder unter Nummer 1 oder 2 fallen,
 
@@ -2388,7 +2990,11 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 1. öffentliche Auftraggeber gemäß § 99 Nummer 1 bis 3, die eine Sektorentätigkeit gemäß § 102 ausüben,
 
-2. natürliche oder juristische Personen des privaten Rechts, die eine Sektorentätigkeit gemäß § 102 ausüben, wenn a)diese Tätigkeit auf der Grundlage von besonderen oder ausschließlichen Rechten ausgeübt wird, die von einer zuständigen Behörde gewährt wurden, oderb)öffentliche Auftraggeber gemäß § 99 Nummer 1 bis 3 auf diese Personen einzeln oder gemeinsam einen beherrschenden Einfluss ausüben können. diese Tätigkeit auf der Grundlage von besonderen oder ausschließlichen Rechten ausgeübt wird, die von einer zuständigen Behörde gewährt wurden, oder öffentliche Auftraggeber gemäß § 99 Nummer 1 bis 3 auf diese Personen einzeln oder gemeinsam einen beherrschenden Einfluss ausüben können.
+2. natürliche oder juristische Personen des privaten Rechts, die eine Sektorentätigkeit gemäß § 102 ausüben, wenn
+
+a) diese Tätigkeit auf der Grundlage von besonderen oder ausschließlichen Rechten ausgeübt wird, die von einer zuständigen Behörde gewährt wurden, oder
+
+b) öffentliche Auftraggeber gemäß § 99 Nummer 1 bis 3 auf diese Personen einzeln oder gemeinsam einen beherrschenden Einfluss ausüben können.
 
 (2) Besondere oder ausschließliche Rechte im Sinne von Absatz 1 Nummer 2 Buchstabe a sind Rechte, die dazu führen, dass die Ausübung dieser Tätigkeit einem oder mehreren Unternehmen vorbehalten wird und dass die Möglichkeit anderer Unternehmen, diese Tätigkeit auszuüben, erheblich beeinträchtigt wird. Keine besonderen oder ausschließlichen Rechte in diesem Sinne sind Rechte, die aufgrund eines Verfahrens nach den Vorschriften dieses Teils oder aufgrund eines sonstigen Verfahrens gewährt wurden, das angemessen bekannt gemacht wurde und auf objektiven Kriterien beruht. Zu den in Satz 2 genannten Verfahren zählen dabei insbesondere solche, die in Anhang II der Richtlinie 2014/25/EU genannt sind.
 
@@ -2424,17 +3030,27 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 2. die Einspeisung von Trinkwasser in diese Netze.
 
+Als Sektorentätigkeiten gelten auch Tätigkeiten nach Satz 1, die im Zusammenhang mit Wasserbau-, Bewässerungs- oder Entwässerungsvorhaben stehen, sofern die zur Trinkwasserversorgung bestimmte Wassermenge mehr als 20 Prozent der Gesamtwassermenge ausmacht, die mit den entsprechenden Vorhaben oder Bewässerungs- oder Entwässerungsanlagen zur Verfügung gestellt wird oder die im Zusammenhang mit der Abwasserbeseitigung oder -behandlung steht. Die Einspeisung von Trinkwasser in feste Netze zur Versorgung der Allgemeinheit durch einen Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 gilt nicht als Sektorentätigkeit, sofern die Erzeugung von Trinkwasser durch den betreffenden Auftraggeber erfolgt, weil dessen Verbrauch für die Ausübung einer Tätigkeit erforderlich ist, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, und die Einspeisung in das öffentliche Netz nur von dem Eigenverbrauch des betreffenden Auftraggebers abhängt und bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 30 Prozent der gesamten Trinkwassererzeugung des betreffenden Auftraggebers ausmacht.
+
 (2) Sektorentätigkeiten im Bereich Elektrizität sind
 
 1. die Bereitstellung oder das Betreiben fester Netze zur Versorgung der Allgemeinheit im Zusammenhang mit der Erzeugung, der Fortleitung und der Abgabe von Elektrizität,
 
-2. die Einspeisung von Elektrizität in diese Netze, es sei denn, a)die Elektrizität wird durch den Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 erzeugt, weil ihr Verbrauch für die Ausübung einer Tätigkeit erforderlich ist, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, undb)die Einspeisung hängt nur von dem Eigenverbrauch des Sektorenauftraggebers ab und macht bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 30 Prozent der gesamten Energieerzeugung des Sektorenauftraggebers aus. die Elektrizität wird durch den Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 erzeugt, weil ihr Verbrauch für die Ausübung einer Tätigkeit erforderlich ist, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, und die Einspeisung hängt nur von dem Eigenverbrauch des Sektorenauftraggebers ab und macht bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 30 Prozent der gesamten Energieerzeugung des Sektorenauftraggebers aus.
+2. die Einspeisung von Elektrizität in diese Netze, es sei denn,
+
+a) die Elektrizität wird durch den Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 erzeugt, weil ihr Verbrauch für die Ausübung einer Tätigkeit erforderlich ist, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, und
+
+b) die Einspeisung hängt nur von dem Eigenverbrauch des Sektorenauftraggebers ab und macht bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 30 Prozent der gesamten Energieerzeugung des Sektorenauftraggebers aus.
 
 (3) Sektorentätigkeiten im Bereich von Gas und Wärme sind
 
 1. die Bereitstellung oder das Betreiben fester Netze zur Versorgung der Allgemeinheit im Zusammenhang mit der Erzeugung, der Fortleitung und der Abgabe von Gas und Wärme,
 
-2. die Einspeisung von Gas und Wärme in diese Netze, es sei denn, a)die Erzeugung von Gas oder Wärme durch den Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 ergibt sich zwangsläufig aus der Ausübung einer Tätigkeit, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, undb)die Einspeisung zielt nur darauf ab, diese Erzeugung wirtschaftlich zu nutzen und macht bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 20 Prozent des Umsatzes des Sektorenauftraggebers aus. die Erzeugung von Gas oder Wärme durch den Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 ergibt sich zwangsläufig aus der Ausübung einer Tätigkeit, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, und die Einspeisung zielt nur darauf ab, diese Erzeugung wirtschaftlich zu nutzen und macht bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 20 Prozent des Umsatzes des Sektorenauftraggebers aus.
+2. die Einspeisung von Gas und Wärme in diese Netze, es sei denn,
+
+a) die Erzeugung von Gas oder Wärme durch den Sektorenauftraggeber nach § 100 Absatz 1 Nummer 2 ergibt sich zwangsläufig aus der Ausübung einer Tätigkeit, die keine Sektorentätigkeit nach den Absätzen 1 bis 4 ist, und
+
+b) die Einspeisung zielt nur darauf ab, diese Erzeugung wirtschaftlich zu nutzen und macht bei Zugrundelegung des Durchschnitts der letzten drei Jahre einschließlich des laufenden Jahres nicht mehr als 20 Prozent des Umsatzes des Sektorenauftraggebers aus.
 
 (4) Sektorentätigkeiten im Bereich Verkehrsleistungen sind die Bereitstellung oder das Betreiben von Netzen zur Versorgung der Allgemeinheit mit Verkehrsleistungen per Eisenbahn, automatischen Systemen, Straßenbahn, Trolleybus, Bus oder Seilbahn; ein Netz gilt als vorhanden, wenn die Verkehrsleistung gemäß den von einer zuständigen Behörde festgelegten Bedingungen erbracht wird; dazu gehören die Festlegung der Strecken, die Transportkapazitäten und die Fahrpläne.
 
@@ -2452,21 +3068,29 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 2. andere Dienste als Postdienste, vorausgesetzt, dass diese Dienstleistungen von einer Stelle erbracht werden, die auch Postdienste im Sinne der Sätze 2 und 3 erbringt, und dass die in § 140 Absatz 1 genannten Bedingungen hinsichtlich der Dienstleistungen nach den Sätzen 2 und 3 nicht erfüllt sind.
 
+Postdienste im Sinne dieses Gesetzes sind Dienste, die die Abholung, das Sortieren, den Transport und die Zustellung von Postsendungen betreffen. Dies umfasst sowohl Dienstleistungen, die Universaldienstleistungen im Sinne der Richtlinie 97/67/EG darstellen, als auch andere Dienstleistungen. Postsendungen im Sinne dieses Gesetzes sind adressierte Sendungen in der endgültigen Form, in der sie befördert werden, ungeachtet ihres Gewichts. Neben Briefsendungen handelt es sich dabei beispielsweise um Bücher, Kataloge, Zeitungen und Zeitschriften sowie um Postpakete, die Waren mit oder ohne Handelswert enthalten, ungeachtet ihres Gewichts. Andere Dienste als Postdienste im Sinne dieses Gesetzes sind
+
+1. Managementdienste für Postversandstellen (Dienste vor dem Versand und nach dem Versand wie beispielsweise Mailroom Management) sowie
+
+2. Dienste, die nicht unter Satz 4 erfasste Sendungen wie etwa nicht adressierte Postwurfsendungen betreffen.
+
 (8) Für die Zwecke der Absätze 1 bis 3 umfasst der Begriff „Einspeisung“ die Erzeugung und Produktion sowie den Groß- und Einzelhandel. Die Erzeugung von Gas fällt unter Absatz 6.
 
 > (+++ § 102: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
 ### § 103 — Öffentliche Aufträge, Rahmenvereinbarungen und Wettbewerbe
 
-(1) Öffentliche Aufträge sind entgeltliche Verträge zwischen öffentlichen Auftraggebern oder Sektorenauftraggebern und Unternehmen über die Beschaffung von Leistungen, die die Lieferung von Waren, die Ausführung von Bauleistungen oder die Erbringung von Dienstleistungen zum Gegenstand haben.
+(1) Öffentliche Aufträge sind entgeltliche Verträge zwischen öffentlichen Auftraggebern oder Sektorenauftraggebern und Unternehmen über die Beschaffung von Leistungen, die die Lieferung von Waren, die Ausführung von Bauleistungen oder die Erbringung von Dienstleistungen zum Gegenstand haben. Ein Vertrag ist entgeltlich im Sinne des Satzes 1, wenn sich jede Partei rechtsverbindlich verpflichtet, eine Leistung im Gegenzug für eine andere zu erbringen. Leistung und Gegenleistung sind rechtsverbindlich im Sinne des Satzes 2, wenn ihre Erfüllung einklagbar ist.
 
 (2) Lieferaufträge sind Verträge zur Beschaffung von Waren, die insbesondere Kauf oder Ratenkauf oder Leasing, Mietverhältnisse oder Pachtverhältnisse mit oder ohne Kaufoption betreffen. Die Verträge können auch Nebenleistungen umfassen.
 
-(3) Bauaufträge sind Verträge über die Ausführung oder die gleichzeitige Planung und Ausführung
+(3) Bauaufträge sind Verträge über die Ausführung oder sowohl die Planung als auch die Ausführung
 
 1. von Bauleistungen im Zusammenhang mit einer der Tätigkeiten, die in Anhang II der Richtlinie 2014/24/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die öffentliche Auftragsvergabe und zur Aufhebung der Richtlinie 2004/18/EG (ABl. L 94 vom 28.3.2014, S. 65) und Anhang I der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste und zur Aufhebung der Richtlinie 2004/17/EG (ABl. L 94 vom 28.3.2014, S. 243) genannt sind, oder
 
 2. eines Bauwerkes für den öffentlichen Auftraggeber oder Sektorenauftraggeber, das Ergebnis von Tief- oder Hochbauarbeiten ist und eine wirtschaftliche oder technische Funktion erfüllen soll.
+
+Ein Bauauftrag liegt auch vor, wenn ein Dritter eine Bauleistung gemäß den vom öffentlichen Auftraggeber oder Sektorenauftraggeber genannten Erfordernissen erbringt, die Bauleistung dem Auftraggeber unmittelbar wirtschaftlich zugutekommt und dieser einen entscheidenden Einfluss auf Art und Planung der Bauleistung hat.
 
 (4) Als Dienstleistungsaufträge gelten die Verträge über die Erbringung von Leistungen, die nicht unter die Absätze 2 und 3 fallen.
 
@@ -2506,11 +3130,15 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 2. mit der Erbringung und der Verwaltung von Dienstleistungen betrauen, die nicht in der Erbringung von Bauleistungen nach Nummer 1 bestehen (Dienstleistungskonzessionen); dabei besteht die Gegenleistung entweder allein in dem Recht zur Verwertung der Dienstleistungen oder in diesem Recht zuzüglich einer Zahlung.
 
+§ 103 Absatz 1 Satz 2 und 3 gilt entsprechend.
+
 (2) In Abgrenzung zur Vergabe öffentlicher Aufträge geht bei der Vergabe einer Bau- oder Dienstleistungskonzession das Betriebsrisiko für die Nutzung des Bauwerks oder für die Verwertung der Dienstleistungen auf den Konzessionsnehmer über. Dies ist der Fall, wenn
 
 1. unter normalen Betriebsbedingungen nicht gewährleistet ist, dass die Investitionsaufwendungen oder die Kosten für den Betrieb des Bauwerks oder die Erbringung der Dienstleistungen wieder erwirtschaftet werden können, und
 
 2. der Konzessionsnehmer den Unwägbarkeiten des Marktes tatsächlich ausgesetzt ist, sodass potenzielle geschätzte Verluste des Konzessionsnehmers nicht vernachlässigbar sind.
+
+Das Betriebsrisiko kann ein Nachfrage- oder Angebotsrisiko sein.
 
 > (+++ § 105: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2520,7 +3148,7 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 (2) Der jeweilige Schwellenwert ergibt sich
 
-1. für öffentliche Aufträge und Wettbewerbe, die von öffentlichen Auftraggebern vergeben werden, aus Artikel 4 der Richtlinie 2014/24/EU in der jeweils geltenden Fassung; der sich hieraus für zentrale Regierungsbehörden ergebende Schwellenwert ist von allen obersten Bundesbehörden sowie allen oberen Bundesbehörden und vergleichbaren Bundeseinrichtungen anzuwenden,
+1. für öffentliche Aufträge und Wettbewerbe, die von öffentlichen Auftraggebern vergeben werden, aus Artikel 4 der Richtlinie 2014/24/EU in der jeweils geltenden Fassung; der sich hieraus für zentrale Regierungsbehörden ergebende Schwellenwert ist vom Bundeskanzleramt und den Bundesministerien anzuwenden,
 
 2. für öffentliche Aufträge und Wettbewerbe, die von Sektorenauftraggebern zum Zweck der Ausübung einer Sektorentätigkeit vergeben werden, aus Artikel 15 der Richtlinie 2014/25/EU in der jeweils geltenden Fassung,
 
@@ -2528,7 +3156,7 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 4. für Konzessionen aus Artikel 8 der Richtlinie 2014/23/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Konzessionsvergabe (ABl. L 94 vom 28.3.2014, S. 1) in der jeweils geltenden Fassung.
 
-(3) Das Bundesministerium für Wirtschaft und Energie gibt die geltenden Schwellenwerte unverzüglich, nachdem sie im Amtsblatt der Europäischen Union veröffentlicht worden sind, im Bundesanzeiger bekannt.
+(3) (weggefallen)
 
 > (+++ § 106: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2550,9 +3178,25 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 2. die dem Anwendungsbereich des Artikels 346 Absatz 1 Buchstabe b des Vertrags über die Arbeitsweise der Europäischen Union unterliegen.
 
+Wesentliche Sicherheitsinteressen im Sinne des Artikels 346 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union können insbesondere berührt sein, wenn der öffentliche Auftrag oder die Konzession verteidigungsindustrielle Schlüsseltechnologien betrifft. Ferner können im Fall des Satzes 1 Nummer 1 wesentliche Sicherheitsinteressen im Sinne des Artikels 346 Absatz 1 Buchstabe a des Vertrags über die Arbeitsweise der Europäischen Union insbesondere berührt sein, wenn der öffentliche Auftrag oder die Konzession
+
+1. sicherheitsindustrielle Schlüsseltechnologien betreffen oder
+
+2. Leistungen betreffen, die
+
+a) für den Grenzschutz, die Bekämpfung des Terrorismus oder der organisierten Kriminalität, für Zwecke nachrichtendienstlicher Tätigkeiten oder für verdeckte Tätigkeiten der Polizei, des Zolls oder der Sicherheitskräfte bestimmt sind,
+
+b) Verschlüsselung betreffen,
+
+c) die Schaffung militärisch nutzbarer Infrastruktur betreffen oder
+
+d) Aspekte der Cybersicherheit oder digitalen Souveränität betreffen
+
+und soweit in den Fällen der Buchstaben a bis c ein besonders hohes Maß an Vertraulichkeit und in den Fällen des Buchstabens d ein besonders hohes Maß an Vertraulichkeit, Datenverfügbarkeit oder Integrität von Daten oder Systemen erforderlich ist.
+
 > (+++ § 107: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-### § 108 — Ausnahmen bei öffentlich-öffentlicher Zusammenarbeit
+### § 108 — Anwendbarkeit bei öffentlich-öffentlicher Zusammenarbeit
 
 (1) Dieser Teil ist nicht anzuwenden auf die Vergabe von öffentlichen Aufträgen, die von einem öffentlichen Auftraggeber im Sinne des § 99 Nummer 1 bis 3 an eine juristische Person des öffentlichen oder privaten Rechts vergeben werden, wenn
 
@@ -2574,6 +3218,8 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 3. an der juristischen Person keine direkte private Kapitalbeteiligung besteht; Absatz 1 Nummer 3 zweiter Halbsatz gilt entsprechend.
 
+Absatz 2 Satz 2 und Absatz 3 gelten entsprechend. An der gemeinsamen Kontrolle nach Satz 1 Nummer 1 können auch solche juristischen Personen des öffentlichen Rechts beteiligt sein, die zu dem besonderen Zweck gegründet wurden, im Allgemeininteresse liegende Aufgaben nichtgewerblicher Art zu erfüllen, aber die weiteren Voraussetzungen des § 99 Nummer 2 nicht erfüllen.
+
 (5) Eine gemeinsame Kontrolle im Sinne von Absatz 4 Nummer 1 besteht, wenn
 
 1. sich die beschlussfassenden Organe der juristischen Person aus Vertretern sämtlicher teilnehmender öffentlicher Auftraggeber zusammensetzen; ein einzelner Vertreter kann mehrere oder alle teilnehmenden öffentlichen Auftraggeber vertreten,
@@ -2582,17 +3228,23 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 3. die juristische Person keine Interessen verfolgt, die den Interessen der öffentlichen Auftraggeber zuwiderlaufen.
 
-(6) Dieser Teil ist ferner nicht anzuwenden auf Verträge, die zwischen zwei oder mehreren öffentlichen Auftraggebern im Sinne des § 99 Nummer 1 bis 3 geschlossen werden, wenn
+(6) Dieser Teil ist ferner nicht anzuwenden auf öffentliche Aufträge, die zwischen zwei oder mehreren öffentlichen Auftraggebern im Sinne des § 99 Nummer 1 bis 3 geschlossen werden, wenn
 
-1. der Vertrag eine Zusammenarbeit zwischen den beteiligten öffentlichen Auftraggebern begründet oder erfüllt, um sicherzustellen, dass die von ihnen zu erbringenden öffentlichen Dienstleistungen im Hinblick auf die Erreichung gemeinsamer Ziele ausgeführt werden,
+1. der öffentliche Auftrag eine auf einer gemeinsamen Kooperationsvereinbarung beruhende Zusammenarbeit zwischen den beteiligten öffentlichen Auftraggebern zur Erreichung gemeinsamer Ziele begründet oder erfüllt,
 
-2. die Durchführung der Zusammenarbeit nach Nummer 1 ausschließlich durch Überlegungen im Zusammenhang mit dem öffentlichen Interesse bestimmt wird und
+2. die Durchführung der Zusammenarbeit nach Nummer 1 ausschließlich durch Überlegungen im Zusammenhang mit dem öffentlichen Interesse bestimmt wird,
 
-3. die öffentlichen Auftraggeber auf dem Markt weniger als 20 Prozent der Tätigkeiten erbringen, die durch die Zusammenarbeit nach Nummer 1 erfasst sind.
+3. die öffentlichen Auftraggeber auf dem Markt weniger als 20 Prozent der Tätigkeiten erbringen, die durch die Zusammenarbeit nach Nummer 1 erfasst sind und
 
-(7) Zur Bestimmung des prozentualen Anteils nach Absatz 1 Nummer 2, Absatz 4 Nummer 2 und Absatz 6 Nummer 3 wird der durchschnittliche Gesamtumsatz der letzten drei Jahre vor Vergabe des öffentlichen Auftrags oder ein anderer geeigneter tätigkeitsgestützter Wert herangezogen. Ein geeigneter tätigkeitsgestützter Wert sind zum Beispiel die Kosten, die der juristischen Person oder dem öffentlichen Auftraggeber in dieser Zeit in Bezug auf Liefer-, Bau- und Dienstleistungen entstanden sind. Liegen für die letzten drei Jahre keine Angaben über den Umsatz oder einen geeigneten alternativen tätigkeitsgestützten Wert wie zum Beispiel Kosten vor oder sind sie nicht aussagekräftig, genügt es, wenn der tätigkeitsgestützte Wert insbesondere durch Prognosen über die Geschäftsentwicklung glaubhaft gemacht wird.
+4. kein privater Dritter unmittelbar aufgrund der Zusammenarbeit einen Vorteil gegenüber seinen Wettbewerbern erhält.
 
-(8) Die Absätze 1 bis 7 gelten entsprechend für Sektorenauftraggeber im Sinne des § 100 Absatz 1 Nummer 1 hinsichtlich der Vergabe von öffentlichen Aufträgen sowie für Konzessionsgeber im Sinne des § 101 Absatz 1 Nummer 1 und 2 hinsichtlich der Vergabe von Konzessionen.
+5. Absatz 4 Satz 3 gilt entsprechend.
+
+(7) Eine Betrauung nach Absatz 1 Nummer 2 oder Absatz 4 Nummer 2 liegt vor, wenn eine dem Zuständigkeitsbereich des öffentlichen Auftraggebers unterfallende Aufgabe erkennbar, inhaltlich festgelegt und rechtsverbindlich an die juristische Person des öffentlichen oder privaten Rechts übertragen wurde. Die Betrauung kann auch solche Tätigkeiten umfassen, die der öffentliche Auftraggeber oder eine andere von ihm kontrollierte juristische Person zur Erfüllung einer Zusammenarbeit nach Absatz 6 erbringt.
+
+(8) Zur Bestimmung des prozentualen Anteils nach Absatz 1 Nummer 2, Absatz 4 Nummer 2 und Absatz 6 Nummer 3 wird der durchschnittliche Gesamtumsatz der letzten drei Jahre vor Vergabe des öffentlichen Auftrags oder ein anderer geeigneter tätigkeitsgestützter Wert herangezogen. Ein geeigneter tätigkeitsgestützter Wert sind zum Beispiel die Kosten, die der juristischen Person oder dem öffentlichen Auftraggeber in dieser Zeit in Bezug auf Liefer-, Bau- und Dienstleistungen entstanden sind. Liegen für die letzten drei Jahre keine Angaben über den Umsatz oder einen geeigneten alternativen tätigkeitsgestützten Wert wie zum Beispiel Kosten vor oder sind sie nicht aussagekräftig, genügt es, wenn der tätigkeitsgestützte Wert insbesondere durch Prognosen über die Geschäftsentwicklung glaubhaft gemacht wird.
+
+(9) Die Absätze 1 bis 8 gelten entsprechend für Sektorenauftraggeber im Sinne des § 100 Absatz 1 Nummer 1 hinsichtlich der Vergabe von öffentlichen Aufträgen sowie für Konzessionsgeber im Sinne des § 101 Absatz 1 Nummer 1 und 2 hinsichtlich der Vergabe von Konzessionen.
 
 > (+++ § 108: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2600,7 +3252,11 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 (1) Dieser Teil ist nicht anzuwenden, wenn öffentliche Aufträge, Wettbewerbe oder Konzessionen
 
-1. nach Vergabeverfahren zu vergeben oder durchzuführen sind, die festgelegt werden durch a)ein Rechtsinstrument, das völkerrechtliche Verpflichtungen begründet, wie eine im Einklang mit den EU-Verträgen geschlossene internationale Übereinkunft oder Vereinbarung zwischen der Bundesrepublik Deutschland und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, oder ihren Untereinheiten über Liefer-, Bau- oder Dienstleistungen für ein von den Unterzeichnern gemeinsam zu verwirklichendes oder zu nutzendes Projekt, oderb)eine internationale Organisation oder ein Rechtsinstrument, das völkerrechtliche Verpflichtungen begründet, wie eine im Einklang mit den EU-Verträgen geschlossene internationale Übereinkunft oder Vereinbarung zwischen der Bundesrepublik Deutschland und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, oder ihren Untereinheiten über Liefer-, Bau- oder Dienstleistungen für ein von den Unterzeichnern gemeinsam zu verwirklichendes oder zu nutzendes Projekt, oder eine internationale Organisation oder
+1. nach Vergabeverfahren zu vergeben oder durchzuführen sind, die festgelegt werden durch
+
+a) ein Rechtsinstrument, das völkerrechtliche Verpflichtungen begründet, wie eine im Einklang mit den EU-Verträgen geschlossene internationale Übereinkunft oder Vereinbarung zwischen der Bundesrepublik Deutschland und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, oder ihren Untereinheiten über Liefer-, Bau- oder Dienstleistungen für ein von den Unterzeichnern gemeinsam zu verwirklichendes oder zu nutzendes Projekt, oder
+
+b) eine internationale Organisation oder
 
 2. gemäß den Vergaberegeln einer internationalen Organisation oder internationalen Finanzierungseinrichtung bei vollständiger Finanzierung der öffentlichen Aufträge und Wettbewerbe durch diese Organisation oder Einrichtung zu vergeben sind; für den Fall einer überwiegenden Kofinanzierung öffentlicher Aufträge und Wettbewerbe durch eine internationale Organisation oder eine internationale Finanzierungseinrichtung einigen sich die Parteien auf die anwendbaren Vergabeverfahren.
 
@@ -2617,6 +3273,8 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 1. teilweise aus Dienstleistungen, die den Vorschriften zur Vergabe von öffentlichen Aufträgen über soziale und andere besondere Dienstleistungen im Sinne des § 130 oder Konzessionen über soziale und andere besondere Dienstleistungen im Sinne des § 153 unterfallen, und teilweise aus anderen Dienstleistungen bestehen oder
 
 2. teilweise aus Lieferleistungen und teilweise aus Dienstleistungen bestehen,
+
+wird danach bestimmt, welcher geschätzte Wert der jeweiligen Liefer- oder Dienstleistungen am höchsten ist.
 
 > (+++ § 110: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2680,7 +3338,7 @@ Auftraggeber im Sinne dieses Teils sind öffentliche Auftraggeber im Sinne des �
 
 ### § 113 — Verordnungsermächtigung
 
-Die Bundesregierung wird ermächtigt, durch Rechtsverordnungen mit Zustimmung des Bundesrates die Einzelheiten zur Vergabe von öffentlichen Aufträgen und Konzessionen sowie zur Ausrichtung von Wettbewerben zu regeln. Diese Ermächtigung umfasst die Befugnis zur Regelung von Anforderungen an den Auftragsgegenstand und an das Vergabeverfahren, insbesondere zur Regelung
+(1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnungen mit Zustimmung des Bundesrates die Einzelheiten zur Vergabe von öffentlichen Aufträgen und Konzessionen sowie zur Ausrichtung von Wettbewerben zu regeln. Diese Ermächtigung umfasst die Befugnis zur Regelung von Anforderungen an den Auftragsgegenstand und an das Vergabeverfahren, insbesondere zur Regelung
 
 1. der Schätzung des Auftrags- oder Vertragswertes,
 
@@ -2696,15 +3354,25 @@ Die Bundesregierung wird ermächtigt, durch Rechtsverordnungen mit Zustimmung de
 
 7. der verteidigungs- oder sicherheitsspezifischen Anforderungen im Hinblick auf den Geheimschutz, auf die allgemeinen Regelungen zur Wahrung der Vertraulichkeit, auf die Versorgungssicherheit sowie auf die besonderen Regelungen für die Vergabe von Unteraufträgen,
 
-8. der Voraussetzungen, nach denen Sektorenauftraggeber, Konzessionsgeber oder Auftraggeber nach dem Bundesberggesetz von der Verpflichtung zur Anwendung dieses Teils befreit werden können, sowie des dabei anzuwendenden Verfahrens einschließlich der erforderlichen Ermittlungsbefugnisse des Bundeskartellamtes und der Einzelheiten der Kostenerhebung; Vollstreckungserleichterungen dürfen vorgesehen werden.
+8. der Voraussetzungen, nach denen Sektorenauftraggeber, Konzessionsgeber oder Auftraggeber nach dem Bundesberggesetz von der Verpflichtung zur Anwendung dieses Teils befreit werden können, sowie des dabei anzuwendenden Verfahrens einschließlich der erforderlichen Ermittlungsbefugnisse des Bundeskartellamtes und der Einzelheiten der Kostenerhebung; Vollstreckungserleichterungen dürfen vorgesehen werden,
+
+9. verpflichtender Anforderungen an die Klimafreundlichkeit bei der Beschaffung von Leistungen, insbesondere hinsichtlich der Verwendung von emissionsarmen Grundstoffen wie Stahl und Zement.
+
+Die Rechtsverordnungen sind dem Bundestag zuzuleiten. Die Zuleitung erfolgt vor der Zuleitung an den Bundesrat. Die Rechtsverordnungen können durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird der Bundesregierung zugeleitet. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnungen nicht mit ihnen befasst, so werden die unveränderten Rechtsverordnungen dem Bundesrat zugeleitet.
+
+(2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die in Vorschriften dieses Gesetzes oder in einer aufgrund dieses Gesetzes erlassenen Rechtsverordnung enthaltenen Verweise auf die Vergabe- und Vertragsordnung für Bauleistungen zu ändern, soweit dies zur Anpassung an eine Änderung der Vergabe- und Vertragsordnung für Bauleistungen erforderlich ist.
+
+(3) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die in diesem Gesetz oder in anderen Rechtsvorschriften des Bundes enthaltenen Verweise auf die nach dieser Vorschrift erlassenen Rechtsverordnungen abzuändern, soweit dies zur Anpassung an eine Änderung dieser Rechtsverordnungen erforderlich ist.
 
 > (+++ § 113: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-### § 114 — Monitoring und Vergabestatistik
+### § 114 — Monitoring; Vergabestatistik; Datenservice Öffentlicher Einkauf
 
 (1) Die obersten Bundesbehörden und die Länder erstatten in ihrem jeweiligen Zuständigkeitsbereich dem Bundesministerium für Wirtschaft und Energie über die Anwendung der Vorschriften dieses Teils und der aufgrund des § 113 erlassenen Rechtsverordnungen bis zum 15. Februar 2017 und danach auf Anforderung schriftlich Bericht. Zu berichten ist regelmäßig über die jeweils letzten drei Kalenderjahre, die der Anforderung vorausgegangen sind.
 
-(2) Das Statistische Bundesamt erstellt im Auftrag des Bundesministeriums für Wirtschaft und Energie eine Vergabestatistik. Zu diesem Zweck übermitteln Auftraggeber im Sinne des § 98 an das Statistische Bundesamt Daten zu öffentlichen Aufträgen im Sinne des § 103 Absatz 1 unabhängig von deren geschätzten Auftragswert und zu Konzessionen im Sinne des § 105. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der Vergabestatistik sowie der Datenübermittlung durch die meldende Stelle einschließlich des technischen Ablaufs, des Umfangs der zu übermittelnden Daten, der Wertgrenzen für die Erhebung sowie den Zeitpunkt des Inkrafttretens und der Anwendung der entsprechenden Verpflichtungen zu regeln.
+(2) Das Statistische Bundesamt erstellt im Auftrag des Bundesministeriums für Wirtschaft und Energie eine Vergabestatistik. Zu diesem Zweck übermitteln Auftraggeber im Sinne des § 98 an das Statistische Bundesamt Daten zu öffentlichen Aufträgen im Sinne des § 103 Absatz 1 unabhängig von deren geschätzten Auftragswert und zu Konzessionen im Sinne des § 105. Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, im Einvernehmen mit dem Bundesministerium des Innern durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der Vergabestatistik sowie der Datenübermittlung durch die meldende Stelle einschließlich des technischen Ablaufs, des Umfangs der zu übermittelnden Daten, der Wertgrenzen für die Erhebung sowie den Zeitpunkt des Inkrafttretens und der Anwendung der entsprechenden Verpflichtungen zu regeln.
+
+(3) Der Datenservice Öffentlicher Einkauf ist beim Beschaffungsamt des BMI eingerichtet und wird dort betrieben.
 
 > (+++ § 114: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2720,9 +3388,27 @@ Dieser Abschnitt ist anzuwenden auf die Vergabe von öffentlichen Aufträgen und
 
 (1) Dieser Teil ist nicht anzuwenden auf die Vergabe von öffentlichen Aufträgen durch öffentliche Auftraggeber, wenn diese Aufträge Folgendes zum Gegenstand haben:
 
-1. Rechtsdienstleistungen, die eine der folgenden Tätigkeiten betreffen: a)Vertretung eines Mandanten durch einen Rechtsanwalt in aa)Gerichts- oder Verwaltungsverfahren vor nationalen oder internationalen Gerichten, Behörden oder Einrichtungen,bb)nationalen oder internationalen Schiedsgerichts- oder Schlichtungsverfahren,b)Rechtsberatung durch einen Rechtsanwalt, sofern diese zur Vorbereitung eines Verfahrens im Sinne von Buchstabe a dient oder wenn konkrete Anhaltspunkte dafür vorliegen und eine hohe Wahrscheinlichkeit besteht, dass die Angelegenheit, auf die sich die Rechtsberatung bezieht, Gegenstand eines solchen Verfahrens werden wird,c)Beglaubigungen und Beurkundungen, sofern sie von Notaren vorzunehmen sind,d)Tätigkeiten von gerichtlich bestellten Betreuern, Vormündern, Pflegern, Verfahrensbeiständen, Sachverständigen oder Verwaltern oder sonstige Rechtsdienstleistungen, deren Erbringer durch ein Gericht dafür bestellt oder durch Gesetz dazu bestimmt werden, um bestimmte Aufgaben unter der Aufsicht dieser Gerichte wahrzunehmen, odere)Tätigkeiten, die zumindest teilweise mit der Ausübung von hoheitlichen Befugnissen verbunden sind, Vertretung eines Mandanten durch einen Rechtsanwalt in aa)Gerichts- oder Verwaltungsverfahren vor nationalen oder internationalen Gerichten, Behörden oder Einrichtungen,bb)nationalen oder internationalen Schiedsgerichts- oder Schlichtungsverfahren, Gerichts- oder Verwaltungsverfahren vor nationalen oder internationalen Gerichten, Behörden oder Einrichtungen, nationalen oder internationalen Schiedsgerichts- oder Schlichtungsverfahren, Rechtsberatung durch einen Rechtsanwalt, sofern diese zur Vorbereitung eines Verfahrens im Sinne von Buchstabe a dient oder wenn konkrete Anhaltspunkte dafür vorliegen und eine hohe Wahrscheinlichkeit besteht, dass die Angelegenheit, auf die sich die Rechtsberatung bezieht, Gegenstand eines solchen Verfahrens werden wird, Beglaubigungen und Beurkundungen, sofern sie von Notaren vorzunehmen sind, Tätigkeiten von gerichtlich bestellten Betreuern, Vormündern, Pflegern, Verfahrensbeiständen, Sachverständigen oder Verwaltern oder sonstige Rechtsdienstleistungen, deren Erbringer durch ein Gericht dafür bestellt oder durch Gesetz dazu bestimmt werden, um bestimmte Aufgaben unter der Aufsicht dieser Gerichte wahrzunehmen, oder Tätigkeiten, die zumindest teilweise mit der Ausübung von hoheitlichen Befugnissen verbunden sind,
+1. Rechtsdienstleistungen, die eine der folgenden Tätigkeiten betreffen:
 
-2. Forschungs- und Entwicklungsdienstleistungen, es sei denn, es handelt sich um Forschungs- und Entwicklungsdienstleistungen, die unter die Referenznummern des Common Procurement Vocabulary 73000000-2 bis 73120000-9, 73300000-5, 73420000-2 und 73430000-5 fallen und bei denen a)die Ergebnisse ausschließlich Eigentum des Auftraggebers für seinen Gebrauch bei der Ausübung seiner eigenen Tätigkeit werden undb)die Dienstleistung vollständig durch den Auftraggeber vergütet wird, die Ergebnisse ausschließlich Eigentum des Auftraggebers für seinen Gebrauch bei der Ausübung seiner eigenen Tätigkeit werden und die Dienstleistung vollständig durch den Auftraggeber vergütet wird,
+a) Vertretung eines Mandanten durch einen Rechtsanwalt in
+
+aa) Gerichts- oder Verwaltungsverfahren vor nationalen oder internationalen Gerichten, Behörden oder Einrichtungen,
+
+bb) nationalen oder internationalen Schiedsgerichts- oder Schlichtungsverfahren,
+
+b) Rechtsberatung durch einen Rechtsanwalt, sofern diese zur Vorbereitung eines Verfahrens im Sinne von Buchstabe a dient oder wenn konkrete Anhaltspunkte dafür vorliegen und eine hohe Wahrscheinlichkeit besteht, dass die Angelegenheit, auf die sich die Rechtsberatung bezieht, Gegenstand eines solchen Verfahrens werden wird,
+
+c) Beglaubigungen und Beurkundungen, sofern sie von Notaren vorzunehmen sind,
+
+d) Tätigkeiten von gerichtlich bestellten Betreuern, Vormündern, Pflegern, Verfahrensbeiständen, Sachverständigen oder Verwaltern oder sonstige Rechtsdienstleistungen, deren Erbringer durch ein Gericht dafür bestellt oder durch Gesetz dazu bestimmt werden, um bestimmte Aufgaben unter der Aufsicht dieser Gerichte wahrzunehmen, oder
+
+e) Tätigkeiten, die zumindest teilweise mit der Ausübung von hoheitlichen Befugnissen verbunden sind,
+
+2. Forschungs- und Entwicklungsdienstleistungen, es sei denn, es handelt sich um Forschungs- und Entwicklungsdienstleistungen, die unter die Referenznummern des Common Procurement Vocabulary 73000000-2 bis 73120000-9, 73300000-5, 73420000-2 und 73430000-5 fallen und bei denen
+
+a) die Ergebnisse ausschließlich Eigentum des Auftraggebers für seinen Gebrauch bei der Ausübung seiner eigenen Tätigkeit werden und
+
+b) die Dienstleistung vollständig durch den Auftraggeber vergütet wird,
 
 3. den Erwerb, die Entwicklung, die Produktion oder die Koproduktion von Sendematerial für audiovisuelle Mediendienste oder Hörfunkmediendienste, wenn diese Aufträge von Anbietern von audiovisuellen Mediendiensten oder Hörfunkmediendiensten vergeben werden, die Ausstrahlungszeit oder die Bereitstellung von Sendungen, wenn diese Aufträge an Anbieter von audiovisuellen Mediendiensten oder Hörfunkmediendiensten vergeben werden,
 
@@ -2756,7 +3442,13 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 
 3. wenn die Vergabe und die Ausführung des Auftrags für geheim erklärt werden oder nach den Rechts- oder Verwaltungsvorschriften besondere Sicherheitsmaßnahmen erfordern; Voraussetzung hierfür ist eine Feststellung darüber, dass die betreffenden wesentlichen Interessen nicht durch weniger einschneidende Maßnahmen gewährleistet werden können, zum Beispiel durch Anforderungen, die auf den Schutz der Vertraulichkeit der Informationen abzielen,
 
-4. wenn der öffentliche Auftraggeber verpflichtet ist, die Vergabe oder Durchführung nach anderen Vergabeverfahren vorzunehmen, die festgelegt sind durch a)eine im Einklang mit den EU-Verträgen geschlossene internationale Übereinkunft oder Vereinbarung zwischen der Bundesrepublik Deutschland und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, oder ihren Untereinheiten über Liefer-, Bau- oder Dienstleistungen für ein von den Unterzeichnern gemeinsam zu verwirklichendes oder zu nutzendes Projekt,b)eine internationale Übereinkunft oder Vereinbarung im Zusammenhang mit der Stationierung von Truppen, die Unternehmen betrifft, die ihren Sitz in der Bundesrepublik Deutschland oder einem Staat haben, der nicht Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraums ist, oderc)eine internationale Organisation oder eine im Einklang mit den EU-Verträgen geschlossene internationale Übereinkunft oder Vereinbarung zwischen der Bundesrepublik Deutschland und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, oder ihren Untereinheiten über Liefer-, Bau- oder Dienstleistungen für ein von den Unterzeichnern gemeinsam zu verwirklichendes oder zu nutzendes Projekt, eine internationale Übereinkunft oder Vereinbarung im Zusammenhang mit der Stationierung von Truppen, die Unternehmen betrifft, die ihren Sitz in der Bundesrepublik Deutschland oder einem Staat haben, der nicht Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraums ist, oder eine internationale Organisation oder
+4. wenn der öffentliche Auftraggeber verpflichtet ist, die Vergabe oder Durchführung nach anderen Vergabeverfahren vorzunehmen, die festgelegt sind durch
+
+a) eine im Einklang mit den EU-Verträgen geschlossene internationale Übereinkunft oder Vereinbarung zwischen der Bundesrepublik Deutschland und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, oder ihren Untereinheiten über Liefer-, Bau- oder Dienstleistungen für ein von den Unterzeichnern gemeinsam zu verwirklichendes oder zu nutzendes Projekt,
+
+b) eine internationale Übereinkunft oder Vereinbarung im Zusammenhang mit der Stationierung von Truppen, die Unternehmen betrifft, die ihren Sitz in der Bundesrepublik Deutschland oder einem Staat haben, der nicht Vertragspartei des Übereinkommens über den Europäischen Wirtschaftsraums ist, oder
+
+c) eine internationale Organisation oder
 
 5. wenn der öffentliche Auftraggeber gemäß den Vergaberegeln einer internationalen Organisation oder internationalen Finanzierungseinrichtung einen öffentlichen Auftrag vergibt oder einen Wettbewerb ausrichtet und dieser öffentliche Auftrag oder Wettbewerb vollständig durch diese Organisation oder Einrichtung finanziert wird. Im Falle einer überwiegenden Kofinanzierung durch eine internationale Organisation oder eine internationale Finanzierungseinrichtung einigen sich die Parteien auf die anwendbaren Vergabeverfahren.
 
@@ -2804,7 +3496,7 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 
 ### § 121 — Leistungsbeschreibung
 
-(1) In der Leistungsbeschreibung ist der Auftragsgegenstand so eindeutig und erschöpfend wie möglich zu beschreiben, sodass die Beschreibung für alle Unternehmen im gleichen Sinne verständlich ist und die Angebote miteinander verglichen werden können. Die Leistungsbeschreibung enthält die Funktions- oder Leistungsanforderungen oder eine Beschreibung der zu lösenden Aufgabe, deren Kenntnis für die Erstellung des Angebots erforderlich ist, sowie die Umstände und Bedingungen der Leistungserbringung.
+(1) In der Leistungsbeschreibung ist der Auftragsgegenstand so eindeutig wie möglich zu beschreiben, sodass die Beschreibung für alle Unternehmen im gleichen Sinne verständlich ist und die Angebote miteinander verglichen werden können. Die Leistungsbeschreibung enthält die Funktions- oder Leistungsanforderungen oder eine Beschreibung der zu lösenden Aufgabe, deren Kenntnis für die Erstellung des Angebots erforderlich ist, sowie die Umstände und Bedingungen der Leistungserbringung.
 
 (2) Bei der Beschaffung von Leistungen, die zur Nutzung durch natürliche Personen vorgesehen sind, sind bei der Erstellung der Leistungsbeschreibung außer in ordnungsgemäß begründeten Fällen die Zugänglichkeitskriterien für Menschen mit Behinderungen oder die Konzeption für alle Nutzer zu berücksichtigen.
 
@@ -2824,9 +3516,9 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 
 3. technische und berufliche Leistungsfähigkeit.
 
-(3) Der Nachweis der Eignung und des Nichtvorliegens von Ausschlussgründen nach den §§ 123 und 124 kann ganz oder teilweise durch die Teilnahme an Präqualifizierungssystemen erbracht werden.
+(3) Der Nachweis der Eignung und des Nichtvorliegens von Ausschlussgründen nach den §§ 123 und 124 soll durch Eigenerklärungen erfolgen. Über Eigenerklärungen hinausgehende Unterlagen sollen im Verlauf des Verfahrens nur von aussichtsreichen Bewerbern oder Bietern verlangt werden. Der Nachweis kann ganz oder teilweise durch die Teilnahme an Präqualifizierungssystemen erbracht werden.
 
-(4) Eignungskriterien müssen mit dem Auftragsgegenstand in Verbindung und zu diesem in einem angemessenen Verhältnis stehen. Sie sind in der Auftragsbekanntmachung, der Vorinformation oder der Aufforderung zur Interessensbestätigung aufzuführen.
+(4) Eignungskriterien und geforderte Eignungsnachweise müssen mit dem Auftragsgegenstand in Verbindung und zu diesem sowie dem Auftragswert in einem angemessenen Verhältnis stehen. Der Grundsatz der Verhältnismäßigkeit nach § 97 Absatz 1 Satz 2 ist zu wahren. Die Eignungskriterien und Eignungsnachweise sind in der Auftragsbekanntmachung, der Vorinformation oder der Aufforderung zur Interessensbestätigung anzugeben. In der Bekanntmachung kann auf die elektronische Adresse der Vergabeunterlagen verwiesen werden, soweit in der Bekanntmachung erkennbar ist, an welcher genauen Stelle der direkt zu verlinkenden Vergabeunterlagen die Eignungskriterien aufgeführt sind.
 
 > (+++ § 122: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2864,6 +3556,8 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 
 2. die öffentlichen Auftraggeber auf sonstige geeignete Weise die Verletzung einer Verpflichtung nach Nummer 1 nachweisen können.
 
+Satz 1 ist nicht anzuwenden, wenn das Unternehmen seinen Verpflichtungen dadurch nachgekommen ist, dass es die Zahlung vorgenommen oder sich zur Zahlung der Steuern, Abgaben und Beiträge zur Sozialversicherung einschließlich Zinsen, Säumnis- und Strafzuschlägen verpflichtet hat.
+
 (5) Von einem Ausschluss nach Absatz 1 kann abgesehen werden, wenn dies aus zwingenden Gründen des öffentlichen Interesses geboten ist. Von einem Ausschluss nach Absatz 4 Satz 1 kann abgesehen werden, wenn dies aus zwingenden Gründen des öffentlichen Interesses geboten ist oder ein Ausschluss offensichtlich unverhältnismäßig wäre. § 125 bleibt unberührt.
 
 > (+++ § 123: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
@@ -2876,7 +3570,7 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 
 2. das Unternehmen zahlungsunfähig ist, über das Vermögen des Unternehmens ein Insolvenzverfahren oder ein vergleichbares Verfahren beantragt oder eröffnet worden ist, die Eröffnung eines solchen Verfahrens mangels Masse abgelehnt worden ist, sich das Unternehmen im Verfahren der Liquidation befindet oder seine Tätigkeit eingestellt hat,
 
-3. das Unternehmen im Rahmen der beruflichen Tätigkeit nachweislich eine schwere Verfehlung begangen hat, durch die die Integrität des Unternehmens infrage gestellt wird; § 123 Absatz 3 ist entsprechend anzuwenden,
+3. der öffentliche Auftraggeber auf geeignete Weise nachweisen kann, dass das Unternehmen im Rahmen der beruflichen Tätigkeit eine schwere Verfehlung begangen hat, durch die die Integrität des Unternehmens infrage gestellt wird; § 123 Absatz 3 ist entsprechend anzuwenden,
 
 4. der öffentliche Auftraggeber über hinreichende Anhaltspunkte dafür verfügt, dass das Unternehmen mit anderen Unternehmen Vereinbarungen getroffen oder Verhaltensweisen aufeinander abgestimmt hat, die eine Verhinderung, Einschränkung oder Verfälschung des Wettbewerbs bezwecken oder bewirken,
 
@@ -2884,13 +3578,19 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 
 6. eine Wettbewerbsverzerrung daraus resultiert, dass das Unternehmen bereits in die Vorbereitung des Vergabeverfahrens einbezogen war, und diese Wettbewerbsverzerrung nicht durch andere, weniger einschneidende Maßnahmen beseitigt werden kann,
 
-7. das Unternehmen eine wesentliche Anforderung bei der Ausführung eines früheren öffentlichen Auftrags oder Konzessionsvertrags erheblich oder fortdauernd mangelhaft erfüllt hat und dies zu einer vorzeitigen Beendigung, zu Schadensersatz oder zu einer vergleichbaren Rechtsfolge geführt hat,
+7. das Unternehmen bei der Erfüllung einer wesentlichen Anforderung im Rahmen eines früheren öffentlichen Auftrags oder Konzessionsvertrags erhebliche oder fortdauernde Mängel erkennen lassen hat, die die Erklärung einer vorzeitigen Beendigung dieses früheren Auftrags, die Forderung nach Schadenersatz oder andere vergleichbare Rechtsfolgen nach sich gezogen haben,
 
 8. das Unternehmen in Bezug auf Ausschlussgründe oder Eignungskriterien eine schwerwiegende Täuschung begangen oder Auskünfte zurückgehalten hat oder nicht in der Lage ist, die erforderlichen Nachweise zu übermitteln, oder
 
-9. das Unternehmen a)versucht hat, die Entscheidungsfindung des öffentlichen Auftraggebers in unzulässiger Weise zu beeinflussen,b)versucht hat, vertrauliche Informationen zu erhalten, durch die es unzulässige Vorteile beim Vergabeverfahren erlangen könnte, oderc)fahrlässig oder vorsätzlich irreführende Informationen übermittelt hat, die die Vergabeentscheidung des öffentlichen Auftraggebers erheblich beeinflussen könnten, oder versucht hat, solche Informationen zu übermitteln. versucht hat, die Entscheidungsfindung des öffentlichen Auftraggebers in unzulässiger Weise zu beeinflussen, versucht hat, vertrauliche Informationen zu erhalten, durch die es unzulässige Vorteile beim Vergabeverfahren erlangen könnte, oder fahrlässig oder vorsätzlich irreführende Informationen übermittelt hat, die die Vergabeentscheidung des öffentlichen Auftraggebers erheblich beeinflussen könnten, oder versucht hat, solche Informationen zu übermitteln.
+9. das Unternehmen
 
-(2) § 21 des Arbeitnehmer-Entsendegesetzes, § 98c des Aufenthaltsgesetzes, § 19 des Mindestlohngesetzes, § 21 des Schwarzarbeitsbekämpfungsgesetzes und § 22 des Lieferkettensorgfaltspflichtengesetzes vom 16. Juli 2021 (BGBl. I S. 2959) bleiben unberührt.
+a) versucht hat, die Entscheidungsfindung des öffentlichen Auftraggebers in unzulässiger Weise zu beeinflussen,
+
+b) versucht hat, vertrauliche Informationen zu erhalten, durch die es unzulässige Vorteile beim Vergabeverfahren erlangen könnte, oder
+
+c) fahrlässig oder vorsätzlich irreführende Informationen übermittelt hat, die die Vergabeentscheidung des öffentlichen Auftraggebers erheblich beeinflussen könnten, oder versucht hat, solche Informationen zu übermitteln.
+
+(2) § 21 des Arbeitnehmer-Entsendegesetzes, § 98c des Aufenthaltsgesetzes, § 19 des Mindestlohngesetzes, § 21 des Schwarzarbeitsbekämpfungsgesetzes, § 20 des Ökodesign-Gesetzes, § 22 des Lieferkettensorgfaltspflichtengesetzes und § 14 des Bundestariftreuegesetzes bleiben unberührt.
 
 > (+++ § 124: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2903,6 +3603,8 @@ Bei öffentlichen Aufträgen und Wettbewerben, die Verteidigungs- oder Sicherhei
 2. die Tatsachen und Umstände, die mit der Straftat oder dem Fehlverhalten und dem dadurch verursachten Schaden in Zusammenhang stehen, durch eine aktive Zusammenarbeit mit den Ermittlungsbehörden und dem öffentlichen Auftraggeber umfassend geklärt hat und
 
 3. konkrete technische, organisatorische und personelle Maßnahmen ergriffen hat, die geeignet sind, weitere Straftaten oder weiteres Fehlverhalten zu vermeiden.
+
+§ 123 Absatz 4 Satz 2 bleibt unberührt.
 
 (2) Bei der Bewertung der von dem Unternehmen ergriffenen Selbstreinigungsmaßnahmen sind die Schwere und die besonderen Umstände der Straftat oder des Fehlverhaltens zu berücksichtigen. Die Entscheidung, dass die Selbstreinigungsmaßnahmen des Unternehmens als unzureichend bewertet werden, ist gegenüber dem Unternehmen zu begründen.
 
@@ -2934,13 +3636,17 @@ Wenn ein Unternehmen, bei dem ein Ausschlussgrund vorliegt, keine oder keine aus
 
 ### § 128 — Auftragsausführung
 
-(1) Unternehmen haben bei der Ausführung des öffentlichen Auftrags alle für sie geltenden rechtlichen Verpflichtungen einzuhalten, insbesondere Steuern, Abgaben und Beiträge zur Sozialversicherung zu entrichten, die arbeitsschutzrechtlichen Regelungen einzuhalten und den Arbeitnehmerinnen und Arbeitnehmern wenigstens diejenigen Mindestarbeitsbedingungen einschließlich des Mindestentgelts zu gewähren, die nach dem Mindestlohngesetz, einem nach dem Tarifvertragsgesetz mit den Wirkungen des Arbeitnehmer-Entsendegesetzes für allgemein verbindlich erklärten Tarifvertrag oder einer nach § 7, § 7a oder § 11 des Arbeitnehmer-Entsendegesetzes oder einer nach § 3a des Arbeitnehmerüberlassungsgesetzes erlassenen Rechtsverordnung für die betreffende Leistung verbindlich vorgegeben werden.
+(1) Unternehmen haben bei der Ausführung des öffentlichen Auftrags alle für sie geltenden rechtlichen Verpflichtungen einzuhalten, insbesondere Steuern, Abgaben und Beiträge zur Sozialversicherung zu entrichten, die arbeitsschutzrechtlichen Regelungen und die rechtlichen Vorgaben über die Gleichbehandlung der Geschlechter in Bezug auf die Entgeltgleichheit einzuhalten und den Arbeitnehmerinnen und Arbeitnehmern wenigstens diejenigen Mindestarbeitsbedingungen einschließlich des Mindestentgelts zu gewähren, die nach dem Mindestlohngesetz, einem nach dem Tarifvertragsgesetz mit den Wirkungen des Arbeitnehmer-Entsendegesetzes für allgemein verbindlich erklärten Tarifvertrag oder einer nach § 7, § 7a oder § 11 des Arbeitnehmer-Entsendegesetzes oder einer nach § 3a des Arbeitnehmerüberlassungsgesetzes erlassenen Rechtsverordnung für die betreffende Leistung verbindlich vorgegeben werden.
 
-(2) Öffentliche Auftraggeber können darüber hinaus besondere Bedingungen für die Ausführung eines Auftrags (Ausführungsbedingungen) festlegen, sofern diese mit dem Auftragsgegenstand entsprechend § 127 Absatz 3 in Verbindung stehen. Die Ausführungsbedingungen müssen sich aus der Auftragsbekanntmachung oder den Vergabeunterlagen ergeben. Sie können insbesondere wirtschaftliche, innovationsbezogene, umweltbezogene, soziale oder beschäftigungspolitische Belange oder den Schutz der Vertraulichkeit von Informationen umfassen.
+(2) Öffentliche Auftraggeber können darüber hinaus besondere Bedingungen für die Ausführung eines Auftrags (Ausführungsbedingungen) festlegen, sofern diese mit dem Auftragsgegenstand entsprechend § 127 Absatz 3 in Verbindung stehen. Die Ausführungsbedingungen müssen sich aus der Auftragsbekanntmachung oder den Vergabeunterlagen ergeben. Sie können insbesondere wirtschaftliche, innovationsbezogene, umweltbezogene, soziale oder beschäftigungspolitische Belange, Belange der Versorgungssicherheit oder der digitalen Souveränität oder den Schutz der Vertraulichkeit von Informationen umfassen.
+
+> (+++ § 128: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++) (+++ § 128 Abs. 1: Zur Anwendung vgl. § 33 Abs. 5 KonzVgV +++)
 
 ### § 129 — Zwingend zu berücksichtigende Ausführungsbedingungen
 
-Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unternehmen verbindlich vorzugeben hat, dürfen nur aufgrund eines Bundes- oder Landesgesetzes festgelegt werden.
+(1) Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unternehmen verbindlich vorzugeben hat, dürfen nur aufgrund eines Bundes- oder Landesgesetzes festgelegt werden.
+
+(2) Aufgrund eines Bundesgesetzes zwingend zu berücksichtigende Ausführungsbedingungen nach Absatz 1 müssen in Vergabeverfahren ausnahmsweise nicht verbindlich vorgegeben werden, wenn in einem vorhergehenden Verfahren zur Vergabe desselben öffentlichen Auftrags oder derselben Konzession keine oder keine geeigneten Angebote abgegeben wurden und die Ausführung des öffentlichen Auftrags oder der Konzession zur Bewältigung einer oder in Vorbereitung auf eine konkrete Krisensituation durch die Bundeswehr, den Zivil- und Katastrophenschutz, die Bundespolizei oder andere Sicherheitskräfte oder in dieser Krisensituation zur Sicherung der Energieversorgung, für die Funktionsfähigkeit des Gesundheitswesens, zum Erhalt der Bauwerksicherheit oder für die Bundesinfrastruktur unmittelbar und zwingend erforderlich ist. Ein Angebot gilt als ungeeignet im Sinne des Satzes 1, wenn es ohne Abänderung den in den Vergabeunterlagen genannten Anforderungen des öffentlichen Bundesauftraggebers offensichtlich nicht entsprechen kann.
 
 > (+++ § 129: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2954,11 +3660,11 @@ Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unte
 
 ### § 131 — Vergabe von öffentlichen Aufträgen über Personenverkehrsleistungen im Eisenbahnverkehr
 
-(1) Bei der Vergabe von öffentlichen Aufträgen, deren Gegenstand Personenverkehrsleistungen im Eisenbahnverkehr sind, stehen öffentlichen Auftraggebern das offene und das nicht offene Verfahren, das Verhandlungsverfahren mit Teilnahmewettbewerb, der wettbewerbliche Dialog und die Innovationspartnerschaft nach ihrer Wahl zur Verfügung. Ein Verhandlungsverfahren ohne Teilnahmewettbewerb steht nur zur Verfügung, soweit dies aufgrund dieses Gesetzes gestattet ist.
+(1) Bei der Vergabe von öffentlichen Aufträgen, deren Gegenstand Personenverkehrsleistungen im Eisenbahnverkehr sind, stehen öffentlichen Auftraggebern das offene und das nicht offene Verfahren, das Verhandlungsverfahren mit Teilnahmewettbewerb, der wettbewerbliche Dialog und die Innovationspartnerschaft nach ihrer Wahl zur Verfügung. Ein Verhandlungsverfahren ohne Teilnahmewettbewerb steht nur zur Verfügung, soweit dies aufgrund dieses Gesetzes gestattet ist. Die Sätze 1 und 2 stehen der Anwendung von Artikel 5 Absatz 4 der Verordnung (EG) Nr. 1370/2007 nicht entgegen.
 
 (2) Anstelle des § 108 Absatz 1 ist Artikel 5 Absatz 2 der Verordnung (EG) Nr. 1370/2007 des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über öffentliche Personenverkehrsdienste auf Schiene und Straße und zur Aufhebung der Verordnungen (EWG) Nr. 1191/69 und (EWG) Nr. 1107/70 des Rates (ABl. L 315 vom 3.12.2007, S. 1) anzuwenden. Artikel 5 Absatz 5 und Artikel 7 Absatz 2 der Verordnung (EG) Nr. 1370/2007 bleiben unberührt.
 
-(3) Öffentliche Auftraggeber, die öffentliche Aufträge im Sinne von Absatz 1 vergeben, sollen gemäß Artikel 4 Absatz 5 der Verordnung (EG) Nr. 1370/2007 verlangen, dass bei einem Wechsel des Betreibers der Personenverkehrsleistung der ausgewählte Betreiber die Arbeitnehmerinnen und Arbeitnehmer, die beim bisherigen Betreiber für die Erbringung dieser Verkehrsleistung beschäftigt waren, übernimmt und ihnen die Rechte gewährt, auf die sie Anspruch hätten, wenn ein Übergang gemäß § 613a des Bürgerlichen Gesetzbuchs erfolgt wäre. Für den Fall, dass ein öffentlicher Auftraggeber die Übernahme von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Satz 1 verlangt, beschränkt sich das Verlangen auf diejenigen Arbeitnehmerinnen und Arbeitnehmer, die für die Erbringung der übergehenden Verkehrsleistung unmittelbar erforderlich sind. Der öffentliche Auftraggeber soll Regelungen vorsehen, durch die eine missbräuchliche Anpassung tarifvertraglicher Regelungen zu Lasten des neuen Betreibers zwischen der Veröffentlichung der Auftragsbekanntmachung und der Übernahme des Betriebes ausgeschlossen wird. Der bisherige Betreiber ist nach Aufforderung durch den öffentlichen Auftraggeber verpflichtet, alle hierzu erforderlichen Angaben zu machen.
+(3) Öffentliche Auftraggeber, die öffentliche Aufträge im Sinne von Absatz 1 vergeben, sollen gemäß Artikel 4 Absatz 5 der Verordnung (EG) Nr. 1370/2007 verlangen, dass bei einem Wechsel des Betreibers der Personenverkehrsleistung der ausgewählte Betreiber die Arbeitnehmerinnen und Arbeitnehmer, die beim bisherigen Betreiber für die Erbringung dieser Verkehrsleistung beschäftigt waren, übernimmt und ihnen die Rechte gewährt, auf die sie Anspruch hätten, wenn ein Übergang gemäß § 613a des Bürgerlichen Gesetzbuchs erfolgt wäre. Für den Fall, dass ein öffentlicher Auftraggeber die Übernahme von Arbeitnehmerinnen und Arbeitnehmern im Sinne von Satz 1 verlangt, beschränkt sich das Verlangen auf diejenigen Arbeitnehmerinnen und Arbeitnehmer, die für die Erbringung der übergehenden Verkehrsleistung erforderlich sind. Der öffentliche Auftraggeber soll Regelungen vorsehen, durch die eine missbräuchliche Anpassung tarifvertraglicher Regelungen zu Lasten des neuen Betreibers zwischen der Veröffentlichung der Auftragsbekanntmachung und der Übernahme des Betriebes ausgeschlossen wird. Der bisherige Betreiber ist nach Aufforderung durch den öffentlichen Auftraggeber verpflichtet, alle hierzu erforderlichen Angaben zu machen.
 
 > (+++ § 131: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -2966,7 +3672,13 @@ Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unte
 
 (1) Wesentliche Änderungen eines öffentlichen Auftrags während der Vertragslaufzeit erfordern ein neues Vergabeverfahren. Wesentlich sind Änderungen, die dazu führen, dass sich der öffentliche Auftrag erheblich von dem ursprünglich vergebenen öffentlichen Auftrag unterscheidet. Eine wesentliche Änderung liegt insbesondere vor, wenn
 
-1. mit der Änderung Bedingungen eingeführt werden, die, wenn sie für das ursprüngliche Vergabeverfahren gegolten hätten, a)die Zulassung anderer Bewerber oder Bieter ermöglicht hätten,b)die Annahme eines anderen Angebots ermöglicht hätten oderc)das Interesse weiterer Teilnehmer am Vergabeverfahren geweckt hätten, die Zulassung anderer Bewerber oder Bieter ermöglicht hätten, die Annahme eines anderen Angebots ermöglicht hätten oder das Interesse weiterer Teilnehmer am Vergabeverfahren geweckt hätten,
+1. mit der Änderung Bedingungen eingeführt werden, die, wenn sie für das ursprüngliche Vergabeverfahren gegolten hätten,
+
+a) die Zulassung anderer Bewerber oder Bieter ermöglicht hätten,
+
+b) die Annahme eines anderen Angebots ermöglicht hätten oder
+
+c) das Interesse weiterer Teilnehmer am Vergabeverfahren geweckt hätten,
 
 2. mit der Änderung das wirtschaftliche Gleichgewicht des öffentlichen Auftrags zugunsten des Auftragnehmers in einer Weise verschoben wird, die im ursprünglichen Auftrag nicht vorgesehen war,
 
@@ -2978,17 +3690,31 @@ Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unte
 
 1. in den ursprünglichen Vergabeunterlagen klare, genaue und eindeutig formulierte Überprüfungsklauseln oder Optionen vorgesehen sind, die Angaben zu Art, Umfang und Voraussetzungen möglicher Auftragsänderungen enthalten, und sich aufgrund der Änderung der Gesamtcharakter des Auftrags nicht verändert,
 
-2. zusätzliche Liefer-, Bau- oder Dienstleistungen erforderlich geworden sind, die nicht in den ursprünglichen Vergabeunterlagen vorgesehen waren, und ein Wechsel des Auftragnehmers a)aus wirtschaftlichen oder technischen Gründen nicht erfolgen kann undb)mit erheblichen Schwierigkeiten oder beträchtlichen Zusatzkosten für den öffentlichen Auftraggeber verbunden wäre, aus wirtschaftlichen oder technischen Gründen nicht erfolgen kann und mit erheblichen Schwierigkeiten oder beträchtlichen Zusatzkosten für den öffentlichen Auftraggeber verbunden wäre,
+2. zusätzliche Liefer-, Bau- oder Dienstleistungen erforderlich geworden sind, die nicht in den ursprünglichen Vergabeunterlagen vorgesehen waren, und ein Wechsel des Auftragnehmers
+
+a) aus wirtschaftlichen oder technischen Gründen nicht erfolgen kann und
+
+b) mit erheblichen Schwierigkeiten oder beträchtlichen Zusatzkosten für den öffentlichen Auftraggeber verbunden wäre,
 
 3. die Änderung aufgrund von Umständen erforderlich geworden ist, die der öffentliche Auftraggeber im Rahmen seiner Sorgfaltspflicht nicht vorhersehen konnte, und sich aufgrund der Änderung der Gesamtcharakter des Auftrags nicht verändert oder
 
-4. ein neuer Auftragnehmer den bisherigen Auftragnehmer ersetzt a)aufgrund einer Überprüfungsklausel im Sinne von Nummer 1,b)aufgrund der Tatsache, dass ein anderes Unternehmen, das die ursprünglich festgelegten Anforderungen an die Eignung erfüllt, im Zuge einer Unternehmensumstrukturierung, wie zum Beispiel durch Übernahme, Zusammenschluss, Erwerb oder Insolvenz, ganz oder teilweise an die Stelle des ursprünglichen Auftragnehmers tritt, sofern dies keine weiteren wesentlichen Änderungen im Sinne des Absatzes 1 zur Folge hat, oderc)aufgrund der Tatsache, dass der öffentliche Auftraggeber selbst die Verpflichtungen des Hauptauftragnehmers gegenüber seinen Unterauftragnehmern übernimmt. aufgrund einer Überprüfungsklausel im Sinne von Nummer 1, aufgrund der Tatsache, dass ein anderes Unternehmen, das die ursprünglich festgelegten Anforderungen an die Eignung erfüllt, im Zuge einer Unternehmensumstrukturierung, wie zum Beispiel durch Übernahme, Zusammenschluss, Erwerb oder Insolvenz, ganz oder teilweise an die Stelle des ursprünglichen Auftragnehmers tritt, sofern dies keine weiteren wesentlichen Änderungen im Sinne des Absatzes 1 zur Folge hat, oder aufgrund der Tatsache, dass der öffentliche Auftraggeber selbst die Verpflichtungen des Hauptauftragnehmers gegenüber seinen Unterauftragnehmern übernimmt.
+4. ein neuer Auftragnehmer den bisherigen Auftragnehmer ersetzt
+
+a) aufgrund einer Überprüfungsklausel im Sinne von Nummer 1,
+
+b) aufgrund der Tatsache, dass ein anderes Unternehmen, das die ursprünglich festgelegten Anforderungen an die Eignung erfüllt, im Zuge einer Unternehmensumstrukturierung, wie zum Beispiel durch Übernahme, Zusammenschluss, Erwerb oder Insolvenz, ganz oder teilweise an die Stelle des ursprünglichen Auftragnehmers tritt, sofern dies keine weiteren wesentlichen Änderungen im Sinne des Absatzes 1 zur Folge hat, oder
+
+c) aufgrund der Tatsache, dass der öffentliche Auftraggeber selbst die Verpflichtungen des Hauptauftragnehmers gegenüber seinen Unterauftragnehmern übernimmt.
+
+In den Fällen des Satzes 1 Nummer 2 und 3 darf der Preis um nicht mehr als 50 Prozent des Wertes des ursprünglichen Auftrags erhöht werden. Bei mehreren aufeinander folgenden Änderungen des Auftrags gilt diese Beschränkung für den Wert jeder einzelnen Änderung, sofern die Änderungen nicht mit dem Ziel vorgenommen werden, die Vorschriften dieses Teils zu umgehen.
 
 (3) Die Änderung eines öffentlichen Auftrags ohne Durchführung eines neuen Vergabeverfahrens ist ferner zulässig, wenn sich der Gesamtcharakter des Auftrags nicht ändert und der Wert der Änderung
 
 1. die jeweiligen Schwellenwerte nach § 106 nicht übersteigt und
 
 2. bei Liefer- und Dienstleistungsaufträgen nicht mehr als 10 Prozent und bei Bauaufträgen nicht mehr als 15 Prozent des ursprünglichen Auftragswertes beträgt.
+
+Bei mehreren aufeinander folgenden Änderungen ist der Gesamtwert der Änderungen maßgeblich.
 
 (4) Enthält der Vertrag eine Indexierungsklausel, wird für die Wertberechnung gemäß Absatz 2 Satz 2 und 3 sowie gemäß Absatz 3 der höhere Preis als Referenzwert herangezogen.
 
@@ -3018,7 +3744,13 @@ Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unte
 
 (2) Ein Vertrag darf erst 15 Kalendertage nach Absendung der Information nach Absatz 1 geschlossen werden. Wird die Information auf elektronischem Weg oder per Fax versendet, verkürzt sich die Frist auf zehn Kalendertage. Die Frist beginnt am Tag nach der Absendung der Information durch den Auftraggeber; auf den Tag des Zugangs beim betroffenen Bieter und Bewerber kommt es nicht an.
 
-(3) Die Informationspflicht entfällt in Fällen, in denen das Verhandlungsverfahren ohne Teilnahmewettbewerb wegen besonderer Dringlichkeit gerechtfertigt ist. Im Fall verteidigungs- oder sicherheitsspezifischer Aufträge können öffentliche Auftraggeber beschließen, bestimmte Informationen über die Zuschlagserteilung oder den Abschluss einer Rahmenvereinbarung nicht mitzuteilen, soweit die Offenlegung den Gesetzesvollzug behindert, dem öffentlichen Interesse, insbesondere Verteidigungs- oder Sicherheitsinteressen, zuwiderläuft, berechtigte geschäftliche Interessen von Unternehmen schädigt oder den lauteren Wettbewerb zwischen ihnen beeinträchtigen könnte.
+(3) Die Informations- und Wartepflicht entfällt in Fällen, in denen
+
+1. das Verhandlungsverfahren ohne Teilnahmewettbewerb wegen besonderer Dringlichkeit gerechtfertigt ist oder
+
+2. eine Leistung bei der Nutzung einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems vergeben werden soll.
+
+Im Fall verteidigungs- oder sicherheitsspezifischer Aufträge können öffentliche Auftraggeber beschließen, bestimmte Informationen über die Zuschlagserteilung oder den Abschluss einer Rahmenvereinbarung nicht mitzuteilen, soweit die Offenlegung den Gesetzesvollzug behindert, dem öffentlichen Interesse, insbesondere Verteidigungs- oder Sicherheitsinteressen, zuwiderläuft, berechtigte geschäftliche Interessen von Unternehmen schädigt oder den lauteren Wettbewerb zwischen ihnen beeinträchtigen könnte.
 
 > (+++ § 134: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3030,7 +3762,9 @@ Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unte
 
 2. den Auftrag ohne vorherige Veröffentlichung einer Bekanntmachung im Amtsblatt der Europäischen Union vergeben hat, ohne dass dies aufgrund Gesetzes gestattet ist,
 
-(2) Die Unwirksamkeit nach Absatz 1 kann nur festgestellt werden, wenn sie im Nachprüfungsverfahren innerhalb von 30 Kalendertagen nach der Information der betroffenen Bieter und Bewerber durch den öffentlichen Auftraggeber über den Abschluss des Vertrags einschließlich einer Zusammenfassung der einschlägigen Gründe entsprechend § 134 Absatz 1 Satz 1 unter Berücksichtigung von Absatz 3 Satz 2, jedoch nicht später als sechs Monate nach Vertragsschluss geltend gemacht worden ist. Hat der Auftraggeber die Auftragsvergabe im Amtsblatt der Europäischen Union bekannt gemacht, endet die Frist zur Geltendmachung der Unwirksamkeit 30 Kalendertage nach Veröffentlichung der Bekanntmachung der Auftragsvergabe im Amtsblatt der Europäischen Union, sofern in der Bekanntmachung die Angaben entsprechend Absatz 3 Satz 2 enthalten sind.
+und dieser Verstoß in einem Nachprüfungsverfahren festgestellt worden ist.
+
+(2) Die Unwirksamkeit nach Absatz 1 kann nur festgestellt werden, wenn sie im Nachprüfungsverfahren innerhalb von 30 Kalendertagen nach der Information der betroffenen Bieter und Bewerber durch den öffentlichen Auftraggeber über den Abschluss des Vertrags einschließlich einer Zusammenfassung der einschlägigen Gründe entsprechend § 134 Absatz 1 Satz 1 unter Berücksichtigung von Absatz 3 Satz 2, jedoch nicht später als sechs Monate nach Vertragsschluss geltend gemacht worden ist. Hat der Auftraggeber die Auftragsvergabe im Amtsblatt der Europäischen Union bekannt gemacht, endet die Frist zur Geltendmachung der Unwirksamkeit 30 Kalendertage nach Veröffentlichung der Bekanntmachung der Auftragsvergabe im Amtsblatt der Europäischen Union, sofern in der Bekanntmachung die Angaben entsprechend Absatz 3 Satz 2 enthalten sind. Nach Ablauf der Fristen in den Sätzen 1 und 2 ist ein Antrag nach § 160, mit welchem die Feststellung der Unwirksamkeit nach Absatz 1 begehrt wird, unstatthaft.
 
 (3) Die Unwirksamkeit nach Absatz 1 Nummer 2 tritt nicht ein, wenn
 
@@ -3039,6 +3773,10 @@ Ausführungsbedingungen, die der öffentliche Auftraggeber dem beauftragten Unte
 2. der öffentliche Auftraggeber eine Bekanntmachung im Amtsblatt der Europäischen Union veröffentlicht hat, mit der er die Absicht bekundet, den Vertrag abzuschließen, und
 
 3. der Vertrag nicht vor Ablauf einer Frist von mindestens zehn Kalendertagen, gerechnet ab dem Tag nach der Veröffentlichung dieser Bekanntmachung, abgeschlossen wurde.
+
+Die Bekanntmachung nach Satz 1 Nummer 2 muss den Namen und die Kontaktdaten des öffentlichen Auftraggebers, die Beschreibung des Vertragsgegenstands, die Begründung der Entscheidung des Auftraggebers, den Auftrag ohne vorherige Veröffentlichung einer Bekanntmachung im Amtsblatt der Europäischen Union zu vergeben, und den Namen und die Kontaktdaten des Unternehmens, das den Zuschlag erhalten soll, umfassen.
+
+(4) Abweichend von Absatz 1 kann ein Vertrag als nicht von Anfang an unwirksam erachtet werden, wenn nach Prüfung aller maßgeblichen Gesichtspunkte zwingende Gründe des Allgemeininteresses dies ausnahmsweise rechtfertigen. In diesem Fall hat die Vergabekammer oder das Beschwerdegericht eine Geldsanktion gegen den Auftraggeber zu verhängen oder die Verkürzung der Laufzeit des Vertrags auszusprechen. Derartige alternative Sanktionen müssen wirksam, verhältnismäßig und abschreckend sein.
 
 > (+++ § 135: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3070,7 +3808,11 @@ Dieser Unterabschnitt ist anzuwenden auf die Vergabe von öffentlichen Aufträge
 
 8. die Beschaffung von Energie oder von Brennstoffen zur Energieerzeugung im Rahmen der Energieversorgung oder
 
-9. die Weiterveräußerung oder Vermietung an Dritte, wenn a)dem Sektorenauftraggeber kein besonderes oder ausschließliches Recht zum Verkauf oder zur Vermietung des Auftragsgegenstandes zusteht undb)andere Unternehmen die Möglichkeit haben, den Auftragsgegenstand unter den gleichen Bedingungen wie der betreffende Sektorenauftraggeber zu verkaufen oder zu vermieten. dem Sektorenauftraggeber kein besonderes oder ausschließliches Recht zum Verkauf oder zur Vermietung des Auftragsgegenstandes zusteht und andere Unternehmen die Möglichkeit haben, den Auftragsgegenstand unter den gleichen Bedingungen wie der betreffende Sektorenauftraggeber zu verkaufen oder zu vermieten.
+9. die Weiterveräußerung oder Vermietung an Dritte, wenn
+
+a) dem Sektorenauftraggeber kein besonderes oder ausschließliches Recht zum Verkauf oder zur Vermietung des Auftragsgegenstandes zusteht und
+
+b) andere Unternehmen die Möglichkeit haben, den Auftragsgegenstand unter den gleichen Bedingungen wie der betreffende Sektorenauftraggeber zu verkaufen oder zu vermieten.
 
 (2) Dieser Teil ist ferner nicht anzuwenden auf die Vergabe von öffentlichen Aufträgen und die Ausrichtung von Wettbewerben, die Folgendes zum Gegenstand haben:
 
@@ -3092,7 +3834,13 @@ Dieser Unterabschnitt ist anzuwenden auf die Vergabe von öffentlichen Aufträge
 
 1. ein Unternehmen, dessen Jahresabschluss mit dem Jahresabschluss des Auftraggebers in einem Konzernabschluss eines Mutterunternehmens entsprechend § 271 Absatz 2 des Handelsgesetzbuchs nach den Vorschriften über die Vollkonsolidierung einzubeziehen ist, oder
 
-2. ein Unternehmen, das a)mittelbar oder unmittelbar einem beherrschenden Einfluss nach § 100 Absatz 3 des Sektorenauftraggebers unterliegen kann,b)einen beherrschenden Einfluss nach § 100 Absatz 3 auf den Sektorenauftraggeber ausüben kann oderc)gemeinsam mit dem Auftraggeber aufgrund der Eigentumsverhältnisse, der finanziellen Beteiligung oder der für das Unternehmen geltenden Bestimmungen dem beherrschenden Einfluss nach § 100 Absatz 3 eines anderen Unternehmens unterliegt. mittelbar oder unmittelbar einem beherrschenden Einfluss nach § 100 Absatz 3 des Sektorenauftraggebers unterliegen kann, einen beherrschenden Einfluss nach § 100 Absatz 3 auf den Sektorenauftraggeber ausüben kann oder gemeinsam mit dem Auftraggeber aufgrund der Eigentumsverhältnisse, der finanziellen Beteiligung oder der für das Unternehmen geltenden Bestimmungen dem beherrschenden Einfluss nach § 100 Absatz 3 eines anderen Unternehmens unterliegt.
+2. ein Unternehmen, das
+
+a) mittelbar oder unmittelbar einem beherrschenden Einfluss nach § 100 Absatz 3 des Sektorenauftraggebers unterliegen kann,
+
+b) einen beherrschenden Einfluss nach § 100 Absatz 3 auf den Sektorenauftraggeber ausüben kann oder
+
+c) gemeinsam mit dem Auftraggeber aufgrund der Eigentumsverhältnisse, der finanziellen Beteiligung oder der für das Unternehmen geltenden Bestimmungen dem beherrschenden Einfluss nach § 100 Absatz 3 eines anderen Unternehmens unterliegt.
 
 (3) Absatz 1 gilt für Liefer-, Bau- oder Dienstleistungsaufträge, sofern unter Berücksichtigung aller Liefer-, Bau- oder Dienstleistungen, die von dem verbundenen Unternehmen während der letzten drei Jahre in der Europäischen Union erbracht wurden, mindestens 80 Prozent des im jeweiligen Leistungssektor insgesamt erzielten durchschnittlichen Umsatzes dieses Unternehmens aus der Erbringung von Liefer-, Bau- oder Dienstleistungen für den Sektorenauftraggeber oder andere mit ihm verbundene Unternehmen stammen.
 
@@ -3166,19 +3914,39 @@ Dieser Unterabschnitt ist anzuwenden auf die Vergabe von verteidigungs- oder sic
 
 Dieser Teil ist nicht anzuwenden auf die Vergabe von verteidigungs- oder sicherheitsspezifischen öffentlichen Aufträgen, die
 
-1. den Zwecken nachrichtendienstlicher Tätigkeiten dienen,
+1. den Zwecken nachrichtendienstlicher Tätigkeiten, einschließlich des militärischen Nachrichtenwesens, dienen,
 
-2. im Rahmen eines Kooperationsprogramms vergeben werden, das a)auf Forschung und Entwicklung beruht undb)mit mindestens einem anderen Mitgliedstaat der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird;beim Abschluss eines solchen Abkommens teilt die Europäische Kommission den Anteil der Forschungs- und Entwicklungsausgaben an den Gesamtkosten des Programms, die Vereinbarung über die Kostenteilung und gegebenenfalls den geplanten Anteil der Beschaffungen je Mitgliedstaat mit, auf Forschung und Entwicklung beruht und mit mindestens einem anderen Mitgliedstaat der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird;
+2. im Rahmen eines Kooperationsprogramms vergeben werden, das
+
+a) auf Forschung und Entwicklung beruht und
+
+b) mit mindestens einem anderen Mitgliedstaat der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird;
+
+beim Abschluss eines solchen Abkommens teilt die Europäische Kommission den Anteil der Forschungs- und Entwicklungsausgaben an den Gesamtkosten des Programms, die Vereinbarung über die Kostenteilung und gegebenenfalls den geplanten Anteil der Beschaffungen je Mitgliedstaat mit,
 
 3. in einem Staat außerhalb der Europäischen Union vergeben werden; zu diesen Aufträgen gehören auch zivile Beschaffungen im Rahmen des Einsatzes von Streitkräften oder von Polizeien des Bundes oder der Länder außerhalb des Gebiets der Europäischen Union, wenn der Einsatz es erfordert, dass im Einsatzgebiet ansässige Unternehmen beauftragt werden; zivile Beschaffungen sind Beschaffungen nicht-militärischer Produkte und Beschaffungen von Bau- oder Dienstleistungen für logistische Zwecke,
 
-4. die Bundesregierung, eine Landesregierung oder eine Gebietskörperschaft an eine andere Regierung oder an eine Gebietskörperschaft eines anderen Staates vergibt und die Folgendes zum Gegenstand haben: a)die Lieferung von Militärausrüstung im Sinne des § 104 Absatz 2 oder die Lieferung von Ausrüstung, die im Rahmen eines Verschlusssachenauftrags im Sinne des § 104 Absatz 3 vergeben wird,b)Bau- und Dienstleistungen, die in unmittelbarem Zusammenhang mit dieser Ausrüstung stehen,c)Bau- und Dienstleistungen speziell für militärische Zwecke oderd)Bau- und Dienstleistungen, die im Rahmen eines Verschlusssachenauftrags im Sinne des § 104 Absatz 3 vergeben werden, die Lieferung von Militärausrüstung im Sinne des § 104 Absatz 2 oder die Lieferung von Ausrüstung, die im Rahmen eines Verschlusssachenauftrags im Sinne des § 104 Absatz 3 vergeben wird, Bau- und Dienstleistungen, die in unmittelbarem Zusammenhang mit dieser Ausrüstung stehen, Bau- und Dienstleistungen speziell für militärische Zwecke oder Bau- und Dienstleistungen, die im Rahmen eines Verschlusssachenauftrags im Sinne des § 104 Absatz 3 vergeben werden,
+4. die Bundesregierung, eine Landesregierung oder eine Gebietskörperschaft an eine andere Regierung oder an eine Gebietskörperschaft eines anderen Staates vergibt und die Folgendes zum Gegenstand haben:
+
+a) die Lieferung von Militärausrüstung im Sinne des § 104 Absatz 2 oder die Lieferung von Ausrüstung, die im Rahmen eines Verschlusssachenauftrags im Sinne des § 104 Absatz 3 vergeben wird,
+
+b) Bau- und Dienstleistungen, die in unmittelbarem Zusammenhang mit dieser Ausrüstung stehen,
+
+c) Bau- und Dienstleistungen speziell für militärische Zwecke oder
+
+d) Bau- und Dienstleistungen, die im Rahmen eines Verschlusssachenauftrags im Sinne des § 104 Absatz 3 vergeben werden,
 
 5. Finanzdienstleistungen mit Ausnahme von Versicherungsdienstleistungen zum Gegenstand haben,
 
 6. Forschungs- und Entwicklungsdienstleistungen zum Gegenstand haben, es sei denn, die Ergebnisse werden ausschließlich Eigentum des Auftraggebers für seinen Gebrauch bei der Ausübung seiner eigenen Tätigkeit und die Dienstleistung wird vollständig durch den Auftraggeber vergütet, oder
 
-7. besonderen Verfahrensregeln unterliegen, a)die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung ergeben, das oder die zwischen einem oder mehreren Mitgliedstaaten der Europäischen Union und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, geschlossen wurde,b)die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung im Zusammenhang mit der Stationierung von Truppen ergeben, das oder die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines anderen Staates betrifft, oderc)die für eine internationale Organisation gelten, wenn diese für ihre Zwecke Beschaffungen tätigt oder wenn ein Mitgliedstaat öffentliche Aufträge nach diesen Regeln vergeben muss. die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung ergeben, das oder die zwischen einem oder mehreren Mitgliedstaaten der Europäischen Union und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, geschlossen wurde, die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung im Zusammenhang mit der Stationierung von Truppen ergeben, das oder die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines anderen Staates betrifft, oder die für eine internationale Organisation gelten, wenn diese für ihre Zwecke Beschaffungen tätigt oder wenn ein Mitgliedstaat öffentliche Aufträge nach diesen Regeln vergeben muss.
+7. besonderen Verfahrensregeln unterliegen,
+
+a) die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung ergeben, das oder die zwischen einem oder mehreren Mitgliedstaaten der Europäischen Union und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, geschlossen wurde,
+
+b) die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung im Zusammenhang mit der Stationierung von Truppen ergeben, das oder die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines anderen Staates betrifft, oder
+
+c) die für eine internationale Organisation gelten, wenn diese für ihre Zwecke, einschließlich ihrer satzungsgemäßen Zwecke, Beschaffungen tätigt oder wenn ein Mitgliedstaat öffentliche Aufträge nach diesen Regeln vergeben muss.
 
 > (+++ § 145: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3190,7 +3958,21 @@ Bei der Vergabe von verteidigungs- oder sicherheitsspezifischen öffentlichen Au
 
 ### § 147 — Sonstige anwendbare Vorschriften
 
-Im Übrigen gelten für die Vergabe von verteidigungs- oder sicherheitsspezifischen öffentlichen Aufträgen die §§ 119, 120, 121 Absatz 1 und 3 sowie die §§ 122 bis 135 mit der Maßgabe entsprechend, dass ein Unternehmen gemäß § 124 Absatz 1 auch dann von der Teilnahme an einem Vergabeverfahren ausgeschlossen werden kann, wenn das Unternehmen nicht die erforderliche Vertrauenswürdigkeit aufweist, um Risiken für die nationale Sicherheit auszuschließen. Der Nachweis, dass Risiken für die nationale Sicherheit nicht auszuschließen sind, kann auch mit Hilfe geschützter Datenquellen erfolgen.
+(1) Im Übrigen gelten für die Vergabe von verteidigungs- und sicherheitsspezifischen öffentlichen Aufträgen die §§ 119, 120, 121 Absatz 1 und 3 sowie die §§ 122 bis 135 mit der Maßgabe entsprechend, dass
+
+1. eine zentrale Beschaffungsstelle abweichend von § 120 Absatz 4 Satz 1 ein öffentlicher Auftraggeber oder eine europäische öffentliche Einrichtung ist, die für Auftraggeber
+
+a) bestimmte Waren oder Dienstleistungen erwirbt oder
+
+b) Aufträge vergibt oder Rahmenvereinbarungen über Bau-, Liefer- oder Dienstleistungen schließt;
+
+soweit ein öffentlicher Auftraggeber für einen Auftraggeber aus einem Mitgliedsstaat der Europäischen Union oder einem Staat, der Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum ist, als zentrale Beschaffungsstelle tätig wird, kommt es für das Vorliegen von vergaberechtlichen Ausnahmetatbeständen auf die Umstände an, die bei dem anderen Mitgliedstaat oder Staat vorliegen;
+
+2. ein Unternehmen gemäß § 124 Absatz 1 auch dann von der Teilnahme an einem Vergabeverfahren ausgeschlossen werden kann, wenn das Unternehmen nicht die erforderliche Vertrauenswürdigkeit aufweist, um Risiken für die nationale Sicherheit auszuschließen.
+
+Der Nachweis, dass Risiken für die nationale Sicherheit nicht auszuschließen sind, kann auch mit Hilfe geschützter Datenquellen erfolgen.
+
+(2) Bis zum Ablauf des 31. Dezember 2030 ist § 97a bei verteidigungs- oder sicherheitsspezifischen öffentlichen Aufträgen nach § 104 nicht anzuwenden.
 
 > (+++ § 147: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3222,7 +4004,15 @@ Dieser Teil ist nicht anzuwenden auf die Vergabe von:
 
 8. Konzessionen, die hauptsächlich dazu dienen, dem Konzessionsgeber im Sinne des § 101 Absatz 1 Nummer 1 die Bereitstellung oder den Betrieb öffentlicher Kommunikationsnetze oder die Bereitstellung eines oder mehrerer elektronischer Kommunikationsdienste für die Öffentlichkeit zu ermöglichen,
 
-9. Konzessionen im Bereich Wasser, die a)die Bereitstellung oder das Betreiben fester Netze zur Versorgung der Allgemeinheit im Zusammenhang mit der Gewinnung, dem Transport oder der Verteilung von Trinkwasser oder die Einspeisung von Trinkwasser in diese Netze betreffen oderb)mit einer Tätigkeit nach Buchstabe a im Zusammenhang stehen und einen der nachfolgend aufgeführten Gegenstände haben: aa)Wasserbau-, Bewässerungs- und Entwässerungsvorhaben, sofern die zur Trinkwasserversorgung bestimmte Wassermenge mehr als 20 Prozent der Gesamtwassermenge ausmacht, die mit den entsprechenden Vorhaben oder Bewässerungs- oder Entwässerungsanlagen zur Verfügung gestellt wird, oderbb)Abwasserbeseitigung oder -behandlung, die Bereitstellung oder das Betreiben fester Netze zur Versorgung der Allgemeinheit im Zusammenhang mit der Gewinnung, dem Transport oder der Verteilung von Trinkwasser oder die Einspeisung von Trinkwasser in diese Netze betreffen oder mit einer Tätigkeit nach Buchstabe a im Zusammenhang stehen und einen der nachfolgend aufgeführten Gegenstände haben: aa)Wasserbau-, Bewässerungs- und Entwässerungsvorhaben, sofern die zur Trinkwasserversorgung bestimmte Wassermenge mehr als 20 Prozent der Gesamtwassermenge ausmacht, die mit den entsprechenden Vorhaben oder Bewässerungs- oder Entwässerungsanlagen zur Verfügung gestellt wird, oderbb)Abwasserbeseitigung oder -behandlung, Wasserbau-, Bewässerungs- und Entwässerungsvorhaben, sofern die zur Trinkwasserversorgung bestimmte Wassermenge mehr als 20 Prozent der Gesamtwassermenge ausmacht, die mit den entsprechenden Vorhaben oder Bewässerungs- oder Entwässerungsanlagen zur Verfügung gestellt wird, oder Abwasserbeseitigung oder -behandlung,
+9. Konzessionen im Bereich Wasser, die
+
+a) die Bereitstellung oder das Betreiben fester Netze zur Versorgung der Allgemeinheit im Zusammenhang mit der Gewinnung, dem Transport oder der Verteilung von Trinkwasser oder die Einspeisung von Trinkwasser in diese Netze betreffen oder
+
+b) mit einer Tätigkeit nach Buchstabe a im Zusammenhang stehen und einen der nachfolgend aufgeführten Gegenstände haben:
+
+aa) Wasserbau-, Bewässerungs- und Entwässerungsvorhaben, sofern die zur Trinkwasserversorgung bestimmte Wassermenge mehr als 20 Prozent der Gesamtwassermenge ausmacht, die mit den entsprechenden Vorhaben oder Bewässerungs- oder Entwässerungsanlagen zur Verfügung gestellt wird, oder
+
+bb) Abwasserbeseitigung oder -behandlung,
 
 10. Dienstleistungskonzessionen zu Lotteriedienstleistungen, die unter die Referenznummer des Common Procurement Vocabulary 92351100-7 fallen, und die einem Unternehmen auf der Grundlage eines ausschließlichen Rechts gewährt werden,
 
@@ -3238,7 +4028,11 @@ Dieser Teil ist nicht anzuwenden auf die Vergabe von Konzessionen in den Bereich
 
 1. bei denen die Anwendung der Vorschriften dieses Teils den Konzessionsgeber verpflichten würde, Auskünfte zu erteilen, deren Preisgabe seines Erachtens den wesentlichen Sicherheitsinteressen der Bundesrepublik Deutschland zuwiderläuft, oder wenn die Vergabe und Durchführung der Konzession als geheim zu erklären sind oder von besonderen Sicherheitsmaßnahmen gemäß den geltenden Rechts- oder Verwaltungsvorschriften begleitet sein müssen, sofern der Konzessionsgeber festgestellt hat, dass die betreffenden wesentlichen Interessen nicht durch weniger einschneidende Maßnahmen gewahrt werden können, wie beispielsweise durch Anforderungen, die auf den Schutz der Vertraulichkeit der Informationen abzielen, die Konzessionsgeber im Rahmen eines Konzessionsvergabeverfahrens zur Verfügung stellen,
 
-2. die im Rahmen eines Kooperationsprogramms vergeben werden, das a)auf Forschung und Entwicklung beruht undb)mit mindestens einem anderen Mitgliedstaat der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird, auf Forschung und Entwicklung beruht und mit mindestens einem anderen Mitgliedstaat der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird,
+2. die im Rahmen eines Kooperationsprogramms vergeben werden, das
+
+a) auf Forschung und Entwicklung beruht und
+
+b) mit mindestens einem anderen Mitgliedstaat der Europäischen Union für die Entwicklung eines neuen Produkts und gegebenenfalls die späteren Phasen des gesamten oder eines Teils des Lebenszyklus dieses Produkts durchgeführt wird,
 
 3. die die Bundesregierung an eine andere Regierung für in unmittelbarem Zusammenhang mit Militärausrüstung oder sensibler Ausrüstung stehende Bau- und Dienstleistungen oder für Bau- und Dienstleistungen speziell für militärische Zwecke oder für sensible Bau- und Dienstleistungen vergibt,
 
@@ -3248,7 +4042,13 @@ Dieser Teil ist nicht anzuwenden auf die Vergabe von Konzessionen in den Bereich
 
 6. die nicht bereits gemäß den Nummern 1 bis 5 ausgeschlossen sind, wenn der Schutz wesentlicher Sicherheitsinteressen der Bundesrepublik Deutschland nicht durch weniger einschneidende Maßnahmen garantiert werden kann, wie beispielsweise durch Anforderungen, die auf den Schutz der Vertraulichkeit der Informationen abzielen, die Konzessionsgeber im Rahmen eines Konzessionsvergabeverfahrens zur Verfügung stellen, oder
 
-7. die besonderen Verfahrensregeln unterliegen, a)die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung ergeben, das oder die zwischen einem oder mehreren Mitgliedstaaten der Europäischen Union und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, geschlossen wurde,b)die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung im Zusammenhang mit der Stationierung von Truppen ergeben, das oder die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines anderen Staates betrifft, oderc)die für eine internationale Organisation gelten, wenn diese für ihre Zwecke Beschaffungen tätigt oder wenn ein Mitgliedstaat der Europäischen Union Aufträge nach diesen Regeln vergeben muss. die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung ergeben, das oder die zwischen einem oder mehreren Mitgliedstaaten der Europäischen Union und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, geschlossen wurde, die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung im Zusammenhang mit der Stationierung von Truppen ergeben, das oder die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines anderen Staates betrifft, oder die für eine internationale Organisation gelten, wenn diese für ihre Zwecke Beschaffungen tätigt oder wenn ein Mitgliedstaat der Europäischen Union Aufträge nach diesen Regeln vergeben muss.
+7. die besonderen Verfahrensregeln unterliegen,
+
+a) die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung ergeben, das oder die zwischen einem oder mehreren Mitgliedstaaten der Europäischen Union und einem oder mehreren Staaten, die nicht Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum sind, geschlossen wurde,
+
+b) die sich aus einem internationalen Abkommen oder einer internationalen Vereinbarung im Zusammenhang mit der Stationierung von Truppen ergeben, das oder die Unternehmen eines Mitgliedstaates der Europäischen Union oder eines anderen Staates betrifft, oder
+
+c) die für eine internationale Organisation gelten, wenn diese für ihre Zwecke Beschaffungen tätigt oder wenn ein Mitgliedstaat der Europäischen Union Aufträge nach diesen Regeln vergeben muss.
 
 > (+++ § 150: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3268,6 +4068,8 @@ Konzessionsgeber geben die Absicht bekannt, eine Konzession zu vergeben. Auf die
 
 (4) Die Vorschriften zur Auftragsausführung nach § 128 und zu den zwingend zu berücksichtigenden Ausführungsbedingungen nach § 129 sind entsprechend anzuwenden.
 
+> (+++ § 152: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++) (+++ § 152 Abs. 4: Zur Anwendung vgl. § 33 Abs. 5 KonzVgV +++)
+
 ### § 153 — Vergabe von Konzessionen über soziale und andere besondere Dienstleistungen
 
 Für das Verfahren zur Vergabe von Konzessionen, die soziale und andere besondere Dienstleistungen im Sinne des Anhangs IV der Richtlinie 2014/23/EU betreffen, sind die §§ 151 und 152 anzuwenden.
@@ -3280,9 +4082,19 @@ Im Übrigen sind für die Vergabe von Konzessionen einschließlich der Konzessio
 
 1. § 118 hinsichtlich vorbehaltener Konzessionen,
 
-2. die §§ 123 bis 126 mit der Maßgabe, dass a)Konzessionsgeber nach § 101 Absatz 1 Nummer 3 ein Unternehmen unter den Voraussetzungen des § 123 ausschließen können, aber nicht ausschließen müssen,b)Konzessionsgeber im Fall einer Konzession in den Bereichen Verteidigung und Sicherheit ein Unternehmen von der Teilnahme an einem Vergabeverfahren ausschließen können, wenn das Unternehmen nicht die erforderliche Vertrauenswürdigkeit aufweist, um Risiken für die nationale Sicherheit auszuschließen; der Nachweis kann auch mithilfe geschützter Datenquellen erfolgen, Konzessionsgeber nach § 101 Absatz 1 Nummer 3 ein Unternehmen unter den Voraussetzungen des § 123 ausschließen können, aber nicht ausschließen müssen, Konzessionsgeber im Fall einer Konzession in den Bereichen Verteidigung und Sicherheit ein Unternehmen von der Teilnahme an einem Vergabeverfahren ausschließen können, wenn das Unternehmen nicht die erforderliche Vertrauenswürdigkeit aufweist, um Risiken für die nationale Sicherheit auszuschließen; der Nachweis kann auch mithilfe geschützter Datenquellen erfolgen,
+2. die §§ 123 bis 126 mit der Maßgabe, dass
 
-3. § 131 Absatz 2 und 3 und § 132 mit der Maßgabe, dass a)§ 132 Absatz 2 Satz 2 und 3 für die Vergabe von Konzessionen, die Tätigkeiten nach § 102 Absatz 2 bis 6 betreffen, nicht anzuwenden ist,b)die Obergrenze des § 132 Absatz 3 Nummer 2 für Bau- und Dienstleistungskonzessionen einheitlich 10 Prozent des Wertes der ursprünglichen Konzession beträgt undc)bei Fehlen einer vertraglichen Indexierungsklausel im Sinne des § 132 Absatz 4 der aktualisierte Wert unter Berücksichtigung der durchschnittlichen Inflationsrate in Deutschland berechnet wird, § 132 Absatz 2 Satz 2 und 3 für die Vergabe von Konzessionen, die Tätigkeiten nach § 102 Absatz 2 bis 6 betreffen, nicht anzuwenden ist, die Obergrenze des § 132 Absatz 3 Nummer 2 für Bau- und Dienstleistungskonzessionen einheitlich 10 Prozent des Wertes der ursprünglichen Konzession beträgt und bei Fehlen einer vertraglichen Indexierungsklausel im Sinne des § 132 Absatz 4 der aktualisierte Wert unter Berücksichtigung der durchschnittlichen Inflationsrate in Deutschland berechnet wird,
+a) Konzessionsgeber nach § 101 Absatz 1 Nummer 3 ein Unternehmen unter den Voraussetzungen des § 123 ausschließen können, aber nicht ausschließen müssen,
+
+b) Konzessionsgeber im Fall einer Konzession in den Bereichen Verteidigung und Sicherheit ein Unternehmen von der Teilnahme an einem Vergabeverfahren ausschließen können, wenn das Unternehmen nicht die erforderliche Vertrauenswürdigkeit aufweist, um Risiken für die nationale Sicherheit auszuschließen; der Nachweis kann auch mithilfe geschützter Datenquellen erfolgen,
+
+3. § 131 Absatz 2 und 3 und § 132 mit der Maßgabe, dass
+
+a) § 132 Absatz 2 Satz 2 und 3 für die Vergabe von Konzessionen, die Tätigkeiten nach § 102 Absatz 2 bis 6 betreffen, nicht anzuwenden ist,
+
+b) die Obergrenze des § 132 Absatz 3 Nummer 2 für Bau- und Dienstleistungskonzessionen einheitlich 10 Prozent des Wertes der ursprünglichen Konzession beträgt und
+
+c) bei Fehlen einer vertraglichen Indexierungsklausel im Sinne des § 132 Absatz 4 der aktualisierte Wert unter Berücksichtigung der durchschnittlichen Inflationsrate in Deutschland berechnet wird,
 
 4. die §§ 133 bis 135,
 
@@ -3316,19 +4128,21 @@ Unbeschadet der Prüfungsmöglichkeiten von Aufsichtsbehörden unterliegt die Ve
 
 (1) Die Vergabekammern üben ihre Tätigkeit im Rahmen der Gesetze unabhängig und in eigener Verantwortung aus.
 
-(2) Die Vergabekammern entscheiden in der Besetzung mit einem Vorsitzenden und zwei Beisitzern, von denen einer ein ehrenamtlicher Beisitzer ist. Der Vorsitzende und der hauptamtliche Beisitzer müssen Beamte auf Lebenszeit mit der Befähigung zum höheren Verwaltungsdienst oder vergleichbar fachkundige Angestellte sein. Der Vorsitzende oder der hauptamtliche Beisitzer muss die Befähigung zum Richteramt haben; in der Regel soll dies der Vorsitzende sein. Die Beisitzer sollen über gründliche Kenntnisse des Vergabewesens, die ehrenamtlichen Beisitzer auch über mehrjährige praktische Erfahrungen auf dem Gebiet des Vergabewesens verfügen. Bei der Überprüfung der Vergabe von verteidigungs- oder sicherheitsspezifischen Aufträgen im Sinne des § 104 können die Vergabekammern abweichend von Satz 1 auch in der Besetzung mit einem Vorsitzenden und zwei hauptamtlichen Beisitzern entscheiden.
+(2) Die Vergabekammern entscheiden in der Besetzung mit einem Vorsitzenden und zwei Beisitzern, von denen einer ein ehrenamtlicher Beisitzer ist, soweit die Entscheidung nicht nach diesem Gesetz dem Vorsitzenden oder hauptamtlichen Beisitzer übertragen ist. Der Vorsitzende und der hauptamtliche Beisitzer müssen Beamte auf Lebenszeit mit der Befähigung zum höheren Verwaltungsdienst oder vergleichbar fachkundige Angestellte sein. Der Vorsitzende oder der hauptamtliche Beisitzer muss die Befähigung zum Richteramt haben; in der Regel soll dies der Vorsitzende sein. Die Beisitzer sollen über gründliche Kenntnisse des Vergabewesens, die ehrenamtlichen Beisitzer auch über mehrjährige praktische Erfahrungen auf dem Gebiet des Vergabewesens verfügen. Bei der Überprüfung der Vergabe von verteidigungs- oder sicherheitsspezifischen Aufträgen im Sinne des § 104 können die Vergabekammern abweichend von Satz 1 auch in der Besetzung mit einem Vorsitzenden und zwei hauptamtlichen Beisitzern entscheiden. Der Vorsitzende oder der hauptamtliche Beisitzer trifft Verfahrensentscheidungen einschließlich verfahrensleitender Verfügungen und der Gewährung der Akteneinsicht nach § 165. Die Vergabekammern können Einzelheiten in einer Geschäftsordnung regeln.
 
-(3) Die Kammer kann das Verfahren dem Vorsitzenden oder dem hauptamtlichen Beisitzer ohne mündliche Verhandlung durch unanfechtbaren Beschluss zur alleinigen Entscheidung übertragen. Diese Übertragung ist nur möglich, sofern die Sache keine wesentlichen Schwierigkeiten in tatsächlicher oder rechtlicher Hinsicht aufweist und die Entscheidung nicht von grundsätzlicher Bedeutung sein wird.
+(3) Die Kammer kann das Verfahren dem Vorsitzenden oder dem hauptamtlichen Beisitzer ohne mündliche Verhandlung durch unanfechtbaren Beschluss zur alleinigen Entscheidung übertragen. Diese Übertragung ist möglich, sofern die Sache keine besonderen Schwierigkeiten in tatsächlicher oder rechtlicher Hinsicht aufweist und die Entscheidung nicht von grundsätzlicher Bedeutung sein wird.
 
-(4) Die Mitglieder der Kammer werden für eine Amtszeit von fünf Jahren bestellt. Sie entscheiden unabhängig und sind nur dem Gesetz unterworfen.
+(4) Die Mitglieder der Kammer werden für eine Amtszeit von fünf Jahren bestellt. Sie entscheiden unabhängig und sind nur dem Gesetz unterworfen. Sie haften gegenüber dem Dienstherrn im Falle der Verletzung einer Amtspflicht nur bei Vorsatz.
 
 > (+++ § 157: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-### § 158 — Einrichtung, Organisation
+### § 158 — Einrichtung, Organisation, Form
 
 (1) Der Bund richtet die erforderliche Anzahl von Vergabekammern beim Bundeskartellamt ein. Einrichtung und Besetzung der Vergabekammern sowie die Geschäftsverteilung bestimmt der Präsident des Bundeskartellamts. Ehrenamtliche Beisitzer und deren Stellvertreter ernennt er auf Vorschlag der Spitzenorganisationen der öffentlich-rechtlichen Kammern. Der Präsident des Bundeskartellamts erlässt nach Genehmigung durch das Bundesministerium für Wirtschaft und Energie eine Geschäftsordnung und veröffentlicht diese im Bundesanzeiger.
 
 (2) Die Einrichtung, Organisation und Besetzung der in diesem Abschnitt genannten Stellen (Nachprüfungsbehörden) der Länder bestimmen die nach Landesrecht zuständigen Stellen, mangels einer solchen Bestimmung die Landesregierung, die die Ermächtigung weiter übertragen kann. Die Länder können gemeinsame Nachprüfungsbehörden einrichten.
+
+(3) Das Nachprüfungsverfahren wird schriftlich oder elektronisch geführt, soweit die Vergabekammer wegen besonderer Erfordernisse im Einzelfall keine abweichende Vorgabe macht. Alle Entscheidungen und Verfügungen der Vergabekammern sowie deren Übermittlung erfolgen schriftlich oder elektronisch, soweit dieser Teil nichts anderes vorsieht.
 
 > (+++ § 158: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3360,7 +4174,7 @@ Unbeschadet der Prüfungsmöglichkeiten von Aufsichtsbehörden unterliegt die Ve
 
 (1) Die Vergabekammer leitet ein Nachprüfungsverfahren nur auf Antrag ein.
 
-(2) Antragsbefugt ist jedes Unternehmen, das ein Interesse an dem öffentlichen Auftrag oder der Konzession hat und eine Verletzung in seinen Rechten nach § 97 Absatz 6 durch Nichtbeachtung von Vergabevorschriften geltend macht. Dabei ist darzulegen, dass dem Unternehmen durch die behauptete Verletzung der Vergabevorschriften ein Schaden entstanden ist oder zu entstehen droht.
+(2) Antragsbefugt ist jedes Unternehmen, das ein Interesse an dem öffentlichen Auftrag oder der Konzession hat und eine Verletzung in seinen Rechten nach § 97 Absatz 6 durch Nichtbeachtung von Vergabevorschriften geltend macht. Ein Unternehmen ist nicht antragsbefugt, soweit es sich auf die Unwirksamkeit einer Rechtsverordnung nach § 5 des Bundestariftreuegesetzes beruft, wenn die Unwirksamkeit dieser Rechtsverordnung nicht durch rechtskräftigen Beschluss nach § 98 Absatz 4 Satz 1 des Arbeitsgerichtsgesetzes festgestellt ist. Das Unternehmen hat darzulegen, dass ihm durch die behauptete Verletzung der Vergabevorschriften ein Schaden entstanden ist oder zu entstehen droht.
 
 (3) Der Antrag ist unzulässig, soweit
 
@@ -3370,21 +4184,27 @@ Unbeschadet der Prüfungsmöglichkeiten von Aufsichtsbehörden unterliegt die Ve
 
 3. Verstöße gegen Vergabevorschriften, die erst in den Vergabeunterlagen erkennbar sind, nicht spätestens bis zum Ablauf der Frist zur Bewerbung oder zur Angebotsabgabe gegenüber dem Auftraggeber gerügt werden,
 
-4. mehr als 15 Kalendertage nach Eingang der Mitteilung des Auftraggebers, einer Rüge nicht abhelfen zu wollen, vergangen sind.
+4. mehr als 15 Kalendertage nach Eingang der Mitteilung des Auftraggebers, einer Rüge nicht abhelfen zu wollen, vergangen sind,
+
+5. ein offensichtlicher Missbrauch des Antrags- oder Beschwerderechts gemäß § 180 Absatz 2 vorliegt.
+
+Satz 1 gilt nicht bei einem Antrag auf Feststellung der Unwirksamkeit des Vertrags nach § 135 Absatz 1 Nummer 2. § 134 Absatz 1 Satz 2 bleibt unberührt.
 
 > (+++ § 160: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
 ### § 161 — Form, Inhalt
 
-(1) Der Antrag ist schriftlich bei der Vergabekammer einzureichen und unverzüglich zu begründen. Er soll ein bestimmtes Begehren enthalten. Ein Antragsteller ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschäftsleitung im Geltungsbereich dieses Gesetzes hat einen Empfangsbevollmächtigten im Geltungsbereich dieses Gesetzes zu benennen.
+(1) Der Antrag ist schriftlich oder elektronisch bei der Vergabekammer einzureichen und zu begründen. Er soll ein bestimmtes Begehren enthalten. Ein Antragsteller ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschäftsleitung im Geltungsbereich dieses Gesetzes hat einen Empfangsbevollmächtigten im Geltungsbereich dieses Gesetzes zu benennen.
 
 (2) Die Begründung muss die Bezeichnung des Antragsgegners, eine Beschreibung der behaupteten Rechtsverletzung mit Sachverhaltsdarstellung und die Bezeichnung der verfügbaren Beweismittel enthalten sowie darlegen, dass die Rüge gegenüber dem Auftraggeber erfolgt ist; sie soll, soweit bekannt, die sonstigen Beteiligten benennen.
+
+(3) Ein elektronisches Dokument ist eingegangen, sobald es auf der für den Empfang bestimmten Einrichtung der Vergabekammer gespeichert ist. Dem Absender ist eine Bestätigung über den Zeitpunkt des Eingangs zu erteilen.
 
 > (+++ § 161: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
 ### § 162 — Verfahrensbeteiligte, Beiladung
 
-Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehmen, deren Interessen durch die Entscheidung schwerwiegend berührt werden und die deswegen von der Vergabekammer beigeladen worden sind. Die Entscheidung über die Beiladung ist unanfechtbar.
+Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehmen, deren Interessen durch die Entscheidung schwerwiegend berührt werden und die deswegen von der Vergabekammer beigeladen worden sind. Die Entscheidung über die Beiladung ergeht durch den Vorsitzenden oder den hauptamtlichen Beisitzer schriftlich oder elektronisch und ist unanfechtbar.
 
 > (+++ § 162: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3392,7 +4212,7 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 
 (1) Die Vergabekammer erforscht den Sachverhalt von Amts wegen. Sie kann sich dabei auf das beschränken, was von den Beteiligten vorgebracht wird oder ihr sonst bekannt sein muss. Zu einer umfassenden Rechtmäßigkeitskontrolle ist die Vergabekammer nicht verpflichtet. Sie achtet bei ihrer gesamten Tätigkeit darauf, dass der Ablauf des Vergabeverfahrens nicht unangemessen beeinträchtigt wird.
 
-(2) Die Vergabekammer prüft den Antrag darauf, ob er offensichtlich unzulässig oder unbegründet ist. Dabei berücksichtigt die Vergabekammer auch einen vorsorglich hinterlegten Schriftsatz (Schutzschrift) des Auftraggebers. Sofern der Antrag nicht offensichtlich unzulässig oder unbegründet ist, übermittelt die Vergabekammer dem Auftraggeber eine Kopie des Antrags und fordert bei ihm die Akten an, die das Vergabeverfahren dokumentieren (Vergabeakten). Der Auftraggeber hat die Vergabeakten der Kammer sofort zur Verfügung zu stellen. Die §§ 57 bis 59 Absatz 1 bis 4, § 59a Absatz 1 bis 3 und § 59b sowie § 61 gelten entsprechend.
+(2) Der Vorsitzende oder der hauptamtliche Beisitzer prüft den Antrag darauf, ob er offensichtlich unzulässig oder unbegründet ist. Dabei berücksichtigt er auch einen vorsorglich hinterlegten Schriftsatz (Schutzschrift) des Auftraggebers. Sofern der Antrag nicht offensichtlich unzulässig oder unbegründet ist, übermittelt der Vorsitzende oder der hauptamtliche Beisitzer dem Auftraggeber eine Kopie des Antrags schriftlich oder elektronisch und fordert beim Auftraggeber die Akten an, die das Vergabeverfahren dokumentieren (Vergabeakten). Der Auftraggeber hat die Vergabeakten der Kammer sofort nach den Vorgaben des Vorsitzenden oder hauptamtlichen Beisitzers soweit möglich als elektronische Kopie zur Verfügung zu stellen. Die §§ 57 bis 59 Absatz 1 bis 4, § 59a Absatz 1 bis 3 und die §§ 59b sowie 61 gelten entsprechend.
 
 > (+++ § 163: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3406,7 +4226,7 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 
 ### § 165 — Akteneinsicht
 
-(1) Die Beteiligten können die Akten bei der Vergabekammer einsehen und sich durch die Geschäftsstelle auf ihre Kosten Ausfertigungen, Auszüge oder Abschriften erteilen lassen.
+(1) Die Beteiligten können die Akten bei der Vergabekammer einsehen und sich durch die Geschäftsstelle auf ihre Kosten Ausfertigungen, Auszüge oder Abschriften erteilen lassen. Die Vergabekammer soll die Akteneinsicht elektronisch durch Übermittlung oder zum Abruf auf einem sicheren Übermittlungsweg gewähren.
 
 (2) Die Vergabekammer hat die Einsicht in die Unterlagen zu versagen, soweit dies aus wichtigen Gründen, insbesondere des Geheimschutzes oder zur Wahrung von Betriebs- oder Geschäftsgeheimnissen, geboten ist.
 
@@ -3418,15 +4238,19 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 
 ### § 166 — Mündliche Verhandlung
 
-(1) Die Vergabekammer entscheidet aufgrund einer mündlichen Verhandlung, die sich auf einen Termin beschränken soll. Alle Beteiligten haben Gelegenheit zur Stellungnahme. Mit Zustimmung der Beteiligten oder bei Unzulässigkeit oder bei offensichtlicher Unbegründetheit des Antrags kann nach Lage der Akten entschieden werden.
+(1) Die Vergabekammer entscheidet aufgrund einer mündlichen Verhandlung, die sich auf einen Termin beschränken soll. Alle Beteiligten haben Gelegenheit zur Stellungnahme. Mit Zustimmung der Beteiligten oder bei Unzulässigkeit oder bei offensichtlicher Unbegründetheit des Antrags kann nach Lage der Akten entschieden werden. Nach Lage der Akten kann auch entschieden werden, soweit dies der Beschleunigung dient und die Sache keine besonderen Schwierigkeiten in rechtlicher oder tatsächlicher Hinsicht aufweist.
 
 (2) Auch wenn die Beteiligten in dem Verhandlungstermin nicht erschienen oder nicht ordnungsgemäß vertreten sind, kann in der Sache verhandelt und entschieden werden.
+
+(3) Die Vergabekammer kann die mündliche Verhandlung auf Antrag oder von Amts wegen als Videoverhandlung durchführen, bei der die Verhandlung sowie etwaige Vernehmungen zeitgleich in Bild und Ton an den jeweiligen Aufenthaltsort der Beteiligten und der Mitglieder der Vergabekammer übertragen werden. Die Bild- und Tonübertragung kann auch nur für Teile der mündlichen Verhandlung, insbesondere Vernehmungen, oder für einzelne Beteiligte erfolgen. Absatz 2 sowie § 128a Absatz 6 Satz 1 der Zivilprozessordnung gelten entsprechend.
+
+(4) Entscheidungen nach Absatz 1 Satz 3 und 4 sowie Absatz 3 Satz 1 und 2 ergehen durch den Vorsitzenden oder den hauptamtlichen Beisitzer und sind unanfechtbar.
 
 > (+++ § 166: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
 ### § 167 — Beschleunigung
 
-(1) Die Vergabekammer trifft und begründet ihre Entscheidung schriftlich innerhalb einer Frist von fünf Wochen ab Eingang des Antrags. Bei besonderen tatsächlichen oder rechtlichen Schwierigkeiten kann der Vorsitzende im Ausnahmefall die Frist durch Mitteilung an die Beteiligten um den erforderlichen Zeitraum verlängern. Dieser Zeitraum soll nicht länger als zwei Wochen dauern. Er begründet diese Verfügung schriftlich.
+(1) Die Vergabekammer trifft und begründet ihre Entscheidung schriftlich oder elektronisch innerhalb einer Frist von fünf Wochen ab Eingang des Antrags. Bei besonderen tatsächlichen oder rechtlichen Schwierigkeiten kann der Vorsitzende oder der hauptamtliche Beisitzer im Ausnahmefall die Frist durch Mitteilung an die Beteiligten um den erforderlichen Zeitraum verlängern. Dieser Zeitraum soll nicht länger als zwei Wochen dauern. Der Vorsitzende oder der hauptamtliche Beisitzer begründet diese Verfügung schriftlich oder elektronisch.
 
 (2) Die Beteiligten haben an der Aufklärung des Sachverhalts mitzuwirken, wie es einem auf Förderung und raschen Abschluss des Verfahrens bedachten Vorgehen entspricht. Den Beteiligten können Fristen gesetzt werden, nach deren Ablauf weiterer Vortrag unbeachtet bleiben kann.
 
@@ -3444,7 +4268,7 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 
 ### § 169 — Aussetzung des Vergabeverfahrens
 
-(1) Informiert die Vergabekammer den Auftraggeber in Textform über den Antrag auf Nachprüfung, darf dieser vor einer Entscheidung der Vergabekammer und dem Ablauf der Beschwerdefrist nach § 172 Absatz 1 den Zuschlag nicht erteilen.
+(1) Informiert der Vorsitzende oder der hauptamtliche Beisitzer den Auftraggeber schriftlich oder elektronisch über den Antrag auf Nachprüfung, darf dieser vor Bekanntgabe der Entscheidung der Vergabekammer und dem Ablauf der Beschwerdefrist nach § 172 Absatz 1 den Zuschlag nicht erteilen. Im Falle des Obsiegens des Auftraggebers vor der Vergabekammer endet das Zuschlagsverbot bereits mit der Bekanntgabe der Entscheidung der Vergabekammer über den Antrag auf Nachprüfung.
 
 (2) Die Vergabekammer kann dem Auftraggeber auf seinen Antrag oder auf Antrag des Unternehmens, das nach § 134 vom Auftraggeber als das Unternehmen benannt ist, das den Zuschlag erhalten soll, gestatten, den Zuschlag nach Ablauf von zwei Wochen seit Bekanntgabe dieser Entscheidung zu erteilen, wenn unter Berücksichtigung aller möglicherweise geschädigten Interessen sowie des Interesses der Allgemeinheit an einem raschen Abschluss des Vergabeverfahrens die nachteiligen Folgen einer Verzögerung der Vergabe bis zum Abschluss der Nachprüfung die damit verbundenen Vorteile überwiegen. Bei der Abwägung ist das Interesse der Allgemeinheit an einer wirtschaftlichen Erfüllung der Aufgaben des Auftraggebers zu berücksichtigen; bei verteidigungs- oder sicherheitsspezifischen Aufträgen im Sinne des § 104 sind zusätzlich besondere Verteidigungs- und Sicherheitsinteressen zu berücksichtigen. Die besonderen Verteidigungs- und Sicherheitsinteressen überwiegen in der Regel, wenn der öffentliche Auftrag oder die Konzession im unmittelbaren Zusammenhang steht mit
 
@@ -3456,9 +4280,11 @@ Verfahrensbeteiligte sind der Antragsteller, der Auftraggeber und die Unternehme
 
 4. einer Bündnisverpflichtung.
 
+Die Vergabekammer berücksichtigt dabei auch die allgemeinen Aussichten des Antragstellers im Vergabeverfahren, den Auftrag oder die Konzession zu erhalten. Die Erfolgsaussichten des Nachprüfungsantrags müssen nicht in jedem Fall Gegenstand der Abwägung sein. Das Beschwerdegericht kann auf Antrag das Verbot des Zuschlags nach Absatz 1 wiederherstellen; § 168 Absatz 2 Satz 1 bleibt unberührt. Wenn die Vergabekammer den Zuschlag nicht gestattet, kann das Beschwerdegericht auf Antrag des Auftraggebers unter den Voraussetzungen der Sätze 1 bis 4 den sofortigen Zuschlag gestatten. Für das Verfahren vor dem Beschwerdegericht gilt § 176 Absatz 2 Satz 1 und 2 und Absatz 3 entsprechend. Eine sofortige Beschwerde nach § 171 Absatz 1 ist gegen Entscheidungen der Vergabekammer nach diesem Absatz nicht zulässig.
+
 (3) Sind Rechte des Antragstellers aus § 97 Absatz 6 im Vergabeverfahren auf andere Weise als durch den drohenden Zuschlag gefährdet, kann die Kammer auf besonderen Antrag mit weiteren vorläufigen Maßnahmen in das Vergabeverfahren eingreifen. Sie legt dabei den Beurteilungsmaßstab des Absatzes 2 Satz 1 zugrunde. Diese Entscheidung ist nicht selbständig anfechtbar. Die Vergabekammer kann die von ihr getroffenen weiteren vorläufigen Maßnahmen nach den Verwaltungsvollstreckungsgesetzen des Bundes und der Länder durchsetzen; die Maßnahmen sind sofort vollziehbar. § 86a Satz 2 gilt entsprechend.
 
-(4) Macht der Auftraggeber das Vorliegen der Voraussetzungen nach § 117 Nummer 1 bis 3 oder § 150 Nummer 1 oder 6 geltend, entfällt das Verbot des Zuschlags nach Absatz 1 fünf Werktage nach Zustellung eines entsprechenden Schriftsatzes an den Antragsteller; die Zustellung ist durch die Vergabekammer unverzüglich nach Eingang des Schriftsatzes vorzunehmen. Auf Antrag kann das Beschwerdegericht das Verbot des Zuschlags wiederherstellen. § 176 Absatz 1 Satz 1, Absatz 2 Satz 1 sowie Absatz 3 und 4 ist entsprechend anzuwenden.
+(4) Macht der Auftraggeber das Vorliegen der Voraussetzungen nach § 117 Nummer 1 bis 3 oder § 150 Nummer 1 oder 6 geltend, entfällt das Verbot des Zuschlags nach Absatz 1 fünf Werktage nach Zustellung eines entsprechenden Schriftsatzes an den Antragsteller; die Zustellung ist durch den Vorsitzenden oder den hauptamtlichen Beisitzer unverzüglich nach Eingang des Schriftsatzes zu veranlassen. Auf Antrag kann das Beschwerdegericht das Verbot des Zuschlags wiederherstellen. § 176 Absatz 1 Satz 1, Absatz 2 Satz 1 sowie Absatz 3 und 4 ist entsprechend anzuwenden.
 
 > (+++ § 169: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3480,6 +4306,8 @@ Soweit dieser Abschnitt Regelungen zum Verwaltungsverfahren enthält, darf hierv
 
 (4) Rechtssachen nach den Absätzen 1 und 2 können von den Landesregierungen durch Rechtsverordnung anderen Oberlandesgerichten oder dem Obersten Landesgericht zugewiesen werden. Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
+> (+++ § 171: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++) (+++ § 171 Abs. 3: Zur Anwendung vgl. § 11 Abs. 1 WRegG +++)
+
 ### § 172 — Frist, Form, Inhalt
 
 (1) Die sofortige Beschwerde ist binnen einer Notfrist von zwei Wochen, die mit der Zustellung der Entscheidung, im Fall des § 171 Absatz 2 mit dem Ablauf der Frist beginnt, schriftlich bei dem Beschwerdegericht einzulegen.
@@ -3494,23 +4322,15 @@ Soweit dieser Abschnitt Regelungen zum Verwaltungsverfahren enthält, darf hierv
 
 (4) Mit der Einlegung der Beschwerde sind die anderen Beteiligten des Verfahrens vor der Vergabekammer vom Beschwerdeführer durch Übermittlung einer Ausfertigung der Beschwerdeschrift zu unterrichten.
 
+(5) Die Vergabekammer übermittelt die Verfahrensakte einschließlich der Vergabeakte an das zuständige Oberlandesgericht schriftlich oder elektronisch. Die Übermittlung wird durch den Vorsitzenden oder den hauptamtlichen Beisitzer veranlasst.
+
 > (+++ § 172: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
 ### § 173 — Wirkung
 
-(1) Die sofortige Beschwerde hat aufschiebende Wirkung gegenüber der Entscheidung der Vergabekammer. Die aufschiebende Wirkung entfällt zwei Wochen nach Ablauf der Beschwerdefrist. Hat die Vergabekammer den Antrag auf Nachprüfung abgelehnt, so kann das Beschwerdegericht auf Antrag des Beschwerdeführers die aufschiebende Wirkung bis zur Entscheidung über die Beschwerde verlängern.
+(1) Hat die Vergabekammer den Antrag auf Nachprüfung abgelehnt, hat die sofortige Beschwerde keine aufschiebende Wirkung gegenüber der Entscheidung der Vergabekammer.
 
-(2) Das Gericht lehnt den Antrag nach Absatz 1 Satz 3 ab, wenn unter Berücksichtigung aller möglicherweise geschädigten Interessen die nachteiligen Folgen einer Verzögerung der Vergabe bis zur Entscheidung über die Beschwerde die damit verbundenen Vorteile überwiegen. Bei der Abwägung ist das Interesse der Allgemeinheit an einer wirtschaftlichen Erfüllung der Aufgaben des Auftraggebers zu berücksichtigen; bei verteidigungs- oder sicherheitsspezifischen Aufträgen im Sinne des § 104 sind zusätzlich besondere Verteidigungs- und Sicherheitsinteressen zu berücksichtigen. Die besonderen Verteidigungs- und Sicherheitsinteressen überwiegen in der Regel, wenn der öffentliche Auftrag oder die Konzession im unmittelbaren Zusammenhang steht mit
-
-1. einer Krise,
-
-2. einem mandatierten Einsatz der Bundeswehr,
-
-3. einer einsatzgleichen Verpflichtung der Bundeswehr oder
-
-4. einer Bündnisverpflichtung.
-
-(3) Hat die Vergabekammer dem Antrag auf Nachprüfung durch Untersagung des Zuschlags stattgegeben, so unterbleibt dieser, solange nicht das Beschwerdegericht die Entscheidung der Vergabekammer nach § 176 oder § 178 aufhebt.
+(2) Hat die Vergabekammer dem Antrag auf Nachprüfung durch Untersagung des Zuschlags stattgegeben, so unterbleibt dieser, solange nicht das Beschwerdegericht die Entscheidung der Vergabekammer nach § 176 oder § 178 aufhebt.
 
 > (+++ § 173: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3524,13 +4344,13 @@ An dem Verfahren vor dem Beschwerdegericht beteiligt sind die an dem Verfahren v
 
 (1) Vor dem Beschwerdegericht müssen sich die Beteiligten durch einen Rechtsanwalt als Bevollmächtigten vertreten lassen. Juristische Personen des öffentlichen Rechts können sich durch Beamte oder Angestellte mit Befähigung zum Richteramt vertreten lassen.
 
-(2) Die §§ 65, 69 bis 72 mit Ausnahme der Verweisung auf § 227 Absatz 3 der Zivilprozessordnung, § 75 Absatz 1 bis 3, § 76 Absatz 1 und 6, die §§ 165 und 167 Absatz 2 Satz 1 sind entsprechend anzuwenden.
+(2) Die §§ 65, 69 bis 72 mit Ausnahme der Verweisung auf § 227 Absatz 3 der Zivilprozessordnung, § 75 Absatz 1 bis 3, § 76 Absatz 1 und 6, die §§ 165 und 167 Absatz 2 Satz 1 sind entsprechend anzuwenden. Die mündliche Verhandlung kann als Videoverhandlung nach § 128a der Zivilprozessordnung durchgeführt werden.
 
 > (+++ § 175: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
 ### § 176 — Vorabentscheidung über den Zuschlag
 
-(1) Auf Antrag des Auftraggebers oder auf Antrag des Unternehmens, das nach § 134 vom Auftraggeber als das Unternehmen benannt ist, das den Zuschlag erhalten soll, kann das Gericht den weiteren Fortgang des Vergabeverfahrens und den Zuschlag gestatten, wenn unter Berücksichtigung aller möglicherweise geschädigten Interessen die nachteiligen Folgen einer Verzögerung der Vergabe bis zur Entscheidung über die Beschwerde die damit verbundenen Vorteile überwiegen. Bei der Abwägung ist das Interesse der Allgemeinheit an einer wirtschaftlichen Erfüllung der Aufgaben des Auftraggebers zu berücksichtigen; bei verteidigungs- oder sicherheitsspezifischen Aufträgen im Sinne des § 104 sind zusätzlich besondere Verteidigungs- und Sicherheitsinteressen zu berücksichtigen. Die besonderen Verteidigungs- und Sicherheitsinteressen überwiegen in der Regel, wenn der öffentliche Auftrag oder die Konzession im unmittelbaren Zusammenhang steht mit
+(1) Auf Antrag des Auftraggebers oder auf Antrag des Unternehmens, das nach § 134 vom Auftraggeber als das Unternehmen benannt ist, das den Zuschlag erhalten soll, kann das Gericht den weiteren Fortgang des Vergabeverfahrens und den Zuschlag gestatten, wenn unter Berücksichtigung aller möglicherweise geschädigten Interessen die vorteilhaften Folgen einer Verzögerung der Vergabe bis zur Entscheidung über die Beschwerde die damit verbundenen Nachteile nicht überwiegen. Bei der Abwägung ist das Interesse der Allgemeinheit an einer wirtschaftlichen Erfüllung der Aufgaben des Auftraggebers zu berücksichtigen; bei verteidigungs- oder sicherheitsspezifischen Aufträgen im Sinne des § 104 sind zusätzlich besondere Verteidigungs- und Sicherheitsinteressen zu berücksichtigen. Die besonderen Verteidigungs- und Sicherheitsinteressen überwiegen in der Regel, wenn der öffentliche Auftrag oder die Konzession im unmittelbaren Zusammenhang steht mit
 
 1. einer Krise,
 
@@ -3540,6 +4360,8 @@ An dem Verfahren vor dem Beschwerdegericht beteiligt sind die an dem Verfahren v
 
 4. einer Bündnisverpflichtung.
 
+Das Gericht berücksichtigt bei seiner Entscheidung vorrangig die Erfolgsaussichten der sofortigen Beschwerde, die allgemeinen Aussichten des Antragstellers im Vergabeverfahren, den öffentlichen Auftrag oder die Konzession zu erhalten, und das Interesse der Allgemeinheit an einem raschen Abschluss des Vergabeverfahrens.
+
 (2) Der Antrag ist schriftlich zu stellen und gleichzeitig zu begründen. Die zur Begründung des Antrags vorzutragenden Tatsachen sowie der Grund für die Eilbedürftigkeit sind glaubhaft zu machen. Bis zur Entscheidung über den Antrag kann das Verfahren über die Beschwerde ausgesetzt werden.
 
 (3) Die Entscheidung ist unverzüglich, längstens innerhalb von fünf Wochen nach Eingang des Antrags zu treffen und zu begründen; bei besonderen tatsächlichen oder rechtlichen Schwierigkeiten kann der Vorsitzende im Ausnahmefall die Frist durch begründete Mitteilung an die Beteiligten um den erforderlichen Zeitraum verlängern. Die Entscheidung kann ohne mündliche Verhandlung ergehen. Ihre Begründung erläutert Rechtmäßigkeit oder Rechtswidrigkeit des Vergabeverfahrens. § 175 ist anzuwenden.
@@ -3548,11 +4370,7 @@ An dem Verfahren vor dem Beschwerdegericht beteiligt sind die an dem Verfahren v
 
 > (+++ § 176: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
-### § 177 — Ende des Vergabeverfahrens nach Entscheidung des Beschwerdegerichts
-
-Ist der Auftraggeber mit einem Antrag nach § 176 vor dem Beschwerdegericht unterlegen, gilt das Vergabeverfahren nach Ablauf von zehn Tagen nach Zustellung der Entscheidung als beendet, wenn der Auftraggeber nicht die Maßnahmen zur Herstellung der Rechtmäßigkeit des Verfahrens ergreift, die sich aus der Entscheidung ergeben; das Verfahren darf nicht fortgeführt werden.
-
-> (+++ § 177: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
+### § 177 — (weggefallen)
 
 ### § 178 — Beschwerdeentscheidung
 
@@ -3564,7 +4382,7 @@ Hält das Gericht die Beschwerde für begründet, so hebt es die Entscheidung de
 
 (1) Wird wegen eines Verstoßes gegen Vergabevorschriften Schadensersatz begehrt und hat ein Verfahren vor der Vergabekammer stattgefunden, ist das ordentliche Gericht an die bestandskräftige Entscheidung der Vergabekammer und die Entscheidung des Oberlandesgerichts sowie gegebenenfalls des nach Absatz 2 angerufenen Bundesgerichtshofs über die Beschwerde gebunden.
 
-(2) Will ein Oberlandesgericht von einer Entscheidung eines anderen Oberlandesgerichts oder des Bundesgerichtshofs abweichen, so legt es die Sache dem Bundesgerichtshof vor. Der Bundesgerichtshof entscheidet anstelle des Oberlandesgerichts. Der Bundesgerichtshof kann sich auf die Entscheidung der Divergenzfrage beschränken und dem Beschwerdegericht die Entscheidung in der Hauptsache übertragen, wenn dies nach dem Sach- und Streitstand des Beschwerdeverfahrens angezeigt scheint. Die Vorlagepflicht gilt nicht im Verfahren nach § 173 Absatz 1 Satz 3 und nach § 176.
+(2) Will ein Oberlandesgericht von einer Entscheidung eines anderen Oberlandesgerichts oder des Bundesgerichtshofs abweichen, so legt es die Sache dem Bundesgerichtshof vor. Der Bundesgerichtshof entscheidet anstelle des Oberlandesgerichts. Der Bundesgerichtshof kann sich auf die Entscheidung der Divergenzfrage beschränken und dem Beschwerdegericht die Entscheidung in der Hauptsache übertragen, wenn dies nach dem Sach- und Streitstand des Beschwerdeverfahrens angezeigt scheint. Die Vorlagepflicht gilt nicht im Verfahren nach § 176.
 
 > (+++ § 179: Zur Anwendung vgl. § 41 Abs. 2 MessbG +++)
 
@@ -3634,19 +4452,37 @@ Die Vergabekammern und die Oberlandesgerichte unterrichten das Bundesministerium
 
 ### § 186 — Anwendungsbestimmung zu § 47k
 
-(1) Das Bundesministerium für Wirtschaft und Klimaschutz hat
+(1) Das Bundesministerium für Wirtschaft und Energie hat
 
 1. das Vorliegen der erforderlichen technischen Voraussetzungen für eine Übermittlung der abgegebenen Mengen nach § 47k Absatz 2 Satz 1 Nummer 2 in Verbindung mit der Rechtsverordnung nach § 47k Absatz 8 festzustellen und
 
 2. die Feststellung nach Nummer 1 im Bundesanzeiger bekannt zu machen.
 
-(2) § 47k Absatz 2 Satz 1 Nummer 2 ist nach Ablauf des Monats, der auf den Monat folgt, in dem die Bekanntmachung nach Absatz 1 Nummer 2 erfolgt, anzuwenden; dieser Tag ist vom Bundesministerium für Wirtschaft und Klimaschutz unverzüglich im Bundesanzeiger bekannt zu machen.
+(2) § 47k Absatz 2 Satz 1 Nummer 2 ist nach Ablauf des Monats, der auf den Monat folgt, in dem die Bekanntmachung nach Absatz 1 Nummer 2 erfolgt, anzuwenden; dieser Tag ist vom Bundesministerium für Wirtschaft und Energie unverzüglich im Bundesanzeiger bekannt zu machen.
+
+### § 186a — Fusionskontrolle im Krankenhausbereich
+
+(1) Für einen Zusammenschluss im Sinne des § 37, bei dem mindestens zwei Krankenhäuser im Sinne des § 107 Absatz 1 des Fünften Buches Sozialgesetzbuch oder einzelne medizinische Fachbereiche von mindestens zwei solchen Krankenhäusern ganz oder teilweise zusammengeschlossen werden, haben die Zusammenschlussbeteiligten bei Eröffnung des Geltungsbereichs der Zusammenschlusskontrolle bei der für die Krankenhausplanung zuständigen Behörde des Landes, in dem sich ein von dem Zusammenschluss betroffenes Krankenhaus oder ein von dem Zusammenschluss betroffener medizinischer Fachbereich eines am Zusammenschluss beteiligten Krankenhauses befindet, die Bestätigung zu beantragen, dass der Zusammenschluss dieser Krankenhäuser oder dieser einzelnen medizinischen Fachbereiche der am Zusammenschluss beteiligten Krankenhäuser zur Verbesserung der Krankenhausversorgung für erforderlich gehalten wird. Die von der für die Krankenhausplanung zuständige Landesbehörde auf Antrag nach Satz 1 erteilte Erforderlichkeitsbestätigung erstreckt sich nur auf Märkte, auf denen die vom Zusammenschluss betroffenen Krankenhäuser im Sinne des § 107 Absatz 1 des Fünften Buches Sozialgesetzbuch oder medizinischen Fachbereiche Leistungen im Sinne des § 39 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch erbringen. Sind mehrere Landesbehörden nach Satz 1 zuständig, entscheiden diese einvernehmlich mit einer gemeinsamen schriftlichen oder elektronischen Bestätigung.
+
+(2) Anträge auf Erteilung der Erforderlichkeitsbestätigung nach Absatz 1 Satz 1 sowie die Entscheidung über diese sind unverzüglich durch die für die Krankenhausplanung zuständige Landesbehörde auf ihrer Internetseite unter Nennung der Zusammenschlussbeteiligten bekanntzumachen. Die für die Krankenhausplanung zuständige Landesbehörde setzt sich mit dem Bundeskartellamt vor der Erteilung einer Erforderlichkeitsbestätigung ins Benehmen. Über den Antrag nach Absatz 1 Satz 1 darf nicht vor Ablauf von einem Monat nach dessen Bekanntmachung entschieden werden. Wird der Antrag nicht innerhalb von drei Monaten nach der Stellung des Antrags nach Absatz 1 Satz 1 beschieden, gilt er als abgelehnt. Die für die Krankenhausplanung zuständige Landesbehörde kann mit Zustimmung aller Zusammenschlussbeteiligten die in Satz 4 genannte Frist verlängern.
+
+(3) Die Anmeldung eines Zusammenschlusses nach Absatz 1 Satz 1 beim Bundeskartellamt nach § 39 ist nur dann zulässig und erforderlich,
+
+1. wenn der Antrag auf Erteilung einer Erforderlichkeitsbestätigung abgelehnt wurde oder gemäß Absatz 2 Satz 4 als abgelehnt gilt, oder
+
+2. in den Fällen, in denen die Erforderlichkeitsbestätigung erteilt wurde und das Zusammenschlussvorhaben nicht ausschließlich Märkte betrifft, auf denen Krankenhäuser im Sinne des § 107 Absatz 1 des Fünften Buches Sozialgesetzbuch oder medizinische Fachbereiche der am Zusammenschluss beteiligten Krankenhäuser in § 39 Absatz 1 Satz 1 des Fünften Buches genannte Leistungen erbringen.
+
+Im Fall eines Zusammenschlusses nach Satz 1 Nummer 2 bleibt der Teil des Zusammenschlusses, auf den sich die Erforderlichkeitsbestätigung nach Absatz 1 Satz 1 erstreckt, bei der Prüfung des Geltungsbereiches der Zusammenschlusskontrolle nach § 35 außer Betracht. Dieser Teil des Zusammenschlusses gilt nicht als Teil des nach § 39 anmeldepflichtigen Zusammenschlussvorhabens. Die in § 40 Absatz 1 Satz 1 genannte Frist beginnt nicht, bevor die Zusammenschlussbeteiligten dem Bundeskartellamt die Entscheidung der für die Krankenhausplanung zuständigen Landesbehörde über den Antrag nach Absatz 1 Satz 1 vorlegen oder nachweisen, dass die Erforderlichkeitsbestätigung beantragt und der in Absatz 2 Satz 4 genannte oder nach Absatz 2 Satz 5 verlängerte Zeitraum abgelaufen ist.
+
+(4) Die Monopolkommission nimmt gegenüber dem Bundesministerium für Wirtschaft und Energie nach dessen Aufforderung Stellung zu den Erfahrungen mit dieser Vorschrift. Das Bundesministerium für Wirtschaft und Energie berichtet auf Grundlage dieser Stellungnahme den gesetzgebenden Körperschaften spätestens nach Ablauf von fünf Jahren nach Inkrafttreten der Regelungen in den Absätzen 1 bis 3 über die Erfahrungen mit dieser Vorschrift. Für Datenanforderungen des Bundesministeriums für Wirtschaft und Energie und der Monopolkommission zwecks Abgabe der Stellungnahme nach Satz 1 oder Erstellung des Berichts nach Satz 2 gilt § 21 Absatz 3 Satz 8 des Krankenhausentgeltgesetzes entsprechend mit der Maßgabe, dass die ausgewählten Krankenhäuser von einem Zusammenschluss nach Absatz 1 Satz 1 betroffen sein müssen. Für die Abgabe der Stellungnahme nach Satz 1 oder die Erstellung des Berichts nach Satz 2 und zur Untersuchung der Auswirkungen dieser Vorschrift auf die Wettbewerbsverhältnisse und die Krankenhausversorgung können Daten aus der amtlichen Krankenhausstatistik zusammengeführt werden.
+
+(5) Diese Vorschrift ist nur anzuwenden auf Zusammenschlüsse, die bis zum 31. Dezember 2030 vollzogen werden.
 
 ### § 187 — Übergangs- und Schlussbestimmungen
 
 (1) § 29 ist nach dem 31. Dezember 2027 nicht mehr anzuwenden.
 
-(2) Vergabeverfahren, die vor dem 18. April 2016 begonnen haben, einschließlich der sich an diese anschließenden Nachprüfungsverfahren sowie am 18. April 2016 anhängige Nachprüfungsverfahren werden nach dem Recht zu Ende geführt, das zum Zeitpunkt der Einleitung des Verfahrens galt.
+(2) Vergabeverfahren, die vor dem 1. Juli 2026 begonnen haben, einschließlich der sich an diese anschließenden Nachprüfungsverfahren sowie am 1. Juli 2026 anhängige Nachprüfungsverfahren werden nach dem Recht zu Ende geführt, das zum Zeitpunkt der Einleitung des Verfahrens galt.
 
 (3) Mit Ausnahme von § 33c Absatz 5 sind die §§ 33a bis 33f nur auf Schadensersatzansprüche anwendbar, die nach dem 26. Dezember 2016 entstanden sind. § 33h ist auf nach dem 26. Dezember 2016 entstandene Ansprüche nach § 33 Absatz 1 oder § 33a Absatz 1 sowie auf vor dem 27. Dezember 2016 entstandene Unterlassungs-, Beseitigungs- und Schadensersatzansprüche wegen eines Verstoßes gegen eine Vorschrift im Sinne des § 33 Absatz 1 oder gegen eine Verfügung der Kartellbehörde anzuwenden, die am 9. Juni 2017 noch nicht verjährt waren. Der Beginn, die Hemmung, die Ablaufhemmung und der Neubeginn der Verjährung der Ansprüche, die vor dem 27. Dezember 2016 entstanden sind, bestimmen sich jedoch für die Zeit bis zum 8. Juni 2017 nach den bisher für diese Ansprüche jeweils geltenden Verjährungsvorschriften.
 
@@ -3670,25 +4506,23 @@ Die Vergabekammern und die Oberlandesgerichte unterrichten das Bundesministerium
 
 1. der Zusammenschluss eine standortübergreifende Konzentration von mehreren Krankenhäusern oder einzelnen Fachrichtungen mehrerer Krankenhäuser zum Gegenstand hat,
 
-2. dem Zusammenschluss keine anderen wettbewerbsrechtlichen Vorschriften entgegenstehen und dies das Land bei Antragstellung nach der Krankenhausstrukturfonds-Verordnung bestätigt hat,
+2. dem Zusammenschluss keine anderen wettbewerbsrechtlichen Vorschriften entgegenstehen und dies das Land bei Antragstellung nach der Krankenhausstrukturfonds-Verordnung oder der Krankenhaustransformationsfonds-Verordnung bestätigt hat,
 
-3. das Vorliegen der weiteren Voraussetzungen für eine Förderung nach § 12a Absatz 1 Satz 4 des Krankenhausfinanzierungsgesetzes in Verbindung mit § 11 Absatz 1 Nummer 2 der Krankenhausstrukturfonds-Verordnung oder nach § 12b Absatz 1 Satz 4 Nummer 1 des Krankenhausfinanzierungsgesetzes in einem Auszahlungsbescheid auf der Grundlage der Krankenhausstrukturfonds-Verordnung festgestellt wurde und
+3. das Vorliegen der weiteren Voraussetzungen für eine Förderung nach § 12a Absatz 1 Satz 4 des Krankenhausfinanzierungsgesetzes in Verbindung mit § 11 Absatz 1 Nummer 2 der Krankenhausstrukturfonds-Verordnung oder nach § 12b Absatz 1 Satz 3 Nummer 1 des Krankenhausfinanzierungsgesetzes in Verbindung mit einem Auszahlungsbescheid auf der Grundlage von § 5 Absatz 1 der Krankenhaustransformationsfonds-Verordnung festgestellt wurde und
 
 4. der Zusammenschluss bis zum 31. Dezember 2038 vollzogen wird.
 
-(10) Die §§ 35 bis 41 sind nicht anzuwenden auf einen Zusammenschluss im Krankenhausbereich, sofern
+Werden Zusammenschlüsse im Krankenhausbereich beim Bundeskartellamt nach § 39 Absatz 1 angemeldet, ist das Bundeskartellamt darüber zu informieren, inwieweit ein Antrag auf Förderung aus den Mitteln des Krankenhausstrukturfonds oder des Transformationsfonds gestellt wurde; ein Zusammenschluss im Sinne des Satzes 1 ist dem Bundeskartellamt nach Vollzug anzuzeigen. Für die Evaluierung dieser Regelung sind die §§ 32e und 21 Absatz 3 Satz 8 des Krankenhausentgeltgesetzes entsprechend anzuwenden. Für die Zwecke der Evaluierung und zur Untersuchung der Auswirkungen dieser Regelung auf die Wettbewerbsverhältnisse und die Versorgungsqualität können Daten aus der amtlichen Krankenhausstatistik zusammengeführt werden. Diese Regelung ist anzuwenden auf Zusammenschlüsse, die ab dem 1. Januar 2031 vollzogen werden.
 
-1. der Zusammenschluss eine standortübergreifende Konzentration von mehreren Krankenhäusern im Sinne des § 2 Nummer 1 des Krankenhausfinanzierungsgesetzes oder einzelnen Fachrichtungen solcher Krankenhäuser zum Gegenstand hat,
+(10) (weggefallen)
 
-2. die für die Krankenhausplanung zuständigen Landesbehörden der Bundesländer, in denen die am Zusammenschluss beteiligten Krankenhäuser oder einzelnen Fachrichtungen solcher Krankenhäuser belegen sind, – im Falle der Zuständigkeit mehrerer Landesbehörden einvernehmlich – schriftlich bestätigen, dass sie den Zusammenschluss zur Verbesserung der Krankenhausversorgung für erforderlich halten und dem Zusammenschluss nach vorliegenden Erkenntnissen keine anderen wettbewerbsrechtlichen Vorschriften entgegenstehen,
-
-3. der Zusammenschluss bis zum 31. Dezember 2030 vollzogen wird.
-
-(11) Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates im Hinblick auf das Abkommen zwischen dem Bundesministerium für Wirtschaft und Klimaschutz der Bundesrepublik Deutschland und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung der Schweizerischen Eidgenossenschaft über Zusammenarbeit und Koordinierung der Wettbewerbsbehörden, zu bestimmen, dass
+(11) Das Bundesministerium für Wirtschaft und Energie wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates im Hinblick auf das Abkommen zwischen dem Bundesministerium für Wirtschaft und Energie der Bundesrepublik Deutschland und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung der Schweizerischen Eidgenossenschaft über Zusammenarbeit und Koordinierung der Wettbewerbsbehörden, zu bestimmen, dass
 
 1. Informationen ausschließlich in kartellbehördlichen Verfahren und sich daran anschließenden Rechtsbehelfsverfahren sowie nur für die Zwecke, für die sie von der schweizerischen Wettbewerbsbehörde übermittelt wurden, verwendet werden dürfen und
 
 2. eine Pflicht zur Wahrung der Vertraulichkeit sowie ein Ausschluss der Offenlegung gegenüber anderen staatlichen Stellen sowie Dritten zu beachten ist,
+
+soweit sich die in dem Abkommen von der Bundesrepublik Deutschland übernommenen Verpflichtungen und gewährten Rechte im Rahmen der nach den §§ 50a bis 50f zulässigen zwischenbehördlichen Zusammenarbeit halten. Bestimmungen einer Rechtsverordnung nach Satz 1 sind erst ab dem Tag anzuwenden, ab dem das in Satz 1 bezeichnete Abkommen wirksam geworden ist. Das Bundesministerium für Wirtschaft und Energie gibt den Tag unter Angabe der Bezeichnung des Abkommens zwischen dem Bundesministerium für Wirtschaft und Energie der Bundesrepublik Deutschland und dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung der Schweizerischen Eidgenossenschaft über Zusammenarbeit und Koordinierung der Wettbewerbsbehörden und dessen Fundstelle im Bundesgesetzblatt bekannt.
 
 (12) Das Bundeskartellamt kann eine Verfügung nach § 32f Absatz 2 auch auf der Grundlage einer Sektoruntersuchung nach § 32e erlassen, die am 7. November 2023 bereits abgeschlossen war, wenn die Veröffentlichung des Abschlussberichts nach § 32e Absatz 4 zu diesem Zeitpunkt weniger als ein Jahr zurücklag. In den Fällen des Satzes 1 ist § 32f Absatz 7 mit der Maßgabe anzuwenden, dass die Frist am 7. November 2023 zu laufen beginnt.
 

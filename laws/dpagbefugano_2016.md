@@ -2,11 +2,13 @@
 
 **Abkürzung:** DPAGBefugAnO 2016
 **Ausfertigungsdatum:** 2015-11-12
-**Stand:** Ersetzt Anordnung 900-10-4-49 v. 27.9.2013 I 3752, 3899 (DPAGBefugAnO)
+**Hinweis:** AnO aufgeh. durch § 4 Abs. 2 iVm Abs. 1 AnO 900-10-4-60 v. 18.5.2026 I Nr. 154 (DPAGBefugAnO 2026); Ersetzt Anordnung 900-10-4-49 v. 27.9.2013 I 3752, 3899 (DPAGBefugAnO)
 
 ---
 
 ### Eingangsformel
+
+Nach § 3 Absatz 1 Satz 1 und § 3 Absatz 2 Satz 4 des Postpersonalrechtsgesetzes vom 14. September 1994 (BGBl. I S. 2325, 2353), von denen § 3 Absatz 1 Satz 1 zuletzt durch Artikel 1 Nummer 5 Buchstabe a Doppelbuchstabe aa des Gesetzes vom 28. Mai 2015 (BGBl. I S. 813) und § 3 Absatz 2 Satz 4 durch Artikel 223 Nummer 2 Buchstabe a der Verordnung vom 29. Oktober 2001 (BGBl. I S. 2785) geändert worden ist, ordnet das Bundesministerium der Finanzen nach Anhörung des Vorstands der Deutschen Post AG an:
 
 ### § 1 — Befugnisse von Dienstbehörden
 

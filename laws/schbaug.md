@@ -17,6 +17,8 @@
 
 2. In anderen Fällen der Gewährung eines Zuschusses können im Kalenderjahr der Hingabe des Zuschusses und in den elf folgenden Kalenderjahren bis zur vollen Absetzung des Zuschusses jeweils bis zu zehn vom Hundert des Zuschußbetrags wie Sonderausgaben abgesetzt werden. Nummer 1 letzter Satz gilt entsprechend.
 
+Geht das Recht auf Benutzung des Schutzraumes innerhalb von zwölf Jahren nach der Hingabe des Zuschusses auf einen anderen über, so kann der Rechtsnachfolger die Absetzungen nach den Nummern 1 oder 2 vornehmen, soweit der Zuschußgeber sie noch nicht geltend gemacht hat.
+
 (4) Die Vorschriften der Absätze 1 bis 3 gelten für Schutzräume, die nach dem 31. Dezember 1974 fertiggestellt worden sind und mit deren Herstellung vor dem 1. Januar 1992 begonnen worden ist. Als Beginn der Herstellung gilt bei Baumaßnahmen, für die eine Baugenehmigung erforderlich ist, der Zeitpunkt, in dem der Bauantrag gestellt wird.
 
 > (+++ § 7: Zur Anwendung im Beitrittsgebiet vgl. EStG § 57 Abs. 1 F. ab 1990-09-23 +++)

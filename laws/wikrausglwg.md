@@ -1,5 +1,4 @@
-# Gesetz zum Ausgleich unterschiedlicher Wirtschaftskraft und zur Förderung
-des wirtschaftlichen Wachstums in den neuen Ländern
+# Gesetz zum Ausgleich unterschiedlicher Wirtschaftskraft und zur Förderung des wirtschaftlichen Wachstums in den neuen Ländern
 
 **Abkürzung:** WiKrAusglWG
 **Ausfertigungsdatum:** 1993-06-23
@@ -13,6 +12,18 @@ Zum Ausgleich unterschiedlicher Wirtschaftskraft und zur Förderung des wirtscha
 
 ### § 2
 
+(1) Von dem Jahresbetrag der Finanzhilfen erhalten die Länder
+
+| Berlin | 1.255.000.000 DM, |
+| --- | --- |
+| Brandenburg | 936.000.000 DM, |
+| Mecklenburg-Vorpommern | 697.000.000 DM, |
+| Sachsen | 1.725.000.000 DM, |
+| Sachsen-Anhalt | 1.041.000.000 DM, |
+| Thüringen | 946.000.000 DM. |
+
+Der den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen nach Satz 1 zustehende Jahresbetrag kann durch bis zum 1. Dezember des der Auszahlung vorausgehenden Jahres, erstmals für das Jahr 1998, abzugebende schriftliche Erklärung des jeweiligen Landes gegenüber dem Bundesministerium der Finanzen jeweils um bis zu 34.936.056 Deutsche Mark abgesenkt werden.
+
 (2) Die Finanzhilfen nach dem in Artikel 14 des Gesetzes zur Sicherung und Strukturverbesserung der gesetzlichen Krankenversicherung vom 21. Dezember 1992 (BGBl. I S. 2266) vereinbarten Krankenhausinvestitionsprogramm sind Bestandteil der Finanzhilfen nach § 1.
 
 (3) Von den Mitteln nach Absatz 1 stellen die Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen den Gemeinden für die Grunderneuerung von Straßenbrücken über Schienenwege der ehemaligen Deutschen Reichsbahn in den Jahren 1990 bis 2001 jährlich 10 Millionen Deutsche Mark zur Verfügung.
@@ -21,7 +32,19 @@ Zum Ausgleich unterschiedlicher Wirtschaftskraft und zur Förderung des wirtscha
 
 Durch die Finanzhilfen werden zum Ausgleich unterschiedlicher Wirtschaftskraft und zur Förderung des wirtschaftlichen Wachstums folgende strukturverbessernde Investitionen gefördert:
 
-1. Maßnahmen zur Verbesserung der wirtschaftlichen Infrastruktur, insbesondere in folgenden Bereichen:a)für die wirtschaftliche Entwicklung bedeutsame Umweltschutzmaßnahmen; b)Energieversorgung; c)Trinkwasserversorgung; d)Verkehr; e)Erschließung und Sanierung von Industrie- und Gewerbeflächen; f)Fremdenverkehr; für die wirtschaftliche Entwicklung bedeutsame Umweltschutzmaßnahmen; Energieversorgung; Trinkwasserversorgung; Verkehr; Erschließung und Sanierung von Industrie- und Gewerbeflächen; Fremdenverkehr;
+1. Maßnahmen zur Verbesserung der wirtschaftlichen Infrastruktur, insbesondere in folgenden Bereichen:
+
+a) für die wirtschaftliche Entwicklung bedeutsame Umweltschutzmaßnahmen;
+
+b) Energieversorgung;
+
+c) Trinkwasserversorgung;
+
+d) Verkehr;
+
+e) Erschließung und Sanierung von Industrie- und Gewerbeflächen;
+
+f) Fremdenverkehr;
 
 2. Maßnahmen zur Förderung des Wohnungsbaus, insbesondere zur Modernisierung und Instandsetzung, einschließlich des Studentenwohnraumbaus;
 

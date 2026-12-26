@@ -84,6 +84,8 @@ Das Stipendium endet mit Ablauf des Monats, in dem der Stipendiat oder die Stipe
 
 4. exmatrikuliert wird.
 
+Wechselt der Stipendiat oder die Stipendiatin während des Bewilligungszeitraums die Hochschule, endet das Stipendium mit Ablauf des Semesters, für welches das Stipendium nach § 6 Absatz 3 oder 4 fortgezahlt wird.
+
 ### § 9 — Widerruf
 
 Die Bewilligung des Stipendiums soll mit mindestens sechswöchiger Frist zum Ende eines Kalendermonats widerrufen werden, wenn der Stipendiat oder die Stipendiatin der Pflicht nach § 10 Absatz 2 und 3 nicht nachgekommen ist oder entgegen § 4 Absatz 2 eine weitere Förderung erhält oder die Hochschule bei der Prüfung feststellt, dass die Eignungs- und Leistungsvoraussetzungen für das Stipendium nicht mehr fortbestehen. Ein rückwirkender Widerruf der Bewilligung ist insbesondere im Fall der Doppelförderung möglich.

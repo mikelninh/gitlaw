@@ -2,7 +2,8 @@
 
 **Abkürzung:** RPflG 1969
 **Ausfertigungsdatum:** 1969-11-05
-**Stand:** Neugefasst durch Bek. v. 14.4.2013 I 778, 2014 I 46;
+**Stand:** zuletzt geändert durch Art. 6 G v. 19.6.2024 I Nr. 206
+**Hinweis:** Neugefasst durch Bek. v. 14.4.2013 I 778, 2014 I 46;
 
 ---
 
@@ -32,13 +33,79 @@ Der Rechtspfleger nimmt die ihm durch dieses Gesetz übertragenen Aufgaben der R
 
 Dem Rechtspfleger werden folgende Geschäfte übertragen:
 
-1. in vollem Umfange die nach den gesetzlichen Vorschriften vom Richter wahrzunehmenden Geschäfte des Amtsgerichts in a)Vereinssachen nach den §§ 29, 37, 55 bis 79 des Bürgerlichen Gesetzbuchs sowie nach Buch 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,b)den weiteren Angelegenheiten der freiwilligen Gerichtsbarkeit nach § 410 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie den Verfahren nach § 84 Absatz 2, § 189 des Versicherungsvertragsgesetzes,c)Aufgebotsverfahren nach Buch 8 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,d)Pachtkreditsachen im Sinne des Pachtkreditgesetzes,e)(weggefallen)f)Urkundssachen einschließlich der Entgegennahme der Erklärung,g)Verschollenheitssachen,h)Grundbuchsachen, Schiffsregister- und Schiffsbauregistersachen sowie Sachen des Registers für Pfandrechte an Luftfahrzeugen,i)Verfahren nach dem Gesetz über die Zwangsversteigerung und die Zwangsverwaltung,k)Verteilungsverfahren, die außerhalb der Zwangsvollstreckung nach den Vorschriften der Zivilprozessordnung über das Verteilungsverfahren durchzuführen sind,l)Verteilungsverfahren, die außerhalb der Zwangsversteigerung nach den für die Verteilung des Erlöses im Falle der Zwangsversteigerung geltenden Vorschriften durchzuführen sind,m)Verteilungsverfahren nach § 75 Absatz 2 des Flurbereinigungsgesetzes, § 54 Absatz 3 des Landbeschaffungsgesetzes, § 119 Absatz 3 des Baugesetzbuchs und § 94 Absatz 4 des Bundesberggesetzes,n)Gesellschafts-, Genossenschafts- und Partnerschaftsregistersachen nach § 374 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit; Vereinssachen nach den §§ 29, 37, 55 bis 79 des Bürgerlichen Gesetzbuchs sowie nach Buch 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, den weiteren Angelegenheiten der freiwilligen Gerichtsbarkeit nach § 410 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie den Verfahren nach § 84 Absatz 2, § 189 des Versicherungsvertragsgesetzes, Aufgebotsverfahren nach Buch 8 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, Pachtkreditsachen im Sinne des Pachtkreditgesetzes, (weggefallen) Urkundssachen einschließlich der Entgegennahme der Erklärung, Verschollenheitssachen, Grundbuchsachen, Schiffsregister- und Schiffsbauregistersachen sowie Sachen des Registers für Pfandrechte an Luftfahrzeugen, Verfahren nach dem Gesetz über die Zwangsversteigerung und die Zwangsverwaltung, Verteilungsverfahren, die außerhalb der Zwangsvollstreckung nach den Vorschriften der Zivilprozessordnung über das Verteilungsverfahren durchzuführen sind, Verteilungsverfahren, die außerhalb der Zwangsversteigerung nach den für die Verteilung des Erlöses im Falle der Zwangsversteigerung geltenden Vorschriften durchzuführen sind, Verteilungsverfahren nach § 75 Absatz 2 des Flurbereinigungsgesetzes, § 54 Absatz 3 des Landbeschaffungsgesetzes, § 119 Absatz 3 des Baugesetzbuchs und § 94 Absatz 4 des Bundesberggesetzes, Gesellschafts-, Genossenschafts- und Partnerschaftsregistersachen nach § 374 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit;
+1. in vollem Umfange die nach den gesetzlichen Vorschriften vom Richter wahrzunehmenden Geschäfte des Amtsgerichts in
 
-2. vorbehaltlich der in den §§ 14 bis 19b dieses Gesetzes aufgeführten Ausnahmen die nach den gesetzlichen Vorschriften vom Richter wahrzunehmenden Geschäfte des Amtsgerichts in a)Kindschaftssachen und Adoptionssachen sowie entsprechenden Lebenspartnerschaftssachen nach den §§ 151, 186 und 269 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,b)Betreuungssachen sowie betreuungsgerichtlichen Zuweisungssachen nach den §§ 271 und 340 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,c)Nachlass- und Teilungssachen nach § 342 Absatz 1 und 2 Nummer 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,d)Handelsregistersachen sowie unternehmensrechtlichen Verfahren nach den §§ 374 und 375 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,e)Verfahren nach der Insolvenzordnung,f)(weggefallen)g)Verfahren nach der Verordnung (EG) Nr. 1346/2000 des Rates vom 29. Mai 2000 über Insolvenzverfahren (ABl. L 160 vom 30.6.2000, S. 1; L 350 vom 6.12.2014, S. 15), die zuletzt durch die Durchführungsverordnung (EU) 2016/1792 (ABl. L 274 vom 11.10.2016, S. 35) geändert worden ist, Verfahren nach der Verordnung (EU) 2015/848 des Europäischen Parlaments und des Rates vom 20. Mai 2015 über Insolvenzverfahren (ABl. L 141 vom 5.6.2015, S. 19; L 349 vom 21.12.2016, S. 6), die zuletzt durch die Verordnung (EU) 2017/353 (ABl. L 57 vom 3.3.2017, S. 19) geändert worden ist, Verfahren nach den Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung sowie Verfahren nach dem Ausführungsgesetz zum deutsch-österreichischen Konkursvertrag vom 8. März 1985 (BGBl. I S. 535),h)Verfahren nach der Schifffahrtsrechtlichen Verteilungsordnung,i)Verfahren nach § 33 des Internationalen Erbrechtsverfahrensgesetzes vom 29. Juni 2015 (BGBl. I S. 1042) über die Ausstellung, Berichtigung, Änderung oder den Widerruf eines Europäischen Nachlasszeugnisses, über die Erteilung einer beglaubigten Abschrift eines Europäischen Nachlasszeugnisses oder die Verlängerung der Gültigkeitsfrist einer beglaubigten Abschrift sowie über die Aussetzung der Wirkungen eines Europäischen Nachlasszeugnisses; Kindschaftssachen und Adoptionssachen sowie entsprechenden Lebenspartnerschaftssachen nach den §§ 151, 186 und 269 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, Betreuungssachen sowie betreuungsgerichtlichen Zuweisungssachen nach den §§ 271 und 340 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, Nachlass- und Teilungssachen nach § 342 Absatz 1 und 2 Nummer 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, Handelsregistersachen sowie unternehmensrechtlichen Verfahren nach den §§ 374 und 375 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, Verfahren nach der Insolvenzordnung, (weggefallen) Verfahren nach der Verordnung (EG) Nr. 1346/2000 des Rates vom 29. Mai 2000 über Insolvenzverfahren (ABl. L 160 vom 30.6.2000, S. 1; L 350 vom 6.12.2014, S. 15), die zuletzt durch die Durchführungsverordnung (EU) 2016/1792 (ABl. L 274 vom 11.10.2016, S. 35) geändert worden ist, Verfahren nach der Verordnung (EU) 2015/848 des Europäischen Parlaments und des Rates vom 20. Mai 2015 über Insolvenzverfahren (ABl. L 141 vom 5.6.2015, S. 19; L 349 vom 21.12.2016, S. 6), die zuletzt durch die Verordnung (EU) 2017/353 (ABl. L 57 vom 3.3.2017, S. 19) geändert worden ist, Verfahren nach den Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung sowie Verfahren nach dem Ausführungsgesetz zum deutsch-österreichischen Konkursvertrag vom 8. März 1985 (BGBl. I S. 535), Verfahren nach der Schifffahrtsrechtlichen Verteilungsordnung, Verfahren nach § 33 des Internationalen Erbrechtsverfahrensgesetzes vom 29. Juni 2015 (BGBl. I S. 1042) über die Ausstellung, Berichtigung, Änderung oder den Widerruf eines Europäischen Nachlasszeugnisses, über die Erteilung einer beglaubigten Abschrift eines Europäischen Nachlasszeugnisses oder die Verlängerung der Gültigkeitsfrist einer beglaubigten Abschrift sowie über die Aussetzung der Wirkungen eines Europäischen Nachlasszeugnisses;
+a) Vereinssachen nach den §§ 29, 37, 55 bis 79 des Bürgerlichen Gesetzbuchs sowie nach Buch 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
 
-3. die in den §§ 20 bis 24a, 25 und 25a dieses Gesetzes einzeln aufgeführten Geschäfte a)in Verfahren nach der Zivilprozessordnung,b)in Festsetzungsverfahren,c)des Gerichts in Straf- und Bußgeldverfahren,d)in Verfahren vor dem Bundespatentgericht,e)auf dem Gebiet der Aufnahme von Erklärungen,f)auf dem Gebiet der Beratungshilfe,g)auf dem Gebiet der Familiensachen,h)in Verfahren über die Verfahrenskostenhilfe nach dem Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit; in Verfahren nach der Zivilprozessordnung, in Festsetzungsverfahren, des Gerichts in Straf- und Bußgeldverfahren, in Verfahren vor dem Bundespatentgericht, auf dem Gebiet der Aufnahme von Erklärungen, auf dem Gebiet der Beratungshilfe, auf dem Gebiet der Familiensachen, in Verfahren über die Verfahrenskostenhilfe nach dem Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit;
+b) den weiteren Angelegenheiten der freiwilligen Gerichtsbarkeit nach § 410 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit sowie den Verfahren nach § 84 Absatz 2, § 189 des Versicherungsvertragsgesetzes,
 
-4. die in den §§ 29 und 31 dieses Gesetzes einzeln aufgeführten Geschäfte a)im internationalen Rechtsverkehr,b)(weggefallen)c)der Staatsanwaltschaft im Strafverfahren und der Vollstreckung in Straf- und Bußgeldsachen sowie von Ordnungs- und Zwangsmitteln. im internationalen Rechtsverkehr, (weggefallen) der Staatsanwaltschaft im Strafverfahren und der Vollstreckung in Straf- und Bußgeldsachen sowie von Ordnungs- und Zwangsmitteln.
+c) Aufgebotsverfahren nach Buch 8 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+d) Pachtkreditsachen im Sinne des Pachtkreditgesetzes,
+
+e) (weggefallen)
+
+f) Urkundssachen einschließlich der Entgegennahme der Erklärung,
+
+g) Verschollenheitssachen,
+
+h) Grundbuchsachen, Schiffsregister- und Schiffsbauregistersachen sowie Sachen des Registers für Pfandrechte an Luftfahrzeugen,
+
+i) Verfahren nach dem Gesetz über die Zwangsversteigerung und die Zwangsverwaltung,
+
+k) Verteilungsverfahren, die außerhalb der Zwangsvollstreckung nach den Vorschriften der Zivilprozessordnung über das Verteilungsverfahren durchzuführen sind,
+
+l) Verteilungsverfahren, die außerhalb der Zwangsversteigerung nach den für die Verteilung des Erlöses im Falle der Zwangsversteigerung geltenden Vorschriften durchzuführen sind,
+
+m) Verteilungsverfahren nach § 75 Absatz 2 des Flurbereinigungsgesetzes, § 54 Absatz 3 des Landbeschaffungsgesetzes, § 119 Absatz 3 des Baugesetzbuchs und § 94 Absatz 4 des Bundesberggesetzes,
+
+n) Gesellschafts-, Genossenschafts- und Partnerschaftsregistersachen nach § 374 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit;
+
+2. vorbehaltlich der in den §§ 14 bis 19b dieses Gesetzes aufgeführten Ausnahmen die nach den gesetzlichen Vorschriften vom Richter wahrzunehmenden Geschäfte des Amtsgerichts in
+
+a) Kindschaftssachen und Adoptionssachen sowie entsprechenden Lebenspartnerschaftssachen nach den §§ 151, 186 und 269 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+b) Betreuungssachen sowie betreuungsgerichtlichen Zuweisungssachen nach den §§ 271 und 340 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+c) Nachlass- und Teilungssachen nach § 342 Absatz 1 und 2 Nummer 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+d) Handelsregistersachen sowie unternehmensrechtlichen Verfahren nach den §§ 374 und 375 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+e) Verfahren nach der Insolvenzordnung,
+
+f) (weggefallen)
+
+g) Verfahren nach der Verordnung (EG) Nr. 1346/2000 des Rates vom 29. Mai 2000 über Insolvenzverfahren (ABl. L 160 vom 30.6.2000, S. 1; L 350 vom 6.12.2014, S. 15), die zuletzt durch die Durchführungsverordnung (EU) 2016/1792 (ABl. L 274 vom 11.10.2016, S. 35) geändert worden ist, Verfahren nach der Verordnung (EU) 2015/848 des Europäischen Parlaments und des Rates vom 20. Mai 2015 über Insolvenzverfahren (ABl. L 141 vom 5.6.2015, S. 19; L 349 vom 21.12.2016, S. 6), die zuletzt durch die Verordnung (EU) 2017/353 (ABl. L 57 vom 3.3.2017, S. 19) geändert worden ist, Verfahren nach den Artikeln 102 und 102c des Einführungsgesetzes zur Insolvenzordnung sowie Verfahren nach dem Ausführungsgesetz zum deutsch-österreichischen Konkursvertrag vom 8. März 1985 (BGBl. I S. 535),
+
+h) Verfahren nach der Schifffahrtsrechtlichen Verteilungsordnung,
+
+i) Verfahren nach § 33 des Internationalen Erbrechtsverfahrensgesetzes vom 29. Juni 2015 (BGBl. I S. 1042) über die Ausstellung, Berichtigung, Änderung oder den Widerruf eines Europäischen Nachlasszeugnisses, über die Erteilung einer beglaubigten Abschrift eines Europäischen Nachlasszeugnisses oder die Verlängerung der Gültigkeitsfrist einer beglaubigten Abschrift sowie über die Aussetzung der Wirkungen eines Europäischen Nachlasszeugnisses;
+
+3. die in den §§ 20 bis 24a, 25 und 25a dieses Gesetzes einzeln aufgeführten Geschäfte
+
+a) in Verfahren nach der Zivilprozessordnung,
+
+b) in Festsetzungsverfahren,
+
+c) des Gerichts in Straf- und Bußgeldverfahren,
+
+d) in Verfahren vor dem Bundespatentgericht,
+
+e) auf dem Gebiet der Aufnahme von Erklärungen,
+
+f) auf dem Gebiet der Beratungshilfe,
+
+g) auf dem Gebiet der Familiensachen,
+
+h) in Verfahren über die Verfahrenskostenhilfe nach dem Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit;
+
+4. die in den §§ 29 und 31 dieses Gesetzes einzeln aufgeführten Geschäfte
+
+a) im internationalen Rechtsverkehr,
+
+b) (weggefallen)
+
+c) der Staatsanwaltschaft im Strafverfahren und der Vollstreckung in Straf- und Bußgeldsachen sowie von Ordnungs- und Zwangsmitteln.
 
 ### § 4 — Umfang der Übertragung
 
@@ -48,7 +115,15 @@ Dem Rechtspfleger werden folgende Geschäfte übertragen:
 
 1. eine Beeidigung anzuordnen oder einen Eid abzunehmen,
 
-2. Freiheitsentziehungen anzudrohen oder anzuordnen, sofern es sich nicht um Maßnahmen zur Vollstreckung a)einer Freiheitsstrafe nach § 457 der Strafprozessordnung oder einer Ordnungshaft nach § 890 der Zivilprozessordnung,b)einer Maßregel der Besserung und Sicherung nach § 463 der Strafprozessordnung oderc)der Erzwingungshaft nach § 97 des Gesetzes über Ordnungswidrigkeitenhandelt. einer Freiheitsstrafe nach § 457 der Strafprozessordnung oder einer Ordnungshaft nach § 890 der Zivilprozessordnung, einer Maßregel der Besserung und Sicherung nach § 463 der Strafprozessordnung oder der Erzwingungshaft nach § 97 des Gesetzes über Ordnungswidrigkeiten
+2. Freiheitsentziehungen anzudrohen oder anzuordnen, sofern es sich nicht um Maßnahmen zur Vollstreckung
+
+a) einer Freiheitsstrafe nach § 457 der Strafprozessordnung oder einer Ordnungshaft nach § 890 der Zivilprozessordnung,
+
+b) einer Maßregel der Besserung und Sicherung nach § 463 der Strafprozessordnung oder
+
+c) der Erzwingungshaft nach § 97 des Gesetzes über Ordnungswidrigkeiten
+
+handelt.
 
 (3) Hält der Rechtspfleger Maßnahmen für geboten, zu denen er nach Absatz 2 Nummer 1 und 2 nicht befugt ist, so legt er deswegen die Sache dem Richter zur Entscheidung vor.
 
@@ -138,7 +213,13 @@ Im Schriftverkehr und bei der Aufnahme von Urkunden in übertragenen Angelegenhe
 
 11. die religiöse Kindererziehung betreffenden Maßnahmen nach den §§ 2, 3 und 7 des Gesetzes über die religiöse Kindererziehung;
 
-12. die Ersetzung der Zustimmung a)eines Sorgeberechtigten zu einem Rechtsgeschäft,b)eines gesetzlichen Vertreters zu der Sorgeerklärung eines beschränkt geschäftsfähigen Elternteils nach § 1626c Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs,c)des gesetzlichen Vertreters nach § 3 Absatz 1 Satz 2 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag; eines Sorgeberechtigten zu einem Rechtsgeschäft, eines gesetzlichen Vertreters zu der Sorgeerklärung eines beschränkt geschäftsfähigen Elternteils nach § 1626c Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs, des gesetzlichen Vertreters nach § 3 Absatz 1 Satz 2 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag;
+12. die Ersetzung der Zustimmung
+
+a) eines Sorgeberechtigten zu einem Rechtsgeschäft,
+
+b) eines gesetzlichen Vertreters zu der Sorgeerklärung eines beschränkt geschäftsfähigen Elternteils nach § 1626c Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs,
+
+c) des gesetzlichen Vertreters nach § 3 Absatz 1 Satz 2 des Gesetzes über die Selbstbestimmung in Bezug auf den Geschlechtseintrag;
 
 13. die im Jugendgerichtsgesetz genannten Verrichtungen mit Ausnahme der Bestellung eines Pflegers nach § 67 Absatz 4 Satz 3 des Jugendgerichtsgesetzes;
 
@@ -206,13 +287,35 @@ Im Schriftverkehr und bei der Aufnahme von Urkunden in übertragenen Angelegenhe
 
 3. die Erteilung eines Zeugnisses nach den §§ 36 und 37 der Grundbuchordnung oder den §§ 42 und 74 der Schiffsregisterordnung.
 
+Der Rechtspfleger ist an die ihm mitgeteilte Auffassung des Richters gebunden.
+
 ### § 17 — Registersachen und unternehmensrechtliche Verfahren
 
 In Handelsregistersachen sowie in unternehmensrechtlichen Verfahren nach dem Buch 5 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit bleiben dem Richter vorbehalten
 
-1. bei Aktiengesellschaften, Kommanditgesellschaften auf Aktien, Gesellschaften mit beschränkter Haftung und Versicherungsvereinen auf Gegenseitigkeit folgende Verfügungen beim Gericht des Sitzes und, wenn es sich um eine Gesellschaft mit Sitz im Ausland handelt, beim Gericht der Zweigniederlassung: a)auf erste Eintragung,b)auf Eintragung von Satzungsänderungen, die nicht nur die Fassung betreffen,c)auf Eintragung der Eingliederung oder der Umwandlung,d)auf Eintragung des Bestehens, der Änderung oder der Beendigung eines Unternehmensvertrages,e)auf Löschung im Handelsregister nach den §§ 394, 395, 397 und 398 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit und nach § 6 Absatz 4 Satz 1 des Versicherungsaufsichtsgesetzes,f)Beschlüsse nach § 399 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit; auf erste Eintragung, auf Eintragung von Satzungsänderungen, die nicht nur die Fassung betreffen, auf Eintragung der Eingliederung oder der Umwandlung, auf Eintragung des Bestehens, der Änderung oder der Beendigung eines Unternehmensvertrages, auf Löschung im Handelsregister nach den §§ 394, 395, 397 und 398 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit und nach § 6 Absatz 4 Satz 1 des Versicherungsaufsichtsgesetzes, Beschlüsse nach § 399 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit;
+1. bei Aktiengesellschaften, Kommanditgesellschaften auf Aktien, Gesellschaften mit beschränkter Haftung und Versicherungsvereinen auf Gegenseitigkeit folgende Verfügungen beim Gericht des Sitzes und, wenn es sich um eine Gesellschaft mit Sitz im Ausland handelt, beim Gericht der Zweigniederlassung:
 
-2. die nach § 375 Nummer 1 bis 6, 9 bis 14 und 16 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit zu erledigenden Geschäfte mit Ausnahme der in a)§ 145 Absatz 1 und § 152 Absatz 1 des Handelsgesetzbuchs,b)§ 264 Absatz 2, § 273 Absatz 4 und § 290 Absatz 3 des Aktiengesetzes,c)§ 66 Absatz 2, 3 und 5 sowie § 74 Absatz 2 und 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung,geregelten Geschäfte. § 145 Absatz 1 und § 152 Absatz 1 des Handelsgesetzbuchs, § 264 Absatz 2, § 273 Absatz 4 und § 290 Absatz 3 des Aktiengesetzes, § 66 Absatz 2, 3 und 5 sowie § 74 Absatz 2 und 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung,
+a) auf erste Eintragung,
+
+b) auf Eintragung von Satzungsänderungen, die nicht nur die Fassung betreffen,
+
+c) auf Eintragung der Eingliederung oder der Umwandlung,
+
+d) auf Eintragung des Bestehens, der Änderung oder der Beendigung eines Unternehmensvertrages,
+
+e) auf Löschung im Handelsregister nach den §§ 394, 395, 397 und 398 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit und nach § 6 Absatz 4 Satz 1 des Versicherungsaufsichtsgesetzes,
+
+f) Beschlüsse nach § 399 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit;
+
+2. die nach § 375 Nummer 1 bis 6, 9 bis 14 und 16 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit zu erledigenden Geschäfte mit Ausnahme der in
+
+a) § 145 Absatz 1 und § 152 Absatz 1 des Handelsgesetzbuchs,
+
+b) § 264 Absatz 2, § 273 Absatz 4 und § 290 Absatz 3 des Aktiengesetzes,
+
+c) § 66 Absatz 2, 3 und 5 sowie § 74 Absatz 2 und 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung,
+
+geregelten Geschäfte.
 
 ### § 18 — Insolvenzverfahren
 
@@ -249,6 +352,8 @@ In Handelsregistersachen sowie in unternehmensrechtlichen Verfahren nach dem Buc
 5. die Geschäfte nach § 16 Absatz 1 Nummer 6 und 7 sowie Absatz 2;
 
 6. die Geschäfte nach § 17 Nummer 1, soweit sie nicht die Prüfung und Entscheidung nach § 316 Absatz 3, gegebenenfalls in Verbindung mit § 329 Satz 1, und § 343 Absatz 3 des Umwandlungsgesetzes betreffen.
+
+Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
 (2) In der Verordnung nach Absatz 1 ist vorzusehen, dass der Rechtspfleger das Verfahren dem Richter zur weiteren Bearbeitung vorzulegen hat, soweit bei den Geschäften nach Absatz 1 Satz 1 Nummer 2 bis 5 gegen den Erlass der beantragten Entscheidung Einwände erhoben werden.
 
@@ -314,7 +419,13 @@ In Handelsregistersachen sowie in unternehmensrechtlichen Verfahren nach dem Buc
 
 3. die nach den §§ 109, 715 der Zivilprozessordnung zu treffenden Entscheidungen bei der Rückerstattung von Sicherheiten;
 
-4. im Verfahren über die Prozesskostenhilfe a)die in § 118 Absatz 2 der Zivilprozessordnung bezeichneten Maßnahmen einschließlich der Beurkundung von Vergleichen nach § 118 Absatz 1 Satz 3 zweiter Halbsatz, wenn der Vorsitzende den Rechtspfleger damit beauftragt;b)die Bestimmung des Zeitpunktes für die Einstellung und eine Wiederaufnahme der Zahlungen nach § 120 Absatz 3 der Zivilprozessordnung;c)die Änderung und die Aufhebung der Bewilligung der Prozesskostenhilfe nach den §§ 120a, 124 Absatz 1 Nummer 2 bis 5 der Zivilprozessordnung; die in § 118 Absatz 2 der Zivilprozessordnung bezeichneten Maßnahmen einschließlich der Beurkundung von Vergleichen nach § 118 Absatz 1 Satz 3 zweiter Halbsatz, wenn der Vorsitzende den Rechtspfleger damit beauftragt; die Bestimmung des Zeitpunktes für die Einstellung und eine Wiederaufnahme der Zahlungen nach § 120 Absatz 3 der Zivilprozessordnung; die Änderung und die Aufhebung der Bewilligung der Prozesskostenhilfe nach den §§ 120a, 124 Absatz 1 Nummer 2 bis 5 der Zivilprozessordnung;
+4. im Verfahren über die Prozesskostenhilfe
+
+a) die in § 118 Absatz 2 der Zivilprozessordnung bezeichneten Maßnahmen einschließlich der Beurkundung von Vergleichen nach § 118 Absatz 1 Satz 3 zweiter Halbsatz, wenn der Vorsitzende den Rechtspfleger damit beauftragt;
+
+b) die Bestimmung des Zeitpunktes für die Einstellung und eine Wiederaufnahme der Zahlungen nach § 120 Absatz 3 der Zivilprozessordnung;
+
+c) die Änderung und die Aufhebung der Bewilligung der Prozesskostenhilfe nach den §§ 120a, 124 Absatz 1 Nummer 2 bis 5 der Zivilprozessordnung;
 
 5. das Verfahren über die Bewilligung der Prozesskostenhilfe in den Fällen, in denen außerhalb oder nach Abschluss eines gerichtlichen Verfahrens die Bewilligung der Prozesskostenhilfe lediglich für die Zwangsvollstreckung beantragt wird; jedoch bleibt dem Richter das Verfahren über die Bewilligung der Prozesskostenhilfe in den Fällen vorbehalten, in welchen dem Prozessgericht die Vollstreckung obliegt oder in welchen die Prozesskostenhilfe für eine Rechtsverfolgung oder Rechtsverteidigung beantragt wird, die eine sonstige richterliche Handlung erfordert;
 
@@ -344,7 +455,15 @@ In Handelsregistersachen sowie in unternehmensrechtlichen Verfahren nach dem Buc
 
 16a. die Anordnung, dass die Sache versteigert und der Erlös hinterlegt werde, nach § 21 des Anerkennungs- und Vollstreckungsausführungsgesetzes vom 19. Februar 2001 (BGBl. I S. 288, 436), nach § 51 des Auslandsunterhaltsgesetzes vom 23. Mai 2011 (BGBl. I S. 898), nach § 17 des Internationalen Erbrechtsverfahrensgesetzes und § 17 des Internationalen Güterrechtsverfahrensgesetzes;
 
-17. die Geschäfte im Zwangsvollstreckungsverfahren nach dem Achten Buch der Zivilprozessordnung, soweit sie zu erledigen sind a)von dem Vollstreckungsgericht oder einem von diesem ersuchten Gericht,b)in den Fällen der §§ 848, 854 und 855 der Zivilprozessordnung von einem anderen Amtsgericht oderc)von dem Verteilungsgericht nach § 873 der Zivilprozessordnungmit der Maßgabe, dass dem Richter die Entscheidungen nach § 766 der Zivilprozessordnung sowie nach Artikel 34 Absatz 1 Buchstabe b und Absatz 2 der Verordnung (EU) Nr. 655/2014 des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Einführung eines Verfahrens für einen Europäischen Beschluss zur vorläufigen Kontenpfändung im Hinblick auf die Erleichterung der grenzüberschreitenden Eintreibung von Forderungen in Zivil- und Handelssachen (ABl. L 189 vom 27.6.2014, S. 59) vorbehalten bleiben. von dem Vollstreckungsgericht oder einem von diesem ersuchten Gericht, in den Fällen der §§ 848, 854 und 855 der Zivilprozessordnung von einem anderen Amtsgericht oder von dem Verteilungsgericht nach § 873 der Zivilprozessordnung
+17. die Geschäfte im Zwangsvollstreckungsverfahren nach dem Achten Buch der Zivilprozessordnung, soweit sie zu erledigen sind
+
+a) von dem Vollstreckungsgericht oder einem von diesem ersuchten Gericht,
+
+b) in den Fällen der §§ 848, 854 und 855 der Zivilprozessordnung von einem anderen Amtsgericht oder
+
+c) von dem Verteilungsgericht nach § 873 der Zivilprozessordnung
+
+mit der Maßgabe, dass dem Richter die Entscheidungen nach § 766 der Zivilprozessordnung sowie nach Artikel 34 Absatz 1 Buchstabe b und Absatz 2 der Verordnung (EU) Nr. 655/2014 des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Einführung eines Verfahrens für einen Europäischen Beschluss zur vorläufigen Kontenpfändung im Hinblick auf die Erleichterung der grenzüberschreitenden Eintreibung von Forderungen in Zivil- und Handelssachen (ABl. L 189 vom 27.6.2014, S. 59) vorbehalten bleiben.
 
 (2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, dass die Prüfung der persönlichen und wirtschaftlichen Verhältnisse nach den §§ 114 bis 116 der Zivilprozessordnung einschließlich der in § 118 Absatz 2 der Zivilprozessordnung bezeichneten Maßnahmen, der Beurkundung von Vergleichen nach § 118 Absatz 1 Satz 3 der Zivilprozessordnung und der Entscheidungen nach § 118 Absatz 2 Satz 4 der Zivilprozessordnung durch den Rechtspfleger vorzunehmen ist, wenn der Vorsitzende das Verfahren dem Rechtspfleger insoweit überträgt. In diesem Fall ist § 5 Absatz 1 Nummer 2 nicht anzuwenden. Liegen die Voraussetzungen für die Bewilligung der Prozesskostenhilfe hiernach nicht vor, erlässt der Rechtspfleger die den Antrag ablehnende Entscheidung; anderenfalls vermerkt der Rechtspfleger in den Prozessakten, dass dem Antragsteller nach seinen persönlichen und wirtschaftlichen Verhältnissen Prozesskostenhilfe gewährt werden kann und in welcher Höhe gegebenenfalls Monatsraten oder Beträge aus dem Vermögen zu zahlen sind.
 
@@ -400,7 +519,11 @@ Von den gerichtlichen Geschäften in Straf- und Bußgeldverfahren wird dem Recht
 
 (1) Folgende Geschäfte der Geschäftsstelle werden dem Rechtspfleger übertragen:
 
-1. die Aufnahme von Erklärungen über die Einlegung und Begründung a)der Rechtsbeschwerde und der weiteren Beschwerde,b)der Revision in Strafsachen; der Rechtsbeschwerde und der weiteren Beschwerde, der Revision in Strafsachen;
+1. die Aufnahme von Erklärungen über die Einlegung und Begründung
+
+a) der Rechtsbeschwerde und der weiteren Beschwerde,
+
+b) der Revision in Strafsachen;
 
 2. die Aufnahme eines Antrags auf Wiederaufnahme des Verfahrens (§ 366 Absatz 2 der Strafprozessordnung, § 85 des Gesetzes über Ordnungswidrigkeiten).
 
@@ -436,9 +559,21 @@ Folgende weitere Geschäfte in Familiensachen einschließlich der entsprechenden
 
 1. (weggefallen)
 
-2. in Unterhaltssachen a)Verfahren nach § 231 Abs. 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, soweit nicht ein Verfahren nach § 231 Abs. 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anhängig ist,b)die Bezifferung eines Unterhaltstitels nach § 245 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,c)das vereinfachte Verfahren über den Unterhalt Minderjähriger; Verfahren nach § 231 Abs. 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, soweit nicht ein Verfahren nach § 231 Abs. 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anhängig ist, die Bezifferung eines Unterhaltstitels nach § 245 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, das vereinfachte Verfahren über den Unterhalt Minderjähriger;
+2. in Unterhaltssachen
 
-3. in Güterrechtssachen a)die Ersetzung der Zustimmung eines Ehegatten, Lebenspartners oder Abkömmlings nach § 1452 des Bürgerlichen Gesetzbuchs,b)die Entscheidung über die Stundung einer Ausgleichsforderung und Übertragung von Vermögensgegenständen nach den §§ 1382 und 1383 des Bürgerlichen Gesetzbuchs, jeweils auch in Verbindung mit § 6 Satz 2 des Lebenspartnerschaftsgesetzes, mit Ausnahme der Entscheidung im Fall des § 1382 Abs. 5 und des § 1383 Abs. 3 des Bürgerlichen Gesetzbuchs, jeweils auch in Verbindung mit § 6 Satz 2 des Lebenspartnerschaftsgesetzes,c)die Entscheidung über die Stundung einer Ausgleichsforderung und Übertragung von Vermögensgegenständen nach § 1519 des Bürgerlichen Gesetzbuchs in Verbindung mit Artikel 12 Absatz 2 Satz 2 und Artikel 17 des Abkommens vom 4. Februar 2010 zwischen der Bundesrepublik Deutschland und der Französischen Republik über den Güterstand der Wahl-Zugewinngemeinschaft, jeweils auch in Verbindung mit § 7 des Lebenspartnerschaftsgesetzes, soweit nicht über die Ausgleichsforderung ein Rechtsstreit anhängig wird; die Ersetzung der Zustimmung eines Ehegatten, Lebenspartners oder Abkömmlings nach § 1452 des Bürgerlichen Gesetzbuchs, die Entscheidung über die Stundung einer Ausgleichsforderung und Übertragung von Vermögensgegenständen nach den §§ 1382 und 1383 des Bürgerlichen Gesetzbuchs, jeweils auch in Verbindung mit § 6 Satz 2 des Lebenspartnerschaftsgesetzes, mit Ausnahme der Entscheidung im Fall des § 1382 Abs. 5 und des § 1383 Abs. 3 des Bürgerlichen Gesetzbuchs, jeweils auch in Verbindung mit § 6 Satz 2 des Lebenspartnerschaftsgesetzes, die Entscheidung über die Stundung einer Ausgleichsforderung und Übertragung von Vermögensgegenständen nach § 1519 des Bürgerlichen Gesetzbuchs in Verbindung mit Artikel 12 Absatz 2 Satz 2 und Artikel 17 des Abkommens vom 4. Februar 2010 zwischen der Bundesrepublik Deutschland und der Französischen Republik über den Güterstand der Wahl-Zugewinngemeinschaft, jeweils auch in Verbindung mit § 7 des Lebenspartnerschaftsgesetzes, soweit nicht über die Ausgleichsforderung ein Rechtsstreit anhängig wird;
+a) Verfahren nach § 231 Abs. 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit, soweit nicht ein Verfahren nach § 231 Abs. 1 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anhängig ist,
+
+b) die Bezifferung eines Unterhaltstitels nach § 245 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit,
+
+c) das vereinfachte Verfahren über den Unterhalt Minderjähriger;
+
+3. in Güterrechtssachen
+
+a) die Ersetzung der Zustimmung eines Ehegatten, Lebenspartners oder Abkömmlings nach § 1452 des Bürgerlichen Gesetzbuchs,
+
+b) die Entscheidung über die Stundung einer Ausgleichsforderung und Übertragung von Vermögensgegenständen nach den §§ 1382 und 1383 des Bürgerlichen Gesetzbuchs, jeweils auch in Verbindung mit § 6 Satz 2 des Lebenspartnerschaftsgesetzes, mit Ausnahme der Entscheidung im Fall des § 1382 Abs. 5 und des § 1383 Abs. 3 des Bürgerlichen Gesetzbuchs, jeweils auch in Verbindung mit § 6 Satz 2 des Lebenspartnerschaftsgesetzes,
+
+c) die Entscheidung über die Stundung einer Ausgleichsforderung und Übertragung von Vermögensgegenständen nach § 1519 des Bürgerlichen Gesetzbuchs in Verbindung mit Artikel 12 Absatz 2 Satz 2 und Artikel 17 des Abkommens vom 4. Februar 2010 zwischen der Bundesrepublik Deutschland und der Französischen Republik über den Güterstand der Wahl-Zugewinngemeinschaft, jeweils auch in Verbindung mit § 7 des Lebenspartnerschaftsgesetzes, soweit nicht über die Ausgleichsforderung ein Rechtsstreit anhängig wird;
 
 4. in Verfahren nach dem EU-Gewaltschutzverfahrensgesetz vom 5. Dezember 2014 (BGBl. I S. 1964) die Ausstellung von Bescheinigungen nach Artikel 5 Absatz 1 und Artikel 14 Absatz 1 der Verordnung (EU) Nr. 606/2013 des Europäischen Parlaments und des Rates vom 12. Juni 2013 über die gegenseitige Anerkennung von Schutzmaßnahmen in Zivilsachen (ABl. L 181 vom 29.6.2013, S. 4) sowie deren Berichtigung und Aufhebung gemäß Artikel 9 Absatz 1 der Verordnung (EU) Nr. 606/2013.
 
@@ -489,6 +624,8 @@ Dem Rechtspfleger werden folgende Aufgaben übertragen:
 4. die Geschäfte bei der Verwaltung beschlagnahmter oder gepfändeter Gegenstände (§ 111m der Strafprozessordnung) und
 
 5. die Geschäfte bei der Vollziehung der Herausgabe von beschlagnahmten beweglichen Sachen (§ 111n in Verbindung mit § 111c Absatz 1 der Strafprozessordnung).
+
+In Bußgeldverfahren gilt für die Geschäfte der Staatsanwaltschaft Satz 1 entsprechend.
 
 (2) Die der Vollstreckungsbehörde in Straf- und Bußgeldsachen obliegenden Geschäfte werden dem Rechtspfleger übertragen. Ausgenommen sind Entscheidungen nach § 114 des Jugendgerichtsgesetzes. Satz 1 gilt entsprechend, soweit Ordnungs- und Zwangsmittel von der Staatsanwaltschaft vollstreckt werden.
 
@@ -593,6 +730,8 @@ In der Freien und Hansestadt Hamburg gilt § 24 Absatz 2 mit der Maßgabe, dass 
 4. die Erteilung von weiteren vollstreckbaren Ausfertigungen gerichtlicher Urkunden nach § 797 Absatz 2 Nummer 1 der Zivilprozessordnung (§ 20 Absatz 1 Nummer 13);
 
 5. die der Staatsanwaltschaft als Vollstreckungsbehörde in Straf- und Bußgeldsachen obliegenden Geschäfte bei der Vollstreckung von Geldstrafen und Geldbußen (§ 31 Absatz 2); hierzu gehört nicht die Vollstreckung von Ersatzfreiheitsstrafen.
+
+Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
 
 (2) Der Urkundsbeamte der Geschäftsstelle trifft alle Maßnahmen, die zur Erledigung der ihm übertragenen Geschäfte erforderlich sind. Die Vorschriften über die Vorlage einzelner Geschäfte durch den Rechtspfleger an den Richter oder Staatsanwalt (§§ 5, 28, 31 Absatz 2a und 2b) gelten entsprechend.
 

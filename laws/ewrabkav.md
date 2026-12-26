@@ -1,6 +1,4 @@
-# Verordnung zur Ausführung des Abkommens vom 2. Mai 1992
-über den Europäischen Wirtschaftsraum für die Anwendung von
-Vorschriften des Gesetzes über das Kreditwesen
+# Verordnung zur Ausführung des Abkommens vom 2. Mai 1992 über den Europäischen Wirtschaftsraum für die Anwendung von Vorschriften des Gesetzes über das Kreditwesen
 
 **Abkürzung:** EWRAbkAV
 **Ausfertigungsdatum:** 1996-02-22

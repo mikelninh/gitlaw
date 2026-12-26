@@ -24,7 +24,11 @@ Auf Grund des § 65 in Verbindung mit § 21 Abs. 2 Nr. 1, § 73 Abs. 2, § 274 A
 
 3. Steht einer Forderung eine Gegenforderung gegenüber, so wird lediglich der Überschuß berücksichtigt, der sich bei einer Verrechnung ergibt.
 
-4. Die Kosten des Insolvenzverfahrens und die sonstigen Masseverbindlichkeiten werden nicht abgesetzt. Es gelten jedoch folgende Ausnahmen:a)Beträge, die der Verwalter nach § 5 als Vergütung für den Einsatz besonderer Sachkunde erhält, werden abgezogen.b)Wird das Unternehmen des Schuldners fortgeführt, so ist nur der Überschuß zu berücksichtigen, der sich nach Abzug der Ausgaben von den Einnahmen ergibt. Beträge, die der Verwalter nach § 5 als Vergütung für den Einsatz besonderer Sachkunde erhält, werden abgezogen. Wird das Unternehmen des Schuldners fortgeführt, so ist nur der Überschuß zu berücksichtigen, der sich nach Abzug der Ausgaben von den Einnahmen ergibt.
+4. Die Kosten des Insolvenzverfahrens und die sonstigen Masseverbindlichkeiten werden nicht abgesetzt. Es gelten jedoch folgende Ausnahmen:
+
+a) Beträge, die der Verwalter nach § 5 als Vergütung für den Einsatz besonderer Sachkunde erhält, werden abgezogen.
+
+b) Wird das Unternehmen des Schuldners fortgeführt, so ist nur der Überschuß zu berücksichtigen, der sich nach Abzug der Ausgaben von den Einnahmen ergibt.
 
 5. Ein Vorschuß, der von einer anderen Person als dem Schuldner zur Durchführung des Verfahrens geleistet worden ist, und ein Zuschuß, den ein Dritter zur Erfüllung eines Insolvenzplans oder zum Zweck der Erteilung der Restschuldbefreiung vor Ablauf der Abtretungsfrist geleistet hat, bleiben außer Betracht.
 
@@ -94,8 +98,7 @@ f) der Schuldner in ein Koordinationsverfahren einbezogen ist, in dem ein Verfah
 
 (2) Ist der Verwalter Wirtschaftsprüfer oder Steuerberater oder besitzt er eine andere besondere Qualifikation, so gilt Absatz 1 entsprechend.
 
-### § 6 — Nachtragsverteilung. Überwachung der Erfüllung
-eines Insolvenzplans
+### § 6 — Nachtragsverteilung. Überwachung der Erfüllung eines Insolvenzplans
 
 (1) Für eine Nachtragsverteilung erhält der Insolvenzverwalter eine gesonderte Vergütung, die unter Berücksichtigung des Werts der nachträglich verteilten Insolvenzmasse nach billigem Ermessen festzusetzen ist. Satz 1 gilt nicht, wenn die Nachtragsverteilung voraussehbar war und schon bei der Festsetzung der Vergütung für das Insolvenzverfahren berücksichtigt worden ist.
 
@@ -157,8 +160,7 @@ Für die Vergütung des vorläufigen Insolvenzverwalters, des Sachwalters, des v
 
 Werden in einem Verfahren nach dem Neunten Teil der Insolvenzordnung die Unterlagen nach § 305 Absatz 1 Nummer 3 der Insolvenzordnung von einer geeigneten Person oder Stelle erstellt, ermäßigt sich die Vergütung nach § 2 Absatz 2 Satz 1 auf 1 120 Euro.
 
-## Dritter Abschnitt: Vergütung des Treuhänders nach
-§ 293 der Insolvenzordnung
+## Dritter Abschnitt: Vergütung des Treuhänders nach § 293 der Insolvenzordnung
 
 ### § 14 — Grundsatz
 
@@ -186,8 +188,7 @@ Werden in einem Verfahren nach dem Neunten Teil der Insolvenzordnung die Unterla
 
 (2) Der Treuhänder kann aus den eingehenden Beträgen Vorschüsse auf seine Vergütung entnehmen. Diese dürfen den von ihm bereits verdienten Teil der Vergütung und die Mindestvergütung seiner Tätigkeit nicht überschreiten. Sind die Kosten des Verfahrens nach § 4a der Insolvenzordnung gestundet, so kann das Gericht Vorschüsse bewilligen, auf die Satz 2 entsprechend Anwendung findet.
 
-## Vierter Abschnitt: Vergütung der Mitglieder des
-Gläubigerausschusses
+## Vierter Abschnitt: Vergütung der Mitglieder des Gläubigerausschusses
 
 ### § 17 — Berechnung der Vergütung
 

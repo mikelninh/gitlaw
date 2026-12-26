@@ -24,6 +24,8 @@ Den folgenden von der Bundesrepublik Deutschland am 14. Juli 1967 in Stockholm u
 
 7. der Stockholmer Ergänzungsvereinbarung zum Haager Abkommen vom 6. November 1925 über die internationale Hinterlegung gewerblicher Muster und Modelle (Reichsgesetzbl. 1937 II S. 583, 617).
 
+Die Übereinkünfte werden nachstehend veröffentlicht.
+
 ### Art 2
 
 Änderungen der Ausführungsordnung und Festsetzungen der Höhe von Gebühren, die die Versammlung des Verbandes für die internationale Registrierung von Marken gemäß Artikel 10 Abs. 2 Buchstabe a Ziffer iii der Stockholmer Fassung des Madrider Abkommens vom 14. April 1891 über die internationale Registrierung von Marken beschließt, sind im Bundesgesetzblatt bekanntzumachen.
@@ -47,3 +49,5 @@ Den folgenden von der Bundesrepublik Deutschland am 14. Juli 1967 in Stockholm u
 6. die Stockholmer Zusatzvereinbarung zum Madrider Abkommen vom 14. April 1891 über die Unterdrückung falscher oder irreführender Herkunftsangaben auf Waren nach ihrem Artikel 5,
 
 7. die Stockholmer Ergänzungsvereinbarung zum Haager Abkommen vom 6. November 1925 über die internationale Hinterlegung gewerblicher Muster und Modelle nach ihrem Artikel 9
+
+für die Bundesrepublik Deutschland in Kraft treten, ist im Bundesgesetzblatt bekanntzugeben.

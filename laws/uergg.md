@@ -22,25 +22,25 @@
 
 Folgende Uraltguthaben erlöschen:
 
-a)
+a) Uraltguthaben auf Konten, die am 8. Mai 1945 für die Berliner Niederlassung einer Altbank, für sonstige Niederlassungen im Geltungsbereich dieses Gesetzes oder für Kreditinstitute geführt werden, die nach § 3 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz als verlagert anerkannt sind oder werden. Dies gilt nicht für Kreditinstitute, die sich am 31. Dezember 1952 in Liquidation befunden haben und ihre bankgeschäftlichen Verbindlichkeiten zu diesem Zeitpunkt bereits erfüllt hatten;
 
-b)
+b) Uraltguthaben, die nach dem Umstellungsgesetz als Altgeldguthaben der Gruppe III anzusehen wären;
 
-c)
+c) Uraltguthaben nicht unter Buchstabe b fallender Personen und Vereinigungen, für die eine Erstausstattung gewährt worden ist;
 
-d )
+d ) Uraltguthaben, deren Umwandlungsbetrag weniger als zwei und eine halbe Deutsche Mark ergeben würde, wobei mehrere Guthaben einer Person bei demselben Kreditinstitut zusammenzurechnen sind.
 
 ### § 3
 
 Von der Umwandlung nach diesem Gesetz sind ausgeschlossen:
 
-a)
+a) Uraltguthaben, soweit sie nach den vor Inkrafttreten dieses Gesetzes im Geltungsbereich dieses Gesetzes erlassenen Vorschriften zur Neuordnung des Geldwesens umgewandelt worden sind oder nach den im Geltungsbereich des Grundgesetzes erlassenen Vorschriften umwandlungsfähig sind;
 
-b)
+b) Uraltguthaben, die nach anderen als den im Geltungsbereich dieses Gesetzes ergangenen Vorschriften zur Umwandlung angemeldet worden sind, sofern der Berechtigte nicht seinen auf Grund dieser Vorschriften bestehenden Anspruch an das Kreditinstitut abtritt, bei dem das Uraltguthaben besteht;
 
-c)
+c) Uraltguthaben, die durch Abtretung von einer Person erworben worden sind, welche die Voraussetzungen des § 1 Abs. 1, des § 5 oder des § 6 nicht erfüllt, es sei denn, daß die Abtretung vor dem 1. Oktober 1949 von einem Gericht oder einem Notar beurkundet, daß sie vor dem 1. Oktober 1949 öffentlich beglaubigt, daß sie dem Kreditinstitut vor dem 1. Oktober 1949 bekanntgeworden oder daß sie vor dem 31. Dezember 1952 devisenrechtlich genehmigt worden ist;
 
-d)
+d) Uraltguthaben von Kontoinhabern, die am 31. Dezember 1952 ihren Wohnsitz oder dauernden Aufenthaltsort, Sitz oder Ort der Geschäftsleitung in einem nichtdeutschen Gebiet gehabt haben, dessen Regierung die Bundesrepublik Deutschland bei Inkrafttreten dieses Gesetzes nicht anerkannt hat.
 
 ### § 4
 
@@ -96,9 +96,11 @@ Uraltguthaben, bei denen aus der Kontobezeichnung ersichtlich ist, daß sie für
 
 (1) Anmeldestellen sind:
 
-a)
+a) Kreditinstitute im Geltungsbereich dieses Gesetzes, die Deutsche Bundespost und die
 
-b)
+Postverwaltung in Berlin (West), sofern sie zur Führung des Neugeldguthabens berechtigt sind (Neue Institute);
+
+b) die Verwaltungsstelle des Berliner Kreditinstituts, bei dem das Uraltguthaben am 8. Mai 1945 bestand (Altes Institut).
 
 (2) Neue Institute sind verpflichtet, Anmeldungen entgegenzunehmen und zu bearbeiten, wenn die Führung eines Kontos dieser Art und dieses Umfanges ihrem Geschäftskreis entspricht, es sei denn, daß dem Anmelder ein anderes zur Entgegennahme der Anmeldung bereites Institut nachgewiesen wird.
 
@@ -304,16 +306,15 @@ Soweit eine Berliner Altbank nach § 37 Abs. 2 wegen der Verbindlichkeiten gegen
 
 Die Vorschriften der §§ 37 bis 39 gelten sinngemäß, wenn die gesamten Vermögenswerte und Verbindlichkeiten einer Berliner Altbank auf eine andere Berliner Altbank oder ein anderes Kreditinstitut oder die gesamten Vermögenswerte und Verbindlichkeiten eines anderen Kreditinstituts auf eine Berliner Altbank übergehen.
 
-## Abschnitt II: Ergänzung sonstiger umstellungsrechtlicher
-Vorschriften
+## Abschnitt II: Ergänzung sonstiger umstellungsrechtlicher Vorschriften
 
 ### § 41
 
 (1) Zahlungsverbindlichkeiten, die vor dem 9. Mai 1945 in dem Geschäftsbetrieb einer Berliner Niederlassung eines Kreditinstituts begründet worden sind, erlöschen, auch soweit es sich nicht um Verbindlichkeiten aus Uraltguthaben handelt,
 
-a)
+a) wenn sie am 8. Mai 1945 gegenüber Kreditinstituten mit Sitz im Geltungsbereich dieses Gesetzes bestanden. Als Kreditinstitute mit Sitz im Geltungsbereich des Grundgesetzes gelten auch solche Kreditinstitute, deren Hauptniederlassung nach § 3 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz als verlagert anerkannt worden ist oder wird. § 2 Buchstabe a Satz 2 ist entsprechend anzuwenden,
 
-b)
+b) wenn sie am 8. Mai 1945 gegenüber den in § 14 des Umstellungsgesetzes bezeichneten Rechtsträgern bestanden.
 
 (2) Soweit Zahlungsverbindlichkeiten, die unter Absatz 1 fallen würden, vor Inkrafttreten dieses Gesetzes erfüllt oder anderweit geregelt worden sind, hat es dabei sein Bewenden.
 
@@ -349,8 +350,7 @@ b)
 
 (2) Der Überschuß der nach Absatz 1 in die Bilanz zu übernehmenden Vermögenswerte über die danach in die Bilanz zu übernehmenden Verbindlichkeiten ist den Rücklagen zuzuführen.
 
-## Abschnitt III: Ausstattung der Berliner Altbanken
-mit Ausgleichsforderungen
+## Abschnitt III: Ausstattung der Berliner Altbanken mit Ausgleichsforderungen
 
 ### § 45
 
@@ -360,25 +360,25 @@ mit Ausgleichsforderungen
 
 (3) Für die Berechnung des Anspruchs nach Absatz 2 sind nach Wahl der Altbank anzusetzen entweder
 
-a)
+a) 20 Deutsche Mark für je 100 Reichsmark des früheren Eigenkapitals, soweit dieses 300.000 Reichsmark nicht übersteigt, und 10 Deutsche Mark für je 100 Reichsmark des 300.000 Reichsmark übersteigenden Teils des früheren Eigenkapitals (§ 46), oder
 
-b)
+b) der Unterschiedsbetrag zwischen 250 vom Hundert der nach Absatz 1 zu berücksichtigenden Aktiven und 100 vom Hundert der gesamten im Geschäftsbetrieb der Berliner Niederlassung der Altbank begründeten Verbindlichkeiten, die nicht in eine westdeutsche Sonderrechnung (§ 43 Abs. 1) einzustellen sind, einschließlich der in § 37 bezeichneten Verbindlichkeiten gegenüber der öffentlichen Hand aus der Uraltkontenumstellung und derjenigen Verbindlichkeiten, welche weder auf Deutsche Mark umgestellt noch erloschen sind, höchstens jedoch 20 Deutsche Mark für je 100 Reichsmark des früheren Eigenkapitals (§ 46), oder
 
-c)
+c) 7,5 vom Hundert - bei Altbanken des öffentlichen Rechts, für die ein Gewährträger haftet, 4,5 vom Hundert - der nach Absatz 1 zu berücksichtigenden Passiven mit Ausnahme der Rückstellungen.
 
 (4) Außer Betracht bleiben bei der Berechnung des Anspruchs nach Absatz 3 Buchstaben b und c diejenigen Verbindlichkeiten und Vermögenswerte, welche nach dem 21. Juni 1948 durch Neuaufnahme von langfristigen Geldern oder die Anlage dieser Gelder entstanden sind oder bei denen es sich um durchlaufende Posten handelt.
 
 (5) Der Anspruch nach Absatz 2 ist in der Weise begrenzt, daß er nicht über den Unterschiedsbetrag zwischen einer Million Deutsche Mark und einer Überdeckung, in den Fällen des Absatzes 3 Buchstaben b und c auch nicht über fünfzehn Deutsche Mark für je hundert Reichsmark des früheren Eigenkapitals (§ 46), hinausgeht. Diese Beschränkung gilt nicht, wenn
 
-a)
+a) die Altbank zum Neugeschäft zugelassen ist oder zum Neugeschäft zugelassen wird, und außerdem
 
-b)
+b) die Berliner Bankaufsichtsbehörde im Einvernehmen mit dem Bundesminister der Finanzen nach Anhörung der Berliner Zentralbank ein allgemeinwirtschaftliches Bedürfnis für die Ausübung des Neugeschäfts anerkennt.
 
 (6) Die Berliner Bankaufsichtsbehörde soll im Einvernehmen mit dem Bundesminister der Finanzen zulassen, daß die Beschränkungen des Absatzes 5 insoweit keine Anwendung finden, als
 
-a)
+a) der Altbank durch die Wertpapierbereinigung für Wertpapierarten mit Stichtag nach dem 31. Dezember 1952 (§ 6 Abs. 2 der Wertpapierbereinigungsgesetze, § 19 des Bereinigungsgesetzes für deutsche Auslandsbonds) Kosten erwachsen, die weder aus dem Vermögen noch den Erträgen der Altbank gedeckt werden können, oder
 
-b)
+b) nachgewiesen wird, daß die durch eigene Erträge der Altbank nicht gedeckten notwendigen Kosten für die Abwicklung derjenigen Vermögenswerte und Verbindlichkeiten, welche am Stichtag der Altbankenrechnung vorhanden und nicht in eine westdeutsche Sonderrechnung (§ 43 Abs. 1) aufzunehmen waren, sowie für die Erfüllung der Verpflichtungen der Altbank aus der Verwaltung der bei der Berliner Niederlassung der Altbank geführten Depots einschließlich der bei der Berliner Niederlassung der Altbank erstatteten Anmeldungen zur Wertpapierbereinigung über den Betrag von einer Million Deutsche Mark hinausgehen. Die Voraussetzungen des Satzes 1 werden durch Bestätigung eines von der Altbank im Einvernehmen mit der Berliner Bankaufsichtsbehörde und dem Bundesminister der Finanzen zu beauftragenden Wirtschaftsprüfers nachgewiesen.
 
 (7) Die Altbankenrechnung ist auf den 1. Januar 1953 aufzustellen. An die Stelle des 1. Januar 1953 treten bei Altbanken, die vor dem 1. Januar 1953 zum Neugeschäft zugelassen worden sind, der Beginn des Geschäftsjahres, in dem sie die Zulassung zum Neugeschäft erhalten haben, und bei Altbanken, deren Geschäftsjahr sich nicht mit dem Kalenderjahr deckt, der Beginn des am 1. Januar 1953 laufenden Geschäftsjahres. Das Nähere über die in die Altbankenrechnung einzustellenden Aktiven und Passiven und ihre Bewertung, über die Form der Altbankenrechnung und die ihr beizufügenden Unterlagen sowie über die Prüfung, Bestätigung und Berichtigung der Altbankenrechnung wird unter Berücksichtigung der Grundsätze der Zweiten, Fünfunddreißigsten und Achtunddreißigsten Durchführungsverordnung zum Umstellungsgesetz und des Abschnitts I dieses Gesetzes durch Gesetz des Landes Berlin geregelt.
 
@@ -388,9 +388,9 @@ b)
 
 (1) Hat die Altbank keine Niederlassung außerhalb Berlins, so gilt nach ihrer Wahl als früheres Eigenkapital im Sinne des § 45 entweder
 
-a)
+a) der letzte, vor dem 9. Mai 1945 festgestellte Einheitswert oder
 
-b)
+b) 130 vom Hundert des Gesamtbetrages, den die Altbank in ihrem letzten vor dem 9. Mai 1945 festgestellten Jahresabschluß als Kapital sowie als gesetzliche und andere Rücklagen ausgewiesen hat, abzüglich der ausstehenden Kapitaleinlagen und des ausgewiesenen Verlustes.
 
 (2) Hat die Altbank außer in Berlin nur Niederlassungen im Geltungsbereich des Grundgesetzes, so gilt als gesamtes früheres Eigenkapital derjenige Betrag, nach dem das anteilige frühere Eigenkapital gemäß § 7 Abs. 2 der Fünfunddreißigsten Durchführungsverordnung zum Umstellungsgesetz berechnet wird, und als früheres Eigenkapital im Sinne von § 45 Abs. 3 Buchstaben a und b für die Berechnung ihrer Ansprüche gemäß diesen Bestimmungen derjenige Teil des gesamten früheren Eigenkapitals, welcher nicht als der auf den Geltungsbereich des Grundgesetzes entfallende Teil des gesamten früheren Eigenkapitals festgesetzt wird.
 

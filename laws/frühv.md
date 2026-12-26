@@ -1,5 +1,4 @@
-# Verordnung zur Früherkennung und Frühförderung behinderter und von
-Behinderung bedrohter Kinder
+# Verordnung zur Früherkennung und Frühförderung behinderter und von Behinderung bedrohter Kinder
 
 **Abkürzung:** FrühV
 **Ausfertigungsdatum:** 2003-06-24
@@ -25,6 +24,8 @@ Leistungen nach § 1 umfassen
 
 3. weitere Leistungen (§ 6a).
 
+Die erforderlichen Leistungen werden unter Inanspruchnahme von fachlich geeigneten interdisziplinären Frühförderstellen, von nach Landesrecht zugelassenen Einrichtungen mit vergleichbarem interdisziplinärem Förder-, Behandlungs- und Beratungsspektrum und von sozialpädiatrischen Zentren unter Einbeziehung des sozialen Umfelds der Kinder ausgeführt.
+
 ### § 3 — Interdisziplinäre Frühförderstellen
 
 Interdisziplinäre Frühförderstellen oder nach Landesrecht zugelassene Einrichtungen mit vergleichbarem interdisziplinärem Förder-, Behandlungs- und Beratungsspektrum im Sinne dieser Verordnung sind familien- und wohnortnahe Dienste und Einrichtungen, die der Früherkennung, Behandlung und Förderung von Kindern dienen, um in interdisziplinärer Zusammenarbeit von qualifizierten medizinisch-therapeutischen und pädagogischen Fachkräften eine drohende oder bereits eingetretene Behinderung zum frühestmöglichen Zeitpunkt zu erkennen und die Behinderung durch gezielte Förder- und Behandlungsmaßnahmen auszugleichen oder zu mildern. Leistungen durch interdisziplinäre Frühförderstellen oder nach Landesrecht zugelassene Einrichtungen mit vergleichbarem interdisziplinärem Förder-, Behandlungs- und Beratungsspektrum werden in der Regel in ambulanter, einschließlich mobiler Form erbracht.
@@ -43,6 +44,30 @@ Sozialpädiatrische Zentren im Sinne dieser Verordnung sind die nach § 119 Abs.
 
 3. medizinisch-therapeutische Leistungen, insbesondere physikalische Therapie, Physiotherapie, Stimm-, Sprech- und Sprachtherapie sowie Ergotherapie, soweit sie auf Grund des Förder- und Behandlungsplans nach § 7 erforderlich sind.
 
+Die Erbringung von medizinisch-therapeutischen Leistungen im Rahmen der Komplexleistung Frühförderung richtet sich grundsätzlich nicht nach den Vorgaben der Heilmittelrichtlinien des Gemeinsamen Bundesausschusses. Medizinisch-therapeutische Leistungen werden im Rahmen der Komplexleistung Frühförderung nach Maßgabe und auf der Grundlage des Förder- und Behandlungsplans erbracht.
+
+(2) Die Leistungen nach Absatz 1 umfassen auch die Beratung der Erziehungsberechtigten, insbesondere
+
+1. das Erstgespräch,
+
+2. anamnestische Gespräche mit Eltern und anderen Bezugspersonen,
+
+3. die Vermittlung der Diagnose,
+
+4. Erörterung und Beratung des Förder- und Behandlungsplans,
+
+5. Austausch über den Entwicklungs- und Förderprozess des Kindes einschließlich Verhaltens- und Beziehungsfragen,
+
+6. Anleitung und Hilfe bei der Gestaltung des Alltags,
+
+7. Anleitung zur Einbeziehung in Förderung und Behandlung,
+
+8. Hilfen zur Unterstützung der Bezugspersonen bei der Krankheits- und Behinderungsverarbeitung,
+
+9. Vermittlung von weiteren Hilfs- und Beratungsangeboten.
+
+(3) Weiter gehende Vereinbarungen auf Landesebene bleiben unberührt.
+
 ### § 6 — Heilpädagogische Leistungen
 
 Heilpädagogische Leistungen nach § 79 des Neunten Buches Sozialgesetzbuch umfassen alle Maßnahmen, die die Entwicklung des Kindes und die Entfaltung seiner Persönlichkeit mit pädagogischen Mitteln anregen, einschließlich der jeweils erforderlichen sozial- und sonderpädagogischen, psychologischen und psychosozialen Hilfen sowie die Beratung der Erziehungsberechtigten; § 5 Abs. 2 und 3 gilt entsprechend.
@@ -55,9 +80,19 @@ Weitere Leistungen der Komplexleistung Frühförderung sind insbesondere
 
 2. offene, niedrigschwellige Beratungsangebote für Eltern, die ein Entwicklungsrisiko bei ihrem Kind vermuten. Dieses Beratungsangebot soll vor der Einleitung der Eingangsdiagnostik in Anspruch genommen werden können,
 
-3. Leistungen zur Sicherstellung der Interdisziplinarität; diese sind insbesondere: a)Durchführung regelmäßiger interdisziplinärer Team- und Fallbesprechungen, auch der im Wege der Kooperation eingebundenen Mitarbeiter,b)die Dokumentation von Daten und Befunden,c)die Abstimmung und der Austausch mit anderen, das Kind betreuenden Institutionen,d)Fortbildung und Supervision, Durchführung regelmäßiger interdisziplinärer Team- und Fallbesprechungen, auch der im Wege der Kooperation eingebundenen Mitarbeiter, die Dokumentation von Daten und Befunden, die Abstimmung und der Austausch mit anderen, das Kind betreuenden Institutionen, Fortbildung und Supervision,
+3. Leistungen zur Sicherstellung der Interdisziplinarität; diese sind insbesondere:
+
+a) Durchführung regelmäßiger interdisziplinärer Team- und Fallbesprechungen, auch der im Wege der Kooperation eingebundenen Mitarbeiter,
+
+b) die Dokumentation von Daten und Befunden,
+
+c) die Abstimmung und der Austausch mit anderen, das Kind betreuenden Institutionen,
+
+d) Fortbildung und Supervision,
 
 4. mobil aufsuchende Hilfen für die Erbringung heilpädagogischer und medizinisch-therapeutischer Leistungen außerhalb von interdisziplinären Frühförderstellen, nach Landesrecht zugelassenen Einrichtungen mit vergleichbarem interdisziplinärem Förder-, Behandlungs- und Beratungsspektrum und sozialpädiatrischen Zentren.
+
+Für die mobile Form der Frühförderung kann es sowohl fachliche als auch organisatorische Gründe geben, etwa unzumutbare Anfahrtswege in ländlichen Gegenden. Eine medizinische Indikation ist somit nicht die notwendige Voraussetzung für die mobile Erbringung der Komplexleistung Frühförderung.
 
 ### § 7 — Förder- und Behandlungsplan
 

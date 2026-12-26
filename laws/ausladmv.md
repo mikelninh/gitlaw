@@ -16,12 +16,13 @@ Auf Grund des § 9c Abs. 1 Satz 1 und 2 Nr. 1 in Verbindung mit § 2a Abs. 5 Sat
 
 Diese Verordnung regelt die Meldungen der nach dem Adoptionsvermittlungsgesetz zur internationalen Adoptionsvermittlung befugten Stellen an das Bundesamt für Justiz als Bundeszentralstelle für Auslandsadoption (Bundeszentralstelle). Die Verordnung gilt für alle Vermittlungsfälle, in denen
 
-1. das Kind oder die Adoptionsbewerber ihren gewöhnlichen Aufenthalt im Ausland haben oder
+1. das Kind oder die Adoptionsbewerber ihren gewöhnlichen Aufenthalt im Ausland haben
+
+oder
 
 2. das Kind innerhalb von zwei Jahren vor der Einleitung des Vermittlungsverfahrens in das Inland gebracht worden ist.
 
-## Abschnitt 2: Adoptionsvermittlungsverfahren im
-Verhältnis zu Vertragsstaaten des Adoptionsübereinkommens
+## Abschnitt 2: Adoptionsvermittlungsverfahren im Verhältnis zu Vertragsstaaten des Adoptionsübereinkommens
 
 ### § 2 — Anlässe für Meldungen
 
@@ -49,9 +50,33 @@ Meldepflichtig ist die nach dem Adoptionsvermittlungsgesetz zur internationalen 
 
 (1) Die Meldung nach § 2 Abs. 1 Nr. 1 muss enthalten:
 
-1. Daten der beteiligten Stellen:a)Bezeichnung der nach dem Adoptionsvermittlungsgesetz zur internationalen Adoptionsvermittlung befugten aktenführenden Stelle, deren Anschrift und Aktenzeichen,b)zentrale Adoptionsstelle des für die Adoptionsbewerber zuständigen Landesjugendamtes undc)zuständige örtliche Adoptionsvermittlungsstelle (§ 9b des Adoptionsvermittlungsgesetzes), Bezeichnung der nach dem Adoptionsvermittlungsgesetz zur internationalen Adoptionsvermittlung befugten aktenführenden Stelle, deren Anschrift und Aktenzeichen, zentrale Adoptionsstelle des für die Adoptionsbewerber zuständigen Landesjugendamtes und zuständige örtliche Adoptionsvermittlungsstelle (§ 9b des Adoptionsvermittlungsgesetzes),
+1. Daten der beteiligten Stellen:
 
-2. Daten der Adoptionsbewerber:a)Familienname,b)Geburtsname,c)Vornamen,d)Geschlecht,e)Geburtsdatum,f)Geburtsort,g)Staatsangehörigkeit,h)Familienstand undi)Wohnsitz oder gewöhnlicher Aufenthalt, Familienname, Geburtsname, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Familienstand und Wohnsitz oder gewöhnlicher Aufenthalt,
+a) Bezeichnung der nach dem Adoptionsvermittlungsgesetz zur internationalen Adoptionsvermittlung befugten aktenführenden Stelle, deren Anschrift und Aktenzeichen,
+
+b) zentrale Adoptionsstelle des für die Adoptionsbewerber zuständigen Landesjugendamtes und
+
+c) zuständige örtliche Adoptionsvermittlungsstelle (§ 9b des Adoptionsvermittlungsgesetzes),
+
+2. Daten der Adoptionsbewerber:
+
+a) Familienname,
+
+b) Geburtsname,
+
+c) Vornamen,
+
+d) Geschlecht,
+
+e) Geburtsdatum,
+
+f) Geburtsort,
+
+g) Staatsangehörigkeit,
+
+h) Familienstand und
+
+i) Wohnsitz oder gewöhnlicher Aufenthalt,
 
 3. Angabe des Heimatstaates, aus dem die Adoptionsbewerber ein Kind annehmen möchten,
 
@@ -69,20 +94,61 @@ Meldepflichtig ist die nach dem Adoptionsvermittlungsgesetz zur internationalen 
 
 (3) Die Meldung nach § 2 Abs. 1 Nr. 2 muss ferner folgende Daten enthalten, soweit diese bekannt und noch nicht nach Absatz 1 Nr. 5 übermittelt worden sind:
 
-1. bezüglich des Kindes:a)Geburtsname,b)Vornamen,c)Geschlecht,d)Geburtsdatum,e)Geburtsort,f)Staatsangehörigkeit,g)Wohnsitz oder gewöhnlicher Aufenthalt, Geburtsname, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Wohnsitz oder gewöhnlicher Aufenthalt,
+1. bezüglich des Kindes:
 
-2. bezüglich der Mutter und des Vaters des Kindes:a)Familienname,b)Geburtsname,c)Vornamen,d)Geschlecht,e)Geburtsdatum,f)Geburtsort,g)Staatsangehörigkeit,h)Familienstand undi)Wohnsitz oder gewöhnlicher Aufenthalt sowie Familienname, Geburtsname, Vornamen, Geschlecht, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Familienstand und Wohnsitz oder gewöhnlicher Aufenthalt sowie
+a) Geburtsname,
+
+b) Vornamen,
+
+c) Geschlecht,
+
+d) Geburtsdatum,
+
+e) Geburtsort,
+
+f) Staatsangehörigkeit,
+
+g) Wohnsitz oder gewöhnlicher Aufenthalt,
+
+2. bezüglich der Mutter und des Vaters des Kindes:
+
+a) Familienname,
+
+b) Geburtsname,
+
+c) Vornamen,
+
+d) Geschlecht,
+
+e) Geburtsdatum,
+
+f) Geburtsort,
+
+g) Staatsangehörigkeit,
+
+h) Familienstand und
+
+i) Wohnsitz oder gewöhnlicher Aufenthalt sowie
 
 3. bezüglich des Verfahrens im Heimatstaat des Kindes die Bezeichnung der Zentralen Behörde oder sonstigen zuständigen Stelle, deren Anschrift und das Aktenzeichen des dortigen Vermittlungsverfahrens.
 
 (4) Die Meldung nach § 2 Abs. 1 Nr. 3 muss über die Angaben nach Absatz 2 hinaus enthalten:
 
-1. wenn das Verfahren mit der Annahme des Kindes abgeschlossen wird:a)das Datum der Zustimmung des Heimatstaates nach Artikel 17 Buchstabe c des Adoptionsübereinkommens,b)das Datum der Entscheidung über die Annahme als Kind und ihres Wirksamwerdens,c)den Familiennamen des Kindes nach der Annahme als Kind, falls er vom Familiennamen der Annehmenden abweicht,d)die Vornamen des Kindes nach der Annahme als Kind unde)soweit bekannt die Staatsangehörigkeit des Kindes nach der Annahme als Kind, das Datum der Zustimmung des Heimatstaates nach Artikel 17 Buchstabe c des Adoptionsübereinkommens, das Datum der Entscheidung über die Annahme als Kind und ihres Wirksamwerdens, den Familiennamen des Kindes nach der Annahme als Kind, falls er vom Familiennamen der Annehmenden abweicht, die Vornamen des Kindes nach der Annahme als Kind und soweit bekannt die Staatsangehörigkeit des Kindes nach der Annahme als Kind,
+1. wenn das Verfahren mit der Annahme des Kindes abgeschlossen wird:
+
+a) das Datum der Zustimmung des Heimatstaates nach Artikel 17 Buchstabe c des Adoptionsübereinkommens,
+
+b) das Datum der Entscheidung über die Annahme als Kind und ihres Wirksamwerdens,
+
+c) den Familiennamen des Kindes nach der Annahme als Kind, falls er vom Familiennamen der Annehmenden abweicht,
+
+d) die Vornamen des Kindes nach der Annahme als Kind und
+
+e) soweit bekannt die Staatsangehörigkeit des Kindes nach der Annahme als Kind,
 
 2. wenn die Annahme des Kindes nicht erfolgt: die Mitteilung dieser Tatsache.
 
-## Abschnitt 3: Adoptionsvermittlungsverfahren im
-Verhältnis zu sonstigen Staaten
+## Abschnitt 3: Adoptionsvermittlungsverfahren im Verhältnis zu sonstigen Staaten
 
 ### § 5 — Einmalige Meldung
 

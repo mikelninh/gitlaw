@@ -20,6 +20,18 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und des § 30 Absatz 5 d
 
 2. Leitung von wirtschaftlichen Geschäftsbetrieben des Sports, wie Sportanlagen, Agenturen und Veranstalter, bewegungstherapeutischen Einrichtungen, Sport- und Gesundheitszentren.
 
+Hierzu gehören insbesondere:
+
+1. Entwicklung und Umsetzung von allgemeinen sowie zielgruppenspezifischen Angeboten und Projekten,
+
+2. Konzeption und Organisation von regionalen, nationalen und internationalen Veranstaltungen im Sport,
+
+3. Planung, Konzeption und Durchführung von Marketingmaßnahmen,
+
+4. Personal- und Organisationsentwicklung,
+
+5. Personalführung und Qualifizierung der Mitarbeiter durch Aus- und Weiterbildung.
+
 (3) Die erfolgreich abgelegte Prüfung führt zum anerkannten Fortbildungsabschluss „Geprüfter Sportfachwirt“ oder „Geprüfte Sportfachwirtin“.
 
 ### § 2 — Zulassungsvoraussetzungen
@@ -33,6 +45,8 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und des § 30 Absatz 5 d
 3. eine mit Erfolg abgelegte Abschlussprüfung in einem anderen anerkannten Ausbildungsberuf und danach eine mindestens zweijährige Berufspraxis oder
 
 4. eine mindestens vierjährige Berufspraxis
+
+nachweist.
 
 (2) Zur Prüfung im Prüfungsteil „Handlungsspezifische Qualifikationen“ ist zuzulassen, wer Folgendes nachweist:
 
@@ -126,6 +140,16 @@ Auf Grund des § 53 Absatz 1 in Verbindung mit Absatz 2 und des § 30 Absatz 5 d
 
 3. Personalentwicklung.
 
+(5) Die schriftliche Prüfung besteht für jeden Qualifikationsbereich aus einer unter Aufsicht anzufertigenden Arbeit, deren Mindestbearbeitungszeiten jeweils betragen:
+
+| 1. | Volks- und Betriebswirtschaft | 60 Minuten, |
+| --- | --- | --- |
+| 2. | Rechnungswesen | 90 Minuten, |
+| 3. | Recht und Steuern | 60 Minuten, |
+| 4. | Unternehmensführung | 90 Minuten. |
+
+Die Gesamtdauer soll jedoch 330 Minuten nicht überschreiten.
+
 (6) Wurden in nicht mehr als einem Qualifikationsbereich mangelhafte Prüfungsleistungen erbracht, ist in diesem Qualifikationsbereich eine mündliche Ergänzungsprüfung anzubieten. Bei einer oder mehreren ungenügenden Leistungen besteht diese Möglichkeit nicht. Die Ergänzungsprüfung soll anwendungsbezogen durchgeführt werden und in der Regel nicht länger als 15 Minuten dauern. Die Bewertungen der schriftlichen Prüfungsleistung und der mündlichen Ergänzungsprüfung werden zu einer Note zusammengefasst. Dabei wird die Bewertung der schriftlichen Prüfungsleistung doppelt gewichtet.
 
 ### § 5 — Handlungsspezifische Qualifikationen
@@ -212,7 +236,17 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. die schriftliche Situationsaufgabe nach § 5 Absatz 6 Satz 1,
 
-2. nach Maßgabe der Sätze 2 und 3 a)das situationsbezogene Fachgespräch nach § 3 Absatz 5 Satz 1 undb)die Präsentation nach § 3 Absatz 5 Satz 1. das situationsbezogene Fachgespräch nach § 3 Absatz 5 Satz 1 und die Präsentation nach § 3 Absatz 5 Satz 1.
+2. nach Maßgabe der Sätze 2 und 3
+
+a) das situationsbezogene Fachgespräch nach § 3 Absatz 5 Satz 1 und
+
+b) die Präsentation nach § 3 Absatz 5 Satz 1.
+
+Aus den einzelnen Bewertungen des situationsbezogenen Fachgesprächs und der Präsentation wird als zusammengefasste Bewertung das gewichtete arithmetische Mittel berechnet. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung des situationsbezogenen Fachgesprächs mit zwei Dritteln und
+
+2. die Bewertung der Präsentation mit einem Drittel.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -222,7 +256,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Qualifikationsbereich des Prüfungsteils „Wirtschaftsbezogene Qualifikationen“,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)in der schriftlichen Situationsaufgabe undb)in der zusammengefassten Bewertung für das situationsbezogene Fachgespräch und der Präsentation. in der schriftlichen Situationsaufgabe und in der zusammengefassten Bewertung für das situationsbezogene Fachgespräch und der Präsentation.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) in der schriftlichen Situationsaufgabe und
+
+b) in der zusammengefassten Bewertung für das situationsbezogene Fachgespräch und der Präsentation.
 
 (2) Ist die Prüfung bestanden, sind die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl zu runden:
 
@@ -236,7 +274,13 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. die Bewertung für den Prüfungsteil „Wirtschaftsbezogene Qualifikationen“ mit 25 Prozent,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)die Bewertung der schriftlichen Situationsaufgabe mit 50 Prozent undb)die zusammengefasste Bewertung für das situationsbezogene Fachgespräch und der Präsentation mit 25 Prozent. die Bewertung der schriftlichen Situationsaufgabe mit 50 Prozent und die zusammengefasste Bewertung für das situationsbezogene Fachgespräch und der Präsentation mit 25 Prozent.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) die Bewertung der schriftlichen Situationsaufgabe mit 50 Prozent und
+
+b) die zusammengefasste Bewertung für das situationsbezogene Fachgespräch und der Präsentation mit 25 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -284,11 +328,71 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2347 – 2348)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2348 – 2349)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -302,11 +406,23 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Wirtschaftsbezogene Qualifikationen“ a)Benennung und Bewertung dieses Prüfungsteils mit Punkten und Note sowieb)Benennung und Bewertung der vier Qualifikationsbereiche mit Punkten, Benennung und Bewertung dieses Prüfungsteils mit Punkten und Note sowie Benennung und Bewertung der vier Qualifikationsbereiche mit Punkten,
+1. zum Prüfungsteil „Wirtschaftsbezogene Qualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung des Prüfungsteils,b)Benennung der schriftlichen Situationsaufgabe mit Punkten und Note sowiec)Benennung des situationsbezogenen Fachgesprächs mit Präsentation mit Punkten und Note, Benennung des Prüfungsteils, Benennung der schriftlichen Situationsaufgabe mit Punkten und Note sowie Benennung des situationsbezogenen Fachgesprächs mit Präsentation mit Punkten und Note,
+a) Benennung und Bewertung dieses Prüfungsteils mit Punkten und Note sowie
+
+b) Benennung und Bewertung der vier Qualifikationsbereiche mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung des Prüfungsteils,
+
+b) Benennung der schriftlichen Situationsaufgabe mit Punkten und Note sowie
+
+c) Benennung des situationsbezogenen Fachgesprächs mit Präsentation mit Punkten und Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

@@ -1,5 +1,4 @@
-# Verordnung über die Übertragung von Aufgaben und Befugnissen eines 
-Sicherungsfonds für die Krankenversicherung an die Medicator AG
+# Verordnung über die Übertragung von Aufgaben und Befugnissen eines Sicherungsfonds für die Krankenversicherung an die Medicator AG
 
 **Abkürzung:** SichKVV
 **Ausfertigungsdatum:** 2006-05-11

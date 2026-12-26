@@ -1,5 +1,4 @@
-# Leitsätze für die Preisermittlung auf Grund von Selbstkosten (Anlage
-zur Verordnung PR Nr. 30/53 vom 21. November 1953)
+# Leitsätze für die Preisermittlung auf Grund von Selbstkosten (Anlage zur Verordnung PR Nr. 30/53 vom 21. November 1953)
 
 **Abkürzung:** PreisLS
 **Ausfertigungsdatum:** 1953-11-21
@@ -9,13 +8,88 @@ zur Verordnung PR Nr. 30/53 vom 21. November 1953)
 
 ### Inhaltsübersicht
 
+| I. | Allgemeines |  |  |
+| --- | --- | --- | --- |
+|  |  | Nr. 1 | Geltungsbereich |
+| Nr. 2 | Einrichtung und Ausgestaltung des Rechnungswesens |  |  |
+| Nr. 3 | Erklärung des Auftragnehmers |  |  |
+| II. | Preisermittlung auf Grund von Selbstkosten |  |  |
+|  |  | Nr. 4 | Kosten und Selbstkostenpreise |
+| Nr. 5 | Arten der Preisermittlung auf Grund von Selbstkosten |  |  |
+| Nr. 6 | Arten der Selbstkostenpreise |  |  |
+| Nr. 7 | Mengenansatz |  |  |
+| Nr. 8 | Bewertung |  |  |
+| Nr. 9 | Allgemeine Angaben zu Preiskalkulationen |  |  |
+| Nr. 10 | Gliederung der Preiskalkulationen |  |  |
+| III. | Bestandteile des Selbstkostenpreises |  |  |
+|  | A. | Stoffe |  |
+|  | Nr. 11 | Fertigungsstoffe |  |
+| Nr. 12 | Auswärtige Bearbeitung |  |  |
+| Nr. 13 | Hilfs- und Betriebsstoffe |  |  |
+| Nr. 14 | Sonderbetriebsmittel |  |  |
+| Nr. 15 | Brennstoffe und Energie |  |  |
+| Nr. 16 | Mengenermittlung |  |  |
+| Nr. 17 | Bewertung |  |  |
+| Nr. 18 | Einstandspreis |  |  |
+| Nr. 19 | Zulieferungen aus eigenen Vorbetrieben |  |  |
+| Nr. 20 | Beistellung von Stoffen |  |  |
+| Nr. 21 | Reststoffe |  |  |
+| B. | Löhne, Gehälter und andere Personalkosten |  |  |
+|  | Nr. 22 | Verrechnung |  |
+| Nr. 23 | Ansatz |  |  |
+| Nr. 24 | Bewertung |  |  |
+| Nr. 25 | Sozialkosten |  |  |
+| C. | Instandhaltung und Instandsetzung |  |  |
+|  | Nr. 26 | Ansatz |  |
+| D. | Entwicklungs- und Entwurfs- und Versuchsaufträge |  |  |
+|  | Nr. 27 | "Freie" und "gebundene" Entwicklung |  |
+| Nr. 28 | Nachweis |  |  |
+| E. | Fertigungsanlauf, Bauartänderungen |  |  |
+|  | Nr. 29 | Ansatz |  |
+| F. | Steuern, Gebühren, Beiträge |  |  |
+|  | Nr. 30 | Steuern |  |
+| Nr. 31 | Lastenausgleich |  |  |
+| Nr. 32 | Gebühren und Beiträge |  |  |
+| G. | Lizenzen, Patente und gewerblicher Rechtsschutz |  |  |
+|  | Nr. 33 | Ansatz und Verrechnung |  |
+| H. | Mieten, Büro-, Werbe- und Transportkosten und dgl. |  |  |
+|  | Nr. 34 | Mengenansatz und Bewertung |  |
+| I. | Vertriebssonderkosten |  |  |
+|  | Nr. 35 | Vertreterprovisionen |  |
+| Nr. 36 | Versandbedingungen und Versandkosten |  |  |
+| K | Kalkulatorische Kosten |  |  |
+|  | a) | Anlageabschreibungen |  |
+|  | Nr. 37 | Begriff |  |
+| Nr. 38 | Abschreibungsbetrag und Bewertungsgrundsatz |  |  |
+| Nr. 39 | Nutzung der Anlagen |  |  |
+| Nr. 40 | Berücksichtigung abweichender Kosten |  |  |
+| Nr. 41 | Sonderabschreibungen |  |  |
+| Nr. 42 | Anlagenachweis |  |  |
+| b) | Zinsen |  |  |
+|  | Nr. 43 | Bemessung |  |
+| Nr. 44 | Ermittlung des betriebsnotwendigen Kapitals |  |  |
+| Nr. 45 | Wertansatz des betriebsnotwendigen Vermögens |  |  |
+| Nr. 46 | Mengenansatz des betriebsnotwendigen Vermögens |  |  |
+| c) | Einzelwagnisse |  |  |
+|  | Nr. 47 | Abgrenzung |  |
+| Nr. 48 | Verrechnung |  |  |
+| Nr. 49 | Ermittlung der kalkulatorischen Wagniskosten |  |  |
+| Nr. 50 | Nachweis |  |  |
+| L. | Kalkulatorischer Gewinn |  |  |
+|  | Nr. 51 | Begriff |  |
+| Nr. 52 | Höhe und Zurechnung |  |  |
+
 ## I.: Allgemeines
 
 ### Nr 1 — Geltungsbereich
 
 (1) Die Leitsätze regeln die Preisermittlung auf Grund von Selbstkosten,
 
-a) soweit Rechtsverordnungen oder Verfügungenaa)die Anwendung dieser Leitsätze vorschreiben oder bb)dem Auftraggeber das Recht einräumen, die Anwendung dieser Leitsätze zu fordern und er von diesem Recht Gebrauch macht oder die Anwendung dieser Leitsätze vorschreiben oder dem Auftraggeber das Recht einräumen, die Anwendung dieser Leitsätze zu fordern und er von diesem Recht Gebrauch macht oder
+a) soweit Rechtsverordnungen oder Verfügungen
+
+aa) die Anwendung dieser Leitsätze vorschreiben oder
+
+bb) dem Auftraggeber das Recht einräumen, die Anwendung dieser Leitsätze zu fordern und er von diesem Recht Gebrauch macht oder
 
 b) soweit Auftraggeber und Auftragnehmer die Anwendung dieser Leitsätze preisrechtlich zulässig vereinbaren.
 
@@ -75,9 +149,13 @@ c) durch Vorkalkulationen der Kosten einzelner und durch Nachkalkulationen der K
 
 (1) Soweit Abschnitt III nichts Abweichendes bestimmt, sind unter Berücksichtigung des Grundsatzes wirtschaftlicher Betriebsführung als Mengensätze zugrundezulegen
 
-a) bei Preisvereinbarungen auf Grund von Vorkalkulationen die bei der Leistungserstellung zu verbrauchenden Güter und in Anspruch zu nehmenden Dienste, wie sie im Zeitpunkt der Angebotsabgabe voraussehbar sind,
+a) bei Preisvereinbarungen auf Grund von Vorkalkulationen
 
-b) bei Preisvereinbarungen auf Grund von Nachkalkulationen die bei der Leistungserstellung tatsächlich verbrauchten Güter und in Anspruch genommenen Dienste.
+die bei der Leistungserstellung zu verbrauchenden Güter und in Anspruch zu nehmenden Dienste, wie sie im Zeitpunkt der Angebotsabgabe voraussehbar sind,
+
+b) bei Preisvereinbarungen auf Grund von Nachkalkulationen
+
+die bei der Leistungserstellung tatsächlich verbrauchten Güter und in Anspruch genommenen Dienste.
 
 (2) Bei Preisvereinbarungen auf der Grundlage der Vorkalkulation der Kosten einzelner und der Nachkalkulation der Kosten der übrigen Kalkulationsbereiche gelten die Bestimmungen des Absatzes 1 jeweils für die einzelnen Kalkulationsbereiche entsprechend.
 
@@ -90,6 +168,8 @@ b) bei Preisvereinbarungen auf Grund von Nachkalkulationen die bei der Leistungs
 a) bei Preisvereinbarungen auf Grund von Vorkalkulationen Tagespreise für Güter und entsprechende Entgelte für Dienste, abgestellt auf den Zeitpunkt der Angebotsabgabe,
 
 b) bei Preisvereinbarungen auf Grund von Nachkalkulationen Anschaffungspreise für Güter und entsprechende Entgelte für Dienste, soweit Güter und Dienste für den Auftrag besonders beschafft wurden,
+
+Tagespreise, abgestellt auf den Zeitpunkt der Lagerentnahme, soweit Stoffe nicht besonders für den Auftrag beschafft, sondern dem Lager entnommen wurden.
 
 (3) Bei Preisvereinbarungen auf der Grundlage der Vorkalkulation der Kosten einzelner und der Nachkalkulation der Kosten der übrigen Kalkulationsbereiche gelten die Bestimmungen des Absatzes 2 jeweils für die einzelnen Kalkulationsbereiche entsprechend.
 
@@ -123,11 +203,31 @@ b) die den abgerechneten Leistungen vorausgegangenen und laut Auftragsbestand od
 
 (3) Unter Beachtung von Nummer 2 ist unbeschadet einer den Bedürfnissen einer prüfungsfähigen Preisermittlung entsprechenden, weitergehenden betriebsindividuellen Gliederung oder sonst vereinbarten Gliederung mindestens wie folgt nach Kalkulationsbereichen zu gliedern, soweit in den Absätzen 4 bis 6 nichts anderes bestimmt wird:
 
+Fertigungsstoffkosten
+
+Fertigungskosten
+
+Entwicklungs- und Entwurfskosten
+
+Verwaltungskosten
+
+Vertriebskosten
+
+Selbstkosten
+
+Kalkulatorischer Gewinn
+
+Selbstkostenpreis
+
 (4) Innerhalb der Kalkulationsbereiche sind Einzel- und Gemeinkosten getrennt auszuweisen, soweit dies nach dem angewandten Kalkulationsverfahren (vgl. Nummer 5 Absatz 2) möglich und branchenüblich ist. Innerhalb der Einzelkosten ist gegebenenfalls nach Fertigungs- und Sondereinzelkosten zu unterscheiden. Sonderkosten, die nach Abschnitt III ausgewiesen werden müssen, sind in den entsprechenden Kalkulationsbereichen aufzuführen.
 
 (5) Die Zwischensumme Herstellkosten ist an der Stelle einzuordnen, an der sie branche- oder betriebsüblich gezogen wird.
 
 (6) Soweit es die Wirtschaftlichkeit der Rechnungsführung erfordert, können folgende Gemeinkosten zusammengefaßt werden:
+
+Stoffgemeinkosten und Fertigungsgemeinkosten,
+
+Verwaltungsgemeinkosten und Vertriebsgemeinkosten.
 
 (7) Läßt es die Kostenrechnung unter Beachtung der Grundsätze eines geordneten Rechnungswesens gemäß Nummer 2 zu, so kann sich die Nachkalkulation auf die Erfassung der Unterschiedsbeträge gegenüber der Vorkalkulation beschränken.
 
@@ -205,9 +305,13 @@ c) auswärts bezogene Fertigerzeugnisse (vollständig fertige Erzeugnisse, die a
 
 (2) Bei Zulieferungen nicht marktgängiger Leistungen aus eigenen Vorbetrieben gelten als Einstandspreise:
 
-a) falls solche Lieferungen in einem Geschäftszweig üblich sind, die nach diesen Leitsätzen ermittelten Selbstkosten,
+a) falls solche Lieferungen in einem Geschäftszweig üblich sind,
 
-b) falls solche Zulieferungen in einem Geschäftszweig nicht üblich sind, die nach diesen Leitsätzen ermittelten Selbstkostenpreise.
+die nach diesen Leitsätzen ermittelten Selbstkosten,
+
+b) falls solche Zulieferungen in einem Geschäftszweig nicht üblich sind,
+
+die nach diesen Leitsätzen ermittelten Selbstkostenpreise.
 
 ### Nr 20 — Beistellung von Stoffen, Personal oder Anlagen
 
@@ -225,7 +329,9 @@ Vom Auftraggeber kostenlos beigestellte Stoffe, Personal oder Anlagen sind, sowe
 
 (1) Bei Löhnen, Gehältern und kalkulatorischem Unternehmerlohn sind im Falle der Anwendung des Zuschlagsverfahrens gemäß Nummer 5 Abs. 2b zu unterscheiden
 
-a) unmittelbar dem Kostenträger zurechenbare Kosten: Fertigungslöhne, Fertigungsgehälter und unmittelbar auf die Fertigung entfallender Unternehmerlohn (Unternehmerfertigungslohn),
+a) unmittelbar dem Kostenträger zurechenbare Kosten:
+
+Fertigungslöhne, Fertigungsgehälter und unmittelbar auf die Fertigung entfallender Unternehmerlohn (Unternehmerfertigungslohn),
 
 b) mittelbar dem Kostenträger zurechenbare Kosten: Hilfslöhne, sonstige Gehälter und nicht unmittelbar auf die Fertigung entfallender Unternehmerlohn.
 
@@ -273,8 +379,7 @@ a) sofern durch die Instandsetzung der Wert des Anlagegegenstands gegenüber dem
 
 b) sofern die Instandsetzung bezweckt, die Lebensdauer des Anlagegegenstands über die ursprüngliche technisch bedingte Lebensdauer hinaus (vgl. Nummer 39 Absatz 1) zu verlängern.
 
-## D.: Entwicklungs-, und Entwurfs- und
-Versuchsaufträge
+## D.: Entwicklungs-, und Entwurfs- und Versuchsaufträge
 
 ### Nr 27 — "Freie" und "gebundene" Entwicklung
 
@@ -298,7 +403,15 @@ Soweit bei einem Auftrag zusätzliche, im Regelfall nicht vorkommende Stoffkoste
 
 Für die Zwecke der Preisermittlung auf Grund von Selbstkosten sind zu unterscheiden
 
-a) Steuern, die Kosten im Sinne dieser Leitsätze sind (kalkulierbare Steuern), insbesondere die Gewerbesteuer, die Vermögensteuer, die Grundsteuer und die Kraftfahrzeugsteuer. Als Sonderkosten sind in den Kalkulationen auszuweisenaa)die auf den Lieferungen und sonstigen Leistungen des Auftragnehmers lastende Umsatzsteuer ohne Abzug der nach dem Umsatzsteuergesetz abziehbaren Steuern und Beträge. Die an die Lieferungen und sonstigen Leistungen des Auftragnehmers gebundenen Umsatzsteuerminderungen sind zu berücksichtigen;bb)besondere auf dem Erzeugnis lastende Verbrauchsteuern. die auf den Lieferungen und sonstigen Leistungen des Auftragnehmers lastende Umsatzsteuer ohne Abzug der nach dem Umsatzsteuergesetz abziehbaren Steuern und Beträge. Die an die Lieferungen und sonstigen Leistungen des Auftragnehmers gebundenen Umsatzsteuerminderungen sind zu berücksichtigen; besondere auf dem Erzeugnis lastende Verbrauchsteuern.
+a) Steuern, die Kosten im Sinne dieser Leitsätze sind (kalkulierbare Steuern), insbesondere
+
+die Gewerbesteuer, die Vermögensteuer, die Grundsteuer und die Kraftfahrzeugsteuer.
+
+Als Sonderkosten sind in den Kalkulationen auszuweisen
+
+aa) die auf den Lieferungen und sonstigen Leistungen des Auftragnehmers lastende Umsatzsteuer ohne Abzug der nach dem Umsatzsteuergesetz abziehbaren Steuern und Beträge. Die an die Lieferungen und sonstigen Leistungen des Auftragnehmers gebundenen Umsatzsteuerminderungen sind zu berücksichtigen;
+
+bb) besondere auf dem Erzeugnis lastende Verbrauchsteuern.
 
 b) Steuern, die nicht Kosten im Sinne dieser Leitsätze sind (nicht kalkulierbare Steuern), insbesondere die Einkommen-, Körperschaft- und Kirchensteuer, die Erbschaft- und Schenkungsteuer.
 
@@ -310,8 +423,7 @@ b) Steuern, die nicht Kosten im Sinne dieser Leitsätze sind (nicht kalkulierbar
 
 (2) Nicht auf gesetzlichen Verpflichtungen beruhende Beiträge oder Zuwendungen an Vereinigungen und Körperschaften, die dem Betriebsinteresse dienen, können in angemessener Höhe berücksichtigt werden.
 
-## G.: Lizenzen, Patente und gewerblicher
-Rechtsschutz
+## G.: Lizenzen, Patente und gewerblicher Rechtsschutz
 
 ### Nr 33 — Ansatz und Verrechnung
 
@@ -321,12 +433,23 @@ Rechtsschutz
 
 (3) Lizenzgebühren, sowie Gebühren für den gewerblichen Rechtsschutz, Fremd- und Eigenpatentkosten sind in den Kalkulationen als Sonderkosten auszuweisen, sofern sie bestimmte Erzeugnisse oder Erzeugnisgruppen betreffen.
 
-## H.: Mieten, Büro-, Werbe- und
-Transportkosten und dgl.
+## H.: Mieten, Büro-, Werbe- und Transportkosten und dgl.
 
 ### Nr 34 — Mengenansatz und Bewertung
 
 Für die Bemessung sonstiger Kostenarten, insbesondere der
+
+Mieten und Pachten
+
+Bürokosten
+
+Werbe- und Repräsentationskosten
+
+Transportkosten
+
+Kosten des Zahlungsverkehrs
+
+gelten die Nummern 4 und 16 bis 21 sinngemäß.
 
 ## I.: Vertriebssonderkosten
 

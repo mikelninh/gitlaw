@@ -13,7 +13,13 @@
 
 (3) Durch die Prüfung ist festzustellen, ob die zu prüfende Person nach § 53b Absatz 2 Satz 1 des Berufsbildungsgesetzes die erforderlichen Fertigkeiten, Kenntnisse und Fähigkeiten, die sie in der Regel im Rahmen der Berufsausbildung erworben hat, vertieft hat und die in der Regel im Rahmen der Berufsausbildung erworbene berufliche Handlungsfähigkeit um neue Fertigkeiten, Kenntnisse und Fähigkeiten ergänzt hat. Insbesondere ist festzustellen, ob die zu prüfende Person in der Lage ist, eigenständig und verantwortlich Datenanalysen betriebs- und produktionswirtschaftlicher Geschäftsprozesse vorzubereiten, zu planen und durchzuführen, die aus der Datenanalyse gewonnenen Ergebnisse zu bewerten und Vorschläge zur Prozessoptimierung abzuleiten sowie dabei die Dimensionen des nachhaltigen Wirtschaftens und auch deren ethische Aspekte zu berücksichtigen. Im Einzelnen umfasst dies insbesondere folgende Tätigkeiten:
 
-1. Ermitteln von Anforderungen an die Datenanalyse betriebs- und produktionswirtschaftlicher Geschäftsprozesse unter Berücksichtigung von a)Kundenanforderungen,b)Datenzugangsberechtigungen sowiec)technischen und organisatorischen Voraussetzungen, Kundenanforderungen, Datenzugangsberechtigungen sowie technischen und organisatorischen Voraussetzungen,
+1. Ermitteln von Anforderungen an die Datenanalyse betriebs- und produktionswirtschaftlicher Geschäftsprozesse unter Berücksichtigung von
+
+a) Kundenanforderungen,
+
+b) Datenzugangsberechtigungen sowie
+
+c) technischen und organisatorischen Voraussetzungen,
 
 2. Bewerten und Auswählen von Werkzeugen und Methoden zur Analyse von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und Daten,
 
@@ -59,17 +65,91 @@ Die Prüfung findet im Prüfungsbereich „Datenanalysen zur Optimierung von bet
 
 Im Prüfungsbereich „Datenanalysen zur Optimierung von betriebs- und produktionswirtschaftlichen Prozessen planen, durchführen und evaluieren“ hat die zu prüfende Person nachzuweisen, dass sie in der Lage ist, in unterschiedlichen Anwendungsszenarien Datenanalysen von betriebs- und produktionswirtschaftlichen Geschäftsprozessen nach kundenspezifischen Anforderungen zu planen, durchzuführen, die Ergebnisse der Datenanalysen zu bewerten und den Analyseprozess zu evaluieren. Dabei hat sie nachzuweisen, dass sie Anforderungen an die Datenanalyse ermitteln, geeignete Datenbestände identifizieren und aufbereiten, Analyseverfahren auswählen und anwenden sowie aus den Analyseergebnissen Erkenntnisse zur Prozessoptimierung ableiten und den Analyseprozess evaluieren kann. In diesem Rahmen wird aus den Inhalten der folgenden Qualifikationsschwerpunkte geprüft:
 
-1. Qualifikationsschwerpunkt „Anforderungen an die Datenanalyse ermitteln“: a)Identifizieren von Kundenanforderungen unter Berücksichtigung der relevanten betriebs- und produktionswirtschaftlichen Geschäftsprozesse und von deren Zusammenwirken im Unternehmen,b)Ermitteln der Fragestellung und Intention der Datenanalyse gemeinsam mit den Stakeholdern,c)Bewerten und Dokumentieren der Berechtigung zur Sammlung, Nutzung, Verknüpfung und Auswertung der Daten unter Berücksichtigung rechtlicher Vorgaben und ethischer Aspekte sowied)Ermitteln und Dokumentieren technischer und organisatorischer Voraussetzungen für den Zugriff auf vorhandene Datenbestände, Datenarchitekturen, Datenmodelle und Auswertungsverfahren, Identifizieren von Kundenanforderungen unter Berücksichtigung der relevanten betriebs- und produktionswirtschaftlichen Geschäftsprozesse und von deren Zusammenwirken im Unternehmen, Ermitteln der Fragestellung und Intention der Datenanalyse gemeinsam mit den Stakeholdern, Bewerten und Dokumentieren der Berechtigung zur Sammlung, Nutzung, Verknüpfung und Auswertung der Daten unter Berücksichtigung rechtlicher Vorgaben und ethischer Aspekte sowie Ermitteln und Dokumentieren technischer und organisatorischer Voraussetzungen für den Zugriff auf vorhandene Datenbestände, Datenarchitekturen, Datenmodelle und Auswertungsverfahren,
+1. Qualifikationsschwerpunkt „Anforderungen an die Datenanalyse ermitteln“:
 
-2. Qualifikationsschwerpunkt „Datenanalyse betriebs- und produktionswirtschaftlicher Geschäftsprozesse vorbereiten“: a)Analysieren von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und von deren Zusammenwirken im Unternehmen sowie Ableiten von Optimierungspotenzialen anhand der ermittelten Daten,b)Analysieren und Bereinigen vorhandener Datenbestände,c)Analysieren vorhandener Datenbankarchitekturen und Datenmodelle sowie Planen der Optimierung dieser Datenbankarchitekturen und Datenmodelle,d)Identifizieren von Schnittstellen für den Datenimport und -export,e)Anpassen von Datenformaten sowief)Entwerfen und Testen von Regeln für den Datenfluss, Analysieren von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und von deren Zusammenwirken im Unternehmen sowie Ableiten von Optimierungspotenzialen anhand der ermittelten Daten, Analysieren und Bereinigen vorhandener Datenbestände, Analysieren vorhandener Datenbankarchitekturen und Datenmodelle sowie Planen der Optimierung dieser Datenbankarchitekturen und Datenmodelle, Identifizieren von Schnittstellen für den Datenimport und -export, Anpassen von Datenformaten sowie Entwerfen und Testen von Regeln für den Datenfluss,
+a) Identifizieren von Kundenanforderungen unter Berücksichtigung der relevanten betriebs- und produktionswirtschaftlichen Geschäftsprozesse und von deren Zusammenwirken im Unternehmen,
 
-3. Qualifikationsschwerpunkt „Daten analysieren und Ergebnisse bewerten“: a)Einsetzen analytischer und statistischer Methoden und Algorithmen zur Datenanalyse,b)Einsetzen von Verfahren des maschinellen Lernens zur Datenanalyse,c)Bewerten, Auswählen und Einsetzen von Werkzeugen zur Datenanalyse,d)Auswählen geeigneter Möglichkeiten zur Visualisierung und zur Bewertung der zu analysierenden Daten,e)Visualisieren der zu analysierenden Daten,f)Bewerten der Ergebnisse der Datenanalyse und Ableiten von Verbesserungen der Analyse- und Darstellungsmethodik,g)Bestimmen geeigneter Programmiersprachen mit integrierten Auswertungsverfahren und Visualisierungswerkzeugen sowie Anwenden dieser Verfahren und Werkzeuge für den Datenanalyseprozess,h)Unterstützen bei der Steuerung von Prozessen zur Entwicklung von Simulationsmodellen und -verfahren,i)Anwenden von Simulationsverfahren,j)Anfertigen von Dokumentationen des Analyseprozesses,k)Interpretieren, Bewerten und Dokumentieren von Datenanalyseergebnissen sowiel)Aufbereiten und Vorstellen von Datenanalyseergebnissen sowie Ableiten von Empfehlungen zur Optimierung betriebs- und produktionswirtschaftlicher Geschäftsprozesse, Einsetzen analytischer und statistischer Methoden und Algorithmen zur Datenanalyse, Einsetzen von Verfahren des maschinellen Lernens zur Datenanalyse, Bewerten, Auswählen und Einsetzen von Werkzeugen zur Datenanalyse, Auswählen geeigneter Möglichkeiten zur Visualisierung und zur Bewertung der zu analysierenden Daten, Visualisieren der zu analysierenden Daten, Bewerten der Ergebnisse der Datenanalyse und Ableiten von Verbesserungen der Analyse- und Darstellungsmethodik, Bestimmen geeigneter Programmiersprachen mit integrierten Auswertungsverfahren und Visualisierungswerkzeugen sowie Anwenden dieser Verfahren und Werkzeuge für den Datenanalyseprozess, Unterstützen bei der Steuerung von Prozessen zur Entwicklung von Simulationsmodellen und -verfahren, Anwenden von Simulationsverfahren, Anfertigen von Dokumentationen des Analyseprozesses, Interpretieren, Bewerten und Dokumentieren von Datenanalyseergebnissen sowie Aufbereiten und Vorstellen von Datenanalyseergebnissen sowie Ableiten von Empfehlungen zur Optimierung betriebs- und produktionswirtschaftlicher Geschäftsprozesse,
+b) Ermitteln der Fragestellung und Intention der Datenanalyse gemeinsam mit den Stakeholdern,
 
-4. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Optimierung durchführen“: a)Bewerten und kritisches Reflektieren von Prozessschritten zur Datenanalyse sowie Initiieren von Verbesserungen,b)Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Analyseverfahren,c)Dokumentieren der Evaluation von Datenanalyseprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement sowied)Entwickeln von systemübergreifenden Regeln zur Überwachung und Einhaltung der Datenqualität, Bewerten und kritisches Reflektieren von Prozessschritten zur Datenanalyse sowie Initiieren von Verbesserungen, Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Analyseverfahren, Dokumentieren der Evaluation von Datenanalyseprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement sowie Entwickeln von systemübergreifenden Regeln zur Überwachung und Einhaltung der Datenqualität,
+c) Bewerten und Dokumentieren der Berechtigung zur Sammlung, Nutzung, Verknüpfung und Auswertung der Daten unter Berücksichtigung rechtlicher Vorgaben und ethischer Aspekte sowie
 
-5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“: a)Ermitteln von Anforderungen an Datensicherheitskonzepte,b)Mitwirken bei der Entwicklung von Datensicherheitskonzepten,c)Berücksichtigen und Umsetzen von Datensicherheitskonzepten,d)Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowiee)Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie Ermitteln von Anforderungen an Datensicherheitskonzepte, Mitwirken bei der Entwicklung von Datensicherheitskonzepten, Berücksichtigen und Umsetzen von Datensicherheitskonzepten, Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+d) Ermitteln und Dokumentieren technischer und organisatorischer Voraussetzungen für den Zugriff auf vorhandene Datenbestände, Datenarchitekturen, Datenmodelle und Auswertungsverfahren,
 
-6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“: a)Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,b)organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,c)Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,d)projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,e)Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowief)Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen. Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten, organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes, Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten, projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase, Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
+2. Qualifikationsschwerpunkt „Datenanalyse betriebs- und produktionswirtschaftlicher Geschäftsprozesse vorbereiten“:
+
+a) Analysieren von betriebs- und produktionswirtschaftlichen Geschäftsprozessen und von deren Zusammenwirken im Unternehmen sowie Ableiten von Optimierungspotenzialen anhand der ermittelten Daten,
+
+b) Analysieren und Bereinigen vorhandener Datenbestände,
+
+c) Analysieren vorhandener Datenbankarchitekturen und Datenmodelle sowie Planen der Optimierung dieser Datenbankarchitekturen und Datenmodelle,
+
+d) Identifizieren von Schnittstellen für den Datenimport und -export,
+
+e) Anpassen von Datenformaten sowie
+
+f) Entwerfen und Testen von Regeln für den Datenfluss,
+
+3. Qualifikationsschwerpunkt „Daten analysieren und Ergebnisse bewerten“:
+
+a) Einsetzen analytischer und statistischer Methoden und Algorithmen zur Datenanalyse,
+
+b) Einsetzen von Verfahren des maschinellen Lernens zur Datenanalyse,
+
+c) Bewerten, Auswählen und Einsetzen von Werkzeugen zur Datenanalyse,
+
+d) Auswählen geeigneter Möglichkeiten zur Visualisierung und zur Bewertung der zu analysierenden Daten,
+
+e) Visualisieren der zu analysierenden Daten,
+
+f) Bewerten der Ergebnisse der Datenanalyse und Ableiten von Verbesserungen der Analyse- und Darstellungsmethodik,
+
+g) Bestimmen geeigneter Programmiersprachen mit integrierten Auswertungsverfahren und Visualisierungswerkzeugen sowie Anwenden dieser Verfahren und Werkzeuge für den Datenanalyseprozess,
+
+h) Unterstützen bei der Steuerung von Prozessen zur Entwicklung von Simulationsmodellen und -verfahren,
+
+i) Anwenden von Simulationsverfahren,
+
+j) Anfertigen von Dokumentationen des Analyseprozesses,
+
+k) Interpretieren, Bewerten und Dokumentieren von Datenanalyseergebnissen sowie
+
+l) Aufbereiten und Vorstellen von Datenanalyseergebnissen sowie Ableiten von Empfehlungen zur Optimierung betriebs- und produktionswirtschaftlicher Geschäftsprozesse,
+
+4. Qualifikationsschwerpunkt „Evaluation als Basis kontinuierlicher Optimierung durchführen“:
+
+a) Bewerten und kritisches Reflektieren von Prozessschritten zur Datenanalyse sowie Initiieren von Verbesserungen,
+
+b) Einleiten von Maßnahmen zur Optimierung von Datenmodellen und Analyseverfahren,
+
+c) Dokumentieren der Evaluation von Datenanalyseprozessen und Bereitstellen der Evaluationsergebnisse im betrieblichen Wissensmanagement sowie
+
+d) Entwickeln von systemübergreifenden Regeln zur Überwachung und Einhaltung der Datenqualität,
+
+5. Qualifikationsschwerpunkt „Organisatorische und rechtliche Vorgaben“:
+
+a) Ermitteln von Anforderungen an Datensicherheitskonzepte,
+
+b) Mitwirken bei der Entwicklung von Datensicherheitskonzepten,
+
+c) Berücksichtigen und Umsetzen von Datensicherheitskonzepten,
+
+d) Identifizieren und Bewerten von Risiken sowie Einleiten von Maßnahmen zur Minimierung von Risiken sowie
+
+e) Sicherstellen der Einhaltung organisatorischer und rechtlicher Vorgaben sowie
+
+6. Qualifikationsschwerpunkt „Projektunterstützung und -koordination“:
+
+a) Unterstützen der Projektleitung durch Übernehmen und Umsetzen von Teilprojekten,
+
+b) organisatorisches Begleiten von Projekten, insbesondere Erstellen von Projektplänen und Planen des Mitarbeitendeneinsatzes,
+
+c) Mitwirken bei der Aufwandsanalyse und -kalkulation von Projekten,
+
+d) projektbegleitendes Beraten von Kunden sowie Unterstützen und Beraten von Kunden in der Roll-out-Phase,
+
+e) Mitwirken beim Projektcontrolling, bei der Nachverfolgung von Aufgaben und beim Aufbereiten von Statusberichten sowie
+
+f) Planen und Umsetzen von projektbezogenen Schulungs- und Trainingsmaßnahmen.
 
 ### § 5 — Form und Ablauf der Prüfung
 
@@ -113,6 +193,12 @@ Im Prüfungsbereich „Datenanalysen zur Optimierung von betriebs- und produktio
 
 2. das Fachgespräch nach § 7 Absatz 3.
 
+Aus den Bewertungen der Präsentation und des Fachgesprächs wird als Bewertung der mündlichen Prüfung das gewichtete arithmetische Mittel berechnet. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung der Präsentation mit einem Drittel,
+
+2. die Bewertung des Fachgesprächs mit zwei Dritteln.
+
 ### § 9 — Bestehen der Prüfung, Gesamtnote
 
 (1) Die Prüfung ist bestanden, wenn in allen Prüfungsleistungen ohne Rundung jeweils mindestens 50 Punkte erreicht worden sind.
@@ -153,9 +239,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (5) Wer sich nach Ablauf der Frist nach Absatz 4 zur Wiederholung von Prüfungsleistungen anmeldet, muss die gesamte Fortbildungsprüfung wiederholen.
 
-### Anlage 1 — (zu den §§ 8 und 9)
+### Anlage 1 — (zu den §§ 8 und 9) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 11)
+(Fundstelle: BGBl. 2024 I Nr. 296, S. 7 - 8)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 11) Zeugnisinhalte
+
+(Fundstelle: BGBl. 2024 I Nr. 296, S. 9)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -168,6 +314,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 5. Bezeichnung und Fundstelle dieser Fortbildungsprüfungsverordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich
 

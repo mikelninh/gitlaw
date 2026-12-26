@@ -98,7 +98,9 @@ Auf Grund des § 1 Absatz 6 des Außensteuergesetzes, der durch Artikel 6 Nummer
 
 4. die mit den Bestandteilen im Sinne von Satz 1 zusammenhängenden Betriebseinnahmen und Betriebsausgaben.
 
-(3) In den Aufzeichnungen, die nach § 90 Absatz 3 der Abgabenordnung zu erstellen und nach § 90 Absatz 4 der
+Die Hilfs- und Nebenrechnung beinhaltet auch fiktive Betriebseinnahmen und fiktive Betriebsausgaben, die auf Grund anzunehmender schuldrechtlicher Beziehungen entstehen (§§ 16 und 17).
+
+(3) In den Aufzeichnungen, die nach § 90 Absatz 3 der Abgabenordnung zu erstellen und nach § 90 Absatz 4 der Abgabenordnung vorzulegen sind, sind auch darzulegen:
 
 1. die Gründe für die Zuordnung der Bestandteile, einschließlich der Gründe für die Zuordnung der Geschäftsvorfälle des Unternehmens (§ 9), der Chancen und Risiken (§ 10) und der Sicherungsgeschäfte (§ 11), sowie
 
@@ -196,6 +198,8 @@ Auf Grund des § 1 Absatz 6 des Außensteuergesetzes, der durch Artikel 6 Nummer
 
 3. bestimmte Risiken eines Geschäftsvorfalls, der nach § 9 einer Betriebsstätte zuzuordnen ist, abzusichern,
 
+so ist das Sicherungsgeschäft einschließlich der zugehörigen Vermögenswerte, die Sicherungszwecken dienen, dieser Betriebsstätte zuzuordnen.
+
 (2) Schließt ein Unternehmen ein oder mehrere Sicherungsgeschäfte zu dem Zweck ab,
 
 1. bestimmte Risiken von Personalfunktionen, die nach § 4 verschiedenen Betriebsstätten zuzuordnen sind, abzusichern,
@@ -203,6 +207,8 @@ Auf Grund des § 1 Absatz 6 des Außensteuergesetzes, der durch Artikel 6 Nummer
 2. bestimmte Risiken von Vermögenswerten, die nach den §§ 5 bis 8 verschiedenen Betriebsstätten zuzuordnen sind, abzusichern oder
 
 3. bestimmte Risiken von Geschäftsvorfällen, die nach § 9 verschiedenen Betriebsstätten zuzuordnen sind, abzusichern,
+
+und ist eine direkte Zuordnung einzelner Vermögenswerte, die Sicherungszwecken dienen, zu bestimmten Risiken nicht möglich oder würde die direkte Zuordnung einen unverhältnismäßigen Aufwand verursachen, so liegt ein mittelbarer Sicherungszusammenhang vor. In diesen Fällen sind Sicherungsgeschäfte einschließlich der zugehörigen Vermögenswerte, die Sicherungszwecken dienen, anteilig den Betriebsstätten zuzuordnen, denen die Personalfunktionen, Vermögenswerte oder Geschäftsvorfälle zuzuordnen sind, deren Risiken abgesichert werden. Der Anteil ist nach einem sachgerechten Aufteilungsschlüssel zu bestimmen.
 
 (3) Sicherungsgeschäfte sind nur dann abweichend von den Absätzen 1 und 2 zuzuordnen, wenn dies im Einzelfall zu einem Ergebnis der Betriebsstätte führt, das dem Fremdvergleichsgrundsatz besser entspricht.
 
@@ -278,7 +284,11 @@ Auf Grund des § 1 Absatz 6 des Außensteuergesetzes, der durch Artikel 6 Nummer
 
 1. die im Verhältnis zwischen der Betriebsstätte und dem übrigen Unternehmen eine Änderung der Zuordnung nach den §§ 5 bis 11 erforderlich machen oder
 
-2. die, wären die Betriebsstätte und das übrige Unternehmen voneinander unabhängige Unternehmen, a)durch schuldrechtliche Vereinbarungen geregelt würden oderb)zur Geltendmachung von Rechtspositionen führen würden. durch schuldrechtliche Vereinbarungen geregelt würden oder zur Geltendmachung von Rechtspositionen führen würden.
+2. die, wären die Betriebsstätte und das übrige Unternehmen voneinander unabhängige Unternehmen,
+
+a) durch schuldrechtliche Vereinbarungen geregelt würden oder
+
+b) zur Geltendmachung von Rechtspositionen führen würden.
 
 (2) Für anzunehmende schuldrechtliche Beziehungen sind Verrechnungspreise anzusetzen, die dem Fremdvergleichsgrundsatz entsprechen. Diese Verrechnungspreise führen zu fiktiven Betriebseinnahmen und fiktiven Betriebsausgaben.
 
@@ -287,6 +297,12 @@ Auf Grund des § 1 Absatz 6 des Außensteuergesetzes, der durch Artikel 6 Nummer
 1. § 17 anzuwenden ist oder
 
 2. auf Grund der Geschäftstätigkeit einer Betriebsstätte im laufenden Wirtschaftsjahr finanzielle Mittel der Betriebsstätte entstehen, die nachweislich für bestimmte Zwecke im übrigen Unternehmen genutzt werden.
+
+Eine anzunehmende schuldrechtliche Beziehung nach Satz 2 Nummer 2 gilt als Zurverfügungstellung finanzieller Mittel zwischen der Betriebsstätte und dem übrigen Unternehmen und endet spätestens
+
+1. mit dem Ende des laufenden Wirtschaftsjahres oder
+
+2. mit einer Anpassung des Dotationskapitals nach § 12 Absatz 6 oder § 13 Absatz 5.
 
 ### § 17 — Finanzierungsfunktion innerhalb eines Unternehmens
 
@@ -314,9 +330,19 @@ Auf Grund des § 1 Absatz 6 des Außensteuergesetzes, der durch Artikel 6 Nummer
 
 Eine Betriebsstätte,
 
-1. die Teil ist a)eines Kreditinstituts im Sinne des § 1 Absatz 1 des Kreditwesengesetzes,b)eines Finanzdienstleistungsinstituts im Sinne des § 1 Absatz 1a des Kreditwesengesetzes,c)eines Wertpapierinstituts im Sinne des § 1 Absatz 2 des Wertpapierinstitutsgesetzes oderd)eines vergleichbaren Unternehmens im Sinne des ausländischen Bankenaufsichtsrechts und eines Kreditinstituts im Sinne des § 1 Absatz 1 des Kreditwesengesetzes, eines Finanzdienstleistungsinstituts im Sinne des § 1 Absatz 1a des Kreditwesengesetzes, eines Wertpapierinstituts im Sinne des § 1 Absatz 2 des Wertpapierinstitutsgesetzes oder eines vergleichbaren Unternehmens im Sinne des ausländischen Bankenaufsichtsrechts und
+1. die Teil ist
+
+a) eines Kreditinstituts im Sinne des § 1 Absatz 1 des Kreditwesengesetzes,
+
+b) eines Finanzdienstleistungsinstituts im Sinne des § 1 Absatz 1a des Kreditwesengesetzes,
+
+c) eines Wertpapierinstituts im Sinne des § 1 Absatz 2 des Wertpapierinstitutsgesetzes oder
+
+d) eines vergleichbaren Unternehmens im Sinne des ausländischen Bankenaufsichtsrechts und
 
 2. die Bankgeschäfte betreibt,
+
+ist eine Bankbetriebsstätte, für die die §§ 1 bis 17 gelten, soweit in diesem Abschnitt keine abweichende Regelung getroffen wird.
 
 ### § 19 — Besondere Zuordnungsregelungen
 
@@ -364,6 +390,12 @@ Eine Betriebsstätte,
 
 2. nachweist, dass seine Eigenkapitalausstattung nach dem anzuwendenden Bankenaufsichtsrecht auch dann ausreichen würde, wenn es die Regelung nicht anwenden würde.
 
+Wendet das ausländische Kreditinstitut die ausländische Regelung an und wird der Nachweis nach Satz 1 Nummer 2 nicht geführt, so ist für die Ermittlung des Dotationskapitals, das der inländischen Bankbetriebsstätte zuzuordnen ist, Absatz 1 sinngemäß anzuwenden mit der Maßgabe, dass
+
+1. für die Ermittlung des Eigenkapitals, das der Berechnung zugrunde zu legen ist, das bankenaufsichtsrechtliche Kernkapital derjenigen ausländischen Kreditinstitutsgruppe maßgebend ist, die, wenn sie eine inländische Institutsgruppe wäre, die Voraussetzungen von § 10a Absatz 1 des Kreditwesengesetzes in Verbindung mit den Artikeln 92 ff. der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1, L 208 vom 2.8.2013, S. 68, L 321 vom 30.11.2013, S. 6) in der jeweils geltenden Fassung erfüllen würde, und
+
+2. für die Ermittlung des Anteils der inländischen Bankbetriebsstätte am Kernkapital der ausländischen Kreditinstitutsgruppe die Summe der risikogewichteten Positionsbeträge der Bankbetriebsstätte zur Summe der risikogewichteten Positionsbeträge der Kreditinstitutsgruppe, ohne Berücksichtigung der gruppeninternen risikogewichteten Positionsbeträge, ins Verhältnis zu setzen ist.
+
 (5) § 12 Absatz 6 ist mit der Maßgabe anzuwenden, dass die Höhe des der inländischen Bankbetriebsstätte zuzuordnenden Dotationskapitals auch anzupassen ist, soweit dies das inländische Bankenaufsichtsrecht erfordert. Im Übrigen gilt § 12 sinngemäß.
 
 (6) Die Absätze 1 bis 5 gelten nicht für inländische Betriebsstätten ausländischer Finanzdienstleistungsinstitute oder Wertpapierinstitute, die keinen bankenaufsichtsrechtlichen Eigenkapitalanforderungen unterliegen.
@@ -381,6 +413,8 @@ Eine Betriebsstätte,
 1. Teil einer inländischen Institutsgruppe, auf die § 2a des Kreditwesengesetzes anzuwenden ist, oder
 
 2. Teil einer ausländischen Institutsgruppe, auf die eine Regelung eines anderen Staates der Europäischen Union oder des Europäischen Wirtschaftsraums, die Artikel 7 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1) vergleichbar ist, anzuwenden ist,
+
+und verfügt dieses inländische Kreditinstitut über ein geringeres Kernkapital, als es nach bankenaufsichtsrechtlichen Grundsätzen für die Summe der risikogewichteten Positionsbeträge ohne Anwendung des § 2a des Kreditwesengesetzes oder der Regelung eines anderen Staates des Europäischen Wirtschaftsraums, die Artikel 7 der Verordnung (EU) Nr. 575/2013 vergleichbar ist, erforderlich ist, so kann einer ausländischen Bankbetriebsstätte dieses Kreditinstituts ein Mindestdotationskapital nach Absatz 1 nur zugeordnet werden, soweit dem übrigen Unternehmen ein Kernkapital verbleibt, das nach bankenaufsichtsrechtlichen Grundsätzen für die Summe der risikogewichteten Positionsbeträge des übrigen Unternehmens erforderlich wäre.
 
 (5) § 13 Absatz 5 ist anzuwenden mit der Maßgabe, dass die Höhe des der ausländischen Bankbetriebsstätte zuzuordnenden Dotationskapitals auch anzupassen ist, soweit dies das ausländische Bankenaufsichtsrecht erfordert. Im Übrigen gilt § 13 sinngemäß.
 
@@ -416,6 +450,8 @@ Eine Betriebsstätte,
 
 2. die Versicherungsgeschäfte betreibt
 
+ist eine Versicherungsbetriebsstätte, für die die §§ 1 bis 17 gelten, soweit in diesem Abschnitt keine abweichende Regelung getroffen wird.
+
 ### § 24 — Besondere Zuordnungsregelungen
 
 (1) Ein Vermögenswert, der durch den Abschluss eines Versicherungsvertrags entsteht, ist einer Versicherungsbetriebsstätte zuzuordnen, wenn die unternehmerische Risikoübernahmefunktion in dieser Versicherungsbetriebsstätte ausgeübt wird. Unternehmerische Risikoübernahmefunktion ist bei Versicherungsunternehmen die Personalfunktion des Zeichnungsprozesses, deren Ausübung dazu führt, dass die mit dem Versicherungsvertrag zusammenhängenden Chancen und Risiken, insbesondere das versicherungstechnische Risiko aus dem Versicherungsvertrag, von dem Versicherungsunternehmen übernommen werden. Der Zeichnungsprozess besteht aus
@@ -444,7 +480,13 @@ Eine Betriebsstätte,
 
 (6) Ein Versicherungsvertrag ist einer ausländischen Versicherungsbetriebsstätte eines inländischen Versicherungsunternehmens, die einer der deutschen Versicherungsaufsicht vergleichbaren Aufsicht unterliegt und für die ein Hauptbevollmächtigter nach § 13b Absatz 1 Satz 1 Nummer 3 des Versicherungsaufsichtsgesetzes bestellt wurde oder für die ein sonstiger Bevollmächtigter, der einem Hauptbevollmächtigten im Sinne des § 106 Absatz 3 des Versicherungsaufsichtsgesetzes vergleichbar ist, auf Grund entsprechender ausländischer versicherungsaufsichtsrechtlicher Vorgaben bestellt wurde, nur dann zuzuordnen, wenn die unternehmerische Risikoübernahmefunktion im Sinne der Absätze 1 bis 4 tatsächlich in der ausländischen Versicherungsbetriebsstätte ausgeübt wird. Werden in der ausländischen Versicherungsbetriebsstätte lediglich die Personalfunktionen des Zeichnungsprozesses ausgeübt, die im unmittelbaren Zusammenhang mit der Annahme des versicherten Risikos stehen, so ist der Versicherungsvertrag nur dann der ausländischen Versicherungsbetriebsstätte zuzuordnen,
 
-1. wenn in ihr zusätzlich eine der folgenden Personalfunktionen, die nicht Teil des Zeichnungsprozesses sind, ausgeübt wird: a)Produktmanagement und Produktentwicklung,b)Verkauf und Marketing oderc)Risikomanagement und Rückversicherung und Produktmanagement und Produktentwicklung, Verkauf und Marketing oder Risikomanagement und Rückversicherung und
+1. wenn in ihr zusätzlich eine der folgenden Personalfunktionen, die nicht Teil des Zeichnungsprozesses sind, ausgeübt wird:
+
+a) Produktmanagement und Produktentwicklung,
+
+b) Verkauf und Marketing oder
+
+c) Risikomanagement und Rückversicherung und
 
 2. wenn die Bedeutung der in der ausländischen Versicherungsbetriebsstätte ausgeübten Personalfunktionen überwiegt.
 
@@ -544,6 +586,8 @@ Für eine Betriebsstätte, die Bau- oder Montagearbeiten durchführt und nach Ab
 
 2. an vergeblichen Akquisitionskosten für nicht zustande gekommene Bau- und Montageverträge.
 
+Ein anderer Aufteilungsschlüssel ist anzuwenden, wenn dieser im Einzelfall zu einem Ergebnis der Bau- und Montagebetriebsstätte führt, das dem Fremdvergleichsgrundsatz besser entspricht.
+
 ### § 34 — Übergangsregelung für Bau- und Montagebetriebsstätten
 
 (1) Das Bau- und Montageunternehmen kann die Einkünfte einer bereits vor dem 1. Januar 2013 begründeten Bau- und Montagebetriebsstätte bis zur Beendigung der Bau- oder Montagebetriebsstätte nach den bisher von der Finanzbehörde anerkannten steuerlichen Grundsätzen ermitteln.
@@ -569,6 +613,8 @@ Für eine Betriebsstätte, die Bau- oder Montagearbeiten durchführt und nach Ab
 1. die Personalfunktionen im Zusammenhang mit der Anschaffung oder Herstellung des Explorationsrechts ausgeübt werden oder
 
 2. der Vertrieb oder die Verwertung der gewonnenen Bodenschätze erfolgt.
+
+Die Zuordnung nach Satz 1 setzt voraus, dass die Bedeutung der genannten Personalfunktionen, die in der Förderbetriebsstätte im Hinblick auf das Explorationsrecht ausgeübt werden, gegenüber den insoweit ausgeübten Personalfunktionen des übrigen Unternehmens eindeutig überwiegt.
 
 (2) Kann das Explorationsrecht nach Absatz 1 nicht der Förderbetriebsstätte zugeordnet werden, so ist es dem übrigen Unternehmen zuzuordnen und gilt als der Förderbetriebsstätte unentgeltlich beigestellt.
 

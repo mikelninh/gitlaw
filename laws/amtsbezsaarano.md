@@ -1,5 +1,4 @@
-# Anordnung über die Festsetzung von Amtsbezeichnungen für die Beamten des
-Bundes im Saarland
+# Anordnung über die Festsetzung von Amtsbezeichnungen für die Beamten des Bundes im Saarland
 
 **Abkürzung:** AmtsbezSaarAnO
 **Ausfertigungsdatum:** 1958-07-12
@@ -19,3 +18,5 @@ Die Bundesregierung wird ermächtigt, als Amtsbezeichnungen der in § 13 Abs. 1 
 Diese Anordnung tritt mit ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundespräsident

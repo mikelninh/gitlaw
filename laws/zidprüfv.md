@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZIdPrüfV
 **Ausfertigungsdatum:** 2016-07-05
-**Stand:** Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446 bearbeitet
+**Stand:** Zuletzt geändert durch Art. 14 Abs. 6 G v. 17.7.2017 I 2446
 
 ---
 

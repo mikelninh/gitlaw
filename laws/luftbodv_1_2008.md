@@ -17,9 +17,7 @@ Auf Grund des § 32 Abs. 1 Satz 1 Nr. 1, Abs. 3 Satz 2, Abs. 4 Nr. 1 und Abs. 3 
 
 (3) Für die Zwecke dieser Durchführungsverordnung gelten die Begriffsbestimmungen der OPS 1.1095.
 
-### § 2 — Notfallausrüstung
-*%
-(zu OPS 1.005 Abs. b und § 19 Abs. 2 LuftBO)
+### § 2 — Notfallausrüstung *% (zu OPS 1.005 Abs. b und § 19 Abs. 2 LuftBO)
 
 (1) Der Brandschutz in den Fluggast-, Fracht- und Besatzungsräumen muss dem Stand der Technik entsprechen. Die Aufsichtsbehörde kann Ausnahmen zulassen, sofern die Sicherheit der Fluggäste, der Besatzungsmitglieder und des Betriebes gewährleistet ist.
 
@@ -63,9 +61,7 @@ Auf Grund des § 32 Abs. 1 Satz 1 Nr. 1, Abs. 3 Satz 2, Abs. 4 Nr. 1 und Abs. 3 
 
 (5) Alle Bestandteile und Abläufe des Sicherheitsmanagementsystems müssen im Betriebshandbuch nach OPS 1.1045 des Luftfahrtunternehmers beschrieben werden.
 
-### § 4 — Zutritt zum Führerraum
-*%
-(zu OPS 1.100 Abs. a Nr. 3)
+### § 4 — Zutritt zum Führerraum *% (zu OPS 1.100 Abs. a Nr. 3)
 
 (1) Das Betriebshandbuch hat hinsichtlich des Zutritts von Personen zum Führerraum festzulegen, dass Personen gemäß OPS 1.100 Abs. a Nr. 3 nur zum Zutritt berechtigt sind, wenn sie eine von dem im Betriebshandbuch benannten verantwortlichen Betriebspersonal des Luftfahrtunternehmers erteilte Führerraum-Zutrittsbefugnis vorlegen.
 
@@ -77,9 +73,7 @@ Auf Grund des § 32 Abs. 1 Satz 1 Nr. 1, Abs. 3 Satz 2, Abs. 4 Nr. 1 und Abs. 3 
 
 In der Bundesrepublik Deutschland dürfen Flugzeuge der Kategorien A und B gemäß Anlage 2 zu OPS 1.430 Buchstabe c in Lufträumen der Luftraumklasse G bei Flugsichten bis herab zu 3.000 Metern betrieben werden, vorausgesetzt die angezeigte Fluggeschwindigkeit (IAS) beträgt 140 Knoten oder weniger.
 
-### § 6 — Rückhaltesysteme für Kleinkinder
-*%
-(zu OPS 1.730)
+### § 6 — Rückhaltesysteme für Kleinkinder *% (zu OPS 1.730)
 
 Das Luftfahrt-Bundesamt prüft, ob Rückhaltesysteme zur Sicherung von Kleinkindern so gestaltet sind, dass sie die Anforderungen nach OPS 1.730 erfüllen und die Sicherheit des Kindes und der übrigen Fluggäste gewährleisten.
 
@@ -133,9 +127,7 @@ Für Luftfahrtunternehmen, die nach § 20 Abs. 1 Nr. 1 des Luftverkehrsgesetzes 
 
 (2) Beim Flugbetrieb mit nur einem Piloten reduziert sich die grundsätzlich höchstzulässige tägliche Flugdienstzeit auf 10 Stunden, eine Verlängerung gemäß den Nummern 2.1 bis 2.7 der OPS 1.1105 ist in diesem Fall ausgeschlossen.
 
-### § 11 — Unterbrochene Flugdienstzeit
-*%
-(zu OPS 1.1105)
+### § 11 — Unterbrochene Flugdienstzeit *% (zu OPS 1.1105)
 
 (1) Wird die Flugdienstzeit nach OPS 1.1105 oder § 10 planmäßig durch eine Pause am Boden von mindestens drei Stunden unterbrochen und steht dem Besatzungsmitglied während der Pause in unmittelbarer Nähe des Flugplatzes ein ruhig gelegener Raum mit Schlafgelegenheit zur Verfügung, darf die zusammenhängende Dienstzeit auf bis zu 18 Stunden verlängert werden.
 
@@ -193,9 +185,7 @@ Besteht zwischen dem Ort des Antritts des Flugdienstes und dem Ort der Beendigun
 
 4. sonstige die Belastung der Besatzung beeinflussende Umstände.
 
-### § 15 — Bereitschaft
-*%
-(zu OPS 1.1125)
+### § 15 — Bereitschaft *% (zu OPS 1.1125)
 
 (1) Bereitschaftszeit ist als Flugdienstzeit anzurechnen, wenn Bereitschaftszeit und Flugdienstzeit nicht durch eine Ruhezeit nach OPS 1.1110 unterbrochen werden und
 
@@ -207,9 +197,7 @@ Besteht zwischen dem Ort des Antritts des Flugdienstes und dem Ort der Beendigun
 
 (3) Bereitschaftszeit im Anschluss an eine Ruhezeit, in der das Besatzungsmitglied in der eigenen Wohnung oder einer entsprechenden Unterkunft Gelegenheit zum Schlaf hat, kann vom Unternehmer als Ruhezeit angerechnet werden.. Gleiches gilt für eine entsprechende Bereitschaftszeit vor einer Ruhezeit.
 
-### § 16 — Schulungsprogramme
-*%
-(zu OPS 1.1240)
+### § 16 — Schulungsprogramme *% (zu OPS 1.1240)
 
 Die zuständige Behörde genehmigt auf Antrag ein Schulungsprogramm für die Luftsicherheit. Das Programm für die Besatzungsmitglieder muss mindestens folgende Inhalte umfassen:
 

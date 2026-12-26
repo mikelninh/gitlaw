@@ -10,8 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## I.: Auflösung der Rechtsvorgänger
-
+## I.: Auflösung der Rechtsvorgänger Vermögensübergang
 
 ### § 1
 
@@ -61,8 +60,7 @@ Die Treuhandschaft des Bundes und des Landes Berlin an dem Eigentum und den übr
 
 (2) Mit dem Tag der Auflösung gehen ihre Vermögen (Eigentum und andere Vermögensrechte) sowie ihre Verbindlichkeiten auf die Bundesknappschaft über. Satz 1 gilt nicht für Verbindlichkeiten zwischen dem Bund und den bisherigen Trägern der Knappschaftsversicherung aus dem Bereich der knappschaftlichen Rentenversicherung mit Ausnahme von Verbindlichkeiten des Bundes nach § 128 des Reichsknappschaftsgesetzes. §§ 2, 3 Abs. 2 und 3 und §§ 5 bis 7 dieses Artikels gelten entsprechend.
 
-## II.: Übernahme der Angestellten und Arbeiter
-sowie der Versorgungslast
+## II.: Übernahme der Angestellten und Arbeiter sowie der Versorgungslast
 
 ### § 10
 
@@ -106,6 +104,8 @@ Die Verpflichtung zur Versorgung der ehemaligen dienstordnungsmäßig Angestellt
 
 7. dem Pensionsinstitut der Ferdinands-Nordbahn in Mährisch-Ostrau
 
+(Nummern 8 und 12 der Anlage A zu § 2 Abs. 1 des Gesetzes).
+
 (2) Der Bundesminister des Innern, für Bau und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates erst nach Verkündung dieses Gesetzes ermittelte Einrichtungen der Anlage A zu § 2 Abs. 1 des in Absatz 1 bezeichneten Gesetzes in die in Absatz 1 enthaltene Regelung einzubeziehen.
 
 (3) Auf Angestellte und Arbeiter, die am 8. Mai 1945 bei Dienststellen der Reichsknappschaft im Geltungsbereich dieses Gesetzes beschäftigt waren und
@@ -113,6 +113,8 @@ Die Verpflichtung zur Versorgung der ehemaligen dienstordnungsmäßig Angestellt
 1. ihren Arbeitsplatz aus anderen als dienstordnungs- oder tarifrechtlichen Gründen verloren haben und nicht ihrer früheren Rechtsstellung entsprechend wiederverwendet worden sind oder
 
 2. vor Inkrafttreten des in Absatz 1 bezeichneten Gesetzes das fünfundsechzigste Lebensjahr vollendet haben oder dienstunfähig geworden sind und aus anderen als dienstordnungs- oder tarifrechtlichen Gründen keine oder keine entsprechende Versorgung erhielten,
+
+sowie auf deren Hinterbliebene ist § 62 des in Absatz 1 bezeichneten Gesetzes entsprechend anzuwenden.
 
 (4) Oberste Dienstbehörde für die Anwendung der Absätze 1 und 3 ist der Vorstand der Bundesknappschaft.
 
@@ -123,6 +125,19 @@ Die Verpflichtung zur Versorgung der ehemaligen dienstordnungsmäßig Angestellt
 (1) Bis zum Ablauf der vierten Wahlperiode der nach dem Selbstverwaltungsgesetz gewählten Organe gilt folgende Übergangsregelung:
 
 a) Die Vertreterversammlung der Bundesknappschaft ist aus den Mitgliedern der Vertreterversammlungen der bisherigen Träger der Knappschaftsversicherung zu bilden. Sie besteht aus 60 Mitgliedern, davon entfallen
+
+| auf die Vertreter der versicherten Arbeiter | 32 Mitglieder |
+| --- | --- |
+| auf die Vertreter der versicherten Angestellten | 8 Mitglieder |
+| auf die Vertreter der Arbeitgeber | 20 Mitglieder. |
+
+Die Vertreter der Arbeiter, der Angestellten und der Arbeitgeber aller Vertreterversammlungen wählen je für sich getrennt die auf sie entfallenden Mitglieder der Vertreterversammlung der Bundesknappschaft auf Grund von Vorschlagslisten.
+
+b) Die Vertreterversammlung wählt den Vorstand der Bundesknappschaft. Der Vorstand besteht aus 30 Mitgliedern.
+
+c) Die Vertreterversammlung einer Sektion ist aus den Mitgliedern der Vertreterversammlungen der bisherigen Träger der Knappschaftsversicherung zu bilden, die ihren Wohnsitz im Bereich der Sektion haben. Die Vertreterversammlung der Sektion wählt den Vorstand der Sektion.
+
+Es gelten das Selbstverwaltungsgesetz und die Wahlordnung für die Sozialversicherung entsprechend.
 
 (2) Die Organe der Bundesknappschaft sind innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes zu bilden.
 
@@ -154,6 +169,8 @@ c) Die einzelnen Mitglieder des Hauptpersonalrats und eine entsprechende Anzahl 
 
 ### § 22
 
+Soweit in diesem oder anderen Gesetzen auf Bestimmungen verwiesen wird oder Bezeichnungen verwendet werden, die durch dieses Gesetz geändert werden, treten an ihre Stelle die entsprechenden Bestimmungen und Bezeichnungen dieses Gesetzes.
+
 ### § 23
 
 -
@@ -169,5 +186,7 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 ### § 26
 
 (1) Dieses Gesetz tritt am ersten Tag des auf seine Verkündung folgenden Monats in Kraft.
+
+(2) Mit dem Inkrafttreten dieses Gesetzes treten alle diesem Gesetz entgegenstehenden oder gleichlautenden Vorschriften außer Kraft, insbesondere ...
 
 (3)

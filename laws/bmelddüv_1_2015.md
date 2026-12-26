@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMeldDÜV 1 2015
 **Ausfertigungsdatum:** 2014-12-01
-**Stand:** Zuletzt geändert durch Art. 14 G v. 22.12.2025 I Nr. 370
+**Stand:** Zuletzt geändert durch Art. 12 G v. 3.7.2026 I Nr. 199
 
 ---
 
@@ -42,6 +42,40 @@ Auf Grund des § 56 Absatz 1 Nummer 1 und Absatz 2 des Bundesmeldegesetzes vom 3
 
 ### § 4 — Automatisiertes Abrufverfahren zur Anmeldung
 
+(1) Gemäß § 23 Absatz 2 und 3 des Bundesmeldegesetzes sind die Meldebehörden verpflichtet, für die Anmeldung mit vorausgefülltem Meldeschein folgende in § 3 Absatz 1 des Bundesmeldegesetzes aufgeführte Daten einer Person für andere Meldebehörden im automatisierten Verfahren zum Abruf bereitzuhalten:
+
+|  |  | Blattnummer des DSMeld (Datenblatt) |
+| --- | --- | --- |
+| 1. | Familienname | 0101a bis 0105a, |
+| 2. | frühere Namen | 0201a, 0203a, |
+| 3. | Vornamen unter Kennzeichnung des gebräuchlichen Vornamens | 0301 bis 0303, |
+| 4. | Doktorgrad | 0401, |
+| 5. | Ordensname, Künstlername | 0501, 0502, |
+| 6. | Geburtsdatum, Geburtsort sowie bei Geburt im Ausland auch den Staat | 0601 bis 0603, 0606, |
+| 7. | Geschlecht | 0701, |
+| 8. | die Identifikationsnummer nach § 139b der Abgabenordnung | 2701, |
+| 9. | zum gesetzlichen Vertreter: Familienname, Vornamen, Doktorgrad, Anschrift, Geburtsdatum, Geschlecht, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes sowie die Identifikationsnummer nach § 139b der Abgabenordnung | 0001, 0902a bis 0907a, 0917 bis 0919, 1200 bis 1212, 1801a, 2709, |
+| 10. | derzeitige Staatsangehörigkeiten | 1001, |
+| 11. | rechtliche Zugehörigkeit zu einer öffentlich-rechtlichen Religionsgesellschaft | 1101, 1104, |
+| 12. | derzeitige Anschriften und Anschrift der letzten alleinigen Wohnung oder Hauptwohnung, Haupt- und Nebenwohnung, bei Zuzug aus dem Ausland auch die letzte Anschrift im Inland | 1200 bis 1213a, |
+| 13. | Einzugsdatum, Auszugsdatum | 1301, 1301a, 1305, 1306, |
+| 14. | Familienstand, bei Verheirateten oder Personen, die eine Lebenspartnerschaft führen, Datum und Ort der Eheschließung oder Begründung der Lebenspartnerschaft sowie bei Eheschließung oder Begründung der Lebenspartnerschaft im Ausland auch den Staat | 1401 bis 1403, 1408, 1409, |
+| 15. | zum Ehegatten oder Lebenspartner: Familienname, Vornamen, Geburtsname, Doktorgrad, Geburtsdatum, Geschlecht, derzeitige Anschriften im Zuständigkeitsbereich der Meldebehörde sowie Anschrift der letzten alleinigen Wohnung oder Hauptwohnung außerhalb der Zuständigkeit der Meldebehörde, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes sowie die Identifikationsnummer nach § 139b der Abgabenordnung | 1501a bis 1508, 1516a bis 1524, 1533, 1534, 1200 bis 1213a, 1801a, 2703, 2707, |
+| 16. | zu minderjährigen Kindern: Familienname, Vornamen, Geburtsdatum, Geschlecht, Anschrift im Inland, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes sowie die Identifikationsnummer nach § 139b der Abgabenordnung | 1601a bis 1604a, 1606, 1607, 1200 bis 1212, 1801a, 2704, |
+| 17. | Ausstellungsbehörde, Ausstellungsdatum, letzter Tag der Gültigkeitsdauer und Seriennummer des Personalausweises, des vorläufigen Personalausweises, des Ersatz-Personalausweises, des anerkannten Passes oder Passersatzpapiers Ausstellungsbehörde, letzter Tag der Gültigkeitsdauer und Seriennummer der eID-Karte | 1700 bis 1709, 1715 bis 1717, |
+| 18. | Auskunfts- und Übermittlungssperren | 1801 bis 1802, |
+| 19. | AZR-Nummer | 1712, |
+| 20. | für die Ausstellung von Pässen und Ausweisen die Tatsache, dass Passversagungsgründe vorliegen, ein Pass versagt oder entzogen oder eine Anordnung nach § 6 Absatz 7, § 6a Absatz 1 oder § 6a Absatz 2 des Personalausweisgesetzes getroffen worden ist | 2301, 2302. |
+
+(2) Gemäß § 23 Absatz 3 Satz 2 des Bundesmeldegesetzes hat die Zuzugsmeldebehörde folgende Daten für den vorausgefüllten Meldeschein aufzunehmen und der Wegzugsmeldebehörde zu übermitteln:
+
+|  |  | Blattnummer des DSMeld (Datenblatt) |
+| --- | --- | --- |
+| 1. | Familienname | 0101a bis 0105a, |
+| 2. | Vornamen | 0301, |
+| 3. | Geburtsdatum | 0601, |
+| 4. | Anschrift bei der Wegzugsmeldebehörde | 1201, 1202, 1205 bis 1211. |
+
 (3) Die Wegzugsmeldebehörde berichtigt die ihr gemäß Absatz 2 übermittelten Daten, sofern erforderlich, und ergänzt sie um alle im Melderegister gespeicherten Daten gemäß Absatz 1. Sie übermittelt diese Daten unmittelbar an die Zuzugsmeldebehörde. Sind die Daten der Person nicht eindeutig zuzuordnen, ist der Datenabruf unter Hinweis auf eine nicht eindeutige Identifizierung abzuweisen.
 
 (4) Die Zuzugsmeldebehörde kann die Daten nach Absatz 1 auch bei zentralen Meldedatenbeständen der Länder automatisiert abrufen. Ist kein zentraler Meldedatenbestand vorhanden, kann die Zuzugsmeldebehörde die Daten auch bei sonstigen Stellen, die durch Landesrecht dazu bestimmt sind, automatisiert abrufen. Die Länder haben den jeweiligen Zugang zu eröffnen.
@@ -70,6 +104,47 @@ Auf Grund des § 56 Absatz 1 Nummer 1 und Absatz 2 des Bundesmeldegesetzes vom 3
 
 ### § 6 — Rückmeldung
 
+(1) Hat sich eine Person bei einer Meldebehörde angemeldet, so hat diese gemäß § 33 Absatz 1 des Bundesmeldegesetzes die Wegzugsmeldebehörde und die für alle weiteren Wohnungen der Person zuständigen Meldebehörden darüber zu unterrichten. Hierzu hat die Zuzugsmeldebehörde folgende Daten der zugezogenen Person unverzüglich, spätestens jedoch drei Werktage nach der Anmeldung zu übermitteln (Rückmeldung):
+
+|  |  | Blattnummer des DSMeld (Datenblatt) |
+| --- | --- | --- |
+| 1. | Familienname | 0101a bis 0105a, |
+| 2. | frühere Namen | 0201a, 0203a, |
+| 3. | Vornamen unter Kennzeichnung des gebräuchlichen Vornamens | 0301 bis 0303, |
+| 4. | Doktorgrad | 0401, |
+| 5. | Ordensname, Künstlername | 0501, 0502, |
+| 6. | Geburtsdatum, Geburtsort sowie bei Geburt im Ausland auch den Staat | 0601 bis 0603, 0606, |
+| 7. | Geschlecht | 0701, |
+| 8. | die Identifikationsnummer nach § 139b der Abgabenordnung | 2701, |
+| 9. | zum gesetzlichen Vertreter: Familienname, Vornamen, Doktorgrad, Anschrift, Geburtsdatum, Geschlecht, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes sowie die Identifikationsnummer nach § 139b der Abgabenordnung | 0001, 0902a bis 0907a, 0916 bis 0919, 1200 bis 1212, 1801a, 2709, |
+| 10. | derzeitige Staatsangehörigkeiten | 1001, 1005, |
+| 11. | rechtliche Zugehörigkeit zu einer öffentlich-rechtlichen Religionsgesellschaft | 1101, 1104, |
+| 12. | derzeitige Anschriften und Anschrift der letzten alleinigen Wohnung oder Hauptwohnung, Haupt- und Nebenwohnung, bei Zuzug aus dem Ausland auch den Staat und die letzte frühere Anschrift im Inland | 1201 bis 1213a, 1223, |
+| 13. | Einzugsdatum, Auszugsdatum | 1301, 1301a, 1306, 1314, |
+| 14. | Familienstand, bei Verheirateten oder Personen, die eine Lebenspartnerschaft führen, Datum und Ort der Eheschließung oder Begründung der Lebenspartnerschaft sowie bei Eheschließung oder Begründung der Lebenspartnerschaft im Ausland auch den Staat | 1401 bis 1403, 1408, 1409, |
+| 15. | zum Ehegatten oder Lebenspartner: Familienname, Vornamen, Geburtsname, Doktorgrad, Geburtsdatum, Geschlecht, derzeitige Anschriften im Zuständigkeitsbereich der Meldebehörde sowie Anschrift der letzten alleinigen Wohnung oder Hauptwohnung außerhalb der Zuständigkeit der Meldebehörde, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes sowie die Identifikationsnummer nach § 139b der Abgabenordnung | 1501a bis 1508, 1516a bis 1524, 1533, 1534, 1200 bis 1213a, 1801a, 2703, 2707, |
+| 16. | zu minderjährigen Kindern: Familienname, Vornamen, Geburtsdatum, Geschlecht, Anschrift im Inland, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes sowie die Identifikationsnummer nach § 139b der Abgabenordnung | 1601a bis 1604a, 1606, 1607, 1200 bis 1212, 1801a, 2704, |
+| 17. | Ausstellungsbehörde, Ausstellungsdatum, letzter Tag der Gültigkeitsdauer und Seriennummer des Personalausweises, des vorläufigen Personalausweises, des Ersatz-Personalausweises, des anerkannten Passes oder Passersatzpapiers Ausstellungsbehörde, letzter Tag der Gültigkeitsdauer und Seriennummer der eID-Karte | 1700 bis 1709, 1715 bis 1717, |
+| 18. | Auskunfts- und Übermittlungssperren | 1801 bis 1804, |
+| 19. | AZR-Nummer | 1712. |
+
+Bei Zuzügen aus dem Ausland übermittelt die Zuzugsmeldebehörde die Daten an die für den letzten Wohnort im Inland zuständige Meldebehörde.
+
+(2) Soweit bei Ehegatten oder Lebenspartnern ohne gemeinsame Wohnung Daten nach § 3 Absatz 1 Nummer 15 des Bundesmeldegesetzes bei der Anmeldung zu speichern sind, übermittelt die Zuzugsmeldebehörde der Meldebehörde, die für die alleinige Wohnung oder die Hauptwohnung des anderen Ehegatten oder des anderen Lebenspartners zuständig ist, im Anschluss an das Rückmeldeverfahren gemäß Absatz 1 folgende Daten:
+
+|  |  | Blattnummer des DSMeld (Datenblatt) |
+| --- | --- | --- |
+| 1. | Familienname | 0101a bis 0105a, |
+| 2. | Geburtsname | 0201a, |
+| 3. | Vornamen | 0301, 0302, |
+| 4. | Doktorgrad | 0401, |
+| 5. | Geburtsdatum | 0601, |
+| 6. | Geschlecht | 0701, |
+| 7. | derzeitige Anschrift der alleinigen Wohnung oder Hauptwohnung | 1200 bis 1213, |
+| 8. | zum Ehegatten oder Lebenspartner: Familienname, Vornamen, Geburtsname, Doktorgrad, Geburtsdatum, Geschlecht, derzeitige Anschrift der alleinigen Wohnung oder Hauptwohnung, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes | 1501a bis 1506, 1517a bis 1522, 1200 bis 1213, 1516a, 1516b, 1801a, |
+| 9. | Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 des Bundesmeldegesetzes | 1801 bis 1802, |
+| 10. | Identifikationsnummern oder Vorläufige Bearbeitungsmerkmale | 2701 bis 2703, 2705, 2707, 2708. |
+
 ### § 7 — Auswertung der Rückmeldung
 
 (1) Die Auswertung der Rückmeldung erfolgt
@@ -80,7 +155,20 @@ Auf Grund des § 56 Absatz 1 Nummer 1 und Absatz 2 des Bundesmeldegesetzes vom 3
 
 3. bei erneutem Zuzug aus dem Ausland durch die letzte Inlandsmeldebehörde.
 
+Ist die neue Wohnung die alleinige Wohnung oder die Hauptwohnung der zugezogenen Person, so unterrichtet die Wegzugsmeldebehörde die Zuzugsmeldebehörde unverzüglich, spätestens jedoch drei Werktage nach Eingang der Rückmeldung darüber, ob Tatsachen nach § 3 Absatz 2 Nummer 1, 2 Buchstabe d, Nummer 3 und 4, 7, 8 und 11 des Bundesmeldegesetzes vorliegen (Datenblätter 2101 bis 2106, 2301, 2302, 2601, 2602, 2603, 2604, 2702, 2705, 2706, 2708, 2801 und 2802). Sie übermittelt der Zuzugsmeldebehörde auch die Datenblätter 1002 bis 1004 und 1305, das Sperrkennwort und die Sperrsumme des Personalausweises oder der eID-Karte nach § 3 Absatz 1 Nummer 17 des Bundesmeldegesetzes, sofern diese Daten im Melderegister gespeichert sind (Datenblätter 1710 und 1711 oder 1718 und 1719) sowie das Datenblatt 1712a. Ist die neue Wohnung die Nebenwohnung der zugezogenen Person, so unterrichtet die Meldebehörde der alleinigen Wohnung oder der Hauptwohnung die Zuzugsmeldebehörde unverzüglich, spätestens jedoch drei Werktage nach Eingang der Rückmeldung darüber, ob Tatsachen nach § 3 Absatz 2 Nummer 7 und 8 des Bundesmeldegesetzes vorliegen (Datenblätter 2601, 2602, 2603, 2604, 2801 und 2802). Die Sätze 2 und 3 gelten auch für Wohnungen, die ihren Status als alleinige Wohnung oder als Hauptwohnung durch Abmeldung oder besondere Erklärung der meldepflichtigen Person erhalten haben.
+
 (2) Weichen die der Wegzugsmeldebehörde nach § 6 Absatz 1 übermittelten Daten von den bei ihr gespeicherten Daten ab, so unterrichtet sie gemäß § 33 Absatz 2 Satz 2 des Bundesmeldegesetzes hierüber unverzüglich die Zuzugsmeldebehörde. Eine Unterrichtung kann unterbleiben, wenn die Abweichung ausschließlich darin besteht, dass die Wegzugsmeldebehörde weniger Daten über die Person gespeichert hat als die Zuzugsmeldebehörde. Wurde die Person bei der Wegzugsmeldebehörde nach unbekannt oder ins Ausland abgemeldet, teilt die Wegzugsmeldebehörde der Zuzugsmeldebehörde dies mit und gibt das Auszugsdatum an (Datenblatt 1306).
+
+(3) In den Fällen der Absätze 1 und 2 sind zum Zweck der richtigen Zuordnung zusätzlich folgende Daten der betroffenen Person zu übermitteln:
+
+|  |  | Blattnummer des DSMeld (Datenblatt) |
+| --- | --- | --- |
+| 1. | Familienname | 0101a bis 0105a, |
+| 2. | Geburtsname | 0201a, |
+| 3. | Vornamen unter Kennzeichnung des gebräuchlichen Vornamens | 0301, 0302, |
+| 4. | Geburtsdatum, Geburtsort sowie bei Geburt im Ausland auch den Staat | 0601 bis 0603, |
+| 5. | Anschriften (derzeitige und frühere Anschrift) | 1201 bis 1213a, |
+| 6. | AZR-Nummer | 1712. |
 
 (4) In den Fällen des § 3 Absatz 2 Nummer 1, 4, 7 und 8 des Bundesmeldegesetzes hat die Wegzugsmeldebehörde der Zuzugsmeldebehörde auch die Hinweise zu übermitteln, die zum Nachweis der Richtigkeit dieser Daten erforderlich sind, soweit die Hinweise im Melderegister gespeichert sind.
 

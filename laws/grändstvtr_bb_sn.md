@@ -2,7 +2,7 @@
 
 **Abkürzung:** GrÄndStVtr BB/SN
 **Ausfertigungsdatum:** 1998-05-15
-**Stand:** In Kraft getreten gem. Bek. v. 23.9.2010 I 1359 mWv 20.1.1999
+**Hinweis:** In Kraft getreten gem. Bek. v. 23.9.2010 I 1359 mWv 20.1.1999
 
 ---
 
@@ -61,3 +61,7 @@ Die Anlagen 1 und 2 sind Bestandteil dieses Vertrages. Ausfertigungen der Anlage
 (2) Dieser Vertrag tritt am Tage nach dem Austausch der Ratifikationsurkunden in Kraft.
 
 ### Schlussformel
+
+Für das Land Brandenburg Der Ministerpräsident Dr. Manfred Stolpe
+
+Für den Freistaat Sachsen Der Ministerpräsident Prof. Dr. Kurt Biedenkopf

@@ -1,5 +1,4 @@
-# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des
-Rechts nach G131 auf das Bundesverwaltungsamt
+# Anordnung über die Übertragung von Zuständigkeiten auf dem Gebiet des Rechts nach G131 auf das Bundesverwaltungsamt
 
 **Abkürzung:** BVwAZustG131AnO
 **Ausfertigungsdatum:** 1960-02-09
@@ -27,3 +26,5 @@ Die Bekanntmachung vom 31. Juli 1954 (Gemeinsames Ministerialblatt S. 378) betr.
 Diese Anordnung tritt am Tage nach ihrer Verkündung im Bundesanzeiger in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister des Innern

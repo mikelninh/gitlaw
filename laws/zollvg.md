@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZollVG
 **Ausfertigungsdatum:** 1992-12-21
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 8 G v. 20.3.2026 I Nr. 95
+**Stand:** Zuletzt geändert durch Art. 6 G v. 22.10.2026 I Nr. 318
 
 ---
 
@@ -25,6 +25,8 @@
 1. dem grenzüberschreitenden Verkehr von Barmitteln und gleichgestellten Zahlungsmitteln oder
 
 2. Straftaten, die in die Ermittlungszuständigkeit der Zollbehörden fallen.
+
+Darüber hinaus wirken die Behörden des Zollfahndungsdienstes im Rahmen des Absatzes 4 bei der Bekämpfung sonstiger Straftaten und Zuwiderhandlungen mit. Die Mitwirkung umfasst insbesondere Maßnahmen zur Aufklärung der Herkunft und des Verwendungszwecks festgestellter Barmittel oder gleichgestellter Zahlungsmittel.
 
 (6) Die Zollverwaltung erfüllt im Übrigen die Aufgaben, die ihr durch andere Rechtsvorschriften zugewiesen sind.
 
@@ -62,6 +64,8 @@
 
 3. Barmittel oder gleichgestellte Zahlungsmittel, die im Zusammenhang mit begangenen oder geplanten Straftaten oder Zuwiderhandlungen stehen, in den, durch den oder aus dem Geltungsbereich dieses Gesetzes verbracht werden.
 
+Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird durch Satz 1 eingeschränkt.
+
 (2) Die Deutsche Post AG ist befugt, für von ihr beförderte Waren, die nach Maßgabe des Zollkodex der Union zu gestellen sind, Zollanmeldungen in Vertretung des Empfängers abzugeben.
 
 (3) § 46 Abs. 3 Satz 1 des Gesetzes über Ordnungswidrigkeiten wird durch diese Vorschrift nicht berührt.
@@ -76,7 +80,13 @@
 
 1. aus wirtschaftlichen Gründen, insbesondere zur Erfüllung internationaler vertraglicher Verpflichtungen, Zollsätze des Zolltarifs ermäßigen oder aufheben;
 
-2. den Zolltarif insoweit ändern,a)als dies der Bundesrepublik Deutschland auf Grund der Verträge zur Gründung der Europäischen Union, der Beitrittsverträge hierzu und der Verträge zu deren Änderung, Erweiterung, Ergänzung oder Durchführung oder zur Begründung einer Zollunion oder Freihandelszone oder auf Grund von hierauf gestützten Rechtsakten von Organen der Europäischen Union gestattet worden ist;b)als dies zur beschleunigten Verwirklichung der Ziele der unter Buchstabe a bezeichneten Verträge erforderlich ist, wenn sichergestellt ist, dass die anderen Mitgliedstaaten der Europäischen Union entsprechende Zolltarifänderungen durchführen;c)als die Bundesrepublik Deutschland nach den unter Buchstabe a bezeichneten Verträgen sowie nach den auf die vorbezeichneten Verträge gestützten Rechtsakten von Organen der Europäischen Union zur Festsetzung von Zollkontingenten berechtigt ist. als dies der Bundesrepublik Deutschland auf Grund der Verträge zur Gründung der Europäischen Union, der Beitrittsverträge hierzu und der Verträge zu deren Änderung, Erweiterung, Ergänzung oder Durchführung oder zur Begründung einer Zollunion oder Freihandelszone oder auf Grund von hierauf gestützten Rechtsakten von Organen der Europäischen Union gestattet worden ist; als dies zur beschleunigten Verwirklichung der Ziele der unter Buchstabe a bezeichneten Verträge erforderlich ist, wenn sichergestellt ist, dass die anderen Mitgliedstaaten der Europäischen Union entsprechende Zolltarifänderungen durchführen; als die Bundesrepublik Deutschland nach den unter Buchstabe a bezeichneten Verträgen sowie nach den auf die vorbezeichneten Verträge gestützten Rechtsakten von Organen der Europäischen Union zur Festsetzung von Zollkontingenten berechtigt ist.
+2. den Zolltarif insoweit ändern,
+
+a) als dies der Bundesrepublik Deutschland auf Grund der Verträge zur Gründung der Europäischen Union, der Beitrittsverträge hierzu und der Verträge zu deren Änderung, Erweiterung, Ergänzung oder Durchführung oder zur Begründung einer Zollunion oder Freihandelszone oder auf Grund von hierauf gestützten Rechtsakten von Organen der Europäischen Union gestattet worden ist;
+
+b) als dies zur beschleunigten Verwirklichung der Ziele der unter Buchstabe a bezeichneten Verträge erforderlich ist, wenn sichergestellt ist, dass die anderen Mitgliedstaaten der Europäischen Union entsprechende Zolltarifänderungen durchführen;
+
+c) als die Bundesrepublik Deutschland nach den unter Buchstabe a bezeichneten Verträgen sowie nach den auf die vorbezeichneten Verträge gestützten Rechtsakten von Organen der Europäischen Union zur Festsetzung von Zollkontingenten berechtigt ist.
 
 (3) Das Bundesministerium der Finanzen kann, soweit eine deutsche Zolltarifhoheit noch besteht, durch Rechtsverordnung den Zolltarif insoweit ändern,
 
@@ -160,6 +170,8 @@ Soweit die Sicherung der Nämlichkeit (Artikel 192 des Zollkodex der Union) erfo
 
 4. führen alle anderen stichprobenweisen oder risikoorientierten Zollkontrollen durch, die erforderlich sind, um die ordnungsgemäße Anwendung der zollrechtlichen und sonstigen Vorschriften über den Eingang, den Ausgang, den Versand, die Beförderung und die besondere Verwendung von Waren, die zwischen dem Zollgebiet der Union und Drittländern oder zwischen den Mitgliedstaaten der Europäischen Union befördert werden, sowie über das Vorhandensein von Waren ohne Unionsstatus zu gewährleisten.
 
+Die Sätze 1 und 2 finden entsprechende Anwendung auf Fahrzeuge, die sich auf den Betriebsgrundstücken der Postdienstleister befinden und die für den Transport von Postsendungen genutzt werden.
+
 (4a) Der Postdienstleister hat die im Rahmen der Kontrollen nach Absatz 4 Satz 2 Nummer 1, 3 und 4 von den Zollbediensteten ausgewählten Postsendungen auf Verlangen vorzulegen. Er trägt die ihm hierdurch entstehenden Kosten. Die Zollbediensteten dürfen Postsendungen, die nach Satz 1 oder § 5 Absatz 1 anzuzeigen und auf Verlangen vorzulegen sind, sowie solche, die der zollamtlichen Kontrolle nach den Absätzen 1, 2 und 3a unterliegen, öffnen und prüfen.
 
 (5) Das Grundrecht auf Freiheit der Person, das Brief- und Postgeheimnis sowie das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 2 Absatz 2, Artikel 10 und Artikel 13 Absatz 1 des Grundgesetzes) werden nach Maßgabe der Absätze 1 bis 4a eingeschränkt.
@@ -170,7 +182,7 @@ Soweit die Sicherung der Nämlichkeit (Artikel 192 des Zollkodex der Union) erfo
 
 (2) Bei der Wahrnehmung von Aufgaben nach § 1 und von anderen durch Rechtsvorschriften zugewiesenen Aufgaben sind die Zollbediensteten in den Vollzugsbereichen der Zollverwaltung zur Sicherung ihrer selbst, anderer Zollbediensteter sowie von Einrichtungen und Einsatzmitteln der Zollverwaltung, soweit diese Einrichtungen und Einsatzmittel für die Durchführung der Aufgaben der Zollverwaltung erforderlich sind, befugt,
 
-1. die Identität von Personen festzustellen; § 23 Absatz 3 Satz 1, 2, 4 und 5 des Bundespolizeigesetzes gilt entsprechend,
+1. die Identität von Personen festzustellen; § 26 Absatz 3 des Bundespolizeigesetzes gilt entsprechend,
 
 2. personenbezogene Daten mit dem Inhalt von Dateien abzugleichen, die sie selbst führen oder für die sie die Berechtigung zum Abruf haben,
 
@@ -178,11 +190,13 @@ Soweit die Sicherung der Nämlichkeit (Artikel 192 des Zollkodex der Union) erfo
 
 4. eine Person an Ort und Stelle zu durchsuchen, die auf Grund dieses Gesetzes oder einer anderen Rechtsvorschrift festgehalten werden kann oder wenn zureichende tatsächliche Anhaltspunkte dafür bestehen, dass sie Waffen, Explosionsmittel oder andere gefährliche Gegenstände mit sich führt; § 10 Absatz 3 Satz 2 und 3 gilt entsprechend,
 
-5. eine Sache zu durchsuchen, wenn sie von einer Person mitgeführt wird, die nach Nummer 4 durchsucht werden darf oder zureichende tatsächliche Anhaltspunkte bestehen, dass sich in ihr Sachen befinden, die sichergestellt werden dürfen; § 44 Absatz 4 des Bundespolizeigesetzes gilt entsprechend,
+5. eine Sache zu durchsuchen, wenn sie von einer Person mitgeführt wird, die nach Nummer 4 durchsucht werden darf oder zureichende tatsächliche Anhaltspunkte bestehen, dass sich in ihr Sachen befinden, die sichergestellt werden dürfen; § 67 Absatz 4 des Bundespolizeigesetzes gilt entsprechend,
 
-6. eine Sache sicherzustellen, wenn sie von einer Person mitgeführt wird, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten werden kann, und die Sache von der Person verwendet werden kann, um Leben oder Gesundheit anderer zu schädigen, fremde Sachen zu beschädigen oder sich dem Gewahrsam zu entziehen; die §§ 48 bis 50 des Bundespolizeigesetzes gelten entsprechend.
+6. eine Sache sicherzustellen, wenn sie von einer Person mitgeführt wird, die nach diesem Gesetz oder anderen Rechtsvorschriften festgehalten werden kann, und die Sache von der Person verwendet werden kann, um Leben oder Gesundheit anderer zu schädigen, fremde Sachen zu beschädigen oder sich dem Gewahrsam zu entziehen; die §§ 72 bis 75 des Bundespolizeigesetzes gelten entsprechend.
 
-(3) Die §§ 15 bis 20 des Bundespolizeigesetzes gelten entsprechend.
+Des Weiteren sind sie befugt, eine Person in Gewahrsam zu nehmen, wenn dies unerlässlich ist, um einen rechtswidrigen Angriff auf Leib und Leben abzuwehren. § 62 Absatz 1 und 2 sowie die §§ 63 und 65 Absatz 1 Satz 1 und Absatz 2 des Bundespolizeigesetzes gelten entsprechend. Die Maßnahmen sind nur zulässig, soweit sie zur Erfüllung der in Satz 1 genannten Aufgaben oder zur Abwehr einer im Einzelfall bestehenden Gefahr für Leib, Leben, Gesundheit, Freiheit der Willensentschließung oder -betätigung einer Person oder zum Schutz von Einrichtungen und Einsatzmitteln der Zollverwaltung erforderlich sind.
+
+(3) Die §§ 16 bis 21 des Bundespolizeigesetzes gelten entsprechend.
 
 ### § 11 — Datenübermittlung mit dem Ausland sowie an und von über- oder zwischenstaatlichen Stellen
 
@@ -193,6 +207,8 @@ Soweit die Sicherung der Nämlichkeit (Artikel 192 des Zollkodex der Union) erfo
 2. zur Verfolgung von Straftaten und zur Strafvollstreckung nach Maßgabe der Vorschriften über die internationale Rechtshilfe in strafrechtlichen Angelegenheiten oder der Vorschriften über die Zusammenarbeit mit dem Internationalen Strafgerichtshof oder
 
 3. zur Abwehr einer im Einzelfall bestehenden erheblichen Gefahr für die öffentliche Sicherheit.
+
+Gleiches gilt, wenn Anhaltspunkte dafür vorliegen, dass Straftaten von erheblicher Bedeutung begangen werden sollen.
 
 (2) Die in Absatz 1 genannten Dienststellen tragen die Verantwortung für die Zulässigkeit der Übermittlung; sie haben die Übermittlung und ihren Anlass aufzuzeichnen. Der Dritte, an den übermittelt wird, ist darauf hinzuweisen, dass die Daten nur zu dem Zweck genutzt werden dürfen, zu dem sie übermittelt worden sind. Ferner ist ihm der vorgesehene Löschungszeitpunkt mitzuteilen. Die Übermittlung personenbezogener Daten unterbleibt, soweit Grund zu der Annahme besteht, dass durch sie gegen den Zweck eines deutschen Gesetzes verstoßen würde. Die Übermittlung personenbezogener Daten unterbleibt, soweit, auch unter Berücksichtigung des besonderen öffentlichen Interesses an der Datenübermittlung, im Einzelfall schutzwürdige Interessen der betroffenen Person überwiegen. Zu den schutzwürdigen Interessen der betroffenen Person gehört auch das Vorhandensein eines angemessenen Datenschutzniveaus im Empfängerstaat. Die schutzwürdigen Interessen der betroffenen Person können auch dadurch gewahrt werden, dass der Empfängerstaat oder die empfangende zwischen- oder überstaatliche Stelle im Einzelfall einen angemessenen Schutz der übermittelten Daten garantiert.
 
@@ -234,7 +250,17 @@ Ergeben sich bei der zollamtlichen Überwachung zureichende tatsächliche Anhalt
 
 2. die Anzeigepflicht für begleitete Barmittel nach Absatz 1 oder die Offenlegungspflicht für unbegleitete Barmittel nach Absatz 2 nicht eingehalten wird oder
 
-3. Grund zu der Annahme besteht, dass die Barmittel oder gleichgestellten Zahlungsmittel a)zum Zweck der Geldwäsche nach § 261 des Strafgesetzbuchs,b)zum Zweck der Terrorismusfinanzierung nach § 89c des Strafgesetzbuchs,c)zum Zweck der Finanzierung einer terroristischen Vereinigung nach § 129a, auch in Verbindung mit § 129b des Strafgesetzbuchs oderd)im Zusammenhang mit einer kriminellen Tätigkeit nach Artikel 3 Nummer 4 der Richtlinie (EU) 2015/849 zum Zweck der Geldwäsche nach § 261 des Strafgesetzbuchs, zum Zweck der Terrorismusfinanzierung nach § 89c des Strafgesetzbuchs, zum Zweck der Finanzierung einer terroristischen Vereinigung nach § 129a, auch in Verbindung mit § 129b des Strafgesetzbuchs oder im Zusammenhang mit einer kriminellen Tätigkeit nach Artikel 3 Nummer 4 der Richtlinie (EU) 2015/849
+3. Grund zu der Annahme besteht, dass die Barmittel oder gleichgestellten Zahlungsmittel
+
+a) zum Zweck der Geldwäsche nach § 261 des Strafgesetzbuchs,
+
+b) zum Zweck der Terrorismusfinanzierung nach § 89c des Strafgesetzbuchs,
+
+c) zum Zweck der Finanzierung einer terroristischen Vereinigung nach § 129a, auch in Verbindung mit § 129b des Strafgesetzbuchs oder
+
+d) im Zusammenhang mit einer kriminellen Tätigkeit nach Artikel 3 Nummer 4 der Richtlinie (EU) 2015/849
+
+verbracht werden. Diese Frist kann durch Entscheidung des Gerichts einmalig auf 90 Tage verlängert werden. Zur Bekanntmachung der Entscheidung genügt eine formlose Mitteilung. Zuständig ist das Amtsgericht, in dessen Bezirk die Sicherstellung erfolgt ist. Der Widerspruch und die Anfechtungsklage gegen die Sicherstellung nach Satz 1 haben keine aufschiebende Wirkung. Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, sind die Barmittel oder gleichgestellten Zahlungsmittel an denjenigen herauszugeben, bei dem sie sichergestellt worden sind. Ist die Herausgabe an ihn nicht möglich, können sie an einen anderen herausgegeben werden, der seine Berechtigung glaubhaft macht.
 
 (8) Die Zollbehörden dürfen, soweit dies zur Erfüllung ihrer Aufgaben nach § 1 Absatz 4 und 5 und nach den Absätzen 1 bis 7 erforderlich ist, personenbezogene Daten verarbeiten. Die Verarbeitung weiterer Daten, die nicht unmittelbar im Zusammenhang mit dem Verbringen von Barmitteln oder gleichgestellten Zahlungsmitteln in den, aus dem oder durch den Geltungsbereich dieses Gesetzes stehen, ist nur zulässig, wenn
 
@@ -245,6 +271,8 @@ Ergeben sich bei der zollamtlichen Überwachung zureichende tatsächliche Anhalt
 3. die Kenntnis der Daten von Bedeutung sein kann für die Durchführung eines Verwaltungsverfahrens in Steuersachen sowie für die Verhinderung, Aufdeckung und Bekämpfung von Geldwäsche und Terrorismusfinanzierung oder
 
 4. die Kenntnis der Daten von Bedeutung sein kann für die Durchführung eines Verwaltungsverfahrens wegen unerlaubter Finanztransferdienstleistungen.
+
+Die Zollbehörden haben die Daten nach den Sätzen 1 und 2 an die zuständigen Strafverfolgungsbehörden, Finanzbehörden, Verwaltungsbehörden, Sozialleistungsträger, die Zentralstelle für Finanztransaktionsuntersuchungen sowie die Bundesanstalt für Finanzdienstleistungsaufsicht zu übermitteln. Die Übermittlung an die Nachrichtendienste richtet sich nach § 18 des Bundesverfassungsschutzgesetzes, § 10 des MAD-Gesetzes und § 10 des BND-Gesetzes sowie den landesrechtlichen Vorschriften.
 
 ### § 12b — Befugnisse des Zollfahndungsdienstes bei der Verfolgung der internationalen organisierten Geldwäsche
 
@@ -289,6 +317,8 @@ Zollbedienstete in den Vollzugsbereichen der Zollverwaltung dürfen nach Maßgab
 1. das Feilbieten und Ankaufen von Waren im Reisegewerbe verbieten oder beschränken,
 
 2. anordnen, dass Weidevieh gekennzeichnet und über seinen Bestand Buch geführt wird.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Hauptzollämter übertragen.
 
 (4) Das Bundesministerium der Finanzen kann zur Sicherung der Zollbelange durch Rechtsverordnung Binnengewässer, die von außerhalb des Zollgebiets der Union her zu Wasser zugänglich sind, ihre Inseln und ihr Ufergelände, Zollflugplätze und andere verkehrsrechtlich zugelassene Flugplätze sowie den um die Freizonen gelegenen Bereich in einer für die wirksame Überwachung erforderlichen Ausdehnung der Grenzaufsicht unterwerfen. Für ein solches Gebiet gelten die Absätze 2 und 3 sowie § 10 Absatz 1 und § 15 Absatz 5 entsprechend.
 
@@ -410,7 +440,17 @@ Soweit der Zollkodex oder sonstige gemeinschaftsrechtliche Vorschriften eine Bef
 
 (1) Das Bundesministerium der Finanzen kann durch Rechtsverordnung,
 
-1. soweit das Recht der Europäischen Union dies vorsieht, Zollfreiheit anordnena)für Waren, die aus einem neu beigetretenen Mitgliedstaat der Europäischen Gemeinschaft in das übrige Zollgebiet der Gemeinschaft im Geltungsbereich dieses Gesetzes zurückkehren,b)für Waren, die Bordbedarf für Schiffe, Luftfahrzeuge und internationale Züge sind,c)für Waren, die zur üblichen Ausrüstung militärischer Einheiten gehören, wenn sie von einer Truppeneinheit, einem einzelnen Schiff oder Luftfahrzeug mitgeführt werden, sowie für Verteidigungsgut, das zur Durchführung von zwischenstaatlichen Gemeinschaftsprogrammen verwendet wird,d)für Waren im persönlichen Gepäck von Reisenden, die zum persönlichen Ge- oder Verbrauch von ihnen oder den Angehörigen ihres Haushalts oder als Geschenk bestimmt sind,e)unter der Voraussetzung der Gegenseitigkeit für Waren, für die nach zwischenstaatlichem Brauch kein Zoll erhoben wird, für Waren, die aus einem neu beigetretenen Mitgliedstaat der Europäischen Gemeinschaft in das übrige Zollgebiet der Gemeinschaft im Geltungsbereich dieses Gesetzes zurückkehren, für Waren, die Bordbedarf für Schiffe, Luftfahrzeuge und internationale Züge sind, für Waren, die zur üblichen Ausrüstung militärischer Einheiten gehören, wenn sie von einer Truppeneinheit, einem einzelnen Schiff oder Luftfahrzeug mitgeführt werden, sowie für Verteidigungsgut, das zur Durchführung von zwischenstaatlichen Gemeinschaftsprogrammen verwendet wird, für Waren im persönlichen Gepäck von Reisenden, die zum persönlichen Ge- oder Verbrauch von ihnen oder den Angehörigen ihres Haushalts oder als Geschenk bestimmt sind, unter der Voraussetzung der Gegenseitigkeit für Waren, für die nach zwischenstaatlichem Brauch kein Zoll erhoben wird,
+1. soweit das Recht der Europäischen Union dies vorsieht, Zollfreiheit anordnen
+
+a) für Waren, die aus einem neu beigetretenen Mitgliedstaat der Europäischen Gemeinschaft in das übrige Zollgebiet der Gemeinschaft im Geltungsbereich dieses Gesetzes zurückkehren,
+
+b) für Waren, die Bordbedarf für Schiffe, Luftfahrzeuge und internationale Züge sind,
+
+c) für Waren, die zur üblichen Ausrüstung militärischer Einheiten gehören, wenn sie von einer Truppeneinheit, einem einzelnen Schiff oder Luftfahrzeug mitgeführt werden, sowie für Verteidigungsgut, das zur Durchführung von zwischenstaatlichen Gemeinschaftsprogrammen verwendet wird,
+
+d) für Waren im persönlichen Gepäck von Reisenden, die zum persönlichen Ge- oder Verbrauch von ihnen oder den Angehörigen ihres Haushalts oder als Geschenk bestimmt sind,
+
+e) unter der Voraussetzung der Gegenseitigkeit für Waren, für die nach zwischenstaatlichem Brauch kein Zoll erhoben wird,
 
 2. zum Schutz der betroffenen Wirtschaftskreise die Befreiung von Zöllen einschränken, soweit das Recht der Europäischen Gemeinschaften dies vorsieht.
 
@@ -434,9 +474,21 @@ Das Bundesministerium der Finanzen kann zur Förderung der Luftfahrt und der Sch
 
 3. entgegen § 2 Absatz 2 Satz 2 mit einem anderen Fahrzeug in Verbindung tritt,
 
-4. entgegen a)§ 5 Absatz 1 Satz 1 oderb)§ 12a Absatz 1 Satz 1eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet, § 5 Absatz 1 Satz 1 oder § 12a Absatz 1 Satz 1
+4. entgegen
 
-5. entgegen a)§ 5 Absatz 1 Satz 1 oder § 10 Absatz 4a Satz 1 oderb)§ 12a Absatz 5 Satz 1eine Postsendung, einen Beleg, eine Urkunde oder ein Dokument nicht oder nicht rechtzeitig vorlegt, § 5 Absatz 1 Satz 1 oder § 10 Absatz 4a Satz 1 oder § 12a Absatz 5 Satz 1
+a) § 5 Absatz 1 Satz 1 oder
+
+b) § 12a Absatz 1 Satz 1
+
+eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+
+5. entgegen
+
+a) § 5 Absatz 1 Satz 1 oder § 10 Absatz 4a Satz 1 oder
+
+b) § 12a Absatz 5 Satz 1
+
+eine Postsendung, einen Beleg, eine Urkunde oder ein Dokument nicht oder nicht rechtzeitig vorlegt,
 
 6. einer vollziehbaren Anordnung nach § 10 Absatz 1 Satz 2, 3, 4 oder 6, jeweils auch in Verbindung mit § 10 Absatz 2, oder nach § 12a Absatz 2 Satz 1 zuwiderhandelt,
 
@@ -474,9 +526,19 @@ Das Bundesministerium der Finanzen kann zur Förderung der Luftfahrt und der Sch
 
 (5) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer anderen als in Absatz 3 genannten unmittelbar geltenden Vorschrift der Verordnung (EU) 952/2013 in der Fassung vom 23. November 2022 oder einer unmittelbar geltenden Vorschrift der Delegierten Verordnung (EU) 2015/2446 in der Fassung vom 29. November 2024 oder der Durchführungsverordnung (EU) 2015/2447 in der Fassung vom 28. April 2025 zuwiderhandelt, die der zollamtlichen Überwachung dient und die inhaltlich
 
-1. einem in Absatz 1 a)Nummer 1 bis 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 bis 8, 10 bis 13 oder Nummer 15,b)Nummer 4 Buchstabe b,c)Nummer 5 Buchstabe b oder Nummer 9bezeichneten Gebot oder Verbot entspricht oder Nummer 1 bis 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 bis 8, 10 bis 13 oder Nummer 15, Nummer 4 Buchstabe b, Nummer 5 Buchstabe b oder Nummer 9
+1. einem in Absatz 1
+
+a) Nummer 1 bis 4 Buchstabe a, Nummer 5 Buchstabe a, Nummer 6 bis 8, 10 bis 13 oder Nummer 15,
+
+b) Nummer 4 Buchstabe b,
+
+c) Nummer 5 Buchstabe b oder Nummer 9
+
+bezeichneten Gebot oder Verbot entspricht oder
 
 2. einer Regelung entspricht, zu der die in Absatz 1 Nummer 14 genannten Vorschriften ermächtigen,
+
+soweit eine Rechtsverordnung nach Absatz 8 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (6) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 4 Buchstabe b, der Absätze 4 und 5 Nummer 1 Buchstabe b mit einer Geldbuße bis zu einer Million Euro, in den Fällen des Absatzes 1 Nummer 5 Buchstabe b und Nummer 9 und des Absatzes 5 Nummer 1 Buchstabe c mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu dreißigtausend Euro geahndet werden.
 

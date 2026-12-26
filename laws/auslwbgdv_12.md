@@ -1,5 +1,4 @@
-# Zwölfte Durchführungsverordnung zum Bereinigungsgesetz für deutsche
-Auslandsbonds (Selbständige Anmeldung von Zinsscheinen)
+# Zwölfte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Selbständige Anmeldung von Zinsscheinen)
 
 **Abkürzung:** AuslWBGDV 12
 **Ausfertigungsdatum:** 1956-08-11
@@ -11,6 +10,8 @@ Auslandsbonds (Selbständige Anmeldung von Zinsscheinen)
 Auf Grund des § 5 Abs. 3, des § 23 Abs. 5 und des § 76 Abs. 1 in Verbindung mit § 76 Abs. 3 des Bereinigungsgesetzes für deutsche Auslandsbonds vom 25. August 1952 (Bundesgesetzbl. I S. 553) verordnet die Bundesregierung:
 
 ### § 1 — Selbständige Anmeldung
+
+Zinsscheine, die zu den im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 des Gesetzes, ergänzt durch § 1 der Ersten Durchführungsverordnung vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 - und durch § 1 der Neunten Durchführungsverordnung vom 16. August 1954 - Bundesgesetzblatt I S. 267 -) aufgeführten Arten von Auslandsbonds ausgestellt worden sind, können selbständig zur Anerkennung angemeldet werden; ein Feststellungsbescheid (§ 4 des Gesetzes) kann nicht beansprucht werden.
 
 ### § 2 — Vorlage und Hinterlegung
 

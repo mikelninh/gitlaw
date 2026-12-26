@@ -42,6 +42,8 @@ Auf Grund des § 122 Absatz 2 Satz 1 in Verbindung mit Satz 3, des § 217 Satz 1
 
 2. dem höheren Wert aus der Nettorückstellung für noch nicht abgewickelte Versicherungsfälle und 50 Prozent der Bruttorückstellung für noch nicht abgewickelte Versicherungsfälle zu Beginn des letzten Geschäftsjahres.
 
+Der Quotient darf dabei höchstens mit 1 angesetzt werden.
+
 > (+++ § 2: Zur Anwendung vgl. § 8 +++)
 
 ### § 3 — Beitragsindex
@@ -51,6 +53,8 @@ Auf Grund des § 122 Absatz 2 Satz 1 in Verbindung mit Satz 3, des § 217 Satz 1
 (2) Es werden die im letzten Geschäftsjahr ausgewiesenen Bruttobeiträge einschließlich Nebenleistungen aus selbst abgeschlossenem und in Rückdeckung übernommenem Versicherungsgeschäft (gesamtes Versicherungsgeschäft) zusammengerechnet. Hiervon sind die auf die Beiträge entfallenden Steuern und Gebühren sowie die im letzten Geschäftsjahr stornierten Beiträge abzuziehen. Von dem verbleibenden Betrag werden bis zum Betrag von 61,3 Millionen Euro 18 Prozent, von dem darüber hinausgehenden Betrag 16 Prozent ermittelt. Die ermittelten Teilbeträge werden addiert.
 
 (3) Das Zwischenergebnis aus Absatz 2 Satz 4 ist mit dem Verhältnissatz zu vervielfachen, der sich für das gesamte Versicherungsgeschäft aus dem Verhältnis der Aufwendungen für Versicherungsfälle für eigene Rechnung in den letzten drei Geschäftsjahren zu den Bruttoaufwendungen für Versicherungsfälle in den letzten drei Geschäftsjahren ergibt. Der Verhältnissatz ist mit mindestens 0,5 anzusetzen.
+
+> (+++ § 3: Zur Anwendung vgl. § 8 +++) (+++ § 3: Zur Anwendung vgl. § 11 +++) (+++ § 3 Abs. 2: Zur Anwendung vgl. § 17 Abs. 2 +++) (+++ § 3 Abs. 3: Zur Anwendung vgl. § 4 Abs. 1 +++)
 
 ### § 4 — Schadenindex
 
@@ -72,7 +76,11 @@ Die Prozentsätze nach § 3 Absatz 2 Satz 3 und § 4 Absatz 1 Satz 5 sind um zwe
 
 3. ein angemessener Sicherheitszuschlag erhoben wird und
 
-4. nach den Allgemeinen Versicherungsbedingungen a)das Kündigungsrecht des Versicherungsunternehmens spätestens nach Ablauf des dritten Versicherungsjahres ausgeschlossen ist sowieb)eine Erhöhung der Beiträge oder eine Herabsetzung der Leistungen mit Wirkung für bestehende Versicherungen vorbehalten ist. das Kündigungsrecht des Versicherungsunternehmens spätestens nach Ablauf des dritten Versicherungsjahres ausgeschlossen ist sowie eine Erhöhung der Beiträge oder eine Herabsetzung der Leistungen mit Wirkung für bestehende Versicherungen vorbehalten ist.
+4. nach den Allgemeinen Versicherungsbedingungen
+
+a) das Kündigungsrecht des Versicherungsunternehmens spätestens nach Ablauf des dritten Versicherungsjahres ausgeschlossen ist sowie
+
+b) eine Erhöhung der Beiträge oder eine Herabsetzung der Leistungen mit Wirkung für bestehende Versicherungen vorbehalten ist.
 
 ### § 6 — Mindestkapitalanforderung
 
@@ -104,6 +112,8 @@ Für Rückversicherungsunternehmen in Abwicklung gemäß § 165 des Versicherung
 
 2. 0,3 Prozent des Risikokapitals aus dem gesamten Versicherungsgeschäft, brutto, vervielfacht mit dem Verhältnissatz, der sich im letzten Geschäftsjahr für das gesamte Versicherungsgeschäft aus dem Risikokapital abzüglich des in Rückdeckung gegebenen Anteils zu dem Risikokapital, brutto, ergibt; der Verhältnissatz ist mit mindestens 0,5 anzusetzen.
 
+Bei kurzfristigen Versicherungen auf den Todesfall mit einer vertraglichen Höchstlaufzeit von drei Jahren ermäßigt sich der Prozentsatz nach Satz 1 Nummer 2 auf 0,1 und bei kurzfristigen Versicherungen auf den Todesfall mit einer vertraglichen Laufzeit von mehr als drei und bis zu fünf Jahren auf 0,15. Bei einjährigen Versicherungen auf den Todesfall, deren jährliche Erneuerung für einen bestimmten Zeitraum vertraglich vereinbart ist, wird in Satz 1 Nummer 2 die vertragliche Gesamtlaufzeit zugrunde gelegt.
+
 (2) Das Risikokapital für eine versicherte Person ist vorbehaltlich des Absatzes 3 die Differenz zwischen der Versicherungssumme, die nach dem Versicherungsvertrag bei Eintritt des Versicherungsfalls an dem für die Berechnung der Solvabilitätskapitalanforderung maßgebenden Stichtag fällig würde, und der Summe aus der vorhandenen Deckungsrückstellung und den um die Kostenanteile verminderten Beitragsüberträgen, jeweils brutto. Können für die versicherte Person verschiedene Ereignisse Leistungspflichten des Versicherers auslösen, so ist für jedes Ereignis ein Risikokapital gesondert zu ermitteln; dabei ist von der Annahme auszugehen, dass das entsprechende Ereignis sofort oder, wenn vertraglich ein Termin festgesetzt ist, zu diesem Termin eintritt. Von den so ermittelten Beträgen ist der höchste als Risikokapital für die versicherte Person anzusetzen.
 
 (3) Bei aufgeschobenen Leistungen wird das Risikokapital für eine versicherte Person mit dem Barwert der aufgeschobenen Leistungen an Stelle der Versicherungssumme berechnet. Der Barwert von aufgeschobenen Leistungen ist mit den gleichen Rechnungsgrundlagen wie die Deckungsrückstellung, jedoch ohne Berücksichtigung einer Ausscheideordnung zu berechnen. Besteht bei einem der zu berücksichtigenden Ereignisse bis zum Eintritt der Leistungspflicht die Verpflichtung zur Zahlung von Beiträgen, ist deren Barwert vom Barwert der aufgeschobenen Leistungen abzuziehen, für dessen Berechnung Satz 2 entsprechend gilt.
@@ -111,6 +121,8 @@ Für Rückversicherungsunternehmen in Abwicklung gemäß § 165 des Versicherung
 (4) Das Risikokapital eines Vertrags ist die Summe der Risikokapitalien für die in diesem Vertrag versicherten Personen. Näherungsverfahren zur Berechnung des Risikokapitals sind zulässig, wenn sie keine niedrigeren Beträge als die genaue Berechnung ergeben können. Negatives Risikokapital ist mit Null anzusetzen.
 
 (5) Lässt sich ein Risikokapital nach den Absätzen 2 bis 4 nicht ermitteln, so ist stattdessen ein gleichwertiges Berechnungsverfahren, das dem getragenen Risiko des Unternehmens in geeigneter Weise Rechnung trägt, zu verwenden. Das Berechnungsverfahren ist der Aufsichtsbehörde spätestens bei Vorlage des Solvabilitätsnachweises mitzuteilen.
+
+> (+++ § 9: Zur Anwendung vgl. § 17 Abs. 1 +++) (+++ § 9 Abs. 1: Zur Anwendung vgl. § 17 Abs. 2 +++) (+++ § 9 Abs. 1 S. 1 Nr. 1: Zur Anwendung vgl. § 10 Abs. 2 +++) (+++ § 9 Abs. 1 S. 1 Nr. 1: Zur Anwendung vgl. § 14 Abs. 2 +++)
 
 ### § 10 — Fondsgebundene Lebensversicherung
 
@@ -125,6 +137,8 @@ Für Rückversicherungsunternehmen in Abwicklung gemäß § 165 des Versicherung
 ### § 11 — Zusätzliche Risiken
 
 Für Zusatzrisiken zur Lebensversicherung (§ 10 Absatz 4 des Versicherungsaufsichtsgesetzes) bemisst sich die Solvabilitätskapitalanforderung nach den auf die Zusatzrisiken entfallenden Beiträgen. Die Vorschriften des § 3 über den Beitragsindex gelten entsprechend.
+
+> (+++ § 11: Zur Anwendung vgl. § 17 Abs. 1 +++) (+++ § 11: Zur Anwendung vgl. § 17 Abs. 2 +++)
 
 ### § 12 — Kapitalisierungsgeschäfte
 
@@ -244,4 +258,6 @@ Bei Tontinengeschäften beträgt die Solvabilitätskapitalanforderung 1 Prozent 
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 19 Absatz 3)
+### Anlage — (zu § 19 Absatz 3) Solvabilitätsnachweis
+
+(Fundstelle: BGBl. 2024 I Nr. 414, S. 172 - 200)

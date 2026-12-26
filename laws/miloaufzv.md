@@ -19,6 +19,8 @@ Auf Grund des § 17 Absatz 4 des Mindestlohngesetzes vom 11. August 2014 (BGBl. 
 
 3. sich ihre tägliche Arbeitszeit eigenverantwortlich einteilen,
 
+seiner Aufzeichnungspflicht, wenn für diese Arbeitnehmerinnen und Arbeitnehmer nur die Dauer der tatsächlichen täglichen Arbeitszeit aufgezeichnet wird.
+
 (2) Bei einer ausschließlich mobilen Tätigkeit im Sinne des Absatzes 1 handelt es sich um eine Tätigkeit, die nicht an Beschäftigungsorte gebunden ist. Eine ausschließlich mobile Tätigkeit liegt insbesondere bei der Zustellung von Briefen, Paketen und Druckerzeugnissen, der Abfallsammlung, der Straßenreinigung, dem Winterdienst, dem Gütertransport und der Personenbeförderung vor. Arbeitnehmerinnen und Arbeitnehmer unterliegen im Sinne des Absatzes 1 keinen Vorgaben zur konkreten täglichen Arbeitszeit, wenn die Arbeit lediglich innerhalb eines bestimmten zeitlichen Rahmens geleistet werden muss, ohne dass die konkrete Lage (Beginn und Ende) der Arbeitszeit durch den Arbeitgeber festgelegt wird. Eine eigenverantwortliche Einteilung der Arbeitszeit im Sinne des Absatzes 1 liegt vor, wenn Arbeitnehmerinnen oder Arbeitnehmer während ihrer täglichen Arbeitszeit regelmäßig nicht durch ihren Arbeitgeber oder Dritte Arbeitsaufträge entgegennehmen oder für entsprechende Arbeitsaufträge zur Verfügung stehen müssen. Die zeitliche Ausführung des täglichen Arbeitsauftrages muss in der Verantwortung der Arbeitnehmerinnen und Arbeitnehmer liegen.
 
 ### § 2 — Inkrafttreten

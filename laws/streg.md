@@ -102,6 +102,8 @@ Wird das Verfahren nach einer Vorschrift eingestellt, die dies nach dem Ermessen
 
 2. der Generalbundesanwalt oder die Staatsanwaltschaft beim Oberlandesgericht das Verfahren in einer Strafsache eingestellt hat, für die das Oberlandesgericht im ersten Rechtszug zuständig ist.
 
+Die Entscheidung ergeht auf Antrag des Beschuldigten. Der Antrag ist innerhalb einer Frist von einem Monat nach Zustellung der Mitteilung über die Einstellung des Verfahrens zu stellen. In der Mitteilung ist der Beschuldigte über sein Antragsrecht, die Frist und das zuständige Gericht zu belehren. Die Vorschriften der §§ 44 bis 46 der Strafprozeßordnung gelten entsprechend.
+
 (2) Gegen die Entscheidung des Gerichts ist die sofortige Beschwerde nach den Vorschriften der Strafprozeßordnung zulässig.
 
 (3) War die Erhebung der öffentlichen Klage von dem Verletzten beantragt, so ist über die Entschädigungspflicht nicht zu entscheiden, solange durch einen Antrag auf gerichtliche Entscheidung die Erhebung der öffentlichen Klage herbeigeführt werden kann.

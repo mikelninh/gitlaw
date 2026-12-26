@@ -14,6 +14,8 @@ Auf Grund
 
 - des § 16 Satz 2 und 3 des Finanzdienstleistungsaufsichtsgesetzes
 
+verordnet das Bundesministerium der Finanzen:
+
 ## Abschnitt 1: (weggefallen)
 
 ### (XXXX) §§ 1 bis 4 — (weggefallen)

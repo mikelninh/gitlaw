@@ -2,7 +2,7 @@
 
 **Abkürzung:** KfzSTFPrV
 **Ausfertigungsdatum:** 2023-09-25
-**Stand:** Ersetzt V 806-21-7-50 v. 15.12.1997 I 3127 (ServiceTPrV)
+**Hinweis:** Ersetzt V 806-21-7-50 v. 15.12.1997 I 3127 (ServiceTPrV)
 
 ---
 
@@ -14,6 +14,8 @@ Auf Grund
 
 – des § 42 Absatz 1 in Verbindung mit Absatz 2, mit § 42a Absatz 1 Nummer 1 und mit § 42b der Handwerksordnung, von denen § 42 Absatz 1 durch Artikel 2 Nummer 1 des Gesetzes vom 9. November 2022 (BGBl. I S. 2009) geändert worden ist,
 
+verordnet das Bundesministerium für Bildung und Forschung im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz nach Anhörung des Hauptausschusses des Bundesinstituts für Berufsbildung:
+
 ### Inhaltsübersicht
 
 ### § 1 — Ziel der Prüfung und Bezeichnung des Fortbildungsabschlusses
@@ -24,7 +26,17 @@ Auf Grund
 
 (3) Durch die Prüfung ist festzustellen, ob die zu prüfende Person nach § 53b Absatz 2 Satz 1 des Berufsbildungsgesetzes die im Rahmen der Berufsausbildung erworbenen Fertigkeiten, Kenntnisse und Fähigkeiten vertieft hat und die im Rahmen der Berufsausbildung erworbene berufliche Handlungsfähigkeit um neue Fertigkeiten, Kenntnisse und Fähigkeiten ergänzt hat. Insbesondere ist festzustellen, ob die zu prüfende Person in der Lage ist, als technischer Spezialist oder als technische Spezialistin für Fahrzeuge und deren Systeme komplexe fachliche Aufgaben im Zusammenhang mit der Diagnose, Instandhaltung und Nachrüstung unter Berücksichtigung der Organisation und Abwicklung von Kundenaufträgen eigenständig und verantwortlich umzusetzen. Im Einzelnen umfasst dies insbesondere folgende Tätigkeiten:
 
-1. technische Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)des Qualitätsmanagements,b)des Arbeitsschutzrechts,c)des Datenschutzes, der Datensicherheit und der Datenverarbeitung,d)des Umweltschutzes und der Ressourceneffizienz sowiee)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, des Qualitätsmanagements, des Arbeitsschutzrechts, des Datenschutzes, der Datensicherheit und der Datenverarbeitung, des Umweltschutzes und der Ressourceneffizienz sowie technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. technische Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) des Qualitätsmanagements,
+
+b) des Arbeitsschutzrechts,
+
+c) des Datenschutzes, der Datensicherheit und der Datenverarbeitung,
+
+d) des Umweltschutzes und der Ressourceneffizienz sowie
+
+e) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Arbeitsprozesse entwickeln und umsetzen,
 
@@ -32,9 +44,27 @@ Auf Grund
 
 4. Arbeitsprozesse zur Leistungserbringung planen, organisieren und überwachen,
 
-5. Leistungen erbringen, insbesondere a)Fahrzeuge, Fahrzeugbaugruppen, Fahrzeug- und Karosseriebauteile sowie vernetzte Fahrzeugsysteme anhand von standardisierten Merkmalen identifizieren, überprüfen und instand halten,b)mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen, instand halten, nachrüsten und vernetzen,c)Softwarestände ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren,d)komplexe, systemübergreifende Fehlersuche durchführen sowiee)Karosserie-, Struktur- und Lackschäden beurteilen und instand setzen, Fahrzeuge, Fahrzeugbaugruppen, Fahrzeug- und Karosseriebauteile sowie vernetzte Fahrzeugsysteme anhand von standardisierten Merkmalen identifizieren, überprüfen und instand halten, mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen, instand halten, nachrüsten und vernetzen, Softwarestände ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren, komplexe, systemübergreifende Fehlersuche durchführen sowie Karosserie-, Struktur- und Lackschäden beurteilen und instand setzen,
+5. Leistungen erbringen, insbesondere
 
-6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere a)die Fahrzeugtechnologien sowie die vernetzten Informations- und Kommunikationstechnologien,b)die Diagnose-, Überprüfungs- und Instandhaltungstechniken,c)die berufsbezogenen Rechtsvorschriften, technischen Normen und allgemein anerkannten Regeln der Technik sowied)das Material sowie die Geräte, Maschinen und Werkzeuge, die Fahrzeugtechnologien sowie die vernetzten Informations- und Kommunikationstechnologien, die Diagnose-, Überprüfungs- und Instandhaltungstechniken, die berufsbezogenen Rechtsvorschriften, technischen Normen und allgemein anerkannten Regeln der Technik sowie das Material sowie die Geräte, Maschinen und Werkzeuge,
+a) Fahrzeuge, Fahrzeugbaugruppen, Fahrzeug- und Karosseriebauteile sowie vernetzte Fahrzeugsysteme anhand von standardisierten Merkmalen identifizieren, überprüfen und instand halten,
+
+b) mechanische, pneumatische, hydraulische, elektrische, elektronische und mechatronische Systeme, insbesondere Antriebs-, Brems-, Steuerungs-, Fahrwerks-, Sicherheits-, Komfort-, Assistenz- und Zusatzsysteme, überprüfen, instand halten, nachrüsten und vernetzen,
+
+c) Softwarestände ermitteln, zwischenspeichern und aktualisieren sowie Fahrzeugbauteile codieren und kalibrieren,
+
+d) komplexe, systemübergreifende Fehlersuche durchführen sowie
+
+e) Karosserie-, Struktur- und Lackschäden beurteilen und instand setzen,
+
+6. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserbringung berücksichtigen, insbesondere
+
+a) die Fahrzeugtechnologien sowie die vernetzten Informations- und Kommunikationstechnologien,
+
+b) die Diagnose-, Überprüfungs- und Instandhaltungstechniken,
+
+c) die berufsbezogenen Rechtsvorschriften, technischen Normen und allgemein anerkannten Regeln der Technik sowie
+
+d) das Material sowie die Geräte, Maschinen und Werkzeuge,
 
 7. Hersteller- und Produktinformationen beachten,
 
@@ -290,9 +320,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes oder
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Abschluss „Geprüfter Kraftfahrzeug-Servicetechniker/Geprüfte Kraftfahrzeug-Servicetechnikerin“ vom 15. Dezember 1997 (BGBl. I S. 3127), die zuletzt durch Artikel 13 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 10 und 11)
+### Anlage 1 — (zu den §§ 10 und 11) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 13)
+(Fundstelle: BGBl. 2023 I Nr. 261, S. 9 - 10)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 13) Zeugnisinhalte
+
+(Fundstelle: BGBl. 2023 I Nr. 261, S. 11)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -305,6 +395,8 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen
 
 Alle Angaben des Teils A sowie zusätzlich
 

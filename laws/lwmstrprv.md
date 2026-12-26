@@ -32,6 +32,8 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. eine mindestens fünfjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss im Bereich der Landwirtschaft nachgewiesen werden.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass er Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben hat, die die Zulassung zur Prüfung rechtfertigen.
@@ -56,9 +58,49 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1. pflanzliche Produktiona)Boden als Pflanzenstandort, Bodenfruchtbarkeit, Bodenschutz, Bodenbearbeitung,b)Pflanzen, Fruchtfolge, Saatgut, Pflanzenernährung, Düngung,c)Pflanzenschutz,d)Umweltschutz,e)rechtliche Bestimmungen für die pflanzliche Produktion,f)Qualität, Vermarktung,g)Arbeitskräfteeinsatz, Arbeitsverfahren, Arbeitssicherheit,h)Maschinen- und Geräteeinsatz,i)Deckungsbeitrag,j)Bedeutung der pflanzlichen Produktion innerhalb des Gesamtbetriebes; Boden als Pflanzenstandort, Bodenfruchtbarkeit, Bodenschutz, Bodenbearbeitung, Pflanzen, Fruchtfolge, Saatgut, Pflanzenernährung, Düngung, Pflanzenschutz, Umweltschutz, rechtliche Bestimmungen für die pflanzliche Produktion, Qualität, Vermarktung, Arbeitskräfteeinsatz, Arbeitsverfahren, Arbeitssicherheit, Maschinen- und Geräteeinsatz, Deckungsbeitrag, Bedeutung der pflanzlichen Produktion innerhalb des Gesamtbetriebes;
+1. pflanzliche Produktion
 
-2. tierische Produktiona)Nutzungsziele, Vererbung, Zucht,b)Fütterung, Futtermittel,c)Tiergesundheit, Tierhaltung,d)Umweltschutz, Tierschutz,e)rechtliche Bestimmungen für die tierische Produktion,f)Qualität, Vermarktung,g)Arbeitskräfteeinsatz, Arbeitsverfahren, Arbeitssicherheit,h)Maschinen- und Geräteeinsatz,i)Deckungsbeitrag,j)Bedeutung der tierischen Produktion innerhalb des Gesamtbetriebes. Nutzungsziele, Vererbung, Zucht, Fütterung, Futtermittel, Tiergesundheit, Tierhaltung, Umweltschutz, Tierschutz, rechtliche Bestimmungen für die tierische Produktion, Qualität, Vermarktung, Arbeitskräfteeinsatz, Arbeitsverfahren, Arbeitssicherheit, Maschinen- und Geräteeinsatz, Deckungsbeitrag, Bedeutung der tierischen Produktion innerhalb des Gesamtbetriebes.
+a) Boden als Pflanzenstandort, Bodenfruchtbarkeit, Bodenschutz, Bodenbearbeitung,
+
+b) Pflanzen, Fruchtfolge, Saatgut, Pflanzenernährung, Düngung,
+
+c) Pflanzenschutz,
+
+d) Umweltschutz,
+
+e) rechtliche Bestimmungen für die pflanzliche Produktion,
+
+f) Qualität, Vermarktung,
+
+g) Arbeitskräfteeinsatz, Arbeitsverfahren, Arbeitssicherheit,
+
+h) Maschinen- und Geräteeinsatz,
+
+i) Deckungsbeitrag,
+
+j) Bedeutung der pflanzlichen Produktion innerhalb des Gesamtbetriebes;
+
+2. tierische Produktion
+
+a) Nutzungsziele, Vererbung, Zucht,
+
+b) Fütterung, Futtermittel,
+
+c) Tiergesundheit, Tierhaltung,
+
+d) Umweltschutz, Tierschutz,
+
+e) rechtliche Bestimmungen für die tierische Produktion,
+
+f) Qualität, Vermarktung,
+
+g) Arbeitskräfteeinsatz, Arbeitsverfahren, Arbeitssicherheit,
+
+h) Maschinen- und Geräteeinsatz,
+
+i) Deckungsbeitrag,
+
+j) Bedeutung der tierischen Produktion innerhalb des Gesamtbetriebes.
 
 (3) Die Prüfung besteht aus einer praktischen Meisterarbeit in Form eines Arbeitsprojektes aus dem Produktionsbereich "pflanzliche Produktion" oder "tierische Produktion" nach Maßgabe des Absatzes 4 sowie aus einer schriftlichen Prüfung in dem Produktionsbereich, der nicht Gegenstand der praktischen Meisterarbeit ist, nach Maßgabe des Absatzes 5.
 
@@ -66,8 +108,7 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (5) Die schriftliche Prüfung besteht aus einer unter Aufsicht anzufertigenden Arbeit und soll nicht länger als drei Stunden dauern.
 
-### § 4 — Prüfungsanforderungen im Teil
-"Betriebs- und Unternehmensführung"
+### § 4 — Prüfungsanforderungen im Teil "Betriebs- und Unternehmensführung"
 
 (1) Der Prüfungsteilnehmer soll nachweisen, daß er wirtschaftliche, rechtliche und soziale Zusammenhänge im Betrieb erkennen, analysieren und beurteilen sowie Entwicklungsvorschläge machen kann.
 

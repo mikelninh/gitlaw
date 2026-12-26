@@ -14,17 +14,31 @@ Auf Grund des § 79a Abs. 2 Nr. 1 in Verbindung mit § 17 Abs. 1 Nr. 1, 3, 4, 7,
 
 Im Sinne dieser Verordnung sind
 
-1. Endmastbetrieb: ein Betrieb im Sinne des § 2 Nr. 1 der Schweinehaltungshygieneverordnung, der mehr als 50 Mastplätze hat und in dem Schweine bis zur Schlachtreife gemästet werden,
+1. Endmastbetrieb:
 
-2. Betriebsabteilung: ein räumlich und lüftungstechnisch abgegrenzter Bereich eines Endmastbetriebs, der auf Grund seiner Struktur und seines Umfangs in Bezug auf die Haltung von Mastschweinen einschließlich der Betreuung, Fütterung und Entsorgung vollständig getrennt von anderen Bereichen des Betriebs ist und der zusätzlich zur Registriernummer nach § 24b der Viehverkehrsverordnung so gekennzeichnet ist, dass zu untersuchende Schweine dem jeweiligen Bereich des Betriebs zugeordnet werden können,
+ein Betrieb im Sinne des § 2 Nr. 1 der Schweinehaltungshygieneverordnung, der mehr als 50 Mastplätze hat und in dem Schweine bis zur Schlachtreife gemästet werden,
 
-3. Rein-Raus-Mastgruppe: eine Gruppe von Mastschweinen, die im Rein-Raus-System im Sinne des § 2 Nr. 5 der Schweinehaltungshygieneverordnung in einem Endmastbetrieb oder einer Betriebsabteilung gemeinsam und ausschließlich gehalten werden,
+2. Betriebsabteilung:
 
-4. Betreuender Tierarzt: ein Tierarzt, der die Voraussetzungen des § 7 Abs. 2 der Schweinehaltungshygieneverordnung erfüllt,
+ein räumlich und lüftungstechnisch abgegrenzter Bereich eines Endmastbetriebs, der auf Grund seiner Struktur und seines Umfangs in Bezug auf die Haltung von Mastschweinen einschließlich der Betreuung, Fütterung und Entsorgung vollständig getrennt von anderen Bereichen des Betriebs ist und der zusätzlich zur Registriernummer nach § 24b der Viehverkehrsverordnung so gekennzeichnet ist, dass zu untersuchende Schweine dem jeweiligen Bereich des Betriebs zugeordnet werden können,
 
-5. Probenehmer: der betreuende Tierarzt im Falle der Probenahme im Endmastbetrieb oder in der Betriebsabteilung oder eine mit der Probenahme in der Schlachtstätte betraute Person,
+3. Rein-Raus-Mastgruppe:
 
-6. Probe:a)eine Blutprobe zur Gewinnung von Blutserum, die der Probenehmer entnommen hat, oder b)eine Muskelprobe zur Gewinnung von Fleischsaft, die ein Probenehmer in der Schlachtstätte entnommen hat. eine Blutprobe zur Gewinnung von Blutserum, die der Probenehmer entnommen hat, oder eine Muskelprobe zur Gewinnung von Fleischsaft, die ein Probenehmer in der Schlachtstätte entnommen hat.
+eine Gruppe von Mastschweinen, die im Rein-Raus-System im Sinne des § 2 Nr. 5 der Schweinehaltungshygieneverordnung in einem Endmastbetrieb oder einer Betriebsabteilung gemeinsam und ausschließlich gehalten werden,
+
+4. Betreuender Tierarzt:
+
+ein Tierarzt, der die Voraussetzungen des § 7 Abs. 2 der Schweinehaltungshygieneverordnung erfüllt,
+
+5. Probenehmer:
+
+der betreuende Tierarzt im Falle der Probenahme im Endmastbetrieb oder in der Betriebsabteilung oder eine mit der Probenahme in der Schlachtstätte betraute Person,
+
+6. Probe:
+
+a) eine Blutprobe zur Gewinnung von Blutserum, die der Probenehmer entnommen hat, oder
+
+b) eine Muskelprobe zur Gewinnung von Fleischsaft, die ein Probenehmer in der Schlachtstätte entnommen hat.
 
 ### § 2 — Untersuchung
 
@@ -46,7 +60,7 @@ Im Sinne dieser Verordnung sind
 
 (5) Der Untersuchungspflichtige hat sicherzustellen, dass er eine Mehrfertigung des Probenahmeberichts erhält. Die weitere Mehrfertigung des Probenahmeberichts bleibt beim Probenehmer. Der Untersuchungspflichtige hat die Mehrfertigung des Probenahmeberichts auf Verlangen der zuständigen Behörde auf seine Kosten vorzulegen.
 
-(6) Der Betreiber der Untersuchungsstelle, der Untersuchungspflichtige und der Probenehmer haben den Probenahmebericht vom Tage der Ausstellung an gerechnet mindestens drei Jahre aufzubewahren.
+(6) Der Betreiber der Untersuchungsstelle, der Untersuchungspflichtige und der Probenehmer haben den Probenahmebericht vom Tage der Ausstellung an gerechnet mindestens drei Jahre aufzubewahren. -----
 
 *) Die DIN-Norm ist im Beuth Verlag GmbH, 10772 Berlin, erschienen. Sie ist beim Deutschen Patent- und Markenamt archivmäßig gesichert niedergelegt.
 
@@ -61,6 +75,8 @@ Der Untersuchungspflichtige hat sicherzustellen, dass ihm die Untersuchungsstell
 1. die Ergebnisse der Untersuchungen nach § 2 Abs. 1 und 2 zu sammeln und
 
 2. den Vom-Hundert-Anteil der positiven Salmonellenantikörperbefunde anhand einer für jedes Kalendervierteljahr zu erstellenden Auswertung der nach § 3 mitgeteilten Ergebnisse der Untersuchungen der letzten zwölf Monate (gleitendes Jahresmittel) oder für die jeweilige Rein-Raus-Mastgruppe unverzüglich festzustellen und aufzuzeichnen.
+
+Die Ergebnisse nach Satz 1 Nr. 1 und die Aufzeichnungen nach Satz 1 Nr. 2 sind vom Untersuchungspflichtigen mindestens drei Jahre lang aufzubewahren. Die Aufbewahrungsfrist beginnt im Falle des Satzes 1 Nr. 1 mit dem Zugang des jeweiligen Ergebnisses der Untersuchung und im Falle des Satzes 1 Nr. 2 mit Ablauf des Tages, an dem die jeweilige Feststellung des Vom-Hundert-Anteils der Salmonellenantikörperbefunde aufgezeichnet worden ist.
 
 (2) Der Untersuchungspflichtige hat den Salmonellenantikörperstatus des Betriebs oder der Betriebsabteilung nach Maßgabe der Anlage 2 unverzüglich nach der Aufzeichnung des Vom-Hundert-Anteils der positiven Salmonellenantikörperbefunde nach Absatz 1 Satz 1 Nr. 2 festzustellen. Abweichend von Satz 1 kann die Feststellung des Salmonellenantikörperstatus bei der ersten Aufstallung oder einer vollständigen Wiederaufstallung eines Endmastbetriebs oder einer Betriebsabteilung oder bei einer Rein-Raus-Mastgruppe vor der Abgabe zur Schlachtung erfolgen, soweit die Schweine zuvor nach dem Stichprobenschlüssel der Anlage 1 untersucht worden sind.
 
@@ -77,6 +93,8 @@ Ergibt die Feststellung der positiven Salmonellenantikörperbefunde nach § 4 Ab
 1. bakteriologische und epidemiologische Untersuchungen auf Salmonellen durchgeführt werden, um die Ursache des Eintrags zu ermitteln, und
 
 2. Maßnahmen zur Verminderung des Vom-Hundert-Anteils von mehr als 40 ergriffen werden, insbesondere eine Reinigung und Desinfektion der frei werdenden Buchten oder Betriebsabteilungen sowie eine Schadnagerbekämpfung durchgeführt werden.
+
+Die Art, der Umfang, die Durchführung und das Ergebnis der Maßnahmen sind unverzüglich aufzuzeichnen. Der Untersuchungspflichtige hat die Aufzeichnungen vom Tage des Beginns der jeweiligen Maßnahmen an mindestens drei Jahre aufzubewahren.
 
 ### § 7 — Informationspflicht
 
@@ -124,6 +142,28 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 2 Abs. 1 und 2, § 4 Abs. 2)
 
+(Fundstelle des Originaltextes: BGBl. I 2007, 325)
+
+Stichprobenschlüssel
+
+| 1 | 2 |
+| --- | --- |
+| Anzahl der voraussichtlich zur Schlachtung abgegebenen Schweine pro Jahr | Anzahl der zu untersuchenden Schweine |
+| weniger als 45 | 26*) |
+| 45 bis 100 | 38 |
+| 101 bis 200 | 47 |
+| mehr als 200 | 60 |
+
 *) Sofern weniger als 26 Schweine voraussichtlich zur Schlachtung abgegeben werden, sind alle Schweine zu untersuchen.
 
 ### Anlage 2 — (zu § 4 Abs. 2)
+
+(Fundstelle des Originaltextes: BGBl. I 2007, 325)
+
+Bewertung der Ergebnisse
+
+| Salmonellenantikörperstatus des Betriebes oder der Betriebsabteilung | Kategorie | positive Befunde in der Stichprobe im vom Hundert |
+| --- | --- | --- |
+| Niedriger Status | I | 0 bis 20 |
+| Mittlerer Status | II | mehr als 20 bis 40 |
+| Hoher Status | III | mehr als 40 |

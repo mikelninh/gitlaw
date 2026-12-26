@@ -127,23 +127,17 @@ Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.
 
 ### Inhalt — Anlagen
 
-Berufsbildung im Baugewerbe
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 1)
 
-Zusätzliche Altersversorgung im Baugewerbe
+### Anlage 1 — (zu § 1 Absatz 1)
 
-Urlaubsregelungen für das Baugewerbe
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 3 - 11)
 
-Urlaubsregelung für das Baugewerbe in Bayern
+Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 10. Dezember 2014
 
-Berufsbildungsverfahren im Berliner Baugewerbe
+§ 1
 
-Sozialaufwandserstattung
-
-Sozialkassenverfahren im Baugewerbe
-
-Meldeverfahren im Berliner Baugewerbe
-
-### Anlage 1
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -163,25 +157,67 @@ Erfasst werden Auszubildende, die
 
 In den Fällen, in denen die Voraussetzungen des Satzes 1 nicht erfüllt sind und eine Teilnahme an Maßnahmen der beruflichen Umschulung nach den §§ 58, 67 BBiG oder nach den §§ 42e, 42n HwO erfolgt, sowie für Auszubildende, die mit dem Ziel ausgebildet werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben, gelten lediglich die Abschnitte I und V.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -189,19 +225,43 @@ Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden �
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 14 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Ausbildungsbetrieb die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
+
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
 
 (1) Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
 
 (2) Diese beiden Kassen sind auch ermächtigt, im Rahmen eines jeweils auf fünf Jahre begrenzten Pilotprojektes Beitragsmittel aus dem Berufsbildungsverfahren für Maßnahmen zur Ausbildungsreifeförderung zu verwenden, die dem Abschluss eines Ausbildungsvertrages dienen sollen.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Voraussetzungen und Höhe
 
 (1) Die ULAK erstattet dem Ausbildungsbetrieb die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr, wenn
 
@@ -219,9 +279,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung zuzüglich 20 v. H. als Ausgleich für die vom Ausbildungsbetrieb zu leistenden Sozialaufwendungen entspricht.
+
 (3) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 2 Buchst. a) bzw. vier (Abs. 2 Buchst. b) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (4) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Ausbildungsbetriebes gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Ausbildungsbetriebes fest.
 
@@ -235,11 +301,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (6) Für die Geltendmachung der Erstattungsansprüche gilt § 18 Abs. 2 VTV.
 
+§ 21
+
+Spitzenausgleichsverfahren
+
 Dem Ausbildungsbetrieb, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 19 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Ausbildungsbetrieb verpflichtet, der ULAK den Zeitpunkt und den Grund der Beendigung des Ausbildungsverhältnisses unverzüglich auf dem von der ULAK nach § 11 Abs. 2 VTV zur Verfügung gestellten Formular anzuzeigen.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gem. § 19 Abs. 2 Buchst. a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem Ausbildungsbetrieb die von ihm zu tragenden Gebühren (§ 17) je Ausbildungstagewerk bis zu 40,00 €, im Falle der Internatsunterbringung zusätzlich bis zu 30,00 € täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 bis 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8),
 
@@ -257,9 +343,35 @@ e) bei einer Ausbildung für den Beruf eines technischen Angestellten höchstens
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -274,6 +386,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten werden dem Ausbildungsbetrieb nur dann erstattet, wenn die Ausbildungsstätte auf Antrag einer der drei Tarifvertragsparteien in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Eine Eintragung kann nur erfolgen, wenn die Erfüllung der in Abs. 3 geregelten Qualitätsanforderungen an überbetriebliche Ausbildungsstätten durch eine Bescheinigung einer von der ULAK mit der Qualitätsüberprüfung beauftragten Stelle nachgewiesen wird.
 
@@ -319,6 +435,10 @@ d) Verpflegung mit Frühstück, Mittagessen und Abendessen.
 
 (6) Die ULAK hat die überbetriebliche Ausbildungsstätte und die Tarifvertragsparteien von der Eintragung in die Liste und von der Streichung aus der Liste zu unterrichten.
 
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
+
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Ausbildungsbetrieb nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
 a) jährlich innerhalb der Frist gemäß Abs. 3 die Bescheinigung eines Wirtschaftsprüfers oder eines vereidigten Buchprüfers vorzulegen, aus der sich ergibt, dass die Kosten für das Haushaltsjahr gemäß § 24 Abs. 3 bis 7 ermittelt worden sind und die Höchstbeträge gemäß § 24 Abs. 2 überschreiten oder um wieviel sie diese unterschreiten,
@@ -339,6 +459,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
 
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Ausbildungsbetrieb erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, in der der Auszubildende an einer überbetrieblichen Ausbildungsmaßnahme teilgenommen hat.
 
 (2) Der Ausbildungsbetrieb ist verpflichtet, der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden den Ausbildungsnachweis für die Erstattung der überbetrieblichen Ausbildungskosten nach § 12 Abs. 1 VTV auszuhändigen.
@@ -353,6 +477,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Ausbildungsbetriebes auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Ausbildungsbetrieb beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -363,15 +491,43 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Ausbildungsbetriebes auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten in besonderen Fällen
+
+§ 29
+
+Zweitausbildung
+
 Haben der Ausbildungsbetrieb oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Ausbildungsbetrieb gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II und III für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt. Wurde kein entsprechender Antrag gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
 
+§ 30
+
+Duale Studiengänge
+
 Erfolgt die Berufsausbildung im Rahmen eines Studiums an einer Hochschule (dualer Studiengang), so hat der Ausbildungsbetrieb gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II und III, wenn die in § 19 Abs. 1 genannten Voraussetzungen vorliegen und die vertragliche Ausbildungsdauer mindestens 95 Wochen beträgt.
+
+Abschnitt V
+
+Finanzierung
+
+§ 31
+
+Beitrag
 
 (1) Betriebe, auch wenn sie keine gewerblichen Arbeitnehmer beschäftigen, haben die zur Finanzierung der Erstattungsleistungen nach diesem Tarifvertrag erforderlichen Mittel durch Beiträge aufzubringen. Diese Beiträge sind an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Die Höhe der Beiträge und der Beitragseinzug werden in dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 15 VTV.
 
 (2) Erstattungsforderungen des Ausbildungsbetriebes nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Ausbildungsbetrieb über sie nur verfügen kann, wenn das bei der Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto einschließlich der darauf gebuchten Verzugszinsen und Kosten ausgeglichen ist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Ausbildungsbetrieb ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Ausbildungsbetrieb rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Ausbildungsbetrieb bei der rückwirkenden Heranziehung hin.
+
+Abschnitt VI
+
+Schlussbestimmungen
+
+§ 32
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Betrieb verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -381,17 +537,35 @@ Erfolgt die Berufsausbildung im Rahmen eines Studiums an einer Hochschule (duale
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Betrieb und Ansprüche der Betriebe gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Betriebe und Arbeitnehmer sowie für Ansprüche der Betriebe und Arbeitnehmer gegen die ULAK ist Wiesbaden.
 
 (2) Abweichend von Abs. 1 ist Berlin Gerichtsstand für Ansprüche der ULAK gegen Betriebe mit Sitz im Gebiet der fünf neuen Bundesländer und deren Arbeitnehmer sowie für Ansprüche dieser Betriebe und deren Arbeitnehmer gegen die ULAK.
 
+§ 34
+
+Verfahren
+
 Für das Verfahren gilt im Übrigen der Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) entsprechend. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Januar 2015 in Kraft. Mit Inkrafttreten dieses Tarifvertrages tritt der Tarifvertrag über die Berufsbildung im Baugewerbe vom 29. Januar 1987 in der Fassung vom 3. Mai 2013 außer Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni eines Kalenderjahres gekündigt werden.
 
 (2) Die §§ 19 Abs. 1 bis 4 und 24 Abs. 1 und 2 gelten nicht für vor dem 1. Juli 2013 liegende Ausbildungszeiten, wenn der Auszubildende bei Beginn der Ausbildung bereits das 28. Lebensjahr vollendet hatte.
 
-### Anlage 2 — (zu § 1 Absatz 2)
+### Anlage 2 — (zu § 1 Absatz 2) Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 29. Januar 1987, zuletzt geändert durch Tarifvertrag vom 3. Mai 2013
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 12 - 21)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -411,25 +585,67 @@ Erfasst werden Auszubildende, die
 
 In den Fällen, in denen die Voraussetzungen des Satzes 1 nicht erfüllt sind und eine Teilnahme an Maßnahmen der beruflichen Umschulung nach den §§ 58, 67 BBiG oder nach den §§ 42e, 42n HwO erfolgt, sowie für Auszubildende, die mit dem Ziel ausgebildet werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben, gelten lediglich die Abschnitte I und V.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden gegen den Arbeitgeber
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das Gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -437,19 +653,43 @@ Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden �
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 14 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Arbeitgeber die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
+
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
 
 (1) Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
 
 (2) Diese beiden Kassen sind auch ermächtigt, im Rahmen eines jeweils auf fünf Jahre begrenzten Pilotprojektes Beitragsmittel aus dem Berufsbildungsverfahren für Maßnahmen zur Ausbildungsreifeförderung zu verwenden, die dem Abschluss eines Ausbildungsvertrages dienen sollen.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Voraussetzungen und Höhe
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr, wenn
 
@@ -467,9 +707,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung zuzüglich 20 v. H. als Ausgleich für die vom Arbeitgeber zu leistenden Sozialaufwendungen entspricht.
+
 (3) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 2 Buchst. a) bzw. vier (Abs. 2 Buchst. b) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (4) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Arbeitgebers gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Arbeitgebers fest.
 
@@ -483,11 +729,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (6) Für die Geltendmachung der Erstattungsansprüche gilt § 18 Abs. 2 VTV.
 
+§ 21
+
+Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 19 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Arbeitgeber verpflichtet, der ULAK den Zeitpunkt und den Grund der Beendigung des Ausbildungsverhältnisses unverzüglich auf dem von der ULAK nach § 11 Abs. 2 VTV zur Verfügung gestellten Formular anzuzeigen.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 Abs. 2 Buchst. a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die von ihm zu tragenden Gebühren (§ 17) je Ausbildungstagewerk bis zu 37,00 €, im Falle der Internatsunterbringung zusätzlich bis zu 28,00 € täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 – 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8),
 
@@ -505,9 +771,35 @@ e) bei einer Ausbildung für den Beruf eines technischen Angestellten höchstens
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -522,6 +814,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten werden dem Arbeitgeber nur dann erstattet, wenn die Ausbildungsstätte auf Antrag einer der drei Tarifvertragsparteien in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Eine Eintragung kann nur erfolgen, wenn die Erfüllung der in Abs. 3 geregelten Qualitätsanforderungen an überbetriebliche Ausbildungsstätten durch eine Bescheinigung einer von der ULAK mit der Qualitätsüberprüfung beauftragten Stelle nachgewiesen wird.
 
@@ -569,6 +865,10 @@ d) Verpflegung mit Frühstück, Mittagessen und Abendessen.
 
 (7) Die ULAK hat die überbetriebliche Ausbildungsstätte und die Tarifvertragsparteien von der Eintragung in die Liste und von der Streichung aus der Liste zu unterrichten.
 
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
+
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Arbeitgeber nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
 a) jährlich innerhalb der Frist gemäß Abs. 3 die Bescheinigung eines Wirtschaftsprüfers oder eines vereidigten Buchprüfers vorzulegen, aus der sich ergibt, dass die Kosten für das Haushaltsjahr gemäß § 24 Abs. 3 bis 7 ermittelt worden sind und die Höchstbeträge gemäß § 24 Abs. 2 überschreiten oder um wieviel sie diese unterschreiten,
@@ -589,6 +889,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
 
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Arbeitgeber erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, für die der Arbeitgeber den Auszubildenden für Ausbildungsmaßnahmen in der Ausbildungsstätte freigestellt hat und für welche die überbetriebliche Ausbildungsmaßnahme tatsächlich durchgeführt worden ist.
 
 (2) Der Arbeitgeber ist verpflichtet, der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden den Ausbildungsnachweis für die Erstattung der überbetrieblichen Ausbildungskosten nach § 12 Abs. 1 VTV auszuhändigen.
@@ -603,6 +907,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Arbeitgeber beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -613,9 +921,29 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten in besonderen Fällen
+
+§ 29
+
+Zweitausbildung
+
 Hat der Arbeitgeber oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II und III für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt. Wurde kein entsprechender Antrag gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
 
+§ 30
+
+Duale Studiengänge
+
 Erfolgt die Berufsausbildung im Rahmen eines Studiums an einer Hochschule (dualer Studiengang), so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II und III, wenn die in § 19 Abs. 1 genannten Voraussetzungen vorliegen und die vertragliche Ausbildungsdauer mindestens 95 Wochen beträgt.
+
+Abschnitt V
+
+Beitrag und Schlussbestimmungen
+
+§ 31
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -625,23 +953,49 @@ Erfolgt die Berufsausbildung im Rahmen eines Studiums an einer Hochschule (duale
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 32
+
+Beitrag
+
 (1) Die Arbeitgeber haben die zur Finanzierung der Erstattungsleistungen nach diesem Tarifvertrag erforderlichen Mittel durch Beiträge aufzubringen. Diese Beiträge sind an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Die Höhe der Beiträge und der Beitragseinzug werden in dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 18 VTV.
 
 (2) Erstattungsforderungen des Arbeitgebers nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto ausgeglichen ist. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Arbeitgeber rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden.
+
+§ 33 a
 
 Für das Beitrittsgebiet gilt anstelle des § 33 folgende Regelung:
 
 Erfüllungsort für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden. Gerichtsstand für diese Ansprüche ist Berlin.
 
+§ 34
+
+Verfahrenstarifverträge
+
 Das Melde- und Beitragsverfahren ist im Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Verfahrensvereinfachungen
 
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften enthalten, ist die ULAK befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Auszubildende gewährleisten. Die zuständige Kasse kann Arbeitgeber nach Maßgabe der mit ihr getroffenen Vereinbarung zur Teilnahme an einem elektronischen Verfahren zulassen.
 
+§ 36
+
+Durchführung des Tarifvertrages
+
 Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung dieses Tarifvertrages einzusetzen und bei Meinungsverschiedenheiten über die Auslegung unverzüglich in Verhandlungen einzutreten.
+
+§ 37
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Januar 1987 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni eines Kalenderjahres gekündigt werden.
 
@@ -649,7 +1003,13 @@ Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung di
 
 (3) Die §§ 19 Abs. 1 bis 4 und 24 Abs. 1 und 2 gelten nicht für vor dem 1. Juli 2013 liegende Ausbildungszeiten, wenn der Auszubildende bei Beginn der Ausbildung bereits das 28. Lebensjahr vollendet hatte.
 
-### Anlage 3 — (zu § 1 Absatz 3)
+### Anlage 3 — (zu § 1 Absatz 3) Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 29. Januar 1987, zuletzt geändert durch Tarifvertrag vom 6. August 2010
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 22 - 31)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -673,25 +1033,67 @@ In den Fällen, in welchen die Voraussetzungen des Satzes 1 nicht erfüllt sind 
 
 Satz 2 gilt auch für Teilnehmer an Maßnahmen der beruflichen Bildung, die mit dem Ziel durchgeführt werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden gegen den Arbeitgeber
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das Gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -699,17 +1101,41 @@ Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden �
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 15 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Arbeitgeber die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
 
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
+
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Voraussetzungen und Höhe
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr, wenn
 
@@ -727,9 +1153,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung zuzüglich 20 v. H. als Ausgleich für die vom Arbeitgeber zu leistenden Sozialaufwendungen entspricht.
+
 (3) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 2 Buchst. a) bzw. vier (Abs. 2 Buchst. b) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (4) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Arbeitgebers gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Arbeitgebers fest.
 
@@ -743,11 +1175,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (6) Macht der Arbeitgeber Erstattungsansprüche vor dem 15. des auf die Gewährung der Ausbildungsvergütung folgenden Monats geltend, können die Erstattungen auf Wunsch des Arbeitgebers in Höhe des zum 15. fällig werdenden Sozialkassenbeitrages dem Beitragskonto gutgeschrieben werden, wenn der ULAK die Daten gemäß Abs. 2 oder 3 bereits vorliegen.
 
+§ 21
+
+Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 22 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Arbeitgeber verpflichtet, der ULAK den Zeitpunkt und den Grund der Beendigung des Ausbildungsverhältnisses unverzüglich auf dem von der ULAK nach § 11 Abs. 2 VTV zur Verfügung gestellten Formular anzuzeigen.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 Abs. 2 Buchst. a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die von ihm zu tragenden Gebühren (§ 17) je Ausbildungstagewerk bis zu 37,00 Euro, im Falle der Internatsunterbringung zusätzlich bis zu 28,00 Euro täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 bis 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8) nach folgender Maßgabe:
 
@@ -775,9 +1227,35 @@ e) bei einer Ausbildung für den Beruf eines technischen Angestellten höchstens
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -792,6 +1270,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten werden dem Arbeitgeber nur dann erstattet, wenn die Ausbildungsstätte auf Antrag einer der drei Tarifvertragsparteien in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Eine Eintragung kann nur erfolgen, wenn die Erfüllung der in Abs. 3 geregelten Qualitätsanforderungen an überbetriebliche Ausbildungsstätten durch eine Bescheinigung einer von der ULAK mit der Qualitätsüberprüfung beauftragten Stelle nachgewiesen wird.
 
@@ -839,6 +1321,10 @@ d) Verpflegung mit Frühstück, Mittagessen und Abendessen.
 
 (7) Die ULAK hat die überbetriebliche Ausbildungsstätte und die Tarifvertragsparteien von der Eintragung in die Liste und von der Streichung aus der Liste zu unterrichten.
 
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
+
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Arbeitgeber nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
 a) jährlich innerhalb der Frist gemäß Abs. 3 die Bescheinigung eines Wirtschaftsprüfers oder eines vereidigten Buchprüfers vorzulegen, aus der sich ergibt, dass die Kosten für das Haushaltsjahr gemäß § 24 Abs. 3 bis 7 ermittelt worden sind und die Höchstbeträge gemäß § 24 Abs. 2 überschreiten oder um wieviel sie diese unterschreiten,
@@ -859,6 +1345,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
 
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Arbeitgeber erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, für die der Arbeitgeber den Auszubildenden für Ausbildungsmaßnahmen in der Ausbildungsstätte freigestellt hat und für welche die überbetriebliche Ausbildungsmaßnahme tatsächlich durchgeführt worden ist.
 
 (2) Der Arbeitgeber ist verpflichtet, der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden den Ausbildungsnachweis für die Erstattung der überbetrieblichen Ausbildungskosten nach § 12 Abs. 1 VTV auszuhändigen.
@@ -873,6 +1363,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Arbeitgeber beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -883,9 +1377,29 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten in besonderen Fällen
+
+§ 29
+
+Zweitausbildung
+
 Hat der Arbeitgeber oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II und III für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt. Wurde kein entsprechender Antrag gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
 
+§ 30
+
+Duale Studiengänge
+
 Erfolgt die Berufsausbildung im Rahmen eines Studiums an einer Hochschule (dualer Studiengang), so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II und III, wenn die in § 19 Abs. 1 genannten Voraussetzungen vorliegen und die vertragliche Ausbildungsdauer mindestens 95 Wochen beträgt.
+
+Abschnitt V
+
+Beitrag und Schlussbestimmungen
+
+§ 31
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -895,29 +1409,61 @@ Erfolgt die Berufsausbildung im Rahmen eines Studiums an einer Hochschule (duale
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 32
+
+Beitrag
+
 (1) Die Arbeitgeber haben die zur Finanzierung der Erstattungsleistungen nach diesem Tarifvertrag erforderlichen Mittel durch Beiträge aufzubringen. Diese Beiträge sind an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Die Höhe der Beiträge und der Beitragseinzug werden in dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 18 VTV.
 
 (2) Erstattungsforderungen des Arbeitgebers nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto ausgeglichen ist. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Arbeitgeber rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden.
+
+§ 33 a
 
 Für das Beitrittsgebiet gilt anstelle des § 33 folgende Regelung:
 
 Erfüllungsort für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden. Gerichtsstand für diese Ansprüche ist Berlin.
 
+§ 34
+
+Verfahrenstarifverträge
+
 Das Melde- und Beitragsverfahren ist im Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Verfahrensvereinfachungen
 
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften enthalten, ist die ULAK befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Auszubildende gewährleisten. Die zuständige Kasse kann Arbeitgeber nach Maßgabe der mit ihr getroffenen Vereinbarung zur Teilnahme an einem elektronischen Verfahren zulassen.
 
+§ 36
+
+Durchführung des Tarifvertrages
+
 Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung dieses Tarifvertrages einzusetzen und bei Meinungsverschiedenheiten über die Auslegung unverzüglich in Verhandlungen einzutreten.
+
+§ 37
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Januar 1987 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni eines Kalenderjahres gekündigt werden.
 
 (2) Für duale Studiengänge, die vor dem 1. September 2010 bereits bestanden und für welche die tariflichen Voraussetzungen für die Erstattung von Ausbildungskosten nach diesem Tarifvertrag in der Fassung vom 18. Dezember 2009 erfüllt sind, gilt § 30 erst für die nach dem 31. Dezember 2011 beginnenden Ausbildungsverhältnisse. § 19 Abs. 1 Buchst. c) und d) gelten nicht für Ausbildungsverhältnisse, die vor dem 1. September 2010 bereits bestanden haben.
 
-### Anlage 4 — (zu § 1 Absatz 4)
+### Anlage 4 — (zu § 1 Absatz 4) Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 29. Januar 1987, zuletzt geändert durch Tarifvertrag vom 18. Dezember 2009
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 32 - 40)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -941,29 +1487,73 @@ In den Fällen, in welchen die Voraussetzungen des Satzes 1 nicht erfüllt sind 
 
 Satz 2 gilt auch für Teilnehmer an Maßnahmen der beruflichen Bildung, die mit dem Ziel durchgeführt werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden gegen den Arbeitgeber
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das Gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 4a
+
 Für das Beitrittsgebiet gilt folgende ergänzende Regelung zu § 4 Abs. 1 Satz 1:
 
 Solange die Berufsgrundbildungsjahr-Anrechnungs-Verordnung nicht gilt, sind die Ausbildungsvergütungen nach denjenigen Ausbildungsjahren zu bestimmen, die nach der von der zuständigen Kammer im Einzelfall getroffenen Anrechnungsregelung verbleiben.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -973,17 +1563,41 @@ Der Auszubildende erhält für den nach dem 31. Dezember 2007 entstandenen Urlau
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 15 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Arbeitgeber die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
 
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
+
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Höhe der Erstattung von Ausbildungsvergütungen
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr bis zu einem Betrag, der
 
@@ -991,9 +1605,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung entspricht, zzgl. 20 v. H. als Ausgleich für die vom Arbeitgeber zu leistenden Sozialaufwendungen.
+
 (2) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 1 Buchst. a)) bzw. vier (Abs. 1 Buchstabe b)) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (3) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Arbeitgebers gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren bei Erstattung der Ausbildungsvergütung
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Arbeitgebers fest.
 
@@ -1007,11 +1627,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (6) Macht der Arbeitgeber Erstattungsansprüche vor dem 15. des auf die Gewährung der Ausbildungsvergütung folgenden Monats geltend, können die Erstattungen auf Wunsch des Arbeitgebers in Höhe des zum 15. fällig werdenden Sozialkassenbeitrages dem Beitragskonto gutgeschrieben werden, wenn der ULAK die Daten gemäß Abs. 2 oder 3 bereits vorliegen.
 
+§ 21
+
+Erstattung der Ausbildungsvergütung im Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 22 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Arbeitgeber verpflichtet, der ULAK den Zeitpunkt und den Grund der Beendigung des Ausbildungsverhältnisses unverzüglich auf dem von der ULAK nach § 11 Abs. 2 VTV zur Verfügung gestellten Formular anzuzeigen.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 Abs. 1 a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die von ihm zu tragenden Gebühren (§ 17) je Ausbildungstagewerk bis zu 32,00 Euro, im Falle der Internatsunterbringung zusätzlich bis zu 24,00 Euro täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 bis 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8) nach folgender Maßgabe:
 
@@ -1039,9 +1679,35 @@ e) bei einer Ausbildung für den Beruf eines technischen Angestellten höchstens
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -1056,6 +1722,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten (§ 17) werden dem Arbeitgeber nur dann erstattet, wenn die Ausbildungsstätte in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Die Eintragung und die Streichung einer Ausbildungsstätte erfolgen nur auf Antrag einer der Tarifvertragsparteien. Eine Eintragung kann nur dann erfolgen, wenn dem Antrag eine Erklärung der überbetrieblichen Ausbildungsstätte beigefügt ist, in der sich diese der ULAK gegenüber verpflichtet,
 
@@ -1072,6 +1742,10 @@ Ausbildungsstätten mit EDV-Abrechnung haben sich zu verpflichten, diese Daten a
 (4) Wird die Verpflichtungserklärung nicht rechtzeitig gemäß Abs. 3 abgegeben, so hat die ULAK die Ausbildungsstätte aus der bei ihr geführten Liste zu streichen. Die Erstattung für Ausbildungsverhältnisse, die vor der Streichung begonnen haben, bleibt unberührt.
 
 (5) Die ULAK hat ohne Antrag einer der Tarifvertragsparteien überbetriebliche Ausbildungsstätten, denen während der Dauer von zwei Jahren keine Gebühren (§ 17) erstattet worden sind, aus der bei ihr geführten Liste zu streichen.
+
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
 
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Arbeitgeber nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
@@ -1092,6 +1766,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 (4) Führt die Ausbildungsstätte keine Aufzeichnungen oder wird die Bescheinigung gemäß Abs. 1 Buchst. a) nicht fristgerecht vorgelegt, so hat die ULAK die Ausbildungsstätte aus der bei ihr geführten Liste zu streichen. Dies gilt auch dann, wenn die Ausbildungsstätte unvollständige Aufzeichnungen führt und der Wirtschaftsprüfer oder der vereidigte Buchprüfer deshalb nicht in der Lage ist, die Bescheinigung zu erteilen. Die Erstattung für Ausbildungsverhältnisse, die vor der Streichung begonnen haben, bleibt unberührt.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
+
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
 
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Arbeitgeber erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, für die der Arbeitgeber den Auszubildenden für Ausbildungsmaßnahmen in der Ausbildungsstätte freigestellt hat und für welche die überbetriebliche Ausbildungsmaßnahme tatsächlich durchgeführt worden ist.
 
@@ -1107,6 +1785,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Arbeitgeber beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -1117,9 +1799,29 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten bei Zweitausbildung
+
+§ 29
+
+Erstattung bei Anrechnung einer vorangegangenen Ausbildung
+
 Hat der Arbeitgeber oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II bis IV für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt.
 
+§ 30
+
+Erstattung bei fehlendem Anrechnungsantrag
+
 Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
+
+Abschnitt V
+
+Beitrag und Schlussbestimmungen
+
+§ 31
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -1129,27 +1831,59 @@ Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erst
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 32
+
+Beitrag
+
 (1) Die Arbeitgeber haben die zur Finanzierung der Erstattungsleistungen nach diesem Tarifvertrag erforderlichen Mittel durch Beiträge aufzubringen. Diese Beiträge sind an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Die Höhe der Beiträge und der Beitragseinzug werden in dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 18 VTV.
 
 (2) Erstattungsforderungen des Arbeitgebers nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto ausgeglichen ist. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Arbeitgeber rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden.
+
+§ 33 a
 
 Für das Beitrittsgebiet gilt anstelle des § 33 folgende Regelung:
 
 Erfüllungsort für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden. Gerichtsstand für diese Ansprüche ist Berlin.
 
+§ 34
+
+Verfahrenstarifverträge
+
 Das Melde- und Beitragsverfahren ist im Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Verfahrensvereinfachungen
 
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften enthalten, ist die ULAK befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Auszubildende gewährleisten. Die zuständige Kasse kann Arbeitgeber nach Maßgabe der mit ihr getroffenen Vereinbarung zur Teilnahme an einem elektronischen Verfahren zulassen.
 
+§ 36
+
+Durchführung des Tarifvertrages
+
 Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung dieses Tarifvertrages einzusetzen und bei Meinungsverschiedenheiten über die Auslegung unverzüglich in Verhandlungen einzutreten.
+
+§ 37
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1987 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni, erstmals zum 30. Juni 1989, § 2 Abs. 1 jedoch erstmals zum 31. März 2000 gekündigt werden.
 
-### Anlage 5 — (zu § 1 Absatz 5)
+### Anlage 5 — (zu § 1 Absatz 5) Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 29. Januar 1987, zuletzt geändert durch Tarifvertrag vom 30. Juni 2008
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 41 - 49)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -1173,29 +1907,73 @@ In den Fällen, in welchen die Voraussetzungen des Satzes 1 nicht erfüllt sind 
 
 Satz 2 gilt auch für Teilnehmer an Maßnahmen der beruflichen Bildung, die mit dem Ziel durchgeführt werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden gegen den Arbeitgeber
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das Gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 4a
+
 Für das Beitrittsgebiet gilt folgende ergänzende Regelung zu § 4 Abs. 1 Satz 1:
 
 Solange die Berufsgrundbildungsjahr-Anrechnungs-Verordnung nicht gilt, sind die Ausbildungsvergütungen nach denjenigen Ausbildungsjahren zu bestimmen, die nach der von der zuständigen Kammer im Einzelfall getroffenen Anrechnungsregelung verbleiben.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -1205,17 +1983,41 @@ Der Auszubildende erhält für den nach dem 31. Dezember 2007 entstandenen Urlau
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 15 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Arbeitgeber die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
 
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
+
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Höhe der Erstattung von Ausbildungsvergütungen
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr bis zu einem Betrag, der
 
@@ -1223,9 +2025,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung entspricht, zzgl. 20 v. H. als Ausgleich für die vom Arbeitgeber zu leistenden Sozialaufwendungen.
+
 (2) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 1 Buchst. a)) bzw. vier (Abs. 1 Buchstabe b)) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (3) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Arbeitgebers gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren bei Erstattung der Ausbildungsvergütung
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Arbeitgebers fest.
 
@@ -1241,11 +2049,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (7) Für Ausbildungsverhältnisse, die von Abschnitt II erst seit dem 1. November 1998 erfasst werden, erstattet die ULAK die überbetrieblichen Ausbildungskosten nach den vorstehenden Absätzen auch für die vor dem 1. November 1998 liegenden Ausbildungs- und Unterbringungstagewerke.
 
+§ 21
+
+Erstattung der Ausbildungsvergütung im Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 23 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Arbeitgeber verpflichtet, der ULAK den Zeitpunkt der Beendigung des Ausbildungsverhältnisses unverzüglich schriftlich anzuzeigen. § 12 Abs. 2 VTV bleibt unberührt.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 Abs. 1 a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die von ihm zu tragenden Gebühren (§ 17) je Ausbildungstagewerk bis zu 32,00 Euro, im Falle der Internatsunterbringung zusätzlich bis zu 24,00 Euro täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 bis 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8) nach folgender Maßgabe:
 
@@ -1273,9 +2101,35 @@ e) bei einer Ausbildung für den Beruf eines technischen Angestellten höchstens
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -1290,6 +2144,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten (§ 17) werden dem Arbeitgeber nur dann erstattet, wenn die Ausbildungsstätte in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Die Eintragung und die Streichung einer Ausbildungsstätte erfolgen nur auf Antrag einer der Tarifvertragsparteien. Eine Eintragung kann nur dann erfolgen, wenn dem Antrag eine Erklärung der überbetrieblichen Ausbildungsstätte beigefügt ist, in der sich diese der ULAK gegenüber verpflichtet,
 
@@ -1306,6 +2164,10 @@ Ausbildungsstätten mit EDV-Abrechnung haben sich zu verpflichten, diese Daten a
 (4) Wird die Verpflichtungserklärung nicht rechtzeitig gemäß Abs. 3 abgegeben, so hat die ULAK die Ausbildungsstätte aus der bei ihr geführten Liste zu streichen. Die Erstattung für Ausbildungsverhältnisse, die vor der Streichung begonnen haben, bleibt unberührt.
 
 (5) Die ULAK hat ohne Antrag einer der Tarifvertragsparteien überbetriebliche Ausbildungsstätten, denen während der Dauer von zwei Jahren keine Gebühren (§ 17) erstattet worden sind, aus der bei ihr geführten Liste zu streichen.
+
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
 
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Arbeitgeber nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
@@ -1327,6 +2189,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
 
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Arbeitgeber erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, für die der Arbeitgeber den Auszubildenden für Ausbildungsmaßnahmen in der Ausbildungsstätte freigestellt hat und für welche die überbetriebliche Ausbildungsmaßnahme tatsächlich durchgeführt worden ist.
 
 (2) Der Arbeitgeber ist verpflichtet, der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden den Einlösungsschein für die Erstattung der überbetrieblichen Ausbildungskosten (§ 12 VTV) auszuhändigen. Auf diesem Einlösungsschein hat er die Arbeitnehmernummer des Auszubildenden, seine Betriebskontonummer sowie den Beginn und das vorgesehene Ende des Ausbildungsverhältnisses zu bescheinigen. Die Bescheinigung ist durch den Arbeitgeber rechtsverbindlich zu unterzeichnen.
@@ -1341,6 +2207,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Arbeitgeber beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -1351,9 +2221,29 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten bei Zweitausbildung
+
+§ 29
+
+Erstattung bei Anrechnung einer vorangegangenen Ausbildung
+
 Hat der Arbeitgeber oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II bis IV für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt.
 
+§ 30
+
+Erstattung bei fehlendem Anrechnungsantrag
+
 Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
+
+Abschnitt V
+
+Beitrag und Schlussbestimmungen
+
+§ 31
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -1363,27 +2253,59 @@ Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erst
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 32
+
+Beitrag
+
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die Erstattungsleistungen nach diesem Tarifvertrag einen Beitrag in Höhe von 2,50 v. H. der Bruttolohnsumme (§ 18 VTV) an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 18 VTV.
 
 (2) Erstattungsforderungen des Arbeitgebers nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Zusatzversorgungskasse des Baugewerbes als Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto ausgeglichen ist. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Arbeitgeber rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Zusatzversorgungskasse des Baugewerbes als Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden.
+
+§ 33 a
 
 Für das Beitrittsgebiet gilt anstelle des § 33 folgende Regelung:
 
 Erfüllungsort für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden. Gerichtsstand für diese Ansprüche ist Berlin.
 
+§ 34
+
+Verfahrenstarifverträge
+
 Das Melde- und Beitragsverfahren ist im Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Verfahrensvereinfachungen
 
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften enthalten, ist die ULAK befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Auszubildende gewährleisten.
 
+§ 36
+
+Durchführung des Tarifvertrages
+
 Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung dieses Tarifvertrages einzusetzen und bei Meinungsverschiedenheiten über die Auslegung unverzüglich in Verhandlungen einzutreten.
+
+§ 37
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1987 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni, erstmals zum 30. Juni 1989, § 2 Abs. 1 jedoch erstmals zum 31. März 2000 gekündigt werden.
 
-### Anlage 6 — (zu § 1 Absatz 6)
+### Anlage 6 — (zu § 1 Absatz 6) Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 29. Januar 1987, zuletzt geändert durch Tarifvertrag vom 20. August 2007
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 50 - 58)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -1407,29 +2329,73 @@ In den Fällen, in welchen die Voraussetzungen des Satzes 1 nicht erfüllt sind 
 
 Satz 2 gilt auch für Teilnehmer an Maßnahmen der beruflichen Bildung, die mit dem Ziel durchgeführt werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden gegen den Arbeitgeber
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das Gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 4a
+
 Für das Beitrittsgebiet gilt folgende ergänzende Regelung zu § 4 Abs. 1 Satz 1:
 
 Solange die Berufsgrundbildungsjahr-Anrechnungs-Verordnung nicht gilt, sind die Ausbildungsvergütungen nach denjenigen Ausbildungsjahren zu bestimmen, die nach der von der zuständigen Kammer im Einzelfall getroffenen Anrechnungsregelung verbleiben.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -1439,17 +2405,41 @@ Der Auszubildende erhält für den nach dem 31. Dezember 2007 entstandenen Urlau
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 15 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Arbeitgeber die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
 
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
+
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Höhe der Erstattung von Ausbildungsvergütungen
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr bis zu einem Betrag, der
 
@@ -1457,9 +2447,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung entspricht, zzgl. 20 v. H. als Ausgleich für die vom Arbeitgeber zu leistenden Sozialaufwendungen.
+
 (2) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 1 Buchst. a)) bzw. vier (Abs. 1 Buchstabe b)) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (3) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Arbeitgebers gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren bei Erstattung der Ausbildungsvergütung
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Arbeitgebers fest.
 
@@ -1475,11 +2471,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (7) Für Ausbildungsverhältnisse, die von Abschnitt II erst seit dem 1. November 1998 erfasst werden, erstattet die ULAK die überbetrieblichen Ausbildungskosten nach den vorstehenden Absätzen auch für die vor dem 1. November 1998 liegenden Ausbildungs- und Unterbringungstagewerke.
 
+§ 21
+
+Erstattung der Ausbildungsvergütung im Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 23 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Arbeitgeber verpflichtet, der ULAK den Zeitpunkt der Beendigung des Ausbildungsverhältnisses unverzüglich schriftlich anzuzeigen. § 12 Abs. 2 VTV bleibt unberührt.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 Abs. 1 a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die von ihm zu tragenden Gebühren (§ 17) pro Ausbildungstagewerk bis zu 32,00 €, im Falle der Internatsunterbringung zusätzlich bis zu 24,00 € täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 bis 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8),
 
@@ -1493,9 +2509,35 @@ c) bei einer Ausbildung für den Beruf eines kaufmännischen Angestellten höchs
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -1510,6 +2552,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten (§ 17) werden dem Arbeitgeber nur dann erstattet, wenn die Ausbildungsstätte in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Die Eintragung und die Streichung einer Ausbildungsstätte erfolgen nur auf Antrag einer der Tarifvertragsparteien. Eine Eintragung kann nur dann erfolgen, wenn dem Antrag eine Erklärung der überbetrieblichen Ausbildungsstätte beigefügt ist, in der sich diese der ULAK gegenüber verpflichtet,
 
@@ -1526,6 +2572,10 @@ Ausbildungsstätten mit EDV-Abrechnung haben sich zu verpflichten, diese Daten a
 (4) Wird die Verpflichtungserklärung nicht rechtzeitig gemäß Abs. 3 abgegeben, so hat die ULAK die Ausbildungsstätte aus der bei ihr geführten Liste zu streichen. Die Erstattung für Ausbildungsverhältnisse, die vor der Streichung begonnen haben, bleibt unberührt.
 
 (5) Die ULAK hat ohne Antrag einer der Tarifvertragsparteien überbetriebliche Ausbildungsstätten, denen während der Dauer von zwei Jahren keine Gebühren (§ 17) erstattet worden sind, aus der bei ihr geführten Liste zu streichen.
+
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
 
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Arbeitgeber nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
@@ -1547,6 +2597,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
 
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Arbeitgeber erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, für die der Arbeitgeber den Auszubildenden für Ausbildungsmaßnahmen in der Ausbildungsstätte freigestellt hat und für welche die überbetriebliche Ausbildungsmaßnahme tatsächlich durchgeführt worden ist.
 
 (2) Der Arbeitgeber ist verpflichtet, der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden den Einlösungsschein für die Erstattung der überbetrieblichen Ausbildungskosten (§ 12 VTV) auszuhändigen. Auf diesem Einlösungsschein hat er die Arbeitnehmernummer des Auszubildenden, seine Betriebskontonummer sowie den Beginn und das vorgesehene Ende des Ausbildungsverhältnisses zu bescheinigen. Die Bescheinigung ist durch den Arbeitgeber rechtsverbindlich zu unterzeichnen.
@@ -1561,6 +2615,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Arbeitgeber beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -1571,9 +2629,29 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten bei Zweitausbildung
+
+§ 29
+
+Erstattung bei Anrechnung einer vorangegangenen Ausbildung
+
 Hat der Arbeitgeber oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II bis IV für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt.
 
+§ 30
+
+Erstattung bei fehlendem Anrechnungsantrag
+
 Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
+
+Abschnitt V
+
+Beitrag und Schlussbestimmungen
+
+§ 31
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -1583,27 +2661,59 @@ Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erst
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 32
+
+Beitrag
+
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die Erstattungsleistungen nach diesem Tarifvertrag einen Beitrag in Höhe von 2,50 v. H. der Bruttolohnsumme (§ 18 VTV) an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 18 VTV.
 
 (2) Erstattungsforderungen des Arbeitgebers nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Zusatzversorgungskasse des Baugewerbes als Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto ausgeglichen ist. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Arbeitgeber rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Zusatzversorgungskasse des Baugewerbes als Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden.
+
+§ 33 a
 
 Für das Beitrittsgebiet gilt anstelle des § 33 folgende Regelung:
 
 Erfüllungsort für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden. Gerichtsstand für diese Ansprüche ist Berlin.
 
+§ 34
+
+Verfahrenstarifverträge
+
 Das Melde- und Beitragsverfahren ist im Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Verfahrensvereinfachungen
 
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften enthalten, ist die ULAK befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Auszubildende gewährleisten.
 
+§ 36
+
+Durchführung des Tarifvertrages
+
 Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung dieses Tarifvertrages einzusetzen und bei Meinungsverschiedenheiten über die Auslegung unverzüglich in Verhandlungen einzutreten.
+
+§ 37
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1987 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni, erstmals zum 30. Juni 1989, § 2 Abs. 1 jedoch erstmals zum 31. März 2000 gekündigt werden.
 
-### Anlage 7 — (zu § 1 Absatz 7)
+### Anlage 7 — (zu § 1 Absatz 7) Auszug aus dem Tarifvertrag über die Berufsbildung im Baugewerbe (BBTV) vom 29. Januar 1987, zuletzt geändert durch Tarifvertrag vom 30. Juni 2006
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 59 - 67)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -1627,29 +2737,73 @@ In den Fällen, in welchen die Voraussetzungen des Satzes 1 nicht erfüllt sind 
 
 Satz 2 gilt auch für Teilnehmer an Maßnahmen der beruflichen Bildung, die mit dem Ziel durchgeführt werden, eine nicht nur vorübergehende berufliche Tätigkeit außerhalb des räumlichen Geltungsbereiches dieses Tarifvertrages auszuüben.
 
+Abschnitt I
+
+Ansprüche des Auszubildenden gegen den Arbeitgeber
+
+§ 2
+
+Ausbildungsvergütung
+
 (1) Auszubildende haben Anspruch auf eine monatliche Ausbildungsvergütung, deren Höhe in den Lohn- und Gehaltstarifverträgen für das Baugewerbe festgelegt wird.
+
+(2) Die Ausbildungsvergütung wird für jede vom Auszubildenden schuldhaft versäumte Beschäftigungsstunde um ¹/₁₇₃ gekürzt.
 
 (3) Für Zeiten der Ausbildung in einer überbetrieblichen Ausbildungsstätte ist die Ausbildungsvergütung ungekürzt fortzuzahlen. Abs. 2 bleibt unberührt.
 
+§ 3
+
+Ausbildungsvergütung bei Verlängerung der Ausbildungszeit
+
 Wird die vertraglich vereinbarte Ausbildungszeit verlängert, so ist für die Dauer der Verlängerung die Ausbildungsvergütung des letzten Ausbildungsjahres weiterzuzahlen. Ist das Nichtbestehen der Prüfung auf ungenügende Leistung allein in der Kenntnisprüfung zurückzuführen, so erhöht sich die Ausbildungsvergütung um 10 v. H.
+
+§ 4
+
+Ausbildungsvergütung bei Anrechnung anderer Ausbildungszeiten
 
 (1) Hat der Auszubildende eine berufsbildende Schule besucht, so ist ihm die Ausbildungsvergütung für dasjenige Ausbildungsjahr zu zahlen, das sich aufgrund der Anrechnung dieser Ausbildungszeit aus der Anrechnungsverordnung vom 17. Juli 1978 in der jeweils geltenden Fassung bzw. aus den Anrechnungsverordnungen der Länder ergibt. Das Gleiche gilt, wenn der Auszubildende eine andere Ausbildungsstätte besucht hat und daher seine Ausbildungszeit verkürzt wird.
 
 (2) Werden dem Auszubildenden aufgrund einer vorherigen Berufsausbildung Ausbildungszeiten angerechnet, so gilt Abs. 1 Satz 1 entsprechend.
 
+§ 4a
+
 Für das Beitrittsgebiet gilt folgende ergänzende Regelung zu § 4 Abs. 1 Satz 1:
 
 Solange die Berufsgrundbildungsjahr-Anrechnungs-Verordnung nicht gilt, sind die Ausbildungsvergütungen nach denjenigen Ausbildungsjahren zu bestimmen, die nach der von der zuständigen Kammer im Einzelfall getroffenen Anrechnungsregelung verbleiben.
 
+§ 5
+
+Zuschläge bei Mehrarbeit und bei Arbeit an Sonn- und Feiertagen
+
+(1) Bei Überstunden (Mehrarbeit) besteht je Stunde Anspruch auf ¹/₁₇₃ der monatlichen Ausbildungsvergütung zuzüglich des für derartige Arbeiten festgelegten Zuschlags (§ 3 Nr. 6.1 BRTV, § 3 Nr. 3.1 RTV Angestellte).
+
+(2) Auszubildende über 18 Jahre haben bei Ausbildung zu Nachtzeiten oder an Sonn- und Feiertagen (§ 3 Nr. 5 BRTV, § 3 Nr. 2 RTV Angestellte) je Stunde Anspruch auf die für derartige Arbeiten festgelegten Zuschläge (§ 3 Nr. 6.2 und 6.3 BRTV, § 3 Nr. 3.2 und 3.3 RTV Angestellte). Die Zuschläge sind aus ¹/₁₇₃ der monatlichen Ausbildungsvergütung zu berechnen.
+
 […]
+
+§ 7
+
+Erschwerniszuschläge
 
 Gewerblich Auszubildende haben unter den in § 6 BRTV genannten Voraussetzungen Anspruch auf die dort festgelegten Erschwerniszuschläge.
 
+§ 8
+
+Fahrtkosten bei überbetrieblicher Ausbildung
+
 Der Auszubildende hat Anspruch auf Erstattung der ihm entstandenen Kosten für die Fahrt von der Wohnung zur überbetrieblichen Ausbildungsstätte, höchstens jedoch bis zu dem Betrag, der bei Inanspruchnahme des günstigsten Tarifs des günstigsten öffentlichen Verkehrsmittels zu zahlen wäre.
+
+§ 9
+
+Nichtanwendung des § 7 BRTV und des § 7 RTV Angestellte
 
 Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden § 7 BRTV und § 7 RTV Angestellte keine Anwendung.
 
 […]
+
+§ 11
+
+Urlaubsvergütung für gewerblich Auszubildende
 
 (1) Als Urlaubsentgelt ist die Ausbildungsvergütung weiterzuzahlen; erhöht sie sich während des Urlaubs, so ist vom Zeitpunkt des Eintritts der Erhöhung an bei der Bemessung des Urlaubsentgelts von der erhöhten Ausbildungsvergütung auszugehen.
 
@@ -1657,17 +2811,41 @@ Für die Dauer der Ausbildung in überbetrieblichen Ausbildungsstätten finden �
 
 […]
 
+§ 14
+
+Urlaub bei Beendigung des Ausbildungsverhältnisses gewerblich Auszubildender
+
 (1) Wird im Jahr der Beendigung des Ausbildungsverhältnisses oder bis zum 1. Juli des Folgejahres ein Arbeitsverhältnis zu einem Betrieb des Baugewerbes begründet, so sind die im Urlaubsjahr entstandenen Urlaubsansprüche, soweit sie wegen der Beendigung des Ausbildungsverhältnisses nicht mehr gewährt werden können, nicht abzugelten. Die Urlaubsansprüche richten sich nach § 8 Nr. 10 BRTV, bei jugendlichen Arbeitnehmern jedoch nach § 8 Nr. 11 BRTV.
 
 […]
+
+§ 16
+
+Ausschlussfristen
 
 (1) In Abweichung von § 15 BRTV und § 13 RTV Angestellte verfallen alle beiderseitigen noch nicht verjährten Ansprüche aus dem Ausbildungsverhältnis und solche, die mit ihm in Verbindung stehen, wenn sie nicht innerhalb von drei Monaten nach Beendigung des Ausbildungsverhältnisses gegenüber der anderen Vertragspartei schriftlich erhoben werden. Der Anspruch auf Urlaubsabgeltung nach § 14 Abs. 2 verfällt jedoch erst dann, wenn er nicht bis zum 30. September des auf das Auslernjahr folgenden Kalenderjahres gegenüber der anderen Vertragspartei schriftlich erhoben wird.
 
 (2) Lehnt die Gegenpartei den Anspruch ab oder erklärt sie sich nicht innerhalb von zwei Wochen nach der Geltendmachung des Anspruchs, so verfällt dieser, wenn er nicht innerhalb von zwei Monaten nach der Ablehnung oder dem Fristablauf gerichtlich geltend gemacht wird.
 
+§ 17
+
+Gebühren der überbetrieblichen Ausbildungsstätte
+
 Für Zeiten, in denen der Auszubildende in einer überbetrieblichen Ausbildungsstätte ausgebildet wird, hat der Arbeitgeber die von der Ausbildungsstätte festgesetzten Nutzungsentgelte (Gebühren) für Ausbildung sowie – bei Internatsunterbringung – für Unterkunft und Verpflegung zu entrichten. Für jedes versäumte Tagewerk und jeden versäumten Unterbringungstag vermindern sich die Gebühren um einen Tagessatz.
 
+§ 18
+
+Urlaubs- und Lohnausgleichskasse der Bauwirtschaft
+
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Urlaubs- und Lohnausgleichskasse der Bauwirtschaft“ (ULAK), Wiesbaden, hat die Aufgabe, die Bereitstellung einer ausreichenden Anzahl von Ausbildungsplätzen und die Durchführung einer qualifizierten, den besonderen Anforderungen des Wirtschaftszweiges gerecht werdenden Berufsbildung für die Auszubildenden im Baugewerbe dadurch zu sichern, dass sie Ausbildungskosten nach Maßgabe dieses Tarifvertrages erstattet. An die Stelle der ULAK tritt im Gebiet des Landes Berlin die „Sozialkasse des Berliner Baugewerbes“.
+
+Abschnitt II
+
+Erstattung von Ausbildungsvergütungen
+
+§ 19
+
+Höhe der Erstattung von Ausbildungsvergütungen
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die an den Auszubildenden gezahlten Ausbildungsvergütungen im ersten, zweiten und dritten betrieblichen Ausbildungsjahr bis zu einem Betrag, der
 
@@ -1675,9 +2853,15 @@ a) bei gewerblich Auszubildenden dem Zehnfachen der für das erste, dem Sechsfac
 
 b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das erste und dem Vierfachen der für das zweite Ausbildungsjahr
 
+tariflich vereinbarten Ausbildungsvergütung entspricht, zzgl. 20 v. H. als Ausgleich für die vom Arbeitgeber zu leistenden Sozialaufwendungen.
+
 (2) Bei Wechsel des Ausbildungsbetriebes in den ersten zehn Monaten des ersten betrieblichen Ausbildungsjahres oder in den ersten sechs (Abs. 1 Buchst. a)) bzw. vier (Abs. 1 Buchstabe b)) Monaten des zweiten betrieblichen Ausbildungsjahres werden die Erstattungen anteilig vorgenommen. Bei Wechsel des Ausbildungsbetriebes im dritten betrieblichen Ausbildungsjahr erfolgt die Erstattung an den Betrieb, in dem der Auszubildende zuletzt ausgebildet wurde.
 
 (3) Erstattungsansprüche bestehen ungeachtet möglicher Ansprüche des Arbeitgebers gegen Dritte auf Ersatz der Kosten der im Krankheitsfall fortgezahlten Ausbildungsvergütung.
+
+§ 20
+
+Verfahren bei Erstattung der Ausbildungsvergütung
 
 (1) Nach Meldung des Ausbildungsverhältnisses (§ 11 VTV) stellt die ULAK die vereinbarte monatliche Ausbildungsvergütung anhand der Angaben des Arbeitgebers fest.
 
@@ -1693,11 +2877,31 @@ b) bei technisch und kaufmännisch Auszubildenden dem Zehnfachen der für das er
 
 (7) Für Ausbildungsverhältnisse, die von Abschnitt II erst seit dem 1. November 1998 erfasst werden, erstattet die ULAK die überbetrieblichen Ausbildungskosten nach den vorstehenden Absätzen auch für die vor dem 1. November 1998 liegenden Ausbildungs- und Unterbringungstagewerke.
 
+§ 21
+
+Erstattung der Ausbildungsvergütung im Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die ULAK die von ihm an den Auszubildenden ausgezahlte Ausbildungsvergütung im Wege der Saldierung mit den Beitragsansprüchen nach Maßgabe des § 23 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die in § 20 vorgesehenen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 22
+
+Anzeigepflicht bei vorzeitiger Beendigung des Ausbildungsverhältnisses
 
 Endet das Ausbildungsverhältnis vor Ablauf der vertraglich vereinbarten Ausbildungszeit, so ist der Arbeitgeber verpflichtet, der ULAK den Zeitpunkt der Beendigung des Ausbildungsverhältnisses unverzüglich schriftlich anzuzeigen. § 12 Abs. 2 VTV bleibt unberührt.
 
+§ 23
+
+Erstattung von Urlaubskosten
+
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 Abs. 1 a) enthalten.
+
+Abschnitt III
+
+Erstattung von überbetrieblichen Ausbildungskosten
+
+§ 24
+
+Höhe und Ermittlung der erstattungsfähigen überbetrieblichen Ausbildungskosten
 
 (1) Die ULAK erstattet dem ausbildenden Arbeitgeber die von ihm zu tragenden Gebühren (§ 17) pro Ausbildungstagewerk bis zu 32,00 €, im Falle der Internatsunterbringung zusätzlich bis zu 24,00 € täglich als Ausbildungs- und Unterbringungskosten gemäß Abs. 3 bis 7 sowie die Fahrtkosten für den Besuch der überbetrieblichen Ausbildungsstätte (§ 8),
 
@@ -1711,9 +2915,35 @@ c) bei einer Ausbildung für den Beruf eines kaufmännischen Angestellten höchs
 
 (3) Kosten der überbetrieblichen Ausbildungsstätte einschließlich derjenigen eines angeschlossenen Internats sind insbesondere:
 
-a) Personalkosten 1.Vergütung der Angestellten2.Löhne der Arbeiter3.Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige4.Unterstützungen und Fürsorgeleistungen Vergütung der Angestellten Löhne der Arbeiter Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige Unterstützungen und Fürsorgeleistungen
+a) Personalkosten
 
-b) Sachkosten 1.Geschäftsbedarf2.Bücher, Zeitschriften3.Post- und Fernmeldegebühren4.Haltung von Fahrzeugen und dergleichen5.Bewirtschaftung der Grundstücke, Gebäude und Räume6.Mieten für Geräte und zusätzlichen Raumbedarf7.Verbrauchsmittel8.Lehr- und Lernmittel9.Dienstreisen Geschäftsbedarf Bücher, Zeitschriften Post- und Fernmeldegebühren Haltung von Fahrzeugen und dergleichen Bewirtschaftung der Grundstücke, Gebäude und Räume Mieten für Geräte und zusätzlichen Raumbedarf Verbrauchsmittel Lehr- und Lernmittel Dienstreisen
+1. Vergütung der Angestellten
+
+2. Löhne der Arbeiter
+
+3. Beschäftigungsentgelte, Aufwendungen für nebenamtlich und nebenberuflich Tätige
+
+4. Unterstützungen und Fürsorgeleistungen
+
+b) Sachkosten
+
+1. Geschäftsbedarf
+
+2. Bücher, Zeitschriften
+
+3. Post- und Fernmeldegebühren
+
+4. Haltung von Fahrzeugen und dergleichen
+
+5. Bewirtschaftung der Grundstücke, Gebäude und Räume
+
+6. Mieten für Geräte und zusätzlichen Raumbedarf
+
+7. Verbrauchsmittel
+
+8. Lehr- und Lernmittel
+
+9. Dienstreisen
 
 c) Abschreibungen auf Sachanlagen, soweit diese von dem Träger der Ausbildungsstätte oder von dieser finanziert worden sind, in steuerlich zulässiger Höhe, und Zinsen.
 
@@ -1728,6 +2958,10 @@ b) die unmittelbar der Bauausbildung zuzuordnenden Kosten geteilt durch die Zahl
 (6) Die Unterbringungskosten sind getrennt von den Ausbildungskosten zu erfassen. Die Unterbringungskosten eines mit der Ausbildungsstätte verbundenen Internats setzen sich aus einem Anteil an den Gemeinkosten des gesamten Ausbildungszentrums und den unmittelbar der Unterbringung und Verpflegung zuzuordnenden Kosten zusammen. Für die Ermittlung der Unterbringungskosten je Tag in Internaten, in denen nur Auszubildende aus Baubetrieben untergebracht und verpflegt werden, gilt Abs. 4, in den übrigen Fällen Abs. 5 entsprechend.
 
 (7) Die Kosten vermindern sich um gewährte Ausbildungsförderungsmittel des Bundes, der Länder und anderer öffentlich-rechtlicher Gebietskörperschaften, die auf das Ausbildungstagewerk und das Unterbringungstagewerk des von diesem Tarifvertrag erfassten Auszubildenden entfallen.
+
+§ 25
+
+Eintragung der überbetrieblichen Ausbildungsstätte
 
 (1) Gebühren für den Besuch überbetrieblicher Ausbildungsstätten (§ 17) werden dem Arbeitgeber nur dann erstattet, wenn die Ausbildungsstätte in die bei der ULAK geführte Liste eingetragen ist. Aus der Eintragung muss der Träger der Ausbildungsstätte ersichtlich sein. Die Eintragung und die Streichung einer Ausbildungsstätte erfolgen nur auf Antrag einer der Tarifvertragsparteien. Eine Eintragung kann nur dann erfolgen, wenn dem Antrag eine Erklärung der überbetrieblichen Ausbildungsstätte beigefügt ist, in der sich diese der ULAK gegenüber verpflichtet,
 
@@ -1744,6 +2978,10 @@ Ausbildungsstätten mit EDV-Abrechnung haben sich zu verpflichten, diese Daten a
 (4) Wird die Verpflichtungserklärung nicht rechtzeitig gemäß Abs. 3 abgegeben, so hat die ULAK die Ausbildungsstätte aus der bei ihr geführten Liste zu streichen. Die Erstattung für Ausbildungsverhältnisse, die vor der Streichung begonnen haben, bleibt unberührt.
 
 (5) Die ULAK hat ohne Antrag einer der Tarifvertragsparteien überbetriebliche Ausbildungsstätten, denen während der Dauer von zwei Jahren keine Gebühren (§ 17) erstattet worden sind, aus der bei ihr geführten Liste zu streichen.
+
+§ 26
+
+Nachweis der Kosten durch die überbetriebliche Ausbildungsstätte
 
 (1) Gebühren gemäß § 24 Abs. 2 werden dem Arbeitgeber nur dann erstattet, wenn die überbetriebliche Ausbildungsstätte sich in einer Erklärung gegenüber der ULAK verpflichtet hat,
 
@@ -1765,6 +3003,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Ergibt sich aus der Bescheinigung, dass Überzahlungen erfolgt sind, so hat die Ausbildungsstätte aufgrund der gemäß Abs. 1 Buchst. d) abgegebenen Verpflichtung die überzahlten Beträge innerhalb eines Monats nach Aufforderung durch die ULAK an diese zurückzuzahlen. Wird keine Bescheinigung vorgelegt, so gelten die von der ULAK geleisteten Erstattungsbeträge als Überzahlungen.
 
+§ 27
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der von der ULAK geprüften überbetrieblichen Ausbildungskosten an den Arbeitgeber erfolgt durch Überweisung an die Ausbildungsstätte für diejenige Zeit, für die der Arbeitgeber den Auszubildenden für Ausbildungsmaßnahmen in der Ausbildungsstätte freigestellt hat und für welche die überbetriebliche Ausbildungsmaßnahme tatsächlich durchgeführt worden ist.
 
 (2) Der Arbeitgeber ist verpflichtet, der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden den Einlösungsschein für die Erstattung der überbetrieblichen Ausbildungskosten (§ 12 VTV) auszuhändigen. Auf diesem Einlösungsschein hat er die Arbeitnehmernummer des Auszubildenden, seine Betriebskontonummer sowie den Beginn und das vorgesehene Ende des Ausbildungsverhältnisses zu bescheinigen. Die Bescheinigung ist durch den Arbeitgeber rechtsverbindlich zu unterzeichnen.
@@ -1779,6 +3021,10 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (7) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 28
+
+Verfahren bei Fahrtkostenerstattung
+
 (1) Die Höhe der Fahrtkosten (§ 8) hat der Auszubildende der überbetrieblichen Ausbildungsstätte gegenüber zu belegen (z. B. mit Fahrkarte, Wochenkarte, Monatskarte) bzw. auf andere Art nachzuweisen.
 
 (2) Der Arbeitgeber beauftragt die überbetriebliche Ausbildungsstätte, die Fahrtkosten für seine Rechnung an den Auszubildenden zu zahlen und ihm den ausgezahlten Gesamtbetrag jeweils nach Abschluss eines Lehrgangs mitzuteilen.
@@ -1789,9 +3035,29 @@ e) ihr Haushaltsjahr bekanntzugeben.
 
 (5) Die ULAK ist nicht berechtigt, mit Beitragsforderungen oder anderen Forderungen gegen Ansprüche des Arbeitgebers auf Erstattung gemäß § 24 aufzurechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+Abschnitt IV
+
+Erstattung der Ausbildungskosten bei Zweitausbildung
+
+§ 29
+
+Erstattung bei Anrechnung einer vorangegangenen Ausbildung
+
 Hat der Arbeitgeber oder der Auszubildende die höchstmögliche Anrechnung einer anderen Ausbildung auf das Ausbildungsverhältnis beantragt, so hat der Arbeitgeber gegenüber der ULAK Anspruch auf Erstattung der Ausbildungskosten nach den Bestimmungen der Abschnitte II bis IV für dasjenige Ausbildungsjahr, das sich aufgrund der Anrechnung ergibt.
 
+§ 30
+
+Erstattung bei fehlendem Anrechnungsantrag
+
 Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erstattung von Kosten der überbetrieblichen Ausbildung (§ 24).
+
+Abschnitt V
+
+Beitrag und Schlussbestimmungen
+
+§ 31
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ULAK gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -1801,27 +3067,63 @@ Wurde kein Antrag gemäß § 29 gestellt, so besteht lediglich Anspruch auf Erst
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der ULAK gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber der ULAK beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 32
+
+Beitrag
+
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die Erstattungsleistungen nach diesem Tarifvertrag einen Beitrag in Höhe von 2,50 v. H. der Bruttolohnsumme (§ 18 VTV) an die ULAK, im Land Berlin jedoch an die Sozialkasse des Berliner Baugewerbes abzuführen. Der Beitrag ist Teil des Sozialkassenbeitrages gemäß § 18 VTV.
 
 (2) Erstattungsforderungen des Arbeitgebers nach diesem Tarifvertrag mit Ausnahme derjenigen des § 24 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Zusatzversorgungskasse des Baugewerbes als Einzugsstelle (§ 3 Abs. 3 VTV) bestehende Beitragskonto ausgeglichen ist. Eine Aufrechnung gegen bestehende Beitragsrückstände mit Erstattungsforderungen aufgrund dieses Tarifvertrages ist insoweit für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
 (3) Wird ein Arbeitgeber rückwirkend zur Beitragsmeldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Auszubildenden für die in den rückwirkend erfassten Abrechnungszeiträumen gewährten Leistungen, höchstens jedoch in Höhe der in §§ 8, 19, 19 a, 22 Abs. 1 und 24 für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die rückwirkend Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Zusatzversorgungskasse des Baugewerbes als Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
+§ 33
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden.
+
+§ 33 a
 
 Für das Beitrittsgebiet gilt anstelle des § 33 folgende Regelung:
 
 Erfüllungsort für Ansprüche der ULAK gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ULAK ist Wiesbaden. Gerichtsstand für diese Ansprüche ist Berlin.
 
+§ 34
+
+Verfahrenstarifverträge
+
 Das Melde- und Beitragsverfahren ist im Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) geregelt. Die §§ 20, 21, 23, 27 und 28 gelten nicht im Gebiet des Landes Berlin; insoweit trifft der Verfahrenstarifvertrag Berufsbildung für das Berliner Baugewerbe gesonderte Regelungen.
+
+§ 35
+
+Verfahrensvereinfachungen
 
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften enthalten, ist die ULAK befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Auszubildende gewährleisten.
 
+§ 36
+
+Durchführung des Tarifvertrages
+
 Die Tarifvertragsparteien verpflichten sich, ihren Einfluss zur Durchführung dieses Tarifvertrages einzusetzen und bei Meinungsverschiedenheiten über die Auslegung unverzüglich in Verhandlungen einzutreten. Ist eine Einigung nicht zu erzielen, so kann jede der Tarifvertragsparteien das aufgrund des Bundesrahmentarifvertrages für das Baugewerbe gebildete Haupttarifamt zur Entscheidung anrufen.
+
+§ 37
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1987 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 30. Juni, erstmals zum 30. Juni 1989, § 2 Abs. 1 jedoch erstmals zum 31. März 2000 gekündigt werden.
 
-### Anlage 8 — (zu § 2 Absatz 1)
+### Anlage 8 — (zu § 2 Absatz 1) Tarifvertrag über eine zusätzliche Altersversorgung im Baugewerbe (TZA Bau) vom 5. Juni 2014, zuletzt geändert durch Tarifvertrag vom 10. Juni 2016
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 68 - 76)
+
+Abschnitt I
+
+Allgemeine Bestimmungen
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -1841,11 +3143,23 @@ Erfasst werden
 
 3. Auszubildende im Sinne von § 1 Abs. 3 Satz 1 des Tarifvertrages über die Berufsbildung im Baugewerbe (BBTV) in der jeweils geltenden Fassung.
 
+§ 2
+
+Zusatzversorgungskasse des Baugewerbes
+
 Die Gewährung der zusätzlichen Altersversorgungsleistungen an ehemalige Arbeitnehmer des Baugewerbes und deren Finanzierung erfolgt über die Zusatzversorgungskasse des Baugewerbes (ZVK-Bau) als gemeinsame Einrichtung der Tarifvertragsparteien.
+
+§ 3
+
+Altersversorgungsleistungen
 
 (1) Anspruch auf eine Tarifrente Bau nach Maßgabe der Bestimmungen des Abschnittes II dieses Tarifvertrages erwerben:
 
-1. Arbeitnehmer in Betrieben mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin, die a)nach dem 31. Dezember 2015 (Stichtag) erstmals in das Baugewerbe eintreten oderb)an diesem Stichtag das 50. Lebensjahr noch nicht vollendet haben, nach dem 31. Dezember 2015 (Stichtag) erstmals in das Baugewerbe eintreten oder an diesem Stichtag das 50. Lebensjahr noch nicht vollendet haben,
+1. Arbeitnehmer in Betrieben mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin, die
+
+a) nach dem 31. Dezember 2015 (Stichtag) erstmals in das Baugewerbe eintreten oder
+
+b) an diesem Stichtag das 50. Lebensjahr noch nicht vollendet haben,
 
 2. Arbeitnehmer in Betrieben mit Sitz in den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie im Ostteil des Landes Berlin,
 
@@ -1855,6 +3169,14 @@ Die Gewährung der zusätzlichen Altersversorgungsleistungen an ehemalige Arbeit
 
 (3) Ist der Versicherungsfall vor dem 1. Januar 2016 eingetreten, ergeben sich die Ansprüche auf eine Rentenbeihilfe aus Abschnitt III dieses Tarifvertrages.
 
+Abschnitt II
+
+Tarifrente Bau
+
+§ 4
+
+Leistungsarten
+
 Die ZVK-Bau gewährt aus einer Beitragszusage mit Mindestleistung als Tarifrente Bau folgende Leistungen:
 
 1. Altersrente,
@@ -1862,6 +3184,10 @@ Die ZVK-Bau gewährt aus einer Beitragszusage mit Mindestleistung als Tarifrente
 2. Erwerbsminderungsrente,
 
 3. Unfallrente.
+
+§ 5
+
+Eintritt des Versicherungsfalles
 
 (1) Anspruch auf die Altersrente besteht, wenn der Arbeitnehmer einen Tatbestand erfüllt, der einen Anspruch auf eine gesetzliche Altersrente begründet.
 
@@ -1873,7 +3199,15 @@ Die ZVK-Bau gewährt aus einer Beitragszusage mit Mindestleistung als Tarifrente
 
 (5) Die ZVK-Bau gewährt Leistungen grundsätzlich erst ab dem Zeitpunkt des Wegfalls des Erwerbseinkommens.
 
+§ 6
+
+Wartezeit
+
 Die für die Gewährung einer Erwerbsminderungs- oder Unfallrente erforderliche Wartezeit ist nach insgesamt 36 Monaten des Bestehens von Arbeitsverhältnissen in Betrieben im Sinne des § 1 Abs. 2 erfüllt. Bis zum 31. Dezember 2015 erfüllte Wartezeiten gemäß § 4 Abs. 2 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR) werden bei Arbeitnehmern im Sinne des § 3 Abs. 1 Nr. 1 angerechnet.
+
+§ 7
+
+Beitragszusage
 
 (1) Den Arbeitnehmern wird für den Erwerb von Versorgungsbausteinen für die Tarifrente Bau folgender monatlicher Beitrag zugesagt:
 
@@ -1889,6 +3223,10 @@ Die für die Gewährung einer Erwerbsminderungs- oder Unfallrente erforderliche 
 
 (2) Die Beitragszusage für die in Abs. 1 Nrn. 1 und 2 genannten Arbeitnehmer ändert sich, wenn und soweit die Anteile des Beitragsaufkommens für die Finanzierung der Tarifrente Bau nach § 20 Abs. 4 neu festgelegt werden.
 
+§ 8
+
+Leistungshöhe
+
 (1) Für jeden monatlichen Beitrag wird entsprechend dem Geschäftsplan ein Versorgungsbaustein erworben. Aus den während der Anwartschaftsphase von der ZVK-Bau erzielten Überschüssen werden zusätzliche Versorgungsbausteine gebildet. Davon abweichend oder ergänzend kann die ZVK-Bau in der Satzung eine Beteiligung an den von ihr während der Anwartschaftsphase erzielten Überschüssen in Form eines widerruflichen Schlussüberschussanteils vorsehen.
 
 (2) Die Altersrente wird aus der Summe der bis zum Eintritt des Versicherungsfalles angesammelten Versorgungsbausteine berechnet. Sie erhöht sich um die in der Satzung der ZVK-Bau vorgesehene Schlussüberschusszuteilung.
@@ -1901,13 +3239,29 @@ Die für die Gewährung einer Erwerbsminderungs- oder Unfallrente erforderliche 
 
 (6) Die laufenden Renten werden jährlich in Abhängigkeit vom Bilanzergebnis der ZVK-Bau sowie dem Risikoverlauf entsprechend dem Geschäftsplan angepasst.
 
+§ 9
+
+Unverfallbarkeit
+
 Scheidet ein Arbeitnehmer vor Eintritt des Versicherungsfalles aus dem Geltungsbereich dieses Tarifvertrages aus, so behält er seine Anwartschaft auf die Tarifrente Bau in der nach § 2 Abs. 5 b BetrAVG zu errechnenden Höhe, ohne dass die gesetzlichen Unverfallbarkeitsvoraussetzungen erfüllt sein müssen (sofortige Unverfallbarkeit).
+
+§ 10
+
+Todesfallleistungen
 
 (1) Verstirbt der Arbeitnehmer vor Eintritt des Versicherungsfalles, zahlt die ZVK-Bau die für die Tarifrente Bau gezahlten Beiträge bis zu der niedrigeren der sich aus dem Steuer- und Aufsichtsrecht ergebenden Höchstgrenzen als Einmalbetrag an die Hinterbliebenen aus.
 
 (2) Verstirbt der Arbeitnehmer innerhalb von 60 Monaten nach Eintritt des Versicherungsfalles, erhalten die Hinterbliebenen die Leistung in unveränderter Höhe weiter, bis unter Berücksichtigung der bereits gewährten Leistungen insgesamt 60 Monatsrenten gewährt wurden.
 
 (3) Anspruchsberechtigt ist die Witwe oder der Lebenspartner des Verstorbenen bzw. der Witwer oder die Lebenspartnerin der Verstorbenen. Hinterlässt der bzw. die Verstorbene nur Waisen, so sind die waisenrentenberechtigten Kinder des bzw. der Verstorbenen anspruchsberechtigt. Mehrere anspruchsberechtigte Waisen erhalten die Leistung zu gleichen Teilen.
+
+Abschnitt III
+
+Rentenbeihilfe
+
+§ 11
+
+Leistungen
 
 (1) Die ZVK-Bau gewährt folgende Leistungen:
 
@@ -1923,237 +3277,15 @@ c) Beihilfe zur Rente aus der gesetzlichen Unfallversicherung, wenn eine Minderu
 
 (4) Hinterbliebene von Versicherten, die bereits am 31. Dezember 2015 (Stichtag) Anspruch auf eine Beihilfe der ZVK-Bau hatten, haben Anspruch auf eine Einmalzahlung in Höhe von 920,35 € als Hinterbliebenengeld. Für diesen Anspruch gelten § 12 Abs. 1 und § 11 Abs. 2 entsprechend.
 
+Hinterbliebene von Versicherten, die am Stichtag lediglich einen Anspruch auf einen unverfallbaren Teil der Rentenbeihilfe hatten, haben Anspruch auf eine Einmalzahlung in Höhe von 92,05 € nach 60 Monaten, 184,05 € nach 120 Monaten, 460,15 € nach 240 Monaten, 736,25 € nach 360 Monaten
+
 Wartezeit (§ 12 Abs. 2) des Versicherten.
 
 Anspruchsberechtigt ist die Witwe bzw. der Witwer des Versicherten. Hinterlässt der Versicherte nur Waisen, so sind die minderjährigen Kinder des Versicherten anspruchsberechtigt, wobei das Hinterbliebenengeld an den gesetzlichen Vertreter auszuzahlen ist. Mehrere anspruchsberechtigte Waisen erhalten das Hinterbliebenengeld anteilig.
 
-(1) Eine Leistungspflicht der ZVK-Bau tritt ein (Versicherungsfall), wenn ein versicherter Arbeitnehmer
+§ 12
 
-a) einen Tatbestand erfüllt, der einen gesetzlichen Rentenanspruch (§ 11 Abs. 1) begründet, und
-
-b) die allgemeine sowie die besondere Wartezeit erfüllt ist oder die Voraussetzungen der Unverfallbarkeit der Anwartschaft gegeben sind.
-
-Die Wartezeit ist nicht erforderlich, wenn der Versicherungsfall auf einen Arbeitsunfall oder eine Berufskrankheit zurückzuführen ist, der Versicherte den Unfall oder die Berufskrankheit während des Bestehens eines Arbeitsverhältnisses zu einem Betrieb im Sinne des § 1 Abs. 2 erlitten bzw. sich zugezogen hat und der zuständige gesetzliche Unfallversicherungsträger den Unfall bzw. die Berufskrankheit anerkannt hat.
-
-Eine Leistungspflicht der ZVK-Bau tritt auch dann ein, wenn der Versicherte vor Eintritt des Versicherungsfalls aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau ausgeschieden ist und innerhalb von zwölf Monaten nach seinem Ausscheiden die Voraussetzungen des Satzes 1 erfüllt sind.
-
-(2) Die allgemeine Wartezeit beträgt 220 Monate. Als allgemeine Wartezeit gelten
-
-a) Zeiten einer Tätigkeit als gewerblicher Arbeitnehmer oder als Angestellter in einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin;
-
-b) Zeiten eines Ausbildungsverhältnisses im Sinne des § 1 Abs. 3 Satz 1 BBTV;
-
-c) Zeiten der Tätigkeit in einem Betrieb nach § 1 Abs. 2, für welche ein Weiterversicherungsvertrag nach Maßgabe der Satzung der ZVK-Bau abgeschlossen wurde;
-
-d) Zeiten der gesetzlichen Dienstpflicht im Sinne des § 9 Abs. 2 VTV;
-
-e) Zeiten eines Ausbildungsverhältnisses und Tätigkeitszeiten in Betrieben, die vom Geltungsbereich der Tarifverträge über die Zusatzversorgung im Dachdeckerhandwerk, im Maler- und Lackiererhandwerk, im Gerüstbaugewerbe, in der Steine- und Erden-Industrie und im Betonsteinhandwerk in Bayern sowie im Steinmetz- und Steinbildhauerhandwerk erfasst werden, bis zu einer Dauer von 180 Monaten, sofern sie nach diesen Tarifverträgen als Wartezeiten gelten und eine Wartezeit nach Buchst. a) bis d) von mindestens 60 Monaten erfüllt ist.
-
-Soweit eine tarifvertragliche Beitragspflicht gegenüber der ZVK-Bau besteht, gelten Tätigkeitszeiten nur dann als Wartezeiten, wenn der Arbeitgeber die entsprechenden Beiträge entrichtet oder im Falle der gesetzlichen Dienstpflicht des Arbeitnehmers seine Verpflichtung zur Beitragszahlung durch Abtretung seines Erstattungsanspruches nach § 14a ArbPlSchG erfüllt hat.
-
-(4) Der Versicherte verliert seine erworbenen Anwartschaften im Falle des Ausscheidens aus einem Betrieb im Sinne des § 1 Abs. 2 sowie § 2 Teil II Nr. 2 der Satzung der ZVK-Bau wegen Bau- bzw. Fachuntauglichkeit nicht.
-
-(3) Tritt der Versicherungsfall nach Vollendung des 65. Lebensjahres ein, so erhöht sich die Beihilfe nach Abs. 1 für jedes weitere volle Beschäftigungsjahr in Betrieben im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau um monatlich 3,30 €.
-
-Tritt der Versicherungsfall nach Vollendung des 60. Lebensjahres ein, richtet sich die Höhe der Beihilfe nach Abs. 1 und 2.
-
-In den Fällen des § 12 Abs. 1 Satz 2 entfällt die Voraussetzung der allgemeinen Wartezeit.
-
-(5) In den Fällen des § 12 Abs. 2 Buchst. e) werden Leistungen der dort genannten Zusatzversorgungskassen auf die Leistungen der ZVK-Bau angerechnet.
-
-(6) Die vorstehenden Absätze finden auch in den Fällen des § 12 Abs. 1 Satz 3 Anwendung.
-
-(7) Für Versicherungsfälle, die vor dem 1. Januar 2003 eingetreten sind, ergeben sich die Beihilfen zur Altersrente, zur Berufs- oder Erwerbsunfähigkeitsrente und zur Rente aus der gesetzlichen Unfallversicherung aus dem Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 und dem Tarifvertrag über eine Ergänzungsbeihilfe für langjährige Zugehörigkeit zum Baugewerbe (TVE) vom 30. September 1998 in der Fassung vom 14. Dezember 2001 mit der Maßgabe, dass diese Beihilfen für Rentenbezugszeiten bis zum 31. Dezember 2002 in voller Höhe gezahlt und für Rentenbezugszeiten ab 1. Januar 2003 um 5 v. H. durch entsprechende Kürzung der Ergänzungsbeihilfen vermindert werden.
-
-(1) Scheidet ein Versicherter vor Eintritt des Versicherungsfalles nach § 12 Abs. 1 Buchst. a) aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau aus, so bleiben ihm die Anwartschaften auf den unverfallbaren Teil der Beihilfen erhalten, wenn der Versicherte bei seinem Ausscheiden
-
-a) das 21. Lebensjahr vollendet hat und
-
-b) mindestens drei Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden hat.
-
-der Beihilfen nach § 13. Für die Berechnung des unverfallbaren Teils der Beihilfen nach einer Wartezeit von weniger als 220 Monaten sind die Beihilfen des § 13 nach Erfüllung der allgemeinen Wartezeit zugrunde zu legen.
-
-Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge durch die ZVK-Bau nicht beigetrieben werden können.
-
-Die Teilleistungen
-
-a) der Beihilfen nach § 13 Abs. 1 bis 4 nach Erfüllung einer Wartezeit von 220 Monaten in Höhe von 11,61 €,
-
-b) des nach § 14 Abs. 1 und 2 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von 36 Monaten in Höhe von 1,16 €, 120 Monaten in Höhe von 1,97 €, 180 Monaten in Höhe von 2,32 €, 240 Monaten in Höhe von 5,81 €, 360 Monaten in Höhe von 9,29 €
-
-(1) Die erzielten Überschüsse der ZVK-Bau werden nach Auffüllung oder Wiederauffüllung der Verlustrücklage der Rückstellung für Beitragsrückerstattung zugewiesen.
-
-(2) Soweit die Rückstellung für Beitragsrückerstattung nicht zur Sicherung der Solvabilität oder zur Finanzierung der Teilleistungen nach § 16 benötigt wird, wird sie zum Aufbau eines Kapitalstocks mit dem Ziel verwendet, die bisher im Umlageverfahren finanzierten Teile der Beihilfe in ein Anwartschaftsdeckungsverfahren zu überführen. Ist dieses Ziel erreicht, werden diese Mittel zur weiteren Ausfinanzierung der Rentenbeihilfe herangezogen.
-
-Die in § 3 Abs. 1 Nr. 1 Buchst. b genannten Arbeitnehmer haben Anspruch auf den unverfallbaren Teil der Rentenbeihilfe, wenn sie am Stichtag das 25. Lebensjahr vollendet und mindestens fünf Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden haben. Die Höhe der Anwartschaft ergibt sich aus § 14 Abs. 2.
-
-Die nach § 11 Abs. 1 zu gewährenden Leistungen der in § 3 Abs. 1 Nr. 1 Buchst. b genannten Arbeitnehmer, die am Stichtag eine Anwartschaft auf einen unverfallbaren Teil der Rentenbeihilfe nach § 18 hatten, setzen sich aus dem unverfallbaren Teil der Rentenbeihilfe und der nach dem Stichtag erworbenen Tarifrente Bau zusammen, entsprechen aber mindestens der Höhe der Rentenbeihilfe, die sich nach Abschnitt III zum Zeitpunkt des Eintritts des Versicherungsfalles ergeben hätte.
-
-(2) Das von den in § 3 Abs. 1 Nr. 1 genannten Betrieben aufgebrachte Beitragsaufkommen wird wie folgt verwendet:
-
-– für die dort genannten Arbeitnehmer anteilig zur Finanzierung der Tarifrente Bau und der Rentenbeihilfe,
-
-– für die Arbeitnehmer, die am Stichtag das 50. Lebensjahr bereits vollendet haben, ausschließlich zur Finanzierung der Rentenbeihilfe,
-
-– für die Auszubildenden ausschließlich zur Finanzierung der Tarifrente Bau.
-
-(3) Das von den in § 3 Abs. 1 Nr. 2 genannten Betrieben aufgebrachte Beitragsaufkommen wird ausschließlich zur Finanzierung der Tarifrente Bau verwendet.
-
-(4) Soweit höhere oder niedrigere Beitragsanteile zur Finanzierung der Rentenbeihilfe benötigt werden, kann durch Beschluss der Hauptversammlung der ZVK-Bau mit Zustimmung der Bundesanstalt für Finanzdienstleistungsaufsicht der Beitragsanteil für die Tarifrente Bau abweichend von § 7 neu festgelegt werden.
-
-(5) Der Arbeitgeber hat dem Arbeitnehmer die an die ZVK-Bau abgeführten Beiträge in der Lohn- bzw. Gehaltsabrechnung zu bescheinigen.
-
-(6) Die ZVK-Bau hat einen unmittelbaren Beitragsanspruch gegenüber dem Arbeitgeber. Das Verfahren wird in Verfahrenstarifverträgen geregelt.
-
-(1) Die Gewährung der Leistungen der ZVK-Bau erfolgt nur auf Antrag und nach Einreichung der für die Antragsbearbeitung erforderlichen Nachweise. Für den Antrag ist das von der ZVK-Bau zur Verfügung gestellte Formular zu verwenden.
-
-(2) Die Leistungen der Tarifrente Bau einschließlich der Leistungen nach Abschnitt IV werden von dem Monat an, der dem Monat folgt, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendermonats, in dem die Leistungsvoraussetzungen entfallen, monatlich gewährt.
-
-(3) Die Leistungen der Rentenbeihilfe werden von Beginn des Monats, der dem Monat folgt, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendervierteljahres, in dem die Leistungsvoraussetzungen entfallen, für jeweils drei Monate im Voraus gewährt.
-
-(4) Die ZVK-Bau ist zur einmaligen Abfindung von unverfallbaren Teilen der Leistungen, die monatlich 25,00 € nicht übersteigen, berechtigt.
-
-(5) Zu Unrecht gewährte Leistungen können von der ZVK-Bau zurückgefordert werden.
-
-(1) Dem Antrag auf Gewährung der Leistungen sind folgende Nachweise beizufügen:
-
-a) Wartezeitennachweis,
-
-b) Rentenbescheid des jeweiligen Versicherungsträgers, aus dem hervorgeht, von welchem Zeitpunkt an der Arbeitnehmer Anspruch auf die gesetzliche Leistung hat,
-
-c) für Todesfallleistungen die Sterbeurkunde des Verstorbenen,
-
-d) im Falle der Befreiung von der gesetzlichen Rentenversicherungspflicht die Befreiungsbescheinigung und der Versicherungsschein bzw. der Bescheid über den Versorgungsbezug.
-
-(2) Beantragt der Arbeitnehmer eine Wartezeitanrechnung nach § 12 Abs. 2 Buchst. e), so hat er einen Bescheid der betreffenden Zusatzversorgungskasse über die Festsetzung oder Ablehnung von Leistungen und über die dort anerkannte Wartezeit vorzulegen.
-
-(3) Beantragt der Arbeitnehmer eine Aufrechterhaltung der Anwartschaften nach § 12 Abs. 4, so hat er eine Bescheinigung eines Amtsarztes über seine Bau- bzw. Fachuntauglichkeit vorzulegen. Bei Arbeitnehmern, die bei Eintritt der Bau- bzw. Fachuntauglichkeit das 60. Lebensjahr vollendet haben, genügt eine Bescheinigung des behandelnden Arztes. Die ZVK-Bau kann von dem Arbeitnehmer weitere Nachweise auf ihre Kosten verlangen.
-
-(4) Jeder Empfänger einer Leistung wegen Erwerbsminderung hat im jeweils ersten Kalendervierteljahr einen Nachweis des Fortbestehens seiner Erwerbsminderung durch Vorlage der entsprechenden Unterlagen aus der Renten- oder Unfallversicherung zu erbringen. Ist der Leistungsberechtigte durch einen gesetzlichen Rentenversicherungsträger von der Versicherungspflicht befreit worden, ist der Nachweis über das Fortbestehen der Erwerbsminderung durch das Zeugnis eines Amtsarztes zu führen.
-
-(5) Jeder Leistungsberechtigte hat im jeweils dritten Kalendervierteljahr einen Lebensnachweis zu erbringen.
-
-(6) Werden die Nachweise innerhalb einer von der ZVK-Bau gesetzten Frist nicht oder nicht vollständig erbracht, so ruht die Leistung, ohne dass eine Nachzahlung erfolgt. Die ZVK-Bau kann bei Vorliegen besonderer Umstände eine Nachzahlung ganz oder teilweise gewähren.
-
-(7) Ereignisse, die sich auf die Gewährung oder Bemessung der Leistungen auswirken, sind der ZVK-Bau unverzüglich anzuzeigen.
-
-Die Leistungsansprüche sind nicht vererblich und dürfen nicht übertragen, beliehen, veräußert, abgetreten oder verpfändet werden. Die Inanspruchnahme eines Rückkaufwertes ist ausgeschlossen.
-
-Die Leistungsansprüche verjähren in fünf Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem die Leistung verlangt werden konnte.
-
-(1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ZVK-Bau ist Wiesbaden.
-
-(2) Abweichend von Abs. 1 ist Berlin Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber mit Betriebssitz in den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen.
-
-Die Leistungen der ZVK-Bau können auf Leistungen aus betrieblichen Altersversorgungszusagen angerechnet werden.
-
-Die §§ 1a, 2 bis 5, 16, 18a Satz 1, 27 und 28 BetrAVG finden keine Anwendung.
-
-Die Tarifvertragsparteien verpflichten sich, gemeinsam die Allgemeinverbindlicherklärung dieses Tarifvertrages zu beantragen.
-
-(1) Dieser Tarifvertrag tritt am 1. Januar 2016 in Kraft. Mit Inkrafttreten dieses Tarifvertrages tritt der Tarifvertrag über Rentenbeihilfen im Baugewerbe vom 31. Oktober 2002 in der Fassung vom 5. Dezember 2007 ohne Nachwirkung außer Kraft.
-
-(2) Ist die Allgemeinverbindlicherklärung nicht bis zum 30. Dezember 2015 bekanntgegeben worden, kann dieser Tarifvertrag ohne Einhaltung einer Frist schriftlich am 31. Dezember 2015 gekündigt werden.
-
-(3) Im Übrigen kann dieser Tarifvertrag mit einer Frist von sechs Monaten zum Jahresende, erstmals zum 31. Dezember 2020 gekündigt werden.
-
-### Anlage 9 — (zu § 2 Absatz 2)
-
-(1) Räumlicher Geltungsbereich
-
-Das Gebiet der Bundesrepublik Deutschland.
-
-(2) Betrieblicher Geltungsbereich
-
-Betriebe, die unter den betrieblichen Geltungsbereich des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) in der jeweils geltenden Fassung fallen, sowie im Land Berlin Betriebe, die Betonwaren, Betonfertigteile und Betonwerkstein einschließlich Terrazzowaren herstellen.
-
-(3) Persönlicher Geltungsbereich
-
-Erfasst werden
-
-1. gewerbliche Arbeitnehmer,
-
-2. Angestellte mit Ausnahme der unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen und der geringfügig Beschäftigten im Sinne von § 8 des Vierten Buches Sozialgesetzbuch (SGB IV),
-
-3. Auszubildende im Sinne von § 1 Abs. 3 Satz 1 des Tarifvertrages über die Berufsbildung im Baugewerbe (BBTV) in der jeweils geltenden Fassung.
-
-Die Gewährung der zusätzlichen Altersversorgungsleistungen an ehemalige Arbeitnehmer des Baugewerbes und deren Finanzierung erfolgt über die Zusatzversorgungskasse des Baugewerbes (ZVK-Bau) als gemeinsame Einrichtung der Tarifvertragsparteien.
-
-(1) Anspruch auf eine Tarifrente Bau nach Maßgabe der Bestimmungen des Abschnittes II dieses Tarifvertrages erwerben:
-
-1. Arbeitnehmer in Betrieben mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin, die a)nach dem 31. Dezember 2015 (Stichtag) erstmals in das Baugewerbe eintreten oderb)an diesem Stichtag das 50. Lebensjahr noch nicht vollendet haben, nach dem 31. Dezember 2015 (Stichtag) erstmals in das Baugewerbe eintreten oder an diesem Stichtag das 50. Lebensjahr noch nicht vollendet haben,
-
-2. Arbeitnehmer in Betrieben mit Sitz in den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie im Ostteil des Landes Berlin,
-
-3. Auszubildende.
-
-(2) Anspruch auf eine Rentenbeihilfe nach Maßgabe der Bestimmungen des Abschnittes III dieses Tarifvertrages haben Arbeitnehmer in Betrieben mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin, die vor dem 1. Januar 2016 bereits im Baugewerbe beschäftigt waren und am Stichtag bereits das 50. Lebensjahr vollendet haben.
-
-(3) Ist der Versicherungsfall vor dem 1. Januar 2016 eingetreten, ergeben sich die Ansprüche auf eine Rentenbeihilfe aus Abschnitt III dieses Tarifvertrages.
-
-Die ZVK-Bau gewährt aus einer Beitragszusage mit Mindestleistung als Tarifrente Bau folgende Leistungen:
-
-1. Altersrente,
-
-2. Erwerbsminderungsrente,
-
-3. Unfallrente.
-
-(1) Anspruch auf die Altersrente besteht, wenn der Arbeitnehmer einen Tatbestand erfüllt, der einen Anspruch auf eine gesetzliche Altersrente begründet.
-
-(2) Anspruch auf die Erwerbsminderungsrente besteht, wenn der Arbeitnehmer nach Erfüllung der Wartezeit einen Tatbestand erfüllt, der einen Anspruch auf eine Rente wegen voller Erwerbsminderung nach dem SGB VI begründet.
-
-(3) Anspruch auf die Unfallrente besteht, wenn der Arbeitnehmer nach Erfüllung der Wartezeit einen Tatbestand erfüllt, der einen Anspruch auf eine Rente aus der gesetzlichen Unfallversicherung wegen einer Minderung der Erwerbsfähigkeit von mindestens 50 v. H. begründet.
-
-(4) Anspruch auf die Leistungen nach § 4 besteht auch dann, wenn der Arbeitnehmer einen Tatbestand erfüllt, der einen Anspruch auf vergleichbare Rentenleistungen eines berufsständischen Versorgungswerkes begründet.
-
-(5) Die ZVK-Bau gewährt Leistungen grundsätzlich erst ab dem Zeitpunkt des Wegfalls des Erwerbseinkommens.
-
-Die für die Gewährung einer Erwerbsminderungs- oder Unfallrente erforderliche Wartezeit ist nach insgesamt 36 Monaten des Bestehens von Arbeitsverhältnissen in Betrieben im Sinne des § 1 Abs. 2 erfüllt. Bis zum 31. Dezember 2015 erfüllte Wartezeiten gemäß § 4 Abs. 2 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR) werden bei Arbeitnehmern im Sinne des § 3 Abs. 1 Nr. 1 angerechnet.
-
-(1) Den Arbeitnehmern wird für den Erwerb von Versorgungsbausteinen für die Tarifrente Bau folgender monatlicher Beitrag zugesagt:
-
-1. für gewerbliche Arbeitnehmer im Sinne des § 3 Abs. 1 Nr. 1 ab 1. Januar 2016 2,2 v. H., ab 1. Januar 2018 1,6 v. H. des Bruttolohnes im Sinne des § 15 Abs. 4 VTV;
-
-2. für Angestellte im Sinne des § 3 Abs. 1 Nr. 1 ab 1. Januar 2016 46,00 €, ab 1. Januar 2018 33,50 €;
-
-3. für gewerbliche Arbeitnehmer im Sinne des § 3 Abs. 1 Nr. 2 ab 1. Januar 2016 0,6 v. H., ab 1. Januar 2017 0,8 v. H., ab 1. Januar 2020 1,0 v. H. des Bruttolohnes im Sinne des § 15 Abs. 4 VTV;
-
-4. für Angestellte im Sinne des § 3 Abs. 1 Nr. 2 ab 1. Januar 2016 25,00 €;
-
-5. für Auszubildende ab 1. Januar 2016 20,00 €.
-
-(2) Die Beitragszusage für die in Abs. 1 Nrn. 1 und 2 genannten Arbeitnehmer ändert sich, wenn und soweit die Anteile des Beitragsaufkommens für die Finanzierung der Tarifrente Bau nach § 20 Abs. 4 neu festgelegt werden.
-
-(1) Für jeden monatlichen Beitrag wird entsprechend dem Geschäftsplan ein Versorgungsbaustein erworben. Aus den während der Anwartschaftsphase von der ZVK-Bau erzielten Überschüssen werden zusätzliche Versorgungsbausteine gebildet.
-
-(2) Die Altersrente wird aus der Summe der bis zum Eintritt des Versicherungsfalles angesammelten Versorgungsbausteine berechnet.
-
-(3) Die Erwerbsminderungs- und die Unfallrente werden aus der Summe der bis zum Eintritt des Versicherungsfalles angesammelten Versorgungbausteine zuzüglich derjenigen Versorgungsbausteine berechnet, die aus dem durchschnittlichen monatlichen Beitrag der letzten 36 Monate vor Eintritt des Versicherungsfalles bis zur Vollendung des 62. Lebensjahres des Arbeitnehmers ermittelt werden. Zeiten des Bezuges von Kranken- oder Verletztengeld bleiben mit der Folge unberücksichtigt, dass der Beginn des 36-Monatszeitraums entsprechend vorverlegt wird.
-
-(4) Die Mindestleistung entspricht der Summe der gezahlten monatlichen Beiträge im Sinne des § 7 abzüglich der für den biometrischen Risikoausgleich erforderlichen Beitragsanteile.
-
-(6) Die laufenden Renten werden jährlich in Abhängigkeit vom Bilanzergebnis der ZVK-Bau sowie dem Risikoverlauf entsprechend dem Geschäftsplan angepasst.
-
-Scheidet ein Arbeitnehmer vor Eintritt des Versicherungsfalles aus dem Geltungsbereich dieses Tarifvertrages aus, so behält er seine Anwartschaft auf die Tarifrente Bau in der nach § 2 Abs. 5 b BetrAVG zu errechnenden Höhe, ohne dass die gesetzlichen Unverfallbarkeitsvoraussetzungen erfüllt sein müssen (sofortige Unverfallbarkeit).
-
-(1) Verstirbt der Arbeitnehmer vor Eintritt des Versicherungsfalles, zahlt die ZVK-Bau die für die Tarifrente Bau gezahlten Beiträge bis zu der niedrigeren der sich aus dem Steuer- und Aufsichtsrecht ergebenden Höchstgrenzen als Einmalbetrag an die Hinterbliebenen aus.
-
-(2) Verstirbt der Arbeitnehmer innerhalb von 60 Monaten nach Eintritt des Versicherungsfalles, erhalten die Hinterbliebenen die Leistung in unveränderter Höhe weiter, bis unter Berücksichtigung der bereits gewährten Leistungen insgesamt 60 Monatsrenten gewährt wurden.
-
-(3) Anspruchsberechtigt ist die Witwe oder der Lebenspartner des Verstorbenen bzw. der Witwer oder die Lebenspartnerin der Verstorbenen. Hinterlässt der bzw. die Verstorbene nur Waisen, so sind die waisenrentenberechtigten Kinder des bzw. der Verstorbenen anspruchsberechtigt. Mehrere anspruchsberechtigte Waisen erhalten die Leistung zu gleichen Teilen.
-
-(1) Die ZVK-Bau gewährt folgende Leistungen:
-
-a) Beihilfe zur gesetzlichen Altersrente;
-
-b) Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung;
-
-c) Beihilfe zur Rente aus der gesetzlichen Unfallversicherung, wenn eine Minderung der Erwerbsfähigkeit von mindestens 50 v. H. vorliegt.
-
-(2) In Fällen, in denen ein gesetzlicher Rentenversicherungsträger eine Befreiung von der Versicherungspflicht anerkannt hat, stehen Versorgungsleistungen oder der Eintritt des Versicherungsfalles aufgrund einer die Befreiung begründenden Versorgung oder Versicherung den in Abs. 1 genannten Renten gleich. Die Leistungspflicht entsteht jedoch frühestens, wenn der von der Versicherungspflicht befreite Arbeitnehmer einen Tatbestand erfüllt, der ohne die Befreiung gegenüber dem gesetzlichen Rentenversicherungsträger einen Rentenanspruch nach Abs. 1 begründen würde.
-
-(3) Die Gewährung von Beihilfen zu Renten, die aufgrund der gesetzlichen Sonderregelung für Bergleute gezahlt werden, ist ausgeschlossen.
+Leistungsvoraussetzungen
 
 (1) Eine Leistungspflicht der ZVK-Bau tritt ein (Versicherungsfall), wenn ein versicherter Arbeitnehmer
 
@@ -2183,7 +3315,17 @@ Soweit eine tarifvertragliche Beitragspflicht gegenüber der ZVK-Bau besteht, ge
 
 (4) Der Versicherte verliert seine erworbenen Anwartschaften im Falle des Ausscheidens aus einem Betrieb im Sinne des § 1 Abs. 2 sowie § 2 Teil II Nr. 2 der Satzung der ZVK-Bau wegen Bau- bzw. Fachuntauglichkeit nicht.
 
+§ 13
+
+Leistungshöhe
+
+(1) Die Beihilfe zur gesetzlichen Altersrente beträgt nach Erfüllung der allgemeinen Wartezeit (§ 12 Abs. 2) monatlich 59,90 €, wenn der Versicherte bei Eintritt des Versicherungsfalles das 65. Lebensjahr vollendet hat. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 72,15 €, 330 Monaten auf monatlich 80,40 €, 440 Monaten auf monatlich 88,70 €.
+
+(2) Tritt der Versicherungsfall vor Vollendung des 65. Lebensjahres des Versicherten ein, so vermindert sich die Beihilfe nach Abs. 1 bei Eintritt des Versicherungsfalles nach Vollendung des 64. Lebensjahres um monatlich 1,60 €, nach Vollendung des 63. Lebensjahres um monatlich 3,20 €, nach Vollendung des 62. Lebensjahres um monatlich 4,80 €, nach Vollendung des 61. Lebensjahres um monatlich 6,40 €, nach Vollendung des 60. Lebensjahres um monatlich 8,00 €.
+
 (3) Tritt der Versicherungsfall nach Vollendung des 65. Lebensjahres ein, so erhöht sich die Beihilfe nach Abs. 1 für jedes weitere volle Beschäftigungsjahr in Betrieben im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau um monatlich 3,30 €.
+
+(4) Die Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach Erfüllung der allgemeinen Wartezeit monatlich 51,90 €, wenn der Versicherungsfall vor Vollendung des 60. Lebensjahres eintritt. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 64,15 €, 330 Monaten auf monatlich 72,40 €, 440 Monaten auf monatlich 80,70 €.
 
 Tritt der Versicherungsfall nach Vollendung des 60. Lebensjahres ein, richtet sich die Höhe der Beihilfe nach Abs. 1 und 2.
 
@@ -2195,27 +3337,69 @@ In den Fällen des § 12 Abs. 1 Satz 2 entfällt die Voraussetzung der allgemein
 
 (7) Für Versicherungsfälle, die vor dem 1. Januar 2003 eingetreten sind, ergeben sich die Beihilfen zur Altersrente, zur Berufs- oder Erwerbsunfähigkeitsrente und zur Rente aus der gesetzlichen Unfallversicherung aus dem Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 und dem Tarifvertrag über eine Ergänzungsbeihilfe für langjährige Zugehörigkeit zum Baugewerbe (TVE) vom 30. September 1998 in der Fassung vom 14. Dezember 2001 mit der Maßgabe, dass diese Beihilfen für Rentenbezugszeiten bis zum 31. Dezember 2002 in voller Höhe gezahlt und für Rentenbezugszeiten ab 1. Januar 2003 um 5 v. H. durch entsprechende Kürzung der Ergänzungsbeihilfen vermindert werden.
 
+§ 14
+
+Unverfallbarkeit
+
 (1) Scheidet ein Versicherter vor Eintritt des Versicherungsfalles nach § 12 Abs. 1 Buchst. a) aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau aus, so bleiben ihm die Anwartschaften auf den unverfallbaren Teil der Beihilfen erhalten, wenn der Versicherte bei seinem Ausscheiden
 
 a) das 21. Lebensjahr vollendet hat und
 
 b) mindestens drei Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden hat.
 
+(2) Der unverfallbare Teil der Beihilfen zur gesetzlichen Altersrente, zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach einer Wartezeit (§ 12 Abs. 2) von 36 Monaten 10 v. H., 120 Monaten 17 v. H., 180 Monaten 20 v. H., 240 Monaten 50 v. H., 360 Monaten 80 v. H.
+
+der Beihilfen nach § 13. Für die Berechnung des unverfallbaren Teils der Beihilfen nach einer Wartezeit von weniger als 220 Monaten sind die Beihilfen des § 13 nach Erfüllung der allgemeinen Wartezeit zugrunde zu legen.
+
+§ 15
+
+Sicherung der Ansprüche
+
 Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge durch die ZVK-Bau nicht beigetrieben werden können.
+
+§ 16
+
+Finanzierung der Leistungen
 
 Die Teilleistungen
 
 a) der Beihilfen nach § 13 Abs. 1 bis 4 nach Erfüllung einer Wartezeit von 220 Monaten in Höhe von 11,61 €,
 
-b) des nach § 14 Abs. 1 und 2 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von 36 Monaten in Höhe von 1,16 €, 120 Monaten in Höhe von 1,97 €, 180 Monaten in Höhe von 2,32 €, 240 Monaten in Höhe von 5,81 €, 360 Monaten in Höhe von 9,29 € werden aufgrund eines Beschlusses der Hauptversammlung unmittelbar aus der Rückstellung für Beitragsrückerstattung finanziert.
+b) des nach § 14 Abs. 1 und 2 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von 36 Monaten in Höhe von 1,16 €, 120 Monaten in Höhe von 1,97 €, 180 Monaten in Höhe von 2,32 €, 240 Monaten in Höhe von 5,81 €, 360 Monaten in Höhe von 9,29 €
+
+werden aufgrund eines Beschlusses der Hauptversammlung unmittelbar aus der Rückstellung für Beitragsrückerstattung finanziert.
+
+§ 17
+
+Überschussverwendung
 
 (1) Die erzielten Überschüsse der ZVK-Bau werden nach Auffüllung oder Wiederauffüllung der Verlustrücklage der Rückstellung für Beitragsrückerstattung zugewiesen.
 
 (2) Soweit die Rückstellung für Beitragsrückerstattung nicht zur Sicherung der Solvabilität oder zur Finanzierung der Teilleistungen nach § 16 benötigt wird, wird sie zum Aufbau eines Kapitalstocks mit dem Ziel verwendet, die bisher im Umlageverfahren finanzierten Teile der Beihilfe in ein Anwartschaftsdeckungsverfahren zu überführen. Ist dieses Ziel erreicht, werden diese Mittel zur weiteren Ausfinanzierung der Rentenbeihilfe herangezogen.
 
+Abschnitt IV
+
+Übergangsregelungen
+
+§ 18
+
+Unverfallbarkeit
+
 Die in § 3 Abs. 1 Nr. 1 Buchst. b genannten Arbeitnehmer haben Anspruch auf den unverfallbaren Teil der Rentenbeihilfe, wenn sie am Stichtag das 25. Lebensjahr vollendet und mindestens fünf Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden haben. Die Höhe der Anwartschaft ergibt sich aus § 14 Abs. 2.
 
+§ 19
+
+Günstigkeitsvergleich
+
 Die nach § 11 Abs. 1 zu gewährenden Leistungen der in § 3 Abs. 1 Nr. 1 Buchst. b genannten Arbeitnehmer, die am Stichtag eine Anwartschaft auf einen unverfallbaren Teil der Rentenbeihilfe nach § 18 hatten, setzen sich aus dem unverfallbaren Teil der Rentenbeihilfe und der nach dem Stichtag erworbenen Tarifrente Bau zusammen, entsprechen aber mindestens der Höhe der Rentenbeihilfe, die sich nach Abschnitt III zum Zeitpunkt des Eintritts des Versicherungsfalles ergeben hätte.
+
+Abschnitt V
+
+Finanzierung
+
+§ 20
+
+Beiträge
 
 (1) Zur Finanzierung der Altersversorgungsleistungen nach den Abschnitten II bis IV wird ein Beitrag erhoben, dessen Höhe für das Baugewerbe und für das Berliner Betonsteingewerbe jeweils in gesonderten Tarifverträgen (Verfahrenstarifverträge) festgelegt wird.
 
@@ -2235,15 +3419,27 @@ Die nach § 11 Abs. 1 zu gewährenden Leistungen der in § 3 Abs. 1 Nr. 1 Buchst
 
 (6) Die ZVK-Bau hat einen unmittelbaren Beitragsanspruch gegenüber dem Arbeitgeber. Das Verfahren wird in Verfahrenstarifverträgen geregelt.
 
+Abschnitt VI
+
+Gemeinsame Bestimmungen
+
+§ 21
+
+Leistungsgewährung
+
 (1) Die Gewährung der Leistungen der ZVK-Bau erfolgt nur auf Antrag und nach Einreichung der für die Antragsbearbeitung erforderlichen Nachweise. Für den Antrag ist das von der ZVK-Bau zur Verfügung gestellte Formular zu verwenden.
 
-(2) Die Leistungen der Tarifrente Bau einschließlich der Leistungen nach Abschnitt IV werden von dem Monat an, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendermonats, in dem die Leistungsvoraussetzungen entfallen, monatlich gewährt.
+(2) Die Leistungen der Tarifrente Bau einschließlich der Leistungen nach Abschnitt IV werden von dem Monat an, der dem Monat folgt, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendermonats, in dem die Leistungsvoraussetzungen entfallen, monatlich gewährt.
 
-(3) Die Leistungen der Rentenbeihilfe werden von dem Monat an, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendervierteljahres, in dem die Leistungsvoraussetzungen entfallen, für jeweils drei Monate im Voraus gewährt.
+(3) Die Leistungen der Rentenbeihilfe werden von Beginn des Monats, der dem Monat folgt, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendervierteljahres, in dem die Leistungsvoraussetzungen entfallen, für jeweils drei Monate im Voraus gewährt.
 
 (4) Die ZVK-Bau ist zur einmaligen Abfindung von unverfallbaren Teilen der Leistungen, die monatlich 25,00 € nicht übersteigen, berechtigt.
 
 (5) Zu Unrecht gewährte Leistungen können von der ZVK-Bau zurückgefordert werden.
+
+§ 22
+
+Nachweise
 
 (1) Dem Antrag auf Gewährung der Leistungen sind folgende Nachweise beizufügen:
 
@@ -2267,19 +3463,51 @@ d) im Falle der Befreiung von der gesetzlichen Rentenversicherungspflicht die Be
 
 (7) Ereignisse, die sich auf die Gewährung oder Bemessung der Leistungen auswirken, sind der ZVK-Bau unverzüglich anzuzeigen.
 
+§ 23
+
+Verfügungsverbot
+
 Die Leistungsansprüche sind nicht vererblich und dürfen nicht übertragen, beliehen, veräußert, abgetreten oder verpfändet werden. Die Inanspruchnahme eines Rückkaufwertes ist ausgeschlossen.
 
+§ 24
+
+Verjährung
+
 Die Leistungsansprüche verjähren in fünf Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem die Leistung verlangt werden konnte.
+
+Abschnitt VII
+
+Schlussbestimmungen
+
+§ 25
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ZVK-Bau ist Wiesbaden.
 
 (2) Abweichend von Abs. 1 ist Berlin Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber mit Betriebssitz in den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen.
 
+§ 26
+
+Verhältnis zu betrieblichen Altersversorgungszusagen
+
 Die Leistungen der ZVK-Bau können auf Leistungen aus betrieblichen Altersversorgungszusagen angerechnet werden.
+
+§ 27
+
+Betriebsrentengesetz
 
 Die §§ 1a, 2 bis 5, 16, 18a Satz 1, 27 und 28 BetrAVG finden keine Anwendung.
 
+§ 28
+
+Allgemeinverbindlicherklärung
+
 Die Tarifvertragsparteien verpflichten sich, gemeinsam die Allgemeinverbindlicherklärung dieses Tarifvertrages zu beantragen.
+
+§ 29
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Januar 2016 in Kraft. Mit Inkrafttreten dieses Tarifvertrages tritt der Tarifvertrag über Rentenbeihilfen im Baugewerbe vom 31. Oktober 2002 in der Fassung vom 5. Dezember 2007 ohne Nachwirkung außer Kraft.
 
@@ -2287,7 +3515,407 @@ Die Tarifvertragsparteien verpflichten sich, gemeinsam die Allgemeinverbindliche
 
 (3) Im Übrigen kann dieser Tarifvertrag mit einer Frist von sechs Monaten zum Jahresende, erstmals zum 31. Dezember 2020 gekündigt werden.
 
-### Anlage 10 — (zu § 2 Absatz 3)
+### Anlage 9 — (zu § 2 Absatz 2) Tarifvertrag über eine zusätzliche Altersversorgung im Baugewerbe (TZA Bau) vom 5. Juni 2014, zuletzt geändert durch Tarifvertrag vom 10. Dezember 2014
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 77 - 84)
+
+Abschnitt I
+
+Allgemeine Bestimmungen
+
+§ 1
+
+Geltungsbereich
+
+(1) Räumlicher Geltungsbereich
+
+Das Gebiet der Bundesrepublik Deutschland.
+
+(2) Betrieblicher Geltungsbereich
+
+Betriebe, die unter den betrieblichen Geltungsbereich des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) in der jeweils geltenden Fassung fallen, sowie im Land Berlin Betriebe, die Betonwaren, Betonfertigteile und Betonwerkstein einschließlich Terrazzowaren herstellen.
+
+(3) Persönlicher Geltungsbereich
+
+Erfasst werden
+
+1. gewerbliche Arbeitnehmer,
+
+2. Angestellte mit Ausnahme der unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen und der geringfügig Beschäftigten im Sinne von § 8 des Vierten Buches Sozialgesetzbuch (SGB IV),
+
+3. Auszubildende im Sinne von § 1 Abs. 3 Satz 1 des Tarifvertrages über die Berufsbildung im Baugewerbe (BBTV) in der jeweils geltenden Fassung.
+
+§ 2
+
+Zusatzversorgungskasse des Baugewerbes
+
+Die Gewährung der zusätzlichen Altersversorgungsleistungen an ehemalige Arbeitnehmer des Baugewerbes und deren Finanzierung erfolgt über die Zusatzversorgungskasse des Baugewerbes (ZVK-Bau) als gemeinsame Einrichtung der Tarifvertragsparteien.
+
+§ 3
+
+Altersversorgungsleistungen
+
+(1) Anspruch auf eine Tarifrente Bau nach Maßgabe der Bestimmungen des Abschnittes II dieses Tarifvertrages erwerben:
+
+1. Arbeitnehmer in Betrieben mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin, die
+
+a) nach dem 31. Dezember 2015 (Stichtag) erstmals in das Baugewerbe eintreten oder
+
+b) an diesem Stichtag das 50. Lebensjahr noch nicht vollendet haben,
+
+2. Arbeitnehmer in Betrieben mit Sitz in den Ländern Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie im Ostteil des Landes Berlin,
+
+3. Auszubildende.
+
+(2) Anspruch auf eine Rentenbeihilfe nach Maßgabe der Bestimmungen des Abschnittes III dieses Tarifvertrages haben Arbeitnehmer in Betrieben mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin, die vor dem 1. Januar 2016 bereits im Baugewerbe beschäftigt waren und am Stichtag bereits das 50. Lebensjahr vollendet haben.
+
+(3) Ist der Versicherungsfall vor dem 1. Januar 2016 eingetreten, ergeben sich die Ansprüche auf eine Rentenbeihilfe aus Abschnitt III dieses Tarifvertrages.
+
+Abschnitt II
+
+Tarifrente Bau
+
+§ 4
+
+Leistungsarten
+
+Die ZVK-Bau gewährt aus einer Beitragszusage mit Mindestleistung als Tarifrente Bau folgende Leistungen:
+
+1. Altersrente,
+
+2. Erwerbsminderungsrente,
+
+3. Unfallrente.
+
+§ 5
+
+Eintritt des Versicherungsfalles
+
+(1) Anspruch auf die Altersrente besteht, wenn der Arbeitnehmer einen Tatbestand erfüllt, der einen Anspruch auf eine gesetzliche Altersrente begründet.
+
+(2) Anspruch auf die Erwerbsminderungsrente besteht, wenn der Arbeitnehmer nach Erfüllung der Wartezeit einen Tatbestand erfüllt, der einen Anspruch auf eine Rente wegen voller Erwerbsminderung nach dem SGB VI begründet.
+
+(3) Anspruch auf die Unfallrente besteht, wenn der Arbeitnehmer nach Erfüllung der Wartezeit einen Tatbestand erfüllt, der einen Anspruch auf eine Rente aus der gesetzlichen Unfallversicherung wegen einer Minderung der Erwerbsfähigkeit von mindestens 50 v. H. begründet.
+
+(4) Anspruch auf die Leistungen nach § 4 besteht auch dann, wenn der Arbeitnehmer einen Tatbestand erfüllt, der einen Anspruch auf vergleichbare Rentenleistungen eines berufsständischen Versorgungswerkes begründet.
+
+(5) Die ZVK-Bau gewährt Leistungen grundsätzlich erst ab dem Zeitpunkt des Wegfalls des Erwerbseinkommens.
+
+§ 6
+
+Wartezeit
+
+Die für die Gewährung einer Erwerbsminderungs- oder Unfallrente erforderliche Wartezeit ist nach insgesamt 36 Monaten des Bestehens von Arbeitsverhältnissen in Betrieben im Sinne des § 1 Abs. 2 erfüllt. Bis zum 31. Dezember 2015 erfüllte Wartezeiten gemäß § 4 Abs. 2 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR) werden bei Arbeitnehmern im Sinne des § 3 Abs. 1 Nr. 1 angerechnet.
+
+§ 7
+
+Beitragszusage
+
+(1) Den Arbeitnehmern wird für den Erwerb von Versorgungsbausteinen für die Tarifrente Bau folgender monatlicher Beitrag zugesagt:
+
+1. für gewerbliche Arbeitnehmer im Sinne des § 3 Abs. 1 Nr. 1 ab 1. Januar 2016 2,2 v. H., ab 1. Januar 2018 1,6 v. H. des Bruttolohnes im Sinne des § 15 Abs. 4 VTV;
+
+2. für Angestellte im Sinne des § 3 Abs. 1 Nr. 1 ab 1. Januar 2016 46,00 €, ab 1. Januar 2018 33,50 €;
+
+3. für gewerbliche Arbeitnehmer im Sinne des § 3 Abs. 1 Nr. 2 ab 1. Januar 2016 0,6 v. H., ab 1. Januar 2017 0,8 v. H., ab 1. Januar 2020 1,0 v. H. des Bruttolohnes im Sinne des § 15 Abs. 4 VTV;
+
+4. für Angestellte im Sinne des § 3 Abs. 1 Nr. 2 ab 1. Januar 2016 25,00 €;
+
+5. für Auszubildende ab 1. Januar 2016 20,00 €.
+
+(2) Die Beitragszusage für die in Abs. 1 Nrn. 1 und 2 genannten Arbeitnehmer ändert sich, wenn und soweit die Anteile des Beitragsaufkommens für die Finanzierung der Tarifrente Bau nach § 20 Abs. 4 neu festgelegt werden.
+
+§ 8
+
+Leistungshöhe
+
+(1) Für jeden monatlichen Beitrag wird entsprechend dem Geschäftsplan ein Versorgungsbaustein erworben. Aus den während der Anwartschaftsphase von der ZVK-Bau erzielten Überschüssen werden zusätzliche Versorgungsbausteine gebildet.
+
+(2) Die Altersrente wird aus der Summe der bis zum Eintritt des Versicherungsfalles angesammelten Versorgungsbausteine berechnet.
+
+(3) Die Erwerbsminderungs- und die Unfallrente werden aus der Summe der bis zum Eintritt des Versicherungsfalles angesammelten Versorgungbausteine zuzüglich derjenigen Versorgungsbausteine berechnet, die aus dem durchschnittlichen monatlichen Beitrag der letzten 36 Monate vor Eintritt des Versicherungsfalles bis zur Vollendung des 62. Lebensjahres des Arbeitnehmers ermittelt werden. Zeiten des Bezuges von Kranken- oder Verletztengeld bleiben mit der Folge unberücksichtigt, dass der Beginn des 36-Monatszeitraums entsprechend vorverlegt wird.
+
+(4) Die Mindestleistung entspricht der Summe der gezahlten monatlichen Beiträge im Sinne des § 7 abzüglich der für den biometrischen Risikoausgleich erforderlichen Beitragsanteile.
+
+(5) Für diejenigen Monate, für die die geschuldeten Beiträge nicht oder nicht vollständig gezahlt und von der ZVK-Bau nicht beigetrieben werden können, werden dem Arbeitnehmer bei nachgewiesener Insolvenz des Arbeitgebers bis zu drei Versorgungsbausteine gutgeschrieben.
+
+(6) Die laufenden Renten werden jährlich in Abhängigkeit vom Bilanzergebnis der ZVK-Bau sowie dem Risikoverlauf entsprechend dem Geschäftsplan angepasst.
+
+§ 9
+
+Unverfallbarkeit
+
+Scheidet ein Arbeitnehmer vor Eintritt des Versicherungsfalles aus dem Geltungsbereich dieses Tarifvertrages aus, so behält er seine Anwartschaft auf die Tarifrente Bau in der nach § 2 Abs. 5 b BetrAVG zu errechnenden Höhe, ohne dass die gesetzlichen Unverfallbarkeitsvoraussetzungen erfüllt sein müssen (sofortige Unverfallbarkeit).
+
+§ 10
+
+Todesfallleistungen
+
+(1) Verstirbt der Arbeitnehmer vor Eintritt des Versicherungsfalles, zahlt die ZVK-Bau die für die Tarifrente Bau gezahlten Beiträge bis zu der niedrigeren der sich aus dem Steuer- und Aufsichtsrecht ergebenden Höchstgrenzen als Einmalbetrag an die Hinterbliebenen aus.
+
+(2) Verstirbt der Arbeitnehmer innerhalb von 60 Monaten nach Eintritt des Versicherungsfalles, erhalten die Hinterbliebenen die Leistung in unveränderter Höhe weiter, bis unter Berücksichtigung der bereits gewährten Leistungen insgesamt 60 Monatsrenten gewährt wurden.
+
+(3) Anspruchsberechtigt ist die Witwe oder der Lebenspartner des Verstorbenen bzw. der Witwer oder die Lebenspartnerin der Verstorbenen. Hinterlässt der bzw. die Verstorbene nur Waisen, so sind die waisenrentenberechtigten Kinder des bzw. der Verstorbenen anspruchsberechtigt. Mehrere anspruchsberechtigte Waisen erhalten die Leistung zu gleichen Teilen.
+
+Abschnitt III
+
+Rentenbeihilfe
+
+§ 11
+
+Leistungen
+
+(1) Die ZVK-Bau gewährt folgende Leistungen:
+
+a) Beihilfe zur gesetzlichen Altersrente;
+
+b) Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung;
+
+c) Beihilfe zur Rente aus der gesetzlichen Unfallversicherung, wenn eine Minderung der Erwerbsfähigkeit von mindestens 50 v. H. vorliegt.
+
+(2) In Fällen, in denen ein gesetzlicher Rentenversicherungsträger eine Befreiung von der Versicherungspflicht anerkannt hat, stehen Versorgungsleistungen oder der Eintritt des Versicherungsfalles aufgrund einer die Befreiung begründenden Versorgung oder Versicherung den in Abs. 1 genannten Renten gleich. Die Leistungspflicht entsteht jedoch frühestens, wenn der von der Versicherungspflicht befreite Arbeitnehmer einen Tatbestand erfüllt, der ohne die Befreiung gegenüber dem gesetzlichen Rentenversicherungsträger einen Rentenanspruch nach Abs. 1 begründen würde.
+
+(3) Die Gewährung von Beihilfen zu Renten, die aufgrund der gesetzlichen Sonderregelung für Bergleute gezahlt werden, ist ausgeschlossen.
+
+§ 12
+
+Leistungsvoraussetzungen
+
+(1) Eine Leistungspflicht der ZVK-Bau tritt ein (Versicherungsfall), wenn ein versicherter Arbeitnehmer
+
+a) einen Tatbestand erfüllt, der einen gesetzlichen Rentenanspruch (§ 11 Abs. 1) begründet, und
+
+b) die allgemeine sowie die besondere Wartezeit erfüllt ist oder die Voraussetzungen der Unverfallbarkeit der Anwartschaft gegeben sind.
+
+Die Wartezeit ist nicht erforderlich, wenn der Versicherungsfall auf einen Arbeitsunfall oder eine Berufskrankheit zurückzuführen ist, der Versicherte den Unfall oder die Berufskrankheit während des Bestehens eines Arbeitsverhältnisses zu einem Betrieb im Sinne des § 1 Abs. 2 erlitten bzw. sich zugezogen hat und der zuständige gesetzliche Unfallversicherungsträger den Unfall bzw. die Berufskrankheit anerkannt hat.
+
+Eine Leistungspflicht der ZVK-Bau tritt auch dann ein, wenn der Versicherte vor Eintritt des Versicherungsfalls aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau ausgeschieden ist und innerhalb von zwölf Monaten nach seinem Ausscheiden die Voraussetzungen des Satzes 1 erfüllt sind.
+
+(2) Die allgemeine Wartezeit beträgt 220 Monate. Als allgemeine Wartezeit gelten
+
+a) Zeiten einer Tätigkeit als gewerblicher Arbeitnehmer oder als Angestellter in einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau mit Sitz im Gebiet der Bundesrepublik Deutschland mit Ausnahme der Länder Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen sowie des Ostteils des Landes Berlin;
+
+b) Zeiten eines Ausbildungsverhältnisses im Sinne des § 1 Abs. 3 Satz 1 BBTV;
+
+c) Zeiten der Tätigkeit in einem Betrieb nach § 1 Abs. 2, für welche ein Weiterversicherungsvertrag nach Maßgabe der Satzung der ZVK-Bau abgeschlossen wurde;
+
+d) Zeiten der gesetzlichen Dienstpflicht im Sinne des § 9 Abs. 2 VTV;
+
+e) Zeiten eines Ausbildungsverhältnisses und Tätigkeitszeiten in Betrieben, die vom Geltungsbereich der Tarifverträge über die Zusatzversorgung im Dachdeckerhandwerk, im Maler- und Lackiererhandwerk, im Gerüstbaugewerbe, in der Steine- und Erden-Industrie und im Betonsteinhandwerk in Bayern sowie im Steinmetz- und Steinbildhauerhandwerk erfasst werden, bis zu einer Dauer von 180 Monaten, sofern sie nach diesen Tarifverträgen als Wartezeiten gelten und eine Wartezeit nach Buchst. a) bis d) von mindestens 60 Monaten erfüllt ist.
+
+Soweit eine tarifvertragliche Beitragspflicht gegenüber der ZVK-Bau besteht, gelten Tätigkeitszeiten nur dann als Wartezeiten, wenn der Arbeitgeber die entsprechenden Beiträge entrichtet oder im Falle der gesetzlichen Dienstpflicht des Arbeitnehmers seine Verpflichtung zur Beitragszahlung durch Abtretung seines Erstattungsanspruches nach § 14a ArbPlSchG erfüllt hat.
+
+(3) Von der allgemeinen Wartezeit müssen wenigstens 60 Monate innerhalb der letzten neun Jahre vor dem Zeitpunkt liegen, zu dem der Tatbestand des Abs. 1 Buchst. a) oder die Bau- bzw. Fachuntauglichkeit eingetreten ist (besondere Wartezeit). Versicherte, die über diesen Zeitpunkt hinaus tätig sind, erfüllen die besondere Wartezeit auch durch Tätigkeitszeiten nach diesem Zeitpunkt. Auf die besondere Wartezeit sowie auf die Wartezeit von 60 Monaten nach Abs. 2 Buchst. e) werden Zeiten der krankheitsbedingten Arbeitsunfähigkeit, der Arbeitslosigkeit oder der baufachbezogenen Berufsförderung zur Vermeidung von Arbeitslosigkeit nach dem SGB III bis zu insgesamt 30 Monaten angerechnet.
+
+(4) Der Versicherte verliert seine erworbenen Anwartschaften im Falle des Ausscheidens aus einem Betrieb im Sinne des § 1 Abs. 2 sowie § 2 Teil II Nr. 2 der Satzung der ZVK-Bau wegen Bau- bzw. Fachuntauglichkeit nicht.
+
+§ 13
+
+Leistungshöhe
+
+(1) Die Beihilfe zur gesetzlichen Altersrente beträgt nach Erfüllung der allgemeinen Wartezeit (§ 12 Abs. 2) monatlich 59,90 €, wenn der Versicherte bei Eintritt des Versicherungsfalles das 65. Lebensjahr vollendet hat. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 72,15 €, 330 Monaten auf monatlich 80,40 €, 440 Monaten auf monatlich 88,70 €.
+
+(2) Tritt der Versicherungsfall vor Vollendung des 65. Lebensjahres des Versicherten ein, so vermindert sich die Beihilfe nach Abs. 1 bei Eintritt des Versicherungsfalles nach Vollendung des 64. Lebensjahres um monatlich 1,60 €, nach Vollendung des 63. Lebensjahres um monatlich 3,20 €, nach Vollendung des 62. Lebensjahres um monatlich 4,80 €, nach Vollendung des 61. Lebensjahres um monatlich 6,40 €, nach Vollendung des 60. Lebensjahres um monatlich 8,00 €.
+
+(3) Tritt der Versicherungsfall nach Vollendung des 65. Lebensjahres ein, so erhöht sich die Beihilfe nach Abs. 1 für jedes weitere volle Beschäftigungsjahr in Betrieben im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau um monatlich 3,30 €.
+
+(4) Die Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach Erfüllung der allgemeinen Wartezeit monatlich 51,90 €, wenn der Versicherungsfall vor Vollendung des 60. Lebensjahres eintritt. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 64,15 €, 330 Monaten auf monatlich 72,40 €, 440 Monaten auf monatlich 80,70 €.
+
+Tritt der Versicherungsfall nach Vollendung des 60. Lebensjahres ein, richtet sich die Höhe der Beihilfe nach Abs. 1 und 2.
+
+In den Fällen des § 12 Abs. 1 Satz 2 entfällt die Voraussetzung der allgemeinen Wartezeit.
+
+(5) In den Fällen des § 12 Abs. 2 Buchst. e) werden Leistungen der dort genannten Zusatzversorgungskassen auf die Leistungen der ZVK-Bau angerechnet.
+
+(6) Die vorstehenden Absätze finden auch in den Fällen des § 12 Abs. 1 Satz 3 Anwendung.
+
+(7) Für Versicherungsfälle, die vor dem 1. Januar 2003 eingetreten sind, ergeben sich die Beihilfen zur Altersrente, zur Berufs- oder Erwerbsunfähigkeitsrente und zur Rente aus der gesetzlichen Unfallversicherung aus dem Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 und dem Tarifvertrag über eine Ergänzungsbeihilfe für langjährige Zugehörigkeit zum Baugewerbe (TVE) vom 30. September 1998 in der Fassung vom 14. Dezember 2001 mit der Maßgabe, dass diese Beihilfen für Rentenbezugszeiten bis zum 31. Dezember 2002 in voller Höhe gezahlt und für Rentenbezugszeiten ab 1. Januar 2003 um 5 v. H. durch entsprechende Kürzung der Ergänzungsbeihilfen vermindert werden.
+
+§ 14
+
+Unverfallbarkeit
+
+(1) Scheidet ein Versicherter vor Eintritt des Versicherungsfalles nach § 12 Abs. 1 Buchst. a) aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau aus, so bleiben ihm die Anwartschaften auf den unverfallbaren Teil der Beihilfen erhalten, wenn der Versicherte bei seinem Ausscheiden
+
+a) das 21. Lebensjahr vollendet hat und
+
+b) mindestens drei Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden hat.
+
+(2) Der unverfallbare Teil der Beihilfen zur gesetzlichen Altersrente, zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach einer Wartezeit (§ 12 Abs. 2) von 36 Monaten 10 v. H., 120 Monaten 17 v. H., 180 Monaten 20 v. H., 240 Monaten 50 v. H., 360 Monaten 80 v. H. der Beihilfen nach § 13. Für die Berechnung des unverfallbaren Teils der Beihilfen nach einer Wartezeit von weniger als 220 Monaten sind die Beihilfen des § 13 nach Erfüllung der allgemeinen Wartezeit zugrunde zu legen.
+
+§ 15
+
+Sicherung der Ansprüche
+
+Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge durch die ZVK-Bau nicht beigetrieben werden können.
+
+§ 16
+
+Finanzierung der Leistungen
+
+Die Teilleistungen
+
+a) der Beihilfen nach § 13 Abs. 1 bis 4 nach Erfüllung einer Wartezeit von 220 Monaten in Höhe von 11,61 €,
+
+b) des nach § 14 Abs. 1 und 2 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von
+
+36 Monaten in Höhe von 1,16 €, 120 Monaten in Höhe von 1,97 €, 180 Monaten in Höhe von 2,32 €, 240 Monaten in Höhe von 5,81 €, 360 Monaten in Höhe von 9,29 €
+
+werden aufgrund eines Beschlusses der Hauptversammlung unmittelbar aus der Rückstellung für Beitragsrückerstattung finanziert.
+
+§ 17
+
+Überschussverwendung
+
+(1) Die erzielten Überschüsse der ZVK-Bau werden nach Auffüllung oder Wiederauffüllung der Verlustrücklage der Rückstellung für Beitragsrückerstattung zugewiesen.
+
+(2) Soweit die Rückstellung für Beitragsrückerstattung nicht zur Sicherung der Solvabilität oder zur Finanzierung der Teilleistungen nach § 16 benötigt wird, wird sie zum Aufbau eines Kapitalstocks mit dem Ziel verwendet, die bisher im Umlageverfahren finanzierten Teile der Beihilfe in ein Anwartschaftsdeckungsverfahren zu überführen. Ist dieses Ziel erreicht, werden diese Mittel zur weiteren Ausfinanzierung der Rentenbeihilfe herangezogen.
+
+Abschnitt IV
+
+Übergangsregelungen
+
+§ 18
+
+Unverfallbarkeit
+
+Die in § 3 Abs. 1 Nr. 1 Buchst. b genannten Arbeitnehmer haben Anspruch auf den unverfallbaren Teil der Rentenbeihilfe, wenn sie am Stichtag das 25. Lebensjahr vollendet und mindestens fünf Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden haben. Die Höhe der Anwartschaft ergibt sich aus § 14 Abs. 2.
+
+§ 19
+
+Günstigkeitsvergleich
+
+Die nach § 11 Abs. 1 zu gewährenden Leistungen der in § 3 Abs. 1 Nr. 1 Buchst. b genannten Arbeitnehmer, die am Stichtag eine Anwartschaft auf einen unverfallbaren Teil der Rentenbeihilfe nach § 18 hatten, setzen sich aus dem unverfallbaren Teil der Rentenbeihilfe und der nach dem Stichtag erworbenen Tarifrente Bau zusammen, entsprechen aber mindestens der Höhe der Rentenbeihilfe, die sich nach Abschnitt III zum Zeitpunkt des Eintritts des Versicherungsfalles ergeben hätte.
+
+Abschnitt V
+
+Finanzierung
+
+§ 20
+
+Beiträge
+
+(1) Zur Finanzierung der Altersversorgungsleistungen nach den Abschnitten II bis IV wird ein Beitrag erhoben, dessen Höhe für das Baugewerbe und für das Berliner Betonsteingewerbe jeweils in gesonderten Tarifverträgen (Verfahrenstarifverträge) festgelegt wird.
+
+(2) Das von den in § 3 Abs. 1 Nr. 1 genannten Betrieben aufgebrachte Beitragsaufkommen wird wie folgt verwendet:
+
+– für die dort genannten Arbeitnehmer anteilig zur Finanzierung der Tarifrente Bau und der Rentenbeihilfe,
+
+– für die Arbeitnehmer, die am Stichtag das 50. Lebensjahr bereits vollendet haben, ausschließlich zur Finanzierung der Rentenbeihilfe,
+
+– für die Auszubildenden ausschließlich zur Finanzierung der Tarifrente Bau.
+
+(3) Das von den in § 3 Abs. 1 Nr. 2 genannten Betrieben aufgebrachte Beitragsaufkommen wird ausschließlich zur Finanzierung der Tarifrente Bau verwendet.
+
+(4) Soweit höhere oder niedrigere Beitragsanteile zur Finanzierung der Rentenbeihilfe benötigt werden, kann durch Beschluss der Hauptversammlung der ZVK-Bau mit Zustimmung der Bundesanstalt für Finanzdienstleistungsaufsicht der Beitragsanteil für die Tarifrente Bau abweichend von § 7 neu festgelegt werden.
+
+(5) Der Arbeitgeber hat dem Arbeitnehmer die an die ZVK-Bau abgeführten Beiträge in der Lohn- bzw. Gehaltsabrechnung zu bescheinigen.
+
+(6) Die ZVK-Bau hat einen unmittelbaren Beitragsanspruch gegenüber dem Arbeitgeber. Das Verfahren wird in Verfahrenstarifverträgen geregelt.
+
+Abschnitt VI
+
+Gemeinsame Bestimmungen
+
+§ 21
+
+Leistungsgewährung
+
+(1) Die Gewährung der Leistungen der ZVK-Bau erfolgt nur auf Antrag und nach Einreichung der für die Antragsbearbeitung erforderlichen Nachweise. Für den Antrag ist das von der ZVK-Bau zur Verfügung gestellte Formular zu verwenden.
+
+(2) Die Leistungen der Tarifrente Bau einschließlich der Leistungen nach Abschnitt IV werden von dem Monat an, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendermonats, in dem die Leistungsvoraussetzungen entfallen, monatlich gewährt.
+
+(3) Die Leistungen der Rentenbeihilfe werden von dem Monat an, in dem der Versicherungsfall eingetreten ist, bis zum Ablauf des Kalendervierteljahres, in dem die Leistungsvoraussetzungen entfallen, für jeweils drei Monate im Voraus gewährt.
+
+(4) Die ZVK-Bau ist zur einmaligen Abfindung von unverfallbaren Teilen der Leistungen, die monatlich 25,00 € nicht übersteigen, berechtigt.
+
+(5) Zu Unrecht gewährte Leistungen können von der ZVK-Bau zurückgefordert werden.
+
+§ 22
+
+Nachweise
+
+(1) Dem Antrag auf Gewährung der Leistungen sind folgende Nachweise beizufügen:
+
+a) Wartezeitennachweis,
+
+b) Rentenbescheid des jeweiligen Versicherungsträgers, aus dem hervorgeht, von welchem Zeitpunkt an der Arbeitnehmer Anspruch auf die gesetzliche Leistung hat,
+
+c) für Todesfallleistungen die Sterbeurkunde des Verstorbenen,
+
+d) im Falle der Befreiung von der gesetzlichen Rentenversicherungspflicht die Befreiungsbescheinigung und der Versicherungsschein bzw. der Bescheid über den Versorgungsbezug.
+
+(2) Beantragt der Arbeitnehmer eine Wartezeitanrechnung nach § 12 Abs. 2 Buchst. e), so hat er einen Bescheid der betreffenden Zusatzversorgungskasse über die Festsetzung oder Ablehnung von Leistungen und über die dort anerkannte Wartezeit vorzulegen.
+
+(3) Beantragt der Arbeitnehmer eine Aufrechterhaltung der Anwartschaften nach § 12 Abs. 4, so hat er eine Bescheinigung eines Amtsarztes über seine Bau- bzw. Fachuntauglichkeit vorzulegen. Bei Arbeitnehmern, die bei Eintritt der Bau- bzw. Fachuntauglichkeit das 60. Lebensjahr vollendet haben, genügt eine Bescheinigung des behandelnden Arztes. Die ZVK-Bau kann von dem Arbeitnehmer weitere Nachweise auf ihre Kosten verlangen.
+
+(4) Jeder Empfänger einer Leistung wegen Erwerbsminderung hat im jeweils ersten Kalendervierteljahr einen Nachweis des Fortbestehens seiner Erwerbsminderung durch Vorlage der entsprechenden Unterlagen aus der Renten- oder Unfallversicherung zu erbringen. Ist der Leistungsberechtigte durch einen gesetzlichen Rentenversicherungsträger von der Versicherungspflicht befreit worden, ist der Nachweis über das Fortbestehen der Erwerbsminderung durch das Zeugnis eines Amtsarztes zu führen.
+
+(5) Jeder Leistungsberechtigte hat im jeweils dritten Kalendervierteljahr einen Lebensnachweis zu erbringen.
+
+(6) Werden die Nachweise innerhalb einer von der ZVK-Bau gesetzten Frist nicht oder nicht vollständig erbracht, so ruht die Leistung, ohne dass eine Nachzahlung erfolgt. Die ZVK-Bau kann bei Vorliegen besonderer Umstände eine Nachzahlung ganz oder teilweise gewähren.
+
+(7) Ereignisse, die sich auf die Gewährung oder Bemessung der Leistungen auswirken, sind der ZVK-Bau unverzüglich anzuzeigen.
+
+§ 23
+
+Verfügungsverbot
+
+Die Leistungsansprüche sind nicht vererblich und dürfen nicht übertragen, beliehen, veräußert, abgetreten oder verpfändet werden. Die Inanspruchnahme eines Rückkaufwertes ist ausgeschlossen.
+
+§ 24
+
+Verjährung
+
+Die Leistungsansprüche verjähren in fünf Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem die Leistung verlangt werden konnte.
+
+Abschnitt VII
+
+Schlussbestimmungen
+
+§ 25
+
+Erfüllungsort und Gerichtsstand
+
+(1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ZVK-Bau ist Wiesbaden.
+
+(2) Abweichend von Abs. 1 ist Berlin Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber mit Betriebssitz in den Ländern Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen.
+
+§ 26
+
+Verhältnis zu betrieblichen Altersversorgungszusagen
+
+Die Leistungen der ZVK-Bau können auf Leistungen aus betrieblichen Altersversorgungszusagen angerechnet werden.
+
+§ 27
+
+Betriebsrentengesetz
+
+Die §§ 1a, 2 bis 5, 16, 18a Satz 1, 27 und 28 BetrAVG finden keine Anwendung.
+
+§ 28
+
+Allgemeinverbindlicherklärung
+
+Die Tarifvertragsparteien verpflichten sich, gemeinsam die Allgemeinverbindlicherklärung dieses Tarifvertrages zu beantragen.
+
+§ 29
+
+Inkrafttreten und Laufdauer
+
+(1) Dieser Tarifvertrag tritt am 1. Januar 2016 in Kraft. Mit Inkrafttreten dieses Tarifvertrages tritt der Tarifvertrag über Rentenbeihilfen im Baugewerbe vom 31. Oktober 2002 in der Fassung vom 5. Dezember 2007 ohne Nachwirkung außer Kraft.
+
+(2) Ist die Allgemeinverbindlicherklärung nicht bis zum 30. Dezember 2015 bekanntgegeben worden, kann dieser Tarifvertrag ohne Einhaltung einer Frist schriftlich am 31. Dezember 2015 gekündigt werden.
+
+(3) Im Übrigen kann dieser Tarifvertrag mit einer Frist von sechs Monaten zum Jahresende, erstmals zum 31. Dezember 2020 gekündigt werden.
+
+### Anlage 10 — (zu § 2 Absatz 3) Tarifvertrag über Rentenbeihilfen im Baugewerbe (TVR) vom 31. Oktober 2002, zuletzt geändert durch Tarifvertrag vom 5. Dezember 2007
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 85 - 90)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -2301,7 +3929,15 @@ Betriebe, die unter den betrieblichen Geltungsbereich des Tarifvertrages über d
 
 Arbeitnehmer, die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch (SGB VI) versicherungspflichtige Tätigkeit ausüben. Ausgenommen sind die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+§ 2
+
+Zusatzversorgungskasse des Baugewerbes
+
 Die Finanzierung und die Gewährung von Rentenbeihilfen an ehemalige Arbeitnehmer des Baugewerbes und deren Hinterbliebene erfolgt über die Zusatzversorgungskasse des Baugewerbes (ZVK-Bau) als gemeinsame Einrichtung der Tarifvertragsparteien.
+
+§ 3
+
+Leistungen
 
 (1) Die ZVK-Bau gewährt folgende Leistungen:
 
@@ -2316,6 +3952,10 @@ d) Beihilfe zur gesetzlichen Hinterbliebenenrente (Hinterbliebenengeld).
 (2) In Fällen, in denen ein gesetzlicher Rentenversicherungsträger eine Befreiung von der Versicherungspflicht anerkannt hat, stehen Versorgungsleistungen oder der Eintritt des Versicherungsfalles aufgrund einer die Befreiung begründenden Versorgung oder Versicherung den in Abs. 1 genannten Renten gleich. Die Leistungspflicht entsteht jedoch frühestens, wenn der von der Versicherungspflicht befreite Arbeitnehmer einen Tatbestand erfüllt, der ohne die Befreiung gegenüber dem gesetzlichen Rentenversicherungsträger einen Rentenanspruch nach Abs. 1 begründen würde.
 
 (3) Die Gewährung von Beihilfen zu Renten, die aufgrund der gesetzlichen Sonderregelung für Bergleute gezahlt werden, ist ausgeschlossen.
+
+§ 4
+
+Leistungsvoraussetzungen
 
 (1) Eine Leistungspflicht der ZVK-Bau tritt ein (Versicherungsfall), wenn ein versicherter Arbeitnehmer
 
@@ -2347,7 +3987,17 @@ Soweit eine tarifvertragliche Beitragspflicht gegenüber der ZVK-Bau besteht, ge
 
 (4) Der Versicherte verliert seine erworbenen Anwartschaften im Falle des Ausscheidens aus einem Betrieb im Sinne des § 1 Abs. 2 sowie § 2 Teil II Nr. 2 der Satzung der ZVK-Bau wegen Bau- bzw. Fachuntauglichkeit nicht.
 
+§ 5
+
+Leistungshöhe
+
+(1) Die Beihilfe zur gesetzlichen Altersrente beträgt nach Erfüllung der allgemeinen Wartezeit (§ 4 Abs. 2) monatlich 59,90 Euro, wenn der Versicherte bei Eintritt des Versicherungsfalles das 65. Lebensjahr vollendet hat. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 72,15 Euro, 330 Monaten auf monatlich 80,40 Euro, 440 Monaten auf monatlich 88,70 Euro.
+
+(2) Tritt der Versicherungsfall vor Vollendung des 65. Lebensjahres des Versicherten ein, so vermindert sich die Beihilfe nach Abs. 1 bei Eintritt des Versicherungsfalles nach Vollendung des 64. Lebensjahres um monatlich 1,60 Euro, nach Vollendung des 63. Lebensjahres um monatlich 3,20 Euro, nach Vollendung des 62. Lebensjahres um monatlich 4,80 Euro, nach Vollendung des 61. Lebensjahres um monatlich 6,40 Euro, nach Vollendung des 60. Lebensjahres um monatlich 8,00 Euro.
+
 (3) Tritt der Versicherungsfall nach Vollendung des 65. Lebensjahres ein, so erhöht sich die Beihilfe nach Abs. 1 für jedes weitere volle Beschäftigungsjahr in Betrieben im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau um monatlich 3,30 Euro.
+
+(4) Die Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach Erfüllung der allgemeinen Wartezeit monatlich 51,90 Euro, wenn der Versicherungsfall vor Vollendung des 60. Lebensjahres eintritt. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 64,15 Euro, 330 Monaten auf monatlich 72,40 Euro, 440 Monaten auf monatlich 80,70 Euro.
 
 Tritt der Versicherungsfall nach Vollendung des 60. Lebensjahres ein, richtet sich die Höhe der Beihilfe nach Abs. 1 und 2.
 
@@ -2357,9 +4007,17 @@ In den Fällen des § 4 Abs. 1 Satz 2 entfällt die Voraussetzung der allgemeine
 
 (6) Die vorstehenden Absätze finden auch in den Fällen des § 4 Abs. 1 Satz 3 Anwendung.
 
+§ 6
+
+Hinterbliebenengeld
+
 (1) Hinterbliebene haben Anspruch auf eine Einmalzahlung in Höhe von 920,35 Euro als Hinterbliebenengeld. Für diesen Anspruch gelten § 4 Abs. 1 und § 3 Abs. 2 entsprechend.
 
 (2) Anspruchsberechtigt ist die Witwe bzw. der Witwer des Versicherten. Hinterlässt der Versicherte nur Waisen, so sind die minderjährigen Kinder des Versicherten anspruchsberechtigt, wobei das Hinterbliebenengeld an den gesetzlichen Vertreter auszuzahlen ist. Mehrere anspruchsberechtigte Waisen erhalten das Hinterbliebenengeld anteilig.
+
+§ 7
+
+Unverfallbarkeit
 
 (1) Scheidet ein Versicherter vor Eintritt des Versicherungsfalles nach § 4 Abs. 1 Buchst. a) aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau aus, so bleiben ihm bzw. seinen Hinterbliebenen die Anwartschaften auf den unverfallbaren Teil der Beihilfen erhalten, wenn der Versicherte bei seinem Ausscheiden
 
@@ -2367,7 +4025,15 @@ a) das 30. Lebensjahr vollendet hat und
 
 b) mindestens fünf Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden hat.
 
+(2) Der unverfallbare Teil der Beihilfen zur gesetzlichen Altersrente, zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach einer Wartezeit (§ 4 Abs. 2) von 60 Monaten 10 v. H., 120 Monaten 17 v. H., 180 Monaten 20 v. H., 240 Monaten 50 v. H., 360 Monaten 80 v. H. der Beihilfen nach § 5. Für die Berechnung des unverfallbaren Teils der Beihilfen nach einer Wartezeit von weniger als 220 Monaten sind die Beihilfen des § 5 nach Erfüllung der allgemeinen Wartezeit zugrunde zu legen.
+
+(3) Der unverfallbare Teil des Hinterbliebenengeldes beträgt nach einer Wartezeit (§ 4 Abs. 2) von 60 Monaten 92,05 Euro, 120 Monaten 184,05 Euro, 240 Monaten 460,15 Euro, 360 Monaten 736,25 Euro.
+
 § 6 Abs. 2 findet Anwendung.
+
+§ 8
+
+Leistungsgewährung
 
 (1) Die Gewährung von Leistungen der ZVK-Bau erfolgt nur auf Antrag und nach Einreichung der für die Antragsbearbeitung erforderlichen Nachweise. Für den Antrag ist das von der ZVK-Bau zur Verfügung gestellte Formular zu verwenden.
 
@@ -2379,11 +4045,21 @@ b) mindestens fünf Jahre in einem Arbeitsverhältnis zu ein und demselben Arbei
 
 (5) Zu Unrecht gewährte Leistungen können von der ZVK-Bau zurückgefordert werden.
 
+§ 9
+
+Nachweise
+
 (1) Dem Antrag auf Gewährung von Beihilfen sind Nachweise über die Erfüllung der Wartezeiten beizufügen. Ferner sind beizufügen:
 
 a) für die Beihilfe zur gesetzlichen Altersrente und für die Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung der jeweilige Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, von welchem Zeitpunkt an der Versicherte Anspruch auf die gesetzliche Rente hat;
 
-b) für das Hinterbliebenengeldaa)die Sterbeurkunde für den Versicherten;bb)der Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, ab welchem Zeitpunkt Anspruch auf eine gesetzliche Rente besteht;cc)die weiteren zum Nachweis der Anspruchsberechtigung nach § 6 Abs. 2 notwendigen Bescheinigungen. die Sterbeurkunde für den Versicherten; der Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, ab welchem Zeitpunkt Anspruch auf eine gesetzliche Rente besteht; die weiteren zum Nachweis der Anspruchsberechtigung nach § 6 Abs. 2 notwendigen Bescheinigungen.
+b) für das Hinterbliebenengeld
+
+aa) die Sterbeurkunde für den Versicherten;
+
+bb) der Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, ab welchem Zeitpunkt Anspruch auf eine gesetzliche Rente besteht;
+
+cc) die weiteren zum Nachweis der Anspruchsberechtigung nach § 6 Abs. 2 notwendigen Bescheinigungen.
 
 Die ZVK-Bau kann auf die Vorlage des Bescheides über eine Witwen- oder Witwerrente verzichten, wenn der Verstorbene bis zum Zeitpunkt des Todes eine Beihilfe nach § 3 Abs. 1 Buchst. a), b) oder c) bezogen hat.
 
@@ -2401,11 +4077,27 @@ Die ZVK-Bau kann auf die Vorlage des Bescheides über eine Witwen- oder Witwerre
 
 (8) Ereignisse, die auf die Gewährung oder die Bemessung der Beihilfen von Einfluss sind, sind der ZVK-Bau unverzüglich anzuzeigen.
 
+§ 10
+
+Verpfändung und Abtretung
+
 Ansprüche auf Beihilfen können weder verpfändet noch abgetreten werden.
+
+§ 11
+
+Verjährung
 
 Ansprüche auf Beihilfen verjähren in fünf Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem die Leistung verlangt werden konnte.
 
+§ 12
+
+Sicherung der Ansprüche
+
 Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge durch die ZVK-Bau nicht beigetrieben werden können.
+
+§ 13
+
+Erhebung von Beiträgen
 
 (1) Der Arbeitgeber hat für jede Stunde, für die ein Lohnanspruch des gewerblichen Arbeitnehmers besteht, einen Betrag von 0,367 Euro für die Kalendermonate ab Januar 2008 und von 0,407 Euro für die Kalendermonate ab Januar 2009 (Beitrag) an die ZVK-Bau abzuführen.
 
@@ -2417,29 +4109,67 @@ Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge
 
 (5) Die ZVK-Bau hat einen unmittelbaren Beitragsanspruch gegenüber dem Arbeitgeber. Das Verfahren wird in besonderen Tarifverträgen geregelt.
 
+§ 14
+
+Finanzierung der Leistungen
+
 Die Teilleistungen
 
 a) der Beihilfen nach § 5 Abs. 1 bis 4 nach Erfüllung einer Wartezeit von 220 Monaten in Höhe von 11,61 Euro,
 
-b) des nach § 7 Abs. 1 bis 3 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von 60 Monaten in Höhe von 1,16 Euro, 120 Monaten in Höhe von 1,97 Euro, 180 Monaten in Höhe von 2,32 Euro, 240 Monaten in Höhe von 5,81 Euro, 360 Monaten in Höhe von 9,29 Euro werden aufgrund eines Beschlusses der Mitglieder- bzw. Hauptversammlung unmittelbar aus der Rückstellung für Beitragsrückerstattung finanziert.
+b) des nach § 7 Abs. 1 bis 3 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von
+
+60 Monaten in Höhe von 1,16 Euro, 120 Monaten in Höhe von 1,97 Euro, 180 Monaten in Höhe von 2,32 Euro, 240 Monaten in Höhe von 5,81 Euro, 360 Monaten in Höhe von 9,29 Euro
+
+werden aufgrund eines Beschlusses der Mitglieder- bzw. Hauptversammlung unmittelbar aus der Rückstellung für Beitragsrückerstattung finanziert.
+
+§ 15
+
+Verwendung von Überschüssen
 
 (1) Die erzielten Überschüsse der ZVK-Bau werden nach Auffüllung oder Wiederauffüllung der Verlustrücklage der Rückstellung für Beitragsrückerstattung zugewiesen.
 
 (2) Soweit die Rückstellung für Beitragsrückerstattung nicht zur Finanzierung der Teilleistungen nach § 14 benötigt wird, wird sie zum Aufbau eines Kapitalstocks mit dem Ziel verwendet, die bisher im Umlageverfahren finanzierten Teile der Beihilfe in ein Anwartschaftsdeckungsverfahren zu überführen. Ab dem Geschäftsjahr 2008 werden Bewertungsreserven, die nicht zur Sicherung der dauernden Erfüllbarkeit der bestehenden Leistungen der ZVK-Bau, zu einer ausreichenden Kapitalausstattung und für eine absehbare Verstärkung der Deckungsrückstellung benötigt werden, ebenfalls diesem Kapitalstock zugeführt. Einer Beschlussfassung der Mitglieder- bzw. Hauptversammlung bedarf es hierfür nicht.
 
+§ 16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ZVK-Bau ist Wiesbaden. Für Beitragsansprüche der ZVK-Bau und für Ansprüche auf Verzugszinsen gegen Arbeitgeber des Berliner Betonsteingewerbes ist Berlin Erfüllungsort und Gerichtsstand.
+
+§ 17
+
+Verhältnis zu betrieblichen Altersversorgungszusagen
 
 Die Leistungen der ZVK-Bau können auf Leistungen aus betrieblichen Altersversorgungszusagen angerechnet werden.
 
+§ 18
+
+Betriebsrentengesetz
+
 Die §§ 1a, 2 bis 5, 16, 18a Satz 1, 27 und 28 BetrAVG finden keine Anwendung. Für Versicherte, die vor Eintritt des Versicherungsfalles nach § 4 Abs. 1 Buchst. a) und nach dem 31.12.2002 aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau ausscheiden, gilt anstelle von § 30f BetrAVG jedoch § 7 Abs. 1. Die Inanspruchnahme eines Rückkaufwertes ist ausgeschlossen.
+
+§ 19
+
+Übergangsregelung
 
 (1) Der Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 tritt am 31. Dezember 2002 außer Kraft.
 
 (2) Für Versicherungsfälle, die vor dem 1. Januar 2003 eingetreten sind, ergeben sich die Beihilfen zur Altersrente, zur Berufs- oder Erwerbsunfähigkeitsrente und zur Rente aus der gesetzlichen Unfallversicherung aus dem Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 und dem Tarifvertrag über eine Ergänzungsbeihilfe für langjährige Zugehörigkeit zum Baugewerbe (TVE) vom 30. September 1998 in der Fassung vom 14. Dezember 2001 mit der Maßgabe, dass diese Beihilfen für Rentenbezugszeiten bis zum 31. Dezember 2002 in voller Höhe gezahlt und für Rentenbezugszeiten ab 1. Januar 2003 um 5 v. H. durch entsprechende Kürzung der Ergänzungsbeihilfen vermindert werden.
 
+§ 20
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. Januar 2003 in Kraft. Er kann mit einer Frist von sechs Monaten zum Jahresende, erstmals zum 31. Dezember 2007, gekündigt werden.
 
-### Anlage 11 — (zu § 2 Absatz 4)
+### Anlage 11 — (zu § 2 Absatz 4) Tarifvertrag über Rentenbeihilfen im Baugewerbe (TVR) vom 31. Oktober 2002
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 91 - 96)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -2453,7 +4183,15 @@ Betriebe, die unter den betrieblichen Geltungsbereich des Tarifvertrages über d
 
 Arbeitnehmer, die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch (SGB VI) versicherungspflichtige Tätigkeit ausüben. Ausgenommen sind die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+§ 2
+
+Zusatzversorgungskasse des Baugewerbes
+
 Die Finanzierung und die Gewährung von Rentenbeihilfen an ehemalige Arbeitnehmer des Baugewerbes und deren Hinterbliebene erfolgt über die Zusatzversorgungskasse des Baugewerbes (ZVK-Bau) als gemeinsame Einrichtung der Tarifvertragsparteien.
+
+§ 3
+
+Leistungen
 
 (1) Die ZVK-Bau gewährt folgende Leistungen:
 
@@ -2468,6 +4206,10 @@ d) Beihilfe zur gesetzlichen Hinterbliebenenrente (Hinterbliebenengeld).
 (2) In Fällen, in denen ein gesetzlicher Rentenversicherungsträger eine Befreiung von der Versicherungspflicht anerkannt hat, stehen Versorgungsleistungen oder der Eintritt des Versicherungsfalles aufgrund einer die Befreiung begründenden Versorgung oder Versicherung den in Abs. 1 genannten Renten gleich. Die Leistungspflicht entsteht jedoch frühestens, wenn der von der Versicherungspflicht befreite Arbeitnehmer einen Tatbestand erfüllt, der ohne die Befreiung gegenüber dem gesetzlichen Rentenversicherungsträger einen Rentenanspruch nach Abs. 1 begründen würde.
 
 (3) Die Gewährung von Beihilfen zu Renten, die aufgrund der gesetzlichen Sonderregelung für Bergleute gezahlt werden, ist ausgeschlossen.
+
+§ 4
+
+Leistungsvoraussetzungen
 
 (1) Eine Leistungspflicht der ZVK-Bau tritt ein (Versicherungsfall), wenn ein versicherter Arbeitnehmer
 
@@ -2499,7 +4241,17 @@ Soweit eine tarifvertragliche Beitragspflicht gegenüber der ZVK-Bau besteht, ge
 
 (4) Der Versicherte verliert seine erworbenen Anwartschaften im Falle des Ausscheidens aus einem Betrieb im Sinne des § 1 Abs. 2 sowie § 2 Teil II Nr. 2 der Satzung der ZVK-Bau wegen Bau- bzw. Fachuntauglichkeit nicht.
 
+§ 5
+
+Leistungshöhe
+
+(1) Die Beihilfe zur gesetzlichen Altersrente beträgt nach Erfüllung der allgemeinen Wartezeit (§ 4 Abs. 2) monatlich 59,90 Euro, wenn der Versicherte bei Eintritt des Versicherungsfalles das 65. Lebensjahr vollendet hat. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 72,15 Euro, 330 Monaten auf monatlich 80,40 Euro, 440 Monaten auf monatlich 88,70 Euro.
+
+(2) Tritt der Versicherungsfall vor Vollendung des 65. Lebensjahres des Versicherten ein, so vermindert sich die Beihilfe nach Abs. 1 bei Eintritt des Versicherungsfalles nach Vollendung des 64. Lebensjahres um monatlich 1,60 Euro, nach Vollendung des 63. Lebensjahres um monatlich 3,20 Euro, nach Vollendung des 62. Lebensjahres um monatlich 4,80 Euro, nach Vollendung des 61. Lebensjahres um monatlich 6,40 Euro, nach Vollendung des 60. Lebensjahres um monatlich 8,00 Euro.
+
 (3) Tritt der Versicherungsfall nach Vollendung des 65. Lebensjahres ein, so erhöht sich die Beihilfe nach Abs. 1 für jedes weitere volle Beschäftigungsjahr in Betrieben im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau um monatlich 3,30 Euro.
+
+(4) Die Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach Erfüllung der allgemeinen Wartezeit monatlich 51,90 Euro, wenn der Versicherungsfall vor Vollendung des 60. Lebensjahres eintritt. Sie erhöht sich nach einer Wartezeit von 240 Monaten auf monatlich 64,15 Euro, 330 Monaten auf monatlich 72,40 Euro, 440 Monaten auf monatlich 80,70 Euro.
 
 Tritt der Versicherungsfall nach Vollendung des 60. Lebensjahres ein, richtet sich die Höhe der Beihilfe nach Abs. 1 und 2.
 
@@ -2509,9 +4261,17 @@ In den Fällen des § 4 Abs. 1 Satz 2 entfällt die Voraussetzung der allgemeine
 
 (6) Die vorstehenden Absätze finden auch in den Fällen des § 4 Abs. 1 Satz 3 Anwendung.
 
+§ 6
+
+Hinterbliebenengeld
+
 (1) Hinterbliebene haben Anspruch auf eine Einmalzahlung in Höhe von 920,35 Euro als Hinterbliebenengeld. Für diesen Anspruch gelten § 4 Abs. 1 und § 3 Abs. 2 entsprechend.
 
 (2) Anspruchsberechtigt ist die Witwe bzw. der Witwer des Versicherten. Hinterlässt der Versicherte nur Waisen, so sind die minderjährigen Kinder des Versicherten anspruchsberechtigt, wobei das Hinterbliebenengeld an den gesetzlichen Vertreter auszuzahlen ist. Mehrere anspruchsberechtigte Waisen erhalten das Hinterbliebenengeld anteilig.
+
+§ 7
+
+Unverfallbarkeit
 
 (1) Scheidet ein Versicherter vor Eintritt des Versicherungsfalles nach § 4 Abs. 1 Buchst. a) aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau aus, so bleiben ihm bzw. seinen Hinterbliebenen die Anwartschaften auf den unverfallbaren Teil der Beihilfen erhalten, wenn der Versicherte bei seinem Ausscheiden
 
@@ -2519,9 +4279,19 @@ a) das 30. Lebensjahr vollendet hat und
 
 b) mindestens fünf Jahre in einem Arbeitsverhältnis zu ein und demselben Arbeitgeber gestanden hat.
 
+(2) Der unverfallbare Teil der Beihilfen zur gesetzlichen Altersrente, zur gesetzlichen Rente wegen Erwerbsminderung und zur Rente aus der gesetzlichen Unfallversicherung beträgt nach einer Wartezeit (§ 4 Abs. 2) von
+
+60 Monaten 10 v. H., 120 Monaten 17 v. H., 180 Monaten 20 v. H., 240 Monaten 50 v. H., 360 Monaten 80 v. H.
+
 der Beihilfen nach § 5. Für die Berechnung des unverfallbaren Teils der Beihilfen nach einer Wartezeit von weniger als 220 Monaten sind die Beihilfen des § 5 nach Erfüllung der allgemeinen Wartezeit zugrunde zu legen.
 
+(3) Der unverfallbare Teil des Hinterbliebenengeldes beträgt nach einer Wartezeit (§ 4 Abs. 2) von 60 Monaten 92,05 Euro, 120 Monaten 184,05 Euro, 240 Monaten 460,15 Euro, 360 Monaten 736,25 Euro.
+
 § 6 Abs. 2 findet Anwendung.
+
+§ 8
+
+Leistungsgewährung
 
 (1) Die Gewährung von Leistungen der ZVK-Bau erfolgt nur auf Antrag und nach Einreichung der für die Antragsbearbeitung erforderlichen Nachweise. Für den Antrag ist das von der ZVK-Bau zur Verfügung gestellte Formular zu verwenden.
 
@@ -2533,11 +4303,21 @@ der Beihilfen nach § 5. Für die Berechnung des unverfallbaren Teils der Beihil
 
 (5) Zu Unrecht gewährte Leistungen können von der ZVK-Bau zurückgefordert werden.
 
+§ 9
+
+Nachweise
+
 (1) Dem Antrag auf Gewährung von Beihilfen sind Nachweise über die Erfüllung der Wartezeiten beizufügen. Ferner sind beizufügen:
 
 a) für die Beihilfe zur gesetzlichen Altersrente und für die Beihilfe zur gesetzlichen Rente wegen Erwerbsminderung der jeweilige Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, von welchem Zeitpunkt an der Versicherte Anspruch auf die gesetzliche Rente hat;
 
-b) für das Hinterbliebenengeldaa)die Sterbeurkunde für den Versicherten;bb)der Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, ab welchem Zeitpunkt Anspruch auf eine gesetzliche Rente besteht;cc)die weiteren zum Nachweis der Anspruchsberechtigung nach § 6 Abs. 2 notwendigen Bescheinigungen. die Sterbeurkunde für den Versicherten; der Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, ab welchem Zeitpunkt Anspruch auf eine gesetzliche Rente besteht; die weiteren zum Nachweis der Anspruchsberechtigung nach § 6 Abs. 2 notwendigen Bescheinigungen.
+b) für das Hinterbliebenengeld
+
+aa) die Sterbeurkunde für den Versicherten;
+
+bb) der Rentenbescheid des Versicherungsträgers, aus dem hervorgeht, ab welchem Zeitpunkt Anspruch auf eine gesetzliche Rente besteht;
+
+cc) die weiteren zum Nachweis der Anspruchsberechtigung nach § 6 Abs. 2 notwendigen Bescheinigungen.
 
 Die ZVK-Bau kann auf die Vorlage des Bescheides über eine Witwen- oder Witwerrente verzichten, wenn der Verstorbene bis zum Zeitpunkt des Todes eine Beihilfe nach § 3 Abs. 1 Buchst. a), b) oder c) bezogen hat.
 
@@ -2555,11 +4335,27 @@ Die ZVK-Bau kann auf die Vorlage des Bescheides über eine Witwen- oder Witwerre
 
 (8) Ereignisse, die auf die Gewährung oder die Bemessung der Beihilfen von Einfluss sind, sind der ZVK-Bau unverzüglich anzuzeigen.
 
+§ 10
+
+Verpfändung und Abtretung
+
 Ansprüche auf Beihilfen können weder verpfändet noch abgetreten werden.
+
+§ 11
+
+Verjährung
 
 Ansprüche auf Beihilfen verjähren in fünf Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem die Leistung verlangt werden konnte.
 
+§ 12
+
+Sicherung der Ansprüche
+
 Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge durch die ZVK-Bau nicht beigetrieben werden können.
+
+§ 13
+
+Erhebung von Beiträgen
 
 (1) Der Arbeitgeber hat für jede Stunde, für die ein Lohnanspruch des gewerblichen Arbeitnehmers besteht, einen Betrag von 0,246 Euro (Beitrag) an die ZVK-Bau abzuführen.
 
@@ -2571,31 +4367,71 @@ Die Ansprüche der Versicherten bleiben auch dann unberührt, wenn die Beiträge
 
 (5) Die ZVK-Bau hat einen unmittelbaren Beitragsanspruch gegenüber dem Arbeitgeber. Das Verfahren wird in besonderen Tarifverträgen geregelt.
 
+§ 14
+
+Finanzierung der Leistungen
+
 (1) Die Teilbeträge
 
-a) der Beihilfen nach § 5 Abs. 1 bis 4 nach Erfüllung einer Wartezeit von 220 Monaten in Höhe von 11,61 Euro, 240 Monaten in Höhe von 19,89 Euro, 330 Monaten in Höhe von 25,41 Euro, 440 Monaten in Höhe von 30,93 Euro,
+a) der Beihilfen nach § 5 Abs. 1 bis 4 nach Erfüllung einer Wartezeit von
 
-b) des nach § 7 Abs. 1 bis 3 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von 60 Monaten in Höhe von 0,56 Euro, 120 Monaten in Höhe von 1,12 Euro, 180 Monaten in Höhe von 2,15 Euro, 240 Monaten in Höhe von 9,20 Euro, 330 Monaten in Höhe von 11,76 Euro, 360 Monaten in Höhe von 18,82 Euro, 440 Monaten in Höhe von 22,91 Euro
+220 Monaten in Höhe von 11,61 Euro, 240 Monaten in Höhe von 19,89 Euro, 330 Monaten in Höhe von 25,41 Euro, 440 Monaten in Höhe von 30,93 Euro,
+
+b) des nach § 7 Abs. 1 bis 3 zu zahlenden unverfallbaren Teils der Beihilfen nach Erfüllung einer Wartezeit von
+
+60 Monaten in Höhe von 0,56 Euro, 120 Monaten in Höhe von 1,12 Euro, 180 Monaten in Höhe von 2,15 Euro, 240 Monaten in Höhe von 9,20 Euro, 330 Monaten in Höhe von 11,76 Euro, 360 Monaten in Höhe von 18,82 Euro, 440 Monaten in Höhe von 22,91 Euro
+
+werden aufgrund eines Beschlusses der Mitgliederversammlung der ZVK-Bau unmittelbar aus der Rückstellung für Beitragsrückerstattung finanziert.
 
 (2) Der Beitragsanspruch nach § 13 Abs. 1 erhöht sich bis auf 0,346 Euro für jede lohnzahlungspflichtige Stunde eines gewerblichen Arbeitnehmers sowie der Beitragsanspruch nach § 13 Abs. 3 bis auf monatlich 52,00 Euro bzw. bis auf 2,60 Euro je Arbeitstag für jeden Angestellten, soweit die Rückstellung für Beitragsrückerstattung keine ausreichenden Mittel zur Finanzierung der Leistungen nach Abs. 1 enthält.
+
+§ 15
+
+Verwendung von Überschüssen
 
 (1) Die erzielten Überschüsse der ZVK-Bau werden nach Auffüllung oder Wiederauffüllung der Verlustrücklage der Rückstellung für Beitragsrückerstattung zugewiesen.
 
 (2) Soweit die Rückstellung für Beitragsrückerstattung nicht zur Finanzierung der Teilbeträge nach § 14 Abs. 1 benötigt wird, wird sie zum Aufbau eines Kapitalstockes mit dem Ziel verwendet, die bisher im Umlageverfahren finanzierten Teile der Beihilfen in ein Anwartschaftsdeckungsverfahren zu überführen; einer Beschlussfassung der Mitgliederversammlung bedarf es hierfür nicht.
 
+§16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die ZVK-Bau ist Wiesbaden. Für Beitragsansprüche der ZVK-Bau und für Ansprüche auf Verzugszinsen gegen Arbeitgeber des Berliner Betonsteingewerbes ist Berlin Erfüllungsort und Gerichtsstand.
+
+§ 17
+
+Verhältnis zu betrieblichen Altersversorgungszusagen
 
 Die Leistungen der ZVK-Bau können auf Leistungen aus betrieblichen Altersversorgungszusagen angerechnet werden.
 
+§ 18
+
+Betriebsrentengesetz
+
 Die §§ 1a, 2 bis 5, 16, 18a Satz 1, 27 und 28 BetrAVG finden keine Anwendung. Für Versicherte, die vor Eintritt des Versicherungsfalles nach § 4 Abs. 1 Buchst. a) und nach dem 31.12.2002 aus einem Betrieb im Sinne des § 1 Abs. 2 sowie des § 2 Teil II Nr. 2 der Satzung der ZVK-Bau ausscheiden, gilt anstelle von § 30f BetrAVG jedoch § 7 Abs. 1.
+
+§ 19
+
+Übergangsregelung
 
 (1) Der Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 tritt am 31. Dezember 2002 außer Kraft.
 
 (2) Für Versicherungsfälle, die vor dem 1. Januar 2003 eingetreten sind, ergeben sich die Beihilfen zur Altersrente, zur Berufs- oder Erwerbsunfähigkeitsrente und zur Rente aus der gesetzlichen Unfallversicherung aus dem Tarifvertrag über eine zusätzliche Alters- und Invalidenbeihilfe im Baugewerbe (TVA) vom 28. Februar 1979 in der Fassung vom 14. Dezember 2001 und dem Tarifvertrag über eine Ergänzungsbeihilfe für langjährige Zugehörigkeit zum Baugewerbe (TVE) vom 30. September 1998 in der Fassung vom 14. Dezember 2001 mit der Maßgabe, dass diese Beihilfen für Rentenbezugszeiten bis zum 31. Dezember 2002 in voller Höhe gezahlt und für Rentenbezugszeiten ab 1. Januar 2003 um 5 v. H. durch entsprechende Kürzung der Ergänzungsbeihilfen vermindert werden.
 
+§ 20
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. Januar 2003 in Kraft. Er kann mit einer Frist von sechs Monaten zum Jahresende, erstmals zum 31. Dezember 2007, gekündigt werden.
 
 ### Anlage 12 — (zu § 3 Absatz 1) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 10. Juni 2016
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 97 - 114)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -2759,6 +4595,10 @@ Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten
 
 […]
 
+§ 3
+
+Arbeitszeit
+
 1. Allgemeine Regelung
 
 1.1 Durchschnittliche Wochenarbeitszeit
@@ -2855,6 +4695,8 @@ Soweit bereits ein Zuschlag nach Nr. 5.12 oder Nr. 5.13 gezahlt wurde, entfällt
 
 5.2 Nachtarbeit
 
+Als Nachtarbeit im Sinne der Zuschlagsbestimmungen (Nr. 6) gilt die in der Zeit von 20.00 Uhr bis 5.00 Uhr, bei Zwei-Schichten-Arbeit die in der Zeit von 22.00 Uhr bis 6.00 Uhr, bei Drei-Schichten-Arbeit die in der Zeit der Nachtschicht geleistete Arbeit.
+
 5.3 Sonn- und Feiertagsarbeit
 
 Sonn- und Feiertagsarbeit ist die an Sonn- und Feiertagen in der Zeit von 0.00 Uhr bis 24.00 Uhr geleistete Arbeit.
@@ -2871,7 +4713,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -2880,6 +4737,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -2915,6 +4787,10 @@ Der Lohnausfall für gesetzliche Wochenfeiertage ist in voller Höhe zu vergüte
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -2932,6 +4808,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -2967,6 +4845,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -2985,43 +4865,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -3049,6 +5035,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -3066,6 +5054,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -3088,6 +5078,8 @@ Als Vorarbeiterprüfung gilt nur eine Prüfung nach der Vereinbarung über die D
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -3137,7 +5129,79 @@ Bei betrieblicher Verteilung der Arbeitszeit nach § 3 Nr. 1.4 sind dem Arbeitne
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -3150,6 +5214,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Unterkunft
 
 1. Allgemeines
 
@@ -3223,6 +5291,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -3232,6 +5309,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt (€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -3383,11 +5464,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 11
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 14
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -3395,9 +5486,19 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtw
 
 […]
 
+§ 17
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2008, schriftlich gekündigt werden.
 
-### Anlage 13 — (zu § 3 Absatz 2)
+### Anlage 13 — (zu § 3 Absatz 2) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 10. Dezember 2014
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 115 - 133)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -3561,6 +5662,10 @@ Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten
 
 […]
 
+§ 3
+
+Arbeitszeit
+
 1. Allgemeine Regelung
 
 1.1 Durchschnittliche Wochenarbeitszeit
@@ -3679,7 +5784,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -3688,6 +5808,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -3723,6 +5858,10 @@ Der Lohnausfall für gesetzliche Wochenfeiertage ist in voller Höhe zu vergüte
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -3740,6 +5879,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -3775,6 +5916,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -3793,43 +5936,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -3857,6 +6106,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -3874,6 +6125,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -3896,6 +6149,8 @@ Als Vorarbeiterprüfung gilt nur eine Prüfung nach der Vereinbarung über die D
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -3945,7 +6200,79 @@ Bei betrieblicher Verteilung der Arbeitszeit nach § 3 Nr. 1.4 sind dem Arbeitne
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -3958,6 +6285,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Auslösung
 
 1. Allgemeines
 
@@ -4033,6 +6364,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -4042,6 +6382,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt(€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -4193,11 +6537,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 11
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 14
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -4205,9 +6559,19 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtw
 
 […]
 
+§ 17
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2008, schriftlich gekündigt werden.
 
 ### Anlage 14 — (zu § 3 Absatz 3) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 17. Dezember 2012
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 134 - 152)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -4371,6 +6735,10 @@ Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten
 
 […]
 
+§ 3
+
+Arbeitszeit
+
 1. Allgemeine Regelung
 
 1.1 Durchschnittliche Wochenarbeitszeit
@@ -4467,6 +6835,8 @@ Soweit bereits ein Zuschlag nach Nr. 5.12 oder Nr. 5.13 gezahlt wurde, entfällt
 
 5.2 Nachtarbeit
 
+Als Nachtarbeit im Sinne der Zuschlagsbestimmungen (Nr. 6) gilt die in der Zeit von 20.00 Uhr bis 5.00 Uhr, bei Zwei-Schichten-Arbeit die in der Zeit von 22.00 Uhr bis 6.00 Uhr, bei Drei-Schichten-Arbeit die in der Zeit der Nachtschicht geleistete Arbeit.
+
 5.3 Sonn- und Feiertagsarbeit
 
 Sonn- und Feiertagsarbeit ist die an Sonn- und Feiertagen in der Zeit von 0.00 Uhr bis 24.00 Uhr geleistete Arbeit.
@@ -4483,7 +6853,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -4492,6 +6877,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -4527,6 +6927,10 @@ Der Lohnausfall für gesetzliche Wochenfeiertage ist in voller Höhe zu vergüte
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -4544,6 +6948,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -4579,6 +6985,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -4597,43 +7005,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -4661,6 +7175,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -4678,6 +7194,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -4700,6 +7218,8 @@ Als Vorarbeiterprüfung gilt nur eine Prüfung nach der Vereinbarung über die D
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -4749,7 +7269,79 @@ Bei betrieblicher Verteilung der Arbeitszeit nach § 3 Nr. 1.4 sind dem Arbeitne
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -4762,6 +7354,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Auslösung
 
 1. Allgemeines
 
@@ -4835,6 +7431,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -4844,6 +7449,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt (€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -4943,6 +7552,8 @@ Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubs
 
 10. Urlaub für volljährige Arbeitnehmer im Auslernjahr
 
+10.1 Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+
 Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Abs. 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
 
 10.2 Für die Urlaubstage gemäß Nr. 10.1 bemisst sich das Urlaubsentgelt nach dem durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten 13 Wochen vor dem Beginn des Urlaubs erhalten hat. Bei Verdiensterhöhungen nicht nur vorübergehender Natur, die während des Berechnungszeitraumes oder des Urlaubs eintreten, ist von dem erhöhten Verdienst auszugehen. Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgelts außer Betracht (§ 11 des Bundesurlaubsgesetzes). Für das zusätzliche Urlaubsgeld gelten Nr. 4.1 Abs. 1 Sätze 3 und 4 sowie Abs. 2; im Übrigen gelten die Nrn. 4 und 5 mit Ausnahme der Nr. 4.4 nicht.
@@ -4991,11 +7602,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 11
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 14
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -5003,9 +7624,19 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtw
 
 […]
 
+§ 17
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2008, schriftlich gekündigt werden.
 
 ### Anlage 15 — (zu § 3 Absatz 4) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 31. Mai 2012
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 153 - 171)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -5169,6 +7800,10 @@ Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten
 
 […]
 
+§ 3
+
+Arbeitszeit
+
 1. Allgemeine Regelung
 
 1.1 Durchschnittliche Wochenarbeitszeit
@@ -5265,6 +7900,8 @@ Soweit bereits ein Zuschlag nach Nr. 5.12 oder Nr. 5.13 gezahlt wurde, entfällt
 
 5.2 Nachtarbeit
 
+Als Nachtarbeit im Sinne der Zuschlagsbestimmungen (Nr. 6) gilt die in der Zeit von 20.00 Uhr bis 5.00 Uhr, bei Zwei-Schichten-Arbeit die in der Zeit von 22.00 Uhr bis 6.00 Uhr, bei Drei-Schichten-Arbeit die in der Zeit der Nachtschicht geleistete Arbeit.
+
 5.3 Sonn- und Feiertagsarbeit
 
 Sonn- und Feiertagsarbeit ist die an Sonn- und Feiertagen in der Zeit von 0.00 Uhr bis 24.00 Uhr geleistete Arbeit.
@@ -5281,7 +7918,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -5290,6 +7942,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -5325,6 +7992,10 @@ Der Lohnausfall für gesetzliche Wochenfeiertage ist in voller Höhe zu vergüte
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -5342,6 +8013,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -5377,6 +8050,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -5395,43 +8070,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -5459,6 +8240,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -5476,6 +8259,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -5498,6 +8283,8 @@ Als Vorarbeiterprüfung gilt nur eine Prüfung nach der Vereinbarung über die D
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -5545,7 +8332,79 @@ Bei betrieblicher Verteilung der Arbeitszeit nach § 3 Nr. 1.4 sind dem Arbeitne
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -5558,6 +8417,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Auslösung
 
 1. Allgemeines
 
@@ -5631,6 +8494,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -5640,6 +8512,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt (€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -5716,6 +8592,8 @@ b) Zeiten einer Wehrübung,
 c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
 
 d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 5.2 Der Ausgleich wird einschließlich des zusätzlichen Urlaubsgeldes geleistet.
 
@@ -5807,11 +8685,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 12
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 15
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -5819,9 +8707,19 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtw
 
 […]
 
+§ 18
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2008, schriftlich gekündigt werden.
 
-### Anlage 16 — (zu § 3 Absatz 5)
+### Anlage 16 — (zu § 3 Absatz 5) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 20. August 2007
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 172 - 190)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -5985,6 +8883,10 @@ Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten
 
 […]
 
+§ 3
+
+Arbeitszeit
+
 1. Allgemeine Regelung
 
 1.1 Durchschnittliche Wochenarbeitszeit
@@ -6081,6 +8983,8 @@ Soweit bereits ein Zuschlag nach Nr. 5.12 oder Nr. 5.13 gezahlt wurde, entfällt
 
 5.2 Nachtarbeit
 
+Als Nachtarbeit im Sinne der Zuschlagsbestimmungen (Nr. 6) gilt die in der Zeit von 20.00 Uhr bis 5.00 Uhr, bei Zwei-Schichten-Arbeit die in der Zeit von 22.00 Uhr bis 6.00 Uhr, bei Drei-Schichten-Arbeit die in der Zeit der Nachtschicht geleistete Arbeit.
+
 5.3 Sonn- und Feiertagsarbeit
 
 Sonn- und Feiertagsarbeit ist die an Sonn- und Feiertagen in der Zeit von 0.00 Uhr bis 24.00 Uhr geleistete Arbeit.
@@ -6097,7 +9001,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -6106,6 +9025,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -6141,6 +9075,10 @@ Der Lohnausfall für gesetzliche Wochenfeiertage ist in voller Höhe zu vergüte
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -6158,6 +9096,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -6193,6 +9133,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -6211,43 +9153,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -6275,6 +9323,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -6292,6 +9342,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -6312,6 +9364,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -6365,7 +9419,79 @@ Bei betrieblicher Verteilung der Arbeitszeit nach § 3 Nr. 1.4 sind dem Arbeitne
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -6378,6 +9504,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Auslösung
 
 1. Allgemeines
 
@@ -6453,6 +9583,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -6462,6 +9601,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt (€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -6538,6 +9681,8 @@ b) Zeiten einer Wehrübung,
 c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
 
 d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 5.2 Der Ausgleich wird einschließlich des zusätzlichen Urlaubsgeldes geleistet.
 
@@ -6629,11 +9774,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 12
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 15
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -6641,9 +9796,19 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtw
 
 […]
 
+§ 18
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2008, schriftlich gekündigt werden.
 
-### Anlage 17 — (zu § 3 Absatz 6)
+### Anlage 17 — (zu § 3 Absatz 6) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 19. Mai 2006
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 191 - 209)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -6806,6 +9971,10 @@ Nicht erfasst werden Betriebe:
 Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
 
 […]
+
+§ 3
+
+Arbeitszeit
 
 1. Allgemeine Regelung
 
@@ -6903,6 +10072,8 @@ Soweit bereits ein Zuschlag nach Nr. 5.12 oder Nr. 5.13 gezahlt wurde, entfällt
 
 5.2 Nachtarbeit
 
+Als Nachtarbeit im Sinne der Zuschlagsbestimmungen (Nr. 6) gilt die in der Zeit von 20.00 Uhr bis 5.00 Uhr, bei Zwei-Schichten-Arbeit die in der Zeit von 22.00 Uhr bis 6.00 Uhr, bei Drei-Schichten-Arbeit die in der Zeit der Nachtschicht geleistete Arbeit.
+
 5.3 Sonn- und Feiertagsarbeit
 
 Sonn- und Feiertagsarbeit ist die an Sonn- und Feiertagen in der Zeit von 0.00 Uhr bis 24.00 Uhr geleistete Arbeit.
@@ -6919,7 +10090,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -6928,6 +10114,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -6963,6 +10164,10 @@ Der Lohnausfall für gesetzliche Wochenfeiertage ist in voller Höhe zu vergüte
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -6980,6 +10185,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -7015,6 +10222,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -7033,43 +10242,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -7097,6 +10412,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -7114,6 +10431,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -7134,6 +10453,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -7185,7 +10506,79 @@ Bei betrieblicher Verteilung der Arbeitszeit nach § 3 Nr. 1.4 sind dem Arbeitne
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -7198,6 +10591,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Auslösung
 
 1. Allgemeines
 
@@ -7271,6 +10668,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -7280,6 +10686,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt (€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -7354,6 +10764,8 @@ b) Zeiten einer Wehrübung,
 c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
 
 d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 5.2 Der Ausgleich wird einschließlich des zusätzlichen Urlaubsgeldes geleistet.
 
@@ -7445,11 +10857,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 12
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 15
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -7457,9 +10879,19 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. Dezember bis 31. März (Schlechtw
 
 […]
 
+§ 18
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2007, schriftlich gekündigt werden.
 
-### Anlage 18 — (zu § 3 Absatz 7)
+### Anlage 18 — (zu § 3 Absatz 7) Auszug aus dem Bundesrahmentarifvertrag für das Baugewerbe (BRTV) vom 4. Juli 2002, zuletzt geändert durch Tarifvertrag vom 29. Juli 2005
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 210 - 228)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich:
 
@@ -7623,6 +11055,10 @@ Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten
 
 […]
 
+§ 3
+
+Arbeitszeit
+
 1. Allgemeine Regelung
 
 1.1 Durchschnittliche Wochenarbeitszeit
@@ -7717,6 +11153,8 @@ Soweit bereits ein Zuschlag nach Nr. 5.12 oder Nr. 5.13 gezahlt wurde, entfällt
 
 5.2 Nachtarbeit
 
+Als Nachtarbeit im Sinne der Zuschlagsbestimmungen (Nr. 6) gilt die in der Zeit von 20.00 Uhr bis 5.00 Uhr, bei Zwei-Schichten-Arbeit die in der Zeit von 22.00 Uhr bis 6.00 Uhr, bei Drei-Schichten-Arbeit die in der Zeit der Nachtschicht geleistete Arbeit.
+
 5.3 Sonn- und Feiertagsarbeit
 
 Sonn- und Feiertagsarbeit ist die an Sonn- und Feiertagen in der Zeit von 0.00 Uhr bis 24.00 Uhr geleistete Arbeit.
@@ -7733,7 +11171,22 @@ Für Überstunden (Mehrarbeit), Nachtarbeit, Sonn- und Feiertagsarbeit sind die 
 
 6.2 für Nachtarbeit 20 v. H.,
 
+| 6.3 für Arbeit an Sonntagen sowie an gesetzlichen Feiertagen, sofern diese auf einen Sonntag fallen, | 75 v. H., |
+| --- | --- |
+
+| für Arbeit am Oster- und Pfingstsonntag, ferner am 1. Mai und 1. Weihnachtsfeiertag, auch wenn sie auf einen Sonntag fallen, | 200 v. H., |
+| --- | --- |
+
+| für Arbeit an allen übrigen gesetzlichen Feiertagen, sofern sie nicht auf einen Sonntag fallen, | 200 v. H. |
+| --- | --- |
+
+des Gesamttarifstundenlohnes.
+
 Fallen mehrere Zuschläge an, sind alle Zuschläge nebeneinander zu zahlen.
+
+§ 4
+
+Arbeitsversäumnis und Arbeitsausfall
 
 1. Grundsatz
 
@@ -7742,6 +11195,21 @@ Grundsätzlich wird in Abweichung von § 616 BGB der Lohn nur für die tatsächl
 2. Freistellung aus familiären Gründen
 
 Der Arbeitnehmer ist unter Fortzahlung seines Gesamttarifstundenlohnes bei folgenden Ereignissen von der Arbeit freizustellen, wobei für die Vergütung die tarifliche Arbeitszeitverteilung nach § 3 Nr. 1.2 maßgeblich ist:
+
+| 2.1 eigene Eheschließung oder Eintragung einer Lebenspartnerschaft | für 3 Arbeitstage, |
+| --- | --- |
+
+| 2.2 Entbindung der Ehefrau oder der eingetragenen Lebenspartnerin | für 2 Arbeitstage, |
+| --- | --- |
+
+| 2.3 Tod von Eltern, Ehegatten, eingetragenen Lebenspartnern oder Kindern | für 2 Arbeitstage |
+| --- | --- |
+
+| 2.4 schwere Erkrankungen der zur häuslichen Gemeinschaft gehörenden Familienmitglieder, sofern der Arzt bescheinigt, dass die Anwesenheit des Arbeitnehmers zur vorläufigen Pflege erforderlich ist | für 1 Arbeitstag |
+| --- | --- |
+
+| 2.5 Wohnungswechsel mit eigenem Haushalt, jedoch nur einmal im Kalenderjahr und nicht während eines wirksam gekündigten Arbeitsverhältnisses | für 2 Arbeitstage. |
+| --- | --- |
 
 Darüber hinaus hat der Arbeitnehmer bei sonstigen besonderen familiären Ereignissen unter Verwendung eines bestehenden Arbeitszeitguthabens einen Anspruch auf Freistellung, wenn der Freistellung keine schwerwiegenden betrieblichen Gründe entgegenstehen.
 
@@ -7789,6 +11257,10 @@ Am Ende der Schlechtwetterzeit oder bei Ausscheiden des Arbeitnehmers ist ein et
 
 Arbeitnehmer, die überwiegend im Leistungslohn (Akkord) arbeiten, erhalten in den vorstehenden Fällen zum Gesamttarifstundenlohn einen Zuschlag in Höhe von 25 v. H.
 
+§ 5
+
+Lohn
+
 1. Lohngrundlage
 
 Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Baugewerbe beschäftigten gewerblichen Arbeitnehmer und Auszubildenden wird von den zentralen Tarifvertragsparteien – gegebenenfalls in Vollmacht der Mitgliedsverbände auf Arbeitgeberseite – getroffen. In dieser Regelung werden insbesondere die jeweiligen Ecklöhne für den räumlichen Geltungsbereich der Tarifverträge festgelegt, Ecklohn ist der Tarifstundenlohn des Spezialfacharbeiters der Lohngruppe 4.
@@ -7806,6 +11278,8 @@ Die allgemeine Regelung der Löhne und Ausbildungsvergütungen für die im Bauge
 3. Lohngruppen
 
 Es werden die folgenden Lohngruppen festgelegt:
+
+Lohngruppe 1 – Werker/Maschinenwerker –
 
 Tätigkeit:
 
@@ -7841,6 +11315,8 @@ Tätigkeitsbeispiele:
 
 – manuelles Graben von Rohr- und Kabelgräben
 
+Lohngruppe 2 – Fachwerker/Maschinisten/Kraftfahrer –
+
 Tätigkeit:
 
 – fachlich begrenzte Arbeiten (Teilleistungen eines Berufsbildes oder angelernte Spezialtätigkeiten) nach Anweisung
@@ -7859,43 +11335,149 @@ Regelqualifikation:
 
 Tätigkeitsbeispiele:
 
-1. Asphaltierer (Asphaltabdichter, Asphalteur): –Vorbereiten des Untergrundes–Erhitzen und Herstellen von Asphalten–Aufbringen und Verteilen der Asphaltmasse Vorbereiten des Untergrundes Erhitzen und Herstellen von Asphalten Aufbringen und Verteilen der Asphaltmasse
+1. Asphaltierer (Asphaltabdichter, Asphalteur):
 
-2. Baustellen-Magaziner: –Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten–Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen–Führen von Bestandslisten Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen Führen von Bestandslisten
+– Vorbereiten des Untergrundes
 
-3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter): –Lesen von Biege- und Bewehrungsplänen–Messen, Anreißen, Schneiden und Biegen–Bündeln und Einteilen der Stähle nach Zeichnung–Einteilen und Einbauen von Stahlbetonbewehrungen Lesen von Biege- und Bewehrungsplänen Messen, Anreißen, Schneiden und Biegen Bündeln und Einteilen der Stähle nach Zeichnung Einteilen und Einbauen von Stahlbetonbewehrungen
+– Erhitzen und Herstellen von Asphalten
 
-4. Fertigteilbauer: –Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile–Einlegen oder Einbauen von Bewehrungen oder Einbauteilen–Herstellen von Verbundbauteilen–Fertigstellen und Nachbehandeln von Fertigteilen Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile Einlegen oder Einbauen von Bewehrungen oder Einbauteilen Herstellen von Verbundbauteilen Fertigstellen und Nachbehandeln von Fertigteilen
+– Aufbringen und Verteilen der Asphaltmasse
 
-5. Fuger, Verfuger: –Herstellen von Fugenmörtel aller Art–Vorbereiten des Baukörpers zum Verfugen–Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen von Fugenmörtel aller Art Vorbereiten des Baukörpers zum Verfugen Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+2. Baustellen-Magaziner:
 
-6. Gleiswerker: –Herstellen des Unterbaus–Verlegen von Schwellen und Schienen Herstellen des Unterbaus Verlegen von Schwellen und Schienen
+– Lagern von Bau- und Werkstoffen, Werkzeugen und Geräten
 
-7. Mineur: –Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau–Ausführen einfacher Beton- und Maurerarbeiten Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau Ausführen einfacher Beton- und Maurerarbeiten
+– Bereithalten und Warten der Werkzeuge und Geräte und Schutzausrüstungen
 
-8. Putzer (Fassadenputzer, Verputzer): –Vorbereiten des Untergrundes–Herstellen und Aufbereiten der gebräuchlichsten Mörtel–Zurichten und Befestigen von Putzträgern–Herstellen und Aufbringen von Putzen–Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Vorbereiten des Untergrundes Herstellen und Aufbereiten der gebräuchlichsten Mörtel Zurichten und Befestigen von Putzträgern Herstellen und Aufbringen von Putzen Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+– Führen von Bestandslisten
 
-9. Rabitzer: –Herstellen der Unterkonstruktionen–Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste Herstellen der Unterkonstruktionen Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+3. Betonstahlbieger und Betonstahlflechter (Eisenbieger und Eisenflechter):
 
-10. Rammer (Pfahlrammer): –Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten–Ansetzen, Rammen und Ziehen der Pfähle und Wände Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten Ansetzen, Rammen und Ziehen der Pfähle und Wände
+– Lesen von Biege- und Bewehrungsplänen
 
-11. Rohrleger: –Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren–Abdichten von Rohrverbindungen–Ausführen von einfachen Dichtigkeitsprüfungen Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren Abdichten von Rohrverbindungen Ausführen von einfachen Dichtigkeitsprüfungen
+– Messen, Anreißen, Schneiden und Biegen
 
-12. Schalungsbauer (Einschaler): –Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln–Herstellen von Schalplatten–Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln Herstellen von Schalplatten Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+– Bündeln und Einteilen der Stähle nach Zeichnung
 
-13. Schwarzdeckenbauer: –Vorbereiten des Untergrundes–Erhitzen von Bindemitteln und Herstellen von Mischgut–Einbauen und Verdichten des Mischgutes–Oberflächenbehandlung von Schwarzdecken Vorbereiten des Untergrundes Erhitzen von Bindemitteln und Herstellen von Mischgut Einbauen und Verdichten des Mischgutes Oberflächenbehandlung von Schwarzdecken
+– Einteilen und Einbauen von Stahlbetonbewehrungen
 
-14. Betonstraßenwerker: –Ausführen der gebräuchlichsten Betonstraßenbauarbeiten–Herstellen von Betonstraßendecken Ausführen der gebräuchlichsten Betonstraßenbauarbeiten Herstellen von Betonstraßendecken
+4. Fertigteilbauer:
 
-15. Schweißer (Gasschweißer, Lichtbogenschweißer): –Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren–Ausführen einfacher Schweißarbeiten, autogen und elektrisch Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+– Herstellen, Abbau und Wartung von Form- und Rahmenkonstruktionen für Fertigteile
 
-16. Terrazzoleger: –Herstellen von Terrazzomischungen–Vorbereiten des Untergrundes und Aufteilen der Fläche–Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo Herstellen von Terrazzomischungen Vorbereiten des Untergrundes und Aufteilen der Fläche Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+– Einlegen oder Einbauen von Bewehrungen oder Einbauteilen
 
-17. Wasser- und Landschaftsbauer: –Herstellen von Uferbefestigungen–Herstellen einfacher Dränagen und Wasserführungen–Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten Herstellen von Uferbefestigungen Herstellen einfacher Dränagen und Wasserführungen Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+– Herstellen von Verbundbauteilen
 
-18. Maschinisten: –Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+– Fertigstellen und Nachbehandeln von Fertigteilen
 
-19. Kraftfahrer: –Führen von Kraftfahrzeugen Führen von Kraftfahrzeugen
+5. Fuger, Verfuger:
+
+– Herstellen von Fugenmörtel aller Art
+
+– Vorbereiten des Baukörpers zum Verfugen
+
+– Ausführen von Fugarbeiten – auch mit dauerelastischen Fugenmassen – und der erforderlichen Reinigungsarbeiten; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+6. Gleiswerker:
+
+– Herstellen des Unterbaus
+
+– Verlegen von Schwellen und Schienen
+
+7. Mineur:
+
+– Ausführen von einfachen Verbauarbeiten durch Vortrieb und Verbau im Tunnel-, Schacht- und Stollenbau
+
+– Ausführen einfacher Beton- und Maurerarbeiten
+
+8. Putzer (Fassadenputzer, Verputzer):
+
+– Vorbereiten des Untergrundes
+
+– Herstellen und Aufbereiten der gebräuchlichsten Mörtel
+
+– Zurichten und Befestigen von Putzträgern
+
+– Herstellen und Aufbringen von Putzen
+
+– Oberflächenbearbeitung von Putzen; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+9. Rabitzer:
+
+– Herstellen der Unterkonstruktionen
+
+– Anbringen der Putzträger; Auf- und Abbauen der erforderlichen Arbeits- und Schutzgerüste
+
+10. Rammer (Pfahlrammer):
+
+– Vorbereiten, Aufstellen, Ansetzen und Abbauen von Rammgeräten
+
+– Ansetzen, Rammen und Ziehen der Pfähle und Wände
+
+11. Rohrleger:
+
+– Herstellen von Rohrgräben und Rohrgrabenverkleidungen sowie Verlegen von Rohren
+
+– Abdichten von Rohrverbindungen
+
+– Ausführen von einfachen Dichtigkeitsprüfungen
+
+12. Schalungsbauer (Einschaler):
+
+– Zurichten von Schalungsmaterial und Bearbeiten durch Sägen und Hobeln
+
+– Herstellen von Schalplatten
+
+– Zusammenbauen und Aufstellen von Schalungen nach Schalungsplänen sowie Ausschalen
+
+13. Schwarzdeckenbauer:
+
+– Vorbereiten des Untergrundes
+
+– Erhitzen von Bindemitteln und Herstellen von Mischgut
+
+– Einbauen und Verdichten des Mischgutes
+
+– Oberflächenbehandlung von Schwarzdecken
+
+14. Betonstraßenwerker:
+
+– Ausführen der gebräuchlichsten Betonstraßenbauarbeiten
+
+– Herstellen von Betonstraßendecken
+
+15. Schweißer (Gasschweißer, Lichtbogenschweißer):
+
+– Grundfertigkeiten der Metallbearbeitung, insbesondere Sägen, Feilen und Bohren
+
+– Ausführen einfacher Schweißarbeiten, autogen und elektrisch
+
+16. Terrazzoleger:
+
+– Herstellen von Terrazzomischungen
+
+– Vorbereiten des Untergrundes und Aufteilen der Fläche
+
+– Einbringen, Verdichten, Schleifen, Polieren und Nachbehandeln von Terrazzo
+
+17. Wasser- und Landschaftsbauer:
+
+– Herstellen von Uferbefestigungen
+
+– Herstellen einfacher Dränagen und Wasserführungen
+
+– Ausführen einfacher Mauer-, Beton- und Pflasterarbeiten
+
+18. Maschinisten:
+
+– Aufstellen, Einrichten, Bedienen und Warten von kleineren Baumaschinen und Geräten
+
+19. Kraftfahrer:
+
+– Führen von Kraftfahrzeugen
+
+Lohngruppe 3 – Facharbeiter/Baugeräteführer/Berufskraftfahrer –
 
 Tätigkeit:
 
@@ -7923,6 +11505,8 @@ Tätigkeitsbeispiele:
 
 keine
 
+Lohngruppe 4 – Spezialfacharbeiter/Baumaschinenführer –
+
 Tätigkeit:
 
 selbständige Ausführung der Facharbeiten des jeweiligen Berufsbildes
@@ -7940,6 +11524,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 Keine
+
+Lohngruppe 5 – Vorarbeiter/Baumaschinen-Vorarbeiter –
 
 Tätigkeit:
 
@@ -7960,6 +11546,8 @@ Regelqualifikation:
 Tätigkeitsbeispiele:
 
 keine
+
+Lohngruppe 6 – Werkpolier/Baumaschinen-Fachmeister –
 
 Tätigkeit:
 
@@ -8015,7 +11603,79 @@ Die im jeweiligen Lohnabrechnungszeitraum gewährten sowie die seit Beginn der S
 
 7.4 Eine Abtretung und eine Verpfändung von Lohnansprüchen sind nur mit Zustimmung des Arbeitgebers zulässig.
 
+§ 6
+
+Erschwerniszuschläge
+
 1. Anspruchsgrundlage
+
+Der Arbeitnehmer hat für die Zeit, in der er mit einer der folgenden Arbeiten beschäftigt wird, Anspruch auf den nachstehend jeweils aufgeführten Erschwerniszuschlag, wenn die einschlägigen Unfallverhütungsvorschriften eingehalten und die nach den Unfallverhütungsvorschriften zu stellenden persönlichen Schutzausrüstungen benutzt werden.
+
+|  | je Stunde |
+| --- | --- |
+| 1.1 Arbeiten mit persönlicher Schutzausrüstung |  |
+| 1.11 Arbeiten mit Schutzkleidung |  |
+| Arbeiten, bei denen ein luftundurchlässiger Einwegschutzanzug getragen wird | 0,40 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug ohne Gesichtsschutz (Form B) oder ein Kontaminationsschutzanzug getragen wird | 0,90 € |
+| Arbeiten, bei denen ein Chemikalienschutzanzug mit Gesichts- und Atemschutz (Vollschutzanzug Form C), eine Schutzkleidung gegen Wärmestrahlung oder ein Schallschutzanzug getragen wird | 4,10 € |
+| Neben diesem Zuschlag wird ein Zuschlag für Arbeiten mit Atemschutzgeräten nach Nr. 1.12 nicht gezahlt. |  |
+| 1.12 Arbeiten mit Atemschutzgeräten |  |
+| Arbeiten, bei denen eine filtrierende Halbmaske verwendet wird (keine „Hundeschnauze“) | 0,65 € |
+| Arbeiten, bei denen eine Halbmaske mit austauschbarem Filter verwendet wird | 1,30 € |
+| Arbeiten, bei denen eine Vollmaske mit austauschbarem Filter verwendet wird | 1,80 € |
+| Arbeiten, bei denen ein Frischluft-Druckschlauchgerät verwendet wird | 1,30 € |
+| Arbeiten, bei denen ein Frischluft-Saugschlauchgerät, ein Druckluft-Schlauchgerät (Pressluftatmer) oder ein Regenerationsgerät verwendet wird | 2,05 € |
+| 1.2 Schmutzarbeiten |  |
+| 1.21 Arbeiten, die im Verhältnis zu den für den Gewerbezweig und das Fach des Arbeiters typischen Arbeiten außergewöhnlich schmutzig sind | 0,80 € |
+| 1.22 Arbeiten in im Betrieb befindlichen Abort- und Kläranlagen, wenn der Arbeitnehmer mit Schmutzwasser in Berührung kommt | 3,70 € |
+| Neben dem Zuschlag nach Nr. 1.22 wird kein weiterer Zuschlag gezahlt. |  |
+| 1.3 Wasserarbeiten |  |
+| 1.31 Arbeiten in Schaftstiefeln | 0,35 € |
+| 1.32 Arbeiten in Wathosen, Kanallatzhosen | 1,70 € |
+| 1.33 Arbeiten in Watanzügen oder in Taucheranzügen ohne Helm | 4,85 € |
+| 1.4 Hohe Arbeiten |  |
+| 1.41 Herstellung und Beseitigung von Gerüsten; Arbeiten auf Rüstungen, deren Belagfläche weniger als 90 cm breit ist; Richten und Aufstellen von Türmen; Abbrucharbeiten an Schornsteinen; Mitfahren auf dem Betonkübel, an dem Einrichtungen für die Personenaufnahme vorhanden sind, am Kran; Arbeiten von Arbeitskörben aus bei einer Höhe von |  |
+| mehr als 20 m | 1,45 € |
+| mehr als 30 m | 1,70 € |
+| mehr als 50 m | 2,00 € |
+| 1.42 Der Zuschlag für besonders gefährliche Abbrucharbeiten muss frei vereinbart werden. |  |
+| Er beträgt mindestens | 1,70 € |
+| 1.5 Heiße Arbeiten |  |
+| Arbeiten in Räumen, in denen eine Temperatur von 40 bis 50 Grad Celsius herrscht, | 1,10 € |
+| jedoch bei einer Temperatur von mehr als 50 Grad Celsius | 1,70 € |
+| 1.6 Erschütterungsarbeiten |  |
+| 1.61 Bedienung von handgeführten Bohr- und Schlaghämmern, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind, mit einem Eigengewicht von 13 kg und mehr | 1,00 € |
+| 1.62 Fahren und Mitfahren auf Baumaschinen einschließlich Anbaugeräten und Fahrzeugen, die vom Hersteller nicht als schwingungsgedämpft gekennzeichnet sind | 0,30 € |
+| 1.63 Handarbeiten mit den Pistolen der Höchstdruckgeräte von 500 bar und einer Wasserdurchflussmenge von mehr als 30 l/min | 1,30 € |
+| 1.7 Schacht- und Tunnelarbeiten |  |
+| 1.71 Unterfangungsarbeiten unter den zu unterfangenden Bauteilen |  |
+| Arbeiten in Schächten, die einen Querschnitt von weniger als 4 qm und mehr als 3,60 m Tiefe haben | 0,70 € |
+| Arbeiten in Tunneln mit einer lichten Höhe von weniger als 2,20 m beim Rohrvortrieb, im Schildvortrieb bis zur Erstellung eines stationären Stütztragewerkes, im Ausbau und in Felstunneln | 0,70 € |
+| Bei einer lichten Höhe von weniger als 1,60 m erhöhen sich die Zuschläge um | 1,55 € |
+| Bei einer lichten Höhe von weniger als 1,20 m erhöhen sich die Zuschläge um | 2,40 € |
+| 1.72 Kanalarbeiten |  |
+| Arbeiten ohne Maschineneinsatz in offenen Baugruben und unter 1 m Grabenbreite und über 3,60 m Tiefe | 1,00 € |
+| Arbeiten in geschlossenen Kanälen | 1,05 € |
+| 1.73 Arbeiten in Bergwerken |  |
+| Arbeiten in Bergwerken unter Tage | 1,00 € |
+| Neben diesem Zuschlag wird der Zuschlag für die in Nr. 1.71 genannten Arbeiten nicht gezahlt. |  |
+| 1.8 Druckluftarbeiten |  |
+| bis 100 kPA Überdruck | 1,70 € |
+| bis 150 kPA Überdruck | 2,45 € |
+| bis 200 kPA Überdruck | 3,90 € |
+| bis 250 kPA Überdruck | 5,75 € |
+| bis 300 kPA Überdruck | 8,50 € |
+| bis 370 kPA Überdruck | 12,05 € |
+| 1.9 Taucherarbeiten |  |
+| Bei einer Tauchtiefe |  |
+| bis zu 5 m | 18,10 € |
+| bis zu 10 m | 24,15 € |
+| bis zu 15 m | 33,20 € |
+| bis zu 20 m | 48,60 € |
+| bis zu 25 m | 58,80 € |
+| bis zu 30 m | 71,60 € |
+| Bei größeren Tauchtiefen und bei Tauchen unter erschwerten Umständen (Schlick, Moor, starke Strömung und nötigenfalls im Winter) sind entsprechende Zuschläge betrieblich festzusetzen. |  |
+| Als Tauchzeit gilt die Zeit, während der die Tauchausrüstung geschlossen ist. |  |
 
 2. Fortfall von Erschwerniszuschlägen
 
@@ -8028,6 +11688,10 @@ Für die Zeit, in der der Werker im Tunnel- oder Stollenbau Pressluftgeräte bed
 3. Einschaltung der Tarifvertragsparteien bei Meinungsverschiedenheiten
 
 Bei Meinungsverschiedenheiten über die Anspruchsberechtigung auf Erschwerniszuschläge können die bezirklichen Organisationsvertreter der Tarifvertragsparteien zur Klärung hinzugezogen werden.
+
+§ 7
+
+Fahrtkostenabgeltung, Verpflegungszuschuss und Auslösung
 
 1. Allgemeines
 
@@ -8101,6 +11765,15 @@ Gewerbliche Arbeitnehmer, die in Berliner Baubetrieben beschäftigt sind, haben 
 
 5.1 bei Wohnsitz und Einsatz in Berlin
 
+| 5.11 für gewerbliche Arbeitnehmer, die auf einer Bau- oder Arbeitsstelle außerhalb des Betriebes eingesetzt werden | 5,40 € |
+| --- | --- |
+
+| 5.12 für gewerbliche Arbeitnehmer, denen die Möglichkeit der kostenlosen Beförderung zur Bau- oder Arbeitsstelle mit einem vom Arbeitgeber zur Verfügung gestellten, ordnungsgemäßen Fahrzeug gegeben wird sowie für Kraftfahrzeugfahrer, die ihre Arbeit am Betriebssitz oder an einer sonstigen ständigen Vertretung des Arbeitgebers antreten oder beenden | 3,90 € |
+| --- | --- |
+
+| 5.13 für gewerbliche Arbeitnehmer, die ständig am Betriebssitz oder einer sonstigen ständigen Vertretung des Arbeitgebers eingesetzt werden | 3,90 € |
+| --- | --- |
+
 5.2 Bei Wohnsitz in Berlin und Einsatz außerhalb Berlins besteht neben dem Anspruch gem. Nrn. 5.11, 5.12 oder 5.13 Anspruch auf eine zusätzliche Fahrtkostenabgeltung. Diese beträgt 0,27 €/km für jeden Entfernungskilometer von der Stadtgrenze bis zur Einsatzstelle. Dabei ist die kürzeste Entfernung/Luftlinie zugrunde zu legen.
 
 5.3 Bei Wohnsitz außerhalb Berlins gelten Nrn. 5.11, 5.12 oder 5.13 entsprechend, wenn der Einsatz im Kreis des Wohnsitzes erfolgt.
@@ -8110,6 +11783,10 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 5.4 Der arbeitstägliche Anspruch auf die zusätzliche Fahrtkostenabgeltung gem. Nrn. 5.2 und 5.3 ist der Höhe nach auf den Betrag für eine Entfernung von 50 km (Stadtgrenze Berlin bzw. Kreisgrenze – Baustelle) begrenzt (€ 13,29).
 
 5.5 Soweit in der Wegekostenerstattung Fahrtkostenabgeltungen enthalten sind, die versteuert werden müssen, hat der Arbeitgeber von der Möglichkeit der Pauschalversteuerung nach § 40 Abs. 2 EStG Gebrauch zu machen. Für die Wegekostenerstattung gem. Nrn. 5.11 bis 5.13 ist eine Überwälzung der entrichteten Steuer auf den Arbeitnehmer unwirksam; dies gilt auch, soweit eine kostenlose Beförderung gem. Nr. 5.12 als Sachbezug zu versteuern ist.
+
+§ 8
+
+Urlaub
 
 1. Urlaubsanspruch und Urlaubsdauer
 
@@ -8151,6 +11828,8 @@ Erfolgt der Einsatz außerhalb des Wohnsitz-Kreises, gilt daneben Nr. 5.2 entspr
 
 3.2 Nimmt der Arbeitnehmer Urlaub, so ist der aus dem Vorjahr übertragene Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub zu gewähren.
 
+3.3 Soweit nach § 4 Nr. 6.4 Abs. 4 als Winterausfallgeld-Vorausleistung Urlaub in Anspruch genommen wird, ist Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub einzusetzen. Unter Einbeziehung des zusätzlichen Urlaubsgeldes werden mit der Vergütung für einen Urlaubstag = 10 Ausfallstunden, zwei Urlaubstage = 20 Ausfallstunden, drei Urlaubstage = 30 Ausfallstunden ausgeglichen. Bei weniger als jeweils zehn Ausfallstunden wird für jede Ausfallstunde ein Zehntel der Urlaubsvergütung für einen Urlaubstag ausgezahlt. Der Restbetrag wird mit den Reststunden auf dem Ansparkonto gutgeschrieben, soweit noch nicht für insgesamt 30 Ausfallstunden Winterausfallgeld-Vorausleistungen erbracht worden sind, andernfalls ausgezahlt.
+
 4. Urlaubsvergütung
 
 4.1 Der Arbeitnehmer erhält für den Urlaub gemäß Nr. 1 eine Urlaubsvergütung.
@@ -8184,6 +11863,8 @@ b) Zeiten einer Wehrübung,
 c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
 
 d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 5.2 Der Ausgleich wird einschließlich des zusätzlichen Urlaubsgeldes geleistet.
 
@@ -8275,11 +11956,21 @@ Die Bestimmungen dieses Paragraphen gelten nicht für Arbeitgeber mit Betriebssi
 
 […]
 
+§ 12
+
+Beendigung des Arbeitsverhältnisses
+
+[…]
+
 2. Kündigungsausschluss
 
 Das Arbeitsverhältnis kann in der Zeit vom 1. November bis 31. März (Schlechtwetterzeit) nicht aus Witterungsgründen gekündigt werden.
 
 […]
+
+§ 15
+
+Ausschlussfristen
 
 1. Alle beiderseitigen Ansprüche aus dem Arbeitsverhältnis und solche, die mit dem Arbeitsverhältnis in Verbindung stehen, verfallen, wenn sie nicht innerhalb von zwei Monaten nach Fälligkeit gegenüber der anderen Vertragspartei schriftlich erhoben werden; besteht bei Ausscheiden des Arbeitnehmers ein Arbeitszeitguthaben, beträgt die Frist für dieses Arbeitszeitguthaben jedoch sechs Monate.
 
@@ -8287,15 +11978,29 @@ Das Arbeitsverhältnis kann in der Zeit vom 1. November bis 31. März (Schlechtw
 
 […]
 
+§ 18
+
+In-Kraft-Treten und Laufdauer
+
 Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 2007, schriftlich gekündigt werden.
 
-### Anlage 19 — (zu § 4 Absatz 1)
+### Anlage 19 — (zu § 4 Absatz 1) Urlaubsregelung für die gewerblichen Arbeitnehmer im Baugewerbe in Bayern vom 10. Dezember 2014
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 229 - 232)
+
+§ 1
+
+Geltungsbereich
 
 1. Räumlicher Geltungsbereich: Das Gebiet des Freistaates Bayern.
 
 2. Betrieblicher Geltungsbereich: Alle Betriebe mit Betriebssitz im Gebiet des Freistaates Bayern, die unter den betrieblichen Geltungsbereich des Bundesrahmentarifvertrages für das Baugewerbe vom 4. Juli 2002 in der jeweils geltenden Fassung fallen.
 
 3. Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
+
+§ 2
+
+Urlaubsanspruch und Urlaubsdauer
 
 1. Der Arbeitnehmer hat in jedem Kalenderjahr (Urlaubsjahr) Anspruch auf 30 Arbeitstage bezahlten Erholungsurlaub.
 
@@ -8307,11 +12012,19 @@ Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist
 
 5. Erkrankt der Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Urlaub nicht angerechnet. Der Arbeitnehmer hat sich jedoch nach terminmäßigem Ablauf seines Urlaubs oder, falls die Krankheit länger dauert, nach deren Beendigung dem Betrieb zur Arbeitsleistung zur Verfügung zu stellen. Der Antritt des restlichen Urlaubs ist nach Maßgabe des § 4 Ziff. 1 festzulegen.
 
+§ 3
+
+Ermittlung der Urlaubsdauer
+
 1. Bei Urlaubsantritt sind die dem Arbeitnehmer zustehenden vollen Urlaubstage (§ 2) nach Maßgabe der Beschäftigungstage zu ermitteln.
 
 2. Der Arbeitnehmer erwirbt nach jeweils 12 – als Schwerbehinderter nach jeweils 10,3 – Beschäftigungstagen Anspruch auf 1 Tag Urlaub.
 
-3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind –Tage, an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist und–Tage unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat. Tage, an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist und Tage unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat.
+3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind
+
+– Tage, an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist und
+
+– Tage unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat.
 
 4. Volle Beschäftigungsmonate sind zu 30 Beschäftigungstagen zu zählen; die Beschäftigungstage eines angefangenen Beschäftigungsmonats sind auszuzählen.
 
@@ -8321,19 +12034,41 @@ Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist
 
 7. Zum Ende des Urlaubsjahres sind aus den unverbrauchten Beschäftigungstagen die Resturlaubsansprüche zu errechnen; Bruchteile von Urlaubstagen sind auf volle Urlaubstage kaufmännisch zu runden. Die Resturlaubsansprüche sind in das folgende Kalenderjahr zu übertragen.
 
+§ 4
+
+Urlaubsantritt
+
 1. Der Zeitpunkt des Urlaubsantritts ist unter Berücksichtigung der Wünsche des Arbeitnehmers und der Bedürfnisse des Betriebes vom Arbeitgeber unter Beachtung des Mitbestimmungsrechts des Betriebsrates festzulegen. Bei der Urlaubsgewährung darf keine Teilung des Urlaubs erfolgen, die den Erholungszweck gefährdet.
 
 2. Nimmt der Arbeitnehmer Urlaub, so ist der aus dem Vorjahr übertragene Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub zu gewähren.
 
-1. Der Arbeitnehmer erhält für den Urlaub gemäß § 2 eine Urlaubsvergütung.a)Die Urlaubsvergütung beträgt 14,25 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.b)Die Urlaubsvergütung für den nach dem 31. Dezember 2015 und vor dem 1. Januar 2018 entstandenen Urlaub beträgt 13,68 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 15,96 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 20 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Die Urlaubsvergütung beträgt 14,25 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Die Urlaubsvergütung für den nach dem 31. Dezember 2015 und vor dem 1. Januar 2018 entstandenen Urlaub beträgt 13,68 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 15,96 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 20 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+§ 5
 
-2. Bruttolohn ist a)der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,b)der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV –), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden. der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden, der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV –), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.
+Urlaubsvergütung
+
+1. Der Arbeitnehmer erhält für den Urlaub gemäß § 2 eine Urlaubsvergütung.
+
+a) Die Urlaubsvergütung beträgt 14,25 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+
+b) Die Urlaubsvergütung für den nach dem 31. Dezember 2015 und vor dem 1. Januar 2018 entstandenen Urlaub beträgt 13,68 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 15,96 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 20 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+
+2. Bruttolohn ist
+
+a) der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,
+
+b) der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV –), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.
+
+Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
 
 3. Die Urlaubsvergütung für teilweise geltend gemachten Urlaub wird berechnet, indem die gemäß Ziff. 1 errechnete Urlaubsvergütung durch die Summe der gemäß § 3 ermittelten Urlaubstage geteilt und mit der Zahl der beanspruchten Urlaubstage vervielfacht wird.
 
 4. Die Urlaubsvergütung ist mit dem Anspruch auf den Lohn fällig, bei monatlicher Lohnabrechnung spätestens bis zum 15. des Monats, der auf den Monat folgt, für den die Urlaubsvergütung und der Lohn zu zahlen sind.
 
 5. Am Ende des Urlaubsjahres sind Restansprüche auf Urlaubsvergütung in das folgende Kalenderjahr zu übertragen.
+
+§ 6
+
+Mindesturlaubsvergütung
 
 1. Für jede Ausfallstunde wegen unverschuldeter Arbeitsunfähigkeit infolge von Krankheit, für die kein Lohnanspruch bestand, erhöht sich die nach § 5 Ziff. 1 errechnete Urlaubsvergütung um 14,25 % des zuletzt nach § 6 Abs. 1 Satz 1 Nr. 1 VTV gemeldeten Bruttolohnes.
 
@@ -8343,17 +12078,49 @@ Dieser Tarifvertrag tritt am 1. September 2002 in Kraft. Er kann mit einer Frist
 
 4. Für den nach dem 31. Dezember 2015 und vor dem 1. Januar 2018 entstandenen Urlaub beträgt der Prozentsatz für die Mindesturlaubsvergütung abweichend von Ziff. 1 und 2 jedoch 13,68 v. H.
 
-1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er a)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,b)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,c)Altersrente oder Rente wegen voller oder teilweiser Erwerbsminderung bezieht, nachdem sein Arbeitsverhältnis geendet hat,d)in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,e)als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,f)nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird. länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein, länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben, Altersrente oder Rente wegen voller oder teilweiser Erwerbsminderung bezieht, nachdem sein Arbeitsverhältnis geendet hat, in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt, als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde, nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
+§ 7
+
+Urlaubsabgeltung
+
+1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er
+
+a) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,
+
+b) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,
+
+c) Altersrente oder Rente wegen voller oder teilweiser Erwerbsminderung bezieht, nachdem sein Arbeitsverhältnis geendet hat,
+
+d) in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,
+
+e) als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,
+
+f) nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
 
 2. Der Anspruch auf Urlaubsabgeltung richtet sich gegen die Kasse. Dieser Anspruch ist nur zu erfüllen, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind oder bis zum Ablauf des Kalenderjahres nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung.
+
+§ 8
+
+Verfallfristen
 
 1. Die Urlaubsansprüche und die Urlaubsabgeltungsansprüche verfallen mit Ablauf des Kalenderjahres, das auf das Jahr der Entstehung der Urlaubsansprüche folgt; die entsprechenden Ansprüche für Ausfallstunden wegen unverschuldeter Arbeitsunfähigkeit infolge von Krankheit gemäß § 6 Ziff. 1 verfallen jedoch erst nach Ablauf von weiteren drei Monaten. § 14 BRTV ist ausgeschlossen.
 
 2. Der Anspruch des Arbeitgebers auf Erstattung der Bruttourlaubsvergütung gemäß dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 18. Dezember 2009 in seiner jeweils gültigen Fassung erlischt, wenn er nicht bis zum 30. September des Kalenderjahres geltend gemacht worden ist, welches auf das Kalenderjahr folgt, in dem der Erstattungsanspruch entstanden ist, im Falle der Beendigung des Arbeitsverhältnisses jedoch bereits am 15. des zweiten auf den Monat der Beendigung folgenden Monats. Wird dieser Anspruch nicht fristgerecht geltend gemacht, verfällt er zugunsten der Urlaubskasse.
 
+§ 9
+
+Entschädigung durch die Urlaubskasse
+
 Nach Verfall der Urlaubsansprüche oder Urlaubsabgeltungsansprüche hat der Arbeitnehmer innerhalb eines weiteren Kalenderjahres Anspruch auf Entschädigung gegenüber der Kasse in Höhe der Urlaubsvergütung, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind. Dieser Anspruch besteht auch dann, wenn bis zum Ablauf von vier Kalenderjahren nach dem Verfall Beiträge nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen bzw. die Zahlung von Urlaubsabgeltungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 10
+
+Ansprüche bei Tod des Arbeitnehmers
+
 Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubsabgeltung oder Entschädigung auf den Erben über; auch der Urlaubsvergütungsanspruch richtet sich gegen die Kasse.
+
+§ 11
+
+Urlaub für volljährige Arbeitnehmer im Auslernjahr
 
 1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
 
@@ -8363,33 +12130,71 @@ Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubs
 
 4. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche nach Maßgabe des § 3 Ziff. 7 auf das folgende Kalenderjahr zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe der Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 12
+
+Urlaub für jugendliche Arbeitnehmer
+
 1. Der Urlaub von Arbeitnehmern, die am 1. Januar des Urlaubsjahres das 18. Lebensjahr noch nicht vollendet haben, beträgt 30 Arbeitstage. Für das Urlaubsentgelt und für das zusätzliche Urlaubsgeld gilt § 11 Ziff. 2. Im Übrigen gelten die gesetzlichen Bestimmungen.
 
 2. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche der Arbeitnehmer, die am 1. Januar des Folgejahres 18 Jahre alt sind, auf dieses zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe des § 11 Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 13
+
+Urlaub bei Altersteilzeit
+
 1. Der Urlaubsanspruch richtet sich auch während der Altersteilzeit nach den vorstehenden Bestimmungen. Sämtlicher dem Arbeitnehmer bis zum Beginn der Altersteilzeit zustehender Urlaub ist vor Eintritt in die Altersteilzeit zu gewähren und zu nehmen. Kann der Urlaub aus zwingenden Gründen ganz oder teilweise nicht mehr gewährt werden, so ist er abweichend von § 7 durch den Arbeitgeber abzugelten.
 
-2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen: a)Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.b)Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit. Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3. Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen:
+
+a) Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.
+
+b) Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+
+§ 14
+
+Abtretungsverbot
 
 Die Abtretung unmittelbarer Ansprüche der Arbeitnehmer gegen die Urlaubskasse ist nur mit deren Zustimmung zulässig.
+
+§ 15
+
+Aufbringung der Mittel
 
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Gemeinnützige Urlaubskasse des bayerischen Baugewerbes e.V.“ hat insbesondere die Aufgabe, die Urlaubsvergütung aus Mitteln zu sichern, die durch Beiträge aufgebracht werden. Der Arbeitgeber hat die zur Sicherung der Urlaubsvergütung notwendigen Mittel durch einen Beitrag, der in einem Prozentsatz der Bruttolohnsumme (das ist die Summe der Bruttoarbeitslöhne im Sinne von § 5 Ziff. 2) in einem besonderen Tarifvertrag festgelegt wird, aufzubringen.
 
 Der Arbeitgeber hat diesen Beitrag an die Kasse abzuführen. Die Urlaubskasse hat das unmittelbare Recht, den Beitrag zu fordern. Für die Einzahlung, Verwaltung und Auszahlung der Urlaubsvergütung gelten die Bestimmungen des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 18. Dezember 2009 in der jeweils gültigen Fassung.
 
+§ 16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der Urlaubskasse gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die Urlaubskasse ist München. Das gilt nicht für Beitragsforderungen der Urlaubskasse gegen Arbeitgeber. Insoweit ist Erfüllungsort und Gerichtsstand Wiesbaden.
+
+§ 17
+
+Vertragsdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1984 in Kraft.
 
 Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 1999, schriftlich gekündigt werden.
 
-### Anlage 20 — (zu § 4 Absatz 2)
+### Anlage 20 — (zu § 4 Absatz 2) Urlaubsregelung für die gewerblichen Arbeitnehmer im Baugewerbe in Bayern vom 17. Dezember 2012
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 233 - 236)
+
+§ 1
+
+Geltungsbereich
 
 1. Räumlicher Geltungsbereich: Das Gebiet des Freistaates Bayern.
 
 2. Betrieblicher Geltungsbereich: Alle Betriebe mit Betriebssitz im Gebiet des Freistaates Bayern, die unter den betrieblichen Geltungsbereich des Bundesrahmentarifvertrages für das Baugewerbe vom 4. Juli 2002 in der jeweils geltenden Fassung fallen.
 
 3. Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
+
+§ 2
+
+Urlaubsanspruch und Urlaubsdauer
 
 1. Der Arbeitnehmer hat in jedem Kalenderjahr (Urlaubsjahr) Anspruch auf 30 Arbeitstage bezahlten Erholungsurlaub.
 
@@ -8401,11 +12206,19 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Erkrankt der Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Urlaub nicht angerechnet. Der Arbeitnehmer hat sich jedoch nach terminmäßigem Ablauf seines Urlaubs oder, falls die Krankheit länger dauert, nach deren Beendigung dem Betrieb zur Arbeitsleistung zur Verfügung zu stellen. Der Antritt des restlichen Urlaubs ist nach Maßgabe des § 4 Ziff. 1 festzulegen.
 
+§ 3
+
+Ermittlung der Urlaubsdauer
+
 1. Bei Urlaubsantritt sind die dem Arbeitnehmer zustehenden vollen Urlaubstage (§ 2) nach Maßgabe der Beschäftigungstage zu ermitteln.
 
 2. Der Arbeitnehmer erwirbt nach jeweils 12 – als Schwerbehinderter nach jeweils 10,3 – Beschäftigungstagen Anspruch auf 1 Tag Urlaub.
 
-3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind –Tage, an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist und–Tage unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat. Tage, an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist und Tage unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat.
+3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind
+
+– Tage, an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist und
+
+– Tage unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat.
 
 4. Volle Beschäftigungsmonate sind zu 30 Beschäftigungstagen zu zählen; die Beschäftigungstage eines angefangenen Beschäftigungsmonats sind auszuzählen.
 
@@ -8415,13 +12228,33 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 7. Zum Ende des Urlaubsjahres sind aus den unverbrauchten Beschäftigungstagen die Resturlaubsansprüche zu errechnen; Bruchteile von Urlaubstagen sind auf volle Urlaubstage kaufmännisch zu runden. Die Resturlaubsansprüche sind in das folgende Kalenderjahr zu übertragen.
 
+§ 4
+
+Urlaubsantritt
+
 1. Der Zeitpunkt des Urlaubsantritts ist unter Berücksichtigung der Wünsche des Arbeitnehmers und der Bedürfnisse des Betriebes vom Arbeitgeber unter Beachtung des Mitbestimmungsrechts des Betriebsrates festzulegen. Bei der Urlaubsgewährung darf keine Teilung des Urlaubs erfolgen, die den Erholungszweck gefährdet.
 
 2. Nimmt der Arbeitnehmer Urlaub, so ist der aus dem Vorjahr übertragene Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub zu gewähren.
 
-1. Der Arbeitnehmer erhält für den Urlaub gemäß § 2 eine Urlaubsvergütung. Die Urlaubsvergütung beträgt 14,25 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+§ 5
 
-2. Bruttolohn ist a)der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,b)der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV –), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden, der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV –), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
+Urlaubsvergütung
+
+1. Der Arbeitnehmer erhält für den Urlaub gemäß § 2 eine Urlaubsvergütung.
+
+Die Urlaubsvergütung beträgt 14,25 v. H., bei Schwerbehinderten im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes.
+
+Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. des Bruttolohnes und dem zusätzlichen Urlaubsgeld.
+
+Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+
+2. Bruttolohn ist
+
+a) der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,
+
+b) der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV –), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.
+
+Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
 
 3. Die Urlaubsvergütung für teilweise geltend gemachten Urlaub wird berechnet, indem die gemäß Ziff. 1 errechnete Urlaubsvergütung durch die Summe der gemäß § 3 ermittelten Urlaubstage geteilt und mit der Zahl der beanspruchten Urlaubstage vervielfacht wird.
 
@@ -8429,23 +12262,59 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Am Ende des Urlaubsjahres sind Restansprüche auf Urlaubsvergütung in das folgende Kalenderjahr zu übertragen.
 
+§ 6
+
+Mindesturlaubsvergütung
+
 1. Für jede Ausfallstunde wegen unverschuldeter Arbeitsunfähigkeit infolge von Krankheit, für die kein Lohnanspruch bestand, erhöht sich die nach § 5 Ziff. 1 errechnete Urlaubsvergütung um 14,25 % des zuletzt nach § 6 Abs. 1 Satz 1 Nr. 1 VTV gemeldeten Bruttolohnes.
 
 2. Für jede Ausfallstunde in dem Zeitraum vom 1. Dezember bis 31. März, für die der Arbeitnehmer Saison-Kurzarbeitergeld bezieht, erhöht sich die nach § 5 Ziff. 1 errechnete Urlaubsvergütung nach Ablauf dieses Zeitraumes um 14,25 % des zuletzt nach § 6 Abs. 1 Satz 1 Nr. 1 VTV gemeldeten Bruttolohnes. Dabei bleiben die ersten 90 Ausfallstunden mit Bezug von Saison-Kurzarbeitergeld unberücksichtigt.
 
 3. § 7 Ziff. 2 Satz 2 findet auf die Ansprüche nach Ziff. 1 und Ziff. 2 keine Anwendung. § 9 findet auf die Ansprüche nach Ziff. 1 keine Anwendung.
 
-1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er a)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,b)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,c)Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,d)in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,e)als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,f)nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird. länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein, länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben, Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht, in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt, als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde, nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
+§ 7
+
+Urlaubsabgeltung
+
+1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er
+
+a) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,
+
+b) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,
+
+c) Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,
+
+d) in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,
+
+e) als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,
+
+f) nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
 
 2. Der Anspruch auf Urlaubsabgeltung richtet sich gegen die Kasse. Dieser Anspruch ist nur zu erfüllen, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind oder bis zum Ablauf des Kalenderjahres nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung. In den von Ziff. 1 Buchst. c) erfassten Fällen ist jedoch abweichend von Satz 1 derjenige Arbeitgeber zur Auszahlung der Urlaubsabgeltung verpflichtet, bei dem der Arbeitnehmer zuletzt beschäftigt war.
+
+§ 8
+
+Verfallfristen
 
 1. Die Urlaubsansprüche und die Urlaubsabgeltungsansprüche verfallen mit Ablauf des Kalenderjahres, das auf das Jahr der Entstehung der Urlaubsansprüche folgt; die entsprechenden Ansprüche für Ausfallstunden wegen unverschuldeter Arbeitsunfähigkeit infolge von Krankheit gemäß § 6 Ziff. 1 verfallen jedoch erst nach Ablauf von weiteren drei Monaten. § 14 BRTV ist ausgeschlossen.
 
 2. Der Anspruch des Arbeitgebers auf Erstattung der Bruttourlaubsvergütung gemäß dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) in der Fassung vom 18. Dezember 1999 in seiner jeweils gültigen Fassung erlischt, wenn er nicht bis zum 30. September des Kalenderjahres geltend gemacht worden ist, welches auf das Kalenderjahr folgt, in dem der Erstattungsanspruch entstanden ist, im Falle der Beendigung des Arbeitsverhältnisses jedoch bereits am 15. des zweiten auf den Monat der Beendigung folgenden Monats. Wird dieser Anspruch nicht fristgerecht geltend gemacht, verfällt er zugunsten der Urlaubskasse.
 
+§ 9
+
+Entschädigung durch die Urlaubskasse
+
 Nach Verfall der Urlaubsansprüche oder Urlaubsabgeltungsansprüche hat der Arbeitnehmer innerhalb eines weiteren Kalenderjahres Anspruch auf Entschädigung gegenüber der Kasse in Höhe der Urlaubsvergütung, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind. Dieser Anspruch besteht auch dann, wenn bis zum Ablauf von vier Kalenderjahren nach dem Verfall Beiträge nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen bzw. die Zahlung von Urlaubsabgeltungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 10
+
+Ansprüche bei Tod des Arbeitnehmers
+
 Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubsabgeltung oder Entschädigung auf den Erben über; auch der Urlaubsvergütungsanspruch richtet sich gegen die Kasse.
+
+§ 11
+
+Urlaub für volljährige Arbeitnehmer im Auslernjahr
 
 1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
 
@@ -8455,33 +12324,71 @@ Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubs
 
 4. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche nach Maßgabe des § 3 Ziff. 7 auf das folgende Kalenderjahr zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe der Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 12
+
+Urlaub für jugendliche Arbeitnehmer
+
 1. Der Urlaub von Arbeitnehmern, die am 1. Januar des Urlaubsjahres das 18. Lebensjahr noch nicht vollendet haben, beträgt 30 Arbeitstage. Für das Urlaubsentgelt und für das zusätzliche Urlaubsgeld gilt § 11 Ziff. 2. Im Übrigen gelten die gesetzlichen Bestimmungen.
 
 2. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche der Arbeitnehmer, die am 1. Januar des Folgejahres 18 Jahre alt sind, auf dieses zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe des § 11 Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 13
+
+Urlaub bei Altersteilzeit
+
 1. Der Urlaubsanspruch richtet sich auch während der Altersteilzeit nach den vorstehenden Bestimmungen. Sämtlicher dem Arbeitnehmer bis zum Beginn der Altersteilzeit zustehender Urlaub ist vor Eintritt in die Altersteilzeit zu gewähren und zu nehmen. Kann der Urlaub aus zwingenden Gründen ganz oder teilweise nicht mehr gewährt werden, so ist er abweichend von § 7 durch den Arbeitgeber abzugelten.
 
-2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen: a)Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.b)Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit. Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3. Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen:
+
+a) Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.
+
+b) Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+
+§ 14
+
+Abtretungsverbot
 
 Die Abtretung unmittelbarer Ansprüche der Arbeitnehmer gegen die Urlaubskasse ist nur mit deren Zustimmung zulässig.
+
+§ 15
+
+Aufbringung der Mittel
 
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Gemeinnützige Urlaubskasse des bayerischen Baugewerbes e.V.“ hat insbesondere die Aufgabe, die Urlaubsvergütung aus Mitteln zu sichern, die durch Beiträge aufgebracht werden. Der Arbeitgeber hat die zur Sicherung der Urlaubsvergütung notwendigen Mittel durch einen Beitrag, der in einem Prozentsatz der Bruttolohnsumme (das ist die Summe der Bruttoarbeitslöhne im Sinne von § 5 Ziff. 2) in einem besonderen Tarifvertrag festgelegt wird, aufzubringen.
 
 Der Arbeitgeber hat diesen Beitrag an die Kasse abzuführen. Die Urlaubskasse hat das unmittelbare Recht, den Beitrag zu fordern. Für die Einzahlung, Verwaltung und Auszahlung der Urlaubsvergütung gelten die Bestimmungen des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 18. Dezember 1999 in der jeweils gültigen Fassung.
 
+§ 16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der Urlaubskasse gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die Urlaubskasse ist München. Das gilt nicht für Beitragsforderungen der Urlaubskasse gegen Arbeitgeber. Insoweit ist Erfüllungsort und Gerichtsstand Wiesbaden.
+
+§ 17
+
+Vertragsdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1984 in Kraft.
 
 Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 1999, schriftlich gekündigt werden.
 
-### Anlage 21 — (zu § 4 Absatz 3)
+### Anlage 21 — (zu § 4 Absatz 3) Urlaubsregelung für die gewerblichen Arbeitnehmer im Baugewerbe in Bayern vom 20. August 2007
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 237 - 241)
+
+§ 1
+
+Geltungsbereich
 
 1. Räumlicher Geltungsbereich: Das Gebiet des Freistaates Bayern.
 
 2. Betrieblicher Geltungsbereich: Alle Betriebe mit Betriebssitz im Gebiet des Freistaates Bayern, die unter den betrieblichen Geltungsbereich des Bundesrahmentarifvertrages für das Baugewerbe vom 4. Juli 2002 in der jeweils geltenden Fassung fallen.
 
 3. Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
+
+§ 2
+
+Urlaubsanspruch und Urlaubsdauer
 
 1. Der Arbeitnehmer hat in jedem Kalenderjahr (Urlaubsjahr) Anspruch auf 30 Arbeitstage bezahlten Erholungsurlaub.
 
@@ -8493,11 +12400,21 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Erkrankt der Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Urlaub nicht angerechnet. Der Arbeitnehmer hat sich jedoch nach terminmäßigem Ablauf seines Urlaubs oder, falls die Krankheit länger dauert, nach deren Beendigung dem Betrieb zur Arbeitsleistung zur Verfügung zu stellen. Der Antritt des restlichen Urlaubs ist nach Maßgabe des § 4 Ziff. 1 festzulegen.
 
+§ 3
+
+Ermittlung der Urlaubsdauer
+
 1. Bei Urlaubsantritt sind die dem Arbeitnehmer zustehenden vollen Urlaubstage (§ 2) nach Maßgabe der Beschäftigungstage zu ermitteln.
 
 2. Der Arbeitnehmer erwirbt nach jeweils 12 – als Schwerbehinderter nach jeweils 10,3 – Beschäftigungstagen Anspruch auf 1 Tag Urlaub.
 
-3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind Tage –an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist,–unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat,–für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat. an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist, unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat, für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat.
+3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind Tage
+
+– an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist,
+
+– unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat,
+
+– für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat.
 
 4. Volle Beschäftigungsmonate sind zu 30 Beschäftigungstagen zu zählen; die Beschäftigungstage eines angefangenen Beschäftigungsmonats sind auszuzählen.
 
@@ -8507,13 +12424,39 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 7. Zum Ende des Urlaubsjahres sind aus den unverbrauchten Beschäftigungstagen die Resturlaubsansprüche zu errechnen; Bruchteile von Urlaubstagen sind auf volle Urlaubstage kaufmännisch zu runden. Die Resturlaubsansprüche sind in das folgende Kalenderjahr zu übertragen.
 
+§ 4
+
+Urlaubsantritt
+
 1. Der Zeitpunkt des Urlaubsantritts ist unter Berücksichtigung der Wünsche des Arbeitnehmers und der Bedürfnisse des Betriebes vom Arbeitgeber unter Beachtung des Mitbestimmungsrechts des Betriebsrates festzulegen. Bei der Urlaubsgewährung darf keine Teilung des Urlaubs erfolgen, die den Erholungszweck gefährdet.
 
 2. Nimmt der Arbeitnehmer Urlaub, so ist der aus dem Vorjahr übertragene Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub zu gewähren, soweit hierfür eine Urlaubsvergütung nach § 5 erworben wurde.
 
-1. Die Urlaubsvergütung für den Urlaub gemäß § 2 beträgt a)für den vor dem 1. Januar 2008 entstandenen Urlaub 14,82 v. H., für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes.Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld.Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6.b)für den nach dem 31. Dezember 2007 entstandenen Urlaub 14,25 v. H., für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes.Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. des Bruttolohnes und dem zusätzlichen Urlaubsgeld.Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. für den vor dem 1. Januar 2008 entstandenen Urlaub 14,82 v. H., für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6. für den nach dem 31. Dezember 2007 entstandenen Urlaub 14,25 v. H., für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+§ 5
 
-2. Bruttolohn ist a)der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,b)der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV -), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden, der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV -), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
+Urlaubsvergütung
+
+1. Die Urlaubsvergütung für den Urlaub gemäß § 2 beträgt
+
+a) für den vor dem 1. Januar 2008 entstandenen Urlaub 14,82 v. H., für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes.
+
+Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld.
+
+Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6.
+
+b) für den nach dem 31. Dezember 2007 entstandenen Urlaub 14,25 v. H., für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 16,63 v. H. des Bruttolohnes.
+
+Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. des Bruttolohnes und dem zusätzlichen Urlaubsgeld.
+
+Das zusätzliche Urlaubsgeld beträgt 25 v. H. des Urlaubsentgelts. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden.
+
+2. Bruttolohn ist
+
+a) der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,
+
+b) der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe – VTV -), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.
+
+Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
 
 3. Die Urlaubsvergütung für teilweise geltend gemachten Urlaub wird berechnet, indem die gemäß Ziff. 1 errechnete Urlaubsvergütung durch die Summe der gemäß § 3 ermittelten Urlaubstage geteilt und mit der Zahl der beanspruchten Urlaubstage vervielfacht wird.
 
@@ -8521,55 +12464,141 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Am Ende des Urlaubsjahres sind Restansprüche auf Urlaubsvergütung in das folgende Kalenderjahr zu übertragen.
 
-1. Für jede Ausfallstunde vor dem 1. Januar 2006, für die der Lohnausfall nicht vergütet worden ist, höchstens jedoch für insgesamt 1 200 Ausfallstunden im Urlaubsjahr, ist für die durch a)unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III,b)Zeiten einer Wehrübung,c)witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,d)vorübergehenden Arbeitsausfall infolge von Kurzarbeit unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III, Zeiten einer Wehrübung, witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März, vorübergehenden Arbeitsausfall infolge von Kurzarbeit eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
+§ 6
+
+Ausgleichsbeträge
+
+1. Für jede Ausfallstunde vor dem 1. Januar 2006, für die der Lohnausfall nicht vergütet worden ist, höchstens jedoch für insgesamt 1 200 Ausfallstunden im Urlaubsjahr, ist für die durch
+
+a) unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III,
+
+b) Zeiten einer Wehrübung,
+
+c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
+
+d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 2. Der Ausgleich beträgt einschließlich des zusätzlichen Urlaubsgeldes 1,66 €, höchstens jedoch 64,93 € je Kalenderwoche.
 
-1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er a)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,b)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,c)Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,d)in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,e)als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,f)nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird. länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein, länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben, Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht, in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt, als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde, nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
+§ 7
+
+Urlaubsabgeltung
+
+1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er
+
+a) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,
+
+b) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,
+
+c) Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,
+
+d) in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,
+
+e) als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,
+
+f) nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
 
 2. Der Anspruch auf Urlaubsabgeltung richtet sich gegen die Kasse. Dieser Anspruch ist nur zu erfüllen, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind oder bis zum Ablauf des Kalenderjahres nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung. In den von Ziff. 1 Buchst. c) erfassten Fällen ist jedoch abweichend von Satz 1 derjenige Arbeitgeber zur Auszahlung der Urlaubsabgeltung verpflichtet, bei dem der Arbeitnehmer zuletzt beschäftigt war.
+
+§ 8
+
+Verfallfristen
 
 1. Die Urlaubsansprüche und die Urlaubsabgeltungsansprüche verfallen mit Ablauf des Kalenderjahres, das auf das Jahr der Entstehung der Urlaubsansprüche folgt. § 15 BRTV ist ausgeschlossen.
 
 2. Der Anspruch des Arbeitgebers auf Erstattung der Bruttourlaubsvergütung gemäß dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) in der Fassung vom 20. Dezember 1999 in seiner jeweils gültigen Fassung erlischt, wenn er nicht bis zum 30. September des Kalenderjahres geltend gemacht worden ist, welches auf das Kalenderjahr folgt, in dem der Erstattungsanspruch entstanden ist, im Falle der Beendigung des Arbeitsverhältnisses jedoch bereits am 15. des zweiten auf den Monat der Beendigung folgenden Monats. Wird dieser Anspruch nicht fristgerecht geltend gemacht, verfällt er zugunsten der Urlaubskasse.
 
+§ 9
+
+Entschädigung durch die Urlaubskasse
+
 Nach Verfall der Urlaubsansprüche oder Urlaubsabgeltungsansprüche hat der Arbeitnehmer innerhalb eines weiteren Kalenderjahres Anspruch auf Entschädigung gegenüber der Kasse in Höhe der Urlaubsvergütung, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind. Dieser Anspruch besteht auch dann, wenn bis zum Ablauf von vier Kalenderjahren nach dem Verfall Beiträge nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen bzw. die Zahlung von Urlaubsabgeltungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung.
+
+§ 10
+
+Ansprüche bei Tod des Arbeitnehmers
 
 Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubsabgeltung oder Entschädigung auf den Erben über; auch der Urlaubsvergütungsanspruch richtet sich gegen die Kasse.
 
-1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen. Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Absatzes 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+§ 11
+
+Urlaub für volljährige Arbeitnehmer im Auslernjahr
+
+1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+
+Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Absatzes 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
 
 2. Für die Urlaubstage gemäß Ziff. 1 bemisst sich das Urlaubsentgelt nach dem durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat. Bei Verdiensterhöhungen nicht nur vorübergehender Natur, die während des Berechnungszeitraumes oder des Urlaubs eintreten, ist von dem erhöhten Verdienst auszugehen. Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgeltes außer Betracht (§ 11 des Bundesurlaubsgesetzes). Mit dem Urlaubsentgelt ist das zusätzliche Urlaubsgeld gemäß § 5 Ziff. 1 auszuzahlen. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Das Urlaubsentgelt und das zusätzliche Urlaubsgeld sind mit dem Anspruch auf den Lohn fällig. Im Übrigen gelten die §§ 5 und 6 nicht.
 
 3. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche nach Maßgabe des § 3 Ziff. 7 auf das folgende Kalenderjahr zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe der Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 12
+
+Urlaub für jugendliche Arbeitnehmer
+
 1. Der Urlaub von Arbeitnehmern, die am 1. Januar des Urlaubsjahres das 18. Lebensjahr noch nicht vollendet haben, beträgt 30 Arbeitstage. Für das Urlaubsentgelt und für das zusätzliche Urlaubsgeld gilt § 11 Ziff. 2. Im Übrigen gelten die gesetzlichen Bestimmungen.
 
 2. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche der Arbeitnehmer, die am 1. Januar des Folgejahres 18 Jahre alt sind, auf dieses zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe des § 11 Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 13
+
+Urlaub bei Altersteilzeit
+
 1. Der Urlaubsanspruch richtet sich auch während der Altersteilzeit nach den vorstehenden Bestimmungen. Sämtlicher dem Arbeitnehmer bis zum Beginn der Altersteilzeit zustehender Urlaub ist vor Eintritt in die Altersteilzeit zu gewähren und zu nehmen. Kann der Urlaub aus zwingenden Gründen ganz oder teilweise nicht mehr gewährt werden, so ist er abweichend von § 7 durch den Arbeitgeber abzugelten.
 
-2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen: a)Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.b)Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit. Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3. Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen:
+
+a) Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.
+
+b) Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+
+§ 14
+
+Abtretungsverbot
 
 Die Abtretung unmittelbarer Ansprüche der Arbeitnehmer gegen die Urlaubskasse ist nur mit deren Zustimmung zulässig.
+
+§ 15
+
+Aufbringung der Mittel
 
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Gemeinnützige Urlaubskasse des bayerischen Baugewerbes e.V.“ hat insbesondere die Aufgabe, die Urlaubsvergütung aus Mitteln zu sichern, die durch Beiträge aufgebracht werden. Der Arbeitgeber hat die zur Sicherung der Urlaubsvergütung notwendigen Mittel durch einen Beitrag, der in einem Prozentsatz der Bruttolohnsumme (das ist die Summe der Bruttoarbeitslöhne im Sinne von § 5 Ziff. 2) in einem besonderen Tarifvertrag festgelegt wird, aufzubringen.
 
 Der Arbeitgeber hat diesen Beitrag an die Kasse abzuführen. Die Urlaubskasse hat das unmittelbare Recht, den Beitrag zu fordern. Für die Einzahlung, Verwaltung und Auszahlung der Urlaubsvergütung gelten die Bestimmungen des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999 in der jeweils gültigen Fassung.
 
+§ 16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der Urlaubskasse gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die Urlaubskasse ist München. Das gilt nicht für Beitragsforderungen der Urlaubskasse gegen Arbeitgeber. Insoweit ist Erfüllungsort und Gerichtsstand Wiesbaden.
+
+§ 17
+
+Vertragsdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1984 in Kraft.
 
 Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 1999, schriftlich gekündigt werden.
 
-### Anlage 22 — (zu § 4 Absatz 4)
+### Anlage 22 — (zu § 4 Absatz 4) Urlaubsregelung für die gewerblichen Arbeitnehmer im Baugewerbe in Bayern vom 19. Mai 2006
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 242 - 245)
+
+§ 1
+
+Geltungsbereich
 
 1. Räumlicher Geltungsbereich: Das Gebiet des Freistaates Bayern.
 
 2. Betrieblicher Geltungsbereich: Alle Betriebe mit Betriebssitz im Gebiet des Freistaates Bayern, die unter den betrieblichen Geltungsbereich des Bundesrahmentarifvertrages für das Baugewerbe vom 4. Juli 2002 in der jeweils geltenden Fassung fallen.
 
 3. Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
+
+§ 2
+
+Urlaubsanspruch und Urlaubsdauer
 
 1. Der Arbeitnehmer hat in jedem Kalenderjahr (Urlaubsjahr) Anspruch auf 30 Arbeitstage bezahlten Erholungsurlaub.
 
@@ -8581,11 +12610,21 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Erkrankt der Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Urlaub nicht angerechnet. Der Arbeitnehmer hat sich jedoch nach terminmäßigem Ablauf seines Urlaubs oder, falls die Krankheit länger dauert, nach deren Beendigung dem Betrieb zur Arbeitsleistung zur Verfügung zu stellen. Der Antritt des restlichen Urlaubs ist nach Maßgabe des § 4 Ziff. 1 festzulegen.
 
+§ 3
+
+Ermittlung der Urlaubsdauer
+
 1. Bei Urlaubsantritt sind die dem Arbeitnehmer zustehenden vollen Urlaubstage (§ 2) nach Maßgabe der Beschäftigungstage zu ermitteln.
 
 2. Der Arbeitnehmer erwirbt nach jeweils 12 – als Schwerbehinderter nach jeweils 10,3 – Beschäftigungstagen Anspruch auf 1 Tag Urlaub.
 
-3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind Tage –an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist,–unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat,–für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat. an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist, unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat, für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat.
+3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind Tage
+
+– an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist,
+
+– unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat,
+
+– für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat.
 
 4. Volle Beschäftigungsmonate sind zu 30 Beschäftigungstagen zu zählen; die Beschäftigungstage eines angefangenen Beschäftigungsmonats sind auszuzählen.
 
@@ -8595,13 +12634,31 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 7. Zum Ende des Urlaubsjahres sind aus den unverbrauchten Beschäftigungstagen die Resturlaubsansprüche zu errechnen; Bruchteile von Urlaubstagen sind auf volle Urlaubstage kaufmännisch zu runden. Die Resturlaubsansprüche sind in das folgende Kalenderjahr zu übertragen.
 
+§ 4
+
+Urlaubsantritt
+
 1. Der Zeitpunkt des Urlaubsantritts ist unter Berücksichtigung der Wünsche des Arbeitnehmers und der Bedürfnisse des Betriebes vom Arbeitgeber unter Beachtung des Mitbestimmungsrechts des Betriebsrates festzulegen. Bei der Urlaubsgewährung darf keine Teilung des Urlaubs erfolgen, die den Erholungszweck gefährdet.
 
 2. Nimmt der Arbeitnehmer Urlaub, so ist der aus dem Vorjahr übertragene Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub zu gewähren, soweit hierfür eine Urlaubsvergütung nach § 5 erworben wurde.
 
-1. Die Urlaubsvergütung für den Urlaub gemäß § 2 beträgt 14,82 v. H, für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6.
+§ 5
 
-2. Bruttolohn ist a)der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,b)der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1, des Tarifvertrages über Sozialkassen im Baugewerbe), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden, der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1, des Tarifvertrages über Sozialkassen im Baugewerbe), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
+Urlaubsvergütung
+
+1. Die Urlaubsvergütung für den Urlaub gemäß § 2 beträgt 14,82 v. H, für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes.
+
+Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld.
+
+Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6.
+
+2. Bruttolohn ist
+
+a) der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,
+
+b) der nach §§ 40 a, 40 b und 52 Abs. 52 a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1, des Tarifvertrages über Sozialkassen im Baugewerbe), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.
+
+Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen, die für die Beendigung des Arbeitsverhältnisses gezahlt werden.
 
 3. Die Urlaubsvergütung für teilweise geltend gemachten Urlaub wird berechnet, indem die gemäß Ziff. 1 errechnete Urlaubsvergütung durch die Summe der gemäß § 3 ermittelten Urlaubstage geteilt und mit der Zahl der beanspruchten Urlaubstage vervielfacht wird.
 
@@ -8609,49 +12666,131 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Am Ende des Urlaubsjahres sind Restansprüche auf Urlaubsvergütung in das folgende Kalenderjahr zu übertragen.
 
-1. Für jede Ausfallstunde vor dem 1. Januar 2006, für die der Lohnausfall nicht vergütet worden ist, höchstens jedoch für insgesamt 1 200 Ausfallstunden im Urlaubsjahr, ist für die durch a)unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III,b)Zeiten einer Wehrübung,c)witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,d)vorübergehenden Arbeitsausfall infolge von Kurzarbeit unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III, Zeiten einer Wehrübung, witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März, vorübergehenden Arbeitsausfall infolge von Kurzarbeit eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
+§ 6
+
+Ausgleichsbeträge
+
+1. Für jede Ausfallstunde vor dem 1. Januar 2006, für die der Lohnausfall nicht vergütet worden ist, höchstens jedoch für insgesamt 1 200 Ausfallstunden im Urlaubsjahr, ist für die durch
+
+a) unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III,
+
+b) Zeiten einer Wehrübung,
+
+c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
+
+d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 2. Der Ausgleich beträgt einschließlich des zusätzlichen Urlaubsgeldes 1,66 €, höchstens jedoch 64,93 € je Kalenderwoche.
 
-1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er a)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,b)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,c)Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,d)in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,e)als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,f)nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird. länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein, länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben, Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht, in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt, als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde, nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
+§ 7
+
+Urlaubsabgeltung
+
+1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er
+
+a) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,
+
+b) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,
+
+c) Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,
+
+d) in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,
+
+e) als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,
+
+f) nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
 
 2. Der Anspruch auf Urlaubsabgeltung richtet sich gegen die Kasse. Dieser Anspruch ist nur zu erfüllen, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind oder bis zum Ablauf des Kalenderjahres nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendungen. In den von Ziff. 1 Buchst. c) erfassten Fällen ist jedoch abweichend von Satz 1 derjenige Arbeitgeber zur Auszahlung der Urlaubsabgeltung verpflichtet, bei dem der Arbeitnehmer zuletzt beschäftigt war.
+
+§ 8
+
+Verfallfristen
 
 1. Die Urlaubsansprüche und die Urlaubsabgeltungsansprüche verfallen mit Ablauf des Kalenderjahres, das auf das Jahr der Entstehung der Urlaubsansprüche folgt. Paragraph 15 BRTV ist ausgeschlossen.
 
 2. Der Anspruch des Arbeitgebers auf Erstattung der Bruttourlaubsvergütung gemäß dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) in der Fassung vom 20. Dezember 1999 in seiner jeweils gültigen Fassung erlischt, wenn er nicht bis zum 30. September des Kalenderjahres geltend gemacht worden ist, welches auf das Kalenderjahr folgt, in dem der Erstattungsanspruch entstanden ist, im Falle der Beendigung des Arbeitsverhältnisses jedoch bereits am 15. des zweiten auf den Monat der Beendigung folgenden Monats. Wird dieser Anspruch nicht fristgerecht geltend gemacht, verfällt er zugunsten der Urlaubskasse.
 
+§ 9
+
+Entschädigung durch die Urlaubskasse
+
 Nach Verfall der Urlaubsansprüche oder Urlaubsabgeltungsansprüche hat der Arbeitnehmer innerhalb eines weiteren Kalenderjahres Anspruch auf Entschädigung gegenüber der Kasse in Höhe der Urlaubsvergütung, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind. Dieser Anspruch besteht auch dann, wenn bis zum Ablauf von vier Kalenderjahren nach dem Verfall Beiträge nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen bzw. die Zahlung von Urlaubsabgeltungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung.
+
+§ 10
+
+Ansprüche bei Tod des Arbeitnehmers
 
 Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubsabgeltung oder Entschädigung auf den Erben über; auch der Urlaubsvergütungsanspruch richtet sich gegen die Kasse.
 
-1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen. Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Absatzes 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+§ 11
+
+Urlaub für volljährige Arbeitnehmer im Auslernjahr
+
+1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+
+Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Absatzes 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
 
 2. Für die Urlaubstage gemäß Ziff. 1 bemisst sich das Urlaubsentgelt nach dem durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat. Bei Verdiensterhöhungen nicht nur vorübergehender Natur, die während des Berechnungszeitraumes oder des Urlaubs eintreten, ist von dem erhöhten Verdienst auszugehen. Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgeltes außer Betracht (§ 11 des Bundesurlaubsgesetzes). Mit dem Urlaubsentgelt ist das zusätzliche Urlaubsgeld gemäß § 5 Ziff. 1 auszuzahlen. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Das Urlaubsentgelt und das zusätzliche Urlaubsgeld sind mit dem Anspruch auf den Lohn fällig. Im Übrigen gelten die §§ 5 und 6 nicht.
 
 3. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche nach Maßgabe des § 3 Ziff. 7 auf das folgende Kalenderjahr zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe der Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 12
+
+Urlaub für jugendliche Arbeitnehmer
+
 1. Der Urlaub von Arbeitnehmern, die am 1. Januar des Urlaubsjahres das 18. Lebensjahr noch nicht vollendet haben, beträgt 30 Arbeitstage. Für das Urlaubsentgelt und für das zusätzliche Urlaubsgeld gilt § 11 Ziff. 2. Im Übrigen gelten die gesetzlichen Bestimmungen.
 
 2. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche der Arbeitnehmer, die am 1. Januar des Folgejahres 18 Jahre alt sind, auf dieses zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe des § 11 Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 13
+
+Urlaub bei Altersteilzeit
+
 1. Der Urlaubsanspruch richtet sich auch während der Altersteilzeit nach den vorstehenden Bestimmungen. Sämtlicher dem Arbeitnehmer bis zum Beginn der Altersteilzeit zustehender Urlaub ist vor Eintritt in die Altersteilzeit zu gewähren und zu nehmen. Kann der Urlaub aus zwingenden Gründen ganz oder teilweise nicht mehr gewährt werden, so ist er abweichend von § 7 durch den Arbeitgeber abzugelten.
 
-2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen: a)Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.b)Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit. Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3. Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen:
+
+a) Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.
+
+b) Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+
+§ 14
+
+Abtretungsverbot
 
 Die Abtretung unmittelbarer Ansprüche der Arbeitnehmer gegen die Urlaubskasse ist nur mit deren Zustimmung zulässig.
+
+§ 15
+
+Aufbringung der Mittel
 
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Gemeinnützige Urlaubskasse des bayerischen Baugewerbes e.V.“ hat insbesondere die Aufgabe, die Urlaubsvergütung aus Mitteln zu sichern, die durch Beiträge aufgebracht werden. Der Arbeitgeber hat die zur Sicherung der Urlaubsvergütung notwendigen Mittel durch einen Beitrag, der in einem Prozentsatz der Bruttolohnsumme (das ist die Summe der Bruttoarbeitslöhne im Sinne von § 5 Ziff. 2) in einem besonderen Tarifvertrag festgelegt wird, aufzubringen.
 
 Der Arbeitgeber hat diesen Beitrag an die Kasse abzuführen. Die Urlaubskasse hat das unmittelbare Recht, den Beitrag zu fordern. Für die Einzahlung, Verwaltung und Auszahlung der Urlaubsvergütung gelten die Bestimmungen des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) in der Fassung vom 20. Dezember 1999 in der jeweils gültigen Fassung.
 
+§ 16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der Urlaubskasse gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die Urlaubskasse ist München. Das gilt nicht für Beitragsforderungen der Urlaubskasse gegen Arbeitgeber. Insoweit ist Erfüllungsort und Gerichtsstand Wiesbaden.
+
+§ 17
+
+Vertragsdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1984 in Kraft.
 
 Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 1999, schriftlich gekündigt werden.
 
-### Anlage 23 — (zu § 4 Absatz 5)
+### Anlage 23 — (zu § 4 Absatz 5) Urlaubsregelung für die gewerblichen Arbeitnehmer im Baugewerbe in Bayern vom 29. Juli 2005
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 246 - 250)
+
+§ 1
+
+Geltungsbereich
 
 1. Räumlicher Geltungsbereich: Das Gebiet des Freistaates Bayern.
 
@@ -8659,6 +12798,10 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 3. Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
 
+§ 2
+
+Urlaubsanspruch und Urlaubsdauer
+
 1. Der Arbeitnehmer hat in jedem Kalenderjahr (Urlaubsjahr) Anspruch auf 30 Arbeitstage bezahlten Erholungsurlaub.
 
 2. Für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen erhöht sich der Urlaub nach Maßgabe des § 125 Sozialgesetzbuch IX um 5 Arbeitstage.
@@ -8669,11 +12812,21 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Erkrankt der Arbeitnehmer während des Urlaubs, so werden die durch ärztliches Zeugnis nachgewiesenen Tage der Arbeitsunfähigkeit auf den Urlaub nicht angerechnet. Der Arbeitnehmer hat sich jedoch nach terminmäßigem Ablauf seines Urlaubs oder, falls die Krankheit länger dauert, nach deren Beendigung dem Betrieb zur Arbeitsleistung zur Verfügung zu stellen. Der Antritt des restlichen Urlaubs ist nach Maßgabe des § 4 Ziff. 1 festzulegen.
 
+§ 3
+
+Ermittlung der Urlaubsdauer
+
 1. Bei Urlaubsantritt sind die dem Arbeitnehmer zustehenden vollen Urlaubstage (§ 2) nach Maßgabe der Beschäftigungstage zu ermitteln.
 
 2. Der Arbeitnehmer erwirbt nach jeweils 12 – als Schwerbehinderter nach jeweils 10,3 – Beschäftigungstagen Anspruch auf 1 Tag Urlaub.
 
-3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind Tage –an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist,–unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat,–für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat. an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist, unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat, für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat.
+3. Beschäftigungstage sind alle Kalendertage des Bestehens von Arbeitsverhältnissen in Betrieben des Baugewerbes während des Urlaubsjahres. Ausgenommen hiervon sind Tage
+
+– an denen der Arbeitnehmer der Arbeit unentschuldigt ferngeblieben ist,
+
+– unbezahlten Urlaubs, wenn dieser länger als 14 Kalendertage gedauert hat,
+
+– für die der arbeitsunfähig erkrankte Arbeitnehmer weder Arbeitsentgelt noch Krankengeld oder Verletztengeld erhalten hat.
 
 4. Volle Beschäftigungsmonate sind zu 30 Beschäftigungstagen zu zählen; die Beschäftigungstage eines angefangenen Beschäftigungsmonats sind auszuzählen.
 
@@ -8683,15 +12836,40 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 7. Zum Ende des Urlaubsjahres sind aus den unverbrauchten Beschäftigungstagen die Resturlaubsansprüche zu errechnen; Bruchteile von Urlaubstagen sind auf volle Urlaubstage kaufmännisch zu runden. Die Resturlaubsansprüche sind in das folgende Kalenderjahr zu übertragen.
 
+§ 4
+
+Urlaubsantritt
+
 1. Der Zeitpunkt des Urlaubsantritts ist unter Berücksichtigung der Wünsche des Arbeitnehmers und der Bedürfnisse des Betriebes vom Arbeitgeber unter Beachtung des Mitbestimmungsrechts des Betriebsrates festzulegen. Bei der Urlaubsgewährung darf keine Teilung des Urlaubs erfolgen, die den Erholungszweck gefährdet.
 
 2. Nimmt der Arbeitnehmer Urlaub, so ist der aus dem Vorjahr übertragene Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub zu gewähren.
 
-3. Soweit nach § 4 Nr. 5.4 Abs. 4 BRTV als Winterausfallgeld-Vorausleistung Urlaub in Anspruch genommen wird, ist Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub einzusetzen. Unter Einbeziehung des zusätzlichen Urlaubsgeldes werden mit der Vergütung für einen Urlaubstag= 10 Ausfallstunden,zwei Urlaubstage= 20 Ausfallstunden,drei Urlaubstage= 30 Ausfallstunden ausgeglichen. Bei weniger als jeweils zehn Ausfallstunden wird für jede Ausfallstunde ein Zehntel der Urlaubsvergütung für einen Urlaubstag ausgezahlt. Der Restbetrag wird mit den Reststunden auf dem Ansparkonto gutgeschrieben, soweit noch nicht für insgesamt 30 Ausfallstunden Winterausfallgeld-Vorausleistungen erbracht worden sind, anderenfalls ausgezahlt.
+3. Soweit nach § 4 Nr. 5.4 Abs. 4 BRTV als Winterausfallgeld-Vorausleistung Urlaub in Anspruch genommen wird, ist Resturlaub vor dem im laufenden Kalenderjahr erworbenen Urlaub einzusetzen. Unter Einbeziehung des zusätzlichen Urlaubsgeldes werden mit der Vergütung für
 
-1. Die Urlaubsvergütung für den Urlaub gemäß § 2 beträgt 14,82 v. H. für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes. Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld. Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6.
+| einen Urlaubstag | = 10 Ausfallstunden, |
+| --- | --- |
+| zwei Urlaubstage | = 20 Ausfallstunden, |
+| drei Urlaubstage | = 30 Ausfallstunden |
 
-2. Bruttolohn ist a)der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,b)der nach §§ 40 a, 40 b und § 52 Abs. 52a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1, des Tarifvertrages über Sozialkassen im Baugewerbe), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen im Sinne von § 3 Nr. 9 EStG. der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden, der nach §§ 40 a, 40 b und § 52 Abs. 52a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1, des Tarifvertrages über Sozialkassen im Baugewerbe), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung. Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen im Sinne von § 3 Nr. 9 EStG.
+ausgeglichen. Bei weniger als jeweils zehn Ausfallstunden wird für jede Ausfallstunde ein Zehntel der Urlaubsvergütung für einen Urlaubstag ausgezahlt. Der Restbetrag wird mit den Reststunden auf dem Ansparkonto gutgeschrieben, soweit noch nicht für insgesamt 30 Ausfallstunden Winterausfallgeld-Vorausleistungen erbracht worden sind, anderenfalls ausgezahlt.
+
+§ 5
+
+Urlaubsvergütung
+
+1. Die Urlaubsvergütung für den Urlaub gemäß § 2 beträgt 14,82 v. H. für Schwerbehinderte im Sinne der gesetzlichen Bestimmungen 17,29 v. H. des Bruttolohnes.
+
+Die Urlaubsvergütung besteht aus dem Urlaubsentgelt in Höhe von 11,4 v. H. – bei Schwerbehinderten in Höhe von 13,3 v. H. – des Bruttolohnes und dem zusätzlichen Urlaubsgeld.
+
+Das zusätzliche Urlaubsgeld beträgt 30 v. H. des Urlaubsentgeltes. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Zu der Urlaubsvergütung gehören auch die vor dem 1. Januar 2006 entstandenen Ausgleichsbeträge gemäß § 6.
+
+2. Bruttolohn ist
+
+a) der für die Berechnung der Lohnsteuer zugrunde zu legende und in die Lohnsteuerkarte oder die Lohnsteuerbescheinigung einzutragende Bruttoarbeitslohn einschließlich der Sachbezüge, die nicht pauschal nach § 40 EStG versteuert werden,
+
+b) der nach §§ 40 a, 40 b und § 52 Abs. 52a EStG pauschal zu versteuernde Bruttoarbeitslohn mit Ausnahme des Beitrags für die tarifliche Zusatzversorgung der Arbeitnehmer (§ 18 Abs. 2 Satz 2 und Abs. 3, Satz 2 und § 19 Abs. 1, des Tarifvertrages über Sozialkassen im Baugewerbe), des Arbeitgeberanteils an der Finanzierung der Tariflichen Zusatzrente (§ 2 Abs. 1 bis 5 des Tarifvertrages über eine Zusatzrente im Baugewerbe) sowie des Beitrages zu einer Gruppen-Unfallversicherung.
+
+Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betriebliche Zahlungen mit gleichem Charakter (z. B. Weihnachtsgeld, Jahressonderzahlung), Urlaubsabgeltungen gemäß § 7 und Abfindungen im Sinne von § 3 Nr. 9 EStG.
 
 3. Die Urlaubsvergütung für teilweise geltend gemachten Urlaub wird berechnet, indem die gemäß Ziff. 1 errechnete Urlaubsvergütung durch die Summe der gemäß § 3 ermittelten Urlaubstage geteilt und mit der Zahl der beanspruchten Urlaubstage vervielfacht wird.
 
@@ -8699,49 +12877,131 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 5. Am Ende des Urlaubsjahres sind Restansprüche auf Urlaubsvergütung in das folgende Kalenderjahr zu übertragen.
 
-1. Für jede Ausfallstunde vor dem 1. Januar 2006, für die der Lohnausfall nicht vergütet worden ist, höchstens jedoch für insgesamt 1 200 Ausfallstunden im Urlaubsjahr, ist für die durch a)unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III,b)Zeiten einer Wehrübung,c)witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,d)vorübergehenden Arbeitsausfall infolge von Kurzarbeit unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III, Zeiten einer Wehrübung, witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März, vorübergehenden Arbeitsausfall infolge von Kurzarbeit eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
+§ 6
+
+Ausgleichsbeträge
+
+1. Für jede Ausfallstunde vor dem 1. Januar 2006, für die der Lohnausfall nicht vergütet worden ist, höchstens jedoch für insgesamt 1 200 Ausfallstunden im Urlaubsjahr, ist für die durch
+
+a) unverschuldete Arbeitsunfähigkeit infolge von Krankheit bis zu dem Beginn des Bezuges von Arbeitslosengeld nach § 125 Abs. 1 SGB III,
+
+b) Zeiten einer Wehrübung,
+
+c) witterungsbedingten Arbeitsausfall in der Zeit vom 1. November bis 31. März,
+
+d) vorübergehenden Arbeitsausfall infolge von Kurzarbeit
+
+eintretende Verminderung des der Berechnung der Urlaubsvergütung zugrunde liegenden Bruttolohnes ein Ausgleich zu zahlen.
 
 2. Der Ausgleich beträgt einschließlich des zusätzlichen Urlaubsgeldes 1,66 €, höchstens jedoch 64,93 € je Kalenderwoche.
 
-1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er a)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,b)länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,c)Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,d)in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,e)als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,f)nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird. länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein, länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben, Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht, in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt, als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde, nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
+§ 7
+
+Urlaubsabgeltung
+
+1. Der Arbeitnehmer hat nur dann einen Anspruch auf Urlaubsabgeltung in Höhe der Urlaubsvergütung, wenn er
+
+a) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat, ohne arbeitslos zu sein,
+
+b) länger als drei Monate nicht mehr in einem Arbeitsverhältnis zu einem von diesem Tarifvertrag erfassten Betrieb gestanden hat und berufsunfähig oder auf nicht absehbare Zeit außerstande ist, seinen bisherigen Beruf im Baugewerbe auszuüben,
+
+c) Altersrente oder Rente wegen Erwerbsunfähigkeit bezieht,
+
+d) in ein Angestellten- oder Ausbildungsverhältnis zu einem Betrieb des Baugewerbes überwechselt,
+
+e) als Gelegenheitsarbeiter, Werkstudent, Praktikant oder in ähnlicher Weise beschäftigt war und das Arbeitsverhältnis vor mehr als drei Monaten beendet wurde,
+
+f) nicht mehr von diesem Tarifvertrag erfasst wird, ohne dass sein Arbeitsverhältnis endet, und er nicht innerhalb von drei Monaten erneut von diesem Tarifvertrag erfasst wird.
 
 2. Der Anspruch auf Urlaubsabgeltung richtet sich gegen die Kasse. Dieser Anspruch ist nur zu erfüllen, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind oder bis zum Ablauf des Kalenderjahres nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendungen. In den von Ziff. 1 Buchst. c) erfassten Fällen ist jedoch abweichend von Satz 1 derjenige Arbeitgeber zur Auszahlung der Urlaubsabgeltung verpflichtet, bei dem der Arbeitnehmer zuletzt beschäftigt war.
+
+§ 8
+
+Verfallfristen
 
 1. Die Urlaubsansprüche und die Urlaubsabgeltungsansprüche verfallen mit Ablauf des Kalenderjahres, das auf das Jahr der Entstehung der Urlaubsansprüche folgt. § 15 BRTV ist ausgeschlossen.
 
 2. Der Anspruch des Arbeitgebers auf Erstattung der Bruttourlaubsvergütung gemäß dem Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in seiner jeweils gültigen Fassung erlischt, wenn er nicht bis zum 30. September des Kalenderjahres geltend gemacht worden ist, welches auf das Kalenderjahr folgt, in dem der Erstattungsanspruch entstanden ist, im Falle der Beendigung des Arbeitsverhältnisses jedoch bereits am 15. des zweiten auf den Monat der Beendigung folgenden Monats. Wird dieser Anspruch nicht fristgerecht geltend gemacht, verfällt er zugunsten der Urlaubskasse.
 
+§ 9
+
+Entschädigung durch die Urlaubskasse
+
 Nach Verfall der Urlaubsansprüche oder Urlaubsabgeltungsansprüche hat der Arbeitnehmer innerhalb eines weiteren Kalenderjahres Anspruch auf Entschädigung gegenüber der Kasse in Höhe der Urlaubsvergütung, soweit Beiträge für die Urlaubsansprüche des jeweiligen Urlaubsjahres bereits geleistet worden sind. Dieser Anspruch besteht auch dann, wenn bis zum Ablauf von vier Kalenderjahren nach dem Verfall Beiträge nachentrichtet werden und nicht für die Erstattung von Urlaubsvergütungen bzw. die Zahlung von Urlaubsabgeltungen verwendet worden oder zum Ausgleich für geleistete Erstattungen zu verwenden sind. §§ 366, 367 BGB finden keine Anwendung.
+
+§ 10
+
+Ansprüche bei Tod des Arbeitnehmers
 
 Bei Tod des Arbeitnehmers gehen dessen Ansprüche auf Urlaubsvergütung, Urlaubsabgeltung oder Entschädigung auf den Erben über; auch der Urlaubsvergütungsanspruch richtet sich gegen die Kasse.
 
-1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen. Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Absatzes 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+§ 11
+
+Urlaub für volljährige Arbeitnehmer im Auslernjahr
+
+1. Bei der Ermittlung der Urlaubsdauer für Arbeitnehmer, die spätestens am 1. Januar des Urlaubsjahres das 18. Lebensjahr vollendet haben und in diesem Jahr Auszubildende in einem Betrieb des Baugewerbes waren, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Urlaubsjahr als Beschäftigungstage. Im Urlaubsjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
+
+Bei der Ermittlung der Urlaubsdauer für volljährige Arbeitnehmer im Sinne des Absatzes 1, die im Vorjahr aus einem Ausbildungsverhältnis zu einem Betrieb des Baugewerbes ausgeschieden sind und deren Arbeitsverhältnis im Urlaubsjahr bis spätestens zum 1. Juli begründet worden ist, gelten die Tage des Bestehens des Ausbildungsverhältnisses im Vorjahr als Beschäftigungstage. Im Vorjahr während des Ausbildungsverhältnisses entstandener und gewährter Urlaub ist auf die Urlaubsdauer anzurechnen.
 
 2. Für die Urlaubstage gemäß Ziff. 1 bemisst sich das Urlaubsentgelt nach dem durchschnittlichen Arbeitsverdienst, den der Arbeitnehmer in den letzten dreizehn Wochen vor dem Beginn des Urlaubs erhalten hat. Bei Verdiensterhöhungen nicht nur vorübergehender Natur, die während des Berechnungszeitraumes oder des Urlaubs eintreten, ist von dem erhöhten Verdienst auszugehen. Verdienstkürzungen, die im Berechnungszeitraum infolge von Kurzarbeit, Arbeitsausfällen oder unverschuldeter Arbeitsversäumnis eintreten, bleiben für die Berechnung des Urlaubsentgeltes außer Betracht (§ 11 des Bundesurlaubsgesetzes). Mit dem Urlaubsentgelt ist das zusätzliche Urlaubsgeld gemäß § 5 Ziff. 1 auszuzahlen, mit der Maßgabe, dass das erhöhte zusätzliche Urlaubsgeld gemäß § 5 Ziff. 1 für den nach dem 30. Juni 1999 gewährten tariflichen Urlaub zu zahlen ist. Es kann auf betrieblich gewährtes zusätzliches Urlaubsgeld angerechnet werden. Das Urlaubsentgelt und das zusätzliche Urlaubsgeld sind mit dem Anspruch auf den Lohn fällig. Im Übrigen gelten die §§ 5 und 6 nicht.
 
 3. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche nach Maßgabe des § 3 Ziff. 7 auf das folgende Kalenderjahr zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe der Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 12
+
+Urlaub für jugendliche Arbeitnehmer
+
 1. Der Urlaub von Arbeitnehmern, die am 1. Januar des Urlaubsjahres das 18. Lebensjahr noch nicht vollendet haben, beträgt 30 Arbeitstage. Für das Urlaubsentgelt und für das zusätzliche Urlaubsgeld gilt § 11 Ziff. 2. Im Übrigen gelten die gesetzlichen Bestimmungen.
 
 2. Am Ende des Urlaubsjahres sind die Resturlaubsansprüche der Arbeitnehmer, die am 1. Januar des Folgejahres 18 Jahre alt sind, auf dieses zu übertragen. Die Vergütung für die Resturlaubsansprüche ist zum Ende des Urlaubsjahres nach Maßgabe des § 11 Ziff. 2 zu berechnen und auf das folgende Kalenderjahr zu übertragen.
 
+§ 13
+
+Urlaub bei Altersteilzeit
+
 1. Der Urlaubsanspruch richtet sich auch während der Altersteilzeit nach den vorstehenden Bestimmungen. Sämtlicher dem Arbeitnehmer bis zum Beginn der Altersteilzeit zustehender Urlaub ist vor Eintritt in die Altersteilzeit zu gewähren und zu nehmen. Kann der Urlaub aus zwingenden Gründen ganz oder teilweise nicht mehr gewährt werden, so ist er abweichend von § 7 durch den Arbeitgeber abzugelten.
 
-2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen: a)Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.b)Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit. Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3. Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+2. Vereinbaren Arbeitnehmer und Arbeitgeber wechselnde Phasen von Monaten der Arbeitsleistung (Arbeitsphase) und Monaten der Freistellung von der Arbeitsleistung (Freistellungsphase), so gelten für den Urlaubsanspruch in der Freistellungsphase folgende Regelungen:
+
+a) Alle Kalendertage während des Bestehens des Altersteilzeitarbeitsverhältnisses – auch während der Freistellungsphase – gelten als Beschäftigungstage gemäß § 3.
+
+b) Im ersten Kalendermonat der Freistellungsphase ist die Urlaubsvergütung für den noch nicht verfallenen Urlaubsanspruch aus der Arbeitsphase auszuzahlen. Im letzten Kalendermonat der Freistellungsphase, spätestens in jedem sechsten Kalendermonat der Freistellungsphase (Auszahlungsmonat), ist die bis zum Ablauf des fünften Kalendermonats der Freistellungsphase erworbene Urlaubsvergütung vom Arbeitgeber an den Arbeitnehmer auszuzahlen. Mit der Auszahlung der Urlaubsvergütung gilt der Urlaub als gewährt. Für die im Auszahlungsmonat als gewährt geltenden Urlaubstage besteht kein Anspruch auf Arbeitsentgelt für die Altersteilzeitarbeit.
+
+§ 14
+
+Abtretungsverbot
 
 Die Abtretung unmittelbarer Ansprüche der Arbeitnehmer gegen die Urlaubskasse ist nur mit deren Zustimmung zulässig.
+
+§ 15
+
+Aufbringung der Mittel
 
 Die als gemeinsame Einrichtung der Tarifvertragsparteien bestehende „Gemeinnützige Urlaubskasse des bayerischen Baugewerbes e.V.“ hat insbesondere die Aufgabe, die Urlaubsvergütung aus Mitteln zu sichern, die durch Beiträge aufgebracht werden. Der Arbeitgeber hat die zur Sicherung der Urlaubsvergütung notwendigen Mittel durch einen Beitrag, der in einem Prozentsatz der Bruttolohnsumme (das ist die Summe der Bruttoarbeitslöhne im Sinne von § 5 Ziff. 2) in einem besonderen Tarifvertrag festgelegt wird, aufzubringen.
 
 Der Arbeitgeber hat diesen Beitrag an die Kasse abzuführen. Die Urlaubskasse hat das unmittelbare Recht, den Beitrag zu fordern. Für die Einzahlung, Verwaltung und Auszahlung der Urlaubsvergütung gelten die Bestimmungen des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in der jeweils gültigen Fassung.
 
+§ 16
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der Urlaubskasse gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen die Urlaubskasse ist München. Das gilt nicht für Beitragsforderungen der Urlaubskasse gegen Arbeitgeber. Insoweit ist Erfüllungsort und Gerichtsstand Wiesbaden.
+
+§ 17
+
+Vertragsdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 1984 in Kraft.
 
 Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum 31. Dezember 1999, schriftlich gekündigt werden.
 
-### Anlage 24 — (zu § 5)
+### Anlage 24 — (zu § 5) Tarifvertrag über das Verfahren für die Berufsbildung im Berliner Baugewerbe (Verfahrenstarifvertrag Berufsbildung Berlin) vom 10.Dezember 2002
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 251 - 252)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich: Das Gebiet des Landes Berlin.
 
@@ -8749,11 +13009,23 @@ Er kann mit einer Frist von sechs Monaten jeweils zum 31. Dezember, erstmals zum
 
 (3) Persönlicher Geltungsbereich: Personen, die unter den persönlichen Geltungsbereich des Tarifvertrages über die Berufsbildung im Baugewerbe (BBTV) fallen.
 
+§ 2
+
+Sozialkasse des Berliner Baugewerbes
+
 Die im weiteren als Sozialkasse bezeichnete Kasse ist die Sozialkasse des Berliner Baugewerbes.
+
+§ 3
+
+Wegekostenerstattung
 
 (1) Gewerbliche Auszubildende haben Anspruch auf Wegekostenerstattung gem. § 7 Nr. 5 des Bundesrahmentarifvertrages (BRTV) für jeden Tag der betrieblichen Ausbildung außerhalb des Betriebssitzes, der überbetrieblichen Ausbildung sowie für jeden Berufsschultag, an dem sie die jeweilige Ausbildungsstätte aufsuchen. Daneben bestehen keine Ansprüche auf Fahrtkostenerstattung. Die Sozialkasse erstattet dem Arbeitgeber die tariflichen Wegekosten zuzüglich eines Ausgleichs für die zu leistenden Sozialaufwendungen von 20 %. Die Wegekostenerstattung erfolgt nur für die Zeiten, für die auch eine Ausbildungsvergütung erstattet wird. Sie erfolgt zusammen mit der Erstattung der Ausbildungsvergütung.
 
 (2) Absatz 1 gilt auch für technische und kaufmännische Auszubildende entsprechend. § 7 Nr. 3.1 und 3.2 des Rahmentarifvertrages für die Angestellten und Poliere des Baugewerbes vom 04. Juli 2002 in der jeweils geltenden Fassung findet keine Anwendung.
+
+§ 4
+
+Verfahren bei Erstattung der Ausbildungsvergütung und der Wegekosten
 
 (1) Der Arbeitgeber hat der Sozialkasse die Begründung eines Ausbildungsverhältnisses durch Übersendung einer Kopie des von der Handwerkskammer bzw. Industrie- und Handelskammer bestätigten Ausbildungsvertrages anzuzeigen. Bestand zuvor bereits ein Arbeitsverhältnis zu einem anderen Baubetrieb, ist darüber hinaus die Arbeitnehmernummer mitzuteilen.
 
@@ -8763,6 +13035,10 @@ Die im weiteren als Sozialkasse bezeichnete Kasse ist die Sozialkasse des Berlin
 
 (4) Nach Übersendung der Bescheinigung über die Resturlaubsansprüche erhält der Auszubildende von der Sozialkasse eine Abschlussbescheinigung, die zugleich den Wartezeitennachweis für die Zusatzversorgung enthält.
 
+§ 5
+
+Verfahren bei Erstattung überbetrieblicher Ausbildungskosten
+
 (1) Die Erstattung der überbetrieblichen Ausbildungskosten erfolgt durch die Sozialkasse direkt gegenüber der Ausbildungsstätte aufgrund der von dieser eingereichten mit Stempel und rechtsverbindlicher Unterschrift versehenen Abrechnungsliste.
 
 (2) Auf der Abrechnungsliste sind für jeden Auszubildenden die Arbeitnehmerkonto-Nr., der Name des Auszubildenden, der Ausbildungsbetrieb, die Ausbildungszeit und die abgerechneten Ausbildungstagewerke sowie der Erstattungsbetrag anzugeben. Die Ausbildungsstätte ist zu einer beleglosen Abrechnung mittels elektronischer Datenübermittlung nach Maßgabe der mit der Sozialkasse getroffenen Vereinbarung berechtigt.
@@ -8771,27 +13047,61 @@ Die im weiteren als Sozialkasse bezeichnete Kasse ist die Sozialkasse des Berlin
 
 (4) Die Sozialkasse ist nicht berechtigt, diese Erstattungen mit Beitragsforderungen oder anderen Forderungen der Sozialkasse gegen den Arbeitgeber zu verrechnen oder insoweit ein Zurückbehaltungsrecht auszuüben.
 
+§ 6
+
+Erstattung der Ausbildungsvergütung im Spitzenausgleichsverfahren
+
 Dem Arbeitgeber, der am Spitzenausgleichsverfahren teilnimmt, erstattet die Sozialkasse die von ihm an den Auszubildenden ausgezahlte Urlaubsvergütung im Wege der Saldierung mit Beitragsansprüchen nach Maßgabe des § 23 VTV. Die Erstattung der Ausbildungsvergütung setzt voraus, dass die gemäß § 4 erforderlichen Nachweise jeweils bis zum 15. des auf den betreffenden Ausbildungsmonat folgenden Monats geführt und ordnungsgemäße Meldungen nach § 6 VTV abgegeben werden.
+
+§ 7
+
+Erstattung von Urlaubsvergütungen
 
 Die Erstattung von Urlaubskosten ist in den Erstattungsbeträgen gemäß § 19 BBTV enthalten. Darüber hinaus werden Urlaubskosten nicht erstattet.
 
+§ 8
+
+Beitrag
+
 Der Arbeitgeber hat zur Aufbringung der Mittel für die Ausbildungskostenerstattung einen Beitrag in Höhe von 1,65% der Bruttolohnsumme an die Sozialkasse abzuführen. Auf diesen Beitrag hat die Sozialkasse einen unmittelbaren Anspruch. Der Beitrag ist Teil des Gesamtbeitrages i. S. v. § 18 Abs. 3 VTV. Einzugsstelle ist die Zusatzversorgungskasse des Baugewerbes VVaG.
+
+§ 9
+
+Prüfungsrecht
 
 Beauftragten der Sozialkasse ist auf Verlangen Einsicht in die für die Durchführung des Verfahrens notwendigen Unterlagen zu gestatten.
 
+§ 10
+
+Erfüllungsort und Gerichtsstand
+
 Erfüllungsort und Gerichtsstand für Ansprüche der Sozialkasse gegen Arbeitgeber und Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Auszubildenden gegen die Sozialkasse ist Berlin.
+
+§ 11
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 01. Januar 2003 in Kraft und kann mit einer Frist von 6 Monaten, jeweils zum 31.8., erstmals zum 31.8.2004, gekündigt werden. Unabhängig davon tritt dieser Tarifvertrag ohne Kündigung mit dem Zeitpunkt außer Kraft, in dem die §§ 18 bis 27, 29 und 32 des Tarifvertrages über die Berufsbildung im Baugewerbe (BBTV) vom 29.01.1987 außer Kraft treten.
 
 (2) Der Tarifvertrag über das Verfahren für die Berufsbildung im Berliner Baugewerbe (Verfahrenstarifvertrag Berufsbildung) vom 1. August 1995 tritt mit Ablauf des 31. Dezember 2002 außer Kraft.
 
-### Anlage 25 — (zu § 6)
+### Anlage 25 — (zu § 6) Tarifvertrag über Sozialaufwandserstattung im Berliner Baugewerbe – gewerbliche Arbeitnehmer – vom 17. Dezember 2002
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 253 - 254)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich: Das Gebiet des Landes Berlin.
 
 (2) Betrieblicher Geltungsbereich: Betriebe, die unter den betrieblichen Geltungsbereich des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) in der jeweils geltenden Fassung fallen.
 
 (3) Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
+
+§ 2
+
+Sozialaufwandserstattungssatz
 
 (1) Die Sozialkasse des Berliner Baugewerbes erstattet dem Arbeitgeber neben ausgezahlten Urlaubsvergütungen und Lohnausgleichsbeträgen nach den Bestimmungen des VTV einen Zuschlag auf die ausgezahlten Beträge als Ausgleich für die von ihm zu leistenden Sozialaufwendungen (Sozialaufwandserstattungssatz). Der Sozialaufwandserstattungssatz beträgt 45 % auf die ausgezahlten Urlaubsvergütungen und 20 % auf die ausgezahlten Lohnausgleichsbeträge.
 
@@ -8803,23 +13113,53 @@ Verlegt ein Betrieb seinen Sitz aus Berlin in das übrige Bundesgebiet ohne aus 
 
 (3) Soweit Arbeitgebern für witterungsbedingten Arbeitsausfall nach § 4 Nr. 6.4 BRTV der Anspruch auf Entschädigung verfallener Urlaubsansprüche abgetreten wurde, erstattet die Sozialkasse den Arbeitgebern 45 % des Abtretungsbetrages als Sozialaufwandserstattung.
 
+§ 3
+
+Beitragshöhe und -abführung
+
 Der Beitrag zur Finanzierung der in § 2 geregelten Leistungen wird als Teil des Gesamtbeitrages nach den Bestimmungen des VTV erhoben.
+
+§ 4
+
+Verfallfrist
 
 (1) Die Ansprüche der Sozialkasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend.
 
 (2) Absatz 1 gilt nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 5
+
+Rückforderung von Leistungen
+
 Hat die Sozialkasse dem Arbeitgeber gegenüber Leistungen erbracht, auf die dieser zum Abrechnungszeitpunkt keinen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Sozialkasse berechtigt, diese zurückzufordern und hat für die Zeit zwischen Leistungsgewährung und Rückzahlung Anspruch auf Verzugszinsen in gesetzlicher Höhe.
+
+§ 6
+
+Erfüllungsort und Gerichtsstand
 
 Erfüllungsort und Gerichtsstand für Ansprüche der Sozialkasse gegen Arbeitgeber sowie für Ansprüche der Arbeitgeber gegen die Sozialkasse ist Berlin.
 
+§ 7
+
+Allgemeinverbindlicherklärung
+
 Die Tarifvertragsparteien verpflichten sich, die Allgemeinverbindlicherklärung dieses Tarifvertrages unverzüglich zu beantragen.
+
+§ 8
+
+Inkrafttreten/Vertragsdauer
 
 (1) Dieser Tarifvertrag tritt am 01. Juli 2003 in Kraft. Der Tarifvertrag kann mit einer Frist von 6 Monaten – jeweils zum 31. Dezember, erstmalig zum 31. Dezember 2004 – gekündigt werden.
 
 (2) Der Tarifvertrag über die Sozialaufwandserstattung im Berliner Baugewerbe vom 05. Dezember 1997 tritt mit Ablauf des 30. Juni 2003 außer Kraft.
 
-### Anlage 26 — (zu § 7 Absatz 1)
+### Anlage 26 — (zu § 7 Absatz 1) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 3. Mai 2013, zuletzt geändert durch Tarifvertrag vom 24.November 2015
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 255 - 268)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -8991,7 +13331,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 20 des Tarifvertrages über eine zusätzliche Altersversorgung im Baugewerbe (TZA Bau) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -9003,6 +13355,14 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (5) Erlangt die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so hat sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
 
+Abschnitt II
+
+Meldungen
+
+§ 4
+
+Elektronische Meldungen
+
 (1) Jeder Arbeitgeber hat seine Mitteilungspflichten gegenüber der zuständigen Kasse über den von dieser eingerichteten Onlineservice zu erfüllen (elektronisches Meldeverfahren).
 
 (2) Auf Antrag des Arbeitgebers hat die zuständige Kasse den Arbeitgeber von der Pflicht zur elektronischen Meldung zu befreien, wenn er nachweist, dass diese für ihn wirtschaftlich oder persönlich unzumutbar ist. Bis zur Entscheidung über seinen Antrag bleibt der Arbeitgeber zur nichtelektronischen Meldung berechtigt.
@@ -9010,6 +13370,10 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 (3) Die vom Arbeitgeber abgegebenen elektronischen Meldungen sind ohne Unterschrift bindend. Nichtelektronische Meldungen bedürfen der Bestätigung ihrer Vollständigkeit und Richtigkeit durch Unterschrift des Arbeitgebers.
 
 (4) Die Regelungen der Absätze 1 und 3 gelten ab dem 1. April 2015 auch für Betriebe, die keine gewerblichen Arbeitnehmer beschäftigen.
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Betrieb, auch wenn er keine gewerblichen Arbeitnehmer beschäftigt, verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -9044,6 +13408,10 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 2. das Finanzamt und dessen Adresse, an welches die Lohnsteuer abgeführt wird, sowie die Steuernummern des Arbeitgebers und des Arbeitnehmers
 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
+
+§ 6
+
+Gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat der ULAK für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
@@ -9129,6 +13497,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
 
+§ 7
+
+Angestellte
+
 (1) Der Arbeitgeber ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes mitzuteilen:
 
 1. Name, Vorname, Geburtsdatum und Adresse des Hauptwohnsitzes des Angestellten
@@ -9145,11 +13517,19 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (3) Der Arbeitgeber mit Betriebssitz im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin hat die in Absatz 1 genannten Angaben für die bei ihm im Januar 2016 beschäftigten Angestellten bis zum 15. Februar 2016 mitzuteilen.
 
+§ 8
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 9
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle mitzuteilen:
 
@@ -9164,6 +13544,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 10
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Ausbildungsbetrieb der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Ausbildungsbetrieb der Einzugsstelle mitzuteilen:
 
@@ -9193,6 +13577,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Ausbildungsbetriebe mit Betriebssitz im Land Berlin.
 
+§ 11
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Ausbildungsbetrieb vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 10 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Ausbildungsbetrieb für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -9201,11 +13589,23 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 12
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber durch Banküberweisung oder Gutschrift auf dem Beitragskonto nach § 18 Abs. 2 monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 13
+
+Urlaubsabgeltung
 
 (1) Die ULAK zahlt dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -9215,9 +13615,21 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 14
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Sozialkassenbeiträge
+
+§ 15
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Finanzierung der tarifvertraglich festgelegten Leistungen als Sozialkassenbeitrag einen Gesamtbetrag von 17,2 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Die darin enthaltenen Prozentsätze für das Urlaubsverfahren betragen 14,5 v. H., für das Berufsbildungsverfahren 2,1 v. H. und für die Zusatzversorgung 0,6 v. H.
 
@@ -9237,6 +13649,10 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (6) Zur Finanzierung der Zusatzversorgung eines Dienstpflichtigen hat der Arbeitgeber einen monatlichen Beitrag von 15,00 €, der in Abs. 2 oder in Abs. 3 Unterabs. 1 genannte Arbeitgeber einen monatlichen Beitrag von 93,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Dreißigstel des jeweiligen Betrages zu zahlen.
 
+§ 16
+
+Beitrag für Angestellte und Auszubildende
+
 (1) Zur Finanzierung der Zusatzversorgung der Angestellten hat der Arbeitgeber für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses der von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag an die Einzugsstelle abzuführen.
 
 (2) Der monatliche Beitrag beträgt für
@@ -9253,9 +13669,17 @@ b) Arbeitgeber mit Betriebssitz im Gebiet der neuen Bundesländer und des Osttei
 
 (6) Zur Finanzierung der Zusatzversorgung eines Dienstpflichtigen hat der Arbeitgeber einen monatlichen Beitrag von 25,00 €, der in Abs. 2 Buchstabe a) genannte Arbeitgeber einen monatlichen Beitrag von 79,50 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Dreißigstel des jeweiligen Betrages zu zahlen.
 
+§ 17
+
+Mindestbeitrag für die Berufsbildung
+
 Zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Berufsbildungsverfahren haben die Betriebe, auch wenn sie keine gewerblichen Arbeitnehmer beschäftigen, unter Anrechnung auf den Beitragsanteil nach § 15 Abs. 1 bis 3 einen jährlichen Betrag für den Zeitraum Oktober bis September des Folgejahres in Höhe von mindestens 900,00 € spätestens bis zum 20. November nach diesem Zeitraum zu zahlen. Entsteht oder endet die Beitragspflicht im Laufe dieses Zeitraumes, so ist für jeden angefangenen Kalendermonat ein Zwölftel des jährlichen Mindestbeitrages abzuführen.
 
 Erstmals ist für den Zeitraum April bis September 2015 abweichend von Satz 1 ein Mindestbeitrag in Höhe von 450,00 € unter Anrechnung auf den Beitragsanteil nach § 15 Abs. 1 bis 3 zu zahlen; Satz 2 gilt entsprechend.
+
+§ 18
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 20. des folgenden Monats bargeldlos an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -9274,6 +13698,10 @@ Die Sätze 1 bis 3 gelten auch für Beitragsforderungen, Verzugszinsen, Kosten u
 (6) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
 
 (7) Die Beiträge für die Zusatzversorgung der Auszubildenden zahlt die ULAK im Rahmen der Erstattung der Ausbildungsvergütung nach § 19 des Tarifvertrages über die Berufsbildung im Baugewerbe für den Arbeitgeber an die ZVK-Bau; damit ist die Beitragspflicht des Arbeitgebers nach § 16 Abs. 5 erfüllt.
+
+§ 19
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von § 12 Abs. 1, § 18 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier oder sechs aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervalle) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden hinsichtlich der Erstattungsansprüche jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -9297,11 +13725,23 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (5) Der Arbeitgeber hat der Einzugsstelle mitzuteilen, ab welchem Zeitpunkt er an dem Spitzenausgleichsverfahren teilnehmen will und für wie viele Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden soll. Eine Änderung der Spitzenausgleichsintervalle ist jeweils frühestens nach zwölf Monaten möglich. Die Erklärungen gemäß Satz 1 und 2 sind mit einer Ankündigungsfrist von sechs Wochen abzugeben. Eine Erklärung des Arbeitgebers zur Beendigung der Teilnahme an dem Spitzenausgleichsverfahren ist mit einer Frist von sechs Wochen zum Ende eines Spitzenausgleichsintervalls abzugeben.
 
+§ 20
+
+Verzug und Verzugszinsen
+
 (1) Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in Höhe von 1,0 v. H. der Beitragsforderung für jeden angefangenen Monat des Verzuges; diese sind an die Einzugsstelle zu zahlen.
 
 (2) Bei Verzug nach Abs. 1 und nachträglicher Saldierung gemäß § 18 Abs. 2 berechnen sich die Verzugszinsen aus dem gesamten nicht rechtzeitig gezahlten Beitrag.
 
 § 389 BGB findet keine Anwendung.
+
+Abschnitt V
+
+Schlussbestimmungen
+
+§ 21
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -9311,7 +13751,15 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 22
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 23
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -9321,17 +13769,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG
 
+§ 24
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 25
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 20 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 26
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 27
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 28
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 29
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -9339,13 +13811,27 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (3) Soweit die vorstehenden Bestimmungen lediglich technische Verfahrensvorschriften enthalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
 
+§ 30
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 31
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Juli 2013 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2014, gekündigt werden.
 
 (2) Für die Monate Juli bis September 2013 nehmen die Kassen neben den elektronischen Meldungen (§ 4) auch nichtelektronische Meldungen entgegen, ohne dass dafür ein Antrag nach § 4 Abs. 2 gestellt werden muss.
 
-### Anlage 27 — (zu § 7 Absatz 2)
+### Anlage 27 — (zu § 7 Absatz 2) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 3. Mai 2013, zuletzt geändert durch Tarifvertrag vom 10. Dezember 2014
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 269 - 282)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -9517,7 +14003,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer. Nicht erfasst werden zudem Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 13 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -9529,6 +14027,14 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (5) Erlangt die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so hat sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
 
+Abschnitt II
+
+Meldungen
+
+§ 4
+
+Elektronische Meldungen
+
 (1) Jeder Arbeitgeber hat seine Mitteilungspflichten gegenüber der zuständigen Kasse über den von dieser eingerichteten Onlineservice zu erfüllen (elektronisches Meldeverfahren).
 
 (2) Auf Antrag des Arbeitgebers hat die zuständige Kasse den Arbeitgeber von der Pflicht zur elektronischen Meldung zu befreien, wenn er nachweist, dass diese für ihn wirtschaftlich oder persönlich unzumutbar ist. Bis zur Entscheidung über seinen Antrag bleibt der Arbeitgeber zur nichtelektronischen Meldung berechtigt.
@@ -9536,6 +14042,10 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 (3) Die vom Arbeitgeber abgegebenen elektronischen Meldungen sind ohne Unterschrift bindend. Nichtelektronische Meldungen bedürfen der Bestätigung ihrer Vollständigkeit und Richtigkeit durch Unterschrift des Arbeitgebers.
 
 (4) Die Regelungen der Absätze 1 und 3 gelten ab dem 1. April 2015 auch für Betriebe, die keine gewerblichen Arbeitnehmer beschäftigen.
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Betrieb, auch wenn er keine gewerblichen Arbeitnehmer beschäftigt, verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -9571,6 +14081,10 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
+§ 6
+
+Gewerbliche Arbeitnehmer
+
 (1) Der Arbeitgeber hat der ULAK für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
 1. beitragspflichtiger Bruttolohn und die diesem zugrunde liegenden lohnzahlungspflichtigen Stunden
@@ -9655,6 +14169,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
 
+§ 7
+
+Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes mitzuteilen:
 
 1. Name, Vorname, Geburtsdatum und Adresse des Hauptwohnsitzes des Angestellten
@@ -9669,11 +14187,19 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 2. Zeitpunkt des Beschäftigungsendes
 
+§ 8
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 9
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle mitzuteilen:
 
@@ -9688,6 +14214,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 10
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Ausbildungsbetrieb der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Ausbildungsbetrieb der Einzugsstelle mitzuteilen:
 
@@ -9717,6 +14247,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Ausbildungsbetriebe mit Betriebssitz im Land Berlin.
 
+§ 11
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Ausbildungsbetrieb vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 10 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Ausbildungsbetrieb für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -9725,11 +14259,23 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 12
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber durch Banküberweisung oder Gutschrift auf dem Beitragskonto nach § 18 Abs. 2 monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 13
+
+Urlaubsabgeltung
 
 (1) Die ULAK zahlt dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -9739,9 +14285,21 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 14
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Sozialkassenbeiträge
+
+§ 15
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 17,2 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubskassenverfahren beträgt 15,1 v. H. und für das Berufsbildungsverfahren 2,1 v. H.
 
@@ -9759,15 +14317,27 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (6) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 78,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,60 € zu zahlen.
 
+§ 16
+
+Beitrag für Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 67,00 € an die Einzugsstelle abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 3,35 € zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 17 Abs. 2 bleibt unberührt.
 
 (2) Für Angestellte in einem zweiten Arbeitsverhältnis mit der Lohnsteuerklasse VI entfällt die Beitragspflicht auf Antrag des Arbeitgebers.
 
 (3) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 67,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,23 € zu zahlen.
 
+§ 17
+
+Mindestbeitrag für die Berufsbildung
+
 Zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Berufsbildungsverfahren haben die Betriebe, auch wenn sie keine gewerblichen Arbeitnehmer beschäftigen, unter Anrechnung auf den Beitragsanteil nach § 15 Abs. 1 bis 3 einen jährlichen Betrag für den Zeitraum Oktober bis September des Folgejahres in Höhe von mindestens 900,00 € spätestens bis zum 20. November nach diesem Zeitraum zu zahlen. Entsteht oder endet die Beitragspflicht im Laufe dieses Zeitraumes, so ist für jeden angefangenen Kalendermonat ein Zwölftel des jährlichen Mindestbeitrages abzuführen.
 
 Erstmals ist für den Zeitraum April bis September 2015 abweichend von Satz 1 ein Mindestbeitrag in Höhe von 450,00 € unter Anrechnung auf den Beitragsanteil nach § 15 Abs. 1 bis 3 zu zahlen; Satz 2 gilt entsprechend.
+
+§ 18
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 20. des folgenden Monats bargeldlos an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -9785,6 +14355,10 @@ Die Sätze 1 bis 3 gelten auch für Beitragsforderungen, Verzugszinsen, Kosten u
 
 (6) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
 
+§ 19
+
+Spitzenausgleichsverfahren
+
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von § 12 Abs. 1, § 18 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier oder sechs aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervalle) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden hinsichtlich der Erstattungsansprüche jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
 (2) Ergibt sich bei der nach Abs. 1 vorzunehmenden Berechnung ein Saldo zugunsten der Einzugsstelle, so ist der entsprechende Betrag spätestens bis zum letzten Tag des auf das Spitzenausgleichsintervall folgenden Monats bei der Einzugsstelle einzuzahlen. Ergibt sich dagegen ein Saldo zugunsten des Arbeitgebers, so zahlt die Einzugsstelle den entsprechenden Betrag unverzüglich an den Arbeitgeber. Führt der Arbeitgeber die Winterbeschäftigungs-Umlage über die Einzugsstelle ab, so ist diese berechtigt, den Betrag gemäß Satz 2 bis zur Höhe des an die Bundesagentur für Arbeit abzuführenden Umlagebetrages dem Winterbeschäftigungs-Umlagekonto gutzuschreiben.
@@ -9807,11 +14381,23 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (5) Der Arbeitgeber hat der Einzugsstelle mitzuteilen, ab welchem Zeitpunkt er an dem Spitzenausgleichsverfahren teilnehmen will und für wie viele Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden soll. Eine Änderung der Spitzenausgleichsintervalle ist jeweils frühestens nach zwölf Monaten möglich. Die Erklärungen gemäß Satz 1 und 2 sind mit einer Ankündigungsfrist von sechs Wochen abzugeben. Eine Erklärung des Arbeitgebers zur Beendigung der Teilnahme an dem Spitzenausgleichsverfahren ist mit einer Frist von sechs Wochen zum Ende eines Spitzenausgleichsintervalls abzugeben.
 
+§ 20
+
+Verzug und Verzugszinsen
+
 (1) Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in Höhe von 1,0 v. H. der Beitragsforderung für jeden angefangenen Monat des Verzuges; diese sind an die Einzugsstelle zu zahlen.
 
 (2) Bei Verzug nach Abs. 1 und nachträglicher Saldierung gemäß § 18 Abs. 2 berechnen sich die Verzugszinsen aus dem gesamten nicht rechtzeitig gezahlten Beitrag.
 
 § 389 BGB findet keine Anwendung.
+
+Abschnitt V
+
+Schlussbestimmungen
+
+§ 21
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -9821,7 +14407,15 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 22
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 23
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -9831,17 +14425,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG.
 
+§ 24
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 25
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 20 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 26
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 27
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 28
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 29
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -9849,13 +14467,27 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (3) Soweit die vorstehenden Bestimmungen lediglich technische Verfahrensvorschriften enthalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
 
+§ 30
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 31
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Juli 2013 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2014, gekündigt werden.
 
 (2) Für die Monate Juli bis September 2013 nehmen die Kassen neben den elektronischen Meldungen (§ 4) auch nichtelektronische Meldungen entgegen, ohne dass dafür ein Antrag nach § 4 Abs. 2 gestellt werden muss.
 
-### Anlage 28 — (zu § 7 Absatz 3)
+### Anlage 28 — (zu § 7 Absatz 3) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 3. Mai 2013, zuletzt geändert durch Tarifvertrag vom 3. Dezember 2013
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 283 - 295)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -10027,7 +14659,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer. Nicht erfasst werden zudem Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 13 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -10039,11 +14683,23 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (5) Erlangt die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so hat sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
 
+Abschnitt II
+
+Meldungen
+
+§ 4
+
+Elektronische Meldungen
+
 (1) Jeder Arbeitgeber hat seine Mitteilungspflichten gegenüber der zuständigen Kasse über den von dieser eingerichteten Onlineservice zu erfüllen (elektronisches Meldeverfahren).
 
 (2) Auf Antrag des Arbeitgebers hat die zuständige Kasse den Arbeitgeber von der Pflicht zur elektronischen Meldung zu befreien, wenn er nachweist, dass diese für ihn wirtschaftlich oder persönlich unzumutbar ist. Bis zur Entscheidung über seinen Antrag bleibt der Arbeitgeber zur nichtelektronischen Meldung berechtigt.
 
 (3) Die vom Arbeitgeber abgegebenen elektronischen Meldungen sind ohne Unterschrift bindend. Nichtelektronische Meldungen bedürfen der Bestätigung ihrer Vollständigkeit und Richtigkeit durch Unterschrift des Arbeitgebers.
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -10078,6 +14734,10 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 2. das Finanzamt und dessen Adresse, an welches die Lohnsteuer abgeführt wird, sowie die Steuernummern des Arbeitgebers und des Arbeitnehmers
 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
+
+§ 6
+
+Gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat der ULAK für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
@@ -10163,6 +14823,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
 
+§ 7
+
+Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes mitzuteilen:
 
 1. Name, Vorname, Geburtsdatum und Adresse des Hauptwohnsitzes des Angestellten
@@ -10177,11 +14841,19 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 2. Zeitpunkt des Beschäftigungsendes
 
+§ 8
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 9
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle mitzuteilen:
 
@@ -10196,6 +14868,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 10
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Arbeitgeber der Einzugsstelle mitzuteilen:
 
@@ -10225,6 +14901,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
 
+§ 11
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Arbeitgeber vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 10 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Arbeitgeber für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -10233,11 +14913,23 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 12
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber durch Banküberweisung oder Gutschrift auf dem Beitragskonto nach § 18 Abs. 2 monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 13
+
+Urlaubsabgeltung
 
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchst. a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -10247,9 +14939,21 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 14
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Sozialkassenbeiträge
+
+§ 15
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 17,2 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 15,3 v. H.
 
@@ -10265,11 +14969,23 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (5) Erstattungsforderungen des Arbeitgebers einschließlich seiner Forderungen gemäß § 13 Abs. 2 Satz 1 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto einschließlich der darauf gebuchten Verzugszinsen und Kosten ausgeglichen ist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 16
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 67,00 € an die Einzugsstelle abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 3,35 € zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 17 Abs. 2 bleibt unberührt.
+
+§ 17
+
+Beitrag für dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 78,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 67,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,23 € zu zahlen.
+
+§ 18
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 20. des folgenden Monats bargeldlos an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -10284,6 +15000,10 @@ Die Sätze 1 bis 3 gelten auch für Beitragsforderungen, Verzugszinsen, Kosten u
 (5) Soweit der Beitrag für die Zusatzversorgung nicht steuerfrei gezahlt wird, ist der Einzugsstelle spätestens zwei Monate nach Ablauf des Kalenderjahres oder nach Beendigung eines Arbeitsverhältnisses im Laufe des Kalenderjahres mitzuteilen, ob der Beitrag pauschal oder individuell besteuert wird.
 
 (6) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
+
+§ 19
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von § 12 Abs. 1, § 18 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier oder sechs aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervalle) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden hinsichtlich der Erstattungsansprüche jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -10307,11 +15027,23 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (5) Der Arbeitgeber hat der Einzugsstelle mitzuteilen, ab welchem Zeitpunkt er an dem Spitzenausgleichsverfahren teilnehmen will und für wie viele Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden soll. Eine Änderung der Spitzenausgleichsintervalle ist jeweils frühestens nach zwölf Monaten möglich. Die Erklärungen gemäß Satz 1 und 2 sind mit einer Ankündigungsfrist von sechs Wochen abzugeben. Eine Erklärung des Arbeitgebers zur Beendigung der Teilnahme an dem Spitzenausgleichsverfahren ist mit einer Frist von sechs Wochen zum Ende eines Spitzenausgleichsintervalls abzugeben.
 
+§ 20
+
+Verzug und Verzugszinsen
+
 (1) Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in Höhe von 1,0 v. H. der Beitragsforderung für jeden angefangenen Monat des Verzuges; diese sind an die Einzugsstelle zu zahlen.
 
 (2) Bei Verzug nach Abs. 1 und nachträglicher Saldierung gemäß § 18 Abs. 2 berechnen sich die Verzugszinsen aus dem gesamten nicht rechtzeitig gezahlten Beitrag.
 
 § 389 BGB findet keine Anwendung.
+
+Abschnitt V
+
+Schlussbestimmungen
+
+§ 21
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -10321,7 +15053,15 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 22
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 23
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -10331,17 +15071,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG.
 
+§ 24
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 25
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 20 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 26
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 27
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 28
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 29
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -10349,13 +15113,27 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (3) Soweit die vorstehenden Bestimmungen lediglich technische Verfahrensvorschriften enthalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
 
+§ 30
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 31
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Juli 2013 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2014, gekündigt werden.
 
 (2) Für die Monate Juli bis September 2013 nehmen die Kassen neben den elektronischen Meldungen (§ 4) auch nichtelektronische Meldungen entgegen, ohne dass dafür ein Antrag nach § 4 Abs. 2 gestellt werden muss.
 
-### Anlage 29 — (zu § 7 Absatz 4)
+### Anlage 29 — (zu § 7 Absatz 4) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 3. Mai 2013
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 296 - 308)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -10527,7 +15305,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer. Nicht erfasst werden zudem Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 13 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -10539,11 +15329,23 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (5) Erlangt die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so hat sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
 
+Abschnitt II
+
+Meldungen
+
+§ 4
+
+Elektronische Meldungen
+
 (1) Jeder Arbeitgeber hat seine Mitteilungspflichten gegenüber der zuständigen Kasse über den von dieser eingerichteten Onlineservice zu erfüllen (elektronisches Meldeverfahren).
 
 (2) Auf Antrag des Arbeitgebers hat die zuständige Kasse den Arbeitgeber von der Pflicht zur elektronischen Meldung zu befreien, wenn er nachweist, dass diese für ihn wirtschaftlich oder persönlich unzumutbar ist. Bis zur Entscheidung über seinen Antrag bleibt der Arbeitgeber zur nichtelektronischen Meldung berechtigt.
 
 (3) Die vom Arbeitgeber abgegebenen elektronischen Meldungen sind ohne Unterschrift bindend. Nichtelektronische Meldungen bedürfen der Bestätigung ihrer Vollständigkeit und Richtigkeit durch Unterschrift des Arbeitgebers.
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -10578,6 +15380,10 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 2. das Finanzamt und dessen Adresse, an welches die Lohnsteuer abgeführt wird, sowie die Steuernummern des Arbeitgebers und des Arbeitnehmers
 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
+
+§ 6
+
+Gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat der ULAK für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
@@ -10663,6 +15469,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
 
+§ 7
+
+Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes mitzuteilen:
 
 1. Name, Vorname, Geburtsdatum und Adresse des Hauptwohnsitzes des Angestellten
@@ -10677,11 +15487,19 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 2. Zeitpunkt des Beschäftigungsendes
 
+§ 8
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 9
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle mitzuteilen:
 
@@ -10696,6 +15514,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 10
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Arbeitgeber der Einzugsstelle mitzuteilen:
 
@@ -10725,6 +15547,10 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
 
+§ 11
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Arbeitgeber vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 10 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Arbeitgeber für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -10733,11 +15559,23 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 12
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber durch Banküberweisung oder Gutschrift auf dem Beitragskonto nach § 18 Abs. 2 monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 13
+
+Urlaubsabgeltung
 
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchst. a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -10747,9 +15585,21 @@ Die UKB und die Soka-Berlin sind verpflichtet, die in Satz 1 genannten Daten unv
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 14
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Sozialkassenbeiträge
+
+§ 15
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 16,6 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,3 v. H.
 
@@ -10765,11 +15615,23 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (5) Erstattungsforderungen des Arbeitgebers einschließlich seiner Forderungen gemäß § 13 Abs. 2 Satz 1 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto einschließlich der darauf gebuchten Verzugszinsen und Kosten ausgeglichen ist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 16
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 67,00 € an die Einzugsstelle abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 3,35 € zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 17 Abs. 2 bleibt unberührt.
+
+§ 17
+
+Beitrag für dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 78,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 67,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,23 € zu zahlen.
+
+§ 18
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 20. des folgenden Monats bargeldlos an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -10784,6 +15646,10 @@ Die Sätze 1 bis 3 gelten auch für Beitragsforderungen, Verzugszinsen, Kosten u
 (5) Soweit der Beitrag für die Zusatzversorgung nicht steuerfrei gezahlt wird, ist der Einzugsstelle spätestens zwei Monate nach Ablauf des Kalenderjahres oder nach Beendigung eines Arbeitsverhältnisses im Laufe des Kalenderjahres mitzuteilen, ob der Beitrag pauschal oder individuell besteuert wird.
 
 (6) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
+
+§ 19
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von § 12 Abs. 1, § 18 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier oder sechs aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervalle) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden hinsichtlich der Erstattungsansprüche jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -10807,11 +15673,23 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (5) Der Arbeitgeber hat der Einzugsstelle mitzuteilen, ab welchem Zeitpunkt er an dem Spitzenausgleichsverfahren teilnehmen will und für wie viele Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden soll. Eine Änderung der Spitzenausgleichsintervalle ist jeweils frühestens nach zwölf Monaten möglich. Die Erklärungen gemäß Satz 1 und 2 sind mit einer Ankündigungsfrist von sechs Wochen abzugeben. Eine Erklärung des Arbeitgebers zur Beendigung der Teilnahme an dem Spitzenausgleichsverfahren ist mit einer Frist von sechs Wochen zum Ende eines Spitzenausgleichsintervalls abzugeben.
 
+§ 20
+
+Verzug und Verzugszinsen
+
 (1) Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in Höhe von 1,0 v. H. der Beitragsforderung für jeden angefangenen Monat des Verzuges; diese sind an die Einzugsstelle zu zahlen.
 
 (2) Bei Verzug nach Abs. 1 und nachträglicher Saldierung gemäß § 18 Abs. 2 berechnen sich die Verzugszinsen aus dem gesamten nicht rechtzeitig gezahlten Beitrag.
 
 § 389 BGB findet keine Anwendung.
+
+Abschnitt V
+
+Schlussbestimmungen
+
+§ 21
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -10821,7 +15699,15 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 22
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 23
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -10831,17 +15717,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG
 
+§ 24
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 25
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 20 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 26
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 27
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 28
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 29
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -10849,13 +15759,27 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (3) Soweit die vorstehenden Bestimmungen lediglich technische Verfahrensvorschriften enthalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
 
+§ 30
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 31
+
+Inkrafttreten und Laufdauer
 
 (1) Dieser Tarifvertrag tritt am 1. Juli 2013 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2014, gekündigt werden.
 
 (2) Für die Monate Juli bis September 2013 nehmen die Kassen neben den elektronischen Meldungen (§ 4) auch nichtelektronische Meldungen entgegen, ohne dass dafür ein Antrag nach § 4 Abs. 2 gestellt werden muss.
 
-### Anlage 30 — (zu § 7 Absatz 5)
+### Anlage 30 — (zu § 7 Absatz 5) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 18. Dezember 2009, zuletzt geändert durch Tarifvertrag vom 17. Dezember 2012
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 309 - 322)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -11027,7 +15951,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer. Nicht erfasst werden zudem Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 12 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich), § 13 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR), § 9 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Berliner Baugewerbe während der Winterperiode (TV Lohnausgleich-Berlin) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge; letztmalig für den am 1. Januar 2006 endenden Ausgleichszeitraum erbringt sie auch Leistungen im Lohnausgleichsverfahren. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -11037,7 +15973,19 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Die Kosten des gemeinsamen Beitragseinzuges werden von den in Abs. 3 genannten Kassen entsprechend dem Verhältnis der für sie einzuziehenden Beiträge zu den insgesamt von der ULAK zu erhebenden Beiträgen getragen. Die ULAK hat Anspruch auf monatliche Abschlagszahlungen.
 
+§ 4
+
+Information durch die Kassen
+
 Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so haben sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
+
+Abschnitt II
+
+Meldungen
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -11072,6 +16020,10 @@ Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
 (5) Die Meldeformulare sind zu unterschreiben. Durch die Unterschrift bestätigt der Arbeitgeber die Vollständigkeit und Richtigkeit der Meldungen; Änderungen sind der zuständigen Kasse in der von ihr vorgesehenen Form mitzuteilen. Erst mit der vollständigen und richtigen Erteilung der in den Absätzen 1 bis 4 geforderten Auskünfte hat der Arbeitgeber seine Verpflichtung zur Meldung erfüllt.
+
+§ 6
+
+Gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat der ULAK auf den von ihr monatlich zur Verfügung zu stellenden Meldeformularen für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
@@ -11143,6 +16095,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (11) Bei Einberufung zur Ableistung der gesetzlichen Dienstpflicht ist vom Arbeitgeber auf dem dafür vorgesehenen Formular der Beginn der Dienstpflicht zu melden.
 
+§ 7
+
+Besondere Regelungen
+
 (1) Arbeitgeber mit Betriebssitz im Freistaat Bayern und im Land Berlin, die ihre Meldepflichten nach §§ 5, 6 nicht ordnungsgemäß erfüllt haben, haben der Einzugsstelle monatlich (Abrechnungszeitraum) spätestens bis zum 15. des folgenden Monats auf einem von ihr zur Verfügung zu stellenden Formular folgende Angaben zu machen:
 
 1. Name, Anschrift und Betriebskontonummer
@@ -11154,6 +16110,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 4. Zahl aller von diesem Tarifvertrag erfassten gewerblichen Arbeitnehmer des Betriebes
 
 (2) Die UKB und die Soka-Berlin sind verpflichtet, die in Abs. 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
+
+§ 8
+
+Angestellte
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes auf einem dafür vorgesehenen Formular mitzuteilen:
 
@@ -11171,11 +16131,19 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (3) § 5 Abs. 5 gilt entsprechend.
 
+§ 9
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 10
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle auf einem dafür vorgesehenen Formular mitzuteilen:
 
@@ -11190,6 +16158,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 11
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Arbeitgeber der Einzugsstelle mitzuteilen:
 
@@ -11219,6 +16191,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
 
+§ 12
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Arbeitgeber vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 11 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Arbeitgeber für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -11226,6 +16202,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Der Arbeitgeber hat die in den Bescheinigungen nach Abs. 1 und 2 enthaltenen Angaben zu prüfen und der ULAK umgehend Korrekturen mitzuteilen. Die ULAK übersendet diese Bescheinigungen sodann an den Auszubildenden.
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
+
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 13
+
+Erstattung der Urlaubsvergütung
 
 (1) Die ULAK erstattet dem Arbeitgeber monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
@@ -11235,6 +16219,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
 
+§ 14
+
+Urlaubsabgeltung
+
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchst. a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
 (2) Die ULAK zahlt den einbehaltenen Arbeitnehmeranteil an dem Beitrag zu den Systemen der sozialen Sicherheit an den Arbeitgeber und führt die Lohnsteuer an die zuständige Finanzbehörde ab. Ist die ULAK dazu ermächtigt, so führt sie den Arbeitnehmeranteil an dem Beitrag zu den Systemen der sozialen Sicherheit stattdessen an die zuständige Einzugsstelle ab.
@@ -11243,9 +16231,21 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 15
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Lohnausgleichsverfahren
+
+§ 16
+
+Erstattung von Lohnausgleich
 
 (1) Die ULAK erstattet dem Arbeitgeber den von ihm gezahlten Lohnausgleich. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten nach §§ 5, 6.
 
@@ -11255,6 +16255,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Die zur Sicherung von Leistungen, die nach Außerkrafttreten des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich) nicht mehr zu erbringen sind, bereits aufgebrachten Mittel werden zur Sicherung der Erstattung von Ausbildungskosten nach den Abschnitten II bis IV des Tarifvertrages über die Berufsbildung im Baugewerbe verwendet.
 
+§ 17
+
+Zahlung der Übergangsbeihilfen
+
 (1) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Erste Übergangsbeihilfe. Diesem Antrag ist ein Nachweis über die Arbeitslosigkeit in der Zeit vom 24. Dezember bis 1. Januar beizufügen.
 
 (1 a) Dem Antrag ist ferner Teil B der Lohnnachweiskarte 1999 bzw. eine Kopie des entsprechenden EDV-Ausdrucks beizufügen.
@@ -11262,6 +16266,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (2) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Zweite Übergangsbeihilfe, wenn diesem Antrag ein Nachweis über eine mindestens 42 Kalendertage andauernde Arbeitslosigkeit in der Zeit vom 15. Oktober bis 31. März beigefügt wird.
 
 (3) Die Übergangsbeihilfen werden letztmalig bei Arbeitslosigkeit in der Zeit vom 24. Dezember 2005 bis 1. Januar 2006 bzw. vom 15. Oktober 2005 bis 31. März 2006 gewährt.
+
+Abschnitt V
+
+Sozialkassenbeiträge
+
+§ 18
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 16,6 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,3 v. H.
 
@@ -11277,11 +16289,23 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (5) Erstattungsforderungen des Arbeitgebers einschließlich seiner Forderungen gemäß § 14 Abs. 2 Satz 1 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto keinen Debetsaldo ausweist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 19
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 67,00 €, für das Kalenderjahr 2012 jedoch von 76,00 €, an die Einzugsstelle abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 3,35 €, für das Kalenderjahr 2012 jedoch von 3,80 €, zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 20 Abs. 2 bleibt unberührt.
+
+§ 20
+
+Beitrag für dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 78,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 67,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,23 € zu zahlen.
+
+§ 21
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 15. des folgenden Monats an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -11292,6 +16316,10 @@ Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westt
 (4) Soweit der Beitrag für die Zusatzversorgung nicht steuerfrei gezahlt wird, ist der Einzugsstelle spätestens zwei Monate nach Ablauf des Kalenderjahres oder nach Beendigung eines Arbeitsverhältnisses im Laufe des Kalenderjahres mitzuteilen, ob der Beitrag pauschal oder individuell besteuert wird.
 
 (5) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
+
+§ 22
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von §§ 13 Abs. 1, 16 Abs. 1, 21 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervall) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -11317,7 +16345,19 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (6) Abweichend von Abs. 1 kann auch für jeweils sechs aufeinander folgende Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden, wenn die Zulassungsvoraussetzungen des Abs. 3 erfüllt sind und der Arbeitgeber der Einzugsstelle eine selbstschuldnerische Bankbürgschaft oder eine gleichwertige Sicherheit in Höhe des Sozialkassenbeitrages für zwei Abrechnungszeiträume stellt, welche aus dem Durchschnitt der letzten zwölf Monate vor Eingang der Erklärung, an dem Spitzenausgleichsverfahren mit Sechsmonatsintervallen teilnehmen zu wollen, errechnet wurde.
 
+§ 23
+
+Verzugszinsen
+
 Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in gesetzlicher Höhe; diese sind an die Einzugsstelle zu zahlen.
+
+Abschnitt VI
+
+Schlussbestimmungen
+
+§ 24
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -11327,7 +16367,15 @@ Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 25
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 26
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -11337,17 +16385,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG.
 
+§ 27
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 28
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 23 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 29
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 30
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 31
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu weichem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 32
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -11357,11 +16429,25 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (4) Die zuständige Kasse kann Arbeitgeber nach Maßgabe der mit ihr getroffenen Vereinbarung zur Teilnahme an einem elektronischen Verfahren zulassen.
 
+§ 33
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 34
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 2010 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2010 gekündigt werden.
 
-### Anlage 31 — (zu § 7 Absatz 6)
+### Anlage 31 — (zu § 7 Absatz 6) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 18. Dezember 2009, zuletzt geändert durch Tarifvertrag vom 21. Dezember 2011
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 323 - 336)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -11533,7 +16619,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer. Nicht erfasst werden zudem Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 12 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich), § 13 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR), § 9 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Berliner Baugewerbe während der Winterperiode (TV Lohnausgleich-Berlin) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge; letztmalig für den am 1. Januar 2006 endenden Ausgleichszeitraum erbringt sie auch Leistungen im Lohnausgleichsverfahren. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -11543,7 +16641,19 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Die Kosten des gemeinsamen Beitragseinzuges werden von den in Abs. 3 genannten Kassen entsprechend dem Verhältnis der für sie einzuziehenden Beiträge zu den insgesamt von der ULAK zu erhebenden Beiträgen getragen. Die ULAK hat Anspruch auf monatliche Abschlagszahlungen.
 
+§ 4
+
+Information durch die Kassen
+
 Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so haben sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
+
+Abschnitt II
+
+Meldungen
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -11578,6 +16688,10 @@ Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
 (5) Die Meldeformulare sind zu unterschreiben. Durch die Unterschrift bestätigt der Arbeitgeber die Vollständigkeit und Richtigkeit der Meldungen; Änderungen sind der zuständigen Kasse in der von ihr vorgesehenen Form mitzuteilen. Erst mit der vollständigen und richtigen Erteilung der in den Absätzen 1 bis 4 geforderten Auskünfte hat der Arbeitgeber seine Verpflichtung zur Meldung erfüllt.
+
+§ 6
+
+Gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat der ULAK auf den von ihr monatlich zur Verfügung zu stellenden Meldeformularen für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
@@ -11643,6 +16757,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (11) Bei Einberufung zur Ableistung der gesetzlichen Dienstpflicht ist vom Arbeitgeber auf dem dafür vorgesehenen Formular der Beginn der Dienstpflicht zu melden.
 
+§ 7
+
+Besondere Regelungen
+
 (1) Arbeitgeber mit Betriebssitz im Freistaat Bayern und im Land Berlin, die ihre Meldepflichten nach §§ 5, 6 nicht ordnungsgemäß erfüllt haben, haben der Einzugsstelle monatlich (Abrechnungszeitraum) spätestens bis zum 15. des folgenden Monats auf einem von ihr zur Verfügung zu stellenden Formular folgende Angaben zu machen:
 
 1. Name, Anschrift und Betriebskontonummer
@@ -11654,6 +16772,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 4. Zahl aller von diesem Tarifvertrag erfassten gewerblichen Arbeitnehmer des Betriebes
 
 (2) Die UKB und die Soka-Berlin sind verpflichtet, die in Abs. 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
+
+§ 8
+
+Angestellte
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes auf einem dafür vorgesehenen Formular mitzuteilen:
 
@@ -11671,11 +16793,19 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (3) § 5 Abs. 5 gilt entsprechend.
 
+§ 9
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 10
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle auf einem dafür vorgesehenen Formular mitzuteilen:
 
@@ -11690,6 +16820,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 11
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Arbeitgeber der Einzugsstelle mitzuteilen:
 
@@ -11719,6 +16853,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
 
+§ 12
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Arbeitgeber vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 11 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Arbeitgeber für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -11726,6 +16864,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Der Arbeitgeber hat die in den Bescheinigungen nach Abs. 1 und 2 enthaltenen Angaben zu prüfen und der ULAK umgehend Korrekturen mitzuteilen. Die ULAK übersendet diese Bescheinigungen sodann an den Auszubildenden.
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
+
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 13
+
+Erstattung der Urlaubsvergütung
 
 (1) Die ULAK erstattet dem Arbeitgeber monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
@@ -11735,6 +16881,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
 
+§ 14
+
+Urlaubsabgeltung
+
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchst. a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
 (2) Die ULAK zahlt den einbehaltenen Arbeitnehmeranteil an dem Beitrag zu den Systemen der sozialen Sicherheit an den Arbeitgeber und führt die Lohnsteuer an die zuständige Finanzbehörde ab. Ist die ULAK dazu ermächtigt, so führt sie den Arbeitnehmeranteil an dem Beitrag zu den Systemen der sozialen Sicherheit stattdessen an die zuständige Einzugsstelle ab.
@@ -11743,9 +16893,21 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 15
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Lohnausgleichsverfahren
+
+§ 16
+
+Erstattung von Lohnausgleich
 
 (1) Die ULAK erstattet dem Arbeitgeber den von ihm gezahlten Lohnausgleich. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten nach §§ 5, 6.
 
@@ -11755,6 +16917,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Die zur Sicherung von Leistungen, die nach Außerkrafttreten des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich) nicht mehr zu erbringen sind, bereits aufgebrachten Mittel werden zur Sicherung der Erstattung von Ausbildungskosten nach den Abschnitten II bis IV des Tarifvertrages über die Berufsbildung im Baugewerbe verwendet.
 
+§ 17
+
+Zahlung der Übergangsbeihilfen
+
 (1) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Erste Übergangsbeihilfe. Diesem Antrag ist ein Nachweis über die Arbeitslosigkeit in der Zeit vom 24. Dezember bis 1. Januar beizufügen.
 
 (1 a) Dem Antrag ist ferner Teil B der Lohnnachweiskarte 1999 bzw. eine Kopie des entsprechenden EDV-Ausdrucks beizufügen.
@@ -11762,6 +16928,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (2) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Zweite Übergangsbeihilfe, wenn diesem Antrag ein Nachweis über eine mindestens 42 Kalendertage andauernde Arbeitslosigkeit in der Zeit vom 15. Oktober bis 31. März beigefügt wird.
 
 (3) Die Übergangsbeihilfen werden letztmalig bei Arbeitslosigkeit in der Zeit vom 24. Dezember 2005 bis 1. Januar 2006 bzw. vom 15. Oktober 2005 bis 31. März 2006 gewährt.
+
+Abschnitt V
+
+Sozialkassenbeiträge
+
+§ 18
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 16,6 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,3 v. H.
 
@@ -11777,11 +16951,23 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (5) Erstattungsforderungen des Arbeitgebers einschließlich seiner Forderungen gemäß § 14 Abs. 2 Satz 1 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto keinen Debetsaldo ausweist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 19
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 67,00 €, für das Kalenderjahr 2012 jedoch von 76,00 €, an die Einzugsstelle abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 3,35 €, für das Kalenderjahr 2012 jedoch von 3,80 €, zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 20 Abs. 2 bleibt unberührt.
+
+§ 20
+
+Beitrag für dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 78,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 67,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,23 € zu zahlen.
+
+§ 21
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 15. des folgenden Monats an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -11792,6 +16978,10 @@ Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westt
 (4) Soweit der Beitrag für die Zusatzversorgung nicht steuerfrei gezahlt wird, ist der Einzugsstelle spätestens zwei Monate nach Ablauf des Kalenderjahres oder nach Beendigung eines Arbeitsverhältnisses im Laufe des Kalenderjahres mitzuteilen, ob der Beitrag pauschal oder individuell besteuert wird.
 
 (5) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
+
+§ 22
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von §§ 13 Abs. 1, 16 Abs. 1, 21 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervall) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -11817,7 +17007,19 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (6) Abweichend von Abs. 1 kann auch für jeweils sechs aufeinander folgende Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden, wenn die Zulassungsvoraussetzungen des Abs. 3 erfüllt sind und der Arbeitgeber der Einzugsstelle eine selbstschuldnerische Bankbürgschaft oder eine gleichwertige Sicherheit in Höhe des Sozialkassenbeitrages für zwei Abrechnungszeiträume stellt, welche aus dem Durchschnitt der letzten zwölf Monate vor Eingang der Erklärung, an dem Spitzenausgleichsverfahren mit Sechsmonatsintervallen teilnehmen zu wollen, errechnet wurde.
 
+§ 23
+
+Verzugszinsen
+
 Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in gesetzlicher Höhe; diese sind an die Einzugsstelle zu zahlen.
+
+Abschnitt VI
+
+Schlussbestimmungen
+
+§ 24
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -11827,7 +17029,15 @@ Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 25
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 26
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -11837,17 +17047,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG.
 
+§ 27
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 28
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 23 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 29
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 30
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 31
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 32
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -11857,11 +17091,25 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (4) Die zuständige Kasse kann Arbeitgeber nach Maßgabe der mit ihr getroffenen Vereinbarung zur Teilnahme an einem elektronischen Verfahren zulassen.
 
+§ 33
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 34
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 2010 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2010 gekündigt werden.
 
-### Anlage 32 — (zu § 7 Absatz 7)
+### Anlage 32 — (zu § 7 Absatz 7) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 18. Dezember 2009
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 337 - 350)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -12033,7 +17281,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer. Nicht erfasst werden zudem Angestellte, die eine geringfügige Beschäftigung im Sinne des § 8 des Vierten Buches Sozialgesetzbuch (SGB IV) ausüben.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 12 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich), § 13 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR), § 9 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Berliner Baugewerbe während der Winterperiode (TV Lohnausgleich-Berlin) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge; letztmalig für den am 1. Januar 2006 endenden Ausgleichszeitraum erbringt sie auch Leistungen im Lohnausgleichsverfahren. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (Soka-Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen; sie hat gegenüber diesen Betrieben Anspruch auf die zur Finanzierung dieser Leistungen festgesetzten Beiträge. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten mit Ausnahme dieses Paragraphen bei Zuständigkeit der UKB oder der Soka-Berlin entsprechend.
 
@@ -12043,7 +17303,19 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Die Kosten des gemeinsamen Beitragseinzuges werden von den in Abs. 3 genannten Kassen entsprechend dem Verhältnis der für sie einzuziehenden Beiträge zu den insgesamt von der ULAK zu erhebenden Beiträgen getragen. Die ULAK hat Anspruch auf monatliche Abschlagszahlungen.
 
+§ 4
+
+Information durch die Kassen
+
 Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so haben sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus den Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus den Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
+
+Abschnitt II
+
+Meldungen
+
+§ 5
+
+Stammdaten
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -12078,6 +17350,10 @@ Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebenen Betriebskonto- und Arbeitnehmer-Nummern, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
 (5) Die Meldeformulare sind zu unterschreiben. Durch die Unterschrift bestätigt der Arbeitgeber die Vollständigkeit und Richtigkeit der Meldungen; Änderungen sind der zuständigen Kasse in der von ihr vorgesehenen Form mitzuteilen. Erst mit der vollständigen und richtigen Erteilung der in den Absätzen 1 bis 4 geforderten Auskünfte hat der Arbeitgeber seine Verpflichtung zur Meldung erfüllt.
+
+§ 6
+
+Gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat der ULAK auf den von ihr monatlich zur Verfügung zu stellenden Meldeformularen für jeden Kalendermonat bis zum 15. des folgenden Monats mitzuteilen:
 
@@ -12143,6 +17419,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (11) Bei Einberufung zur Ableistung der gesetzlichen Dienstpflicht ist vom Arbeitgeber auf dem dafür vorgesehenen Formular der Beginn der Dienstpflicht zu melden.
 
+§ 7
+
+Besondere Regelungen
+
 (1) Arbeitgeber mit Betriebssitz im Freistaat Bayern und im Land Berlin, die ihre Meldepflichten nach §§ 5, 6 nicht ordnungsgemäß erfüllt haben, haben der Einzugsstelle monatlich (Abrechnungszeitraum) spätestens bis zum 15. des folgenden Monats auf einem von ihr zur Verfügung zu stellenden Formular folgende Angaben zu machen:
 
 1. Name, Anschrift und Betriebskontonummer
@@ -12154,6 +17434,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 4. Zahl aller von diesem Tarifvertrag erfassten gewerblichen Arbeitnehmer des Betriebes
 
 (2) Die UKB und die Soka-Berlin sind verpflichtet, die in Abs. 1 genannten Daten unverzüglich an die Einzugsstelle weiterzuleiten.
+
+§ 8
+
+Angestellte
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin ist verpflichtet, der Einzugsstelle unmittelbar vor Aufnahme der Tätigkeit eines Angestellten seines Betriebes auf einem dafür vorgesehenen Formular mitzuteilen:
 
@@ -12171,11 +17455,19 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (3) § 5 Abs. 5 gilt entsprechend.
 
+§ 9
+
+Versicherungsnachweis für Angestellte
+
 (1) Nach Ablauf eines jeden Kalenderjahres oder bei Beendigung des Arbeitsverhältnisses übersendet die ZVK-Bau dem Arbeitgeber für jeden Angestellten eine Bescheinigung über die gemeldeten Daten.
 
 (2) Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet sodann die Bescheinigung an die Angestellten.
 
 (3) § 6 Abs. 10 gilt entsprechend mit der Maßgabe, dass an die Stelle der ULAK die ZVK-Bau tritt.
+
+§ 10
+
+Dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht der Einzugsstelle auf einem dafür vorgesehenen Formular mitzuteilen:
 
@@ -12190,6 +17482,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Bei Beendigung der Dienstzeit übersendet die ZVK-Bau dem Arbeitgeber für jeden Arbeitnehmer eine Bescheinigung über die gemeldeten Daten. Der Arbeitgeber hat die Daten einschließlich der Arbeitnehmeradresse zu prüfen und der Einzugsstelle umgehend Korrekturen mitzuteilen. Die ZVK-Bau übersendet die Bescheinigung sodann an den Arbeitnehmer.
 
 (4) Bei Angestellten hat der Arbeitgeber auch die Wartezeit für das laufende Kalenderjahr bis zum Beginn der Dienstzeit an die Einzugsstelle zu melden.
+
+§ 11
+
+Auszubildende
 
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber der ULAK vor Beginn der Ausbildung eine von der Handwerkskammer oder der Industrie- und Handelskammer bestätigte Abschrift des Ausbildungsvertrages zu übersenden. Soweit nicht bereits im Ausbildungsvertrag enthalten, hat der Arbeitgeber der Einzugsstelle mitzuteilen:
 
@@ -12219,6 +17515,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
 
+§ 12
+
+Ausbildungsnachweise
+
 (1) Die ULAK bescheinigt dem Arbeitgeber vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden die nach § 11 Abs. 1 Ziff. 1 bis 4 sowie Ziff. 6 gemeldeten Daten.
 
 (2) Nach Beendigung des Ausbildungsverhältnisses übersendet die ULAK dem Arbeitgeber für jeden Auszubildenden eine Bescheinigung über die Dauer des gemeldeten Ausbildungsverhältnisses sowie die im Auslernjahr während des Ausbildungsverhältnisses entstandenen und gewährten Urlaubstage.
@@ -12226,6 +17526,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Der Arbeitgeber hat die in den Bescheinigungen nach Abs. 1 und 2 enthaltenen Angaben zu prüfen und der ULAK umgehend Korrekturen mitzuteilen. Die ULAK übersendet diese Bescheinigungen sodann an den Auszubildenden.
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage der Bescheinigung nach Abs. 1 bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
+
+Abschnitt III
+
+Urlaubsverfahren
+
+§ 13
+
+Erstattung der Urlaubsvergütung
 
 (1) Die ULAK erstattet dem Arbeitgeber monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5, 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die gemeldeten Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
@@ -12235,6 +17543,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
 
+§ 14
+
+Urlaubsabgeltung
+
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchst. a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
 (2) Die ULAK zahlt den einbehaltenen Arbeitnehmeranteil an dem Beitrag zu den Systemen der sozialen Sicherheit an den Arbeitgeber und führt die Lohnsteuer an die zuständige Finanzbehörde ab. Ist die ULAK dazu ermächtigt, so führt sie den Arbeitnehmeranteil an dem Beitrag zu den Systemen der sozialen Sicherheit stattdessen an die zuständige Einzugsstelle ab.
@@ -12243,9 +17555,21 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 15
+
+Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt IV
+
+Lohnausgleichsverfahren
+
+§ 16
+
+Erstattung von Lohnausgleich
 
 (1) Die ULAK erstattet dem Arbeitgeber den von ihm gezahlten Lohnausgleich. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten nach §§ 5, 6.
 
@@ -12255,6 +17579,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (4) Die zur Sicherung von Leistungen, die nach Außerkrafttreten des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich) nicht mehr zu erbringen sind, bereits aufgebrachten Mittel werden zur Sicherung der Erstattung von Ausbildungskosten nach den Abschnitten II bis IV des Tarifvertrages über die Berufsbildung im Baugewerbe verwendet.
 
+§ 17
+
+Zahlung der Übergangsbeihilfen
+
 (1) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Erste Übergangsbeihilfe. Diesem Antrag ist ein Nachweis über die Arbeitslosigkeit in der Zeit vom 24. Dezember bis 1. Januar beizufügen.
 
 (1 a) Dem Antrag ist ferner Teil B der Lohnnachweiskarte 1999 bzw. eine Kopie des entsprechenden EDV-Ausdrucks beizufügen.
@@ -12262,6 +17590,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (2) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Zweite Übergangsbeihilfe, wenn diesem Antrag ein Nachweis über eine mindestens 42 Kalendertage andauernde Arbeitslosigkeit in der Zeit vom 15. Oktober bis 31. März beigefügt wird.
 
 (3) Die Übergangsbeihilfen werden letztmalig bei Arbeitslosigkeit in der Zeit vom 24. Dezember 2005 bis 1. Januar 2006 bzw. vom 15. Oktober 2005 bis 31. März 2006 gewährt.
+
+Abschnitt V
+
+Sozialkassenbeiträge
+
+§ 18
+
+Beitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 16,6 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,3 v. H. und für das Berufsbildungsverfahren 2,3 v. H.
 
@@ -12277,11 +17613,23 @@ b) bei Arbeitnehmern, die nicht dem deutschen Lohnsteuerrecht unterliegen, der B
 
 (5) Erstattungsforderungen des Arbeitgebers einschließlich seiner Forderungen gemäß § 14 Abs. 2 Satz 1 sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto keinen Debetsaldo ausweist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 19
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 67,00 € an die Einzugsstelle abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 3,35 € zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 20 Abs. 2 bleibt unberührt.
+
+§ 20
+
+Beitrag für dienstpflichtige Arbeitnehmer
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 78,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 67,00 € an die Einzugsstelle abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,23 € zu zahlen.
+
+§ 21
+
+Zahlung der Beiträge
 
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 15. des folgenden Monats an die Einzugsstelle zu zahlen. §§ 366, 367 BGB finden keine Anwendung.
 
@@ -12292,6 +17640,10 @@ Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westt
 (4) Soweit der Beitrag für die Zusatzversorgung nicht steuerfrei gezahlt wird, ist der Einzugsstelle spätestens zwei Monate nach Ablauf des Kalenderjahres oder nach Beendigung eines Arbeitsverhältnisses im Laufe des Kalenderjahres mitzuteilen, ob der Beitrag pauschal oder individuell besteuert wird.
 
 (5) Die Einzugsstelle ist im Rahmen der tarifvertraglichen Bestimmungen zur Zusatzversorgung an die Weisungen der ZVK-Bau gebunden.
+
+§ 22
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von §§ 13 Abs. 1, 16 Abs. 1, 21 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung-Berlin für jeweils vier aufeinander folgende Abrechnungszeiträume (Spitzenausgleichsintervall) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -12317,7 +17669,19 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (6) Abweichend von Abs. 1 kann auch für jeweils sechs aufeinander folgende Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden, wenn die Zulassungsvoraussetzungen des Abs. 3 erfüllt sind und der Arbeitgeber der Einzugsstelle eine selbstschuldnerische Bankbürgschaft oder eine gleichwertige Sicherheit in Höhe des Sozialkassenbeitrages für zwei Abrechnungszeiträume stellt, welche aus dem Durchschnitt der letzten zwölf Monate vor Eingang der Erklärung, an dem Spitzenausgleichsverfahren mit Sechsmonatsintervallen teilnehmen zu wollen, errechnet wurde.
 
+§ 23
+
+Verzugszinsen
+
 Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages für Angestellte in Verzug, so hat die zuständige Kasse Anspruch auf Verzugszinsen in gesetzlicher Höhe; diese sind an die Einzugsstelle zu zahlen.
+
+Abschnitt VI
+
+Schlussbestimmungen
+
+§ 24
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der zuständigen Kasse gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -12327,7 +17691,15 @@ Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrages oder des Beitrages
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 25
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 26
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -12337,17 +17709,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (4) Die Absätze 1 bis 3 gelten auch für Ansprüche nach § 14 AEntG.
 
+§ 27
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 28
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 23 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 29
+
+Auskünfte
+
 Die Kassen sind verpflichtet, der Bundesagentur für Arbeit, deren Dienststellen und den Dienststellen der Zollverwaltung diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 30
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 31
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Einzugsstelle hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die zuständige Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 4 Abs. 2 Satz 3 TVR findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 32
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -12357,11 +17753,25 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (4) Die zuständige Kasse kann Arbeitgeber nach Maßgabe der mit ihr getroffenen Vereinbarung zur Teilnahme an einem elektronischen Verfahren zulassen.
 
+§ 33
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 34
+
+Inkrafttreten und Laufdauer
 
 Dieser Tarifvertrag tritt am 1. Januar 2010 in Kraft. Er kann mit einer Frist von sechs Monaten zum 31. Dezember, erstmals zum 31. Dezember 2010 gekündigt werden.
 
-### Anlage 33 — (zu § 7 Absatz 8)
+### Anlage 33 — (zu § 7 Absatz 8) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999, zuletzt geändert durch Tarifvertrag vom 5. Dezember 2007
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 351 - 365)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -12533,7 +17943,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 12 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich), § 13 Abs. 5 Satz 2 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR), § 9 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Berliner Baugewerbe während der Winterperiode (TV Lohnausgleich-Berlin) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge; letztmalig für den am 1. Januar 2006 endenden Ausgleichszeitraum erbringt sie auch Leistungen im Lohnausgleichsverfahren. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (SoKa Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten bei Zuständigkeit der UKB oder der SoKa Berlin entsprechend.
 
@@ -12543,7 +17965,19 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Die Kosten des gemeinsamen Beitragseinzugs werden von den in Abs. 3 genannten Kassen entsprechend dem Verhältnis der für sie einzuziehenden Beiträge zu den insgesamt von der ZVK-Bau zu erhebenden Beiträgen getragen. Die ZVK-Bau hat Anspruch auf monatliche Abschlagszahlungen.
 
+§ 4
+
+Information durch die Kassen
+
 Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so haben sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus dem Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus dem Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
+
+Abschnitt II
+
+Meldeverfahren für gewerbliche Arbeitnehmer
+
+§ 5
+
+Meldepflicht
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -12578,6 +18012,10 @@ Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebene Betriebskonto- und Arbeitnehmer-Nummer, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
 (5) Die Meldeformulare sind zu unterschreiben. Durch die Unterschrift bestätigt der Arbeitgeber die Vollständigkeit und Richtigkeit der Meldungen; Änderungen sind der Kasse in der von ihr vorgesehenen Form mitzuteilen. Erst mit der vollständigen und richtigen Erteilung der in den Absätzen 1 bis 4 geforderten Auskünfte hat der Arbeitgeber seine Verpflichtung zur Meldung erfüllt.
+
+§ 6
+
+Arbeitnehmerbezogenes Meldeverfahren
 
 (1) Der Arbeitgeber hat der ULAK auf den von ihr monatlich zur Verfügung zu stellenden Vordrucken (Meldeschein) für jeden Kalendermonat bis zum 15. des Folgemonats folgende Daten mitzuteilen:
 
@@ -12645,6 +18083,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (12) Bei Arbeitgebern mit EDV-Abrechnung erfolgt die Übermittlung der Daten auf elektronischem Wege nach Maßgabe der mit der Kasse getroffenen Vereinbarung.
 
+Abschnitt III
+
+Meldeverfahren für Angestellte
+
+§ 7
+
+Versicherungsnachweisheft für Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Angestellten ein von der ZVK-Bau jährlich zur Verfügung zu stellendes „Versicherungsnachweisheft für Angestellte des Baugewerbes“ (Versicherungsnachweisheft) zu führen und darin die geforderten Angaben zu machen. Dieses Versicherungsnachweisheft ist bei Begründung eines Arbeitsverhältnisses bei der ZVK-Bau anzufordern, soweit der Angestellte nicht ein Versicherungsnachweisheft für das laufende Kalenderjahr aus einem vorherigen Arbeitsverhältnis vorlegt oder dieses nicht mehr die notwendigen Formulare enthält.
 
 (2) Der Angestellte hat dem Arbeitgeber bei Beschäftigungsbeginn das Versicherungsnachweisheft für das laufende Kalenderjahr aus einem vorherigen baugewerblichen Arbeitsverhältnis vorzulegen. Liegt ein solches Versicherungsnachweisheft nicht vor und fordert der Arbeitgeber auch kein neues Versicherungsnachweisheft bei der ZVK-Bau an, so ist der Angestellte berechtigt, die Ausstellung selbst zu beantragen.
@@ -12652,6 +18098,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Sind die von der ZVK-Bau in das Versicherungsnachweisheft eingedruckten Daten (Name, Vorname, Geburtsdatum, Arbeitnehmer-Nummer, Betriebskonto-Nummer) fehlerhaft, so ist das Versicherungsnachweisheft von dem Arbeitgeber mit den berichtigten Daten an die ZVK-Bau zurückzusenden, die ein neues Versicherungsnachweisheft zur Verfügung zu stellen hat.
 
 (4) Bei Verlust des Versicherungsnachweisheftes hat der Arbeitgeber bei der ZVK-Bau ein neues Versicherungsnachweisheft anzufordern.
+
+§ 8
+
+Verwendung des Versicherungsnachweisheftes
 
 (1) Der Arbeitgeber hat dem Angestellten nach Erhalt des Versicherungsnachweisheftes den darin enthaltenen Ausweis auszuhändigen.
 
@@ -12665,6 +18115,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (6) Hat der Arbeitgeber die von ihm geschuldeten Eintragungen in den Wartezeitnachweis nicht oder unrichtig vorgenommen, so ist der Angestellte unter Vorlage eines seine Beschäftigungsdauer und die Dauer der regelmäßigen wöchentlichen Arbeitszeit rechtskräftig feststellenden Urteils berechtigt, die Ersatzeintragung durch die ZVK-Bau zu verlangen. Auf die Rechtskraft des Urteils kann verzichtet werden, wenn es öffentlich zugestellt werden müsste. Die ZVK-Bau hat dem Angestellten eine Durchschrift des berichtigten Wartezeitnachweises zu übersenden.
 
+Abschnitt IV
+
+Meldeverfahren für Wehr- und Zivildienstleistende
+
+§ 9
+
+Beitragskarte W für gewerbliche Arbeitnehmer
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden gewerblichen Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht die von der ZVK-Bau zur Verfügung zu stellende Beitragskarte W zu führen und die darin geforderten Angaben zu machen. Die Beitragskarte W ist während der gesamten Dauer der Dienstzeit gültig.
 
 (2) Als gesetzliche Dienstpflicht gelten Grundwehrdienst, Zivildienst, Grenzschutzdienst und freiwilliger zusätzlicher Wehrdienst im Sinne von § 6 b) Wehrpflichtgesetz.
@@ -12677,17 +18135,33 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von den bereits gemeldeten Daten ab, so sind die richtigen Daten der ULAK auf dem dafür vorgesehenen Formular mitzuteilen.
 
+§ 10
+
+Dienstpflichtige Angestellte
+
 (1) Während der Ableistung der Dienstpflicht durch den Angestellten hat der Arbeitgeber das Versicherungsnachweisheft weiterzuführen.
 
 (2) Bei Einberufung des Angestellten zur Ableistung der Dienstpflicht sind ein für das laufende Kalenderjahr bis zum Einberufungstag ausgestellter Wartezeitnachweis und eine Änderungsmitteilung auszufüllen und an die ZVK-Bau zu senden. Die Durchschriften sind dem Angestellten auszuhändigen.
 
 (3) Bei Beendigung der Dienstzeit ist die Beitragsmeldung W aus dem Versicherungsnachweisheft auszufüllen und zusammen mit der vom Angestellten vorzulegenden Dienstzeitbescheinigung unverzüglich an die ZVK-Bau zu senden. Die Durchschrift ist dem Angestellten auszuhändigen.
 
+Abschnitt V
+
+Meldeverfahren für Auszubildende
+
+§ 11
+
+Ausbildungsnachweiskarte
+
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber eine Ausbildungsnachweiskarte zu führen und darin die geforderten Angaben zu machen.
 
 (2) Der Arbeitgeber hat durch Übersendung einer von der Innung, der Handwerkskammer oder der Industrie- und Handelskammer bestätigten Abschrift des Ausbildungsvertrages die Ausbildungsnachweiskarte anzufordern: Hatte der Auszubildende bereits bei einem anderen Betrieb des Baugewerbes ein Ausbildungsverhältnis begründet, so ist der ULAK bei der Anforderung der Ausbildungsnachweiskarte auch die Arbeitnehmer-Nummer des Auszubildenden mitzuteilen.
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
+
+§ 12
+
+Verwendung der Ausbildungsnachweiskarte
 
 (1) Der Arbeitgeber hat dem Auszubildenden nach Erhalt der Ausbildungsnachweiskarte den darin enthaltenen Ausweis auszuhändigen.
 
@@ -12697,11 +18171,23 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage des dafür in der Ausbildungsnachweiskarte vorgesehenen Einlösungsscheins bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt VI
+
+Urlaubsverfahren
+
+§ 13
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5 und 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die in die Meldescheine eingetragenen Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 14
+
+Zahlung der Urlaubsabgeltung
 
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchstaben a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -12711,9 +18197,21 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 15
+
+Zahlung der Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt VII
+
+Lohnausgleichsverfahren
+
+§ 16
+
+Erstattung von Lohnausgleich
 
 (1) Die ULAK erstattet dem Arbeitgeber den von ihm gezahlten Lohnausgleich. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten nach §§ 5 und 6.
 
@@ -12723,6 +18221,10 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Die zur Sicherung von Leistungen, die nach Außerkrafttreten des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich) nicht mehr zu erbringen sind, bereits aufgebrachten Mittel werden zur Sicherung der Erstattung von Ausbildungskosten nach den Abschnitten II bis IV des Tarifvertrages über die Berufsbildung im Baugewerbe verwendet.
 
+§ 17
+
+Zahlung der Übergangsbeihilfen
+
 (1) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Erste Übergangsbeihilfe. Diesem Antrag ist ein Nachweis über die Arbeitslosigkeit in der Zeit vom 24. Dezember bis 1. Januar beizufügen.
 
 (1 a) Dem Antrag ist ferner Teil B der Lohnnachweiskarte 1999 bzw. eine Kopie des entsprechenden EDV-Ausdrucks beizufügen.
@@ -12730,6 +18232,14 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 (2) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Zweite Übergangsbeihilfe, wenn diesem Antrag ein Nachweis über eine mindestens 42 Kalendertage andauernde Arbeitslosigkeit in der Zeit vom 15. Oktober bis 31. März beigefügt wird.
 
 (3) Die Übergangsbeihilfen werden letztmalig bei Arbeitslosigkeit in der Zeit vom 24. Dezember 2005 bis 1. Januar 2006 bzw. vom 15. Oktober 2005 bis 31. März 2006 gewährt.
+
+Abschnitt VIII
+
+Beitragsmeldung und -zahlung
+
+§ 18
+
+Sozialkassenbeitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 17,2 v. H. für die Kalendermonate ab Januar 2008 und von 16,6 v. H. für die Kalendermonate ab Januar 2009 der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Einzugsstelle abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,7 v. H. für die Kalendermonate ab Januar 2008 und 14,1 v. H. für die Kalendermonate ab Januar 2009.
 
@@ -12747,11 +18257,23 @@ Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betrieblic
 
 (5) Erstattungsforderungen des Arbeitgebers sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto keinen Debetsaldo ausweist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 19
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, einen monatlichen Beitrag in Höhe von 53,00 € für die Kalendermonate ab Januar 2008 und von 67,00 € für die Kalendermonate ab Januar 2009 an die ZVK-Bau abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 2,65 € für die Kalendermonate ab Januar 2008 und von 3,35 € für die Kalendermonate ab Januar 2009 zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 20 Abs. 2 bleibt unberührt.
+
+§ 20
+
+Beitrag für Wehr- und Zivildienstleistende
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 63,00 € für die Kalendermonate ab Januar 2008 und von 78,00 € für die Kalendermonate ab Januar 2009 an die ZVK-Bau abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 2,10 € für die Kalendermonate ab Januar 2008 und von 2,60 € für die Kalendermonate ab Januar 2009 zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen monatlichen Beitrag von 53,00 € für die Kalendermonate ab Januar 2008 und von 67,00 € für die Kalendermonate ab Januar 2009 an die ZVK-Bau abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 1,77 € für die Kalendermonate ab Januar 2008 und von 2,23 € für die Kalendermonate ab Januar 2009 zu zahlen.
+
+§ 21
+
+Beitragsmeldung
 
 (1) Der zuständigen Einzugsstelle ist monatlich (Abrechnungszeitraum) spätestens bis zum 15. des folgenden Monats auf einem von ihr zur Verfügung zu stellenden Formular die Bruttolohnsumme für den Abrechnungszeitraum zu melden. Auf dem Formular hat der Arbeitgeber ferner anzugeben:
 
@@ -12775,9 +18297,17 @@ Soweit der Beitrag für die Zusatzversorgung der gewerblichen Arbeitnehmer oder 
 
 (4) Mit Einreichung der Beitragsmeldung W hat der Arbeitgeber seine Verpflichtung zur Meldung der Kassenbeiträge für Dienstpflichtige erfüllt.
 
+§ 22
+
+Zahlung der Beiträge
+
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 15. des folgenden Monats bei der Einzugsstelle einzuzahlen. §§ 366, 367 BGB finden keine Anwendung.
 
 (2) Die Beiträge für die Zusatzversorgung der Dienstpflichtigen sind vom Arbeitgeber in einer Summe innerhalb von vier Wochen nach Beendigung der Dienstzeit an die ZVK-Bau zu zahlen. Mit rechtzeitiger Abtretung seines Erstattungsanspruchs nach § 14 a Arbeitsplatzschutzgesetz an die ZVK-Bau hat der Arbeitgeber seine Verpflichtung zur Beitragszahlung erfüllt. Die Abtretung wird mit Einreichung der ordnungsgemäß ausgefüllten Beitragsmeldung W und der Dienstzeitbescheinigung erklärt.
+
+§ 23
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von §§ 13 Abs. 1, 16 Abs. 1, 22 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung – Berlin für jeweils vier aufeinanderfolgende Abrechnungszeiträume (Spitzenausgleichsintervall) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -12803,7 +18333,19 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (6) Abweichend von Abs. 1 kann auch für jeweils sechs aufeinanderfolgende Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden, wenn die Zulassungsvoraussetzungen des Abs. 3 erfüllt sind und der Arbeitgeber der Einzugsstelle eine selbstschuldnerische Bankbürgschaft oder eine gleichwertige Sicherheit in Höhe des Sozialkassenbeitrages für zwei Abrechnungszeiträume stellt, welche aus dem Durchschnitt der letzten zwölf Monate vor Eingang der Erklärung, an dem Spitzenausgleichsverfahren mit Sechsmonatsintervallen teilnehmen zu wollen, errechnet wurde.
 
+§ 24
+
+Verzugszinsen
+
 Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrags oder des Beitrags für Angestellte in Verzug, so haben die ZVK-Bau, die ULAK, die UKB bzw. die SoKa Berlin Anspruch auf Verzugszinsen in gesetzlicher Höhe; diese sind an die Einzugsstelle zu zahlen.
+
+Abschnitt IX
+
+Schlussbestimmungen
+
+§ 25
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ZVK-Bau, der ULAK, der UKB und der Soka Berlin gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -12813,7 +18355,15 @@ Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrags oder des Beitrags f
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 26
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 27
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -12821,17 +18371,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (3) Abweichend von Abs. 1 ist Berlin Erfüllungsort und Gerichtsstand für Ansprüche der Kassen gegen Arbeitgeber mit Betriebssitz in Berlin und deren Arbeitnehmer sowie für Ansprüche dieser Arbeitgeber und Arbeitnehmer gegen diese Kassen.
 
+§ 28
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 29
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 24 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 30
+
+Übermittlungspflicht
+
 Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 31
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 32
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Kasse hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 5 Abs. 2 TVA findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 33
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -12839,11 +18413,25 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (3) Soweit die vorstehenden Bestimmungen lediglich technische Verfahrensvorschriften beinhalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
 
+§ 34
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 35
+
+Inkrafttreten und Laufdauer
 
 Der Tarifvertrag tritt am 1. Januar 2000 in Kraft, § 7 Abs. 1 jedoch erst am 1. Juli 2000. Statt dessen gilt § 8 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in der Fassung vom 26. Mai 1999, welcher im übrigen am 31. Dezember 1999 außer Kraft tritt. Der Tarifvertrag ist kündbar mit sechsmonatiger Frist zum 31. Dezember, erstmals zum 31. Dezember 2000.
 
-### Anlage 34 — (zu § 7 Absatz 9)
+### Anlage 34 — (zu § 7 Absatz 9) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999, zuletzt geändert durch Tarifvertrag vom 20. August 2007
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 366 - 379)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -13015,7 +18603,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 12 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich), § 13 Abs. 5 Satz 2 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR), § 9 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Berliner Baugewerbe während der Winterperiode (TV Lohnausgleich-Berlin) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge; letztmalig für den am 1. Januar 2006 endenden Ausgleichszeitraum erbringt sie auch Leistungen im Lohnausgleichsverfahren. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (SoKa Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten bei Zuständigkeit der UKB oder der SoKa Berlin entsprechend.
 
@@ -13025,7 +18625,19 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Die Kosten des gemeinsamen Beitragseinzugs werden von den in Abs. 3 genannten Kassen entsprechend dem Verhältnis der für sie einzuziehenden Beiträge zu den insgesamt von der ZVK-Bau zu erhebenden Beiträgen getragen. Die ZVK-Bau hat Anspruch auf monatliche Abschlagszahlungen.
 
+§ 4
+
+Information durch die Kassen
+
 Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so haben sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus dem Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus dem Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
+
+Abschnitt II
+
+Meldeverfahren für gewerbliche Arbeitnehmer
+
+§ 5
+
+Meldepflicht
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -13060,6 +18672,10 @@ Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebene Betriebskonto- und Arbeitnehmer-Nummer, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
 (5) Die Meldeformulare sind zu unterschreiben. Durch die Unterschrift bestätigt der Arbeitgeber die Vollständigkeit und Richtigkeit der Meldungen; Änderungen sind der Kasse in der von ihr vorgesehenen Form mitzuteilen. Erst mit der vollständigen und richtigen Erteilung der in den Absätzen 1 bis 4 geforderten Auskünfte hat der Arbeitgeber seine Verpflichtung zur Meldung erfüllt.
+
+§ 6
+
+Arbeitnehmerbezogenes Meldeverfahren
 
 (1) Der Arbeitgeber hat der ULAK auf den von ihr monatlich zur Verfügung zu stellenden Vordrucken (Meldeschein) für jeden Kalendermonat bis zum 15. des Folgemonats folgende Daten mitzuteilen:
 
@@ -13127,6 +18743,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (12) Bei Arbeitgebern mit EDV-Abrechnung erfolgt die Übermittlung der Daten auf elektronischem Wege nach Maßgabe der mit der Kasse getroffenen Vereinbarung.
 
+Abschnitt III
+
+Meldeverfahren für Angestellte
+
+§ 7
+
+Versicherungsnachweisheft für Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Angestellten ein von der ZVK-Bau jährlich zur Verfügung zu stellendes „Versicherungsnachweisheft für Angestellte des Baugewerbes“ (Versicherungsnachweisheft) zu führen und darin die geforderten Angaben zu machen. Dieses Versicherungsnachweisheft ist bei Begründung eines Arbeitsverhältnisses bei der ZVK-Bau anzufordern, soweit der Angestellte nicht ein Versicherungsnachweisheft für das laufende Kalenderjahr aus einem vorherigen Arbeitsverhältnis vorlegt oder dieses nicht mehr die notwendigen Formulare enthält.
 
 (2) Der Angestellte hat dem Arbeitgeber bei Beschäftigungsbeginn das Versicherungsnachweisheft für das laufende Kalenderjahr aus einem vorherigen baugewerblichen Arbeitsverhältnis vorzulegen. Liegt ein solches Versicherungsnachweisheft nicht vor und fordert der Arbeitgeber auch kein neues Versicherungsnachweisheft bei der ZVK-Bau an, so ist der Angestellte berechtigt, die Ausstellung selbst zu beantragen.
@@ -13134,6 +18758,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Sind die von der ZVK-Bau in das Versicherungsnachweisheft eingedruckten Daten (Name, Vorname, Geburtsdatum, Arbeitnehmer-Nummer, Betriebskonto-Nummer) fehlerhaft, so ist das Versicherungsnachweisheft von dem Arbeitgeber mit den berichtigten Daten an die ZVK-Bau zurückzusenden, die ein neues Versicherungsnachweisheft zur Verfügung zu stellen hat.
 
 (4) Bei Verlust des Versicherungsnachweisheftes hat der Arbeitgeber bei der ZVK-Bau ein neues Versicherungsnachweisheft anzufordern.
+
+§ 8
+
+Verwendung des Versicherungsnachweisheftes
 
 (1) Der Arbeitgeber hat dem Angestellten nach Erhalt des Versicherungsnachweisheftes den darin enthaltenen Ausweis auszuhändigen.
 
@@ -13147,6 +18775,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (6) Hat der Arbeitgeber die von ihm geschuldeten Eintragungen in den Wartezeitnachweis nicht oder unrichtig vorgenommen, so ist der Angestellte unter Vorlage eines seine Beschäftigungsdauer und die Dauer der regelmäßigen wöchentlichen Arbeitszeit rechtskräftig feststellenden Urteils berechtigt, die Ersatzeintragung durch die ZVK-Bau zu verlangen. Auf die Rechtskraft des Urteils kann verzichtet werden, wenn es öffentlich zugestellt werden müsste. Die ZVK-Bau hat dem Angestellten eine Durchschrift des berichtigten Wartezeitnachweises zu übersenden.
 
+Abschnitt IV
+
+Meldeverfahren für Wehr- und Zivildienstleistende
+
+§ 9
+
+Beitragskarte W für gewerbliche Arbeitnehmer
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden gewerblichen Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht die von der ZVK-Bau zur Verfügung zu stellende Beitragskarte W zu führen und die darin geforderten Angaben zu machen. Die Beitragskarte W ist während der gesamten Dauer der Dienstzeit gültig.
 
 (2) Als gesetzliche Dienstpflicht gelten Grundwehrdienst, Zivildienst, Grenzschutzdienst und freiwilliger zusätzlicher Wehrdienst im Sinne von § 6 b) Wehrpflichtgesetz.
@@ -13159,17 +18795,33 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von den bereits gemeldeten Daten ab, so sind die richtigen Daten der ULAK auf dem dafür vorgesehenen Formular mitzuteilen.
 
+§ 10
+
+Dienstpflichtige Angestellte
+
 (1) Während der Ableistung der Dienstpflicht durch den Angestellten hat der Arbeitgeber das Versicherungsnachweisheft weiterzuführen.
 
 (2) Bei Einberufung des Angestellten zur Ableistung der Dienstpflicht sind ein für das laufende Kalenderjahr bis zum Einberufungstag ausgestellter Wartezeitnachweis und eine Änderungsmitteilung auszufüllen und an die ZVK-Bau zu senden. Die Durchschriften sind dem Angestellten auszuhändigen.
 
 (3) Bei Beendigung der Dienstzeit ist die Beitragsmeldung W aus dem Versicherungsnachweisheft auszufüllen und zusammen mit der vom Angestellten vorzulegenden Dienstzeitbescheinigung unverzüglich an die ZVK-Bau zu senden. Die Durchschrift ist dem Angestellten auszuhändigen.
 
+Abschnitt V
+
+Meldeverfahren für Auszubildende
+
+§ 11
+
+Ausbildungsnachweiskarte
+
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber eine Ausbildungsnachweiskarte zu führen und darin die geforderten Angaben zu machen.
 
 (2) Der Arbeitgeber hat durch Übersendung einer von der Innung, der Handwerkskammer oder der Industrie- und Handelskammer bestätigten Abschrift des Ausbildungsvertrages die Ausbildungsnachweiskarte anzufordern. Hatte der Auszubildende bereits bei einem anderen Betrieb des Baugewerbes ein Ausbildungsverhältnis begründet, so ist der ULAK bei der Anforderung der Ausbildungsnachweiskarte auch die Arbeitnehmer-Nummer des Auszubildenden mitzuteilen.
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
+
+§ 12
+
+Verwendung der Ausbildungsnachweiskarte
 
 (1) Der Arbeitgeber hat dem Auszubildenden nach Erhalt der Ausbildungsnachweiskarte den darin enthaltenen Ausweis auszuhändigen.
 
@@ -13179,11 +18831,23 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage des dafür in der Ausbildungsnachweiskarte vorgesehenen Einlösungsscheins bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt VI
+
+Urlaubsverfahren
+
+§ 13
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5 und 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die in die Meldescheine eingetragenen Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 14
+
+Zahlung der Urlaubsabgeltung
 
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchstaben a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -13193,9 +18857,21 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 15
+
+Zahlung der Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt VII
+
+Lohnausgleichsverfahren
+
+§ 16
+
+Erstattung von Lohnausgleich
 
 (1) Die ULAK erstattet dem Arbeitgeber den von ihm gezahlten Lohnausgleich. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten nach §§ 5 und 6.
 
@@ -13205,6 +18881,10 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Die zur Sicherung von Leistungen, die nach Außerkrafttreten des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich) nicht mehr zu erbringen sind, bereits aufgebrachten Mittel werden zur Sicherung der Erstattung von Ausbildungskosten nach den Abschnitten II bis IV des Tarifvertrages über die Berufsbildung im Baugewerbe verwendet.
 
+§ 17
+
+Zahlung der Übergangsbeihilfen
+
 (1) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Erste Übergangsbeihilfe. Diesem Antrag ist ein Nachweis über die Arbeitslosigkeit in der Zeit vom 24. Dezember bis 1. Januar beizufügen.
 
 (1 a) Dem Antrag ist ferner Teil B der Lohnnachweiskarte 1999 bzw. eine Kopie des entsprechenden EDV-Ausdrucks beizufügen.
@@ -13212,6 +18892,14 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 (2) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Zweite Übergangsbeihilfe, wenn diesem Antrag ein Nachweis über eine mindestens 42 Kalendertage andauernde Arbeitslosigkeit in der Zeit vom 15. Oktober bis 31. März beigefügt wird.
 
 (3) Die Übergangsbeihilfen werden letztmalig bei Arbeitslosigkeit in der Zeit vom 24. Dezember 2005 bis 1. Januar 2006 bzw. vom 15. Oktober 2005 bis 31. März 2006 gewährt.
+
+Abschnitt VIII
+
+Beitragsmeldung und -zahlung
+
+§ 18
+
+Sozialkassenbeitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 17,20 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Kasse abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,70 v. H.
 
@@ -13229,11 +18917,23 @@ Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betrieblic
 
 (5) Erstattungsforderungen des Arbeitgebers sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto keinen Debetsaldo ausweist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 19
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten einen Beitrag in Höhe von 39,00 € für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, an die ZVK-Bau abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 1,95 € zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 20 Abs. 2 bleibt unberührt.
+
+§ 20
+
+Beitrag für Wehr- und Zivildienstleistende
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen Beitrag von 48,00 € für jeden Kalendermonat an die ZVK-Bau abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 1,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen Beitrag von 39,00 € für jeden Kalendermonat an die ZVK-Bau abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 1,30 € zu zahlen.
+
+§ 21
+
+Beitragsmeldung
 
 (1) Der zuständigen Einzugsstelle ist monatlich (Abrechnungszeitraum) spätestens bis zum 15. des folgenden Monats auf einem von ihr zur Verfügung zu stellenden Formular die Bruttolohnsumme für den Abrechnungszeitraum zu melden. Auf dem Formular hat der Arbeitgeber ferner anzugeben:
 
@@ -13257,9 +18957,17 @@ Soweit der Beitrag für die Zusatzversorgung der gewerblichen Arbeitnehmer oder 
 
 (4) Mit Einreichung der Beitragsmeldung W hat der Arbeitgeber seine Verpflichtung zur Meldung der Kassenbeiträge für Dienstpflichtige erfüllt.
 
+§ 22
+
+Zahlung der Beiträge
+
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 15. des folgenden Monats bei der Einzugsstelle einzuzahlen. §§ 366, 367 BGB finden keine Anwendung.
 
 (2) Die Beiträge für die Zusatzversorgung der Dienstpflichtigen sind vom Arbeitgeber in einer Summe innerhalb von vier Wochen nach Beendigung der Dienstzeit an die ZVK-Bau zu zahlen. Mit rechtzeitiger Abtretung seines Erstattungsanspruchs nach § 14 a Arbeitsplatzschutzgesetz an die ZVK-Bau hat der Arbeitgeber seine Verpflichtung zur Beitragszahlung erfüllt. Die Abtretung wird mit Einreichung der ordnungsgemäß ausgefüllten Beitragsmeldung W und der Dienstzeitbescheinigung erklärt.
+
+§ 23
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von §§ 13 Abs. 1, 16 Abs. 1, 22 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung – Berlin für jeweils vier aufeinanderfolgende Abrechnungszeiträume (Spitzenausgleichsintervall) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -13285,7 +18993,19 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (6) Abweichend von Abs. 1 kann auch für jeweils sechs aufeinanderfolgende Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden, wenn die Zulassungsvoraussetzungen des Abs. 3 erfüllt sind und der Arbeitgeber der Einzugsstelle eine selbstschuldnerische Bankbürgschaft oder eine gleichwertige Sicherheit in Höhe des Sozialkassenbeitrages für zwei Abrechnungszeiträume stellt, welche aus dem Durchschnitt der letzten zwölf Monate vor Eingang der Erklärung, an dem Spitzenausgleichsverfahren mit Sechsmonatsintervallen teilnehmen zu wollen, errechnet wurde.
 
+§ 24
+
+Verzugszinsen
+
 Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrags oder des Beitrags für Angestellte in Verzug, so haben die ZVK-Bau, die ULAK, die UKB bzw. die SoKa Berlin Anspruch auf Verzugszinsen in gesetzlicher Höhe; diese sind an die Einzugsstelle zu zahlen.
+
+Abschnitt IX
+
+Schlussbestimmungen
+
+§ 25
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ZVK-Bau, der ULAK, der UKB und der SoKa Berlin gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -13295,7 +19015,15 @@ Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrags oder des Beitrags f
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 26
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 27
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -13303,17 +19031,41 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (3) Abweichend von Abs. 1 ist Berlin Erfüllungsort und Gerichtsstand für Ansprüche der Kassen gegen Arbeitgeber mit Betriebssitz in Berlin und deren Arbeitnehmer sowie für Ansprüche dieser Arbeitgeber und Arbeitnehmer gegen diese Kassen.
 
+§ 28
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 29
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 24 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 30
+
+Übermittlungspflicht
+
 Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 31
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 32
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Kasse hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 5 Abs. 2 TVA findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
+
+§ 33
+
+Durchführung der Verfahren
 
 (1) Der Verwaltungsrat der ULAK und der Aufsichtsrat der ZVK sind ermächtigt, paritätische Kommissionen einzusetzen, die über Fragen der Abwicklung und Durchführung der in diesem Tarifvertrag geregelten Sozialkassenverfahren vorbehaltlich des Abs. 3 auf der Grundlage der maßgeblichen tarifvertraglichen Bestimmungen entscheiden.
 
@@ -13321,11 +19073,25 @@ Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitra
 
 (3) Soweit die vorstehenden Bestimmungen lediglich technische Verfahrensvorschriften beinhalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
 
+§ 34
+
+Rechtswahl
+
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
+
+§ 35
+
+Inkrafttreten und Laufdauer
 
 Der Tarifvertrag tritt am 1. Januar 2000 in Kraft, § 7 Abs. 1 jedoch erst am 1. Juli 2000. Statt dessen gilt § 8 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in der Fassung vom 26. Mai 1999, welcher im übrigen am 31. Dezember 1999 außer Kraft tritt. Der Tarifvertrag ist kündbar mit sechsmonatiger Frist zum 31. Dezember, erstmals zum 31. Dezember 2000.
 
-### Anlage 35 — (zu § 7 Absatz 10)
+### Anlage 35 — (zu § 7 Absatz 10) Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) vom 20. Dezember 1999, zuletzt geändert durch Tarifvertrag vom 15. Dezember 2005
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 380 - 394)
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich
 
@@ -13497,7 +19263,19 @@ Erfasst werden
 
 Nicht erfasst werden die unter § 5 Abs. 2 Nrn. 1 bis 4 und Abs. 3 des Betriebsverfassungsgesetzes fallenden Personen sowie – im Gebiet der fünf neuen Bundesländer und des Ostteils des Landes Berlin – die in Satz 1 Nrn. 2 und 3 aufgeführten Arbeitnehmer.
 
+Abschnitt I
+
+Grundlagen
+
+§ 2
+
+Verfahrensgrundlagen
+
 Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages für das Baugewerbe (BRTV), die Urlaubsregelung für die gewerblichen Arbeitnehmer des Baugewerbes in Bayern (Urlaubsregelung Bayern), § 12 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich), § 13 Abs. 5 Satz 2 des Tarifvertrages über Rentenbeihilfen im Baugewerbe (TVR), § 9 des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Berliner Baugewerbe während der Winterperiode (TV Lohnausgleich-Berlin) und § 2 des Tarifvertrages über Sozialaufwandserstattung im Berliner Baugewerbe.
+
+§ 3
+
+Sozialkassen
 
 (1) Die Urlaubs- und Lohnausgleichskasse der Bauwirtschaft (ULAK) mit Sitz in Wiesbaden erbringt Leistungen im Urlaubs- und Berufsbildungsverfahren und hat Anspruch auf die zur Finanzierung dieser Verfahren festgesetzten Beiträge; letztmalig für den am 1. Januar 2006 endenden Ausgleichszeitraum erbringt sie auch Leistungen im Lohnausgleichsverfahren. Für Betriebe mit Sitz im Freistaat Bayern erbringt die Gemeinnützige Urlaubskasse des Bayerischen Baugewerbes e.V. (UKB) mit Sitz in München anstelle der ULAK die Leistungen im Urlaubsverfahren; sie hat gegenüber diesen Betrieben Anspruch auf den zur Finanzierung des Urlaubsverfahrens festgesetzten Beitrag. Für Betriebe mit Sitz im Land Berlin erbringt die Sozialkasse des Berliner Baugewerbes (SoKa Berlin) anstelle der ULAK die in Satz 1 beschriebenen Leistungen. Bestimmungen dieses Tarifvertrages, in denen auf die ULAK Bezug genommen wird, gelten bei Zuständigkeit der UKB oder der SoKa Berlin entsprechend.
 
@@ -13507,7 +19285,19 @@ Grundlagen des Sozialkassenverfahrens sind § 8 des Bundesrahmentarifvertrages f
 
 (4) Die Kosten des gemeinsamen Beitragseinzugs werden von den in Abs. 3 genannten Kassen entsprechend dem Verhältnis der für sie einzuziehenden Beiträge zu den insgesamt von der ZVK-Bau zu erhebenden Beiträgen getragen. Die ZVK-Bau hat Anspruch auf monatliche Abschlagszahlungen.
 
+§ 4
+
+Information durch die Kassen
+
 Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits erfolgten Aufnahme einer baugewerblichen Tätigkeit eines Betriebes in Deutschland, so haben sie den Arbeitgeber und die bei ihm beschäftigten Arbeitnehmer unverzüglich über ihre Rechte und Pflichten aus dem Sozialkassenverfahren zu informieren. Die Pflichten des Arbeitgebers aus dem Sozialkassenverfahren bestehen unabhängig von einer solchen Information.
+
+Abschnitt II
+
+Meldeverfahren für gewerbliche Arbeitnehmer
+
+§ 5
+
+Meldepflicht
 
 (1) Vor Aufnahme einer baugewerblichen Tätigkeit ist jeder Arbeitgeber verpflichtet, sich bei der für ihn zuständigen Kasse zu melden und dieser folgende Stammdaten mitzuteilen:
 
@@ -13542,6 +19332,10 @@ Erlangen die ZVK-Bau oder die ULAK Kenntnis von der bevorstehenden bzw. bereits 
 (4) Sofern ein Arbeitgeber mit Betriebssitz im Ausland von einer dortigen Urlaubskasse erfasst wird und eine Freistellung vom deutschen Urlaubskassenverfahren begehrt, hat er den Namen und die Adresse der ausländischen Urlaubskasse, die von dieser vergebene Betriebskonto- und Arbeitnehmer-Nummer, ferner eine Bescheinigung der ausländischen Urlaubskasse über die während der Entsendezeit bestehende Verpflichtung zur Beitragszahlung zu übersenden. Sofern ein Arbeitgeber mit Betriebssitz im Ausland eine Anrechnung der am Betriebssitz von ihm für dieses Kalenderjahr an den Arbeitnehmer gewährten Urlaubsleistungen begehrt, hat er die am Betriebssitz gültige Dauer des Jahresurlaubs, den Beginn des Arbeitsverhältnisses, die dem Arbeitnehmer dort für das laufende Kalenderjahr gewährten Urlaubstage, das darauf bezogene Urlaubsentgelt und zusätzliche Urlaubsgeld in jeweiliger Landeswährung mitzuteilen.
 
 (5) Die Meldeformulare sind zu unterschreiben. Durch die Unterschrift bestätigt der Arbeitgeber die Vollständigkeit und Richtigkeit der Meldungen; Änderungen sind der Kasse in der von ihr vorgesehenen Form mitzuteilen. Erst mit der vollständigen und richtigen Erteilung der in den Absätzen 1 bis 4 geforderten Auskünfte hat der Arbeitgeber seine Verpflichtung zur Meldung erfüllt.
+
+§ 6
+
+Arbeitnehmerbezogenes Meldeverfahren
 
 (1) Der Arbeitgeber hat der ULAK auf den von ihr monatlich zur Verfügung zu stellenden Vordrucken (Meldeschein) für jeden Kalendermonat bis zum 15. des Folgemonats folgende Daten mitzuteilen:
 
@@ -13617,6 +19411,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (12) Bei Arbeitgebern mit EDV-Abrechnung erfolgt die Übermittlung der Daten auf elektronischem Wege nach Maßgabe der mit der Kasse getroffenen Vereinbarung.
 
+Abschnitt III
+
+Meldeverfahren für Angestellte
+
+§ 7
+
+Versicherungsnachweisheft für Angestellte
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden Angestellten ein von der ZVK-Bau jährlich zur Verfügung zu stellendes „Versicherungsnachweisheft für Angestellte des Baugewerbes“ (Versicherungsnachweisheft) zu führen und darin die geforderten Angaben zu machen. Dieses Versicherungsnachweisheft ist bei Begründung eines Arbeitsverhältnisses bei der ZVK-Bau anzufordern, soweit der Angestellte nicht ein Versicherungsnachweisheft für das laufende Kalenderjahr aus einem vorherigen Arbeitsverhältnis vorlegt oder dieses nicht mehr die notwendigen Formulare enthält.
 
 (2) Der Angestellte hat dem Arbeitgeber bei Beschäftigungsbeginn das Versicherungsnachweisheft für das laufende Kalenderjahr aus einem vorherigen baugewerblichen Arbeitsverhältnis vorzulegen. Liegt ein solches Versicherungsnachweisheft nicht vor und fordert der Arbeitgeber auch kein neues Versicherungsnachweisheft bei der ZVK-Bau an, so ist der Angestellte berechtigt, die Ausstellung selbst zu beantragen.
@@ -13624,6 +19426,10 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 (3) Sind die von der ZVK-Bau in das Versicherungsnachweisheft eingedruckten Daten (Name, Vorname, Geburtsdatum, Arbeitnehmer-Nummer, Betriebskonto-Nummer) fehlerhaft, so ist das Versicherungsnachweisheft von dem Arbeitgeber mit den berichtigten Daten an die ZVK-Bau zurückzusenden, die ein neues Versicherungsnachweisheft zur Verfügung zu stellen hat.
 
 (4) Bei Verlust des Versicherungsnachweisheftes hat der Arbeitgeber bei der ZVK-Bau ein neues Versicherungsnachweisheft anzufordern.
+
+§ 8
+
+Verwendung des Versicherungsnachweisheftes
 
 (1) Der Arbeitgeber hat dem Angestellten nach Erhalt des Versicherungsnachweisheftes den darin enthaltenen Ausweis auszuhändigen.
 
@@ -13637,6 +19443,14 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 (6) Hat der Arbeitgeber die von ihm geschuldeten Eintragungen in den Wartezeitnachweis nicht oder unrichtig vorgenommen, so ist der Angestellte unter Vorlage eines seine Beschäftigungsdauer und die Dauer der regelmäßigen wöchentlichen Arbeitszeit rechtskräftig feststellenden Urteils berechtigt, die Ersatzeintragung durch die ZVK-Bau zu verlangen. Auf die Rechtskraft des Urteils kann verzichtet werden, wenn es öffentlich zugestellt werden müsste. Die ZVK-Bau hat dem Angestellten eine Durchschrift des berichtigten Wartezeitnachweises zu übersenden.
 
+Abschnitt IV
+
+Meldeverfahren für Wehr- und Zivildienstleistende
+
+§ 9
+
+Beitragskarte W für gewerbliche Arbeitnehmer
+
 (1) Der Arbeitgeber mit Betriebssitz in den alten Bundesländern und im Westteil des Landes Berlin hat für jeden gewerblichen Arbeitnehmer während der Ableistung der gesetzlichen Dienstpflicht die von der ZVK-Bau zur Verfügung zu stellende Beitragskarte W zu führen und die darin geforderten Angaben zu machen. Die Beitragskarte W ist während der gesamten Dauer der Dienstzeit gültig.
 
 (2) Als gesetzliche Dienstpflicht gelten Grundwehrdienst, Zivildienst, Grenzschutzdienst und freiwilliger zusätzlicher Wehrdienst im Sinne von § 6 b) Wehrpflichtgesetz.
@@ -13649,17 +19463,33 @@ Die ULAK ist verpflichtet, dem Arbeitnehmer einen berichtigten Arbeitnehmerkonto
 
 Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von den bereits gemeldeten Daten ab, so sind die richtigen Daten der ULAK auf dem dafür vorgesehenen Formular mitzuteilen.
 
+§ 10
+
+Dienstpflichtige Angestellte
+
 (1) Während der Ableistung der Dienstpflicht durch den Angestellten hat der Arbeitgeber das Versicherungsnachweisheft weiterzuführen.
 
 (2) Bei Einberufung des Angestellten zur Ableistung der Dienstpflicht sind ein für das laufende Kalenderjahr bis zum Einberufungstag ausgestellter Wartezeitnachweis und eine Änderungsmitteilung auszufüllen und an die ZVK-Bau zu senden. Die Durchschriften sind dem Angestellten auszuhändigen.
 
 (3) Bei Beendigung der Dienstzeit ist die Beitragsmeldung W aus dem Versicherungsnachweisheft auszufüllen und zusammen mit der vom Angestellten vorzulegenden Dienstzeitbescheinigung unverzüglich an die ZVK-Bau zu senden. Die Durchschrift ist dem Angestellten auszuhändigen.
 
+Abschnitt V
+
+Meldeverfahren für Auszubildende
+
+§ 11
+
+Ausbildungsnachweiskarte
+
 (1) Für jeden Auszubildenden, der sich in einem anerkannten Ausbildungsverhältnis im Sinne des Berufsbildungstarifvertrages befindet, hat der Arbeitgeber eine Ausbildungsnachweiskarte zu führen und darin die geforderten Angaben zu machen.
 
 (2) Der Arbeitgeber hat durch Übersendung einer von der Innung, der Handwerkskammer oder der Industrie- und Handelskammer bestätigten Abschrift des Ausbildungsvertrages die Ausbildungsnachweiskarte anzufordern. Hatte der Auszubildende bereits bei einem anderen Betrieb des Baugewerbes ein Ausbildungsverhältnis begründet, so ist der ULAK bei der Anforderung der Ausbildungsnachweiskarte auch die Arbeitnehmer-Nummer des Auszubildenden mitzuteilen.
 
 (3) Das Meldeverfahren für Auszubildende gilt nicht für Arbeitgeber mit Betriebssitz im Land Berlin.
+
+§ 12
+
+Verwendung der Ausbildungsnachweiskarte
 
 (1) Der Arbeitgeber hat dem Auszubildenden nach Erhalt der Ausbildungsnachweiskarte den darin enthaltenen Ausweis auszuhändigen.
 
@@ -13669,11 +19499,23 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Die Erstattung von Kosten der überbetrieblichen Ausbildung setzt die Vorlage des dafür in der Ausbildungsnachweiskarte vorgesehenen Einlösungsscheins bei der Ausbildungsstätte vor Beginn der ersten überbetrieblichen Ausbildungsmaßnahme jedes Auszubildenden voraus.
 
+Abschnitt VI
+
+Urlaubsverfahren
+
+§ 13
+
+Erstattung der Urlaubsvergütung
+
 (1) Die ULAK erstattet dem Arbeitgeber monatlich die von ihm an den Arbeitnehmer ausgezahlte Urlaubsvergütung sowie in den Fällen des § 8 Nr. 6.2 Satz 3, Nr. 11.1 und Nr. 12.1 BRTV die ausgezahlte Urlaubsabgeltung, soweit auf diese nach den tarifvertraglichen Bestimmungen ein Anspruch bestand. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten gemäß §§ 5 und 6. Sie setzt die Versicherung des Arbeitgebers voraus, dass die in die Meldescheine eingetragenen Urlaubsvergütungen bzw. Urlaubsabgeltungen unter Beachtung der tarifvertraglichen Bestimmungen tatsächlich an die Arbeitnehmer ausgezahlt wurden und mit den Lohnkonten sowie den Lohnabrechnungen übereinstimmen.
 
 (2) Wird ein Arbeitgeber rückwirkend zur Meldung und Beitragszahlung herangezogen, so besteht Anspruch auf Erstattung der den Arbeitnehmern in den rückwirkend erfassten Abrechnungszeiträumen gewährten Urlaubsvergütungen, höchstens jedoch in Höhe der in § 8 BRTV für den jeweiligen Abrechnungszeitraum festgelegten Leistungen und nur für solche Abrechnungszeiträume, für die Beiträge entrichtet worden sind. Auf diesen Erstattungsanspruch weist die Einzugsstelle den Arbeitgeber bei der rückwirkenden Heranziehung hin.
 
 (3) Die ULAK erstattet dem Arbeitgeber die gemäß § 8 Nr. 13 BRTV anzurechnende Urlaubsvergütung zum Zeitpunkt der Gewährung von Urlaub, der Beendigung der Entsendezeit, des Wechsels des Arbeitgebers oder nach Ablauf des Kalenderjahres. Dieser Anspruch ist ausgeschlossen, wenn er nicht vor der ersten Gewährung von Urlaub durch einen Folgearbeitgeber oder vor der Auszahlung von Urlaubsabgeltung bzw. Entschädigung geltend gemacht wird.
+
+§ 14
+
+Zahlung der Urlaubsabgeltung
 
 (1) Die ULAK zahlt in den Fällen des § 8 Nr. 6.1 Buchstaben a), b), d), e) und f) BRTV dem Arbeitnehmer auf dessen Antrag die Urlaubsabgeltung gemäß § 8 Nr. 6.2 BRTV aus. Die Urlaubsabgeltung wird abzüglich des darauf entfallenden Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit und abzüglich der Lohnsteuer, soweit die ULAK zur Abführung der Lohnsteuer berechtigt ist, ausgezahlt. Die ULAK ist zur Pauschalierung des Arbeitnehmeranteils an dem Beitrag zu den Systemen der sozialen Sicherheit berechtigt, es sei denn, dieser kann aufgrund der Angaben des Arbeitgebers oder des Arbeitnehmers ermittelt werden.
 
@@ -13683,9 +19525,21 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Hat die ULAK an den Arbeitgeber einen zu hohen oder einen zu niedrigen Arbeitnehmeranteil gezahlt, so hat ein entsprechender Ausgleich zwischen Arbeitgeber und Arbeitnehmer zu erfolgen.
 
+§ 15
+
+Zahlung der Entschädigung
+
 (1) Den Entschädigungsanspruch nach § 8 Nr. 8 BRTV hat der Arbeitnehmer, den Anspruch nach § 8 Nr. 9 BRTV hat der Erbe unter Vorlage eines Erbscheines oder eines anderen geeigneten Nachweises der Erbberechtigung schriftlich bei der ULAK zu beantragen; dabei ist eine vorhandene Bankverbindung anzugeben. Soweit die ULAK dazu berechtigt ist, führt sie die auf die Ansprüche nach Satz 1 entfallende Lohnsteuer an die zuständige Finanzbehörde ab.
 
 (2) Dieser Antrag ist innerhalb des auf den Verfall der Urlaubsansprüche folgenden Kalenderjahres zu stellen. Bei einem Rechtsstreit über die Verpflichtung des Arbeitgebers zur Teilnahme an dem Urlaubskassenverfahren kann der Antrag noch innerhalb eines Jahres nach dessen rechtskräftigem Abschluss gestellt werden. Der Lauf der Frist nach § 8 Nr. 8 Satz 2 BRTV ist während eines Rechtsstreites aus Anlass der unterbliebenen Beitragszahlung gehemmt.
+
+Abschnitt VII
+
+Lohnausgleichsverfahren
+
+§ 16
+
+Erstattung von Lohnausgleich
 
 (1) Die ULAK erstattet dem Arbeitgeber den von ihm gezahlten Lohnausgleich. Die Erstattung erfolgt aufgrund vollständiger und ordnungsgemäßer Meldung der Daten nach §§ 5 und 6.
 
@@ -13695,6 +19549,10 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 
 (4) Die zur Sicherung von Leistungen, die nach Außerkrafttreten des Tarifvertrages zur Förderung der Aufrechterhaltung der Beschäftigungsverhältnisse im Baugewerbe während der Winterperiode (TV Lohnausgleich) nicht mehr zu erbringen sind, bereits aufgebrachten Mittel werden zur Sicherung der Erstattung von Ausbildungskosten nach den Abschnitten II bis IV des Tarifvertrages über die Berufsbildung im Baugewerbe verwendet.
 
+§ 17
+
+Zahlung der Übergangsbeihilfen
+
 (1) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Erste Übergangsbeihilfe. Diesem Antrag ist ein Nachweis über die Arbeitslosigkeit in der Zeit vom 24. Dezember bis 1. Januar beizufügen.
 
 (1 a) Dem Antrag ist ferner Teil B der Lohnnachweiskarte 1999 bzw. eine Kopie des entsprechenden EDV-Ausdrucks beizufügen.
@@ -13702,6 +19560,14 @@ Weicht der tatsächliche Beginn oder das tatsächliche Ende der Dienstzeit von d
 (2) Die ULAK zahlt dem Arbeitnehmer auf Antrag die Zweite Übergangsbeihilfe, wenn diesem Antrag ein Nachweis über eine mindestens 42 Kalendertage andauernde Arbeitslosigkeit in der Zeit vom 15. Oktober bis 31. März beigefügt wird.
 
 (3) Die Übergangsbeihilfen werden letztmalig bei Arbeitslosigkeit in der Zeit vom 24. Dezember 2005 bis 1. Januar 2006 bzw. vom 15. Oktober 2005 bis 31. März 2006 gewährt.
+
+Abschnitt VIII
+
+Beitragsmeldung und -zahlung
+
+§ 18
+
+Sozialkassenbeitrag für gewerbliche Arbeitnehmer
 
 (1) Der Arbeitgeber hat zur Aufbringung der Mittel für die tarifvertraglich festgelegten Leistungen im Urlaubs- und Berufsbildungsverfahren als Sozialkassenbeitrag einen Gesamtbetrag von 17,20 v. H. der Summe der Bruttolöhne aller von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 1 erfassten Arbeitnehmer des Betriebes (Bruttolohnsumme) an die Kasse abzuführen. Der in dem Gesamtbetrag enthaltene Prozentsatz für das Urlaubsverfahren beträgt 14,70 v. H.
 
@@ -13719,11 +19585,23 @@ Zum Bruttolohn gehören nicht das tarifliche 13. Monatseinkommen oder betrieblic
 
 (5) Erstattungsforderungen des Arbeitgebers sind mit der Maßgabe zweckgebunden, dass der Arbeitgeber über sie nur verfügen kann, wenn das bei der Einzugsstelle bestehende Beitragskonto keinen Debetsaldo ausweist und er seinen Meldepflichten entsprochen hat. Eine Aufrechnung gegen bestehende Beitragsrückstände ist für den Arbeitgeber ausgeschlossen. §§ 366, 367 BGB finden keine Anwendung.
 
+§ 19
+
+Beitrag für Angestellte
+
 Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung der Angestellten einen Beitrag in Höhe von 39,00 € für jeden Kalendermonat eines bestehenden Arbeitsverhältnisses derjenigen von diesem Tarifvertrag gemäß § 1 Abs. 3 Nr. 2 erfassten Angestellten, die nicht nur eine geringfügige Beschäftigung im Sinne von § 8 SGB IV ausüben, an die ZVK-Bau abzuführen. Beginnt das Arbeitsverhältnis nicht am Ersten eines Monats bzw. endet es nicht am Letzten eines Monats, so ist für jeden Arbeitstag ein Beitrag in Höhe von 1,95 € zu zahlen. Während des Ruhens des Arbeitsverhältnisses besteht keine Beitragspflicht; § 20 Abs. 2 bleibt unberührt.
+
+§ 20
+
+Beitrag für Wehr- und Zivildienstleistende
 
 (1) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden arbeiterrentenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen Beitrag von 48,00 € für jeden Kalendermonat an die ZVK-Bau abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 1,60 € zu zahlen.
 
 (2) Der Arbeitgeber mit Betriebssitz im Gebiet der alten Bundesländer und des Westteils des Landes Berlin hat zur Aufbringung der Mittel für die Zusatzversorgung für jeden angestelltenversicherungspflichtigen Dienstpflichtigen seines Betriebes einen Beitrag von 39,00 € für jeden Kalendermonat an die ZVK-Bau abzuführen. Beginnt die Dienstzeit nicht am Ersten eines Monats bzw. endet sie nicht am Letzten eines Monats, so ist für jeden Kalendertag ein Beitrag von 1,30 € zu zahlen.
+
+§ 21
+
+Beitragsmeldung
 
 (1) Der zuständigen Einzugsstelle ist monatlich (Abrechnungszeitraum) spätestens bis zum 15. des folgenden Monats auf einem von ihr zur Verfügung zu stellenden Formular die Bruttolohnsumme für den Abrechnungszeitraum zu melden. Auf dem Formular hat der Arbeitgeber ferner anzugeben:
 
@@ -13747,9 +19625,17 @@ Soweit der Beitrag für die Zusatzversorgung der gewerblichen Arbeitnehmer oder 
 
 (4) Mit Einreichung der Beitragsmeldung W hat der Arbeitgeber seine Verpflichtung zur Meldung der Kassenbeiträge für Dienstpflichtige erfüllt.
 
+§ 22
+
+Zahlung der Beiträge
+
 (1) Der Sozialkassenbeitrag für gewerbliche Arbeitnehmer und der Beitrag für die Zusatzversorgung der Angestellten sind für jeden Abrechnungszeitraum spätestens bis zum 15. des folgenden Monats bei der Einzugsstelle einzuzahlen. §§ 366, 367 BGB finden keine Anwendung.
 
 (2) Die Beiträge für die Zusatzversorgung der Dienstpflichtigen sind vom Arbeitgeber in einer Summe innerhalb von vier Wochen nach Beendigung der Dienstzeit an die ZVK-Bau zu zahlen. Mit rechtzeitiger Abtretung seines Erstattungsanspruchs nach § 14 a Arbeitsplatzschutzgesetz an die ZVK-Bau hat der Arbeitgeber seine Verpflichtung zur Beitragszahlung erfüllt. Die Abtretung wird mit Einreichung der ordnungsgemäß ausgefüllten Beitragsmeldung W und der Dienstzeitbescheinigung erklärt.
+
+§ 23
+
+Spitzenausgleichsverfahren
 
 (1) Im Spitzenausgleichsverfahren werden die Beitragsansprüche und die Erstattungsansprüche des Arbeitgebers abweichend von §§ 13 Abs. 1, 16 Abs. 1, 22 Abs. 1 dieses Tarifvertrages sowie §§ 19, 20 BBTV und §§ 3, 8 VTV Berufsbildung – Berlin für jeweils vier aufeinanderfolgende Abrechnungszeiträume (Spitzenausgleichsintervall) saldiert. § 387 BGB bleibt unberührt. Bei der Ermittlung des Saldos sind nur diejenigen Urlaubsvergütungen, Lohnausgleichsbeträge und Ausbildungsvergütungen zu berücksichtigen, die für das abgelaufene Spitzenausgleichsintervall nach § 6 ordnungsgemäß der ULAK gemeldet wurden. Die Kasse teilt dem Arbeitgeber den von ihr ermittelten Saldo nachrichtlich mit. Korrekturmeldungen für die Berichtigung von bereits gemeldeten Daten, die der ULAK nach dem 15. des auf das Spitzenausgleichsintervall folgenden Monats zugehen, werden jedoch für das Spitzenausgleichsintervall berücksichtigt, in dem sie abgegeben werden.
 
@@ -13775,7 +19661,19 @@ Mit der Beendigung des Spitzenausgleichsverfahrens ist der Saldo nach Abs. 1 zu 
 
 (6) Abweichend von Abs. 1 kann auch für jeweils sechs aufeinanderfolgende Abrechnungszeiträume ein Spitzenausgleichsintervall gebildet werden, wenn die Zulassungsvoraussetzungen des Abs. 3 erfüllt sind und der Arbeitgeber der Einzugsstelle eine selbstschuldnerische Bankbürgschaft oder eine gleichwertige Sicherheit in Höhe des Sozialkassenbeitrages für zwei Abrechnungszeiträume stellt, welche aus dem Durchschnitt der letzten zwölf Monate vor Eingang der Erklärung, an dem Spitzenausgleichsverfahren mit Sechsmonatsintervallen teilnehmen zu wollen, errechnet wurde.
 
+§ 24
+
+Verzugszinsen
+
 Ist der Arbeitgeber mit der Zahlung des Sozialkassenbeitrags oder des Beitrags für Angestellte in Verzug, so haben die ZVK-Bau, die ULAK, die UKB bzw. die SoKa Berlin Anspruch auf Verzugszinsen in gesetzlicher Höhe; diese sind an die Einzugsstelle zu zahlen.
+
+Abschnitt IX
+
+Schlussbestimmungen
+
+§ 25
+
+Verfall und Verjährung
 
 (1) Die Ansprüche der ZVK-Bau, der ULAK, der UKB und der SoKa Berlin gegen den Arbeitgeber verfallen, wenn sie nicht innerhalb von vier Jahren seit Fälligkeit geltend gemacht worden sind. Für den Beginn der Frist gilt § 199 BGB entsprechend. Der Verfall wird auch gehemmt, wenn die Ansprüche rechtzeitig bei Gericht anhängig gemacht wurden. Die Verfallfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
@@ -13789,7 +19687,15 @@ b) Ansprüche auf Erstattung des Lohnausgleichs verfallen zugunsten der ULAK ode
 
 (4) Die regelmäßige Verjährungsfrist für Ansprüche der Kassen gegen den Arbeitgeber und Ansprüche der Arbeitgeber gegenüber den Kassen beträgt vier Jahre. Die Verjährungsfristen gelten nicht für Ansprüche aus unerlaubter Handlung.
 
+§ 26
+
+Kosten von Zahlungen
+
 Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. Werden Zahlungen ins Ausland erforderlich, so hat der Empfänger die Kosten zu tragen.
+
+§ 27
+
+Erfüllungsort und Gerichtsstand
 
 (1) Erfüllungsort und Gerichtsstand für Ansprüche der ZVK-Bau und der ULAK gegen Arbeitgeber und deren Arbeitnehmer sowie für Ansprüche der Arbeitgeber und Arbeitnehmer gegen diese Kassen ist Wiesbaden. Dies gilt auch für Beitragsansprüche der UKB.
 
@@ -13797,31 +19703,75 @@ Zahlungen auf inländische Bankkonten erfolgen für den Empfänger kostenfrei. W
 
 (3) Abweichend von Abs. 1 ist Berlin Erfüllungsort und Gerichtsstand für Ansprüche der Kassen gegen Arbeitgeber mit Betriebssitz in Berlin und deren Arbeitnehmer sowie für Ansprüche dieser Arbeitgeber und Arbeitnehmer gegen diese Kassen.
 
+§ 28
+
+Prüfungsrecht
+
 Den Kassen ist auf Verlangen Einsicht in die für die Durchführung des Einzugs- und Erstattungsverfahrens notwendigen Unterlagen, auf Anforderung auch durch Übersendung von Kopien, zu gewähren. Ihnen sind außerdem alle erforderlichen Auskünfte zu erteilen.
+
+§ 29
+
+Rückforderung von Leistungen
 
 Hat eine Kasse dem Arbeitgeber oder dem Arbeitnehmer gegenüber Leistungen erbracht, auf die dieser zum Zeitpunkt der Antragstellung keinen tarifvertraglichen Anspruch hatte oder die aufgrund unwahrer Angaben erfolgt sind, so ist die Kasse berechtigt, die von ihr gewährten Leistungen zurückzufordern und für die Zeit zwischen Leistungsgewährung und Rückzahlung Zinsen entsprechend § 24 zu fordern. Die bescheinigten Arbeitnehmeransprüche sind durch die Kasse entsprechend zu berichtigen.
 
+§ 30
+
+Übermittlungspflicht
+
 Die Kasse ist verpflichtet, der Bundesanstalt für Arbeit, deren Dienststellen und den Hauptzollämtern diejenigen Auskünfte zu erteilen, die zur Beurteilung der ordnungsgemäßen Teilnahme am Urlaubskassenverfahren benötigt werden.
 
+§ 31
+
+Anpassung des Sozialkassenbeitrages
+
 Stellt sich nach Ablauf eines Kalenderjahres heraus, dass der Sozialkassenbeitrag zu hoch oder zu niedrig ist, um die tarifvertraglich festgelegten Leistungen zu decken, so hat auf Antrag einer der Tarifvertragsparteien für das nächste Kalenderjahr eine entsprechende Änderung zu erfolgen.
+
+§ 32
+
+Einzug und Erlass des Sozialkassenbeitrages
 
 (1) Die Kasse hat die von ihr einzuziehenden Beiträge rechtzeitig und vollständig zu erheben.
 
 (2) Die Kasse kann Ansprüche erlassen, wenn und soweit die Träger der Sozialversicherung gemäß § 76 Abs. 2 Nr. 3 SGB IV sowie die Finanzbehörden gemäß § 227 AO ihre Ansprüche erlassen. Der zur Beitragszahlung Verpflichtete hat nachzuweisen, dass und zu welchem Prozentsatz ihrer Forderungen die Träger der Sozialversicherung sowie die Finanzbehörden sich zu einem Erlass bereit erklärt haben. § 5 Abs. 2 TVA findet keine Anwendung, soweit wegen des Erlasses Beiträge nicht entrichtet worden sind.
 
+§ 33
+
+Verfahrensvereinfachungen
+
 Soweit die vorstehenden Bestimmungen technische Verfahrensvorschriften beinhalten, sind die das Verfahren durchführenden Kassen befugt, solche Bestimmungen zu treffen, die durch eine Vereinfachung des Verfahrens die günstigsten Wirkungen für Arbeitgeber und Arbeitnehmer gewährleisten.
+
+§ 34
+
+Rechtswahl
 
 Für die Durchführung der Verfahren nach diesem Tarifvertrag gilt deutsches Recht.
 
+§ 35
+
+Inkrafttreten und Laufdauer
+
 Der Tarifvertrag tritt am 1. Januar 2000 in Kraft, § 7 Abs. 1 jedoch erst am 1. Juli 2000. Statt dessen gilt § 8 Abs. 1 des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) vom 12. November 1986 in der Fassung vom 26. Mai 1999, welcher im übrigen am 31. Dezember 1999 außer Kraft tritt. Der Tarifvertrag ist kündbar mit sechsmonatiger Frist zum 31. Dezember, erstmals zum 31. Dezember 2000.
 
-### Anlage 36 — (zu § 8)
+### Anlage 36 — (zu § 8) Tarifvertrag über zusätzliche Angaben im arbeitnehmerbezogenen Meldeverfahren im Berliner Baugewerbe (TV ZABB) vom 19.Mai 2006
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 395)
+
+Tarifvertrag über zusätzliche Angaben im arbeitnehmerbezogenen Meldeverfahren im Berliner Baugewerbe (TV ZABB) vom 19. Mai 2006
+
+§ 1
+
+Geltungsbereich
 
 (1) Räumlicher Geltungsbereich: Das Gebiet des Landes Berlin.
 
 (2) Betrieblicher Geltungsbereich: Betriebe, die unter den betrieblichen Geltungsbereich des Tarifvertrages über das Sozialkassenverfahren im Baugewerbe (VTV) in der jeweils geltenden Fassung fallen.
 
 (3) Persönlicher Geltungsbereich: Gewerbliche Arbeitnehmer (Arbeiter), die eine nach den Vorschriften des Sechsten Buches Sozialgesetzbuch – Gesetzliche Rentenversicherung – (SGB VI) versicherungspflichtige Tätigkeit ausüben.
+
+§ 2
+
+Zusätzliche Angaben im arbeitnehmerbezogenen Meldeverfahren
 
 (1) Der Arbeitgeber hat der Sozialkasse des Berliner Baugewerbes (Soka-Berlin) auf den von ihr zur Verfügung zu stellenden Vordrucken für jeden Kalendermonat bis zum 15. des Folgemonats neben den in § 6 Nr. 1 Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) genannten Meldepflichten noch folgende Daten für jeden Arbeitnehmer mitzuteilen:
 
@@ -13835,13 +19785,27 @@ Der Tarifvertrag tritt am 1. Januar 2000 in Kraft, § 7 Abs. 1 jedoch erst am 1.
 
 (2) Der Tarifvertrag über das Sozialkassenverfahren im Baugewerbe (VTV) bleibt unberührt.
 
+§ 3
+
+Prüfungsrecht
+
 Beauftragten der Sozialkasse ist auf Verlangen Einsicht in die für die Durchführung des Verfahrens notwendigen Unterlagen zu gestatten.
 
+§ 4
+
+Allgemeinverbindlichkeit
+
 Die Tarifvertragsparteien verpflichten sich, die Allgemeinverbindlicherklärung dieses Tarifvertrages unverzüglich zu beantragen.
+
+§ 5
+
+Inkrafttreten/Vertragsdauer
 
 Dieser Tarifvertrag tritt am 01. Januar 2007, frühestens jedoch mit Beginn seiner Allgemeinverbindlichkeit, in Kraft. Er kann mit einer Frist von 6 Monaten – jeweils zum 31. Dezember, erstmalig zum 31. Dezember 2008 – gekündigt werden.
 
 ### Anlage 37 — (zu § 10 Absatz 1)
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 396 - 397)
 
 (1) Diese Rechtsnormen erstrecken sich nicht auf Betriebe und selbständige Betriebsabteilungen mit Sitz im Inland, die unter einen der in Anhang 1 abgedruckten fachlichen Geltungsbereiche der am 1. Januar 2003 geltenden Mantel- oder Rahmentarifverträge der holz- und kunststoffverarbeitenden Industrie, der Sägeindustrie und übrigen Holzbearbeitung, der Steine- und Erden-Industrie, der Mörtelindustrie, der Transportbetonindustrie, der chemischen oder kunststoffverarbeitenden Industrie oder der Metall- und Elektroindustrie fallen. Absatz 1 findet nur in Verbindung mit Absatz 2 Anwendung.
 
@@ -13849,9 +19813,23 @@ Dieser Tarifvertrag tritt am 01. Januar 2007, frühestens jedoch mit Beginn sein
 
 a) solange diese unmittelbar oder mittelbar Mitglied des Hauptverbandes der Holz und Kunststoffe verarbeitenden Industrie und verwandter Industriezweige e.V., der Vereinigung Deutscher Sägewerksverbände e.V., der Sozialpolitischen Arbeitsgemeinschaft Steine und Erden, des Bundesverbandes der Deutschen Mörtelindustrie e.V., des Bundesverbandes der Deutschen Transportbetonindustrie e.V., des Bundesarbeitgeberverbandes Chemie e.V., der Verbände der kunststoffverarbeitenden Industrie oder eines in Anhang 2 genannten Arbeitgeberverbandes im Gesamtverband der Arbeitgeberverbände der Metall- und Elektro-Industrie e.V. (Gesamtmetall) oder eines ihrer Mitgliedsverbände sind. Wurde die Mitgliedschaft bis zum 1. Juli 1999 (Stichtag) erworben, wird unwiderlegbar vermutet, dass die Voraussetzungen des Absatzes 1 erfüllt sind;
 
-b) wenn sie aa)nachweislich als Niederlassung eines Betriebes nach Absatz 1 (Stammbetrieb), der bereits vor dem Stichtag unmittelbar oder mittelbar Mitglied eines der in Buchstabe a genannten Verbände war, nachgegründet worden sind,bb)überwiegend solche Tätigkeiten ausführen, die zum fachlichen Geltungsbereich der in Absatz 1 genannten Tarifverträge gehören, undcc)die Mitgliedschaft in einem der in Buchstabe a genannten Verbände erworben haben. nachweislich als Niederlassung eines Betriebes nach Absatz 1 (Stammbetrieb), der bereits vor dem Stichtag unmittelbar oder mittelbar Mitglied eines der in Buchstabe a genannten Verbände war, nachgegründet worden sind, überwiegend solche Tätigkeiten ausführen, die zum fachlichen Geltungsbereich der in Absatz 1 genannten Tarifverträge gehören, und die Mitgliedschaft in einem der in Buchstabe a genannten Verbände erworben haben. Wenn diese Betriebe nachweislich zu drei Viertel ihrer betrieblichen Arbeitszeit für den Stammbetrieb tätig sind, wird unwiderlegbar vermutet, dass sie unter einen der fachlichen Geltungsbereiche der in Absatz 1 genannten Tarifverträge fallen;
+b) wenn sie
 
-c) wenn sie ohne selbst Mitglied in einem der Verbände nach Buchstabe a zu sein, aa)nachweislich als Niederlassung eines Stammbetriebes, der bereits vor dem Stichtag unmittelbar oder mittelbar Mitglied eines der in Buchstabe a genannten Verbände war, nachgegründet worden sind,bb)unter einen der fachlichen Geltungsbereiche der in Absatz 1 genannten Tarifverträge fallen undcc)zumindest zu drei Viertel der betrieblichen Arbeitszeit für ihren Stammbetrieb tätig sind. nachweislich als Niederlassung eines Stammbetriebes, der bereits vor dem Stichtag unmittelbar oder mittelbar Mitglied eines der in Buchstabe a genannten Verbände war, nachgegründet worden sind, unter einen der fachlichen Geltungsbereiche der in Absatz 1 genannten Tarifverträge fallen und zumindest zu drei Viertel der betrieblichen Arbeitszeit für ihren Stammbetrieb tätig sind.
+aa) nachweislich als Niederlassung eines Betriebes nach Absatz 1 (Stammbetrieb), der bereits vor dem Stichtag unmittelbar oder mittelbar Mitglied eines der in Buchstabe a genannten Verbände war, nachgegründet worden sind,
+
+bb) überwiegend solche Tätigkeiten ausführen, die zum fachlichen Geltungsbereich der in Absatz 1 genannten Tarifverträge gehören, und
+
+cc) die Mitgliedschaft in einem der in Buchstabe a genannten Verbände erworben haben.
+
+Wenn diese Betriebe nachweislich zu drei Viertel ihrer betrieblichen Arbeitszeit für den Stammbetrieb tätig sind, wird unwiderlegbar vermutet, dass sie unter einen der fachlichen Geltungsbereiche der in Absatz 1 genannten Tarifverträge fallen;
+
+c) wenn sie ohne selbst Mitglied in einem der Verbände nach Buchstabe a zu sein,
+
+aa) nachweislich als Niederlassung eines Stammbetriebes, der bereits vor dem Stichtag unmittelbar oder mittelbar Mitglied eines der in Buchstabe a genannten Verbände war, nachgegründet worden sind,
+
+bb) unter einen der fachlichen Geltungsbereiche der in Absatz 1 genannten Tarifverträge fallen und
+
+cc) zumindest zu drei Viertel der betrieblichen Arbeitszeit für ihren Stammbetrieb tätig sind.
 
 (3) Für Betriebe und selbständige Betriebsabteilungen mit Sitz im Inland, die bereits seit einem Jahr Fertigbauarbeiten ausführen, gilt die Ausnahme gemäß Absatz 1, wenn sie unmittelbar oder mittelbar Mitglied eines der in Absatz 2 Buchstabe a genannten Verbände geworden sind.
 
@@ -13861,7 +19839,13 @@ c) wenn sie ohne selbst Mitglied in einem der Verbände nach Buchstabe a zu sein
 
 2. die ganz oder teilweise Bauwerke, Bauwerksteile oder einzelne Elemente aus Mauerwerk, Beton, Stahlbeton, Eisen, Stahl oder sonstigen Baustoffen, technische Anlagen abbrechen, demontieren, sprengen, Beton schneiden, sägen, bohren, pressen, soweit sie unmittelbar oder mittelbar Mitglied im Deutschen Abbruchverband e.V., im Fachverband Betonbohren und -sägen Deutschland e.V. oder im Abbruchverband Nord e.V. sind;
 
-3. die unmittelbar oder mittelbar Mitglied des Bundesverbandes Garten-, Landschafts- und Sportplatzbau e.V. sind, vom Bundesrahmentarifvertrag für gewerbliche Arbeitnehmer im Garten-, Landschafts- und Sportplatzbau vom 20. Dezember 1995 erfasst werden und überwiegend folgende Tätigkeiten ausüben: a)Herstellen und Unterhalten von Außenanlagen in den Bereichen des privaten und öffentlichen Wohnungsbaues (Hausgärten, Siedlungsgrün, Dach- und Terrassengärten und Ähnliches), der öffentlichen Bauten (Schulen, Krankenhäuser, Verwaltungsgebäude, Kasernen und Ähnliches), des kommunalen Grüns (städtische Freiräume, Grünanlagen, Parks, Friedhöfe und Ähnliches) und des Verkehrsbegleitgrüns (Straßen, Schienenwege, Wasserstraßen, Flugplätze und Ähnliches) sowie von Bauwerksbegrünungen im Außen- und Innenbereich,b)Herstellen und Unterhalten von Sport- und Spielplätzen, Außenanlagen an Schwimmbädern, Freizeitanlagen und Ähnliches, von landschaftsgärtnerischen Sicherungsbauwerken in der Landschaft mit lebenden und nicht lebenden Baustoffen sowie von vegetationstechnischen Baumaßnahmen zur Landschaftspflege und zum Umweltschutz, ferner Drän-, Landgewinnungs- und Rekultivierungsarbeiten, Herstellen und Unterhalten von Außenanlagen in den Bereichen des privaten und öffentlichen Wohnungsbaues (Hausgärten, Siedlungsgrün, Dach- und Terrassengärten und Ähnliches), der öffentlichen Bauten (Schulen, Krankenhäuser, Verwaltungsgebäude, Kasernen und Ähnliches), des kommunalen Grüns (städtische Freiräume, Grünanlagen, Parks, Friedhöfe und Ähnliches) und des Verkehrsbegleitgrüns (Straßen, Schienenwege, Wasserstraßen, Flugplätze und Ähnliches) sowie von Bauwerksbegrünungen im Außen- und Innenbereich, Herstellen und Unterhalten von Sport- und Spielplätzen, Außenanlagen an Schwimmbädern, Freizeitanlagen und Ähnliches, von landschaftsgärtnerischen Sicherungsbauwerken in der Landschaft mit lebenden und nicht lebenden Baustoffen sowie von vegetationstechnischen Baumaßnahmen zur Landschaftspflege und zum Umweltschutz, ferner Drän-, Landgewinnungs- und Rekultivierungsarbeiten, wenn im Betrieb oder in der selbständigen Betriebsabteilung kalenderjährlich mindestens zu 20 Prozent der betrieblichen Gesamtarbeitszeit Grünarbeiten ausgeführt werden;
+3. die unmittelbar oder mittelbar Mitglied des Bundesverbandes Garten-, Landschafts- und Sportplatzbau e.V. sind, vom Bundesrahmentarifvertrag für gewerbliche Arbeitnehmer im Garten-, Landschafts- und Sportplatzbau vom 20. Dezember 1995 erfasst werden und überwiegend folgende Tätigkeiten ausüben:
+
+a) Herstellen und Unterhalten von Außenanlagen in den Bereichen des privaten und öffentlichen Wohnungsbaues (Hausgärten, Siedlungsgrün, Dach- und Terrassengärten und Ähnliches), der öffentlichen Bauten (Schulen, Krankenhäuser, Verwaltungsgebäude, Kasernen und Ähnliches), des kommunalen Grüns (städtische Freiräume, Grünanlagen, Parks, Friedhöfe und Ähnliches) und des Verkehrsbegleitgrüns (Straßen, Schienenwege, Wasserstraßen, Flugplätze und Ähnliches) sowie von Bauwerksbegrünungen im Außen- und Innenbereich,
+
+b) Herstellen und Unterhalten von Sport- und Spielplätzen, Außenanlagen an Schwimmbädern, Freizeitanlagen und Ähnliches, von landschaftsgärtnerischen Sicherungsbauwerken in der Landschaft mit lebenden und nicht lebenden Baustoffen sowie von vegetationstechnischen Baumaßnahmen zur Landschaftspflege und zum Umweltschutz, ferner Drän-, Landgewinnungs- und Rekultivierungsarbeiten,
+
+wenn im Betrieb oder in der selbständigen Betriebsabteilung kalenderjährlich mindestens zu 20 Prozent der betrieblichen Gesamtarbeitszeit Grünarbeiten ausgeführt werden;
 
 4. die als Lohnunternehmen in der Land- und Forstwirtschaft überwiegend landwirtschaftliche Flächen drainieren, soweit sie von dem Bundesrahmentarifvertrag für die Arbeitnehmerinnen und Arbeitnehmer der land- und forstwirtschaftlichen Lohnunternehmen in der Bundesrepublik Deutschland vom 10. Januar 2003 erfasst werden;
 
@@ -13873,7 +19857,11 @@ c) wenn sie ohne selbst Mitglied in einem der Verbände nach Buchstabe a zu sein
 
 ### Anhang 1 — (zu Absatz 1 der Anlage 37)
 
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 398 - 401)
+
 Die maßgebenden fachlichen Geltungsbereiche von Tarifverträgen nach Absatz 1 sind nachstehend abgedruckt. Als Betriebe im Sinne dieses Anhangs gelten in jedem Fall auch selbständige Betriebsabteilungen.
+
+Holz- und kunststoffverarbeitende Industrie
 
 Für Betriebe, Hilfs- und Nebenbetriebe sowie selbständige Betriebsabteilungen der holz- und kunststoffverarbeitenden Industrie, des Serienmöbelhandwerks, der Sperrholz-, Faser- und Spanplattenindustrie, Kunststoffprodukte herstellende Betriebe sowie Betriebe, die anstelle oder in Verbindung mit Holz andere Werkstoffe oder Kunststoffe verarbeiten, wie z. B. Betriebe zur Herstellung nachstehender Erzeugnisse einschließlich Vertrieb und Montage:
 
@@ -13943,19 +19931,41 @@ Für Betriebe, Hilfs- und Nebenbetriebe sowie selbständige Betriebsabteilungen 
 
 33. Boden- und Wandbeläge.
 
-34. Als Nebenbetriebe a)Sägewerke,b)Spalt- und Hobelwerke,c)Sperrholz-, Spanplatten und Furnierwerke,d)Holzlagerplätze,e)Holzimprägnieranlagen. Sägewerke, Spalt- und Hobelwerke, Sperrholz-, Spanplatten und Furnierwerke, Holzlagerplätze, Holzimprägnieranlagen.
+34. Als Nebenbetriebe
+
+a) Sägewerke,
+
+b) Spalt- und Hobelwerke,
+
+c) Sperrholz-, Spanplatten und Furnierwerke,
+
+d) Holzlagerplätze,
+
+e) Holzimprägnieranlagen.
+
+Sägeindustrie und übrige Holzbearbeitung
 
 Für die nachstehenden Betriebe und selbständigen Betriebsabteilungen der Sägeindustrie, übrigen holzbearbeitenden Industrie und verwandter Wirtschaftszweige
 
-A) Sägewerke, -spaltwerke, Hobelwerke, Holzimprägnierwerke zur Herstellung insbesondere von: Schnitthölzern, Hobelwaren, Leisten aller Art, Rohfriesen, Parketthölzern, Kanteln, Rundstäben, Klötzen, Holzschindeln, Schwellen, Masten, Telegrafenstangen, Pfählen jeglicher Art, sowie zur Imprägnierung vorstehender und sonstiger Holzbearbeitungs- und -verarbeitungserzeugnisse.
+A) Sägewerke, -spaltwerke, Hobelwerke, Holzimprägnierwerke zur Herstellung insbesondere von:
 
-B) Übrige holzbearbeitende Industrie zur Herstellung insbesondere von: Furnieren, Tischlerplatten u.Ä., Sperrholz, Spanplatten, Faserplatten, Dämmplatten, Kunststoffplatten, beschichteten und vergüteten Platten aller Art und Paneelen, Presshölzern, Schalungsplatten, Kistenteilen (Einzelteilen einschließlich anderen Verpackungsmaterials), Kisten, Harassen, Containern, Paletten, Kabeltrommeln, Holzfassteilen (Fassdauben), Packfässern, Kübeln, Bottichen, Holzspankörben, Holzspanschachteln u.Ä., Holzzäunen, Holzpflaster, Holzspänen, Hackschnitzeln, Holzwolle, Holzdraht, Holzstiften, Vorgefertigten Holzbauteilen, Leimbauteilen u.Ä. sowie von Bauelementen, Silos für Landwirtschaft und Industrie, Tribünen, Holzrohren, einfachen Holzkonstruktionen, land-, forst- und gartenwirtschaftlichen Bauteilen sowie deren Montage, Fertighäusern, Holzhäusern, Baracken, Hallen, Messebauten und deren Montage, Grabkreuzen u.Ä., Spaltholz, Brennholz, Holzkohle u.Ä.
+Schnitthölzern, Hobelwaren, Leisten aller Art, Rohfriesen, Parketthölzern, Kanteln, Rundstäben, Klötzen, Holzschindeln, Schwellen, Masten, Telegrafenstangen, Pfählen jeglicher Art, sowie zur Imprägnierung vorstehender und sonstiger Holzbearbeitungs- und -verarbeitungserzeugnisse.
 
-C) Verwandte Wirtschaftszweige, insbesondere: Holzhandlungen und Holzimporteure (Rundholz, Schnittholz, Hobelware, Leisten u.Ä., Platten, Zäune, Pfähle und andere Holzerzeugnisse jeglicher Art sowie Kunststoffe), Holzlager- und Holzsammelplätze, Holzumschlagsplätze, auf denen Holz bearbeitet und/oder zugerichtet wird, Handels- und Aufbereitungsbetriebe für Grubenholz, Faserholz, Zellstoffholz, Papierholz u.Ä., Betriebe zur Herstellung von Holzwaren, soweit diese nicht von anderen tariflichen Regelungen erfasst werden.
+B) Übrige holzbearbeitende Industrie zur Herstellung insbesondere von:
 
-D) Angeschlossene Nebenbetriebe bzw. Betriebsabteilungen, insbesondere: Holzbauabteilungen, Sargfabrikation, Fenster und Türen, Kunststoffverwendende und -verarbeitende Abteilungen, Verpackungsbetriebe.
+Furnieren, Tischlerplatten u.Ä., Sperrholz, Spanplatten, Faserplatten, Dämmplatten, Kunststoffplatten, beschichteten und vergüteten Platten aller Art und Paneelen, Presshölzern, Schalungsplatten, Kistenteilen (Einzelteilen einschließlich anderen Verpackungsmaterials), Kisten, Harassen, Containern, Paletten, Kabeltrommeln, Holzfassteilen (Fassdauben), Packfässern, Kübeln, Bottichen, Holzspankörben, Holzspanschachteln u.Ä., Holzzäunen, Holzpflaster, Holzspänen, Hackschnitzeln, Holzwolle, Holzdraht, Holzstiften, Vorgefertigten Holzbauteilen, Leimbauteilen u.Ä. sowie von Bauelementen, Silos für Landwirtschaft und Industrie, Tribünen, Holzrohren, einfachen Holzkonstruktionen, land-, forst- und gartenwirtschaftlichen Bauteilen sowie deren Montage, Fertighäusern, Holzhäusern, Baracken, Hallen, Messebauten und deren Montage, Grabkreuzen u.Ä., Spaltholz, Brennholz, Holzkohle u.Ä.
+
+C) Verwandte Wirtschaftszweige, insbesondere:
+
+Holzhandlungen und Holzimporteure (Rundholz, Schnittholz, Hobelware, Leisten u.Ä., Platten, Zäune, Pfähle und andere Holzerzeugnisse jeglicher Art sowie Kunststoffe), Holzlager- und Holzsammelplätze, Holzumschlagsplätze, auf denen Holz bearbeitet und/oder zugerichtet wird, Handels- und Aufbereitungsbetriebe für Grubenholz, Faserholz, Zellstoffholz, Papierholz u.Ä., Betriebe zur Herstellung von Holzwaren, soweit diese nicht von anderen tariflichen Regelungen erfasst werden.
+
+D) Angeschlossene Nebenbetriebe bzw. Betriebsabteilungen, insbesondere:
+
+Holzbauabteilungen, Sargfabrikation, Fenster und Türen, Kunststoffverwendende und -verarbeitende Abteilungen, Verpackungsbetriebe.
 
 E) Betriebe oder Betriebsabteilungen, die anstelle von oder in Verbindung mit Holz in vorstehenden Fällen A bis D Kunststoffe oder andere Werkstoffe verarbeiten.
+
+Steine- und Erdenindustrie
 
 1. Alle Unternehmen, die Steine, Erden und artverwandte Baustoffe gewinnen, herstellen, be- und verarbeiten oder vertreiben.
 
@@ -13967,9 +19977,15 @@ E) Betriebe oder Betriebsabteilungen, die anstelle von oder in Verbindung mit Ho
 
 5. Alle in den Nummern 1 bis 4 genannten Unternehmen zugehörigen Betriebe.
 
+Transportbeton
+
 Betriebe, die gewerbsmäßig Transportbeton, Werk-Frischmörtel und Werk-Frischestrich herstellen und vertreiben, sowie Betriebe, die Transportbeton mittels Pumpen fördern.
 
+Mörtelindustrie
+
 Betriebe, die gewerbsmäßig Werk-Trockenmörtel, Werk-Frischmörtel und Werk-Estrich herstellen und vertreiben.
+
+Chemische Industrie
 
 Für Betriebe und Verkaufsunternehmen der chemischen Industrie und verwandten Industrien einschließlich ihrer Hilfs- und Nebenbetriebe, Forschungsstellen, Verwaltungsstellen, Auslieferungslager und Verkaufsstellen, für Chemie- und Mineralöl-Handelsunternehmen, für Unternehmen des Chemie-Anlagenbaues, für Büros und Unternehmen zur chemisch-technischen Beratung und zur Konstruktion und Instandhaltung chemischer Anlagen sowie für chemische Laboratorien und Untersuchungsanstalten.
 
@@ -14069,7 +20085,11 @@ Zur chemischen Industrie gehören insbesondere folgende Produktionsgebiete:
 
 47. Chemische Synthese jeder Art.
 
+Kunststoffverarbeitende Industrie
+
 Für Betriebe der Kunststoffbe- und -verarbeitenden Industrie einschließlich ihrer Hilfs- und Nebenbetriebe, Werkstätten und Zweigniederlassungen.
+
+Metall- und Elektroindustrie
 
 Für alle Betriebe der Eisen-, Metall- und Elektroindustrie; darunter fallen – ohne Rücksicht auf die verarbeiteten Grundstoffe – insbesondere folgende Fachzweige:
 
@@ -14077,9 +20097,15 @@ Für alle Betriebe der Eisen-, Metall- und Elektroindustrie; darunter fallen –
 
 2. Metall-Filterbau, Elektronik, Steuerungs-, Regel- und Messtechnik, Verfahrenstechnik, Atomphysik, Kerntechnik und Strahlentechnik;
 
-3. Verwaltungen, Niederlassungen, Forschungs- und Entwicklungsbetriebe, Konstruktionsbüros, Montagestellen sowie alle Hilfs- und Nebenbetriebe vorgenannter Fachzweige und Betriebe, die über keine eigene Produktionsstätte verfügen, jedoch Montagen ausführen, die dem fachlichen Geltungsbereich entsprechen. Für alle außerbetrieblichen Arbeitsstellen (Montagen) der Eisen-, Metall- und Elektroindustrie einschließlich des Fahrleitungs-, Freileitungs-, Ortsnetz- und Kabelbaues mit Ausnahme des Zentralheizungs- und Lüftungsbaues sowie der Arbeitsstellen auf Schiffen auf Fahrt.
+3. Verwaltungen, Niederlassungen, Forschungs- und Entwicklungsbetriebe, Konstruktionsbüros, Montagestellen sowie alle Hilfs- und Nebenbetriebe vorgenannter Fachzweige und Betriebe, die über keine eigene Produktionsstätte verfügen, jedoch Montagen ausführen, die dem fachlichen Geltungsbereich entsprechen.
+
+Für alle außerbetrieblichen Arbeitsstellen (Montagen) der Eisen-, Metall- und Elektroindustrie einschließlich des Fahrleitungs-, Freileitungs-, Ortsnetz- und Kabelbaues mit Ausnahme des Zentralheizungs- und Lüftungsbaues sowie der Arbeitsstellen auf Schiffen auf Fahrt.
 
 ### Anhang 2 — (zu Absatz 2 der Anlage 37)
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 402)
+
+Liste der Mitgliedsverbände von Gesamtmetall in der Fassung vom 1. Februar 2006
 
 Verband der Bayerischen Metall- und Elektro-Industrie e.V.
 
@@ -14125,7 +20151,11 @@ AGV Nord – Allgemeiner Verband der Wirtschaft Norddeutschlands e.V., Fachgrupp
 
 ### Anhang 3 — (zu Absatz 4 der Anlage 37)
 
+(Fundstelle: Anlageband zum BGBl. I Nr. 29 v. 24.5.2017, S. 403 - 404)
+
 Die maßgebenden fachlichen Geltungsbereiche von Tarifverträgen nach Absatz 4 Nummer 1, 5 und 6 sind nachstehend abgedruckt. Als Betriebe im Sinne dieses Anhangs gelten auch selbständige Betriebsabteilungen.
+
+Maler- und Lackiererhandwerk
 
 1. Alle Betriebe des Maler- und Lackiererhandwerks. Dies sind Betriebe und selbständige Betriebsabteilungen, die Maler-, Lackierer-, Tüncher-, Weißbinder-, Schildermaler-, Fahrzeug- und Metalllackierer-, Gerüstbau-, Entrostungs- und Eisenanstrich-, Wärmedämmverbundsystem-, Betonschutz-, Oberflächensanierungs-, Asbestbeschichtungs-, Fahrbahnmarkierungs- sowie Bodenbeschichtungs- und -belagsarbeiten ausführen. Mit Betonschutz- und Oberflächensanierungsarbeiten sind nicht gemeint Arbeiten zur Beseitigung statisch bedeutsamer Betonschäden; mit Asbestbeschichtungen sind nicht gemeint Arbeiten, die im Zusammenhang mit anderen Asbestsanierungsarbeiten erfolgen. Zu den Bodenbeschichtungs- und -belagsarbeiten gehören nicht das Verlegen von Bodenbelägen in Verbindung mit anderen baulichen Leistungen sowie Estrich-, Fliesen-, Platten-, Mosaikansetz- und -verlege- und Terrazzoarbeiten.
 
@@ -14135,13 +20165,35 @@ Die maßgebenden fachlichen Geltungsbereiche von Tarifverträgen nach Absatz 4 N
 
 4. Nicht erfasst werden Betriebe des Baugewerbes. Dies gilt nicht für Betriebe bzw. selbständige Betriebsabteilungen, die Arbeiten im Sinne der Absätze 5 bis 7 ausführen und unter den dort genannten Voraussetzungen von diesem Tarifvertrag erfasst werden.
 
-5. Nicht erfasst werden a)Entrostungs- und Eisenanstricharbeiten,b)Asbestbeschichtungsarbeiten Entrostungs- und Eisenanstricharbeiten, Asbestbeschichtungsarbeiten ausführende Betriebe bzw. selbständige Betriebsabteilungen, die mittelbar oder unmittelbar Mitglied des Hauptverbandes der Deutschen Bauindustrie e.V. oder des Zentralverbandes des Deutschen Baugewerbes e.V. sind.
+5. Nicht erfasst werden
 
-6. Betriebe bzw. selbständige Betriebsabteilungen, die a)Wärmedämmverbundsystemarbeiten,b)Betonschutz- und Oberflächensanierungsarbeiten,c)Bodenbeschichtungs- und -belagsarbeiten oderd)Fahrbahnmarkierungsarbeiten Wärmedämmverbundsystemarbeiten, Betonschutz- und Oberflächensanierungsarbeiten, Bodenbeschichtungs- und -belagsarbeiten oder Fahrbahnmarkierungsarbeiten überwiegend bzw. zusammen mit anderen in Absatz 1 genannten Tätigkeiten überwiegend ausüben, werden nur erfasst, wenn sie mittelbar oder unmittelbar Mitglied des Hauptverbandes Farbe, Gestaltung, Bautenschutz – Bundesinnungsverband des deutschen Maler- und Lackiererhandwerks sind.
+a) Entrostungs- und Eisenanstricharbeiten,
 
-7. Putz-, Stuck- und dazugehörige Hilfsarbeiten ausführende Betriebe bzw. selbständige Betriebsabteilungen, die ihren Sitz in den Handwerkskammerbezirken Wiesbaden, Rhein-Main, Mainz, Erfurt, Suhl, Gera, Coburg, Oberfranken, Mittelfranken und Unterfranken haben, werden dann von diesem Tarifvertrag erfasst, wenn a)die Putz-, Stuck- und dazugehörigen Hilfsarbeiten arbeitszeitlich nicht überwiegend ausgeführt werden undb)ohne Berücksichtigung der Putz-, Stuck- und dazugehörigen Hilfsarbeiten von den verbleibenden Tätigkeiten der arbeitszeitliche Anteil der Tätigkeiten, die zum Geltungsbereich dieses Tarifvertrages rechnen, den Anteil der Tätigkeiten, die zum Baugewerbe rechnen, überwiegen. die Putz-, Stuck- und dazugehörigen Hilfsarbeiten arbeitszeitlich nicht überwiegend ausgeführt werden und ohne Berücksichtigung der Putz-, Stuck- und dazugehörigen Hilfsarbeiten von den verbleibenden Tätigkeiten der arbeitszeitliche Anteil der Tätigkeiten, die zum Geltungsbereich dieses Tarifvertrages rechnen, den Anteil der Tätigkeiten, die zum Baugewerbe rechnen, überwiegen.
+b) Asbestbeschichtungsarbeiten
+
+ausführende Betriebe bzw. selbständige Betriebsabteilungen, die mittelbar oder unmittelbar Mitglied des Hauptverbandes der Deutschen Bauindustrie e.V. oder des Zentralverbandes des Deutschen Baugewerbes e.V. sind.
+
+6. Betriebe bzw. selbständige Betriebsabteilungen, die
+
+a) Wärmedämmverbundsystemarbeiten,
+
+b) Betonschutz- und Oberflächensanierungsarbeiten,
+
+c) Bodenbeschichtungs- und -belagsarbeiten oder
+
+d) Fahrbahnmarkierungsarbeiten
+
+überwiegend bzw. zusammen mit anderen in Absatz 1 genannten Tätigkeiten überwiegend ausüben, werden nur erfasst, wenn sie mittelbar oder unmittelbar Mitglied des Hauptverbandes Farbe, Gestaltung, Bautenschutz – Bundesinnungsverband des deutschen Maler- und Lackiererhandwerks sind.
+
+7. Putz-, Stuck- und dazugehörige Hilfsarbeiten ausführende Betriebe bzw. selbständige Betriebsabteilungen, die ihren Sitz in den Handwerkskammerbezirken Wiesbaden, Rhein-Main, Mainz, Erfurt, Suhl, Gera, Coburg, Oberfranken, Mittelfranken und Unterfranken haben, werden dann von diesem Tarifvertrag erfasst, wenn
+
+a) die Putz-, Stuck- und dazugehörigen Hilfsarbeiten arbeitszeitlich nicht überwiegend ausgeführt werden und
+
+b) ohne Berücksichtigung der Putz-, Stuck- und dazugehörigen Hilfsarbeiten von den verbleibenden Tätigkeiten der arbeitszeitliche Anteil der Tätigkeiten, die zum Geltungsbereich dieses Tarifvertrages rechnen, den Anteil der Tätigkeiten, die zum Baugewerbe rechnen, überwiegen.
 
 8. Nicht erfasst werden Betriebe und selbständige Betriebsabteilungen des Gerüstbaugewerbes, deren Tätigkeit sich überwiegend auf die gewerbliche Erstellung von Gerüsten erstreckt.
+
+Tischlerhandwerk
 
 Für alle Betriebe und ihnen gleich stehende Betriebsabteilungen der Anlage A Nr. 27 (Tischler/Schreinerhandwerk), Anlage B Abschnitt 2 Nummer 24 (Einbau von genormten Baufertigteilen) und der Anlage B Abschnitt 2 Nummer 50 (Bestattungsgewerbe) der Handwerksordnung, soweit diese Tätigkeiten zu mindestens 20 v. H. der Arbeitszeit der gewerblichen Arbeitnehmer von einschlägig im Berufsfeld Holz fachlich qualifizierten Arbeitnehmern (Tischler-/Schreinergesellen, Holzmechaniker oder gleichwertige Qualifikation sowie Holzfachwerker) ausgeführt oder von einer in demselben Berufsfeld besonders qualifizierten Person (Tischler-/Schreinermeister, Holzingenieur oder gleichwertige Qualifikation sowie Tischler/Schreiner mit einer Ausübungsberechtigung nach §§ 7a, 7b HwO oder einer Ausnahmebewilligung nach § 8 HwO) geleitet oder überwacht werden. Ist der Betriebsinhaber Tischler-/Schreinergeselle oder Holzmechaniker und arbeitet arbeitszeitlich überwiegend wie ein gewerblicher Arbeitnehmer, ist dessen Arbeitszeit bei der Berechnung des Arbeitszeitanteils der gewerblichen Arbeitnehmer nach Satz 1 zu berücksichtigen.
 
@@ -14154,6 +20206,8 @@ Darunter fallen insbesondere Betriebe und selbständige Betriebsabteilungen, die
 – Montagefertige Teile und Erzeugnisse, insbesondere Rollläden, Schattierungs- und Belüftungssysteme, Schließ- und Schutzsysteme für Bauelemente, Anbauten und Wintergärten einbauen, montieren und instand halten,
 
 – Dienst- und Serviceleistungen ausführen wie Schlüssel- und Notdienste, Bestattungen und Überführung Verstorbener durchführen, Hinterbliebene beraten, Trauerfeiern organisieren oder Behördengänge abwickeln.
+
+Metallbauerhandwerk
 
 Für Betriebe des Metallbauerhandwerks; darunter fallen insbesondere Betriebe, die
 
@@ -14171,6 +20225,8 @@ Für Betriebe des Metallbauerhandwerks; darunter fallen insbesondere Betriebe, d
 
 7. Befestigungstechniken, insbesondere unter Berücksichtigung bautechnischer Erfordernisse und des Denkmalschutzes ausführen.
 
+Installateur- und Heizungsbauer-, Klempner-, Behälter- und Apparatebauer-Handwerk
+
 Für Betriebe des Installateur- und Heizungsbauer-, Klempner-, Behälter- und Apparatebauer-Handwerks; darunter fallen insbesondere Betriebe, die folgende Tätigkeiten ausführen:
 
 1. Planung und Bau von Rohrleitungsanlagen, ausgenommen Fernleitungen, aus allen zugelassenen Werkstoffen für Gase, Wasser, Abwasser und chemische Flüssigkeiten,
@@ -14185,11 +20241,15 @@ Für Betriebe des Installateur- und Heizungsbauer-, Klempner-, Behälter- und Ap
 
 6. Planung und Herstellung von Rohren, Rohrleitungen und Formstücken für feste, flüssige und gasförmige Stoffe im gesamten Druck- und Temperaturbereich.
 
+Ofen- und Luftheizungsbauerhandwerk
+
 Für Betriebe des Ofen- und Luftheizungsbauerhandwerks; darunter fallen insbesondere Betriebe, die folgende Tätigkeiten ausführen:
 
 1. Planung und Bau von Kaminen für offenes Feuer,
 
 2. Planung und Bau von Kachelgrundöfen, von Kachelherden und von transportablen keramischen Dauerbrandöfen und -herden.
+
+Elektrohandwerk
 
 Für Betriebe des Elektrohandwerks; darunter fallen insbesondere Betriebe, die
 

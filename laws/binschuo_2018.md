@@ -1,4 +1,4 @@
-# Verordnung über die Schiffssicherheit in der Binnenschifffahrt
+# Verordnung über die Schiffssicherheit in der Binnenschifffahrt,
 
 **Abkürzung:** BinSchUO 2018
 **Ausfertigungsdatum:** 2018-09-21
@@ -26,7 +26,11 @@
 
 1. die technischen Anforderungen nach dem Europäischen Standard der technischen Vorschriften für Binnenschiffe (ES-TRIN) sowie nach den Anhängen II bis VII,
 
-2. die Anforderungen an die Anzahl und Qualifikation der Besatzungsmitglieder nach a)Teil III der Rheinschiffspersonalverordnung für Seeschiffe, sofern die Anforderungen des Kapitels 25 ES-TRIN eingehalten werden,b)Teil 3 der Binnenschiffspersonalverordnung für die übrigen Fahrzeuge. Teil III der Rheinschiffspersonalverordnung für Seeschiffe, sofern die Anforderungen des Kapitels 25 ES-TRIN eingehalten werden, Teil 3 der Binnenschiffspersonalverordnung für die übrigen Fahrzeuge.
+2. die Anforderungen an die Anzahl und Qualifikation der Besatzungsmitglieder nach
+
+a) Teil III der Rheinschiffspersonalverordnung für Seeschiffe, sofern die Anforderungen des Kapitels 25 ES-TRIN eingehalten werden,
+
+b) Teil 3 der Binnenschiffspersonalverordnung für die übrigen Fahrzeuge.
 
 (3) Abweichend von Absatz 2 Nummer 1 gilt Anhang II Teil II bis IV nicht auf dem Rhein.
 
@@ -36,7 +40,7 @@
 
 1. Schiffe mit einer Länge von 20 m oder mehr,
 
-2. Schiffe, deren Produkt aus Länge (L), Breite (B) und Tiefgang (T) ein Volumen von 100 m3 oder mehr ergibt,
+2. Schiffe, deren Produkt aus Länge (L), Breite (B) und Tiefgang (T) ein Volumen von 100 m³ oder mehr ergibt,
 
 3. Schlepp- und Schubboote, die dazu bestimmt sind, Schiffe nach Nummer 1 oder 2 oder schwimmende Geräte zu schleppen, zu schieben oder längsseits gekuppelt mitzuführen,
 
@@ -60,55 +64,127 @@
 
 1. auf Seeschifffahrtsstraßen, einschließlich der Elbe im Hamburger Hafen, verkehren oder sich dort befinden,
 
-2. vorübergehend auf den Wasserstraßen der Zonen 3 und 4 des Anhangs I verkehren, sofern sie zumindest Folgendes mitführen: a)ein Zeugnis zum Nachweis der Einhaltung der Vorschriften des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS) oder ein gleichwertiges Zeugnis oder ein Zeugnis zum Nachweis der Einhaltung der Vorschriften des Internationalen Freibord-Übereinkommens von 1966 oder ein gleichwertiges Zeugnis oder ein internationales Zeugnis über die Verhütung der Ölverschmutzung zum Nachweis der Einhaltung der Vorschriften des Internationalen Übereinkommens von 1973/78 zur Verhütung von Meeresverschmutzungen durch Schiffe (MARPOL),b)bei Seeschiffen, auf die das SOLAS, das Internationale Freibord-Übereinkommen oder das MARPOL nicht anzuwenden sind, die nach dem Recht ihres Flaggenstaats erforderlichen einschlägigen Zeugnisse und Freibordmarken,c)bei Fahrgastschiffen, die nicht unter eines der in Buchstabe a genannten Übereinkommen fallen, ein Zeugnis über die Sicherheitsvorschriften und -normen für Fahrgastschiffe nach der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 163 vom 25.6.2009, S. 1), die zuletzt durch die Richtlinie (EU) 2016/844 (ABl. L 141 vom 28.5.2016, S. 51; L 193 vom 19.7.2016, S. 117) geändert worden ist, in der jeweils geltenden Fassung oderd)bei Sportfahrzeugen, die nicht unter eines der in Buchstabe a genannten Übereinkommen fallen, ein Zeugnis des Flaggenstaats, mit dem ein angemessenes Sicherheitsniveau nachgewiesen wird. ein Zeugnis zum Nachweis der Einhaltung der Vorschriften des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS) oder ein gleichwertiges Zeugnis oder ein Zeugnis zum Nachweis der Einhaltung der Vorschriften des Internationalen Freibord-Übereinkommens von 1966 oder ein gleichwertiges Zeugnis oder ein internationales Zeugnis über die Verhütung der Ölverschmutzung zum Nachweis der Einhaltung der Vorschriften des Internationalen Übereinkommens von 1973/78 zur Verhütung von Meeresverschmutzungen durch Schiffe (MARPOL), bei Seeschiffen, auf die das SOLAS, das Internationale Freibord-Übereinkommen oder das MARPOL nicht anzuwenden sind, die nach dem Recht ihres Flaggenstaats erforderlichen einschlägigen Zeugnisse und Freibordmarken, bei Fahrgastschiffen, die nicht unter eines der in Buchstabe a genannten Übereinkommen fallen, ein Zeugnis über die Sicherheitsvorschriften und -normen für Fahrgastschiffe nach der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 163 vom 25.6.2009, S. 1), die zuletzt durch die Richtlinie (EU) 2016/844 (ABl. L 141 vom 28.5.2016, S. 51; L 193 vom 19.7.2016, S. 117) geändert worden ist, in der jeweils geltenden Fassung oder bei Sportfahrzeugen, die nicht unter eines der in Buchstabe a genannten Übereinkommen fallen, ein Zeugnis des Flaggenstaats, mit dem ein angemessenes Sicherheitsniveau nachgewiesen wird.
+2. vorübergehend auf den Wasserstraßen der Zonen 3 und 4 des Anhangs I verkehren, sofern sie zumindest Folgendes mitführen:
+
+a) ein Zeugnis zum Nachweis der Einhaltung der Vorschriften des Internationalen Übereinkommens von 1974 zum Schutz des menschlichen Lebens auf See (SOLAS) oder ein gleichwertiges Zeugnis oder ein Zeugnis zum Nachweis der Einhaltung der Vorschriften des Internationalen Freibord-Übereinkommens von 1966 oder ein gleichwertiges Zeugnis oder ein internationales Zeugnis über die Verhütung der Ölverschmutzung zum Nachweis der Einhaltung der Vorschriften des Internationalen Übereinkommens von 1973/78 zur Verhütung von Meeresverschmutzungen durch Schiffe (MARPOL),
+
+b) bei Seeschiffen, auf die das SOLAS, das Internationale Freibord-Übereinkommen oder das MARPOL nicht anzuwenden sind, die nach dem Recht ihres Flaggenstaats erforderlichen einschlägigen Zeugnisse und Freibordmarken,
+
+c) bei Fahrgastschiffen, die nicht unter eines der in Buchstabe a genannten Übereinkommen fallen, ein Zeugnis über die Sicherheitsvorschriften und -normen für Fahrgastschiffe nach der Richtlinie 2009/45/EG des Europäischen Parlaments und des Rates vom 6. Mai 2009 über Sicherheitsvorschriften und -normen für Fahrgastschiffe (ABl. L 163 vom 25.6.2009, S. 1), die zuletzt durch die Richtlinie (EU) 2016/844 (ABl. L 141 vom 28.5.2016, S. 51; L 193 vom 19.7.2016, S. 117) geändert worden ist, in der jeweils geltenden Fassung oder
+
+d) bei Sportfahrzeugen, die nicht unter eines der in Buchstabe a genannten Übereinkommen fallen, ein Zeugnis des Flaggenstaats, mit dem ein angemessenes Sicherheitsniveau nachgewiesen wird.
+
+(8) Mit den Vorschriften des ES-TRIN wird die von der Zentralkommission für die Rheinschifffahrt beschlossene Rheinschiffsuntersuchungsordnung in der am 7. Dezember 2017 geänderten Fassung auf der Bundeswasserstraße Rhein in Kraft gesetzt.
+
+Beschluss 2017-II-20 der Zentralkommission für die Rheinschifffahrt vom 7. Dezember 2017.
 
 ### § 2 — Begriffsbestimmungen
 
 (1) Im Sinne dieser Verordnung ist oder sind
 
-1. Wasserstraßen: die Wasserstraßen des Bundes nach Anhang I,
+1. Wasserstraßen:
 
-2. ES-TRIN: Europäischer Standard der technischen Vorschriften für Binnenschiffe in der Ausgabe 2025/1 in der Fassung der vom Bundesministerium für Verkehr erfolgten Bekanntmachung vom 5. Dezember 2025 (BAnz AT 10.12.2025 B4); bei der Anwendung des ES-TRIN ist unter Mitgliedstaat ein Mitgliedstaat der Europäischen Union oder der Zentralkommission für die Rheinschifffahrt zu verstehen,
+die Wasserstraßen des Bundes nach Anhang I,
 
-3. Fahrtauglichkeitsbescheinigung: ein amtlicher Nachweis über die technische Zulassung zum Verkehr,
+2. ES-TRIN:
 
-4. Anerkannte Klassifikationsgesellschaften: Bureau Veritas (BV), DNV, Lloyd´s Register (LR), Polski Rejestr Statków S.A., RINA S.p.A., Russian Maritime Register of Shipping (RS),
+Europäischer Standard der technischen Vorschriften für Binnenschiffe in der Ausgabe 2025/1 in der Fassung der vom Bundesministerium für Verkehr erfolgten Bekanntmachung vom 5. Dezember 2025 (BAnz AT 10.12.2025 B4); bei der Anwendung des ES-TRIN ist unter Mitgliedstaat ein Mitgliedstaat der Europäischen Union oder der Zentralkommission für die Rheinschifffahrt zu verstehen,
 
-5. Schifffahrtspolizeiliche Vorschriften: a)RheinschifffahrtspolizeiverordnungRheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816, Anlageband)), die zuletzt durch Artikel 1 der Verordnung vom 1. Mai 2018 (BGBl. 2018 II S. 170) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,b)MoselschifffahrtspolizeiverordnungMoselschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Moselschifffahrtspolizeiverordnung vom 3. September 1997 (BGBl. 1997 II S. 1670, Anlageband)), die zuletzt durch Artikel 3 der Verordnung vom 1. Mai 2018 (BGBl. 2018 II S. 170) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,c)Binnenschifffahrtsstraßen-OrdnungAnlage zu § 1 Absatz 1 der Verordnung zur Einführung der Binnenschifffahrtsstraßen-Ordnung vom 16. Dezember 2011 (BGBl. 2012 I S. 2, 1717), die zuletzt durch Artikel 2 § 2 der Verordnung vom 16. Dezember 2016 (BGBl. I S. 2948) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,d)Seeschifffahrtsstraßen-OrdnungSeeschifffahrtsstraßen-Ordnung in der Fassung der Bekanntmachung vom 22. Oktober 1998 (BGBl. I S. 3209; 1999 I S. 193), die zuletzt durch Artikel 2 § 3 der Verordnung vom 29. November 2016 (BGBl. I S. 2668) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,e)Schifffahrtsordnung EmsmündungVerordnung zur Einführung der Schifffahrtsordnung Emsmündung vom 8. August 1989 (BGBl. I S. 1583), die zuletzt durch Artikel 63 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, und Anlage A zu dem deutsch-niederländischen Abkommen vom 22. Dezember 1986 über die Schifffahrtsordnung in der Emsmündung (BGBl. 1987 II S. 141, 142, 144), das zuletzt durch das deutsch-niederländische Abkommen vom 5. April 2001 (BGBl. 2001 II S. 1049, 1050) geändert worden ist, in der jeweils geltenden Fassung. Rheinschifffahrtspolizeiverordnung Rheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816, Anlageband)), die zuletzt durch Artikel 1 der Verordnung vom 1. Mai 2018 (BGBl. 2018 II S. 170) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, Moselschifffahrtspolizeiverordnung Moselschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Moselschifffahrtspolizeiverordnung vom 3. September 1997 (BGBl. 1997 II S. 1670, Anlageband)), die zuletzt durch Artikel 3 der Verordnung vom 1. Mai 2018 (BGBl. 2018 II S. 170) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, Binnenschifffahrtsstraßen-Ordnung Anlage zu § 1 Absatz 1 der Verordnung zur Einführung der Binnenschifffahrtsstraßen-Ordnung vom 16. Dezember 2011 (BGBl. 2012 I S. 2, 1717), die zuletzt durch Artikel 2 § 2 der Verordnung vom 16. Dezember 2016 (BGBl. I S. 2948) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, Seeschifffahrtsstraßen-Ordnung Seeschifffahrtsstraßen-Ordnung in der Fassung der Bekanntmachung vom 22. Oktober 1998 (BGBl. I S. 3209; 1999 I S. 193), die zuletzt durch Artikel 2 § 3 der Verordnung vom 29. November 2016 (BGBl. I S. 2668) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, Schifffahrtsordnung Emsmündung Verordnung zur Einführung der Schifffahrtsordnung Emsmündung vom 8. August 1989 (BGBl. I S. 1583), die zuletzt durch Artikel 63 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, und Anlage A zu dem deutsch-niederländischen Abkommen vom 22. Dezember 1986 über die Schifffahrtsordnung in der Emsmündung (BGBl. 1987 II S. 141, 142, 144), das zuletzt durch das deutsch-niederländische Abkommen vom 5. April 2001 (BGBl. 2001 II S. 1049, 1050) geändert worden ist, in der jeweils geltenden Fassung.
+3. Fahrtauglichkeitsbescheinigung:
+
+ein amtlicher Nachweis über die technische Zulassung zum Verkehr,
+
+4. Anerkannte Klassifikationsgesellschaften:
+
+Bureau Veritas (BV), DNV, Lloyd´s Register (LR), Polski Rejestr Statków S.A., RINA S.p.A., Russian Maritime Register of Shipping (RS),
+
+5. Schifffahrtspolizeiliche Vorschriften:
+
+a) Rheinschifffahrtspolizeiverordnung
+
+Rheinschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Rheinschifffahrtspolizeiverordnung vom 19. Dezember 1994 (BGBl. 1994 II S. 3816, Anlageband)), die zuletzt durch Artikel 1 der Verordnung vom 1. Mai 2018 (BGBl. 2018 II S. 170) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,
+
+b) Moselschifffahrtspolizeiverordnung
+
+Moselschifffahrtspolizeiverordnung (Anlage zu Artikel 1 der Verordnung zur Einführung der Moselschifffahrtspolizeiverordnung vom 3. September 1997 (BGBl. 1997 II S. 1670, Anlageband)), die zuletzt durch Artikel 3 der Verordnung vom 1. Mai 2018 (BGBl. 2018 II S. 170) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,
+
+c) Binnenschifffahrtsstraßen-Ordnung
+
+Anlage zu § 1 Absatz 1 der Verordnung zur Einführung der Binnenschifffahrtsstraßen-Ordnung vom 16. Dezember 2011 (BGBl. 2012 I S. 2, 1717), die zuletzt durch Artikel 2 § 2 der Verordnung vom 16. Dezember 2016 (BGBl. I S. 2948) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,
+
+d) Seeschifffahrtsstraßen-Ordnung
+
+Seeschifffahrtsstraßen-Ordnung in der Fassung der Bekanntmachung vom 22. Oktober 1998 (BGBl. I S. 3209; 1999 I S. 193), die zuletzt durch Artikel 2 § 3 der Verordnung vom 29. November 2016 (BGBl. I S. 2668) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,
+
+e) Schifffahrtsordnung Emsmündung
+
+Verordnung zur Einführung der Schifffahrtsordnung Emsmündung vom 8. August 1989 (BGBl. I S. 1583), die zuletzt durch Artikel 63 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung, und Anlage A zu dem deutsch-niederländischen Abkommen vom 22. Dezember 1986 über die Schifffahrtsordnung in der Emsmündung (BGBl. 1987 II S. 141, 142, 144), das zuletzt durch das deutsch-niederländische Abkommen vom 5. April 2001 (BGBl. 2001 II S. 1049, 1050) geändert worden ist, in der jeweils geltenden Fassung.
 
 (2) Soweit diese Verordnung zusätzlich zu Absatz 1 Nummer 5 auf bestimmte Vorschriften verweist, bedeuten:
 
-1. Rheinschiffspersonalverordnung: Anlage 1 zu § 1 Absatz 2 Nummer 1 der Rheinschiffspersonaleinführungsverordnung vom 5. April 2023 (BGBl. 2023 II Nr. 105, Anlageband) in der jeweils geltenden und anzuwendenden Fassung,
+1. Rheinschiffspersonalverordnung:
 
-2. Binnenschiffspersonalverordnung: Binnenschiffspersonalverordnung vom 26. November 2021 (BGBl. I S. 4982) in der jeweils geltenden und anzuwendenden Fassung;
+Anlage 1 zu § 1 Absatz 2 Nummer 1 der Rheinschiffspersonaleinführungsverordnung vom 5. April 2023 (BGBl. 2023 II Nr. 105, Anlageband) in der jeweils geltenden und anzuwendenden Fassung,
 
-3. Regionale Vereinbarung über den Binnenschifffahrtsfunk: Regionale Vereinbarung über den Binnenschifffahrtsfunk vom 6. April 2000 (BGBl. 2000 II S. 1213, 1214) in der jeweils geltenden Fassung,
+2. Binnenschiffspersonalverordnung:
 
-4. Binnenschiffseichordnung: Binnenschiffseichordnung vom 30. Juni 1975 (BGBl. I S. 1785), die zuletzt durch Artikel 2 § 1 der Verordnung vom 2. März 2017 (BGBl. I S. 330) geändert worden ist, in der jeweils geltenden Fassung,
+Binnenschiffspersonalverordnung vom 26. November 2021 (BGBl. I S. 4982) in der jeweils geltenden und anzuwendenden Fassung;
 
-5. Verordnung über Sportboote und Wassermotorräder: Verordnung über Sportboote und Wassermotorräder vom 29. November 2016 (BGBl. I S. 2668) in der jeweils geltenden Fassung,
+3. Regionale Vereinbarung über den Binnenschifffahrtsfunk:
 
-6. Binnenschifffahrt-Sportbootvermietungsverordnung: Binnenschifffahrt-Sportbootvermietungsverordnung vom 18. April 2000 (BGBl. I S. 572), die zuletzt durch Artikel 4 der Verordnung vom 3. Mai 2017 (BGBl. I S. 1016) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,
+Regionale Vereinbarung über den Binnenschifffahrtsfunk vom 6. April 2000 (BGBl. 2000 II S. 1213, 1214) in der jeweils geltenden Fassung,
 
-7. Siebtes Buch Sozialgesetzbuch: Das Siebte Buch Sozialgesetzbuch – Gesetzliche Unfallversicherung – (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist, in der jeweils geltenden Fassung,
+4. Binnenschiffseichordnung:
 
-8. ADN: die dem Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) in der Anlage beigefügte Verordnung vom 10. November 2021 (BGBl. 2021 II S. 1150, Anlageband; 2022 II S. 436; 2024 II Nr. 337; 2024 II Nr. 456), die zuletzt nach Maßgabe der 10. ADN-Änderungsverordnung vom 30. April 2025 (BGBl. 2025 II Nr. 143) geändert worden ist,
+Binnenschiffseichordnung vom 30. Juni 1975 (BGBl. I S. 1785), die zuletzt durch Artikel 2 § 1 der Verordnung vom 2. März 2017 (BGBl. I S. 330) geändert worden ist, in der jeweils geltenden Fassung,
 
-9. Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt: Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt in der Fassung der Bekanntmachung vom 30. März 2017 (BGBl. I S. 711, 993), die durch Artikel 2a der Verordnung vom 7. Dezember 2017 (BGBl. I S. 3859) geändert worden ist, in der jeweils geltenden Fassung,
+5. Verordnung über Sportboote und Wassermotorräder:
 
-10. Schiffssicherheitsgesetz: Schiffssicherheitsgesetz vom 9. September 1998 (BGBl. I S. 2860), das zuletzt durch Artikel 1 der Verordnung vom 2. Juli 2017 (BGBl. I S. 2268) geändert worden ist, in der jeweils geltenden Fassung,
+Verordnung über Sportboote und Wassermotorräder vom 29. November 2016 (BGBl. I S. 2668) in der jeweils geltenden Fassung,
 
-11. Schiffssicherheitsverordnung: Schiffssicherheitsverordnung vom 18. September 1998 (BGBl. I S. 3013, 3023), die zuletzt durch Artikel 1 der Verordnung vom 7. März 2018 (BGBl. I S. 237) geändert worden ist, in der jeweils geltenden Fassung,
+6. Binnenschifffahrt-Sportbootvermietungsverordnung:
 
-12. Kollisionsverhütungsregeln: Verordnung zu den Internationalen Regeln von 1972 zur Verhütung von Zusammenstößen auf See vom 13. Juni 1977 (BGBl. I S. 813), die zuletzt durch Artikel 22 des Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258) geändert worden ist, in der jeweils geltenden Fassung,
+Binnenschifffahrt-Sportbootvermietungsverordnung vom 18. April 2000 (BGBl. I S. 572), die zuletzt durch Artikel 4 der Verordnung vom 3. Mai 2017 (BGBl. I S. 1016) geändert worden ist, in der jeweils geltenden und anzuwendenden Fassung,
 
-13. SOLAS: Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1979 II S. 141, 142), das zuletzt durch die Entschließungen MSC.386(94) vom 21. November 2014 und MSC.392(95) vom 11. Juni 2015 (BGBl. 2016 II S. 1408, 1409, 1414) geändert worden ist, sowie Protokoll von 1988 zu dem Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1994 II S. 2458, Anlageband), das zuletzt durch die Entschließung MSC.395(95) vom 11. Juni 2015 (BGBl. 2016 II S. 1408, 1422) geändert worden ist, in der jeweils innerstaatlich geltenden Fassung,
+7. Siebtes Buch Sozialgesetzbuch:
 
-14. MARPOL: Internationales Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe und Protokoll von 1978 zu diesem Übereinkommen (BGBl. 1982 II S. 2, 4, 24; 1996 II S. 399, Anlageband; 2003 II S. 130, 132, 136), zuletzt geändert durch die Entschließungen MEPC.235(65) und MEPC.238(65) vom 17. Mai 2013 (BGBl. 2014 II S. 709, 710, 713), in der jeweils innerstaatlich geltenden Fassung,
+Das Siebte Buch Sozialgesetzbuch – Gesetzliche Unfallversicherung – (Artikel 1 des Gesetzes vom 7. August 1996, BGBl. I S. 1254), das zuletzt durch Artikel 4 des Gesetzes vom 17. Juli 2017 (BGBl. I S. 2575) geändert worden ist, in der jeweils geltenden Fassung,
 
-15. Internationales Freibord-Übereinkommen: Internationales Freibord-Übereinkommen vom 5. April 1966 (BGBl. 1969 II S. 249, 250) in der jeweils innerstaatlich geltenden Fassung,
+8. ADN:
 
-16. Besondere Gebührenverordnung Wasserstraßen und Schifffahrt: Besondere Gebührenverordnung Wasserstraßen und Schifffahrt vom 28. Oktober 2021 (BGBl. I S. 4744), die zuletzt durch Artikel 3 der Verordnung vom 17. Dezember 2025 (BGBl. 2025 I Nr. 381) geändert worden ist, in der jeweils geltenden Fassung.
+die dem Europäischen Übereinkommen über die internationale Beförderung von gefährlichen Gütern auf Binnenwasserstraßen (ADN) in der Anlage beigefügte Verordnung vom 10. November 2021 (BGBl. 2021 II S. 1150, Anlageband; 2022 II S. 436; 2024 II Nr. 337; 2024 II Nr. 456), die zuletzt nach Maßgabe der 10. ADN-Änderungsverordnung vom 30. April 2025 (BGBl. 2025 II Nr. 143) geändert worden ist,
+
+9. Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt:
+
+Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt in der Fassung der Bekanntmachung vom 30. März 2017 (BGBl. I S. 711, 993), die durch Artikel 2a der Verordnung vom 7. Dezember 2017 (BGBl. I S. 3859) geändert worden ist, in der jeweils geltenden Fassung,
+
+10. Schiffssicherheitsgesetz:
+
+Schiffssicherheitsgesetz vom 9. September 1998 (BGBl. I S. 2860), das zuletzt durch Artikel 1 der Verordnung vom 2. Juli 2017 (BGBl. I S. 2268) geändert worden ist, in der jeweils geltenden Fassung,
+
+11. Schiffssicherheitsverordnung:
+
+Schiffssicherheitsverordnung vom 18. September 1998 (BGBl. I S. 3013, 3023), die zuletzt durch Artikel 1 der Verordnung vom 7. März 2018 (BGBl. I S. 237) geändert worden ist, in der jeweils geltenden Fassung,
+
+12. Kollisionsverhütungsregeln:
+
+Verordnung zu den Internationalen Regeln von 1972 zur Verhütung von Zusammenstößen auf See vom 13. Juni 1977 (BGBl. I S. 813), die zuletzt durch Artikel 22 des Gesetzes vom 13. Oktober 2016 (BGBl. I S. 2258) geändert worden ist, in der jeweils geltenden Fassung,
+
+13. SOLAS:
+
+Internationales Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1979 II S. 141, 142), das zuletzt durch die Entschließungen MSC.386(94) vom 21. November 2014 und MSC.392(95) vom 11. Juni 2015 (BGBl. 2016 II S. 1408, 1409, 1414) geändert worden ist, sowie Protokoll von 1988 zu dem Internationalen Übereinkommen von 1974 zum Schutz des menschlichen Lebens auf See (BGBl. 1994 II S. 2458, Anlageband), das zuletzt durch die Entschließung MSC.395(95) vom 11. Juni 2015 (BGBl. 2016 II S. 1408, 1422) geändert worden ist, in der jeweils innerstaatlich geltenden Fassung,
+
+14. MARPOL:
+
+Internationales Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe und Protokoll von 1978 zu diesem Übereinkommen (BGBl. 1982 II S. 2, 4, 24; 1996 II S. 399, Anlageband; 2003 II S. 130, 132, 136), zuletzt geändert durch die Entschließungen MEPC.235(65) und MEPC.238(65) vom 17. Mai 2013 (BGBl. 2014 II S. 709, 710, 713), in der jeweils innerstaatlich geltenden Fassung,
+
+15. Internationales Freibord-Übereinkommen:
+
+Internationales Freibord-Übereinkommen vom 5. April 1966 (BGBl. 1969 II S. 249, 250) in der jeweils innerstaatlich geltenden Fassung,
+
+16. Besondere Gebührenverordnung Wasserstraßen und Schifffahrt:
+
+Besondere Gebührenverordnung Wasserstraßen und Schifffahrt vom 28. Oktober 2021 (BGBl. I S. 4744), die zuletzt durch Artikel 3 der Verordnung vom 17. Dezember 2025 (BGBl. 2025 I Nr. 381) geändert worden ist, in der jeweils geltenden Fassung.
 
 (3) In dieser Verordnung gelten für Fahrzeuge, schwimmende Anlagen und Schwimmkörper folgende Begriffsbestimmungen:
 
@@ -178,6 +254,8 @@
 
 3. die Benennung von Probefahrtstrecken
 
+ist die Generaldirektion Wasserstraßen und Schifffahrt mit den bei ihr gebildeten Untersuchungskommissionen.
+
 (2) Zuständige Behörde im Sinne
 
 1. des Artikels 23.01 Satz 3 ES-TRIN,
@@ -185,6 +263,8 @@
 2. des § 2 Absatz 3 Nummer 14 und
 
 3. des § 5 Absatz 2 Nummer 2
+
+ist das örtlich zuständige Wasserstraßen- und Schifffahrtsamt.
 
 (3) Die Generaldirektion Wasserstraßen und Schifffahrt ist zuständige Behörde für die Erteilung von
 
@@ -250,9 +330,21 @@
 
 (7) Eine technische Zulassung zum Verkehr ist nicht erforderlich für
 
-1. Fahrzeuge, schwimmende Anlagen und Schwimmkörper a)der Bundeswehr oderb)zur ausschließlichen Verwendung im Hamburger Hafen, der Bundeswehr oder zur ausschließlichen Verwendung im Hamburger Hafen,
+1. Fahrzeuge, schwimmende Anlagen und Schwimmkörper
 
-2. Fähren a)zur Verwendung im Rahmen des Zivil- und Katastrophenschutzes oderb)auf anderen Wasserstraßen als dem Rhein zur Verwendung im Rahmen eines landwirtschaftlichen Betriebs, wenn sie aa)nicht im öffentlichen Verkehr eingesetzt werden undbb)bei höchstzulässiger Einsenkung eine Wasserverdrängung von weniger als 15 m3 haben. zur Verwendung im Rahmen des Zivil- und Katastrophenschutzes oder auf anderen Wasserstraßen als dem Rhein zur Verwendung im Rahmen eines landwirtschaftlichen Betriebs, wenn sie aa)nicht im öffentlichen Verkehr eingesetzt werden undbb)bei höchstzulässiger Einsenkung eine Wasserverdrängung von weniger als 15 m3 haben. nicht im öffentlichen Verkehr eingesetzt werden und bei höchstzulässiger Einsenkung eine Wasserverdrängung von weniger als 15 m3 haben.
+a) der Bundeswehr oder
+
+b) zur ausschließlichen Verwendung im Hamburger Hafen,
+
+2. Fähren
+
+a) zur Verwendung im Rahmen des Zivil- und Katastrophenschutzes oder
+
+b) auf anderen Wasserstraßen als dem Rhein zur Verwendung im Rahmen eines landwirtschaftlichen Betriebs, wenn sie
+
+aa) nicht im öffentlichen Verkehr eingesetzt werden und
+
+bb) bei höchstzulässiger Einsenkung eine Wasserverdrängung von weniger als 15 m³ haben.
 
 (8) Wenn eine technische Zulassung zum Verkehr nicht erforderlich ist, kann der Eigentümer oder sein Bevollmächtigter diese beantragen. Eine Fahrtauglichkeitsbescheinigung als Nachweis einer Zulassung wird erteilt, wenn die Anforderungen dieser Verordnung erfüllt sind.
 
@@ -275,6 +367,8 @@
 1. der Zonen 3 und 4 befahren, müssen den Anforderungen des Kapitels 25 ES-TRIN,
 
 2. der Zonen 1 und 2 befahren, müssen den Anforderungen nach der Anlage zum Schiffssicherheitsgesetz, den Anforderungen des § 6 der Schiffssicherheitsverordnung oder den Anforderungen des Kapitels 25 ES-TRIN
+
+entsprechen.
 
 (7) Seeschiffe und schwimmende Geräte, die für den Einsatz im Küsten- oder Seebereich zugelassen sind, müssen den Anforderungen des Kapitels 25 ES-TRIN entsprechen, bei schwimmenden Geräten auch unter Berücksichtigung der Anforderungen des Kapitels 22 ES-TRIN.
 
@@ -314,9 +408,17 @@
 
 (2) Fahrzeuge, schwimmende Anlagen und Schwimmkörper, die auf den in Anhang I genannten Wasserstraßen verkehren, müssen für die befahrene Zone folgende gültige Fahrtauglichkeitsbescheinigung mitführen:
 
-1. auf dem Rhein a)ein nach Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes Schiffsattest oderb)ein nach dem 30. Dezember 2008 erteiltes oder erneuertes Unionszeugnis für Binnenschiffe, das bestätigt, dass sie den technischen Vorschriften des ES-TRIN, deren Gleichwertigkeit mit den aufgrund des in Buchstabe a genannten Übereinkommens festgelegten technischen Anforderungen nach den geltenden Regeln und Verfahren festgestellt ist, voll entsprechen; die Übergangsbestimmungen nach Kapitel 32 ES-TRIN bleiben unberührt, ein nach Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes Schiffsattest oder ein nach dem 30. Dezember 2008 erteiltes oder erneuertes Unionszeugnis für Binnenschiffe, das bestätigt, dass sie den technischen Vorschriften des ES-TRIN, deren Gleichwertigkeit mit den aufgrund des in Buchstabe a genannten Übereinkommens festgelegten technischen Anforderungen nach den geltenden Regeln und Verfahren festgestellt ist, voll entsprechen; die Übergangsbestimmungen nach Kapitel 32 ES-TRIN bleiben unberührt,
+1. auf dem Rhein
 
-2. auf den anderen Wasserstraßen a)ein Unionszeugnis für Binnenschiffe oderb)ein Schiffsattest. ein Unionszeugnis für Binnenschiffe oder ein Schiffsattest.
+a) ein nach Artikel 22 der Revidierten Rheinschifffahrtsakte erteiltes Schiffsattest oder
+
+b) ein nach dem 30. Dezember 2008 erteiltes oder erneuertes Unionszeugnis für Binnenschiffe, das bestätigt, dass sie den technischen Vorschriften des ES-TRIN, deren Gleichwertigkeit mit den aufgrund des in Buchstabe a genannten Übereinkommens festgelegten technischen Anforderungen nach den geltenden Regeln und Verfahren festgestellt ist, voll entsprechen; die Übergangsbestimmungen nach Kapitel 32 ES-TRIN bleiben unberührt,
+
+2. auf den anderen Wasserstraßen
+
+a) ein Unionszeugnis für Binnenschiffe oder
+
+b) ein Schiffsattest.
 
 (3) Die Einhaltung der zusätzlichen Anforderungen zum Befahren der Zonen 1 und 2 sowie der erleichterten Anforderungen zum Befahren der Zonen 3 und 4 ist nachzuweisen
 
@@ -330,11 +432,19 @@
 
 1. das SOLAS oder das Internationale Freibord-Übereinkommen anzuwenden ist, müssen das jeweilige gültige internationale Zeugnis mitführen,
 
-2. das SOLAS oder das Internationale Freibord-Übereinkommen nicht anzuwenden ist, müssen a)die Zeugnisse mitführen und mit der Freibordmarke versehen sein, die nach dem Recht des Flaggenstaates vorgeschrieben sind, undb)hinsichtlich Bau, Einrichtung und Ausrüstung den Anforderungen dieser Übereinkommen entsprechen oder eine vergleichbare Sicherheit auf andere Weise gewährleisten, die Zeugnisse mitführen und mit der Freibordmarke versehen sein, die nach dem Recht des Flaggenstaates vorgeschrieben sind, und hinsichtlich Bau, Einrichtung und Ausrüstung den Anforderungen dieser Übereinkommen entsprechen oder eine vergleichbare Sicherheit auf andere Weise gewährleisten,
+2. das SOLAS oder das Internationale Freibord-Übereinkommen nicht anzuwenden ist, müssen
+
+a) die Zeugnisse mitführen und mit der Freibordmarke versehen sein, die nach dem Recht des Flaggenstaates vorgeschrieben sind, und
+
+b) hinsichtlich Bau, Einrichtung und Ausrüstung den Anforderungen dieser Übereinkommen entsprechen oder eine vergleichbare Sicherheit auf andere Weise gewährleisten,
 
 3. das MARPOL anzuwenden ist, müssen das jeweilige gültige internationale Zeugnis über die Verhütung der Meeresverschmutzung (IOPP-Zeugnis) mitführen,
 
 4. das MARPOL nicht anzuwenden ist, müssen das jeweilige gültige entsprechende Zeugnis mitführen, das nach dem Recht des Flaggenstaates vorgeschrieben ist.
+
+(6) Seeschiffe und schwimmende Geräte, die für den Einsatz im Küsten- oder Seebereich zugelassen sind und in der Zone 3 außer der Elbe im Hamburger Hafen und in der Zone 4 verkehren, müssen das jeweils gültige Attest für Seeschiffe auf dem Rhein nach dem Muster in Anlage 3 Abschnitt IV ES-TRIN mitführen, wenn sie nicht das jeweils gültige Unionszeugnis oder Schiffsattest mitführen. Sofern Seeschiffe und schwimmende Geräte ausschließlich außerhalb des Rheins fahren, ist die Überschrift wie folgt anzupassen:
+
+„Attest für Seeschiffe außerhalb des Rheins“
 
 ### § 8 — Andere Fahrtauglichkeitsbescheinigungen und Bescheinigungen für die Besatzung
 
@@ -351,6 +461,8 @@
 1. für den Rhein der Eintrag im Schiffsattest oder im Unionszeugnis und
 
 2. für alle anderen Wasserstraßen der Eintrag im Unionszeugnis oder in der Bescheinigung über die Besatzung nach Anhang V Muster 2
+
+bescheinigt wird.
 
 (4) Bei Fähren, die zum Übersetzverkehr zwischen der Bundesrepublik Deutschland und einem Nachbarstaat berechtigt sind, steht auf den jeweiligen Grenzgewässern ein amtliches Zeugnis des Nachbarstaates, das die Tauglichkeit zum Fährverkehr bescheinigt, einem Fährzeugnis nach dieser Verordnung gleich.
 
@@ -387,6 +499,8 @@
 1. bei der Erstuntersuchung oder
 
 2. bei wesentlichen Änderungen an der Antriebsanlage oder an der Steuereinrichtung
+
+von Fahrzeugen mit Maschinenantrieb und Verbänden.
 
 (4) Die Untersuchungskommission kann zusätzliche Besichtigungen und Probefahrten durchführen sowie weitere Nachweise verlangen. Dies gilt auch während der Bauphase.
 
@@ -430,6 +544,8 @@ Erfüllt ein Fahrzeug, eine schwimmende Anlage oder ein Schwimmkörper nicht meh
 
 2. die zuständige Behörde, die diese Fahrtauglichkeitsbescheinigung erteilt hat, unverzüglich hiervon zu benachrichtigen.
 
+Bei Schubleichtern ist auch die Metalltafel nach § 1.10a Nummer 1 der Rheinschifffahrtspolizeiverordnung zurückzubehalten.
+
 (2) Hat die Generaldirektion Wasserstraßen und Schifffahrt festgestellt, dass die Mängel beseitigt worden sind, so wird die Fahrtauglichkeitsbescheinigung dem Eigner, dem Ausrüster oder seinem Bevollmächtigten zurückgegeben.
 
 (3) Die Feststellung, dass die Mängel beseitigt worden sind, und die Rückgabe der Fahrtauglichkeitsbescheinigung können auf Antrag des Eigners, des Ausrüsters oder seines Bevollmächtigten durch die zuständige Behörde eines Mitgliedstaates der Europäischen Union oder der Rheinuferstaaten und Belgiens vorgenommen werden.
@@ -456,6 +572,8 @@ Ist ein Fahrzeug endgültig stillgelegt oder abgewrackt worden, so hat der Eigne
 
 2. zehn Jahre für alle anderen Fahrzeuge.
 
+Die Gültigkeitsdauer wird in der Fahrtauglichkeitsbescheinigung vermerkt.
+
 (2) Abweichend von Absatz 1 Satz 2 Nummer 2 wird die Gültigkeitsdauer einer Fahrtauglichkeitsbescheinigung für Seeschiffe von der Generaldirektion Wasserstraßen und Schifffahrt nach Maßgabe eines der in § 7 Absatz 5 und 6 aufgeführten und gültigen internationalen oder nationalen Zeugnisse festgelegt.
 
 (3) Abweichend von Absatz 1 beträgt die Gültigkeitsdauer für eine Fahrtauglichkeitsbescheinigung für das Befahren der Zone 1, die aufgrund einer Bescheinigung nach Anhang III § 10.05 erteilt ist, höchstens drei Jahre.
@@ -472,11 +590,31 @@ Ist ein Fahrzeug endgültig stillgelegt oder abgewrackt worden, so hat der Eigne
 
 (2) Eine vorläufige Fahrtauglichkeitsbescheinigung kann erteilt werden
 
-1. für eine einmalige festgelegte Fahrt innerhalb eines angemessenen Zeitraums, der einen Monat nicht überschreiten darf, für a)Fahrzeuge, die zur Ausstellung einer Fahrtauglichkeitsbescheinigung mit Zustimmung der Generaldirektion Wasserstraßen und Schifffahrt an einen bestimmten Ort gefahren werden sollen,b)Fahrzeuge, bei denen nicht alle Voraussetzungen für die Ausstellung einer Fahrtauglichkeitsbescheinigung erfüllt sind,c)Fahrzeuge, deren Zustand infolge eines Schadens nicht mehr mit der Fahrtauglichkeitsbescheinigung übereinstimmt,d)schwimmende Anlagen und Schwimmkörper in Fällen, in denen die für Sondertransporte zuständige Behörde nach § 1.21 der schifffahrtspolizeilichen Vorschriften die Erlaubnis für die Durchführung des Sondertransports von dem Vorliegen einer vorläufigen Fahrtauglichkeitsbescheinigung abhängig macht, Fahrzeuge, die zur Ausstellung einer Fahrtauglichkeitsbescheinigung mit Zustimmung der Generaldirektion Wasserstraßen und Schifffahrt an einen bestimmten Ort gefahren werden sollen, Fahrzeuge, bei denen nicht alle Voraussetzungen für die Ausstellung einer Fahrtauglichkeitsbescheinigung erfüllt sind, Fahrzeuge, deren Zustand infolge eines Schadens nicht mehr mit der Fahrtauglichkeitsbescheinigung übereinstimmt, schwimmende Anlagen und Schwimmkörper in Fällen, in denen die für Sondertransporte zuständige Behörde nach § 1.21 der schifffahrtspolizeilichen Vorschriften die Erlaubnis für die Durchführung des Sondertransports von dem Vorliegen einer vorläufigen Fahrtauglichkeitsbescheinigung abhängig macht,
+1. für eine einmalige festgelegte Fahrt innerhalb eines angemessenen Zeitraums, der einen Monat nicht überschreiten darf, für
 
-2. für einen angemessenen Zeitraum für Fahrzeuge, a)deren Fahrtauglichkeitsbescheinigung verloren gegangen ist oder beschädigt oder vorübergehend nach § 14 entzogen worden ist,b)deren Fahrtauglichkeitsbescheinigung nach einer erfolgreichen Untersuchung noch in Bearbeitung ist, deren Fahrtauglichkeitsbescheinigung verloren gegangen ist oder beschädigt oder vorübergehend nach § 14 entzogen worden ist, deren Fahrtauglichkeitsbescheinigung nach einer erfolgreichen Untersuchung noch in Bearbeitung ist,
+a) Fahrzeuge, die zur Ausstellung einer Fahrtauglichkeitsbescheinigung mit Zustimmung der Generaldirektion Wasserstraßen und Schifffahrt an einen bestimmten Ort gefahren werden sollen,
 
-3. für einen Zeitraum von sechs Monaten, für Fahrzeuge, für die die Generaldirektion Wasserstraßen und Schifffahrt eine Gleichwertigkeit nach § 29 Absatz 4, 5 und 6 in den Fällen zulässt, in denen a)die Zentralkommission für die Rheinschifffahrt noch keine Empfehlung nach der Rheinschiffsuntersuchungsordnung ausgesprochen hat oderb)die Europäische Union noch keine Empfehlung nach der Richtlinie (EU) 2016/1629 ausgesprochen hat oderc)das Bundesministerium für Verkehr noch keine Empfehlung nach Anhang II ausgesprochen hat. die Zentralkommission für die Rheinschifffahrt noch keine Empfehlung nach der Rheinschiffsuntersuchungsordnung ausgesprochen hat oder die Europäische Union noch keine Empfehlung nach der Richtlinie (EU) 2016/1629 ausgesprochen hat oder das Bundesministerium für Verkehr noch keine Empfehlung nach Anhang II ausgesprochen hat.
+b) Fahrzeuge, bei denen nicht alle Voraussetzungen für die Ausstellung einer Fahrtauglichkeitsbescheinigung erfüllt sind,
+
+c) Fahrzeuge, deren Zustand infolge eines Schadens nicht mehr mit der Fahrtauglichkeitsbescheinigung übereinstimmt,
+
+d) schwimmende Anlagen und Schwimmkörper in Fällen, in denen die für Sondertransporte zuständige Behörde nach § 1.21 der schifffahrtspolizeilichen Vorschriften die Erlaubnis für die Durchführung des Sondertransports von dem Vorliegen einer vorläufigen Fahrtauglichkeitsbescheinigung abhängig macht,
+
+2. für einen angemessenen Zeitraum für Fahrzeuge,
+
+a) deren Fahrtauglichkeitsbescheinigung verloren gegangen ist oder beschädigt oder vorübergehend nach § 14 entzogen worden ist,
+
+b) deren Fahrtauglichkeitsbescheinigung nach einer erfolgreichen Untersuchung noch in Bearbeitung ist,
+
+3. für einen Zeitraum von sechs Monaten, für Fahrzeuge, für die die Generaldirektion Wasserstraßen und Schifffahrt eine Gleichwertigkeit nach § 29 Absatz 4, 5 und 6 in den Fällen zulässt, in denen
+
+a) die Zentralkommission für die Rheinschifffahrt noch keine Empfehlung nach der Rheinschiffsuntersuchungsordnung ausgesprochen hat oder
+
+b) die Europäische Union noch keine Empfehlung nach der Richtlinie (EU) 2016/1629 ausgesprochen hat oder
+
+c) das Bundesministerium für Verkehr noch keine Empfehlung nach Anhang II ausgesprochen hat.
+
+Die vorläufige Fahrtauglichkeitsbescheinigung nach Satz 1 Nummer 3 darf jeweils um sechs Monate verlängert werden, bis eine Empfehlung erlassen wurde.
 
 (3) Die vorläufige Fahrtauglichkeitsbescheinigung wird nur erteilt, wenn die Fahrtauglichkeit des Fahrzeugs, der schwimmenden Anlage oder des Schwimmkörpers hinreichend gewährleistet erscheint.
 
@@ -566,6 +704,8 @@ Ist ein Fahrzeug endgültig stillgelegt oder abgewrackt worden, so hat der Eigne
 
 2. der in den Kapiteln 32 oder 33 ES-TRIN genannten Bestimmungen nach Ablauf der Übergangsfristen
 
+praktisch schwer ausführbar ist oder unzumutbar hohe Kosten verursacht, kann die Generaldirektion Wasserstraßen und Schifffahrt Abweichungen von diesen Vorschriften gestatten.
+
 (3) Die Generaldirektion Wasserstraßen und Schifffahrt kann bei Fahrzeugen, die innerhalb eines abgegrenzten Gebiets fahren, von den Bestimmungen des ES-TRIN abweichen, wenn ein gleichwertiges Sicherheitsniveau gewährleistet ist. Die Ausnahmen dürfen nur für den Geltungsbereich dieser Rechtsverordnung und außerhalb des Rheins erteilt werden.
 
 (4) Die Gleichwertigkeiten und Abweichungen nach den Absätzen 1, 2 und 3 sowie das Gebiet nach Absatz 3 sind in die Fahrtauglichkeitsbescheinigung einzutragen.
@@ -604,11 +744,17 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 6. des Anhangs II Kapitel 7 in Verbindung mit Kapitel 8 als Fahrgastboot
 
+entsprechen. Als Entgelt gelten auch wirtschaftliche Vorteile, die nur mittelbar für die Wirtschaftlichkeit einer auf diese Weise geförderten Erwerbstätigkeit erstrebt werden. § 8a der Binnenschifffahrt-Sportbootvermietungsverordnung bleibt unberührt.
+
 ### § 32 — Ausnahmen für Gütermotorschiffe und Sondertransporte
 
 § 31 gilt nicht für die Beförderung von Fahrgästen
 
-1. auf einem Gütermotorschiff im Sinne des Artikels 1.01 Nummer 1.6 ES-TRIN, wenn a)der Haupterwerbszweck die Güterbeförderung ist undb)die Beförderung von Fahrgästen ausschließlich bei Gelegenheit der Ausübung dieses Haupterwerbszwecks durchgeführt wird, der Haupterwerbszweck die Güterbeförderung ist und die Beförderung von Fahrgästen ausschließlich bei Gelegenheit der Ausübung dieses Haupterwerbszwecks durchgeführt wird,
+1. auf einem Gütermotorschiff im Sinne des Artikels 1.01 Nummer 1.6 ES-TRIN, wenn
+
+a) der Haupterwerbszweck die Güterbeförderung ist und
+
+b) die Beförderung von Fahrgästen ausschließlich bei Gelegenheit der Ausübung dieses Haupterwerbszwecks durchgeführt wird,
 
 2. im Rahmen von Sondertransporten nach § 1.21 der schifffahrtspolizeilichen Vorschriften nach § 2 Absatz 1 Nummer 5 Buchstabe b bis d.
 
@@ -616,17 +762,41 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 (1) § 31 gilt nicht für die Beförderung von Fahrgästen
 
-1. auf einem Sportfahrzeug eines Wassersportvereins oder einer Sportbootschule oder auf einem von einem Wassersportverein oder einer Sportbootschule angemieteten Sportfahrzeug, wenn die Beförderung a)Aus- oder Weiterbildungszwecken dient, denen ein schriftliches Lehrprogramm zugrunde liegt, oderb)im Rahmen von Wettkämpfen oder deren Vorbereitung stattfindet, Aus- oder Weiterbildungszwecken dient, denen ein schriftliches Lehrprogramm zugrunde liegt, oder im Rahmen von Wettkämpfen oder deren Vorbereitung stattfindet,
+1. auf einem Sportfahrzeug eines Wassersportvereins oder einer Sportbootschule oder auf einem von einem Wassersportverein oder einer Sportbootschule angemieteten Sportfahrzeug, wenn die Beförderung
 
-2. auf einem nach der Binnenschifffahrt-Sportbootvermietungsverordnung angemieteten Sportfahrzeug, das von dem Mieter mit einer Charterbescheinigung nach § 9 der genannten Verordnung geführt werden soll, sofern die Beförderung durch den Vermieter oder einer von ihm beauftragten Person dazu dient, a)den Mieter in die Handhabung des Fahrzeugs einzuweisen,b)für eine Strecke bis zu höchstens 30 Kilometern führerscheinpflichtige Wasserstraßenabschnitte zu überwinden, um ein Fahrtgebiet zu erreichen, das mit einer Charterbescheinigung befahren werden darf, damit der Mieter die Fahrt selbständig fortführen kann, oderc)das Sportfahrzeug an seinen ständigen Liegeplatz zurückzuführen, wenn die Weiterfahrt durch den Mieter mit einer Charterbescheinigung nicht mehr erlaubt ist, den Mieter in die Handhabung des Fahrzeugs einzuweisen, für eine Strecke bis zu höchstens 30 Kilometern führerscheinpflichtige Wasserstraßenabschnitte zu überwinden, um ein Fahrtgebiet zu erreichen, das mit einer Charterbescheinigung befahren werden darf, damit der Mieter die Fahrt selbständig fortführen kann, oder das Sportfahrzeug an seinen ständigen Liegeplatz zurückzuführen, wenn die Weiterfahrt durch den Mieter mit einer Charterbescheinigung nicht mehr erlaubt ist,
+a) Aus- oder Weiterbildungszwecken dient, denen ein schriftliches Lehrprogramm zugrunde liegt, oder
 
-3. auf einem muskelkraftbetriebenen Sportfahrzeug, das nicht unter Nummer 1 fällt, a)wenn die aktive Beteiligung der Fahrgäste an der Fortbewegung erforderlich ist undb)der Steuermann oder Schlagmann durch den Eigentümer des Sportfahrzeugs oder durch eine von ihm beauftragte Person gestellt wird, wenn die aktive Beteiligung der Fahrgäste an der Fortbewegung erforderlich ist und der Steuermann oder Schlagmann durch den Eigentümer des Sportfahrzeugs oder durch eine von ihm beauftragte Person gestellt wird,
+b) im Rahmen von Wettkämpfen oder deren Vorbereitung stattfindet,
 
-4. zur gewerblichen Unterstützung des Angelns am Standort des Fischereiberechtigten und wassersportlicher Betätigungen der beförderten Personen, insbesondere des Wasserskilaufens, Wave- oder Wake-Board-Fahrens, Parasailings, Badens, Schwimmens oder Tauchens am Standort einer Tauchschule, bei der a)mit einem Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer der Ort des Angelns oder der wassersportlichen Betätigung angefahren wird,b)das Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer als ziehendes oder vorausfahrendes Fahrzeug eingesetzt wird,c)das Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer als Ausgangsbasis der Betätigung eingesetzt wird, mit einem Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer der Ort des Angelns oder der wassersportlichen Betätigung angefahren wird, das Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer als ziehendes oder vorausfahrendes Fahrzeug eingesetzt wird, das Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer als Ausgangsbasis der Betätigung eingesetzt wird,
+2. auf einem nach der Binnenschifffahrt-Sportbootvermietungsverordnung angemieteten Sportfahrzeug, das von dem Mieter mit einer Charterbescheinigung nach § 9 der genannten Verordnung geführt werden soll, sofern die Beförderung durch den Vermieter oder einer von ihm beauftragten Person dazu dient,
+
+a) den Mieter in die Handhabung des Fahrzeugs einzuweisen,
+
+b) für eine Strecke bis zu höchstens 30 Kilometern führerscheinpflichtige Wasserstraßenabschnitte zu überwinden, um ein Fahrtgebiet zu erreichen, das mit einer Charterbescheinigung befahren werden darf, damit der Mieter die Fahrt selbständig fortführen kann, oder
+
+c) das Sportfahrzeug an seinen ständigen Liegeplatz zurückzuführen, wenn die Weiterfahrt durch den Mieter mit einer Charterbescheinigung nicht mehr erlaubt ist,
+
+3. auf einem muskelkraftbetriebenen Sportfahrzeug, das nicht unter Nummer 1 fällt,
+
+a) wenn die aktive Beteiligung der Fahrgäste an der Fortbewegung erforderlich ist und
+
+b) der Steuermann oder Schlagmann durch den Eigentümer des Sportfahrzeugs oder durch eine von ihm beauftragte Person gestellt wird,
+
+4. zur gewerblichen Unterstützung des Angelns am Standort des Fischereiberechtigten und wassersportlicher Betätigungen der beförderten Personen, insbesondere des Wasserskilaufens, Wave- oder Wake-Board-Fahrens, Parasailings, Badens, Schwimmens oder Tauchens am Standort einer Tauchschule, bei der
+
+a) mit einem Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer der Ort des Angelns oder der wassersportlichen Betätigung angefahren wird,
+
+b) das Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer als ziehendes oder vorausfahrendes Fahrzeug eingesetzt wird,
+
+c) das Sportfahrzeug oder Wassermotorrad mit Fahrzeugführer als Ausgangsbasis der Betätigung eingesetzt wird,
 
 5. im Rahmen einer Fahrt, bei der das Gesamtentgelt für die Fahrt die Betriebskosten der Fahrt nicht übersteigt und die Beförderung nicht geschäfts- oder erwerbsmäßig und nur gelegentlich erfolgt,
 
-6. auf einem Sportfahrzeug, sofern a)die Beförderung im Rahmen von Probefahrten stattfindet, die dem späteren Erwerb des Sportfahrzeugs dienen oder diesen vorbereiten undb)einschließlich des Fahrzeugführers nicht mehr als fünf Personen befördert werden. die Beförderung im Rahmen von Probefahrten stattfindet, die dem späteren Erwerb des Sportfahrzeugs dienen oder diesen vorbereiten und einschließlich des Fahrzeugführers nicht mehr als fünf Personen befördert werden.
+6. auf einem Sportfahrzeug, sofern
+
+a) die Beförderung im Rahmen von Probefahrten stattfindet, die dem späteren Erwerb des Sportfahrzeugs dienen oder diesen vorbereiten und
+
+b) einschließlich des Fahrzeugführers nicht mehr als fünf Personen befördert werden.
 
 (2) Auf die zulässige Anzahl der beförderten Fahrgäste auf einem muskelkraftbetriebenen Sportfahrzeug nach Absatz 1 Nummer 3 ist Anhang II § 7.01 Nummer 3 und 4 entsprechend anzuwenden. Bei dem muskelkraftbetriebenen Sportfahrzeug darf dabei die vom Hersteller angegebene höchste zulässige Anzahl der Sitzplätze nicht überschritten werden und muss für jeden Fahrgast und jedes Besatzungsmitglied ein Rettungsmittel nach Anhang II § 7.03 Nummer 6 Buchstabe d an Bord vorhanden sein. Sofern mehr als zwölf Fahrgäste befördert werden können, muss das muskelkraftbetriebene Sportfahrzeug mit der CE-Kennzeichnung nach § 3 Absatz 1 der Verordnung über Sportboote und Wassermotorräder versehen sein.
 
@@ -641,6 +811,8 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 1. am 31. Dezember 2015 über ein Bootszeugnis nach § 3 Absatz 1 Satz 2 der Binnenschifffahrt-Sportbootvermietungsverordnung verfügt hat und
 
 2. nachweislich mit Gestellung des Sportfahrzeugführers vermietet worden ist,
+
+bis zum Ablauf des 6. Oktober 2033 zur Beförderung von Fahrgästen in der Betriebsform A nach § 101 Absatz 2 der Binnenschiffspersonalverordnung auf den Wasserstraßen der Zone 3, mit Ausnahme der Wasserstraße Rhein, und der Zone 4 des Anhangs I eingesetzt werden. Der Einsatz muss auf der Grundlage des Bootszeugnisses und darf auch auf der Grundlage des bisher einschlägigen Befähigungszeugnisses oder der bisher einschlägigen sonstigen Erlaubnis zum Führen von Fahrzeugen erfolgen.
 
 (2) Unbeschadet der Festlegungen im Bootszeugnis darf die höchstzulässige Anzahl der beförderten Fahrgäste die Vorgabe nach Anhang II § 7.01 Nummer 3 und 4 nicht überschreiten. Sofern das Sportfahrzeug nach seinem Bootszeugnis für mehr als 35 Personen zugelassen ist, darf es bis zum Ablauf des 6. Oktober 2023 in den Fahrtgebieten nach Anhang IX eine entsprechende Anzahl von Fahrgästen befördern.
 
@@ -662,15 +834,85 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 3. Einrichtungen und Ausrüstungsgegenstände nach Maßgabe der Eintragungen in der Fahrtauglichkeitsbescheinigung an Bord vorhanden und in einem ordnungsgemäßen und funktionstüchtigen Zustand sind,
 
-4. der Generaldirektion Wasserstraßen und Schifffahrt a)jede Namensänderung, jeder Eigentumswechsel, jede neue Eichung und jede Änderung der Registrierung oder des Heimatortes des Fahrzeugs mitgeteilt wird undb)die Fahrtauglichkeitsbescheinigung zur Eintragung der jeweiligen Änderung vorgelegt wird, jede Namensänderung, jeder Eigentumswechsel, jede neue Eichung und jede Änderung der Registrierung oder des Heimatortes des Fahrzeugs mitgeteilt wird und die Fahrtauglichkeitsbescheinigung zur Eintragung der jeweiligen Änderung vorgelegt wird,
+4. der Generaldirektion Wasserstraßen und Schifffahrt
 
-5. das Fahrzeug, die schwimmende Anlage oder der Schwimmkörper nach jeder Maßnahme im Sinne a)des § 25 Absatz 1 unverzüglich zu einer Sonderuntersuchung vorgeführt wird,b)des Artikels 9.08 Nummer 2 ES-TRIN unverzüglich zu einer Sonderprüfung vorgeführt wird,c)des Artikels 18.10 Nummer 1 Satz 3 ES-TRIN unverzüglich zu einer Sonderprüfung vorgeführt wird, des § 25 Absatz 1 unverzüglich zu einer Sonderuntersuchung vorgeführt wird, des Artikels 9.08 Nummer 2 ES-TRIN unverzüglich zu einer Sonderprüfung vorgeführt wird, des Artikels 18.10 Nummer 1 Satz 3 ES-TRIN unverzüglich zu einer Sonderprüfung vorgeführt wird,
+a) jede Namensänderung, jeder Eigentumswechsel, jede neue Eichung und jede Änderung der Registrierung oder des Heimatortes des Fahrzeugs mitgeteilt wird und
+
+b) die Fahrtauglichkeitsbescheinigung zur Eintragung der jeweiligen Änderung vorgelegt wird,
+
+5. das Fahrzeug, die schwimmende Anlage oder der Schwimmkörper nach jeder Maßnahme im Sinne
+
+a) des § 25 Absatz 1 unverzüglich zu einer Sonderuntersuchung vorgeführt wird,
+
+b) des Artikels 9.08 Nummer 2 ES-TRIN unverzüglich zu einer Sonderprüfung vorgeführt wird,
+
+c) des Artikels 18.10 Nummer 1 Satz 3 ES-TRIN unverzüglich zu einer Sonderprüfung vorgeführt wird,
 
 6. das Fahrzeug, die schwimmende Anlage oder der Schwimmkörper in einem Zustand erhalten wird, der den Bau-, Einrichtungs- und Ausrüstungsvorschriften entspricht,
 
-7. folgende Einrichtungen und Ausrüstungsgegenstände sich an Bord befinden und funktionsfähig sind: a)die Steuereinrichtungen nach den Artikeln 6.01 bis 6.08 ES-TRIN,b)die Bedienungs-, Anzeige- und Überwachungseinrichtungen für aa)das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN,bb)das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN,cc)(weggefallen)dd)die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN,ee)(weggefallen)ff)die Brandmeldeanlage nach Artikel 13.05 Nummer 3 ES-TRIN undgg)die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN,c)die Sprechverbindungen nach Artikel 7.08 Satz 1 bis 3 ES-TRIN,d)die Alarm- und Warnanlagen, Alarmsysteme und -auslöser für aa)die Alarmanlage nach Artikel 7.09 ES-TRIN,bb)(weggefallen)cc)(weggefallen)dd)die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN,ee)die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN undff)die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN,e)die Lenzeinrichtungen nach Artikel 8.08 Nummer 1 bis 6 und 8 und Artikel 19.08 Nummer 5 ES-TRIN,f)die Einrichtungen zum Sammeln von Altöl nach Artikel 8.09 Nummer 2 Satz 1 ES-TRIN,g)die automatisierten externen Defibrillatoren nach Artikel 19.08 Nummer 10 ES-TRIN,h)die zusätzliche Sicherheitsausrüstung für Kabinenschiffe nach Artikel 19.12 Nummer 10 Buchstabe b und c ES-TRIN,i)die Abwassersammeltanks oder Bordkläranlagen nach Artikel 19.14 Nummer 1 ES-TRIN,j)die Ausrüstung nach Anhang II § 7.02 Nummer 7 Buchstabe a, b und d bis f, § 7.03 Nummer 6 Buchstabe a bis c und § 7.04 Nummer 4,k)die zusätzlichen Ausrüstungsgegenstände für die Fahrt auf den Wasserstraßen der Zonen 1 und 2 nach Anhang III §§ 6.01 und 6.02 Nummer 1, 2, 3 und 4 Satz 1, §§ 6.03 bis 6.06 und § 10.07, Anhang III § 6.02 Nummer 1, 2, 3 und 4 Satz 1 auch in Verbindung mit Anhang II § 7.02 Nummer 7 Buchstabe c, die Steuereinrichtungen nach den Artikeln 6.01 bis 6.08 ES-TRIN, die Bedienungs-, Anzeige- und Überwachungseinrichtungen für aa)das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN,bb)das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN,cc)(weggefallen)dd)die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN,ee)(weggefallen)ff)die Brandmeldeanlage nach Artikel 13.05 Nummer 3 ES-TRIN undgg)die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN, das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN, das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN, (weggefallen) die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN, (weggefallen) die Brandmeldeanlage nach Artikel 13.05 Nummer 3 ES-TRIN und die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN, die Sprechverbindungen nach Artikel 7.08 Satz 1 bis 3 ES-TRIN, die Alarm- und Warnanlagen, Alarmsysteme und -auslöser für aa)die Alarmanlage nach Artikel 7.09 ES-TRIN,bb)(weggefallen)cc)(weggefallen)dd)die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN,ee)die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN undff)die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN, die Alarmanlage nach Artikel 7.09 ES-TRIN, (weggefallen) (weggefallen) die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN, die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN und die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN, die Lenzeinrichtungen nach Artikel 8.08 Nummer 1 bis 6 und 8 und Artikel 19.08 Nummer 5 ES-TRIN, die Einrichtungen zum Sammeln von Altöl nach Artikel 8.09 Nummer 2 Satz 1 ES-TRIN, die automatisierten externen Defibrillatoren nach Artikel 19.08 Nummer 10 ES-TRIN, die zusätzliche Sicherheitsausrüstung für Kabinenschiffe nach Artikel 19.12 Nummer 10 Buchstabe b und c ES-TRIN, die Abwassersammeltanks oder Bordkläranlagen nach Artikel 19.14 Nummer 1 ES-TRIN, die Ausrüstung nach Anhang II § 7.02 Nummer 7 Buchstabe a, b und d bis f, § 7.03 Nummer 6 Buchstabe a bis c und § 7.04 Nummer 4, die zusätzlichen Ausrüstungsgegenstände für die Fahrt auf den Wasserstraßen der Zonen 1 und 2 nach Anhang III §§ 6.01 und 6.02 Nummer 1, 2, 3 und 4 Satz 1, §§ 6.03 bis 6.06 und § 10.07, Anhang III § 6.02 Nummer 1, 2, 3 und 4 Satz 1 auch in Verbindung mit Anhang II § 7.02 Nummer 7 Buchstabe c,
+7. folgende Einrichtungen und Ausrüstungsgegenstände sich an Bord befinden und funktionsfähig sind:
 
-8. sich folgende Unterlagen an Bord befinden: a)die Reffvorschrift nach Anhang II § 7.04 Nummer 3,b)(weggefallen)c)(weggefallen)d)die Bedienungsanleitung des Kranherstellers nach Artikel 14.12 Nummer 9 ES-TRIN,e)das Betriebsführungshandbuch nach Artikel 18.01 Nummer 6 ES-TRIN mit einem Nachweis über die letzte Wartung im Sinne des Artikels 18.01 Nummer 11 ES-TRIN,f)je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN, die Reffvorschrift nach Anhang II § 7.04 Nummer 3, (weggefallen) (weggefallen) die Bedienungsanleitung des Kranherstellers nach Artikel 14.12 Nummer 9 ES-TRIN, das Betriebsführungshandbuch nach Artikel 18.01 Nummer 6 ES-TRIN mit einem Nachweis über die letzte Wartung im Sinne des Artikels 18.01 Nummer 11 ES-TRIN, je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN,
+a) die Steuereinrichtungen nach den Artikeln 6.01 bis 6.08 ES-TRIN,
+
+b) die Bedienungs-, Anzeige- und Überwachungseinrichtungen für
+
+aa) das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN,
+
+bb) das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN,
+
+cc) (weggefallen)
+
+dd) die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN,
+
+ee) (weggefallen)
+
+ff) die Brandmeldeanlage nach Artikel 13.05 Nummer 3 ES-TRIN und
+
+gg) die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN,
+
+c) die Sprechverbindungen nach Artikel 7.08 Satz 1 bis 3 ES-TRIN,
+
+d) die Alarm- und Warnanlagen, Alarmsysteme und -auslöser für
+
+aa) die Alarmanlage nach Artikel 7.09 ES-TRIN,
+
+bb) (weggefallen)
+
+cc) (weggefallen)
+
+dd) die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN,
+
+ee) die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN und
+
+ff) die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN,
+
+e) die Lenzeinrichtungen nach Artikel 8.08 Nummer 1 bis 6 und 8 und Artikel 19.08 Nummer 5 ES-TRIN,
+
+f) die Einrichtungen zum Sammeln von Altöl nach Artikel 8.09 Nummer 2 Satz 1 ES-TRIN,
+
+g) die automatisierten externen Defibrillatoren nach Artikel 19.08 Nummer 10 ES-TRIN,
+
+h) die zusätzliche Sicherheitsausrüstung für Kabinenschiffe nach Artikel 19.12 Nummer 10 Buchstabe b und c ES-TRIN,
+
+i) die Abwassersammeltanks oder Bordkläranlagen nach Artikel 19.14 Nummer 1 ES-TRIN,
+
+j) die Ausrüstung nach Anhang II § 7.02 Nummer 7 Buchstabe a, b und d bis f, § 7.03 Nummer 6 Buchstabe a bis c und § 7.04 Nummer 4,
+
+k) die zusätzlichen Ausrüstungsgegenstände für die Fahrt auf den Wasserstraßen der Zonen 1 und 2 nach Anhang III §§ 6.01 und 6.02 Nummer 1, 2, 3 und 4 Satz 1, §§ 6.03 bis 6.06 und § 10.07, Anhang III § 6.02 Nummer 1, 2, 3 und 4 Satz 1 auch in Verbindung mit Anhang II § 7.02 Nummer 7 Buchstabe c,
+
+8. sich folgende Unterlagen an Bord befinden:
+
+a) die Reffvorschrift nach Anhang II § 7.04 Nummer 3,
+
+b) (weggefallen)
+
+c) (weggefallen)
+
+d) die Bedienungsanleitung des Kranherstellers nach Artikel 14.12 Nummer 9 ES-TRIN,
+
+e) das Betriebsführungshandbuch nach Artikel 18.01 Nummer 6 ES-TRIN mit einem Nachweis über die letzte Wartung im Sinne des Artikels 18.01 Nummer 11 ES-TRIN,
+
+f) je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN,
 
 9. nach § 3 Absatz 1 der Generaldirektion Wasserstraßen und Schifffahrt die Unterlagen nach Nummer 8 Buchstabe a und f vorgelegt werden,
 
@@ -682,7 +924,25 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 13. die Batterien und Akkumulatoren an Bord nach Artikel 10.11 ES-TRIN aufgestellt sind,
 
-14. die Prüfungen veranlasst werden a)von Seil- und Kettenanlagen nach Anhang II § 3.05 Satz 1 und 2,b)der Takelage nach Anhang II § 7.04 Nummer 2 Satz 1 in Verbindung mit Artikel 20.19 ES-TRIN,c)von Druckbehältern nach Artikel 8.01 ES-TRIN,d)(weggefallen)e)von tragbaren Feuerlöschern nach Artikel 13.03 Nummer 5 ES-TRIN,f)von fest installierten Feuerlöschanlagen nach Artikel 13.04 Nummer 6 ES-TRIN und Artikel 13.05 Nummer 9 Buchstabe b ES-TRIN,g)von Kranen nach Artikel 14.12 Nummer 6 Satz 1 und 3 und Nummer 7 ES-TRIN,h)von Flüssiggasanlagen nach Artikel 17.13 Satz 1 und 2 ES-TRIN, jeweils auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2, undi)von Antriebs- und Hilfssystemen nach Artikel 30.11 Nummer 1 ES-TRIN, von Seil- und Kettenanlagen nach Anhang II § 3.05 Satz 1 und 2, der Takelage nach Anhang II § 7.04 Nummer 2 Satz 1 in Verbindung mit Artikel 20.19 ES-TRIN, von Druckbehältern nach Artikel 8.01 ES-TRIN, (weggefallen) von tragbaren Feuerlöschern nach Artikel 13.03 Nummer 5 ES-TRIN, von fest installierten Feuerlöschanlagen nach Artikel 13.04 Nummer 6 ES-TRIN und Artikel 13.05 Nummer 9 Buchstabe b ES-TRIN, von Kranen nach Artikel 14.12 Nummer 6 Satz 1 und 3 und Nummer 7 ES-TRIN, von Flüssiggasanlagen nach Artikel 17.13 Satz 1 und 2 ES-TRIN, jeweils auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2, und von Antriebs- und Hilfssystemen nach Artikel 30.11 Nummer 1 ES-TRIN,
+14. die Prüfungen veranlasst werden
+
+a) von Seil- und Kettenanlagen nach Anhang II § 3.05 Satz 1 und 2,
+
+b) der Takelage nach Anhang II § 7.04 Nummer 2 Satz 1 in Verbindung mit Artikel 20.19 ES-TRIN,
+
+c) von Druckbehältern nach Artikel 8.01 ES-TRIN,
+
+d) (weggefallen)
+
+e) von tragbaren Feuerlöschern nach Artikel 13.03 Nummer 5 ES-TRIN,
+
+f) von fest installierten Feuerlöschanlagen nach Artikel 13.04 Nummer 6 ES-TRIN und Artikel 13.05 Nummer 9 Buchstabe b ES-TRIN,
+
+g) von Kranen nach Artikel 14.12 Nummer 6 Satz 1 und 3 und Nummer 7 ES-TRIN,
+
+h) von Flüssiggasanlagen nach Artikel 17.13 Satz 1 und 2 ES-TRIN, jeweils auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2, und
+
+i) von Antriebs- und Hilfssystemen nach Artikel 30.11 Nummer 1 ES-TRIN,
 
 15. nach § 3 Absatz 1 der Generaldirektion Wasserstraßen und Schifffahrt die Bescheinigung über die Prüfung der Takelage nach Nummer 14 Buchstabe b vorgelegt wird,
 
@@ -690,7 +950,23 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 17. Flüssiggasanlagen den Bestimmungen des Artikels 17.01 Nummer 2 ES-TRIN, der Artikel 17.02, 17.03 Nummer 1 Satz 1, Nummer 2 Satz 2 ES-TRIN, der Artikel 17.04 bis 17.07 ES-TRIN, des Artikels 17.08 Nummer 1 Satz 1 oder Satz 2, Nummer 2, Nummer 3 Satz 2, Nummer 4 oder Nummer 5 ES-TRIN und der Artikel 17.09 bis 17.12 ES-TRIN entsprechen und die dort genannten Verhaltensregeln für den Gebrauch dieser Einrichtungen eingehalten werden,
 
-18. Rettungsmittela)vorhanden sind nach aa)Artikel 13.08 Nummer 1 und 2 ES-TRIN,bb)Artikel 19.09 Nummer 1 bis 5 ES-TRIN,cc)Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oderdd)Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e undb)geprüft sind nach aa)Artikel 13.08 Nummer 3 ES-TRIN oderbb)Artikel 19.09 Nummer 9 ES-TRIN, vorhanden sind nach aa)Artikel 13.08 Nummer 1 und 2 ES-TRIN,bb)Artikel 19.09 Nummer 1 bis 5 ES-TRIN,cc)Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oderdd)Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e und Artikel 13.08 Nummer 1 und 2 ES-TRIN, Artikel 19.09 Nummer 1 bis 5 ES-TRIN, Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oder Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e und geprüft sind nach aa)Artikel 13.08 Nummer 3 ES-TRIN oderbb)Artikel 19.09 Nummer 9 ES-TRIN, Artikel 13.08 Nummer 3 ES-TRIN oder Artikel 19.09 Nummer 9 ES-TRIN,
+18. Rettungsmittel
+
+a) vorhanden sind nach
+
+aa) Artikel 13.08 Nummer 1 und 2 ES-TRIN,
+
+bb) Artikel 19.09 Nummer 1 bis 5 ES-TRIN,
+
+cc) Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oder
+
+dd) Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e und
+
+b) geprüft sind nach
+
+aa) Artikel 13.08 Nummer 3 ES-TRIN oder
+
+bb) Artikel 19.09 Nummer 9 ES-TRIN,
 
 19. eine Krankentrage nach Artikel 19.09 Nummer 11 ES-TRIN vorhanden ist,
 
@@ -699,6 +975,8 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 21. Seil- und Kettenanlagen auf Fähren den Bestimmungen des Anhangs II § 3.04 entsprechen,
 
 22. im Fall des § 34 Absatz 1 in Verbindung mit Absatz 3 Satz 1 das Bootszeugnis dem zuständigen Wasserstraßen- und Schifffahrtsamt unverzüglich vorgelegt wird.
+
+Abweichend von Satz 1 Nummer 4 kann die Mitteilung bei einer anderen zuständigen Behörde eines Mitgliedstaates der Europäischen Union gemacht und die Fahrtauglichkeitsbescheinigung dort vorgelegt werden.
 
 (2) Der Eigentümer, der Ausrüster oder der Bevollmächtigte des Eigentümers oder Ausrüsters dürfen nicht anordnen oder zulassen, dass
 
@@ -712,13 +990,31 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 (3) Der Eigentümer, der Ausrüster oder der Bevollmächtigte des Eigentümers oder Ausrüsters und der Schiffsführer haben dafür zu sorgen, dass
 
-1. ein Fahrzeug, das entgeltlich oder anderweitig geschäfts- oder erwerbsmäßig Fahrgäste befördert, den technischen Anforderungen nach a)Artikel 19.01 Nummer 2, 3, 4 Satz 1, auch in Verbindung mit Satz 2 ES-TRIN, den Artikeln 19.02, 19.03 Nummer 1 Satz 1, Nummer 2 bis 6, 7 Satz 1, Nummer 8, auch in Verbindung mit Nummer 10, Nummer 9, 11 und 13 ES-TRIN, den Artikeln 19.04, 19.05 Nummer 1 und 2 ES-TRIN, Artikel 19.06 Nummer 1 bis 10, 11 Satz 1, Nummer 12, 13, 14 Satz 1, auch in Verbindung mit Satz 2, Nummer 15 bis 19 ES-TRIN, den Artikeln 19.07, 19.08, 19.09 Nummer 1, 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3, 4, 6, 7, 8 Satz 1, Nummer 9 bis 11 ES-TRIN, Artikel 19.10 Nummer 1 bis 4, Nummer 6 bis 11 ES-TRIN, Artikel 19.11 Nummer 1 Satzteil vor Buchstabe a, Nummer 2 bis 16, 17 Satz 1 ES-TRIN, den Artikeln 19.12 und 19.14, jeweils in Verbindung mit Artikel 19.15 ES-TRIN, entspricht,b)§§ 2.02, 2.03 Nummer 1, 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3, 4, 6 bis 8, §§ 2.05, 2.06 Nummer 1 bis 3, Nummer 3 auch in Verbindung mit Nummer 4, § 2.07 Nummer 1, auch in Verbindung mit Nummer 2 und den §§ 2.08 und 2.09, alle jeweils auch in Verbindung mit § 8.01 Nummer 1 des Anhangs II, entspricht,c)Anhang II §§ 3.02 und 3.04 Nummer 2 und 3, jeweils auch in Verbindung mit Anhang II § 4.01, § 4.02 Nummer 1 und Anhang II § 8.01 Nummer 1, entspricht,d)Anhang II § 5.01 Nummer 1 bis 3, § 5.02 Nummer 1, 2 Satz 2 bis 4, Nummer 3, §§ 5.03 und 5.04 Nummer 1, jeweils auch in Verbindung mit Nummer 2 Satz 1, §§ 5.05 bis 5.07 und 5.08 Nummer 2, alle jeweils auch in Verbindung mit Anhang II § 6.01 und Anhang II § 8.01 Nummer 1, entspricht,e)Anhang II § 7.02 Nummer 1 und 6 und § 7.03 Nummer 1 und 5, jeweils auch in Verbindung mit Anhang II § 8.01 Nummer 1, entspricht,f)Anhang III § 1.02, auch in Verbindung mit Anhang II § 8.01 Nummer 1, entspricht, Artikel 19.01 Nummer 2, 3, 4 Satz 1, auch in Verbindung mit Satz 2 ES-TRIN, den Artikeln 19.02, 19.03 Nummer 1 Satz 1, Nummer 2 bis 6, 7 Satz 1, Nummer 8, auch in Verbindung mit Nummer 10, Nummer 9, 11 und 13 ES-TRIN, den Artikeln 19.04, 19.05 Nummer 1 und 2 ES-TRIN, Artikel 19.06 Nummer 1 bis 10, 11 Satz 1, Nummer 12, 13, 14 Satz 1, auch in Verbindung mit Satz 2, Nummer 15 bis 19 ES-TRIN, den Artikeln 19.07, 19.08, 19.09 Nummer 1, 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3, 4, 6, 7, 8 Satz 1, Nummer 9 bis 11 ES-TRIN, Artikel 19.10 Nummer 1 bis 4, Nummer 6 bis 11 ES-TRIN, Artikel 19.11 Nummer 1 Satzteil vor Buchstabe a, Nummer 2 bis 16, 17 Satz 1 ES-TRIN, den Artikeln 19.12 und 19.14, jeweils in Verbindung mit Artikel 19.15 ES-TRIN, entspricht, §§ 2.02, 2.03 Nummer 1, 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3, 4, 6 bis 8, §§ 2.05, 2.06 Nummer 1 bis 3, Nummer 3 auch in Verbindung mit Nummer 4, § 2.07 Nummer 1, auch in Verbindung mit Nummer 2 und den §§ 2.08 und 2.09, alle jeweils auch in Verbindung mit § 8.01 Nummer 1 des Anhangs II, entspricht, Anhang II §§ 3.02 und 3.04 Nummer 2 und 3, jeweils auch in Verbindung mit Anhang II § 4.01, § 4.02 Nummer 1 und Anhang II § 8.01 Nummer 1, entspricht, Anhang II § 5.01 Nummer 1 bis 3, § 5.02 Nummer 1, 2 Satz 2 bis 4, Nummer 3, §§ 5.03 und 5.04 Nummer 1, jeweils auch in Verbindung mit Nummer 2 Satz 1, §§ 5.05 bis 5.07 und 5.08 Nummer 2, alle jeweils auch in Verbindung mit Anhang II § 6.01 und Anhang II § 8.01 Nummer 1, entspricht, Anhang II § 7.02 Nummer 1 und 6 und § 7.03 Nummer 1 und 5, jeweils auch in Verbindung mit Anhang II § 8.01 Nummer 1, entspricht, Anhang III § 1.02, auch in Verbindung mit Anhang II § 8.01 Nummer 1, entspricht,
+1. ein Fahrzeug, das entgeltlich oder anderweitig geschäfts- oder erwerbsmäßig Fahrgäste befördert, den technischen Anforderungen nach
+
+a) Artikel 19.01 Nummer 2, 3, 4 Satz 1, auch in Verbindung mit Satz 2 ES-TRIN, den Artikeln 19.02, 19.03 Nummer 1 Satz 1, Nummer 2 bis 6, 7 Satz 1, Nummer 8, auch in Verbindung mit Nummer 10, Nummer 9, 11 und 13 ES-TRIN, den Artikeln 19.04, 19.05 Nummer 1 und 2 ES-TRIN, Artikel 19.06 Nummer 1 bis 10, 11 Satz 1, Nummer 12, 13, 14 Satz 1, auch in Verbindung mit Satz 2, Nummer 15 bis 19 ES-TRIN, den Artikeln 19.07, 19.08, 19.09 Nummer 1, 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3, 4, 6, 7, 8 Satz 1, Nummer 9 bis 11 ES-TRIN, Artikel 19.10 Nummer 1 bis 4, Nummer 6 bis 11 ES-TRIN, Artikel 19.11 Nummer 1 Satzteil vor Buchstabe a, Nummer 2 bis 16, 17 Satz 1 ES-TRIN, den Artikeln 19.12 und 19.14, jeweils in Verbindung mit Artikel 19.15 ES-TRIN, entspricht,
+
+b) §§ 2.02, 2.03 Nummer 1, 2 Satz 1, auch in Verbindung mit Satz 2, Nummer 3, 4, 6 bis 8, §§ 2.05, 2.06 Nummer 1 bis 3, Nummer 3 auch in Verbindung mit Nummer 4, § 2.07 Nummer 1, auch in Verbindung mit Nummer 2 und den §§ 2.08 und 2.09, alle jeweils auch in Verbindung mit § 8.01 Nummer 1 des Anhangs II, entspricht,
+
+c) Anhang II §§ 3.02 und 3.04 Nummer 2 und 3, jeweils auch in Verbindung mit Anhang II § 4.01, § 4.02 Nummer 1 und Anhang II § 8.01 Nummer 1, entspricht,
+
+d) Anhang II § 5.01 Nummer 1 bis 3, § 5.02 Nummer 1, 2 Satz 2 bis 4, Nummer 3, §§ 5.03 und 5.04 Nummer 1, jeweils auch in Verbindung mit Nummer 2 Satz 1, §§ 5.05 bis 5.07 und 5.08 Nummer 2, alle jeweils auch in Verbindung mit Anhang II § 6.01 und Anhang II § 8.01 Nummer 1, entspricht,
+
+e) Anhang II § 7.02 Nummer 1 und 6 und § 7.03 Nummer 1 und 5, jeweils auch in Verbindung mit Anhang II § 8.01 Nummer 1, entspricht,
+
+f) Anhang III § 1.02, auch in Verbindung mit Anhang II § 8.01 Nummer 1, entspricht,
 
 2. sich die tragbaren Feuerlöscher an den Stellen befinden, die in Artikel 13.03 Nummer 1 ES-TRIN und Artikel 19.12 Nummer 1 Satz 1 und 2 ES-TRIN vorgeschrieben sind,
 
 3. die Abdeckung der Feuerlöschgeräte nach Artikel 13.03 Nummer 6 ES-TRIN gekennzeichnet ist und die Abdeckung der Auslöseeinrichtungen von fest installierten Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 6 ES-TRIN gekennzeichnet ist,
 
-4. auf einem Fahrgastboot eine Flüssiggasanlage a)nach Anhang II § 7.02 Nummer 5 Satz 1 und § 7.03 Nummer 4 Satz 1 nur dann betrieben wird, wenn das Fahrgastboot über einen elektrischen Antrieb oder einen Antrieb mit Verbrennungsmotoren oder über andere Verbrennungsmotoren verfügt, die mit einem Brennstoff betrieben werden, dessen Flammpunkt über 55 °C liegt,b)nach Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2 dem Kapitel 17 ES-TRIN entspricht,c)nach Anhang II § 7.02 Nummer 5 Satz 3 und § 7.03 Nummer 4 Satz 3 in geschlossenen Räumen mit Warneinrichtungen für gesundheitsgefährdende Konzentrationen von Kohlenmonoxid sowie für explosionsfähige Gas-Luftgemische ausgestattet ist, nach Anhang II § 7.02 Nummer 5 Satz 1 und § 7.03 Nummer 4 Satz 1 nur dann betrieben wird, wenn das Fahrgastboot über einen elektrischen Antrieb oder einen Antrieb mit Verbrennungsmotoren oder über andere Verbrennungsmotoren verfügt, die mit einem Brennstoff betrieben werden, dessen Flammpunkt über 55 °C liegt, nach Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2 dem Kapitel 17 ES-TRIN entspricht, nach Anhang II § 7.02 Nummer 5 Satz 3 und § 7.03 Nummer 4 Satz 3 in geschlossenen Räumen mit Warneinrichtungen für gesundheitsgefährdende Konzentrationen von Kohlenmonoxid sowie für explosionsfähige Gas-Luftgemische ausgestattet ist,
+4. auf einem Fahrgastboot eine Flüssiggasanlage
+
+a) nach Anhang II § 7.02 Nummer 5 Satz 1 und § 7.03 Nummer 4 Satz 1 nur dann betrieben wird, wenn das Fahrgastboot über einen elektrischen Antrieb oder einen Antrieb mit Verbrennungsmotoren oder über andere Verbrennungsmotoren verfügt, die mit einem Brennstoff betrieben werden, dessen Flammpunkt über 55 °C liegt,
+
+b) nach Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2 dem Kapitel 17 ES-TRIN entspricht,
+
+c) nach Anhang II § 7.02 Nummer 5 Satz 3 und § 7.03 Nummer 4 Satz 3 in geschlossenen Räumen mit Warneinrichtungen für gesundheitsgefährdende Konzentrationen von Kohlenmonoxid sowie für explosionsfähige Gas-Luftgemische ausgestattet ist,
 
 5. eine stillgelegte Bordkläranlage erst dann wieder in Betrieb genommen wird, wenn die nach Artikel 18.10 Nummer 5 ES-TRIN vorgeschriebene Sonderprüfung durchgeführt worden ist,
 
@@ -764,15 +1060,83 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 2. die Einrichtungen und Ausrüstungsgegenstände nach Maßgabe der Eintragungen der Fahrtauglichkeitsbescheinigung an Bord vorhanden und in einem ordnungsgemäßen und funktionstüchtigen Zustand sind,
 
-3. das Fahrzeug, die schwimmende Anlage oder der Schwimmkörper nach einer Maßnahme im Sinne a)des § 25 Absatz 1 zu einer Sonderuntersuchung vorgeführt worden ist,b)des Artikels 9.08 Nummer 2 ES-TRIN zu einer Sonderprüfung vorgeführt worden ist,c)des Artikels 18.10 Nummer 1 Satz 3 Buchstabe c ES-TRIN zu einer Sonderprüfung vorgeführt worden ist, des § 25 Absatz 1 zu einer Sonderuntersuchung vorgeführt worden ist, des Artikels 9.08 Nummer 2 ES-TRIN zu einer Sonderprüfung vorgeführt worden ist, des Artikels 18.10 Nummer 1 Satz 3 Buchstabe c ES-TRIN zu einer Sonderprüfung vorgeführt worden ist,
+3. das Fahrzeug, die schwimmende Anlage oder der Schwimmkörper nach einer Maßnahme im Sinne
+
+a) des § 25 Absatz 1 zu einer Sonderuntersuchung vorgeführt worden ist,
+
+b) des Artikels 9.08 Nummer 2 ES-TRIN zu einer Sonderprüfung vorgeführt worden ist,
+
+c) des Artikels 18.10 Nummer 1 Satz 3 Buchstabe c ES-TRIN zu einer Sonderprüfung vorgeführt worden ist,
 
 4. sich das Fahrzeug, die schwimmende Anlage oder der Schwimmkörper in einem Zustand befindet, der den Bau-, Einrichtungs- und Ausrüstungsvorschriften entspricht,
 
 5. er dafür sorgt, dass die nach Artikel 4.03 ES-TRIN angebrachten Einsenkungsmarken deutlich sichtbar sind,
 
-6. folgende Einrichtungen und Ausrüstungsgegenstände an Bord vorhanden und funktionsfähig sind: a)die Steuereinrichtungen nach den Artikeln 6.01 bis 6.08 ES-TRIN,b)die Bedienungs-, Anzeige- und Überwachungseinrichtungen für aa)das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN,bb)das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN,cc)(weggefallen)dd)die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN,ee)die elektrischen Schiffsantriebe nach den Artikeln 11.05 und 11.07 Nummer 3 ES-TRIN,ff)die Brandmeldeanlagen nach Artikel 13.05 Nummer 3 ES-TRIN undgg)die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN,c)die Sprechverbindungen nach Artikel 7.08 Satz 1 bis 3 ES-TRIN,d)die Alarm- und Warnanlagen, Alarmsysteme und -auslöser für aa)die Alarmanlage nach Artikel 7.09 ES-TRIN,bb)(weggefallen)cc)(weggefallen)dd)die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN,ee)die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN,ff)die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN,e)die Lenzeinrichtungen nach Artikel 8.08 Nummer 1 bis 6 und 8 bis 11 ES-TRIN und Artikel 19.08 Nummer 5 ES-TRIN,f)die Einrichtungen zum Sammeln von Altöl nach Artikel 8.09 Nummer 2 Satz 1 ES-TRIN,g)die automatisierten externen Defibrillatoren nach Artikel 19.08 Nummer 10 ES-TRIN,h)die zusätzliche Sicherheitsausrüstung für Kabinenschiffe nach Artikel 19.12 Nummer 10 ES-TRIN,i)die Abwassersammeltanks oder Bordkläranlagen nach Artikel 19.14 Nummer 1 ES-TRIN,j)die Ausrüstung nach Anhang II § 7.02 Nummer 7 Buchstabe a, b und d bis f, § 7.03 Nummer 6 Buchstabe a bis c und § 7.04 Nummer 4,k)die zusätzlichen Ausrüstungsgegenstände für die Fahrt auf den Wasserstraßen der Zonen 1 und 2 nach Anhang III §§ 6.01 und 6.02 Nummer 1, 2, 3 und 4 Satz 1, §§ 6.03 bis 6.06 und § 10.07, Anhang III § 6.02 Nummer 1, 2, 3 und 4 Satz 1 auch in Verbindung mit Anhang II § 7.02 Nummer 7 Buchstabe c, die Steuereinrichtungen nach den Artikeln 6.01 bis 6.08 ES-TRIN, die Bedienungs-, Anzeige- und Überwachungseinrichtungen für aa)das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN,bb)das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN,cc)(weggefallen)dd)die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN,ee)die elektrischen Schiffsantriebe nach den Artikeln 11.05 und 11.07 Nummer 3 ES-TRIN,ff)die Brandmeldeanlagen nach Artikel 13.05 Nummer 3 ES-TRIN undgg)die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN, das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN, das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN, (weggefallen) die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN, die elektrischen Schiffsantriebe nach den Artikeln 11.05 und 11.07 Nummer 3 ES-TRIN, die Brandmeldeanlagen nach Artikel 13.05 Nummer 3 ES-TRIN und die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN, die Sprechverbindungen nach Artikel 7.08 Satz 1 bis 3 ES-TRIN, die Alarm- und Warnanlagen, Alarmsysteme und -auslöser für aa)die Alarmanlage nach Artikel 7.09 ES-TRIN,bb)(weggefallen)cc)(weggefallen)dd)die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN,ee)die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN,ff)die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN, die Alarmanlage nach Artikel 7.09 ES-TRIN, (weggefallen) (weggefallen) die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN, die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN, die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN, die Lenzeinrichtungen nach Artikel 8.08 Nummer 1 bis 6 und 8 bis 11 ES-TRIN und Artikel 19.08 Nummer 5 ES-TRIN, die Einrichtungen zum Sammeln von Altöl nach Artikel 8.09 Nummer 2 Satz 1 ES-TRIN, die automatisierten externen Defibrillatoren nach Artikel 19.08 Nummer 10 ES-TRIN, die zusätzliche Sicherheitsausrüstung für Kabinenschiffe nach Artikel 19.12 Nummer 10 ES-TRIN, die Abwassersammeltanks oder Bordkläranlagen nach Artikel 19.14 Nummer 1 ES-TRIN, die Ausrüstung nach Anhang II § 7.02 Nummer 7 Buchstabe a, b und d bis f, § 7.03 Nummer 6 Buchstabe a bis c und § 7.04 Nummer 4, die zusätzlichen Ausrüstungsgegenstände für die Fahrt auf den Wasserstraßen der Zonen 1 und 2 nach Anhang III §§ 6.01 und 6.02 Nummer 1, 2, 3 und 4 Satz 1, §§ 6.03 bis 6.06 und § 10.07, Anhang III § 6.02 Nummer 1, 2, 3 und 4 Satz 1 auch in Verbindung mit Anhang II § 7.02 Nummer 7 Buchstabe c,
+6. folgende Einrichtungen und Ausrüstungsgegenstände an Bord vorhanden und funktionsfähig sind:
 
-7. sich die folgenden Unterlagen an Bord befinden: a)die Reffvorschrift nach Anhang II § 7.04 Nummer 3,b)(weggefallen)c)die genannten Unterlagen für elektrische Geräte und Anlagen nach Artikel 10.01 Nummer 2 Satz 1 ES-TRIN,d)(weggefallen)e)die Bedienungsanleitung des Krans nach Artikel 14.12 Nummer 9 ES-TRIN,f)das Betriebsführungshandbuch nach Artikel 18.01 Nummer 6 ES-TRIN mit einem Nachweis über die letzte Wartung im Sinne des Artikels 18.01 Nummer 11 ES-TRIN oderg)je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN, die Reffvorschrift nach Anhang II § 7.04 Nummer 3, (weggefallen) die genannten Unterlagen für elektrische Geräte und Anlagen nach Artikel 10.01 Nummer 2 Satz 1 ES-TRIN, (weggefallen) die Bedienungsanleitung des Krans nach Artikel 14.12 Nummer 9 ES-TRIN, das Betriebsführungshandbuch nach Artikel 18.01 Nummer 6 ES-TRIN mit einem Nachweis über die letzte Wartung im Sinne des Artikels 18.01 Nummer 11 ES-TRIN oder je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN,
+a) die Steuereinrichtungen nach den Artikeln 6.01 bis 6.08 ES-TRIN,
+
+b) die Bedienungs-, Anzeige- und Überwachungseinrichtungen für
+
+aa) das Steuerhaus entsprechend der allgemeinen Anforderungen nach Artikel 7.03 ES-TRIN,
+
+bb) das Steuerhaus entsprechend der besonderen Anforderungen nach Artikel 7.04 ES-TRIN,
+
+cc) (weggefallen)
+
+dd) die Signalleuchten nach Artikel 10.17 Nummer 3 und 4 Satz 2 und 3 ES-TRIN,
+
+ee) die elektrischen Schiffsantriebe nach den Artikeln 11.05 und 11.07 Nummer 3 ES-TRIN,
+
+ff) die Brandmeldeanlagen nach Artikel 13.05 Nummer 3 ES-TRIN und
+
+gg) die Auslöseeinrichtung von Feuerlöschanlagen nach Artikel 13.05 Nummer 5 Buchstabe c Satz 1 ES-TRIN,
+
+c) die Sprechverbindungen nach Artikel 7.08 Satz 1 bis 3 ES-TRIN,
+
+d) die Alarm- und Warnanlagen, Alarmsysteme und -auslöser für
+
+aa) die Alarmanlage nach Artikel 7.09 ES-TRIN,
+
+bb) (weggefallen)
+
+cc) (weggefallen)
+
+dd) die Warnanlagen von Feuerlöschanlagen nach Artikel 13.05 Nummer 6 Buchstabe a ES-TRIN,
+
+ee) die Alarmsysteme nach Artikel 19.08 Nummer 3 ES-TRIN,
+
+ff) die Niveaualarme nach Artikel 19.08 Nummer 4 ES-TRIN,
+
+e) die Lenzeinrichtungen nach Artikel 8.08 Nummer 1 bis 6 und 8 bis 11 ES-TRIN und Artikel 19.08 Nummer 5 ES-TRIN,
+
+f) die Einrichtungen zum Sammeln von Altöl nach Artikel 8.09 Nummer 2 Satz 1 ES-TRIN,
+
+g) die automatisierten externen Defibrillatoren nach Artikel 19.08 Nummer 10 ES-TRIN,
+
+h) die zusätzliche Sicherheitsausrüstung für Kabinenschiffe nach Artikel 19.12 Nummer 10 ES-TRIN,
+
+i) die Abwassersammeltanks oder Bordkläranlagen nach Artikel 19.14 Nummer 1 ES-TRIN,
+
+j) die Ausrüstung nach Anhang II § 7.02 Nummer 7 Buchstabe a, b und d bis f, § 7.03 Nummer 6 Buchstabe a bis c und § 7.04 Nummer 4,
+
+k) die zusätzlichen Ausrüstungsgegenstände für die Fahrt auf den Wasserstraßen der Zonen 1 und 2 nach Anhang III §§ 6.01 und 6.02 Nummer 1, 2, 3 und 4 Satz 1, §§ 6.03 bis 6.06 und § 10.07, Anhang III § 6.02 Nummer 1, 2, 3 und 4 Satz 1 auch in Verbindung mit Anhang II § 7.02 Nummer 7 Buchstabe c,
+
+7. sich die folgenden Unterlagen an Bord befinden:
+
+a) die Reffvorschrift nach Anhang II § 7.04 Nummer 3,
+
+b) (weggefallen)
+
+c) die genannten Unterlagen für elektrische Geräte und Anlagen nach Artikel 10.01 Nummer 2 Satz 1 ES-TRIN,
+
+d) (weggefallen)
+
+e) die Bedienungsanleitung des Krans nach Artikel 14.12 Nummer 9 ES-TRIN,
+
+f) das Betriebsführungshandbuch nach Artikel 18.01 Nummer 6 ES-TRIN mit einem Nachweis über die letzte Wartung im Sinne des Artikels 18.01 Nummer 11 ES-TRIN oder
+
+g) je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN,
 
 8. die Kennzeichen, die nach Artikel 32 der Verordnung (EU) 2016/1628 oder die nach Artikel 30.06 ES-TRIN oder die nach Artikel 18.05 Nummer 1 ES-TRIN vorgeschrieben sind, an den dort genannten Einheiten angebracht sind,
 
@@ -780,13 +1144,39 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 10. die Batterien und Akkumulatoren an Bord nach den Bestimmungen des Artikels 10.11 ES-TRIN aufgestellt sind,
 
-11. eine aktuelle Prüfbescheinigung vorliegt für a)Seil- und Kettenanlagen nach Anhang II § 3.05 Satz 2,b)die Takelage nach Anhang II § 7.04 Nummer 2 Satz 2 oder Artikel 20.19 Nummer 3 ES-TRIN,c)Druckbehälter nach Artikel 8.01 ES-TRIN,d)(weggefallen)e)tragbare Feuerlöscher nach Artikel 13.03 Nummer 5 Satz 2 ES-TRIN,f)fest installierte Feuerlöschanlagen nach Artikel 13.04 Nummer 8 ES-TRIN und Artikel 13.05 Nummer 9 Buchstabe e ES-TRIN,g)Krane nach Artikel 14.12 Nummer 6 Satz 4 und Nummer 7 Satz 3 ES-TRIN,h)Flüssiggasanlagen nach Artikel 17.13 Satz 2 ES-TRIN, auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2,i)Antriebs- und Hilfssysteme nach Artikel 30.11 Nummer 4 ES-TRIN, Seil- und Kettenanlagen nach Anhang II § 3.05 Satz 2, die Takelage nach Anhang II § 7.04 Nummer 2 Satz 2 oder Artikel 20.19 Nummer 3 ES-TRIN, Druckbehälter nach Artikel 8.01 ES-TRIN, (weggefallen) tragbare Feuerlöscher nach Artikel 13.03 Nummer 5 Satz 2 ES-TRIN, fest installierte Feuerlöschanlagen nach Artikel 13.04 Nummer 8 ES-TRIN und Artikel 13.05 Nummer 9 Buchstabe e ES-TRIN, Krane nach Artikel 14.12 Nummer 6 Satz 4 und Nummer 7 Satz 3 ES-TRIN, Flüssiggasanlagen nach Artikel 17.13 Satz 2 ES-TRIN, auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2, Antriebs- und Hilfssysteme nach Artikel 30.11 Nummer 4 ES-TRIN,
+11. eine aktuelle Prüfbescheinigung vorliegt für
+
+a) Seil- und Kettenanlagen nach Anhang II § 3.05 Satz 2,
+
+b) die Takelage nach Anhang II § 7.04 Nummer 2 Satz 2 oder Artikel 20.19 Nummer 3 ES-TRIN,
+
+c) Druckbehälter nach Artikel 8.01 ES-TRIN,
+
+d) (weggefallen)
+
+e) tragbare Feuerlöscher nach Artikel 13.03 Nummer 5 Satz 2 ES-TRIN,
+
+f) fest installierte Feuerlöschanlagen nach Artikel 13.04 Nummer 8 ES-TRIN und Artikel 13.05 Nummer 9 Buchstabe e ES-TRIN,
+
+g) Krane nach Artikel 14.12 Nummer 6 Satz 4 und Nummer 7 Satz 3 ES-TRIN,
+
+h) Flüssiggasanlagen nach Artikel 17.13 Satz 2 ES-TRIN, auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2,
+
+i) Antriebs- und Hilfssysteme nach Artikel 30.11 Nummer 4 ES-TRIN,
 
 12. die Heiz-, Koch- und Kühleinrichtungen den Bestimmungen des Artikels 16.01 Nummer 2 bis 5 ES-TRIN und der Artikel 16.02 bis 16.07 entsprechen, und wenn er dafür sorgt, dass die dort genannten Verhaltensregeln für den Gebrauch dieser Einrichtungen eingehalten werden,
 
 13. die Flüssiggasanlagen den Bestimmungen des Artikels 17.01 Nummer 2 ES-TRIN, der Artikel 17.02 und 17.03 Nummer 1 Satz 1, Nummer 2 Satz 2, der Artikel 17.04 bis 17.07, des Artikels 17.08 Nummer 1 Satz 1 oder Satz 2, Nummer 2, Nummer 3 Satz 2, Nummer 4 oder Nummer 5 ES-TRIN und der Artikel 17.09 bis 17.12 ES-TRIN entsprechen, und wenn er dafür sorgt, dass die dort genannten Verhaltensregeln für den Gebrauch dieser Einrichtungen eingehalten werden,
 
-14. Rettungsmittel vorhanden sind nach a)Artikel 13.08 Nummer 1 und 2,b)Artikel 19.09 Nummer 1 bis 5 und 11 ES-TRIN,c)Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oderd)Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e, Artikel 13.08 Nummer 1 und 2, Artikel 19.09 Nummer 1 bis 5 und 11 ES-TRIN, Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oder Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e,
+14. Rettungsmittel vorhanden sind nach
+
+a) Artikel 13.08 Nummer 1 und 2,
+
+b) Artikel 19.09 Nummer 1 bis 5 und 11 ES-TRIN,
+
+c) Anhang II § 5.06 Nummer 1 und 2 Satz 1, § 7.02 Nummer 7 Buchstabe g und § 7.03 Nummer 6 Buchstabe d oder
+
+d) Anhang III §§ 6.05, 10.07 Nummer 1 Buchstabe d und e,
 
 15. sich die Bescheinigung nach Artikel 17.15 Nummer 1 ES-TRIN, auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2, an Bord befindet,
 
@@ -796,11 +1186,23 @@ Ein Fahrzeug, auf dem entgeltlich oder anderweitig geschäfts- oder erwerbsmäß
 
 (5) Der Schiffsführer
 
-1. hat den zur Kontrolle befugten Personen auf Verlangen folgende Unterlagen auszuhändigen: a)die Bescheinigung für Druckbehälter nach Artikel 8.01 Nummer 2 Satz 4 ES-TRIN,b)(weggefallen)c)die genannten Unterlagen für elektrische Geräte und Anlagen nach Artikel 10.01 Nummer 2 Satz 1 ES-TRIN,d)(weggefallen)e)die Bedienungsanleitung des Krans nach Artikel 14.12 Nummer 9 ES-TRIN oderf)je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN, die Bescheinigung für Druckbehälter nach Artikel 8.01 Nummer 2 Satz 4 ES-TRIN, (weggefallen) die genannten Unterlagen für elektrische Geräte und Anlagen nach Artikel 10.01 Nummer 2 Satz 1 ES-TRIN, (weggefallen) die Bedienungsanleitung des Krans nach Artikel 14.12 Nummer 9 ES-TRIN oder je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN,
+1. hat den zur Kontrolle befugten Personen auf Verlangen folgende Unterlagen auszuhändigen:
+
+a) die Bescheinigung für Druckbehälter nach Artikel 8.01 Nummer 2 Satz 4 ES-TRIN,
+
+b) (weggefallen)
+
+c) die genannten Unterlagen für elektrische Geräte und Anlagen nach Artikel 10.01 Nummer 2 Satz 1 ES-TRIN,
+
+d) (weggefallen)
+
+e) die Bedienungsanleitung des Krans nach Artikel 14.12 Nummer 9 ES-TRIN oder
+
+f) je eine Kopie der Unterlagen nach Artikel 30.03 Nummer 3 ES-TRIN,
 
 2. hat die nach Absatz 1 Satz 1 Nummer 15 ausgestellten Prüfbescheinigungen oder Abnahmeberichte als Nachweise an Bord mitzuführen,
 
-3. hat dafür zu sorgen, dass tragbare Feuerlöscher mit CO2 als Löschmittel nach Artikel 13.03 Nummer 4 ES-TRIN nur zum Löschen von Bränden in Küchen und elektrischen Einrichtungen verwendet werden,
+3. hat dafür zu sorgen, dass tragbare Feuerlöscher mit CO₂ als Löschmittel nach Artikel 13.03 Nummer 4 ES-TRIN nur zum Löschen von Bränden in Küchen und elektrischen Einrichtungen verwendet werden,
 
 4. hat dafür zu sorgen, dass auf dem Fahrzeug eine Flüssiggasanlage nach Artikel 17.01 Nummer 2 ES-TRIN, auch in Verbindung mit Anhang II § 7.02 Nummer 5 Satz 2 und § 7.03 Nummer 4 Satz 2, nur mit handelsüblichem Propan betrieben wird,
 
@@ -960,6 +1362,8 @@ Ordnungswidrig im Sinne des § 7 Absatz 1 des Binnenschifffahrtsaufgabengesetzes
 
 4. das segelnde Fahrgastschiff den Vorschriften des Kapitels 20 ES-TRIN entspricht.
 
+Die Untersuchung wird bei Ablauf der geltenden Fahrtauglichkeitsbescheinigung und in jedem Fall spätestens bis zum 30. Dezember 2018 durchgeführt.
+
 (3) Entspricht das Fahrzeug nicht den Anforderungen des ES-TRIN und ist die Untersuchungskommission der Ansicht, dass diese Unzulänglichkeiten keine offenkundige Gefahr darstellen, so kann das Fahrzeug seinen Betrieb so lange fortsetzen, bis die als unzulänglich ausgewiesenen Bauteile oder Bereiche des Fahrzeugs entsprechend den Anforderungen dieser Verordnung ersetzt oder geändert worden sind. Die festgestellten Unzulänglichkeiten sind in der Fahrtauglichkeitsbescheinigung zu vermerken.
 
 (4) Eine offenkundige Gefahr gilt insbesondere dann als gegeben, wenn Vorschriften hinsichtlich der Festigkeit des Baus, der Fahr- oder Manövriereigenschaften oder besonderer Merkmale des Fahrzeugs berührt sind. Zulässige Abweichungen sind nicht als Unzulänglichkeiten, die eine offenkundige Gefahr darstellen, festzuhalten. Keine offenkundige Gefahr gilt als gegeben, wenn das Fahrzeug zum Zeitpunkt der letzten Untersuchung den Bestimmungen der Binnenschiffs-Untersuchungsordnung in der Fassung vom 30. Dezember 2008 entsprochen hat.
@@ -979,6 +1383,8 @@ Fahrtauglichkeitsbescheinigungen und andere Bescheinigungen, die in den Anwendun
 1. nach der Binnenschiffsuntersuchungsordnung in der bis zum 6. Oktober 2018 geltenden Fassung von der Generaldirektion Wasserstraßen und Schifffahrt oder
 
 2. aufgrund der Anforderungen eines die Richtlinie 2006/87/EG der Europäischen Union umsetzenden Rechtsaktes eines anderen Mitgliedstaates der Europäischen Union in der bis zum 6. Oktober 2018 geltenden Fassung von dessen zuständiger Behörde
+
+erteilt worden sind, bleiben bis zu ihrem Ablauf gültig.
 
 ### § 39 — Normen
 
@@ -1006,22 +1412,54 @@ Diese Verordnung einschließlich ihrer Anhänge wird im Abstand von zwei Jahren 
 
 (2) Die Gültigkeit der Anordnungen nach Absatz 1 darf höchstens drei Jahre betragen. Abweichungen für Fahrzeuge, für die die Mitgliedstaaten aufgrund der Richtlinie (EU) 2016/1629 keine abweichenden Regelungen treffen können, sind nicht zulässig.
 
-### Anhang I — (zu § 1 Absatz 1 und § 2 Absatz 1 Nummer 1)
+### Anhang I — (zu § 1 Absatz 1 und § 2 Absatz 1 Nummer 1) Liste der in die geografischen Zonen 1, 2, 3 und 4 eingeteilten Wasserstraßen der Bundesrepublik Deutschland
 
-### Anhang II — (zu § 1 Absatz 2 Nummer 1, § 6 Absatz 8 und § 31 Satz 1)
+(Fundstelle: BGBl. I 2018, 1419 - 1421; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-### Anhang III — (zu § 1 Absatz 2 Nummer 1 und § 6 Absatz 3)
+(Text siehe: BinSchUO2018Anh I)
 
-### Anhang IV — (zu § 1 Absatz 2 Nummer 1 und § 6 Absatz 4 und 9)
+### Anhang II — (zu § 1 Absatz 2 Nummer 1, § 6 Absatz 8 und § 31 Satz 1) Nationale Sonderbestimmungen
 
-### Anhang V — (zu § 1 Absatz 2 Nummer 1, § 7 Absatz 1 Nummer 9 und 10 und § 9 Absatz 1)
+(Fundstelle: BGBl. I 2018, 1422 - 1458; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Text siehe: BinSchUO2018Anh II)
+
+### Anhang III — (zu § 1 Absatz 2 Nummer 1 und § 6 Absatz 3) Zusätzliche technische Vorschriften für Fahrzeuge auf Binnenwasserstraßen der Zonen 1 und 2
+
+(Fundstelle: BGBl. I 2018, 1459 - 1471; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Text siehe: BinSchUO2018Anh III)
+
+### Anhang IV — (zu § 1 Absatz 2 Nummer 1 und § 6 Absatz 4 und 9) Eingeschränkte technische Vorschriften für Fahrzeuge auf Binnenwasserstraßen der Zonen 3 außerhalb des Rheins und 4
+
+(Fundstelle: BGBl. I 2018, 1472 - 1474)
+
+(Text siehe: BinSchUO2018Anh IV)
+
+### Anhang V — (zu § 1 Absatz 2 Nummer 1, § 7 Absatz 1 Nummer 9 und 10 und § 9 Absatz 1) Nationale Muster
+
+(Fundstelle: BGBl. I 2018, 1475 - 1502; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Text siehe: BinSchUO2018Anh V)
 
 ### Anhang VI — (weggefallen)
 
-### Anhang VII — (zu § 1 Absatz 2 Nummer 1 und § 28 Absatz 5)
+(Fundstelle: BGBl. I 2018, 1503 - 1519)
+
+(Text siehe: BinSchUO2018Anh VI)
+
+### Anhang VII — (zu § 1 Absatz 2 Nummer 1 und § 28 Absatz 5) Gleichwertige Typgenehmigungen und Vorschriften zum Einbau und zur Funktionsprüfung sowie Konformitätserklärungen
+
+(Fundstelle: BGBl. I 2018, 1520)
+
+(Text siehe: BinSchUO2018Anh VII)
 
 ### Anhang VIII — (weggefallen)
 
 (Text siehe: BinSchUO2018Anh VIII)
 
-### Anhang IX — (zu § 33 Absatz 2 Satz 1, § 34 Absatz 2 und Anhang II § 7.01 Nummer 4)
+### Anhang IX — (zu § 33 Absatz 2 Satz 1, § 34 Absatz 2 und Anhang II § 7.01 Nummer 4) Für die Beförderung von mehr als 12 bis zu höchstens 35 Fahrgästen durch Fahrgastboote zugelassene Fahrtgebiete
+
+(Fundstelle: BGBl. I 2018, 1552 - 1553; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Text siehe: BinSchUO2018Anh IX)

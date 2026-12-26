@@ -54,6 +54,8 @@ Die Vorausleistungen können erhoben werden, wenn notwendiger Aufwand entstanden
 
 2. nach Ermittlung des gesamten notwendigen Aufwandes des abgelaufenen Kalenderjahres nach Absatz 2 Satz 3 in voller Höhe.
 
+Bei der Erhebung nach Satz 1 Nr. 2 ist die Zahlung nach Satz 1 Nr. 1 anzurechnen, eine zu viel entrichtete Zahlung wird dem Vorausleistungspflichtigen unverzinst erstattet.
+
 ### § 5 — Vorausleistungsbescheid
 
 (1) Die Vorausleistungen werden durch Bescheid erhoben. Gegen Verwaltungsakte nach dieser Vorschrift findet ein Vorverfahren statt. Über den Widerspruch entscheidet das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.
@@ -66,9 +68,21 @@ Die Vorausleistungen können erhoben werden, wenn notwendiger Aufwand entstanden
 
 (1) Der notwendige Aufwand wird wie folgt verteilt:
 
-1. für ein Endlager für radioaktive Abfälle mit vernachlässigbarer Wärmeentwicklunga)zu 64,4 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Spaltung von Kernbrennstoffen mit einer elektrischen Leistung von mehr als 200 Megawatt erteilt worden ist,b)zu 6 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Aufarbeitung bestrahlter Brennelemente mit einer Leistung bis zu 50 Jahrestonnen erteilt worden ist,c)zu 29,6 Prozent auf diejenigen Vorausleistungspflichtigen, denen sonst eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes oder eine Genehmigung nach § 6 oder § 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes erteilt worden ist, zu 64,4 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Spaltung von Kernbrennstoffen mit einer elektrischen Leistung von mehr als 200 Megawatt erteilt worden ist, zu 6 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Aufarbeitung bestrahlter Brennelemente mit einer Leistung bis zu 50 Jahrestonnen erteilt worden ist, zu 29,6 Prozent auf diejenigen Vorausleistungspflichtigen, denen sonst eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes oder eine Genehmigung nach § 6 oder § 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes erteilt worden ist,
+1. für ein Endlager für radioaktive Abfälle mit vernachlässigbarer Wärmeentwicklung
 
-2. für ein Endlager für alle Arten radioaktiver Abfällea)zu 96,5 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Spaltung von Kernbrennstoffen mit einer elektrischen Leistung von mehr als 200 Megawatt erteilt worden ist,b)zu 0,7 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Aufarbeitung bestrahlter Brennelemente mit einer Leistung bis zu 50 Jahrestonnen erteilt worden ist,c)zu 2,8 Prozent auf diejenigen Vorausleistungspflichtigen, denen sonst eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes oder eine Genehmigung nach § 6 oder § 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes erteilt worden ist. zu 96,5 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Spaltung von Kernbrennstoffen mit einer elektrischen Leistung von mehr als 200 Megawatt erteilt worden ist, zu 0,7 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Aufarbeitung bestrahlter Brennelemente mit einer Leistung bis zu 50 Jahrestonnen erteilt worden ist, zu 2,8 Prozent auf diejenigen Vorausleistungspflichtigen, denen sonst eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes oder eine Genehmigung nach § 6 oder § 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes erteilt worden ist.
+a) zu 64,4 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Spaltung von Kernbrennstoffen mit einer elektrischen Leistung von mehr als 200 Megawatt erteilt worden ist,
+
+b) zu 6 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Aufarbeitung bestrahlter Brennelemente mit einer Leistung bis zu 50 Jahrestonnen erteilt worden ist,
+
+c) zu 29,6 Prozent auf diejenigen Vorausleistungspflichtigen, denen sonst eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes oder eine Genehmigung nach § 6 oder § 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes erteilt worden ist,
+
+2. für ein Endlager für alle Arten radioaktiver Abfälle
+
+a) zu 96,5 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Spaltung von Kernbrennstoffen mit einer elektrischen Leistung von mehr als 200 Megawatt erteilt worden ist,
+
+b) zu 0,7 Prozent auf diejenigen Vorausleistungspflichtigen, denen eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes für eine Anlage zur Aufarbeitung bestrahlter Brennelemente mit einer Leistung bis zu 50 Jahrestonnen erteilt worden ist,
+
+c) zu 2,8 Prozent auf diejenigen Vorausleistungspflichtigen, denen sonst eine Genehmigung nach § 7 Abs. 1 oder Abs. 3 des Atomgesetzes oder eine Genehmigung nach § 6 oder § 9 des Atomgesetzes oder nach § 12 Absatz 1 Nummer 3 des Strahlenschutzgesetzes erteilt worden ist.
 
 (2) Vor der Verteilung nach Absatz 1 wird von dem notwendigen Aufwand die Summe der in dem betreffenden Jahr von den Landessammelstellen für die Endlagerung erhobenen und an das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit abgeführten Kosten und Entgelte, soweit sie zur Deckung des Aufwandes nach § 3 bestimmt sind, abgezogen.
 
@@ -96,8 +110,7 @@ Die Vorausleistungen können erhoben werden, wenn notwendiger Aufwand entstanden
 
 Die nach dieser Verordnung erhobenen Vorausleistungen werden auf Beiträge und Vorausleistungen, die im Rahmen einer abschließenden Regelung nach § 21b des Atomgesetzes erhoben werden, angerechnet. Dabei werden die Vorausleistungen bis zum Bemessungszeitraum 2001 mit 3 Prozent über dem Diskontsatz der Deutschen Bundesbank verzinst. Die Vorausleistungen ab dem Bemessungszeitraum 2002 werden mit 3 Prozent über dem Basiszins nach § 247 des Bürgerlichen Gesetzbuchs verzinst. Dabei wird der Zins jährlich bis zum Bemessungszeitraum 2002 nachträglich dem zu verzinsenden Betrag hinzugerechnet. Der sich ergebende Gesamtbetrag aus Zins und Zinseszins bis zum Bemessungszeitraum 2002 sowie die anfallenden Zinsen ab dem Bemessungszeitraum 2003 werden neben dem in § 3 aufgeführten notwendigen Aufwand als weiterer notwendiger Aufwand in die Beitragsberechnung einbezogen.
 
-### § 10 — Vorausleistungen für vor Inkrafttreten der Verordnung
-entstandenen Aufwand
+### § 10 — Vorausleistungen für vor Inkrafttreten der Verordnung entstandenen Aufwand
 
 Vorausleistungen werden erhoben für den ab 1. Januar 1977 entstandenen notwendigen Aufwand. Der gesamte Aufwand für den vor Inkrafttreten dieser Verordnung liegenden Zeitraum wird nach § 4 ermittelt und zu zwei Dritteln nach Inkrafttreten dieser Verordnung erhoben. Ein Drittel dieses Aufwandes wird bei der erstmaligen Erhebung von Vorausleistungen für den Aufwand, der nach Inkrafttreten dieser Verordnung entstanden ist, miterhoben.
 

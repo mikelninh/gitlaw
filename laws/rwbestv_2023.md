@@ -19,6 +19,8 @@ Auf Grund
 
 – des § 95 Absatz 1 Satz 2 des Siebten Buches Sozialgesetzbuch sowie des § 1153 Satz 3 der Reichsversicherungsordnung in der durch § 215 Absatz 5 Satz 1 des Siebten Buches Sozialgesetzbuch bestimmten Fassung, diese jeweils in Verbindung mit § 215 Absatz 5 des Siebten Buches Sozialgesetzbuch, der zuletzt durch Artikel 5 Nummer 6 des Gesetzes vom 21. März 2001 (BGBl. I S. 403) geändert worden ist,
 
+verordnet die Bundesregierung:
+
 ### § 1 — Aktueller Rentenwert und aktueller Rentenwert (Ost) in der gesetzlichen Rentenversicherung
 
 (1) Der aktuelle Rentenwert beträgt ab dem 1. Juli 2023 37,60 Euro.

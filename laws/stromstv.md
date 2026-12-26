@@ -12,6 +12,67 @@ Auf Grund des § 11 Nr. 1 bis 6 und 11 bis 14 des Stromsteuergesetzes vom 24. M�
 
 ### Inhaltsübersicht
 
+| Allgemeines |  |
+| --- | --- |
+| § 1 | Zuständiges Hauptzollamt |
+| Zu § 2 des Gesetzes |  |
+| § 1a | Versorger |
+| § 1b | (weggefallen) |
+| § 1c | Elektromobilität |
+| Zu § 2a des Gesetzes |  |
+| § 1d | Verfahren bei offenen Rückforderungsanordnungen |
+| § 1e | Verfahren bei Unternehmen in Schwierigkeiten |
+| Zu § 4 des Gesetzes |  |
+| § 2 | Antrag auf Erlaubnis |
+| § 3 | Erteilung, Überprüfung und Erlöschen der Erlaubnis |
+| § 4 | Pflichten des Versorgers, Eigenerzeugers oder erlaubnispflichtigen Letztverbrauchers |
+| (weggefallen) |  |
+| § 4a | (weggefallen) |
+| Zu § 8 des Gesetzes |  |
+| § 5 | Anmeldung der Steuer und Überprüfung |
+| § 6 | Vorauszahlungen |
+| § 7 | Mengenermittlung |
+| Zu § 9 des Gesetzes |  |
+| § 8 | Antrag auf Erteilung einer Erlaubnis zur steuerbegünstigten Entnahme |
+| § 9 | Erteilung, Überprüfung und Erlöschen der Erlaubnis |
+| § 10 | Allgemeine Erlaubnis |
+| § 11 | Pflichten des Erlaubnisinhabers |
+| § 11a | Zeitgleichheit, Mengenermittlung |
+| § 12 | Strom zur Stromerzeugung |
+| § 12a | Steuerentlastung für Strom zur Stromerzeugung |
+| § 12b | Anlagenbegriff und räumlicher Zusammenhang |
+| § 12c | Steuerentlastung für Strom aus Windkraft, Sonnenenergie, Erdwärme oder Wasserkraft |
+| § 12d | Steuerentlastung für Strom aus hocheffizienten KWK-Anlagen |
+| § 13 | Verkehr mit Oberleitungsomnibussen oder Schienenbahnen |
+| § 13a | Differenzversteuerung |
+| § 14 | Wasserfahrzeuge und Schifffahrt |
+| § 14a | Steuerentlastung für die Landstromversorgung |
+| Zu § 2 Nummer 3 bis 6 und den §§ 9a und 9b des Gesetzes |  |
+| § 15 | Zuordnung von Unternehmen |
+| § 16 | (weggefallen) |
+| § 17 | (weggefallen) |
+| Zu § 9a des Gesetzes |  |
+| § 17a | Steuerentlastung für bestimmte Prozesse und Verfahren |
+| Zu § 9b des Gesetzes |  |
+| § 17b | Steuerentlastung für Unternehmen |
+| § 17c | Verwendung von Nutzenergie durch andere Unternehmen |
+| Zu § 9c des Gesetzes |  |
+| § 17d | Steuerentlastung für den Öffentlichen Personennahverkehr, Allgemeines |
+| § 17e | Steuerentlastung für den Öffentlichen Personennahverkehr, Nachweise |
+| Zu § 9d des Gesetzes |  |
+| § 17f | Steuerentlastung für ausländische Streitkräfte und Hauptquartiere (NATO) |
+| Zu § 9e des Gesetzes |  |
+| § 17g | Steuerentlastung im Zusammenhang mit der Gemeinsamen Sicherheits- und Verteidigungspolitik (GSVP) |
+| Zu § 10 des Gesetzes (weggefallen) |  |
+| § 18 | (weggefallen) |
+| § 19 | (weggefallen) |
+| Zu § 156 Absatz 1 der Abgabenordnung |  |
+| § 19a | Kleinbetragsregelung |
+| Zu § 381 Absatz 1 der Abgabenordnung |  |
+| § 20 | Ordnungswidrigkeiten |
+| Schlussbestimmungen |  |
+| § 21 | Übergangsregelung |
+
 ## -: Allgemeines
 
 ### § 1 — Zuständiges Hauptzollamt
@@ -34,6 +95,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 3. an andere Unternehmen, die den Strom in seinem Betrieb entnehmen und ihm die daraus erbrachte Leistung schulden,
 
+als Letztverbraucher leistet, gilt nicht als Versorger, sondern als Letztverbraucher im Sinne des § 5 Absatz 1 Satz 1 des Gesetzes. Satz 1 gilt nur dann, wenn ausschließlich von im Steuergebiet ansässigen Versorgern bezogener Strom geleistet wird. Personen nach den Nummern 1 und 3 haben weiterhin die Möglichkeit, einen Steuerentlastungsanspruch nach den §§ 9a bis 9e des Gesetzes sowie nach den §§ 12a und 14a geltend zu machen.
+
 (3) Wer ausschließlich nach § 3 zu versteuernden Strom bezieht und ausschließlich diesen in geringem Umfang an Dritte leistet, gilt insoweit nicht als Versorger, sondern als Letztverbraucher im Sinne von § 5 Absatz 1 Satz 1 des Gesetzes. Satz 1 gilt nur dann, wenn ausschließlich von im Steuergebiet ansässigen Versorgern bezogener Strom geleistet wird. Dritte haben weiterhin die Möglichkeit, einen Steuerentlastungsanspruch nach den §§ 9a bis 9e des Gesetzes sowie nach den §§ 12a und 14a geltend zu machen.
 
 (3a) Wer Strom unmittelbar aus einem Stromspeicher nach § 2 Nummer 9 des Stromsteuergesetzes ausschließlich am Ort des Betriebs des Stromspeichers ohne Nutzung des Netzes der allgemeinen Versorgung mit Strom leistet oder aus einem Stromspeicher nur an andere als Letztverbraucher leistet und nicht aus anderen Gründen Versorger ist, gilt nicht als Versorger, sondern als Letztverbraucher im Sinne des § 5 Absatz 1 Satz 1 des Stromsteuergesetzes. § 5 Absatz 4 Satz 2 des Stromsteuergesetzes gilt entsprechend.
@@ -45,6 +108,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 2. nach § 3 des Stromsteuergesetzes zu versteuernden Strom beziehen, der ihnen von im Steuergebiet ansässigen Versorgern geleistet und abgerechnet wird, und diesen Strom ohne Nutzung des Netzes der allgemeinen Versorgung mit Strom entweder zum Selbstverbrauch entnehmen oder an Letztverbraucher leisten,
 
 3. in den Fällen nach Nummer 2 und Absatz 1a geleisteten Strom beziehen.
+
+Die Nummern 1 bis 3 finden auf Unternehmen oder Personen nach § 1 Satz 2 entsprechende Anwendung. Für diejenigen, an die der Strom geleistet wird, besteht weiterhin die Möglichkeit, einen Steuerentlastungsanspruch nach den §§ 9a bis 9e des Stromsteuergesetzes sowie nach den §§ 12a und 14a geltend zu machen.
 
 (5) Wer Strom erzeugt und ausschließlich diesen Strom leistet, ist nur dann Versorger, wenn er den Strom an Letztverbraucher leistet. Dies gilt bei Erzeugung von Strom in Anlagen mit einer elektrischen Nennleistung von mehr als 2 Megawatt nur dann, wenn die Stromerzeugungseinheiten im Marktstammdatenregister nach Maßgabe der Marktstammdatenregisterverordnung registriert sind. Wer Strom leistet, der nach § 9 Absatz 1 Nummer 4, 5 oder 6 des Stromsteuergesetzes von der Steuer befreit ist, gilt insoweit nicht als Versorger.
 
@@ -58,6 +123,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 4. die Stromerzeugungseinheiten im Marktstammdatenregister nach Maßgabe der Marktstammdatenregisterverordnung registriert sind.
 
+§ 5 Absatz 4 des Stromsteuergesetzes gilt entsprechend.
+
 (6) Vorbehaltlich der Absätze 5 und 5a gilt als Versorger nur für erzeugten und dann geleisteten Strom, wer
 
 1. Strom in Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt erzeugt,
@@ -65,6 +132,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 2. diesen Strom, soweit er an Letztverbraucher geleistet wird, ausschließlich am Ort der Erzeugung ohne Nutzung des Netzes der allgemeinen Versorgung mit Strom an Letztverbraucher leistet und
 
 3. gegebenenfalls darüber hinaus ausschließlich nach § 3 des Stromsteuergesetzes zu versteuernden Strom von im Steuergebiet ansässigen Versorgern bezieht und diesen ausschließlich am Ort der Erzeugung im Sinne von Nummer 2 ohne Nutzung des Netzes der allgemeinen Versorgung mit Strom leistet.
+
+Für den bezogenen Strom gilt er als Letztverbraucher im Sinne des § 5 Absatz 1 Satz 1 des Stromsteuergesetzes. Wird der bezogene Strom am Ort der Erzeugung im Sinne von Satz 1 Nummer 2 ohne Nutzung des Netzes der allgemeinen Versorgung mit Strom geleistet, so gelten die Absätze 1a und 4 Satz 1 Nummer 3 entsprechend.
 
 (7) Absatz 6 gilt entsprechend, wenn Strom in Anlagen mit einer elektrischen Nennleistung von mehr als 2 Megawatt aus Windkraft, Biomasse oder Sonnenenergie erzeugt wird. Darüber hinaus gilt derjenige, der den Strom in diesen Anlagen erzeugt, auch für den erzeugten und zum Selbstverbrauch entnommenen Strom als Versorger.
 
@@ -81,6 +150,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 1. Batterieelektrofahrzeugen sowie
 
 2. von außen aufladbaren Hybridelektrofahrzeugen (Plug-In-Hybride).
+
+Ein Batterieelektrofahrzeug nach Nummer 1 ist ein Kraftfahrzeug im Sinne des § 1 des Straßenverkehrsgesetzes mit einem elektrischen Antrieb, dessen elektrischer Energiespeicher von außerhalb des Fahrzeuges wieder aufladbar ist. Ein von außen aufladbares Hybridelektrofahrzeug nach Nummer 2 ist ein Kraftfahrzeug mit mehreren Antrieben, von denen mindestens einer elektrisch ist und dessen elektrischer Energiespeicher auch von außerhalb des Fahrzeuges aufladbar ist.
 
 (2) Keine Elektromobilität im Sinne des Gesetzes ist die Nutzung
 
@@ -156,6 +227,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 9. die Änderung der Firma oder des Inhabers bei einer Personenvereinigung, die Verlegung der Niederlassung an einen anderen Ort nach Ablauf von drei Monaten nach dem maßgebenden Ereignis,
 
+soweit die folgenden Absätze zum Zeitpunkt des Erlöschens nichts anderes bestimmen.
+
 (4) Teilen in den Fällen des Absatzes 3 Nummer 6 bis 8 die Erben, der Testamentsvollstrecker, der Nachlassverwalter, der Nachlasspfleger, die Liquidatoren oder der Insolvenzverwalter dem zuständigen Hauptzollamt vor dem Erlöschen der Erlaubnis schriftlich mit, dass der Betrieb bis zum endgültigen Übergang auf einen anderen Inhaber oder bis zur Abwicklung des Unternehmens fortgeführt wird, gilt die Erlaubnis für die Rechtsnachfolger, den Testamentsvollstrecker, den Nachlassverwalter, den Nachlasspfleger, die Liquidatoren oder den Insolvenzverwalter entgegen Absatz 3 bis spätestens zum Ablauf einer vom zuständigen Hauptzollamt festzusetzenden angemessenen Frist fort. Ein Widerruf nach Absatz 3 Nummer 1 bleibt hiervon unberührt. Soweit im Eröffnungsbeschluss eines Insolvenzverfahrens die Eigenverwaltung nach § 270 der Insolvenzordnung angeordnet und ein Sachwalter bestellt wurde, kann die Mitteilung nach Satz 1 ausschließlich durch den Erlaubnisinhaber erfolgen.
 
 (5) Beantragen in den in Absatz 3 Nummer 5, 6 und 9 beschriebenen Fällen vor dem Erlöschen der Erlaubnis
@@ -167,6 +240,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 3. die Inhaber des neuen Unternehmens oder
 
 4. die Inhaber des Unternehmens, bei dem die Änderungen eingetreten sind,
+
+eine neue Erlaubnis, gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller entgegen Absatz 3 bis zur Bestandskraft der Entscheidung über den Antrag fort. Absatz 3 Nummer 1 bleibt hiervon unberührt. Wird die neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen der bisherigen Erlaubnis Bezug genommen werden, die dem zuständigen Hauptzollamt bereits vorliegen. Mit Zustimmung des zuständigen Hauptzollamtes kann bei Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordruckes verzichtet werden. Entsprechendes gilt in den Fällen des § 2 Absatz 3.
 
 (6) Die fortgeltende Erlaubnis erlischt
 
@@ -181,6 +256,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 2. die Erben den Tod des Erlaubnisinhabers,
 
 3. die Liquidatoren, der Insolvenzverwalter und im Fall der Eigenverwaltung der Erlaubnisinhaber jeweils die Eröffnung des Insolvenzverfahrens oder die Abweisung des Antrags auf dessen Eröffnung.
+
+Entsprechendes gilt im Fall des Absatzes 3 Nummer 9 für den Versorger, Eigenerzeuger oder erlaubnispflichtigen Letztverbraucher.
 
 ### § 4 — Pflichten des Versorgers, Eigenerzeugers oder erlaubnispflichtigen Letztverbrauchers
 
@@ -200,7 +277,11 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 5. der Betrag der anzumeldenden und zu entrichtenden Steuer.
 
+Das zuständige Hauptzollamt kann Anordnungen zu den Aufzeichnungen treffen und weitere Aufzeichnungen vorschreiben, wenn sie zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann anstelle der Aufzeichnungen nach amtlich vorgeschriebenem Vordruck betriebliche Aufzeichnungen, einfachere Aufzeichnungen oder einen belegmäßigen Nachweis zulassen, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Der Versorger hat dem Hauptzollamt auf Verlangen die abgeschlossenen Aufzeichnungen oder die belegmäßigen Nachweise vorzulegen.
+
 (3) Die Aufzeichnungen und der belegmäßige Nachweis nach Absatz 2 müssen so beschaffen sein, dass es einem sachverständigen Dritten innerhalb einer angemessenen Frist möglich ist, die Grundlagen für die Steuerberechnung festzustellen. Werden anstelle des amtlich vorgeschriebenen Vordrucks betriebliche Aufzeichnungen zugelassen, sind Versorger, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen, verpflichtet, im Hauptbuch ein oder mehrere Stromsteuerkonten zu führen. Ausgehend von den Aufzeichnungen in den Stromsteuerkonten müssen sämtliche Geschäftsvorfälle zur Ermittlung der Steuer und der Grundlagen ihrer Berechnung nachvollziehbar und nachprüfbar sein. Wenn ein Geschäftsjahr abweichend vom Kalenderjahr endet, sind zur Feststellung der Geschäftsvorfälle eines Veranlagungsjahres zum 31. Dezember des Kalenderjahres ein Buchungsstopp sowie eine Abgrenzung der laufenden Geschäftsvorfälle durchzuführen. Für Entnahmen von Strom zum Selbstverbrauch sind Eigenbelege zu erstellen. Die Geschäftsvorfälle sind aus den betrieblichen Aufzeichnungen zu extrahieren, um die Anforderungen an die steuerlichen Aufzeichnungen zu erfüllen.
+
+(4) Der Versorger hat dem zuständigen Hauptzollamt Änderungen der nach § 2 angegebenen Verhältnisse sowie Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit, Zahlungseinstellung und Stellung des Antrags auf Eröffnung eines Insolvenzverfahrens unverzüglich schriftlich anzuzeigen, soweit das zuständige Hauptzollamt nicht darauf verzichtet. Das Hauptzollamt kann prüfen, ob der Anzeigepflicht nachgekommen wird, indem es Angaben und Unterlagen anfordert, die für die Erlaubnis erforderlich sind.
 
 (5) Der Versorger hat den Erlaubnisschein dem zuständigen Hauptzollamt unverzüglich zurückzugeben, wenn die Erlaubnis erlischt oder die Leistung von Strom nicht nur vorübergehend eingestellt wird. Geht der Erlaubnisschein verloren, hat der Versorger dies dem Hauptzollamt unverzüglich anzuzeigen. Das Hauptzollamt stellt auf Antrag einen neuen Erlaubnisschein aus.
 
@@ -226,9 +307,17 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 (2) Das Hauptzollamt kann auf Antrag bei der Festsetzung der Höhe der Vorauszahlungen dem Steuerschuldner voraussichtlich im gleichen Zeitraum zu gewährende Steuerentlastungen nach den §§ 9a und 9b des Gesetzes berücksichtigen, soweit die Steuerbelange dadurch nicht gefährdet sind. Satz 1 gilt nur, wenn der Entlastungsabschnitt das Kalenderjahr ist, die Festsetzung der zu entlastenden Steuer nicht vor der Festsetzung der Jahressteuerschuld erfolgt und wenn in den Fällen des
 
-1. § 9a des Gesetzes a)sich der maßgebende Zeitraum für die Zuordnung zum Produzierenden Gewerbe nach § 15 Absatz 3 Satz 1 bestimmt undb)die nach § 17a Absatz 3 erforderliche Betriebserklärung vorgelegt worden ist und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird; sich der maßgebende Zeitraum für die Zuordnung zum Produzierenden Gewerbe nach § 15 Absatz 3 Satz 1 bestimmt und die nach § 17a Absatz 3 erforderliche Betriebserklärung vorgelegt worden ist und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird;
+1. § 9a des Gesetzes
 
-2. § 9b des Gesetzes a)sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 bestimmt undb)die nach § 17b Absatz 3 erforderliche Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird. sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 bestimmt und die nach § 17b Absatz 3 erforderliche Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird.
+a) sich der maßgebende Zeitraum für die Zuordnung zum Produzierenden Gewerbe nach § 15 Absatz 3 Satz 1 bestimmt und
+
+b) die nach § 17a Absatz 3 erforderliche Betriebserklärung vorgelegt worden ist und die Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird;
+
+2. § 9b des Gesetzes
+
+a) sich der maßgebende Zeitraum für die Zuordnung des Unternehmens zum Produzierenden Gewerbe oder zur Land- und Forstwirtschaft nach § 15 Absatz 3 Satz 1 bestimmt und
+
+b) die nach § 17b Absatz 3 erforderliche Beschreibung der wirtschaftlichen Tätigkeiten vom Antragsteller auf Verlangen des Hauptzollamts vorgelegt wird.
 
 (3) Beträgt die Höhe der monatlichen Vorauszahlungen nicht mehr als 200 Euro, wird auf die Festsetzung von Vorauszahlungen verzichtet, wenn die Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -268,6 +357,8 @@ Wird die durch Mieter, Pächter oder vergleichbare Vertragsparteien des Versorge
 
 3. für Anlagen mit einer elektrischen Nennleistung von bis zu 2 Megawatt: eine Kopie des jeweiligen Zulassungsbescheides des Bundesamtes für Wirtschaft und Ausfuhrkontrolle.
 
+Die Einhaltung der allgemein anerkannten Regeln der Technik wird vermutet, wenn das Sachverständigengutachten oder der Herstellernachweis auf der Grundlage und nach den Rechenmethoden des Anhangs III der Richtlinie (EU) 2023/1791 erstellt worden ist. Ist der Betreiber der Anlage nicht zugleich Inhaber eines Nachweises nach Satz 1, hat er neben dem Nachweis eine Erklärung abzugeben, dass die dem Nachweis zugrunde liegenden technischen Parameter nicht verändert wurden. Abweichend davon gilt für KWK-Anlagen mit einer elektrischen Nennleistung von weniger als 1 Megawatt der Nachweis der Hocheffizienz als erbracht. Werden fossile Brennstoffe eingesetzt, gilt der Nachweis der Hocheffizienz für KWK-Anlagen mit einer elektrischen Nennleistung von weniger als 1 Megawatt jedoch nur dann als erbracht, wenn die direkten CO₂-Emissionen aus der kombinierten Erzeugung mit fossilen Brennstoffen je Kilowattstunde Energieertrag, einschließlich Wärme, Kälte, Strom und mechanischer Energie, weniger als 270 Gramm betragen. Das zuständige Hauptzollamt kann Auskünfte verlangen, die für die Prüfung der Hocheffizienz der Anlage erforderlich sind.
+
 ### § 9 — Erteilung, Überprüfung und Erlöschen der Erlaubnis
 
 (1) Das zuständige Hauptzollamt erteilt die Erlaubnis nach § 9 Absatz 4 des Gesetzes schriftlich oder elektronisch (förmliche Einzelerlaubnis) in dem vom Antragsteller beantragten zulässigen Umfang und stellt in den Fällen des § 9 Absatz 1 Nummer 2, Absatz 2 und 3 des Gesetzes als Nachweis der Bezugsberechtigung einen Erlaubnisschein aus. Sofern der Strom selbst erzeugt oder als Versorger bezogen wird, wird in den Fällen nach § 9 Absatz 1 Nummer 2 kein Erlaubnisschein ausgestellt. Die Erlaubnis kann mit Nebenbestimmungen nach § 120 Absatz 2 der Abgabenordnung verbunden werden.
@@ -285,6 +376,8 @@ Wird die durch Mieter, Pächter oder vergleichbare Vertragsparteien des Versorge
 1. in Anlagen mit einer elektrischen Nennleistung von bis zu 1 Megawatt aus Windkraft, Sonnenenergie, Erdwärme oder Wasserkraft erzeugt wird;
 
 2. in einer hocheffizienten KWK-Anlage mit einer elektrischen Nennleistung von weniger als 1 Megawatt erzeugt wird und diese Anlage im Marktstammdatenregister nach Maßgabe der Marktstammdatenregisterverordnung registriert ist.
+
+Anlagen nach Satz 1 Nummer 2 gelten als hocheffizient, wenn die Voraussetzungen nach § 8 Absatz 5 Satz 4 und 5 vorliegen.
 
 (3) Unter Verzicht auf die förmliche Einzelerlaubnis (§ 9) ist die Entnahme oder die Leistung von Strom für steuerbegünstigte Zwecke nach § 9 Absatz 1 Nummer 2 des Stromsteuergesetzes allgemein erlaubt, wenn der Strom
 
@@ -352,9 +445,15 @@ Wird die durch Mieter, Pächter oder vergleichbare Vertragsparteien des Versorge
 
 2. aus Energieträgern im Sinne der §§ 2 und 3 Nummer 2 bis 12 der Biomasseverordnung in einem Kraft-Wärme-Kopplungsprozess,
 
-3. aus sonstigen Energieträgern in einem Kraft-Wärme-Kopplungsprozess, unterschieden nach Stromerzeugungseinheiten, für die die direkten CO2-Emissionen aus der kombinierten Erzeugung mit fossilen Brennstoffen je Kilowattstunde Energieertrag, einschließlich Wärme, Kälte, Strom und mechanischer Energie betragen: a)weniger als 270 Gramm oderb)270 Gramm oder mehr oder weniger als 270 Gramm oder 270 Gramm oder mehr oder
+3. aus sonstigen Energieträgern in einem Kraft-Wärme-Kopplungsprozess, unterschieden nach Stromerzeugungseinheiten, für die die direkten CO₂-Emissionen aus der kombinierten Erzeugung mit fossilen Brennstoffen je Kilowattstunde Energieertrag, einschließlich Wärme, Kälte, Strom und mechanischer Energie betragen:
+
+a) weniger als 270 Gramm oder
+
+b) 270 Gramm oder mehr oder
 
 4. auf andere Art und Weise
+
+erzeugt und die netto erzeugte Strommenge ganz oder teilweise am Standort ohne Nutzung eines Netzes der allgemeinen Versorgung mit Strom entnommen wird. Stromerzeugungseinheiten nach Satz 2 gelten auch als eine Anlage, wenn mindestens die netto erzeugte Strommenge eingespeist wird (Volleinspeisung). § 9 Absatz 1a Satz 2 des Stromsteuergesetzes gilt entsprechend. Werden in einer Stromerzeugungseinheit Energieträger im Sinne des Satzes 2 Nummer 2 und 3 oder Mischungen daraus eingesetzt, ist der im Marktstammdatenregister nach Maßgabe der Marktstammdatenregisterverordnung eingetragene Hauptbrennstoff für die Zuordnung maßgebend, soweit dieser tatsächlich als Hauptbrennstoff eingesetzt wird. Sind die Stromerzeugungseinheiten in den Fällen des Satzes 5 nicht nach Maßgabe der Marktstammdatenregisterverordnung im Marktstammdatenregister registriert oder wird der im Marktstammdatenregister eingetragene Hauptbrennstoff tatsächlich nicht als Hauptbrennstoff eingesetzt, gelten diese Stromerzeugungseinheiten als Anlage nach Satz 2 Nummer 3.
 
 (2) Eine Leistung von Strom an Letztverbraucher durch denjenigen, der die Anlage betreibt oder betreiben lässt nach § 9 Absatz 1 Nummer 3 Buchstabe b des Stromsteuergesetzes, liegt nur dann vor, wenn an den Leistungsbeziehungen über den in der Anlage erzeugten Strom keine weiteren als die in § 9 Absatz 1 Nummer 3 Buchstabe b des Stromsteuergesetzes genannten Personen beteiligt sind. Satz 1 gilt für die Steuerbefreiung nach § 9 Absatz 1 Nummer 3 Buchstabe a des Stromsteuergesetzes sinngemäß.
 
@@ -390,6 +489,8 @@ Wird die durch Mieter, Pächter oder vergleichbare Vertragsparteien des Versorge
 
 2. ein Nachweis für die Hocheffizienz.
 
+Weiteren Anträgen muss eine Betriebserklärung nur beigefügt werden, wenn sich Änderungen gegenüber den dem Hauptzollamt bereits vorliegenden Angaben und Unterlagen ergeben haben und Änderungen in Bezug auf die Angaben zu den Stromerzeugungseinheiten nicht zutreffend im Marktstammdatenregister ersichtlich sind. Das zuständige Hauptzollamt kann weitere Angaben und Unterlagen verlangen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich ist. Bei Anlagen nach § 12b Absatz 1 Satz 2 Nummer 2 sind die nach Satz 1 erforderlichen Angaben für jede zur Anlage gehörende KWK-Einheit oder Stromerzeugungseinheit vorzulegen. Der Antragsteller hat Änderungen der angegebenen Verhältnisse dem Hauptzollamt jeweils mit dem nächsten Antrag auf eine Steuerentlastung mitzuteilen. § 8 Absatz 5 und § 11a gelten entsprechend.
+
 (6) Der Antragsteller hat einen buchmäßigen Nachweis zu führen, aus dem sich für den Entlastungsabschnitt die Menge und der genaue Verwendungszweck des Stroms ergeben müssen. Abweichend von Satz 1 sind belegmäßige Nachweise anstelle des buchmäßigen Nachweises ausreichend, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Satz 2 gilt nicht für Antragsteller, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen.
 
 ### § 13 — Verkehr mit Oberleitungsomnibussen oder Schienenbahnen
@@ -403,6 +504,8 @@ Für steuerbegünstigte Zwecke im Sinne von § 9 Absatz 2 des Gesetzes entnommen
 1. zu steuerbegünstigten Zwecken nach § 9 Absatz 2 des Gesetzes oder
 
 2. unter Versteuerung mit dem Unterschiedsbetrag der jeweils gültigen Steuersätze nach § 9 Absatz 2 und § 3 des Gesetzes für nicht steuerbegünstigte Zwecke
+
+an ihre Mieter, Pächter oder an vergleichbare Vertragsparteien leisten. Der Erlaubnisinhaber gilt insoweit nicht als Versorger, sondern als Letztverbraucher im Sinn des § 5 Absatz 1 Satz 1 des Gesetzes. § 9 Absatz 6 Satz 2 und 3 des Gesetzes gilt sinngemäß. Steuerschuldner für den Unterschiedsbetrag ist der Erlaubnisinhaber, dem die Zulassung nach Satz 1 erteilt wurde. Die für die Vertragsparteien des Erlaubnisinhabers geltenden Bestimmungen des Gesetzes und dieser Verordnung bleiben dadurch unberührt.
 
 (2) Das Hauptzollamt kann auf Antrag zulassen, dass Inhaber von Erlaubnissen zur steuerbegünstigten Entnahme von Strom steuerbegünstigt nach § 9 Absatz 2 des Gesetzes bezogenen Strom unter Versteuerung mit dem Unterschiedsbetrag der jeweils gültigen Steuersätze nach § 9 Absatz 2 und § 3 des Gesetzes für nicht steuerbegünstigte Zwecke entnehmen. § 9 Absatz 6 Satz 2 und 3 des Gesetzes gilt sinngemäß. Steuerschuldner für den Unterschiedsbetrag ist der Erlaubnisinhaber, dem die Zulassung nach Satz 1 erteilt wurde.
 
@@ -479,6 +582,8 @@ Für steuerbegünstigte Zwecke im Sinne von § 9 Absatz 2 des Gesetzes entnommen
 3. in dessen Tätigkeiten im maßgebenden Zeitraum im Durchschnitt die meisten Personen tätig waren oder
 
 4. in dessen Tätigkeiten im maßgebenden Zeitraum der höchste steuerbare Umsatz im Sinne von § 1 Abs. 1 Nr. 1 des Umsatzsteuergesetzes erzielt wurde. Als steuerbarer Umsatz gilt dabei auch das den Leistungen von juristischen Personen des öffentlichen Rechts und kommunalen Eigenbetrieben zuzurechnende Aufkommen aus Beiträgen und Gebühren. Die umsatzsteuerlichen Vorschriften zur Organschaft (§ 2 Absatz 2 Nummer 2 des Umsatzsteuergesetzes) sind nicht anwendbar.
+
+Das Hauptzollamt kann die Wahl des Unternehmens zurückweisen, wenn diese offensichtlich nicht geeignet ist, den Schwerpunkt der wirtschaftlichen Tätigkeit des Unternehmens zu bestimmen.
 
 (5) Ist ein Unternehmen dem Abschnitt B der Klassifikation der Wirtschaftszweige zuzuordnen, gilt für die Zuordnung zu einer Klasse dieses Abschnitts Absatz 4 sinngemäß.
 
@@ -558,7 +663,13 @@ Für steuerbegünstigte Zwecke im Sinne von § 9 Absatz 2 des Gesetzes entnommen
 
 2. der genaue Verwendungszweck des Stroms,
 
-3. soweit die erzeugte Nutzenergie durch ein anderes Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft verwendet worden ist (§ 17c): a)der Name und die Anschrift dieses anderen Unternehmens sowieb)die Nutzenergiemengen, die durch dieses andere Unternehmen jeweils verwendet worden sind, sowie die für die Erzeugung der Nutzenergie jeweils entnommenen Strommengen. der Name und die Anschrift dieses anderen Unternehmens sowie die Nutzenergiemengen, die durch dieses andere Unternehmen jeweils verwendet worden sind, sowie die für die Erzeugung der Nutzenergie jeweils entnommenen Strommengen.
+3. soweit die erzeugte Nutzenergie durch ein anderes Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft verwendet worden ist (§ 17c):
+
+a) der Name und die Anschrift dieses anderen Unternehmens sowie
+
+b) die Nutzenergiemengen, die durch dieses andere Unternehmen jeweils verwendet worden sind, sowie die für die Erzeugung der Nutzenergie jeweils entnommenen Strommengen.
+
+Abweichend von Satz 1 sind belegmäßige Nachweise anstelle des buchmäßigen Nachweises ausreichend, wenn die Steuerbelange dadurch nicht beeinträchtigt werden. Satz 2 gilt nicht für Antragsteller, die nach dem Handelsgesetzbuch oder der Abgabenordnung dazu verpflichtet sind, ordnungsmäßig kaufmännische Bücher zu führen und rechtzeitig Jahresabschlüsse aufzustellen.
 
 (7) Nutzenergie sind Licht, Wärme, Kälte, mechanische Energie und Druckluft, ausgenommen Druckluft, die in Druckflaschen oder anderen Behältern abgegeben wird.
 
@@ -569,6 +680,8 @@ Für steuerbegünstigte Zwecke im Sinne von § 9 Absatz 2 des Gesetzes entnommen
 1. für jedes die Nutzenergie verwendende andere Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft eine Selbsterklärung dieses anderen Unternehmens nach Absatz 2 und
 
 2. eine Aufstellung, in der die für die Nutzenergieerzeugung entnommenen Strommengen diesen anderen Unternehmen jeweils zugeordnet werden.
+
+Die Vorlage einer Selbsterklärung nach Satz 1 Nummer 1 ist nicht erforderlich, wenn diese für das Kalenderjahr, für das die Steuerentlastung beantragt wird, dem Hauptzollamt bereits vorliegt.
 
 (2) Die Selbsterklärung ist gemäß Satz 2 und 3 nach amtlich vorgeschriebenem Vordruck abzugeben. Darin hat das andere Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft insbesondere seine wirtschaftlichen Tätigkeiten im maßgebenden Zeitraum zu beschreiben. § 17b Absatz 3 Satz 2 gilt entsprechend. Auf die Beschreibung der wirtschaftlichen Tätigkeiten wird verzichtet, wenn dem für das andere Unternehmen des Produzierenden Gewerbes oder der Land- und Forstwirtschaft zuständigen Hauptzollamt eine Beschreibung der wirtschaftlichen Tätigkeiten für den maßgebenden Zeitraum bereits vorliegt. Die Selbsterklärung gilt als Steuererklärung im Sinn der Abgabenordnung.
 

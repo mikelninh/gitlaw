@@ -46,6 +46,8 @@ Verfügungsberechtigte und Besitzer sind verpflichtet, soweit die zuständige Be
 
 2. als Ergebnis einer Prüfung durch das Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen,
 
+auf den Befall durch diesen Schadorganismus keine oder gegenüber dem Leitbündel deutlich abgegrenzte Knoten (Tuberositäten) ausbildet. Das Julius Kühn-Institut, Bundesforschungsinstitut für Kulturpflanzen, gibt die Rebsorten, die als nicht anfällig für die Wurzelreblaus gelten, im Bundesanzeiger bekannt.
+
 (3) Die zuständige Behörde kann
 
 1. Anordnungen über die Beschränkung des Anbaus nach Absatz 1 treffen,
@@ -83,3 +85,5 @@ Ordnungswidrig im Sinne des § 68 Absatz 1 Nummer 3 Buchstabe a des Pflanzenschu
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

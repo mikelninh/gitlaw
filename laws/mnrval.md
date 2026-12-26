@@ -42,22 +42,64 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — Bereichsnummern
 
+(Fundstelle: BGBl. I 2012, 598)
+
 Bereichsnummern für das Gebiet
 
-– Schleswig-Holstein und Hamburg01
+–
 
-– Niedersachsen und Bremen03
+| Schleswig-Holstein und Hamburg | 01 |
+| --- | --- |
 
-– Nordrhein-Westfalen07
+–
 
-– Hessen, Rheinland-Pfalz und Saarland08
+| Niedersachsen und Bremen | 03 |
+| --- | --- |
 
-– Franken und Oberbayern12
+–
 
-– Niederbayern/Oberpfalz und Schwaben13
+| Nordrhein-Westfalen | 07 |
+| --- | --- |
 
-– Baden-Württemberg17
+–
 
-– Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt, Sachsen und Thüringen20
+| Hessen, Rheinland-Pfalz und Saarland | 08 |
+| --- | --- |
+
+–
+
+| Franken und Oberbayern | 12 |
+| --- | --- |
+
+–
+
+| Niederbayern/Oberpfalz und Schwaben | 13 |
+| --- | --- |
+
+–
+
+| Baden-Württemberg | 17 |
+| --- | --- |
+
+–
+
+| Berlin, Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt, Sachsen und Thüringen | 20 |
+| --- | --- |
+
+| Bereichsnummer für den Bereich Gartenbau | 19 |
+| --- | --- |
+
+| Bereichsnummer für die Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft (bei Vorliegen der Voraussetzungen des § 1 Absatz 1 Satz 3) | 22 |
+| --- | --- |
 
 ### Anlage 2 — Prüfziffer
+
+(Fundstelle: BGBl. I 1996, 1725)
+
+| Die Prüfziffer wird wie folgt berechnet: |  |
+| --- | --- |
+| 1. | Die Ziffern der ersten zehn Stellen der Mitgliedsnummer werden - an der ersten Stelle beginnend - mit den Faktoren 2, 7, 6, 5, 4, 3, 2, 7, 6 und 5 multipliziert. |
+| 2. | Die Produkte werden zu einer Gesamtsumme addiert. |
+| 3. | Die Gesamtsumme wird so oft um den Wert "11" vermindert, bis der verbleibende Rest kleiner als 11 ist. |
+| 4. | Ist der verbleibende Rest 0 oder 1, ist die Prüfziffer = 0. |
+| 5. | Ist der verbleibende Rest größer als 1, besteht die Prüfziffer aus der Differenz zwischen dem Wert "11" und dem verbleibenden Rest. |

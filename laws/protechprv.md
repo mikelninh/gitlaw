@@ -22,6 +22,24 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 
 2. das Projektmanagement für komplexe Projekte in der Produktion, einschließlich Planen von Projekten und Kosten, Vorgeben der Rahmenbedingungen, Zusammenstellen der Projektteams, Steuern der Projektabläufe, Erstellen von Abschlussberichten und Dokumentationen
 
+in Zusammenhang mit den in den folgenden Prozessphasen genannten Aufgaben durchführen zu können:
+
+1. Produkt- und Prozesskonzeption:
+
+Analysieren von Vorgaben und Lastenhefte für Produkt- und Produktionskonzepte, Entwickeln und Bewerten von Ideen für neue Produktionsprozesse, Beraten hinsichtlich produktionsgerechter Produktgestaltung, Entwickeln von Prozesskonzepten, Mitarbeit an Ressourcen- und Logistikkonzepten, Formulieren von Pflichtenheften, Freigeben von Entwurfsergebnissen,
+
+2. Prozessentwicklung:
+
+Entwickeln neuer Produktionsprozesse, Prüfmethoden und -abläufe, Gestalten des Layout von Produktionsbereichen, Erstellen der Konzeption für Produktionsanlagen und -mittel, Gestalten von Arbeitssystemen und Arbeitsplätzen, Einsetzen von Simulationstechniken, Gestalten von Beschaffungs- und Logistikprozessen, Beurteilen der Leistungserstellung hinsichtlich Eigenproduktion oder Fremdvergabe, Beteiligen von betrieblichen und außerbetrieblichen Stellen bei der Prozessentwicklung, Freigeben von Entwicklungsergebnissen,
+
+3. Prozessimplementierung, Produktionsanlauf:
+
+Entwickeln von Einführungs- und Anlaufkonzepten, Einbinden von Steuerungs- und Kommunikationssystemen, Planen und Steuern der Muster-, der Vorserien- und Nullserienproduktion, Bestätigen des Prozesskonzepts, Verfolgen von Prozessindikatoren, Sichern und Optimieren der Prozessstabilität, Bewerten von Leistungs-, Qualitäts-, Kosten- und Terminrisiken, Fixieren der Prozesse, Erteilen von Freigaben, Übergeben an den Kunden oder an die Produktion,
+
+4. Produktionsplanung und -steuerung:
+
+Analysieren und Planen von Produktionsaufträgen, Überwachen der Leistungserbringung, Termine und Qualität, Setzen von Prioritäten bei der Auftragsabwicklung, Sichern der Datenstrukturen und Datenflüsse in der Produktion, Planen, Steuern und Kontrollieren des Budgets, Planen des Personalbedarfs und der Personalentwicklung, Wahrnehmen von Personalführungs- und Personalmanagementaufgaben, Planen, Leiten und Unterstützen von Qualifizierungsprozessen, Evaluieren der Anlagenverfügbarkeit.
+
 (4) Die erfolgreich abgelegte Prüfung führt zum anerkannten Abschluss Geprüfter Prozessmanager – Produktionstechnologie/Geprüfte Prozessmanagerin – Produktionstechnologie.
 
 ### § 2 — Zulassungsvoraussetzungen
@@ -33,6 +51,8 @@ Auf Grund des § 53 Abs. 1 in Verbindung mit Abs. 2 des Berufsbildungsgesetzes v
 2. eine mit Erfolg abgelegte Abschlussprüfung in einem sonstigen anerkannten Ausbildungsberuf und danach eine mindestens zweijährige Berufspraxis oder
 
 3. eine mindestens vierjährige Berufspraxis
+
+nachweist.
 
 (2) Die Berufspraxis nach Absatz 1 Nr. 1 bis 3 muss wesentliche Bezüge zu den Aufgaben eines Geprüften Prozessmanagers – Produktionstechnologie/einer Geprüften Prozessmanagerin – Produktionstechnologie im Sinne des § 1 Abs. 2 und 3 haben und eine Qualifikation eines der Spezialisten in der Produktionstechnologie nach der Anlage oder eine fachlich und nach Breite und Tiefe entsprechende Qualifikation beinhalten.
 
@@ -47,6 +67,8 @@ Die Prüfung gliedert sich in die Prüfungsteile:
 2. Prozessmanagement,
 
 3. Mitarbeiterführung und Personalmanagement.
+
+Die einzelnen Prüfungsteile können in beliebiger Reihenfolge geprüft werden; dabei ist mit dem letzten Prüfungsteil spätestens fünf Jahre nach dem ersten Prüfungstag des ersten Prüfungsteils zu beginnen.
 
 ### § 4 — Prüfungsteil „Produktionsprozesse“
 
@@ -84,9 +106,29 @@ Die Prüfung gliedert sich in die Prüfungsteile:
 
 (1) Im Prüfungsteil „Prozessmanagement“ soll die Befähigung zur Bewältigung berufstypischer Probleme nachgewiesen werden. Insbesondere sollen folgende Befähigungen nachgewiesen werden:
 
-1. Im Qualifikationsschwerpunkt „Produktionskonzept“ soll die Fähigkeit nachgewiesen werden, neue Prozesse und Prozessbausteine entwickeln, Projekte für den Produktionsanlauf planen und Produktentwickler hinsichtlich produktionsgerechter Gestaltung beraten zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Entwickeln von Fertigungs-, Montage- und Logistikkonzepten für neue Produkte oder Produktänderungen unter Berücksichtigung von Investitionen,b)Beurteilen der technischen Machbarkeit von Produktvorschlägen, Beraten der Produktentwickler hinsichtlich produktionsgerechter Gestaltung,c)Ermitteln der Durchlaufzeiten und Kosten neuer oder geänderter Produktionsprozesse,d)Planen von Projekten für die Prozesserprobung und den Serienhochlauf; Entwickeln von Fertigungs-, Montage- und Logistikkonzepten für neue Produkte oder Produktänderungen unter Berücksichtigung von Investitionen, Beurteilen der technischen Machbarkeit von Produktvorschlägen, Beraten der Produktentwickler hinsichtlich produktionsgerechter Gestaltung, Ermitteln der Durchlaufzeiten und Kosten neuer oder geänderter Produktionsprozesse, Planen von Projekten für die Prozesserprobung und den Serienhochlauf;
+1. Im Qualifikationsschwerpunkt „Produktionskonzept“ soll die Fähigkeit nachgewiesen werden, neue Prozesse und Prozessbausteine entwickeln, Projekte für den Produktionsanlauf planen und Produktentwickler hinsichtlich produktionsgerechter Gestaltung beraten zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Produktionsablauf“ soll die Fähigkeit nachgewiesen werden, Produktionsbereiche planen sowie die laufende Produktion gestalten und verbessern zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Analysieren und Planen von Produktionsaufträgen,b)Planen des Personalbedarfs und des Budgets,c)Bewerten von Produktqualität und bereichsbezogenen Kosten,d)Planen von Verbesserungsprojekten,e)Planen und Gestalten von Produktionsbereichen, Auswählen von Produktionsmitteln, Gestalten von Arbeitsplätzen, Sichern der Datenstrukturen und -flüsse,f)Ermitteln von Investitionskosten. Analysieren und Planen von Produktionsaufträgen, Planen des Personalbedarfs und des Budgets, Bewerten von Produktqualität und bereichsbezogenen Kosten, Planen von Verbesserungsprojekten, Planen und Gestalten von Produktionsbereichen, Auswählen von Produktionsmitteln, Gestalten von Arbeitsplätzen, Sichern der Datenstrukturen und -flüsse, Ermitteln von Investitionskosten.
+a) Entwickeln von Fertigungs-, Montage- und Logistikkonzepten für neue Produkte oder Produktänderungen unter Berücksichtigung von Investitionen,
+
+b) Beurteilen der technischen Machbarkeit von Produktvorschlägen, Beraten der Produktentwickler hinsichtlich produktionsgerechter Gestaltung,
+
+c) Ermitteln der Durchlaufzeiten und Kosten neuer oder geänderter Produktionsprozesse,
+
+d) Planen von Projekten für die Prozesserprobung und den Serienhochlauf;
+
+2. im Qualifikationsschwerpunkt „Produktionsablauf“ soll die Fähigkeit nachgewiesen werden, Produktionsbereiche planen sowie die laufende Produktion gestalten und verbessern zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Analysieren und Planen von Produktionsaufträgen,
+
+b) Planen des Personalbedarfs und des Budgets,
+
+c) Bewerten von Produktqualität und bereichsbezogenen Kosten,
+
+d) Planen von Verbesserungsprojekten,
+
+e) Planen und Gestalten von Produktionsbereichen, Auswählen von Produktionsmitteln, Gestalten von Arbeitsplätzen, Sichern der Datenstrukturen und -flüsse,
+
+f) Ermitteln von Investitionskosten.
 
 (2) Es sind zwei Situationsaufgaben schriftlich zu bearbeiten. Eine Situationsaufgabe soll schwerpunktmäßig den Qualifikationsschwerpunkt „Produktionskonzept“, die andere Situationsaufgabe den Qualifikationsschwerpunkt „Produktionsablauf“ thematisieren. Qualifikationsinhalte aus dem jeweils anderen Qualifikationsschwerpunkt und Qualifikationsinhalte aus dem Prüfungsteil „Mitarbeiterführung und Personalmanagement“ sollen berücksichtigt werden. Die Prüfungsdauer der einzelnen Situationsaufgaben beträgt jeweils mindestens 120 Minuten, insgesamt jedoch nicht mehr als 300 Minuten.
 
@@ -98,9 +140,47 @@ Die Prüfung gliedert sich in die Prüfungsteile:
 
 (2) Durch die Bearbeitung der Situationsaufgabe sind folgende Befähigungen nachzuweisen:
 
-1. Im Qualifikationsschwerpunkt „Personalplanung, -auswahl und -entwicklung“ soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln, Personalentwicklungspotentiale einschätzen, Personalentwicklungs- und Qualifizierungsziele festlegen und den Personaleinsatz entsprechend den betrieblichen Anforderungen und arbeitsrechtlichen Bestimmungen unter Beachtung der Beteiligungsrechte der Mitarbeitervertretung sicherstellen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen, Erstellen von Anforderungsprofilen,b)Planen der Personalgewinnung durch Aus- und Fortbildung sowie durch Rekrutierung,c)Vorbereiten und Durchführen von Personalauswahlgesprächen,d)Auswählen und Einsetzen von Mitarbeitern,e)Mitwirken bei der Ausgestaltung von Arbeitsverträgen,f)Anwenden des Arbeits- und Tarifrechts,g)Ermitteln von kurz- und langfristigen Qualifizierungsbedarfen,h)Mitwirken bei Qualifizierungsaktivitäten und Erstellen von Qualifizierungskonzepten,i)Planen und Organisieren von Einarbeitung, Praktika, Aus- und Fortbildung; Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen, Erstellen von Anforderungsprofilen, Planen der Personalgewinnung durch Aus- und Fortbildung sowie durch Rekrutierung, Vorbereiten und Durchführen von Personalauswahlgesprächen, Auswählen und Einsetzen von Mitarbeitern, Mitwirken bei der Ausgestaltung von Arbeitsverträgen, Anwenden des Arbeits- und Tarifrechts, Ermitteln von kurz- und langfristigen Qualifizierungsbedarfen, Mitwirken bei Qualifizierungsaktivitäten und Erstellen von Qualifizierungskonzepten, Planen und Organisieren von Einarbeitung, Praktika, Aus- und Fortbildung;
+1. Im Qualifikationsschwerpunkt „Personalplanung, -auswahl und -entwicklung“ soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln, Personalentwicklungspotentiale einschätzen, Personalentwicklungs- und Qualifizierungsziele festlegen und den Personaleinsatz entsprechend den betrieblichen Anforderungen und arbeitsrechtlichen Bestimmungen unter Beachtung der Beteiligungsrechte der Mitarbeitervertretung sicherstellen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-2. im Qualifikationsschwerpunkt „Mitarbeiter- und Teamführung“ soll die Fähigkeit nachgewiesen werden, Personalmaßnahmen durchführen, Mitarbeiter sowie Teams führen, deren Entwicklung fördern, motivieren und einsetzen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden: a)Beurteilen von Mitarbeitern,b)Anwenden von Führungsmethoden und -techniken,c)Motivieren der Mitarbeiter zur Bewältigung betrieblicher Aufgaben,d)Beurteilen und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten,e)Anwenden von Methoden der Begleitung und Beratung in Qualifizierungsprozessen,f)Anwenden von Methoden zur Lösung betrieblicher Konflikte, Berücksichtigen kultureller Unterschiede,g)Führen von Teams, insbesondere gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung, Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen, Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz,h)Berücksichtigen von Arbeitsschutzbestimmungen und Arbeitszeitordnungen,i)Beenden von Arbeitsverhältnissen, Erstellen von Zeugnissen. Beurteilen von Mitarbeitern, Anwenden von Führungsmethoden und -techniken, Motivieren der Mitarbeiter zur Bewältigung betrieblicher Aufgaben, Beurteilen und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten, Anwenden von Methoden der Begleitung und Beratung in Qualifizierungsprozessen, Anwenden von Methoden zur Lösung betrieblicher Konflikte, Berücksichtigen kultureller Unterschiede, Führen von Teams, insbesondere gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung, Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen, Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz, Berücksichtigen von Arbeitsschutzbestimmungen und Arbeitszeitordnungen, Beenden von Arbeitsverhältnissen, Erstellen von Zeugnissen.
+a) Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen, Erstellen von Anforderungsprofilen,
+
+b) Planen der Personalgewinnung durch Aus- und Fortbildung sowie durch Rekrutierung,
+
+c) Vorbereiten und Durchführen von Personalauswahlgesprächen,
+
+d) Auswählen und Einsetzen von Mitarbeitern,
+
+e) Mitwirken bei der Ausgestaltung von Arbeitsverträgen,
+
+f) Anwenden des Arbeits- und Tarifrechts,
+
+g) Ermitteln von kurz- und langfristigen Qualifizierungsbedarfen,
+
+h) Mitwirken bei Qualifizierungsaktivitäten und Erstellen von Qualifizierungskonzepten,
+
+i) Planen und Organisieren von Einarbeitung, Praktika, Aus- und Fortbildung;
+
+2. im Qualifikationsschwerpunkt „Mitarbeiter- und Teamführung“ soll die Fähigkeit nachgewiesen werden, Personalmaßnahmen durchführen, Mitarbeiter sowie Teams führen, deren Entwicklung fördern, motivieren und einsetzen zu können; in diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
+
+a) Beurteilen von Mitarbeitern,
+
+b) Anwenden von Führungsmethoden und -techniken,
+
+c) Motivieren der Mitarbeiter zur Bewältigung betrieblicher Aufgaben,
+
+d) Beurteilen und Fördern der beruflichen Entwicklung des Einzelnen unter Beachtung des bisherigen Berufsweges und unter Berücksichtigung persönlicher und sozialer Gegebenheiten,
+
+e) Anwenden von Methoden der Begleitung und Beratung in Qualifizierungsprozessen,
+
+f) Anwenden von Methoden zur Lösung betrieblicher Konflikte, Berücksichtigen kultureller Unterschiede,
+
+g) Führen von Teams, insbesondere gemeinsames Entwickeln von Zielen, Festlegen von Handlungsspielräumen und Ergreifen von Aktivitäten bei Zielabweichung, Beurteilen von Einflüssen der Gruppenstruktur auf das Gruppenverhalten und die Zusammenarbeit sowie Entwickeln und Umsetzen von Alternativen, Erkennen von Teamkonflikten und Entwickeln von Lösungen im Sinne einer gemeinsamen Teameffizienz,
+
+h) Berücksichtigen von Arbeitsschutzbestimmungen und Arbeitszeitordnungen,
+
+i) Beenden von Arbeitsverhältnissen, Erstellen von Zeugnissen.
+
+Die Situationsaufgabe ist so zu gestalten, dass beide Qualifikationsschwerpunkte thematisiert werden. Qualifikationsinhalte aus den Qualifikationsschwerpunkten „Produktionskonzept“ und „Produktionsablauf“ des Prüfungsteils Prozessmanagement sollen berücksichtigt werden. Die Prüfungsdauer der Situationsaufgabe beträgt mindestens 120 Minuten und höchstens 150 Minuten.
 
 (3) Wurde in der Situationsaufgabe eine mangelhafte Prüfungsleistung erbracht, ist eine mündliche Ergänzungsprüfung anzubieten. Bei einer ungenügenden schriftlichen Prüfungsleistung besteht diese Möglichkeit nicht. Die einzelne Ergänzungsprüfung soll in der Regel nicht länger als 20 Minuten dauern. Die Bewertung der schriftlichen Prüfungsleistung und die der mündlichen Ergänzungsprüfung werden zu einer Note zusammengefasst. Dabei wird die Bewertung der schriftlichen Prüfungsleistung doppelt gewichtet.
 
@@ -109,6 +189,8 @@ Die Prüfung gliedert sich in die Prüfungsteile:
 1. Im Anwendungsfall „Vorbereiten und Durchführen eines Einstellungsgespräches“ soll die Fähigkeit nachgewiesen werden, die Rahmenbedingungen für ein Gespräch gestalten, Bewerber beurteilen, Einsatz und Entwicklungsperspektiven für den Bewerber aufzeigen und das Einstellungsgespräch zielgerichtet führen zu können,
 
 2. im Anwendungsfall „Vorbereiten und Durchführen eines Mitarbeitergespräches“ soll die Fähigkeit nachgewiesen werden, die Rahmenbedingungen für ein Gespräch gestalten, Mitarbeiter beurteilen, Zielvereinbarungen treffen, Entwicklungsperspektiven für den Mitarbeiter aufzeigen, Kritik annehmen sowie das Gespräch zielgerichtet führen zu können.
+
+Die zu prüfende Person wählt einen der Anwendungsfälle aus. Das situationsbezogene Fachgespräch soll mindestens 45 und höchstens 60 Minuten dauern.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -174,37 +256,185 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu § 2 Abs. 2)
+### Anlage 1 — (zu § 2 Abs. 2) Spezialistenprofile in der Produktionstechnologie
+
+(Fundstelle: BGBl. I 2008, 1056 - 1057; bzgl. einzelner Änderungen vgl. Fußnote)
 
 Die Spezialistenprofile beschreiben die inhaltlichen Standards, die für eine Zulassung zur Prüfung zum Geprüften Prozessmanager – Produktionstechnologie/zur Geprüften Prozessmanagerin – Produktionstechnologie erforderlich sind. Sie bilden das im Bereich der beruflichen Fortbildung angesiedelte Verbindungsglied zwischen der Ebene der beruflichen Ausbildung und der Ebene der in der beruflichen Fortbildung geregelten operativen Professionals. Grundlage für die Spezialistenqualifikation ist die Qualifizierung in den nachfolgend beschriebenen Arbeitsgebieten und Arbeitsprozessen. Im Rahmen dieser Qualifizierung sind die aufgeführten Arbeitsprozesse eigenständig in betrieblichen Projekten durchzuführen, eine prozessbegleitende Dokumentation anzufertigen, in einer Präsentation eine zusammenhängende Darstellung der Tätigkeiten und des Kompetenzerwerbs zu geben und darüber ein Fachgespräch zu führen.
 
 1 Prozessexperte/Prozessexpertin
 
-1.1 Arbeitsgebiet: Prozessexperten/Prozessexpertinnen arbeiten in der Produktion. Sie erarbeiten in Projektteams mit Entwicklern, Applikationslieferanten und Zulieferern Lösungen für produktions- und prozesstechnische Aufgabenstellungen.
+1.1 Arbeitsgebiet:
 
-1.2 Profiltypische Arbeitsprozesse: Prozessexperten/Prozessexpertinnen –analysieren Prozessanforderungen, vergleichen Fertigungs- und Montageverfahren hinsichtlich Produktqualität, Prozesssicherheit und Wirtschaftlichkeit,–erarbeiten technische Lösungen, kalkulieren Kosten, Stückzahlausbringungen und schätzen Bearbeitungszeiten ab,–wirken bei der Gestaltung von Produktionsanlagen mit, führen Gefährdungsbeurteilungen durch, arbeiten bei der Erstellung von Lastenheften mit,–arbeiten mit Systemherstellern, Zulieferern und Logistikpartnern zusammen,–wirken bei der Gestaltung von Logistikprozessen mit,–erstellen Arbeitsanweisungen und Prozessbeschreibungen, arbeiten Produktionspersonal ein,–wirken bei der Planung und Steuerung der Produktion mit,–nehmen Fehlermeldungen auf und priorisieren diese, erarbeiten Lösungen zur Verbesserung der Anlagenverfügbarkeit,–pflegen neue Produkte und Programme ein, überwachen das Konfigurations- und Änderungsmanagement,–optimieren Prozesse. analysieren Prozessanforderungen, vergleichen Fertigungs- und Montageverfahren hinsichtlich Produktqualität, Prozesssicherheit und Wirtschaftlichkeit, erarbeiten technische Lösungen, kalkulieren Kosten, Stückzahlausbringungen und schätzen Bearbeitungszeiten ab, wirken bei der Gestaltung von Produktionsanlagen mit, führen Gefährdungsbeurteilungen durch, arbeiten bei der Erstellung von Lastenheften mit, arbeiten mit Systemherstellern, Zulieferern und Logistikpartnern zusammen, wirken bei der Gestaltung von Logistikprozessen mit, erstellen Arbeitsanweisungen und Prozessbeschreibungen, arbeiten Produktionspersonal ein, wirken bei der Planung und Steuerung der Produktion mit, nehmen Fehlermeldungen auf und priorisieren diese, erarbeiten Lösungen zur Verbesserung der Anlagenverfügbarkeit, pflegen neue Produkte und Programme ein, überwachen das Konfigurations- und Änderungsmanagement, optimieren Prozesse.
+Prozessexperten/Prozessexpertinnen arbeiten in der Produktion. Sie erarbeiten in Projektteams mit Entwicklern, Applikationslieferanten und Zulieferern Lösungen für produktions- und prozesstechnische Aufgabenstellungen.
 
-1.3 Berufliche Befähigungen: Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende berufliche Befähigungen voraus: –analytische Fähigkeiten,–ergebnisorientiertes Handeln,–Kommunikationsfähigkeit,–Problemlösefähigkeit,–Prozess-/Projektkoordinierung,–systematisch-methodisches Vorgehen,–Teamfähigkeit. analytische Fähigkeiten, ergebnisorientiertes Handeln, Kommunikationsfähigkeit, Problemlösefähigkeit, Prozess-/Projektkoordinierung, systematisch-methodisches Vorgehen, Teamfähigkeit.
+1.2 Profiltypische Arbeitsprozesse:
 
-1.4 Nachweis der Qualifikation: Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
+Prozessexperten/Prozessexpertinnen
+
+– analysieren Prozessanforderungen, vergleichen Fertigungs- und Montageverfahren hinsichtlich Produktqualität, Prozesssicherheit und Wirtschaftlichkeit,
+
+– erarbeiten technische Lösungen, kalkulieren Kosten, Stückzahlausbringungen und schätzen Bearbeitungszeiten ab,
+
+– wirken bei der Gestaltung von Produktionsanlagen mit, führen Gefährdungsbeurteilungen durch, arbeiten bei der Erstellung von Lastenheften mit,
+
+– arbeiten mit Systemherstellern, Zulieferern und Logistikpartnern zusammen,
+
+– wirken bei der Gestaltung von Logistikprozessen mit,
+
+– erstellen Arbeitsanweisungen und Prozessbeschreibungen, arbeiten Produktionspersonal ein,
+
+– wirken bei der Planung und Steuerung der Produktion mit,
+
+– nehmen Fehlermeldungen auf und priorisieren diese, erarbeiten Lösungen zur Verbesserung der Anlagenverfügbarkeit,
+
+– pflegen neue Produkte und Programme ein, überwachen das Konfigurations- und Änderungsmanagement,
+
+– optimieren Prozesse.
+
+1.3 Berufliche Befähigungen:
+
+Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende berufliche Befähigungen voraus:
+
+– analytische Fähigkeiten,
+
+– ergebnisorientiertes Handeln,
+
+– Kommunikationsfähigkeit,
+
+– Problemlösefähigkeit,
+
+– Prozess-/Projektkoordinierung,
+
+– systematisch-methodisches Vorgehen,
+
+– Teamfähigkeit.
+
+1.4 Nachweis der Qualifikation:
+
+Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
 
 2 Applikationsexperte/Applikationsexpertin
 
-2.1 Arbeitsgebiet: Applikationsexperten/Applikationsexpertinnen arbeiten an der Schnittstelle zwischen Kunden und Produktion. Sie erarbeiten in Projektteams mit Entwicklern und Kunden Lösungen für produktions- und prozesstechnische Aufgabenstellungen.
+2.1 Arbeitsgebiet:
 
-2.2 Profiltypische Arbeitsprozesse: Applikationsexperten/Applikationsexpertinnen –bearbeiten Kundenanfragen, klären technische Anforderungen, Kosten und Termine,–erarbeiten Problemlösungen, klären technische Voraussetzungen,–arbeiten an der Entwicklung von Kundenlösungen mit,–erläutern Kunden Prozessdaten und Rahmenbedingungen und beschreiben Vorgaben für die Einbindung von Komponenten oder Anlagen in den Gesamtprozess,–setzen Kundenaufträge in Konstruktions-, Produktions- oder Auslieferungsaufträge um,–überwachen die Leistungserstellung und Termine, setzen Prioritäten bei der Abwicklung der Aufträge,–erstellen vereinbarte Referenzprodukte, prüfen und dokumentieren im Rahmen der Abnahme die den Kunden vertraglich zugesicherten Leistungen,–erstellen Daten für die Systemdokumentation zur Sicherung von Support und Service zusammen,–bearbeiten Reklamationen, Änderungsanforderungen und Gewährleistungsfälle,–betreuen Kunden beim Einsatz der Anlagen oder Komponenten, optimieren Applikationen und Prozesse. bearbeiten Kundenanfragen, klären technische Anforderungen, Kosten und Termine, erarbeiten Problemlösungen, klären technische Voraussetzungen, arbeiten an der Entwicklung von Kundenlösungen mit, erläutern Kunden Prozessdaten und Rahmenbedingungen und beschreiben Vorgaben für die Einbindung von Komponenten oder Anlagen in den Gesamtprozess, setzen Kundenaufträge in Konstruktions-, Produktions- oder Auslieferungsaufträge um, überwachen die Leistungserstellung und Termine, setzen Prioritäten bei der Abwicklung der Aufträge, erstellen vereinbarte Referenzprodukte, prüfen und dokumentieren im Rahmen der Abnahme die den Kunden vertraglich zugesicherten Leistungen, erstellen Daten für die Systemdokumentation zur Sicherung von Support und Service zusammen, bearbeiten Reklamationen, Änderungsanforderungen und Gewährleistungsfälle, betreuen Kunden beim Einsatz der Anlagen oder Komponenten, optimieren Applikationen und Prozesse.
+Applikationsexperten/Applikationsexpertinnen arbeiten an der Schnittstelle zwischen Kunden und Produktion. Sie erarbeiten in Projektteams mit Entwicklern und Kunden Lösungen für produktions- und prozesstechnische Aufgabenstellungen.
 
-2.3 Berufliche Befähigungen: Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende berufliche Befähigungen voraus: –Akquisitionsstärke,–Dialogfähigkeit,–Kundenorientierung,–ergebnisorientiertes Handeln,–Kooperationsfähigkeit,–Markteinschätzung,–Auftrags-/Projektkoordinierung,–systematisch-methodisches Vorgehen. Akquisitionsstärke, Dialogfähigkeit, Kundenorientierung, ergebnisorientiertes Handeln, Kooperationsfähigkeit, Markteinschätzung, Auftrags-/Projektkoordinierung, systematisch-methodisches Vorgehen.
+2.2 Profiltypische Arbeitsprozesse:
 
-2.4 Nachweis der Qualifikation: Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
+Applikationsexperten/Applikationsexpertinnen
+
+– bearbeiten Kundenanfragen, klären technische Anforderungen, Kosten und Termine,
+
+– erarbeiten Problemlösungen, klären technische Voraussetzungen,
+
+– arbeiten an der Entwicklung von Kundenlösungen mit,
+
+– erläutern Kunden Prozessdaten und Rahmenbedingungen und beschreiben Vorgaben für die Einbindung von Komponenten oder Anlagen in den Gesamtprozess,
+
+– setzen Kundenaufträge in Konstruktions-, Produktions- oder Auslieferungsaufträge um,
+
+– überwachen die Leistungserstellung und Termine, setzen Prioritäten bei der Abwicklung der Aufträge,
+
+– erstellen vereinbarte Referenzprodukte, prüfen und dokumentieren im Rahmen der Abnahme die den Kunden vertraglich zugesicherten Leistungen,
+
+– erstellen Daten für die Systemdokumentation zur Sicherung von Support und Service zusammen,
+
+– bearbeiten Reklamationen, Änderungsanforderungen und Gewährleistungsfälle,
+
+– betreuen Kunden beim Einsatz der Anlagen oder Komponenten, optimieren Applikationen und Prozesse.
+
+2.3 Berufliche Befähigungen:
+
+Die Beherrschung der profiltypischen Arbeitsprozesse setzt folgende berufliche Befähigungen voraus:
+
+– Akquisitionsstärke,
+
+– Dialogfähigkeit,
+
+– Kundenorientierung,
+
+– ergebnisorientiertes Handeln,
+
+– Kooperationsfähigkeit,
+
+– Markteinschätzung,
+
+– Auftrags-/Projektkoordinierung,
+
+– systematisch-methodisches Vorgehen.
+
+2.4 Nachweis der Qualifikation:
+
+Die Qualifikation ist durch ein Zeugnis einer zuständigen Stelle, durch ein Personalzertifikat, durch ein Lehrgangszertifikat oder durch eine Bescheinigung insbesondere von Arbeitgebern, die die Breite, die Tiefe und das Verfahren der Spezialistenqualifizierung abbildet, nachzuweisen.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu den §§ 8 und 9)
+### Anlage 2 — (zu den §§ 8 und 9) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2302 – 2303)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 3 — (zu § 10)
+### Anlage 3 — (zu § 10) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2304)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -217,6 +447,8 @@ Die Spezialistenprofile beschreiben die inhaltlichen Standards, die für eine Zu
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

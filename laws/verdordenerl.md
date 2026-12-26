@@ -1,5 +1,4 @@
-# Erlaß über die Stiftung des "Verdienstordens der Bundesrepublik
-Deutschland"
+# Erlaß über die Stiftung des "Verdienstordens der Bundesrepublik Deutschland"
 
 **Abkürzung:** VerdOrdenErl
 **Ausfertigungsdatum:** 1951-09-07

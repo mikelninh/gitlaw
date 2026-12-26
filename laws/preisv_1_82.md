@@ -36,8 +36,22 @@ Folgende Vorschriften sind weiterhin anzuwenden:
 
 5. Seehafen-Speditions-Tarife vom 3. April 1952 (BAnz. Nr. 72 vom 12. April 1952);
 
+6. 7.
+
+8. Verordnung PR Nr. 30/53 über die Preise bei öffentlichen Aufträgen vom 21. November 1953 (BAnz. Nr. 244 vom 18. Dezember 1953), zuletzt geändert durch die Verordnung PR Nr. 7/67 vom 12. Dezember 1967 (BAnz. Nr. 237 vom 19. Dezember 1967);
+
+9. Verordnung PR Nr. 1/72 über die Preise für Bauleistungen bei öffentlichen oder mit öffentlichen Mitteln finanzierten Aufträgen vom 6. März 1972 (BGBl. I S. 293), geändert durch Gesetz vom 18. März 1975 (BGBl. I S. 705);
+
+10. Verordnung PR Nr. 4/72 über die Bemessung des kalkulatorischen Zinssatzes vom 17. April 1972 (BAnz. Nr. 78 vom 25. April 1972);
+
+11. Verordnung PR Nr. 63/50 über einen Preisausgleich für die eisenverbrauchende Wirtschaft in West-Berlin vom 21. September 1950 (BAnz. Nr. 189 vom 30. September 1950), zuletzt geändert durch die Verordnung PR Nr. 13/67 vom 22. Dezember 1967 (BAnz. Nr. 244 vom 30. Dezember 1967);
+
+12. 13.
+
 ### § 3
 
 Diese Verordnung tritt am 1. Juni 1982 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

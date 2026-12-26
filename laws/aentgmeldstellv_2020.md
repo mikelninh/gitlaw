@@ -3,6 +3,7 @@
 **Abkürzung:** AEntGMeldStellV 2020
 **Ausfertigungsdatum:** 2020-08-27
 **Stand:** Geändert durch Art. 7 G v. 28.6.2023 I Nr. 172
+**Hinweis:** Ersetzt V 810-20-1 v. 31.8.2009 I 3000 mWv 19.9.2020
 
 ---
 

@@ -40,7 +40,13 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 1. für Gemeindeaufgaben, die in den Ländern Berlin und Hamburg wahrgenommen werden,
 
-2. für Maßnahmen der Landeseigenverwaltung oder Maßnahmen der Landesverwaltung im Bundesauftrag im Bereich des Straßenbaus, wenna)diese Maßnahmen als Ergänzung sonstiger förderfähiger Maßnahmen anzusehen sind,b)die Förderung im Umfang begrenzt und sachdienlich ist undc)die ergänzenden Landesmaßnahmen nicht anderweitig aus Bundes- oder Landesmitteln finanziert werden. diese Maßnahmen als Ergänzung sonstiger förderfähiger Maßnahmen anzusehen sind, die Förderung im Umfang begrenzt und sachdienlich ist und die ergänzenden Landesmaßnahmen nicht anderweitig aus Bundes- oder Landesmitteln finanziert werden.
+2. für Maßnahmen der Landeseigenverwaltung oder Maßnahmen der Landesverwaltung im Bundesauftrag im Bereich des Straßenbaus, wenn
+
+a) diese Maßnahmen als Ergänzung sonstiger förderfähiger Maßnahmen anzusehen sind,
+
+b) die Förderung im Umfang begrenzt und sachdienlich ist und
+
+c) die ergänzenden Landesmaßnahmen nicht anderweitig aus Bundes- oder Landesmitteln finanziert werden.
 
 (4) Finanzhilfen werden nur bei einer angemessenen Beteiligung des Empfängers gewährt.
 

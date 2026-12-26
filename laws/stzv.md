@@ -14,17 +14,19 @@ Auf Grund des § 30a Abs. 5 und des § 93 Abs. 2 Nr. 5 des Soldatengesetzes in d
 
 (1) Teilzeitbeschäftigung ist in folgenden Wehrdienstarten zulässig:
 
-1.
+1. Wehrdienst als Berufssoldatin oder Berufssoldat,
 
-2.
+2. Wehrdienst als Soldatin auf Zeit oder Soldat auf Zeit und
 
-3.
+3. Wehrdienst zur temporären Verbesserung der personellen Einsatzbereitschaft.
 
-(2) Die Teilzeitbeschäftigung ist ausnahmsweise über die Dauer von zwölf Jahren hinaus zulässig, wenn tatsächlich betreut oder gepflegt wird und zwingende dienstliche Gründe nicht entgegenstehen.
+(2) Die Teilzeitbeschäftigung ist ausnahmsweise über die Dauer von zwölf Jahren hinaus zulässig, wenn
 
-1.
+1. mindestens ein Kind unter zwölf Jahren oder
 
-2.
+2. ein pflegebedürftiger sonstiger Angehöriger
+
+tatsächlich betreut oder gepflegt wird und zwingende dienstliche Gründe nicht entgegenstehen.
 
 (3) In den Fällen des Absatzes 2 kann die Teilzeitbeschäftigung auch im Umfang von weniger als der Hälfte der regelmäßigen Arbeitszeit bewilligt werden, wenn keine zwingenden dienstlichen Gründe entgegenstehen.
 
@@ -48,19 +50,19 @@ Auf Grund des § 30a Abs. 5 und des § 93 Abs. 2 Nr. 5 des Soldatengesetzes in d
 
 (3) Als Angehörige nach Absatz 1 gelten
 
-1.
+1. Ehepartnerinnen und Ehepartner sowie deren Kinder,
 
-2.
+2. Lebenspartnerinnen und Lebenspartner,
 
-3.
+3. in gerader Linie verwandte oder verschwägerte Personen,
 
-4.
+4. Geschwister und deren Kinder,
 
-5.
+5. Ehepartnerinnen und Ehepartner der Geschwister, Lebenspartnerinnen und Lebenspartner der Geschwister, Geschwister der Ehepartnerinnen und Ehepartner und Geschwister der Lebenspartnerinnen und Lebenspartner,
 
-6.
+6. Geschwister der Eltern,
 
-7.
+7. Personen, die durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Eltern und Kind miteinander verbunden sind (Pflegeeltern und Pflegekinder).
 
 ### § 4 — Zuständigkeit für die Entscheidung
 
@@ -68,15 +70,17 @@ Auf Grund des § 30a Abs. 5 und des § 93 Abs. 2 Nr. 5 des Soldatengesetzes in d
 
 (2) Im Übrigen entscheidet die Entlassungsdienststelle über einen Antrag aus dem Kreis des Personals, für das sie zuständig ist.
 
-(3) Die Absätze 1 und 2 gelten entsprechend für die Entscheidung über einer Teilzeitbeschäftigung.
+(3) Die Absätze 1 und 2 gelten entsprechend für die Entscheidung über
 
-1.
+1. die Verlängerung,
 
-2.
+2. die Änderung und
 
-3.
+3. den Widerruf der Bewilligung sowie
 
-4.
+4. die vorzeitige Beendigung
+
+einer Teilzeitbeschäftigung.
 
 ### § 5 — Ausgestaltung der Teilzeitbeschäftigung
 
@@ -86,15 +90,17 @@ Auf Grund des § 30a Abs. 5 und des § 93 Abs. 2 Nr. 5 des Soldatengesetzes in d
 
 ### § 6 — Ausschlüsse und Beschränkungen
 
-(1) Teilzeitbeschäftigung ist grundsätzlich nicht möglich Satz 1 ist nicht anzuwenden, wenn Teilzeitbeschäftigung im Blockmodell (§ 9) beantragt wird.
+(1) Teilzeitbeschäftigung ist grundsätzlich nicht möglich
 
-1.
+1. für Führungsverwendungen mit Disziplinarbefugnis,
 
-2.
+2. bei besonderen Auslandsverwendungen einschließlich Vor- und Nachbereitungsphasen,
 
-3.
+3. für Kompaniefeldwebel und in vergleichbarer Funktion mit Anspruch auf Stellenzulage für Kompaniefeldwebel,
 
-4.
+4. für Abteilungsleiterinnen und Abteilungsleiter in Bundeswehrkrankenhäusern.
+
+Satz 1 ist nicht anzuwenden, wenn Teilzeitbeschäftigung im Blockmodell (§ 9) beantragt wird.
 
 (2) Für die Dauer der Teilnahme an einer besonderen Auslandsverwendung einschließlich der Vor- und Nachbereitungsphase oder an anderen dienstlichen Vorhaben kann eine bewilligte Teilzeitbeschäftigung durch befristete Rückkehr zur Vollzeitbeschäftigung unterbrochen werden. Die nach der Unterbrechung geleistete Teilzeitbeschäftigung gilt nicht als neuer Zeitabschnitt nach § 5 Abs. 1.
 
@@ -112,8 +118,7 @@ Auf Grund des § 30a Abs. 5 und des § 93 Abs. 2 Nr. 5 des Soldatengesetzes in d
 
 (3) Die Entlassungsdienststelle teilt die Entscheidung unverzüglich der Soldatin oder dem Soldaten schriftlich über die nächste Disziplinarvorgesetzte oder den nächsten Disziplinarvorgesetzten mit. Ist die Entlassungsdienststelle nicht zugleich personalbearbeitende Stelle, hat sie diese zu unterrichten.
 
-### § 8 — Widerruf und Änderung der Bewilligung sowie vorzeitige Beendigung der
-Teilzeitbeschäftigung
+### § 8 — Widerruf und Änderung der Bewilligung sowie vorzeitige Beendigung der Teilzeitbeschäftigung
 
 (1) Bei Entscheidungen nach § 4 Abs. 3 Nr. 2 bis 4 hat die Entlassungsdienststelle, die nicht zugleich personalbearbeitende Stelle ist, diese zu unterrichten. Vor der Entscheidung über die vorzeitige Beendigung der Teilzeitbeschäftigung haben die in § 2 Abs. 2 Satz 1 genannten Disziplinarvorgesetzten Stellung zu nehmen.
 

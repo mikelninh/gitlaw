@@ -2,7 +2,8 @@
 
 **Abkürzung:** ARegV
 **Ausfertigungsdatum:** 2007-10-29
-**Stand:** Die V tritt gem. Art. 15 Abs. 5 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2028 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 5 G v. 22.12.2023 I Nr. 405
+**Hinweis:** Die V tritt gem. Art. 15 Abs. 5 G v. 22.12.2023 I Nr. 405 mit Ablauf des 31.12.2028 außer Kraft; Die V ist gem. Art. 4 V v. 29.10.2007 I 2529 am 6.11.2007 in Kraft getreten
 
 ---
 
@@ -46,6 +47,8 @@ Das Verfahren zur Bestimmung von Erlösobergrenzen wird von Amts wegen eingeleit
 
 3. von volatilen Kostenanteilen nach § 11 Absatz 5; abzustellen ist dabei auf das Kalenderjahr, auf das die Erlösobergrenze Anwendung finden soll.
 
+Einer erneuten Festlegung der Erlösobergrenze bedarf es in diesen Fällen nicht.
+
 (4) Auf Antrag des Netzbetreibers
 
 1. erfolgt eine Anpassung der Erlösobergrenze nach Maßgabe des § 10 oder § 10a;
@@ -53,6 +56,8 @@ Das Verfahren zur Bestimmung von Erlösobergrenzen wird von Amts wegen eingeleit
 1a. erfolgt eine Anpassung der Erlösobergrenze nach Maßgabe des § 5;
 
 2. kann eine Anpassung der Erlösobergrenze erfolgen, wenn auf Grund des Eintritts eines unvorhersehbaren Ereignisses im Falle der Beibehaltung der Erlösobergrenze eine nicht zumutbare Härte für den Netzbetreiber entstehen würde.
+
+Der Antrag auf Anpassung nach Satz 1 Nr. 1 kann einmal jährlich zum 30. Juni des Kalenderjahres gestellt werden; die Anpassung erfolgt zum 1. Januar des folgenden Kalenderjahres. Der Antrag auf Anpassung nach Satz 1 Nummer 1a muss einmal jährlich zum 31. Dezember des Kalenderjahres gestellt werden; die Anpassung erfolgt zum 1. Januar des übernächsten Jahres.
 
 (5) Erfolgt eine Bestimmung des Qualitätselements nach Maßgabe des § 19, so hat die Regulierungsbehörde von Amts wegen die Erlösobergrenze entsprechend anzupassen. Satz 1 ist auf den Zu- oder Abschlag nach § 17, der im auf das Geltungsjahr folgenden Kalenderjahr ermittelt wird, entsprechend anzuwenden. Die Anpassungen nach den Sätzen 1 und 2 erfolgen höchstens einmal jährlich zum 1. Januar des folgenden Kalenderjahres.
 
@@ -112,6 +117,8 @@ Der Wert für die allgemeine Geldwertentwicklung ergibt sich aus dem durch das S
 
 4. sonstige von der Regulierungsbehörde nach § 32 Abs. 1 Nr. 3 festgelegte Parameter
 
+im Antragszeitpunkt dauerhaft und in erheblichem Umfang geändert haben. Von einer Änderung in erheblichem Umfang nach Satz 2 ist in der Regel auszugehen, wenn sich dadurch die Gesamtkosten des Netzbetreibers nach Abzug der dauerhaft nicht beeinflussbaren Kostenanteile um mindestens 0,5 Prozent erhöhen.
+
 (3) Die Parameter nach Absatz 2 Satz 2 Nr. 4 dienen insbesondere der Berücksichtigung des unterschiedlichen Erschließungs- und Anschlussgrades von Gasversorgungsnetzen. Sie müssen hinsichtlich ihrer Aussagekraft mit denjenigen nach Absatz 2 Satz 2 Nr. 1 bis 3 vergleichbar sein. Bei ihrer Auswahl ist § 13 Abs. 3 entsprechend anzuwenden.
 
 (4) Die Absätze 1 bis 3 finden bei Betreibern von Übertragungs- und Fernleitungsnetzen sowie bei Hochspannungsnetzen von Betreibern von Verteilernetzen keine Anwendung. Bei der Ermittlung der Gesamtkosten des Netzbetreibers nach Absatz 2 Satz 3 bleiben die Kosten des Hochspannungsnetzes unberücksichtigt.
@@ -126,6 +133,8 @@ Der Wert für die allgemeine Geldwertentwicklung ergibt sich aus dem durch das S
 
 2. bis zum 31. Dezember des Jahres, für das der Kapitalkostenaufschlag genehmigt wird, zu erwarten ist.
 
+Dabei ist bis einschließlich des letzten abgeschlossenen Kalenderjahres auf den tatsächlichen Bestand an betriebsnotwendigen Anlagegütern abzustellen; im Übrigen ist bis einschließlich des Kalenderjahres, für das die Anpassung der Erlösobergrenze erfolgt, auf den zu erwartenden Bestand an betriebsnotwendigen Anlagegütern abzustellen.
+
 (3) Der Kapitalkostenaufschlag ist die Summe der auf der Grundlage der Anschaffungs- und Herstellungskosten der betriebsnotwendigen Anlagegüter nach Absatz 2 ermittelten kalkulatorischen Abschreibungen nach § 6 Absatz 4 der Stromnetzentgeltverordnung oder § 6 Absatz 4 der Gasnetzentgeltverordnung, der kalkulatorischen Verzinsung nach Maßgabe der Absätze 4 bis 7 sowie der kalkulatorischen Gewerbesteuer nach Maßgabe des Absatzes 8 und des § 8 der Stromnetzentgeltverordnung oder des § 8 der Gasnetzentgeltverordnung.
 
 (4) Die kalkulatorische Verzinsung bestimmt sich als Produkt der nach den Absätzen 5 und 6 bestimmten kalkulatorischen Verzinsungsbasis und dem nach Absatz 7 bestimmten kalkulatorischen Zinssatz.
@@ -138,11 +147,15 @@ Der Wert für die allgemeine Geldwertentwicklung ergibt sich aus dem durch das S
 
 2. bis zum 31. Dezember des Jahres, für das der Kapitalkostenaufschlag genehmigt wird, zu erwarten ist.
 
+Es ist jeweils der Mittelwert aus Jahresanfangs- und Jahresendbestand anzusetzen. Dabei ist bis einschließlich des letzten abgeschlossenen Kalenderjahres auf den tatsächlichen Bestand an Netzanschlusskostenbeiträgen und Baukostenzuschüssen abzustellen; im Übrigen ist bis einschließlich des Kalenderjahres, für das die Anpassung der Erlösobergrenze erfolgt, auf den zu erwartenden Bestand an Netzanschlusskostenbeiträgen und Baukostenzuschüssen abzustellen.
+
 (7) Der auf die nach den Absätzen 5 und 6 bestimmte kalkulatorische Verzinsungsbasis anzuwendende kalkulatorische Zinssatz bestimmt sich als gewichteter Mittelwert aus kalkulatorischem Eigenkapitalzinssatz und kalkulatorischem Fremdkapitalzinssatz, wobei der kalkulatorische Eigenkapitalzinssatz mit 40 Prozent und der kalkulatorische Fremdkapitalzinssatz mit 60 Prozent zu gewichten ist. Für den kalkulatorischen Eigenkapitalzinssatz sind die nach § 7 Absatz 6 der Stromnetzentgeltverordnung oder § 7 Absatz 6 der Gasnetzentgeltverordnung für die jeweilige Regulierungsperiode geltenden kalkulatorischen Eigenkapitalzinssätze für Neuanlagen anzusetzen. Für den kalkulatorischen Fremdkapitalzinssatz bei Betreibern von Verteilernetzen sind die Zinssätze anzusetzen, die nach § 7 Absatz 7 der Stromnetzentgeltverordnung oder nach § 7 Absatz 7 der Gasnetzentgeltverordnung für die jeweilige Regulierungsperiode gelten. Bei der Bestimmung des kalkulatorischen Fremdkapitalzinssatzes für Betreiber von Übertragungs- und Fernleitungsnetzen ist für die kalkulatorische Verzinsungsbasis in dem nach Satz 1 bestimmten Umfang der sich nach Satz 5 für das jeweilige Anschaffungsjahr ergebende kalkulatorische Fremdkapitalzinssatz anzuwenden, der nach den sich aus den Sätzen 6 und 7 ergebenden Grundsätzen gewichtet wird. Für den kalkulatorischen Fremdkapitalzinssatz ist das arithmetische Mittel aus den folgenden von der Deutschen Bundesbank veröffentlichten Umlaufsrenditen oder Zinsreihen anzusetzen:
 
 1. Umlaufsrenditen inländischer Inhaberschuldverschreibungen – Anleihen von Unternehmen und
 
 2. Kredite an nichtfinanzielle Kapitalgesellschaften über 1 Million Euro, bei einer anfänglichen Zinsbindung mit einer Laufzeit von über einem Jahr bis zu fünf Jahren.
+
+Als Anschaffungsjahr für bereits fertiggestellte Anlagen ist das Kalenderjahr maßgebend, in welchem das Anlagegut nach Fertigstellung erstmals aktiviert wurde; dabei bleiben bei der Bestimmung des zur Anwendung kommenden Fremdkapitalzinssatzes frühere Aktivierungen derselben Anlagen als Anlagen im Bau außer Betracht. Im Übrigen bleibt der kalkulatorische Fremdkapitalzinssatz für ein bestimmtes Anlagegut bei Kapitalkostenaufschlägen für spätere Kalenderjahre, in welchen dieses Anlagegut in der kalkulatorischen Verzinsungsbasis zu berücksichtigen ist, unverändert. Weitere Zuschläge werden nicht gewährt.
 
 (8) Für die Ermittlung der kalkulatorischen Gewerbesteuer ist das Produkt aus der mit 40 Prozent gewichteten kalkulatorischen Verzinsungsbasis nach den Absätzen 5 und 6 und dem kalkulatorischen Eigenkapitalzinssatz gemäß Absatz 7 Satz 2 heranzuziehen. Bei der Ermittlung der kalkulatorischen Gewerbesteuer sind die Gewerbesteuermesszahl und der Gewerbesteuerhebesatz im Basisjahr zu verwenden.
 
@@ -200,6 +213,16 @@ Der Wert für die allgemeine Geldwertentwicklung ergibt sich aus dem durch das S
 
 18. Kosten aus der Erfüllung des Zahlungsanspruchs nach § 28g des Energiewirtschaftsgesetzes, wobei Erlöse aus der Erfüllung von Zahlungsansprüchen nach § 28h des Energiewirtschaftsgesetzes mit den Kosten aus der Erfüllung von Zahlungsansprüchen nach § 28g des Energiewirtschaftsgesetzes zu verrechnen sind, soweit diese Kosten im Sinne von Artikel 19 Absatz 2 Buchstabe a der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54) enthalten.
 
+Als dauerhaft nicht beeinflussbare Kostenanteile gelten bei Stromversorgungsnetzen auch solche Kosten oder Erlöse, die sich aus Maßnahmen des Netzbetreibers ergeben, die einer wirksamen Verfahrensregulierung nach der Stromnetzzugangsverordnung oder der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), unterliegen, insbesondere
+
+1. Kompensationszahlungen im Rahmen des Ausgleichsmechanismus nach Artikel 49 der Verordnung (EU) 2019/943,
+
+2. Erlöse aus dem Engpassmanagement nach Artikel 19 der Verordnung (EU) 2019/943 oder nach § 15 der Stromnetzzugangsverordnung, soweit diese entgeltmindernd nach Artikel 19 Absatz 2 und 3 der Verordnung (EU) 2019/943 oder nach § 15 Absatz 3 Satz 1 der Stromnetzzugangsverordnung geltend gemacht werden, und
+
+3. Kosten für die Beschaffung der Energie zur Erbringung von Ausgleichsleistungen, einschließlich der Kosten für die lastseitige Beschaffung.
+
+Bei Gasversorgungsnetzen gelten als dauerhaft nicht beeinflussbare Kosten auch solche Kosten oder Erlöse, die sich aus Maßnahmen des Netzbetreibers ergeben, die einer wirksamen Verfahrensregulierung nach der Gasnetzzugangsverordnung oder der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, die zuletzt durch die Verordnung (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) geändert worden ist, unterliegen. Eine wirksame Verfahrensregulierung im Sinne der Sätze 2 und 3 liegt vor, soweit eine umfassende Regulierung des betreffenden Bereichs durch vollziehbare Entscheidungen der Regulierungsbehörden oder freiwillige Selbstverpflichtungen der Netzbetreiber erfolgt ist, die Regulierungsbehörde dies nach § 32 Abs. 1 Nr. 4 festgelegt hat und es sich nicht um volatile Kostenanteile nach § 11 Absatz 5 handelt.
+
 (3) Als vorübergehend nicht beeinflussbare Kostenanteile des jeweiligen Jahres der Regulierungsperiode gelten die mit dem nach § 15 ermittelten bereinigten Effizienzwert multiplizierten Gesamtkosten nach Abzug der dauerhaft nicht beeinflussbaren Kostenanteile des Ausgangsniveaus und nach Abzug des Kapitalkostenabzugs des jeweiligen Jahres der Regulierungsperiode. In den nach Satz 1 ermittelten vorübergehend nicht beeinflussbaren Kostenanteilen sind die auf nicht zurechenbare strukturelle Unterschiede der Versorgungsgebiete beruhenden Kostenanteile enthalten.
 
 (4) Als beeinflussbare Kostenanteile des jeweiligen Jahres der Regulierungsperiode gelten die Gesamtkosten nach Abzug der dauerhaft nicht beeinflussbaren Kostenanteile des Ausgangsniveaus, nach Abzug des Kapitalkostenabzugs des jeweiligen Jahres der Regulierungsperiode und nach Abzug der vorübergehend nicht beeinflussbaren Kostenanteile nach Absatz 3.
@@ -209,6 +232,8 @@ Der Wert für die allgemeine Geldwertentwicklung ergibt sich aus dem durch das S
 1. Kosten für die Beschaffung von Treibenergie und
 
 2. Kosten für Maßnahmen der Betreiber von Elektrizitätsverteilernetzen nach § 13 Absatz 1 Satz 1 Nummer 2 des Energiewirtschaftsgesetzes in Verbindung mit § 14 Absatz 1 Satz 1 des Energiewirtschaftsgesetzes.
+
+Andere beeinflussbare oder vorübergehend nicht beeinflussbare Kostenanteile, insbesondere Kosten für die Beschaffung von Verlustenergie, deren Höhe sich in einem Kalenderjahr erheblich von der Höhe des jeweiligen Kostenanteils im vorhergehenden Kalenderjahr unterscheiden kann, gelten als volatile Kostenanteile, soweit die Regulierungsbehörde dies nach § 32 Absatz 1 Nummer 4a festgelegt hat. Kapitalkosten oder Fremdkapitalkosten gelten nicht als volatile Kostenanteile.
 
 > (+++ § 11 Abs. 2 Satz 1 Nr. 16: Zur Anwendung vgl. § 34 Abs. 8a +++)
 
@@ -263,6 +288,8 @@ Der Wert für die allgemeine Geldwertentwicklung ergibt sich aus dem durch das S
 6. die dezentralen Erzeugungsanlagen in Stromversorgungsnetzen, insbesondere die Anzahl und Leistung von Anlagen zur Erzeugung von Strom aus Wind- und solarer Strahlungsenergie oder
 
 7. die Maßnahmen, die der volkswirtschaftlich effizienten Einbindung von dezentralen Erzeugungsanlagen, insbesondere von dezentralen Anlagen zur Erzeugung von Elektrizität aus Windanlagen an Land und solarer Strahlungsenergie dienen.
+
+Bei der Bestimmung von Parametern zur Beschreibung geografischer, geologischer oder topografischer Merkmale und struktureller Besonderheiten der Versorgungsaufgabe auf Grund demografischen Wandels des versorgten Gebietes können flächenbezogene Durchschnittswerte gebildet werden. Die Vergleichsparameter können bezogen auf die verschiedenen Netzebenen von Strom- und Gasversorgungsnetzen verwendet werden; ein Vergleich einzelner Netzebenen findet nicht statt. Die Auswahl der Vergleichsparameter hat mit qualitativen, analytischen oder statistischen Methoden zu erfolgen, die dem Stand der Wissenschaft entsprechen. Durch die Auswahl der Vergleichsparameter sollen die strukturelle Vergleichbarkeit möglichst weitgehend gewährleistet sein und die Heterogenität der Aufgaben der Netzbetreiber möglichst weitgehend abgebildet werden. Dabei sind die Unterschiede zwischen Strom- und Gasversorgungsnetzen zu berücksichtigen, insbesondere der unterschiedliche Erschließungs- und Anschlussgrad von Gasversorgungsnetzen. Bei der Auswahl der Vergleichsparameter sind Vertreter der betroffenen Wirtschaftskreise und der Verbraucher rechtzeitig zu hören.
 
 (4) (weggefallen)
 
@@ -366,6 +393,8 @@ Die Netzbetreiber sind verpflichtet, auf Anforderung der Regulierungsbehörde ei
 
 9. Hochspannungsgleichstrom-Übertragungssysteme zum Ausbau der Stromübertragungskapazitäten und neue grenzüberschreitende Hochspannungsgleichstrom-Verbindungsleitungen jeweils als Pilotprojekte, die im Rahmen der Ausbauplanung für einen effizienten Netzbetrieb erforderlich sind.
 
+Als Kosten einer genehmigten Investitionsmaßnahme können Betriebs- und Kapitalkosten geltend gemacht werden. Die Genehmigungen für Investitionsmaßnahmen sind jeweils bis zum Ende derjenigen Regulierungsperiode zu befristen, in der ein Antrag gestellt worden ist. Wird ein Antrag erst nach dem Basisjahr, welches nach § 6 Absatz 1 Satz 4 für die folgende Regulierungsperiode zugrunde zu legen ist, für die folgende Regulierungsperiode gestellt, ist die Genehmigung bis zum Ende dieser folgenden Regulierungsperiode zu befristen.
+
 (1a) Soweit die Bundesnetzagentur nicht gemäß § 32 Absatz 1 Nummer 8a etwas Abweichendes festgelegt hat, können ab dem Zeitpunkt der vollständigen Inbetriebnahme der Anlagegüter der Investitionsmaßnahme oder eines Teils der Investitionsmaßnahme bis zum Ende der Regulierungsperiode, in der die Genehmigung der Investitionsmaßnahme nach Absatz 1 gilt, als Betriebskosten für die Anlagegüter, die Gegenstand der Investitionsmaßnahme sind, jährlich pauschal 0,8 Prozent der für die Investitionsmaßnahme ansetzbaren Anschaffungs- und Herstellungskosten geltend gemacht werden, abzüglich des projektspezifischen oder des pauschal festgelegten Ersatzanteils. Für den Zeitraum bis zum Zeitpunkt einer Inbetriebnahme von Anlagegütern hat die Bundesnetzagentur eine Pauschale nach § 32 Absatz 1 Nummer 8c festzulegen.
 
 (2) Erlöse aus dem Engpassmanagement nach Artikel 19 der Verordnung (EU) Nr. 2019/943 oder nach § 15 der Stromnetzzugangsverordnung, soweit diese für Maßnahmen zur Beseitigung von Engpässen nach Artikel 19 Absatz 2 Buchstabe b der Verordnung (EU) Nr. 2019/943 oder § 15 Abs. 3 Satz 1 der Stromnetzzugangsverordnung verwendet werden, sind bei der Ermittlung der aus genehmigten Investitionsmaßnahmen resultierenden Kosten in Abzug zu bringen. Satz 1 gilt entsprechend für Erlöse aus dem Engpassmanagement nach Artikel 16 der Verordnung (EG) Nr. 715/2009 (ABl. L 211 vom 14.8.2009, S. 36), die zuletzt durch die Verordnung (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) geändert worden ist, oder § 17 Absatz 4 der Gasnetzzugangsverordnung, soweit diese für Maßnahmen zur Beseitigung von Engpässen nach Artikel 16 der Verordnung (EG) Nr. 715/2009 (ABl. L 211 vom 14.8.2009, S. 36), die zuletzt durch die Verordnung (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) geändert worden ist, oder § 17 Absatz 4 der Gasnetzzugangsverordnung verwendet werden.
@@ -383,6 +412,8 @@ Die Netzbetreiber sind verpflichtet, auf Anforderung der Regulierungsbehörde ei
 4. Maßnahmen oder Teilmaßnahmen, die im Netzentwicklungsplan als Neubau in neuer Trasse enthalten sind oder
 
 5. neue Umspannanlagen, Schaltanlagen, Gasdruckregelanlagen oder Messanlagen an einem Standort, der bisher nicht als Standort für solche Anlagen genutzt wurde.
+
+Soweit die Bundesnetzagentur dies nach § 32 Absatz 1 Nummer 8 für Investitionsmaßnahmen eines bestimmten Typs festlegt, ist für diese ebenfalls grundsätzlich kein Ersatzanteil abzuziehen. Im Fall von Änderungsanträgen zu Erweiterungs- und Umstrukturierungsinvestitionen, für die eine Investitionsmaßnahme bereits vor dem 17. September 2016 durch die Regulierungsbehörde genehmigt worden ist, bleibt der in dieser Genehmigung festgesetzte Ersatzanteil unverändert und ist auf die beantragten Änderungen anzuwenden.
 
 (3) Der Antrag auf Genehmigung von Investitionsmaßnahmen ist spätestens neun Monate vor Beginn des Kalenderjahres, in dem die Investition erstmals ganz oder teilweise kostenwirksam werden soll, bei der Bundesnetzagentur zu stellen. Der Antrag muss eine Analyse des nach Absatz 1 ermittelten Investitionsbedarfs enthalten. Diese soll insbesondere auf Grundlage der Angaben der Übertragungsnetzbetreiber in den Netzzustands- und Netzausbauberichten nach § 12 Abs. 3a des Energiewirtschaftsgesetzes erstellt werden; bei Fernleitungsnetzbetreibern soll der Antrag entsprechende Angaben enthalten. Der Antrag hat Angaben zu enthalten, ab wann, in welcher Höhe und für welchen Zeitraum die Investitionen erfolgen und kostenwirksam werden sollen. Der Zeitraum der Kostenwirksamkeit muss sich hierbei an der betriebsgewöhnlichen Nutzungsdauer der jeweiligen Anlagengruppe orientieren. Die betriebsgewöhnlichen Nutzungsdauern der jeweiligen Anlagengruppen ergeben sich aus Anlage 1 der Gasnetzentgeltverordnung und Anlage 1 der Stromnetzentgeltverordnung. Die Angaben im Antrag müssen einen sachkundigen Dritten in die Lage versetzen, ohne weitere Informationen das Vorliegen der Genehmigungsvoraussetzungen prüfen und eine Entscheidung treffen zu können.
 
@@ -458,6 +489,22 @@ Die Regulierungsbehörde ermittelt die zur Bestimmung der Erlösobergrenzen nach
 
 5. zur Durchführung der Effizienzvergleiche und relativen Referenznetzanalysen für Betreiber von Übertragungs- und Fernleitungsnetzen nach § 22;
 
+die Netzbetreiber sind insoweit zur Auskunft verpflichtet. Im Übrigen ermittelt sie insbesondere die erforderlichen Tatsachen
+
+1. zur Anpassung der Erlösobergrenze nach § 4 Abs. 4,
+
+2. zur Ausgestaltung des Erweiterungsfaktors nach § 10,
+
+3. zur Ermittlung der bereinigten Effizienzwerte nach § 15 und der individuellen Effizienzvorgaben nach § 16,
+
+4. zu den Anforderungen an die Berichte nach § 21,
+
+5. zur Genehmigung von Investitionsmaßnahmen nach § 23,
+
+6. zur Festlegung nach § 32 Absatz 2 Satz 2 und
+
+7. zur Durchführung der Aufgaben nach § 17 sowie zur Festlegung nach § 32 Absatz 1 Nummer 5a.
+
 ### § 28 — Mitteilungspflichten
 
 Die Netzbetreiber teilen der Regulierungsbehörde mit
@@ -477,6 +524,8 @@ Die Netzbetreiber teilen der Regulierungsbehörde mit
 7. (weggefallen)
 
 8. den Übergang von Netzen, Netzzusammenschlüsse und -aufspaltungen nach § 26, insbesondere den Übergang oder die Addition von Erlösobergrenzen nach § 26 Abs. 1; die Netzbetreiber haben darüber hinaus unverzüglich den Übergang des Netzbetriebs anzuzeigen, soweit sich ein Wechsel des zuständigen Netzbetreibers ergeben hat.
+
+Die Netzbetreiber haben darüber hinaus der Bundesnetzagentur sowie der zuständigen Landesregulierungsbehörde jährlich zum 31. März die Zahl der am 31. Dezember des Vorjahres unmittelbar oder mittelbar angeschlossenen Kunden sowie die Belegenheit des Elektrizitäts- und Gasverteilernetzes bezogen auf Bundesländer mitzuteilen.
 
 ### § 29 — Übermittlung von Daten
 
@@ -598,6 +647,8 @@ Soweit die für die Bestimmung der Erlösobergrenze nach § 4 Abs. 1, insbesonde
 
 2. die Anwendung dieser Vorschriften erforderlich ist, um hinsichtlich des Kapitalkostenanteils der Netzkosten im Sinne des § 3a der Stromnetzentgeltverordnung ein Ermittlungsergebnis herbeizuführen, das sich ergeben hätte, wenn die Kapitalkosten im Sinne des § 3a der Stromnetzentgeltverordnung für die Ermittlung von Erlösobergrenzen nach dieser Verordnung in die allgemeine Netzkostenermittlung nach § 3 Absatz 1 Satz 1 der Stromnetzentgeltverordnung einbezogen worden wären.
 
+Im Übrigen ist diese Verordnung nicht auf die Kosten von Offshore-Anbindungsleitungen anzuwenden.
+
 (14) Abweichend von Absatz 7a gelten bis zum 31. Dezember 2023 für die Kapitalkosten von Offshore-Anbindungsleitungen nach § 32b der Stromnetzentgeltverordnung, die in der Zeit vom 1. Januar 2017 bis zum 31. Dezember 2019 fertiggestellt und in Betrieb genommen worden sind, die Grundsätze für Investitionsmaßnahmen nach § 23. § 23 Absatz 1 Satz 2 Nummer 5 wird bis zum 31. Dezember 2023 in der bis zum 21. März 2019 geltenden Fassung auf diese Kapitalkosten angewendet; auf Betriebskosten ist die Regelung nicht anzuwenden.
 
 (15) Abweichend von § 5 Absatz 1 Satz 1 dürfen Netzbetreiber Kosten, die vor dem 1. Oktober 2021 durch die Vorbereitung der Umsetzung der Änderungen in den §§ 13, 13a und 14 Absatz 1c des Energiewirtschaftsgesetzes durch Artikel 1 Nummer 9, 10 und 13 des Gesetzes vom 13. Mai 2019 (BGBl. I S. 706) entstehen, als zusätzliche zulässige Erlöse in das Regulierungskonto einbeziehen. Kosten ab dem 1. Oktober 2021, die erforderlich sind zur Implementierung, zur Weiterentwicklung und zum Betrieb der notwendigen Betriebsmittel zur Erfüllung der gemeinsamen Kooperationsverpflichtung der Netzbetreiber für den bundesweiten Datenaustausch nach § 11 Absatz 1 Satz 4, nach den §§ 13, 13a und § 14 Absatz 1c des Energiewirtschaftsgesetzes vom 7. Juli 2005 (BGBl. I S. 1970, 3621), das zuletzt durch Artikel 1 des Gesetzes vom 16. Juli 2021 (BGBl. I S. 3026) geändert worden ist, dürfen als zusätzliche zulässige Erlöse in das Regulierungskonto einbezogen werden,
@@ -605,6 +656,8 @@ Soweit die für die Bestimmung der Erlösobergrenze nach § 4 Abs. 1, insbesonde
 1. wenn die mit ihnen verbundenen Dienstleistungen unentgeltlich und diskriminierungsfrei allen verpflichteten Netzbetreibern zur Verfügung gestellt werden und
 
 2. soweit sie vor dem 1. Januar 2024 entstanden sind.
+
+Die sich aus den Sätzen 1 und 2 ergebende zusätzliche Differenz ist nach § 5 Absatz 3 Satz 1 zu genehmigen, wenn die zusätzlichen Kosten effizient sind und nicht bereits auf Grund anderer Regelungen dieser Verordnung in den zulässigen Erlösen nach § 4 berücksichtigt wurden.
 
 ### § 34a — Ergänzende Übergangsregelungen für Kapitalkosten der Betreiber von Energieverteilernetzen
 
@@ -624,7 +677,9 @@ Soweit die für die Bestimmung der Erlösobergrenze nach § 4 Abs. 1, insbesonde
 
 5. im fünften Jahr der vierten Regulierungsperiode um 100 Prozent.
 
-### § 35 — Ergänzende Übergangsregelungen für Kapitalkosten der Betreiber
+Der nach den Sätzen 1 und 2 ermittelte Betrag wird in der Erlösobergrenze berücksichtigt und diese entsprechend angepasst.
+
+### § 35 — Ergänzende Übergangsregelungen für Kapitalkosten der Betreiber von Übertragungs- und Fernleitungsnetzen
 
 (1) § 23 Absatz 1 bis 5 ist für Übertragungs- und Fernleitungsnetzbetreiber ab der fünften Regulierungsperiode nicht mehr anzuwenden.
 
@@ -642,6 +697,8 @@ Soweit die für die Bestimmung der Erlösobergrenze nach § 4 Abs. 1, insbesonde
 
 2. sonstige Änderungsanträge zur Anpassung einer Genehmigung während ihrer Geltungsdauer bis zum Ablauf der vierten Regulierungsperiode.
 
+Im Falle der Verlängerung einer Genehmigung infolge eines Änderungsantrags nach Absatz 4 Satz 2 Nummer 1 können Übertragungsnetzbetreiber ab Beginn der vierten Regulierungsperiode für den Zeitraum bis zu der vollständigen Inbetriebnahme der jeweiligen Anlagegüter als Betriebskosten für die Anlagegüter, die Gegenstand der verlängerten Investitionsmaßnahme sind, abweichend von § 34 Absatz 11 Satz 2 jährlich pauschal 0,2 Prozent der für die Investitionsmaßnahme ansetzbaren Anschaffungs- und Herstellungskosten geltend machen.
+
 (5) § 23 Absatz 2a ist ab der vierten Regulierungsperiode nicht mehr anzuwenden. Die für den Zeitraum der dritten Regulierungsperiode nach § 23 Absatz 2a aufzulösenden Beträge sind, soweit bereits in der Erlösobergrenze kostenmindernd angesetzt, den jeweiligen Übertragungs- und Fernleitungsnetzbetreibern zu erstatten. Ausgenommen von einer Erstattung nach Satz 2 ist die Summe der für den gesamten Zeitraum der dritten Regulierungsperiode aufzulösenden Beträge nach § 23 Absatz 2a, soweit sie den anteilig im jeweiligen Abzugsbetrag enthaltenen jeweiligen Betriebskostenpauschalen zuzuordnen sind. Für die Erstattung nach den Sätzen 2 und 3 ist § 5 mit Ausnahme von Absatz 2 anzuwenden und Absatz 3 mit der Maßgabe, dass die Annuität ohne Verzinsung bestimmt wird. Eine Erstattung der für den Zeitraum der zweiten Regulierungsperiode nach § 23 Absatz 2a aufzulösenden Beträge ist ausgeschlossen.
 
 (6) Betreiber von Fernleitungsnetzen können einen Antrag nach § 4 Absatz 4 Satz 1 Nummer 1 in Verbindung mit § 10a erstmals zum 30. Juni 2022 stellen. Betreiber von Übertragungsnetzen können einen Antrag nach § 4 Absatz 4 Satz 1 Nummer 1 in Verbindung mit § 10a erstmals zum 30. Juni 2023 stellen. Für die der Investitionsmaßnahme zugrunde liegenden Anlagegüter darf bis zum Ablauf der Wirksamkeit der Genehmigung der Investitionsmaßnahme kein weiterer Kapitalkostenaufschlag nach § 4 Absatz 4 Satz 1 Nummer 1 in Verbindung mit § 10a genehmigt werden.
@@ -650,15 +707,59 @@ Soweit die für die Bestimmung der Erlösobergrenze nach § 4 Abs. 1, insbesonde
 
 ### Anlage 1 — (zu § 7)
 
+(Fundstelle: BGBl. I 2011, 3035; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 Die Festsetzung der Erlösobergrenze nach den §§ 4 bis 16 erfolgt in der ersten Regulierungsperiode nach der folgenden Formel:
+
+EOt = KAdnb,t + (KAvnb,0 + (1 – Vt) · KAb,0) · (VPIt /VPI₀ – PFt) · EFt + Qt + (VKt – VK₀).
 
 Ab der zweiten Regulierungsperiode erfolgt die Festsetzung der Erlösobergrenze nach den §§ 4 bis 16 nach der folgenden Formel:
 
+EOt = KAdnb,t + (KAvnb,0 + (1 – Vt) · KAb,0) · (VPIt /VPI₀ – PFt) · EFt + Qt + (VKt – VK₀) + St.
+
+Ab der dritten Regulierungsperiode erfolgt die Festsetzung der Erlösobergrenze nach den §§ 4 bis 17 für die Betreiber von Elektrizitäts- und Gasversorgungsnetzen nach der folgenden Formel:
+
+[Abbildung: siehe amtliche Fassung] .
+
+Dabei ist:
+
+| EOt | Erlösobergrenze aus Netzentgelten, die im Jahr t der jeweiligen Regulierungsperiode nach Maßgabe des § 4 Anwendung findet. |
+| --- | --- |
+| KAdnb,t | Dauerhaft nicht beeinflussbarer Kostenanteil nach § 11 Absatz 2, der für das Jahr t der jeweiligen Regulierungsperiode unter Berücksichtigung der Änderungen nach § 4 Absatz 3 Satz 1 Nummer 2 Anwendung findet. |
+| KAvnb,0 | Vorübergehend nicht beeinflussbarer Kostenanteil nach § 11 Absatz 3 im Basisjahr. |
+| KAvnb,t | Vorübergehend nicht beeinflussbarer Kostenanteil nach § 11 Absatz 3, der für das Jahr t der jeweiligen Regulierungsperiode anzuwenden ist. |
+| Vt | Verteilungsfaktor für den Abbau der Ineffizienzen, der im Jahr t der jeweiligen Regulierungsperiode nach Maßgabe des § 16 Anwendung findet. |
+| KAb,0 | Beeinflussbarer Kostenanteil nach § 11 Absatz 4 im Basisjahr. Er entspricht den Ineffizienzen nach § 15 Absatz 3. |
+| KAb,t | Beeinflussbarer Kostenanteil nach § 11 Absatz 4, der für das Jahr t der jeweiligen Regulierungsperiode anzuwenden ist. |
+| B₀ | Bonus nach § 12a im Basisjahr. |
+| T | Dauer der jeweiligen Regulierungsperiode in Jahren. |
+| VPIt | Verbraucherpreisgesamtindex, der nach Maßgabe des § 8 Satz 2 für das Jahr t der jeweiligen Regulierungsperiode Anwendung findet. |
+| VPI₀ | Durch das Statistische Bundesamt veröffentlichter Verbraucherpreisgesamtindex für das Basisjahr. |
+| PFt | Genereller sektoraler Produktivitätsfaktor nach Maßgabe des § 9, der die Veränderungen des generellen sektoralen Produktivitätsfaktors für das Jahr t der jeweiligen Regulierungsperiode im Verhältnis zum ersten Jahr der Regulierungsperiode wiedergibt. In Analogie zu dem Term VPIt/VPI₀ ist PFt dabei durch Multiplikation der einzelnen Jahreswerte einer Regulierungsperiode zu bilden. |
+| KKAt | Kapitalkostenaufschlag nach § 10a, der für das Jahr t der jeweiligen Regulierungsperiode anzuwenden ist. |
+| EFt | Erweiterungsfaktor nach Maßgabe des § 10 für das Jahr t der jeweiligen Regulierungsperiode. |
+| Qt | Bei Betreibern von Elektrizitäts- und Gasverteilernetzen die Zu- und Abschläge auf die Erlösobergrenze nach Maßgabe des § 19 im Jahr t der jeweiligen Regulierungsperiode; bei Betreibern von Übertragungsnetzen die Zu- und Abschläge auf die Erlösobergrenze nach Maßgabe des § 17 im Jahr t der jeweiligen Regulierungsperiode. |
+| St | Summe der Zu- und Abschläge auf die Erlösobergrenze nach § 5 Absatz 3. |
+| VKt | volatiler Kostenanteil, der nach § 11 Absatz 5 im Jahr t der jeweiligen Regulierungsperiode Anwendung findet. |
+| VK₀ | volatiler Kostenanteil nach § 11 Absatz 5 im Basisjahr. |
+
+Das Basisjahr bestimmt sich jeweils nach Maßgabe des § 6 Absatz 1.
+
+> (+++ Anlage 1: Aufgrund offensichtlicher Unrichtigkeit war gem. Art. 1 Nr. 29 Buchst. a V v. 14.9.2016 I 2147 nach Satz 2 ein neuer Satz 3 einzufügen +++) (+++ Anlage 1: Aufgrund offensichtlicher Unrichtigkeit war gem. Art. 1 Nr. 19 Buchst. a V v. 27.7.2021 I 3229 Satz 3 zu ändern +++)
+
 ### Anlage 2 — (zu § 10)
+
+(Fundstelle: BGBl. I 2007, 2542)
+
+Die Ermittlung eines Erweiterungsfaktors nach § 10 erfolgt nach der folgenden Formel:
 
 Für die Spannungsebenen Mittelspannung und Niederspannung (Strom) oder die Ebene der Gesamtheit aller Leitungsnetze unabhängig von Druckstufen (Gas) ist:
 
+[Abbildung: siehe amtliche Fassung]
+
 Für die Umspannebenen Hochspannung/Mittelspannung und Mittelspannung/Niederspannung (Strom) oder die Ebene der Gesamtheit aller Regelanlagen unabhängig von der Druckstufe (Gas) ist:
+
+[Abbildung: siehe amtliche Fassung]
 
 Dabei ist:
 
@@ -676,29 +777,45 @@ Lt,i Höhe der Last in der Ebene i im Jahr t der jeweiligen Regulierungsperiode.
 
 L0,i Höhe der Last in der Ebene i im Basisjahr.
 
+Der Erweiterungsfaktor für das gesamte Netz ist der gewichtete Mittelwert über alle Netzebenen.
+
 ### Anlage 2a — (zu § 6)
+
+(Fundstelle: BGBl. I 2016, 2155; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(1) Die Ermittlung des Kapitalkostenabzugs nach § 6 Absatz 3 eines Jahres der jeweiligen Regulierungsperiode erfolgt anhand der folgenden Formel; wobei der Kapitalkostenabzug keine Werte kleiner als null annehmen darf:
+
+KKAbt = KK₀ — KKt
+
+(2) Die Ermittlung der Kapitalkosten im Basisjahr erfolgt auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 anhand folgender Formel:
+
+KK₀ = AB₀ + EKZ₀ + GewSt₀ + FKZ₀
+
+(3) Die Ermittlung der fortgeführten Kapitalkosten im jeweiligen Jahr der Regulierungsperiode erfolgt auf der Grundlage des fortgeführten Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 anhand folgender Formel:
+
+KKt = ABt + EKZt + GewStt + FKZt
 
 Dabei ist:
 
 KKAbt Kapitalkostenabzug nach § 6 Absatz 3, die im Jahr t der jeweiligen Regulierungsperiode anzuwenden ist,
 
-KK0 Kapitalkosten nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
+KK₀ Kapitalkosten nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
 
 KKt Kapitalkosten nach § 6 Absatz 3 auf der Grundlage des fortgeführten Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Jahr t der jeweiligen Regulierungsperiode,
 
-AB0 Kalkulatorische Abschreibungen nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
+AB₀ Kalkulatorische Abschreibungen nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
 
 ABt Kalkulatorische Abschreibungen nach § 6 Absatz 3 auf der Grundlage des fortgeführten Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Jahr t der jeweiligen Regulierungsperiode,
 
-EKZ0 Kalkulatorische Eigenkapitalverzinsung nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
+EKZ₀ Kalkulatorische Eigenkapitalverzinsung nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
 
 EKZt Kalkulatorische Eigenkapitalverzinsung nach § 6 Absatz 3 auf der Grundlage des fortgeführten Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Jahr t der jeweiligen Regulierungsperiode,
 
-GewSt0 Kalkulatorische Gewerbesteuer nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
+GewSt₀ Kalkulatorische Gewerbesteuer nach § 6 Absatz 3 auf der Grundlage des Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
 
 GewStt Kalkulatorische Gewerbesteuer nach § 6 Absatz 3 auf der Grundlage des fortgeführten Bestands betriebsnotwendiger Anlagegüter des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Jahr t der jeweiligen Regulierungsperiode,
 
-FKZ0 Fremdkapitalzinsen nach § 6 Absatz 3 auf der Grundlage des Inhalts des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
+FKZ₀ Fremdkapitalzinsen nach § 6 Absatz 3 auf der Grundlage des Inhalts des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Basisjahr,
 
 FKZt Fremdkapitalzinsen nach § 6 Absatz 3 auf der Grundlage des fortgeführten Inhalts des Ausgangsniveaus nach § 6 Absatz 1 und 2 im Jahr t der jeweiligen Regulierungsperiode.
 
@@ -728,7 +845,17 @@ FKZt Fremdkapitalzinsen nach § 6 Absatz 3 auf der Grundlage des fortgeführten 
 
 ### Anlage 3 — (zu § 12)
 
-1. Die anzuwendenden Methoden bei der Durchführung des Effizienzvergleichs nach § 12 sind die a)Dateneinhüllungsanalyse (Data Envelopment Analysis – DEA) undb)Stochastische Effizienzgrenzenanalyse (Stochastic Frontier Analysis – SFA).DEA im Sinne dieser Verordnung ist eine nicht-parametrische Methode, in der die optimalen Kombinationen von Aufwand und Leistung aus einem linearen Optimierungsproblem resultieren. Durch die DEA erfolgt die Bestimmung einer Effizienzgrenze aus den Daten aller in den Effizienzvergleich einzubeziehenden Unternehmen und die Ermittlung der relativen Positionen der einzelnen Unternehmen gegenüber dieser Effizienzgrenze. Dateneinhüllungsanalyse (Data Envelopment Analysis – DEA) und Stochastische Effizienzgrenzenanalyse (Stochastic Frontier Analysis – SFA). Die SFA ist eine parametrische Methode, die einen funktionalen Zusammenhang zwischen Aufwand und Leistung in Form einer Kostenfunktion herstellt. Im Rahmen der SFA werden die Abweichungen zwischen den tatsächlichen und den regressionsanalytisch geschätzten Kosten in einen symmetrisch verteilten Störterm und eine positiv verteilte Restkomponente zerlegt. Die Restkomponente ist Ausdruck von Ineffizienz. Es wird somit von einer schiefen Verteilung der Restkomponente ausgegangen.
+(Fundstelle: BGBl. I 2007, 2543)
+
+1. Die anzuwendenden Methoden bei der Durchführung des Effizienzvergleichs nach § 12 sind die
+
+a) Dateneinhüllungsanalyse (Data Envelopment Analysis – DEA) und
+
+b) Stochastische Effizienzgrenzenanalyse (Stochastic Frontier Analysis – SFA).
+
+DEA im Sinne dieser Verordnung ist eine nicht-parametrische Methode, in der die optimalen Kombinationen von Aufwand und Leistung aus einem linearen Optimierungsproblem resultieren. Durch die DEA erfolgt die Bestimmung einer Effizienzgrenze aus den Daten aller in den Effizienzvergleich einzubeziehenden Unternehmen und die Ermittlung der relativen Positionen der einzelnen Unternehmen gegenüber dieser Effizienzgrenze.
+
+Die SFA ist eine parametrische Methode, die einen funktionalen Zusammenhang zwischen Aufwand und Leistung in Form einer Kostenfunktion herstellt. Im Rahmen der SFA werden die Abweichungen zwischen den tatsächlichen und den regressionsanalytisch geschätzten Kosten in einen symmetrisch verteilten Störterm und eine positiv verteilte Restkomponente zerlegt. Die Restkomponente ist Ausdruck von Ineffizienz. Es wird somit von einer schiefen Verteilung der Restkomponente ausgegangen.
 
 2. Die Effizienzgrenze wird von den Netzbetreibern mit dem besten Verhältnis zwischen netzwirtschaftlicher Leistungserbringung und Aufwand gebildet. Für Netzbetreiber, die im Effizienzvergleich als effizient ausgewiesen werden, gilt ein Effizienzwert in Höhe von 100 Prozent, für alle anderen Netzbetreiber ein entsprechend niedrigerer Wert.
 
@@ -736,9 +863,19 @@ FKZt Fremdkapitalzinsen nach § 6 Absatz 3 auf der Grundlage des fortgeführten 
 
 4. Bei der Durchführung einer DEA sind konstante Skalenerträge zu unterstellen.
 
-5. Die Regulierungsbehörde führt für die parametrische Methode und für die nicht-parametrische Methode Analysen zur Identifikation von extremen Effizienzwerten (Ausreißern) durch, die dem Stand der Wissenschaft entsprechen müssen. Ermittelte Ausreißer in dem Sinne, dass sie eine besonders hohe Effizienz aufweisen, werden mit einem Effizienzwert von 100 Prozent festgesetzt. Ausreißer in dem Sinne, dass sie eine besonders niedrige Effizienz aufweisen, erhalten den Mindesteffizienzwert nach § 12 Abs. 4 Satz 1. Bei der nicht-parametrischen Methode gilt ein Wert dann als Ausreißer, wenn er für einen überwiegenden Teil des Datensatzes als Effizienzmaßstab gelten würde. Zur Ermittlung von Ausreißern sind statistische Tests durchzuführen. Dabei ist die mittlere Effizienz aller Netzbetreiber einschließlich der potenziellen Ausreißer mit der mittleren Effizienz der Netzbetreiber zu vergleichen, die sich bei Ausschluss der potenziellen Ausreißer ergeben würde. Der dabei festgestellte Unterschied ist mit einer Vertrauenswahrscheinlichkeit von mindestens 95 Prozent zu identifizieren. Die auf diese Weise festgestellten Ausreißer sind aus dem Datensatz zu entfernen. Ergänzend ist eine Analyse der Supereffizienzwerte durchzuführen. Dabei sind diejenigen Ausreißer aus dem Datensatz zu entfernen, deren Effizienzwerte den oberen Quartilswert um mehr als den 1,5fachen Quartilsabstand übersteigen. Der Quartilsabstand ist dabei definiert als die Spannweite der zentralen 50 Prozent eines Datensatzes. Bei der parametrischen Methode gilt ein Wert dann als Ausreißer, wenn er die Lage der ermittelten Regressionsgerade zu einem erheblichen Maß beeinflusst. Zur Ermittlung des erheblichen Einflusses sind statistische Tests durchzuführen, mit denen ein numerischer Wert für den Einfluss zu ermitteln ist. Liegt der ermittelte Wert über einem methodisch angemessenen kritischen Wert, so ist der Ausreißer aus dem Datensatz zu entfernen. Methoden, die zur Anwendung kommen können, sind insbesondere Cooks-Distance, DFBETAS, DFFITS, Covariance-Ratio oder Robuste Regression.
+5. Die Regulierungsbehörde führt für die parametrische Methode und für die nicht-parametrische Methode Analysen zur Identifikation von extremen Effizienzwerten (Ausreißern) durch, die dem Stand der Wissenschaft entsprechen müssen. Ermittelte Ausreißer in dem Sinne, dass sie eine besonders hohe Effizienz aufweisen, werden mit einem Effizienzwert von 100 Prozent festgesetzt. Ausreißer in dem Sinne, dass sie eine besonders niedrige Effizienz aufweisen, erhalten den Mindesteffizienzwert nach § 12 Abs. 4 Satz 1.
+
+Bei der nicht-parametrischen Methode gilt ein Wert dann als Ausreißer, wenn er für einen überwiegenden Teil des Datensatzes als Effizienzmaßstab gelten würde. Zur Ermittlung von Ausreißern sind statistische Tests durchzuführen. Dabei ist die mittlere Effizienz aller Netzbetreiber einschließlich der potenziellen Ausreißer mit der mittleren Effizienz der Netzbetreiber zu vergleichen, die sich bei Ausschluss der potenziellen Ausreißer ergeben würde. Der dabei festgestellte Unterschied ist mit einer Vertrauenswahrscheinlichkeit von mindestens 95 Prozent zu identifizieren. Die auf diese Weise festgestellten Ausreißer sind aus dem Datensatz zu entfernen. Ergänzend ist eine Analyse der Supereffizienzwerte durchzuführen. Dabei sind diejenigen Ausreißer aus dem Datensatz zu entfernen, deren Effizienzwerte den oberen Quartilswert um mehr als den 1,5fachen Quartilsabstand übersteigen. Der Quartilsabstand ist dabei definiert als die Spannweite der zentralen 50 Prozent eines Datensatzes.
+
+Bei der parametrischen Methode gilt ein Wert dann als Ausreißer, wenn er die Lage der ermittelten Regressionsgerade zu einem erheblichen Maß beeinflusst. Zur Ermittlung des erheblichen Einflusses sind statistische Tests durchzuführen, mit denen ein numerischer Wert für den Einfluss zu ermitteln ist. Liegt der ermittelte Wert über einem methodisch angemessenen kritischen Wert, so ist der Ausreißer aus dem Datensatz zu entfernen. Methoden, die zur Anwendung kommen können, sind insbesondere Cooks-Distance, DFBETAS, DFFITS, Covariance-Ratio oder Robuste Regression.
 
 ### Anlage 4 — (zu § 26)
+
+(Fundstelle: BGBl. I 2016, 2157)
+
+Die Ermittlung des Anteils der Erlösobergrenze nach § 26 Absatz 3 bis 5 erfolgt anhand der folgenden Formel:
+
+[Abbildung: siehe amtliche Fassung]
 
 Dabei ist:
 
@@ -755,6 +892,8 @@ vermNEt Die in der nach § 32 Absatz 1 Nummer 1 ursprünglich für den abgebende
 vorgNKt Die in der nach § 32 Absatz 1 Nummer 1 ursprünglich für den abgebenden Netzbetreiber festgelegten Erlösobergrenze des Jahres t der Regulierungsperiode enthaltenen vorgelagerten Netzkosten nach § 11 Absatz 2 Satz 1 Nummer 4.
 
 ### Anlage 5 — (zu § 17 Absatz 1 und 2)
+
+(Fundstelle: BGBl. I 2021, 3234)
 
 Als Kosten nach § 17 Absatz 1 und 2 sind folgende Kosten und Erlöse anzuwenden:
 
@@ -774,4 +913,8 @@ Als Kosten nach § 17 Absatz 1 und 2 sind folgende Kosten und Erlöse anzuwenden
 
 8. Kosten und Erlöse aus dem Abruf zuschaltbarer Lasten zum Zwecke des Engpassmanagements sowie
 
-9. Kosten und Erlöse aus grenzüberschreitendem Redispatch und Countertrading einschließlich der von deutschen Übertragungsnetzbetreibern zu tragenden Anteile im Rahmen der Capacity Allocation & Congestion Management-Methode nach Artikel 74 der Verordnung (EU) 2015/1222 der Kommission vom 24. Juli 2015 zur Festlegung einer Leitlinie für die Kapazitätsvergabe und das Engpassmanagement (ABl. L 1976 vom 25.7.2015, S. 24), die zuletzt durch die Durchführungsverordnung (EU) 2021/280 (ABl. L 62 vom 23.3.2021, S. 24) geändert worden ist, mit Ausnahme von a)Kosten aus dem trilateralen Redispatch Deutschland – Frankreich – Schweiz undb)Kostenanteilen für Überlastungen auf ausländischen Leitungen oder Netzbetriebsmitteln, die auf Ringflüsse zurückzuführen sind. Kosten aus dem trilateralen Redispatch Deutschland – Frankreich – Schweiz und Kostenanteilen für Überlastungen auf ausländischen Leitungen oder Netzbetriebsmitteln, die auf Ringflüsse zurückzuführen sind.
+9. Kosten und Erlöse aus grenzüberschreitendem Redispatch und Countertrading einschließlich der von deutschen Übertragungsnetzbetreibern zu tragenden Anteile im Rahmen der Capacity Allocation & Congestion Management-Methode nach Artikel 74 der Verordnung (EU) 2015/1222 der Kommission vom 24. Juli 2015 zur Festlegung einer Leitlinie für die Kapazitätsvergabe und das Engpassmanagement (ABl. L 1976 vom 25.7.2015, S. 24), die zuletzt durch die Durchführungsverordnung (EU) 2021/280 (ABl. L 62 vom 23.3.2021, S. 24) geändert worden ist, mit Ausnahme von
+
+a) Kosten aus dem trilateralen Redispatch Deutschland – Frankreich – Schweiz und
+
+b) Kostenanteilen für Überlastungen auf ausländischen Leitungen oder Netzbetriebsmitteln, die auf Ringflüsse zurückzuführen sind.

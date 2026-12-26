@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10
-Deutschen Mark (Gedenkmünze 40 Jahre Bundesrepublik Deutschland)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 10 Deutschen Mark (Gedenkmünze 40 Jahre Bundesrepublik Deutschland)
 
 **Abkürzung:** Münz10DMBek 1989
 **Ausfertigungsdatum:** 1989-03-30
@@ -16,14 +15,32 @@ Deutschen Mark (Gedenkmünze 40 Jahre Bundesrepublik Deutschland)
 
 (4) Das Gepräge auf beiden Seiten ist erhaben und wird von einem schützenden glatten Randstab umgeben.
 
-(5) Die Bildseite zeigt die Wappen der 11 Bundesländer, die kreisförmig angeordnet und durch Seile miteinander verbunden sind. Die Anordnung der Seile läßt in der Mitte die Zahl 40 erkennen.
+(5) Die Bildseite zeigt die Wappen der 11 Bundesländer, die kreisförmig angeordnet und durch Seile miteinander verbunden sind. Die Anordnung der Seile läßt in der Mitte die Zahl 40 erkennen. Die Umschrift lautet:
+
+"BUNDESREPUBLIK DEUTSCHLAND
+
+- 1949 - 1989 -".
 
 (6) Die Wertseite trägt einen Adler, die Jahreszahl 1989, das Münzzeichen "G" der Staatlichen Münze Karlsruhe und die Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND
+
+10 DEUTSCHE MARK".
 
 (7) Die Jahreszahl ist - unterteilt in "19" und "89" - beiderseits der Wertziffer 10 angebracht. Das Münzzeichen "G" steht neben dem rechten Fang des Adlers.
 
 (8) Der glatte Münzrand enthält in vertiefter Prägung die Inschrift:
 
+"40 JAHRE FRIEDEN UND FREIHEIT".
+
 (9) Zwischen Ende und Anfang der Randschrift ist ein fünfeckiger Stern eingeprägt.
 
+(10) Der Entwurf der Münze stammt von Reinhart Heinsdorff, Ottmaring.
+
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Fundstelle: BGBl. I 1989, 658)
+
+[Abbildung: siehe amtliche Fassung]

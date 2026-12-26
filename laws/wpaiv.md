@@ -46,15 +46,43 @@ Diese Verordnung ist anzuwenden auf:
 
 (1) Eine Anzeige nach § 23 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes an die Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt) hat zu enthalten, soweit die Daten verfügbar sind:
 
-1. zur anzeigepflichtigen Person und zur Person, die die Anzeige für die anzeigepflichtige Person vornimmt,a)den Vor- und Familiennamen oder bei juristischen Personen den Namen undb)die Geschäftsanschrift, den Vor- und Familiennamen oder bei juristischen Personen den Namen und die Geschäftsanschrift,
+1. zur anzeigepflichtigen Person und zur Person, die die Anzeige für die anzeigepflichtige Person vornimmt,
 
-2. eine Beschreibung des Geschäfts im Sinn des § 23 Absatz 1 des Wertpapierhandelsgesetzes mit Angaben zua)Art des Geschäfts, bei einem Kundengeschäft insbesondere, ob es sich aus Kundensicht um einen Kauf oder Verkauf handelt,b)Ort, Datum und Uhrzeit der Auftragserteilung und der Geschäftsausführung,c)den Auftragsmerkmalen, insbesondere zur Gültigkeit des Auftrags oder zu Orderlimitierungen,d)dem Finanzinstrument einschließlich seiner internationalen Wertpapierkennnummer,e)Preis, Währung, Stückzahl und Geschäftsvolumen sowie Art des Geschäfts, bei einem Kundengeschäft insbesondere, ob es sich aus Kundensicht um einen Kauf oder Verkauf handelt, Ort, Datum und Uhrzeit der Auftragserteilung und der Geschäftsausführung, den Auftragsmerkmalen, insbesondere zur Gültigkeit des Auftrags oder zu Orderlimitierungen, dem Finanzinstrument einschließlich seiner internationalen Wertpapierkennnummer, Preis, Währung, Stückzahl und Geschäftsvolumen sowie
+a) den Vor- und Familiennamen oder bei juristischen Personen den Namen und
+
+b) die Geschäftsanschrift,
+
+2. eine Beschreibung des Geschäfts im Sinn des § 23 Absatz 1 des Wertpapierhandelsgesetzes mit Angaben zu
+
+a) Art des Geschäfts, bei einem Kundengeschäft insbesondere, ob es sich aus Kundensicht um einen Kauf oder Verkauf handelt,
+
+b) Ort, Datum und Uhrzeit der Auftragserteilung und der Geschäftsausführung,
+
+c) den Auftragsmerkmalen, insbesondere zur Gültigkeit des Auftrags oder zu Orderlimitierungen,
+
+d) dem Finanzinstrument einschließlich seiner internationalen Wertpapierkennnummer,
+
+e) Preis, Währung, Stückzahl und Geschäftsvolumen sowie
 
 3. eine Angabe der Tatsachen, auf die sich die Annahme eines Verstoßes gegen ein Verbot oder Gebot nach den Artikeln 12, 13 oder 14 der Verordnung (EU) Nr. 236/2012 des Europäischen Parlaments und des Rates vom 14. März 2012 über Leerverkäufe und bestimmte Aspekte von Credit Default Swaps (ABl. L 86 vom 24.3.2012, S. 1), die durch die Verordnung (EU) Nr. 909/2014 (ABl. L 257 vom 28.8.2014, S. 1) geändert worden ist, stützt,
 
 4. eine Darlegung, weshalb diese Tatsachen den Verdacht begründen, dass mit dem Geschäft gegen ein Verbot oder Gebot nach den Artikeln 12, 13 oder 14 der Verordnung (EU) Nr. 236/2012 verstoßen wird,
 
-5. die zur Identifizierung der Person und zur Klärung ihrer Rolle bei dem Geschäft erforderlichen Angaben zum Auftraggeber und zu der aus dem Geschäft berechtigten oder verpflichteten Person sowie allen sonstigen am Geschäft beteiligten Personen, und zwar jeweilsa)ihren Vor- und Familiennamen oder bei juristischen Personen ihren Namen,b)ihre Privat- und Geschäftsanschrift,c)den Tag ihrer Geburt,d)die Depotnummer des betroffenen Depots und die zugehörige Kundenidentifikationsnummer,e)eine geschäftsbezogene Auftragsnummer,f)die rechtliche und wirtschaftliche Beziehung zwischen Auftraggeber und der aus dem Geschäft berechtigten oder verpflichteten Person, sofern sie personenverschieden sind,g)hinsichtlich der sonstigen am Geschäft beteiligten Personen die Art ihrer Beteiligung am Geschäft sowie ihren Vor- und Familiennamen oder bei juristischen Personen ihren Namen, ihre Privat- und Geschäftsanschrift, den Tag ihrer Geburt, die Depotnummer des betroffenen Depots und die zugehörige Kundenidentifikationsnummer, eine geschäftsbezogene Auftragsnummer, die rechtliche und wirtschaftliche Beziehung zwischen Auftraggeber und der aus dem Geschäft berechtigten oder verpflichteten Person, sofern sie personenverschieden sind, hinsichtlich der sonstigen am Geschäft beteiligten Personen die Art ihrer Beteiligung am Geschäft sowie
+5. die zur Identifizierung der Person und zur Klärung ihrer Rolle bei dem Geschäft erforderlichen Angaben zum Auftraggeber und zu der aus dem Geschäft berechtigten oder verpflichteten Person sowie allen sonstigen am Geschäft beteiligten Personen, und zwar jeweils
+
+a) ihren Vor- und Familiennamen oder bei juristischen Personen ihren Namen,
+
+b) ihre Privat- und Geschäftsanschrift,
+
+c) den Tag ihrer Geburt,
+
+d) die Depotnummer des betroffenen Depots und die zugehörige Kundenidentifikationsnummer,
+
+e) eine geschäftsbezogene Auftragsnummer,
+
+f) die rechtliche und wirtschaftliche Beziehung zwischen Auftraggeber und der aus dem Geschäft berechtigten oder verpflichteten Person, sofern sie personenverschieden sind,
+
+g) hinsichtlich der sonstigen am Geschäft beteiligten Personen die Art ihrer Beteiligung am Geschäft sowie
 
 6. alle sonstigen Angaben, die für die Prüfung des Vorgangs von Belang sein können.
 
@@ -76,9 +104,27 @@ Diese Verordnung ist anzuwenden auf:
 
 1. die Information von Medien empfangen wird, zu denen auch solche gehören müssen, die die Information so rasch und so zeitgleich wie möglich in allen Mitgliedstaaten der Europäischen Union und in den übrigen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum aktiv verbreiten können,
 
-2. der Text der Information an die Medien in einer Weise gesandt wird, dassa)der Absender der Information sicher identifiziert werden kann,b)ein hinreichender Schutz gegen unbefugte Zugriffe oder Veränderung der Daten besteht und die Vertraulichkeit und Sicherheit der Übersendung auch im Übrigen durch die Art des genutzten Übertragungswegs oder durch eine Verschlüsselung der Daten nach dem Stand der Technik sichergestellt ist,c)Übertragungsfehler oder -unterbrechungen unverzüglich behoben werden können, und der Absender der Information sicher identifiziert werden kann, ein hinreichender Schutz gegen unbefugte Zugriffe oder Veränderung der Daten besteht und die Vertraulichkeit und Sicherheit der Übersendung auch im Übrigen durch die Art des genutzten Übertragungswegs oder durch eine Verschlüsselung der Daten nach dem Stand der Technik sichergestellt ist, Übertragungsfehler oder -unterbrechungen unverzüglich behoben werden können, und
+2. der Text der Information an die Medien in einer Weise gesandt wird, dass
 
-3. bei der Übersendung der Information an die Mediena)der Name des Veröffentlichungspflichtigen einschließlich seiner Anschrift,b)ein als Betreff erkennbares Schlagwort, das den wesentlichen Inhalt der Veröffentlichung zusammenfasst,c)der Tag und die Uhrzeit der Übersendung undd)das Ziel, die Information als eine vorgeschriebene Information europaweit zu verbreiten, der Name des Veröffentlichungspflichtigen einschließlich seiner Anschrift, ein als Betreff erkennbares Schlagwort, das den wesentlichen Inhalt der Veröffentlichung zusammenfasst, der Tag und die Uhrzeit der Übersendung und das Ziel, die Information als eine vorgeschriebene Information europaweit zu verbreiten, erkennbar ist.
+a) der Absender der Information sicher identifiziert werden kann,
+
+b) ein hinreichender Schutz gegen unbefugte Zugriffe oder Veränderung der Daten besteht und die Vertraulichkeit und Sicherheit der Übersendung auch im Übrigen durch die Art des genutzten Übertragungswegs oder durch eine Verschlüsselung der Daten nach dem Stand der Technik sichergestellt ist,
+
+c) Übertragungsfehler oder -unterbrechungen unverzüglich behoben werden können, und
+
+3. bei der Übersendung der Information an die Medien
+
+a) der Name des Veröffentlichungspflichtigen einschließlich seiner Anschrift,
+
+b) ein als Betreff erkennbares Schlagwort, das den wesentlichen Inhalt der Veröffentlichung zusammenfasst,
+
+c) der Tag und die Uhrzeit der Übersendung und
+
+d) das Ziel, die Information als eine vorgeschriebene Information europaweit zu verbreiten,
+
+erkennbar ist.
+
+Der Veröffentlichungspflichtige ist für technische Systemfehler im Verantwortungsbereich der Medien, an die die Information versandt wurde, nicht verantwortlich.
 
 (3) Der Veröffentlichungspflichtige muss auf Anforderung sechs Jahre lang in der Lage sein, der Bundesanstalt
 
@@ -91,6 +137,8 @@ Diese Verordnung ist anzuwenden auf:
 4. das Mittel der Übersendung an die Medien und
 
 5. gegebenenfalls alle Daten zu einer Verzögerung der Veröffentlichung
+
+mitzuteilen.
 
 (4) Beauftragt der Veröffentlichungspflichtige einen Dritten mit der Veranlassung der Veröffentlichung, bleibt er für die Erfüllung seiner Veröffentlichungspflicht verantwortlich; der Dritte muss die Anforderungen der Absätze 1 bis 3 erfüllen.
 
@@ -124,9 +172,17 @@ Soweit nichts anderes bestimmt ist, muss der Bundesanstalt die Veröffentlichung
 
 (1) In der Veröffentlichung nach Artikel 17 Absatz 1 und 2 der Verordnung (EU) Nr. 596/2014 sind anzugeben:
 
-1. in der Kopfzeilea)eine deutlich hervorgehobene Überschrift "Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014",b)ein als Betreff erkennbares Schlagwort, das den wesentlichen Inhalt der Veröffentlichung zusammenfasst, eine deutlich hervorgehobene Überschrift "Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014", ein als Betreff erkennbares Schlagwort, das den wesentlichen Inhalt der Veröffentlichung zusammenfasst,
+1. in der Kopfzeile
 
-2. zum Emittenten oder Teilnehmer am Markt für Emissionszertifikatea)sein Name undb)seine Anschrift, sein Name und seine Anschrift,
+a) eine deutlich hervorgehobene Überschrift "Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014",
+
+b) ein als Betreff erkennbares Schlagwort, das den wesentlichen Inhalt der Veröffentlichung zusammenfasst,
+
+2. zum Emittenten oder Teilnehmer am Markt für Emissionszertifikate
+
+a) sein Name und
+
+b) seine Anschrift,
 
 3. die internationalen Wertpapierkennnummern der vom Emittenten ausgegebenen Aktien, Options- und Wandelanleihen sowie Genussscheine mit Ausstattungsmerkmalen, die den Aktien vergleichbar sind, soweit sie zum Handel an einem inländischen organisierten Markt zugelassen sind oder für sie eine solche Zulassung beantragt wurde, sowie die Börse und das Handelssegment, für die die Zulassung besteht oder beantragt wurde; hat der Emittent weitere Finanzinstrumente ausgegeben, für die eine Zulassung besteht oder beantragt wurde, genügt die Angabe einer Internetadresse, unter der er die entsprechenden Angaben für diese Finanzinstrumente in einer stets aktuellen und vollständigen Datei bereitzustellen hat, wobei die Hauptseite einen deutlich erkennbaren Hinweis auf eine Seite mit Informationen für Anleger zu enthalten hat, unter der die Datei leicht aufzufinden sein muss,
 
@@ -138,9 +194,15 @@ Soweit nichts anderes bestimmt ist, muss der Bundesanstalt die Veröffentlichung
 
 7. eine Erklärung, aus welchen Gründen die Information geeignet ist, im Fall ihres öffentlichen Bekanntwerdens den Kurs der Finanzinstrumente oder den Kurs damit verbundener derivativer Finanzinstrumente erheblich zu beeinflussen, soweit sich dies nicht schon aus den Angaben zu Nummer 4 ergibt.
 
+Die Veröffentlichung soll kurz gefasst sein. Ist nach Artikel 17 Absatz 8 der Verordnung (EU) Nr. 596/2014 eine Person, die im Auftrag oder auf Rechnung des Emittenten oder Teilnehmers am Markt für Emissionszertifikate handelt, veröffentlichungspflichtig, so hat sie den Emittenten oder Teilnehmer am Markt für Emissionszertifikate hierüber unverzüglich zu informieren und in der Veröffentlichung durch Nennung ihres Namens und ihrer Anschrift ihre Urheberschaft kenntlich zu machen.
+
 (2) Hat wegen einer erheblichen Veränderung der bereits veröffentlichten Information erneut eine Veröffentlichung einer Insiderinformation nach Artikel 17 Absatz 1 Unterabsatz 2 oder Absatz 2 in Verbindung mit Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 596/2014 zu erfolgen, so muss sie enthalten:
 
-1. in der Kopfzeilea)eine deutlich hervorgehobene Überschrift "Aktualisierung einer Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014",b)ein Schlagwort im Sinn des Absatzes 1 Satz 1 Nr. 1 Buchstabe b, eine deutlich hervorgehobene Überschrift "Aktualisierung einer Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014", ein Schlagwort im Sinn des Absatzes 1 Satz 1 Nr. 1 Buchstabe b,
+1. in der Kopfzeile
+
+a) eine deutlich hervorgehobene Überschrift "Aktualisierung einer Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014",
+
+b) ein Schlagwort im Sinn des Absatzes 1 Satz 1 Nr. 1 Buchstabe b,
 
 2. nach den Angaben im Sinn des Absatzes 1 Satz 1 Nr. 2 und 3 die Medien, an die die Information gesandt wurde, sowie den Zeitpunkt dieser Versendung,
 
@@ -150,7 +212,11 @@ Soweit nichts anderes bestimmt ist, muss der Bundesanstalt die Veröffentlichung
 
 (3) Die Berichtigung einer Veröffentlichung von Insiderinformationen nach Artikel 17 Absatz 1 Unterabsatz 2 oder Absatz 2 in Verbindung mit Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 596/2014 hat zu enthalten:
 
-1. in der Kopfzeilea)eine deutlich hervorgehobene Überschrift "Berichtigung einer Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014",b)ein Schlagwort im Sinn des Absatzes 1 Satz 1 Nr. 1 Buchstabe b, eine deutlich hervorgehobene Überschrift "Berichtigung einer Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014", ein Schlagwort im Sinn des Absatzes 1 Satz 1 Nr. 1 Buchstabe b,
+1. in der Kopfzeile
+
+a) eine deutlich hervorgehobene Überschrift "Berichtigung einer Veröffentlichung von Insiderinformationen nach Artikel 17 der Verordnung (EU) Nr. 596/2014",
+
+b) ein Schlagwort im Sinn des Absatzes 1 Satz 1 Nr. 1 Buchstabe b,
 
 2. nach den Angaben im Sinn des Absatzes 1 Satz 1 Nr. 2 und 3 den Inhalt der Veröffentlichung der unwahren Information, die Medien, an die die Information gesandt wurde, sowie den Zeitpunkt dieser Versendung,
 
@@ -191,6 +257,8 @@ Die Mitteilung nach Artikel 17 Absatz 4 Unterabsatz 3 der Verordnung (EU) Nr. 59
 3. den Zeitpunkt der Informationspreisgabe sowie
 
 4. im Fall einer nicht absichtlichen Offenlegung nach Artikel 17 Absatz 8 der Verordnung (EU) Nr. 596/2014 die Umstände der nicht absichtlichen Offenlegung.
+
+§ 6 Absatz 15 Satz 1 des Wertpapierhandelsgesetzes gilt entsprechend.
 
 (4) Die Angaben nach Absatz 3 können innerhalb von 14 Tagen nach der Veröffentlichung nachgereicht werden.
 
@@ -277,3 +345,88 @@ Die Veröffentlichung nach § 50 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes e
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — (zu § 12 Absatz 1)
+
+(Fundstelle: BGBl I 2018, 1759 - 1761)
+
+Stimmrechtsmitteilung
+
+| 1. Angaben zum Emittenten |  |
+| --- | --- |
+| Name: | LEI: |
+| Straße, Haus-Nr.: | PLZ: Ort: |
+
+2. Grund der Mitteilung (mehrere Angaben möglich)
+
+⃞ Erwerb bzw. Veräußerung von Aktien mit Stimmrechten ⃞ Erwerb bzw. Veräußerung von Instrumenten ⃞ Änderung der Gesamtzahl der Stimmrechte ⃞ Sonstiger Grund:
+
+| 3. Angaben zum Mitteilungspflichtigen |  |
+| --- | --- |
+| Natürliche Person (Vorname, Nachname): | Juristische Person: |
+| Geburtsdatum: | Registrierter Sitz, Staat: , |
+
+4. Namen der Aktionäre mit 3 % oder mehr Stimmrechten, wenn abweichend von 3.
+
+5. Datum der Schwellenberührung:
+
+| 6. Gesamtstimmrechtsanteile |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Anteil Stimmrechte (Summe 7.a.) | Anteil Instrumente (Summe 7.b.1. + 7.b.2.) | Summe Anteile (Summe 7.a. + 7.b.) | Gesamtzahl der Stimmrechte nach § 41 WpHG |
+| neu | % | % | % |  |
+| letzte Mitteilung | % | % | % |  |
+
+| 7. Einzelheiten zu den Stimmrechtsbeständen |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| a. Stimmrechte (§§ 33, 34 WpHG) |  |  |  |  |
+| ISIN | absolut | in % |  |  |
+| direkt (§ 33 WpHG) | zugerechnet (§ 34 WpHG) | direkt (§ 33 WpHG) | zugerechnet (§ 34 WpHG) |  |
+|  |  |  | % | % |
+|  |  |  | % | % |
+| Summe |  | % |  |  |
+
+| b.1. Instrumente i. S. d. § 38 Abs. 1 Nr. 1 WpHG |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Art des Instruments | Fälligkeit/ Verfall | Ausübungszeitraum/ Laufzeit | Stimmrechte absolut | Stimmrechte in % |
+|  |  |  |  | % |
+|  |  |  |  | % |
+|  |  |  |  | % |
+|  |  | Summe |  | % |
+
+| b.2. Instrumente i. S. d. § 38 Abs. 1 Nr. 2 WpHG |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Art des Instruments | Fälligkeit/ Verfall | Ausübungszeitraum/ Laufzeit | Barausgleich oder physische Abwicklung | Stimmrechte absolut | Stimmrechte in % |
+|  |  |  |  |  | % |
+|  |  |  |  |  | % |
+|  |  |  |  |  | % |
+|  | Summe |  | % |  |  |
+
+| 8. Informationen in Bezug auf den Mitteilungspflichtigen (bitte Zutreffendes ankreuzen) ⃞ Mitteilungspflichtiger (3.) wird weder beherrscht noch beherrscht Mitteilungspflichtiger andere Unternehmen, die Stimmrechte des Emittenten (1.) halten oder denen Stimmrechte des Emittenten zugerechnet werden. ⃞ Vollständige Kette der Tochterunternehmen, beginnend mit der obersten beherrschenden Person oder dem obersten beherrschenden Unternehmen: |  |  |  |
+| --- | --- | --- | --- |
+| Unternehmen | Stimmrechte in %, wenn 3 % oder höher | Instrumente in %, wenn 5 % oder höher | Summe in %, wenn 5 % oder höher |
+|  | % | % | % |
+|  | % | % | % |
+|  | % | % | % |
+|  | % | % | % |
+
+| 9. Bei Vollmacht gemäß § 34 Abs. 3 WpHG (nur möglich bei einer Zurechnung nach § 34 Abs. 1 Satz 1 Nr. 6 WpHG) Datum der Hauptversammlung: Gesamtstimmrechtsanteile (6.) nach der Hauptversammlung |  |  |
+| --- | --- | --- |
+| Anteil Stimmrechte | Anteil Instrumente | Summe Anteile |
+| % | % | % |
+
+10. Sonstige Informationen:
+
+| ............................................., Datum, Unterschrift | .............................................................. |
+| --- | --- |
+
+Anhang zur Anlage (nur für BaFin)
+
+| 1. | Angaben zum Mitteilungspflichtigen: |
+| --- | --- |
+|  | Straße: Haus-Nr.: PLZ: Ort: Staat: |
+| bei juristischen Personen: ⃞ Registrierter Sitz ⃞ nur Geschäftsanschrift |  |
+|  | Ansprechpartner: Telefon: Telefax: E-Mail: |
+
+| 2. | Angaben zum Absender (wenn abweichend von 1.): |
+| --- | --- |
+|  | Name: Unternehmen: Straße: Hausnummer: PLZ: Ort: Staat: Telefon: Telefax: E-Mail: |
+
+3. Sonstige Informationen:

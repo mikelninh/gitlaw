@@ -31,6 +31,10 @@ Als weitere Polizeivollzugsbehörden des Landes Bayern sind zum Zugriff auf die 
 
 ### § 2 — Weitere Polizeivollzugsbehörde des Landes Brandenburg
 
+Als weitere Polizeivollzugsbehörde des Landes Brandenburg ist zum Zugriff auf die Rechtsextremismus-Datei berechtigt:
+
+Polizeipräsidium Land Brandenburg Behördenstab, Stabsbereich Einsatz- und Lagezentrum Kaiser-Friedrich-Straße 143 14469 Potsdam
+
 ### § 3 — Weitere Polizeivollzugsbehörden des Landes Rheinland-Pfalz
 
 Als weitere Polizeivollzugsbehörden des Landes Rheinland-Pfalz sind zum Zugriff auf die Rechtsextremismus-Datei berechtigt:

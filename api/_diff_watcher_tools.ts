@@ -4,7 +4,7 @@
  * Weekly Monday-cron pulls fresh law-corpus from gesetze-im-internet.de
  * (update-laws.yml). This agent makes the diff personal:
  *
- *   1. list_changed_paragraphs(since_iso) — git log against laws/ corpus
+ *   1. list_changed_paragraphs(since_iso) — published change log of the corpus
  *   2. classify_paragraph_topics(paragraph_text) — LLM into ~15 themes
  *   3. list_matching_subscriptions(topics_changed[]) — DB lookup
  *   4. draft_user_digest(user_topics[], changes[], language) — warm digest
@@ -13,16 +13,11 @@
  */
 
 import * as crypto from 'node:crypto'
-import { execFile } from 'node:child_process'
-import { promisify } from 'node:util'
-import * as path from 'node:path'
 import { getSql } from './_db'
 import { chatJSON } from './_llm'
 import { logger } from './_log'
 import type { ToolDef } from './_agent'
 import { z } from 'zod'
-
-const execFileP = promisify(execFile)
 
 // ── Topic catalogue (mirrors LEBENSLAGEN + a few specialized buckets) ────
 
@@ -74,52 +69,57 @@ export type ChangedParagraph = {
   excerpt: string
 }
 
+type ChangeEvent = {
+  id: string
+  seen: string
+  law: string
+  abbreviation: string
+  kind: 'amended' | 'new_law' | 'withdrawn'
+  changes: { section: string; kind: string; minor?: boolean; old?: string; new?: string }[]
+}
+
+const CHANGES_BASE_URL = 'https://mikelninh.github.io/gitlaw/data/changes'
+
 // ── Tool 1: list_changed_paragraphs ──────────────────────────────────────
 
 async function listChangedParagraphs(args: {
   since_iso: string
-  repo_root?: string
+  base_url?: string
   injected?: ChangedParagraph[]
 }): Promise<{ changes: ChangedParagraph[]; source: string }> {
-  // Smoke-/dev-injection path — never touches git
+  // Smoke-/dev-injection path — never touches the network
   if (args.injected && args.injected.length > 0) {
     return { changes: args.injected, source: 'injected' }
   }
 
-  const root = args.repo_root ?? path.resolve(__dirname, '..')
+  // Vercel has no git checkout, so read the change log that the corpus update
+  // publishes (parser/change_log.py). It knows the exact § and the new wording.
+  const base = args.base_url ?? CHANGES_BASE_URL
   try {
-    const { stdout } = await execFileP(
-      'git',
-      ['log', `--since=${args.since_iso}`, '--name-status', '--diff-filter=AMD', '--', 'laws/'],
-      { cwd: root, maxBuffer: 20 * 1024 * 1024 },
-    )
+    const res = await fetch(`${base}/index.json`)
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    const index = (await res.json()) as { events: ChangeEvent[] }
+    const recent = index.events.filter((e) => e.kind === 'amended' && e.seen >= args.since_iso)
 
-    const seen = new Map<string, ChangedParagraph>()
-    for (const line of stdout.split('\n')) {
-      const m = line.match(/^([AMD])\s+(laws\/[^\s]+\.md)$/)
-      if (!m) continue
-      const kind = m[1] === 'A' ? 'added' : m[1] === 'M' ? 'modified' : 'deleted'
-      const file = m[2]
-      const base = path.basename(file, '.md')
-      // best-effort §-Erkennung: dateinamen wie "bgb_573.md" oder "_573bgb.md"
-      const sectionMatch = base.match(/(\d+[a-z]?)/i)
-      const lawMatch = base.match(/([a-z]+)$/i) || base.match(/^([a-z]+)_/i)
-      const law = (lawMatch?.[1] ?? base).toUpperCase().slice(0, 16)
-      const section = sectionMatch?.[1] ?? null
-      if (!seen.has(file)) {
-        seen.set(file, {
-          law,
-          section,
-          file,
-          change_kind: kind as ChangedParagraph['change_kind'],
-          excerpt: '',
+    const changes: ChangedParagraph[] = []
+    for (const event of recent) {
+      const detail = await fetch(`${base}/events/${encodeURIComponent(event.id)}.json`)
+      if (!detail.ok) throw new Error(`HTTP ${detail.status} for ${event.id}`)
+      for (const c of ((await detail.json()) as ChangeEvent).changes) {
+        if (c.minor) continue
+        changes.push({
+          law: event.abbreviation,
+          section: c.section,
+          file: `laws/${event.law}.md`,
+          change_kind: c.kind === 'added' ? 'added' : c.kind === 'removed' || c.kind === 'repealed' ? 'deleted' : 'modified',
+          excerpt: (c.new || c.old || '').slice(0, 1200),
         })
       }
     }
-    return { changes: Array.from(seen.values()), source: 'git' }
+    return { changes, source: 'change_log' }
   } catch (e) {
-    logger.warn({ msg: 'list_changed_paragraphs git failed', err: String(e) })
-    return { changes: [], source: 'git_error' }
+    logger.warn({ msg: 'list_changed_paragraphs failed', err: String(e) })
+    return { changes: [], source: 'change_log_error' }
   }
 }
 
@@ -248,7 +248,7 @@ export function buildDiffWatcherTools(opts?: {
     {
       name: 'list_changed_paragraphs',
       description:
-        'Liste Gesetzes-Paragraphen, die seit since_iso geändert wurden (git log gegen laws/). Gibt {changes:[{law,section,file,change_kind,excerpt}], source}.',
+        'Liste Gesetzes-Paragraphen, die seit since_iso geändert wurden (aus dem veröffentlichten Änderungsprotokoll). Gibt {changes:[{law,section,file,change_kind,excerpt}], source}.',
       schema: {
         type: 'object',
         properties: {

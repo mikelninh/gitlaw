@@ -14,6 +14,8 @@ Auf Grund
 
 - des § 312 Abs. 2 Satz 2 des Lastenausgleichsgesetzes, der durch Artikel 2 Nr. 5 des Vermögensrechtsbereinigungsgesetzes vom 20. Oktober 1998 (BGBl. I S. 3180) eingefügt worden ist,
 
+verordnet die Bundesregierung:
+
 ### § 1
 
 Die Zuständigkeit, die nach § 332a Abs. 3 und § 335b Abs. 2 des Lastenausgleichsgesetzes im Rahmen des Aufgebotsverfahrens erforderliche Veröffentlichung im Bundesanzeiger zu veranlassen, wird auf das Bundesausgleichsamt übertragen.

@@ -123,6 +123,8 @@ Das Bundesministerium für Familie, Senioren, Frauen und Jugend wird ermächtigt
 
 4. den Kreis der zu Befragenden einzuschränken oder zu erweitern,
 
+soweit dies zur Umsetzung oder Durchführung von Rechtsakten der Europäischen Union oder aus anderen zwingenden Gründen erforderlich ist oder wenn die Ergebnisse nicht mehr oder nicht mehr in der ursprünglich vorgesehenen Ausführlichkeit oder Häufigkeit oder zu anderen Zeitpunkten benötigt werden.
+
 ### § 10 — Inkrafttreten
 
 Dieses Gesetz tritt am 1. Juli 2021 in Kraft.

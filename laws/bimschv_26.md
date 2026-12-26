@@ -2,7 +2,7 @@
 
 **Abkürzung:** BImSchV 26
 **Ausfertigungsdatum:** 1996-12-16
-**Stand:** Neugefasst durch Bek. v. 14.8.2013 I 3266
+**Hinweis:** Neugefasst durch Bek. v. 14.8.2013 I 3266
 
 ---
 
@@ -12,11 +12,17 @@
 
 (2) Im Sinne dieser Verordnung sind:
 
-1. Hochfrequenzanlagen: ortsfeste Anlagen, die elektromagnetische Felder im Frequenzbereich von 9 Kilohertz bis 300 Gigahertz erzeugen, ausgenommen sind Anlagen, die breitbandige elektromagnetische Impulse erzeugen und der Landesverteidigung dienen,
+1. Hochfrequenzanlagen:
 
-2. Niederfrequenzanlagen: ortsfeste Anlagen zur Umspannung und Fortleitung von Elektrizität mit einer Nennspannung von 1 000 Volt oder mehr, einschließlich Bahnstromfern- und Bahnstromoberleitungen und sonstiger vergleichbarer Anlagen im Frequenzbereich von 1 Hertz bis 9 Kilohertz,
+ortsfeste Anlagen, die elektromagnetische Felder im Frequenzbereich von 9 Kilohertz bis 300 Gigahertz erzeugen, ausgenommen sind Anlagen, die breitbandige elektromagnetische Impulse erzeugen und der Landesverteidigung dienen,
 
-3. Gleichstromanlagen: ortsfeste Anlagen zur Fortleitung, Umspannung und Umrichtung, einschließlich der Schaltfelder, von Gleichstrom mit einer Nennspannung von 2 000 Volt oder mehr.
+2. Niederfrequenzanlagen:
+
+ortsfeste Anlagen zur Umspannung und Fortleitung von Elektrizität mit einer Nennspannung von 1 000 Volt oder mehr, einschließlich Bahnstromfern- und Bahnstromoberleitungen und sonstiger vergleichbarer Anlagen im Frequenzbereich von 1 Hertz bis 9 Kilohertz,
+
+3. Gleichstromanlagen:
+
+ortsfeste Anlagen zur Fortleitung, Umspannung und Umrichtung, einschließlich der Schaltfelder, von Gleichstrom mit einer Nennspannung von 2 000 Volt oder mehr.
 
 ### § 2 — Hochfrequenzanlagen
 
@@ -25,6 +31,8 @@
 1. die in Anhang 1a und 1b bestimmten Grenzwerte für den jeweiligen Frequenzbereich unter Berücksichtigung von Immissionen durch andere ortsfeste Hochfrequenzanlagen sowie Niederfrequenzanlagen gemäß Anhang 2 nicht überschritten werden und
 
 2. bei gepulsten elektromagnetischen Feldern zusätzlich die in Anhang 3 festgelegten Kriterien eingehalten werden.
+
+Das Gleiche gilt für eine Hochfrequenzanlage mit einer äquivalenten isotropen Strahlungsleistung (EIRP) von weniger als 10 Watt, wenn diese an einem Standort gemäß § 2 Nummer 3 der Verordnung über das Nachweisverfahren zur Begrenzung elektromagnetischer Felder vom 20. August 2002 (BGBl. I S. 3366), die zuletzt durch Artikel 3 Absatz 20 des Gesetzes vom 7. Juli 2005 (BGBl. I S. 1970) geändert worden ist, in der jeweils geltenden Fassung, mit einer äquivalenten isotropen Strahlungsleistung (EIRP) der dort vorhandenen Hochfrequenzanlagen (Gesamtstrahlungsleistung) von 10 Watt oder mehr errichtet wird oder wenn durch diese die Gesamtstrahlungsleistung von 10 Watt erreicht oder überschritten wird. Satz 2 gilt nicht für Hochfrequenzanlagen, die eine äquivalente isotrope Strahlungsleistung (EIRP) von 100 Milliwatt oder weniger aufweisen.
 
 (2) Kurzzeitige Überschreitungen der nach Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Absatz 1 Satz 2, zu beachtenden Grenzwerte aufgrund einer vorübergehenden Gefahr für die öffentliche Sicherheit und Ordnung oder zum Schutz der Sicherheit des Staates bleiben außer Betracht.
 
@@ -49,6 +57,8 @@ Zum Schutz vor schädlichen Umwelteinwirkungen sind Gleichstromanlagen so zu err
 1. der in Anhang 1a genannte Grenzwert der magnetischen Flussdichte nicht überschritten wird, sowie
 
 2. Wirkungen wie Funkenentladungen auch zwischen Personen und leitfähigen Objekten, die zu erheblichen Belästigungen oder Schäden führen können, vermieden werden.
+
+Dabei sind alle relevanten Immissionen zu berücksichtigen.
 
 ### § 4 — Anforderungen zur Vorsorge
 
@@ -75,6 +85,8 @@ Weitergehende Anforderungen aufgrund anderer Rechtsvorschriften, insbesondere vo
 1. die Anlage auf einem Grundstück im Bereich eines Bebauungsplans oder innerhalb eines im Zusammenhang bebauten Ortsteils oder auf einem mit Wohngebäuden bebauten Grundstück im Außenbereich belegen ist oder derartige Grundstücke überquert und
 
 2. die Anlage oder ihre wesentliche Änderung nicht einer Genehmigung, Planfeststellung oder sonstigen behördlichen Entscheidung nach anderen Rechtsvorschriften bedarf, bei der die Belange des Immissionsschutzes berücksichtigt werden.
+
+Bei Leitungen genügt die Anzeige derjenigen Leitungsabschnitte, für die die Voraussetzungen nach Satz 1 vorliegen.
 
 (3) Bei Anzeigen nach Absatz 2 soll der Betreiber die für die Anlage maßgebenden Daten angeben und der Anzeige einen Lageplan beifügen. Der Betreiber einer Niederfrequenzanlage mit einer Nennspannung von weniger als 110 Kilovolt hat für diejenigen Leitungsabschnitte, für die die Voraussetzungen nach Absatz 2 Satz 1 Nummer 1 und 2 vorliegen, die maßgeblichen Daten sowie einen Lageplan vorzuhalten und der zuständigen Behörde auf Verlangen unverzüglich vorzulegen.
 
@@ -106,14 +118,66 @@ Ordnungswidrig im Sinne des § 62 Absatz 1 Nr. 7 des Bundes-Immissionsschutzgese
 
 ### Anhang 1 — (zu §§ 2, 3, 3a, 10)
 
-### Anhang 2 — (zu §§ 2, 3)
+(Fundstelle: BGBl I 2013, 3270)
+
+| Frequenz (f) in Hertz (Hz) | Grenzwerte |  |
+| --- | --- | --- |
+| Elektrische Feldstärke in Kilovolt pro Meter (kV/m) (effektiv) | Magnetische Flussdichte in Mikrotesla (µT) (effektiv) |  |
+| 0 | – | 500 |
+| 1 – 8 | 5 | 40 000/f² |
+| 8 – 25 | 5 | 5 000/f |
+| 25 – 50 | 5 | 200 |
+| 50 – 400 | 250/f | 200 |
+| 400 – 3 000 | 250/f | 80 000/f |
+| 3 000 – 10 000 000 | 0,083 | 27 |
+
+Anhang 1b
+
+| Frequenz (f) in Megahertz (MHz) | Grenzwerte, quadratisch gemittelt über 6-Minuten-Intervalle |  |
+| --- | --- | --- |
+| Elektrische Feldstärke in Volt pro Meter (V/m) (effektiv) | Magnetische Feldstärke in Ampere pro Meter (A/m) (effektiv) |  |
+| 0,1 – 1 | 87 | 0,73/f |
+| 1 – 10 | 87/f1/2 | 0,73/f |
+| 10 – 400 | 28 | 0,073 |
+| 400 – 2 000 | 1,375 f1/2 | 0,0037 f1/2 |
+| 2 000 – 300 000 | 61 | 0,16 |
+
+### Anhang 2 — (zu §§ 2, 3) Berücksichtigung von Immissionsbeiträgen anderer Anlagen
+
+(Fundstelle: BGBl I 2013, 3271)
+
+Anhang 2a
 
 Immissionsbeiträge der elektrischen und magnetischen Felder aller Niederfrequenzanlagen und von Hochfrequenzanlagen mit Frequenzen zwischen 9 kHz und 10 MHz müssen die folgenden Bedingungen erfüllen:
 
+Elektrische Felder: [Abbildung: siehe amtliche Fassung]
+
+mit IE,i = Immissionsbeitrag des elektrischen Feldes bei der Frequenz i im Bereich von 1 Hz bis 10 MHz, GE,i = Grenzwert der elektrischen Feldstärke bei der Frequenz i im Bereich von 1 Hz bis 10 MHz, gemäß Anhang 1a
+
+Magnetische Felder: [Abbildung: siehe amtliche Fassung]
+
+mit IM,i = Immissionsbeitrag des magnetischen Feldes bei der Frequenz i im Bereich von 1 Hz bis 10 MHz, GM,i = Grenzwert der magnetischen Flussdichte bei der Frequenz i im Bereich von 1 Hz bis 10 MHz, gemäß Anhang 1a in Verbindung mit § 3
+
+Anhang 2b
+
 Immissionsbeiträge der elektrischen und magnetischen Felder von Hochfrequenzanlagen mit Frequenzen > 100 kHz müssen zusätzlich die folgenden Bedingungen erfüllen:
+
+Elektrische Felder: [Abbildung: siehe amtliche Fassung]
+
+mit IE,j = Immissionsbeitrag des elektrischen Feldes bei der Frequenz j im Bereich von 100 kHz bis 300 GHz (quadratisch gemittelt über 6-Minuten-Intervalle), GE,j = Grenzwert der elektrischen Feldstärke bei der Frequenz j im Frequenzbereich von 100 kHz bis 300 GHz (quadratisch gemittelt über 6-Minuten-Intervalle), gemäß Anhang 1b
+
+Magnetische Felder: [Abbildung: siehe amtliche Fassung]
+
+mit IM,j = Immissionsbeitrag des magnetischen Feldes bei der Frequenz j im Bereich von 100 kHz bis 300 GHz (quadratisch gemittelt über 6-Minuten-Intervalle), GM,j = Grenzwert der magnetischen Feldstärke bei der Frequenz j im Frequenzbereich von 100 kHz bis 300 GHz (quadratisch gemittelt über 6-Minuten-Intervalle), gemäß Anhang 1b.
 
 ### Anhang 3 — (zu § 2)
 
+(Fundstelle: BGBl I 2013, 3272)
+
+Gepulste Felder von Hochfrequenzanlagen
+
 Bei gepulsten elektromagnetischen Feldern im Frequenzbereich von 9 kHz bis 100 kHz darf der Spitzenwert für die elektrische und die magnetische Feldstärke das 1,5-fache der Werte des Anhangs 1a nicht überschreiten.
+
+Bei gepulsten elektromagnetischen Feldern im Frequenzbereich über 100 kHz bis 10 MHz darf der Spitzenwert für die elektrische und die magnetische Feldstärke das 6,93 f0,664-fache der Werte des Anhangs 1b (f in MHz) nicht überschreiten.
 
 Bei gepulsten elektromagnetischen Feldern im Frequenzbereich über 10 MHz bis 300 GHz darf der Spitzenwert für die elektrische und die magnetische Feldstärke das 32-fache der Werte des Anhangs 1b nicht überschreiten.

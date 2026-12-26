@@ -1,5 +1,4 @@
-# Verordnung über die Eignung der Ausbildungsstätte für die
-Berufsausbildung zum Winzer/zur Winzerin
+# Verordnung über die Eignung der Ausbildungsstätte für die Berufsausbildung zum Winzer/zur Winzerin
 
 **Abkürzung:** WinzAusbStEignV
 **Ausfertigungsdatum:** 2001-01-09

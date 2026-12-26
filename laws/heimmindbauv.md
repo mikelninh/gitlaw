@@ -1,13 +1,68 @@
-# Verordnung über bauliche Mindestanforderungen für Altenheime,
-Altenwohnheime und Pflegeheime für Volljährige
+# Verordnung über bauliche Mindestanforderungen für Altenheime, Altenwohnheime und Pflegeheime für Volljährige
 
 **Abkürzung:** HeimMindBauV
 **Ausfertigungsdatum:** 1978-01-27
-**Stand:** Neugefasst durch Bek. v. 3.5.1983 I 550
+**Stand:** geändert durch Art. 5 V v. 25.11.2003 I 2346
+**Hinweis:** Neugefasst durch Bek. v. 3.5.1983 I 550
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Teil |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+|  | Gemeinsame Vorschriften |  |  |  |  |
+|  |  |  |  | Anwendungsbereich | § 1 |
+|  |  |  |  | Wohn- und Pflegeplätze | § 2 |
+|  |  |  |  | Flure und Treppen | § 3 |
+|  |  |  |  | Aufzüge | § 4 |
+|  |  |  |  | Fußböden | § 5 |
+|  |  |  |  | Beleuchtung | § 6 |
+|  |  |  |  | Rufanlage | § 7 |
+|  |  |  |  | Fernsprecher | § 8 |
+|  |  |  |  | Zugänge | § 9 |
+|  |  |  |  | Sanitäre Anlagen | § 10 |
+|  |  |  |  | Wirtschaftsräume | § 11 |
+|  |  |  |  | Heizung | § 12 |
+|  |  |  |  | Gebäudezugänge | § 13 |
+| Zweiter Teil |  |  |  |  |  |
+|  | Besondere Vorschriften |  |  |  |  |
+|  |  | Erster Abschnitt |  |  |  |
+|  |  |  | Altenheime und gleichartige Einrichtungen |  |  |
+|  |  |  |  | Wohnplätze | § 14 |
+|  |  |  |  | Funktions- und Zubehörräume | § 15 |
+|  |  |  |  | Gemeinschaftsräume | § 16 |
+|  |  |  |  | Therapieräume | § 17 |
+|  |  |  |  | Sanitäre Anlagen | § 18 |
+|  |  | Zweiter Abschnitt |  |  |  |
+|  |  |  | Altenwohnheime und gleichartige Einrichtungen |  |  |
+|  |  |  |  | Wohnplätze | § 19 |
+|  |  |  |  | Gemeinschaftsräume | § 20 |
+|  |  |  |  | Funktions- und Zubehörräume | § 21 |
+|  |  |  |  | Sanitäre Anlagen | § 22 |
+|  |  | Dritter Abschnitt |  |  |  |
+|  |  |  | Pflegeheime für Volljährige und gleichartige Einrichtungen |  |  |
+|  |  |  |  | Pflegeplätze | § 23 |
+|  |  |  |  | Funktions- und Zubehörräume | § 24 |
+|  |  |  |  | Gemeinschaftsräume | § 25 |
+|  |  |  |  | Therapieräume | § 26 |
+|  |  |  |  | Sanitäre Anlagen | § 27 |
+|  |  | Vierter Abschnitt |  |  |  |
+|  |  |  | Einrichtungen mit Mischcharakter |  |  |
+|  |  |  |  | Einrichtungen mit Mischcharakter | § 28 |
+| Dritter Teil |  |  |  |  |  |
+|  | Einrichtungen für behinderte Volljährige |  |  |  |  |
+|  |  |  |  | Einrichtungen für behinderte Volljährige | § 29 |
+| Vierter Teil |  |  |  |  |  |
+|  | Fristen und Befreiungen |  |  |  |  |
+|  |  |  |  | Fristen zur Angleichung | § 30 |
+|  |  |  |  | Befreiungen | § 31 |
+| Fünfter Teil |  |  |  |  |  |
+|  | Ordnungswidrigkeiten und Schlußbestimmungen |  |  |  |  |
+|  |  |  |  | Ordnungswidrigkeiten | § 32 |
+|  |  |  |  | Nichtanwendung von Vorschriften | § 33 |
+|  |  |  |  | Berlin-Klausel | § 34 |
+|  |  |  |  | Inkrafttreten | § 35 |
 
 ## Erster Teil: Gemeinsame Vorschriften
 
@@ -79,10 +134,11 @@ Durch geeignete Heizanlagen ist für alle Räume, Treppenräume, Flure und sanit
 
 Die Eingangsebene der von den Bewohnern benutzten Gebäude einer Einrichtung soll von der öffentlichen Verkehrsfläche stufenlos erreichbar sein. Der Zugang muß beleuchtbar sein.
 
-## Erster Abschnitt: Altenheime und gleichartige
-Einrichtungen
+## Erster Abschnitt: Altenheime und gleichartige Einrichtungen
 
 ### § 14 — Wohnplätze
+
+(1) Wohnplätze für eine Person müssen mindestens einen Wohnschlafraum mit einer Wohnfläche von 12 m² Wohnplätze für zwei Personen einen solchen mit einer Wohnfläche von 18 m² umfassen. Wohnplätze für mehr als zwei Personen sind nur ausnahmsweise mit Zustimmung der zuständigen Behörde, Wohnplätze für mehr als vier Personen sind nicht zulässig. Für die dritte oder vierte Person muß die zusätzliche Wohnfläche wenigstens je 6 m² betragen.
 
 (2) Für die Berechnung der Wohnflächen nach Absatz 1 gelten die Vorschriften der Wohnflächenverordnung vom 25. November 2003 (BGBl. I S. 2346) entsprechend. Beheizbare und unbeheizbare Wintergärten, Schwimmbäder und ähnliche nach allen Seiten geschlossene Räume sowie Balkone, Loggien, Dachgärten und Terrassen werden nicht angerechnet.
 
@@ -104,6 +160,8 @@ Einrichtungen
 
 ### § 16 — Gemeinschaftsräume
 
+(1) Die Einrichtung muß mindestens einen Gemeinschaftsraum von 20 m² Nutzfläche haben. In Einrichtungen mit mehr als 20 Bewohnern muß eine Nutzfläche von mindestens 1 m² je Bewohner zur Verfügung stehen.
+
 (2) Bei der Berechnung der Fläche nach Absatz 1 können Speiseräume, in Ausnahmefällen auch andere geeignete Räume und Flure, insbesondere Wohnflure, angerechnet werden. Treppen, sonstige Verkehrsflächen, Loggien und Balkone werden nicht berücksichtigt.
 
 ### § 17 — Therapieräume
@@ -118,16 +176,19 @@ In jeder Einrichtung muß ein Raum für Bewegungstherapie oder Gymnastik vorhand
 
 (3) In den Gemeinschaftsbädern der Pflegeabteilungen sind die Badewannen an den Längsseiten und an einer Stirnseite freistehend aufzustellen.
 
-## Zweiter Abschnitt: Altenwohnheime und gleichartige
-Einrichtungen
+## Zweiter Abschnitt: Altenwohnheime und gleichartige Einrichtungen
 
 ### § 19 — Wohnplätze
+
+(1) Wohnplätze für eine Person müssen mindestens einen Wohnschlafraum mit einer Wohnfläche von 12 m² ferner eine Küche, eine Kochnische oder einen Kochschrank umfassen und über einen Sanitärraum mit Waschtisch mit Kalt- und Warmwasseranschluß und Spülklosett verfügen. Bei Wohnplätzen für zwei Personen muß die Wohnfläche des Wohnschlafraumes oder getrennter Wohn- und Schlafräume mindestens 18 m² betragen.
 
 (2) Für Wohnplätze mit mehr als zwei Personen gilt § 14 Abs. 1 Satz 2 und 3, Abs. 3 Satz 2 entsprechend.
 
 (3) Bei der Berechnung der Wohnflächen nach Absatz 1 gilt § 14 Abs. 2 entsprechend.
 
 ### § 20 — Gemeinschaftsräume
+
+(1) § 16 gilt entsprechend mit der Maßgabe, daß je Heimbewohner Gemeinschaftsraum von mindestens 0,75 m² Nutzfläche zur Verfügung stehen muß.
 
 (2) Sind in zumutbarer Entfernung außerhalb der Einrichtung geeignete Räume zur Gestaltung des gesellschaftlichen und kulturellen Lebens vorhanden, die den Bewohnern der Einrichtung regelmäßig zur Verfügung stehen, können sie auf die Gemeinschaftsräume angerechnet werden.
 
@@ -143,10 +204,11 @@ In jeder Einrichtung müssen mindestens vorhanden sein:
 
 Für jeweils bis zu 20 Bewohner muß im gleichen Gebäude mindestens eine Badewanne oder eine Dusche zur Verfügung stehen.
 
-## Dritter Abschnitt: Pflegeheime für Volljährige
-und gleichartige Einrichtungen
+## Dritter Abschnitt: Pflegeheime für Volljährige und gleichartige Einrichtungen
 
 ### § 23 — Pflegeplätze
+
+(1) Pflegeplätze müssen mindestens einen Wohnschlafraum mit einer Wohnfläche von 12 qm für einen Bewohner, 18 qm für zwei, 24 qm für drei und 30 qm für vier Bewohner umfassen. Wohnschlafräume für mehr als vier Bewohner sind nicht zulässig.
 
 (2) Bei der Berechnung der Wohnflächen nach Absatz 1 gilt § 14 Abs. 2 entsprechend.
 
@@ -254,6 +316,14 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 
 -
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kap. X Sachgebiet H Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kap. X Sachgebiet H Abschnitt III (BGBl. II 1990, 889, 1096)
 
-13. Heimmindestbauverordnung in der Fassung der Bekanntmachung vom 3. Mai 1983 (BGBl. I S. 550) mit folgender Maßgabe: Für die Berechnung der Frist in § 30 Abs. 1 Satz 2 als Zeitpunkt für das Inkrafttreten der Verordnung gilt der Tag des Wirksamwerdens des Beitritts.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+13. Heimmindestbauverordnung in der Fassung der Bekanntmachung vom 3. Mai 1983 (BGBl. I S. 550)
+
+mit folgender Maßgabe:
+
+Für die Berechnung der Frist in § 30 Abs. 1 Satz 2 als Zeitpunkt für das Inkrafttreten der Verordnung gilt der Tag des Wirksamwerdens des Beitritts.
+
+...

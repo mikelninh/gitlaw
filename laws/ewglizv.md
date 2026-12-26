@@ -45,3 +45,5 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung der Rechtsakte 
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

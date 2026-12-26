@@ -3,6 +3,7 @@
 **Abkürzung:** StVOAusnV 12
 **Ausfertigungsdatum:** 2005-03-18
 **Stand:** Zuletzt geändert durch Art. 1 V v. 26.10.2009 I 3678
+**Hinweis:** Die V tritt gem. § 3 Satz 2 mit Ablauf des 31. Dezember 2009 außer Kraft. § 3 Satz 2 aufgeh. durch Art. 1 V v. 26.10.2009 I 3678 mWv 5.11.2009; dadurch wurde die Geltung der V über den 31.12.2009 hinaus verlängert
 
 ---
 

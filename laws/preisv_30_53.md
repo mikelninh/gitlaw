@@ -138,7 +138,8 @@ Zuwiderhandlungen gegen die Bestimmungen dieser Verordnung werden nach den Straf
 
 ### Schlußformel
 
-### Anlage — Leitsätze für die Preisermittlung auf Grund von
-Selbstkosten
+Der Bundesminister für Wirtschaft
+
+### Anlage — Leitsätze für die Preisermittlung auf Grund von Selbstkosten
 
 Text siehe: PreisLS

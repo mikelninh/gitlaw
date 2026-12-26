@@ -2,11 +2,247 @@
 
 **Abkürzung:** JGG
 **Ausfertigungsdatum:** 1953-08-04
-**Stand:** Neugefasst durch Bek. v. 11.12.1974 I 3427;
+**Stand:** zuletzt geändert durch Art. 21 G v. 25.6.2021 I 2099
+**Hinweis:** Neugefasst durch Bek. v. 11.12.1974 I 3427;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Teil |  |  |  |
+| --- | --- | --- | --- |
+|  | Anwendungsbereich |  |  |
+|  |  | Persönlicher und sachlicher Anwendungsbereich | § 1 |
+|  |  | Ziel des Jugendstrafrechts; Anwendung des allgemeinen Strafrechts | § 2 |
+| Zweiter Teil |  |  |  |
+|  | Jugendliche |  |  |
+| Erstes Hauptstück |  |  |  |
+|  | Verfehlungen Jugendlicher und ihre Folgen |  |  |
+| Erster Abschnitt |  |  |  |
+|  | Allgemeine Vorschriften |  |  |
+|  |  | Verantwortlichkeit | § 3 |
+|  |  | Rechtliche Einordnung der Taten Jugendlicher | § 4 |
+|  |  | Die Folgen der Jugendstraftat | § 5 |
+|  |  | Nebenfolgen | § 6 |
+|  |  | Maßregeln der Besserung und Sicherung | § 7 |
+|  |  | Verbindung von Maßnahmen und Jugendstrafe | § 8 |
+| Zweiter Abschnitt |  |  |  |
+|  | Erziehungsmaßregeln |  |  |
+|  |  | Arten | § 9 |
+|  |  | Weisungen | § 10 |
+|  |  | Laufzeit und nachträgliche Änderung von Weisungen; Folgen der Zuwiderhandlung | § 11 |
+|  |  | Hilfe zur Erziehung | § 12 |
+| Dritter Abschnitt |  |  |  |
+|  | Zuchtmittel |  |  |
+|  |  | Arten und Anwendung | § 13 |
+|  |  | Verwarnung | § 14 |
+|  |  | Auflagen | § 15 |
+|  |  | Jugendarrest | § 16 |
+|  |  | Jugendarrest neben Jugendstrafe | § 16a |
+| Vierter Abschnitt |  |  |  |
+|  | Die Jugendstrafe |  |  |
+|  |  | Form und Voraussetzungen | § 17 |
+|  |  | Dauer der Jugendstrafe | § 18 |
+|  |  | (weggefallen) | § 19 |
+| Fünfter Abschnitt |  |  |  |
+|  | Aussetzung der Jugendstrafe zur Bewährung |  |  |
+|  |  | (weggefallen) | § 20 |
+|  |  | Strafaussetzung | § 21 |
+|  |  | Bewährungszeit | § 22 |
+|  |  | Weisungen und Auflagen | § 23 |
+|  |  | Bewährungshilfe | § 24 |
+|  |  | Bestellung und Pflichten des Bewährungshelfers | § 25 |
+|  |  | Widerruf der Strafaussetzung | § 26 |
+|  |  | Erlaß der Jugendstrafe | § 26a |
+| Sechster Abschnitt |  |  |  |
+|  | Aussetzung der Verhängung der Jugendstrafe |  |  |
+|  |  | Voraussetzungen | § 27 |
+|  |  | Bewährungszeit | § 28 |
+|  |  | Bewährungshilfe | § 29 |
+|  |  | Verhängung der Jugendstrafe; Tilgung des Schuldspruchs | § 30 |
+| Siebenter Abschnitt |  |  |  |
+|  | Mehrere Straftaten |  |  |
+|  |  | Mehrere Straftaten eines Jugendlichen | § 31 |
+|  |  | Mehrere Straftaten in verschiedenen Alters- und Reifestufen | § 32 |
+| Zweites Hauptstück |  |  |  |
+|  | Jugendgerichtsverfassung und Jugendstrafverfahren |  |  |
+| Erster Abschnitt |  |  |  |
+|  | Jugendgerichtsverfassung |  |  |
+|  |  | Jugendgerichte | § 33 |
+|  |  | Besetzung des Jugendschöffengerichts | § 33a |
+|  |  | Besetzung der Jugendkammer | § 33b |
+|  |  | Aufgaben des Jugendrichters | § 34 |
+|  |  | Jugendschöffen | § 35 |
+|  |  | Jugendstaatsanwalt | § 36 |
+|  |  | Auswahl der Jugendrichter und Jugendstaatsanwälte | § 37 |
+|  |  | Zusammenarbeit in gemeinsamen Gremien | § 37a |
+|  |  | Jugendgerichtshilfe | § 38 |
+| Zweiter Abschnitt |  |  |  |
+|  | Zuständigkeit |  |  |
+|  |  | Sachliche Zuständigkeit des Jugendrichters | § 39 |
+|  |  | Sachliche Zuständigkeit des Jugendschöffengerichts | § 40 |
+|  |  | Sachliche Zuständigkeit der Jugendkammer | § 41 |
+|  |  | Örtliche Zuständigkeit | § 42 |
+| Dritter Abschnitt |  |  |  |
+|  | Jugendstrafverfahren |  |  |
+| Erster Unterabschnitt |  |  |  |
+|  | Das Vorverfahren |  |  |
+|  |  | Umfang der Ermittlungen | § 43 |
+|  |  | Vernehmung des Beschuldigten bei zu erwartender Jugendstrafe | § 44 |
+|  |  | Absehen von der Verfolgung | § 45 |
+|  |  | Wesentliches Ergebnis der Ermittlungen | § 46 |
+|  |  | Anklage vor Berichterstattung der Jugendgerichtshilfe | § 46a |
+| Zweiter Unterabschnitt |  |  |  |
+|  | Das Hauptverfahren |  |  |
+|  |  | Einstellung des Verfahrens durch den Richter | § 47 |
+|  |  | Vorrang der Jugendgerichte | § 47a |
+|  |  | Nichtöffentlichkeit | § 48 |
+|  |  | (weggefallen) | § 49 |
+|  |  | Anwesenheit in der Hauptverhandlung | § 50 |
+|  |  | Zeitweilige Ausschließung von Beteiligten | § 51 |
+|  |  | Neubeginn der Hauptverhandlung | § 51a |
+|  |  | Berücksichtigung von Untersuchungshaft bei Jugendarrest | § 52 |
+|  |  | Anrechnung von Untersuchungshaft bei Jugendstrafe | § 52a |
+|  |  | Überweisung an das Familiengericht | § 53 |
+|  |  | Urteilsgründe | § 54 |
+| Dritter Unterabschnitt |  |  |  |
+|  | Rechtsmittelverfahren |  |  |
+|  |  | Anfechtung von Entscheidungen | § 55 |
+|  |  | Teilvollstreckung einer Einheitsstrafe | § 56 |
+| Vierter Unterabschnitt |  |  |  |
+|  | Verfahren bei Aussetzung der Jugendstrafe zur Bewährung |  |  |
+|  |  | Entscheidung über die Aussetzung | § 57 |
+|  |  | Weitere Entscheidungen | § 58 |
+|  |  | Anfechtung | § 59 |
+|  |  | Bewährungsplan | § 60 |
+|  |  | Vorbehalt der nachträglichen Entscheidung über die Aussetzung | § 61 |
+|  |  | Frist und Zuständigkeit für die vorbehaltene Entscheidung | § 61a |
+|  |  | Weitere Entscheidungen bei Vorbehalt der Entscheidung über die Aussetzung | § 61b |
+| Fünfter Unterabschnitt |  |  |  |
+|  | Verfahren bei Aussetzung der Verhängung der Jugendstrafe |  |  |
+|  |  | Entscheidungen | § 62 |
+|  |  | Anfechtung | § 63 |
+|  |  | Bewährungsplan | § 64 |
+| Sechster Unterabschnitt |  |  |  |
+|  | Ergänzende Entscheidungen |  |  |
+|  |  | Nachträgliche Entscheidungen über Weisungen und Auflagen | § 65 |
+|  |  | Ergänzung rechtskräftiger Entscheidungen bei mehrfacher Verurteilung | § 66 |
+| Siebenter Unterabschnitt |  |  |  |
+|  | Gemeinsame Verfahrensvorschriften |  |  |
+|  |  | Stellung der Erziehungsberechtigten und der gesetzlichen Vertreter | § 67 |
+|  |  | Unterrichtung der Erziehungsberechtigten und der gesetzlichen Vertreter | § 67a |
+|  |  | Notwendige Verteidigung | § 68 |
+|  |  | Zeitpunkt der Bestellung eines Pflichtverteidigers | § 68a |
+|  |  | Vernehmungen und Gegenüberstellungen vor der Bestellung eines Pflichtverteidigers | § 68b |
+|  |  | Beistand | § 69 |
+|  |  | Mitteilungen an amtliche Stellen | § 70 |
+|  |  | Unterrichtung des Jugendlichen | § 70a |
+|  |  | Belehrungen | § 70b |
+|  |  | Vernehmung des Beschuldigten | § 70c |
+|  |  | Vorläufige Anordnungen über die Erziehung | § 71 |
+|  |  | Untersuchungshaft | § 72 |
+|  |  | Heranziehung der Jugendgerichtshilfe in Haftsachen | § 72a |
+|  |  | Verkehr mit Vertretern der Jugendgerichtshilfe, dem Betreuungshelfer und dem Erziehungsbeistand | § 72b |
+|  |  | Unterbringung zur Beobachtung | § 73 |
+|  |  | Kosten und Auslagen | § 74 |
+| Achter Unterabschnitt |  |  |  |
+|  | Vereinfachtes Jugendverfahren |  |  |
+|  |  | (weggefallen) | § 75 |
+|  |  | Voraussetzungen des vereinfachten Jugendverfahrens | § 76 |
+|  |  | Ablehnung des Antrags | § 77 |
+|  |  | Verfahren und Entscheidung | § 78 |
+| Neunter Unterabschnitt |  |  |  |
+|  | Ausschluß von Vorschriften des allgemeinen Verfahrensrechts |  |  |
+|  |  | Strafbefehl und beschleunigtes Verfahren | § 79 |
+|  |  | Privatklage und Nebenklage | § 80 |
+|  |  | Adhäsionsverfahren | § 81 |
+| Zehnter Unterabschnitt |  |  |  |
+|  | Anordnung der Sicherungsverwahrung |  |  |
+|  |  | Verfahren und Entscheidung | § 81a |
+| Drittes Hauptstück |  |  |  |
+|  | Vollstreckung und Vollzug |  |  |
+| Erster Abschnitt |  |  |  |
+|  | Vollstreckung |  |  |
+| Erster Unterabschnitt |  |  |  |
+|  | Verfassung der Vollstreckung und Zuständigkeit |  |  |
+|  |  | Vollstreckungsleiter | § 82 |
+|  |  | Entscheidungen im Vollstreckungsverfahren | § 83 |
+|  |  | Örtliche Zuständigkeit | § 84 |
+|  |  | Abgabe und Übergang der Vollstreckung | § 85 |
+| Zweiter Unterabschnitt |  |  |  |
+|  | Jugendarrest |  |  |
+|  |  | Umwandlung des Freizeitarrestes | § 86 |
+|  |  | Vollstreckung des Jugendarrestes | § 87 |
+| Dritter Unterabschnitt |  |  |  |
+|  | Jugendstrafe |  |  |
+|  |  | Aussetzung des Restes der Jugendstrafe | § 88 |
+|  |  | Jugendstrafe bei Vorbehalt der Entscheidung über die Aussetzung | § 89 |
+|  |  | Aussetzung des Restes einer Jugendstrafe |  |
+|  |  | Unterbrechung und Vollstreckung der Jugendstrafe neben Freiheitsstrafe | § 89a |
+|  |  | Ausnahme vom Jugendstrafvollzug | § 89b |
+| Vierter Unterabschnitt |  |  |  |
+|  | Untersuchungshaft |  |  |
+|  |  | Vollstreckung der Untersuchungshaft | § 89c |
+| Zweiter Abschnitt |  |  |  |
+|  | Vollzug |  |  |
+|  |  | Jugendarrest | § 90 |
+|  |  | (weggefallen) | § 91 |
+|  |  | Rechtsbehelfe im Vollzug | § 92 |
+|  |  | Gerichtliche Zuständigkeit und gerichtliches Verfahren bei Maßnahmen, die der vorherigen gerichtlichen Anordnung oder der gerichtlichen Genehmigung bedürfen | § 93 |
+|  |  | Unterbringung in einer Entziehungsanstalt | § 93a |
+| Viertes Hauptstück |  |  |  |
+|  | Beseitigung des Strafmakels |  |  |
+|  |  | (weggefallen) | §§ 94 bis 96 |
+|  |  | Beseitigung des Strafmakels durch Richterspruch | § 97 |
+|  |  | Verfahren | § 98 |
+|  |  | Entscheidung | § 99 |
+|  |  | Beseitigung des Strafmakels nach Erlaß einer Strafe oder eines Strafrestes | § 100 |
+|  |  | Widerruf | § 101 |
+| Fünftes Hauptstück |  |  |  |
+|  | Jugendliche vor Gerichten, die für allgemeine Strafsachen zuständig sind |  |  |
+|  |  | Zuständigkeit | § 102 |
+|  |  | Verbindung mehrerer Strafsachen | § 103 |
+|  |  | Verfahren gegen Jugendliche | § 104 |
+| Dritter Teil |  |  |  |
+|  | Heranwachsende |  |  |
+| Erster Abschnitt |  |  |  |
+|  | Anwendung des sachlichen Strafrechts |  |  |
+|  |  | Anwendung des Jugendstrafrechts auf Heranwachsende | § 105 |
+|  |  | Milderung des allgemeinen Strafrechts für Heranwachsende; Sicherungsverwahrung | § 106 |
+| Zweiter Abschnitt |  |  |  |
+|  | Gerichtsverfassung und Verfahren |  |  |
+|  |  | Gerichtsverfassung | § 107 |
+|  |  | Zuständigkeit | § 108 |
+|  |  | Verfahren | § 109 |
+| Dritter Abschnitt |  |  |  |
+|  | Vollstreckung, Vollzug und Beseitigung des Strafmakels |  |  |
+|  |  | Vollstreckung und Vollzug | § 110 |
+|  |  | Beseitigung des Strafmakels | § 111 |
+| Vierter Abschnitt |  |  |  |
+|  | Heranwachsende vor Gerichten, die für allgemeine Strafsachen zuständig sind |  |  |
+|  |  | Entsprechende Anwendung | § 112 |
+| Vierter Teil |  |  |  |
+|  | Sondervorschriften für Soldaten der Bundeswehr |  |  |
+|  |  | Anwendung des Jugendstrafrechts | § 112a |
+|  |  | (weggefallen) | § 112b |
+|  |  | Vollstreckung | § 112c |
+|  |  | Anhörung des Disziplinarvorgesetzten | § 112d |
+|  |  | Verfahren vor Gerichten, die für allgemeine Strafsachen zuständig sind | § 112e |
+| Fünfter Teil |  |  |  |
+|  | Schluß- und Übergangsvorschriften |  |  |
+|  |  | Bewährungshelfer | § 113 |
+|  |  | Vollzug von Freiheitsstrafe in der Einrichtung für den Vollzug der Jugendstrafe | § 114 |
+|  |  | (weggefallen) | § 115 |
+|  |  | Zeitlicher Geltungsbereich | § 116 |
+|  |  | (weggefallen) | § 117 |
+|  |  | (weggefallen) | § 118 |
+|  |  | (weggefallen) | § 119 |
+|  |  | (weggefallen) | § 120 |
+|  |  | Übergangsvorschrift | § 121 |
+|  |  | (weggefallen) | § 122 |
+|  |  | (weggefallen) | § 123 |
+|  |  | (weggefallen) | § 124 |
+|  |  | Inkrafttreten | § 125 |
 
 ## Erster Teil: Anwendungsbereich
 
@@ -54,9 +290,17 @@ Ob die rechtswidrige Tat eines Jugendlichen als Verbrechen oder Vergehen anzuseh
 
 (2) Das Gericht kann im Urteil die Anordnung der Sicherungsverwahrung vorbehalten, wenn
 
-1. der Jugendliche zu einer Jugendstrafe von mindestens sieben Jahren verurteilt wird wegen oder auch wegen eines Verbrechens a)gegen das Leben, die körperliche Unversehrtheit oder die sexuelle Selbstbestimmung oderb)nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches,durch welches das Opfer seelisch oder körperlich schwer geschädigt oder einer solchen Gefahr ausgesetzt worden ist, und gegen das Leben, die körperliche Unversehrtheit oder die sexuelle Selbstbestimmung oder nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches,
+1. der Jugendliche zu einer Jugendstrafe von mindestens sieben Jahren verurteilt wird wegen oder auch wegen eines Verbrechens
+
+a) gegen das Leben, die körperliche Unversehrtheit oder die sexuelle Selbstbestimmung oder
+
+b) nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches,
+
+durch welches das Opfer seelisch oder körperlich schwer geschädigt oder einer solchen Gefahr ausgesetzt worden ist, und
 
 2. die Gesamtwürdigung des Jugendlichen und seiner Tat oder seiner Taten ergibt, dass er mit hoher Wahrscheinlichkeit erneut Straftaten der in Nummer 1 bezeichneten Art begehen wird.
+
+Das Gericht ordnet die Sicherungsverwahrung an, wenn die Gesamtwürdigung des Verurteilten, seiner Tat oder seiner Taten und ergänzend seiner Entwicklung bis zum Zeitpunkt der Entscheidung ergibt, dass von ihm Straftaten der in Satz 1 Nummer 1 bezeichneten Art zu erwarten sind; § 66a Absatz 3 Satz 1 des Strafgesetzbuches gilt entsprechend. Für die Prüfung, ob die Unterbringung in der Sicherungsverwahrung am Ende des Vollzugs der Jugendstrafe auszusetzen ist, und für den Eintritt der Führungsaufsicht gilt § 67c Absatz 1 des Strafgesetzbuches entsprechend.
 
 (3) Wird neben der Jugendstrafe die Anordnung der Sicherungsverwahrung vorbehalten und hat der Verurteilte das siebenundzwanzigste Lebensjahr noch nicht vollendet, so ordnet das Gericht an, dass bereits die Jugendstrafe in einer sozialtherapeutischen Einrichtung zu vollziehen ist, es sei denn, dass die Resozialisierung des Verurteilten dadurch nicht besser gefördert werden kann. Diese Anordnung kann auch nachträglich erfolgen. Solange der Vollzug in einer sozialtherapeutischen Einrichtung noch nicht angeordnet oder der Gefangene noch nicht in eine sozialtherapeutische Einrichtung verlegt worden ist, ist darüber jeweils nach sechs Monaten neu zu entscheiden. Für die nachträgliche Anordnung nach Satz 2 ist die Strafvollstreckungskammer zuständig, wenn der Betroffene das vierundzwanzigste Lebensjahr vollendet hat, sonst die für die Entscheidung über Vollzugsmaßnahmen nach § 92 Absatz 2 zuständige Jugendkammer. Im Übrigen gelten zum Vollzug der Jugendstrafe § 66c Absatz 2 und § 67a Absatz 2 bis 4 des Strafgesetzbuches entsprechend.
 
@@ -110,7 +354,7 @@ Erziehungsmaßregeln sind
 
 (2) Der Richter kann dem Jugendlichen auch mit Zustimmung des Erziehungsberechtigten und des gesetzlichen Vertreters auferlegen, sich einer heilerzieherischen Behandlung durch einen Sachverständigen oder einer Entziehungskur zu unterziehen. Hat der Jugendliche das sechzehnte Lebensjahr vollendet, so soll dies nur mit seinem Einverständnis geschehen.
 
-### § 11 — Laufzeit und nachträgliche Änderung von Weisungen;
+### § 11 — Laufzeit und nachträgliche Änderung von Weisungen; Folgen der Zuwiderhandlung
 
 (1) Der Richter bestimmt die Laufzeit der Weisungen. Die Laufzeit darf zwei Jahre nicht überschreiten; sie soll bei einer Weisung nach § 10 Abs. 1 Satz 3 Nr. 5 nicht mehr als ein Jahr, bei einer Weisung nach § 10 Abs. 1 Satz 3 Nr. 6 nicht mehr als sechs Monate betragen.
 
@@ -125,6 +369,8 @@ Der Richter kann dem Jugendlichen nach Anhörung des Jugendamts auch auferlegen,
 1. in Form der Erziehungsbeistandschaft im Sinne des § 30 des Achten Buches Sozialgesetzbuch oder
 
 2. in einer Einrichtung über Tag und Nacht oder in einer sonstigen betreuten Wohnform im Sinne des § 34 des Achten Buches Sozialgesetzbuch
+
+in Anspruch zu nehmen.
 
 ## Dritter Abschnitt: Zuchtmittel
 
@@ -157,6 +403,8 @@ Durch die Verwarnung soll dem Jugendlichen das Unrecht der Tat eindringlich vorg
 3. Arbeitsleistungen zu erbringen oder
 
 4. einen Geldbetrag zugunsten einer gemeinnützigen Einrichtung zu zahlen.
+
+Dabei dürfen an den Jugendlichen keine unzumutbaren Anforderungen gestellt werden.
 
 (2) Der Richter soll die Zahlung eines Geldbetrages nur anordnen, wenn
 
@@ -254,6 +502,8 @@ Der Bewährungshelfer wird vom Richter bestellt. Der Richter kann ihm für seine
 
 3. gegen Auflagen gröblich oder beharrlich verstößt.
 
+Satz 1 Nr. 1 gilt entsprechend, wenn die Tat in der Zeit zwischen der Entscheidung über die Strafaussetzung und deren Rechtskraft begangen worden ist. Wurde die Jugendstrafe nachträglich durch Beschluss ausgesetzt, ist auch § 57 Absatz 5 Satz 2 des Strafgesetzbuches entsprechend anzuwenden.
+
 (2) Das Gericht sieht jedoch von dem Widerruf ab, wenn es ausreicht,
 
 1. weitere Weisungen oder Auflagen zu erteilen,
@@ -284,7 +534,7 @@ Kann nach Erschöpfung der Ermittlungsmöglichkeiten nicht mit Sicherheit beurte
 
 Der Jugendliche wird für die Dauer oder einen Teil der Bewährungszeit der Aufsicht und Leitung eines Bewährungshelfers unterstellt. Die §§ 23, 24 Abs. 1 Satz 1 und 2, Abs. 2 und 3 und die §§ 25, 28 Abs. 2 Satz 1 sind entsprechend anzuwenden.
 
-### § 30 — Verhängung der Jugendstrafe;
+### § 30 — Verhängung der Jugendstrafe; Tilgung des Schuldspruchs
 
 (1) Stellt sich vor allem durch schlechte Führung des Jugendlichen während der Bewährungszeit heraus, daß die in dem Schuldspruch mißbilligte Tat auf schädliche Neigungen von einem Umfang zurückzuführen ist, daß eine Jugendstrafe erforderlich ist, so erkennt das Gericht auf die Strafe, die es im Zeitpunkt des Schuldspruchs bei sicherer Beurteilung der schädlichen Neigungen des Jugendlichen ausgesprochen hätte. § 26 Absatz 3 Satz 3 gilt entsprechend.
 
@@ -331,6 +581,8 @@ Für mehrere Straftaten, die gleichzeitig abgeurteilt werden und auf die teils J
 2. ihre Zuständigkeit nach § 41 Absatz 1 Nummer 5 begründet ist oder
 
 3. nach dem Umfang oder der Schwierigkeit der Sache die Mitwirkung eines dritten Richters notwendig erscheint.
+
+Im Übrigen beschließt die große Jugendkammer eine Besetzung mit zwei Richtern einschließlich des Vorsitzenden und zwei Jugendschöffen.
 
 (3) Die Mitwirkung eines dritten Richters ist nach Absatz 2 Satz 3 Nummer 3 in der Regel notwendig, wenn
 
@@ -502,6 +754,8 @@ Abgesehen von Fällen des § 38 Absatz 7 darf die Anklage auch dann vor einer Be
 
 4. der Angeklagte mangels Reife strafrechtlich nicht verantwortlich ist.
 
+In den Fällen von Satz 1 Nr. 2 und 3 kann der Richter mit Zustimmung des Staatsanwalts das Verfahren vorläufig einstellen und dem Jugendlichen eine Frist von höchstens sechs Monaten setzen, binnen der er den Auflagen, Weisungen oder erzieherischen Maßnahmen nachzukommen hat. Die Entscheidung ergeht durch Beschluß. Der Beschluß ist nicht anfechtbar. Kommt der Jugendliche den Auflagen, Weisungen oder erzieherischen Maßnahmen nach, so stellt der Richter das Verfahren ein. § 11 Abs. 3 und § 15 Abs. 3 Satz 2 sind nicht anzuwenden.
+
 (2) Die Einstellung bedarf der Zustimmung des Staatsanwalts, soweit er nicht bereits der vorläufigen Einstellung zugestimmt hat. Der Einstellungsbeschluß kann auch in der Hauptverhandlung ergehen. Er wird mit Gründen versehen und ist nicht anfechtbar. Die Gründe werden dem Angeklagten nicht mitgeteilt, soweit davon Nachteile für die Erziehung zu befürchten sind.
 
 (3) Wegen derselben Tat kann nur auf Grund neuer Tatsachen oder Beweismittel von neuem Anklage erhoben werden.
@@ -547,6 +801,8 @@ Ein Jugendgericht darf sich nach Eröffnung des Hauptverfahrens nicht für unzus
 4. zu befürchten ist, dass durch ihre Anwesenheit die Ermittlung der Wahrheit beeinträchtigt wird, oder
 
 5. Umstände aus dem persönlichen Lebensbereich eines Verfahrensbeteiligten, Zeugen oder durch eine rechtswidrige Tat Verletzten zur Sprache kommen, deren Erörterung in ihrer Anwesenheit schutzwürdige Interessen verletzen würde, es sei denn, das Interesse der Erziehungsberechtigten und gesetzlichen Vertreter an der Erörterung dieser Umstände in ihrer Gegenwart überwiegt.
+
+Der Vorsitzende kann in den Fällen des Satzes 1 Nr. 3 bis 5 auch Erziehungsberechtigte und gesetzliche Vertreter des Verletzten von der Verhandlung ausschließen, im Fall der Nummer 3 auch dann, wenn eine sonstige erhebliche Beeinträchtigung des Wohls des Verletzten zu besorgen ist. Erziehungsberechtigte und gesetzliche Vertreter sind auszuschließen, wenn die Voraussetzungen des Satzes 1 Nr. 5 vorliegen und der Ausschluss von der Person, deren Lebensbereich betroffen ist, beantragt wird. Satz 1 Nr. 5 gilt nicht, soweit die Personen, deren Lebensbereiche betroffen sind, in der Hauptverhandlung dem Ausschluss widersprechen.
 
 (3) § 177 des Gerichtsverfassungsgesetzes gilt entsprechend.
 
@@ -662,6 +918,8 @@ Der Richter kann dem Familiengericht im Urteil die Auswahl und Anordnung von Erz
 
 (1) Die vorbehaltene Entscheidung ergeht spätestens sechs Monate nach Eintritt der Rechtskraft des Urteils. Das Gericht kann mit dem Vorbehalt eine kürzere Höchstfrist festsetzen. Aus besonderen Gründen und mit dem Einverständnis des Verurteilten kann die Frist nach Satz 1 oder 2 durch Beschluss auf höchstens neun Monate seit Eintritt der Rechtskraft des Urteils verlängert werden.
 
+(2) Zuständig für die vorbehaltene Entscheidung ist das Gericht, in dessen Urteil die zugrunde liegenden tatsächlichen Feststellungen letztmalig geprüft werden konnten.
+
 ### § 61b — Weitere Entscheidungen bei Vorbehalt der Entscheidung über die Aussetzung
 
 (1) Das Gericht kann dem Jugendlichen für die Zeit zwischen Eintritt der Rechtskraft des Urteils und dem Ablauf der nach § 61a Absatz 1 maßgeblichen Frist Weisungen und Auflagen erteilen; die §§ 10, 15 Absatz 1 und 2, § 23 Absatz 1 Satz 1 bis 3, Absatz 2 gelten entsprechend. Das Gericht soll den Jugendlichen für diese Zeit der Aufsicht und Betreuung eines Bewährungshelfers unterstellen; darauf soll nur verzichtet werden, wenn ausreichende Betreuung und Überwachung durch die Jugendgerichtshilfe gewährleistet sind. Im Übrigen sind die §§ 24 und 25 entsprechend anzuwenden. Bewährungshilfe und Jugendgerichtshilfe arbeiten eng zusammen. Dabei dürfen sie wechselseitig auch personenbezogene Daten über den Verurteilten übermitteln, soweit dies für eine sachgemäße Erfüllung der Betreuungs- und Überwachungsaufgaben der jeweils anderen Stelle erforderlich ist. Für die Entscheidungen nach diesem Absatz gelten § 58 Absatz 1 Satz 1, 2 und 4, Absatz 3 Satz 1 und § 59 Absatz 2 und 5 entsprechend. Die Vorschriften des § 60 sind sinngemäß anzuwenden.
@@ -722,6 +980,8 @@ Der Richter kann dem Familiengericht im Urteil die Auswahl und Anordnung von Erz
 
 2. ihre Anwesenheit das Strafverfahren nicht beeinträchtigt.
 
+Die Voraussetzungen des Satzes 1 Nummer 1 und 2 sind in der Regel erfüllt, wenn keiner der in § 51 Absatz 2 genannten Ausschlussgründe und keine entsprechend § 177 des Gerichtsverfassungsgesetzes zu behandelnde Missachtung einer zur Aufrechterhaltung der Ordnung getroffenen Anordnung vorliegt. Ist kein Erziehungsberechtigter und kein gesetzlicher Vertreter anwesend, weil diesen die Anwesenheit versagt wird oder weil binnen angemessener Frist kein Erziehungsberechtigter und kein gesetzlicher Vertreter erreicht werden konnte, so ist einer anderen für den Schutz der Interessen des Jugendlichen geeigneten volljährigen Person die Anwesenheit zu gestatten, wenn die Voraussetzungen des Satzes 1 Nummer 1 und 2 im Hinblick auf diese Person erfüllt sind.
+
 (4) Das Jugendgericht kann die Rechte nach den Absätzen 1 bis 3 Erziehungsberechtigten und gesetzlichen Vertretern entziehen, soweit sie verdächtig sind, an der Verfehlung des Beschuldigten beteiligt zu sein, oder soweit sie wegen einer Beteiligung verurteilt sind. Liegen die Voraussetzungen des Satzes 1 bei einem Erziehungsberechtigten oder einem gesetzlichen Vertreter vor, so kann der Richter die Entziehung gegen beide aussprechen, wenn ein Mißbrauch der Rechte zu befürchten ist. Stehen den Erziehungsberechtigten und den gesetzlichen Vertretern ihre Rechte nicht mehr zu, so bestellt das Familiengericht einen Pfleger zur Wahrnehmung der Interessen des Beschuldigten im anhängigen Strafverfahren. Die Hauptverhandlung wird bis zur Bestellung des Pflegers ausgesetzt.
 
 (5) Sind mehrere erziehungsberechtigt, so kann jeder von ihnen die in diesem Gesetz bestimmten Rechte der Erziehungsberechtigten ausüben. In der Hauptverhandlung oder in einer sonstigen gerichtlichen Verhandlung werden abwesende Erziehungsberechtigte als durch anwesende vertreten angesehen. Sind Mitteilungen oder Ladungen vorgeschrieben, so genügt es, wenn sie an eine erziehungsberechtigte Person gerichtet werden.
@@ -774,6 +1034,8 @@ Abweichend von § 68a Absatz 1 dürfen im Vorverfahren Vernehmungen des Jugendli
 
 2. ein sofortiges Handeln der Strafverfolgungsbehörden zwingend geboten ist, um eine erhebliche Gefährdung eines sich auf eine schwere Straftat beziehenden Strafverfahrens abzuwenden.
 
+Das Recht des Jugendlichen, jederzeit, auch schon vor der Vernehmung, einen von ihm zu wählenden Verteidiger zu befragen, bleibt unberührt.
+
 ### § 69 — Beistand
 
 (1) Der Vorsitzende kann dem Beschuldigten in jeder Lage des Verfahrens einen Beistand bestellen, wenn kein Fall der notwendigen Verteidigung vorliegt.
@@ -812,7 +1074,13 @@ Abweichend von § 68a Absatz 1 dürfen im Vorverfahren Vernehmungen des Jugendli
 
 2. das Recht auf medizinische Untersuchung, das ihm nach Maßgabe des Landesrechts oder des Rechts der Polizeien des Bundes im Fall des einstweiligen Entzugs der Freiheit zusteht, sowie über das Recht auf medizinische Unterstützung, sofern sich ergibt, dass eine solche während dieses Freiheitsentzugs erforderlich ist,
 
-3. die Geltung des Verhältnismäßigkeitsgrundsatzes im Fall des einstweiligen Entzugs der Freiheit, namentlich a)des Vorrangs anderer Maßnahmen, durch die der Zweck des Freiheitsentzugs erreicht werden kann,b)der Begrenzung des Freiheitsentzugs auf den kürzesten angemessenen Zeitraum undc)der Berücksichtigung der besonderen Belastungen durch den Freiheitsentzug im Hinblick auf sein Alter und seinen Entwicklungsstand sowie der Berücksichtigung einer anderen besonderen Schutzwürdigkeit, des Vorrangs anderer Maßnahmen, durch die der Zweck des Freiheitsentzugs erreicht werden kann, der Begrenzung des Freiheitsentzugs auf den kürzesten angemessenen Zeitraum und der Berücksichtigung der besonderen Belastungen durch den Freiheitsentzug im Hinblick auf sein Alter und seinen Entwicklungsstand sowie der Berücksichtigung einer anderen besonderen Schutzwürdigkeit,
+3. die Geltung des Verhältnismäßigkeitsgrundsatzes im Fall des einstweiligen Entzugs der Freiheit, namentlich
+
+a) des Vorrangs anderer Maßnahmen, durch die der Zweck des Freiheitsentzugs erreicht werden kann,
+
+b) der Begrenzung des Freiheitsentzugs auf den kürzesten angemessenen Zeitraum und
+
+c) der Berücksichtigung der besonderen Belastungen durch den Freiheitsentzug im Hinblick auf sein Alter und seinen Entwicklungsstand sowie der Berücksichtigung einer anderen besonderen Schutzwürdigkeit,
 
 4. die zur Haftvermeidung in geeigneten Fällen generell in Betracht kommenden anderen Maßnahmen,
 
@@ -826,7 +1094,17 @@ Abweichend von § 68a Absatz 1 dürfen im Vorverfahren Vernehmungen des Jugendli
 
 1. nach Maßgabe des § 89c seine Unterbringung getrennt von Erwachsenen zu erfolgen hat,
 
-2. nach Maßgabe der Vollzugsgesetze der Länder a)Fürsorge für seine gesundheitliche, körperliche und geistige Entwicklung zu leisten ist,b)sein Recht auf Erziehung und Ausbildung zu gewährleisten ist,c)sein Recht auf Familienleben und dabei die Möglichkeit, seine Erziehungsberechtigten und seine gesetzlichen Vertreter zu treffen, zu gewährleisten ist,d)ihm der Zugang zu Programmen und Maßnahmen zu gewährleisten ist, die seine Entwicklung und Wiedereingliederung fördern, unde)ihm die Religions- und Weltanschauungsfreiheit zu gewährleisten ist. Fürsorge für seine gesundheitliche, körperliche und geistige Entwicklung zu leisten ist, sein Recht auf Erziehung und Ausbildung zu gewährleisten ist, sein Recht auf Familienleben und dabei die Möglichkeit, seine Erziehungsberechtigten und seine gesetzlichen Vertreter zu treffen, zu gewährleisten ist, ihm der Zugang zu Programmen und Maßnahmen zu gewährleisten ist, die seine Entwicklung und Wiedereingliederung fördern, und ihm die Religions- und Weltanschauungsfreiheit zu gewährleisten ist.
+2. nach Maßgabe der Vollzugsgesetze der Länder
+
+a) Fürsorge für seine gesundheitliche, körperliche und geistige Entwicklung zu leisten ist,
+
+b) sein Recht auf Erziehung und Ausbildung zu gewährleisten ist,
+
+c) sein Recht auf Familienleben und dabei die Möglichkeit, seine Erziehungsberechtigten und seine gesetzlichen Vertreter zu treffen, zu gewährleisten ist,
+
+d) ihm der Zugang zu Programmen und Maßnahmen zu gewährleisten ist, die seine Entwicklung und Wiedereingliederung fördern, und
+
+e) ihm die Religions- und Weltanschauungsfreiheit zu gewährleisten ist.
 
 (4) Im Fall eines anderen einstweiligen Entzugs der Freiheit als der Untersuchungshaft ist der Jugendliche über seine dafür geltenden Rechte entsprechend Absatz 3 Nummer 2 zu informieren, im Fall einer polizeilichen Ingewahrsamnahme auch über sein Recht auf die von Erwachsenen getrennte Unterbringung nach den dafür maßgeblichen Vorschriften.
 
@@ -941,6 +1219,8 @@ Der Staatsanwalt kann bei dem Jugendrichter schriftlich oder mündlich beantrage
 2. durch einen besonders schweren Fall eines Vergehens nach § 177 Absatz 6 des Strafgesetzbuches, durch welches das Opfer seelisch oder körperlich schwer geschädigt oder einer solchen Gefahr ausgesetzt worden ist, oder
 
 3. durch ein Verbrechen nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches.
+
+Im Übrigen gelten § 395 Absatz 2 Nummer 1, Absatz 4 und 5 und §§ 396 bis 402 der Strafprozessordnung entsprechend.
 
 ### § 81 — Adhäsionsverfahren
 
@@ -1226,7 +1506,13 @@ Die Zuständigkeit des Bundesgerichtshofes und des Oberlandesgerichts werden dur
 
 (3) Sicherungsverwahrung darf neben der Strafe nicht angeordnet werden. Das Gericht kann im Urteil die Anordnung der Sicherungsverwahrung vorbehalten, wenn
 
-1. der Heranwachsende zu einer Freiheitsstrafe von mindestens fünf Jahren verurteilt wird wegen eines oder mehrerer Verbrechen a)gegen das Leben, die körperliche Unversehrtheit oder die sexuelle Selbstbestimmung oderb)nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches,durch welche das Opfer seelisch oder körperlich schwer geschädigt oder einer solchen Gefahr ausgesetzt worden ist, und gegen das Leben, die körperliche Unversehrtheit oder die sexuelle Selbstbestimmung oder nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches,
+1. der Heranwachsende zu einer Freiheitsstrafe von mindestens fünf Jahren verurteilt wird wegen eines oder mehrerer Verbrechen
+
+a) gegen das Leben, die körperliche Unversehrtheit oder die sexuelle Selbstbestimmung oder
+
+b) nach § 251 des Strafgesetzbuches, auch in Verbindung mit § 252 oder § 255 des Strafgesetzbuches,
+
+durch welche das Opfer seelisch oder körperlich schwer geschädigt oder einer solchen Gefahr ausgesetzt worden ist, und
 
 2. auf Grund der Gesamtwürdigung des Heranwachsenden und seiner Tat oder seiner Taten mit hinreichender Sicherheit feststellbar oder zumindest wahrscheinlich ist, dass bei ihm ein Hang zu Straftaten der in Nummer 1 bezeichneten Art vorliegt und er infolgedessen zum Zeitpunkt der Verurteilung für die Allgemeinheit gefährlich ist.
 
@@ -1318,9 +1604,13 @@ Das Jugendstrafrecht (§§ 3 bis 32, 105) gilt für die Dauer des Wehrdienstverh
 
 Bevor der Richter oder der Vollstreckungsleiter einem Soldaten der Bundeswehr Weisungen oder Auflagen erteilt, von der Vollstreckung des Jugendarrestes nach § 112c Absatz 1 absieht oder einen Soldaten als Bewährungshelfer bestellt, soll er den nächsten Disziplinarvorgesetzten des Jugendlichen oder Heranwachsenden hören.
 
+> Vierter Teil (§§ 112c bis 112e): Gilt nicht in Berlin gem. § 123 Satz 1
+
 ### § 112e — Verfahren vor Gerichten, die für allgemeine Strafsachen zuständig sind
 
 In Verfahren gegen Jugendliche oder Heranwachsende vor den für allgemeine Strafsachen zuständigen Gerichten (§ 104) sind die §§ 112a und 112d anzuwenden.
+
+> Vierter Teil (§§ 112c bis 112e): Gilt nicht in Berlin gem. § 123 Satz 1
 
 ## Fünfter Teil: Schluß- und Übergangsvorschriften
 

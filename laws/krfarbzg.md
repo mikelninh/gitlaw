@@ -22,6 +22,8 @@ Dieses Gesetz regelt die Arbeitszeit von selbständigen Kraftfahrern im Sinne vo
 
 3. die während der Fahrt neben dem Fahrer oder in einer Schlafkabine verbrachte Zeit, wenn sich der selbständige Kraftfahrer mit einem anderen Fahrer beim Fahren abwechselt.
 
+Für die Zeiten nach Satz 1 Nummer 1 und 2 gilt dies nur, wenn der Zeitraum und dessen voraussichtliche Dauer im Voraus, spätestens unmittelbar vor Beginn des betreffenden Zeitraums bekannt sind. Die in Satz 1 genannten Zeiten sind keine Ruhezeiten. Die in Satz 1 Nummer 1 und 2 genannten Zeiten sind keine Ruhepausen.
+
 (3) Nachtarbeit ist jede Arbeit zwischen 0 Uhr und 4 Uhr.
 
 (4) Eine Woche umfasst den Zeitraum von Montag 0 Uhr bis Sonntag 24 Uhr.

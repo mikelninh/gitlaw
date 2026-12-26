@@ -27,7 +27,11 @@
 
 (1) Der Deutsche Wetterdienst ist zuständig
 
-1. im Rahmen der Aufgaben nach § 161 Absatz 1 Nummer 1 Buchstabe a des Strahlenschutzgesetzes a)für die ständige Überwachung der Radioaktivität in der bodennahen Luft undb)für die Überwachung der Radioaktivität in der hohen Atmosphäre mittels Luftfahrzeugen bei regionalen und überregionalen Notfällen im Sinne des § 5 Absatz 26 des Strahlenschutzgesetzes, für die ständige Überwachung der Radioaktivität in der bodennahen Luft und für die Überwachung der Radioaktivität in der hohen Atmosphäre mittels Luftfahrzeugen bei regionalen und überregionalen Notfällen im Sinne des § 5 Absatz 26 des Strahlenschutzgesetzes,
+1. im Rahmen der Aufgaben nach § 161 Absatz 1 Nummer 1 Buchstabe a des Strahlenschutzgesetzes
+
+a) für die ständige Überwachung der Radioaktivität in der bodennahen Luft und
+
+b) für die Überwachung der Radioaktivität in der hohen Atmosphäre mittels Luftfahrzeugen bei regionalen und überregionalen Notfällen im Sinne des § 5 Absatz 26 des Strahlenschutzgesetzes,
 
 2. für die Ermittlung der Radioaktivität in Niederschlägen nach § 161 Absatz 1 Nummer 1 Buchstabe b des Strahlenschutzgesetzes,
 

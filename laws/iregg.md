@@ -2,7 +2,7 @@
 
 **Abkürzung:** IRegG
 **Ausfertigungsdatum:** 2019-12-12
-**Stand:** Zuletzt geändert durch Art. 11a G v. 23.10.2024 I Nr. 324
+**Stand:** Zuletzt geändert durch Art. 7b G v. 9.4.2026 I Nr. 98
 
 ---
 
@@ -18,13 +18,27 @@
 
 1. dem Schutz der Gesundheit und Sicherheit von Patientinnen und Patienten, von Anwendern und von Dritten sowie der Abwehr von Risiken durch Implantate,
 
-2. der Informationsgewinnung über die Qualität a)der Implantate undb)der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen, der Implantate und der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen,
+2. der Informationsgewinnung über die Qualität
 
-3. der Qualitätssicherung a)der Implantate undb)der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen, der Implantate und der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen,
+a) der Implantate und
+
+b) der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen,
+
+3. der Qualitätssicherung
+
+a) der Implantate und
+
+b) der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen,
 
 4. der Medizinproduktevigilanz und der Marktüberwachung,
 
-5. statistischen Zwecken als Grundlage für a)die Qualitätssicherung der Implantate und der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen,b)die Qualitätsberichterstattung im deutschen Gesundheitswesen undc)die Marktbeobachtung und die Medizinproduktevigilanz, die Qualitätssicherung der Implantate und der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen, die Qualitätsberichterstattung im deutschen Gesundheitswesen und die Marktbeobachtung und die Medizinproduktevigilanz,
+5. statistischen Zwecken als Grundlage für
+
+a) die Qualitätssicherung der Implantate und der medizinischen Versorgung mit Implantaten in den verantwortlichen Gesundheitseinrichtungen,
+
+b) die Qualitätsberichterstattung im deutschen Gesundheitswesen und
+
+c) die Marktbeobachtung und die Medizinproduktevigilanz,
 
 6. wissenschaftlichen Zwecken.
 
@@ -40,7 +54,15 @@ Im Sinne dieses Gesetzes bezeichnet der Ausdruck:
 
 4. „implantatbezogene Maßnahme“ die Implantation eines Implantats, die Revision eines Implantats, die sicherheitsbezogenen oder funktionellen Änderungen an einem bereits eingesetzten Implantat, die Explantation eines Implantats und die Amputation einer Extremität nach der Implantation eines Implantats,
 
-5. „verantwortliche Gesundheitseinrichtungen“ alle Leistungserbringer, die eine implantatbezogene Maßnahme durchführen, wie insbesondere a)Krankenhäuser im Sinne des § 107 des Fünften Buches Sozialgesetzbuch,b)Einrichtungen für ambulantes Operieren,c)Behandlungs- oder Versorgungseinrichtungen, in denen eine Behandlung erfolgt, die mit einer Behandlung in den Einrichtungen nach den Buchstaben a und b vergleichbar ist, undd)Arztpraxen, Krankenhäuser im Sinne des § 107 des Fünften Buches Sozialgesetzbuch, Einrichtungen für ambulantes Operieren, Behandlungs- oder Versorgungseinrichtungen, in denen eine Behandlung erfolgt, die mit einer Behandlung in den Einrichtungen nach den Buchstaben a und b vergleichbar ist, und Arztpraxen,
+5. „verantwortliche Gesundheitseinrichtungen“ alle Leistungserbringer, die eine implantatbezogene Maßnahme durchführen, wie insbesondere
+
+a) Krankenhäuser im Sinne des § 107 des Fünften Buches Sozialgesetzbuch,
+
+b) Einrichtungen für ambulantes Operieren,
+
+c) Behandlungs- oder Versorgungseinrichtungen, in denen eine Behandlung erfolgt, die mit einer Behandlung in den Einrichtungen nach den Buchstaben a und b vergleichbar ist, und
+
+d) Arztpraxen,
 
 6. „Produktverantwortlicher“ den Wirtschaftsakteur im Sinne des Artikels 2 Nummer 35 der Verordnung (EU) 2017/745 oder den Sponsor im Sinne des Artikels 2 Nummer 49 der Verordnung (EU) 2017/745,
 
@@ -116,6 +138,8 @@ Im Sinne dieses Gesetzes bezeichnet der Ausdruck:
 
 2. rechtswidrige Maßnahmen beanstanden und entsprechende Abhilfe verlangen.
 
+Die Beliehene ist verpflichtet, den Weisungen nachzukommen.
+
 (2) Die Beliehene untersteht der Aufsicht der oder des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit.
 
 (3) Die Bediensteten und sonstigen Beauftragten des Bundesministeriums für Gesundheit sind befugt,
@@ -140,7 +164,15 @@ Im Sinne dieses Gesetzes bezeichnet der Ausdruck:
 
 1. die Tätigkeit des Implantateregisters darstellen und
 
-2. Angaben enthalten a)zu den durchgeführten statistischen Auswertungen,b)zu den Ergebnissen der Auswertungen zur Produktqualität von Implantaten und zur Versorgungsqualität in den meldepflichtigen verantwortlichen Gesundheitseinrichtungen undc)zu den nach § 31 an Dritte zu Forschungszwecken oder statistischen Zwecken übermittelten oder zugänglich gemachten Daten. zu den durchgeführten statistischen Auswertungen, zu den Ergebnissen der Auswertungen zur Produktqualität von Implantaten und zur Versorgungsqualität in den meldepflichtigen verantwortlichen Gesundheitseinrichtungen und zu den nach § 31 an Dritte zu Forschungszwecken oder statistischen Zwecken übermittelten oder zugänglich gemachten Daten.
+2. Angaben enthalten
+
+a) zu den durchgeführten statistischen Auswertungen,
+
+b) zu den Ergebnissen der Auswertungen zur Produktqualität von Implantaten und zur Versorgungsqualität in den meldepflichtigen verantwortlichen Gesundheitseinrichtungen und
+
+c) zu den nach § 31 an Dritte zu Forschungszwecken oder statistischen Zwecken übermittelten oder zugänglich gemachten Daten.
+
+Der Tätigkeitsbericht soll in verständlicher Form abgefasst und barrierefrei zugänglich sein.
 
 (4) Die Geschäftsstelle erstellt und veröffentlicht Informationen für die Patientinnen und Patienten über
 
@@ -149,6 +181,8 @@ Im Sinne dieses Gesetzes bezeichnet der Ausdruck:
 2. die Einzelheiten der Datenverarbeitung sowie der Möglichkeit der Auswertung der Daten unter Beachtung der Vorgaben des Artikels 14 Absatz 1 und 2 der Verordnung (EU) 2016/679 und
 
 3. die Beschränkungen der Betroffenenrechte nach § 26.
+
+Die Informationen müssen in verständlicher Form abgefasst sein, in mehreren Sprachen vorliegen und barrierefrei zugänglich sein.
 
 ## Abschnitt 4: Vertrauensstelle
 
@@ -178,7 +212,11 @@ Im Sinne dieses Gesetzes bezeichnet der Ausdruck:
 
 2. zur Abfrage des Vitalstatus einer Patientin oder eines Patienten oder zur Abfrage eines Wechsels der Krankenversicherung einer Patientin oder eines Patienten durch die Registerstelle, jeweils bei der gesetzlichen Krankenkasse, dem privaten Krankenversicherungsunternehmen oder dem sonstigen Kostenträger dieser Patientin oder dieses Patienten,
 
-3. zur Ausübung des Rechts einer betroffenen Patientin oder eines betroffenen Patienten auf a)Löschung der zu ihrer Person gespeicherten personenbezogenen Daten nach Artikel 17 der Verordnung (EU) 2016/679 undb)Widerspruch gegen die Verarbeitung personenbezogener Daten durch die Vertrauensstelle oder die Registerstelle nach § 21 Absatz 2 Nummer 2, Löschung der zu ihrer Person gespeicherten personenbezogenen Daten nach Artikel 17 der Verordnung (EU) 2016/679 und Widerspruch gegen die Verarbeitung personenbezogener Daten durch die Vertrauensstelle oder die Registerstelle nach § 21 Absatz 2 Nummer 2,
+3. zur Ausübung des Rechts einer betroffenen Patientin oder eines betroffenen Patienten auf
+
+a) Löschung der zu ihrer Person gespeicherten personenbezogenen Daten nach Artikel 17 der Verordnung (EU) 2016/679 und
+
+b) Widerspruch gegen die Verarbeitung personenbezogener Daten durch die Vertrauensstelle oder die Registerstelle nach § 21 Absatz 2 Nummer 2,
 
 4. zur Unterrichtung der gesetzlichen Krankenkasse, des privaten Krankenversicherungsunternehmens oder des sonstigen Kostenträgers über die Anonymisierung der Registerdaten der betroffenen Patientin oder des betroffenen Patienten durch die Registerstelle nach § 32.
 
@@ -294,7 +332,11 @@ Jede Auswertungsgruppe hat für die Gruppe von Implantattypen, für die sie eing
 
 Die Produktverantwortlichen sind verpflichtet, folgende Daten in die zentrale Produktdatenbank einzugeben:
 
-1. die Implantat-Identifikationsnummer und die Produktdaten eines im Implantateregister registrierungspflichtigen Implantats, bei dem es sich nicht um ein spezialangefertigtes Implantat oder ein Implantat mit Sonderzulassung handelt, a)vor dem erstmaligen Inverkehrbringen oder vor der Abgabe zum Zwecke der klinischen Prüfung nach Kapitel VI der Verordnung (EU) 2017/745 und Kapitel 4 des Medizinprodukte-Durchführungsgesetzes oderb)unverzüglich nach dem Zeitpunkt, zu dem die Pflicht des Produktverantwortlichen für ein solches Implantat nach der Rechtsverordnung nach § 37 Nummer 1 zu erfüllen ist, sofern das betreffende Implantat bereits vor diesem Zeitpunkt in den Verkehr gebracht worden ist, vor dem erstmaligen Inverkehrbringen oder vor der Abgabe zum Zwecke der klinischen Prüfung nach Kapitel VI der Verordnung (EU) 2017/745 und Kapitel 4 des Medizinprodukte-Durchführungsgesetzes oder unverzüglich nach dem Zeitpunkt, zu dem die Pflicht des Produktverantwortlichen für ein solches Implantat nach der Rechtsverordnung nach § 37 Nummer 1 zu erfüllen ist, sofern das betreffende Implantat bereits vor diesem Zeitpunkt in den Verkehr gebracht worden ist,
+1. die Implantat-Identifikationsnummer und die Produktdaten eines im Implantateregister registrierungspflichtigen Implantats, bei dem es sich nicht um ein spezialangefertigtes Implantat oder ein Implantat mit Sonderzulassung handelt,
+
+a) vor dem erstmaligen Inverkehrbringen oder vor der Abgabe zum Zwecke der klinischen Prüfung nach Kapitel VI der Verordnung (EU) 2017/745 und Kapitel 4 des Medizinprodukte-Durchführungsgesetzes oder
+
+b) unverzüglich nach dem Zeitpunkt, zu dem die Pflicht des Produktverantwortlichen für ein solches Implantat nach der Rechtsverordnung nach § 37 Nummer 1 zu erfüllen ist, sofern das betreffende Implantat bereits vor diesem Zeitpunkt in den Verkehr gebracht worden ist,
 
 2. den Firmennamen und die Kontaktdaten und
 
@@ -315,6 +357,8 @@ Die Produktverantwortlichen sind verpflichtet, folgende Daten in die zentrale Pr
 4. technisch-organisatorische, klinische, zeitliche und ergebnisbezogene Daten zur Nachsorge und Ergebnismessung.
 
 (2) Die verantwortliche Gesundheitseinrichtung hat die Daten vollständig und richtig an die Registerstelle zu übermitteln. Sie hat die übermittelten Daten erforderlichenfalls zu vervollständigen oder zu korrigieren.
+
+> (+++ § 16: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 IRegBV +++) (+++ § 16: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 IRegBV +++)
 
 ### § 17 — Meldepflichten gegenüber der Vertrauensstelle
 
@@ -342,6 +386,8 @@ Die Produktverantwortlichen sind verpflichtet, folgende Daten in die zentrale Pr
 
 (4) Die privaten Krankenversicherungsunternehmen und die sonstigen Kostenträger stellen für ihre Versicherten den unveränderbaren Teil der Krankenversichertennummer nach § 290 Absatz 1 Satz 2 des Fünften Buches Sozialgesetzbuch barrierefrei bereit. § 290 Absatz 3 Satz 5 und § 362 Absatz 2 Satz 2 und 3 und Absatz 3 des Fünften Buches Sozialgesetzbuch gelten entsprechend. Abweichend von Satz 1 können die sonstigen Kostenträger für ihre Versicherten eine andere eindeutige, unveränderbare und nach einheitlichen Kriterien gebildete Identifikationsnummer barrierefrei bereitstellen.
 
+> (+++ § 17 Abs. 1 u. 3: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 IRegBV +++) (+++ § 17 Abs. 1 u. 3: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 IRegBV +++)
+
 ### § 18 — Art der Datenübermittlung
 
 Die verantwortlichen Gesundheitseinrichtungen, die gesetzlichen Krankenkassen, die privaten Krankenversicherungsunternehmen und die sonstigen Kostenträger haben für die Übermittlung der Daten zur Erfüllung ihrer Meldepflichten nach den §§ 16 und 17 die Telematikinfrastruktur nach § 306 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch zu verwenden.
@@ -362,7 +408,27 @@ Die verantwortlichen Gesundheitseinrichtungen, die gesetzlichen Krankenkassen, d
 
 1. im Einvernehmen mit der Vertrauensstelle und
 
-2. unter Beteiligung a)des Bundesinstituts für Arzneimittel und Medizinprodukte,b)des Spitzenverbandes Bund der Krankenkassen,c)der Deutschen Krankenhausgesellschaft e. V. und der Bundesverbände der Krankenhausträger,d)der Kassenärztlichen Bundesvereinigung,e)des Verbandes der Privaten Krankenversicherung e. V.,f)der am Implantateregister beteiligten medizinischen Fachgesellschaften,g)des Instituts für Qualitätssicherung und Transparenz im Gesundheitswesen,h)der am Implantateregister beteiligten Herstellerverbände der Medizinprodukteindustrie,i)der oder des Beauftragten für den Datenschutz und die Informationsfreiheit undj)der für die Wahrnehmung der Interessen der Industrie maßgeblichen Bundesverbände aus dem Bereich der Informationstechnologien im Gesundheitswesen. des Bundesinstituts für Arzneimittel und Medizinprodukte, des Spitzenverbandes Bund der Krankenkassen, der Deutschen Krankenhausgesellschaft e. V. und der Bundesverbände der Krankenhausträger, der Kassenärztlichen Bundesvereinigung, des Verbandes der Privaten Krankenversicherung e. V., der am Implantateregister beteiligten medizinischen Fachgesellschaften, des Instituts für Qualitätssicherung und Transparenz im Gesundheitswesen, der am Implantateregister beteiligten Herstellerverbände der Medizinprodukteindustrie, der oder des Beauftragten für den Datenschutz und die Informationsfreiheit und der für die Wahrnehmung der Interessen der Industrie maßgeblichen Bundesverbände aus dem Bereich der Informationstechnologien im Gesundheitswesen.
+2. unter Beteiligung
+
+a) des Bundesinstituts für Arzneimittel und Medizinprodukte,
+
+b) des Spitzenverbandes Bund der Krankenkassen,
+
+c) der Deutschen Krankenhausgesellschaft e. V. und der Bundesverbände der Krankenhausträger,
+
+d) der Kassenärztlichen Bundesvereinigung,
+
+e) des Verbandes der Privaten Krankenversicherung e. V.,
+
+f) der am Implantateregister beteiligten medizinischen Fachgesellschaften,
+
+g) des Instituts für Qualitätssicherung und Transparenz im Gesundheitswesen,
+
+h) der am Implantateregister beteiligten Herstellerverbände der Medizinprodukteindustrie,
+
+i) der oder des Beauftragten für den Datenschutz und die Informationsfreiheit und
+
+j) der für die Wahrnehmung der Interessen der Industrie maßgeblichen Bundesverbände aus dem Bereich der Informationstechnologien im Gesundheitswesen.
 
 ### § 21 — Verarbeitung und Übermittlung von Daten bestehender Implantateregister
 
@@ -374,7 +440,11 @@ Die verantwortlichen Gesundheitseinrichtungen, die gesetzlichen Krankenkassen, d
 
 2. den betroffenen Patientinnen und Patienten ein Recht zum Widerspruch gegen die Datenverarbeitung durch die Vertrauensstelle und die Registerstelle eingeräumt wird,
 
-3. die von der Datenverarbeitung betroffenen Patientinnen und Patienten vor der Datenübertragung informiert werden a)über die Datenübernahme nach Maßgabe der Artikel 13 und 14 der Verordnung (EU) 2016/679 undb)über das den von der Datenübernahme betroffenen Patientinnen und Patienten zustehende Recht zum Widerspruch, über die Datenübernahme nach Maßgabe der Artikel 13 und 14 der Verordnung (EU) 2016/679 und über das den von der Datenübernahme betroffenen Patientinnen und Patienten zustehende Recht zum Widerspruch,
+3. die von der Datenverarbeitung betroffenen Patientinnen und Patienten vor der Datenübertragung informiert werden
+
+a) über die Datenübernahme nach Maßgabe der Artikel 13 und 14 der Verordnung (EU) 2016/679 und
+
+b) über das den von der Datenübernahme betroffenen Patientinnen und Patienten zustehende Recht zum Widerspruch,
 
 4. die Daten der betroffenen Patientin oder des betroffenen Patienten in der Vertrauensstelle und der Registerstelle unverzüglich gelöscht werden, wenn diese Patientin oder dieser Patient der Datenverarbeitung durch die Vertrauensstelle oder die Registerstelle widerspricht, und
 
@@ -420,9 +490,13 @@ Die Registerstelle darf zur Förderung der Zwecke des Implantateregisters nach �
 
 (2) Den betroffenen Patientinnen und Patienten sind die Informationen und die Kopie der übermittelten Daten nach Absatz 1 auch im Falle einer für sie bestehenden gesetzlichen oder rechtsgeschäftlichen Vertretung selbst zu übergeben, soweit sie aufgrund ihrer Verständnismöglichkeiten in der Lage sind, die Erläuterungen aufzunehmen. Anderenfalls sind die Informationen und die Kopie der übermittelten Daten nach Absatz 1 einer Person zu übergeben, die kraft Gesetzes oder kraft Rechtsgeschäft zur Vertretung der betroffenen Patientin oder des betroffenen Patienten berechtigt ist.
 
+> (+++ § 24: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 IRegBV +++) (+++ § 24: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 IRegBV +++)
+
 ### § 25 — Informationspflicht gegenüber den gesetzlichen Krankenkassen und privaten Krankenversicherungen und sonstigen Kostenträgern
 
 Die verantwortliche Gesundheitseinrichtung, die eine implantatbezogene Maßnahme durchgeführt hat, informiert die gesetzliche Krankenkasse, das private Krankenversicherungsunternehmen oder den sonstigen Kostenträger der betroffenen Patientin oder des betroffenen Patienten über die Durchführung dieser Maßnahme.
+
+> (+++ § 25: Zur Anwendung bis 30.6.2024 vgl. § 1 Abs. 1 Satz 2 IRegBV +++) (+++ § 25: Zur Anwendung vgl. § 1a Abs. 1 Satz 2 IRegBV +++)
 
 ### § 26 — Beschränkung der Rechte betroffener Patientinnen und Patienten
 
@@ -452,9 +526,17 @@ Der von einer implantatbezogenen Maßnahme betroffenen Patientin oder dem von ei
 
 2. den am Implantateregister beteiligten medizinischen Fachgesellschaften die Daten, die zur Aufarbeitung wissenschaftlicher Fragestellungen, zu wissenschaftlichen Untersuchungen und zu Auswertungen im Rahmen der wissenschaftlichen Zielsetzung der jeweiligen Fachgesellschaft erforderlich sind,
 
-3. den Herstellern im Sinne des Artikels 2 Nummer 30 der Verordnung (EU) 2017/745 die Daten, die erforderlich sind a)zur Erfüllung ihrer Pflichten nach Artikel 10 der Verordnung (EU) 2017/745,b)zur Durchführung des Konformitätsbewertungsverfahrens nach Artikel 52 der Verordnung (EU) 2017/745,c)zur Überwachung ihrer Produkte nach dem Inverkehrbringen im Sinne des Artikels 83 der Verordnung (EU) 2017/745 undd)zur Bewertung ihrer Produkte nach dem Inverkehrbringen, zur Erfüllung ihrer Pflichten nach Artikel 10 der Verordnung (EU) 2017/745, zur Durchführung des Konformitätsbewertungsverfahrens nach Artikel 52 der Verordnung (EU) 2017/745, zur Überwachung ihrer Produkte nach dem Inverkehrbringen im Sinne des Artikels 83 der Verordnung (EU) 2017/745 und zur Bewertung ihrer Produkte nach dem Inverkehrbringen,
+3. den Herstellern im Sinne des Artikels 2 Nummer 30 der Verordnung (EU) 2017/745 die Daten, die erforderlich sind
 
-4. dem Gemeinsamen Bundesausschuss nach § 91 des Fünften Buches Sozialgesetzbuch die Daten, die zur Weiterentwicklung von Richtlinien und Beschlüssen zur Qualitätssicherung für implantationsmedizinische Leistungen nach den §§ 136 bis 136c des Fünften Buches Sozialgesetzbuch und zur Umsetzung dieser Richtlinien und Beschlüsse erforderlich sind,
+a) zur Erfüllung ihrer Pflichten nach Artikel 10 der Verordnung (EU) 2017/745,
+
+b) zur Durchführung des Konformitätsbewertungsverfahrens nach Artikel 52 der Verordnung (EU) 2017/745,
+
+c) zur Überwachung ihrer Produkte nach dem Inverkehrbringen im Sinne des Artikels 83 der Verordnung (EU) 2017/745 und
+
+d) zur Bewertung ihrer Produkte nach dem Inverkehrbringen,
+
+4. dem Gemeinsamen Bundesausschuss nach § 91 des Fünften Buches Sozialgesetzbuch die Daten, die zur Weiterentwicklung von Richtlinien und Beschlüssen zur Qualitätssicherung für implantationsmedizinische Leistungen nach den §§ 136 bis 136b des Fünften Buches Sozialgesetzbuch und zur Umsetzung dieser Richtlinien und Beschlüsse erforderlich sind,
 
 5. der Kassenärztlichen Bundesvereinigung die Daten, die zur Weiterentwicklung des sektorenübergreifenden ambulanten Qualitätssicherungskonzeptes für implantationsmedizinische Behandlungen mit den Kassenärztlichen Vereinigungen erforderlich sind,
 
@@ -462,11 +544,19 @@ Der von einer implantatbezogenen Maßnahme betroffenen Patientin oder dem von ei
 
 7. den zuständigen Behörden die Daten, die zur Erfüllung ihrer Aufgaben nach den Artikeln 93 bis 100 der Verordnung (EU) 2017/745 erforderlich sind.
 
+Die Registerstelle hat die pseudonymisierten Daten vor der Übermittlung an die Datenempfänger zu anonymisieren. Die Anforderungen an das Verfahren zur Anonymisierung der Daten werden durch die Registerstelle im Einvernehmen mit der oder dem Bundesbeauftragten für Datenschutz und die Informationsfreiheit und dem Bundesamt für Sicherheit in der Informationstechnik festgelegt.
+
 (2) Die Registerstelle gewährt den Datenempfängern nach Absatz 1 Nummer 2, 4 und 5 Zugang zu den für die in Absatz 1 genannten Zwecke erforderlichen pseudonymisierten Daten, wenn
 
 1. der Nutzungszweck nicht durch die Verarbeitung von anonymisierten Daten erreicht werden kann und
 
-2. gewährleistet ist, dass a)die Daten nur solchen Personen zugänglich gemacht werden, die einer Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, undb)die betroffenen Patientinnen und Patienten nicht wieder identifiziert werden können. die Daten nur solchen Personen zugänglich gemacht werden, die einer Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, und die betroffenen Patientinnen und Patienten nicht wieder identifiziert werden können.
+2. gewährleistet ist, dass
+
+a) die Daten nur solchen Personen zugänglich gemacht werden, die einer Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, und
+
+b) die betroffenen Patientinnen und Patienten nicht wieder identifiziert werden können.
+
+Die pseudonymisierten Daten werden in den Räumlichkeiten der Registerstelle bereitgestellt.
 
 (3) Personen, die nicht der Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, können Zugang zu pseudonymisierten Daten nach Absatz 2 erhalten, wenn sie vor dem Zugang zur Geheimhaltung verpflichtet wurden. § 1 Absatz 2, 3 und 4 Nummer 2 des Verpflichtungsgesetzes gilt entsprechend.
 
@@ -479,6 +569,8 @@ Der von einer implantatbezogenen Maßnahme betroffenen Patientin oder dem von ei
 1. zur Erfüllung seiner Aufgaben nach den Artikeln 87 bis 92 und 94 der Verordnung (EU) 2017/745 und
 
 2. zur Erfüllung seiner Aufgaben als Ressortforschungseinrichtung zur Erforschung der Medizinproduktesicherheit.
+
+Die Registerstelle hat die pseudonymisierten Daten vor der Übermittlung an das Bundesinstitut für Arzneimittel und Medizinprodukte zu anonymisieren. Die Anforderungen an das Verfahren zur Anonymisierung der Daten werden von der Registerstelle im Einvernehmen mit der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und dem Bundesamt für Sicherheit in der Informationstechnik festgelegt.
 
 (2) Die Registerstelle übermittelt dem Bundesinstitut für Arzneimittel und Medizinprodukte die zur Erfüllung seiner Aufgaben nach Absatz 1 erforderlichen pseudonymisierten Daten, wenn
 
@@ -500,11 +592,19 @@ Der von einer implantatbezogenen Maßnahme betroffenen Patientin oder dem von ei
 
 2. Dritten übermitteln, soweit die Daten zur Vorbereitung und Durchführung von Statistiken erforderlich sind.
 
+Die Registerstelle hat die pseudonymisierten Daten vor der Übermittlung der Daten an die Datenempfänger zu anonymisieren. Die Anforderungen an das Verfahren zur Anonymisierung der Daten werden durch die Registerstelle im Einvernehmen mit der oder dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit und dem Bundesamt für Sicherheit in der Informationstechnik festgelegt.
+
 (2) Die Registerstelle soll Hochschulen, anderen Einrichtungen, die wissenschaftliche Forschung betreiben, und öffentlichen Stellen auf Antrag Zugang zu den für die Durchführung des Forschungsvorhabens erforderlichen pseudonymisierten Daten gewähren, wenn
 
 1. der Nutzungszweck nicht durch die Verarbeitung von anonymisierten Daten erreicht werden kann und
 
-2. gewährleistet ist, dass a)die Daten nur solchen Personen zugänglich gemacht werden, die einer Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, undb)die betroffenen Patientinnen und Patienten nicht wieder identifiziert werden können. die Daten nur solchen Personen zugänglich gemacht werden, die einer Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, und die betroffenen Patientinnen und Patienten nicht wieder identifiziert werden können.
+2. gewährleistet ist, dass
+
+a) die Daten nur solchen Personen zugänglich gemacht werden, die einer Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, und
+
+b) die betroffenen Patientinnen und Patienten nicht wieder identifiziert werden können.
+
+Die pseudonymisierten Daten werden in den Räumlichkeiten der Registerstelle bereitgestellt.
 
 (3) Personen, die nicht der Geheimhaltungspflicht nach § 203 des Strafgesetzbuches unterliegen, können Zugang zu pseudonymisierten Daten nach Absatz 2 erhalten, wenn sie vor dem Zugang zur Geheimhaltung verpflichtet wurden. § 1 Absatz 2, 3 und 4 Nummer 2 des Verpflichtungsgesetzes gilt entsprechend.
 
@@ -590,9 +690,41 @@ Das Bundesministerium für Gesundheit wird ermächtigt, durch Rechtsverordnung
 
 1. für einzelne Implantattypen festzulegen, ab welchem Zeitpunkt die verantwortlichen Gesundheitseinrichtungen, die gesetzlichen Krankenkassen, die privaten Krankenversicherungsunternehmen, die sonstigen Kostenträger und die Produktverantwortlichen ihre Pflichten nach den §§ 15, 16, 17, 24 und 25 zu erfüllen haben und die Vertrauensstelle und die Registerstelle Daten, die in bestehenden Implantateregistern vorhanden sind, nach den §§ 21 und 22 verarbeiten können,
 
-2. nähere Regelungen zu treffen über a)die Organisation, den Betrieb und die Aufgaben aa)der Registerstelle nach den §§ 3 und 4,bb)der Geschäftsstelle nach § 7 undcc)der Vertrauensstelle nach den §§ 8 und 9,b)das Verfahren zur Erfüllung des Auskunftsrechts nach Artikel 15 der Verordnung (EU) 2016/679 und des Rechts auf Berichtigung nach Artikel 16 der Verordnung (EU) 2016/679,c)das Verfahren zur Prüfung der übermittelten Daten auf Plausibilität und Vollständigkeit und zur Ergänzung und Berichtigung der übermittelten Daten durch die Registerstelle nach § 4 Absatz 1 Nummer 3,d)das Verfahren zur Erfüllung der Mitteilungspflichten der Registerstelle nach § 4 Absatz 4,e)das Auswertungsverfahren nach § 4 Absatz 1 Nummer 4 und § 11 und die Publizierung der Auswertungsergebnisse nach § 7 Absatz 3 Nummer 2 Buchstabe b, die Einberufung und Besetzung der Auswertungsgruppen durch die Geschäftsstelle nach § 7 Absatz 2 Nummer 2 und deren Aufgaben zur Unterstützung der Registerstelle nach § 11 sowie die Entschädigung der Mitglieder der Auswertungsgruppen,f)die Besetzung, die Aufgaben und den Geschäftsablauf des Beirats, die Entschädigung der Mitglieder des Beirats und die Anforderungen an die Geschäftsordnung des Beirats nach den §§ 12 und 13,g)die Anforderungen an die zentrale Produktdatenbank nach § 14, die in der Produktdatenbank zu erfassenden Produktdaten von Implantaten sowie Art und Umfang der Veröffentlichung nach § 14 Absatz 5,h)die Art, den Umfang und die Anforderungen an die nach den §§ 16 und 17 zu übermittelnden Daten, das Verfahren der Datenübermittlung durch die nach den §§ 16 und 17 Meldepflichtigen sowie die Verarbeitung der personenbezogenen Daten durch die Vertrauensstelle und die Registerstelle,i)das Verfahren des Datenaustauschs nach § 23,j)die Anforderungen an die Anfrage, das Verfahren zur Entscheidung und die Anforderungen an die Entscheidung über die Übermittlung und den Zugang durch die Registerstelle und die Entscheidung über die Weiterverwendung der Daten nach § 29,k)die Anforderung an die Anträge, das Verfahren zur Entscheidung und die Anforderungen an die Entscheidung über die Übermittlung und den Zugang sowie die Entscheidung über die Weiterverwendung der Daten zu Forschungszwecken und zu statistischen Zwecken nach § 31,l)die Vergütungsminderung nach § 35, insbesondere zu dem Umfang, in dem der Anspruch einer verantwortlichen Gesundheitseinrichtung auf Vergütung der meldepflichtigen implantatbezogenen Maßnahme sich vermindert; dabei kann auch vorgesehen werden, dass eine Vergütungsminderung vollständig unterbleibt. die Organisation, den Betrieb und die Aufgaben aa)der Registerstelle nach den §§ 3 und 4,bb)der Geschäftsstelle nach § 7 undcc)der Vertrauensstelle nach den §§ 8 und 9, der Registerstelle nach den §§ 3 und 4, der Geschäftsstelle nach § 7 und der Vertrauensstelle nach den §§ 8 und 9, das Verfahren zur Erfüllung des Auskunftsrechts nach Artikel 15 der Verordnung (EU) 2016/679 und des Rechts auf Berichtigung nach Artikel 16 der Verordnung (EU) 2016/679, das Verfahren zur Prüfung der übermittelten Daten auf Plausibilität und Vollständigkeit und zur Ergänzung und Berichtigung der übermittelten Daten durch die Registerstelle nach § 4 Absatz 1 Nummer 3, das Verfahren zur Erfüllung der Mitteilungspflichten der Registerstelle nach § 4 Absatz 4, das Auswertungsverfahren nach § 4 Absatz 1 Nummer 4 und § 11 und die Publizierung der Auswertungsergebnisse nach § 7 Absatz 3 Nummer 2 Buchstabe b, die Einberufung und Besetzung der Auswertungsgruppen durch die Geschäftsstelle nach § 7 Absatz 2 Nummer 2 und deren Aufgaben zur Unterstützung der Registerstelle nach § 11 sowie die Entschädigung der Mitglieder der Auswertungsgruppen, die Besetzung, die Aufgaben und den Geschäftsablauf des Beirats, die Entschädigung der Mitglieder des Beirats und die Anforderungen an die Geschäftsordnung des Beirats nach den §§ 12 und 13, die Anforderungen an die zentrale Produktdatenbank nach § 14, die in der Produktdatenbank zu erfassenden Produktdaten von Implantaten sowie Art und Umfang der Veröffentlichung nach § 14 Absatz 5, die Art, den Umfang und die Anforderungen an die nach den §§ 16 und 17 zu übermittelnden Daten, das Verfahren der Datenübermittlung durch die nach den §§ 16 und 17 Meldepflichtigen sowie die Verarbeitung der personenbezogenen Daten durch die Vertrauensstelle und die Registerstelle, das Verfahren des Datenaustauschs nach § 23, die Anforderungen an die Anfrage, das Verfahren zur Entscheidung und die Anforderungen an die Entscheidung über die Übermittlung und den Zugang durch die Registerstelle und die Entscheidung über die Weiterverwendung der Daten nach § 29, die Anforderung an die Anträge, das Verfahren zur Entscheidung und die Anforderungen an die Entscheidung über die Übermittlung und den Zugang sowie die Entscheidung über die Weiterverwendung der Daten zu Forschungszwecken und zu statistischen Zwecken nach § 31, die Vergütungsminderung nach § 35, insbesondere zu dem Umfang, in dem der Anspruch einer verantwortlichen Gesundheitseinrichtung auf Vergütung der meldepflichtigen implantatbezogenen Maßnahme sich vermindert; dabei kann auch vorgesehen werden, dass eine Vergütungsminderung vollständig unterbleibt.
+2. nähere Regelungen zu treffen über
 
-### Anlage — (zu § 2 Nummer 1)
+a) die Organisation, den Betrieb und die Aufgaben
+
+aa) der Registerstelle nach den §§ 3 und 4,
+
+bb) der Geschäftsstelle nach § 7 und
+
+cc) der Vertrauensstelle nach den §§ 8 und 9,
+
+b) das Verfahren zur Erfüllung des Auskunftsrechts nach Artikel 15 der Verordnung (EU) 2016/679 und des Rechts auf Berichtigung nach Artikel 16 der Verordnung (EU) 2016/679,
+
+c) das Verfahren zur Prüfung der übermittelten Daten auf Plausibilität und Vollständigkeit und zur Ergänzung und Berichtigung der übermittelten Daten durch die Registerstelle nach § 4 Absatz 1 Nummer 3,
+
+d) das Verfahren zur Erfüllung der Mitteilungspflichten der Registerstelle nach § 4 Absatz 4,
+
+e) das Auswertungsverfahren nach § 4 Absatz 1 Nummer 4 und § 11 und die Publizierung der Auswertungsergebnisse nach § 7 Absatz 3 Nummer 2 Buchstabe b, die Einberufung und Besetzung der Auswertungsgruppen durch die Geschäftsstelle nach § 7 Absatz 2 Nummer 2 und deren Aufgaben zur Unterstützung der Registerstelle nach § 11 sowie die Entschädigung der Mitglieder der Auswertungsgruppen,
+
+f) die Besetzung, die Aufgaben und den Geschäftsablauf des Beirats, die Entschädigung der Mitglieder des Beirats und die Anforderungen an die Geschäftsordnung des Beirats nach den §§ 12 und 13,
+
+g) die Anforderungen an die zentrale Produktdatenbank nach § 14, die in der Produktdatenbank zu erfassenden Produktdaten von Implantaten sowie Art und Umfang der Veröffentlichung nach § 14 Absatz 5,
+
+h) die Art, den Umfang und die Anforderungen an die nach den §§ 16 und 17 zu übermittelnden Daten, das Verfahren der Datenübermittlung durch die nach den §§ 16 und 17 Meldepflichtigen sowie die Verarbeitung der personenbezogenen Daten durch die Vertrauensstelle und die Registerstelle,
+
+i) das Verfahren des Datenaustauschs nach § 23,
+
+j) die Anforderungen an die Anfrage, das Verfahren zur Entscheidung und die Anforderungen an die Entscheidung über die Übermittlung und den Zugang durch die Registerstelle und die Entscheidung über die Weiterverwendung der Daten nach § 29,
+
+k) die Anforderung an die Anträge, das Verfahren zur Entscheidung und die Anforderungen an die Entscheidung über die Übermittlung und den Zugang sowie die Entscheidung über die Weiterverwendung der Daten zu Forschungszwecken und zu statistischen Zwecken nach § 31,
+
+l) die Vergütungsminderung nach § 35, insbesondere zu dem Umfang, in dem der Anspruch einer verantwortlichen Gesundheitseinrichtung auf Vergütung der meldepflichtigen implantatbezogenen Maßnahme sich vermindert; dabei kann auch vorgesehen werden, dass eine Vergütungsminderung vollständig unterbleibt.
+
+### Anlage — (zu § 2 Nummer 1) Liste der Implantattypen
+
+(Fundstelle: BGBl. I 2019, 2505)
 
 – Gelenkendoprothesen (für Hüfte, Knie, Schulter, Ellenbogen und Sprunggelenk),
 

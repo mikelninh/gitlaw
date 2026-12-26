@@ -2,7 +2,8 @@
 
 **Abkürzung:** TLMV
 **Ausfertigungsdatum:** 1991-10-29
-**Stand:** Neugefasst durch Bek. v. 22.2.2007 I 258
+**Stand:** Zuletzt geändert durch Art. 4 V v. 5.7.2017 I 2272
+**Hinweis:** Neugefasst durch Bek. v. 22.2.2007 I 258
 
 ---
 
@@ -14,9 +15,9 @@ Auf Grund des § 19 Abs. 1 Nr. 1 und 2 Buchstabe a, b und d sowie Nr. 4 Buchstab
 
 (1) Tiefgefrorene Lebensmittel im Sinne dieser Verordnung sind Lebensmittel, die
 
-1.
+1. einem geeigneten Gefrierprozess (Tiefgefrieren) unterzogen worden sind, bei dem der Bereich der maximalen Kristallisation entsprechend der Art des Lebensmittels so schnell wie nötig durchschritten wird, mit der Wirkung, dass die Temperatur des Lebensmittels an allen seinen Punkten nach der thermischen Stabilisierung mindestens minus 18 Grad C beträgt, und
 
-2.
+2. mit einem Hinweis darauf, dass sie tiefgefroren sind, in den Verkehr gebracht werden.
 
 (2) Speiseeis unterliegt nicht den Vorschriften dieser Verordnung.
 
@@ -30,11 +31,13 @@ Auf Grund des § 19 Abs. 1 Nr. 1 und 2 Buchstabe a, b und d sowie Nr. 4 Buchstab
 
 (3) Die Zubereitung und das Tiefgefrieren müssen unverzüglich mit geeigneten Geräten ausgeführt werden.
 
-(4) Nach dem Tiefgefrieren muss die Temperatur bis zur Abgabe an den Verbraucher an allen Punkten des Erzeugnisses ständig bei minus 18 Grad C oder tiefer gehalten werden. Von dieser Temperatur sind folgende Abweichungen nach oben zulässig: Dem Verbraucher stehen Anbieter von Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleich.
+(4) Nach dem Tiefgefrieren muss die Temperatur bis zur Abgabe an den Verbraucher an allen Punkten des Erzeugnisses ständig bei minus 18 Grad C oder tiefer gehalten werden. Von dieser Temperatur sind folgende Abweichungen nach oben zulässig:
 
-1.
+1. beim Versand kurzfristige Schwankungen von höchstens 3 Grad C,
 
-2.
+2. beim örtlichen Vertrieb und in den Tiefkühlgeräten des Einzelhandels im Rahmen redlicher Aufbewahrungs- und Vertriebsverfahren Abweichungen von höchstens 3 Grad C.
+
+Dem Verbraucher stehen Anbieter von Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleich.
 
 (5) Örtlicher Vertrieb im Sinne dieser Verordnung ist die lokale Auslieferung von tiefgefrorenen Lebensmitteln an den Einzelhandel, und an Anbieter von Gemeinschaftsverpflegung sowie die Direktlieferung an Privathaushalte.
 
@@ -60,25 +63,29 @@ Tiefgefrorene Lebensmittel, die zur Abgabe an Verbraucher bestimmt sind, dürfen
 
 ### § 5 — Kennzeichnung von Erzeugnissen für Verbraucher
 
-Vorverpackte tiefgefrorene Lebensmittel, die zur Abgabe an Verbraucher bestimmt sind, dürfen nur in den Verkehr gebracht werden, wenn zusätzlich zu den Angaben, die durch die Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7) in der jeweils geltenden Fassung vorgeschrieben sind, folgende Angaben angegeben sind: Dem Verbraucher stehen Anbieter von Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleich.
+Vorverpackte tiefgefrorene Lebensmittel, die zur Abgabe an Verbraucher bestimmt sind, dürfen nur in den Verkehr gebracht werden, wenn zusätzlich zu den Angaben, die durch die Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7) in der jeweils geltenden Fassung vorgeschrieben sind, folgende Angaben angegeben sind:
 
-1.
+1. die Worte "tiefgefroren", "tiefgekühlt", "Tiefkühlkost" oder "gefrostet" in Verbindung mit der Bezeichnung des Lebensmittels,
 
-2.
+2. der Zeitraum, während dessen das Lebensmittel beim Verbraucher gelagert werden kann, sowie die Aufbewahrungstemperatur oder die zur Aufbewahrung erforderliche Anlage,
 
-3.
+3. die Worte "nach dem Auftauen nicht wieder einfrieren" oder ein gleichsinniger Hinweis,
 
-4.
+4. eine Angabe zur Feststellung der Partie.
+
+Dem Verbraucher stehen Anbieter von Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleich.
 
 ### § 6 — Kennzeichnung von Erzeugnissen, die nicht für Verbraucher bestimmt sind
 
-(1) Tiefgefrorene Lebensmittel, die nicht zur Abgabe an Verbraucher bestimmt sind, dürfen nur in den Verkehr gebracht werden, wenn angegeben sind: Dem Verbraucher stehen Anbieter von Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleich.
+(1) Tiefgefrorene Lebensmittel, die nicht zur Abgabe an Verbraucher bestimmt sind, dürfen nur in den Verkehr gebracht werden, wenn angegeben sind:
 
-1.
+1. die Bezeichnung des Lebensmittels, ergänzt um die Worte "tiefgekühlt", "tiefgefroren", "Tiefkühlkost" oder "gefrostet",
 
-2.
+2. eine Angabe zur Feststellung der Partie,
 
-3.
+3. der Name oder die Firma und die Anschrift des Herstellers, des Verpackers oder eines in einem Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassenen Verkäufers.
+
+Dem Verbraucher stehen Anbieter von Gemeinschaftsverpflegung sowie Gewerbetreibende, soweit sie Lebensmittel zum Verbrauch innerhalb ihrer Betriebsstätte beziehen, gleich.
 
 (2) Die Angaben nach Absatz 1 müssen auf der Packung, dem Behältnis, der Umhüllung oder einem damit verbundenen Etikett angebracht werden.
 
@@ -90,9 +97,9 @@ Vorverpackte tiefgefrorene Lebensmittel, die zur Abgabe an Verbraucher bestimmt 
 
 (3) Ordnungswidrig im Sinne des § 60 Abs. 2 Nr. 26 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 2a Abs. 1, auch in Verbindung mit Abs. 2 Satz 1, nicht sicherstellt, dass die Lufttemperatur gemessen und aufgezeichnet wird, oder
 
-2.
+2. entgegen § 5 oder § 6 tiefgefrorene Lebensmittel, die nicht oder nicht in der vorgeschriebenen Weise gekennzeichnet sind, in den Verkehr bringt.
 
 (4) Ordnungswidrig im Sinne des § 60 Abs. 2 Nr. 26 Buchstabe b des Lebensmittel- und Futtermittelgesetzbuches handelt, wer vorsätzlich oder fahrlässig entgegen § 4 ein tiefgefrorenes Lebensmittel in den Verkehr bringt.
 

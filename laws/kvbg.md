@@ -182,6 +182,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 4. die Nettonennleistung.
 
+Bereits endgültig nach § 13b Absatz 3 Satz 2 des Energiewirtschaftsgesetzes stillgelegte Erzeugungsanlagen sind von der Erhebung ausgenommen.
+
 (2) Soweit für Steinkohleanlagen eine Korrektur oder Ergänzung der zugrunde gelegten Angaben nach Absatz 1 erforderlich ist, muss der Anlagenbetreiber, der dem Monitoring nach § 35 Absatz 1 des Energiewirtschaftsgesetzes unterliegt, die Angaben sowie die entsprechenden Unterlagen, aus denen sich der Korrekturbedarf oder die Ergänzung ergibt, innerhalb einer Frist von zwei Wochen ab Veröffentlichung der Angaben nach Absatz 1 an die Bundesnetzagentur übermitteln. Anlagenbetreiber, die nicht vom Monitoring nach § 35 Absatz 1 des Energiewirtschaftsgesetzes erfasst sind, müssen die Daten nach Absatz 1 nach Aufforderung durch die Bundesnetzagentur unmittelbar oder ohne Aufforderung innerhalb einer Frist von zwei Wochen ab Veröffentlichung der Angaben nach Absatz 1 an die Bundesnetzagentur übermitteln. Die Angaben nach den Sätzen 1 und 2 sind verbindlich, vorbehaltlich der wirksamen Zuordnung zu Dampfsammelschienenblöcken nach § 13.
 
 > (+++ Teil 2 (§§ 4 bis 9): Zur Anwendung vgl. § 43 Satz 2 +++)
@@ -201,6 +203,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 1. darf nicht an dem Ausschreibungsverfahren nach Teil 3 teilnehmen,
 
 2. darf an den Beschaffungsverfahren der Kapazitätsreserve nach § 13e Absatz 2 in Verbindung mit § 13h des Energiewirtschaftsgesetzes teilnehmen.
+
+Der Anspruch auf den erhöhten Zuschlag für KWK-Strom nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am Tag vor dem 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes bleibt für den Anlagenbetreiber nach Satz 1 unberührt.
 
 > (+++ Teil 2 (§§ 4 bis 9): Zur Anwendung vgl. § 43 Satz 2 +++)
 
@@ -248,6 +252,8 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 6. die Festlegungen nach § 62, soweit sie die Gebotsabgabe oder das Zuschlagsverfahren betreffen.
 
+Die Bundesnetzagentur berichtigt im Fall des § 7 Absatz 4 Satz 2 das nach Satz 3 Nummer 2 zuvor bekannt gemachte Ausschreibungsvolumen spätestens bis zum Gebotstermin.
+
 (2) Die Bekanntmachung nach Absatz 1 erfolgt ausschließlich im öffentlichen Interesse.
 
 (3) Die Bundesnetzagentur kann für die Ausschreibungsverfahren Formatvorgaben machen. Die Ausschreibungen können von der Bundesnetzagentur ganz oder teilweise im Wege eines elektronischen Verfahrens durchgeführt werden.
@@ -268,7 +274,11 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 5. der Anlagenbetreiber weist durch Vorlage einer gemeinsamen Erklärung der zuständigen Tarifpartner nach, dass für die Steinkohleanlage, für die ein Gebot abgegeben wird, ein Tarifvertrag oder eine Betriebsvereinbarung Anwendung findet, die den Abbau der Beschäftigung in der Steinkohleanlage betrifft, der aufgrund eines Verbots der Kohleverfeuerung nach § 51 in Verbindung mit einem Zuschlag nach § 21 erfolgt,
 
-6. der Anlagenbetreiber hat dem Bundesamt für Wirtschaft und Ausfuhrkontrolle durch Vorlage einer verbindlichen Erklärung nachgewiesen, dass er für die Steinkohleanlage, für die er a)bis einschließlich 31. Mai 2021 ein Gebot in der Ausschreibung abgibt, den Kohleersatzbonus nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes für den Fall eines Zuschlags nach § 21 ab Bestandskraft des Zuschlags nicht in Anspruch nimmt (bedingte Verzichtserklärung),b)nach dem 31. Mai 2021 ein Gebot in der Ausschreibung abgibt, den Kohleersatzbonus nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes unabhängig davon, ob ein Zuschlag nach § 21 erteilt wird, nicht in Anspruch nimmt (unbedingte Verzichtserklärung) und bis einschließlich 31. Mai 2021 ein Gebot in der Ausschreibung abgibt, den Kohleersatzbonus nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes für den Fall eines Zuschlags nach § 21 ab Bestandskraft des Zuschlags nicht in Anspruch nimmt (bedingte Verzichtserklärung), nach dem 31. Mai 2021 ein Gebot in der Ausschreibung abgibt, den Kohleersatzbonus nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes unabhängig davon, ob ein Zuschlag nach § 21 erteilt wird, nicht in Anspruch nimmt (unbedingte Verzichtserklärung) und
+6. der Anlagenbetreiber hat dem Bundesamt für Wirtschaft und Ausfuhrkontrolle durch Vorlage einer verbindlichen Erklärung nachgewiesen, dass er für die Steinkohleanlage, für die er
+
+a) bis einschließlich 31. Mai 2021 ein Gebot in der Ausschreibung abgibt, den Kohleersatzbonus nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes für den Fall eines Zuschlags nach § 21 ab Bestandskraft des Zuschlags nicht in Anspruch nimmt (bedingte Verzichtserklärung),
+
+b) nach dem 31. Mai 2021 ein Gebot in der Ausschreibung abgibt, den Kohleersatzbonus nach § 7 Absatz 2 des Kraft-Wärme-Kopplungsgesetzes in der am 13. August 2020 geltenden Fassung oder nach § 7c des Kraft-Wärme-Kopplungsgesetzes unabhängig davon, ob ein Zuschlag nach § 21 erteilt wird, nicht in Anspruch nimmt (unbedingte Verzichtserklärung) und
 
 7. der Anlagenbetreiber legt eine Erklärung zu der angestrebten Nutzung des Standorts der Steinkohleanlage nach dem Wirksamwerden des Verbots der Kohleverfeuerung vor und erklärt sein Einverständnis, dass seine Angaben zu der angestrebten Nutzung im Fall eines Zuschlags nach § 21 durch die Bundesnetzagentur veröffentlicht werden.
 
@@ -332,7 +342,11 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (1) Der Bieter muss das Gebot in Schriftform abgeben und hierbei jeweils die folgenden Angaben machen:
 
-1. Name, Anschrift, Telefonnummer und E-Mail-Adresse des Bieters; sofern der Bieter keine natürliche Person ist, sind auch anzugeben: a)der Unternehmenssitz undb)der Name einer natürlichen Person, die zur Kommunikation mit der Bundesnetzagentur und zur Vertretung des Bieters für alle Handlungen nach diesem Gesetz bevollmächtigt ist (Bevollmächtigter), der Unternehmenssitz und der Name einer natürlichen Person, die zur Kommunikation mit der Bundesnetzagentur und zur Vertretung des Bieters für alle Handlungen nach diesem Gesetz bevollmächtigt ist (Bevollmächtigter),
+1. Name, Anschrift, Telefonnummer und E-Mail-Adresse des Bieters; sofern der Bieter keine natürliche Person ist, sind auch anzugeben:
+
+a) der Unternehmenssitz und
+
+b) der Name einer natürlichen Person, die zur Kommunikation mit der Bundesnetzagentur und zur Vertretung des Bieters für alle Handlungen nach diesem Gesetz bevollmächtigt ist (Bevollmächtigter),
 
 2. den Namen der Steinkohleanlage, für die das Gebot abgegeben wird,
 
@@ -396,6 +410,8 @@ Die Bundesnetzagentur schließt Gebote vom Zuschlagsverfahren aus, wenn
 
 6. sich das Gebot nur auf einen Teil der Nettonennleistung einer Steinkohleanlage bezieht.
 
+Ist ein Gebot ausschließlich aufgrund von offensichtlich fehlerhaften oder fehlenden Angaben auszuschließen, hat die Bundesnetzagentur dem Bieter die Möglichkeit zur Nachbesserung innerhalb von zwei Wochen nach Aufforderung zur Nachbesserung zu geben.
+
 > (+++ Teil 3 (§§ 10 bis 26): Zur Anwendung vgl. § 43 Satz 2 +++)
 
 ### § 18 — Zuschlagsverfahren
@@ -414,6 +430,8 @@ Die Bundesnetzagentur schließt Gebote vom Zuschlagsverfahren aus, wenn
 
 3. in einem der bedarfsdimensionierenden Netznutzungsfälle für eine Erhöhung der Wirkleistungseinspeisung nicht verfügbar waren, aber deren Stilllegung den Bedarf an Erzeugungskapazität für die Netzreserve nach § 3 Absatz 1 der Netzreserveverordnung erhöhen würde.
 
+Bei der gemeinsamen Stellungnahme nach Satz 2 berücksichtigen die Betreiber der Übertragungsnetze alle bedarfsdimensionierenden Netznutzungsfälle aller künftigen Betrachtungszeiträume, welche in der zuletzt erstellten Systemanalyse nach § 3 Absatz 2 Satz 1 Nummer 2 der Netzreserveverordnung analysiert und von der Bundesnetzagentur nach § 3 Absatz 1 der Netzreserveverordnung bestätigt wurden. Die Bundesnetzagentur berücksichtigt die gemeinsame Stellungnahme der Betreiber der Übertragungsnetze mit Regelzonenverantwortung.
+
 (5) Die Bundesnetzagentur errechnet für die Ausschreibungen bis zum Zieldatum 2026 auf Basis von Absatz 4 Satz 2 und 3 eine modifizierte Kennziffer für die Steinkohleanlagen, die nach Absatz 4 Satz 3 als erforderlich eingestuft wurden, indem sie in der Berechnung nach Absatz 3 Satz 2 zu dem Gebotswert im Zähler einen Netzfaktor zu dem Gebotswert nach Absatz 3 Satz 2 addiert. Der Netzfaktor entspricht, soweit nicht durch Rechtsverordnung nach § 60 Absatz 1 etwas anderes geregelt wurde, den durchschnittlichen jährlichen Betriebsbereitschaftsauslagen in Euro pro Megawatt Nettonennleistung aller Erzeugungsanlagen, welche gemäß § 13d Absatz 1 Satz 2 Nummer 2 des Energiewirtschaftsgesetzes in dem vorletzten Kalenderjahr vor dem jeweiligen Gebotstermin in der Netzreserve vorgehalten wurden, multipliziert mit:
 
 1. 4,5 in der Ausschreibung im verkürzten Verfahren für das Jahr 2021,
@@ -428,11 +446,15 @@ Die Bundesnetzagentur schließt Gebote vom Zuschlagsverfahren aus, wenn
 
 6. zwei in der Ausschreibung für das Zieldatum 2026.
 
+Sofern für eine Steinkohleanlage eine modifizierte Kennziffer ermittelt wurde, ersetzt die modifizierte Kennziffer die nach Absatz 3 für diese Steinkohleanlage ermittelte Kennziffer.
+
 (6) Soweit eine Berechnung des Netzfaktors nach Absatz 5 erfolgt, veröffentlicht die Bundesnetzagentur den Netzfaktor für jede Ausschreibung, für die ein Netzfaktor anzuwenden ist. Die Veröffentlichung erfolgt jeweils mit der Bekanntmachung der Ausschreibung.
 
 (7) Die Bundesnetzagentur sortiert die Gebote entsprechend der Kennziffer nach Absatz 3 und, mit Ausnahme der Ausschreibung im verkürzten Verfahren für das Jahr 2020, der modifizierten Kennziffer nach Absatz 5 gemeinsam in aufsteigender Reihenfolge. Wenn die Kennziffern mehrerer Gebote gleich sind, dann sortiert sie die Gebote nach den Angaben zu Kohlendioxidemissionen nach § 14 Absatz 1 Nummer 10 in absteigender Reihenfolge. Sind die Kennziffern und die Angaben zu Kohlendioxidemissionen nach § 14 Absatz 1 Nummer 10 der Gebote gleich, entscheidet das Los über die Reihenfolge nach Satz 1, es sei denn, die Reihenfolge ist für die Zuschlagserteilung nicht maßgeblich.
 
 (8) Die Bundesnetzagentur erteilt in der Reihenfolge nach Absatz 7 beginnend mit der niedrigsten Kennziffer allen Geboten im Umfang ihrer Gebotsmenge einen Zuschlag nach § 21, bis das Ausschreibungsvolumen erstmals durch den Zuschlag zu einem Gebot erreicht oder überschritten wird. Das Gebot, durch dessen Bezuschlagung das Ausschreibungsvolumen erstmals erreicht oder überschritten wird, wird noch bezuschlagt. Den übrigen Geboten wird kein Zuschlag erteilt. Die Bundesnetzagentur erfasst für jedes Gebot, für das ein Zuschlag erteilt worden ist, die vom Bieter übermittelten Angaben und Nachweise sowie den Steinkohlezuschlag. Der Anspruch auf Zahlung des Steinkohlezuschlags bestimmt sich in der Höhe nach dem Gebotswert unter Berücksichtigung des Höchstpreises nach § 19 multipliziert mit der jeweiligen Gebotsmenge.
+
+> (+++ § 18 Abs. 8 Satz 2: Zur Anwendung vgl. § 33 Abs. 2 Satz 2 +++) (+++ Teil 3 (§§ 10 bis 26): Zur Anwendung vgl. § 43 Satz 2 +++)
 
 ### § 19 — Höchstpreis
 
@@ -464,6 +486,8 @@ Die Bundesnetzagentur schließt Gebote vom Zuschlagsverfahren aus, wenn
 
 (3) Abweichend von Absatz 2 ist bei einer Unterzeichnung der Ausschreibung ab der Ausschreibung für das Zieldatum 2024 für die Differenz aus dem Ausschreibungsvolumen und der Summe der Gebotsmengen der bezuschlagten Gebote die gesetzliche Reduzierung entsprechend der Bestimmungen nach Teil 4 anzuwenden.
 
+> (+++ § 20 Abs. 3: Zur Nichtanwendung vgl. § 38 Satz 1 +++) (+++ Teil 3 (§§ 10 bis 26): Zur Anwendung vgl. § 43 Satz 2 +++)
+
 ### § 21 — Zuschlagstermine, Erteilung der Zuschläge
 
 (1) Die Bundesnetzagentur erteilt die Zuschläge frühestens acht Wochen und spätestens drei Monate nach dem Gebotstermin nach § 10 Absatz 2 (Zuschlagstermin) und gibt die erteilten Zuschläge auf ihrer Internetseite bekannt. Sie unterrichtet die Anlagenbetreiber der bezuschlagten Steinkohleanlagen unverzüglich nach dem Zuschlagstermin über die Zuschlagserteilung und den Steinkohlezuschlag. Für jeden Zuschlag erteilt die Bundesnetzagentur eine eindeutige Zuschlagsnummer.
@@ -490,9 +514,19 @@ Die Bundesnetzagentur gibt das Ergebnis der Ausschreibung mit den folgenden Anga
 
 1. dem Gebotstermin der Ausschreibung, für den die Zuschläge bekanntgegeben werden,
 
-2. den Namen der Bieter und der Steinkohleanlagen, die einen Zuschlag erhalten haben, mit a)der jeweils bezuschlagten Gebotsmenge,b)der Nummer des Gebotes, sofern ein Bieter mehrere Gebote abgegeben hat,c)einer eindeutigen Zuschlagsnummer,d)Angaben zu der angestrebten Nutzung des Standorts der Steinkohleanlage nach dem Wirksamwerden des Verbots der Kohleverfeuerung und der jeweils bezuschlagten Gebotsmenge, der Nummer des Gebotes, sofern ein Bieter mehrere Gebote abgegeben hat, einer eindeutigen Zuschlagsnummer, Angaben zu der angestrebten Nutzung des Standorts der Steinkohleanlage nach dem Wirksamwerden des Verbots der Kohleverfeuerung und
+2. den Namen der Bieter und der Steinkohleanlagen, die einen Zuschlag erhalten haben, mit
+
+a) der jeweils bezuschlagten Gebotsmenge,
+
+b) der Nummer des Gebotes, sofern ein Bieter mehrere Gebote abgegeben hat,
+
+c) einer eindeutigen Zuschlagsnummer,
+
+d) Angaben zu der angestrebten Nutzung des Standorts der Steinkohleanlage nach dem Wirksamwerden des Verbots der Kohleverfeuerung und
 
 3. dem niedrigsten und dem höchsten Gebotswert, die einen Zuschlag erhalten haben.
+
+Der Zuschlag ist eine Woche nach der Veröffentlichung nach Satz 1 als öffentlich bekanntgegeben anzusehen.
 
 > (+++ Teil 3 (§§ 10 bis 26): Zur Anwendung vgl. § 43 Satz 2 +++)
 
@@ -552,6 +586,8 @@ Steinkohleanlagen, denen ein Zuschlag nach § 21 erteilt wurde, dürfen an Besch
 
 5. Datum der Inbetriebnahme der Steinkohleanlage.
 
+Die Bundesnetzagentur informiert die Betreiber der Steinkohleanlagen, die in der Liste nach Satz 1 genannt werden, unverzüglich über die Veröffentlichung.
+
 (2) Bis spätestens einen Monat nach der Veröffentlichung der Liste nach Absatz 1 müssen der Bundesnetzagentur durch den Betreiber der jeweiligen Steinkohleanlage folgende Informationen zur Verfügung gestellt werden:
 
 1. Angaben zu einer erforderlichen Berichtigung oder Ergänzung der Angaben nach Absatz 1 einschließlich der entsprechenden Unterlagen, aus denen sich die Erforderlichkeit der Berichtigung oder Ergänzung ergibt; dabei sind diese Angaben verbindlich,
@@ -561,6 +597,8 @@ Steinkohleanlagen, denen ein Zuschlag nach § 21 erteilt wurde, dürfen an Besch
 3. Nachweise durch ein einheitliches Wirtschaftsprüfertestat über zu berücksichtigende Investitionen nach § 31 Absatz 1 und
 
 4. rechtswirksame immissionsschutzrechtliche Genehmigung nach § 4 Absatz 1 und § 6 des Bundes-Immissionsschutzgesetzes für die jeweilige Steinkohleanlage.
+
+Unterbleibt bis zu dem in Satz 1 genannten Zeitpunkt der Nachweis nach Satz 1 Nummer 1 oder Nummer 3, werden bei der Reihung nach Absatz 4 auch in Bezug auf das Datum der Inbetriebnahme und die Nettonennleistung die von der Bundesnetzagentur nach Absatz 1 veröffentlichten Daten verwendet.
 
 (3) Verfügt eine Steinkohleanlage über eine Dampfsammelschiene und hat der Anlagenbetreiber nicht bereits im Rahmen eines Gebotsverfahrens eine wirksame Dampfsammelschienenzuordnung nach § 13 vorgenommen, kann er im Verfahren der Reihung die Hauptanlagenteile dieser Anlage nach Maßgabe des § 30 Dampfsammelschienenblöcken zuordnen und damit von anderen Dampfsammelschienenblöcken derselben Anlage abgrenzen. Trifft ein Betreiber einer Steinkohleanlage, die über eine Dampfsammelschiene verfügt, keine Zuordnung der Dampfsammelschienenblöcke bis zum Ablauf der Frist nach Absatz 2 Satz 1, darf er eine Zuordnung nach § 30 in Verbindung mit § 13 nicht mehr vornehmen.
 
@@ -579,6 +617,8 @@ Steinkohleanlagen, denen ein Zuschlag nach § 21 erteilt wurde, dürfen an Besch
 5. Datum der Inbetriebnahme der Steinkohleanlage und
 
 6. korrigiertes Datum der Inbetriebnahme aufgrund einer Maßnahme nach § 31.
+
+Die Daten der Inbetriebnahme in der Reihung sind eine Woche nach der Veröffentlichung als öffentlich bekanntgegeben anzusehen.
 
 (6) Die Bundesnetzagentur kann für das Verfahren der Reihung Formatvorgaben machen.
 
@@ -607,6 +647,8 @@ Steinkohleanlagen, denen ein Zuschlag nach § 21 erteilt wurde, dürfen an Besch
 3. Kalenderjahr der erstmaligen Aktivierung der Investition als Anlagevermögen in der Bilanz des Anlagenbetreibers und
 
 4. die Anschaffungs- und Herstellungskosten der Investition, mit denen sie als Anlagevermögen in der Bilanz des Anlagenbetreibers aktiviert worden ist.
+
+Die Aufstellung nach Satz 1 ist von dem Prüfer zu testieren, der nach den jeweils anzuwendenden Vorschriften Abschlussprüfer des Jahresabschlusses des Anlagenbetreibers ist. Über das Ergebnis der Prüfung ist ein Testat anzufertigen. Für die Prüfung nach Satz 2 sind § 319 Absatz 2 bis 4, § 319b Absatz 1, § 320 Absatz 2 und § 323 des Handelsgesetzbuchs sowie § 55 Absatz 2 des Genossenschaftsgesetzes entsprechend anzuwenden.
 
 (3) Die Bundesnetzagentur bildet für die nach Absatz 1 geltend gemachten Investitionen jeweils einen kalkulatorischen Restwert zum 31. Dezember 2019. Dazu nimmt die Bundesnetzagentur eine jährliche, lineare kalkulatorische Abschreibung basierend auf einer kalkulatorischen Abschreibungsdauer von 15 Jahren vor. Die Summe der Restwerte der Investitionen in eine Steinkohleanlage setzt die Bundesnetzagentur in das Verhältnis zu der Nettonennleistung der Steinkohleanlage (korrigierter Investitionswert).
 
@@ -756,6 +798,8 @@ Braunkohle-Kleinanlagen, die nicht in Anlage 2 aufgeführt sind, werden bei der 
 
 2. beginnend mit dem Jahr 2029 bis spätestens zum Ablauf des Jahres 2042 jährliche Raten entsprechend den später festzulegenden Entschädigungsanteilen.
 
+Die Höhe der später festzulegenden Entschädigungsanteile bemisst sich vorbehaltlich der Sätze 5 bis 9 nach der Summe der Entschädigungsbeträge, die für das jeweilige Kalenderjahr anhand der Formeln in den Anlagen 4 und 5 zu berechnen sind. Die Höhe wird für das jeweilige Kalenderjahr von der Bundesnetzagentur entsprechend den Vorgaben in den Anlagen 4 und 5 sowie den Vorgaben im öffentlich-rechtlichen Vertrag zur Reduzierung und Beendigung der Braunkohleverstromung nach § 49 festgesetzt. Die Höhe der auszuzahlenden jährlichen Rate darf in den Jahren 2029 bis einschließlich 2039 ein Fünfzehntel der Differenz zwischen 1,75 Milliarden Euro und den nach Absatz 3 an die Lausitz Energie Kraftwerk AG zu erstattenden zusätzlichen Einzahlungen nicht überschreiten (ursprünglicher Jahreshöchstbetrag). Soweit die nach Satz 2 für die Jahre 2029 bis 2039 ermittelte jährliche Rate in einem Jahr unter dem für dieses Kalenderjahr maßgeblichen Jahreshöchstbetrag liegt, erhöht sich der ursprüngliche Jahreshöchstbetrag im darauffolgenden Kalenderjahr in Höhe des im Vorjahr nicht ausgezahlten Anteils. Liegt die nach Satz 2 für die Jahre 2029 bis 2039 ermittelte jährliche Rate in einem Kalenderjahr über dem für das jeweilige Kalenderjahr maßgeblichen Jahreshöchstbetrag, wird der überschießende Betrag in diesem Kalenderjahr nicht ausgezahlt und stattdessen in den folgenden Kalenderjahren so weit ausgezahlt, wie der für diese folgenden Kalenderjahre maßgebliche Jahreshöchstbetrag jeweils nicht erreicht wird. Die Auszahlung endet bereits vor Ablauf des Jahres 2042, sobald die Summe aller Auszahlungen aus feststehenden Entschädigungsraten nach Satz 2 Nummer 1, später festzulegenden Entschädigungsanteilen nach Satz 2 Nummer 2 sowie nach Absatz 3 geleisteten Erstattungen für zusätzliche Einzahlungen den nominalen Gesamtbetrag von 1,75 Milliarden Euro erreicht. In dem betreffenden Kalenderjahr bemisst sich die Höhe der letzten Rate nach dem Betrag, der zum Erreichen des nominalen Gesamtbetrags von 1,75 Milliarden Euro noch fehlt.
+
 (1a) Die Entschädigung nach § 44 Absatz 1 wird im Falle der Zahlung an die RWE Power AG in zehn jährlichen Raten jeweils zum 31. Dezember über einen Zeitraum von zehn Jahren gezahlt, beginnend mit dem Ende des Jahres, in dem erstmals eine Braunkohleanlage der RWE Power AG endgültig stillgelegt oder in die Zeitlich gestreckte Stilllegung überführt wird. Demnach wird die erste Rate am 31. Dezember 2020 an RWE Power AG gezahlt. Die Höhe der Raten beträgt
 
 1. jeweils 173 Millionen Euro in den Jahren 2020 bis 2023,
@@ -802,6 +846,8 @@ Zur Reduzierung und Beendigung der Braunkohleverstromung kann das Bundesminister
 
 2. die Braunkohleanlagen müssen nach Herstellung ihrer Betriebsbereitschaft ab Anforderung durch den zuständigen Übertragungsnetzbetreiber innerhalb von 11 Stunden auf Mindestteilleistung und innerhalb von weiteren 13 Stunden auf Nettonennleistung angefahren werden können.
 
+Die Anlagenbetreiber müssen dem zuständigen Übertragungsnetzbetreiber vor Beginn der Zeitlich gestreckten Stilllegung nachweisen, dass ihre Braunkohleanlagen in der Zeitlich gestreckten Stilllegung die Voraussetzungen nach Satz 1 Nummer 2 erfüllen.
+
 (4) Während der Zeitlich gestreckten Stilllegung darf in den Braunkohleanlagen Strom nur im Fall eines Einsatzes nach Absatz 2 Satz 1 oder im Fall eines mit dem zuständigen Übertragungsnetzbetreiber abgestimmten Probestarts erzeugt werden. Die Übertragungsnetzbetreiber müssen die aus den Braunkohleanlagen in der Zeitlich gestreckten Stilllegung eingespeisten Strommengen in ihren Bilanzkreisen führen, dürfen die Strommengen aber nicht auf den Strommärkten veräußern. Die Übertragungsnetzbetreiber informieren die Marktteilnehmer unverzüglich und auf geeignete Art und Weise über die Vorwarnung und die Anforderung zur Einspeisung einer Braunkohleanlage in der Zeitlich gestreckten Stilllegung.
 
 (5) Die Übertragungsnetzbetreiber rechnen Bilanzkreisunterspeisungen und Bilanzkreisüberspeisungen für die Fahrplanviertelstunden, in denen ein Abruf einer Braunkohleanlage in der Zeitlich gestreckten Stilllegung erfolgt ist, im Rahmen der Ausgleichsenergieabrechnung nach § 8 Absatz 2 der Stromnetzzugangsverordnung ab. Nimmt der Übertragungsnetzbetreiber eine Braunkohleanlage in der Zeitlich gestreckten Stilllegung in Anspruch, betragen die Preise für die Ausgleichsenergie, die den Bilanzkreisverantwortlichen für Bilanzkreisunterspeisungen in den Fahrplanviertelstunden in Rechnung gestellt werden, in denen ein Abruf einer Braunkohleanlage in der Zeitlich gestreckten Stilllegung erfolgt ist, mindestens das Zweifache des im untertägigen Börsenhandel höchsten zulässigen Gebotspreises, wenn
@@ -815,6 +861,8 @@ Zur Reduzierung und Beendigung der Braunkohleverstromung kann das Bundesminister
 1. zur Zahlung von 150 000 Euro pro Tag ab dem 13. Tag an den Übertragungsnetzbetreiber verpflichtet, wenn und solange die Voraussetzungen aus arbeitsschutz- oder immissionsschutzrechtlichen Gründen nicht erfüllt werden, oder
 
 2. zur Zahlung von jeweils 5 000 000 Euro in einem Jahr der Zeitlich gestreckten Stilllegung an den Übertragungsnetzbetreiber verpflichtet, wenn die Voraussetzungen aus anderen Gründen nicht erfüllt werden.
+
+Wenn eine Braunkohleanlage in der Zeitlich gestreckten Stilllegung die Voraussetzungen der Zeitlich gestreckten Stilllegung vorübergehend nicht erfüllen kann, ist der Anlagenbetreiber der betreffenden Braunkohleanlage ebenfalls ab dem 13. Tag solange zur Zahlung von 150 000 Euro pro Tag verpflichtet, bis die Voraussetzungen wieder erfüllt werden können. Dies gilt nicht für mit dem Übertragungsnetzbetreiber abgestimmte Wartungs- und Instandsetzungsarbeiten. Unbeschadet des Absatzes 1 und 6 Sätze 1 bis 3 werden den Anlagenbetreibern einer Braunkohleanlage in der Zeitlich gestreckten Stilllegung nach Maßgabe des Absatzes 8 Satz 5 die im Fall einer Vorwarnung oder der Anforderung zur Einspeisung durch den Übertragungsnetzbetreiber oder im Fall eines Probestarts entstehenden Erzeugungsauslagen erstattet.
 
 (7) Eine Braunkohleanlage in der Zeitlich gestreckten Stilllegung kann nach Ablauf von 18 Monaten in der Zeitlich gestreckten Stilllegung vorzeitig endgültig stillgelegt werden. In diesem Fall bleibt die Vergütung für die Zeitlich gestreckte Stilllegung unverändert. Die vorzeitige endgültige Stilllegung muss der Anlagenbetreiber dem zuständigen Übertragungsnetzbetreiber spätestens ein halbes Jahr vorher anzeigen.
 
@@ -832,7 +880,23 @@ Zur Reduzierung und Beendigung der Braunkohleverstromung kann das Bundesminister
 
 (2) Das Verbot der Kohleverfeuerung wird ab folgendem Zeitpunkt wirksam:
 
-1. im Fall eines Zuschlags nach § 21 a)in der Ausschreibung im verkürzten Verfahren für das Jahr 2020 sieben Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur,b)in der Ausschreibung im verkürzten Verfahren für das Jahr 2021 acht Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur,c)in der Ausschreibung für das Zieldatum 2022 16 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum 31. Oktober 2022,d)in der Ausschreibung für das Zieldatum 2023 17 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2023,e)in der Ausschreibung für das Zieldatum 2024 24 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2024,f)in der Ausschreibung für das Zieldatum 2025 28 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2025,g)in der Ausschreibung für das Zieldatum 2026 30 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2026,h)(weggefallen) in der Ausschreibung im verkürzten Verfahren für das Jahr 2020 sieben Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, in der Ausschreibung im verkürzten Verfahren für das Jahr 2021 acht Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, in der Ausschreibung für das Zieldatum 2022 16 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum 31. Oktober 2022, in der Ausschreibung für das Zieldatum 2023 17 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2023, in der Ausschreibung für das Zieldatum 2024 24 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2024, in der Ausschreibung für das Zieldatum 2025 28 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2025, in der Ausschreibung für das Zieldatum 2026 30 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2026, (weggefallen)
+1. im Fall eines Zuschlags nach § 21
+
+a) in der Ausschreibung im verkürzten Verfahren für das Jahr 2020 sieben Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur,
+
+b) in der Ausschreibung im verkürzten Verfahren für das Jahr 2021 acht Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur,
+
+c) in der Ausschreibung für das Zieldatum 2022 16 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum 31. Oktober 2022,
+
+d) in der Ausschreibung für das Zieldatum 2023 17 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2023,
+
+e) in der Ausschreibung für das Zieldatum 2024 24 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2024,
+
+f) in der Ausschreibung für das Zieldatum 2025 28 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2025,
+
+g) in der Ausschreibung für das Zieldatum 2026 30 Monate nach der öffentlichen Bekanntgabe des Zuschlags durch die Bundesnetzagentur, spätestens jedoch zum Zieldatum 2026,
+
+h) (weggefallen)
 
 2. im Fall der gesetzlichen Anordnung nach § 35 30 Monate nach der Bekanntgabe der Anordnung der gesetzlichen Reduzierung durch die Bundesnetzagentur,
 
@@ -848,7 +912,11 @@ Zur Reduzierung und Beendigung der Braunkohleverstromung kann das Bundesminister
 
 2. die Steinkohleanlage in der Kapazitätsreserve nach § 13e des Energiewirtschaftsgesetzes gebunden ist.
 
+Der Zeitpunkt der Fälligkeit des Steinkohlezuschlags nach § 23 wird durch Satz 1 nicht verschoben. Dieser bestimmt sich ausschließlich nach § 23 in Verbindung mit § 51 Absatz 2.
+
 (5) Anlagen zur Erzeugung von elektrischer Energie mit einer Nettonennleistung von mehr als 150 Megawatt, deren Hauptenergieträger nicht Braun- oder Steinkohle ist, dürfen ab dem 1. Januar 2027 keine Kohle mehr verfeuern. Anlagen zur Erzeugung von elektrischer Energie mit einer Nettonennleistung bis zu einschließlich 150 Megawatt, deren Hauptenergieträger nicht Braun- oder Steinkohle ist, dürfen ab dem 1. April 2030 keine Kohle mehr verfeuern. Spätestens ab dem 1. Januar 2039 und vorbehaltlich der Überprüfung des Abschlussdatums nach § 56 dürfen Braun- und Steinkohleanlagen nicht mehr zur Erzeugung von elektrischer Energie eingesetzt werden.
+
+> (+++ § 51 Abs. 1: Zur Anwendung vgl. § 9 Abs. 1 Nr 2 +++) (+++ Teil 6 (§§ 51 bis 53): Zur Anwendung vgl. § 43 Satz 2 +++)
 
 ### § 52 — Vermarktungsverbot
 
@@ -876,6 +944,8 @@ Zur Reduzierung und Beendigung der Braunkohleverstromung kann das Bundesminister
 
 (1) Die Bundesregierung überprüft zum 15. August 2022, zum 15. August 2026, zum 15. August 2029 sowie zum 15. August 2032 auf wissenschaftlicher Grundlage einschließlich festgelegter Kriterien und dazugehöriger Indikatoren die Auswirkungen der Reduzierung und Beendigung der Kohleverstromung auf die Versorgungssicherheit, auf die Anzahl und die installierte Leistung der von Kohle auf Gas umgerüsteten Anlagen, auf die Aufrechterhaltung der Wärmeversorgung und auf die Strompreise und sie überprüft die Erreichung des gesetzlich festgelegten Zielniveaus nach § 4 sowie den Beitrag zur Erreichung der damit verbundenen Klimaschutzziele und schlägt im Fall der drohenden Nichterreichung dieser Klimaschutzziele Maßnahmen zur Zielerreichung vor. Zu den in Satz 1 genannten Überprüfungszeitpunkten wird die Bundesregierung auch Auswirkungen auf Rohstoffe, insbesondere Gips, die im Zuge der Kohleverstromung gewonnen werden, untersuchen. Die jeweiligen Zielniveaus nach § 4 bleiben vom Ergebnis der Untersuchung nach Satz 2 unberührt. Bei der Überprüfung zum 15. August 2022 überprüft die Bundesregierung auch die Sozialverträglichkeit der Reduzierung und Beendigung der Kohleverstromung.
 
+(2) Bei den Überprüfungen zum 15. August 2022, zum 15. August 2026 und zum 15. August 2029 prüft die Bundesregierung auch, um vorzeitige Wertberichtigungen zu vermeiden, ob für Steinkohleanlagen, die seit dem 1. Januar 2010 in Betrieb genommen worden sind, eine Anpassung des gesetzlichen Rahmens erforderlich ist. Dabei berücksichtigt die Bundesregierung die dann vorliegende Wettbewerbssituation und die Möglichkeit zur Erwirtschaftung von Deckungsbeiträgen durch diese Steinkohleanlagen, die Einnahmen aus bestehenden Stromliefer- und Leistungsvorhalteverträgen sowie die Möglichkeit zu Umrüstungen, etwa anhand des Kohleersatzbonus nach dem Kraft-Wärme-Kopplungsgesetz oder anhand vergleichbarer Förderprogramme für den Einsatz von Biomasse und Wasserstoff. Dabei wird auch die Entwicklung der Strompreise, der Brennstoffpreise und der CO₂-Preise mit einbezogen. Für Steinkohleanlagen, die seit dem 1. Januar 2010 in Betrieb genommen worden sind und die bis zu den Zeitpunkten der Evaluierungen weder eine Entschädigung im Wege der Ausschreibung erhalten haben noch die Förderprogramme zur Umrüstung oder zum Ersatz der Steinkohleanlage nutzen konnten, ist eine Regelung vorzusehen, die unzumutbare Härten vermeidet. Dies kann durch eine beihilferechtskonforme Entschädigung von Härtefällen oder durch wirkungsgleiche Maßnahmen erfolgen. Darüber hinaus wird die Bundesregierung in Zusammenarbeit mit der Bundesnetzagentur und den Übertragungsnetzbetreibern prüfen, ob aus netztechnischen Gründen eine Überführung der betroffenen Kraftwerke in die Netz- oder Kapazitätsreserve sinnvoll sein kann.
+
 (3) Die Expertenkommission, die den Monitoring-Bericht der Bundesregierung nach § 63 Absatz 1 Satz 1 des Energiewirtschaftsgesetzes und nach § 98 des Erneuerbare-Energien-Gesetzes begleitet, und der Expertenrat für Klimafragen nach § 11 Bundes-Klimaschutzgesetz bewerten die Überprüfungen der Bundesregierung nach Absatz 1 und 2 und legen der Bundesregierung Empfehlungen vor. Die Empfehlungen werden veröffentlicht.
 
 (4) Die Bundesnetzagentur ermittelt für die Überprüfung der Bundesregierung nach den Absätzen 1 und 2, ob die vorhandenen Gasversorgungsnetze ausreichend sind, um Stein- und Braunkohleanlagen eine Umrüstung auf den Energieträger Gas zu ermöglichen und teilt der Bundesregierung das Ergebnis mit. Die Bundesnetzagentur verpflichtet die Fernleitungsnetzbetreiber, für die Ermittlung nach Satz 1 anhand von Kriterien, die die Bundesnetzagentur vorgibt, im Rahmen der Erstellung des Netzentwicklungsplans Gas 2022 bis 2032 eine Netzmodellierung durchzuführen. Die Fernleitungsnetzbetreiber legen der Bundesnetzagentur das Ergebnis der Modellierung nach Satz 2 mit dem Entwurf des Netzentwicklungsplans Gas zum 1. April 2022 vor.
@@ -893,6 +963,8 @@ Zur Reduzierung und Beendigung der Braunkohleverstromung kann das Bundesminister
 1. weist das Bundesministerium für Wirtschaft und Energie bis zum 31. Dezember 2021 die Bundesnetzagentur an, die Ausschreibung für ein Zieldatum auszusetzen oder das Ausschreibungsvolumen zu reduzieren oder
 
 2. setzt die Bundesnetzagentur ab dem 1. Januar 2022 die Ausschreibung für ein Zieldatum aus oder reduziert das Ausschreibungsvolumen oder setzt die Anordnung der gesetzlichen Reduzierung nach § 35 Absatz 1 für ein Zieldatum aus oder reduziert die Reduktionsmenge.
+
+Satz 2 ist entsprechend anzuwenden, wenn die Bundesregierung feststellt, dass die Indikatoren für die Entwicklung der Strompreise, die nach § 54 Absatz 1 festgelegt wurden, überschritten werden oder eine Überschreitung der Indikatoren droht und die Maßnahmen nach Absatz 2 nicht ausreichen, um dies zu verhindern.
 
 (5) Stromkostenintensive Unternehmen, die in einer internationalen Wettbewerbssituation stehen, sollen ab dem Jahr 2023 einen jährlichen angemessenen Ausgleich für zusätzliche Stromkosten erhalten, um ihre internationale Wettbewerbsfähigkeit zu schützen. Dazu soll das Bundesministerium für Wirtschaft und Energie im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit bis zum Ende des Jahres 2020 eine Förderrichtlinie erlassen, wenn den stromkostenintensiven Unternehmen durch die in diesem Gesetz geregelte Reduzierung und Beendigung der Kohleverstromung höhere Stromkosten infolge eines Anstiegs des Börsenstrompreises entstehen und diese höheren Stromkosten nicht infolge der Minderung der Übertragungsnetzentgelte nach § 24a Absatz 2 des Energiewirtschaftsgesetzes ausgeglichen werden. In einer Förderrichtlinie des Bundesministeriums für Wirtschaft und Energie, die ebenfalls bis zum Ende des Jahres 2020 zu erlassen ist, ist zu regeln, dass der Ausgleich nach Satz 1 der Höhe nach vom Bundesministerium für Wirtschaft und Energie ermittelt wird, wobei die Kriterien für die Ermittlung im Einzelnen festzulegen sind, und der Anspruch nur in der Höhe entsteht, in der den stromkostenintensiven Unternehmen unter Zugrundelegung des Anstiegs des Börsenstrompreises zusätzliche Stromkosten nachgewiesen werden. Dabei sind auch die Auswirkungen steigender Anteile von Strom aus erneuerbaren Energien zu berücksichtigen. In der Förderrichtlinie sind darüber hinaus insbesondere die Antragsvoraussetzungen, das Verfahren zur Ermittlung der Höhe des Ausgleichsbetrags je Megawattstunde verbrauchten Stroms, der Zeitpunkt der Auszahlung und die zuständige Bewilligungsbehörde zu regeln.
 
@@ -1012,59 +1084,568 @@ Für die Berechnung von Fristen und für die Bestimmung von Terminen ist § 31 d
 
 Für Anlagen, deren Umrüstung ein Betreiber eines Übertragungsnetzes mit Regelzonenverantwortung vor dem 25. Februar 2025 nach § 26 Absatz 4 verlangt hat, sind § 12 Absatz 1 Satz 1 Nummer 8, § 14 Absatz 3 Satz 1 und § 26 Absatz 4 in der bis zum Ablauf des 24. Februar 2025 geltenden Fassung anzuwenden.
 
-### Anlage 1 — (zu § 12 Absatz 3)
+### Anlage 1 — (zu § 12 Absatz 3) Südregion
 
-### Anlage 2 — (zu Teil 5)
+(Fundstelle: BGBl. I 2020, 1841 - 1845)
 
-### Anlage 3 — (zu § 50)
+Die Südregion besteht aus folgenden kreisfreien Städten, Stadtkreisen, Kreisen und Landkreisen:
+
+Südregion
+
+Baden-Württemberg
+
+Landkreis Alb-Donau-Kreis
+
+Stadtkreis Baden-Baden
+
+Landkreis Biberach
+
+Landkreis Böblingen
+
+Landkreis Bodenseekreis
+
+Landkreis Breisgau-Hochschwarzwald
+
+Landkreis Calw
+
+Landkreis Emmendingen
+
+Landkreis Enzkreis
+
+Landkreis Esslingen
+
+Stadtkreis Freiburg im Breisgau
+
+Landkreis Freudenstadt
+
+Landkreis Göppingen
+
+Stadtkreis Heidelberg
+
+Landkreis Heidenheim
+
+Stadtkreis Heilbronn
+
+Landkreis Heilbronn
+
+Landkreis Hohenlohekreis
+
+Stadtkreis Karlsruhe
+
+Landkreis Karlsruhe
+
+Landkreis Konstanz
+
+Landkreis Lörrach
+
+Landkreis Ludwigsburg
+
+Landkreis Main-Tauber-Kreis
+
+Stadtkreis Mannheim
+
+Landkreis Neckar-Odenwald-Kreis
+
+Landkreis Ortenaukreis
+
+Landkreis Ostalbkreis
+
+Stadtkreis Pforzheim
+
+Landkreis Rastatt
+
+Landkreis Ravensburg
+
+Landkreis Rems-Murr-Kreis
+
+Landkreis Reutlingen
+
+Landkreis Rhein-Neckar-Kreis
+
+Landkreis Rottweil
+
+Landkreis Schwäbisch Hall
+
+Landkreis Schwarzwald-Baar-Kreis
+
+Landkreis Sigmaringen
+
+Stadtkreis Stuttgart
+
+Landkreis Tübingen
+
+Landkreis Tuttlingen
+
+Stadtkreis Ulm
+
+Landkreis Waldshut
+
+Landkreis Zollernalbkreis
+
+Bayern
+
+Landkreis Aichach-Friedberg
+
+Landkreis Altötting
+
+Kreisfreie Stadt Amberg
+
+Landkreis Amberg-Sulzbach
+
+Kreisfreie Stadt Ansbach
+
+Landkreis Ansbach
+
+Kreisfreie Stadt Aschaffenburg
+
+Landkreis Aschaffenburg
+
+Kreisfreie Stadt Augsburg
+
+Landkreis Augsburg
+
+Landkreis Bad Tölz-Wolfratshausen
+
+Kreisfreie Stadt Bamberg
+
+Landkreis Bamberg
+
+Kreisfreie Stadt Bayreuth
+
+Landkreis Bayreuth
+
+Landkreis Berchtesgadener Land
+
+Landkreis Cham
+
+Landkreis Dachau
+
+Landkreis Deggendorf
+
+Landkreis Dillingen an der Donau
+
+Landkreis Dingolfing-Landau
+
+Landkreis Donau-Ries
+
+Landkreis Ebersberg
+
+Landkreis Eichstätt
+
+Landkreis Erding
+
+Kreisfreie Stadt Erlangen
+
+Landkreis Erlangen-Höchstadt
+
+Landkreis Forchheim
+
+Landkreis Freising
+
+Landkreis Freyung-Grafenau
+
+Landkreis Fürstenfeldbruck
+
+Kreisfreie Stadt Fürth
+
+Landkreis Fürth
+
+Landkreis Garmisch-Partenkirchen
+
+Landkreis Günzburg
+
+Landkreis Haßberge
+
+Kreisfreie Stadt Ingolstadt
+
+Kreisfreie Stadt Kaufbeuren
+
+Landkreis Kelheim
+
+Kreisfreie Stadt Kempten (Allgäu)
+
+Landkreis Kitzingen
+
+Landkreis Landsberg am Lech
+
+Kreisfreie Stadt Landshut
+
+Landkreis Landshut
+
+Landkreis Lindau (Bodensee)
+
+Landkreis Main-Spessart
+
+Kreisfreie Stadt Memmingen
+
+Landkreis Miesbach
+
+Landkreis Miltenberg
+
+Landkreis Mühldorf am Inn
+
+Kreisfreie Stadt München
+
+Landkreis München
+
+Landkreis Neuburg-Schrobenhausen
+
+Landkreis Neumarkt in der Oberpfalz
+
+Landkreis Neustadt an der Aisch-Bad Windsheim
+
+Landkreis Neustadt an der Waldnaab
+
+Landkreis Neu-Ulm
+
+Kreisfreie Stadt Nürnberg
+
+Landkreis Nürnberger Land
+
+Landkreis Oberallgäu
+
+Landkreis Ostallgäu
+
+Kreisfreie Stadt Passau
+
+Landkreis Passau
+
+Landkreis Pfaffenhofen an der Ilm
+
+Landkreis Regen
+
+Kreisfreie Stadt Regensburg
+
+Landkreis Regensburg
+
+Kreisfreie Stadt Rosenheim
+
+Landkreis Rosenheim
+
+Landkreis Roth
+
+Landkreis Rottal-Inn
+
+Kreisfreie Stadt Schwabach
+
+Landkreis Schwandorf
+
+Kreisfreie Stadt Schweinfurt
+
+Landkreis Schweinfurt
+
+Landkreis Starnberg
+
+Kreisfreie Stadt Straubing
+
+Landkreis Straubing-Bogen
+
+Landkreis Tirschenreuth
+
+Landkreis Traunstein
+
+Landkreis Unterallgäu
+
+Kreisfreie Stadt Weiden in der Oberpfalz
+
+Landkreis Weilheim-Schongau
+
+Landkreis Weißenburg-Gunzenhausen
+
+Kreisfreie Stadt Würzburg
+
+Landkreis Würzburg
+
+Hessen
+
+Landkreis Bergstraße
+
+Kreisfreie Stadt Darmstadt
+
+Landkreis Darmstadt-Dieburg
+
+Landkreis Groß-Gerau
+
+Landkreis Odenwaldkreis
+
+Landkreis Offenbach
+
+Rheinland-Pfalz
+
+Landkreis Alzey-Worms
+
+Landkreis Bad Dürkheim
+
+Landkreis Bad Kreuznach
+
+Landkreis Bernkastel-Wittlich
+
+Landkreis Birkenfeld
+
+Landkreis Donnersbergkreis
+
+Landkreis Eifelkreis Bitburg-Prüm
+
+Kreisfreie Stadt Frankenthal (Pfalz)
+
+Landkreis Germersheim
+
+Kreisfreie Stadt Kaiserslautern
+
+Landkreis Kaiserslautern
+
+Landkreis Kusel
+
+Kreisfreie Stadt Landau in der Pfalz
+
+Kreisfreie Stadt Ludwigshafen am Rhein
+
+Kreisfreie Stadt Mainz
+
+Landkreis Mainz-Bingen
+
+Kreisfreie Stadt Neustadt an der Weinstraße
+
+Kreisfreie Stadt Pirmasens
+
+Landkreis Rhein-Hunsrück-Kreis
+
+Landkreis Rhein-Pfalz-Kreis
+
+Kreisfreie Stadt Speyer
+
+Landkreis Südliche Weinstraße
+
+Landkreis Südwestpfalz
+
+Kreisfreie Stadt Trier
+
+Landkreis Trier-Saarburg
+
+Kreisfreie Stadt Worms
+
+Kreisfreie Stadt Zweibrücken
+
+Saarland
+
+Landkreis Merzig-Wadern
+
+Landkreis Neunkirchen
+
+Landkreis Regionalverband Saarbrücken
+
+Landkreis Saarlouis
+
+Landkreis Saarpfalz-Kreis
+
+Landkreis St. Wendel
+
+### Anlage 2 — (zu Teil 5) Stilllegungszeitpunkte Braunkohleanlagen
+
+(Fundstelle: BGBl. I 2022, 2480 - 2481)
+
+| Anlagen- betreiber | Blockname | Wahlrechte | BNetzA-Nr. | MWel (netto) | Datum der Überführung in die Zeitlich gestreckte Stilllegung („Überführungszeitpunkt“) | Endgültiges Stilllegungsdatum („Stilllegungszeitpunkt“) |
+| --- | --- | --- | --- | --- | --- | --- |
+| RWE Power | Niederaußem D | – | BNA0705 | 297 | – | 31.12.2020 |
+| RWE Power | Niederaußem C | – | BNA0712 | 295 | – | 31.12.2021 |
+| RWE Power | Neurath B | – | BNA0697 | 294 | – | 31.12.2021 |
+| RWE Power | Weisweiler E oder F | Wahlrecht: Weisweiler E/F | BNA1025 oder BNA1026 | 321 | – | 31.12.2021 |
+| RWE Power | Neurath A | – | BNA0696 | 294 | – | 01.04.2022 |
+| RWE Power | Frechen/Wachtberg (Brikettierung) | – | BNA0292 | 120 (von 176) | – | 31.12.2022 |
+| RWE Power | Neurath D | – | BNA0699 | 607 | – | 31.03.2024 |
+| RWE Power | Neurath E | – | BNA0700 | 604 | – | 31.03.2024 |
+| RWE Power | Weisweiler F oder E | Wahlrecht: Weisweiler E/F | BNA1026 oder BNA1025 | 321 | – | 01.01.2025 |
+| LEAG KW | Jänschwalde A | – | BNA0785 | 465 | 31.12.2025 | 31.12.2028 |
+| LEAG KW | Jänschwalde B | – | BNA0786 | 465 | 31.12.2027 | 31.12.2028 |
+| RWE Power | Weisweiler G oder H | Wahlrecht: Weisweiler G/H | BNA1027 oder BNA1028 | 663 oder 656 | – | 01.04.2028 |
+| LEAG KW | Jänschwalde C | – | BNA0787 | 465 | – | 31.12.2028 |
+| LEAG KW | Jänschwalde D | – | BNA0788 | 465 | – | 31.12.2028 |
+| RWE Power | Weisweiler H oder G | Wahlrecht: Weisweiler G/H | BNA1028 oder BNA1027 | 656 oder 663 | – | 01.04.2029 |
+| LEAG KW | Boxberg N | – | BNA0122 | 465 | – | 31.12.2029 |
+| LEAG KW | Boxberg P | – | BNA0123 | 465 | – | 31.12.2029 |
+| RWE Power | Niederaußem G oder H | Wahlrecht: Niederaußem G/H | BNA0708 oder BNA0707 | 628 oder 648 | – | 31.12.2029 |
+| RWE Power | Niederaußem K | – | BNA0709 | 944 | – | 31.03.2030 |
+| RWE Power | Neurath F (BoA 2) | – | BNA1401a | 1060 | – | 31.03.2030 |
+| RWE Power | Neurath G (BoA 3) | – | BNA1401b | 1060 | – | 31.03.2030 |
+| RWE Power | Niederaußem H oder G | Wahlrecht: Niederaußem G/H | BNA0707 oder BNA0708 | 648 oder 628 | 31.12.2029 | 31.12.2033 |
+| Saale Energie | Schkopau A | – | BNA0878 | 450 | – | 31.12.2034 |
+| Saale Energie | Schkopau B | – | BNA0879 | 450 | – | 31.12.2034 |
+| LEAG KW | Lippendorf R | – | BNA0115 | 875 | – | 31.12.2035 |
+| EnBW | Lippendorf S | – | BNA0116 | 875 | – | 31.12.2035 |
+| LEAG KW | Schwarze Pumpe A | – | BNA0914 | 750 | – | 31.12.2038 |
+| LEAG KW | Schwarze Pumpe B | – | BNA0915 | 750 | – | 31.12.2038 |
+| LEAG KW | Boxberg R | – | BNA1404 | 640 | – | 31.12.2038 |
+| LEAG KW | Boxberg Q | – | BNA0124 | 857 | – | 31.12.2038 |
+
+### Anlage 3 — (zu § 50) Vergütung Zeitlich gestreckte Stilllegung
+
+(Fundstelle: BGBl. I 2020, 3203 – 3204)
 
 Die Vergütung von vorläufig Stillzulegenden Anlagen nach § 50 wird nach folgender Formel festgesetzt:
 
+[Abbildung: siehe amtliche Fassung]
+
 Im Sinne dieser Anlage ist oder sind:
+
+Vit
 
 die Vergütung, die ein Betreiber für eine stillzulegende Anlage i in einem Jahr t der Zeitlich gestreckten Stilllegung erhält, in Euro,
 
+Pt
+
 der rechnerisch ermittelte jahresdurchschnittliche Preis aller verfügbaren Handelstage im Zeitraum vom 1. Juli des Jahres T-1 bis zum 30. Juni des Jahres T für die für das jeweilige Jahr der Zeitlich gestreckten Stilllegung t relevanten Phelix-Base-Futures am Terminmarkt der Energiebörse European Energy Exchange AG in Leipzig für die jeweilige Preiszone in Euro je Megawattstunde, soweit an der Energiebörse noch kein Preis des Futures für ein relevantes Lieferjahr ermittelt wurde, wird der Preis für das letzte verfügbare relevante Lieferjahr in Ansatz gebracht,
+
+RDi
 
 die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen Erlöse für Anpassungen der Einspeisung nach § 13a Energiewirtschaftsgesetz als jährlicher Durchschnitt im Zeitraum 1. Juli des Jahres T-3 bis 30. Juni des Jahres T in Euro je Megawattstunde,
 
+REi
+
 die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen Regelenergieerlöse als jährlicher Durchschnitt im Zeitraum 1. Juli des Jahres T-3 bis 30. Juni des Jahres T in Euro je Megawattstunde,
+
+Oi
 
 die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen Optimierungsmehrerlöse im Zeitraum 1. Juli des Jahres T-3 bis 30. Juni des Jahres T gegenüber dem jahresdurchschnittlichen Spotmarktpreis als jährlicher Durchschnitt im Zeitraum 1. Juli des Jahres T-3 bis 30. Juni des Jahres T in Euro je Megawattstunde,
 
+Wi
+
 die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen Wärmelieferungserlöse als jährlicher Durchschnitt im Zeitraum 1. Juli des Jahres T-3 bis 30. Juni des Jahres T in Euro je Megawattstunde,
+
+RHBi
 
 die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen kurzfristig variablen Betriebskosten für Brennstoffe, Logistik sowie sonstige Roh-, Hilfs- und Betriebsstoffe zur Erzeugung einer Megawattstunde Strom – einschließlich der Betriebskosten der damit verbundenen Wärmeauskopplung als jährlicher Durchschnitt der T-3 bis T-1 in Euro je Megawattstunde; bei konzernintern bezogenen Lieferungen und Leistungen bleiben etwaige Margen außer Betracht (Zwischenergebniseliminierung); wenn Kraftwerksbetrieb und Tagebaubetrieb bei verschiedenen Gesellschaften liegen, sind für Brennstoffe und Logistik die variablen Förder- und Logistikkosten der Tagebaugesellschaften zu berücksichtigen,
 
+Ci
+
+die für eine stillzulegende Anlage i von dem Betreiber zur Erzeugung der Strommenge Ei nachgewiesenen Kohlendioxidemissionen als jährlicher Durchschnitt des Zeitraums 1. Juli des Jahres T-3 bis 30. Juni des Jahres T in Tonnen Kohlendioxid,
+
+Ei
+
 die für eine stillzulegende Anlage i von dem Betreiber nachgewiesene an das Netz der allgemeinen Versorgung und in Eigenversorgungsnetze abgegebene Strommenge der stillzulegenden Anlage (Netto-Stromerzeugung) als jährlicher Durchschnitt des Zeitraums 1. Juli des Jahres T-3 bis 30. Juni des Jahres T in Megawattstunden,
+
+EUAt
 
 der rechnerisch ermittelte jahresdurchschnittliche Preis aller verfügbaren Handelstage im Zeitraum vom 1. Juli des Jahres T-1 bis zum 30. Juni des Jahres T für die für das jeweilige Jahr t der Zeitlich gestreckten Stilllegung relevanten Jahresfutures für Emissionsberechtigungen (EUA) am Terminmarkt der Energiebörse European Energy Exchange AG in Leipzig für die jeweilige Preiszone in Euro je Tonne Kohlendioxid, soweit an der Energiebörse noch kein Preis des Jahresfutures für ein relevantes Lieferjahr ermittelt wurde, wir der Preis für das letzte verfügbare relevante Lieferjahr in Ansatz gebracht,
 
+i
+
 die jeweilige stillzulegende Anlage,
+
+T
 
 das Jahr der Überführung in die Zeitlich gestreckte Stilllegung zum 31. Dezember wie in Anlage 2,
 
+t
+
 das jeweilige Jahr der Zeitlich gestreckten Stilllegung, das sich jeweils auf den Zeitraum vom 1. Januar bis zum Datum der endgültigen Stilllegung gemäß Anlage 2 des Kohleverstromungsbeendigungsgesetzes bezieht.
 
-### Anlage 4 — (zu § 45 Absatz 1 Satz 3)
+### Anlage 4 — (zu § 45 Absatz 1 Satz 3) Formel zur Berechnung der entgangenen Gewinne aus der Stromerzeugung
+
+(Fundstelle: BGBl. 2025 I Nr. 283, S. 6 - 8)
 
 Die Entschädigung für entgangene Gewinne aus Stromerzeugung nach § 45 Absatz 1 Satz 3 wird nach folgender Formel festgesetzt:
 
+[Abbildung: siehe amtliche Fassung]
+
 Im Sinne dieser Anlage ist oder sind:
+
+ETit die Entschädigung, die die Lausitz Energie Kraftwerk AG für eine im Jahr T stillzulegende Anlage i in einem Jahr t erhält, in Euro,
+
+Pt der rechnerisch ermittelte jahresdurchschnittliche Preis aller verfügbaren Handelstage im Zeitraum 1. Januar bis 31. Dezember des Jahres t-1 für die für das jeweilige Lieferjahr t relevanten Phelix-Base-Futures am Terminmarkt der Energiebörse European Energy Exchange AG in Leipzig für die jeweilige Preiszone in Euro je Megawattstunde; soweit an der Energiebörse noch kein Preis des Futures für ein relevantes Lieferjahr ermittelt wurde, wird der Preis für das letzte verfügbare relevante Lieferjahr in Ansatz gebracht,
+
+OEt der Faktor der Optimierungsmehrerlöse der letzten drei Betriebsjahre vor endgültiger Stilllegung oder Überführung in die Zeitlich gestreckte Stilllegung (T-2 bis T), jeweils als der rechnerisch ermittelte Quotient aus
 
 1. dem rechnerisch mit der Produktionsmenge gewichteten Durchschnittspreis der für die Stunden des tatsächlichen Anlageneinsatzes vorliegenden Spotmarktpreise der Energiebörse European Energy Exchange AG in Leipzig der Day-ahead-Auktion für das 60-Minuten-Produkt für das jeweilige Marktgebiet für das jeweilige Jahr und
 
 2. dem rechnerisch ermittelten Durchschnittspreis für alle verfügbaren Spotmarktpreise der Energiebörse European Energy Exchange AG in Leipzig der Day-ahead-Auktion für das 60-Minuten-Produkt für das jeweilige Marktgebiet für das jeweilige Jahr,
 
+PMVi die von dem Betreiber nachgewiesenen Erlöse aus der tatsächlichen Mitverbrennung von Ersatzbrennstoffen in einer stillzulegenden Anlage i in den letzten drei Betriebsjahren vor der Stilllegung dividiert durch die in dieser Anlage erzeugten Strommengen in diesen drei Jahren in Euro je Megawattstunde,
+
+PGi die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen in den letzten drei Betriebsjahren vor der Stilllegung erzielten Erlöse durch Verkauf von in der Anlage erzeugtem Gips dividiert durch die in diesen drei Jahren in dieser Anlage erzeugte Strommenge in Euro je Megawattstunde,
+
+PSDi die von dem Betreiber der stillzulegenden Anlage i nachgewiesenen in den letzten drei Betriebsjahren vor der Stilllegung erzielten Regelenergieerlöse dividiert durch die in diesen drei Jahren erzeugte Strommenge in Euro je Megawattstunde,
+
+PWi die von dem Betreiber der stillzulegenden Anlage i nachgewiesenen in den letzten drei Betriebsjahren vor der Stilllegung erzielten Erlöse durch Verkauf von Wärme dividiert durch die in diesen drei Jahren erzeugte Strommenge in Euro je Megawattstunde,
+
+Inflit der Faktor der Inflation bis zum Betrachtungsjahr t, ermittelt aus den Inflationsraten bis zum betrachteten Jahr t nach dem Index der Erzeugerpreise gewerblicher Produkte (Energie) für das Jahr t nach Destatis,
+
+Infl2025t der Faktor der Inflation zwischen 2025 und dem Betrachtungsjahr t, ermittelt aus den Inflationsraten bis zum betrachteten Jahr t nach dem Index der Erzeugerpreise gewerblicher Produkte (Vorleistungsgüter) für das Jahr t nach Destatis,
+
+FMVi die von dem Betreiber der stillzulegenden Anlage i nachgewiesene durchschnittliche Brennstoffeinsparung in den letzten drei Betriebsjahren vor der Stilllegung aufgrund tatsächlicher Mitverbrennung von kostenlosen Abfallstoffen in Prozent des zur Erzeugung der Gesamtstrommenge theoretisch notwendigen Braunkohlebedarfs,
+
+BKi die variablen Betriebskosten für Brennstoffe sowie Logistik in Euro je Megawattstunde thermischen Energieeinsatzes der stillzulegenden Anlage i; dabei sind hierfür anzusetzen 1,97 Euro je Megawattstunde Brennstoffeinsatz,
+
+Ƞi elektrischer Nettowirkungsgrad der stillzulegenden Anlage i in Prozent,
+
+RHBi die für eine stillzulegende Anlage i von dem Betreiber als Durchschnitt der letzten drei Betriebsjahre nachgewiesenen variablen Betriebskosten in Euro je Megawattstunde für sonstige Roh-, Hilfs- und Betriebsstoffe zur Erzeugung einer Megawattstunde Strom – einschließlich der Betriebskosten der damit verbundenen Wärmeauskopplung der stillzulegenden Anlage i; bei konzernintern bezogenen Lieferungen und Leistungen bleiben etwaige Margen außer Betracht,
+
+FMVBi der von dem Betreiber nachgewiesene durchschnittliche biogene Anteil der Mitverbrennungsmaterialen in der Anlage i in Prozent aller eingesetzten Mitverbrennungsmaterialen im Zeitraum der letzten drei Betriebsjahre vor Stilllegung der jeweiligen stillzulegenden Anlage i,
+
+Ci die für eine stillzulegende Anlage i von dem Betreiber nachgewiesenen Kohlendioxidemissionen in Tonnen Kohlendioxid je Megawattstunde Brennstoffeinsatz als Durchschnitt der letzten drei Betriebsjahre,
+
+EUAt-1 der rechnerisch ermittelte jahresdurchschnittliche Preis aller verfügbaren Handelstage im Zeitraum vom 1. Januar bis zum 31. Dezember des Jahres t-1 für die für das jeweilige Jahr t relevanten Jahresfutures für Emissionsberechtigungen (EUA) am Terminmarkt der Energiebörse European Energy Exchange AG in Leipzig für die jeweilige Preiszone in Euro je Tonne Kohlendioxid,
+
+KWFIXi die vermeidbaren fixen Betriebskosten einer stillzulegenden Anlage i in Höhe von 19,52 Euro je Megawattstunde Strom oder im Falle der Anlagen Lippendorf R, Schwarze Pumpe A, B und Boxberg Q, R abweichend 13,24 Euro je Megawattstunde Strom,
+
+TBFIXi die vermeidbaren fixen Betriebskosten im Tagebau in Euro je Megawattstunde Strom; dabei betragen diese zunächst 11,28 Euro je Megawattstunde Strom und anschließend in den jeweils drei letzten Betrachtungsjahren 16,91 Euro je Megawattstunde Strom; für die Kraftwerksblöcke Lippendorf R, Schwarze Pumpe A, B und Boxberg Q, R betragen diese abweichend zunächst 9,31 Euro je Megawattstunde Strom und anschließend in den jeweils drei letzten Betrachtungsjahren 14,03 Euro je Megawattstunde Strom,
+
+PNi die Nettonennleistung der stillzulegenden Anlage i in Megawatt elektrischer Leistung nach der Kraftwerksliste der Bundesnetzagentur ohne Berücksichtigung von Wärmeauskopplung,
+
+SVKi die von dem Betreiber für den Zeitraum der letzten drei Betriebsjahre vor Stilllegung der jeweiligen Anlage i nachgewiesene rechnerisch ermittelte durchschnittliche Stromverlustkennzahl der stillzulegenden Anlage i bei der Auskopplung von Wärme in Prozent der Nettonennleistung,
+
+Qi die mittlere ausgekoppelte Fernwärmeleistung der stillzulegenden Anlage i im Zeitraum der letzten drei Betriebsjahre vor Stilllegung der jeweiligen stillzulegenden Anlage i in Megawatt Leistung als Quotient aus ausgekoppelter Fernwärmemenge in Megawattstunden Wärme dividiert durch die Anzahl an Betriebsstunden der Anlage,
+
+BHi,t die sich aus den rechnerischen Margen ergebenden Betriebsstunden mit positiver Marge der jeweiligen stillzulegenden Anlage i für das Jahr t-1 errechnet als Summe aller Stunden in denen der Spotmarktpreis der Energiebörse European Energy Exchange AG in Leipzig der Day-ahead-Auktion für das 60-Minuten-Produkt für das Marktgebiet Deutschland-Luxemburg zuzüglich Nebenerlösen des Kraftwerksblocks nach oben definierter Abgrenzung und abzüglich aller variablen Kosten größer null ist,
+
+FAi Abschlagsfaktor auf die in Periode t anzusetzenden rechnerischen Volllaststunden BHi,t zur Reflexion tatsächlicher Beschränkungen in der Betriebsweise als rechnerisch ermittelter Quotient aus den tatsächlich profitablen Volllaststunden der letzten drei Jahre vor Stilllegung und den theoretisch ermittelten Volllaststunden mit positiver Marge nach der Ermittlungslogik für BHi,t der letzten drei Betriebsjahre vor Stilllegung der jeweiligen stillzulegenden Anlage i; dabei ist FAi auf den Wert von maximal 1 limitiert,
+
+i die jeweilige stillzulegende Anlage,
+
+T das Jahr der endgültigen Stilllegung der stillzulegenden Anlage i zum Ablauf des 31. Dezember wie in Anlage 2,
+
+t das jeweilige betrachtete Kalenderjahr, für welches die Entschädigung berechnet wird.
+
 Anwendung der Formel:
 
 Die Ermittlung der Entschädigung erfolgt jährlich im Jahr t für das jeweilige Betrachtungsjahr nach Übermittlung der notwendigen Daten durch die Lausitz Energie Kraftwerk AG. Die Formel kommt je Kraftwerksblock vorbehaltlich der nachfolgenden Sätze für bis zu fünf Jahre nach dem endgültigen Stilllegungsjahr des jeweiligen Blockes nach Anlage 2 zur Anwendung. Zeiten der Zeitlich gestreckten Stilllegung werden nicht auf die Anwendungsdauer angerechnet. Die Anwendung der Formel endet für einen Kraftwerksblock, wenn in zwei aufeinanderfolgenden Jahren das Formelergebnis für diesen Block <= 0 ist. Wird ein Kraftwerksblock vor dem in Anlage 2 genannten Zeitpunkt endgültig stillgelegt, ist die Formel für diesen Kraftwerksblock nicht anzuwenden, es sei denn, die vorzeitige Stilllegung beruht auf einer Anpassung des Abschlussdatums auf Grundlage der Überprüfung nach den §§ 47 und 56; dabei ist in letztgenanntem Fall das vorgezogene Abschlussdatum für die Formelanwendung maßgeblich. Die Formel wird jedoch zuletzt spätestens für das Jahr 2042 angewandt.
 
-### Anlage 5 — (zu § 45 Absatz 1 Satz 3)
+### Anlage 5 — (zu § 45 Absatz 1 Satz 3) Formel zur Berechnung der entgangenen Gewinne aus dem Vertrieb von Veredelungsprodukten
+
+(Fundstelle: BGBl. 2025 I Nr. 283, S. 9 - 10)
 
 Die Entschädigung für entgangene Gewinne aus Veredelungsprodukten nach § 45 Absatz 1 Satz 3 wird nach folgender Formel festgesetzt:
 
+Et = PBKS × BKS + PBKB × BKB – RBK × (PRBK × InfltT × Hu + PRHB) – (CBKS × BKSCO2 + BKBCO2 × CBKB) × EUAt – VEFIX
+
 Im Sinne dieser Anlage ist oder sind:
+
+PBKS der durch Wirtschaftsprüfer-Testat rechnerisch ermittelte jahresdurchschnittliche Preis für Braunkohlestaub der Jahre 2028 bis 2030 in Euro je Tonne, gewichtet nach der Menge des Absatzes von Braunkohlestaub inklusive etwaiger Weiterverrechnung von Emissionshandelskosten oder -abgaben,
+
+PBKB der durch Wirtschaftsprüfer-Testat rechnerisch ermittelte jahresdurchschnittliche Preis für Braunkohlebriketts der Jahre 2028 bis 2030 in Euro je Tonne, gewichtet nach der Menge des Absatzes von Braunkohlebriketts inklusive etwaiger Weiterverrechnung von Emissionshandelskosten oder -abgaben,
+
+BKS das durch Wirtschaftsprüfer-Testat rechnerisch ermittelte arithmetische Mittel des Braunkohlestaubabsatzes der Jahre 2028 bis 2030 in Tonnen,
+
+BKB das durch Wirtschaftsprüfer-Testat rechnerisch ermittelte arithmetische Mittel des Braunkohlebrikettabsatzes der Jahre 2028 bis 2030 in Tonnen,
+
+RBK das arithmetische Mittel des Braunkohlebedarfs zur Herstellung des Absatzes von Braunkohlebriketts und Braunkohlestaub der Jahre 2028 bis 2030 in Tonnen,
+
+PRBK der Rohbraunkohlepreis in Höhe von 1,97 Euro je verwendeter Megawattstunde Braunkohle,
+
+InfltT der Faktor der Inflation, ermittelt aus den Inflationsraten zwischen 2025 und dem betrachteten Jahr T (Durchschnitt der Jahre 2028 bis 2030) nach dem Index der Erzeugerpreise gewerblicher Produkte (Vorleistungsgüter) für das Jahr t nach Destatis,
+
+Hu der durchschnittliche untere Heizwert der zur Veredelung eingesetzten Rohbraunkohle,
+
+PRHB der durch Wirtschaftsprüfer-Testat vom Betreiber nachzuweisende mengengewichtete Preis für die bei der Veredelung anfallenden variablen sonstigen Roh-, Hilfs- und Betriebsstoffe in Euro je Tonne in den Jahren 2028 bis 2030,
+
+CBKS der relevante Emissionsfaktor Braunkohlestaub in Tonne Kohlenstoffdioxid je Tonne Braunkohlestaub,
+
+CBKB der relevante Emissionsfaktor Braunkohlebrikett in Tonne Kohlenstoffdioxid je Tonne Braunkohlebrikett,
+
+BKSCO2 die emissionshandelspflichtige Absatzmenge Braunkohlestaub in Tonnen als das vom Betreiber durch Wirtschaftsprüfer-Testat rechnerisch ermittelte arithmetische Mittel des Braunkohlestaubabsatzes der Jahre 2028 bis 2030 in Tonnen abzüglich des vom Betreiber durch Wirtschaftsprüfer-Testat rechnerisch ermittelten arithmetischen Mittels etwaiger nicht dem Europäischen Emissionshandel oder dem Brennstoffemissionshandelsgesetz unterliegenden Anteile des Braunkohlestaubabsatzes der Jahre 2028 bis 2030,
+
+BKBCO2 die emissionshandelspflichtige Absatzmenge Braunkohlebriketts in Tonnen als das vom Betreiber durch Wirtschaftsprüfer-Testat rechnerisch ermittelte arithmetische Mittel des Braunkohlebrikettabsatzes der Jahre 2028 bis 2030 in Tonnen abzüglich des vom Betreiber durch Wirtschaftsprüfer-Testat rechnerisch ermittelten arithmetischen Mittels etwaiger nicht dem Europäischen Emissionshandel oder dem Brennstoffemissionshandelsgesetz unterliegenden Anteile des Braunkohlebrikettabsatzes der Jahre 2028 bis 2030,
+
+EUAt Jahresmittelwert des Preises im Jahr 2030 für Emissionsberechtigungen des Jahres t in Euro je Tonne Kohlendioxid; dabei gilt Folgendes:
 
 1. Emissionsberechtigungen sind die jeweils gültigen Berechtigungen nach dem Brennstoffemissionshandelsgesetz (BEHG) und die daraus resultierenden (jahresdurchschnittlichen) Futures-Preise für das jeweils zu betrachtende Jahr t;
 
@@ -1073,6 +1654,12 @@ Im Sinne dieser Anlage ist oder sind:
 3. soweit an der Energiebörse noch kein Preis des Jahres-Futures für ein relevantes Lieferjahr ermittelt wurde, wird der Preis für das letzte verfügbare relevante Lieferjahr in Ansatz gebracht;
 
 4. in Abhängigkeit der Rahmenbedingungen zum Bewertungszeitpunkt gilt dabei gegebenenfalls auch ein mengengewichteter Mischpreis nach BEHG und Europäischem Emissionshandelssystem,
+
+VEFIX die durch Verringerung oder endgültige Beendigung der Produktion abbaubaren fixen Betriebskosten in Euro als das durch Wirtschaftsprüfer-Testat zu ermittelnde arithmetische Mittel der durch Verringerung oder endgültige Beendigung der Produktion abbaubaren fixen operativen Aufwände der Jahre 2028 bis 2030; dabei beinhalten diese unter anderem Personalkosten, Instandhaltungskosten, Material- und Fremdleistungen und sonstigen betrieblichen Aufwand,
+
+T Durchschnitt der Jahre 2028 bis 2030,
+
+t das jeweilige betrachtete Kalenderjahr, für welches die Entschädigung berechnet wird.
 
 Anwendung der Formel:
 

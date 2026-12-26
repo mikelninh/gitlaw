@@ -2,6 +2,7 @@
 
 **Abkürzung:** WRegV
 **Ausfertigungsdatum:** 2021-04-16
+**Stand:** Zuletzt geändert durch Art. 15 Abs. 8 G v. 3.7.2026 I Nr. 199
 
 ---
 
@@ -27,6 +28,8 @@ Auf Grund des § 10 des Wettbewerbsregistergesetzes vom 18. Juli 2017 (BGBl. I S
 
 6. Stellen, die ein amtliches Verzeichnis führen, das den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht (amtliche Verzeichnisstellen)
 
+erfolgt nach Maßgabe dieser Verordnung.
+
 (2) Für die elektronische Übermittlung von Daten ist ein sicheres Verfahren zu verwenden, mithilfe dessen der Datenübermittelnde authentifiziert werden kann und die Vertraulichkeit sowie Integrität der zu übermittelnden Daten gewährleistet ist. Anerkannte Standards der IT-Sicherheit sind zu beachten.
 
 (3) Sichere Verfahren zur elektronischen Datenübermittlung nach Absatz 2 sind die Übermittlung über:
@@ -35,7 +38,7 @@ Auf Grund des § 10 des Wettbewerbsregistergesetzes vom 18. Juli 2017 (BGBl. I S
 
 2. eine durch die Registerbehörde bestimmte amtliche Schnittstelle,
 
-3. einen Postfach- und Versanddienst eines De-Mail-Kontos, wenn der Absender bei Versand der Nachricht nach § 4 Absatz 1 Satz 2 des De-Mail-Gesetzes angemeldet ist und seine sichere Anmeldung nach § 5 Absatz 5 des De-Mail-Gesetzes bestätigt ist,
+3. (weggefallen)
 
 4. ein besonderes elektronisches Anwaltspostfach im Sinne des § 31a der Bundesrechtsanwaltsordnung oder ein entsprechendes auf gesetzlicher Grundlage errichtetes elektronisches Postfach zum Kontakt mit der elektronischen Poststelle der Registerbehörde,
 
@@ -53,13 +56,53 @@ Auf Grund des § 10 des Wettbewerbsregistergesetzes vom 18. Juli 2017 (BGBl. I S
 
 (2) Für die Registrierung ist ein Antrag bei der Registerbehörde erforderlich. Dazu sind unter Verwendung des auf der Internetseite der Registerbehörde veröffentlichten elektronischen Standardformulars folgende Angaben zu machen:
 
-1. für mitteilungspflichtige Behörden und öffentliche Auftraggeber im Sinne des § 99 Nummer 1 bis 3 des Gesetzes gegen Wettbewerbsbeschränkungen: a)Bezeichnung und Art der Behörde, des Sondervermögens, der juristischen Person des öffentlichen Rechts, der juristischen Person des privaten Rechts oder des Verbandes,b)Kontaktdaten, einschließlich Anschrift, E-Mail-Adresse und Telefonnummer,c)von dem für die Registrierung verantwortlichen Bediensteten und von den mit der Verwaltung von Portalnutzern betrauten Bediensteten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b; von den mit der Verwaltung von Portalnutzern betrauten Bediensteten zusätzlich die Nutzerkennungen,d)bei mitteilungspflichtigen Behörden eine Erklärung des zu registrierenden Nutzers, dass es sich um eine nach § 4 Absatz 1 Satz 1 des Wettbewerbsregistergesetzes mitteilungspflichtige Behörde handelt unde)bei Auftraggebern eine Erklärung des zu registrierenden Nutzers, dass es sich um einen öffentlichen Auftraggeber im Sinne des § 99 Nummer 1, 2 oder 3 des Gesetzes gegen Wettbewerbsbeschränkungen handelt; Bezeichnung und Art der Behörde, des Sondervermögens, der juristischen Person des öffentlichen Rechts, der juristischen Person des privaten Rechts oder des Verbandes, Kontaktdaten, einschließlich Anschrift, E-Mail-Adresse und Telefonnummer, von dem für die Registrierung verantwortlichen Bediensteten und von den mit der Verwaltung von Portalnutzern betrauten Bediensteten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b; von den mit der Verwaltung von Portalnutzern betrauten Bediensteten zusätzlich die Nutzerkennungen, bei mitteilungspflichtigen Behörden eine Erklärung des zu registrierenden Nutzers, dass es sich um eine nach § 4 Absatz 1 Satz 1 des Wettbewerbsregistergesetzes mitteilungspflichtige Behörde handelt und bei Auftraggebern eine Erklärung des zu registrierenden Nutzers, dass es sich um einen öffentlichen Auftraggeber im Sinne des § 99 Nummer 1, 2 oder 3 des Gesetzes gegen Wettbewerbsbeschränkungen handelt;
+1. für mitteilungspflichtige Behörden und öffentliche Auftraggeber im Sinne des § 99 Nummer 1 bis 3 des Gesetzes gegen Wettbewerbsbeschränkungen:
 
-2. für öffentliche Auftraggeber im Sinne des § 99 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen: a)Bezeichnung der natürlichen oder juristischen Person,b)Kontaktdaten, einschließlich Anschrift des Sitzes oder der Hauptniederlassung, E-Mail-Adresse und Telefonnummer,c)von dem für die Registrierung verantwortlichen Bediensteten und von den mit der Verwaltung von Portalnutzern oder der Abfrage betrauten Bediensteten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b; von den mit der Verwaltung von Portalnutzern oder der Abfrage betrauten Bediensteten zusätzlich die Nutzerkennungen,d)das voraussichtliche Datum der Fertigstellung oder der Abnahme des Vorhabens, für das der zu registrierende Nutzer als öffentlicher Auftraggeber tätig ist, unde)eine Erklärung des zu registrierenden Nutzers, dass die Voraussetzungen des § 99 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen im Hinblick auf das Vorhaben nach Buchstabe d erfüllt sind; Bezeichnung der natürlichen oder juristischen Person, Kontaktdaten, einschließlich Anschrift des Sitzes oder der Hauptniederlassung, E-Mail-Adresse und Telefonnummer, von dem für die Registrierung verantwortlichen Bediensteten und von den mit der Verwaltung von Portalnutzern oder der Abfrage betrauten Bediensteten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b; von den mit der Verwaltung von Portalnutzern oder der Abfrage betrauten Bediensteten zusätzlich die Nutzerkennungen, das voraussichtliche Datum der Fertigstellung oder der Abnahme des Vorhabens, für das der zu registrierende Nutzer als öffentlicher Auftraggeber tätig ist, und eine Erklärung des zu registrierenden Nutzers, dass die Voraussetzungen des § 99 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen im Hinblick auf das Vorhaben nach Buchstabe d erfüllt sind;
+a) Bezeichnung und Art der Behörde, des Sondervermögens, der juristischen Person des öffentlichen Rechts, der juristischen Person des privaten Rechts oder des Verbandes,
 
-3. für amtliche Verzeichnisstellen: a)Bezeichnung der Stelle,b)Kontaktdaten, einschließlich Anschrift, E-Mail-Adresse und Telefonnummer,c)von den für die Registrierung verantwortlichen und den mit der Verwaltung von Portalnutzern betrauten Beschäftigten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b,d)eine Erklärung des zu registrierenden Nutzers, dass es sich um eine amtliche Verzeichnisstelle handelt, die den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht; Bezeichnung der Stelle, Kontaktdaten, einschließlich Anschrift, E-Mail-Adresse und Telefonnummer, von den für die Registrierung verantwortlichen und den mit der Verwaltung von Portalnutzern betrauten Beschäftigten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b, eine Erklärung des zu registrierenden Nutzers, dass es sich um eine amtliche Verzeichnisstelle handelt, die den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht;
+b) Kontaktdaten, einschließlich Anschrift, E-Mail-Adresse und Telefonnummer,
 
-4. für Unternehmen: a)Firma und Rechtsform,b)Kontaktdaten, einschließlich Anschrift des Firmensitzes und, soweit vorhanden, der Niederlassung in der Bundesrepublik Deutschland,c)bei inländischen Unternehmen, soweit vorhanden, das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschaftsregister oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle,d)bei ausländischen Unternehmen, soweit vorhanden, eine der Registernummer im Sinne des Buchstaben c vergleichbare Nummer und die nummernführende Stelle,e)soweit vorhanden, die Umsatzsteuer-Identifikationsnummer undf)Vor- und Nachname sowie die Kontaktdaten der mit der Registrierung betrauten Beschäftigten sowie die Bevollmächtigung dieser Beschäftigten. Firma und Rechtsform, Kontaktdaten, einschließlich Anschrift des Firmensitzes und, soweit vorhanden, der Niederlassung in der Bundesrepublik Deutschland, bei inländischen Unternehmen, soweit vorhanden, das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschaftsregister oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle, bei ausländischen Unternehmen, soweit vorhanden, eine der Registernummer im Sinne des Buchstaben c vergleichbare Nummer und die nummernführende Stelle, soweit vorhanden, die Umsatzsteuer-Identifikationsnummer und Vor- und Nachname sowie die Kontaktdaten der mit der Registrierung betrauten Beschäftigten sowie die Bevollmächtigung dieser Beschäftigten.
+c) von dem für die Registrierung verantwortlichen Bediensteten und von den mit der Verwaltung von Portalnutzern betrauten Bediensteten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b; von den mit der Verwaltung von Portalnutzern betrauten Bediensteten zusätzlich die Nutzerkennungen,
+
+d) bei mitteilungspflichtigen Behörden eine Erklärung des zu registrierenden Nutzers, dass es sich um eine nach § 4 Absatz 1 Satz 1 des Wettbewerbsregistergesetzes mitteilungspflichtige Behörde handelt und
+
+e) bei Auftraggebern eine Erklärung des zu registrierenden Nutzers, dass es sich um einen öffentlichen Auftraggeber im Sinne des § 99 Nummer 1, 2 oder 3 des Gesetzes gegen Wettbewerbsbeschränkungen handelt;
+
+2. für öffentliche Auftraggeber im Sinne des § 99 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen:
+
+a) Bezeichnung der natürlichen oder juristischen Person,
+
+b) Kontaktdaten, einschließlich Anschrift des Sitzes oder der Hauptniederlassung, E-Mail-Adresse und Telefonnummer,
+
+c) von dem für die Registrierung verantwortlichen Bediensteten und von den mit der Verwaltung von Portalnutzern oder der Abfrage betrauten Bediensteten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b; von den mit der Verwaltung von Portalnutzern oder der Abfrage betrauten Bediensteten zusätzlich die Nutzerkennungen,
+
+d) das voraussichtliche Datum der Fertigstellung oder der Abnahme des Vorhabens, für das der zu registrierende Nutzer als öffentlicher Auftraggeber tätig ist, und
+
+e) eine Erklärung des zu registrierenden Nutzers, dass die Voraussetzungen des § 99 Nummer 4 des Gesetzes gegen Wettbewerbsbeschränkungen im Hinblick auf das Vorhaben nach Buchstabe d erfüllt sind;
+
+3. für amtliche Verzeichnisstellen:
+
+a) Bezeichnung der Stelle,
+
+b) Kontaktdaten, einschließlich Anschrift, E-Mail-Adresse und Telefonnummer,
+
+c) von den für die Registrierung verantwortlichen und den mit der Verwaltung von Portalnutzern betrauten Beschäftigten: der Vor- und Nachname sowie die Kontaktdaten im Sinne des Buchstaben b,
+
+d) eine Erklärung des zu registrierenden Nutzers, dass es sich um eine amtliche Verzeichnisstelle handelt, die den Anforderungen des Artikels 64 der Richtlinie 2014/24/EU entspricht;
+
+4. für Unternehmen:
+
+a) Firma und Rechtsform,
+
+b) Kontaktdaten, einschließlich Anschrift des Firmensitzes und, soweit vorhanden, der Niederlassung in der Bundesrepublik Deutschland,
+
+c) bei inländischen Unternehmen, soweit vorhanden, das Registergericht und die Registernummer aus dem Handels-, Genossenschafts-, Gesellschafts-, Vereins-, Partnerschaftsregister oder bei vergleichbaren amtlichen Registern die Registernummer und die registerführende Stelle,
+
+d) bei ausländischen Unternehmen, soweit vorhanden, eine der Registernummer im Sinne des Buchstaben c vergleichbare Nummer und die nummernführende Stelle,
+
+e) soweit vorhanden, die Umsatzsteuer-Identifikationsnummer und
+
+f) Vor- und Nachname sowie die Kontaktdaten der mit der Registrierung betrauten Beschäftigten sowie die Bevollmächtigung dieser Beschäftigten.
 
 (3) Die Registerbehörde kann weitere Auskünfte und Nachweise verlangen, soweit diese erforderlich sind, um die Eigenschaft des zu registrierenden Nutzers als Auftraggeber zu prüfen. Die Registerbehörde kann dabei auch Erklärungen durch eine andere Stelle verlangen. Für die Auskünfte, Nachweise und Erklärungen sind die von der Registerbehörde auf ihrer Internetseite veröffentlichten Standardformulare zu verwenden.
 
@@ -85,9 +128,17 @@ Auf Grund des § 10 des Wettbewerbsregistergesetzes vom 18. Juli 2017 (BGBl. I S
 
 1. das Gericht, das die einzutragende Entscheidung verhängt oder erlassen hat, und das Aktenzeichen,
 
-2. soweit einem Unternehmen das Fehlverhalten einer natürlichen Person nach § 2 Absatz 3 Satz 2 des Wettbewerbsregistergesetzes zuzurechnen ist, die die Zurechnung begründenden Umstände: a)die im Unternehmen zur Tatzeit ausgeübte Leitungsfunktion, insbesondere unter Berücksichtigung der in § 30 Absatz 1 Nummer 1 bis 5 des Gesetzes über Ordnungswidrigkeiten genannten Funktionen,b)das Handeln oder Unterlassen der natürlichen Person in Ausübung dieser Funktion; die im Unternehmen zur Tatzeit ausgeübte Leitungsfunktion, insbesondere unter Berücksichtigung der in § 30 Absatz 1 Nummer 1 bis 5 des Gesetzes über Ordnungswidrigkeiten genannten Funktionen, das Handeln oder Unterlassen der natürlichen Person in Ausübung dieser Funktion;
+2. soweit einem Unternehmen das Fehlverhalten einer natürlichen Person nach § 2 Absatz 3 Satz 2 des Wettbewerbsregistergesetzes zuzurechnen ist, die die Zurechnung begründenden Umstände:
 
-3. zur eintragungspflichtigen Tat: a)Bezeichnung der zugrunde liegenden Straftat oder Ordnungswidrigkeit,b)Tatzeit. Bezeichnung der zugrunde liegenden Straftat oder Ordnungswidrigkeit, Tatzeit.
+a) die im Unternehmen zur Tatzeit ausgeübte Leitungsfunktion, insbesondere unter Berücksichtigung der in § 30 Absatz 1 Nummer 1 bis 5 des Gesetzes über Ordnungswidrigkeiten genannten Funktionen,
+
+b) das Handeln oder Unterlassen der natürlichen Person in Ausübung dieser Funktion;
+
+3. zur eintragungspflichtigen Tat:
+
+a) Bezeichnung der zugrunde liegenden Straftat oder Ordnungswidrigkeit,
+
+b) Tatzeit.
 
 (3) Die mitteilungspflichtige Behörde ist für die Rechtmäßigkeit der Übermittlung sowie die Richtigkeit und Vollständigkeit der übermittelten Daten verantwortlich. Erlangt sie Kenntnis davon, dass die übermittelten Daten unrichtig sind oder sich nachträglich geändert haben, teilt sie dies der Registerbehörde unverzüglich mit. Die Registerbehörde hat im Falle einer Mitteilung nach Satz 2 die betreffenden Eintragungen im Wettbewerbsregister entsprechend zu löschen oder zu ändern.
 
@@ -108,6 +159,8 @@ Auf Grund des § 10 des Wettbewerbsregistergesetzes vom 18. Juli 2017 (BGBl. I S
 2. Fundstelle der Auftragsbekanntmachung, soweit vorhanden,
 
 3. zu dem Unternehmen die Angaben nach § 3 Absatz 1 Nummer 4 des Wettbewerbsregistergesetzes.
+
+Der Auftraggeber hat zu bestätigen, dass die Voraussetzungen für eine Abfrage nach § 6 Absatz 1 Satz 1 und 2 oder Absatz 2 des Wettbewerbsregistergesetzes erfüllt sind und die Daten nur Bediensteten zur Kenntnis gebracht werden, die mit der Entgegennahme der Auskunft oder mit der Bearbeitung des zugrunde liegenden Vergabeverfahrens betraut sind.
 
 (3) Sofern im Wettbewerbsregister Eintragungen zu dem mittels der Angaben nach Absatz 2 identifizierbaren Unternehmen vorhanden sind, hat die Registerbehörde dem Auftraggeber die nach § 3 Absatz 1 und 2 des Wettbewerbsregistergesetzes und nach den §§ 4 und 10 mitgeteilten Daten, soweit diese im Register gespeichert sind, und, sofern vorhanden, einen Registervermerk nach § 8 Absatz 4 Satz 4 des Wettbewerbsregistergesetzes zu übermitteln.
 

@@ -3,6 +3,7 @@
 **Abkürzung:** RohmilchGütV
 **Ausfertigungsdatum:** 2021-01-11
 **Stand:** Geändert durch Art. 2 V v. 24.11.2025 I Nr. 280
+**Hinweis:** Ersetzt V 7842-1-7 v. 9.7.1980 I 878, 1081 (MilchGüV)
 
 ---
 
@@ -42,7 +43,21 @@ Zur Förderung der Güte von Rohmilch regelt diese Verordnung die Güteprüfung 
 
 4. Landesstelle: eine nach Landesrecht für die Durchführung dieser Verordnung zuständige Stelle der Länder;
 
-5. Gütemerkmale: die Beschaffenheit der Rohmilch hinsichtlich a)des Fettgehaltes,b)des Eiweißgehaltes,c)der bakteriologischen Eigenschaften in Form aa)der Gesamtkeimzahl undbb)des Vorhandenseins von Hemmstoffen,d)des Gehaltes an somatischen Zellen unde)des Gefrierpunktes; des Fettgehaltes, des Eiweißgehaltes, der bakteriologischen Eigenschaften in Form aa)der Gesamtkeimzahl undbb)des Vorhandenseins von Hemmstoffen, der Gesamtkeimzahl und des Vorhandenseins von Hemmstoffen, des Gehaltes an somatischen Zellen und des Gefrierpunktes;
+5. Gütemerkmale: die Beschaffenheit der Rohmilch hinsichtlich
+
+a) des Fettgehaltes,
+
+b) des Eiweißgehaltes,
+
+c) der bakteriologischen Eigenschaften in Form
+
+aa) der Gesamtkeimzahl und
+
+bb) des Vorhandenseins von Hemmstoffen,
+
+d) des Gehaltes an somatischen Zellen und
+
+e) des Gefrierpunktes;
 
 6. anderweitige Gütemerkmale: andere als in Nummer 5 genannte Gütemerkmale;
 
@@ -276,6 +291,8 @@ Der Abnehmer hat sicherzustellen, dass die Güteuntersuchung durch eine Untersuc
 
 2. für die diese Untersuchungsstelle beauftragenden Abnehmer
 
+als Untersuchungsverfahren im Sinne der Anlage 3.
+
 (3) Das Land, in dem sich die Landesstelle befindet, unterrichtet das Bundesministerium für Ernährung und Landwirtschaft über die Zulassung eines Untersuchungsverfahrens nach Absatz 2 Satz 3.
 
 ### § 22 — Mittelwertbildung
@@ -362,6 +379,8 @@ Der Abnehmer hat sicherzustellen, dass die Güteuntersuchung durch eine Untersuc
 
 2. im Rahmen des in Artikel 50 Absatz 2 Unterabsatz 2 der Durchführungsverordnung (EU) 2019/627 in der Fassung vom 19. Dezember 2022 vorgesehenen Nachweises auf Veranlassung des Erzeugers
 
+untersucht, gilt bezüglich der Gütemerkmale bakteriologische Eigenschaften und Gehalt an somatischen Zellen eine solche Untersuchung als Güteuntersuchung. Hinsichtlich der Güteuntersuchung nach Satz 1 Nummer 2 hat der Erzeuger sicherzustellen, dass sie durch eine nach § 19 Absatz 1 zugelassene Untersuchungsstelle gemäß den Anforderungen der Anlagen 2 und 3 vorgenommen wird.
+
 (2) Erfährt der Erzeuger das Ergebnis einer Untersuchung im Sinne des Absatzes 1 Satz 1, hat er dieses Ergebnis unverzüglich dem Abnehmer mitzuteilen, sofern er nicht das Ergebnis durch den Abnehmer erfahren hat. Die dem Ergebnis zugrunde liegende Untersuchung darf nicht auf eine in Anlage 2 Abschnitt C und E festgelegte Mindestanzahl an Güteuntersuchungen angerechnet werden.
 
 (3) Jedes mitgeteilte Ergebnis gilt als Güteuntersuchung und ist daher in die Mittelwertbildung und in die Bewertung des jeweiligen Gütemerkmals einzubeziehen. Im Rahmen der Mittelwertbildung ersetzt ein mitgeteiltes Ergebnis ein in dem betreffenden Kalendermonat fehlendes Ergebnis der Güteuntersuchung.
@@ -374,13 +393,27 @@ Der Abnehmer hat sicherzustellen, dass die Güteuntersuchung durch eine Untersuc
 
 (2) Bemisst der Abnehmer die Rohmilch bei der Übernahme nach Litern, hat er eine Umrechnung von Liter in Kilogramm vorzunehmen. Dabei ist ein Umrechnungsfaktor von 1,03 zu verwenden.
 
+> (+++ § 30 Abs. 2: Zur Anwendung vgl. § 34 Abs. 1 Satz 2 § 30 Abs. 1: Zur Anwendung vgl. § 34 Abs. 2 Satz 2 +++)
+
 ### § 31 — Milchgeldabrechnung
 
 (1) Der Abnehmer hat für jeden Kalendermonat und für jeden Erzeuger eine Milchgeldabrechnung zu erstellen, die folgende Angaben enthalten muss:
 
-1. bezogen auf die jeweilige Rohmilch, die der Abnehmer von dem einzelnen Erzeuger übernommen hat: a)die Menge in Kilogramm;b)den Kaufpreis für ein Kilogramm unter Berücksichtigung aller Abschläge und Zuschläge;c)den für die übernommene Menge zu zahlenden Kaufpreis; die Menge in Kilogramm; den Kaufpreis für ein Kilogramm unter Berücksichtigung aller Abschläge und Zuschläge; den für die übernommene Menge zu zahlenden Kaufpreis;
+1. bezogen auf die jeweilige Rohmilch, die der Abnehmer von dem einzelnen Erzeuger übernommen hat:
 
-2. bezogen auf die gesamte Rohmilch, die der Abnehmer von allen Erzeugern übernommen hat: a)den Durchschnittskaufpreis für ein Kilogramm unter Berücksichtigung aller Abschläge und Zuschläge;b)den durchschnittlichen Fett- und Eiweißgehalt eines Kilogramms;c)den Durchschnittskaufpreis für ein Kilogramm mit einem Fettgehalt von 4,00 Prozent und einem Eiweißgehalt von 3,40 Prozent ohne Berücksichtigung von Abschlägen und Zuschlägen; den Durchschnittskaufpreis für ein Kilogramm unter Berücksichtigung aller Abschläge und Zuschläge; den durchschnittlichen Fett- und Eiweißgehalt eines Kilogramms; den Durchschnittskaufpreis für ein Kilogramm mit einem Fettgehalt von 4,00 Prozent und einem Eiweißgehalt von 3,40 Prozent ohne Berücksichtigung von Abschlägen und Zuschlägen;
+a) die Menge in Kilogramm;
+
+b) den Kaufpreis für ein Kilogramm unter Berücksichtigung aller Abschläge und Zuschläge;
+
+c) den für die übernommene Menge zu zahlenden Kaufpreis;
+
+2. bezogen auf die gesamte Rohmilch, die der Abnehmer von allen Erzeugern übernommen hat:
+
+a) den Durchschnittskaufpreis für ein Kilogramm unter Berücksichtigung aller Abschläge und Zuschläge;
+
+b) den durchschnittlichen Fett- und Eiweißgehalt eines Kilogramms;
+
+c) den Durchschnittskaufpreis für ein Kilogramm mit einem Fettgehalt von 4,00 Prozent und einem Eiweißgehalt von 3,40 Prozent ohne Berücksichtigung von Abschlägen und Zuschlägen;
 
 3. die Werte, die der Berechnung des Durchschnittskaufpreises für eine Fett- und Eiweißeinheit zugrunde liegen, wobei eine Fetteinheit aus 10 Gramm Fett und eine Eiweißeinheit aus 10 Gramm Eiweiß besteht;
 
@@ -604,30 +637,316 @@ Ordnungswidrig im Sinne des § 30 Absatz 1 Nummer 9 des Milch- und Fettgesetzes 
 
 (2) Ist eine Untersuchungsstelle auf der Grundlage des § 2 Absatz 8 der Milch-Güteverordnung am 1. Juli 2021 zugelassen, gilt sie auch nach dieser Verordnung als zugelassen. Eine solche Untersuchungsstelle muss bis zum 1. Januar 2022 die Voraussetzungen des § 19 Absatz 1 Satz 2 erfüllen und dies der nach § 19 Absatz 3 zuständigen Landesstelle unter Beifügung der entsprechenden Nachweise mitteilen. Erfüllt die Untersuchungsstelle die Voraussetzungen nicht oder erfolgt keine rechtzeitige Mitteilung gegenüber der Landesstelle, hat sie die Güteuntersuchungen unverzüglich einzustellen. § 20 Absatz 1 Satz 2 und 3 findet entsprechende Anwendung.
 
-### Anlage 1 — (zu § 7 Absatz 2)
+### Anlage 1 — (zu § 7 Absatz 2) Anforderungen an eine sachkundige Probenahme
 
-A. Allgemeine Anforderungen (§ 7 Absatz 2 Satz 1) Bei jeder Probenahme sind folgende Anforderungen zu erfüllen: I.Grundlegende Anforderungen 1.Einhaltung der Vorgaben des Lebensmittelhygienerechts im Hinblick auf die Sach- und Personalhygiene.2.Funktionstüchtigkeit und hygienisch einwandfreier Zustand aller Geräte und sonstiger Gegenstände, die bei der Probenahme verwendet werden.3.Bedienung einer Anlage zur Probenahme gemäß den Vorgaben des Herstellers.4.Befolgung der Anweisungen des Abnehmers hinsichtlich der Probenahme.5.Überwachung des ordnungsgemäßen Ablaufs der gesamten Probenahme, um insbesondere die fehlerfreie Funktion einer Anlage zur Probenahme sicherzustellen und äußere Einflüsse auf die Probenahme zu verhindern.6.Unverzügliche Benachrichtigung des zuständigen Verantwortlichen des Abnehmers in folgenden Fällen: a)Undurchführbarkeit der Probenahme;b)Verwechslung oder Unregelmäßigkeiten bei der Probenahme;c)technische Mängel oder qualitätsmindernde Einflüsse bei der Probenahme.II.Anforderungen hinsichtlich einzelner Schritte der Probenahme 1.Sicherstellung, dass die milchführenden Teile einer Anlage zur Probenahme vor Beginn der Probenahme soweit wie technisch möglich frei von jeglicher Flüssigkeit sind, insbesondere von Wasser und Reinigungslösung.2.Visuelle Prüfung, ob sich die Rohmilch in einwandfreiem Zustand (etwa nicht verfärbt, flockig oder veränderte Konsistenz) befindet, soweit es sich um ein geschlossenes System mit Prüfmöglichkeit handelt oder im Falle einer offenen Aufbewahrung eine Prüfung ohne besonderen Aufwand möglich ist.3.Feststellung, dass die Rohmilch vor Beginn der Probenahme durchmischt ist, soweit eine Prüfung entsprechend Nummer 2 möglich ist. Insbesondere darf die Rohmilch nicht aufgerahmt sein. Wird eine unzureichende Durchmischung festgestellt, hat eine ausreichende Durchmischung vor der Probenahme stattzufinden. In Rohmilchtanks mit Rührwerk ist für eine ausreichende Durchmischung der Rohmilch das Rührwerk für mindestens drei Minuten in Gang zu setzen.4.Feststellung, dass die Rohmilch vor Beginn der Probenahme entsprechend den Vorgaben des Lebensmittelhygienerechts gekühlt ist.5.Einhaltung vorgegebener Einstellungen einer Anlage zur Probenahme (Temperatur, Pumpendrehzahl und Ähnliches) sowie vorgegebener Abläufe bei der Verwendung einer Anlage zur Probenahme.6.Kontrolle auf Leckagen und Tropfmilch, insbesondere im Bereich beweglicher und abnehmbarer Teile einer Anlage zur Probenahme.7.Kühlung der Proben unverzüglich nach der Beendigung der Probenahme auf höchstens 8 Grad Celsius. Im Anschluss müssen die Proben durchgängig in einem Temperaturbereich von 2 Grad Celsius bis 8 Grad Celsius gelagert werden.8.Schutz der Proben vor Verschmutzung.9.Dokumentation jeder Probenahme: Die Dokumentation muss eine Zuordnung der Probe zum Erzeuger ermöglichen sowie das Probenahmedatum und den Probenahmezeitpunkt enthalten. Jede Unregelmäßigkeit und jede fehlerhafte Zuordnung zu einem Erzeuger ist unter Angabe desjenigen Erzeugers, von dem die Probe stammt, festzuhalten. Im Falle einer fehlerhaften Zuordnung ist zusätzlich derjenige Erzeuger, dem die Probe fehlerhaft zugeordnet wurde, anzuführen.III.Anforderungen an Reinigung, Desinfektion und allgemeine Kontrollen 1.Verwendung der erforderlichen Schutzausrüstung.2.Reinigung und Desinfektion aller milchführenden Teile, die mit der Probenahme zusammenhängen, mindestens einmal in 24 Stunden, wobei der Zeitraum um bis zu drei Stunden überschritten werden darf, wenn während der Überschreitung keine Probenahme erfolgt.3.Regelmäßige Kontrolle beweglicher und abnehmbarer Teile (Schraubverbindungen, Dichtungen, Schläuche und Ähnliches) und deren Austausch im Fall von Mängeln oder absehbaren Mängeln.4.Ist beabsichtigt, eine Anlage zur Probenahme mehr als 72 Stunden nicht zu verwenden, ist sie spätestens zwölf Stunden nach dem letztmaligen Gebrauch sowie frühestens zwölf Stunden vor dem nächsten Gebrauch zu reinigen und zu desinfizieren. Grundlegende Anforderungen 1.Einhaltung der Vorgaben des Lebensmittelhygienerechts im Hinblick auf die Sach- und Personalhygiene.2.Funktionstüchtigkeit und hygienisch einwandfreier Zustand aller Geräte und sonstiger Gegenstände, die bei der Probenahme verwendet werden.3.Bedienung einer Anlage zur Probenahme gemäß den Vorgaben des Herstellers.4.Befolgung der Anweisungen des Abnehmers hinsichtlich der Probenahme.5.Überwachung des ordnungsgemäßen Ablaufs der gesamten Probenahme, um insbesondere die fehlerfreie Funktion einer Anlage zur Probenahme sicherzustellen und äußere Einflüsse auf die Probenahme zu verhindern.6.Unverzügliche Benachrichtigung des zuständigen Verantwortlichen des Abnehmers in folgenden Fällen: a)Undurchführbarkeit der Probenahme;b)Verwechslung oder Unregelmäßigkeiten bei der Probenahme;c)technische Mängel oder qualitätsmindernde Einflüsse bei der Probenahme. Einhaltung der Vorgaben des Lebensmittelhygienerechts im Hinblick auf die Sach- und Personalhygiene. Funktionstüchtigkeit und hygienisch einwandfreier Zustand aller Geräte und sonstiger Gegenstände, die bei der Probenahme verwendet werden. Bedienung einer Anlage zur Probenahme gemäß den Vorgaben des Herstellers. Befolgung der Anweisungen des Abnehmers hinsichtlich der Probenahme. Überwachung des ordnungsgemäßen Ablaufs der gesamten Probenahme, um insbesondere die fehlerfreie Funktion einer Anlage zur Probenahme sicherzustellen und äußere Einflüsse auf die Probenahme zu verhindern. Unverzügliche Benachrichtigung des zuständigen Verantwortlichen des Abnehmers in folgenden Fällen: a)Undurchführbarkeit der Probenahme;b)Verwechslung oder Unregelmäßigkeiten bei der Probenahme;c)technische Mängel oder qualitätsmindernde Einflüsse bei der Probenahme. Undurchführbarkeit der Probenahme; Verwechslung oder Unregelmäßigkeiten bei der Probenahme; technische Mängel oder qualitätsmindernde Einflüsse bei der Probenahme. Anforderungen hinsichtlich einzelner Schritte der Probenahme 1.Sicherstellung, dass die milchführenden Teile einer Anlage zur Probenahme vor Beginn der Probenahme soweit wie technisch möglich frei von jeglicher Flüssigkeit sind, insbesondere von Wasser und Reinigungslösung.2.Visuelle Prüfung, ob sich die Rohmilch in einwandfreiem Zustand (etwa nicht verfärbt, flockig oder veränderte Konsistenz) befindet, soweit es sich um ein geschlossenes System mit Prüfmöglichkeit handelt oder im Falle einer offenen Aufbewahrung eine Prüfung ohne besonderen Aufwand möglich ist.3.Feststellung, dass die Rohmilch vor Beginn der Probenahme durchmischt ist, soweit eine Prüfung entsprechend Nummer 2 möglich ist. Insbesondere darf die Rohmilch nicht aufgerahmt sein. Wird eine unzureichende Durchmischung festgestellt, hat eine ausreichende Durchmischung vor der Probenahme stattzufinden. In Rohmilchtanks mit Rührwerk ist für eine ausreichende Durchmischung der Rohmilch das Rührwerk für mindestens drei Minuten in Gang zu setzen.4.Feststellung, dass die Rohmilch vor Beginn der Probenahme entsprechend den Vorgaben des Lebensmittelhygienerechts gekühlt ist.5.Einhaltung vorgegebener Einstellungen einer Anlage zur Probenahme (Temperatur, Pumpendrehzahl und Ähnliches) sowie vorgegebener Abläufe bei der Verwendung einer Anlage zur Probenahme.6.Kontrolle auf Leckagen und Tropfmilch, insbesondere im Bereich beweglicher und abnehmbarer Teile einer Anlage zur Probenahme.7.Kühlung der Proben unverzüglich nach der Beendigung der Probenahme auf höchstens 8 Grad Celsius. Im Anschluss müssen die Proben durchgängig in einem Temperaturbereich von 2 Grad Celsius bis 8 Grad Celsius gelagert werden.8.Schutz der Proben vor Verschmutzung.9.Dokumentation jeder Probenahme: Die Dokumentation muss eine Zuordnung der Probe zum Erzeuger ermöglichen sowie das Probenahmedatum und den Probenahmezeitpunkt enthalten. Jede Unregelmäßigkeit und jede fehlerhafte Zuordnung zu einem Erzeuger ist unter Angabe desjenigen Erzeugers, von dem die Probe stammt, festzuhalten. Im Falle einer fehlerhaften Zuordnung ist zusätzlich derjenige Erzeuger, dem die Probe fehlerhaft zugeordnet wurde, anzuführen. Sicherstellung, dass die milchführenden Teile einer Anlage zur Probenahme vor Beginn der Probenahme soweit wie technisch möglich frei von jeglicher Flüssigkeit sind, insbesondere von Wasser und Reinigungslösung. Visuelle Prüfung, ob sich die Rohmilch in einwandfreiem Zustand (etwa nicht verfärbt, flockig oder veränderte Konsistenz) befindet, soweit es sich um ein geschlossenes System mit Prüfmöglichkeit handelt oder im Falle einer offenen Aufbewahrung eine Prüfung ohne besonderen Aufwand möglich ist. Feststellung, dass die Rohmilch vor Beginn der Probenahme durchmischt ist, soweit eine Prüfung entsprechend Nummer 2 möglich ist. Insbesondere darf die Rohmilch nicht aufgerahmt sein. Wird eine unzureichende Durchmischung festgestellt, hat eine ausreichende Durchmischung vor der Probenahme stattzufinden. In Rohmilchtanks mit Rührwerk ist für eine ausreichende Durchmischung der Rohmilch das Rührwerk für mindestens drei Minuten in Gang zu setzen. Feststellung, dass die Rohmilch vor Beginn der Probenahme entsprechend den Vorgaben des Lebensmittelhygienerechts gekühlt ist. Einhaltung vorgegebener Einstellungen einer Anlage zur Probenahme (Temperatur, Pumpendrehzahl und Ähnliches) sowie vorgegebener Abläufe bei der Verwendung einer Anlage zur Probenahme. Kontrolle auf Leckagen und Tropfmilch, insbesondere im Bereich beweglicher und abnehmbarer Teile einer Anlage zur Probenahme. Kühlung der Proben unverzüglich nach der Beendigung der Probenahme auf höchstens 8 Grad Celsius. Im Anschluss müssen die Proben durchgängig in einem Temperaturbereich von 2 Grad Celsius bis 8 Grad Celsius gelagert werden. Schutz der Proben vor Verschmutzung. Dokumentation jeder Probenahme: Die Dokumentation muss eine Zuordnung der Probe zum Erzeuger ermöglichen sowie das Probenahmedatum und den Probenahmezeitpunkt enthalten. Jede Unregelmäßigkeit und jede fehlerhafte Zuordnung zu einem Erzeuger ist unter Angabe desjenigen Erzeugers, von dem die Probe stammt, festzuhalten. Im Falle einer fehlerhaften Zuordnung ist zusätzlich derjenige Erzeuger, dem die Probe fehlerhaft zugeordnet wurde, anzuführen. Anforderungen an Reinigung, Desinfektion und allgemeine Kontrollen 1.Verwendung der erforderlichen Schutzausrüstung.2.Reinigung und Desinfektion aller milchführenden Teile, die mit der Probenahme zusammenhängen, mindestens einmal in 24 Stunden, wobei der Zeitraum um bis zu drei Stunden überschritten werden darf, wenn während der Überschreitung keine Probenahme erfolgt.3.Regelmäßige Kontrolle beweglicher und abnehmbarer Teile (Schraubverbindungen, Dichtungen, Schläuche und Ähnliches) und deren Austausch im Fall von Mängeln oder absehbaren Mängeln.4.Ist beabsichtigt, eine Anlage zur Probenahme mehr als 72 Stunden nicht zu verwenden, ist sie spätestens zwölf Stunden nach dem letztmaligen Gebrauch sowie frühestens zwölf Stunden vor dem nächsten Gebrauch zu reinigen und zu desinfizieren. Verwendung der erforderlichen Schutzausrüstung. Reinigung und Desinfektion aller milchführenden Teile, die mit der Probenahme zusammenhängen, mindestens einmal in 24 Stunden, wobei der Zeitraum um bis zu drei Stunden überschritten werden darf, wenn während der Überschreitung keine Probenahme erfolgt. Regelmäßige Kontrolle beweglicher und abnehmbarer Teile (Schraubverbindungen, Dichtungen, Schläuche und Ähnliches) und deren Austausch im Fall von Mängeln oder absehbaren Mängeln. Ist beabsichtigt, eine Anlage zur Probenahme mehr als 72 Stunden nicht zu verwenden, ist sie spätestens zwölf Stunden nach dem letztmaligen Gebrauch sowie frühestens zwölf Stunden vor dem nächsten Gebrauch zu reinigen und zu desinfizieren.
+(Fundstelle: BGBl. I 2021, 58 - 59; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-B. Besondere Anforderungen bei der Verwendung von Milchsammelwagen (§ 7 Absatz 2 Satz 2) Bei einem Milchsammelwagen ist zusätzlich zu den allgemeinen Anforderungen an jede Probenahme Folgendes zu beachten: I.Grundlegende Anforderungen 1.Einhaltung der Touren- und Probenahmepläne, die vom Abnehmer erstellt wurden.2.Unmittelbare Rücksprache mit dem zuständigen Verantwortlichen des Abnehmers bei technischen Problemen.II.Anforderungen an Reinigung und Desinfektion 1.Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 2 umfasst den gesamten Milchsammelwagen einschließlich der Anlage zur Probenahme und dabei insbesondere alle milchführenden Teile (Annahme- und Abtankvorrichtungen, Probenahme- und Leitungssysteme, Rohmilchtanks und Ähnliches). Reicht eine automatische Reinigung nicht aus (etwa bei Hähnen, Deckeldichtungen, Lanzen und Ähnlichem), sind die betreffenden Bereiche von Hand zu reinigen und zu desinfizieren.2.Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 4 ist über die Anlage zur Probenahme hinaus auf den gesamten Milchsammelwagen zu erstrecken. Grundlegende Anforderungen 1.Einhaltung der Touren- und Probenahmepläne, die vom Abnehmer erstellt wurden.2.Unmittelbare Rücksprache mit dem zuständigen Verantwortlichen des Abnehmers bei technischen Problemen. Einhaltung der Touren- und Probenahmepläne, die vom Abnehmer erstellt wurden. Unmittelbare Rücksprache mit dem zuständigen Verantwortlichen des Abnehmers bei technischen Problemen. Anforderungen an Reinigung und Desinfektion 1.Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 2 umfasst den gesamten Milchsammelwagen einschließlich der Anlage zur Probenahme und dabei insbesondere alle milchführenden Teile (Annahme- und Abtankvorrichtungen, Probenahme- und Leitungssysteme, Rohmilchtanks und Ähnliches). Reicht eine automatische Reinigung nicht aus (etwa bei Hähnen, Deckeldichtungen, Lanzen und Ähnlichem), sind die betreffenden Bereiche von Hand zu reinigen und zu desinfizieren.2.Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 4 ist über die Anlage zur Probenahme hinaus auf den gesamten Milchsammelwagen zu erstrecken. Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 2 umfasst den gesamten Milchsammelwagen einschließlich der Anlage zur Probenahme und dabei insbesondere alle milchführenden Teile (Annahme- und Abtankvorrichtungen, Probenahme- und Leitungssysteme, Rohmilchtanks und Ähnliches). Reicht eine automatische Reinigung nicht aus (etwa bei Hähnen, Deckeldichtungen, Lanzen und Ähnlichem), sind die betreffenden Bereiche von Hand zu reinigen und zu desinfizieren. Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 4 ist über die Anlage zur Probenahme hinaus auf den gesamten Milchsammelwagen zu erstrecken.
+A. Allgemeine Anforderungen (§ 7 Absatz 2 Satz 1)
 
-### Anlage 2 — (zu § 17, § 22 Absatz 1 Satz 1, § 23, § 24 Absatz 1,
+Bei jeder Probenahme sind folgende Anforderungen zu erfüllen:
+
+I. Grundlegende Anforderungen
+
+1. Einhaltung der Vorgaben des Lebensmittelhygienerechts im Hinblick auf die Sach- und Personalhygiene.
+
+2. Funktionstüchtigkeit und hygienisch einwandfreier Zustand aller Geräte und sonstiger Gegenstände, die bei der Probenahme verwendet werden.
+
+3. Bedienung einer Anlage zur Probenahme gemäß den Vorgaben des Herstellers.
+
+4. Befolgung der Anweisungen des Abnehmers hinsichtlich der Probenahme.
+
+5. Überwachung des ordnungsgemäßen Ablaufs der gesamten Probenahme, um insbesondere die fehlerfreie Funktion einer Anlage zur Probenahme sicherzustellen und äußere Einflüsse auf die Probenahme zu verhindern.
+
+6. Unverzügliche Benachrichtigung des zuständigen Verantwortlichen des Abnehmers in folgenden Fällen:
+
+a) Undurchführbarkeit der Probenahme;
+
+b) Verwechslung oder Unregelmäßigkeiten bei der Probenahme;
+
+c) technische Mängel oder qualitätsmindernde Einflüsse bei der Probenahme.
+
+II. Anforderungen hinsichtlich einzelner Schritte der Probenahme
+
+1. Sicherstellung, dass die milchführenden Teile einer Anlage zur Probenahme vor Beginn der Probenahme soweit wie technisch möglich frei von jeglicher Flüssigkeit sind, insbesondere von Wasser und Reinigungslösung.
+
+2. Visuelle Prüfung, ob sich die Rohmilch in einwandfreiem Zustand (etwa nicht verfärbt, flockig oder veränderte Konsistenz) befindet, soweit es sich um ein geschlossenes System mit Prüfmöglichkeit handelt oder im Falle einer offenen Aufbewahrung eine Prüfung ohne besonderen Aufwand möglich ist.
+
+3. Feststellung, dass die Rohmilch vor Beginn der Probenahme durchmischt ist, soweit eine Prüfung entsprechend Nummer 2 möglich ist. Insbesondere darf die Rohmilch nicht aufgerahmt sein. Wird eine unzureichende Durchmischung festgestellt, hat eine ausreichende Durchmischung vor der Probenahme stattzufinden. In Rohmilchtanks mit Rührwerk ist für eine ausreichende Durchmischung der Rohmilch das Rührwerk für mindestens drei Minuten in Gang zu setzen.
+
+4. Feststellung, dass die Rohmilch vor Beginn der Probenahme entsprechend den Vorgaben des Lebensmittelhygienerechts gekühlt ist.
+
+5. Einhaltung vorgegebener Einstellungen einer Anlage zur Probenahme (Temperatur, Pumpendrehzahl und Ähnliches) sowie vorgegebener Abläufe bei der Verwendung einer Anlage zur Probenahme.
+
+6. Kontrolle auf Leckagen und Tropfmilch, insbesondere im Bereich beweglicher und abnehmbarer Teile einer Anlage zur Probenahme.
+
+7. Kühlung der Proben unverzüglich nach der Beendigung der Probenahme auf höchstens 8 Grad Celsius. Im Anschluss müssen die Proben durchgängig in einem Temperaturbereich von 2 Grad Celsius bis 8 Grad Celsius gelagert werden.
+
+8. Schutz der Proben vor Verschmutzung.
+
+9. Dokumentation jeder Probenahme: Die Dokumentation muss eine Zuordnung der Probe zum Erzeuger ermöglichen sowie das Probenahmedatum und den Probenahmezeitpunkt enthalten. Jede Unregelmäßigkeit und jede fehlerhafte Zuordnung zu einem Erzeuger ist unter Angabe desjenigen Erzeugers, von dem die Probe stammt, festzuhalten. Im Falle einer fehlerhaften Zuordnung ist zusätzlich derjenige Erzeuger, dem die Probe fehlerhaft zugeordnet wurde, anzuführen.
+
+III. Anforderungen an Reinigung, Desinfektion und allgemeine Kontrollen
+
+1. Verwendung der erforderlichen Schutzausrüstung.
+
+2. Reinigung und Desinfektion aller milchführenden Teile, die mit der Probenahme zusammenhängen, mindestens einmal in 24 Stunden, wobei der Zeitraum um bis zu drei Stunden überschritten werden darf, wenn während der Überschreitung keine Probenahme erfolgt.
+
+3. Regelmäßige Kontrolle beweglicher und abnehmbarer Teile (Schraubverbindungen, Dichtungen, Schläuche und Ähnliches) und deren Austausch im Fall von Mängeln oder absehbaren Mängeln.
+
+4. Ist beabsichtigt, eine Anlage zur Probenahme mehr als 72 Stunden nicht zu verwenden, ist sie spätestens zwölf Stunden nach dem letztmaligen Gebrauch sowie frühestens zwölf Stunden vor dem nächsten Gebrauch zu reinigen und zu desinfizieren.
+
+B. Besondere Anforderungen bei der Verwendung von Milchsammelwagen (§ 7 Absatz 2 Satz 2)
+
+Bei einem Milchsammelwagen ist zusätzlich zu den allgemeinen Anforderungen an jede Probenahme Folgendes zu beachten:
+
+I. Grundlegende Anforderungen
+
+1. Einhaltung der Touren- und Probenahmepläne, die vom Abnehmer erstellt wurden.
+
+2. Unmittelbare Rücksprache mit dem zuständigen Verantwortlichen des Abnehmers bei technischen Problemen.
+
+II. Anforderungen an Reinigung und Desinfektion
+
+1. Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 2 umfasst den gesamten Milchsammelwagen einschließlich der Anlage zur Probenahme und dabei insbesondere alle milchführenden Teile (Annahme- und Abtankvorrichtungen, Probenahme- und Leitungssysteme, Rohmilchtanks und Ähnliches). Reicht eine automatische Reinigung nicht aus (etwa bei Hähnen, Deckeldichtungen, Lanzen und Ähnlichem), sind die betreffenden Bereiche von Hand zu reinigen und zu desinfizieren.
+
+2. Die Reinigung und Desinfektion nach Abschnitt A Unterabschnitt III Nummer 4 ist über die Anlage zur Probenahme hinaus auf den gesamten Milchsammelwagen zu erstrecken.
+
+### Anlage 2 — (zu § 17, § 22 Absatz 1 Satz 1, § 23, § 24 Absatz 1, § 27 Absatz 3 Satz 1 und Absatz 5 sowie § 29 Absatz 1 Satz 2 und Absatz 2 Satz 2) Güteuntersuchung der Proben und Mittelwertbildung
+
+(Fundstelle: BGBl. I 2021, 60 - 61)
 
 Vorbemerkung: Die in den Abschnitten A bis F jeweils festgelegte Mindestanzahl an Proben und die in Abschnitt G festgelegte Mittelwertbildung beziehen sich auf den einzelnen Erzeuger. Eine Probe kann für die Güteuntersuchung auf mehrere Gütemerkmale und mehrere Substanzgruppen von Hemmstoffen verwendet werden, soweit dadurch die ordnungsgemäße Güteuntersuchung der jeweiligen Gütemerkmale nicht beeinträchtigt wird. Soweit es nicht anders geregelt ist, müssen die Proben in Bezug auf das jeweilige Gütemerkmal von unterschiedlichen Tagen des Kalendermonats stammen.
 
-### Anlage 3 — (zu § 3 Absatz 1 Nummer 15 und 16, § 17, § 21 Absatz 1 und 2 Satz 1 und 4,
+A. Fettgehalt
 
-A. Fett-, Eiweiß- und Laktosegehalt sowie Gefrierpunkt I.Amtliche Verfahren 1.Fettgehalt2.Eiweißgehalt3.Laktosegehalt4.Gefrierpunkt5.Fett-, Eiweiß- und Laktosegehalt sowie GefrierpunktII.Alternative Verfahren Amtliche Verfahren 1.Fettgehalt2.Eiweißgehalt3.Laktosegehalt4.Gefrierpunkt5.Fett-, Eiweiß- und Laktosegehalt sowie Gefrierpunkt Fettgehalt Eiweißgehalt Laktosegehalt Gefrierpunkt Fett-, Eiweiß- und Laktosegehalt sowie Gefrierpunkt Alternative Verfahren
+I. Zur Feststellung des Fettgehaltes sind je Kalendermonat mindestens drei Proben nach Verfahren zu untersuchen, die in Anlage 3 Abschnitt A Unterabschnitt I Nummer 1 oder 5 festgelegt sind.
 
-B. Gesamtkeimzahl I.Amtliche Verfahren 1.Koloniezählung bei 30 Grad Celsius mittels Gussplattenverfahren2.Durchflusszytometrische Zählung von MikroorganismenII.Alternative Verfahren Amtliche Verfahren 1.Koloniezählung bei 30 Grad Celsius mittels Gussplattenverfahren2.Durchflusszytometrische Zählung von Mikroorganismen Koloniezählung bei 30 Grad Celsius mittels Gussplattenverfahren Durchflusszytometrische Zählung von Mikroorganismen Alternative Verfahren
+II. Erfolgt die Abholung dauerhaft
 
-C. Hemmstoffe I.Allgemeine Anforderungen 1.Hemmstofftabelle2.Hemmstoffnachweis und Hemmstofftestsystem3.Mindestanforderungen an AnalysemethodenII.Amtliche Verfahren 1.Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside a)Agar-Diffusions-Verfahrenb)Agar-Diffusions-Verfahren mit Bacillus stearothermophilus2.Hemmstoffgruppe Aminoglykoside3.Hemmstoffgruppe Makrolide und Licosamide, Sulfamide, Tetracycline und Chinolone4.Hemmstoffgruppe Tetracycline5.Überprüfung vor der erstmaligen VerwendungIII.Alternative Verfahren 1.Allgemeines2.Feststellung des Untersuchungsergebnisses3.Mikrobiologisch basierte Verfahren4.Kontrolle der Chargen5.Überprüfung vor der erstmaligen Verwendung Allgemeine Anforderungen 1.Hemmstofftabelle2.Hemmstoffnachweis und Hemmstofftestsystem3.Mindestanforderungen an Analysemethoden Hemmstofftabelle Hemmstoffnachweis und Hemmstofftestsystem Mindestanforderungen an Analysemethoden Amtliche Verfahren 1.Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside a)Agar-Diffusions-Verfahrenb)Agar-Diffusions-Verfahren mit Bacillus stearothermophilus2.Hemmstoffgruppe Aminoglykoside3.Hemmstoffgruppe Makrolide und Licosamide, Sulfamide, Tetracycline und Chinolone4.Hemmstoffgruppe Tetracycline5.Überprüfung vor der erstmaligen Verwendung Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside a)Agar-Diffusions-Verfahrenb)Agar-Diffusions-Verfahren mit Bacillus stearothermophilus Agar-Diffusions-Verfahren Agar-Diffusions-Verfahren mit Bacillus stearothermophilus Hemmstoffgruppe Aminoglykoside Hemmstoffgruppe Makrolide und Licosamide, Sulfamide, Tetracycline und Chinolone Hemmstoffgruppe Tetracycline Überprüfung vor der erstmaligen Verwendung Alternative Verfahren 1.Allgemeines2.Feststellung des Untersuchungsergebnisses3.Mikrobiologisch basierte Verfahren4.Kontrolle der Chargen5.Überprüfung vor der erstmaligen Verwendung Allgemeines Feststellung des Untersuchungsergebnisses Mikrobiologisch basierte Verfahren Kontrolle der Chargen Überprüfung vor der erstmaligen Verwendung
+1. nicht im Rhythmus von 24 Stunden oder eines Mehrfachen dieses Zeitraums, sind abweichend von Unterabschnitt I die Proben an mindestens der Hälfte aller Tage mit Rohmilchübernahmen in einem Kalendermonat zu untersuchen, oder
 
-D. Gehalt an somatischen Zellen I.Amtliche Verfahren 1.Fluoreszenzoptische Zählung somatischer Zellen in Rohmilch2.Mikroskopische Zählung somatischer Zellen in RohmilchII.Alternative Verfahren Amtliche Verfahren 1.Fluoreszenzoptische Zählung somatischer Zellen in Rohmilch2.Mikroskopische Zählung somatischer Zellen in Rohmilch Fluoreszenzoptische Zählung somatischer Zellen in Rohmilch Mikroskopische Zählung somatischer Zellen in Rohmilch Alternative Verfahren
+2. in Form der separaten Rohmilchübernahme eines Morgen- und Abendgemelks, sind abweichend von Unterabschnitt I mindestens je zwei Proben vom Morgen- und Abendgemelk zu untersuchen; werden mehr Proben untersucht, sind die Proben in gleicher Anzahl vom Morgen- und Abendgemelk zu nehmen.
 
-A. Fett-, Eiweiß- und Laktosegehalt sowie GefrierpunktI.Amtliche Verfahren 1.FettgehaltAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-9: Untersuchung von Lebensmitteln – Bestimmung des Fettgehaltes in Milch – Gravimetrisches Verfahren.2.EiweißgehaltAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-10/1: Untersuchung von Lebensmitteln – Bestimmung des Stickstoffgehaltes in Milch- und Milcherzeugnissen – Teil 1: Kjeldahl-Verfahren und Berechnung des Rohproteingehaltes.3.LaktosegehaltAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-17: Untersuchung von Lebensmitteln – Bestimmung des Lactose- und Galactosegehaltes von Milch und Milchprodukten – Enzymatisches Verfahren.4.GefrierpunktAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-29: Untersuchung von Lebensmitteln – Bestimmung des Gefrierpunktes von Milch – Thermistor-Kryoskop-Verfahren.5.Fett-, Eiweiß- und Laktosegehalt sowie GefrierpunktAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-78: Untersuchung von Lebensmitteln – Milch und flüssige Milcherzeugnisse – Leitfaden für die Anwendung der Mittel-Infrarot-Spektroskopie (nach DIN ISO 9622).II.Alternative VerfahrenKeine. Amtliche Verfahren 1.FettgehaltAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-9: Untersuchung von Lebensmitteln – Bestimmung des Fettgehaltes in Milch – Gravimetrisches Verfahren.2.EiweißgehaltAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-10/1: Untersuchung von Lebensmitteln – Bestimmung des Stickstoffgehaltes in Milch- und Milcherzeugnissen – Teil 1: Kjeldahl-Verfahren und Berechnung des Rohproteingehaltes.3.LaktosegehaltAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-17: Untersuchung von Lebensmitteln – Bestimmung des Lactose- und Galactosegehaltes von Milch und Milchprodukten – Enzymatisches Verfahren.4.GefrierpunktAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-29: Untersuchung von Lebensmitteln – Bestimmung des Gefrierpunktes von Milch – Thermistor-Kryoskop-Verfahren.5.Fett-, Eiweiß- und Laktosegehalt sowie GefrierpunktAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-78: Untersuchung von Lebensmitteln – Milch und flüssige Milcherzeugnisse – Leitfaden für die Anwendung der Mittel-Infrarot-Spektroskopie (nach DIN ISO 9622). Fettgehalt Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-9: Untersuchung von Lebensmitteln – Bestimmung des Fettgehaltes in Milch – Gravimetrisches Verfahren. Eiweißgehalt Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-10/1: Untersuchung von Lebensmitteln – Bestimmung des Stickstoffgehaltes in Milch- und Milcherzeugnissen – Teil 1: Kjeldahl-Verfahren und Berechnung des Rohproteingehaltes. Laktosegehalt Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-17: Untersuchung von Lebensmitteln – Bestimmung des Lactose- und Galactosegehaltes von Milch und Milchprodukten – Enzymatisches Verfahren. Gefrierpunkt Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-29: Untersuchung von Lebensmitteln – Bestimmung des Gefrierpunktes von Milch – Thermistor-Kryoskop-Verfahren. Fett-, Eiweiß- und Laktosegehalt sowie Gefrierpunkt Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-78: Untersuchung von Lebensmitteln – Milch und flüssige Milcherzeugnisse – Leitfaden für die Anwendung der Mittel-Infrarot-Spektroskopie (nach DIN ISO 9622). Alternative Verfahren Keine.
+III. Das Ergebnis der Güteuntersuchung jeder Probe ist in Hundertstelprozent anzugeben.
 
-B. GesamtkeimzahlI.Amtliche Verfahren 1.Koloniezählung bei 30 Grad Celsius mittels GussplattenverfahrenAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 00.00-88/1: Untersuchung von Lebensmitteln – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Koloniezählung bei 30 °C mittels Gussplattenverfahren.2.Durchflusszytometrische Zählung von MikroorganismenAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-7: Bestimmung der Gesamtkeimzahl in Rohmilch – Durchflusszytometrische Zählung von Mikroorganismen.II.Alternative VerfahrenKeine. Amtliche Verfahren 1.Koloniezählung bei 30 Grad Celsius mittels GussplattenverfahrenAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 00.00-88/1: Untersuchung von Lebensmitteln – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Koloniezählung bei 30 °C mittels Gussplattenverfahren.2.Durchflusszytometrische Zählung von MikroorganismenAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-7: Bestimmung der Gesamtkeimzahl in Rohmilch – Durchflusszytometrische Zählung von Mikroorganismen. Koloniezählung bei 30 Grad Celsius mittels Gussplattenverfahren Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 00.00-88/1: Untersuchung von Lebensmitteln – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Koloniezählung bei 30 °C mittels Gussplattenverfahren. Durchflusszytometrische Zählung von Mikroorganismen Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-7: Bestimmung der Gesamtkeimzahl in Rohmilch – Durchflusszytometrische Zählung von Mikroorganismen. Alternative Verfahren Keine.
+B. Eiweißgehalt
 
-C. HemmstoffeI.Allgemeine Anforderungen 1.Hemmstofftabelle 123HemmstoffgruppeUmfang des NachweisesHemmstoffe/Rückstandshöchstmenge in µg/kg1. Penicillinealle HemmstoffeBenzylpenicillin / 4Oxacillin / 30Cloxacillin / 30Amoxicillin / 4Ampicillin / 42. Cephalosporinemindestens zwei HemmstoffeCefalexin / 100Cefalonium / 20Cefapirin / 60Cefazolin / 50mindestens ein HemmstoffCefoperazon / 50Ceftiofur / 100Cefquinom / 203. Aminoglykosidemindestens ein HemmstoffStreptomycin / 200Dihydrostreptomycin / 200Gentamicin / 100Kanamycin / 150Neomycin / 15004. Makrolide und Lincosamidemindestens ein HemmstoffErythromycin / 40Tylosin / 50Lincomycin / 150Pirlimycin / 1005. Sulfonamidemindestens ein HemmstoffSulfadimidin / 100Sulfadoxin / 100*Sulfamethoxypyridazin / 100*6. Tetracyclinemindestens ein HemmstoffTetracyclin /100Chlortetracyclin / 100Oxytetracyclin / 1007. Chinolonemindestens ein HemmstoffEnrofloxacin / 100Ciprofloxacin / 100Marbofloxacin / 752.Hemmstoffnachweis und HemmstofftestsystemDer Hemmstoffnachweis wird mittels eines Hemmstofftestsystems geführt. Das Hemmstofftestsystem kann auf einem Untersuchungsverfahren oder mehreren Untersuchungsverfahren beruhen. Es muss bezüglich der Hemmstoffe, die in der Hemmstofftabelle angeführt sind, den in Nummer 1 Spalte 2 ausgewiesenen Nachweisumfang enthalten. Für diese Hemmstoffe muss das Hemmstofftestsystem mindestens die in Nummer 1 Spalte 3 angegebene Rückstandshöchstmenge nachweisen. Die Nachweisempfindlichkeit bezieht sich auf eine Wahrscheinlichkeit von mindestens 95 Prozent, dass der Hemmstoff in der Konzentration, die in der Spalte 3 für ihn festgelegt ist, nachgewiesen wird. Das Hemmstofftestsystem kann auch Hemmstoffe erfassen, die nicht in der Hemmstofftabelle genannt sind. Für solche Hemmstoffe legt die Hemmstofftabelle keine Rückstandshöchstmenge fest.3.Mindestanforderungen an AnalysemethodenJedes Hemmstofftestsystem muss die Mindestanforderungen für Analysenmethoden nach der Entscheidung 2002/657/EG der Kommission vom 12. August 2002 zur Umsetzung der Richtlinie 96/23/EG des Rates betreffend die Durchführung von Analysemethoden und die Auswertung von Ergebnissen (ABl. L 221 vom 17.8.2002, S. 8) oder vergleichbarer Normen (etwa DIN EN ISO 13969:2004-11: Milch und Milchprodukte – Anleitung für die vereinheitlichte Beschreibung mikrobiologischer Hemmstofftests) erfüllen.II.Amtliche Verfahren 1.Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside a)Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-5: Nachweis von Hemmstoffen in Sammelmilch – Agar-Diffusions-Verfahren (Brillantschwarz-Reduktionstest);b)Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-11: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus stearothermophilus (Brillantschwarz-Reduktionstest).2.Hemmstoffgruppe AminoglykosideAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-70: Suchverfahren auf das Vorhandensein von Streptomycin- und Dihydrostreptomycin-Rückständen in Milch; Screeningverfahren mit ELISA im Mikrotitersystem (ELISA).3.Hemmstoffgruppen Makrolide und Lincosamide, Sulfonamide, Tetracycline sowie ChinoloneAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-85: Bestimmung von Rückständen der Antibiotika-Gruppen – Macrolide, Lincosamide, Chinolone, Tetracycline, Sulfonamide und Trimethoprim in Milch – HPLC-MS/MS-Verfahren (HPLC).4.Hemmstoffgruppe TetracyclineAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-62: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus cereus (TTC-Reduktionstest).5.Überprüfung vor der erstmaligen VerwendungDie Untersuchungsstelle hat ein amtliches Verfahren vor der erstmaligen Verwendung dahingehend zu überprüfen, ob das amtliche Verfahren auch unter den Rahmenbedingungen der Untersuchungsstelle hinreichend funktioniert. Die Überprüfung ist zu dokumentieren.III.Alternative Verfahren 1.AllgemeinesFür den Nachweis der Hemmstoffe, die in Unterabschnitt II genannt sind, können neben den in Unterabschnitt II genannten Verfahren alle sonstigen Verfahren, die die Anforderungen des Unterabschnitts I erfüllen, verwendet werden. Für die Hemmstoffe, die nicht in Unterabschnitt II genannt sind, müssen Verfahren verwendet werden, die die Anforderungen des Unterabschnitts I erfüllen.2.Feststellung des UntersuchungsergebnissesDas Untersuchungsergebnis kann ohne Gerät visuell oder mit einem Gerät, das hierfür validiert wurde, festgestellt werden.3.Mikrobiologisch basierte VerfahrenBei mikrobiologisch basierten Verfahren können unterschiedliche Testkeime (etwa Geoacillus stearothermophilus, Bacillus cereus oder Escherichia coli) und unterschiedliche Indikatoren (etwa Brillantschwarz, Bromkresolpurpur oder Triphenyltetrazoliumchlorid) verwendet werden.4.Kontrolle der ChargenBezogen auf das jeweilige Hemmstofftestsystem dürfen nur solche Chargen verwendet werden, bei denen der Nachweis über die in Unterabschnitt I Nummer 2 Satz 3 geregelten Rückstandshöchstmengen gesondert bestätigt wird. Bei Bestätigung durch einen Positiv-Standard (etwa Benzylpenicillin 4 µg/kg für mikrobiologische Tests mit dem Testkeim Geobacillus stearothermophilus) ist zugleich ein geeigneter Negativ-Standard zu definieren.5.Überprüfung vor der erstmaligen VerwendungDie Untersuchungsstelle hat ein Hemmstofftestsystem vor der erstmaligen Verwendung dahingehend zu überprüfen, ob es den in diesem Unterabschnitt aufgestellten Anforderungen genügt. Insbesondere müssen der Untersuchungsstelle Unterlagen zur Überprüfung der Verfahren, die die Einhaltung der Nachweisempfindlichkeit dokumentieren, vorliegen. Die Überprüfung ist zu dokumentieren. Allgemeine Anforderungen 1.Hemmstofftabelle 123HemmstoffgruppeUmfang des NachweisesHemmstoffe/Rückstandshöchstmenge in µg/kg1. Penicillinealle HemmstoffeBenzylpenicillin / 4Oxacillin / 30Cloxacillin / 30Amoxicillin / 4Ampicillin / 42. Cephalosporinemindestens zwei HemmstoffeCefalexin / 100Cefalonium / 20Cefapirin / 60Cefazolin / 50mindestens ein HemmstoffCefoperazon / 50Ceftiofur / 100Cefquinom / 203. Aminoglykosidemindestens ein HemmstoffStreptomycin / 200Dihydrostreptomycin / 200Gentamicin / 100Kanamycin / 150Neomycin / 15004. Makrolide und Lincosamidemindestens ein HemmstoffErythromycin / 40Tylosin / 50Lincomycin / 150Pirlimycin / 1005. Sulfonamidemindestens ein HemmstoffSulfadimidin / 100Sulfadoxin / 100*Sulfamethoxypyridazin / 100*6. Tetracyclinemindestens ein HemmstoffTetracyclin /100Chlortetracyclin / 100Oxytetracyclin / 1007. Chinolonemindestens ein HemmstoffEnrofloxacin / 100Ciprofloxacin / 100Marbofloxacin / 752.Hemmstoffnachweis und HemmstofftestsystemDer Hemmstoffnachweis wird mittels eines Hemmstofftestsystems geführt. Das Hemmstofftestsystem kann auf einem Untersuchungsverfahren oder mehreren Untersuchungsverfahren beruhen. Es muss bezüglich der Hemmstoffe, die in der Hemmstofftabelle angeführt sind, den in Nummer 1 Spalte 2 ausgewiesenen Nachweisumfang enthalten. Für diese Hemmstoffe muss das Hemmstofftestsystem mindestens die in Nummer 1 Spalte 3 angegebene Rückstandshöchstmenge nachweisen. Die Nachweisempfindlichkeit bezieht sich auf eine Wahrscheinlichkeit von mindestens 95 Prozent, dass der Hemmstoff in der Konzentration, die in der Spalte 3 für ihn festgelegt ist, nachgewiesen wird. Das Hemmstofftestsystem kann auch Hemmstoffe erfassen, die nicht in der Hemmstofftabelle genannt sind. Für solche Hemmstoffe legt die Hemmstofftabelle keine Rückstandshöchstmenge fest.3.Mindestanforderungen an AnalysemethodenJedes Hemmstofftestsystem muss die Mindestanforderungen für Analysenmethoden nach der Entscheidung 2002/657/EG der Kommission vom 12. August 2002 zur Umsetzung der Richtlinie 96/23/EG des Rates betreffend die Durchführung von Analysemethoden und die Auswertung von Ergebnissen (ABl. L 221 vom 17.8.2002, S. 8) oder vergleichbarer Normen (etwa DIN EN ISO 13969:2004-11: Milch und Milchprodukte – Anleitung für die vereinheitlichte Beschreibung mikrobiologischer Hemmstofftests) erfüllen. Hemmstofftabelle 123HemmstoffgruppeUmfang des NachweisesHemmstoffe/Rückstandshöchstmenge in µg/kg1. Penicillinealle HemmstoffeBenzylpenicillin / 4Oxacillin / 30Cloxacillin / 30Amoxicillin / 4Ampicillin / 42. Cephalosporinemindestens zwei HemmstoffeCefalexin / 100Cefalonium / 20Cefapirin / 60Cefazolin / 50mindestens ein HemmstoffCefoperazon / 50Ceftiofur / 100Cefquinom / 203. Aminoglykosidemindestens ein HemmstoffStreptomycin / 200Dihydrostreptomycin / 200Gentamicin / 100Kanamycin / 150Neomycin / 15004. Makrolide und Lincosamidemindestens ein HemmstoffErythromycin / 40Tylosin / 50Lincomycin / 150Pirlimycin / 1005. Sulfonamidemindestens ein HemmstoffSulfadimidin / 100Sulfadoxin / 100*Sulfamethoxypyridazin / 100*6. Tetracyclinemindestens ein HemmstoffTetracyclin /100Chlortetracyclin / 100Oxytetracyclin / 1007. Chinolonemindestens ein HemmstoffEnrofloxacin / 100Ciprofloxacin / 100Marbofloxacin / 75 Hemmstoffnachweis und Hemmstofftestsystem Der Hemmstoffnachweis wird mittels eines Hemmstofftestsystems geführt. Das Hemmstofftestsystem kann auf einem Untersuchungsverfahren oder mehreren Untersuchungsverfahren beruhen. Es muss bezüglich der Hemmstoffe, die in der Hemmstofftabelle angeführt sind, den in Nummer 1 Spalte 2 ausgewiesenen Nachweisumfang enthalten. Für diese Hemmstoffe muss das Hemmstofftestsystem mindestens die in Nummer 1 Spalte 3 angegebene Rückstandshöchstmenge nachweisen. Die Nachweisempfindlichkeit bezieht sich auf eine Wahrscheinlichkeit von mindestens 95 Prozent, dass der Hemmstoff in der Konzentration, die in der Spalte 3 für ihn festgelegt ist, nachgewiesen wird. Das Hemmstofftestsystem kann auch Hemmstoffe erfassen, die nicht in der Hemmstofftabelle genannt sind. Für solche Hemmstoffe legt die Hemmstofftabelle keine Rückstandshöchstmenge fest. Mindestanforderungen an Analysemethoden Jedes Hemmstofftestsystem muss die Mindestanforderungen für Analysenmethoden nach der Entscheidung 2002/657/EG der Kommission vom 12. August 2002 zur Umsetzung der Richtlinie 96/23/EG des Rates betreffend die Durchführung von Analysemethoden und die Auswertung von Ergebnissen (ABl. L 221 vom 17.8.2002, S. 8) oder vergleichbarer Normen (etwa DIN EN ISO 13969:2004-11: Milch und Milchprodukte – Anleitung für die vereinheitlichte Beschreibung mikrobiologischer Hemmstofftests) erfüllen. Amtliche Verfahren 1.Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside a)Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-5: Nachweis von Hemmstoffen in Sammelmilch – Agar-Diffusions-Verfahren (Brillantschwarz-Reduktionstest);b)Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-11: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus stearothermophilus (Brillantschwarz-Reduktionstest).2.Hemmstoffgruppe AminoglykosideAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-70: Suchverfahren auf das Vorhandensein von Streptomycin- und Dihydrostreptomycin-Rückständen in Milch; Screeningverfahren mit ELISA im Mikrotitersystem (ELISA).3.Hemmstoffgruppen Makrolide und Lincosamide, Sulfonamide, Tetracycline sowie ChinoloneAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-85: Bestimmung von Rückständen der Antibiotika-Gruppen – Macrolide, Lincosamide, Chinolone, Tetracycline, Sulfonamide und Trimethoprim in Milch – HPLC-MS/MS-Verfahren (HPLC).4.Hemmstoffgruppe TetracyclineAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-62: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus cereus (TTC-Reduktionstest).5.Überprüfung vor der erstmaligen VerwendungDie Untersuchungsstelle hat ein amtliches Verfahren vor der erstmaligen Verwendung dahingehend zu überprüfen, ob das amtliche Verfahren auch unter den Rahmenbedingungen der Untersuchungsstelle hinreichend funktioniert. Die Überprüfung ist zu dokumentieren. Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside a)Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-5: Nachweis von Hemmstoffen in Sammelmilch – Agar-Diffusions-Verfahren (Brillantschwarz-Reduktionstest);b)Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-11: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus stearothermophilus (Brillantschwarz-Reduktionstest). Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-5: Nachweis von Hemmstoffen in Sammelmilch – Agar-Diffusions-Verfahren (Brillantschwarz-Reduktionstest); Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-11: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus stearothermophilus (Brillantschwarz-Reduktionstest). Hemmstoffgruppe Aminoglykoside Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-70: Suchverfahren auf das Vorhandensein von Streptomycin- und Dihydrostreptomycin-Rückständen in Milch; Screeningverfahren mit ELISA im Mikrotitersystem (ELISA). Hemmstoffgruppen Makrolide und Lincosamide, Sulfonamide, Tetracycline sowie Chinolone Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-85: Bestimmung von Rückständen der Antibiotika-Gruppen – Macrolide, Lincosamide, Chinolone, Tetracycline, Sulfonamide und Trimethoprim in Milch – HPLC-MS/MS-Verfahren (HPLC). Hemmstoffgruppe Tetracycline Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-62: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus cereus (TTC-Reduktionstest). Überprüfung vor der erstmaligen Verwendung Die Untersuchungsstelle hat ein amtliches Verfahren vor der erstmaligen Verwendung dahingehend zu überprüfen, ob das amtliche Verfahren auch unter den Rahmenbedingungen der Untersuchungsstelle hinreichend funktioniert. Die Überprüfung ist zu dokumentieren. Alternative Verfahren 1.AllgemeinesFür den Nachweis der Hemmstoffe, die in Unterabschnitt II genannt sind, können neben den in Unterabschnitt II genannten Verfahren alle sonstigen Verfahren, die die Anforderungen des Unterabschnitts I erfüllen, verwendet werden. Für die Hemmstoffe, die nicht in Unterabschnitt II genannt sind, müssen Verfahren verwendet werden, die die Anforderungen des Unterabschnitts I erfüllen.2.Feststellung des UntersuchungsergebnissesDas Untersuchungsergebnis kann ohne Gerät visuell oder mit einem Gerät, das hierfür validiert wurde, festgestellt werden.3.Mikrobiologisch basierte VerfahrenBei mikrobiologisch basierten Verfahren können unterschiedliche Testkeime (etwa Geoacillus stearothermophilus, Bacillus cereus oder Escherichia coli) und unterschiedliche Indikatoren (etwa Brillantschwarz, Bromkresolpurpur oder Triphenyltetrazoliumchlorid) verwendet werden.4.Kontrolle der ChargenBezogen auf das jeweilige Hemmstofftestsystem dürfen nur solche Chargen verwendet werden, bei denen der Nachweis über die in Unterabschnitt I Nummer 2 Satz 3 geregelten Rückstandshöchstmengen gesondert bestätigt wird. Bei Bestätigung durch einen Positiv-Standard (etwa Benzylpenicillin 4 µg/kg für mikrobiologische Tests mit dem Testkeim Geobacillus stearothermophilus) ist zugleich ein geeigneter Negativ-Standard zu definieren.5.Überprüfung vor der erstmaligen VerwendungDie Untersuchungsstelle hat ein Hemmstofftestsystem vor der erstmaligen Verwendung dahingehend zu überprüfen, ob es den in diesem Unterabschnitt aufgestellten Anforderungen genügt. Insbesondere müssen der Untersuchungsstelle Unterlagen zur Überprüfung der Verfahren, die die Einhaltung der Nachweisempfindlichkeit dokumentieren, vorliegen. Die Überprüfung ist zu dokumentieren. Allgemeines Für den Nachweis der Hemmstoffe, die in Unterabschnitt II genannt sind, können neben den in Unterabschnitt II genannten Verfahren alle sonstigen Verfahren, die die Anforderungen des Unterabschnitts I erfüllen, verwendet werden. Für die Hemmstoffe, die nicht in Unterabschnitt II genannt sind, müssen Verfahren verwendet werden, die die Anforderungen des Unterabschnitts I erfüllen. Feststellung des Untersuchungsergebnisses Das Untersuchungsergebnis kann ohne Gerät visuell oder mit einem Gerät, das hierfür validiert wurde, festgestellt werden. Mikrobiologisch basierte Verfahren Bei mikrobiologisch basierten Verfahren können unterschiedliche Testkeime (etwa Geoacillus stearothermophilus, Bacillus cereus oder Escherichia coli) und unterschiedliche Indikatoren (etwa Brillantschwarz, Bromkresolpurpur oder Triphenyltetrazoliumchlorid) verwendet werden. Kontrolle der Chargen Bezogen auf das jeweilige Hemmstofftestsystem dürfen nur solche Chargen verwendet werden, bei denen der Nachweis über die in Unterabschnitt I Nummer 2 Satz 3 geregelten Rückstandshöchstmengen gesondert bestätigt wird. Bei Bestätigung durch einen Positiv-Standard (etwa Benzylpenicillin 4 µg/kg für mikrobiologische Tests mit dem Testkeim Geobacillus stearothermophilus) ist zugleich ein geeigneter Negativ-Standard zu definieren. Überprüfung vor der erstmaligen Verwendung Die Untersuchungsstelle hat ein Hemmstofftestsystem vor der erstmaligen Verwendung dahingehend zu überprüfen, ob es den in diesem Unterabschnitt aufgestellten Anforderungen genügt. Insbesondere müssen der Untersuchungsstelle Unterlagen zur Überprüfung der Verfahren, die die Einhaltung der Nachweisempfindlichkeit dokumentieren, vorliegen. Die Überprüfung ist zu dokumentieren.
+I. Zur Feststellung des Eiweißgehaltes sind je Kalendermonat mindestens drei Proben nach Verfahren zu untersuchen, die in Anlage 3 Abschnitt A Unterabschnitt I Nummer 2 oder 5 festgelegt sind.
 
-D. Gehalt an somatischen ZellenI.Amtliche Verfahren 1.Fluoreszenzoptische Zählung somatischer Zellen in RohmilchAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-1: Untersuchung von Lebensmitteln – Zählung somatischer Zellen in Rohmilch (fluoreszenzoptische Zählung).2.Mikroskopische Zählung somatischer Zellen in RohmilchAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-3: Zählung somatischer Zellen in Rohmilch; Mikroskopische Zählung somatischer Zellen.II.Alternative VerfahrenKeine. Amtliche Verfahren 1.Fluoreszenzoptische Zählung somatischer Zellen in RohmilchAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-1: Untersuchung von Lebensmitteln – Zählung somatischer Zellen in Rohmilch (fluoreszenzoptische Zählung).2.Mikroskopische Zählung somatischer Zellen in RohmilchAmtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-3: Zählung somatischer Zellen in Rohmilch; Mikroskopische Zählung somatischer Zellen. Fluoreszenzoptische Zählung somatischer Zellen in Rohmilch Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-1: Untersuchung von Lebensmitteln – Zählung somatischer Zellen in Rohmilch (fluoreszenzoptische Zählung). Mikroskopische Zählung somatischer Zellen in Rohmilch Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-3: Zählung somatischer Zellen in Rohmilch; Mikroskopische Zählung somatischer Zellen. Alternative Verfahren Keine.
+II. Abschnitt A Unterabschnitt II und III gilt entsprechend.
+
+C. Gesamtkeimzahl
+
+Zur Feststellung der Gesamtkeimzahl sind je Kalendermonat mindestens zwei Proben nach Verfahren zu untersuchen, die in Anlage 3 Abschnitt B festgelegt sind.
+
+D. Hemmstoffe
+
+Zur Feststellung von Hemmstoffen sind mindestens zu untersuchen:
+
+1. je Kalendermonat hinsichtlich der Hemmstoffgruppen Penicilline, Cephalosporine, Aminoglykoside, Makrolide und Lincosamide, Sulfonamide sowie Tetracyline vier Proben nach Verfahren, die in Anlage 3 Abschnitt C Unterabschnitt II oder III festgelegt sind, und
+
+2. je Kalenderjahr hinsichtlich der Hemmstoffgruppe Chinolone zwei Proben nach Verfahren, die in Anlage 3 Abschnitt C Unterabschnitt II Nummer 3 und Unterabschnitt III festgelegt sind.
+
+E. Gehalt an somatischen Zellen
+
+Zur Feststellung der somatischen Zellzahl ist je Kalendermonat mindestens eine Probe nach Verfahren zu untersuchen, die in Anlage 3 Abschnitt D Unterabschnitt I festgelegt sind.
+
+F. Gefrierpunkt
+
+Zur Feststellung des Gefrierpunktes ist je Kalendermonat mindestens eine Probe nach Verfahren zu untersuchen, die in Anlage 3 Abschnitt A Unterabschnitt I Nummer 4 oder 5 festgelegt sind.
+
+G. Mittelwertbildung
+
+I. Der Mittelwert für den Fettgehalt und der Mittelwert für den Eiweißgehalt sind aus allen betreffenden Ergebnissen der Güteuntersuchungen eines Kalendermonats zu bilden. Hierbei ist mengengewichtet arithmetisch vorzugehen. Der gebildete Mittelwert ist in Hundertstelprozent anzugeben.
+
+II. Wird hinsichtlich des Fettgehaltes oder des Eiweißgehaltes die Mindestanzahl an Güteuntersuchungen in einem Kalendermonat unterschritten, ist statt des Ergebnisses dieser Güteuntersuchung der für den betreffenden Erzeuger gebildete Mittelwert des Vormonats heranzuziehen. Liegt der Mittelwert des Vormonats nicht vor, ist der letzte für den betreffenden Erzeuger vorliegende Mittelwert eines Kalendermonats zu verwenden, wobei dieser nicht älter als drei Kalendermonate sein darf. Liegt auch kein solcher Mittelwert vor, ist der Mittelwert zu verwenden, der sich für den Kalendermonat der Unterschreitung aus allen Güteuntersuchungen des betreffenden Gütemerkmals ergibt, die der Abnehmer in Bezug auf die Rohmilch sämtlicher Erzeuger, von denen er Rohmilch übernommen hat, hat vornehmen lassen. Fehlt mehr als eine Güteuntersuchung, sind für jedes fehlende Ergebnis die Sätze 1 bis 3 entsprechend anzuwenden. Wird ein Mittelwert auf der Grundlage der Sätze 1 bis 4 gebildet, ist ungewichtet arithmetisch vorzugehen.
+
+III. Der Mittelwert für die Gesamtkeimzahl ist aus allen betreffenden Ergebnissen der Güteuntersuchungen eines Kalendermonats und des Vormonats zu bilden. Der gebildete geometrische Mittelwert ist auf Tausend gerundet anzugeben.
+
+IV. Der Mittelwert des Gehaltes an somatischen Zellen ist aus allen betreffenden Ergebnissen der Güteuntersuchungen eines Kalendermonats und der beiden Vormonate zu bilden. Der gebildete geometrische Mittelwert ist auf Tausend gerundet anzugeben.
+
+V. Ein Mittelwert darf in folgenden Fällen nicht gebildet werden:
+
+1. hinsichtlich der Gesamtkeimzahl für einen Kalendermonat, wenn weniger als zwei Ergebnisse der Güteuntersuchung jeweils für diesen Kalendermonat oder den Vormonat vorliegen;
+
+2. hinsichtlich des Gehaltes an somatischen Zellen für einen Kalendermonat, wenn kein Ergebnis der Güteuntersuchung jeweils für diesen Kalendermonat oder für einen der beiden Vormonate vorliegt.
+
+H. Nichtverwertbarkeit von Proben und Untersuchungsergebnissen
+
+I. Wird durch die Untersuchungsstelle vor oder während der Untersuchung oder als Ergebnis der Untersuchung festgestellt, dass eine nicht verwertbare Probe vorliegt, bleibt die Probe unberücksichtigt.
+
+II. Eine Probe ist insbesondere nicht verwertbar, wenn
+
+1. auf Grund der Sensorik der Probe oder in sonstiger Weise feststeht, dass die Probenahme oder der Transport der Probe nicht ordnungsgemäß erfolgt ist, oder
+
+2. sich das Untersuchungsergebnis bezüglich Fettgehalt und Eiweißgehalt als erhebliche und nicht erklärbare Abweichung von den zeitlich unmittelbar davor und danach liegenden Untersuchungsergebnissen des Erzeugers darstellt.
+
+III. Die Nichtberücksichtigung einer Probe ist zu dokumentieren und im Rahmen der Dokumentation zu begründen.
+
+IV. Die Nichtberücksichtigung einer Probe ist dem Abnehmer unter Angabe des in Unterabschnitt III dokumentierten Grundes mitzuteilen. Führt die Nichtberücksichtigung voraussichtlich dazu, dass die Mindestanzahl an Proben unterschritten wird, hat die Mitteilung zeitlich so zu erfolgen, dass der Abnehmer in die Lage versetzt wird, vor Monatsende eine Ersatzprobe zur Verfügung zu stellen. Satz 2 gilt nicht, falls auf Grund des Monatsendes die Bereitstellung einer Ersatzprobe nicht mehr möglich ist.
+
+V. Im Falle des Unterabschnitts II Nummer 2 ist dem Abnehmer Gelegenheit zur Stellungnahme zu geben, damit er den erheblichen Unterschied zu den sonstigen Untersuchungsergebnissen aufklären kann. Wird der Unterschied aufgeklärt und ergibt sich daraus, dass eine verwertbare Probe vorliegt, ist das betreffende Untersuchungsergebnis zu berücksichtigen.
+
+VI. Möchte der Abnehmer entgegen § 23 Absatz 1 ein Untersuchungsergebnis nicht berücksichtigen, bedarf dies der Zustimmung der Untersuchungsstelle. Die Zustimmung darf nur erteilt werden, wenn der Abnehmer eine mit Gründen versehene Anfrage stellt und die Untersuchungsstelle entsprechend der Unterabschnitte I und II die betreffende Probe nachträglich als nicht berücksichtigungsfähig bewertet. Unterabschnitt III gilt entsprechend. Die Anfrage des Abnehmers sowie die Bewertung und die Antwort gegenüber dem Abnehmer sind von der Untersuchungsstelle zu dokumentieren.
+
+### Anlage 3 — (zu § 3 Absatz 1 Nummer 15 und 16, § 17, § 21 Absatz 1 und 2 Satz 1 und 4, § 25 Absatz 4 Satz 1, § 27 Absatz 1 Satz 2, § 29 Absatz 1 Satz 2 sowie Anlage 2) Untersuchungsverfahren zur Güteuntersuchung
+
+(Fundstelle: BGBl. I 2021, 62 - 65)
+
+Inhaltsverzeichnis
+
+A. Fett-, Eiweiß- und Laktosegehalt sowie Gefrierpunkt
+
+I. Amtliche Verfahren
+
+1. Fettgehalt
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-9: Untersuchung von Lebensmitteln – Bestimmung des Fettgehaltes in Milch – Gravimetrisches Verfahren.
+
+2. Eiweißgehalt
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-10/1: Untersuchung von Lebensmitteln – Bestimmung des Stickstoffgehaltes in Milch- und Milcherzeugnissen – Teil 1: Kjeldahl-Verfahren und Berechnung des Rohproteingehaltes.
+
+3. Laktosegehalt
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-17: Untersuchung von Lebensmitteln – Bestimmung des Lactose- und Galactosegehaltes von Milch und Milchprodukten – Enzymatisches Verfahren.
+
+4. Gefrierpunkt
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-29: Untersuchung von Lebensmitteln – Bestimmung des Gefrierpunktes von Milch – Thermistor-Kryoskop-Verfahren.
+
+5. Fett-, Eiweiß- und Laktosegehalt sowie Gefrierpunkt
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-78: Untersuchung von Lebensmitteln – Milch und flüssige Milcherzeugnisse – Leitfaden für die Anwendung der Mittel-Infrarot-Spektroskopie (nach DIN ISO 9622).
+
+II. Alternative Verfahren
+
+Keine.
+
+B. Gesamtkeimzahl
+
+I. Amtliche Verfahren
+
+1. Koloniezählung bei 30 Grad Celsius mittels Gussplattenverfahren
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 00.00-88/1: Untersuchung von Lebensmitteln – Horizontales Verfahren zur Zählung von Mikroorganismen – Teil 1: Koloniezählung bei 30 °C mittels Gussplattenverfahren.
+
+2. Durchflusszytometrische Zählung von Mikroorganismen
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-7: Bestimmung der Gesamtkeimzahl in Rohmilch – Durchflusszytometrische Zählung von Mikroorganismen.
+
+II. Alternative Verfahren
+
+Keine.
+
+C. Hemmstoffe
+
+I. Allgemeine Anforderungen
+
+1. Hemmstofftabelle
+
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Hemmstoffgruppe | Umfang des Nachweises | Hemmstoffe/Rückstandshöchstmenge in µg/kg |
+| 1. Penicilline | alle Hemmstoffe | Benzylpenicillin / 4 |
+| Oxacillin / 30 |  |  |
+| Cloxacillin / 30 |  |  |
+| Amoxicillin / 4 |  |  |
+| Ampicillin / 4 |  |  |
+| 2. Cephalosporine | mindestens zwei Hemmstoffe | Cefalexin / 100 |
+| Cefalonium / 20 |  |  |
+| Cefapirin / 60 |  |  |
+| Cefazolin / 50 |  |  |
+| mindestens ein Hemmstoff | Cefoperazon / 50 |  |
+| Ceftiofur / 100 |  |  |
+| Cefquinom / 20 |  |  |
+| 3. Aminoglykoside | mindestens ein Hemmstoff | Streptomycin / 200 |
+| Dihydrostreptomycin / 200 |  |  |
+| Gentamicin / 100 |  |  |
+| Kanamycin / 150 |  |  |
+| Neomycin / 1500 |  |  |
+| 4. Makrolide und Lincosamide | mindestens ein Hemmstoff | Erythromycin / 40 |
+| Tylosin / 50 |  |  |
+| Lincomycin / 150 |  |  |
+| Pirlimycin / 100 |  |  |
+| 5. Sulfonamide | mindestens ein Hemmstoff | Sulfadimidin / 100 |
+| Sulfadoxin / 100* |  |  |
+| Sulfamethoxypyridazin / 100* |  |  |
+| 6. Tetracycline | mindestens ein Hemmstoff | Tetracyclin /100 |
+| Chlortetracyclin / 100 |  |  |
+| Oxytetracyclin / 100 |  |  |
+| 7. Chinolone | mindestens ein Hemmstoff | Enrofloxacin / 100 |
+| Ciprofloxacin / 100 |  |  |
+| Marbofloxacin / 75 |  |  |
+
+2. Hemmstoffnachweis und Hemmstofftestsystem
+
+Der Hemmstoffnachweis wird mittels eines Hemmstofftestsystems geführt. Das Hemmstofftestsystem kann auf einem Untersuchungsverfahren oder mehreren Untersuchungsverfahren beruhen. Es muss bezüglich der Hemmstoffe, die in der Hemmstofftabelle angeführt sind, den in Nummer 1 Spalte 2 ausgewiesenen Nachweisumfang enthalten. Für diese Hemmstoffe muss das Hemmstofftestsystem mindestens die in Nummer 1 Spalte 3 angegebene Rückstandshöchstmenge nachweisen. Die Nachweisempfindlichkeit bezieht sich auf eine Wahrscheinlichkeit von mindestens 95 Prozent, dass der Hemmstoff in der Konzentration, die in der Spalte 3 für ihn festgelegt ist, nachgewiesen wird. Das Hemmstofftestsystem kann auch Hemmstoffe erfassen, die nicht in der Hemmstofftabelle genannt sind. Für solche Hemmstoffe legt die Hemmstofftabelle keine Rückstandshöchstmenge fest.
+
+3. Mindestanforderungen an Analysemethoden
+
+Jedes Hemmstofftestsystem muss die Mindestanforderungen für Analysenmethoden nach der Entscheidung 2002/657/EG der Kommission vom 12. August 2002 zur Umsetzung der Richtlinie 96/23/EG des Rates betreffend die Durchführung von Analysemethoden und die Auswertung von Ergebnissen (ABl. L 221 vom 17.8.2002, S. 8) oder vergleichbarer Normen (etwa DIN EN ISO 13969:2004-11: Milch und Milchprodukte – Anleitung für die vereinheitlichte Beschreibung mikrobiologischer Hemmstofftests) erfüllen.
+
+II. Amtliche Verfahren
+
+1. Hemmstoffgruppen Penicilline, Cephalosporine und Aminoglykoside
+
+a) Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-5: Nachweis von Hemmstoffen in Sammelmilch – Agar-Diffusions-Verfahren (Brillantschwarz-Reduktionstest);
+
+b) Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-11: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus stearothermophilus (Brillantschwarz-Reduktionstest).
+
+2. Hemmstoffgruppe Aminoglykoside
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-70: Suchverfahren auf das Vorhandensein von Streptomycin- und Dihydrostreptomycin-Rückständen in Milch; Screeningverfahren mit ELISA im Mikrotitersystem (ELISA).
+
+3. Hemmstoffgruppen Makrolide und Lincosamide, Sulfonamide, Tetracycline sowie Chinolone
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-85: Bestimmung von Rückständen der Antibiotika-Gruppen – Macrolide, Lincosamide, Chinolone, Tetracycline, Sulfonamide und Trimethoprim in Milch – HPLC-MS/MS-Verfahren (HPLC).
+
+4. Hemmstoffgruppe Tetracycline
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.00-62: Suchverfahren auf das Vorhandensein von Antiinfektiva in Milch – Agar-Diffusions-Verfahren mit Bacillus cereus (TTC-Reduktionstest).
+
+5. Überprüfung vor der erstmaligen Verwendung
+
+Die Untersuchungsstelle hat ein amtliches Verfahren vor der erstmaligen Verwendung dahingehend zu überprüfen, ob das amtliche Verfahren auch unter den Rahmenbedingungen der Untersuchungsstelle hinreichend funktioniert. Die Überprüfung ist zu dokumentieren.
+
+III. Alternative Verfahren
+
+1. Allgemeines
+
+Für den Nachweis der Hemmstoffe, die in Unterabschnitt II genannt sind, können neben den in Unterabschnitt II genannten Verfahren alle sonstigen Verfahren, die die Anforderungen des Unterabschnitts I erfüllen, verwendet werden. Für die Hemmstoffe, die nicht in Unterabschnitt II genannt sind, müssen Verfahren verwendet werden, die die Anforderungen des Unterabschnitts I erfüllen.
+
+2. Feststellung des Untersuchungsergebnisses
+
+Das Untersuchungsergebnis kann ohne Gerät visuell oder mit einem Gerät, das hierfür validiert wurde, festgestellt werden.
+
+3. Mikrobiologisch basierte Verfahren
+
+Bei mikrobiologisch basierten Verfahren können unterschiedliche Testkeime (etwa Geoacillus stearothermophilus, Bacillus cereus oder Escherichia coli) und unterschiedliche Indikatoren (etwa Brillantschwarz, Bromkresolpurpur oder Triphenyltetrazoliumchlorid) verwendet werden.
+
+4. Kontrolle der Chargen
+
+Bezogen auf das jeweilige Hemmstofftestsystem dürfen nur solche Chargen verwendet werden, bei denen der Nachweis über die in Unterabschnitt I Nummer 2 Satz 3 geregelten Rückstandshöchstmengen gesondert bestätigt wird. Bei Bestätigung durch einen Positiv-Standard (etwa Benzylpenicillin 4 µg/kg für mikrobiologische Tests mit dem Testkeim Geobacillus stearothermophilus) ist zugleich ein geeigneter Negativ-Standard zu definieren.
+
+5. Überprüfung vor der erstmaligen Verwendung
+
+Die Untersuchungsstelle hat ein Hemmstofftestsystem vor der erstmaligen Verwendung dahingehend zu überprüfen, ob es den in diesem Unterabschnitt aufgestellten Anforderungen genügt. Insbesondere müssen der Untersuchungsstelle Unterlagen zur Überprüfung der Verfahren, die die Einhaltung der Nachweisempfindlichkeit dokumentieren, vorliegen. Die Überprüfung ist zu dokumentieren.
+
+D. Gehalt an somatischen Zellen
+
+I. Amtliche Verfahren
+
+1. Fluoreszenzoptische Zählung somatischer Zellen in Rohmilch
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-1: Untersuchung von Lebensmitteln – Zählung somatischer Zellen in Rohmilch (fluoreszenzoptische Zählung).
+
+2. Mikroskopische Zählung somatischer Zellen in Rohmilch
+
+Amtliche Sammlung von Untersuchungsverfahren nach § 64 Absatz 1 des Lebensmittel- und Futtermittelgesetzbuches, Gliederungsnummer L 01.01-3: Zählung somatischer Zellen in Rohmilch; Mikroskopische Zählung somatischer Zellen.
+
+II. Alternative Verfahren
+
+Keine.
+
+Die Rückstände aller Hemmstoffe der Sulfonamidgruppe dürfen insgesamt 100 µg/kg nicht überschreiten.

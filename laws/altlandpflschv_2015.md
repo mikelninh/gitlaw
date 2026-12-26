@@ -50,6 +50,8 @@ Ein Pflanzenschutzmittel, das nach einer in der jeweiligen Zulassung festgelegte
 
 6. die genaue Lage und Bezeichnung der behandelten Fläche, die Gewässerart, der Wasserführungsgrad und die Expositionsklasse der an die Behandlungsflächen angrenzenden Gewässer
 
+angegeben sind.
+
 (2) Die Aufzeichnungen sind für die Dauer von zehn Jahren gerechnet ab dem Beginn des Jahres, das auf das Jahr des Entstehens der Aufzeichnung folgt, aufzubewahren. Die zuständige Behörde kann Einsicht in die Aufzeichnungen nehmen.
 
 (3) Der Leiter eines landwirtschaftlichen oder gärtnerischen Betriebs im Sinne des Absatzes 1 stellt sicher, dass zusätzlich zu den Vorschriften des § 9 Absatz 1, 2 und 4 des Pflanzenschutzgesetzes die Anwendung von in § 2 bezeichneten Pflanzenschutzmitteln nur durch Personen durchgeführt wird, die einmal jährlich an einer amtlichen oder amtlich anerkannten Fort- und Weiterbildungsmaßnahme für die Anwendung von Pflanzenschutzmitteln nach dieser Verordnung teilgenommen haben. Die Fort- und Weiterbildung muss insbesondere auch Aspekte des Gewässerschutzes beinhalten. Fort- und Weiterbildungen im Sinne der Altes Land Pflanzenschutzverordnung vom 25. April 2013 (BAnz AT 02.05.2013 V1) sind zu berücksichtigen.
@@ -84,13 +86,26 @@ Ein Pflanzenschutzmittel, das nach einer in der jeweiligen Zulassung festgelegte
 
 (1) Die zuständigen Behörden überwachen die Anwendung von Pflanzenschutzmitteln nach § 3 und die Einhaltung der Pflichten der §§ 4, 5 Absatz 3 und § 6 Absatz 1 bis 3. Die Berichte nach § 36 Absatz 6 des Pflanzenschutzgesetzes sind dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit zum 31. Dezember eines jeden Jahres vorzulegen. Die zuständigen Behörden berichten über den Umfang und die Ergebnisse der Erhebungen und durchgeführten Überprüfungen der Anwendung von Pflanzenschutzmitteln in den in Anlage 1 bezeichneten Gebieten, die Einhaltung der Aufzeichnungspflichten und Fortbildungspflichten nach § 4, und über weitere getroffene Risikominderungsmaßnahmen. Die zuständigen Behörden unterrichten das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit unverzüglich über Anhaltspunkte hinsichtlich möglicher, nicht vertretbarer Auswirkungen für den Naturhaushalt. Auf der Grundlage der Berichte der zuständigen Behörden erstellt das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit unter Beteiligung des Umweltbundesamts und von Vertretern des Obstanbaus und der Umwelt- und Naturschutzverbände bis zum 31. Dezember 2020 eine Übersicht über die bis zu dem genannten Zeitpunkt durchgeführten Maßnahmen im Sinne des § 6 sowie über die Entwicklung des Zustands der Gewässer.
 
+(2) Die zuständigen Behörden führen in den Gewässern in dem in Anlage 1 bezeichneten Gebiet Untersuchungen durch, um Daten zur Bewertung möglicher Auswirkungen der Anwendung von Pflanzenschutzmitteln auf aquatische Organismen zu erheben. Zu diesem Zweck errichten sie in Ergänzung zu den Messstellen im Sinne des § 10 Absatz 2 der Oberflächengewässerverordnung vom 20. Juni 2016 (BGBl. I S. 1373) in dem in Anlage 1 bezeichneten Gebiet eine angemessene Anzahl zusätzlicher Messstellen. Die Ergebnisse aller in Satz 1 genannten Messstellen in dem in Anlage 1 genannten Gebiet sind in jedem dritten Jahr, erstmals 2018 in die Berichte nach Absatz 1 einzubeziehen.
+
 > § 7 Abs. 2 Satz 2 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "MessstelIen" durch "Messstellen" ersetzt
 
 ### § 8 — Inkrafttreten
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu den §§ 1 und 5 Absatz 1)
+### Anlage 1 — (zu den §§ 1 und 5 Absatz 1) Obstanbaugebiet in gewässerreichen Niederungsgebieten Hamburgs und Niedersachsens
+
+(Fundstelle: BAnz AT 16.03.2015 V2)
+
+In Hamburg das Gebiet, das von folgenden Grenzen umschlossen ist:
+
+| 1. | im Westen: | die Landesgrenze zu Niedersachsen, |
+| --- | --- | --- |
+| 2. | im Süden: | die Moorwettern bis zur Francoper Straße, die Francoper Straße bis zum Beginn der Bebauung, im Bereich Neugraben/Hausbruch entlang der nördlichen Bebauungsgrenze, dann über die Bundesautobahn A7 entlang des Fürstenmoordamms bis zum Abzugsgraben Harburg, |
+| 3. | im Osten: | den Moorburger Hauptdeich bis zum Moorburger Elbdeich und |
+| 4. | im Norden: | den Moorburger Elbdeich bis zur Bundesautobahn A7, dann entlang der Bundesautobahn A7 Richtung Norden bis zur Alten Süderelbe und diese dann entlang bis zum Aue Hauptdeich, diesen dann entlang über Ostfrieslandstraße, Finkenwerder Norderdeich, Neßdeich, Am Rosengarten (einschließlich der östlich gelegenen Flächen „Rosengarten Außendeich“) Neuenfelder Hauptdeich und Cranzer Hauptdeich wieder bis zur Landesgrenze Niedersachsen, |
+| mit Ausnahme der Naturschutzgebiete Westerweiden und Finkenwerder Süderelbe sowie die Schutzzonen 1 und 2 des Wasserschutzgebiets Süderelbmarsch/Harburger Berge. |  |  |
 
 In Niedersachsen die Gebiete der
 
@@ -114,14 +129,90 @@ In Niedersachsen die Gebiete der
 
 10. Gemeinde Stelle.
 
-### Anlage 2 — (zu § 5 Absatz 1)
+### Anlage 2 — (zu § 5 Absatz 1) Muster für die Aufzeichnungen zu Anwendungen von Pflanzenschutzmitteln
 
-### Anlage 3 — (zu § 5 Absatz 1, § 6)
+(Fundstelle: BAnz AT 16.03.2015 V2)
+
+| Betriebsinhaber: Name, Anschrift |  |
+| --- | --- |
+| Parzelle/Flurstück/Grundstück |  |
+| Anwender |  |
+| Anwendungsdatum |  |
+| Pflanzenschutzmittel |  |
+| Aufwandmenge |  |
+| Anwendungsgebiet |  |
+| Gerätetyp und Düsentyp mit Eintragungsnummer im Verzeichnis verlustmindernder Geräte |  |
+| Geräteeinstellungen im Sinne des § 3 Absatz 1 Nummer 5 |  |
+| Gewässerart, Expositionsklasse und Wasserführungsgrad |  |
+
+### Anlage 3 — (zu § 5 Absatz 1, § 6) Berechnung des Risikofaktors und Einteilung in Expositionsklassen für Gewässer im Alten Land
+
+(Fundstelle: BAnz AT 16.03.2015 V2)
+
+Teil A
 
 Als Referenzwert wird der bundesweit geltende Abdrifteckwert für ein Pflanzenschutzmittel mit einer Anwendungsbestimmung, die bei Verwendung von 90 % abdriftmindernder Technik einen Abstand zu Gewässern von 20 m vorschreibt, gewählt (Bekanntmachung über die Abdrifteckwerte, die bei der Zulassung von Pflanzenschutzmitteln herangezogen werden vom 8. Mai 2000, BAnz. S. 9878). Der Referenzwert berechnet sich aus dem Tabellenwert für die einmalige Anwendung eines Pflanzenschutzmittels im Obstbau in späten Entwicklungsstadien bei einer Entfernung von 20 m multipliziert mit dem Faktor 0,1 (90 % Minderung) und hat auf zwei Nachkommastellen gerundet den Betrag 0,11.
 
 Der aktuell für das Gewässer anzuwendende Abdrifteckwert ergibt sich nach folgender Formel:
 
+y = 60,36 * (x-1,75) –1,2243 für x < 15
+
+y = 212,13 * (x-1,75) –1,7583 für x ≥ 15
+
+| mit | y: | anzuwendender Abdrifteckwert |
+| --- | --- | --- |
+|  | x: | Entfernung zwischen Böschungsoberkante und Mitte der ersten Baumreihe in m |
+|  | (bei Baumreihen rechtwinklig zum Gewässer zwischen Böschungsoberkante und Mitte erster Baum) |  |
+
 Der Risikofaktor ergibt sich als Quotient aus dem für das Gewässer aktuell anzuwendenden Abdrifteckwert und dem Referenzwert.
 
-### Anlage 4 — (zu § 5 Absatz 2, § 6)
+Folgende Risikofaktoren wurden für die Ermittlung der Expositionsklasse errechnet:
+
+| Abstand Böschungsoberkante – Mitte erste Baumreihe | Risikofaktor |
+| --- | --- |
+| 3,50 m (nur periodisch wasserführende Gewässer) | 277 |
+| 5,00 m | 130 |
+| 6,00 m | 93 |
+| 7,00 m | 72 |
+| 8,00 m | 58 |
+| 9,00 m | 49 |
+| 10,00 m | 41 |
+| 15,00 m | 21 |
+| 20,00 m | 12 |
+| 20,00 m mit 90 % abdriftmindernder Technik (Referenz) | 1 |
+
+Teil B
+
+Die Gewässer werden in eine der vier folgenden Expositionsklassen eingeordnet:
+
+| Expositionsklasse | Risikofaktor |
+| --- | --- |
+| 1 | 0 bis 1 |
+| 2 | > 1 bis 30 |
+| 3 | > 30 bis 65 |
+| 4 | > 65 |
+
+### Anlage 4 — (zu § 5 Absatz 2, § 6) Maßnahmen zur Verbesserung der Expositionsklasse eines Gewässers
+
+(Fundstelle: BAnz AT 16.03.2015 V2)
+
+Folgende Maßnahmen sind Maßnahmen im Sinne des § 5 Absatz 1
+
+| Maßnahme | Risikominderungsfaktor |  |
+| --- | --- | --- |
+| Regulierung der Gewässertiefe, so dass in der Zeit vom 15. März bis 15. November eines jeden Jahres während des ganzen Zeitraums eine Gewässertiefe von mindestens |  |  |
+| 0,6 Metern | 50 % Minderung |  |
+| 0,9 Metern | 70 % Minderung |  |
+| vorhanden ist. |  |  |
+| Anlage/Unterhaltung einer Hecke zwischen Gewässer und Anwendungsfläche mit einer Höhe von mindestens 4 Metern und einer Breite von mindestens 1 Meter | 50 % Minderung |  |
+| Anlage/Unterhaltung eines geschlossenen Überdachungssystems mit Seitenabschirmung | 80 % |  |
+| Die Anwendung findet auf einer Fläche in Leelage (Hauptwindrichtung +/– 30 Grad) zu einem angrenzenden Gewässer statt. | 50 % |  |
+| Produktion mit einem durch die Produktionsart bedingten verringerten Anwendungsumfang von Pflanzenschutzmitteln |  |  |
+| a) | Produktion nach den Vorgaben der Verordnung (EG) Nr. 834/2007 vom 28. Juni 2007 (ABl. L 189 vom 20.7.2007, S. 1) in der jeweils gültigen Fassung | 90 % Minderung |
+| Anwendung findet bei Steinobst bei folgender Kronenhöhe statt: |  |  |
+| mehr als 4 Meter | 50 % |  |
+| bis 4 Meter | 70 % Minderung |  |
+| Verwendung eines in der Liste nach § 3 Absatz 1 aufgeführten Tunnelspritzgeräts mit einer Verlustminderung |  |  |
+| von mindestens 90 % | 90 % Minderung |  |
+| von mindestens 95 % | 95 % Minderung |  |
+| Anlage/Unterhaltung eines Refugialgewässers mit einer Oberfläche, die der Oberfläche der an den Betrieb grenzenden Gewässer entspricht | 50 % |  |

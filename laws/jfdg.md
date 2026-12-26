@@ -18,11 +18,23 @@
 
 1. die Vollzeitschulpflicht erfüllt haben, aber das 27. Lebensjahr noch nicht vollendet haben,
 
-2. einen freiwilligen Dienst leisten ohne Erwerbsabsicht, außerhalb einer Berufsausbildung und vergleichbar a)einer Vollzeitbeschäftigung oderb)einer Teilzeitbeschäftigung von mehr als 20 Stunden pro Woche, einer Vollzeitbeschäftigung oder einer Teilzeitbeschäftigung von mehr als 20 Stunden pro Woche,
+2. einen freiwilligen Dienst leisten ohne Erwerbsabsicht, außerhalb einer Berufsausbildung und vergleichbar
+
+a) einer Vollzeitbeschäftigung oder
+
+b) einer Teilzeitbeschäftigung von mehr als 20 Stunden pro Woche,
 
 3. sich auf Grund einer Vereinbarung nach § 11 zur Leistung des freiwilligen Dienstes für eine Zeit von mindestens sechs Monaten und höchstens 24 Monaten verpflichtet haben und
 
-4. für den Dienst nur folgende Geld- und Sachleistungen erhalten dürfen: a)ein angemessenes Taschengeld,b)unentgeltliche Unterkunft, Verpflegung und Arbeitskleidung oder entsprechende Geldersatzleistungen sowiec)Mobilitätszuschläge oder entsprechende Sachleistungen. ein angemessenes Taschengeld, unentgeltliche Unterkunft, Verpflegung und Arbeitskleidung oder entsprechende Geldersatzleistungen sowie Mobilitätszuschläge oder entsprechende Sachleistungen.
+4. für den Dienst nur folgende Geld- und Sachleistungen erhalten dürfen:
+
+a) ein angemessenes Taschengeld,
+
+b) unentgeltliche Unterkunft, Verpflegung und Arbeitskleidung oder entsprechende Geldersatzleistungen sowie
+
+c) Mobilitätszuschläge oder entsprechende Sachleistungen.
+
+Angemessen ist ein monatliches Taschengeld, das 8 Prozent der in der allgemeinen Rentenversicherung monatlich geltenden Beitragsbemessungsgrenze nicht übersteigt. Bei einem freiwilligen Dienst vergleichbar einer Teilzeitbeschäftigung ist das Taschengeld zu kürzen.
 
 (2) Als Freiwillige gelten auch Personen, die durch einen nach § 10 zugelassenen Träger des Jugendfreiwilligendienstes darauf vorbereitet werden, einen Jugendfreiwilligendienst im Ausland zu leisten (Vorbereitungsdienst), für den Vorbereitungsdienst nur Leistungen erhalten, die dieses Gesetz vorsieht, und neben dem Vorbereitungsdienst keine Tätigkeit gegen Entgelt ausüben sowie die Voraussetzungen des Absatzes 1 Nummer 1 und 3 erfüllen.
 
@@ -60,6 +72,8 @@
 
 3. die Gesamtdauer der Bildungsmaßnahmen beträgt, bezogen auf eine zwölfmonatige Teilnahme am Jugendfreiwilligendienst im Ausland, mindestens fünf Wochen.
 
+Die pädagogische Begleitung soll in der Weise erfolgen, dass jeweils in der Bundesrepublik Deutschland vorbereitende Veranstaltungen von mindestens vierwöchiger Dauer und nachbereitende Veranstaltungen von mindestens einwöchiger Dauer stattfinden. Falls der Träger ein Zwischenseminar im Ausland sicherstellen kann, das regelmäßig bis zu zwei Wochen dauern kann, verkürzen sich die vorbereitenden Veranstaltungen entsprechend. Die Teilnahme an den Bildungsmaßnahmen gilt als Dienstzeit. Die Teilnahme ist Pflicht.
+
 (3) Der Dienst muss nach Maßgabe des § 11 Abs. 1 mit dem Träger vereinbart und gestaltet werden. § 11 Abs. 2 findet keine Anwendung. Die Höchstdauer der Entsendung beträgt 18 Monate. Für die Zahl zusätzlicher Seminartage gilt § 5 Absatz 2 Satz 3 und 4 entsprechend.
 
 ### § 7 — Kombinierter Jugendfreiwilligendienst
@@ -93,6 +107,8 @@ Der Jugendfreiwilligendienst nach den §§ 5, 6 und 7 kann ausnahmsweise bis zu 
 3. ausschließlich und unmittelbar steuerbegünstigten Zwecken im Sinne der §§ 51 bis 68 der Abgabenordnung dienen und
 
 4. ihren Sitz in der Bundesrepublik Deutschland haben.
+
+Über die Zulassung eines Trägers des freiwilligen sozialen Jahres im Ausland und über die Zulassung eines Trägers des freiwilligen ökologischen Jahres im Ausland entscheidet die zuständige Landesbehörde.
 
 (4) Die zuständige Landesbehörde hat die Zulassung von Trägern im Sinne dieses Gesetzes zu widerrufen, wenn eine der in Absatz 2 oder 3 genannten Voraussetzungen nicht mehr vorliegt. Die Zulassung kann auch aus anderen wichtigen Gründen widerrufen werden, insbesondere, wenn eine Auflage nicht erfüllt worden ist. Durch den Widerruf oder die Rücknahme der Zulassung werden die Rechte der Freiwilligen nach diesem Gesetz nicht berührt.
 

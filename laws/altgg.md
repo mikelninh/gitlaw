@@ -18,6 +18,8 @@
 
 3. Berufssoldaten, die nach § 46 Absatz 3 des Soldatengesetzes entlassen worden sind,
 
+wenn zum Zeitpunkt der Entlassung dringende dienstliche Gründe nicht entgegenstehen, nach § 8 Absatz 2 des Sechsten Buches Sozialgesetzbuch eine Nachversicherung vorzunehmen wäre und sie vor Beendigung des Dienstverhältnisses eine Erklärung gegenüber dem Dienstherrn abgegeben haben, anstelle der Nachversicherung in der gesetzlichen Rentenversicherung das Altersgeld in Anspruch nehmen zu wollen.
+
 (2) Das Altersgeld wird auf der Grundlage der altersgeldfähigen Dienstbezüge und der altersgeldfähigen Dienstzeit berechnet.
 
 (3) Hinterbliebene der in Absatz 1 genannten Altersgeldberechtigten haben Anspruch auf Hinterbliebenenaltersgeld.
@@ -38,21 +40,39 @@
 
 (1) Ein Anspruch auf Altersgeld und auf Hinterbliebenenaltersgeld besteht nur, wenn eine altersgeldfähige Dienstzeit nach § 6 Absatz 1 bis 4 von mindestens fünf Jahren, davon mindestens vier Jahre im Bundesdienst, abgeleistet worden ist. Die Dienstzeit wird nur berücksichtigt, sofern sie altersgeldfähig ist; § 6 Absatz 1 Satz 4 ist insoweit nicht anzuwenden. Nicht zu berücksichtigen sind für die Erfüllung der nach Satz 1 erforderlichen
 
-1. fünf Jahre Dienstzeit a)Zeiten einer Ausbildung oder eines Studiums,b)Zeiten in einem Beamtenverhältnis auf Widerruf, Zeiten einer Ausbildung oder eines Studiums, Zeiten in einem Beamtenverhältnis auf Widerruf,
+1. fünf Jahre Dienstzeit
 
-2. vier Jahre Dienstzeit im Bundesdienst a)Zeiten nach Nummer 1,b)Zeiten einer Abordnung zu einem Dienstherrn nach § 2 des Beamtenstatusgesetzes,c)Zeiten einer Beurlaubung ohne Dienstbezüge, wenn diese Zeiten nach beamtenversorgungsrechtlichen Bestimmungen nicht ruhegehaltfähig sind. Zeiten nach Nummer 1, Zeiten einer Abordnung zu einem Dienstherrn nach § 2 des Beamtenstatusgesetzes, Zeiten einer Beurlaubung ohne Dienstbezüge, wenn diese Zeiten nach beamtenversorgungsrechtlichen Bestimmungen nicht ruhegehaltfähig sind.
+a) Zeiten einer Ausbildung oder eines Studiums,
+
+b) Zeiten in einem Beamtenverhältnis auf Widerruf,
+
+2. vier Jahre Dienstzeit im Bundesdienst
+
+a) Zeiten nach Nummer 1,
+
+b) Zeiten einer Abordnung zu einem Dienstherrn nach § 2 des Beamtenstatusgesetzes,
+
+c) Zeiten einer Beurlaubung ohne Dienstbezüge, wenn diese Zeiten nach beamtenversorgungsrechtlichen Bestimmungen nicht ruhegehaltfähig sind.
+
+Bei Versetzung einer Beamtin oder eines Beamten von einem anderen Dienstherrn in den Dienst des Bundes beginnt die nach Satz 1 erforderliche Zeit von vier Jahren im Bundesdienst mit Wirksamwerden der Versetzung.
 
 (2) Der Anspruch auf Altersgeld entsteht mit Ablauf des Tages, an dem das Dienstverhältnis endet.
 
 (3) Der Anspruch auf Altersgeld ruht bis zum Ablauf des Monats, in dem der Altersgeldberechtigte die Regelaltersgrenze nach § 35 Satz 2 oder § 235 Absatz 2 des Sechsten Buches Sozialgesetzbuch erreicht. Abweichend hiervon endet das Ruhen des Anspruchs mit dem Ablauf des Monats, der dem Monat vorausgeht, in dem der Altersgeldberechtigte
 
-1. schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch ist und entweder a)das 62. Lebensjahr vollendet hat oderb)vor dem 1. Januar 1964 geboren ist und die nach § 236a Absatz 2 des Sechsten Buches Sozialgesetzbuch jeweils geltende Altersgrenze für die vorzeitige Inanspruchnahme der Altersrente für schwerbehinderte Menschen erreicht hat, das 62. Lebensjahr vollendet hat oder vor dem 1. Januar 1964 geboren ist und die nach § 236a Absatz 2 des Sechsten Buches Sozialgesetzbuch jeweils geltende Altersgrenze für die vorzeitige Inanspruchnahme der Altersrente für schwerbehinderte Menschen erreicht hat,
+1. schwerbehindert im Sinne des § 2 Absatz 2 des Neunten Buches Sozialgesetzbuch ist und entweder
+
+a) das 62. Lebensjahr vollendet hat oder
+
+b) vor dem 1. Januar 1964 geboren ist und die nach § 236a Absatz 2 des Sechsten Buches Sozialgesetzbuch jeweils geltende Altersgrenze für die vorzeitige Inanspruchnahme der Altersrente für schwerbehinderte Menschen erreicht hat,
 
 2. voll erwerbsgemindert nach § 43 Absatz 2 Satz 2 und 3 des Sechsten Buches Sozialgesetzbuch ist,
 
 3. teilweise erwerbsgemindert nach § 43 Absatz 1 Satz 2 des Sechsten Buches Sozialgesetzbuch ist oder
 
 4. vor dem 2. Januar 1961 geboren und berufsunfähig nach § 240 Absatz 2 des Sechsten Buches Sozialgesetzbuch ist.
+
+Die §§ 103 und 104 Absatz 1 Satz 1 und 2 des Sechsten Buches Sozialgesetzbuch gelten entsprechend.
 
 (4) Wenn die Feststellung, ob eine verminderte Erwerbsfähigkeit nach Absatz 3 Satz 2 Nummer 2 oder Nummer 3 oder eine Berufsunfähigkeit nach Absatz 3 Satz 2 Nummer 4 vorliegt, nicht durch den Träger der gesetzlichen Rentenversicherung getroffen wird, entscheidet hierüber ein Amtsarzt. § 102 Absatz 2 des Sechsten Buches Sozialgesetzbuch gilt entsprechend.
 
@@ -63,6 +83,8 @@
 2. der Richter nach § 46 des Deutschen Richtergesetzes in Verbindung mit § 46 oder § 57 des Bundesbeamtengesetzes erneut in ein Dienstverhältnis als Richter oder
 
 3. der Berufssoldat nach § 57 des Bundesbeamtengesetzes in Verbindung mit § 50 Absatz 2 des Soldatengesetzes oder nach § 51 Absatz 4 des Soldatengesetzes erneut in ein Dienstverhältnis als Berufssoldat
+
+berufen, entsteht ein Anspruch auf Altersgeld frühestens bei einer Entlassung nach Ablauf von fünf Jahren ab der erneuten Berufung.
 
 (6) Der Anspruch auf Altersgeld entfällt, sobald eine Nachversicherung durchgeführt worden ist.
 
@@ -83,6 +105,8 @@
 2. sonstige Dienstbezüge, die im Besoldungsrecht als ruhegehaltfähig bezeichnet sind,
 
 3. Leistungsbezüge nach § 33 Absatz 1 des Bundesbesoldungsgesetzes, soweit sie ruhegehaltfähig sind.
+
+Bei den Dienstbezügen nach Satz 1 Nummer 1 und 2 sind die Dienstbezüge maßgebend, die dem Altersgeldberechtigten zuletzt zugestanden haben; sie sind mit 0,9901 zu multiplizieren.
 
 (2) Bei Teilzeitbeschäftigung oder bei Beurlaubung ohne Dienstbezüge gelten als altersgeldfähige Dienstbezüge die dem letzten Amt entsprechenden vollen altersgeldfähigen Dienstbezüge; dies gilt auch bei eingeschränkter Verwendung wegen begrenzter Dienstfähigkeit nach § 45 des Bundesbeamtengesetzes.
 
@@ -113,6 +137,8 @@
 (3) Endet das Ruhen des Anspruchs auf Altersgeld nach § 3 Absatz 3 Satz 2 Nummer 3 oder Nummer 4, wird die Höhe des Altersgelds bis zum Erreichen der maßgeblichen Regelaltersgrenze mit 0,5 multipliziert.
 
 (4) Werden die Versorgungsbezüge nach § 70 des Beamtenversorgungsgesetzes allgemein erhöht oder vermindert, erhöhen oder vermindern sich die der Berechnung des Altersgelds zugrunde liegenden altersgeldfähigen Dienstbezüge nach § 5 Absatz 1 entsprechend. Einmalzahlungen bleiben unberücksichtigt.
+
+(5) Die Höhe des Altersgelds und des Hinterbliebenenaltersgelds darf nicht geringer sein als die Höhe des Rentenanspruchs, der sich ergeben hätte, wenn der Altersgeldberechtigte für die Zeit der versicherungsfreien Beschäftigung in der gesetzlichen Rentenversicherung nachversichert worden wäre. Die Vergleichsberechnung hat die Stelle vorzunehmen, die das Altersgeld oder das Hinterbliebenenaltersgeld auszahlt. Die erforderliche Auskunft holt sie sich beim zuständigen Rentenversicherungsträger der gesetzlichen Rentenversicherung ein.
 
 ### § 8 — Zuschläge für Kindererziehung und Pflege
 
@@ -208,6 +234,8 @@ Besteht neben einem Anspruch auf Altersgeld ein Anspruch auf Mindestruhegehalt g
 
 2. Anrechte nach dem Gesetz über den Versorgungsausgleich vom 3. April 2009 (BGBl. I S. 700)
 
+übertragen oder begründet worden, werden nach Wirksamkeit dieser Entscheidung das Altersgeld der ausgleichspflichtigen Person und das Witwen- und Waisenaltersgeld ihrer Hinterbliebenen nach Anwendung von Ruhens-, Kürzungs- und Anrechnungsvorschriften um den nach Absatz 2 oder Absatz 3 berechneten Betrag gekürzt. § 57 Absatz 1 Satz 3 des Beamtenversorgungsgesetzes gilt entsprechend.
+
 (2) Der Kürzungsbetrag für das Altersgeld und für das Hinterbliebenenaltersgeld berechnet sich in sinngemäßer Anwendung des § 57 Absatz 2 und 3 des Beamtenversorgungsgesetzes. An die Stelle des Eintritts in den Ruhestand tritt dabei der Zeitpunkt nach § 3 Absatz 3 Satz 1 oder Satz 2.
 
 (3) Die Kürzung des Altersgelds oder des Hinterbliebenenaltersgelds kann von den Berechtigten ganz oder teilweise durch Zahlung eines Kapitalbetrags an den Dienstherrn abgewendet werden. § 58 Absatz 2 bis 4 des Beamtenversorgungsgesetzes gilt entsprechend.
@@ -228,6 +256,12 @@ Besteht neben einem Anspruch auf Altersgeld ein Anspruch auf Mindestruhegehalt g
 
 1. bei Anspruch auf eine laufende Alterssicherungsleistung der Antrag abweichend von § 6a Absatz 4 Satz 2 des Beamtenversorgungsgesetzes bis zum Ablauf des zwölften Monats nach Beginn der Zahlung des Altersgelds nach § 10 Absatz 3 gestellt werden kann,
 
-2. bei Anspruch auf eine Alterssicherungsleistung in Form eines Kapitalbetrages (§ 6a Absatz 2 des Beamtenversorgungsgesetzes) a)ein Antrag nach § 6a Absatz 4 Satz 1 des Beamtenversorgungsgesetzes bis zum 31. Januar 2022 gestellt werden kann,b)der Kapitalbetrag in Höhe des auf die Dauer der Verwendung nach Entstehen des Anspruchs auf Altersgeld nach diesem Gesetz entfallenden Anteils unberücksichtigt bleibt undc)der Kapitalbetrag vom Beginn des auf die Beendigung der Verwendung folgenden Monats bis zum 30. Juni 2020 zu verzinsen ist. ein Antrag nach § 6a Absatz 4 Satz 1 des Beamtenversorgungsgesetzes bis zum 31. Januar 2022 gestellt werden kann, der Kapitalbetrag in Höhe des auf die Dauer der Verwendung nach Entstehen des Anspruchs auf Altersgeld nach diesem Gesetz entfallenden Anteils unberücksichtigt bleibt und der Kapitalbetrag vom Beginn des auf die Beendigung der Verwendung folgenden Monats bis zum 30. Juni 2020 zu verzinsen ist.
+2. bei Anspruch auf eine Alterssicherungsleistung in Form eines Kapitalbetrages (§ 6a Absatz 2 des Beamtenversorgungsgesetzes)
+
+a) ein Antrag nach § 6a Absatz 4 Satz 1 des Beamtenversorgungsgesetzes bis zum 31. Januar 2022 gestellt werden kann,
+
+b) der Kapitalbetrag in Höhe des auf die Dauer der Verwendung nach Entstehen des Anspruchs auf Altersgeld nach diesem Gesetz entfallenden Anteils unberücksichtigt bleibt und
+
+c) der Kapitalbetrag vom Beginn des auf die Beendigung der Verwendung folgenden Monats bis zum 30. Juni 2020 zu verzinsen ist.
 
 (2) Für am 1. Juli 2020 vorhandene Altersgeldempfänger sind vorbehaltlich von Satz 2 § 6 Absatz 2 und § 14 in der bis zum 30. Juni 2020 geltenden Fassung in Verbindung mit § 6 Absatz 3 Nummer 4, § 55 Absatz 1 Satz 8 und 9 und § 56 des Beamtenversorgungsgesetzes in der bis zum 30. Juni 2020 geltenden Fassung weiter anzuwenden. Altersgeldempfänger nach Satz 1, deren Ruhensbetrag mittels Höchstgrenzenberechnung nach § 56 Absatz 1 Satz 1 in Verbindung mit Absatz 2 des Beamtenversorgungsgesetzes ermittelt wird, können einmalig für die Zukunft beantragen, dass ihr Altersgeld in Höhe von 1,5246875 Prozent, sofern bei der Ermittlung des Altersgelds eine altersgeldfähige Dienstzeit von weniger als zwölf Jahren berücksichtigt wird, ansonsten 1,7040625 Prozent, der altersgeldfähigen Dienstbezüge für jedes Jahr einer Verwendung im öffentlichen Dienst einer zwischenstaatlichen oder überstaatlichen Einrichtung ruht. Dienstzeiten, die über volle Jahre hinausgehen, sind einzubeziehen; § 14 Absatz 1 Satz 2 und 3 des Beamtenversorgungsgesetzes gilt entsprechend. Die zuständige Behörde hat dem Altersgeldempfänger nach Satz 1 auf schriftlichen oder elektronischen Antrag eine Auskunft zur Höhe des Ruhensbetrages nach Satz 2 zum nach Satz 5 oder 6 maßgeblichen Zeitpunkt zu erteilen. Anträge, die bis zum 31. Juli 2021 gestellt werden, gelten als zum 1. Juli 2020 gestellt. Wird der Antrag später gestellt, tritt die Änderung mit Beginn des Antragsmonats ein. Vor dem Änderungszeitpunkt entstandene Ruhensbeträge bleiben unberührt. Die Sätze 1 bis 7 gelten entsprechend für künftige Hinterbliebene eines vor dem 1. Juli 2020 vorhandenen Altersgeldempfängers.

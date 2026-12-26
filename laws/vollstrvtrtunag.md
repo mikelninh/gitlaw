@@ -40,9 +40,7 @@ Für die Übermittlung eines Antrags auf Bewilligung des Armenrechts (Artikel 7 
 
 (weggefallen)
 
-## Erster Titel: Vollstreckbarerklärung von
-tunesischen gerichtlichen Entscheidungen und von anderen tunesischen
-Schuldtiteln
+## Erster Titel: Vollstreckbarerklärung von tunesischen gerichtlichen Entscheidungen und von anderen tunesischen Schuldtiteln
 
 ### § 5
 
@@ -70,12 +68,13 @@ Hängt die Vollstreckung der gerichtlichen Entscheidung oder des anderen Schuldt
 
 2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
 
+entstanden sind.
+
 ### § 8
 
 Aus den für vollstreckbar erklärten gerichtlichen Entscheidungen oder anderen Schuldtiteln findet die Zwangsvollstreckung statt, sofern die Entscheidung über die Vollstreckbarkeit rechtskräftig oder für vorläufig vollstreckbar erklärt ist.
 
-## Zweiter Titel: Aufhebung oder Änderung der
-Vollstreckbarerklärung
+## Zweiter Titel: Aufhebung oder Änderung der Vollstreckbarerklärung
 
 ### § 9
 
@@ -93,8 +92,7 @@ Vollstreckbarerklärung
 
 (3) Für die Geltendmachung der Ansprüche ist das Landgericht ausschließlich zuständig, das über die Vollstreckbarerklärung entschieden hat.
 
-## Dritter Titel: Besondere Vorschriften für
-deutsche gerichtliche Entscheidungen
+## Dritter Titel: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 11
 

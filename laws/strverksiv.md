@@ -94,9 +94,13 @@ Fahrten mit Personenkraftwagen und Krafträdern bedürfen der Erlaubnis, soweit 
 
 (2) Die höhere Verkehrsbehörde kann Betriebs- und Beförderungspflichten auferlegen
 
-1. für die Erweiterung oder Änderung von Verkehrsverbindungen den Unternehmern des Linienverkehrs mit Kraftfahrzeugen nach dem Personenbeförderungsgesetz
+1. für die Erweiterung oder Änderung von Verkehrsverbindungen
 
-2. für die Einrichtung und den Betrieb neuer Linien den in Nummer 1 genannten Unternehmern, den Unternehmern des Gelegenheitsverkehrs mit Kraftomnibussen sowie denjenigen, die Beförderungen nach § 1 Nr. 4 Buchstabe d der Verordnung über die Befreiung bestimmter Beförderungsfälle von den Vorschriften des Personenbeförderungsgesetzes vom 30. August 1962 (BGBl. I S. 601) mit Kraftomnibussen durchführen.
+den Unternehmern des Linienverkehrs mit Kraftfahrzeugen nach dem Personenbeförderungsgesetz
+
+2. für die Einrichtung und den Betrieb neuer Linien
+
+den in Nummer 1 genannten Unternehmern, den Unternehmern des Gelegenheitsverkehrs mit Kraftomnibussen sowie denjenigen, die Beförderungen nach § 1 Nr. 4 Buchstabe d der Verordnung über die Befreiung bestimmter Beförderungsfälle von den Vorschriften des Personenbeförderungsgesetzes vom 30. August 1962 (BGBl. I S. 601) mit Kraftomnibussen durchführen.
 
 (3) Die in den Absätzen 1 und 2 genannten Maßnahmen dürfen nur getroffen werden, wenn dies zur Sicherstellung des lebenswichtigen Verkehrs erforderlich ist. Die in Absatz 2 genannten Maßnahmen haben außerdem zur Voraussetzung, daß der Betrieb und die Beförderung mit den dem Unternehmer regelmäßig zur Verfügung stehenden Kraftomnibussen möglich ist.
 
@@ -114,7 +118,11 @@ Fahrten mit Personenkraftwagen und Krafträdern bedürfen der Erlaubnis, soweit 
 
 3. entgegen § 3 einen Personenkraftwagen oder ein Kraftrad ohne Erlaubnis führt,
 
-4. die Bescheinigung über die Erlaubnisa)entgegen § 5 Abs. 2 Satz 2 nicht vorschriftsmäßig anbringt, oder b)entgegen § 5 Abs. 2 Satz 3 nicht mitführt oder zuständigen Personen zur Prüfung nicht aushändigt, entgegen § 5 Abs. 2 Satz 2 nicht vorschriftsmäßig anbringt, oder entgegen § 5 Abs. 2 Satz 3 nicht mitführt oder zuständigen Personen zur Prüfung nicht aushändigt,
+4. die Bescheinigung über die Erlaubnis
+
+a) entgegen § 5 Abs. 2 Satz 2 nicht vorschriftsmäßig anbringt, oder
+
+b) entgegen § 5 Abs. 2 Satz 3 nicht mitführt oder zuständigen Personen zur Prüfung nicht aushändigt,
 
 5. einer mit der Erlaubnis nach § 5 Abs. 3 Satz 2 verbundenen vollziehbaren Auflage zuwiderhandelt,
 
@@ -127,6 +135,8 @@ Fahrten mit Personenkraftwagen und Krafträdern bedürfen der Erlaubnis, soweit 
 9. die Bescheinigung über die Erlaubnis nach § 7 Abs. 4 Satz 2 nicht entsprechend dem Inhalt der Erlaubnis ausstellt oder sie ausstellt, obwohl eine Erlaubnis der zuständigen Behörde nicht vorliegt,
 
 10. entgegen § 8 Abs. 1 den Betrieb weiterführt oder einer vollziehbaren Anordnung nach § 8 Abs. 2 über besondere Betriebs- oder Beförderungspflichten nicht nachkommt,
+
+begeht eine Zuwiderhandlung im Sinne des § 26 Nr. 1 des Verkehrssicherstellungsgesetzes, die nach dem Wirtschaftsstrafgesetz 1954 in der Fassung der Bekanntmachung vom 3. Juni 1975 (BGBl. I S. 1313), zuletzt geändert durch Artikel 62 Abs. 1 des Gesetzes vom 14. Dezember 1976 (BGBl. I S. 3341), geahndet wird.
 
 (2) Zuständige Verwaltungsbehörde im Sinne des § 29 Nr. 2 des Verkehrssicherstellungsgesetzes ist in den Fällen des Absatzes 1 Nr. 1 bis 5 die untere Straßenverkehrsbehörde, in den Fällen des Absatzes 1 Nr. 6 bis 9 die untere Verkehrsbehörde, in den Fällen des Absatzes 1 Nr. 10 die höhere Verkehrsbehörde.
 
@@ -142,6 +152,8 @@ Fahrten mit Personenkraftwagen und Krafträdern bedürfen der Erlaubnis, soweit 
 
 2. der höheren Verkehrsbehörden nach § 8 Abs. 1, 2 und 4 ganz oder teilweise von den unteren Verkehrsbehörden
 
+wahrgenommen werden.
+
 ### § 11 — Inkrafttreten
 
 (1) Diese Verordnung tritt am ersten Tage des auf die Verkündung folgenden Kalendermonats in Kraft.
@@ -150,4 +162,24 @@ Fahrten mit Personenkraftwagen und Krafträdern bedürfen der Erlaubnis, soweit 
 
 ### Anlage 1 — (zu § 5 Abs. 2)
 
+(Fundstelle: BGBl. I 1980, 1798)
+
+Erlaubnis für Fahrten mit Personenkraftwagen und Krafträdern
+
+Der (das) Personenkraftwagen - Kraftrad *), amtliches Kennzeichen: ....................................................... Halter: ........................... Wohnort: ................................. darf am/vom ........................... bis ............................... *) zu (einer) *) ...... Fahrt(en) *) von ................. nach ................. und zurück *) im Bereich ..................................................... verwendet werden. Auflagen: .................................................................... ..............................................................................
+
+.............., den .............. ...................................... (Ort) (Datum) (Unterschrift mit Dienststempel der unteren Straßenverkehrsbehörde) ------------- *) Nichtzutreffendes streichen
+
 ### Anlage 2 — (zu § 7 Abs. 2)
+
+(Fundstelle: BGBl. I 1980, 1799)
+
+Erlaubnis für Fahrten mit Nutzfahrzeugen
+
+Das Nutzfahrzeug amtliches Kennzeichen: ...................................................... Halter: ................................ Sitz: .............................. darf am/vom .............................. bis ........................... *) zu (einer) *) ....... Fahrt(en) *) von ............... nach ................. und zurück *) im Bereich .................................................... verwendet werden. Auflagen: ................................................................... ............................................................................. ............................................................................. Die Erlaubnis wurde fernmündlich durch ................................................................... erteilt. (erteilende Behörde und Namen des zuständigen Beamten)
+
+Nummer der Erlaubnis:
+
+---------------------
+
+................, den ............... .................................... (Ort) (Datum) (Unterschrift mit Dienststempel der unteren Verkehrsbehörde oder wenn fernmündlich erteilt, Unterschrift des Halters oder seines Beauftragten) -------------- *) Nichtzutreffendes streichen

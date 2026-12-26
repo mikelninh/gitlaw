@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Europäische Konferenz der Verwaltungen für Post und Fernmeldewesen (CEPT)
+
+Fundstelle: BGBl. I 1977, 1880)
+
+CONFERENCE EUROPEENNE DES ADMINISTRATIONS DES POSTES ET DES TELECOMMUNICATIONS CEPT [Abbildung: siehe amtliche Fassung]

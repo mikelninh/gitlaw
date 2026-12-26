@@ -11,6 +11,8 @@ Auf Grund des § 57 Absatz 2 in Verbindung mit Absatz 1 und 3, § 56 Absatz 1, �
 
 ### § 1 — Erklärung zum Naturschutzgebiet
 
+Das in § 2 näher bezeichnete Meeresgebiet im Bereich der deutschen ausschließlichen Wirtschaftszone und des Festlandsockels wird zum Naturschutzgebiet erklärt. Das Naturschutzgebiet erhält die Bezeichnung „Borkum Riffgrund“. Es ist Teil des zusammenhängenden europäischen ökologischen Netzes „Natura 2000“ und als Gebiet von gemeinschaftlicher Bedeutung nach der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7), die zuletzt durch die Richtlinie 2013/17/EU (ABl. L 158 vom 10.6.2013, S. 193) geändert worden ist, registriert.
+
 ### § 2 — Schutzgegenstand
 
 (1) Das Naturschutzgebiet „Borkum Riffgrund“ hat eine Fläche von 625 Quadratkilometern und liegt in der Nordsee nördlich der ostfriesischen Wattenmeerinseln Borkum und Juist. Es umfasst eine aus Reliktsedimenten hervorgegangene Sandbank, die als Fortsetzung der saaleeiszeitlichen oldenburgisch-ostfriesischen Grundmoräne anzusehen ist.
@@ -107,6 +109,8 @@ Auf Grund des § 57 Absatz 2 in Verbindung mit Absatz 1 und 3, § 56 Absatz 1, �
 
 4. zur Verlegung und zum Betrieb von unterseeischen Kabeln
 
+innerhalb des Naturschutzgebietes sind vor ihrer Zulassung oder Durchführung auf ihre Verträglichkeit mit dem Schutzzweck nach § 3 Absatz 3 bis 5 zu prüfen.
+
 (2) Projekte im Sinne des Absatzes 1 sind zulässig, wenn sie nach § 34 Absatz 2 des Bundesnaturschutzgesetzes nicht zu erheblichen Beeinträchtigungen der für den Schutzzweck nach § 3 Absatz 3 bis 5 maßgeblichen Bestandteile des Gebietes führen können oder die Anforderungen nach § 34 Absatz 3 bis 5 des Bundesnaturschutzgesetzes erfüllen.
 
 (3) Der Projektträger hat die zur Prüfung nach den Absätzen 1 und 2 erforderlichen Unterlagen vorzulegen.
@@ -120,6 +124,8 @@ Auf Grund des § 57 Absatz 2 in Verbindung mit Absatz 1 und 3, § 56 Absatz 1, �
 2. Bohrungen im Festlandsockel, die Verwendung von Sprengstoffen, den Einsatz von Luftpulsern oder die Zuführung von Schadstoffen in die Meeresumwelt vorsehen oder
 
 3. von unmittelbarer Bedeutung für die Erforschung und Ausbeutung der lebenden oder nicht lebenden Ressourcen sind,
+
+gelten die Absätze 1 bis 3 entsprechend.
 
 (6) Für Pläne, die bei behördlichen Entscheidungen zu beachten oder zu berücksichtigen sind, gelten die Absätze 1 bis 4 entsprechend. Bei der Aufstellung, Änderung, Ergänzung oder Aufhebung von Raumordnungsplänen nach § 17 Absatz 3 des Raumordnungsgesetzes vom 22. Dezember 2008 (BGBl. I S. 2986), das zuletzt durch Artikel 2 Absatz 15 des Gesetzes vom 20. Juli 2017 (BGBl. I S. 2808) geändert worden ist, erfolgt die Verträglichkeitsprüfung nach Maßgabe des § 7 Absatz 6 des Raumordnungsgesetzes.
 
@@ -161,6 +167,19 @@ Weitergehende Vorschriften bleiben von dieser Verordnung unberührt. Hierzu zäh
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage 1 — (zu § 2 Absatz 2)
+### Anlage 1 — (zu § 2 Absatz 2) Geographische Koordinaten des Naturschutzgebietes „Borkum Riffgrund“
 
-### Anlage 2 — (zu § 2 Absatz 5)
+(Fundstelle: BGBl. I 2017, 3399)
+
+| BRG1 | 53° 43' 28,2" N | 6° 20' 45,0" E |
+| --- | --- | --- |
+| BRG2 | 54° 01' 00,6" N | 6° 05' 45,5" E |
+| BRG3 | 54° 00' 59,0" N | 6° 21' 07,0" E |
+| BRG4 | 53° 54' 53,0" N | 6° 29' 24,0" E |
+| BRG5 | 53° 54' 53,0" N | 6° 40' 25,0" E |
+| BRG6 | 53° 51' 48,5" N | 6° 43' 55,0" E |
+| BRG1 | 53° 43' 28,2" N | 6° 20' 45,0" E |
+
+### Anlage 2 — (zu § 2 Absatz 5) Übersichtskarte des Naturschutzgebietes
+
+(Fundstelle: Anlageband zum BGBl. I Nr. 63 v. 27.9.2017)

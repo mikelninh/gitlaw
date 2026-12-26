@@ -43,6 +43,8 @@ Diese Verordnung ist anzuwenden auf Wohnungsunternehmen mit Spareinrichtung im S
 
 2. einem Abwicklungsrisiko unterliegen (Abwicklungsrisikopositionen).
 
+Die Adressrisikopositionen sind nach dem Verfahren zur Ermittlung des Gesamtanrechnungsbetrags für Adressrisiken nach den §§ 13 bis 15 zu berücksichtigen.
+
 (3) Adressenausfallrisiko ist
 
 1. das Risiko, dass eine natürliche oder juristische Person oder eine Personenhandelsgesellschaft, gegenüber der das Wohnungsunternehmen mit Spareinrichtung einen bedingten oder unbedingten Anspruch hat, nicht oder nicht fristgerecht leistet,
@@ -51,7 +53,11 @@ Diese Verordnung ist anzuwenden auf Wohnungsunternehmen mit Spareinrichtung im S
 
 3. das finanzielle Risiko des Wohnungsunternehmens mit Spareinrichtung in Bezug auf Beteiligungen.
 
+Die Wohnungsunternehmen mit Spareinrichtung stellen sicher, dass die für Zwecke dieser Verordnung gespeicherten personenbezogenen Daten spätestens nach Ablauf des vierten Kalenderjahres nach Beendigung und Abwicklung des Schuldverhältnisses mit dem Schuldner des Wohnungsunternehmens mit Spareinrichtung oder nach dem Scheitern der Begründung des Schuldverhältnisses vollständig gelöscht oder anonymisiert werden.
+
 (4) Abwicklungsrisiko ist das Risiko einer Wertveränderung des Geschäftsgegenstands, das für ein nach Ablauf des Erfüllungszeitpunktes beiderseitig nicht erfülltes Geschäft besteht.
+
+(5) Fremdwährungsrisikopositionen sind Ansprüche oder Verpflichtungen einschließlich Beteiligungen in fremder Währung und in Gold sowie Kassenbestände in fremder Währung und Bestände in Gold. Aus den Fremdwährungsrisikopositionen ist nach den §§ 62 bis 64 die Währungsgesamtposition zu bilden und hierfür der Anrechnungsbetrag zu ermitteln. Gold- und Sortenbestände im Gesamtwert von bis zu 128 000 Euro müssen nicht in die Währungsgesamtposition einbezogen werden. Wird die Grenze nach Satz 3 überschritten, sind die Gold- und Sortenbestände in voller Höhe in die Währungsgesamtposition einzubeziehen.
 
 (6) Fremdwährungsrisikopositionen, die nach § 51a Absatz 6 Satz 2 Nummer 2 des Kreditwesengesetzes vom haftenden Eigenkapital abgezogen oder die in vollem Umfang mit haftendem Eigenkapital unterlegt werden, sowie Beteiligungen einschließlich Anteilen an verbundenen Unternehmen in fremder Währung, die zu Anschaffungskursen bewertet werden (strukturelle Währungspositionen), dürfen auf Antrag des Wohnungsunternehmens mit Spareinrichtung mit Zustimmung der Bundesanstalt bei der Ermittlung der Währungsgesamtposition nach Absatz 5 Satz 2 außer Ansatz bleiben. Die Zustimmung gilt als erteilt, wenn das Wohnungsunternehmen mit Spareinrichtung mit seinem Antrag nach Satz 1 die jeweiligen Posten der Bundesanstalt mitteilt und diese nicht innerhalb von drei Monaten widerspricht. Änderungen der nicht zu berücksichtigenden Posten sind der Bundesanstalt mitzuteilen. Die Höhe der nicht in Ansatz gebrachten Posten ist auf der Meldung nach § 5 Absatz 1 zu vermerken.
 
@@ -62,6 +68,8 @@ Diese Verordnung ist anzuwenden auf Wohnungsunternehmen mit Spareinrichtung im S
 1. für die eine Vertragspartei einen finanziellen Vermögenswert und für die andere Vertragspartei eine finanzielle Verbindlichkeit schaffen und
 
 2. nicht nach den Absätzen 2 bis 7 zu erfassen sind.
+
+Der Anrechnungsbetrag für andere Marktrisikopositionen ist nach § 67 zu ermitteln.
 
 (9) Zwei oder mehr natürliche Personen, juristische Personen oder Personenhandelsgesellschaften sind in der Regel eine Schuldnergesamtheit, wenn sie untereinander unter Berücksichtigung ihrer rechtlichen und tatsächlichen Verhältnisse so verbunden sind, dass die Zahlungsschwierigkeiten einer der Personen oder Personenhandelsgesellschaften zu Schwierigkeiten bei den anderen führen würden, Zahlungsverpflichtungen aus Kreditgewährung gegenüber dem Wohnungsunternehmen mit Spareinrichtung vollständig zu erfüllen. Kann eine der Personen oder Personenhandelsgesellschaften nach Satz 1 unmittelbar oder mittelbar beherrschenden Einfluss auf eine oder mehrere andere Personen oder Personenhandelsgesellschaften ausüben, darf das Wohnungsunternehmen mit Spareinrichtung nur in begründeten Fällen von der Bildung einer Schuldnergesamtheit nach Satz 1 absehen.
 
@@ -94,6 +102,8 @@ Wohnungsunternehmen mit Spareinrichtung müssen die Nichteinhaltung der Eigenkap
 3. außerbilanziellen Adressenausfallrisikopositionen nach § 10 sowie
 
 4. Vorleistungsrisikopositionen nach § 11;
+
+das gilt auch, wenn sie nach Absatz 3 als effektiv verbrieft gelten.
 
 (2) Aus einem Geschäft können mehrere Adressenausfallrisikopositionen entstehen. Wertpapiere oder Waren, die im Rahmen von Pensionsgeschäften übertragen oder im Rahmen von Darlehensgeschäften verliehen worden sind, sind unabhängig von deren Bilanzierung dem Pensions- oder Darlehensgeber zuzurechnen. Für eine Credit Linked Note, bei der das Wohnungsunternehmen mit Spareinrichtung Sicherungsgeber ist, sind sowohl die Adressenausfallrisikoposition gegenüber dem Emittenten der Credit Linked Note als auch die Adressenausfallrisikoposition in Bezug auf das Referenzaktivum oder das Referenzportfolio zu berücksichtigen.
 
@@ -135,7 +145,11 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 
 (1) Eine Vorleistungsrisikoposition ist jeder Anspruch aus einem Geschäft, bei dem
 
-1. ein Wohnungsunternehmen mit Spareinrichtung a)die Lieferung bezahlter Wertpapiere, Fremdwährungen oder Waren noch nicht erhalten hat, oderb)die Zahlung gelieferter Wertpapiere, Fremdwährungen oder Waren noch nicht erhalten hat, die Lieferung bezahlter Wertpapiere, Fremdwährungen oder Waren noch nicht erhalten hat, oder die Zahlung gelieferter Wertpapiere, Fremdwährungen oder Waren noch nicht erhalten hat,
+1. ein Wohnungsunternehmen mit Spareinrichtung
+
+a) die Lieferung bezahlter Wertpapiere, Fremdwährungen oder Waren noch nicht erhalten hat, oder
+
+b) die Zahlung gelieferter Wertpapiere, Fremdwährungen oder Waren noch nicht erhalten hat,
 
 2. seit Zahlung oder Lieferung durch das Wohnungsunternehmen mit Spareinrichtung mehr als ein Geschäftstag vergangen ist, wenn es sich um ein grenzüberschreitendes Geschäft handelt.
 
@@ -217,6 +231,8 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 
 14. überfällige Positionen.
 
+Außerbilanzielle Adressenausfallrisikopositionen sind der KSA-Forderungsklasse ihres Geschäftsgegenstands und nicht derjenigen der Vertragspartei zuzuordnen.
+
 (2) Der KSA-Forderungsklasse Zentralregierungen ist eine KSA-Position zuzuordnen, deren Erfüllung geschuldet wird von
 
 1. der Bundesrepublik Deutschland, der Deutschen Bundesbank oder einem rechtlich unselbständigen Sondervermögen der Bundesrepublik Deutschland,
@@ -289,11 +305,15 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 
 2. dem Inhaber des Anteils das Recht einräumt, zumindest zu bestimmten Zeitpunkten den in Nummer 1 genannten Anspruch durch Rückgabe seines Anteils fällig zu stellen und aus dem Investmentvermögen befriedigt zu bekommen, ohne dass dies die Fälligstellung der entsprechenden Ansprüche anderer Inhaber von Anteilen an diesem Investmentvermögen auslöst.
 
+Wenn die Möglichkeit nach Satz 2 Nummer 2, den Anspruch nach Satz 2 Nummer 1 fällig zu stellen, nur soweit besteht, wie der danach noch verbleibende Wert des Investmentvermögens einen bestimmten Betrag nicht unterschreitet, und für den Inhaber des Anteils auch keine Möglichkeit besteht, bei Unterschreitung dieses Betrags eine zeitnahe Auflösung des Investmentvermögens durch anteilige Ausschüttung an die Inhaber der Anteile zu bewirken, gilt der Anteil in Höhe dieses Betrags, höchstens aber in Höhe des insgesamt investierten Betrags, nicht als Investmentanteil, sondern als nachrangiger Residualanspruch auf das Investmentvermögen.
+
 (12) Der KSA-Forderungsklasse Beteiligungen ist eine KSA-Position zuzuordnen, die
 
 1. keine durch einen Zahlungsanspruch gebildete Adressenausfallrisikoposition ist und einen nachrangigen Residualanspruch auf das Vermögen oder das Einkommen eines Emittenten verkörpert, oder
 
 2. eine durch einen Zahlungsanspruch gebildete Adressenausfallrisikoposition ist, die aufgrund ihrer rechtlichen Gestaltung oder aufgrund tatsächlicher Umstände zu einer vergleichbaren ökonomischen Substanz wie eine Risikoposition nach Nummer 1 führt.
+
+Ein Wohnungsunternehmen mit Spareinrichtung darf Beteiligungen an Anbietern von Nebendienstleistungen abweichend von Satz 1 der KSA-Forderungsklasse sonstige Positionen zuordnen.
 
 (13) Der KSA-Forderungsklasse Verbriefungen ist jede Verbriefungsposition nach § 47 Absatz 1 und 3 zuzuordnen.
 
@@ -309,7 +329,11 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 
 5. Kreditderivate, bei denen das Wohnungsunternehmen mit Spareinrichtung Sicherungsgeber ist und die in Anspruch genommen werden können, sobald für einen Korb zum n-ten Mal ein Kreditereignis eingetreten ist und dies den Vertrag beendet, wenn sämtliche der im Korb enthaltenen Adressen als Adressenausfallrisikopositionen des Wohnungsunternehmens mit Spareinrichtung KSA-Positionen wären,
 
-6. die Restwerte von Leasinggegenständen, die bei der Vertragsgestaltung für das Ende der Laufzeit des Leasingvertrags unterstellt worden sind, wenn a)für den Restwert kein Betrag festgelegt ist, zu dessen Zahlung der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, oderb)der Restwert nicht durch eine Kaufoption abgedeckt wird, die dem Leasingnehmer einen Anreiz zur Ausübung bietet, für den Restwert kein Betrag festgelegt ist, zu dessen Zahlung der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, oder der Restwert nicht durch eine Kaufoption abgedeckt wird, die dem Leasingnehmer einen Anreiz zur Ausübung bietet,
+6. die Restwerte von Leasinggegenständen, die bei der Vertragsgestaltung für das Ende der Laufzeit des Leasingvertrags unterstellt worden sind, wenn
+
+a) für den Restwert kein Betrag festgelegt ist, zu dessen Zahlung der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, oder
+
+b) der Restwert nicht durch eine Kaufoption abgedeckt wird, die dem Leasingnehmer einen Anreiz zur Ausübung bietet,
 
 7. Beteiligungen an Anbietern von Nebendienstleistungen, die vom Wohnungsunternehmen mit Spareinrichtung nicht der KSA-Forderungsklasse Beteiligungen zugeordnet werden, und
 
@@ -331,6 +355,8 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 
 2. einer Zentralregierung oder einer Zentralnotenbank eines anderen Staates des Europäischen Wirtschaftsraums
 
+geschuldet und ist sie in der Landeswährung des Staates geschuldet und refinanziert, darf ein KSA-Risikogewicht von 0 Prozent verwendet werden.
+
 (4) Wird die Erfüllung der KSA-Position von der Europäischen Zentralbank geschuldet, beträgt das KSA-Risikogewicht 0 Prozent.
 
 (5) Wird die Erfüllung der KSA-Position von einer Zentralregierung eines Drittstaates geschuldet, dessen Aufsichtssystem dem des Kreditwesengesetzes materiell gleichwertig ist, und ist sie in der Landeswährung dieses Drittstaates geschuldet und refinanziert, darf das Risikogewicht übernommen werden, das in diesem Drittstaat für die betreffende Position zur Anwendung kommt.
@@ -344,6 +370,8 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 1. einem Land, einem rechtlich unselbständigen Sondervermögen eines Landes, einer inländischen Gemeinde, einem inländischen Gemeindeverband oder
 
 2. einer Regionalregierung oder örtlichen Gebietskörperschaft in einem anderen Staat des Europäischen Wirtschaftsraums, für die aufgrund von Steuererhebungsrechten und der Existenz spezifischer institutioneller Vorkehrungen zur Reduzierung des Ausfallrisikos kein Risikounterschied zu Risikopositionen gegenüber der Zentralregierung dieses Staates besteht, geschuldet,
+
+erhält sie das KSA-Risikogewicht der Zentralregierung nach § 17, zu deren Hoheitsgebiet der Schuldner der Position gehört.
 
 (3) Wird ihre Erfüllung von einer Regionalregierung oder örtlichen Gebietskörperschaft in einem Drittstaat geschuldet, dessen Aufsichtssystem dem des Kreditwesengesetzes materiell gleichwertig ist, und wird die KSA-Position in diesem Drittstaat wie eine Forderung gegenüber der Zentralregierung behandelt, darf für sie das Risikogewicht übernommen werden, das in diesem Drittstaat zur Anwendung kommt.
 
@@ -361,11 +389,15 @@ Derivative Adressenausfallrisikopositionen sind Derivate nach § 19 Absatz 1a de
 
 2. von einem inländischen Unternehmen ohne Erwerbscharakter, das im vollen Besitz einer oder mehrerer der in Nummer 1 genannten Gebietskörperschaften steht,
 
+erfolgt die Risikogewichtung nach den Regeln für Institute nach § 22 mit Ausnahme von § 22 Absatz 5.
+
 (4) Handelt es sich um eine KSA-Position,
 
 1. deren Erfüllung von einer Einrichtung des öffentlichen Bereichs mit Sitz in einem Staat des Europäischen Wirtschaftsraums oder mit Sitz in einem Drittstaat, dessen Aufsichtssystem dem des Kreditwesengesetzes materiell gleichwertig ist, geschuldet wird und
 
 2. die in diesem Staat wie eine Position gegenüber Instituten oder der Zentralregierung dieses Staates behandelt wird,
+
+darf das Risikogewicht übernommen werden, das in diesem Staat zur Anwendung kommt.
 
 ### § 20 — KSA-Risikogewicht für multilaterale Entwicklungsbanken
 
@@ -415,11 +447,21 @@ Das KSA-Risikogewicht für eine KSA-Position der KSA-Forderungsklasse Mengengesc
 
 2. einer fiktiven Zusammensetzung des Investmentvermögens, wenn die tatsächliche Zusammensetzung des Investmentvermögens dem Wohnungsunternehmen mit Spareinrichtung nicht bekannt ist.
 
+Für die fiktive Zusammensetzung des Investmentvermögens ist zu unterstellen, dass das Investmentvermögen jeweils bis zu der im Verkaufsprospekt des Investmentvermögens oder einem gleichwertigen Dokument vorgegebenen Obergrenze in absteigender Reihenfolge in diejenigen Vermögensgegenstände mit dem jeweils höchsten KSA-Risikogewicht investiert, bis der maximale Investitionsgrad erreicht ist.
+
 (3) Voraussetzungen für die Anwendung der in Absatz 2 genannten Verfahren ist, dass
 
-1. die Investmentanteile von einem Unternehmen ausgegeben werden, das a)in einem Staat des Europäischen Wirtschaftsraums beaufsichtigt wird oderb)in einem Drittstaat einem Aufsichtssystem unterliegt, für das die Bundesanstalt oder die zuständige Aufsichtsbehörde eines anderen Staates des Europäischen Wirtschaftsraums bestätigt, dass dieses einer Aufsicht nach dem Recht der Europäischen Union gleichwertig ist und dass die Zusammenarbeit zwischen der Bundesanstalt und der zuständigen Aufsichtsbehörde dieses Drittstaates hinreichend gesichert ist, in einem Staat des Europäischen Wirtschaftsraums beaufsichtigt wird oder in einem Drittstaat einem Aufsichtssystem unterliegt, für das die Bundesanstalt oder die zuständige Aufsichtsbehörde eines anderen Staates des Europäischen Wirtschaftsraums bestätigt, dass dieses einer Aufsicht nach dem Recht der Europäischen Union gleichwertig ist und dass die Zusammenarbeit zwischen der Bundesanstalt und der zuständigen Aufsichtsbehörde dieses Drittstaates hinreichend gesichert ist,
+1. die Investmentanteile von einem Unternehmen ausgegeben werden, das
 
-2. der Verkaufsprospekt für die Investmentanteile oder ein gleichwertiges Dokument a)alle Kategorien von Vermögensgegenständen enthält, in die das Investmentvermögen investiert werden darf, undb)gegebenenfalls die relativen Obergrenzen und die Methodik zur Bestimmung von Obergrenzen für die Investition in bestimmte Kategorien von Vermögensgegenständen enthält, alle Kategorien von Vermögensgegenständen enthält, in die das Investmentvermögen investiert werden darf, und gegebenenfalls die relativen Obergrenzen und die Methodik zur Bestimmung von Obergrenzen für die Investition in bestimmte Kategorien von Vermögensgegenständen enthält,
+a) in einem Staat des Europäischen Wirtschaftsraums beaufsichtigt wird oder
+
+b) in einem Drittstaat einem Aufsichtssystem unterliegt, für das die Bundesanstalt oder die zuständige Aufsichtsbehörde eines anderen Staates des Europäischen Wirtschaftsraums bestätigt, dass dieses einer Aufsicht nach dem Recht der Europäischen Union gleichwertig ist und dass die Zusammenarbeit zwischen der Bundesanstalt und der zuständigen Aufsichtsbehörde dieses Drittstaates hinreichend gesichert ist,
+
+2. der Verkaufsprospekt für die Investmentanteile oder ein gleichwertiges Dokument
+
+a) alle Kategorien von Vermögensgegenständen enthält, in die das Investmentvermögen investiert werden darf, und
+
+b) gegebenenfalls die relativen Obergrenzen und die Methodik zur Bestimmung von Obergrenzen für die Investition in bestimmte Kategorien von Vermögensgegenständen enthält,
 
 3. für das Investmentvermögen mindestens jährlich ein Bericht erstellt wird, der die Vermögensgegenstände und Verbindlichkeiten, den Nettoertrag und die Geschäftstätigkeit während der Berichtsperiode darstellt.
 
@@ -495,7 +537,13 @@ Der KSA-Positionswert einer KSA-Position ist das Produkt aus ihrer KSA-Bemessung
 
 Die KSA-Bemessungsgrundlage für eine KSA-Position ist
 
-1. bei einer bilanziellen Adressenausfallrisikoposition a)ihr Buchwert zuzüglich der als haftendes Eigenkapital anerkannten, den einzelnen Bilanzaktiva zuzuordnenden freien Vorsorgereserven nach § 340f des Handelsgesetzbuchs abzüglich der passiven Rechnungsabgrenzungsposten aus Gebührenabgrenzung und für das Abgeld auf Darlehen,b)die aufgrund eines Leasingvertrags entstanden und kein nach § 16 Absatz 14 Nummer 6 zu berücksichtigender Restwert eines Leasinggegenstands ist, der Barwert der Mindestleasingzahlungen, bestehend aus einerseits allen Zahlungen, zu denen der Leasingnehmer während der Laufzeit des Leasingvertrags noch verpflichtet ist oder verpflichtet werden kann, einschließlich eines Betrags für den Restwert des Leasinggegenstands, zu dessen Zahlung der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und andererseits jeder dem Leasingnehmer einen Anreiz zur Ausübung bietenden Kaufoption,c)bei einem nach § 16 Absatz 14 Nummer 6 zu berücksichtigenden Restwert eines Leasinggegenstands, der Barwert des bei der Vertragsgestaltung für das Ende der Laufzeit des Leasingvertrags unterstellten Restwerts, abzüglich des Barwerts von nach Buchstabe b berücksichtigter Kaufoptionen, ihr Buchwert zuzüglich der als haftendes Eigenkapital anerkannten, den einzelnen Bilanzaktiva zuzuordnenden freien Vorsorgereserven nach § 340f des Handelsgesetzbuchs abzüglich der passiven Rechnungsabgrenzungsposten aus Gebührenabgrenzung und für das Abgeld auf Darlehen, die aufgrund eines Leasingvertrags entstanden und kein nach § 16 Absatz 14 Nummer 6 zu berücksichtigender Restwert eines Leasinggegenstands ist, der Barwert der Mindestleasingzahlungen, bestehend aus einerseits allen Zahlungen, zu denen der Leasingnehmer während der Laufzeit des Leasingvertrags noch verpflichtet ist oder verpflichtet werden kann, einschließlich eines Betrags für den Restwert des Leasinggegenstands, zu dessen Zahlung der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und andererseits jeder dem Leasingnehmer einen Anreiz zur Ausübung bietenden Kaufoption, bei einem nach § 16 Absatz 14 Nummer 6 zu berücksichtigenden Restwert eines Leasinggegenstands, der Barwert des bei der Vertragsgestaltung für das Ende der Laufzeit des Leasingvertrags unterstellten Restwerts, abzüglich des Barwerts von nach Buchstabe b berücksichtigter Kaufoptionen,
+1. bei einer bilanziellen Adressenausfallrisikoposition
+
+a) ihr Buchwert zuzüglich der als haftendes Eigenkapital anerkannten, den einzelnen Bilanzaktiva zuzuordnenden freien Vorsorgereserven nach § 340f des Handelsgesetzbuchs abzüglich der passiven Rechnungsabgrenzungsposten aus Gebührenabgrenzung und für das Abgeld auf Darlehen,
+
+b) die aufgrund eines Leasingvertrags entstanden und kein nach § 16 Absatz 14 Nummer 6 zu berücksichtigender Restwert eines Leasinggegenstands ist, der Barwert der Mindestleasingzahlungen, bestehend aus einerseits allen Zahlungen, zu denen der Leasingnehmer während der Laufzeit des Leasingvertrags noch verpflichtet ist oder verpflichtet werden kann, einschließlich eines Betrags für den Restwert des Leasinggegenstands, zu dessen Zahlung der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und andererseits jeder dem Leasingnehmer einen Anreiz zur Ausübung bietenden Kaufoption,
+
+c) bei einem nach § 16 Absatz 14 Nummer 6 zu berücksichtigenden Restwert eines Leasinggegenstands, der Barwert des bei der Vertragsgestaltung für das Ende der Laufzeit des Leasingvertrags unterstellten Restwerts, abzüglich des Barwerts von nach Buchstabe b berücksichtigter Kaufoptionen,
 
 2. bei einer außerbilanziellen Adressenausfallrisikoposition der Buchwert der Ansprüche und Eventualansprüche, die diese KSA-Position bilden,
 
@@ -504,6 +552,8 @@ Die KSA-Bemessungsgrundlage für eine KSA-Position ist
 4. bei einer Vorleistungsrisikoposition nach § 11 Absatz 1 solange die Gegenleistung fünf Geschäftstage nach deren Fälligkeit noch nicht wirksam erbracht worden ist, der Betrag des übertragenen Werts zuzüglich etwaiger Wiederbeschaffungskosten, bei anderen Vorleistungsrisikopositionen nach § 11 Absatz 1 der Wert des Anspruchs des Wohnungsunternehmens mit Spareinrichtung aus dem Geschäft, durch das die Vorleistungsrisikoposition gebildet wird,
 
 5. bei einer KSA-Position, die durch ein mit einem Unternehmen in dessen Eigenschaft als zentrale Gegenpartei nach Artikel 4 Absatz 1 Nummer 34 der Verordnung (EU) Nr. 575/2013 geschlossenes Geschäft oder eine hierfür gestellte Sicherheit gebildet wird, Null.
+
+Bei einer KSA-Position, die durch eine Adressenausfallrisikoposition in Bezug auf das Referenzaktivum oder das Referenzportfolio einer Credit Linked Note gebildet wird, darf die Bemessungsgrundlage um 8 Prozent des risikogewichteten Positionswerts für die Adressenausfallrisikoposition in Bezug auf den Emittenten der Credit Linked Note reduziert werden.
 
 ### § 37 — Bemessungsgrundlage für derivative Adressenausfallrisikopositionen
 
@@ -530,6 +580,8 @@ Der gegenwärtige potenzielle Wiedereindeckungsaufwand ist der höhere Wert aus 
 1. 0 Prozent, wenn das Kreditderivat als Credit Default Swap ausgestaltet ist, das Wohnungsunternehmen mit Spareinrichtung Gewährleistungsgeber aus dem Kreditderivat ist und – auch bei Ausfall des Sicherungsnehmers aus dem Kreditderivat – nur Leistungen an den Sicherungsnehmer zu bewirken hat, wenn die Referenzeinheit ausgefallen ist,
 
 2. sonst 10 Prozent.
+
+Für ein Kreditderivat, das in Anspruch genommen werden kann, sobald für eine Mehrheit bestimmter Adressen (Korb) zum n-ten Mal ein Kreditereignis eingetreten ist und dies den Vertrag beendet, beträgt der in Satz 1 zu verwendende Prozentsatz 10 Prozent. Die künftig zu erwartende Erhöhung des gegenwärtigen potenziellen Wiedereindeckungsaufwands bei Credit Default Swaps, bei denen das Wohnungsunternehmen mit Spareinrichtung Gewährleistungsgeber ist und die nicht unter Satz 1 Nummer 1 fallen, ist auf den noch ausstehenden Betrag der Prämienzahlungen begrenzt.
 
 ### § 41 — Marktbewerteter Anspruch aus einem Derivat
 
@@ -559,11 +611,19 @@ Der laufzeitbewertete Wiedereindeckungsaufwand für eine derivative Adressenausf
 
 (2) Der KSA-Konversionsfaktor beträgt für
 
-1. Dokumentenakkreditive, a)die durch Warenpapiere besichert sind, 20 Prozent,b)sonst 50 Prozent, die durch Warenpapiere besichert sind, 20 Prozent, sonst 50 Prozent,
+1. Dokumentenakkreditive,
+
+a) die durch Warenpapiere besichert sind, 20 Prozent,
+
+b) sonst 50 Prozent,
 
 2. Geschäfte im Sinne von § 19 Absatz 1 Satz 3 Nummer 4 des Kreditwesengesetzes 50 Prozent,
 
-3. unwiderrufliche Kreditsicherungsgarantien a)100 Prozent, wenn sie den Charakter eines Kreditsubstituts haben,b)sonst 50 Prozent, 100 Prozent, wenn sie den Charakter eines Kreditsubstituts haben, sonst 50 Prozent,
+3. unwiderrufliche Kreditsicherungsgarantien
+
+a) 100 Prozent, wenn sie den Charakter eines Kreditsubstituts haben,
+
+b) sonst 50 Prozent,
 
 4. Verpflichtungen aus einer Note Issuance Facility oder einer Revolving Underwriting Facility 50 Prozent.
 
@@ -587,6 +647,8 @@ Ein Wohnungsunternehmen mit Spareinrichtung, das Originator, Investor oder Spons
 
 4. eine Leistungsstörung nicht bereits dann als eingetreten gilt, wenn für eine im Rang nachgehende Verbriefungstranche derselben Transaktion aufgrund der vertraglich festgelegten Zuweisung von Verlusten oder Nichtzuweisung von Zahlungen ein wirtschaftliches Kreditereignis eingetreten ist.
 
+Als Verbriefungstransaktion gilt auch ein Verbriefungsprogramm, das die in Satz 1 genannten Voraussetzungen erfüllt.
+
 (2) Eine Verbriefungstransaktion mit Forderungsübertragung ist durch die rechtliche Übertragung eines verbrieften Portfolios von einem Originator bestimmt.
 
 (3) Eine Verbriefungstransaktion ohne Forderungsübertragung ist durch die Übertragung des Adressenausfallrisikos aus einem verbrieften Portfolio durch den Einsatz von Garantien, Kreditderivaten oder berücksichtigungsfähigen finanziellen Sicherheiten von einem Originator bestimmt, ohne dadurch das verbriefte Portfolio rechtlich zu übertragen.
@@ -598,6 +660,8 @@ Ein Wohnungsunternehmen mit Spareinrichtung, das Originator, Investor oder Spons
 1. derivative Adressenausfallrisikopositionen aus der Absicherung von Zins- und Währungsrisiken, wenn sie in das Wasserfall-Prinzip einbezogen sind, und
 
 2. bilanzielle oder außerbilanzielle Adressenausfallrisikopositionen, die ein Institut begründet, indem es Verbriefungs-Liquiditätsfazilitäten im Sinne des § 50 Absatz 3, Kreditverbesserungen im Sinne des § 50 Absatz 1 für Verbriefungstranchen oder Teile von Verbriefungstranchen bereitstellt.
+
+Ein Wohnungsunternehmen mit Spareinrichtung, das Verbriefungspositionen vollständig oder nicht nachrangig anteilig gewährleistet oder absichert, muss die durch diese Gewährleistung oder Absicherung begründete Risikoposition so berücksichtigen, als hielte es die gewährleistete oder abgesicherte Verbriefungsposition unmittelbar.
 
 (2) Eine Verbriefungstranche ist ein vertraglich abgegrenzter Teil des mit einem verbrieften Portfolio verbundenen Adressenausfallrisikos, sofern eine Position in dem betreffenden Teil ein Verlustrisiko beinhaltet, das entweder höher oder niedriger ist als das Verlustrisiko einer Position über denselben Betrag in jedem anderen Teil. Sicherungsinstrumente, die dem Inhaber der Position von Dritten direkt zur Verfügung gestellt worden sind, bleiben hierbei unberücksichtigt.
 
@@ -665,7 +729,15 @@ Ein durch eine Verbriefungstransaktion verbrieftes Portfolio ist die Gesamtheit 
 
 1. Die Dokumentation der Verbriefungstransaktion spiegelt die wirtschaftliche Substanz der Transaktion wider.
 
-2. Die zur Übertragung des Adressenausfallrisikos eingesetzten Instrumente dürfen keine Bedingungen enthalten, die a)wesentliche Materialitätsschwellen vorsehen, unterhalb derer das Sicherungsinstrument bei Eintritt eines wirtschaftlichen Ausfallereignisses bei den im verbrieften Portfolio enthaltenen Adressenausfallrisikopositionen nicht in Anspruch genommen werden kann,b)als Folge einer Verschlechterung der Kreditqualität der Adressenausfallrisikopositionen des verbrieften Portfolios die Beendigung der Besicherung erlauben oder auslösen,c)das Wohnungsunternehmen mit Spareinrichtung verpflichten, Verbriefungspositionen aufzuwerten, insbesondere durch Veränderung des zugrunde liegenden Adressenausfallrisikos, oderd)als Folge einer Verschlechterung der Kreditqualität des verbrieften Portfolios die Kosten des Wohnungsunternehmens mit Spareinrichtung für die Besicherung oder den an die Halter von Verbriefungspositionen zu zahlenden Zins erhöhen. wesentliche Materialitätsschwellen vorsehen, unterhalb derer das Sicherungsinstrument bei Eintritt eines wirtschaftlichen Ausfallereignisses bei den im verbrieften Portfolio enthaltenen Adressenausfallrisikopositionen nicht in Anspruch genommen werden kann, als Folge einer Verschlechterung der Kreditqualität der Adressenausfallrisikopositionen des verbrieften Portfolios die Beendigung der Besicherung erlauben oder auslösen, das Wohnungsunternehmen mit Spareinrichtung verpflichten, Verbriefungspositionen aufzuwerten, insbesondere durch Veränderung des zugrunde liegenden Adressenausfallrisikos, oder als Folge einer Verschlechterung der Kreditqualität des verbrieften Portfolios die Kosten des Wohnungsunternehmens mit Spareinrichtung für die Besicherung oder den an die Halter von Verbriefungspositionen zu zahlenden Zins erhöhen.
+2. Die zur Übertragung des Adressenausfallrisikos eingesetzten Instrumente dürfen keine Bedingungen enthalten, die
+
+a) wesentliche Materialitätsschwellen vorsehen, unterhalb derer das Sicherungsinstrument bei Eintritt eines wirtschaftlichen Ausfallereignisses bei den im verbrieften Portfolio enthaltenen Adressenausfallrisikopositionen nicht in Anspruch genommen werden kann,
+
+b) als Folge einer Verschlechterung der Kreditqualität der Adressenausfallrisikopositionen des verbrieften Portfolios die Beendigung der Besicherung erlauben oder auslösen,
+
+c) das Wohnungsunternehmen mit Spareinrichtung verpflichten, Verbriefungspositionen aufzuwerten, insbesondere durch Veränderung des zugrunde liegenden Adressenausfallrisikos, oder
+
+d) als Folge einer Verschlechterung der Kreditqualität des verbrieften Portfolios die Kosten des Wohnungsunternehmens mit Spareinrichtung für die Besicherung oder den an die Halter von Verbriefungspositionen zu zahlenden Zins erhöhen.
 
 3. Es liegt ein qualifiziertes Rechtsgutachten vor, in dem die rechtliche Durchsetzbarkeit der Sicherungsinstrumente in allen relevanten Rechtsordnungen festgestellt wird.
 
@@ -715,6 +787,8 @@ Die KSA-Bemessungsgrundlage einer Verbriefungsposition entspricht ihrer KSA-Beme
 
 3. von einem Wohnungsunternehmen mit Spareinrichtung, das nicht gleichzeitig einen Anteil an der Erstverlustposition hält, gehalten wird,
 
+darf abweichend von Absatz 1 das höchste KSA-Risikogewicht angewendet werden, das für eine im verbrieften Portfolio enthaltene Adressenausfallrisikoposition als KSA-Position anzuwenden wäre, mindestens jedoch ein Risikogewicht von 100 Prozent. Als Erstverlustposition nach Satz 1 Nummer 3 gilt jede Verbriefungstranche, auf die ein KSA-Verbriefungsrisikogewicht von 1 250 Prozent anzuwenden ist oder die nach § 58 als abzuziehende Verbriefungspositionen berücksichtigt wird.
+
 ### § 57 — Maximaler risikogewichteter KSA-Positionswert einer KSA-Verbriefungstransaktion
 
 (1) Wohnungsunternehmen mit Spareinrichtung, die für eine KSA-Verbriefungstransaktion als Originatoren oder Sponsoren gelten, dürfen die Summe der risikogewichteten KSA-Positionswerte für sämtliche zu derselben KSA-Verbriefungstransaktion gehörenden Verbriefungspositionen nach Maßgabe von Absatz 2 auf die Summe der risikogewichteten Positionswerte für sämtliche Adressenausfallrisikopositionen des verbrieften Portfolios begrenzen.
@@ -753,6 +827,8 @@ Ein operationelles Risiko ist die Gefahr von Verlusten, die infolge der Unangeme
 
 2. den Zinsaufwendungen für Spareinlagen.
 
+Der durchschnittliche Bestand an Spareinlagen ist für jedes in die Berechnung einzubeziehende Jahr anhand der diesbezüglichen Werte zum Quartalsende zu ermitteln. Der durchschnittliche Zinssatz für Finanzierungen durch Kreditinstitute ist für jedes in die Berechnung einzubeziehende Jahr der Quotient aus Zinsaufwendungen gegenüber Kreditinstituten und den durchschnittlichen Verbindlichkeiten gegenüber Kreditinstituten, multipliziert mit 100. Der durchschnittliche Bestand der Verbindlichkeiten gegenüber Kreditinstituten ist für jedes in die Berechnung einzubeziehende Jahr anhand der diesbezüglichen Werte zum Quartalsende zu ermitteln.
+
 (3) Basis der Berechnung nach Absatz 2 ist für Wohnungsunternehmen mit Spareinrichtung der mit befreiender Wirkung erstellte Jahresabschluss.
 
 ## Kapitel 1: Währungsgesamtposition
@@ -787,6 +863,8 @@ Ein operationelles Risiko ist die Gefahr von Verlusten, die infolge der Unangeme
 
 6. unwiderrufliche Garantien und Gewährleistungen und vergleichbare Instrumente, die mit Sicherheit in Anspruch genommen werden, soweit ihre Inanspruchnahme zu einer Zunahme der Aktivpositionen Nummer 1 bis 5 führen wird.
 
+Erwartete Einnahmen, die nicht zeitanteilige Erträge sind, dürfen, soweit sie nachweislich durch eine oder mehrere der Passivpositionen nach Absatz 2 Satz 1 Nummer 1 bis 5 gesichert sind, nach einheitlicher und dauerhafter Wahl des Wohnungsunternehmens mit Spareinrichtung den Aktivpositionen zugerechnet werden.
+
 (2) Passivpositionen sind
 
 1. unter Passiva der Bilanz auszuweisende Schulden einschließlich zeitanteiliger Aufwendungen, selbst wenn diese noch nicht den zugehörigen bilanziellen Posten zugeordnet worden sind,
@@ -800,6 +878,8 @@ Ein operationelles Risiko ist die Gefahr von Verlusten, die infolge der Unangeme
 5. nicht unter Nummer 4 erfasste fremde Optionsrechte nach den Regeln von § 64,
 
 6. unwiderrufliche Garantien und Gewährleistungen und vergleichbare Instrumente, die mit Sicherheit in Anspruch genommen werden, soweit ihre Inanspruchnahme zu einer Zunahme der Passivpositionen Nummer 1 bis 5 führen wird.
+
+Erwartete Ausgaben, die nicht zeitanteilige Aufwendungen sind, dürfen, soweit sie nachweislich durch eine oder mehrere Aktivpositionen nach Absatz 1 Satz 1 Nummer 1 bis 5 gesichert sind, nach einheitlicher und dauerhafter Wahl des Wohnungsunternehmens mit Spareinrichtung den Passivpositionen zugerechnet werden.
 
 (3) Die Aktiv- und Passivpositionen nach Absatz 1 und 2 Nummer 1, 3 und 6 sind jeweils in Höhe ihrer Buchwerte, die Aktiv- und Passivpositionen nach den Absätzen 1 und 2 Nummer 5 sind jeweils in Höhe ihrer Marktwerte, die übrigen Aktiv- und Passivpositionen mit ihren Nominalbeträgen zu berücksichtigen. Die unter den Aktiv- und Passivpositionen nach den Absätzen 1 und 2 Nummer 2 jeweils zu berücksichtigenden Liefer- und Zahlungsverpflichtungen aus Devisen- und Goldtermingeschäften können nach einheitlicher und dauerhafter Wahl des Wohnungsunternehmens mit Spareinrichtung mit ihren Gegenwartswerten berücksichtigt werden. Unabhängig von der Art ihres Bilanzausweises sind die gebildeten Einzelwertberichtigungen zu Aktivpositionen von diesen abzuziehen.
 
@@ -826,6 +906,8 @@ Ein operationelles Risiko ist die Gefahr von Verlusten, die infolge der Unangeme
 1. den Umfang der vom Wohnungsunternehmen mit Spareinrichtung in dem letzten turnusmäßigen Antrag mitgeteilten geschlossenen Rohwarenposition um 20 Prozent oder mehr zu erhöhen und dadurch 1 Prozent des durchschnittlichen Geschäftsvolumens des vergangenen Jahres zu überschreiten oder
 
 2. ein Deckungsgeschäft erst nach Ablauf eines Monats abzuschließen,
+
+ist dies unverzüglich bei der Bundesanstalt zu beantragen.
 
 (3) Aktivpositionen sind
 
@@ -883,6 +965,128 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 ### Anlage 1
 
-### Anlage 2 — (zu § 5 Absatz 1)
+(Fundstelle: BGBl. I 2013, 4260 - 4261)
+
+Tabelle 1 (zu § 40 Absatz 1) Volatilitätsrate Erhöhung Wiedereindeckungsaufwand
+
+| Restlaufzeit | Zinsbezogene Geschäfte | Währungskurs- und goldpreis- bezogene Geschäfte | Aktienkurs- bezogene Geschäfte | Edelmetall- preisbezogene Geschäfte (ohne Gold) | Rohwaren- preisbezogene und sonstige Geschäfte |
+| --- | --- | --- | --- | --- | --- |
+| bis 1 Jahr | 0,0 % | 1,0 % | 6,0 % | 7,0 % | 10,0 % |
+| über 1 Jahr bis 5 Jahre | 0,5 % | 5,0 % | 8,0 % | 7,0 % | 12,0 % |
+| über 5 Jahre | 1,5 % | 7,5 % | 10,0 % | 8,0 % | 15,0 % |
+
+Tabelle 2 (zu § 43) Volatilitätsrate laufzeitbewerteter Wiedereindeckungsaufwand
+
+| Laufzeit | Ausschließlich zinsbezogene Geschäfte (Restlaufzeit) | Währungskurs- und goldpreisbezogene Geschäfte (Ursprungslaufzeit) |
+| --- | --- | --- |
+| bis 1 Jahr | 0,5 % | 2,0 % |
+| über 1 Jahr bis 2 Jahre | 1,0 % | 5,0 % |
+| Zusätzliche Berücksichtigung eines jeden weiteren Jahres | 1,0 % | 3,0 % |
+
+Tabelle 3 (zu § 17 Absatz 2) KSA-Risikogewicht Zentralregierungen nach Mindestprämienkategorien für Exportversicherungen (MPE)
+
+| MPE | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| KSA-Risikogewicht | 0 % | 0 % | 20 % | 50 % | 100 % | 100 % | 100 % | 150 % |
+
+Tabelle 4 (zu § 22 Absatz 3) Institute in Abhängigkeit von Zentralregierung Sitzstaat
+
+| MPE der Zentralregierung | 0 oder 1 | 2 | 3 | 4 | 5 oder 6 | 7 |
+| --- | --- | --- | --- | --- | --- | --- |
+| KSA-Risikogewicht | 20 % | 50 % | 100 % | 100 % | 100 % | 150 % |
+
+Tabelle 5 (zu § 23) KSA-Risikogewicht gedeckter Schuldverschreibungen
+
+| KSA-Risikogewicht für vom emittierenden Kreditinstitut geschuldete Positionen | 20 % | 50 % | 100 % | 150 % |
+| --- | --- | --- | --- | --- |
+| KSA-Risikogewicht der gedeckten Schuldverschreibung | 10 % | 20 % | 50 % | 100 % |
+
+Tabelle 6 (zu § 30 Absatz 1 und § 34) Nominierung von Exportversicherungsagenturen je bonitätsbeurteilungsbezogene Forderungskategorien
+
+| Bonitätsbeurteilungsbezogene Forderungskategorie | Arten von Positionen |
+| --- | --- |
+| Staaten | KSA-Positionen, die der KSA-Forderungsklasse Zentralregierungen nach § 16 Absatz 2 zuzuordnen sind |
+| KSA-Positionen, die der KSA-Forderungsklasse Regionalregierungen und örtliche Gebietskörperschaften nach § 16 Absatz 3 zuzuordnen sind |  |
+| KSA-Positionen, die der KSA-Forderungsklasse sonstige öffentliche Stellen nach § 16 Absatz 4 zuzuordnen sind, deren KSA-Risikogewicht entweder dasjenige nach § 19 Absatz 2 oder dasjenige nach § 19 Absatz 3 ist |  |
+| KSA-Positionen, die der KSA-Forderungsklasse Institute nach § 16 Absatz 7 zuzuordnen sind, sowie |  |
+| KSA-Positionen, die der KSA-Forderungsklasse von Kreditinstituten emittierte gedeckte Schuldverschreibungen nach § 16 Absatz 8 zuzuordnen sind |  |
+
+Tabelle 7 (zu § 66 Absatz 1 und 3 Satz 1) Zeitfächer Rohwarenpositionen
+
+Anrechnungsbereich
+
+Bis zu 1 Monat
+
+über 1 Monat bis zu 3 Monaten
+
+über 3 Monaten bis zu 6 Monaten
+
+über 6 Monaten bis zu 1 Jahr
+
+über 1 Jahr bis zu 2 Jahren
+
+über 2 Jahren bis zu 3 Jahren
+
+über 3 Jahren
+
+### Anlage 2 — (zu § 5 Absatz 1) EUEBW Anforderungen an die Eigenkapitalausstattung von Wohnungsunternehmen mit Spareinrichtung
+
+(Fundstelle: BGBl. I 2013, 4262 - 4263)
+
+|  |  | Betrag/Kennziffer |
+| --- | --- | --- |
+|  |  | 01 |
+| 1. Ermittlung des haftenden Eigenkapitals |  |  |
+| Geschäftsguthaben | 0010 |  |
+| Rücklagen | 0020 |  |
+| nachrichtlich: darunter Rücklagen nach § 51a Absatz 7 Satz 2 KWG | 0030 |  |
+| (-) Geschäftsguthaben und andere Ansprüche der ausscheidenden Mitglieder, die zu Auszahlungen führen (§ 51a Absatz 6 Satz 1 Nummer 1 KWG) | 0040 |  |
+| Bilanzgewinn (§ 51a Absatz 6 Satz 1 Nummer 2 KWG) | 0050 |  |
+| (-) Bilanzverlust (§ 51a Absatz 6 Satz 2 Nummer 1 KWG) | 0060 |  |
+| (-) immaterielle Vermögensgegenstände (§ 51a Absatz 6 Satz 2 Nummer 2 KWG) | 0070 |  |
+| (-) Korrekturposten (§ 51a Absatz 9 KWG) | 0080 |  |
+| (-) Abzugsbetrag betreffend Verbriefungspositionen nach § 51a Absatz 6 Satz 2 Nummer 4 KWG | 0090 |  |
+| Gewinne aus Zwischenabschluss nach § 51a Absatz 8 Satz 1 KWG | 0100 |  |
+| (-) Verluste aus Zwischenabschluss nach § 51a Absatz 8 Satz 2 KWG | 0110 |  |
+| Anrechenbares Eigenkapital | 0120 |  |
+| nachrichtlich: darunter Eigenkapital nach § 51a Absatz 5 KWG | 0130 |  |
+| 2. Anrechnungspflichtige Positionen |  |  |
+| Summe aus dem Gesamtanrechnungsbetrag für Adressrisiken und dem Gesamtanrechnungsbetrag für Abwicklungsrisiken (§§ 13 bis 15) | 0140 |  |
+| nachrichtlich: darunter Anrechnungsbeträge betreffend |  |  |
+| Forderungsklasse Zentralregierungen | 0150 |  |
+| Forderungsklasse Regionalregierungen und örtliche Gebietskörperschaften | 0160 |  |
+| Forderungsklasse sonstige öffentliche Stellen | 0170 |  |
+| Forderungsklasse multilaterale Entwicklungsbanken | 0180 |  |
+| Forderungsklasse internationale Organisationen | 0190 |  |
+| Forderungsklasse Institute | 0200 |  |
+| Forderungsklasse von Kreditinstituten emittierte gedeckte Schuldverschreibungen | 0210 |  |
+| Forderungsklasse Unternehmen | 0220 |  |
+| Forderungsklasse Mengengeschäft | 0230 |  |
+| Forderungsklasse Investmentanteile | 0240 |  |
+| Forderungsklasse Beteiligungen | 0250 |  |
+| Forderungsklasse Verbriefungen | 0260 |  |
+| Forderungsklasse sonstige Positionen | 0270 |  |
+| Forderungsklasse überfällige Positionen | 0280 |  |
+| Gesamtanrechnungsbetrag für Abwicklungsrisiken nach § 15 | 0290 |  |
+| Anrechnungsbetrag für operationelle Risiken (§ 59 bis § 61) | 0300 |  |
+| Summe der Anrechnungsbeträge für Marktrisikopositionen einschließlich Optionsgeschäfte | 0310 |  |
+| nachrichtlich: darunter Anrechnungsbeträge betreffend |  |  |
+| Währungsgesamtposition | 0320 |  |
+| Rohwarenposition | 0330 |  |
+| Andere Marktrisikopositionen (§ 67 Absatz 4) | 0340 |  |
+| Anrechnungsbeträge insgesamt (Summe aus den Zeilen 0140, 0300 und 0310) | 0350 |  |
+| Eigenkapitalanforderungen nach § 51a Absatz 2 KWG | 0360 |  |
+| nachrichtlich: Fremdwährungsrisikopositionen nach § 3 Absatz 6 Satz 1 in Verbindung mit Satz 4 | 0370 |  |
+| 3. Nachweis der Erfüllung der Anforderung nach § 2 Absatz 2 sowie der Ermittlung der Gesamtkennziffer nach § 2 Absatz 4 |  |  |
+| Anrechenbares Eigenkapital | 0380 |  |
+| Summe aus dem Gesamtanrechnungsbetrag für Adressrisiken, dem Anrechnungsbetrag für operationelle Risiken und der Summe der Anrechnungsbeträge für Marktrisikopositionen einschließlich der Optionsgeschäfte | 0390 |  |
+| Nachweis der Anforderung nach § 2 Absatz 2 Anrechenbares Eigenkapital nach Abzug der Summe aus dem Gesamtanrechnungsbetrag für Adressrisiken, dem Anrechnungsbetrag für operationelle Risiken und der Summe der Anrechnungsbeträge für Marktrisikopositionen einschließlich der Optionsgeschäfte | 0400 |  |
+| Gesamtkennziffer gemäß § 2 Absatz 4 (0380/(0390*12,5)) | 0410 |  |
 
 ______________
+
+Sofern Eigenkapitalanforderungen nach § 51a Absatz 2 KWG angeordnet wurden, ermittelt sich
+
+a) der Nachweis der Anforderung nach § 2 Absatz 2 in Zeile 0400 als die Differenz zwischen dem anrechenbaren Eigenkapital und den in Zeile 0360 ausgewiesenen Eigenkapitalanforderungen und
+
+b) die in Zeile 0410 auszuweisende Gesamtkennziffer wie folgt: (0380/(0360*12,5)).

@@ -23,6 +23,8 @@ Auf Grund des Artikels 1 Absatz 1 der Anordnung des Bundespräsidenten über die
 
 7. der Generalbundesanwältin oder dem Generalbundesanwalt beim Bundesgerichtshof
 
+jeweils für ihren oder seinen Geschäftsbereich die Ausübung des Rechtes zur Ernennung und Entlassung der Bundesbeamtinnen und Bundesbeamten der Besoldungsgruppen bis einschließlich A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes).
+
 ### II.
 
 Für besondere Fälle behalte ich mir die Ernennung und Entlassung der unter I. genannten Beamtinnen und Beamten vor.
@@ -32,3 +34,5 @@ Für besondere Fälle behalte ich mir die Ernennung und Entlassung der unter I. 
 Diese Anordnung tritt am 1. Januar 2024 in Kraft. Frühere Anordnungen zum selben Gegenstand sind nicht mehr anzuwenden.
 
 ### Schlussformel
+
+Der Bundesminister der Justiz

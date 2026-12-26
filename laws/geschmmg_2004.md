@@ -2,11 +2,130 @@
 
 **Abkürzung:** GeschmMG 2004
 **Ausfertigungsdatum:** 2004-03-12
-**Stand:** Neugefasst durch Bek. v. 24.2.2014 I 122
+**Stand:** Zuletzt geändert durch Art. 1 G v. 22.10.2026 I Nr. 322
+**Hinweis:** Neugefasst durch Bek. v. 24.2.2014 I 122
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Schutzvoraussetzungen |
+| § 1 | Begriffsbestimmungen |
+| § 2 | Designschutz |
+| § 3 | Ausschluss vom Designschutz |
+| § 4 | Bauelemente komplexer Erzeugnisse |
+| § 5 | Offenbarung |
+| § 6 | Neuheitsschonfrist |
+| Abschnitt 2 |  |
+|  | Berechtigte |
+| § 7 | Recht auf das eingetragene Design |
+| § 8 | Formelle Berechtigung |
+| § 9 | Ansprüche gegenüber Nichtberechtigten |
+| § 10 | Entwerferbenennung |
+| Abschnitt 3 |  |
+|  | Eintragungsverfahren |
+| § 11 | Anmeldung |
+| § 12 | Sammelanmeldung |
+| § 13 | Anmeldetag |
+| § 14 | Ausländische Priorität |
+| § 15 | Ausstellungspriorität |
+| § 16 | Prüfung der Anmeldung |
+| § 17 | Weiterbehandlung der Anmeldung |
+| § 18 | Eintragungshindernisse |
+| § 19 | Führung des Registers, Eintragung und Designinformation |
+| § 20 | Bekanntmachung |
+| § 21 | Aufschiebung der Bekanntmachung |
+| § 22 | Einsichtnahme in das Register |
+| § 22a | Datenschutz |
+| § 23 | Verfahrensvorschriften, Beschwerde und Rechtsbeschwerde |
+| § 24 | Verfahrenskostenhilfe |
+| § 25 | Elektronische Verfahrensführung, Verordnungsermächtigung |
+| § 26 | Verordnungsermächtigungen |
+| Abschnitt 4 |  |
+|  | Entstehung und Dauer des Schutzes |
+| § 27 | Entstehung und Dauer des Schutzes |
+| § 28 | Aufrechterhaltung |
+| Abschnitt 5 |  |
+|  | Eingetragenes Design als Gegenstand des Vermögens |
+| § 29 | Rechtsnachfolge |
+| § 30 | Dingliche Rechte, Zwangsvollstreckung, Insolvenzverfahren |
+| § 31 | Lizenz |
+| § 32 | Angemeldete Designs |
+| Abschnitt 6 |  |
+|  | Nichtigkeit und Löschung |
+| § 33 | Nichtigkeit |
+| § 34 | Antragsbefugnis |
+| § 34a | Nichtigkeitsverfahren vor dem Deutschen Patent- und Markenamt |
+| § 34b | Aussetzung |
+| § 34c | Beitritt zum Nichtigkeitsverfahren |
+| § 35 | Teilweise Aufrechterhaltung |
+| § 36 | Löschung |
+| Abschnitt 7 |  |
+|  | Schutzwirkungen und Schutzbeschränkungen |
+| § 37 | Gegenstand des Schutzes |
+| § 38 | Rechte aus dem eingetragenen Design und Schutzumfang |
+| § 39 | Vermutung der Rechtsgültigkeit |
+| § 40 | Beschränkungen der Rechte aus dem eingetragenen Design |
+| § 40a | Reparaturklausel |
+| § 41 | Vorbenutzungsrecht |
+| Abschnitt 8 |  |
+|  | Rechtsverletzungen |
+| § 42 | Beseitigung, Unterlassung und Schadenersatz |
+| § 43 | Vernichtung, Rückruf und Überlassung |
+| § 44 | Haftung des Inhabers eines Unternehmens |
+| § 45 | Entschädigung |
+| § 46 | Auskunft |
+| § 46a | Vorlage und Besichtigung |
+| § 46b | Sicherung von Schadensersatzansprüchen |
+| § 47 | Urteilsbekanntmachung |
+| § 48 | Erschöpfung |
+| § 49 | Verjährung |
+| § 50 | Ansprüche aus anderen gesetzlichen Vorschriften |
+| § 51 | Strafvorschriften |
+| Abschnitt 9 |  |
+|  | Verfahren in Designstreitsachen |
+| § 52 | Designstreitsachen |
+| § 52a | Geltendmachung der Nichtigkeit |
+| § 52b | Widerklage auf Feststellung oder Erklärung der Nichtigkeit |
+| § 53 | Gerichtsstand bei Ansprüchen nach diesem Gesetz und dem Gesetz gegen den unlauteren Wettbewerb |
+| § 54 | Streitwertbegünstigung |
+| Abschnitt 10 |  |
+|  | Vorschriften über Maßnahmen der Zollbehörde |
+| § 55 | Beschlagnahme bei der Ein- und Ausfuhr |
+| § 56 | Einziehung, Widerspruch |
+| § 57 | Zuständigkeiten, Rechtsmittel |
+| § 57a | Verfahren nach der Verordnung (EU) Nr. 608/2013 |
+| Abschnitt 11 |  |
+|  | Besondere Bestimmungen |
+| § 58 | Inlandsvertreter |
+| § 59 | Berühmung eines eingetragenen Designs |
+| § 60 | Eingetragene Designs nach dem Erstreckungsgesetz |
+| § 61 | Typografische Schriftzeichen |
+| Abschnitt 12 |  |
+|  | Gemeinschaftsgeschmacksmuster |
+| § 62 | Weiterleitung der Anmeldung |
+| § 62a | Anwendung der Vorschriften dieses Gesetzes auf Gemeinschaftsgeschmacksmuster |
+| § 63 | Gemeinschaftsgeschmacksmusterstreitsachen |
+| § 63a | Unterrichtung der Kommission |
+| § 63b | Örtliche Zuständigkeit der Gemeinschaftsgeschmacksmustergerichte |
+| § 63c | Insolvenzverfahren |
+| § 64 | Erteilung der Vollstreckungsklausel |
+| § 65 | Strafbare Verletzung eines Gemeinschaftsgeschmacksmusters |
+| Abschnitt 13 |  |
+|  | Schutz eingetragener Designs nach dem Haager Abkommen |
+| § 66 | Anwendung dieses Gesetzes |
+| § 67 | Einreichung der internationalen Anmeldung |
+| § 68 | Weiterleitung der internationalen Anmeldung |
+| § 69 | Prüfung auf Eintragungshindernisse |
+| § 70 | Nachträgliche Schutzentziehung |
+| § 71 | Wirkung der internationalen Eintragung |
+| Abschnitt 14 |  |
+|  | Übergangsvorschriften |
+| § 72 | Anzuwendendes Recht |
+| § 73 | Rechtsbeschränkungen |
+| § 74 | Übergangsvorschriften zum Gesetz zur Modernisierung des Geschmacksmustergesetzes sowie zur Änderung der Regelungen über die Bekanntmachungen zum Ausstellungsschutz |
 
 ## Abschnitt 1: Schutzvoraussetzungen
 
@@ -98,6 +217,8 @@ Der Entwerfer hat gegenüber dem Anmelder oder dem Rechtsinhaber das Recht, im V
 
 3. eine zur Bekanntmachung geeignete Wiedergabe des Designs.
 
+Wird ein Antrag nach § 21 Absatz 1 Satz 1 gestellt, kann die Wiedergabe durch einen flächenmäßigen Designabschnitt ersetzt werden.
+
 (3) Die Anmeldung muss eine Angabe der Erzeugnisse enthalten, in die das Design aufgenommen oder bei denen es verwendet werden soll.
 
 (4) Die Anmeldung muss den weiteren Anmeldungserfordernissen entsprechen, die in einer Rechtsverordnung nach § 26 bestimmt worden sind.
@@ -132,6 +253,8 @@ Der Entwerfer hat gegenüber dem Anmelder oder dem Rechtsinhaber das Recht, im V
 
 2. oder, wenn diese Stelle durch Bekanntmachung des Bundesministeriums der Justiz und für Verbraucherschutz im Bundesgesetzblatt dazu bestimmt ist, bei einem Patentinformationszentrum
 
+eingegangen sind.
+
 (2) Wird wirksam eine Priorität nach § 14 oder § 15 in Anspruch genommen, tritt bei der Anwendung der §§ 2 bis 6, 12 Absatz 2 Satz 2, § 21 Absatz 1 Satz 1, § 33 Absatz 2 Nummer 2 und § 41 der Prioritätstag an die Stelle des Anmeldetages.
 
 ### § 14 — Ausländische Priorität
@@ -149,6 +272,8 @@ Der Entwerfer hat gegenüber dem Anmelder oder dem Rechtsinhaber das Recht, im V
 1. auf einer amtlichen oder amtlich anerkannten internationalen Ausstellung im Sinne des am 22. November 1928 in Paris unterzeichneten Abkommens über internationale Ausstellungen oder
 
 2. auf einer sonstigen inländischen oder ausländischen Ausstellung
+
+zur Schau gestellt, kann er, wenn er die Anmeldung innerhalb einer Frist von sechs Monaten seit der erstmaligen Zurschaustellung einreicht, von diesem Tag an ein Prioritätsrecht in Anspruch nehmen.
 
 (2) Die in Absatz 1 Nummer 1 bezeichneten Ausstellungen werden vom Bundesministerium der Justiz und für Verbraucherschutz im Bundesanzeiger bekannt gemacht.
 
@@ -239,6 +364,8 @@ Soweit personenbezogene Daten im Register oder in öffentlich zugänglichen elek
 2. die Mitteilungspflicht gemäß Artikel 19 Satz 2 der Verordnung (EU) 2016/679 und
 
 3. das Recht auf Widerspruch gemäß Artikel 21 Absatz 1 der Verordnung (EU) 2016/679.
+
+Das Recht auf Erhalt einer Kopie nach Artikel 15 Absatz 3 der Verordnung (EU) 2016/679 wird dadurch erfüllt, dass die betroffene Person Einsicht in das Register oder in öffentlich zugängliche elektronische Informationsdienste des Deutschen Patent- und Markenamtes nehmen kann.
 
 ### § 23 — Verfahrensvorschriften, Beschwerde und Rechtsbeschwerde
 
@@ -358,6 +485,8 @@ In Verfahren nach § 23 Absatz 1 erhält der Anmelder auf Antrag unter entsprech
 
 5. der Qualität der vom Lizenznehmer hergestellten Erzeugnisse
 
+gegen eine Bestimmung des Lizenzvertrags verstößt.
+
 (3) Unbeschadet der Bestimmungen des Lizenzvertrags kann der Lizenznehmer ein Verfahren wegen Verletzung eines eingetragenen Designs nur mit Zustimmung des Rechtsinhabers anhängig machen. Dies gilt nicht für den Inhaber einer ausschließlichen Lizenz, wenn der Rechtsinhaber, nachdem er dazu aufgefordert wurde, innerhalb einer angemessenen Frist nicht selbst ein Verletzungsverfahren anhängig macht.
 
 (4) Jeder Lizenznehmer kann als Streitgenosse einer vom Rechtsinhaber erhobenen Verletzungsklage beitreten, um den Ersatz seines eigenen Schadens geltend zu machen.
@@ -416,6 +545,8 @@ Zur Stellung des Antrags auf Feststellung der Nichtigkeit nach § 33 Absatz 1 is
 
 2. im Falle des Absatzes 2 Satz 3 bis zum Ablauf von einem Monat nach Zustellung des Beschlusses über die Einstellung des Verfahrens.
 
+Soweit eine Entscheidung über die Kosten nicht getroffen wird, trägt jeder Beteiligte die ihm erwachsenen Kosten selbst.
+
 (6) Der Gegenstandswert wird auf Antrag durch Beschluss festgesetzt. Wird eine Entscheidung über die Kosten getroffen, kann von Amts wegen über den Gegenstandswert entschieden werden. Der Beschluss über den Gegenstandswert kann mit der Kostenentscheidung verbunden werden. Für die Festsetzung des Gegenstandswertes gelten § 23 Absatz 3 Satz 2 und § 33 Absatz 1 des Rechtsanwaltsvergütungsgesetzes entsprechend.
 
 ### § 34b — Aussetzung
@@ -430,6 +561,8 @@ Ist oder wird während des Nichtigkeitsverfahrens ein Rechtsstreit anhängig, de
 
 2. er aufgefordert wurde, eine behauptete Verletzung desselben eingetragenen Designs zu unterlassen.
 
+Der Beitritt kann innerhalb von drei Monaten ab Einleitung des Verfahrens nach Satz 1 Nummer 1 oder ab Zugang der Unterlassungsaufforderung nach Satz 1 Nummer 2 erklärt werden.
+
 (2) Der Beitritt erfolgt durch Antragstellung; die §§ 34 und 34a gelten entsprechend. Erfolgt der Beitritt im Beschwerdeverfahren vor dem Bundespatentgericht, erhält der Beitretende die Stellung eines Beschwerdeführers.
 
 ### § 35 — Teilweise Aufrechterhaltung
@@ -439,6 +572,8 @@ Ist oder wird während des Nichtigkeitsverfahrens ein Rechtsstreit anhängig, de
 1. durch Feststellung der Teilnichtigkeit oder im Wege der Erklärung eines Teilverzichts durch den Rechtsinhaber, wenn die Nichtigkeit nach § 33 Absatz 1 wegen mangelnder Neuheit oder Eigenart (§ 2 Absatz 2 oder Absatz 3) oder wegen Ausschlusses vom Designschutz (§ 3) festzustellen ist, oder
 
 2. durch Erklärung der Teilnichtigkeit sowie Einwilligung in die teilweise Löschung oder Erklärung eines Teilverzichts, wenn die Erklärung der Nichtigkeit nach § 33 Absatz 2 Nummer 1 oder 3 verlangt werden kann,
+
+sofern dann die Schutzvoraussetzungen erfüllt werden und das eingetragene Design seine Identität behält.
 
 (2) Eine Wiedergabe des Designs in geänderter Form im Sinne des § 11 Absatz 2 Satz 1 Nummer 3 ist beim Deutschen Patent- und Markenamt einzureichen.
 
@@ -455,6 +590,8 @@ Ist oder wird während des Nichtigkeitsverfahrens ein Rechtsstreit anhängig, de
 4. bei Einwilligung in die Löschung nach § 9 oder § 33 Absatz 6 Satz 1;
 
 5. auf Grund eines unanfechtbaren Beschlusses oder rechtskräftigen Urteils über die Feststellung oder Erklärung der Nichtigkeit.
+
+Über die Ablehnung der Löschung entscheidet das Deutsche Patent- und Markenamt durch Beschluss.
 
 (2) Verzichtet der Rechtsinhaber nach Absatz 1 Nummer 2 und 3 nur teilweise auf das eingetragene Design, erklärt er nach Absatz 1 Nummer 4 seine Einwilligung in die Löschung eines Teils des eingetragenen Designs oder wird nach Absatz 1 Nummer 5 eine Teilnichtigkeit festgestellt, so erfolgt statt der Löschung des eingetragenen Designs eine entsprechende Eintragung in das Register.
 
@@ -545,6 +682,8 @@ Handelt der Verletzer weder vorsätzlich noch fahrlässig, so kann er zur Abwend
 3. für rechtsverletzende Tätigkeiten genutzte Dienstleistungen erbrachte oder
 
 4. nach den Angaben einer in Nummer 1, 2 oder Nummer 3 genannten Person an der Herstellung, Erzeugung oder am Vertrieb solcher Erzeugnisse beteiligt war,
+
+es sei denn, die Person wäre nach den §§ 383 bis 385 der Zivilprozessordnung im Prozess gegen den Verletzer zur Zeugnisverweigerung berechtigt. Im Fall der gerichtlichen Geltendmachung des Anspruchs nach Satz 1 kann das Gericht den gegen den Verletzer anhängigen Rechtsstreit auf Antrag bis zur Erledigung des wegen des Auskunftsanspruchs geführten Rechtsstreits aussetzen. Der zur Auskunft Verpflichtete kann von dem Verletzten den Ersatz der für die Auskunftserteilung erforderlichen Aufwendungen verlangen.
 
 (3) Der zur Auskunft Verpflichtete hat Angaben zu machen über
 

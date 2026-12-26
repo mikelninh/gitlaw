@@ -10,14 +10,15 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Abschnitt: Landwirtschaftliche
-Unternehmer
+## Erster Abschnitt: Landwirtschaftliche Unternehmer
 
 ### § 1 — Berechtigter Personenkreis
 
 (1) Eine Leistung wegen Einstellung der landwirtschaftlichen Erwerbstätigkeit (Produktionsaufgaberente) erhalten Landwirte im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte, die
 
-1. a)das 55. Lebensjahr vollendet haben oderb)das 53. Lebensjahr vollendet haben und berufsunfähig im Sinne des bis zum 31. Dezember 2000 geltenden Rechts der gesetzlichen Rentenversicherung sind, das 55. Lebensjahr vollendet haben oder das 53. Lebensjahr vollendet haben und berufsunfähig im Sinne des bis zum 31. Dezember 2000 geltenden Rechts der gesetzlichen Rentenversicherung sind,
+1. a) das 55. Lebensjahr vollendet haben oder
+
+b) das 53. Lebensjahr vollendet haben und berufsunfähig im Sinne des bis zum 31. Dezember 2000 geltenden Rechts der gesetzlichen Rentenversicherung sind,
 
 2. für mindestens 15 Jahre Beiträge als Landwirt an die landwirtschaftliche Alterskasse gezahlt haben, davon ununterbrochen für mindestens fünf Jahre unmittelbar vor der Antragstellung; Zeiten der Versicherung nach § 1 Abs. 3 des Gesetzes über die Alterssicherung der Landwirte bleiben unberücksichtigt,
 
@@ -26,6 +27,8 @@ Unternehmer
 4. den Wirtschaftswert im Sinne des Gesetzes über die Alterssicherung der Landwirte in der bis zum 31. Dezember 2024 geltenden Fassung der von ihnen vor der Antragstellung bewirtschafteten Unternehmen durch Verringerung der Flächen in den letzten fünf Jahren, frühestens vom 1. Januar 1986 an, um nicht mehr als 10 vom Hundert vermindert haben, es sei denn die Verminderung erfolgte auf Grund einer Maßnahme, die die Voraussetzungen der §§ 2 oder 3 erfüllt, und
 
 5. ein Unternehmen der Landwirtschaft betrieben haben, welches ohne die in § 1 Abs. 4 Satz 4 des Gesetzes über die Alterssicherung der Landwirte aufgeführten Unternehmenszweige die Mindestgröße (§ 1 Abs. 5 Satz 1 des Gesetzes über die Alterssicherung der Landwirte) erreicht.
+
+Den Beiträgen als Landwirt stehen Beiträge gleich, die für die Zeit vom 1. Juli 1990 bis zum 31. Dezember 1994 wegen einer selbständigen Tätigkeit als Landwirt im Sinne des § 2 Abs. 1 Nr. 1 des Zweiten Gesetzes über die Krankenversicherung der Landwirte im Beitrittsgebiet an die landwirtschaftliche Alterskasse gezahlt worden sind.
 
 (2) Leistungsberechtigt ist nicht, wer Leistungen nach Maßgabe der Verordnung (EWG) Nr. 1094/88 des Rates vom 25. April 1988 zur Änderung der Verordnungen (EWG) Nr. 797/85 und Nr. 1760/87 hinsichtlich der Stillegung von Ackerflächen und der Extensivierung und Umstellung der Erzeugung (ABl. EG Nr. L 106 S. 28) erhält.
 
@@ -47,9 +50,15 @@ Unternehmer
 
 (1) Für die Abgabe der genutzten Flächen gilt § 21 Abs. 1, 2, 3, 7 und 8 des Gesetzes über die Alterssicherung der Landwirte entsprechend mit der Maßgabe, daß der Zeitraum nach § 21 Abs. 2 Satz 3 mit dem Abschluß des Vertrages, jedoch nicht vor Vollendung des 55. Lebensjahres in den Fällen des § 1 Satz 1 Nr. 1 Buchstabe a und nicht vor Vollendung des 53. Lebensjahres und vor Eintritt der Berufsunfähigkeit im Sinne des bis zum 31. Dezember 2000 geltenden Rechts in den Fällen des § 1 Satz 1 Nr. 1 Buchstabe b beginnt. Eine Abgabe im Sinne von Satz 1 liegt aber nur dann vor, wenn
 
-1. a)die Nutzung an ein Unternehmen übergeht, das seit mindestens fünf Jahren als Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte geführt worden ist und b)für wenigstens eine Person, die in dem Unternehmen tätig ist, durch eine entsprechende Berufsbildung nachgewiesen wird, daß sie befähigt ist, einen landwirtschaftlichen Betrieb ordnungsgemäß zu bewirtschaften; ist diese Person vor dem 1. Januar 1954 geboren, gilt der Nachweis auch als erbracht, wenn sie seit mindestens fünf Jahren ein Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte geführt hat, die Nutzung an ein Unternehmen übergeht, das seit mindestens fünf Jahren als Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte geführt worden ist und für wenigstens eine Person, die in dem Unternehmen tätig ist, durch eine entsprechende Berufsbildung nachgewiesen wird, daß sie befähigt ist, einen landwirtschaftlichen Betrieb ordnungsgemäß zu bewirtschaften; ist diese Person vor dem 1. Januar 1954 geboren, gilt der Nachweis auch als erbracht, wenn sie seit mindestens fünf Jahren ein Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte geführt hat,
+1. a) die Nutzung an ein Unternehmen übergeht, das seit mindestens fünf Jahren als Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte geführt worden ist und
 
-2. die Nutzung zu Bedingungen, die nicht um mehr als 20 vom Hundert günstiger sind, als sie bei einer Abgabe zu landwirtschaftlicher Nutzung ortsüblich sind, übergehta)auf Erwerber, die die Flächen der landwirtschaftlichen Nutzung dauernd entziehen, sofern der Nutzungsübergang Zwecken des Umwelt- und Naturschutzes sowie der Landschaftspflege oder der Verbesserung der Infra- oder Wirtschaftsstruktur dient, oder b)auf eine juristische Person des privaten oder öffentlichen Rechts, die sich satzungsgemäß mit Aufgaben der Strukturverbesserung befaßt, eine Teilnehmergemeinschaft oder einen Verband der Teilnehmergemeinschaften nach dem Flurbereinigungsgesetz, eine Gebietskörperschaft, einen Gemeindeverband oder einen kommunalen Zweckverband, sofern die aufgenommenen Flächen für Zwecke der Erholung und Volksgesundheit oder zu anderen öffentlichen Zwecken verwendet werden, und sie dadurch dauernd der landwirtschaftlichen Nutzung entzogen werden, oder sofern die Nutzung der aufgenommenen Flächen an ein Unternehmen übergeht, das die Voraussetzungen der Nummer 1 erfüllt, oder auf Erwerber, die die Flächen der landwirtschaftlichen Nutzung dauernd entziehen, sofern der Nutzungsübergang Zwecken des Umwelt- und Naturschutzes sowie der Landschaftspflege oder der Verbesserung der Infra- oder Wirtschaftsstruktur dient, oder auf eine juristische Person des privaten oder öffentlichen Rechts, die sich satzungsgemäß mit Aufgaben der Strukturverbesserung befaßt, eine Teilnehmergemeinschaft oder einen Verband der Teilnehmergemeinschaften nach dem Flurbereinigungsgesetz, eine Gebietskörperschaft, einen Gemeindeverband oder einen kommunalen Zweckverband, sofern die aufgenommenen Flächen für Zwecke der Erholung und Volksgesundheit oder zu anderen öffentlichen Zwecken verwendet werden, und sie dadurch dauernd der landwirtschaftlichen Nutzung entzogen werden, oder sofern die Nutzung der aufgenommenen Flächen an ein Unternehmen übergeht, das die Voraussetzungen der Nummer 1 erfüllt, oder
+b) für wenigstens eine Person, die in dem Unternehmen tätig ist, durch eine entsprechende Berufsbildung nachgewiesen wird, daß sie befähigt ist, einen landwirtschaftlichen Betrieb ordnungsgemäß zu bewirtschaften; ist diese Person vor dem 1. Januar 1954 geboren, gilt der Nachweis auch als erbracht, wenn sie seit mindestens fünf Jahren ein Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte geführt hat,
+
+2. die Nutzung zu Bedingungen, die nicht um mehr als 20 vom Hundert günstiger sind, als sie bei einer Abgabe zu landwirtschaftlicher Nutzung ortsüblich sind, übergeht
+
+a) auf Erwerber, die die Flächen der landwirtschaftlichen Nutzung dauernd entziehen, sofern der Nutzungsübergang Zwecken des Umwelt- und Naturschutzes sowie der Landschaftspflege oder der Verbesserung der Infra- oder Wirtschaftsstruktur dient, oder
+
+b) auf eine juristische Person des privaten oder öffentlichen Rechts, die sich satzungsgemäß mit Aufgaben der Strukturverbesserung befaßt, eine Teilnehmergemeinschaft oder einen Verband der Teilnehmergemeinschaften nach dem Flurbereinigungsgesetz, eine Gebietskörperschaft, einen Gemeindeverband oder einen kommunalen Zweckverband, sofern die aufgenommenen Flächen für Zwecke der Erholung und Volksgesundheit oder zu anderen öffentlichen Zwecken verwendet werden, und sie dadurch dauernd der landwirtschaftlichen Nutzung entzogen werden, oder sofern die Nutzung der aufgenommenen Flächen an ein Unternehmen übergeht, das die Voraussetzungen der Nummer 1 erfüllt, oder
 
 3. bei einer anderweitigen Flächenveräußerung der Veräußerungspreis nach Abzug der Veräußerungskosten den Betrag nicht mehr als geringfügig überschreitet, der zur Tilgung von Schulden, die zu dem Unternehmen der Landwirtschaft gehören und vor der Antragstellung bestanden haben, erforderlich ist.
 
@@ -79,7 +88,13 @@ Witwen und Witwer Landwirten nach § 1 Abs. 1 erhalten eine Produktionsaufgabere
 
 3. sie nicht Landwirte im Sinne des Gesetzes über die Alterssicherung der Landwirte sind und
 
-4. der verstorbene Ehegattea)im Zeitpunkt des Todes Anspruch auf die Leistung hatte oder b)die Voraussetzungen des § 1 Abs. 1 erfüllt hatte, wobei an die Stelle der Antragstellung in § 1 Abs. 1 Nr. 2 der Zeitpunkt des Todes des verstorbenen Ehegatten tritt und die Voraussetzungen des § 1 Abs. 1 Nr. 3 und 4 auch von der Witwe oder dem Witwer erfüllt werden können. im Zeitpunkt des Todes Anspruch auf die Leistung hatte oder die Voraussetzungen des § 1 Abs. 1 erfüllt hatte, wobei an die Stelle der Antragstellung in § 1 Abs. 1 Nr. 2 der Zeitpunkt des Todes des verstorbenen Ehegatten tritt und die Voraussetzungen des § 1 Abs. 1 Nr. 3 und 4 auch von der Witwe oder dem Witwer erfüllt werden können.
+4. der verstorbene Ehegatte
+
+a) im Zeitpunkt des Todes Anspruch auf die Leistung hatte oder
+
+b) die Voraussetzungen des § 1 Abs. 1 erfüllt hatte, wobei an die Stelle der Antragstellung in § 1 Abs. 1 Nr. 2 der Zeitpunkt des Todes des verstorbenen Ehegatten tritt und die Voraussetzungen des § 1 Abs. 1 Nr. 3 und 4 auch von der Witwe oder dem Witwer erfüllt werden können.
+
+§ 14 Abs. 2 und § 14a des Gesetzes über die Alterssicherung der Landwirte gelten entsprechend.
 
 ### § 6 — Höhe der Leistung
 
@@ -99,11 +114,17 @@ Witwen und Witwer Landwirten nach § 1 Abs. 1 erhalten eine Produktionsaufgabere
 
 (2) Der Anspruch auf Produktionsaufgaberente ruht ferner mit Ablauf des Kalendermonats, in dem
 
-1. a)landwirtschaftliche Erzeugnisse unabhängig von einer Bodenbewirtschaftung oderb)land- oder forstwirtschaftliche Erzeugnisse auf einer anderen als der nach § 21 Abs. 7 des Gesetzes über die Alterssicherung der Landwirte in der bis zum 8. August 2018 geltenden Fassung nicht abgegebenen Fläche für den Leistungsempfänger landwirtschaftliche Erzeugnisse unabhängig von einer Bodenbewirtschaftung oder land- oder forstwirtschaftliche Erzeugnisse auf einer anderen als der nach § 21 Abs. 7 des Gesetzes über die Alterssicherung der Landwirte in der bis zum 8. August 2018 geltenden Fassung nicht abgegebenen Fläche für den Leistungsempfänger für den Markt produziert werden,
+1. a) landwirtschaftliche Erzeugnisse unabhängig von einer Bodenbewirtschaftung oder
+
+b) land- oder forstwirtschaftliche Erzeugnisse auf einer anderen als der nach § 21 Abs. 7 des Gesetzes über die Alterssicherung der Landwirte in der bis zum 8. August 2018 geltenden Fassung nicht abgegebenen Fläche für den Leistungsempfänger
+
+für den Markt produziert werden,
 
 2. die Versicherung als mitarbeitender Familienangehöriger in der Alterssicherung der Landwirte beginnt oder fortbesteht oder
 
 3. eine rentenversicherungspflichtige Beschäftigung als Arbeitnehmer in einem Unternehmen, das land- oder forstwirtschaftliche Erzeugnisse für den Markt produziert, aufgenommen wird oder fortbesteht.
+
+Wird eine Beschäftigung oder selbständige Tätigkeit nach Satz 1 länger als drei Jahre ausgeübt, fällt der Anspruch weg.
 
 (3) Sind die Voraussetzungen für eine Regelaltersrente nach dem Gesetz über die Alterssicherung der Landwirte erfüllt, oder hat die Witwe oder der Witwer das 45. Lebensjahr vollendet, stellt die landwirtschaftliche Alterskasse die Rente nach dem Gesetz über die Alterssicherung der Landwirte von Amts wegen fest. Der Leistungsempfänger ist verpflichtet, die notwendigen Maßnahmen zu ergreifen, um das Unternehmen der Landwirtschaft unverzüglich nach den Vorschriften des Gesetzes über die Alterssicherung der Landwirte abzugeben, sobald die übrigen Voraussetzungen für eine Regelaltersrente oder für eine Witwen- oder Witwerrente vom 45. Lebensjahr an erfüllt sind. Neben einer vorzeitigen Altersrente nach dem Gesetz über die Alterssicherung der Landwirte wird der Grundbetrag der Produktionsaufgaberente längstens bis zum Ablauf des Kalendermonats gezahlt, in dem der Leistungsempfänger die Regelaltersgrenze nach dem Gesetz über die Alterssicherung der Landwirte erreicht.
 
@@ -133,6 +154,8 @@ Witwen und Witwer Landwirten nach § 1 Abs. 1 erhalten eine Produktionsaufgabere
 
 2. der nach § 5 Leistungsberechtigte Anspruch auf eine Witwenrente oder Witwerrente nach dem Gesetz über die Alterssicherung der Landwirte hat; hat der Leistungsberechtigte noch nicht das 45. Lebensjahr vollendet, gilt dies nur, wenn er die Rente beantragt hat.
 
+Der Anspruch auf den Flächenzuschlag bleibt unberührt.
+
 (8) Wird vom Leistungsberechtigten oder dessen nicht dauernd von ihm getrennt lebenden Ehegatten im Ausland ein Unternehmen der Landwirtschaft betrieben, wird das aus dem Unternehmen erzielte Einkommen auf die Produktionsaufgaberente angerechnet; dies gilt entsprechend, wenn
 
 1. der nicht dauernd von ihm getrennt lebende Ehegatte des Leistungsberechtigten im Inland ein Unternehmen der Landwirtschaft betreibt oder
@@ -141,8 +164,7 @@ Witwen und Witwer Landwirten nach § 1 Abs. 1 erhalten eine Produktionsaufgabere
 
 > (+++ § 8 Abs. 1 bis 3, 8: Zur Anwendung vgl. § 22 F. ab 1.1.1995 +++)
 
-## Zweiter Abschnitt: Landwirtschaftliche Arbeitnehmer
-und mitarbeitende Familienangehörige
+## Zweiter Abschnitt: Landwirtschaftliche Arbeitnehmer und mitarbeitende Familienangehörige
 
 ### § 9 — Berechtigter Personenkreis
 
@@ -151,6 +173,14 @@ und mitarbeitende Familienangehörige
 1. ihre Beschäftigung in einem Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte auf Grund dessen Stillegung (§ 2) oder Abgabe (§ 3) endet und
 
 2. sie in den letzten 120 Kalendermonaten vor der Antragstellung mindestens 90 Kalendermonate in Unternehmen der Landwirtschaft im Sinne des § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte, davon in den letzten 48 Kalendermonaten vor der Stillegung oder Abgabe des Unternehmens der Landwirtschaft mindestens 24 Kalendermonate in diesem Unternehmen hauptberuflich tätig gewesen sind.
+
+Leistungen werden frühestens gewährt ab Vollendung
+
+1. des 55. Lebensjahres,
+
+2. des 53. Lebensjahres, wenn der Berechtigte berufsunfähig im Sinne des bis zum 31. Dezember 2000 geltenden Rechts der gesetzlichen Rentenversicherung ist;
+
+das maßgebende Lebensjahr muß vor dem 1. Januar 1997 vollendet sein.
 
 (2) Witwen oder Witwer der in Absatz 1 genannten Personen erhalten ein Ausgleichsgeld, wenn
 
@@ -161,6 +191,8 @@ und mitarbeitende Familienangehörige
 3. sie nicht Landwirte im Sinne des Gesetzes über die Alterssicherung der Landwirte sind und
 
 4. der verstorbene Ehegatte im Zeitpunkt des Todes Anspruch auf die Leistung hatte.
+
+§ 14 Abs. 2 und § 14a des Gesetzes über die Alterssicherung der Landwirte gelten entsprechend.
 
 ### § 10 — Höhe der Leistung
 
@@ -180,7 +212,13 @@ und mitarbeitende Familienangehörige
 
 (2) Der Anspruch auf das Ausgleichsgeld endet ferner
 
-1. mit Ablauf des Kalendermonats vor dem Monat, von dem an a)der nach § 9 Abs. 1 Leistungsberechtigte eine Regelaltersrente aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte oder b)der nach § 9 Abs. 2 Leistungsberechtigte wegen Vollendung des 45. Lebensjahres eine Witwen- oder Witwerrente aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte der nach § 9 Abs. 1 Leistungsberechtigte eine Regelaltersrente aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte oder der nach § 9 Abs. 2 Leistungsberechtigte wegen Vollendung des 45. Lebensjahres eine Witwen- oder Witwerrente aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte beanspruchen kann,
+1. mit Ablauf des Kalendermonats vor dem Monat, von dem an a)
+
+der nach § 9 Abs. 1 Leistungsberechtigte eine Regelaltersrente aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte oder
+
+b) der nach § 9 Abs. 2 Leistungsberechtigte wegen Vollendung des 45. Lebensjahres eine Witwen- oder Witwerrente aus der gesetzlichen Rentenversicherung oder nach dem Gesetz über die Alterssicherung der Landwirte
+
+beanspruchen kann,
 
 2. mit Ablauf des Kalendermonats, in dem der Leistungsempfänger als Landwirt nach § 1 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte oder als mitarbeitender Familienangehöriger nach § 1 Abs. 8 des Gesetzes über die Alterssicherung der Landwirte wird.
 
@@ -192,8 +230,19 @@ Der Anspruch auf ein Ausgleichsgeld ruht während der Zeit, in der der Leistungs
 
 2. Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Übergangsgeld oder Verletztengeld von einem Sozialleistungsträger, eine Entgeltersatzleistung oder Eingliederungshilfe nach dem Dritten Buch Sozialgesetzbuch, Altersübergangsgeld nach dem Arbeitsförderungsgesetz in der bis zum 31. Dezember 1997 geltenden Fassung, Eingliederungsgeld nach dem Arbeitsförderungsgesetz in der bis zum 31. Dezember 1992 geltenden Fassung oder eine Vorruhestandsleistung von der Bundesagentur für Arbeit nach Anlage II Kapitel VIII Sachgebiet E Abschnitt III Nr. 5 des Einigungsvertrages vom 31. August 1990 (BGBl. 1990 II S. 885, 1210) erhält.
 
-### § 13 — Beendigung einer Beschäftigung wegen Flächenstillegung, Extensivierung,
-Aufgabe von Rebflächen und Apfelbaumrodung
+Der Anspruch fällt weg, wenn die Beschäftigung oder selbständige Tätigkeit nach Satz 1 Nr. 1 länger als drei Jahre dauert. Ohne Freibetrag werden angerechnet
+
+1. eine Leistung nach den Grundsätzen für die Förderung durch eine Anpassungshilfe nach dem Rahmenplan der Gemeinschaftsaufgabe "Verbesserung der Agrarstruktur und des Küstenschutzes",
+
+2. eine Rente wegen verminderter Erwerbsfähigkeit, eine Altersrente vor Erreichen der Regelaltersgrenze, eine kleine Witwenrente oder kleine Witwerrente oder eine große Witwenrente oder große Witwerrente wegen der Erziehung eines Kindes oder wegen Erwerbsminderung aus der gesetzlichen Rentenversicherung,
+
+3. eine Rente wegen Erwerbsminderung oder eine vorzeitige Altersrente nach dem Gesetz über die Alterssicherung der Landwirte,
+
+4. eine Witwenrente oder Witwerrente wegen der Erziehung eines Kindes oder wegen Erwerbsminderung nach dem Gesetz über die Alterssicherung der Landwirte.
+
+§ 8 Abs. 4 gilt entsprechend. Die Vorschrift über das Ruhen des Anspruchs auf Arbeitslosengeld bei Arbeitsentgelt und Urlaubsabgeltung und die Vorschrift über die Anrechnung von Entlassungsentschädigungen auf das Arbeitslosengeld nach dem Dritten Buch Sozialgesetzbuch gelten entsprechend.
+
+### § 13 — Beendigung einer Beschäftigung wegen Flächenstillegung, Extensivierung, Aufgabe von Rebflächen und Apfelbaumrodung
 
 (1) Die §§ 9 bis 12 gelten entsprechend für Arbeitnehmer und mitarbeitende Familienangehörige, deren Beschäftigung in einem Unternehmen der Landwirtschaft auf Grund einer Maßnahme nach Maßgabe
 
@@ -209,12 +258,13 @@ Aufgabe von Rebflächen und Apfelbaumrodung
 
 6. sonstiger EWG-rechtlicher Vorschriften hinsichtlich einer Stillegung oder Extensivierung landwirtschaftlicher Nutzflächen
 
+endet.
+
 (2) Die Berechtigung eines Arbeitnehmers zur Inanspruchnahme von Ausgleichsgeld gilt nicht als eine die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber begründende Tatsache im Sinne des § 1 Abs. 2 Satz 1 des Kündigungsschutzgesetzes; sie kann auch nicht bei der sozialen Auswahl nach § 1 Abs. 3 Satz 1 des Kündigungsschutzgesetzes zum Nachteil des Arbeitnehmers berücksichtigt werden.
 
 > (+++ § 13 Abs. 1 Nr. 3 bis 6: Zur Anwendung vgl. § 22 F. ab 1.1.1995 +++)
 
-## Dritter Abschnitt: Ergänzende Sicherung der
-Bezieher von Produktionsaufgaberente oder Ausgleichsgeld
+## Dritter Abschnitt: Ergänzende Sicherung der Bezieher von Produktionsaufgaberente oder Ausgleichsgeld
 
 ### § 14 — Alterssicherung der Landwirte, landwirtschaftliche Unfallversicherung, Krankenversicherung der Landwirte, soziale Pflegeversicherung
 
@@ -225,6 +275,8 @@ Bezieher von Produktionsaufgaberente oder Ausgleichsgeld
 1. der Leistungsberechtigte das 60. Lebensjahr noch nicht vollendet hat oder
 
 2. nach Vollendung des 60. Lebensjahres die Wartezeit von 15 Jahren noch nicht erfüllt ist.
+
+Besteht Versicherungspflicht nach § 84 Abs. 2 des Gesetzes über die Alterssicherung der Landwirte, sind hieraus Beiträge nicht zu entrichten.
 
 (3) Solange ein rentenversicherungspflichtiges Beschäftigungsverhältnis nicht besteht, gilt bei mitarbeitenden Familienangehörigen die Zeit des Bezuges von Ausgleichsgeld als Beitragszeit in der Alterssicherung der Landwirte.
 
@@ -244,8 +296,7 @@ Bezieher von Produktionsaufgaberente oder Ausgleichsgeld
 
 (5) Die Zeit des Bezuges von Ausgleichsgeld für landwirtschaftliche Arbeitnehmer steht der Zeit einer Beschäftigung als landwirtschaftlicher Arbeitnehmer nach § 12 Abs. 1 des Gesetzes über die Errichtung einer Zusatzversorgungskasse für Arbeitnehmer in der Land- und Forstwirtschaft gleich.
 
-### § 15a — Widerspruch und Klage gegen die Veränderung des Zahlbetrags der
-Produktionsaufgaberente und des Ausgleichsgeldes zum 1. April 2004
+### § 15a — Widerspruch und Klage gegen die Veränderung des Zahlbetrags der Produktionsaufgaberente und des Ausgleichsgeldes zum 1. April 2004
 
 Widerspruch und Klage gegen
 
@@ -255,8 +306,9 @@ Widerspruch und Klage gegen
 
 3. den Wegfall des Beitragszuschusses nach § 35b des Gesetzes über die Alterssicherung der Landwirte
 
-### § 16 — Beendigung einer Beschäftigung wegen Flächenstillegung, Extensivierung,
-Aufgabe von Rebflächen und Apfelbaumrodung
+zum 1. April 2004 aufgrund einer Veränderung der allgemeinen Beitragssätze der Krankenkassen, einer Veränderung des durchschnittlichen allgemeinen Beitragssatzes der Krankenkassen oder der Neuregelung der Tragung der Beiträge zur Pflegeversicherung haben keine aufschiebende Wirkung.
+
+### § 16 — Beendigung einer Beschäftigung wegen Flächenstillegung, Extensivierung, Aufgabe von Rebflächen und Apfelbaumrodung
 
 § 14 Abs. 3 und 4 sowie § 15 gelten entsprechend für mitarbeitende Familienangehörige und Arbeitnehmer, deren Beschäftigung in einem Unternehmen der Landwirtschaft auf Grund einer Maßnahme nach Maßgabe
 
@@ -272,10 +324,11 @@ Aufgabe von Rebflächen und Apfelbaumrodung
 
 6. sonstiger EWG-rechtlicher Vorschriften hinsichtlich einer Stillegung oder Extensivierung landwirtschaftlicher Nutzflächen
 
+endet. § 9 Abs. 1 Satz 2 gilt entsprechend.
+
 > (+++ § 16 Satz 1 Nr. 3 bis 6: Zur Anwendung vgl. § 22 F. ab 1.1.1995 +++)
 
-## Vierter Abschnitt: Durchführung, Anwendung sonstiger
-Vorschriften, Kostentragung
+## Vierter Abschnitt: Durchführung, Anwendung sonstiger Vorschriften, Kostentragung
 
 ### § 17 — Durchführende Stelle
 
@@ -288,6 +341,8 @@ Dieses Gesetz wird von der landwirtschaftlichen Alterskasse durchgeführt. Sie u
 1. das Recht unrichtig angewandt oder
 
 2. von einem Sachverhalt ausgegangen worden, der sich als unrichtig erweist,
+
+ist der Verwaltungsakt mit Wirkung für die Vergangenheit zurückzunehmen. Im übrigen gilt § 34 Abs. 3 und 4 des Gesetzes über die Alterssicherung der Landwirte entsprechend.
 
 (2) Die von der durchführenden Stelle mit der Prüfung und der Überwachung beauftragten Personen dürfen im Rahmen ihres Auftrages tagsüber an Werktagen Grundstücke des Leistungsberechtigten im Sinne des Ersten Abschnittes betreten und dort Prüfungs- und Überwachungsmaßnahmen durchführen, soweit dies zur Überprüfung des Vorliegens der Voraussetzungen einer Maßnahme nach § 2 notwendig ist.
 
@@ -304,6 +359,8 @@ Dieses Gesetz wird von der landwirtschaftlichen Alterskasse durchgeführt. Sie u
 2. am 1. Juli 1990 im Beitrittsgebiet in der gesetzlichen Rentenversicherung versicherungspflichtig waren und
 
 3. unmittelbar vor der Antragstellung Beiträge als Landwirt an die landwirtschaftliche Alterskasse oder als landwirtschaftlicher Unternehmer im Sinne des § 2 Abs. 1 Nr. 1 des Zweiten Gesetzes über die Krankenversicherung der Landwirte an die landwirtschaftliche Krankenkasse gezahlt haben,
+
+wobei auf die nach § 1 Abs. 1 Nr. 2 erforderlichen Beiträge für die Zeit vor dem 1. Januar 1995 auch Beitragszeiten nach dem 30. September 1957 angerechnet werden, die nach den Vorschriften des Sechsten Buches Sozialgesetzbuch Beitragszeiten nach Bundesrecht gleichstehen; Zeiten vom 1. Januar 1991 bis zum 31. Dezember 1994 werden nur berücksichtigt, wenn Versicherungspflicht nach § 2 Abs. 1 Nr. 1 des Zweiten Gesetzes über die Krankenversicherung der Landwirte bestanden hat oder nur wegen § 3 Abs. 1 Nr. 1 des Zweiten Gesetzes über die Krankenversicherung der Landwirte nicht bestanden hat.
 
 (2) Bei der Berechnung der Höhe des Grundbetrages werden die nach Absatz 1 anzurechnenden Beiträge berücksichtigt, sofern sie nicht bereits bei der Ermittlung des Monatsbetrags einer Rente aus der gesetzlichen Rentenversicherung berücksichtigt werden; Zeiten vor dem 1. Januar 1991 werden mit fünf Sechsteln vervielfältigt. § 102 des Gesetzes über die Alterssicherung der Landwirte gilt entsprechend.
 
@@ -322,6 +379,8 @@ Geht die Nutzung an ein Unternehmen mit Sitz im Beitrittsgebiet über, werden au
 1. am 1. Juli 1990 ihren Wohnsitz im Beitrittsgebiet hatten und
 
 2. am 1. Juli 1990 im Beitrittsgebiet rentenversicherungspflichtig beschäftigt waren,
+
+gilt § 9 mit der Maßgabe, daß auf die nach § 9 Abs. 1 Satz 1 Nr. 2 erforderlichen Zeiten der Tätigkeit auch Zeiten der hauptberuflichen Tätigkeit in einer landwirtschaftlichen Produktionsgenossenschaft, einem volkseigenen Gut oder einer vergleichbaren Einrichtung angerechnet werden.
 
 (2) Das Ausgleichsgeld wird wie die Renten der gesetzlichen Rentenversicherung im Beitrittsgebiet angepaßt.
 

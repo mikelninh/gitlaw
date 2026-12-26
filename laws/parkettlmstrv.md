@@ -3,6 +3,7 @@
 **Abkürzung:** ParkettlMstrV
 **Ausfertigungsdatum:** 2020-05-25
 **Stand:** Geändert durch Art. 2 Abs. 91 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-35 v. 28.8.1974 I 2154 (ParkettlMeistPrV)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Parkettleger-Handwerk hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf wesentliche Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Parkettleger-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Parkettleger-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Geschäfts- und Arbeitsprozesse entwickeln und umsetzen,
 
@@ -28,9 +51,57 @@ In den Teilen I und II der Meisterprüfung im Parkettleger-Handwerk hat der Prü
 
 5. Geschäfts- und Arbeitsprozesse zur Leistungserstellung planen, organisieren und überwachen und dabei Risiken ermitteln und beurteilen,
 
-6. Leistungen erbringen, insbesonderea)Skizzen, Pläne, Planvorgaben, Zeichnungen und Muster erstellen, korrigieren und bewerten,b)zu belegende Flächen aufmessen und einteilen,c)Konzepte zur Gestaltung von Parkett, Holzpflaster und Bodenbelägen unter Berücksichtigung von Kundenwünschen, Nutzungsanforderungen, Denkmalschutz, Konstruktionsarten, Nachhaltigkeit sowie gesundheitlichen, raumklimatischen, bauphysikalischen und instandhaltungsbezogenen Gesichtspunkten erarbeiten und bewerten,d)raumklimatische Bedingungen, Untergrundbeschaffenheit, Lichtverhältnisse, Bau- und Einrichtungsstile prüfen, analysieren und bewerten,e)Materialien prüfen, beurteilen, auswählen und vorbereiten,f)Altbeläge und Unterkonstruktionen entfernen und entsorgen,g)gesundheitsschädliche Materialien in Altbelägen, Altklebstoffen und Unterkonstruktionen erkennen und Maßnahmen zur fachgerechten Beseitigung veranlassen,h)Untergründe erkennen, prüfen und bewerten sowie weitere Vorgehensweise daraus ableiten,i)Untergründe vorbereiten und bearbeiten,j)Parkett, Holzpflaster und Bodenbeläge verlegen,k)Oberflächen vorbereiten, insbesondere diese schleifen und strukturieren,l)Oberflächen behandeln, insbesondere färben, versiegeln und imprägnieren,m)Zusammenarbeit mit anderen Handwerken und Gewerben koordinieren undn)Störungen im Arbeitsablauf erkennen und Lösungen zu deren Behebung erarbeiten, Skizzen, Pläne, Planvorgaben, Zeichnungen und Muster erstellen, korrigieren und bewerten, zu belegende Flächen aufmessen und einteilen, Konzepte zur Gestaltung von Parkett, Holzpflaster und Bodenbelägen unter Berücksichtigung von Kundenwünschen, Nutzungsanforderungen, Denkmalschutz, Konstruktionsarten, Nachhaltigkeit sowie gesundheitlichen, raumklimatischen, bauphysikalischen und instandhaltungsbezogenen Gesichtspunkten erarbeiten und bewerten, raumklimatische Bedingungen, Untergrundbeschaffenheit, Lichtverhältnisse, Bau- und Einrichtungsstile prüfen, analysieren und bewerten, Materialien prüfen, beurteilen, auswählen und vorbereiten, Altbeläge und Unterkonstruktionen entfernen und entsorgen, gesundheitsschädliche Materialien in Altbelägen, Altklebstoffen und Unterkonstruktionen erkennen und Maßnahmen zur fachgerechten Beseitigung veranlassen, Untergründe erkennen, prüfen und bewerten sowie weitere Vorgehensweise daraus ableiten, Untergründe vorbereiten und bearbeiten, Parkett, Holzpflaster und Bodenbeläge verlegen, Oberflächen vorbereiten, insbesondere diese schleifen und strukturieren, Oberflächen behandeln, insbesondere färben, versiegeln und imprägnieren, Zusammenarbeit mit anderen Handwerken und Gewerben koordinieren und Störungen im Arbeitsablauf erkennen und Lösungen zu deren Behebung erarbeiten,
+6. Leistungen erbringen, insbesondere
 
-7. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserstellung berücksichtigen, insbesondere a)die Eigenschaften und Beschaffenheit von Untergründen und Untergrundkonstruktionen,b)das Raumklima und die Lichtverhältnisse,c)die Bauphysik,d)die Bau- und Einrichtungsstile,e)die Farb- und Formlehre, insbesondere Gestaltungsprinzipien bei der Festlegung der Verlegerichtung und -muster, bei Materialkombinationen und bei Einlegearbeiten,f)die Anforderungen in Leistungsverzeichnissen,g)die berufsbezogenen Rechtsvorschriften, Verordnungen und technischen Normen, insbesondere Prüf- und Hinweispflichten, auch im Hinblick auf den Umgang mit Gefahrstoffen,h)der allgemein anerkannten Regeln des Fachs und der Technik,i)das einzusetzende Personal sowie die Materialien, Geräte, Maschinen und Werkzeuge sowiej)die Möglichkeiten zum Einsatz von Auszubildenden, die Eigenschaften und Beschaffenheit von Untergründen und Untergrundkonstruktionen, das Raumklima und die Lichtverhältnisse, die Bauphysik, die Bau- und Einrichtungsstile, die Farb- und Formlehre, insbesondere Gestaltungsprinzipien bei der Festlegung der Verlegerichtung und -muster, bei Materialkombinationen und bei Einlegearbeiten, die Anforderungen in Leistungsverzeichnissen, die berufsbezogenen Rechtsvorschriften, Verordnungen und technischen Normen, insbesondere Prüf- und Hinweispflichten, auch im Hinblick auf den Umgang mit Gefahrstoffen, der allgemein anerkannten Regeln des Fachs und der Technik, das einzusetzende Personal sowie die Materialien, Geräte, Maschinen und Werkzeuge sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Skizzen, Pläne, Planvorgaben, Zeichnungen und Muster erstellen, korrigieren und bewerten,
+
+b) zu belegende Flächen aufmessen und einteilen,
+
+c) Konzepte zur Gestaltung von Parkett, Holzpflaster und Bodenbelägen unter Berücksichtigung von Kundenwünschen, Nutzungsanforderungen, Denkmalschutz, Konstruktionsarten, Nachhaltigkeit sowie gesundheitlichen, raumklimatischen, bauphysikalischen und instandhaltungsbezogenen Gesichtspunkten erarbeiten und bewerten,
+
+d) raumklimatische Bedingungen, Untergrundbeschaffenheit, Lichtverhältnisse, Bau- und Einrichtungsstile prüfen, analysieren und bewerten,
+
+e) Materialien prüfen, beurteilen, auswählen und vorbereiten,
+
+f) Altbeläge und Unterkonstruktionen entfernen und entsorgen,
+
+g) gesundheitsschädliche Materialien in Altbelägen, Altklebstoffen und Unterkonstruktionen erkennen und Maßnahmen zur fachgerechten Beseitigung veranlassen,
+
+h) Untergründe erkennen, prüfen und bewerten sowie weitere Vorgehensweise daraus ableiten,
+
+i) Untergründe vorbereiten und bearbeiten,
+
+j) Parkett, Holzpflaster und Bodenbeläge verlegen,
+
+k) Oberflächen vorbereiten, insbesondere diese schleifen und strukturieren,
+
+l) Oberflächen behandeln, insbesondere färben, versiegeln und imprägnieren,
+
+m) Zusammenarbeit mit anderen Handwerken und Gewerben koordinieren und
+
+n) Störungen im Arbeitsablauf erkennen und Lösungen zu deren Behebung erarbeiten,
+
+7. technische, organisatorische und rechtliche Gesichtspunkte bei der Leistungserstellung berücksichtigen, insbesondere
+
+a) die Eigenschaften und Beschaffenheit von Untergründen und Untergrundkonstruktionen,
+
+b) das Raumklima und die Lichtverhältnisse,
+
+c) die Bauphysik,
+
+d) die Bau- und Einrichtungsstile,
+
+e) die Farb- und Formlehre, insbesondere Gestaltungsprinzipien bei der Festlegung der Verlegerichtung und -muster, bei Materialkombinationen und bei Einlegearbeiten,
+
+f) die Anforderungen in Leistungsverzeichnissen,
+
+g) die berufsbezogenen Rechtsvorschriften, Verordnungen und technischen Normen, insbesondere Prüf- und Hinweispflichten, auch im Hinblick auf den Umgang mit Gefahrstoffen,
+
+h) der allgemein anerkannten Regeln des Fachs und der Technik,
+
+i) das einzusetzende Personal sowie die Materialien, Geräte, Maschinen und Werkzeuge sowie
+
+j) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 8. Arten und Eigenschaften von zu be- und verarbeitenden Materialien berücksichtigen,
 
@@ -126,11 +197,45 @@ In den Teilen I und II der Meisterprüfung im Parkettleger-Handwerk hat der Prü
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Parkettleger-Betriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten; hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,b)Ausschreibungen und Leistungsverzeichnisse analysieren und bewerten,c)Verfahren zur Feststellung und Messung der baulichen Eigenschaften, insbesondere der raumklimatischen Bedingungen, der Lichtverhältnisse sowie der Beschaffenheit von Untergründen beschreiben und die Eigenschaften von Untergründen bewerten,d)Schäden an Böden und Untergründen feststellen und bewerten,e)Baustile erkennen und beschreiben und die Vorschriften zum Denkmalschutz berücksichtigen sowief)Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung, Ausschreibungen und Leistungsverzeichnisse analysieren und bewerten, Verfahren zur Feststellung und Messung der baulichen Eigenschaften, insbesondere der raumklimatischen Bedingungen, der Lichtverhältnisse sowie der Beschaffenheit von Untergründen beschreiben und die Eigenschaften von Untergründen bewerten, Schäden an Böden und Untergründen feststellen und bewerten, Baustile erkennen und beschreiben und die Vorschriften zum Denkmalschutz berücksichtigen sowie Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und die Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten; hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen; hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren, entwickeln, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Konzepte zur Gestaltung von Parkett, Holzpflaster und Bodenbelägen unter Berücksichtigung von Konstruktionsart, Material, Kundenwünschen, Nachhaltigkeit sowie gesundheitlichen, bauphysikalischen, raumklimatischen und instandhaltungsbezogenen Gesichtspunkten erarbeiten und bewerten,d)Skizzen, technische Zeichnungen, Konstruktionen für Parkett, Holzpflaster und Bodenbeläge und Untergrundkonstruktionen unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren,e)Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften sowie Angebote bewerten undf)Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, gestalterische, gesundheitliche, bauphysikalische und instandhaltungsbezogene Gesichtspunkte erläutern und abwägen sowie eine Lösung auswählen und diese Auswahl begründen und Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren, entwickeln, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Konzepte zur Gestaltung von Parkett, Holzpflaster und Bodenbelägen unter Berücksichtigung von Konstruktionsart, Material, Kundenwünschen, Nachhaltigkeit sowie gesundheitlichen, bauphysikalischen, raumklimatischen und instandhaltungsbezogenen Gesichtspunkten erarbeiten und bewerten, Skizzen, technische Zeichnungen, Konstruktionen für Parkett, Holzpflaster und Bodenbeläge und Untergrundkonstruktionen unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren, Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften sowie Angebote bewerten und Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, gestalterische, gesundheitliche, bauphysikalische und instandhaltungsbezogene Gesichtspunkte erläutern und abwägen sowie eine Lösung auswählen und diese Auswahl begründen und
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung,
 
-3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren; hierzu zählen insbesondere: a)Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,b)auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,c)Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,d)Angebotsunterlagen einschließlich der aufgrund von Rechtsvorschriften verpflichtenden Anlagen vorbereiten, Angebote erstellen unde)Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren. Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren, auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren, Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen, Angebotsunterlagen einschließlich der aufgrund von Rechtsvorschriften verpflichtenden Anlagen vorbereiten, Angebote erstellen und Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
+b) Ausschreibungen und Leistungsverzeichnisse analysieren und bewerten,
+
+c) Verfahren zur Feststellung und Messung der baulichen Eigenschaften, insbesondere der raumklimatischen Bedingungen, der Lichtverhältnisse sowie der Beschaffenheit von Untergründen beschreiben und die Eigenschaften von Untergründen bewerten,
+
+d) Schäden an Böden und Untergründen feststellen und bewerten,
+
+e) Baustile erkennen und beschreiben und die Vorschriften zum Denkmalschutz berücksichtigen sowie
+
+f) Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen; hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen, Geräten und Personal, auch unter Berücksichtigung einzusetzender Verfahren, entwickeln, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Konzepte zur Gestaltung von Parkett, Holzpflaster und Bodenbelägen unter Berücksichtigung von Konstruktionsart, Material, Kundenwünschen, Nachhaltigkeit sowie gesundheitlichen, bauphysikalischen, raumklimatischen und instandhaltungsbezogenen Gesichtspunkten erarbeiten und bewerten,
+
+d) Skizzen, technische Zeichnungen, Konstruktionen für Parkett, Holzpflaster und Bodenbeläge und Untergrundkonstruktionen unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren,
+
+e) Kriterien für die Vergabe von Unteraufträgen festlegen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften sowie Angebote bewerten und
+
+f) Vor- und Nachteile verschiedener Lösungsmöglichkeiten im Hinblick auf Anforderungen, Kostengesichtspunkte, gestalterische, gesundheitliche, bauphysikalische und instandhaltungsbezogene Gesichtspunkte erläutern und abwägen sowie eine Lösung auswählen und diese Auswahl begründen und
+
+3. Angebote kalkulieren, erstellen und erläutern sowie Leistungen vereinbaren; hierzu zählen insbesondere:
+
+a) Personal-, Material- und Geräteaufwand auf der Grundlage der Planungen kalkulieren,
+
+b) auf der Grundlage entwickelter Lösungsmöglichkeiten Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Preise kalkulieren,
+
+c) Vertragsbedingungen unter Berücksichtigung von Haftungsbestimmungen formulieren und beurteilen,
+
+d) Angebotsunterlagen einschließlich der aufgrund von Rechtsvorschriften verpflichtenden Anlagen vorbereiten, Angebote erstellen und
+
+e) Angebotspositionen und Vertragsbedingungen gegenüber Kunden erläutern und begründen sowie Leistungen vereinbaren.
 
 ### § 10 — Handlungsfeld „Leistungen eines Parkettleger-Betriebs erstellen, kontrollieren und übergeben“
 
@@ -138,11 +243,63 @@ In den Teilen I und II der Meisterprüfung im Parkettleger-Handwerk hat der Prü
 
 (2) Das Handlungsfeld „Leistungen eines Parkettleger-Betriebs erstellen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. Erstellung der Leistungen vorbereiten; hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Materialien, Maschinen, Werkzeugen und Geräten planen,b)mögliche Störungen, auch in der Zusammenarbeit mit anderen Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)baustellenbezogene Gefährdungsbeurteilungen, auch unter Berücksichtigung von Störungen im Ablauf, durchführen,d)Handhabungshinweise und Produktinformationen für Materialien, Maschinen, Werkzeugen und Geräten leistungsbezogen auswerten und erläutern,e)Konstruktionszeichnungen, Verlegepläne, Arbeitsanweisungen und baustellenbezogene Hinweise erarbeiten, bewerten und korrigieren,f)Vorgehensweise bei der Bestellung und Überprüfung von Materialien beschreiben,g)Vorgehensweise zur Planung und Organisation von Liefer- und Ausführungsterminen, dem Transport sowie der Lagerung von Materialien, Maschinen, Werkzeugen und Geräten, der Beschaffung von Genehmigungen und Zufahrtsberechtigungen erläutern und begründen sowieh)Vorgehensweise bei der Übertragung der Planungen nach Buchstabe g auf die Baustelle, insbesondere beim Messen und Einteilen der zu belegenden Flächen, beschreiben, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Materialien, Maschinen, Werkzeugen und Geräten planen, mögliche Störungen, auch in der Zusammenarbeit mit anderen Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, baustellenbezogene Gefährdungsbeurteilungen, auch unter Berücksichtigung von Störungen im Ablauf, durchführen, Handhabungshinweise und Produktinformationen für Materialien, Maschinen, Werkzeugen und Geräten leistungsbezogen auswerten und erläutern, Konstruktionszeichnungen, Verlegepläne, Arbeitsanweisungen und baustellenbezogene Hinweise erarbeiten, bewerten und korrigieren, Vorgehensweise bei der Bestellung und Überprüfung von Materialien beschreiben, Vorgehensweise zur Planung und Organisation von Liefer- und Ausführungsterminen, dem Transport sowie der Lagerung von Materialien, Maschinen, Werkzeugen und Geräten, der Beschaffung von Genehmigungen und Zufahrtsberechtigungen erläutern und begründen sowie Vorgehensweise bei der Übertragung der Planungen nach Buchstabe g auf die Baustelle, insbesondere beim Messen und Einteilen der zu belegenden Flächen, beschreiben,
+1. Erstellung der Leistungen vorbereiten; hierzu zählen insbesondere:
 
-2. Leistungen erstellen; hierzu zählen insbesondere: a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,c)Vorgehensweise zur Erstellung von Leistungen unter Berücksichtigung der Fertigungs- und Instandsetzungsverfahren erläutern und begründen, insbesondere bei aa)dem Entfernen und Entsorgen von Altbelägen sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung,bb)dem Zurichten von Materialien,cc)dem Verlegen von Parkett, Holzpflaster und Bodenbelägen,dd)dem Erstellen von Einlegearbeiten und Friesen,ee)der Vorbereitung von Oberflächen, insbesondere durch Schleifen und Strukturieren,ff)der Behandlung von Oberflächen, insbesondere durch Färben, Versiegeln und Imprägnieren, sowiegg)der Instandsetzung von beschädigten Böden,d)Verfahren zum Erkennen von Fehlern und Mängeln in der Erstellung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung und Vermeidung ableiten sowie berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten, Vorgehensweise zur Erstellung von Leistungen unter Berücksichtigung der Fertigungs- und Instandsetzungsverfahren erläutern und begründen, insbesondere bei aa)dem Entfernen und Entsorgen von Altbelägen sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung,bb)dem Zurichten von Materialien,cc)dem Verlegen von Parkett, Holzpflaster und Bodenbelägen,dd)dem Erstellen von Einlegearbeiten und Friesen,ee)der Vorbereitung von Oberflächen, insbesondere durch Schleifen und Strukturieren,ff)der Behandlung von Oberflächen, insbesondere durch Färben, Versiegeln und Imprägnieren, sowiegg)der Instandsetzung von beschädigten Böden, dem Entfernen und Entsorgen von Altbelägen sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung, dem Zurichten von Materialien, dem Verlegen von Parkett, Holzpflaster und Bodenbelägen, dem Erstellen von Einlegearbeiten und Friesen, der Vorbereitung von Oberflächen, insbesondere durch Schleifen und Strukturieren, der Behandlung von Oberflächen, insbesondere durch Färben, Versiegeln und Imprägnieren, sowie der Instandsetzung von beschädigten Böden, Verfahren zum Erkennen von Fehlern und Mängeln in der Erstellung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung und Vermeidung ableiten sowie
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen; dabei unter Berücksichtigung einzusetzender Fertigungs- und Instandsetzungsverfahren den Einsatz von Personal, Materialien, Maschinen, Werkzeugen und Geräten planen,
 
-3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen; hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der erstellten Leistungen erläutern,b)Leistungen dokumentieren,c)Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,d)Leistungen abrechnen,e)auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,f)Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowieg)Serviceleistungen anbieten, erläutern und bewerten. Kriterien zur Feststellung der Qualität der erstellten Leistungen erläutern, Leistungen dokumentieren, Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren, Leistungen abrechnen, auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten, Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie Serviceleistungen anbieten, erläutern und bewerten.
+b) mögliche Störungen, auch in der Zusammenarbeit mit anderen Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) baustellenbezogene Gefährdungsbeurteilungen, auch unter Berücksichtigung von Störungen im Ablauf, durchführen,
+
+d) Handhabungshinweise und Produktinformationen für Materialien, Maschinen, Werkzeugen und Geräten leistungsbezogen auswerten und erläutern,
+
+e) Konstruktionszeichnungen, Verlegepläne, Arbeitsanweisungen und baustellenbezogene Hinweise erarbeiten, bewerten und korrigieren,
+
+f) Vorgehensweise bei der Bestellung und Überprüfung von Materialien beschreiben,
+
+g) Vorgehensweise zur Planung und Organisation von Liefer- und Ausführungsterminen, dem Transport sowie der Lagerung von Materialien, Maschinen, Werkzeugen und Geräten, der Beschaffung von Genehmigungen und Zufahrtsberechtigungen erläutern und begründen sowie
+
+h) Vorgehensweise bei der Übertragung der Planungen nach Buchstabe g auf die Baustelle, insbesondere beim Messen und Einteilen der zu belegenden Flächen, beschreiben,
+
+2. Leistungen erstellen; hierzu zählen insbesondere:
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden und beurteilen,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern und Folgen ableiten,
+
+c) Vorgehensweise zur Erstellung von Leistungen unter Berücksichtigung der Fertigungs- und Instandsetzungsverfahren erläutern und begründen, insbesondere bei
+
+aa) dem Entfernen und Entsorgen von Altbelägen sowie dem Erkennen von gesundheitsschädlichen Materialien bei vorhandenen Altbelägen und dem Veranlassen von Maßnahmen zu deren Beseitigung,
+
+bb) dem Zurichten von Materialien,
+
+cc) dem Verlegen von Parkett, Holzpflaster und Bodenbelägen,
+
+dd) dem Erstellen von Einlegearbeiten und Friesen,
+
+ee) der Vorbereitung von Oberflächen, insbesondere durch Schleifen und Strukturieren,
+
+ff) der Behandlung von Oberflächen, insbesondere durch Färben, Versiegeln und Imprägnieren, sowie
+
+gg) der Instandsetzung von beschädigten Böden,
+
+d) Verfahren zum Erkennen von Fehlern und Mängeln in der Erstellung der Leistungen erläutern sowie Maßnahmen zu deren Beseitigung und Vermeidung ableiten sowie
+
+3. die Leistungen kontrollieren, dokumentieren, übergeben und abrechnen; hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der erstellten Leistungen erläutern,
+
+b) Leistungen dokumentieren,
+
+c) Vorgehensweise zur Übergabe der Leistungen erläutern und Kunden über Handhabung, Pflege und Wartung informieren,
+
+d) Leistungen abrechnen,
+
+e) auftragsbezogene Nachkalkulationen durchführen und Konsequenzen ableiten,
+
+f) Möglichkeiten der Herstellung von Kundenzufriedenheit und der Kundenbindung erläutern und beurteilen sowie
+
+g) Serviceleistungen anbieten, erläutern und bewerten.
 
 ### § 11 — Handlungsfeld „Einen Parkettleger-Betrieb führen und organisieren“
 
@@ -150,15 +307,65 @@ In den Teilen I und II der Meisterprüfung im Parkettleger-Handwerk hat der Prü
 
 (2) Das Handlungsfeld „Einen Parkettleger-Betrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen; hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen,c)betriebliche Kennzahlen ermitteln und vergleichen,d)Maßnahmen zur Effizienzsteigerung ableiten sowiee)Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen, betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung ableiten sowie Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen; hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten; hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen undd)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen und informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln; hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowiee)Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte und Materialien erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte und Materialien erläutern,
+b) betriebliche Kostenstrukturen überprüfen,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen; hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Parkettleger-Handwerk, planen und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Parkettleger-Handwerk, planen und
+c) betriebliche Kennzahlen ermitteln und vergleichen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen; hierzu zählen insbesondere: a)Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebes, des Lagers, der Werkstatt und der Fahrzeuge, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,d)Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowief)Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen. Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebes, des Lagers, der Werkstatt und der Fahrzeuge, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen, Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen.
+d) Maßnahmen zur Effizienzsteigerung ableiten sowie
+
+e) Stundenverrechnungssätze anhand vorgegebener Kostenstrukturen berechnen,
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten; hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Möglichkeiten der Auftragsbeschaffung darstellen und Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) Informationen über Produkte und über das Leistungsspektrum des Betriebs erstellen und
+
+d) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten,
+
+3. betriebliches Qualitätsmanagement entwickeln; hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Leistungen erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten sowie
+
+e) Maßnahmen zur Rückverfolgbarkeit der eingesetzten Produkte und Materialien erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten, Personalentwicklung planen; hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Parkettleger-Handwerk, planen und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen; hierzu zählen insbesondere:
+
+a) Durchführung einer Gefährdungsbeurteilung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebes, des Lagers, der Werkstatt und der Fahrzeuge, insbesondere unter Berücksichtigung der Vorschriften der Unfallverhütung, des Arbeitsschutzes, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes, planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz, planen und begründen,
+
+d) Instandhaltung von Werkzeugen, Geräten, Maschinen und Fahrzeugen planen,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen, Geräten, Maschinen und Fahrzeugen sowie
+
+f) Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen.
 
 ### § 12 — Gewichtung; Bestehen der Prüfung in Teil II
 

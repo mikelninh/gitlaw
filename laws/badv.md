@@ -26,19 +26,33 @@
 
 Im Sinne dieser Verordnung bezeichnet das Wort
 
-1. Flugplatz: jeden für den allgemeinen Verkehr genehmigten Flugplatz mit gewerblichem Luftverkehr,
+1. Flugplatz:
 
-2. Luftfahrtbehörde: die nach den jeweiligen Vorschriften zuständige Behörde,
+jeden für den allgemeinen Verkehr genehmigten Flugplatz mit gewerblichem Luftverkehr,
 
-3. Nutzer: jede natürliche oder juristische Person, die gewerbsmäßig Fluggäste, Post oder Fracht auf dem Luftweg von oder zu dem betreffenden Flugplatz befördert,
+2. Luftfahrtbehörde:
 
-4. Bodenabfertigungsdienste: die einem Nutzer auf einem Flugplatz erbrachten Dienste nach Anlage 1,
+die nach den jeweiligen Vorschriften zuständige Behörde,
 
-5. Dienstleister: jede natürliche oder juristische Person einschließlich des Flugplatzunternehmers, die einen oder mehrere Bodenabfertigungsdienste für Dritte erbringt,
+3. Nutzer:
 
-6. Selbstabfertigung: den Umstand, daß sich ein Nutzer unmittelbar selbst einen oder mehrere Bodenabfertigungsdienste erbringt, ohne hierfür mit einem Dritten einen Vertrag über die Erbringung solcher Dienste zu schließen. Im Sinne dieser Definition gelten nicht als Dritte in ihrem Verhältnis zueinander Nutzer, von denen einer an dem anderen eine Mehrheitsbeteiligung hält oder bei denen ein und dieselbe Körperschaft an jedem von ihnen eine Mehrheitsbeteiligung hält,
+jede natürliche oder juristische Person, die gewerbsmäßig Fluggäste, Post oder Fracht auf dem Luftweg von oder zu dem betreffenden Flugplatz befördert,
 
-7. Drittland: jeden Staat, der weder Mitgliedstaat der Europäischen Union noch Vertragsstaat eines den Luftverkehr betreffenden Abkommens mit der Europäischen Union ist.
+4. Bodenabfertigungsdienste:
+
+die einem Nutzer auf einem Flugplatz erbrachten Dienste nach Anlage 1,
+
+5. Dienstleister:
+
+jede natürliche oder juristische Person einschließlich des Flugplatzunternehmers, die einen oder mehrere Bodenabfertigungsdienste für Dritte erbringt,
+
+6. Selbstabfertigung:
+
+den Umstand, daß sich ein Nutzer unmittelbar selbst einen oder mehrere Bodenabfertigungsdienste erbringt, ohne hierfür mit einem Dritten einen Vertrag über die Erbringung solcher Dienste zu schließen. Im Sinne dieser Definition gelten nicht als Dritte in ihrem Verhältnis zueinander Nutzer, von denen einer an dem anderen eine Mehrheitsbeteiligung hält oder bei denen ein und dieselbe Körperschaft an jedem von ihnen eine Mehrheitsbeteiligung hält,
+
+7. Drittland:
+
+jeden Staat, der weder Mitgliedstaat der Europäischen Union noch Vertragsstaat eines den Luftverkehr betreffenden Abkommens mit der Europäischen Union ist.
 
 ### § 3 — Bodenabfertigungsdienste
 
@@ -134,15 +148,113 @@ Der Flugplatzunternehmer hält mindestens einmal im Jahr eine gemeinsame Konsult
 
 3. ungünstiger als Dienstleister und Selbstabfertiger aus anderen Drittländern
 
+behandelt, ist das Bundesministerium für Digitales und Verkehr zu unterrichten.
+
 (2) Dieses kann, unbeschadet der internationalen Verpflichtungen der Europäischen Union, die Pflichten, die sich aus der Richtlinie 96/67/EG des Rates vom 15. Oktober 1996 gegenüber den Dienstleistern und Nutzern dieses Drittlandes ergeben, im Einklang mit dem Gemeinschaftsrecht ganz oder teilweise aussetzen.
 
 (3) Das Bundesministerium für Digitales und Verkehr unterrichtet die Kommission der Europäischen Gemeinschaften über Art und Ausmaß der Entscheidung.
 
-### Anlage 1 — (zu § 2 Nr. 4)
+### Anlage 1 — (zu § 2 Nr. 4) Verzeichnis der Bodenabfertigungsdienste
 
-### Anlage 2 — (zu § 7)
+Fundstelle des Originaltextes: BGBl. I 1997, 2888 - 2889
+
+1. Die administrative Abfertigung am Boden/Überwachung umfaßt:
+
+1.1 die Vertretung bei und die Verbindungen zu den örtlichen Behörden und sonstigen Stellen, die im Auftrag des Nutzers getätigten Auslagen und die Bereitstellung von Räumlichkeiten für seine Vertreter,
+
+1.2 die Kontrolle der Verladung, der Nachrichten und der Telekommunikation,
+
+1.3 die Behandlung, Lagerung, Abfertigung und Verwaltung der Ladungen,
+
+1.4 alle sonstigen Überwachungsdienste vor, während und nach dem Flug sowie alle sonstigen vom Nutzer geforderten administrativen Dienste.
+
+2. Die Fluggastabfertigung umfaßt die gesamte Fluggastbetreuung beim Abflug, bei der Ankunft, während des Transits oder bei Anschlußflügen, insbesondere die Kontrolle der Flugscheine und der Reiseunterlagen sowie die Registrierung des Gepäcks und dessen Beförderung bis zu den Sortieranlagen.
+
+3. Die Gepäckabfertigung umfaßt die Behandlung des Gepäcks im Sortierraum, die Sortierung des Gepäcks, seine Vorbereitung für den Abflug, das Be- und Entladen der Fahrzeuge oder Anlagen, mit denen das Gepäck zwischen Flugzeug und Sortierraum befördert wird, sowie die Gepäckbeförderung zwischen Sortierraum und Ausgaberaum.
+
+4. Die Fracht- und Postabfertigung umfaßt:
+
+4.1 in bezug auf die Fracht: bei Ein- und Ausfuhr sowie während des Transits die Behandlung der Fracht, die Bearbeitung der entsprechenden Unterlagen, die Zollformalitäten und alle zwischen den Parteien vereinbarten oder umständehalber erforderlichen Sicherungsmaßnahmen;
+
+4.2 in bezug auf die Post: beim Eingang und Ausgang die Behandlung der Post, die Bearbeitung der entsprechenden Unterlagen und alle zwischen den Parteien vereinbarten oder umständehalber erforderlichen Sicherungsmaßnahmen.
+
+5. Die Vorfelddienste umfassen:
+
+5.1 das Lotsen des Flugzeugs bei der Ankunft und beim Abflug*1),
+
+5.2 die Unterstützung beim Parken des Flugzeugs und die Bereitstellung der entsprechenden Mittel*1),
+
+5.3 die Kommunikation zwischen dem Flugzeug und dem Dienstleister, der die vorfeldseitigen Dienste erbringt*1),
+
+5.4 das Be- und Entladen des Flugzeugs, einschließlich Bereitstellung und Einsatz der erforderlichen Mittel sowie Beförderung der Besatzung und der Fluggäste zwischen Flugzeug und Abfertigungsgebäude, sowie Beförderung des Gepäcks zwischen Flugzeug und Abfertigungsgebäude,
+
+5.5 die Unterstützung beim Anlassen der Triebwerke und die Bereitstellung der entsprechenden Mittel,
+
+5.6 das Bewegen des Flugzeugs beim Abflug und bei der Ankunft, die Bereitstellung und den Einsatz der erforderlichen Mittel,
+
+5.7 die Beförderung, das Ein- und Ausladen der Nahrungsmittel und Getränke in das bzw. aus dem Flugzeug.
+
+6. Die Reinigungsdienste und der Flugzeugservice umfassen:
+
+6.1 die Innen- und Außenreinigung des Flugzeugs, den Toiletten- und Wasserservice,
+
+6.2 die Kühlung und Beheizung der Kabine, die Beseitigung von Schnee und Eis vom Flugzeug, das Enteisen des Flugzeugs,
+
+6.3 die Ausstattung der Kabine mit entsprechender Bordausrüstung und deren Lagerung.
+
+7. Die Betankungsdienste umfassen:
+
+7.1 die Organisation und Durchführung des Be- und Enttankens einschließlich Lagerung, Qualitäts- und Quantitätskontrolle der Lieferungen,
+
+7.2 das Nachfüllen von Öl und anderen Flüssigkeiten.
+
+8. Die Stationswartungsdienste umfassen:
+
+8.1 die routinemäßigen Abläufe vor dem Flug,
+
+8.2 spezielle, vom Nutzer geforderte Tätigkeiten,
+
+8.3 das Vorhalten und die Verwaltung des Wartungsmaterials und der Ersatzteile,
+
+8.4 das Vorhalten einer Abstellposition und/oder einer Halle zur Durchführung der Wartung.
+
+9. Die Flugbetriebs- und Besatzungsdienste umfassen:
+
+9.1 die Vorbereitung des Fluges am Abflugflugplatz oder anderenorts,
+
+9.2 die Hilfe während des Fluges, unter anderem bei einer während des Fluges gegebenenfalls erforderlichen Änderung des Flugablaufs,
+
+9.3 die Dienste nach dem Flug,
+
+9.4 allgemeine Hilfsdienste für die Besatzung.
+
+10. Die Transportdienste am Boden umfassen:
+
+10.1 die Organisation und Abwicklung der Beförderung von Fluggästen, Besatzung, Gepäck, Fracht und Post zwischen verschiedenen Abfertigungsgebäuden eines Flugplatzes, nicht jedoch Beförderungen zwischen dem Flugzeug und einem anderen Ort auf dem Gelände des gleichen Flugplatzes,
+
+10.2 alle speziellen, vom Nutzer verlangten Beförderungsdienste.
+
+11. Die Bordverpflegungsdienste (Catering) umfassen:
+
+11.1 die Verbindungen mit den Lieferanten und der Verwaltung,
+
+11.2 die Lagerung der Nahrungsmittel, der Getränke und des für die Zubereitung erforderlichen Zubehörs,
+
+11.3 die Reinigung des Zubehörs,
+
+11.4 die Vorbereitung und Lieferung der Nahrungsmittel und Getränke sowie des entsprechenden Zubehörs.
+
+----------
+
+*1) Sofern diese Dienste nicht vom Flugverkehrskontrolldienst oder einer Zentralen Vorfeldkontrolle erbracht werden.
+
+### Anlage 2 — (zu § 7) Auswahl-Richtlinie des Bundesministeriums für Digitales und Verkehr
+
+Fundstelle des Originaltextes: BGBl. I 1997, 2889 - 2890; bzgl. der einzelnen Änderungen vgl. Fußnote
 
 1. Grundsätze
+
+(1) Diese Auswahl-Richtlinie ist dann zugrundezulegen, wenn wegen beschränkter Möglichkeiten der Bodenabfertigung nicht alle interessierten Dienstleister tätig werden können, die Bodenabfertigungsdienstleistungen daher auszuschreiben sind und eine Auswahl unter den Bewerbern zu treffen ist (§ 7 Abs. 1 i.V.m. § 3 Abs. 2 bis 5). Sie kann darüber hinaus dann zugrunde gelegt werden, wenn wegen beschränkter Möglichkeiten der Bodenabfertigung eine Auswahl unter den interessierten Selbstabfertigern zu treffen ist (§ 7 Abs. 3 i.V.m. § 3 Abs. 2 bis 5).
 
 (2) Die Verfahren nach dieser Auswahl-Richtlinie müssen sachgerecht, objektiv, transparent und nichtdiskriminierend durchgeführt werden.
 
@@ -151,6 +263,8 @@ Der Flugplatzunternehmer hält mindestens einmal im Jahr eine gemeinsame Konsult
 2. Verfahren
 
 2.1 Festlegung der Bodenabfertigungsdienste nach Art und Umfang
+
+(1) Der Flugplatzunternehmer hat die Bodenabfertigungsdienste, die er gemäß § 7 dem Markt der Bodenabfertigungsdienste öffnet, nach Art und Umfang zu bestimmen. Er kann dazu auch Bündelungen von Bodenabfertigungsdiensten, die in Anlage 1 aufgeführt sind, vornehmen, wenn dies betrieblich geboten erscheint oder zur effizienten Nutzung der Abfertigungskapazität notwendig ist.
 
 (2) Der Flugplatzunternehmer kann die Erbringung der einzelnen oder gebündelten Bodenabfertigungsdienste von einzelnen oder allen der folgenden Begrenzungen abhängig machen:
 
@@ -165,6 +279,36 @@ d) Erbringung durch Selbstabfertiger und/oder Dienstleister.
 (3) Der Flugplatzunternehmer unterrichtet den Nutzerausschuß und den Betriebsrat des Flugplatzunternehmens über seine nach den Absätzen 1 und 2 getroffene Entscheidung, über die beabsichtigte Bekanntmachung, über die Grundzüge und wesentlichen Inhalte der Bewerbungsunterlage sowie über das von ihm vorgeschlagene Auswahlverfahren mit den maßgeblichen Auswahlkriterien.
 
 2.2 Teilnahmewettbewerb
+
+Der Flugplatzunternehmer hat die nach 2.1 festgelegten Bodenabfertigungsdienste im Amtsblatt der Europäischen Gemeinschaften zu veröffentlichen, so daß es jedem Interessenten ermöglicht wird, sich zu bewerben. Die Veröffentlichung muß enthalten:
+
+a) Name, Anschrift, Telefon-, Telegrafen-, Fernschreib- und Telefax-Nummer des Flugplatzunternehmers und gegebenenfalls des Dienstes, von dem zusätzliche Angaben erlangt werden können,
+
+b) Kurzbeschreibung der Bodenabfertigungsdienste mit den wesentlichen Begrenzungen,
+
+c) möglicher Zeitpunkt der Aufnahme der Abfertigungstätigkeit,
+
+d) angestrebte Vertragsdauer für die Abfertigungstätigkeit,
+
+e) gegebenenfalls Hinweis auf Anforderungskatalog, Pflichtenheft und technische Spezifikationen,
+
+f) Einsendefrist für Bewerbung zur Teilnahme am Auswahlverfahren, Zeitpunkt der Einleitung und geschätzter Zeitpunkt des Abschlusses des Auswahlverfahrens,
+
+g) Angaben darüber, wie das Auswahlverfahren festgelegt ist,
+
+h) Angaben darüber, welche Kriterien maßgeblich für die Auswahl sind,
+
+i) Zuschlagskriterien,
+
+j) sonstige Angaben, wie zum Beispiel Referenzen,
+
+k) Tag der Absendung der Bekanntmachung,
+
+l) Tag des Eingangs der Bekanntmachung beim Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften.
+
+2.3 Auswahlverfahren
+
+(1) Der Flugplatzunternehmer stellt den geeigneten Bewerbern die Bewerbungsunterlagen zur Verfügung und fordert sie auf, die erforderlichen Nachweise und Angaben innerhalb einer vorgegebenen Frist zu übermitteln.
 
 (2) Die Bewerbungsunterlagen müssen neben den Angaben gemäß 2.1 und 2.2 auch Angaben darüber enthalten,
 
@@ -182,23 +326,39 @@ d) im Pflichtenheft nach § 8 Abs. 2 möglicherweise verbindlich vorgegebene tec
 
 (5) In den Fällen, in denen der Flugplatzunternehmer selbst gleichartige Bodenabfertigungsdienste erbringt oder ein Unternehmen, das derartige Dienste erbringt, direkt oder indirekt beherrscht oder an einem solchen Unternehmen beteiligt ist, öffnet die Luftfahrtbehörde nach Ablauf der Bewerbungsfrist die eingegangenen Bewerbungen und stellt eine Liste der Bewerber mit eingereichten Unterlagen zusammen. Ein Vertreter des Flughafenunternehmers, ein Vertreter des Nutzerausschusses und ein Vertreter des Betriebsrates des Flugplatzunternehmens sind zu der Öffnung zuzulassen. Diese haben jedoch keinen Anspruch auf Einsicht in die Bewerbungsunterlagen. Die Luftfahrtbehörde bewertet die Bewerbungen anhand der vorher festgelegten maßgeblichen Bewertungskriterien und trifft nach Anhörung des Nutzerausschusses, des Flugplatzunternehmers und des Betriebsrates des Flugplatzunternehmens die Auswahlentscheidung. Die Auswahlentscheidung ist dem Nutzerausschuß, dem Flugplatzunternehmer sowie den Bewerbern bekanntzugeben.
 
-### Anlage 3 — (zu § 8)
+### Anlage 3 — (zu § 8) Anforderungen für die Erbringung von Bodenabfertigungsdiensten
+
+Fundstelle des Originaltextes: BGBl. I 1997, 2890 - 2892; bzgl. der einzelnen Änderungen vgl. Fußnote
 
 1. Anwendungsbereich
 
-(2) Die finanzielle Leistungsfähigkeit des Unternehmens muß gewährleistet sein.
+Die "Anforderungen für die Erbringung von Bodenabfertigungsdiensten" gelten für alle Unternehmer, die als Dienstleister oder Selbstabfertiger auf einem Flugplatz Bodenabfertigungsdienste erbringen oder erbringen wollen.
+
+2. Anforderungen an die Erbringer von Bodenabfertigungsdiensten
+
+A. Zuverlässigkeit, finanzielle Leistungsfähigkeit, fachliche Eignung und Übernahme von Mitarbeitern
+
+(1) Der Unternehmer und die zur Führung der Geschäfte bestellten Personen müssen zuverlässig sein. Die Zuverlässigkeit ist gegeben, wenn der Unternehmer und die zur Führung der Geschäfte bestellten Personen die Gewähr dafür bieten, daß der Betrieb den gesetzlichen Bestimmungen entsprechend geführt wird und die Beschäftigten und die Allgemeinheit bei dem Betrieb des Unternehmens vor Schäden und Gefahren bewahrt bleiben. Die Zuverlässigkeit ist zu verneinen
+
+a) bei einer rechtskräftigen Verurteilung wegen schwerer Verstöße gegen strafrechtliche Vorschriften einschließlich des Wirtschaftsstrafrechts;
+
+b) bei schweren und wiederholten Verstößen gegen arbeits-, arbeitsschutz- oder sozialrechtliche Pflichten, gegen im Interesse der Verkehrs- und Betriebssicherheit erlassene Vorschriften oder gegen umweltschützende Vorschriften.
+
+(2) Die finanzielle Leistungsfähigkeit des Unternehmens muß gewährleistet sein. Die finanzielle Leistungsfähigkeit ist gewährleistet, wenn die zur Aufnahme und ordnungsgemäßen Führung des Betriebes erforderlichen Mittel verfügbar sind. Die finanzielle Leistungsfähigkeit ist insbesondere nicht gewährleistet, wenn
 
 a) erhebliche Rückstände an Steuern oder an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden;
 
 b) dem Flugplatzunternehmer gegenüber erhebliche Rückstände an Gebühren oder Entgelten, Mieten, Pachten oder aus anderen Zahlungsverpflichtungen bestehen, die aus der Nutzung des Flugplatzes und seiner Einrichtungen, einschließlich des Start-/Landebahnsystems, oder aus der vertraglichen Gestattung der Erbringung von Bodenabfertigungsleistungen geschuldet werden.
 
-(3) Der Unternehmer oder die zur Führung der Geschäfte bestellten Personen müssen fachlich geeignet sein.
+(3) Der Unternehmer oder die zur Führung der Geschäfte bestellten Personen müssen fachlich geeignet sein. Fachlich geeignet ist, wer über die zur ordnungsgemäßen Führung eines Bodenabfertigungsunternehmens erforderlichen Kenntnisse verfügt. Eine fachliche Eignung kann entweder
 
 a) durch Prüfung der Industrie- und Handelskammer "Geprüfter Flugzeugabfertiger" und eine mindestens zweijährige leitende Tätigkeit in einem Unternehmen, das Bodenabfertigungsleistungen erbringt, oder
 
 b) durch eine - den Prüfungsinhalten der Industrie- und Handelskammer vergleichbare - Qualifikation und eine mindestens zweijährige leitende Tätigkeit in einem Unternehmen, das Bodenabfertigungsleistungen erbringt, oder
 
 c) durch eine mindestens fünfjährige leitende Tätigkeit in einem Unternehmen, das Bodenabfertigungsleistungen erbringt,
+
+nachgewiesen werden.
 
 (4) Die Voraussetzungen der Absätze 1 bis 3 sind bei Flugplatzunternehmern durch die Erteilung der Betriebsgenehmigung als erfüllt anzusehen.
 
@@ -209,6 +369,8 @@ c) durch eine mindestens fünfjährige leitende Tätigkeit in einem Unternehmen,
 (7) (weggefallen)
 
 B. Anforderung an Betrieb und Einsatz der Mitarbeiter
+
+(1) Die Erbringer von Bodenabfertigungsleistungen haben sich nach Maßgabe der Einteilung durch den Flugplatzunternehmer an der Erfüllung der in Rechtsvorschriften und Regelungen vorgesehenen öffentlichen Leistungsverpflichtung, insbesondere der Betriebspflicht, zu beteiligen. Den Rahmen für diese Beteiligung setzt das Pflichtenheft. Die Einteilung durch den Flugplatzunternehmer muß nichtdiskriminierend, objektiv und transparent vorgenommen werden.
 
 (2) Dienstleister und Selbstabfertiger sind verpflichtet, geltende Umweltschutzvorschriften sowie behördliche Regelungen, insbesondere Genehmigungen und Planfeststellungen zu beachten. Der Flugplatzunternehmer ist verpflichtet, die anderen Dienstleister und die Selbstabfertiger auf die ihm bekannten einschlägigen Vorschriften und Regelungen sowie deren Änderung hinzuweisen oder ihnen diese gegen Erstattung der Kosten bekanntzumachen.
 
@@ -230,6 +392,8 @@ B. Anforderung an Betrieb und Einsatz der Mitarbeiter
 
 4. 375 Millionen Euro für Dienstleistungen nach den Ziffern 7.1 und 7.2 der Anlage 1.
 
+Die nicht allgemein zugänglichen und sicherheitsempfindlichen Bereiche eines Flugplatzes bestimmen sich nach dessen Flughafenbenutzungsordnung oder dem Luftsicherheitsplan.
+
 (8) Das Bestehen der Versicherung nach den Absätzen 6 und 7 ist dem Flugplatzunternehmer jeweils bis zum 15. Januar eines jeden Jahres nachzuweisen. Der Versicherer und der Versicherungspflichtige haben dem Flughafenunternehmer jede Unterbrechung des Versicherungsschutzes sowie jede Beendigung des Versicherungsverhältnisses für die Haftpflichtversicherung des Dienstleisters oder Selbstabfertigers unverzüglich anzuzeigen. Im Falle der Beendigung des Versicherungsverhältnisses oder des fehlenden oder nicht fristgemäßen Nachweises der Versicherung ist der Flughafenunternehmer verpflichtet, seine vertraglichen Beziehungen zu dem Dienstleister oder Selbstabfertiger aus wichtigem Grund zu kündigen.
 
 (9) Erfolgt die Auswahl eines Bodenabfertigungsdienstleisters gemäß § 7 Abs. 1 Satz 3 durch die Genehmigungsbehörde, gilt Absatz 6 entsprechend.
@@ -240,6 +404,298 @@ B. Anforderung an Betrieb und Einsatz der Mitarbeiter
 
 (12) Der Flugplatzunternehmer kann von Dienstleistern und Selbstabfertigern angemessene Kautionen oder Sicherheiten verlangen sowie Finanzierungs- oder Zahlungsbedingungen geltend machen, ohne daß hierdurch Marktzugangshindernisse entstehen.
 
-### Anlage 4 — (zu § 5)
+### Anlage 4 — (zu § 5) Anforderungen an eine Geschäftsordnung für den Nutzerausschuß
+
+Fundstelle des Originaltextes: BGBl. I 1997, 2892 - 2893
+
+Die Geschäftsordnung, die sich der Nutzerausschuß eines Flugplatzes gemäß § 5 Abs. 1 zu geben hat, hat folgende Grundsätze zu beachten:
+
+1. Aufgaben des Nutzerausschusses
+
+1.1 Der Nutzerausschuß nimmt die ihm übertragenen Aufgaben gemäß der Bodenabfertigungsdienst-Verordnung wahr.
+
+1.2 Die Angelegenheiten werden durch Beschlußfassung in einer Versammlung der Nutzer geregelt.
+
+1.3 Kommt trotz ordnungsgemäßer Zuleitung einer Beschlußvorlage an den Nutzerausschuß kein Beschluß zustande, gilt dies als Zustimmung zur Beschlußvorlage.
+
+2. Mitglieder des Nutzerausschusses
+
+2.1 Mitglied des Nutzerausschusses ist jeder Nutzer, der gewerbsmäßig Fluggäste, Post oder Fracht auf dem Luftweg von oder zu diesem Flugplatz befördert.
+
+2.2 Luftfahrtunternehmer gemäß 2.1, die ausschließlich Luftfahrzeuge mit unter 10 Tonnen Höchststartgewicht oder ohne Motorantrieb oder mit weniger als 20 Sitzplätzen betreiben oder die weniger als 10 Starts bzw. Landungen an diesem Flugplatz innerhalb der letzten abgeschlossenen Flugplanperiode aufweisen, können sich nur durch einen gemeinsamen Vertreter vertreten lassen. Dieser ist Mitglied des Nutzerausschusses.
+
+2.3 Jedes Mitglied kann entscheiden, ob es sich bei den Sitzungen des Ausschusses vertreten lassen möchte. Mit der Vertretung betraut werden können Mitglieder oder Luftfahrtorganisationen. Ein Vertreter darf nicht mehr als 49 vom Hundert der Stimmen auf sich vereinigen.
+
+3. Organisation
+
+3.1 Die Sitzungen des Nutzerausschusses werden vom Vorsitzenden bzw. im Verhinderungsfall von seinem Stellvertreter geleitet.
+
+3.2 Der Vorsitzende und zwei Stellvertreter werden durch die Mitglieder aus ihrer Mitte für jeweils zwei Jahre gewählt. Sie vertreten den Nutzerausschuß gegenüber Dritten.
+
+Das Nähere regelt der Nutzerausschuß.
+
+3.3 Verantwortlicher Organisator für die Durchführung der Sitzungen des Nutzerausschusses ist die Luftfahrtbehörde oder der Flugplatzunternehmer, soweit ihm die Luftfahrtbehörde diese Aufgaben übertragen hat.
+
+3.4 Der Organisator ist zuständig für die Erstellung von Einladung und Tagesordnung, für die schriftliche oder elektronische Protokollierung der Sitzungen des Nutzerausschusses sowie für die Bereitstellung des Sitzungsraumes. Die Einladung zu den Sitzungen erfolgt schriftlich mit einer Frist von drei Wochen, es sei denn, der Vorsitzende hält eine kürzere Frist für geboten. Der Termin der Sitzung wird im Einvernehmen mit dem Vorsitzenden festgelegt. Die Niederschrift ist vom Leiter der Sitzung zu unterzeichnen.
+
+3.5 Die Sitzung des Nutzerausschusses wird vom Organisator mindestens einmal im Jahr einberufen. Sie muß vom Organisator einberufen werden, wenn
+
+- die Mitwirkung des Nutzerausschusses gemäß 1.1 erforderlich ist oder
+
+- dies schriftlich oder elektronisch unter Angabe des Zwecks und der Gründe von mehr als einem Viertel der Mitglieder des Nutzerausschusses verlangt wird oder
+
+- der Vorsitzende aus anderen Gründen die Einberufung für erforderlich hält.
+
+4. Beschlußfassung
+
+4.1 Beschlüsse einschließlich Wahlen können nur gefaßt werden, wenn die geplante Beschlußfassung mit der Tagesordnung vorab bekanntgemacht worden ist.
+
+4.2 Der Nutzerausschuß ist beschlußfähig, wenn mehr als die Hälfte seiner Mitglieder auf der Sitzung vertreten sind.
+
+4.3 Ist Beschlußfähigkeit nicht gegeben, beruft der Vorsitzende eine neue Sitzung mit dem gleichen Gegenstand ein. Diese ist ohne Rücksicht auf die Zahl der erschienenen Mitglieder beschlußfähig.
+
+4.4 Die Beschlußfassung zur Wahl des Vorsitzenden und seiner Stellvertreter sowie zur Geschäftsordnung erfolgt mit der Mehrheit der Stimmen der Mitglieder des Nutzerausschusses. Änderungen der Geschäftsordnung bedürfen der Zustimmung von zwei Dritteln der Mitglieder. Bei einer Entscheidung über die Geschäftsordnung ist eine Vertretung mit Ausnahme der Vertretung gemäß 2.2 nicht zulässig.
+
+4.5 Alle anderen Beschlüsse werden aufgrund von Stimmrechten, deren Gewichtung sich am Anteil des entsprechenden Nutzers am Gesamtverkehrsaufkommen der letzten abgeschlossenen Flugbahnperiode dieses Flugplatzes orientiert, gefaßt. Ein einzelner Nutzer oder ein Mitglied gemäß 2.2 darf dabei nicht mehr als 49 vom Hundert der Stimmenanteile auf sich vereinigen.
+
+Das Nähere regelt der Nutzerausschuß.
+
+5. Kosten
+
+5.1 Jedes Mitglied trägt seine Kosten selbst. Die Auslagen für Organisation, Vorlagen und Abwicklung werden auf die Mitglieder umgelegt.
+
+Das Nähere zum Umlageverfahren regelt der Nutzerausschuß.
+
+6. Nutzerausschüsse bei kleineren Flugplätzen
+
+Die zuständigen Luftfahrtbehörden können für Flugplätze mit weniger als 2 Millionen Fluggästen im Jahr vereinfachte Regelungen treffen, mit denen die Rechte der Nutzer auf andere Weise sichergestellt werden. Diese Regelungen müssen dem Sinn der Bodenabfertigungsdienst-Verordnung und der vorstehenden Anforderungen an eine Geschäftsordnung entsprechen.
 
 ### Anlage 5 — (zu § 3 Abs. 2)
+
+(Fundstelle: BGBl. I 1997, 2893 - 2899, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Frankfurt (FRA) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | 2 | 2 |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | unbegrenzt |  |
+| 7 | Betankungsdienste | unbegrenzt |  |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen München (MUC) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | 2 | 2 |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 4 | 4 |
+| 7 | Betankungsdienste | 2 | 2 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Düsseldorf (DUS) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 3 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) |  |  |
+| 4.1 | in Bezug auf Fracht ohne Zolllagerbetrieb | 2 | 3 |
+| 4.2 | in Bezug auf Post | Postabfertigung entfällt | Postabfertigung entfällt |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | unbegrenzt | unbegrenzt |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | unbegrenzt | 6 |
+| 5.4 | Be- und Entladung sowie Beförderung Fluggast/Gepäck Beförderung Besatzung | 2 unbegrenzt | 3 unbegrenzt |
+| 5.5 | Anlassen/Triebwerke | 2 | 3 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 3 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 2 | 4 |
+| 7 | Betankungsdienste |  |  |
+| 7.1 | Be- und Enttanken | 2 | 4 |
+| 7.2 | Nachfüllen von Öl und anderen Flüssigkeiten | unbegrenzt | unbegrenzt |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Hamburg (HAM) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) |  |  |
+| 4.1 | in bezug auf Fracht | 2 | 2 |
+| 4.2 | in bezug auf Post | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Dienstleister | unbegrenzt |  |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 3 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | unbegrenzt | unbegrenzt |
+| 7 | Betankungsdienste | 2 | 2 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Stuttgart (STR) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) |  |  |
+| 4.1 | Fracht | 2 | 2 |
+| 4.2 | Post | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | unbegrenzt | unbegrenzt |
+| 5.4 | Be- und Entladung sowie Beförderung Fluggast/Gepäck ausgenommen Beförderung Besatzung | 2 unbegrenzt | 2 unbegrenzt |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | unbegrenzt | unbegrenzt |
+| 7 | Betankungsdienste |  |  |
+| 7.1 | Be- und Enttanken | 2 | 3 |
+| 7.2 | Nachfüllen Öl und andere Flüssigkeiten | 2 | 3 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Köln-Bonn (CGN) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | 2 | 2 |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 2 | 2 |
+| 7 | Betankungsdienste | 2 | 2 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Hannover (HAJ) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | 2 | 2 |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 2 | 3 |
+| 7 | Betankungsdienste | 2 | 8 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Nürnberg (NUE) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| 5.3 | Kommunikation Flugzeug/Abfertiger |  |  |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 3 | 3 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 4 | 4 |
+| 7 | Betankungsdienste | 3 | 3 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Leipzig (LEJ) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | unbegrenzt | unbegrenzt |
+| 5.1 bis 5.6 | Vorfelddienste | unbegrenzt | unbegrenzt |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 2 | 2 |
+| 7 | Betankungsdienste | unbegrenzt | unbegrenzt |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im Einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Berlin-Brandenburg (BER) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 3 | 3 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 3 | 3 |
+| 5.1 | Lotsen | 3 | 3 |
+| 5.2 | Unterstützen beim Parken | 3 | 3 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | 3 | 3 |
+| 5.4 | Be- und Entladung sowie Beförderung Fluggast/Gepäck Beförderung Besatzung | 3 unbegrenzt | 3 unbegrenzt |
+| 5.5 | Anlassen/Triebwerke | 3 | 3 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen (mit Ausnahme sogenannter Werftschlepps) | 3 | 3 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | unbegrenzt | unbegrenzt |
+| 7 | Betankungsdienste | unbegrenzt | unbegrenzt |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Dresden (DRS) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | unbegrenzt | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | unbegrenzt | 2 |
+| 5 | Vorfelddienste | unbegrenzt | 2 |
+| 7 | Betankungsdienste | unbegrenzt | 2 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Bremen (BRE) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | 2 | 2 |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | 2 | 2 |
+| 5.1 | Lotsen | 2 | 2 |
+| 5.2 | Unterstützen beim Parken | 2 | 2 |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | unbegrenzt |  |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | 2 | 2 |
+| 5.5 | Anlassen/Triebwerke | 2 | 2 |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 2 | 2 |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 3 | 3 |
+| 7 | Betankungsdienste | 2 | 3 |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Münster/Osnabrück (FMO) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+|  | Dienst gemäß Anlage 1 | Zahl der Selbstabfertiger | Zahl der Drittabfertiger |
+| --- | --- | --- | --- |
+| 3 | Gepäckabfertigung | unbegrenzt | entfällt |
+| 4 | Fracht- und Postabfertigung (Beförderung zwischen Flugplatz und Flugzeug) | unbegrenzt | entfällt |
+| 5.1 | Lotsen | unbegrenzt | entfällt |
+| 5.2 | Unterstützen beim Parken | unbegrenzt | entfällt |
+| 5.3 | Kommunikation Flugzeug/Abfertiger | unbegrenzt | entfällt |
+| 5.4 | Be- und Entladung sowie Beförderung Besatzung/Fluggast/Gepäck | unbegrenzt | entfällt |
+| 5.5 | Anlassen/Triebwerke | unbegrenzt | entfällt |
+| 5.6 | Bewegen des Flugzeugs/Bereitstellen | 3 | entfällt |
+| 5.7 | Beförderung, Ein-/Ausladen von Nahrungsmitteln/Getränken | 3 | entfällt |
+| 7 | Betankungsdienste | 3 | entfällt |
+
+Die angegebenen Festlegungen der Zahl der zuzulassenden Selbst- bzw. Drittabfertiger sind nur insoweit maßgeblich, als nicht im einzelnen aufgrund anderer Bestimmungen der Bodenabfertigungsdienst-Verordnung eine andere Zahl festgelegt oder der Zugang nicht geöffnet ist.
+
+Die Zahl der zuzulassenden Selbstabfertiger und Drittabfertiger ist auf dem Flughafen Berlin-Tempelhof (THF) bei den folgenden Bodenabfertigungsdiensten (gemäß Anlage 1) jeweils festgelegt auf:
+
+(weggefallen)
+
+Anmerkung: Bestimmungen für Drittabfertiger gelten erst ab Jahr 2001.

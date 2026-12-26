@@ -22,11 +22,25 @@ Auf Grund
 
 - des § 19 Nr. 10 Buchstabe d des Kaffeesteuergesetzes vom 21. Dezember 1992 (BGBl. I S. 2150, 2199), der durch Artikel 7 Nr. 16 Buchstabe b und g Doppelbuchstabe dd des Gesetzes vom 12. Juli 1996 (BGBl. I S. 962) geändert worden ist,
 
+verordnet das Bundesministerium der Finanzen:
+
 ### § 1 — Steuerbefreiungen
 
 (1) Verbrauchsteuerpflichtige Waren, die aus einem Drittland oder Drittgebiet in das Steuergebiet eingeführt werden, sind, soweit in den §§ 2 und 3 nichts Abweichendes bestimmt ist, von den besonderen Verbrauchsteuern befreit, wenn sie bei ihrer Einfuhr in das Zollgebiet der Gemeinschaft zollfrei sind
 
-1. nach der Verordnung (EG) Nr. 1186/2009 des Rates vom 16. November 2009 über das gemeinschaftliche System der Zollbefreiungen (ABl. L 324 vom 10.12.2009, S. 23) in der jeweils geltenden Fassung, gemäß a)den Artikeln 74 bis 80 (Einfuhren zugunsten von Katastrophenopfern),b)Artikel 85 (Einfuhren zum persönlichen Gebrauch von Staatsoberhäuptern),c)Artikel 86 (Einfuhren von Warenmustern oder -proben von geringem Wert),d)den Artikeln 95 bis 101 (Einfuhren zu Prüfungs-, Analyse- oder Versuchszwecken),e)Artikel 104 Buchstabe d (Einfuhren von Waren als Beweisstücke oder zu ähnlichen Zwecken),f)den Artikeln 107 bis 111 (Einfuhren von Treib- und Schmierstoffen in Straßenkraftfahrzeugen und Spezialcontainern), den Artikeln 74 bis 80 (Einfuhren zugunsten von Katastrophenopfern), Artikel 85 (Einfuhren zum persönlichen Gebrauch von Staatsoberhäuptern), Artikel 86 (Einfuhren von Warenmustern oder -proben von geringem Wert), den Artikeln 95 bis 101 (Einfuhren zu Prüfungs-, Analyse- oder Versuchszwecken), Artikel 104 Buchstabe d (Einfuhren von Waren als Beweisstücke oder zu ähnlichen Zwecken), den Artikeln 107 bis 111 (Einfuhren von Treib- und Schmierstoffen in Straßenkraftfahrzeugen und Spezialcontainern),
+1. nach der Verordnung (EG) Nr. 1186/2009 des Rates vom 16. November 2009 über das gemeinschaftliche System der Zollbefreiungen (ABl. L 324 vom 10.12.2009, S. 23) in der jeweils geltenden Fassung, gemäß
+
+a) den Artikeln 74 bis 80 (Einfuhren zugunsten von Katastrophenopfern),
+
+b) Artikel 85 (Einfuhren zum persönlichen Gebrauch von Staatsoberhäuptern),
+
+c) Artikel 86 (Einfuhren von Warenmustern oder -proben von geringem Wert),
+
+d) den Artikeln 95 bis 101 (Einfuhren zu Prüfungs-, Analyse- oder Versuchszwecken),
+
+e) Artikel 104 Buchstabe d (Einfuhren von Waren als Beweisstücke oder zu ähnlichen Zwecken),
+
+f) den Artikeln 107 bis 111 (Einfuhren von Treib- und Schmierstoffen in Straßenkraftfahrzeugen und Spezialcontainern),
 
 2. nach den Artikeln 185 bis 187 der Verordnung (EWG) Nr. 2913/92 des Rates vom 12. Oktober 1992 zur Festlegung des Zollkodex der Gemeinschaften (ABl. L 302 vom 19.10.1992, S. 1, L 79 vom 1.4.1993, S. 84, L 97 vom 18.4.1996, S. 38, L 321 vom 12.12.1996, S. 23), die zuletzt durch die Verordnung (EG) Nr. 1791/2006 (ABl. L 363 vom 20.12.2006, S. 1) geändert worden ist, in der jeweils geltenden Fassung, sowie nach den Artikeln 844 bis 856 der Verordnung (EWG) Nr. 2454/93 der Kommission vom 2. Juli 1993 mit Durchführungsvorschriften zu der Verordnung (EWG) Nr. 2913/92 des Rates zur Festlegung des Zollkodex der Gemeinschaften (ABl. L 253 vom 11.10.1992, S. 1, L 268 vom 19.10.1994, S. 32, L 180 vom 19.7.1996, S. 34, L 156 vom 13.6.1997, S. 59, L 111 vom 29.4.1999, S. 88), die zuletzt durch die Verordnung (EG) Nr. 430/2010 (ABl. L 125 vom 21.5.2010, S. 10) geändert worden ist, in der jeweils geltenden Fassung,
 

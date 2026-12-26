@@ -1,5 +1,4 @@
-# Gesetz zur Reform des Vermögensteuerrechts und zur Änderung anderer
-Steuergesetze
+# Gesetz zur Reform des Vermögensteuerrechts und zur Änderung anderer Steuergesetze
 
 **Abkürzung:** VStRG
 **Ausfertigungsdatum:** 1974-04-17

@@ -7,15 +7,29 @@
 
 ### § 1 — Begriffsbestimmungen
 
+Im Sinne dieses Gesetzes ist Verbringen in das Inland: jedes Verbringen aus einem anderen Mitgliedstaat der Europäischen Union in das Inland, Einfuhr: Verbringen aus einem Drittland in das Inland, Zucht: jede Vermehrung von Hunden, Handel: jede Abgabe von Hunden gegen Entgelt, Gefährlicher Hund: Hunde der Rassen Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier und deren Kreuzungen sowie nach Landesrecht bestimmte Hunde.
+
 ### § 2 — Einfuhr- und Verbringungsverbot
 
 (1) Hunde der Rassen Pitbull-Terrier, American Staffordshire-Terrier, Staffordshire-Bullterrier, Bullterrier sowie deren Kreuzungen untereinander oder mit anderen Hunden dürfen nicht in das Inland eingeführt oder verbracht werden. Hunde weiterer Rassen sowie deren Kreuzungen untereinander oder mit anderen Hunden, für die nach den Vorschriften des Landes, in dem der Hund ständig gehalten werden soll, eine Gefährlichkeit vermutet wird, dürfen aus dem Ausland nicht in dieses Land eingeführt oder verbracht werden.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. vorzuschreiben,a)dass bestimmte Hunde nur über bestimmte nach tierseuchenrechtlichen Vorschriften eingerichtete Grenzkontrollstellen in das Inland eingeführt werden dürfen oder bei diesen Grenzkontrollstellen vorzuführen sind, b)dass das beabsichtigte Einführen bestimmter Hunde binnen einer zu bestimmenden Frist bei der zuständigen Grenzkontrollstelle anzumelden ist. dass bestimmte Hunde nur über bestimmte nach tierseuchenrechtlichen Vorschriften eingerichtete Grenzkontrollstellen in das Inland eingeführt werden dürfen oder bei diesen Grenzkontrollstellen vorzuführen sind, dass das beabsichtigte Einführen bestimmter Hunde binnen einer zu bestimmenden Frist bei der zuständigen Grenzkontrollstelle anzumelden ist.
+1. vorzuschreiben,
 
-2. Vorschriften übera)die Überwachung des Verbringens oder der Einfuhr, b)die Maßnahmen, die zu ergreifen sind, wenn Hunde nicht den Anforderungen nach diesem Gesetz entsprechen, sowie c)das Verfahren die Überwachung des Verbringens oder der Einfuhr, die Maßnahmen, die zu ergreifen sind, wenn Hunde nicht den Anforderungen nach diesem Gesetz entsprechen, sowie das Verfahren zu erlassen.
+a) dass bestimmte Hunde nur über bestimmte nach tierseuchenrechtlichen Vorschriften eingerichtete Grenzkontrollstellen in das Inland eingeführt werden dürfen oder bei diesen Grenzkontrollstellen vorzuführen sind,
+
+b) dass das beabsichtigte Einführen bestimmter Hunde binnen einer zu bestimmenden Frist bei der zuständigen Grenzkontrollstelle anzumelden ist.
+
+2. Vorschriften über
+
+a) die Überwachung des Verbringens oder der Einfuhr,
+
+b) die Maßnahmen, die zu ergreifen sind, wenn Hunde nicht den Anforderungen nach diesem Gesetz entsprechen, sowie
+
+c) das Verfahren
+
+zu erlassen.
 
 3. Ausnahmen von Absatz 1 ganz oder teilweise zuzulassen oder zu gewähren sowie die Voraussetzungen und das Verfahren zu regeln.
 
@@ -29,7 +43,13 @@
 
 1. Grundstücke, Geschäftsräume, Wirtschaftsgebäude und Transportmittel des Auskunftspflichtigen während der Geschäfts- oder Betriebszeit betreten,
 
-2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnunga)die in Nummer 1 bezeichneten Grundstücke, Geschäftsräume, Wirtschaftsgebäude und Transportmittel außerhalb der dort genannten Zeiten,b)Wohnräume des Auskunftspflichtigen die in Nummer 1 bezeichneten Grundstücke, Geschäftsräume, Wirtschaftsgebäude und Transportmittel außerhalb der dort genannten Zeiten, Wohnräume des Auskunftspflichtigen betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt,
+2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung
+
+a) die in Nummer 1 bezeichneten Grundstücke, Geschäftsräume, Wirtschaftsgebäude und Transportmittel außerhalb der dort genannten Zeiten,
+
+b) Wohnräume des Auskunftspflichtigen
+
+betreten; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt,
 
 3. Unterlagen einsehen,
 
@@ -84,3 +104,5 @@ Ist eine Straftat nach § 5 oder eine Ordnungswidrigkeit nach § 6 Abs. 1 begang
 1. Hunde und sonstige Gegenstände, auf die sich die Straftat oder Ordnungswidrigkeit bezieht, und
 
 2. Hunde und sonstige Gegenstände, die durch die Straftat oder Ordnungswidrigkeit hervorgebracht oder zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden. § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.

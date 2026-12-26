@@ -32,6 +32,16 @@ Die Leistungsträger haben einen nachträglichen Erstattungsanspruch gegenüber 
 
 5. Versicherungsleistungen, die aufgrund von Maßnahmen zur Bekämpfung übertragbarer Krankheiten nach dem Fünften Abschnitt des Infektionsschutzgesetzes an soziale Dienstleister für den Zeitraum der Zuschussgewährung gezahlt werden (Betriebsschließungs- oder Allgefahrenversicherungen), abzüglich der in den zwölf Monaten vor Beginn des Versicherungsfalls für diese Versicherungen geleisteten Beiträge
 
+tatsächlich zugeflossen sind (bereite Mittel). Satz 1 gilt entsprechend, wenn die sozialen Dienstleister als Vorsorge- oder Rehabilitationseinrichtungen folgende Vergütungen erhalten haben:
+
+1. Vergütungen nach § 22 des Krankenhausfinanzierungsgesetzes für die vollstationäre Behandlung von Patientinnen und Patienten, die einer nicht aufschiebbaren akutstationären Krankenhausversorgung nach § 39 des Fünften Buches Sozialgesetzbuch bedurften,
+
+2. Vergütungen nach § 149 Absatz 1 des Elften Buches Sozialgesetzbuch für die Kurzzeitpflege von Pflegebedürftigen, ohne dass gleichzeitig eine Maßnahme der medizinischen Vorsorge oder Rehabilitation für eine Pflegeperson erbracht wurde, oder
+
+3. Vergütungen nach § 149 Absatz 3 des Elften Buches Sozialgesetzbuch für die pflegerische Versorgung von bereits vollstationär versorgten Pflegebedürftigen.
+
+Ansprüche und Forderungen, die nicht zu tatsächlichen monatlichen Geldzuflüssen führen, sind keine bereiten Mittel. Der Erstattungsanspruch entsteht erst dann, wenn die Leistungsträger vollständige Kenntnis von den Tatsachen nach Satz 1 oder Satz 2 erlangen und frühestens drei Monate nach der letzten Zuschusszahlung des maßgeblichen Zeitraumes der Zuschussgewährung; er überschreitet nicht die Höhe der insgesamt geleisteten Zuschüsse. Mit jedem Kalenderjahr beginnt ein neuer Zeitraum der Zuschussgewährung. Die sozialen Dienstleister haben gegenüber dem zuschussgewährenden Leistungsträger den Zufluss vorrangiger Mittel nach Satz 1 und nach Satz 2 anzuzeigen. Die Stellen, die vorrangige Mittel nach Satz 1 oder nach Satz 2 erbringen, haben auf Ersuchen eines Leistungsträgers diesem die für die Feststellung seines nachträglichen Erstattungsanspruchs erforderlichen Informationen, einschließlich personenbezogener Daten, über die geleisteten vorrangigen Mittel mitzuteilen.
+
 ### § 5 — Zuständigkeit und Geltungsdauer; Verordnungsermächtigung
 
 Die Länder bestimmen die zuständigen Behörden für die Aufgabenwahrnehmung nach diesem Gesetz, soweit sich auch die Zuständigkeit der Leistungsträger für die Aufgabenausführung im Sozialgesetzbuch nach Landesrecht richtet; dabei können die Länder auch eine gegenüber § 3 Satz 5 nach oben abweichende Höchstgrenze für die Zuschusshöhe bestimmen. Die übrigen Leistungsträger können im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales, im Bereich des Aufenthaltsgesetzes zusätzlich im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat, eine von § 3 Satz 5 nach oben abweichende Höchstgrenze für die Zuschusshöhe bestimmen. Der besondere Sicherstellungsauftrag endet mit Ablauf des 30. Juni 2022. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates den besonderen Sicherstellungsauftrag bis zum 23. September 2022 zu verlängern

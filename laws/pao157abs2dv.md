@@ -18,7 +18,9 @@ Die in der Anlage aufgeführten Berufe der dort bezeichneten Staaten und Gebiete
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Patentanwaltsberufe in Staaten und Gebieten, die Mitglieder der Welthandelsorganisation sind
+
+(Fundstelle: BGBl. I 2022, 1400; bzgl. einzelner Änderungen vgl. Fußnote)
 
 – in Israel: Orech Patentim, עורך פטנטים
 

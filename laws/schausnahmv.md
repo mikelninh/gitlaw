@@ -48,7 +48,11 @@ Im Sinne dieser Verordnung ist
 
 5. (weggefallen)
 
-6. eine getestete Person eine asymptomatische Person, die a)das sechste Lebensjahr noch nicht vollendet hat oderb)im Besitz eines auf sie ausgestellten Testnachweises im Sinne von § 22a Absatz 3 des Infektionsschutzgesetzes ist, das sechste Lebensjahr noch nicht vollendet hat oder im Besitz eines auf sie ausgestellten Testnachweises im Sinne von § 22a Absatz 3 des Infektionsschutzgesetzes ist,
+6. eine getestete Person eine asymptomatische Person, die
+
+a) das sechste Lebensjahr noch nicht vollendet hat oder
+
+b) im Besitz eines auf sie ausgestellten Testnachweises im Sinne von § 22a Absatz 3 des Infektionsschutzgesetzes ist,
 
 7. (weggefallen)
 

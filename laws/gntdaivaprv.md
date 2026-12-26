@@ -46,6 +46,8 @@ Das Studium vermittelt in enger Verbindung von Wissenschaft und Praxis die wisse
 
 2. einer weiteren Beamtin oder einem weiteren Beamten des höheren oder gehobenen nichttechnischen Verwaltungsdienstes des Bundes.
 
+In begründeten Fällen kann auch eine Tarifbeschäftigte oder ein Tarifbeschäftigter je Kommission zum Mitglied der Auswahlkommission bestellt werden, sofern sie oder er über vergleichbare einschlägige Kenntnisse verfügt. Die Mitglieder der Auswahlkommission sind unabhängig und nicht weisungsgebunden. Die Auswahlkommission entscheidet mit Stimmenmehrheit. Eine Stimmenthaltung ist nicht zulässig. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag. Die Mitglieder und Ersatzmitglieder der Auswahlkommission werden von der Hochschule für die Dauer von drei Jahren bestellt. Wiederbestellung ist zulässig.
+
 (4a) (weggefallen)
 
 (5) Bei Bedarf können mehrere Kommissionen eingerichtet werden. In diesen Fällen ist sicherzustellen, dass gleiche Auswahlmaßstäbe angelegt werden.
@@ -176,6 +178,8 @@ Die Diplomprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 3. mindestens eine Prüfende oder ein Prüfender eine Lehrkraft der Hochschule ist.
 
+Die Prüfenden werden bestellt, sobald das Thema der Diplomarbeit ausgegeben worden ist.
+
 (6) Für die mündliche Abschlussprüfung richtet das Prüfungsamt eine Prüfungskommission ein. Diese besteht aus
 
 1. einer Beamtin oder einem Beamten des höheren nichttechnischen Verwaltungsdienstes des Bundes oder einer hauptamtlichen Lehrkraft der Hochschule als Vorsitzender oder Vorsitzendem,
@@ -183,6 +187,8 @@ Die Diplomprüfung ist die Laufbahnprüfung. Sie besteht aus
 2. einer Beamtin oder einem Beamten des höheren Dienstes als Beisitzerin oder Beisitzer und Vertretung der oder des Vorsitzenden und
 
 3. drei weiteren Beamtinnen oder Beamten des gehobenen oder höheren Dienstes als Beisitzenden, von denen mindestens eine Beamtin oder ein Beamter dem gehobenen oder höheren nichttechnischen Verwaltungsdienst des Bundes angehört.
+
+Prüfende können auch Tarifbeschäftigte sein, sofern sie über eine entsprechende Qualifikation verfügen. Zwei Mitglieder der Prüfungskommission sollen Lehrkräfte der Hochschule sein.
 
 (7) Abweichend von Absatz 6 Satz 2 bis 4 können von den fünf Mitgliedern der Prüfungskommission für die mündliche Abschlussprüfung höchstens drei Prüfende auch Lehrbeauftragte sein, die weder Beamtinnen oder Beamte noch Arbeitnehmerinnen oder Arbeitnehmer des Bundes sind, wenn sie
 
@@ -217,6 +223,8 @@ Die Diplomprüfung ist die Laufbahnprüfung. Sie besteht aus
 6. eine mündliche Prüfung oder
 
 7. ein Kurzvortrag.
+
+Soweit sich ein Leistungstest hierfür eignet, können Prüfungsaufgaben elektronisch gestellt, bearbeitet und bewertet werden. Die Hochschule gewährleistet die Integrität und Authentizität der Daten und die automatische Protokollierung und stellt sicher, dass die Daten eindeutig identifiziert und unverwechselbar und dauerhaft den Studierenden zugeordnet werden können.
 
 (4a) (weggefallen)
 
@@ -282,6 +290,27 @@ Die Diplomprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 (1) Prüfungen und Prüfungsteile werden mit Rangpunkten und Noten bewertet.
 
+(2) Dem prozentualen Anteil der Punktwerte werden die Rangpunkte und Noten wie folgt zugeordnet:
+
+| Prozentualer Anteil der Punktwerte an der erreichbaren Gesamtpunktzahl | Rang- punkte | Note |
+| --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut |
+| 87,50 bis 93,69 | 14 |  |
+| 83,40 bis 87,49 | 13 | gut |
+| 79,20 bis 83,39 | 12 |  |
+| 75,00 bis 79,19 | 11 |  |
+| 70,90 bis 74,99 | 10 | befriedigend |
+| 66,70 bis 70,89 | 9 |  |
+| 62,50 bis 66,69 | 8 |  |
+| 58,40 bis 62,49 | 7 | ausreichend |
+| 54,20 bis 58,39 | 6 |  |
+| 50,00 bis 54,19 | 5 |  |
+| 41,70 bis 49,99 | 4 | nicht ausreichend |
+| 33,40 bis 41,69 | 3 |  |
+| 25,00 bis 33,39 | 2 |  |
+| 12,50 bis 24,99 | 1 |  |
+| 0,00 bis 12,49 | 0 |  |
+
 (3) Rangpunkte und Durchschnittsrangpunktzahlen werden auf zwei Dezimalstellen ohne Auf- oder Abrundung berechnet. Werden Prüfungen von zwei Prüfenden bewertet, wird bei abweichenden Bewertungen das arithmetische Mittel gebildet.
 
 (4) Besteht eine Modulprüfung aus mehreren Prüfungsteilen, errechnet sich die Note der Modulprüfung als arithmetisches Mittel der Rangpunktzahlen für die Prüfungsteile.
@@ -330,6 +359,28 @@ Die Diplomprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 (1) Die Laufbahnprüfung ist bestanden, wenn die Modulprüfungen und die Diplomarbeit jeweils mit mindestens fünf Rangpunkten bewertet worden sind und in der Zwischenprüfung sowie der mündlichen Abschlussprüfung jeweils mindestens die Durchschnittsrangpunktzahl 5 erreicht wurde.
 
+(2) Die Gesamtnote der Laufbahnprüfung entspricht der abschließenden Rangpunktzahl. Die abschließende Rangpunktzahl wird aus den Bewertungen der Zwischenprüfung, der Modulprüfungen, der Diplomarbeit und der mündlichen Abschlussprüfung errechnet; die Bewertungen sind wie folgt zu gewichten:
+
+| 1. | das Ergebnis der Zwischenprüfung mit | 5 Prozent, |
+| --- | --- | --- |
+
+| 2. | das arithmetische Mittel der Bewertungen der sechs Module des Hauptstudiums, in denen eine Klausur mit einer Bearbeitungszeit von 240 Minuten geschrieben worden ist, mit | 25 Prozent, |
+| --- | --- | --- |
+
+| 3. | das arithmetische Mittel der Bewertungen der übrigen Module der Fachstudien mit | 25 Prozent, |
+| --- | --- | --- |
+
+| 4. | das arithmetische Mittel der Bewertungen der Module der Praktika mit | 15 Prozent, |
+| --- | --- | --- |
+
+| 5. | die Bewertung der Diplomarbeit mit | 10 Prozent, |
+| --- | --- | --- |
+
+| 6. | die Bewertung der mündlichen Abschlussprüfung mit | 20 Prozent. |
+| --- | --- | --- |
+
+Ist die abschließende Rangpunktzahl höher als 5, wird sie kaufmännisch auf eine ganze Zahl gerundet. Die Zuordnung der Gesamtnote erfolgt nach § 16 Absatz 2.
+
 (2a) (weggefallen)
 
 (3) Im Anschluss an die Beratung der Prüfungskommission zur mündlichen Abschlussprüfung teilt die oder der Vorsitzende den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die erreichten Rangpunkte mit und erläutert sie auf Wunsch kurz mündlich.
@@ -368,6 +419,8 @@ Die Diplomprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 5. eine Ausfertigung des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung.
 
+Die Prüfungsakten werden von der Hochschule mindestens fünf und höchstens zehn Jahre aufbewahrt.
+
 (2) Die Beamtinnen und Beamten können Einsicht in ihre Prüfungsakten nehmen. Satz 1 gilt entsprechend, wenn die Laufbahnprüfung nicht bestanden ist oder wenn keine Übernahme in das Beamtenverhältnis erfolgt ist.
 
 ## Abschnitt 4: Schlussvorschriften
@@ -380,4 +433,40 @@ Für Studierende, die vor dem 1. Oktober 2014 mit dem Vorbereitungsdienst im Pr�
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Laufbahn, Ausbildung und Prüfung für den gehobenen nichttechnischen Dienst in der allgemeinen und inneren Verwaltung des Bundes vom 12. Juli 2001 (BGBl. I S. 1578), die zuletzt durch § 56 Absatz 8 der Verordnung vom 12. Februar 2009 (BGBl. I S. 284) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 21 Absatz 1)
+### Anlage — (zu § 21 Absatz 1) Noten in Dezimalangaben gemäß der KMK-Muster-Rahmenordnung (FH) vom 13. Oktober 2000
+
+(Fundstelle: BGBl. I 2010, 1221)
+
+| Rangpunkte | Note als Dezimalzahl | Note |  |
+| --- | --- | --- | --- |
+| mindestens | 15,00 | 1,0 | sehr gut (1) |
+| mindestens | 14,70 | 1,1 |  |
+| mindestens | 14,40 | 1,2 |  |
+| mindestens | 14,10 | 1,3 |  |
+| mindestens | 13,80 | 1,4 |  |
+| mindestens | 13,50 | 1,5 |  |
+| mindestens | 13,20 | 1,6 | gut (2) |
+| mindestens | 12.90 | 1,7 |  |
+| mindestens | 12,60 | 1,8 |  |
+| mindestens | 12,30 | 1,9 |  |
+| mindestens | 12,00 | 2,0 |  |
+| mindestens | 11,70 | 2,1 |  |
+| mindestens | 11,40 | 2,2 |  |
+| mindestens | 11,10 | 2,3 |  |
+| mindestens | 10,80 | 2,4 |  |
+| mindestens | 10,50 | 2,5 |  |
+| mindestens | 10,20 | 2,6 | befriedigend (3) |
+| mindestens | 9,90 | 2,7 |  |
+| mindestens | 9,60 | 2,8 |  |
+| mindestens | 9,30 | 2,9 |  |
+| mindestens | 9,00 | 3,0 |  |
+| mindestens | 8,70 | 3,1 |  |
+| mindestens | 8,40 | 3,2 |  |
+| mindestens | 8,10 | 3,3 |  |
+| mindestens | 7,80 | 3,4 |  |
+| mindestens | 7,50 | 3,5 |  |
+| mindestens | 7,00 | 3,6 | ausreichend (4) |
+| mindestens | 6,50 | 3,7 |  |
+| mindestens | 6,00 | 3,8 |  |
+| mindestens | 5,50 | 3,9 |  |
+| mindestens | 5,00 | 4,0 |  |

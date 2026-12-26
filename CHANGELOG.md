@@ -2,6 +2,15 @@
 
 Append-only. Neueste Änderungen oben. Datumsformat ISO.
 
+## 2026-12-26 — Korpus-Update repariert, Gesetzes-Radar
+
+- Update übersprang vorhandene Dateien: 5.859 Gesetze waren seit April eingefroren. Jetzt wird jedes Gesetz per ETag geprüft, mit täglichem XML-Archiv als Ausweichquelle.
+- Parser verlor rund 19 % des amtlichen Wortlauts (Text nach Aufzählungen, Absätze mit Satznummern, Tabellen). Jetzt vollständig, z. B. Strafrahmen in § 224 StGB.
+- Änderungsprotokoll je Paragraph seit 13.12.2025 unter `viewer/public/data/changes`, mit Atom-Feeds je Themenpaket.
+- `/radar/`: Dokument einfügen, geänderte Paragraphen sehen. Läuft nur im Browser.
+- Wochen-Digest liest das Änderungsprotokoll statt `git log` (auf Vercel gibt es kein Git).
+- Nicht mehr amtliche Gesetze erhalten eine Statuszeile; Zitate führen zur Nachfolgefassung.
+
 ## 2026-05-06 — Sprint 1 (Bao-Pilot, Mai 2026)
 
 - Mandatsart-Checklisten: 11 Mandatsarten mit 108 Pflicht-Unterlagen-Items (Modul A).

@@ -2,7 +2,8 @@
 
 **Abkürzung:** KatSchErwG
 **Ausfertigungsdatum:** 1968-07-09
-**Stand:** Neugefasst durch Bek. v. 14.2.1990 I 229;
+**Stand:** zuletzt geändert durch Art. 2 Abs. 7 G v. 30.3.2021 I 402
+**Hinweis:** Neugefasst durch Bek. v. 14.2.1990 I 229;
 
 ---
 

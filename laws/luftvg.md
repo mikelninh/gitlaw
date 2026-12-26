@@ -2,11 +2,72 @@
 
 **Abkürzung:** LuftVG
 **Ausfertigungsdatum:** 1922-08-01
-**Stand:** Neugefasst durch Bek. v. 10.5.2007 I 698;
+**Stand:** zuletzt geändert durch Art. 1 G v. 3.12.2026 I Nr. 368
+**Hinweis:** Neugefasst durch Bek. v. 10.5.2007 I 698;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Abschnitt |  |  |  |
+| --- | --- | --- | --- |
+| Luftverkehr |  |  |  |
+| 1. | Unterabschnitt |  |  |
+|  | Luftfahrzeuge und Luftfahrtpersonal ......... | §§ 1 - 5 |  |
+| 2. | Unterabschnitt |  |  |
+|  | Flugplätze ......... | §§ 6 – 19e |  |
+| 3. | Unterabschnitt |  |  |
+|  | Luftfahrtunternehmen und -veranstaltungen ......... | §§ 20 - 24 |  |
+| 4. | Unterabschnitt |  |  |
+|  | Verkehrsvorschriften ......... | §§ 25 - 27 |  |
+| 5. | Unterabschnitt |  |  |
+|  | Flughafenkoordinierung, Flugsicherung und Flugwetterdienst ......... | §§ 27a - 27f |  |
+| 6. | Unterabschnitt |  |  |
+|  | Vorzeitige Besitzeinweisung und Enteignung ......... | §§ 27g - 28 |  |
+| 7. | Unterabschnitt |  |  |
+|  | Gemeinsame Vorschriften ......... | §§ 29 - 32d |  |
+| Zweiter Abschnitt |  |  |  |
+| Zweiter Abschnitt: Haftpflicht und Schlichtung |  |  |  |
+| 1. | Unterabschnitt |  |  |
+|  | Haftung für Personen und Sachen, die nicht im Luftfahrzeug befördert werden ......... | §§ 33 - 43 |  |
+| 2. | Unterabschnitt |  |  |
+|  | Haftung für Personen und Gepäck, die im Luftfahrzeug befördert werden; Haftung für verspätete Beförderung ......... | §§ 44 - 52 |  |
+|  | § 44 | Anwendungsbereich |  |
+|  | § 45 | Haftung für Personenschäden |  |
+|  | § 46 | Haftung bei verspäteter Personenbeförderung |  |
+|  | § 47 | Haftung für Gepäckschäden |  |
+|  | § 48 | Haftung auf Grund sonstigen Rechts |  |
+|  | § 48a | Luftbeförderung durch mehrere Luftfrachtführer |  |
+|  | § 48b | Haftung des vertraglichen und des ausführenden Luftfrachtführers |  |
+|  | § 49 | Anzuwendende Vorschriften |  |
+|  | § 49a | Ausschlussfrist |  |
+|  | § 49b | Umrechnung von Rechnungseinheiten |  |
+|  | § 49c | Unabdingbarkeit |  |
+|  | § 50 | Obligatorische Haftpflichtversicherung |  |
+|  | § 51 | Subsidiarität der Versicherung des vertraglichen Luftfrachtführers |  |
+|  | § 52 | (weggefallen) |  |
+| 3. | Unterabschnitt |  |  |
+|  | Haftung für militärische Luftfahrzeuge ......... | §§ 53 - 54 |  |
+|  | § 53 | Haftung für Schäden außerhalb eines militärischen Luftfahrzeugs |  |
+|  | § 54 | Haftung für Schäden bei Beförderung in einem militärischen Luftfahrzeug |  |
+| 4. | Unterabschnitt |  |  |
+|  | Gemeinsame Vorschriften für die Haftpflicht ......... | §§ 55 - 57 |  |
+|  | § 55 | Verhältnis zu sozial- und versorgungsrechtlichen Vorschriften |  |
+|  | § 56 | Gerichtsstand |  |
+| 5. | Unterabschnitt |  |  |
+|  | Schlichtung ......... | §§ 57 – 57c |  |
+|  | § 57 | Privatrechtlich organisierte Schlichtung |  |
+|  | § 57a | Behördliche Schlichtung |  |
+|  | § 57b | Gemeinsame Vorschriften |  |
+|  | § 57c | Verordnungsermächtigungen |  |
+|  | § 57d | Verhältnis zum Verbraucherstreitbeilegungsgesetz |  |
+| Dritter Abschnitt |  |  |  |
+| Straf- und Bußgeldvorschriften ......... | § 58 - 63 |  |  |
+| Vierter Abschnitt |  |  |  |
+| Luftfahrtdateien ......... | § 64 - 70 |  |  |
+| Fünfter Abschnitt |  |  |  |
+| Übergangsregelungen ......... | § 71 - 73 |  |  |
+| Anlage | (zu § 10b Absatz 1) |  |  |
 
 ## 1. Unterabschnitt: Luftfahrzeuge und Luftfahrtpersonal
 
@@ -38,6 +99,8 @@
 
 11. sonstige für die Benutzung des Luftraums bestimmte Geräte, sofern sie in Höhen von mehr als dreißig Metern über Grund oder Wasser betrieben werden können.
 
+Raumfahrzeuge, Raketen und ähnliche Flugkörper gelten als Luftfahrzeuge, solange sie sich im Luftraum befinden. Ebenfalls als Luftfahrzeuge gelten unbemannte Fluggeräte einschließlich ihrer Kontrollstation, die nicht zu Zwecken des Sports oder der Freizeitgestaltung betrieben werden (unbemannte Luftfahrtsysteme).
+
 ### § 1a
 
 (1) Die Vorschriften dieses Gesetzes und die zur Durchführung dieses Gesetzes erlassenen Rechtsvorschriften sind beim Betrieb
@@ -47,6 +110,8 @@
 2. eines anderen Luftfahrzeugs, für das die Bundesrepublik Deutschland die Verantwortung des Eintragungsstaats übernommen hat, oder
 
 3. eines Luftfahrzeugs, welches in einem anderen Land registriert ist, aber unter einer deutschen Genehmigung nach § 20 oder nach Maßgabe des Rechts der Europäischen Union eingesetzt wird,
+
+auch außerhalb des Hoheitsgebietes der Bundesrepublik Deutschland anzuwenden, soweit ihr materieller Inhalt dem nicht erkennbar entgegensteht oder nach völkerrechtlichen Grundsätzen die Befolgung ausländischer Rechtsvorschriften vorgeht.
 
 (2) Soweit ausländisches Recht in Übereinstimmung mit völkerrechtlichen Grundsätzen extraterritoriale Wirkung beansprucht und sich auf Gegenstände bezieht, die von den Vorschriften nach § 1 Abs. 1 geregelt sind oder in einer sonstigen Beziehung zur Luftfahrt stehen, findet es im Hoheitsgebiet der Bundesrepublik Deutschland nur insoweit Anwendung, als es deutschem Recht nicht entgegensteht.
 
@@ -116,11 +181,15 @@ Die Berechtigung zum Verkehr im Luftraum der Bundesrepublik Deutschland haben na
 
 2. ein Recht eines deutschen Staatsangehörigen, an einem Luftfahrzeug Eigentum durch Kauf zu erwerben, oder ein Recht zum Besitz auf Grund eines für einen Zeitraum von mindestens sechs Monaten abgeschlossenen Mietvertrages oder eines dem Mietvertrag ähnlichen Rechtsverhältnisses besteht.
 
+Staatsangehörige der Mitgliedstaaten der Europäischen Union stehen deutschen Staatsangehörigen gleich. Das Gleiche gilt für Angehörige aus anderen Staaten, in denen das Luftverkehrsrecht der Europäischen Union Anwendung findet.
+
 (2) Die für die Verkehrszulassung zuständige Stelle kann im Einzelfall Ausnahmen zulassen, wenn besondere Umstände vorliegen.
 
 ### § 3a
 
 (1) Mit der Eintragung in die Luftfahrzeugrolle wird die Pflicht nach § 2 Abs. 5 begründet.
+
+(2) Das Bundesministerium für Verkehr oder eine von ihm bestimmte Behörde kann durch Verwaltungsabkommen mit der zuständigen Behörde eines ausländischen Staates zur Umsetzung von Artikel 83bis des Abkommens über die Internationale Zivilluftfahrt vom 7. Dezember 1944 (BGBl. 1956 II S. 412, 1997 II S. 1777) die völkerrechtliche Verantwortung und die damit verbundene Zuständigkeit für ein nach § 3 eingetragenes Luftfahrzeug auf die zuständige Stelle des anderen Staates übertragen.
 
 (3) Desgleichen kann die Bundesrepublik Deutschland durch Verwaltungsabkommen nach Absatz 2 die Zuständigkeit für ein in einem ausländischen Register eingetragenes Luftfahrzeug übernehmen. Ein derartiges Luftfahrzeug unterliegt den Anforderungen dieses Gesetzes und den auf seiner Grundlage erlassenen Rechtsvorschriften.
 
@@ -152,6 +221,8 @@ b) in den Verwendungsbereichen Flugdatenbearbeitung in der Flugverkehrskontrolle
 
 c) bei Betrieb, Instandhaltung und Überwachung der betrieblich genutzten flugsicherungstechnischen Einrichtungen
 
+sind Absatz 1 Satz 1, 2 Nummer 1 bis 3 und Absatz 3 entsprechend anzuwenden. Voraussetzung ist ferner der Nachweis der Befähigung und Eignung gemäß einer Rechtsverordnung nach § 32 Absatz 4 Nummer 4 und 4a.
+
 ### § 4a
 
 (1) Luftfahrzeugführern ist das Führen oder Bedienen eines Luftfahrzeuges unter dem Einfluss von Alkohol oder anderen psychoaktiven Substanzen untersagt. Satz 1 gilt für Medikamente nur so weit, als auf Grund ihrer betäubenden, bewusstseinsverändernden oder aufputschenden Wirkung davon auszugehen ist, dass sie die Dienstfähigkeit von Luftfahrzeugführern beeinträchtigen oder ausschließen, es sei denn, durch eine ärztliche Bescheinigung eines flugmedizinischen Sachverständigen oder eines flugmedizinischen Zentrums kann nachgewiesen werden, dass eine solche Wirkung nicht zu befürchten ist.
@@ -170,7 +241,7 @@ c) bei Betrieb, Instandhaltung und Überwachung der betrieblich genutzten flugsi
 
 ### § 6
 
-(1) Flugplätze (Flughäfen, Landeplätze und Segelfluggelände) dürfen nur mit Genehmigung angelegt oder betrieben werden. Im Genehmigungsverfahren für Flugplätze, die einer Planfeststellung bedürfen, ist die Umweltverträglichkeit zu prüfen. § 47 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung bleibt unberührt. Die Genehmigung kann mit Auflagen verbunden und befristet werden.
+(1) Flugplätze (Flughäfen, Landeplätze und Segelfluggelände) dürfen nur mit Genehmigung angelegt oder betrieben werden. Der Bau oder Ausbau eines Flughafens liegt im überragenden öffentlichen Interesse und dient der öffentlichen Sicherheit. Im Genehmigungsverfahren für Flugplätze, die einer Planfeststellung bedürfen, ist die Umweltverträglichkeit zu prüfen. § 47 Absatz 2 des Gesetzes über die Umweltverträglichkeitsprüfung bleibt unberührt. Die Genehmigung kann mit Auflagen verbunden und befristet werden.
 
 (2) Vor Erteilung der Genehmigung ist besonders zu prüfen, ob die geplante Maßnahme den Erfordernissen der Raumordnung entspricht und ob die Erfordernisse des Naturschutzes und der Landschaftspflege sowie des Städtebaus und der Schutz vor Fluglärm angemessen berücksichtigt sind. §§ 4 und 5 des Raumordnungsgesetzes bleiben unberührt. Ist das in Aussicht genommene Gelände ungeeignet oder rechtfertigen Tatsachen die Annahme, dass die öffentliche Sicherheit oder Ordnung gefährdet wird, ist die Genehmigung zu versagen. Ergeben sich später solche Tatsachen, so kann die Genehmigung widerrufen werden.
 
@@ -224,7 +295,7 @@ c) bei Betrieb, Instandhaltung und Überwachung der betrieblich genutzten flugsi
 
 ### § 9
 
-(1) § 75 Absatz 1 des Verwaltungsverfahrensgesetzes gilt nicht für Entscheidungen des Bundesministeriums für Digitales und Verkehr nach § 27d Absatz 1, 1a und 4 und Entscheidungen der Baugenehmigungsbehörden auf Grund des Baurechts.
+(1) § 75 Absatz 1 des Verwaltungsverfahrensgesetzes gilt nicht für Entscheidungen des Bundesministeriums für Verkehr nach § 27d Absatz 1, 1a und 4 und Entscheidungen der Baugenehmigungsbehörden auf Grund des Baurechts.
 
 (2) Wird der Plan nicht innerhalb von fünf Jahren nach Rechtskraft durchgeführt, so können die vom Plan betroffenen Grundstückseigentümer verlangen, dass der Unternehmer ihre Grundstücke und Rechte insoweit erwirbt, als nach § 28 die Enteignung zulässig ist. Kommt keine Einigung zustande, so können sie die Durchführung des Enteignungsverfahrens bei der Enteignungsbehörde beantragen. Im Übrigen gilt § 28.
 
@@ -242,7 +313,9 @@ c) bei Betrieb, Instandhaltung und Überwachung der betrieblich genutzten flugsi
 
 3. Soll ein ausgelegter Plan geändert werden, so sind auch die vom Bund oder Land anerkannten Naturschutzvereinigungen entsprechend § 73 Abs. 8 Satz 1 des Verwaltungsverfahrensgesetzes zu beteiligen. Im Falle des § 73 Abs. 8 Satz 2 des Verwaltungsverfahrensgesetzes erfolgt die Beteiligung in entsprechender Anwendung der Nummer 3 Satz 3 und 4. Von einer Erörterung im Sinne des § 73 Abs. 6 des Verwaltungsverfahrensgesetzes und des § 18 Absatz 1 Satz 4 des Gesetzes über die Umweltverträglichkeitsprüfung kann abgesehen werden.
 
-(3) Werden öffentliche Interessen berührt, für die die Zuständigkeit von Bundesbehörden oder von Behörden, die im Auftrag des Bundes tätig werden, gegeben ist, und kommt eine Verständigung zwischen der Planfeststellungsbehörde und den genannten Behörden nicht zustande, so hat die Planfeststellungsbehörde im Benehmen mit dem Bundesministerium für Digitales und Verkehr zu entscheiden.
+Die Maßgaben gelten entsprechend, wenn das Verfahren landesrechtlich durch ein Verwaltungsverfahrensgesetz geregelt ist.
+
+(3) Werden öffentliche Interessen berührt, für die die Zuständigkeit von Bundesbehörden oder von Behörden, die im Auftrag des Bundes tätig werden, gegeben ist, und kommt eine Verständigung zwischen der Planfeststellungsbehörde und den genannten Behörden nicht zustande, so hat die Planfeststellungsbehörde im Benehmen mit dem Bundesministerium für Verkehr zu entscheiden.
 
 (4) Die Anfechtungsklage gegen einen Planfeststellungsbeschluss oder eine Plangenehmigung für den Bau oder die Änderung von Flughäfen oder Landeplätzen mit beschränktem Bauschutzbereich hat keine aufschiebende Wirkung. Der Antrag auf Anordnung der aufschiebenden Wirkung der Anfechtungsklage gegen einen Planfeststellungsbeschluss oder eine Plangenehmigung nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung kann nur innerhalb eines Monats nach Zustellung des Planfeststellungsbeschlusses oder der Plangenehmigung gestellt und begründet werden. § 58 der Verwaltungsgerichtsordnung gilt entsprechend. Treten später Tatsachen ein, die die Wiederherstellung der aufschiebenden Wirkung rechtfertigen, so kann der durch den Planfeststellungsbeschluss oder die Plangenehmigung Beschwerte einen hierauf gestützten Antrag nach § 80 Abs. 5 Satz 1 der Verwaltungsgerichtsordnung innerhalb von einem Monat stellen. Die Frist beginnt in dem Zeitpunkt, in dem der Beschwerte von den Tatsachen Kenntnis erlangt.
 
@@ -258,13 +331,13 @@ Für Flugplätze im Anwendungsbereich von Artikel 4 Absatz 3a der Verordnung (EG
 
 (2) Die Planfeststellungsbehörde hat dem Vorhabenträger auf dessen Antrag Auskunft über sämtliche für die Erteilung des Planfeststellungsbeschlusses oder der Plangenehmigung beizubringende Informationen und Unterlagen zu erteilen, einschließlich aller Stellungnahmen, die für den Planfeststellungsbeschluss oder die Plangenehmigung eingeholt und vorgelegt werden müssen. Weist das Vorhaben nicht die erforderliche Reife auf, so ist der Antrag spätestens vier Monate nach seinem Eingang bei der zuständigen Behörde abzulehnen.
 
-(3) Auf Antrag der Planfeststellungsbehörde kann das Bundesministerium für Digitales und Verkehr die Frist nach Absatz 1 Satz 1 verlängern. Im Antrag sind die Gründe für die Fristüberschreitung darzulegen. Eine weitere Verlängerung kann unter denselben Bedingungen einmal gewährt werden.
+(3) Auf Antrag der Planfeststellungsbehörde kann das Bundesministerium für Verkehr die Frist nach Absatz 1 Satz 1 verlängern. Im Antrag sind die Gründe für die Fristüberschreitung darzulegen. Eine weitere Verlängerung kann unter denselben Bedingungen einmal gewährt werden.
 
 (4) Die Absätze 1 bis 3 finden keine Anwendung auf Vorhaben, deren Plan vor dem 10. August 2023 bei der Anhörungsbehörde und Planfeststellungsbehörde eingereicht wurde.
 
 ### § 10c — Berichterstattung an die Europäische Kommission
 
-Zur Vorbereitung der Berichterstattung an die Europäische Kommission hat die Planfeststellungsbehörde dem Bundesministerium für Digitales und Verkehr erstmals zum 30. April 2026 und sodann alle zwei Jahre für ihren Zuständigkeitsbereich folgende Angaben aus dem Berichtszeitraum mitzuteilen:
+Zur Vorbereitung der Berichterstattung an die Europäische Kommission hat die Planfeststellungsbehörde dem Bundesministerium für Verkehr erstmals zum 30. April 2026 und sodann alle zwei Jahre für ihren Zuständigkeitsbereich folgende Angaben aus dem Berichtszeitraum mitzuteilen:
 
 1. Die Anzahl der laufenden sowie abgeschlossenen Planfeststellungsverfahren oder Plangenehmigungsverfahren nach § 10b Absatz 1,
 
@@ -296,9 +369,19 @@ Die Vorschrift des § 14 des Bundes-Immissionsschutzgesetzes gilt für Flugplät
 
 (3) In der weiteren Umgebung eines Flughafens ist die Zustimmung der Luftfahrtbehörden erforderlich, wenn die Bauwerke folgende Begrenzung überschreiten sollen:
 
-1. außerhalb der Anflugsektorena)im Umkreis von 4 Kilometer Halbmesser um den Flughafenbezugspunkt eine Höhe von 25 Metern (Höhe bezogen auf den Flughafenbezugspunkt),b)im Umkreis von 4 Kilometer bis 6 Kilometer Halbmesser um den Flughafenbezugspunkt die Verbindungslinie, die von 45 Meter Höhe bis 100 Meter Höhe (Höhen bezogen auf den Flughafenbezugspunkt) ansteigt; im Umkreis von 4 Kilometer Halbmesser um den Flughafenbezugspunkt eine Höhe von 25 Metern (Höhe bezogen auf den Flughafenbezugspunkt), im Umkreis von 4 Kilometer bis 6 Kilometer Halbmesser um den Flughafenbezugspunkt die Verbindungslinie, die von 45 Meter Höhe bis 100 Meter Höhe (Höhen bezogen auf den Flughafenbezugspunkt) ansteigt;
+1. außerhalb der Anflugsektoren
 
-2. innerhalb der Anflugsektorena)von dem Ende der Sicherheitsflächen bis zu einem Umkreis um den Startbahnbezugspunkt von 10 Kilometer Halbmesser bei Hauptstart- und Hauptlandeflächen und von 8,5 Kilometer bei Nebenstart- und Nebenlandeflächen die Verbindungslinie, die von 0 Meter Höhe an diesem Ende bis 100 Meter Höhe (Höhen bezogen auf den Startbahnbezugspunkt der betreffenden Start- und Landefläche) ansteigt,b)im Umkreis von 10 Kilometer bis 15 Kilometer Halbmesser um den Startbahnbezugspunkt bei Hauptstart- und Hauptlandeflächen die Höhe von 100 Metern (Höhe bezogen auf den Startbahnbezugspunkt der betreffenden Start- und Landeflächen). von dem Ende der Sicherheitsflächen bis zu einem Umkreis um den Startbahnbezugspunkt von 10 Kilometer Halbmesser bei Hauptstart- und Hauptlandeflächen und von 8,5 Kilometer bei Nebenstart- und Nebenlandeflächen die Verbindungslinie, die von 0 Meter Höhe an diesem Ende bis 100 Meter Höhe (Höhen bezogen auf den Startbahnbezugspunkt der betreffenden Start- und Landefläche) ansteigt, im Umkreis von 10 Kilometer bis 15 Kilometer Halbmesser um den Startbahnbezugspunkt bei Hauptstart- und Hauptlandeflächen die Höhe von 100 Metern (Höhe bezogen auf den Startbahnbezugspunkt der betreffenden Start- und Landeflächen).
+a) im Umkreis von 4 Kilometer Halbmesser um den Flughafenbezugspunkt eine Höhe von 25 Metern (Höhe bezogen auf den Flughafenbezugspunkt),
+
+b) im Umkreis von 4 Kilometer bis 6 Kilometer Halbmesser um den Flughafenbezugspunkt die Verbindungslinie, die von 45 Meter Höhe bis 100 Meter Höhe (Höhen bezogen auf den Flughafenbezugspunkt) ansteigt;
+
+2. innerhalb der Anflugsektoren
+
+a) von dem Ende der Sicherheitsflächen bis zu einem Umkreis um den Startbahnbezugspunkt von 10 Kilometer Halbmesser bei Hauptstart- und Hauptlandeflächen und von 8,5 Kilometer bei Nebenstart- und Nebenlandeflächen die Verbindungslinie, die von 0 Meter Höhe an diesem Ende bis 100 Meter Höhe (Höhen bezogen auf den Startbahnbezugspunkt der betreffenden Start- und Landefläche) ansteigt,
+
+b) im Umkreis von 10 Kilometer bis 15 Kilometer Halbmesser um den Startbahnbezugspunkt bei Hauptstart- und Hauptlandeflächen die Höhe von 100 Metern (Höhe bezogen auf den Startbahnbezugspunkt der betreffenden Start- und Landeflächen).
+
+Absatz 2 Satz 2 bis 7 gilt entsprechend.
 
 (4) Zur Wahrung der Sicherheit der Luftfahrt und zum Schutz der Allgemeinheit können die Luftfahrtbehörden ihre Zustimmung nach den Absätzen 2 und 3 davon abhängig machen, dass die Baugenehmigung unter Auflagen erteilt wird.
 
@@ -308,7 +391,7 @@ Sofern Baubeschränkungen im Bauschutzbereich infolge besonderer örtlicher Verh
 
 ### § 14
 
-(1) Außerhalb des Bauschutzbereichs darf die für die Erteilung einer Baugenehmigung zuständige Behörde die Errichtung von Bauwerken, die eine Höhe von 100 Metern über der Erdoberfläche überschreiten, nur mit Zustimmung der Luftfahrtbehörden genehmigen; § 12 Abs. 2 Satz 2 und 3 und Abs. 4 gilt entsprechend.
+(1) Außerhalb des Bauschutzbereichs darf die für die Erteilung einer Baugenehmigung zuständige Behörde die Errichtung von Bauwerken, die eine Höhe von 100 Metern über der Erdoberfläche überschreiten, nur mit Zustimmung der Luftfahrtbehörden genehmigen; § 12 Absatz 2 Satz 2 bis 6 und Absatz 4 gilt entsprechend.
 
 (2) Das Gleiche gilt für Anlagen von mehr als 30 Meter Höhe auf natürlichen oder künstlichen Bodenerhebungen, sofern die Spitze dieser Anlage um mehr als 100 Meter die Höhe der höchsten Bodenerhebung im Umkreis von 1,6 Kilometer Halbmesser um die für die Anlage vorgesehene Bodenerhebung überragt. Im Umkreis von 10 Kilometer Halbmesser um einen Flughafenbezugspunkt gilt als Höhe der höchsten Bodenerhebung die Höhe des Flughafenbezugspunktes.
 
@@ -338,6 +421,8 @@ Die Luftfahrtbehörden können bei der Genehmigung von Landeplätzen und Segelfl
 
 2. die Errichtung von Bauwerken, die eine Höhe von 25 Meter, bezogen auf den dem Flughafenbezugspunkt entsprechenden Punkt, überschreiten im Umkreis von 4 Kilometern Halbmesser um den Flugplatzbezugspunkt.
 
+Auf den beschränkten Bauschutzbereich sind § 12 Absatz 2 Satz 2 bis 6 und Absatz 4 sowie die §§ 13, 15 und 16 sinngemäß anzuwenden.
+
 ### § 18
 
 Der Umfang des Bauschutzbereichs ist den Eigentümern von Grundstücken im Bauschutzbereich und den anderen zum Gebrauch oder zur Nutzung dieser Grundstücke Berechtigten sowie den dinglich Berechtigten, soweit sie der zuständigen Behörde bekannt oder aus dem Grundbuch ersichtlich sind, bekannt zu geben oder in ortsüblicher Weise öffentlich bekannt zu machen.
@@ -350,6 +435,8 @@ Der Umfang des Bauschutzbereichs ist den Eigentümern von Grundstücken im Bausc
 
 2. stationäre militärische Luftverteidigungsradaranlagen in ihrer Funktionsfähigkeit erheblich beeinträchtigt werden.
 
+Eine erhebliche Beeinträchtigung liegt vor, wenn durch eine gutachtliche Stellungnahme auf Grundlage der wissenschaftlichen Studie gemäß § 73 Absatz 5 nachvollziehbar dargelegt wird, dass die Auftragserfüllung durch die jeweilige Luftverteidigungsradaranlage nicht mehr gewährleistet wäre. Im Falle des Satzes 1 Nummer 1 entscheidet das Bundesaufsichtsamt für Flugsicherung auf der Grundlage einer gutachtlichen Stellungnahme der Flugsicherungsorganisation, ob durch die Errichtung der Bauwerke Flugsicherungseinrichtungen gestört werden können; im Falle des Satzes 1 Nummer 2 ist § 30 Absatz 2 zu beachten. Die zuständige Behörde teilt ihre Entscheidung der für die Genehmigung des Bauwerks zuständigen Behörde oder, falls es einer Genehmigung nicht bedarf, dem Bauherrn mit.
+
 (1a) Bei der Errichtung von Windenergieanlagen an Land hat die zuständige Immissionsschutzbehörde über die zuständige Landesluftfahrtbehörde dem Bundesaufsichtsamt für Flugsicherung die für die Entscheidung nach Absatz 1 notwendigen Unterlagen und Informationen zu übersenden und dabei Name, Anschrift, Telefonnummer und E-Mailadresse des zuständigen Bearbeiters in der zuständigen Immissionsschutzbehörde mitzuteilen. Das Bundesaufsichtsamt für Flugsicherung hat nach Eingang der Unterlagen binnen zehn Arbeitstagen der vorlegenden Immissionsschutzbehörde mitzuteilen, ob die Unterlagen und Informationen vollständig sind. Sind diese nicht vollständig, so hat das Bundesaufsichtsamt für Flugsicherung die zuständige Immissionsschutzbehörde unverzüglich aufzufordern, die Unterlagen und Informationen innerhalb einer angemessenen Frist zu ergänzen. Teilprüfungen sollen vor Vorlage der vollständigen Unterlagen und Informationen vorgenommen werden, soweit dies nach den bereits vorliegenden Unterlagen und Informationen möglich ist. Das Bundesaufsichtsamt für Flugsicherung soll seine Entscheidung nach Absatz 1 spätestens zwei Monate nach Erhalt aller angeforderten und vollständigen Unterlagen und Informationen mitteilen. Das Bundesaufsichtsamt für Flugsicherung hat seine Aufsichtsbehörde quartalsweise über die Einhaltung der Fristen zu unterrichten.
 
 (1b) Das Bundesaufsichtsamt für Flugsicherung veröffentlicht amtlich die Standorte aller Flugsicherungseinrichtungen und Bereiche um diese, in denen Störungen durch Bauwerke zu erwarten sind. Die Flugsicherungsorganisation meldet ihre Flugsicherungseinrichtungen und die Bereiche nach Satz 1 dem Bundesaufsichtsamt für Flugsicherung. Die jeweils zuständigen Luftfahrtbehörden der Länder unterrichten das Bundesaufsichtsamt für Flugsicherung, wenn sie von der Planung von Bauwerken innerhalb von Bereichen nach Satz 1 Kenntnis erhalten.
@@ -358,7 +445,7 @@ Der Umfang des Bauschutzbereichs ist den Eigentümern von Grundstücken im Bausc
 
 (3) Die Absätze 1 und 2 gelten sinngemäß für die nach § 15 Abs. 1 Satz 1 genannten Gegenstände. § 30 Abs. 2 Satz 1, 2 und 4 bleibt unberührt.
 
-(4) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung ohne Zustimmung des Bundesrates die näheren Einzelheiten zur Durchführung der Absätze 1 bis 3 zu regeln.
+(4) Das Bundesministerium für Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung ohne Zustimmung des Bundesrates die näheren Einzelheiten zur Durchführung der Absätze 1 bis 3 zu regeln.
 
 ### § 18b
 
@@ -398,7 +485,15 @@ Der Unternehmer eines Flughafens oder eines Landeplatzes im Sinne von § 4 Abs. 
 
 4. den Flugplatznutzern nicht ohne sachlichen Grund Entgelte in unterschiedlicher Höhe auferlegt werden.
 
-(2) Absatz 1 gilt nicht für
+Eine Differenzierung der Entgelte zur Verfolgung von öffentlichen oder allgemeinen Interessen ist für Verkehrsflughäfen und -landeplätze zulässig; die hierfür herangezogenen Kriterien müssen geeignet, objektiv und transparent sein. In der Entgeltordnung von Verkehrsflughäfen ist eine Differenzierung der Entgelte nach Lärmschutzgesichtspunkten vorzunehmen; daneben soll eine Differenzierung nach Schadstoffemissionen erfolgen.
+
+(2) Abweichungen von den genehmigten Entgelten dürfen nicht vereinbart werden. Ist eine Entgeltvereinbarung wegen Verstoßes gegen Satz 1 unwirksam, gilt das jeweils genehmigte Entgelt als vereinbart. Das genehmigte Entgelt gilt als billiges Entgelt im Sinne des § 315 des Bürgerlichen Gesetzbuches.
+
+(3) Die zuständige Genehmigungsbehörde kann dem Unternehmer eines Verkehrsflughafens oder eines Verkehrslandeplatzes die Erhebung von nach Absatz 1 nicht genehmigten Entgelten untersagen.
+
+(4) Die Genehmigung der Entgeltordnung ist den Flugplatznutzern, soweit sie der zuständigen Behörde bekannt sind, bekannt zu geben oder öffentlich bekannt zu machen. § 41 Absatz 4 des Verwaltungsverfahrensgesetzes gilt entsprechend. Es bedarf keiner Nachprüfung im Vorverfahren. Die Anfechtungsklage gegen die Genehmigungsentscheidung hat keine aufschiebende Wirkung. In der Rechtsbehelfsbelehrung ist darauf hinzuweisen, dass der Antrag auf Anordnung der aufschiebenden Wirkung der Anfechtungsklage gegen die Genehmigungsentscheidung nach § 80 Absatz 5 Satz 1 der Verwaltungsgerichtsordnung nur innerhalb eines Monats nach Bekanntgabe der Genehmigung gestellt und begründet werden kann; § 58 der Verwaltungsgerichtsordnung gilt entsprechend. Treten später Tatsachen ein, die die Anordnung der aufschiebenden Wirkung rechtfertigen, so kann der durch die Genehmigung Beschwerte einen hierauf gestützten Antrag nach § 80 Absatz 5 Satz 1 der Verwaltungsgerichtsordnung innerhalb von einem Monat stellen. Die Frist beginnt in dem Zeitpunkt, in dem der Beschwerte von den Tatsachen Kenntnis erlangt.
+
+(5) Absatz 1 gilt nicht für
 
 1. Gebühren zur Abgeltung von Flugsicherungsdiensten nach der Verordnung (EG) Nr. 1794/2006 der Kommission vom 6. Dezember 2006 zur Einführung einer gemeinsamen Gebührenregelung für Flugsicherungsdienste (ABl. L 341 vom 7.12.2006, S. 3),
 
@@ -406,7 +501,7 @@ Der Unternehmer eines Flughafens oder eines Landeplatzes im Sinne von § 4 Abs. 
 
 3. Umlagen zur Finanzierung der Hilfestellungen für behinderte Flugreisende und Flugreisende mit eingeschränkter Mobilität nach der Verordnung (EG) Nr. 1107/2006 des Europäischen Parlaments und des Rates vom 5. Juli 2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität (ABl. L 204 vom 26.7.2006, S. 1).
 
-(3) Unbeschadet des Absatzes 1 gilt für die Genehmigung der Entgeltordnung von Verkehrsflughäfen, die jährlich mehr als fünf Millionen Fluggastbewegungen aufweisen, Folgendes:
+(6) Unbeschadet des Absatzes 1 gilt für die Genehmigung der Entgeltordnung von Verkehrsflughäfen, die jährlich mehr als fünf Millionen Fluggastbewegungen aufweisen, Folgendes:
 
 1. Der Unternehmer eines Verkehrsflughafens legt den Flughafennutzern spätestens sechs Monate vor dem beabsichtigten Inkrafttreten der Entgeltordnung einen Entwurf mit einer Begründung zum Zwecke der Einigung vor. Gleiches gilt für Änderungen der Entgeltordnung. Die Frist nach Satz 1 gilt nicht, wenn außergewöhnliche Umstände vorliegen, die gegenüber den Flughafennutzern darzulegen sind.
 
@@ -418,17 +513,41 @@ Der Unternehmer eines Flughafens oder eines Landeplatzes im Sinne von § 4 Abs. 
 
 5. Der Unternehmer des Verkehrsflughafens führt mindestens einmal im Jahr eine Konsultation mit den Flughafennutzern bezüglich der Entgeltordnung durch. Der Termin ist den Flughafennutzern spätestens einen Monat im Voraus bekannt zu geben. Die Flughafennutzer können zur Konsultation ihre Verbände hinzuziehen oder Vertreter benennen.
 
-6. Der Unternehmer des Verkehrsflughafens hat den Flughafennutzern rechtzeitig vor dem Konsultationstermin folgende Unterlagen und Informationen vorzulegen: a)ein Verzeichnis der verschiedenen Dienstleistungen und Infrastrukturen, die im Gegenzug für das erhobene Flughafenentgelt bereitgestellt werden;b)die für die Festsetzung der Flughafenentgelte verwendete Methode;c)die Gesamtkostenstruktur hinsichtlich der Einrichtungen und Dienstleistungen, auf die sich die Flughafenentgelte beziehen. Diese sollte erkennen lassen, dass sich der Unternehmer eines Verkehrsflughafens an einer effizienten Leistungserstellung orientiert hat;d)die Erlöse der verschiedenen Entgelte und Gesamtkosten der damit finanzierten Dienstleistungen;e)jegliche Finanzierung von Einrichtungen und Dienstleistungen durch die öffentliche Hand, auf die sich die Flughafenentgelte beziehen;f)die voraussichtliche Entwicklung der Entgelte und des Verkehrsaufkommens am Verkehrsflughafen sowie beabsichtigte Investitionen;g)die tatsächliche Nutzung der Infrastruktur und der Gerätschaften des Verkehrsflughafens in einem bestimmten Zeitraum sowieh)das absehbare Ergebnis geplanter größerer Investitionen hinsichtlich ihrer Auswirkungen auf die Flughafenkapazität. Als Investitionen kommen hierbei nur solche in Betracht, die dem unmittelbaren Ausbau des Verkehrsflughafens als verkehrliche Einrichtung dienen. Vorfinanzierungen sollen nur berücksichtigt werden, wenn Flughafennutzer von verbesserten oder kostengünstigeren Leistungen profitieren, die entsprechenden Entgeltanteile ausschließlich für die Finanzierung der geplanten Infrastrukturvorhaben verwendet werden und sie zeitlich begrenzt erhoben werden. ein Verzeichnis der verschiedenen Dienstleistungen und Infrastrukturen, die im Gegenzug für das erhobene Flughafenentgelt bereitgestellt werden; die für die Festsetzung der Flughafenentgelte verwendete Methode; die Gesamtkostenstruktur hinsichtlich der Einrichtungen und Dienstleistungen, auf die sich die Flughafenentgelte beziehen. Diese sollte erkennen lassen, dass sich der Unternehmer eines Verkehrsflughafens an einer effizienten Leistungserstellung orientiert hat; die Erlöse der verschiedenen Entgelte und Gesamtkosten der damit finanzierten Dienstleistungen; jegliche Finanzierung von Einrichtungen und Dienstleistungen durch die öffentliche Hand, auf die sich die Flughafenentgelte beziehen; die voraussichtliche Entwicklung der Entgelte und des Verkehrsaufkommens am Verkehrsflughafen sowie beabsichtigte Investitionen; die tatsächliche Nutzung der Infrastruktur und der Gerätschaften des Verkehrsflughafens in einem bestimmten Zeitraum sowie das absehbare Ergebnis geplanter größerer Investitionen hinsichtlich ihrer Auswirkungen auf die Flughafenkapazität. Als Investitionen kommen hierbei nur solche in Betracht, die dem unmittelbaren Ausbau des Verkehrsflughafens als verkehrliche Einrichtung dienen. Vorfinanzierungen sollen nur berücksichtigt werden, wenn Flughafennutzer von verbesserten oder kostengünstigeren Leistungen profitieren, die entsprechenden Entgeltanteile ausschließlich für die Finanzierung der geplanten Infrastrukturvorhaben verwendet werden und sie zeitlich begrenzt erhoben werden.
+6. Der Unternehmer des Verkehrsflughafens hat den Flughafennutzern rechtzeitig vor dem Konsultationstermin folgende Unterlagen und Informationen vorzulegen:
 
-7. Die Flughafennutzer haben dem Unternehmer eines Verkehrsflughafens rechtzeitig vor dem Konsultationstermin insbesondere folgende Informationen zur Verfügung zu stellen: a)voraussichtliches Verkehrsaufkommen,b)voraussichtliche Zusammensetzung und beabsichtigter Einsatz ihrer Flotte,c)geplante Ausweitung ihrer Tätigkeit auf dem betreffenden Flughafen undd)Anforderungen an den betreffenden Flughafen. voraussichtliches Verkehrsaufkommen, voraussichtliche Zusammensetzung und beabsichtigter Einsatz ihrer Flotte, geplante Ausweitung ihrer Tätigkeit auf dem betreffenden Flughafen und Anforderungen an den betreffenden Flughafen.
+a) ein Verzeichnis der verschiedenen Dienstleistungen und Infrastrukturen, die im Gegenzug für das erhobene Flughafenentgelt bereitgestellt werden;
+
+b) die für die Festsetzung der Flughafenentgelte verwendete Methode;
+
+c) die Gesamtkostenstruktur hinsichtlich der Einrichtungen und Dienstleistungen, auf die sich die Flughafenentgelte beziehen. Diese sollte erkennen lassen, dass sich der Unternehmer eines Verkehrsflughafens an einer effizienten Leistungserstellung orientiert hat;
+
+d) die Erlöse der verschiedenen Entgelte und Gesamtkosten der damit finanzierten Dienstleistungen;
+
+e) jegliche Finanzierung von Einrichtungen und Dienstleistungen durch die öffentliche Hand, auf die sich die Flughafenentgelte beziehen;
+
+f) die voraussichtliche Entwicklung der Entgelte und des Verkehrsaufkommens am Verkehrsflughafen sowie beabsichtigte Investitionen;
+
+g) die tatsächliche Nutzung der Infrastruktur und der Gerätschaften des Verkehrsflughafens in einem bestimmten Zeitraum sowie
+
+h) das absehbare Ergebnis geplanter größerer Investitionen hinsichtlich ihrer Auswirkungen auf die Flughafenkapazität. Als Investitionen kommen hierbei nur solche in Betracht, die dem unmittelbaren Ausbau des Verkehrsflughafens als verkehrliche Einrichtung dienen. Vorfinanzierungen sollen nur berücksichtigt werden, wenn Flughafennutzer von verbesserten oder kostengünstigeren Leistungen profitieren, die entsprechenden Entgeltanteile ausschließlich für die Finanzierung der geplanten Infrastrukturvorhaben verwendet werden und sie zeitlich begrenzt erhoben werden.
+
+7. Die Flughafennutzer haben dem Unternehmer eines Verkehrsflughafens rechtzeitig vor dem Konsultationstermin insbesondere folgende Informationen zur Verfügung zu stellen:
+
+a) voraussichtliches Verkehrsaufkommen,
+
+b) voraussichtliche Zusammensetzung und beabsichtigter Einsatz ihrer Flotte,
+
+c) geplante Ausweitung ihrer Tätigkeit auf dem betreffenden Flughafen und
+
+d) Anforderungen an den betreffenden Flughafen.
 
 8. Die im Rahmen der Konsultation übermittelten oder erhaltenen Informationen sind als vertraulich oder wirtschaftlich schutzwürdig anzusehen und zu behandeln. Im Fall von börsennotierten Unternehmen sind insbesondere börsenrechtliche Vorgaben zu beachten. Bei der Übermittlung der Informationen an Verbände und benannte Vertreter stellen die Flughafennutzer sicher, dass die Vertraulichkeit gewahrt wird.
 
 9. Dem Unternehmer eines Verkehrsflughafens ist freigestellt, ob und inwieweit er Erlöse und Kosten aus den sonstigen kommerziellen Tätigkeiten des Flughafens bei der Festlegung der Entgelte berücksichtigt.
 
-(4) Ein Flughafenunternehmen nach Absatz 3, das in einem Ballungsgebiet mehr als einen Verkehrsflughafen betreibt, kann mit Zustimmung der Genehmigungsbehörde eine für alle Verkehrsflughäfen geltende Entgeltordnung erlassen.
+(7) Ein Flughafenunternehmen nach Absatz 6, das in einem Ballungsgebiet mehr als einen Verkehrsflughafen betreibt, kann mit Zustimmung der Genehmigungsbehörde eine für alle Verkehrsflughäfen geltende Entgeltordnung erlassen.
 
-(5) Um einen reibungslosen und effizienten Betrieb auf einem Flughafen sicherzustellen, können die Unternehmer von Verkehrsflughäfen nach Absatz 3 und die Flughafennutzer Leistungsvereinbarungen bezüglich der Qualität der am Flughafen zu erbringenden Dienstleistungen abschließen. Dabei sind die Entgeltordnung sowie Art und Umfang der Dienstleistungen, auf die die Flughafennutzer im Gegenzug für die Zahlung von Flughafenentgelten Anrecht haben, zu berücksichtigen.
+(8) Um einen reibungslosen und effizienten Betrieb auf einem Flughafen sicherzustellen, können die Unternehmer von Verkehrsflughäfen nach Absatz 6 und die Flughafennutzer Leistungsvereinbarungen bezüglich der Qualität der am Flughafen zu erbringenden Dienstleistungen abschließen. Dabei sind die Entgeltordnung sowie Art und Umfang der Dienstleistungen, auf die die Flughafennutzer im Gegenzug für die Zahlung von Flughafenentgelten Anrecht haben, zu berücksichtigen.
 
 ### § 19c
 
@@ -442,8 +561,79 @@ Der Unternehmer eines Flughafens oder eines Landeplatzes im Sinne von § 4 Abs. 
 
 Die Unternehmer von Flughäfen haben für eine gefahrlose und leicht zugängliche Benutzung von allgemein zugänglichen Flughafenanlagen, Bauwerken, Räumen und Einrichtungen durch Fluggäste Sorge zu tragen. Dabei sind die Belange von behinderten und anderen Menschen mit Mobilitätsbeeinträchtigung besonders zu berücksichtigen, mit dem Ziel, Barrierefreiheit zu erreichen. Die Einzelheiten der Barrierefreiheit können durch Zielvereinbarungen im Sinne des § 5 des Behindertengleichstellungsgesetzes festgelegt werden.
 
-## 3. Unterabschnitt: Luftfahrtunternehmen und
--veranstaltungen
+### § 19e — Digitale Fluggastabfertigung
+
+(1) Luftfahrtunternehmen dürfen die Kontrolle der Flugscheine und der Reisedokumente vor Abflug auch unter Verwendung automatisierter Systeme durchführen (digitale Fluggastabfertigung). Die digitale Fluggastabfertigung darf durchgeführt werden
+
+1. beim Check-In,
+
+2. bei der Gepäckaufgabe,
+
+3. bei der Kontrolle zum Einsteigen in das Luftfahrzeug.
+
+(2) Für die digitale Fluggastabfertigung dürfen die Luftfahrtunternehmen personenbezogene Daten aus der maschinenlesbaren Zone und aus dem Chip des Passes auslesen und verarbeiten. Die Verarbeitung ist nur zulässig,
+
+1. soweit sie für die digitale Fluggastabfertigung erforderlich ist,
+
+2. soweit der Passinhaber in die Datenverarbeitung zum Zweck der digitalen Fluggastabfertigung ausdrücklich eingewilligt hat und
+
+3. sofern sie ausschließlich im Gebiet der Europäischen Union erfolgt.
+
+Zur Inanspruchnahme der digitalen Fluggastabfertigung muss der Fluggast seinen Pass auf Verlangen vorlegen.
+
+(3) Zum Auslesen des Chips nach Absatz 2 Satz 1 und zur Überprüfung der Echtheit der Daten dürfen die Daten aus der maschinenlesbaren Zone sowie die zum Auslesen und für die Echtheitsprüfung erforderlichen Daten aus dem Chip des Passes einmalig ausgelesen und verarbeitet werden. Die für die Echtheitsprüfung nach Satz 1 erforderlichen Daten aus dem Chip sind:
+
+1. die Daten nach § 4 Absatz 2 Satz 2 des Passgesetzes,
+
+2. folgende sonstige Daten nach § 16a Absatz 1 Satz 1 Nummer 1 des Passgesetzes:
+
+a) die Kartenzugriffsdatei,
+
+b) der öffentliche Chip-Authentifizierungsschlüssel,
+
+c) das Kartensicherheitsobjekt und
+
+d) das Dokumentensicherheitsobjekt.
+
+Die Daten sind nach Überprüfung ihrer Echtheit unverzüglich zu löschen. Dies gilt nicht für diejenigen aus dem Chip ausgelesenen Daten, die noch für den in § 18 Absatz 4 Satz 1 des Passgesetzes genannten Zweck benötigt werden; für diese Daten ist die Löschfrist des § 18 Absatz 4 Satz 3 des Passgesetzes anzuwenden.
+
+(4) Zum Zweck der digitalen Fluggastabfertigung dürfen Luftfahrtunternehmen die folgenden Daten auslesen und verarbeiten:
+
+1. aus dem Chip:
+
+a) das Lichtbild zum einmaligen Abgleich mit den physiologischen Merkmalen einer den Fluggast zeigenden und mit dessen Einwilligung unmittelbar am Flugplatz erstellten Bildaufnahme zur Überprüfung, ob Fluggast und Passinhaber identisch sind,
+
+b) den Familiennamen und den Vornamen für die in Absatz 1 Satz 1 näher benannten Prozesse der Fluggastabfertigung sowie für die Überprüfung der Echtheit des Chips und der Echtheit der aus dem Chip ausgelesenen Daten,
+
+c) die übrigen Daten nach Absatz 3 Satz 2 zur Überprüfung der Echtheit des Chips und der Echtheit der aus dem Chip ausgelesenen Daten,
+
+2. die Daten aus der maschinenlesbaren Zone zur Überprüfung der Echtheit des Chips und der Echtheit der aus dem Chip ausgelesenen Daten.
+
+Die Bildaufnahme nach Satz 1 Nummer 1 Buchstabe a ist nach dem Erstellen zur Weiterverarbeitung in ein biometrisches Muster umzuwandeln. Auch die Daten nach Satz 1 Nummer 1 Buchstabe b sind für die weitere Verarbeitung in eine verschlüsselte Datei umzuwandeln.
+
+(5) Die Daten und das biometrische Muster nach Absatz 4 sind wie folgt zu löschen:
+
+1. die Daten nach Absatz 4 Satz 1 Nummer 1 Buchstabe c und Nummer 2 unverzüglich nach dem Auslesen des Chips sowie der maschinenlesbaren Zone und der Erstellung der verschlüsselten Datei,
+
+2. die Daten nach Satz 1 Nummer 1 Buchstabe a unverzüglich nach der Erstellung des biometrischen Musters,
+
+3. die Daten nach Satz 1 Nummer 1 Buchstabe b, das biometrische Muster und die verschlüsselte Datei nach Satz 3, sobald diese nicht mehr erforderlich sind, jedoch spätestens drei Stunden nach Abflug des Fluggastes.
+
+(6) Die auslesenden Stellen müssen bei der Datenverarbeitung nach den Absätzen 2 und 3 sicherstellen, dass die Überprüfung der Echtheit des Chips und der aus dem Chip ausgelesenen Daten auf dem jeweiligen Stand der Technik erfolgt. In Bezug auf Absatz 4 gilt das auch für die Überprüfung der Qualität des aus dem Chip ausgelesenen Lichtbilds, dessen Übereinstimmung mit dem Fluggast sowie für die Überprüfung der Qualität der vor Ort erfassten Bildaufnahme für den Abgleich mit dem Fluggast. Der Stand der Technik ist als niedergelegt zu vermuten in den Technischen Richtlinien des Bundesamts für Sicherheit in der Informationstechnik. Sofern diese Technischen Richtlinien ein entsprechendes Zertifizierungsschema vorsehen, ist die grundsätzliche Einhaltung der Anforderungen der Technischen Richtlinien TR-03121 und TR-03135 in der jeweils geltenden Fassung vom Bundesamt für Sicherheit in der Informationstechnik festzustellen.
+
+(7) Die Luftfahrtunternehmen ermöglichen es jedem Fluggast weiterhin ohne Einschränkung als gleichwertiges Verfahren, abgefertigt zu werden, ohne die digitale Fluggastabfertigung in Anspruch zu nehmen. Dies gilt für alle in Absatz 1 Satz 2 genannten Prozesse oder einen Teil davon.
+
+(8) Bei der Datenverarbeitung zwecks Wahrnehmung von Aufgaben im Rahmen der Fluggastabfertigung nach Absatz 1 Satz 1 Nummer 1 bis 3 gelten die Absätze 1 bis 6 auch für
+
+1. Flugplatzbetreiber und
+
+2. Bodenabfertigungsdienstleister, die Bodenabfertigungsdienste im Sinne von Anlage 1 Nummer 2 der Bodenabfertigungsdienst-Verordnung erbringen.
+
+Flugplatzbetreiber dürfen die digitale Fluggastabfertigung auch bei der Kontrolle nach § 8 Absatz 1 Satz 1 Nummer 4 des Luftsicherheitsgesetzes anwenden.
+
+(9) Die Absätze 1 bis 8 gelten entsprechend für den Personalausweis. Die für die Echtheitsprüfung nach Absatz 3 Satz 3 Nummer 1 erforderlichen Daten sind die Daten nach § 5 Absatz 4 Satz 2 des Personalausweisgesetzes.
+
+## 3. Unterabschnitt: Luftfahrtunternehmen und -veranstaltungen
 
 ### § 20
 
@@ -497,7 +687,15 @@ Für den Betrieb der Luftfahrtunternehmen, die ihren Hauptsitz außerhalb des Ge
 
 (1) Soweit dies zur vorherigen Prüfung und zur ständigen Kontrolle der Einhaltung der Genehmigungsvoraussetzungen erforderlich ist, kann die Genehmigungsbehörde
 
-1. Ermittlungen anstellen, auch Einsicht in die Bücher und Geschäftspapiere einschließlich der Unterlagen über den Einsatz von Luftfahrzeugen nehmen, und zwar beia)Haltern von Luftfahrzeugen anlässlich gewerblicher Beförderung,b)allen an der Beförderung Beteiligten,c)den Beteiligten an Verträgen über gewerbliche Beförderungen undd)den Betreibern von Platzreservierungssystemen; Haltern von Luftfahrzeugen anlässlich gewerblicher Beförderung, allen an der Beförderung Beteiligten, den Beteiligten an Verträgen über gewerbliche Beförderungen und den Betreibern von Platzreservierungssystemen;
+1. Ermittlungen anstellen, auch Einsicht in die Bücher und Geschäftspapiere einschließlich der Unterlagen über den Einsatz von Luftfahrzeugen nehmen, und zwar bei
+
+a) Haltern von Luftfahrzeugen anlässlich gewerblicher Beförderung,
+
+b) allen an der Beförderung Beteiligten,
+
+c) den Beteiligten an Verträgen über gewerbliche Beförderungen und
+
+d) den Betreibern von Platzreservierungssystemen;
 
 2. von den in Nummer 1 genannten Beteiligten und den in deren Geschäftsbereichen tätigen Personen Auskunft über alle Tatsachen verlangen, die für die Durchführung der Prüfung und der Kontrolle von Bedeutung sind. Der um Auskunft Ersuchte kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde;
 
@@ -514,6 +712,8 @@ Zur Umsetzung von
 2. Resolutionen des Sicherheitsrates der Vereinten Nationen,
 
 3. zwischenstaatlichen Vereinbarungen, denen die gesetzgebenden Körperschaften in der Form eines Bundesgesetzes zugestimmt haben,
+
+ist die Genehmigungsbehörde befugt, für Luftfahrtunternehmen, die ihren Hauptsitz außerhalb der Europäischen Union haben, über die Vorschriften der §§ 20 bis 23 hinaus Beschränkungen festzusetzen. Hierzu gehören insbesondere der Widerruf der nach § 21a erteilten Flugliniengenehmigung und der Einflugerlaubnis nach § 2 Absatz 7 sowie die Untersagung der Anwendung von Flugplänen, Beförderungsentgelten und Beförderungsbedingungen nach § 21 Absatz 2 Satz 2.
 
 ### § 24
 
@@ -533,6 +733,8 @@ Zur Umsetzung von
 
 3. innerhalb von Betriebsbeschränkungszeiten für den Flugplatz
 
+nur starten und landen, wenn der Flugplatzunternehmer zugestimmt und die Genehmigungsbehörde eine Erlaubnis erteilt hat. Die Erlaubnis nach Satz 1, 2 oder 3 kann allgemein oder im Einzelfall erteilt, mit Auflagen verbunden und befristet werden.
+
 (2) Einer Erlaubnis und Zustimmung nach Absatz 1 bedarf es nicht, wenn
 
 1. der Ort der Landung infolge der Eigenschaften des Luftfahrzeugs nicht vorausbestimmbar ist,
@@ -540,6 +742,8 @@ Zur Umsetzung von
 2. die Landung auf einer Landestelle an einer Einrichtung von öffentlichem Interesse im Sinne von Absatz 4 erfolgt oder
 
 3. die Landung aus Gründen der Sicherheit oder zur Hilfeleistung bei einer Gefahr für Leib oder Leben einer Person erforderlich ist; das Gleiche gilt für den Wiederstart nach einer solchen Landung mit Ausnahme des Wiederstarts nach einer Notlandung.
+
+In den Fällen des Satzes 1 Nummer 1 und 2 ist die Besatzung des Luftfahrzeugs verpflichtet, dem Berechtigten über Namen und Wohnsitz des Halters, des Luftfahrzeugführers sowie des Versicherers Auskunft zu geben; bei einem unbemannten Luftfahrzeug ist sein Halter zu entsprechender Auskunft verpflichtet. Nach Erteilung der Auskunft darf der Berechtigte den Abflug oder die Abbeförderung des Luftfahrzeugs nicht verhindern.
 
 (3) Der Berechtigte kann Ersatz des ihm durch den Start oder die Landung entstandenen Schadens nach den sinngemäß anzuwendenden §§ 33 bis 43 beanspruchen.
 
@@ -555,13 +759,13 @@ Zur Umsetzung von
 
 ### § 26a
 
-(1) Bei tatsächlichen Anhaltspunkten für eine erhebliche Gefährdung der Betriebssicherheit von Luftfahrzeugen kann das Bundesministerium für Digitales und Verkehr für in § 1a Absatz 1 genannte Luftfahrzeuge auch außerhalb des Hoheitsgebiets der Bundesrepublik Deutschland für alle oder bestimmte Beförderungsarten ein Überflug-, Start- oder Landeverbot verhängen, soweit keine völkerrechtlichen Verpflichtungen der Bundesrepublik Deutschland entgegenstehen.
+(1) Bei tatsächlichen Anhaltspunkten für eine erhebliche Gefährdung der Betriebssicherheit von Luftfahrzeugen kann das Bundesministerium für Verkehr für in § 1a Absatz 1 genannte Luftfahrzeuge auch außerhalb des Hoheitsgebiets der Bundesrepublik Deutschland für alle oder bestimmte Beförderungsarten ein Überflug-, Start- oder Landeverbot verhängen, soweit keine völkerrechtlichen Verpflichtungen der Bundesrepublik Deutschland entgegenstehen.
 
 (2) Das Verbot ist auf das erforderliche Maß zu beschränken, zeitlich zu befristen und kann bei Fortbestehen der Gefährdungslage nach Absatz 1 Satz 1 im erforderlichen Umfang, auch mehrfach, verlängert werden. Eine Kombination mehrerer Maßnahmen nach Absatz 1 Satz 1 ist möglich.
 
 (3) Die Anfechtungsklage gegen die Anordnung nach Absatz 1 hat keine aufschiebende Wirkung.
 
-(4) Verfügungen nach Absatz 1 werden auf der Internetseite des Bundesministeriums für Digitales und Verkehr veröffentlicht und als „Notice to Airmen (NOTAM)“ bekannt gemacht.
+(4) Verfügungen nach Absatz 1 werden auf der Internetseite des Bundesministerium für Verkehr veröffentlicht und als „Notice to Airmen (NOTAM)“ bekannt gemacht.
 
 ### § 27
 
@@ -573,14 +777,13 @@ Zur Umsetzung von
 
 (4) § 11 Abs. 1 und 2 des Luftsicherheitsgesetzes bleibt unberührt.
 
-## 5. Unterabschnitt: Flughafenkoordinierung, Flugsicherung
-und Flugwetterdienst
+## 5. Unterabschnitt: Flughafenkoordinierung, Flugsicherung und Flugwetterdienst
 
 ### § 27a
 
 (1) Die Flughafenkoordinierung wird nach Maßgabe des Rechts der Europäischen Union vorgenommen.
 
-(2) Für Zwecke der Ermittlung der Flughafenkapazität ist das Bundesministerium für Digitales und Verkehr die für den Flughafen zuständige Behörde. Es bestimmt bei für koordiniert erklärten Verkehrsflughäfen im Einvernehmen mit der obersten Luftfahrtbehörde des Landes und nach Anhörung des Bundesaufsichtsamtes für Flugsicherung sowie der Flugsicherungsorganisation, des betreffenden Flugplatzunternehmers und der Luftfahrtunternehmen, die den Flugplatz regelmäßig benutzen, die Anzahl der im Voraus planbaren Zeitnischen (Koordinierungseckwert).
+(2) Für Zwecke der Ermittlung der Flughafenkapazität ist das Bundesministerium für Verkehr die für den Flughafen zuständige Behörde. Es bestimmt bei für koordiniert erklärten Verkehrsflughäfen im Einvernehmen mit der obersten Luftfahrtbehörde des Landes und nach Anhörung des Bundesaufsichtsamtes für Flugsicherung sowie der Flugsicherungsorganisation, des betreffenden Flugplatzunternehmers und der Luftfahrtunternehmen, die den Flugplatz regelmäßig benutzen, die Anzahl der im Voraus planbaren Zeitnischen (Koordinierungseckwert).
 
 ### § 27b
 
@@ -592,7 +795,15 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 (2) Sie umfasst die Flugsicherungsdienste, insbesondere
 
-1. die Flugverkehrsdienste, zu denen gehören a)die Flugverkehrskontrolldienste (Flugplatz-, Anflug- und Bezirkskontrolldienste) einschließlich der Überprüfung, Warnung und Umleitung von Luftfahrzeugen im Luftraum;b)die Flugalarmdienste;c)die Fluginformationsdienste;d)die Flugverkehrsberatungsdienste, die Flugverkehrskontrolldienste (Flugplatz-, Anflug- und Bezirkskontrolldienste) einschließlich der Überprüfung, Warnung und Umleitung von Luftfahrzeugen im Luftraum; die Flugalarmdienste; die Fluginformationsdienste; die Flugverkehrsberatungsdienste,
+1. die Flugverkehrsdienste, zu denen gehören
+
+a) die Flugverkehrskontrolldienste (Flugplatz-, Anflug- und Bezirkskontrolldienste) einschließlich der Überprüfung, Warnung und Umleitung von Luftfahrzeugen im Luftraum;
+
+b) die Flugalarmdienste;
+
+c) die Fluginformationsdienste;
+
+d) die Flugverkehrsberatungsdienste,
 
 2. die Kommunikationsdienste,
 
@@ -604,6 +815,8 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 6. die Flugwetterdienste
 
+sowie die Verkehrsflussregelung, die Steuerung der Luftraumnutzung und die Flugvermessungsdienste. Flugsicherungsdienste nach den Nummern 2 bis 5 sowie Flugvermessungsdienste stellen Unterstützungsdienste für die Flugsicherung dar. Sie sind keine hoheitliche Aufgabe des Bundes und werden zu Marktbedingungen als privatwirtschaftliche Dienstleistung in Übereinstimmung mit dem Recht der Europäischen Union erbracht. Die Absicht zur Aufnahme von Flugsicherungsdiensten nach den Nummern 2 bis 5 ist dem Bundesaufsichtsamt für Flugsicherung spätestens einen Monat im Voraus anzuzeigen; der Anzeige ist ein von einem Mitgliedstaat der Europäischen Union ausgestellter Befähigungsnachweis nach Maßgabe von Artikel 7 der Verordnung (EG) Nr. 550/2004 des Europäischen Parlaments und des Rates vom 10. März 2004 über die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum („Flugsicherungsdienste-Verordnung“) (ABl. L 96 vom 31.3.2004, S. 10) beizufügen. Das Nähere wird durch Rechtsverordnung nach § 32 Absatz 4 Nummer 4b geregelt. Die Voraussetzungen für die Erbringung von Flugvermessungsdiensten werden durch Rechtsverordnung nach § 32 Absatz 4 Nummer 2 und 3 geregelt. Im Bedarfsfall kann die nach § 31b Absatz 1 beauftragte Flugsicherungsorganisation verpflichtet werden, die in Satz 2 genannten Dienste vorzuhalten.
+
 (3) Die Verarbeitung personenbezogener Daten ist zulässig, soweit dies zur Erfüllung der in den Absätzen 1 und 2 genannten Aufgaben jeweils erforderlich ist.
 
 (4) § 15 des Luftsicherheitsgesetzes bleibt unberührt.
@@ -612,11 +825,11 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 ### § 27d — Flugsicherungsdienste, Verordnungsermächtigung
 
-(1) Flugsicherungsdienste und die dazu erforderlichen flugsicherungstechnischen Einrichtungen werden an den Flugplätzen vorgehalten, bei denen das Bundesministerium für Digitales und Verkehr einen Bedarf aus Gründen der Sicherheit und aus verkehrspolitischen Interessen anerkennt.
+(1) Flugsicherungsdienste und die dazu erforderlichen flugsicherungstechnischen Einrichtungen werden an den Flugplätzen vorgehalten, bei denen das Bundesministerium für Verkehr einen Bedarf aus Gründen der Sicherheit und aus verkehrspolitischen Interessen anerkennt.
 
-(1a) Flugsicherungsdienste und die dazu erforderlichen flugsicherungstechnischen Einrichtungen werden auch an den Flugplätzen vorgehalten, bei denen das Bundesministerium für Digitales und Verkehr dafür die Notwendigkeit anerkennt nach Artikel 3a der Durchführungsverordnung (EU) 2017/373 der Kommission vom 1. März 2017 zur Festlegung gemeinsamer Anforderungen an Flugverkehrsmanagementanbieter und Anbieter von Flugsicherungsdiensten sowie sonstiger Funktionen des Flugverkehrsmanagementnetzes und die Aufsicht hierüber sowie zur Aufhebung der Verordnung (EG) Nr. 482/2008, der Durchführungsverordnungen (EU) Nr. 1034/2011, (EU) Nr. 1035/2011 und (EU) 2016/1377 und zur Änderung der Verordnung (EU) Nr. 677/2011 (ABl. L 62 vom 8.3.2017, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2020/469 (ABl. L 104 vom 3.4.2020, S. 1) geändert worden ist.
+(1a) Flugsicherungsdienste und die dazu erforderlichen flugsicherungstechnischen Einrichtungen werden auch an den Flugplätzen vorgehalten, bei denen das Bundesministerium für Verkehr dafür die Notwendigkeit anerkennt nach Artikel 3a der Durchführungsverordnung (EU) 2017/373 der Kommission vom 1. März 2017 zur Festlegung gemeinsamer Anforderungen an Flugverkehrsmanagementanbieter und Anbieter von Flugsicherungsdiensten sowie sonstiger Funktionen des Flugverkehrsmanagementnetzes und die Aufsicht hierüber sowie zur Aufhebung der Verordnung (EG) Nr. 482/2008, der Durchführungsverordnungen (EU) Nr. 1034/2011, (EU) Nr. 1035/2011 und (EU) 2016/1377 und zur Änderung der Verordnung (EU) Nr. 677/2011 (ABl. L 62 vom 8.3.2017, S. 1), die zuletzt durch die Durchführungsverordnung (EU) 2020/469 (ABl. L 104 vom 3.4.2020, S. 1) geändert worden ist.
 
-(1b) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die von den Absätzen 1 und 1a erfassten Flugplätze sowie die Art des dort jeweils notwendigen Flugsicherungsdienstes zu bestimmen.
+(1b) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die von den Absätzen 1 und 1a erfassten Flugplätze sowie die Art des dort jeweils notwendigen Flugsicherungsdienstes zu bestimmen.
 
 (2) Die Flugplatzunternehmer sind auf Verlangen der Flugsicherungsorganisation im erforderlichen Umfang verpflichtet,
 
@@ -626,9 +839,11 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 3. die von ihnen überlassenen Bauten und Räume mit Energie und Wasser zu versorgen, sie zu heizen und zu klimatisieren, sonstige Versorgungsleistungen zu erbringen und die notwendige Entsorgung sicherzustellen.
 
+Außerhalb der Flugplätze gilt dies nur, soweit die Anlagen und Einrichtungen der Flugsicherung dem Start- und Landevorgang dienen.
+
 (3) Die sich aus der Erfüllung der Pflichten nach Absatz 2 ergebenden Selbstkosten werden den Flugplatzunternehmern von der Flugsicherungsorganisation erstattet. Einzelheiten der Kostenerstattung nach Satz 1 können vertraglich zwischen der Flugsicherungsorganisation und dem Flugplatzunternehmen geregelt werden.
 
-(4) Wird für einen Flugplatz ein Bedarf nach Absatz 1 oder eine Notwendigkeit nach Absatz 1a vom Bundesministerium für Digitales und Verkehr nicht anerkannt, können auf diesem Flugplatz auf Antrag und zu Lasten des Flugplatzunternehmers, oder wenn auf andere Weise die volle Deckung der Kosten ohne Inanspruchnahme des Bundes sichergestellt ist, Flugsicherungsdienste und flugsicherungstechnische Einrichtungen im erforderlichen Umfang vorgehalten werden. Dies gilt jedoch nur, wenn die örtlichen Voraussetzungen erfüllt und andere Belange der Flugsicherung nicht beeinträchtigt werden. Über den Antrag entscheidet das Bundesministerium für Digitales und Verkehr. Absatz 2 ist anzuwenden.
+(4) Wird für einen Flugplatz ein Bedarf nach Absatz 1 oder eine Notwendigkeit nach Absatz 1a vom Bundesministerium für Verkehr nicht anerkannt, können auf diesem Flugplatz auf Antrag und zu Lasten des Flugplatzunternehmers, oder wenn auf andere Weise die volle Deckung der Kosten ohne Inanspruchnahme des Bundes sichergestellt ist, Flugsicherungsdienste und flugsicherungstechnische Einrichtungen im erforderlichen Umfang vorgehalten werden. Dies gilt jedoch nur, wenn die örtlichen Voraussetzungen erfüllt und andere Belange der Flugsicherung nicht beeinträchtigt werden. Über den Antrag entscheidet das Bundesministerium für Verkehr. Absatz 2 ist anzuwenden.
 
 ### § 27e
 
@@ -636,9 +851,25 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 (2) Der Flugwetterdienst umfasst insbesondere folgende Aufgaben:
 
-1. die Flugwetterberatungs- und -betriebsdienste, zu denen gehörena)die Wetterüberwachung,b)die Erstellung standardisierter Vorhersagen nach internationalen und nationalen Vorgaben,c)die Flugwetterberatung,d)die Erstellung und Verbreitung von Warnungen vor Wettererscheinungen mit Auswirkungen auf den An- und Abflug- sowie den Rollverkehr und vor fluggefährdenden Wetterereignissen auf der Strecke,e)die Ausgabe standardisierter Flugwetterberatungsunterlagen in alphanumerischer und grafischer Form; die Wetterüberwachung, die Erstellung standardisierter Vorhersagen nach internationalen und nationalen Vorgaben, die Flugwetterberatung, die Erstellung und Verbreitung von Warnungen vor Wettererscheinungen mit Auswirkungen auf den An- und Abflug- sowie den Rollverkehr und vor fluggefährdenden Wetterereignissen auf der Strecke, die Ausgabe standardisierter Flugwetterberatungsunterlagen in alphanumerischer und grafischer Form;
+1. die Flugwetterberatungs- und -betriebsdienste, zu denen gehören
 
-2. die erforderlichen technischen Einrichtungen und Dienste, zu denen gehörena)die Beschaffung, der Einbau und die Abnahme der meteorologischen Messanlagen und der Datenerfassungs- und -verbreitungsanlagen sowie der fachtechnischen Systeme,b)der Betrieb, die Instandhaltung und die Überwachung der meteorologischen Messanlagen und Übertragungssysteme,c)die Entwicklung und Pflege der Anwendungsprogramme in der elektronischen Datenverarbeitung für den Flugwetterdienst; die Beschaffung, der Einbau und die Abnahme der meteorologischen Messanlagen und der Datenerfassungs- und -verbreitungsanlagen sowie der fachtechnischen Systeme, der Betrieb, die Instandhaltung und die Überwachung der meteorologischen Messanlagen und Übertragungssysteme, die Entwicklung und Pflege der Anwendungsprogramme in der elektronischen Datenverarbeitung für den Flugwetterdienst;
+a) die Wetterüberwachung,
+
+b) die Erstellung standardisierter Vorhersagen nach internationalen und nationalen Vorgaben,
+
+c) die Flugwetterberatung,
+
+d) die Erstellung und Verbreitung von Warnungen vor Wettererscheinungen mit Auswirkungen auf den An- und Abflug- sowie den Rollverkehr und vor fluggefährdenden Wetterereignissen auf der Strecke,
+
+e) die Ausgabe standardisierter Flugwetterberatungsunterlagen in alphanumerischer und grafischer Form;
+
+2. die erforderlichen technischen Einrichtungen und Dienste, zu denen gehören
+
+a) die Beschaffung, der Einbau und die Abnahme der meteorologischen Messanlagen und der Datenerfassungs- und -verbreitungsanlagen sowie der fachtechnischen Systeme,
+
+b) der Betrieb, die Instandhaltung und die Überwachung der meteorologischen Messanlagen und Übertragungssysteme,
+
+c) die Entwicklung und Pflege der Anwendungsprogramme in der elektronischen Datenverarbeitung für den Flugwetterdienst;
 
 3. die Planung und Erprobung von Verfahren und Einrichtungen für den Flugwetterdienst;
 
@@ -648,7 +879,7 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 ### § 27f
 
-(1) Flugwetterbetriebsdienste und die dazu erforderlichen Einrichtungen werden an den Flugplätzen vorgehalten, bei denen das Bundesministerium für Digitales und Verkehr einen Bedarf aus Gründen der Sicherheit und aus verkehrspolitischen Interessen anerkennt.
+(1) Flugwetterbetriebsdienste und die dazu erforderlichen Einrichtungen werden an den Flugplätzen vorgehalten, bei denen das Bundesministerium für Verkehr einen Bedarf aus Gründen der Sicherheit und aus verkehrspolitischen Interessen anerkennt.
 
 (2) Die Flugplatzunternehmer sind auf Verlangen des Deutschen Wetterdienstes im erforderlichen Umfang verpflichtet,
 
@@ -660,12 +891,11 @@ Von den Verfahren der Zeitnischenzuweisung kann aus Gründen der öffentlichen I
 
 (3) Die sich aus der Erfüllung der Pflichten nach Absatz 2 ergebenden Selbstkosten werden den Flugplatzunternehmern vom Deutschen Wetterdienst erstattet.
 
-(4) Wird für einen Flugplatz ein Bedarf nach Absatz 1 vom Bundesministerium für Digitales und Verkehr nicht anerkannt, können auf diesem Flugplatz auf Antrag und zu Lasten des Flugplatzunternehmers, oder wenn auf andere Weise die volle Deckung der Kosten ohne Inanspruchnahme des Bundes sichergestellt ist, Flugwetterbetriebsdienste und die erforderlichen technischen Einrichtungen im erforderlichen Umfang vorgehalten werden. Dies gilt jedoch nur, wenn die örtlichen Voraussetzungen erfüllt und andere Belange des Flugwetterbetriebsdienstes nicht beeinträchtigt werden. Über den Antrag entscheidet das Bundesministerium für Digitales und Verkehr. Absatz 2 ist anzuwenden.
+(4) Wird für einen Flugplatz ein Bedarf nach Absatz 1 vom Bundesministerium für Verkehr nicht anerkannt, können auf diesem Flugplatz auf Antrag und zu Lasten des Flugplatzunternehmers, oder wenn auf andere Weise die volle Deckung der Kosten ohne Inanspruchnahme des Bundes sichergestellt ist, Flugwetterbetriebsdienste und die erforderlichen technischen Einrichtungen im erforderlichen Umfang vorgehalten werden. Dies gilt jedoch nur, wenn die örtlichen Voraussetzungen erfüllt und andere Belange des Flugwetterbetriebsdienstes nicht beeinträchtigt werden. Über den Antrag entscheidet das Bundesministerium für Verkehr. Absatz 2 ist anzuwenden.
 
-(5) Wenn das Bundesministerium für Digitales und Verkehr einen Bedarf im Sinne des Absatzes 1 anerkennt, ist der Deutsche Wetterdienst verpflichtet, Flugwetterbetriebsdienste und die erforderlichen technischen Einrichtungen im erforderlichen Umfang auf dem entsprechenden Flugplatz vorzuhalten. Das Gleiche gilt im Falle des Absatzes 4, soweit nicht das Bundesministerium für Digitales und Verkehr geeignete natürliche Personen mit der Wahrnehmung bestimmter Aufgaben nach § 27e Abs. 2 Nr. 1 und 2 beauftragt; diese Beauftragten unterstehen der Fachaufsicht des Deutschen Wetterdienstes.
+(5) Wenn das Bundesministerium für Verkehr einen Bedarf im Sinne des Absatzes 1 anerkennt, ist der Deutsche Wetterdienst verpflichtet, Flugwetterbetriebsdienste und die erforderlichen technischen Einrichtungen im erforderlichen Umfang auf dem entsprechenden Flugplatz vorzuhalten. Das Gleiche gilt im Falle des Absatzes 4, soweit nicht das Bundesministerium für Verkehr geeignete natürliche Personen mit der Wahrnehmung bestimmter Aufgaben nach § 27e Abs. 2 Nr. 1 und 2 beauftragt; diese Beauftragten unterstehen der Fachaufsicht des Deutschen Wetterdienstes.
 
-## 6. Unterabschnitt: Vorzeitige Besitzeinweisung und
-Enteignung
+## 6. Unterabschnitt: Vorzeitige Besitzeinweisung und Enteignung
 
 ### § 27g
 
@@ -725,9 +955,13 @@ Die für die Durchführung der Luftaufsicht auf Flugplätzen erforderlichen Räu
 
 (2) Die Luftfahrtbehörden und die Flugsicherungsorganisation haben auf den Schutz der Bevölkerung vor unzumutbarem Fluglärm hinzuwirken.
 
-### § 29c
+### § 29c — Überwachung von Luftfahrzeugbetreibern und Flughäfen hinsichtlich der Verordnung (EU) 2023/2405
 
-(weggefallen)
+(1) Das Luftfahrt-Bundesamt fordert die Informationen nach Artikel 6 Absatz 2 Satz 1 der Verordnung (EU) 2023/2405 beim Leitungsorgan des Flughafens der Union gemäß Artikel 3 Nummer 2 der Verordnung (EU) 2023/2405 an und bewertet diese. Kommt das Luftfahrt-Bundesamt zu dem Schluss, dass das Leitungsorgan des Flughafens der Union seinen Verpflichtungen gemäß Artikel 6 Absatz 1 der Verordnung (EU) 2023/2405 nachkommt, so setzt das Luftfahrt-Bundesamt die Europäische Kommission und die Agentur der Europäischen Union für Flugsicherheit davon in Kenntnis. Bei Nichteinhaltung der Verpflichtungen fordert das Luftfahrt-Bundesamt das Leitungsorgan des Flughafens der Union auf, die erforderlichen Maßnahmen zu ermitteln und zu ergreifen, um den Mangel an angemessenem Zugang von Luftfahrzeugbetreibern zu Flugkraftstoffen mit Mindestanteilen von nachhaltigen Flugkraftstoffen gemäß Artikel 3 Nummer 7 der Verordnung (EU) 2023/2405 unverzüglich, in jedem Fall jedoch spätestens drei Jahre nach der Aufforderung des Luftfahrt-Bundesamtes gemäß Satz 1 zu beheben.
+
+(2) Das Leitungsorgan des Flughafens der Union ist verpflichtet, zum Zweck der Erfüllung der Aufgaben des Luftfahrt-Bundesamtes nach Absatz 1 den Angehörigen des Luftfahrt-Bundesamtes und dessen Beauftragten die Auskünfte zu erteilen und die Unterlagen vorzulegen, die zur Erfüllung ihrer Aufgaben erforderlich sind.
+
+(3) Der zur Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 ### § 29d
 
@@ -753,9 +987,11 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 3. die Entscheidung im Einzelfall ergeht.
 
+Eine nachteilige Auswirkung im Sinne des Satzes 1 Nummer 2 liegt bei Anlegung eines Flugplatzes nur vor, wenn Gründe der Geheimhaltung oder der Eilbedürftigkeit des Vorhabens der Durchführung des Genehmigungsverfahrens entgegenstehen. Zwecke der Landes- und Bündnisverteidigung im Sinne der Nummer 1 schließen auch zwischenstaatliche sowie völkerrechtliche Verpflichtungen ein. Entfällt für ein Vorhaben das in § 6 genannte Genehmigungsverfahren, bleiben die für seine Durchführung geltenden Anforderungen aus anderem Fachrecht unberührt und sind durch das Bundesministerium der Verteidigung oder die zuständigen Fachdienststellen der Bundeswehr einzuhalten. Das Bundesministerium der Verteidigung oder die zuständige Fachdienststelle der Bundeswehr dokumentiert die Gründe für das Entfallen des Genehmigungsverfahrens nach Satz 1; die zuständigen Fachdienststellen der Bundeswehr dokumentieren, wie sie die Anforderungen des anderen Fachrechts nach Satz 4 berücksichtigen.
+
 (2) Die Verwaltungszuständigkeiten auf Grund dieses Gesetzes werden für den Dienstbereich der Bundeswehr und, soweit völkerrechtliche Verträge nicht entgegenstehen, der Truppen der NATO-Vertragsstaaten und der in Deutschland übenden Truppen durch Dienststellen der Bundeswehr nach Bestimmungen des Bundesministeriums der Verteidigung wahrgenommen. Dies gilt nicht für die Aufgaben der Flugsicherung nach § 27c mit Ausnahme der örtlichen Flugsicherung an den militärischen Flugplätzen; die notwendigen Vorbereitungen zur Wahrnehmung der Aufgaben nach Artikel 87a des Grundgesetzes bleiben unberührt. Das Bundesministerium der Verteidigung erteilt die Erlaubnisse nach § 2 Abs. 7 und § 27 auch für andere militärische Luftfahrzeuge. In den Fällen der §§ 12, 13 und 15 bis 19 treten bei militärischen Flugplätzen und stationären militärischen Einrichtungen zur Luftverteidigung die Dienststellen der Bundeswehr an die Stelle der Flugsicherungsorganisationen und der genannten Luftfahrtbehörden. Im Fall des § 14 treten die zuständigen Dienststellen der Bundeswehr neben die Flugsicherungsorganisationen und die Behörden der Länder nach § 31 Absatz 2 Nummer 9. Die Dienststellen der Bundeswehr treffen ihre Entscheidungen in eigener Zuständigkeit und Verantwortung für die öffentliche Sicherheit und Ordnung. Zusätzlicher behördlicher Genehmigungen, Erlaubnisse und Abnahmen, insbesondere der zivilen Luftfahrtbehörden, bedarf es nicht.
 
-(3) Bei der Anlegung und wesentlichen Änderung militärischer Flugplätze auf Gelände, das nicht durch Maßnahmen auf Grund des Landbeschaffungsgesetzes beschafft zu werden braucht, sind die Erfordernisse der Raumordnung, insbesondere des zivilen Luftverkehrs, nach Anhörung der Regierungen der Länder, die von der Anlegung oder Änderung betroffen werden, angemessen zu berücksichtigen. §§ 4 und 5 des Raumordnungsgesetzes bleiben unberührt. Das Bundesministerium der Verteidigung kann von der Stellungnahme dieser Länder hinsichtlich der Erfordernisse des zivilen Luftverkehrs nur im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr abweichen; es unterrichtet die Regierungen der betroffenen Länder von seiner Entscheidung. Wird Gelände für die Anlegung und wesentliche Änderung militärischer Flugplätze nach den Vorschriften des Landbeschaffungsgesetzes beschafft, findet allein das Anhörungsverfahren nach § 1 Abs. 2 des Landbeschaffungsgesetzes statt; hierbei sind insbesondere die Erfordernisse des zivilen Luftverkehrs angemessen zu berücksichtigen. In den Fällen des Absatzes 1c sind die durch das Vorhaben betroffenen Länder unverzüglich zu unterrichten.
+(3) Bei der Anlegung und wesentlichen Änderung militärischer Flugplätze auf Gelände, das nicht durch Maßnahmen auf Grund des Landbeschaffungsgesetzes beschafft zu werden braucht, sind die Erfordernisse der Raumordnung, insbesondere des zivilen Luftverkehrs, nach Anhörung der Regierungen der Länder, die von der Anlegung oder Änderung betroffen werden, angemessen zu berücksichtigen. §§ 4 und 5 des Raumordnungsgesetzes bleiben unberührt. Das Bundesministerium der Verteidigung kann von der Stellungnahme dieser Länder hinsichtlich der Erfordernisse des zivilen Luftverkehrs nur im Einvernehmen mit dem Bundesministerium für Verkehr abweichen; es unterrichtet die Regierungen der betroffenen Länder von seiner Entscheidung. Wird Gelände für die Anlegung und wesentliche Änderung militärischer Flugplätze nach den Vorschriften des Landbeschaffungsgesetzes beschafft, findet allein das Anhörungsverfahren nach § 1 Abs. 2 des Landbeschaffungsgesetzes statt; hierbei sind insbesondere die Erfordernisse des zivilen Luftverkehrs angemessen zu berücksichtigen. In den Fällen des Absatzes 1c sind die durch das Vorhaben betroffenen Länder unverzüglich zu unterrichten.
 
 ### § 30a — Ermächtigung zur Beauftragung Privater
 
@@ -773,13 +1009,15 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 6. Ausbildung von erlaubnispflichtigem Personal und Bescheinigung der Ausbildung.
 
-(2) Die Beauftragten arbeiten nach den Richtlinien des Bundesministeriums der Verteidigung und unterstehen seiner Rechts- und Fachaufsicht. Das Bundesministerium kann die Rechts- und Fachaufsicht auf Dienststellen der Bundeswehr übertragen.
+Ein Rechtsanspruch auf Beauftragung besteht nicht.
+
+(2) Die Beauftragten arbeiten nach den Richtlinien des Bundesministeriums der Verteidigung und unterstehen seiner Rechts- und Fachaufsicht. Das Bundesministerium der Verteidigung kann die Rechts- und Fachaufsicht auf Dienststellen der Bundeswehr übertragen.
 
 > § 30a Abs. 1 Nr. 4 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Luftahrzeugen" ersetzt durch das Wort "Luftfahrzeugen"
 
 ### § 31
 
-(1) Die Aufgaben des Bundes nach diesem Gesetz und den Verordnungen der Europäischen Union werden, soweit es nichts anderes bestimmt, von dem Bundesministerium für Digitales und Verkehr oder einer von ihm bestimmten Stelle wahrgenommen. Erfolgt die Bestimmung durch Rechtsverordnung, so bedarf diese nicht der Zustimmung des Bundesrates. Das Gesetz über das Luftfahrt-Bundesamt bleibt unberührt.
+(1) Die Aufgaben des Bundes nach diesem Gesetz, den Verordnungen der Europäischen Gemeinschaft und den Verordnungen der Europäischen Union werden, soweit es nichts anderes bestimmt, von dem Bundesministerium für Verkehr oder von einer von ihm bestimmten Stelle wahrgenommen. Erfolgt die Bestimmung durch Rechtsverordnung, so bedarf diese nicht der Zustimmung des Bundesrates. Das Gesetz über das Luftfahrt-Bundesamt bleibt unberührt.
 
 (2) Die Länder führen nachstehende Aufgaben dieses Gesetzes im Auftrage des Bundes aus:
 
@@ -795,6 +1033,18 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 4b. die Erteilung des Zeugnisses und die Entscheidung über die Freistellung nach § 10a;
 
+4c. im Bereich der Vorfeldkontrolldienste
+
+a) gemäß Anhang III ADR.OR.F.005 Buchstabe a und b zu der Verordnung (EU) Nr. 139/2014 die Entgegennahme von Erklärungen und Benachrichtigungen von Organisationen, die für die Erbringung von Vorfeldkontrolldiensten zuständig sind; Organisationen im Sinne von ADR.OR.F.005 Buchstabe a der Verordnung (EU) Nr. 139/2014 sind auch zugelassene Anbieter von Flugverkehrsdiensten, die Vorfeldkontrolldienste erbringen;
+
+b) die Aufsichts- und Durchsetzungsaufgaben in Bezug auf die Organisationen, die Vorfeldkontrolldienste erbringen;
+
+4d. die Aufsichts- und Durchsetzungsaufgaben in Bezug auf die Flugplätze und Flugplatzbetreiber sowie damit befasster Personen gemäß Artikel 3 Absatz 1 der Verordnung (EU) Nr. 139/2014;
+
+4e. die Befreiung eines Flugplatzes von der Verpflichtung, stationäre Luftfahrzeuge an allen Luftfahrzeugvorfeldpositionen mit Strom zu versorgen, gemäß Artikel 12 Absatz 2 der Verordnung (EU) 2023/1804;
+
+4f. die Prüfung der Anträge von Flugplätzen auf Ausnahmen von den Anforderungen in Artikel 34 Absatz 1 Unterabsatz 1 Buchstabe g gemäß Artikel 34 Absatz 2 Unterabsatz 1 der Verordnung (EU) 2024/1679;
+
 5. die Erteilung der Erlaubnis für Vorbereitungsarbeiten zur Anlegung von Flugplätzen (§ 7);
 
 6. die Bestimmung von beschränkten Bauschutzbereichen bei Landeplätzen und Segelfluggeländen (§ 17);
@@ -809,11 +1059,15 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 11. die Entgegennahme und Verwaltung von Erklärungen des Betreibers für den spezialisierten Flugbetrieb mit anderen als technisch komplizierten Luftfahrzeugen nach den Anhängen III und VIII der Verordnung (EU) Nr. 965/2012 in der jeweils geltenden Fassung, soweit die Luftfahrzeuge dabei ausschließlich nach Sichtflugregeln betrieben werden;
 
-11a. die Erteilung a)eines Luftverkehrsbetreiberzeugnisses für gewerbliche Rundflüge gemäß Artikel 5 Absatz 1 und 1a in Verbindung mit den Anhängen III und IV der Verordnung (EU) Nr. 965/2012, es sei denn, diese Rundflüge finden nicht nach Sichtflugregeln statt, undb)einer Genehmigung zur Durchführung von spezialisiertem Flugbetrieb mit hohem Risiko mit anderen als technisch komplizierten Luftfahrzeugen nach Anhang III ORO.SPO.110 in Verbindung mit Anhang II ARO.OPS.150 der Verordnung (EU) Nr. 965/2012, soweit die Luftfahrzeuge dabei ausschließlich nach Sichtflugregeln betrieben werden; dies gilt nicht, wenn für den Betrieb eine weitergehende Sondergenehmigung nach Anhang V der Verordnung (EU) Nr. 965/2012 erforderlich ist, für welche das Luftfahrt-Bundesamt zuständig ist. eines Luftverkehrsbetreiberzeugnisses für gewerbliche Rundflüge gemäß Artikel 5 Absatz 1 und 1a in Verbindung mit den Anhängen III und IV der Verordnung (EU) Nr. 965/2012, es sei denn, diese Rundflüge finden nicht nach Sichtflugregeln statt, und einer Genehmigung zur Durchführung von spezialisiertem Flugbetrieb mit hohem Risiko mit anderen als technisch komplizierten Luftfahrzeugen nach Anhang III ORO.SPO.110 in Verbindung mit Anhang II ARO.OPS.150 der Verordnung (EU) Nr. 965/2012, soweit die Luftfahrzeuge dabei ausschließlich nach Sichtflugregeln betrieben werden; dies gilt nicht, wenn für den Betrieb eine weitergehende Sondergenehmigung nach Anhang V der Verordnung (EU) Nr. 965/2012 erforderlich ist, für welche das Luftfahrt-Bundesamt zuständig ist.
+11a. die Erteilung
+
+a) eines Luftverkehrsbetreiberzeugnisses für gewerbliche Rundflüge gemäß Artikel 5 Absatz 1 und 1a in Verbindung mit den Anhängen III und IV der Verordnung (EU) Nr. 965/2012, es sei denn, diese Rundflüge finden nicht nach Sichtflugregeln statt, und
+
+b) einer Genehmigung zur Durchführung von spezialisiertem Flugbetrieb mit hohem Risiko mit anderen als technisch komplizierten Luftfahrzeugen nach Anhang III ORO.SPO.110 in Verbindung mit Anhang II ARO.OPS.150 der Verordnung (EU) Nr. 965/2012, soweit die Luftfahrzeuge dabei ausschließlich nach Sichtflugregeln betrieben werden; dies gilt nicht, wenn für den Betrieb eine weitergehende Sondergenehmigung nach Anhang V der Verordnung (EU) Nr. 965/2012 erforderlich ist, für welche das Luftfahrt-Bundesamt zuständig ist;
 
 11b. die Aufsicht über den Flugbetrieb gemäß Anhang VII der Verordnung (EU) Nr. 965/2012;
 
-12. die Genehmigung von Luftfahrtveranstaltungen, die nicht über das Land, in dem die Veranstaltung stattfindet, hinausgehen oder für die das Bundesministerium für Digitales und Verkehr im Einvernehmen mit den beteiligten Ländern einen Auftrag erteilt hat (§ 24);
+12. die Genehmigung von Luftfahrtveranstaltungen, die nicht über das Land, in dem die Veranstaltung stattfindet, hinausgehen oder für die das Bundesministerium für Verkehr im Einvernehmen mit den beteiligten Ländern einen Auftrag erteilt hat (§ 24);
 
 13. die Erteilung der Erlaubnis zum Starten und Landen außerhalb der genehmigten Flugplätze (§ 25), ausgenommen die Erteilung der Erlaubnis zum Starten und Landen für nicht motorgetriebene Luftsportgeräte;
 
@@ -821,7 +1075,25 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 15. die Mitwirkung bei der Bestimmung der Koordinierungseckwerte (§ 27a Abs. 2);
 
-16. die Erteilung der Erlaubnis zu besonderer Benutzung des Luftraums füra)Kunstflüge,b)Schleppflüge,c)Reklameflüge,d)Abwerfen von Gegenständen aus Luftfahrzeugen,e)den Aufstieg von Frei- und Fesselballonen,f)das Steigenlassen von Flugkörpern mit Eigenantrieb,g)Abweichungen von Sicherheitsmindestflughöhen, Sicherheitsmindestabständen, Mindesthöhen,h)den Aufstieg und Betrieb von Geräten, die ohne Luftfahrzeug zu sein, besondere Gefahren für die Luftfahrt mit sich bringen, insbesondere Feuerwerkskörper, optische Lichtsignalgeräte, Drachen, Kinderballone und ballonartige Leuchtkörper Kunstflüge, Schleppflüge, Reklameflüge, Abwerfen von Gegenständen aus Luftfahrzeugen, den Aufstieg von Frei- und Fesselballonen, das Steigenlassen von Flugkörpern mit Eigenantrieb, Abweichungen von Sicherheitsmindestflughöhen, Sicherheitsmindestabständen, Mindesthöhen, den Aufstieg und Betrieb von Geräten, die ohne Luftfahrzeug zu sein, besondere Gefahren für die Luftfahrt mit sich bringen, insbesondere Feuerwerkskörper, optische Lichtsignalgeräte, Drachen, Kinderballone und ballonartige Leuchtkörper mit Ausnahme der Erlaubnisse, die vom Bundesaufsichtsamt für Flugsicherung oder der Flugsicherungsorganisation erteilt werden;
+16. die Erteilung der Erlaubnis zu besonderer Benutzung des Luftraums für
+
+a) Kunstflüge,
+
+b) Schleppflüge,
+
+c) Reklameflüge,
+
+d) Abwerfen von Gegenständen aus Luftfahrzeugen,
+
+e) den Aufstieg von Frei- und Fesselballonen,
+
+f) das Steigenlassen von Flugkörpern mit Eigenantrieb,
+
+g) Abweichungen von Sicherheitsmindestflughöhen, Sicherheitsmindestabständen, Mindesthöhen,
+
+h) den Aufstieg und Betrieb von Geräten, die ohne Luftfahrzeug zu sein, besondere Gefahren für die Luftfahrt mit sich bringen, insbesondere Feuerwerkskörper, optische Lichtsignalgeräte, Drachen, Kinderballone und ballonartige Leuchtkörper
+
+mit Ausnahme der Erlaubnisse, die vom Bundesaufsichtsamt für Flugsicherung oder der Flugsicherungsorganisation erteilt werden;
 
 16a. die Aufsicht über den Betrieb von unbemannten Fluggeräten in der Betriebskategorie „offen“ nach Artikel 4 in Verbindung mit Teil A des Anhangs der Durchführungsverordnung (EU) 2019/947 der Kommission vom 24. Mai 2019 über die Vorschriften und Verfahren für den Betrieb unbemannter Luftfahrzeuge (ABl. L 152 vom 11.6.2019, S. 45), die zuletzt durch die Durchführungsverordnung (EU) 2020/746 (ABl. L 176 vom 5.6.2020, S. 13) geändert worden ist;
 
@@ -833,9 +1105,9 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 17. die Aufsicht innerhalb der in den Nummern 1 bis 16d festgelegten Verwaltungszuständigkeiten; dies gilt nicht, sofern die Aufsicht in den Nummern 1 bis 16d bereits als Aufgabe geregelt ist;
 
-18. die Ausübung der Luftaufsicht, soweit diese nicht das Bundesministerium für Digitales und Verkehr auf Grund gesetzlicher Regelung selbst, das Luftfahrt-Bundesamt, das Bundesaufsichtsamt für Flugsicherung, die Flugsicherungsorganisation oder die für die Flughafenkoordinierung und die Luftsportgeräte zuständigen Stellen im Rahmen ihrer Aufgaben ausüben.
+18. die Ausübung der Luftaufsicht, soweit diese nicht das Bundesministerium für Verkehr auf Grund gesetzlicher Regelung selbst, das Luftfahrt-Bundesamt, das Bundesaufsichtsamt für Flugsicherung, die Flugsicherungsorganisation oder die für die Flughafenkoordinierung und die Luftsportgeräte zuständigen Stellen im Rahmen ihrer Aufgaben ausüben.
 
-(2a) Auf Antrag eines Landes können die Aufgaben nach Absatz 2 Nummer 11a und 16b vom Bundesministerium für Digitales und Verkehr oder von einer von ihm bestimmten Bundesbehörde oder Stelle wahrgenommen werden.
+(2a) Auf Antrag eines Landes können die Aufgaben nach Absatz 2 Nummer 11a und 16b vom Bundesministerium für Verkehr oder von einer von ihm bestimmten Bundesbehörde oder Stelle wahrgenommen werden.
 
 (3) Die Entscheidungen in den Fällen des Absatzes 2 Nr. 4, 6 bis 10 und 12, ausgenommen die Genehmigungen der Flugplatzentgelte und der Flugplatzbenutzungsordnungen, werden auf Grund einer gutachtlichen Stellungnahme der Flugsicherungsorganisation getroffen.
 
@@ -845,13 +1117,13 @@ Die Grundrechte des Brief-, Post- und Fernmeldegeheimnisses (Artikel 10 des Grun
 
 ### § 31a
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates natürliche oder juristische Personen des privaten Rechts mit der Wahrnehmung der Flughafenkoordinierung nach Maßgabe des Rechts der Europäischen Union zu beauftragen (Flughafenkoordinator).
+Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates natürliche oder juristische Personen des privaten Rechts mit der Wahrnehmung der Flughafenkoordinierung nach Maßgabe des Rechts der Europäischen Union zu beauftragen (Flughafenkoordinator).
 
 ### § 31b
 
-(1) Vorbehaltlich des Luftverkehrsrechts der Europäischen Union und der Regelung von § 31f wird mit der Wahrnehmung der in § 27c Absatz 2 Satz 1 Nummer 1 genannten Aufgaben nur eine Flugsicherungsorganisation in Form einer Gesellschaft mit beschränkter Haftung beauftragt, deren Anteile ausschließlich vom Bund gehalten werden. Das Nähere wird vom Bundesministerium für Digitales und Verkehr durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium der Verteidigung ohne Zustimmung des Bundesrates geregelt.
+(1) Vorbehaltlich des Luftverkehrsrechts der Europäischen Union und der Regelung von § 31f wird mit der Wahrnehmung der in § 27c Absatz 2 Satz 1 Nummer 1 genannten Aufgaben nur eine Flugsicherungsorganisation in Form einer Gesellschaft mit beschränkter Haftung beauftragt, deren Anteile ausschließlich vom Bund gehalten werden. Das Nähere wird vom Bundesministerium für Verkehr durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium der Verteidigung ohne Zustimmung des Bundesrates geregelt.
 
-(2) Wenn das Bundesministerium für Digitales und Verkehr einen Bedarf im Sinne des § 27d Abs. 1 anerkennt, ist die Flugsicherungsorganisation verpflichtet, Flugsicherungsdienste und flugsicherungstechnische Einrichtungen im erforderlichen Umfang auf dem entsprechenden Flugplatz vorzuhalten. Das Gleiche gilt im Falle des § 27d Abs. 4. Die Verpflichtung entfällt, soweit das Bundesministerium für Digitales und Verkehr eine Flugsicherungsorganisation nach § 31f Absatz 1 mit der Wahrnehmung dieser Aufgaben beauftragt. § 27e Absatz 1 Satz 2 bleibt unberührt.
+(2) Wenn das Bundesministerium für Verkehr einen Bedarf im Sinne des § 27d Abs. 1 anerkennt, ist die Flugsicherungsorganisation verpflichtet, Flugsicherungsdienste und flugsicherungstechnische Einrichtungen im erforderlichen Umfang auf dem entsprechenden Flugplatz vorzuhalten. Das Gleiche gilt im Falle des § 27d Abs. 4. Die Verpflichtung entfällt, soweit das Bundesministerium für Verkehr eine Flugsicherungsorganisation nach § 31f Absatz 1 mit der Wahrnehmung dieser Aufgaben beauftragt. § 27e Absatz 1 Satz 2 bleibt unberührt.
 
 (3) Für Gebühren und Auslagen nach § 32 Absatz 4 Nummer 7 ist die Flugsicherungsorganisation nach Absatz 1 und die Flugsicherungsorganisation nach § 31f Absatz 2a Kostengläubigerin, soweit nicht etwas anderes bestimmt ist. Bei der Einziehung der Gebühr im Sinne des Artikels 3 des Gesetzes vom 2. Februar 1984 zu dem Protokoll vom 12. Februar 1981 zur Änderung des Internationalen Übereinkommens über Zusammenarbeit zur Sicherung der Luftfahrt "EUROCONTROL" vom 13. Dezember 1960 und zu der Mehrseitigen Vereinbarung vom 12. Februar 1981 über Flugsicherungs-Streckengebühren (BGBl. 1984 II S. 69) sowie bei der Einziehung der Gebühr nach Artikel 3 des Gesetzes vom 6. Februar 2017 in Verbindung mit den Artikeln 6 und 7 der Anlage IV des Internationalen Übereinkommens vom 13. Dezember 1960 über Zusammenarbeit zur Sicherung der Luftfahrt "EUROCONTROL" (BGBl. 2017 II S. 74, 76) tritt die Flugsicherungsorganisation an die Stelle der Bundesrepublik Deutschland, soweit nicht etwas anderes bestimmt ist. Bei der Flugsicherungsorganisation im Sinne von Absatz 1 bleibt der positive oder negative Unterschiedsbetrag zwischen dem nach dem Einkommensteuergesetz ermittelten Gewinn aus den Gebühren für die Flugsicherung und dem Ergebnis nach den gebührenrechtlichen Vorschriften aus Flugsicherungsdiensten bei der Ermittlung der Einkünfte außer Ansatz.
 
@@ -861,9 +1133,11 @@ a) militärische Luftfahrzeuge der NATO-Mitgliedstaaten;
 
 b) militärische Luftfahrzeuge anderer als NATO-Mitgliedstaaten, die von Kosten befreit sind.
 
-(5) Die Flugsicherungsorganisation kann sich mit Zustimmung des Bundesministeriums für Digitales und Verkehr zur Erfüllung ihrer Aufgaben an anderen Unternehmen beteiligen oder Unternehmen erwerben oder errichten. Ihre Verantwortlichkeit für die ordnungsgemäße Erfüllung der ihr übertragenen Aufgaben bleibt unberührt. Die Zustimmung stellt keine Beleihung dar. Die haushaltsrechtlichen Vorschriften des Bundes bleiben unberührt.
+Die Vorschrift des § 8 Abs. 4 des Verwaltungskostengesetzes in der bis zum 14. August 2013 geltenden Fassung ist auch für Amtshandlungen der Flugsicherungsorganisation sowie des Bundesaufsichtsamtes für Flugsicherung im Aufgabenbereich der Flugsicherung anzuwenden.
 
-(6) Zur Wahrnehmung einzelner Aufgaben nach § 27c Absatz 2 Satz 1 Nummer 1 im Bereich der grenzüberschreitenden Flugsicherung kann das Bundesministerium für Digitales und Verkehr der Flugsicherungsorganisation nach Absatz 1 Satz 1 gestatten, eine andere Flugsicherungsorganisation zu Hilfszwecken zu beauftragen, wenn
+(5) Die Flugsicherungsorganisation kann sich mit Zustimmung des Bundesministeriums für Verkehr zur Erfüllung ihrer Aufgaben an anderen Unternehmen beteiligen oder Unternehmen erwerben oder errichten. Ihre Verantwortlichkeit für die ordnungsgemäße Erfüllung der ihr übertragenen Aufgaben bleibt unberührt. Die Zustimmung stellt keine Beleihung dar. Die haushaltsrechtlichen Vorschriften des Bundes bleiben unberührt.
+
+(6) Zur Wahrnehmung einzelner Aufgaben nach § 27c Absatz 2 Satz 1 Nummer 1 im Bereich der grenzüberschreitenden Flugsicherung kann das Bundesministerium für Verkehr der Flugsicherungsorganisation nach Absatz 1 Satz 1 gestatten, eine andere Flugsicherungsorganisation zu Hilfszwecken zu beauftragen, wenn
 
 1. ein solcher Einsatz im Hinblick auf die ordnungsgemäße und sichere Verkehrsführung unter besonderer Berücksichtigung der technischen und betrieblichen Erfordernisse der Flugsicherung zweckmäßig ist,
 
@@ -871,9 +1145,11 @@ b) militärische Luftfahrzeuge anderer als NATO-Mitgliedstaaten, die von Kosten 
 
 3. durch vertragliche Regelungen zwischen den Flugsicherungsorganisationen sichergestellt ist, dass Weisungen des Bundesaufsichtsamtes für Flugsicherung zur ordnungsgemäßen Durchführung der Aufgaben und zur Durchsetzung der Aufsicht von der anderen Flugsicherungsorganisation umgesetzt werden.
 
+Hat die andere Flugsicherungsorganisation ihren Sitz oder ihre Niederlassung im Ausland, wird die Gestattung nur erteilt, wenn eine völkerrechtliche Übereinkunft des Bundesministeriums für Verkehr oder einer von ihm bestimmten Behörde mit der jeweils zuständigen Behörde des ausländischen Staates besteht, in der die Wahrnehmung von Aufsichtsmaßnahmen, die Durchführung von Kontroll- und Durchsetzungsbefugnissen sowie die Sicherstellung der verfassungsmäßigen Aufgabenerfüllung der Luftstreitkräfte der Bundeswehr gegenüber der anderen Flugsicherungsorganisation geregelt sind.
+
 ### § 31c
 
-Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates juristische Personen des privaten Rechts mit der Wahrnehmung folgender Aufgaben im Zusammenhang mit der Benutzung des Luftraums durch Freiballone, Luftsportgeräte und Flugmodelle zu beauftragen:
+Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates juristische Personen des privaten Rechts mit der Wahrnehmung folgender Aufgaben im Zusammenhang mit der Benutzung des Luftraums durch Freiballone, Luftsportgeräte und Flugmodelle zu beauftragen:
 
 1. Muster- und Verkehrszulassung (§ 2),
 
@@ -887,25 +1163,27 @@ Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsv
 
 6. Erhebung von Kosten nach der Kostenverordnung der Luftfahrtverwaltung.
 
+Satz 1 findet Anwendung auf Segelflugzeuge, sofern das betreffende Land für seinen Aufgabenbereich (§ 31 Abs. 2) zustimmt.
+
 ### § 31d
 
 (1) Die Beauftragung nach den §§ 30a und 31a bis 31c ist nur zulässig, wenn der zu Beauftragende einwilligt und hinreichende Gewähr für die ordnungsgemäße Erfüllung der Aufgabe bietet. Sind diese Voraussetzungen nicht mehr erfüllt, wird die Beauftragung ohne Entschädigung zurückgezogen oder widerrufen.
 
-(2) Die Beauftragten nach den §§ 31a und 31c arbeiten nach den Richtlinien des Bundesministeriums für Digitales und Verkehr und unterstehen seiner Rechts- und Fachaufsicht. Die Beauftragte nach § 31b Absatz 1 untersteht der Rechtsaufsicht und Fachaufsicht des Bundesaufsichtsamtes für Flugsicherung. Das Bundesministerium für Digitales und Verkehr kann im Falle des § 31c die Rechts- und Fachaufsicht auf das Luftfahrt-Bundesamt übertragen. Das Bundesaufsichtsamt für Flugsicherung kann im Rahmen seiner Aufgabenerfüllung von der Flugsicherungsorganisation jederzeit Berichte und die Vorlage von Aufzeichnungen verlangen. Soweit die Flugsicherungsorganisation als Beliehene tätig wird, hat sie den Bediensteten des Bundesaufsichtsamtes für Flugsicherung und den von ihnen beauftragten Personen jederzeit das Betreten der Grundstücke und Geschäftsräume zu gestatten, soweit dies zur Wahrnehmung ihrer Aufgaben erforderlich ist. Im Übrigen besteht diese Verpflichtung während der üblichen Betriebs- und Geschäftszeiten; außerhalb dieser Zeiten oder wenn die Geschäftsräume sich in einer Wohnung befinden, hat die Flugsicherungsorganisation das Betreten zu dulden, soweit dies zur Verhütung von dringenden Gefahren für die öffentliche Sicherheit und Ordnung erforderlich ist oder soweit Anhaltspunkte für einen Verstoß gegen gesetzliche Bestimmungen vorliegen; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
+(2) Die Beauftragten nach den §§ 31a und 31c arbeiten nach den Richtlinien des Bundesministeriums für Verkehr und unterstehen seiner Rechts- und Fachaufsicht. Die Beauftragte nach § 31b Absatz 1 untersteht der Rechtsaufsicht und Fachaufsicht des Bundesaufsichtsamtes für Flugsicherung. Das Bundesministeriums für Verkehr kann im Falle des § 31c die Rechts- und Fachaufsicht auf das Luftfahrt-Bundesamt übertragen. Das Bundesaufsichtsamt für Flugsicherung kann im Rahmen seiner Aufgabenerfüllung von der Flugsicherungsorganisation jederzeit Berichte und die Vorlage von Aufzeichnungen verlangen. Soweit die Flugsicherungsorganisation als Beliehene tätig wird, hat sie den Bediensteten des Bundesaufsichtsamtes für Flugsicherung und den von ihnen beauftragten Personen jederzeit das Betreten der Grundstücke und Geschäftsräume zu gestatten, soweit dies zur Wahrnehmung ihrer Aufgaben erforderlich ist. Im Übrigen besteht diese Verpflichtung während der üblichen Betriebs- und Geschäftszeiten; außerhalb dieser Zeiten oder wenn die Geschäftsräume sich in einer Wohnung befinden, hat die Flugsicherungsorganisation das Betreten zu dulden, soweit dies zur Verhütung von dringenden Gefahren für die öffentliche Sicherheit und Ordnung erforderlich ist oder soweit Anhaltspunkte für einen Verstoß gegen gesetzliche Bestimmungen vorliegen; das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
 (3) Die Beauftragten dieses Unterabschnitts wenden das Verwaltungsverfahrensgesetz, das Verwaltungskostengesetz in der bis zum 14. August 2013 geltenden Fassung, das Verwaltungszustellungsgesetz und das Verwaltungsvollstreckungsgesetz an, soweit nicht in diesem Gesetz etwas anderes bestimmt ist. Für Amtshandlungen in Erfüllung der ihnen übertragenen Aufgaben werden von den Beauftragten dieses Unterabschnitts Kosten (Gebühren und Auslagen) erhoben. Zu den nach § 10 Abs. 1 des Verwaltungskostengesetzes in der bis zum 14. August 2013 geltenden Fassung zu erhebenden Auslagen ist die auf die Kosten nach Satz 2 entfallende, gesetzlich geschuldete Umsatzsteuer hinzuzurechnen. Auskünfte an die betroffene Person über die zu ihrer Person gespeicherten Daten sind unentgeltlich.
 
-(4) Gegen die Entscheidungen des Beauftragten im Rahmen seines Auftrags ist der Widerspruch statthaft. Hilft der Beauftragte nicht ab, so entscheidet die jeweils zuständige Aufsichtsbehörde. Im Falle des § 30a ist die Klage gegen die Bundesrepublik Deutschland, vertreten durch den Bundesminister der Verteidigung, zu richten. Das Bundesministerium der Verteidigung kann die Vertretungsbefugnis übertragen. Im Falle des § 31b Abs. 3 erfolgt die Entscheidung über den Widerspruch durch das Bundesaufsichtsamt für Flugsicherung. Im Falle des § 31a ist die Klage gegen die Bundesrepublik Deutschland, vertreten durch das Bundesministerium für Digitales und Verkehr, zu richten. In den Fällen der §§ 31b, 31c und 31f ist die Klage gegen die Bundesrepublik Deutschland, vertreten durch den Beauftragten, zu richten.
+(4) Gegen die Entscheidungen des Beauftragten im Rahmen seines Auftrags ist der Widerspruch statthaft. Hilft der Beauftragte nicht ab, so entscheidet die jeweils zuständige Aufsichtsbehörde. Im Falle des § 30a ist die Klage gegen die Bundesrepublik Deutschland, vertreten durch das Bundesministerium der Verteidigung, zu richten. Das Bundesministerium der Verteidigung kann die Vertretungsbefugnis übertragen. Im Falle des § 31b Abs. 3 erfolgt die Entscheidung über den Widerspruch durch das Bundesaufsichtsamt für Flugsicherung. Im Falle des § 31a ist die Klage gegen die Bundesrepublik Deutschland, vertreten durch das Bundesministerium für Verkehr, zu richten. In den Fällen der §§ 31b, 31c und 31f ist die Klage gegen die Bundesrepublik Deutschland, vertreten durch den Beauftragten, zu richten.
 
 (5) Widerspruch und Anfechtungsklage gegen Entscheidungen der Beauftragten haben keine aufschiebende Wirkung.
 
 ### § 31e
 
-Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten nach den §§ 31a bis 31c und 31f bei Vorliegen von Vorsatz oder grober Fahrlässigkeit vom Bund bis zu einem vom Bundesministerium für Digitales und Verkehr im Einvernehmen mit dem Bundesministerium der Finanzen festgelegten Höchstbetrag in Rückgriff genommen werden. Wird der Bund von einem Dritten wegen eines Schadens in Anspruch genommen, den ein auf der Grundlage einer Rechtsverordnung nach § 30a Beauftragter durch vorsätzliches oder grob fahrlässiges Handeln verursacht hat, so kann der Bund bei dem Beauftragten Rückgriff bis zu einem vom Bundesministerium der Verteidigung im Einvernehmen mit dem Bundesministerium der Finanzen festgelegten Höchstbetrag nehmen. Gegenüber Organen und Personal der Beauftragten nach den §§ 30a, 31a bis 31c und 31f richtet sich der Rückgriff des Beauftragten nach den allgemeinen Vorschriften.
+Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten nach den §§ 31a bis 31c und 31f bei Vorliegen von Vorsatz oder grober Fahrlässigkeit vom Bund bis zu einem vom Bundesministerium für Verkehr im Einvernehmen mit dem Bundesministerium der Finanzen festgelegten Höchstbetrag in Rückgriff genommen werden. Wird der Bund von einem Dritten wegen eines Schadens in Anspruch genommen, den ein auf der Grundlage einer Rechtsverordnung nach § 30a Beauftragter durch vorsätzliches oder grob fahrlässiges Handeln verursacht hat, so kann der Bund bei dem Beauftragten Rückgriff bis zu einem vom Bundesministerium der Verteidigung im Einvernehmen mit dem Bundesministerium der Finanzen festgelegten Höchstbetrag nehmen. Gegenüber Organen und Personal der Beauftragten nach den §§ 30a, 31a bis 31c und 31f richtet sich der Rückgriff des Beauftragten nach den allgemeinen Vorschriften.
 
 ### § 31f — Beauftragung einer Flugsicherungsorganisation, Verordnungsermächtigung
 
-(1) An Flugplätzen, bei denen nach § 27d Absatz 1a oder 4 Flugsicherungsdienste und flugsicherungstechnische Einrichtungen im erforderlichen Umfang vorgehalten werden sollen, kann das Bundesministerium für Digitales und Verkehr durch Verwaltungsakt neben einer Flugsicherungsorganisation nach § 31b Absatz 1 auch eine andere Flugsicherungsorganisation mit der Wahrnehmung einzelner Aufgaben nach § 27c Absatz 2 Satz 1 Nummer 1 beauftragen.
+(1) An Flugplätzen, bei denen nach § 27d Absatz 1a oder 4 Flugsicherungsdienste und flugsicherungstechnische Einrichtungen im erforderlichen Umfang vorgehalten werden sollen, kann das Bundesministerium für Verkehr durch Verwaltungsakt neben einer Flugsicherungsorganisation nach § 31b Absatz 1 auch eine andere Flugsicherungsorganisation mit der Wahrnehmung einzelner Aufgaben nach § 27c Absatz 2 Satz 1 Nummer 1 beauftragen.
 
 (2) Die Beauftragung nach Absatz 1 ist nur zulässig, wenn die zu beauftragende Flugsicherungsorganisation
 
@@ -915,11 +1193,13 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 3. in die Beauftragung eingewilligt hat.
 
+Die Beauftragung einer Flugsicherungsorganisation mit Sitz oder Niederlassung im Ausland setzt über Absatz 2 Satz 1 hinaus den Bestand einer völkerrechtlichen Übereinkunft des Bundesministeriums für Verkehr oder einer von ihm bestimmten Behörde mit der jeweils zuständigen Behörde des ausländischen Staates voraus, in der die Wahrnehmung von Aufsichtsmaßnahmen, die Durchführung von Kontroll- und Durchsetzungsbefugnissen sowie die Sicherstellung der verfassungsmäßigen Aufgabenerfüllung der Luftstreitkräfte der Bundeswehr gegenüber der beauftragten Flugsicherungsorganisation geregelt sind.
+
 (2a) Die Beauftragung einer Flugsicherungsorganisation nach § 27d Absatz 1a erfolgt aufgrund eines Vorschlages des Flugplatzunternehmens und setzt voraus, dass die Flugsicherungsorganisation die Wirtschaftlichkeit ihrer Leistung gegenüber dem Bundesaufsichtsamt für Flugsicherung nachgewiesen hat. Unterschreiten die Einnahmen aus Gebühren und Auslagen für Amtshandlungen zur Durchführung der Flugsicherung die Kosten, die vom Bundesaufsichtsamt für Flugsicherung anerkannt werden, so erstattet der Bund in dem Umfang, in dem ihm Haushaltsmittel zur Verfügung stehen, der Flugsicherungsorganisation die Differenz. Ein Anspruch auf Erstattung des vollen Differenzbetrages oder einer bestimmten Kostenhöhe besteht dabei nicht. Überschreiten die Einnahmen aus Gebühren und Auslagen für Amtshandlungen zur Durchführung der Flugsicherung die Kosten, die vom Bundesaufsichtsamt für Flugsicherung anerkannt werden, so ist die Flugsicherungsorganisation verpflichtet, dem Bund die Differenz zu erstatten.
 
-(3) Ein Rechtsanspruch auf Übertragung von Aufgaben nach Absatz 1 oder auf Fortsetzung der Tätigkeit nach Absatz 1 besteht nicht. Das Bundesministerium für Digitales und Verkehr macht seine Entscheidung nach Absatz 1 im Bundesanzeiger bekannt.
+(3) Ein Rechtsanspruch auf Übertragung von Aufgaben nach Absatz 1 oder auf Fortsetzung der Tätigkeit nach Absatz 1 besteht nicht. Das Bundesministerium für Verkehr macht seine Entscheidung nach Absatz 1 im Bundesanzeiger bekannt.
 
-(3a) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Einzelheiten des Verfahrens, durch das im Fall des § 27d Absatz 1a eine Flugsicherungsorganisation beauftragt wird, zu bestimmen, insbesondere die Einzelheiten
+(3a) Das Bundesministerium für Verkehr wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Einzelheiten des Verfahrens, durch das im Fall des § 27d Absatz 1a eine Flugsicherungsorganisation beauftragt wird, zu bestimmen, insbesondere die Einzelheiten
 
 1. des Auswahlverfahrens der Flugsicherungsorganisation,
 
@@ -931,6 +1211,8 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 5. der Erstattung des Differenzbetrages für den Fall, dass die Einnahmen der Flugsicherungsorganisation aus Gebühren und Auslagen für Amtshandlungen zur Durchführung der Flugsicherung die Kosten, die vom Bundesaufsichtsamt für Flugsicherung anerkannt werden, überschreiten.
 
+Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass dieser Verordnungen dem Bundesaufsichtsamt für Flugsicherung übertragen.
+
 (3b) Am 1. September 2021 bereits bestehende Beauftragungen von Flugsicherungsorganisationen gelten fort. Bis zu einer Neuregelung der Vertragsbeziehungen zwischen der Flugsicherungsorganisation und dem Flugplatzunternehmen ist die Flugsicherungsorganisation verpflichtet, das vereinbarte und bereits eingenommene Entgelt bis zur Höhe der eingenommenen Gebühren und der erhaltenen Erstattung aus Haushaltsmitteln nach Absatz 2a Satz 2 an das Flugplatzunternehmen herauszugeben.
 
 (4) Bei der Wahrnehmung von Aufgaben nach Absatz 1 unterliegt die Flugsicherungsorganisation der Rechts- und Fachaufsicht des Bundesaufsichtsamtes für Flugsicherung. Dieses kann sich zur Wahrnehmung seiner Aufsichtstätigkeit insbesondere jederzeit über die Angelegenheiten der Flugsicherungsorganisation, insbesondere durch Einholung von Auskünften, Berichten und der Vorlage von Aufzeichnungen aller Art, unterrichten, rechtswidrige oder zweckwidrige Maßnahmen beanstanden sowie entsprechende Abhilfe verlangen. Kommt die nach Absatz 1 beauftragte Flugsicherungsorganisation den Weisungen des Bundesaufsichtsamtes für Flugsicherung nicht oder nicht fristgerecht nach, kann es die erforderlichen Maßnahmen anstelle und auf Kosten der Flugsicherungsorganisation selbst durchführen oder durch einen anderen durchführen lassen.
@@ -941,9 +1223,9 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 (7) Die Beauftragung kann auch auf Antrag der Flugsicherungsorganisation widerrufen werden. § 49 Absatz 6 des Verwaltungsverfahrensgesetzes gilt nicht.
 
-### § 32
+### § 32 — Verordnungsermächtigungen; allgemeine Verwaltungsvorschriften
 
-(1) Das Bundesministerium für Digitales und Verkehr erlässt mit Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes und von Rechtsakten der Europäischen Union notwendigen Rechtsverordnungen über
+(1) Das Bundesministerium für Verkehr erlässt mit Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes und von Rechtsakten der Europäischen Union notwendigen Rechtsverordnungen über
 
 1. das Verhalten im Luftraum und am Boden, insbesondere Flugvorbereitungen, Verhalten bei Start und Landung, die Benutzung von Flughäfen,
 
@@ -969,6 +1251,8 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 9a. die Voraussetzungen und das Verfahren für die Erteilung und den Widerruf der in diesem Gesetz vorgesehenen Genehmigungen, Zulassungen und Erlaubnisse sowie Befreiungen hiervon,
 
+9b. die Voraussetzungen und das Verfahren zur Einrichtung von Reallaboren zur Erprobung der Integration von Innovationen in bestehende Luftverkehrs- und Luftraumstrukturen,
+
 10. die Verpflichtung zur Mitführung von Urkunden (Bordpapiere) in Luftfahrzeugen und deren Inhalt,
 
 11. (weggefallen)
@@ -985,15 +1269,17 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 17. die zur Durchführung der Flughafenkoordinierung nach § 27a notwendigen Einzelheiten, insbesondere die Verfahren, nach denen ein Verkehrsflughafen zum koordinierten oder vollständig koordinierten Flughafen zu erklären ist, und den Umfang der Koordinierungspflicht.
 
-(2) Das Bundesministerium für Gesundheit und das Bundesministerium für Digitales und Verkehr erlassen mit Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes notwendigen Rechtsverordnungen über die Bekämpfung der Verbreitung übertragbarer Krankheiten durch die Luftfahrt.
+Das Bundesministerium für Verkehr kann in den Rechtsverordnungen nach Satz 1 Ausnahmen von der in diesem Gesetz vorgeschriebenen Zulassung von Luftfahrtgerät und Einholung einer Erlaubnis sowie von der Pflicht zur Führung des Staatszugehörigkeitszeichens und der besonderen Kennzeichnung zulassen, soweit die öffentliche Sicherheit und Ordnung, insbesondere die Sicherheit des Luftverkehrs, nicht beeinträchtigt werden. Rechtsverordnungen nach den Nummern 3, 5 und 13 werden im Einvernehmen mit dem Bundesministerium der Finanzen erlassen. Rechtsverordnungen nach Nummer 9a, soweit sie die Genehmigung von Beförderungsentgelten betreffen, und nach der Nummer 13 werden im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie erlassen; die Bestimmungen des allgemeinen Preisrechts bleiben unberührt. Rechtsverordnungen nach den Nummern 15 und 16 werden vom Bundesministerium für Verkehr und vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit erlassen. Rechtsverordnungen nach Nummer 17 werden erlassen im Einvernehmen mit dem Bundesministerium der Verteidigung, soweit mit ihnen Flüge militärischer Luftfahrzeuge, mit dem Bundesministerium des Innern, soweit mit ihnen Flüge der Bundespolizei oder der Polizei der Flugplankoordinierung unterworfen werden sollen.
+
+(2) Das Bundesministerium für Gesundheit und das Bundesministerium für Verkehr erlassen mit Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes notwendigen Rechtsverordnungen über die Bekämpfung der Verbreitung übertragbarer Krankheiten durch die Luftfahrt.
 
 (2a) (weggefallen)
 
 (2b) (weggefallen)
 
-(3) Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates, wenn sie der Durchführung von Richtlinien und Empfehlungen der Internationalen Zivilluftfahrt-Organisation (ICAO) dienen. Das Gleiche gilt für Rechtsverordnungen, die die zur Gewährleistung der Sicherheit des Luftverkehrs und der öffentlichen Sicherheit oder Ordnung notwendigen Einzelheiten über die Durchführung der Verhaltensvorschriften nach Absatz 1 Satz 1 Nr. 1 und über die Durchführung der Ausbildungs- und Prüfvorschriften für Luftfahrtpersonal nach Absatz 1 Satz 1 Nr. 4 und 5 regeln. Das Bundesministerium für Digitales und Verkehr kann die Ermächtigung zum Erlass von Verordnungen nach Satz 2 und von Verordnungen, die die zur Gewährleistung der Sicherheit des Luftverkehrs und der öffentlichen Sicherheit oder Ordnung notwendigen Einzelheiten über die Durchführung der Bau-, Prüf- und Betriebsvorschriften nach Absatz 4 Satz 1 Nr. 1 regeln, durch Rechtsverordnung auf das Luftfahrt-Bundesamt übertragen. Verordnungen nach Satz 3, die von besonderer Bedeutung für den Schutz der Bevölkerung vor Fluglärm sind, werden im Benehmen mit dem Umweltbundesamt erlassen.
+(3) Rechtsverordnungen bedürfen nicht der Zustimmung des Bundesrates, wenn sie der Durchführung von Richtlinien und Empfehlungen der Internationalen Zivilluftfahrt-Organisation (ICAO) dienen. Das Gleiche gilt für Rechtsverordnungen, die die zur Gewährleistung der Sicherheit des Luftverkehrs und der öffentlichen Sicherheit oder Ordnung notwendigen Einzelheiten über die Durchführung der Verhaltensvorschriften nach Absatz 1 Satz 1 Nr. 1 und über die Durchführung der Ausbildungs- und Prüfvorschriften für Luftfahrtpersonal nach Absatz 1 Satz 1 Nr. 4 und 5 regeln. Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass von Verordnungen nach Satz 2 und von Verordnungen, die die zur Gewährleistung der Sicherheit des Luftverkehrs und der öffentlichen Sicherheit oder Ordnung notwendigen Einzelheiten über die Durchführung der Bau-, Prüf- und Betriebsvorschriften nach Absatz 4 Satz 1 Nr. 1 regeln, durch Rechtsverordnung auf das Luftfahrt-Bundesamt übertragen. Verordnungen nach Satz 3, die von besonderer Bedeutung für den Schutz der Bevölkerung vor Fluglärm sind, werden im Benehmen mit dem Umweltbundesamt erlassen.
 
-(4) Das Bundesministerium für Digitales und Verkehr erlässt ohne Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes und von Rechtsakten der Europäischen Union notwendigen Rechtsverordnungen über
+(4) Das Bundesministerium für Verkehr erlässt ohne Zustimmung des Bundesrates die zur Durchführung dieses Gesetzes und von Rechtsakten der Europäischen Union notwendigen Rechtsverordnungen über
 
 1. die Anforderungen an den Bau, die Ausrüstung und den Betrieb der Luftfahrzeuge und des sonstigen Luftfahrtgeräts sowie die Eintragung und Kennzeichnung der Luftfahrzeuge;
 
@@ -1013,11 +1299,21 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 7. die Kosten (Gebühren und Auslagen) für Amtshandlungen zur Durchführung der Flugsicherung;
 
-7a. die Kosten (Gebühren und Auslagen) für Amtshandlungen im Zusammenhang mit a)der Übertragung von Aufgaben nach § 31f Absatz 1 an Flugsicherungsorganisationen oderb)der Fortsetzung der übertragenen Tätigkeiten sowiec)der Wahrnehmung von Unterstützungsdiensten durch Dienstleister nach § 27c Absatz 2 Satz 3; der Übertragung von Aufgaben nach § 31f Absatz 1 an Flugsicherungsorganisationen oder der Fortsetzung der übertragenen Tätigkeiten sowie der Wahrnehmung von Unterstützungsdiensten durch Dienstleister nach § 27c Absatz 2 Satz 3;
+7a. die Kosten (Gebühren und Auslagen) für Amtshandlungen im Zusammenhang mit
 
-8. die Festlegung von Flugverfahren für Flüge innerhalb von Kontrollzonen, für An- und Abflüge zu und von Flugplätzen mit Flugverkehrskontrollstelle und für Flüge nach Instrumentenflugregeln, einschließlich der Flugwege, Flughöhen und Meldepunkte.
+a) der Übertragung von Aufgaben nach § 31f Absatz 1 an Flugsicherungsorganisationen oder
 
-(4a) In Rechtsverordnungen nach Absatz 4 Satz 1 Nummer 6, 7 und 7a bestimmt das Bundesministerium für Digitales und Verkehr die gebührenpflichtigen Tatbestände und die Höhe der Gebühren.
+b) der Fortsetzung der übertragenen Tätigkeiten sowie
+
+c) der Wahrnehmung von Unterstützungsdiensten durch Dienstleister nach § 27c Absatz 2 Satz 3;
+
+8. die Festlegung von Flugverfahren für Flüge innerhalb von Kontrollzonen, für An- und Abflüge zu und von Flugplätzen mit Flugverkehrskontrollstelle und für Flüge nach Instrumentenflugregeln, einschließlich der Flugwege, Flughöhen und Meldepunkte;
+
+9. die Höhe der Abgabe nach § 29d und das Verfahren zu deren Erhebung;
+
+10. die Kosten für Amtshandlungen zur Erhebung der Abgabe nach § 29d und zur Durchführung der Verordnung (EU) 2023/2405.
+
+(4a) In Rechtsverordnungen nach Absatz 4 Nummer 6, 7, 7a und 10 bestimmt das Bundesministerium für Verkehr die gebührenpflichtigen Tatbestände und die Höhe der Gebühren.
 
 1. Für Amtshandlungen nach Absatz 4 Satz 1 Nr. 6 sind die Gebührensätze so zu bemessen, dass der mit den Amtshandlungen verbundene Verwaltungsaufwand für die Flughafenkoordinierung gedeckt wird. Es kann festgelegt werden, dass die Kosten vom Flughafenkoordinator erhoben werden können.
 
@@ -1025,11 +1321,13 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 3. Für Amtshandlungen nach Absatz 4 Satz 1 Nummer 7a sind die Gebührensätze so zu bemessen, dass der mit den Amtshandlungen verbundene Verwaltungsaufwand gedeckt wird. Dabei können feste Sätze, auch in Form von Gebühren nach Zeitaufwand, oder Rahmensätze vorgesehen werden. Es kann festgelegt werden, dass die Kosten vom Bundesaufsichtsamt für Flugsicherung erhoben werden.
 
-(4b) Rechtsverordnungen nach Absatz 4 Satz 1 Nr. 2, die sich auf die Art und Beschaffenheit von funktechnischen Anlagen, Einrichtungen und Geräten für die Flugsicherung und für die Flugsicherungsausrüstung an Bord beziehen, sind im Benehmen mit dem Bundesministerium für Wirtschaft und Klimaschutz zu erlassen. Rechtsverordnungen nach Absatz 4 Satz 1 Nr. 5 werden im Einvernehmen mit dem Bundesministerium für Bildung und Forschung erlassen; die Regelungen des Berufsbildungsgesetzes bleiben unberührt.
+(4b) Rechtsverordnungen nach Absatz 4 Satz 1 Nr. 2, die sich auf die Art und Beschaffenheit von funktechnischen Anlagen, Einrichtungen und Geräten für die Flugsicherung und für die Flugsicherungsausrüstung an Bord beziehen, sind im Benehmen mit dem Bundesministerium für Wirtschaft und Energie zu erlassen. Rechtsverordnungen nach Absatz 4 Satz 1 Nr. 5 werden im Einvernehmen mit dem Bundesministerium für Bildung, Familie, Senioren, Frauen und Jugend erlassen; die Regelungen des Berufsbildungsgesetzes bleiben unberührt.
 
-(4c) Das Bundesministerium für Digitales und Verkehr kann die Ermächtigung zum Erlass von Rechtsverordnungen nach Absatz 4 Satz 1 Nummer 2 bis 5 und 7 bis 8 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesaufsichtsamt für Flugsicherung übertragen. Verordnungen nach Absatz 4 Satz 1 Nr. 8, die von besonderer Bedeutung für den Schutz der Bevölkerung vor Fluglärm sind, werden im Benehmen mit dem Umweltbundesamt erlassen.
+(4c) Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass von Rechtsverordnungen nach Absatz 4 Satz 1 Nummer 2 bis 5 und 7 bis 8 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Bundesaufsichtsamt für Flugsicherung übertragen. Verordnungen nach Absatz 4 Satz 1 Nr. 8, die von besonderer Bedeutung für den Schutz der Bevölkerung vor Fluglärm sind, werden im Benehmen mit dem Umweltbundesamt erlassen.
 
-(5) Das Bundesministerium für Digitales und Verkehr erlässt durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Bestimmungen über
+(4d) Das Bundesministerium für Verkehr kann die Ermächtigung zum Erlass der Rechtsverordnung nach Absatz 4 Nummer 9 und 10 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf das Luftfahrt-Bundesamt übertragen.
+
+(5) Das Bundesministerium für Verkehr erlässt durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, Bestimmungen über
 
 1. den Kreis der Personen, die eines Flugfunkzeugnisses bedürfen,
 
@@ -1039,21 +1337,23 @@ Im Falle der Staatshaftung wegen Ansprüchen Dritter können die Beauftragten na
 
 4. die Gebühren und Auslagen für die damit zusammenhängenden Amtshandlungen.
 
-(5a) Das Bundesministerium für Digitales und Verkehr wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach § 58 Abs. 1 Nr. 13 geahndet werden können.
+Absatz 1 Nummer 13 Satz 2 bis 5 gilt entsprechend.
+
+(5a) Das Bundesministerium für Verkehr wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die als Ordnungswidrigkeit nach § 58 Abs. 1 Nr. 13 geahndet werden können.
 
 (5b) Die Festlegung und Änderung von Gebühren nach Absatz 5 Satz 1 Nummer 4 bedürfen des Einvernehmens mit dem Bundesministerium der Finanzen. Die Gebühren werden zur Deckung des Verwaltungsaufwands erhoben. Zur Ermittlung des Verwaltungsaufwands sind die Kosten, die nach betriebswirtschaftlichen Grundsätzen als Einzel- und Gemeinkosten zurechenbar und ansatzfähig sind, insbesondere Personal- und Sachkosten sowie kalkulatorische Kosten, zugrunde zu legen.
 
-(6) Das Bundesministerium für Digitales und Verkehr erlässt die zur Durchführung dieses Gesetzes und der dazu ergangenen Rechtsverordnungen notwendigen allgemeinen Verwaltungsvorschriften. Allgemeine Verwaltungsvorschriften zur Durchführung der in § 31 Abs. 2 bezeichneten Aufgaben bedürfen der Zustimmung des Bundesrates. Soweit die allgemeinen Verwaltungsvorschriften dem Schutz vor Fluglärm oder dem Schutz vor Luftverunreinigungen durch Luftfahrzeuge dienen, werden sie vom Bundesministerium für Digitales und Verkehr und vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz mit Zustimmung des Bundesrates erlassen.
+(6) Das Bundesministerium für Verkehr erlässt die zur Durchführung dieses Gesetzes und der dazu ergangenen Rechtsverordnungen notwendigen allgemeinen Verwaltungsvorschriften. Allgemeine Verwaltungsvorschriften zur Durchführung der in § 31 Abs. 2 bezeichneten Aufgaben bedürfen der Zustimmung des Bundesrates. Soweit die allgemeinen Verwaltungsvorschriften dem Schutz vor Fluglärm oder dem Schutz vor Luftverunreinigungen durch Luftfahrzeuge dienen, werden sie vom Bundesministerium für Verkehr und vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit mit Zustimmung des Bundesrates erlassen.
 
 (7) (weggefallen)
 
 ### § 32a
 
-(1) Bei dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz und dem Bundesministerium für Digitales und Verkehr wird ein Beratender Ausschuss gebildet, der vor Erlass von Rechtsverordnungen und allgemeinen Verwaltungsvorschriften auf Grund dieses Gesetzes zu hören ist, soweit sie dem Schutz gegen Fluglärm und gegen Luftverunreinigungen durch Luftfahrzeuge dienen. Zum Schutz gegen Fluglärm und gegen Luftverunreinigungen durch Luftfahrzeuge kann der Beratende Ausschuss Empfehlungen aussprechen. Dem Ausschuss sollen Vertreter der Wissenschaft, der Technik, der Flugplatzunternehmer, der Luftfahrtunternehmen, der kommunalen Spitzenverbände, der Lärmschutz- und Umweltverbände, der Kommissionen nach § 32b, der Luftfahrtbehörden, der von der Landesregierung bestimmten obersten Landesbehörden und des Umweltbundesamtes angehören. Die Mitgliedschaft ist ehrenamtlich.
+(1) Bei dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit und dem Bundesministerium für Verkehr wird ein Beratender Ausschuss gebildet, der vor Erlass von Rechtsverordnungen und allgemeinen Verwaltungsvorschriften auf Grund dieses Gesetzes zu hören ist, soweit sie dem Schutz gegen Fluglärm und gegen Luftverunreinigungen durch Luftfahrzeuge dienen. Zum Schutz gegen Fluglärm und gegen Luftverunreinigungen durch Luftfahrzeuge kann der Beratende Ausschuss Empfehlungen aussprechen. Dem Ausschuss sollen Vertreter der Wissenschaft, der Technik, der Flugplatzunternehmer, der Luftfahrtunternehmen, der kommunalen Spitzenverbände, der Lärmschutz- und Umweltverbände, der Kommissionen nach § 32b, der Luftfahrtbehörden, der von der Landesregierung bestimmten obersten Landesbehörden und des Umweltbundesamtes angehören. Die Mitgliedschaft ist ehrenamtlich.
 
-(2) Die Mitglieder des Beratenden Ausschusses werden je zur Hälfte vom Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz und vom Bundesministerium für Digitales und Verkehr berufen. Der Ausschuss gibt sich eine Geschäftsordnung und wählt den Vorsitzenden. Die Geschäftsordnung und die Wahl des Vorsitzenden bedürfen der Zustimmung des Bundesministeriums für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz und des Bundesministeriums für Digitales und Verkehr.
+(2) Die Mitglieder des Beratenden Ausschusses werden je zur Hälfte vom Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit und vom Bundesministerium für Verkehr berufen. Der Ausschuss gibt sich eine Geschäftsordnung und wählt den Vorsitzenden. Die Geschäftsordnung und die Wahl des Vorsitzenden bedürfen der Zustimmung des Bundesministeriums für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit und des Bundesministeriums für Verkehr.
 
-(3) Der Beratende Ausschuss tagt mindestens einmal jährlich. Dazu lädt der Vorsitzende unter Vorlage einer Tagesordnung ein. Halten das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz und das Bundesministerium für Digitales und Verkehr die Empfehlungen des Ausschusses für nicht geeignet oder nicht durchführbar, so ist dies dem Ausschuss unter Angabe der Gründe schriftlich mitzuteilen.
+(3) Der Beratende Ausschuss tagt mindestens einmal jährlich. Dazu lädt der Vorsitzende unter Vorlage einer Tagesordnung ein. Halten das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit und das Bundesministerium für Verkehr die Empfehlungen des Ausschusses für nicht geeignet oder nicht durchführbar, so ist dies dem Ausschuss unter Angabe der Gründe schriftlich mitzuteilen.
 
 ### § 32b
 
@@ -1077,10 +1377,9 @@ Eine Erlaubnis, Genehmigung, Zulassung oder Berechtigung auf Grund dieses Gesetz
 
 ### § 32d — Elektronische Veröffentlichungen
 
-Unbeschadet der Regelungen von § 15 Absatz 1 des E-Government-Gesetzes kann eine durch Verordnung des Bundesministeriums für Digitales und Verkehr bestimmte Pflicht zur Publikation in den Nachrichten für Luftfahrer oder im Luftfahrthandbuch der Bundesrepublik Deutschland zusätzlich oder ausschließlich durch eine elektronische Ausgabe erfüllt werden, wenn diese über öffentlich zugängliche Netze angeboten wird. In diesem Fall gilt § 15 Absatz 2 des E-Government-Gesetzes entsprechend.
+Unbeschadet der Regelungen von § 15 Absatz 1 des E-Government-Gesetzes kann eine durch Verordnung des Bundesministeriums für Verkehr bestimmte Pflicht zur Publikation in den Nachrichten für Luftfahrer oder im Luftfahrthandbuch der Bundesrepublik Deutschland zusätzlich oder ausschließlich durch eine elektronische Ausgabe erfüllt werden, wenn diese über öffentlich zugängliche Netze angeboten wird. In diesem Fall gilt § 15 Absatz 2 des E-Government-Gesetzes entsprechend.
 
-## 1. Unterabschnitt: Haftung für Personen und
-Sachen, die nicht im Luftfahrzeug befördert werden
+## 1. Unterabschnitt: Haftung für Personen und Sachen, die nicht im Luftfahrzeug befördert werden
 
 ### § 33
 
@@ -1128,6 +1427,8 @@ i) bei Luftfahrzeugen unter 500.000 Kilogramm Höchstabflugmasse nur bis zu eine
 
 j) bei Luftfahrzeugen ab 500.000 Kilogramm Höchstabflugmasse nur bis zu einem Kapitalbetrag von 700 Millionen Rechnungseinheiten.
 
+Höchstabflugmasse ist das für den Abflug zugelassene Höchstgewicht des Luftfahrzeugs. Für die Umrechnung der Rechnungseinheit nach Satz 1 gilt § 49b entsprechend.
+
 (2) Im Falle der Tötung oder Verletzung einer Person haftet der Ersatzpflichtige für jede Person bis zu einem Kapitalbetrag von 600.000 Euro oder bis zu einem Rentenbetrag von jährlich 36.000 Euro.
 
 (3) Übersteigen die Entschädigungen, die mehreren auf Grund desselben Ereignisses zustehen, die Höchstbeträge nach Absatz 1, so verringern sich die einzelnen Entschädigungen vorbehaltlich des Absatzes 4 in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
@@ -1168,9 +1469,7 @@ Unberührt bleiben die bundesrechtlichen Vorschriften, wonach für den beim Betr
 
 (3) Für die Haftpflichtversicherung gelten die Vorschriften für die Pflichtversicherung des Versicherungsvertragsgesetzes. § 114 des Versicherungsvertragsgesetzes gilt nicht.
 
-## 2. Unterabschnitt: Haftung für Personen und Gepäck, die im 
-Luftfahrzeug befördert
-werden; Haftung für verspätete Beförderung
+## 2. Unterabschnitt: Haftung für Personen und Gepäck, die im Luftfahrzeug befördert werden; Haftung für verspätete Beförderung
 
 ### § 44 — Anwendungsbereich
 
@@ -1188,6 +1487,8 @@ Für die Haftung auf Schadensersatz wegen der Tötung, der Körperverletzung ode
 
 6. die Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates vom 21. April 2004 über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber (ABl. EU Nr. L 138 S. 1), in der jeweils geltenden Fassung,
 
+nicht anwendbar sind oder keine Regelung enthalten.
+
 ### § 45 — Haftung für Personenschäden
 
 (1) Wird ein Fluggast durch einen Unfall an Bord eines Luftfahrzeugs oder beim Ein- oder Aussteigen getötet, körperlich verletzt oder gesundheitlich geschädigt, ist der Luftfrachtführer verpflichtet, den daraus entstehenden Schaden zu ersetzen.
@@ -1197,6 +1498,8 @@ Für die Haftung auf Schadensersatz wegen der Tötung, der Körperverletzung ode
 1. der Schaden nicht durch sein rechtswidriges und schuldhaftes Handeln oder Unterlassen oder das rechtswidrige und schuldhafte Handeln oder Unterlassen seiner Leute verursacht wurde oder
 
 2. der Schaden ausschließlich durch das rechtswidrige und schuldhafte Handeln oder Unterlassen eines Dritten verursacht wurde.
+
+Der Höchstbetrag nach Satz 1 gilt auch für den Kapitalwert einer als Schadensersatz zu leistenden Rente.
 
 (3) Übersteigen in den Fällen des Absatzes 1 die Entschädigungen, die mehreren Ersatzberechtigten wegen der Tötung, Körperverletzung oder Gesundheitsbeschädigung eines Fluggastes zu leisten sind, insgesamt den Betrag von 128 821 Rechnungseinheiten und ist eine weitergehende Haftung des Luftfrachtführers nach Absatz 2 ausgeschlossen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in welchem ihr Gesamtbetrag zu diesem Betrag steht.
 
@@ -1222,8 +1525,7 @@ Für die Haftung auf Schadensersatz wegen der Tötung, der Körperverletzung ode
 
 (7) Ist aufgegebenes Reisegepäck verloren gegangen, können Ansprüche nach Absatz 1 nur geltend gemacht werden, wenn der Luftfrachtführer den Verlust anerkannt hat oder 21 Tage seit dem Tag vergangen sind, an dem das Reisegepäck hätte eintreffen sollen.
 
-### § 48 — Haftung auf Grund sonstigen
-Rechts
+### § 48 — Haftung auf Grund sonstigen Rechts
 
 (1) Ein Anspruch auf Schadensersatz, auf welchem Rechtsgrund er auch beruht, kann gegen den Luftfrachtführer nur unter den Voraussetzungen und Beschränkungen geltend gemacht werden, die in diesem Unterabschnitt vorgesehen sind.
 
@@ -1237,8 +1539,7 @@ Rechts
 
 (2) Wird bei einer Luftbeförderung nach Absatz 1 Reisegepäck zerstört oder beschädigt, geht es verloren oder wird es verspätet befördert, sind der erste, der letzte und derjenige Luftfrachtführer zum Schadensersatz verpflichtet, der die Luftbeförderung ausgeführt hat, in deren Verlauf die Zerstörung, die Beschädigung, der Verlust erfolgt oder die Verspätung eingetreten ist. Diese Luftfrachtführer haften als Gesamtschuldner.
 
-### § 48b — Haftung des vertraglichen und des ausführenden
-Luftfrachtführers
+### § 48b — Haftung des vertraglichen und des ausführenden Luftfrachtführers
 
 (1) Wer eine Luftbeförderung, zu der sich ein anderer verpflichtet hat, mit dessen Einverständnis ausführt (ausführender Luftfrachtführer), haftet neben dem anderen (vertraglicher Luftfrachtführer) nach den Vorschriften dieses Unterabschnitts. Das Vorliegen des Einverständnisses wird vermutet. Der vertragliche und der ausführende Luftfrachtführer haften als Gesamtschuldner.
 
@@ -1260,8 +1561,7 @@ Für die Haftung nach diesem Unterabschnitt sind im Übrigen die Vorschriften de
 
 Die Klage auf Schadensersatz kann nur binnen einer Ausschlussfrist von zwei Jahren erhoben werden. Die Frist beginnt mit dem Tag, an dem das Luftfahrzeug am Bestimmungsort angekommen ist, an dem es hätte ankommen sollen oder an dem die Luftbeförderung abgebrochen worden ist.
 
-### § 49b — Umrechnung von
-Rechnungseinheiten
+### § 49b — Umrechnung von Rechnungseinheiten
 
 Die in den §§ 45 bis 47 genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Der Betrag wird in Euro nach dem Wert des Euro gegenüber dem Sonderziehungsrecht zum Zeitpunkt der Zahlung oder, wenn der Anspruch Gegenstand eines gerichtlichen Verfahrens ist, zum Zeitpunkt der die Tatsacheninstanz abschließenden Entscheidung umgerechnet. Der Wert des Euro gegenüber dem Sonderziehungsrecht wird nach der Berechnungsmethode ermittelt, die der Internationale Währungsfonds an dem betreffenden Tag für seine Operationen und Transaktionen anwendet.
 
@@ -1277,8 +1577,7 @@ Die in den §§ 45 bis 47 genannte Rechnungseinheit ist das Sonderziehungsrecht 
 
 (2) Für die Haftpflichtversicherung gelten die Vorschriften für die Pflichtversicherung des Versicherungsvertragsgesetzes. § 114 des Versicherungsvertragsgesetzes gilt nicht.
 
-### § 51 — Subsidiarität der Versicherung des
-vertraglichen Luftfrachtführers
+### § 51 — Subsidiarität der Versicherung des vertraglichen Luftfrachtführers
 
 Führt ein ausführender Luftfrachtführer eine Luftbeförderung für einen vertraglichen Luftfrachtführer aus, besteht eine Pflicht zur Unterhaltung einer Haftpflichtversicherung für den vertraglichen Luftfrachtführer nur, soweit
 
@@ -1290,11 +1589,9 @@ Führt ein ausführender Luftfrachtführer eine Luftbeförderung für einen vert
 
 (weggefallen)
 
-## 3. Unterabschnitt: Haftung für militärische
-Luftfahrzeuge
+## 3. Unterabschnitt: Haftung für militärische Luftfahrzeuge
 
-### § 53 — Haftung für
-Schäden außerhalb eines militärischen Luftfahrzeugs
+### § 53 — Haftung für Schäden außerhalb eines militärischen Luftfahrzeugs
 
 (1) Für Schäden der in § 33 genannten Art, die durch militärische Luftfahrzeuge verursacht werden, haftet der Halter nach den Vorschriften des ersten Unterabschnitts dieses Abschnitts; jedoch ist § 37 nicht anzuwenden.
 
@@ -1302,8 +1599,7 @@ Schäden außerhalb eines militärischen Luftfahrzeugs
 
 (3) (weggefallen)
 
-### § 54 — Haftung für Schäden bei Beförderung in einem
-militärischen Luftfahrzeug
+### § 54 — Haftung für Schäden bei Beförderung in einem militärischen Luftfahrzeug
 
 (1) Wird bei der Beförderung in einem militärischen Luftfahrzeug durch einen Unfall jemand getötet, sein Körper verletzt oder seine Gesundheit geschädigt, ist der Halter des Luftfahrzeugs verpflichtet, den daraus entstehenden Schaden zu ersetzen. Er haftet für jede beförderte Person nur bis zu einem Betrag von 600.000 Euro, wenn
 
@@ -1317,11 +1613,9 @@ militärischen Luftfahrzeug
 
 (4) Die Haftung darf im Voraus durch Vereinbarung weder ausgeschlossen noch beschränkt werden.
 
-## 4. Unterabschnitt: Gemeinsame Vorschriften für
-die Haftpflicht
+## 4. Unterabschnitt: Gemeinsame Vorschriften für die Haftpflicht
 
-### § 55 — Verhältnis zu sozial-
-und versorgungsrechtlichen Vorschriften
+### § 55 — Verhältnis zu sozial- und versorgungsrechtlichen Vorschriften
 
 Unberührt bleiben die Vorschriften des Siebten Buches Sozialgesetzbuch über die Unfallversicherung von Personen, die im Betrieb des Luftfahrzeughalters beschäftigt sind. Das Gleiche gilt für die sonstigen Vorschriften über Unfallschäden nach den beamtenrechtlichen Vorschriften des Bundes und der Länder und den versorgungsrechtlichen Vorschriften für die Bundeswehr.
 
@@ -1337,7 +1631,7 @@ Unberührt bleiben die Vorschriften des Siebten Buches Sozialgesetzbuch über di
 
 ### § 57 — Privatrechtlich organisierte Schlichtung
 
-(1) Das Bundesministerium der Justiz kann im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr und dem Bundesministerium für Wirtschaft und Klimaschutz privatrechtlich organisierte Einrichtungen als Schlichtungsstellen zur außergerichtlichen Beilegung von Streitigkeiten über Ansprüche von Fluggästen gegen Luftfahrtunternehmen nach § 57b Absatz 1 anerkennen. Anerkannt werden kann auch eine verkehrsträgerübergreifende Schlichtungsstelle. Die Anerkennung und der Widerruf oder die Rücknahme der Anerkennung sind im Bundesanzeiger bekannt zu machen.
+(1) Das Bundesministerium der Justiz und für Verbraucherschutz kann im Einvernehmen mit dem Bundesministerium für Verkehr und dem Bundesministerium für Wirtschaft und Energie privatrechtlich organisierte Einrichtungen als Schlichtungsstellen zur außergerichtlichen Beilegung von Streitigkeiten über Ansprüche von Fluggästen gegen Luftfahrtunternehmen nach § 57b Absatz 1 anerkennen. Anerkannt werden kann auch eine verkehrsträgerübergreifende Schlichtungsstelle. Die Anerkennung und der Widerruf oder die Rücknahme der Anerkennung sind im Bundesanzeiger bekannt zu machen.
 
 (2) Privatrechtlich organisierte Einrichtungen können als Schlichtungsstellen anerkannt werden, wenn die Schlichtungsstellen und die Durchführung des Schlichtungsverfahrens den Anforderungen dieses Gesetzes, des Verbraucherstreitbeilegungsgesetzes vom 19. Februar 2016 (BGBl. I S. 254) und der nach diesen Gesetzen erlassenen Rechtsverordnungen entsprechen.
 
@@ -1345,11 +1639,11 @@ Unberührt bleiben die Vorschriften des Siebten Buches Sozialgesetzbuch über di
 
 (4) Die Schlichtungsstellen können für das Schlichtungsverfahren mit dem Eingang des Schlichtungsbegehrens von dem beteiligten Luftfahrtunternehmen ein angemessenes Entgelt verlangen. Von dem Fluggast kann ein Entgelt von bis zu 30 Euro verlangt werden, wenn die Geltendmachung des Anspruchs im Schlichtungsverfahren missbräuchlich ist. Wenn das Entgelt den Anforderungen des Satzes 1 oder 2 nicht entspricht, kann die Einrichtung als Schlichtungsstelle nicht anerkannt werden.
 
-(5) Weist eine Schlichtungsstelle nach, dass innerhalb von zwei Jahren nach der Anerkennung und der Aufnahme der Schlichtung in der überwiegenden Zahl der Fälle bei ihr Ansprüche geltend gemacht wurden, die nicht bestanden, kann diese Schlichtungsstelle vor Einleitung eines Schlichtungsverfahrens von dem Fluggast ein Entgelt verlangen. Der Nachweis ist gegenüber dem Bundesamt für Justiz zu erbringen. Das Bundesamt für Justiz teilt der Schlichtungsstelle und dem Bundesministerium der Justiz mit, ob der Nachweis erbracht ist. Das Entgelt nach Satz 1 darf 20 Euro nicht überschreiten. Es kann nur verlangt werden, wenn der Vertrag, aus dem die Luftbeförderung geschuldet wird, nach Einführung des Entgelts geschlossen wurde. Das Entgelt ist dem Fluggast von dem beteiligten Luftfahrtunternehmen zu erstatten, wenn der Anspruch im Schlichtungsverfahren für begründet erachtet wird. Es ist auf das Entgelt nach Absatz 4 Satz 2 anzurechnen, wenn die Geltendmachung des Anspruchs im Schlichtungsverfahren missbräuchlich war. Wird ein Entgelt nach Satz 1 verlangt, obwohl der Nachweis nicht erbracht ist, ist die Anerkennung nach Absatz 1 zu widerrufen. Dies gilt auch, wenn ein Entgelt von mehr als 20 Euro verlangt wird. Wird ein Entgelt nach Satz 1 von einer Schlichtungsstelle verlangt, gilt für diese Schlichtungsstelle § 57b Absatz 2 Satz 1 Nummer 7 nicht.
+(5) Weist eine Schlichtungsstelle nach, dass innerhalb von zwei Jahren nach der Anerkennung und der Aufnahme der Schlichtung in der überwiegenden Zahl der Fälle bei ihr Ansprüche geltend gemacht wurden, die nicht bestanden, kann diese Schlichtungsstelle vor Einleitung eines Schlichtungsverfahrens von dem Fluggast ein Entgelt verlangen. Der Nachweis ist gegenüber dem Bundesamt für Justiz zu erbringen. Das Bundesamt für Justiz teilt der Schlichtungsstelle und dem Bundesministerium der Justiz und für Verbraucherschutz mit, ob der Nachweis erbracht ist. Das Entgelt nach Satz 1 darf 20 Euro nicht überschreiten. Es kann nur verlangt werden, wenn der Vertrag, aus dem die Luftbeförderung geschuldet wird, nach Einführung des Entgelts geschlossen wurde. Das Entgelt ist dem Fluggast von dem beteiligten Luftfahrtunternehmen zu erstatten, wenn der Anspruch im Schlichtungsverfahren für begründet erachtet wird. Es ist auf das Entgelt nach Absatz 4 Satz 2 anzurechnen, wenn die Geltendmachung des Anspruchs im Schlichtungsverfahren missbräuchlich war. Wird ein Entgelt nach Satz 1 verlangt, obwohl der Nachweis nicht erbracht ist, ist die Anerkennung nach Absatz 1 zu widerrufen. Dies gilt auch, wenn ein Entgelt von mehr als 20 Euro verlangt wird. Wird ein Entgelt nach Satz 1 von einer Schlichtungsstelle verlangt, gilt für diese Schlichtungsstelle § 57b Absatz 2 Satz 1 Nummer 7 nicht.
 
 (6) Die Regelung der Entgelte nach den Absätzen 4 und 5 haben die Schlichtungsstellen Interessierten zugänglich zu machen.
 
-(7) Eine anerkannte Einrichtung ist Verbraucherschlichtungsstelle nach dem Verbraucherstreitbeilegungsgesetz. Das Bundesministerium der Justiz übermittelt der Zentralen Anlaufstelle für Verbraucherschlichtung die Angaben nach § 32 Absatz 2 und 4 des Verbraucherstreitbeilegungsgesetzes. Die Schlichtungsstelle hat den Evaluationsbericht nach § 34 Absatz 2 des Verbraucherstreitbeilegungsgesetzes an das Bundesministerium der Justiz zu übermitteln. Dieses leitet den Evaluationsbericht an die Zentrale Anlaufstelle für Verbraucherschlichtung weiter; § 35 Absatz 2 des Verbraucherstreitbeilegungsgesetzes ist nicht anzuwenden.
+(7) Eine anerkannte Einrichtung ist Verbraucherschlichtungsstelle nach dem Verbraucherstreitbeilegungsgesetz. Das Bundesministerium der Justiz und für Verbraucherschutz übermittelt der Zentralen Anlaufstelle für Verbraucherschlichtung die Angaben nach § 32 Absatz 2 und 4 des Verbraucherstreitbeilegungsgesetzes. Die Schlichtungsstelle hat den Evaluationsbericht nach § 34 Absatz 2 des Verbraucherstreitbeilegungsgesetzes an das Bundesministerium der Justiz und für Verbraucherschutz zu übermitteln. Dieses leitet den Evaluationsbericht an die Zentrale Anlaufstelle für Verbraucherschlichtung weiter; § 35 Absatz 2 des Verbraucherstreitbeilegungsgesetzes ist nicht anzuwenden.
 
 ### § 57a — Behördliche Schlichtung
 
@@ -1359,7 +1653,7 @@ Unberührt bleiben die Vorschriften des Siebten Buches Sozialgesetzbuch über di
 
 (3) Das Bundesamt für Justiz kann dem Fluggast die Gebühr 1224 der Anlage (Kostenverzeichnis) zum Justizverwaltungskostengesetz auferlegen, wenn die Geltendmachung des Anspruchs im Schlichtungsverfahren missbräuchlich ist.
 
-(4) Sind innerhalb von zwei Jahren nach Aufnahme der Schlichtung in der überwiegenden Zahl der Fälle Ansprüche geltend gemacht worden, die nicht bestanden, kann das Bundesministerium der Justiz im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, bestimmen, dass die Schlichtungsstelle vor Einleitung eines Schlichtungsverfahrens von dem Fluggast eine Gebühr erhebt. Die Gebühr darf 20 Euro nicht überschreiten. Sie kann nur verlangt werden, wenn der Vertrag, aus dem die Luftbeförderung geschuldet wird, nach Einführung der Gebühr geschlossen wurde. Die Gebühr ist dem Fluggast von dem beteiligten Luftfahrtunternehmen zu erstatten, wenn der Anspruch im Schlichtungsverfahren für begründet erachtet wird. Sie ist auf die Gebühr nach Absatz 3 anzurechnen, wenn die Geltendmachung des Anspruchs im Schlichtungsverfahren missbräuchlich war. Wird eine Gebühr nach Satz 1 erhoben, gilt § 57b Absatz 2 Satz 1 Nummer 7 nicht.
+(4) Sind innerhalb von zwei Jahren nach Aufnahme der Schlichtung in der überwiegenden Zahl der Fälle Ansprüche geltend gemacht worden, die nicht bestanden, kann das Bundesministerium der Justiz und für Verbraucherschutz im Einvernehmen mit dem Bundesministerium für Verkehr und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, bestimmen, dass die Schlichtungsstelle vor Einleitung eines Schlichtungsverfahrens von dem Fluggast eine Gebühr erhebt. Die Gebühr darf 20 Euro nicht überschreiten. Sie kann nur verlangt werden, wenn der Vertrag, aus dem die Luftbeförderung geschuldet wird, nach Einführung der Gebühr geschlossen wurde. Die Gebühr ist dem Fluggast von dem beteiligten Luftfahrtunternehmen zu erstatten, wenn der Anspruch im Schlichtungsverfahren für begründet erachtet wird. Sie ist auf die Gebühr nach Absatz 3 anzurechnen, wenn die Geltendmachung des Anspruchs im Schlichtungsverfahren missbräuchlich war. Wird eine Gebühr nach Satz 1 erhoben, gilt § 57b Absatz 2 Satz 1 Nummer 7 nicht.
 
 (5) Das Bundesamt für Justiz kann für Beitreibungsmaßnahmen anordnen, dass das Luftfahrtunternehmen innerhalb einer angemessenen Frist einen Zustellungsbevollmächtigten benennt, der im Inland wohnt oder dort einen Geschäftsraum hat.
 
@@ -1377,6 +1671,8 @@ Unberührt bleiben die Vorschriften des Siebten Buches Sozialgesetzbuch über di
 
 4. Pflichtverletzungen bei der Beförderung von behinderten Fluggästen und Fluggästen mit eingeschränkter Mobilität.
 
+Streitigkeiten über Zahlungsansprüche nach Satz 1 von mehr als 5 000 Euro können Gegenstand der Schlichtung nach § 57 sein, wenn die Verfahrensordnung dies vorsieht.
+
 (2) Die Schlichtungsstellen nach den §§ 57 und 57a können nicht angerufen werden, wenn
 
 1. keine Zuständigkeit deutscher Gerichte gegeben ist,
@@ -1393,17 +1689,19 @@ Unberührt bleiben die Vorschriften des Siebten Buches Sozialgesetzbuch über di
 
 7. die Höhe des Anspruchs 10 Euro nicht überschreitet.
 
+Die Schlichtung nach den §§ 57 und 57a wird unzulässig, wenn während des Schlichtungsverfahrens der Anspruch bei einem Gericht rechtshängig gemacht wird oder der streitige Anspruch oder das Rechtsverhältnis des Fluggastes, das den Gegenstand des Streitbeilegungsverfahrens bildet, zum rechtshängigen Verbandsklageregister nach § 46 des Verbraucherrechtedurchsetzungsgesetzes wirksam angemeldet wird.
+
 (3) Die Schlichtungsstellen können die Schlichtung ablehnen, wenn eine grundsätzliche Rechtsfrage, die für die Bewertung der Streitigkeit erheblich ist, nicht geklärt ist.
 
 (4) Das Recht, die Gerichte anzurufen, bleibt unberührt.
 
 ### § 57c — Verordnungsermächtigungen
 
-(1) Das Bundesministerium der Justiz regelt im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, weitere Anforderungen an die Schlichtungsstellen nach § 57 und das von den Schlichtungsstellen nach den §§ 57 und 57a zu gewährleistende Schlichtungsverfahren.
+(1) Das Bundesministerium der Justiz und für Verbraucherschutz regelt im Einvernehmen mit dem Bundesministerium für Verkehr und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, weitere Anforderungen an die Schlichtungsstellen nach § 57 und das von den Schlichtungsstellen nach den §§ 57 und 57a zu gewährleistende Schlichtungsverfahren.
 
 (2) Die Rechtsverordnung nach Absatz 1 kann auch die Einzelheiten des Verfahrens nach § 57 Absatz 5 regeln.
 
-(3) Das Bundesministerium der Justiz kann im Einvernehmen mit dem Bundesministerium für Digitales und Verkehr und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Beträge nach § 57b Absatz 1 und 2 Satz 1 Nummer 7 an die allgemeine Preissteigerung anpassen, wenn diese seit dem 1. November 2013 oder seit der letzten Anpassung mehr als 10 Prozent beträgt.
+(3) Das Bundesministerium der Justiz und für Verbraucherschutz kann im Einvernehmen mit dem Bundesministerium für Verkehr und dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Beträge nach § 57b Absatz 1 und 2 Satz 1 Nummer 7 an die allgemeine Preissteigerung anpassen, wenn diese seit dem 1. November 2013 oder seit der letzten Anpassung mehr als 10 Prozent beträgt.
 
 ### § 57d — Verhältnis zum Verbraucherstreitbeilegungsgesetz
 
@@ -1459,11 +1757,23 @@ Soweit die Vorschriften dieses Unterabschnitts und der nach § 57c erlassenen Re
 
 14. entgegen § 1b Abs. 1 die international verbindlichen Luftverkehrsregeln und Betriebsvorschriften außerhalb des Geltungsbereichs dieses Gesetzes nicht beachtet und befolgt,
 
-15. entgegena)§ 43 Abs. 2 Satz 1,b)§ 50 Abs. 1 Satz 1 oderc)Artikel 4 Abs. 1 in Verbindung mit Artikel 6 Abs. 1 oder 2 oder Artikel 7 Abs. 1 der Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates vom 21. April 2004 über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber (ABl. EU Nr. L 138 S. 1), soweit nicht die Versicherung zur Deckung der Haftung für die Zerstörung, die Beschädigung und den Verlust von Gütern betroffen ist,jeweils in Verbindung mit einer Rechtsverordnung nach § 32 Abs. 1 Satz 1 Nr. 12 Satz 1, eine Haftpflichtversicherung nicht unterhält, § 43 Abs. 2 Satz 1, § 50 Abs. 1 Satz 1 oder Artikel 4 Abs. 1 in Verbindung mit Artikel 6 Abs. 1 oder 2 oder Artikel 7 Abs. 1 der Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates vom 21. April 2004 über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber (ABl. EU Nr. L 138 S. 1), soweit nicht die Versicherung zur Deckung der Haftung für die Zerstörung, die Beschädigung und den Verlust von Gütern betroffen ist,
+15. entgegen
+
+a) § 43 Abs. 2 Satz 1,
+
+b) § 50 Abs. 1 Satz 1 oder
+
+c) Artikel 4 Abs. 1 in Verbindung mit Artikel 6 Abs. 1 oder 2 oder Artikel 7 Abs. 1 der Verordnung (EG) Nr. 785/2004 des Europäischen Parlaments und des Rates vom 21. April 2004 über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber (ABl. EU Nr. L 138 S. 1), soweit nicht die Versicherung zur Deckung der Haftung für die Zerstörung, die Beschädigung und den Verlust von Gütern betroffen ist,
+
+jeweils in Verbindung mit einer Rechtsverordnung nach § 32 Abs. 1 Satz 1 Nr. 12 Satz 1, eine Haftpflichtversicherung nicht unterhält,
 
 16. entgegen § 64 Absatz 5 Satz 2 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-17. gegen die Verordnung (EU) Nr. 965/2012 der Kommission vom 5. Oktober 2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates (ABl. L 296 vom 25.10.2012, S. 1), die zuletzt durch die Verordnung (EU) 2015/1329 (ABl. L 206 vom 1.8.2015, S. 21) geändert worden ist, verstößt, indem er a)ein Luftverkehrsbetreiberzeugnis nach Anhang III ORO.AOC.100 Buchstabe a der Verordnung (EU) Nr. 965/2012 nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig beantragt oder einholt, oderb)eine Erklärung nach Anhang III ORO.DEC.100 Buchstabe a, b, d oder e der Verordnung (EU) Nr. 965/2012 nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig abgibt, ein Luftverkehrsbetreiberzeugnis nach Anhang III ORO.AOC.100 Buchstabe a der Verordnung (EU) Nr. 965/2012 nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig beantragt oder einholt, oder eine Erklärung nach Anhang III ORO.DEC.100 Buchstabe a, b, d oder e der Verordnung (EU) Nr. 965/2012 nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig abgibt,
+17. gegen die Verordnung (EU) Nr. 965/2012 der Kommission vom 5. Oktober 2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates (ABl. L 296 vom 25.10.2012, S. 1), die zuletzt durch die Verordnung (EU) 2015/1329 (ABl. L 206 vom 1.8.2015, S. 21) geändert worden ist, verstößt, indem er
+
+a) ein Luftverkehrsbetreiberzeugnis nach Anhang III ORO.AOC.100 Buchstabe a der Verordnung (EU) Nr. 965/2012 nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig beantragt oder einholt, oder
+
+b) eine Erklärung nach Anhang III ORO.DEC.100 Buchstabe a, b, d oder e der Verordnung (EU) Nr. 965/2012 nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig abgibt,
 
 18. entgegen § 66a Absatz 3 Satz 1 oder § 66b Absatz 3 Satz 1 die dort genannten Daten nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder deren Richtigkeit nicht, nicht richtig oder nicht rechtzeitig belegt oder
 
@@ -1521,6 +1831,22 @@ Soweit die Vorschriften dieses Unterabschnitts und der nach § 57c erlassenen Re
 
 (3) Die Ordnungswidrigkeit nach Absatz 1 Nummer 2, 3, 9, 12, 12a und 16 kann mit einer Geldbuße bis zu zehntausend Euro, die Ordnungswidrigkeit nach Absatz 1 Nummer 5 bis 7 und 13 mit einer Geldbuße bis zu dreißigtausend Euro, die Ordnungswidrigkeit nach Absatz 1 Nummer 1, 1a, 4, 8, 8a, 10, 11, 14, 15, 18 und 19 sowie nach Absatz 2 mit einer Geldbuße bis zu fünfzigtausend Euro geahndet werden.
 
+### § 58a — Bußgeldvorschriften zur Verordnung (EU) 2023/2405
+
+(1) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2023/2405 in der Fassung vom 18. Oktober 2023 verstößt, indem er vorsätzlich oder fahrlässig
+
+1. entgegen Artikel 6 Absatz 2 Satz 2 oder Absatz 4 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
+
+2. einer vollziehbaren Anordnung nach Artikel 6 Absatz 3 Satz 3 zuwiderhandelt,
+
+3. entgegen Artikel 7 Absatz 3 Satz 1 in Verbindung mit Satz 2 nach dem 8. Dezember 2026 einen dort genannten Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+
+4. entgegen Artikel 8 Absatz 1 nach dem 8. Dezember 2026 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt oder
+
+5. entgegen Artikel 9 Absatz 1 Unterabsatz 1 Satz 1 die Verwendung einer dort genannten Charge im Rahmen mehrerer Treibhausgasminderungssysteme geltend macht.
+
+(2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 5 mit einer Geldbuße bis zu fünfzigtausend Euro, in den Fällen des Absatzes 1 Nummer 1 und 2 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen des Absatzes 1 mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
+
 ### § 59
 
 (1) Wer als Führer eines Luftfahrzeugs oder als sonst für die Sicherheit Verantwortlicher durch grob pflichtwidriges Verhalten gegen eine im Rahmen der Luftaufsicht erlassene Verfügung (§ 29) verstößt und dadurch Leib oder Leben eines anderen oder fremde Sachen von bedeutendem Wert gefährdet, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
@@ -1545,6 +1871,8 @@ Soweit die Vorschriften dieses Unterabschnitts und der nach § 57c erlassenen Re
 
 7. entgegen § 27 Abs. 3 Satz 1 elektronische Geräte betreibt,
 
+wird mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bestraft.
+
 (2) Wer die Tat fahrlässig begeht, wird mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu einhundertachtzig Tagessätzen bestraft.
 
 ### § 61
@@ -1559,15 +1887,15 @@ Soweit die Vorschriften dieses Unterabschnitts und der nach § 57c erlassenen Re
 
 ### § 63
 
-Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist, soweit dieses Gesetz nicht von Landesbehörden ausgeführt wird,
+Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist, soweit dieses Gesetz nicht von Landesbehörden ausgeführt wird,
 
-1. das Luftfahrt-Bundesamt im Bereich der Aufgaben, die ihm übertragen sind oder für die das Bundesministerium für Digitales und Verkehr zuständig ist, sowie für Ordnungswidrigkeiten nach § 58 Abs. 1 Nr. 15,
+1. das Luftfahrt-Bundesamt im Bereich der Aufgaben, die ihm übertragen sind oder für die das Bundesministerium für Verkehr zuständig ist, sowie für Ordnungswidrigkeiten nach § 58 Absatz 1 Nummer 15 und § 58a Absatz 1,
 
-2. das Bundesministerium für Digitales und Verkehr im Bereich der Aufgaben, die nach den §§ 31a bis 31c den dort genannten natürlichen oder juristischen Personen des privaten Rechts übertragen sind; § 36 Abs. 3 des Gesetzes über Ordnungswidrigkeiten gilt entsprechend,
+2. das Bundesministerium für Verkehr im Bereich der Aufgaben, die nach den §§ 31a bis 31c den dort genannten natürlichen oder juristischen Personen des privaten Rechts übertragen sind; § 36 Absatz 3 des Gesetzes über Ordnungswidrigkeiten gilt entsprechend,
 
 3. das Bundesamt für Logistik und Mobilität im Bereich der Vorlage und Untersagung von Beförderungsentgelten nach den §§ 21 und 21a,
 
-4. das Bundesaufsichtsamt für Flugsicherung für Ordnungswidrigkeiten nach § 58 Abs. 1 Nr. 10 im Zusammenhang mit der Verletzung von Regeln über das Führen von Luftfahrzeugen, Flüge nach Sichtflug- oder Instrumentenflugregeln, Flugverfahren und die damit verbundenen Festlegungen und Anordnungen der Flugverkehrskontrolle sowie für Ordnungswidrigkeiten, die von militärischen Luftfahrzeugführern mit militärischen Luftfahrzeugen begangen werden.
+4. das Bundesaufsichtsamt für Flugsicherung für Ordnungswidrigkeiten nach § 58 Absatz 1 Nummer 10 im Zusammenhang mit der Verletzung von Regeln über das Führen von Luftfahrzeugen, Flüge nach Sichtflug- oder Instrumentenflugregeln, Flugverfahren und die damit verbundenen Festlegungen und Anordnungen der Flugverkehrskontrolle sowie für Ordnungswidrigkeiten, die von militärischen Luftfahrzeugführern mit militärischen Luftfahrzeugen begangen werden.
 
 ## Vierter Abschnitt: Luftfahrtdateien
 
@@ -1587,6 +1915,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. Luftfahrzeugdaten
 
+festzustellen oder zu bestimmen.
+
 (3) In den Luftfahrzeugregistern werden folgende Daten gespeichert:
 
 1. Art und Muster des Luftfahrzeugs sowie Werknummer der Zelle,
@@ -1597,7 +1927,29 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 4. soweit erforderlich, Bezeichnung des Registerblattes des Registers für Pfandrechte an Luftfahrzeugen,
 
-5. Name und die Anschrift des Eigentümersa)bei natürlichen Personen:Name, Vorname und Anschrift,b)bei juristischen Personen und rechtsfähigen Personengesellschaften:Firma oder Name und Anschrift,c)zusätzlich bei mehreren Eigentümern:Anteile der Berechtigten in Bruchteilen oder das für die Gemeinschaft maßgebende Rechtsverhältnis, ferner einen von den Berechtigten bevollmächtigten Vertreter,d)im Falle der Ausnahme nach § 3 Abs. 2 dieses Gesetzes:zusätzlich auch Name und Wohnsitz oder Sitz des Luftfahrzeughalters, wenn ein ausländischer Eigentümer-Vermieter des Luftfahrzeugs über eine Zeitspanne von mehr als sechs Monaten oder-Sicherungs- oder Vorbehaltseigentümerdes Luftfahrzeugs ist. bei natürlichen Personen: Name, Vorname und Anschrift, bei juristischen Personen und rechtsfähigen Personengesellschaften: Firma oder Name und Anschrift, zusätzlich bei mehreren Eigentümern: Anteile der Berechtigten in Bruchteilen oder das für die Gemeinschaft maßgebende Rechtsverhältnis, ferner einen von den Berechtigten bevollmächtigten Vertreter, im Falle der Ausnahme nach § 3 Abs. 2 dieses Gesetzes: zusätzlich auch Name und Wohnsitz oder Sitz des Luftfahrzeughalters, wenn ein ausländischer Eigentümer-Vermieter des Luftfahrzeugs über eine Zeitspanne von mehr als sechs Monaten oder-Sicherungs- oder Vorbehaltseigentümer Vermieter des Luftfahrzeugs über eine Zeitspanne von mehr als sechs Monaten oder Sicherungs- oder Vorbehaltseigentümer des Luftfahrzeugs ist.
+5. Name und die Anschrift des Eigentümers
+
+a) bei natürlichen Personen:
+
+Name, Vorname und Anschrift,
+
+b) bei juristischen Personen und rechtsfähigen Personengesellschaften:
+
+Firma oder Name und Anschrift,
+
+c) zusätzlich bei mehreren Eigentümern:
+
+Anteile der Berechtigten in Bruchteilen oder das für die Gemeinschaft maßgebende Rechtsverhältnis, ferner einen von den Berechtigten bevollmächtigten Vertreter,
+
+d) im Falle der Ausnahme nach § 3 Abs. 2 dieses Gesetzes:
+
+zusätzlich auch Name und Wohnsitz oder Sitz des Luftfahrzeughalters, wenn ein ausländischer Eigentümer
+
+- Vermieter des Luftfahrzeugs über eine Zeitspanne von mehr als sechs Monaten oder
+
+- Sicherungs- oder Vorbehaltseigentümer
+
+des Luftfahrzeugs ist.
 
 (4) In der Luftfahrzeugrolle werden neben den Daten nach Absatz 3 folgende Daten gespeichert:
 
@@ -1625,17 +1977,23 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. zur Verfolgung von Straftaten oder zur Abwehr von Gefahren für die öffentliche Sicherheit
 
+vom Luftfahrt-Bundesamt und von den Beauftragten nach § 31c an Behörden und sonstige öffentliche Stellen im Inland übermittelt werden.
+
 (8) Die nach Absatz 3 Nr. 1, 2 und 5 gespeicherten Daten dürfen an nicht-öffentliche Stellen übermittelt werden, wenn der Empfänger glaubhaft macht, dass er
 
 1. die Daten zur Geltendmachung, Sicherung oder Vollstreckung oder zur Befriedigung oder Abwehr von Rechtsansprüchen im Zusammenhang mit dem Luftverkehr oder zur Erhebung einer Privatklage wegen im Luftverkehr begangener Verstöße benötigt und
 
 2. ohne Kenntnis der Daten zur Geltendmachung, Sicherung oder Vollstreckung, zur Befriedigung oder Abwehr des Rechtsanspruchs oder zur Erhebung der Privatklage nicht in der Lage wäre.
 
+Der Empfänger darf die übermittelten Daten nur für den in Satz 1 Nr. 1 genannten Zweck verarbeiten. Die übermittelnde Stelle hat den Empfänger darauf hinzuweisen.
+
 (9) Die Daten nach den Absätzen 3 und 4 dürfen, soweit dies erforderlich ist, vom Luftfahrt-Bundesamt
 
 1. den in Artikel 21 des Abkommens über die Internationale Zivilluftfahrt vom 7. Dezember 1944 (BGBl. 1956 II S. 411) genannten Stellen,
 
 2. an die Flugsicherungsorganisation zur Weitergabe an die Organisation EUROCONTROL zur Durchführung von Flugsicherungsaufgaben sowie zur Erhebung von Kosten für die Inanspruchnahme von Streckennavigations-Diensten und Streckennavigations-Einrichtungen der Flugsicherung
+
+übermittelt werden. Der Empfänger ist darauf hinzuweisen, dass die übermittelten Daten nur zu dem Zweck verarbeitet werden dürfen, zu dessen Erfüllung sie ihm übermittelt werden.
 
 (10) Die Verarbeitung von Daten nach Absatz 3 Nummer 4 und 5 und Absatz 4 Nummer 5 und 6 für allgemeine Auskünfte ist nach Ablauf von sechs Monaten nach Erlöschen der Verkehrszulassung einzuschränken. Sie können im Einzelfall für die in Absatz 7 und 8 genannten Zwecke bis zum Ablauf des fünften Jahres nach Erlöschen der Verkehrszulassung verwendet oder übermittelt werden; nach Ablauf dieser Frist sind sie zu löschen.
 
@@ -1653,7 +2011,15 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. Art und Nummer der Erlaubnis und der sonstigen Berechtigung, Datum ihrer Erstausstellung, ihre Gültigkeitsdauer sowie die jeweilige Ausstellungsbehörde;
 
-4. rechtskräftige, unanfechtbare oder vorläufig wirksame Entscheidungen der Verwaltungsbehörden:a)über die Tauglichkeit von Luftfahrtpersonal,b)über die Ausstellung einer Erlaubnis oder über die Erneuerung oder Verlängerung einer Berechtigung nach den Bestimmungen der Verordnung über Luftfahrtpersonal oder der Verordnung (EU) Nr. 1178/2011,c)über die Anerkennung einer ausländischen Erlaubnis nach Anhang III der Verordnung (EU) Nr. 1178/2011,d)über das Ergebnis der Überprüfung der Zuverlässigkeit nach § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes durch die Luftsicherheitsbehörden einschließlich des Zeitpunktes der Überprüfung; über die Tauglichkeit von Luftfahrtpersonal, über die Ausstellung einer Erlaubnis oder über die Erneuerung oder Verlängerung einer Berechtigung nach den Bestimmungen der Verordnung über Luftfahrtpersonal oder der Verordnung (EU) Nr. 1178/2011, über die Anerkennung einer ausländischen Erlaubnis nach Anhang III der Verordnung (EU) Nr. 1178/2011, über das Ergebnis der Überprüfung der Zuverlässigkeit nach § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes durch die Luftsicherheitsbehörden einschließlich des Zeitpunktes der Überprüfung;
+4. rechtskräftige, unanfechtbare oder vorläufig wirksame Entscheidungen der Verwaltungsbehörden:
+
+a) über die Tauglichkeit von Luftfahrtpersonal,
+
+b) über die Ausstellung einer Erlaubnis oder über die Erneuerung oder Verlängerung einer Berechtigung nach den Bestimmungen der Verordnung über Luftfahrtpersonal oder der Verordnung (EU) Nr. 1178/2011,
+
+c) über die Anerkennung einer ausländischen Erlaubnis nach Anhang III der Verordnung (EU) Nr. 1178/2011,
+
+d) über das Ergebnis der Überprüfung der Zuverlässigkeit nach § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes durch die Luftsicherheitsbehörden einschließlich des Zeitpunktes der Überprüfung;
 
 5. Art des Tauglichkeitszeugnisses, Datum der Ausstellung, Gültigkeitsdauer, Referenznummer, ausstellender flugmedizinischer Sachverständiger und die im Tauglichkeitszeugnis eingetragenen Auflagen und Einschränkungen, untersuchender flugmedizinischer Sachverständiger bei und Datum von nicht abgeschlossenen Tauglichkeitsuntersuchungen, die Verweigerung einer Ausstellung einschließlich Datum und entscheidendem flugmedizinischen Sachverständigen bei festgestellter Untauglichkeit.
 
@@ -1671,6 +2037,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 5. für die Überprüfung der Zuverlässigkeit nach § 7 Abs. 1 Nr. 4 des Luftsicherheitsgesetzes an die zuständige Luftsicherheitsbehörde
 
+übermittelt werden. Eine Übermittlung für andere Zwecke als nach Absatz 2 ist nur zulässig, wenn dies zur Abwehr erheblicher Nachteile für das Gemeinwohl oder einer sonst unmittelbar drohenden Gefahr für die öffentliche Sicherheit erforderlich ist. In den Fällen der Nummer 4 sind die Empfänger darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind.
+
 (6) Das Luftfahrtamt der Bundeswehr, die Luftfahrtbehörden der Länder und die Beauftragten nach § 31c übermitteln dem Luftfahrt-Bundesamt unverzüglich die nach Absatz 3 zu speichernden Daten zur Aufnahme in die Zentrale Luftfahrerdatei.
 
 (7) Das Luftfahrt-Bundesamt prüft bei der Einzelfallbearbeitung und jeweils nach Ablauf von fünf Jahren, ob gespeicherte personenbezogene Daten zu berichtigen oder zu löschen sind. Die Frist beginnt mit dem Tag, an dem das letzte Ereignis eingetreten ist, das zur Speicherung der Daten geführt hat. Die maßgeblichen Gründe für die Aufrechterhaltung der Speicherung des jeweiligen Datensatzes sind aktenkundig zu machen.
@@ -1678,6 +2046,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 (8) Jeder Beauftragte nach § 31c führt eine Datei über die von ihm im Rahmen seiner Zuständigkeiten erteilten Erlaubnisse und Berechtigungen. Die Absätze 2 bis 5 und 7 sind entsprechend anzuwenden.
 
 ### § 65a
+
+(1) Das Luftfahrt-Bundesamt führt eine elektronische Datenbank über die in der Bundesrepublik Deutschland nach der Verordnung (EU) Nr. 1178/2011 erteilten Flugbegleiterbescheinigungen (Flugbegleiterdatenbank).
 
 (2) Die Flugbegleiterdatenbank dient der Feststellung, über welche Qualifikationen ein Flugbegleiter oder eine Flugbegleiterin verfügt.
 
@@ -1761,9 +2131,23 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 1. Familienname, Geburtsname, Vorname, Geburtsdatum und -ort,
 
-2. Daten über rechtskräftige, unanfechtbare oder vorläufig wirksame Entscheidungen der Verwaltungsbehörden:a)über die Beschränkung, das Ruhen, den Widerruf oder die Rücknahme einer Erlaubnis für Luftfahrtpersonal nach § 29 der Luftverkehrs-Zulassungs-Ordnung,b)wegen einer Ordnungswidrigkeit nach § 58 Absatz 1 Nummer 1 und 2, 5 bis 7, 8a bis 15 dieses Gesetzes,c)über die Versagung der Anerkennung einer ausländischen Erlaubnis nach § 28 oder § 28a der Luftverkehrs-Zulassungs-Ordnung,d)über die Versagung oder den Widerruf der Erlaubnis zur Ausbildung von Luftfahrern nach § 5 dieses Gesetzes,e)über das Nichtbestehen der Prüfung nach § 128 Abs. 6 der Verordnung über Luftfahrtpersonal, über die Beschränkung, das Ruhen, den Widerruf oder die Rücknahme einer Erlaubnis für Luftfahrtpersonal nach § 29 der Luftverkehrs-Zulassungs-Ordnung, wegen einer Ordnungswidrigkeit nach § 58 Absatz 1 Nummer 1 und 2, 5 bis 7, 8a bis 15 dieses Gesetzes, über die Versagung der Anerkennung einer ausländischen Erlaubnis nach § 28 oder § 28a der Luftverkehrs-Zulassungs-Ordnung, über die Versagung oder den Widerruf der Erlaubnis zur Ausbildung von Luftfahrern nach § 5 dieses Gesetzes, über das Nichtbestehen der Prüfung nach § 128 Abs. 6 der Verordnung über Luftfahrtpersonal,
+2. Daten über rechtskräftige, unanfechtbare oder vorläufig wirksame Entscheidungen der Verwaltungsbehörden:
 
-3. rechtskräftige Entscheidungen der Gerichte:a)in den in Nummer 2 Buchstabe a bis d genannten Fällen,b)bei Straftaten und in Fällen, in denen von Strafe abgesehen worden ist, die für die Beurteilung der Tauglichkeit und Zuverlässigkeit von Personen für den Umgang mit Luftfahrzeugen erforderlich sind, in den in Nummer 2 Buchstabe a bis d genannten Fällen, bei Straftaten und in Fällen, in denen von Strafe abgesehen worden ist, die für die Beurteilung der Tauglichkeit und Zuverlässigkeit von Personen für den Umgang mit Luftfahrzeugen erforderlich sind,
+a) über die Beschränkung, das Ruhen, den Widerruf oder die Rücknahme einer Erlaubnis für Luftfahrtpersonal nach § 29 der Luftverkehrs-Zulassungs-Ordnung,
+
+b) wegen einer Ordnungswidrigkeit nach § 58 Absatz 1 Nummer 1 und 2, 5 bis 7, 8a bis 15 dieses Gesetzes,
+
+c) über die Versagung der Anerkennung einer ausländischen Erlaubnis nach § 28 oder § 28a der Luftverkehrs-Zulassungs-Ordnung,
+
+d) über die Versagung oder den Widerruf der Erlaubnis zur Ausbildung von Luftfahrern nach § 5 dieses Gesetzes,
+
+e) über das Nichtbestehen der Prüfung nach § 128 Abs. 6 der Verordnung über Luftfahrtpersonal,
+
+3. rechtskräftige Entscheidungen der Gerichte:
+
+a) in den in Nummer 2 Buchstabe a bis d genannten Fällen,
+
+b) bei Straftaten und in Fällen, in denen von Strafe abgesehen worden ist, die für die Beurteilung der Tauglichkeit und Zuverlässigkeit von Personen für den Umgang mit Luftfahrzeugen erforderlich sind,
 
 4. Entscheidungen der Gerichte oder der Staatsanwaltschaften nach § 153a der Strafprozessordnung, die für die Beurteilung der Tauglichkeit und Zuverlässigkeit von Personen für den Umgang mit Luftfahrzeugen erforderlich sind, jedoch ohne Angabe der festgesetzten Auflagen und Weisungen.
 
@@ -1777,15 +2161,29 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 4. zur Abwehr von Gefahren für die Sicherheit des Luftverkehrs an ausländische Stellen
 
+übermittelt werden. Eine Übermittlung für andere Zwecke als nach Absatz 1 ist nur zulässig, wenn dies zur Abwehr erheblicher Nachteile für das Gemeinwohl oder einer sonst unmittelbar drohenden Gefahr für die öffentliche Sicherheit erforderlich ist. In den Fällen der Nummer 4 sind die Empfänger darauf hinzuweisen, dass die Daten nur zu dem Zweck verarbeitet werden dürfen, zu dem sie übermittelt worden sind.
+
 (4) Das Luftfahrtamt der Bundeswehr, die nach § 31 Absatz 2 Nummer 1 und 3 für die Erteilung von Erlaubnissen und Berechtigungen für Luftfahrtpersonal zuständigen Landesbehörden und die Beauftragten nach § 31c teilen dem Luftfahrt-Bundesamt die für eine Speicherung nach Absatz 2 Nummer 1 und 2 und die für eine Änderung oder Löschung einer Eintragung erforderlichen Daten unverzüglich mit. Satz 1 gilt entsprechend, wenn diesen Behörden Daten nach Absatz 2 Nr. 3 und 4 von Gerichten und Staatsanwaltschaften übermittelt wurden.
 
 (5) Die nach Absatz 2 gespeicherten Daten sind spätestens nach Ablauf folgender Fristen zu löschen:
 
-1. zwei Jahrea)bei Entscheidungen wegen einer Ordnungswidrigkeit,b)bei Entscheidungen der Gerichte oder der Staatsanwaltschaft nach § 153a der Strafprozessordnung, bei Entscheidungen wegen einer Ordnungswidrigkeit, bei Entscheidungen der Gerichte oder der Staatsanwaltschaft nach § 153a der Strafprozessordnung,
+1. zwei Jahre
 
-2. fünf Jahre,a)wenn auf Geldstrafe oder auf Freiheitsstrafe von nicht mehr als drei Monaten erkannt worden ist,b)wenn von Strafe abgesehen worden ist, wenn auf Geldstrafe oder auf Freiheitsstrafe von nicht mehr als drei Monaten erkannt worden ist, wenn von Strafe abgesehen worden ist,
+a) bei Entscheidungen wegen einer Ordnungswidrigkeit,
 
-3. zehn Jahre in allen übrigen Fällen.
+b) bei Entscheidungen der Gerichte oder der Staatsanwaltschaft nach § 153a der Strafprozessordnung,
+
+2. fünf Jahre,
+
+a) wenn auf Geldstrafe oder auf Freiheitsstrafe von nicht mehr als drei Monaten erkannt worden ist,
+
+b) wenn von Strafe abgesehen worden ist,
+
+3. zehn Jahre
+
+in allen übrigen Fällen.
+
+Die Frist beginnt mit der Rechtskraft oder Unanfechtbarkeit der Entscheidung. Eine Entscheidung, mit der die Erteilung einer Erlaubnis oder die Anerkennung einer ausländischen Erlaubnis für immer untersagt worden ist, wird gelöscht, wenn der Betroffene gestorben ist.
 
 ### § 66a — Register über Betreiber von unbemannten Fluggeräten
 
@@ -1796,6 +2194,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 2. ein unbemanntes Fluggerät in der Betriebskategorie „offen“, das mit einem Sensor, der personenbezogene Daten erheben und speichern kann, ausgerüstet ist, sofern es nicht der Richtlinie 2009/48/EG des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Sicherheit von Spielzeug (ABl. L 170 vom 30.6.2009, S. 1), die zuletzt durch die Verordnung (EU) 2019/1020 (ABl. L 169 vom 25.6.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung genügt, oder
 
 3. ein unbemanntes Fluggerät einer beliebigen Masse in der Betriebskategorie „speziell“.
+
+Das Register nach Satz 1 dient dazu, die Erfüllung von Aufgaben des Luftfahrt-Bundesamtes hinsichtlich der Registrierung von Betreibern und zum Austausch von Informationen nach Artikel 14 der Durchführungsverordnung (EU) 2019/947 sicherzustellen.
 
 (2) Das Luftfahrt-Bundesamt ist befugt, in dem Register nach Absatz 1 zu dem in Absatz 1 Satz 2 genannten Zweck folgende Daten zu erheben, zu speichern und zu verwenden:
 
@@ -1827,11 +2227,15 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 4. zur Abwehr von Gefahren für die öffentliche Sicherheit.
 
+Die nach Absatz 2 Nummer 1 bis 3 gespeicherten Daten dürfen vom Luftfahrt-Bundesamt an die Verfassungsschutzbehörden übermittelt werden, soweit dies im Einzelfall zur Erfüllung der den Verfassungsschutzbehörden durch Gesetz übertragenen Aufgaben unerlässlich ist und die nach Absatz 2 Nummer 1 bis 3 gespeicherten Daten auf andere Weise nicht oder nicht rechtzeitig oder nur mit unverhältnismäßigem Aufwand zu erlangen sind. Die für die Aufgaben in den nach Satz 1 Nummer 1 bis 4 zuständigen Stellen und die nach Satz 2 zuständigen Behörden haben Aufzeichnungen über das Ersuchen mit einem Hinweis auf dessen Anlass zu führen. Die Aufzeichnungen sind gesondert aufzubewahren, durch technische und organisatorische Maßnahmen zu sichern und am Ende des Kalenderjahres, das dem Jahr der Erstellung der Aufzeichnung folgt, zu vernichten. Die Aufzeichnungen dürfen nur zur Kontrolle der Zulässigkeit der Übermittlungen verwertet werden, es sei denn, es liegen Anhaltspunkte dafür vor, dass ihre Verwertung zur Aufklärung oder Verhütung einer schwerwiegenden Straftat gegen Leib, Leben oder Freiheit einer Person führen kann und die Aufklärung oder Verhütung ohne diese Maßnahme aussichtslos oder wesentlich erschwert wäre. Der Empfänger der Auskunft ist ausdrücklich darauf hinzuweisen, dass die in Absatz 2 genannten Daten nur zu dem Zweck verwendet werden dürfen, zu dem sie übermittelt werden.
+
 (7) Die Übermittlung nach Absatz 6 Satz 1 aus dem Register darf durch Abruf im automatisierten Verfahren an die Polizeien des Bundes und der Länder erfolgen
 
 1. zur Verfolgung von Straftaten oder
 
 2. zur Abwehr von Gefahren für die öffentliche Sicherheit,
+
+wenn diese Daten auf andere Weise nicht oder nicht rechtzeitig oder nur mit unverhältnismäßigem Aufwand zu erlangen sind. Die Verantwortung für die Zulässigkeit des einzelnen automatisierten Abrufs trägt die abrufende Stelle. Das Luftfahrt-Bundesamt überprüft die Zulässigkeit des Abrufs nur, wenn dazu Anlass besteht.
 
 (8) Die Übermittlung nach Absatz 6 Satz 2 aus dem Register darf durch Abruf im automatisierten Verfahren an die Verfassungsschutzbehörden zur Erfüllung der ihnen durch Gesetz übertragenen Aufgaben erfolgen, wenn diese Daten auf andere Weise nicht oder nicht rechtzeitig oder nur mit unverhältnismäßigem Aufwand zu erlangen sind. Absatz 7 Satz 2 und 3 gilt entsprechend.
 
@@ -1875,6 +2279,8 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. Ruhen oder Widerruf der Erlaubnis und Berechtigung
 
+an die zuständige Flugsicherungsorganisation, die den jeweiligen Angehörigen des Flugsicherungspersonals einsetzt, sowie an Behörden und sonstige öffentliche Stellen im Inland, die für die Verfolgung von Straftaten und für die Abwehr von Gefahren für die Sicherheit des Luftverkehrs zuständig sind, übermittelt werden, wenn dies zur Feststellung, welche Erlaubnisse und Berechtigungen ein Angehöriger des Flugsicherungspersonals besitzt, erforderlich ist.
+
 ### § 68
 
 (1) Rechtskräftige Entscheidungen wegen einer Straftat nach § 60 oder wegen einer Ordnungswidrigkeit nach § 58, die von einem in- oder ausländischen Halter eines Luftfahrzeugs oder von einer für die Leitung eines in- oder ausländischen Luftfahrtunternehmens verantwortlichen Person im Inland begangen wurde, werden vom Luftfahrt-Bundesamt in einem Deliktsregister gespeichert. Die Eintragungen dienen der Beurteilung der Zuverlässigkeit des Halters oder der für die Leitung des Unternehmens verantwortlichen Personen bei der Erteilung und Überwachung von Genehmigungen und Erlaubnissen nach § 20 Abs. 1 und § 21a sowie für Ermessensentscheidungen nach § 2 Abs. 7. Sie sind nach Ablauf von zwei Jahren zu löschen. Die Frist beginnt mit der Rechtskraft der Entscheidung.
@@ -1909,7 +2315,23 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 7. zum Zwecke der zollrechtlichen Überwachung
 
-(2) Die Daten nach Absatz 1 dürfen an das Bundesministerium für Digitales und Verkehr, das Bundesministerium der Verteidigung, die Strafverfolgungs- und Justizbehörden, das Luftfahrt-Bundesamt, die Flugsicherungsorganisation, die für die Untersuchung von Flugunfällen zuständige Behörde, an die zuständigen Zolldienststellen und an die Luftfahrtbehörden der Länder übermittelt werden, wenn dies für die in Absatz 1 genannten Zwecke im Einzelfall erforderlich ist.
+folgende Daten über den Start und die Landung von Luftfahrzeugen verarbeiten:
+
+- Staatszugehörigkeits- und Eintragungszeichen des Luftfahrzeugs,
+
+- Luftfahrzeugmuster,
+
+- Anzahl der Besatzungsmitglieder,
+
+- Anzahl der Fluggäste,
+
+- Art des Fluges,
+
+- Start- und Zielflugplatz (nur bei Überlandflug).
+
+Die Daten sind im Hauptflugbuch zu speichern.
+
+(2) Die Daten nach Absatz 1 dürfen an das Bundesministerium für Verkehr, das Bundesministerium der Verteidigung, die Strafverfolgungs- und Justizbehörden, das Luftfahrt-Bundesamt, die Flugsicherungsorganisation, die für die Untersuchung von Flugunfällen zuständige Behörde, an die zuständigen Zolldienststellen und an die Luftfahrtbehörden der Länder übermittelt werden, wenn dies für die in Absatz 1 genannten Zwecke im Einzelfall erforderlich ist.
 
 (3) Die Daten sind im Hauptflugbuch zu löschen, soweit sie zur Erfüllung der in Absatz 1 aufgeführten Aufgaben und Zwecke nicht mehr erforderlich sind, spätestens jedoch nach zwei Jahren. Dies gilt nicht, soweit die nach Absatz 1 erhobenen Daten durch Löschung der letzten drei Buchstaben des Eintragungszeichens anonymisiert worden sind.
 
@@ -1943,7 +2365,7 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 ### § 73
 
-(1) Beauftragungen nach § 31b Absatz 1 Satz 2 in der Fassung der Bekanntmachung vom 10. Mai 2007 (BGBl. I S. 698) erlöschen mit einer Beauftragung nach § 31f Absatz 1, spätestens mit Ablauf des 31. Dezember 2012. Bis zum Erlöschen der Beauftragungen nach § 31b Absatz 1 Satz 2 in der Fassung der Bekanntmachung vom 10. Mai 2007 (BGBl. I S. 698) arbeiten die Beauftragten nach den Richtlinien des Bundesministeriums für Digitales und Verkehr und unterstehen der Rechts- und Fachaufsicht des Bundesaufsichtsamtes für Flugsicherung. Gegen die Entscheidungen des Beauftragten nach Satz 1 im Rahmen seines Auftrags ist der Widerspruch statthaft. Der Widerspruch hat keine aufschiebende Wirkung. Hilft der Beauftragte nicht ab, entscheidet das Bundesaufsichtsamt für Flugsicherung. Die Klage ist gegen die Bundesrepublik Deutschland, vertreten durch das Bundesministerium für Digitales und Verkehr, zu richten.
+(1) Beauftragungen nach § 31b Absatz 1 Satz 2 in der Fassung der Bekanntmachung vom 10. Mai 2007 (BGBl. I S. 698) erlöschen mit einer Beauftragung nach § 31f Absatz 1, spätestens mit Ablauf des 31. Dezember 2012. Bis zum Erlöschen der Beauftragungen nach § 31b Absatz 1 Satz 2 in der Fassung der Bekanntmachung vom 10. Mai 2007 (BGBl. I S. 698) arbeiten die Beauftragten nach den Richtlinien des Bundesministeriums für Verkehr und unterstehen der Rechts- und Fachaufsicht des Bundesaufsichtsamtes für Flugsicherung. Gegen die Entscheidungen des Beauftragten nach Satz 1 im Rahmen seines Auftrags ist der Widerspruch statthaft. Der Widerspruch hat keine aufschiebende Wirkung. Hilft der Beauftragte nicht ab, entscheidet das Bundesaufsichtsamt für Flugsicherung. Die Klage ist gegen die Bundesrepublik Deutschland, vertreten durch das Bundesministeriums für Verkehr, zu richten.
 
 (2) Werden an einem Flugplatz nach § 27d Absatz 4 die in Absatz 1 genannten Beauftragten nach § 31b Absatz 1 Satz 2 in der Fassung der Bekanntmachung vom 10. Mai 2007 (BGBl. I S. 698) von einem Flugplatzunternehmen oder einem Land einer Flugsicherungsorganisation nach § 31f Absatz 1 zur Wahrnehmung von Aufgaben der Flugsicherung überlassen, gilt dieser Einsatz als Arbeitnehmerüberlassung im Sinne des Arbeitnehmerüberlassungsgesetzes.
 
@@ -1969,6 +2391,8 @@ b) an Flugplätzen nach § 27d Absatz 4 durch ausländische Flugsicherungsorgani
 
 ### Anlage — (zu § 10b Absatz 1)
 
+(Fundstelle: BGBl. 2023 I Nr. 409, S. 32)
+
 – Flughafen Berlin Brandenburg
 
 – Flughafen Bremen
@@ -1991,6 +2415,14 @@ b) an Flugplätzen nach § 27d Absatz 4 durch ausländische Flugsicherungsorgani
 
 – Flughafen Stuttgart
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet C Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet C Abschnitt III (BGBl. II 1990, 889, 1106)
 
-1. Luftverkehrsgesetz in der Fassung der Bekanntmachung vom 14. Januar 1981 (BGBl. I S. 61), zuletzt geändert durch Gesetz vom 28. Juni 1990 (BGBl. I S. 1221), mit folgenden Maßgaben:a)Die §§ 33 bis 56 finden nur auf solche Schadensereignisse Anwendung, die nach dem Wirksamwerden des Beitritts eingetreten sind. b)Der Bundesminister für Verkehr wird ermächtigt, für einen Zeitraum von drei Jahren ab Wirksamwerden des Beitritts Aufgaben nach § 31 Abs. 2, die von den in Artikel 3 genannten Ländern wahrzunehmen wären, auf andere Luftfahrtbehörden zu übertragen. Die §§ 33 bis 56 finden nur auf solche Schadensereignisse Anwendung, die nach dem Wirksamwerden des Beitritts eingetreten sind. Der Bundesminister für Verkehr wird ermächtigt, für einen Zeitraum von drei Jahren ab Wirksamwerden des Beitritts Aufgaben nach § 31 Abs. 2, die von den in Artikel 3 genannten Ländern wahrzunehmen wären, auf andere Luftfahrtbehörden zu übertragen.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft:
+
+1. Luftverkehrsgesetz in der Fassung der Bekanntmachung vom 14. Januar 1981 (BGBl. I S. 61), zuletzt geändert durch Gesetz vom 28. Juni 1990 (BGBl. I S. 1221),
+
+mit folgenden Maßgaben:
+
+a) Die §§ 33 bis 56 finden nur auf solche Schadensereignisse Anwendung, die nach dem Wirksamwerden des Beitritts eingetreten sind.
+
+b) Der Bundesminister für Verkehr wird ermächtigt, für einen Zeitraum von drei Jahren ab Wirksamwerden des Beitritts Aufgaben nach § 31 Abs. 2, die von den in Artikel 3 genannten Ländern wahrzunehmen wären, auf andere Luftfahrtbehörden zu übertragen.

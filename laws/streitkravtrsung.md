@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 12. Oktober 1990 zwischen der Bundesrepublik
-Deutschland und der Union der Sozialistischen Sowjetrepubliken über die
-Bedingungen des befristeten Aufenthalts und die Modalitäten des planmäßigen
-Abzugs der sowjetischen Truppen aus dem Gebiet der Bundesrepublik Deutschland
+# Gesetz zu dem Vertrag vom 12. Oktober 1990 zwischen der Bundesrepublik Deutschland und der Union der Sozialistischen Sowjetrepubliken über die Bedingungen des befristeten Aufenthalts und die Modalitäten des planmäßigen Abzugs der sowjetischen Truppen aus dem Gebiet der Bundesrepublik Deutschland
 
 **Abkürzung:** StreitkrAVtrSUNG
 **Ausfertigungsdatum:** 1990-12-21

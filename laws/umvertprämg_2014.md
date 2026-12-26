@@ -25,6 +25,8 @@
 
 2. auf der Grundlage der Festlegung eines Betrages je Zahlungsanspruch der Gruppe 1 und eines Betrages je Zahlungsanspruch der Gruppe 2 nach § 3.
 
+Für den Zweck des Satzes 1 darf nur ein Zahlungsanspruch berücksichtigt werden, der für eine nach den Vorschriften der Europäischen Union über die Gewährung der Betriebsprämie beihilfefähige Fläche aktiviert worden ist.
+
 ### § 3 — Finanzvolumen und Beträge
 
 (1) Für die Festlegung des Betrages je Zahlungsanspruch der Gruppe 1 und des Betrages je Zahlungsanspruch der Gruppe 2 wird ein Gesamtbetrag in Höhe von 6,8 vom Hundert der in Anhang VIII der Verordnung (EG) Nr. 73/2009, der durch Anhang II Nummer 4 der Verordnung (EU) Nr. 1310/2013 geändert worden ist, für Deutschland für das Jahr 2014 festgelegten Obergrenze verwendet (Finanzvolumen).

@@ -55,6 +55,8 @@ Folgende Versorgungseinrichtungen sind als durch nationalsozialistische Gewaltma
 
 ### § 2
 
+Diese Rechtsverordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar 1952 (Bundesgesetzbl. I S. 1) in Verbindung mit § 240 BEG auch im Land Berlin; sie gilt nicht im Saarland.
+
 > § 2 Kursivdruck: Überholt durch Einführung der V im Saarland durch G Nr. 658 ABl. des Sarlandes 1959 S. 759
 
 ### § 3

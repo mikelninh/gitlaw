@@ -52,6 +52,8 @@ Das Bundesministerium der Finanzen verordnet auf Grund
 
 2. nach den verwendeten Berechnungsgrundsätzen in dem Zeitraum, für den die Prämie gezahlt wird, weder für Leistungen im Versicherungsfall noch zur Deckung von Kosten für den Versicherungsbetrieb bestimmt sind.
 
+Für Unfallversicherungen der in § 161 des Versicherungsaufsichtsgesetzes genannten Art gilt Satz 1 entsprechend, soweit in Anlehnung an die für die Lebensversicherung gesetzlich vorgeschriebenen Regelungen erhöhte Rückkaufswerte vertraglich garantiert werden.
+
 (4) Der von einem Versicherungsunternehmen zum Zeitpunkt des Vertragsabschlusses verwendete Zillmersatz für die Berechnung der Deckungsrückstellung gilt für die gesamte Laufzeit des Vertrages.
 
 ### § 5 — Versicherungsmathematische Rechnungsgrundlagen
@@ -66,11 +68,15 @@ Das Bundesministerium der Finanzen verordnet auf Grund
 
 2. 9 Prozent des in Satz 4 erhaltenen Werts abzüglich 9 Prozent des Referenzzinses des vorherigen Kalenderjahres.
 
+Haben die Differenzen aus Satz 6 Nummer 1 und 2 das gleiche Vorzeichen, ergibt sich der Referenzzins des Kalenderjahres dadurch, dass der Referenzzins des vorherigen Kalenderjahres um die Differenz, die den kleineren Absolutbetrag hat, angepasst wird. Andernfalls bleibt der Referenzzins gegenüber dem vorherigen Kalenderjahr unverändert. Der Referenzzins des Kalenderjahres 2017 beträgt 2,21 Prozent.
+
 (4) Zu jedem Bilanzstichtag ist der gemäß Absatz 3 ermittelte Referenzzins des Kalenderjahres, in dem das Geschäftsjahr begonnen hat, mit dem höchsten in den nächsten 15 Jahren für einen Vertrag maßgeblichen Rechnungszins zu vergleichen. Ist der Referenzzins kleiner als der höchste maßgebliche Rechnungszins, so ist der einzelvertraglichen Berechnung der Deckungsrückstellung Folgendes zugrunde zu legen:
 
 1. für den Zeitraum der nächsten 15 Jahre jeweils das Minimum aus dem für das jeweilige Jahr maßgeblichen Rechnungszins und dem Referenzzins und
 
 2. für den Zeitraum nach Ablauf von 15 Jahren der jeweils maßgebliche Rechnungszins.
+
+Andernfalls ist für die gesamte Restlaufzeit der jeweils maßgebliche Rechnungszins zu verwenden.
 
 > (+++ § 5 Abs. 3 u. 4: Zur Anwendung vgl. § 5a +++)
 

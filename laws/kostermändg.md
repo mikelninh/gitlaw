@@ -1,5 +1,4 @@
-# Gesetz zur Änderung von Kostenermächtigungen,
-sozialversicherungsrechtlichen und anderen Vorschriften
+# Gesetz zur Änderung von Kostenermächtigungen, sozialversicherungsrechtlichen und anderen Vorschriften
 
 **Abkürzung:** KostErmÄndG
 **Ausfertigungsdatum:** 1970-06-23
@@ -10,8 +9,7 @@ sozialversicherungsrechtlichen und anderen Vorschriften
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## 1. Abschnitt: Geschäftsbereich des Bundesministers
-des Innern
+## 1. Abschnitt: Geschäftsbereich des Bundesministers des Innern
 
 ### Art 1 — Reichs- und Staatsangehörigkeitsgesetz
 
@@ -37,49 +35,37 @@ des Innern
 
 -
 
-## 2. Abschnitt: Geschäftsbereich des Bundesministers
-der Justiz
+## 2. Abschnitt: Geschäftsbereich des Bundesministers der Justiz
 
-### Art 7 — Gesetz zu dem Haager Übereinkommen zur Befreiung
-ausländischer öffentlicher Urkunden von der Legalisation
+### Art 7 — Gesetz zu dem Haager Übereinkommen zur Befreiung ausländischer öffentlicher Urkunden von der Legalisation
 
 -
 
-### Art 8 — Bestimmungen auf dem Gebiet des gewerblichen Rechtsschutzes
-(Patentgesetz, Gebrauchsmustergesetz, Warenzeichengesetz,
-Gesetz gegen den unlauteren Wettbewerb)
+### Art 8 — Bestimmungen auf dem Gebiet des gewerblichen Rechtsschutzes (Patentgesetz, Gebrauchsmustergesetz, Warenzeichengesetz, Gesetz gegen den unlauteren Wettbewerb)
 
 -
 
-### Art 9 — Bestimmungen auf dem Gebiet des Urheberrechts
-(Urheberrechtsgesetz, Gesetz über die Wahrnehmung von Urheberrechten
-und verwandten Schutzrechten)
+### Art 9 — Bestimmungen auf dem Gebiet des Urheberrechts (Urheberrechtsgesetz, Gesetz über die Wahrnehmung von Urheberrechten und verwandten Schutzrechten)
 
 -
 
-## 3. Abschnitt: Geschäftsbereich des Bundesministers
-der Justiz und des Bundesministers für Arbeit und Sozialordnung
+## 3. Abschnitt: Geschäftsbereich des Bundesministers der Justiz und des Bundesministers für Arbeit und Sozialordnung
 
-### Art 10 — Justizverwaltungskostenordnung und sozialversicherungsrechtliche
-Bestimmungen
+### Art 10 — Justizverwaltungskostenordnung und sozialversicherungsrechtliche Bestimmungen
 
 -
 
-## 4. Abschnitt: Geschäftsbereich des Bundesministers
-der Finanzen
+## 4. Abschnitt: Geschäftsbereich des Bundesministers der Finanzen
 
-### Art 11 — Gesetz über die Kosten der Zwangsvollstreckung nach der
-Reichsabgabenordnung
+### Art 11 — Gesetz über die Kosten der Zwangsvollstreckung nach der Reichsabgabenordnung
 
 -
 
-### Art 12 — Reichsabgabenordnung, Branntweinmonopolgesetz,
-Tabaksteuergesetz und Einkommensteuergesetz
+### Art 12 — Reichsabgabenordnung, Branntweinmonopolgesetz, Tabaksteuergesetz und Einkommensteuergesetz
 
 -
 
-## 5. Abschnitt: Geschäftsbereich des Bundesministers
-für Wirtschaft
+## 5. Abschnitt: Geschäftsbereich des Bundesministers für Wirtschaft
 
 ### Art 13 — Gewerbeordnung
 
@@ -89,8 +75,7 @@ für Wirtschaft
 
 -
 
-## 6. Abschnitt: Geschäftsbereich des Bundesministers
-für Ernährung, Landwirtschaft und Forsten
+## 6. Abschnitt: Geschäftsbereich des Bundesministers für Ernährung, Landwirtschaft und Forsten
 
 ### Art 15 — Getreidegesetz
 
@@ -100,8 +85,7 @@ für Ernährung, Landwirtschaft und Forsten
 
 -
 
-## 7. Abschnitt: Geschäftsbereich des Bundesministers
-für Jugend, Familie und Gesundheit
+## 7. Abschnitt: Geschäftsbereich des Bundesministers für Jugend, Familie und Gesundheit
 
 ### Art 17 — Fleischbeschaugesetz
 
@@ -119,8 +103,7 @@ für Jugend, Familie und Gesundheit
 
 -
 
-## 8. Abschnitt: Geschäftsbereich des Bundesministers
-für Verkehr
+## 8. Abschnitt: Geschäftsbereich des Bundesministers für Verkehr
 
 ### Art 21 — Flaggenrechtsgesetz
 
@@ -138,8 +121,7 @@ für Verkehr
 
 -
 
-### Art 25 — Gesetz über die Aufgaben des Bundes auf dem Gebiet der
-Binnenschiffahrt
+### Art 25 — Gesetz über die Aufgaben des Bundes auf dem Gebiet der Binnenschiffahrt
 
 -
 
@@ -155,20 +137,17 @@ Binnenschiffahrt
 
 -
 
-### Art 29 — Gesetz über die Gebühren des Oberprüfungsamtes für die
-höheren technischen Verwaltungsbeamten
+### Art 29 — Gesetz über die Gebühren des Oberprüfungsamtes für die höheren technischen Verwaltungsbeamten
 
 -
 
-## 9. Abschnitt: Geschäftsbereich des Bundesministers
-für Städtebau und Wohnungswesen
+## 9. Abschnitt: Geschäftsbereich des Bundesministers für Städtebau und Wohnungswesen
 
 ### Art 30 — Bundesbaugesetz
 
 -
 
-## 10. Abschnitt: Geschäftsbereich des Bundesministers
-für Bildung und Wissenschaft
+## 10. Abschnitt: Geschäftsbereich des Bundesministers für Bildung und Wissenschaft
 
 ### Art 31 — Atomgesetz
 

@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 23. November 1964 zwischen der Bundesrepublik
-Deutschland und der Schweizerischen Eidgenossenschaft über die Bereinigung der
-Grenze im Abschnitt Konstanz-Neuhausen am Rheinfall
+# Gesetz zu dem Vertrag vom 23. November 1964 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über die Bereinigung der Grenze im Abschnitt Konstanz-Neuhausen am Rheinfall
 
 **Abkürzung:** RheinfallVtrG CHE
 **Ausfertigungsdatum:** 1967-07-19

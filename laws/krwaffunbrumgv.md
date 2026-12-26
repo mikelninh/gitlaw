@@ -2,7 +2,7 @@
 
 **Abkürzung:** KrWaffUnbrUmgV
 **Ausfertigungsdatum:** 2018-08-10
-**Stand:** Ersetzt V 190-1-6 v. 1.7.2004 I 1448 (KrWaffUmgV)
+**Hinweis:** Ersetzt V 190-1-6 v. 1.7.2004 I 1448 (KrWaffUmgV)
 
 ---
 
@@ -23,6 +23,8 @@ Auf Grund der §§ 13a und 14 Absatz 8 des Gesetzes über die Kontrolle von Krie
 2. ist eine unbrauchbar gemachte Kriegswaffe fahrfähig, wenn sie mit einem betriebsbereiten Eigenantrieb oder einem Eigenantrieb, der mit allgemein gebräuchlichen Werkzeugen wieder betriebsbereit gemacht werden kann, ausgestattet ist;
 
 3. hat Umgang mit einer unbrauchbar gemachten Kriegswaffe, wer diese erwirbt, besitzt, überlässt, führt, verbringt, mitnimmt, herstellt, bearbeitet, instand setzt oder damit Handel treibt.
+
+Im Übrigen gelten die Begriffsbestimmungen des Abschnitts 2 der Anlage 1 zum Waffengesetz in der jeweils geltenden Fassung entsprechend.
 
 ## Teil 2: Art und Weise der Unbrauchbarmachung von Kriegswaffen
 
@@ -54,6 +56,8 @@ Auf Grund der §§ 13a und 14 Absatz 8 des Gesetzes über die Kontrolle von Krie
 
 2. mit einer fahrfähigen unbrauchbar gemachten Kriegswaffe der Nummern 25 bis 28, 31 – ausgenommen fahrfähige unbrauchbar gemachte Panzerhaubitzen – und 33 der Kriegswaffenliste umzugehen.
 
+Satz 1 Nummer 1 gilt nicht für die Verwendung bei Film- oder Fernsehaufnahmen oder Theateraufführungen.
+
 (4) Die zuständige Behörde kann im Einzelfall eine Ausnahme von den Verboten der Absätze 1 bis 3 genehmigen, wenn besondere Gründe vorliegen und öffentliche Interessen nicht entgegenstehen.
 
 ### § 5 — Erlaubnispflicht
@@ -74,7 +78,13 @@ Auf Grund der §§ 13a und 14 Absatz 8 des Gesetzes über die Kontrolle von Krie
 
 (1) Die erforderliche Zuverlässigkeit besitzen Personen in der Regel nicht
 
-1. bei denen Tatsachen die Annahme rechtfertigen, dass sie a)die fahrfähige unbrauchbar gemachte Kriegswaffe missbräuchlich oder leichtfertig verwenden werden,b)mit der fahrfähigen unbrauchbar gemachten Kriegswaffe nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig verwahren werden oderc)die fahrfähige unbrauchbar gemachte Kriegswaffe Personen überlassen werden, die zum Umgang mit dieser nicht berechtigt sind; die fahrfähige unbrauchbar gemachte Kriegswaffe missbräuchlich oder leichtfertig verwenden werden, mit der fahrfähigen unbrauchbar gemachten Kriegswaffe nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig verwahren werden oder die fahrfähige unbrauchbar gemachte Kriegswaffe Personen überlassen werden, die zum Umgang mit dieser nicht berechtigt sind;
+1. bei denen Tatsachen die Annahme rechtfertigen, dass sie
+
+a) die fahrfähige unbrauchbar gemachte Kriegswaffe missbräuchlich oder leichtfertig verwenden werden,
+
+b) mit der fahrfähigen unbrauchbar gemachten Kriegswaffe nicht vorsichtig oder sachgemäß umgehen oder diese nicht sorgfältig verwahren werden oder
+
+c) die fahrfähige unbrauchbar gemachte Kriegswaffe Personen überlassen werden, die zum Umgang mit dieser nicht berechtigt sind;
 
 2. die gegen § 4 oder die Umgangsregeln im Sinne des § 9 verstoßen haben.
 
@@ -114,11 +124,15 @@ Auf Grund der §§ 13a und 14 Absatz 8 des Gesetzes über die Kontrolle von Krie
 
 2. als Insolvenzverwalter, Zwangsverwalter, Gerichtsvollzieher oder in ähnlicher Weise
 
+in Besitz nimmt, hat dies der zuständigen Behörde unverzüglich anzuzeigen. § 11 Absatz 2 gilt entsprechend.
+
 (2) Wem
 
 1. eine unbrauchbar gemachte Kriegswaffe, deren Umgang nach dieser Verordnung verboten ist oder einer Genehmigung oder Erlaubnis bedarf oder
 
 2. eine Ausfertigung einer Genehmigungsurkunde oder einer Erlaubnisurkunde
+
+abhandengekommen ist, hat dies der zuständigen Behörde unverzüglich anzuzeigen.
 
 ### § 11 — Weitere Maßnahmen
 
@@ -151,6 +165,8 @@ Teil 3 dieser Verordnung gilt nicht für
 5. Museen und Sammlungen in staatlicher Trägerschaft,
 
 6. Gesellschaften, die ausgemusterte Kriegswaffen des Bundes oder der Länder verwerten und deren Gesellschafter ausschließlich der Bund oder Länder sind,
+
+und deren Bedienstete, soweit sie dienstlich oder im Rahmen ihres Arbeitsverhältnisses tätig werden.
 
 ## Teil 5: Schlussvorschriften
 

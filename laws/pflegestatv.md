@@ -30,9 +30,21 @@ Auf Grund des § 109 Abs. 1 des Elften Buches Sozialgesetzbuch - Soziale Pflegev
 
 3. Zahl und Art der Pflegeplätze,
 
-4. betreute Pflegebedürftige a)nach Geschlecht, Geburtsjahr, Grad der Pflegebedürftigkeit,b)bei stationär betreuten Pflegebedürftigen auch die Art der in Anspruch genommenen Pflegeleistung,c)bei ambulant betreuten Pflegebedürftigen die Postleitzahl des Wohnorts sowied)bei vollstationär betreuten Pflegebedürftigen die Postleitzahl des Wohnorts vor Einzug in das Pflegeheim, nach Geschlecht, Geburtsjahr, Grad der Pflegebedürftigkeit, bei stationär betreuten Pflegebedürftigen auch die Art der in Anspruch genommenen Pflegeleistung, bei ambulant betreuten Pflegebedürftigen die Postleitzahl des Wohnorts sowie bei vollstationär betreuten Pflegebedürftigen die Postleitzahl des Wohnorts vor Einzug in das Pflegeheim,
+4. betreute Pflegebedürftige
 
-5. an die Pflegeeinrichtung nach Art und Höhe der Pflegeleistung zu zahlende Entgelte füra)allgemeine Pflegeleistungen nach Pflegegraden undb)Unterkunft und Verpflegung. allgemeine Pflegeleistungen nach Pflegegraden und Unterkunft und Verpflegung.
+a) nach Geschlecht, Geburtsjahr, Grad der Pflegebedürftigkeit,
+
+b) bei stationär betreuten Pflegebedürftigen auch die Art der in Anspruch genommenen Pflegeleistung,
+
+c) bei ambulant betreuten Pflegebedürftigen die Postleitzahl des Wohnorts sowie
+
+d) bei vollstationär betreuten Pflegebedürftigen die Postleitzahl des Wohnorts vor Einzug in das Pflegeheim,
+
+5. an die Pflegeeinrichtung nach Art und Höhe der Pflegeleistung zu zahlende Entgelte für
+
+a) allgemeine Pflegeleistungen nach Pflegegraden und
+
+b) Unterkunft und Verpflegung.
 
 (2) Erhebungsmerkmale bei den Erhebungen nach § 1 Abs. 1 Nr. 2 sind
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** KSVG
 **Ausfertigungsdatum:** 1981-07-27
-**Stand:** Zuletzt geändert durch Art. 17 G v. 22.12.2025 I Nr. 355
+**Stand:** Zuletzt geändert durch Art. 7c G v. 24.7.2026 I Nr. 228
 
 ---
 
@@ -20,12 +20,11 @@ Selbständige Künstler und Publizisten werden in der allgemeinen Rentenversiche
 
 Künstler im Sinne dieses Gesetzes ist, wer Musik, darstellende oder bildende Kunst schafft, ausübt oder lehrt. Publizist im Sinne dieses Gesetzes ist, wer als Schriftsteller, Journalist oder in ähnlicher Weise publizistisch tätig ist oder Publizistik lehrt.
 
-## Erster Unterabschnitt: Versicherungsfreiheit
-kraft Gesetzes
+## Erster Unterabschnitt: Versicherungsfreiheit kraft Gesetzes
 
 ### § 3
 
-(1) Versicherungsfrei nach diesem Gesetz ist, wer in dem Kalenderjahr aus selbständiger künstlerischer und publizistischer Tätigkeit voraussichtlich ein Arbeitseinkommen erzielt, das 3 900 Euro nicht übersteigt. Wird die selbständige künstlerische oder publizistische Tätigkeit nur während eines Teils des Kalenderjahres ausgeübt, ist die in Satz 1 genannte Grenze entsprechend herabzusetzen. Satz 2 gilt entsprechend für Zeiten des Bezugs von Erziehungsgeld oder Elterngeld.
+(1) Versicherungsfrei nach diesem Gesetz ist, wer in dem Kalenderjahr aus selbständiger künstlerischer und publizistischer Tätigkeit voraussichtlich ein Arbeitseinkommen erzielt, das 3 900 Euro nicht übersteigt. Wird die selbständige künstlerische oder publizistische Tätigkeit nur während eines Teils des Kalenderjahres ausgeübt, ist die in Satz 1 genannte Grenze entsprechend herabzusetzen. Satz 2 gilt entsprechend für Zeiten des Bezugs von Krankengeld oder Elterngeld.
 
 (2) Absatz 1 gilt nicht bis zum Ablauf von drei Jahren nach erstmaliger Aufnahme der Tätigkeit. Die Frist nach Satz 1 verlängert sich um die Zeiten, in denen keine Versicherungspflicht nach diesem Gesetz oder Versicherungsfreiheit nach § 5 Abs. 1 Nr. 8 besteht.
 
@@ -77,8 +76,9 @@ In der gesetzlichen Rentenversicherung ist nach diesem Gesetz versicherungsfrei,
 
 2. nach § 6 oder § 7 von der Krankenversicherungspflicht befreit worden
 
-## Zweiter Unterabschnitt: Befreiung von
-der Krankenversicherungspflicht auf Antrag
+ist.
+
+## Zweiter Unterabschnitt: Befreiung von der Krankenversicherungspflicht auf Antrag
 
 ### § 6
 
@@ -102,8 +102,7 @@ der Krankenversicherungspflicht auf Antrag
 
 (3) Der Anspruch auf Leistungen aus der gesetzlichen Krankenversicherung endet mit der Mitgliedschaft.
 
-## Dritter Abschnitt: Beginn und Dauer der
-Versicherungspflicht, Verlegung des Tätigkeitsortes
+## Dritter Abschnitt: Beginn und Dauer der Versicherungspflicht, Verlegung des Tätigkeitsortes
 
 ### § 8
 
@@ -127,8 +126,7 @@ Versicherungspflicht, Verlegung des Tätigkeitsortes
 
 (2) Wer bei einem privaten Versicherungsunternehmen gegen Pflegebedürftigkeit versichert ist und nach diesem Gesetz pflegeversicherungspflichtig wird, kann den Versicherungsvertrag mit Wirkung vom Eintritt der Versicherungspflicht an kündigen. Absatz 1 Satz 2 gilt entsprechend.
 
-## Zweites Kapitel: Beitragszuschuß der
-Künstlersozialkasse
+## Zweites Kapitel: Beitragszuschuß der Künstlersozialkasse
 
 ### § 10
 
@@ -278,6 +276,12 @@ Die Künstlersozialkasse erhebt von den zur Abgabe Verpflichteten (§ 24) eine U
 
 2. die selbständige Künstler oder Publizisten beauftragen, um deren Werke oder Leistungen für Zwecke ihres Unternehmens zu nutzen, wenn im Zusammenhang mit dieser Nutzung Einnahmen erzielt werden sollen.
 
+Die Abgabepflicht nach Satz 1 setzt voraus, dass die Summe der Entgelte nach § 25 für einen in einem Kalenderjahr erteilten Auftrag oder mehrere in einem Kalenderjahr erteilte Aufträge 1 000 Euro übersteigt. Eine Abgabepflicht nach Satz 1 besteht in Fällen des Satzes 1 Nummer 2 nicht
+
+1. für Entgelte, die im Rahmen der Durchführung von Veranstaltungen gezahlt werden, wenn in einem Kalenderjahr nicht mehr als drei Veranstaltungen durchgeführt werden, in denen künstlerische oder publizistische Werke oder Leistungen aufgeführt oder dargeboten werden sowie
+
+2. für Musikvereine, soweit für sie Chorleiter oder Dirigenten regelmäßig tätig sind.
+
 (3) (weggefallen)
 
 ## Zweiter Unterabschnitt: Bestimmungsgrößen
@@ -292,11 +296,15 @@ Die Künstlersozialkasse erhebt von den zur Abgabe Verpflichteten (§ 24) eine U
 
 2. steuerfreie Aufwandsentschädigungen und die in § 3 Nummer 26 und 26a des Einkommensteuergesetzes genannten steuerfreien Einnahmen.
 
+Das Bundesministerium für Arbeit und Soziales wird ermächtigt, zur Vereinfachung des Abgabeverfahrens durch Rechtsverordnung zu bestimmen, daß Nebenleistungen, die der zur Abgabe Verpflichtete im Zusammenhang mit dem Erwerb oder der Nutzung des Werkes oder der Leistung erbringt, ganz oder teilweise nicht dem Entgelt im Sinne des Satzes 1 zuzurechnen sind.
+
 (3) Entgelt im Sinne des Absatzes 1 ist auch der Preis, der dem Künstler oder Publizisten aus der Veräußerung seines Werkes im Wege eines Kommissionsgeschäfts für seine eigene Leistung zusteht. Satz 1 gilt entsprechend, wenn ein nach § 24 Abs. 1 zur Abgabe Verpflichteter
 
 1. den Vertrag im Namen des Künstlers oder Publizisten mit einem Dritten oder im Namen eines Dritten mit dem Künstler oder Publizisten abgeschlossen hat oder
 
 2. den Künstler oder Publizisten an einen Dritten vermittelt und für diesen dabei Leistungen erbringt, die über einen Gelegenheitsnachweis hinausgehen,
+
+es sei denn, der Dritte ist selbst zur Abgabe verpflichtet.
 
 (4) Erwirbt ein nach § 24 Abs. 1 oder 2 zur Abgabe Verpflichteter von einer Person, die ihren Wohnsitz oder Sitz nicht im Geltungsbereich dieses Gesetzes hat, ein künstlerisches oder publizistisches Werk eines selbständigen Künstlers oder Publizisten, der zur Zeit der Herstellung des Werkes seinen Wohnsitz im Geltungsbereich dieses Gesetzes hatte, gilt als Entgelt im Sinne des Absatzes 1 auch das Entgelt, das der Künstler oder Publizist aus der Veräußerung seines Werkes von dieser Person erhalten hat. Satz 1 gilt nicht, wenn der zur Abgabe Verpflichtete nachweist, daß von dem Entgelt Künstlersozialabgabe gezahlt worden ist oder die Veräußerung des Werkes mehr als zwei Jahre zurückliegt. Die Sätze 1 und 2 gelten entsprechend, wenn eine künstlerische oder publizistische Leistung erbracht wird.
 
@@ -318,8 +326,7 @@ Die Künstlersozialkasse erhebt von den zur Abgabe Verpflichteten (§ 24) eine U
 
 (6) (weggefallen)
 
-## Dritter Unterabschnitt: Melde- und
-Abgabeverfahren
+## Dritter Unterabschnitt: Melde- und Abgabeverfahren
 
 ### § 27
 
@@ -608,3 +615,5 @@ Abweichend von § 24 Absatz 2 Satz 2 beträgt die Entgeltsumme 700 Euro im Kalen
 1. der zweite Teil,
 
 2. § 28 Satz 3,
+
+3.

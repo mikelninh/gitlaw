@@ -2,7 +2,8 @@
 
 **Abkürzung:** LuftVStG
 **Ausfertigungsdatum:** 2010-12-09
-**Stand:** Zuletzt geändert durch Art. 1 G v. 27.3.2024 I Nr. 107
+**Stand:** Zuletzt geändert durch Art. 1 G v. 18.6.2026 I Nr. 182
+**Hinweis:** § 5 Nr. 5 ist nach Maßgabe der Bek. v. 15.1.2013 I 81 mWv 1.11.2011 in Kraft getreten.
 
 ---
 
@@ -20,19 +21,47 @@
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-1. Startort: ein Flughafen, Landeplatz oder Segelflugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes sowie Grundstücke, für die eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist;
+1. Startort:
 
-2. Luftverkehrsunternehmen: ein Unternehmen mit einer gültigen Betriebsgenehmigung oder einer gleichwertigen Genehmigung, durch die es zur gewerblichen Beförderung von Personen mit einem Flugzeug oder Drehflügler berechtigt ist;
+ein Flughafen, Landeplatz oder Segelflugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes sowie Grundstücke, für die eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist;
 
-3. Abflug: das Abheben eines Flugzeugs oder Drehflüglers von einem inländischen oder ausländischen Startort, mit dem die Flugreise auf Grund des Rechtsvorgangs beginnt;
+2. Luftverkehrsunternehmen:
 
-4. Zielort: der inländische oder ausländische Ort, auf dem gemäß dem Rechtsvorgang die Flugreise des Fluggastes planmäßig enden soll. Wird die Flugreise planmäßig auf einem inländischen Flugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes oder Grundstück, für das eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist, durch eine Zwischenlandung nach Nummer 5 unterbrochen, so gilt der inländische Flugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes oder das Grundstück, für das eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist, auf dem die Zwischenlandung erfolgt, als der Zielort, auf dem die Flugreise des Fluggastes endet, und der Weiterflug als neuer Abflug zu einem Zielort im Sinne von § 4;
+ein Unternehmen mit einer gültigen Betriebsgenehmigung oder einer gleichwertigen Genehmigung, durch die es zur gewerblichen Beförderung von Personen mit einem Flugzeug oder Drehflügler berechtigt ist;
 
-5. Zwischenlandung: Flugunterbrechungen von: a)mehr als zwölf Stunden bei Flügen, die zu einem Zielort in einem Land nach Anlage 1 führen,b)mehr als 24 Stunden bei Flügen, die zu einem Zielort in einem nicht in Anlage 1 genannten Land führen; mehr als zwölf Stunden bei Flügen, die zu einem Zielort in einem Land nach Anlage 1 führen, mehr als 24 Stunden bei Flügen, die zu einem Zielort in einem nicht in Anlage 1 genannten Land führen;
+3. Abflug:
 
-6. Rundflug: ein Flug, bei dem der Startort des Abfluges und der Zielort identisch sind und während des Fluges keine weitere Landung erfolgt;
+das Abheben eines Flugzeugs oder Drehflüglers von einem inländischen oder ausländischen Startort, mit dem die Flugreise auf Grund des Rechtsvorgangs beginnt;
 
-7. Flugbesatzung: alle Personen an Bord eines Flugzeugs oder Drehflüglers, die a)mit dem Führen des Flugzeugs oder Drehflüglers,b)mit seiner technischen Überwachung, Wartung oder Reparatur,c)mit der Sicherheit der Fluggäste oderd)mit der Versorgung der Fluggästebefasst sind. mit dem Führen des Flugzeugs oder Drehflüglers, mit seiner technischen Überwachung, Wartung oder Reparatur, mit der Sicherheit der Fluggäste oder mit der Versorgung der Fluggäste
+4. Zielort:
+
+der inländische oder ausländische Ort, auf dem gemäß dem Rechtsvorgang die Flugreise des Fluggastes planmäßig enden soll. Wird die Flugreise planmäßig auf einem inländischen Flugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes oder Grundstück, für das eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist, durch eine Zwischenlandung nach Nummer 5 unterbrochen, so gilt der inländische Flugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes oder das Grundstück, für das eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist, auf dem die Zwischenlandung erfolgt, als der Zielort, auf dem die Flugreise des Fluggastes endet, und der Weiterflug als neuer Abflug zu einem Zielort im Sinne von § 4;
+
+5. Zwischenlandung:
+
+Flugunterbrechungen von:
+
+a) mehr als zwölf Stunden bei Flügen, die zu einem Zielort in einem Land nach Anlage 1 führen,
+
+b) mehr als 24 Stunden bei Flügen, die zu einem Zielort in einem nicht in Anlage 1 genannten Land führen;
+
+6. Rundflug:
+
+ein Flug, bei dem der Startort des Abfluges und der Zielort identisch sind und während des Fluges keine weitere Landung erfolgt;
+
+7. Flugbesatzung:
+
+alle Personen an Bord eines Flugzeugs oder Drehflüglers, die
+
+a) mit dem Führen des Flugzeugs oder Drehflüglers,
+
+b) mit seiner technischen Überwachung, Wartung oder Reparatur,
+
+c) mit der Sicherheit der Fluggäste oder
+
+d) mit der Versorgung der Fluggäste
+
+befasst sind.
 
 > § 2 Nr. 4 u. 5: Mit GG (100-1) vereinbar gem. BVerfGE v. 5.11.2014 I 1764 - 1 BvF 3/11 -
 
@@ -58,7 +87,15 @@ Von der Besteuerung ausgenommen sind die folgenden Rechtsvorgänge, die zu einem
 
 3. erneute Abflüge von Fluggästen, die infolge eines Flugabbruchs zum inländischen Startort, von dem der Abflug erfolgt ist, zurückgekehrt sind oder zu einem anderen inländischen Flugplatz nach § 6 Absatz 1 des Luftverkehrsgesetzes oder Grundstück, für das eine Erlaubnis nach § 25 Absatz 1 Satz 1 des Luftverkehrsgesetzes notwendig ist, befördert wurden;
 
-4. Abflüge von Fluggästen, a)die ihren Hauptwohnsitz auf einer inländischen Insel haben,b)die der medizinischen Versorgung von Personen, die sich auf einer inländischen Insel aufhalten, dienen oderc)die hoheitliche Aufgaben auf einer inländischen Insel wahrnehmenvon und zu dieser inländischen Insel, vorausgesetzt, die Insel ist nicht über einen tidenunabhängigen Straßen- oder Gleisanschluss mit dem Festland verbunden und der Start- oder Zielort auf dem Festland ist nicht weiter als 100 Kilometer Luftlinie von der Küste entfernt oder befindet sich auf einer anderen inländischen Insel; die ihren Hauptwohnsitz auf einer inländischen Insel haben, die der medizinischen Versorgung von Personen, die sich auf einer inländischen Insel aufhalten, dienen oder die hoheitliche Aufgaben auf einer inländischen Insel wahrnehmen
+4. Abflüge von Fluggästen,
+
+a) die ihren Hauptwohnsitz auf einer inländischen Insel haben,
+
+b) die der medizinischen Versorgung von Personen, die sich auf einer inländischen Insel aufhalten, dienen oder
+
+c) die hoheitliche Aufgaben auf einer inländischen Insel wahrnehmen
+
+von und zu dieser inländischen Insel, vorausgesetzt, die Insel ist nicht über einen tidenunabhängigen Straßen- oder Gleisanschluss mit dem Festland verbunden und der Start- oder Zielort auf dem Festland ist nicht weiter als 100 Kilometer Luftlinie von der Küste entfernt oder befindet sich auf einer anderen inländischen Insel;
 
 5. (weggefallen)
 
@@ -84,6 +121,8 @@ Von der Besteuerung ausgenommen sind die folgenden Rechtsvorgänge, die zu einem
 
 2. höchstens zwei Abflüge im Kalenderjahr vorgenommen werden.
 
+In den Fällen des Satzes 2 Nummer 1 ist der Antrag auf Registrierung gemäß Satz 1 binnen drei Wochen nach Eingang der Anzeige beim zuständigen Hauptzollamt nachzuholen.
+
 (2) Im Antrag auf Registrierung sind von dem Luftverkehrsunternehmen anzugeben:
 
 1. der Name des Unternehmens,
@@ -95,6 +134,18 @@ Von der Besteuerung ausgenommen sind die folgenden Rechtsvorgänge, die zu einem
 4. der abweichende Ort der Buchführung sowie
 
 5. falls erteilt, die Steuernummer beim Finanzamt und falls erteilt, die Umsatzsteuer-Identifikationsnummer nach § 27a des Umsatzsteuergesetzes.
+
+Dem Antrag sind beizufügen:
+
+1. ein Nachweis über die Betriebsgenehmigung als Luftverkehrsunternehmen,
+
+2. ein Verzeichnis der inländischen Startorte, von denen ein Abflug beabsichtigt ist,
+
+3. von Unternehmen, die in das Handelsregister eingetragen sind, ein aktueller Registerauszug sowie
+
+4. eine Erklärung, wann der erste Abflug stattfinden wird.
+
+Luftverkehrsunternehmen, die keinen Sitz im Inland oder in einem anderen Mitgliedstaat der Europäischen Union haben, haben dem Hauptzollamt im Antrag auf Registrierung zusätzlich einen nach § 8 zugelassenen Beauftragten zu benennen und für diesen entsprechende Unterlagen vorzulegen. Andere Luftverkehrsunternehmen können einen steuerlichen Beauftragten nach § 8 benennen.
 
 (3) Das Luftverkehrsunternehmen hat auf Verlangen des Hauptzollamts weitere Angaben zu machen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht (§ 14) erforderlich erscheinen.
 
@@ -120,6 +171,8 @@ Von der Besteuerung ausgenommen sind die folgenden Rechtsvorgänge, die zu einem
 
 5. die Steuernummer beim Finanzamt und, falls erteilt, die Umsatzsteuer-Identifikationsnummer (§ 27a des Umsatzsteuergesetzes).
 
+Dem Antrag auf Erlaubnis ist bei nicht eingetragenen Unternehmen eine Kopie der aktuellen Empfangsbescheinigung der Gewerbeanmeldung und bei Unternehmen, die in das Handels-, Genossenschafts- oder Vereinsregister eingetragen sind, ein aktueller Registerauszug beizufügen. Der Antragsteller hat auf Verlangen des Hauptzollamts weitere Angaben zu machen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht (§ 14) erforderlich erscheinen.
+
 (4) Zur Sicherstellung des Steueraufkommens hat der steuerliche Beauftragte dem Hauptzollamt Änderungen der in Absatz 3 angegebenen Verhältnisse sowie Überschuldung, drohende oder eingetretene Zahlungsunfähigkeit, Zahlungseinstellung und Stellung des Antrags auf Eröffnung eines Insolvenzverfahrens unverzüglich schriftlich anzuzeigen.
 
 (5) Die Erlaubnis des Beauftragten ist zu widerrufen, wenn eine der in Absatz 2 Satz 2 genannten Voraussetzungen nicht mehr erfüllt ist.
@@ -135,6 +188,13 @@ Die Steuer bemisst sich nach der Lage des jeweils gewählten Zielorts und der An
 > § 10: Mit GG (100-1) vereinbar gem. BVerfGE v. 5.11.2014 I 1764 - 1 BvF 3/11 -
 
 ### § 11 — Steuersatz
+
+(1) Die Steuer beträgt je Fluggast für Flüge mit einem Zielort
+
+| 1. | in einem Land der Anlage 1 zu diesem Gesetz | 13,03 Euro |
+| --- | --- | --- |
+| 2. | in einem Land der Anlage 2 zu diesem Gesetz | 33,01 Euro |
+| 3. | in anderen Ländern | 59,43 Euro. |
 
 (2) Das Bundesministerium der Finanzen wird ab dem Jahr 2025 ermächtigt und verpflichtet, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Steuersätze nach Absatz 1 jeweils mit Wirkung für das folgende Kalenderjahr prozentual abzusenken, sofern das Luftverkehrsteueraufkommen in dem Vorjahr den Betrag von 2,33 Milliarden Euro übersteigt. Die prozentuale Absenkung errechnet sich aus dem Verhältnis des 2,33 Milliarden Euro übersteigenden Aufkommensbetrags zum 31. Dezember des jeweiligen Vorjahres zu 2,33 Milliarden Euro. Der abgesenkte Steuersatz wird auf volle Cent gerundet.
 
@@ -165,6 +225,8 @@ Die Steuer bemisst sich nach der Lage des jeweils gewählten Zielorts und der An
 2. der Startort, von dem der Abflug erfolgt, und der Zielort des Flugzeugs oder Drehflüglers,
 
 3. der Zeitpunkt des Abflugs von einem inländischen Startort.
+
+Das Hauptzollamt kann weitere Aufzeichnungen verlangen oder besondere Anordnungen zu den Aufzeichnungen treffen, wenn dies zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich scheint.
 
 ### § 14 — Steueraufsicht
 
@@ -204,7 +266,17 @@ Die für die Luftverkehrsteuer bedeutsamen Sachverhalte unterliegen der Steuerau
 
 (1) Das Bundesministerium der Finanzen wird ermächtigt, zur Durchführung dieses Gesetzes durch Rechtsverordnung ohne Zustimmung des Bundesrates zur Verfahrensvereinfachung sowie zur Sicherung der Gleichmäßigkeit der Besteuerung und des Steueraufkommens Bestimmungen zu den §§ 1, 3, 4, 6 bis 15 und 17 Absatz 1 zu erlassen und dabei
 
-1. Bestimmungen zur Umsetzung der Steuerbefreiungen zu erlassen a)nach Artikel XI des Abkommens vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung und den Artikeln 65 bis 67 des Zusatzabkommens vom 3. August 1959 zu dem Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung,b)nach Artikel 15 des Abkommens vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 1997, 2009) in der jeweils geltenden Fassung,c)nach den Artikeln III bis V des Abkommens zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika vom 15. Oktober 1954 über die von der Bundesrepublik Deutschland zu gewährenden Abgabenvergünstigungen für die von den Vereinigten Staaten von Amerika im Interesse der gemeinsamen Verteidigung geleisteten Ausgaben (BGBl. 1955 II S. 821, 823) in der jeweils geltenden Fassung,d)in Form der Gegenseitigkeit für die diplomatischen Missionen und konsularischen Vertretungen unde)nach den internationalen Übereinkommen für die internationalen Einrichtungen, nach Artikel XI des Abkommens vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung und den Artikeln 65 bis 67 des Zusatzabkommens vom 3. August 1959 zu dem Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung, nach Artikel 15 des Abkommens vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 1997, 2009) in der jeweils geltenden Fassung, nach den Artikeln III bis V des Abkommens zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika vom 15. Oktober 1954 über die von der Bundesrepublik Deutschland zu gewährenden Abgabenvergünstigungen für die von den Vereinigten Staaten von Amerika im Interesse der gemeinsamen Verteidigung geleisteten Ausgaben (BGBl. 1955 II S. 821, 823) in der jeweils geltenden Fassung, in Form der Gegenseitigkeit für die diplomatischen Missionen und konsularischen Vertretungen und nach den internationalen Übereinkommen für die internationalen Einrichtungen,
+1. Bestimmungen zur Umsetzung der Steuerbefreiungen zu erlassen
+
+a) nach Artikel XI des Abkommens vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen (BGBl. 1961 II S. 1183, 1190) in der jeweils geltenden Fassung und den Artikeln 65 bis 67 des Zusatzabkommens vom 3. August 1959 zu dem Abkommen vom 19. Juni 1951 zwischen den Parteien des Nordatlantikvertrages über die Rechtsstellung ihrer Truppen hinsichtlich der in der Bundesrepublik Deutschland stationierten ausländischen Truppen (BGBl. 1961 II S. 1183, 1218) in der jeweils geltenden Fassung,
+
+b) nach Artikel 15 des Abkommens vom 13. März 1967 zwischen der Bundesrepublik Deutschland und dem Obersten Hauptquartier der Alliierten Mächte, Europa, über die besonderen Bedingungen für die Einrichtung und den Betrieb internationaler militärischer Hauptquartiere in der Bundesrepublik Deutschland (BGBl. 1969 II S. 1997, 2009) in der jeweils geltenden Fassung,
+
+c) nach den Artikeln III bis V des Abkommens zwischen der Bundesrepublik Deutschland und den Vereinigten Staaten von Amerika vom 15. Oktober 1954 über die von der Bundesrepublik Deutschland zu gewährenden Abgabenvergünstigungen für die von den Vereinigten Staaten von Amerika im Interesse der gemeinsamen Verteidigung geleisteten Ausgaben (BGBl. 1955 II S. 821, 823) in der jeweils geltenden Fassung,
+
+d) in Form der Gegenseitigkeit für die diplomatischen Missionen und konsularischen Vertretungen und
+
+e) nach den internationalen Übereinkommen für die internationalen Einrichtungen,
 
 2. das Verfahren zur Registrierung nach § 7 näher zu regeln,
 
@@ -228,7 +300,23 @@ Die für die Luftverkehrsteuer bedeutsamen Sachverhalte unterliegen der Steuerau
 
 1. im Benehmen mit dem Bundesministerium des Innern, für Bau und Heimat alternativ zur qualifizierten elektronischen Signatur ein anderes sicheres Verfahren zuzulassen, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. § 87a Absatz 6 Satz 2 der Abgabenordnung gilt entsprechend. In der Rechtsverordnung können auch Ausnahmen von der Pflicht zur Verwendung des nach Satz 1 zugelassenen Verfahrens vorgesehen werden. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden;
 
-2. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln: a)die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,b)das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,c)die Art und Weise der Übermittlung der Daten,d)die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,e)die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,f)die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,g)den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden. die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung, das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten, die Art und Weise der Übermittlung der Daten, die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten, die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden, die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat, den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+2. zur Verfahrensvereinfachung zu bestimmen, dass in diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung vorgesehene Steuererklärungen oder sonstige Erklärungen, Steueranmeldungen, Anträge, Anzeigen, Mitteilungen, Nachweise oder sonstige Daten, die für das Verfahren erforderlich sind, ganz oder teilweise durch Datenfernübertragung zu übermitteln sind oder übermittelt werden können, und dabei insbesondere Folgendes zu regeln:
+
+a) die Voraussetzungen für die Anwendung des Verfahrens der Datenfernübertragung,
+
+b) das Nähere über Form, Verarbeitung und Sicherung der zu übermittelnden Daten,
+
+c) die Art und Weise der Übermittlung der Daten,
+
+d) die Zuständigkeit für die Entgegennahme der zu übermittelnden Daten,
+
+e) die Mitwirkungspflichten Dritter und deren Haftung, wenn auf Grund unrichtiger Erhebung, Verarbeitung oder Übermittlung der Daten Steuern verkürzt oder Steuervorteile erlangt werden,
+
+f) die Haftung des Datenübermittlers für verkürzte Steuern oder für zu Unrecht erlangte Steuervorteile, wenn der Datenübermittler sich keine Gewissheit über die Identität des Auftraggebers verschafft hat,
+
+g) den Umfang und die Form der für dieses Verfahren erforderlichen besonderen Erklärungspflichten des Steuerpflichtigen oder Antragstellers.
+
+Bei der Datenübermittlung ist ein sicheres Verfahren zu verwenden, das den Datenübermittler authentifiziert und die Vertraulichkeit und Integrität des elektronisch übermittelten Datensatzes gewährleistet. Die Datenübermittlung kann in der Rechtsverordnung auch durch Verweis auf Veröffentlichungen sachverständiger Stellen geregelt werden.
 
 ### § 19 — Anwendungsvorschriften und Übergangsvorschriften
 
@@ -246,8 +334,70 @@ Die für die Luftverkehrsteuer bedeutsamen Sachverhalte unterliegen der Steuerau
 
 ### Anlage 1 — (zu § 11)
 
+(Fundstelle: BGBl. I 2010, 1891)
+
+| Albanien | Monaco |
+| --- | --- |
+| Algerien | Montenegro |
+| Andorra | Niederlande |
+|  | Nordmazedonien, Republik |
+| Belgien | Norwegen |
+| Bosnien und Herzegowina | Österreich |
+| Bulgarien | Polen |
+| Dänemark | Portugal |
+| Deutschland | Rumänien |
+| Estland | Russische Föderation |
+| Finnland | San Marino |
+| Frankreich | Schweden |
+| Griechenland | Schweiz |
+| Irland | Serbien |
+| Island | Slowakei |
+| Italien | Slowenien |
+| Kosovo | Spanien |
+| Kroatien | Tschechische Republik |
+| Lettland | Türkei |
+| Libyen | Tunesien |
+| Liechtenstein | Ukraine |
+| Litauen | Ungarn |
+| Luxemburg | Vatikanstadt |
+| Malta | Vereinigtes Königreich |
+| Marokko | Weißrussland |
+| (weggefallen) | Zypern |
+| Moldau, Republik |  |
+
 > Anlage 1: Mit GG (100-1) vereinbar gem. BVerfGE v. 5.11.2014 I 1764 - 1 BvF 3/11 -
 
 ### Anlage 2 — (zu § 11)
+
+(Fundstelle: BGBl. I 2010, 1892)
+
+| Afghanistan | Katar |
+| --- | --- |
+| Ägypten | Kirgisistan |
+| Äquatorialguinea | Kuwait |
+| Armenien | Libanon |
+| Aserbaidschan | Liberia |
+| Äthiopien | Mali |
+| Bahrain | Mauretanien |
+| Benin | Niger |
+| Burkina Faso | Nigeria |
+| Côte d´Ivoire | Oman |
+| Dschibuti | Pakistan |
+| Eritrea | Palästinensische Gebiete |
+| Gabun | São Tomé und Príncipe |
+| Gambia | Saudi-Arabien |
+| Georgien | Senegal |
+| Ghana | Sierra Leone |
+| Guinea | Sudan |
+|  | Südsudan |
+| Guinea-Bissau | Syrien, Arabische Republik |
+| Irak | Tadschikistan |
+| Iran, Islamische Republik | Togo |
+| Israel | Tschad |
+| Jemen | Turkmenistan |
+| Jordanien | Uganda |
+| Kamerun | Usbekistan |
+| Kap Verde | Vereinigte Arabische Emirate |
+| Kasachstan | Zentralafrikanische Republik |
 
 > Anlage 2: Mit GG (100-1) vereinbar gem. BVerfGE v. 5.11.2014 I 1764 - 1 BvF 3/11 -

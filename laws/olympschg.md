@@ -1,5 +1,4 @@
-# Gesetz zum Schutz des olympischen Emblems und der olympischen
-Bezeichnungen
+# Gesetz zum Schutz des olympischen Emblems und der olympischen Bezeichnungen
 
 **Abkürzung:** OlympSchG
 **Ausfertigungsdatum:** 2004-03-31
@@ -31,6 +30,8 @@ Das ausschließliche Recht auf die Verwendung und Verwertung des olympischen Emb
 
 4. für Vereinsabzeichen oder Vereinsfahnen
 
+zu verwenden. Satz 1 findet entsprechende Anwendung für Embleme, die dem olympischen Emblem ähnlich sind, wenn wegen der Ähnlichkeit die Gefahr von Verwechslungen besteht, einschließlich der Gefahr, dass das Emblem mit den Olympischen Spielen oder der Olympischen Bewegung gedanklich in Verbindung gebracht wird oder dass hierdurch die Wertschätzung der Olympischen Spiele oder der Olympischen Bewegung ohne rechtfertigenden Grund in unlauterer Weise ausgenutzt oder beeinträchtigt wird.
+
 (2) Dritten ist es untersagt, ohne Zustimmung der Inhaber des Schutzrechts im geschäftlichen Verkehr die olympischen Bezeichnungen
 
 1. zur Kennzeichnung von Waren oder Dienstleistungen,
@@ -38,6 +39,8 @@ Das ausschließliche Recht auf die Verwendung und Verwertung des olympischen Emb
 2. in der Werbung für Waren oder Dienstleistungen oder
 
 3. als Firma, Geschäftsbezeichnung oder zur Bezeichnung einer gewerbsmäßigen Veranstaltung
+
+zu verwenden, wenn hierdurch die Gefahr von Verwechslungen besteht, einschließlich der Gefahr, dass die Bezeichnung mit den Olympischen Spielen oder der Olympischen Bewegung gedanklich in Verbindung gebracht wird oder wenn hierdurch die Wertschätzung der Olympischen Spiele oder der Olympischen Bewegung ohne rechtfertigenden Grund in unlauterer Weise ausgenutzt oder beeinträchtigt wird. Satz 1 findet entsprechende Anwendung für Bezeichnungen, die den in § 1 Abs. 3 genannten ähnlich sind.
 
 (3) Die Absätze 1 und 2 gelten nicht für die Kennzeichnung eines nach § 2 des Urheberrechtsgesetzes geschützten Werkes sowie für die Werbung hierfür, wenn das Werk sich mit den Olympischen Spielen oder der Olympischen Bewegung im weitesten Sinne befasst.
 
@@ -48,6 +51,8 @@ Die Inhaber des Schutzrechts haben nicht das Recht, einem Dritten zu untersagen,
 1. dessen Namen oder Anschrift zu benutzen oder
 
 2. die olympischen Bezeichnungen oder ähnliche Bezeichnungen als Angabe über Merkmale oder Eigenschaften von Waren, Dienstleistungen oder Personen zu benutzen,
+
+sofern die Benutzung nicht unlauter ist.
 
 ### § 5 — Unterlassungsanspruch; Schadensersatzanspruch
 
@@ -78,5 +83,7 @@ Rechte Dritter, die auf Grund gesetzlicher Bestimmungen, auf Grund vertraglicher
 § 9 Abs. 2 tritt am Tag nach der Verkündung in Kraft; im Übrigen tritt dieses Gesetz am ersten Tag des dritten auf die Verkündung folgenden Kalendermonats in Kraft.
 
 ### Anlage 1
+
+[Abbildung: siehe amtliche Fassung]
 
 Das olympische Symbol besteht aus fünf ineinander verschlungenen Ringen: blau, gelb, schwarz, grün und rot, die in dieser Reihenfolge von links nach rechts angeordnet sind. Es besteht aus den olympischen Ringen allein, unabhängig davon, ob sie einfarbig oder mehrfarbig dargestellt werden.

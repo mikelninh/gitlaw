@@ -72,6 +72,8 @@ Die Lebenspartner können ihre güterrechtlichen Verhältnisse durch Vertrag (Le
 
 2. der Erblasser einen Antrag nach § 15 Abs. 2 Nr. 3 gestellt hatte und dieser Antrag begründet war.
 
+In diesen Fällen gilt § 16 entsprechend.
+
 (4) Lebenspartner können ein gemeinschaftliches Testament errichten. Die §§ 2266 bis 2272 des Bürgerlichen Gesetzbuchs gelten entsprechend.
 
 (5) Auf eine letztwillige Verfügung, durch die der Erblasser seinen Lebenspartner bedacht hat, ist § 2077 des Bürgerlichen Gesetzbuchs entsprechend anzuwenden.
@@ -118,11 +120,17 @@ Leben die Lebenspartner getrennt, so kann ein Lebenspartner von dem anderen den 
 
 (2) Das Gericht hebt die Lebenspartnerschaft auf, wenn
 
-1. die Lebenspartner seit einem Jahr getrennt leben unda)beide Lebenspartner die Aufhebung beantragen oder der Antragsgegner der Aufhebung zustimmt oderb)nicht erwartet werden kann, dass eine partnerschaftliche Lebensgemeinschaft wieder hergestellt werden kann, beide Lebenspartner die Aufhebung beantragen oder der Antragsgegner der Aufhebung zustimmt oder nicht erwartet werden kann, dass eine partnerschaftliche Lebensgemeinschaft wieder hergestellt werden kann,
+1. die Lebenspartner seit einem Jahr getrennt leben und
+
+a) beide Lebenspartner die Aufhebung beantragen oder der Antragsgegner der Aufhebung zustimmt oder
+
+b) nicht erwartet werden kann, dass eine partnerschaftliche Lebensgemeinschaft wieder hergestellt werden kann,
 
 2. ein Lebenspartner die Aufhebung beantragt und die Lebenspartner seit drei Jahren getrennt leben,
 
 3. die Fortsetzung der Lebenspartnerschaft für den Antragsteller aus Gründen, die in der Person des anderen Lebenspartners liegen, eine unzumutbare Härte wäre.
+
+Das Gericht hebt die Lebenspartnerschaft ferner auf, wenn bei einem Lebenspartner ein Willensmangel im Sinne des § 1314 Abs. 2 Nr. 1 bis 4 des Bürgerlichen Gesetzbuchs vorlag; § 1316 Abs. 1 Nr. 2 des Bürgerlichen Gesetzbuchs gilt entsprechend.
 
 (3) Die Lebenspartnerschaft soll nach Absatz 2 Satz 1 nicht aufgehoben werden, obwohl die Lebenspartner seit mehr als drei Jahren getrennt leben, wenn und solange die Aufhebung der Lebenspartnerschaft für den Antragsgegner, der sie ablehnt, aufgrund außergewöhnlicher Umstände eine so schwere Härte darstellen würde, dass die Aufrechterhaltung der Lebenspartnerschaft auch unter Berücksichtigung der Belange des Antragstellers ausnahmsweise geboten erscheint.
 

@@ -20,7 +20,7 @@ Diese Verordnung regelt die Einzelheiten der elektronischen Speicherung und Bere
 
 (2) Die Daten sind als strukturierter maschinenlesbarer Datensatz im Dateiformat der Extensible Markup Language (XML) zu speichern. Die Daten sind im UNICODE-Zeichensatz UTF 8 zu codieren. Das Bundesministerium des Innern und für Heimat gibt die Struktur des XML-Dokumentes als XML-Schema-Definition (XSD) im Bundesanzeiger bekannt.
 
-(3) Die Datei ist nach dem Muster „JJJJMMTT_
+(3) Die Datei ist nach dem Muster „JJJJMMTT_BeherbMeldeschein_Zaehler.xml“ zu benennen. Dabei ist einzusetzen:
 
 1. bei „JJJJ“ das Jahr des ersten Beherbergungstags mit vier Ziffern,
 
@@ -44,18 +44,22 @@ Verlangt eine nach § 30 Absatz 4 Satz 3 des Bundesmeldegesetzes berechtigte Beh
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 2 Absatz 5)
+### Anlage — (zu § 2 Absatz 5) Bei der Speicherung der Daten im Datensatz zu verwendende Bezeichner
 
-a) Staat, in dem sich der Wohnort befindet
+(Fundstelle: BGBl. I 2020, 1219)
 
-b) Postleitzahl des Wohnorts
-
-c) Wohnortbezeichnung
-
-d) sofern vorhanden, Zusätze zum Wohnort
-
-e) Straßenbezeichnung
-
-f) Hausnummerziffern sowie gegebenenfalls zusätzlich Buchstaben oder Zusatzziffern
-
-g) sofern vorhanden, Ergänzungen zur Anschrift
+|  | Bezeichner | Erläuterung |
+| --- | --- | --- |
+| 1. | DatumAnkunft | Datum der Ankunft der beherbergten Person (JJJJMMTT) |
+| 2. | DatumAbreise | Datum der voraussichtlichen Abreise (JJJJMMTT) |
+| 3. | Familienname | vollständiger derzeitiger Familienname mit Namensbestandteilen, jeweils durch Leerzeichen getrennt |
+| 4. | Vornamen | sämtliche Vornamen, jeweils durch Leerzeichen getrennt |
+| 5. | Geburtsdatum | Geburtsdatum (JJJJMMTT) |
+| 6. | Staatsangehoerigkeiten | sämtliche Staatsangehörigkeiten |
+| 7. | Anschrift | bestehend aus a) Staat, in dem sich der Wohnort befindet b) Postleitzahl des Wohnorts c) Wohnortbezeichnung d) sofern vorhanden, Zusätze zum Wohnort e) Straßenbezeichnung f) Hausnummerziffern sowie gegebenenfalls zusätzlich Buchstaben oder Zusatzziffern g) sofern vorhanden, Ergänzungen zur Anschrift |
+| 8. | AnzahlAngehoerige | Anzahl der mitreisenden ausländischen Ehegatten, Lebenspartner und minderjährigen Kinder gemäß § 29 Absatz 2 Satz 2 des Bundesmeldegesetzes |
+| 9. | AnzahlMitreisende | Anzahl der ausländischen Mitreisenden bei Reisegesellschaften gemäß § 29 Absatz 2 Satz 3 des Bundesmeldegesetzes |
+| 10. | StaatsangehoerigkeitMitreisende | sämtliche Staatsangehörigkeiten der ausländischen Mitreisenden der Reisegesellschaften |
+| 11. | SeriennummerPass | Seriennummer des anerkannten und gültigen Passes oder Passersatzpapiers ausländischer Personen oder Angaben zu Abweichungen oder Nichtvorlage |
+| 12. | Zahlungszuordnungsnummer | bestehend aus der zweckgebunden Zuordnungsnummer des elektronischen Zahlungsvorganges (Token) und aus dem Namen des Zahlungsdienstleisters der Beherbergungsstätte, der den Token generiert |
+| 13. | Beherbergungsstaette | bestehend aus Namen und Anschrift der Beherbergungsstätte oder Einrichtung, die die Daten speichert |

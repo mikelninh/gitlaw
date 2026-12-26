@@ -3,6 +3,7 @@
 **Abkürzung:** HebStPrV
 **Ausfertigungsdatum:** 2020-01-08
 **Stand:** Zuletzt geändert durch Art. 5 V v. 21.11.2024 I Nr. 360
+**Hinweis:** Änderung durch Art. 5 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; § 43 Abs. 4 tritt gem. § 60 Abs. 1 Satz 2 dieser V am 1.3.2020 in Kraft; Ersetzt V 2124-1-10 v. 3.9.1981 I 923 (HebAPrO)
 
 ---
 
@@ -70,6 +71,8 @@ Im berufspraktischen Teil des Studiums wird die studierende Person durch Praxise
 
 2. zum Kompetenzbereich I.3 „Wochenbett und Stillzeit“.
 
+Die Vermittlung der Kompetenzbereiche II bis VI der Anlage 1 wird soweit möglich in die Praxiseinsätze einbezogen.
+
 (2) Praxiseinsätze in Krankenhäusern nach § 13 Absatz 1 Satz 1 Nummer 1 des Hebammengesetzes dienen außerdem dazu, dass die studierende Person einen Einblick in die folgenden medizinischen Fachgebiete erhält:
 
 1. Neonatologie und
@@ -108,6 +111,8 @@ Im berufspraktischen Teil des Studiums wird die studierende Person durch Praxise
 
 (2) Während der Praxiseinsätze sind insbesondere die in Anlage 3 aufgeführten Tätigkeiten auszuüben.
 
+(3) Stellt die Hochschule bei der zuständigen Behörde einen Antrag auf Erteilung der Genehmigung nach § 13 Absatz 2 Satz 4 des Hebammengesetzes, legt sie in einem Konzept dar, dass das Ziel des jeweiligen Praxiseinsatzes durch den beantragten Umfang der Ersetzung durch praktische Lerneinheiten an der Hochschule oder bei der verantwortlichen Praxiseinrichtung nicht gefährdet wird. Absatz 2 bleibt unberührt.
+
 ### § 9 — Praxisplan
 
 Bei der Erstellung des Praxisplans nach § 16 Absatz 1 des Hebammengesetzes beachtet die verantwortliche Praxiseinrichtung die Vorgaben des modularen Curriculums der Hochschule sowie die §§ 6 bis 8.
@@ -116,13 +121,19 @@ Bei der Erstellung des Praxisplans nach § 16 Absatz 1 des Hebammengesetzes beac
 
 (1) Zur Praxisanleitung befähigt ist eine Person, wenn sie
 
-1. über eine Erlaubnis zum Führen der Berufsbezeichnung a)„Hebamme“ nach § 5 Absatz 1 des Hebammengesetzes oderb)„Hebamme“ oder „Entbindungspfleger“ nach § 1 Absatz 1 des Hebammengesetzes in der bis zum 31. Dezember 2019 geltenden Fassung verfügt, „Hebamme“ nach § 5 Absatz 1 des Hebammengesetzes oder „Hebamme“ oder „Entbindungspfleger“ nach § 1 Absatz 1 des Hebammengesetzes in der bis zum 31. Dezember 2019 geltenden Fassung verfügt,
+1. über eine Erlaubnis zum Führen der Berufsbezeichnung
+
+a) „Hebamme“ nach § 5 Absatz 1 des Hebammengesetzes oder
+
+b) „Hebamme“ oder „Entbindungspfleger“ nach § 1 Absatz 1 des Hebammengesetzes in der bis zum 31. Dezember 2019 geltenden Fassung verfügt,
 
 2. über Berufserfahrung als Hebamme in dem jeweiligen Einsatzbereich von mindestens zwei Jahren verfügt,
 
 3. eine berufspädagogische Zusatzqualifikation im Umfang von mindestens 300 Stunden absolviert hat und
 
-4. kontinuierliche berufspädagogische Fortbildungen im Umfang von mindestens 24 Stunden jährlich absolviert.
+4. kontinuierliche, insbesondere berufspädagogische Fortbildungen im Umfang von mindestens 24 Stunden jährlich absolviert.
+
+Die Länder können den Zeitraum, in dem die berufspädagogischen Fortbildungen nach Satz 1 Nummer 4 zu absolvieren sind, auf bis zu drei Jahre verlängern. Der Stundenumfang ist entsprechend zu erhöhen.
 
 (2) Die in Absatz 1 geregelten Qualifikationsanforderungen sind der zuständigen Behörde nachzuweisen.
 
@@ -176,6 +187,8 @@ In dem Tätigkeitsnachweis nach § 33 Absatz 2 Nummer 3 des Hebammengesetzes dok
 
 5. einer Prüferin oder einem Prüfer, die oder der für die Abnahme des praktischen Prüfungsteils geeignet und Praxisanleiterin oder Praxisanleiter der praktischen Einsatzorte ist.
 
+Kooperiert die Hochschule nach § 75 des Hebammengesetzes mit einer Hebammenschule, so können auch Vertreterinnen oder Vertreter der Hebammenschule Mitglieder des Prüfungsausschusses werden.
+
 (2) Als Prüferin oder Prüfer nach Absatz 1 Satz 1 Nummer 5 kann eine Person nur berufen werden, die mindestens die durch die Prüfung festzustellende oder eine gleichwertige Qualifikation besitzt.
 
 (3) Das Mitglied nach Absatz 1 Satz 1 Nummer 1 wird bei der Durchführung seiner Aufgaben durch die zuständige Behörde unterstützt.
@@ -211,6 +224,16 @@ Die Vorsitzenden des Prüfungsausschusses haben das Recht, an den einzelnen Teil
 (4) Die Vorsitzenden des Prüfungsausschusses bestimmen, in welcher geänderten Form die Prüfungsleistung zu erbringen ist. Die fachlichen Prüfungsanforderungen dürfen durch den Nachteilsausgleich nicht verändert werden.
 
 ### § 20 — Benotung von Leistungen in der staatlichen Prüfung
+
+Die in der staatlichen Prüfung erbrachten Leistungen der studierenden Person werden wie folgt benotet:
+
+|  | Erreichter Wert | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 1 | bis unter 1,50 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 1,50 bis unter 2,50 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 3 | 2,50 bis unter 3,50 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 4 | 3,50 bis einschließlich 4,00 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 5 | über 4,00 | mangelhaft (5) | eine Leistung, die wegen erheblicher Mängel den Anforderungen nicht mehr entspricht |
 
 ## Abschnitt 2: Schriftlicher Teil der staatlichen Prüfung
 
@@ -257,6 +280,8 @@ Die Vorsitzenden des Prüfungsausschusses haben das Recht, an den einzelnen Teil
 2. Kompetenzbereich V und
 
 3. Kompetenzbereich VI.
+
+Im mündlichen Teil der staatlichen Prüfung werden Bezüge zum Kompetenzbereich I der Anlage 1 hergestellt.
 
 (2) Die Prüfungsaufgaben werden auf Vorschlag der Hochschule durch die Vorsitzenden des Prüfungsausschusses bestimmt.
 
@@ -392,6 +417,8 @@ Der mündliche Teil der staatlichen Prüfung ist bestanden, wenn die Prüfungsle
 
 3. einen Prüfungsteil des praktischen Teils der staatlichen Prüfung
 
+nicht bestanden hat, kann sie den betreffenden Bestandteil nach Nummer 1 bis 3 einmal wiederholen.
+
 (2) Die Wiederholung hat die studierende Person bei den Vorsitzenden des Prüfungsausschusses zu beantragen.
 
 (3) Hat die studierende Person einen Prüfungsteil des praktischen Teils der staatlichen Prüfung nicht bestanden, so darf sie zur Wiederholung nur zugelassen werden, wenn sie an einem zusätzlichen Praxiseinsatz teilgenommen hat. In diesem Fall hat die studierende Person dem Antrag auf Zulassung zur Wiederholung einen Nachweis darüber beizufügen, dass sie den zusätzlichen Praxiseinsatz absolviert hat.
@@ -408,9 +435,13 @@ Der mündliche Teil der staatlichen Prüfung ist bestanden, wenn die Prüfungsle
 
 (4) Stellen die Vorsitzenden des Prüfungsausschusses fest, dass kein wichtiger Grund für den Rücktritt vorliegt, so ist der vom Rücktritt betroffene Bestandteil nach Absatz 1 nicht bestanden.
 
+> (+++ § 37: Zur Anwendung vgl. § 38 Satz 1 § 37: Zur Geltung vgl. § 46 Abs. 5 § 37: Zur Geltung vgl. § 51 Abs. 3 +++)
+
 ### § 38 — Versäumnisse
 
 Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nach § 36 Absatz 1 Nummer 1 bis 3, ist § 37 entsprechend anzuwenden. Der Abbruch eines Bestandteils der staatlichen Prüfung nach Beginn der Prüfungshandlung gilt als Versäumnis.
+
+> (+++ § 38: Zur Geltung vgl. § 46 Abs. 5 § 38: Zur Geltung vgl. § 51 Abs. 3 +++)
 
 ### § 39 — Ordnungsverstöße und Täuschungsversuche
 
@@ -420,11 +451,15 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 (3) Bei einem Täuschungsversuch ist eine solche Entscheidung nur innerhalb von drei Jahren nach Abschluss der staatlichen Prüfung zulässig.
 
+> (+++ § 39: Zur Geltung vgl. § 46 Abs. 5 § 39: Zur Geltung vgl. § 51 Abs. 3 +++)
+
 ### § 40 — Niederschrift
 
 (1) Über die staatliche Prüfung ist eine Niederschrift zu erstellen.
 
 (2) Aus der Niederschrift müssen Gegenstand, Ablauf und Ergebnisse der staatlichen Prüfung sowie etwa vorkommende Unregelmäßigkeiten hervorgehen.
+
+> (+++ § 40: Zur Geltung vgl. § 46 Abs. 5 § 40: Zur Geltung vgl. § 51 Abs. 3 +++)
 
 ### § 41 — Aufbewahrung von Prüfungsunterlagen und Einsichtnahme
 
@@ -434,6 +469,8 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 (3) Näheres zur Einsichtnahme in Prüfungsunterlagen und zur Aufbewahrung derselben regelt die Hochschule.
 
+> (+++ § 41: Zur Geltung vgl. § 46 Abs. 5 § 41: Zur Geltung vgl. § 51 Abs. 3 +++)
+
 ## Teil 3: Erlaubnis zum Führen der Berufsbezeichnung
 
 ### § 42 — Erlaubnisurkunde
@@ -442,7 +479,7 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 (2) Im Fall eines Antrags nach § 74 Absatz 2 des Hebammengesetzes verwendet die zuständige Behörde bei der Erteilung der Erlaubnis das Muster der Erlaubnisurkunde nach Anlage 5.
 
-(3) Im Fall des Zugangs zum Hebammenstudium nach § 10 Absatz 1 Nummer 1 Buchstabe b Doppelbuchstabe bb oder cc des Hebammengesetzes verwendet die zuständige Behörde bei der Erteilung der Erlaubnis das Muster der Erlaubnisurkunde nach Anlage 6.
+(3) (weggefallen)
 
 ## Abschnitt 1: Verfahren
 
@@ -460,7 +497,7 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 (1) Personen, die die Erlaubnis zum Führen der Berufsbezeichnung nach § 5 des Hebammengesetzes aufgrund einer außerhalb des Geltungsbereichs des Hebammengesetzes erworbenen Berufsqualifikation beantragen, haben dem Antrag folgende Unterlagen beizufügen:
 
-1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeit in deutscher Sprache,
+1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeit,
 
 2. einen Identitätsnachweis,
 
@@ -468,17 +505,19 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 4. sofern vorhanden, eine Bescheinigung über die erworbene Berufserfahrung oder Nachweise über Kenntnisse und Fähigkeiten, die durch lebenslanges Lernen erworben worden sind,
 
-5. eine Erklärung, dass bisher noch kein Antrag auf Feststellung der Gleichwertigkeit gestellt wurde, und
+5. eine Erklärung, dass bisher noch kein Antrag für eine Erlaubnis zum Führen der Berufsbezeichnung nach § 5 des Hebammengesetzes aufgrund einer außerhalb des Geltungsbereichs des Hebammengesetzes erworbenen Berufsqualifikation gestellt wurde, und
 
 6. sofern vorhanden, einen Nachweis über die Kenntnisse der deutschen Sprache der antragstellenden Person.
 
-(2) Die Unterlagen nach Absatz 1 Satz 1 Nummer 2 bis 4 und Satz 2 sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Von den Unterlagen nach Absatz 1 Satz 1 Nummer 3 und 4 und Satz 2 sind Übersetzungen in deutscher Sprache vorzulegen. Darüber hinaus kann die zuständige Behörde von allen nachgereichten Unterlagen Übersetzungen in deutscher Sprache verlangen. Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+Für den Fall, dass die außerhalb des Geltungsbereichs des Hebammengesetzes erworbene Berufsqualifikation der automatischen Anerkennung unterliegt, sind die in den §§ 46 bis 50 des Hebammengesetzes genannten Nachweise und Bescheinigungen oder solche Nachweise vorzulegen, die geeignet sind, die jeweils genannten Voraussetzungen nach den §§ 46 bis 50 des Hebammengesetzes zu belegen.
 
-(3) Die zuständige Behörde kann abweichend von Absatz 2 eine andere Form für die vorzulegenden Dokumente zulassen. Sie kann auf die Übersetzung der Unterlagen in deutscher Sprache verzichten sowie eine Übersetzung der Unterlagen in englischer Sprache zulassen.
+(2) Die Unterlagen nach Absatz 1 sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Den Unterlagen, die nicht in deutscher oder englischer Sprache ausgestellt wurden, hat die antragstellende Person Übersetzungen in deutscher oder englischer Sprache beizufügen. In begründeten Ausnahmefällen kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Übersetzungen in deutscher Sprache vorzulegen. Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+
+(3) Die zuständige Behörde kann abweichend von Absatz 2 Satz 1 eine andere Form für die vorzulegenden Dokumente zulassen. Die zuständige Behörde kann, abweichend von Absatz 2 Satz 4, die Erstellung von Übersetzungen auch durch andere Übersetzerinnen oder Übersetzer zulassen oder die Übersetzung der Dokumente mittels eines Übersetzungsprogramms selbst vornehmen.
 
 (4) Die zuständige Behörde kann die antragstellende Person auffordern, innerhalb einer angemessenen Frist Informationen zum Inhalt und zur Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Bewertung der Voraussetzungen für die automatische Anerkennung einer Berufsqualifikation nach Teil 4 Abschnitt 2 des Hebammengesetzes oder zur Bewertung der Voraussetzungen nach Teil 4 Abschnitt 3 des Hebammengesetzes erforderlich ist. Soweit die Ausbildung in einem Mitgliedstaat, in einem Vertragsstaat oder in einem gleichgestellten Staat absolviert wurde, kann sich die zuständige Behörde an die zuständige Stelle des Ausbildungsstaats wenden.
 
-(5) Bestehen begründete Zweifel an der Echtheit oder der inhaltlichen Richtigkeit der vorgelegten Unterlagen, kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Abschriften oder weitere geeignete Unterlagen vorzulegen. Bei Unterlagen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat ausgestellt oder anerkannt wurden, kann sich die zuständige Behörde im Fall begründeter Zweifel an der Echtheit der Unterlagen sowohl an die zuständige Stelle des Ausbildungs- oder Anerkennungsstaats wenden als auch die antragstellende Person auffordern, beglaubigte Abschriften vorzulegen. Eine solche Aufforderung hemmt nicht den Fristlauf nach § 43 Absatz 2 bis 4.
+(5) Bestehen begründete Zweifel an der Echtheit, der inhaltlichen Richtigkeit oder der Richtigkeit der Übersetzung der vorgelegten Unterlagen, kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Abschriften oder weitere geeignete Unterlagen vorzulegen. Bei Unterlagen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat ausgestellt oder anerkannt wurden, kann sich die zuständige Behörde im Fall begründeter Zweifel an der Echtheit der Unterlagen sowohl an die zuständige Stelle des Ausbildungs- oder Anerkennungsstaats wenden als auch die antragstellende Person auffordern, beglaubigte Abschriften vorzulegen. Eine solche Aufforderung hemmt nicht den Fristlauf nach § 43 Absatz 2 bis 4.
 
 (6) Die antragstellende Person hat durch geeignete Unterlagen darzulegen, im Inland eine Erwerbstätigkeit ausüben zu wollen. Geeignete Unterlagen sind insbesondere
 
@@ -487,6 +526,8 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 2. ein Geschäftskonzept oder
 
 3. der Vermerk über eine Standortberatung der Zentralen Servicestelle Berufsanerkennung.
+
+Die zuständige Behörde darf nicht zwingend einen Vermerk über eine Standortberatung nach Satz 1 Nummer 3 fordern, wenn durch andere Unterlagen die Erwerbsabsicht dargelegt wurde. Für antragstellende Personen mit Wohnsitz in einem Mitgliedstaat, in einem Vertragsstaat oder in einem gleichgestellten Staat sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
 
 ### § 44 — Bescheide bei Feststellung wesentlicher Unterschiede
 
@@ -550,6 +591,8 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 3. beidem
 
+durchgeführt.
+
 (3) Die durchführenden Hochschulen, Krankenhäuser, Hebammen und Einrichtungen bescheinigen gemeinsam die Teilnahme am Anpassungslehrgang und verwenden dabei das Muster der Anlage 8.
 
 ## Abschnitt 3: Anpassungsmaßnahmen nach § 59 des Hebammengesetzes
@@ -602,7 +645,7 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 
 ### § 52 — Inhalt und Durchführung des Anpassungslehrgangs
 
-(1) Ziel des Anpassungslehrgangs nach § 59 des Hebammengesetzes ist es, festzustellen, dass die teilnehmende Person über die Kompetenzen verfügt, die zur Ausübung des Berufs der Hebamme erforderlich sind. Die zuständige Behörde legt die Dauer, die Formen und die Inhalte des Anpassungslehrgangs so fest, dass das Ziel des Anpassungslehrgangs erreicht werden kann.
+(1) Ziel des Anpassungslehrgangs nach § 59 des Hebammengesetzes ist es, festzustellen, dass die teilnehmende Person über die Kompetenzen verfügt, die zur Ausübung des Berufs der Hebamme erforderlich sind. Die zuständige Behörde legt die Dauer, die Formen und die Inhalte des Anpassungslehrgangs so fest, dass das Ziel des Anpassungslehrgangs erreicht werden kann. Hierbei können insbesondere die Angaben in Mustergutachten der Gutachtenstelle für Gesundheitsberufe berücksichtigt werden.
 
 (2) Der Anpassungslehrgang wird in Form von
 
@@ -611,6 +654,8 @@ Versäumt eine studierende Person einen Bestandteil der staatlichen Prüfung nac
 2. Praxiseinsätzen mit theoretischer Unterweisung in Krankenhäusern, bei freiberuflichen Hebammen, in ambulanten hebammengeleiteten Einrichtungen oder weiteren Einrichtungen nach § 13 des Hebammengesetzes oder
 
 3. beidem
+
+durchgeführt. Anpassungslehrgang und Abschlussgespräch können auch in modularisierter Form auf der Grundlage eines standardisierten und kompetenzorientierten Muster-Lehrplans durchgeführt werden. An der theoretischen Unterweisung sollen praxisanleitende Personen, die die Voraussetzungen nach § 10 erfüllen, in angemessenem Umfang beteiligt werden.
 
 ### § 53 — Abschluss des Anpassungslehrgangs
 
@@ -654,7 +699,7 @@ Beantragt eine Person eine Erlaubnis zur partiellen Berufsausübung nach § 59a 
 
 (1) Personen, die die Erlaubnis zur partiellen Berufsausübung nach § 59a des Hebammengesetzes aufgrund einer außerhalb des Geltungsbereichs des Hebammengesetzes erworbenen Berufsqualifikation beantragen, haben dem Antrag folgende Unterlagen beizufügen:
 
-1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten in deutscher Sprache,
+1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeit,
 
 2. einen Identitätsnachweis,
 
@@ -662,17 +707,17 @@ Beantragt eine Person eine Erlaubnis zur partiellen Berufsausübung nach § 59a 
 
 4. sofern vorhanden, eine Bescheinigung über die erworbene Berufserfahrung oder Nachweise über Kenntnisse und Fähigkeiten, die durch lebenslanges Lernen erworben worden sind,
 
-5. eine Erklärung, dass bisher noch kein Antrag auf Feststellung der Gleichwertigkeit gestellt wurde, und
+5. eine Erklärung, dass bisher noch kein Antrag für eine Erlaubnis zur partiellen Berufsausübung nach § 59a des Hebammengesetzes aufgrund einer außerhalb des Geltungsbereichs des Hebammengesetzes erworbenen Berufsqualifikation gestellt wurde, und
 
 6. einen Nachweis über die Kenntnisse der deutschen Sprache der antragstellenden Person.
 
-(2) Die Unterlagen nach Absatz 1 Nummer 2 bis 4 sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Von den Unterlagen nach Absatz 1 Nummer 3 und 4 sind Übersetzungen in deutscher Sprache vorzulegen. Darüber hinaus kann die zuständige Behörde von allen nachgereichten Unterlagen Übersetzungen in deutscher Sprache verlangen. Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+(2) Die Unterlagen nach Absatz 1 sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Den Unterlagen, die nicht in deutscher oder englischer Sprache ausgestellt wurden, hat die antragstellende Person Übersetzungen in deutscher oder englischer Sprache beizufügen. In begründeten Ausnahmefällen kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Übersetzungen in deutscher Sprache vorzulegen. Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
 
-(3) Die zuständige Behörde kann abweichend von Absatz 2 eine andere Form für die vorzulegenden Dokumente zulassen. Sie kann auf die Übersetzung der Unterlagen in deutscher Sprache verzichten sowie eine Übersetzung der Unterlagen in englischer Sprache zulassen.
+(3) Die zuständige Behörde kann abweichend von Absatz 2 Satz 1 eine andere Form für die vorzulegenden Dokumente zulassen. Die zuständige Behörde kann, abweichend von Absatz 2 Satz 4, die Erstellung von Übersetzungen auch durch andere Übersetzerinnen oder Übersetzer zulassen oder die Übersetzung der Dokumente mittels eines Übersetzungsprogramms selbst vornehmen.
 
 (4) Die zuständige Behörde kann die antragstellende Person auffordern, innerhalb einer angemessenen Frist Informationen zum Inhalt und zur Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Bewertung der Voraussetzungen nach § 59a des Hebammengesetzes erforderlich ist. Soweit die Ausbildung in einem Mitgliedstaat, in einem Vertragsstaat oder in einem gleichgestellten Staat absolviert wurde, kann sich die zuständige Behörde an die zuständige Stelle des Ausbildungsstaats wenden.
 
-(5) Bestehen begründete Zweifel an der Echtheit oder der inhaltlichen Richtigkeit der vorgelegten Unterlagen, kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Abschriften oder weitere geeignete Unterlagen vorzulegen. Bei Unterlagen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat ausgestellt oder anerkannt wurden, kann sich die zuständige Behörde im Fall begründeter Zweifel an der Echtheit der Unterlagen sowohl an die zuständige Stelle des Ausbildungs- oder Anerkennungsstaats wenden als auch die antragstellende Person auffordern, beglaubigte Abschriften vorzulegen. Eine solche Aufforderung hemmt nicht den Fristlauf nach § 56c.
+(5) Bestehen begründete Zweifel an der Echtheit, der inhaltlichen Richtigkeit oder der Richtigkeit der Übersetzung der vorgelegten Unterlagen, kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Abschriften oder weitere geeignete Unterlagen vorzulegen. Bei Unterlagen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat ausgestellt oder anerkannt wurden, kann sich die zuständige Behörde im Fall begründeter Zweifel an der Echtheit der Unterlagen sowohl an die zuständige Stelle des Ausbildungs- oder Anerkennungsstaats wenden als auch die antragstellende Person auffordern, beglaubigte Abschriften vorzulegen. Eine solche Aufforderung hemmt nicht den Fristlauf nach § 56c.
 
 (6) Die antragstellende Person hat durch geeignete Unterlagen darzulegen, im Inland eine Erwerbstätigkeit ausüben zu wollen. Geeignete Unterlagen sind insbesondere
 
@@ -681,6 +726,8 @@ Beantragt eine Person eine Erlaubnis zur partiellen Berufsausübung nach § 59a 
 2. ein Geschäftskonzept oder
 
 3. der Vermerk über eine Standortberatung der Zentralen Servicestelle Berufsanerkennung.
+
+Die zuständige Behörde darf nicht zwingend einen Vermerk über eine Standortberatung nach Satz 1 Nummer 3 fordern, wenn durch andere Unterlagen die Erwerbsabsicht dargelegt wurde. Für antragstellende Personen mit Wohnsitz in einem Mitgliedstaat, in einem Vertragsstaat oder in einem gleichgestellten Staat sowie für Staatsangehörige dieser Staaten ist diese Darlegung entbehrlich, sofern keine besonderen Gründe gegen eine entsprechende Absicht sprechen.
 
 (7) Die §§ 54 bis 56 gelten entsprechend.
 
@@ -698,7 +745,7 @@ Bei der Ausstellung der Erlaubnis zur partiellen Berufsausübung nach § 59a des
 
 (1) Personen, die eine Genehmigung nach § 62a Absatz 1 des Hebammengesetzes aufgrund einer außerhalb des Geltungsbereichs des Hebammengesetzes erworbenen Berufsqualifikation beantragen, haben dem Antrag folgende Unterlagen beizufügen:
 
-1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten in deutscher Sprache,
+1. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeit,
 
 2. einen Nachweis ihrer Identität sowie ihrer Staatsangehörigkeit,
 
@@ -708,15 +755,15 @@ Bei der Ausstellung der Erlaubnis zur partiellen Berufsausübung nach § 59a des
 
 5. sofern vorhanden, eine Bescheinigung über die erworbene Berufserfahrung oder Nachweise über Kenntnisse und Fähigkeiten, die durch lebenslanges Lernen erworben worden sind,
 
-6. eine Erklärung, dass bisher noch kein Antrag auf Feststellung der Gleichwertigkeit gestellt wurde, und
+6. eine Erklärung, dass bisher noch kein Antrag für eine Genehmigung zur Dienstleistungserbringung im Rahmen der partiellen Berufsausübung nach § 62a Absatz 1 des Hebammengesetzes aufgrund einer außerhalb des Geltungsbereichs des Hebammengesetzes erworbenen Berufsqualifikation gestellt wurde, und
 
 7. einen Nachweis über die Kenntnisse der deutschen Sprache der antragstellenden Person.
 
 (2) Im Fall von § 62a Absatz 1 Satz 2 Nummer 2 Buchstabe b des Hebammengesetzes hat die antragstellende Person zusätzlich einen Nachweis in beliebiger Form darüber vorzulegen, dass dieser Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder mehreren Mitgliedstaaten, in einem oder mehreren Vertragsstaaten oder in einem oder mehreren gleichgestellten Staaten rechtmäßig ausgeübt worden ist.
 
-(3) Die Unterlagen nach Absatz 1 Nummer 2 bis 5 sowie Absatz 2 sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Von den Unterlagen nach Absatz 1 Nummer 3 bis 5 sowie Absatz 2 sind Übersetzungen in deutscher Sprache vorzulegen. Darüber hinaus kann die zuständige Behörde von allen nachgereichten Unterlagen Übersetzungen in deutscher Sprache verlangen. Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+(3) Die Unterlagen nach Absatz 1 und Absatz 2 sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Den Unterlagen, die nicht in deutscher oder englischer Sprache ausgestellt wurden, hat die antragstellende Person Übersetzungen in deutscher oder englischer Sprache beizufügen. In begründeten Ausnahmefällen kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Übersetzungen in deutscher Sprache vorzulegen. Die Übersetzungen sind von einer öffentlich bestellten oder beeidigten Übersetzerin oder einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
 
-(4) Die zuständige Behörde kann abweichend von Absatz 3 eine andere Form für die vorzulegenden Dokumente zulassen. Sie kann auf die Übersetzung der Unterlagen in deutscher Sprache verzichten sowie eine Übersetzung der Unterlagen in englischer Sprache zulassen.
+(4) Die zuständige Behörde kann abweichend von Absatz 3 Satz 1 eine andere Form für die vorzulegenden Dokumente zulassen. Die zuständige Behörde kann, abweichend von Absatz 3 Satz 4, die Erstellung von Übersetzungen auch durch andere Übersetzerinnen oder Übersetzer zulassen oder die Übersetzung der Dokumente mittels eines Übersetzungsprogramms selbst vornehmen.
 
 (5) Die §§ 54 bis 56 sowie 56b Absatz 4 und 5 Satz 1 und 2 gelten entsprechend.
 
@@ -738,7 +785,7 @@ Bei der Ausstellung der Erlaubnis zur partiellen Berufsausübung nach § 59a des
 
 (7) Für den mündlichen Teil der Kenntnisprüfung nach § 16b Absatz 4 und den praktischen Teil der Kenntnisprüfung nach § 16b Absatz 5 der Ausbildungs- und Prüfungsverordnung für Hebammen und Entbindungspfleger in der bis zum 31. Dezember 2019 geltenden Fassung gilt, dass die oder der Vorsitzende des Prüfungsausschusses während einer Prüfung, die nach dem 30. September 2023 durchgeführt wird, anwesend sein muss; ihr oder ihm steht ein Fragerecht zu. Für den praktischen Teil der Kenntnisprüfung nach § 16b Absatz 5 gilt in diesen Fällen auch § 16a Absatz 3 Satz 11 der Ausbildungs- und Prüfungsverordnung für Hebammen und Entbindungspfleger in der bis zum 31. Dezember 2019 geltenden Fassung entsprechend.
 
-(8) Im Fall eines Antrags nach § 77 Absatz 1 Satz 2 des Hebammengesetzes verwendet die zuständige Behörde bei der Erteilung der Erlaubnis das Muster der Erlaubnisurkunde nach Anlage 6a, wenn die antragstellende Person nicht über eine mindestens zwölfjährige allgemeine Schulbildung verfügt.
+(8) Im Fall eines Antrags nach § 77 Absatz 1 Satz 2 des Hebammengesetzes verwendet die zuständige Behörde bei der Erteilung der Erlaubnis das Muster der Erlaubnisurkunde nach Anlage 6, wenn die antragstellende Person nicht über eine mindestens zwölfjährige allgemeine Schulbildung verfügt.
 
 ### § 58 — Übergangsvorschriften zur Ausbildung in Form von Modellvorhaben
 
@@ -749,6 +796,10 @@ Bei der Ausstellung der Erlaubnis zur partiellen Berufsausübung nach § 59a des
 (3) Im mündlichen Teil der Prüfung wird, wenn die Prüfung nach dem 30. September 2023 durchgeführt wird, die Prüfung von drei Fachprüferinnen oder Fachprüfern abgenommen und nach § 20 benotet. Die oder der Vorsitzende des Prüfungsausschusses ist berechtigt, am mündlichen Teil der Prüfung teilzunehmen; ihr oder ihm steht kein Fragerecht zu. Aus den Noten der Fachprüferinnen oder Fachprüfer bildet die oder der Vorsitzende des Prüfungsausschusses die Note für das einzelne Fach als das arithmetische Mittel der Noten der einzelnen Fachprüferinnen oder Fachprüfer. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 20 zuzuordnen.
 
 (4) Der praktische Teil der Prüfung wird, wenn die Prüfung nach dem 30. September 2023 durchgeführt wird, von zwei Fachprüferinnen oder Fachprüfern abgenommen und nach § 20 benotet. Die oder der Vorsitzende des Prüfungsausschusses ist berechtigt, am praktischen Teil der Prüfung teilzunehmen; ihr oder ihm steht kein Fragerecht zu. Aus den Noten der Fachprüferinnen oder Fachprüfer bildet die oder der Vorsitzende des Prüfungsausschusses die Prüfungsnote für den praktischen Teil der Prüfung als das arithmetische Mittel der Noten der einzelnen Fachprüferinnen oder Fachprüfer. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 20 zuzuordnen.
+
+### § 58a — Übergangsvorschrift für Anträge auf Anerkennung ausländischer Berufsqualifikationen
+
+Für Anträge auf Anerkennung einer außerhalb des Geltungsbereichs dieser Verordnung erworbenen Berufsqualifikation, die bis zum Ablauf des 31. Oktober 2026 gestellt worden sind, gelten die §§ 43a, 56b und 56e in der bis zum 31. Oktober 2026 geltenden Fassung weiter.
 
 ### § 59 — Ausnahmeregelung zur Praxisanleitung
 
@@ -766,25 +817,166 @@ Bei der Ausstellung der Erlaubnis zur partiellen Berufsausübung nach § 59a des
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 1, § 3 Absatz 1, § 6 Absatz 1, § 7 Absatz 1 und 2,
+### Anlage 1 — (zu § 1, § 3 Absatz 1, § 6 Absatz 1, § 7 Absatz 1 und 2, § 13 Absatz 1, § 21 Absatz 1, § 24 Absatz 1, § 28 Absatz 1 und 2, § 45 Absatz 3, § 48 Absatz 2, § 49 Absatz 1 und § 50 Absatz 2) Kompetenzen für die staatliche Prüfung zur Hebamme
 
-I. Selbstständige und evidenzbasierte Förderung und Leitung physiologischer Prozesse während Schwangerschaft, Geburt, Wochenbett und Stillzeit. Erkennen von Risiken und Regelwidrigkeiten bei der Frau und dem Kind sowie Gewährleistung einer kontinuierlichen Hebammenversorgung unter Hinzuziehung der erforderlichen ärztlichen Fachexpertise.1.SchwangerschaftDie Absolventinnen und Absolventen a)verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Schwangerschaft,b)stellen eine Schwangerschaft fest und überwachen und beurteilen die mütterliche und kindliche Gesundheit sowie die Entwicklung des ungeborenen Kindes durch erforderliche klinische Untersuchungen und Assessmentinstrumente,c)klären über die Untersuchungen auf, die für eine möglichst frühzeitige Feststellung von Risikoschwangerschaften oder von Regelwidrigkeiten und Komplikationen in der Schwangerschaft geeignet sind; verfügen über Kenntnisse über die Implikationen vorgeburtlicher genetischer Untersuchungen und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin; die Vorschriften des Gendiagnostikgesetzes bleiben unberührt,d)beraten die Frau hinsichtlich der physiologischen Veränderungen in der Schwangerschaft und hinsichtlich eines gesunden Lebensstils einschließlich ausgewogener Ernährung zur Förderung der mütterlichen und kindlichen Gesundheit und lindern Schwangerschaftsbeschwerden durch geeignete Maßnahmen,e)beurteilen die Ressourcen und Belastungen der schwangeren Frau und ihrer Familie und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin,f)verfügen über Kenntnisse des physiologischen Verlaufs der Geburt und des Wochenbetts sowie über Kenntnisse der Prozesse der Familiengründung und bereiten die schwangere Frau und ihre Familie ihrer individuellen Lebenssituation entsprechend auf die Geburt, das Wochenbett und die Elternschaft vor,g)beraten die Frau bei der Wahl des geeigneten Geburtsorts und erstellen mit ihr bei Bedarf einen individuellen Geburtsplan undh)erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung.2.GeburtDie Absolventinnen und Absolventen a)verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Geburt,b)leiten physiologisch verlaufende Geburten bei Schädellage, führen bedarfsabhängig einen Scheidendammschnitt aus und vernähen die Wunde oder unkomplizierte Geburtsverletzungen, untersuchen und überwachen nach der Geburt die Frau und das Neugeborene und fördern die Eltern-Kind-Bindung sowie die Aufnahme des Stillens,c)betreuen die Frau während der Geburt und überwachen das ungeborene Kind sowie den Geburtsverlauf mit Hilfe geeigneter klinischer und technischer Mittel,d)erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung,e)erklären der Frau und ihrer Begleitperson bei Bedarf die Notwendigkeit einer ärztlichen Behandlung,f)übergeben die Frau, das Neugeborene oder beide bei Bedarf fachgerecht in die ärztliche Weiterbehandlung und leisten Hilfe bei ärztlichen Maßnahmen unter Fortsetzung der Hebammenhilfe,g)führen im Dringlichkeitsfall eine Steißgeburt durch,h)leiten im Notfall und bei Abwesenheit einer Ärztin oder eines Arztes die medizinisch erforderlichen Maßnahmen ein und führen insbesondere eine manuelle Ablösung der Plazenta, an die sich gegebenenfalls eine manuelle Nachuntersuchung der Gebärmutter anschließt, durch,i)führen im Notfall die Wiederbelebungsmaßnahmen bei der Frau, beim Neugeborenen oder bei beiden durch,j)führen ärztlich angeordnete Maßnahmen eigenständig durch, insbesondere Maßnahmen der Erstversorgung bei der Frau und dem Neugeborenen nach geburtshilflichen Eingriffen und Operationen, undk)betreuen und begleiten die Frau und ihre Familie bei Totgeburten und Fehlgeburten sowie bei Abbrüchen von Schwangerschaften nach der zwölften Schwangerschaftswoche.3.Wochenbett und StillzeitDie Absolventinnen und Absolventen a)verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung des physiologischen Wochenbetts,b)untersuchen und versorgen die Frau und das Neugeborene und beurteilen die Gesundheit der Frau, des Neugeborenen und des Säuglings sowie die Bedürfnisse und die Lebenssituation der Familie,c)erklären der Frau und dem anderen Elternteil die postpartalen Adaptationsprozesse, fördern das Stillen, leiten die Frau zum Stillen des Neugeborenen und Säuglings an und leisten Hilfestellung bei Stillproblemen,d)beraten die Frau und den anderen Elternteil zur Ernährung, Pflege und Hygiene des Neugeborenen und des Säuglings, leiten sie zur selbstständigen Versorgung des Neugeborenen und Säuglings an und beraten sie bezüglich der Inanspruchnahme von Untersuchungen und Impfungen,e)erklären der Frau und dem anderen Elternteil die Bedürfnisse eines Neugeborenen und Säuglings und die entsprechenden Anzeichen dafür und leiten die Frau und den anderen Elternteil zu einer altersgerechten Interaktion mit dem Neugeborenen und Säugling an,f)beraten die Frau zur Förderung der Rückbildungsprozesse und eines gesunden Lebensstils,g)beraten die Frau zu Fragen der Familienplanung und klären sie angemessen auf,h)erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung,i)erkennen belastende Lebenssituationen und psychosoziale Problemlagen bei der Frau und ihrer Familie und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin undj)erkennen die besondere Bedarfslage von intergeschlechtlichen Neugeborenen und Säuglingen oder von Neugeborenen und Säuglingen mit Behinderung und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin. Schwangerschaft Die Absolventinnen und Absolventen a)verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Schwangerschaft,b)stellen eine Schwangerschaft fest und überwachen und beurteilen die mütterliche und kindliche Gesundheit sowie die Entwicklung des ungeborenen Kindes durch erforderliche klinische Untersuchungen und Assessmentinstrumente,c)klären über die Untersuchungen auf, die für eine möglichst frühzeitige Feststellung von Risikoschwangerschaften oder von Regelwidrigkeiten und Komplikationen in der Schwangerschaft geeignet sind; verfügen über Kenntnisse über die Implikationen vorgeburtlicher genetischer Untersuchungen und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin; die Vorschriften des Gendiagnostikgesetzes bleiben unberührt,d)beraten die Frau hinsichtlich der physiologischen Veränderungen in der Schwangerschaft und hinsichtlich eines gesunden Lebensstils einschließlich ausgewogener Ernährung zur Förderung der mütterlichen und kindlichen Gesundheit und lindern Schwangerschaftsbeschwerden durch geeignete Maßnahmen,e)beurteilen die Ressourcen und Belastungen der schwangeren Frau und ihrer Familie und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin,f)verfügen über Kenntnisse des physiologischen Verlaufs der Geburt und des Wochenbetts sowie über Kenntnisse der Prozesse der Familiengründung und bereiten die schwangere Frau und ihre Familie ihrer individuellen Lebenssituation entsprechend auf die Geburt, das Wochenbett und die Elternschaft vor,g)beraten die Frau bei der Wahl des geeigneten Geburtsorts und erstellen mit ihr bei Bedarf einen individuellen Geburtsplan undh)erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung. verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Schwangerschaft, stellen eine Schwangerschaft fest und überwachen und beurteilen die mütterliche und kindliche Gesundheit sowie die Entwicklung des ungeborenen Kindes durch erforderliche klinische Untersuchungen und Assessmentinstrumente, klären über die Untersuchungen auf, die für eine möglichst frühzeitige Feststellung von Risikoschwangerschaften oder von Regelwidrigkeiten und Komplikationen in der Schwangerschaft geeignet sind; verfügen über Kenntnisse über die Implikationen vorgeburtlicher genetischer Untersuchungen und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin; die Vorschriften des Gendiagnostikgesetzes bleiben unberührt, beraten die Frau hinsichtlich der physiologischen Veränderungen in der Schwangerschaft und hinsichtlich eines gesunden Lebensstils einschließlich ausgewogener Ernährung zur Förderung der mütterlichen und kindlichen Gesundheit und lindern Schwangerschaftsbeschwerden durch geeignete Maßnahmen, beurteilen die Ressourcen und Belastungen der schwangeren Frau und ihrer Familie und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin, verfügen über Kenntnisse des physiologischen Verlaufs der Geburt und des Wochenbetts sowie über Kenntnisse der Prozesse der Familiengründung und bereiten die schwangere Frau und ihre Familie ihrer individuellen Lebenssituation entsprechend auf die Geburt, das Wochenbett und die Elternschaft vor, beraten die Frau bei der Wahl des geeigneten Geburtsorts und erstellen mit ihr bei Bedarf einen individuellen Geburtsplan und erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung. Geburt Die Absolventinnen und Absolventen a)verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Geburt,b)leiten physiologisch verlaufende Geburten bei Schädellage, führen bedarfsabhängig einen Scheidendammschnitt aus und vernähen die Wunde oder unkomplizierte Geburtsverletzungen, untersuchen und überwachen nach der Geburt die Frau und das Neugeborene und fördern die Eltern-Kind-Bindung sowie die Aufnahme des Stillens,c)betreuen die Frau während der Geburt und überwachen das ungeborene Kind sowie den Geburtsverlauf mit Hilfe geeigneter klinischer und technischer Mittel,d)erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung,e)erklären der Frau und ihrer Begleitperson bei Bedarf die Notwendigkeit einer ärztlichen Behandlung,f)übergeben die Frau, das Neugeborene oder beide bei Bedarf fachgerecht in die ärztliche Weiterbehandlung und leisten Hilfe bei ärztlichen Maßnahmen unter Fortsetzung der Hebammenhilfe,g)führen im Dringlichkeitsfall eine Steißgeburt durch,h)leiten im Notfall und bei Abwesenheit einer Ärztin oder eines Arztes die medizinisch erforderlichen Maßnahmen ein und führen insbesondere eine manuelle Ablösung der Plazenta, an die sich gegebenenfalls eine manuelle Nachuntersuchung der Gebärmutter anschließt, durch,i)führen im Notfall die Wiederbelebungsmaßnahmen bei der Frau, beim Neugeborenen oder bei beiden durch,j)führen ärztlich angeordnete Maßnahmen eigenständig durch, insbesondere Maßnahmen der Erstversorgung bei der Frau und dem Neugeborenen nach geburtshilflichen Eingriffen und Operationen, undk)betreuen und begleiten die Frau und ihre Familie bei Totgeburten und Fehlgeburten sowie bei Abbrüchen von Schwangerschaften nach der zwölften Schwangerschaftswoche. verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Geburt, leiten physiologisch verlaufende Geburten bei Schädellage, führen bedarfsabhängig einen Scheidendammschnitt aus und vernähen die Wunde oder unkomplizierte Geburtsverletzungen, untersuchen und überwachen nach der Geburt die Frau und das Neugeborene und fördern die Eltern-Kind-Bindung sowie die Aufnahme des Stillens, betreuen die Frau während der Geburt und überwachen das ungeborene Kind sowie den Geburtsverlauf mit Hilfe geeigneter klinischer und technischer Mittel, erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung, erklären der Frau und ihrer Begleitperson bei Bedarf die Notwendigkeit einer ärztlichen Behandlung, übergeben die Frau, das Neugeborene oder beide bei Bedarf fachgerecht in die ärztliche Weiterbehandlung und leisten Hilfe bei ärztlichen Maßnahmen unter Fortsetzung der Hebammenhilfe, führen im Dringlichkeitsfall eine Steißgeburt durch, leiten im Notfall und bei Abwesenheit einer Ärztin oder eines Arztes die medizinisch erforderlichen Maßnahmen ein und führen insbesondere eine manuelle Ablösung der Plazenta, an die sich gegebenenfalls eine manuelle Nachuntersuchung der Gebärmutter anschließt, durch, führen im Notfall die Wiederbelebungsmaßnahmen bei der Frau, beim Neugeborenen oder bei beiden durch, führen ärztlich angeordnete Maßnahmen eigenständig durch, insbesondere Maßnahmen der Erstversorgung bei der Frau und dem Neugeborenen nach geburtshilflichen Eingriffen und Operationen, und betreuen und begleiten die Frau und ihre Familie bei Totgeburten und Fehlgeburten sowie bei Abbrüchen von Schwangerschaften nach der zwölften Schwangerschaftswoche. Wochenbett und Stillzeit Die Absolventinnen und Absolventen a)verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung des physiologischen Wochenbetts,b)untersuchen und versorgen die Frau und das Neugeborene und beurteilen die Gesundheit der Frau, des Neugeborenen und des Säuglings sowie die Bedürfnisse und die Lebenssituation der Familie,c)erklären der Frau und dem anderen Elternteil die postpartalen Adaptationsprozesse, fördern das Stillen, leiten die Frau zum Stillen des Neugeborenen und Säuglings an und leisten Hilfestellung bei Stillproblemen,d)beraten die Frau und den anderen Elternteil zur Ernährung, Pflege und Hygiene des Neugeborenen und des Säuglings, leiten sie zur selbstständigen Versorgung des Neugeborenen und Säuglings an und beraten sie bezüglich der Inanspruchnahme von Untersuchungen und Impfungen,e)erklären der Frau und dem anderen Elternteil die Bedürfnisse eines Neugeborenen und Säuglings und die entsprechenden Anzeichen dafür und leiten die Frau und den anderen Elternteil zu einer altersgerechten Interaktion mit dem Neugeborenen und Säugling an,f)beraten die Frau zur Förderung der Rückbildungsprozesse und eines gesunden Lebensstils,g)beraten die Frau zu Fragen der Familienplanung und klären sie angemessen auf,h)erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung,i)erkennen belastende Lebenssituationen und psychosoziale Problemlagen bei der Frau und ihrer Familie und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin undj)erkennen die besondere Bedarfslage von intergeschlechtlichen Neugeborenen und Säuglingen oder von Neugeborenen und Säuglingen mit Behinderung und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin. verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung des physiologischen Wochenbetts, untersuchen und versorgen die Frau und das Neugeborene und beurteilen die Gesundheit der Frau, des Neugeborenen und des Säuglings sowie die Bedürfnisse und die Lebenssituation der Familie, erklären der Frau und dem anderen Elternteil die postpartalen Adaptationsprozesse, fördern das Stillen, leiten die Frau zum Stillen des Neugeborenen und Säuglings an und leisten Hilfestellung bei Stillproblemen, beraten die Frau und den anderen Elternteil zur Ernährung, Pflege und Hygiene des Neugeborenen und des Säuglings, leiten sie zur selbstständigen Versorgung des Neugeborenen und Säuglings an und beraten sie bezüglich der Inanspruchnahme von Untersuchungen und Impfungen, erklären der Frau und dem anderen Elternteil die Bedürfnisse eines Neugeborenen und Säuglings und die entsprechenden Anzeichen dafür und leiten die Frau und den anderen Elternteil zu einer altersgerechten Interaktion mit dem Neugeborenen und Säugling an, beraten die Frau zur Förderung der Rückbildungsprozesse und eines gesunden Lebensstils, beraten die Frau zu Fragen der Familienplanung und klären sie angemessen auf, erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung, erkennen belastende Lebenssituationen und psychosoziale Problemlagen bei der Frau und ihrer Familie und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin und erkennen die besondere Bedarfslage von intergeschlechtlichen Neugeborenen und Säuglingen oder von Neugeborenen und Säuglingen mit Behinderung und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin.
+(Fundstelle: BGBl. I 2020, 51 - 53)
 
-II. Wissenschaftsbasierte Planung, Organisation, Durchführung, Steuerung und Evaluation auch von hochkomplexen Betreuungsprozessen unter Berücksichtigung von Wirtschaftlichkeit, Effektivität, Qualität, Gesundheitsförderung und Prävention während Schwangerschaft, Geburt, Wochenbett und Stillzeit Die Absolventinnen und Absolventen 1.erschließen und bewerten gesicherte Forschungsergebnisse entsprechend dem allgemein anerkannten Stand hebammenwissenschaftlicher, medizinischer und weiterer bezugswissenschaftlicher Erkenntnisse und integrieren diese Erkenntnisse in ihr Handeln,2.nutzen digitale Fertigkeiten, forschungsgestützte Problemlösungen und neue Technologien für die Gestaltung einer wirtschaftlichen, effektiven und qualitativ hochwertigen Hebammentätigkeit,3.führen selbstständig die Planung, Organisation, Implementierung, Steuerung und Evaluation von Betreuungsprozessen bei Frauen (und ihren Familien) während Schwangerschaft, Geburt, Wochenbett und Stillzeit bei physiologischem Verlauf durch und berücksichtigen kontinuierlich die Bedürfnisse der Frau und des Kindes sowie die Gesundheitsförderung und Prävention,4.kooperieren mit Ärztinnen und Ärzten und anderen Berufsgruppen bei der Planung, Organisation, Durchführung, Steuerung und Evaluation von Betreuungsprozessen bei Frauen und ihren Familien mit pathologischem Verlauf während Schwangerschaft, Geburt, Wochenbett und Stillzeit und5.analysieren, evaluieren und reflektieren Effektivität und Qualität ihres beruflichen Handelns während Schwangerschaft, Geburt, Wochenbett und Stillzeit auf der Grundlage hebammen- und bezugswissenschaftlicher Methoden, Theorien und Forschungsergebnisse. erschließen und bewerten gesicherte Forschungsergebnisse entsprechend dem allgemein anerkannten Stand hebammenwissenschaftlicher, medizinischer und weiterer bezugswissenschaftlicher Erkenntnisse und integrieren diese Erkenntnisse in ihr Handeln, nutzen digitale Fertigkeiten, forschungsgestützte Problemlösungen und neue Technologien für die Gestaltung einer wirtschaftlichen, effektiven und qualitativ hochwertigen Hebammentätigkeit, führen selbstständig die Planung, Organisation, Implementierung, Steuerung und Evaluation von Betreuungsprozessen bei Frauen (und ihren Familien) während Schwangerschaft, Geburt, Wochenbett und Stillzeit bei physiologischem Verlauf durch und berücksichtigen kontinuierlich die Bedürfnisse der Frau und des Kindes sowie die Gesundheitsförderung und Prävention, kooperieren mit Ärztinnen und Ärzten und anderen Berufsgruppen bei der Planung, Organisation, Durchführung, Steuerung und Evaluation von Betreuungsprozessen bei Frauen und ihren Familien mit pathologischem Verlauf während Schwangerschaft, Geburt, Wochenbett und Stillzeit und analysieren, evaluieren und reflektieren Effektivität und Qualität ihres beruflichen Handelns während Schwangerschaft, Geburt, Wochenbett und Stillzeit auf der Grundlage hebammen- und bezugswissenschaftlicher Methoden, Theorien und Forschungsergebnisse.
+I. Selbstständige und evidenzbasierte Förderung und Leitung physiologischer Prozesse während Schwangerschaft, Geburt, Wochenbett und Stillzeit. Erkennen von Risiken und Regelwidrigkeiten bei der Frau und dem Kind sowie Gewährleistung einer kontinuierlichen Hebammenversorgung unter Hinzuziehung der erforderlichen ärztlichen Fachexpertise.
 
-III. Förderung der Selbstständigkeit der Frauen und Wahrung ihres Rechts auf Selbstbestimmung während Schwangerschaft, Geburt, Wochenbett und Stillzeit unter Einbezug ihrer Lebenssituation, ihrer biographischen Erfahrungen sowie von Diversitätsaspekten unter Beachtung der rechtlichen Handlungspflichten Die Absolventinnen und Absolventen 1.berücksichtigen und unterstützen die Autonomie und Selbstbestimmung der Frauen unter Einbezug ihrer Rechte, ihrer konkreten Lebenssituation, der ethnischen Herkunft, dem sozialen, biographischen, kulturellen und religiösen Hintergrund, der sexuellen Orientierung und Transsexualität, Intergeschlechtlichkeit sowie der Lebensphase der Frauen und ihrer Familien,2.berücksichtigen die besonderen Belange von Frauen mit Behinderungen und chronischen Erkrankungen sowie von Frauen mit Erfahrungen von Gewalt, insbesondere von sexualisierter Gewalt sowie der weiblichen Genitalverstümmelung,3.beraten Frauen und ihre Familien zu Hilfsangeboten im Fall von Gewalt, insbesondere häusliche Gewalt, wirken bei einem Risiko im Hinblick auf Vernachlässigung, Misshandlung oder sexuellen Missbrauch des Säuglings auf die Inanspruchnahme von präventiven Unterstützungsangeboten hin und4.leiten bei Verdacht auf Kindeswohlgefährdung die erforderlichen Schritte ein. berücksichtigen und unterstützen die Autonomie und Selbstbestimmung der Frauen unter Einbezug ihrer Rechte, ihrer konkreten Lebenssituation, der ethnischen Herkunft, dem sozialen, biographischen, kulturellen und religiösen Hintergrund, der sexuellen Orientierung und Transsexualität, Intergeschlechtlichkeit sowie der Lebensphase der Frauen und ihrer Familien, berücksichtigen die besonderen Belange von Frauen mit Behinderungen und chronischen Erkrankungen sowie von Frauen mit Erfahrungen von Gewalt, insbesondere von sexualisierter Gewalt sowie der weiblichen Genitalverstümmelung, beraten Frauen und ihre Familien zu Hilfsangeboten im Fall von Gewalt, insbesondere häusliche Gewalt, wirken bei einem Risiko im Hinblick auf Vernachlässigung, Misshandlung oder sexuellen Missbrauch des Säuglings auf die Inanspruchnahme von präventiven Unterstützungsangeboten hin und leiten bei Verdacht auf Kindeswohlgefährdung die erforderlichen Schritte ein.
+1. Schwangerschaft
 
-IV. Personen- und situationsorientierte Kommunikation während des Betreuungsprozesses Die Absolventinnen und Absolventen 1.tragen durch personen- und situationsorientierte Kommunikation mit Frauen, Kindern und Bezugspersonen zur Qualität des Betreuungsprozesses bei,2.tragen durch ihre Kommunikation zur Qualität der interprofessionellen Versorgung des geburtshilflichen Teams und in sektorenübergreifenden Netzwerken bei,3.gestalten und evaluieren theoriegeleitet Beratungskonzepte sowie Kommunikations- und Beratungsprozesse und4.tragen durch zeitnahe, fachgerechte und prozessorientierte Dokumentation von Maßnahmen während Schwangerschaft, Geburt, Wochenbett und Stillzeit zur Qualität der Informationsübermittlung und zur Patientensicherheit bei. tragen durch personen- und situationsorientierte Kommunikation mit Frauen, Kindern und Bezugspersonen zur Qualität des Betreuungsprozesses bei, tragen durch ihre Kommunikation zur Qualität der interprofessionellen Versorgung des geburtshilflichen Teams und in sektorenübergreifenden Netzwerken bei, gestalten und evaluieren theoriegeleitet Beratungskonzepte sowie Kommunikations- und Beratungsprozesse und tragen durch zeitnahe, fachgerechte und prozessorientierte Dokumentation von Maßnahmen während Schwangerschaft, Geburt, Wochenbett und Stillzeit zur Qualität der Informationsübermittlung und zur Patientensicherheit bei.
+Die Absolventinnen und Absolventen
 
-V. Verantwortliche Gestaltung des intra- und interprofessionellen Handelns in unterschiedlichen systemischen Kontexten, Weiterentwicklung der hebammenspezifischen Versorgung von Frauen und ihren Familien sowie Mitwirkung an der Entwicklung von Qualitäts- und Risikomanagementkonzepten, Leitlinien und Expertenstandards Die Absolventinnen und Absolventen 1.analysieren und reflektieren die hebammenrelevanten Versorgungsstrukturen, die Steuerung von Versorgungsprozessen und die intra- und interprofessionelle Zusammenarbeit,2.entwickeln bei der Zusammenarbeit individuelle, multidisziplinäre und berufsübergreifende Lösungen vor allem für regelwidrige Schwangerschafts-, Geburts- und Wochenbettverläufe und setzen diese Lösungen teamorientiert um,3.wirken mit an der interdisziplinären Weiterentwicklung und Implementierung von wissenschaftsbasierten, evidenzbasierten und innovativen Versorgungskonzepten während Schwangerschaft, Geburt, Wochenbett und Stillzeit und4.wirken mit an der intra- und interdisziplinären Entwicklung, Implementierung und Evaluation von Qualitätsmanagementkonzepten, Risikomanagementkonzepten, Leitlinien und Expertenstandards. analysieren und reflektieren die hebammenrelevanten Versorgungsstrukturen, die Steuerung von Versorgungsprozessen und die intra- und interprofessionelle Zusammenarbeit, entwickeln bei der Zusammenarbeit individuelle, multidisziplinäre und berufsübergreifende Lösungen vor allem für regelwidrige Schwangerschafts-, Geburts- und Wochenbettverläufe und setzen diese Lösungen teamorientiert um, wirken mit an der interdisziplinären Weiterentwicklung und Implementierung von wissenschaftsbasierten, evidenzbasierten und innovativen Versorgungskonzepten während Schwangerschaft, Geburt, Wochenbett und Stillzeit und wirken mit an der intra- und interdisziplinären Entwicklung, Implementierung und Evaluation von Qualitätsmanagementkonzepten, Risikomanagementkonzepten, Leitlinien und Expertenstandards.
+a) verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Schwangerschaft,
 
-VI. Reflexion und Begründung des eigenen Handelns unter Berücksichtigung der rechtlichen, ökonomischen und gesellschaftlichen Rahmenbedingungen und berufsethischen Werthaltungen und Einstellungen sowie Beteiligung an der Berufsentwicklung Die Absolventinnen und Absolventen 1.analysieren wissenschaftlich begründet rechtliche, ökonomische und gesellschaftliche Rahmenbedingungen und beteiligen sich an gesellschaftlichen Aushandlungsprozessen zur qualitätsgesicherten Hebammentätigkeit,2.identifizieren berufsbezogene Fort- und Weiterbildungsbedarfe und erkennen die Notwendigkeit des lebenslangen Lernens als einen Prozess der fortlaufenden persönlichen und fachlichen Weiterentwicklung,3.analysieren und reflektieren wissenschaftlich begründet berufsethische Werthaltungen und Einstellungen,4.orientieren sich in ihrem Handeln in der Hebammenpraxis an der Berufsethik ihrer Profession und treffen in moralischen Konflikt- und Dilemmasituationen begründete ethische Entscheidungen unter Berücksichtigung der Menschenrechte und5.entwickeln ein fundiertes berufliches Selbstverständnis und wirken an der Weiterentwicklung der Profession mit. analysieren wissenschaftlich begründet rechtliche, ökonomische und gesellschaftliche Rahmenbedingungen und beteiligen sich an gesellschaftlichen Aushandlungsprozessen zur qualitätsgesicherten Hebammentätigkeit, identifizieren berufsbezogene Fort- und Weiterbildungsbedarfe und erkennen die Notwendigkeit des lebenslangen Lernens als einen Prozess der fortlaufenden persönlichen und fachlichen Weiterentwicklung, analysieren und reflektieren wissenschaftlich begründet berufsethische Werthaltungen und Einstellungen, orientieren sich in ihrem Handeln in der Hebammenpraxis an der Berufsethik ihrer Profession und treffen in moralischen Konflikt- und Dilemmasituationen begründete ethische Entscheidungen unter Berücksichtigung der Menschenrechte und entwickeln ein fundiertes berufliches Selbstverständnis und wirken an der Weiterentwicklung der Profession mit.
+b) stellen eine Schwangerschaft fest und überwachen und beurteilen die mütterliche und kindliche Gesundheit sowie die Entwicklung des ungeborenen Kindes durch erforderliche klinische Untersuchungen und Assessmentinstrumente,
 
-### Anlage 2 — (zu § 8 Absatz 1)
+c) klären über die Untersuchungen auf, die für eine möglichst frühzeitige Feststellung von Risikoschwangerschaften oder von Regelwidrigkeiten und Komplikationen in der Schwangerschaft geeignet sind; verfügen über Kenntnisse über die Implikationen vorgeburtlicher genetischer Untersuchungen und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin; die Vorschriften des Gendiagnostikgesetzes bleiben unberührt,
+
+d) beraten die Frau hinsichtlich der physiologischen Veränderungen in der Schwangerschaft und hinsichtlich eines gesunden Lebensstils einschließlich ausgewogener Ernährung zur Förderung der mütterlichen und kindlichen Gesundheit und lindern Schwangerschaftsbeschwerden durch geeignete Maßnahmen,
+
+e) beurteilen die Ressourcen und Belastungen der schwangeren Frau und ihrer Familie und wirken bei Bedarf auf die Hinzuziehung weiterer Expertise hin,
+
+f) verfügen über Kenntnisse des physiologischen Verlaufs der Geburt und des Wochenbetts sowie über Kenntnisse der Prozesse der Familiengründung und bereiten die schwangere Frau und ihre Familie ihrer individuellen Lebenssituation entsprechend auf die Geburt, das Wochenbett und die Elternschaft vor,
+
+g) beraten die Frau bei der Wahl des geeigneten Geburtsorts und erstellen mit ihr bei Bedarf einen individuellen Geburtsplan und
+
+h) erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung.
+
+2. Geburt
+
+Die Absolventinnen und Absolventen
+
+a) verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung der physiologischen Geburt,
+
+b) leiten physiologisch verlaufende Geburten bei Schädellage, führen bedarfsabhängig einen Scheidendammschnitt aus und vernähen die Wunde oder unkomplizierte Geburtsverletzungen, untersuchen und überwachen nach der Geburt die Frau und das Neugeborene und fördern die Eltern-Kind-Bindung sowie die Aufnahme des Stillens,
+
+c) betreuen die Frau während der Geburt und überwachen das ungeborene Kind sowie den Geburtsverlauf mit Hilfe geeigneter klinischer und technischer Mittel,
+
+d) erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung,
+
+e) erklären der Frau und ihrer Begleitperson bei Bedarf die Notwendigkeit einer ärztlichen Behandlung,
+
+f) übergeben die Frau, das Neugeborene oder beide bei Bedarf fachgerecht in die ärztliche Weiterbehandlung und leisten Hilfe bei ärztlichen Maßnahmen unter Fortsetzung der Hebammenhilfe,
+
+g) führen im Dringlichkeitsfall eine Steißgeburt durch,
+
+h) leiten im Notfall und bei Abwesenheit einer Ärztin oder eines Arztes die medizinisch erforderlichen Maßnahmen ein und führen insbesondere eine manuelle Ablösung der Plazenta, an die sich gegebenenfalls eine manuelle Nachuntersuchung der Gebärmutter anschließt, durch,
+
+i) führen im Notfall die Wiederbelebungsmaßnahmen bei der Frau, beim Neugeborenen oder bei beiden durch,
+
+j) führen ärztlich angeordnete Maßnahmen eigenständig durch, insbesondere Maßnahmen der Erstversorgung bei der Frau und dem Neugeborenen nach geburtshilflichen Eingriffen und Operationen, und
+
+k) betreuen und begleiten die Frau und ihre Familie bei Totgeburten und Fehlgeburten sowie bei Abbrüchen von Schwangerschaften nach der zwölften Schwangerschaftswoche.
+
+3. Wochenbett und Stillzeit
+
+Die Absolventinnen und Absolventen
+
+a) verfügen über evidenzbasierte Kenntnisse und Fertigkeiten zur Förderung des physiologischen Wochenbetts,
+
+b) untersuchen und versorgen die Frau und das Neugeborene und beurteilen die Gesundheit der Frau, des Neugeborenen und des Säuglings sowie die Bedürfnisse und die Lebenssituation der Familie,
+
+c) erklären der Frau und dem anderen Elternteil die postpartalen Adaptationsprozesse, fördern das Stillen, leiten die Frau zum Stillen des Neugeborenen und Säuglings an und leisten Hilfestellung bei Stillproblemen,
+
+d) beraten die Frau und den anderen Elternteil zur Ernährung, Pflege und Hygiene des Neugeborenen und des Säuglings, leiten sie zur selbstständigen Versorgung des Neugeborenen und Säuglings an und beraten sie bezüglich der Inanspruchnahme von Untersuchungen und Impfungen,
+
+e) erklären der Frau und dem anderen Elternteil die Bedürfnisse eines Neugeborenen und Säuglings und die entsprechenden Anzeichen dafür und leiten die Frau und den anderen Elternteil zu einer altersgerechten Interaktion mit dem Neugeborenen und Säugling an,
+
+f) beraten die Frau zur Förderung der Rückbildungsprozesse und eines gesunden Lebensstils,
+
+g) beraten die Frau zu Fragen der Familienplanung und klären sie angemessen auf,
+
+h) erkennen Anzeichen von Regelwidrigkeiten, die eine ärztliche Behandlung erforderlich machen, und ergreifen die im jeweiligen Fall angemessenen Maßnahmen für eine ärztliche Behandlung,
+
+i) erkennen belastende Lebenssituationen und psychosoziale Problemlagen bei der Frau und ihrer Familie und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin und
+
+j) erkennen die besondere Bedarfslage von intergeschlechtlichen Neugeborenen und Säuglingen oder von Neugeborenen und Säuglingen mit Behinderung und wirken bedarfsabhängig auf Unterstützungsmaßnahmen hin.
+
+II. Wissenschaftsbasierte Planung, Organisation, Durchführung, Steuerung und Evaluation auch von hochkomplexen Betreuungsprozessen unter Berücksichtigung von Wirtschaftlichkeit, Effektivität, Qualität, Gesundheitsförderung und Prävention während Schwangerschaft, Geburt, Wochenbett und Stillzeit
+
+Die Absolventinnen und Absolventen
+
+1. erschließen und bewerten gesicherte Forschungsergebnisse entsprechend dem allgemein anerkannten Stand hebammenwissenschaftlicher, medizinischer und weiterer bezugswissenschaftlicher Erkenntnisse und integrieren diese Erkenntnisse in ihr Handeln,
+
+2. nutzen digitale Fertigkeiten, forschungsgestützte Problemlösungen und neue Technologien für die Gestaltung einer wirtschaftlichen, effektiven und qualitativ hochwertigen Hebammentätigkeit,
+
+3. führen selbstständig die Planung, Organisation, Implementierung, Steuerung und Evaluation von Betreuungsprozessen bei Frauen (und ihren Familien) während Schwangerschaft, Geburt, Wochenbett und Stillzeit bei physiologischem Verlauf durch und berücksichtigen kontinuierlich die Bedürfnisse der Frau und des Kindes sowie die Gesundheitsförderung und Prävention,
+
+4. kooperieren mit Ärztinnen und Ärzten und anderen Berufsgruppen bei der Planung, Organisation, Durchführung, Steuerung und Evaluation von Betreuungsprozessen bei Frauen und ihren Familien mit pathologischem Verlauf während Schwangerschaft, Geburt, Wochenbett und Stillzeit und
+
+5. analysieren, evaluieren und reflektieren Effektivität und Qualität ihres beruflichen Handelns während Schwangerschaft, Geburt, Wochenbett und Stillzeit auf der Grundlage hebammen- und bezugswissenschaftlicher Methoden, Theorien und Forschungsergebnisse.
+
+III. Förderung der Selbstständigkeit der Frauen und Wahrung ihres Rechts auf Selbstbestimmung während Schwangerschaft, Geburt, Wochenbett und Stillzeit unter Einbezug ihrer Lebenssituation, ihrer biographischen Erfahrungen sowie von Diversitätsaspekten unter Beachtung der rechtlichen Handlungspflichten
+
+Die Absolventinnen und Absolventen
+
+1. berücksichtigen und unterstützen die Autonomie und Selbstbestimmung der Frauen unter Einbezug ihrer Rechte, ihrer konkreten Lebenssituation, der ethnischen Herkunft, dem sozialen, biographischen, kulturellen und religiösen Hintergrund, der sexuellen Orientierung und Transsexualität, Intergeschlechtlichkeit sowie der Lebensphase der Frauen und ihrer Familien,
+
+2. berücksichtigen die besonderen Belange von Frauen mit Behinderungen und chronischen Erkrankungen sowie von Frauen mit Erfahrungen von Gewalt, insbesondere von sexualisierter Gewalt sowie der weiblichen Genitalverstümmelung,
+
+3. beraten Frauen und ihre Familien zu Hilfsangeboten im Fall von Gewalt, insbesondere häusliche Gewalt, wirken bei einem Risiko im Hinblick auf Vernachlässigung, Misshandlung oder sexuellen Missbrauch des Säuglings auf die Inanspruchnahme von präventiven Unterstützungsangeboten hin und
+
+4. leiten bei Verdacht auf Kindeswohlgefährdung die erforderlichen Schritte ein.
+
+IV. Personen- und situationsorientierte Kommunikation während des Betreuungsprozesses
+
+Die Absolventinnen und Absolventen
+
+1. tragen durch personen- und situationsorientierte Kommunikation mit Frauen, Kindern und Bezugspersonen zur Qualität des Betreuungsprozesses bei,
+
+2. tragen durch ihre Kommunikation zur Qualität der interprofessionellen Versorgung des geburtshilflichen Teams und in sektorenübergreifenden Netzwerken bei,
+
+3. gestalten und evaluieren theoriegeleitet Beratungskonzepte sowie Kommunikations- und Beratungsprozesse und
+
+4. tragen durch zeitnahe, fachgerechte und prozessorientierte Dokumentation von Maßnahmen während Schwangerschaft, Geburt, Wochenbett und Stillzeit zur Qualität der Informationsübermittlung und zur Patientensicherheit bei.
+
+V. Verantwortliche Gestaltung des intra- und interprofessionellen Handelns in unterschiedlichen systemischen Kontexten, Weiterentwicklung der hebammenspezifischen Versorgung von Frauen und ihren Familien sowie Mitwirkung an der Entwicklung von Qualitäts- und Risikomanagementkonzepten, Leitlinien und Expertenstandards
+
+Die Absolventinnen und Absolventen
+
+1. analysieren und reflektieren die hebammenrelevanten Versorgungsstrukturen, die Steuerung von Versorgungsprozessen und die intra- und interprofessionelle Zusammenarbeit,
+
+2. entwickeln bei der Zusammenarbeit individuelle, multidisziplinäre und berufsübergreifende Lösungen vor allem für regelwidrige Schwangerschafts-, Geburts- und Wochenbettverläufe und setzen diese Lösungen teamorientiert um,
+
+3. wirken mit an der interdisziplinären Weiterentwicklung und Implementierung von wissenschaftsbasierten, evidenzbasierten und innovativen Versorgungskonzepten während Schwangerschaft, Geburt, Wochenbett und Stillzeit und
+
+4. wirken mit an der intra- und interdisziplinären Entwicklung, Implementierung und Evaluation von Qualitätsmanagementkonzepten, Risikomanagementkonzepten, Leitlinien und Expertenstandards.
+
+VI. Reflexion und Begründung des eigenen Handelns unter Berücksichtigung der rechtlichen, ökonomischen und gesellschaftlichen Rahmenbedingungen und berufsethischen Werthaltungen und Einstellungen sowie Beteiligung an der Berufsentwicklung
+
+Die Absolventinnen und Absolventen
+
+1. analysieren wissenschaftlich begründet rechtliche, ökonomische und gesellschaftliche Rahmenbedingungen und beteiligen sich an gesellschaftlichen Aushandlungsprozessen zur qualitätsgesicherten Hebammentätigkeit,
+
+2. identifizieren berufsbezogene Fort- und Weiterbildungsbedarfe und erkennen die Notwendigkeit des lebenslangen Lernens als einen Prozess der fortlaufenden persönlichen und fachlichen Weiterentwicklung,
+
+3. analysieren und reflektieren wissenschaftlich begründet berufsethische Werthaltungen und Einstellungen,
+
+4. orientieren sich in ihrem Handeln in der Hebammenpraxis an der Berufsethik ihrer Profession und treffen in moralischen Konflikt- und Dilemmasituationen begründete ethische Entscheidungen unter Berücksichtigung der Menschenrechte und
+
+5. entwickeln ein fundiertes berufliches Selbstverständnis und wirken an der Weiterentwicklung der Profession mit.
+
+### Anlage 2 — (zu § 8 Absatz 1) Stundenverteilung der Praxiseinsätze des Hebammenstudiums
+
+(Fundstelle: BGBl. I 2020, 54)
+
+| Vorschrift | Einsatzort | Kompetenzbereich aus Anlage 1 oder medizinisches Fachgebiet | Stunden |
+| --- | --- | --- | --- |
+| § 6 Absatz 1 Satz 3 Nummer 1 | Krankenhaus | I.1 „Schwangerschaft“ und I.2 „Geburt“ | 1280 |
+| § 6 Absatz 1 Satz 3 Nummer 2 | Krankenhaus | I.3 „Wochenbett und Stillzeit“ | 280 |
+| § 6 Absatz 2 Nummer 1 | Krankenhaus | Neonatologie | 80 |
+| § 6 Absatz 2 Nummer 2 | Krankenhaus | Gynäkologie, insbesondere Diagnostik und Operationen | 80 |
+| § 7 Absatz 1 | Freiberufliche Hebamme, ambulante hebammengeleitete Einrichtung | I.1 „Schwangerschaft“, I.2 „Geburt“, I.3 „Wochenbett und Stillzeit“ | 480 |
+| § 7 Absatz 3 | weitere, zur ambulanten berufspraktischen Ausbildung von Hebammen geeignete Einrichtung | I.1 „Schwangerschaft“, I.2 „Geburt“, I.3 „Wochenbett und Stillzeit“ | 160 |
 
 _________
 
-### Anlage 3 — (zu § 8 Absatz 2, den §§ 12 und 18 Absatz 2)
+Einsatz optional, anzurechnen auf das Stundenkontingent von 480 Stunden für die Einsätze nach § 7 Absatz 1.
+
+### Anlage 3 — (zu § 8 Absatz 2, den §§ 12 und 18 Absatz 2) Inhalt der Praxiseinsätze
+
+(Fundstelle: BGBl. I 2020, 55)
 
 Während der Praxiseinsätze sind insbesondere folgende Tätigkeiten auszuüben:
 
@@ -808,39 +1000,180 @@ Während der Praxiseinsätze sind insbesondere folgende Tätigkeiten auszuüben:
 
 10. Einführung in die Pflege pathologischer Fälle in der Medizin und Chirurgie.
 
-### Anlage 4 — (zu § 42 Absatz 1)
+### Anlage 4 — (zu § 42 Absatz 1) Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung „Hebamme“
 
-### Anlage 5 — (zu § 42 Absatz 2)
+(Fundstelle: BGBl. I 2020, 56)
 
-### Anlage 6 — (zu § 42 Absatz 3)
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| .............................................................................................................................................................................................................................................. |  |  |
+| Geburtsdatum |  | Geburtsort |
+| .............................................................................................................................................................................................................................................. |  |  |
+| erhält auf der Grundlage von § 5 des Gesetzes über das Studium und den Beruf von Hebammen (Hebammengesetz) mit Wirkung vom heutigen Tage die Erlaubnis, die Berufsbezeichnung „Hebamme“ zu führen. |  |  |
 
-erhält auf der Grundlage von § 5 des Gesetzes über das Studium und den Beruf von Hebammen (Hebammengesetz) mit Wirkung vom heutigen Tage die Erlaubnis, die Berufsbezeichnung
+| Ort, Datum |  |  |
+| --- | --- | --- |
+| .......... | (Siegel) |  |
+| .......... |  |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |  |
 
-„Hebamme“
+### Anlage 5 — (zu § 42 Absatz 2) Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung „Hebamme“
 
-zu führen.
+(Fundstelle: BGBl. I 2020, 57)
 
-### Anlage 6a — (zu § 57 Absatz 8)
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| ............................................................................................................................................................................................................................................. |  |  |
+| Geburtsdatum |  | Geburtsort |
+| ............................................................................................................................................................................................................................................. |  |  |
+| erhält auf der Grundlage von § 74 Absatz 2 des Gesetzes über das Studium und den Beruf von Hebammen (Hebammengesetz) die Erlaubnis, die Berufsbezeichnung „Hebamme“ zu führen. |  |  |
+| Die Erlaubnis zum Führen der Berufsbezeichnung „Entbindungspfleger“ wurde am .................................... aufgrund des Hebammengesetzes in der bis zum 31. Dezember 2019 geltenden Fassung erteilt. |  |  |
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+| ......... | (Siegel) |  |
+| ......... |  |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |  |
+
+### Anlage 6 — (zu § 57 Absatz 8) Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung „Hebamme/Entbindungspfleger“
+
+(Fundstelle: BGBl. 2023 I Nr. 359, S. 44 – 45)
+
+Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung „Hebamme/Entbindungspfleger“
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum |  | Geburtsort |
 
 erhält auf der Grundlage von § 2 des Hebammengesetzes in der bis zum 31. Dezember 2019 geltenden Fassung in Verbindung mit § 77 Absatz 1 des Hebammengesetzes mit Wirkung vom heutigen Tage die Erlaubnis, die Berufsbezeichnung
 
+„Hebamme/Entbindungspfleger“
+
 zu führen.
 
-### Anlage 7 — (zu § 46 Absatz 4)
+Wichtiger Hinweis:
+
+Aufgrund des Zugangs zur Ausbildung nach dem 18. Januar 2020 mit einer nicht mindestens zwölfjährigen allgemeinen Schulbildung wird die Berufsqualifikation der Inhaberin oder des Inhabers dieser Erlaubnis nicht automatisch anerkannt nach Artikel 21 Absatz 3 der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2023/2383 (ABl. L 129 vom 9.10.2023, S. 1) geändert worden ist, in ihrer jeweils geltenden Fassung.
+
+Please note:
+
+On account of having had access to training, after 18 January 2020, without at least twelve years of general education, the professional qualification of the holder of this licence is not automatically recognised in accordance with Article 21 (3) of Directive 2005/36/EC of the European Parliament and of the Council of 7 September 2005 on the recognition of professional qualifications (OJ L 255 of 30.9.2005, p. 22; L 271, 16.10.2007, p. 18; L 93, 4.4.2008, p. 28; L 33, 3.2.2009, p. 49; L 305, 24.10.2014, p. 115), most recently amended by Delegated Decision (EU) 2023/2383 (OJ L 129, 9.10.2023, p. 1), in its current version.
+
+Remarque importante:
+
+En raison de l´accès à la formation après le 18 janvier 2020 et en l´absence d´un cycle d´enseignement général d´au moins douze ans, la qualification professionnelle du titulaire de cette autorisation n´est pas automatiquement reconnue conformément à l´article 21, paragraphe 3, de la directive 2005/36/CE du Parlement européen et du Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 255 du 30.9.2005, p. 22; L 271 du 16.10.2007, p. 18; L 93 du 4.4.2008, p. 28; L 33 du 3.2.2009, p. 49; L 305 du 24.10.2014, p. 115), modifiée en dernier lieu par la décision déléguée (UE) 2023/2383 (JO L 129 du 9.10.2023, p. 1), dans sa version actualisée.
+
+Nota importante:
+
+In base all´accesso accesso alla formazione dopo il 18 gennaio 2020 senza almeno dodici anni di istruzione scolastica generale, la qualifica professionale del titolare di questa licenza non viene riconosciuta automaticamente ai sensi dell´articolo 21 capoverso 3 della Direttiva 2005/36/CE del Parlamento Europeo e del Consiglio del 7 settembre 2005 sul riconoscimento delle qualifiche professionali (GU L 255 del 30.9.2005, pag. 22; L 271 del 16.10.2007, pag. 18; L 93 del 4.4 2008, pag. 28; L 33, 3.2.2009, pag. 49; L 305, 24.10.2014, pag. 115), modificata da ultimo con decisione delegata (UE) 2023/2383 (GU L 129 del 9.10.2023, p. 1), nella versione vigente.
+
+Nota importante:
+
+Tras acceder a la formación con posterioridad al 18 de enero de 2020 no habiendo completado al menos doce años de la enseñanza general básica, la cualificación profesional de la o el titular de esta licencia no se reconoce automáticamente con arreglo al artículo 21, apartado 3, de la Directiva 2005/36/CE del Parlamento Europeo y del Consejo, de 7 de septiembre de 2005, relativa al reconocimiento de cualificaciones profesionales (DO L 255 de 30/09/2005, p. 22; L 271 de 16/10/2007, p. 18; L 93 de 04/04/2008, p. 28; L 33 de 03/02/2009, p. 49; L 305 de 24/10/2014, p. 115), modificada en último lugar por la Decisión Delegada (UE) 2023/2383 (DO L 129 de 9/10/2023, p. 1), en su versión vigente.
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+|  |  | (Siegel) |
+| (Unterschrift oder qualifizierte elektronische Signatur). |  |  |
+
+Nichtzutreffendes streichen.
+
+### Anlage 7 — (zu § 46 Absatz 4) Bescheinigung über die staatliche Eignungsprüfung zur „Hebamme“
+
+(Fundstelle: BGBl. I 2020, 59)
+
+| Die Vorsitzenden des Prüfungsausschusses |  |  |
+| --- | --- | --- |
+| Name, Vorname |  |  |
+| .............................................................................................................................................................................................................................................. |  |  |
+| Geburtsdatum |  | Geburtsort |
+| .............................................................................................................................................................................................................................................. |  |  |
+| hat am ..................................... die staatliche Eignungsprüfung nach den §§ 45 und 46 der Studien- und Prüfungsverordnung für Hebammen bestanden/nicht bestanden. |  |  |
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+| ___________________ | (Stempel) |  |
+| ___________________ |  |  |
+| (Unterschrift oder qualifizierte elektronische Signatur der Vorsitzenden des Prüfungsausschusses) |  |  |
 
 ________
 
-### Anlage 8 — (zu § 47 Absatz 3)
+Nichtzutreffendes streichen.
 
-### Anlage 9 — (zu § 51 Absatz 4)
+### Anlage 8 — (zu § 47 Absatz 3) Bescheinigung über die Teilnahme am Anpassungslehrgang
+
+(Fundstelle: BGBl. I 2020, 60)
+
+| Bezeichnung(en) der durchführenden Institution(en) |  |  |
+| --- | --- | --- |
+| .............................................................................................................................................................................................................................................. |  |  |
+| Name, Vorname |  |  |
+| .............................................................................................................................................................................................................................................. |  |  |
+| Geburtsdatum |  | Geburtsort |
+| .............................................................................................................................................................................................................................................. |  |  |
+| hat in der Zeit vom .................................... bis ............................... regelmäßig an dem Anpassungslehrgang teilgenommen, der nach § 47 der Studien- und Prüfungsverordnung für Hebammen von der zuständigen Behörde festgelegt wurde. |  |  |
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+| ___________________ | (Stempel) |  |
+| ___________________ |  |  |
+| (Unterschrift(en) oder qualifizierte elektronische Signatur(en) der durchführenden Institution(en)) |  |  |
+
+### Anlage 9 — (zu § 51 Absatz 4) Bescheinigung über die staatliche Kenntnisprüfung zur „Hebamme“
+
+(Fundstelle: BGBl. I 2020, 61)
+
+| Die Vorsitzenden des Prüfungsausschusses |  |  |
+| --- | --- | --- |
+| Name, Vorname |  |  |
+| ............................................................................................................................................................................................................................................. |  |  |
+| Geburtsdatum |  | Geburtsort |
+| ............................................................................................................................................................................................................................................. |  |  |
+| hat am ........................... die staatliche Kenntnisprüfung nach den §§ 48 bis 51 der Studien- und Prüfungsverordnung für Hebammen bestanden/nicht bestanden. |  |  |
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+| ___________________ | (Stempel) |  |
+| ___________________ |  |  |
+| (Unterschrift oder qualifizierte elektronische Signatur der Vorsitzenden des Prüfungsausschusses) |  |  |
 
 ________
 
-### Anlage 10 — (zu § 53 Absatz 4)
+Nichtzutreffendes streichen.
+
+### Anlage 10 — (zu § 53 Absatz 4) Bescheinigung über die Teilnahme am Anpassungslehrgang
+
+(Fundstelle: BGBl. I 2020, 62)
+
+| Bezeichnung(en) der durchführenden Institution(en) |  |  |
+| --- | --- | --- |
+| .............................................................................................................................................................................................................................................. |  |  |
+| Name, Vorname |  |  |
+| .............................................................................................................................................................................................................................................. |  |  |
+| Geburtsdatum |  | Geburtsort |
+| .............................................................................................................................................................................................................................................. |  |  |
+| hat in der Zeit vom ................ bis ................ regelmäßig an dem Anpassungslehrgang teilgenommen, der nach den §§ 52 und 53 der Studien- und Prüfungsverordnung für Hebammen von der zuständigen Behörde festgelegt wurde. |  |  |
+| Das Abschlussgespräch hat sie/er bestanden/nicht bestanden. |  |  |
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+| ___________________ | (Stempel) |  |
+| ___________________ |  |  |
+| (Unterschrift(en) oder qualifizierte elektronische Signatur(en) der durchführenden Institution(en)) |  |  |
 
 ________
 
-### Anlage 11 — (zu § 56d)
+Nichtzutreffendes streichen.
+
+### Anlage 11 — (zu § 56d) Urkunde über die Erlaubnis zur partiellen Berufsausübung
+
+(Fundstelle: BGBl. 2023 I Nr. 359, S. 46)
+
+Urkunde über die Erlaubnis zur partiellen Berufsausübung
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum |  | Geburtsort |
 
 erhält aufgrund des § 59a des Hebammengesetzes mit Wirkung vom heutigen Tage die Erlaubnis zur partiellen Berufsausübung.
 
@@ -850,8 +1183,65 @@ Die Ausübung des Berufs erfolgt unter der Berufsbezeichnung des Staates, in dem
 
 Es wird auf die Pflicht hingewiesen, den Dienstleistungsempfängern eindeutig den Umfang der beruflichen Tätigkeit anzugeben (Artikel 4f Absatz 5 Satz 3 der Richtlinie 2005/36/EG).
 
-### Anlage 12 — (zu § 3 Absatz 1)
+| Ort, Datum |  |  |
+| --- | --- | --- |
+|  |  | (Siegel) |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |  |
 
-I. Grundfächer –Grundbegriffe der Anatomie und Physiologie–Grundbegriffe der Pathologie–Grundbegriffe der Bakteriologie, Virologie und Parasitologie–Grundbegriffe der Biophysik, Biochemie und Radiologie–Kinderheilkunde, insbesondere in Bezug auf Neugeborene–Hygiene, Gesundheitserziehung, Gesundheitsvorsorge, Früherkennung von Krankheiten–Ernährung und Diätetik unter besonderer Berücksichtigung der Ernährung der Frau, des Neugeborenen und des Säuglings–Grundbegriffe der Soziologie und sozialmedizinischer Fragen–Grundbegriffe der Arzneimittellehre–Psychologie–Pädagogik–Gesundheits- und Sozialrecht und Aufbau des Gesundheitswesens–Berufsethik und Berufsrecht–Sexualerziehung und Familienplanung–Gesetzlicher Schutz von Mutter und Kind Grundbegriffe der Anatomie und Physiologie Grundbegriffe der Pathologie Grundbegriffe der Bakteriologie, Virologie und Parasitologie Grundbegriffe der Biophysik, Biochemie und Radiologie Kinderheilkunde, insbesondere in Bezug auf Neugeborene Hygiene, Gesundheitserziehung, Gesundheitsvorsorge, Früherkennung von Krankheiten Ernährung und Diätetik unter besonderer Berücksichtigung der Ernährung der Frau, des Neugeborenen und des Säuglings Grundbegriffe der Soziologie und sozialmedizinischer Fragen Grundbegriffe der Arzneimittellehre Psychologie Pädagogik Gesundheits- und Sozialrecht und Aufbau des Gesundheitswesens Berufsethik und Berufsrecht Sexualerziehung und Familienplanung Gesetzlicher Schutz von Mutter und Kind
+### Anlage 12 — (zu § 3 Absatz 1) Fächerkatalog gemäß Anhang V Nummer 5.5.1 der Richtlinie 2005/36/EG über den theoretischen und fachlichen Unterricht
 
-II. Spezifische Fächer für Hebammen –Anatomie und Physiologie–Embryologie und Entwicklung des Fötus–Schwangerschaft, Geburt und Wochenbett–Pathologie in der Frauenheilkunde und Geburtshilfe–Schwangerenberatung, Vorbereitung auf die Elternschaft, einschließlich psychologischer Aspekte–Vorbereitung der Entbindung, einschließlich Kenntnisse von Geburtshilfeinstrumenten und ihrer Verwendung–Analgesie, Anästhesie und Wiederbelebung–Physiologie und Pathologie des Neugeborenen–Betreuung und Pflege des Neugeborenen–Psychologische und soziale Faktoren Anatomie und Physiologie Embryologie und Entwicklung des Fötus Schwangerschaft, Geburt und Wochenbett Pathologie in der Frauenheilkunde und Geburtshilfe Schwangerenberatung, Vorbereitung auf die Elternschaft, einschließlich psychologischer Aspekte Vorbereitung der Entbindung, einschließlich Kenntnisse von Geburtshilfeinstrumenten und ihrer Verwendung Analgesie, Anästhesie und Wiederbelebung Physiologie und Pathologie des Neugeborenen Betreuung und Pflege des Neugeborenen Psychologische und soziale Faktoren
+(Fundstelle: BGBl. 2023 I Nr. 359, S. 46 – 47)
+
+I. Grundfächer
+
+– Grundbegriffe der Anatomie und Physiologie
+
+– Grundbegriffe der Pathologie
+
+– Grundbegriffe der Bakteriologie, Virologie und Parasitologie
+
+– Grundbegriffe der Biophysik, Biochemie und Radiologie
+
+– Kinderheilkunde, insbesondere in Bezug auf Neugeborene
+
+– Hygiene, Gesundheitserziehung, Gesundheitsvorsorge, Früherkennung von Krankheiten
+
+– Ernährung und Diätetik unter besonderer Berücksichtigung der Ernährung der Frau, des Neugeborenen und des Säuglings
+
+– Grundbegriffe der Soziologie und sozialmedizinischer Fragen
+
+– Grundbegriffe der Arzneimittellehre
+
+– Psychologie
+
+– Pädagogik
+
+– Gesundheits- und Sozialrecht und Aufbau des Gesundheitswesens
+
+– Berufsethik und Berufsrecht
+
+– Sexualerziehung und Familienplanung
+
+– Gesetzlicher Schutz von Mutter und Kind
+
+II. Spezifische Fächer für Hebammen
+
+– Anatomie und Physiologie
+
+– Embryologie und Entwicklung des Fötus
+
+– Schwangerschaft, Geburt und Wochenbett
+
+– Pathologie in der Frauenheilkunde und Geburtshilfe
+
+– Schwangerenberatung, Vorbereitung auf die Elternschaft, einschließlich psychologischer Aspekte
+
+– Vorbereitung der Entbindung, einschließlich Kenntnisse von Geburtshilfeinstrumenten und ihrer Verwendung
+
+– Analgesie, Anästhesie und Wiederbelebung
+
+– Physiologie und Pathologie des Neugeborenen
+
+– Betreuung und Pflege des Neugeborenen
+
+– Psychologische und soziale Faktoren

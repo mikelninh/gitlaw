@@ -5,6 +5,7 @@ Augenoptiker-Handwerk
 **Abkürzung:** AugOptMstrV
 **Ausfertigungsdatum:** 2005-08-29
 **Stand:** V aufgeh. durch § 9a idF d. Art. 2 V v. 8.7.2025 mWv 1.7.2026
+**Status:** Seit 2026-07-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -1,6 +1,4 @@
-# Ausführungsgesetz zu dem Übereinkommen vom 30. August 1961 zur
-Verminderung der Staatenlosigkeit und zu dem Übereinkommen vom 13. September
-1973 zur Verringerung der Fälle von Staatenlosigkeit
+# Ausführungsgesetz zu dem Übereinkommen vom 30. August 1961 zur Verminderung der Staatenlosigkeit und zu dem Übereinkommen vom 13. September 1973 zur Verringerung der Fälle von Staatenlosigkeit
 
 **Abkürzung:** StaatenlMindÜbkAG
 **Ausfertigungsdatum:** 1977-06-29
@@ -16,6 +14,8 @@ Das Übereinkommen vom 30. August 1961 zur Verminderung der Staatenlosigkeit (BG
 
 2. zur Verhinderung von Staatenlosigkeit oder Erhaltung der Staatsangehörigkeit auf Deutsche nach Artikel 116 Abs. 1 des Grundgesetzes.
 
+Die Verleihung der Staatsangehörigkeit zur Beseitigung von Staatenlosigkeit erfolgt durch Einbürgerung.
+
 ### Art 2
 
 Ein seit der Geburt Staatenloser ist auf seinen Antrag einzubürgern, wenn er
@@ -25,6 +25,8 @@ Ein seit der Geburt Staatenloser ist auf seinen Antrag einzubürgern, wenn er
 2. seit fünf Jahren rechtmäßig seinen dauernden Aufenthalt im Geltungsbereich dieses Gesetzes hat und
 
 3. den Antrag vor der Vollendung des einundzwanzigsten Lebensjahres stellt,
+
+es sei denn, daß er rechtskräftig zu einer Freiheits- oder Jugendstrafe von fünf Jahren oder mehr verurteilt worden ist. Für das Verfahren bei der Einbürgerung einschließlich der Bestimmung der örtlichen Zuständigkeit gelten die Vorschriften des Staatsangehörigkeitsrechts.
 
 ### (XXXX) Art 3 u. 4
 

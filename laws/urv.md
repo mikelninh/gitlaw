@@ -12,13 +12,15 @@ Auf Grund des § 9a Abs. 2 und 3 des Handelsgesetzbuchs in der im Bundesgesetzbl
 
 ### § 1 — Allgemeines
 
-(1) Im Unternehmensregister werden die nach § 8b Abs. 3 Satz 1 des Handelsgesetzbuchs zur Einstellung übermittelten Daten, mit Ausnahme der der zur dauerhaften Hinterlegung eingestellten Unterlagen, im Internet unmittelbar zugänglich gemacht. Die Daten werden wie folgt gespeichert: Eine Speicherung in einem reinen Binärformat ist nur zulässig, soweit eine Umwandlung in Text nicht oder nur mit unvertretbarem Aufwand möglich ist. Das Unternehmensregister muss erkennen lassen, in welcher Sprache die Daten im Sinn des Satzes 1 im Unternehmensregister gespeichert sind.
+(1) Im Unternehmensregister werden die nach § 8b Abs. 3 Satz 1 des Handelsgesetzbuchs zur Einstellung übermittelten Daten, mit Ausnahme der der zur dauerhaften Hinterlegung eingestellten Unterlagen, im Internet unmittelbar zugänglich gemacht. Die Daten werden wie folgt gespeichert:
 
-1.
+1. strukturiert in Form der Extensible Markup Language (XML),
 
-2.
+2. in einem nach dem Stand der Technik vergleichbaren Format oder
 
-3.
+3. bei Datenübermittlungen gemäß § 11 Absatz 2 Satz 1 Nummer 1 bis 3 in dem vorgeschriebenen Datenübermittlungsformat.
+
+Eine Speicherung in einem reinen Binärformat ist nur zulässig, soweit eine Umwandlung in Text nicht oder nur mit unvertretbarem Aufwand möglich ist. Das Unternehmensregister muss erkennen lassen, in welcher Sprache die Daten im Sinn des Satzes 1 im Unternehmensregister gespeichert sind.
 
 (2) Das Unternehmensregister vermittelt über die nach § 8b Abs. 3 Satz 2 des Handelsgesetzbuchs übermittelten Daten (Indexdaten) den Zugang zu den Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister, den Registerbekanntmachungen, den zu den Registern eingereichten Dokumenten und den Zugang zu den Bekanntmachungen der Insolvenzgerichte im Sinn des § 8b Abs. 2 Nr. 11 des Handelsgesetzbuchs. Die Indexdaten dienen nur der Zugangsvermittlung und sind nicht zugänglich zu machen.
 
@@ -34,25 +36,27 @@ Auf Grund des § 9a Abs. 2 und 3 des Handelsgesetzbuchs in der im Bundesgesetzbl
 
 ### § 3 — Registrierung der Nutzer
 
-(1) Soweit nach § 11 Absatz 1 Satz 4, auch in Verbindung mit Absatz 2 Satz 4, § 13 Absatz 4, § 15 Abs. 1 Satz 2 oder Abs. 2 Satz 2 eine Registrierung beim Unternehmensregister erforderlich ist, erfolgt diese ausschließlich über eine nach dem Stand der Technik gesicherte Internetverbindung. Dabei sind folgende Mindestangaben zu machen: Im Fall einer Registrierung, die nach § 13 Absatz 4 erforderlich ist, ist Satz 2 Nummer 4 nicht anzuwenden.
+(1) Soweit nach § 11 Absatz 1 Satz 4, auch in Verbindung mit Absatz 2 Satz 4, § 13 Absatz 4, § 15 Abs. 1 Satz 2 oder Abs. 2 Satz 2 eine Registrierung beim Unternehmensregister erforderlich ist, erfolgt diese ausschließlich über eine nach dem Stand der Technik gesicherte Internetverbindung. Dabei sind folgende Mindestangaben zu machen:
 
-1.
+1. Firma oder Name des Nutzers,
 
-2.
+2. Anschrift des Wohnsitzes oder des Sitzes,
 
-3.
+3. elektronische Postadresse,
 
-4.
+4. Rufnummer.
+
+Im Fall einer Registrierung, die nach § 13 Absatz 4 erforderlich ist, ist Satz 2 Nummer 4 nicht anzuwenden.
 
 (2) Für die Registrierung zur Datenübermittlung nach § 11 Absatz 2 Satz 1 für in das Handels- oder Genossenschaftsregister eingetragene Unternehmen sind zusätzlich zu den Angaben nach Absatz 1 noch folgende Mindestangaben erforderlich:
 
-1.
+1. Firma oder Name des Unternehmens,
 
-2.
+2. Registergericht,
 
-3.
+3. Registerart,
 
-4.
+4. Registernummer.
 
 (3) Der Nutzer bestimmt, sofern er Veröffentlichungen für sich selbst oder als Beauftragter für Dritte vornehmen möchte, bei seiner Registrierung eine Kennung und ein Passwort, durch die er sich als Nutzungsberechtigter des Unternehmensregisters authentifiziert. Es können andere Authentifizierungsverfahren verwendet werden, soweit diese nach dem Stand der Technik einen vergleichbaren Sicherheitsstandard gewährleisten. Nutzer als Kunden von Datenverarbeitern, die über eine Großkundenschnittstelle angebunden sind, können durch den entsprechenden Datenverarbeiter ohne Vergabe von Kennung und Passwort registriert werden, wenn die registerführende Stelle dies bei einer Anbindung vorsieht.
 
@@ -60,27 +64,29 @@ Auf Grund des § 9a Abs. 2 und 3 des Handelsgesetzbuchs in der im Bundesgesetzbl
 
 (1) Für eine Registrierung nach § 3 Absatz 2 hat eine elektronische Identifikation des Nutzers zu erfolgen. Nutzer ist diejenige natürliche Person, die eine Datenübermittlung nach § 11 Absatz 2 für Veröffentlichungs- und Offenlegungspflichtige tatsächlich vornehmen soll. Die elektronische Identifikation erfolgt anhand
 
-1.
+1. eines elektronischen Identitätsnachweises nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte- Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes,
 
-2.
+2. eines elektronischen Identifizierungsmittels, das von einem anderen Mitgliedstaat der Europäischen Union ausgestellt wurde und das
 
-a)
+a) für die Zwecke der grenzüberschreitenden Authentifizierung nach Artikel 6 der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44), die durch die Richtlinie (EU) 2022/2555 (ABl. L 333 vom 27.12.2022, S. 80) geändert worden ist, anerkannt wird und
 
-b)
+b) dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 entspricht, oder
 
-3.
+3. einer von der registerführenden Stelle zur Verfügung gestellten Identifizierungsmethode im Sinne des Artikels 24 Absatz 1 Unterabsatz 2 Buchstabe d Satz 1 der Verordnung (EU) Nr. 910/2014.
 
-(2) Bei erfolgreicher Identifikation werden der Prozessnachweis, der Familienname und die Vornamen des Nutzers im Nutzerkonto gespeichert. Die folgenden Identifizierungsdaten werden im Unternehmensregister gespeichert und sind acht Jahre nach der letzten Datenübermittlung zu löschen:Sofern keine Datenübermittlung erfolgt ist, sind die in Satz 2 genannten Daten acht Jahre nach Abschluss des Identifikationsvorganges zu löschen. Weitere im Rahmen der Identifizierung erhobene Daten sind drei Monate nach Abschluss des Identifikationsvorganges zu löschen. Bei erfolgloser Identifikation werden der Prozessnachweis, der Familienname und die Vornamen des Nutzers zusammen mit den Daten nach Satz 3 gelöscht.
+(2) Bei erfolgreicher Identifikation werden der Prozessnachweis, der Familienname und die Vornamen des Nutzers im Nutzerkonto gespeichert. Die folgenden Identifizierungsdaten werden im Unternehmensregister gespeichert und sind acht Jahre nach der letzten Datenübermittlung zu löschen:
 
-1.
+1. Titel,
 
-2.
+2. Tag der Geburt,
 
-3.
+3. Anschrift,
 
-4.
+4. Dokumentenart des Ausweisdokuments,
 
-5.
+5. Zeitstempel.
+
+Sofern keine Datenübermittlung erfolgt ist, sind die in Satz 2 genannten Daten acht Jahre nach Abschluss des Identifikationsvorganges zu löschen. Weitere im Rahmen der Identifizierung erhobene Daten sind drei Monate nach Abschluss des Identifikationsvorganges zu löschen. Bei erfolgloser Identifikation werden der Prozessnachweis, der Familienname und die Vornamen des Nutzers zusammen mit den Daten nach Satz 3 gelöscht.
 
 (3) Hat die registerführende Stelle im Rahmen der Registrierung oder der Datenübermittlung nach § 11 Absatz 2 Satz 1 ernstliche Zweifel an der Rechtsfähigkeit oder Geschäftsfähigkeit eines Nutzers oder an seiner Berechtigung zur Datenübermittlung, so kann die registerführende Stelle von ihm oder dem für ihn handelnden Berechtigten die Übermittlung geeigneter Nachweise oder eine erneute Identifikation verlangen.
 
@@ -100,63 +106,69 @@ Daten werden dem Unternehmensregister im Wege der Datenfernübertragung übermit
 
 ### § 6 — Übermittlung von Indexdaten zu Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister
 
-Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister: Wenn durch die Landesjustizverwaltungen für ein länderübergreifendes, zentrales elektronisches Informations- und Kommunikationssystem (§ 9 Abs. 1 Satz 4 des Handelsgesetzbuchs) weitere Indexdaten, insbesondere die Gerichtskennung, bereitgestellt werden, sind dem Unternehmensregister auch diese zu übermitteln.
+Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Eintragungen im Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister:
 
-1.
+1. Registerart, Registergericht, Registernummer, die einheitliche europäische Kennung (EUID) sowie ein Ortskennzeichen, soweit vorhanden,
 
-2.
+2. Firma oder Name des Unternehmens, bei Zweigniederlassungen die betreffenden Daten der Zweigniederlassung,
 
-3.
+3. Rechtsform des Unternehmens,
 
-4.
+4. Sitz und Anschrift des Unternehmens, bei Zweigniederlassungen die betreffenden Daten der Zweigniederlassung,
 
-5.
+5. Kennzeichnung, ob es sich um eine Neueintragung, eine Veränderung oder eine Löschung handelt,
 
-6.
+6. Verfügbarkeit der Dokumentenarten "Aktueller Ausdruck (AD)", "Chronologischer Ausdruck (CD)", "Historischer Ausdruck (HD)", "Unternehmensträgerdaten (UT)", "Dokumentenansicht (DK)" und „strukturierter Registerinhalt (SI)“ sowie gegebenenfalls weitere von der Landesjustizverwaltung bestimmten Dokumentarten zu dem jeweiligen Unternehmen,
 
-7.
+7. Kennzeichnung eines Sitzwechsels und einer Rechtsnachfolge einschließlich der neuen Registerart, des Registergerichts, der Registernummer, der einheitlichen europäischen Kennung (EUID) sowie des neuen Ortskennzeichens, soweit vorhanden,
 
-8.
+8. Kennzeichnung einer Eröffnung, Einstellung oder Aufhebung eines Insolvenzverfahrens sowie der Aufhebung eines Eröffnungsbeschlusses, soweit vorhanden, und
 
-9.
+9. Kennzeichnung einer Auflösung, Fortsetzung oder Nichtigkeit des Unternehmens, soweit vorhanden.
+
+Wenn durch die Landesjustizverwaltungen für ein länderübergreifendes, zentrales elektronisches Informations- und Kommunikationssystem (§ 9 Abs. 1 Satz 4 des Handelsgesetzbuchs) weitere Indexdaten, insbesondere die Gerichtskennung, bereitgestellt werden, sind dem Unternehmensregister auch diese zu übermitteln.
 
 ### § 7 — Übermittlung von Indexdaten zu Registerbekanntmachungen aus dem Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister
 
-Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Registerbekanntmachungen aus dem Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister: § 6 Satz 2 gilt entsprechend. Werden keine Indexdaten nach § 6 Satz 1 Nummer 7 bis 9 übermittelt, so sind dem Unternehmensregister diese Informationen als Indexdaten zu Registerbekanntmachungen, als Bekanntmachungsdokument oder als Eintragungsmitteilung zu übermitteln.
+Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Registerbekanntmachungen aus dem Handels-, Genossenschafts-, Gesellschafts- und Partnerschaftsregister:
 
-1.
+1. Registerart, Registergericht, Registernummer sowie ein Ortskennzeichen, soweit vorhanden,
 
-2.
+2. Firma oder Name des Unternehmens,
 
-3.
+3. Rechtsform des Unternehmens,
 
-4.
+4. Sitz des Unternehmens,
 
-5.
+5. Gegenstand der Registerbekanntmachung,
 
-6.
+6. elektronische Verknüpfung zu der Registerbekanntmachung,
 
-7.
+7. Tag der Registerbekanntmachung,
 
-8.
+8. Tag der Eintragung oder Anordnung.
+
+§ 6 Satz 2 gilt entsprechend. Werden keine Indexdaten nach § 6 Satz 1 Nummer 7 bis 9 übermittelt, so sind dem Unternehmensregister diese Informationen als Indexdaten zu Registerbekanntmachungen, als Bekanntmachungsdokument oder als Eintragungsmitteilung zu übermitteln.
 
 ### § 8 — Übermittlung von Indexdaten zu Insolvenzbekanntmachungen
 
-Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Bekanntmachungen der Insolvenzgerichte im Sinn des § 8b Abs. 2 Nr. 11 des Handelsgesetzbuchs: § 6 Satz 2 gilt entsprechend.
+Die Landesjustizverwaltungen übermitteln dem Unternehmensregister folgende Indexdaten zu Bekanntmachungen der Insolvenzgerichte im Sinn des § 8b Abs. 2 Nr. 11 des Handelsgesetzbuchs:
 
-1.
+1. Aktenzeichen und Sitz des Insolvenzgerichts,
 
-2.
+2. Name oder Firma des Schuldners,
 
-3.
+3. Sitz oder Wohnsitz des Schuldners einschließlich einer vorhandenen Postleitzahl,
 
-4.
+4. Gegenstand der Bekanntmachung,
 
-5.
+5. elektronische Verknüpfung zu der Bekanntmachung,
 
-6.
+6. Tag der Bekanntmachung,
 
-7.
+7. Registernummer des Schuldners einschließlich eines Ortskennzeichens, soweit vorhanden, Registerart und zuständiges Registergericht.
+
+§ 6 Satz 2 gilt entsprechend.
 
 ### § 9 — (weggefallen)
 
@@ -168,15 +180,17 @@ Der Betreiber des Bundesanzeigers übermittelt dem Unternehmensregister die Date
 
 (1) Daten im Sinn des § 8b Abs. 2 Nr. 9 des Handelsgesetzbuchs sind dem Unternehmensregister unverzüglich nach der Veröffentlichung sowie Daten im Sinn des § 8b Abs. 2 Nr. 10 des Handelsgesetzbuchs unverzüglich nach der Mitteilung zu übermitteln. § 10 Satz 2 und 3 gilt entsprechend. Den Veröffentlichungspflichtigen und den von diesen mit der Veranlassung der Veröffentlichung beauftragten Dritten kann auch die Übermittlung über Formulare im Internet ermöglicht werden. Für die Übermittlung ist eine Registrierung des Veröffentlichungspflichtigen oder des mit der Veranlassung der Veröffentlichung beauftragten Dritten nach § 3 erforderlich. Der Erfolg der Übermittlung wird elektronisch angezeigt.
 
-(2) Daten im Sinne des § 8b Absatz 2 Nummer 4 des Handelsgesetzbuchs sowie die Unterlagen, die dauerhaft hinterlegt werden sollen, sind dem Unternehmensregister unter Verwendung einer von der registerführenden Stelle bestimmten, nach dem Stand der Technik gesicherten Internetverbindung wie folgt elektronisch zu übermitteln: Abweichend von Satz 1 Nummer 4 dürfen bei Unternehmen im Sinne des Satzes 1 Nummer 1 alle nach gesetzlichen Vorschriften offenzulegenden Rechnungslegungsunterlagen in dem einheitlichen elektronischen Berichtsformat im Sinne des Satzes 1 Nummer 1 übermittelt werden. Die Übermittlung der Daten nach Satz 1 oder Satz 2 erfolgt unter Verwendung eines Vertrauensdienstes nach der Verordnung (EU) Nr. 910/2014. Im Übrigen gelten Absatz 1 Satz 3 bis 5 und § 10 Satz 3 entsprechend.
+(2) Daten im Sinne des § 8b Absatz 2 Nummer 4 des Handelsgesetzbuchs sowie die Unterlagen, die dauerhaft hinterlegt werden sollen, sind dem Unternehmensregister unter Verwendung einer von der registerführenden Stelle bestimmten, nach dem Stand der Technik gesicherten Internetverbindung wie folgt elektronisch zu übermitteln:
 
-1.
+1. Jahresfinanzberichte (§ 114 des Wertpapierhandelsgesetzes) oder die in § 328 Absatz 1 Satz 1 des Handelsgesetzbuchs bezeichneten Rechnungslegungsunterlagen eines Unternehmens, das als Inlandsemittent (§ 2 Absatz 14 des Wertpapierhandelsgesetzes) Wertpapiere (§ 2 Absatz 1 des Wertpapierhandelsgesetzes) begibt: in dem einheitlichen elektronischen Berichtsformat nach Maßgabe der Delegierten Verordnung (EU) 2019/815 der Kommission vom 17. Dezember 2018 zur Ergänzung der Richtlinie 2004/109/EG des Europäischen Parlaments und des Rates im Hinblick auf technische Regulierungsstandards für die Spezifikation eines einheitlichen elektronischen Berichtsformats (ABl. L 143 vom 29.5.2019, S. 1; L 145 vom 4.6.2019, S. 85), die zuletzt durch die Delegierte Verordnung (EU) 2022/352 (ABl. L 77 vom 7.3.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung,
 
-2.
+2. Unterlagen der Rechnungslegung einer Kapitalgesellschaft mit Sitz in einem anderen Staat (§ 325a des Handelsgesetzbuchs): im nach dem Recht der Hauptniederlassung maßgeblichen Offenlegungsformat,
 
-3.
+3. Ertragsteuerinformationsberichte (§ 342m des Handelsgesetzbuchs): im Erstellungsformat (§ 342l Absatz 2 des Handelsgesetzbuchs) und
 
-4.
+4. Daten, die nicht von den Nummern 1 bis 3 erfasst werden: im strukturierten Format Extensible Markup Language (XML).
+
+Abweichend von Satz 1 Nummer 4 dürfen bei Unternehmen im Sinne des Satzes 1 Nummer 1 alle nach gesetzlichen Vorschriften offenzulegenden Rechnungslegungsunterlagen in dem einheitlichen elektronischen Berichtsformat im Sinne des Satzes 1 Nummer 1 übermittelt werden. Die Übermittlung der Daten nach Satz 1 oder Satz 2 erfolgt unter Verwendung eines Vertrauensdienstes nach der Verordnung (EU) Nr. 910/2014. Im Übrigen gelten Absatz 1 Satz 3 bis 5 und § 10 Satz 3 entsprechend.
 
 (3) Die Bundesanstalt für Finanzdienstleistungsaufsicht übermittelt die Daten im Sinne des § 8b Absatz 2 Nummer 13 des Handelsgesetzbuchs an das Unternehmensregister elektronisch über eine nach dem Stand der Technik gesicherte Internetverbindung.
 

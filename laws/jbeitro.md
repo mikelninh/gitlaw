@@ -2,7 +2,8 @@
 
 **Abkürzung:** JBeitrO
 **Ausfertigungsdatum:** 1937-03-11
-**Stand:** Neugefasst durch Bek. v. 27.6.2017 I 1926;
+**Stand:** zuletzt geändert durch Art. 12 G v. 20.5.2026 I Nr. 152
+**Hinweis:** Neugefasst durch Bek. v. 27.6.2017 I 1926;
 
 ---
 
@@ -76,7 +77,7 @@ Die Vollstreckung kann gegen jeden durchgeführt werden, der nach den für den b
 
 (1) Für die Vollstreckung gelten nach Maßgabe der Absätze 2 bis 4 folgende Vorschriften sinngemäß:
 
-1. §§ 735 bis 737, 739 bis 741, 743, 745 bis 748, 753 Absatz 4 und 5, §§ 755, 757a, 758, 758a, 759, 761, 762, 764, 765a, 766, 771 bis 776, 778, 779, 781 bis 784, 786, 788, 789, 792, 793, 802a bis 802i, 802j Absatz 1 und 3, §§ 802k bis 827, 828 Absatz 2 und 3, §§ 829 bis 837a, 840 Absatz 1, Absatz 2 Satz 2, §§ 841 bis 886, 899 bis 910 der Zivilprozessordnung,
+1. die §§ 735 bis 737, 739 bis 741, 743, 745 bis 748, 753 Absatz 4 bis 8, die §§ 755, 757a, 758, 758a, 759, 761, 762, 764, 765a, 766, 771 bis 776, 778, 779, 781 bis 784, 786, 788, 789, 792, 793, 802a bis 802i, 802j Absatz 1 und 3, die §§ 802k bis 827, 828 Absatz 2 und 3, die §§ 829, 830 bis 837a, 840 Absatz 1, 2 Satz 2, die §§ 841 bis 886, 899 bis 910 der Zivilprozessordnung,
 
 2. sonstige Vorschriften des Bundesrechts, die die Zwangsvollstreckung aus Urteilen in bürgerlichen Rechtsstreitigkeiten beschränken, sowie
 
@@ -84,13 +85,19 @@ Die Vollstreckung kann gegen jeden durchgeführt werden, der nach den für den b
 
 (2) An die Stelle des Gläubigers tritt die Vollstreckungsbehörde. Bei der Zwangsvollstreckung in Forderungen und andere Vermögensrechte wird der Pfändungs- und der Überweisungsbeschluss von der Vollstreckungsbehörde erlassen. Die Aufforderung zur Abgabe der in § 840 Absatz 1 der Zivilprozessordnung genannten Erklärungen ist in den Pfändungsbeschluss aufzunehmen.
 
-(3) An die Stelle des Gerichtsvollziehers tritt der Vollziehungsbeamte. Der Vollziehungsbeamte wird zur Annahme der Leistung, zur Ausstellung von Empfangsbekenntnissen und zu Vollstreckungshandlungen durch einen schriftlichen Auftrag der Vollstreckungsbehörde ermächtigt. Aufträge, die mit Hilfe automatischer Einrichtungen erstellt werden, werden mit dem Dienstsiegel versehen; einer Unterschrift bedarf es nicht. Der Vollziehungsbeamte hat im Auftrag der Vollstreckungsbehörde auch die in § 840 Absatz 1 der Zivilprozessordnung bezeichneten Erklärungen entgegenzunehmen. Die in § 845 der Zivilprozessordnung bezeichnete Benachrichtigung hat der Vollziehungsbeamte nach den Vorschriften der Zivilprozessordnung über die Zustellung auf Betreiben der Parteien zuzustellen.
+(3) An die Stelle des Gerichtsvollziehers tritt der Vollziehungsbeamte. Der Vollziehungsbeamte wird zur Annahme der Leistung, zur Ausstellung von Empfangsbekenntnissen und zu Vollstreckungshandlungen durch einen schriftlichen oder elektronischen Auftrag der Vollstreckungsbehörde ermächtigt. Aufträge, die mit Hilfe automatischer Einrichtungen erstellt werden, werden mit dem Dienstsiegel versehen; einer Unterschrift bedarf es nicht. Der Vollziehungsbeamte hat im Auftrag der Vollstreckungsbehörde auch die in § 840 Absatz 1 der Zivilprozessordnung bezeichneten Erklärungen entgegenzunehmen. Die in § 845 der Zivilprozessordnung bezeichnete Benachrichtigung hat der Vollziehungsbeamte nach den Vorschriften der Zivilprozessordnung über die Zustellung auf Betreiben der Parteien zuzustellen.
 
 (4) Gepfändete Forderungen sind nicht an Zahlungs statt zu überweisen.
 
 (5) Die Vollstreckungsbehörden dürfen das Bundeszentralamt für Steuern ersuchen, bei den Kreditinstituten die in § 93b Absatz 1 und 1a der Abgabenordnung bezeichneten Daten, ausgenommen die Identifikationsnummer nach § 139b der Abgabenordnung, abzurufen, wenn
 
-1. die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Vollstreckungsschuldner nicht zustellbar ist und a)die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oderb)die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, oderc)die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist; die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, oder die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist;
+1. die Ladung zu dem Termin zur Abgabe der Vermögensauskunft an den Vollstreckungsschuldner nicht zustellbar ist und
+
+a) die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder
+
+b) die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist, oder
+
+c) die Meldebehörde innerhalb von drei Monaten vor Erteilung des Vollstreckungsauftrags die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Vollstreckungsschuldners bekannt ist;
 
 2. der Vollstreckungsschuldner seiner Pflicht zur Abgabe der Vermögensauskunft in dem dem Ersuchen zugrundeliegenden Vollstreckungsverfahren nicht nachkommt oder
 
@@ -101,6 +108,10 @@ Die Vollstreckung kann gegen jeden durchgeführt werden, der nach den für den b
 Die Abnahme der Vermögensauskunft beantragt die Vollstreckungsbehörde bei dem zuständigen Gerichtsvollzieher; die Vollstreckung in unbewegliches Vermögen beantragt sie bei dem zuständigen Amtsgericht. Der Antrag ersetzt den vollstreckbaren Schuldtitel. Eine Zustellung des Antrags an den Schuldner ist nicht erforderlich. Die Vollstreckungsbehörde kann die bei dem zentralen Vollstreckungsgericht nach § 802k Absatz 1 der Zivilprozessordnung verwalteten Vermögensverzeichnisse zu Vollstreckungszwecken abrufen.
 
 ### § 8
+
+(1) Einwendungen, die den beizutreibenden Anspruch selbst, die Haftung für den Anspruch oder die Verpflichtung zur Duldung der Vollstreckung betreffen, sind vom Schuldner gerichtlich geltend zu machen bei Ansprüchen nach § 1 Absatz 1 Nummer 4, 6, 7 nach den Vorschriften über Erinnerungen gegen den Kostenansatz, bei Ansprüchen gegen nichtbeamtete Beisitzer, Vertrauenspersonen, Rechtsanwälte, Zeugen, Sachverständige und mittellose Personen (§ 1 Absatz 1 Nummer 8) nach den Vorschriften über die Feststellung eines Anspruchs dieser Personen, bei Ansprüchen nach § 1 Absatz 1 Nummer 9 nach den Vorschriften über Erinnerungen gegen den Festsetzungsbeschluss. Die Einwendung, dass mit einer Gegenforderung aufgerechnet worden sei, ist in diesen Verfahren nur zulässig, wenn die Gegenforderung anerkannt oder gerichtlich festgestellt ist. Das Gericht kann anordnen, dass die Beitreibung bis zum Erlass der Entscheidung gegen oder ohne Sicherheitsleistung eingestellt werde und dass die Vollstreckungsmaßregeln gegen Sicherheitsleistung aufzuheben seien.
+
+(2) Für Einwendungen, die auf Grund der §§ 781 bis 784, 786 der Zivilprozessordnung erhoben werden, gelten die Vorschriften der §§ 767, 769, 770 der Zivilprozessordnung sinngemäß. Für die Klage ist das Gericht zuständig, in dessen Bezirk die Vollstreckung stattgefunden hat.
 
 ### § 9
 

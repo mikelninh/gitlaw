@@ -40,6 +40,8 @@ Der Grundstückseigentümer kann die Bestellung einer Dienstbarkeit nach § 3 ve
 
 3. der Eigentümer der Anlage auf Aufforderung des Grundstückseigentümers die Bestellung der Dienstbarkeit abgelehnt oder sich in einem Zeitraum von sechs Monaten nach Zugang der Aufforderung nicht erklärt hat.
 
+Wird die Anlage seit mindestens zwei Jahren nicht genutzt, so ist zu vermuten, daß eine Nutzung auch in Zukunft nicht stattfinden wird.
+
 ### § 6 — Bestehenbleiben in der Zwangsvollstreckung
 
 Eine nach § 3 Abs. 1 bestellte Dienstbarkeit bleibt im Falle einer Zwangsversteigerung in das Grundstück auch dann bestehen, wenn sie bei der Feststellung des geringsten Gebots nicht berücksichtigt ist. Satz 1 ist auf Zwangsversteigerungsverfahren, die nach Ablauf des 31. Dezember 2005 beantragt werden, nicht anzuwenden.
@@ -76,6 +78,8 @@ Der Grundstückseigentümer kann vom Eigentümer der Anlage verlangen, daß dies
 
 2. eine hierfür gesetzte angemessene Frist fruchtlos verstrichen ist.
 
+Der Eigentümer der Anlage kann vom Grundstückseigentümer Ersatz der Hälfte seiner für die Beseitigung der Anlage erforderlichen Aufwendungen verlangen, die ihm nach der Aufforderung zu deren Beseitigung entstanden sind.
+
 (3) Derjenige, von dem Aufwendungsersatz verlangt wird, kann von dem anderen Teil verlangen, daß dieser über die Beseitigung der Anlage Rechenschaft ablegt.
 
 (4) Die Ansprüche aus den Absätzen 1 und 2 verjähren nach dem Ablauf des 31. Dezember 2000. Die Verjährung wird unterbrochen, wenn ein Rechtsstreit über den Anspruch auf Bestellung der Dienstbarkeit rechtshängig wird.
@@ -109,6 +113,8 @@ Wer durch den in § 12 bestimmten Eigentumsübergang einen Rechtsverlust erleide
 1. sie den Grundstückseigentümer von Besitz und Nutzung seines Grundstücks ausschließen oder
 
 2. die Fläche, die für die Nutzung der Anlage nicht erforderlich ist, für den Grundstückseigentümer baulich oder wirtschaftlich nicht nutzbar ist,
+
+kann der Ankauf des Grundstücks durch den Eigentümer der Anlage nach Maßgabe des Sachenrechtsbereinigungsgesetzes verlangt werden. Jeder der Beteiligten (Grundstückseigentümer und Anlageneigentümer) ist zur Ausübung des Anspruchs berechtigt.
 
 (2) Der Kaufpreis ist nach dem ungeteilten Bodenwert des Grundstücks zu bestimmen.
 

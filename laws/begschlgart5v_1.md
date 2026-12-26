@@ -1,5 +1,4 @@
-# Erste Verordnung zu Artikel V des Zweiten Gesetzes zur Änderung des
-Bundesentschädigungsgesetzes (BEG-Schlußgesetz)
+# Erste Verordnung zu Artikel V des Zweiten Gesetzes zur Änderung des Bundesentschädigungsgesetzes (BEG-Schlußgesetz)
 
 **Abkürzung:** BEGSchlGArt5V 1
 **Ausfertigungsdatum:** 1974-07-16

@@ -86,6 +86,8 @@ Für Portale, die sich bereits vor dem 1. November 2015 im Betrieb befanden, gil
 
 2. die zur Zulassung erforderlichen Unterlagen nicht innerhalb von sechs Wochen nach Aufforderung durch die Zulassungsbehörde bei dieser eingereicht
 
+werden. Mit der bestandskräftigen Entscheidung über die Zulassung endet die vorläufige Zulassung.
+
 ### § 7 — Inkrafttreten
 
 Diese Verordnung tritt am 1. November 2015 in Kraft.

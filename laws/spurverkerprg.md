@@ -1,5 +1,4 @@
-# Gesetz über den Bau und den Betrieb von Versuchsanlagen zur Erprobung von
-Techniken für den spurgeführten Verkehr
+# Gesetz über den Bau und den Betrieb von Versuchsanlagen zur Erprobung von Techniken für den spurgeführten Verkehr
 
 **Abkürzung:** SpurVerkErprG
 **Ausfertigungsdatum:** 1976-01-29
@@ -34,6 +33,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 Die Planfeststellung wird von der örtlich zuständigen Bundesbahndirektion durchgeführt. Bestehen zwischen der Anhörungsbehörde oder einer anderen beteiligten Behörde und der Bundesbahndirektion Meinungsverschiedenheiten, wird der Plan vom Bundesministerium für Verkehr und digitale Infrastruktur festgestellt.
 
 ### § 5 — Planfeststellungsverfahren
+
+Im übrigen gelten für die Planfeststellung, für das Verfahren bei der Planfeststellung und für die vorzeitige Besitzeinweisung § 17 Abs. 4, 6 und 7, die §§ 18, 18a Abs. 4, 5 und 6, §§ 18b, 18c Abs. 1, §§ 18d bis 18f Abs. 6 des Bundesfernstraßengesetzes in der Fassung der Bekanntmachung vom 1. Oktober 1974 (Bundesgesetzbl. I S. 2413), zuletzt geändert durch Artikel 26 des Zuständigkeitslockerungsgesetzes vom 10. März 1975 (Bundesgesetzbl. I S. 685), sinngemäß.
 
 ### § 6 — Kreuzungen mit anderen Eisenbahnen und mit Straßen
 
@@ -110,6 +111,8 @@ Stellt der Betreiber fest, daß der Erprobungszweck der Anlage entfallen ist ode
 -
 
 ### § 15 — Fortgeltung anderer Gesetze
+
+Das Bundesbahngesetz vom 13. Dezember 1951 (Bundesgesetzbl. I S. 955), zuletzt geändert durch Artikel 2 § 2 des Vierten Gesetzes zur Änderung des Gesetzes über das Bundesverfassungsgericht vom 21. Dezember 1970 (Bundesgesetzbl. I S. 1765), sowie die Eisenbahngesetze der Länder bleiben unberührt.
 
 ### § 16 — Berlin-Klausel
 

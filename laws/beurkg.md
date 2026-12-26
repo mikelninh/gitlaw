@@ -2,7 +2,7 @@
 
 **Abkürzung:** BeurkG
 **Ausfertigungsdatum:** 1969-08-28
-**Stand:** Zuletzt geändert durch Art. 5 G v. 8.10.2023 I Nr. 271
+**Stand:** Zuletzt geändert durch Art. 3 G v. 10.12.2025 I Nr. 320
 
 ---
 
@@ -44,6 +44,8 @@ Eine Beurkundung ist nicht deshalb unwirksam, weil der Notar sie außerhalb sein
 
 9. Angelegenheiten einer Gesellschaft, an der der Notar mit mehr als fünf vom Hundert der Stimmrechte oder mit einem anteiligen Betrag des Haftkapitals von mehr als 2 500 Euro beteiligt ist.
 
+Der Notar hat vor der Beurkundung nach einer Vorbefassung im Sinne des Satzes 1 Nummer 7 zu fragen und in der Urkunde die Antwort zu vermerken.
+
 (2) Handelt es sich um eine Angelegenheit mehrerer Personen und ist der Notar früher in dieser Angelegenheit als gesetzlicher Vertreter oder Bevollmächtigter tätig gewesen oder ist er für eine dieser Personen in anderer Sache als Bevollmächtigter tätig, so soll er vor der Beurkundung darauf hinweisen und fragen, ob er die Beurkundung gleichwohl vornehmen soll. In der Urkunde soll er vermerken, daß dies geschehen ist.
 
 (3) Absatz 2 gilt entsprechend, wenn es sich handelt um
@@ -53,6 +55,8 @@ Eine Beurkundung ist nicht deshalb unwirksam, weil der Notar sie außerhalb sein
 2. Angelegenheiten einer Gemeinde oder eines Kreises, deren Organ der Notar angehört,
 
 3. Angelegenheiten einer als Körperschaft des öffentlichen Rechts anerkannten Religions- oder Weltanschauungsgemeinschaft oder einer als Körperschaft des öffentlichen Rechts anerkannten Teilorganisation einer solchen Gemeinschaft, deren Organ der Notar angehört.
+
+In den Fällen des Satzes 1 Nummer 2 und 3 ist Absatz 1 Satz 1 Nummer 6 nicht anwendbar.
 
 ### § 4 — Ablehnung der Beurkundung
 
@@ -80,6 +84,8 @@ Der Notar soll die Beurkundung ablehnen, wenn sie mit seinen Amtspflichten nicht
 
 4. ein Vertreter, der für eine der in den Nummern 1 bis 3 bezeichneten Personen handelt,
 
+an der Beurkundung beteiligt ist.
+
 (2) An der Beurkundung beteiligt sind die Erschienenen, deren im eigenen oder fremden Namen abgegebene Erklärungen beurkundet werden sollen.
 
 ### § 7 — Beurkundungen zugunsten des Notars oder seiner Angehörigen
@@ -93,6 +99,8 @@ Die Beurkundung von Willenserklärungen ist insoweit unwirksam, als diese darauf
 2a. seinem Lebenspartner oder früheren Lebenspartner oder
 
 3. einer Person, die mit ihm in gerader Linie verwandt oder verschwägert oder in der Seitenlinie bis zum dritten Grade verwandt oder bis zum zweiten Grade verschwägert ist oder war,
+
+einen rechtlichen Vorteil zu verschaffen.
 
 ## Unterabschnitt 2: Niederschrift
 
@@ -109,6 +117,8 @@ Die Beurkundung von Willenserklärungen ist insoweit unwirksam, als diese darauf
 1. die Bezeichnung des Notars und der Beteiligten sowie
 
 2. die Erklärungen der Beteiligten.
+
+Erklärungen in einem Schriftstück, auf das in der Niederschrift verwiesen und das dieser beigefügt wird, gelten als in der Niederschrift selbst enthalten. Satz 2 gilt entsprechend, wenn die Beteiligten unter Verwendung von Karten, Zeichnungen oder Abbildungen Erklärungen abgeben.
 
 (2) Die Niederschrift soll Ort und Tag der Verhandlung enthalten.
 
@@ -216,7 +226,13 @@ Erfolgt die Beurkundung mittels Videokommunikation, soll sich der Notar Gewisshe
 
 1. eines elektronischen Identitätsnachweises nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes, der auf dem Vertrauensniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (ABl. L 257 vom 28.8.2014, S. 73; L 23 vom 29.1.2015, S. 19; L 155 vom 14.6.2016, S. 44) notifiziert wurde, oder
 
-2. eines elektronischen Identifizierungsmittels, das von einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde und dasa)für die Zwecke der grenzüberschreitenden Authentifizierung nach Artikel 6 der Verordnung (EU) Nr. 910/2014 anerkannt ist undb)auf dem Vertrauensniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 notifiziert wurde. für die Zwecke der grenzüberschreitenden Authentifizierung nach Artikel 6 der Verordnung (EU) Nr. 910/2014 anerkannt ist und auf dem Vertrauensniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 notifiziert wurde.
+2. eines elektronischen Identifizierungsmittels, das von einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt wurde und das
+
+a) für die Zwecke der grenzüberschreitenden Authentifizierung nach Artikel 6 der Verordnung (EU) Nr. 910/2014 anerkannt ist und
+
+b) auf dem Vertrauensniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 notifiziert wurde.
+
+Das dem Notar zu übermittelnde Lichtbild ist mit Zustimmung des betreffenden Beteiligten nebst Vornamen, Familienname, Tag der Geburt, ausstellendem Staat, Dokumentenart, Gültigkeitsdauer sowie derjenigen Daten, die zur Überprüfung der Echtheit des Dokuments erforderlich sind, aus dem elektronischen Speicher- und Verarbeitungsmedium eines von der Bundesrepublik Deutschland ausgegebenen Personalausweises, Passes oder elektronischen Aufenthaltstitels oder eines amtlichen Ausweises oder Passes eines anderen Staates, mit dem die Pass- und Ausweispflicht im Inland erfüllt wird, auszulesen. Sofern ein Beteiligter dem Notar bekannt ist, ist die elektronische Übermittlung eines Lichtbildes nicht erforderlich.
 
 ### § 16d — (weggefallen)
 
@@ -239,6 +255,8 @@ Erfolgt die Beurkundung mittels Videokommunikation, soll sich der Notar Gewisshe
 1. die rechtsgeschäftlichen Erklärungen des Verbrauchers von diesem persönlich oder durch eine Vertrauensperson vor dem Notar abgegeben werden und
 
 2. der Verbraucher ausreichend Gelegenheit erhält, sich vorab mit dem Gegenstand der Beurkundung auseinanderzusetzen; bei Verbraucherverträgen, die der Beurkundungspflicht nach § 311b Absatz 1 Satz 1 und Absatz 3 des Bürgerlichen Gesetzbuchs unterliegen, soll dem Verbraucher der beabsichtigte Text des Rechtsgeschäfts vom beurkundenden Notar oder einem Notar, mit dem sich der beurkundende Notar zur gemeinsamen Berufsausübung verbunden hat, zur Verfügung gestellt werden. Dies soll im Regelfall zwei Wochen vor der Beurkundung erfolgen. Wird diese Frist unterschritten, sollen die Gründe hierfür in der Niederschrift angegeben werden.
+
+Weitere Amtspflichten des Notars bleiben unberührt.
 
 (3) Kommt ausländisches Recht zur Anwendung oder bestehen darüber Zweifel, so soll der Notar die Beteiligten darauf hinweisen und dies in der Niederschrift vermerken. Zur Belehrung über den Inhalt ausländischer Rechtsordnungen ist er nicht verpflichtet.
 
@@ -383,6 +401,8 @@ Hat der Notar die Niederschrift über die Errichtung einer Verfügung von Todes 
 1. die Bezeichnung des Notars sowie
 
 2. den Bericht über seine Wahrnehmungen.
+
+Der Bericht des Notars in einem Schriftstück, auf das in der Niederschrift verwiesen und das dieser beigefügt wird, gilt als in der Niederschrift selbst enthalten. Satz 2 gilt entsprechend, wenn der Notar unter Verwendung von Karten, Zeichnungen oder Abbildungen seinen Bericht erstellt.
 
 (2) In der Niederschrift sollen Ort und Tag der Wahrnehmungen des Notars sowie Ort und Tag der Errichtung der Urkunde angegeben werden.
 
@@ -553,6 +573,8 @@ Die Ausfertigung erteilt, soweit bundes- oder landesrechtlich nichts anderes bes
 1. bei Niederschriften über Willenserklärungen jeder, der eine Erklärung im eigenen Namen abgegeben hat oder in dessen Namen eine Erklärung abgegeben worden ist,
 
 2. bei anderen Niederschriften jeder, der die Aufnahme der Urkunde beantragt hat,
+
+sowie die Rechtsnachfolger dieser Personen.
 
 (2) Die in Absatz 1 genannten Personen können gemeinsam in der Niederschrift oder durch besondere Erklärung gegenüber der zuständigen Stelle etwas anderes bestimmen.
 

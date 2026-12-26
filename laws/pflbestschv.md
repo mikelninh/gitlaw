@@ -13,7 +13,32 @@ Diese Verordnung regelt den Schutz von Beständen zur Erzeugung oder zum Erhalt 
 
 Im Sinne dieser Verordnung sind
 
-1. besondere unionsgeregelte Nicht-Quarantäneschadorganismen: a)Feuerbrand: die durch den Schadorganismus Erwinia amylovora (Burril) Winslow et al. hervorgerufene Krankheit insbesondere bei Wirtspflanzen folgender Art bzw. Gattungen: Amelanchier Medik.FelsenbirneAronia Medik.ApfelbeereChaenomeles Lindl.Zier- oder ScheinquitteCotoneaster Medik.ZwergmispelCrataegus Tourn. ex L.Weiß- oder RotdornCydonia Mill.QuitteEriobotrya Lindl.WollmispelMalus Mill.ApfelMespilus Bosc ex SpachMispelPhotinia davidiana DecneGlanzmispelPyracantha M. Roem.FeuerdornPyrus L.BirneSorbus L.Mehlbeere, Eberescheb)Scharka: die durch den Schadorganismus Plum pox virus hervorgerufene Krankheit bei Wirtspflanzen der Gattung Prunus L.;c)Birnenverfall: die durch den Schadorganismus Candidatus Phytoplasma pyri hervorgerufene Krankheit bei Wirtspflanzen der Gattung Pyrus L.;d)Apfeltriebsucht: die durch den Schadorganismus Candidatus Phytoplasma mali hervorgerufene Krankheit bei Wirtspflanzen der Gattung Malus MILL.;e)Europäische Steinobstvergilbung: die durch den Schadorganismus Candidatus Phytoplasma prunorum hervorgerufene Krankheit bei Wirtspflanzen der Gattung Prunus L.; Feuerbrand: die durch den Schadorganismus Erwinia amylovora (Burril) Winslow et al. hervorgerufene Krankheit insbesondere bei Wirtspflanzen folgender Art bzw. Gattungen: Amelanchier Medik.FelsenbirneAronia Medik.ApfelbeereChaenomeles Lindl.Zier- oder ScheinquitteCotoneaster Medik.ZwergmispelCrataegus Tourn. ex L.Weiß- oder RotdornCydonia Mill.QuitteEriobotrya Lindl.WollmispelMalus Mill.ApfelMespilus Bosc ex SpachMispelPhotinia davidiana DecneGlanzmispelPyracantha M. Roem.FeuerdornPyrus L.BirneSorbus L.Mehlbeere, Eberesche Scharka: die durch den Schadorganismus Plum pox virus hervorgerufene Krankheit bei Wirtspflanzen der Gattung Prunus L.; Birnenverfall: die durch den Schadorganismus Candidatus Phytoplasma pyri hervorgerufene Krankheit bei Wirtspflanzen der Gattung Pyrus L.; Apfeltriebsucht: die durch den Schadorganismus Candidatus Phytoplasma mali hervorgerufene Krankheit bei Wirtspflanzen der Gattung Malus MILL.; Europäische Steinobstvergilbung: die durch den Schadorganismus Candidatus Phytoplasma prunorum hervorgerufene Krankheit bei Wirtspflanzen der Gattung Prunus L.;
+1. besondere unionsgeregelte Nicht-Quarantäneschadorganismen:
+
+a) Feuerbrand: die durch den Schadorganismus Erwinia amylovora (Burril) Winslow et al. hervorgerufene Krankheit insbesondere bei Wirtspflanzen folgender Art bzw. Gattungen:
+
+| Amelanchier Medik. | Felsenbirne |
+| --- | --- |
+| Aronia Medik. | Apfelbeere |
+| Chaenomeles Lindl. | Zier- oder Scheinquitte |
+| Cotoneaster Medik. | Zwergmispel |
+| Crataegus Tourn. ex L. | Weiß- oder Rotdorn |
+| Cydonia Mill. | Quitte |
+| Eriobotrya Lindl. | Wollmispel |
+| Malus Mill. | Apfel |
+| Mespilus Bosc ex Spach | Mispel |
+| Photinia davidiana Decne | Glanzmispel |
+| Pyracantha M. Roem. | Feuerdorn |
+| Pyrus L. | Birne |
+| Sorbus L. | Mehlbeere, Eberesche |
+
+b) Scharka: die durch den Schadorganismus Plum pox virus hervorgerufene Krankheit bei Wirtspflanzen der Gattung Prunus L.;
+
+c) Birnenverfall: die durch den Schadorganismus Candidatus Phytoplasma pyri hervorgerufene Krankheit bei Wirtspflanzen der Gattung Pyrus L.;
+
+d) Apfeltriebsucht: die durch den Schadorganismus Candidatus Phytoplasma mali hervorgerufene Krankheit bei Wirtspflanzen der Gattung Malus MILL.;
+
+e) Europäische Steinobstvergilbung: die durch den Schadorganismus Candidatus Phytoplasma prunorum hervorgerufene Krankheit bei Wirtspflanzen der Gattung Prunus L.;
 
 2. Bestände zur Erzeugung oder zum Erhalt von Obstanbaumaterial: Bestände, die zur Erhaltung, Erzeugung von Obstanbaumaterial der Gattungen Cydonia Mill., Malus Mill., Prunus L. oder Pyrus L. im Sinne des § 2 Nummer 1 Buchstabe b in Verbindung mit Anlage 1 Abschnitt C der Anbaumaterialverordnung bestimmt sind;
 
@@ -32,6 +57,8 @@ Die zuständige Behörde kann im Umfeld von Beständen zur Erzeugung oder zum Er
 4. der Biologie des jeweiligen besonderen unionsgeregelten Nicht-Quarantäneschadorganismus und
 
 5. der damit einhergehenden Risiken für die Gesundheit und die Qualität von Pflanzen
+
+Maßnahmen nach § 5 Absatz 1 angeordnet werden können.
 
 ### § 4 — Untersuchungen
 

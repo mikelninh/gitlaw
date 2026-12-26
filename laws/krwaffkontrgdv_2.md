@@ -1,5 +1,4 @@
-# Zweite Verordnung zur Durchführung des Gesetzes über die Kontrolle von
-Kriegswaffen
+# Zweite Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen
 
 **Abkürzung:** KrWaffKontrGDV 2
 **Ausfertigungsdatum:** 1961-06-01
@@ -83,8 +82,7 @@ Auf Grund des § 11 Abs. 4, § 12 Abs. 7 und § 14 Abs. 7 des Gesetzes über die
 
 (2) § 1 Abs. 2 gilt entsprechend.
 
-### § 4 — Antrag auf Erteilung einer Genehmigung zur Beförderung
-innerhalb des Bundesgebietes
+### § 4 — Antrag auf Erteilung einer Genehmigung zur Beförderung innerhalb des Bundesgebietes
 
 (1) Der Antrag auf Erteilung einer Genehmigung zur Beförderung von Kriegswaffen innerhalb des Bundesgebietes (§ 3 Abs. 1 und 2 des Gesetzes) muß folgende Angaben enthalten:
 
@@ -114,8 +112,7 @@ innerhalb des Bundesgebietes
 
 (3) § 1 Abs. 2 gilt entsprechend.
 
-### § 5 — Antrag auf Erteilung einer Genehmigung zur Beförderung
-außerhalb des Bundesgebietes
+### § 5 — Antrag auf Erteilung einer Genehmigung zur Beförderung außerhalb des Bundesgebietes
 
 (1) Der Antrag auf Erteilung einer Genehmigung zur Beförderung von Kriegswaffen außerhalb des Bundesgebietes muß folgende Angaben enthalten:
 
@@ -165,6 +162,8 @@ außerhalb des Bundesgebietes
 
 3. den voraussichtlichen Endverbleib.
 
+Unterlagen, die sich auf diese Angaben beziehen, hat der Antragsteller auf Verlangen vorzulegen.
+
 (4) § 1 Abs. 2 gilt entsprechend.
 
 ### § 6 — Antragsform
@@ -182,6 +181,8 @@ a) in den Fällen der Beförderung von Kriegswaffen innerhalb des Bundesgebietes
 b) in den Fällen der Beförderung von Kriegswaffen zum Zwecke der Einfuhr der Antrag des Empfängers nach § 3,
 
 c) in den Fällen der Beförderung von Kriegswaffen zum Zwecke der Ausfuhr der Antrag des Absenders nach § 2
+
+spätestens mit dem Antrag auf Genehmigung der Beförderung nach § 4 gestellt werden.
 
 (2) In den Fällen der Überlassung und des Erwerbs der tatsächlichen Gewalt über Kriegswaffen sollen der Antrag desjenigen, der die tatsächliche Gewalt überlassen will, und der Antrag desjenigen, der die tatsächliche Gewalt erwerben will, gleichzeitig gestellt werden.
 

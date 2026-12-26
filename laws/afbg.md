@@ -2,7 +2,8 @@
 
 **Abkürzung:** AFBG
 **Ausfertigungsdatum:** 1996-04-23
-**Stand:** Neugefasst durch Bek. v. 12.8.2020 I 1936;
+**Stand:** zuletzt geändert durch Art. 15 G v. 17.7.2023 I Nr. 191
+**Hinweis:** Neugefasst durch Bek. v. 12.8.2020 I 1936;
 
 ---
 
@@ -16,19 +17,41 @@ Ziel der individuellen Förderung nach diesem Gesetz ist es, Teilnehmerinnen und
 
 (1) Förderfähig ist die Teilnahme an Fortbildungsmaßnahmen öffentlicher und privater Träger, die in einer fachlichen Richtung gezielt auf folgende Fortbildungsziele vorbereiten:
 
-1. Fortbildungsabschlüsse zu öffentlich-rechtlich geregelten Prüfungen auf der Grundlage a)der §§ 53 bis 53d und 54 des Berufsbildungsgesetzes,b)der §§ 42 bis 42d, 42f, 45 und 51a der Handwerksordnung oderc)der nach § 122 Absatz 2 bis 4 der Handwerksordnung weiter anzuwendenden Prüfungsregelungen, der §§ 53 bis 53d und 54 des Berufsbildungsgesetzes, der §§ 42 bis 42d, 42f, 45 und 51a der Handwerksordnung oder der nach § 122 Absatz 2 bis 4 der Handwerksordnung weiter anzuwendenden Prüfungsregelungen,
+1. Fortbildungsabschlüsse zu öffentlich-rechtlich geregelten Prüfungen auf der Grundlage
+
+a) der §§ 53 bis 53d und 54 des Berufsbildungsgesetzes,
+
+b) der §§ 42 bis 42d, 42f, 45 und 51a der Handwerksordnung oder
+
+c) der nach § 122 Absatz 2 bis 4 der Handwerksordnung weiter anzuwendenden Prüfungsregelungen,
 
 2. gleichwertige Fortbildungsabschlüsse nach bundes- oder landesrechtlichen Regelungen oder
 
 3. gleichwertige Fortbildungsabschlüsse an anerkannten Ergänzungsschulen auf der Grundlage staatlich genehmigter Prüfungsordnungen.
 
+Liegen keine bundes- oder landesrechtlichen Regelungen vor, ist auch die Teilnahme an Fortbildungsmaßnahmen förderfähig, die auf gleichwertige Fortbildungsabschlüsse nach den Weiterbildungsempfehlungen der Deutschen Krankenhausgesellschaft vorbereiten.
+
 (2) Maßnahmen, deren Durchführung nicht öffentlich-rechtlichen Vorschriften unterliegt, müssen nach der Dauer der Maßnahme, der Gestaltung des Lehrplans, den Unterrichtsmethoden, der Ausbildung und Berufserfahrung der Lehrkräfte und den Lehrgangsbedingungen eine erfolgreiche berufliche Fortbildung erwarten lassen. Dies wird in der Regel angenommen, sofern keine Umstände vorliegen, die der Eignung der Maßnahme zur Vorbereitung auf die Abschlussprüfung nach Absatz 1 entgegenstehen.
 
 (3) Maßnahmen sind förderfähig
 
-1. in Vollzeitform, wenn a)sie mindestens 400 Unterrichtsstunden umfassen (Mindestdauer),b)sie innerhalb von 36 Kalendermonaten abgeschlossen werden (maximaler Vollzeit-Zeitrahmen) undc)in der Regel in jeder Woche an vier Werktagen mindestens 25 Unterrichtsstunden stattfinden (Vollzeit-Fortbildungsdichte); sie mindestens 400 Unterrichtsstunden umfassen (Mindestdauer), sie innerhalb von 36 Kalendermonaten abgeschlossen werden (maximaler Vollzeit-Zeitrahmen) und in der Regel in jeder Woche an vier Werktagen mindestens 25 Unterrichtsstunden stattfinden (Vollzeit-Fortbildungsdichte);
+1. in Vollzeitform, wenn
 
-2. in Teilzeitform, wenn a)sie mindestens 400 Unterrichtsstunden umfassen (Mindestdauer),b)sie innerhalb von 48 Kalendermonaten abgeschlossen werden (maximaler Teilzeit-Zeitrahmen) undc)im Durchschnitt mindestens 18 Unterrichtsstunden je Monat stattfinden (Teilzeit-Fortbildungsdichte). sie mindestens 400 Unterrichtsstunden umfassen (Mindestdauer), sie innerhalb von 48 Kalendermonaten abgeschlossen werden (maximaler Teilzeit-Zeitrahmen) und im Durchschnitt mindestens 18 Unterrichtsstunden je Monat stattfinden (Teilzeit-Fortbildungsdichte).
+a) sie mindestens 400 Unterrichtsstunden umfassen (Mindestdauer),
+
+b) sie innerhalb von 36 Kalendermonaten abgeschlossen werden (maximaler Vollzeit-Zeitrahmen) und
+
+c) in der Regel in jeder Woche an vier Werktagen mindestens 25 Unterrichtsstunden stattfinden (Vollzeit-Fortbildungsdichte);
+
+2. in Teilzeitform, wenn
+
+a) sie mindestens 400 Unterrichtsstunden umfassen (Mindestdauer),
+
+b) sie innerhalb von 48 Kalendermonaten abgeschlossen werden (maximaler Teilzeit-Zeitrahmen) und
+
+c) im Durchschnitt mindestens 18 Unterrichtsstunden je Monat stattfinden (Teilzeit-Fortbildungsdichte).
+
+Abweichend von Satz 1 Nummer 2 Buchstabe a und b sind Maßnahmen, die auf Fortbildungsabschlüsse zu öffentlich-rechtlich geregelten Prüfungen auf Grundlage des § 53b des Berufsbildungsgesetzes oder des § 42b der Handwerksordnung sowie auf gleichwertige Fortbildungsabschlüsse vorbereiten, in Teilzeitform förderfähig, wenn sie mindestens 200 Unterrichtsstunden umfassen und innerhalb von 36 Kalendermonaten abgeschlossen werden.
 
 (4) Jeweils 45 Minuten einer Lehrveranstaltung gelten als Unterrichtsstunde. Förderfähige Unterrichtsstunden sind physische und virtuelle Präsenzlehrveranstaltungen, deren Inhalte in der Prüfungsregelung verbindlich vorgegeben sind. In förderfähigen Unterrichtsstunden müssen die nach den Fortbildungsregelungen und Lehrplänen vorgesehenen beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten durch hierzu qualifizierte Lehrkräfte planmäßig geordnet vermittelt werden. Förderfähig ist nur die für das Erreichen des jeweiligen Fortbildungsziels angemessene Anzahl von Unterrichtsstunden. Zusätzlich werden die im Lehrplan des Bildungsträgers verbindlich vorgesehenen Klausurenkurse und Prüfungssimulationen mit bis zu 10 Prozent der nach diesem Gesetz förderfähigen Gesamtstunden der Unterrichtsstunden, höchstens aber 50 Stunden, als förderfähig anerkannt.
 
@@ -48,6 +71,8 @@ Der Träger muss für die Durchführung der Fortbildungsmaßnahme geeignet sein.
 
 2. ein System zur Sicherung der Qualität anwendet und
 
+auch im Übrigen keine Umstände vorliegen, die der Eignung des Trägers oder der Einrichtung entgegenstehen.
+
 ### § 3 — Ausschluss der Förderung
 
 Die Teilnahme an einer Maßnahme wird nach diesem Gesetz nicht gefördert, wenn
@@ -63,6 +88,8 @@ Die Teilnahme an einer Maßnahme wird nach diesem Gesetz nicht gefördert, wenn
 5. Leistungen zur Rehabilitation nach den für einen Rehabilitationsträger im Sinne des Neunten Buches Sozialgesetzbuch geltenden Vorschriften erbracht werden oder
 
 6. Qualifizierungsgeld nach dem Dritten Buch Sozialgesetzbuch geleistet wird.
+
+Der Anspruch auf Förderung nach diesem Gesetz ist auf die Leistungen zum Lebensunterhalt beschränkt, wenn die Kosten der Maßnahme nach dem Dritten Buch Sozialgesetzbuch für Personen ohne Vorbeschäftigungszeit übernommen werden.
 
 ### § 4 — Fernunterrichtslehrgänge
 
@@ -97,6 +124,8 @@ Förderung als Teilzeitmaßnahme wird für die Teilnahme an einem Fernunterricht
 1. inhaltlich einem im Fortbildungsplan angegebenen Maßnahmeabschnitt entspricht oder
 
 2. einen im Fortbildungsplan angegebenen Maßnahmeabschnitt, der nicht mehr angeboten wird, weitgehend ersetzt
+
+und die geänderte Gesamtmaßnahme weiterhin die Fördervoraussetzungen des § 2 Absatz 3 erfüllt und die Förderungshöchstdauer nach § 11 Absatz 1 und 2 nicht überschritten wird.
 
 ### § 7 — Kündigung, Abbruch, Unterbrechung und Wiederholung
 
@@ -160,6 +189,8 @@ Förderung als Teilzeitmaßnahme wird für die Teilnahme an einem Fernunterricht
 
 2. rechtmäßig erwerbstätig waren.
 
+Als Erwerbstätigkeit gilt auch die Zeit in einem Berufsausbildungsverhältnis in einem nach dem Berufsbildungsgesetz und der Handwerksordnung anerkannten Ausbildungsberuf oder einem vergleichbaren Berufsausbildungsverhältnis.
+
 (4) Teilnehmer, die nach Absatz 1 oder 2 als Ehegatten oder Lebenspartner persönlich förderungsberechtigt sind, verlieren den Anspruch auf Förderung nicht dadurch, dass sie dauernd getrennt leben oder die Ehe oder Lebenspartnerschaft aufgelöst worden ist, wenn sie sich weiterhin rechtmäßig in Deutschland aufhalten.
 
 (5) Rechts- und Verwaltungsvorschriften, nach denen anderen Ausländern Förderung zu leisten ist, bleiben unberührt.
@@ -173,6 +204,8 @@ Förderung als Teilzeitmaßnahme wird für die Teilnahme an einem Fernunterricht
 1. ein Abschluss in einem nach § 4 des Berufsbildungsgesetzes oder nach § 25 der Handwerksordnung anerkannten Ausbildungsberuf oder in einem vergleichbaren bundes- oder landesrechtlich geregelten Beruf oder
 
 2. ein Fortbildungsabschluss im Sinne des § 2 Absatz 1.
+
+Die Förderung wird hinsichtlich des nach Satz 1 zu erwerbenden Abschlusses unter dem Vorbehalt der Einstellung und Rückforderung geleistet. Vor dem Erwerb eines für die Prüfungszulassung erforderlichen Abschlusses nach Satz 4 Nummer 1 ist eine Förderung mit einem Unterhaltsbeitrag nach § 10 Absatz 2 ausgeschlossen.
 
 (3) Förderung wird auch geleistet, wenn die Berufspraxis, die für die Prüfungszulassung zusätzlich zu einem Abschluss erforderlich ist, noch bis zum letzten Unterrichtstag der Maßnahme erworben werden kann und die konkrete Möglichkeit hierzu nachgewiesen wird.
 
@@ -204,11 +237,23 @@ Förderung als Teilzeitmaßnahme wird für die Teilnahme an einem Fernunterricht
 
 (2) Abweichend von Absatz 1 wird die Förderungshöchstdauer angemessen verlängert, sofern
 
-1. dies gerechtfertigt ist durch a)eine Schwangerschaft,b)die Erziehung und Pflege eines Kindes bis zur Vollendung des vierzehnten Lebensjahres,c)die Betreuung eines behinderten Kindes,d)eine Behinderung oder schwere Krankheit des Teilnehmers oder der Teilnehmerin,e)die Pflege eines oder einer pflegebedürftigen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch mindestens in den Pflegegrad 3 eingestuft ist, eine Schwangerschaft, die Erziehung und Pflege eines Kindes bis zur Vollendung des vierzehnten Lebensjahres, die Betreuung eines behinderten Kindes, eine Behinderung oder schwere Krankheit des Teilnehmers oder der Teilnehmerin, die Pflege eines oder einer pflegebedürftigen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch mindestens in den Pflegegrad 3 eingestuft ist,
+1. dies gerechtfertigt ist durch
+
+a) eine Schwangerschaft,
+
+b) die Erziehung und Pflege eines Kindes bis zur Vollendung des vierzehnten Lebensjahres,
+
+c) die Betreuung eines behinderten Kindes,
+
+d) eine Behinderung oder schwere Krankheit des Teilnehmers oder der Teilnehmerin,
+
+e) die Pflege eines oder einer pflegebedürftigen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch mindestens in den Pflegegrad 3 eingestuft ist,
 
 2. andere besondere Umstände des Einzelfalles dies rechtfertigen oder
 
 3. die längere Dauer der Vorbereitung auf das Fortbildungsziel rechtlich vorgeschrieben ist.
+
+In den Fällen der Nummern 1 und 2 darf die Förderungshöchstdauer längstens um zwölf Kalendermonate verlängert werden.
 
 (3) Der Unterhaltsbeitrag und der Kinderbetreuungszuschlag werden von Beginn des Monats an geleistet, in dem mit dem Unterricht tatsächlich begonnen wird, frühestens jedoch vom Beginn des Antragsmonats an. Diese Leistungen enden mit Ablauf des Monats, in dem planmäßig der letzte Unterricht abgehalten wird; für Teilnehmer und Teilnehmerinnen, die sich nachweislich und unverzüglich zur Prüfung angemeldet haben, werden diese Leistungen auf Antrag bis zum Ablauf des Monats gewährt, in dem der letzte Prüfungstag liegt, jedoch höchstens für drei weitere Monate (Prüfungsvorbereitungsphase).
 
@@ -221,6 +266,8 @@ Förderung als Teilzeitmaßnahme wird für die Teilnahme an einem Fernunterricht
 1. Förderung der Lehrgangs- und Prüfungsgebühren bis zu einem Gesamtbetrag von 15 000 Euro und
 
 2. Förderung der Erstellung der fachpraktischen Arbeit in der Meisterprüfung des Handwerks sowie vergleichbarer Arbeiten in anderen Wirtschaftsbereichen bis zur Hälfte der notwendigen dem Teilnehmer oder der Teilnehmerin entstandenen Materialkosten, höchstens jedoch bis zu einem Gesamtbetrag von 2 000 Euro.
+
+Der Maßnahmebeitrag nach Satz 1 wird in Höhe von 50 Prozent als Zuschuss geleistet. Darüber hinaus besteht der Maßnahmebeitrag vorbehaltlich Absatz 4 aus einem Anspruch auf Abschluss eines Darlehensvertrags mit der Kreditanstalt für Wiederaufbau nach Maßgabe des § 13.
 
 (2) Der Unterhaltsbeitrag nach § 10 Absatz 2 Satz 1 einschließlich der in § 10 Absatz 2 Satz 3 genannten Erhöhungsbeträge wird ebenso wie der Kinderbetreuungszuschlag nach § 10 Absatz 3 in voller Höhe als Zuschuss geleistet. Die Zuschüsse nach Satz 1 werden bis zum Ablauf desjenigen Monats gewährt, in dem planmäßig der letzte Unterrichtstag abgehalten wird.
 
@@ -260,11 +307,21 @@ Von der Verpflichtung zur Rückzahlung ist der Darlehensnehmer oder die Darlehen
 
 2. das Unternehmen, die freiberufliche Existenz oder den erweiterten Gewerbebetrieb mit der Absicht, dieses Unternehmen, diese Existenz oder diesen Gewerbebetrieb als Haupterwerb zu betreiben, mindestens drei Jahre führt.
 
+Darlehensraten und Zinsen, die in den ersten drei Jahren nach der Existenzgründung fällig sind, werden auf Antrag des Darlehensnehmers oder der Darlehensnehmerin gestundet. Wenn die Voraussetzungen für einen Erlass nach Satz 1 nach Ablauf der drei Jahre nicht vorliegen, sind die gestundeten Darlehensraten und die auf sie angefallenen vereinbarten Zinsen zurückzuzahlen.
+
 (3) Für jeden Monat, für den der Darlehensnehmer oder die Darlehensnehmerin glaubhaft macht, dass
 
 1. sein oder ihr Einkommen den Betrag nach § 18a Absatz 1 des Bundesausbildungsförderungsgesetzes nicht übersteigt und
 
-2. er oder sie a)ein Kind, das das vierzehnte Lebensjahr noch nicht vollendet hat, erzieht oderb)ein behindertes Kind betreut oderc)einen pflegebedürftigen nahen Angehörigen oder eine pflegebedürftige nahe Angehörige nach § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch mindestens in den Pflegegrad 3 eingestuft ist, pflegt, ein Kind, das das vierzehnte Lebensjahr noch nicht vollendet hat, erzieht oder ein behindertes Kind betreut oder einen pflegebedürftigen nahen Angehörigen oder eine pflegebedürftige nahe Angehörige nach § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch mindestens in den Pflegegrad 3 eingestuft ist, pflegt,
+2. er oder sie
+
+a) ein Kind, das das vierzehnte Lebensjahr noch nicht vollendet hat, erzieht oder
+
+b) ein behindertes Kind betreut oder
+
+c) einen pflegebedürftigen nahen Angehörigen oder eine pflegebedürftige nahe Angehörige nach § 7 Absatz 3 des Pflegezeitgesetzes, der oder die nach den §§ 14 und 15 des Elften Buches Sozialgesetzbuch mindestens in den Pflegegrad 3 eingestuft ist, pflegt,
+
+werden auf Antrag die Darlehensrate und die Zinsen nach § 13 Absatz 5 längstens für einen Zeitraum von zwölf Monaten gestundet. Der Darlehensnehmer oder die Darlehensnehmerin ist verpflichtet, während der Dauer der Stundung jede nach dem Zeitpunkt der Antragstellung eintretende Änderung der Verhältnisse nach Satz 1 Nummer 1 und 2 der Kreditanstalt für Wiederaufbau schriftlich oder elektronisch mitzuteilen. Kommt der Darlehensnehmer oder die Darlehensnehmerin dieser Verpflichtung nicht nach, gerät er oder sie mit jeder zu Unrecht gestundeten Rate auch ohne Mahnung in Verzug. Nach Ablauf des Stundungszeitraums werden auf Antrag die gestundeten Raten erlassen, soweit der Darlehensnehmer oder die Darlehensnehmerin nachweist, dass zum Zeitpunkt der Antragstellung die Voraussetzungen des Satzes 1 Nummer 1 und 2 noch gegeben sind. Kind des Darlehensnehmers oder der Darlehensnehmerin ist ein Kind, für das er oder sie einen Anspruch auf Kindergeld nach dem Einkommensteuergesetz oder dem Bundeskindergeldgesetz hat, soweit das Kind das vierzehnte Lebensjahr noch nicht vollendet hat, sowie Kinder im Sinne des § 32 Absatz 4 Nummer 3 des Einkommensteuergesetzes oder des § 2 Absatz 2 Nummer 3 des Bundeskindergeldgesetzes.
 
 (4) Über den Antrag des Darlehensnehmers oder der Darlehensnehmerin auf Stundung und Erlass entscheidet in den Fällen der Absätze 1 bis 3 die Kreditanstalt für Wiederaufbau.
 
@@ -282,6 +339,8 @@ Von der Verpflichtung zur Rückzahlung ist der Darlehensnehmer oder die Darlehen
 
 5. der Aufenthalt des Darlehensnehmers oder der Darlehensnehmerin seit mehr als sechs Monaten nicht ermittelt werden konnte.
 
+Mit der Zahlung nach Satz 1 geht der Anspruch aus dem Darlehensvertrag auf den Bund über.
+
 (2) Der Kreditanstalt für Wiederaufbau werden jeweils zum 30. März, 30. Juni, 30. September und 30. Dezember eines Jahres erstattet:
 
 1. Zinsen, von deren Zahlung der Darlehensnehmer oder die Darlehensnehmerin nach § 13 Absatz 3 freigestellt ist,
@@ -293,6 +352,8 @@ Von der Verpflichtung zur Rückzahlung ist der Darlehensnehmer oder die Darlehen
 4. Zinsen für die nach § 13b gestundeten Rückzahlungsraten in Höhe des nach § 13 Absatz 2 Satz 2 geltenden EURIBOR-Satzes,
 
 5. Darlehensforderungen, die wegen des Todes des Darlehensnehmers oder der Darlehensnehmerin nach § 13 Absatz 7 erloschen sind.
+
+Wird ein Darlehen mit einem festen Zinssatz nach § 13 Absatz 5 Satz 5 vorzeitig zurückgezahlt, erhält die Kreditanstalt für Wiederaufbau eine Vorfälligkeitsentschädigung in Höhe des ihr entstandenen Wiederanlageschadens.
 
 (3) Für die Verwaltung und Einziehung der Darlehen nach § 18 erhält die Kreditanstalt für Wiederaufbau neben den notwendigen Kosten der Rechtsverfolgung jeweils für zwölf Monate eine Verwaltungskostenpauschale in Höhe von 2,5 vom Hundert des Restdarlehens, höchstens jedoch 128 Euro.
 
@@ -394,6 +455,26 @@ Hat der Ehegatte oder Lebenspartner des Teilnehmers oder der Teilnehmerin die Le
 
 6. der Zeitpunkt zur Vorlage des Teilnahmenachweises sowie die Rechtsfolgen der Nichtvorlage und der nicht regelmäßigen Teilnahme nach § 9a.
 
+Bei Maßnahmen in Vollzeitform sind zusätzlich anzugeben:
+
+1. die Höhe des Unterhaltsbeitrages nach § 12 Absatz 2 Satz 1,
+
+2. die Höhe des Erhöhungsbetrages für Kinder nach § 10 Absatz 2 Satz 3,
+
+3. die Höhe des Einkommens des Teilnehmers oder der Teilnehmerin, des jeweiligen Ehegatten oder Lebenspartners sowie die Höhe des Vermögens des Teilnehmers oder der Teilnehmerin nach § 17,
+
+4. die Höhe der bei der Ermittlung des Einkommens berücksichtigten Steuern und Abzüge zur Abgeltung der Aufwendungen für die soziale Sicherung nach § 17,
+
+5. die Höhe der gewährten Freibeträge nach den §§ 17 und 17a,
+
+6. die Höhe der auf den Bedarf angerechneten Beträge vom Einkommen und Vermögen des Teilnehmers oder der Teilnehmerin sowie vom Einkommen des jeweiligen Ehegatten oder Lebenspartners nach § 10 Absatz 2 Satz 4 und § 17.
+
+Bei Alleinerziehenden ist zusätzlich der Zuschuss für den Kinderbetreuungszuschlag nach § 10 Absatz 3 anzugeben. Bei Gewährung einer Förderung für die Prüfungsvorbereitungsphase ist zusätzlich anzugeben:
+
+1. die Höhe des Unterhaltsdarlehens sowie
+
+2. bei Alleinerziehenden die Höhe des Darlehens für den Kinderbetreuungszuschlag nach § 12 Absatz 3.
+
 (3) Besteht eine Maßnahme aus mehreren Maßnahmeabschnitten, kann die Förderung auf einen oder mehrere Maßnahmeabschnitte beschränkt werden (Bewilligungszeitraum). Auch in diesem Fall erfolgt die Förderung nach § 9a Absatz 1 Satz 5 unter dem Vorbehalt der regelmäßigen Teilnahme an der Maßnahme einschließlich aller Maßnahmeabschnitte des nach § 6 Absatz 4 Satz 1 vorzulegenden Fortbildungsplans.
 
 (4) Auf Antrag hat die zuständige Behörde vorab zu entscheiden, ob für die Teilnahme an einer Maßnahme nach fachlicher Richtung, Fortbildungsziel, zeitlicher und inhaltlicher Gestaltung und Art des Trägers dem Grunde nach die Förderungsvoraussetzungen vorliegen. Die zuständige Behörde ist an die Entscheidung nicht mehr gebunden, wenn mit der Maßnahme nicht binnen eines Jahres nach Antragstellung begonnen wird.
@@ -419,6 +500,8 @@ Hat der Ehegatte oder Lebenspartner des Teilnehmers oder der Teilnehmerin die Le
 1. zugunsten des Teilnehmers oder der Teilnehmerin vom Beginn des Monats, in dem die Änderung eingetreten ist, rückwirkend jedoch höchstens für die drei Monate vor dem Monat, in dem sie der zuständigen Behörde mitgeteilt wurde,
 
 2. zuungunsten des Teilnehmers oder der Teilnehmerin vom Beginn des Monats, der auf den Eintritt der Änderung folgt,
+
+wenn diese Änderung zu einer Erhöhung oder Minderung des Unterhaltsbeitrages oder des Maßnahmebeitrags um wenigstens 10 Euro führt. Nicht als Änderung im Sinne des Satzes 1 gelten Regelanpassungen gesetzlicher Renten und Versorgungsbezüge. § 48 des Zehnten Buches Sozialgesetzbuch findet keine Anwendung; Erstattungen richten sich nach § 50 des Zehnten Buches Sozialgesetzbuch. Abweichend von Satz 1 wird der Bescheid vom Beginn des Bewilligungszeitraums geändert, wenn in den Fällen des § 22 Absatz 2 und des § 24 Absatz 3 des Bundesausbildungsförderungsgesetzes eine Änderung des Einkommens des Teilnehmers oder der Teilnehmerin, des jeweiligen Ehegatten oder Lebenspartners oder in den Fällen des § 25 Absatz 6 des Bundesausbildungsförderungsgesetzes eine Änderung des Freibetrags eingetreten ist.
 
 ### § 26 — Rechtsweg
 
@@ -477,5 +560,7 @@ Soweit dieses Gesetz keine abweichenden Regelungen enthält, sind die §§ 1 bis
 1. der §§ 53 und 54 des Berufsbildungsgesetzes in der bis zum Ablauf des 31. Dezember 2019 geltenden Fassung sowie
 
 2. der §§ 42 und 42a der Handwerksordnung in der bis zum Ablauf des 31. Dezember 2019 geltenden Fassung
+
+solange anzuwenden, bis für den jeweiligen Fortbildungsabschluss neue Prüfungsregelungen auf der Grundlage der §§ 53 bis 53d oder 54 des Berufsbildungsgesetzes in der ab dem 1. Januar 2020 geltenden Fassung sowie der §§ 42 bis 42d oder 42f der Handwerksordnung in der ab dem 1. Januar 2020 geltenden Fassung erlassen worden sind.
 
 (4) Für Stundungs- und Erlassanträge, die ab dem 1. August 2020 bei der Kreditanstalt für Wiederaufbau eingehen, ist § 13b in der ab dem 1. August 2020 geltenden Fassung anzuwenden.

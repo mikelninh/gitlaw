@@ -2,7 +2,8 @@
 
 **Abkürzung:** TVG
 **Ausfertigungsdatum:** 1949-04-09
-**Stand:** Neugefasst durch Bek. v. 25.8.1969 I 1323;
+**Stand:** zuletzt geändert durch Art. 7 G v. 27.4.2026 I Nr. 119
+**Hinweis:** Neugefasst durch Bek. v. 25.8.1969 I 1323;
 
 ---
 
@@ -58,21 +59,23 @@
 
 (1) Das Bundesministerium für Arbeit und Soziales kann einen Tarifvertrag im Einvernehmen mit einem aus je drei Vertretern der Spitzenorganisationen der Arbeitgeber und der Arbeitnehmer bestehenden Ausschuss (Tarifausschuss) auf gemeinsamen Antrag der Tarifvertragsparteien für allgemeinverbindlich erklären, wenn die Allgemeinverbindlicherklärung im öffentlichen Interesse geboten erscheint. Die Allgemeinverbindlicherklärung erscheint in der Regel im öffentlichen Interesse geboten, wenn
 
-1.
+1. der Tarifvertrag in seinem Geltungsbereich für die Gestaltung der Arbeitsbedingungen überwiegende Bedeutung erlangt hat oder
 
-2.
+2. die Absicherung der Wirksamkeit der tarifvertraglichen Normsetzung gegen die Folgen wirtschaftlicher Fehlentwicklung eine Allgemeinverbindlicherklärung verlangt.
 
-(1a) Das Bundesministerium für Arbeit und Soziales kann einen Tarifvertrag über eine gemeinsame Einrichtung zur Sicherung ihrer Funktionsfähigkeit im Einvernehmen mit dem Tarifausschuss auf gemeinsamen Antrag der Tarifvertragsparteien für allgemeinverbindlich erklären, wenn der Tarifvertrag die Einziehung von Beiträgen und die Gewährung von Leistungen durch eine gemeinsame Einrichtung mit folgenden Gegenständen regelt:Der Tarifvertrag kann alle mit dem Beitragseinzug und der Leistungsgewährung in Zusammenhang stehenden Rechte und Pflichten einschließlich der dem Verfahren zugrunde liegenden Ansprüche der Arbeitnehmer und Pflichten der Arbeitgeber regeln. § 7 Absatz 2 des Arbeitnehmer-Entsendegesetzes findet entsprechende Anwendung.
+(1a) Das Bundesministerium für Arbeit und Soziales kann einen Tarifvertrag über eine gemeinsame Einrichtung zur Sicherung ihrer Funktionsfähigkeit im Einvernehmen mit dem Tarifausschuss auf gemeinsamen Antrag der Tarifvertragsparteien für allgemeinverbindlich erklären, wenn der Tarifvertrag die Einziehung von Beiträgen und die Gewährung von Leistungen durch eine gemeinsame Einrichtung mit folgenden Gegenständen regelt:
 
-1.
+1. den Erholungsurlaub, ein Urlaubsgeld oder ein zusätzliches Urlaubsgeld,
 
-2.
+2. eine betriebliche Altersversorgung im Sinne des Betriebsrentengesetzes,
 
-3.
+3. die Vergütung der Auszubildenden oder die Ausbildung in überbetrieblichen Bildungsstätten,
 
-4.
+4. eine zusätzliche betriebliche oder überbetriebliche Vermögensbildung der Arbeitnehmer,
 
-5.
+5. Lohnausgleich bei Arbeitszeitausfall, Arbeitszeitverkürzung oder Arbeitszeitverlängerung.
+
+Der Tarifvertrag kann alle mit dem Beitragseinzug und der Leistungsgewährung in Zusammenhang stehenden Rechte und Pflichten einschließlich der dem Verfahren zugrunde liegenden Ansprüche der Arbeitnehmer und Pflichten der Arbeitgeber regeln. § 7 Absatz 2 des Arbeitnehmer-Entsendegesetzes findet entsprechende Anwendung.
 
 (2) Vor der Entscheidung über den Antrag ist Arbeitgebern und Arbeitnehmern, die von der Allgemeinverbindlicherklärung betroffen werden würden, den am Ausgang des Verfahrens interessierten Gewerkschaften und Vereinigungen der Arbeitgeber sowie den obersten Arbeitsbehörden der Länder, auf deren Bereich sich der Tarifvertrag erstreckt, Gelegenheit zur schriftlichen Stellungnahme sowie zur Äußerung in einer mündlichen und öffentlichen Verhandlung zu geben. In begründeten Fällen kann das Bundesministerium für Arbeit und Soziales eine Teilnahme an der Verhandlung mittels Video- oder Telefonkonferenz vorsehen.
 
@@ -90,7 +93,7 @@
 
 ### § 6 — Tarifregister
 
-Bei dem Bundesministerium für Arbeit und Soziales wird ein Tarifregister geführt, in das der Abschluß, die Änderung und die Aufhebung der Tarifverträge sowie der Beginn und die Beendigung der Allgemeinverbindlichkeit eingetragen werden.
+Bei dem Bundesministerium für Arbeit und Soziales wird ein Tarifregister geführt, in das der Abschluss, die Änderung und die Aufhebung der Tarifverträge, der Beginn und die Beendigung der Allgemeinverbindlichkeit sowie der Beginn und die Beendigung der verbindlichen Erstreckung von tariflichen Arbeitsbedingungen in einer Rechtsverordnung eingetragen werden.
 
 ### § 7 — Übersendungs- und Mitteilungspflicht
 
@@ -120,11 +123,11 @@ Rechtskräftige Entscheidungen der Gerichte für Arbeitssachen, die in Rechtsstr
 
 Das Bundesministerium für Arbeit und Soziales kann unter Mitwirkung der Spitzenorganisationen der Arbeitgeber und der Arbeitnehmer die zur Durchführung des Gesetzes erforderlichen Verordnungen erlassen, insbesonders über
 
-1.
+1. die Errichtung und die Führung des Tarifregisters und des Tarifarchivs;
 
-2.
+2. das Verfahren bei der Allgemeinverbindlicherklärung von Tarifverträgen und der Aufhebung von Tarifordnungen und Anordnungen, die öffentlichen Bekanntmachungen bei der Antragstellung, der Erklärung und Beendigung der Allgemeinverbindlichkeit und der Aufhebung von Tarifordnungen und Anordnungen sowie die hierdurch entstehenden Kosten;
 
-3.
+3. den in § 5 genannten Ausschuß.
 
 ### § 12 — Spitzenorganisationen
 
@@ -134,13 +137,13 @@ Spitzenorganisationen im Sinne dieses Gesetzes sind - unbeschadet der Regelung i
 
 (1) Die Vorschriften dieses Gesetzes gelten entsprechend
 
-1.
+1. für Personen, die wirtschaftlich abhängig und vergleichbar einem Arbeitnehmer sozial schutzbedürftig sind (arbeitnehmerähnliche Personen), wenn sie auf Grund von Dienst- oder Werkverträgen für andere Personen tätig sind, die geschuldeten Leistungen persönlich und im wesentlichen ohne Mitarbeit von Arbeitnehmern erbringen und
 
-a)
+a) überwiegend für eine Person tätig sind oder
 
-b)
+b) ihnen von einer Person im Durchschnitt mehr als die Hälfte des Entgelts zusteht, das ihnen für ihre Erwerbstätigkeit insgesamt zusteht; ist dies nicht voraussehbar, so sind für die Berechnung, soweit im Tarifvertrag nichts anderes vereinbart ist, jeweils die letzten sechs Monate, bei kürzerer Dauer der Tätigkeit dieser Zeitraum, maßgebend,
 
-2.
+2. für die in Nummer 1 genannten Personen, für die die arbeitnehmerähnlichen Personen tätig sind, sowie für die zwischen ihnen und den arbeitnehmerähnlichen Personen durch Dienst- oder Werkverträge begründeten Rechtsverhältnisse.
 
 (2) Mehrere Personen, für die arbeitnehmerähnliche Personen tätig sind, gelten als eine Person, wenn diese mehreren Personen nach der Art eines Konzerns (§ 18 des Aktiengesetzes) zusammengefaßt sind oder zu einer zwischen ihnen bestehenden Organisationsgemeinschaft oder nicht nur vorübergehenden Arbeitsgemeinschaft gehören.
 
@@ -158,8 +161,16 @@ b)
 
 > § 13 Abs. 3: Eingef. durch Art. 1 Nr. 3 G v. 3.7.2015 I 1130 mWv 10.7.2015; nach Maßgabe der Gründe mit GG (100-1) vereinbar gem. BVerfGE v. 11.7.2017 I 2663 - 1 BvR 1571/15 u. a. -
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet A Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet A Abschnitt III (BGBl. II 1990, 889, 1023) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-Abschnitt III
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
 
-14.
+14. Tarifvertragsgesetz in der Fassung der Bekanntmachung vom 25. August 1969 (BGBl. I S. 1323), geändert durch Artikel II § 1 des Gesetzes vom 29. Oktober 1974 (BGBl. I S. 2879),
+
+mit folgender Maßgabe:
+
+Bis zum Abschluß eines neuen Tarifvertrages ist der geltende Rahmenkollektivvertrag oder Tarifvertrag mit allen Nachträgen und Zusatzvereinbarungen weiter anzuwenden, soweit eine Registrierung entsprechend dem Arbeitsgesetzbuch erfolgt ist. Der Rahmenkollektivvertrag oder Tarifvertrag tritt ganz oder teilweise außer Kraft, wenn für denselben Geltungsbereich oder Teile desselben ein neuer Tarifvertrag in Kraft tritt. Bestimmungen bisheriger Rahmenkollektivverträge oder Tarifverträge, die im neuen Tarifvertrag nicht aufgehoben oder ersetzt sind, gelten weiter.
+
+Rationalisierungsschutzabkommen, die vor dem 1. Juli 1990 abgeschlossen und registriert worden sind, treten ohne Nachwirkung am 31. Dezember 1990 außer Kraft; soweit Arbeitnehmer bis zum 31. Dezember 1990 die Voraussetzungen der Rationalisierungsschutzabkommen erfüllt haben, bleiben deren Ansprüche und Rechte vorbehaltlich neuer tarifvertraglicher Regelungen unberührt. Die Regelungen des Artikel 20 des Vertrages und der dazu ergangenen Anlagen bleiben unberührt.
+
+...

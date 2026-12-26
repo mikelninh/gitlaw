@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Ernennung und Entlassung der
-Grenzschutzoffiziere der Reserve
+# Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Grenzschutzoffiziere der Reserve
 
 **Abkürzung:** BGSResOffBPräsErnAnO
 **Ausfertigungsdatum:** 1973-09-27

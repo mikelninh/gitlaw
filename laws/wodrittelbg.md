@@ -1,5 +1,4 @@
-# Verordnung zur Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nach
-dem Drittelbeteiligungsgesetz
+# Verordnung zur Wahl der Aufsichtsratsmitglieder der Arbeitnehmer nach dem Drittelbeteiligungsgesetz
 
 **Abkürzung:** WODrittelbG
 **Ausfertigungsdatum:** 2004-06-23
@@ -8,6 +7,24 @@ dem Drittelbeteiligungsgesetz
 ---
 
 ### Inhaltsübersicht
+
+|  |  |  |  |  | §§ |
+| --- | --- | --- | --- | --- | --- |
+| Teil 1 Wahl |  |  |  |  |  |
+|  | Kapitel 1 | Wahl durch die Arbeitnehmer eines Betriebs |  |  |  |
+|  |  | Abschnitt 1 | Einleitung der Wahl | 1 - 6 |  |
+|  |  | Abschnitt 2 | Wahlvorschläge | 7 - 12 |  |
+|  |  | Abschnitt 3 | Stimmabgabe | 13 - 14 |  |
+|  |  | Abschnitt 4 | Schriftliche Stimmabgabe | 16 - 17 |  |
+|  |  | Abschnitt 5 | Stimmauszählung und Ergebnis | 18 - 22 |  |
+|  | Kapitel 2 | Wahl durch die Arbeitnehmer mehrerer Betriebe oder mehrerer Unternehmen | 23 - 31 |  |  |
+| Teil 2 Abberufung |  |  |  |  |  |
+|  | Kapitel 1 | Abberufung durch die Arbeitnehmer eines Betriebs | 32 - 37 |  |  |
+|  | Kapitel 2 | Abberufung durch die Arbeitnehmer mehrerer Betriebe oder mehrerer Unternehmen | 38 - 41 |  |  |
+| Teil 3 Besondere Vorschriften bei Teilnahme von Arbeitnehmern eines Seebetriebs |  |  |  |  |  |
+|  | Kapitel 1 | Wahl | 42 - 45 |  |  |
+|  | Kapitel 2 | Abberufung | 46 - 49 |  |  |
+| Teil 4 Schlussbestimmung und Übergangsregelung | 50 - 51 |  |  |  |  |
 
 ## Abschnitt 1: Einleitung der Wahl
 
@@ -50,6 +67,8 @@ Das zur gesetzlichen Vertretung berufene Organ eines Unternehmens, dessen Aufsic
 1. in den Betrieb eintritt oder aus ihm ausscheidet,
 
 2. das 18. Lebensjahr vollendet
+
+oder wenn sich in sonstiger Weise die Voraussetzungen, auf denen eine Eintragung in die Wählerliste beruht, ändern.
 
 (4) Die Einsichtnahme in die Wählerliste, das Gesetz und in diese Verordnung ist unverzüglich bis zum Abschluss der Wahl der Aufsichtsratsmitglieder der Arbeitnehmer zu ermöglichen. Die zur Einsichtnahme bestimmte Wählerliste soll die Geburtsdaten der Wahlberechtigten nicht enthalten. Die Einsichtnahme kann durch Auslegung an geeigneter Stelle im Betrieb und durch Einsatz der im Betrieb vorhandenen Informations- und Kommunikationstechnik ermöglicht werden.
 
@@ -157,6 +176,8 @@ Das zur gesetzlichen Vertretung berufene Organ eines Unternehmens, dessen Aufsic
 
 3. die infolge von Streichung gemäß § 7 Abs. 5 nicht mehr die erforderliche Zahl von Unterschriften aufweisen,
 
+sind ungültig, wenn der Betriebswahlvorstand sie beanstandet hat und die Mängel nicht innerhalb von einer Woche seit der Beanstandung beseitigt worden sind.
+
 ### § 11 — Nachfrist für Wahlvorschläge
 
 (1) Ist nach Ablauf der in § 7 Abs. 1 genannten Frist kein gültiger Wahlvorschlag eingereicht, so hat dies der Betriebswahlvorstand sofort in der gleichen Weise bekannt zu machen wie das Wahlausschreiben (§ 5 Abs. 3) und eine Nachfrist von einer Woche für die Einreichung von Wahlvorschlägen zu setzen. In der Bekanntmachung ist darauf hinzuweisen, dass die Wahl nur stattfinden kann, wenn innerhalb der Nachfrist mindestens ein gültiger Wahlvorschlag eingereicht wird.
@@ -213,6 +234,8 @@ Spätestens eine Woche vor dem ersten Tag der Stimmabgabe macht der Betriebswahl
 
 4. einen größeren Freiumschlag, der die Anschrift des Betriebswahlvorstands und als Absender den Namen und die Anschrift des Wahlberechtigten sowie den Vermerk "Schriftliche Stimmabgabe" trägt,
 
+auszuhändigen oder zu übersenden. Der Betriebswahlvorstand soll dem Wahlberechtigten ferner ein Merkblatt über die Art und Weise der schriftlichen Stimmabgabe (§ 17) aushändigen oder übersenden. Der Betriebswahlvorstand vermerkt die Aushändigung oder Übersendung in der Wählerliste.
+
 (2) Wahlberechtigte, von denen dem Betriebswahlvorstand bekannt ist, dass sie im Zeitpunkt der Wahl nach der Eigenart ihres Beschäftigungsverhältnisses voraussichtlich nicht im Betrieb anwesend sein werden (insbesondere im Außendienst, mit Telearbeit und in Heimarbeit Beschäftigte), erhalten die in Absatz 1 bezeichneten Unterlagen, ohne dass es eines Verlangens des Wahlberechtigten bedarf.
 
 (3) Der Betriebswahlvorstand kann die schriftliche Stimmabgabe beschließen
@@ -220,6 +243,8 @@ Spätestens eine Woche vor dem ersten Tag der Stimmabgabe macht der Betriebswahl
 1. für Betriebsteile und Kleinstbetriebe, die räumlich weit vom Hauptbetrieb entfernt sind,
 
 2. für den Betrieb, wenn die Mehrheit der Wahlberechtigten zur schriftlichen Stimmabgabe nach Absatz 2 berechtigt ist und die verbleibende Minderheit nicht mehr als insgesamt 25 Wahlberechtigte ausmacht.
+
+Absatz 2 ist entsprechend anzuwenden.
 
 ### § 17 — Verfahren bei der schriftlichen Stimmabgabe
 
@@ -305,8 +330,7 @@ In Unternehmen mit Mehrheitsbeteiligung des Bundes im Sinne des § 393a Absatz 1
 
 (2) Für die nach § 8 des Gesetzes erforderliche Bekanntmachung im Betrieb gilt § 3 Abs. 3 entsprechend.
 
-## Kapitel 2: Wahl durch die Arbeitnehmer mehrerer Betriebe
-oder mehrerer Unternehmen
+## Kapitel 2: Wahl durch die Arbeitnehmer mehrerer Betriebe oder mehrerer Unternehmen
 
 ### § 23 — Allgemeine Vorschriften
 
@@ -330,8 +354,7 @@ Die in § 1 bezeichnete Mitteilung erfolgt gegenüber den Betriebsräten.
 
 (4) Die Wahlvorstände nach den Absätzen 1 und 2 teilen unverzüglich nach ihrer Bildung dem Unternehmen schriftlich ihre Betriebsanschrift und die Namen ihrer Mitglieder mit.
 
-### § 26 — Zusammensetzung des Unternehmenswahlvorstands oder des
-Hauptwahlvorstands
+### § 26 — Zusammensetzung des Unternehmenswahlvorstands oder des Hauptwahlvorstands
 
 (1) Für die Größe und Zusammensetzung des nach § 25 Abs. 1 zuständigen Wahlvorstands gilt § 2 Abs. 2 und 3 entsprechend.
 
@@ -346,6 +369,8 @@ Hauptwahlvorstands
 1. in dem nach der Zahl der Wahlberechtigten größten Unternehmen, dessen Arbeitnehmer an der Wahl teilnehmen und in dem eine Arbeitnehmervertretung nach dem Betriebsverfassungsgesetz besteht, bestellt; die Bestellung erfolgt durch den Gesamtbetriebsrat oder, wenn ein solcher nicht besteht, durch den Betriebsrat, oder,
 
 2. falls in keinem Unternehmen ein Betriebsrat besteht, in einer Betriebsversammlung des nach der Zahl der Wahlberechtigten größten Betriebs der Unternehmen, deren Arbeitnehmer an der Wahl teilnehmen, mit der Mehrheit der abgegebenen Stimmen gewählt.
+
+Besteht auch eine nach § 117 Abs. 2 Satz 1 des Betriebsverfassungsgesetzes durch Tarifvertrag errichtete Vertretung für im Flugbetrieb beschäftigte Arbeitnehmer, so erfolgt die Bestellung gemeinsam mit dieser Vertretung.
 
 ### § 27 — Zusammensetzung und Aufgaben des Betriebswahlvorstands, Fristen
 
@@ -477,8 +502,7 @@ Die Wahlvorschläge der Betriebsräte und der Arbeitnehmer sind innerhalb von zw
 
 (2) Für die Niederschrift des Betriebswahlvorstands, die Bekanntmachung und die im Zusammenhang mit einem Antrag auf Abberufung entstandenen Akten gelten die §§ 20 bis 22 entsprechend.
 
-## Kapitel 2: Abberufung durch die Arbeitnehmer
-mehrerer Betriebe oder mehrerer Unternehmen
+## Kapitel 2: Abberufung durch die Arbeitnehmer mehrerer Betriebe oder mehrerer Unternehmen
 
 ### § 38 — Allgemeine Vorschriften
 
@@ -491,6 +515,8 @@ Nehmen die Arbeitnehmer mehrerer Betriebe oder mehrerer Unternehmen an der Absti
 1. beim Gesamtbetriebsrat, wenn das Aufsichtsratsmitglied, dessen Abberufung beantragt wird, durch die Arbeitnehmer mehrerer Betriebe gewählt worden ist; besteht kein Gesamtbetriebsrat, ist der Antrag beim Betriebsrat einzureichen;
 
 2. beim Konzernbetriebsrat, wenn das Aufsichtsratsmitglied, dessen Abberufung beantragt wird, durch die Arbeitnehmer mehrerer Unternehmen gewählt worden ist; besteht kein Konzernbetriebsrat, ist der Antrag in dem nach der Zahl der Wahlberechtigten größten Unternehmen, in dem eine Arbeitnehmervertretung nach dem Betriebsverfassungsgesetz besteht, einzureichen; Adressat des Antrags ist der Gesamtbetriebsrat oder, wenn ein solcher nicht besteht, der Betriebsrat.
+
+§ 32 Abs. 1 Satz 2 gilt entsprechend.
 
 (2) Unverzüglich nach Eingang eines Antrags auf Abberufung oder eines entsprechenden Beschlusses eines Betriebsrats wird der nach § 25 Abs. 1 zuständige Wahlvorstand gebildet, es sei denn, der Antrag entspricht offensichtlich nicht den in § 12 Abs. 1 des Gesetzes bezeichneten Erfordernissen. Für die Größe und Zusammensetzung des zuständigen Wahlvorstands gilt § 26.
 
@@ -553,6 +579,8 @@ Für die Wahl der Aufsichtsratsmitglieder der Arbeitnehmer bei Teilnahme von Arb
 1. jedem Schiff die zur Stimmabgabe erforderlichen Unterlagen in einer Anzahl, die die Zahl der Regelbesatzung des Schiffes um mindestens 10 Prozent übersteigt;
 
 2. allen Arbeitnehmern der Seebetriebe, von denen ihm bekannt ist, dass sie sich nicht an Bord eines Schiffes befinden, die zur Stimmabgabe erforderlichen Unterlagen sowie eine Kopie des Wahlausschreibens.
+
+Die Bordvertretung oder, wenn eine solche nicht besteht, der Kapitän hat jedem Besatzungsmitglied die zur Stimmabgabe erforderlichen Unterlagen auszuhändigen. Die Wahlbriefe der Besatzungsmitglieder eines Schiffes sollen möglichst gleichzeitig an den zuständigen Wahlvorstand abgesandt werden.
 
 ## Kapitel 2: Abberufung
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** AlkoVerfrG
 **Ausfertigungsdatum:** 1926-04-14
-**Stand:** Neugefasst durch Bek. v. 2.1.1975 I 289
+**Hinweis:** Neugefasst durch Bek. v. 2.1.1975 I 289
 
 ---
 

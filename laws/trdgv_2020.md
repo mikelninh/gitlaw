@@ -2,7 +2,7 @@
 
 **Abkürzung:** TrDGV 2020
 **Ausfertigungsdatum:** 2020-07-01
-**Stand:** Ersetzt V 52-5-3 v. 15.8.2012 I 1714 (TrDGV) u. V 52-5-1 v. 16.5.2006 I 1262 (ErrV)
+**Hinweis:** Ersetzt V 52-5-3 v. 15.8.2012 I 1714 (TrDGV) u. V 52-5-1 v. 16.5.2006 I 1262 (ErrV)
 
 ---
 
@@ -14,79 +14,79 @@ Auf Grund des § 69 Absatz 1 und 2 Satz 2 der Wehrdisziplinarordnung vom 16. Aug
 
 Truppendienstgerichte sind
 
-1.
+1. das Truppendienstgericht Nord mit Sitz in Münster und
 
-2.
+2. das Truppendienstgericht Süd mit Sitz in München.
 
 ### § 2 — Dienstbereiche der Truppendienstgerichte
 
 (1) Der Dienstbereich des Truppendienstgerichts Nord umfasst
 
-1.
+1. die Truppenteile und Dienststellen mit Standort oder Sitz
 
-a)
+a) in Berlin,
 
-b)
+b) in Brandenburg,
 
-c)
+c) in Bremen,
 
-d)
+d) in Hamburg,
 
-e)
+e) in Mecklenburg-Vorpommern,
 
-f)
+f) in Niedersachsen,
 
-g)
+g) in Nordrhein-Westfalen mit Ausnahme des Regierungsbezirks Köln,
 
-h)
+h) in Sachsen-Anhalt und
 
-i)
+i) in Schleswig-Holstein;
 
-2.
+2. die Schiffe und Boote im Geschäftsbereich des Bundesministeriums der Verteidigung.
 
 (2) Der Dienstbereich des Truppendienstgerichts Süd umfasst
 
-1.
+1. die Truppenteile und Dienststellen mit Standort oder Sitz
 
-a)
+a) in Baden-Württemberg,
 
-b)
+b) in Bayern,
 
-c)
+c) in Hessen,
 
-d)
+d) im Regierungsbezirk Köln,
 
-e)
+e) in Rheinland-Pfalz,
 
-f)
+f) im Saarland,
 
-g)
+g) in Sachsen,
 
-h)
+h) in Thüringen und
 
-i)
+i) im Ausland;
 
-2.
+2. die Truppenteile und Dienststellen, die sich vorübergehend im Ausland befinden, mit Ausnahme der Schiffe und Boote im Geschäftsbereich des Bundesministeriums der Verteidigung.
 
 ### § 3 — Auswärtige Truppendienstkammern
 
 Neben den Truppendienstkammern an den Sitzen der Truppendienstgerichte bestehen als auswärtige Truppendienstkammern
 
-1.
+1. beim Truppendienstgericht Nord
 
-a)
+a) zwei Truppendienstkammern mit Sitz in Hamburg,
 
-b)
+b) zwei Truppendienstkammern mit Sitz in Potsdam und
 
-c)
+c) eine Truppendienstkammer mit Sitz in Koblenz;
 
-2.
+2. beim Truppendienstgericht Süd
 
-a)
+a) zwei Truppendienstkammern mit Sitz in Koblenz,
 
-b)
+b) zwei Truppendienstkammern mit Sitz in Erfurt und
 
-c)
+c) eine Truppendienstkammer mit Sitz in Potsdam.
 
 ### § 4 — Inkrafttreten, Außerkrafttreten
 

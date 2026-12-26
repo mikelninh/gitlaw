@@ -2,7 +2,8 @@
 
 **Abkürzung:** EU/EWRHwV 2016
 **Ausfertigungsdatum:** 2016-03-18
-**Stand:** Geändert durch Art. 2 V v. 26.10.2021 I 4740
+**Stand:** Zuletzt geändert durch Art. 1 V v. 9.6.2026 I Nr. 172
+**Hinweis:** Ersetzt V 7110-1-7 v. 20.12.2007 I 3075 (EU/EWRHwV)
 
 ---
 
@@ -48,7 +49,11 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 
 1. die auf die Ausübung eines bestimmten Berufes ausgerichtet ist und aus einem oder mehreren abgeschlossenen Ausbildungsgängen besteht, dies gegebenenfalls ergänzt durch ein Berufspraktikum oder eine Berufspraxis, und
 
-2. deren Aufbau und Niveau a)durch Rechts- und Verwaltungsvorschriften festgelegt sind oderb)von einer Behörde, die zur Kontrolle und Genehmigung bestimmt ist, kontrolliert oder genehmigt werden müssen. durch Rechts- und Verwaltungsvorschriften festgelegt sind oder von einer Behörde, die zur Kontrolle und Genehmigung bestimmt ist, kontrolliert oder genehmigt werden müssen.
+2. deren Aufbau und Niveau
+
+a) durch Rechts- und Verwaltungsvorschriften festgelegt sind oder
+
+b) von einer Behörde, die zur Kontrolle und Genehmigung bestimmt ist, kontrolliert oder genehmigt werden müssen.
 
 (3) Die Ausnahmebewilligung wird vorbehaltlich der Anordnung von Ausgleichsmaßnahmen nach § 5 auch erteilt, wenn die Antragstellerin oder der Antragsteller nachweist, dass sie oder er in einem der anderen Herkunftsstaaten, in dem weder die Ausbildung für diesen Beruf noch der Beruf selbst reglementiert ist, eine wesentliche Tätigkeit des Berufes als Vollzeitbeschäftigung mindestens ein Jahr oder als entsprechende Teilzeitbeschäftigung tatsächlich und rechtmäßig ausgeübt hat und mit einem Ausbildungs- oder Befähigungsnachweis nachweist, dass sie oder er fachlich durch eine Ausbildung auf die Ausübung dieses Berufes vorbereitet wurde. Beschäftigungszeiten, die länger als zehn Jahre vor der Antragstellung liegen, bleiben unberücksichtigt.
 
@@ -57,6 +62,8 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 1. von diesem Herkunftsstaat im Hinblick auf die jeweilige Tätigkeit als gleichwertig anerkannt werden und
 
 2. in Bezug auf die Aufnahme oder Ausübung eines Berufes in diesem Herkunftsstaat dieselben Rechte verleihen oder auf die Ausübung dieses Berufes vorbereiten.
+
+Dies gilt auch, wenn eine Ausbildung in einem anderen Herkunftsstaat durchgeführt wurde und aus Gründen des Bestandsschutzes auch dann zur Ausübung eines Berufes berechtigt, wenn die berufliche Qualifikation nicht oder nicht mehr den derzeitigen Anforderungen dieses Herkunftsstaates entspricht.
 
 (5) Ausbildungen, die in einem Staat, der kein Herkunftsstaat ist, erfolgreich abgeschlossen wurden, sind den in den Absätzen 1 bis 3 genannten beruflichen Qualifikationen gleichgestellt, wenn
 
@@ -80,6 +87,8 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 
 2. das Gewerbe, für das eine Ausnahmebewilligung beantragt wird, im Inland wesentliche Tätigkeiten umfasst, die im Herkunftsstaat der Antragstellerin oder des Antragstellers nicht Bestandteil des entsprechenden Berufes sind und, wenn dieser Unterschied in einer besonderen Ausbildung besteht, die im Inland erforderlich ist und sich auf Fächer oder Handlungsfelder bezieht, die sich wesentlich von denen unterscheiden, die durch den vorgelegten Befähigungs- oder Ausbildungsnachweis abgedeckt werden.
 
+Die Antragstellerin oder der Antragsteller kann zwischen der Teilnahme an einem Anpassungslehrgang oder dem Ablegen einer Eignungsprüfung als Ausgleichsmaßnahme wählen.
+
 (2) Ausgleichsmaßnahmen werden nicht angeordnet
 
 1. in den Fällen der §§ 2 und 4,
@@ -87,6 +96,8 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 2. wenn die von der Antragstellerin oder dem Antragsteller im Rahmen der Berufserfahrung erworbenen Kenntnisse geeignet sind, die in Absatz 1 genannten Unterschiede auszugleichen, oder
 
 3. wenn die von der Antragstellerin oder dem Antragsteller durch lebenslanges Lernen erworbenen Kenntnisse, Fähigkeiten und Kompetenzen, die hierfür von einer zuständigen Behörde oder öffentlichen Einrichtung des anderen Herkunftsstaates als gültig anerkannt wurden, den wesentlichen Unterschied in Bezug auf die Fächer oder Handlungsfelder gemäß Absatz 1 Nummer 1 ausgleichen können; das lebenslange Lernen umfasst jegliche Aktivitäten der allgemeinen, beruflichen und sonstigen Bildung sowie des informellen Lernens während des gesamten Lebens, aus denen sich eine Verbesserung von Kenntnissen, Fähigkeiten und Kompetenzen ergibt.
+
+> (+++ §§ 4 bis 7: Zur Anwendung vgl. § 13a Abs. 6 Satz 2 NDAV +++) (+++ §§ 5, 9 und 10: Zur Anwendung vgl. § 13a Abs. 8 Satz 3 NDAV +++)
 
 ### § 6 — Anerkennungsverfahren, Mitteilungspflichten und Fristen
 
@@ -124,7 +135,11 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 
 5. den Geltungszeitraum der Beschränkung oder Untersagung.
 
+Die gleiche Verpflichtung gilt im Fall einer gerichtlichen Feststellung, dass eine Antragstellerin oder ein Antragsteller gefälschte Nachweise über Berufsqualifikationen verwendet hat. Die Unterrichtung hat spätestens drei Tage nach dem vorläufigen oder rechtskräftigen Erlass der behördlichen oder gerichtlichen Entscheidung zu erfolgen. Für die Unterrichtung ist insbesondere das Binnenmarkt-Informationssystem zu nutzen.
+
 (7) Wird eine Ausgleichsmaßnahme nach § 5 Absatz 1 verlangt, so ist dies der Antragstellerin oder dem Antragsteller mitzuteilen und zu begründen. Die Begründung hat den Hinweis zu enthalten, welchem Niveau gemäß Artikel 11 der Richtlinie 2005/36/EG die vorgelegten Berufsqualifikationen zugeordnet wurden und dass im Inland für die Ausübung einer Betriebsleitertätigkeit das Qualifikationsniveau des Artikels 11 Absatz 1 Buchstabe c der Richtlinie 2005/36/EG erforderlich ist. Zudem sind die wesentlichen festgestellten Unterschiede zu benennen, für die kein Ausgleich erbracht werden konnte. Wird als Ausgleichsmaßnahme eine Eignungsprüfung verlangt, soll diese innerhalb von sechs Monaten ab dem Zugang der Entscheidung ermöglicht und abgelegt werden.
+
+> (+++ §§ 4 bis 7: Zur Anwendung vgl. § 13a Abs. 6 Satz 2 NDAV +++) (+++ § 6 Abs. 3: Zur Anwendung vgl. § 10 Abs. 1 +++) (+++ § 6 Abs. 7: Zur Anwendung vgl. § 9 Abs. 3 +++)
 
 ### § 7 — Eignungsprüfung
 
@@ -138,19 +153,21 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 
 2. deren Kenntnis wesentliche Voraussetzung für die Ausübung des Berufes ist.
 
+> (+++ §§ 4 bis 7: Zur Anwendung vgl. § 13a Abs. 6 Satz 2 NDAV +++) (+++ § 7: Zur Anwendung vgl. § 9 Abs. 3 +++)
+
 ## Abschnitt 2: Grenzüberschreitende Erbringung von Dienstleistungen
 
 ### § 8 — Voraussetzungen der Dienstleistungserbringung
 
 (1) Staatsangehörigen eines Herkunftsstaates, die im Inland keine gewerbliche Niederlassung unterhalten, ist die vorübergehende und gelegentliche Erbringung von Dienstleistungen in einem Handwerk der Anlage A der Handwerksordnung gestattet, wenn sie in einem anderen Herkunftsstaat zur Ausübung vergleichbarer Tätigkeiten rechtmäßig niedergelassen sind. Setzt der andere Herkunftsstaat für die Ausübung der betreffenden Tätigkeiten keine bestimmte berufliche Qualifikation voraus und verfügt die Dienstleistungserbringerin oder der Dienstleistungserbringer über keine reglementierte Ausbildung im Sinne von § 3 Absatz 2 Satz 2 für die Tätigkeiten, so ist Satz 1 nur anzuwenden, wenn die Tätigkeiten im anderen Herkunftsstaat als Vollzeitbeschäftigung mindestens ein Jahr oder als entsprechende Teilzeitbeschäftigung tatsächlich und rechtmäßig ausgeübt worden sind und nicht länger als zehn Jahre zurückliegen.
 
-(2) Beabsichtigen Staatsangehörige eines Herkunftsstaates, Dienstleistungen erstmals in einem Handwerk der Anlage A Nummer 12 oder Nummer 33 bis 37 der Handwerksordnung in der Bundesrepublik Deutschland zu erbringen, so muss die zuständige Behörde vor der Dienstleistungserbringung die Berufsqualifikation der Dienstleistungserbringerin oder des Dienstleistungserbringers prüfen, wenn unter Berücksichtigung der beabsichtigten Tätigkeit bei unzureichender Qualifikation eine schwere Gefahr für die Gesundheit oder Sicherheit der Dienstleistungsempfänger oder Dienstleistungsempfängerinnen bestünde.
+(2) Beabsichtigen Staatsangehörige eines Herkunftsstaates, Dienstleistungen erstmals in einem Handwerk der Anlage A Nummer 33 bis 37 der Handwerksordnung in der Bundesrepublik Deutschland zu erbringen, so muss die zuständige Behörde vor der Dienstleistungserbringung die Berufsqualifikation der Dienstleistungserbringerin oder des Dienstleistungserbringers prüfen, wenn unter Berücksichtigung der beabsichtigten Tätigkeit bei unzureichender Qualifikation eine schwere Gefahr für die Gesundheit oder Sicherheit der Dienstleistungsempfänger oder Dienstleistungsempfängerinnen bestünde.
 
 ### § 9 — Anzeige vor Dienstleistungserbringung
 
 (1) Die Dienstleistungserbringerin oder der Dienstleistungserbringer muss der zuständigen Behörde die beabsichtigte Erbringung einer Dienstleistung vor dem erstmaligen Tätigwerden schriftlich oder elektronisch anzeigen und dabei das Vorliegen der Voraussetzungen nach § 8 Absatz 1 durch Unterlagen nachweisen. Die örtliche Zuständigkeit für die Anzeige richtet sich nach dem Ort der erstmaligen Dienstleistungserbringung.
 
-(2) Liegen die Voraussetzungen nach § 8 Absatz 1 vor, darf die Dienstleistung vorbehaltlich von Satz 2 sofort nach der Anzeige erbracht werden. Dienstleistungen in einem Handwerk der Anlage A Nummer 12 oder Nummer 33 bis 37 der Handwerksordnung dürfen erst erbracht werden, wenn die Behörde entweder mitgeteilt hat, dass keine Prüfung der Berufsqualifikation nach § 8 Absatz 2 beabsichtigt ist, oder wenn eine ausreichende Berufsqualifikation festgestellt wurde. § 10 Absatz 3 bleibt unberührt.
+(2) Liegen die Voraussetzungen nach § 8 Absatz 1 vor, darf die Dienstleistung vorbehaltlich von Satz 2 sofort nach der Anzeige erbracht werden. Dienstleistungen in einem Handwerk der Anlage A Nummer 33 bis 37 der Handwerksordnung dürfen erst erbracht werden, wenn die Behörde entweder mitgeteilt hat, dass keine Prüfung der Berufsqualifikation nach § 8 Absatz 2 beabsichtigt ist, oder wenn eine ausreichende Berufsqualifikation festgestellt wurde. § 10 Absatz 3 bleibt unberührt.
 
 (3) Die zuständige Behörde stellt eine Eingangsbestätigung aus, aus der hervorgeht, ob die Voraussetzungen nach § 8 Absatz 1 vorliegen und ob im Fall des § 8 Absatz 2 die Berufsqualifikation der Dienstleistungserbringerin oder des Dienstleistungserbringers geprüft wird. Die Eingangsbestätigung soll innerhalb eines Monats nach Eingang der Anzeige und der vollständigen Unterlagen ausgestellt werden. § 6 Absatz 7 und § 7 sind entsprechend anzuwenden.
 
@@ -166,7 +183,7 @@ Staatsangehörigen eines Mitgliedstaates der Europäischen Union, eines anderen 
 
 (3) Wenn die zuständige Behörde die in den Absätzen 1 und 2 festgesetzten Fristen nicht einhält, darf die Dienstleistung erbracht werden.
 
-(4) Ergibt die Nachprüfung, dass die berufliche Qualifikation der Dienstleistungserbringerin oder des Dienstleistungserbringers im Sinne von § 8 Absatz 2 ausreicht, ist eine Bescheinigung darüber auszustellen. Die Bescheinigung kann auf einen wesentlichen Teil der Tätigkeiten beschränkt werden, die zu einem Handwerk der Anlage A Nummer 12 oder Nummer 33 bis 37 der Handwerksordnung gehören.
+(4) Ergibt die Nachprüfung, dass die berufliche Qualifikation der Dienstleistungserbringerin oder des Dienstleistungserbringers im Sinne von § 8 Absatz 2 ausreicht, ist eine Bescheinigung darüber auszustellen. Die Bescheinigung kann auf einen wesentlichen Teil der Tätigkeiten beschränkt werden, die zu einem Handwerk der Anlage A Nummer 33 bis 37 der Handwerksordnung gehören.
 
 > (+++ §§ 5, 9 und 10: Zur Anwendung vgl. § 13a Abs. 8 Satz 3 NDAV +++)
 

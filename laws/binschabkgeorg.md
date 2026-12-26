@@ -1,7 +1,4 @@
-# Gesetz zu dem Abkommen vom 25. Juni 1993
-zwischen der Regierung der Bundesrepublik Deutschland
-und der Regierung der Republik Georgien
-über die Binnenschiffahrt
+# Gesetz zu dem Abkommen vom 25. Juni 1993 zwischen der Regierung der Bundesrepublik Deutschland und der Regierung der Republik Georgien über die Binnenschiffahrt
 
 **Abkürzung:** BinSchAbkGEORG
 **Ausfertigungsdatum:** 1996-07-02

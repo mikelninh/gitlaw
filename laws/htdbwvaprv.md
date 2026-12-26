@@ -266,6 +266,8 @@ Im Lehrgang „Aufgaben und Organisation der Bundeswehr und Statusfragen“ werd
 
 5. die Vorschriften zur Korruptionsprävention.
 
+Zudem wird ihnen ihr Arbeitsumfeld in der Bundeswehr mit den zugehörigen Organisationsbereichen und Arbeitsabläufen vorgestellt. Einzelheiten regelt der Lehrplan.
+
 ### § 11 — Vorstellung der Verwendungsmöglichkeiten im Verwendungsbereich Wehrtechnik des höheren technischen Verwaltungsdienstes
 
 Die Referendarinnen und Referendare werden bei verschiedenen Dienststellen des Rüstungsbereichs in deren Organisation, Aufgaben und Ausstattung eingeführt. Außerdem werden die zukünftigen Einsatzmöglichkeiten im nationalen und internationalen Rüstungsbereich aufgezeigt. Einzelheiten regelt der Ausbildungsrahmenplan, den die Einstellungsbehörde mit Zustimmung des Bundesministeriums der Verteidigung erstellt.
@@ -310,6 +312,8 @@ Den Referendarinnen und Referendaren werden die Rechts- und Verwaltungskenntniss
 
 3. des Organisationsbereichs Infrastruktur, Umweltschutz und Dienstleistungen.
 
+Der Schwerpunkt liegt hierbei auf der vorgesehenen Erstverwendung der Referendarinnen und Referendare. Sie sollen ihr Wissen um wehrtechnische, wirtschaftliche und soziale Kenntnisse ergänzen. Das in den Lehrgängen erworbene Wissen soll vor Anfertigung der schriftlichen Aufsichtsarbeiten nach § 23 interdisziplinär in der Praxis angewandt und vertieft werden. Die Referendarinnen und Referendare werden mit den besonderen Belangen der Bundeswehrverwaltung vertraut gemacht. Außerdem dient die praktische Ausbildung dem Erwerb praktischer Kenntnisse in Verwaltungs- und Haushaltsangelegenheiten sowie im Vergabe- und Vertragsrecht. Die Inhalte der praktischen Ausbildung regelt der Ausbildungsrahmenplan.
+
 (2) Die Einstellungsbehörde kann vorsehen, dass bis zu sechs Wochen der praktischen Ausbildung auch bei anderen in- oder ausländischen öffentlichen Stellen oder Industriebetrieben oder bei über- oder zwischenstaatlichen Stellen durchgeführt wird.
 
 (3) Durch die Übertragung praktischer Aufgaben aus ihrem wehrtechnischen Fachgebiet und ihrer Laufbahn wird erreicht, dass die Referendarinnen und Referendare frühzeitig selbständig und eigenverantwortlich arbeiten und insbesondere ihre systemtechnische Urteilsfähigkeit ausbilden.
@@ -352,6 +356,8 @@ Den Referendarinnen und Referendaren werden die Rechts- und Verwaltungskenntniss
 
 3. fachlicher Gesichtspunkte in Bezug auf die Bewertung der schriftlichen Prüfungsarbeiten.
 
+Die Direktorin oder der Direktor des Oberprüfungsamts wählt die Vorsitzende oder den Vorsitzenden sowie die weiteren Prüfenden der Prüfungskommissionen aus.
+
 (2) Mitglieder einer Prüfungskommission für die Bewertung der schriftlichen Aufsichtsarbeiten sind
 
 1. eine Lehrkraft des Bildungszentrums der Bundeswehr oder eine Beamtin oder ein Beamter des höheren technischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender (Erstprüfende oder Erstprüfender) und
@@ -367,6 +373,8 @@ Den Referendarinnen und Referendaren werden die Rechts- und Verwaltungskenntniss
 2. zwei Angehörige des höheren technischen Verwaltungsdienstes als weitere Prüfende und
 
 3. eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als weitere Prüfende oder weiterer Prüfender.
+
+Mindestens eine Beamtin oder ein Beamter soll demselben wehrtechnischen Fachgebiet angehören wie die zu prüfenden Referendarinnen und Referendare.
 
 (5) Die Mitglieder der Prüfungskommissionen sind bei ihrer Prüfungstätigkeit unabhängig und nicht weisungsgebunden. Die Vorsitzenden der Prüfungskommissionen unterstützen die Direktorin oder den Direktor des Oberprüfungsamts bei der Sicherstellung gleicher Bewertungsmaßstäbe.
 
@@ -490,7 +498,41 @@ Den Referendarinnen und Referendaren werden die Rechts- und Verwaltungskenntniss
 
 ### § 29 — Bewertung von Prüfungsleistungen
 
+(1) Die Leistungen werden mit folgenden Noten und Rangpunkten bewertet:
+
+| Note | Rangpunkte | Bedeutung |
+| --- | --- | --- |
+| sehr gut (1) | 14 bis 15 | eine Leistung, die den Anforderungen in besonderem Maße entspricht, |
+| gut (2) | 11 bis 13 | eine Leistung, die den Anforderungen voll entspricht, |
+| befriedigend (3) | 8 bis 10 | eine Leistung, die im Allgemeinen den Anforderungen entspricht, |
+| ausreichend (4) | 5 bis 7 | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht, |
+| mangelhaft (5) | 2 bis 4 | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden könnten, |
+| ungenügend (6) | 0 bis 1 | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden könnten. |
+
+Durchschnittsrangpunktzahlen werden aus den Rangpunkten errechnet; sie werden auf zwei Dezimalstellen ohne Auf- oder Abrundung berechnet.
+
 (2) Bei der Bewertung schriftlicher Leistungen werden entsprechend der Anzahl, der Zusammensetzung und der Schwierigkeit der für die Leistung maßgebenden Anforderungen Leistungspunkte vergeben. Soweit eine Anforderung erfüllt ist, wird die entsprechende Anzahl von Punkten der Leistung zugerechnet. Bei der Bewertung werden neben der fachlichen Leistung die Gliederung, die Klarheit der Darstellung und das Ausdrucksvermögen angemessen berücksichtigt.
+
+(3) Dem prozentualen Anteil der Leistungspunkte werden die Rangpunkte wie folgt zugeordnet:
+
+| Prozentualer Anteil der Leistungspunkte | Rangpunkte |
+| --- | --- |
+| 93,70 bis 100,00 | 15 |
+| 87,50 bis 93,69 | 14 |
+| 83,40 bis 87,49 | 13 |
+| 79,20 bis 83,39 | 12 |
+| 75,00 bis 79,19 | 11 |
+| 70,90 bis 74,99 | 10 |
+| 66,70 bis 70,89 | 9 |
+| 62,50 bis 66,69 | 8 |
+| 58,40 bis 62,49 | 7 |
+| 54,20 bis 58,39 | 6 |
+| 50,00 bis 54,19 | 5 |
+| 41,70 bis 49,99 | 4 |
+| 33,40 bis 41,69 | 3 |
+| 25,00 bis 33,39 | 2 |
+| 12,50 bis 24,99 | 1 |
+| 0,00 bis 12,49 | 0 |
 
 ### § 30 — Gesamtergebnis
 
@@ -498,7 +540,12 @@ Den Referendarinnen und Referendaren werden die Rechts- und Verwaltungskenntniss
 
 (2) Im Anschluss an die mündliche Prüfung setzt die Prüfungskommission die Abschlussnote fest. Dabei werden berücksichtigt:
 
-1. die Rangpunkte der Aufsichts-arbeiten
+| 1. die Rangpunkte der Aufsichts- arbeiten | mit je 10 Prozent, |
+| --- | --- |
+| 2. die Rangpunkte der Praxis- arbeit | mit 30 Prozent und |
+| 3. die Durchschnittsrangpunktzahl der mündlichen Prüfung | mit 40 Prozent. |
+
+Soweit die abschließend errechnete Durchschnittsrangpunktzahl mindestens 5 oder mehr beträgt, werden Zahlen mit einem Nachkommawert von 50 bis 99 für die Bildung der Abschlussnote auf ganze Zahlen aufgerundet; im Übrigen bleiben Nachkommawerte unberücksichtigt.
 
 (3) Die oder der Vorsitzende der Prüfungskommission teilt den Prüfungsteilnehmerinnen und Prüfungsteilnehmern die erreichten Rangpunkte mit und erläutert sie auf Wunsch kurz mündlich.
 

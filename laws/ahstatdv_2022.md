@@ -3,6 +3,7 @@
 **Abkürzung:** AHStatDV 2022
 **Ausfertigungsdatum:** 2021-07-07
 **Stand:** Geändert durch Art. 1 V v. 6.3.2025 I Nr. 74
+**Hinweis:** Ersetzt V 7402-1-1 v. 2.4.1962 I 206 (AHStatDV)
 
 ---
 
@@ -57,6 +58,8 @@ Auf Grund des § 18 Nummer 1 und 3 bis 14 des Außenhandelsstatistikgesetzes vom
 13. einfuhrrechtliches Papier,
 
 14. Unterlagen und Bescheinigungen gemäß Anhang B Titel I der Durchführungsverordnung (EU) 2015/2447.
+
+Näheres regeln Verwaltungsvereinbarungen zwischen der Bundesfinanzverwaltung und dem Statistischen Bundesamt, insbesondere welche Daten nach Satz 1 bei welcher Verkehrsrichtung übermittelt werden.
 
 (3) Die Zollbehörden übermitteln, sobald die technischen Voraussetzungen bei ihnen gegeben sind, die folgenden Daten an das Statistische Bundesamt:
 
@@ -138,6 +141,8 @@ Auf Grund des § 18 Nummer 1 und 3 bis 14 des Außenhandelsstatistikgesetzes vom
 
 2. bei Anmeldungen zu Versendungen die Warennummer, das Ursprungsbundesland, das Ursprungsland, das Bestimmungsland, die Art des Geschäfts, der Verkehrszweig und die Umsatzsteuer-Identifikationsnummer des Handelspartners im Bestimmungsland übereinstimmen.
 
+Zusammenstellungen nach § 30 bleiben von Satz 1 unberührt.
+
 (5) Fehlanzeigen nach § 9 Absatz 2 Nummer 2 des Außenhandelsstatistikgesetzes sind elektronisch abzugeben.
 
 ### § 8 — Berichtigungen
@@ -169,6 +174,8 @@ Auf Grund des § 18 Nummer 1 und 3 bis 14 des Außenhandelsstatistikgesetzes vom
 1. die Klassifizierung der Ware im Warenverzeichnis möglich ist und
 
 2. sich beim Import oder Export die Warennummer des Warenverzeichnisses ergibt.
+
+Die Warenbezeichnung ist verpflichtend in der Extrahandelsstatistik und freiwillig in der Intrahandelsstatistik anzugeben. Die Eigenschaft der Warensendung als Teilsendung nach § 19 ist als Teil der Warenbezeichnung anzugeben.
 
 (3) Die Warennummer ist
 
@@ -330,7 +337,11 @@ Die Art des Geschäfts ist mit der Schlüsselnummer nach Anhang 1, Teil C, Tabel
 
 6. Bezugszeitraum ist der Monat des Übergangs des wirtschaftlichen Eigentums,
 
-7. der Statistische Wert umfasst bei a)Schiffen und Luftfahrzeugen den Rechnungsbetrag ohne Beförderungs- und Versicherungskosten,b)Raumfahrzeugen den Rechnungsbetrag ohne Beförderungs- und Versicherungskosten und ohne den Wert der beim Start eingesetzten Trägerraketen. Schiffen und Luftfahrzeugen den Rechnungsbetrag ohne Beförderungs- und Versicherungskosten, Raumfahrzeugen den Rechnungsbetrag ohne Beförderungs- und Versicherungskosten und ohne den Wert der beim Start eingesetzten Trägerraketen.
+7. der Statistische Wert umfasst bei
+
+a) Schiffen und Luftfahrzeugen den Rechnungsbetrag ohne Beförderungs- und Versicherungskosten,
+
+b) Raumfahrzeugen den Rechnungsbetrag ohne Beförderungs- und Versicherungskosten und ohne den Wert der beim Start eingesetzten Trägerraketen.
 
 (7) Die Seeschiffsregister übermitteln dem Statistischen Bundesamt Angaben zu Änderungen, die notwendig sind, um den Wechsel des wirtschaftlichen Eigentums festzustellen.
 
@@ -382,9 +393,21 @@ Die Art des Geschäfts ist mit der Schlüsselnummer nach Anhang 1, Teil C, Tabel
 
 (2) Warenverkehre mit Einrichtungen auf hoher See werden erfasst als
 
-1. Import, falls die Waren geliefert wurden von a)dem Ausland an eine Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet,b)einer Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates in das Erhebungsgebiet,c)einer Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates an eine Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet; dem Ausland an eine Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, einer Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates in das Erhebungsgebiet, einer Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates an eine Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet;
+1. Import, falls die Waren geliefert wurden von
 
-2. Export, falls die Waren geliefert wurden a)von einer Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, an einen anderen Staat,b)vom deutschen Staatsgebiet an eine Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates,c)von einer Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, an eine Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates. von einer Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, an einen anderen Staat, vom deutschen Staatsgebiet an eine Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates, von einer Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, an eine Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates.
+a) dem Ausland an eine Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet,
+
+b) einer Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates in das Erhebungsgebiet,
+
+c) einer Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates an eine Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet;
+
+2. Export, falls die Waren geliefert wurden
+
+a) von einer Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, an einen anderen Staat,
+
+b) vom deutschen Staatsgebiet an eine Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates,
+
+c) von einer Einrichtung auf hoher See, die sich im Erhebungsgebiet befindet, an eine Einrichtung auf hoher See in der ausschließlichen Wirtschaftszone eines anderen Staates.
 
 (3) Einrichtungen auf hoher See außerhalb der ausschließlichen Wirtschaftszone eines Staates werden dem Staat zugerechnet, in dem der wirtschaftliche Eigentümer der Einrichtung ansässig ist.
 
@@ -395,6 +418,8 @@ Die Art des Geschäfts ist mit der Schlüsselnummer nach Anhang 1, Teil C, Tabel
 2. 9931 27 00: Waren des Kapitels 27 des Warenverzeichnisses,
 
 3. 9931 99 00: anderweitig eingeordnete Waren.
+
+Alle Waren, die nicht nach Absatz 1 Nummer 2 als an Einrichtungen auf hoher See gelieferte Waren gelten, sind mit der für sie zutreffenden Warennummer des Warenverzeichnisses anzumelden. Die Anmeldung der Menge der Ware ist für Waren des Kapitels 27 des Warenverzeichnisses verpflichtend. Für alle anderen Waren, die an Einrichtungen auf hoher See geliefert werden, ist die Anmeldung der Menge der Ware freiwillig.
 
 (5) Für Warenlieferungen an Einrichtungen auf hoher See sind folgende vereinfachte Ländercodes für die Angabe des Partnerlandes zu verwenden:
 
@@ -488,6 +513,8 @@ Die Art des Geschäfts ist mit der Schlüsselnummer nach Anhang 1, Teil C, Tabel
 
 (3) Die Genehmigung der vereinfachten Anmeldung unter Verwendung einer Sammelwarennummer unterbleibt, sofern die Mindestanforderungen im Hinblick auf die Qualität der Ergebnisse der Außenhandelsstatistik nicht mehr gewährleistet werden können.
 
+(4) Der Importeur im Intrahandel oder der Exporteur hat die Genehmigung der vereinfachten Anmeldung unter Verwendung einer Sammelwarennummer schriftlich oder elektronisch zu beantragen. Im Antrag ist die Umsatzsteuernummer (im Intrahandel) oder die EORI-Nummer (im Extrahandel) anzugeben sowie die Erfüllung der Zulässigkeitsvoraussetzungen mittels geeigneter Unterlagen zu belegen.
+
 (5) Die Genehmigung ist nicht übertragbar.
 
 (6) Für die Genehmigung der vereinfachten Anmeldung unter Verwendung einer Sammelwarennummer kann das Statistische Bundesamt weitere Kriterien festlegen.
@@ -525,6 +552,8 @@ Die Art des Geschäfts ist mit der Schlüsselnummer nach Anhang 1, Teil C, Tabel
 5. die Aufstellung aller zu liefernden Waren,
 
 6. die Aufstellung der Länder mit Ausnahme Deutschlands, in denen die Personen ansässig sind, die Waren zur Errichtung der Anlage liefern; die Aufstellung muss die jeweiligen Wertanteile der von der Person gelieferten Waren am Gesamtwert der Anlage enthalten.
+
+Soweit diese Angaben aus dem Liefervertrag ersichtlich sind, ist dem Antrag auch eine Kopie des Liefervertrages als Beleg beizufügen.
 
 (6) Mit der Genehmigung der vereinfachten Anmeldung werden die zu verwendenden Warenbezeichnungen und Warennummern für die vollständigen Fabrikationsanlagen, die Komponenten der vollständigen Fabrikationsanlage sowie andere Einzelheiten der Anmeldung festgelegt.
 
@@ -568,6 +597,8 @@ Die Art des Geschäfts ist mit der Schlüsselnummer nach Anhang 1, Teil C, Tabel
 
 2. der Schwellenwert für die Warenversendung ist so festzulegen, dass nicht mehr als 70 Prozent des in Wertangaben erfassten Handels aller Kaufgeschäfte einschließlich Kommissions- , Konsignations- und Lagergeschäften sowie Ansichts- und Probesendungen des vorangegangenen Kalenderjahres abgedeckt werden.
 
+Das Statistische Bundesamt legt die Schwellenwerte am Ende eines Kalenderjahres anhand der Werte des vorangegangenen Kalenderjahres für das kommende Kalenderjahr fest.
+
 (5) Die in der Anlage zu Anhang 5 der Durchführungsverordnung (EU) 2020/1197 der Kommission genannten Waren und Warenverkehre sowie die in Anlage 4 genannten Waren und Warenverkehre sind von der Anmeldung zur Außenhandelsstatistik befreit.
 
 ## Abschnitt 5: Datenübermittlung
@@ -586,14 +617,107 @@ Diese Verordnung tritt am 1. Januar 2022 in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1
+### Anlage 1 — Kapitel 99 des Warenverzeichnisses Zusammenstellung verschiedener Waren und besondere Warenbewegungen
+
+(Fundstelle: BGBl. I 2021, 2592 - 2593; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Vorbemerkungen
 
 Die Warennummern dieses Kapitels dienen der statistischen Erfassung des Außenhandels von Zusammenstellungen verschiedener Waren und besonderer Warenbewegungen, die in den Kapiteln 01 bis 98 des Warenverzeichnisses nicht erfasst sind. Zum Teil dürfen die Warennummern bei der Anmeldung nur mit besonderer Genehmigung des Statistischen Bundesamtes benutzt werden; im Übrigen sind die jeweiligen Hinweise zu beachten. Diese Warennummern kommen nicht in Betracht, wenn aufgrund anderer Rechtsvorschriften eine detaillierte Einreihung der Einzelwaren in die Kombinierte Nomenklatur erforderlich ist; beispielsweise sind sie für außenwirtschaftsrechtlich genehmigungspflichtige Waren nicht zulässig, selbst wenn ihrer statistischen Verwendung nichts im Wege steht.
 
-– Übersiedlungsgut von natürlichen Personen, die ihren gewöhnlichen Wohnsitz verlegen
+| Waren, ausschließlich für den Zweck der Zollanmeldung (nach Verordnung (EG) Nr. 1186/2009 des Rates vom 16. November 2009 über das gemeinschaftliche System der Zollbefreiungen (ABl. L 324 vom 10.12.2009, S. 23))(Einfuhr und Ausfuhr): |  |
+| --- | --- |
+| Warenbezeichnung | Warennummer |
+| – Übersiedlungsgut von natürlichen Personen, die ihren gewöhnlichen Wohnsitz verlegen | 9905 00 00 |
+| – Die folgenden Waren, andere als die oben genannten: |  |
+| – Aussteuer und Hausrat einer Person, die ihren gewöhnlichen Wohnsitz aus Anlass ihrer Eheschließung verlegt; Erbschaftsgut | 9919 00 00 |
+| – Ausstattung, Ausbildungsmaterial und Haushaltsgegenstände von Schülern und Studenten | 9919 00 00 |
+| – Särge mit Verstorbenen und Urnen mit der Asche Verstorbener sowie Gegenstände zur Grabausschmückung | 9919 00 00 |
+| – für Organisationen der Wohlfahrtspflege bestimmte Waren und für Katastrophenopfer bestimmte Waren | 9919 00 00 |
+| Schiffs‑ und Luftfahrzeugbedarf, Bordvorräte nach § 21 (nur im Export anwendbar): | 9930 |
+| – Waren der Kapitel 1 bis 24 des Warenverzeichnisses | 9930 24 00 |
+| – Waren des Kapitels 27 des Warenverzeichnisses | 9930 27 00 |
+| – Waren anderer Kapitel (als der vorgenannten) | 9930 99 00 |
+| Betriebs- und Versorgungsgüter für Einrichtungen auf hoher See, z. B. Bohrinseln (nach § 22) | 9931 |
+| – Waren der Kapitel 1 bis 24 des Warenverzeichnisses | 9931 24 00 |
+| – Waren des Kapitels 27 des Warenverzeichnisses | 9931 27 00 |
+| – Waren anderer Kapitel (als der vorgenannten) | 9931 99 00 |
+| Zusammenstellungen (Sortimente) | 9990 |
+| Zusammenstellungen (Sortimente) von kleinen Mengen von Chemikalien | 9990 29 00 |
+| Diese Warennummer gilt für Zusammenstellungen (Sortimente) von mindestens drei verschiedenen Waren des Abschnitts VI des Warenverzeichnisses (gegebenenfalls auch mit Waren anderer Kapitel des Warenverzeichnisses), wie sie üblicherweise in Laboratorien verwendet werden. Für die einzelne Ware darf ein Wert von 500,– € je Warennummer und ein Gewicht von 100 kg nicht überschritten werden. |  |
+| Muster von Textilien, auch auf Karten oder in Katalogen | 9990 63 00 |
+| Diese Warennummer gilt für zweifelsfrei als Muster erkennbare Spinnstofferzeugnisse. Bei der Aufmachung auf Karten oder in Katalogen müssen die Spinnstofferzeugnisse den Charakter der Ware bestimmen. |  |
+| Zusammenstellungen (Sortimente) von Werkzeugen, ausgenommen solche der Warennummern 8205 90 90 und 8206 00 00 | 9990 82 00 |
+| Diese Warennummer gilt für Zusammenstellungen (Sortimente) von Werkzeugen der Positionen 8201 bis 8209 (gegebenenfalls auch mit Waren anderer Abschnitte des Warenverzeichnisses, wie sie in Werkzeugsortimenten üblich sind, z. B. Wasserwaagen, Maßstäbe, Lehren), sofern sie in Etuis, Kästen oder dergleichen aufgemacht sind oder sich aus mindestens drei verschiedenen Waren zusammensetzen. |  |
+| Warenbezeichnung | Warennummer |
+| Zusammenstellungen (Sortimente) von Warenmustern, ausgenommen solche der Warennummer 9990 63 00 | 9990 99 20 |
+| Diese Warennummer gilt für Zusammenstellungen (Sortimente) von Waren, die sich durch ihre Aufmachung, Beschaffenheit oder Menge als Muster darstellen und sich dadurch von Waren des üblichen Warenverkehrs unterscheiden. Für die einzelne Ware darf ein Wert von 500 € je Warennummer nicht überschritten werden. |  |
+| Zusammenstellungen (Sortimente) von Waren zum Errichten und Ausstatten von Messe- und Ausstellungsständen zur vorübergehenden oder nach vorübergehender Verwendung im Ausland | 9990 99 21 |
+| Hierher gehören nicht die auszustellenden Waren; diese sind unter den jeweils zutreffenden Warennummern anzumelden. |  |
+| Zusammenstellungen (Sortimente) von Montagewerkzeugen, Montagegeräten und Baugerätschaften zur vorübergehenden oder nach vorübergehender Verwendung im Ausland | 9990 99 22 |
+| Andere Zusammenstellungen (Sortimente) von Waren, die im Rahmen von zur Anmeldung zur Außenhandelsstatistik befreiten Warenverkehren exportiert werden. | 9990 99 30 |
+| Nur mit besonderer Genehmigung des Statistischen Bundesamtes zu verwenden: (nur für Eingang und Export) |  |
+| Zusammenstellungen (Sortimente) von Kraftfahrzeugteilen: |  |
+| – für die Montage von Kraftfahrzeugen (sogenannte Produktionsteilesätze) | 9990 87 02 |
+| – zum Instandhalten, Instandsetzen oder Ausstatten von Kraftfahrzeugen (sogenannte Ersatzteilsortimente) | 9990 87 04 |
+| Zusammenstellungen (Sortimente) von Luftfahrzeugteilen: |  |
+| – für zivile Luftfahrzeuge | 9990 88 02 |
+| – andere | 9990 88 09 |
+| Andere Zusammenstellungen (Sortimente) nach § 30 | 9990 99 25 |
 
-### Anlage 2
+### Anlage 2 — Verzeichnis der Arten des Geschäfts
 
-### Anlage 3
+(Fundstelle: BGBl. I 2021, 2594)
 
-### Anlage 4
+Die Arten des Geschäfts sind grundsätzlich die in der Durchführungsverordnung (EU) 2020/1197 der Kommission genannten Arten. Darüber hinaus sind unter der Art des Geschäfts 6: „Vorübergehende Warenverkehre für nationale Zwecke“ im Extrahandel anzugeben: 67: Warensendungen zur oder nach Reparatur 68: Zolllagerverkehr für ausländische Rechnung 69: Sonstige vorübergehende Warenverkehre bis einschließlich 24 Monate und weitere von der Anmeldung befreite Warenverkehre.
+
+### Anlage 3 — Verzeichnis der Ursprungs- bzw. Bestimmungsregionen
+
+(Fundstelle: BGBl. I 2021, 2595)
+
+01- Schleswig-Holstein 02- Hamburg 03- Niedersachsen 04- Bremen 05- Nordrhein-Westfalen 06- Hessen 07- Rheinland-Pfalz 08- Baden-Württemberg 09- Bayern 10- Saarland 11- Berlin 12- Brandenburg 13- Mecklenburg-Vorpommern 14- Sachsen 15- Sachsen-Anhalt 16- Thüringen 25- Ausländischer Bestimmungsort 99- Ausländischer Ursprung
+
+### Anlage 4 — Befreiungsliste
+
+(Fundstelle: BGBl. I 2021, 2596 - 2597; bzgl. der einzelnen Änderungen vgl. Fußnote))
+
+Von der Anmeldung zur Außenhandelsstatistik sind folgende Waren und Warenverkehre befreit:
+
+| a) | Währungsgold, verliehene Gedenkmünzen und Ehrenzeichen; |  |
+| --- | --- | --- |
+| b) | gesetzliche Zahlungsmittel sowie Wertpapiere, einschließlich Wertzeichen, die zur Bezahlung von Dienstleistungen dienen, z. B. Porto, sowie von Steuern oder Nutzungsgebühren; |  |
+| c) | Waren zur oder nach der vorübergehenden Verwendung (z. B. Miete, Leihe, Operational-Leasing), sofern alle folgenden Bedingungen erfüllt sind: |  |
+|  | – Eine Veredelung ist weder geplant noch erfolgt, |  |
+|  | – die erwartete Dauer der vorübergehenden Verwendung beträgt höchstens 24 Monate, |  |
+|  | – die Versendung/der Eingang ist nicht als Lieferung/Erwerb für Umsatzsteuerzwecke zu erfassen bzw. im Falle einer Einfuhr/Ausfuhr hat weder eine Eigentumsübertragung stattgefunden noch ist eine Eigentumsübertragung geplant; |  |
+| d) | Warenbewegungen zwischen |  |
+|  | – dem Erhebungsgebiet und den territorialen Exklaven Deutschlands in anderen Ländern, |  |
+|  | – dem Ausland und den exterritorialen Einheiten auf deutschem Staatsgebiet. |  |
+|  | Dies gilt für |  |
+|  | 1. | den Warenverkehr zwischen dem Heimatland und der jeweiligen Botschaft bzw. den jeweiligen Streitkräften, |
+|  | 2. | den Warenverkehr zwischen dem Sitz einer internationalen Organisation innerhalb Deutschlands und anderen Sitzen einer internationalen Organisation, |
+|  | 3. | den Warenverkehr der exterritorialen Einheit mit anderen Staaten; |
+| e) | Auszeichnungen, Ehrengaben, Geschenke im Rahmen zwischenstaatlicher Beziehungen sowie Waren, die zum Gebrauch von Staatsoberhäuptern bestimmt sind; |  |
+| f) | Waren, die als Datenträger von individualisierten Informationen verwendet werden, einschließlich Software und Filme; |  |
+| g) | aus dem Internet heruntergeladene Software; |  |
+| h) | unentgeltlich gelieferte Waren, die nicht Gegenstand eines Handelsgeschäfts sind, sofern die Warenbewegung ausschließlich mit der Absicht erfolgt, ein späteres Handelsgeschäft durch Vorführung der Eigenschaften der Waren oder Dienstleistungen vorzubereiten oder zu unterstützen, wie z. B.: |  |
+|  | – Werbematerial, |  |
+|  | – Warenmuster; |  |
+| i) | Warensendungen defekter Güter zur oder nach der Reparatur und die dabei eingebauten Ersatzteile sowie ersetzte schadhafte Teile; |  |
+| j) | Beförderungsmittel während ihres Betriebs, einschließlich Trägerraketen für die Raumfahrt während des Starts. Dies schließt mitgeführte Ersatzteile, Betriebsmittel und Bordvorräte, sowie Mehrzweck-Lademittel ein. Dies umfasst unter anderem Paletten, Druckbehälter für verdichtete oder flüssige Gase, Kabeltrommeln und Kettbäume, soweit die Waren nicht Gegenstand eines Handelsgeschäfts sind; |  |
+| k) | Behälter (Container) und sonstige Großraumbehältnisse, die wie diese verwendet werden; diese Waren sind auch dann befreit, wenn sie während der vorübergehenden Verwendung instandgesetzt werden; |  |
+| l) | Treibstoff und Bordvorräte, die an Straßenfahrzeuge, Züge und Binnenschiffe geliefert werden, deren wirtschaftlicher Eigentümer seinen Sitz im Ausland hat; |  |
+| m) | Waren des freien Verkehrs, die vom deutschen Staatsgebiet geliefert werden zum Ge- oder Verbrauch für Einrichtungen auf hoher See im Bereich der ausschließlichen Wirtschaftszone Deutschlands; |  |
+| n) | Waren, die mündlich bei den Zollbehörden angemeldet werden und die entweder kommerzieller Natur sind, aber nicht die statistische Schwelle im Extrahandel von 1 000 € oder 1 000 kg überschreiten oder nichtkommerzielle Waren sind; |  |
+| o) | Waren, die zum zollrechtlich freien Verkehr überlassen werden, nachdem sie im Inland Gegenstand eines Zollverfahrens der aktiven Veredelung waren; |  |
+| p) | Zeitschriften im Abonnement; |  |
+| q) | Briefsendungen ohne Waren; |  |
+| r) | Übersiedlungsgut sowie Hausrat zur Einrichtung einer Zweitwohnung, Aussteuer und Haushaltsgegenstände einer Person, die ihren Wohnort aus dem Grund der Eheschließung verlegt; |  |
+| s) | Erbschaftsgut; |  |
+| t) | Ausstattung, Ausbildungsmaterialen und Haushaltsgegenstände von Schülern und Studenten; |  |
+| u) | Särge mit Leichnamen, Urnen mit der Asche verstorbener Personen und mitgeführtem Grabschmuck; |  |
+| v) | Waren für oder von wohltätigen oder philanthropischen Organisationen, wenn diese Lieferungen unentgeltlich erfolgen und für Zwecke der Wohltätigkeitspflege oder für Hilfe im Katastrophenfall bestimmt sind; |  |
+| w) | Waren, die deutsche Schiffe auf hoher See oder im schweizerischen Teil des Untersees und des Rheins gewinnen oder aus solchen Waren herstellen und in Häfen des Erhebungsgebietes anlanden; von solchen Schiffen aufgefischtes und an Land gebrachtes sowie seedriftiges Gut sowie an den Küsten geborgenes Strandgut; |  |
+| x) | menschliche Organe, die im Rahmen einer Organspende importiert oder exportiert werden. |  |
+
+Individualisierte Informationen sind im Auftrag eines bestimmten Kunden erstellte Informationen, die nur für diesen bestimmt und nur von ihm zu verwenden sind.

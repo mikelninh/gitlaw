@@ -32,6 +32,8 @@ Die Meisterprüfung im zulassungspflichtigen Zimmerer-Handwerk umfasst folgende 
 
 3. die Ausbildung durchzuführen und
 
+seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
+
 (2) Im Zimmerer-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten und Kenntnisse als ganzheitliche Qualifikationen zu berücksichtigen:
 
 1. Kundenwünsche ermitteln, Kunden beraten, Serviceleistungen anbieten, Auftragsverhandlungen führen und Auftragsziele festlegen, Leistungen kalkulieren und Angebote erstellen, Verträge schließen,
@@ -140,13 +142,87 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (2) In jedem der folgenden Handlungsfelder ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Bautechnik Der Prüfling soll nachweisen, dass er in der Lage ist, konstruktions- und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Zimmerer- und Holzbaubetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)Holzkonstruktionen unter Berücksichtigung bauphysikalischer, konstruktiver und statischer Anforderungen entwerfen, planen, berechnen und bewerten,b)Anschlüsse, Knotenpunkte und Verankerungen im Holzbau planen, berechnen und bemessen,c)Dachdeckungen und Instandsetzungen mit Dachziegeln, Dachsteinen, Faserzementwellplatten, Schindeln und Faserzementdachplatten in waagrechter Ausführung einschließlich der Unterkonstruktionen planen, berechnen und bewerten,d)Holztreppen entwerfen, planen und berechnen,e)Konstruktionsgrundlagen von Vorgewerken, insbesondere des Mauerwerks-, Beton- und Stahlbetonbaus, des Stahlbaus sowie des Akustik- und Trockenbaus beurteilen und bewerten sowie ihre Eignung für Holzkonstruktionen überprüfen,f)Bauteile und Bauwerke unter Berücksichtigung rechtlicher Vorgaben und technischer Normen des Wärme-, Kälte-, Feuchte-, Schall- und Brandschutzes berechnen und bewerten, Lösungen erarbeiten und begründen,g)Konstruktionen hinsichtlich der Luftdichtigkeit von Bauteilen und Bauwerken beurteilen, Messverfahren auswählen und Auswahl begründen,h)Einbau vorgefertigter Bauteile und Elemente sowie Energiesammler und Energieumsetzer für Dächer und Wände planen; Holzkonstruktionen unter Berücksichtigung bauphysikalischer, konstruktiver und statischer Anforderungen entwerfen, planen, berechnen und bewerten, Anschlüsse, Knotenpunkte und Verankerungen im Holzbau planen, berechnen und bemessen, Dachdeckungen und Instandsetzungen mit Dachziegeln, Dachsteinen, Faserzementwellplatten, Schindeln und Faserzementdachplatten in waagrechter Ausführung einschließlich der Unterkonstruktionen planen, berechnen und bewerten, Holztreppen entwerfen, planen und berechnen, Konstruktionsgrundlagen von Vorgewerken, insbesondere des Mauerwerks-, Beton- und Stahlbetonbaus, des Stahlbaus sowie des Akustik- und Trockenbaus beurteilen und bewerten sowie ihre Eignung für Holzkonstruktionen überprüfen, Bauteile und Bauwerke unter Berücksichtigung rechtlicher Vorgaben und technischer Normen des Wärme-, Kälte-, Feuchte-, Schall- und Brandschutzes berechnen und bewerten, Lösungen erarbeiten und begründen, Konstruktionen hinsichtlich der Luftdichtigkeit von Bauteilen und Bauwerken beurteilen, Messverfahren auswählen und Auswahl begründen, Einbau vorgefertigter Bauteile und Elemente sowie Energiesammler und Energieumsetzer für Dächer und Wände planen;
+1. Bautechnik
 
-2. Arbeitsvorbereitung, Materialdisposition und Baustoffe Der Prüfling soll nachweisen, dass er in der Lage ist, Maßnahmen der Arbeitsvorbereitung und Materialdisposition zu planen, zu organisieren und zu beurteilen sowie Baustoffe entsprechend ihren Verwendungszwecken zuzuordnen. Bei der Aufgabenstellung sollen jeweils mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)Arten und Eigenschaften von Baustoffen beurteilen und Verwendungszwecken zuordnen,b)Probleme der Wareneingangskontrolle, der Lagerung, des Transports, der Materialbe- und -verarbeitung sowie der Entsorgung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,c)Lagerausstattung sowie logistische Prozesse planen und darstellen,d)chemische Holzschutzmaßnahmen planen und bewerten sowie die Möglichkeiten der Holztrocknung darstellen und ihre Bedeutung begründen,e)konstruktive Holzschutzmaßnahmen an Bauteilen und Baukonstruktionen planen und beurteilen,f)baustellen- und logistikbezogene Mengen- und Materialberechnungen erstellen,g)Einsatz von Arbeits-, Schutz- und Lehrgerüsten sowie Betonschalungen planen und bewerten,h)Vorleistungen und Toleranzen von Vorgewerken bewerten; Arten und Eigenschaften von Baustoffen beurteilen und Verwendungszwecken zuordnen, Probleme der Wareneingangskontrolle, der Lagerung, des Transports, der Materialbe- und -verarbeitung sowie der Entsorgung beschreiben, Lösungen erarbeiten, bewerten und korrigieren, Lagerausstattung sowie logistische Prozesse planen und darstellen, chemische Holzschutzmaßnahmen planen und bewerten sowie die Möglichkeiten der Holztrocknung darstellen und ihre Bedeutung begründen, konstruktive Holzschutzmaßnahmen an Bauteilen und Baukonstruktionen planen und beurteilen, baustellen- und logistikbezogene Mengen- und Materialberechnungen erstellen, Einsatz von Arbeits-, Schutz- und Lehrgerüsten sowie Betonschalungen planen und bewerten, Vorleistungen und Toleranzen von Vorgewerken bewerten;
+Der Prüfling soll nachweisen, dass er in der Lage ist, konstruktions- und fertigungstechnische Aufgaben und Probleme unter Beachtung wirtschaftlicher und ökologischer Aspekte in einem Zimmerer- und Holzbaubetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
 
-3. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechniken, der Lage- und Höhenmessungen sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden; Haftung bei der Herstellung, Instandsetzung und bei Serviceleistungen beurteilen,e)baurechtliche Vorgaben der Genehmigungsbehörde auswerten und bei der Auftragsabwicklung berücksichtigen,f)Pläne, Skizzen, technische Zeichnungen, Montageanweisungen, Baustellenberichte sowie Abnahmeprotokolle erstellen, bewerten und korrigieren,g)auftragsbezogenen Einsatz von Material, Maschinen und Geräten sowie von Arbeits- und Schutzgerüsten bestimmen und begründen,h)Unteraufträge vergeben und kontrollieren, Arbeitsabläufe mit den am Bau Beteiligten abstimmen und mit anderen Gewerken koordinieren,i)Leistungen ermitteln und erfassen, Vor- und Nachkalkulation sowie Rechnungslegung unter Beachtung von Vertragsgrundlagen durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechniken, der Lage- und Höhenmessungen sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden; Haftung bei der Herstellung, Instandsetzung und bei Serviceleistungen beurteilen, baurechtliche Vorgaben der Genehmigungsbehörde auswerten und bei der Auftragsabwicklung berücksichtigen, Pläne, Skizzen, technische Zeichnungen, Montageanweisungen, Baustellenberichte sowie Abnahmeprotokolle erstellen, bewerten und korrigieren, auftragsbezogenen Einsatz von Material, Maschinen und Geräten sowie von Arbeits- und Schutzgerüsten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Arbeitsabläufe mit den am Bau Beteiligten abstimmen und mit anderen Gewerken koordinieren, Leistungen ermitteln und erfassen, Vor- und Nachkalkulation sowie Rechnungslegung unter Beachtung von Vertragsgrundlagen durchführen;
+a) Holzkonstruktionen unter Berücksichtigung bauphysikalischer, konstruktiver und statischer Anforderungen entwerfen, planen, berechnen und bewerten,
 
-4. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebsausstattung sowie betriebliche Produktions-, Fertigungs- und Logistikprozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebsausstattung sowie betriebliche Produktions-, Fertigungs- und Logistikprozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+b) Anschlüsse, Knotenpunkte und Verankerungen im Holzbau planen, berechnen und bemessen,
+
+c) Dachdeckungen und Instandsetzungen mit Dachziegeln, Dachsteinen, Faserzementwellplatten, Schindeln und Faserzementdachplatten in waagrechter Ausführung einschließlich der Unterkonstruktionen planen, berechnen und bewerten,
+
+d) Holztreppen entwerfen, planen und berechnen,
+
+e) Konstruktionsgrundlagen von Vorgewerken, insbesondere des Mauerwerks-, Beton- und Stahlbetonbaus, des Stahlbaus sowie des Akustik- und Trockenbaus beurteilen und bewerten sowie ihre Eignung für Holzkonstruktionen überprüfen,
+
+f) Bauteile und Bauwerke unter Berücksichtigung rechtlicher Vorgaben und technischer Normen des Wärme-, Kälte-, Feuchte-, Schall- und Brandschutzes berechnen und bewerten, Lösungen erarbeiten und begründen,
+
+g) Konstruktionen hinsichtlich der Luftdichtigkeit von Bauteilen und Bauwerken beurteilen, Messverfahren auswählen und Auswahl begründen,
+
+h) Einbau vorgefertigter Bauteile und Elemente sowie Energiesammler und Energieumsetzer für Dächer und Wände planen;
+
+2. Arbeitsvorbereitung, Materialdisposition und Baustoffe
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Maßnahmen der Arbeitsvorbereitung und Materialdisposition zu planen, zu organisieren und zu beurteilen sowie Baustoffe entsprechend ihren Verwendungszwecken zuzuordnen. Bei der Aufgabenstellung sollen jeweils mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) Arten und Eigenschaften von Baustoffen beurteilen und Verwendungszwecken zuordnen,
+
+b) Probleme der Wareneingangskontrolle, der Lagerung, des Transports, der Materialbe- und -verarbeitung sowie der Entsorgung beschreiben, Lösungen erarbeiten, bewerten und korrigieren,
+
+c) Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+d) chemische Holzschutzmaßnahmen planen und bewerten sowie die Möglichkeiten der Holztrocknung darstellen und ihre Bedeutung begründen,
+
+e) konstruktive Holzschutzmaßnahmen an Bauteilen und Baukonstruktionen planen und beurteilen,
+
+f) baustellen- und logistikbezogene Mengen- und Materialberechnungen erstellen,
+
+g) Einsatz von Arbeits-, Schutz- und Lehrgerüsten sowie Betonschalungen planen und bewerten,
+
+h) Vorleistungen und Toleranzen von Vorgewerken bewerten;
+
+3. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Fertigungs- und Instandsetzungstechniken, der Lage- und Höhenmessungen sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden; Haftung bei der Herstellung, Instandsetzung und bei Serviceleistungen beurteilen,
+
+e) baurechtliche Vorgaben der Genehmigungsbehörde auswerten und bei der Auftragsabwicklung berücksichtigen,
+
+f) Pläne, Skizzen, technische Zeichnungen, Montageanweisungen, Baustellenberichte sowie Abnahmeprotokolle erstellen, bewerten und korrigieren,
+
+g) auftragsbezogenen Einsatz von Material, Maschinen und Geräten sowie von Arbeits- und Schutzgerüsten bestimmen und begründen,
+
+h) Unteraufträge vergeben und kontrollieren, Arbeitsabläufe mit den am Bau Beteiligten abstimmen und mit anderen Gewerken koordinieren,
+
+i) Leistungen ermitteln und erfassen, Vor- und Nachkalkulation sowie Rechnungslegung unter Beachtung von Vertragsgrundlagen durchführen;
+
+4. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebsausstattung sowie betriebliche Produktions-, Fertigungs- und Logistikprozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (3) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

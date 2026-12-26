@@ -2,7 +2,7 @@
 
 **Abkürzung:** StiftPKG
 **Ausfertigungsdatum:** 2025-03-28
-**Stand:** Ersetzt G 224-3 v. 25.7.1957 I 841 (PrKultbG)
+**Hinweis:** Ersetzt G 224-3 v. 25.7.1957 I 841 (PrKultbG)
 
 ---
 
@@ -23,6 +23,8 @@ Die Stiftung Preußischer Kulturbesitz ist eine rechtsfähige Stiftung des öffe
 1. den Kulturgütern und dazugehörigen Grundstücken des ehemaligen Staates Preußen, die durch § 2 Absatz 1 des Gesetzes zur Errichtung einer Stiftung „Preußischer Kulturbesitz“ und zur Übertragung von Vermögenswerten des ehemaligen Landes Preußen auf die Stiftung in der im Bundesgesetzblatt Teil III, Gliederungsnummer 224-3, veröffentlichten bereinigten Fassung, das zuletzt durch Artikel 15 Absatz 59 des Gesetzes vom 5. Februar 2009 (BGBl. I S. 160) geändert worden ist, auf die Stiftung übergegangen sind sowie
 
 2. den seitdem von ihr erworbenen Gegenständen und sonstigen Vermögenswerten,
+
+soweit diese am Tag vor dem Inkrafttreten dieses Gesetzes zum Vermögen der Stiftung gehörten.
 
 (2) Zur Erfüllung des Stiftungszwecks nach § 2 erhält die Stiftung jährlich Zuweisungen des Bundes nach Maßgabe des jeweiligen Bundeshaushaltsgesetzes. Zuschüsse der Länder werden durch Finanzierungsabkommen von Bund und Ländern geregelt. Die Zuschüsse sind im Haushaltsplan der Stiftung in den Einnahmen nachzuweisen.
 
@@ -75,6 +77,8 @@ Organe der Stiftung sind
 3. bis zu vier Leitungen von Einrichtungen der Stiftung sowie
 
 4. ein weiteres Mitglied, falls der Stiftungsrat dies bestimmt.
+
+Die Mitglieder des Vorstands handeln im Gesamtinteresse der Stiftung.
 
 (2) Dem Vorstand obliegt die Leitung der Stiftung als Kollegialorgan. Er nimmt alle Angelegenheiten der Stiftung wahr, soweit diese nicht nach Maßgabe dieses Gesetzes oder der Satzung Aufgabe eines anderen Organs oder der Einrichtungsleitungen sind. Innerhalb der vom Stiftungsrat gesetzten Leitlinien entwickelt er die Gesamtstrategie der Stiftung und entscheidet in einrichtungsübergreifenden Angelegenheiten.
 

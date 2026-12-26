@@ -15,7 +15,7 @@ Auf Grund des § 15 Absatz 1 der Erneuerbare-Energien-Verordnung vom 17. Februar
 
 ### § 1 — Anwendungsbereich und Gegenstand der Verordnung
 
-Für die im Flächenentwicklungsplan vom 20. Januar 2023
+Für die im Flächenentwicklungsplan vom 20. Januar 2023, der am 20. Januar 2023 auf der Internetseite des Bundesamtes für Seeschifffahrt und Hydrographie bekanntgemacht wurde, festgelegten Flächen N-9.1, N-9.2 und N-9.3 in der deutschen ausschließlichen Wirtschaftszone der Nordsee werden durch diese Verordnung
 
 1. die Eignung zur Ausschreibung nach § 12 Absatz 5 Satz 1 des Windenergie-auf-See-Gesetzes festgestellt,
 
@@ -24,6 +24,8 @@ Für die im Flächenentwicklungsplan vom 20. Januar 2023
 3. Vorgaben für das spätere Vorhaben nach § 12 Absatz 5 Satz 3 und 4 des Windenergie-auf-See-Gesetzes festgelegt und
 
 4. die auf den Flächen zu installierende Leistung nach § 12 Absatz 5 Satz 1 in Verbindung mit § 10 Absatz 3 des Windenergie-auf-See-Gesetzes festgestellt.
+
+Amtlicher Hinweis: Herausgegeben vom und zu beziehen beim Bundesamt für Seeschifffahrt und Hydrographie, Bernhard-Nocht-Straße 78, 20359 Hamburg.
 
 ## Kapitel 1: Feststellung der Eignung und der Erforderlichkeit der Realisierung von Windenergieanlagen auf See
 
@@ -42,6 +44,8 @@ Die Realisierung von Windenergieanlagen auf See auf den Flächen N-9.1, N-9.2 un
 (1) Um das Schiffswrack mit dem Wrackmittelpunkt 54°24,3767'N, 005°37,1008'E WGS84 ist eine Ausschlusszone mit einem Radius von 100 Metern um den Wrackmittelpunkt einzuhalten.
 
 (2) Um das Schiffswrack mit dem Wrackmittelpunkt 54°27,7722'N, 005°40,4030'E WGS84 ist eine Ausschlusszone mit einem Radius von 90 Metern um den Wrackmittelpunkt einzuhalten.
+
+(3) Um das Schiffswrack mit dem Wrackmittelpunkt 54°31.6334'N, 005°47.3732'E WGS84 und das dazugehörige Trümmerfeld ist eine Ausschlusszone mit einem Radius von 90 Metern um die Schwerpunktkoordinate 54°31.6523'N, 005°47.3679'E WGS84 einzuhalten.
 
 ## Abschnitt 2: Besondere Vorgabe für die Fläche N-9.3
 

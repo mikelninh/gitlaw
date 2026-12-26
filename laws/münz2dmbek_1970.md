@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2
-Deutschen Mark
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 2 Deutschen Mark
 
 **Abkürzung:** Münz2DMBek 1970
 **Ausfertigungsdatum:** 1970-12-10
@@ -24,4 +23,10 @@ Deutschen Mark
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1970, 1632

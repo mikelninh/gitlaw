@@ -11,6 +11,26 @@ Das Bundesministerium der Finanzen verordnet aufgrund des § 14 und des § 17 de
 
 ### § 1 — Vollzug der Umsatzsteuerverteilung und des Finanzkraftausgleichs im Ausgleichsjahr 2026
 
+(1) Zum vorläufigen Vollzug der Umsatzsteuerverteilung und des Finanzkraftausgleichs im Ausgleichsjahr 2026 wird der Zahlungsverkehr nach § 14 Absatz 1 des Finanzausgleichsgesetzes in der Weise durchgeführt, dass die Ablieferung des in § 1 Absatz 1 des Finanzausgleichsgesetzes festgelegten Bundesanteils an der durch die Landesfinanzbehörden verwalteten Umsatzsteuer auf die folgenden Prozentsätze festgelegt wird:
+
+| Baden-Württemberg | 50,8 % |
+| --- | --- |
+| Bayern | 84,5 % |
+| Berlin | 23,1 % |
+| Brandenburg | – |
+| Bremen | 22,8 % |
+| Hamburg | 87,7 % |
+| Hessen | 75,5 % |
+| Mecklenburg-Vorpommern | – |
+| Niedersachsen | 12,3 % |
+| Nordrhein-Westfalen | 59,3 % |
+| Rheinland-Pfalz | 24,4 % |
+| Saarland | 66,2 % |
+| Sachsen | – |
+| Sachsen-Anhalt | – |
+| Schleswig-Holstein | 42,0 % |
+| Thüringen | – . |
+
 (2) Die zuständigen Landeskassen überweisen die vorläufigen Einnahmen des Bundes nach Absatz 1 telegrafisch an die zuständigen Bundeskassen spätestens einen Arbeitstag nach dem Zugang der Steuerzahlungen. Soweit aus zwingenden Gründen eine solche Ablieferung nach dem tatsächlichen Aufkommen nicht möglich ist, sind die Bundesanteile täglich nach Schätzwerten abzuliefern, wobei auch die in Verwahrung gebuchten Steuereinnahmen zu berücksichtigen sind; der Ausgleich mit dem tatsächlichen Aufkommen ist unverzüglich durchzuführen.
 
 (3) Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen leisten im Zahlungsverkehr nach den Absätzen 1 und 2 keine Zahlungen auf den Bundesanteil nach § 1 Absatz 1 des Finanzausgleichsgesetzes an der durch die Landesfinanzbehörden verwalteten Umsatzsteuer. Auf den durch diesen Bundesanteil nicht gedeckten Teil ihrer Ansprüche aus der vorläufigen Umsatzsteuerverteilung und dem Finanzkraftausgleich überweist das Bundesministerium der Finanzen an monatlichen Vorauszahlungen an Brandenburg 35 119 000 Euro, an Mecklenburg-Vorpommern 142 518 000 Euro, an Sachsen 92 894 000 Euro, an Sachsen-Anhalt 151 325 000 Euro und an Thüringen 167 821 000 Euro. Die Zahlungen werden am 15. eines jeden Monats fällig.

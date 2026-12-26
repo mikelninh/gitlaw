@@ -2,7 +2,7 @@
 
 **Abkürzung:** AkkStelleGebV
 **Ausfertigungsdatum:** 2017-12-08
-**Stand:** Zuletzt geändert durch Art. 2 V v. 19.8.2021 I 3734
+**Stand:** Zuletzt geändert durch Art. 1 V v. 4.11.2026 I Nr. 335
 
 ---
 
@@ -66,7 +66,7 @@ Die Akkreditierungsstelle erhebt für individuell zurechenbare öffentliche Leis
 
 3. Kosten für die zugunsten einer akkreditierten Konformitätsbewertungsstelle beantragten Anerkennung der Akkreditierungsstelle durch ausländische Behörden oder private Vereinigungen sowie die Aufrechterhaltung dieser Anerkennung, durch die die Akzeptanz der von der Konformitätsbewertungsstelle ausgestellten Bestätigungen sichergestellt oder erweitert wird.
 
-(2) Die Leistungen der in Absatz 1 Nummer 1 und 2 genannten Beauftragten sind mit 120 Euro pro Stunde zu vergüten, sofern nicht in Absatz 7 Abweichendes geregelt ist. Sofern die Beauftragten keine Ausbildung für die Durchführung von Begutachtungen von einer nationalen Akkreditierungsstelle im Sinne des Artikels 2 Nummer 11 der Verordnung (EG) Nr. 765/2008 erhalten haben oder diese Ausbildung nicht durch Schulungs- und Fortbildungsmaßnahmen aufrechterhalten haben, sind die Leistungen der Beauftragten mit 95 Euro pro Stunde zu vergüten. Notwendige Reise- und Wartezeiten von Beauftragten werden entsprechend § 3 Absatz 2 Nummer 2 abgegolten. Über die regelmäßige Arbeitszeit hinausgehende notwendige Warte- und Reisezeiten werden zu einem Viertel abgegolten. Bei der Abrechnung ist für jede angefangene Viertelstunde ein Viertel des Stundensatzes anzusetzen.
+(2) Die Leistungen der in Absatz 1 Nummer 1 und 2 genannten Beauftragten sind mit 150 Euro pro Stunde zu vergüten, sofern nicht in Absatz 7 Abweichendes geregelt ist. Sofern die Beauftragten keine Ausbildung für die Durchführung von Begutachtungen von einer nationalen Akkreditierungsstelle im Sinne des Artikels 2 Nummer 11 der Verordnung (EG) Nr. 765/2008 erhalten haben oder diese Ausbildung nicht durch Schulungs- und Fortbildungsmaßnahmen aufrechterhalten haben, sind die Leistungen der Beauftragten mit 120 Euro pro Stunde zu vergüten. Notwendige Reise- und Wartezeiten von Beauftragten werden entsprechend § 3 Absatz 2 Nummer 2 abgegolten. Über die regelmäßige Arbeitszeit hinausgehende notwendige Warte- und Reisezeiten werden zu einem Viertel abgegolten. Bei der Abrechnung ist für jede angefangene Viertelstunde ein Viertel des Stundensatzes anzusetzen.
 
 (3) Mit dem Honorar sind sämtliche sonstigen Kosten und Aufwendungen des Beauftragten außer den Reisekosten abgegolten.
 
@@ -96,10 +96,46 @@ Die Akkreditierungsstelle erhebt für individuell zurechenbare öffentliche Leis
 
 (6) Abweichend von Absatz 5 werden für individuell zurechenbare öffentliche Leistungen, die vor dem 1. April 2022 beantragt oder, sofern kein Antrag erforderlich ist, begonnen, aber noch nicht beendet worden sind, Gebühren und Auslagen nach dieser Verordnung in der am 1. April 2022 geltenden Fassung erhoben, soweit bei diesen Leistungen mit Antragstellung oder, sofern kein Antrag erforderlich ist, mit Beginn der Leistungserbringung unter Hinweis auf das Inkrafttreten einer neuen Fassung der Akkreditierungsstellengebührenverordnung eine Gebührenfestsetzung nach der geänderten Fassung ausdrücklich vorbehalten worden ist.
 
+(7) Für individuell zurechenbare öffentliche Leistungen, die ab dem 1. April 2022, jedoch vor dem 12. November 2026 beantragt oder, sofern kein Antrag erforderlich ist, begonnen, aber noch nicht beendet worden sind, sind Gebühren und Auslagen nach dieser Verordnung in der bis zum Ablauf des 11. November 2026 geltenden Fassung zu erheben.
+
+(8) Abweichend von Absatz 7 werden für individuell zurechenbare öffentliche Leistungen, die vor dem 12. November 2026 beantragt oder, sofern kein Antrag erforderlich ist, begonnen, aber noch nicht beendet worden sind, Gebühren und Auslagen nach dieser Verordnung in der am 12. November 2026 geltenden Fassung erhoben, soweit bei diesen Leistungen mit Antragstellung oder, sofern kein Antrag erforderlich ist, mit Beginn der Leistungserbringung unter Hinweis auf das Inkrafttreten einer neuen Fassung der Akkreditierungsstellengebührenverordnung eine Gebührenfestsetzung nach der geänderten Fassung ausdrücklich vorbehalten worden ist.
+
 ### § 7 — Inkrafttreten, Außerkrafttreten
 
 (1) Diese Verordnung tritt am ersten Tag des siebten auf die Verkündung folgenden Kalendermonats in Kraft.
 
 (2) Gleichzeitig tritt die Kostenverordnung der Akkreditierungsstelle vom 21. Dezember 2009 (BGBl. I S. 3964), die durch Artikel 2 Absatz 107 des Gesetzes vom 7. August 2013 (BGBl. I S. 3154) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) Gebührenverzeichnis
+
+(Fundstelle: BGBl. I 2017, 3879 - 3881; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Tarifstelle | Gebührentatbestand | Gebührensatz |
+| --- | --- | --- |
+| 1 | Erteilung einer Akkreditierung nach Artikel 5 Absatz 1 der Verordnung (EG) Nr. 765/2008 i. V. m. § 2 Absatz 1 des Akkreditierungsstellengesetzes |  |
+| 1.1 | Vorbegehung auf besonderen Antrag der Konformitätsbewertungsstelle (KBS) |  |
+| 1.1.1 | Antrags- und Verfahrensbearbeitung einschließlich der Organisation der Vorbegehung | Nach Aufwand nach Tarifstelle 7 |
+| 1.1.2 | Durchführung der Vorbegehung einschließlich Vor- und Nachbereitung sowie Erstellung des Berichts durch Bedienstete der Akkreditierungsstelle | Nach Aufwand nach Tarifstelle 7.2 |
+| 1.2 | Prüfung der Akkreditierungsfähigkeit eines Konformitätsbewertungsprogramms nach den einschlägigen gesetzlichen und sonstigen Anforderungen und Vorgaben einschließlich Entscheidung durch die Akkreditierungsstelle Die individuell zurechenbare öffentliche Leistung beginnt mit der Beratung zur Stellung eines Antrags, ansonsten mit der Entgegennahme eines Antrags auf Prüfung und endet mit der Mitteilung der Entscheidung. § 3 Absatz 2 Nummer 7 bleibt unberührt. | Nach Aufwand nach Tarifstelle 7 |
+| 1.3 | Bearbeitung eines Antrags auf Erteilung oder Verlängerung einer Akkreditierung sowie Verfahrensbearbeitung einschließlich Herbeiführung der Akkreditierungsentscheidung, Erstellung von Bescheid und Akkreditierungsurkunde oder Akkreditierungsurkunden sowie Erteilung der Erlaubnis zur Verwendung des Akkreditierungssymbols nach den §§ 3 und 4 der Akkreditierungssymbolverordnung und Eintrag in das Verzeichnis der akkreditierten Stellen nach § 2 Absatz 2 des Akkreditierungsstellengesetzes Die individuell zurechenbare öffentliche Leistung beginnt mit der Beratung zur Stellung eines Antrags, ansonsten mit der Entgegennahme eines Antrags und endet mit der Mitteilung der Entscheidung. § 3 Absatz 2 Nummer 7 bleibt unberührt. | Nach Aufwand nach Tarifstelle 7 |
+| 1.4 | Begutachtung, Prüfung von Dokumenten oder Vor-Ort-Beobachtung (jeweils einschließlich Vor- und Nachbereitung) durch Bedienstete der Akkreditierungsstelle | Nach Aufwand nach Tarifstelle 7.2 |
+| 1.5 | Übersetzung der Akkreditierungsurkunde auf besonderen Antrag | Nach Aufwand nach Tarifstelle 7 sowie im Falle des Einsatzes von Übersetzern, die nicht Bedienstete der Akkreditierungsstelle sind, zusätzlich Auslagen nach § 12 Absatz 1 Nummer 1 des Bundesgebührengesetzes |
+| 1.6 | Ausstellung von weitergehenden Bescheinigungen auf besonderen Antrag | Nach Aufwand nach Tarifstelle 7 |
+| 2 | Änderung einer bestehenden Akkreditierung nach Artikel 5 Absatz 1 der Verordnung (EG) Nr. 765/2008 i. V. m. § 2 Absatz 1 des Akkreditierungsstellengesetzes |  |
+| 2.1 | Bearbeitung eines Antrags auf Änderung einer Akkreditierung sowie Verfahrensbearbeitung einschließlich Herbeiführung der Akkreditierungsentscheidung, Erstellung von Bescheid und Akkreditierungsurkunde oder Akkreditierungsurkunden sowie Erteilung der Erlaubnis zur Verwendung des Akkreditierungssymbols nach den §§ 3 und 4 der Akkreditierungssymbolverordnung und Eintrag in das Verzeichnis der akkreditierten Stellen nach § 2 Absatz 2 des Akkreditierungsstellengesetzes Die individuell zurechenbare öffentliche Leistung beginnt mit der Beratung zur Stellung eines Antrags, ansonsten mit der Entgegennahme eines Antrags und endet mit der Mitteilung der Entscheidung. § 3 Absatz 2 Nummer 7 bleibt unberührt. | Nach Aufwand nach Tarifstelle 7 |
+| 2.2 | Begutachtung, Prüfung von Dokumenten oder Vor-Ort-Beobachtung (jeweils einschließlich Vor- und Nachbereitung) durch Bedienstete der Akkreditierungsstelle | Nach Aufwand nach Tarifstelle 7.2 |
+| 2.3 | Übersetzung der Akkreditierungsurkunde auf besonderen Antrag | Nach Aufwand nach Tarifstelle 7 sowie im Falle des Einsatzes von Übersetzern, die nicht Bedienstete der Akkreditierungsstelle sind, zusätzlich Auslagen nach § 12 Absatz 1 Nummer 1 des Bundesgebührengesetzes |
+| 2.4 | Ausstellung von weitergehenden Bescheinigungen auf bessonderen Antrag | Nach Aufwand nach Tarifstelle 7 |
+| 3 | Überwachung einer Akkreditierung nach Artikel 5 Absatz 3 der Verordnung (EG) Nr. 765/2008 |  |
+|  | Wird eine Überwachung mit einer Verlängerung oder Änderung einer Akkreditierung verbunden, so kann der gesamte Aufwand nach Tarifstelle 2 abgerechnet werden. |  |
+| 3.1 | Bearbeitung einer Überwachung einschließlich Wiederholungsbegutachtung Die individuell zurechenbare öffentliche Leistung beginnt mit der Ankündigung der Überwachung und endet mit der Mitteilung der Entscheidung über die durchgeführte Überwachung. § 3 Absatz 2 Nummer 7 bleibt unberührt. Werden als Ergebnis einer Überwachung bzw. Wiederholungsbegutachtung Maßnahmen nach Artikel 5 Absatz 4 der Verordnung (EG) Nr. 765/2008 ergriffen, so ist der dabei entstehende Aufwand gemäß Tarifstelle 4 abzurechnen. | Nach Aufwand nach Tarifstelle 7 |
+| 3.2 | Begutachtung, Prüfung von Dokumenten oder Vor-Ort-Beobachtung (jeweils einschließlich Vor- und Nachbereitung) durch Bedienstete der Akkreditierungsstelle oder Durchführung sonstiger Überwachungstätigkeiten | Nach Aufwand nach Tarifstelle 7.2 |
+| 4 | Aussetzung, Einschränkung oder Zurückziehung einer Akkreditierungsurkunde nach Artikel 5 Absatz 4 der Verordnung (EG) Nr. 765/2008 |  |
+| 4.1 | Durchführung der Aussetzung, Einschränkung oder Zurückziehung | Nach Aufwand nach Tarifstelle 7 bis zur Höhe der für die Erteilung einer Akkreditierung zum Zeitpunkt der Aussetzung, Einschränkung oder Zurückziehung vorgesehenen Gebühr |
+| 4.2 | Aufhebung einer Aussetzung, Verfahrensbearbeitung | Nach Aufwand nach Tarifstelle 7 |
+| 4.3 | Begutachtung einschließlich Prüfung von Dokumenten oder Vor-Ort-Beobachtung (jeweils einschließlich Vor- und Nachbereitung) durch Bedienstete der Akkreditierungsstelle als Voraussetzung für die Aufhebung der Aussetzung | Nach Aufwand nach Tarifstelle 7.2 |
+| 5 | Beantragtes oder vereinbartes Fachgespräch, sofern dieses nicht einer der vorstehenden Tarifstellen zugeordnet werden kann | Nach Aufwand nach Tarifstelle 7 |
+| 6 | Bearbeiten einer ungerechtfertigten Beschwerde im Sinne des Artikels 9 Absatz 4 der Verordnung (EG) Nr. 765/2008 gegen eine akkreditierte Konformitätsbewertungsstelle Die Akkreditierungsstelle kann aus Gründen des öffentlichen Interesses oder der Billigkeit eine niedrigere Gebühr festsetzen. Anmerkung: Das Erheben einer Beschwerde ist ungerechtfertigt, wenn die Person oder Organisation, die die Beschwerde gegenüber der Akkreditierungsstelle erhebt, bei Anwendung der gebotenen Sorgfalt hätte erkennen können, dass der der Beschwerde zugrunde liegende Sachvortrag oder die Bewertung nicht zutrifft. | Nach Aufwand nach Tarifstelle 7 |
+| 7 | Stundensatz für Bedienstete der Akkreditierungsstelle |  |
+| 7.1 | Bedienstete mit Büro-, Assistenz- oder Sachbearbeiteraufgaben | 149,85 Euro bis Ende des Jahres 2027 und 154,18 Euro ab Beginn des Jahres 2028 |
+| 7.2 | Bedienstete mit Hochschulabschluss (Master, Diplom, Staatsexamen oder gleichwertiger Abschluss) und Aufgaben im Zusammenhang mit der eigenverantwortlichen Bearbeitung von Verfahren oder der Begutachtung, Prüfung von Dokumenten oder Vor-Ort-Beobachtung; weitere Bedienstete mit Hochschulabschluss (Master, Diplom, Staatsexamen oder gleichwertiger Abschluss) und entsprechender Tätigkeit | 191,76 Euro bis Ende des Jahres 2027 und 196,09 Euro ab Beginn des Jahres 2028 |

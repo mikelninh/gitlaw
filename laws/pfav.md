@@ -3,6 +3,7 @@
 **Abkürzung:** PFAV
 **Ausfertigungsdatum:** 2016-04-18
 **Stand:** Zuletzt geändert durch Art. 62 Abs. 10 G v. 4.2.2026 I Nr. 33
+**Hinweis:** Kapitel 5 tritt gem. § 30 Satz 1 dieser V am 1.7.2016 in Kraft
 
 ---
 
@@ -43,6 +44,12 @@ Das Bundesministerium der Finanzen verordnet auf Grund
 4. das Vorsichtsprinzip auch bei der Bewertung der zur Bedeckung der Deckungsrückstellung herangezogenen Aktiva angewendet wurde und
 
 5. die Deckungsrückstellung zu jedem Zeitpunkt mindestens so hoch ist wie der jeweilige garantierte Betrag für beendete Pensionsfondsverträge oder Versorgungsverhältnisse; dies gilt sinngemäß mit der garantierten beitragsfreien Versorgungsleistung anstelle des garantierten Betrags.
+
+Ferner ist eine Einschätzung über die künftige Entwicklung der in den verwendeten Rechnungsgrundlagen enthaltenen Sicherheitsspannen abzugeben und zu begründen. Wird § 24 angewendet, ist auszuführen,
+
+1. wie beim Ansatz der Rechnungsgrundlagen, insbesondere des Rechnungszinssatzes, Erträge aus im Bestand befindlichen Vermögenswerten und aus künftigen Vermögenswerten berücksichtigt wurden sowie wie für das Feststellungsverfahren zusätzlich insbesondere der zeitliche Abstand bis zur nächsten Neufeststellung der künftig vom Arbeitgeber zu erbringenden Beiträge berücksichtigt wurde und
+
+2. ob und gegebenenfalls wie die Rechnungsgrundlagen und zusätzlich, falls das Feststellungsverfahren angewendet wird, die Beiträge in der nächsten Kalkulationsperiode voraussichtlich zu verändern sind.
 
 (5) Die nach den Absätzen 2 bis 4 erforderlichen Darlegungen und Angaben sind für jede Risikoklasse gesondert zu erstellen.
 
@@ -140,11 +147,33 @@ Die formgebundenen Erläuterungen gemäß § 8 sind der Aufsichtsbehörde einzur
 
 1. jeweils unverzüglich nach der Aufstellung die in § 37 Absatz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit den nach § 141 Absatz 5 Satz 1 Nummer 2 und § 128 Absatz 5 des Versicherungsaufsichtsgesetzes vorgeschriebenen Bestätigungen;
 
-2. jeweils unverzüglich nach der Feststellung a)den Geschäftsbericht, zumindest bestehend aus aa)den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs,bb)dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes undcc)dem Bericht des Aufsichtsrats an die Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der Beschlüsse des Vorstands und des Aufsichtsrats gemäß § 172 Satz 2 des Aktiengesetzes sowie der Berichte und Erklärungen über die Ergebnisse der Prüfungen gemäß § 314 Absatz 2 und 3 des Aktiengesetzes,b)den Bericht des Abschlussprüfers sowie die Bemerkungen des Vorstands und des Aufsichtsrats gemäß § 37 Absatz 5 Satz 1 des Versicherungsaufsichtsgesetzes, undc)den Bericht des Abschlussprüfers zu dem Bericht des Vorstands über die Beziehungen zu verbundenen Unternehmen gemäß § 313 Absatz 2 bis 5 des Aktiengesetzes, den Geschäftsbericht, zumindest bestehend aus aa)den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs,bb)dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes undcc)dem Bericht des Aufsichtsrats an die Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der Beschlüsse des Vorstands und des Aufsichtsrats gemäß § 172 Satz 2 des Aktiengesetzes sowie der Berichte und Erklärungen über die Ergebnisse der Prüfungen gemäß § 314 Absatz 2 und 3 des Aktiengesetzes, den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs, dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes und dem Bericht des Aufsichtsrats an die Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der Beschlüsse des Vorstands und des Aufsichtsrats gemäß § 172 Satz 2 des Aktiengesetzes sowie der Berichte und Erklärungen über die Ergebnisse der Prüfungen gemäß § 314 Absatz 2 und 3 des Aktiengesetzes, den Bericht des Abschlussprüfers sowie die Bemerkungen des Vorstands und des Aufsichtsrats gemäß § 37 Absatz 5 Satz 1 des Versicherungsaufsichtsgesetzes, und den Bericht des Abschlussprüfers zu dem Bericht des Vorstands über die Beziehungen zu verbundenen Unternehmen gemäß § 313 Absatz 2 bis 5 des Aktiengesetzes,
+2. jeweils unverzüglich nach der Feststellung
 
-3. unverzüglich nach der Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung a)den endgültigen Geschäftsbericht gemäß Nummer 2 Buchstabe a in der Fassung, wie er der Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung vorgelegt wurde,b)den Konzernabschluss und den Konzernlagebericht gemäß den §§ 341i und 341j des Handelsgesetzbuchs,c)den Bericht des Abschlussprüfers über die Prüfung des Konzernabschlusses und des Konzernlageberichts gemäß § 341k des Handelsgesetzbuchsund den endgültigen Geschäftsbericht gemäß Nummer 2 Buchstabe a in der Fassung, wie er der Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung vorgelegt wurde, den Konzernabschluss und den Konzernlagebericht gemäß den §§ 341i und 341j des Handelsgesetzbuchs, den Bericht des Abschlussprüfers über die Prüfung des Konzernabschlusses und des Konzernlageberichts gemäß § 341k des Handelsgesetzbuchs
+a) den Geschäftsbericht, zumindest bestehend aus
+
+aa) den in § 37 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bezeichneten Unterlagen mit dem Bestätigungsvermerk oder dem Vermerk über seine Versagung gemäß § 322 des Handelsgesetzbuchs,
+
+bb) dem Vorschlag des Vorstands für die Verwendung des Bilanzgewinns gemäß § 170 Absatz 2 des Aktiengesetzes und
+
+cc) dem Bericht des Aufsichtsrats an die Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung gemäß § 171 Absatz 2 des Aktiengesetzes einschließlich der Beschlüsse des Vorstands und des Aufsichtsrats gemäß § 172 Satz 2 des Aktiengesetzes sowie der Berichte und Erklärungen über die Ergebnisse der Prüfungen gemäß § 314 Absatz 2 und 3 des Aktiengesetzes,
+
+b) den Bericht des Abschlussprüfers sowie die Bemerkungen des Vorstands und des Aufsichtsrats gemäß § 37 Absatz 5 Satz 1 des Versicherungsaufsichtsgesetzes, und
+
+c) den Bericht des Abschlussprüfers zu dem Bericht des Vorstands über die Beziehungen zu verbundenen Unternehmen gemäß § 313 Absatz 2 bis 5 des Aktiengesetzes,
+
+3. unverzüglich nach der Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung
+
+a) den endgültigen Geschäftsbericht gemäß Nummer 2 Buchstabe a in der Fassung, wie er der Hauptversammlung oder der dieser entsprechenden Versammlung der obersten Vertretung vorgelegt wurde,
+
+b) den Konzernabschluss und den Konzernlagebericht gemäß den §§ 341i und 341j des Handelsgesetzbuchs,
+
+c) den Bericht des Abschlussprüfers über die Prüfung des Konzernabschlusses und des Konzernlageberichts gemäß § 341k des Handelsgesetzbuchs
+
+und
 
 4. spätestens sieben Monate nach Ende des Geschäftsjahres ein versicherungsmathematisches Gutachten über den Einfluss der wesentlichen Gewinn-und Verlustquellen auf das Bilanzergebnis und über die wesentlichen versicherungsmathematischen Annahmen, die der Berechnung der pensionsfondstechnischen Rückstellungen zugrunde liegen; die Aufsichtsbehörde bestimmt die Einzelheiten zum versicherungsmathematischen Gutachten.
+
+Der Vermerk im Sinne des Satzes 1 Nummer 2 Buchstabe a Doppelbuchstabe aa sowie die Berichte des Satzes 1 Nummer 2 Buchstabe b und c sowie Nummer 3 Buchstabe c sind mit qualifizierter elektronischer Signatur des Abschlussprüfers einzureichen.
 
 (2) Das Original des Geschäftsberichts gemäß Absatz 1 Satz 1 Nummer 3 Buchstabe a ist vom Vorstand, vom Verantwortlichen Aktuar und vom Treuhänder im Sinne des § 128 Absatz 1 des Versicherungsaufsichtsgesetzes handschriftlich zu unterzeichnen. In dem Original des Geschäftsberichts ist ferner vom Aufsichtsrat der Bericht des Aufsichtsrats handschriftlich zu unterzeichnen. Die handschriftliche Unterzeichnung nach Satz 1 und 2 kann durch eine elektronische Form nach § 126a des Bürgerlichen Gesetzbuches ersetzt werden. Für die an die Bundesanstalt zu übermittelnde elektronische Fassung ist ausreichend, wenn erkennbar ist, wer das Dokument im Original unterzeichnet hat.
 
@@ -190,6 +219,8 @@ Die formgebundenen Erläuterungen gemäß § 8 sind der Aufsichtsbehörde einzur
 
 7. Saldo aus den mittleren Abrechnungsverbindlichkeiten und -forderungen gegenüber Lebensversicherungsunternehmen (berechnet aus dem Saldo der Beträge in Formular F.800.01 Zeile ZE1140 Spalte SP0030 und Zeile ZE0320 Spalte SP0030).
 
+Dabei ist das eingeforderte, noch nicht eingezahlte Kapital (Betrag in Formular F.800.01 Zeile ZE0330 Spalte SP0030) nicht zu berücksichtigen. Für die mittleren zinstragenden Passiva gilt Absatz 3 sinngemäß. Für die mittleren übrigen Posten gilt Absatz 3 Satz 1 sinngemäß.
+
 (5) Soweit die Absätze 1, 3 und 4 Verweisungen auf Formulare enthalten, beziehen sich diese auf die in § 12 Absatz 4 genannten Formulare.
 
 (6) Der extern finanzierte Rückstellungsteil ist der nach den Sätzen 2 bis 5 ermittelte Teilbetrag einer pensionsfondstechnischen Rückstellung, die auf Grund nicht mehr ausreichender Sicherheiten im Rechnungszins für die überschussberechtigten Versorgungsverhältnisse passiviert ist. Am Bilanzstichtag im Kalenderjahr 2018 ist der extern finanzierte Rückstellungsteil null. Der extern finanzierte Rückstellungsteil wird am Ende eines Geschäftsjahres in dem Maße erhöht, in dem ein Jahresfehlbetrag
@@ -197,6 +228,18 @@ Die formgebundenen Erläuterungen gemäß § 8 sind der Aufsichtsbehörde einzur
 1. den Zuwachs der Rückstellung nach Satz 1 nicht übersteigt und
 
 2. aus Eigenkapital gedeckt wird, das zur Absicherung der Zinsgarantien aus den Versorgungsverhältnissen von außen zugeführt worden ist und dessen Bereitstellung der Pensionsfonds unverzüglich der Aufsichtsbehörde angezeigt hat.
+
+Ist die Rückstellung nach Satz 1 im Geschäftsjahr zurückgegangen, vermindert der Pensionsfonds den extern finanzierten Rückstellungsteil auf einen Betrag, der die Rückstellung nach Satz 1 zum Bilanzstichtag des Geschäftsjahres nicht übersteigt. Ist der Betrag niedriger als die Rückstellung nach Satz 1, darf die Verminderung des extern finanzierten Rückstellungsteils nicht höher ausfallen als
+
+1. der Rückgang der Rückstellung nach Satz 1 im Geschäftsjahr und
+
+2. der höhere der beiden folgenden Werte:
+
+a) die Verminderung, die sich ergäbe, wenn der extern finanzierte Rückstellungsteil im gleichen Verhältnis wie die Rückstellung nach Satz 1 reduziert würde,
+
+b) 50 Prozent der Mindestzuführung in Abhängigkeit von den Kapitalerträgen nach § 14 Absatz 3.
+
+Pensionsfonds, die einen extern finanzierten Rückstellungsteil führen, erläutern der Aufsichtsbehörde spätestens sieben Monate nach Ende des Geschäftsjahres seine Veränderung im Geschäftsjahr.
 
 ### § 14 — Mindestzuführung zur Rückstellung für Beitragsrückerstattung
 
@@ -234,6 +277,10 @@ Die formgebundenen Erläuterungen gemäß § 8 sind der Aufsichtsbehörde einzur
 
 (2) Die Mindestzuführung kann zur Deckung des Solvabilitätsbedarfs oder unvorhersehbarer Verluste aus dem Kapitalanlageergebnis nur bis auf den folgenden, als Formel dargestellten Betrag reduziert werden:
 
+aKE – Rz – Sv + RE + üE.
+
+Dabei sind:
+
 aKE = die anzurechnenden Kapitalerträge,
 
 Rz = die rechnungsmäßigen Zinsen ohne die anteilig auf die überschussberechtigten Versorgungsverhältnisse entfallenden Zinsen auf die Pensionsrückstellungen,
@@ -243,6 +290,8 @@ Sv = der zur Deckung des Solvabilitätsbedarfs erforderliche Betrag,
 RE = das Risikoergebnis,
 
 üE = das übrige Ergebnis.
+
+Das Risikoergebnis und das übrige Ergebnis sind dabei durch Null zu ersetzen, wenn sie negativ sind. Ergibt sich rechnerisch ein negativer Betrag, ist er durch Null zu ersetzen. § 139 Absatz 2 in Verbindung mit § 237 Absatz 1 Satz 1 des Versicherungsaufsichtsgesetzes bleibt unberührt.
 
 (3) Die Verpflichtung des Unternehmens zur Aufstellung eines Zuführungsplans wird durch eine Reduzierung der Mindestzuführung gemäß Absatz 1 grundsätzlich nicht berührt.
 
@@ -270,39 +319,135 @@ RE = das Risikoergebnis,
 
 1. Forderungen, für die ein Grundpfandrecht an einem in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD belegenen Grundstück oder grundstücksgleichen Recht besteht, wenn das Grundpfandrecht die Erfordernisse der §§ 14 und 16 Absatz 1 bis 3 des Pfandbriefgesetzes, im Fall von Erbbaurechten darüber hinaus die Erfordernisse des § 13 Absatz 2 des Pfandbriefgesetzes erfüllt oder wenn das Grundpfandrecht die entsprechenden Vorschriften des anderen Staates erfüllt;
 
-2. Forderungen, a)die ausreichend durch Geldzahlung gesichert oder für die Guthaben oder Wertpapiere entsprechend § 200 Absatz 1 bis 3 des Kapitalanlagegesetzbuchs oder gleichwertiger Vorschriften eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD verpfändet oder zur Sicherung übertragen sind (Wertpapierdarlehen),b)für die Schuldverschreibungen nach Nummer 6 oder 7 verpfändet oder zur Sicherung übertragen sind oderc)die aus liquiden Abrechnungsforderungen des Pensionsfonds gegenüber einem Rückversicherer, abzüglich etwaiger Abrechnungsverbindlichkeiten aus Prämienforderungen des Rückversicherers gegen den Pensionsfonds, bestehen; die ausreichend durch Geldzahlung gesichert oder für die Guthaben oder Wertpapiere entsprechend § 200 Absatz 1 bis 3 des Kapitalanlagegesetzbuchs oder gleichwertiger Vorschriften eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD verpfändet oder zur Sicherung übertragen sind (Wertpapierdarlehen), für die Schuldverschreibungen nach Nummer 6 oder 7 verpfändet oder zur Sicherung übertragen sind oder die aus liquiden Abrechnungsforderungen des Pensionsfonds gegenüber einem Rückversicherer, abzüglich etwaiger Abrechnungsverbindlichkeiten aus Prämienforderungen des Rückversicherers gegen den Pensionsfonds, bestehen;
+2. Forderungen,
 
-3. Darlehen a)an die Bundesrepublik Deutschland, ihre Länder, Gemeinden und Gemeindeverbände,b)an einen anderen Staat des EWR oder einen Vollmitgliedstaat der OECD,c)an Regionalregierungen und örtliche Gebietskörperschaften eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD,d)an eine internationale Organisation, der auch die Bundesrepublik Deutschland als Vollmitglied angehört,e)für deren Verzinsung und Rückzahlung eine der unter Buchstabe a, b oder d genannten Stellen, ein geeignetes Kreditinstitut im Sinne der Nummer 18 Buchstabe b, ein öffentlich-rechtliches Kreditinstitut im Sinne der Nummer 18 Buchstabe c oder eine multilaterale Entwicklungsbank im Sinne der Nummer 18 Buchstabe d die volle Gewährleistung übernommen hat oder ein Versicherungsunternehmen im Sinne des Artikels 14 der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1) geändert worden ist, das Ausfallrisiko versichert hat, oderf)an Abwicklungsanstalten im Sinne des § 8a Absatz 1 des Stabilisierungsfondsgesetzes, soweit eine unter Buchstabe a, b oder d genannte Stelle für diese Abwicklungsanstalt die Verlustausgleichspflicht gemäß § 8a Absatz 4 Satz 1 Nummer 1 Satz 1 und Nummer 1a des Stabilisierungsfondsgesetzes übernommen hat; an die Bundesrepublik Deutschland, ihre Länder, Gemeinden und Gemeindeverbände, an einen anderen Staat des EWR oder einen Vollmitgliedstaat der OECD, an Regionalregierungen und örtliche Gebietskörperschaften eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD, an eine internationale Organisation, der auch die Bundesrepublik Deutschland als Vollmitglied angehört, für deren Verzinsung und Rückzahlung eine der unter Buchstabe a, b oder d genannten Stellen, ein geeignetes Kreditinstitut im Sinne der Nummer 18 Buchstabe b, ein öffentlich-rechtliches Kreditinstitut im Sinne der Nummer 18 Buchstabe c oder eine multilaterale Entwicklungsbank im Sinne der Nummer 18 Buchstabe d die volle Gewährleistung übernommen hat oder ein Versicherungsunternehmen im Sinne des Artikels 14 der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1) geändert worden ist, das Ausfallrisiko versichert hat, oder an Abwicklungsanstalten im Sinne des § 8a Absatz 1 des Stabilisierungsfondsgesetzes, soweit eine unter Buchstabe a, b oder d genannte Stelle für diese Abwicklungsanstalt die Verlustausgleichspflicht gemäß § 8a Absatz 4 Satz 1 Nummer 1 Satz 1 und Nummer 1a des Stabilisierungsfondsgesetzes übernommen hat;
+a) die ausreichend durch Geldzahlung gesichert oder für die Guthaben oder Wertpapiere entsprechend § 200 Absatz 1 bis 3 des Kapitalanlagegesetzbuchs oder gleichwertiger Vorschriften eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD verpfändet oder zur Sicherung übertragen sind (Wertpapierdarlehen),
 
-4. Darlehen a)an Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD mit Ausnahme von Kreditinstituten, sofern auf Grund der bisherigen und der zu erwartenden künftigen Entwicklung der Ertrags- und Vermögenslage des Unternehmens die vertraglich vereinbarte Verzinsung und Rückzahlung gewährleistet erscheinen und die Darlehen ausreichend aa)durch erstrangige Grundpfandrechte gesichert sind,bb)durch verpfändete oder zur Sicherung übertragene Forderungen oder zum Handel zugelassene oder an einem anderen organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassene oder in diesen einbezogene Wertpapiere gesichert sind odercc)in vergleichbarer Weise gesichert sind; eine Verpflichtungserklärung des Darlehensnehmers gegenüber dem Pensionsfonds (Negativerklärung) kann eine Sicherung des Darlehens nur ersetzen, wenn und solange der Darlehensnehmer bereits auf Grund seines Status die Gewähr für die Verzinsung und Rückzahlung des Darlehens bietet;b)an Unternehmen im Sinne von Nummer 14 Buchstabe a, an denen der Pensionsfonds als Gesellschafter beteiligt ist (Gesellschafter-Darlehen), wenn die Darlehen die Erfordernisse des § 240 Absatz 1 und Absatz 2 Satz 1 Nummer 1 des Kapitalanlagegesetzbuchs erfüllen;c)an andere Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD mit Ausnahme von Kreditinstituten, sofern diese Darlehen ausreichend dinglich oder schuldrechtlich gesichert sind; an Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD mit Ausnahme von Kreditinstituten, sofern auf Grund der bisherigen und der zu erwartenden künftigen Entwicklung der Ertrags- und Vermögenslage des Unternehmens die vertraglich vereinbarte Verzinsung und Rückzahlung gewährleistet erscheinen und die Darlehen ausreichend aa)durch erstrangige Grundpfandrechte gesichert sind,bb)durch verpfändete oder zur Sicherung übertragene Forderungen oder zum Handel zugelassene oder an einem anderen organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassene oder in diesen einbezogene Wertpapiere gesichert sind odercc)in vergleichbarer Weise gesichert sind; eine Verpflichtungserklärung des Darlehensnehmers gegenüber dem Pensionsfonds (Negativerklärung) kann eine Sicherung des Darlehens nur ersetzen, wenn und solange der Darlehensnehmer bereits auf Grund seines Status die Gewähr für die Verzinsung und Rückzahlung des Darlehens bietet; durch erstrangige Grundpfandrechte gesichert sind, durch verpfändete oder zur Sicherung übertragene Forderungen oder zum Handel zugelassene oder an einem anderen organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassene oder in diesen einbezogene Wertpapiere gesichert sind oder in vergleichbarer Weise gesichert sind; eine Verpflichtungserklärung des Darlehensnehmers gegenüber dem Pensionsfonds (Negativerklärung) kann eine Sicherung des Darlehens nur ersetzen, wenn und solange der Darlehensnehmer bereits auf Grund seines Status die Gewähr für die Verzinsung und Rückzahlung des Darlehens bietet; an Unternehmen im Sinne von Nummer 14 Buchstabe a, an denen der Pensionsfonds als Gesellschafter beteiligt ist (Gesellschafter-Darlehen), wenn die Darlehen die Erfordernisse des § 240 Absatz 1 und Absatz 2 Satz 1 Nummer 1 des Kapitalanlagegesetzbuchs erfüllen; an andere Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD mit Ausnahme von Kreditinstituten, sofern diese Darlehen ausreichend dinglich oder schuldrechtlich gesichert sind;
+b) für die Schuldverschreibungen nach Nummer 6 oder 7 verpfändet oder zur Sicherung übertragen sind oder
+
+c) die aus liquiden Abrechnungsforderungen des Pensionsfonds gegenüber einem Rückversicherer, abzüglich etwaiger Abrechnungsverbindlichkeiten aus Prämienforderungen des Rückversicherers gegen den Pensionsfonds, bestehen;
+
+3. Darlehen
+
+a) an die Bundesrepublik Deutschland, ihre Länder, Gemeinden und Gemeindeverbände,
+
+b) an einen anderen Staat des EWR oder einen Vollmitgliedstaat der OECD,
+
+c) an Regionalregierungen und örtliche Gebietskörperschaften eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD,
+
+d) an eine internationale Organisation, der auch die Bundesrepublik Deutschland als Vollmitglied angehört,
+
+e) für deren Verzinsung und Rückzahlung eine der unter Buchstabe a, b oder d genannten Stellen, ein geeignetes Kreditinstitut im Sinne der Nummer 18 Buchstabe b, ein öffentlich-rechtliches Kreditinstitut im Sinne der Nummer 18 Buchstabe c oder eine multilaterale Entwicklungsbank im Sinne der Nummer 18 Buchstabe d die volle Gewährleistung übernommen hat oder ein Versicherungsunternehmen im Sinne des Artikels 14 der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1), die zuletzt durch die Richtlinie 2014/51/EU (ABl. L 153 vom 22.5.2014, S. 1) geändert worden ist, das Ausfallrisiko versichert hat, oder
+
+f) an Abwicklungsanstalten im Sinne des § 8a Absatz 1 des Stabilisierungsfondsgesetzes, soweit eine unter Buchstabe a, b oder d genannte Stelle für diese Abwicklungsanstalt die Verlustausgleichspflicht gemäß § 8a Absatz 4 Satz 1 Nummer 1 Satz 1 und Nummer 1a des Stabilisierungsfondsgesetzes übernommen hat;
+
+4. Darlehen
+
+a) an Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD mit Ausnahme von Kreditinstituten, sofern auf Grund der bisherigen und der zu erwartenden künftigen Entwicklung der Ertrags- und Vermögenslage des Unternehmens die vertraglich vereinbarte Verzinsung und Rückzahlung gewährleistet erscheinen und die Darlehen ausreichend
+
+aa) durch erstrangige Grundpfandrechte gesichert sind,
+
+bb) durch verpfändete oder zur Sicherung übertragene Forderungen oder zum Handel zugelassene oder an einem anderen organisierten Markt nach § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassene oder in diesen einbezogene Wertpapiere gesichert sind oder
+
+cc) in vergleichbarer Weise gesichert sind; eine Verpflichtungserklärung des Darlehensnehmers gegenüber dem Pensionsfonds (Negativerklärung) kann eine Sicherung des Darlehens nur ersetzen, wenn und solange der Darlehensnehmer bereits auf Grund seines Status die Gewähr für die Verzinsung und Rückzahlung des Darlehens bietet;
+
+b) an Unternehmen im Sinne von Nummer 14 Buchstabe a, an denen der Pensionsfonds als Gesellschafter beteiligt ist (Gesellschafter-Darlehen), wenn die Darlehen die Erfordernisse des § 240 Absatz 1 und Absatz 2 Satz 1 Nummer 1 des Kapitalanlagegesetzbuchs erfüllen;
+
+c) an andere Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD mit Ausnahme von Kreditinstituten, sofern diese Darlehen ausreichend dinglich oder schuldrechtlich gesichert sind;
 
 5. Versicherungsverträgen, die bei Lebensversicherungsunternehmen im Sinne des § 1 Absatz 2 Satz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes zur Deckung von Verpflichtungen gegenüber den Versorgungsberechtigten eingegangen werden;
 
 6. Pfandbriefen, Kommunalobligationen und anderen Schuldverschreibungen von Kreditinstituten mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, wenn die Kreditinstitute auf Grund gesetzlicher Vorschriften zum Schutz der Inhaber dieser Schuldverschreibungen einer besonderen öffentlichen Aufsicht unterliegen und die mit der Ausgabe der Schuldverschreibungen aufgenommenen Mittel nach den gesetzlichen Vorschriften in Vermögenswerten angelegt werden, die während der gesamten Laufzeit der Schuldverschreibungen die sich aus ihnen ergebenden Verbindlichkeiten ausreichend decken und die bei einem Ausfall des Ausstellers vorrangig für die fällig werdenden Rückzahlungen und die Zahlung der Zinsen bestimmt sind (kraft Gesetzes bestehende besondere Deckungsmasse);
 
-7. Schuldverschreibungen, a)die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind,b)deren Einbeziehung in einen organisierten Markt nach den Ausgabebedingungen zu beantragen ist, sofern die Einbeziehung dieser Schuldverschreibungen innerhalb eines Jahres nach ihrer Ausgabe erfolgt, oderc)die in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind; die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind, deren Einbeziehung in einen organisierten Markt nach den Ausgabebedingungen zu beantragen ist, sofern die Einbeziehung dieser Schuldverschreibungen innerhalb eines Jahres nach ihrer Ausgabe erfolgt, oder die in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
+7. Schuldverschreibungen,
+
+a) die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind,
+
+b) deren Einbeziehung in einen organisierten Markt nach den Ausgabebedingungen zu beantragen ist, sofern die Einbeziehung dieser Schuldverschreibungen innerhalb eines Jahres nach ihrer Ausgabe erfolgt, oder
+
+c) die in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
 
 8. anderen Schuldverschreibungen;
 
-9. Forderungen aus nachrangigen Verbindlichkeiten gegen Unternehmen oder aus Genussrechten an Unternehmen, die a)ihren Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD haben oderb)an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind; ihren Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD haben oder an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
+9. Forderungen aus nachrangigen Verbindlichkeiten gegen Unternehmen oder aus Genussrechten an Unternehmen, die
 
-10. Asset Backed Securities (strukturierte Finanzinstrumente, die mit Forderungsrechten besichert sind) und Credit Linked Notes (mit Kreditrisiken verknüpfte Finanzinstrumente) sowie andere Anlagen nach § 17 Absatz 1, deren Ertrag oder Rückzahlung an Kreditrisiken gebunden sind oder mittels derer Kreditrisiken eines Dritten übertragen werden, a)gegen Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD oderb)die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind; gegen Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD oder die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
+a) ihren Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD haben oder
+
+b) an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
+
+10. Asset Backed Securities (strukturierte Finanzinstrumente, die mit Forderungsrechten besichert sind) und Credit Linked Notes (mit Kreditrisiken verknüpfte Finanzinstrumente) sowie andere Anlagen nach § 17 Absatz 1, deren Ertrag oder Rückzahlung an Kreditrisiken gebunden sind oder mittels derer Kreditrisiken eines Dritten übertragen werden,
+
+a) gegen Unternehmen mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD oder
+
+b) die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
 
 11. Forderungen, die in das Schuldbuch der Bundesrepublik Deutschland, eines ihrer Länder oder in ein entsprechendes Verzeichnis eines anderen Staates des EWR oder eines Vollmitgliedstaates der OECD eingetragen sind oder deren Eintragung als Schuldbuchforderung innerhalb eines Jahres nach ihrer Ausgabe erfolgt, sowie in Liquiditätspapieren im Sinne des § 42 Absatz 1 des Gesetzes über die Deutsche Bundesbank;
 
 12. Aktien, die an einer Börse zum Handel zugelassen sind oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind oder in einem Staat außerhalb des EWR an einer Börse zum Handel zugelassen sind oder dort an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind;
 
-13. Beteiligungen in Form von a)anderen Aktien, Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung, Kommanditanteilen und Beteiligungen als stiller Gesellschafter im Sinne des Handelsgesetzbuchs, wenn das Unternehmen über ein Geschäftsmodell verfügt, unternehmerische Risiken eingeht und aa)seinen Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD hat,bb)dem Pensionsfonds den letzten Jahresabschluss zur Verfügung stellt, der in entsprechender Anwendung der für Kapitalgesellschaften geltenden Vorschriften aufgestellt und geprüft ist,cc)sich verpflichtet, auch künftig zu jedem Bilanzstichtag einen derartigen Jahresabschluss vorzulegen;b)Anteilen und Aktien an inländischen geschlossenen Alternativen Investmentfonds (AIF) im Sinne des § 1 Absatz 3 des Kapitalanlagegesetzbuchs, aa)die direkt oder indirekt in Vermögensgegenstände nach § 261 Absatz 1 Nummer 2 und 4 des Kapitalanlagegesetzbuchs, eigenkapitalähnliche Instrumente sowie andere Instrumente der Unternehmensfinanzierung investieren undbb)die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt oder nach § 44 des Kapitalanlagegesetzbuchs registriert ist, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis oder Registrierung verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs oder der Registrierung nach § 44 des Kapitalanlagegesetzbuchs vergleichbar ist,sowie von Anteilen und Aktien an geschlossenen ausländischen Investmentvermögen, die dem Recht eines Staates des EWR oder eines Vollmitgliedstaates der OECD unterliegen, die Anforderung nach Doppelbuchstabe aa in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Doppelbuchstabe bb verwaltet werden; anderen Aktien, Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung, Kommanditanteilen und Beteiligungen als stiller Gesellschafter im Sinne des Handelsgesetzbuchs, wenn das Unternehmen über ein Geschäftsmodell verfügt, unternehmerische Risiken eingeht und aa)seinen Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD hat,bb)dem Pensionsfonds den letzten Jahresabschluss zur Verfügung stellt, der in entsprechender Anwendung der für Kapitalgesellschaften geltenden Vorschriften aufgestellt und geprüft ist,cc)sich verpflichtet, auch künftig zu jedem Bilanzstichtag einen derartigen Jahresabschluss vorzulegen; seinen Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD hat, dem Pensionsfonds den letzten Jahresabschluss zur Verfügung stellt, der in entsprechender Anwendung der für Kapitalgesellschaften geltenden Vorschriften aufgestellt und geprüft ist, sich verpflichtet, auch künftig zu jedem Bilanzstichtag einen derartigen Jahresabschluss vorzulegen; Anteilen und Aktien an inländischen geschlossenen Alternativen Investmentfonds (AIF) im Sinne des § 1 Absatz 3 des Kapitalanlagegesetzbuchs, aa)die direkt oder indirekt in Vermögensgegenstände nach § 261 Absatz 1 Nummer 2 und 4 des Kapitalanlagegesetzbuchs, eigenkapitalähnliche Instrumente sowie andere Instrumente der Unternehmensfinanzierung investieren undbb)die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt oder nach § 44 des Kapitalanlagegesetzbuchs registriert ist, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis oder Registrierung verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs oder der Registrierung nach § 44 des Kapitalanlagegesetzbuchs vergleichbar ist,sowie von Anteilen und Aktien an geschlossenen ausländischen Investmentvermögen, die dem Recht eines Staates des EWR oder eines Vollmitgliedstaates der OECD unterliegen, die Anforderung nach Doppelbuchstabe aa in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Doppelbuchstabe bb verwaltet werden; die direkt oder indirekt in Vermögensgegenstände nach § 261 Absatz 1 Nummer 2 und 4 des Kapitalanlagegesetzbuchs, eigenkapitalähnliche Instrumente sowie andere Instrumente der Unternehmensfinanzierung investieren und die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt oder nach § 44 des Kapitalanlagegesetzbuchs registriert ist, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis oder Registrierung verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs oder der Registrierung nach § 44 des Kapitalanlagegesetzbuchs vergleichbar ist,
+13. Beteiligungen in Form von
 
-14. Immobilien in Form von a)bebauten, in Bebauung befindlichen oder zur alsbaldigen Bebauung bestimmten, in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD belegenen Grundstücken, dort belegenen grundstücksgleichen Rechten sowie Anteilen an einem Unternehmen, dessen alleiniger Zweck der Erwerb, die Bebauung und Verwaltung von in einem solchen Staat belegenen Grundstücken oder grundstücksgleichen Rechten ist; der Pensionsfonds hat die Angemessenheit des Kaufpreises auf der Grundlage des Gutachtens eines vereidigten Sachverständigen oder in vergleichbarer Weise zu prüfen,b)Aktien einer REIT-Aktiengesellschaft oder von Anteilen an einer vergleichbaren Kapitalgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die die Voraussetzungen des REIT-Gesetzes oder die vergleichbaren Vorschriften des anderen Staates erfüllen,c)Anteilen und Aktien an inländischen Spezial-AIF im Sinne des § 1 Absatz 6 des Kapitalanlagegesetzbuchs oder von Anteilen und Aktien an inländischen geschlossenen Publikums-AIF im Sinne des § 1 Absatz 3 in Verbindung mit Absatz 6 Satz 2 des Kapitalanlagegesetzbuchs, aa)die direkt oder indirekt investieren in Vermögensgegenstände nach § 231 Absatz 1 Satz 1 Nummer 1 bis 6, 8 und Absatz 3 sowie § 235 Absatz 1 des Kapitalanlagegesetzbuchs und in Liquiditätsanlagen, die näherungsweise den Anforderungen des § 253 Absatz 1 Satz 1 des Kapitalanlagegesetzbuchs entsprechen, undbb)die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,sowie von Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs in Form von Spezial-AIF und geschlossenen Publikums-AIF, die die Anforderung nach Doppelbuchstabe aa in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Doppelbuchstabe bb verwaltet werden; bebauten, in Bebauung befindlichen oder zur alsbaldigen Bebauung bestimmten, in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD belegenen Grundstücken, dort belegenen grundstücksgleichen Rechten sowie Anteilen an einem Unternehmen, dessen alleiniger Zweck der Erwerb, die Bebauung und Verwaltung von in einem solchen Staat belegenen Grundstücken oder grundstücksgleichen Rechten ist; der Pensionsfonds hat die Angemessenheit des Kaufpreises auf der Grundlage des Gutachtens eines vereidigten Sachverständigen oder in vergleichbarer Weise zu prüfen, Aktien einer REIT-Aktiengesellschaft oder von Anteilen an einer vergleichbaren Kapitalgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die die Voraussetzungen des REIT-Gesetzes oder die vergleichbaren Vorschriften des anderen Staates erfüllen, Anteilen und Aktien an inländischen Spezial-AIF im Sinne des § 1 Absatz 6 des Kapitalanlagegesetzbuchs oder von Anteilen und Aktien an inländischen geschlossenen Publikums-AIF im Sinne des § 1 Absatz 3 in Verbindung mit Absatz 6 Satz 2 des Kapitalanlagegesetzbuchs, aa)die direkt oder indirekt investieren in Vermögensgegenstände nach § 231 Absatz 1 Satz 1 Nummer 1 bis 6, 8 und Absatz 3 sowie § 235 Absatz 1 des Kapitalanlagegesetzbuchs und in Liquiditätsanlagen, die näherungsweise den Anforderungen des § 253 Absatz 1 Satz 1 des Kapitalanlagegesetzbuchs entsprechen, undbb)die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,sowie von Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs in Form von Spezial-AIF und geschlossenen Publikums-AIF, die die Anforderung nach Doppelbuchstabe aa in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Doppelbuchstabe bb verwaltet werden; die direkt oder indirekt investieren in Vermögensgegenstände nach § 231 Absatz 1 Satz 1 Nummer 1 bis 6, 8 und Absatz 3 sowie § 235 Absatz 1 des Kapitalanlagegesetzbuchs und in Liquiditätsanlagen, die näherungsweise den Anforderungen des § 253 Absatz 1 Satz 1 des Kapitalanlagegesetzbuchs entsprechen, und die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,
+a) anderen Aktien, Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung, Kommanditanteilen und Beteiligungen als stiller Gesellschafter im Sinne des Handelsgesetzbuchs, wenn das Unternehmen über ein Geschäftsmodell verfügt, unternehmerische Risiken eingeht und
+
+aa) seinen Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD hat,
+
+bb) dem Pensionsfonds den letzten Jahresabschluss zur Verfügung stellt, der in entsprechender Anwendung der für Kapitalgesellschaften geltenden Vorschriften aufgestellt und geprüft ist,
+
+cc) sich verpflichtet, auch künftig zu jedem Bilanzstichtag einen derartigen Jahresabschluss vorzulegen;
+
+b) Anteilen und Aktien an inländischen geschlossenen Alternativen Investmentfonds (AIF) im Sinne des § 1 Absatz 3 des Kapitalanlagegesetzbuchs,
+
+aa) die direkt oder indirekt in Vermögensgegenstände nach § 261 Absatz 1 Nummer 2 und 4 des Kapitalanlagegesetzbuchs, eigenkapitalähnliche Instrumente sowie andere Instrumente der Unternehmensfinanzierung investieren und
+
+bb) die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt oder nach § 44 des Kapitalanlagegesetzbuchs registriert ist, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis oder Registrierung verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs oder der Registrierung nach § 44 des Kapitalanlagegesetzbuchs vergleichbar ist,
+
+sowie von Anteilen und Aktien an geschlossenen ausländischen Investmentvermögen, die dem Recht eines Staates des EWR oder eines Vollmitgliedstaates der OECD unterliegen, die Anforderung nach Doppelbuchstabe aa in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Doppelbuchstabe bb verwaltet werden;
+
+14. Immobilien in Form von
+
+a) bebauten, in Bebauung befindlichen oder zur alsbaldigen Bebauung bestimmten, in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD belegenen Grundstücken, dort belegenen grundstücksgleichen Rechten sowie Anteilen an einem Unternehmen, dessen alleiniger Zweck der Erwerb, die Bebauung und Verwaltung von in einem solchen Staat belegenen Grundstücken oder grundstücksgleichen Rechten ist; der Pensionsfonds hat die Angemessenheit des Kaufpreises auf der Grundlage des Gutachtens eines vereidigten Sachverständigen oder in vergleichbarer Weise zu prüfen,
+
+b) Aktien einer REIT-Aktiengesellschaft oder von Anteilen an einer vergleichbaren Kapitalgesellschaft mit Sitz in einem Staat des EWR oder in einem Vollmitgliedstaat der OECD, die die Voraussetzungen des REIT-Gesetzes oder die vergleichbaren Vorschriften des anderen Staates erfüllen,
+
+c) Anteilen und Aktien an inländischen Spezial-AIF im Sinne des § 1 Absatz 6 des Kapitalanlagegesetzbuchs oder von Anteilen und Aktien an inländischen geschlossenen Publikums-AIF im Sinne des § 1 Absatz 3 in Verbindung mit Absatz 6 Satz 2 des Kapitalanlagegesetzbuchs,
+
+aa) die direkt oder indirekt investieren in Vermögensgegenstände nach § 231 Absatz 1 Satz 1 Nummer 1 bis 6, 8 und Absatz 3 sowie § 235 Absatz 1 des Kapitalanlagegesetzbuchs und in Liquiditätsanlagen, die näherungsweise den Anforderungen des § 253 Absatz 1 Satz 1 des Kapitalanlagegesetzbuchs entsprechen, und
+
+bb) die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,
+
+sowie von Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs in Form von Spezial-AIF und geschlossenen Publikums-AIF, die die Anforderung nach Doppelbuchstabe aa in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Doppelbuchstabe bb verwaltet werden;
 
 15. Anteilen und Anlageaktien an inländischen offenen Publikumsinvestmentvermögen im Sinne des § 1 Absatz 2 des Kapitalanlagegesetzbuchs (OGAW) sowie in Anteilen und Aktien an vergleichbaren EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs, sofern diese Vermögen von einer OGAW-Verwaltungsgesellschaft mit Sitz in einem Staat des EWR verwaltet werden;
 
-16. Anteilen und Anlageaktien an inländischen offenen Spezial-AIF im Sinne des § 1 Absatz 6 Satz 1 des Kapitalanlagegesetzbuchs, a)die die Anforderungen nach § 284 des Kapitalanlagegesetzbuchs erfüllen und nicht von Nummer 14 Buchstabe c erfasst werden undb)die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,sowie in Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs in Form von offenen Spezial-AIF, die die Anforderung nach Buchstabe a in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Buchstabe b verwaltet werden; die die Anforderungen nach § 284 des Kapitalanlagegesetzbuchs erfüllen und nicht von Nummer 14 Buchstabe c erfasst werden und die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,
+16. Anteilen und Anlageaktien an inländischen offenen Spezial-AIF im Sinne des § 1 Absatz 6 Satz 1 des Kapitalanlagegesetzbuchs,
 
-17. Anteilen und Aktien an inländischen Investmentvermögen im Sinne des § 1 Absatz 1 des Kapitalanlagegesetzbuchs, a)die nicht Publikumsinvestmentvermögen in Form von Immobilien-Sondervermögen nach den §§ 230 bis 260 des Kapitalanlagegesetzbuchs sind,b)die nicht von Nummer 13 Buchstabe b, Nummer 14 Buchstabe c, Nummer 15 und 16 erfasst werden undc)die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,sowie in Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs, die die Anforderung nach Buchstabe a in vergleichbarer Weise erfüllen, nicht von den in Buchstabe b genannten Anlageformen erfasst werden und von einer Gesellschaft im Sinne von Buchstabe c verwaltet werden; die nicht Publikumsinvestmentvermögen in Form von Immobilien-Sondervermögen nach den §§ 230 bis 260 des Kapitalanlagegesetzbuchs sind, die nicht von Nummer 13 Buchstabe b, Nummer 14 Buchstabe c, Nummer 15 und 16 erfasst werden und die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,
+a) die die Anforderungen nach § 284 des Kapitalanlagegesetzbuchs erfüllen und nicht von Nummer 14 Buchstabe c erfasst werden und
 
-18. Anlagen bei a)der Europäischen Zentralbank oder bei der Zentralnotenbank eines Staates des EWR oder eines Vollmitgliedstaates der OECD,b)einem Kreditinstitut mit Sitz in einem Staat des EWR, das den Anforderungen der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338), die zuletzt durch die Richtlinie 2014/59/EU (ABl. L 173 vom 12.6.2014, S. 190) geändert worden ist, unterliegt, wenn das Kreditinstitut dem Pensionsfonds schriftlich bestätigt, dass es die an seinem Sitz geltenden Vorschriften über das Eigenkapital und die Liquidität der Kreditinstitute einhält (geeignetes Kreditinstitut),c)öffentlich-rechtlichen Kreditinstituten, die nach Artikel 2 Absatz 5 der Richtlinie 2013/36/EU vom Geltungsbereich dieser Richtlinie ausgenommen sind,d)multilateralen Entwicklungsbanken, die nach Artikel 117 Absatz 2 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2015/62 (ABl. L 11 vom 17.1.2015, S. 37) geändert worden ist, ein Risikogewicht von 0 Prozent erhalten;als Anlagen gelten auch laufende Guthaben. der Europäischen Zentralbank oder bei der Zentralnotenbank eines Staates des EWR oder eines Vollmitgliedstaates der OECD, einem Kreditinstitut mit Sitz in einem Staat des EWR, das den Anforderungen der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338), die zuletzt durch die Richtlinie 2014/59/EU (ABl. L 173 vom 12.6.2014, S. 190) geändert worden ist, unterliegt, wenn das Kreditinstitut dem Pensionsfonds schriftlich bestätigt, dass es die an seinem Sitz geltenden Vorschriften über das Eigenkapital und die Liquidität der Kreditinstitute einhält (geeignetes Kreditinstitut), öffentlich-rechtlichen Kreditinstituten, die nach Artikel 2 Absatz 5 der Richtlinie 2013/36/EU vom Geltungsbereich dieser Richtlinie ausgenommen sind, multilateralen Entwicklungsbanken, die nach Artikel 117 Absatz 2 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2015/62 (ABl. L 11 vom 17.1.2015, S. 37) geändert worden ist, ein Risikogewicht von 0 Prozent erhalten;
+b) die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,
+
+sowie in Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs in Form von offenen Spezial-AIF, die die Anforderung nach Buchstabe a in vergleichbarer Weise erfüllen und von einer Gesellschaft im Sinne von Buchstabe b verwaltet werden;
+
+17. Anteilen und Aktien an inländischen Investmentvermögen im Sinne des § 1 Absatz 1 des Kapitalanlagegesetzbuchs,
+
+a) die nicht Publikumsinvestmentvermögen in Form von Immobilien-Sondervermögen nach den §§ 230 bis 260 des Kapitalanlagegesetzbuchs sind,
+
+b) die nicht von Nummer 13 Buchstabe b, Nummer 14 Buchstabe c, Nummer 15 und 16 erfasst werden und
+
+c) die von einer Kapitalverwaltungsgesellschaft verwaltet werden, die über eine Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs verfügt, oder von einer Verwaltungsgesellschaft mit Sitz in einem Staat des EWR, die zum Schutz der Anleger einer öffentlichen Aufsicht unterliegt und über eine Erlaubnis verfügt, die mit der Erlaubnis nach § 20 Absatz 1 des Kapitalanlagegesetzbuchs vergleichbar ist,
+
+sowie in Anteilen und Aktien an EU-Investmentvermögen im Sinne des § 1 Absatz 8 des Kapitalanlagegesetzbuchs, die die Anforderung nach Buchstabe a in vergleichbarer Weise erfüllen, nicht von den in Buchstabe b genannten Anlageformen erfasst werden und von einer Gesellschaft im Sinne von Buchstabe c verwaltet werden;
+
+18. Anlagen bei
+
+a) der Europäischen Zentralbank oder bei der Zentralnotenbank eines Staates des EWR oder eines Vollmitgliedstaates der OECD,
+
+b) einem Kreditinstitut mit Sitz in einem Staat des EWR, das den Anforderungen der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338), die zuletzt durch die Richtlinie 2014/59/EU (ABl. L 173 vom 12.6.2014, S. 190) geändert worden ist, unterliegt, wenn das Kreditinstitut dem Pensionsfonds schriftlich bestätigt, dass es die an seinem Sitz geltenden Vorschriften über das Eigenkapital und die Liquidität der Kreditinstitute einhält (geeignetes Kreditinstitut),
+
+c) öffentlich-rechtlichen Kreditinstituten, die nach Artikel 2 Absatz 5 der Richtlinie 2013/36/EU vom Geltungsbereich dieser Richtlinie ausgenommen sind,
+
+d) multilateralen Entwicklungsbanken, die nach Artikel 117 Absatz 2 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1), die zuletzt durch die Delegierte Verordnung (EU) 2015/62 (ABl. L 11 vom 17.1.2015, S. 37) geändert worden ist, ein Risikogewicht von 0 Prozent erhalten;
+
+als Anlagen gelten auch laufende Guthaben.
 
 (2) Das Sicherungsvermögen kann darüber hinaus in Anlagen angelegt werden, die in Absatz 1 nicht genannt sind oder die Voraussetzungen nach Absatz 1 nicht erfüllen (Öffnungsklausel).
 
@@ -372,6 +517,8 @@ Das Sicherungsvermögen ist nach Maßgabe der Kongruenzregeln in Anlage 3 zu die
 
 ### § 21 — Versicherungsmathematische Bestätigung
 
+(1) Bei Pensionsfonds hat der Verantwortliche Aktuar, wenn keine Einwendungen zu erheben sind, die folgende versicherungsmathematische Bestätigung abzugeben: „Es wird bestätigt, dass die in der Bilanz unter den Posten … der Passiva eingestellte Deckungsrückstellung unter Beachtung des § 341f HGB sowie unter Beachtung der auf Grund des § 240 Satz 1 Nummer 10 bis 12 VAG erlassenen Rechtsverordnungen berechnet worden ist. “
+
 (2) Sind Einwendungen zu erheben, so hat der Verantwortliche Aktuar zu erklären, dass die versicherungsmathematische Bestätigung versagt oder eingeschränkt wird. In beiden Fällen ist die Erklärung um zusätzliche Bemerkungen derart zu ergänzen, dass die Gründe für die Versagung oder Inhalt und Tragweite der Einschränkung klar umrissen werden.
 
 ### § 22 — Versicherungsförmige Garantien
@@ -400,11 +547,15 @@ Das Sicherungsvermögen ist nach Maßgabe der Kongruenzregeln in Anlage 3 zu die
 
 2. 9 Prozent des in Satz 4 erhaltenen Werts abzüglich 9 Prozent des Referenzzinses des vorherigen Kalenderjahres.
 
+Haben die Differenzen aus Satz 6 Nummer 1 und 2 das gleiche Vorzeichen, ergibt sich der Referenzzins des Kalenderjahres dadurch, dass der Referenzzins des vorherigen Kalenderjahres um die Differenz, die den kleineren Absolutbetrag hat, angepasst wird. Andernfalls bleibt der Referenzzins gegenüber dem vorherigen Kalenderjahr unverändert. Der Referenzzins des Kalenderjahres 2017 beträgt 2,21 Prozent.
+
 (3) Zu jedem Bilanzstichtag ist der gemäß Absatz 2 ermittelte Referenzzins des Kalenderjahres, in dem das Geschäftsjahr begonnen hat, mit dem höchsten in den nächsten 15 Jahren für einen Vertrag maßgeblichen Rechnungszins zu vergleichen. Ist der Referenzzins kleiner als der höchste maßgebliche Rechnungszins, ist der einzelvertraglichen Berechnung der Deckungsrückstellung Folgendes zugrunde zu legen:
 
 1. für den Zeitraum der nächsten 15 Jahre jeweils das Minimum aus dem für das jeweilige Jahr maßgeblichen Rechnungszins und dem Referenzzins und
 
 2. für den Zeitraum nach Ablauf von 15 Jahren der jeweils maßgebliche Rechnungszins.
+
+Andernfalls ist für die gesamte Restlaufzeit der jeweils maßgebliche Rechnungszins zu verwenden.
 
 (4) Die Annahmen und Berechnungsmethoden dürfen nur insoweit geändert werden, als die den Annahmen zugrunde liegenden rechtlichen oder wirtschaftlichen Rahmenbedingungen dies erfordern oder rechtfertigen.
 
@@ -464,7 +615,17 @@ Ein Drittel der Solvabilitätskapitalanforderung gemäß § 25 bildet die Mindes
 
 8. die Rückstellung für Beitragsrückerstattung, sofern sie zur Deckung von Verlusten verwendet werden darf und soweit sie nicht auf festgelegte Überschussanteile entfällt, und
 
-9. auf Antrag und mit Zustimmung der Aufsichtsbehörde sowie unter Einhaltung der Höchstgrenze nach Absatz 6 a)die Hälfte des nicht eingezahlten Teils des Grundkapitals oder des Gründungsstocks, wenn der eingezahlte Teil 25 Prozent des Grundkapitals oder des Gründungsstocks erreicht, undb)die stillen Nettoreserven, die sich aus der Bewertung der Aktiva ergeben, soweit diese Reserven nicht Ausnahmecharakter haben. die Hälfte des nicht eingezahlten Teils des Grundkapitals oder des Gründungsstocks, wenn der eingezahlte Teil 25 Prozent des Grundkapitals oder des Gründungsstocks erreicht, und die stillen Nettoreserven, die sich aus der Bewertung der Aktiva ergeben, soweit diese Reserven nicht Ausnahmecharakter haben.
+9. auf Antrag und mit Zustimmung der Aufsichtsbehörde sowie unter Einhaltung der Höchstgrenze nach Absatz 6
+
+a) die Hälfte des nicht eingezahlten Teils des Grundkapitals oder des Gründungsstocks, wenn der eingezahlte Teil 25 Prozent des Grundkapitals oder des Gründungsstocks erreicht, und
+
+b) die stillen Nettoreserven, die sich aus der Bewertung der Aktiva ergeben, soweit diese Reserven nicht Ausnahmecharakter haben.
+
+Die Eigenmittel im Sinne von § 238 Absatz 2 des Versicherungsaufsichtsgesetzes ergeben sich als Summe der Beträge nach Satz 1 Nummer 1 bis 8 abzüglich
+
+1. des um die auszuschüttende Dividende erhöhten Verlustvortrags,
+
+2. der in der Bilanz ausgewiesenen immateriellen Werte, insbesondere eines aktivierten Geschäfts- oder Firmenwerts nach § 246 Absatz 1 Satz 4 des Handelsgesetzbuchs.
 
 (2) Kapital im Sinne des Absatzes 1 Satz 1 Nummer 5 ist den Eigenmitteln nur zuzurechnen, wenn
 
@@ -472,19 +633,31 @@ Ein Drittel der Solvabilitätskapitalanforderung gemäß § 25 bildet die Mindes
 
 2. vereinbart ist, dass es im Fall der Eröffnung des Insolvenzverfahrens oder der Liquidation des Pensionsfonds erst nach Befriedigung aller nicht nachrangigen Gläubiger zurückgezahlt wird,
 
-3. es dem Pensionsfonds mindestens für die Dauer von fünf Jahren zur Verfügung gestellt wird und nach den getroffenen Vereinbarungen a)allenfalls im Fall der Liquidation und unter keinen Umständen auf Verlangen des Gläubigers vorzeitig zurückgezahlt werden muss sowieb)nur mit Zustimmung der Aufsichtsbehörde vorzeitig zurückgezahlt werden kann und allenfalls im Fall der Liquidation und unter keinen Umständen auf Verlangen des Gläubigers vorzeitig zurückgezahlt werden muss sowie nur mit Zustimmung der Aufsichtsbehörde vorzeitig zurückgezahlt werden kann und
+3. es dem Pensionsfonds mindestens für die Dauer von fünf Jahren zur Verfügung gestellt wird und nach den getroffenen Vereinbarungen
+
+a) allenfalls im Fall der Liquidation und unter keinen Umständen auf Verlangen des Gläubigers vorzeitig zurückgezahlt werden muss sowie
+
+b) nur mit Zustimmung der Aufsichtsbehörde vorzeitig zurückgezahlt werden kann und
 
 4. eine Änderung der getroffenen Vereinbarungen voraussetzt, dass die Aufsichtsbehörde erklärt hat, keine Einwände gegen die Änderung zu haben.
+
+Im Fall von Vereinbarungen mit fester Laufzeit haben Pensionsfonds der Aufsichtsbehörde spätestens ein Jahr vor dem Ende der Laufzeit einen Plan zur Genehmigung einzureichen, aus dem hervorgeht, wie die Eigenmittelausstattung erhalten oder bis zum Ende der Laufzeit auf den dann erforderlichen Umfang erhöht wird. Beabsichtigt der Pensionsfonds bei einer Vereinbarung mit oder ohne feste Laufzeit eine vorzeitige Rückzahlung des Kapitals, hat er die Aufsichtsbehörde mindestens sechs Monate vor dem gewählten Rückzahlungstermin um Zustimmung zu bitten. Ein Pensionsfonds darf in Wertpapieren verbriefte eigene Genussrechte nicht erwerben.
 
 (3) Kapital im Sinne des Absatzes 1 Satz 1 Nummer 6 ist den Eigenmitteln nur zuzurechnen, wenn
 
 1. vereinbart ist, dass es im Fall der Eröffnung des Insolvenzverfahrens oder der Liquidation des Pensionsfonds erst nach Befriedigung aller nicht nachrangigen Gläubiger zurückerstattet wird,
 
-2. es dem Pensionsfonds mindestens für die Dauer von fünf Jahren zur Verfügung gestellt wird und nach den getroffenen Vereinbarungen a)allenfalls im Rahmen der Liquidation und unter keinen Umständen auf Verlangen des Gläubigers vorzeitig zurückgezahlt werden muss sowieb)nur mit Zustimmung der Aufsichtsbehörde vorzeitig zurückgezahlt werden kann, allenfalls im Rahmen der Liquidation und unter keinen Umständen auf Verlangen des Gläubigers vorzeitig zurückgezahlt werden muss sowie nur mit Zustimmung der Aufsichtsbehörde vorzeitig zurückgezahlt werden kann,
+2. es dem Pensionsfonds mindestens für die Dauer von fünf Jahren zur Verfügung gestellt wird und nach den getroffenen Vereinbarungen
+
+a) allenfalls im Rahmen der Liquidation und unter keinen Umständen auf Verlangen des Gläubigers vorzeitig zurückgezahlt werden muss sowie
+
+b) nur mit Zustimmung der Aufsichtsbehörde vorzeitig zurückgezahlt werden kann,
 
 3. die Aufrechnung des Rückerstattungsanspruchs gegen Forderungen des Pensionsfonds ausgeschlossen ist und für die Verbindlichkeiten keine vertraglichen Sicherheiten durch den Pensionsfonds oder durch Dritte gestellt werden und
 
 4. eine Änderung der getroffenen Vereinbarungen an die Bedingung geknüpft wird, dass die Aufsichtsbehörde erklärt hat, keine Einwände gegen die Änderung zu haben.
+
+Im Fall von Vereinbarungen mit fester Laufzeit haben Pensionsfonds der Aufsichtsbehörde spätestens ein Jahr vor dem Ende der Laufzeit einen Plan zur Genehmigung einzureichen, aus dem hervorgeht, wie die Eigenmittelausstattung erhalten oder bis zum Ende der Laufzeit auf den dann erforderlichen Umfang erhöht wird. Beabsichtigt der Pensionsfonds bei einer Vereinbarung mit oder ohne feste Laufzeit eine vorzeitige Rückzahlung des Kapitals, hat er die Aufsichtsbehörde mindestens sechs Monate vor dem gewählten Rückzahlungstermin um Zustimmung zu bitten. Ein Pensionsfonds darf in Wertpapieren verbriefte eigene nachrangige Verbindlichkeiten nicht erwerben.
 
 (4) Kapital im Sinne des Absatzes 1 Satz 1 Nummer 7 ist den Eigenmitteln nur zuzurechnen, wenn
 
@@ -498,6 +671,8 @@ Ein Drittel der Solvabilitätskapitalanforderung gemäß § 25 bildet die Mindes
 
 5. nach den Ausgabebedingungen neben dem eingezahlten Kapital auch nicht gezahlte Zinsen an einem Verlust teilnehmen, ohne den Pensionsfonds in der Fortsetzung seiner Tätigkeit einzuschränken.
 
+Beabsichtigt der Pensionsfonds die Rückzahlung des Kapitals, hat er die Aufsichtsbehörde mindestens sechs Monate vor dem gewählten Rückzahlungstermin um Zustimmung zu bitten.
+
 (5) Kapital, das eingezahlt ist
 
 1. gegen Gewährung von Genussrechten nach Absatz 2,
@@ -505,6 +680,12 @@ Ein Drittel der Solvabilitätskapitalanforderung gemäß § 25 bildet die Mindes
 2. auf Grund der Eingehung von nachrangigen Verbindlichkeiten nach Absatz 3 oder
 
 3. in Form von Wertpapieren nach Absatz 4,
+
+kann den Eigenmitteln nur in den Grenzen des Satzes 2 zugerechnet werden. Die Zurechnung ist möglich, soweit
+
+1. der Gesamtbetrag dieses Kapitals nach Aufnahme 50 Prozent der Eigenmittel und 50 Prozent der Solvabilitätskapitalanforderung nicht überschreitet sowie
+
+2. der Teilbetrag des Kapitals, für das feste Laufzeiten vereinbart sind und das den Eigenmitteln zugerechnet wird, nach Aufnahme 25 Prozent der Eigenmittel und 25 Prozent der Solvabilitätskapitalanforderung nicht überschreitet.
 
 (6) Mittel gemäß Absatz 1 Satz 1 Nummer 9 Buchstabe a können den Eigenmitteln nur zugerechnet werden bis zu einer Höchstgrenze von 50 Prozent des Betrags, der sich als Minimum der Eigenmittel und der Solvabilitätskapitalanforderung ergibt.
 
@@ -656,6 +837,10 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 3. das Ausmaß der Anpassungen der lebenslangen Zahlungen sowie die den Anpassungen zugrunde liegenden Annahmen und Methoden.
 
+Bei Pensionsfonds haben diese Ausführungen im Rahmen des versicherungsmathematischen Gutachtens nach § 10 Absatz 1 Satz 1 Nummer 4 zu erfolgen, bei Pensionskassen im Rahmen des versicherungsmathematischen Gutachtens nach § 17 der Versicherungsberichterstattungs-Verordnung.
+
+## Teil 3: Schlussbestimmungen
+
 ### § 42a — Elektronische Einreichungen gegenüber der Aufsichtsbehörde
 
 (1) Soweit in dieser Verordnung nichts anderes geregelt ist, sind der Aufsichtsbehörde nach dieser Verordnung einzureichende Unterlagen in elektronischer Form zu übermitteln.
@@ -702,8 +887,6 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 (2) Zurückgewiesene Datensätze gelten als nicht eingereicht. Die Zurückweisungsnachricht ist einschließlich der Angabe des Zurückweisungsgrundes im MVP-Portal abrufbar.
 
-## Teil 3: Schlussbestimmungen
-
 ### § 43 — Übergangsvorschriften zu Teil 1
 
 (1) Die Vorschriften der Kapitel 1, 2, 3 und 6 sind erstmals für das Geschäftsjahr anzuwenden, das nach dem 31. Dezember 2015 beginnt.
@@ -718,6 +901,8 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 4. die Pensionsfonds-Kapitalausstattungsverordnung vom 20. Dezember 2001 (BGBl. I S. 4180), die durch Artikel 1 Nummer 6 der Verordnung vom 16. Dezember 2015 (BGBl. I S. 2345) aufgehoben worden ist, in der bis zum 31. Dezember 2015 geltenden Fassung
 
+anzuwenden.
+
 (3) Anlagen, die bis zum 30. Juni 2010 getätigt worden sind und seitdem auf Grund des § 6 Absatz 1 der Pensionsfonds-Kapitalanlagenverordnung vom 21. Dezember 2001 (BGBl. I S. 4185) in der Fassung der Verordnung vom 9. Mai 2011 (BGBl. I S. 794) im Sicherungsvermögen gehalten wurden, können bis zu ihrer Fälligkeit im Sicherungsvermögen verbleiben.
 
 (4) Anteile an Publikumsinvestmentvermögen in Form von Immobilien-Sondervermögen nach den §§ 230 bis 260 des Kapitalanlagegesetzbuchs, die vor dem 8. April 2011 erworben worden sind, sowie Anteile an vergleichbaren ausländischen Investmentvermögen, die vor dem 8. April 2011 erworben worden sind, können im Sicherungsvermögen verbleiben und Anlagen nach § 17 Absatz 1 Nummer 14 Buchstabe c zugeordnet werden.
@@ -730,13 +915,66 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 (8) Auf den Solvabilitätsnachweis nach § 28, den internen jährlichen Bericht sowie für die Anwendung der §§ 13 und 14 für ein Geschäftsjahr, das vor dem 1. Januar 2025 endet, und auf den internen halbjährlichen Zwischenbericht für ein Berichtshalbjahr, das vor dem 1. Januar 2025 begonnen hat, ist die Pensionsfonds-Aufsichtsverordnung in der bis zum 16. Dezember 2024 geltenden Fassung anzuwenden.
 
-### Anlage 1 — (zu § 12 Absatz 1)
+### Anlage 1 — (zu § 12 Absatz 1) Die regionale Herkunft des Pensionsfondsgeschäfts und die dafür zu setzenden Kennzahlen
 
-### Anlage 2 — (zu § 12 Absatz 2 und 3)
+(Fundstelle: BGBl. I 2016, 857 - 858, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| 01 | Inländisches Pensionsfondsgeschäft (insgesamt) |
+| --- | --- |
+| 21 | Dänemark |
+| 22 | Finnland |
+| 23 | Island |
+| 24 | Norwegen |
+| 25 | Schweden |
+| 31 | Griechenland |
+| 32 | Italien |
+| 33 | Portugal |
+| 34 | Spanien |
+| 41 | Belgien |
+| 42 | Frankreich |
+| 43 | Großbritannien |
+| 44 | Irland |
+| 45 | Liechtenstein |
+| 46 | Luxemburg |
+| 47 | Niederlande |
+| 48 | Österreich |
+| 49 | Schweiz |
+| 51 | Polen |
+| 52 | Slowakei |
+| 53 | Tschechien |
+| 54 | Ungarn |
+| 55 | Estland |
+| 56 | Lettland |
+| 57 | Litauen |
+| 58 | Slowenien |
+| 59 | Malta |
+| 60 | Zypern |
+| 61 | Rumänien |
+| 62 | Bulgarien |
+| 63 | Kroatien |
+| 70 | (weggefallen) |
+| 71 | (weggefallen) |
+| 72 | Europäischer Wirtschaftsraum (EWR) |
+| 73 | Teilnehmerstaaten der Wirtschafts- und Währungsunion (WWU) |
+| 81 | USA |
+| 99 | Ausländisches Pensionsfondsgeschäft (insgesamt) |
+| 00 | Gesamtes Pensionsfondsgeschäft |
+
+### Anlage 2 — (zu § 12 Absatz 2 und 3) Anwendung der Formulare
+
+(Fundstelle: BGBl. I 2016, 859 - 867; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt A
+
+Anmerkungen zu den Formularen
+
+Nr. 1: Formular F.800.01
 
 1. An die Stelle des Aktivpostens 6.4 „eingefordertes, noch nicht eingezahltes Kapital“ tritt bei Pensionsfondsvereinen auf Gegenseitigkeit in der Bilanz der Aktivposten 6.4 „Wechsel der Zeichner des Gründungsstocks“.
 
-2. Unter diesem Posten ist von Pensionsfondsvereinen auf Gegenseitigkeit der Gründungsstock auszuweisen. Sofern Aktiengesellschaften die Angaben gemäß § 152 Absatz 1 AktG in der externen Bilanz gemacht haben, sind diese Angaben hier nicht aufzuführen.
+2. Unter diesem Posten ist von Pensionsfondsvereinen auf Gegenseitigkeit der Gründungsstock auszuweisen.
+
+Sofern Aktiengesellschaften die Angaben gemäß § 152 Absatz 1 AktG in der externen Bilanz gemacht haben, sind diese Angaben hier nicht aufzuführen.
 
 3. Sofern Aktiengesellschaften die Angaben gemäß § 152 Absatz 2 und 3 AktG in der externen Bilanz gemacht haben, sind diese Angaben hier nicht aufzuführen.
 
@@ -750,6 +988,8 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 8. Unter diesem Posten ist die im Posten 6.1 enthaltene, nach Kapitel 5 dieser Verordnung zu bildende Deckungsrückstellung auszuweisen (vgl. § 17 Absatz 2 RechPensV).
 
+Nr. 2: Formular F.810.01
+
 1. Unter diesem Posten sind die vom Pensionsfonds geleisteten Beiträge an den Pensionssicherungsverein für die Versorgungsberechtigten auszuweisen.
 
 2. Hier sind auch die Erträge aus der Auflösung des Sonderpostens mit Rücklagenanteil auszuweisen, soweit er nicht die Kapitalanlagen betrifft.
@@ -762,6 +1002,8 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 6. Aktiengesellschaften haben unabhängig vom Ausweis dieser Rücklage im offengelegten Jahresabschluss die Entnahme aus dieser Rücklage oder die Einstellung in diese Rücklage stets hier anzugeben.
 
+Nr. 3: Formular F.801.01
+
 1. Für die Zuordnung zu den einzelnen Anlagearten gelten die Regelungen des § 5 RechPensV in Verbindung mit den §§ 7 bis 9 Satz 1, §§ 11 und 12 RechVersV sowie der §§ 6 und 7 RechPensV.
 
 2. Hier ist nur der Saldo der Zu- und Abgänge während des Berichtszeitraums als Zugang oder Abgang auszuweisen.
@@ -772,7 +1014,21 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 5. Hier ist die Differenz aus Bilanz- und Zeitwert anzugeben.
 
-1. Die Summe der folgenden in der Gewinn-und-Verlust-Rechnung ausgewiesenen funktionalen Aufwendungen (pensionsfondstechnische Rechnung) sowie sonstiger Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit ist auf die Posten des Personal- und Sachaufwands des Formulars F.802.01 aufzugliedern: a)Regulierungsaufwendungen für Versorgungsfälle ohne Zahlungen für Versorgungsfälle an die Versorgungsberechtigten;b)Abschlussaufwendungen für Pensionsfondsverträge;c)Verwaltungsaufwendungen für Pensionsfondsverträge;d)Verwaltungsaufwendungen für Kapitalanlagen;e)sonstige pensionsfondstechnische Aufwendungen, die keinem dieser Funktionsbereiche zugeordnet werden können;f)sonstige nicht pensionsfondstechnische Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit. Regulierungsaufwendungen für Versorgungsfälle ohne Zahlungen für Versorgungsfälle an die Versorgungsberechtigten; Abschlussaufwendungen für Pensionsfondsverträge; Verwaltungsaufwendungen für Pensionsfondsverträge; Verwaltungsaufwendungen für Kapitalanlagen; sonstige pensionsfondstechnische Aufwendungen, die keinem dieser Funktionsbereiche zugeordnet werden können; sonstige nicht pensionsfondstechnische Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit.
+Nr. 4: Formular F.802.01
+
+1. Die Summe der folgenden in der Gewinn-und-Verlust-Rechnung ausgewiesenen funktionalen Aufwendungen (pensionsfondstechnische Rechnung) sowie sonstiger Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit ist auf die Posten des Personal- und Sachaufwands des Formulars F.802.01 aufzugliedern:
+
+a) Regulierungsaufwendungen für Versorgungsfälle ohne Zahlungen für Versorgungsfälle an die Versorgungsberechtigten;
+
+b) Abschlussaufwendungen für Pensionsfondsverträge;
+
+c) Verwaltungsaufwendungen für Pensionsfondsverträge;
+
+d) Verwaltungsaufwendungen für Kapitalanlagen;
+
+e) sonstige pensionsfondstechnische Aufwendungen, die keinem dieser Funktionsbereiche zugeordnet werden können;
+
+f) sonstige nicht pensionsfondstechnische Aufwendungen im Rahmen der gewöhnlichen Geschäftstätigkeit.
 
 2. Bruttozahlungen in Form von Bar- und Sachbezügen an die Beschäftigten (siehe Anmerkung 9) ohne jeden Abzug. Die Beträge verstehen sich einschließlich Arbeitnehmeranteilen zur gesetzlichen Sozialversicherung, jedoch ohne Arbeitgeberanteile. Einzubeziehen sind sämtliche Zuschläge, wie Superprovisionen an Angestellte, Tantiemen, Mietbeihilfen und Wohnungszuschüsse, Vergütungen für Feiertage, Urlaub und dgl., Entgeltfortzahlungen bei Krankheit sowie Zuschüsse zum Krankengeld, Fahrtkostenzuschüsse, Urlaubsbeihilfen, Entschädigungen, vermögenswirksame Leistungen, Auslösungen (sofern Lohnsteuer entrichtet wurde), familienbezogene Entgeltbestandteile und Abfindungen. Bezüge von Vorstandsmitgliedern und anderen Führungskräften, die steuerrechtlich als Einkünfte aus nichtselbständiger Arbeit zu behandeln sind, sind ebenfalls einzubeziehen. Nicht zu den Bruttoentgelten gehört die freiwillige Beteiligung des Arbeitgebers an den sozialen Abgaben des Arbeitnehmers. Ebenfalls nicht einzubeziehen sind Aufwendungen für Leiharbeitnehmer und freie Pensionsfondsvertreter sowie Mitglieder des Aufsichtsrats (vgl. Anmerkungen 4, 6 und 7).
 
@@ -784,17 +1040,31 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 6. Aufwendungen an Zeitarbeitsfirmen und ähnliche Einrichtungen für die Überlassung von Arbeitskräften, wobei die überlassenen Arbeitskräfte bei den jeweiligen Unternehmen, die die Personaldienstleistungen erbringen, beschäftigt bleiben und von ihnen vergütet werden. Für statistische Zwecke ist hierunter auch das innerhalb der Unternehmensgruppe im Rahmen von Dienstleistungsverträgen ausgetauschte Personal zu erfassen, sofern es von dem überlassenden Unternehmen keine fachlichen Weisungen erhält, d. h. das überlassende Unternehmen sich auf personalwirtschaftliche Tätigkeiten beschränkt. Überlässt hingegen eine Führungsholding Arbeitskräfte an Tochtergesellschaften, um Führungsfunktionen der Holding umzusetzen oder zu unterstützen, sind diese Aufwendungen nicht hier, sondern lediglich als sonstiger Sachaufwand anzugeben. Aufwendungen für alle weiteren überlassenen Arbeitskräfte sind hingegen hier anzugeben. Nicht anzugeben sind bezogene Dienstleistungen auf Basis von Werkverträgen.
 
-7. Hierunter fallen a)Abschreibungen auf erworbene oder selbst erstellte Sachanlagen für betriebliche Zwecke, einschließlich auf eigengenutzte Gebäude,b)Abschreibungen auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs,c)Abschreibungen auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen sowie erworbene oder selbst geschaffene EDV-Software,d)sonstige Abschreibungen, soweit sie nicht zu den Abschreibungen auf Kapitalanlagen gehören und unter den sonstigen Aufwendungen auszuweisen sind oder bei den „Gebuchten Bruttobeiträgen“ als Abzugsposten zu behandeln sind,e)Abschreibungen auf selbst geschaffene gewerbliche Schutzrechte und entgeltlich erworbene Konzessionen und Schutzrechte sowie Lizenzen daran. Abschreibungen auf erworbene oder selbst erstellte Sachanlagen für betriebliche Zwecke, einschließlich auf eigengenutzte Gebäude, Abschreibungen auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs, Abschreibungen auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen sowie erworbene oder selbst geschaffene EDV-Software, sonstige Abschreibungen, soweit sie nicht zu den Abschreibungen auf Kapitalanlagen gehören und unter den sonstigen Aufwendungen auszuweisen sind oder bei den „Gebuchten Bruttobeiträgen“ als Abzugsposten zu behandeln sind, Abschreibungen auf selbst geschaffene gewerbliche Schutzrechte und entgeltlich erworbene Konzessionen und Schutzrechte sowie Lizenzen daran.
+7. Hierunter fallen
+
+a) Abschreibungen auf erworbene oder selbst erstellte Sachanlagen für betriebliche Zwecke, einschließlich auf eigengenutzte Gebäude,
+
+b) Abschreibungen auf aktivierte Aufwendungen für die Ingangsetzung und Erweiterung des Geschäftsbetriebs,
+
+c) Abschreibungen auf die unter den sonstigen immateriellen Vermögensgegenständen ausgewiesenen Kaufpreise für den Erwerb von Gesamt- oder Teil-Versicherungsbeständen sowie erworbene oder selbst geschaffene EDV-Software,
+
+d) sonstige Abschreibungen, soweit sie nicht zu den Abschreibungen auf Kapitalanlagen gehören und unter den sonstigen Aufwendungen auszuweisen sind oder bei den „Gebuchten Bruttobeiträgen“ als Abzugsposten zu behandeln sind,
+
+e) Abschreibungen auf selbst geschaffene gewerbliche Schutzrechte und entgeltlich erworbene Konzessionen und Schutzrechte sowie Lizenzen daran.
 
 8. Als Beschäftigte sind alle Personen zu erfassen, die im Laufe des Geschäftsjahres in einem Arbeits- oder vergleichbaren Dienstverhältnis mit dem Pensionsfonds gestanden und Bezüge erhalten haben, die steuerrechtlich als Einkünfte aus nichtselbständiger Arbeit zu behandeln sind. Dazu gehören Arbeitnehmer im Innen- und Außendienst, Beamte, Vorstandsmitglieder, Geschäftsführer und andere leitende Kräfte, Auszubildende und Praktikanten. Ruhende Dienstverhältnisse sind nicht zu erfassen. Beschäftigte, die Arbeits- bzw. Dienstverträge mit mehreren Unternehmen haben und von diesen Bezüge erhalten, sind bei dem jeweiligen Unternehmen als Teilzeitbeschäftigte zu erfassen. Die Zahl der Beschäftigten ist im Jahresdurchschnitt auszuweisen. Liegen diese Angaben nicht vor, kann die Zahl am Ende des Geschäftsjahres angegeben werden.
 
 9. Berechnung der Vollzeiteinheiten (VZE) in Spalte SP0040: Summe der vertraglich vereinbarten Wochenarbeitsstunden aller Teilzeitbeschäftigten dividiert durch die geltende reguläre Wochenarbeitszeit eines Vollzeitbeschäftigten. Das Ergebnis ist kaufmännisch zu runden. Beispiel: Fünf Teilzeitbeschäftigte à 20 Stunden ergeben bei einer regulären Wochenarbeitszeit eines Vollzeitbeschäftigten im Unternehmen von 40 Stunden zusammen 2,5 VZE. Einzutragen sind 3 VZE. Liegt ein Arbeits- bzw. Dienstvertrag mit mehreren Unternehmen vor, sind die Teilzeitbeschäftigten bei jedem Unternehmen in der Personenzahl zu berücksichtigen. In die Berechnung der VZE sind nur die bei dem jeweiligen Unternehmen geleisteten Wochenarbeitsstunden in die Berechnung einzubeziehen.
 
+Nr. 5: Formular F.803.01
+
 1. Dieser Posten entspricht der Summe der Passivseite der Bilanz abzüglich der Verbindlichkeiten aus Hypotheken, Grund- und Rentenschulden.
 
 2. Die Gesamtbeträge für die einzelnen Posten in Spalte SP0010 müssen mit den jeweiligen Bilanzwerten übereinstimmen.
 
-3. In Spalte SP0010 ist der Bilanzwert der Kapitalanlagen abzüglich der Verbindlichkeiten aus Hypotheken, Grund- und Rentenschulden anzugeben. Dabei sind die Bilanzwerte der Grundstücke und grundstücksgleichen Rechte abzüglich der auf ihnen ruhenden Hypotheken, Grund- und Rentenschulden anzusetzen. Grundstücke und grundstücksgleiche Rechte, die zum Sicherungsvermögen gehören, sind in Spalte SP0020 mit ihren Anrechnungswerten für das Sicherungsvermögen anzusetzen. Wenn der Anrechnungswert geringer ist als der Bilanzwert, ist die Differenz als restliches Vermögen auszuweisen. Sofern der Anrechnungswert höher ist als der Bilanzwert, ist die Differenz in Spalte SP0040 als Minusposten anzusetzen.
+3. In Spalte SP0010 ist der Bilanzwert der Kapitalanlagen abzüglich der Verbindlichkeiten aus Hypotheken, Grund- und Rentenschulden anzugeben. Dabei sind die Bilanzwerte der Grundstücke und grundstücksgleichen Rechte abzüglich der auf ihnen ruhenden Hypotheken, Grund- und Rentenschulden anzusetzen.
+
+Grundstücke und grundstücksgleiche Rechte, die zum Sicherungsvermögen gehören, sind in Spalte SP0020 mit ihren Anrechnungswerten für das Sicherungsvermögen anzusetzen. Wenn der Anrechnungswert geringer ist als der Bilanzwert, ist die Differenz als restliches Vermögen auszuweisen. Sofern der Anrechnungswert höher ist als der Bilanzwert, ist die Differenz in Spalte SP0040 als Minusposten anzusetzen.
 
 4. Forderungen an Lebensversicherungsunternehmen aus noch nicht abgewickelten Versicherungsfällen können in Spalte SP0020 ausgewiesen werden.
 
@@ -804,11 +1074,23 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 7. Dieser Posten entspricht der Summe der Aktivseite der Bilanz abzüglich der vom Bilanzwert der Kapitalanlagen abzusetzenden Verbindlichkeiten aus Hypotheken, Grund- und Rentenschulden.
 
-1. Diese Nachweisung ist vorzulegen a)für die Verpflichtungen in Euro,b)für die Verpflichtungen in einer Währung eines Mitgliedstaates, dessen Währung nicht Euro ist, oder eines anderen Vertragsstaates, soweit in dieser Währung Vermögenswerte angelegt werden müssten, die mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen,c)für die Verpflichtungen in Schweizer Franken und in US-Dollar, soweit in dieser Währung Vermögenswerte angelegt werden müssten, die jeweils mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen. für die Verpflichtungen in Euro, für die Verpflichtungen in einer Währung eines Mitgliedstaates, dessen Währung nicht Euro ist, oder eines anderen Vertragsstaates, soweit in dieser Währung Vermögenswerte angelegt werden müssten, die mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen, für die Verpflichtungen in Schweizer Franken und in US-Dollar, soweit in dieser Währung Vermögenswerte angelegt werden müssten, die jeweils mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen. Dabei ist für die Kennzeichnung der Währung die entsprechende Kennzahl gemäß Anlage 1 unter Beachtung von Abschnitt C Ziffer 2.1 zu verwenden.
+Nr. 6: Formular F.804.01
+
+1. Diese Nachweisung ist vorzulegen
+
+a) für die Verpflichtungen in Euro,
+
+b) für die Verpflichtungen in einer Währung eines Mitgliedstaates, dessen Währung nicht Euro ist, oder eines anderen Vertragsstaates, soweit in dieser Währung Vermögenswerte angelegt werden müssten, die mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen,
+
+c) für die Verpflichtungen in Schweizer Franken und in US-Dollar, soweit in dieser Währung Vermögenswerte angelegt werden müssten, die jeweils mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen.
+
+Dabei ist für die Kennzeichnung der Währung die entsprechende Kennzahl gemäß Anlage 1 unter Beachtung von Abschnitt C Ziffer 2.1 zu verwenden.
 
 2. Das Formular F.804.01 stellt ein vereinfachtes Formular F.803.01 (Sicherungsvermögen und restliches Vermögen) dar. Die Positionen der Zeilen ZE0180 und ZE0210 des Formulars F.803.01 werden im Formular F.804.01 in Zeile ZE0180 inhaltlich zusammengefasst. Die Positionen der Zeilen ZE0290, ZE0310, ZE0320, ZE0330, ZE0340, ZE0350, ZE0370, ZE0380 und ZE0390 des Formulars F.803.01 sind in anderer Aufteilung in den Zeilen ZE0210, ZE0230, ZE0240, ZE0250 und ZE0260 des Formulars F.804.01 zu finden.
 
-3. Die Bilanzwerte der Grundstücke und grundstücksgleichen Rechte sind abzüglich der auf ihnen ruhenden Hypotheken, Grund- und Rentenschulden anzusetzen. Grundstücke und grundstücksgleiche Rechte, die zum Sicherungsvermögen gehören, sind in Spalte SP0020 mit ihren Anrechnungswerten für das Sicherungsvermögen anzusetzen. Wenn der Anrechnungswert geringer ist als der Bilanzwert, ist die Differenz als restliches Vermögen auszuweisen. Sofern der Anrechnungswert höher ist als der Bilanzwert, ist die Differenz in Spalte SP0040 als Minusposten anzusetzen.
+3. Die Bilanzwerte der Grundstücke und grundstücksgleichen Rechte sind abzüglich der auf ihnen ruhenden Hypotheken, Grund- und Rentenschulden anzusetzen.
+
+Grundstücke und grundstücksgleiche Rechte, die zum Sicherungsvermögen gehören, sind in Spalte SP0020 mit ihren Anrechnungswerten für das Sicherungsvermögen anzusetzen. Wenn der Anrechnungswert geringer ist als der Bilanzwert, ist die Differenz als restliches Vermögen auszuweisen. Sofern der Anrechnungswert höher ist als der Bilanzwert, ist die Differenz in Spalte SP0040 als Minusposten anzusetzen.
 
 4. Bei Aktien und Anteilen, die in mehreren Ländern an einer Börse zum amtlichen Handel zugelassen oder in einen organisierten Markt einbezogen sind, kann jeder Vermögenswert nur zur Bedeckung der Währung eines Landes herangezogen werden. Diese Vermögenswerte sind hier auszuweisen.
 
@@ -816,9 +1098,15 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 6. Die Gesamtbeträge für die einzelnen Posten in Spalte SP0010 müssen mit den jeweiligen anteiligen Bilanzwerten übereinstimmen.
 
+Nr. 7: Formular F.811.01
+
 1. Auf Grund der Aufhebung des § 247 Absatz 3 HGB durch das Bilanzrechtsmodernisierungsgesetz ist die Bildung eines Sonderpostens mit Rücklagenanteil künftig nicht mehr möglich.
 
+Nr. 8: Formular F.820.01
+
 1. Hierunter sind überwiegend von Arbeitgebern genutzte Grundstücke auszuweisen.
+
+Nr. 9: Formular F.830.01
 
 1. Die Angaben zur Anzahl beziehen sich auf die versorgungsberechtigten natürlichen Personen. Bestehen für eine Person mehrere Versorgungsverhältnisse, beispielsweise aus mehreren Pensionsplänen, so ist die Person (als Anwärter und/oder Rentner) nur einmal zu erfassen. Entsprechendes gilt für die Erfassung von Personen als Zu- oder Abgang.
 
@@ -850,7 +1138,15 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 15. Die Davon-Vermerke der Zeilen ZE0680, ZE0690 sowie ZE0700 bis ZE0710 beziehen sich jeweils auf den Bestand am Ende des Geschäftsjahres in Zeile ZE0660.
 
-1. Dieses Formular ist vorzulegen a)für das gesamte in den Mitgliedstaaten oder in einem anderen Vertragsstaat betriebene PFG,b)für das betriebene PFG in jedem Mitgliedstaat sowie in jedem Vertragsstaat; für das gesamte in den Mitgliedstaaten oder in einem anderen Vertragsstaat betriebene PFG, für das betriebene PFG in jedem Mitgliedstaat sowie in jedem Vertragsstaat; dabei ist für die Kennzeichnung des jeweiligen Mitglied- oder Vertragsstaates und des gesamten PFG im Feld „Herkunft des PFG“ die entsprechende Kennzahl gemäß Anlage 1 unter Beachtung von Abschnitt C Ziffer 2.3 zu verwenden.
+Nr. 10: Formular F.842.01
+
+1. Dieses Formular ist vorzulegen
+
+a) für das gesamte in den Mitgliedstaaten oder in einem anderen Vertragsstaat betriebene PFG,
+
+b) für das betriebene PFG in jedem Mitgliedstaat sowie in jedem Vertragsstaat;
+
+dabei ist für die Kennzeichnung des jeweiligen Mitglied- oder Vertragsstaates und des gesamten PFG im Feld „Herkunft des PFG“ die entsprechende Kennzahl gemäß Anlage 1 unter Beachtung von Abschnitt C Ziffer 2.3 zu verwenden.
 
 2. Einschließlich der Rückstellung für noch nicht abgewickelte beendete Pensionsfondsverträge und Versorgungsverhältnisse.
 
@@ -860,7 +1156,11 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 5. Pensionspläne sind leistungsbezogen, wenn mit ihnen eine Zusage des Arbeitgebers nach § 1 Absatz 1 Satz 1 oder Absatz 2 Nummer 1 des Betriebsrentengesetzes durchgeführt wird.
 
-1. Das Formular ist von allen Pensionsfonds einzureichen, die Pensionsfondsgeschäft in Rückversicherung gegeben haben. Angaben zu einzelnen Unternehmen oder Maklern können unterbleiben, sofern das betreffende Pensionsfondsgeschäft weniger als 2 Prozent der Bruttobeiträge ausmacht. Über dieses Geschäft ist jeweils zusammengefasst zu berichten.
+Nr. 11: Formular F.850.01
+
+1. Das Formular ist von allen Pensionsfonds einzureichen, die Pensionsfondsgeschäft in Rückversicherung gegeben haben.
+
+Angaben zu einzelnen Unternehmen oder Maklern können unterbleiben, sofern das betreffende Pensionsfondsgeschäft weniger als 2 Prozent der Bruttobeiträge ausmacht. Über dieses Geschäft ist jeweils zusammengefasst zu berichten.
 
 2. Abrechnungsforderungen sind mit einem Pluszeichen (+), Abrechnungsverbindlichkeiten mit einem Minuszeichen (–) zu versehen.
 
@@ -869,6 +1169,8 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 4. Das Formular ist für jede Rückversicherungsbeziehung vorzulegen. Die Rückversicherungsbeziehungen sind fortlaufend zu nummerieren. Zur Kennzeichnung der Rückversicherungsbeziehung ist die fortlaufende dreistellige Nummer entsprechend Abschnitt C Ziffer 2.4 zu verwenden.
 
 5. Hier ist die Nummer einzutragen, unter der die Erst- und Rückversicherungsunternehmen bzw. Rückversicherungsmakler (sowohl inländische als auch ausländische) bei der BaFin geführt werden. Rückversicherungsmakler sind nur dann aufzuführen, wenn diese dem berichtenden Pensionsfonds die das Versicherungsrisiko tragenden Versicherungsunternehmen nicht bekannt gegeben haben. Die Nummern für die einzelnen Unternehmen und Rückversicherungsmakler können bei der BaFin, die die entsprechenden Listen führt, abgefragt werden. Die Nummer für das Geschäft, über das nach Anmerkung 1 Absatz 2 Satz 2 zusammengefasst berichtet werden kann, lautet 6000.
+
+Nr. 12: Anmerkungen zum Formular F.882.01
 
 1. In allen Datenfeldern sind grundsätzlich kumulierte Werte einzutragen, d. h. es können die statistisch fortgeschriebenen Stückzahlen bzw. die auf den entsprechenden Konten bis zum Halbjahresende aufgelaufenen Beträge verwendet werden.
 
@@ -880,29 +1182,104 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 5. Einschließlich der Aufwendungen für beendete Pensionsfondsverträge und Versorgungsverhältnisse.
 
+Abschnitt B
+
+Verzeichnis der in den Formularen und Anmerkungen verwendeten Abkürzungen
+
+| abgegebenes PFG | in Rückversicherung gegebenes Pensionsfondsgeschäft |
+| --- | --- |
+| Abs. | Absatz |
+| AktG | Aktiengesetz |
+| AN | Arbeitnehmer(n) |
+| Arbg. | Arbeitgeber(n) |
+| BaFin | Bundesanstalt für Finanzdienstleistungsaufsicht |
+| BBÜ | Brutto-Beitragsüberträge |
+| BÜ | Beitragsüberträge |
+| bzw. | beziehungsweise |
+| DL | Dienstleistung(en) |
+| DR | Deckungsrückstellung |
+| EDV | Elektronische Datenverarbeitung |
+| GJ | Geschäftsjahr(e, es) |
+| GK/GS | Grundkapital oder Gründungsstock |
+| GuV | Gewinn-und-Verlust-Rechnung |
+| HGB | Handelsgesetzbuch |
+| KA | Kapitalanlage |
+| LVU | Lebensversicherungsunternehmen |
+| Nr. | Nummer |
+| PF | Pensionsfonds |
+| PFAV | Pensionsfonds-Aufsichtsverordnung |
+| PFG | Pensionsfondsgeschäft |
+| R | Rückstellung(en) |
+| RdV | Rückstellung für drohende Verluste |
+| RechPensV | Verordnung über die Rechnungslegung von Pensionsfonds |
+| RechVersV | Verordnung über die Rechnungslegung von Versicherungsunternehmen |
+| Reg-Nr. | Register-Nummer |
+| RL | Rücklage |
+| RV | Rückversicherung |
+| VAG | Versicherungsaufsichtsgesetz |
+| VF | Versorgungsfälle |
+| vgl. | vergleiche |
+| VJ | Vorjahr(e, es) |
+
+Abschnitt C
+
+Weitere Formularvorgaben
+
 1. Allgemeines
 
 1.1 Datenpunkte vom Datentyp „Monetär“ sind in Euro anzugeben.
 
 1.2 Datenpunkte vom Datentyp „Prozentsatz“ sind mit vier Dezimalstellen auszudrücken (z. B. der Prozentsatz 37,12 % ist mit 0.3712 anzugeben).
 
-1.3 Alle Datenpunkte sind als positive Werte anzugeben, außer in den folgenden Fällen: a)Die Datenpunkte sind in Bezug auf den natürlichen Betrag des Postens von gegensätzlicher Art.b)Die Art des Datenpunktes ermöglicht das Melden positiver und negativer Werte.c)Nach Maßgabe der Hinweise in Anlage 2 Abschnitt A ist ein anderes Meldeformat erforderlich. Die Datenpunkte sind in Bezug auf den natürlichen Betrag des Postens von gegensätzlicher Art. Die Art des Datenpunktes ermöglicht das Melden positiver und negativer Werte. Nach Maßgabe der Hinweise in Anlage 2 Abschnitt A ist ein anderes Meldeformat erforderlich.
+1.3 Alle Datenpunkte sind als positive Werte anzugeben, außer in den folgenden Fällen:
+
+a) Die Datenpunkte sind in Bezug auf den natürlichen Betrag des Postens von gegensätzlicher Art.
+
+b) Die Art des Datenpunktes ermöglicht das Melden positiver und negativer Werte.
+
+c) Nach Maßgabe der Hinweise in Anlage 2 Abschnitt A ist ein anderes Meldeformat erforderlich.
 
 1.4 Datenpunkte, zu denen der Pensionsfonds keine Angaben machen kann, bleiben leer.
 
 1.5 Sofern ergänzende Hinweise und Bemerkungen zu Formularen erforderlich werden, sind diese als qualitativer Formularteil gemäß § 42b Absatz 2 Satz 1 einzureichen.
 
-2. Kopfzeilen Für die Befüllung der Kopfzeilenfelder sind die nachfolgend aufgeführten Kennzeichnungen zu verwenden.
+2. Kopfzeilen
 
-2.1 Formular F.810.01 FundstelleStaatenHerkunft des PFG§ 5 Nr. 2das gesamte PFGHerkunft 00§ 6 Abs. 1 Nr. 1das gesamte inländische PFGHerkunft 01§ 6 Abs. 1 Nr. 2das gesamte ausländische PFGHerkunft 99§ 6 Abs. 1 Nr. 3das ausländische PFG pro StaatHerkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63
+Für die Befüllung der Kopfzeilenfelder sind die nachfolgend aufgeführten Kennzeichnungen zu verwenden.
 
-2.2 Formular F.804.01 FundstelleVerpflichtungWährungAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.804.01für die Verpflichtungen in EuroWährung 73Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.804.01für die Verpflichtungen in einer Währung eines Mitgliedstaates, dessen Währung nicht Euro ist, oder eines anderen VertragsstaatesWährung 21, Währung 23 bis Währung 25, Währung 45, Währung 51, Währung 53, Währung 54, Währung 61, Währung 62Anmerkung 1 Satz 1 Buchstabe c) zum Formular F.804.01für die Verpflichtungen in Schweizer Franken und in US-DollarWährung 49, Währung 81
+2.1 Formular F.810.01
 
-2.3 Formular F.842.01 FundstelleStaatenHerkunft des PFGAnmerkung 1 Satz 1 Buchstabe a) zum Formular F.842.01das gesamte ausländische PFGHerkunft 72Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.842.01das ausländische PFG pro StaatHerkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63
+| Fundstelle | Staaten | Herkunft des PFG |
+| --- | --- | --- |
+| § 5 Nr. 2 | das gesamte PFG | Herkunft 00 |
+| § 6 Abs. 1 Nr. 1 | das gesamte inländische PFG | Herkunft 01 |
+| § 6 Abs. 1 Nr. 2 | das gesamte ausländische PFG | Herkunft 99 |
+| § 6 Abs. 1 Nr. 3 | das ausländische PFG pro Staat | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
 
-2.4 Formular F.850.01 FundstelleBeziehungRückversicherungsbeziehungAnmerkung 5 zum Formular F.850.01jede zu berichtende RückversicherungsbeziehungRückversicherungsbeziehung 001 bis Rückversicherungsbeziehung 099
+2.2 Formular F.804.01
 
-### Anlage 3 — (zu § 20)
+| Fundstelle | Verpflichtung | Währung |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.804.01 | für die Verpflichtungen in Euro | Währung 73 |
+| Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.804.01 | für die Verpflichtungen in einer Währung eines Mitgliedstaates, dessen Währung nicht Euro ist, oder eines anderen Vertragsstaates | Währung 21, Währung 23 bis Währung 25, Währung 45, Währung 51, Währung 53, Währung 54, Währung 61, Währung 62 |
+| Anmerkung 1 Satz 1 Buchstabe c) zum Formular F.804.01 | für die Verpflichtungen in Schweizer Franken und in US-Dollar | Währung 49, Währung 81 |
+
+2.3 Formular F.842.01
+
+| Fundstelle | Staaten | Herkunft des PFG |
+| --- | --- | --- |
+| Anmerkung 1 Satz 1 Buchstabe a) zum Formular F.842.01 | das gesamte ausländische PFG | Herkunft 72 |
+| Anmerkung 1 Satz 1 Buchstabe b) zum Formular F.842.01 | das ausländische PFG pro Staat | Herkunft 21 bis Herkunft 25, Herkunft 31 bis Herkunft 34, Herkunft 41, Herkunft 42, Herkunft 44 bis Herkunft 48, Herkunft 51 bis Herkunft 63 |
+
+2.4 Formular F.850.01
+
+| Fundstelle | Beziehung | Rückversicherungsbeziehung |
+| --- | --- | --- |
+| Anmerkung 5 zum Formular F.850.01 | jede zu berichtende Rückversicherungsbeziehung | Rückversicherungsbeziehung 001 bis Rückversicherungsbeziehung 099 |
+
+### Anlage 3 — (zu § 20) Kongruenzregeln
+
+(Fundstelle: BGBl. I 2016, 868, bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Ist die Deckung eines Pensionsplans in einer bestimmten Währung ausgedrückt, so gelten die Verpflichtungen als in dieser Währung bestehend.
 
@@ -914,10 +1291,20 @@ In den unternehmensinternen Risikoberichten im Sinne des § 26 Absatz 1 Satz 1 u
 
 5. Wird der Eintritt eines Versorgungsfalls in einer dem Pensionsfonds vorher bekannten Währung festgestellt, kann die Verpflichtung als in dieser anderen Währung bestehend angesehen werden, auch wenn sie nicht die sich aus der Anwendung der vorstehenden Regeln ergebende Währung ist.
 
-6. Das Sicherungsvermögen braucht nicht in Vermögenswerten angelegt zu werden, die auf die gleiche Währung lauten, in der die Verpflichtungen bestehen, wenn a)es sich nicht um eine Währung eines Mitgliedstaates der Europäische Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum handelt und sich die betreffende Währung nicht zur Anlage eignet, insbesondere weil sie Transferbeschränkungen unterliegt,b)das anzulegende Sicherungsvermögen nicht mehr als 30 Prozent der Verpflichtungen in einer bestimmten Währung betrifft oderc)bei Anwendung der nach den Nummern 1 bis 5 geltenden Regeln in einer bestimmten Währung Vermögenswerte angelegt werden müssten, die nicht mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen. es sich nicht um eine Währung eines Mitgliedstaates der Europäische Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum handelt und sich die betreffende Währung nicht zur Anlage eignet, insbesondere weil sie Transferbeschränkungen unterliegt, das anzulegende Sicherungsvermögen nicht mehr als 30 Prozent der Verpflichtungen in einer bestimmten Währung betrifft oder bei Anwendung der nach den Nummern 1 bis 5 geltenden Regeln in einer bestimmten Währung Vermögenswerte angelegt werden müssten, die nicht mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen.
+6. Das Sicherungsvermögen braucht nicht in Vermögenswerten angelegt zu werden, die auf die gleiche Währung lauten, in der die Verpflichtungen bestehen, wenn
+
+a) es sich nicht um eine Währung eines Mitgliedstaates der Europäische Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum handelt und sich die betreffende Währung nicht zur Anlage eignet, insbesondere weil sie Transferbeschränkungen unterliegt,
+
+b) das anzulegende Sicherungsvermögen nicht mehr als 30 Prozent der Verpflichtungen in einer bestimmten Währung betrifft oder
+
+c) bei Anwendung der nach den Nummern 1 bis 5 geltenden Regeln in einer bestimmten Währung Vermögenswerte angelegt werden müssten, die nicht mehr als 7 Prozent der in anderen Währungen vorhandenen Vermögenswerte des Unternehmens ausmachen.
 
 7. Soweit nach den vorstehenden Regeln das Sicherungsvermögen in Vermögenswerten anzulegen ist, die auf die Währung eines Mitgliedstaates der Europäische Union, dessen Währung nicht der Euro ist, oder auf die Währung eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum lauten, kann die Anlage bis zu 50 Prozent in auf Euro lautenden Vermögenswerten erfolgen, soweit dies nach vernünftiger kaufmännischer Beurteilung gerechtfertigt ist.
 
-### Anlage 4 — (zu § 28 Absatz 3)
+### Anlage 4 — (zu § 28 Absatz 3) Nachweis der Eigenmittel und Berechnung der Solvabilitätskapitalanforderung für Pensionsfonds
 
-### Anlage 5 — (zu § 12 Absatz 4)
+(Fundstelle: BGBl. 2024 I Nr. 414, S. 208 - 211)
+
+### Anlage 5 — (zu § 12 Absatz 4) Formulare
+
+(Fundstelle: BGBl. 2024 I Nr. 414, S. 212 - 242)

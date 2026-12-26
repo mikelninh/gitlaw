@@ -1,6 +1,4 @@
-# Gesetz zu dem Vertrag vom 30. März 1967 zwischen der Bundesrepublik
-Deutschland und dem Königreich Dänemark über Zollerleichterungen im kleinen
-Grenzverkehr
+# Gesetz zu dem Vertrag vom 30. März 1967 zwischen der Bundesrepublik Deutschland und dem Königreich Dänemark über Zollerleichterungen im kleinen Grenzverkehr
 
 **Abkürzung:** GrAbfertDNKVtrG
 **Ausfertigungsdatum:** 1969-04-30
@@ -20,6 +18,8 @@ Der Bundesminister der Finanzen wird ermächtigt, Änderungen der Anlage des Ver
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer der in Artikel 6 Abs. 1 des Vertrages bezeichneten Beschränkungen zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zehntausend Deutsche Mark geahndet werden.
+
+(3) Für das Bußgeldverfahren gelten die §§ 446, 447 und 449 der Reichsabgabenordnung entsprechend.
 
 > Art. 3 Abs. 3 Kursivdruck: Vgl. jetzt §§ 409, 410 u. 412 AO 1977 610-1-3
 

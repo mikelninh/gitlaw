@@ -22,8 +22,7 @@ Den Beamtinnen und Beamten mit Dienstbezügen, die bei der Deutschen Post AG bes
 
 (3) Das Leistungsentgelt wird mit den Dienstbezügen für den Monat Mai des auf den Beurteilungszeitraum folgenden Jahres gezahlt. Beurteilungszeitraum ist grundsätzlich das Kalenderjahr. Das Leistungsentgelt wird nicht auf die Besoldung angerechnet.
 
-### § 3 — Ermittlung des Niederlassungsbudgets für die Beamtinnen und Beamten
-des einfachen und des mittleren Dienstes
+### § 3 — Ermittlung des Niederlassungsbudgets für die Beamtinnen und Beamten des einfachen und des mittleren Dienstes
 
 (1) Jedem Betrieb im Sinne des Zuordnungstarifvertrages (Organisationseinheit) wird für jede Besoldungsgruppe ein Budget zugewiesen.
 
@@ -32,6 +31,16 @@ des einfachen und des mittleren Dienstes
 (3) Die Leiterin oder der Leiter der Organisationseinheit unterrichtet unmittelbar nach Zuweisung der Budgets schriftlich den Betriebsrat der Organisationseinheit über die dem jeweiligen Budget zugrunde liegenden Daten (Zahl der im Jahresdurchschnitt beschäftigten Beamtinnen und Beamten, Verhältnis der Besoldungsgruppen zueinander) und die Höhe der zugewiesenen Budgets je Besoldungsgruppe.
 
 ### § 4 — Ermittlung des Zahlbetrages für die Beamtinnen und Beamten des einfachen und des mittleren Dienstes
+
+(1) Zur Ermittlung der auf die einzelnen Beamtinnen und Beamten entfallenden Zahlbeträge wird zunächst, für jede Besoldungsgruppe einer Organisationseinheit gesondert, die Zahl der Beamtinnen und Beamten je Gesamtbeurteilungsstufe mit folgenden Faktoren multipliziert:
+
+| Gesamtbeurteilungsstufe | Faktor |
+| --- | --- |
+| erfüllt nicht die Anforderungen | 0 |
+| erfüllt teilweise die Anforderungen | 0 |
+| voll und ganz zufriedenstellend | 1 |
+| übertrifft die Anforderungen | 2 |
+| übertrifft deutlich die Anforderungen | 3 |
 
 Bei Teilzeitbeschäftigung verringert sich der Faktor prozentual entsprechend dem Umfang der bewilligten Teilzeitbeschäftigung.
 
@@ -53,10 +62,19 @@ Bei Teilzeitbeschäftigung verringert sich der Faktor prozentual entsprechend de
 
 (1) Für Beamtinnen und Beamte wird die Höhe des Leistungsentgelts auf der Grundlage eines Richtbetrages ermittelt, der 60 Prozent des monatlichen Endgrundgehaltes der jeweiligen Besoldungsgruppe beträgt. In der Bundesbesoldungsordnung B tritt an die Stelle des monatlichen Endgrundgehaltes das monatliche Grundgehalt.
 
+(2) Das Leistungsentgelt berechnet sich wie folgt:
+
+| Gesamtbeurteilungsstufe | Leistungsentgelt in Prozent des Richtbetrages |
+| --- | --- |
+| erfüllt nicht die Anforderungen | 0 % |
+| erfüllt annähernd die Anforderungen | 75 % |
+| voll und ganz zufriedenstellend | 100 % |
+| übertrifft die Anforderungen | 125 % |
+| übertrifft deutlich die Anforderungen | 200 % |
+
 (3) § 4 Abs. 3 und 4 gilt entsprechend.
 
-### § 7 — Gesamtbeurteilung der Beamtinnen und Beamten
-des gehobenen und des höheren Dienstes
+### § 7 — Gesamtbeurteilung der Beamtinnen und Beamten des gehobenen und des höheren Dienstes
 
 (1) Die Gesamtbeurteilung ergibt sich zu gleichen Teilen aus der Leistungsbeurteilung (§ 8) und der Zielbewertung (§ 9), soweit diese Verordnung nichts anderes bestimmt. Die Gesamtbeurteilung wird einer Gesamtbeurteilungsstufe (§ 6 Abs. 2) zugeordnet.
 
@@ -68,15 +86,13 @@ des gehobenen und des höheren Dienstes
 
 (2) Wer die Dienstvorgesetztenbefugnisse gegenüber der Beamtin oder dem Beamten wahrnimmt, eröffnet ihr oder ihm die Leistungsbeurteilung spätestens am 31. März des auf den Beurteilungszeitraum folgenden Jahres im Rahmen eines Gesprächs. Dies kann auch durch eine Beauftragte oder einen Beauftragten geschehen.
 
-### § 9 — Zielbewertung der Beamtinnen und Beamten
-des gehobenen und des höheren Dienstes
+### § 9 — Zielbewertung der Beamtinnen und Beamten des gehobenen und des höheren Dienstes
 
 (1) Die Zielbewertung ermittelt sich aus dem Verhältnis der Zielvereinbarung (§ 10) zur Zielerreichung und erfolgt nach festgelegten Zielerreichungsstufen. § 8 gilt entsprechend.
 
 (2) Ist am Ende des Beurteilungszeitraums eine Zielbewertung nicht möglich, ist dies schriftlich festzuhalten. Die Höhe des Leistungsentgelts richtet sich in diesem Fall ausschließlich nach der Leistungsbeurteilung.
 
-### § 10 — Zielvereinbarung für die Beamtinnen und Beamten
-des gehobenen und des höheren Dienstes
+### § 10 — Zielvereinbarung für die Beamtinnen und Beamten des gehobenen und des höheren Dienstes
 
 (1) Wer Dienstvorgesetztenbefugnisse gegenüber der Beamtin oder dem Beamten wahrnimmt, schließt mit ihr oder ihm im ersten Quartal des Beurteilungszeitraums schriftlich eine Zielvereinbarung. Dies kann auch durch eine Beauftragte oder einen Beauftragten geschehen. Die Zielvereinbarung nennt bis zu drei Ziele für den Beurteilungszeitraum. Dies können quantitative oder qualitative individuelle Ziele oder Gruppenziele sein. Die Ziele müssen nachvollziehbar, klar zuzuordnen, unmittelbar auf die Tätigkeit bezogen und von der Beamtin oder dem Beamten direkt beeinflussbar sein. Tritt ein Ereignis ein, das Einfluss auf die Zielerreichung hat und das nicht von der Beamtin oder dem Beamten zu vertreten ist, sind die Ziele und deren Gewichtung nach den Regeln dieser Verordnung einvernehmlich anzupassen.
 

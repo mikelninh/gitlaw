@@ -36,6 +36,8 @@ Im Sinne dieses Gesetzes sind
 
 2. einem hierfür nach § 3 zugelassenen Klassifizierungsunternehmen durch nach § 4 zugelassene und von ihm beschäftigte Klassifizierer
 
+vorgenommen werden.
+
 (2) Die von einem auszubildenden Klassifizierer durchgeführte und gleichzeitig von einem zugelassenen Klassifizierer beaufsichtigte Klassifizierung gilt als Klassifizierung durch einen zugelassenen Klassifizierer, wenn der zugelassene Klassifizierer ausschließlich diese eine Klassifizierung beaufsichtigt, um jederzeit einschreiten und damit eine ordnungsgemäße Klassifizierung sicherstellen zu können.
 
 ### § 3 — Zulassung von Klassifizierungsunternehmen
@@ -44,7 +46,13 @@ Im Sinne dieses Gesetzes sind
 
 1. die Voraussetzungen der Norm DIN EN ISO/IEC 17020:2012-07 Typ A erfüllt,
 
-2. die Gewähr für die notwendige a)Unabhängigkeit von den Beteiligten der gesamten Vermarktungskette für Fleisch,b)Zuverlässigkeit undc)Sachkunde bietet, Unabhängigkeit von den Beteiligten der gesamten Vermarktungskette für Fleisch, Zuverlässigkeit und Sachkunde bietet,
+2. die Gewähr für die notwendige
+
+a) Unabhängigkeit von den Beteiligten der gesamten Vermarktungskette für Fleisch,
+
+b) Zuverlässigkeit und
+
+c) Sachkunde bietet,
 
 3. eine Niederlassung oder zustellungsfähige Anschrift im Inland hat und
 
@@ -60,6 +68,8 @@ Im Sinne dieses Gesetzes sind
 
 3. eingestellt hat.
 
+Das Erlöschen der Zulassung wird durch Bescheid der zuständigen Behörde festgestellt.
+
 (4) Das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Anforderungen an die Zulassung nach Absatz 1 einschließlich des Verfahrens festzulegen. In der Rechtsverordnung nach Satz 1 kann insbesondere vorgeschrieben werden, dass die Zulassung inhaltlich beschränkt, mit Auflagen, auch nachträglich, verbunden oder nur für das Gebiet eines oder mehrerer Länder erteilt werden kann, soweit dies zur ordnungsgemäßen Durchführung der Klassifizierung erforderlich ist.
 
 ### § 4 — Befähigung und Zulassung von Klassifizierern
@@ -71,6 +81,8 @@ Im Sinne dieses Gesetzes sind
 2. für einen Zeitraum von mindestens drei Monaten in einem Klassifizierungsunternehmen tätig gewesen und dort während dieses Zeitraums für die Tätigkeit als Klassifizierer in der Praxis ausgebildet worden ist und
 
 3. über die für die Tätigkeit erforderliche Zuverlässigkeit sowie Unabhängigkeit von den Beteiligten der gesamten Vermarktungskette für Fleisch verfügt.
+
+Die Zulassung erfolgt durch Aushändigung einer Zulassungsurkunde und einen mit einem Lichtbild versehenen Klassifiziererausweis. Für die Ausübung seiner Tätigkeit erhält der Klassifizierer einen auf seine Person bezogenen Stempel. Der Klassifizierer hat den Klassifiziererausweis und den personenbezogenen Stempel während der Ausübung seiner Tätigkeit stets bei sich zu führen.
 
 (2) Die Sachkunde ist in einer staatlichen Prüfung (Sachkundeprüfung) nachzuweisen. Die Sachkundeprüfung besteht aus einem praktischen und einem theoretischen Teil; sie umfasst
 
@@ -94,6 +106,8 @@ Im Sinne dieses Gesetzes sind
 
 4. den Fortbildungskurs einschließlich der Prüfung nach Absatz 4 und der Folgen bei Nichtbestehen der Fortbildungsprüfung
 
+einschließlich des jeweiligen Verfahrens zu regeln. In der Verordnung nach Satz 1 kann insbesondere bestimmt werden, dass Zulassung und Sachkundeprüfung für die Klassifizierung von Schweineschlachtkörpern jeweils nur für bestimmte Geräte oder Gerätetypen erfolgen.
+
 (6) Eine Person, die über eine in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den europäischen Wirtschaftsraum erworbene abgeschlossene Ausbildung oder eine dort erfolgte Zulassung als Klassifizierer verfügt, ist ohne erneute Teilnahme an einem Ausbildungskurs und ohne Sachkundeprüfung zuzulassen, wenn die Gleichwertigkeit der Sachkunde gegeben ist. Liegt eine gleichwertige Sachkunde nicht vor oder ist sie nur mit unangemessenem zeitlichen oder sachlichen Aufwand feststellbar, ist ein gleichwertiger Kenntnisstand nachzuweisen. Der Nachweis nach Satz 2 wird durch das Ablegen einer Prüfung erbracht, die sich auf den Inhalt der Sachkundeprüfung nach Absatz 2 erstreckt. Die näheren Einzelheiten für die Prüfung nach Satz 3 einschließlich des Verfahrens können in der Rechtsverordnung nach Absatz 5 geregelt werden.
 
 (7) Die Absätze 1 bis 4 und 6 gelten für qualifiziertes Personal im Sinne von Artikel 9 Buchstabe b der Delegierten Verordnung (EU) 2017/1182 der Kommission vom 20. April 2017 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates in Bezug auf die Handelsklassenschemata der Union für Schlachtkörper von Rindern, Schweinen und Schafen und zur Meldung der Marktpreise für bestimmte Kategorien von Schlachtkörpern und lebenden Tieren (ABl. L 171 vom 4.7.2017, S. 74) entsprechend.
@@ -106,6 +120,8 @@ Im Sinne dieses Gesetzes sind
 
 2. seit Aufnahme der Tätigkeit mehr als zwei Jahre nicht mehr ausgeübt
 
+hat. Das Erlöschen der Zulassung wird durch Bescheid der zuständigen Behörde festgestellt.
+
 (2) Ein Klassifizierer ist nach Beendigung seiner Tätigkeit sowie nach Widerruf, Rücknahme oder Erlöschen seiner Zulassung verpflichtet, der zuständigen Behörde die Zulassungsurkunde, den Klassifiziererausweis und den personenbezogenen Stempel zurückzugeben.
 
 ### § 6 — Widerruf und Rücknahme der Zulassung von Klassifizierungsunternehmen und Klassifizierern
@@ -114,7 +130,11 @@ Im Sinne dieses Gesetzes sind
 
 1. die notwendige Zuverlässigkeit, Unabhängigkeit oder Sachkunde nicht mehr gegeben ist oder
 
-2. das Klassifizierungsunternehmen a)die Klassifizierungstätigkeit eines oder mehrerer Klassifizierer in unzulässiger Weise beeinflusst hat oderb)einen oder mehrere Klassifizierer zur Verfälschung des Klassifizierungsergebnisses veranlasst hat. die Klassifizierungstätigkeit eines oder mehrerer Klassifizierer in unzulässiger Weise beeinflusst hat oder einen oder mehrere Klassifizierer zur Verfälschung des Klassifizierungsergebnisses veranlasst hat.
+2. das Klassifizierungsunternehmen
+
+a) die Klassifizierungstätigkeit eines oder mehrerer Klassifizierer in unzulässiger Weise beeinflusst hat oder
+
+b) einen oder mehrere Klassifizierer zur Verfälschung des Klassifizierungsergebnisses veranlasst hat.
 
 (2) Die Zulassung eines Klassifizierungsunternehmens kann widerrufen werden, wenn das Klassifizierungsunternehmen
 
@@ -144,6 +164,8 @@ Im Sinne dieses Gesetzes sind
 
 4. den Widerruf und die Rücknahme der Zulassung eines Klassifizierungsunternehmens nach § 6 Abs. 1 und 3
 
+ist die Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt).
+
 (3) Zuständig für die Zulassung der Klassifizierer nach § 4 Abs. 1 und die Durchführung der Prüfungen nach § 4 Abs. 2, 4 und 6 Satz 3 ist die zuständige Behörde des Landes, in dem der Antragsteller oder Klassifizierer seine Hauptwohnung oder, soweit er über keine Wohnung im Inland verfügt, seine zustellungsfähige Anschrift hat. Ändert sich während des Verfahrens die Wohnung oder die zustellungsfähige Anschrift, so kann die bisher zuständige Behörde das Verfahren fortsetzen, wenn die nunmehr zuständige Behörde zustimmt.
 
 (4) Stellt die nach Absatz 2 oder Absatz 3 zuständige Behörde Tatsachen fest, die für das Vorliegen der Voraussetzungen der Zulassung eines Klassifizierungsunternehmens oder eines Klassifizierers von Bedeutung sein können und ist sie nicht selbst die für die Entscheidung zuständige Behörde, so teilt sie diese Tatsachen der für die Entscheidung zuständigen Behörde unverzüglich mit.
@@ -158,6 +180,8 @@ Im Sinne dieses Gesetzes sind
 
 2. im Falle eines Antrags auf Eröffnung eines Insolvenzverfahrens unverzüglich nach dem Antrag auf Eröffnung des Insolvenzverfahrens
 
+den in Absatz 1 Satz 1 genannten Behörden mit.
+
 (3) Beendet ein Klassifizierer seine Tätigkeit, so teilt er dies zum Zweck der Durchführung dieses Gesetzes der für seine Zulassung zuständigen Behörde unverzüglich mit. Die Tätigkeit als Klassifizierer gilt als beendet, wenn er die Tätigkeit für einen Zeitraum von mehr als zwei Jahren nicht mehr ausgeübt hat.
 
 (4) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Anforderungen an die Mitteilungspflichten nach den Absätzen 1 bis 3 und das Verfahren zu regeln.
@@ -170,15 +194,25 @@ Im Sinne dieses Gesetzes sind
 
 2. die festgestellten Preise als amtliche Preisfeststellungen veröffentlicht
 
+werden.
+
 (2) Das Bundesministerium wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über
 
 1. die Preis- und Gewichtsfeststellung für Schlachtkörper und
 
 2. die Kennzeichnung von Schlachtkörpern mit einer Schlachtnummer zur Sicherung der Nämlichkeit
 
+zu erlassen.
+
 (3) In der Rechtsverordnung nach Absatz 2 Nr. 1 können die näheren Voraussetzungen über das Verfahren der Preismeldung sowie ihren Inhalt und ihre Bekanntgabe festgelegt werden, insbesondere
 
-1. dass Inhaber von Schlacht- oder Zerlegebetrieben der zuständigen Behörde Meldungen zu erstatten haben über a)die angelieferten und abgegebenen Mengen und die hierfür gezahlten Preise unter Angabe der Art und Kategorie,b)das Ergebnis der Klassifizierungen und das Gewicht der einzelnen Schlachtkörper sowiec)andere Beurteilungsmerkmale, soweit der Kaufpreis unter Berücksichtigung dieser Merkmale berechnet wird, die angelieferten und abgegebenen Mengen und die hierfür gezahlten Preise unter Angabe der Art und Kategorie, das Ergebnis der Klassifizierungen und das Gewicht der einzelnen Schlachtkörper sowie andere Beurteilungsmerkmale, soweit der Kaufpreis unter Berücksichtigung dieser Merkmale berechnet wird,
+1. dass Inhaber von Schlacht- oder Zerlegebetrieben der zuständigen Behörde Meldungen zu erstatten haben über
+
+a) die angelieferten und abgegebenen Mengen und die hierfür gezahlten Preise unter Angabe der Art und Kategorie,
+
+b) das Ergebnis der Klassifizierungen und das Gewicht der einzelnen Schlachtkörper sowie
+
+c) andere Beurteilungsmerkmale, soweit der Kaufpreis unter Berücksichtigung dieser Merkmale berechnet wird,
 
 2. dass Inhaber von Schlacht- oder Zerlegebetrieben, deren Meldungen unter Berücksichtigung der von ihnen umgesetzten Mengen für die Preisbildung keine Bedeutung haben, von der Meldepflicht ausgenommen sind oder von ihr befreit werden können,
 
@@ -186,7 +220,13 @@ Im Sinne dieses Gesetzes sind
 
 4. dass das Schlachtgewicht nur von den in § 2 genannten Einrichtungen festgestellt werden darf sowie
 
-5. Vorgaben zur a)Errechnung der zu meldenden und der zu veröffentlichenden Preise und zu den Meldungen, insbesondere zu Form, Inhalt und Zeitpunkt sowie den Zeitraum, für den die Meldungen zu erstatten sind,b)Ermittlung des Schlachtgewichts und der Schnittführung,c)Dauer der Aufbewahrung der Preismelde- und der Wiegeunterlagen sowie zum Inhalt der von den nach Landesrecht zuständigen Behörden an das Bundesministerium oder die von ihm bestimmte Stelle weiterzuleitenden Aufstellungen. Errechnung der zu meldenden und der zu veröffentlichenden Preise und zu den Meldungen, insbesondere zu Form, Inhalt und Zeitpunkt sowie den Zeitraum, für den die Meldungen zu erstatten sind, Ermittlung des Schlachtgewichts und der Schnittführung, Dauer der Aufbewahrung der Preismelde- und der Wiegeunterlagen sowie zum Inhalt der von den nach Landesrecht zuständigen Behörden an das Bundesministerium oder die von ihm bestimmte Stelle weiterzuleitenden Aufstellungen.
+5. Vorgaben zur
+
+a) Errechnung der zu meldenden und der zu veröffentlichenden Preise und zu den Meldungen, insbesondere zu Form, Inhalt und Zeitpunkt sowie den Zeitraum, für den die Meldungen zu erstatten sind,
+
+b) Ermittlung des Schlachtgewichts und der Schnittführung,
+
+c) Dauer der Aufbewahrung der Preismelde- und der Wiegeunterlagen sowie zum Inhalt der von den nach Landesrecht zuständigen Behörden an das Bundesministerium oder die von ihm bestimmte Stelle weiterzuleitenden Aufstellungen.
 
 ### § 10 — Auskunftspflichten
 

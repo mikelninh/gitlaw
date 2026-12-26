@@ -2,7 +2,7 @@
 
 **Abkürzung:** GntDSVVDV 2024
 **Ausfertigungsdatum:** 2024-10-17
-**Stand:** Ersetzt V 2030-8-5-4 v. 20.11.2014 I 1752 (GntDSVVDV)
+**Hinweis:** Ersetzt V 2030-8-5-4 v. 20.11.2014 I 1752 (GntDSVVDV)
 
 ---
 
@@ -63,6 +63,8 @@ Die Zeiten des Erholungsurlaubs bestimmt
 (2) Zum Auswahlverfahren wird zugelassen, wer nach den eingereichten Unterlagen die in der Ausschreibung genannten Voraussetzungen erfüllt. Übersteigt die Zahl der geeigneten Bewerberinnen und Bewerber das Dreifache der Zahl der Studienplätze, kann die Zahl der Teilnehmerinnen und Teilnehmer am Auswahlverfahren beschränkt werden. Es sind jedoch mindestens dreimal so viele Bewerberinnen und Bewerber zum Auswahlverfahren zuzulassen, wie Studienplätze zur Verfügung stehen. In diesem Fall wird zum Auswahlverfahren zugelassen, wer nach den eingereichten Unterlagen am besten geeignet ist.
 
 (3) Wird die Zahl der Teilnehmerinnen und Teilnehmer am Auswahlverfahren nach § 10a Absatz 3 der Bundeslaufbahnverordnung beschränkt, so werden schwerbehinderte Bewerberinnen und Bewerber und diesen gleichgestellte Bewerberinnen und Bewerber mit Behinderungen zusätzlich und ohne Beschränkung zum Auswahlverfahren zugelassen, wenn sie die in der Ausschreibung genannten Voraussetzungen erfüllen.
+
+(4) Wer zum Auswahlverfahren nicht zugelassen wird oder daran erfolglos teilgenommen hat, erhält eine schriftliche oder elektronische Mitteilung über die Ablehnung. Eingereichte Bewerbungsunterlagen werden entsprechend der Datenschutz-Grundverordnung spätestens ein Jahr nach der Ablehnung vernichtet oder im Falle elektronischer Bewerbungsunterlagen gelöscht.
 
 > § 7 Abs. 4 Satz 2 Kursivdruck: Wegen offensichtlicher Unrichtigkeit wird das Wort "Datenschutzgrundverordnung" durch das Wort "Datenschutz-Grundverordnung" ersetzt
 
@@ -140,6 +142,20 @@ Die Zeiten des Erholungsurlaubs bestimmt
 
 (1) Das Studium dauert in der Regel drei Jahre. Es umfasst 21 Monate Fachstudien am Fachbereich Sozialversicherung sowie 15 Monate praxisintegrierte Studienphasen bei der Einstellungsbehörde.
 
+(2) Das Studium gliedert sich in neun Trimester:
+
+| Trimester | Fachstudium/praxisintegrierte Studienphasen |
+| --- | --- |
+| 1 | 4 Monate Fachstudium |
+| 2 | 4 Monate Fachstudium |
+| 3 | 4 Monate praxisintegrierte Studienphasen |
+| 4 | 4 Monate Fachstudium |
+| 5 | 4 Monate praxisintegrierte Studienphasen |
+| 6 | 4 Monate Fachstudium |
+| 7 | 4 Monate praxisintegrierte Studienphasen |
+| 8 | 3 Monate Fachstudium und 1 Monat Bachelorarbeit |
+| 9 | 1 Monat Bachelorarbeit und 3 Monate praxisintegrierte Studienphasen |
+
 ### § 13 — Studieninhalte
 
 Das Fachstudium umfasst mindestens folgende Inhalte:
@@ -177,6 +193,8 @@ Das Fachstudium umfasst mindestens folgende Inhalte:
 3. in der Privatwirtschaft mit Bezug zur Sozialversicherung oder
 
 4. in der öffentlichen Verwaltung mit Bezug zur Sozialversicherung im In- und Ausland.
+
+Die Zuweisung erfolgt durch die Einstellungsbehörde.
 
 (3) Die praxisintegrierten Studienphasen werden von der Einstellungsbehörde in Abstimmung mit der Hochschule organisiert und durchgeführt.
 
@@ -276,6 +294,8 @@ Die Bachelorprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 2. mindestens eine Prüferin oder ein Prüfer dem höheren Dienst angehören soll.
 
+In begründeten Fällen kann das Prüfungsamt zwei Angehörige des gehobenen Dienstes zu Prüferinnen oder Prüfern bestellen. Prüferin oder Prüfer können auch Tarifbeschäftigte sein, die über die Voraussetzungen nach Absatz 1 Satz 3 verfügen.
+
 (4) Werden für schriftliche Prüfungen zwei Prüferinnen oder Prüfer bestellt, legt das Prüfungsamt fest, wer Erstprüferin oder Erstprüfer und wer Zweitprüferin oder Zweitprüfer ist. Die Prüferinnen oder Prüfer bewerten die Prüfung, die Teilprüfung oder einen Prüfungsteil unabhängig voneinander. Die Zweitprüferin oder der Zweitprüfer darf Kenntnis von der Bewertung der Erstprüferin oder des Erstprüfers haben.
 
 ### § 23 — Prüfungsgrundsätze
@@ -323,6 +343,8 @@ Die Bachelorprüfung ist die Laufbahnprüfung. Sie besteht aus
 8. Kurzvortrag und
 
 9. mündliche Prüfung.
+
+Klausuren können ganz oder teilweise aus Multiple-Choice-Aufgaben (§ 28) bestehen oder bei entsprechenden Voraussetzungen in digitaler Form stattfinden.
 
 (5) Prüfungsleistungen in den praxisintegrierten Studienphasen sind darüber hinaus:
 
@@ -374,6 +396,28 @@ Die Bachelorprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 ### § 27 — Bewertung der Prüfungsleistungen
 
+(1) Die Prüfungsleistungen in den Pflichtmodulen werden mit Rangpunkten und einer sich daraus ergebenden Note bewertet. Die Rangpunkte und Noten werden dem prozentualen Anteil der erreichten Punktzahl an der erreichbaren Punktzahl wie folgt zugeordnet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Erläuterung |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Besteht eine Prüfung aus mehreren Teilprüfungen, ist jede Teilprüfung mit einer Rangpunktzahl zu bewerten. Die Rangpunktzahlen der einzelnen Teilprüfungen sind entsprechend den im Modulhandbuch ausgewiesenen Prozentsätzen zu gewichten, wobei nur zwei Dezimalstellen berechnet und anschließend auf volle Rangpunkte gerundet werden.
 
 (3) Wird eine Prüfungsleistung von zwei Prüfenden bewertet, ist bei abweichenden Bewertungen das arithmetische Mittel aus den vergebenen Rangpunkten zu bilden und kaufmännisch auf eine volle Rangpunktzahl zu runden. Weicht bei der Bewertung der Bachelorarbeit die Bewertung der Erstprüferin oder des Erstprüfers von der Bewertung der Zweitprüferin oder des Zweitprüfers um mehr als drei Rangpunkte ab, so gibt das Prüfungsamt die Bachelorarbeit den Prüfenden zur Einigung zurück. Beträgt die Abweichung nach dem Einigungsversuch weiterhin mehr als drei Rangpunkte, so bestimmt das Prüfungsamt eine Drittprüferin oder einen Drittprüfer, die oder der die Rangpunkte innerhalb der durch die Erst- und Zweitbewertung vorgegebenen Rangpunkte festsetzt.
@@ -400,11 +444,41 @@ Die Bachelorprüfung ist die Laufbahnprüfung. Sie besteht aus
 
 2. die Aufgabe im Übrigen richtig beantwortet worden ist.
 
+In allen anderen Fällen ist die Aufgabe falsch beantwortet.
+
 (5) Bei einer Klausur, die ausschließlich aus Multiple-Choice-Aufgaben besteht, werden fünf Rangpunkte vergeben, wenn die Mindestpunktzahl erreicht worden ist. Die oder der Studierende hat die Mindestpunktzahl erreicht, wenn
 
 1. sie oder er 60 Prozent der erreichbaren Punkte erreicht hat oder
 
 2. die von ihr oder ihm erreichte Punktzahl die durchschnittliche Leistung aller Klausurteilnehmerinnen und Klausurteilnehmer um nicht mehr als 22 Prozent unterschritten hat.
+
+(6) Überschreitet die erreichte Punktzahl die Mindestpunktzahl, werden die Rangpunkte wie folgt vergeben:
+
+|  | Überschreiten um … Prozent der Differenz zwischen erreichbarer Punktzahl und Mindestpunktzahl | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 87,50 | 15 |
+| 2 | 75,00 | 14 |
+| 3 | 66,67 | 13 |
+| 4 | 58,33 | 12 |
+| 5 | 50,00 | 11 |
+| 6 | 41,67 | 10 |
+| 7 | 33,33 | 9 |
+| 8 | 25,00 | 8 |
+| 9 | 16,67 | 7 |
+| 10 | 8,33 | 6 |
+| 11 | 0 | 5 |
+
+Unterschreitet die erreichte Punktzahl die Mindestpunktzahl, werden die Rangpunkte wie folgt vergeben:
+
+|  | Unterschreiten der Mindestpunktzahl um bis zu … Prozent | Rangpunkte |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | 16,67 | 4 |
+| 2 | 33,33 | 3 |
+| 3 | 50,00 | 2 |
+| 4 | 75,00 | 1 |
+| 5 | 100,00 | 0 |
 
 (7) Besteht eine Klausur sowohl aus Multiple-Choice-Aufgaben als auch aus anderen Aufgaben, werden die Leistungen der Multiple-Choice-Aufgaben entsprechend den Absätzen 2 bis 6 bewertet und die übrigen Leistungen nach § 26.
 
@@ -421,6 +495,8 @@ Die Bachelorprüfung ist die Laufbahnprüfung. Sie besteht aus
 1. bei der Bachelorthesis oder einer anderen Prüfungsleistung mit mindestens zweitägiger Bearbeitungszeit auf Antrag der oder des Studierenden über eine angemessene Verlängerung der Bearbeitungszeit und
 
 2. bei sonstigen Prüfungen oder Teilprüfungen, dass die Prüfung oder die Teilprüfung als nicht begonnen gilt und zum nächstmöglichen Prüfungstermin nachzuholen ist.
+
+Dauert die Verhinderung bei den Prüfungen nach Satz 1 Nummer 1 länger als die Hälfte der Bearbeitungszeit oder treten Studierende mit Genehmigung zurück, so gelten auch diese Prüfungen als nicht begonnen und sind nachzuholen. Das Prüfungsamt bestimmt, zu welchem Zeitpunkt die Prüfung oder die Bachelorarbeit nachgeholt werden. Für die Bachelorarbeit wird ein anderes Thema nach § 25 Absatz 3 bestimmt.
 
 (4) Wird eine Prüfung oder eine Teilprüfung ohne wichtigen Grund versäumt oder erfolgt der Rücktritt ohne wichtigen Grund, so gilt die Prüfung oder die Teilprüfung als nicht bestanden und wird mit der Note „ungenügend“, numerischer Notenwert 6,0, bewertet.
 
@@ -476,6 +552,8 @@ Fühlt sich eine Studierende oder ein Studierender während einer Prüfung durch
 
 4. das Ergebnis der Verteidigung der Bachelorarbeit mit 5 Prozent.
 
+Die Rangpunkte der Module in den Fachstudien und praxisintegrierten Studienphasen nach Satz 1 Nummer 1 und 2 werden untereinander im Verhältnis ihrer Leistungspunkte gewichtet.
+
 (3) Die Rangpunktzahl der Bachelorprüfung wird kaufmännisch auf volle Rangpunkte gerundet; § 27 Absatz 3 Satz 1 gilt entsprechend.
 
 ### § 34 — Abschlusszeugnis, Urkunde, Diploma Supplement
@@ -527,6 +605,8 @@ Fühlt sich eine Studierende oder ein Studierender während einer Prüfung durch
 1. ein Jahr für schriftliche Prüfungsleistungen ohne die Bewertungen und
 
 2. 40 Jahre für das Abschlusszeugnis und die Bachelorurkunde 40 Jahre.
+
+Die Prüfungsakten sind nach Ablauf der jeweiligen Frist zu vernichten oder, im Fall elektronischer Akten, zu löschen.
 
 (3) Nach Abschluss jeder Prüfung können die Studierenden Einsicht in ihre Prüfungsakten nehmen. Die Bachelorarbeit und das Gutachten können erst nach der Verteidigung der Bachelorarbeit eingesehen werden.
 

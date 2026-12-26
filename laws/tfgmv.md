@@ -1,5 +1,4 @@
-# Verordnung über das Meldewesen nach §§ 21 und 22 des
-Transfusionsgesetzes
+# Verordnung über das Meldewesen nach §§ 21 und 22 des Transfusionsgesetzes
 
 **Abkürzung:** TFGMV
 **Ausfertigungsdatum:** 2001-12-13
@@ -21,47 +20,49 @@ Zweck der Regelungen dieser Verordnung ist es, das Meldewesen nach dem Fünften 
 
 (2) Die Meldung nach § 21 Absatz 1 Satz 1 des Transfusionsgesetzes muss Folgendes umfassen:
 
-1.
+1. Name und Adresse der meldenden Spendeeinrichtung sowie der Organisation, der die meldende Stelle angehört, oder Name und Adresse des meldenden pharmazeutischen Unternehmers,
 
-2.
+2. Angabe des Jahres, für das gemeldet wird,
 
-3.
+3. Produkte,
 
-4.
+4. Maßeinheit der Produkte,
 
-5.
+5. Gesamtmenge der Gewinnung von Blut und Blutbestandteilen,
 
-6.
+6. Gesamtmenge und Maßeinheit der Herstellung, des Verlusts, des Verfalls und des Inverkehrbringens von Blutprodukten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie,
 
-7.
+7. Gesamtmenge von Import und Export von Blutprodukten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie, einschließlich Herkunfts- und Ausfuhrland.
 
 (3) Die Meldung nach § 21 Absatz 1 Satz 2 des Transfusionsgesetzes muss Folgendes umfassen:
 
-1.
+1. Name und Adresse der meldenden Einrichtung der Krankenversorgung,
 
-2.
+2. Angabe des Jahres, für das gemeldet wird,
 
-3.
+3. Gesamtmenge und Maßeinheit von Verbrauch und Verfall von Blutprodukten mit Ausnahme von Plasmaderivaten,
 
-4.
+4. Gesamtmenge und Maßeinheit von Verbrauch und Verfall von Plasmaderivaten und Arzneimitteln zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie, wenn die Notwendigkeit der Meldung von der zuständigen Bundesoberbehörde im Bundesanzeiger bekannt gemacht wurde.
 
-(4) Die Angaben nach § 21 Absatz 1a Satz 1 und 2 Nummer 2 des Transfusionsgesetzes sind elektronisch an das Deutsche Hämophilieregister nach § 21a des Transfusionsgesetzes zu melden. Die Meldung muss Folgendes umfassen: Personenidentifizierende Daten nach § 21 Absatz 1a Satz 2 Nummer 1 des Transfusionsgesetzes sind elektronisch an die Vertrauensstelle nach § 21a Absatz 2 des Transfusionsgesetzes zu melden.
+(4) Die Angaben nach § 21 Absatz 1a Satz 1 und 2 Nummer 2 des Transfusionsgesetzes sind elektronisch an das Deutsche Hämophilieregister nach § 21a des Transfusionsgesetzes zu melden. Die Meldung muss Folgendes umfassen:
 
-1.
+1. Name und Adresse der hämophiliebehandelnden ärztlichen Person im Sinne von § 14 Absatz 2a des Transfusionsgesetzes,
 
-2.
+2. Angabe des Jahres oder des Zeitraums, für das oder den gemeldet wird,
 
-3.
+3. sofern der Patient seine Einwilligung zur Meldung gemäß § 21 Absatz 1a Satz 2 Nummer 2 des Transfusionsgesetzes erteilt hat, insbesondere
 
-a)
+a) den Geburtsmonat, das Geburtsjahr und das Geschlecht des Patienten sowie Angaben zum Wohnort des Patienten zum Zeitpunkt der Meldung, soweit hierdurch keine Identifizierung der Patienten ermöglicht wird,
 
-b)
+b) Behandlungsdaten, das heißt diagnostische Daten zur Art und Schwere der Gerinnungsstörung bei Hämophilie sowie therapeutische Daten zum Auftreten, zur Behandlung einschließlich der angewendeten Arzneimittel zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie sowie Daten zu Komplikationen wie zum Verlauf von Blutungen und damit verbundenen Gesundheitsstörungen,
 
-c)
+c) Angaben zur Krankenkasse für den Fall, dass die hämophiliebehandelnde ärztliche Person im Sinne von § 14 Absatz 2a des Transfusionsgesetzes dem Deutschen Hämophilieregister mitteilt, dass sie eine nicht personenbezogene Bestätigung der Übermittlung nach § 21 Absatz 1a Satz 1 und 2 des Transfusionsgesetzes zur Vorlage bei der Krankenkasse benötigt,
 
-d)
+d) den Tod des Patienten mit Sterbemonat und Jahr oder den Widerruf der Einwilligung durch den Patienten,
 
-4.
+4. die Anzahl der Patienten mit Gerinnungsstörungen bei Hämophilie, differenziert nach dem Schweregrad der Erkrankung und nach Altersgruppen, sowie die Gesamtmenge der bei diesen Patientengruppen angewendeten Arzneimittel zur spezifischen Therapie von Gerinnungsstörungen bei Hämophilie, sofern Patienten ihre Einwilligung zur Meldung der Daten nach Nummer 3 gemäß § 21 Absatz 1a Satz 2 des Transfusionsgesetzes nicht erteilt haben.
+
+Personenidentifizierende Daten nach § 21 Absatz 1a Satz 2 Nummer 1 des Transfusionsgesetzes sind elektronisch an die Vertrauensstelle nach § 21a Absatz 2 des Transfusionsgesetzes zu melden.
 
 > (+++ § 2 Abs. 4: Zur Anwendung ab 1.8.2019 vgl. § 4 +++)
 
@@ -71,35 +72,35 @@ d)
 
 (2) Das Formblatt nach Absatz 1 Satz 1 muss folgende Abfrageelemente enthalten:
 
-1.
+1. Name und Adresse des meldenden Trägers der Spendeeinrichtung sowie der Spendeeinrichtung, für die die Meldung erfolgt,
 
-2.
+2. Quartal und Jahr für die Meldung,
 
-3.
+3. Anzahl der durchgeführten Untersuchungen,
 
-4.
+4. Anzahl der Erstspendewilligen mit Testung auf Infektionsmarker, differenziert nach Infektionsmarkern, Geschlecht und Altersgruppe,
 
-5.
+5. Anzahl der Erstspender mit und ohne vorangegangene Testung auf Infektionsmarker, differenziert nach Infektionsmarkern, Geschlecht und Altersgruppe,
 
-6.
+6. Anzahl der Mehrfachspender, differenziert nach Infektionsmarkern, Geschlecht und Altersgruppe,
 
-7.
+7. Anzahl der bestätigt positiv getesteten spendewilligen und spendenden Personen, differenziert nach Infektionserreger, Geschlecht und Alter,
 
-8.
+8. Mehrfachinfektionen,
 
-9.
+9. Spendeintervalle bei den gemeldeten Mehrfachspendern,
 
-10.
+10. Gesamtzahl aller spendewilligen und spendenden Personen in der Spendeeinrichtung,
 
-11.
+11. Art der Spende,
 
-12.
+12. möglicher Infektionsweg,
 
-13.
+13. Anzahl der vertraulichen Spenderselbstausschlüsse,
 
-14.
+14. Vorspenden der spendenden Person,
 
-15.
+15. Wohnregion der spendenden Person.
 
 (3) Die Bestätigung eines positiven Testergebnisses im Sinne von Absatz 1 hat nach dem Stand der medizinischen Wissenschaft und Technik zu erfolgen. Die Spendeeinrichtung hat auf einem Formblatt, das von der für die Epidemiologie zuständigen Bundesoberbehörde herausgegeben und im Bundesanzeiger bekannt gemacht wird, mitzuteilen, welche Teste mit welchen Ergebnissen bei den als bestätigt positiv gemeldeten spendewilligen und spendenden Personen angewendet worden sind.
 

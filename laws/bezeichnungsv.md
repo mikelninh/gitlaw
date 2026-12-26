@@ -1,5 +1,4 @@
-# Verordnung zur Bezeichnung der landesrechtlichen Vorschriften nach § 59
-Abs. 3 Bundesausbildungsförderungsgesetz
+# Verordnung zur Bezeichnung der landesrechtlichen Vorschriften nach § 59 Abs. 3 Bundesausbildungsförderungsgesetz
 
 **Abkürzung:** BezeichnungsV
 **Ausfertigungsdatum:** 1971-11-18
@@ -37,7 +36,7 @@ Für das Land Baden-Württemberg werden folgende Vorschriften bezeichnet:
 
 ### § 3 — Bayern
 
-Für das Land Bayern werden folgende Vorschriften bezeichnet:
+Für das Land Bayern werden folgende Vorschriften bezeichnet: Im Vollzug der Artikel 2 Abs. 1, 8, 9 und 10 Abs. 4 des Bayerischen Begabtenförderungsgesetzes - BayBFG - in der Fassung der Bekanntmachung vom 21. Mai 1970 (Gesetz- und Verordnungsblatt S. 185), geändert durch Gesetz vom 27. Oktober 1970 (Gesetz- und Verordnungsblatt S. 495), in Verbindung mit der Verordnung zur Durchführung des Bayerischen Begabtenförderungsgesetzes vom 25. Juni 1970 (Gesetz- und Verordnungsblatt S. 266), geändert durch Verordnung vom 8. Dezember 1970 (Gesetz- und Verordnungsblatt S. 670), zur Förderung der Studierenden an
 
 1. den wissenschaftlichen Hochschulen die 10. Bekanntmachung über den Vollzug des BayBFG vom 25. Januar 1971 (Amtsbl. des Bayer. Staatsministeriums für Unterricht und Kultus S. 224),
 
@@ -61,7 +60,11 @@ Für das Land Berlin werden folgende Vorschriften bezeichnet:
 
 ### § 5 — Bremen
 
+Für das Land Bremen werden folgende Vorschriften bezeichnet: Richtlinien für die Förderung der Studenten der Pädagogischen Hochschule, der Hochschule für Technik, der Hochschule für Wirtschaft, der Hochschule für Gestaltung, der Hochschule für Sozialpädagogik und Sozialökonomie und der Hochschule für Nautik der Freien Hansestadt Bremen vom 1. März 1970 (Bremer Schulblatt 860/1), geändert durch die Richtlinien vom 1. März 1971 (Bremer Schulblatt 860/3).
+
 ### § 6 — Hamburg
+
+Für das Land Hamburg wird folgende Vorschrift bezeichnet: Richtlinien der Behörde für Wissenschaft und Kunst für die Förderung von Studenten an den Hamburger Hochschulen vom 23. Dezember 1970 (Amtlicher Anzeiger 1971 S. 1089).
 
 ### § 7 — Hessen
 
@@ -84,6 +87,10 @@ Für das Land Niedersachsen werden folgende Vorschriften bezeichnet:
 2. Richtlinien für die Förderung der Studenten an der Staatlichen Hochschule für Bildende Künste Braunschweig gemäß den Erlassen des Niedersächsischen Kultusministers vom 22. September 1965 (Niedersächsisches Ministerialblatt S. 1086), vom 7. März 1966 (Niedersächsisches Ministerialblatt S. 241), vom 14. April 1969 (Niedersächsisches Ministerialblatt S. 410), vom 5. August 1970 - II/1/3-8647/8-2/70 vom 5. Dezember 1970 - II/1/3-B III 24 Allg.-12/70 - und vom 30. Juni 1971 - B III-2014-24 Allg.-46/71 -,
 
 3. Richtlinien über die Vergabe von Stipendien an Studierende der Niedersächsischen Hochschule für Musik und Theater Hannover - Beschluß des Rates der Hauptstadt Hannover vom 8. März 1961 - in Verbindung mit dem Vertrag zwischen dem Lande Niedersachsen und der Hauptstadt Hannover über die Umgestaltung der Niedersächsischen Hochschule für Musik und Theater vom 27. September 1962
+
+2156/62 - K ------- -, 8108/6
+
+4. Richtlinien für die Förderung der Studierenden an den Akademien und Höheren Fachschulen in Niedersachsen gemäß Runderlaß des Niedersächsischen Kultusministers vom 18. Januar 1971 (Niedersächsisches Ministerialblatt S. 819).
 
 ### § 9 — Nordrhein-Westfalen
 
@@ -150,6 +157,8 @@ Soweit die in den §§ 2 bis 12 bezeichneten Rechts- und Verwaltungsvorschriften
 2. heimatlose Ausländer im Sinne des Gesetzes über die Rechtsstellung heimatloser Ausländer im Bundesgebiet vom 25. April 1951 (Bundesgesetzbl. I S. 269), zuletzt geändert durch das Gesetz vom 9. September 1965 (Bundesgesetzbl. I S. 1273),
 
 3. Ausländer, die ihren gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes haben und als Asylberechtigte anerkannt sind, nach § 28 des Ausländergesetzes vom 28. April 1965 (Bundesgesetzbl. I S. 353), zuletzt geändert durch das Gesetz vom 23. Juni 1970 (Bundesgesetzbl. I S. 805),
+
+sind, werden sie durch diese Verordnung nicht bezeichnet. Satz 1 gilt nicht, soweit die Vorschriften Leistungen für Studenten an wissenschaftlichen Hochschulen vorsehen.
 
 ### § 14 — Berlin-Klausel
 

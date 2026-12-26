@@ -12,6 +12,32 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### Inhaltsübersicht
 
+| Artikel 1 | Änderung des Beamtenrechtsrahmengesetzes |
+| --- | --- |
+| Artikel 2 | Änderung des Bundesbeamtengesetzes |
+| Artikel 3 | Änderung des Bundespolizeibeamtengesetzes |
+| Artikel 4 | Änderung des Soldatengesetzes |
+| Artikel 5 | Änderung des Bundesbesoldungsgesetzes |
+| Artikel 6 | Änderung des Beamtenversorgungsgesetzes |
+| Artikel 7 | Änderung des Soldatenversorgungsgesetzes |
+| Artikel 8 | Gesetz über die Gewährung eines Kindererziehungszuschlags (Kindererziehungszuschlagsgesetz - KEZG) |
+| Artikel 9 | Änderung des Deutschen Richtergesetzes |
+| Artikel 10 | Wegfall der Dynamisierung von Stellenzulagen |
+| Artikel 11 | Änderung des Gesetzes über die Gewährung einer jährlichen Sonderzuwendung |
+| Artikel 12 | Änderung des Gesetzes über vermögenswirksame Leistungen für Beamte, Richter, Berufssoldaten und Soldaten auf Zeit |
+| Artikel 13 | Änderung des Urlaubsgeldgesetzes |
+| Artikel 14 | Änderung des 2. Haushaltsstrukturgesetzes |
+| Artikel 15 | Änderung der Beamtenversorgungs-Übergangsverordnung |
+| Artikel 16 | Änderung der Soldatenversorgungs-Übergangsverordnung |
+| Artikel 17 | Änderung der Erziehungsurlaubsverordnung |
+| Artikel 18 | Regelungen für den mittleren Dienst bei Justizvollzugsanstalten |
+| Artikel 19 | Änderung anderer Vorschriften |
+| Artikel 20 | Übergangsvorschriften |
+| Artikel 21 | Neubekanntmachungserlaubnisse |
+| Artikel 22 | Rückkehr zum einheitlichen Verordnungsrang |
+| Artikel 23 | Umsetzungspflicht |
+| Artikel 24 | Inkrafttreten |
+
 ### (XXXX) Art 1 bis Art 7 — (weggefallen)
 
 -
@@ -32,8 +58,7 @@ Stellenzulagen werden bei allgemeinen Anpassungen der Besoldung nicht erhöht, s
 
 -
 
-### Art 18 — Regelungen für den mittleren Dienst bei
-Justizvollzugsanstalten
+### Art 18 — Regelungen für den mittleren Dienst bei Justizvollzugsanstalten
 
 Die Landesregierungen werden ermächtigt, jeweils für ihren Bereich unter Berücksichtigung der gemeinsamen Belange aller Dienstherren durch Rechtsverordnung Obergrenzen für Beförderungsämter im mittleren Dienst bei den Justizvollzugsanstalten abweichend von § 26 des Bundesbesoldungsgesetzes und den dazu erlassenen Rechtsverordnungen zur sachgerechten Bewertung der Funktionen festzusetzen.
 
@@ -72,5 +97,13 @@ Die Verpflichtung der Länder aus Artikel 75 Abs. 3 des Grundgesetzes ist bis zu
 (2) Abweichend von Absatz 1 treten in Kraft:
 
 1. mit Wirkung vom 1. Januar 1993 Artikel 20 Abs. 1,
+
+2.
+
+3. mit Wirkung vom 1. Juli 1997 Artikel 20 Abs. 3,
+
+4. bis 6.
+
+7. am 1. Januar 2007 Artikel 4.
 
 (3) Abweichend von Absatz 2 Nr. 5 treten die Regelungen über die Einführung eines Versorgungsabschlags für Beamte, Richter und Berufssoldaten, die wegen Schwerbehinderung auf Antrag oder wegen Dienstunfähigkeit in den Ruhestand versetzt werden, in Artikel 2 Nr. 4 und 9 sowie Artikel 6 Nr. 7, 8 Buchstabe a, Nr. 15 Buchstabe a, Nr. 36, soweit § 69c Abs. 6 und 7 (Beamtenversorgungsgesetz) eingefügt werden, und Nr. 37 sowie Artikel 7 Nr. 10, 11 Buchstabe f und Nr. 44, soweit § 96 Abs. 6 (Soldatenversorgungsgesetz) eingefügt wird, am 1. Januar 2001 in Kraft, soweit nicht bis zu diesem Zeitpunkt durch ein Gesetz ein anderes geregelt ist.

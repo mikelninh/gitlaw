@@ -42,6 +42,18 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung
 
 2. die jährliche oder zweijährliche Durchführung einer anderen Tätigkeit als der in Absatz 1 Nummer 1 und 2 genannten.
 
+Im Fall des Satzes 1 ist die Tätigkeit vor dem 16. November des jeweiligen Jahres durchzuführen, soweit die Genehmigung nicht eine spätere Durchführung vorschreibt. Im Falle des Satzes 1 gelten Maßnahmen
+
+1. in Plänen und Projekten für Pflege-, Entwicklungs- und Wiederherstellungsmaßnahmen zur Umsetzung
+
+a) der Richtlinie 2009/147/EG des Europäischen Parlaments und des Rates vom 30. November 2009 über die Erhaltung der wildlebenden Vogelarten (ABl. L 20 vom 26.1.2010, S. 7) in der jeweils geltenden Fassung oder
+
+b) der Richtlinie 92/43/EWG des Rates vom 21. Mai 1992 zur Erhaltung der natürlichen Lebensräume sowie der wildlebenden Tiere und Pflanzen (ABl. L 206 vom 22.7.1992, S. 7) in der jeweils geltenden Fassung oder
+
+2. in Vereinbarungen im Rahmen von Naturschutzprogrammen und Agrarumwelt- und Klimamaßnahmen der Länder oder einer vom Bund oder Land anerkannten Naturschutzvereinigung
+
+als genehmigt, wenn mindestens in jedem zweiten Jahr eine Tätigkeit auf der betreffenden Fläche durchzuführen ist. Soweit in einem Fall des Satzes 3 die Tätigkeit nicht nach dem 15. November durchgeführt werden muss, ist sie vor dem 16. November durchzuführen.
+
 (3) Abweichend von Absatz 1 und 2 liegt eine landwirtschaftliche Tätigkeit im Sinne des Artikels 4 Absatz 1 Buchstabe c Unterbuchstabe ii der Verordnung (EU) Nr. 1307/2013 auf einer landwirtschaftlichen Fläche, die während des gesamten Jahres, für das ein Antrag auf Direktzahlung gestellt wird, nicht für eine landwirtschaftliche Tätigkeit im Sinne des Artikels 4 Absatz 1 Buchstabe c Unterbuchstabe i der Verordnung (EU) Nr. 1307/2013 genutzt wird, auch vor, wenn der Betriebsinhaber für diese Fläche den Verpflichtungen einer Agrarumwelt- und Klimamaßnahme der Länder unterliegt, deren Voraussetzungen bei Durchführung einer Tätigkeit nach Absatz 1 oder Absatz 2 Satz 1 nicht mehr erfüllt wären, aber gewährleisten, dass die Fläche in einem für die Beweidung und den Anbau geeigneten Zustand erhalten bleibt, und der Betriebsinhaber die Voraussetzungen dieser Maßnahme einhält.
 
 (4) Abweichend von Absatz 1 und 2 liegt eine landwirtschaftliche Tätigkeit im Sinne des Artikels 4 Absatz 1 Buchstabe c Unterbuchstabe ii der Verordnung (EU) Nr. 1307/2013 auf einer landwirtschaftlichen Fläche, die während des gesamten Jahres, für das ein Antrag auf Direktzahlung gestellt wird, nicht für eine landwirtschaftliche Tätigkeit im Sinne des Artikels 4 Absatz 1 Buchstabe c Unterbuchstabe i der Verordnung (EU) Nr. 1307/2013 genutzt wird, auch dann vor, wenn auf der Fläche
@@ -49,6 +61,8 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung
 1. vor dem 1. Juni eine Mischung gemäß § 32a Absatz 2 oder
 
 2. im Jahr 2018 eine Art oder Mischung gemäß § 32a Absatz 3
+
+ausgesät und die Fläche in dem Jahr als im Umweltinteresse genutzte Fläche gemäß Artikel 46 Absatz 2 Buchstabe m der Verordnung (EU) Nr. 1307/2013 ausgewiesen wird.
 
 > (+++ § 2: Zur Anwendung vgl. § 35 +++)
 
@@ -142,6 +156,8 @@ Der auf Grund des § 12 Absatz 1 des Direktzahlungen-Durchführungsgesetzes beka
 
 ### § 13 — Auffüllung der nationalen Reserve
 
+(1) Reicht die nationale Reserve für eines der Jahre nach 2015 nicht aus, um den Bedarf für die in Artikel 30 Absatz 6 und Absatz 9 der Verordnung (EU) Nr. 1307/2013 genannten Fälle zu berücksichtigen, werden zur Auffüllung der nationalen Reserve alle Zahlungsansprüche für das jeweilige Jahr durch Multiplikation mit dem nach Absatz 2 bestimmten Kürzungsfaktor linear gekürzt.
+
 (2) Der Kürzungsfaktor ergibt sich durch Division der nationalen Obergrenze für die Basisprämie für das betroffene Jahr durch die Summe aus
 
 1. dem Wert aller bestehenden Zahlungsansprüche für das betreffende Jahr vor Anwendung dieses Paragrafen und
@@ -168,7 +184,11 @@ Die Länder teilen der Bundesanstalt und dem Bundesministerium für Ernährung u
 
 2. die aus der nationalen Reserve zuzuweisenden Zahlungsansprüche je Region, aufgeschlüsselt nach den Fällen des Artikels 30 Absatz 6 und 9 der Verordnung (EU) Nr. 1307/2013 und des § 16,
 
+mit.
+
 ### § 16 — Fälle höherer Gewalt oder außergewöhnlicher Umstände nach Artikel 30 Absatz 7 Buchstabe c der Verordnung (EU) Nr. 1307/2013
+
+(1) Die nationale Reserve wird verwendet zur Zuweisung von Zahlungsansprüchen an Betriebsinhaber, soweit ihnen infolge höherer Gewalt oder außergewöhnlicher Umstände nach anderen Vorschriften des Titels III Kapitel 1 der Verordnung (EU) Nr. 1307/2013 als Artikel 30 Absatz 7 Buchstabe c, auch in Verbindung mit § 11 des Direktzahlungen-Durchführungsgesetzes, Zahlungsansprüche nicht zugewiesen werden konnten.
 
 (2) Im Falle des Absatzes 1 wird einem Betriebsinhaber eine Zahl von Zahlungsansprüchen in dem Umfang zugewiesen, für den ihm wegen des Vorliegens höherer Gewalt oder außergewöhnlicher Umstände nach anderen Vorschriften des Titels III Kapitel 1 der Verordnung (EU) Nr. 1307/2013 als Artikel 30 Absatz 7 Buchstabe c, auch in Verbindung mit § 11 des Direktzahlungen-Durchführungsgesetzes, keine Zahlungsansprüche zugewiesen werden konnten.
 
@@ -201,6 +221,8 @@ Aus der Berechnung der Flächen mit Dauergrünland nach Artikel 45 Absatz 2 Unte
 ## Unterabschnitt 2: Dauergrünland, das der Verpflichtung nach Artikel 45 Absatz 1 Unterabsatz 3 der Verordnung (EU) Nr. 1307/2013 unterliegt
 
 ### § 19 — Nichteinhaltung der Verpflichtung nach Artikel 45 Absatz 1 Unterabsatz 3 der Verordnung (EU) Nr. 1307/2013 in Verbindung mit § 15 des Direktzahlungen-Durchführungsgesetzes
+
+(1) Ein Betriebsinhaber, der entgegen Artikel 45 Absatz 1 Unterabsatz 3 der Verordnung (EU) Nr. 1307/2013 in Verbindung mit § 15 des Direktzahlungen-Durchführungsgesetzes Dauergrünland umgewandelt oder gepflügt hat, hat diese Fläche wieder in Dauergrünland umzuwandeln.
 
 (2) Die Unterrichtung im Sinne des Artikels 42 Unterabsatz 2 der Delegierten Verordnung (EU) Nr. 639/2014 eines Betriebsinhabers über die Verpflichtung zur Rückumwandlung und die Frist, innerhalb derer die Rückumwandlung zu erfolgen hat, erfolgt schriftlich.
 
@@ -268,6 +290,8 @@ Nicht genutzte Genehmigungen nach § 16 Absatz 3 des Direktzahlungen-Durchführu
 
 4. soweit ein Fall der Nummern 1 bis 3 nicht vorliegt, mit Ablauf des auf die Genehmigung folgenden nach den Vorschriften über das Integrierte Verwaltungs- und Kontrollsystem maßgeblichen Schlusstermins für den Antrag auf Direktzahlung.
 
+Für Genehmigungen, die bis zu dem sich nach Satz 1 Nummer 4 für das Jahr 2015 ergebenden Schlusstermin erteilt worden sind, tritt an die Stelle des dort genannten Schlusstermins derjenige für das Jahr 2016.
+
 ### § 22 — Rückumwandlung bei Umwandlung entgegen § 16 Absatz 3 des Direktzahlungen-Durchführungsgesetzes
 
 Ein Betriebsinhaber hat entgegen § 16 Absatz 3 des Direktzahlungen-Durchführungsgesetzes ohne Genehmigung umgewandeltes Dauergrünland bis zu dem auf die Umwandlung folgenden nach den Vorschriften über das Integrierte Verwaltungs- und Kontrollsystem maßgeblichen Schlusstermin für den Antrag auf Direktzahlung rückumzuwandeln. Soweit Artikel 44 Absatz 3 Unterabsatz 5 der Delegierten Verordnung (EU) Nr. 639/2014 nicht unmittelbar anzuwenden ist, ist die Vorschrift entsprechend anzuwenden.
@@ -281,6 +305,8 @@ Ein Betriebsinhaber hat entgegen § 16 Absatz 3 des Direktzahlungen-Durchführun
 1. Artikel 45 Absatz 3 der Verordnung (EU) Nr. 1307/2013 auf Grund des Artikels 45 Absatz 4 der Verordnung (EU) Nr. 1307/2013 nicht anzuwenden ist oder
 
 2. die Voraussetzungen des Artikels 45 Absatz 3 Unterabsatz 2 der Verordnung (EU) Nr. 1307/2013 vorliegen,
+
+eine Genehmigung für die Umwandlung von Dauergrünland nach § 16 Absatz 3 des Direktzahlungen-Durchführungsgesetzes weiterhin erteilt.
 
 (2) Im Fall des Absatzes 1 teilt die zuständige Behörde in der Bekanntmachung nach § 16 Absatz 4 des Direktzahlungen-Durchführungsgesetzes mit, dass die Umwandlung von Dauergrünland nach § 16 Absatz 3 des Direktzahlungen-Durchführungsgesetzes weiterhin genehmigt werden kann. Die zuständige Behörde macht im Bundesanzeiger bekannt, wenn die Umwandlung von Dauergrünland nicht mehr genehmigt werden kann, weil die Voraussetzungen nach Absatz 1 nicht mehr vorliegen.
 
@@ -306,6 +332,8 @@ Ein Betriebsinhaber hat entgegen § 16 Absatz 3 des Direktzahlungen-Durchführun
 
 2. soweit ein Fall des § 23 vorliegt nach Bekanntmachung nach § 23 Absatz 2 Satz 2
 
+nach Maßgabe der Vorschriften dieses Unterabschnitts verpflichtet, Flächen wieder in Dauergrünland umzuwandeln oder Flächen als Dauergrünland anzulegen.
+
 (2) Soweit Artikel 44 Absatz 3 Unterabsatz 4 Satz 2 und Unterabsatz 5 der Delegierten Verordnung (EU) Nr. 639/2014 nicht unmittelbar anzuwenden ist, sind die Vorschriften entsprechend anzuwenden.
 
 ### § 24b — Auswahl der Betriebsinhaber
@@ -322,6 +350,8 @@ Ein Betriebsinhaber hat entgegen § 16 Absatz 3 des Direktzahlungen-Durchführun
 
 4. nach den für die Jahre 2014 und 2015 jeweils anzuwendenden Vorschriften über Cross-Compliance nach Titel VI der Verordnung (EU) Nr. 1306/2013.
 
+Satz 1 gilt nicht für eine Fläche, für deren Umwandlung eine Genehmigung in einem Fall des § 16 Absatz 3 Satz 4 des Direktzahlungen-Durchführungsgesetzes oder des § 24 Absatz 2 Satz 3 dieser Verordnung vorliegt.
+
 (3) Im Falle des Absatzes 2 ist die Ausnahme nach Artikel 44 Absatz 3 Unterabsatz 2 der Delegierten Verordnung (EU) Nr. 639/2014 anzuwenden, wenn die Voraussetzungen für alle Regionen vorliegen.
 
 ### § 24c — Verfahren
@@ -337,6 +367,8 @@ Ein Betriebsinhaber hat entgegen § 16 Absatz 3 des Direktzahlungen-Durchführun
 2. in Prozent mit zwei Dezimalstellen kaufmännisch gerundet den Anteil der umgewandelten Flächen, der wieder in Dauergrünland umzuwandeln ist oder dem entsprechend andere Flächen als Dauergrünland angelegt werden müssen,
 
 3. die Größe der diesem prozentualen Anteil entsprechenden Fläche in Quadratmetern.
+
+Für die Berechnung des prozentualen Anteils wird die Hektarzahl zugrunde gelegt, die erforderlich ist, damit die Abnahme des Dauergrünlandanteils auf 4,9 Prozent des nach § 16 Absatz 2 Satz 2 des Direktzahlungen-Durchführungsgesetzes bekannt gemachten Referenzanteils sinkt.
 
 ### § 24d — Meldepflichten
 
@@ -426,6 +458,8 @@ Landschaftselemente können im Antrag auf Direktzahlung für die Zahlung für de
 
 3. einer mechanischen Bodenbearbeitung, die zu einer Zerstörung des Aufwuchses der stickstoffbindenden Pflanzen führt.
 
+Tritt die Erntereife der Früchte oder Körner vor dem 15. August eines Jahres ein, dürfen die Körner oder Früchte abweichend von Satz 1 vor dem 15. August geerntet werden, soweit der Betriebsinhaber die Ernte spätestens drei Tage vor deren Beginn der Landesstelle angezeigt hat.
+
 (3) Auf einer Fläche im Sinne des Absatzes 1 müssen sich andere nach Anlage 4 zulässige stickstoffbindende Pflanzen als die in Absatz 2 Satz 1 genannten im Antragsjahr mindestens während der Zeit vom 15. Mai bis zum 31. August auf der Fläche befinden. Der Zeitraum des Satzes 1 beginnt mit dem Tag der Aussaat. Sie befinden sich nicht mehr im Sinne des Satzes 1 auf der Fläche ab dem Tag nach einer mechanischen Bodenbearbeitung, die zu einer Zerstörung des Aufwuchses der stickstoffbindenden Pflanzen führt.
 
 > (+++ § 32: Zur Anwendung vgl. § 35 +++)
@@ -440,11 +474,27 @@ Landschaftselemente können im Antrag auf Direktzahlung für die Zahlung für de
 
 2. mindestens fünf der in Anlage 5 Gruppe A und mindestens 15 der in Anlage 5 Gruppe B aufgeführten Arten
 
+etabliert worden ist. Im Fall des Satzes 1 Nummer 1 muss die Aussaat im Antragsjahr bis zum 31. Mai erfolgt sein. Im Fall des Satzes 1 Nummer 2 muss die Aussaat
+
+1. im Antragsjahr bis zum 31. Mai oder,
+
+2. soweit die Fläche beginnend mit dem Jahr der Aussaat der Mischung in jedem Jahr als im Umweltinteresse genutzte Fläche des Typs für Honigpflanzen genutztes brachliegendes Land ausgewiesen wurde, vor dem Antragsjahr, jedoch nicht vor dem Beginn des zweiten Kalenderjahres vor dem Jahr der aktuellen Ausweisung der Fläche als im Umweltinteresse genutzte Fläche des Typs für Honigpflanzen genutztes brachliegendes Land (pollen- und nektarreiche Arten),
+
+erfolgt sein.
+
 (3) Abweichend von Absatz 2 Satz 1 ist es im Jahr 2018 für die Berücksichtigung von für Honigpflanzen genutztem brachliegendem Land (pollen- und nektarreiche Arten) als im Umweltinteresse genutzte Fläche ausreichend, wenn sich auf der Fläche ein Pflanzenbestand befindet, der durch Aussaat
 
-1. einer der in Anlage 5 aufgeführten Arten mit Ausnahme a)von Arten, die auch von der Anlage 4 umfasst sind, undb)der Arten echter Buchweizen, Sonnenblume, weißer Senf, durchwachsene Silphieoder von Arten, die auch von der Anlage 4 umfasst sind, und der Arten echter Buchweizen, Sonnenblume, weißer Senf, durchwachsene Silphie
+1. einer der in Anlage 5 aufgeführten Arten mit Ausnahme
+
+a) von Arten, die auch von der Anlage 4 umfasst sind, und
+
+b) der Arten echter Buchweizen, Sonnenblume, weißer Senf, durchwachsene Silphie
+
+oder
 
 2. einer Mischung mehrerer der in Anlage 5 aufgeführten Arten
+
+etabliert worden ist.
 
 ### § 32b — Flächen mit Miscanthus (Artikel 46 Absatz 2 Buchstabe k der Verordnung (EU) Nr. 1307/2013)
 
@@ -454,6 +504,8 @@ Auf einer Fläche mit Miscanthus, die von einem Betriebsinhaber im Antrag auf Di
 
 2. der Einsatz mineralischer Düngemittel
 
+verboten.
+
 ### § 32c — Flächen mit Silphium perfoliatum (Artikel 46 Absatz 2 Buchstabe l der Verordnung (EU) Nr. 1307/2013)
 
 Auf einer Fläche mit Silphium perfoliatum, die von einem Betriebsinhaber im Antrag auf Direktzahlung für die Zahlung für dem Klima- und Umweltschutz förderliche Landbewirtschaftungsmethoden als im Umweltinteresse genutzte Fläche im Sinne des Artikels 46 Absatz 2 Buchstabe l der Verordnung (EU) Nr. 1307/2013 ausgewiesen wird, ist
@@ -462,6 +514,8 @@ Auf einer Fläche mit Silphium perfoliatum, die von einem Betriebsinhaber im Ant
 
 2. der Einsatz mineralischer Düngemittel
 
+verboten.
+
 ### § 33 — Umrechnungsfaktoren bei im Umweltinteresse genutzten Flächen
 
 Bei der Berechnung der Flächengröße der im Umweltinteresse genutzten Flächen werden bei
@@ -469,6 +523,8 @@ Bei der Berechnung der Flächengröße der im Umweltinteresse genutzten Flächen
 1. Terrassen und
 
 2. einzeln stehenden Bäumen, soweit diese als Landschaftselemente einem Beseitigungsverbot nach den Vorschriften über bei den Agrarzahlungen zu beachtende Verpflichtungen nach Artikel 93 der Verordnung (EU) Nr. 1306/2013 unterliegen,
+
+die Umrechnungsfaktoren nach Anhang X der Verordnung (EU) Nr. 1307/2013 herangezogen.
 
 ## Teil 5: Schlussvorschriften
 
@@ -490,16 +546,260 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu §§ 3 und 30 Absatz 1)
+### Anlage 1 — (zu §§ 3 und 30 Absatz 1) Für Niederwald mit Kurzumtrieb geeignete Arten, einschließlich Angabe der zulässigen Arten für im Umweltinteresse genutzte Flächen, und deren maximale Erntezyklen
 
-Esche
+(Fundstelle: BGBl. I 2014, 1697)
+
+| Für Niederwald mit Kurzumtrieb geeignete Arten |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Gattung | Art | Maximaler Erntezyklus (Jahre) | Zulässige Arten für im Umweltinteresse genutzte Flächen |  |  |  |
+| Botanische Bezeichnung | Deutsche Bezeichnung | Botanische Bezeichnung | Deutsche Bezeichnung |  | Botanische Bezeichnung | Deutsche Bezeichnung |
+| Salix | Weiden | alle Arten | 20 | S. triandra | Mandelweide¹ |  |
+| S. viminalis¹ | Korbweide¹ |  |  |  |  |  |
+| Populus | Pappeln | alle Arten | 20 | P. alba¹ | Silberpappel¹ |  |
+| P. canescens¹ | Graupappel¹ |  |  |  |  |  |
+| P. nigra¹ | Schwarzpappel¹ |  |  |  |  |  |
+| P. tremula¹ | Zitterpappel¹ |  |  |  |  |  |
+| Robinia | Robinien | alle Arten | 20 |  |  |  |
+| Betula | Birken | alle Arten | 20 | B. pendula | Gemeine Birke, Hängebirke |  |
+| Alnus | Erlen | alle Arten | 20 | A. glutinosa | Schwarzerle |  |
+| A. incana | Grauerle |  |  |  |  |  |
+| Fraxinus | Eschen | F. excelsior | Gemeine Esche | 20 | F. excelsior | Gemeine Esche |
+| Quercus | Eichen | Q. robur | Stieleiche | 20 | Q. robur | Stieleiche |
+| Q. petraea | Traubeneiche | 20 | Q. petraea | Traubeneiche |  |  |
+| Q. rubra | Roteiche | 20 |  |  |  |  |
+
+Einschließlich der Kreuzungen auch mit anderen Arten dieser Gattung.
 
 ### Anlage 2 — (weggefallen)
 
 > (+++ Anlage 2 in der vor dem 30.3.2018 geltenden Fassung: Zur weiteren Anwendung vgl. § 35 Abs. 2 +++)
 
-### Anlage 3 — (zu § 31 Absatz 1)
+### Anlage 3 — (zu § 31 Absatz 1) Zulässige Arten für Kulturpflanzenmischungen auf Flächen mit Zwischenfruchtanbau oder Gründecke, die als im Umweltinteresse genutzte Flächen ausgewiesen werden
 
-### Anlage 4 — (zu § 32)
+(Fundstelle: BGBl. I 2014, 1699 - 1701)
 
-### Anlage 5 — (zu § 32a Absatz 2 Satz 1 und Absatz 3)
+| Botanische Bezeichnung | Deutsche Bezeichnung |
+| --- | --- |
+| Gräser |  |
+| Dactylis glomerata | Knaulgras |
+| Festulolium | Wiesenschweidel, Festulolium |
+| Lolium x boucheanum | Bastardweidelgras |
+| Lolium multiflorum | Einjähriges und Welsches Weidelgras |
+| Lolium perenne | Deutsches Weidelgras |
+| Avena strigosa | Rauhafer |
+| Sorghum bicolor | Mohrenhirse |
+| Sorghum sudanense | Sudangras |
+| Sorghum bicolor x Sorghum sudanense | Hybriden aus der Kreuzung von Sorghum bicolor x Sorghum sudanense |
+| Andere |  |
+| Crotalaria juncea | Indischer Hanf |
+| Glycine max | Sojabohne |
+| Lathyrus spp. ohne Lathyrus latifolius | alle Arten der Gattung Platterbsen außer breitblättrige Platterbse |
+| Lens culinaris | Linse |
+| Lotus corniculatus | Hornschotenklee |
+| Lupinus albus | Weiße Lupine |
+| Lupinus angustifolius | Blaue Lupine, Schmalblättrige Lupine |
+| Lupinus luteus | Gelbe Lupine |
+| Medicago lupulina | Hopfenklee (Gelbklee) |
+| Medicago sativa | Luzerne |
+| Medicago scutellata | Einjährige Luzerne |
+| Melilotus spp. | alle Arten der Gattung Steinklee |
+| Onobrychis spp. | alle Arten der Gattung Esparsetten |
+| Ornithopus sativus | Serradella |
+| Pisum sativum subsp. arvense | Futtererbse (Felderbse, Peluschke) |
+| Trifolium alexandrinum | Alexandriner Klee |
+| Trifolium hybridum | Schwedenklee (Bastardklee) |
+| Trifolium incarnatum | Inkarnatklee |
+| Trifolium pratense | Rotklee |
+| Trifolium repens | Weißklee |
+| Trifolium resupinatum | Persischer Klee |
+| Trifolium squarrosum | Sparriger Klee |
+| Trifolium subterraneum | Erdklee (Bodenfrüchtiger Klee) |
+| Trifolium michelianum | Michels Klee |
+| Trifolium vesiculosum | Blasenfrüchtiger Klee |
+| Trigonella foenum-graecum | Bockshornklee |
+| Trigonella caerulea | Schabzigerklee |
+| Vicia faba | Ackerbohne |
+| Vicia pannonica | Pannonische Wicke |
+| Vicia sativa | Saatwicke |
+| Vicia villosa | Zottelwicke |
+| Beta vulgaris subsp. cicla var. cicla | Mangold |
+| Brassica carinata | Äthiopischer Kohl, Abessinischer Senf |
+| Brassica juncea | Sareptasenf |
+| Brassica napus | Raps |
+| Brassica nigra | Schwarzer Senf |
+| Brassica oleracea var. medullosa | Futterkohl (Markstammkohl) |
+| Brassica rapa | Rübsen, Stoppelrüben |
+| Camelina sativa | Leindotter |
+| Eruca sativa | Rauke, Rucola |
+| Lepidium sativum | Gartenkresse |
+| Raphanus sativus | Ölrettich, Meliorationsrettich |
+| Sinapis alba | Weißer Senf |
+| Centaurea cyanus | Kornblume |
+| Coriandrum sativum | Koriander |
+| Crepis spp. | alle Arten der Gattung Pippau |
+| Daucus carota subsp. carota | Wilde Möhre |
+| Dipsacus spp. | alle Arten der Gattung Karden |
+| Echium vulgare | Gewöhnlicher Natternkopf |
+| Foeniculum vulgare | Fenchel |
+| Galium verum | Echtes Labkraut |
+| Hypericum perforatum | Echtes Johanniskraut |
+| Lamium spp. | alle Arten der Gattung Taubnesseln |
+| Leucanthemum vulgare | Margerite |
+| Malva spp. | alle Arten der Gattung Malven |
+| Oenothera spp. | alle Arten der Gattung Nachtkerzen |
+| Origanum spp. | alle Arten der Gattung Dost |
+| Papaver rhoeas | Klatschmohn |
+| Petroselinum crispum | Petersilie |
+| Plantago lanceolata | Spitzwegerich |
+| Prunella spp. | alle Arten der Gattung Braunellen |
+| Reseda spp. | alle Arten der Gattung Reseden |
+| Salvia pratensis | Wiesensalbei |
+| Sanguisorba spp. | alle Arten der Gattung Wiesenknopf |
+| Silene spp. | alle Arten der Gattung Leimkräuter |
+| Silybum marianum | Mariendistel |
+| Tanacetum vulgare | Rainfarn |
+| Verbascum spp. | alle Arten der Gattung Königskerzen |
+| Agrostemma githago | Kornrade |
+| Anethum graveolens | Dill |
+| Borago officinalis | Borretsch |
+| Calendula officinalis | Ringelblume |
+| Carthamus tinctorius | Färberdistel, Saflor |
+| Carum carvi | Kümmel |
+| Fagopyrum spp. | alle Arten der Gattung Buchweizen |
+| Guizotia abyssinica | Ramtillkraut |
+| Helianthus annuus | Sonnenblume |
+| Linum usitatissimum | Lein |
+| Nigella spp. | alle Arten der Gattung Schwarzkümmel |
+| Phacelia tanacetifolia | Phazelie |
+| Spinacia spp. | alle Arten der Gattung Spinat |
+| Tagetes spp. | alle Arten der Gattung Tagetes |
+
+### Anlage 4 — (zu § 32) Zulässige Arten stickstoffbindender Pflanzen auf Flächen mit stickstoffbindenden Pflanzen, die als im Umweltinteresse genutzte Flächen ausgewiesen werden
+
+(Fundstelle: BGBl. I 2014, 1702)
+
+| Botanische Bezeichnung | Deutsche Bezeichnung |
+| --- | --- |
+| Glycine max | Sojabohne |
+| Lens spp. | alle Arten der Gattung Linsen |
+| Lotus corniculatus | Hornschotenklee |
+| Lupinus albus | Weiße Lupine |
+| Lupinus angustifolius | Blaue Lupine, Schmalblättrige Lupine |
+| Lupinus luteus | Gelbe Lupine |
+| Medicago lupulina | Hopfenklee (Gelbklee) |
+| Medicago sativa | Luzerne |
+| Medicago x varia | Bastardluzerne, Sandluzerne |
+| Melilotus spp. | alle Arten der Gattung Steinklee |
+| Phaseolus vulgaris | Gartenbohne |
+| Pisum sativum | Erbse |
+| Trifolium alexandrinum | Alexandriner Klee |
+| Trifolium hybridum | Schwedenklee (Bastardklee) |
+| Trifolium incarnatum | Inkarnatklee |
+| Trifolium pratense | Rotklee |
+| Trifolium repens | Weißklee |
+| Trifolium resupinatum | Persischer Klee |
+| Trifolium subterraneum | Erdklee (Bodenfrüchtiger Klee) |
+| Onobrychis spp. | alle Arten der Gattung Esparsetten |
+| Ornithopus sativus | Serradella |
+| Vicia faba | Ackerbohne |
+| Vicia pannonica | Pannonische Wicke |
+| Vicia sativa | Saatwicke |
+| Vicia villosa | Zottelwicke |
+| Trigonella foenum-graecum | Bockshornklee |
+| Trigonella caerulea | Schabzigerklee |
+
+### Anlage 5 — (zu § 32a Absatz 2 Satz 1 und Absatz 3) Zulässige Arten auf für Honigpflanzen genutztem brachliegendem Land (pollen- und nektarreiche Arten), das als im Umweltinteresse genutzte Fläche ausgewiesen wird
+
+(Fundstelle: BAnz AT 29.03.2018 V1)
+
+| Botanische Bezeichnung | Deutsche Bezeichnung |
+| --- | --- |
+| Gruppe A |  |
+| Agrostemma githago | Kornrade |
+| Anethum graveolens | Dill |
+| Borago officinalis | Borretsch |
+| Calendula officinalis | Ringelblume |
+| Camelina sativa | Leindotter |
+| Carthamus tinctorius | Färberdistel, Saflor |
+| Centaurea cyanus | Kornblume |
+| Coriandrum sativum | Koriander |
+| Fagopyrum esculentum | Echter Buchweizen |
+| Helianthus annuus | Sonnenblume |
+| Lupinus albus | Weiße Lupine |
+| Lupinus angustifolius | Blaue Lupine, Schmalblättrige Lupine |
+| Lupinus luteus | Gelbe Lupine |
+| Malva sylvestris | Wilde Malve |
+| Medicago lupulina | Hopfenklee (Gelbklee) |
+| Melilotus albus | Weißer Steinklee |
+| Myosotis arvense | Acker-Vergissmeinnicht |
+| Nigella sativa | Echter Schwarzkümmel |
+| Ornithopus sativus | Serradella |
+| Papaver rhoeas | Klatschmohn |
+| Phacelia tanacetifolia | Phazelie |
+| Pisum sativum subsp. arvense | Futtererbse (Felderbse, Peluschke) |
+| Raphanus sativus | Ölrettich, Meliorationsrettich |
+| Reseda luteola | Färber-Wau |
+| Silybum marianum | Mariendistel |
+| Sinapis alba | Weißer Senf |
+| Trifolium alexandrinum | Alexandriner Klee |
+| Trifolium incarnatum | Inkarnatklee |
+| Trifolium pratense | Rotklee |
+| Trifolium resupinatum | Persischer Klee |
+| Vicia sativa | Saatwicke |
+| Vicia villosa | Zottelwicke |
+| Gruppe B |  |
+| Achillea millefolium | Schafgarbe |
+| Agrimonia eupatoria | Kleiner Odermennig |
+| Angelica sylvestris | Wald-Engelwurz |
+| Anthemis tinctoria | Färber-Hundskamille |
+| Campanula trachelium | Nesselblättrige Glockenblume |
+| Carduus nutans | Nickende Distel |
+| Carum carvi | Kümmel |
+| Centaurea jacea | Wiesen-Flockenblume |
+| Centaurea scabiosa | Skabiosen-Flockenblume |
+| Cichorium intybus | Gewöhnliche Wegwarte |
+| Clinopodium vulgare | Wirbeldost |
+| Crepis biennis | Wiesen-Pippau |
+| Daucus carota subsp. carota | Wilde Möhre |
+| Dipsacus fullonum | Wilde Karde |
+| Echium vulgare | Gewöhnlicher Natternkopf |
+| Epilobium angustifolium | Schmalblättriges Weidenröschen |
+| Filipendula ulmaria | Echtes Mädesüß |
+| Foeniculum vulgare | Fenchel |
+| Hypericum perforatum | Echtes Johanniskraut |
+| Isatis tinctoria | Färber-Waid |
+| Leonurus cardiaca | Echtes Herzgespann |
+| Leucanthemum ircutianum | Fettwiesen-Margerite |
+| Leucanthemum vulgare | Margerite |
+| Linaria vulgaris | Gewöhnliches Leinkraut |
+| Lotus corniculatus | Hornschotenklee |
+| Lychnis flos-cuculi | Kuckucks-Lichtnelke |
+| Lythrum salicaria | Gewöhnlicher Blutweiderich |
+| Malva moschata | Moschus-Malve |
+| Medicago sativa | Luzerne |
+| Melilotus officinalis | Gelber Steinklee |
+| Oenothera biennis | Gemeine Nachtkerze |
+| Onobrychis viciifolia | Saat-Esparsette |
+| Origanum vulgare | Gewöhnlicher Dost, Wilder Majoran |
+| Pastinaca sativa | Gewöhnlicher Pastinak |
+| Pimpinella major | Große Bibernelle |
+| Pimpinella saxifraga | Kleine Bibernelle |
+| Plantago lanceolata | Spitzwegerich |
+| Prunella vulgaris | Gewöhnliche Braunelle |
+| Reseda lutea | Gelber Wau |
+| Salvia pratensis | Wiesensalbei |
+| Sanguisorba minor | Kleiner Wiesenknopf |
+| Sanguisorba officinalis | Großer Wiesenknopf |
+| Silene vulgaris | Gemeines Leimkraut |
+| Silphium perfoliatum | Durchwachsene Silphie |
+| Solidago virgaurea | Gewöhnliche Goldrute |
+| Tanacetum corymbosum | Ebensträußige Wucherblume |
+| Tanacetum vulgare | Rainfarn |
+| Thymus pulegioides | Gewöhnlicher Thymian |
+| Trifolium hybridum | Schwedenklee (Bastardklee) |
+| Trifolium repens | Weißklee |
+| Verbascum densiflorium | Großblütige Königskerze |
+| Verbascum lychnitis | Mehlige Königskerze |
+| Verbascum nigrum | Schwarze Königskerze |
+| Verbascum phoeniceum | Violette Königskerze |

@@ -2,7 +2,8 @@
 
 **Abkürzung:** ProdSG2011V 1
 **Ausfertigungsdatum:** 2016-03-17
-**Stand:** Geändert durch Art. 20 G v. 27.7.2021 I 3146
+**Stand:** Zuletzt geändert durch Art. 1 V v. 2.3.2026 I Nr. 54
+**Hinweis:** Ersetzt V 8053-4-1 v. 11.6.1979 I 629 (TechArbmGV 1)
 
 ---
 
@@ -42,19 +43,25 @@ Auf Grund des § 8 Absatz 1 des Produktsicherheitsgesetzes vom 8. November 2011 
 
 Im Sinne dieser Verordnung ist
 
-1. EU-Konformitätserklärung: eine Erklärung gemäß Artikel 15 der Richtlinie 2014/35/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung elektrischer Betriebsmittel zur Verwendung innerhalb bestimmter Spannungsgrenzen auf dem Markt (ABl. L 96 vom 29.3.2014, S. 357),
+1. EU-Konformitätserklärung: eine Erklärung gemäß Artikel 15 der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024,
 
-2. harmonisierte Norm: eine harmonisierte Norm im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates (ABl. L 316 vom 14.11.2012, S. 12),
+2. harmonisierte Norm: eine harmonisierte Norm im Sinne des Artikels 2 Nummer 1 Buchstabe c der Verordnung (EU) Nr. 1025/2012,
 
 3. Hersteller: jede natürliche oder juristische Person, die ein elektrisches Betriebsmittel herstellt oder entwickeln oder herstellen lässt und dieses elektrische Betriebsmittel unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke vermarktet,
 
-4. technische Spezifikation: ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, denen ein elektrisches Betriebsmittel genügen muss.
+4. technische Spezifikation: ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, denen ein elektrisches Betriebsmittel genügen muss,
+
+5. krisenrelevante Waren: krisenrelevante Waren im Sinne des Artikels 3 Nummer 6 der Verordnung (EU) 2024/2747,
+
+6. Notfallmodus für den Binnenmarkt: der Notfallmodus für den Binnenmarkt im Sinne des Artikels 3 Nummer 3 der Verordnung (EU) 2024/2747.
+
+Im Übrigen sind die Begriffsbestimmungen des § 2 des Produktsicherheitsgesetzes vom 27. Juli 2021 (BGBl. I S. 3146) anzuwenden.
 
 ### § 3 — Bereitstellung auf dem Markt
 
 Elektrische Betriebsmittel dürfen nur dann auf dem Markt bereitgestellt werden, wenn sie
 
-1. mit den in Anhang I der Richtlinie 2014/35/EU genannten Sicherheitszielen übereinstimmen,
+1. mit den in Anhang I der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 genannten Sicherheitszielen übereinstimmen,
 
 2. entsprechend dem in der Europäischen Union geltenden Stand der Sicherheitstechnik hergestellt sind und
 
@@ -78,7 +85,7 @@ Sofern keine harmonisierten Normen nach § 4 und keine internationalen Normen na
 
 (1) Der Hersteller stellt sicher, wenn er elektrische Betriebsmittel in den Verkehr bringt, dass sie nach den Anforderungen von § 3 entworfen und hergestellt wurden.
 
-(2) Der Hersteller darf elektrische Betriebsmittel nur in den Verkehr bringen, wenn die technischen Unterlagen nach Anhang III Nummer 2 der Richtlinie 2014/35/EU erstellt wurden und das Konformitätsbewertungsverfahren nach Anhang III Nummer 1 der Richtlinie 2014/35/EU durchgeführt wurde. Wurde mit dem Konformitätsbewertungsverfahren nachgewiesen, dass das elektrische Betriebsmittel die Anforderungen nach § 3 erfüllt, so stellt der Hersteller für das elektrische Betriebsmittel eine EU-Konformitätserklärung aus und bringt die CE-Kennzeichnung gemäß § 7 des Produktsicherheitsgesetzes an.
+(2) Der Hersteller darf elektrische Betriebsmittel nur in den Verkehr bringen, wenn die technischen Unterlagen nach Anhang III Nummer 2 der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 erstellt wurden und das Konformitätsbewertungsverfahren nach Anhang III Nummer 1 der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 durchgeführt wurde. Wurde mit dem Konformitätsbewertungsverfahren nachgewiesen, dass das elektrische Betriebsmittel die Anforderungen nach § 3 erfüllt, so stellt der Hersteller für das elektrische Betriebsmittel eine EU-Konformitätserklärung aus und bringt die CE-Kennzeichnung gemäß § 7 des Produktsicherheitsgesetzes an.
 
 (3) Der Hersteller muss die technischen Unterlagen und die EU-Konformitätserklärung ab dem Inverkehrbringen des elektrischen Betriebsmittels für die Dauer von zehn Jahren für die Marktüberwachungsbehörden bereithalten.
 
@@ -87,6 +94,8 @@ Sofern keine harmonisierten Normen nach § 4 und keine internationalen Normen na
 (5) Wenn es der Hersteller angesichts der Risiken, die mit einem von ihm auf dem Markt bereitgestellten elektrischen Betriebsmittel verbunden sind, als angemessen betrachtet, nimmt er zum Schutz der Gesundheit und Sicherheit der Endnutzer Stichproben, prüft diese und untersucht Beschwerden hinsichtlich nichtkonformer elektrischer Betriebsmittel. Erforderlichenfalls führt er ein Verzeichnis der Beschwerden sowie der Rückrufe von elektrischen Betriebsmitteln. Der Hersteller hält die Händler über die Überwachungstätigkeiten auf dem Laufenden.
 
 (6) Hat der Hersteller Grund zu der Annahme, dass ein von ihm in den Verkehr gebrachtes elektrisches Betriebsmittel nicht den Anforderungen dieser Verordnung entspricht, ergreift er unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität herzustellen, oder er nimmt das elektrische Betriebsmittel zurück oder ruft es zurück. Sind mit dem elektrischen Betriebsmittel Risiken verbunden, so informiert der Hersteller unverzüglich die Marktüberwachungsbehörden der Mitgliedstaaten der Europäischen Union, in denen er das elektrische Betriebsmittel auf dem Markt bereitgestellt hat, insbesondere über die Risiken, die Art der Nichtkonformität und die ergriffenen Korrekturmaßnahmen.
+
+> (+++ § 7 Abs. 2 Satz 2: Änderungsanweisung d. Art. 1 Nr. 3 V v. 2.3.2026 I Nr. 54 mWv 30.5.2026 aufgrund textlicher Unstimmigkeit nicht ausführbar +++)
 
 ### § 8 — Besondere Kennzeichnungs- und Informationspflichten des Herstellers
 
@@ -122,7 +131,7 @@ Sofern keine harmonisierten Normen nach § 4 und keine internationalen Normen na
 
 (2) Der Einführer darf ein elektrisches Betriebsmittel erst in den Verkehr bringen, wenn er sichergestellt hat, dass
 
-1. der Hersteller das Konformitätsbewertungsverfahren nach Anhang III Nummer 1 der Richtlinie 2014/35/EU durchgeführt hat,
+1. der Hersteller das Konformitätsbewertungsverfahren nach Anhang III Nummer 1 der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 durchgeführt hat,
 
 2. der Hersteller die technischen Unterlagen erstellt hat,
 
@@ -186,7 +195,37 @@ Auf einen Einführer oder einen Händler sind die §§ 7 und 8 entsprechend anzu
 
 (2) Der Wirtschaftsakteur muss die Angaben nach Absatz 1 für die Dauer von zehn Jahren nach dem Bezug des elektrischen Betriebsmittels sowie nach der Abgabe des elektrischen Betriebsmittels vorlegen können.
 
-## Abschnitt 3: Marktüberwachung
+## Abschnitt 3: Notfallverfahren
+
+### § 14a — Anwendung der Notfallverfahren
+
+(1) Die Bestimmungen dieses Abschnitts sind anzuwenden, wenn
+
+1. die Europäische Kommission nach Artikel 28 Absatz 1 Satz 1 der Verordnung (EU) 2024/2747 einen Durchführungsrechtsakt in Bezug auf ein elektrisches Betriebsmittel erlassen hat, für das diese Verordnung anzuwenden ist, und
+
+2. das elektrische Betriebsmittel nach Nummer 1 in der Liste krisenrelevanter Waren nach Artikel 18 Absatz 4 Satz 1, auch in Verbindung mit Satz 3, der Verordnung (EU) 2024/2747 enthalten ist.
+
+(2) Die Bestimmungen dieses Abschnitts sind nur anzuwenden, während der Notfallmodus für den Binnenmarkt nach Artikel 18 Absatz 4 Satz 1 der Verordnung (EU) 2024/2747 aktiviert ist. § 14b Absatz 3 bleibt unberührt.
+
+### § 14b — Konformitätsvermutung auf der Grundlage von Normen und gemeinsamen Spezifikationen
+
+(1) Bei einem elektrischen Betriebsmittel, das den in einem Durchführungsrechtsakt nach Artikel 22b Absatz 1 der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 genannten Normen oder gemeinsamen Spezifikationen oder Teilen davon entspricht, wird vermutet, dass es die Sicherheitsziele nach Artikel 3 und Anhang I der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 erfüllt, soweit es von den betreffenden Normen oder gemeinsamen Spezifikationen oder Teilen davon abgedeckt ist.
+
+(2) Ab dem Tag, der auf das Auslaufen oder die Deaktivierung des Notfallmodus für den Binnenmarkt folgt, können sich Hersteller nicht mehr auf die Konformitätsvermutung nach Absatz 1 berufen.
+
+(3) Ein in den Verkehr gebrachtes elektrisches Betriebsmittel, das mit den in Absatz 1 genannten Normen oder gemeinsamen Spezifikationen übereinstimmt, gilt auch nach dem Außerkrafttreten eines Durchführungsrechtsakts nach Absatz 1 oder nach dem Auslaufen oder der Deaktivierung des Notfallmodus für den Binnenmarkt als konform mit den Sicherheitszielen nach Artikel 3 und Anhang I der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024, sofern kein hinreichender Grund zu der Annahme besteht, dass es ein Risiko für die Gesundheit oder Sicherheit von Menschen darstellt.
+
+### § 14c — Priorisierung der Marktüberwachungstätigkeiten und gegenseitige Unterstützung der Behörden
+
+(1) Die Marktüberwachungsbehörde hat Marktüberwachungstätigkeiten für elektrische Betriebsmittel, die in dem in § 14a Absatz 1 Nummer 1 genannten Durchführungsrechtsakt aufgeführt sind, Vorrang einzuräumen.
+
+(2) Die Marktüberwachungsbehörde hat alle erdenklichen Anstrengungen zu unternehmen, um die Marktüberwachungsbehörden der anderen Mitgliedstaaten der Europäischen Union während eines Notfallmodus für den Binnenmarkt zu unterstützen. Auf Ersuchen der Marktüberwachungsbehörde eines anderen Mitgliedstaats der Europäischen Union ist die Marktüberwachungsbehörde gehalten,
+
+1. eigene fachkundige Beschäftigte zur vorübergehenden Verstärkung des Personals der ersuchenden Marktüberwachungsbehörde zu entsenden oder
+
+2. logistische Unterstützung zu leisten, insbesondere durch den Ausbau der Prüfkapazitäten für jene elektrischen Betriebsmittel, die in dem in § 14a Absatz 1 Nummer 1 genannten Durchführungsrechtsakt aufgeführt sind.
+
+## Abschnitt 4: Marktüberwachung
 
 ### § 15 — Korrekturmaßnahmen der Wirtschaftsakteure
 
@@ -210,7 +249,7 @@ Auf einen Einführer oder einen Händler sind die §§ 7 und 8 entsprechend anzu
 
 2. die in den §§ 4 bis 6 genannten Normen, bei deren Einhaltung eine Konformitätsvermutung gilt, mangelhaft sind.
 
-(4) Wird die Marktüberwachungsbehörde von der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin darüber informiert, dass in einem anderen Mitgliedstaat der Europäischen Union eine vorläufige Maßnahme nach Artikel 19 Absatz 4 der Richtlinie 2014/35/EU getroffen wurde, trifft die Marktüberwachungsbehörde, sofern sie diese Maßnahme für gerechtfertigt hält, alle geeigneten vorläufigen Maßnahmen nach Absatz 1. Sie informiert die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin darüber sowie über alle weiteren ihr vorliegenden Informationen hinsichtlich der Nichtkonformität des elektrischen Betriebsmittels. Sofern die Marktüberwachungsbehörde die von dem anderen Mitgliedstaat getroffene vorläufige Maßnahme nicht für gerechtfertigt hält, informiert sie die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin innerhalb von zwei Monaten darüber und gibt ihre Einwände an. Die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin leitet die Informationen gemäß den Sätzen 2 und 3 unverzüglich der Europäischen Kommission und den übrigen Mitgliedstaaten der Europäischen Union zu.
+(4) Wird die Marktüberwachungsbehörde von der Bundesanstalt für Arbeitsschutz und Arbeitsmedizin darüber informiert, dass in einem anderen Mitgliedstaat der Europäischen Union eine vorläufige Maßnahme nach Artikel 19 Absatz 4 der Richtlinie 2014/35/EU in der Fassung vom 9. Oktober 2024 getroffen wurde, trifft die Marktüberwachungsbehörde, sofern sie diese Maßnahme für gerechtfertigt hält, alle geeigneten vorläufigen Maßnahmen nach Absatz 1. Sie informiert die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin darüber sowie über alle weiteren ihr vorliegenden Informationen hinsichtlich der Nichtkonformität des elektrischen Betriebsmittels. Sofern die Marktüberwachungsbehörde die von dem anderen Mitgliedstaat getroffene vorläufige Maßnahme nicht für gerechtfertigt hält, informiert sie die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin innerhalb von zwei Monaten darüber und gibt ihre Einwände an. Die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin leitet die Informationen gemäß den Sätzen 2 und 3 unverzüglich der Europäischen Kommission und den übrigen Mitgliedstaaten der Europäischen Union zu.
 
 (5) Liegen der Marktüberwachungsbehörde innerhalb von drei Monaten nach einer Information gemäß Absatz 2 Satz 1 oder nach Erhalt einer Information gemäß Absatz 4 Satz 1 keine Informationen über einen Einwand gegen eine von ihr oder einem anderen Mitgliedstaat der Europäischen Union getroffene vorläufige Maßnahme vor, so gilt diese vorläufige Maßnahme als gerechtfertigt. Die Marktüberwachungsbehörde trifft in diesem Fall unverzüglich geeignete beschränkende Maßnahmen, wie etwa die Rücknahme des elektrischen Betriebsmittels.
 
@@ -240,7 +279,7 @@ Auf einen Einführer oder einen Händler sind die §§ 7 und 8 entsprechend anzu
 
 (2) Besteht die Nichtkonformität gemäß Absatz 1 weiter, trifft die Marktüberwachungsbehörde alle geeigneten Maßnahmen, um die Bereitstellung des elektrischen Betriebsmittels auf dem Markt einzuschränken, oder sie untersagt die Bereitstellung auf dem Markt oder sorgt dafür, dass das elektrische Betriebsmittel zurückgerufen oder zurückgenommen wird.
 
-## Abschnitt 4: Ordnungswidrigkeiten, Straftaten und Schlussbestimmungen
+## Abschnitt 5: Ordnungswidrigkeiten und Schlussbestimmungen
 
 ### § 19 — Ordnungswidrigkeiten
 
@@ -266,11 +305,11 @@ Auf einen Einführer oder einen Händler sind die §§ 7 und 8 entsprechend anzu
 
 3. entgegen § 14 Absatz 1 einen Wirtschaftsakteur nicht oder nicht rechtzeitig nennt.
 
-### § 20 — Straftaten
-
-Wer eine in § 19 Absatz 1 bezeichnete vorsätzliche Handlung beharrlich wiederholt oder durch eine solche vorsätzliche Handlung Leben oder Gesundheit eines anderen oder fremde Sachen von bedeutendem Wert gefährdet, ist nach § 29 des Produktsicherheitsgesetzes strafbar.
+### § 20 — (weggefallen)
 
 ### § 21 — Übergangsvorschriften
+
+Elektrische Betriebsmittel, die die Anforderungen der Richtlinie 2006/95/EG in der Fassung vom 12. Dezember 2006, die durch die Richtlinie 2014/35/EU aufgehoben worden ist, erfüllen und vor dem 20. April 2016 in den Verkehr gebracht wurden, dürfen auf dem Markt bereitgestellt werden.
 
 ### § 22 — Inkrafttreten, Außerkrafttreten
 

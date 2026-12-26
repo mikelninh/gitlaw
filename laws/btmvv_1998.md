@@ -76,6 +76,8 @@
 
 2. sicherstellen, dass sich sein Patient zu Beginn der Behandlung und mindestens einmal in jedem Quartal dem suchtmedizinisch qualifizierten Arzt nach Nummer 1 im Rahmen einer Konsiliarbehandlung vorstellt.
 
+Ein suchtmedizinisch nicht qualifizierter Arzt darf gleichzeitig höchstens zehn Patienten mit Substitutionsmitteln behandeln. Er darf keine Behandlung nach § 5a durchführen.
+
 (5) Im Vertretungsfall soll der substituierende Arzt von einem suchtmedizinisch qualifizierten Arzt vertreten werden. Gelingt es dem substituierenden Arzt nicht, einen Vertreter nach Satz 1 zu bestellen, so kann er von einem suchtmedizinisch nicht qualifizierten Arzt vertreten werden. In diesem Fall darf die Vertretung einen zusammenhängenden Zeitraum von bis zu vier Wochen und höchstens insgesamt zwölf Wochen im Jahr umfassen. Der Vertreter hat sich mit dem zu vertretenden Arzt grundsätzlich vor Beginn des Vertretungsfalles abzustimmen. Notfallentscheidungen bleiben in allen Vertretungsfällen unberührt. Der Vertreter fügt den Schriftwechsel sowie die sonstigen Aufzeichnungen zwischen den an der Vertretung beteiligten Ärzten der Dokumentation nach Absatz 11 bei. Der Vertreter nach Satz 2 darf im Rahmen seiner Vertretung keine Behandlung nach § 5a durchführen.
 
 (6) Als Substitutionsmittel im Sinne von Absatz 1 darf der substituierende Arzt nur Folgendes verschreiben:
@@ -86,13 +88,25 @@
 
 3. in begründeten Ausnahmefällen eine Zubereitung von Codein oder Dihydrocodein.
 
+Die in Satz 1 genannten Substitutionsmittel dürfen nicht zur intravenösen Anwendung bestimmt sein. Die Verschreibung eines in Satz 1 genannten Substitutionsmittels ist mit dem Buchstaben „S“ zu kennzeichnen. Für die zur Substitution zugelassenen Arzneimittel mit dem Stoff Diamorphin gilt § 5a.
+
 (7) Dem Patienten oder bei dem Patienten ist das vom Arzt verschriebene Substitutionsmittel von den in Absatz 9 Satz 1 und 2 bezeichneten Personen oder dem dort bezeichneten Personal in den in Absatz 9 Satz 1 und 2 genannten Einrichtungen zum unmittelbaren Verbrauch zu überlassen, zu verabreichen oder gemäß dem in der arzneimittelrechtlichen Zulassung vorgesehenen Verfahren anzuwenden. Im Fall des Verschreibens von Codein oder Dihydrocodein kann dem Patienten nach der Überlassung jeweils einer Dosis zum unmittelbaren Verbrauch die für einen Tag zusätzlich benötigte Menge des Substitutionsmittels in abgeteilten Einzeldosen ausgehändigt und ihm die eigenverantwortliche Einnahme gestattet werden, sofern dem Arzt keine Anhaltspunkte für eine nicht bestimmungsgemäße Einnahme des Substitutionsmittels vorliegen.
 
 (8) Abweichend von Absatz 7 Satz 1 darf der substituierende Arzt dem Patienten Substitutionsmittel zur eigenverantwortlichen Einnahme gemäß den Feststellungen der Bundesärztekammer nach Absatz 11 Satz 1 Nummer 3 Buchstabe b verschreiben,
 
 1. sobald und solange er zu dem Ergebnis kommt, dass eine Überlassung des Substitutionsmittels zum unmittelbaren Verbrauch nach Absatz 7 nicht mehr erforderlich ist, oder
 
-2. ausnahmsweise, wenn a)die Kontinuität der Substitutionsbehandlung des Patienten nicht anderweitig gewährleistet werden kann,b)der Verlauf der Behandlung dies zulässt,c)Risiken der Selbst- oder Fremdgefährdung soweit wie möglich ausgeschlossen sind undd)die Sicherheit und Kontrolle des Betäubungsmittelverkehrs nicht beeinträchtigt werden. die Kontinuität der Substitutionsbehandlung des Patienten nicht anderweitig gewährleistet werden kann, der Verlauf der Behandlung dies zulässt, Risiken der Selbst- oder Fremdgefährdung soweit wie möglich ausgeschlossen sind und die Sicherheit und Kontrolle des Betäubungsmittelverkehrs nicht beeinträchtigt werden.
+2. ausnahmsweise, wenn
+
+a) die Kontinuität der Substitutionsbehandlung des Patienten nicht anderweitig gewährleistet werden kann,
+
+b) der Verlauf der Behandlung dies zulässt,
+
+c) Risiken der Selbst- oder Fremdgefährdung soweit wie möglich ausgeschlossen sind und
+
+d) die Sicherheit und Kontrolle des Betäubungsmittelverkehrs nicht beeinträchtigt werden.
+
+Der substituierende Arzt darf dem Patienten Substitutionsmittel in der für bis zu sieben aufeinanderfolgende Tage benötigten Menge nach Satz 1 verschreiben. Im Fall von Satz 1 Nummer 1 darf er dem Patienten in begründeten Einzelfällen Substitutionsmittel in der für bis zu 30 aufeinanderfolgende Tage benötigten Menge nach Satz 1 verschreiben. Ein begründeter Einzelfall im Sinne des Satzes 3 kann nur durch einen medizinischen oder einen anderen Sachverhalt begründet sein. Ein durch einen anderen Sachverhalt begründeter Einzelfall liegt vor, wenn der Patient aus wichtigen Gründen, die seine Teilhabe am gesellschaftlichen Leben oder seine Erwerbstätigkeit betreffen, darauf angewiesen ist, eine Verschreibung des Substitutionsmittels zur eigenverantwortlichen Einnahme für bis zu 30 Tage zu erhalten. Der Patient hat dem Substitutionsarzt diese Sachverhalte glaubhaft zu machen. Medizinische Sachverhalte, die einen Einzelfall begründen, werden durch die Bundesärztekammer nach Absatz 11 Satz 1 Nummer 3 Buchstabe b festgestellt. Der substituierende Arzt darf die Verschreibung nach Satz 1 im Rahmen einer persönlichen Konsultation an den Patienten aushändigen oder infolge einer telemedizinischen Konsultation an ihn übermitteln; die nach § 365 Absatz 1 Satz 1 des Fünften Buches Sozialgesetzbuch vereinbarten Anforderungen an die technischen Verfahren zu Videosprechstunden sind einzuhalten. In einem Zeitraum von 30 Tagen hat mindestens eine persönliche Konsultation stattzufinden. Die Verschreibung ist nach dem Buchstaben „S“ zusätzlich mit dem Buchstaben „T“ zu kennzeichnen. Der substituierende Arzt kann patientenindividuelle Zeitpunkte festlegen, zu denen Teilmengen des verschriebenen Substitutionsmittels in der Apotheke an den Patienten oder an die Praxis des substituierenden Arztes abgegeben oder zum unmittelbaren Verbrauch überlassen werden sollen.
 
 (9) Substitutionsmittel nach Absatz 6 Satz 1 dürfen nur von folgenden Personen dem Patienten zum unmittelbaren Verbrauch überlassen, ihm verabreicht oder bei ihm gemäß dem in der arzneimittelrechtlichen Zulassung vorgesehenen Verfahren angewendet werden:
 
@@ -100,7 +114,37 @@
 
 2. dem vom substituierenden Arzt in der Einrichtung nach Nummer 1 eingesetzten medizinischen Personal oder
 
-3. dem medizinischen, pharmazeutischen, pflegerischen oder in begründeten Fällen, in denen die Abgabe nicht anderweitig gewährleistet werden kann, auch anderem geeigneten Personal, das vom substituierenden Arzt eingewiesen wurde, ina)einer stationären Einrichtung der medizinischen Rehabilitation,b)einem Gesundheitsamt,c)einem Alten- oder Pflegeheim,d)Anstalten und Einrichtungen des Justizvollzugs,e)einem Hospiz oderf)einer anderen geeigneten Einrichtung, die zu diesem Zweck von der zuständigen Landesbehörde anerkannt sein muss,sofern der substituierende Arzt nicht selber in der jeweiligen Einrichtung tätig ist und er mit der jeweiligen Einrichtung eine Vereinbarung getroffen hat. einer stationären Einrichtung der medizinischen Rehabilitation, einem Gesundheitsamt, einem Alten- oder Pflegeheim, Anstalten und Einrichtungen des Justizvollzugs, einem Hospiz oder einer anderen geeigneten Einrichtung, die zu diesem Zweck von der zuständigen Landesbehörde anerkannt sein muss,
+3. dem medizinischen, pharmazeutischen, pflegerischen oder in begründeten Fällen, in denen die Abgabe nicht anderweitig gewährleistet werden kann, auch anderem geeigneten Personal, das vom substituierenden Arzt eingewiesen wurde, in
+
+a) einer stationären Einrichtung der medizinischen Rehabilitation,
+
+b) einem Gesundheitsamt,
+
+c) einem Alten- oder Pflegeheim,
+
+d) Anstalten und Einrichtungen des Justizvollzugs,
+
+e) einem Hospiz oder
+
+f) einer anderen geeigneten Einrichtung, die zu diesem Zweck von der zuständigen Landesbehörde anerkannt sein muss,
+
+sofern der substituierende Arzt nicht selber in der jeweiligen Einrichtung tätig ist und er mit der jeweiligen Einrichtung eine Vereinbarung getroffen hat.
+
+Außerdem darf ein Substitutionsmittel nach Absatz 6 Satz 1 dem Patienten zum unmittelbaren Verbrauch überlassen, ihm verabreicht oder bei ihm gemäß dem in der arzneimittelrechtlichen Zulassung vorgesehenen Verfahren angewendet werden
+
+1. bei einem Hausbesuch
+
+a) vom substituierenden Arzt oder dem von ihm eingesetzten medizinischen Personal oder
+
+b) vom medizinischen oder pflegerischen Personal, das von einem ambulanten Pflegedienst oder von einer Einrichtung der spezialisierten ambulanten Palliativversorgung eingesetzt wird, sofern der substituierende Arzt für diesen Pflegedienst oder diese Einrichtung nicht selber tätig ist und er mit diesem Pflegedienst oder dieser Einrichtung eine Vereinbarung getroffen hat,
+
+2. in einer Apotheke von dem Apotheker oder von dem dort eingesetzten pharmazeutischen Personal, sofern der substituierende Arzt mit dem Apotheker eine Vereinbarung getroffen hat,
+
+3. in einem Krankenhaus von dem dort eingesetzten medizinischen oder pflegerischen Personal, sofern der substituierende Arzt für dieses Krankenhaus nicht selber tätig ist und er mit dem Krankenhaus eine Vereinbarung getroffen hat, oder
+
+4. in einer staatlich anerkannten Einrichtung der Suchtkrankenhilfe von dem dort eingesetzten und dafür ausgebildeten Personal, sofern der substituierende Arzt für diese Einrichtung nicht selber tätig ist und er mit der Einrichtung eine Vereinbarung getroffen hat.
+
+Der substituierende Arzt hat sicherzustellen, dass das Personal nach den Sätzen 1 und 2 fachgerecht in das Überlassen des Substitutionsmittels zum unmittelbaren Verbrauch, in dessen Verabreichung oder dessen Anwendung gemäß dem in der arzneimittelrechtlichen Zulassung vorgesehenen Verfahren eingewiesen wird; eine invasive Verabreichung darf nur durch das in der arzneimittelrechtlichen Zulassung vorgesehene Personal erfolgen. Die Vereinbarung nach den Sätzen 1 und 2 hat schriftlich oder elektronisch zu erfolgen und muss bestimmen, wie das eingesetzte Personal einer Einrichtung nach den Sätzen 1 und 2 fachlich eingewiesen wird und muss daneben mindestens eine verantwortliche Person in der jeweiligen Einrichtung benennen sowie Regelungen über die Kontrollmöglichkeiten durch den substituierenden Arzt enthalten. Der substituierende Arzt darf die benötigten Substitutionsmittel in den in den Sätzen 1 und 2 genannten Einrichtungen unter seiner Verantwortung lagern. Die Einwilligung des über die jeweiligen Räumlichkeiten Verfügungsberechtigten bleibt unberührt.
 
 (10) Der substituierende Arzt hat die Erfüllung seiner Verpflichtungen nach den Absätzen 1 bis 9 sowie nach § 5a Absatz 1 bis 4 und § 5b Absatz 2 und 4 gemäß den von der Bundesärztekammer nach Absatz 11 Satz 3 bestimmten Anforderungen zu dokumentieren. Die Dokumentation ist auf Verlangen der zuständigen Landesbehörde zur Einsicht und Auswertung vorzulegen oder einzusenden.
 
@@ -110,7 +154,17 @@
 
 2. die allgemeinen Voraussetzungen für die Einleitung und Fortführung einer Substitution nach Absatz 1 Satz 1,
 
-3. die Erstellung eines Therapiekonzeptes nach Absatz 1 Satz 2, insbesondere a)die Auswahl des Substitutionsmittels nach Absatz 1 Satz 2 und Absatz 6,b)die Voraussetzungen für das Verschreiben des Substitutionsmittels zur eigenverantwortlichen Einnahme nach den Absatz 8,c)die Entscheidung über die Erforderlichkeit einer Einbeziehung psychosozialer Betreuungsmaßnahmen sowied)die Bewertung und Kontrolle des Therapieverlaufs. die Auswahl des Substitutionsmittels nach Absatz 1 Satz 2 und Absatz 6, die Voraussetzungen für das Verschreiben des Substitutionsmittels zur eigenverantwortlichen Einnahme nach den Absatz 8, die Entscheidung über die Erforderlichkeit einer Einbeziehung psychosozialer Betreuungsmaßnahmen sowie die Bewertung und Kontrolle des Therapieverlaufs.
+3. die Erstellung eines Therapiekonzeptes nach Absatz 1 Satz 2, insbesondere
+
+a) die Auswahl des Substitutionsmittels nach Absatz 1 Satz 2 und Absatz 6,
+
+b) die Voraussetzungen für das Verschreiben des Substitutionsmittels zur eigenverantwortlichen Einnahme nach den Absatz 8,
+
+c) die Entscheidung über die Erforderlichkeit einer Einbeziehung psychosozialer Betreuungsmaßnahmen sowie
+
+d) die Bewertung und Kontrolle des Therapieverlaufs.
+
+Daneben kann die Bundesärztekammer nach dem allgemein anerkannten Stand der Erkenntnisse der medizinischen Wissenschaft weitere als die in Absatz 2 Satz 2 bezeichneten wesentliche Ziele der Substitution in dieser Richtlinie feststellen. Sie bestimmt auch die Anforderungen an die Dokumentation der Substitution nach Absatz 10 Satz 1 in dieser Richtlinie. Die Einhaltung des allgemein anerkannten Standes der Erkenntnisse der medizinischen Wissenschaft wird vermutet, wenn und soweit die Feststellungen nach den Sätzen 1 und 2 beachtet worden sind.
 
 (12) Vor der Entscheidung der Bundesärztekammer über die Richtlinie nach Absatz 11 Satz 1 bis 3 ist dem Gemeinsamen Bundesausschuss nach § 91 des Fünften Buches Sozialgesetzbuch Gelegenheit zur Stellungnahme zu dem allgemein anerkannten Stand der Erkenntnisse der medizinischen Wissenschaft für die Substitution zu geben. Die Stellungnahme ist von der Bundesärztekammer in ihre Entscheidung über die Richtlinie nach Absatz 11 Satz 1 bis 3 einzubeziehen.
 
@@ -131,6 +185,8 @@
 4. Nachweise über Behandlungen der Opioidabhängigkeit mit einem in § 5 Absatz 6 Satz 1 genannten Substitutionsmittel vorliegen, die über einen Zeitraum von insgesamt mindestens sechs Monaten durchgeführt wurden und sich als nicht geeignet oder als erfolgslos erwiesen haben, und
 
 5. der Patient das 18. Lebensjahr vollendet hat.
+
+Einem Patienten, der das 18. Lebensjahr, jedoch noch nicht das 23. Lebensjahr vollendet hat, dürfen zur Behandlung einer schweren Opioidabhängigkeit zugelassene Arzneimittel mit dem Stoff Diamorphin oder dessen Zubereitungen nur verschrieben werden, wenn neben dem substituierenden Arzt ein weiterer suchtmedizinisch qualifizierter Arzt, der nicht derselben Einrichtung angehört, das Vorliegen der in Satz 1 genannten Voraussetzungen bestätigt hat. § 5 Absatz 1, 2, 3 Satz 2, Absatz 6 Satz 3 und Absatz 11 gilt entsprechend. Die Verschreibung darf der Arzt nur einem pharmazeutischen Unternehmer vorlegen.
 
 (2) Die Behandlung mit Diamorphin darf nur in Einrichtungen durchgeführt werden, denen eine Erlaubnis durch die zuständige Landesbehörde erteilt wurde. Die Erlaubnis wird erteilt, wenn
 
@@ -156,6 +212,8 @@
 
 3. das Verschreiben von Substitutionsmitteln entsprechend den Vorgaben nach § 13 Abs. 3 Nr. 3 Buchstabe e des Betäubungsmittelgesetzes statistisch auszuwerten.
 
+Das Bundesinstitut trifft organisatorische Festlegungen zur Führung des Substitutionsregisters.
+
 (2) Jeder Arzt, der ein Substitutionsmittel für einen Patienten verschreibt, hat dem Bundesinstitut unverzüglich schriftlich oder kryptiert auf elektronischem Wege folgende Angaben zu melden:
 
 1. den Patientencode,
@@ -170,6 +228,16 @@
 
 6. im Falle des Behandelns nach § 5 Absatz 4 Satz 1 Nummer 1 Name, Vorname, dienstliche Anschrift und Telefonnummer des suchtmedizinisch qualifizierten Arztes, bei dem sich der jeweilige Patient nach § 5 Absatz 4 Satz 1 Nummer 2 vorzustellen hat.
 
+Der Patientencode setzt sich wie folgt zusammen:
+
+| a) | erste und zweite Stelle: | erster und zweiter Buchstabe des ersten Vornamens, |
+| --- | --- | --- |
+| b) | dritte und vierte Stelle: | erster und zweiter Buchstabe des Familiennamens, |
+| c) | fünfte Stelle: | Geschlecht ("F" für weiblich, "M" für männlich), |
+| d) | sechste bis achte Stelle: | jeweils letzte Ziffer von Geburtstag, -monat und -jahr. |
+
+Es ist unzulässig, dem Bundesinstitut Patientendaten uncodiert zu melden. Der Arzt hat die Angaben zur Person durch Vergleich mit dem Personalausweis oder Reisepass des Patienten zu überprüfen.
+
 (3) Das Bundesinstitut verschlüsselt unverzüglich den Patientencode nach Absatz 2 Satz 1 Nr. 1 nach einem vom Bundesamt für Sicherheit in der Informationstechnik vorgegebenen Verfahren in ein Kryptogramm in der Weise, dass er daraus nicht oder nur mit einem unverhältnismäßig großen Aufwand zurückgewonnen werden kann. Das Kryptogramm ist zusammen mit den Angaben nach Absatz 2 Satz 1 Nr. 2 bis 6 zu speichern und spätestens sechs Monate nach Bekanntwerden der Beendigung des Verschreibens zu löschen. Die gespeicherten Daten und das Verschlüsselungsverfahren nach Satz 1 sind durch geeignete Sicherheitsmaßnahmen gegen unbefugte Kenntnisnahme und Verwendung zu schützen.
 
 (4) Das Bundesinstitut vergleicht jedes neu gespeicherte Kryptogramm mit den bereits vorhandenen. Ergibt sich keine Übereinstimmung, ist der Patientencode unverzüglich zu löschen. Liegen Übereinstimmungen vor, teilt das Bundesinstitut dies jedem beteiligten Arzt unter Angabe des Patientencodes, des Datums der ersten Anwendung eines Substitutionsmittels und der Namen und Vornamen, dienstlichen Anschriften und Telefonnummern der anderen beteiligten Ärzte unverzüglich mit. Die Ärzte haben zu klären, ob der Patientencode demselben Patienten zuzuordnen ist. Wenn dies zutrifft, haben sie sich darüber abzustimmen, wer künftig für den Patienten Substitutionsmittel verschreibt, und über das Ergebnis das Bundesinstitut unter Angabe des Patientencodes zu unterrichten. Wenn dies nicht zutrifft, haben die Ärzte darüber ebenfalls das Bundesinstitut unter Angabe des Patientencodes zu unterrichten. Das Substitutionsregister ist unverzüglich entsprechend zu bereinigen. Erforderlichenfalls unterrichtet das Bundesinstitut die zuständigen Überwachungsbehörden der beteiligten Ärzte, um das Verschreiben von Substitutionsmitteln von mehreren Ärzten für denselben Patienten und denselben Zeitraum unverzüglich zu unterbinden.
@@ -180,6 +248,8 @@
 
 2. der nach Absatz 2 Satz 1 Nummer 6 gemeldeten suchtmedizinisch qualifizierten Ärzte,
 
+wenn die in Nummer 1 und 2 genannten Ärzte die Mindestanforderungen nach § 5 Absatz 3 Satz 1 in Verbindung mit den nach den Sätzen 1 bis 3 übermittelten Daten nicht erfüllen.
+
 (6) Das Bundesinstitut teilt den zuständigen Überwachungsbehörden zum 30. Juni und 31. Dezember eines jeden Jahres folgende Angaben aus dem Datenbestand des Substitutionsregisters mit:
 
 1. Namen, Vornamen, Anschriften und Telefonnummern der Ärzte, die nach § 5 Absatz 3 Satz 1 Substitutionsmittel verschrieben haben,
@@ -189,6 +259,8 @@
 3. Namen, Vornamen, Anschriften und Telefonnummern der Ärzte, die nach Absatz 2 Satz 1 Nummer 6 als suchtmedizinisch qualifizierter Arzt gemeldet worden sind, sowie
 
 4. Anzahl der Patienten, für die ein unter Nummer 1 oder Nummer 2 genannter Arzt ein Substitutionsmittel verschrieben hat.
+
+Die zuständigen Überwachungsbehörden können auch jederzeit im Einzelfall vom Bundesinstitut entsprechende Auskunft verlangen.
 
 (7) Das Bundesinstitut teilt den obersten Landesgesundheitsbehörden für das jeweilige Land zum 31. Dezember eines jeden Jahres folgende Angaben aus dem Datenbestand des Substitutionsregisters mit:
 
@@ -201,6 +273,8 @@
 4. die Anzahl der Ärzte, die nach Absatz 2 Satz 1 Nummer 6 als suchtmedizinisch qualifizierter Arzt gemeldet worden sind, sowie
 
 5. Art und Anteil der verschriebenen Substitutionsmittel.
+
+Auf Verlangen erhalten die obersten Landesgesundheitsbehörden die unter den Nummern 1 bis 5 aufgeführten Angaben auch aufgeschlüsselt nach Überwachungsbereichen.
 
 ### § 5c — Verschreiben für Patienten in Alten- oder Pflegeheimen, Hospizen und in der spezialisierten ambulanten Palliativversorgung
 
@@ -250,7 +324,15 @@
 
 1. der in Absatz 2 bezeichnete Arzt nicht rechtzeitig vor dem Auslaufen des Schiffes erreichbar ist,
 
-2. die Abgabe nach Art und Menge nur zum Ersatza)verbrauchter,b)unbrauchbar gewordener oderc)außerhalb des Geltungsbereichs des Betäubungsmittelgesetzes von Schiffen, die die Bundesflagge führen, beschaffter und entsprechend dem vom Bundesministerium für Verkehr und digitale Infrastruktur nach § 108 Absatz 2 Satz 1 des Seearbeitsgesetzes bekanntgemachten Stand der medizinischen Erkenntnisse auszutauschenderBetäubungsmitteln erfolgt, verbrauchter, unbrauchbar gewordener oder außerhalb des Geltungsbereichs des Betäubungsmittelgesetzes von Schiffen, die die Bundesflagge führen, beschaffter und entsprechend dem vom Bundesministerium für Verkehr und digitale Infrastruktur nach § 108 Absatz 2 Satz 1 des Seearbeitsgesetzes bekanntgemachten Stand der medizinischen Erkenntnisse auszutauschender
+2. die Abgabe nach Art und Menge nur zum Ersatz
+
+a) verbrauchter,
+
+b) unbrauchbar gewordener oder
+
+c) außerhalb des Geltungsbereichs des Betäubungsmittelgesetzes von Schiffen, die die Bundesflagge führen, beschaffter und entsprechend dem vom Bundesministerium für Verkehr und digitale Infrastruktur nach § 108 Absatz 2 Satz 1 des Seearbeitsgesetzes bekanntgemachten Stand der medizinischen Erkenntnisse auszutauschender
+
+Betäubungsmitteln erfolgt,
 
 3. der Abgebende sich vorher überzeugt hat, daß die noch vorhandenen Betäubungsmittel nach Art und Menge mit den Eintragungen im Betäubungsmittelbuch des Schiffes übereinstimmen, und
 
@@ -356,11 +438,27 @@
 
 (1) Betäubungsmittel dürfen vorbehaltlich des Absatzes 2 nicht abgegeben werden:
 
-1. auf eine Verschreibung,a)die nach den §§ 1 bis 4 oder § 7 Abs. 2 für den Abgebenden erkennbar nicht ausgefertigt werden durfte,b)bei deren Ausfertigung eine Vorschrift des § 7 Abs. 1 Satz 2, des § 8 Abs. 1 Satz 1 und 2 oder des § 9 nicht beachtet wurde,c)die bei Vorlage vor mehr als sieben Tagen ausgefertigt wurde oderd)die mit dem Buchstaben "K" oder "N" gekennzeichnet ist; die nach den §§ 1 bis 4 oder § 7 Abs. 2 für den Abgebenden erkennbar nicht ausgefertigt werden durfte, bei deren Ausfertigung eine Vorschrift des § 7 Abs. 1 Satz 2, des § 8 Abs. 1 Satz 1 und 2 oder des § 9 nicht beachtet wurde, die bei Vorlage vor mehr als sieben Tagen ausgefertigt wurde oder die mit dem Buchstaben "K" oder "N" gekennzeichnet ist;
+1. auf eine Verschreibung,
 
-2. auf eine Verschreibung für den Stationsbedarf, den Notfallbedarf und den Rettungsdienstbedarf,a)die nach den §§ 1 bis 4, § 7 Abs. 1 oder § 10 Abs. 3 für den Abgebenden erkennbar nicht ausgefertigt werden durfte oderb)bei deren Ausfertigung eine Vorschrift des § 10 Abs. 1 oder des § 11 nicht beachtet wurde; die nach den §§ 1 bis 4, § 7 Abs. 1 oder § 10 Abs. 3 für den Abgebenden erkennbar nicht ausgefertigt werden durfte oder bei deren Ausfertigung eine Vorschrift des § 10 Abs. 1 oder des § 11 nicht beachtet wurde;
+a) die nach den §§ 1 bis 4 oder § 7 Abs. 2 für den Abgebenden erkennbar nicht ausgefertigt werden durfte,
 
-3. auf eine Verschreibung nach § 8 Abs. 6, diea)nicht nach Satz 2 gekennzeichnet ist oderb)vor mehr als einem Tag ausgefertigt wurde; nicht nach Satz 2 gekennzeichnet ist oder vor mehr als einem Tag ausgefertigt wurde;
+b) bei deren Ausfertigung eine Vorschrift des § 7 Abs. 1 Satz 2, des § 8 Abs. 1 Satz 1 und 2 oder des § 9 nicht beachtet wurde,
+
+c) die bei Vorlage vor mehr als sieben Tagen ausgefertigt wurde oder
+
+d) die mit dem Buchstaben "K" oder "N" gekennzeichnet ist;
+
+2. auf eine Verschreibung für den Stationsbedarf, den Notfallbedarf und den Rettungsdienstbedarf,
+
+a) die nach den §§ 1 bis 4, § 7 Abs. 1 oder § 10 Abs. 3 für den Abgebenden erkennbar nicht ausgefertigt werden durfte oder
+
+b) bei deren Ausfertigung eine Vorschrift des § 10 Abs. 1 oder des § 11 nicht beachtet wurde;
+
+3. auf eine Verschreibung nach § 8 Abs. 6, die
+
+a) nicht nach Satz 2 gekennzeichnet ist oder
+
+b) vor mehr als einem Tag ausgefertigt wurde;
 
 4. auf eine Verschreibung nach § 5 Absatz 8, wenn sie nicht in Einzeldosen und in kindergesicherter Verpackung konfektioniert sind.
 
@@ -398,6 +496,8 @@
 
 7. vom Verantwortlichen im Sinne des § 5a Absatz 2 Satz 2 Nummer 3
 
+am Ende eines jeden Kalendermonats zu prüfen und, sofern sich der Bestand geändert hat, durch Namenszeichen und Prüfdatum zu bestätigen. Für den Fall, daß die Nachweisführung mittels elektronischer Datenverarbeitung erfolgt, ist die Prüfung auf der Grundlage zum Monatsende angefertigter Ausdrucke durchzuführen. Sobald und solange der Arzt die Nachweisführung und Prüfung nach Satz 1 Nummer 6 nicht selbst vornimmt, hat er sicherzustellen, dass er durch eine Person nach § 5 Absatz 9 Satz 1 und 2 oder § 5c Absatz 2 am Ende eines jeden Kalendermonats über die erfolgte Prüfung und Nachweisführung schriftlich oder elektronisch unterrichtet wird.
+
 (3) Die Karteikarten, Betäubungsmittelbücher oder EDV-Ausdrucke nach Absatz 2 Satz 2 sind in den in § 1 Abs. 3 genannten Einrichtungen drei Jahre, von der letzten Eintragung an gerechnet, aufzubewahren. Bei einem Wechsel in der Leitung einer Krankenhausapotheke, einer Einrichtung eines Krankenhauses, einer Tierklinik oder einem Wechsel des beauftragten Arztes nach § 5c Absatz 1 Satz 2 Nummer 1 oder § 6 Absatz 2 Satz 1 sind durch die in Absatz 2 genannten Personen das Datum der Übergabe sowie der übergebene Bestand zu vermerken und durch Unterschrift zu bestätigen. Die Karteikarten, die Betäubungsmittelbücher und die EDV-Ausdrucke sind auf Verlangen der nach § 19 Abs. 1 Satz 3 des Betäubungsmittelgesetzes zuständigen Landesbehörde einzusenden oder Beauftragten dieser Behörde vorzulegen. In der Zwischenzeit sind vorläufige Aufzeichnungen vorzunehmen, die nach Rückgabe der Karteikarten und Betäubungsmittelbücher nachzutragen sind.
 
 ### § 14 — Angaben zur Nachweisführung
@@ -418,6 +518,8 @@
 
 6. beim pharmazeutischen Unternehmen im Falle der Abgabe auf Verschreibung von Diamorphin Name und Anschrift des verschreibenden Arztes und die Nummer des Betäubungsmittelrezeptes.
 
+Bestehen bei den in § 1 Abs. 3 genannten Einrichtungen Teileinheiten, sind die Aufzeichnungen in diesen zu führen.
+
 (2) Bei der Nachweisführung ist bei flüssigen Zubereitungen die Gewichtsmenge des Betäubungsmittels, die in der aus technischen Gründen erforderlichen Überfüllung des Abgabebehältnisses enthalten ist, nur zu berücksichtigen, wenn dadurch der Abgang höher ist als der Zugang. Die Differenz ist als Zugang mit "Überfüllung" auszuweisen.
 
 ### § 15 — Formblätter
@@ -430,9 +532,21 @@ Nach § 29 Abs. 1 Satz 1 Nr. 14 des Betäubungsmittelgesetzes wird bestraft, wer
 
 1. entgegen § 1 Abs. 1 Satz 1, auch in Verbindung mit Satz 2, ein Betäubungsmittel nicht als Zubereitung verschreibt,
 
-2. a)entgegen § 2 Abs. 1, § 3 Abs. 1 oder § 5 Absatz 6 Satz 1 für einen Patienten,b)entgegen § 2 Absatz 2 Satz 1, § 3 Abs. 2 Satz 1 oder § 4 Absatz 2 Satz 1 für seinen Praxisbedarf oderc)entgegen § 4 Abs. 1 für ein Tierandere als die dort bezeichneten Betäubungsmittel oder unter Nichteinhaltung der vorgegebenen Bestimmungszwecke oder sonstiger Beschränkungen verschreibt, entgegen § 2 Abs. 1, § 3 Abs. 1 oder § 5 Absatz 6 Satz 1 für einen Patienten, entgegen § 2 Absatz 2 Satz 1, § 3 Abs. 2 Satz 1 oder § 4 Absatz 2 Satz 1 für seinen Praxisbedarf oder entgegen § 4 Abs. 1 für ein Tier
+2. a) entgegen § 2 Abs. 1, § 3 Abs. 1 oder § 5 Absatz 6 Satz 1 für einen Patienten,
 
-3. entgegen § 2 Absatz 3, § 3 Absatz 3 oder § 4 Absatz 3a)Betäubungsmittel für andere als die dort bezeichneten Einrichtungen,b)andere als die dort bezeichneten Betäubungsmittel oderc)dort bezeichnete Betäubungsmittel unter Nichteinhaltung der dort genannten Beschränkungen verschreibt oder Betäubungsmittel für andere als die dort bezeichneten Einrichtungen, andere als die dort bezeichneten Betäubungsmittel oder dort bezeichnete Betäubungsmittel unter Nichteinhaltung der dort genannten Beschränkungen verschreibt oder
+b) entgegen § 2 Absatz 2 Satz 1, § 3 Abs. 2 Satz 1 oder § 4 Absatz 2 Satz 1 für seinen Praxisbedarf oder
+
+c) entgegen § 4 Abs. 1 für ein Tier
+
+andere als die dort bezeichneten Betäubungsmittel oder unter Nichteinhaltung der vorgegebenen Bestimmungszwecke oder sonstiger Beschränkungen verschreibt,
+
+3. entgegen § 2 Absatz 3, § 3 Absatz 3 oder § 4 Absatz 3
+
+a) Betäubungsmittel für andere als die dort bezeichneten Einrichtungen,
+
+b) andere als die dort bezeichneten Betäubungsmittel oder
+
+c) dort bezeichnete Betäubungsmittel unter Nichteinhaltung der dort genannten Beschränkungen verschreibt oder
 
 4. entgegen § 7 Abs. 2 Betäubungsmittel für die Ausrüstung von Kauffahrteischiffen verschreibt,
 

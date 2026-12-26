@@ -2,7 +2,7 @@
 
 **Abkürzung:** SchnellLG
 **Ausfertigungsdatum:** 2021-06-25
-**Stand:** Geändert durch Art. 12 G v. 22.12.2023 I Nr. 409
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 2 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -72,7 +72,7 @@ Im Sinne dieses Gesetzes ist
 
 4. das Ziel eines effektiven Wettbewerbs in den Vergabeverfahren gemäß § 3 Absatz 5 und eines effektiven Wettbewerbs unter den Anbietern von Schnellladeinfrastruktur nach Abschluss der Vergabeverfahren.
 
-(2) Bei der Losbildung werden mittelständische Interessen nach Maßgabe von § 97 Absatz 4 GWB berücksichtigt. In jeder Region soll mindestens ein im Verhältnis zu den anderen Losen kleineres Los gebildet werden, das mittelständischen Unternehmen eine Teilnahme ermöglicht. Bei der Bildung aller Lose sollen wirtschaftlich attraktive und weniger attraktive Standorte gebündelt werden. Das Bundesministerium für Verkehr und digitale Infrastruktur legt im Rahmen der Ausschreibung die Voraussetzungen fest, unter denen Unternehmen auf ein Los oder auf mehrere Lose bieten können.
+(2) Bei der Losbildung werden mittelständische Interessen nach Maßgabe von § 97 Absatz 4 und § 97a des Gesetzes gegen Wettbewerbsbeschränkungen berücksichtigt. In jeder Region soll mindestens ein im Verhältnis zu den anderen Losen kleineres Los gebildet werden, das mittelständischen Unternehmen eine Teilnahme ermöglicht. Bei der Bildung aller Lose sollen wirtschaftlich attraktive und weniger attraktive Standorte gebündelt werden. Das Bundesministerium für Verkehr und digitale Infrastruktur legt im Rahmen der Ausschreibung die Voraussetzungen fest, unter denen Unternehmen auf ein Los oder auf mehrere Lose bieten können.
 
 (3) Sofern das Bundesministerium für Verkehr und digitale Infrastruktur eine Auftragsbekanntmachung oder eine Vorinformation beabsichtigt, so ist diese am Tag der Veröffentlichung dem für Verkehr zuständigen Ausschuss des Deutschen Bundestages zur Information zu übermitteln.
 
@@ -92,6 +92,8 @@ Im Sinne dieses Gesetzes ist
 
 2. Teil 4 des Gesetzes gegen Wettbewerbsbeschränkungen nicht entgegensteht.
 
+Das Angebot kann die Rahmenbedingungen nach § 3 Absatz 3 beinhalten. Es kann daneben beinhalten, dass der Bund insbesondere die Kosten für den Netzanschluss des Schnellladestandorts übernimmt, soweit der Netzanschluss nach Auslaufen der Konzession dem Bund oder einem neuen Konzessionsnehmer zugutekommt.
+
 (4) Soweit der Konzessionsnehmer den Betrieb der Schnellladepunkte weder nach Absatz 2 noch nach Absatz 3 übernimmt, kann das Bundesministerium für Verkehr und digitale Infrastruktur den Schnellladestandort in das Vergabeverfahren nach § 3 Absatz 5 und § 4 einbeziehen. Das Bundesministerium für Verkehr und digitale Infrastruktur handelt insoweit im Namen der Gesellschaft privaten Rechts nach § 1 des Infrastrukturgesellschaftserrichtungsgesetzes; es kann die Gesellschaft privaten Rechts nach § 1 des Infrastrukturgesellschaftserrichtungsgesetzes mit der Durchführung des Verfahrens nach Satz 1 beauftragen. Die Aufgaben nach § 3 Absatz 7 und § 4 Absatz 3 werden hinsichtlich der nach Satz 1 abgeschlossenen Verträge von der Gesellschaft privaten Rechts nach § 1 des Infrastrukturgesellschaftserrichtungsgesetzes wahrgenommen.
 
 (5) § 15 des Bundesfernstraßengesetzes findet Anwendung, soweit dieses Gesetz keine abweichenden Regelungen trifft.
@@ -107,6 +109,8 @@ Im Sinne dieses Gesetzes ist
 1. bei Aufgabe des Standorts dem Bundesministerium für Verkehr und digitale Infrastruktur seine Ladeinfrastruktur einschließlich der zugehörigen Rechte und Verträge ganz oder teilweise zur käuflichen Übernahme anbieten oder
 
 2. bei Weiterbetrieb des Standorts vom Bundesministerium für Verkehr und digitale Infrastruktur eine angemessene Entschädigung verlangen.
+
+Nimmt das Bundesministerium für Verkehr und digitale Infrastruktur das Angebot zur Übernahme der Ladeinfrastruktur nach Satz 1 Nummer 1 an, ist es zur Zahlung einer wirtschaftlich angemessenen Vergütung verpflichtet. Nimmt das Bundesministerium für Verkehr und digitale Infrastruktur das Angebot zur Übernahme der Ladeinfrastruktur nach Satz 1 Nummer 1 nach pflichtgemäßem Ermessen nicht an, so hat es eine angemessene Entschädigung zu leisten.
 
 (4) Beabsichtigt ein Bestandsinfrastrukturanbieter den Betrieb von Schnellladeinfrastruktur einzustellen, hat er dies dem Bundesministerium für Verkehr und digitale Infrastruktur mindestens sechs Monate vor dem geplanten Zeitpunkt der Einstellung, im Fall einer späteren Entscheidung zur Einstellung spätestens unverzüglich nach der Entscheidung, anzuzeigen.
 
@@ -127,6 +131,8 @@ Im Sinne dieses Gesetzes ist
 6. Regelungen bezüglich der Anzeigepflicht nach § 6 Absatz 4 zu treffen und
 
 7. die dem Bundesministerium für Verkehr und digitale Infrastruktur nach diesem Gesetz obliegenden Aufgaben der Gesellschaft privaten Rechts nach § 1 Absatz 1 des Infrastrukturgesellschaftserrichtungsgesetzes zur Ausübung zu übertragen, soweit Schnellladestandorte auf Flächen der Bundesautobahnen und der anderen Bundesstraßen in Bundesverwaltung bereitgestellt werden oder Bestandsinfrastrukturen auf diesen Flächen betroffen sind.
+
+Eine Rechtsverordnung nach Satz 1 bedarf nicht der Zustimmung des Bundesrates.
 
 (2) Um die Erreichung der Ziele dieses Gesetzes dauerhaft sicherzustellen, kann das Bundesministerium für Verkehr und digitale Infrastruktur durch Rechtsverordnung nach Absatz 1 Nummer 1 regeln, dass der Betrieb der im Auftrag des Bundesministeriums für Verkehr und digitale Infrastruktur errichteten Schnellladeinfrastruktur auch nach dem Auslaufen oder der sonstigen Beendigung der in Umsetzung des § 3 Absatz 5 geschlossenen Verträge ganz oder teilweise den Rahmenbedingungen unterliegt, die in diesem Gesetz oder einer Rechtsverordnung nach diesem Gesetz festgelegt sind.
 

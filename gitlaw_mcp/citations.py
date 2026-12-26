@@ -140,6 +140,12 @@ def get_abbr_index() -> dict[str, Path]:
     return _ABBR_INDEX
 
 
+def is_withdrawn(law_path: Path) -> bool:
+    """True if the law is no longer in the official collection (see update_corpus.py)."""
+    with law_path.open(encoding="utf-8") as f:
+        return any(f.readline().startswith("**Status:**") for _ in range(10))
+
+
 def find_law_file(abbreviation: str) -> Path | None:
     """
     Resolve a law abbreviation (case-insensitive) to its Markdown file.
@@ -153,11 +159,17 @@ def find_law_file(abbreviation: str) -> Path | None:
     idx = get_abbr_index()
     upper = abbreviation.upper()
     direct = idx.get(upper)
-    if direct is not None:
+    if direct is not None and not is_withdrawn(direct):
         return direct
 
     # Prefix match against year-suffixed keys
     candidates = [k for k in idx if k.startswith(upper + " ")]
+    if direct is not None:
+        # The law was replaced: "ProdHaftG" now means "ProdHaftG 2026". Without
+        # a successor the old text is still the best answer.
+        successors = [k for k in candidates if re.fullmatch(r"\d{4}", k[len(upper) + 1 :])]
+        current = [k for k in successors if not is_withdrawn(idx[k])]
+        return idx[max(current)] if current else direct
     if len(candidates) == 1:
         return idx[candidates[0]]
     if len(candidates) > 1:

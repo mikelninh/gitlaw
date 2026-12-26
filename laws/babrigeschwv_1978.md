@@ -20,6 +20,8 @@ Den Führern von Personenkraftwagen sowie von anderen Kraftfahrzeugen mit einem 
 
 3. außerhalb geschlossener Ortschaften auf Straßen, die mindestens zwei durch Fahrstreifenbegrenzung (Zeichen 295) oder durch Leitlinien (Zeichen 340) markierte Fahrstreifen für jede Richtung haben,
 
+nicht schneller als 130 km/h zu fahren (Autobahn-Richtgeschwindigkeit). Das gilt nicht, soweit nach der StVO oder nach deren Zeichen Höchstgeschwindigkeiten (Zeichen 274) bestehen.
+
 ### § 2
 
 Im übrigen bleiben die Vorschriften der Straßenverkehrs-Ordnung unberührt und gelten entsprechend für diese Verordnung. Die in § 1 genannten Zeichen sind die der Straßenverkehrs-Ordnung.
@@ -33,3 +35,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

@@ -124,6 +124,8 @@ Die obersten Landesbehörden können, wenn die Belange der Milchwirtschaft es er
 
 2. daß das Ergebnis als "Amtliche Preisnotierung der Notierungskommission ..." festzuhalten und umgehend zu veröffentlichen ist.
 
+Das Bundesministerium kann im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie nähere Bestimmungen über das Verfahren der Notierung sowie über die Zusammensetzung der Notierungskommissionen treffen.
+
 (4) Preise und Preisspannen sind nur festzusetzen, soweit dies erforderlich ist, um eine angemessene Preisgestaltung sicherzustellen.
 
 (5) Rechtsverordnungen nach Absatz 1 Nr. 1 und 2 und Absatz 3 bedürfen der Zustimmung des Bundesrates; sie sind gleichzeitig dem Bundestag bekanntzugeben.
@@ -141,6 +143,8 @@ Die obersten Landesbehörden können, wenn die Belange der Milchwirtschaft es er
 -
 
 ### § 22 — Umlagen
+
+(1) Die Landesregierungen können im Benehmen mit der Landesvereinigung (§ 14) oder den berufsständischen Organisationen gemeinsam von den Molkereien, Milchsammelstellen und Rahmstationen Umlagen bis zu 0,1 Cent je Kilogramm angelieferter Milch erheben, um die Milchwirtschaft zu fördern. Auf Antrag der Landesvereinigung oder der berufsständischen Organisationen gemeinsam können die Landesregierungen Umlagen bis zu 0,2 Cent je Kilogramm angelieferter Milch erheben, wenn die Umlagen von 0,25 Pf (Satz 1) zur Erfüllung der unter Absatz 2 Nr. 1 bis 6 bezeichneten Aufgaben nicht ausreichen. Die Umlagepflicht kann auf angelieferte Sahne (Rahm) im Sinne des § 1 Abs. 5 erstreckt werden; hierbei ist die Sahne (der Rahm) in die entsprechenden Einheiten in Milch umzurechnen. Zu der Umlage gemäß Satz 1 können auch Vorzugsmilchbetriebe mit der von ihnen abgesetzten Vorzugsmilch herangezogen werden. Das gleiche gilt für Milcherzeuger, die Milch oder Sahne (Rahm) unmittelbar an Milchhändler, Groß- oder Einzelverbraucher abgeben dürfen, sowie für die Hersteller von Landbutter, mit der Maßgabe, daß ein Pauschalbetrag erhoben werden kann. Die Landesregierungen können ihre Befugnisse nach Satz 1 und 2 auf oberste Landesbehörden übertragen.
 
 (2) Die nach Absatz 1 aufkommenden Mittel können nur verwendet werden für die
 
@@ -164,6 +168,8 @@ Die obersten Landesbehörden können, wenn die Belange der Milchwirtschaft es er
 
 3. zur Förderung der Qualität bei zentralem Absatz von Milcherzeugnissen.
 
+Wenn die nach Absatz 1 aufkommenden Mittel zur Erfüllung der in Nummern 1 bis 3 bezeichneten Aufgaben nicht ausreichen, können die Landesregierungen im Benehmen mit der Landesvereinigung oder den berufsständischen Organisationen zur Erfüllung dieser Aufgaben je Kilogramm angelieferter Milch die Umlage um höchstens 0,15 Cent erhöhen; Absatz 1 Satz 3 bis 6 findet entsprechende Anwendung.
+
 (3) Die aufkommenden Mittel sind gesondert zu verwalten. Sie dürfen nicht zur Bestreitung von Verwaltungskosten der obersten Landesbehörden und ihrer nachgeordneten Dienststellen verwendet werden. Die Landesvereinigung (§ 14) oder die berufsständischen Organisationen sind vor Verwendung der Mittel zu hören.
 
 (4) Die obersten Landesbehörden können bestimmen, daß Beiträge und Gebühren, die von Molkereien oder ihren Zusammenschlüssen für die in Absatz 2 aufgeführten Zwecke an milchwirtschaftliche Einrichtungen geleistet werden, ganz oder teilweise aus dem Aufkommen der Umlage (Absatz 1) abgegolten werden. Die Befugnis nach Satz 1 gilt nicht für Beiträge nach dem Absatzfondsgesetz vom 26. Juni 1969 (Bundesgesetzbl. I S. 635).
@@ -173,6 +179,8 @@ Die obersten Landesbehörden können, wenn die Belange der Milchwirtschaft es er
 ### § 23 — Anfechtungsverfahren und Beitreibung
 
 (1) Widerspruch und Anfechtungsklage gegen Verwaltungsakte, die auf Grund des § 12 und auf Grund einer auf § 12 beruhenden Rechtsverordnung erlassen werden, haben keine aufschiebende Wirkung.
+
+(2) Die Beitreibung von Abgaben (§§ 12, 12a), Umlagen (§ 22) und den nach der Verordnung M Nr. 2/57 über Milchauszahlungspreise vom 24. Juli 1957 (Bundesanzeiger Nr. 142 vom 27. Juli 1957) an Ausgleichskassen abzuführenden Ersparnisbeträgen kann nach den Bestimmungen der Abgabenordnung und ihren Durchführungsbestimmungen durchgeführt werden.
 
 > § 23 Abs. 2 Kursivdruck: V v. 24.7.1957 aufgeh. durch Art. 2 G v. 22.6.1963 I 411
 
@@ -224,6 +232,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft kann das Max Rubner-Ins
 
 (1) Die obersten Landesbehörden können die ihnen nach diesem Gesetz übertragenen Aufgaben auf andere Behörden übertragen.
 
+(2) Das Bundesministerium kann die ihm nach diesem Gesetz erteilten Ermächtigungen zum Erlaß von Rechtsverordnungen auf die obersten Landesbehörden übertragen. Diese Ermächtigung gilt nicht für Rechtsverordnungen auf Grund des § 20 Abs. 3.
+
 ## Vierter Teil: Bußgeld- und Schlußbestimmungen
 
 ### § 30 — Ordnungswidrigkeiten
@@ -240,6 +250,14 @@ Das Bundesministerium für Ernährung und Landwirtschaft kann das Max Rubner-Ins
 
 5. die Bestimmungen des § 16 Abs. 1 oder Abs. 3 Satz 2, die Buchführungspflicht nach § 25 verletzt oder einer Auflage nach § 16 Abs. 4 zuwiderhandelt,
 
+6.
+
+7. die Auskünfte, zu denen er nach § 27 dieses Gesetzes und nach den §§ 1 bis 3 der Verordnung über Auskunftspflicht vom 13. Juli 1923 (Reichsgesetzbl. I S. 699, 723) verpflichtet ist, ganz oder teilweise verweigert oder nicht in der gesetzten Frist erteilt oder unrichtige oder unvollständige Angaben macht,
+
+8. die Einsicht in Geschäftsbriefe, Geschäftsbücher oder sonstige Unterlagen oder die Besichtigung oder die Untersuchung von Betriebseinrichtungen oder -räumen den Beauftragten der auskunftsberechtigten Stellen (§ 27 Abs. 1 und 2) verweigert oder sie dabei behindert,
+
+9. einer Rechtsverordnung nach den §§ 6, 10, 12 Abs. 9, §§ 13, 18 oder 24 Abs. 2 Nr. 3, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder einer auf Grund dieses Gesetzes ergangenen vollziehbaren Verfügung zuwiderhandelt.
+
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfundzwanzigtausend Euro geahndet werden.
 
 (3) Gegenstände, auf die sich die Ordnungswidrigkeit bezieht, können eingezogen werden.
@@ -254,11 +272,17 @@ Rechtsverordnungen, die auf Grund des § 27 Abs. 2 erlassen werden, bedürfen de
 
 (1) Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.
 
+(2) Mit Inkrafttreten dieses Gesetzes treten die §§ 20 bis 34 und 38 des Milchgesetzes vom 31. Juli 1930 (Reichsgesetzbl. I S. 421) in der Fassung des Artikels 5 der Verordnung des Reichspräsidenten vom 23. März 1933 (Reichsgesetzbl. I S. 143) und des Zweiten Gesetzes zur Änderung des Milchgesetzes vom 20. Juli 1933 (Reichsgesetzbl. I S. 527) außer Kraft; die übrigen Bestimmungen des Milchgesetzes bleiben unberührt. ...
+
 (3) Mit Inkrafttreten dieses Gesetzes treten entgegenstehende Bestimmungen außer Kraft, insbesondere
 
 1. bis 12.
 
 13. die Bekanntmachung des Reichsministers für Ernährung und Landwirtschaft vom 8. Februar 1940 (Deutscher Reichsanzeiger Nr. 46),
+
+14.
+
+15. alle Anordnungen der Wirtschaftlichen Vereinigung der Dauermilcherzeuger, der deutschen milchwirtschaftlichen Vereinigung (Hauptvereinigung), der Hauptvereinigung der deutschen Milchwirtschaft, der Hauptvereinigung der deutschen Milch- und Fettwirtschaft, der Hauptvereinigung der deutschen Eierwirtschaft und der Hauptvereinigung der deutschen Milch-, Fett- und Eierwirtschaft.
 
 (4) Verweisungen auf Vorschriften, die nach Absatz 2 und 3 außer Kraft getreten sind, gelten als Verweisungen auf die entsprechenden Bestimmungen dieses Gesetzes und seine Durchführungsbestimmungen.
 

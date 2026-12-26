@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Jubiläumszuwendungen an Beamtinnen und
-Beamte bei der Deutschen Telekom AG
+# Verordnung über die Gewährung von Jubiläumszuwendungen an Beamtinnen und Beamte bei der Deutschen Telekom AG
 
 **Abkürzung:** TelekomJubV
 **Ausfertigungsdatum:** 2005-06-21

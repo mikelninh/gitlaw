@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Europäisches Jahr der Musik 1985)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Europäisches Jahr der Musik 1985)
 
 **Abkürzung:** Münz5DMBek 1985
 **Ausfertigungsdatum:** 1985-03-26
@@ -18,8 +17,22 @@ Deutschen Mark (Gedenkmünze Europäisches Jahr der Musik 1985)
 
 (5) Die Bildseite zeigt das Emblem des Europäischen Jahres der Musik in einem aus dem Mittelpunkt nach links unten herausgerückten Kreis, rechts davon zwei Noten. Über dem Emblem befindet sich die Aufschrift:
 
+"1985 EUROPÄISCHES JAHR DER MUSIK".
+
 (6) Die Wertseite trägt einen Adler in einem ebenfalls aus dem Mittelpunkt nach links unten herausgerückten Kreis, rechts davon die Wertziffer 5, darunter die Worte "DEUTSCHE MARK". Unter dem Wort "MARK" befindet sich das Münzzeichen "F" der Staatlichen Münze Stuttgart. Im oberen Teil ist die Aufschrift
+
+"1985 BUNDESREPUBLIK DEUTSCHLAND"
+
+angebracht.
 
 (7) Der glatte Münzrand enthält in vertiefter Prägung die Namen der Komponisten SCHÜTZ, BACH, HÄNDEL, SCARLATTI und BERG, an deren 400. Geburtstag (SCHÜTZ), 300. Geburtstag (BACH, HÄNDEL, SCARLATTI) bzw. 100. Geburtstag (BERG) 1985 erinnert wird. Zwischen den Namen SCHÜTZ, BACH, HÄNDEL, SCARLATTI und BERG ist jeweils eine Arabeske, zwischen den Namen BERG und SCHÜTZ eine liegende Raute eingeprägt.
 
 (8) Der Entwurf der Münze stammt von Herwig Otto, Rodenbach.
+
+(9) Dies wird namens der Bundesregierung bekanntgemacht.
+
+Der Bundesminister der Finanzen
+
+Abbildung der Münze
+
+(Inhalt: Nicht darstellbare Abbildung, Fundstelle: BGBl I 1985, 647)

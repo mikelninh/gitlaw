@@ -2,7 +2,8 @@
 
 **Abkürzung:** BattDG
 **Ausfertigungsdatum:** 2025-09-30
-**Stand:** Geändert durch Art. 2 G v. 30.9.2025 I Nr. 233
+**Stand:** Geändert durch Art. 2 G v. 25.11.2025 I Nr. 286
+**Hinweis:** mittelbare Änderung durch Art. 3 G v. 25.11.2025 I Nr. 286 ist berücksichtigt; Ersetzt G 2129-53 v. 25.6.2009 I 1582 (BattG)
 
 ---
 
@@ -15,6 +16,8 @@
 Dieses Gesetz dient der Durchführung und Ergänzung der Verordnung (EU) 2023/1542. Um diese Ziele zu erreichen, soll das Gesetz das Marktverhalten der Verpflichteten regeln.
 
 ### § 2 — Anwendungsbereich des Gesetzes
+
+(1) Dieses Gesetz ist anzuwenden auf Batterien und Altbatterien im Anwendungsbereich der Verordnung (EU) 2023/1542. Es findet keine Anwendung auf Batterien, in den in Artikel 1 Absatz 5 und 6 der Verordnung (EU) 2023/1542 genannten Fällen.
 
 (2) Soweit die Verordnung (EU) 2023/1542, dieses Gesetz und die auf Grundlage dieses Gesetzes erlassenen Rechtsverordnungen keine abweichenden Vorschriften enthalten, sind das Kreislaufwirtschaftsgesetz vom 24. Februar 2012 (BGBl. I S. 212), das zuletzt durch Artikel 5 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, mit Ausnahme von § 17 Absatz 4 und § 54 des Kreislaufwirtschaftsgesetzes und die aufgrund des Kreislaufwirtschaftsgesetzes oder des bis zum Ablauf des 31. Mai 2012 geltenden Kreislaufwirtschafts- und Abfallgesetzes erlassenen Rechtsverordnungen in der jeweils geltenden Fassung anzuwenden. Die §§ 27, 50 Absatz 3, § 59 Absatz 1 Satz 1 und Absatz 2 des Kreislaufwirtschaftsgesetzes sowie die §§ 60 und 66 des Kreislaufwirtschaftsgesetzes gelten entsprechend.
 
@@ -30,7 +33,13 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 3. „Beteiligungsmenge“ den Durchschnitt der jeweils in den drei vorangegangenen Kalenderjahren auf dem Markt im Geltungsbereich des Gesetzes bereitgestellten Batterien einer Batteriekategorie unter Berücksichtigung einer anteiligen Zurechnung nach § 13 Absatz 4;
 
-4. „Sachverständiger“ jeden, der a)nach § 36 der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung öffentlich bestellt ist,b)als Umweltgutachter oder Umweltgutachterorganisation aufgrund einer Zulassung nach den §§ 9 und 10 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 17 des Gesetzes vom 10. August 2021 (BGBl. I S. 3436) geändert worden ist, in der jeweils geltenden Fassung, oder nach Maßgabe des § 18 des Umweltauditgesetzes in der jeweils geltenden Fassung in dem Bereich tätig werden darf, der näher bestimmt wird durch Anhang I Abschnitt E Abteilung 38 der Verordnung (EG) Nr. 1893/2006, oderc)in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassen ist und eine Tätigkeit im Inland nur vorübergehend und gelegentlich ausüben will und seine Berufsqualifikation vor Aufnahme der Tätigkeit entsprechend § 13a der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung hat nachprüfen lassen; § 13b der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung gilt entsprechend; Verfahren nach dieser Nummer können über eine einheitliche Stelle abgewickelt werden; nach § 36 der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung öffentlich bestellt ist, als Umweltgutachter oder Umweltgutachterorganisation aufgrund einer Zulassung nach den §§ 9 und 10 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 17 des Gesetzes vom 10. August 2021 (BGBl. I S. 3436) geändert worden ist, in der jeweils geltenden Fassung, oder nach Maßgabe des § 18 des Umweltauditgesetzes in der jeweils geltenden Fassung in dem Bereich tätig werden darf, der näher bestimmt wird durch Anhang I Abschnitt E Abteilung 38 der Verordnung (EG) Nr. 1893/2006, oder in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassen ist und eine Tätigkeit im Inland nur vorübergehend und gelegentlich ausüben will und seine Berufsqualifikation vor Aufnahme der Tätigkeit entsprechend § 13a der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung hat nachprüfen lassen; § 13b der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung gilt entsprechend; Verfahren nach dieser Nummer können über eine einheitliche Stelle abgewickelt werden;
+4. „Sachverständiger“ jeden, der
+
+a) nach § 36 der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung öffentlich bestellt ist,
+
+b) als Umweltgutachter oder Umweltgutachterorganisation aufgrund einer Zulassung nach den §§ 9 und 10 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 17 des Gesetzes vom 10. August 2021 (BGBl. I S. 3436) geändert worden ist, in der jeweils geltenden Fassung, oder nach Maßgabe des § 18 des Umweltauditgesetzes in der jeweils geltenden Fassung in dem Bereich tätig werden darf, der näher bestimmt wird durch Anhang I Abschnitt E Abteilung 38 der Verordnung (EG) Nr. 1893/2006, oder
+
+c) in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum niedergelassen ist und eine Tätigkeit im Inland nur vorübergehend und gelegentlich ausüben will und seine Berufsqualifikation vor Aufnahme der Tätigkeit entsprechend § 13a der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung hat nachprüfen lassen; § 13b der Gewerbeordnung in der am 27. Dezember 2024 geltenden Fassung gilt entsprechend; Verfahren nach dieser Nummer können über eine einheitliche Stelle abgewickelt werden;
 
 5. „Berichtsjahr“ das Kalenderjahr der Rücknahme oder Sammlung der Altbatterien;
 
@@ -51,6 +60,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 2. Fulfilment-Dienstleister die Lagerhaltung, Verpackung, Adressierung oder den Versand von Batterien dieses Herstellers nicht vornehmen.
 
 ### § 5 — Registrierung der Hersteller
+
+(1) Bevor ein Hersteller Batterien im Geltungsbereich dieses Gesetzes erstmals auf dem Markt bereitstellt, ist er oder im Fall der Bevollmächtigung nach § 40 Absatz 2 Satz 1 sein Bevollmächtigter für die erweiterte Herstellerverantwortung verpflichtet, sich nach Artikel 55 Absatz 2 Unterabsatz 1 Satz 1 der Verordnung (EU) 2023/1542 bei der zuständigen Behörde mit der Marke und der jeweiligen Batteriekategorie nach Artikel 3 Absatz 1 Nummer 9 und 11 bis 14 der Verordnung (EU) 2023/1542 registrieren zu lassen. Die Verpflichtung nach Satz 1 ist abweichend von Artikel 55 Absatz 6 der Verordnung (EU) 2023/1542 auch dann vom Hersteller oder im Fall der Bevollmächtigung nach § 40 Absatz 2 Satz 1 von seinem Bevollmächtigten für die erweiterte Herstellerverantwortung zu erfüllen, wenn eine Organisation für Herstellerverantwortung benannt ist. Die Registrierung ist auf Antrag bei Vorliegen aller Voraussetzungen nach Artikel 55 Absatz 3 bis 5 und 7 der Verordnung (EU) 2023/1542 und nach Absatz 2 zu erteilen. Die Registrierung gilt nach Ablauf von zwölf Wochen ab dem Zeitpunkt, zu dem alle gemäß Artikel 55 Absatz 2 und 3 der Verordnung (EU) 2023/1542 erforderlichen Informationen vorgelegt worden sind, als erteilt, sofern kein Fall des Satzes 6 vorliegt. Auf Verlangen des Antragstellers ist diesem der Eintritt der Registrierungsfiktion nach Satz 4 schriftlich zu bescheinigen und eine Registrierungsnummer zu erteilen. Die Frist nach Artikel 55 Absatz 9 Buchstabe b der Verordnung (EU) 2023/1542 kann mit Zustimmung des Antragstellers verlängert werden.
 
 (2) Der Antrag auf Registrierung nach Absatz 1 Satz 3 und die Übermittlung der Angaben nach Artikel 55 Absatz 3 bis 5 und 7 der Verordnung (EU) 2023/1542 erfolgen über das auf der Internetseite der zuständigen Behörde zur Verfügung gestellte elektronische Datenverarbeitungssystem nach Maßgabe der jeweils geltenden Verfahrensanweisung für das elektronische Datenverarbeitungssystem. Die zuständige Behörde kann Ausnahmen von Satz 1 zulassen. Sie kann für die sonstige Kommunikation mit den Herstellern oder mit deren Bevollmächtigten für die erweiterte Herstellerverantwortung die elektronische Übermittlung, eine bestimmte Verschlüsselung sowie die Eröffnung eines Zugangs für die Übermittlung elektronischer Dokumente verlangen. Die Verfahrensanweisung nach Satz 1 und die Anforderungen nach Satz 3 sind auf der Internetseite der zuständigen Behörde zu veröffentlichen.
 
@@ -112,7 +123,11 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 5. Steuern und Sozialversicherungsbeiträge.
 
+Die zuständige Behörde kann von der Organisation für Herstellerverantwortung die Übermittlung weiterer für die Prüfung im Einzelfall erforderlicher Angaben verlangen, insbesondere die Vorlage geeigneter Unterlagen eines Kreditinstituts, eines Wirtschaftsprüfers oder eines vereidigten Buchprüfers.
+
 (5) Das Vorliegen der notwendigen Voraussetzungen für die voraussichtliche Erreichung des Sammelziels nach Artikel 59 Absatz 3 oder Artikel 60 Absatz 3 der Verordnung (EU) 2023/1542 und die Einhaltung der Vorgaben nach Artikel 58 Absatz 2 der Verordnung (EU) 2023/1542 sind im Rahmen des Zulassungsverfahrens durch Gutachten eines unabhängigen Sachverständigen glaubhaft zu machen. Satz 1 gilt entsprechend für den Eigenkontrollbericht nach Artikel 58 Absatz 5 Satz 2 der Verordnung (EU) 2023/1542, im Rahmen der regelmäßigen Überprüfung nach § 31 Absatz 2 und im Verfahren über einen Widerruf der Zulassung nach Artikel 58 Absatz 6 der Verordnung (EU) 2023/1542 in der Fassung vom 12. Juli 2023 oder nach § 33 Absatz 2 oder 3. Die Pflicht zur Glaubhaftmachung durch Gutachten eines unabhängigen Sachverständigen gilt zusätzlich für vergangene Zeiträume mit der Maßgabe, dass an die Stelle der voraussichtlichen Erreichung oder Einhaltung die tatsächliche Erreichung des Ziels oder Einhaltung der Vorgaben tritt. § 24 Absatz 1, § 26 Absatz 1 Satz 2 Nummer 2 des Verwaltungsverfahrensgesetzes und § 12 Absatz 1 Satz 1 Nummer 1 des Bundesgebührengesetzes bleiben unberührt.
+
+(6) Die Zulassung nach Artikel 58 Absatz 2 der Verordnung (EU) 2023/1542 und nach den Absätzen 2 und 3 für eine bestimmte Batteriekategorie ist auf eine maximale von der Organisation für Herstellerverantwortung gemäß § 7 Absatz 2 Satz 2 insgesamt bestätigbare Beteiligungsmenge in der jeweiligen Kategorie zu begrenzen (Pflichtenwahrnehmungsgrenze).
 
 (7) Die Zulassung einer Organisation für Herstellerverantwortung kann auch nachträglich mit Auflagen verbunden werden, die erforderlich sind, um die Einhaltung der Vorgaben aus Artikel 58 Absatz 2 der Verordnung (EU) 2023/1542 und der Verwertungsanforderungen nach Artikel 70 und 71 der Verordnung (EU) 2023/1542 dauerhaft sicherzustellen.
 
@@ -146,11 +161,13 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 1. die Wiederaufladbarkeit sowie die Reparierbarkeit der Batterie,
 
-2. der CO2-Fußabdruck nach Artikel 7 der Verordnung (EU) 2023/1542,
+2. der CO₂-Fußabdruck nach Artikel 7 der Verordnung (EU) 2023/1542,
 
 3. die Verwendung von Rezyklaten nach Artikel 8 der Verordnung (EU) 2023/1542 sowie
 
 4. ob die Batterie umgenutzt oder wiederaufgearbeitet oder einer Vorbereitung zur Wiederverwendung oder Umnutzung zugeführt wurde.
+
+Der jeweilige Beitrag hat sich dabei an den einzelnen chemischen Zusammensetzungen der Batterien sowie der Batteriekategorie zu bemessen.
 
 (2) Jede Organisation für Herstellerverantwortung hat dem Umweltbundesamt alle zwei Jahre bis zum 1. Juni zu berichten, wie sie die Vorgaben nach Absatz 1 bei der Bemessung der Beiträge im vorangegangenen Kalenderjahr umgesetzt hat. Der erste Bericht ist für das Kalenderjahr 2026 vorzulegen. Das Umweltbundesamt prüft die Berichte auf Plausibilität. Es kann verbindliche Vorgaben hinsichtlich der Form der Berichte beschließen und auf ihren Internetseiten veröffentlichen.
 
@@ -172,11 +189,15 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 2. öffentlich-rechtliche Entsorgungsträger oder Behandlungsanlagen nach § 17 eine Abholmasse von 180 Kilogramm erreicht und gemeldet haben.
 
+Zwischen der Organisation für Herstellerverantwortung und der angeschlossenen Sammelstelle kann eine geringere Abholmasse für die Rücknahme vereinbart werden. Erreicht eine angeschlossene Sammelstelle in einem Kalenderjahr die geforderte Abholmasse nicht, so kann sie von der Organisation für Herstellerverantwortung dennoch die einmalige Abholung der zurückgenommenen Altbatterien fordern.
+
 (4) Die Rücknahme durch die Organisationen für Herstellerverantwortung nach Absatz 1 Nummer 2 hat innerhalb von 15 Werktagen zu erfolgen, sobald
 
 1. Händler oder freiwillige Sammelstellen eine Abholmasse von 45 Kilogramm erreicht und gemeldet haben oder
 
 2. öffentlich-rechtliche Entsorgungsträger oder Behandlungsanlagen nach § 17 eine Abholmasse von 90 Kilogramm erreicht und gemeldet haben.
+
+Zwischen der Organisation für Herstellerverantwortung und der angeschlossenen Sammelstelle kann eine abweichende Abholmasse für die Rücknahme vereinbart werden. Erreicht eine angeschlossene Sammelstelle in einem Kalenderjahr die geforderte Abholmasse nicht, so kann sie von der Organisation für Herstellerverantwortung dennoch die einmalige Abholung der zurückgenommenen Altbatterie fordern.
 
 (5) Die Organisationen für Herstellerverantwortung nach Absatz 1 Nummer 3 haben Altbatterien der jeweiligen Batteriekategorie nach Artikel 61 Absatz 1 und 2 der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 oder, sofern die zuständige Behörde eine Meldung nach § 22 Absatz 1 erhält, gemäß der Zuweisung der zuständigen Behörde nach § 32 Absatz 6 zurückzunehmen. Zwischen der Organisation für Herstellerverantwortung und der Sammelstelle nach Artikel 61 Absatz 1 Unterabsatz 1 Satz 2 kann eine zu erreichende Abholmasse vereinbart werden. Erreicht eine Sammelstelle in einem Kalenderjahr die geforderte Abholmasse nicht, so kann sie von der Organisation für Herstellerverantwortung dennoch die einmalige Abholung der zurückgenommenen Altbatterien fordern.
 
@@ -190,6 +211,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 4. die erreichten Sammelquoten, Recyclingeffizienzen und Quoten für die stoffliche Verwertung.
 
+Eine Information nach Satz 1 muss nicht veröffentlicht werden, wenn es sich um ein Geschäftsgeheimnis im Sinne von § 2 Nummer 1 des Gesetzes zum Schutz von Geschäftsgeheimnissen vom 18. April 2019 (BGBl. I S. 466) handelt.
+
 (7) Die Organisationen für Herstellerverantwortung stellen den Händlern die zur Erfüllung der Pflicht aus Artikel 74 Absatz 5 der Verordnung (EU) 2023/1542 erforderlichen Informationen zur Verfügung.
 
 (8) Die Organisationen für Herstellerverantwortung für Starter-, Industrie- und Elektrofahrzeugbatterien haben der zuständigen Behörde jeden Abfallbewirtschafter anzuzeigen, der im Rahmen eines Auswahlverfahrens nach Artikel 57 Absatz 8 der Verordnung (EU) 2023/1542 ausgewählt wurde. Die Anzeige muss die Anschrift und die Kontaktinformationen des ausgewählten Abfallbewirtschafters enthalten. Ergeben sich nach der Anzeige Änderungen an der Auswahl eines Abfallbewirtschafters, sind diese der zuständigen Behörde unverzüglich mitzuteilen.
@@ -197,6 +220,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 (9) Die Organisationen für Herstellerverantwortung für Gerätebatterien und für LV-Batterien erstatten dem Umweltbundesamt die im Rahmen der Erhebung über die Zusammensetzung der gesammelten gemischten Siedlungsabfälle gemäß Artikel 69 Absatz 5 Satz 1 der Verordnung (EU) 2023/1542 entstandenen Kosten. Sie tragen die Kosten entsprechend dem Marktanteil der in Verkehr gebrachten Masse an Batterien der jeweils bei ihnen selbst beteiligten Hersteller oder über einen Bevollmächtigten für die erweiterte Herstellerverantwortung beteiligten Hersteller.
 
 ### § 12 — Wegfall einer Organisation für Herstellerverantwortung
+
+(1) Wird die Zulassung einer Organisation für Herstellerverantwortung für eine bestimmte Kategorie von Batterien nach Artikel 58 Absatz 6 der Verordnung (EU) 2023/1542 oder § 33 Absatz 2 oder 3 widerrufen oder in sonstiger Weise unwirksam, so hat die Organisation für Herstellerverantwortung der zuständigen Behörde unverzüglich die in Artikel 75 Absatz 1 und Absatz 2 auch in Verbindung mit Absatz 4 der Verordnung (EU) 2023/1542 und die in § 26 genannten Informationen für das vorangegangene und laufende Kalenderjahr zu melden.
 
 (2) Im Fall des Widerrufs oder der sonstigen Unwirksamkeit der Zulassung einer Organisation für Herstellerverantwortung für Geräte- oder LV-Batterien besteht für die anderen weiterhin zugelassenen Organisationen für Herstellerverantwortung für dieselbe Kategorie von Batterien die Auffangsammelpflicht. Nach der Auffangsammelpflicht müssen die weiterhin zugelassenen Organisationen für Herstellerverantwortung im Verhältnis ihrer Pflichtenwahrnehmungsgrenze in der jeweiligen Kategorie zueinander noch nicht erfüllte Verpflichtungen der weggefallenen Organisation für Herstellerverantwortung entsprechend der Zuweisung der zuständigen Behörde nach § 31 Absatz 6 Satz 1 erfüllen.
 
@@ -210,11 +235,11 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 (2) Bei der Berechnung der Sammelquote nach Absatz 1 und Artikel 59 Absatz 3 Satz 2 in Verbindung mit Anhang XI der Verordnung (EU) 2023/1542 darf die Masse der im Berichtsjahr zurückgenommenen Blei-Säure-Gerätealtbatterien nur insoweit herangezogen werden, als sie die Masse der von den jeweils im Berichtsjahr beteiligten Herstellern im Durchschnitt der vorausgegangenen drei Kalenderjahre erstmals auf den Markt bereitgestellten Blei-Säure-Gerätebatterien, die im Geltungsbereich dieses Gesetzes für eine getrennte Erfassung zur Verfügung steht, nicht übersteigt.
 
+(3) Für die Berechnung der Sammelquote nach den Absätzen 1 und 2 und Artikel 59 Absatz 3 Satz 1 sowie Artikel 60 Absatz 3 Satz 1 der Verordnung (EU) 2023/1542 in Verbindung mit Anhang XI der Verordnung (EU) 2023/1542 bezogen auf das Berichtsjahr ist auf die Massen an Gerätebatterien oder LV-Batterien abzustellen, die insgesamt von den jeweils im Berichtsjahr an der Organisation für Herstellerverantwortung beteiligten Herstellern jeweils durchschnittlich in den dem Berichtsjahr vorangegangenen drei Kalenderjahren erstmals auf dem Markt bereitgestellt wurden.
+
 (4) Bei einem unterjährigen Wechsel eines Herstellers von einer Organisation für Herstellerverantwortung zu einer anderen Organisation für Herstellerverantwortung wird die erstmals auf dem Markt bereitgestellte Masse an Gerätebatterien oder Batterien für leichte Verkehrsmittel der dem Berichtsjahr vorangegangenen drei Kalenderjahre bei der Berechnung der Sammelquote nach den Absätzen 1 bis 3 und Artikel 59 Absatz 3 und Artikel 60 Absatz 3 der Verordnung (EU) 2023/1542 im zeitlichen Verhältnis der jeweiligen Beteiligung im Berichtsjahr der jeweiligen Organisation für Herstellerverantwortung zugerechnet. Hersteller, die die Beauftragung einer Organisation für Herstellerverantwortung beenden, ohne daran anschließend eine andere Organisation für Herstellerverantwortung zu beauftragen, gelten für die Berechnung der Sammelquote bis zum Ablauf des dritten Kalenderjahres nach Beendigung der Beauftragung als bei der bisherigen Organisation für Herstellerverantwortung beteiligt.
 
 (5) Jeder Hersteller ist verpflichtet, der Organisation für Herstellerverantwortung, an der er beteiligt ist, die zur Erfüllung der Ermittlung der Sammelquote erforderlichen Daten auf Verlangen der Organisation für Herstellerverantwortung bereitzustellen. Absatz 1 gilt für Hersteller, die die erweiterte Herstellerverantwortung individuell wahrnehmen, entsprechend.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 30.9.2025 I Nr. 233 +++)
 
 ### § 14 — Rücknahmepflichten der Händler
 
@@ -282,11 +307,21 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 (1) Händler nach § 18, mitwirkende öffentlich-rechtliche Entsorgungsträger nach § 20 und überlassungspflichtige Dritte nach § 21 können der zuständigen Behörde angenommene Altbatterien unter Angabe einer Schätzmenge der abzuholenden Masse zur Zuweisung an eine für die jeweilige Batteriekategorie zugelassene Organisation für Herstellerverantwortung melden, sobald
 
-1. für Industriealtbatterien a)Händler eine Abholmasse von 45 Kilogramm erreicht haben oderb)öffentlich-rechtliche Entsorgungsträger und überlassungspflichtige Dritte eine Abholmasse von 90 Kilogramm erreicht haben, Händler eine Abholmasse von 45 Kilogramm erreicht haben oder öffentlich-rechtliche Entsorgungsträger und überlassungspflichtige Dritte eine Abholmasse von 90 Kilogramm erreicht haben,
+1. für Industriealtbatterien
 
-2. für Starteraltbatterien a)Händler eine Abholmasse von 90 Kilogramm erreicht haben oderb)öffentlich-rechtliche Entsorgungsträger eine Abholmasse von 180 Kilogramm erreicht haben, und Händler eine Abholmasse von 90 Kilogramm erreicht haben oder öffentlich-rechtliche Entsorgungsträger eine Abholmasse von 180 Kilogramm erreicht haben, und
+a) Händler eine Abholmasse von 45 Kilogramm erreicht haben oder
+
+b) öffentlich-rechtliche Entsorgungsträger und überlassungspflichtige Dritte eine Abholmasse von 90 Kilogramm erreicht haben,
+
+2. für Starteraltbatterien
+
+a) Händler eine Abholmasse von 90 Kilogramm erreicht haben oder
+
+b) öffentlich-rechtliche Entsorgungsträger eine Abholmasse von 180 Kilogramm erreicht haben, und
 
 3. für Elektrofahrzeugaltbatterien eine Abholmasse von 200 Kilogramm erreicht wurde.
+
+Sofern bei der Abholung besondere Sicherheitsanforderungen zu berücksichtigen sind, ist dies bei der Meldung nach Satz 1 anzugeben.
 
 (2) Die Händler nach § 18, mitwirkende öffentlich-rechtliche Entsorgungsträger nach § 20 und überlassungspflichtige Dritte nach § 21 sind verpflichtet, zurückgenommene Industrie-, Starter- und Elektrofahrzeugaltbatterien entsprechend der Zuweisung einer für die jeweilige Batteriekategorie zugelassenen Organisation für Herstellerverantwortung zu überlassen.
 
@@ -344,6 +379,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 5. Vertreter der Länder und des Bundes.
 
+Der Beirat gibt sich eine Geschäftsordnung. Die Organisationen für Herstellerverantwortung tragen die Kosten entsprechend dem Marktanteil der in Verkehr gebrachten Masse an Batterien der jeweils bei ihnen selbst beteiligten Hersteller oder über einen Bevollmächtigten für die erweiterte Herstellerverantwortung beteiligten Hersteller.
+
 (4) Die Organisationen für Herstellerverantwortung haben eine gemeinsame einheitliche Kennzeichnung für Rücknahme- und Sammelstellen zu entwerfen, diese den Rücknahme- und Sammelstellen unentgeltlich zur Verfügung zu stellen und bei den Rücknahme- und Sammelstellen dauerhaft für die Nutzung der Kennzeichnung zu werben. Die Organisationen für Herstellerverantwortung können auch gemeinschaftlich einen Dritten mit der Wahrnehmung der Pflicht aus Satz 1 beauftragen. Absatz 3 Satz 3 gilt entsprechend.
 
 ## Kapitel 5: Mitteilungspflichten
@@ -354,7 +391,13 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 
 1. die Masse an Batterien, die im vorangegangenen Kalenderjahr von den beteiligten Herstellern im Geltungsbereich dieses Gesetzes erstmals auf dem Markt bereitgestellt wurde und im Geltungsbereich dieses Gesetzes verblieben ist,
 
-2. die Masse der von ihr im vorangegangenen Kalenderjahr zurückgenommenen Altbatterien, getrennt ausgewiesen nach der Masse, die a)selbst zurückgenommen wurde,b)an andere Organisationen für Herstellerverantwortung verkauft oder von anderen Organisationen für Herstellerverantwortung abgekauft wurde,c)in Erfüllung der Auffangsammelpflicht nach § 12 Absatz 2 zurückgenommen wurde, selbst zurückgenommen wurde, an andere Organisationen für Herstellerverantwortung verkauft oder von anderen Organisationen für Herstellerverantwortung abgekauft wurde, in Erfüllung der Auffangsammelpflicht nach § 12 Absatz 2 zurückgenommen wurde,
+2. die Masse der von ihr im vorangegangenen Kalenderjahr zurückgenommenen Altbatterien, getrennt ausgewiesen nach der Masse, die
+
+a) selbst zurückgenommen wurde,
+
+b) an andere Organisationen für Herstellerverantwortung verkauft oder von anderen Organisationen für Herstellerverantwortung abgekauft wurde,
+
+c) in Erfüllung der Auffangsammelpflicht nach § 12 Absatz 2 zurückgenommen wurde,
 
 3. die Masse der von ihr im vorangegangenen Kalenderjahr einer Vorbereitung zur Wiederverwendung zugeführten Altbatterien,
 
@@ -363,6 +406,8 @@ Ergänzend zu den Begriffsbestimmungen des Artikels 3 der Verordnung (EU) 2023/1
 5. die Masse der von ihr im vorangegangenen Kalenderjahr einer Vorbereitung zum Recycling zugeführten Altbatterien sowie
 
 6. die Masse der von ihr im vorangegangenen Kalenderjahr einem Recycling zugeführten Altbatterien.
+
+Die Dokumentation nach Satz 1 ist zu untergliedern nach den Kategorien von Batterien sowie nach chemischen Systemen. Bei der Angabe zu Satz 1 Nummer 1 sind Allzweck-Gerätebatterien und bei den Angaben zu Satz 1 Nummer 3 bis 6 in Staaten außerhalb der Europäischen Union ausgeführte und behandelte Altbatterien jeweils gesondert auszuweisen. Organisationen für Herstellerverantwortung für Gerätebatterien und für LV-Batterien haben in der Dokumentation auch die im eigenen System erreichte Sammelquote und deren Herleitung anzugeben.
 
 (2) Jeder Hersteller ist verpflichtet, der Organisation für Herstellerverantwortung, an der er beteiligt ist, die zur Erfüllung der Mitteilungspflichten nach Absatz 1 erforderlichen Informationen auf Verlangen der Organisation für Herstellerverantwortung bereitzustellen.
 
@@ -386,6 +431,8 @@ Jeder nach Artikel 57 Absatz 8 der Verordnung (EU) 2023/1542 in der Fassung vom 
 
 5. die Masse der von ihr im vorangegangenen Kalenderjahr einem Recycling zugeführten Altbatterien.
 
+Die Dokumentation nach Satz 1 ist zu untergliedern nach Starter-, Industrie- und Elektrofahrzeugbatterien sowie nach chemischen Systemen. Bei den Angaben zu Satz 1 Nummer 2 bis 5 sind in Staaten außerhalb der Europäischen Union ausgeführte und behandelte Altbatterien gesondert auszuweisen. Im Fall der Beleihung nach § 37 übermittelt das Umweltbundesamt der Beliehenen nach Erhalt die Dokumentationen der ausgewählten Abfallbewirtschafter.
+
 ### § 28 — Mitteilungspflichten öffentlich-rechtlicher Entsorgungsträger
 
 Jeder öffentlich-rechtliche Entsorgungsträger hat dem Umweltbundesamt im Fall des § 20 Absatz 2 jährlich bis zum 30. Juni eine Dokumentation vorzulegen, die Auskunft gibt über
@@ -399,6 +446,8 @@ Jeder öffentlich-rechtliche Entsorgungsträger hat dem Umweltbundesamt im Fall 
 4. die Masse der von ihm im vorangegangenen Kalenderjahr einer Vorbereitung zum Recycling zugeführten Altbatterien sowie
 
 5. die Masse der von ihr im vorangegangenen Kalenderjahr einem Recycling zugeführten Altbatterien.
+
+Die Dokumentation nach Satz 1 ist zu untergliedern nach Starter- und Industriebatterien sowie nach chemischen Systemen. Bei den Angaben zu Satz 1 Nummer 2 bis 5 sind in Staaten außerhalb der Europäischen Union ausgeführte und behandelte Altbatterien gesondert auszuweisen. Im Fall der Beleihung nach § 37 übermittelt das Umweltbundesamt der Beliehenen nach Erhalt die Dokumentationen der öffentlich-rechtlichen Entsorgungsträger.
 
 ### § 29 — Mitteilungspflichten von Abfallbewirtschaftern, die Altbatterien behandeln, und Recyclingbetreibern
 
@@ -419,6 +468,8 @@ Jeder öffentlich-rechtliche Entsorgungsträger hat dem Umweltbundesamt im Fall 
 2. die erreichten Recyclingeffizienzen nach Artikel 71 in Verbindung mit Anhang XII Teil B der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 und
 
 3. die erreichten Quoten für die stoffliche Verwertung nach Artikel 71 in Verbindung mit Anhang XII Teil C der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024.
+
+Werden Recyclingverfahren in mehreren Anlagen durchgeführt, so ist der erste Recyclingbetreiber zur Dokumentation nach Satz 1 verpflichtet. Die Betreiber der weiteren Recyclinganlagen stellen zu diesem Zweck dem ersten Recyclingbetreiber die entsprechenden Daten zur Verfügung.
 
 (3) Im Fall der Beleihung nach § 37 übermittelt das Umweltbundesamt der Beliehenen nach Erhalt die Dokumentationen der Abfallbewirtschafter, die Altbatterien behandeln, und der Recyclingbetreiber.
 
@@ -446,6 +497,8 @@ Zuständige Behörde gemäß Kapitel VIII der Verordnung (EU) 2023/1542 und gem�
 
 5. Name und Rechtsform der Organisation für Herstellerverantwortung, die der Hersteller oder dessen Bevollmächtigter beauftragt hat.
 
+Die Veröffentlichung ist zu untergliedern nach Herstellern von Gerätebatterien, LV-Batterien sowie Starter-, Industrie- und Elektrofahrzeugbatterien und muss für jeden Hersteller die Angaben nach Satz 1 sowie das Datum der Registrierung enthalten. Für Hersteller, die aus dem Markt ausgetreten sind, ist zusätzlich das Datum des Marktaustritts anzugeben. Die Angaben nach Satz 1 sind mit Ablauf des dritten Kalenderjahres nach dem Datum des angezeigten Marktaustritts des Herstellers im Internet zu löschen. Die Sätze 2 bis 4 gelten im Fall der Bevollmächtigung mit der Maßgabe, dass die Daten zum Bevollmächtigten je vertretenem Hersteller zu veröffentlichen sind.
+
 (4) Die zuständige Behörde veröffentlicht auf ihrer Internetseite den Namen und die Anschrift der zugelassenen Organisationen für Herstellerverantwortung.
 
 (5) Die zuständige Behörde stellt auf der Grundlage der gemäß § 12 Absatz 1 gemeldeten Informationen und der gemäß Artikel 75 Absatz 1 und Absatz 2 auch in Verbindung mit Absatz 4 der Verordnung (EU) 2023/1542 und § 26 übermittelten Dokumentationen fest, in welchem Umfang Verpflichtungen einer Organisation für Herstellerverantwortung, deren Zulassung nach Artikel 58 Absatz 6 der Verordnung (EU) 2023/1542 oder § 33 Absatz 2 oder 3 widerrufen worden oder in sonstiger Weise unwirksam geworden ist, noch nicht erfüllt sind. Die Feststellung kann öffentlich bekannt gegeben werden. Informationen, die nicht innerhalb eines Monats nach dem Zeitpunkt des Widerrufs oder der sonstigen Unwirksamkeit von der betroffenen Organisation für Herstellerverantwortung der zuständigen Behörde gemeldet werden, bleiben für die Feststellung nach Satz 1 außer Betracht.
@@ -466,6 +519,8 @@ Zuständige Behörde gemäß Kapitel VIII der Verordnung (EU) 2023/1542 und gem�
 
 3. die Mitteilungen nach § 8 Absatz 8 und § 26 Absatz 5.
 
+Die zuständige Behörde kann zur Prüfung der Anzeigen nach § 7 Absatz 2 Satz 3, der Meldungen nach § 12 Absatz 1 und der Mitteilungen nach § 26 Absatz 5 die im Einzelfall erforderlichen Unterlagen anfordern. Bei Vorliegen von Anhaltspunkten für eine Unrichtigkeit oder Unvollständigkeit der übermittelten Angaben ist die zuständige Behörde befugt, die Mengenangaben auf der Grundlage der ihr vorliegenden Informationen zu schätzen. Sie kann verlangen, dass die Anzeigen nach § 7 Absatz 2 Satz 3 und die Mitteilungen nach § 26 Absatz 5 durch einen unabhängigen Sachverständigen innerhalb angemessener Frist bestätigt werden. Sie ist berechtigt, für die Bestätigung die Prüfkriterien festzulegen.
+
 (2) Die zuständige Behörde veröffentlicht auf ihrer Internetseite die nach § 11 Absatz 8 von den Organisationen für Herstellerverantwortung angezeigten ausgewählten Abfallbewirtschafter sowie das Bundesland und die Postleitzahl des Sitzes des Abfallbewirtschafters. Wird die Auswahl eines Abfallbewirtschafters aufgehoben, löscht die zuständige Behörde auf ihrer Internetseite den Eintrag des betreffenden Abfallbewirtschafters.
 
 (3) Nach einer Meldung nach § 22 Absatz 1 berechnet die zuständige Behörde den Verpflichtungssaldo der für die jeweilige Batteriekategorie zugelassenen Organisationen für Herstellerverantwortung. Der Verpflichtungssaldo ergibt sich aus der Differenz zwischen der Gesamtbeteiligungsmenge der jeweiligen Organisation für Herstellerverantwortung für das laufende Kalenderjahr und der von der jeweiligen Organisation für Herstellerverantwortung nach § 26 Absatz 5 mitgeteilten Masse für das laufende Kalenderjahr. Bei der Berechnung des Verpflichtungssaldos soll die zuständige Behörde die Masse der infolge vorgehender Zuweisungen voraussichtlich abgeholten oder abzuholenden Altbatterien der jeweiligen Batteriekategorie und das Ergebnis ihrer Prüfung nach Absatz 1 Satz 2, die Schätzungen nach Absatz 1 Satz 3 sowie die Bestätigungen nach Absatz 1 Satz 4 berücksichtigen.
@@ -485,6 +540,8 @@ Zuständige Behörde gemäß Kapitel VIII der Verordnung (EU) 2023/1542 und gem�
 1. der Hersteller oder dessen Bevollmächtigter für die erweiterte Herstellerverantwortung entgegen § 7 Absatz 1 Satz 1 sich nicht mehr an einer Organisation für Herstellerverantwortung beteiligt oder die Zulassung für die individuelle Wahrnehmung der Herstellerverantwortung widerrufen wurde oder unwirksam geworden ist,
 
 2. über das Vermögen des Herstellers oder von dessen Bevollmächtigten für die erweiterte Herstellerverantwortung ein Insolvenzverfahren eröffnet wird oder der Eröffnungsantrag mangels Masse abgewiesen wird.
+
+In den Fällen des Satzes 1 Nummer 2 ist bei Eröffnung des Insolvenzverfahrens über das Vermögen des Herstellers die Registrierung einschließlich der Registrierungsnummer zu widerrufen, sofern der Insolvenzverwalter oder bei Anordnung der Eigenverwaltung der Hersteller nicht unverzüglich gegenüber der zuständigen Behörde verbindlich erklärt, den Herstellerpflichten nach diesem Gesetz nachzukommen. Satz 2 gilt entsprechend, sofern im Fall der Bevollmächtigung das Insolvenzverfahren über das Vermögen des Bevollmächtigten für die erweiterte Herstellerverantwortung eröffnet wird.
 
 (2) Ergänzend zu Artikel 58 Absatz 6 der Verordnung (EU) 2023/1542 kann die zuständige Behörde unbeschadet des § 49 des Verwaltungsverfahrensgesetzes die Zulassung einer Organisation für Herstellerverantwortung widerrufen, wenn die Organisation für Herstellerverantwortung nicht nur unwesentlich gegen eine Auflage nach § 8 Absatz 7 oder § 31 Absatz 6 Satz 2 oder eine Anordnung nach § 31 Absatz 6 Satz 1 oder § 41 Absatz 1 verstößt oder das in § 13 und Artikel 59 Absatz 3 und Artikel 60 Absatz 3 der Verordnung (EU) 2023/1542 bestimmte Sammelziel verfehlt.
 
@@ -512,6 +569,8 @@ Verwaltungsakte der zuständigen Behörde nach den §§ 31 bis 33 und 41 Absatz 
 
 5. der Ermittlung der durchschnittlichen Kosten nach § 31 Absatz 7 Satz 5.
 
+Die zuständige Behörde unterstützt die Altbatteriekommission bei der Wahrnehmung ihrer Aufgaben durch eine Geschäftsstelle. Die Geschäftsstelle ist für die Einberufung und Organisation der Sitzungen verantwortlich.
+
 (2) Die Beratung durch die Altbatteriekommission erfolgt in Form von Empfehlungen. Die Empfehlungen werden mit der Mehrheit der abgegebenen Stimmen beschlossen. Einzelheiten hierzu werden in der Geschäftsordnung nach Absatz 4 geregelt. Entscheidungen in den Verfahren nach Absatz 1 Satz 2, die von Empfehlungen der Altbatteriekommission abweichen, sind zu begründen.
 
 (3) Die zuständige Behörde kann die Altbatteriekommission auffordern, innerhalb einer angemessenen Frist eine Empfehlung abzugeben. Wird innerhalb dieser Frist keine Empfehlung abgegeben, werden die Verfahren nach Absatz 1 Satz 2 ohne Mitwirkung der Altbatteriekommission fortgesetzt.
@@ -535,6 +594,8 @@ Verwaltungsakte der zuständigen Behörde nach den §§ 31 bis 33 und 41 Absatz 
 6. zwei Vertreter der überlassungspflichtigen Dritten und
 
 7. ein Vertreter der Umwelt- oder Verbraucherschutzverbände.
+
+Die Tätigkeit der Mitglieder ist ehrenamtlich. Eine Vergütung oder Erstattung von Auslagen wird nicht gewährt.
 
 (2) Die jeweiligen Verbände und sonstigen Interessenvertreter benennen der zuständigen Behörde die Mitglieder und Stellvertretungen. Dazu fordert die zuständige Behörde die Verbände und sonstigen Interessenvertreter auf, innerhalb einer Frist eine einvernehmliche Benennung der Mitglieder und Stellvertretungen vorzunehmen. Wird innerhalb dieser Frist keine einvernehmliche Benennung vorgenommen, werden die jeweiligen Mitglieder und Stellvertretungen durch die zuständige Behörde benannt. Einzelheiten werden in der Geschäftsordnung nach § 35 Absatz 4 Satz 1 geregelt.
 
@@ -580,6 +641,8 @@ Verwaltungsakte der zuständigen Behörde nach den §§ 31 bis 33 und 41 Absatz 
 
 ### § 41 — Vollzug
 
+(1) Die zuständige Behörde soll gegenüber den Organisationen für Herstellerverantwortung die Anordnungen treffen, die erforderlich sind, um die Einhaltung der Vorgaben nach Artikel 58 Absatz 2 der Verordnung (EU) 2023/1542 in Verbindung mit § 8 Absatz 1 bis 3 und § 13 sowie die Einhaltung der Verwertungsanforderungen nach Artikel 70 bis 72 der Verordnung (EU) 2023/1542 und § 23 dauerhaft sicherzustellen.
+
 (2) Für den Vollzug dieses Gesetzes sind die § 47 Absatz 1 bis 6 und § 62 des Kreislaufwirtschaftsgesetzes entsprechend anzuwenden. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt.
 
 ## Teil 3: Beteiligung von Bundesbehörden an Verfahren zur Änderung von Beschränkungen für Stoffe
@@ -612,6 +675,8 @@ Verwaltungsakte der zuständigen Behörde nach den §§ 31 bis 33 und 41 Absatz 
 
 (8) Die Bundesstelle für Chemikalien koordiniert das Zusammenwirken der unter Absatz 1 genannten Bewertungsstellen und wirkt auf die Schlüssigkeit und Widerspruchsfreiheit der Gesamtposition hin. Sie entscheidet über die Gesamtposition, sofern im Einzelfall deren Schlüssigkeit und Widerspruchsfreiheit anders nicht erreicht werden kann und die Abgabe einer Stellungnahme keinen Aufschub duldet. Entscheidungen nach Satz 2, in denen die Bundesstelle für Chemikalien von der Bewertung einer Bewertungsstelle abweicht, bedürfen einer eingehenden Begründung, die aktenkundig zu machen und den Bewertungsstellen zuzuleiten ist. Die Bundesstelle für Chemikalien vertritt die Gesamtposition nach außen. Sie zieht dabei Vertreter der anderen beteiligten Bundesoberbehörden zur Unterstützung hinzu, sofern sie es für erforderlich hält oder diese es verlangen.
 
+(9) Die Bundesstelle für Chemikalien beteiligt im Einzelfall weitere Bundesoberbehörden, sofern bei diesen besondere Fachkenntnisse zu Einzelaspekten der Bewertung von Stoffen zu Zwecken der Verordnung (EU) 2023/1542 vorhanden sind und die betreffende Fragestellung von den in Absatz 1 genannten Behörden nicht abschließend beurteilt werden kann.
+
 ## Kapitel 1: Bestimmungen über die notifizierende Behörde
 
 ### § 43 — Notifizierende Behörde
@@ -639,6 +704,16 @@ Die Länder haben in ihrer Zuständigkeit eine Behörde einzurichten, die die Au
 (3) Die Akkreditierung im Rahmen der Bewertung nach Absatz 1 kann unter Auflagen oder mit Widerrufsvorbehalt erteilt werden und ist auf fünf Jahre zu befristen.
 
 (4) Die Akkreditierungsstelle trifft die Anordnungen, die zur Beseitigung festgestellter Mängel oder zur Verhinderung künftiger Verstöße notwendig sind.
+
+Konformitätsbewertung – Anforderungen an Stellen, die Produkte, Prozesse und Dienstleistungen zertifizieren, Ausgabe Januar 2013, zu beziehen über DIN Media GmbH, Berlin.
+
+Konformitätsbewertung – Anforderungen an den Betrieb verschiedener Typen von Stellen, die Inspektionen durchführen, Ausgabe Juli 2012, zu beziehen über DIN Media GmbH, Berlin.
+
+Konformitätsbewertung – Allgemeine Grundsätze und Anforderungen an Validierungs- und Verifizierungsstellen, Ausgabe Februar 2020, zu beziehen über DIN Media GmbH, Berlin.
+
+Konformitätsbewertung – Anforderungen an Stellen, die Managementsysteme auditieren und zertifizieren – Teil 1: Anforderungen, Ausgabe November 2015, zu beziehen über DIN Media GmbH, Berlin.
+
+Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien, Ausgabe März 2018, zu beziehen über DIN Media GmbH, Berlin.
 
 ## Kapitel 2: Notifizierungsverfahren
 
@@ -676,7 +751,7 @@ Die Unterrichtung bei Nichtkonformität einer Batterie nach Artikel 79 Absatz 2 
 
 ### § 50 — Maßnahmen bei Nichtkonformität einer Batterie in einem anderen Mitgliedstaat der Europäischen Union
 
-(1) Erhält die Marktüberwachungsbehörde nach Artikel 79 Absatz 4 Unterabsatz 2 der Verordnung (EU)
+(1) Erhält die Marktüberwachungsbehörde nach Artikel 79 Absatz 4 Unterabsatz 2 der Verordnung (EU) 2023/1542 Informationen darüber, dass in einem anderen Mitgliedstaat der Europäischen Union eine vorläufige Maßnahme nach Artikel 79 Absatz 4 Unterabsatz 1 der Verordnung (EU) 2023/1542 getroffen worden ist, und hält die Marktüberwachungsbehörde diese Maßnahme für gerechtfertigt, so hat die Marktüberwachungsbehörde alle geeigneten vorläufigen Maßnahmen zu treffen. Sie hat die Europäische Kommission und die anderen Mitgliedstaaten der Europäischen Union über die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin unverzüglich zu unterrichten über
 
 1. die geeigneten vorläufigen Maßnahmen, die sie getroffen hat, sowie
 
@@ -687,6 +762,8 @@ Die Unterrichtung bei Nichtkonformität einer Batterie nach Artikel 79 Absatz 2 
 (3) Hält die Europäische Kommission die Einwände der Marktüberwachungsbehörde nach Absatz 2 für nicht gerechtfertigt, so hat die Marktüberwachungsbehörde die erforderlichen Maßnahmen zu treffen und über die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin die Europäische Kommission über die getroffenen Maßnahmen zu unterrichten.
 
 ### § 51 — Unterrichtung bei Risiken trotz Konformität einer Batterie
+
+Die Unterrichtung bei Risiken trotz Konformität einer Batterie nach Artikel 81 Absatz 3 der Verordnung (EU) 2023/1542 hat die Marktüberwachungsbehörde unverzüglich über die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin an die Europäische Kommission und an die übrigen Mitgliedstaaten der Europäischen Union vorzunehmen.
 
 ## Teil 5: Sorgfaltspflichten in der Lieferkette
 
@@ -722,7 +799,11 @@ Die Unterrichtung bei Nichtkonformität einer Batterie nach Artikel 79 Absatz 2 
 
 6. die erforderlichen Anordnungen und Maßnahmen treffen, um festzustellen, ob der betroffene Wirtschaftsakteur eine ihm aufgegebene Maßnahme angemessen und innerhalb des ihm vorgegebenen Zeitraums umgesetzt hat,
 
-7. dem betroffenen Wirtschaftsakteur nach Feststellung eines Verstoßes und Anordnung einer Maßnahme zusätzlich aufgeben, a)auf seine Kosten innerhalb eines bestimmten Zeitraums erneut eine Prüfung durch eine notifizierte Stelle nach Artikel 51 der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 vornehmen zu lassen, bei der insbesondere die Umsetzung der Maßnahme zu berücksichtigen ist, undb)dem Bundesamt für Wirtschaft und Ausfuhrkontrolle den Prüfbericht der notifizierten Stelle zur erneuten Kontrolle zukommen zu lassen, auf seine Kosten innerhalb eines bestimmten Zeitraums erneut eine Prüfung durch eine notifizierte Stelle nach Artikel 51 der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 vornehmen zu lassen, bei der insbesondere die Umsetzung der Maßnahme zu berücksichtigen ist, und dem Bundesamt für Wirtschaft und Ausfuhrkontrolle den Prüfbericht der notifizierten Stelle zur erneuten Kontrolle zukommen zu lassen,
+7. dem betroffenen Wirtschaftsakteur nach Feststellung eines Verstoßes und Anordnung einer Maßnahme zusätzlich aufgeben,
+
+a) auf seine Kosten innerhalb eines bestimmten Zeitraums erneut eine Prüfung durch eine notifizierte Stelle nach Artikel 51 der Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 vornehmen zu lassen, bei der insbesondere die Umsetzung der Maßnahme zu berücksichtigen ist, und
+
+b) dem Bundesamt für Wirtschaft und Ausfuhrkontrolle den Prüfbericht der notifizierten Stelle zur erneuten Kontrolle zukommen zu lassen,
 
 8. bei Fortbestehen eines Verstoßes und wenn es keine wirksame Möglichkeit zur Abstellung des Verstoßes gibt, die Menge der vom Wirtschaftsakteur auf dem Markt bereitgestellten Batterien beschränken oder die Bereitstellung ganz untersagen oder
 
@@ -796,7 +877,7 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 
 (1) Das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit wird ermächtigt, zum Schutz der Umwelt vor den negativen Auswirkungen der Erzeugung von Batterien und der Bewirtschaftung von Altbatterien, insbesondere um die von der Europäischen Union erlassenen Rechtsvorschriften umzusetzen oder durchzuführen, Rechtsverordnungen mit Zustimmung des Bundesrates zu erlassen zu Anforderungen an und Vorgaben für
 
-1. den CO2-Fußabdruck von Batterien,
+1. den CO₂-Fußabdruck von Batterien,
 
 2. den Rezyklatgehalt von Batterien,
 
@@ -820,7 +901,13 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen a)§ 4 Absatz 1 oder 3 Nummer 1 oderb)§ 4 Absatz 2eine Batterie bereitstellt, § 4 Absatz 1 oder 3 Nummer 1 oder § 4 Absatz 2
+1. entgegen
+
+a) § 4 Absatz 1 oder 3 Nummer 1 oder
+
+b) § 4 Absatz 2
+
+eine Batterie bereitstellt,
 
 2. entgegen § 4 Absatz 3 Nummer 3 die Lagerhaltung, Verpackung, Adressierung oder den Versand einer Batterie vornimmt,
 
@@ -842,7 +929,15 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 
 11. entgegen § 26 Absatz 1 Satz 1 oder Absatz 3 Satz 1, § 27 Satz 1, § 28 Satz 1 oder § 29 Absatz 1 oder 2 Satz 1, auch in Verbindung mit Satz 2, eine Dokumentation nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt oder
 
-12. einer vollziehbaren Anordnung nach a)§ 31 Absatz 6 Satz 1,b)§ 53 Absatz 3 Nummer 1 bis 3, 5 oder 7 oderc)§ 53 Absatz 3 Nummer 8 oder 9zuwiderhandelt. § 31 Absatz 6 Satz 1, § 53 Absatz 3 Nummer 1 bis 3, 5 oder 7 oder § 53 Absatz 3 Nummer 8 oder 9
+12. einer vollziehbaren Anordnung nach
+
+a) § 31 Absatz 6 Satz 1,
+
+b) § 53 Absatz 3 Nummer 1 bis 3, 5 oder 7 oder
+
+c) § 53 Absatz 3 Nummer 8 oder 9
+
+zuwiderhandelt.
 
 (2) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2023/1542 in der Fassung vom 13. Juni 2024 verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -910,8 +1005,6 @@ Die Höhe des Zwangsgelds im Verwaltungszwangsverfahren des Bundesamtes für Wir
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 12 Buchstabe c und des Absatzes 2 Nummer 14 bis 18, 20 und 22 mit einer Geldbuße bis zu fünfhunderttausend Euro, in den Fällen des Absatzes 1 Nummer 1 und 2, 4 bis 6, 11 und 12 Buchstabe a sowie in den Fällen des Absatzes 2 Nummer 10, 21, 23 bis 25, 30 und 31 mit einer Geldbuße bis zu hunderttausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 30.9.2025 I Nr. 233 +++)
-
 ### § 61 — Zuständige Verwaltungsbehörde
 
 (1) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist
@@ -930,6 +1023,8 @@ Ist eine Ordnungswidrigkeit nach § 60 Absatz 1 oder 2 begangen worden, so könn
 
 2. die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind.
 
+§ 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
+
 ### § 63 — Geändertes Unionsrecht
 
 Durch Rechtsverordnung ohne Zustimmung des Bundesrates kann das Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit in einer Vorschrift dieses Gesetzes oder in einer aufgrund dieses Gesetzes erlassenen Rechtsverordnung den Verweis auf eine Vorschrift in einem Rechtsakt
@@ -937,6 +1032,8 @@ Durch Rechtsverordnung ohne Zustimmung des Bundesrates kann das Bundesministeriu
 1. der Europäischen Gemeinschaft oder der Europäischen Union ändern, soweit dies zur Anpassung an eine Änderung der Vorschrift in diesem Rechtsakt erforderlich ist,
 
 2. der Europäischen Gemeinschaft oder der Europäischen Union, die durch eine inhaltsgleiche Vorschrift der Europäischen Union ersetzt worden ist, durch den Verweis auf die ersetzende Vorschrift anpassen.
+
+Von der Ermächtigung nach Satz 1 darf nur zur Anpassung an redaktionelle Änderungen, einschließlich der Änderung der Nummern oder der Bezeichnungen von Rechtsakten oder von Einzelnormen, sowie zur Anpassung von Änderungshinweisen Gebrauch gemacht werden.
 
 ### § 64 — Übergangsvorschriften
 

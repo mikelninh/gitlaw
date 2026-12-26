@@ -123,6 +123,8 @@ Ein einfacher Mietspiegel und seine Dokumentation sind kostenfrei im Internet zu
 
 4. inwieweit die tatsächlich vorgefundenen Mieten von den Ergebniswerten der Regressionsformel abweichen.
 
+In der Dokumentation ist weiter zu erklären, ob und in welcher Weise eine Modellvalidierung erfolgte und zu welchem Ergebnis sie führte.
+
 ### § 15 — Bestimmung und Darstellung der ortsüblichen Vergleichsmiete bei der Tabellenanalyse
 
 (1) In einem nach der Tabellenanalyse erstellten qualifizierten Mietspiegel wird die ortsübliche Vergleichsmiete in den Tabellenfeldern durch einen Mittelwert und eine um diesen gebildete Spanne dargestellt. Die ortsübliche Vergleichsmiete soll im Einzelfall innerhalb der Spanne durch Zu- und Abschläge vom Mittelwert bestimmt werden.
@@ -172,6 +174,8 @@ Im qualifizierten Mietspiegel soll dargestellt sein, welche Auswirkung die Grö�
 1. die Dokumentation für den früheren Mietspiegel eine Dokumentation nach Satz 1 enthält und
 
 2. eine Plausibilitätsprüfung erfolgt, die geänderte Verhältnisse vor Ort berücksichtigt.
+
+Die Voraussetzung des Satzes 2 Nummer 1 muss nicht gegeben sein für qualifizierte Mietspiegel, deren Stichtag innerhalb von zwei Jahren nach dem 1. Juli 2022 liegt. Die Durchführung der Plausibilitätsprüfung und ihre Ergebnisse sind in der Dokumentation zu erläutern.
 
 ## Unterabschnitt 3: Dokumentation und Veröffentlichung des qualifizierten Mietspiegels
 

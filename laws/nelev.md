@@ -22,6 +22,8 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 
 (1) Betreiber von Erzeugungsanlagen haben dem zuständigen Netzbetreiber im Rahmen des Betriebserlaubnisverfahrens nach Artikel 29 der Verordnung (EU) 2016/631 nachzuweisen, dass die allgemeinen technischen Mindestanforderungen nach § 19 des Energiewirtschaftsgesetzes und die technischen Anforderungen nach § 3 der Energieanlagen-Anforderungen-Verordnung vom 16. Mai 2024 (BGBl. 2024 I Nr. 159) eingehalten werden.
 
+(2) Das Nachweisdokument für Erzeugungsanlagen der Typen B und C im Sinne der Verordnung (EU) 2016/631 ist von einer Zertifizierungsstelle gemäß DIN EN ISO/IEC 17065, Ausgabe Januar 2013, auszustellen. Die Zertifizierungsstelle muss von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) in der jeweils geltenden Fassung akkreditiert worden sein.
+
 (2a) Das Nachweisdokument für Erzeugungsanlagen der Typen B und C im Sinne der Verordnung (EU) 2016/631 besteht mindestens aus einem Anlagenzertifikat und einer Konformitätserklärung. Die Vorlage eines von einer Zertifizierungsstelle nach Absatz 2 ausgestellten Anlagenzertifikats für Erzeugungsanlagen des Typs B gegenüber dem zuständigen Netzbetreiber berechtigt den Betreiber der Erzeugungsanlage zur vorläufigen Inbetriebnahme der Anlage nach Maßgabe des Absatzes 2b. Die Regelungen für Prototypen in den technischen Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes bleiben unberührt.
 
 (2b) Hat der Betreiber der Erzeugungsanlage eine Zertifizierungsstelle zum Zwecke der Inbetriebnahme einer Erzeugungsanlage des Typs B mit einer maximalen Wirkleistung von bis zu 950 Kilowatt beauftragt, muss diese Zertifizierungsstelle auf Verlangen des Anlagenbetreibers das Anlagenzertifikat unter der Auflage ausstellen, dass der Betreiber der Anlage innerhalb von 18 Monaten ab Inbetriebsetzung der ersten Erzeugungseinheit nach Ausstellung des Anlagenzertifikats die erforderlichen Nachweise vollständig im Sinne des Absatzes 1 einreicht. Das Anlagenzertifikat unter der Auflage nach Satz 1 darf bis einschließlich 31. Dezember 2025 ausgestellt werden und nur, wenn zum Zeitpunkt der Ausstellung entsprechend den allgemeinen technischen Mindestanforderungen nach § 19 Absatz 4 des Energiewirtschaftsgesetzes folgende Anforderungen nachgewiesen sind:
@@ -34,6 +36,8 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 
 4. das Konzept zur Wirkleistungssteuerung des Netzsicherheitsmanagements und zur Blindleistungsregelung sowie deren Eignung zur Umsetzung der Vorgaben des Netzbetreibers.
 
+(3) Die Überprüfung von Simulationsmodellen für das Verhalten von Erzeugungsanlagen der Typen C und D im Sinne der Verordnung (EU) 2016/631 gemäß Artikel 15 Absatz 6 Buchstabe c und Artikel 16 Absatz 1 der Verordnung (EU) 2016/631 ist von einer Zertifizierungsstelle gemäß DIN EN ISO/IEC 17065, Ausgabe Januar 2013, durchzuführen. Die Zertifizierungsstelle muss von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 in der jeweils geltenden Fassung akkreditiert worden sein.
+
 (4) Die Absätze 2 bis 2b sind nicht anzuwenden auf Erzeugungsanlagen des Typs B, die
 
 1. eine maximale Einspeiseleistung von 270 Kilowatt am Verknüpfungspunkt mit dem Netz der allgemeinen Versorgung erbringen,
@@ -41,6 +45,8 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 2. eine kumulierte installierte Leistung von bis zu 270 Kilowatt hinter demselben Verknüpfungspunkt mit dem Netz der allgemeinen Versorgung aufweisen und
 
 3. über gültige Einheiten- und Komponentenzertifikate für alle zertifizierungspflichtigen Einheiten und Komponenten nach den technischen Anschlussregeln für Erzeugungsanlagen mit Anschluss an ein Niederspannungsnetz des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes verfügen.
+
+Satz 1 gilt entsprechend für Erzeugungsanlagen des Typs B, die eine kumulierte installierte Leistung von über 270 Kilowatt und bis zu 500 Kilowatt hinter demselben Verknüpfungspunkt mit dem Netz der allgemeinen Versorgung in der Mittelspannung oder in einer höheren Spannungsebene aufweisen und deren Betreiber dem zuständigen Netzbetreiber zusätzlich zu den in Satz 1 Nummer 1 und Nummer 3 genannten Anforderungen durch ein nach den allgemein anerkannten Regeln der Technik erstelltes Prüfprotokoll nachgewiesen haben, dass Entkupplungsschutzeinrichtungen, die in den technischen Anschlussregeln für Erzeugungsanlagen des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes für die jeweilige Spannungsebene gefordert werden, oder alternative Einrichtungen, die in den technischen Anschlussregeln für Erzeugungsanlagen des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes als diesen im Hinblick auf die Schutzfunktion gleichwertig anerkannt sind, fachgerecht installiert und in Betrieb genommen wurden. Die freiwillige Nachweiserbringung nach den Absätzen 2 bis 2b bleibt den Betreibern von Erzeugungsanlagen in den in den Sätzen 1 und 2 genannten Fällen unbenommen. Die Regelungen für Prototypen in den technischen Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes bleiben unberührt.
 
 (5) Elektrotechnische Eigenschaften von Erzeugungsanlagen, die in den Anwendungsbereich des § 118 Absatz 25 Satz 1 des Energiewirtschaftsgesetzes fallen, werden im Rahmen des Betriebserlaubnisverfahrens von neu in Betrieb zu nehmenden Anlagen nach Artikel 29 der Verordnung (EU) 2016/631 nicht berücksichtigt. Satz 1 ist nicht anzuwenden auf
 
@@ -50,11 +56,21 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 
 (6) Der Hersteller von Einheiten oder Komponenten für Erzeugungsanlagen hat bei einer Aktualisierung der Betriebssoftware der Einheiten und Komponenten sicherzustellen, dass die vom Netzbetreiber vorgegebenen elektrotechnischen Eigenschaften der Anlage nicht überschrieben werden.
 
+Zu beziehen bei der Beuth Verlag GmbH, Berlin und beim Deutschen Patent- und Markenamt archivmäßig gesichert niedergelegt.
+
+Zu beziehen bei der Beuth Verlag GmbH, Berlin und beim Deutschen Patent- und Markenamt archivmäßig gesichert niedergelegt.
+
+> (+++ § 2 Abs. 2: Zur Nichtanwendung vgl. § 7 Abs 1 +++) (+++ § 2 Abs. 3: Zur Nichtanwendung vgl. § 7 Abs. 1 +++) (+++ § 2 Abs. 2 u. 3: Zur Anwendung vgl. § 7 Abs. 3 +++)
+
 ### § 3 — Allgemein anerkannte Regeln der Technik
 
 (1) Bei dem Nachweis nach § 2 sind vorbehaltlich sonstiger Rechtsvorschriften die allgemein anerkannten Regeln der Technik zu beachten.
 
 (2) Die Einhaltung der allgemein anerkannten Regeln der Technik wird widerleglich vermutet, wenn die technischen Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes eingehalten worden sind.
+
+(3) Vorbehaltlich sonstiger Rechtsvorschriften können in den technischen Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes auch Überprüfungen der Einhaltung von technischen Mindestanforderungen nach § 19 des Energiewirtschaftsgesetzes durch Zertifizierungsstellen gemäß DIN EN ISO/IEC 17065, Ausgabe Januar 2013, gefordert werden, die von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 in der jeweils geltenden Fassung akkreditiert worden sind.
+
+Zu beziehen bei der Beuth Verlag GmbH, Berlin und beim Deutschen Patent- und Markenamt archivmäßig gesichert niedergelegt.
 
 ### § 4 — Register nach § 49d des Energiewirtschaftsgesetzes
 
@@ -100,7 +116,13 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 
 2. die Änderung oder Erweiterung von einer Verordnung nach § 12 Absatz 3a des Energiewirtschaftsgesetzes oder den technischen Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes vorgeschrieben ist und
 
-3. der Hersteller von Einheiten und Komponenten für Erzeugungsanlagen in Ergänzung zu dem bestehenden Einheiten- oder Komponentenzertifikat einen von einer im Sinne von § 2 Absatz 2 Satz 2 akkreditierten Zertifizierungsstelle ausgestellten Nachweis an den Betreiber des Registers übermittelt, aus dem sich folgendes ergibt: a)die geänderten oder hinzugefügten elektrotechnischen Eigenschaften sowieb)die Tatsache, dass die Einheit oder Komponente auch nach der Änderung oder Erweiterung die allgemeinen technischen Mindestanforderungen nach § 19 des Energiewirtschaftsgesetzes einhält. die geänderten oder hinzugefügten elektrotechnischen Eigenschaften sowie die Tatsache, dass die Einheit oder Komponente auch nach der Änderung oder Erweiterung die allgemeinen technischen Mindestanforderungen nach § 19 des Energiewirtschaftsgesetzes einhält.
+3. der Hersteller von Einheiten und Komponenten für Erzeugungsanlagen in Ergänzung zu dem bestehenden Einheiten- oder Komponentenzertifikat einen von einer im Sinne von § 2 Absatz 2 Satz 2 akkreditierten Zertifizierungsstelle ausgestellten Nachweis an den Betreiber des Registers übermittelt, aus dem sich folgendes ergibt:
+
+a) die geänderten oder hinzugefügten elektrotechnischen Eigenschaften sowie
+
+b) die Tatsache, dass die Einheit oder Komponente auch nach der Änderung oder Erweiterung die allgemeinen technischen Mindestanforderungen nach § 19 des Energiewirtschaftsgesetzes einhält.
+
+Der Nachweis der fortbestehenden Konformität nach Satz 1 Nummer 3 ergänzt das bestehende Einheiten- oder Komponentenzertifikat, ersetzt dieses aber nicht. Bei der Erstellung des Nachweises sind vorbehaltlich sonstiger Rechtsvorschriften die allgemein anerkannten Regeln der Technik zu beachten. § 4 Absatz 3 ist für den Nachweis nach Satz 1 Nummer 3 entsprechend anzuwenden.
 
 (3) Hat der Betreiber des Registers nach § 49d des Energiewirtschaftsgesetzes berechtigte Zweifel daran, dass die Einheit oder Komponente die im Zertifikat aufgeführten Anforderungen einhält, so fordert er den betreffenden Hersteller auf, innerhalb einer angemessenen Frist von mindestens vier Wochen nachzuweisen, dass die Einheit oder die Komponente die Anforderungen einhält. Der Betreiber des Registers nach § 49d des Energiewirtschaftsgesetzes kann die Frist auf Verlangen des Herstellers verlängern. Ergreift der Hersteller innerhalb der gesetzten Frist keine geeigneten Abhilfemaßnahmen, insbesondere Maßnahmen zur Behebung etwaiger Mängel, oder weist er die Einhaltung der Anforderungen nicht nach, wird das betroffene Einheiten- oder Komponentenzertifikat ungültig.
 
@@ -120,13 +142,23 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 
 3. nicht den technischen Mindestanforderungen entspricht, die im Einheiten- oder Komponentenzertifikat ausgewiesen sind.
 
+Bevor der Netzbetreiber eine Erzeugungsanlage vom Elektrizitätsversorgungsnetz trennt oder deren Einspeisung durch andere Maßnahmen nach Satz 1 unterbindet, hat er dem Betreiber der Erzeugungsanlage vor der Trennung unter Benennung der konkreten Pflichtverletzung in Textform eine Frist von zwei Monaten zu ihrer Behebung zu setzen und auf die Rechtsfolgen nach Satz 1 bei fehlender Behebung hinzuweisen. Abweichend von Satz 2 beträgt die Frist nur einen Monat, wenn die Pflichtverletzung die Entkupplungsschutzeinrichtung oder die alternative Einrichtung nach § 2 Absatz 4 Satz 2 betrifft. In den Fällen des § 2 Absatz 2b Satz 1 hat der Netzbetreiber unbeschadet des Satzes 3 den Betreiber der Erzeugungsanlage spätestens zwei Monate vor Ablauf der dort genannten Frist in Textform auf den bevorstehenden Fristablauf und die Rechtsfolgen nach Satz 1 hinzuweisen. Der Netzbetreiber kann die Fristen nach den Sätzen 2 und 3 einmalig um bis zu einen Monat verlängern.
+
 (3) Bei Trennung der Verbindung einer Erzeugungsanlage vom Netz ist eine Wiederzuschaltung durch den Anlagenbetreiber zu verhindern. Dies wird in der Regel dadurch bewirkt, dass bei ausschließlich manuell zu bedienenden Schalteinrichtungen die Anlage vom Netzanschluss in einem plombierten Bereich dauerhaft getrennt wird oder durch Rückbau wesentlicher Teile der Erzeugungsanlage.
 
 (4) Soweit dies für die Trennung der Erzeugungsanlage vom Elektrizitätsversorgungsnetz erforderlich ist, darf der zuständige Netzbetreiber durch seine Mitarbeiter sowie durch die von ihm beauftragten Personen
 
 1. die Räume und Grundstücke, in oder auf denen sich die Erzeugungsanlage befindet, während der üblichen Geschäftszeiten betreten, wobei der Betreiber der Erzeugungsanlage, bei juristischen Personen, rechtsfähigen Personengesellschaften und nichtrechtsfähigen Vereinen die nach Gesetz oder Satzung zur Vertretung berufenen Personen, verpflichtet ist oder sind, das Betreten von Geschäftsräumen und Geschäftsgrundstücken während der üblichen Geschäftszeiten zu dulden, und
 
-2. die Erzeugungsanlage und, soweit erforderlich, die Kundenanlage oder die Kundenanlage zur betrieblichen Eigenversorgung hinter der Anschlusssicherung ändern, wobei a)die berechtigten Interessen des Anlagenbetreibers und des Anschlussnehmers zu beachten sind,b)durch die Änderung der Leitungs- und Messaufbau in der Kundenanlage nicht verändert werden darf undc)der Betreiber der Erzeugungsanlage, bei juristischen Personen, rechtsfähigen Personengesellschaften und nichtrechtsfähigen Vereinen die nach Gesetz oder Satzung zur Vertretung berufenen Personen, verpflichtet ist oder sind, die Änderung zu dulden. die berechtigten Interessen des Anlagenbetreibers und des Anschlussnehmers zu beachten sind, durch die Änderung der Leitungs- und Messaufbau in der Kundenanlage nicht verändert werden darf und der Betreiber der Erzeugungsanlage, bei juristischen Personen, rechtsfähigen Personengesellschaften und nichtrechtsfähigen Vereinen die nach Gesetz oder Satzung zur Vertretung berufenen Personen, verpflichtet ist oder sind, die Änderung zu dulden.
+2. die Erzeugungsanlage und, soweit erforderlich, die Kundenanlage oder die Kundenanlage zur betrieblichen Eigenversorgung hinter der Anschlusssicherung ändern, wobei
+
+a) die berechtigten Interessen des Anlagenbetreibers und des Anschlussnehmers zu beachten sind,
+
+b) durch die Änderung der Leitungs- und Messaufbau in der Kundenanlage nicht verändert werden darf und
+
+c) der Betreiber der Erzeugungsanlage, bei juristischen Personen, rechtsfähigen Personengesellschaften und nichtrechtsfähigen Vereinen die nach Gesetz oder Satzung zur Vertretung berufenen Personen, verpflichtet ist oder sind, die Änderung zu dulden.
+
+Die Mitarbeiter und beauftragten Personen müssen sich gegenüber dem Betreiber der Erzeugungsanlage durch Vorlage eines Auftrags des zuständigen Netzbetreibers in Textform sowie ihres Personalausweises legitimieren.
 
 (5) Der Betreiber der Erzeugungsanlage hat dem zuständigen Netzbetreiber die Kosten der Netztrennung und der etwaigen Wiederherstellung des Anschlusses zu erstatten.
 
@@ -138,9 +170,13 @@ Auf Grund des § 49 Absatz 4 Satz 1 Nummer 3 des Energiewirtschaftsgesetzes vom 
 
 (1) Soweit für die Ausstellung des Nachweisdokuments nach § 2 Absatz 2 keine allgemein anerkannten Regeln der Technik gemäß § 3 existieren, ist § 2 Absatz 2 nicht anzuwenden. Soweit für die Überprüfung der Simulationsmodelle nach § 2 Absatz 3 keine allgemein anerkannten Regeln der Technik gemäß § 3 existieren, ist § 2 Absatz 3 nicht anzuwenden.
 
+(2) Ist eine Erzeugungsanlage, die an ein Mittelspannungsnetz angeschlossen werden soll, ein Prototyp nach Kapitel 12 der Anwendungsregel VDE-AR-N 4120:2015-01 „Technische Bedingungen für den Anschluss und Betrieb von Kundenanlagen an das Hochspannungsnetz (TAB Hochspannung)“ des Verbandes der Elektrotechnik Elektronik Informationstechnik e.V. (VDE), so gelten für diese Erzeugungsanlage die allgemein anerkannten Regeln der Technik für Erzeugungsanlagen mit Anschluss an ein Mittelspannungsnetz. Ergänzend hierzu gelten für Prototypen nach Satz 1 die Regelungen des Kapitels 12 der TAB Hochspannung. Die Sätze 1 und 2 sind nur anwendbar, bis technische Regeln des in § 49 Absatz 2 Satz 1 Nummer 1 des Energiewirtschaftsgesetzes bezeichneten Verbandes für Erzeugungsanlagen mit Anschluss an ein Mittelspannungsnetz in Kraft getreten sind.
+
 (3) Bis zur Genehmigung der Schwellenwerte für die Maximalkapazität von Erzeugungsanlagen nach Artikel 5 Absatz 3 der Verordnung (EU) 2016/631 durch die Bundesnetzagentur ist § 2 Absatz 2 und 3 mit der Maßgabe anzuwenden, dass die Schwellenwerte den in Tabelle 1 der Verordnung (EU) 2016/631 genannten Grenzwerten für Kontinentaleuropa entsprechen.
 
 (4) Die Pflicht der Hersteller nach § 4 Absatz 3, die Pflicht der Betreiber von Erzeugungsanlagen nach § 4 Absatz 9 und die Pflicht der Netzbetreiber nach § 4 Absatz 10 Satz 1 sind ab dem 1. Februar 2025 anzuwenden.
+
+Zu beziehen bei VDE Verlag GmbH, Berlin (www.vde-verlag.de) und archivmäßig gesichert niedergelegt bei der Deutschen Nationalbibliothek in Leipzig.
 
 ### § 8 — Inkrafttreten
 

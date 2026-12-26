@@ -19,6 +19,8 @@ Zur Erhöhung der Qualität der Schüler- und Kinderspeisung als eine wesentlich
 
 - Kinder in Kindergärten
 
+mit warmen Hauptmahlzeiten und Trinkmilch.
+
 (2) Die Bestimmungen dieser Verordnung gelten für alle an der Schüler- und Kinderspeisung beteiligten volkseigenen Betriebe, Kombinate, Genossenschaften, Einrichtungen und Staatsorgane (nachfolgend Betriebe und Einrichtungen genannt). Sie beziehen sich auf die Produktion, den Transport und die Ausgabe der Schüler- und Kinderspeisung sowie auf die Esseneinnahmebedingungen.
 
 ## -: Grundsätze
@@ -59,11 +61,32 @@ e) Schüler und Lehrlinge, deren Teilnahme aus anderen dringenden Gründen erfor
 
 ### § 5
 
+(1) Die Normative für den wertmäßigen Naturaleinsatz je Essenportion werden wie folgt erhöht:
+
+| - | für Schüler der Klassen 1 bis 6 | von -,80 M auf 1,- M |
+| --- | --- | --- |
+| - | für Schüler der Klassen 7 bis 12 und für Lehrlinge | von -,80 M auf 1,20 M |
+| - | für Kinder in Kindergärten | von -,60 M auf -,80 M. |
+
 (2) Der Bezug von Waren für die Schüler- und Kinderspeisung hat zum Großhandelsabgabepreis (GAP) bzw. zum Industrieabgabepreis (IAP) zu erfolgen. Die Grundlage für die Kalkulation des wertmäßigen Naturaleinsatzes sind unbearbeitete Rohstoffe. Mehraufwendungen für vorgefertigte Rohstoffe sind den Zubereitungskosten zuzuordnen.
 
 ### § 6
 
+Für die Herstellung und den Transport bzw. für die Herstellung und die Ausgabe, einschließlich der Naturaleinsatzkosten, gelten je Portion Schüler- und Kinderspeisung folgende Richtpreise:
+
+| - | beim Naturaleinsatz von 1,- M | Richtpreis 1,60 M |
+| --- | --- | --- |
+| - | beim Naturaleinsatz von 1,20 M | Richtpreis 1,90 M |
+| - | beim Naturaleinsatz von -,80 M | Richtpreis 1,35 M. |
+
 ### § 7
+
+(1) Die erhöhten Aufwendungen für die Schüler- und Kinderspeisung werden aus dem Staatshaushalt finanziert. Die Kostenanteile der Eltern betragen wie bisher je Portion Mittagessen:
+
+| - | für Schüler | -,55 M |
+| --- | --- | --- |
+| - | für Lehrlinge in kommunalen Berufsschulen | -,55 M |
+| - | für Kinder in Kindergärten | -,35 M. |
 
 (2) Trinkvollmilch ist zu den gültigen Einzelhandelsverkaufspreisen (EVP) und in 1/4-Liter-Abpackungen an die Teilnehmer zu verkaufen. Milchmischgetränke, außer Kakao- und Schokotrunk, sind für je 1/4-Liter bis zu -,20 M zu verkaufen.
 
@@ -74,6 +97,8 @@ e) Schüler und Lehrlinge, deren Teilnahme aus anderen dringenden Gründen erfor
 ### § 8
 
 (1) Die Mahlzeiten für die Schüler- und Kinderspeisung sind auf der Grundlage der Lebensmittelnormen, der ernährungsphysiologischen Richtwerte und der Rezepturen für die Schüler- und Kinderspeisung *) herzustellen. Dabei ist insbesondere die tägliche Verabreichung von Obst- und Gemüsebeilagen zu sichern. Es ist eine wirksame Kontrolle der Qualität der Speisen zu gewährleisten.
+
+(2) Durch Senkung der Standzeiten des Essens, Staffelung der Kochprozesse, Abstimmung der Tourenzeitpläne mit den Pausenzeiten der Schulen, Bereitstellung des erforderlichen Transportraumes sowie mehrmalige und termingerechte Anlieferung sind die Voraussetzungen für die Bereitstellung eines qualitativ vollwertigen Essens zu schaffen. ----- *) Wird im Sonderdruck des Gesetzblattes bekanntgegeben.
 
 ### § 9
 
@@ -95,8 +120,7 @@ Am Unterrichtstag in der Produktion und bei der wissenschaftlich-praktischen Arb
 
 (3) Der Bedarf an küchentechnischen Ausrüstungen, Ausstattungen und Speisentransportbehältern für die Schüler- und Kinderspeisung ist vorrangig zu decken.
 
-## -: Leitung, Planung und Organisation der
-Schüler- und Kinderspeisung
+## -: Leitung, Planung und Organisation der Schüler- und Kinderspeisung
 
 ### § 12
 
@@ -236,7 +260,7 @@ Durchführungsbestimmungen zu dieser Verordnung erläßt der Minister für Hande
 
 (1) Diese Verordnung tritt am 1. Januar 1976 in Kraft.
 
-(2)
+(2) Gleichzeitig treten außer Kraft:
 
 1. Verordnung vom 9. Dezember 1965 über die Schul- und Kinderspeisung (GBl. II Nr. 136 S. 909),
 
@@ -251,3 +275,5 @@ Durchführungsbestimmungen zu dieser Verordnung erläßt der Minister für Hande
 6. Direktive des Ministerrates vom 5. September 1969 zur Verbesserung der Schul- und Kinderspeisung einschließlich der Trinkmilchversorgung in den Jahren 1969/70 (Verfügungen und Mitteilungen des Ministeriums für Volksbildung 19/1969).
 
 ### Schlußformel
+
+Der Ministerrat der Deutschen Demokratischen Republik

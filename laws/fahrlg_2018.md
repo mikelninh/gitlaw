@@ -3,6 +3,7 @@
 **Abkürzung:** FahrlG 2018
 **Ausfertigungsdatum:** 2017-06-30
 **Stand:** Zuletzt geändert durch Art. 122 G v. 10.8.2021 I 3436
+**Hinweis:** Änderung durch Art. 3 G v. 20.11.2026 I Nr. 356 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Ersetzt G 9231-7 v. 25.08.1969 I 1336 (FahrlG)
 
 ---
 
@@ -24,9 +25,13 @@
 
 4. Die Fahrlehrerlaubnisklasse DE berechtigt zur Ausbildung in den Fahrerlaubnisklassen D1, D1E, D und DE.
 
+Die Anwärterbefugnis berechtigt zur Ausbildung in den Fahrerlaubnisklassen BE, B und L.
+
 (3) Jede Fahrlehrerlaubnis und jede Anwärterbefugnis berechtigt zur Durchführung des allgemeinen Teils des theoretischen Unterrichts jeder Fahrerlaubnisklasse.
 
 (4) Von der Fahrlehrerlaubnis darf nur zusammen mit der Fahrschulerlaubnis oder im Rahmen eines Beschäftigungsverhältnisses mit dem Inhaber einer Fahrschule Gebrauch gemacht werden. Von der Anwärterbefugnis darf nur unselbstständig im Rahmen eines Ausbildungsverhältnisses mit dem Inhaber einer Fahrschule Gebrauch gemacht werden. Im Fall des § 44 Absatz 1 gilt die Gebietskörperschaft, welche die Fahrschule eingerichtet hat, als deren Inhaber. Von der Fahrlehrerlaubnis mit einem Zusatz nach § 3 Absatz 1 Satz 2 darf nur zur vorübergehenden und gelegentlichen Ausbildung von Fahrschülern Gebrauch gemacht werden.
+
+> (+++ § 1: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 1 Abs. 2: Zur Anwendung vgl. § 17 Abs. 2 +++)
 
 ### § 2 — Voraussetzungen der Fahrlehrerlaubnis
 
@@ -52,9 +57,15 @@
 
 10. der Bewerber über die für die Ausübung der Berufstätigkeit erforderlichen Kenntnisse der deutschen Sprache verfügt.
 
+Unzuverlässig im Sinne des Satzes 1 Nummer 4 ist der Bewerber insbesondere dann, wenn er wiederholt die Pflichten gröblich verletzt hat, die ihm nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen obliegen.
+
 (2) Des zweijährigen Besitzes einer Fahrerlaubnis der Klasse CE oder D bedarf es nicht, wenn der Bewerber um die Fahrlehrerlaubnis der Klasse CE oder DE sechs Monate lang hauptberuflich – als Angehöriger der Bundeswehr, der Bundespolizei oder der Polizei überwiegend – Kraftfahrzeuge der beantragten Klasse geführt oder sich nach Erwerb der Fahrerlaubnis einer 60 Fahrstunden zu 45 Minuten umfassenden Zusatzausbildung in einer Fahrschule auf solchen Kraftfahrzeugen unterzogen hat.
 
+> (+++ § 2: Zur Anwendung vgl. § 3 Abs. 5 +++) (+++ § 2: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 2 Abs. 1 Satz 1 Nr. 5 bis 8: Zur Nichtanwendung vgl. § 15 Abs. 1 +++)
+
 ### § 3 — Voraussetzungen für die Erteilung der Fahrlehrerlaubnis bei Inhabern eines Befähigungsnachweises aus einem anderen Staat
+
+(1) Einem Bewerber um eine Fahrlehrerlaubnis, der Inhaber einer in einem anderen Staat erteilten Fahrlehrerlaubnis oder eines in einem anderen Staat ausgestellten Nachweises über die Befähigung zur Fahrschülerausbildung (Befähigungsnachweis) ist, wird abweichend von § 2 Absatz 1 Satz 1 Nummer 5, 7 bis 9 die Fahrlehrerlaubnis der seiner Fahrlehrerlaubnis oder seinem Befähigungsnachweis entsprechenden Fahrlehrerlaubnisklasse erteilt, wenn die Voraussetzungen der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22), die zuletzt durch die Richtlinie 2013/55/EU vom 20. November 2013 (ABl. L 354 vom 28.12.2013, S. 132) geändert worden ist, erfüllt sind. In die Fahrlehrerlaubnis, die zur vorübergehenden und gelegentlichen Ausbildung von Fahrschülern berechtigt, ist ein darauf bezogener Zusatz aufzunehmen.
 
 (2) Unterscheidet sich die bisherige durch Ausbildung und Prüfung eines Bewerbers erworbene Qualifikation wesentlich von den durch Rechtsverordnungen auf Grund dieses Gesetzes für die Aufnahme der Fahrlehrertätigkeit im Inland vorgeschriebenen Anforderungen und wird dieser Unterschied auch durch die von dem Bewerber im Rahmen der Berufserfahrung oder durch sonstige nachgewiesene einschlägige Qualifikationen erworbenen Kenntnisse nicht ausgeglichen, kann die Erteilung der Fahrlehrerlaubnis nach Absatz 1, die zur Niederlassung im Inland berechtigt, von der Teilnahme an einem Anpassungslehrgang oder einer Eignungsprüfung abhängig gemacht werden.
 
@@ -69,6 +80,8 @@
 (5) Im Übrigen gilt § 2 entsprechend.
 
 (6) Unbeschadet des § 5 Absatz 6a findet das Berufsqualifikationsfeststellungsgesetz mit Ausnahme des § 17 keine Anwendung.
+
+> (+++ § 3: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 3 Abs. 1 Satz 2 u. Abs. 2, 4, 6: Zur Anwendung vgl. § 21 +++)
 
 ### § 4 — Antrag auf Erteilung der Fahrlehrerlaubnis
 
@@ -102,15 +115,21 @@
 
 5. einem Arzt in einer Begutachtungsstelle für Fahreignung, der die Anforderungen nach Anlage 14 der Fahrerlaubnis-Verordnung erfüllt,
 
+erstellt werden soll. Die Behörde kann auch mehrere solcher Anordnungen treffen. Der Facharzt nach Satz 2 Nummer 1 soll nicht zugleich der den Bewerber behandelnde Arzt sein.
+
 (4) Die Beibringung eines Gutachtens einer amtlich anerkannten Begutachtungsstelle für Fahreignung kann
 
 1. zur weiteren Klärung von Eignungszweifeln nach Würdigung der Gutachten gemäß Absatz 1 Satz 2 Nummer 3 oder Absatz 3 Satz 2 Nummer 1 bis 4 oder
 
 2. zur Klärung, ob die für die Ausübung des Fahrlehrerberufs notwendige Zuverlässigkeit besteht,
 
+angeordnet werden.
+
 (5) Der Bewerber hat ferner ein Führungszeugnis im Sinne des § 30a Absatz 1 Nummer 1 des Bundeszentralregistergesetzes nach Maßgabe des § 30 Absatz 5 des Bundeszentralregistergesetzes vorzulegen, das nicht älter als drei Monate sein darf.
 
 (6) Zur Prüfung der Voraussetzungen nach § 2 Absatz 1 Nummer 4 hat die nach Landesrecht zuständige Behörde auf Kosten des Bewerbers eine Auskunft aus dem Fahreignungsregister einzuholen. Die sich auf die Ausbildung nach § 7 beziehenden Bescheinigungen nach Absatz 1 Satz 2 Nummer 6 und 7 sind nach Abschluss der Ausbildung nachzureichen.
+
+> (+++ § 4: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 4 Abs. 1 Satz 2 Nr. 5 bis 8: Zur Nichtanwendung vgl. § 15 Abs. 1 +++) (+++ § 4 Abs. 4: Zur Nichtanwendung vgl. § 44 Abs. 4 +++)
 
 ### § 5 — Antrag auf Erteilung einer Fahrlehrerlaubnis bei Inhabern eines Befähigungsnachweises aus einem anderen Staat nach § 3
 
@@ -130,11 +149,15 @@
 
 6. wenn die Kenntnisse nach § 3 Absatz 2 durch sonstige nachgewiesene einschlägige Qualifikationen erworben wurden, ein amtlicher Nachweis des Staates, in welchem diese Kenntnisse erworben wurden, darüber, dass diese als gültig anerkannt wurden.
 
+Die Unterlagen nach Satz 1 Nummer 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Weist ein Bewerber nach, dass in dem Staat, in welchem der Ausbildungs- oder Befähigungsnachweis erworben wurde, Unterlagen nach Satz 1 Nummer 3 oder 4 nicht ausgestellt werden, können diese durch eine Versicherung an Eides statt des Bewerbers ersetzt werden.
+
 (3) Die nach Landesrecht zuständige Behörde kann im Fall des Absatzes 2 den Bewerber auffordern, Unterlagen vorzulegen:
 
 1. zu Ausbildung und Prüfung, soweit dies erforderlich ist um festzustellen, ob die Ausbildung oder Prüfung im Sinne des § 3 Absatz 2 Satz 1 wesentlich von den Anforderungen der Fahrlehrer-Ausbildungsordnung und der Fahrlehrer-Prüfungsordnung für die Aufnahme der Fahrlehrertätigkeit im Inland abweicht,
 
 2. zur Berufserfahrung, soweit dies erforderlich ist um festzustellen, ob eine festgestellte wesentliche Abweichung der Ausbildung oder Prüfung von den Anforderungen der Fahrlehrer-Ausbildungsordnung und der Fahrlehrer-Prüfungsordnung für die Aufnahme der Fahrlehrertätigkeit im Inland durch die im Rahmen der Berufserfahrung erworbenen Kenntnisse im Sinne des § 3 Absatz 2 Satz 1 ausgeglichen werden kann.
+
+Ferner kann sich die nach Landesrecht zuständige Behörde an die Kontaktstelle oder die zuständige Behörde oder Stelle des Staates wenden, in dem der Bewerber die Ausbildung absolviert hat, die Prüfung bestanden oder die Berufserfahrung erworben hat, um die Echtheit der Unterlagen zu prüfen.
 
 (4) Dem Antrag auf Erteilung einer Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 3 Absatz 1 Satz 2 sind beizufügen:
 
@@ -158,6 +181,8 @@
 
 (9) Unterlagen nach Absatz 2 und Absatz 4, die in einem Mitgliedstaat der Europäischen Union oder einem weiteren Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum ausgestellt oder anerkannt wurden, können auch elektronisch übermittelt werden. § 3a des Verwaltungsverfahrensgesetzes gilt entsprechend.
 
+> (+++ § 5: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 5 Abs. 5 Satz 2: Zur Anwendung vgl. § 6 +++) (+++ § 5 Abs. 6 u. 7: Zur Anwendung vgl. § 24 Abs. 7 +++)
+
 ### § 6 — Meldepflicht der Inhaber einer Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 3 Absatz 1 Satz 2
 
 Der Inhaber einer Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 3 Absatz 1 Satz 2 hat der nach Landesrecht zuständigen Behörde jährlich formlos Meldung nach Maßgabe des Satzes 2 zu erstatten, wo er beabsichtigt, in dem betreffenden Jahr vorübergehend und gelegentlich Fahrschüler auszubilden. Die Meldung nach Satz 1 muss abweichend von Satz 1 schriftlich oder elektronisch erfolgen und ihr sind die Unterlagen nach § 5 Absatz 4 und 5 Satz 1 beizufügen, soweit sich wesentliche Änderungen gegenüber der in den Unterlagen, die dem Antrag auf Erteilung der Fahrlehrerlaubnis nach § 3 Absatz 1 Satz 2 beigefügt waren, bescheinigten Situation ergeben. § 5 Absatz 5 Satz 2 gilt entsprechend. In dem Jahr der Erteilung der Fahrlehrerlaubnis nach § 3 Absatz 1 Satz 2 ist eine Meldung entbehrlich.
@@ -177,6 +202,14 @@ Der Inhaber einer Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahr
 2. für die Fahrlehrerlaubnis der Fahrlehrerlaubnisklasse A zusätzlich zu der Ausbildung nach Nummer 1 mindestens einen Monat,
 
 3. für die Fahrlehrerlaubnis der Fahrlehrerlaubnisklasse CE oder DE zusätzlich zu der Ausbildung nach Nummer 1 mindestens zwei Monate.
+
+Besitzt der Bewerber
+
+1. für die Fahrlehrerlaubnis der Fahrlehrerlaubnisklasse DE die Fahrlehrerlaubnis der Fahrlehrerlaubnisklasse CE,
+
+2. für die Fahrlehrerlaubnis der Fahrlehrerlaubnisklasse CE die Fahrlehrerlaubnis der Fahrlehrerlaubnisklasse DE,
+
+so verkürzt sich die jeweilige Ausbildungsdauer nach Satz 1 Nummer 3 um einen Monat.
 
 > (+++ § 7: Zur Anwendung vgl. § 9 Abs. 1 +++)
 
@@ -220,6 +253,8 @@ Der Inhaber einer Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahr
 
 7. in den Fällen des § 3 Absatz 1 Satz 2 den Zusatz, dass die Fahrlehrerlaubnis nur zur vorübergehenden und gelegentlichen Ausbildung von Fahrschülern berechtigt,
 
+enthalten. Der Fahrlehrerschein ist der nach Landesrecht zuständigen Behörde bei Beginn und Ende des Beschäftigungsverhältnisses unverzüglich vorzulegen.
+
 (3) Der Anwärterschein muss
 
 1. den Namen,
@@ -233,6 +268,8 @@ Der Inhaber einer Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahr
 5. das Ausbildungsverhältnis mit dem Inhaber einer Fahrschule sowie
 
 6. die Gültigkeitsdauer
+
+enthalten. Der Anwärterschein ist der nach Landesrecht zuständigen Behörde bei Ablauf der Gültigkeit und bei Beendigung des Ausbildungsverhältnisses vorzulegen.
 
 ### § 11 — Geistige und körperliche Eignung des Fahrlehrers, Prüfung der Zuverlässigkeit
 
@@ -263,6 +300,8 @@ Fahrlehrer und Fahrlehreranwärter haben die Fahrschüler gewissenhaft auszubild
 (4) Die Fahrlehrerlaubnis erlischt unbeschadet des Absatzes 3 durch Verzicht.
 
 (5) Bei Ruhen, teilweisem Erlöschen oder Erlöschen der Fahrlehrerlaubnis ist der Fahrlehrerschein unverzüglich der nach Landesrecht zuständigen Behörde zurückzugeben.
+
+> (+++ § 13: Zur Anwendung vgl. § 9 Abs. 1 +++) (+++ § 13: Zur Anwendung vgl. § 45 Abs. 6 +++) (+++ § 13: Zur Anwendung vgl. § 46 Abs. 6 +++)
 
 ### § 14 — Rücknahme und Widerruf der Fahrlehrerlaubnis
 
@@ -330,9 +369,13 @@ Fahrlehrer und Fahrlehreranwärter haben die Fahrschüler gewissenhaft auszubild
 
 6. der Bewerber den erforderlichen Unterrichtsraum, die erforderlichen Lehrmittel und die zur Fahrausbildung in der betreffenden Fahrerlaubnisklasse bestimmten Lehrfahrzeuge zur Verfügung hat.
 
+Unzuverlässig im Sinne des Satzes 1 Nummer 1 ist ein Bewerber insbesondere dann, wenn er wiederholt die Pflichten gröblich verletzt hat, die ihm nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen obliegen.
+
 (2) Ist der Bewerber eine juristische Person oder rechtsfähige Personengesellschaft, wird die Fahrschulerlaubnis erteilt, wenn die in Absatz 1 Nummer 6 genannten Voraussetzungen erfüllt sind und keine Tatsachen vorliegen, die die durch Gesetz, Satzung oder durch Einzelprokura zur Vertretung berechtigten Personen als unzuverlässig erscheinen lassen und eine von ihnen, die die Voraussetzungen des Absatzes 1 Nummer 1 bis 5 erfüllt, zur verantwortlichen Leitung des Ausbildungsbetriebs bestellt wird. Die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person muss nach den Umständen, insbesondere bei Berücksichtigung der beruflichen Verpflichtungen, die Gewähr dafür bieten, dass die Pflichten nach § 29 erfüllt werden.
 
 (3) Die Teilnahme an einem Lehrgang nach Absatz 1 Nummer 5 war erfolgreich, wenn der Teilnehmer an allen Veranstaltungen des Lehrgangs teilgenommen und durch aktive Beteiligung gezeigt hat, dass er zur betriebswirtschaftlichen Leitung einer Fahrschule befähigt ist.
+
+> (+++ § 18: Zur Anwendung vgl. § 21 +++) (+++ § 18 Abs. 1 Nr. 1 bis 5 u. Abs. 2 Satz 2: Zur Anwendung vgl. § 34 Abs. 4 +++)
 
 ### § 19 — Gemeinschaftsfahrschule
 
@@ -368,6 +411,8 @@ Ein Bewerber um eine Fahrschulerlaubnis, der Inhaber einer in einem anderen Staa
 
 9. eine Bestätigung der zuständigen Finanzbehörde über die Erfüllung der steuerlichen Pflichten.
 
+Der Bewerber hat ferner ein Führungszeugnis im Sinne des § 30a Absatz 1 Nummer 1 des Bundeszentralregistergesetzes nach Maßgabe des § 30 Absatz 5 des Bundeszentralregistergesetzes vorzulegen, das nicht älter als drei Monate sein darf.
+
 (2) Ist der Bewerber eine juristische Person oder rechtsfähige Personengesellschaft, sind die Unterlagen nach Absatz 1 Satz 2 Nummer 4 bis 9, ein beglaubigter Auszug aus dem Handelsregister, Gesellschaftsregister oder aus dem Vereinsregister und für die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person zusätzlich die Unterlagen nach Absatz 1 Satz 2 Nummer 1 bis 4 beizufügen. Ferner ist zu erklären, welche beruflichen Verpflichtungen für die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person sonst noch zu erfüllen hat. Für die zur Vertretung der juristischen Person oder der rechtsfähigen Personengesellschaft berechtigten Personen und für die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person gilt Absatz 1 Satz 3 entsprechend.
 
 (3) Die nach Landesrecht zuständige Behörde hat die Angaben in den Unterlagen nach Absatz 1 Nummer 5 bis 7 an Ort und Stelle zu prüfen. § 51 Absatz 1 Satz 2 gilt entsprechend.
@@ -392,6 +437,14 @@ Ein Bewerber um eine Fahrschulerlaubnis, der Inhaber einer in einem anderen Staa
 
 2. eine Erklärung, ob und von welcher Behörde bereits eine Fahrschulerlaubnis erteilt wurde.
 
+Der Bewerber hat ferner ein Führungszeugnis im Sinne des § 30a Absatz 1 Nummer 1 des Bundeszentralregistergesetzes nach Maßgabe des § 30 Absatz 5 des Bundeszentralregistergesetzes vorzulegen, das nicht älter drei Monate sein darf. Die nach Landesrecht zuständige Behörde kann den Bewerber auffordern, Unterlagen vorzulegen
+
+1. zu Ausbildung und Prüfung, soweit dies erforderlich ist um festzustellen, ob Ausbildung oder Prüfung im Sinne von § 21 Satz 2 in Verbindung mit § 3 Absatz 3 Satz 1 wesentlich von den Anforderungen des Fahrlehrergesetzes und der auf ihm beruhenden Durchführungsbestimmungen für die Aufnahme der selbstständigen Fahrlehrertätigkeit der beantragten Klasse im Inland abweicht,
+
+2. zur Berufserfahrung, soweit dies erforderlich ist um festzustellen, ob eine festgestellte wesentliche Abweichung der Ausbildung oder Prüfung von den Anforderungen des Fahrlehrergesetzes und der auf ihm beruhenden Durchführungsbestimmungen für die Aufnahme der selbstständigen Fahrlehrertätigkeit der beantragten Klasse im Inland durch die im Rahmen der Berufserfahrung erworbenen Kenntnisse im Sinne von § 21 Satz 2 in Verbindung mit § 3 Absatz 3 Satz 1 ausgeglichen werden kann.
+
+Ferner kann sich die nach Landesrecht zuständige Behörde an die Kontaktstelle oder die zuständige Behörde oder Stelle des Staates wenden, in dem der Bewerber die Ausbildung absolviert, die Prüfung bestanden oder die Berufserfahrung erworben hat, um die Echtheit der Unterlagen zu prüfen.
+
 (3) Ist der Bewerber um eine Fahrschulerlaubnis nach § 21, die zur Niederlassung im Inland berechtigt, noch nicht Inhaber einer inländischen Fahrlehrerlaubnis, sind dem Antrag nach Absatz 1 Satz 1 über Absatz 1 Satz 2 hinaus folgende Unterlagen beizufügen:
 
 1. eine amtlich beglaubigte Kopie des Befähigungsnachweises oder des Ausbildungsnachweises im Sinne von Artikel 3 Absatz 1 Buchstabe c der Richtlinie 2005/36/EG, der zur Aufnahme der selbstständigen Fahrschülerausbildung der entsprechenden Klasse im ausstellenden Staat berechtigt,
@@ -401,6 +454,8 @@ Ein Bewerber um eine Fahrschulerlaubnis, der Inhaber einer in einem anderen Staa
 3. ein amtlicher Nachweis des Staates, in welchem der Ausbildungs- oder Befähigungsnachweis oder die Berufserfahrung erworben wurde, dass kein Fall vorliegt, in dem die Ausübung des Berufs wegen fehlender geistiger oder körperlicher Eignung nach § 3 Absatz 6 in Verbindung mit § 2 Absatz 1 Satz 1 Nummer 2 zu untersagen wäre,
 
 4. eine Bescheinigung darüber, dass die Tätigkeit des Fahrlehrers innerhalb der letzten zehn Jahre vor Ausstellung der Bescheinigung mindestens zwei Jahre lang in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz ausgeübt wurde, wenn in diesem Staat die Fahrlehrertätigkeit nicht im Sinne von Artikel 3 Absatz 1 Buchstabe a der Richtlinie 2005/36/EG reglementiert ist.
+
+Weist der Bewerber nach, dass in dem Staat, in welchem der Ausbildungs- oder Befähigungsnachweis erworben wurde, Unterlagen nach Satz 1 Nummer 2 oder 3 nicht ausgestellt werden, können diese durch eine Versicherung an Eides statt des Bewerbers ersetzt werden. Die Bescheinigungen nach Satz 1 Nummer 2 und 3 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Absatz 2 Satz 3 und 4 gilt entsprechend.
 
 (4) Ist der Bewerber eine juristische Person oder rechtsfähige Personengesellschaft, sind die Unterlagen nach Absatz 1 Satz 2 Nummer 2 bis 4, Absatz 2 Satz 1 Nummer 2 und für die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person zusätzlich die Unterlagen nach Absatz 1 Satz 2 Nummer 1 sowie Absatz 2 Satz 1 Nummer 1 oder Absatz 3 Satz 1 Nummer 1, 3 und 4 und Satz 2, auf Anforderung der Behörde auch die Unterlagen nach Absatz 2 Satz 4, auch in Verbindung mit Absatz 3 Satz 4 vorzulegen. Ferner ist zu erklären, welche sonstigen beruflichen Verpflichtungen die verantwortliche Leitung zu erfüllen hat. Für die zur Vertretung der juristischen Person oder der rechtsfähigen Personengesellschaft berechtigten Personen gilt Absatz 2 Satz 2 und 3 oder Absatz 3 Satz 1 Nummer 2, auch in Verbindung mit Satz 2, entsprechend.
 
@@ -427,6 +482,8 @@ Ein Bewerber um eine Fahrschulerlaubnis, der Inhaber einer in einem anderen Staa
 1. ein Führungszeugnis im Sinne des § 30a Absatz 1 Nummer 1 des Bundeszentralregistergesetzes nach Maßgabe des § 30 Absatz 5 des Bundeszentralregistergesetzes vorzulegen und
 
 2. eine vergleichbare Bescheinigung der zuständigen Behörde des Staates, in welchem er niedergelassen ist, seinem Antrag beizufügen.
+
+Die Bescheinigungen nach Satz 1 Nummer 1 und 2 dürfen nicht älter als drei Monate sein. Weist ein Bewerber nach, dass in diesem Staat keine vergleichbare Bescheinigung im Sinne des Satzes 1 Nummer 2 ausgestellt wird, kann diese durch eine Versicherung an Eides statt des Bewerbers ersetzt werden. Die nach Landesrecht zuständige Behörde kann sich an den Mitgliedstaat, der die Bescheinigung nach Absatz 1 Satz 2 Nummer 2 ausgestellt hat, wenden und alle Informationen über die Rechtmäßigkeit der Niederlassung des Bewerbers anfordern sowie Informationen darüber, dass keine berufsbezogenen verwaltungsrechtlichen und strafrechtlichen Sanktionen gegen den Bewerber vorliegen.
 
 (3) Ist der Bewerber bereits Inhaber einer inländischen Fahrlehrerlaubnis, sind dem Antrag über Absatz 1 Satz 2 und Absatz 2 hinaus folgende Unterlagen beizufügen:
 
@@ -486,6 +543,8 @@ Der Inhaber einer Fahrschulerlaubnis zur vorübergehenden und gelegentlichen Fah
 
 2. nach den Umständen, insbesondere wegen der Anzahl der Zweigstellen oder ihrer räumlichen Entfernung und der Anzahl der Fahrlehrer, gewährleistet ist, dass der Inhaber der Fahrschulerlaubnis oder die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person den Pflichten nach § 29 nachkommen kann.
 
+Die Anzahl der Zweigstellen soll insgesamt zehn nicht übersteigen. Bei Gemeinschaftsfahrschulen gilt diese Regelung auch für jeden Gesellschafter.
+
 (3) Es gelten entsprechend
 
 1. § 17 Absatz 2 zu den Fahrlehrerlaubnisklassen,
@@ -540,9 +599,19 @@ Der Inhaber der Fahrschule oder in den Fällen des § 18 Absatz 2, § 28 Absatz 
 
 7. Ausübung, Aufnahme und Beendigung anderer Tätigkeiten durch die für die verantwortliche Leitung des Ausbildungsbetriebs bestellte Person oder den Inhaber einer Fahrschule unter Angabe der Art und des Umfangs,
 
-8. bei Gemeinschaftsfahrschulen im Sinne des § 19 a)Aufnahme des Betriebs einer Gemeinschaftsfahrschule; der Anzeige ist eine beglaubigte Abschrift des Gesellschaftsvertrags und der einzelnen Fahrschulerlaubnisse beizufügen,b)Änderungen des Gesellschaftsvertrags und der Ansprechperson nach § 29 Absatz 3, Aufnahme des Betriebs einer Gemeinschaftsfahrschule; der Anzeige ist eine beglaubigte Abschrift des Gesellschaftsvertrags und der einzelnen Fahrschulerlaubnisse beizufügen, Änderungen des Gesellschaftsvertrags und der Ansprechperson nach § 29 Absatz 3,
+8. bei Gemeinschaftsfahrschulen im Sinne des § 19
 
-9. bei Kooperationen im Sinne des § 20: a)Aufnahme einer Kooperation mit einer anderen Fahrschule; der Anzeige ist eine Abschrift der einzelnen Fahrschulerlaubnisse beizufügen,b)Änderungen der Kooperationspartner. Aufnahme einer Kooperation mit einer anderen Fahrschule; der Anzeige ist eine Abschrift der einzelnen Fahrschulerlaubnisse beizufügen, Änderungen der Kooperationspartner.
+a) Aufnahme des Betriebs einer Gemeinschaftsfahrschule; der Anzeige ist eine beglaubigte Abschrift des Gesellschaftsvertrags und der einzelnen Fahrschulerlaubnisse beizufügen,
+
+b) Änderungen des Gesellschaftsvertrags und der Ansprechperson nach § 29 Absatz 3,
+
+9. bei Kooperationen im Sinne des § 20:
+
+a) Aufnahme einer Kooperation mit einer anderen Fahrschule; der Anzeige ist eine Abschrift der einzelnen Fahrschulerlaubnisse beizufügen,
+
+b) Änderungen der Kooperationspartner.
+
+Der Anzeige nach Satz 1 Nummer 5 sind Unterlagen nach § 22 Absatz 1 Nummer 1 bis 3 und eine Erklärung nach § 22 Absatz 2 Satz 2 beizufügen; § 23 Absatz 1 Satz 2 Nummer 1, Absatz 2 Satz 1, Absatz 3 Nummer 1, 3 und 4, Absatz 4 Satz 2 sowie § 24 Absatz 1 Satz 2 Nummer 1 und 2, Absatz 3, 4 und 5 Satz 2 gelten entsprechend. Der Anzeige nach Satz 1 Nummer 6 sind bei einer juristischen Person oder bei einer rechtsfähigen Personengesellschaft ein beglaubigter Auszug aus dem Handelsregister oder Vereinsregister, bei einem nichtrechtsfähigen Verein oder einer Gesellschaft bürgerlichen Rechts Unterlagen über die Vertretungsbefugnis der für ihn handelnden Personen beizufügen.
 
 > (+++ § 30: Zur Anwendung vgl. § 27 Abs. 3 +++)
 
@@ -565,6 +634,40 @@ Der Inhaber der Fahrschule oder in den Fällen des § 18 Absatz 2, § 28 Absatz 
 1. pauschaliert für die allgemeinen Aufwendungen des Fahrschulbetriebs einschließlich des gesamten theoretischen Unterrichts, für die Vorstellung zur theoretischen Prüfung, für die Vorstellung zur praktischen Prüfung, für die Aufbauseminare nach § 2a Absatz 2 Satz 1 Nummer 1 des Straßenverkehrsgesetzes, für die Fahreignungsseminare nach § 4a Absatz 2 Nummer 1 des Straßenverkehrsgesetzes und für die Ausbildung für das Führen von Mofas und geschwindigkeitsbeschränkten Kleinkrafträdern nach den fahrerlaubnisrechtlichen Vorschriften sowie
 
 2. für eine Unterrichtseinheit im praktischen Unterricht und für die Unterweisung am Fahrzeug zu jeweils 45 Minuten (Fahrstunde)
+
+anzugeben. Im Preisaushang sind insbesondere für jede Fahrerlaubnisklasse folgende Entgelte anzugeben:
+
+1. der Grundbetrag
+
+a) für die allgemeinen Aufwendungen einschließlich des theoretischen Unterrichts,
+
+b) bei Nichtbestehen der theoretischen Prüfung und weitere Ausbildung,
+
+2. die Vorstellungsentgelte für die
+
+a) theoretische Prüfung,
+
+b) vollständige praktische Prüfung,
+
+3. das Entgelt bei Teilprüfungen für die Klassen BE, C1, C1E, C, CE, D1, D1E, D, DE und T für
+
+a) nur praktisches Fahren und Grundfahraufgaben,
+
+b) nur Abfahrtkontrolle und Handfertigkeiten,
+
+c) nur Verbinden und Trennen,
+
+4. das Entgelt für besondere Ausbildungsfahrten
+
+a) auf Bundes- oder Landesstraßen,
+
+b) auf Autobahnen,
+
+c) bei Dämmerung und Dunkelheit und
+
+5. das Entgelt für die Unterweisung am Fahrzeug.
+
+Die Sätze 1 und 2 gelten auch, wenn in der Werbung außerhalb der Geschäftsräume Entgelte angegeben werden. Die Angaben über die Entgelte und deren Bestandteile sowie über die Geschäftsbedingungen müssen den Grundsätzen der Preisklarheit und der Preiswahrheit entsprechen.
 
 > (+++ § 32: Zur Anwendung vgl. § 27 Abs. 3 +++)
 
@@ -599,6 +702,8 @@ Der Inhaber der Fahrschule oder in den Fällen des § 18 Absatz 2, § 28 Absatz 
 2. der Inhaber einer Fahrschulerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 21 Satz 2 in Verbindung mit § 3 Absatz 1 Satz 2 nicht mehr in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz rechtmäßig niedergelassen ist,
 
 3. in den Fällen des § 18 Absatz 2, der §§ 21, 28 Absatz 2, des § 33 Absatz 1 Satz 3 und des § 34 Absatz 4 die verantwortliche Leitung des Ausbildungsbetriebs wiederholt die Pflichten gröblich verletzt hat, die ihr nach diesem Gesetz oder den auf ihm beruhenden Rechtsverordnungen obliegen.
+
+Satz 1 Nummer 1 gilt nicht, soweit es sich um eine Fahrschulerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 21 Satz 2 in Verbindung mit § 3 Absatz 1 Satz 2 handelt. In den Fällen der Kooperation im Sinne des § 20 kann die Fahrschulerlaubnis der Auftrag gebenden Fahrschule widerrufen werden, wenn die Fahrschulleitung der Auftrag nehmenden Fahrschule die Pflichten nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen gröblich verletzt hat und die Auftrag gebende Fahrschulleitung davon Kenntnis hatte oder hätte haben müssen.
 
 (4) Werden der nach Landesrecht zuständigen Behörde geistige oder körperliche Mängel des Inhabers bekannt, kann die Fahrschule bis zum Ablauf von sechs Monaten auf Rechnung des Ehegatten oder Lebenspartners fortgeführt werden. Nach Ablauf von sechs Monaten nach Bekanntwerden des Mangels kann die nach Landesrecht zuständige Behörde bei körperlichen Mängeln des Inhabers davon absehen, die Fahrschulerlaubnis zurückzunehmen oder zu widerrufen, wenn eine andere Person als verantwortliche Leitung des Ausbildungsbetriebs bestellt wird; für diese gilt § 18 Absatz 1 Nummer 1 bis 5 und Absatz 2 Satz 2.
 
@@ -642,6 +747,8 @@ Der Inhaber der Fahrschule oder in den Fällen des § 18 Absatz 2, § 28 Absatz 
 
 5. ein sachgerechter Ausbildungsplan vorgelegt wird.
 
+Spätere Änderungen des Ausbildungsplans bedürfen der Genehmigung durch die nach Landesrecht zuständige Behörde. Unzuverlässig im Sinne des Satzes 1 Nummer 1 ist der Antragsteller insbesondere dann, wenn er wiederholt die Pflichten gröblich verletzt hat, die ihm nach diesem Gesetz oder den auf Grund dieses Gesetzes erlassenen Rechtsverordnungen obliegen.
+
 (2) Ist der Inhaber eine juristische Person oder rechtsfähige Personengesellschaft, wird die amtliche Anerkennung erteilt, wenn die in Absatz 1 Satz 1 Nummer 4 genannten Voraussetzungen erfüllt sind und keine Tatsachen vorliegen, die die durch Gesetz, Satzung oder Einzelprokura berechtigten Personen als unzuverlässig erscheinen lassen und eine von ihnen, die die Voraussetzung des Absatzes 1 Satz 1 Nummer 1 erfüllt, zur verantwortlichen Leitung der Fahrlehrerausbildungsstätte bestellt wird. Absatz 1 Satz 3 gilt entsprechend.
 
 ### § 38 — Antrag auf amtliche Anerkennung
@@ -663,6 +770,8 @@ Der Inhaber der Fahrschule oder in den Fällen des § 18 Absatz 2, § 28 Absatz 
 7. ein Auszug aus dem Gewerbezentralregister, der nicht älter als 3 Monate ist,
 
 8. eine Bestätigung der zuständigen Finanzbehörde über die Erfüllung der steuerlichen Pflichten.
+
+Der Bewerber hat ferner ein Führungszeugnis im Sinne des § 30a Absatz 1 Nummer 1 des Bundeszentralregistergesetzes nach Maßgabe des § 30 Absatz 5 des Bundeszentralregistergesetzes vorzulegen, das nicht älter drei Monate sein darf. Zur Ermittlung der Voraussetzungen nach § 37 Absatz 1 Satz 1 Nummer 1 hat die nach Landesrecht zuständige Behörde auf Kosten des Bewerbers eine Auskunft aus dem Fahreignungsregister einzuholen. Die Sätze 3 und 4 gelten auch für die für die verantwortliche Leitung des Ausbildungsbetriebs vorgesehene Person.
 
 (2) Dem Antrag einer juristischen Person oder rechtsfähige Personengesellschaft ist außerdem ein beglaubigter Auszug aus dem Handelsregister oder Vereinsregister, dem Antrag eines nichtrechtsfähigen Vereins oder einer Gesellschaft bürgerlichen Rechts Unterlagen über die Vertretungsbefugnis der für ihn handelnden Personen beizufügen.
 
@@ -704,6 +813,8 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 
 5. bei juristischen Personen, nichtrechtsfähigen Vereinen oder rechtsfähigen Personengesellschaften als Inhabern der amtlich anerkannten Fahrlehrerausbildungsstätte die Bestellung oder das Ausscheiden von Personen, die nach Gesetz oder Satzung zur Vertretung berufen sind.
 
+Der Anzeige ist bei einer juristischen Person oder rechtsfähigen Personengesellschaft ein beglaubigter Auszug aus dem Handelsregister oder Vereinsregister, bei einem nichtrechtsfähigen Verein oder einer Gesellschaft bürgerlichen Rechts Unterlagen über die Vertretungsbefugnis der für ihn handelnden Personen beizufügen. Der Anzeige nach Satz 1 Nummer 2 über die Bestellung sind Unterlagen zum Nachweis der Eignung und eine Erklärung darüber beizufügen, welche beruflichen Pflichten die für die verantwortliche Leitung der Fahrlehrerausbildungsstätte bestellte Person sonst noch zu erfüllen hat.
+
 ### § 42 — Aufzeichnungen
 
 (1) Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungsstätte bestellte Person hat Aufzeichnungen über die Ausbildung nach Maßgabe der Sätze 2 und 3 zu führen. Die Aufzeichnungen müssen enthalten:
@@ -717,6 +828,8 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 4. Anzahl der Unterrichtseinheiten, aufgegliedert nach dem Ausbildungsplan,
 
 5. die Ausbildungsfahrschule, in der hospitiert wurde, einschließlich des Zeitraums und Stundenumfangs der Hospitation.
+
+Die Aufzeichnungen sind den Fahrlehreranwärtern nach Abschluss der Ausbildung zur Unterschrift vorzulegen.
 
 (2) Die Aufzeichnungen sind von dem Inhaber oder der für die verantwortliche Leitung der Fahrlehrerausbildungsstätte bestellten Person nach Ablauf des Jahres, in welchem der Unterricht abgeschlossen worden ist, fünf Jahre lang aufzubewahren und der nach Landesrecht zuständigen Behörde und den von ihr beauftragten Personen oder Stellen auf Verlangen zur Prüfung vorzulegen. Nach Ablauf dieser Frist sind sie von den in Absatz 1 genannten Personen unverzüglich zu löschen oder sonst zu vernichten.
 
@@ -744,9 +857,15 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 
 (5) Beantragt ein Inhaber einer nach Absatz 4 erteilten Fahrlehrerlaubnis eine entsprechende Fahrlehrerlaubnis nach § 1 in Verbindung mit § 2, gelten die allgemeinen Vorschriften. Die Prüfung im Sinne des § 2 Absatz 1 Satz 1 Nummer 9 entfällt, wenn
 
-1. der Bewerber a)in den letzten zwei Jahren in der Kraftfahrausbildung tätig war oderb)die Teilnahme an der Fortbildung gemäß § 53 nachweist und in den letzten zwei Jahren in der Kraftfahrausbildung tätig war oder die Teilnahme an der Fortbildung gemäß § 53 nachweist und
+1. der Bewerber
+
+a) in den letzten zwei Jahren in der Kraftfahrausbildung tätig war oder
+
+b) die Teilnahme an der Fortbildung gemäß § 53 nachweist und
 
 2. nicht Tatsachen vorliegen, die Zweifel an der fachlichen Eignung des Bewerbers begründen.
+
+Die Sätze 1 und 2 gelten auch, wenn der Antrag innerhalb von zwei Jahren nach der Rücknahme, dem Widerruf, dem Erlöschen oder dem Eintritt des Ruhens der nach Absatz 4 erteilten Fahrlehrerlaubnis gestellt wird.
 
 (6) Hinsichtlich der Seminarerlaubnis sowie der Anerkennung der Träger von vorgeschriebenen Einweisungs- und Fortbildungslehrgängen gelten die Absätze 2 und 4 entsprechend. Die Voraussetzung des § 45 Absatz 2 Nummer 2 gilt als erfüllt, wenn der Inhaber einer Fahrlehrerlaubnis nach Absatz 4 innerhalb der letzten fünf Jahre überwiegend theoretischen und praktischen Fahrschulunterricht erteilt hat.
 
@@ -770,7 +889,15 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 
 3. im Fahreignungsregister mit nicht mehr als zwei Punkten belastet ist und
 
-4. innerhalb der letzten zwei Jahre mit Erfolg an einem Einweisungslehrgang teilgenommen hat, der a)einen viertägigen Grundkursus undb)einen viertägigen programmspezifischen Kurs zur Durchführung des Aufbauseminars nach § 2a Absatz 2 Satz 1 Nummer 1 Straßenverkehrsgesetz besteht,umfasst. einen viertägigen Grundkursus und einen viertägigen programmspezifischen Kurs zur Durchführung des Aufbauseminars nach § 2a Absatz 2 Satz 1 Nummer 1 Straßenverkehrsgesetz besteht,
+4. innerhalb der letzten zwei Jahre mit Erfolg an einem Einweisungslehrgang teilgenommen hat, der
+
+a) einen viertägigen Grundkursus und
+
+b) einen viertägigen programmspezifischen Kurs zur Durchführung des Aufbauseminars nach § 2a Absatz 2 Satz 1 Nummer 1 Straßenverkehrsgesetz besteht,
+
+umfasst.
+
+Die Seminarerlaubnis Aufbauseminar kann – auch nachträglich – mit Auflagen verbunden werden, soweit dies erforderlich ist, um die Einhaltung der Anforderungen an Aufbauseminare, deren ordnungsgemäße Durchführung und deren Überwachung sicherzustellen. Die Seminarerlaubnis Aufbauseminar ist zu versagen, wenn Tatsachen vorliegen, die Bedenken gegen die Zuverlässigkeit des Antragstellers begründen.
 
 (3) Die Teilnahme an einem Einweisungslehrgang nach Absatz 2 Satz 1 Nummer 4 war erfolgreich, wenn der Teilnehmer an allen Veranstaltungen des Lehrgangs teilgenommen und durch aktive Beteiligung, insbesondere bei Übungsmoderationen, gezeigt hat, dass er zur Leitung des Aufbauseminars befähigt ist. Die Träger der Kurse nach Absatz 2 Satz 1 Nummer 4 müssen von der nach Landesrecht zuständigen Behörde oder von einer durch sie bestimmten oder nach Landesrecht zuständigen Stelle anerkannt sein.
 
@@ -796,7 +923,19 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 
 3. im Fahreignungsregister mit nicht mehr als zwei Punkten belastet ist und
 
-4. innerhalb der letzten zwei Jahre erfolgreich an einem Einweisungslehrgang teilgenommen hat, der a)einen viertägigen verkehrspädagogischen Grundkurs,b)einen viertägigen Kurs zur inhaltlichen Gestaltung der verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars,c)die Hospitation einer vollständigen verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars undd)eine eigenständige, durch die Lehrgangsleitung beaufsichtigte Durchführung einer vollständigen verkehrspädagogischen Teilmaßnahme des Fahreignungsseminarsumfasst. einen viertägigen verkehrspädagogischen Grundkurs, einen viertägigen Kurs zur inhaltlichen Gestaltung der verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars, die Hospitation einer vollständigen verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars und eine eigenständige, durch die Lehrgangsleitung beaufsichtigte Durchführung einer vollständigen verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars
+4. innerhalb der letzten zwei Jahre erfolgreich an einem Einweisungslehrgang teilgenommen hat, der
+
+a) einen viertägigen verkehrspädagogischen Grundkurs,
+
+b) einen viertägigen Kurs zur inhaltlichen Gestaltung der verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars,
+
+c) die Hospitation einer vollständigen verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars und
+
+d) eine eigenständige, durch die Lehrgangsleitung beaufsichtigte Durchführung einer vollständigen verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars
+
+umfasst.
+
+Die Seminarerlaubnis Verkehrspädagogik kann – auch nachträglich – mit Auflagen verbunden werden, soweit dies erforderlich ist, um die Einhaltung der Anforderungen an Fahreignungsseminare, deren ordnungsgemäße Durchführung und deren Überwachung sicherzustellen. Die Seminarerlaubnis Verkehrspädagogik ist zu versagen, wenn Tatsachen vorliegen, die Bedenken gegen die Zuverlässigkeit des Antragstellers begründen.
 
 (3) Die Teilnahme an einem Einweisungslehrgang nach Absatz 2 Satz 1 Nummer 4 war erfolgreich, wenn der Teilnehmer an allen Veranstaltungen des Lehrgangs teilgenommen und durch aktive Beteiligung, insbesondere bei Übungsmoderationen, gezeigt hat, dass er zur Erfüllung der aufgestellten Qualitätsmerkmale zur Seminardurchführung befähigt ist.
 
@@ -810,7 +949,13 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 
 3. von der Bundesanstalt für Straßenwesen oder in ihrem Auftrag an Dritte, die die Evaluierung nach § 49 im Auftrag der Bundesanstalt für Straßenwesen durchführen oder an ihr beteiligt sind, übermittelt und von Dritten für die Evaluierung genutzt werden,
 
-4. vom Inhaber der Seminarerlaubnis Verkehrspädagogik ausschließlich in Gestalt von Name, Vorname, Geburtsdatum und Anschrift der Seminarteilnehmer sowie deren Unterschrift auf der Teilnehmerliste a)der nach Landesrecht zuständigen Behörde übermittelt und von dieser zur Überwachung nach Absatz 7 genutzt werden,b)an Dritte, die ein von der nach Landesrecht zuständigen Behörde genehmigtes Qualitätssicherungssystem nach § 51 Absatz 6 betreiben und an dem der Inhaber der Seminarerlaubnis Verkehrspädagogik teilnimmt, übermittelt und im Rahmen dieses Qualitätssicherungssystems genutzt werden. der nach Landesrecht zuständigen Behörde übermittelt und von dieser zur Überwachung nach Absatz 7 genutzt werden, an Dritte, die ein von der nach Landesrecht zuständigen Behörde genehmigtes Qualitätssicherungssystem nach § 51 Absatz 6 betreiben und an dem der Inhaber der Seminarerlaubnis Verkehrspädagogik teilnimmt, übermittelt und im Rahmen dieses Qualitätssicherungssystems genutzt werden.
+4. vom Inhaber der Seminarerlaubnis Verkehrspädagogik ausschließlich in Gestalt von Name, Vorname, Geburtsdatum und Anschrift der Seminarteilnehmer sowie deren Unterschrift auf der Teilnehmerliste
+
+a) der nach Landesrecht zuständigen Behörde übermittelt und von dieser zur Überwachung nach Absatz 7 genutzt werden,
+
+b) an Dritte, die ein von der nach Landesrecht zuständigen Behörde genehmigtes Qualitätssicherungssystem nach § 51 Absatz 6 betreiben und an dem der Inhaber der Seminarerlaubnis Verkehrspädagogik teilnimmt, übermittelt und im Rahmen dieses Qualitätssicherungssystems genutzt werden.
+
+Der Empfänger nach Satz 2 hat die Daten unverzüglich zu löschen, wenn sie nicht mehr für die in Satz 2 jeweils genannten Zwecke benötigt werden, spätestens jedoch fünf Jahre nach der Ausstellung der Teilnahmebescheinigung nach Satz 1.
 
 (6) Für Ruhen und Erlöschen der Seminarerlaubnis Verkehrspädagogik gilt § 13 entsprechend.
 
@@ -826,11 +971,17 @@ Der Inhaber oder die für die verantwortliche Leitung der Fahrlehrerausbildungss
 
 2. Nachweis geeigneter Räumlichkeiten sowie einer sachgerechten Ausstattung,
 
-3. Nachweis der folgenden Qualifikation a)Seminarerlaubnis Aufbauseminar nach § 45, Seminarerlaubnis für Aufbauseminare nach § 31 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung oder Seminarerlaubnis für Aufbauseminare nach § 45 und eine mindestens dreijährige Erfahrung in der Durchführung eines dieser Seminare oderb)Abschluss eines Hochschulstudiums mit bildungswissenschaftlichem Schwerpunkt und Diplom- oder gleichwertigem Studienabschluss, Besitz der Fahrerlaubnis der Klasse BE und mindestens dreijährige Berufserfahrung in der Erwachsenenbildung, Seminarerlaubnis Aufbauseminar nach § 45, Seminarerlaubnis für Aufbauseminare nach § 31 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung oder Seminarerlaubnis für Aufbauseminare nach § 45 und eine mindestens dreijährige Erfahrung in der Durchführung eines dieser Seminare oder Abschluss eines Hochschulstudiums mit bildungswissenschaftlichem Schwerpunkt und Diplom- oder gleichwertigem Studienabschluss, Besitz der Fahrerlaubnis der Klasse BE und mindestens dreijährige Berufserfahrung in der Erwachsenenbildung,
+3. Nachweis der folgenden Qualifikation
+
+a) Seminarerlaubnis Aufbauseminar nach § 45, Seminarerlaubnis für Aufbauseminare nach § 31 in der bis zum Ablauf des 30. April 2014 anwendbaren Fassung oder Seminarerlaubnis für Aufbauseminare nach § 45 und eine mindestens dreijährige Erfahrung in der Durchführung eines dieser Seminare oder
+
+b) Abschluss eines Hochschulstudiums mit bildungswissenschaftlichem Schwerpunkt und Diplom- oder gleichwertigem Studienabschluss, Besitz der Fahrerlaubnis der Klasse BE und mindestens dreijährige Berufserfahrung in der Erwachsenenbildung,
 
 4. Belastung mit nicht mehr als zwei Punkten im Fahreignungsregister und
 
 5. Teilnahme an einem mindestens viertägigen Einführungsseminar für Lehrgangsleitungen von Einweisungslehrgängen bei einem von der nach Landesrecht zuständigen Behörde anerkannten Träger.
+
+Die Anerkennung ist zu versagen, wenn Tatsachen vorliegen, die Bedenken gegen die Zuverlässigkeit des Bewerbers begründen. Die Anerkennung kann – auch nachträglich – mit Auflagen, insbesondere hinsichtlich der Aufsicht über die Durchführung der Einweisungslehrgänge sowie der Teilnahme an Fortbildungsmaßnahmen verbunden werden, soweit dies erforderlich ist, um die Einhaltung der Anforderungen an Einweisungslehrgänge, deren ordnungsgemäße Durchführung und deren Überwachung sicherzustellen.
 
 (2) Der Einweisungslehrgang besteht mindestens aus einem viertägigen verkehrspädagogischen Grundkurs und einem viertägigen spezialisierten Kurs, in dem die Inhalte der verkehrspädagogischen Teilmaßnahme des Fahreignungsseminars vermittelt werden. Die Kurse sollen an jeweils vier zusammenhängenden Tagen stattfinden. Ihre tägliche Dauer beträgt acht Unterrichtseinheiten zu je 45 Minuten. Die Zahl der Teilnehmer darf zwölf nicht überschreiten.
 
@@ -890,6 +1041,8 @@ Das Fahreignungsseminar, die Vorschriften hierzu und der Vollzug einschließlich
 
 5. von natürlichen und juristischen Personen und sonstigen Personenvereinigungen alle erforderlichen Auskünfte zu verlangen.
 
+Der nach Satz 1 Verpflichtete hat die Maßnahmen nach Satz 1 Nummer 1 bis 4 zu dulden, die in der Überwachung tätigen Personen bei der Erfüllung ihrer Aufgabe zu unterstützen. Der nach Satz 1 Verpflichtete hat den in der Überwachung tätigen Personen auf Verlangen unverzüglich die in Satz 1 Nummer 5 genannten Auskünfte zu erteilen. Der nach Satz 1 Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+
 (5) Die in Absatz 3 Satz 1 genannte Frist kann von der nach Landesrecht zuständigen Behörde auf vier Jahre verlängert werden, wenn in zwei aufeinanderfolgenden Überwachungen keine oder nur geringfügige Mängel festgestellt worden sind.
 
 (6) Erhält die Behörde, welche eine Fahrlehrerlaubnis nach § 1 oder eine Fahrschulerlaubnis nach § 17 erteilt hat, von einer öffentlichen Stelle eines anderen Mitgliedstaats der Europäischen Union, eines anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, in dem der Inhaber der jeweiligen Erlaubnis die Fahrlehrertätigkeit ausübt, Mitteilung über eine Tatsache, auf Grund derer eine Rücknahme oder ein Widerruf der Erlaubnis in Betracht kommt, so prüft sie die Richtigkeit der übermittelten Tatsache, befindet über Art und Ausmaß der nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Rechtsverordnung durchzuführenden Maßnahmen und unterrichtet die öffentliche Stelle, die die Tatsache übermittelt hat, über die Maßnahmen, die sie oder eine andere inländische Behörde auf Grund der übermittelten Tatsache trifft. Die Daten über die von der inländischen Behörde getroffenen Maßnahmen sind mit der Maßgabe zu übermitteln, dass sie nur verwendet werden dürfen, soweit dies erforderlich ist
@@ -900,7 +1053,11 @@ Das Fahreignungsseminar, die Vorschriften hierzu und der Vollzug einschließlich
 
 3. zur Verfolgung von Straftaten, die im Zusammenhang mit der Tätigkeit als Fahrlehrer stehen.
 
+Die Übermittlung unterbleibt, soweit die betroffene Person ein schutzwürdiges Interesse an dem Ausschluss der Übermittlung der Daten hat, insbesondere wenn im Empfängerstaat ein angemessenes Datenschutzniveau nicht gewährleistet ist.
+
 (7) Die nach Landesrecht zuständigen Behörden können von der wiederkehrenden Überwachung nach Absatz 3 absehen, wenn die in Absatz 1 Satz 1 genannten Einrichtungen oder Personen sich einem von der nach Landesrecht zuständigen Behörde genehmigten Qualitätssicherungssystem angeschlossen haben. Die Befugnis der nach Landesrecht zuständigen Behörde zur Überwachung im Sinne des Absatzes 2 bleibt unberührt.
+
+> (+++ § 51 Abs. 1 Satz 2: Zur Anwendung vgl. § 22 Abs. 3 +++) (+++ § 51 Abs. 1 Satz 2: Zur Anwendung vgl. § 23 Abs. 5 +++) (+++ § 51 Abs. 1 Satz 2: Zur Anwendung vgl. § 24 Abs. 6 +++) (+++ § 51 Abs. 1 Satz 2: Zur Anwendung vgl. § 38 Abs. 3 +++)
 
 ### § 52 — Mitteilung über Eignungs- und Zuverlässigkeitsmängel
 
@@ -915,6 +1072,8 @@ Die Polizei, bei Straftaten die Staatsanwaltschaft, hat den nach Landesrecht zus
 1. einer Seminarerlaubnis Aufbauseminar und
 
 2. einer Seminarerlaubnis Verkehrspädagogik
+
+haben ferner alle zwei Jahre an jeweils einer eintägigen Fortbildung für die jeweilige Erlaubnis teilzunehmen, in der Inhalte und Methoden der Durchführung für das jeweilige Seminar vermittelt werden.
 
 (3) Ausbildungsfahrlehrer nach § 16 haben außerdem alle vier Jahre an einer eintägigen Fortbildung teilzunehmen.
 
@@ -934,13 +1093,23 @@ Die Polizei, bei Straftaten die Staatsanwaltschaft, hat den nach Landesrecht zus
 
 2. im Fall des Absatzes 3 die Vierjahresfrist
 
+abgelaufen ist. Satz 1 gilt bei der Neuerteilung der Fahrlehrerlaubnis nach § 15 entsprechend.
+
 (10) Der Träger der Lehrgänge nach Absatz 1 bis 3 bedarf einer Anerkennung durch die nach Landesrecht zuständige Behörde.
 
 ### § 54 — Ausnahmen
 
 (1) Die nach Landesrecht zuständigen Behörden können Ausnahmen genehmigen
 
-1. von folgenden Voraussetzungen für die Erteilung einer Fahrlehrerlaubnis a)Mindestalter nach § 2 Absatz 1 Satz 1 Nummer 1,b)Eignung nach § 2 Absatz 1 Satz 1 Nummer 2,c)Bildungsabschluss nach § 2 Absatz 1 Satz 1 Nummer 5,d)Ausbildung zum Fahrlehrer nach § 2 Absatz 1 Satz 1 Nummer 8, Mindestalter nach § 2 Absatz 1 Satz 1 Nummer 1, Eignung nach § 2 Absatz 1 Satz 1 Nummer 2, Bildungsabschluss nach § 2 Absatz 1 Satz 1 Nummer 5, Ausbildung zum Fahrlehrer nach § 2 Absatz 1 Satz 1 Nummer 8,
+1. von folgenden Voraussetzungen für die Erteilung einer Fahrlehrerlaubnis
+
+a) Mindestalter nach § 2 Absatz 1 Satz 1 Nummer 1,
+
+b) Eignung nach § 2 Absatz 1 Satz 1 Nummer 2,
+
+c) Bildungsabschluss nach § 2 Absatz 1 Satz 1 Nummer 5,
+
+d) Ausbildung zum Fahrlehrer nach § 2 Absatz 1 Satz 1 Nummer 8,
 
 2. von der Dauer der Ausbildung nach § 7 Absatz 3,
 
@@ -967,6 +1136,8 @@ Die Polizei, bei Straftaten die Staatsanwaltschaft, hat den nach Landesrecht zus
 12. von den Voraussetzungen für die Durchführung von Einweisungslehrgängen nach § 47 Absatz 1 Satz 2 Nummer 2 bis 4 sowie
 
 13. von den Vorschriften der auf § 68 Absatz 1 Nummer 13 beruhenden Rechtsverordnung zu Einzelheiten der Voraussetzungen der Fahrschulerlaubnis und des Betriebs einer Fahrschule.
+
+Von den auf Grund des § 68 Absatz 1 Nummer 14 erlassenen Rechtsverordnungen können Ausnahmen von den Anforderungen an die Unterrichtsräume, die Lehrmittel und die Lehrfahrzeuge genehmigt werden. Die Ausnahmen nach Satz 1 oder Satz 2 können nur genehmigt werden, wenn Gründe der Verkehrssicherheit nicht entgegenstehen.
 
 (2) In den Fällen des Absatzes 1 kann eine Ausnahme genehmigt werden von
 
@@ -1094,6 +1265,8 @@ Die Eintragungen erfolgen:
 
 8. unanfechtbare Versagungen oder sofort vollziehbare Widerrufe oder Rücknahmen der amtlichen Anerkennung einer Fahrlehrerausbildungsstätte sowie Verzichte auf die amtliche Anerkennung.
 
+Unberührt bleiben die Eintragungen nach § 28 Absatz 3 des Straßenverkehrsgesetzes.
+
 (3) In den örtlichen Fahrlehrerregistern dürfen, soweit die örtliche Zuständigkeit nach § 50 gegeben ist, gespeichert werden
 
 1. Name, Familiennamen, Geburtsnamen, sonstige frühere Namen, Vornamen, Ordens- oder Künstlername, Doktorgrad, Geschlecht, Tag und Ort der Geburt,
@@ -1126,6 +1299,8 @@ Die Eintragungen erfolgen:
 
 12. die nach § 62 übermittelten Daten.
 
+Eine Fahrlehrerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 3 Absatz 1 Satz 2 wird in den Fällen des Satzes 1 Nummer 1 mit einem Zusatz nach § 3 Absatz 1 Satz 2, eine Fahrschulerlaubnis zur vorübergehenden und gelegentlichen Fahrschülerausbildung nach § 21 Satz 2 in Verbindung mit § 3 Absatz 1 Satz 2 in den Fällen des Satzes 1 Nummer 3 mit einem Zusatz nach § 21 Satz 2 in Verbindung mit § 3 Absatz 1 Satz 2 in den örtlichen Fahrlehrerregistern gespeichert.
+
 ### § 60 — Übermittlung der Daten zur Registrierung
 
 (1) Die nach Landesrecht zuständigen Behörden teilen dem Kraftfahrt-Bundesamt unverzüglich die nach § 59 Absatz 1 und 2 zu speichernden und die zu einer Änderung oder Löschung einer Eintragung führenden Daten für das Zentrale Fahrerlaubnisregister und für das Fahreignungsregister mit. Die Datenübermittlung nach Satz 1 kann auch im Wege der Datenfernübertragung durch Direkteinstellung unter entsprechender Anwendung des § 30a Absatz 2 in Verbindung mit einer Rechtsverordnung auf Grund des § 30c Absatz 1 Nummer 5 und des § 30a Absatz 3 und 4 des Straßenverkehrsgesetzes erfolgen.
@@ -1141,6 +1316,8 @@ Die in den Registern nach § 59 gespeicherten Daten dürfen den Stellen, die
 2. für die Verfolgung von Ordnungswidrigkeiten nach diesem Gesetz sowie die Vollstreckung von Bußgeldbescheiden und ihren Nebenfolgen oder
 
 3. für Verwaltungsmaßnahmen auf Grund dieses Gesetzes oder nach den auf Grund dieses Gesetzes erlassenen Rechtsvorschriften
+
+zuständig sind, übermittelt werden, soweit dies für ihre Aufgabenerfüllung zu den in § 58 genannten Zwecken jeweils erforderlich ist.
 
 ### § 62 — Abgleich der Daten mit dem Fahreignungsregister
 
@@ -1158,6 +1335,8 @@ Die in den Registern nach § 59 gespeicherten Daten dürfen den Stellen, die
 
 3. zur Verfolgung von Straftaten, die im Zusammenhang mit der Tätigkeit als Fahrlehrer stehen.
 
+Die Übermittlung unterbleibt, soweit die betroffene Person ein schutzwürdiges Interesse an dem Ausschluss der Übermittlung der Daten hat, insbesondere wenn im Empfängerstaat ein angemessenes Datenschutzniveau nicht gewährleistet ist.
+
 (2) Im Übrigen gilt für die Übermittlung der nach § 59 gespeicherten Daten im Rahmen der Zwecke nach § 58 an ausländische öffentliche Stellen, die für Verwaltungsmaßnahmen auf dem Gebiet des Fahrlehrerrechts zuständig sind, § 55 des Straßenverkehrsgesetzes entsprechend.
 
 (3) Im Falle einer gerichtlichen Feststellung, dass ein Bewerber in einem Verfahren nach § 5 gefälschte Nachweise über Berufsqualifikationen verwendet hat, unterrichtet die zuständige Stelle spätestens drei Tage nach Rechtskraft dieser Feststellung die zuständigen Stellen der übrigen Mitgliedstaaten der Europäischen Union oder weiteren Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum über das Binnenmarkt-Informationssystem über die Identität der betreffenden Person (Warnung). Für Streitigkeiten nach diesem Absatz ist der Verwaltungsrechtsweg gegeben. Im Falle der Einlegung von Rechtsmitteln gegen eine Feststellung nach Satz 1 ist die Warnung durch den Hinweis zu ergänzen, dass der Bewerber Rechtsmittel gegen die Entscheidung eingelegt hat.
@@ -1169,6 +1348,8 @@ Es gelten für die Weiterverarbeitung der nach § 59 gespeicherten Daten
 1. zu Zwecken der wissenschaftlichen Forschung § 38 sowie
 
 2. zu statistischen Zwecken § 38a
+
+des Straßenverkehrsgesetzes entsprechend.
 
 ### § 65 — Datenvergleich zur Beseitigung von Fehlern
 
@@ -1193,6 +1374,8 @@ Die auf Grund des § 59 gespeicherten Daten sind
 3. fünf Jahre nach Erlöschen oder Beendigung der Erlaubnisse, Anerkennungen, Rechtsverhältnisse und der Aktivitäten nach § 59 Absatz 2 Nummer 4 und Absatz 3 Nummer 1 bis 11 oder nach Abgabe der Erklärungen nach § 59 Absatz 2 Nummer 5 und 6,
 
 4. sonst nach der amtlichen Mitteilung über den Tod des Eingetragenen
+
+zu löschen. Für die Löschung der nach § 62 übermittelten Daten gilt § 29 des Straßenverkehrsgesetzes entsprechend.
 
 ## Abschnitt 8: Ermächtigungsgrundlagen, Übergangs- und Schlussvorschriften
 
@@ -1239,6 +1422,8 @@ Die auf Grund des § 59 gespeicherten Daten sind
 18. den näheren Inhalt einschließlich der Personendaten der nach § 59 zu speichernden Eintragungen,
 
 19. die Art und den Umfang der zu übermittelnden Daten, die Maßnahmen zur Sicherung gegen Missbrauch, die weiteren Aufzeichnungen und die Einzelheiten des Übermittlungsverfahrens
+
+zu regeln.
 
 (2) Rechtsverordnungen nach Absatz 1 Nummer 4 oder Nummer 14 bedürfen des Einvernehmens des Bundesministeriums für Bildung und Forschung.
 

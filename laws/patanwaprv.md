@@ -3,6 +3,7 @@
 **Abkürzung:** PatAnwAPrV
 **Ausfertigungsdatum:** 2017-09-22
 **Stand:** Zuletzt geändert durch Art. 7 V v. 17.12.2021 I 5219
+**Hinweis:** Ersetzt V 424-5-2 v. 3.1.1967 I 118 (PatAnwAPO)
 
 ---
 
@@ -302,6 +303,8 @@ Ist die Zulassung zur Ausbildung nach § 4 Absatz 2 Nummer 1 oder 2 widerrufen w
 
 (6) Am Ende der Ausbildung in der Arbeitsgemeinschaft haben die die Arbeitsgemeinschaften Leitenden den Bewerberinnen und Bewerbern die regelmäßige Teilnahme an der Arbeitsgemeinschaft zu bescheinigen. Eine regelmäßige Teilnahme liegt in der Regel dann nicht mehr vor, wenn mehr als 15 Prozent der im Rahmen der Arbeitsgemeinschaft vorgesehenen Veranstaltungen unentschuldigt versäumt wurden. Sofern Bewerberinnen oder Bewerber in Bezug auf die erbrachten Leistungen oder die gezeigte Führung besonders hervorgetreten sind, ist dies in die Bescheinigung aufzunehmen.
 
+> (+++ § 21 Abs. 6 Satz 2: Zur Anwendung vgl. § 28 Abs. 1 +++) (+++ § 21 Abs. 6 Satz 2: Zur Anwendung vgl. § 28 Abs. 3 +++)
+
 ## Unterabschnitt 3: Zweiter und dritter Ausbildungsabschnitt
 
 ### § 22 — Zulassungsantrag
@@ -462,6 +465,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 (7) Die Absätze 3 bis 6 Satz 1 gelten für die Bestellung der Vorsitzenden sinngemäß.
 
+> (+++ § 33: Zur Anwendung vgl. § 75 Abs. 1 +++) (+++ § 33 Abs. 3: Zur Anwendung vgl. § 77 F 2021-12-17 +++)
+
 ### § 34 — Aufgaben, Rechte und Pflichten der Mitglieder der Prüfungskommission
 
 (1) Den Mitgliedern der Prüfungskommission obliegt es,
@@ -494,7 +499,11 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 7. für den Vorsitz in einem Prüfungsausschuss zusätzlich 20 Euro je Prüfling.
 
+Bei vierstündigen Klausuren erhöhen sich die Sätze nach Satz 2 Nummer 1 um 30 Euro, nach Satz 2 Nummer 3 um 20 Euro und nach Satz 2 Nummer 4 um 10 Euro. Die Mitglieder erhalten für die notwendigen Reisen zum Prüfungsort Ersatz der Reisekosten nach den für Bundesbeamtinnen und Bundesbeamte geltenden Bestimmungen des Bundesreisekostengesetzes.
+
 (5) Die Festsetzung und Auszahlung der Entschädigung und des Auslagenersatzes erfolgt durch das Deutsche Patent- und Markenamt.
+
+> (+++ § 34: Zur Anwendung vgl. § 75 Abs. 1 +++) (+++ § 34 Abs. 4 Satz 2 u. 3: Zur Anwendung vgl. § 77 Abs. 4 F 2017-09-22 +++)
 
 ### § 35 — Prüfungstermine und Prüfungstage
 
@@ -547,6 +556,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 (2) In der schriftlichen Prüfung sind vier Klausuren zu schreiben. Die Klausuren sind an verschiedenen Tagen zu schreiben. Die Bearbeitungsdauer beträgt bei den beiden Klausuren nach § 40 Absatz 1 Satz 2 Nummer 1 und 2 jeweils vier Stunden und im Übrigen jeweils drei Stunden.
 
 (3) Die mündliche Prüfung findet als Gruppenprüfung statt, wobei für jeden Prüfling eine Prüfungsdauer von etwa 45 Minuten vorzusehen ist.
+
+> (+++ § 39: Zur Anwendung vgl. § 54 Abs. 5, § 77 Abs. 4 F 2017-09-22 +++) (+++ § 39 Abs. 2 Satz 2: Zur Anwendung vgl. § 75 Abs. 1 +++)
 
 ### § 40 — Gegenstände der Prüfung
 
@@ -606,6 +617,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 4. die Mitglieder der Prüfungskommission.
 
+Das Anwesenheitsrecht erstreckt sich nicht auf die Beratungen.
+
 (3) Das Deutsche Patent- und Markenamt kann auf Antrag zum Zuhören bei der mündlichen Prüfung Personen zulassen, die
 
 1. sich im dritten Ausbildungsabschnitt befinden,
@@ -616,7 +629,11 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 4. einen Antrag nach § 1 Absatz 1 des Gesetzes über die Tätigkeit europäischer Patentanwälte in Deutschland gestellt haben.
 
+Das Anwesenheitsrecht erstreckt sich nicht auf die Beratungen. An der Bekanntgabe der Prüfungsergebnisse darf teilgenommen werden, wenn der Prüfling nicht widerspricht.
+
 (4) Ein Zuhören bei mündlichen Prüfungen, die im eigenen Prüfungstermin stattfinden, ist nicht möglich.
+
+> (+++ § 42: Zur Anwendung vgl. § 54 Abs. 5 +++) (+++ § 42 Abs. 1, 2, 3 Satz 1 Nr. 4, Satz 2 u. 3, Abs. 4: Zur Anwendung vgl. § 75 Abs. 1 +++)
 
 ### § 43 — Säumnis und Verhinderung
 
@@ -635,6 +652,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 (7) Ist ein Prüfling an der Teilnahme an der mündlichen Prüfung ganz oder teilweise verhindert, ist die mündliche Prüfung in vollem Umfang an einem von der oder dem Vorsitzenden der Prüfungskommission zu bestimmenden Prüfungstag nachzuholen.
 
 (8) Hat ein Prüfling eine Klausur oder die mündliche Prüfung in einem Zustand der Prüfungsunfähigkeit abgelegt und seine Prüfungsunfähigkeit unmittelbar im Anschluss an die Abgabe der Klausur oder die Ablegung der mündlichen Prüfung gegenüber der Aufsichtsperson beziehungsweise der oder dem Vorsitzenden des Prüfungsausschusses geltend gemacht, gelten Absatz 3 Satz 2 und 3 und die Absätze 4 bis 7 entsprechend.
+
+> (+++ § 43: Zur Anwendung vgl. § 54 Abs. 5, § 75 Abs. 1, § 77 Abs. 4 F 2017-09-22 +++) (+++ § 43 Abs. 1: Zur Anwendung vgl. § 44 Abs. 3 +++) (+++ § 43 Abs. 5 bis 7: Zur Anwendung vgl. § 44 Abs. 3 +++)
 
 ### § 44 — Ausschluss von der Prüfung
 
@@ -676,7 +695,20 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 (5) Die Absätze 1 bis 3 gelten für die mündliche Prüfung entsprechend. Die Entscheidungen trifft der Prüfungsausschuss.
 
+> (+++ § 45: Zur Anwendung vgl. § 54 Abs. 5, § 75 Abs. 1 +++) (+++ § 45 Abs. 1 Satz 1 u. Abs. 3: Zur Anwendung vgl. § 77 Abs. 5 F 2017-09-22 +++)
+
 ### § 46 — Bewertung der Prüfungsleistungen
+
+Jede Klausur sowie die mündliche Prüfung ist mit einer der folgenden Noten und Punktzahlen zu bewerten:
+
+| sehr gut | eine besonders hervorragende Leistung | = 16 bis 18 Punkte |
+| --- | --- | --- |
+| gut | eine erheblich über den durchschnittlichen Anforderungen liegende Leistung | = 13 bis 15 Punkte |
+| voll- befriedigend | eine über den durchschnittlichen Anforderungen liegende Leistung | = 10 bis 12 Punkte |
+| befriedigend | eine Leistung, die in jeder Hinsicht durchschnittlichen Anforderungen entspricht | = 7 bis 9 Punkte |
+| ausreichend | eine Leistung, die trotz ihrer Mängel durchschnittlichen Anforderungen noch entspricht | = 4 bis 6 Punkte |
+| mangelhaft | eine an erheblichen Mängeln leidende, im Ganzen nicht mehr brauchbare Leistung | = 1 bis 3 Punkte |
+| ungenügend | eine völlig unbrauchbare Leistung | = 0 Punkte. |
 
 > (+++ § 46: Zur Anwendung vgl. § 54 Abs. 5, § 77 Abs. 4 F 2017-09-22 +++)
 
@@ -694,11 +726,15 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 4. einem Patentassessor oder einem weiteren Patentanwalt.
 
+Für den Fall, dass ein Mitglied des Prüfungsausschusses durch Krankheit oder einen anderen wichtigen Grund an der Mitwirkung an einer Prüfung oder Entscheidung verhindert ist, hat das Deutsche Patent- und Markenamt eine ausreichende Anzahl an Ersatzmitgliedern zu bestimmen.
+
 (3) Das Deutsche Patent- und Markenamt hat die Prüflinge den Prüfungsausschüssen zuzuteilen.
 
 (4) Hält sich ein für die Mitwirkung in einem Prüfungsausschuss vorgesehenes Mitglied der Prüfungskommission für befangen oder liegen Anhaltspunkte vor, die die Besorgnis der Befangenheit begründen könnten, hat das Mitglied dies dem Deutschen Patent- und Markenamt unverzüglich mitzuteilen. Hat sich das Mitglied für befangen erklärt oder hält das Deutsche Patent- und Markenamt eine Besorgnis der Befangenheit für begründet, hat es den Prüfling einem anderen Prüfungsausschuss zuzuweisen.
 
 (5) Der Prüfungsausschuss trifft seine Entscheidungen mit Stimmenmehrheit. § 50 Absatz 4 bleibt unberührt. Im Fall des § 51 Absatz 2 ist erforderlichenfalls § 196 Absatz 2 des Gerichtsverfassungsgesetzes entsprechend anzuwenden. Eine Stimmenthaltung ist nicht zulässig.
+
+> (+++ § 47: Zur Anwendung vgl. § 54 Abs. 5, § 77 Abs. 4 F 2017-09-22 +++) (+++ § 47 Abs. 1 Satz 2 u. 3, Abs. 2 Satz 2, Abs. 3 u. 4: Zur Anwendung vgl. § 69 Abs. 2 +++)
 
 ### § 48 — Schriftliche Prüfung
 
@@ -714,7 +750,17 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 2. kann die von den Prüflingen mitgebrachten Hilfsmittel überprüfen,
 
-3. hat eine Niederschrift anzufertigen, in der sie Folgendes zu vermerken hat: a)die Namen der erschienenen Prüflinge,b)den Beginn und das Ende der Bearbeitungszeit,c)die Zeiten des Verlassens des Prüfungssaals durch die Prüflinge während der Bearbeitungszeit,d)gerügte Mängel und verlängerte Bearbeitungszeiten nach § 53 Absatz 1 sowiee)besondere Vorkommnisse. die Namen der erschienenen Prüflinge, den Beginn und das Ende der Bearbeitungszeit, die Zeiten des Verlassens des Prüfungssaals durch die Prüflinge während der Bearbeitungszeit, gerügte Mängel und verlängerte Bearbeitungszeiten nach § 53 Absatz 1 sowie besondere Vorkommnisse.
+3. hat eine Niederschrift anzufertigen, in der sie Folgendes zu vermerken hat:
+
+a) die Namen der erschienenen Prüflinge,
+
+b) den Beginn und das Ende der Bearbeitungszeit,
+
+c) die Zeiten des Verlassens des Prüfungssaals durch die Prüflinge während der Bearbeitungszeit,
+
+d) gerügte Mängel und verlängerte Bearbeitungszeiten nach § 53 Absatz 1 sowie
+
+e) besondere Vorkommnisse.
 
 > (+++ § 48: Zur Anwendung vgl. § 54 Abs. 5, § 75 Abs. 1 +++)
 
@@ -734,6 +780,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 (5) Die End- und Einzelbewertungen der Klausuren sind dem Prüfling spätestens mit der Ladung zur mündlichen Prüfung oder im Bescheid über das Nichtbestehen der Prüfung schriftlich bekanntzugeben.
 
+> (+++ § 49: Zur Anwendung vgl. § 54 Abs. 5, § 77 Abs. 4 F 2017-09-22 +++) (+++ § 49 Abs. 5: Zur Anwendung vgl. § 71 +++)
+
 ### § 50 — Mündliche Prüfung
 
 (1) Die oder der Vorsitzende der Prüfungskommission hat die Prüflinge zur mündlichen Prüfung zu laden. Dabei dürfen höchstens sechs Prüflinge gemeinsam geprüft werden.
@@ -746,11 +794,24 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 (5) Ein Prüfling hat die mündliche Prüfung bestanden, wenn er als Endbewertung zumindest 3,50 Punkte erzielt hat. Anderenfalls hat er die Prüfung insgesamt nicht bestanden.
 
+> (+++ § 50: Zur Anwendung vgl. § 54 Abs. 5, § 77 Abs. 4 F 2017-09-22 +++) (+++ § 50 Abs. 1 bis 3: Zur Anwendung vgl. § 75 Abs. 1 +++)
+
 ### § 51 — Gesamtpunktzahl und Prüfungsgesamtnote
 
 (1) Der Prüfungsausschuss hat die vom Prüfling in der Prüfung erzielte Gesamtpunktzahl zu berechnen, wobei jede in den beiden vierstündigen Klausuren als Endbewertung erzielte Punktzahl mit 18 Prozent, jede in den beiden dreistündigen Klausuren als Endbewertung erzielte Punktzahl mit 14 Prozent und die in der mündlichen Prüfung als Endbewertung erzielte Punktzahl mit 36 Prozent in die Gesamtnote einfließt. Die Gesamtpunktzahl wird bis auf zwei Dezimalstellen ohne Auf- oder Abrundung berechnet.
 
 (2) Der Prüfungsausschuss kann die nach Absatz 1 berechnete Gesamtpunktzahl um bis zu einem Punkt anheben, wenn ein Prüfling in einer Klausur oder in der mündlichen Prüfung in außergewöhnlichem Maß Verständnis, Kenntnisse oder Fähigkeiten gezeigt hat, die in dem berechneten Ergebnis nicht angemessen zum Ausdruck kommen, und die Abweichung auf das Bestehen der Prüfung keinen Einfluss hat.
+
+(3) Den Gesamtpunktzahlen entsprechen folgende Prüfungsgesamtnoten:
+
+| 14,00 | bis | 18,00 | sehr gut |
+| --- | --- | --- | --- |
+| 11,50 | bis | 13,99 | gut |
+| 9,00 | bis | 11,49 | vollbefriedigend |
+| 6,50 | bis | 8,99 | befriedigend |
+| 4,00 | bis | 6,49 | ausreichend |
+| 1,50 | bis | 3,99 | mangelhaft |
+| 0 | bis | 1,49 | ungenügend. |
 
 (4) Ein Prüfling, dessen Gesamtpunktzahl unter 4,00 liegt, hat die Prüfung nicht bestanden.
 
@@ -834,6 +895,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 
 (5) Die oder der Vorsitzende der Prüfungskommission soll nach Anhörung des Prüflings eine Frist bestimmen, innerhalb der die zweite Wiederholungsprüfung abzulegen ist. Die Frist soll nicht mehr als 13 Monate betragen. Eine Fristbestimmung ist in den Bescheid nach § 52 Absatz 4 Satz 1 aufzunehmen.
 
+> (+++ § 55: Zur Anwendung vgl. § 77 Abs. 6 F 2017-09-22 +++) (+++ § 55 Abs. 2 Satz 2, Abs. 3 u. 5: Zur Anwendung vgl. § 74 Abs. 1 +++)
+
 ### § 56 — Aufbewahrungsfrist und Akteneinsicht
 
 (1) Die Klausuren, die darauf bezogenen Gutachten und die Prüfungsniederschriften (Prüfungsakte) sind fünf Jahre aufzubewahren. Die Frist beginnt mit Ablauf des Jahres, in dem das Prüfungsergebnis bekanntgegeben worden ist. Im Fall einer Wiederholungsprüfung ist der Tag der Bekanntgabe des Ergebnisses der letzten Prüfung maßgebend.
@@ -869,6 +932,8 @@ Im zweiten und dritten Ausbildungsabschnitt besteht für Bewerberinnen und Bewer
 2. die Anwesenheitspflicht nach § 24 verletzt wird oder
 
 3. eine nach § 31 Absatz 6 unzulässige Nebentätigkeit ausgeübt wird.
+
+Satz 1 gilt nicht, soweit die Zeiten im Fall eines Sonderurlaubs in jedem Ausbildungsabschnitt fünf Tage und in den Fällen der Nummern 2 und 3 insgesamt drei Tage nicht überschreiten.
 
 (3) Bei Bewerberinnen oder Bewerbern, die wegen Krankheit sechs Wochen ununterbrochen nicht an der Ausbildung teilnehmen konnten, ruht der Anspruch auf Zahlung des Darlehens vom Beginn der siebten Woche bis zu dem Tag, an dem die Ausbildung wieder aufgenommen wird.
 
@@ -976,7 +1041,12 @@ Sofern gesetzlich nichts anderes bestimmt ist, kann der Anspruch auf das Unterha
 
 (6) Mit dem Tod einer Bewerberin oder eines Bewerbers erlischt die Darlehensschuld einschließlich der Zinsen, soweit die Rückzahlung noch nicht fällig war.
 
+> (+++ Teil 3 (§§ 57 bis 66): Zur Anwendung vgl. § 78 +++) (+++ § 66 Abs. 1 Satz 1 u. 2: Zur Anwendung vgl. § 65 Abs. 4 +++)
+
 ## Teil 4: Eignungsprüfung nach dem Gesetz über die Tätigkeit europäischer Patentanwälte in Deutschland
+
+
+Teil 4 dient der Umsetzung der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch die Richtlinie 2013/55/EU (ABl. L 354 vom 28.12.2013, S. 132; L 268 vom 15.10.2015, S. 35; L 95 vom 9.4.2016, S. 20) geändert worden ist.
 
 ### § 67 — Prüfungstermine und Prüfungstage
 
@@ -1052,6 +1122,8 @@ Jede Klausur wird von allen Mitgliedern des Prüfungsausschusses einzeln und una
 
 (2) Hat ein Prüfling in jeder Klausur nach der Bewertung aller Prüfer die nach § 3 des Gesetzes über die Tätigkeit europäischer Patentanwälte in Deutschland erforderlichen Kenntnisse nachgewiesen, so kann der Prüfungsausschuss die Wiederholung auf den mündlichen Teil der Eignungsprüfung beschränken. Diese Beschränkung gilt nur, wenn die Wiederholung des mündlichen Teils innerhalb von 13 Monaten nach der Bekanntgabe des Nichtbestehens der Eignungsprüfung erfolgt.
 
+> (+++ § 73: Zur Anwendung vgl. § 79 Abs. 2 F 2017-09-22 +++) (+++ § 73 Abs. 2: Zur Anwendung vgl. § 74 Abs. 2 +++)
+
 ### § 74 — Zweite Wiederholung
 
 (1) Wer die erste Wiederholung einer Eignungsprüfung nicht bestanden hat, kann sie unter den Voraussetzungen des § 55 Absatz 1 und 2 Satz 1 ein zweites Mal wiederholen. § 55 Absatz 2 Satz 2, Absatz 3 und 5 gilt entsprechend.
@@ -1065,6 +1137,8 @@ Jede Klausur wird von allen Mitgliedern des Prüfungsausschusses einzeln und una
 (1) Im Übrigen gelten für Eignungsprüfungen die §§ 33, 34, 37, 38, 39 Absatz 2 Satz 2, die §§ 41, 42 Absatz 1, 2, 3 Satz 1 Nummer 4, Satz 2 und 3, Absatz 4, die §§ 43 bis 45, 48, 50 Absatz 1 bis 3 und § 53 mit der Maßgabe, dass in den Fällen des § 43 Absatz 1 und des § 45 Absatz 1 und 3 die Klausuren den Anforderungen nicht genügen.
 
 (2) Für Wiederholungen von Eignungsprüfungen gelten Absatz 1 und die §§ 69 bis 72 entsprechend mit der Maßgabe, dass sich im Fall des § 73 Absatz 2 die Prüfungsgebühr auf die Hälfte ermäßigt.
+
+> (+++ § 75 Abs. 1: Zur Anwendung vgl. § 79 Abs. 1 F 2017-09-22 +++) (+++ § 75 Abs. 2: Zur Anwendung vgl. § 79 Abs. 2 F 2017-09-22 +++)
 
 ## Teil 5: Übergangsbestimmungen
 

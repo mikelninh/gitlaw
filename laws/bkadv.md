@@ -56,7 +56,19 @@
 
 1. Lichtbilder,
 
-2. Personenbeschreibungen wie a)Gestalt,b)Größe unter Angabe der Art ihrer Feststellung,c)Gewicht,d)scheinbares Alter,e)äußere Erscheinung,f)Schuhgröße, Gestalt, Größe unter Angabe der Art ihrer Feststellung, Gewicht, scheinbares Alter, äußere Erscheinung, Schuhgröße,
+2. Personenbeschreibungen wie
+
+a) Gestalt,
+
+b) Größe unter Angabe der Art ihrer Feststellung,
+
+c) Gewicht,
+
+d) scheinbares Alter,
+
+e) äußere Erscheinung,
+
+f) Schuhgröße,
 
 3. besondere körperliche Merkmale,
 
@@ -94,7 +106,19 @@
 
 10. Angaben zu Sachen, die Gegenstand oder Mittel der Straftat waren, wie Waffen, Betäubungsmittel, Falschgeld, Publikationen,
 
-11. Angaben zu Art und konkreten Umständen der Tatbegehung wie a)neben den in § 8 Absatz 1 Nummer 4 des Bundeskriminalamtgesetzes genannten Daten die Bezeichnung eventueller Ordnungswidrigkeiten einschließlich der Angabe, ob diese versucht oder vollendet wurden,b)Sachverhalt, neben den in § 8 Absatz 1 Nummer 3 des Bundeskriminalamtgesetzes genannten Daten insbesondere Angaben zu Tatörtlichkeit, Tatmittel, erlangtem oder erstrebtem Gut und Beteiligten,c)Modus Operandi und Tatbegehungsweise,d)Spuren des Beschuldigten,e)Angaben zum Opfertyp,f)Ausgang des Verfahrens einschließlich etwaiger Nebenfolgen, Maßregeln der Besserung und Sicherung oder Entscheidungen über die Einziehung, neben den in § 8 Absatz 1 Nummer 4 des Bundeskriminalamtgesetzes genannten Daten die Bezeichnung eventueller Ordnungswidrigkeiten einschließlich der Angabe, ob diese versucht oder vollendet wurden, Sachverhalt, neben den in § 8 Absatz 1 Nummer 3 des Bundeskriminalamtgesetzes genannten Daten insbesondere Angaben zu Tatörtlichkeit, Tatmittel, erlangtem oder erstrebtem Gut und Beteiligten, Modus Operandi und Tatbegehungsweise, Spuren des Beschuldigten, Angaben zum Opfertyp, Ausgang des Verfahrens einschließlich etwaiger Nebenfolgen, Maßregeln der Besserung und Sicherung oder Entscheidungen über die Einziehung,
+11. Angaben zu Art und konkreten Umständen der Tatbegehung wie
+
+a) neben den in § 8 Absatz 1 Nummer 4 des Bundeskriminalamtgesetzes genannten Daten die Bezeichnung eventueller Ordnungswidrigkeiten einschließlich der Angabe, ob diese versucht oder vollendet wurden,
+
+b) Sachverhalt, neben den in § 8 Absatz 1 Nummer 3 des Bundeskriminalamtgesetzes genannten Daten insbesondere Angaben zu Tatörtlichkeit, Tatmittel, erlangtem oder erstrebtem Gut und Beteiligten,
+
+c) Modus Operandi und Tatbegehungsweise,
+
+d) Spuren des Beschuldigten,
+
+e) Angaben zum Opfertyp,
+
+f) Ausgang des Verfahrens einschließlich etwaiger Nebenfolgen, Maßregeln der Besserung und Sicherung oder Entscheidungen über die Einziehung,
 
 12. Zugehörigkeit oder sonstige Beziehung zu einer kriminellen Organisation/Tätergruppe mit Angabe des Namens und Sitzes der Gruppe und Rolle innerhalb der Organisation/Gruppe,
 
@@ -108,9 +132,31 @@
 
 17. Angaben zur Religionszugehörigkeit, soweit diese im Einzelfall zur Aufklärung oder Bekämpfung des Terrorismus erforderlich sind,
 
-18. Angaben zu einer gegenwärtigen oder früheren Tätigkeit in a)einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes,b)einer Verkehrs- oder Versorgungsanlage,c)einer Verkehrs- oder Versorgungseinrichtung,d)einem öffentlichen Verkehrsmittel odere)einem Amtsgebäude, einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes, einer Verkehrs- oder Versorgungsanlage, einer Verkehrs- oder Versorgungseinrichtung, einem öffentlichen Verkehrsmittel oder einem Amtsgebäude,
+18. Angaben zu einer gegenwärtigen oder früheren Tätigkeit in
 
-19. Vorgangsdaten wie a)Erfassungsdatum und Wiedervorlagedatum,b)Bearbeitungsstand und Erledigungsvermerke,c)beteiligte Sachbearbeiter und Dienststellen,d)Querverweise auf andere Vorgänge,e)nach einer Eignungsprüfung durch den Sachbearbeiter gesetzte sogenannte Merker, die die automatisierte Übernahme eines Datensatzes oder von Teilen daraus in andere Dateien ermöglichen, undf)Zusatzinformationen für die automatisierte Übernahme in andere Dateien wie die Rechtsgrundlage, nach der die Anlieferung in die Zieldatei erfolgt, Erfassungsdatum und Wiedervorlagedatum, Bearbeitungsstand und Erledigungsvermerke, beteiligte Sachbearbeiter und Dienststellen, Querverweise auf andere Vorgänge, nach einer Eignungsprüfung durch den Sachbearbeiter gesetzte sogenannte Merker, die die automatisierte Übernahme eines Datensatzes oder von Teilen daraus in andere Dateien ermöglichen, und Zusatzinformationen für die automatisierte Übernahme in andere Dateien wie die Rechtsgrundlage, nach der die Anlieferung in die Zieldatei erfolgt,
+a) einer lebenswichtigen Einrichtung im Sinne des § 1 Absatz 5 des Sicherheitsüberprüfungsgesetzes,
+
+b) einer Verkehrs- oder Versorgungsanlage,
+
+c) einer Verkehrs- oder Versorgungseinrichtung,
+
+d) einem öffentlichen Verkehrsmittel oder
+
+e) einem Amtsgebäude,
+
+19. Vorgangsdaten wie
+
+a) Erfassungsdatum und Wiedervorlagedatum,
+
+b) Bearbeitungsstand und Erledigungsvermerke,
+
+c) beteiligte Sachbearbeiter und Dienststellen,
+
+d) Querverweise auf andere Vorgänge,
+
+e) nach einer Eignungsprüfung durch den Sachbearbeiter gesetzte sogenannte Merker, die die automatisierte Übernahme eines Datensatzes oder von Teilen daraus in andere Dateien ermöglichen, und
+
+f) Zusatzinformationen für die automatisierte Übernahme in andere Dateien wie die Rechtsgrundlage, nach der die Anlieferung in die Zieldatei erfolgt,
 
 20. Hinweis auf einen Bestand in der DNA-AnalyseDatei,
 
@@ -162,6 +208,8 @@ Personenbezogene Daten sonstiger Personen im Sinne des § 8 Absatz 5 des Bundesk
 
 9. Verwaltungsdaten wie Deliktskennung, Partionskennung, D-Nummer, EURODAC-Nummer, Finger- oder Handflächenbezeichnung, Lichtbild-Nummer, Vorgangsnummer, Kriminalaktennummer, zuständiges Landeskriminalamt, Telebilddaten.
 
+Zu den Daten gemäß Satz 1 dürfen die in § 1 Absatz 1 Nummer 1 bis 6, 12 bis 20 sowie § 2 Absatz 1 Nummer 15, 16 und 19 bis 21 genannten Daten gespeichert werden.
+
 (2) In den Fällen des § 8 Absatz 6 Satz 1 erste Alternative des Bundeskriminalamtgesetzes dürfen sich die Daten gemäß Absatz 1 beziehen auf
 
 1. Strafgefangene und in der Sicherungsverwahrung nach den §§ 66, 66a und 66b des Strafgesetzbuches Untergebrachte,
@@ -194,7 +242,29 @@ Personenbezogene Daten sonstiger Personen im Sinne des § 8 Absatz 5 des Bundesk
 
 2. wenn das DNA-Identifizierungsmuster von Spuren stammt, auch die zugehörige Spurennummer laut Asservatenverzeichnis, die Spurenbezeichnung und das Geschlecht des Spurenverursachers,
 
-3. Zusatzinformationen, soweit der Befund Anlass gibt, wie Angaben zur a)kriminaltechnischen Bewertung einzelner Allelwerte,b)Erfassung von Allelwerten außerhalb der vorgegebenen Wertebereiche oderc)Erläuterung von Ergebnisüberprüfungen. kriminaltechnischen Bewertung einzelner Allelwerte, Erfassung von Allelwerten außerhalb der vorgegebenen Wertebereiche oder Erläuterung von Ergebnisüberprüfungen.
+3. Zusatzinformationen, soweit der Befund Anlass gibt, wie Angaben zur
+
+a) kriminaltechnischen Bewertung einzelner Allelwerte,
+
+b) Erfassung von Allelwerten außerhalb der vorgegebenen Wertebereiche oder
+
+c) Erläuterung von Ergebnisüberprüfungen.
+
+Zu den Daten gemäß Satz 1 dürfen gespeichert werden
+
+1. die in § 1 Absatz 1 Nummer 1 bis 3, 12 bis 14 und 18 genannten Daten,
+
+2. Daten nach § 8 Absatz 1 Nummer 2 und 4 des Bundeskriminalamtgesetzes sowie
+
+3. Vorgangs- und Verwaltungsdaten wie
+
+a) die Angabe der für die Durchführung der DNA-Analyse zuständigen Dienststelle,
+
+b) die einzigartige Kennziffer, die automatisiert für jeden neu erfassten DNA-Datensatz vergeben wird,
+
+c) Verweise auf im Vorgangsbearbeitungssystem des Bundeskriminalamts erfasste Vorgangsnummern und
+
+d) das Katalogfeld mit dem Eintrag, für welche internationalen Datenabgleiche nach völkerrechtlicher Vereinbarung oder aufgrund eines Rechtsakts der Europäischen Union die DNA-Daten zur Verfügung stehen.
 
 (6) In den Fällen des § 8 Absatz 6 Satz 1 erste Alternative des Bundeskriminalamtgesetzes dürfen sich die Daten gemäß Absatz 5, soweit sie einer bestimmten Person zugeordnet werden können, beziehen auf
 
@@ -230,11 +300,45 @@ Personenbezogene Daten sonstiger Personen im Sinne des § 8 Absatz 5 des Bundesk
 
 (2) Die Daten gemäß Absatz 1 dürfen sich beziehen auf
 
-1. Personen, nach denen zum Zwecke der Strafverfolgung, der Strafvollstreckung, jeweils einschließlich der internationalen Rechtshilfe hierfür nach § 15 des Bundeskriminalamtgesetzes, und des Strafvollzugs gefahndet wird insbesondere zur a)Festnahme,b)Aufenthaltsermittlung,c)Feststellung der Identität,d)Durchführung von erkennungsdienstlichen Maßnahmen,e)Durchführung von DNA-Probeentnahmen,f)Sicherstellung von Führerscheinen undg)Durchsetzung eines Fahrverbots, Festnahme, Aufenthaltsermittlung, Feststellung der Identität, Durchführung von erkennungsdienstlichen Maßnahmen, Durchführung von DNA-Probeentnahmen, Sicherstellung von Führerscheinen und Durchsetzung eines Fahrverbots,
+1. Personen, nach denen zum Zwecke der Strafverfolgung, der Strafvollstreckung, jeweils einschließlich der internationalen Rechtshilfe hierfür nach § 15 des Bundeskriminalamtgesetzes, und des Strafvollzugs gefahndet wird insbesondere zur
 
-2. Personen, nach denen zum Zwecke der Abwehr erheblicher Gefahren gefahndet wird insbesondere zur a)Ingewahrsamnahme,b)Aufenthaltsermittlung,c)Kontrolle, soweit nach Polizeirecht zulässig,d)Durchführung erkennungsdienstlicher Maßnahmen unde)Durchführung von DNA-Probeentnahmen, Ingewahrsamnahme, Aufenthaltsermittlung, Kontrolle, soweit nach Polizeirecht zulässig, Durchführung erkennungsdienstlicher Maßnahmen und Durchführung von DNA-Probeentnahmen,
+a) Festnahme,
 
-3. Personen, nach denen zum Zwecke der Durchführung aufenthaltsbeendender oder einreiseverhindernder Maßnahmen gefahndet wird insbesondere zur a)Festnahme,b)Aufenthaltsermittlung,c)Einreiseverweigerung,d)Zurückschiebung sowie zure)Prüfung ausländerrechtlicher Maßnahmen, und Festnahme, Aufenthaltsermittlung, Einreiseverweigerung, Zurückschiebung sowie zur Prüfung ausländerrechtlicher Maßnahmen, und
+b) Aufenthaltsermittlung,
+
+c) Feststellung der Identität,
+
+d) Durchführung von erkennungsdienstlichen Maßnahmen,
+
+e) Durchführung von DNA-Probeentnahmen,
+
+f) Sicherstellung von Führerscheinen und
+
+g) Durchsetzung eines Fahrverbots,
+
+2. Personen, nach denen zum Zwecke der Abwehr erheblicher Gefahren gefahndet wird insbesondere zur
+
+a) Ingewahrsamnahme,
+
+b) Aufenthaltsermittlung,
+
+c) Kontrolle, soweit nach Polizeirecht zulässig,
+
+d) Durchführung erkennungsdienstlicher Maßnahmen und
+
+e) Durchführung von DNA-Probeentnahmen,
+
+3. Personen, nach denen zum Zwecke der Durchführung aufenthaltsbeendender oder einreiseverhindernder Maßnahmen gefahndet wird insbesondere zur
+
+a) Festnahme,
+
+b) Aufenthaltsermittlung,
+
+c) Einreiseverweigerung,
+
+d) Zurückschiebung sowie zur
+
+e) Prüfung ausländerrechtlicher Maßnahmen, und
 
 4. Personen, die zur polizeilichen Beobachtung ausgeschrieben sind.
 
@@ -278,15 +382,31 @@ Personenbezogene Daten von Vermissten, unbekannten hilflosen Personen und unbeka
 
 7. Angaben zum Sterbefall wie Todesart und Zeitpunkt.
 
+Zu den Daten gemäß § 5 Absatz 1 Satz 1 dürfen Personalien und Angaben zur Erreichbarkeit von Angehörigen, Kontaktpersonen sowie Betreuerinnen und Betreuern der vermissten Person, die im Fall des Auffindens benachrichtigt werden müssen, gespeichert werden.
+
 ### § 9 — Dateien des Bundeskriminalamts nach den §§ 8 und 9 des Bundeskriminalamtgesetzes
 
 (1) Das Bundeskriminalamt führt auf der Grundlage von § 8 des Bundeskriminalamtgesetzes zur Erfüllung seiner Aufgaben Dateien der Zentralstelle,
 
 1. die der Sammlung und Auswertung von Informationen zu Straftaten mit länderübergreifender, internationaler oder erheblicher Bedeutung dienen und die vor allem das Erkennen von Zusammenhängen zwischen Taten untereinander und zu Tätern sowie von Täterorganisationen ermöglichen (delikts- und phänomenbezogene Dateien),
 
-2. die dem Nachweis von Kriminalakten dienen, die entweder a)bei den Polizeien des Bundes und der Länder zu Fällen von Straftaten mit länderübergreifender, internationaler oder erheblicher Bedeutung angelegt sind und die das Erkennen und die Bekämpfung von Straftaten überregional agierender Straftäter sowie die Abbildung des kriminellen Werdegangs der entsprechenden Personen ermöglichen, oderb)im Zuständigkeitsbereich des Bundeskriminalamts als Ermittlungsbehörde angelegt sind(Kriminalaktennachweise), bei den Polizeien des Bundes und der Länder zu Fällen von Straftaten mit länderübergreifender, internationaler oder erheblicher Bedeutung angelegt sind und die das Erkennen und die Bekämpfung von Straftaten überregional agierender Straftäter sowie die Abbildung des kriminellen Werdegangs der entsprechenden Personen ermöglichen, oder im Zuständigkeitsbereich des Bundeskriminalamts als Ermittlungsbehörde angelegt sind
+2. die dem Nachweis von Kriminalakten dienen, die entweder
 
-3. die a)im Bereich der politisch motivierten Kriminalität der Verhinderung gewalttätiger Auseinandersetzungen und sonstiger Straftaten bei öffentlichen Veranstaltungen und Nukleartransporten sowie der Abwehr von Gefahren bei Ansammlungen gewaltbereiter Personen,b)der Verhinderung gewalttätiger Auseinandersetzungen und sonstiger Straftaten im Zusammenhang mit Sportveranstaltungen, insbesondere mit Fußballspielen, oderc)der Verhinderung und Verfolgung von Straftaten mit länderübergreifenden Bezügen oder von erheblicher Bedeutung zum Nachteil von gefährdeten Personen im Sinne des § 5 des Bundeskriminalamtgesetzes oder vergleichbarer landespolizeigesetzlicher Regelungendienen (Gewalttäterdateien), im Bereich der politisch motivierten Kriminalität der Verhinderung gewalttätiger Auseinandersetzungen und sonstiger Straftaten bei öffentlichen Veranstaltungen und Nukleartransporten sowie der Abwehr von Gefahren bei Ansammlungen gewaltbereiter Personen, der Verhinderung gewalttätiger Auseinandersetzungen und sonstiger Straftaten im Zusammenhang mit Sportveranstaltungen, insbesondere mit Fußballspielen, oder der Verhinderung und Verfolgung von Straftaten mit länderübergreifenden Bezügen oder von erheblicher Bedeutung zum Nachteil von gefährdeten Personen im Sinne des § 5 des Bundeskriminalamtgesetzes oder vergleichbarer landespolizeigesetzlicher Regelungen
+a) bei den Polizeien des Bundes und der Länder zu Fällen von Straftaten mit länderübergreifender, internationaler oder erheblicher Bedeutung angelegt sind und die das Erkennen und die Bekämpfung von Straftaten überregional agierender Straftäter sowie die Abbildung des kriminellen Werdegangs der entsprechenden Personen ermöglichen, oder
+
+b) im Zuständigkeitsbereich des Bundeskriminalamts als Ermittlungsbehörde angelegt sind
+
+(Kriminalaktennachweise),
+
+3. die
+
+a) im Bereich der politisch motivierten Kriminalität der Verhinderung gewalttätiger Auseinandersetzungen und sonstiger Straftaten bei öffentlichen Veranstaltungen und Nukleartransporten sowie der Abwehr von Gefahren bei Ansammlungen gewaltbereiter Personen,
+
+b) der Verhinderung gewalttätiger Auseinandersetzungen und sonstiger Straftaten im Zusammenhang mit Sportveranstaltungen, insbesondere mit Fußballspielen, oder
+
+c) der Verhinderung und Verfolgung von Straftaten mit länderübergreifenden Bezügen oder von erheblicher Bedeutung zum Nachteil von gefährdeten Personen im Sinne des § 5 des Bundeskriminalamtgesetzes oder vergleichbarer landespolizeigesetzlicher Regelungen
+
+dienen (Gewalttäterdateien),
 
 4. die Zwecken des Erkennungsdienstes dienen (erkennungsdienstliche Dateien) oder
 
@@ -299,6 +419,8 @@ Personenbezogene Daten von Vermissten, unbekannten hilflosen Personen und unbeka
 2. dem Nachweis von Personen, die wegen des Verdachts oder des Nachweises einer rechtswidrigen Tat einer richterlich angeordneten Freiheitsentziehung unterliegen (Haftdatei), sowie
 
 3. der Identifizierung Vermisster, unbekannter hilfloser Personen und Toter
+
+dienen.
 
 ### § 10 — Speicherung der Daten in den Dateien der Zentralstelle
 
@@ -321,6 +443,8 @@ Personenbezogene Daten von Vermissten, unbekannten hilflosen Personen und unbeka
 3. in einem Kriminalaktennachweis nach § 9 Absatz 1 Nummer 2 Buchstabe b Daten gemäß § 2 Absatz 1 Nummer 1, 15 und 16,
 
 4. in einer Gewalttäterdatei Daten gemäß § 2 Absatz 1 Nummer 1, 13, 15, 21 und 22.
+
+Für personenbezogene Daten von Personen, die einer Straftat verdächtig sind, gemäß § 2 Absatz 2 Nummer 2 gilt Satz 1 entsprechend.
 
 (3) Das Bundeskriminalamt kann in der nach § 34 des Bundeskriminalamtgesetzes erforderlichen Errichtungsanordnung festlegen, dass Daten gemäß § 3 in einer delikts- und phänomenbezogenen Datei und von Personen, bei denen Anhaltspunkte bestehen, dass sie Opfer einer künftigen Straftat werden könnten, zusätzlich in Gewalttäterdateien gespeichert werden dürfen.
 

@@ -1,5 +1,4 @@
-# Zehntes Gesetz über die Anpassung der Leistungen des
-Bundesversorgungsgesetzes
+# Zehntes Gesetz über die Anpassung der Leistungen des Bundesversorgungsgesetzes
 
 **Abkürzung:** KOVAnpG 10
 **Ausfertigungsdatum:** 1978-08-10

@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Albert-Schweitzer-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Albert-Schweitzer-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1975-10
 **Ausfertigungsdatum:** 1975-10-06
@@ -18,12 +17,34 @@ Deutschen Mark (Albert-Schweitzer-Gedenkmünze)
 
 (5) Die Bildseite zeigt das Porträt des Arztes und Philosophen mit der Umschrift
 
+"ALBERT SCHWEITZER 1875-1965".
+
+Die Signatur "MS" des Künstlers, der die Münze entworfen hat, befindet sich rechts unten im Porträt Albert Schweitzers.
+
 (6) Auf der Wertseite sind eingeprägt der Adler und die Umschrift
 
+"BUNDESREPUBLIK DEUTSCHLAND 1975
+
+5
+
+DEUTSCHE MARK".
+
+Das Münzzeichen "G" der Staatlichen Münze Karlsruhe befindet sich rechts von der Wertziffer "5".
+
 (7) Der glatte Münzrand ist mit der vertieften Inschrift
+
+"EHRFURCHT VOR DEM LEBEN"
+
+versehen. Zwischen Ende und Anfang der Randbeschriftung ist eine Arabeske eingeprägt.
 
 (8) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1975, 2626

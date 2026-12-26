@@ -21,8 +21,7 @@
 
 (2) Die Gesellschaft ist zu allen sonstigen Geschäften und Maßnahmen berechtigt, die geeignet erscheinen, dem Gegenstand des Unternehmens zu dienen. Sie kann auch andere Unternehmen gleicher oder verwandter Art im In- und Ausland gründen, erwerben und sich an ihnen beteiligen sowie solche Unternehmen leiten oder sich auf die Verwaltung der Beteiligung beschränken. Sie kann ihren Betrieb ganz oder teilweise in verbundene Unternehmen ausgliedern.
 
-### § 3 — Beauftragung der Bundesanstalt für Post und Telekommunikation
-Deutsche Bundespost
+### § 3 — Beauftragung der Bundesanstalt für Post und Telekommunikation Deutsche Bundespost
 
 Die Gesellschaft läßt Angelegenheiten im Sinne des § 3 Abs. 2 des Bundesanstalt Post-Gesetzes durch die Bundesanstalt für Post und Telekommunikation Deutsche Bundespost wahrnehmen. Sie schließt zu diesem Zweck entgeltliche Geschäftsbesorgungsverträge mit der Bundesanstalt.
 

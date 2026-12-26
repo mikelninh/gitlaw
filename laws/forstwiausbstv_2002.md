@@ -1,5 +1,4 @@
-# Verordnung über die Eignung der Ausbildungsstätte für die
-Berufsausbildung zum Forstwirt/zur Forstwirtin
+# Verordnung über die Eignung der Ausbildungsstätte für die Berufsausbildung zum Forstwirt/zur Forstwirtin
 
 **Abkürzung:** ForstWiAusbStV 2002
 **Ausfertigungsdatum:** 2002-04-17

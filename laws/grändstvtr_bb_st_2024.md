@@ -55,4 +55,26 @@ Das in den nach Artikel 1 abzutretenden Gebietsteilen jeweils belegene Verwaltun
 
 (2) Dieser Staatsvertrag tritt am Tag, der auf den Austausch der Ratifikationsurkunden folgt, in Kraft.
 
-### Anlage — (zu Artikel 1 Absatz 9 Satz 1)
+### Anlage — (zu Artikel 1 Absatz 9 Satz 1) Verlauf der Landesgrenze zwischen dem Land Brandenburg und dem Land Sachsen-Anhalt auf dem Gebiet der Gemeinden Buckautal und Stadt Möckern
+
+(Fundstelle: BGBl. 2025 I Nr. 19, S. 5 - 14)
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]
+
+[Abbildung: siehe amtliche Fassung]

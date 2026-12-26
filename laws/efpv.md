@@ -71,6 +71,8 @@ Im Sinne dieser Verordnung bezeichnet der Begriff
 
 2. mindestens zwölf Doppelruhen (von 48 Stunden plus tägliche Ruhezeit von zwölf Stunden), die keinen Samstag oder Sonntag umfassen müssen,
 
+enthalten sein.
+
 ### § 7 — Fahrzeit
 
 Der Eisenbahnverkehrsunternehmer hat die Fahrzeit so zu planen, dass
@@ -78,6 +80,8 @@ Der Eisenbahnverkehrsunternehmer hat die Fahrzeit so zu planen, dass
 1. zwischen zwei täglichen Ruhezeiten bei Tagarbeit neun Stunden und bei Nachtarbeit acht Stunden und
 
 2. innerhalb eines Zeitraumes von zwei Wochen 80 Stunden
+
+nicht überschritten werden.
 
 ### § 8 — Verzeichnis der täglichen Arbeits- und Ruhestunden
 

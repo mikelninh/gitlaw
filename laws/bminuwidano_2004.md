@@ -1,8 +1,4 @@
-# Anordnung zur Übertragung von Zuständigkeiten in Angelegenheiten der
-Unfallfürsorge nach dem Beamtenversorgungsgesetz einschließlich des Erlasses
-von Widerspruchsbescheiden und der Vertretung des Dienstherrn bei Klagen aus
-dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Umwelt,
-Naturschutz und Reaktorsicherheit
+# Anordnung zur Übertragung von Zuständigkeiten in Angelegenheiten der Unfallfürsorge nach dem Beamtenversorgungsgesetz einschließlich des Erlasses von Widerspruchsbescheiden und der Vertretung des Dienstherrn bei Klagen aus dem Beamtenverhältnis im Geschäftsbereich des Bundesministeriums für Umwelt, Naturschutz und Reaktorsicherheit
 
 **Abkürzung:** BMinUWidAnO 2004
 **Ausfertigungsdatum:** 2004-09-06

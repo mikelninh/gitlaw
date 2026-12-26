@@ -10,13 +10,29 @@
 
 Auf Grund des § 63c Absatz 2a in Verbindung mit Absatz 5 des Soldatenversorgungsgesetzes, von denen Absatz 2a durch Artikel 1 Nummer 16 Buchstabe a des Gesetzes vom 5. Dezember 2011 (BGBl. I S. 2458) eingefügt und Absatz 5 durch Artikel 1 Nummer 16 Buchstabe c desselben Gesetzes geändert worden ist, verordnet das Bundesministerium der Verteidigung im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Arbeit und Soziales:
 
-### § 1 — Einsatzunfall als
+### § 1 — Einsatzunfall als Ursache einer psychischen Störung
 
 (1) Es wird vermutet, dass eine psychische Störung durch einen Einsatzunfall verursacht worden ist, wenn
 
 1. eine Fachärztin oder ein Facharzt für Psychiatrie und Psychotherapie der Bundeswehr festgestellt hat, dass die psychische Störung nach Beendigung einer besonderen Auslandsverwendung aufgetreten ist, und
 
 2. die erkrankte Person während der Auslandsverwendung der Gefahr einer psychischen Störung in besonderer Weise ausgesetzt war.
+
+Psychische Störungen im Sinne von Satz 1 sind:
+
+1. posttraumatische Belastungsstörungen,
+
+2. Anpassungsstörungen,
+
+3. sonstige Reaktionen auf schwere Belastung,
+
+4. Angststörungen,
+
+5. affektive Störungen,
+
+6. somatoforme Störungen,
+
+7. akute vorübergehende psychotische Störungen.
 
 (2) Der Gefahr einer psychischen Störung im Sinne des Absatzes 1 in besonderer Weise ausgesetzt waren Personen, die während der Auslandsverwendung
 

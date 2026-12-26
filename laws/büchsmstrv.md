@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Büchsenmacher-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Büchsenmacher-Handwerk
 
 **Abkürzung:** BüchsMstrV
 **Ausfertigungsdatum:** 1981-10-01
@@ -70,8 +68,7 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 22. Instandhalten und Instandsetzen der Betriebseinrichtungen, insbesondere der Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II
-der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
 ### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
@@ -97,6 +94,8 @@ der Meisterprüfung
 
 6. Anfertigung eines kompletten Blitz-Schlosses mit Rückstecher einschließlich des Hinterschafts für eine Kipplaufwaffe.
 
+Der Prüfling darf für die Arbeiten zu Nummer 1 bis 3 vorgefertigte Rohlinge verwenden.
+
 (2) Der Prüfling hat dem Meisterprüfungsausschuß vor Anfertigung der Meisterprüfungsarbeit eine Entwurfsskizze mit Hauptabmessungen, die Stückliste und die Vorkalkulation vorzulegen. Nach Genehmigung dieser Unterlagen ist die Zeichnung anzufertigen und dem Meisterprüfungsausschuß zu übergeben.
 
 (3) Mit der Meisterprüfungsarbeit ist die Nachkalkulation abzuliefern.
@@ -121,15 +120,51 @@ der Meisterprüfung
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik: Berechnungen aus der Mechanik und der Ballistik;
+1. Technische Mathematik:
 
-2. Technisches Zeichnen:a)Anfertigen von Skizzen und Zeichnungen, b)Lesen von Explosionszeichnungen; Anfertigen von Skizzen und Zeichnungen, Lesen von Explosionszeichnungen;
+Berechnungen aus der Mechanik und der Ballistik;
 
-3. Fachtechnologie:a)Mechanik einschließlich Festigkeitslehre, b)Maschinenelemente, insbesondere Passungen, c)Optik, d)Funktionsweise, Aufbau und Einsatz von Schußwaffen sowie von Wiederladegeräten und -komponenten, e)Oberflächenbehandlung, f)Innen-, Außen- und Zielballistik sowie Waffenkunde, g)Jagd-, Waffen- und Sprengstoffrecht, h)einschlägige Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit, i)Vorschriften des Umweltschutzes, insbesondere des Immissionsschutzes, k)spanende und spanlose Be- und Verarbeitung von Werkstoffen, l)unlösbare und lösbare Verbindungen, hergestellt insbesondere durch Weich- und Hartlöten, Gasschweißen und Lichtbogenhandschweißen, Kleben, Nieten, Schrauben und Stiften; Mechanik einschließlich Festigkeitslehre, Maschinenelemente, insbesondere Passungen, Optik, Funktionsweise, Aufbau und Einsatz von Schußwaffen sowie von Wiederladegeräten und -komponenten, Oberflächenbehandlung, Innen-, Außen- und Zielballistik sowie Waffenkunde, Jagd-, Waffen- und Sprengstoffrecht, einschlägige Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit, Vorschriften des Umweltschutzes, insbesondere des Immissionsschutzes, spanende und spanlose Be- und Verarbeitung von Werkstoffen, unlösbare und lösbare Verbindungen, hergestellt insbesondere durch Weich- und Hartlöten, Gasschweißen und Lichtbogenhandschweißen, Kleben, Nieten, Schrauben und Stiften;
+2. Technisches Zeichnen:
 
-4. Werkstoffkunde:a)Arten, Eigenschaften, Bezeichnungen, Verwendung und Verarbeitung der Werk- und Hilfsstoffe, b)Werkstoffprüfung, c)Gefügebehandlung durch Glühen, Härten und Anlassen; Arten, Eigenschaften, Bezeichnungen, Verwendung und Verarbeitung der Werk- und Hilfsstoffe, Werkstoffprüfung, Gefügebehandlung durch Glühen, Härten und Anlassen;
+a) Anfertigen von Skizzen und Zeichnungen,
 
-5. Kalkulation: Kostenermittlung mit allen für die Preisbildung wesentlichen Faktoren und Berechnungen für die Angebots- und die Nachkalkulation.
+b) Lesen von Explosionszeichnungen;
+
+3. Fachtechnologie:
+
+a) Mechanik einschließlich Festigkeitslehre,
+
+b) Maschinenelemente, insbesondere Passungen,
+
+c) Optik,
+
+d) Funktionsweise, Aufbau und Einsatz von Schußwaffen sowie von Wiederladegeräten und -komponenten,
+
+e) Oberflächenbehandlung,
+
+f) Innen-, Außen- und Zielballistik sowie Waffenkunde,
+
+g) Jagd-, Waffen- und Sprengstoffrecht,
+
+h) einschlägige Vorschriften der Unfallverhütung, des Arbeitsschutzes und der Arbeitssicherheit,
+
+i) Vorschriften des Umweltschutzes, insbesondere des Immissionsschutzes,
+
+k) spanende und spanlose Be- und Verarbeitung von Werkstoffen,
+
+l) unlösbare und lösbare Verbindungen, hergestellt insbesondere durch Weich- und Hartlöten, Gasschweißen und Lichtbogenhandschweißen, Kleben, Nieten, Schrauben und Stiften;
+
+4. Werkstoffkunde:
+
+a) Arten, Eigenschaften, Bezeichnungen, Verwendung und Verarbeitung der Werk- und Hilfsstoffe,
+
+b) Werkstoffprüfung,
+
+c) Gefügebehandlung durch Glühen, Härten und Anlassen;
+
+5. Kalkulation:
+
+Kostenermittlung mit allen für die Preisbildung wesentlichen Faktoren und Berechnungen für die Angebots- und die Nachkalkulation.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 
@@ -160,3 +195,5 @@ der Meisterprüfung
 (2) Die auf Grund des § 122 der Handwerksordnung weiter anzuwendenden Vorschriften sind, soweit sie Gegenstände dieser Verordnung regeln, nicht mehr anzuwenden.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft

@@ -43,15 +43,21 @@ Gegenstand der Prüfung zum zertifizierten Verwalter nach § 26a Absatz 1 des Wo
 
 4. Personen, die von einer Industrie- und Handelskammer dafür vorgesehen sind, in einen Prüfungsausschuss berufen zu werden.
 
+Die genannten Personen dürfen nicht in die laufende Prüfung eingreifen.
+
 ### § 5 — Bewertung der Prüfung
 
 (1) Nach der Prüfung berät der Prüfungsausschuss über das Prüfungsergebnis. Die Personen nach § 4 Absatz 2 dürfen nicht in die Beratung einbezogen werden.
+
+(2) Die Leistung des Prüflings ist von dem Prüfungsausschuss mit „bestanden“ oder „nicht bestanden“ zu bewerten. Die Prüfung ist mit „bestanden“ zu bewerten, wenn sowohl der schriftliche als auch der mündliche Teil der Prüfung jeweils mit „bestanden“ bewertet worden sind. Der schriftliche Teil der Prüfung ist mit „bestanden“ zu bewerten, wenn der Prüfling in allen Themenbereichen, auf die sich die Prüfung erstreckt, jeweils mindestens 50 Prozent der erreichbaren Punkte erzielt. Der mündliche Teil der Prüfung ist mit „bestanden“ zu bewerten, wenn der Prüfling mindestens 50 Prozent der erreichbaren Punkte erzielt.
 
 ### § 6 — Wiederholung der Prüfung und Prüfungsbescheinigung, weitere Einzelheiten des Prüfungsverfahrens
 
 (1) Die Prüfung darf beliebig oft wiederholt werden.
 
 (2) Die Industrie- und Handelskammer stellt bei bestandener Prüfung eine Bescheinigung nach Anlage 2 aus. Wurde die Prüfung nicht bestanden, erhält der Prüfling darüber einen Bescheid, in dem er auf die Möglichkeit einer Wiederholung der Prüfung hinzuweisen ist.
+
+(3) Die Einzelheiten des Prüfungsverfahrens regeln die Industrie- und Handelskammern durch Satzung.§ 32 Absatz 1 Satz 2 der Gewerbeordnung gilt entsprechend.
 
 ### § 7 — Befreiung von der Prüfungspflicht
 
@@ -65,6 +71,8 @@ Einem zertifizierten Verwalter gleichgestellt ist, wer
 
 4. einen Hochschulabschluss mit immobilienwirtschaftlichem Schwerpunkt
 
+besitzt. Die in Satz 1 genannten Personen dürfen sich als zertifizierte Verwalter bezeichnen.
+
 ### § 8 — Juristische Personen und Personengesellschaften als zertifizierte Verwalter
 
 Juristische Personen und Personengesellschaften dürfen sich als zertifizierte Verwalter bezeichnen, wenn die bei ihnen Beschäftigten, die unmittelbar mit Aufgaben der Wohnungseigentumsverwaltung betraut sind, die Prüfung zum zertifizierten Verwalter bestanden haben oder nach § 7 einem zertifizierten Verwalter gleichgestellt sind.
@@ -77,7 +85,9 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 1 Satz 1)
+### Anlage 1 — (zu § 1 Satz 1) Prüfungsgegenstände
+
+(Fundstelle: BGBl. I 2021, 5184 - 5185)
 
 1. Grundlagen der Immobilienwirtschaft
 
@@ -175,4 +185,16 @@ Der Bundesrat hat zugestimmt.
 
 4.9 Dokumentation
 
-### Anlage 2 — (zu § 6 Absatz 2 Satz 1)
+### Anlage 2 — (zu § 6 Absatz 2 Satz 1) Zertifikat über die erfolgreiche Ablegung einer Prüfung nach § 26a des Wohnungseigentumsgesetzes
+
+(Fundstelle: BGBl. I 2021, 5186)
+
+|  | (Name, Vorname) |  |
+| --- | --- | --- |
+| geboren am | in |  |
+| wohnhaft in |  |  |
+| hat am |  |  |
+| vor der Industrie- und Handelskammer … |  |  |
+| die Prüfung zum zertifizierten Verwalter erfolgreich abgelegt. |  |  |
+|  | (Stempel/Siegel) |  |
+| (Ort und Datum) |  | (Unterschrift) |

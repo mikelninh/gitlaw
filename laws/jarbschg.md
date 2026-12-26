@@ -8,6 +8,109 @@
 
 ### Inhaltsübersicht
 
+| Erster Abschnitt |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Allgemeine Vorschriften |  |  |  |
+|  |  |  | Geltungsbereich | § 1 |
+|  |  |  | Kind, Jugendlicher | § 2 |
+|  |  |  | Arbeitgeber | § 3 |
+|  |  |  | Arbeitszeit | § 4 |
+| Zweiter Abschnitt |  |  |  |  |
+|  | Beschäftigung von Kindern |  |  |  |
+|  |  |  | Verbot der Beschäftigung von Kindern | § 5 |
+|  |  |  | Behördliche Ausnahmen für Veranstaltungen | § 6 |
+|  |  |  | Beschäftigung von nicht vollzeitschulpflichtigen Kindern | § 7 |
+| Dritter Abschnitt |  |  |  |  |
+|  | Beschäftigung Jugendlicher |  |  |  |
+|  |  | ERSTER TITEL |  |  |
+|  |  | Arbeitszeit und Freizeit |  |  |
+|  |  |  | Dauer der Arbeitszeit | § 8 |
+|  |  |  | Berufsschule | § 9 |
+|  |  |  | Prüfungen und außerbetriebliche Ausbildungsmaßnahmen | § 10 |
+|  |  |  | Ruhepausen, Aufenthaltsräume | § 11 |
+|  |  |  | Schichtzeit | § 12 |
+|  |  |  | Tägliche Freizeit | § 13 |
+|  |  |  | Nachtruhe | § 14 |
+|  |  |  | Fünf-Tage-Woche | § 15 |
+|  |  |  | Samstagsruhe | § 16 |
+|  |  |  | Sonntagsruhe | § 17 |
+|  |  |  | Feiertagsruhe | § 18 |
+|  |  |  | Urlaub | § 19 |
+|  |  |  | Binnenschiffahrt | § 20 |
+|  |  |  | Ausnahmen in besonderen Fällen | § 21 |
+|  |  |  | Abweichende Regelungen | § 21a |
+|  |  |  | Ermächtigung | § 21b |
+|  |  | ZWEITER TITEL |  |  |
+|  |  | Beschäftigungsverbote und -beschränkungen |  |  |
+|  |  |  | Gefährliche Arbeiten | § 22 |
+|  |  |  | Akkordarbeit; tempoabhängige Arbeiten | § 23 |
+|  |  |  | Arbeiten unter Tage | § 24 |
+|  |  |  | Verbot der Beschäftigung durch bestimmte Personen | § 25 |
+|  |  |  | Ermächtigungen | § 26 |
+|  |  |  | Behördliche Anordnungen und Ausnahmen | § 27 |
+|  |  | DRITTER TITEL |  |  |
+|  |  | Sonstige Pflichten des Arbeitgebers |  |  |
+|  |  |  | Menschengerechte Gestaltung der Arbeit | § 28 |
+|  |  |  | Beurteilung der Arbeitsbedingungen | § 28a |
+|  |  |  | Unterweisung über Gefahren | § 29 |
+|  |  |  | Häusliche Gemeinschaft | § 30 |
+|  |  |  | Züchtigungsverbot; Verbot der Abgabe von Alkohol und Tabak | § 31 |
+|  |  | VIERTER TITEL |  |  |
+|  |  | Gesundheitliche Betreuung |  |  |
+|  |  |  | Erstuntersuchung | § 32 |
+|  |  |  | Erste Nachuntersuchung | § 33 |
+|  |  |  | Weitere Nachuntersuchungen | § 34 |
+|  |  |  | Außerordentliche Nachuntersuchung | § 35 |
+|  |  |  | Ärztliche Untersuchungen und Wechsel des Arbeitgebers | § 36 |
+|  |  |  | Inhalt und Durchführung der ärztlichen Untersuchungen | § 37 |
+|  |  |  | Ergänzungsuntersuchung | § 38 |
+|  |  |  | Mitteilung, Bescheinigung | § 39 |
+|  |  |  | Bescheinigung mit Gefährdungsvermerk | § 40 |
+|  |  |  | Aufbewahren der ärztlichen Bescheinigungen | § 41 |
+|  |  |  | Eingreifen der Aufsichtsbehörde | § 42 |
+|  |  |  | Freistellung für Untersuchungen | § 43 |
+|  |  |  | Kosten der Untersuchungen | § 44 |
+|  |  |  | Gegenseitige Unterrichtung der Ärzte | § 45 |
+|  |  |  | Ermächtigungen | § 46 |
+| Vierter Abschnitt |  |  |  |  |
+|  | Durchführung des Gesetzes |  |  |  |
+|  |  | ERSTER TITEL |  |  |
+|  |  | Aushänge und Verzeichnisse |  |  |
+|  |  |  | Bekanntgabe des Gesetzes und der Aufsichtsbehörde | § 47 |
+|  |  |  | Aushang über Arbeitszeit und Pausen | § 48 |
+|  |  |  | Verzeichnisse der Jugendlichen | § 49 |
+|  |  |  | Auskunft; Vorlage der Verzeichnisse | § 50 |
+|  |  | ZWEITER TITEL |  |  |
+|  |  | Aufsicht |  |  |
+|  |  |  | Aufsichtsbehörde; Besichtigungsrechte und Berichtspflicht | § 51 |
+|  |  |  | (weggefallen) | § 52 |
+|  |  |  | Mitteilung über Verstöße | § 53 |
+|  |  |  | Ausnahmebewilligungen | § 54 |
+|  |  | DRITTER TITEL |  |  |
+|  |  | Ausschüsse für Jugendarbeitsschutz |  |  |
+|  |  |  | Bildung des Landesausschusses für Jugendarbeitsschutz | § 55 |
+|  |  |  | Bildung des Ausschusses für Jugendarbeitsschutz bei der Aufsichtsbehörde | § 56 |
+|  |  |  | Aufgaben der Ausschüsse | § 57 |
+| Fünfter Abschnitt |  |  |  |  |
+|  | Straf- und Bußgeldvorschriften |  |  |  |
+|  |  |  | Bußgeld- und Strafvorschriften | § 58 |
+|  |  |  | Bußgeldvorschriften | § 59 |
+|  |  |  | Verwaltungsvorschriften für die Verfolgung und Ahndung von Ordnungswidrigkeiten | § 60 |
+| Sechster Abschnitt |  |  |  |  |
+|  | Schlußvorschriften |  |  |  |
+|  |  |  | Beschäftigung von Jugendlichen auf Kauffahrteischiffen | § 61 |
+|  |  |  | Beschäftigung im Vollzug einer Freiheitsentziehung | § 62 |
+|  |  |  | Änderung des Berufsbildungsgesetzes | § 63 |
+|  |  |  | Änderung der Handwerksordnung | § 64 |
+|  |  |  | Änderung des Bundesbeamtengesetzes | § 65 |
+|  |  |  | Änderung des Beamtenrechtsrahmengesetzes | § 66 |
+|  |  |  | Änderung des Bundeszentralregistergesetzes | § 67 |
+|  |  |  | Änderung der Gewerbeordnung | § 68 |
+|  |  |  | Änderung von Verordnungen | § 69 |
+|  |  |  | Änderung des Gesetzes über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit | § 70 |
+|  |  |  | Berlin-Klausel | § 71 |
+|  |  |  | Inkrafttreten | § 72 |
+
 ### Eingangsformel
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
@@ -28,7 +131,17 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (2) Dieses Gesetz gilt nicht
 
-1. für geringfügige Hilfeleistungen, soweit sie gelegentlicha)aus Gefälligkeit,b)auf Grund familienrechtlicher Vorschriften,c)in Einrichtungen der Jugendhilfe,d)in Einrichtungen zur Eingliederung Behinderter aus Gefälligkeit, auf Grund familienrechtlicher Vorschriften, in Einrichtungen der Jugendhilfe, in Einrichtungen zur Eingliederung Behinderter erbracht werden,
+1. für geringfügige Hilfeleistungen, soweit sie gelegentlich
+
+a) aus Gefälligkeit,
+
+b) auf Grund familienrechtlicher Vorschriften,
+
+c) in Einrichtungen der Jugendhilfe,
+
+d) in Einrichtungen zur Eingliederung Behinderter
+
+erbracht werden,
 
 2. für die Beschäftigung durch die Personensorgeberechtigten im Familienhaushalt.
 
@@ -74,6 +187,8 @@ Arbeitgeber im Sinne dieses Gesetzes ist, wer ein Kind oder einen Jugendlichen g
 
 3. in Erfüllung einer richterlichen Weisung.
 
+Auf die Beschäftigung finden § 7 Satz 1 Nr. 2 und die §§ 9 bis 46 entsprechende Anwendung.
+
 (3) Das Verbot des Absatzes 1 gilt ferner nicht für die Beschäftigung von Kindern über 13 Jahre mit Einwilligung des Personensorgeberechtigten, soweit die Beschäftigung leicht und für Kinder geeignet ist. Die Beschäftigung ist leicht, wenn sie auf Grund ihrer Beschaffenheit und der besonderen Bedingungen, unter denen sie ausgeführt wird,
 
 1. die Sicherheit, Gesundheit und Entwicklung der Kinder,
@@ -81,6 +196,8 @@ Arbeitgeber im Sinne dieses Gesetzes ist, wer ein Kind oder einen Jugendlichen g
 2. ihren Schulbesuch, ihre Beteiligung an Maßnahmen zur Berufswahlvorbereitung oder Berufsausbildung, die von der zuständigen Stelle anerkannt sind, und
 
 3. ihre Fähigkeit, dem Unterricht mit Nutzen zu folgen,
+
+nicht nachteilig beeinflußt. Die Kinder dürfen nicht mehr als zwei Stunden täglich, in landwirtschaftlichen Familienbetrieben nicht mehr als drei Stunden täglich, nicht zwischen 18 und 8 Uhr, nicht vor dem Schulunterricht und nicht während des Schulunterrichts beschäftigt werden. Auf die Beschäftigung finden die §§ 15 bis 31 entsprechende Anwendung.
 
 (4) Das Verbot des Absatzes 1 gilt ferner nicht für die Beschäftigung von Jugendlichen (§ 2 Abs. 3) während der Schulferien für höchstens vier Wochen im Kalenderjahr. Auf die Beschäftigung finden die §§ 8 bis 31 entsprechende Anwendung.
 
@@ -96,7 +213,13 @@ Arbeitgeber im Sinne dieses Gesetzes ist, wer ein Kind oder einen Jugendlichen g
 
 1. bei Theatervorstellungen Kinder über sechs Jahre bis zu vier Stunden täglich in der Zeit von 10 bis 23 Uhr,
 
-2. bei Musikaufführungen und anderen Aufführungen, bei Werbeveranstaltungen sowie bei Aufnahmen im Rundfunk (Hörfunk und Fernsehen), auf Ton- und Bildträger sowie bei Film- und Fotoaufnahmena)Kinder über drei bis sechs Jahre bis zu zwei Stunden täglich in der Zeit von 8 bis 17 Uhr, b)Kinder über sechs Jahre bis zu drei Stunden täglich in der Zeit von 8 bis 22 Uhr Kinder über drei bis sechs Jahre bis zu zwei Stunden täglich in der Zeit von 8 bis 17 Uhr, Kinder über sechs Jahre bis zu drei Stunden täglich in der Zeit von 8 bis 22 Uhr gestaltend mitwirken und an den erforderlichen Proben teilnehmen. Eine Ausnahme darf nicht bewilligt werden für die Mitwirkung in Kabaretts, Tanzlokalen und ähnlichen Betrieben sowie auf Vergnügungsparks, Kirmessen, Jahrmärkten und bei ähnlichen Veranstaltungen, Schaustellungen oder Darbietungen.
+2. bei Musikaufführungen und anderen Aufführungen, bei Werbeveranstaltungen sowie bei Aufnahmen im Rundfunk (Hörfunk und Fernsehen), auf Ton- und Bildträger sowie bei Film- und Fotoaufnahmen
+
+a) Kinder über drei bis sechs Jahre bis zu zwei Stunden täglich in der Zeit von 8 bis 17 Uhr,
+
+b) Kinder über sechs Jahre bis zu drei Stunden täglich in der Zeit von 8 bis 22 Uhr
+
+gestaltend mitwirken und an den erforderlichen Proben teilnehmen. Eine Ausnahme darf nicht bewilligt werden für die Mitwirkung in Kabaretts, Tanzlokalen und ähnlichen Betrieben sowie auf Vergnügungsparks, Kirmessen, Jahrmärkten und bei ähnlichen Veranstaltungen, Schaustellungen oder Darbietungen.
 
 (2) Die Aufsichtsbehörde darf nach Anhörung des zuständigen Jugendamts die Beschäftigung nur bewilligen, wenn
 
@@ -129,6 +252,8 @@ Kinder, die der Vollzeitschulpflicht nicht mehr unterliegen, dürfen
 1. im Berufsausbildungsverhältnis,
 
 2. außerhalb eines Berufsausbildungsverhältnisses nur mit leichten und für sie geeigneten Tätigkeiten bis zu sieben Stunden täglich und 35 Stunden wöchentlich
+
+beschäftigt werden. Auf die Beschäftigung finden die §§ 8 bis 46 entsprechende Anwendung.
 
 ## Erster Titel: Arbeitszeit und Freizeit
 
@@ -170,11 +295,15 @@ Kinder, die der Vollzeitschulpflicht nicht mehr unterliegen, dürfen
 
 2. an dem Arbeitstag, der der schriftlichen Abschlußprüfung unmittelbar vorangeht,
 
+freizustellen.
+
 (2) Auf die Arbeitszeit des Jugendlichen werden angerechnet
 
 1. die Freistellung nach Absatz 1 Nr. 1 mit der Zeit der Teilnahme einschließlich der Pausen und der notwendigen Wegezeiten zwischen Teilnahmeort und Ausbildungsstätte,
 
 2. die Freistellung nach Absatz 1 Nr. 2 mit der durchschnittlichen täglichen Arbeitszeit.
+
+Ein Entgeltausfall darf nicht eintreten.
 
 ### § 11 — Ruhepausen, Aufenthaltsräume
 
@@ -183,6 +312,8 @@ Kinder, die der Vollzeitschulpflicht nicht mehr unterliegen, dürfen
 1. 30 Minuten bei einer Arbeitszeit von mehr als viereinhalb bis zu sechs Stunden,
 
 2. 60 Minuten bei einer Arbeitszeit von mehr als sechs Stunden.
+
+Als Ruhepause gilt nur eine Arbeitsunterbrechung von mindestens 15 Minuten.
 
 (2) Die Ruhepausen müssen in angemessener zeitlicher Lage gewährt werden, frühestens eine Stunde nach Beginn und spätestens eine Stunde vor Ende der Arbeitszeit. Länger als viereinhalb Stunden hintereinander dürfen Jugendliche nicht ohne Ruhepause beschäftigt werden.
 
@@ -211,6 +342,8 @@ Nach Beendigung der täglichen Arbeitszeit dürfen Jugendliche nicht vor Ablauf 
 3. in der Landwirtschaft ab 5 Uhr oder bis 21 Uhr,
 
 4. in Bäckereien und Konditoreien ab 5 Uhr
+
+beschäftigt werden.
 
 (3) Jugendliche über 17 Jahre dürfen in Bäckereien ab 4 Uhr beschäftigt werden.
 
@@ -254,6 +387,8 @@ Jugendliche dürfen nur an fünf Tagen in der Woche beschäftigt werden. Die bei
 
 11. in Reparaturwerkstätten für Kraftfahrzeuge.
 
+Mindestens zwei Samstage im Monat sollen beschäftigungsfrei bleiben.
+
 (3) Werden Jugendliche am Samstag beschäftigt, ist ihnen die Fünf-Tage-Woche (§ 15) durch Freistellung an einem anderen berufsschulfreien Arbeitstag derselben Woche sicherzustellen. In Betrieben mit einem Betriebsruhetag in der Woche kann die Freistellung auch an diesem Tag erfolgen, wenn die Jugendlichen an diesem Tag keinen Berufsschulunterricht haben.
 
 (4) Können Jugendliche in den Fällen des Absatzes 2 Nr. 2 am Samstag nicht acht Stunden beschäftigt werden, kann der Unterschied zwischen der tatsächlichen und der nach § 8 Abs. 1 höchstzulässigen Arbeitszeit an dem Tag bis 13 Uhr ausgeglichen werden, an dem die Jugendlichen nach Absatz 3 Satz 1 freizustellen sind.
@@ -280,6 +415,8 @@ Jugendliche dürfen nur an fünf Tagen in der Woche beschäftigt werden. Die bei
 
 8. im Gaststättengewerbe.
 
+Jeder zweite Sonntag soll, mindestens zwei Sonntage im Monat müssen beschäftigungsfrei bleiben.
+
 (3) Werden Jugendliche am Sonntag beschäftigt, ist ihnen die Fünf-Tage-Woche (§ 15) durch Freistellung an einem anderen berufsschulfreien Arbeitstag derselben Woche sicherzustellen. In Betrieben mit einem Betriebsruhetag in der Woche kann die Freistellung auch an diesem Tag erfolgen, wenn die Jugendlichen an diesem Tag keinen Berufsschulunterricht haben.
 
 ### § 18 — Feiertagsruhe
@@ -301,6 +438,8 @@ Jugendliche dürfen nur an fünf Tagen in der Woche beschäftigt werden. Die bei
 2. mindestens 27 Werktage, wenn der Jugendliche zu Beginn des Kalenderjahrs noch nicht 17 Jahre alt ist,
 
 3. mindestens 25 Werktage, wenn der Jugendliche zu Beginn des Kalenderjahrs noch nicht 18 Jahre alt ist.
+
+Jugendliche, die im Bergbau unter Tage beschäftigt werden, erhalten in jeder Altersgruppe einen zusätzlichen Urlaub von drei Werktagen.
 
 (3) Der Urlaub soll Berufsschülern in der Zeit der Berufsschulferien gegeben werden. Soweit er nicht in den Berufsschulferien gegeben wird, ist für jeden Berufsschultag, an dem die Berufsschule während des Urlaubs besucht wird, ein weiterer Urlaubstag zu gewähren.
 
@@ -370,8 +509,9 @@ Das Bundesministerium für Arbeit und Soziales kann im Interesse der Berufsausbi
 
 3. des § 17 Abs. 1 und § 18 Abs. 1 an höchstens 26 Sonn- und Feiertagen im Jahr
 
-## Zweiter Titel: Beschäftigungsverbote und
--beschränkungen
+zulassen, soweit eine Beeinträchtigung der Gesundheit oder der körperlichen oder seelisch-geistigen Entwicklung der Jugendlichen nicht zu befürchten ist.
+
+## Zweiter Titel: Beschäftigungsverbote und -beschränkungen
 
 ### § 22 — Gefährliche Arbeiten
 
@@ -399,6 +539,8 @@ Das Bundesministerium für Arbeit und Soziales kann im Interesse der Berufsausbi
 
 3. der Luftgrenzwert bei gefährlichen Stoffen (Absatz 1 Nr. 6) unterschritten wird.
 
+Satz 1 findet keine Anwendung auf gezielte Tätigkeiten mit biologischen Arbeitsstoffen der Risikogruppen 3 und 4 im Sinne der Biostoffverordnung sowie auf nicht gezielte Tätigkeiten, die nach der Biostoffverordnung der Schutzstufe 3 oder 4 zuzuordnen sind.
+
 (3) Werden Jugendliche in einem Betrieb beschäftigt, für den ein Betriebsarzt oder eine Fachkraft für Arbeitssicherheit verpflichtet ist, muß ihre betriebsärztliche oder sicherheitstechnische Betreuung sichergestellt sein.
 
 ### § 23 — Akkordarbeit, tempoabhängige Arbeiten
@@ -413,9 +555,13 @@ Das Bundesministerium für Arbeit und Soziales kann im Interesse der Berufsausbi
 
 (2) Absatz 1 Nr. 2 gilt nicht für die Beschäftigung Jugendlicher,
 
-1. soweit dies zur Erreichung ihres Ausbildungsziels erforderlich ist oder
+1. soweit dies zur Erreichung ihres Ausbildungsziels erforderlich ist
+
+oder
 
 2. wenn sie eine Berufsausbildung für diese Beschäftigung abgeschlossen haben
+
+und ihr Schutz durch die Aufsicht eines Fachkundigen gewährleistet ist.
 
 ### § 24 — Arbeiten unter Tage
 
@@ -428,6 +574,8 @@ Das Bundesministerium für Arbeit und Soziales kann im Interesse der Berufsausbi
 2. wenn sie eine Berufsausbildung für die Beschäftigung unter Tage abgeschlossen haben oder
 
 3. wenn sie an einer von der Bergbehörde genehmigten Ausbildungsmaßnahme für Bergjungarbeiter teilnehmen oder teilgenommen haben
+
+und ihr Schutz durch die Aufsicht eines Fachkundigen gewährleistet ist.
 
 ### § 25 — Verbot der Beschäftigung durch bestimmte Personen
 
@@ -444,6 +592,8 @@ Das Bundesministerium für Arbeit und Soziales kann im Interesse der Berufsausbi
 5. wegen einer Straftat nach dem Konsumcannabisgesetz oder nach dem Medizinal-Cannabisgesetz oder
 
 6. wegen einer Straftat nach dem Jugendschutzgesetz wenigstens zweimal
+
+rechtskräftig verurteilt worden sind, dürfen Jugendliche nicht beschäftigen sowie im Rahmen eines Rechtsverhältnisses im Sinne des § 1 nicht beaufsichtigen, nicht anweisen, nicht ausbilden und nicht mit der Beaufsichtigung, Anweisung oder Ausbildung von Jugendlichen beauftragt werden. Eine Verurteilung bleibt außer Betracht, wenn seit dem Tag ihrer Rechtskraft fünf Jahre verstrichen sind. Die Zeit, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist, wird nicht eingerechnet.
 
 (2) Das Verbot des Absatzes 1 Satz 1 gilt auch für Personen, gegen die wegen einer Ordnungswidrigkeit nach § 58 Abs. 1 bis 4 wenigstens dreimal eine Geldbuße rechtskräftig festgesetzt worden ist. Eine Geldbuße bleibt außer Betracht, wenn seit dem Tag ihrer rechtskräftigen Festsetzung fünf Jahre verstrichen sind.
 
@@ -467,14 +617,15 @@ Das Bundesministerium für Arbeit und Soziales kann zum Schutz der Jugendlichen 
 
 2. den Personen, gegen die Tatsachen vorliegen, die sie in sittlicher Beziehung zur Beschäftigung, Beaufsichtigung, Anweisung oder Ausbildung von Kindern und Jugendlichen ungeeignet erscheinen lassen,
 
+verbieten, Kinder und Jugendliche zu beschäftigen oder im Rahmen eines Rechtsverhältnisses im Sinne des § 1 zu beaufsichtigen, anzuweisen oder auszubilden.
+
 (3) Die Aufsichtsbehörde kann auf Antrag Ausnahmen von § 23 Abs. 1 Nr. 2 und 3 für Jugendliche über 16 Jahre bewilligen,
 
 1. wenn die Art der Arbeit oder das Arbeitstempo eine Beeinträchtigung der Gesundheit oder der körperlichen oder seelisch-geistigen Entwicklung des Jugendlichen nicht befürchten lassen und
 
 2. wenn eine nicht länger als vor drei Monaten ausgestellte ärztliche Bescheinigung vorgelegt wird, nach der gesundheitliche Bedenken gegen die Beschäftigung nicht bestehen.
 
-## Dritter Titel: Sonstige Pflichten des
-Arbeitgebers
+## Dritter Titel: Sonstige Pflichten des Arbeitgebers
 
 ### § 28 — Menschengerechte Gestaltung der Arbeit
 
@@ -624,6 +775,8 @@ Die Kosten der Untersuchungen trägt das Land.
 
 2. dem Arzt, der einen Jugendlichen nach diesem Abschnitt nachuntersucht,
 
+auf Verlangen die Aufzeichnungen über die Untersuchungsbefunde zur Einsicht aushändigen.
+
 (2) Unter den Voraussetzungen des Absatzes 1 kann der Amtsarzt des Gesundheitsamts einem Arzt, der einen Jugendlichen nach diesem Abschnitt untersucht, Einsicht in andere in seiner Dienststelle vorhandene Unterlagen über Gesundheit und Entwicklung des Jugendlichen gewähren.
 
 ### § 46 — Ermächtigungen
@@ -634,7 +787,11 @@ Die Kosten der Untersuchungen trägt das Land.
 
 1. zur Vermeidung von mehreren Untersuchungen innerhalb eines kurzen Zeitraums aus verschiedenen Anlässen bestimmen, daß die Untersuchungen nach den §§ 32 bis 34 zusammen mit Untersuchungen nach anderen Vorschriften durchzuführen sind, und hierbei von der Frist des § 32 Abs. 1 Nr. 1 bis zu drei Monaten abweichen,
 
-2. zur Vereinfachung der Abrechnunga)Pauschbeträge für die Kosten der ärztlichen Untersuchungen im Rahmen der geltenden Gebührenordnungen festsetzen, b)Vorschriften über die Erstattung der Kosten beim Zusammentreffen mehrerer Untersuchungen nach Nummer 1 erlassen. Pauschbeträge für die Kosten der ärztlichen Untersuchungen im Rahmen der geltenden Gebührenordnungen festsetzen, Vorschriften über die Erstattung der Kosten beim Zusammentreffen mehrerer Untersuchungen nach Nummer 1 erlassen.
+2. zur Vereinfachung der Abrechnung
+
+a) Pauschbeträge für die Kosten der ärztlichen Untersuchungen im Rahmen der geltenden Gebührenordnungen festsetzen,
+
+b) Vorschriften über die Erstattung der Kosten beim Zusammentreffen mehrerer Untersuchungen nach Nummer 1 erlassen.
 
 ## Erster Titel: Aushänge und Verzeichnisse
 
@@ -800,7 +957,13 @@ Die Aufsichtsbehörde teilt schwerwiegende Verstöße gegen die Vorschriften die
 
 25. entgegen § 40 Abs. 1 einen Jugendlichen mit Arbeiten beschäftigt, durch deren Ausführung der Arzt nach der von ihm erteilten Bescheinigung die Gesundheit oder die Entwicklung des Jugendlichen für gefährdet hält,
 
-26. einer Rechtsverordnung nacha)§ 26 Nr. 2 oderb)§ 28 Abs. 2 § 26 Nr. 2 oder § 28 Abs. 2 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+26. einer Rechtsverordnung nach
+
+a) § 26 Nr. 2 oder
+
+b) § 28 Abs. 2
+
+zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 27. einer vollziehbaren Anordnung der Aufsichtsbehörde nach § 6 Abs. 3, § 27 Abs. 1 Satz 2 oder Abs. 2, § 28 Abs. 3 oder § 30 Abs. 2 zuwiderhandelt,
 
@@ -854,8 +1017,7 @@ Die Aufsichtsbehörde teilt schwerwiegende Verstöße gegen die Vorschriften die
 
 (3) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünftausend Euro geahndet werden.
 
-### § 60 — Verwaltungsvorschriften für die Verfolgung und Ahndung
-von Ordnungswidrigkeiten
+### § 60 — Verwaltungsvorschriften für die Verfolgung und Ahndung von Ordnungswidrigkeiten
 
 Der Bundesminister für Arbeit und Sozialordnung kann mit Zustimmung des Bundesrates allgemeine Verwaltungsvorschriften für die Verfolgung und Ahndung von Ordnungswidrigkeiten nach §§ 58 und 59 durch die Verwaltungsbehörde (§ 35 des Gesetzes über Ordnungswidrigkeiten) und über die Erteilung einer Verwarnung (§§ 56, 58 Abs. 2 des Gesetzes über Ordnungswidrigkeiten) wegen einer Ordnungswidrigkeit nach §§ 58 und 59 erlassen.
 
@@ -888,3 +1050,5 @@ Für die Beschäftigung von Jugendlichen als Besatzungsmitglieder auf Kauffahrte
 (3) Die auf Grund des § 37 Abs. 2 und des § 53 des Jugendarbeitsschutzgesetzes vom 9. August 1960, des § 20 Abs. 1 des Jugendschutzgesetzes vom 30. April 1938 und des § 120e der Gewerbeordnung erlassenen Vorschriften bleiben unberührt. Sie können, soweit sie den Geltungsbereich dieses Gesetzes betreffen, durch Rechtsverordnungen auf Grund des § 26 oder des § 46 geändert oder aufgehoben werden.
 
 (4) Vorschriften in Rechtsverordnungen, die durch § 69 dieses Gesetzes geändert werden, können vom Bundesministerium für Arbeit und Soziales im Rahmen der bestehenden Ermächtigungen geändert oder aufgehoben werden.
+
+(5) Verweisungen auf Vorschriften des Jugendarbeitsschutzgesetzes vom 9. August 1960 gelten als Verweisungen auf die entsprechenden Vorschriften dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen.

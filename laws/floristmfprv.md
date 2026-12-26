@@ -2,7 +2,7 @@
 
 **Abkürzung:** FloristMFPrV
 **Ausfertigungsdatum:** 2019-12-09
-**Stand:** Ersetzt V 806-21-7-62 v. 5.4.2001 I 534 (FloristMPrV)
+**Hinweis:** Ersetzt V 806-21-7-62 v. 5.4.2001 I 534 (FloristMPrV)
 
 ---
 
@@ -33,6 +33,8 @@
 1. eine mit Erfolg abgelegte Abschlussprüfung in dem anerkannten Ausbildungsberuf als Florist oder Floristin und danach eine mindestens dreijährige Berufspraxis oder
 
 2. eine mindestens sechsjährige Berufspraxis nachweist.
+
+Die Berufspraxis nach Satz 1 muss in Tätigkeiten erfolgt sein, die inhaltlich wesentliche Bezüge zu den Aufgaben eines Floristmeisters nach § 1 haben.
 
 (2) Außerdem ist ein Sachkundenachweis für die Anwendung von Pflanzenschutzmitteln nach der Pflanzenschutz-Sachkundeverordnung vorzulegen.
 
@@ -178,6 +180,14 @@
 
 3. Mitarbeiterführung und Personalentwicklung.
 
+Dabei sind Fragestellungen aus folgenden Handlungsbereichen einzubeziehen:
+
+1. Planung, Organisation von Abläufen und Kalkulation,
+
+2. Beschaffung und Pflege sowie
+
+3. Präsentation und Vermarktung (Werbung und Beratung).
+
 (3) Eine weitere Situationsaufgabe soll schwerpunktmäßig aus folgenden Handlungsbereichen gebildet werden:
 
 1. Planung, Organisation von Abläufen und Kalkulation,
@@ -185,6 +195,14 @@
 2. Beschaffung und Pflege sowie
 
 3. Präsentation und Vermarktung (Werbung und Beratung).
+
+Dabei sind Fragestellungen aus folgenden Handlungsbereichen einzubeziehen:
+
+1. Unternehmensführung,
+
+2. interne und externe Kommunikation sowie
+
+3. Mitarbeiterführung und Personalentwicklung.
 
 (4) Die beiden Situationsaufgaben nach den Absätzen 2 und 3 sind schriftlich unter Aufsicht zu bearbeiten. Der zu prüfenden Person stehen jeweils mindestens vier Stunden, insgesamt höchstens zehn Stunden zur Verfügung. Eine der beiden Situationsaufgaben ist nach Maßgabe des Prüfungsausschusses in ein floristisches Werkstück umzusetzen. Die Bewertung der praktischen Umsetzung geht in die Gesamtbewertung der jeweiligen Aufgabe ein.
 
@@ -210,6 +228,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. die Präsentation mit Fachgespräch.
 
+In die Bewertung nach Satz 1 Nummer 1 geht die Bewertung der praktischen Umsetzung ein.
+
 (4) Der schriftliche und der praktische Teil für den Nachweis der berufs- und arbeitspädagogischen Eignung nach § 6 Absatz 6 sind einzeln zu bewerten.
 
 ### § 9 — Bestehen der Prüfung, Gesamtnote
@@ -218,7 +238,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jeder Situationsaufgabe nach § 6 Absatz 2 und 3,
 
-2. in der Situationsaufgabe nach § 6 Absatz 5 a)für die Konzeption und praktische Umsetzung nach § 8 Absatz 3 Satz 1 Nummer 1 und Satz 2,b)in der Präsentation mit Fachgespräch sowie für die Konzeption und praktische Umsetzung nach § 8 Absatz 3 Satz 1 Nummer 1 und Satz 2, in der Präsentation mit Fachgespräch sowie
+2. in der Situationsaufgabe nach § 6 Absatz 5
+
+a) für die Konzeption und praktische Umsetzung nach § 8 Absatz 3 Satz 1 Nummer 1 und Satz 2,
+
+b) in der Präsentation mit Fachgespräch sowie
 
 3. im schriftlichen und im praktischen Teil der berufs- und arbeitspädagogischen Eignung nach § 6 Absatz 6.
 
@@ -233,6 +257,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 3. für die Konzeption und praktische Umsetzung nach Absatz 1 Nummer 2 Buchstabe a und
 
 4. für die Präsentation mit Fachgespräch.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 die Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 ### § 10 — Zeugnisse
 
@@ -252,9 +278,69 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 (2) Mit dem Antrag auf Wiederholung der Prüfung wird die zu prüfende Person von einzelnen Prüfungsleistungen befreit, wenn sie mit ihren Leistungen darin in einer vorangegangenen Prüfung mindestens ausreichende Leistungen erzielte und sie sich innerhalb von zwei Jahren, gerechnet vom Tage der Beendigung der nicht bestandenen Prüfung an, zur Wiederholungsprüfung angemeldet hat. Die zu prüfende Person kann beantragen, auch bestandene Prüfungsleistungen zu wiederholen. In diesem Fall ist das letzte Ergebnis maßgebend.
 
-### Anlage 1 — (zu den §§ 8 und 9)
+### Anlage 1 — (zu den §§ 8 und 9) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 10)
+(Fundstelle: BGBl. I 2019, 2228 - 2229)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 10) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2229)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -268,13 +354,29 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zur Situationsaufgabe nach § 6 Absatz 2 a)Benennung und Bewertung dieser Situationsaufgabe mit Note sowieb)Benennung der drei schwerpunktmäßigen Handlungsbereiche, Benennung und Bewertung dieser Situationsaufgabe mit Note sowie Benennung der drei schwerpunktmäßigen Handlungsbereiche,
+1. zur Situationsaufgabe nach § 6 Absatz 2
 
-2. zur Situationsaufgabe nach § 6 Absatz 3 a)Benennung und Bewertung dieser Situationsaufgabe mit Note sowieb)Benennung der drei schwerpunktmäßigen Handlungsbereiche, Benennung und Bewertung dieser Situationsaufgabe mit Note sowie Benennung der drei schwerpunktmäßigen Handlungsbereiche,
+a) Benennung und Bewertung dieser Situationsaufgabe mit Note sowie
 
-3. zur Situationsaufgabe nach § 6 Absatz 5 a)Benennung des Prüfungsteils unter Angabe des schwerpunktmäßigen Handlungsbereichs,b)Benennung und Bewertung der Konzeption und praktischen Umsetzung mit Note sowiec)Benennung und Bewertung der Präsentation mit Fachgespräch mit Note, Benennung des Prüfungsteils unter Angabe des schwerpunktmäßigen Handlungsbereichs, Benennung und Bewertung der Konzeption und praktischen Umsetzung mit Note sowie Benennung und Bewertung der Präsentation mit Fachgespräch mit Note,
+b) Benennung der drei schwerpunktmäßigen Handlungsbereiche,
+
+2. zur Situationsaufgabe nach § 6 Absatz 3
+
+a) Benennung und Bewertung dieser Situationsaufgabe mit Note sowie
+
+b) Benennung der drei schwerpunktmäßigen Handlungsbereiche,
+
+3. zur Situationsaufgabe nach § 6 Absatz 5
+
+a) Benennung des Prüfungsteils unter Angabe des schwerpunktmäßigen Handlungsbereichs,
+
+b) Benennung und Bewertung der Konzeption und praktischen Umsetzung mit Note sowie
+
+c) Benennung und Bewertung der Präsentation mit Fachgespräch mit Note,
 
 4. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

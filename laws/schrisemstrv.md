@@ -5,6 +5,7 @@ Schriftsetzer-(Buchdrucker-)Handwerk
 **Abkürzung:** SchriSeMstrV
 **Ausfertigungsdatum:** 1995-06-13
 **Stand:** Geändert durch Art. 2 Abs. 20 V v. 18.1.2022 I 39
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

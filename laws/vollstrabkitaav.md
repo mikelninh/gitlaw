@@ -1,6 +1,4 @@
-# Verordnung zur Ausführung des deutsch-italienischen Abkommens über die
-Anerkennung und Vollstreckung gerichtlicher Entscheidungen in Zivil- und
-Handelssachen
+# Verordnung zur Ausführung des deutsch-italienischen Abkommens über die Anerkennung und Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen
 
 **Abkürzung:** VollstrAbkITAAV
 **Ausfertigungsdatum:** 1937-05-18

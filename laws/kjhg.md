@@ -8,21 +8,81 @@
 
 ### Inhaltsübersicht
 
+| Erster Teil |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | Ergänzung und Änderung des Sozialgesetzbuchs |  |  |  |
+| Artikel 1 |  |  |  |  |
+|  | Sozialgesetzbuch (SGB) |  |  |  |
+|  |  | Achtes Buch (VIII) |  |  |
+|  |  |  | Kinder- und Jugendhilfe |  |
+| Artikel 2 |  |  |  |  |
+|  | Änderung des Sozialgesetzbuchs |  |  |  |
+|  | - Allgemeiner Teil - |  |  |  |
+| Artikel 3 |  |  |  |  |
+|  | Änderung des Sozialgesetzbuchs |  |  |  |
+|  | - Verwaltungsverfahren - |  |  |  |
+| Zweiter Teil |  |  |  |  |
+|  | Änderung weiterer Gesetze |  |  |  |
+| Artikel 4 |  |  |  |  |
+|  | Änderung des Bundessozialhilfegesetzes |  |  |  |
+| Artikel 5 |  |  |  |  |
+|  | Änderung des Bürgerlicher Gesetzbuchs |  |  |  |
+| Artikel 6 |  |  |  |  |
+|  | Änderung des Jugendgerichtsgesetzes |  |  |  |
+| Artikel 7 |  |  |  |  |
+|  | Änderung des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit |  |  |  |
+| Artikel 8 |  |  |  |  |
+|  | Änderung des Gesetzes über die Durchführung von Statistiken auf dem Gebiet der Sozialhilfe, der Kriegsopferfürsorge und der Jugendhilfe |  |  |  |
+| Artikel 9 |  |  |  |  |
+|  | Änderung sonstigen Bundesrechts |  |  |  |
+| Dritter Teil |  |  |  |  |
+|  | Überleitungs- und Schlußvorschriften |  |  |  |
+|  |  | Erster Abschnitt |  |  |
+|  |  |  |  | Überleitungsvorschriften |
+| Artikel 10 |  |  |  |  |
+|  | Übergangsfassung einzelner Vorschriften |  |  |  |
+| Artikel 11 |  |  |  |  |
+|  | Übergangsvorschrift für Leistungen an seelisch behinderte Kinder und Jugendliche |  |  |  |
+| Artikel 12 |  |  |  |  |
+|  | Fortführung einer Einrichtung |  |  |  |
+| Artikel 13 |  |  |  |  |
+|  | Jugendhilfeausschuß, Landesjugendhilfeausschuß |  |  |  |
+| Artikel 14 |  |  |  |  |
+|  | Örtliche Zuständigkeit, Kostenerstattung |  |  |  |
+| Artikel 15 |  |  |  |  |
+|  | Sachliche Zuständigkeit des Landesjugendamts |  |  |  |
+| Artikel 16 |  |  |  |  |
+|  | Fortgeltung von Verwaltungsakten |  |  |  |
+| Artikel 17 |  |  |  |  |
+|  | Öffentlich-rechtliche Streitigkeiten |  |  |  |
+| Artikel 18 |  |  |  |  |
+|  | Verfahren vor dem Vormundschaftsgericht |  |  |  |
+| Artikel 19 |  |  |  |  |
+|  | Eintragungen im Erziehungsregister |  |  |  |
+|  |  | Zweiter Abschnitt |  |  |
+|  |  |  |  | Schlußvorschriften |
+| Artikel 20 |  |  |  |  |
+|  | Einschränkung von Grundrechten |  |  |  |
+| Artikel 21 |  |  |  |  |
+|  | Zuständigkeit für die Kostenerstattung auf Grund der deutsch-schweizerischen Fürsorgevereinbarung |  |  |  |
+| Artikel 22 |  |  |  |  |
+|  | Stadtstaatenklausel |  |  |  |
+| Artikel 23 |  |  |  |  |
+|  | Inkrafttreten |  |  |  |
+
 ### Eingangsformel
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Teil: Ergänzung und Änderung
-des Sozialgesetzbuchs
+## Erster Teil: Ergänzung und Änderung des Sozialgesetzbuchs
 
-### Art 1 — Sozialgesetzbuch (SGB)
+### Art 1 — Sozialgesetzbuch (SGB) Achtes Buch (VIII) Kinder- und Jugendhilfe
 
 -
 
 ### (XXXX) Art 2 und 3
 
-## Zweiter Teil: Änderung weiterer
-Gesetze
+## Zweiter Teil: Änderung weiterer Gesetze
 
 ### (XXXX) Art 4 bis 9
 
@@ -32,22 +92,41 @@ Gesetze
 
 (1) Bis zum 31. Dezember 1994 sind abweichend von Artikel 1 in folgenden Fassungen anzuwenden:
 
-1. § 17 Abs. 1 Satz 1: "(1) Müttern und Vätern kann im Rahmen der Jugendhilfe Beratung in Fragen der Partnerschaft angeboten werden, wenn sie für ein Kind oder einen Jugendlichen zu sorgen haben oder tatsächlich sorgen."
+1. § 17 Abs. 1 Satz 1:
 
-2. § 17 Abs. 2: "(2) Im Fall der Trennung oder Scheidung können Eltern bei der Entwicklung eines einvernehmlichen Konzepts für die Wahrnehmung der elterlichen Sorge unterstützt werden, das als Grundlage für die richterliche Entscheidung über das Sorgerecht nach der Trennung oder Scheidung dienen kann."
+"(1) Müttern und Vätern kann im Rahmen der Jugendhilfe Beratung in Fragen der Partnerschaft angeboten werden, wenn sie für ein Kind oder einen Jugendlichen zu sorgen haben oder tatsächlich sorgen."
 
-3. § 20 Abs. 1: "(1) Fällt der Elternteil, der die überwiegende Betreuung des Kindes übernommen hat, für die Wahrnehmung dieser Aufgabe aus gesundheitlichen oder anderen zwingenden Gründen aus, so kann der andere Elternteil bei der Betreuung und Versorgung des im Haushalt lebenden Kindes unterstützt werden, wenn1.er wegen berufsbedingter Abwesenheit oder Krankheit nicht in der Lage ist, die Aufgabe wahrzunehmen, 2.die Hilfe erforderlich ist, um das Wohl des Kindes zu gewährleisten, 3.Angebote der Förderung des Kindes in Tageseinrichtungen oder in Tagespflege nicht ausreichen." er wegen berufsbedingter Abwesenheit oder Krankheit nicht in der Lage ist, die Aufgabe wahrzunehmen, die Hilfe erforderlich ist, um das Wohl des Kindes zu gewährleisten, Angebote der Förderung des Kindes in Tageseinrichtungen oder in Tagespflege nicht ausreichen."
+2. § 17 Abs. 2:
 
-4. § 20 Abs. 2: "(2) Fällt ein alleinerziehender Elternteil oder fallen beide Elternteile aus gesundheitlichen oder anderen zwingenden Gründen aus, so kann unter der Voraussetzung des Absatzes 1 Nr. 3 das Kind im elterlichen Haushalt versorgt und betreut werden, wenn und solange es für sein Wohl förderlich ist."
+"(2) Im Fall der Trennung oder Scheidung können Eltern bei der Entwicklung eines einvernehmlichen Konzepts für die Wahrnehmung der elterlichen Sorge unterstützt werden, das als Grundlage für die richterliche Entscheidung über das Sorgerecht nach der Trennung oder Scheidung dienen kann."
 
-5. § 41 Abs. 1 Satz 1: "(1) Einem jungen Volljährigen kann Hilfe für die Persönlichkeitsentwicklung und zu einer eigenverantwortlichen Lebensführung gewährt werden, wenn und solange die Hilfe aufgrund der individuellen Situation des jungen Menschen notwendig ist."
+3. § 20 Abs. 1:
 
-6. § 41 Abs. 4: "(4) Der junge Volljährige kann auch nach Beendigung der Hilfe bei der Verselbständigung im notwendigen Umfang beraten werden."
+"(1) Fällt der Elternteil, der die überwiegende Betreuung des Kindes übernommen hat, für die Wahrnehmung dieser Aufgabe aus gesundheitlichen oder anderen zwingenden Gründen aus, so kann der andere Elternteil bei der Betreuung und Versorgung des im Haushalt lebenden Kindes unterstützt werden, wenn
+
+1. er wegen berufsbedingter Abwesenheit oder Krankheit nicht in der Lage ist, die Aufgabe wahrzunehmen,
+
+2. die Hilfe erforderlich ist, um das Wohl des Kindes zu gewährleisten,
+
+3. Angebote der Förderung des Kindes in Tageseinrichtungen oder in Tagespflege nicht ausreichen."
+
+4. § 20 Abs. 2:
+
+"(2) Fällt ein alleinerziehender Elternteil oder fallen beide Elternteile aus gesundheitlichen oder anderen zwingenden Gründen aus, so kann unter der Voraussetzung des Absatzes 1 Nr. 3 das Kind im elterlichen Haushalt versorgt und betreut werden, wenn und solange es für sein Wohl förderlich ist."
+
+5. § 41 Abs. 1 Satz 1:
+
+"(1) Einem jungen Volljährigen kann Hilfe für die Persönlichkeitsentwicklung und zu einer eigenverantwortlichen Lebensführung gewährt werden, wenn und solange die Hilfe aufgrund der individuellen Situation des jungen Menschen notwendig ist."
+
+6. § 41 Abs. 4:
+
+"(4) Der junge Volljährige kann auch nach Beendigung der Hilfe bei der Verselbständigung im notwendigen Umfang beraten werden."
+
+(2) Bis zum 31. Dezember 1994 ist Artikel 1 § 27 Abs. 2 mit folgender Maßgabe anzuwenden: "Wenn und soweit die in den §§ 31 und 32 genannten Hilfearten nicht bedarfsgerecht zur Verfügung stehen, sollen sie vorrangig Kindern und Jugendlichen geleistet werden, denen sonst Hilfe zur Erziehung nach § 33 oder § 34 gewährt werden müßte."
 
 (3)
 
-### Art 11 — Übergangsvorschrift für Leistungen an
-seelisch behinderte junge Menschen
+### Art 11 — Übergangsvorschrift für Leistungen an seelisch behinderte junge Menschen
 
 (1) Abweichend von Artikel 1 § 10 Abs. 2 Satz 2 und § 35a gehen bis zum 31. Dezember 1994 auch für junge Menschen, die seelisch behindert oder von einer solchen Behinderung bedroht sind, die Leistungen der Eingliederungshilfe nach dem Bundessozialhilfegesetz vor.
 
@@ -111,6 +190,8 @@ Nach dem Tag des Inkrafttretens dieses Gesetzes gelten fort:
 
 4. die widerrufliche Befreiung einer Einrichtung von der Anwendung des § 28 des Gesetzes für Jugendwohlfahrt nach § 79 Abs. 2 des Gesetzes für Jugendwohlfahrt.
 
+§ 161 Abs. 2 der Verwaltungsgerichtsordnung ist entsprechend anzuwenden.
+
 ### Art 18 — Verfahren vor dem Vormundschaftsgericht
 
 (1) Für Verfahren in Angelegenheiten nach dem Gesetz für Jugendwohlfahrt in der Fassung der Bekanntmachung vom 25. April 1977 (BGBl. I S. 633, 795), zuletzt geändert durch Artikel 6 § 8 des Gesetzes vom 25. Juli 1986 (BGBl. I S. 1142), die vor dem Inkrafttreten dieses Gesetzes bei den Vormundschaftsgerichten anhängig geworden sind und deren Rechtsgrundlage durch dieses Gesetz geändert oder erloschen ist, gelten die nachstehenden besonderen Vorschriften.
@@ -131,8 +212,7 @@ Eintragungen über die Anordnung der Erziehungsbeistandschaft oder der Fürsorge
 
 Die Grundrechte der Freiheit der Person (Artikel 2 Abs. 2 Satz 2 des Grundgesetzes), der Freizügigkeit (Artikel 11 des Grundgesetzes) und der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) werden nach Maßgabe dieses Gesetzes eingeschränkt.
 
-### Art 21 — Zuständigkeit für die Kostenerstattung
-aufgrund der deutsch-schweizerischen Fürsorgevereinbarung
+### Art 21 — Zuständigkeit für die Kostenerstattung aufgrund der deutsch-schweizerischen Fürsorgevereinbarung
 
 Deutsche Fürsorgestelle im Sinne der Erklärung der Bevollmächtigten der Regierung der Bundesrepublik Deutschland zum Schlußprotokoll zur Vereinbarung zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über die Fürsorge für Hilfsbedürftige vom 14. Juli 1952 (BGBl. 1953 II S. 32) ist für Leistungen der Jugendhilfe das Landesjugendamt, in dessen Bereich das Kind oder der Jugendliche geboren ist. Liegt der Geburtsort nicht im Geltungsbereich dieses Gesetzes oder ist er nicht zu ermitteln, so ist das Landesjugendamt Berlin zuständig.
 

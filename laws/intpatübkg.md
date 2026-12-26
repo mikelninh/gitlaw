@@ -21,6 +21,8 @@ Den folgenden Übereinkommen wird zugestimmt:
 
 3. dem in München am 5. Oktober 1973 von der Bundesrepublik Deutschland unterzeichneten Übereinkommen über die Erteilung europäischer Patente (Europäisches Patentübereinkommen).
 
+Die Übereinkommen werden nachstehend veröffentlicht.
+
 ## Art II: Europäisches Patentrecht
 
 ### § 1 — Entschädigungsanspruch aus europäischen Patentanmeldungen
@@ -41,8 +43,7 @@ Den folgenden Übereinkommen wird zugestimmt:
 
 Das Deutsche Patent- und Markenamt kann aus den bei ihm geführten Verfahren dem Europäischen Patentamt die für die Erfüllung von dessen Aufgaben in Verfahren nach dem Vierten und dem Zehnten Teil des Europäischen Patentübereinkommens erforderlichen Informationen einschließlich personenbezogener Daten elektronisch oder in anderer Form übermitteln. Die Übermittlung ist ausgeschlossen, soweit eine Rechtsvorschrift entgegensteht oder soweit das schutzwürdige Interesse der betroffenen Person im Sinne des Artikels 4 Nummer 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72) in der jeweils geltenden Fassung offensichtlich überwiegt.
 
-### § 4 — Einreichung europäischer Patentanmeldungen beim Deutschen
-Patent- und Markenamt
+### § 4 — Einreichung europäischer Patentanmeldungen beim Deutschen Patent- und Markenamt
 
 (1) Europäische Patentanmeldungen können auch beim Deutschen Patent- und Markenamt oder gemäß § 34 Abs. 2 des Patentgesetzes über ein Patentinformationszentrum eingereicht werden. Die nach dem europäischen Patentübereinkommen zu zahlenden Gebühren sind unmittelbar an das Europäische Patentamt zu entrichten.
 
@@ -77,6 +78,8 @@ Patent- und Markenamt
 4. der Schutzbereich des europäischen Patents erweitert worden ist,
 
 5. der Inhaber des europäischen Patents nicht nach Artikel 60 Abs. 1 des Europäischen Patentübereinkommens berechtigt ist.
+
+Soweit das europäische Patent für nichtig erklärt worden ist, gelten die Wirkungen des europäischen Patents und der Anmeldung als von Anfang an nicht eingetreten.
 
 (2) Betreffen die Nichtigkeitsgründe nur einen Teil des europäischen Patents, wird das Patent durch entsprechende Änderung der Patentansprüche beschränkt und für teilweise nichtig erklärt.
 
@@ -220,6 +223,8 @@ Das Deutsche Patent- und Markenamt gibt bekannt, welche Behörde für die Bearbe
 
 2. mit Einreichung eines Antrags auf vorzeitige Bearbeitung nach Artikel 23 Absatz 2 des Patentzusammenarbeitsvertrags.
 
+Wird der Unterschiedsbetrag nicht innerhalb von drei Monaten ab Fälligkeit gezahlt, so wird die Änderung der Ansprüche nicht berücksichtigt.
+
 (4) Wird für die internationale Anmeldung die Priorität einer beim Deutschen Patent- und Markenamt eingereichten früheren Patent- oder Gebrauchsmusteranmeldung beansprucht, so gilt diese abweichend von § 40 Abs. 5 des Patentgesetzes oder § 6 Abs. 1 des Gebrauchsmustergesetzes zu dem Zeitpunkt als zurückgenommen, zu dem die Voraussetzungen des Absatzes 2 erfüllt und die in Absatz 2 Satz 1 vorgesehene Frist abgelaufen ist. Wird für die internationale Anmeldung nach Satz 1 ein Antrag auf vorzeitige Bearbeitung oder Prüfung nach Artikel 23 Abs. 2 oder Artikel 40 Abs. 2 des Patentzusammenarbeitsvertrags gestellt, gilt die frühere Patent- oder Gebrauchsmusteranmeldung zu dem Zeitpunkt als zurückgenommen, zu dem die Voraussetzungen des Absatzes 2 erfüllt sind und der Antrag auf vorzeitige Prüfung oder Bearbeitung beim Deutschen Patent- und Markenamt eingegangen ist.
 
 ### § 5 — Weiterbehandlung als nationale Anmeldung
@@ -287,6 +292,8 @@ Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung die
 2. der Patentzusammenarbeitsvertrag nach seinem Artikel 63,
 
 3. das Europäische Patentübereinkommen nach seinem Artikel 169
+
+für die Bundesrepublik Deutschland in Kraft treten, ist im Bundesgesetzblatt bekanntzugeben.
 
 (3) Artikel II, Artikel VII sowie Artikel IX, soweit er die Einfügung von Nummer 10 in Artikel 1 § 1 Buchstabe A des Gesetzes über die Gebühren des Patentamts und des Patentgerichts betrifft, und Artikel X Nr. 1 treten an dem Tag in Kraft, an dem nach der Bestimmung des Verwaltungsrats der Europäischen Patentorganisation europäische Patentanmeldungen beim Europäischen Patentamt eingereicht werden können (Artikel 162 Abs. 1 des Europäischen Patentübereinkommens); der Tag des Inkrafttretens ist im Bundesgesetzblatt bekanntzugeben.
 

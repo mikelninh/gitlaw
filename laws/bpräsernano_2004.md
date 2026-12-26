@@ -1,5 +1,4 @@
-# Anordnung des Bundespräsidenten über die Ernennung und Entlassung der
-Beamtinnen, Beamten, Richterinnen und Richter des Bundes
+# Anordnung des Bundespräsidenten über die Ernennung und Entlassung der Beamtinnen, Beamten, Richterinnen und Richter des Bundes
 
 **Abkürzung:** BPräsErnAnO 2004
 **Ausfertigungsdatum:** 2004-06-23
@@ -29,3 +28,5 @@ Die zur Durchführung dieser Anordnung erforderlichen Bestimmungen erlässt das 
 Diese Anordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Schlussformel
+
+Der Bundespräsident

@@ -18,6 +18,8 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 
 (1) Die in der Anlage aufgeführten Erzeugnisse unterliegen dieser Verordnung, soweit sie dazu bestimmt sind, als Lebensmittel gewerbsmäßig in den Verkehr gebracht zu werden.
 
+(2) Diese Verordnung gilt nicht für "Cafe torrefacto soluble".
+
 ### § 2 — Kennzeichnung
 
 (1) Für die in der Anlage aufgeführten Erzeugnisse sind die dort genannten Bezeichnungen Bezeichnungen der Lebensmittel nach der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7) in der jeweils geltenden Fassung.
@@ -28,9 +30,17 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 
 2. flüssigem Zichorien-Extrakt, der mehr als 450 Gramm Zichorien-Extrakttrockenmasse
 
+in einem Kilogramm enthält, verwendet werden. Die Angabe nach Satz 1 ist in Verbindung mit der Bezeichnung des Lebensmittels anzugeben.
+
 (3) In der Anlage aufgeführte Erzeugnisse dürfen gewerbsmäßig nur in den Verkehr gebracht werden, wenn zusätzlich zu den nach der Verordnung (EU) Nr. 1169/2011 vorgeschriebenen Angaben gemäß Absatz 4 Satz 1 Nr. 1 und Satz 2 angegeben sind:
 
-1. das Wort "entkoffeiniert" beia)Rohkaffee und Röstkaffee, der höchstens ein Gramm Koffein in einem Kilogramm Kaffeetrockenmasse,b)festem, pastenförmigem und flüssigem Kaffee-Extrakt, der höchstens drei Gramm Koffein in einem Kilogramm Kaffee-Extrakttrockenmasse Rohkaffee und Röstkaffee, der höchstens ein Gramm Koffein in einem Kilogramm Kaffeetrockenmasse, festem, pastenförmigem und flüssigem Kaffee-Extrakt, der höchstens drei Gramm Koffein in einem Kilogramm Kaffee-Extrakttrockenmasse enthält,
+1. das Wort "entkoffeiniert" bei
+
+a) Rohkaffee und Röstkaffee, der höchstens ein Gramm Koffein in einem Kilogramm Kaffeetrockenmasse,
+
+b) festem, pastenförmigem und flüssigem Kaffee-Extrakt, der höchstens drei Gramm Koffein in einem Kilogramm Kaffee-Extrakttrockenmasse
+
+enthält,
 
 2. der Mindestgehalt an Kaffee-Extrakttrockenmasse in Gewichtshundertteilen bei pastenförmigem und flüssigem Kaffee-Extrakt,
 
@@ -41,6 +51,8 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 5. die Wörter "mit Zucker geröstet" bei flüssigem Kaffee-Extrakt und flüssigem Zichorien-Extrakt, wenn der Extrakt aus mit Zucker gebrannter Rohware gewonnen worden ist,
 
 6. die Wörter "mit Zucker", "mit Zuckerzusatz" oder "mit Zucker haltbar gemacht" bei flüssigem Kaffee-Extrakt und flüssigem Zichorien-Extrakt, wenn dem Extrakt Zucker nach dem Rösten der Rohware zugesetzt worden ist.
+
+Werden andere Zuckerarten als Saccharose verwendet, gilt Satz 1 Nr. 5 und 6 entsprechend mit der Maßgabe, dass statt des Wortes "Zucker" die betreffende Zuckerart anzugeben ist.
 
 (4) Für die Art und Weise der Kennzeichnung nach Absatz 3 gelten Artikel 8 Absatz 7, Artikel 12 Absatz 1 und 2 und Artikel 13 Absatz 1 bis 3 der Verordnung (EU) Nr. 1169/2011 und § 2 der Lebensmittelinformations-Durchführungsverordnung entsprechend. Die Angaben nach Absatz 3 Nummer 1, 5 und 6 sind im gleichen Sichtfeld wie die Bezeichnung des Lebensmittels anzubringen.
 
@@ -53,6 +65,8 @@ Gewerbsmäßig dürfen nicht in den Verkehr gebracht werden
 2. Röstkaffee, der mehr als zwei Gramm kaffeefremde Bestandteile in einem Kilogramm enthält, wenn er nicht als unverlesener Kaffee oder Ausschusskaffee kenntlich gemacht ist,
 
 3. Kaffee-Extrakte und Zichorien-Extrakte, die entgegen § 2 Abs. 2 Satz 1 mit der Angabe "konzentriert" versehen sind.
+
+Im Falle des Satzes 1 Nr. 2 bleiben der Gehalt an zugelassenen Lebensmittelzusatzstoffen in Röstkaffee und der Gehalt an Kandiermitteln in kandiertem Kaffee bei der Anwendung dieser Vorschrift unberücksichtigt.
 
 ### § 4 — Analysenmethoden
 
@@ -80,10 +94,42 @@ Bis zum 31. Dezember 2001 dürfen Erzeugnisse nach den bis zum Ablauf des 23. No
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 1 und § 2)
+### Anlage — (zu § 1 und § 2) Bezeichnungen und Begriffsbestimmungen
 
-1. a)Rohkaffee:der von der Frucht- und Samenschale befreite ungeröstete Samen von Pflanzen der Gattung Coffea; b)Röstkaffee, Kaffee:gerösteter Rohkaffee, ungemahlen oder gemahlen, mit einem Wassergehalt von höchstens 50 Gramm in einem Kilogramm. Rohkaffee: der von der Frucht- und Samenschale befreite ungeröstete Samen von Pflanzen der Gattung Coffea; Röstkaffee, Kaffee: gerösteter Rohkaffee, ungemahlen oder gemahlen, mit einem Wassergehalt von höchstens 50 Gramm in einem Kilogramm.
+Fundstelle des Originaltextes: BGBl. I 2001, 3109
 
-2. a)Kaffee-Extrakt, löslicher Kaffee-Extrakt, löslicher Kaffee, Instant-Kaffee:konzentriertes Erzeugnis, das mindestens 950 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; b)Kaffee-Extrakt in Pastenform, Kaffee-Extrakt-Paste:konzentriertes pastenförmiges Erzeugnis, das 700 bis 850 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; c)flüssiger Kaffee-Extrakt, Kaffee-Extrakt in flüssiger Form:konzentriertes flüssiges Erzeugnis, das 150 bis 550 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; es darf außerdem bis zu 120 Gramm ungebrannte oder gebrannte Zuckerarten in einem Kilogramm enthalten. Kaffee-Extrakt, löslicher Kaffee-Extrakt, löslicher Kaffee, Instant-Kaffee: konzentriertes Erzeugnis, das mindestens 950 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; Kaffee-Extrakt in Pastenform, Kaffee-Extrakt-Paste: konzentriertes pastenförmiges Erzeugnis, das 700 bis 850 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; flüssiger Kaffee-Extrakt, Kaffee-Extrakt in flüssiger Form: konzentriertes flüssiges Erzeugnis, das 150 bis 550 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; es darf außerdem bis zu 120 Gramm ungebrannte oder gebrannte Zuckerarten in einem Kilogramm enthalten. Diese Erzeugnisse werden durch Extraktion von geröstetem Kaffee unter ausschließlicher Verwendung von Wasser als Extraktionsmittel gewonnen und durch den Entzug von Wasser konzentriert. Neben unlöslichen Stoffen, die technisch nicht zu vermeiden sind, und aus dem Kaffee stammenden unlöslichen Ölen dürfen sie nur die löslichen und aromatischen Bestandteile des Kaffees enthalten.
+1. a) Rohkaffee:
 
-3. a)Zichorien-Extrakt, lösliche Zichorie, Instand-Zichorie:konzentriertes Erzeugnis, das mindestens 950 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; der Gehalt an nicht aus Zichorie stammender Trockenmasse darf 10 Gramm in einem Kilogramm nicht überschreiten; Zichorien-Extrakt, lösliche Zichorie, Instand-Zichorie: konzentriertes Erzeugnis, das mindestens 950 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; der Gehalt an nicht aus Zichorie stammender Trockenmasse darf 10 Gramm in einem Kilogramm nicht überschreiten; b) 2 Zichorien-Extrakt in Pastenform, Zichorien-Extrakt-Paste: konzentriertes pastenförmiges Erzeugnis, das 700 bis 850 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; der Gehalt an nicht aus Zichorie stammender Trockenmasse darf 10 Gramm in einem Kilogramm nicht überschreiten;c)flüssiger Zichorien-Extrakt, Zichorien-Extrakt in flüssiger Form:konzentriertes flüssiges Erzeugnis, das 250 bis 550 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; es darf außerdem bis zu 350 Gramm ungebrannte oder gebrannte Zuckerarten in einem Kilogramm enthalten. flüssiger Zichorien-Extrakt, Zichorien-Extrakt in flüssiger Form: konzentriertes flüssiges Erzeugnis, das 250 bis 550 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; es darf außerdem bis zu 350 Gramm ungebrannte oder gebrannte Zuckerarten in einem Kilogramm enthalten. Diese Erzeugnisse werden durch Extraktion von gerösteter Zichorie (Cichorium intybus L.), die zum Trocken und Rösten einwandfrei gereinigt ist und nicht für die Herstellung der Zichorie Witloof verwendet wird, unter ausschließlicher Verwendung von Wasser als Extraktionsmittel gewonnen und durch den Entzug von Wasser konzentriert.
+der von der Frucht- und Samenschale befreite ungeröstete Samen von Pflanzen der Gattung Coffea;
+
+b) Röstkaffee, Kaffee:
+
+gerösteter Rohkaffee, ungemahlen oder gemahlen, mit einem Wassergehalt von höchstens 50 Gramm in einem Kilogramm.
+
+2. a) Kaffee-Extrakt, löslicher Kaffee-Extrakt, löslicher Kaffee, Instant-Kaffee:
+
+konzentriertes Erzeugnis, das mindestens 950 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält;
+
+b) Kaffee-Extrakt in Pastenform, Kaffee-Extrakt-Paste:
+
+konzentriertes pastenförmiges Erzeugnis, das 700 bis 850 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält;
+
+c) flüssiger Kaffee-Extrakt, Kaffee-Extrakt in flüssiger Form:
+
+konzentriertes flüssiges Erzeugnis, das 150 bis 550 Gramm Kaffee-Extrakttrockenmasse in einem Kilogramm enthält; es darf außerdem bis zu 120 Gramm ungebrannte oder gebrannte Zuckerarten in einem Kilogramm enthalten.
+
+Diese Erzeugnisse werden durch Extraktion von geröstetem Kaffee unter ausschließlicher Verwendung von Wasser als Extraktionsmittel gewonnen und durch den Entzug von Wasser konzentriert. Neben unlöslichen Stoffen, die technisch nicht zu vermeiden sind, und aus dem Kaffee stammenden unlöslichen Ölen dürfen sie nur die löslichen und aromatischen Bestandteile des Kaffees enthalten.
+
+3. a) Zichorien-Extrakt, lösliche Zichorie, Instand-Zichorie:
+
+konzentriertes Erzeugnis, das mindestens 950 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; der Gehalt an nicht aus Zichorie stammender Trockenmasse darf 10 Gramm in einem Kilogramm nicht überschreiten;
+
+b) 2 Zichorien-Extrakt in Pastenform, Zichorien-Extrakt-Paste:
+
+konzentriertes pastenförmiges Erzeugnis, das 700 bis 850 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; der Gehalt an nicht aus Zichorie stammender Trockenmasse darf 10 Gramm in einem Kilogramm nicht überschreiten;
+
+c) flüssiger Zichorien-Extrakt, Zichorien-Extrakt in flüssiger Form:
+
+konzentriertes flüssiges Erzeugnis, das 250 bis 550 Gramm Zichorien-Extrakttrockenmasse in einem Kilogramm enthält; es darf außerdem bis zu 350 Gramm ungebrannte oder gebrannte Zuckerarten in einem Kilogramm enthalten.
+
+Diese Erzeugnisse werden durch Extraktion von gerösteter Zichorie (Cichorium intybus L.), die zum Trocken und Rösten einwandfrei gereinigt ist und nicht für die Herstellung der Zichorie Witloof verwendet wird, unter ausschließlicher Verwendung von Wasser als Extraktionsmittel gewonnen und durch den Entzug von Wasser konzentriert.

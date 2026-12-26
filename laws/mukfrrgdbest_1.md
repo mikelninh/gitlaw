@@ -1,6 +1,4 @@
-# Erste Durchführungsbestimmung zum Gesetz über den Mutter- und
-Kinderschutz und die Rechte der Frau - Ausstellung von Ausweisen für Schwangere
-und Wöchnerinnen
+# Erste Durchführungsbestimmung zum Gesetz über den Mutter- und Kinderschutz und die Rechte der Frau - Ausstellung von Ausweisen für Schwangere und Wöchnerinnen
 
 **Abkürzung:** MuKFrRGDBest 1
 **Ausfertigungsdatum:** 1953-02-10
@@ -44,6 +42,8 @@ Bei mißbräuchlicher Benutzung kann der Ausweis durch die Abteilung Gesundheits
 Diese Durchführungsbestimmung tritt mit ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Ministerium für Gesundheitswesen
 
 ### Anlage
 

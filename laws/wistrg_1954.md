@@ -2,12 +2,12 @@
 
 **Abkürzung:** WiStrG 1954
 **Ausfertigungsdatum:** 1954-07-09
-**Stand:** Neugefasst durch Bek. v. 3.6.1975 I 1313;
+**Stand:** zuletzt geändert durch Art. 2 G v. 19.10.2026 I Nr. 314
+**Hinweis:** Neugefasst durch Bek. v. 3.6.1975 I 1313;
 
 ---
 
-## Erster Abschnitt: Ahndung von Zuwiderhandlungen
-im Bereich des Wirtschaftsrechts
+## Erster Abschnitt: Ahndung von Zuwiderhandlungen im Bereich des Wirtschaftsrechts
 
 ### § 1 — Strafbare Verstöße gegen Sicherstellungsvorschriften
 
@@ -21,13 +21,25 @@ im Bereich des Wirtschaftsrechts
 
 4. § 28 des Wassersicherstellungsgesetzes
 
+begeht, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
+
 (2) Der Versuch ist strafbar.
 
 (3) In besonders schweren Fällen ist die Strafe Freiheitsstrafe nicht unter sechs Monaten. Ein besonders schwerer Fall liegt in der Regel vor, wenn
 
-1. durch die Handlunga)die Versorgung, sei es auch nur auf einem bestimmten Gebiet in einem örtlichen Bereich, schwer gefährdet wird oder b)das Leben oder die Freiheit eines anderen gefährdet wird oder eine Maßnahme nicht rechtzeitig getroffen werden kann, die erforderlich ist, um eine gegenwärtige Gefahr für das Leben oder die Freiheit eines anderen abzuwenden, oder die Versorgung, sei es auch nur auf einem bestimmten Gebiet in einem örtlichen Bereich, schwer gefährdet wird oder das Leben oder die Freiheit eines anderen gefährdet wird oder eine Maßnahme nicht rechtzeitig getroffen werden kann, die erforderlich ist, um eine gegenwärtige Gefahr für das Leben oder die Freiheit eines anderen abzuwenden, oder
+1. durch die Handlung
 
-2. der Tätera)bei Begehung der Tat eine einflußreiche Stellung im Wirtschaftsleben oder in der Wirtschaftsverwaltung zur Erzielung von bedeutenden Vermögensvorteilen gröblich mißbraucht, b)eine außergewöhnliche Mangellage bei der Versorgung mit Sachen oder Leistungen des lebenswichtigen Bedarfs zur Erzielung von bedeutenden Vermögensvorteilen gewissenlos ausnutzt oder c)gewerbsmäßig zur Erzielung von hohen Gewinnen handelt. bei Begehung der Tat eine einflußreiche Stellung im Wirtschaftsleben oder in der Wirtschaftsverwaltung zur Erzielung von bedeutenden Vermögensvorteilen gröblich mißbraucht, eine außergewöhnliche Mangellage bei der Versorgung mit Sachen oder Leistungen des lebenswichtigen Bedarfs zur Erzielung von bedeutenden Vermögensvorteilen gewissenlos ausnutzt oder gewerbsmäßig zur Erzielung von hohen Gewinnen handelt.
+a) die Versorgung, sei es auch nur auf einem bestimmten Gebiet in einem örtlichen Bereich, schwer gefährdet wird oder
+
+b) das Leben oder die Freiheit eines anderen gefährdet wird oder eine Maßnahme nicht rechtzeitig getroffen werden kann, die erforderlich ist, um eine gegenwärtige Gefahr für das Leben oder die Freiheit eines anderen abzuwenden, oder
+
+2. der Täter
+
+a) bei Begehung der Tat eine einflußreiche Stellung im Wirtschaftsleben oder in der Wirtschaftsverwaltung zur Erzielung von bedeutenden Vermögensvorteilen gröblich mißbraucht,
+
+b) eine außergewöhnliche Mangellage bei der Versorgung mit Sachen oder Leistungen des lebenswichtigen Bedarfs zur Erzielung von bedeutenden Vermögensvorteilen gewissenlos ausnutzt oder
+
+c) gewerbsmäßig zur Erzielung von hohen Gewinnen handelt.
 
 (4) Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.
 
@@ -56,6 +68,8 @@ im Bereich des Wirtschaftsrechts
 3. Zahlungs- oder Lieferungsbedingungen oder
 
 4. andere der Preisbildung oder dem Preisschutz dienende Maßnahmen
+
+oder einer auf Grund einer solchen Rechtsvorschrift ergangenen vollziehbaren Verfügung zuwiderhandelt, soweit die Rechtsvorschrift für einen bestimmten Tatbestand auf diese Vorschrift verweist. Die Verweisung ist nicht erforderlich, soweit § 16 dies bestimmt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu fünfundzwanzigtausend Euro geahndet werden.
 
@@ -88,6 +102,8 @@ Ist eine Zuwiderhandlung im Sinne der §§ 1 bis 4 begangen worden, so können
 1. Gegenstände, auf die sich die Tat bezieht, und
 
 2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden.
 
 ### § 8 — Abführung des Mehrerlöses
 

@@ -1,5 +1,4 @@
-# Zweite Verordnung zur Anpassung der Renten und zu den maßgeblichen
-Rechengrößen in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
+# Zweite Verordnung zur Anpassung der Renten und zu den maßgeblichen Rechengrößen in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
 
 **Abkürzung:** RAV 2
 **Ausfertigungsdatum:** 1991-06-19
@@ -14,6 +13,14 @@ Auf Grund der
 - Anlage I Kapitel VIII Sachgebiet F Abschnitt III Nr. 1 Buchstabe c Satz 2 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1046) und der
 
 - Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 1 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1213) und § 42 Abs. 2 des Gesetzes über die Sozialversicherung vom 28. Juni 1990 (GBl. I Nr. 38 S. 486)
+
+verordnet der Bundesminister für Arbeit und Sozialordnung und auf Grund der
+
+- Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 8 Buchstabe d des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1213) und § 19 des Rentenangleichungsgesetzes vom 28. Juni 1990 (GBl. I Nr. 38 S. 495) und der
+
+- Anlage II Kapitel VIII Sachgebiet H Abschnitt III Nr. 9 Buchstabe f des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1216)
+
+verordnet die Bundesregierung:
 
 ### § 1 — Bezugsgröße
 
@@ -47,15 +54,40 @@ Die sich nach den §§ 4 und 5 ergebenden Erhöhungsbeträge werden auf den Sozi
 
 (1) Anpassungsbeträge nach den §§ 4 und 5 werden auf gleichartige zusätzliche Versorgungen in Höhe des Betrages angerechnet, um den sie zusammen mit den bisherigen Zahlbeträgen der Rente und der gleichartigen zusätzlichen Versorgung den nach Absatz 2 maßgebenden Grenzwert überschreiten.
 
+(2) Die Grenzwerte betragen für
+
+| 1. | Versicherte | 1.500 DM, |
+| --- | --- | --- |
+| 2. | Witwen oder Witwer | 900 DM, |
+| 3. | Vollwaisen | 600 DM, |
+| 4. | Halbwaisen | 450 DM. |
+
 ### § 9 — Renten mit Sonderversorgung
 
 (1) Renten, die wegen Bezugs einer Sonderversorgung nicht anzugleichen waren, werden nach den Bestimmungen des Ersten und Zweiten Abschnitts des Rentenangleichungsgesetzes angeglichen und nach den Bestimmungen der 1. Rentenanpassungsverordnung sowie dieser Verordnung angepaßt.
 
 (2) Für Bezugszeiten vom 1. Juli 1990 bis zum 30. Juni 1991 wird an die Berechtigten ein sich nach Absatz 1 ergebender Erhöhungsbetrag nachgezahlt. Die Nachzahlung eines Erhöhungsbetrages nach Absatz 1 unterbleibt, soweit die Berechtigten einen Sozialzuschlag erhalten haben.
 
-### § 10 — Berechnung der in der Zeit vom 1. Juli 1991
-bis 31. Dezember 1991 entstehenden Rentenansprüche
-aus der Rentenversicherung
+### § 10 — Berechnung der in der Zeit vom 1. Juli 1991 bis 31. Dezember 1991 entstehenden Rentenansprüche aus der Rentenversicherung
+
+In der Zeit vom 1. Juli 1991 bis 31. Dezember 1991 entstehende Rentenansprüche sind nach den sonst maßgebenden Vorschriften zu ermitteln und nach der 1. Rentenanpassungsverordnung sowie dieser Verordnung anzupassen. Für sie gelten anstelle der in der Anlage zum Rentenangleichungsgesetz enthaltenen Prozentsätze folgende Prozentsätze:
+
+| Arbeitsjahre | Prozentsatz |
+| --- | --- |
+| 51 und mehr | 14,18 |
+| 50 | 13,13 |
+| 49 | 11,89 |
+| 48 | 10,79 |
+| 47 | 9,50 |
+| 46 | 8,35 |
+| 45 | 7,01 |
+| 44 | 5,81 |
+| 43 | 4,41 |
+| 42 | 3,16 |
+| 41 | 1,71 |
+| 40 | 0,39 |
+| 39 | 0,59 |
+| unter 39 | 0,00 |
 
 ### § 11 — Inkrafttreten
 

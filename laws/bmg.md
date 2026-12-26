@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMG
 **Ausfertigungsdatum:** 2013-05-03
-**Stand:** Zuletzt geändert durch Art. 12 G v. 22.12.2025 I Nr. 370
+**Stand:** Zuletzt geändert durch Art. 10 G v. 22.7.2026 I Nr. 222
 
 ---
 
@@ -44,7 +44,25 @@ Meldebehörden sind die durch Landesrecht dazu bestimmten Behörden.
 
 8. die Identifikationsnummer nach § 139b der Abgabenordnung,
 
-9. zum gesetzlichen Vertreter a)Familienname,b)Vornamen,c)Doktorgrad,d)Anschrift,e)Geburtsdatum,f)Geschlecht,g)Sterbedatum sowieh)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Doktorgrad, Anschrift, Geburtsdatum, Geschlecht, Sterbedatum sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+9. zum gesetzlichen Vertreter
+
+a) Familienname,
+
+b) Vornamen,
+
+c) Doktorgrad,
+
+d) Anschrift,
+
+e) Geburtsdatum,
+
+f) Geschlecht,
+
+g) Sterbedatum,
+
+h) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 sowie
+
+i) die Identifikationsnummer nach § 139b der Abgabenordnung,
 
 10. derzeitige Staatsangehörigkeiten,
 
@@ -56,9 +74,45 @@ Meldebehörden sind die durch Landesrecht dazu bestimmten Behörden.
 
 14. Familienstand, bei Verheirateten oder Lebenspartnern zusätzlich Datum und Ort der Eheschließung oder der Begründung der Lebenspartnerschaft sowie bei Eheschließung oder Begründung der Lebenspartnerschaft im Ausland auch den Staat,
 
-15. zum Ehegatten oder Lebenspartner a)Familienname,b)Vornamen,c)Geburtsname,d)Doktorgrad,e)Geburtsdatum,f)Geschlecht,g)derzeitige Anschriften im Zuständigkeitsbereich der Meldebehörde sowie Anschrift der letzten alleinigen Wohnung oder Hauptwohnung außerhalb des Zuständigkeitsbereichs der Meldebehörde,h)Sterbedatum sowiei)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Geburtsname, Doktorgrad, Geburtsdatum, Geschlecht, derzeitige Anschriften im Zuständigkeitsbereich der Meldebehörde sowie Anschrift der letzten alleinigen Wohnung oder Hauptwohnung außerhalb des Zuständigkeitsbereichs der Meldebehörde, Sterbedatum sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+15. zum Ehegatten oder Lebenspartner
 
-16. zu minderjährigen Kindern a)Familienname,b)Vornamen,c)Geburtsdatum,d)Geschlecht,e)Anschrift im Inland,f)Sterbedatum,g)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Geburtsdatum, Geschlecht, Anschrift im Inland, Sterbedatum, Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+a) Familienname,
+
+b) Vornamen,
+
+c) Geburtsname,
+
+d) Doktorgrad,
+
+e) Geburtsdatum,
+
+f) Geschlecht,
+
+g) derzeitige Anschriften im Zuständigkeitsbereich der Meldebehörde sowie Anschrift der letzten alleinigen Wohnung oder Hauptwohnung außerhalb des Zuständigkeitsbereichs der Meldebehörde,
+
+h) Sterbedatum,
+
+i) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 sowie
+
+j) die Identifikationsnummer nach § 139b der Abgabenordnung,
+
+16. zu minderjährigen Kindern
+
+a) Familienname,
+
+b) Vornamen,
+
+c) Geburtsdatum,
+
+d) Geschlecht,
+
+e) Anschrift im Inland,
+
+f) Sterbedatum,
+
+g) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 sowie
+
+h) die Identifikationsnummer nach § 139b der Abgabenordnung,
 
 17. Ausstellungsbehörde, Ausstellungsdatum, letzter Tag der Gültigkeitsdauer und Seriennummer des Personalausweises, vorläufigen Personalausweises oder Ersatz-Personalausweises, des anerkannten Passes oder Passersatzpapiers, Ausstellungsbehörde, letzter Tag der Gültigkeitsdauer und Seriennummer der eID-Karte sowie Sperrkennwort und Sperrsumme des Personalausweises und der eID-Karte,
 
@@ -70,25 +124,49 @@ Meldebehörden sind die durch Landesrecht dazu bestimmten Behörden.
 
 (2) Über die in Absatz 1 genannten Daten hinaus speichern die Meldebehörden folgende Daten sowie die zum Nachweis ihrer Richtigkeit erforderlichen Hinweise im Melderegister:
 
-1. für die Vorbereitung und Durchführung von Wahlen und Abstimmungen auf staatlicher und kommunaler Ebene die Tatsache, dass die betroffene Person a)von der Wahlberechtigung oder der Wählbarkeit ausgeschlossen ist,b)als Unionsbürger (§ 6 Absatz 3 Satz 1 des Europawahlgesetzes) bei der Wahl des Europäischen Parlaments von Amts wegen in ein Wählerverzeichnis im Inland einzutragen ist; ebenfalls zu speichern ist die Gebietskörperschaft oder der Wahlkreis im Herkunftsmitgliedstaat, wo die betroffene Person zuletzt in ein Wählerverzeichnis eingetragen war,c)(weggefallen) von der Wahlberechtigung oder der Wählbarkeit ausgeschlossen ist, als Unionsbürger (§ 6 Absatz 3 Satz 1 des Europawahlgesetzes) bei der Wahl des Europäischen Parlaments von Amts wegen in ein Wählerverzeichnis im Inland einzutragen ist; ebenfalls zu speichern ist die Gebietskörperschaft oder der Wahlkreis im Herkunftsmitgliedstaat, wo die betroffene Person zuletzt in ein Wählerverzeichnis eingetragen war, (weggefallen)
+1. für die Vorbereitung und Durchführung von Wahlen und Abstimmungen auf staatlicher und kommunaler Ebene die Tatsache, dass die betroffene Person
 
-2. für das Verfahren zur Bildung und Anwendung der elektronischen Lohnsteuerabzugsmerkmale nach § 39e Absatz 2 Satz 2 und 3 des Einkommensteuergesetzes a)die Zugehörigkeit zu einer steuererhebenden Religionsgesellschaft sowie das Datum des Eintritts und Austritts,b)den Familienstand,c)das Datum der Begründung oder Auflösung der Ehe oder Lebenspartnerschaft sowied)die Identifikationsnummern oder die Vorläufigen Bearbeitungsmerkmale aa)des Ehegatten oder Lebenspartners,bb)der minderjährigen Kinder, die ihre alleinige Wohnung oder ihre Hauptwohnung im Zuständigkeitsbereich derselben Meldebehörde haben, die Zugehörigkeit zu einer steuererhebenden Religionsgesellschaft sowie das Datum des Eintritts und Austritts, den Familienstand, das Datum der Begründung oder Auflösung der Ehe oder Lebenspartnerschaft sowie die Identifikationsnummern oder die Vorläufigen Bearbeitungsmerkmale aa)des Ehegatten oder Lebenspartners,bb)der minderjährigen Kinder, die ihre alleinige Wohnung oder ihre Hauptwohnung im Zuständigkeitsbereich derselben Meldebehörde haben, des Ehegatten oder Lebenspartners, der minderjährigen Kinder, die ihre alleinige Wohnung oder ihre Hauptwohnung im Zuständigkeitsbereich derselben Meldebehörde haben,
+a) von der Wahlberechtigung oder der Wählbarkeit ausgeschlossen ist,
+
+b) als Unionsbürger (§ 6 Absatz 3 Satz 1 des Europawahlgesetzes) bei der Wahl des Europäischen Parlaments von Amts wegen in ein Wählerverzeichnis im Inland einzutragen ist; ebenfalls zu speichern ist die Gebietskörperschaft oder der Wahlkreis im Herkunftsmitgliedstaat, wo die betroffene Person zuletzt in ein Wählerverzeichnis eingetragen war,
+
+c) (weggefallen)
+
+2. für das Verfahren zur Bildung und Anwendung der elektronischen Lohnsteuerabzugsmerkmale nach § 39e Absatz 2 Satz 2 und 3 des Einkommensteuergesetzes
+
+a) die Zugehörigkeit zu einer steuererhebenden Religionsgesellschaft sowie das Datum des Eintritts und Austritts,
+
+b) den Familienstand sowie
+
+c) das Datum der Begründung oder Auflösung der Ehe oder Lebenspartnerschaft,
 
 3. für Zwecke der Vergabe der Identifikationsnummer nach § 139b der Abgabenordnung bis zu deren Speicherung im Melderegister das Vorläufige Bearbeitungsmerkmal nach § 139b Absatz 6 Satz 2 der Abgabenordnung,
 
 4. für die Ausstellung von Pässen und Ausweisen die Tatsache, dass Passversagungsgründe vorliegen, ein Pass versagt oder entzogen oder eine Anordnung nach § 6 Absatz 7, § 6a Absatz 1 oder § 6a Absatz 2 des Personalausweisgesetzes getroffen worden ist,
 
-5. (weggefallen)
+5. für staatsangehörigkeitsrechtliche Verfahren
 
-6. (weggefallen)
+die Tatsache, dass die deutsche Staatsangehörigkeit nach § 4 Absatz 3 oder § 40b des Staatsangehörigkeitsgesetzes erworben wurde und nach § 29 des Staatsangehörigkeitsgesetzes ein Verlust der deutschen Staatsangehörigkeit eintreten kann,
 
-7. für waffenrechtliche Verfahren die Tatsache, dass eine waffenrechtliche Erlaubnis erteilt oder ein Waffenbesitzverbot erlassen worden ist, sowie die jeweilige Behörde, die diese Tatsache mitteilt, mit Angabe des Datums, an dem die waffenrechtliche Erlaubnis erstmals erteilt oder das Waffenbesitzverbot erlassen worden ist,
+6. für Zwecke der Suchdienste
 
-8. für sprengstoffrechtliche Verfahren die Tatsache, dass eine sprengstoffrechtliche Erlaubnis oder ein Befähigungsschein nach § 20 des Sprengstoffgesetzes erteilt worden ist, sowie die Behörde, die diese Tatsache mitteilt, mit Angabe des Datums der erstmaligen Erteilung,
+die Anschrift vom 1. September 1939 derjenigen Einwohner, die aus den in § 1 Absatz 2 Nummer 3 des Bundesvertriebenengesetzes bezeichneten Gebieten stammen,
 
-9. zur Beantwortung von Aufenthaltsanfragen anderer Behörden und sonstiger öffentlicher Stellen, wenn der Einwohner die Wohnung aufgegeben hat und der Meldebehörde eine neue Wohnung nicht bekannt ist, das Ersuchen um Datenübermittlung mit dem Datum der Anfrage und der Angabe der anfragenden Stelle für die Dauer von bis zu zwei Jahren,
+7. für waffenrechtliche Verfahren
 
-10. für die Prüfung, ob die von der meldepflichtigen Person gemachten Angaben richtig sind, und zur Gewährleistung der Auskunftsrechte in § 19 Absatz 1 Satz 3 und § 50 Absatz 4 den Namen und die Anschrift des Eigentümers der Wohnung und, wenn dieser nicht selbst Wohnungsgeber ist, den Namen des Eigentümers der Wohnung sowie den Namen und die Anschrift des Wohnungsgebers.
+die Tatsache, dass eine waffenrechtliche Erlaubnis erteilt oder ein Waffenbesitzverbot erlassen worden ist, sowie die jeweilige Behörde, die diese Tatsache mitteilt, mit Angabe des Datums, an dem die waffenrechtliche Erlaubnis erstmals erteilt oder das Waffenbesitzverbot erlassen worden ist,
+
+8. für sprengstoffrechtliche Verfahren
+
+die Tatsache, dass eine sprengstoffrechtliche Erlaubnis oder ein Befähigungsschein nach § 20 des Sprengstoffgesetzes erteilt worden ist, sowie die Behörde, die diese Tatsache mitteilt, mit Angabe des Datums der erstmaligen Erteilung,
+
+9. zur Beantwortung von Aufenthaltsanfragen anderer Behörden und sonstiger öffentlicher Stellen, wenn der Einwohner die Wohnung aufgegeben hat und der Meldebehörde eine neue Wohnung nicht bekannt ist,
+
+das Ersuchen um Datenübermittlung mit dem Datum der Anfrage und der Angabe der anfragenden Stelle für die Dauer von bis zu zwei Jahren,
+
+10. für die Prüfung, ob die von der meldepflichtigen Person gemachten Angaben richtig sind, und zur Gewährleistung der Auskunftsrechte in § 19 Absatz 1 Satz 3 und § 50 Absatz 4
+
+den Namen und die Anschrift des Eigentümers der Wohnung und, wenn dieser nicht selbst Wohnungsgeber ist, den Namen des Eigentümers der Wohnung sowie den Namen und die Anschrift des Wohnungsgebers.
 
 ### § 4 — Ordnungsmerkmale
 
@@ -111,6 +189,8 @@ Meldebehörden sind die durch Landesrecht dazu bestimmten Behörden.
 1. die in § 3 Absatz 2 Nummer 1 genannten Daten nur an die Stellen übermittelt werden dürfen, die für die Vorbereitung und Durchführung der dort genannten Wahlen und Abstimmungen zuständig sind, und
 
 2. die in § 3 Absatz 2 Nummer 2 und 3 genannten Daten nur an das Bundeszentralamt für Steuern übermittelt werden dürfen. Das in § 3 Absatz 2 Nummer 2 Buchstabe c genannte Datum zur Auflösung der Ehe oder Lebenspartnerschaft darf auch an die amtliche Statistik übermittelt werden.
+
+Die in Satz 2 Nummer 1 und 2 genannten Daten dürfen nach § 33 auch an die Meldebehörden übermittelt werden.
 
 ### § 6 — Richtigkeit und Vollständigkeit des Melderegisters
 
@@ -150,11 +230,13 @@ Schutzwürdige Interessen der betroffenen Person dürfen durch die Verarbeitung 
 
 (1) Das Recht auf Auskunft der betroffenen Person über die Kategorien der übermittelten Daten und über die Empfänger der Daten nach Artikel 15 Absatz 1 Buchstabe b und c der Verordnung (EU) 2016/679 besteht nicht, wenn
 
-1. eine nicht automatisierte Melderegisterauskunft nach den §§ 46 und 50 Absatz 1 bis 3 erfolgt ist,
+1. eine nicht automatisierte Melderegisterauskunft nach den §§ 46 und 50 Absatz 1 und 2 erfolgt ist,
 
 2. eine nicht automatisierte Datenübermittlung nach § 34 oder eine nicht automatisierte Datenweitergabe nach § 37 Absatz 1 erfolgt ist oder
 
 3. die abrufende Stelle eine der in § 34 Absatz 4 Satz 1 genannten Behörden ist.
+
+Auskunft über automatisierte Melderegisterauskünfte und über Datenübermittlungen im automatisierten Abrufverfahren durch öffentliche Stellen wird nur innerhalb der Frist zur Aufbewahrung der Protokolldaten nach § 40 Absatz 5 erteilt.
 
 (2) Das Recht auf Auskunft der betroffenen Person nach Artikel 15 der Verordnung (EU) 2016/679 besteht nicht,
 
@@ -164,7 +246,15 @@ Schutzwürdige Interessen der betroffenen Person dürfen durch die Verarbeitung 
 
 3. soweit es sich um Daten zum gesetzlichen Vertreter, Ehegatten, Lebenspartner oder zu minderjährigen Kindern handelt und für diesen Personenkreis eine Auskunftssperre nach § 51 oder ein bedingter Sperrvermerk nach § 52 gespeichert ist oder
 
-4. wenn das Interesse der betroffenen Person an der Auskunftserteilung zurücktreten muss, weil a)die Auskunft die ordnungsgemäße Erfüllung der Aufgaben im Sinne des Artikels 23 Absatz 1 Buchstabe e der Verordnung (EU) 2016/679, die in der Zuständigkeit der Meldebehörde liegen, gefährden würde,b)die Auskunft die öffentliche Sicherheit oder Ordnung gefährden oder sich sonst nachteilig auf das Wohl des Bundes oder eines Landes auswirken würde,c)die Auskunft strafrechtliche Ermittlungen gefährden würde oderd)die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheim gehalten werden müssen. die Auskunft die ordnungsgemäße Erfüllung der Aufgaben im Sinne des Artikels 23 Absatz 1 Buchstabe e der Verordnung (EU) 2016/679, die in der Zuständigkeit der Meldebehörde liegen, gefährden würde, die Auskunft die öffentliche Sicherheit oder Ordnung gefährden oder sich sonst nachteilig auf das Wohl des Bundes oder eines Landes auswirken würde, die Auskunft strafrechtliche Ermittlungen gefährden würde oder die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheim gehalten werden müssen.
+4. wenn das Interesse der betroffenen Person an der Auskunftserteilung zurücktreten muss, weil
+
+a) die Auskunft die ordnungsgemäße Erfüllung der Aufgaben im Sinne des Artikels 23 Absatz 1 Buchstabe e der Verordnung (EU) 2016/679, die in der Zuständigkeit der Meldebehörde liegen, gefährden würde,
+
+b) die Auskunft die öffentliche Sicherheit oder Ordnung gefährden oder sich sonst nachteilig auf das Wohl des Bundes oder eines Landes auswirken würde,
+
+c) die Auskunft strafrechtliche Ermittlungen gefährden würde oder
+
+d) die Daten oder die Tatsache ihrer Speicherung nach einer Rechtsvorschrift oder ihrem Wesen nach, insbesondere wegen der überwiegenden berechtigten Interessen eines Dritten, geheim gehalten werden müssen.
 
 (3) Die Auskunft über die Herkunft von Daten ist nur mit Zustimmung der übermittelnden Stellen zulässig, wenn diese der Meldebehörde übermittelt worden sind von
 
@@ -186,6 +276,8 @@ Schutzwürdige Interessen der betroffenen Person dürfen durch die Verarbeitung 
 
 9. den Finanzbehörden, soweit sie strafverfolgend tätig sind.
 
+Dies gilt entsprechend für die Auskunft über den Empfänger der Daten, soweit sie an die in Satz 1 genannten Behörden übermittelt worden sind. Die Zustimmung darf nur unter den in den Absätzen 1 und 2 bezeichneten Voraussetzungen versagt werden.
+
 (4) Die Ablehnung der Auskunftserteilung bedarf einer Begründung nicht, soweit durch die Mitteilung der tatsächlichen und rechtlichen Gründe, auf die die Entscheidung gestützt wird, der mit der Auskunftsverweigerung verfolgte Zweck gefährdet würde. In diesem Fall ist die betroffene Person darauf hinzuweisen, dass sie sich an die Stelle wenden kann, die für die Kontrolle der Einhaltung der Datenschutzbestimmungen bei der Meldebehörde zuständig ist. Die Mitteilung dieser Stelle an die betroffene Person darf keine Rückschlüsse auf den Erkenntnisstand des Verantwortlichen zulassen, sofern dieser nicht einer weitergehenden Auskunft zustimmt.
 
 (5) Wird der betroffenen Person keine Auskunft erteilt, so ist die Auskunft auf ihr Verlangen der in Absatz 4 Satz 2 bezeichneten Stelle zu erteilen. Stellt die jeweils zuständige oberste Landesbehörde im Einzelfall fest, dass dadurch die Sicherheit des Bundes oder eines Landes gefährdet würde, erhält der Landesbeauftragte für den Datenschutz persönlich Auskunft.
@@ -202,7 +294,17 @@ Hat die Meldebehörde die Daten auf Antrag der betroffenen Person nach Artikel 1
 
 1. die betroffene Person in die Verarbeitung der Daten eingewilligt hat,
 
-2. die Verarbeitung der Daten unerlässlich ist a)zu wissenschaftlichen Zwecken,b)zur Behebung einer bestehenden Beweisnot,c)zur Erfüllung der Aufgaben der in § 34 Absatz 4 Satz 1 genannten Behörden,d)für Wahlzwecke nach § 3 Absatz 2 Nummer 1,e)zur Durchführung des staatsangehörigkeitsrechtlichen Verfahrens nach § 30 des Staatsangehörigkeitsgesetzes oder zu wissenschaftlichen Zwecken, zur Behebung einer bestehenden Beweisnot, zur Erfüllung der Aufgaben der in § 34 Absatz 4 Satz 1 genannten Behörden, für Wahlzwecke nach § 3 Absatz 2 Nummer 1, zur Durchführung des staatsangehörigkeitsrechtlichen Verfahrens nach § 30 des Staatsangehörigkeitsgesetzes oder
+2. die Verarbeitung der Daten unerlässlich ist
+
+a) zu wissenschaftlichen Zwecken,
+
+b) zur Behebung einer bestehenden Beweisnot,
+
+c) zur Erfüllung der Aufgaben der in § 34 Absatz 4 Satz 1 genannten Behörden,
+
+d) für Wahlzwecke nach § 3 Absatz 2 Nummer 1,
+
+e) zur Durchführung des staatsangehörigkeitsrechtlichen Verfahrens nach § 30 des Staatsangehörigkeitsgesetzes oder
 
 3. die Daten nach Absatz 1 mit Ausnahme der Daten nach § 3 Absatz 1 Nummer 18 als Auswahldaten nach Maßgabe des § 38 Absatz 1 bis 3 verarbeitet werden.
 
@@ -249,6 +351,8 @@ Die §§ 13 und 14 gelten entsprechend für Hinweise, die gespeichert werden, um
 4. Geburtsdatum,
 
 5. derzeitige Anschriften, gekennzeichnet nach Haupt- und Nebenwohnung.
+
+Hierzu hat die meldepflichtige Person Familienname, Vornamen, Geburtsdatum sowie die Anschrift der derzeitigen Haupt- oder alleinigen Wohnung zu übermitteln.
 
 (2) Auf Antrag der betroffenen Person kann die Meldebescheinigung zusätzlich zu den Daten nach Absatz 1 Satz 2 Daten nach § 3 Absatz 1 Nummer 2, 5 bis 16, 17 mit Ausnahme des Sperrkennworts und der Sperrsumme des Personalausweises und der eID-Karte sowie die Tatsache, dass ein Sterbedatum nicht gespeichert ist, enthalten.
 
@@ -314,9 +418,9 @@ Wohnung im Sinne dieses Gesetzes ist jeder umschlossene Raum, der zum Wohnen ode
 
 ### § 23 — Erfüllung der allgemeinen Meldepflicht
 
-(1) Soweit nachstehend nicht etwas anderes bestimmt ist, hat die meldepflichtige Person einen Meldeschein auszufüllen, zu unterschreiben und der Meldebehörde zusammen mit dem Personalausweis, dem vorläufigen Personalausweis, dem Ersatz-Personalausweis, dem anerkannten und gültigen Pass oder Passersatzpapier sowie der Bestätigung des Wohnungsgebers oder dem entsprechenden Zuordnungsmerkmal nach § 19 Absatz 4 Satz 1 vorzulegen. Wird das Melderegister automatisiert geführt, kann von dem Ausfüllen des Meldescheins abgesehen werden, wenn die meldepflichtige Person persönlich bei der Meldebehörde erscheint und auf einem Ausdruck die Richtigkeit und Vollständigkeit der bei ihr erhobenen Daten durch ihre Unterschrift bestätigt.
+(1) Soweit nachstehend nicht etwas anderes bestimmt ist, hat die meldepflichtige Person einen Meldeschein auszufüllen, zu unterschreiben und der Meldebehörde zusammen mit dem Personalausweis, dem vorläufigen Personalausweis, dem Ersatz-Personalausweis, dem anerkannten und gültigen Pass oder Passersatzpapier sowie der Bestätigung des Wohnungsgebers oder dem entsprechenden Zuordnungsmerkmal nach § 19 Absatz 4 Satz 1 vorzulegen. Wird das Melderegister automatisiert geführt, kann von dem Ausfüllen des Meldescheins abgesehen werden, wenn die meldepflichtige Person persönlich bei der Meldebehörde erscheint und die Richtigkeit und Vollständigkeit der bei ihr erhobenen Daten durch ihre Unterschrift oder elektronisch bestätigt.
 
-(2) Die Meldebehörde des neuen Wohnortes (Zuzugsmeldebehörde) ist verpflichtet, der meldepflichtigen Person die Daten der Wegzugsmeldebehörde nach § 3 Absatz 1 Nummer 1 bis 18 und Absatz 2 Nummer 4 vorzulegen (vorausgefüllter Meldeschein). Daten zum gesetzlichen Vertreter, Ehegatten, Lebenspartner oder zu minderjährigen Kindern, für die eine Auskunftssperre nach § 51 oder ein bedingter Sperrvermerk nach § 52 gespeichert ist, dürfen nicht in dem vorausgefüllten Meldeschein enthalten sein. Die meldepflichtige Person hat die übermittelten Angaben auf ihre Richtigkeit zu prüfen, unzutreffende Angaben zu berichtigen und fehlende Angaben zu ergänzen. Sie hat den aktualisierten vorausgefüllten Meldeschein bei der Zuzugsmeldebehörde unterschrieben einzureichen. Im Fall, dass ein vorausgefüllter Meldeschein nicht erstellt werden kann, hat die meldepflichtige Person einen Meldeschein auszufüllen und zu unterschreiben.
+(2) Die Meldebehörde des neuen Wohnortes (Zuzugsmeldebehörde) ist verpflichtet, der meldepflichtigen Person die Daten der Wegzugsmeldebehörde nach § 3 Absatz 1 Nummer 1 bis 18 und Absatz 2 Nummer 4 vorzulegen (vorausgefüllter Meldeschein). Daten zum gesetzlichen Vertreter, Ehegatten, Lebenspartner oder zu minderjährigen Kindern, für die eine Auskunftssperre nach § 51 oder ein bedingter Sperrvermerk nach § 52 gespeichert ist, dürfen nicht in dem vorausgefüllten Meldeschein enthalten sein. Die meldepflichtige Person hat die übermittelten Angaben auf ihre Richtigkeit zu prüfen, unzutreffende Angaben zu berichtigen und fehlende Angaben zu ergänzen. Sie hat den aktualisierten vorausgefüllten Meldeschein bei der Zuzugsmeldebehörde unterschrieben einzureichen oder elektronisch zu bestätigen. Im Fall, dass ein vorausgefüllter Meldeschein nicht erstellt werden kann, hat die meldepflichtige Person einen Meldeschein auszufüllen und zu unterschreiben oder elektronisch zu bestätigen.
 
 (3) Für den vorausgefüllten Meldeschein gibt die meldepflichtige Person Familienname, Vornamen, Geburtsdatum sowie die letzte Wohnanschrift an. Diese Daten übermittelt die Zuzugsmeldebehörde der Wegzugsmeldebehörde, um die Daten nach § 3 Absatz 1 Nummer 1 bis 18 und Absatz 2 Nummer 4 anzufordern. Die Wegzugsmeldebehörde übermittelt der Zuzugsmeldebehörde unverzüglich die angeforderten Daten.
 
@@ -328,7 +432,7 @@ Wohnung im Sinne dieses Gesetzes ist jeder umschlossene Raum, der zum Wohnen ode
 
 ### § 23a — Elektronische Anmeldung
 
-(1) Die meldepflichtige Person darf bei der Wegzugsmeldebehörde die nach § 3 Absatz 1 Nummer 1 bis 18 und Absatz 2 Nummer 4 gespeicherten Daten elektronisch anfordern. Hierzu hat sie die in § 18 Absatz 1 Satz 3 genannten Daten zu übermitteln. Die Wegzugsmeldebehörde ist verpflichtet, diese Daten in elektronischer und unveränderbarer Form zu übermitteln (vorausgefüllter Meldeschein). Daten zum gesetzlichen Vertreter, Ehegatten, Lebenspartner oder zu minderjährigen Kindern, für die eine Auskunftssperre nach § 51 oder ein bedingter Sperrvermerk nach § 52 gespeichert ist, dürfen nicht in dem vorausgefüllten Meldeschein enthalten sein.
+(1) Die meldepflichtige Person darf bei der Wegzugsmeldebehörde die nach § 3 Absatz 1 Nummer 1 bis 18 und Absatz 2 Nummer 4 gespeicherten Daten elektronisch anfordern. Hierzu hat sie die in § 18 Absatz 1 Satz 3 genannten Daten zu übermitteln. Die Wegzugsmeldebehörde ist verpflichtet, diese Daten in elektronischer und unveränderbarer Form zu übermitteln (vorausgefüllter Meldeschein). Daten zum gesetzlichen Vertreter, Ehegatten, Lebenspartner oder zu minderjährigen Kindern, für die eine Auskunftssperre nach § 51 oder ein bedingter Sperrvermerk nach § 52 gespeichert ist, dürfen nicht in dem vorausgefüllten Meldeschein enthalten sein. § 23 Absatz 4 Satz 1, 2 und 4 gilt entsprechend, wenn die meldepflichtige Person versichert, dass sie berechtigt ist, die Daten des Ehegatten, Lebenspartners und der Familienangehörigen mit denselben Zuzugsdaten elektronisch anzufordern.
 
 (2) Die meldepflichtige Person hat die übermittelten Angaben auf ihre Richtigkeit zu prüfen, um die Angaben nach § 19 Absatz 3 Nummer 1 bis 3 zu ergänzen, elektronisch zu bestätigen und an die Zuzugsmeldebehörde zu übermitteln.
 
@@ -376,6 +480,8 @@ Von der Meldepflicht nach § 17 Absatz 1 und 2 sind befreit
 
 2. Personen, für die diese Befreiung in völkerrechtlichen Übereinkünften festgelegt ist.
 
+Die Befreiung von der Meldepflicht nach Satz 1 Nummer 1 tritt nur ein, wenn Gegenseitigkeit besteht.
+
 ### § 27 — Ausnahmen von der Meldepflicht
 
 (1) Eine Meldepflicht nach § 17 Absatz 1 und 2 wird nicht begründet, wenn eine Person, die für eine Wohnung im Inland gemeldet ist, eine Gemeinschaftsunterkunft oder eine andere dienstlich bereitgestellte Unterkunft bezieht, um
@@ -400,23 +506,25 @@ Von der Meldepflicht nach § 17 Absatz 1 und 2 sind befreit
 
 2. Asylbewerber oder sonstige Ausländer, die vorübergehend eine Aufnahmeeinrichtung oder eine sonstige zugewiesene Unterkunft beziehen.
 
+Die Meldepflicht nach Absatz 2 in Verbindung mit Satz 1 Nummer 2 kann erfüllt werden, indem die für die Erfassung von Personen in den Aufnahmeeinrichtungen zuständige Stelle der Meldebehörde die für die Anmeldung notwendigen Daten in Form einer Liste übermittelt. Statt einer Liste kann auch eine Kopie der ausländerrechtlichen Erfassung übermittelt werden. Eine elektronische Übermittlung ist in beiden Fällen zulässig.
+
 (4) Für eine Person, der durch eine richterliche Entscheidung die Freiheit entzogen ist, begründet § 17 Absatz 1 keine Meldepflicht, solange
 
 1. der Vollzug der Freiheitsentziehung drei Monate nicht überschreitet oder
 
 2. die betroffene Person im Inland nach § 17 oder § 28 gemeldet ist und der Vollzug der Freiheitsentziehung die Dauer von zwölf Monaten nicht überschreitet.
 
+Andernfalls hat die Leitung der Anstalt die Aufnahme und die Entlassung innerhalb der folgenden zwei Wochen der Meldebehörde, die für den Sitz der Anstalt zuständig ist, mitzuteilen; die betroffene Person ist zu unterrichten. Die Mitteilung enthält die in den Meldescheinen vorgesehenen Daten. Die Mitteilung ersetzt die Anmeldung nach § 23 Absatz 1.
+
 ## Abschnitt 4: Besondere Meldepflichten
 
-### § 28 — Besondere Meldepflichten für Binnenschiffer und Seeleute
+### § 28 — Besondere Meldepflichten für Binnenschiffer
 
 (1) Wer auf ein Binnenschiff zieht, das in einem Schiffsregister im Inland eingetragen ist, hat sich bei der Meldebehörde des Ortes anzumelden, in dem der Heimathafen des Schiffes liegt. Die Vorschriften über die allgemeine Meldepflicht gelten entsprechend. Die An- und Abmeldung kann auch bei einer anderen Meldebehörde oder bei der Wasserschutzpolizei vorgenommen werden, die die Daten an die zuständige Meldebehörde weiterleitet.
 
-(2) Der Reeder eines Seeschiffes, das berechtigt ist, die Bundesflagge zu führen, hat den Kapitän und die Besatzungsmitglieder des Schiffes bei Beginn des Anstellungs-, Heuer- oder Ausbildungsverhältnisses anzumelden. Er hat diese Personen bei Beendigung des Anstellungs-, Heuer- oder Ausbildungsverhältnisses abzumelden. § 24 Absatz 1 gilt entsprechend. Zuständig ist die Meldebehörde am Sitz des Reeders. Die zu meldenden Personen haben dem Reeder die erforderlichen Auskünfte zu geben.
+(2) Die Meldepflicht nach Absatz 1 besteht nicht für Personen, die im Inland für eine Wohnung nach § 17 Absatz 1 gemeldet sind.
 
-(3) Die Meldepflicht nach den Absätzen 1 und 2 besteht nicht für Personen, die im Inland für eine Wohnung nach § 17 Absatz 1 gemeldet sind.
-
-(4) Die Meldebehörde kann von Schiffseignern und Reedern Auskunft verlangen über Personen, welche auf ihren Schiffen wohnen oder gewohnt haben.
+(3) Die Meldebehörde kann von Schiffseignern Auskunft verlangen über Personen, welche Personen auf ihren Schiffen wohnen oder gewohnt haben.
 
 ### § 29 — Besondere Meldepflicht in Beherbergungsstätten
 
@@ -435,6 +543,16 @@ Von der Meldepflicht nach § 17 Absatz 1 und 2 sind befreit
 2. den elektronischen Identitätsnachweis nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes erbringt oder
 
 3. ihre eID-Karte nach § 13 des eID-Karte-Gesetzes oder ihren Aufenthaltstitel nach § 78 Absatz 5 des Aufenthaltsgesetzes zum Vor-Ort-Auslesen verwendet.
+
+Wer Beherbergungsstätten betreibt, kann für seine und andere mit seinen Beherbergungsstätten vertraglich zum Zweck des Erbringens von Beherbergungsdienstleistungen verbundenen Beherbergungsstätten zur Erprobung weiterer elektronischer Verfahren zur Erfüllung der Meldepflicht bei dem Bundesamt für Sicherheit in der Informationstechnik für die Dauer von höchstens fünf Jahren einen Antrag auf Zulassung eines von Satz 1 abweichenden Verfahrens stellen, bei dem
+
+1. die in § 30 Absatz 2 genannten Daten elektronisch mit Zustimmung der beherbergten Person erhoben werden,
+
+2. die beherbergte Person die Richtigkeit und Vollständigkeit der Daten nach Nummer 1 am Tag der Ankunft in geeigneter Weise bestätigt und
+
+3. ein vergleichbares Sicherheitsniveau zu den in Satz 1 Nummer 1 bis 3 genannten Verfahren besteht.
+
+Antragsberechtigt nach Satz 2 ist auch, wer elektronische Verfahren zur Erfüllung der Meldepflicht anbietet.
 
 (6) Die Absätze 2 und 3 gelten nicht für
 
@@ -471,6 +589,8 @@ Von der Meldepflicht nach § 17 Absatz 1 und 2 sind befreit
 7. Zahl der ausländischen Mitreisenden und ihre Staatsangehörigkeit sowie
 
 8. Seriennummer des anerkannten und gültigen Passes oder Passersatzpapiers.
+
+Die Leiter der Beherbergungsstätten oder der Einrichtungen nach § 29 Absatz 4 haben die Angaben im Meldeschein mit denen des Identitätsdokumentes zu vergleichen. Ergeben sich hierbei Abweichungen, ist dies auf dem Meldeschein zu vermerken. Legen beherbergte Personen kein oder kein gültiges Identitätsdokument vor, ist dies auf dem Meldeschein zu vermerken. Im Fall des § 29 Absatz 5 Nummer 1 ist die zweckgebundene Zuordnungsnummer des eingesetzten Zahlungsmittels zusammen mit den Daten nach Satz 1 zu speichern.
 
 (3) Durch Landesrecht kann bestimmt werden, dass für die Erhebung von Fremdenverkehrs- und Kurbeiträgen weitere Daten auf dem Meldeschein erhoben werden dürfen.
 
@@ -544,23 +664,89 @@ Die nach § 30 Absatz 2 erhobenen Daten dürfen von den nach Landesrecht bestimm
 
 10. Einzugsdatum, Auszugsdatum, Datum des letzten Wegzugs aus einer Wohnung im Inland sowie Datum des letzten Zuzugs aus dem Ausland,
 
-11. zum gesetzlichen Vertreter a)Familienname,b)Vornamen,c)Doktorgrad,d)Anschrift,e)Geburtsdatum,f)Geschlecht,g)Sterbedatum sowieh)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Doktorgrad, Anschrift, Geburtsdatum, Geschlecht, Sterbedatum sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+11. zum gesetzlichen Vertreter
+
+a) Familienname,
+
+b) Vornamen,
+
+c) Doktorgrad,
+
+d) Anschrift,
+
+e) Geburtsdatum,
+
+f) Geschlecht,
+
+g) Sterbedatum sowie
+
+h) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
 
 12. Familienstand; bei Verheirateten oder Lebenspartnern zusätzlich Datum, Ort und Staat der Eheschließung oder der Begründung der Lebenspartnerschaft sowie bei Eheschließung oder Begründung der Lebenspartnerschaft im Ausland auch den Staat,
 
-13. zum Ehegatten oder Lebenspartner a)Familienname,b)Vornamen,c)Geburtsname,d)Doktorgrad,e)Geburtsdatum,f)Geschlecht,g)derzeitige Anschriften und Wegzugsanschrift,h)Sterbedatum sowiei)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Geburtsname, Doktorgrad, Geburtsdatum, Geschlecht, derzeitige Anschriften und Wegzugsanschrift, Sterbedatum sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+13. zum Ehegatten oder Lebenspartner
 
-14. zu minderjährigen Kindern a)Familienname,b)Vornamen,c)Geburtsdatum,d)Geschlecht,e)Anschrift im Inland,f)Sterbedatum sowieg)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Geburtsdatum, Geschlecht, Anschrift im Inland, Sterbedatum sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+a) Familienname,
+
+b) Vornamen,
+
+c) Geburtsname,
+
+d) Doktorgrad,
+
+e) Geburtsdatum,
+
+f) Geschlecht,
+
+g) derzeitige Anschriften und Wegzugsanschrift,
+
+h) Sterbedatum sowie
+
+i) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+
+14. zu minderjährigen Kindern
+
+a) Familienname,
+
+b) Vornamen,
+
+c) Geburtsdatum,
+
+d) Geschlecht,
+
+e) Anschrift im Inland,
+
+f) Sterbedatum sowie
+
+g) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
 
 15. Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 sowie
 
 16. Sterbedatum und Sterbeort sowie bei Versterben im Ausland auch den Staat.
+
+Den in Absatz 4 Satz 1 genannten Behörden darf die Meldebehörde darüber hinaus folgende Daten übermitteln, soweit dies zur Aufgabenerfüllung erforderlich ist:
+
+1. Ausstellungsbehörde, Ausstellungsdatum, Gültigkeitsdauer, Seriennummer des Personalausweises, vorläufigen Personalausweises oder Ersatz-Personalausweises, des anerkannten Passes oder Passersatzpapiers,
+
+2. Tatsachen nach § 3 Absatz 2 Nummer 4 zu den Pass- und Ausweisdaten,
+
+3. Daten für waffen- und sprengstoffrechtliche Verfahren nach § 3 Absatz 2 Nummer 7 und 8 sowie
+
+4. Daten zum Wohnungsgeber nach § 3 Absatz 2 Nummer 10.
 
 (2) Die Datenübermittlung erfolgt durch
 
 1. das Bereithalten der Daten durch die Meldebehörde zum anschließenden automatisierten Abruf unmittelbar durch die andere öffentliche Stelle, soweit dies nach § 34a zugelassen ist, oder
 
 2. durch elektronische Datenübertragung.
+
+§ 10 Absatz 2 gilt für die Fälle des Satzes 1 entsprechend. Zusätzlich darf über die Identität der Stelle, an die die Daten übermittelt werden, kein Zweifel bestehen. § 3 des Gesetzes über die Verbindung der informationstechnischen Netze des Bundes und der Länder – Gesetz zur Ausführung von Artikel 91c Absatz 4 des Grundgesetzes – vom 10. August 2009 (BGBl. I S. 2702, 2706) in der jeweils geltenden Fassung bleibt unberührt. Abweichend von Satz 1 erfolgt eine Datenübermittlung in schriftlicher Form oder durch Übersenden auf Datenträgern in gesicherter Form, wenn eine Datenübermittlung nach Satz 1
+
+1. nicht verfügbar ist,
+
+2. nicht zulässig ist oder
+
+3. verfügbar und zulässig wäre, aber die empfangende Stelle besondere Umstände geltend macht, von einer Datenübermittlung nach Satz 1 abzuweichen.
 
 (3) Die Übermittlung weiterer als der in Absatz 1 Satz 1 bezeichneten Daten oder die Übermittlung der in § 3 Absatz 1 oder 2 genannten Hinweise im Melderegister an andere öffentliche Stellen ist nur dann zulässig, wenn der Empfänger
 
@@ -595,6 +781,8 @@ Die nach § 30 Absatz 2 erhobenen Daten dürfen von den nach Landesrecht bestimm
 12. Zentralstelle für Sanktionsdurchsetzung oder
 
 13. Bundesamt für Justiz, soweit es Aufgaben der Vollstreckungshilfe nach dem Rahmenbeschluss 2005/214/JI des Rates vom 24. Februar 2005 über die Anwendung des Grundsatzes der gegenseitigen Anerkennung von Geldstrafen und Geldbußen (ABl. L 76 vom 22.3.2005, S. 16), der durch den Rahmenbeschluss 2009/299/JI (ABl. L 81 vom 27.3.2009, S. 24) geändert worden ist, sowie Aufgaben des Strafnachrichtenaustausches nach dem Rahmenbeschluss 2009/315/JI des Rates vom 26. Februar 2009 über die Durchführung und den Inhalt des Austauschs von Informationen aus dem Strafregister zwischen den Mitgliedstaaten (ABl. L 93 vom 7.4.2009, S. 23) wahrnimmt.
+
+Die ersuchende Behörde hat den Namen und die Anschrift der betroffenen Person unter Hinweis auf den Anlass der Übermittlung aufzuzeichnen. Diese Aufzeichnungen sind aufzubewahren, durch technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 zu sichern und nach Ablauf des Kalenderjahres, das dem Jahr der Erstellung der Aufzeichnung folgt, zu vernichten. Satz 3 gilt nicht, wenn die Daten nach Satz 2 Bestandteil von Akten oder Dateisystemen geworden sind.
 
 (5) Wurde eine Auskunftssperre nach § 51 Absatz 1 auf Veranlassung einer in Absatz 4 Satz 1 Nummer 1 bis 4, 6 bis 9 und 11 genannten Behörde von Amts wegen eingetragen, sind die betroffene Person und die veranlassende Stelle über jedes Ersuchen um Übermittlung von Daten zur betroffenen Person unverzüglich zu unterrichten. Sofern nach Anhörung der betroffenen Person, oder, wenn diese nicht erreichbar ist, nach Anhörung der veranlassenden Stelle, eine Gefahr nach § 51 Absatz 1 nicht ausgeschlossen werden kann, ist eine Übermittlung in diesen Fällen nicht zulässig; die ersuchende Stelle erhält eine Mitteilung, die keine Rückschlüsse darauf zulassen darf, ob zu der betroffenen Person keine Daten vorhanden sind oder eine Auskunftssperre besteht. Abweichend von den Sätzen 1 und 2 wird bei Übermittlungsersuchen einer in Absatz 4 Satz 1 genannten Stelle ausschließlich die veranlassende Stelle unterrichtet und angehört.
 
@@ -640,15 +828,43 @@ Datenübermittlungen an andere öffentliche Stellen, die ohne Ersuchen in allgem
 
 (1) Für automatisierte Abrufe von Daten mittels Personensuche sind aus dem Datenkatalog nach § 34 Absatz 1 Satz 1 folgende Auswahldaten zu verwenden:
 
-1. hinsichtlich des Namens a)der Familienname und mindestens ein Vorname,b)ein früherer Name und mindestens ein Vorname,c)der Ordensname oderd)der Künstlername sowie der Familienname und mindestens ein Vorname, ein früherer Name und mindestens ein Vorname, der Ordensname oder der Künstlername sowie
+1. hinsichtlich des Namens
 
-2. zusätzlich zu den Angaben nach Nummer 1 a)eine Anschrift oderb)ein Wohnort und mindestens eines der folgenden Daten: aa)Straße,bb)Geburtsdatum,cc)Geburtsort sowie bei Geburt im Ausland auch den Staat,dd)Geschlecht,ee)Sterbedatum,ff)Sterbeort sowie bei Versterben im Ausland auch den Staat. eine Anschrift oder ein Wohnort und mindestens eines der folgenden Daten: aa)Straße,bb)Geburtsdatum,cc)Geburtsort sowie bei Geburt im Ausland auch den Staat,dd)Geschlecht,ee)Sterbedatum,ff)Sterbeort sowie bei Versterben im Ausland auch den Staat. Straße, Geburtsdatum, Geburtsort sowie bei Geburt im Ausland auch den Staat, Geschlecht, Sterbedatum, Sterbeort sowie bei Versterben im Ausland auch den Staat.
+a) der Familienname und mindestens ein Vorname,
+
+b) ein früherer Name und mindestens ein Vorname,
+
+c) der Ordensname oder
+
+d) der Künstlername sowie
+
+2. zusätzlich zu den Angaben nach Nummer 1
+
+a) eine Anschrift oder
+
+b) ein Wohnort und mindestens eines der folgenden Daten:
+
+aa) Straße,
+
+bb) Geburtsdatum,
+
+cc) Geburtsort sowie bei Geburt im Ausland auch den Staat,
+
+dd) Geschlecht,
+
+ee) Sterbedatum,
+
+ff) Sterbeort sowie bei Versterben im Ausland auch den Staat.
+
+Die AZR-Nummer darf in den Fällen und nach Maßgabe des § 10 Absatz 4 Satz 1 und 2 Nummer 4 des AZR-Gesetzes nur zum Zweck der eindeutigen Zuordnung als zusätzliches Auswahldatum verwendet werden. Für Familiennamen, frühere Namen und Vornamen sowie für Ordens- und Künstlernamen ist eine phonetische Suche zulässig.
 
 (2) Für automatisierte Abrufe und für Ersuchen um Übermittlung von Daten mittels freier Suche sollen vorbehaltlich des Satzes 2 verwenden:
 
 1. die in § 34 Absatz 4 Satz 1 genannten Behörden alle verfügbaren Daten nach § 34 Absatz 1 Satz 1 und die Daten nach § 34 Absatz 1 Satz 2 Nummer 3,
 
 2. alle übrigen öffentlichen Stellen nur die verfügbaren Daten nach § 34 Absatz 1 Satz 1.
+
+Die Daten beigeschriebener Personen nach § 34 Absatz 1 Satz 1 Nummer 11, 13 und 14, das Datum des letzten Wegzugs aus einer Wohnung im Inland und das Datum des letzten Zuzugs aus dem Ausland nach § 34 Absatz 1 Satz 1 Nummer 10 sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52 sind als Auswahldaten nicht zulässig. Für Familiennamen, frühere Namen und Vornamen sowie für Ordens- und Künstlernamen ist eine phonetische Suche zulässig.
 
 (3) Die Verwendung von weiteren Auswahldaten nach den Absätzen 1 und 2 ist zulässig, soweit dies durch Bundes- oder Landesrecht bestimmt ist, in dem auch Anlass und Zweck des Abrufs festgelegt sind.
 
@@ -665,14 +881,6 @@ Datenübermittlungen an andere öffentliche Stellen, die ohne Ersuchen in allgem
 (3) Für die in § 34 Absatz 4 Satz 1 genannten sowie weitere durch Bundes- oder Landesrecht bestimmte öffentliche Stellen ist bei zentralen Meldedatenbeständen der Länder oder, sofern solche nicht vorhanden sind, bei sonstigen Stellen, die durch Landesrecht dazu bestimmt sind, oder bei den Meldebehörden zu jeder Zeit sicherzustellen, dass Daten über das Internet oder über das Verbindungsnetz des Bundes und der Länder abgerufen werden können. Absatz 1 Satz 2 bis 4 gilt entsprechend.
 
 (4) Die Verantwortung für die Zulässigkeit des einzelnen automatisierten Abrufs trägt die abrufende Stelle. Die Meldebehörde überprüft die Zulässigkeit des Abrufs nur, wenn dazu Anlass besteht.
-
-### § 39a — Datenbestätigung für öffentliche Stellen
-
-(1) Die Meldebehörde darf Daten einer namentlich bestimmten Person, die sie von einer anderen öffentlichen Stelle im Wege einer maschinellen Anfrage erhält, automatisiert auf Übereinstimmung mit den im Melderegister gespeicherten Daten prüfen, soweit eine Datenübermittlung nach § 34 zulässig wäre. Für die Auswahldaten, die der Anfrage um Datenbestätigung zugrunde gelegt werden dürfen, gilt § 38 Absatz 1 entsprechend.
-
-(2) Wird die Person mit den Auswahldaten im Melderegister eindeutig identifiziert und stimmen die Daten mit den im Melderegister gespeicherten Daten überein, bestätigt die Meldebehörde dies der anfragenden Stelle. Werden mit den angegebenen Daten mehrere übereinstimmende Datensätze gefunden, teilt die Meldebehörde diese Tatsache mit. Ist im Melderegister eine Auskunftssperre nach § 51 eingetragen oder ist zu der betroffenen Person kein übereinstimmender Datensatz vorhanden, erhält die anfragende Stelle eine Mitteilung, die keine Rückschlüsse darauf zulassen darf, welcher von beiden Fällen vorliegt.
-
-(3) § 34 Absatz 5 und 6 sowie § 39 Absatz 1, 3 und 4 sind entsprechend anzuwenden.
 
 ### § 40 — Protokollierungspflicht bei automatisiertem Abruf und bei Datenbestätigung
 
@@ -732,7 +940,23 @@ Die Empfänger dürfen die Daten und Hinweise, soweit gesetzlich nichts anderes 
 
 6. Geburtsdatum und Geburtsort sowie bei Geburt im Ausland auch den Staat,
 
-7. zum gesetzlichen Vertreter a)Familienname,b)Vornamen,c)Doktorgrad,d)Anschrift,e)Geburtsdatum,f)Geschlecht,g)Sterbedatum sowieh)Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52, Familienname, Vornamen, Doktorgrad, Anschrift, Geburtsdatum, Geschlecht, Sterbedatum sowie Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
+7. zum gesetzlichen Vertreter
+
+a) Familienname,
+
+b) Vornamen,
+
+c) Doktorgrad,
+
+d) Anschrift,
+
+e) Geburtsdatum,
+
+f) Geschlecht,
+
+g) Sterbedatum sowie
+
+h) Auskunftssperren nach § 51 und bedingte Sperrvermerke nach § 52,
 
 8. Geschlecht,
 
@@ -798,11 +1022,25 @@ Die Empfänger dürfen die Daten und Hinweise, soweit gesetzlich nichts anderes 
 
 5. sofern die Person verstorben ist, diese Tatsache.
 
+Sofern die Daten für gewerbliche Zwecke verwendet werden, sind diese anzugeben.
+
 (2) Absatz 1 gilt auch, wenn Auskunft über Daten einer Vielzahl von Personen verlangt wird.
 
 (3) Die Erteilung einer einfachen Melderegisterauskunft ist nur zulässig, wenn
 
-1. die Identität der Person, über die eine Auskunft begehrt wird, eindeutig festgestellt werden kann auf Grund der in der Anfrage mitgeteilten Angaben über a)den Familiennamen,b)den früheren Namen,c)die Vornamen,d)das Geburtsdatum,e)das Geschlecht oderf)eine Anschrift und den Familiennamen, den früheren Namen, die Vornamen, das Geburtsdatum, das Geschlecht oder eine Anschrift und
+1. die Identität der Person, über die eine Auskunft begehrt wird, eindeutig festgestellt werden kann auf Grund der in der Anfrage mitgeteilten Angaben über
+
+a) den Familiennamen,
+
+b) den früheren Namen,
+
+c) die Vornamen,
+
+d) das Geburtsdatum,
+
+e) das Geschlecht oder
+
+f) eine Anschrift und
 
 2. die Daten nicht für Zwecke der Werbung oder des Adresshandels verwendet werden und die Auskunft verlangende Person oder Stelle dies erklärt.
 
@@ -896,6 +1134,8 @@ Soweit öffentlich-rechtliche Rundfunkanstalten publizistisch tätig sind, sind 
 
 5. die Datensicherheit zu gewährleisten.
 
+Absatz 1 Satz 2 gilt entsprechend.
+
 (4) Auskünfte dürfen nur erteilt werden, wenn
 
 1. der Antragsteller die betroffene Person mit ihrem Familiennamen oder einem früheren Familiennamen und mindestens einem jeweils dazugehörigen Vornamen, wobei für Vor-und Familiennamen eine phonetische Suche zulässig ist, sowie entweder mit einer Anschrift oder mit zwei weiteren Daten bezeichnet hat, wobei die Daten nach Absatz 5 Nummer 5 und 9 nicht zusammen verwendet werden dürfen, und
@@ -934,16 +1174,6 @@ Soweit öffentlich-rechtliche Rundfunkanstalten publizistisch tätig sind, sind 
 
 (7) Die anfragende Person oder Stelle nach § 44 Absatz 1 Satz 1 kann für den Fall einer neutralen Antwort auf eine weitere Bearbeitung der Anfrage durch die Meldebehörde verzichten. Die Pflicht zur unverzüglichen Unterrichtung der betroffenen Person und der veranlassenden Stelle nach § 51 Absatz 3 bleibt unberührt.
 
-### § 49a — Datenbestätigung
-
-(1) Die Meldebehörde darf Daten einer namentlich bestimmten Person, die sie im Wege einer maschinellen Anfrage erhält, automatisiert auf Übereinstimmung mit den im Melderegister gespeicherten Daten prüfen, soweit eine einfache Melderegisterauskunft zulässig wäre.
-
-(2) Wird eine Person mit den Auswahldaten im Melderegister eindeutig identifiziert und stimmen die Daten mit den im Melderegister gespeicherten Daten überein, bestätigt die Meldebehörde dies der anfragenden Person oder Stelle. Ist dies nicht der Fall oder ist im Melderegister eine Auskunftssperre nach § 51 oder ein bedingter Sperrvermerk nach § 52 eingetragen, erhält die anfragende Person oder Stelle eine Mitteilung, die keine Rückschlüsse darauf zulassen darf, ob zu der betroffenen Person keine übereinstimmenden Daten vorhanden sind, eine Auskunftssperre oder ein bedingter Sperrvermerk besteht.
-
-(3) Personen, für die eine Auskunftssperre eingetragen ist, sind über sie betreffende Anfragen unverzüglich zu unterrichten. § 51 Absatz 3 und 5 gilt entsprechend.
-
-(4) § 10 Absatz 2 sowie § 40 Absatz 1, 3 und 4 gelten entsprechend.
-
 ### § 50 — Melderegisterauskünfte in besonderen Fällen
 
 (1) Die Meldebehörde darf Parteien, Wählergruppen und anderen Trägern von Wahlvorschlägen im Zusammenhang mit Wahlen und Abstimmungen auf staatlicher und kommunaler Ebene in den sechs der Wahl oder Abstimmung vorangehenden Monaten Auskunft aus dem Melderegister über die in § 44 Absatz 1 Satz 1 bezeichneten Daten von Gruppen von Wahlberechtigten erteilen, soweit für deren Zusammensetzung das Lebensalter bestimmend ist. Die Geburtsdaten der Wahlberechtigten dürfen dabei nicht mitgeteilt werden. Die Person oder Stelle, der die Daten übermittelt werden, darf diese nur für die Werbung bei einer Wahl oder Abstimmung verwenden und hat sie spätestens einen Monat nach der Wahl oder Abstimmung zu löschen oder zu vernichten.
@@ -960,21 +1190,15 @@ Soweit öffentlich-rechtliche Rundfunkanstalten publizistisch tätig sind, sind 
 
 5. Datum und Art des Jubiläums.
 
-(3) Adressbuchverlagen darf zu allen Einwohnern, die das 18. Lebensjahr vollendet haben, Auskunft erteilt werden über deren
+Altersjubiläen im Sinne des Satzes 1 sind der 70. Geburtstag, jeder fünfte weitere Geburtstag und ab dem 100. Geburtstag jeder folgende Geburtstag; Ehejubiläen sind das 50. und jedes folgende Ehejubiläum.
 
-1. Familienname,
-
-2. Vornamen,
-
-3. Doktorgrad und
-
-4. derzeitige Anschriften.
+(3) (weggefallen)
 
 (4) Die Meldebehörde hat dem Eigentümer der Wohnung und, wenn er nicht selbst Wohnungsgeber ist, auch dem Wohnungsgeber bei Glaubhaftmachung eines rechtlichen Interesses unentgeltlich Auskunft über Familiennamen und Vornamen sowie Doktorgrad der in seiner Wohnung gemeldeten Einwohner zu erteilen. Die Auskunft kann auf Antrag des Auskunftsberechtigten im elektronischen Verfahren erteilt werden; § 10 Absatz 2 und 3 gilt entsprechend.
 
-(5) Die betroffene Person hat das Recht, der Übermittlung ihrer Daten nach den Absätzen 1 bis 3 zu widersprechen; hierauf ist bei der Anmeldung nach § 17 Absatz 1 sowie einmal jährlich durch ortsübliche Bekanntmachung hinzuweisen. Bei einem Widerspruch hat die betroffene Person gegenüber der Meldebehörde ein Recht auf unentgeltliche Einrichtung einer Übermittlungssperre.
+(5) Die betroffene Person hat das Recht, der Übermittlung ihrer Daten nach den Absätzen 1 und 2 zu widersprechen; hierauf ist bei der Anmeldung nach § 17 Absatz 1 sowie einmal jährlich durch ortsübliche Bekanntmachung hinzuweisen. Bei einem Widerspruch hat die betroffene Person gegenüber der Meldebehörde ein Recht auf unentgeltliche Einrichtung einer Übermittlungssperre.
 
-(6) Eine Erteilung von Auskünften nach den Absätzen 1 bis 3 unterbleibt, wenn eine Auskunftssperre nach § 51 vorliegt. Eine Auskunft nach Absatz 3 darf außerdem nicht erteilt werden, wenn ein bedingter Sperrvermerk nach § 52 eingetragen ist.
+(6) Eine Erteilung von Auskünften nach den Absätzen 1 und 2 unterbleibt, wenn eine Auskunftssperre nach § 51 vorliegt.
 
 > § 50 Abs. 4 Satz 1: Hessen - Abweichung durch Gebührennummer 421 der Anlage zu § 1 der Verwaltungskostenordnung für den Geschäftsbereich des Ministeriums des Innern und für Sport (VwKostO-MdIS) v. 7.6.2013 GVBl. S. 410 mWv 1.11.2015 (vgl. BGBl. I 2017, 4016)
 
@@ -998,7 +1222,7 @@ Soweit öffentlich-rechtliche Rundfunkanstalten publizistisch tätig sind, sind 
 
 (1) Die Meldebehörde richtet unentgeltlich einen bedingten Sperrvermerk für derzeitige Anschriften der Personen ein, die nach Kenntnis der Meldebehörde wohnhaft gemeldet sind in
 
-1. Pflegeheimen oder sonstigen Einrichtungen, die der Betreuung pflegebedürftiger oder behinderter Menschen oder der Heimerziehung dienen,
+1. Einrichtungen, die der Betreuung behinderter Menschen oder der Heimerziehung dienen,
 
 2. Einrichtungen zum Schutz vor häuslicher Gewalt oder
 
@@ -1032,15 +1256,13 @@ Die Vorschriften des Zeugenschutz-Harmonisierungsgesetzes vom 11. Dezember 2001 
 
 6. entgegen § 21 Absatz 4 Satz 2 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-7. entgegen § 28 Absatz 2 Satz 1 oder Satz 2 den Kapitän oder ein Besatzungsmitglied nicht oder nicht rechtzeitig anmeldet oder nicht oder nicht rechtzeitig abmeldet,
+7. entgegen § 29 Absatz 2 Satz 1 einen besonderen Meldeschein nicht oder nicht rechtzeitig unterschreibt,
 
-8. entgegen § 29 Absatz 2 Satz 1 einen besonderen Meldeschein nicht oder nicht rechtzeitig unterschreibt,
+8. entgegen § 30 Absatz 1 Satz 1 einen besonderen Meldeschein nicht bereithält,
 
-9. entgegen § 30 Absatz 1 Satz 1 einen besonderen Meldeschein nicht bereithält,
+9. entgegen § 30 Absatz 4 Satz 1, auch in Verbindung mit Satz 2, einen Meldeschein nicht oder nicht mindestens ein Jahr aufbewahrt oder Daten nicht oder nicht mindestens ein Jahr speichert,
 
-10. entgegen § 30 Absatz 4 Satz 1, auch in Verbindung mit Satz 2, einen Meldeschein nicht oder nicht mindestens ein Jahr aufbewahrt oder Daten nicht oder nicht mindestens ein Jahr speichert,
-
-11. entgegen § 30 Absatz 4 Satz 3 einen Meldeschein nicht oder nicht rechtzeitig vorlegt oder Daten nicht oder nicht rechtzeitig zur Verfügung stellt,
+10. entgegen § 30 Absatz 4 Satz 3 einen Meldeschein nicht oder nicht rechtzeitig vorlegt oder Daten nicht oder nicht rechtzeitig zur Verfügung stellt,
 
 (3) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 mit einer Geldbuße bis zu fünfzigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu tausend Euro geahndet werden.
 

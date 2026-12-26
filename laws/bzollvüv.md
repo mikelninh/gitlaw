@@ -1,5 +1,4 @@
-# Verordnung über die Übertragung von Hoheitsaufgaben der
-Bundeszollverwaltung auf die Eisenbahnen des Bundes
+# Verordnung über die Übertragung von Hoheitsaufgaben der Bundeszollverwaltung auf die Eisenbahnen des Bundes
 
 **Abkürzung:** BZollVÜV
 **Ausfertigungsdatum:** 1994-02-24
@@ -24,6 +23,8 @@ Der Deutsche Bahn Aktiengesellschaft wird die Befugnis übertragen, durch ihre B
 4. bei Waren im normalen gemeinschaftlichen oder gemeinsamen Versandverfahren, das an der Außengrenze der Gemeinschaft abgeschlossen werden soll, auf einem Umladebahnhof die Nämlichkeit der beförderten Waren zu prüfen (Teil II Titel II Kapitel 7 Abschnitt 3 der Verordnung (EWG) Nr. 2454/93 der Kommission vom 2. Juli 1993 mit Durchführungsvorschriften zu der Verordnung (EWG) Nr. 2913/92 des Rates zur Festlegung des Zollkodex der Gemeinschaften - ABl. EG Nr. L 253 S. 1 - oder Anlage II Titel IV Kapitel I des durch Beschluß des Rates der EWG vom 15. Juli 1987 genehmigten Übereinkommens über ein gemeinsames Versandverfahren - ABl. EG Nr. L 226 S. 1 - in der jeweils gültigen Fassung). Der zuständige Bedienstete des Umladebahnhofs entfernt erforderlichenfalls Nämlichkeitsmittel und versieht den Eisenbahnwagen für den weiteren Transport mit Eisenbahnverschlüssen. In den für die Bestimmungsstelle vorgesehenen Exemplaren der Versandscheine über die einzelnen Waren hat er die Nummer des Wagens, in den die Waren verladen worden sind, sowie das Kennzeichen des angelegten Nämlichkeitsmittels zu vermerken und durch Unterschrift, Datum und Tagesstempelabdruck zu beglaubigen;
 
 5. für die zuständige Eisenbahnzollstelle, an der verbrauchsteuerpflichtige Waren im Verfahren der Steueraussetzung die Gemeinschaft verlassen, die Ausfuhr zu bescheinigen, wenn diese Waren mit einem begleitenden Verwaltungsdokument oder einem an seine Stelle tretenden Handelsdokument durch die Deutsche Bahn Aktiengesellschaft übernommen und in ein Drittland ausgeführt werden. Der zuständige Bedienstete des Ausgangsbahnhofs vermerkt die Ausfuhr durch Anbringen des Tagesstempels in dem für die Eisenbahnzollstelle vorgesehenen Exemplar und übergibt alle vorhandenen Exemplare des begleitenden Verwaltungsdokuments oder des an seine Stelle tretenden Handelsdokuments der Eisenbahnzollstelle. Ist die Wirkung angelegter Nämlichkeitsmittel beeinträchtigt oder bestehen Zweifel, so schaltet er sofort die zuständige Zollstelle ein. Die Deutsche Bahn Aktiengesellschaft ist verpflichtet, den Zollstellen auf Verlangen ihre Anschreibungen über die Ausfuhr zu Kontrollzwecken zur Verfügung zu stellen.
+
+6.
 
 ### § 2 — Inkrafttreten
 

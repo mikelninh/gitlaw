@@ -3,6 +3,7 @@
 **Abkürzung:** SchAusrV
 **Ausfertigungsdatum:** 2008-10-01
 **Stand:** Zuletzt geändert durch Art. 6 V v. 3.3.2020 I 412
+**Status:** Seit 2026-07-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -16,6 +16,8 @@ Auf der Grundlage
 
 - des Gesetzes zur Privatisierung und Reorganisation des volkseigenen Vermögens (Treuhandgesetz) vom 17. Juni 1990 (GBl. I Nr. 33 S. 300),
 
+wird folgendes Gesetz erlassen:
+
 ### § 1 — Kommunales Vermögen
 
 Volkseigenes Vermögen, das kommunalen Aufgaben und kommunalen Dienstleistungen dient, wird den Gemeinden, Städten und Landkreisen kostenlos übertragen. Ausgenommen sind Wohnheime öffentlicher Bildungseinrichtungen.
@@ -100,6 +102,18 @@ Dieses Gesetz tritt am Tage seiner Veröffentlichung in Kraft.
 
 ### Schlußformel
 
-### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel IV Abschnitt III
+Die Präsidentin der Volkskammer der Deutschen Demokratischen Republik
 
-2. Das Gesetz vom 6. Juli 1990 über das Vermögen der Gemeinden, Städte und Landkreise - Kommunalvermögensgesetz - (GBl. I Nr. 42 S. 660) mit folgender Maßgabe:a)Den Gemeinden, Städten und Landkreisen ist nur das ihren Verwaltungsaufgaben unmittelbar dienende Vermögen (Verwaltungsvermögen) und das sonstige Vermögen (Finanzvermögen) in Übereinstimmung mit Artikel 10 Abs. 6 und Artikel 26 Abs. 4 des Vertrages vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion (BGBl. 1990 II S. 518) sowie den Artikeln 21 und 22 des Einigungsvertrages zu übertragen. b)... (Änderungsvorschrift) Den Gemeinden, Städten und Landkreisen ist nur das ihren Verwaltungsaufgaben unmittelbar dienende Vermögen (Verwaltungsvermögen) und das sonstige Vermögen (Finanzvermögen) in Übereinstimmung mit Artikel 10 Abs. 6 und Artikel 26 Abs. 4 des Vertrages vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion (BGBl. 1990 II S. 518) sowie den Artikeln 21 und 22 des Einigungsvertrages zu übertragen. ... (Änderungsvorschrift)
+### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel IV Abschnitt III (BGBl. II 1990, 889, 1199)
+
+Abschnitt III Folgendes Recht der Deutschen Demokratischen Republik bleibt mit folgenden Maßgaben in Kraft: ...
+
+2. Das Gesetz vom 6. Juli 1990 über das Vermögen der Gemeinden, Städte und Landkreise - Kommunalvermögensgesetz - (GBl. I Nr. 42 S. 660)
+
+mit folgender Maßgabe:
+
+a) Den Gemeinden, Städten und Landkreisen ist nur das ihren Verwaltungsaufgaben unmittelbar dienende Vermögen (Verwaltungsvermögen) und das sonstige Vermögen (Finanzvermögen) in Übereinstimmung mit Artikel 10 Abs. 6 und Artikel 26 Abs. 4 des Vertrages vom 18. Mai 1990 über die Schaffung einer Währungs-, Wirtschafts- und Sozialunion (BGBl. 1990 II S. 518) sowie den Artikeln 21 und 22 des Einigungsvertrages zu übertragen.
+
+b) ... (Änderungsvorschrift)
+
+...

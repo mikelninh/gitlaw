@@ -2,7 +2,7 @@
 
 **Abkürzung:** EuRHiÜbkErgVtrPOLG
 **Ausfertigungsdatum:** 2004-04-29
-**Stand:** Art. 2 tritt gem. Art. 3 Abs. 1 Satz 2 iVm Bek. v. 18.8.2004 II 1339 mWv 4.9.2004 in Kraft
+**Hinweis:** Art. 2 tritt gem. Art. 3 Abs. 1 Satz 2 iVm Bek. v. 18.8.2004 II 1339 mWv 4.9.2004 in Kraft
 
 ---
 

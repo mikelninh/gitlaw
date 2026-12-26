@@ -30,3 +30,5 @@ f) Zoologisches Forschungsmuseum Alexander Koenig, Bonn (ZFMK).
 Die Einzelheiten des Übergangs werden zwischen den beteiligten Mitgliedern der Bundesregierung geregelt und dem Chef des Bundeskanzleramtes mitgeteilt.
 
 ### Schlussformel
+
+Die Bundeskanzlerin

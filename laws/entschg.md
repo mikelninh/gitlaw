@@ -1,9 +1,9 @@
-# Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener
-Vermögensfragen
+# Gesetz über die Entschädigung nach dem Gesetz zur Regelung offener Vermögensfragen
 
 **Abkürzung:** EntschG
 **Ausfertigungsdatum:** 1994-09-27
-**Stand:** Neugefasst durch Bek. v. 13.7.2004 I 1658;
+**Stand:** zuletzt geändert durch Art. 34 Abs. 11 G v. 22.12.2023 I Nr. 411
+**Hinweis:** Neugefasst durch Bek. v. 13.7.2004 I 1658;; Das G ist gem. Art. 13 Satz 3 G v. 27.9.1994 I 2624 am 1.12.1994 in Kraft getreten
 
 ---
 
@@ -15,6 +15,8 @@ Vermögensfragen
 
 (2) Absatz 1 gilt auch, wenn der nach § 3 Abs. 2 des Vermögensgesetzes von der Rückübertragung Ausgeschlossene den Vermögenswert in redlicher Weise erworben hatte. Absatz 1 gilt ferner für Begünstigte (§ 18b Abs. 1 Satz 1 des Vermögensgesetzes) früherer dinglicher Rechte an Grundstücken, die mangels Rückgabe des früher belasteten Vermögenswertes oder wegen Rückgabe nach § 6 des Vermögensgesetzes nicht wieder begründet und nicht abgelöst werden. Ist eine Forderung des Begünstigten, die der früheren dinglichen Sicherung zugrunde lag, vor der bestandskräftigen Entscheidung über den Entschädigungsanspruch erfüllt worden, entfällt der Anspruch auf Entschädigung. Mit der bestandskräftigen Entscheidung über den Entschädigungsanspruch erlischt die Forderung.
 
+(3) Für Grundstücke im Sinne des § 1 Abs. 2 des Vermögensgesetzes, die durch Eigentumsverzicht, Schenkung oder Erbausschlagung in Volkseigentum übernommen wurden, wird keine Entschädigung gewährt.
+
 (4) Eine Entschädigung wird nicht gewährt
 
 1. für private geldwerte Ansprüche im Sinne des § 5, bei denen der Schadensbetrag nach § 245 des Lastenausgleichsgesetzes insgesamt 10.000 Reichsmark nicht übersteigt und für die den Berechtigten oder seinem Gesamtrechtsvorgänger Ausgleichsleistungen nach dem Lastenausgleichsgesetz gewährt wurden. Dies gilt nicht, wenn im Schadensbetrag auch andere Vermögensverluste berücksichtigt sind. Die Rückforderung des Lastenausgleichs nach § 349 des Lastenausgleichsgesetzes entfällt;
@@ -23,11 +25,17 @@ Vermögensfragen
 
 3. für Vermögensverluste, für die der Berechtigte oder sein Gesamtrechtsvorgänger bereits eine Entschädigung nach einem Pauschalentschädigungsabkommen der ehemaligen Deutschen Demokratischen Republik oder der Bundesrepublik Deutschland erhalten hat oder für die ihm eine Entschädigung nach diesen Abkommen zusteht;
 
-4. für eine entzogene bewegliche Sache,a)für die dem Berechtigten oder seinem Gesamtrechtsvorgänger der bei ihrer Verwertung erzielte Erlös zugeflossen ist; bei einem Haushaltsgegenstand erstreckt sich der Ausschluss auf den Hausrat, dem er zugehört hat, sofern der Erlös aus der Verwertung die Höhe der Bemessungsgrundlage für Hausrat erreicht;b)die zu einem Unternehmen gehört hat, das zu entschädigen ist;c)für die ein Vernichtungsprotokoll oder ein vergleichbarer Nachweis des Untergangs vorhanden ist, außer wenn bei Würdigung aller Umstände ungeachtet des Vernichtungsnachweises überwiegende Gründe für die Werthaltigkeit der vernichteten Sache sprechen; für die dem Berechtigten oder seinem Gesamtrechtsvorgänger der bei ihrer Verwertung erzielte Erlös zugeflossen ist; bei einem Haushaltsgegenstand erstreckt sich der Ausschluss auf den Hausrat, dem er zugehört hat, sofern der Erlös aus der Verwertung die Höhe der Bemessungsgrundlage für Hausrat erreicht; die zu einem Unternehmen gehört hat, das zu entschädigen ist; für die ein Vernichtungsprotokoll oder ein vergleichbarer Nachweis des Untergangs vorhanden ist, außer wenn bei Würdigung aller Umstände ungeachtet des Vernichtungsnachweises überwiegende Gründe für die Werthaltigkeit der vernichteten Sache sprechen;
+4. für eine entzogene bewegliche Sache,
+
+a) für die dem Berechtigten oder seinem Gesamtrechtsvorgänger der bei ihrer Verwertung erzielte Erlös zugeflossen ist; bei einem Haushaltsgegenstand erstreckt sich der Ausschluss auf den Hausrat, dem er zugehört hat, sofern der Erlös aus der Verwertung die Höhe der Bemessungsgrundlage für Hausrat erreicht;
+
+b) die zu einem Unternehmen gehört hat, das zu entschädigen ist;
+
+c) für die ein Vernichtungsprotokoll oder ein vergleichbarer Nachweis des Untergangs vorhanden ist, außer wenn bei Würdigung aller Umstände ungeachtet des Vernichtungsnachweises überwiegende Gründe für die Werthaltigkeit der vernichteten Sache sprechen;
 
 5. für Hausrat, für die dem Berechtigen oder seinem Gesamtrechtsvorgänger Leistungen nach lastenausgleichsrechtlichen Vorschriften gewährt wurden.
 
-(5) In den Fällen des § 1 Abs. 6 des Vermögensgesetzes besteht ein Entschädigungsanspruch nach Maßgabe des NS-Verfolgtenentschädigungsgesetzes.
+(5) In den Fällen des § 1 Abs. 6 des Vermögensgesetzes besteht ein Entschädigungsanspruch nach Maßgabe des NS-Verfolgtenentschädigungsgesetzes. -----
 
 *) § 1 Abs. 3 ist gemäß des Beschlusses des Bundesverfassungsgerichtes vom 10. Oktober 2001 - 1 BvL 17/00 - (BGBl. I S. 3920) mit Artikel 3 Abs. 1 des Grundgesetzes unvereinbar und nichtig.
 
@@ -45,12 +53,13 @@ Vermögensfragen
 
 4. Kürzungsbeträge nach § 7
 
+abgezogen werden. Von der nach den Nummern 1 bis 4 gekürzten Bemessungsgrundlage wird Lastenausgleich nach § 8 abgezogen.
+
 (2) Entschädigungen über 1.000 Deutsche Mark werden auf Tausend oder das nächste Vielfache von Tausend nach unten abgerundet. Die Umrechnung auf Euro geschieht ohne nochmalige Abrundung.
 
 (3) Durch Schuldverschreibungen zu erfüllende Entschädigungsansprüche werden ab dem 1. Januar 1999 durch Zuteilung von über einen Nennwert von 100 Euro oder einem ganzen Vielfachen hiervon lautende Schuldverschreibungen erfüllt. Hierbei offen bleibende Restbeträge werden durch Barzahlung aus dem Entschädigungsfonds erfüllt.
 
-### § 2a — Berechnung des Zahlungsanspruchs bei fehlgeschlagener Anrechnung von
-Verbindlichkeiten
+### § 2a — Berechnung des Zahlungsanspruchs bei fehlgeschlagener Anrechnung von Verbindlichkeiten
 
 (1) Überschreitet die Summe der Beträge nach § 2 Abs. 1 Satz 1 Nr. 1 bis 3 die Bemessungsgrundlage und schlägt die Anrechnung der Verbindlichkeiten nach § 3 Abs. 4 daher ganz oder teilweise fehl (fehlgeschlagene Anrechnung), hat der Berechtigte an den Gläubiger dieser Verbindlichkeiten nach § 3 Abs. 4 einen Betrag in der Höhe zu zahlen, in der die Verbindlichkeiten noch bestehen, höchstens aber in der Höhe, in der die Anrechnung fehlschlägt. Renten-, Reichs- oder Goldmark oder vergleichbare Währungsbezeichnungen sind im Verhältnis 2 zu 1 auf Deutsche Mark, umgestellt auf Euro, umzurechnen. Bereits erbrachte Tilgungsleistungen sind anzurechnen. Dieser Anspruch wird mit Bestandskraft der Entscheidung über die Höhe der Entschädigung oder mit Zugang der Erklärung des Berechtigten über den Verzicht auf die Erteilung des Entschädigungsbescheides fällig. Abweichend von Satz 4 tritt die Fälligkeit des Anspruches nach Satz 1 am 1. Dezember 2005 ein, wenn zu diesem Zeitpunkt bereits die Bestandskraft der Entscheidung über die Höhe der Entschädigung eingetreten ist oder der Berechtigte auf die Erteilung des Entschädigungsbescheides verzichtet hat. Die ursprünglichen Verbindlichkeiten nach § 3 Abs. 4 Satz 1 erlöschen mit Entstehen eines Anspruches nach Satz 1. In Härtefällen können Stundungs-und Zahlungsvereinbarungen getroffen werden.
 
@@ -73,6 +82,8 @@ Verbindlichkeiten
 4. bei Geschäftsgrundstücken, Mietwohngrundstücken mit zwei Wohnungen, nicht unter Nummer 3 fallenden gemischt genutzten Grundstücken, Einfamilienhäusern und sonstigen bebauten Grundstücken das 7fache,
 
 5. bei unbebauten Grundstücken das 20fache
+
+des vor der Schädigung zuletzt festgestellten Einheitswertes; sind nur Teilflächen eines Grundstücks zu entschädigen, richtet sich der Vervielfältiger nach der Nutzungsart des Gesamtgrundstücks zum Zeitpunkt der Schädigung. Bei Grundstücken, für die ein Abgeltungsbetrag nach der Verordnung über die Aufhebung der Gebäudeentschuldungssteuer vom 31. Juli 1942 (RGBl. I S. 501) entrichtet worden ist, ist dieser dem Einheitswert hinzuzurechnen. Ist der Abgeltungsbetrag nicht mehr bekannt, so ist der Einheitswert um ein Fünftel zu erhöhen.
 
 (2) Ist ein Einheitswert nicht festgestellt worden oder nicht mehr bekannt, aber im Verfahren nach dem Beweissicherungs- und Feststellungsgesetz ein Ersatzeinheitswert ermittelt worden, so ist dieser maßgebend. Er wird der zuständigen Behörde von der Ausgleichsverwaltung im Wege der Amtshilfe mitgeteilt.
 
@@ -100,14 +111,15 @@ Verbindlichkeiten
 
 5. Mit Wirtschaftsgütern im Sinne der Nummern 3 und 4 in unmittelbarem Zusammenhang stehende Betriebsschulden sind im dort genannten Verhältnis zu mindern.
 
+Soweit ein unmittelbarer Zusammenhang zwischen bestimmten Wirtschaftsgütern und bestimmten Betriebsschulden nicht besteht, sind die Schulden den einzelnen Wirtschaftsgütern anteilig zuzuordnen. Ist Berechtigter die in Auflösung befindliche Gesellschaft und wurde ein Gesellschaftsanteil vor Überführung des Unternehmens in Volkseigentum staatlich verwaltet oder in Volkseigentum überführt, so ist dieser Anteil anhand der letzten Bilanz oder sonstigen beweiskräftigen Unterlagen für den letzten Stichtag vor seiner Schädigung zu berechnen; dieser Anteil ist aus dem staatlichen Anteil zum Zeitpunkt der Schädigung des Unternehmens herauszurechnen. Für die übrigen Gesellschaftsanteile bestimmt sich deren Wert anhand der Bilanz oder sonstigen beweiskräftigen Unterlagen für den letzten Stichtag vor Überführung des Unternehmens in Volkseigentum. Die nach den Sätzen 4 und 5 ermittelten Werte sind zusammenzurechnen.
+
 (2a) Gehört zum Betriebsvermögen eines Unternehmens mit höchstens zehn Mitarbeitern einschließlich mitarbeitender Familienmitglieder nicht mehr als ein Betriebsgrundstück, ist auf Antrag des Berechtigten die Bemessungsgrundlage mit dem siebenfachen Einheitswert des Grundstücks zuzüglich des sonstigen nach Absatz 2 Satz 2 Nr. 2 bis 5 und Satz 3 zu bewertenden Betriebsvermögens zu ermitteln; die Absätze 1 und 2 sind in diesem Fall nicht anzuwenden.
 
 (3) Ist eine Bemessungsgrundlage nach den Absätzen 1 und 2 nicht zu ermitteln, so ist sie zu schätzen.
 
 (4) Hat der Berechtigte nach § 6 Abs. 6a Satz 1 des Vermögensgesetzes einzelne Vermögensgegenstände zurückbekommen, so ist deren Wert im Zeitpunkt der Rückgabe von der Bemessungsgrundlage für die Entschädigung des Unternehmens abzuziehen. Dieser ist um den Wert der nach § 6 Abs. 6a Satz 2 des Vermögensgesetzes übernommenen Schulden zu mindern. Steht dem Berechtigten aufgrund gesetzlicher Vorschriften oder vertraglicher Vereinbarung statt der Rückgabe einzelner Vermögenswerte nach § 6 Abs. 6a des Vermögensgesetzes der Verkaufserlös oder der Anspruch auf Zahlung des Verkehrswerts zu, gelten die Sätze 1 und 2 entsprechend.
 
-### § 5 — Bemessungsgrundlage der Entschädigung für Forderungen
-und Schutzrechte
+### § 5 — Bemessungsgrundlage der Entschädigung für Forderungen und Schutzrechte
 
 (1) Bemessungsgrundlage der Entschädigung von privaten geldwerten Ansprüchen, z. B. Kontoguthaben, hypothekarisch gesicherte Forderungen, Hinterlegungsbeträge und Geschäftsguthaben bei Genossenschaften, die durch Abführung an den Staatshaushalt enteignet wurden, ist vorbehaltlich des Satzes 2 der im Verhältnis 2 zu 1 auf Deutsche Mark umgestellte buchmäßige Betrag im Zeitpunkt der Schädigung. Für in Reichsmark ausgewiesene Beträge gilt § 2 Abs. 2 des Ausgleichsleistungsgesetzes, wenn die Schädigung vor dem 24. Juni 1948 erfolgte. Ist der bei der Aufhebung der staatlichen Verwaltung oder der am 31. Dezember 1992 ausgewiesene Betrag höher, gilt dieser, es sei denn, die Erhöhung rührt aus der Veräußerung eines Vermögenswertes her, der jetzt an den Berechtigten zurückübertragen worden ist. Eine rückwirkende Verzinsung findet nicht statt. Öffentlich-rechtliche Verbindlichkeiten, die schon vor der Inverwaltungnahme entstanden waren, danach angefallene Erbschaftsteuer sowie privatrechtliche Verbindlichkeiten, insbesondere Unterhaltsschulden des Kontoinhabers, bleiben abgezogen. Für nicht enteignete Kontoguthaben beläuft sich die Bemessungsgrundlage der Entschädigung auf den entsprechenden Unterschiedsbetrag.
 
@@ -130,6 +142,18 @@ und Schutzrechte
 2. Sammlungen, Kunst- und Luxusgegenstände sowie einer Liebhaberei dienende Gegenstände,
 
 3. Gegenstände, die der Berufsausübung dienen.
+
+(3) Die Bemessungsgrundlage für Kraftfahrzeuge beträgt bei einem Alter des Fahrzeugs zum Zeitpunkt des Entzugs von
+
+| 20 und mehr Jahren | 500 |  |
+| --- | --- | --- |
+| 15 - 19 Jahren | 1.000 |  |
+| 10 - 14 Jahren | 1.500 |  |
+| 5 - 9 Jahren | 2.000 |  |
+| 3 - 4 Jahren | 2.500 |  |
+| 0 - 2 Jahren | 3.000 | Deutsche Mark. |
+
+Für Motorräder und Motorroller beträgt die Bemessungsgrundlage die Hälfte, für Klein- und Leichtkrafträder ein Viertel; für Lastkraftwagen ab drei Tonnen und Omnibusse erhöht sie sich um ein Viertel.
 
 (4) Die Höchstgrenze der Summe der Bemessungsgrundlage für sämtliche zu entschädigenden beweglichen Sachen eines Berechtigten beträgt 40.000 Deutsche Mark.
 
@@ -232,6 +256,8 @@ und Schutzrechte
 12. Vermögenswerte, die nach § 1b des Vermögenszuordnungsgesetzes in der Fassung des Artikels 16 Nr. 4 des Registerverfahrensbeschleunigungsgesetzes dem Entschädigungsfonds zugeordnet werden;
 
 13. Zuschüsse aus dem Bundeshaushalt ab 1. Januar 2004.
+
+Ein Anspruch der Berechtigten gegen den Entschädigungsfonds auf Einforderung seiner Einnahmen besteht nicht.
 
 (2) Zur Überbrückung etwaiger Liquiditätsengpässe können aus dem Bundeshaushalt zinslose Liquiditätsdarlehen nach Maßgabe des jeweiligen Haushaltsplans geleistet werden. Die Rückzahlung an den Bund erfolgt bei Einnahmeüberschüssen. Einzelheiten regelt das Bundesministerium der Finanzen.
 

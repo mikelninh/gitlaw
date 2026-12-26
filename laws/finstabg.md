@@ -46,6 +46,8 @@
 
 3. drei Vertretern der Bundesanstalt für Finanzdienstleistungsaufsicht (Bundesanstalt).
 
+Das für den Geschäftsbereich Abwicklung zuständige Mitglied des Direktoriums der Bundesanstalt für Finanzdienstleistungsaufsicht gehört dem Ausschuss als beratendes Mitglied ohne Stimmrecht an. Für jeden Vertreter haben die genannten Institutionen auch einen Stellvertreter zu benennen.
+
 (4) Der Ausschuss für Finanzstabilität soll einmal im Quartal vom Vorsitzenden einberufen werden. Jedes Mitglied kann aus wichtigem Grund die kurzfristige Einberufung des Ausschusses verlangen. Zu den Sitzungen können vom Vorsitzenden Dritte hinzugezogen werden. Der Ausschuss gibt sich einvernehmlich eine Geschäftsordnung.
 
 (5) Beschlüsse des Ausschusses für Finanzstabilität bedürfen, soweit nichts anderes bestimmt ist, der einfachen Mehrheit. Entscheidungen über Warnungen und Empfehlungen und deren Veröffentlichung nach § 3 Absatz 6 sollen einstimmig getroffen werden, Beschlussfassungen über die Berichtsvorlage nach Absatz 9 sollen einstimmig ergehen. Entscheidungen nach Satz 2 können nicht gegen die Stimmen der anwesenden Vertreter der Deutschen Bundesbank getroffen werden.

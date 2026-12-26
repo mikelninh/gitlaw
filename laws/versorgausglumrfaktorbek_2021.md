@@ -11,17 +11,41 @@ Auf Grund des § 187 Absatz 3 Satz 2 und des § 281a Absatz 3 Satz 3 des Sechste
 
 Die auf Grund des vorläufigen Durchschnittsentgelts und des Beitragssatzes für das Jahr 2021 berechneten Faktoren betragen im Jahr 2021
 
-1.
+1. in der allgemeinen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 7.726,6260, |
+| --- | --- |
+
+| von Entgeltpunkten (Ost) in Beiträge | 7.316,8807, |
+| --- | --- |
+
 b)
 
-2.
+| von Beiträgen, Barwerten, Deckungskapitalien und vergleichbaren Deckungsrücklagen in Entgeltpunkte | 0,0001294226, |
+| --- | --- |
+
+| von Beiträgen in Entgeltpunkte (Ost) | 0,0001366703, |
+| --- | --- |
+
+2. in der knappschaftlichen Rentenversicherung für die Umrechnung
 
 a)
 
+| von Entgeltpunkten in Beiträge | 10.260,6270, |
+| --- | --- |
+
+| von Entgeltpunkten (Ost) in Beiträge | 9.716,5028, |
+| --- | --- |
+
 b)
+
+| von Beiträgen in Entgeltpunkte | 0,0000974599, |
+| --- | --- |
+
+| von Beiträgen in Entgeltpunkte (Ost) | 0,0001029177. |
+| --- | --- |
 
 ### Schlussformel
 

@@ -18,6 +18,20 @@ Bei dem gewerbsmäßigen Herstellen oder Behandeln von
 
 2. mit den in Nummer 1 bezeichneten Mitteln vergleichbaren Stoffen und Zubereitungen aus Stoffen, die dazu bestimmt sind, zur Beeinflussung des Aussehens in oder unter die menschliche Haut eingebracht zu werden und dort, auch vorübergehend, zu verbleiben,
 
+dürfen die in Satz 2 genannten Stoffe nicht verwendet werden. Stoffe im Sinne des Satzes 1 sind
+
+1. Stoffe, die in der Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom 30. November 2009 über kosmetische Mittel (ABl. L 342 vom 22.12.2009, S. 59), die zuletzt durch die Verordnung (EU) 2015/1298 vom 28. Juli 2015 (ABl. L 199 vom 29.7.2015, S. 22) geändert worden ist,
+
+a) in Anhang II aufgeführt sind oder
+
+b) in Anhang IV aufgeführt sind und nach Anhang IV Spalte g nur in auszuspülenden oder abzuspülenden Mitteln, nicht in Mitteln, die auf Schleimhäute aufgetragen werden, oder nicht in Augenmitteln verwendet werden dürfen,
+
+2. Azofarbstoffe, die durch reduktive Spaltung einer oder mehrerer Azogruppen in eines oder mehrere der in Anlage 1 aufgeführten Amine aufspalten,
+
+3. die in Anlage 2 aufgeführten Farbstoffe,
+
+4. para-Phenylendiamin sowie sein Hydrochlorid oder Sulfat (CI 76060).
+
 ### § 2 — Mitteilungspflichten
 
 (1) Der Hersteller hat der für die Überwachung zuständigen Behörde, in deren Zuständigkeitsbereich der Ort der Herstellung liegt, vor dem erstmaligen Inverkehrbringen mitzuteilen, an welchem Ort das Mittel nach § 1 Satz 1 hergestellt wird. Der Hersteller kann die Verpflichtung nach Satz 1 auf einen Beauftragten übertragen. Hersteller ist auch, in dessen Auftrag ein Mittel hergestellt wird. Bei Mitteln, die aus dem Ausland eingeführt werden, hat der für die Einfuhr Verantwortliche vor der erstmaligen Einfuhr der Behörde, in deren Zuständigkeit der Ort der Einfuhr liegt, diesen Ort sowie die weiteren Orte, an denen die Mittel eingeführt werden, mitzuteilen. Die Behörde, der die Einfuhr eines Mittels mitgeteilt worden ist, unterrichtet im Falle der Nennung weiterer Einfuhrorte die dort für die Überwachung zuständigen Behörden über die Einfuhr des Mittels.
@@ -27,6 +41,8 @@ Bei dem gewerbsmäßigen Herstellen oder Behandeln von
 1. Handelsname,
 
 2. Zusammensetzung nach Art und Menge der verwendeten Stoffe und, soweit vorhanden, unter Verwendung der INCI-Bezeichnungen.
+
+Sind die Angaben in elektronischer Form verfügbar, sind sie auf elektronischem Weg dem Bundesamt zu übermitteln. Das Bundesamt leitet diese Angaben an die ihm von den zuständigen Behörden der Länder benannten Informations- und Behandlungszentren für Vergiftungen weiter.
 
 (3) Die Angaben nach Absatz 2 dürfen nur zu dem Zweck verwendet werden, Anfragen zur Behandlung von gesundheitlichen Beeinträchtigungen zu beantworten. Sie sind von anderen Unterlagen getrennt aufzubewahren.
 
@@ -80,6 +96,78 @@ Diese Verordnung tritt am 1. Mai 2009 in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 1 Satz 2 Nr. 2)
+### Anlage 1 — (zu § 1 Satz 2 Nr. 2) Liste der Amine, die bei der reduktiven Spaltung von Azofarbstoffen entstehen
 
-### Anlage 2 — (zu § 1 Satz 2 Nr. 3)
+(Fundstelle: BGBl. I 2008, 2217 - 2218)
+
+| Stoffname | CAS-Nummer | Index-Nummer | EG-Nummer |
+| --- | --- | --- | --- |
+| Biphenyl-4-ylamin 4-Aminobiphenyl Xenylamin | 92-67-1 | 612-072-00-6 | 202-177-1 |
+| Benzidin | 92-87-5 | 612-042-00-2 | 202-199-1 |
+| 4-Chlor-o-toluidin | 95-69-2 |  | 202-411-6 |
+| 2-Naphthylamin | 91-59-8 | 612-022-00-3 | 202-080-4 |
+| o-Aminoazotoluol 4-Amino-2´,3-dimethylazobenzol 4-o-Tolylazo-o-toluidin | 97-56-3 | 611-006-00-3 | 202-591-2 |
+| 5-Nitro-o-toluidin | 99-55-8 |  | 202-765-8 |
+| 4-Chloranilin | 106-47-8 | 612-137-00-9 | 203-401-0 |
+| 4-Methoxy-m-phenylendiamin 2,4-Diaminoanisol | 615-05-4 |  | 210-406-1 |
+| 4,4´-Methylendianilin 4,4´-Diaminodiphenylmethan | 101-77-9 | 612-051-00-1 | 202-974-4 |
+| 3,3´-Dichlorbenzidin 3,3´-Dichlorbiphenyl-4,4´-ylendiamin | 91-94-1 | 612-068-00-4 | 202-109-0 |
+| 3,3´-Dimethoxybenzidin o-Dianisidin | 119-90-4 | 612-036-00-X | 204-355-4 |
+| 3,3´-Dimethylbenzidin 4,4´-Bi-o-Toluidin | 119-93-7 | 612-041-00-7 | 204-358-0 |
+| 4,4´-Methylendi-o-toluidin 3,3´-Dimethyl-4,4´-diaminodiphenylmethan | 838-88-0 | 612-085-00-7 | 212-658-8 |
+| 6-Methoxy-m-toluidin p-Cresidin | 120-71-8 |  | 204-419-1 |
+| 4,4´-Methylen-bis-(2-chloranilin) 2,2´-Dichlor-4,4´-methylendianilin | 101-14-4 | 612-078-00-9 | 202-918-9 |
+| 4,4´-Oxydianilin | 101-80-4 |  | 202-977-0 |
+| 4,4´-Thiodianilin | 139-65-1 |  | 205-370-9 |
+| o-Toluidin 2-Aminotoluol | 95-53-4 | 612-091-00-X | 202-429-0 |
+| 4-Methyl-m-phenylendiamin 2,4-Toluylendiamin | 95-80-7 | 612-099-00-3 | 202-453-1 |
+| 2,4,5-Trimethylanilin | 137-17-7 |  | 205-282-0 |
+| o-Anisidin 2-Methoxyanilin | 90-04-0 | 612-035-00-4 | 201-963-1 |
+| 4-Amino-azobenzol | 60-09-3 | 611-008-00-4 | 200-453-6 |
+| 4-Amino-3-fluorphenol | 399-95-1 | 604-028-00-X | 418-230-9 |
+| 6-Amino-2-ethoxynaphthaline | 293733-21-8 |  |  |
+| 2,4-Xylidin | 95-68-1 |  |  |
+| 2,6-Xylidin | 87-62-7 |  |  |
+
+### Anlage 2 — (zu § 1 Satz 2 Nr. 3) Farbstoffe, die beim Herstellen und Behandeln von Mitteln nach § 1 Satz 1 nicht verwendet werden dürfen
+
+(Fundstelle: BGBl. I 2008, 2219)
+
+| CI-Name | CAS-Nummer | CI-Nummer |
+| --- | --- | --- |
+| Acid Green 16 | 12768-78-4 | 44025 |
+| Acid Red 26 | 3761-53-3 | 16150 |
+| Acid Violet 17 | 4129-84-4 | 42650 |
+| Acid Violet 49 | 1694-09-3 | 42640 |
+| Acid Yellow 36 | 587-98-4 | 13065 |
+| Basic Blue 7 | 2390-60-5 | 42595 |
+| Basic Green 1 | 633-03-4 | 42040 |
+| Basic Red 1 | 989-38-8 | 45160 |
+| Basic Red 9 | 569-61-9 | 42500 |
+| Basic Violet 1 | 8004-87-3 | 42535 |
+| Basic Violet 10 | 81-88-9 | 45170 |
+| Basic Violet 3 | 548-62-9 | 42555 |
+| Disperse Blue 1 | 2475-45-8 | 64500 |
+| Disperse Blue 106 | 12223-01-7 |  |
+| Disperse Blue 124 | 61951-51-7 |  |
+| Disperse Blue 3 | 2475-46-9 | 61505 |
+| Disperse Blue 35 | 12222-75-2 |  |
+| Disperse Orange 3 | 730-40-5 | 11005 |
+| Disperse Orange 37 | 12223-33-5 |  |
+| Disperse Red 1 | 2872-52-8 | 11110 |
+| Disperse Red 17 | 3179-89-3 | 11210 |
+| Disperse Yellow 3 | 2832-40-8 | 11855 |
+| Disperse Yellow 9 | 6373-73-5 | 10375 |
+| Pigment Orange 5 | 3468-63-1 | 12075 |
+| Pigment Red 53 | 2092-56-0 | 15585 |
+| Pigment Violet 3 | 1325-82-2 | 42535:2 |
+| Pigment Violet 39 | 64070-98-0 | 42555:2 |
+| Solvent Blue 35 | 17354-14-2 | 61554 |
+| Solvent Orange 7 | 3118-97-6 | 12140 |
+| Solvent Red 24 | 85-83-6 | 26105 |
+| Solvent Red 49 | 509-34-2 | 45170:1 |
+| Solvent Violet 9 | 467-63-0 | 42555:1 |
+| Solvent Yellow 1 | 60-09-3 | 11000 |
+| Solvent Yellow 2 | 60-11-7 | 11020 |
+| Solvent Yellow 3 | 97-56-3 | 11160 |
+| Solvent Yellow 14 | 842-07-09 | 12055 |

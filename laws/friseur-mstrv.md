@@ -1,10 +1,9 @@
-# Verordnung über das Meisterprüfungsberufsbild und über die
-Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
-im Friseur-Handwerk
+# Verordnung über das Meisterprüfungsberufsbild und über die Prüfungsanforderungen in den Teilen I und II der Meisterprüfung im Friseur-Handwerk
 
 **Abkürzung:** Friseur-MstrV
 **Ausfertigungsdatum:** 2001-04-19
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 34 V v. 18.1.2022 I 39
+**Stand:** Zuletzt geändert durch Art. 2 V v. 4.8.2026 I Nr. 232
+**Hinweis:** V aufgeh. durch § 10 idF d. Art. 2 V v. 4.8.2026 I Nr. 232 mWv 1.3.2027; Ersetzt durch V 7110-3-223 v. 4.8.2026 I Nr. 232 (Friseur-MstrV 2027)
 
 ---
 
@@ -60,8 +59,7 @@ Die Meisterprüfung im Friseur-Handwerk umfasst folgende selbständige Prüfungs
 
 15. Handpflege, Maniküre sowie Nagelgestaltung durchführen.
 
-### § 3 — Gliederung, Prüfungsdauer und Bestehen des
-Teils I
+### § 3 — Gliederung, Prüfungsdauer und Bestehen des Teils I
 
 (1) Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
@@ -94,6 +92,8 @@ Teils I
 2. Erstellen eines Angebots,
 
 3. Ausführen der Arbeiten.
+
+Die Entwurfs-, Planungs- und Berechnungsunterlagen sowie das Erstellen eines Angebots werden zusammen mit 30 vom Hundert, das Ausführen der Arbeiten mit 70 vom Hundert gewichtet. In die Bewertung des Ausführens der Arbeiten gehen die Elemente nach Absatz 1 Nr. 1 mit 50 vom Hundert, die Elemente nach Absatz 1 Nr. 2 mit 30 vom Hundert und die Elemente nach Absatz 1 Nr. 3 mit 20 vom Hundert ein.
 
 ### § 5 — Fachgespräch
 
@@ -135,9 +135,53 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 (3) In jedem der Prüfungsfächer ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Gestaltung und Technik Der Prüfling soll nachweisen, dass er in der Lage ist, Kundenwünsche zu ermitteln, Haar und Haut der Kunden zu beurteilen und unter sachgerechtem Einsatz unterschiedlicher Produkte Haarschnitte, Frisuren und kosmetische Behandlungen zu planen und zu berechnen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten einer individuellen Kundenberatung aufzeigen,b)Haar und Haut beurteilen,c)Frisuren und Make-up entwerfen, dabei Farben- und Formenlehre sowie kundenindividuelle, gesellschaftliche, kulturelle und modische Einflüsse berücksichtigen,d)Wirkungsweise und Inhaltsstoffe unterschiedlicher Produkte beschreiben und die Auswahl für den jeweiligen Kunden begründen,e)Methoden von haarfärbenden und haarstrukturverändernden Maßnahmen beschreiben und beurteilen,f)die Anwendung unterschiedlicher Haarschneidetechniken beschreiben und begründen,g)Methoden der Haarpflege und der Frisurengestaltung aufzeigen und unterschiedliche Anwendungen begründen,h)pflegende und dekorative kosmetische Maßnahmen beschreiben und dabei die Erfordernisse unterschiedlicher Hauttypen beachten,i)Methoden der Nagelpflege und dekorativen Nagelbehandlung einschließlich Nageldesign aufzeigen,k)Möglichkeiten für Haarersatz für den Kunden individuell beurteilen und bewerten; Möglichkeiten einer individuellen Kundenberatung aufzeigen, Haar und Haut beurteilen, Frisuren und Make-up entwerfen, dabei Farben- und Formenlehre sowie kundenindividuelle, gesellschaftliche, kulturelle und modische Einflüsse berücksichtigen, Wirkungsweise und Inhaltsstoffe unterschiedlicher Produkte beschreiben und die Auswahl für den jeweiligen Kunden begründen, Methoden von haarfärbenden und haarstrukturverändernden Maßnahmen beschreiben und beurteilen, die Anwendung unterschiedlicher Haarschneidetechniken beschreiben und begründen, Methoden der Haarpflege und der Frisurengestaltung aufzeigen und unterschiedliche Anwendungen begründen, pflegende und dekorative kosmetische Maßnahmen beschreiben und dabei die Erfordernisse unterschiedlicher Hauttypen beachten, Methoden der Nagelpflege und dekorativen Nagelbehandlung einschließlich Nageldesign aufzeigen, Möglichkeiten für Haarersatz für den Kunden individuell beurteilen und bewerten;
+1. Gestaltung und Technik
 
-2. Salonmanagement Der Prüfling soll nachweisen, dass er in der Lage ist, die Abwicklung von Aufträgen sowie Aufgaben der Betriebsführung und Betriebsorganisation in einem Friseurbetrieb wahrzunehmen und Maßnahmen, die für den technischen und wirtschaftlichen Erfolg notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:a)Anforderungen des Unfall-, Arbeits-, Gesundheits- und Umweltschutzes berücksichtigen und diesbezügliche Vorschriften anwenden,b)ein Salonkonzept für Kundenberatung und -betreuung entwickeln,c)betriebliche Kosten ermitteln,d)für einen vorgegebenen Salon Preise für Dienstleistungen und Handelswaren kalkulieren und festlegen; dabei sind insbesondere Kosten, Auslastung und Marktsituation zu berücksichtigen,e)Betriebsablauf unter Berücksichtigung von Nachfrage, Personalsituation und Arbeitszeitmodellen planen und steuern, Einsatz von Material und Geräten planen,f)Personalführungskonzepte für einen Friseursalon entwickeln,g)Erscheinungsbild, Stärken und Schwächen eines vorgegebenen Salons analysieren,h)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden für den Dienstleistungs- und Verkaufsbereich entwerfen,i)betriebliches Qualitätsmanagement darstellen,k)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen. Anforderungen des Unfall-, Arbeits-, Gesundheits- und Umweltschutzes berücksichtigen und diesbezügliche Vorschriften anwenden, ein Salonkonzept für Kundenberatung und -betreuung entwickeln, betriebliche Kosten ermitteln, für einen vorgegebenen Salon Preise für Dienstleistungen und Handelswaren kalkulieren und festlegen; dabei sind insbesondere Kosten, Auslastung und Marktsituation zu berücksichtigen, Betriebsablauf unter Berücksichtigung von Nachfrage, Personalsituation und Arbeitszeitmodellen planen und steuern, Einsatz von Material und Geräten planen, Personalführungskonzepte für einen Friseursalon entwickeln, Erscheinungsbild, Stärken und Schwächen eines vorgegebenen Salons analysieren, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden für den Dienstleistungs- und Verkaufsbereich entwerfen, betriebliches Qualitätsmanagement darstellen, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen.
+Der Prüfling soll nachweisen, dass er in der Lage ist, Kundenwünsche zu ermitteln, Haar und Haut der Kunden zu beurteilen und unter sachgerechtem Einsatz unterschiedlicher Produkte Haarschnitte, Frisuren und kosmetische Behandlungen zu planen und zu berechnen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten einer individuellen Kundenberatung aufzeigen,
+
+b) Haar und Haut beurteilen,
+
+c) Frisuren und Make-up entwerfen, dabei Farben- und Formenlehre sowie kundenindividuelle, gesellschaftliche, kulturelle und modische Einflüsse berücksichtigen,
+
+d) Wirkungsweise und Inhaltsstoffe unterschiedlicher Produkte beschreiben und die Auswahl für den jeweiligen Kunden begründen,
+
+e) Methoden von haarfärbenden und haarstrukturverändernden Maßnahmen beschreiben und beurteilen,
+
+f) die Anwendung unterschiedlicher Haarschneidetechniken beschreiben und begründen,
+
+g) Methoden der Haarpflege und der Frisurengestaltung aufzeigen und unterschiedliche Anwendungen begründen,
+
+h) pflegende und dekorative kosmetische Maßnahmen beschreiben und dabei die Erfordernisse unterschiedlicher Hauttypen beachten,
+
+i) Methoden der Nagelpflege und dekorativen Nagelbehandlung einschließlich Nageldesign aufzeigen,
+
+k) Möglichkeiten für Haarersatz für den Kunden individuell beurteilen und bewerten;
+
+2. Salonmanagement
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, die Abwicklung von Aufträgen sowie Aufgaben der Betriebsführung und Betriebsorganisation in einem Friseurbetrieb wahrzunehmen und Maßnahmen, die für den technischen und wirtschaftlichen Erfolg notwendig sind, kundenorientiert einzuleiten und abzuschließen. Bei der Aufgabenstellung sollen jeweils mehrere der nachfolgend aufgeführten Qualifikationen verknüpft werden:
+
+a) Anforderungen des Unfall-, Arbeits-, Gesundheits- und Umweltschutzes berücksichtigen und diesbezügliche Vorschriften anwenden,
+
+b) ein Salonkonzept für Kundenberatung und -betreuung entwickeln,
+
+c) betriebliche Kosten ermitteln,
+
+d) für einen vorgegebenen Salon Preise für Dienstleistungen und Handelswaren kalkulieren und festlegen; dabei sind insbesondere Kosten, Auslastung und Marktsituation zu berücksichtigen,
+
+e) Betriebsablauf unter Berücksichtigung von Nachfrage, Personalsituation und Arbeitszeitmodellen planen und steuern, Einsatz von Material und Geräten planen,
+
+f) Personalführungskonzepte für einen Friseursalon entwickeln,
+
+g) Erscheinungsbild, Stärken und Schwächen eines vorgegebenen Salons analysieren,
+
+h) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden für den Dienstleistungs- und Verkaufsbereich entwerfen,
+
+i) betriebliches Qualitätsmanagement darstellen,
+
+k) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beschreiben und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll insgesamt nicht länger als sechs Stunden dauern.
 
@@ -161,6 +205,6 @@ Auf der Grundlage der Prüfungsleistungen im Meisterprüfungsprojekt wird ein Fa
 
 Die Regelungen des § 7 Absatz 5 und 6 gelten nicht für die bis zum 31. Dezember 2011 begonnenen Prüfungsverfahren. Diese werden nach den bisherigen Vorschriften zu Ende geführt.
 
-### § 10 — Inkrafttreten, Außerkrafttreten
+### § 10 — Außerkrafttreten
 
-Diese Verordnung tritt am 1. September 2001 in Kraft.
+Diese Verordnung tritt mit Ablauf des 28. Februar 2027 außer Kraft.

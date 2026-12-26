@@ -158,39 +158,167 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (1) Der Prüfungsteil "Handlungsspezifische Qualifikationen" umfasst die Handlungsbereiche "Technik", "Organisation" sowie "Führung und Personal". Die Handlungsbereiche enthalten folgende Qualifikationsschwerpunkte:
 
-1. Handlungsbereich "Technik":a)Betriebstechnik in der Kreislauf- und Abfallwirtschaft,b)Logistik, Sammlung und Transport,c)Stadtreinigung und Winterdienst; Betriebstechnik in der Kreislauf- und Abfallwirtschaft, Logistik, Sammlung und Transport, Stadtreinigung und Winterdienst;
+1. Handlungsbereich "Technik":
 
-2. Handlungsbereich "Organisation":a)Kostenwesen,b)Betriebsführung, Betriebsüberwachung und Kundenorientierung,c)Arbeits-, Umwelt- und Gesundheitsschutz,d)Recht; Kostenwesen, Betriebsführung, Betriebsüberwachung und Kundenorientierung, Arbeits-, Umwelt- und Gesundheitsschutz, Recht;
+a) Betriebstechnik in der Kreislauf- und Abfallwirtschaft,
 
-3. Handlungsbereich "Führung und Personal":a)Personalführung,b)Personalentwicklung,c)Managementsysteme. Personalführung, Personalentwicklung, Managementsysteme.
+b) Logistik, Sammlung und Transport,
+
+c) Stadtreinigung und Winterdienst;
+
+2. Handlungsbereich "Organisation":
+
+a) Kostenwesen,
+
+b) Betriebsführung, Betriebsüberwachung und Kundenorientierung,
+
+c) Arbeits-, Umwelt- und Gesundheitsschutz,
+
+d) Recht;
+
+3. Handlungsbereich "Führung und Personal":
+
+a) Personalführung,
+
+b) Personalentwicklung,
+
+c) Managementsysteme.
 
 (2) Es werden drei, die Handlungsbereiche integrierende Situationsaufgaben nach den Absätzen 3 bis 5 unter Berücksichtigung der "Grundlegenden Qualifikationen" gestellt. Zwei der Situationsaufgaben sind schriftlich zu lösen, eine Situationsaufgabe ist Gegenstand des situationsbezogenen Fachgespräches nach Absatz 6. Die Situationsaufgaben sind so zu gestalten, dass alle Qualifikationsschwerpunkte der Handlungsbereiche mindestens einmal thematisiert werden. Die Prüfungsdauer der schriftlichen Situationsaufgaben beträgt jeweils mindestens drei Stunden, insgesamt jedoch nicht mehr als acht Stunden.
 
 (3) In der Situationsaufgabe aus dem Handlungsbereich "Technik" sollen dessen Qualifikationsschwerpunkte den Kern bilden. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche "Organisation" sowie "Führung und Personal" integrativ mit berücksichtigen. Im Einzelnen kann die Situationsaufgabe folgende Qualifikationsinhalte aus dem Handlungsbereich "Technik" mit den Qualifikationsschwerpunkten gemäß den Nummern 1 bis 3 umfassen:
 
-1. im Qualifikationsschwerpunkt "Betriebstechnik in der Kreislauf- und Abfallwirtschaft" soll die Fähigkeit nachgewiesen werden, das Stoffstrommanagement zu führen, die Verfahrenstechniken anzuwenden, die Einrichtungen und Anlagen zu überwachen und zu steuern, um den Anlagenbetrieb entsprechend den Normen und Vorschriften zu gewährleisten. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Anwenden der chemischen, biologischen und physikalischen Methoden und Verfahren der Kreislauf- und Abfallwirtschaft,b)Führen des Stoffstrommanagements,c)Überwachen und Steuern der Einrichtungen und Anlagen unter optimalem Einsatz der Betriebsmittel,d)Planen und Einleiten von Wartungs- und Instandhaltungsmaßnahmen in Anlagen und Einrichtungen; Anwenden der chemischen, biologischen und physikalischen Methoden und Verfahren der Kreislauf- und Abfallwirtschaft, Führen des Stoffstrommanagements, Überwachen und Steuern der Einrichtungen und Anlagen unter optimalem Einsatz der Betriebsmittel, Planen und Einleiten von Wartungs- und Instandhaltungsmaßnahmen in Anlagen und Einrichtungen;
+1. im Qualifikationsschwerpunkt "Betriebstechnik in der Kreislauf- und Abfallwirtschaft" soll die Fähigkeit nachgewiesen werden, das Stoffstrommanagement zu führen, die Verfahrenstechniken anzuwenden, die Einrichtungen und Anlagen zu überwachen und zu steuern, um den Anlagenbetrieb entsprechend den Normen und Vorschriften zu gewährleisten. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
 
-2. im Qualifikationsschwerpunkt "Logistik, Sammlung und Transport" soll die Fähigkeit nachgewiesen werden, zusammen mit den Mitarbeitern und Mitarbeiterinnen entsprechend den Normen und Vorschriften Abfälle zu erfassen, zuzuordnen, zu sammeln, zu transportieren und zu lagern und die logistischen Vorgänge unter optimalen Bedingungen zu steuern. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Erfassen, Getrennthalten, Bereitstellen und Zuordnen der Abfälle für die unterschiedlichen Verwertungs-, Behandlungs- und Beseitigungswege,b)Anwenden und Nutzen der Behälter-, Schüttungs-, Transport- und Fahrzeugtechniken einschließlich Vorhaltung, Wartung und Instandhaltung,c)Erstellen der Einsatz-, Revier- und Routenplanungen,d)Koordinieren des Einsatzes der Betriebsmittel; Erfassen, Getrennthalten, Bereitstellen und Zuordnen der Abfälle für die unterschiedlichen Verwertungs-, Behandlungs- und Beseitigungswege, Anwenden und Nutzen der Behälter-, Schüttungs-, Transport- und Fahrzeugtechniken einschließlich Vorhaltung, Wartung und Instandhaltung, Erstellen der Einsatz-, Revier- und Routenplanungen, Koordinieren des Einsatzes der Betriebsmittel;
+a) Anwenden der chemischen, biologischen und physikalischen Methoden und Verfahren der Kreislauf- und Abfallwirtschaft,
 
-3. im Qualifikationsschwerpunkt "Stadtreinigung und Winterdienst" soll die Fähigkeit nachgewiesen werden, dass die Techniken und Verfahren der Stadtreinigung und des Winterdienstes gemeinsam mit den Mitarbeitern und Mitarbeiterinnen entsprechend den Normen und Vorschriften angewendet werden können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Anwenden der Techniken und Verfahren der Stadtreinigung unter optimalem Einsatz des Personals und der Betriebsmittel,b)Anwenden der Techniken und Verfahren des Winterdienstes unter optimalem Einsatz des Personals und der Betriebsmittel,c)Erstellen der Einsatz-, Revier- und Routenplanungen unter Berücksichtigung der Dringlichkeiten des Winterdienstes und der Verkehrssicherungspflicht,d)Einhalten der Dokumentationspflichten bei Stadtreinigung und Winterdienst. Anwenden der Techniken und Verfahren der Stadtreinigung unter optimalem Einsatz des Personals und der Betriebsmittel, Anwenden der Techniken und Verfahren des Winterdienstes unter optimalem Einsatz des Personals und der Betriebsmittel, Erstellen der Einsatz-, Revier- und Routenplanungen unter Berücksichtigung der Dringlichkeiten des Winterdienstes und der Verkehrssicherungspflicht, Einhalten der Dokumentationspflichten bei Stadtreinigung und Winterdienst.
+b) Führen des Stoffstrommanagements,
+
+c) Überwachen und Steuern der Einrichtungen und Anlagen unter optimalem Einsatz der Betriebsmittel,
+
+d) Planen und Einleiten von Wartungs- und Instandhaltungsmaßnahmen in Anlagen und Einrichtungen;
+
+2. im Qualifikationsschwerpunkt "Logistik, Sammlung und Transport" soll die Fähigkeit nachgewiesen werden, zusammen mit den Mitarbeitern und Mitarbeiterinnen entsprechend den Normen und Vorschriften Abfälle zu erfassen, zuzuordnen, zu sammeln, zu transportieren und zu lagern und die logistischen Vorgänge unter optimalen Bedingungen zu steuern. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Erfassen, Getrennthalten, Bereitstellen und Zuordnen der Abfälle für die unterschiedlichen Verwertungs-, Behandlungs- und Beseitigungswege,
+
+b) Anwenden und Nutzen der Behälter-, Schüttungs-, Transport- und Fahrzeugtechniken einschließlich Vorhaltung, Wartung und Instandhaltung,
+
+c) Erstellen der Einsatz-, Revier- und Routenplanungen,
+
+d) Koordinieren des Einsatzes der Betriebsmittel;
+
+3. im Qualifikationsschwerpunkt "Stadtreinigung und Winterdienst" soll die Fähigkeit nachgewiesen werden, dass die Techniken und Verfahren der Stadtreinigung und des Winterdienstes gemeinsam mit den Mitarbeitern und Mitarbeiterinnen entsprechend den Normen und Vorschriften angewendet werden können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Anwenden der Techniken und Verfahren der Stadtreinigung unter optimalem Einsatz des Personals und der Betriebsmittel,
+
+b) Anwenden der Techniken und Verfahren des Winterdienstes unter optimalem Einsatz des Personals und der Betriebsmittel,
+
+c) Erstellen der Einsatz-, Revier- und Routenplanungen unter Berücksichtigung der Dringlichkeiten des Winterdienstes und der Verkehrssicherungspflicht,
+
+d) Einhalten der Dokumentationspflichten bei Stadtreinigung und Winterdienst.
 
 (4) In der Situationsaufgabe aus dem Handlungsbereich "Organisation" sollen dessen Qualifikationsschwerpunkte den Kern bilden. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche "Technik" sowie "Führung und Personal" integrativ mit berücksichtigen. Im Einzelnen kann die Situationsaufgabe folgende Qualifikationsinhalte aus dem Handlungsbereich "Organisation" mit den Qualifikationsschwerpunkten gemäß den Nummern 1 bis 4 umfassen:
 
-1. im Qualifikationsschwerpunkt "Kostenwesen" soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren erfassen und beurteilen zu können. Die Fähigkeit umfasst, Möglichkeiten der Kostenbeeinflussung aufzuzeigen und Maßnahmen zum kostenbewussten Handeln zu planen, zu organisieren, einzuleiten und zu überwachen. Es soll ferner die Fähigkeit nachgewiesen werden, Kalkulationsverfahren anwenden und organisatorische sowie personelle Maßnahmen auch in ihrer Bedeutung als Kostenfaktoren beurteilen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Planen, Erfassen, Analysieren und Bewerten von Kosten,b)Überwachen und Einhalten des Budgets,c)Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Konzepte,d)Beeinflussen des Kostenbewusstseins der Mitarbeiter und Mitarbeiterinnen,e)Anwenden von Kalkulationsverfahren,f)Anwenden von Instrumenten der Zeitwirtschaft,g)Abwickeln von Aufträgen über Lieferungen und Leistungen; Planen, Erfassen, Analysieren und Bewerten von Kosten, Überwachen und Einhalten des Budgets, Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Konzepte, Beeinflussen des Kostenbewusstseins der Mitarbeiter und Mitarbeiterinnen, Anwenden von Kalkulationsverfahren, Anwenden von Instrumenten der Zeitwirtschaft, Abwickeln von Aufträgen über Lieferungen und Leistungen;
+1. im Qualifikationsschwerpunkt "Kostenwesen" soll die Fähigkeit nachgewiesen werden, betriebswirtschaftliche Zusammenhänge und kostenrelevante Einflussfaktoren erfassen und beurteilen zu können. Die Fähigkeit umfasst, Möglichkeiten der Kostenbeeinflussung aufzuzeigen und Maßnahmen zum kostenbewussten Handeln zu planen, zu organisieren, einzuleiten und zu überwachen. Es soll ferner die Fähigkeit nachgewiesen werden, Kalkulationsverfahren anwenden und organisatorische sowie personelle Maßnahmen auch in ihrer Bedeutung als Kostenfaktoren beurteilen und berücksichtigen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
 
-2. im Qualifikationsschwerpunkt "Betriebsführung, Betriebsüberwachung und Kundenorientierung" soll die Fähigkeit nachgewiesen werden, dass die Instrumente der Betriebsführung, Betriebsüberwachung und Kundenbetreuung gemeinsam mit den Mitarbeitern und Mitarbeiterinnen entsprechend den Normen und Vorschriften beherrscht werden. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Disponieren von Betriebsmitteln, Geräten, Fahrzeugen und Betriebseinrichtungen,b)Planen des Personaleinsatzes,c)Anwenden von Betriebs- und Hilfsmitteln sowie Kommunikationstechniken bei der Disposition,d)Anwenden von Grundlagen der Betriebsüberwachung bei Anlagen und Betriebseinrichtungen sowie im Bereich der Sammlung, des Transportes von Abfällen, der Stadtreinigung und des Winterdienstes,e)Einhalten der Güteanforderungen an Stoffströme mit Probenahme, Analytik und Gütesicherung,f)Anwenden von Kenntnissen über Organisationsverschulden unter Berücksichtigung der Betriebsorganisation und der Managementhaftung,g)Darstellen der Möglichkeiten der Kundenbetreuung, der Kundenorientierung und Wirkungen auf die Kundenbindung,h)Bearbeiten von Kundenaufträgen; Disponieren von Betriebsmitteln, Geräten, Fahrzeugen und Betriebseinrichtungen, Planen des Personaleinsatzes, Anwenden von Betriebs- und Hilfsmitteln sowie Kommunikationstechniken bei der Disposition, Anwenden von Grundlagen der Betriebsüberwachung bei Anlagen und Betriebseinrichtungen sowie im Bereich der Sammlung, des Transportes von Abfällen, der Stadtreinigung und des Winterdienstes, Einhalten der Güteanforderungen an Stoffströme mit Probenahme, Analytik und Gütesicherung, Anwenden von Kenntnissen über Organisationsverschulden unter Berücksichtigung der Betriebsorganisation und der Managementhaftung, Darstellen der Möglichkeiten der Kundenbetreuung, der Kundenorientierung und Wirkungen auf die Kundenbindung, Bearbeiten von Kundenaufträgen;
+a) Planen, Erfassen, Analysieren und Bewerten von Kosten,
 
-3. im Qualifikationsschwerpunkt "Arbeits-, Umwelt- und Gesundheitsschutz" soll die Fähigkeit nachgewiesen werden, einschlägige Gesetze, Vorschriften und Bestimmungen in ihrer Bedeutung erkennen und ihre Einhaltung sicherstellen zu können. Die Fähigkeit umfasst, Gefahren vorzubeugen, Störungen zu erkennen und zu analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einzuleiten sowie sicherzustellen, dass sich die Mitarbeiter und Mitarbeiterinnen arbeits-, umwelt- und gesundheitsschutzbewusst verhalten und entsprechend handeln. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Beurteilen, Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes,b)Fördern des Bewusstseins der Mitarbeiter und Mitarbeiterinnen bezüglich der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,c)Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,d)Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Stoffen und Betriebsmitteln,e)Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen; Beurteilen, Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes, Fördern des Bewusstseins der Mitarbeiter und Mitarbeiterinnen bezüglich der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes, Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes, Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Stoffen und Betriebsmitteln, Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen;
+b) Überwachen und Einhalten des Budgets,
 
-4. im Qualifikationsschwerpunkt "Recht" soll das Vertrautsein mit den für die Kreislauf- und Abfallwirtschaft und Städtereinigung relevanten Rechtsvorschriften und die Fähigkeit, diese im Rahmen der Tätigkeit berücksichtigen zu können, nachgewiesen werden. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Berücksichtigen des Kreislaufwirtschafts- und Abfallrechts und des untergesetzlichen Regelwerks,b)Berücksichtigen des Wasserrechts und des Bundesimmissionsschutzrechts,c)Berücksichtigen des Güterkraftverkehrs-, Straßenverkehrs-, Gefahrgut- und Transportrechts,d)Berücksichtigen des Chemikalien- und Gefahrstoffrechts, Berücksichtigen des Straßenreinigungsrechts,e)Berücksichtigen des allgemeinen Verwaltungsrechts und der Satzungen. Berücksichtigen des Kreislaufwirtschafts- und Abfallrechts und des untergesetzlichen Regelwerks, Berücksichtigen des Wasserrechts und des Bundesimmissionsschutzrechts, Berücksichtigen des Güterkraftverkehrs-, Straßenverkehrs-, Gefahrgut- und Transportrechts, Berücksichtigen des Chemikalien- und Gefahrstoffrechts, Berücksichtigen des Straßenreinigungsrechts, Berücksichtigen des allgemeinen Verwaltungsrechts und der Satzungen.
+c) Beeinflussen der Kosten, insbesondere unter Berücksichtigung alternativer Konzepte,
+
+d) Beeinflussen des Kostenbewusstseins der Mitarbeiter und Mitarbeiterinnen,
+
+e) Anwenden von Kalkulationsverfahren,
+
+f) Anwenden von Instrumenten der Zeitwirtschaft,
+
+g) Abwickeln von Aufträgen über Lieferungen und Leistungen;
+
+2. im Qualifikationsschwerpunkt "Betriebsführung, Betriebsüberwachung und Kundenorientierung" soll die Fähigkeit nachgewiesen werden, dass die Instrumente der Betriebsführung, Betriebsüberwachung und Kundenbetreuung gemeinsam mit den Mitarbeitern und Mitarbeiterinnen entsprechend den Normen und Vorschriften beherrscht werden. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Disponieren von Betriebsmitteln, Geräten, Fahrzeugen und Betriebseinrichtungen,
+
+b) Planen des Personaleinsatzes,
+
+c) Anwenden von Betriebs- und Hilfsmitteln sowie Kommunikationstechniken bei der Disposition,
+
+d) Anwenden von Grundlagen der Betriebsüberwachung bei Anlagen und Betriebseinrichtungen sowie im Bereich der Sammlung, des Transportes von Abfällen, der Stadtreinigung und des Winterdienstes,
+
+e) Einhalten der Güteanforderungen an Stoffströme mit Probenahme, Analytik und Gütesicherung,
+
+f) Anwenden von Kenntnissen über Organisationsverschulden unter Berücksichtigung der Betriebsorganisation und der Managementhaftung,
+
+g) Darstellen der Möglichkeiten der Kundenbetreuung, der Kundenorientierung und Wirkungen auf die Kundenbindung,
+
+h) Bearbeiten von Kundenaufträgen;
+
+3. im Qualifikationsschwerpunkt "Arbeits-, Umwelt- und Gesundheitsschutz" soll die Fähigkeit nachgewiesen werden, einschlägige Gesetze, Vorschriften und Bestimmungen in ihrer Bedeutung erkennen und ihre Einhaltung sicherstellen zu können. Die Fähigkeit umfasst, Gefahren vorzubeugen, Störungen zu erkennen und zu analysieren sowie Maßnahmen zu ihrer Vermeidung oder Beseitigung einzuleiten sowie sicherzustellen, dass sich die Mitarbeiter und Mitarbeiterinnen arbeits-, umwelt- und gesundheitsschutzbewusst verhalten und entsprechend handeln. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Beurteilen, Überprüfen und Gewährleisten der Arbeitssicherheit, des Arbeits-, Gesundheits- und Umweltschutzes,
+
+b) Fördern des Bewusstseins der Mitarbeiter und Mitarbeiterinnen bezüglich der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+c) Planen und Durchführen von Unterweisungen in der Arbeitssicherheit, des Arbeits-, Umwelt- und Gesundheitsschutzes,
+
+d) Überwachen der Lagerung von und des Umgangs mit umweltbelastenden und gesundheitsgefährdenden Stoffen und Betriebsmitteln,
+
+e) Planen, Vorschlagen, Einleiten und Überprüfen von Maßnahmen zur Verbesserung der Arbeitssicherheit sowie zur Reduzierung und Vermeidung von Unfällen und von Umwelt- und Gesundheitsbelastungen;
+
+4. im Qualifikationsschwerpunkt "Recht" soll das Vertrautsein mit den für die Kreislauf- und Abfallwirtschaft und Städtereinigung relevanten Rechtsvorschriften und die Fähigkeit, diese im Rahmen der Tätigkeit berücksichtigen zu können, nachgewiesen werden. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Berücksichtigen des Kreislaufwirtschafts- und Abfallrechts und des untergesetzlichen Regelwerks,
+
+b) Berücksichtigen des Wasserrechts und des Bundesimmissionsschutzrechts,
+
+c) Berücksichtigen des Güterkraftverkehrs-, Straßenverkehrs-, Gefahrgut- und Transportrechts,
+
+d) Berücksichtigen des Chemikalien- und Gefahrstoffrechts, Berücksichtigen des Straßenreinigungsrechts,
+
+e) Berücksichtigen des allgemeinen Verwaltungsrechts und der Satzungen.
 
 (5) In der Situationsaufgabe aus dem Handlungsbereich "Führung und Personal" sollen dessen Qualifikationsschwerpunkte den Kern bilden. Die Situationsaufgabe soll darüber hinaus Qualifikationsinhalte aus den Qualifikationsschwerpunkten der Handlungsbereiche "Technik" und "Organisation" integrativ mit berücksichtigen. Im Einzelnen kann die Situationsaufgabe folgende Qualifikationsinhalte aus dem Handlungsbereich "Führung und Personal" mit den Qualifikationsschwerpunkten gemäß den Nummern 1 bis 3 umfassen:
 
-1. im Qualifikationsschwerpunkt "Personalführung" soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen zu können. Dazu gehört die Fähigkeit, die Mitarbeiter und Mitarbeiterinnen nach zielgerichteten Erfordernissen durch die Anwendung geeigneter Methoden zu verantwortlichem Handeln hinzuführen. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen,b)Auswählen und Einsetzen der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung der betrieblichen Anforderungen sowie ihrer persönlichen Eignung und Befähigung,c)Berücksichtigen der rechtlichen Rahmenbedingungen beim Einsatz von Fremdpersonal und Fremdfirmen,d)Erstellen von Anforderungsprofilen, Stellenplanungen sowie Funktions- und Stellenbeschreibungen,e)Delegieren von Aufgaben und der damit verbundenen Verantwortung,f)Fördern der Kommunikations- und Kooperationsbereitschaft,g)Anwenden von Führungsmethoden und -instrumenten,h)Beteiligen der Mitarbeiter und Mitarbeiterinnen an Verbesserungsprozessen,i)Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen; Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen, Auswählen und Einsetzen der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung der betrieblichen Anforderungen sowie ihrer persönlichen Eignung und Befähigung, Berücksichtigen der rechtlichen Rahmenbedingungen beim Einsatz von Fremdpersonal und Fremdfirmen, Erstellen von Anforderungsprofilen, Stellenplanungen sowie Funktions- und Stellenbeschreibungen, Delegieren von Aufgaben und der damit verbundenen Verantwortung, Fördern der Kommunikations- und Kooperationsbereitschaft, Anwenden von Führungsmethoden und -instrumenten, Beteiligen der Mitarbeiter und Mitarbeiterinnen an Verbesserungsprozessen, Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen;
+1. im Qualifikationsschwerpunkt "Personalführung" soll die Fähigkeit nachgewiesen werden, den Personalbedarf ermitteln und den Personaleinsatz entsprechend den betrieblichen Anforderungen sicherstellen zu können. Dazu gehört die Fähigkeit, die Mitarbeiter und Mitarbeiterinnen nach zielgerichteten Erfordernissen durch die Anwendung geeigneter Methoden zu verantwortlichem Handeln hinzuführen. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
 
-2. im Qualifikationsschwerpunkt "Personalentwicklung" soll die Fähigkeit nachgewiesen werden, auf der Grundlage einer qualitativen und quantitativen Personalplanung eine systematische Personalentwicklung durchführen zu können. Dazu gehört, Personalentwicklungspotenziale einschätzen und Personalentwicklungs- und Qualifizierungsziele festlegen zu können. Es sollen entsprechende Maßnahmen geplant, realisiert, ihre Ergebnisse überprüft und die Umsetzung im Betrieb gefördert werden können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Festlegen der Ziele für eine kontinuierliche und innovationsorientierte Personalentwicklung sowie der Erfolgskriterien, Ermitteln des Personalentwicklungsbedarfs,b)Durchführen von Potenzialeinschätzungen nach vorgegebenen Kriterien,c)Veranlassen und Überprüfen von Maßnahmen der Personalentwicklung zur Qualifizierung,d)Beraten, Fördern, Beurteilen und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung; Festlegen der Ziele für eine kontinuierliche und innovationsorientierte Personalentwicklung sowie der Erfolgskriterien, Ermitteln des Personalentwicklungsbedarfs, Durchführen von Potenzialeinschätzungen nach vorgegebenen Kriterien, Veranlassen und Überprüfen von Maßnahmen der Personalentwicklung zur Qualifizierung, Beraten, Fördern, Beurteilen und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung;
+a) Ermitteln und Bestimmen des qualitativen und quantitativen Personalbedarfs unter Berücksichtigung technischer und organisatorischer Veränderungen,
 
-3. im Qualifikationsschwerpunkt "Managementsysteme" soll die Fähigkeit nachgewiesen werden, bei der Realisierung, Verbesserung und Weiterentwicklung von Managementsystemen mitzuwirken. Die Fähigkeit umfasst, die Ziele der Managementsysteme durch Anwendung entsprechender Methoden und Führung der Mitarbeiter und Mitarbeiterinnen erreichen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:a)Berücksichtigen des Einflusses von Managementsystemen auf das Unternehmen,b)Fördern des Bewusstseins der Mitarbeiter und Mitarbeiterinnen bezüglich der Systemziele,c)Anwenden von Methoden zur Sicherung, Verbesserung und Weiterentwicklung von Managementsystemen,d)kontinuierliches Umsetzen geeigneter Maßnahmen zur Erreichung von Managementzielen. Berücksichtigen des Einflusses von Managementsystemen auf das Unternehmen, Fördern des Bewusstseins der Mitarbeiter und Mitarbeiterinnen bezüglich der Systemziele, Anwenden von Methoden zur Sicherung, Verbesserung und Weiterentwicklung von Managementsystemen, kontinuierliches Umsetzen geeigneter Maßnahmen zur Erreichung von Managementzielen.
+b) Auswählen und Einsetzen der Mitarbeiter und Mitarbeiterinnen unter Berücksichtigung der betrieblichen Anforderungen sowie ihrer persönlichen Eignung und Befähigung,
+
+c) Berücksichtigen der rechtlichen Rahmenbedingungen beim Einsatz von Fremdpersonal und Fremdfirmen,
+
+d) Erstellen von Anforderungsprofilen, Stellenplanungen sowie Funktions- und Stellenbeschreibungen,
+
+e) Delegieren von Aufgaben und der damit verbundenen Verantwortung,
+
+f) Fördern der Kommunikations- und Kooperationsbereitschaft,
+
+g) Anwenden von Führungsmethoden und -instrumenten,
+
+h) Beteiligen der Mitarbeiter und Mitarbeiterinnen an Verbesserungsprozessen,
+
+i) Einrichten, Moderieren und Steuern von Arbeits- und Projektgruppen;
+
+2. im Qualifikationsschwerpunkt "Personalentwicklung" soll die Fähigkeit nachgewiesen werden, auf der Grundlage einer qualitativen und quantitativen Personalplanung eine systematische Personalentwicklung durchführen zu können. Dazu gehört, Personalentwicklungspotenziale einschätzen und Personalentwicklungs- und Qualifizierungsziele festlegen zu können. Es sollen entsprechende Maßnahmen geplant, realisiert, ihre Ergebnisse überprüft und die Umsetzung im Betrieb gefördert werden können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Festlegen der Ziele für eine kontinuierliche und innovationsorientierte Personalentwicklung sowie der Erfolgskriterien, Ermitteln des Personalentwicklungsbedarfs,
+
+b) Durchführen von Potenzialeinschätzungen nach vorgegebenen Kriterien,
+
+c) Veranlassen und Überprüfen von Maßnahmen der Personalentwicklung zur Qualifizierung,
+
+d) Beraten, Fördern, Beurteilen und Unterstützen von Mitarbeitern und Mitarbeiterinnen hinsichtlich ihrer beruflichen Entwicklung;
+
+3. im Qualifikationsschwerpunkt "Managementsysteme" soll die Fähigkeit nachgewiesen werden, bei der Realisierung, Verbesserung und Weiterentwicklung von Managementsystemen mitzuwirken. Die Fähigkeit umfasst, die Ziele der Managementsysteme durch Anwendung entsprechender Methoden und Führung der Mitarbeiter und Mitarbeiterinnen erreichen zu können. In diesem Rahmen können folgende Qualifikationsinhalte in den Situationsaufgaben geprüft werden:
+
+a) Berücksichtigen des Einflusses von Managementsystemen auf das Unternehmen,
+
+b) Fördern des Bewusstseins der Mitarbeiter und Mitarbeiterinnen bezüglich der Systemziele,
+
+c) Anwenden von Methoden zur Sicherung, Verbesserung und Weiterentwicklung von Managementsystemen,
+
+d) kontinuierliches Umsetzen geeigneter Maßnahmen zur Erreichung von Managementzielen.
 
 (6) Im situationsbezogenen Fachgespräch soll die Fähigkeit nachgewiesen werden, betriebliche Aufgabenstellungen analysieren, strukturieren und einer begründeten Lösung zuführen zu können. Dazu gehört, Lösungsvorschläge unter Einbeziehung von Präsentationstechniken erläutern und erörtern zu können. Das situationsbezogene Fachgespräch hat die gleiche Struktur wie eine schriftliche Situationsaufgabe. Es stellt den Handlungsbereich in den Mittelpunkt, der nicht Kern einer schriftlichen Situationsaufgabe ist, und integriert insbesondere die Qualifikationsschwerpunkte, die nicht schriftlich geprüft werden. Das Fachgespräch soll für die zu prüfende Person mindestens 45 Minuten und höchstens 60 Minuten dauern.
 
@@ -216,6 +344,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 2. das situationsbezogene Fachgespräch nach § 5 Absatz 6.
 
+Aus den beiden Bewertungen der schriftlichen Situationsaufgaben und der Bewertung für das Fachgespräch ist als Bewertung des Prüfungsteils „Handlungsspezifische Qualifikationen“ das arithmetische Mittel zu berechnen.
+
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
 ### § 8 — Bestehen der Prüfung, Gesamtnote
@@ -224,7 +354,11 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 
 1. in jedem Prüfungsbereich des Prüfungsteils „Grundlegende Qualifikationen“,
 
-2. im Prüfungsteil „Handlungsspezifische Qualifikationen“ a)in jeder der beiden Situationsaufgaben undb)im Fachgespräch. in jeder der beiden Situationsaufgaben und im Fachgespräch.
+2. im Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) in jeder der beiden Situationsaufgaben und
+
+b) im Fachgespräch.
 
 (2) Ist die Prüfung bestanden, so werden die folgenden Bewertungen jeweils kaufmännisch auf eine ganze Zahl gerundet:
 
@@ -241,6 +375,8 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Bewertung für den Prüfungsteil „Grundlegende Qualifikationen“ mit 25 Prozent,
 
 2. die Bewertung für den Prüfungsteil „Handlungsspezifische Qualifikationen“ mit 75 Prozent.
+
+Die Gesamtpunktzahl ist kaufmännisch auf eine ganze Zahl zu runden. Der gerundeten Gesamtpunktzahl ist nach Anlage 1 eine Note als Dezimalzahl und die Note in Worten zuzuordnen. Die zugeordnete Note ist die Gesamtnote.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -278,11 +414,71 @@ Diese Verordnung tritt am 1. März 2005 in Kraft.
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 7 und 8)
+### Anlage 1 — (zu den §§ 7 und 8) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2271 – 2272)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 9)
+### Anlage 2 — (zu § 9) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2272 – 2273)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -296,11 +492,23 @@ Diese Verordnung tritt am 1. März 2005 in Kraft.
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
 
+Teil B – Zeugnis mit Prüfungsergebnissen:
+
 Alle Angaben des Teils A sowie zusätzlich:
 
-1. zum Prüfungsteil „Grundlegende Qualifikationen“ a)Benennung dieses Prüfungsteils und Bewertung mit Note sowieb)Benennung der Prüfungsbereiche und Bewertung mit Punkten, Benennung dieses Prüfungsteils und Bewertung mit Note sowie Benennung der Prüfungsbereiche und Bewertung mit Punkten,
+1. zum Prüfungsteil „Grundlegende Qualifikationen“
 
-2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“ a)Benennung dieses Prüfungsteils,b)Benennung der integrativen schriftlichen Situationsaufgaben in den Handlungsbereichen Technik, Organisation, Führung und Personal und Bewertung mit Noten sowiec)Benennung des situationsbezogenen Fachgesprächs mit Handlungsbereich und Bewertung mit Note, Benennung dieses Prüfungsteils, Benennung der integrativen schriftlichen Situationsaufgaben in den Handlungsbereichen Technik, Organisation, Führung und Personal und Bewertung mit Noten sowie Benennung des situationsbezogenen Fachgesprächs mit Handlungsbereich und Bewertung mit Note,
+a) Benennung dieses Prüfungsteils und Bewertung mit Note sowie
+
+b) Benennung der Prüfungsbereiche und Bewertung mit Punkten,
+
+2. zum Prüfungsteil „Handlungsspezifische Qualifikationen“
+
+a) Benennung dieses Prüfungsteils,
+
+b) Benennung der integrativen schriftlichen Situationsaufgaben in den Handlungsbereichen Technik, Organisation, Führung und Personal und Bewertung mit Noten sowie
+
+c) Benennung des situationsbezogenen Fachgesprächs mit Handlungsbereich und Bewertung mit Note,
 
 3. die errechnete Gesamtpunktzahl für die gesamte Prüfung,
 

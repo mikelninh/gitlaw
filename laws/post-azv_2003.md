@@ -52,6 +52,8 @@ Für die bei der Deutschen Post AG beschäftigten Beamtinnen und Beamten gelten 
 
 3. sie eine schwerpflegebedürftige Angehörige oder einen schwerpflegebedürftigen Angehörigen zu versorgen haben, die oder der nicht von einer anderen im Haushalt lebenden Person versorgt werden kann,
 
+sofern zwingende betriebliche Belange nicht entgegenstehen.
+
 ### § 7 — Erprobung neuer Arbeitszeitmodelle
 
 (1) Zur besseren Anpassung des Personaleinsatzes an den Arbeitsanfall kann der Vorstand der Deutschen Post AG neue Arbeitszeitmodelle zur Erprobung einführen, die eine variable Abweichung von der dienstplanmäßigen Einteilung der Arbeitszeit ermöglichen, sofern die Voraussetzungen dafür auf Grund der geltenden Arbeitszeitregelungen für vergleichbare Arbeitnehmerinnen und Arbeitnehmer der Deutschen Post AG vorliegen. Die Schwankungsbreite der Mehr- und Minderleistungen darf höchstens das Dreifache der in der Arbeitszeitverordnung festgelegten regelmäßigen Arbeitszeit betragen. Die in der Arbeitszeitverordnung festgelegten täglichen und wöchentlichen Höchstarbeitszeiten bleiben unberührt. Mehr- und Minderleistungen sind innerhalb eines Zeitraums von längstens 18 Monaten auszugleichen. Mit dem Zeitpunkt des Ausgleichs beginnt der nächste Ausgleichszeitraum.
@@ -66,6 +68,8 @@ Für die bei der Deutschen Post AG beschäftigten Beamtinnen und Beamten gelten 
 
 4. Beamtinnen und Beamte, die an einem dienstplanmäßig freien Tag mindestens zwei Stunden in Rufbereitschaft sind, eine Zeitgutschrift von einer Stunde erhalten.
 
+Die organisatorischen Einzelheiten regelt der Vorstand der Deutschen Post AG. Er orientiert sich dabei an den Bestimmungen, die für die bei der Deutschen Post AG tätigen Arbeitnehmerinnen und Arbeitnehmer gelten.
+
 ### § 8 — Arbeitszeit bei einem anderen Unternehmen oder einer öffentlichen Einrichtung
 
 Wird Beamtinnen und Beamten nach § 4 Abs. 4 des Postpersonalrechtsgesetzes oder nach § 29 Abs. 1 des Bundesbeamtengesetzes eine Tätigkeit bei einem anderen Unternehmen oder einer öffentlichen Einrichtung zugewiesen, kann der Vorstand der Deutschen Post AG die durchschnittliche regelmäßige Wochenarbeitszeit, die für diese Beamtinnen und Beamten gelten soll, entsprechend der in dem anderen Unternehmen oder der öffentlichen Einrichtung geltenden betriebsüblichen oder regelmäßigen Arbeitszeit festlegen. Die so festgelegte Arbeitszeit darf die in der Arbeitszeitverordnung festgelegte regelmäßige Arbeitszeit nicht überschreiten. Der Vorstand der Deutschen Post AG hat das Bundesministerium der Finanzen über den Erlass solcher Anordnungen unverzüglich zu unterrichten. Das Bundesministerium der Finanzen kann diese Anordnungen im Rahmen der Rechtsaufsicht ändern oder aufheben.
@@ -77,6 +81,8 @@ Wird Beamtinnen und Beamten nach § 4 Abs. 4 des Postpersonalrechtsgesetzes oder
 1. auf Antrag Ansprüche auf Dienstbefreiung für dienstlich angeordnete oder genehmigte Mehrarbeit,
 
 2. die Differenz zwischen der verminderten Arbeitszeit und der tatsächlich geleisteten Arbeitszeit bei Teilzeitbeschäftigten, die über die verminderte Arbeitszeit hinaus Dienst verrichten, weil dies für die Erfüllung der beruflichen Aufgaben angemessen und zweckmäßig ist.
+
+Arbeitszeit nach Satz 2 Nummer 2 kann dem Lebensarbeitszeitkonto nur bis zur Erreichung der regelmäßigen Arbeitszeit nach § 2 Absatz 1 gutgeschrieben werden.
 
 (2) Das bei Beginn einer Altersteilzeit nach § 1 der Postbeamtenaltersteilzeitverordnung vorhandene Zeitguthaben ist in einer zusammenhängenden Freistellungsphase am Ende der Altersteilzeit abzubauen. In den übrigen Fällen ist das Zeitguthaben bis zum Eintritt in den Ruhestand durch Freistellung vom Dienst unter Fortzahlung der Besoldung vollständig abzubauen. § 5 Absatz 3 Nummer 2 der Erholungsurlaubsverordnung gilt entsprechend. Ist eine Freistellung bis zum Eintritt in den Ruhestand nicht möglich oder endet ein Freistellungszeitraum vorzeitig, so ist das verbleibende Zeitguthaben abzugelten. Für die Ermittlung der Höhe der Abgeltung sind § 4 Absatz 1 und § 4a der Bundesmehrarbeitsvergütungsverordnung entsprechend anzuwenden.
 

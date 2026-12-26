@@ -20,7 +20,13 @@ Zweck dieser Verordnung ist es, sicherzustellen, daß in einem Verteidigungsfall
 
 1. von Luftfahrtunternehmen (§ 20 Abs. 1 Satz 1 des Luftverkehrsgesetzes),
 
-2. von sonstigen Haltern von Luftfahrzeugena)zur Erfüllung einer auf Gesetz, Rechtsverordnung oder behördlicher Verfügung beruhenden Verpflichtung,b)zur Rettung von Menschen und zur Hilfe bei Notständen,c)für lebenswichtige gewerbliche und berufliche Zwecke, wenn die höhere Verwaltungsbehörde des Landes bescheinigt hat, daß ein solcher Zweck vorliegt. zur Erfüllung einer auf Gesetz, Rechtsverordnung oder behördlicher Verfügung beruhenden Verpflichtung, zur Rettung von Menschen und zur Hilfe bei Notständen, für lebenswichtige gewerbliche und berufliche Zwecke, wenn die höhere Verwaltungsbehörde des Landes bescheinigt hat, daß ein solcher Zweck vorliegt.
+2. von sonstigen Haltern von Luftfahrzeugen
+
+a) zur Erfüllung einer auf Gesetz, Rechtsverordnung oder behördlicher Verfügung beruhenden Verpflichtung,
+
+b) zur Rettung von Menschen und zur Hilfe bei Notständen,
+
+c) für lebenswichtige gewerbliche und berufliche Zwecke, wenn die höhere Verwaltungsbehörde des Landes bescheinigt hat, daß ein solcher Zweck vorliegt.
 
 (2) Das Bundesministerium für Verkehr und digitale Infrastruktur kann durch Rechtsverordnung Ausnahmen von den Beschränkungen nach Absatz 1 zulassen und in den Fällen des Absatzes 1 Nr. 1 und 2 Buchstabe c weitere Beschränkungen vorschreiben.
 
@@ -51,6 +57,8 @@ Das Bundesministerium für Verkehr und digitale Infrastruktur kann ein nach § 2
 2. als Luftfahrtunternehmer einer vollziehbaren Verpflichtung nach § 5 über die Meldung von Art und Umfang der Verkehrsleistungen nicht nachkommt oder
 
 3. als Flugplatzhalter einer vollziehbaren Verpflichtung nach § 4 über die Meldung von Art und Umfang der Verkehrsleistungen nicht nachkommt,
+
+begeht eine Zuwiderhandlung im Sinne des § 26 Nr. 1 des Verkehrssicherstellungsgesetzes, die nach dem Wirtschaftsstrafgesetz 1954 in der Fassung der Bekanntmachung vom 3. Juni 1975 (BGBl. I S. 1313) geahndet wird.
 
 (2) Verwaltungsbehörde im Sinne des § 29 Nr. 2 des Verkehrssicherstellungsgesetzes ist bei Ordnungswidrigkeiten nach Absatz 1 Nr. 1 und 2 das Luftfahrt-Bundesamt, bei Ordnungswidrigkeiten nach Absatz 1 Nr. 3 die oberste Landesverkehrsbehörde.
 

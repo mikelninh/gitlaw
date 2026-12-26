@@ -2,7 +2,8 @@
 
 **Abkürzung:** AgrStatG
 **Ausfertigungsdatum:** 1989-03-15
-**Stand:** Neugefasst durch Bek. v. 17.12.2009 I 3886;
+**Stand:** Zuletzt geändert durch Art. 1 G v. 11.1.2026 I Nr. 8
+**Hinweis:** Neugefasst durch Bek. v. 17.12.2009 I 3886;
 
 ---
 
@@ -128,7 +129,15 @@ Die Zierpflanzenerhebung wird allgemein im Jahr 2012, im Jahr 2017 und dann alle
 
 (1) Erhebungsmerkmale der Zierpflanzenerhebung sind
 
-1. beim Anbau von Blumen und Zierpflanzen: a)die Grundfläche nach Pflanzengruppen im Freiland und unter hohen begehbaren Schutzabdeckungen,b)die beheizte Grundfläche unter hohen begehbaren Schutzabdeckungen,c)die Zahl der erzeugten Topfpflanzen nach Pflanzengruppen, Pflanzenarten und Verwendungszwecken,d)bei Schnittblumen und Zierpflanzen zum Schnitt die Anbaufläche nach Pflanzenarten im Freiland und unter hohen begehbaren Schutzabdeckungen, die Grundfläche nach Pflanzengruppen im Freiland und unter hohen begehbaren Schutzabdeckungen, die beheizte Grundfläche unter hohen begehbaren Schutzabdeckungen, die Zahl der erzeugten Topfpflanzen nach Pflanzengruppen, Pflanzenarten und Verwendungszwecken, bei Schnittblumen und Zierpflanzen zum Schnitt die Anbaufläche nach Pflanzenarten im Freiland und unter hohen begehbaren Schutzabdeckungen,
+1. beim Anbau von Blumen und Zierpflanzen:
+
+a) die Grundfläche nach Pflanzengruppen im Freiland und unter hohen begehbaren Schutzabdeckungen,
+
+b) die beheizte Grundfläche unter hohen begehbaren Schutzabdeckungen,
+
+c) die Zahl der erzeugten Topfpflanzen nach Pflanzengruppen, Pflanzenarten und Verwendungszwecken,
+
+d) bei Schnittblumen und Zierpflanzen zum Schnitt die Anbaufläche nach Pflanzenarten im Freiland und unter hohen begehbaren Schutzabdeckungen,
 
 2. bei der Anzucht von Jungpflanzen: die Grundfläche im Freiland und unter hohen begehbaren Schutzabdeckungen.
 
@@ -148,7 +157,13 @@ Erhebungseinheiten der Gemüseerhebung sind die Betriebe nach § 91 Absatz 1
 
 (1) Die Gemüseerhebung wird durchgeführt:
 
-1. bei den Betrieben nach § 11a Nummer 1 a)allgemein alle vier Jahre, beginnend 2012,b)jährlich mit Ausnahme der Jahre, in denen die Erhebung nach Buchstabe a stattfindet, als Stichprobe bei höchstens 6 000 Betrieben, beginnend 2013;abweichend davon werden die Erhebungsmerkmale zur Erntemenge in Jahren mit allgemeiner Erhebung bei höchstens 6 000 Betrieben ermittelt; allgemein alle vier Jahre, beginnend 2012, jährlich mit Ausnahme der Jahre, in denen die Erhebung nach Buchstabe a stattfindet, als Stichprobe bei höchstens 6 000 Betrieben, beginnend 2013;
+1. bei den Betrieben nach § 11a Nummer 1
+
+a) allgemein alle vier Jahre, beginnend 2012,
+
+b) jährlich mit Ausnahme der Jahre, in denen die Erhebung nach Buchstabe a stattfindet, als Stichprobe bei höchstens 6 000 Betrieben, beginnend 2013;
+
+abweichend davon werden die Erhebungsmerkmale zur Erntemenge in Jahren mit allgemeiner Erhebung bei höchstens 6 000 Betrieben ermittelt;
 
 2. bei den Betrieben nach § 11a Nummer 2 allgemein jährlich, beginnend mit dem Berichtsjahr 2012.
 
@@ -162,7 +177,15 @@ Erhebungseinheiten der Gemüseerhebung sind die Betriebe nach § 91 Absatz 1
 
 (1) Erhebungsmerkmale der Gemüseerhebung sind
 
-1. bei den Betrieben nach § 11a Nummer 1 a)zum Anbau von Gemüse und Erdbeeren: aa)die Anbaufläche und Erntemenge nach Pflanzengruppen, Pflanzenarten, Kulturformen und Arten der Eindeckung, bei Spargel und Erdbeeren zusätzlich der Stand der Ertragsfähigkeit,bb)in Jahren mit allgemeiner Erhebung bei Gemüse zusätzlich die Grundfläche,b)zur Anzucht von Jungpflanzen: die Grundfläche im Freiland und unter hohen begehbaren Schutzabdeckungen, zum Anbau von Gemüse und Erdbeeren: aa)die Anbaufläche und Erntemenge nach Pflanzengruppen, Pflanzenarten, Kulturformen und Arten der Eindeckung, bei Spargel und Erdbeeren zusätzlich der Stand der Ertragsfähigkeit,bb)in Jahren mit allgemeiner Erhebung bei Gemüse zusätzlich die Grundfläche, die Anbaufläche und Erntemenge nach Pflanzengruppen, Pflanzenarten, Kulturformen und Arten der Eindeckung, bei Spargel und Erdbeeren zusätzlich der Stand der Ertragsfähigkeit, in Jahren mit allgemeiner Erhebung bei Gemüse zusätzlich die Grundfläche, zur Anzucht von Jungpflanzen: die Grundfläche im Freiland und unter hohen begehbaren Schutzabdeckungen,
+1. bei den Betrieben nach § 11a Nummer 1
+
+a) zum Anbau von Gemüse und Erdbeeren:
+
+aa) die Anbaufläche und Erntemenge nach Pflanzengruppen, Pflanzenarten, Kulturformen und Arten der Eindeckung, bei Spargel und Erdbeeren zusätzlich der Stand der Ertragsfähigkeit,
+
+bb) in Jahren mit allgemeiner Erhebung bei Gemüse zusätzlich die Grundfläche,
+
+b) zur Anzucht von Jungpflanzen: die Grundfläche im Freiland und unter hohen begehbaren Schutzabdeckungen,
 
 2. bei den Betrieben nach § 11a Nummer 2: die Produktionsfläche, die Anbaufläche und die Erntemenge nach Arten von Speisepilzen,
 
@@ -222,7 +245,11 @@ Die Strauchbeerenerhebung wird allgemein jährlich, beginnend 2012, in der Zeit 
 
 (1) Erhebungsmerkmale der Strauchbeerenerhebung sind
 
-1. jährlich a)die Anbaufläche und Erntemenge nach Pflanzenarten im Freiland und unter hohen begehbaren Schutzabdeckungen, die Kulturformen, beim Schwarzen Holunder zusätzlich die Nutzungsart und beim Sanddorn zusätzlich der Stand der Ertragsfähigkeit,b)die Angabe zur ökologischen Wirtschaftsweise, die Anbaufläche und Erntemenge nach Pflanzenarten im Freiland und unter hohen begehbaren Schutzabdeckungen, die Kulturformen, beim Schwarzen Holunder zusätzlich die Nutzungsart und beim Sanddorn zusätzlich der Stand der Ertragsfähigkeit, die Angabe zur ökologischen Wirtschaftsweise,
+1. jährlich
+
+a) die Anbaufläche und Erntemenge nach Pflanzenarten im Freiland und unter hohen begehbaren Schutzabdeckungen, die Kulturformen, beim Schwarzen Holunder zusätzlich die Nutzungsart und beim Sanddorn zusätzlich der Stand der Ertragsfähigkeit,
+
+b) die Angabe zur ökologischen Wirtschaftsweise,
 
 2. zusätzlich alle drei Jahre, beginnend 2012, die Ernteverwendung.
 
@@ -314,45 +341,143 @@ Die nächste Agrarstrukturerhebung wird im Jahr 2026 durchgeführt. Die weiteren
 
 5. die Angabe, ob der Betrieb als Gemeinschaftslandeinheit geführt wird,
 
-6. zur Bodennutzung a)die Erhebungsmerkmale der Erhebung der Bodennutzung landwirtschaftlicher Betriebe nach § 8 Absatz 1,b)der Zwischenfruchtanbau nach der Pflanzengruppe und dem Nutzungszweck jeweils nach der Fläche,c)bei der Nutzung der Flächen als Dauer- oder Wechselgrünland Angaben zum Alter und zusätzlich bei Dauergrünland Angaben zur Düngung jeweils nach der Fläche, die Erhebungsmerkmale der Erhebung der Bodennutzung landwirtschaftlicher Betriebe nach § 8 Absatz 1, der Zwischenfruchtanbau nach der Pflanzengruppe und dem Nutzungszweck jeweils nach der Fläche, bei der Nutzung der Flächen als Dauer- oder Wechselgrünland Angaben zum Alter und zusätzlich bei Dauergrünland Angaben zur Düngung jeweils nach der Fläche,
+6. zur Bodennutzung
 
-7. zu den Beständen a)an Rindern, Schafen und Ziegen: die Zahl, das Alter, das Geschlecht und der Nutzungszweck der Tiere,b)an Schweinen: die Zahl der Tiere nach den Kategorien in Anhang III der Verordnung (EU) 2018/1091 des Europäischen Parlaments und des Rates vom 18. Juli 2018 über integrierte Statistiken zu landwirtschaftlichen Betrieben und zur Aufhebung der Verordnungen (EG) Nr. 1166/2008 und (EU) Nr. 1337/2011 (ABl. L 200 vom 7.8.2018, S. 1; L 265 vom 24.10.2018, S. 23; L 265 vom 24.10.2018, S. 23), die durch die Verordnung (EU) 2021/2269 (ABl. L 457 vom 21.12.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung,c)an Geflügel: die Zahl der Tiere und der Haltungsplätze jeweils nach Art und Nutzungszweck,d)an Einhufern: die Zahl der Tiere, an Rindern, Schafen und Ziegen: die Zahl, das Alter, das Geschlecht und der Nutzungszweck der Tiere, an Schweinen: die Zahl der Tiere nach den Kategorien in Anhang III der Verordnung (EU) 2018/1091 des Europäischen Parlaments und des Rates vom 18. Juli 2018 über integrierte Statistiken zu landwirtschaftlichen Betrieben und zur Aufhebung der Verordnungen (EG) Nr. 1166/2008 und (EU) Nr. 1337/2011 (ABl. L 200 vom 7.8.2018, S. 1; L 265 vom 24.10.2018, S. 23; L 265 vom 24.10.2018, S. 23), die durch die Verordnung (EU) 2021/2269 (ABl. L 457 vom 21.12.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung, an Geflügel: die Zahl der Tiere und der Haltungsplätze jeweils nach Art und Nutzungszweck, an Einhufern: die Zahl der Tiere,
+a) die Erhebungsmerkmale der Erhebung der Bodennutzung landwirtschaftlicher Betriebe nach § 8 Absatz 1,
+
+b) der Zwischenfruchtanbau nach der Pflanzengruppe und dem Nutzungszweck jeweils nach der Fläche,
+
+c) bei der Nutzung der Flächen als Dauer- oder Wechselgrünland Angaben zum Alter und zusätzlich bei Dauergrünland Angaben zur Düngung jeweils nach der Fläche,
+
+7. zu den Beständen
+
+a) an Rindern, Schafen und Ziegen: die Zahl, das Alter, das Geschlecht und der Nutzungszweck der Tiere,
+
+b) an Schweinen: die Zahl der Tiere nach den Kategorien in Anhang III der Verordnung (EU) 2018/1091 des Europäischen Parlaments und des Rates vom 18. Juli 2018 über integrierte Statistiken zu landwirtschaftlichen Betrieben und zur Aufhebung der Verordnungen (EG) Nr. 1166/2008 und (EU) Nr. 1337/2011 (ABl. L 200 vom 7.8.2018, S. 1; L 265 vom 24.10.2018, S. 23; L 265 vom 24.10.2018, S. 23), die durch die Verordnung (EU) 2021/2269 (ABl. L 457 vom 21.12.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung,
+
+c) an Geflügel: die Zahl der Tiere und der Haltungsplätze jeweils nach Art und Nutzungszweck,
+
+d) an Einhufern: die Zahl der Tiere,
 
 8. zur Weidehaltung: die Zahl der Rinder nach Nutzungszweck und Weidedauer,
 
-9. die Zahl der Haltungsplätze: a)bei Rindern nach Haltungsverfahren und Nutzungszweck der Tiere,b)bei Schweinen nach Haltungsverfahren und Nutzungszweck der Tiere,c)bei Legehennen nach Haltungsverfahren, bei Rindern nach Haltungsverfahren und Nutzungszweck der Tiere, bei Schweinen nach Haltungsverfahren und Nutzungszweck der Tiere, bei Legehennen nach Haltungsverfahren,
+9. die Zahl der Haltungsplätze:
 
-10. zu Wirtschaftsdüngern: a)die Lagerung nach Düngerform, Art des Lagers, Lagerkapazität, Lagerdauer und Art der Abdeckung,b)bei festem Wirtschaftsdünger: die ausgebrachte Menge nach Düngerart und nach Kulturarten, bei Ackerland zusätzlich nach bestellter und unbestellter Fläche,c)bei flüssigem Wirtschaftsdünger: die ausgebrachte Menge nach Düngerart, nach Ausbringungstechnik und nach Kulturarten, bei Ackerland zusätzlich nach bestellter und unbestellter Fläche,d)die vom Betrieb von Dritten aufgenommene und an Dritte abgegebene Menge nach Düngerform,e)die Größe der mit Wirtschaftsdünger gedüngten landwirtschaftlich genutzten Fläche des Betriebes nach Düngerform,f)bei unbestellten Ackerflächen: die Zeitspanne zwischen Ausbringung und Einarbeitung des festen Wirtschaftsdüngers, die Lagerung nach Düngerform, Art des Lagers, Lagerkapazität, Lagerdauer und Art der Abdeckung, bei festem Wirtschaftsdünger: die ausgebrachte Menge nach Düngerart und nach Kulturarten, bei Ackerland zusätzlich nach bestellter und unbestellter Fläche, bei flüssigem Wirtschaftsdünger: die ausgebrachte Menge nach Düngerart, nach Ausbringungstechnik und nach Kulturarten, bei Ackerland zusätzlich nach bestellter und unbestellter Fläche, die vom Betrieb von Dritten aufgenommene und an Dritte abgegebene Menge nach Düngerform, die Größe der mit Wirtschaftsdünger gedüngten landwirtschaftlich genutzten Fläche des Betriebes nach Düngerform, bei unbestellten Ackerflächen: die Zeitspanne zwischen Ausbringung und Einarbeitung des festen Wirtschaftsdüngers,
+a) bei Rindern nach Haltungsverfahren und Nutzungszweck der Tiere,
 
-11. zu unter Nummer 10 nicht erfassten Düngemitteln: a)die Größe der mit mineralischen Düngemitteln gedüngten landwirtschaftlich genutzten Fläche des Betriebes,b)die Ausbringungsmenge organischer und abfallbasierter Düngemittel, die Größe der mit mineralischen Düngemitteln gedüngten landwirtschaftlich genutzten Fläche des Betriebes, die Ausbringungsmenge organischer und abfallbasierter Düngemittel,
+b) bei Schweinen nach Haltungsverfahren und Nutzungszweck der Tiere,
 
-12. zum ökologischen Landbau: a)die umgestellten und die in Umstellung befindlichen landwirtschaftlich genutzten Flächen,b)die Anbauflächen nach Kulturarten, Kulturformen, Pflanzengruppen, Pflanzenarten und Nutzungszweck,c)die Zahl der in die ökologische Wirtschaftsweise einbezogenen Tiere nach den in Nummer 7 genannten Erhebungsmerkmalen, die umgestellten und die in Umstellung befindlichen landwirtschaftlich genutzten Flächen, die Anbauflächen nach Kulturarten, Kulturformen, Pflanzengruppen, Pflanzenarten und Nutzungszweck, die Zahl der in die ökologische Wirtschaftsweise einbezogenen Tiere nach den in Nummer 7 genannten Erhebungsmerkmalen,
+c) bei Legehennen nach Haltungsverfahren,
 
-13. zur Betriebsleitung: a)das Geschlecht und Geburtsjahr,b)die Betriebsinhabereigenschaft oder die Zugehörigkeit zur Familie des Betriebsinhabers,c)das Jahr, in dem die Leitung des Betriebes übernommen wurde,d)die Arbeitszeit für landwirtschaftliche Arbeiten für den Betrieb,e)die landwirtschaftliche Berufsbildung nach dem höchsten Bildungsabschluss,f)die Teilnahme an einer Maßnahme der beruflichen Bildung, das Geschlecht und Geburtsjahr, die Betriebsinhabereigenschaft oder die Zugehörigkeit zur Familie des Betriebsinhabers, das Jahr, in dem die Leitung des Betriebes übernommen wurde, die Arbeitszeit für landwirtschaftliche Arbeiten für den Betrieb, die landwirtschaftliche Berufsbildung nach dem höchsten Bildungsabschluss, die Teilnahme an einer Maßnahme der beruflichen Bildung,
+10. zu Wirtschaftsdüngern:
 
-14. der Erhalt oder der Nichterhalt von Zahlungen a)nach der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608; L 130 vom 19.5.2016, S. 14), die zuletzt durch die Delegierte Verordnung (EU) 2022/42 (ABl. L 9 vom 14.1.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung oderb)nach der Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013 (ABl. L 435 vom 6.12.2021, S. 1) in der jeweils geltenden Fassung, nach der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608; L 130 vom 19.5.2016, S. 14), die zuletzt durch die Delegierte Verordnung (EU) 2022/42 (ABl. L 9 vom 14.1.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung oder nach der Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013 (ABl. L 435 vom 6.12.2021, S. 1) in der jeweils geltenden Fassung,
+a) die Lagerung nach Düngerform, Art des Lagers, Lagerkapazität, Lagerdauer und Art der Abdeckung,
 
-15. der Erhalt oder der Nichterhalt a)von Zahlungen an Junglandwirte aa)nach den Artikeln 50 und 51 der Verordnung (EU) Nr. 1307/2013 in der jeweils geltenden Fassung oderbb)nach Artikel 30 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung oderb)von Existenzgründungsbeihilfen an Junglandwirte aa)nach Artikel 19 Absatz 1 Buchstabe a Ziffer i der Verordnung (EU) Nr. 1305/2013 in der jeweils geltenden Fassung, oderbb)nach Artikel 75 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung, von Zahlungen an Junglandwirte aa)nach den Artikeln 50 und 51 der Verordnung (EU) Nr. 1307/2013 in der jeweils geltenden Fassung oderbb)nach Artikel 30 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung oder nach den Artikeln 50 und 51 der Verordnung (EU) Nr. 1307/2013 in der jeweils geltenden Fassung oder nach Artikel 30 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung oder von Existenzgründungsbeihilfen an Junglandwirte aa)nach Artikel 19 Absatz 1 Buchstabe a Ziffer i der Verordnung (EU) Nr. 1305/2013 in der jeweils geltenden Fassung, oderbb)nach Artikel 75 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung, nach Artikel 19 Absatz 1 Buchstabe a Ziffer i der Verordnung (EU) Nr. 1305/2013 in der jeweils geltenden Fassung, oder nach Artikel 75 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung,
+b) bei festem Wirtschaftsdünger: die ausgebrachte Menge nach Düngerart und nach Kulturarten, bei Ackerland zusätzlich nach bestellter und unbestellter Fläche,
 
-16. zu den Eigentums- und Pachtverhältnissen an der landwirtschaftlich genutzten Fläche: a)die Größe der selbst bewirtschafteten landwirtschaftlich genutzten Fläche nach Besitzformen,b)die auf die Flächen entfallenden Pachtentgelte für gepachtete Höfe nach der Größe der Fläche,c)die Pachtentgelte für gepachtete Einzelgrundstücke nach der Größe und Art der Nutzung der Flächen,d)die in den letzten zwei Jahren vereinbarten Pachtentgelte für gepachtete Einzelgrundstücke nach der Größe und Art der Nutzung der Flächen, die Größe der selbst bewirtschafteten landwirtschaftlich genutzten Fläche nach Besitzformen, die auf die Flächen entfallenden Pachtentgelte für gepachtete Höfe nach der Größe der Fläche, die Pachtentgelte für gepachtete Einzelgrundstücke nach der Größe und Art der Nutzung der Flächen, die in den letzten zwei Jahren vereinbarten Pachtentgelte für gepachtete Einzelgrundstücke nach der Größe und Art der Nutzung der Flächen,
+c) bei flüssigem Wirtschaftsdünger: die ausgebrachte Menge nach Düngerart, nach Ausbringungstechnik und nach Kulturarten, bei Ackerland zusätzlich nach bestellter und unbestellter Fläche,
+
+d) die vom Betrieb von Dritten aufgenommene und an Dritte abgegebene Menge nach Düngerform,
+
+e) die Größe der mit Wirtschaftsdünger gedüngten landwirtschaftlich genutzten Fläche des Betriebes nach Düngerform,
+
+f) bei unbestellten Ackerflächen: die Zeitspanne zwischen Ausbringung und Einarbeitung des festen Wirtschaftsdüngers,
+
+11. zu unter Nummer 10 nicht erfassten Düngemitteln:
+
+a) die Größe der mit mineralischen Düngemitteln gedüngten landwirtschaftlich genutzten Fläche des Betriebes,
+
+b) die Ausbringungsmenge organischer und abfallbasierter Düngemittel,
+
+12. zum ökologischen Landbau:
+
+a) die umgestellten und die in Umstellung befindlichen landwirtschaftlich genutzten Flächen,
+
+b) die Anbauflächen nach Kulturarten, Kulturformen, Pflanzengruppen, Pflanzenarten und Nutzungszweck,
+
+c) die Zahl der in die ökologische Wirtschaftsweise einbezogenen Tiere nach den in Nummer 7 genannten Erhebungsmerkmalen,
+
+13. zur Betriebsleitung:
+
+a) das Geschlecht und Geburtsjahr,
+
+b) die Betriebsinhabereigenschaft oder die Zugehörigkeit zur Familie des Betriebsinhabers,
+
+c) das Jahr, in dem die Leitung des Betriebes übernommen wurde,
+
+d) die Arbeitszeit für landwirtschaftliche Arbeiten für den Betrieb,
+
+e) die landwirtschaftliche Berufsbildung nach dem höchsten Bildungsabschluss,
+
+f) die Teilnahme an einer Maßnahme der beruflichen Bildung,
+
+14. der Erhalt oder der Nichterhalt von Zahlungen
+
+a) nach der Verordnung (EU) Nr. 1307/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 mit Vorschriften über Direktzahlungen an Inhaber landwirtschaftlicher Betriebe im Rahmen von Stützungsregelungen der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EG) Nr. 637/2008 des Rates und der Verordnung (EG) Nr. 73/2009 des Rates (ABl. L 347 vom 20.12.2013, S. 608; L 130 vom 19.5.2016, S. 14), die zuletzt durch die Delegierte Verordnung (EU) 2022/42 (ABl. L 9 vom 14.1.2022, S. 1) geändert worden ist, in der jeweils geltenden Fassung oder
+
+b) nach der Verordnung (EU) 2021/2115 des Europäischen Parlaments und des Rates vom 2. Dezember 2021 mit Vorschriften für die Unterstützung der von den Mitgliedstaaten im Rahmen der Gemeinsamen Agrarpolitik zu erstellenden und durch den Europäischen Garantiefonds für die Landwirtschaft (EGFL) und den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) zu finanzierenden Strategiepläne (GAP-Strategiepläne) und zur Aufhebung der Verordnung (EU) Nr. 1305/2013 sowie der Verordnung (EU) Nr. 1307/2013 (ABl. L 435 vom 6.12.2021, S. 1) in der jeweils geltenden Fassung,
+
+15. der Erhalt oder der Nichterhalt
+
+a) von Zahlungen an Junglandwirte
+
+aa) nach den Artikeln 50 und 51 der Verordnung (EU) Nr. 1307/2013 in der jeweils geltenden Fassung oder
+
+bb) nach Artikel 30 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung oder
+
+b) von Existenzgründungsbeihilfen an Junglandwirte
+
+aa) nach Artikel 19 Absatz 1 Buchstabe a Ziffer i der Verordnung (EU) Nr. 1305/2013 in der jeweils geltenden Fassung, oder
+
+bb) nach Artikel 75 der Verordnung (EU) 2021/2115 in der jeweils geltenden Fassung,
+
+16. zu den Eigentums- und Pachtverhältnissen an der landwirtschaftlich genutzten Fläche:
+
+a) die Größe der selbst bewirtschafteten landwirtschaftlich genutzten Fläche nach Besitzformen,
+
+b) die auf die Flächen entfallenden Pachtentgelte für gepachtete Höfe nach der Größe der Fläche,
+
+c) die Pachtentgelte für gepachtete Einzelgrundstücke nach der Größe und Art der Nutzung der Flächen,
+
+d) die in den letzten zwei Jahren vereinbarten Pachtentgelte für gepachtete Einzelgrundstücke nach der Größe und Art der Nutzung der Flächen,
 
 17. zu den sozialökonomischen Verhältnissen des Betriebsinhabers: die Angabe, ob das außerbetriebliche Einkommen oder das Einkommen aus dem Betrieb höher ausfällt; bei verheirateten oder in eingetragener Lebenspartnerschaft oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft lebenden Betriebsinhabern sind die Einkommen beider Personen zu berücksichtigen,
 
 18. der unmittelbare Bezug von Beihilfen zur Förderung der ländlichen Entwicklung nach Anhang II der Durchführungsverordnung (EU) 2024/2914,
 
-19. zu den Beschäftigungsverhältnissen, es sei denn, diese Merkmale werden unter Nummer 13 erhoben: a)beim Betriebsinhaber und bei seinen Familienangehörigen einschließlich der Personen, die mit dem Betriebsinhaber in eheähnlicher oder lebenspartnerschaftlicher Gemeinschaft leben: das Geschlecht, das Geburtsjahr, die Betriebsleitereigenschaft sowie die jeweilige Arbeitszeit für landwirtschaftliche und nicht landwirtschaftliche Arbeiten für den Betrieb sowie in anderer Erwerbstätigkeit,b)bei den ständig im Betrieb Beschäftigten, die keine Familienangehörigen sind: das Geschlecht, das Geburtsjahr, die Betriebsleitereigenschaft sowie die jeweilige Arbeitszeit für landwirtschaftliche und nicht landwirtschaftliche Arbeiten für den Betrieb,c)bei den nicht ständig im Betrieb Beschäftigten, die keine Familienangehörigen sind: die Gesamtzahl nach Geschlecht und die Arbeitszeit für landwirtschaftliche Arbeiten für den Betrieb, beim Betriebsinhaber und bei seinen Familienangehörigen einschließlich der Personen, die mit dem Betriebsinhaber in eheähnlicher oder lebenspartnerschaftlicher Gemeinschaft leben: das Geschlecht, das Geburtsjahr, die Betriebsleitereigenschaft sowie die jeweilige Arbeitszeit für landwirtschaftliche und nicht landwirtschaftliche Arbeiten für den Betrieb sowie in anderer Erwerbstätigkeit, bei den ständig im Betrieb Beschäftigten, die keine Familienangehörigen sind: das Geschlecht, das Geburtsjahr, die Betriebsleitereigenschaft sowie die jeweilige Arbeitszeit für landwirtschaftliche und nicht landwirtschaftliche Arbeiten für den Betrieb, bei den nicht ständig im Betrieb Beschäftigten, die keine Familienangehörigen sind: die Gesamtzahl nach Geschlecht und die Arbeitszeit für landwirtschaftliche Arbeiten für den Betrieb,
+19. zu den Beschäftigungsverhältnissen, es sei denn, diese Merkmale werden unter Nummer 13 erhoben:
+
+a) beim Betriebsinhaber und bei seinen Familienangehörigen einschließlich der Personen, die mit dem Betriebsinhaber in eheähnlicher oder lebenspartnerschaftlicher Gemeinschaft leben: das Geschlecht, das Geburtsjahr, die Betriebsleitereigenschaft sowie die jeweilige Arbeitszeit für landwirtschaftliche und nicht landwirtschaftliche Arbeiten für den Betrieb sowie in anderer Erwerbstätigkeit,
+
+b) bei den ständig im Betrieb Beschäftigten, die keine Familienangehörigen sind: das Geschlecht, das Geburtsjahr, die Betriebsleitereigenschaft sowie die jeweilige Arbeitszeit für landwirtschaftliche und nicht landwirtschaftliche Arbeiten für den Betrieb,
+
+c) bei den nicht ständig im Betrieb Beschäftigten, die keine Familienangehörigen sind: die Gesamtzahl nach Geschlecht und die Arbeitszeit für landwirtschaftliche Arbeiten für den Betrieb,
 
 20. zu den nicht unter Nummer 13 Buchstabe d oder Nummer 19 erfassten landwirtschaftlichen Arbeiten für den Betrieb: die Arbeitszeit,
 
 21. das Vorhandensein eines Sicherheitsplans,
 
-22. zu anderen Erwerbstätigkeiten als Landwirtschaft: a)die Art der Tätigkeiten, die unmittelbar mit dem Betrieb in Verbindung stehen,b)die Art der Tätigkeiten in weiteren, rechtlich selbständigen, landwirtschaftsnahen Gewerbebetrieben des Betriebsinhabers; bei verheirateten oder in eingetragener Lebenspartnerschaft oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft lebenden Betriebsinhabern beziehen sich die Angaben auf beide Personen, die Art der Tätigkeiten, die unmittelbar mit dem Betrieb in Verbindung stehen, die Art der Tätigkeiten in weiteren, rechtlich selbständigen, landwirtschaftsnahen Gewerbebetrieben des Betriebsinhabers; bei verheirateten oder in eingetragener Lebenspartnerschaft oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft lebenden Betriebsinhabern beziehen sich die Angaben auf beide Personen,
+22. zu anderen Erwerbstätigkeiten als Landwirtschaft:
+
+a) die Art der Tätigkeiten, die unmittelbar mit dem Betrieb in Verbindung stehen,
+
+b) die Art der Tätigkeiten in weiteren, rechtlich selbständigen, landwirtschaftsnahen Gewerbebetrieben des Betriebsinhabers; bei verheirateten oder in eingetragener Lebenspartnerschaft oder in eheähnlicher oder lebenspartnerschaftsähnlicher Gemeinschaft lebenden Betriebsinhabern beziehen sich die Angaben auf beide Personen,
 
 23. der prozentuale Anteil des Umsatzes aus anderen Erwerbstätigkeiten als Landwirtschaft, die unmittelbar mit dem Betrieb in Verbindung stehen, am Gesamtumsatz des Betriebes,
 
-24. zur Bewässerung: a)die bewässerbare Fläche im Freiland,b)die im Freiland tatsächlich bewässerte Fläche, die bewässerbare Fläche im Freiland, die im Freiland tatsächlich bewässerte Fläche,
+24. zur Bewässerung:
 
-25. zu Rebanlagen mit Keltertrauben die folgenden Erhebungsmerkmale nach Anhang III der Durchführungsverordnung (EU) 2024/2914: a)die mit Rebanlagen bepflanzte Fläche, auf der Traubensorten angebaut werden, die normalerweise für die Erzeugung von Saft, Most und Wein angebaut werden,b)das Pflanzjahr der Rebanlagen in Altersklassen,c)die Anzahl der auf dem Betrieb angebauten Keltertraubensorten mit ihrer jeweiligen Fläche. die mit Rebanlagen bepflanzte Fläche, auf der Traubensorten angebaut werden, die normalerweise für die Erzeugung von Saft, Most und Wein angebaut werden, das Pflanzjahr der Rebanlagen in Altersklassen, die Anzahl der auf dem Betrieb angebauten Keltertraubensorten mit ihrer jeweiligen Fläche.
+a) die bewässerbare Fläche im Freiland,
+
+b) die im Freiland tatsächlich bewässerte Fläche,
+
+25. zu Rebanlagen mit Keltertrauben die folgenden Erhebungsmerkmale nach Anhang III der Durchführungsverordnung (EU) 2024/2914:
+
+a) die mit Rebanlagen bepflanzte Fläche, auf der Traubensorten angebaut werden, die normalerweise für die Erzeugung von Saft, Most und Wein angebaut werden,
+
+b) das Pflanzjahr der Rebanlagen in Altersklassen,
+
+c) die Anzahl der auf dem Betrieb angebauten Keltertraubensorten mit ihrer jeweiligen Fläche.
 
 (3) Für die Erhebung der Rinderbestände nach Absatz 2 Nummer 7 Buchstabe a gilt § 20a Absatz 1 und 2 Nummer 3 entsprechend.
 
@@ -418,7 +543,13 @@ Der Berichtszeitpunkt für die Erhebungsmerkmale nach § 31 Absatz 2 ist der Tag
 
 1. Erhebungseinheiten sind alle in der Verwaltungsdatenquelle enthaltenen Einheiten mit Waldflächen.
 
-2. Erhebungsmerkmale sind: a)der Sitz der Erhebungseinheiten nach Nummer 1,b)die Rechtsform der Erhebungseinheiten nach Nummer 1,c)die Waldfläche. der Sitz der Erhebungseinheiten nach Nummer 1, die Rechtsform der Erhebungseinheiten nach Nummer 1, die Waldfläche.
+2. Erhebungsmerkmale sind:
+
+a) der Sitz der Erhebungseinheiten nach Nummer 1,
+
+b) die Rechtsform der Erhebungseinheiten nach Nummer 1,
+
+c) die Waldfläche.
 
 ### (XXXX) §§ 34 bis 43 — (weggefallen)
 
@@ -451,6 +582,8 @@ Die Ernteerhebung umfasst:
 5. bei Baumobst: Schätzungen der Ernteverwendung,
 
 6. die Angabe zur ökologischen Wirtschaftsweise der Betriebe.
+
+Die Schätzungen werden von Ernte- und Betriebsberichterstattern vorgenommen; sie werden bei diesen erhoben. Die Vorratsbestände bei einzelnen Getreidearten am 30. Juni können auch durch die statistischen Ämter der Länder geschätzt werden.
 
 (2) Zur Ergänzung der Schätzungen von Ernteerträgen nach Absatz 1 Satz 1 und 2 Nummer 1 können in jedem Jahr bei höchstens 14 000 landwirtschaftlichen Betrieben nach § 91 Absatz 1a Nummer 1 oder bei Baumobst für höchstens 0,5 vom Hundert der Anbauflächen die Erträge festgestellt werden. Dabei dürfen jährlich nicht mehr als fünf Arten von Gemüse, Baumobst oder landwirtschaftlichen Feldfrüchten, mit Ausnahme der gemäß § 47 Absatz 2 erfassten landwirtschaftlichen Feldfrüchte, insgesamt jedoch nicht mehr als sechs dieser Arten, sowie Weinmost einbezogen werden.
 
@@ -520,6 +653,8 @@ Erhebungseinheiten der Erhebung in Geflügelschlachtereien sind die Schlachterei
 
 2. Geflügel im Sinne von Artikel 2 Nummer 7 der Verordnung (EG) Nr. 1165/2008 des Europäischen Parlaments und des Rates vom 19. November 2008 über Viehbestands- und Fleischstatistiken und zur Aufhebung der Richtlinien 93/23/EWG, 93/24/EWG und 93/25/EWG des Rates (ABl. L 321 vom 1.12.2008, S. 1) schlachten.
 
+Die Unternehmen geben ihre Meldung untergliedert nach Betrieben ab. Unternehmen mit Betrieben in verschiedenen Ländern haben für jedes Land, in dem sie einen Betrieb haben, gesondert zu melden.
+
 ### § 56 — Erhebungsart, Periodizität, Merkmale
 
 Die Erhebung in Geflügelschlachtereien wird allgemein in jedem Monat durchgeführt. Es werden Merkmale über Geflügelschlachtungen erhoben.
@@ -549,6 +684,8 @@ Die Erhebung über Schlachtungen wird allgemein in jedem Monat durchgeführt. Er
 1. der Delegierten Verordnung (EU) 2019/624 der Kommission vom 8. Februar 2019 mit besonderen Bestimmungen für die Durchführung amtlicher Kontrollen der Fleischerzeugung sowie von Erzeugungs- und Umsetzgebieten für lebende Muscheln gemäß der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates (ABl. L 131 vom 17.5.2019, S. 1), die durch die Delegierte Verordnung (EU) 2021/1422 (ABl. L 307 vom 1.9.2021, S. 1) geändert worden ist, in der jeweils geltenden Fassung sowie
 
 2. der Durchführungsverordnung (EU) 2019/627 der Kommission vom 15. März 2019 zur Festlegung einheitlicher praktischer Modalitäten für die Durchführung der amtlichen Kontrollen in Bezug auf für den menschlichen Verzehr bestimmte Erzeugnisse tierischen Ursprungs gemäß der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates und zur Änderung der Verordnung (EG) Nr. 2074/2005 der Kommission in Bezug auf amtliche Kontrollen (ABl. L 131 vom 17.5.2019, S. 51; L 325 vom 16.12.2019, S. 183), die zuletzt durch die Durchführungsverordnung (EU) 2021/1709 (ABl. L 339 vom 24.9.2021, S. 84) geändert worden ist, in der jeweils geltenden Fassung.
+
+Einzubeziehen sind auch Tiere, die nach § 2a Absatz 1 der Tierische Lebensmittel-Hygieneverordnung vom 8. August 2007 (BGBl. I S. 1816, 1828), die zuletzt durch Artikel 1 der Verordnung vom 11. November 2010 (BGBl. I S. 1537) geändert worden ist, in der jeweils geltenden Fassung zur amtlichen Untersuchung angemeldet worden sind.
 
 ### § 60 — Erhebungsmerkmale und Berichtszeitraum
 
@@ -648,7 +785,15 @@ Erhebungseinheiten der Aquakulturstatistik sind die Betriebe, die Aquakultur im 
 
 (2) Erhebungsmerkmale der Aquakulturstatistik sind
 
-1. jährlich a)zur Menge der Aquakulturerzeugung: das Gewicht der erzeugten aquatischen Organismen nach biologischer Art und Aufzuchtform, Haltungsverfahren, geografischem Gebiet und Zuordnung zu Salzwasser oder zu Süßwasser sowie der Anteil der ökologisch produzierten Menge an der Gesamterzeugung,b)die Zahl oder das Gewicht der jährlichen Zuführung zur Aquakultur auf der Grundlage von Fängen nach biologischer Art,c)die Zahl oder das Gewicht von erzeugtem Laich und erzeugten Jungtieren in Brut- und Aufzuchtanlagen nach biologischer Art,d)die Preise der Aquakulturerzeugnisse und der Zuführungen zur Aquakultur auf der Grundlage von Fängen nach biologischer Art, Aufzuchtform und Vermarktungswegen, zur Menge der Aquakulturerzeugung: das Gewicht der erzeugten aquatischen Organismen nach biologischer Art und Aufzuchtform, Haltungsverfahren, geografischem Gebiet und Zuordnung zu Salzwasser oder zu Süßwasser sowie der Anteil der ökologisch produzierten Menge an der Gesamterzeugung, die Zahl oder das Gewicht der jährlichen Zuführung zur Aquakultur auf der Grundlage von Fängen nach biologischer Art, die Zahl oder das Gewicht von erzeugtem Laich und erzeugten Jungtieren in Brut- und Aufzuchtanlagen nach biologischer Art, die Preise der Aquakulturerzeugnisse und der Zuführungen zur Aquakultur auf der Grundlage von Fängen nach biologischer Art, Aufzuchtform und Vermarktungswegen,
+1. jährlich
+
+a) zur Menge der Aquakulturerzeugung: das Gewicht der erzeugten aquatischen Organismen nach biologischer Art und Aufzuchtform, Haltungsverfahren, geografischem Gebiet und Zuordnung zu Salzwasser oder zu Süßwasser sowie der Anteil der ökologisch produzierten Menge an der Gesamterzeugung,
+
+b) die Zahl oder das Gewicht der jährlichen Zuführung zur Aquakultur auf der Grundlage von Fängen nach biologischer Art,
+
+c) die Zahl oder das Gewicht von erzeugtem Laich und erzeugten Jungtieren in Brut- und Aufzuchtanlagen nach biologischer Art,
+
+d) die Preise der Aquakulturerzeugnisse und der Zuführungen zur Aquakultur auf der Grundlage von Fängen nach biologischer Art, Aufzuchtform und Vermarktungswegen,
 
 2. zusätzlich alle drei Jahre, beginnend 2012, zur Struktur der Aquakulturbetriebe: die Haltungsverfahren für Fische, Krebstiere, Weichtiere und Algen nach Anlagengröße, geografischem Gebiet und Zuordnung zu Salzwasser oder zu Süßwasser, der Anteil der weiterverarbeiteten Aquakulturerzeugnisse sowie die Vermarktungswege für nicht weiterverarbeitete Erzeugnisse.
 
@@ -719,6 +864,8 @@ Erhebungseinheiten der Bestandserhebung sind:
 2. die nicht in der Weinbaukartei erfassten Unternehmen, die Wein und Traubenmost zum Verkauf herstellen,
 
 3. die Unternehmen des Großhandels mit Wein und Traubenmost,
+
+soweit sie zum Berichtszeitpunkt über einen Weinbestand von mindestens 100 Hektolitern verfügen.
 
 ### § 76 — Erhebungsart, Periodizität, Merkmale, Erhebungszeitpunkt
 
@@ -814,7 +961,35 @@ Die Düngemittelstatistik wird allgemein durchgeführt, und zwar
 
 (1a) Erhebungseinheiten sind, soweit nichts anderes bestimmt ist:
 
-1. Betriebe im Sinne von Absatz 1 mit mindestens a)fünf Hektar landwirtschaftlich genutzter Fläche,b)zehn Rindern,c)50 Schweinen oder zehn Zuchtsauen,d)20 Schafen,e)20 Ziegen,f)1 000 Haltungsplätzen für Geflügel,g)0,5 Hektar Hopfenfläche,h)0,5 Hektar Tabakfläche,i)ein Hektar Dauerkulturfläche im Freiland,j)jeweils 0,5 Hektar Rebfläche, Baumschulfläche oder Obstfläche,k)0,5 Hektar Gemüse- oder Erdbeerfläche im Freiland,l)0,3 Hektar Blumen- oder Zierpflanzenfläche im Freiland,m)0,1 Hektar Fläche unter hohen begehbaren Schutzabdeckungen odern)0,1 Hektar Produktionsfläche für Speisepilze, fünf Hektar landwirtschaftlich genutzter Fläche, zehn Rindern, 50 Schweinen oder zehn Zuchtsauen, 20 Schafen, 20 Ziegen, 1 000 Haltungsplätzen für Geflügel, 0,5 Hektar Hopfenfläche, 0,5 Hektar Tabakfläche, ein Hektar Dauerkulturfläche im Freiland, jeweils 0,5 Hektar Rebfläche, Baumschulfläche oder Obstfläche, 0,5 Hektar Gemüse- oder Erdbeerfläche im Freiland, 0,3 Hektar Blumen- oder Zierpflanzenfläche im Freiland, 0,1 Hektar Fläche unter hohen begehbaren Schutzabdeckungen oder 0,1 Hektar Produktionsfläche für Speisepilze,
+1. Betriebe im Sinne von Absatz 1 mit mindestens
+
+a) fünf Hektar landwirtschaftlich genutzter Fläche,
+
+b) zehn Rindern,
+
+c) 50 Schweinen oder zehn Zuchtsauen,
+
+d) 20 Schafen,
+
+e) 20 Ziegen,
+
+f) 1 000 Haltungsplätzen für Geflügel,
+
+g) 0,5 Hektar Hopfenfläche,
+
+h) 0,5 Hektar Tabakfläche,
+
+i) ein Hektar Dauerkulturfläche im Freiland,
+
+j) jeweils 0,5 Hektar Rebfläche, Baumschulfläche oder Obstfläche,
+
+k) 0,5 Hektar Gemüse- oder Erdbeerfläche im Freiland,
+
+l) 0,3 Hektar Blumen- oder Zierpflanzenfläche im Freiland,
+
+m) 0,1 Hektar Fläche unter hohen begehbaren Schutzabdeckungen oder
+
+n) 0,1 Hektar Produktionsfläche für Speisepilze,
 
 2. Betriebe mit mindestens zehn Hektar Waldfläche.
 
@@ -886,6 +1061,8 @@ Hilfsmerkmale sind:
 
 4. zu dem Hilfsmerkmal Größe der Waldfläche in der Erhebung in forstlichen Erzeugerbetrieben (§ 92 Nummer 11)
 
+sind freiwillig.
+
 (4) Die Auskünfte zur Hochsee- und Küstenfischereistatistik hinsichtlich der nicht der Quotenüberwachung unterliegenden Fischarten können von den Auskunftspflichtigen nach Absatz 2 Nummer 1 gemeinsam mit den im Rahmen der Quotenüberwachung zu erstattenden Meldungen erteilt werden.
 
 (5) Für die nach diesem Gesetz durchzuführenden Statistiken dürfen Verwaltungsdaten, soweit sie mit den Merkmalen der jeweiligen Erhebung übereinstimmen und auf dieselben Berichtszeitpunkte und -zeiträume bezogen werden können, sowie die Hilfsmerkmale Vor- und Familiennamen oder Firmen und Anschriften der Inhaber oder Leiter der Betriebe oder Unternehmen und die Kennzeichen zur Identifikation der Betriebe und Unternehmen verwendet werden. Insoweit sind die zuständigen Verwaltungsbehörden oder die von diesen beauftragten Stellen auskunftspflichtig.
@@ -908,7 +1085,13 @@ Hilfsmerkmale sind:
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. für nach diesem Gesetz durchzuführende Bundesstatistiken a)die Durchführung einer Erhebung oder die Erhebung einzelner Merkmale auszusetzen, die Periodizität zu verlängern, Erhebungstermine zu verschieben sowie den Kreis der zu Befragenden einzuschränken, wenn die Ergebnisse nicht mehr oder nicht mehr in der ursprünglich vorgesehenen Ausführlichkeit oder Häufigkeit benötigt werden oder wenn tatsächliche Voraussetzungen für eine Erhebung entfallen sind oder sich wesentlich geändert haben;b)im Rahmen einer Erhebung einzelne neue Merkmale einzuführen, wenn dies zur Deckung eines geänderten Bedarfs für Zwecke der agrarpolitischen Planung erforderlich ist und durch gleichzeitige Aussetzung anderer Merkmale eine Erweiterung des Erhebungsumfangs vermieden wird; nicht eingeführt werden können Merkmale, die die Höhe von Umsätzen, Einnahmen oder Gewinnen, Bildungs- oder Sozialdaten oder besondere Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung betreffen;c)die Erhebung von Merkmalen anzuordnen, soweit dies zur Umsetzung oder Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist; die Durchführung einer Erhebung oder die Erhebung einzelner Merkmale auszusetzen, die Periodizität zu verlängern, Erhebungstermine zu verschieben sowie den Kreis der zu Befragenden einzuschränken, wenn die Ergebnisse nicht mehr oder nicht mehr in der ursprünglich vorgesehenen Ausführlichkeit oder Häufigkeit benötigt werden oder wenn tatsächliche Voraussetzungen für eine Erhebung entfallen sind oder sich wesentlich geändert haben; im Rahmen einer Erhebung einzelne neue Merkmale einzuführen, wenn dies zur Deckung eines geänderten Bedarfs für Zwecke der agrarpolitischen Planung erforderlich ist und durch gleichzeitige Aussetzung anderer Merkmale eine Erweiterung des Erhebungsumfangs vermieden wird; nicht eingeführt werden können Merkmale, die die Höhe von Umsätzen, Einnahmen oder Gewinnen, Bildungs- oder Sozialdaten oder besondere Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung betreffen; die Erhebung von Merkmalen anzuordnen, soweit dies zur Umsetzung oder Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist;
+1. für nach diesem Gesetz durchzuführende Bundesstatistiken
+
+a) die Durchführung einer Erhebung oder die Erhebung einzelner Merkmale auszusetzen, die Periodizität zu verlängern, Erhebungstermine zu verschieben sowie den Kreis der zu Befragenden einzuschränken, wenn die Ergebnisse nicht mehr oder nicht mehr in der ursprünglich vorgesehenen Ausführlichkeit oder Häufigkeit benötigt werden oder wenn tatsächliche Voraussetzungen für eine Erhebung entfallen sind oder sich wesentlich geändert haben;
+
+b) im Rahmen einer Erhebung einzelne neue Merkmale einzuführen, wenn dies zur Deckung eines geänderten Bedarfs für Zwecke der agrarpolitischen Planung erforderlich ist und durch gleichzeitige Aussetzung anderer Merkmale eine Erweiterung des Erhebungsumfangs vermieden wird; nicht eingeführt werden können Merkmale, die die Höhe von Umsätzen, Einnahmen oder Gewinnen, Bildungs- oder Sozialdaten oder besondere Kategorien personenbezogener Daten im Sinne des Artikels 9 Absatz 1 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung betreffen;
+
+c) die Erhebung von Merkmalen anzuordnen, soweit dies zur Umsetzung oder Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist;
 
 2. die Werte nach § 91 Absatz 1a Nummer 1 Buchstabe a bis n neu festzulegen;
 
@@ -954,6 +1137,26 @@ Die Erhebung der Bodennutzung landwirtschaftlicher Betriebe (§ 2 Nummer 2) kann
 
 10. zur agrarstatistischen Auswertung.
 
+Für agrarstatistische Zuordnungen und Zusammenführungen sowie zu sonstigen agrarstatistischen Auswertungen dürfen folgende Erhebungsmerkmale und Angaben verwendet werden, wobei die Verwendung personenbezogener Angaben anderer Personen als des Betriebsinhabers unzulässig ist:
+
+1. Erhebungsmerkmale der Bodennutzungserhebung (§ 8 Absatz 1, § 11 Absatz 1, § 11c Absatz 1, § 14 Absatz 1, § 17 Absatz 1, § 17c Absatz 1),
+
+2. Erhebungsmerkmale der Erhebung über die Viehbestände (§§ 20, 20a),
+
+3. Erhebungsmerkmale der Agrarstrukturerhebung (§ 27),
+
+4. Erhebungsmerkmale der Strukturerhebung der Forstbetriebe (§ 31 Absatz 2 und § 33 Absatz 2 Nummer 2),
+
+5. Erhebungsmerkmale der Geflügelstatistik (§ 51 Absatz 1, § 54 Absatz 1, § 57 Absatz 1),
+
+6. Erhebungsmerkmale der Aquakulturstatistik (§ 68b Absatz 2),
+
+7. Erhebungsmerkmale der Rebflächenerhebung (§ 71 Absatz 1),
+
+8. Erhebungsmerkmale der Bestandserhebung (§ 77 Absatz 1),
+
+9. Erhebungsmerkmale der Erhebung in forstlichen Erzeugerbetrieben (§ 81 Absatz 1).
+
 (2) In das Betriebsregister sollen Angaben zu folgenden Hilfs- und Erhebungsmerkmalen aufgenommen und jährlich aktualisiert werden, soweit sie nach Satz 3 verfügbar sind:
 
 1. die Vor- und Familiennamen, die Firmen, die Institutsnamen oder die Behördenbezeichnungen, die Anschriften, die Rufnummern und Adressen für elektronische Post der Inhaber oder Leiter der Betriebe und Unternehmen nach den §§ 49, 52, 55, 68a, 75a Nummer 2 und 3, §§ 79 und 91 Absatz 1a sowie der Auskunftspflichtigen nach § 93 Absatz 2 Nummer 4,
@@ -962,7 +1165,11 @@ Die Erhebung der Bodennutzung landwirtschaftlicher Betriebe (§ 2 Nummer 2) kann
 
 2. die Anschrift des Betriebssitzes und die Bezeichnungen für regionale Zuordnungen,
 
-3. die Lagekoordinaten des Betriebssitzes von Betrieben nach § 91 Absatz 1a, und zwar a)die geografischen Koordinaten undb)die Koordinaten nach dem Gauß-Krüger-Koordinatensystem oder einem anderen Koordinatensystem, die geografischen Koordinaten und die Koordinaten nach dem Gauß-Krüger-Koordinatensystem oder einem anderen Koordinatensystem,
+3. die Lagekoordinaten des Betriebssitzes von Betrieben nach § 91 Absatz 1a, und zwar
+
+a) die geografischen Koordinaten und
+
+b) die Koordinaten nach dem Gauß-Krüger-Koordinatensystem oder einem anderen Koordinatensystem,
 
 4. die Art des Betriebs,
 
@@ -982,6 +1189,22 @@ Die Erhebung der Bodennutzung landwirtschaftlicher Betriebe (§ 2 Nummer 2) kann
 
 12. die Art der Bewirtschaftung des Betriebs.
 
+Die Aufnahme von Angaben zu anderen Merkmalen ist mit Ausnahme der Kennnummer nach Absatz 3 und unbeschadet des Absatzes 9 unzulässig. Die Angaben dürfen
+
+1. Einzelangaben zu Bundesstatistiken nach § 1,
+
+1a. Vorerhebungen nach § 6 Absatz 1 Satz 1 Nummer 1 des Bundesstatistikgesetzes,
+
+2. den nach den Absätzen 5 bis 8 übermittelten Merkmalen,
+
+3. sonstigen Verwaltungsdaten, soweit deren Verwendung für statistische Zwecke zulässig ist,
+
+4. dem Statistikregister sowie
+
+5. allgemein zugänglichen Quellen
+
+entnommen oder von den statistischen Ämtern daraus gewonnen werden.
+
 (3) Für die in Absatz 1 genannten Zwecke wird für jede Erhebungseinheit eine Kennnummer gebildet, die keine über die Merkmale nach Absatz 2 Satz 1 Nummer 2 bis 12 hinausgehenden Angaben enthalten darf.
 
 (4) Die Merkmale nach Absatz 2 Satz 1 sowie die Kennnummer nach Absatz 3 sind zu löschen, soweit sie für die in Absatz 1 genannten Zwecke nicht mehr benötigt werden. Bei Betrieben, die über einen Zeitraum von sieben Jahren nicht mehr in primär- oder sekundärstatistische Erhebungen einbezogen wurden, sind sie spätestens nach Ablauf dieses Zeitraumes zu löschen. Eine Löschung der Kennnummer im Datensatz erfolgt nicht.
@@ -992,9 +1215,17 @@ Die Erhebung der Bodennutzung landwirtschaftlicher Betriebe (§ 2 Nummer 2) kann
 
 2. die Kennzeichen zur Identifikation der Betriebe, im Fall einer Änderung auch das zuletzt übermittelte Kennzeichen.
 
+Das Statistische Bundesamt übermittelt den statistischen Ämtern der Länder die die jeweiligen Länder betreffenden Daten.
+
 (6) Die Zahlstellen nach § 2 Nummer 3 des InVeKoS-Daten-Gesetzes oder die von diesen beauftragten Stellen übermitteln den statistischen Ämtern der Länder zur Aktualisierung des Betriebsregisters jährlich auf Ersuchen, soweit vorhanden,
 
 1. die Angaben zu den Hilfs- und Erhebungsmerkmalen nach Absatz 2 Satz 1 Nummer 1, 2, 4, 5, 11 und 12 für alle in der zuständigen Behörde geführten Einheiten,
+
+2. die Kennzeichen zur Identifikation der Betriebe und Unternehmen, im Falle einer Änderung auch das zuletzt übermittelte Kennzeichen.
+
+Die nach Landesrecht für die Kennzeichnung und Registrierung von landwirtschaftlichen Nutztieren und die tierseuchenrechtliche Anzeige und Registrierung von Betrieben zuständigen Stellen oder die von diesen beauftragten Stellen übermitteln den statistischen Ämtern der Länder zur Aktualisierung des Betriebsregisters jährlich auf Ersuchen, soweit vorhanden,
+
+1. die Angaben zu den Hilfs- und Erhebungsmerkmalen nach Absatz 2 Satz 1 Nummer 1, 2, 4, 5 und 11,
 
 2. die Kennzeichen zur Identifikation der Betriebe und Unternehmen, im Falle einer Änderung auch das zuletzt übermittelte Kennzeichen.
 
@@ -1027,6 +1258,8 @@ Die nach Landesrecht für die Führung des Registers nach der Fischseuchenverord
 ### § 98 — Übermittlung, Verwendung und Veröffentlichung von Einzelangaben
 
 (1) Die Übermittlung von Einzelangaben an die zuständigen obersten Bundes- oder Landesbehörden ist im Rahmen des § 16 Absatz 4 des Bundesstatistikgesetzes zugelassen.
+
+(2) Die statistischen Ämter der Länder und das Statistische Bundesamt dürfen die im Betriebsregister nach § 97 Absatz 2 enthaltenen Angaben zur Führung des Statistikregisters verwenden. Zur Bestimmung des Kreises der zu Befragenden bei der Erhebung in Betrieben der Holzbearbeitung und bei der Düngemittelstatistik dürfen sie die Anschriften der Betriebe und Unternehmen sowie Angaben zum Wirtschaftszweig, zur Art und Menge der produzierten Güter und zur Zahl der tätigen Personen aus der Statistik im Produzierenden Gewerbe sowie bei der Düngemittelstatistik die Anschriften der Düngemittel ein- und ausführenden Unternehmen und deren Einfuhren und Ausfuhren aus der Außenhandelsstatistik sowie bei der Bestandserhebung (§§ 75a bis 77) die Anschriften der Unternehmen und Angaben zum Wirtschaftszweig aus der Statistik im Produzierenden Gewerbe und der Statistik im Handel verwenden. Die Angaben zur Bewässerung im Freiland nach § 27 Absatz 2 Nummer 24 dürfen zusammen mit den Hilfsmerkmalen nach § 92 Nummer 1 bis 4 für die Auswahl von zu Befragenden für die Erhebung der nichtöffentlichen Wasserversorgung und der nichtöffentlichen Abwasserentsorgung nach § 8 des Umweltstatistikgesetzes verwendet werden. Die hierzu erforderlichen Maßnahmen sind zum frühestmöglichen Zeitpunkt durchzuführen; dabei verwendete Hilfsmerkmale sind unmittelbar danach zu löschen. Das Statistische Bundesamt darf die im Betriebsregister nach § 97 Absatz 2 Satz 1 enthaltenen Angaben zur Vorbereitung und Durchführung der Erhebung der Preisstatistik für land- und forstwirtschaftliche Güter nach § 2 Nummer 1 des Preisstatistikgesetzes verwenden.
 
 (3) Die Veröffentlichung der Ergebnisse der Flächenerhebung (§ 2 Nummer 1) für jede Gemarkung ist zugelassen.
 

@@ -19,6 +19,8 @@ Es verordnen
 
 ### § 1 — Anwendungsbereich
 
+(1) Diese Verordnung regelt die Erhebung der Daten aus dem praktischen Fahrbetrieb zum Kraftstoffverbrauch oder zum Kraftstoff- und Stromverbrauch bei Gelegenheit der Hauptuntersuchung und deren Übermittlung an die Europäische Umweltagentur nach der Durchführungsverordnung (EU) 2021/392 der Kommission vom 4. März 2021 über die Überwachung und Meldung von Daten zu den CO₂-Emissionen von Personenkraftwagen und leichten Nutzfahrzeugen gemäß der Verordnung (EU) 2019/631 des Europäischen Parlaments und des Rates und zur Aufhebung der Durchführungsverordnungen (EU) Nr. 1014/2010, (EU) Nr. 293/2012, (EU) 2017/1152 und (EU) 2017/1153 der Kommission (ABl. L 77 vom 5.3.2021, S. 8).
+
 (2) Diese Verordnung gilt nicht für Fahrzeuge, die keiner Pflicht zur Durchführung der Hauptuntersuchung nach § 29 Absatz 1 Satz 1 der Straßenverkehrs-Zulassungs-Ordnung vom 26. April 2012 (BGBl. I S. 679), die zuletzt durch Artikel 22 des Gesetzes vom 2. März 2023 (BGBl. 2023 I Nr. 56) geändert worden ist, unterliegen.
 
 ### § 2 — Datenerhebung bei Gelegenheit der Hauptuntersuchung
@@ -76,6 +78,8 @@ Es verordnen
 3. den Anteil der Fälle nach § 3 Absatz 2 Nummer 3, bei denen eine Datenerhebung aus technischen Gründen erfolglos war, an der Gesamtzahl der Fälle, die dem Kraftfahrt-Bundesamt nach § 3 Absatz 2 übermittelt wurden, und
 
 4. den Anteil der Fälle nach § 3 Absatz 2 Nummer 3, bei denen die Datenerhebung aus anderen Gründen erfolglos war, an der Gesamtzahl der Fälle, die dem Kraftfahrt-Bundesamt nach § 3 Absatz 2 übermittelt wurden,
+
+jährlich zum 1. April dem von der Europäischen Umweltagentur verwalteten zentralen Datenarchiv nach Maßgabe von Nummer 1 des Anhangs zur Durchführungsverordnung (EU) 2021/392 zu übermitteln.
 
 (2) Die Anteile nach Absatz 1 Nummer 2, 3 und 4 hat das Kraftfahrt-Bundesamt zusätzlich dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz zu übermitteln.
 

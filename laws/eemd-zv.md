@@ -22,6 +22,10 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage I — Vereinbarung über die Durchführung des Prüfverfahrens zur Erbringung mautdienstbezogener Leistungen (Prüfvereinbarung)
 
+(Fundstelle: BAnz AT 27.03.2018 V2, bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+(Text siehe: EEMD-ZVAnl I)
+
 ### Anlage II — Vertrag über die Durchführung des europäischen elektronischen Mautdienstes auf Bundesstraßen im Geltungsbereich des Bundesfernstraßenmautgesetzes (EETS-Zulassungsvertrag)
 
 (Text siehe: EEMD-ZVAnl II)

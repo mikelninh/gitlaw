@@ -1,5 +1,4 @@
-# Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte
-für Arbeitssicherheit
+# Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit
 
 **Abkürzung:** ASiG
 **Ausfertigungsdatum:** 1973-12-12
@@ -41,11 +40,35 @@ Der Arbeitgeber hat nach Maßgabe dieses Gesetzes Betriebsärzte und Fachkräfte
 
 (1) Die Betriebsärzte haben die Aufgabe, den Arbeitgeber beim Arbeitsschutz und bei der Unfallverhütung in allen Fragen des Gesundheitsschutzes zu unterstützen. Sie haben insbesondere
 
-1. den Arbeitgeber und die sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Personen zu beraten, insbesondere beia)der Planung, Ausführung und Unterhaltung von Betriebsanlagen und von sozialen und sanitären Einrichtungen, b)der Beschaffung von technischen Arbeitsmitteln und der Einführung von Arbeitsverfahren und Arbeitsstoffen, c)der Auswahl und Erprobung von Körperschutzmitteln, d)arbeitsphysiologischen, arbeitspsychologischen und sonstigen ergonomischen sowie arbeitshygienischen Fragen, insbesonderedes Arbeitsrhythmus, der Arbeitszeit und der Pausenregelung,der Gestaltung der Arbeitsplätze, des Arbeitsablaufs und der Arbeitsumgebung, e)der Organisation der "Ersten Hilfe" im Betrieb, f)Fragen des Arbeitsplatzwechsels sowie der Eingliederung und Wiedereingliederung Behinderter in den Arbeitsprozeß, g)der Beurteilung der Arbeitsbedingungen, der Planung, Ausführung und Unterhaltung von Betriebsanlagen und von sozialen und sanitären Einrichtungen, der Beschaffung von technischen Arbeitsmitteln und der Einführung von Arbeitsverfahren und Arbeitsstoffen, der Auswahl und Erprobung von Körperschutzmitteln, arbeitsphysiologischen, arbeitspsychologischen und sonstigen ergonomischen sowie arbeitshygienischen Fragen, insbesonderedes Arbeitsrhythmus, der Arbeitszeit und der Pausenregelung,der Gestaltung der Arbeitsplätze, des Arbeitsablaufs und der Arbeitsumgebung, des Arbeitsrhythmus, der Arbeitszeit und der Pausenregelung, der Gestaltung der Arbeitsplätze, des Arbeitsablaufs und der Arbeitsumgebung, der Organisation der "Ersten Hilfe" im Betrieb, Fragen des Arbeitsplatzwechsels sowie der Eingliederung und Wiedereingliederung Behinderter in den Arbeitsprozeß, der Beurteilung der Arbeitsbedingungen,
+1. den Arbeitgeber und die sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Personen zu beraten, insbesondere bei
+
+a) der Planung, Ausführung und Unterhaltung von Betriebsanlagen und von sozialen und sanitären Einrichtungen,
+
+b) der Beschaffung von technischen Arbeitsmitteln und der Einführung von Arbeitsverfahren und Arbeitsstoffen,
+
+c) der Auswahl und Erprobung von Körperschutzmitteln,
+
+d) arbeitsphysiologischen, arbeitspsychologischen und sonstigen ergonomischen sowie arbeitshygienischen Fragen, insbesondere
+
+des Arbeitsrhythmus, der Arbeitszeit und der Pausenregelung,
+
+der Gestaltung der Arbeitsplätze, des Arbeitsablaufs und der Arbeitsumgebung,
+
+e) der Organisation der "Ersten Hilfe" im Betrieb,
+
+f) Fragen des Arbeitsplatzwechsels sowie der Eingliederung und Wiedereingliederung Behinderter in den Arbeitsprozeß,
+
+g) der Beurteilung der Arbeitsbedingungen,
 
 2. die Arbeitnehmer zu untersuchen, arbeitsmedizinisch zu beurteilen und zu beraten sowie die Untersuchungsergebnisse zu erfassen und auszuwerten,
 
-3. die Durchführung des Arbeitsschutzes und der Unfallverhütung zu beobachten und im Zusammenhang damita)die Arbeitsstätten in regelmäßigen Abständen zu begehen und festgestellte Mängel dem Arbeitgeber oder der sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Person mitzuteilen, Maßnahmen zur Beseitigung dieser Mängel vorzuschlagen und auf deren Durchführung hinzuwirken, b)auf die Benutzung der Körperschutzmittel zu achten, c)Ursachen von arbeitsbedingten Erkrankungen zu untersuchen, die Untersuchungsergebnisse zu erfassen und auszuwerten und dem Arbeitgeber Maßnahmen zur Verhütung dieser Erkrankungen vorzuschlagen, die Arbeitsstätten in regelmäßigen Abständen zu begehen und festgestellte Mängel dem Arbeitgeber oder der sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Person mitzuteilen, Maßnahmen zur Beseitigung dieser Mängel vorzuschlagen und auf deren Durchführung hinzuwirken, auf die Benutzung der Körperschutzmittel zu achten, Ursachen von arbeitsbedingten Erkrankungen zu untersuchen, die Untersuchungsergebnisse zu erfassen und auszuwerten und dem Arbeitgeber Maßnahmen zur Verhütung dieser Erkrankungen vorzuschlagen,
+3. die Durchführung des Arbeitsschutzes und der Unfallverhütung zu beobachten und im Zusammenhang damit
+
+a) die Arbeitsstätten in regelmäßigen Abständen zu begehen und festgestellte Mängel dem Arbeitgeber oder der sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Person mitzuteilen, Maßnahmen zur Beseitigung dieser Mängel vorzuschlagen und auf deren Durchführung hinzuwirken,
+
+b) auf die Benutzung der Körperschutzmittel zu achten,
+
+c) Ursachen von arbeitsbedingten Erkrankungen zu untersuchen, die Untersuchungsergebnisse zu erfassen und auszuwerten und dem Arbeitgeber Maßnahmen zur Verhütung dieser Erkrankungen vorzuschlagen,
 
 4. darauf hinzuwirken, daß sich alle im Betrieb Beschäftigten den Anforderungen des Arbeitsschutzes und der Unfallverhütung entsprechend verhalten, insbesondere sie über die Unfall- und Gesundheitsgefahren, denen sie bei der Arbeit ausgesetzt sind, sowie über die Einrichtungen und Maßnahmen zur Abwendung dieser Gefahren zu belehren und bei der Einsatzplanung und Schulung der Helfer in "Erster Hilfe" und des medizinischen Hilfspersonals mitzuwirken.
 
@@ -79,11 +102,27 @@ Der Arbeitgeber darf als Betriebsärzte nur Personen bestellen, die berechtigt s
 
 Die Fachkräfte für Arbeitssicherheit haben die Aufgabe, den Arbeitgeber beim Arbeitsschutz und bei der Unfallverhütung in allen Fragen der Arbeitssicherheit einschließlich der menschengerechten Gestaltung der Arbeit zu unterstützen. Sie haben insbesondere
 
-1. den Arbeitgeber und die sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Personen zu beraten, insbesondere beia)der Planung, Ausführung und Unterhaltung von Betriebsanlagen und von sozialen und sanitären Einrichtungen, b)der Beschaffung von technischen Arbeitsmitteln und der Einführung von Arbeitsverfahren und Arbeitsstoffen, c)der Auswahl und Erprobung von Körperschutzmitteln, d)der Gestaltung der Arbeitsplätze, des Arbeitsablaufs, der Arbeitsumgebung und in sonstigen Fragen der Ergonomie, e)der Beurteilung der Arbeitsbedingungen, der Planung, Ausführung und Unterhaltung von Betriebsanlagen und von sozialen und sanitären Einrichtungen, der Beschaffung von technischen Arbeitsmitteln und der Einführung von Arbeitsverfahren und Arbeitsstoffen, der Auswahl und Erprobung von Körperschutzmitteln, der Gestaltung der Arbeitsplätze, des Arbeitsablaufs, der Arbeitsumgebung und in sonstigen Fragen der Ergonomie, der Beurteilung der Arbeitsbedingungen,
+1. den Arbeitgeber und die sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Personen zu beraten, insbesondere bei
+
+a) der Planung, Ausführung und Unterhaltung von Betriebsanlagen und von sozialen und sanitären Einrichtungen,
+
+b) der Beschaffung von technischen Arbeitsmitteln und der Einführung von Arbeitsverfahren und Arbeitsstoffen,
+
+c) der Auswahl und Erprobung von Körperschutzmitteln,
+
+d) der Gestaltung der Arbeitsplätze, des Arbeitsablaufs, der Arbeitsumgebung und in sonstigen Fragen der Ergonomie,
+
+e) der Beurteilung der Arbeitsbedingungen,
 
 2. die Betriebsanlagen und die technischen Arbeitsmittel insbesondere vor der Inbetriebnahme und Arbeitsverfahren insbesondere vor ihrer Einführung sicherheitstechnisch zu überprüfen,
 
-3. die Durchführung des Arbeitsschutzes und der Unfallverhütung zu beobachten und im Zusammenhang damita)die Arbeitsstätten in regelmäßigen Abständen zu begehen und festgestellte Mängel dem Arbeitgeber oder der sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Person mitzuteilen, Maßnahmen zur Beseitigung dieser Mängel vorzuschlagen und auf deren Durchführung hinzuwirken, b)auf die Benutzung der Körperschutzmittel zu achten, c)Ursachen von Arbeitsunfällen zu untersuchen, die Untersuchungsergebnisse zu erfassen und auszuwerten und dem Arbeitgeber Maßnahmen zur Verhütung dieser Arbeitsunfälle vorzuschlagen, die Arbeitsstätten in regelmäßigen Abständen zu begehen und festgestellte Mängel dem Arbeitgeber oder der sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Person mitzuteilen, Maßnahmen zur Beseitigung dieser Mängel vorzuschlagen und auf deren Durchführung hinzuwirken, auf die Benutzung der Körperschutzmittel zu achten, Ursachen von Arbeitsunfällen zu untersuchen, die Untersuchungsergebnisse zu erfassen und auszuwerten und dem Arbeitgeber Maßnahmen zur Verhütung dieser Arbeitsunfälle vorzuschlagen,
+3. die Durchführung des Arbeitsschutzes und der Unfallverhütung zu beobachten und im Zusammenhang damit
+
+a) die Arbeitsstätten in regelmäßigen Abständen zu begehen und festgestellte Mängel dem Arbeitgeber oder der sonst für den Arbeitsschutz und die Unfallverhütung verantwortlichen Person mitzuteilen, Maßnahmen zur Beseitigung dieser Mängel vorzuschlagen und auf deren Durchführung hinzuwirken,
+
+b) auf die Benutzung der Körperschutzmittel zu achten,
+
+c) Ursachen von Arbeitsunfällen zu untersuchen, die Untersuchungsergebnisse zu erfassen und auszuwerten und dem Arbeitgeber Maßnahmen zur Verhütung dieser Arbeitsunfälle vorzuschlagen,
 
 4. darauf hinzuwirken, daß sich alle im Betrieb Beschäftigten den Anforderungen des Arbeitsschutzes und der Unfallverhütung entsprechend verhalten, insbesondere sie über die Unfall- und Gesundheitsgefahren, denen sie bei der Arbeit ausgesetzt sind, sowie über die Einrichtungen und Maßnahmen zur Abwendung dieser Gefahren zu belehren und bei der Schulung der Sicherheitsbeauftragten mitzuwirken.
 
@@ -111,14 +150,25 @@ Die Fachkräfte für Arbeitssicherheit haben die Aufgabe, den Arbeitgeber beim A
 
 (3) Die Betriebsärzte und Fachkräfte für Arbeitssicherheit sind mit Zustimmung des Betriebsrats zu bestellen und abzuberufen. Das gleiche gilt, wenn deren Aufgaben erweitert oder eingeschränkt werden sollen; im übrigen gilt § 87 in Verbindung mit § 76 des Betriebsverfassungsgesetzes. Vor der Verpflichtung oder Entpflichtung eines freiberuflich tätigen Arztes, einer freiberuflich tätigen Fachkraft für Arbeitssicherheit oder eines überbetrieblichen Dienstes ist der Betriebsrat zu hören.
 
-### § 10 — Zusammenarbeit der Betriebsärzte und der Fachkräfte für
-Arbeitssicherheit
+### § 10 — Zusammenarbeit der Betriebsärzte und der Fachkräfte für Arbeitssicherheit
 
 Die Betriebsärzte und die Fachkräfte für Arbeitssicherheit haben bei der Erfüllung ihrer Aufgaben zusammenzuarbeiten. Dazu gehört es insbesondere, gemeinsame Betriebsbegehungen vorzunehmen. Die Betriebsärzte und die Fachkräfte für Arbeitssicherheit arbeiten bei der Erfüllung ihrer Aufgaben mit den anderen im Betrieb für Angelegenheiten der technischen Sicherheit, des Gesundheits- und des Umweltschutzes beauftragten Personen zusammen.
 
 ### § 11 — Arbeitsschutzausschuß
 
 Soweit in einer sonstigen Rechtsvorschrift nichts anderes bestimmt ist, hat der Arbeitgeber in Betrieben mit mehr als zwanzig Beschäftigten einen Arbeitsschutzausschuß zu bilden; bei der Feststellung der Zahl der Beschäftigten sind Teilzeitbeschäftigte mit einer regelmäßigen wöchentlichen Arbeitszeit von nicht mehr als 20 Stunden mit 0,5 und nicht mehr als 30 Stunden mit 0,75 zu berücksichtigen. Dieser Ausschuß setzt sich zusammen aus:
+
+dem Arbeitgeber oder einem von ihm Beauftragten,
+
+zwei vom Betriebsrat bestimmten Betriebsratsmitgliedern,
+
+Betriebsärzten,
+
+Fachkräften für Arbeitssicherheit und
+
+Sicherheitsbeauftragten nach § 22 des Siebten Buches Sozialgesetzbuch.
+
+Der Arbeitsschutzausschuß hat die Aufgabe, Anliegen des Arbeitsschutzes und der Unfallverhütung zu beraten. Der Arbeitsschutzausschuß tritt mindestens einmal vierteljährlich zusammen.
 
 ### § 12 — Behördliche Anordnungen
 
@@ -192,10 +242,50 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 
 ### § 23 — Inkrafttreten
 
+(1) Dieses Gesetz, ausgenommen § 14 und § 21, tritt am ersten Tag des auf die Verkündung folgenden zwölften Kalendermonats in Kraft. § 14 und § 21 treten am Tag nach der Verkündung des Gesetzes in Kraft.
+
 (2) (Aufhebungsvorschrift)
 
 > § 23 Abs. 1 Satz 1 u. 2: IdF d. § 70 Nr. 3 G v. 12.4.1976 I 965 mWv 1.5.1976, Kursivdruck gegenstandslos
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet B Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 1029) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-12. Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit vom 12. Dezember 1973 (BGBl. I S. 1885), geändert durch § 70 des Gesetzes vom 12. April 1976 (BGBl. I S. 965), mit folgenden Maßgaben:a)Die Verpflichtung der Arbeitgeber nach § 2 gilt als erfüllt, wenn die betriebsärztlichen Aufgaben durch eine Einrichtung des betrieblichen Gesundheitswesens wahrgenommen werden. Die Buchstaben b) und d) sind anzuwenden.b)Der Arbeitgeber kann die Fachkunde als Betriebsarzt nach § 4 als nachgewiesen ansehen bei Fachärzten für Arbeitsmedizin oder Arbeitshygiene und Fachärzten mit staatlicher Anerkennung als Betriebsarzt.c)Der Arbeitgeber kann die Fachkunde als Fachkraft für Arbeitssicherheit nach § 7 als nachgewiesen ansehen bei Fachkräften, die eine Hochschul-, Fachschul- oder Meisterqualifikation besitzen und eine der Ausbildung entsprechende praktische Tätigkeit mindestens zwei Jahre lang ausgeübt haben und eine Ausbildung als Fachingenieur oder Fachökonom für Arbeitsschutz oder Arbeitsschutzinspektor oder Sicherheitsingenieur oder Fachingenieur für Brandschutz oder den Erwerb der anerkannten Zusatzqualifikation im Gesundheits- und Arbeitsschutz für Sicherheitsinspektoren oder eine entsprechende Ausbildung auf dem Gebiet der Arbeitshygiene nachweisen können. Fachkräfte für Arbeitssicherheit erfüllen die Anforderungen auch, wenn sie vor dem Inkrafttreten dieses Gesetzes mindestens zwei Jahre lang auf dem Gebiet der Arbeitssicherheit tätig waren.d)Für die Ermittlung der Einsatzzeit der Betriebsärzte sind folgende Mindestwerte zugrunde zu legen:aa)0,25 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen,bb)0,6 Stunden/Beschäftigten x Jahr für Betriebe, in denen eine arbeitsmedizinische Betreuung durchzuführen ist, weil besondere Arbeitserschwernisse vorliegen oder besonderen Berufskrankheiten vorzubeugen ist oder besondere arbeitsbedingte Gefährdungen für die Arbeitnehmer oder Dritte vorliegen,cc)1,2 Stunden/Beschäftigten x Jahr für Betriebe, in denen diese arbeitsmedizinischen Untersuchungen in jährlichen oder kürzeren Zeitabständen durchzuführen sind.Die auf der Grundlage der Mindestwerte ermittelte Einsatzzeit ist zu erhöhen, wenn der Umfang der vom Betriebsarzt durchzuführenden arbeitsmedizinischen Untersuchungen überdurchschnittlich hoch ist oder in Durchsetzung von Rechtsvorschriften zusätzliche Aufgaben im Betrieb zu lösen sind.e)Für die Ermittlung der Einsatzzeit der Fachkräfte für Arbeitssicherheit sind folgende Mindestwerte zugrunde zu legen:aa)0,2 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen,bb)1,5 Stunden/Beschäftigten x Jahr für Betriebe mit mittleren Gefährdungen,cc)3,0 Stunden/Beschäftigten x Jahr für Betriebe mit hohen Gefährdungen,dd)4,0 Stunden/Beschäftigten x Jahr für Betriebe mit sehr hohen Gefährdungen.Die auf der Grundlage der Mindestwerte ermittelte Einsatzzeit ist zu erhöhen, wenn der Schwierigkeitsgrad der arbeitssicherheitlichen Aufgabe oder der Umfang der Aufgaben der technischen Arbeitshygiene überdurchschnittlich hoch ist oder zusätzliche Aufgaben, z.B. für die Bereiche des Brand- oder Strahlenschutzes, zu lösen sind.f)Wird der Arbeitgeber Mitglied eines Unfallversicherungsträgers und hat dieser Unfallverhütungsvorschriften gemäß § 14 Abs. 1 erlassen, so treten an die Stelle der Bestimmungen in den Buchstaben b) bis e) die entsprechenden Bestimmungen der Unfallverhütungsvorschriften. Die erforderliche Fachkunde kann auch weiterhin als nachgewiesen angesehen werden, wenn die Voraussetzungen der Buchstaben b) und c) erfüllt sind.g)Für den öffentlichen Dienst der in Artikel 1 des Vertrages genannten Länder und des Landes Berlin für den Teil, in dem das Grundgesetz bisher nicht galt, ist bis zum Erlaß entsprechender Vorschriften durch die für den öffentlichen Dienst zuständigen Minister der Länder die Richtlinie des Bundesministers des Innern für den betriebsärztlichen und sicherheitstechnischen Dienst in den Verwaltungen und Betrieben des Bundes vom 28. Januar 1978 (GMBl. S. 114 ff.) anzuwenden. Die Verpflichtung der Arbeitgeber nach § 2 gilt als erfüllt, wenn die betriebsärztlichen Aufgaben durch eine Einrichtung des betrieblichen Gesundheitswesens wahrgenommen werden. Die Buchstaben b) und d) sind anzuwenden. Der Arbeitgeber kann die Fachkunde als Betriebsarzt nach § 4 als nachgewiesen ansehen bei Fachärzten für Arbeitsmedizin oder Arbeitshygiene und Fachärzten mit staatlicher Anerkennung als Betriebsarzt. Der Arbeitgeber kann die Fachkunde als Fachkraft für Arbeitssicherheit nach § 7 als nachgewiesen ansehen bei Fachkräften, die eine Hochschul-, Fachschul- oder Meisterqualifikation besitzen und eine der Ausbildung entsprechende praktische Tätigkeit mindestens zwei Jahre lang ausgeübt haben und eine Ausbildung als Fachingenieur oder Fachökonom für Arbeitsschutz oder Arbeitsschutzinspektor oder Sicherheitsingenieur oder Fachingenieur für Brandschutz oder den Erwerb der anerkannten Zusatzqualifikation im Gesundheits- und Arbeitsschutz für Sicherheitsinspektoren oder eine entsprechende Ausbildung auf dem Gebiet der Arbeitshygiene nachweisen können. Fachkräfte für Arbeitssicherheit erfüllen die Anforderungen auch, wenn sie vor dem Inkrafttreten dieses Gesetzes mindestens zwei Jahre lang auf dem Gebiet der Arbeitssicherheit tätig waren. Für die Ermittlung der Einsatzzeit der Betriebsärzte sind folgende Mindestwerte zugrunde zu legen:aa)0,25 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen,bb)0,6 Stunden/Beschäftigten x Jahr für Betriebe, in denen eine arbeitsmedizinische Betreuung durchzuführen ist, weil besondere Arbeitserschwernisse vorliegen oder besonderen Berufskrankheiten vorzubeugen ist oder besondere arbeitsbedingte Gefährdungen für die Arbeitnehmer oder Dritte vorliegen,cc)1,2 Stunden/Beschäftigten x Jahr für Betriebe, in denen diese arbeitsmedizinischen Untersuchungen in jährlichen oder kürzeren Zeitabständen durchzuführen sind. 0,25 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen, 0,6 Stunden/Beschäftigten x Jahr für Betriebe, in denen eine arbeitsmedizinische Betreuung durchzuführen ist, weil besondere Arbeitserschwernisse vorliegen oder besonderen Berufskrankheiten vorzubeugen ist oder besondere arbeitsbedingte Gefährdungen für die Arbeitnehmer oder Dritte vorliegen, 1,2 Stunden/Beschäftigten x Jahr für Betriebe, in denen diese arbeitsmedizinischen Untersuchungen in jährlichen oder kürzeren Zeitabständen durchzuführen sind. Die auf der Grundlage der Mindestwerte ermittelte Einsatzzeit ist zu erhöhen, wenn der Umfang der vom Betriebsarzt durchzuführenden arbeitsmedizinischen Untersuchungen überdurchschnittlich hoch ist oder in Durchsetzung von Rechtsvorschriften zusätzliche Aufgaben im Betrieb zu lösen sind. Für die Ermittlung der Einsatzzeit der Fachkräfte für Arbeitssicherheit sind folgende Mindestwerte zugrunde zu legen:aa)0,2 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen,bb)1,5 Stunden/Beschäftigten x Jahr für Betriebe mit mittleren Gefährdungen,cc)3,0 Stunden/Beschäftigten x Jahr für Betriebe mit hohen Gefährdungen,dd)4,0 Stunden/Beschäftigten x Jahr für Betriebe mit sehr hohen Gefährdungen. 0,2 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen, 1,5 Stunden/Beschäftigten x Jahr für Betriebe mit mittleren Gefährdungen, 3,0 Stunden/Beschäftigten x Jahr für Betriebe mit hohen Gefährdungen, 4,0 Stunden/Beschäftigten x Jahr für Betriebe mit sehr hohen Gefährdungen. Die auf der Grundlage der Mindestwerte ermittelte Einsatzzeit ist zu erhöhen, wenn der Schwierigkeitsgrad der arbeitssicherheitlichen Aufgabe oder der Umfang der Aufgaben der technischen Arbeitshygiene überdurchschnittlich hoch ist oder zusätzliche Aufgaben, z.B. für die Bereiche des Brand- oder Strahlenschutzes, zu lösen sind. Wird der Arbeitgeber Mitglied eines Unfallversicherungsträgers und hat dieser Unfallverhütungsvorschriften gemäß § 14 Abs. 1 erlassen, so treten an die Stelle der Bestimmungen in den Buchstaben b) bis e) die entsprechenden Bestimmungen der Unfallverhütungsvorschriften. Die erforderliche Fachkunde kann auch weiterhin als nachgewiesen angesehen werden, wenn die Voraussetzungen der Buchstaben b) und c) erfüllt sind. Für den öffentlichen Dienst der in Artikel 1 des Vertrages genannten Länder und des Landes Berlin für den Teil, in dem das Grundgesetz bisher nicht galt, ist bis zum Erlaß entsprechender Vorschriften durch die für den öffentlichen Dienst zuständigen Minister der Länder die Richtlinie des Bundesministers des Innern für den betriebsärztlichen und sicherheitstechnischen Dienst in den Verwaltungen und Betrieben des Bundes vom 28. Januar 1978 (GMBl. S. 114 ff.) anzuwenden.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+12. Gesetz über Betriebsärzte, Sicherheitsingenieure und andere Fachkräfte für Arbeitssicherheit vom 12. Dezember 1973 (BGBl. I S. 1885), geändert durch § 70 des Gesetzes vom 12. April 1976 (BGBl. I S. 965),
+
+mit folgenden Maßgaben:
+
+a) Die Verpflichtung der Arbeitgeber nach § 2 gilt als erfüllt, wenn die betriebsärztlichen Aufgaben durch eine Einrichtung des betrieblichen Gesundheitswesens wahrgenommen werden. Die Buchstaben b) und d) sind anzuwenden.
+
+b) Der Arbeitgeber kann die Fachkunde als Betriebsarzt nach § 4 als nachgewiesen ansehen bei Fachärzten für Arbeitsmedizin oder Arbeitshygiene und Fachärzten mit staatlicher Anerkennung als Betriebsarzt.
+
+c) Der Arbeitgeber kann die Fachkunde als Fachkraft für Arbeitssicherheit nach § 7 als nachgewiesen ansehen bei Fachkräften, die eine Hochschul-, Fachschul- oder Meisterqualifikation besitzen und eine der Ausbildung entsprechende praktische Tätigkeit mindestens zwei Jahre lang ausgeübt haben und eine Ausbildung als Fachingenieur oder Fachökonom für Arbeitsschutz oder Arbeitsschutzinspektor oder Sicherheitsingenieur oder Fachingenieur für Brandschutz oder den Erwerb der anerkannten Zusatzqualifikation im Gesundheits- und Arbeitsschutz für Sicherheitsinspektoren oder eine entsprechende Ausbildung auf dem Gebiet der Arbeitshygiene nachweisen können. Fachkräfte für Arbeitssicherheit erfüllen die Anforderungen auch, wenn sie vor dem Inkrafttreten dieses Gesetzes mindestens zwei Jahre lang auf dem Gebiet der Arbeitssicherheit tätig waren.
+
+d) Für die Ermittlung der Einsatzzeit der Betriebsärzte sind folgende Mindestwerte zugrunde zu legen:
+
+aa) 0,25 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen,
+
+bb) 0,6 Stunden/Beschäftigten x Jahr für Betriebe, in denen eine arbeitsmedizinische Betreuung durchzuführen ist, weil besondere Arbeitserschwernisse vorliegen oder besonderen Berufskrankheiten vorzubeugen ist oder besondere arbeitsbedingte Gefährdungen für die Arbeitnehmer oder Dritte vorliegen,
+
+cc) 1,2 Stunden/Beschäftigten x Jahr für Betriebe, in denen diese arbeitsmedizinischen Untersuchungen in jährlichen oder kürzeren Zeitabständen durchzuführen sind.
+
+Die auf der Grundlage der Mindestwerte ermittelte Einsatzzeit ist zu erhöhen, wenn der Umfang der vom Betriebsarzt durchzuführenden arbeitsmedizinischen Untersuchungen überdurchschnittlich hoch ist oder in Durchsetzung von Rechtsvorschriften zusätzliche Aufgaben im Betrieb zu lösen sind.
+
+e) Für die Ermittlung der Einsatzzeit der Fachkräfte für Arbeitssicherheit sind folgende Mindestwerte zugrunde zu legen:
+
+aa) 0,2 Stunden/Beschäftigten x Jahr für Betriebe mit geringfügigen Gefährdungen,
+
+bb) 1,5 Stunden/Beschäftigten x Jahr für Betriebe mit mittleren Gefährdungen,
+
+cc) 3,0 Stunden/Beschäftigten x Jahr für Betriebe mit hohen Gefährdungen,
+
+dd) 4,0 Stunden/Beschäftigten x Jahr für Betriebe mit sehr hohen Gefährdungen.
+
+Die auf der Grundlage der Mindestwerte ermittelte Einsatzzeit ist zu erhöhen, wenn der Schwierigkeitsgrad der arbeitssicherheitlichen Aufgabe oder der Umfang der Aufgaben der technischen Arbeitshygiene überdurchschnittlich hoch ist oder zusätzliche Aufgaben, z.B. für die Bereiche des Brand- oder Strahlenschutzes, zu lösen sind.
+
+f) Wird der Arbeitgeber Mitglied eines Unfallversicherungsträgers und hat dieser Unfallverhütungsvorschriften gemäß § 14 Abs. 1 erlassen, so treten an die Stelle der Bestimmungen in den Buchstaben b) bis e) die entsprechenden Bestimmungen der Unfallverhütungsvorschriften. Die erforderliche Fachkunde kann auch weiterhin als nachgewiesen angesehen werden, wenn die Voraussetzungen der Buchstaben b) und c) erfüllt sind.
+
+g) Für den öffentlichen Dienst der in Artikel 1 des Vertrages genannten Länder und des Landes Berlin für den Teil, in dem das Grundgesetz bisher nicht galt, ist bis zum Erlaß entsprechender Vorschriften durch die für den öffentlichen Dienst zuständigen Minister der Länder die Richtlinie des Bundesministers des Innern für den betriebsärztlichen und sicherheitstechnischen Dienst in den Verwaltungen und Betrieben des Bundes vom 28. Januar 1978 (GMBl. S. 114 ff.) anzuwenden.
+
+...

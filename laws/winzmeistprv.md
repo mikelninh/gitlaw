@@ -14,11 +14,17 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (1) Durch die Meisterprüfung ist festzustellen, ob der Prüfungsteilnehmer die notwendigen Fähigkeiten und Erfahrungen besitzt, folgende Aufgaben eines Winzermeisters/einer Winzermeisterin als Fach- und Führungskraft wahrzunehmen:
 
-1. Produktion, Verfahrenstechnik und Vermarktung: Erstellen von Planungen und Kalkulationen für Produktion und Vermarktung unter Beachtung der Betriebs- und Marktverhältnisse; Entscheiden über Art und Zeitpunkt der Maßnahmen in Produktion und Vermarktung; Durchführen der Arbeiten in diesen Bereichen unter Beachtung der Anforderungen an die Produktqualität, des Marktes und der Belange des Umweltschutzes; Kontrollieren und Beurteilen von Rebanlagen sowie der weinbaulichen und kellerwirtschaftlichen Erzeugnisse; Vermarkten von Erzeugnissen; Durchführen der erforderlichen Maßnahmen des Arbeitsschutzes und der Unfallverhütung in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
+1. Produktion, Verfahrenstechnik und Vermarktung:
 
-2. Betriebs- und Unternehmensführung: Kaufmännische Disposition beim Beschaffen von Betriebsmitteln, beim Arbeits-, Material- und Maschineneinsatz sowie beim Absatz der Erzeugnisse; ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes; Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse; Planen, Kalkulieren und Beurteilen von Investitionen; Zusammenarbeiten mit Marktpartnern und anderen Betrieben; Nutzen der Möglichkeiten der Information und Beratung;
+Erstellen von Planungen und Kalkulationen für Produktion und Vermarktung unter Beachtung der Betriebs- und Marktverhältnisse; Entscheiden über Art und Zeitpunkt der Maßnahmen in Produktion und Vermarktung; Durchführen der Arbeiten in diesen Bereichen unter Beachtung der Anforderungen an die Produktqualität, des Marktes und der Belange des Umweltschutzes; Kontrollieren und Beurteilen von Rebanlagen sowie der weinbaulichen und kellerwirtschaftlichen Erzeugnisse; Vermarkten von Erzeugnissen; Durchführen der erforderlichen Maßnahmen des Arbeitsschutzes und der Unfallverhütung in Zusammenarbeit mit den mit der Arbeitssicherheit befassten Stellen;
 
-3. Berufsausbildung und Mitarbeiterführung: Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
+2. Betriebs- und Unternehmensführung:
+
+Kaufmännische Disposition beim Beschaffen von Betriebsmitteln, beim Arbeits-, Material- und Maschineneinsatz sowie beim Absatz der Erzeugnisse; ökonomische Kontrolle der Betriebsteile und des Gesamtbetriebes; Analysieren und Planen der betrieblichen Abläufe und der Betriebsorganisation nach wirtschaftlichen Gesichtspunkten und unter Beachtung sozialer, ökologischer und rechtlicher Erfordernisse; Planen, Kalkulieren und Beurteilen von Investitionen; Zusammenarbeiten mit Marktpartnern und anderen Betrieben; Nutzen der Möglichkeiten der Information und Beratung;
+
+3. Berufsausbildung und Mitarbeiterführung:
+
+Prüfen der betrieblichen und persönlichen Ausbildungsvoraussetzungen; Planen der Ausbildung unter inhaltlichen, methodischen und zeitlichen Aspekten entsprechend der Vorgaben der Ausbildungsordnung; Auswählen und Einstellen von Auszubildenden; Durchführen der Ausbildung unter Anwenden geeigneter Methoden bei der Vermittlung von Ausbildungsinhalten; Hinführen der Auszubildenden zu selbständigem Handeln, Vorbereiten auf Prüfungen, Informieren und Beraten über Fortbildungsmöglichkeiten; Auswählen und Einstellen von Mitarbeitern; Übertragen von Aufgaben auf Mitarbeiter entsprechend ihrer Leistungsfähigkeit, Qualifikation und Eignung; Anleiten und Kontrollieren von Mitarbeitern in Arbeitsprozessen, kooperatives Führen, Fördern und Motivieren; Unterstützen der beruflichen Weiterbildung von Mitarbeitern.
 
 (2) Die erfolgreich abgelegte Prüfung führt zum anerkannten Abschluss Winzermeister/Winzermeisterin.
 
@@ -32,6 +38,8 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. eine mindestens fünfjährige Berufspraxis
 
+nachweist.
+
 (2) Die Berufspraxis nach Absatz 1 muss im Bereich des Weinbaus nachgewiesen werden.
 
 (3) Abweichend von den in den Absätzen 1 und 2 genannten Voraussetzungen kann zur Prüfung auch zugelassen werden, wer durch Vorlage von Zeugnissen oder auf andere Weise glaubhaft macht, dass er Fertigkeiten, Kenntnisse und Fähigkeiten (berufliche Handlungsfähigkeit) erworben hat, die die Zulassung zur Prüfung rechtfertigen.
@@ -40,14 +48,15 @@ Auf Grund des § 81 Abs. 4 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (1) Die Meisterprüfung umfasst die Teile
 
-1. Produktion, Verfahrenstechnik und Vermarktung, 0 2. Betriebs- und Unternehmensführung,
+1. Produktion, Verfahrenstechnik und Vermarktung, 0 2.
+
+Betriebs- und Unternehmensführung,
 
 3. Berufsausbildung und Mitarbeiterführung.
 
 (2) Die Meisterprüfung ist nach Maßgabe der §§ 3 bis 5 durchzuführen.
 
-### § 3 — Prüfungsanforderungen im Teil "Produktion, Verfahrenstechnik und
-Vermarktung"
+### § 3 — Prüfungsanforderungen im Teil "Produktion, Verfahrenstechnik und Vermarktung"
 
 (1) Der Prüfungsteilnehmer soll nachweisen, dass er die weinbauliche Produktion, die Kellerwirtschaft und damit verbundene Dienstleistungen, einschließlich des jeweils damit verbundenen Einsatzes von Arbeitskräften, Maschinen, Gebäuden und Betriebsmitteln, sowie die Vermarktung planen, durchführen und beurteilen kann. Hierbei soll er zeigen, dass er die entsprechenden Maßnahmen qualitätsorientiert und wirtschaftlich sowie unter Beachtung des Umweltschutzes, der Arbeitssicherheit und berufsbezogener Rechtsvorschriften durchführen kann.
 

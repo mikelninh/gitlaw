@@ -1,5 +1,4 @@
-# Erste Verordnung über die Inkraftsetzung von Änderungen der
-Rheinpatentverordnung
+# Erste Verordnung über die Inkraftsetzung von Änderungen der Rheinpatentverordnung
 
 **Abkürzung:** RheinPatVÄndInkrV 1
 **Ausfertigungsdatum:** 2000-03-27

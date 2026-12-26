@@ -38,7 +38,13 @@ Im Sinne dieser Verordnung ist
 
 12. regelmäßige wöchentliche Arbeitszeit die innerhalb von zwölf Monaten durchschnittlich zu erbringende wöchentliche Arbeitszeit,
 
-13. Reisezeit die Zeit ohne Wartezeit (Nummer 17), die die Beamtin oder der Beamte benötigt für den Weg zwischen a)der Wohnung oder der Dienststätte und der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft (Anreise),b)der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Stelle eines weiteren auswärtigen Dienstgeschäfts oder einer weiteren auswärtigen Unterkunft,c)der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Wohnung oder der Dienststätte (Abreise), der Wohnung oder der Dienststätte und der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft (Anreise), der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Stelle eines weiteren auswärtigen Dienstgeschäfts oder einer weiteren auswärtigen Unterkunft, der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Wohnung oder der Dienststätte (Abreise),
+13. Reisezeit die Zeit ohne Wartezeit (Nummer 17), die die Beamtin oder der Beamte benötigt für den Weg zwischen
+
+a) der Wohnung oder der Dienststätte und der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft (Anreise),
+
+b) der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Stelle eines weiteren auswärtigen Dienstgeschäfts oder einer weiteren auswärtigen Unterkunft,
+
+c) der Stelle des auswärtigen Dienstgeschäfts oder der auswärtigen Unterkunft und der Wohnung oder der Dienststätte (Abreise),
 
 14. Rufbereitschaft die Pflicht, sich außerhalb des Arbeitsplatzes bereitzuhalten, um bei Bedarf sofort zu Dienstleistungen abgerufen werden zu können,
 
@@ -46,7 +52,13 @@ Im Sinne dieser Verordnung ist
 
 16. Schichtdienst der Dienst nach einem Schichtplan, der einen regelmäßigen Wechsel der täglichen Arbeitszeit in Zeitabschnitten von längstens einem Monat vorsieht,
 
-17. Wartezeit eine während einer Dienstreise anfallende Zeit ohne Dienstleistung zwischen a)dem Ende der Anreise und dem Beginn der dienstlichen Tätigkeit,b)dem Ende der dienstlichen Tätigkeit an einem Tag und dem Beginn der dienstlichen Tätigkeit an einem anderen Tag,c)dem Ende der dienstlichen Tätigkeit und dem Beginn der Abreise. dem Ende der Anreise und dem Beginn der dienstlichen Tätigkeit, dem Ende der dienstlichen Tätigkeit an einem Tag und dem Beginn der dienstlichen Tätigkeit an einem anderen Tag, dem Ende der dienstlichen Tätigkeit und dem Beginn der Abreise.
+17. Wartezeit eine während einer Dienstreise anfallende Zeit ohne Dienstleistung zwischen
+
+a) dem Ende der Anreise und dem Beginn der dienstlichen Tätigkeit,
+
+b) dem Ende der dienstlichen Tätigkeit an einem Tag und dem Beginn der dienstlichen Tätigkeit an einem anderen Tag,
+
+c) dem Ende der dienstlichen Tätigkeit und dem Beginn der Abreise.
 
 ### § 3 — Regelmäßige wöchentliche Arbeitszeit
 
@@ -54,7 +66,13 @@ Im Sinne dieser Verordnung ist
 
 1. die für ein Kind unter zwölf Jahren Kindergeld erhalten,
 
-2. die eine nahe Angehörige oder einen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes im eigenen Haushalt oder im eigenen Haushalt der oder des nahen Angehörigen tatsächlich betreuen oder pflegen, die oder der a)pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist oderb)an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet. pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist oder an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet.
+2. die eine nahe Angehörige oder einen nahen Angehörigen nach § 7 Absatz 3 des Pflegezeitgesetzes im eigenen Haushalt oder im eigenen Haushalt der oder des nahen Angehörigen tatsächlich betreuen oder pflegen, die oder der
+
+a) pflegebedürftig ist und die Pflegebedürftigkeit nach § 18 des Elften Buches Sozialgesetzbuch durch eine Bescheinigung der Pflegekasse, des Medizinischen Dienstes der Krankenversicherung, nach einer entsprechenden Bescheinigung einer privaten Pflegeversicherung oder nach einem ärztlichen Gutachten festgestellt worden ist oder
+
+b) an einer durch ein ärztliches Zeugnis nachgewiesenen Erkrankung nach § 3 Absatz 6 Satz 1 des Pflegezeitgesetzes leidet.
+
+Die Verkürzung beginnt bei Vorliegen der Voraussetzungen mit Beginn des Monats der Antragstellung und endet mit Ablauf des Monats, in dem ihre Voraussetzungen nicht mehr vorliegen. § 116 Abs. 1 des Neunten Buches Sozialgesetzbuch bleibt unberührt. Die Beamtinnen und Beamten sind verpflichtet, jede Änderung unverzüglich anzuzeigen und auf Verlangen entsprechende Nachweise zu erbringen. Bei Teilzeitbeschäftigung wird die regelmäßige wöchentliche Arbeitszeit nach den Sätzen 1 bis 3 entsprechend dem Umfang der bewilligten Teilzeitbeschäftigung verkürzt.
 
 (2) Die regelmäßige wöchentliche Arbeitszeit wird bei Vollzeitbeschäftigung und Teilzeitbeschäftigung mit einer Ermäßigung der Arbeitszeit um weniger als 10 Prozent auf Montag bis Freitag verteilt. Aus dienstlichen Gründen kann sie auf sechs Tage verteilt werden.
 
@@ -77,6 +95,8 @@ Die regelmäßige tägliche Arbeitszeit sowie deren Beginn und Ende sind festzul
 1. die Voraussetzungen des § 17a der Erschwerniszulagenverordnung mit der Maßgabe erfüllt sind, dass im Kalendermonat mindestens 35 Nachtdienststunden geleistet werden, oder
 
 2. die zuständige Behörde die Anrechnung bei operativen Tätigkeiten in Einsatzbereichen, in denen die ständige Einsatzfähigkeit gewährleistet werden muss, zum Ausgleich der damit verbundenen Belastungen zulässt.
+
+Bei Teilzeitbeschäftigung verringern sich die nach Satz 1 Nummer 1 erforderlichen Nachtdienststunden entsprechend dem Verhältnis zwischen der ermäßigten und der regelmäßigen wöchentlichen Arbeitszeit.
 
 (3) Pro 24-Stunden-Zeitraum ist eine Mindestruhezeit von 11 zusammenhängenden Stunden zu gewähren. Pro 7-Tage-Zeitraum ist zusätzlich eine Mindestruhezeit von 24 zusammenhängenden Stunden zu gewähren. Für die Ruhezeit nach Satz 2 gilt ein Bezugszeitraum von 14 Tagen. Von den Regelungen in den Sätzen 1 bis 3 können Ausnahmen zugelassen werden, wenn dienstliche Belange im Sinne des Artikels 17 Absatz 3 Buchstabe c und e sowie Absatz 4 der Richtlinie 2003/88/EG des Europäischen Parlaments und des Rates vom 4. November 2003 über bestimmte Aspekte der Arbeitszeitgestaltung (ABl. L 299 vom 18.11.2003, S. 9) dies erfordern.
 
@@ -126,11 +146,19 @@ Die regelmäßige tägliche Arbeitszeit sowie deren Beginn und Ende sind festzul
 
 2. einheitlicher Freizeitausgleich bei Einsätzen und Übungen nach § 11 des Bundespolizeibeamtengesetzes.
 
+Dem Langzeitkonto können auf Antrag Ansprüche im Umfang von bis zu 196 Stunden im Jahr gutgeschrieben werden. Absatz 5 Satz 4 gilt entsprechend.
+
 (7) Absatz 6 gilt für
 
 1. Polizeivollzugsbeamtinnen und Polizeivollzugsbeamte in der Bundespolizei, die Schicht- oder Einsatzdienst leisten, und
 
-2. Beamtinnen und Beamte der Zollverwaltung, die Schichtdienst leisten und a)in der Grenzabfertigung verwendet werden,b)in einem Bereich verwendet werden, in dem gemäß Bestimmung des Bundesministeriums der Finanzen typischerweise vollzugspolizeilich geprägte Tätigkeiten wahrgenommen werden, oderc)mit vollzugspolizeilichen Aufgaben betraut sind. in der Grenzabfertigung verwendet werden, in einem Bereich verwendet werden, in dem gemäß Bestimmung des Bundesministeriums der Finanzen typischerweise vollzugspolizeilich geprägte Tätigkeiten wahrgenommen werden, oder mit vollzugspolizeilichen Aufgaben betraut sind.
+2. Beamtinnen und Beamte der Zollverwaltung, die Schichtdienst leisten und
+
+a) in der Grenzabfertigung verwendet werden,
+
+b) in einem Bereich verwendet werden, in dem gemäß Bestimmung des Bundesministeriums der Finanzen typischerweise vollzugspolizeilich geprägte Tätigkeiten wahrgenommen werden, oder
+
+c) mit vollzugspolizeilichen Aufgaben betraut sind.
 
 (8) Den unmittelbaren Vorgesetzten sind ausschließlich für Zwecke des gezielten Personaleinsatzes und für die Überprüfung nach Absatz 4 Satz 3 die Salden der Langzeitkonten ihrer Mitarbeiterinnen und Mitarbeiter mitzuteilen. Daten nach Satz 1 dürfen nicht für eine Kontrolle oder Bewertung der Leistung oder des Verhaltens der Beamtinnen oder Beamten verwendet werden. Die Aufbewahrung und Löschung der Daten erfolgt entsprechend § 7 Absatz 7 Satz 3 und 4.
 
@@ -164,8 +192,7 @@ Die regelmäßige tägliche Arbeitszeit sowie deren Beginn und Ende sind festzul
 
 Sind die Dienststunden so festgelegt, dass die regelmäßige tägliche Arbeitszeit von Beamtinnen oder Beamten überschritten wird, sind sie durch Schichtdienst einzuhalten. Von Schichtdienst soll abgesehen werden, wenn die Überschreitung im Rahmen der Gleitzeit ausgeglichen werden kann.
 
-### § 9 — Zusammenfassung der Freistellung von der Arbeit bei
-Teilzeitbeschäftigung
+### § 9 — Zusammenfassung der Freistellung von der Arbeit bei Teilzeitbeschäftigung
 
 (1) Wenn dienstliche Gründe nicht entgegenstehen, kann bei Teilzeitbeschäftigung die Zeit einer Freistellung bis zu drei Monaten zusammengefasst werden. Wird die Freistellung an das Ende der bewilligten Teilzeitbeschäftigung gelegt, darf sie bis zu einem Jahr zusammengefasst werden.
 

@@ -23,25 +23,45 @@ Auf Grund des § 11 Absatz 3 des Brennstoffemissionshandelsgesetzes vom 12. Deze
 
 Für diese Verordnung gelten neben den Begriffsbestimmungen des Brennstoffemissionshandelsgesetzes und der Emissionsberichterstattungsverordnung 2022 die folgenden Begriffsbestimmungen:
 
-1. Abrechnungsjahr: Kalenderjahr in den Jahren 2021 bis 2030, für das die Beihilfe beantragt wird;
+1. Abrechnungsjahr:
 
-2. Unternehmen: jeder Rechtsträger, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb unter Beteiligung am allgemeinen wirtschaftlichen Verkehr nachhaltig mit eigener Gewinnerzielungsabsicht betreibt;
+Kalenderjahr in den Jahren 2021 bis 2030, für das die Beihilfe beantragt wird;
 
-3. Brennstoff-Benchmark: der in dem jeweiligen Durchführungsrechtsakt nach Artikel 10a Absatz 2 Unterabsatz 3 der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates (ABl. L 275 vom 25.10.2003, S. 32), die zuletzt durch den Delegierten Beschluss (EU) 2020/1071 (ABl. L 234 vom 21.7.2020, S. 16) geändert worden ist, für das jeweilige Abrechnungsjahr festgelegte Emissionswert für Zuteilungselemente mit Brennstoff-Benchmark;
+2. Unternehmen:
 
-4. Bruttowertschöpfung: die Bruttowertschöpfung des Unternehmens zu Faktorkosten nach der Definition des Statistischen Bundesamtes, Fachserie 4, Reihe 4.3, Wiesbaden 2009, ohne Abzug der Personalkosten für Leiharbeitsverhältnisse;
+jeder Rechtsträger, der einen nach Art und Umfang in kaufmännischer Weise eingerichteten Geschäftsbetrieb unter Beteiligung am allgemeinen wirtschaftlichen Verkehr nachhaltig mit eigener Gewinnerzielungsabsicht betreibt;
 
-5. Produkt-Benchmark: der in dem jeweiligen Durchführungsrechtsakt nach Artikel 10a Absatz 2 Unterabsatz 3 der Richtlinie 2003/87/EG für das jeweilige Abrechnungsjahr festgelegte Emissionswert für Zuteilungselemente mit Produkt-Benchmark;
+3. Brennstoff-Benchmark:
 
-6. Handelsintensität: bezogen auf einen Sektor oder Teilsektor das Verhältnis zwischen dem Wert der Ausfuhren aus Deutschland zuzüglich des Wertes der Einfuhren nach Deutschland und der Gesamtgröße des Markts in Deutschland (jährlicher Umsatz des jeweiligen Sektors in Deutschland plus Wert der Einfuhren nach Deutschland);
+der in dem jeweiligen Durchführungsrechtsakt nach Artikel 10a Absatz 2 Unterabsatz 3 der Richtlinie 2003/87/EG des Europäischen Parlaments und des Rates vom 13. Oktober 2003 über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Gemeinschaft und zur Änderung der Richtlinie 96/61/EG des Rates (ABl. L 275 vom 25.10.2003, S. 32), die zuletzt durch den Delegierten Beschluss (EU) 2020/1071 (ABl. L 234 vom 21.7.2020, S. 16) geändert worden ist, für das jeweilige Abrechnungsjahr festgelegte Emissionswert für Zuteilungselemente mit Brennstoff-Benchmark;
 
-7. Sektor: Wirtschaftszweig auf Ebene der NACE-Klasse (vierstellig verschlüsselt) nach der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik (ABl. L 393 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung;
+4. Bruttowertschöpfung:
 
-8. selbständiger Unternehmensteil: ein Teilbetrieb mit eigenem Standort oder ein vom übrigen Unternehmen am Standort abgegrenzter Betrieb mit den wesentlichen Funktionen eines Unternehmens, der jederzeit als rechtlich selbständiges Unternehmen seine Geschäfte führen könnte, seine Erlöse wesentlich mit externen Dritten erzielt und über eine eigene Brennstoffversorgung verfügt;
+die Bruttowertschöpfung des Unternehmens zu Faktorkosten nach der Definition des Statistischen Bundesamtes, Fachserie 4, Reihe 4.3, Wiesbaden 2009, ohne Abzug der Personalkosten für Leiharbeitsverhältnisse;
 
-9. Teilsektor: Wirtschaftszweig als Unterklasse der Sektoren auf 6-stelliger oder 8-stelliger Ebene entsprechend der für die Statistik der Industrieproduktion in der Europäischen Union verwendeten Warensystematik;
+5. Produkt-Benchmark:
 
-10. Wärme-Benchmark: der in dem jeweiligen Durchführungsrechtsakt nach Artikel 10a Absatz 2 Unterabsatz 3 der Richtlinie 2003/87/EG für das jeweilige Abrechnungsjahr festgelegte Emissionswert für Zuteilungselemente mit Wärme-Benchmark.
+der in dem jeweiligen Durchführungsrechtsakt nach Artikel 10a Absatz 2 Unterabsatz 3 der Richtlinie 2003/87/EG für das jeweilige Abrechnungsjahr festgelegte Emissionswert für Zuteilungselemente mit Produkt-Benchmark;
+
+6. Handelsintensität:
+
+bezogen auf einen Sektor oder Teilsektor das Verhältnis zwischen dem Wert der Ausfuhren aus Deutschland zuzüglich des Wertes der Einfuhren nach Deutschland und der Gesamtgröße des Markts in Deutschland (jährlicher Umsatz des jeweiligen Sektors in Deutschland plus Wert der Einfuhren nach Deutschland);
+
+7. Sektor:
+
+Wirtschaftszweig auf Ebene der NACE-Klasse (vierstellig verschlüsselt) nach der Verordnung (EG) Nr. 1893/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik (ABl. L 393 vom 30.12.2006, S. 1), die zuletzt durch die Verordnung (EU) 2019/1243 (ABl. L 198 vom 25.7.2019, S. 241) geändert worden ist, in der jeweils geltenden Fassung;
+
+8. selbständiger Unternehmensteil:
+
+ein Teilbetrieb mit eigenem Standort oder ein vom übrigen Unternehmen am Standort abgegrenzter Betrieb mit den wesentlichen Funktionen eines Unternehmens, der jederzeit als rechtlich selbständiges Unternehmen seine Geschäfte führen könnte, seine Erlöse wesentlich mit externen Dritten erzielt und über eine eigene Brennstoffversorgung verfügt;
+
+9. Teilsektor:
+
+Wirtschaftszweig als Unterklasse der Sektoren auf 6-stelliger oder 8-stelliger Ebene entsprechend der für die Statistik der Industrieproduktion in der Europäischen Union verwendeten Warensystematik;
+
+10. Wärme-Benchmark:
+
+der in dem jeweiligen Durchführungsrechtsakt nach Artikel 10a Absatz 2 Unterabsatz 3 der Richtlinie 2003/87/EG für das jeweilige Abrechnungsjahr festgelegte Emissionswert für Zuteilungselemente mit Wärme-Benchmark.
 
 ### § 3 — Zuständige Behörde
 
@@ -59,7 +79,11 @@ Zuständige Behörde für die Durchführung dieser Verordnung ist das Umweltbund
 
 (3) Die Gewährung einer Beihilfe nach dieser Verordnung ist ausgeschlossen für
 
-1. Unternehmen in Schwierigkeiten gemäß den Leitlinien der Europäischen Kommission für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (ABl. C 249 vom 31.7.2014, S. 1), insbesondere: a)Unternehmen, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist, oder die nach § 15a der Insolvenzordnung vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 6 des Gesetzes vom 22. Dezember 2020 (BGBl. I S. 3328) geändert worden ist, verpflichtet sind, einen Eröffnungsantrag zu stellen, sowieb)Unternehmen, die in das Schuldnerverzeichnis nach § 882b der Zivilprozessordnung eingetragen sind, und Unternehmen, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist, oder die nach § 15a der Insolvenzordnung vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 6 des Gesetzes vom 22. Dezember 2020 (BGBl. I S. 3328) geändert worden ist, verpflichtet sind, einen Eröffnungsantrag zu stellen, sowie Unternehmen, die in das Schuldnerverzeichnis nach § 882b der Zivilprozessordnung eingetragen sind, und
+1. Unternehmen in Schwierigkeiten gemäß den Leitlinien der Europäischen Kommission für staatliche Beihilfen zur Rettung und Umstrukturierung nichtfinanzieller Unternehmen in Schwierigkeiten (ABl. C 249 vom 31.7.2014, S. 1), insbesondere:
+
+a) Unternehmen, über deren Vermögen ein Insolvenzverfahren beantragt oder eröffnet worden ist, oder die nach § 15a der Insolvenzordnung vom 5. Oktober 1994 (BGBl. I S. 2866), die zuletzt durch Artikel 6 des Gesetzes vom 22. Dezember 2020 (BGBl. I S. 3328) geändert worden ist, verpflichtet sind, einen Eröffnungsantrag zu stellen, sowie
+
+b) Unternehmen, die in das Schuldnerverzeichnis nach § 882b der Zivilprozessordnung eingetragen sind, und
 
 2. Unternehmen, die einer Rückforderungsanordnung aufgrund einer früheren Kommissionsentscheidung zur Feststellung der Rechtswidrigkeit oder Unvereinbarkeit einer Beihilfe mit dem Gemeinsamen Markt gemäß Kapitel III der Verordnung (EU) 2015/1589 des Rates vom 13. Juli 2015 über besondere Vorschriften für die Anwendung von Artikel 108 des Vertrags über die Arbeitsweise der Europäischen Union (ABl. L 248 vom 24.9.2015, S. 9) nicht Folge geleistet haben.
 
@@ -109,6 +133,8 @@ Zuständige Behörde für die Durchführung dieser Verordnung ist das Umweltbund
 
 2. einem nachträglich anerkannten beihilfeberechtigten Sektor oder Teilsektor gemäß § 5 Absatz 1 Satz 2 Nummer 2 zuzuordnen sind, dem gemäß § 18 Absatz 2 im Bundesanzeiger bekannt gemachten Kompensationsgrad für diesen Sektor.
 
+Die Anwendung des nach Satz 1 zu bestimmenden Kompensationsgrads steht ab dem Abrechnungsjahr 2023 unter der Voraussetzung, dass das beihilfeberechtigte Unternehmen ein Überschreiten des Schwellenwertes für die Emissionsintensität nach § 7 Absatz 3 nachweist. Für Unternehmen, die den Nachweis nach Satz 2 nicht erbringen, beträgt der Kompensationsgrad ab dem Abrechnungsjahr 2023 60 Prozent.
+
 (3) Für die Abrechnungsjahre 2021 bis 2025 entspricht der maßgebliche Preis der Emissionszertifikate dem für das jeweilige Jahr nach § 10 Absatz 2 Satz 2 des Brennstoffemissionshandelsgesetzes festgelegten Festpreis. Für die Abrechnungsjahre ab dem Jahr 2026 entspricht der maßgebliche Preis der Emissionszertifikate dem volumengewichteten Durchschnitt der Versteigerungspreise der Versteigerungen nach § 10 Absatz 1 Satz 2 und 3 des Brennstoffemissionshandelsgesetzes.
 
 ### § 9 — Maßgebliche Emissionsmenge
@@ -130,6 +156,8 @@ Zuständige Behörde für die Durchführung dieser Verordnung ist das Umweltbund
 6. zur Herstellung von Produkten oder zur Erbringung von Leistungen verwendet wurden, die keinem nach § 5 beihilfeberechtigten Sektor zuzuordnen sind, oder
 
 7. das Unternehmen vor dem 1. Januar 2021 bezogen hat.
+
+Für die Abrechnungsjahre 2021 und 2022 sind bei der Ermittlung der beihilfefähigen Brennstoffmenge ausschließlich die in Anlage 2 des Brennstoffemissionshandelsgesetzes genannten Brennstoffe berücksichtigungsfähig. Satz 2 Nummer 5 gilt ab dem Abrechnungsjahr 2023 nur, soweit in der Verordnung nach § 7 Absatz 4 des Brennstoffemissionshandelsgesetzes eine Möglichkeit vorgesehen ist, die nach § 25 des Energiesteuergesetzes steuerfrei verwendeten Erdgasmengen bei der Ermittlung der berichtspflichtigen Brennstoffemissionen abzuziehen.
 
 (3) Bei der Ermittlung der beihilfefähigen Wärmemenge sind sämtliche importierte Wärmemengen zu berücksichtigen, die im jeweiligen Abrechnungsjahr von nicht dem EU-Emissionshandel unterliegenden Anlagen unter Nutzung von nach § 2 Absatz 2 des Brennstoffemissionshandelsgesetzes in Verkehr gebrachten Brennstoffen erzeugt und in dem die Wärme importierenden Unternehmen zur Herstellung von Produkten eingesetzt wurden. Das Unternehmen hat die beihilfefähige Wärmemenge im Falle der Direktlieferung durch eine Bestätigung des Betreibers der wärmeerzeugenden Anlage und bei Nutzung von importierter Wärme aus Wärmeverteilnetzen durch eine Bestätigung des Netzbetreibers nachzuweisen.
 
@@ -161,6 +189,8 @@ Zuständige Behörde für die Durchführung dieser Verordnung ist das Umweltbund
 
 2. Mitglied in einem bei der Initiative Energieeffizienz- und Klimaschutznetzwerke angemeldeten Energieeffizienz- und Klimaschutznetzwerk sein.
 
+Die DIN EN ISO 50005:2021 wird im Herbst 2021 veröffentlicht.
+
 ### § 11 — Klimaschutzmaßnahmen
 
 (1) Ein Unternehmen erhält die Beihilfe nach dieser Verordnung, wenn es neben den weiteren Voraussetzungen dieser Verordnung ab dem Abrechnungsjahr 2023 Investitionen getätigt hat für Maßnahmen zur Verbesserung der Energieeffizienz, die im Rahmen des jeweiligen Energiemanagementsystems nach § 10 konkret identifiziert und als wirtschaftlich durchführbar bewertet wurden. Soweit in einem Unternehmen keine weiteren Maßnahmen nach Satz 1 identifiziert wurden, erhält das Unternehmen die Beihilfe nach dieser Verordnung, ohne im Abrechnungsjahr Investitionen getätigt zu haben.
@@ -171,11 +201,15 @@ Zuständige Behörde für die Durchführung dieser Verordnung ist das Umweltbund
 
 2. ab dem Abrechnungsjahr 2026 nach maximal 90 Prozent der vorgesehenen Nutzungsdauer.
 
+Sofern ein Unternehmen vor dem 28. Juli 2021 ein Energiemanagementsystem nach § 10 eingeführt hat, bei dem die wirtschaftliche Durchführbarkeit einer Maßnahme auf Basis der Amortisationszeitmethode bewertet wurde, ist die wirtschaftliche Durchführbarkeit einer Maßnahme in den Jahren 2023 bis 2025 abweichend von Satz 1 gegeben, wenn eine Amortisationsdauer ausgewiesen ist, die kürzer ist als die anteilige Nutzungsdauer der Maßnahme bei Anwendung der in Satz 1 Nummer 1 und 2 angegebenen Prozentsätze.
+
 (3) Die von dem Unternehmen für Maßnahmen nach Absatz 1 aufgewendete Investitionssumme abzüglich der Fördermittel Dritter muss
 
 1. für die Abrechnungsjahre 2023 und 2024 mindestens 50 Prozent und
 
 2. ab dem Abrechnungsjahr 2025 mindestens 80 Prozent
+
+des dem Unternehmen nach dieser Verordnung gewährten Beihilfebetrags für das dem Abrechnungsjahr vorangegangene Jahr entsprechen. Sofern das Gesamtinvestitionsvolumen für wirtschaftlich durchführbare Maßnahmen nach Absatz 1 Satz 1 geringer ist als die Mindestschwelle nach Satz 1, beschränkt sich der Investitionsnachweis auf diese Maßnahmen. Soweit die Investitionssumme den Beihilfebetrag für das dem Abrechnungsjahr vorangegangene Jahr übersteigt, kann der überschießende Teil der Investitionssumme in den nachfolgenden vier Jahren auf den erforderlichen Investitionsnachweis angerechnet werden.
 
 (4) Alternativ zur Durchführung von Maßnahmen zur Verbesserung der Energieeffizienz ist die Voraussetzung nach Absatz 1 Satz 1 auch erfüllt, wenn das antragstellende Unternehmen Investitionen für Maßnahmen zur Dekarbonisierung des Produktionsprozesses getätigt hat, soweit solche Maßnahmen die Treibhausgasemissionen der von diesem Unternehmen hergestellten Produkte auf einen Wert verringern, der unterhalb des für diese Produkte jeweils festgelegten Produkt-Benchmarkwertes liegt. Absatz 3 gilt entsprechend.
 
@@ -193,7 +227,11 @@ Zuständige Behörde für die Durchführung dieser Verordnung ist das Umweltbund
 
 (2) Die Erfüllung der Voraussetzungen nach § 11 ist gegenüber der zuständigen Behörde wie folgt nachzuweisen:
 
-1. für die Durchführung von Energieeffizienzverbesserungsmaßnahmen nach § 11 Absatz 1 Satz 1 durch eine Erklärung des Unternehmens, a)dass Investitionen in dem erforderlichen Umfang getätigt wurden, verbunden mit einer Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens und des Kapitalwertes gemäß DIN EN 17463;b)soweit im Rahmen des Energiemanagementsystems keine weiteren als wirtschaftlich durchführbar bewerteten Maßnahmen identifiziert wurden, dass keine weiteren als wirtschaftlich durchführbar bewerteten Maßnahmen identifiziert werden konnten; dass Investitionen in dem erforderlichen Umfang getätigt wurden, verbunden mit einer Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens und des Kapitalwertes gemäß DIN EN 17463; soweit im Rahmen des Energiemanagementsystems keine weiteren als wirtschaftlich durchführbar bewerteten Maßnahmen identifiziert wurden, dass keine weiteren als wirtschaftlich durchführbar bewerteten Maßnahmen identifiziert werden konnten;
+1. für die Durchführung von Energieeffizienzverbesserungsmaßnahmen nach § 11 Absatz 1 Satz 1 durch eine Erklärung des Unternehmens,
+
+a) dass Investitionen in dem erforderlichen Umfang getätigt wurden, verbunden mit einer Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens und des Kapitalwertes gemäß DIN EN 17463;
+
+b) soweit im Rahmen des Energiemanagementsystems keine weiteren als wirtschaftlich durchführbar bewerteten Maßnahmen identifiziert wurden, dass keine weiteren als wirtschaftlich durchführbar bewerteten Maßnahmen identifiziert werden konnten;
 
 2. für die Durchführung von Dekarbonisierungsmaßnahmen nach § 11 Absatz 4 durch eine Erklärung des Unternehmens, dass Investitionen oder Auftragsvergaben in dem erforderlichen Umfang getätigt wurden, verbunden mit einer Aufstellung der durchgeführten Maßnahmen einschließlich des jeweiligen Investitionsvolumens.
 
@@ -256,6 +294,8 @@ Das antragstellende Unternehmen ist verpflichtet, die Richtlinie der Bundesregie
 1. Zusammenschlüsse von Unternehmen, die dem jeweiligen Sektor oder Teilsektor zuzuordnen sind, und die im dritten Jahr vor der Antragstellung mindestens 50 Prozent des in Deutschland erzielten Umsatzes dieses Sektors oder Teilsektors erwirtschaftet haben, oder
 
 2. ein für den jeweiligen Sektor oder Teilsektor tätiger Interessenverband, dem Unternehmen angehören, die im dritten Jahr vor der Antragstellung mindestens 50 Prozent des in Deutschland erzielten Umsatzes dieses Sektors oder Teilsektors erwirtschaftet haben.
+
+Die Sätze 1 und 2 gelten entsprechend für eine gemeinsame Antragstellung mehrerer Zusammenschlüsse oder Interessenverbände.
 
 (2) Sofern in einem Sektor oder Teilsektor kein Interessenverband existiert, der die Voraussetzungen nach Absatz 1 Satz 2 Nummer 2 erfüllt, ist derjenige Interessenverband antragsberechtigt, der die im dritten Jahr vor der Antragstellung höchsten Umsatzanteile von Unternehmen dieses Sektors oder Teilsektors in Deutschland repräsentiert.
 
@@ -325,6 +365,8 @@ Im Zusammenhang mit der Durchführung des Beihilfeverfahrens, der Prüfung der B
 
 (1) Die zuständige Behörde wertet die durchgeführten Beihilfeverfahren für das vergangene Abrechnungsjahr aus und veröffentlicht einen Bericht zu den wesentlichen Ergebnissen des Beihilfeverfahrens für das vorangegangene Abrechnungsjahr.
 
+(2) Die zuständige Behörde konsultiert ab 2022 und danach jährlich die für betroffene Sektoren oder Teilsektoren tätigen Interessenverbände, die Sozialpartner sowie Expertinnen und Experten auf dem Gebiet des Carbon-Leakage-Schutzes und ermöglicht einen Austausch innerhalb dieses Expertenforums, um die Auswirkungen der CO₂-Bepreisung und der Beihilfe nach dieser Verordnung auf die Wettbewerbssituation der Unternehmen in Deutschland frühzeitig und kontinuierlich zu ermitteln, insbesondere in Hinblick auf kleinere und mittlere Unternehmen. Dazu legt die Bundesregierung dem Deutschen Bundestag bis zum 30. September eines jeden Jahres einen Bericht vor.
+
 (3) Nach Abschluss des Beihilfeverfahrens für das Abrechnungsjahr 2022 beauftragt das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit eine externe Stelle mit der Evaluierung der Durchführung dieser Verordnung. Die Evaluierung umfasst eine Prozessanalyse und eine Strukturanalyse, ob und inwiefern der Anstieg des Preises für Emissionszertifikate nach § 10 des Brennstoffemissionshandelsgesetzes zu Arbeitsplatzverlagerungen in den einzelnen Sektoren führt sowie eine Überprüfung des Bedarfs zur Fortentwicklung des Beihilfesystems. Dabei ist insbesondere zu prüfen, ob eine Absenkung der Carbon-Leakage-Indikatoren für die quantitative und qualitative Prüfung nach den §§ 20 und 21, eine Erhöhung der Kompensationsgrade nach der Anlage zu dieser Verordnung, die Einführung eines nationalen Korrekturfaktors sowie eine unterjährige Auszahlung der Beihilfe notwendig ist. Die Evaluierung ist bis zum 30. September 2024 und dann alle vier Jahre durchzuführen.
 
 (4) Auf Grundlage der Berichte gemäß den Absätzen 1 und 2 sowie der Evaluierung gemäß Absatz 3 überprüft die Bundesregierung regelmäßig, ob Änderungsbedarf an dieser Verordnung besteht.
@@ -337,4 +379,81 @@ Die Bestimmungen dieser Verordnung dürfen erst nach der beihilferechtlichen Gen
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu den §§ 5, 7, 8 und 9)
+### Anlage — (zu den §§ 5, 7, 8 und 9) Beihilfeberechtigte Sektoren und sektorbezogene Kompensationsgrade
+
+(Fundstelle: BGBl. I 2021, 3139 - 3140)
+
+Tabelle 1 (Beihilfeberechtigte Sektoren)
+
+| Sektor | Sektorbezeichnung | Emissions- intensität | Kompensa- tionsgrad |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 23.51 | Herstellung von Zement | 22,89 | 95 % |
+| 23.52 | Herstellung von Kalk und gebranntem Gips | 20,25 | 95 % |
+| 19.10 | Kokerei | 18,40 | 95 % |
+| 19.20 | Mineralölverarbeitung | 11,44 | 95 % |
+| 20.15 | Herstellung von Düngemitteln und Stickstoffverbindungen | 7,08 | 95 % |
+| 24.10 | Erzeugung von Roheisen, Stahl und Ferrolegierungen | 6,86 | 95 % |
+| 23.11 | Herstellung von Flachglas | 5,46 | 95 % |
+| 10.81 | Herstellung von Zucker | 2,79 | 95 % |
+| 07.10 | Eisenerzbergbau | 2,73 | 95 % |
+| 23.32 | Herstellung von Ziegeln und sonstiger Baukeramik | 2,58 | 95 % |
+| 23.31 | Herstellung von keramischen Wand- und Bodenfliesen und -platten | 2,00 | 95 % |
+| 23.13 | Herstellung von Hohlglas | 1,96 | 95 % |
+| 08.99 | Gewinnung von Steinen und Erden a. n. g.* | 1,95 | 95 % |
+| 10.62 | Herstellung von Stärke und Stärkeerzeugnissen | 1,85 | 95 % |
+| 20.14 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien | 1,76 | 90 % |
+| 20.11 | Herstellung von Industriegasen | 1,73 | 90 % |
+| 20.13 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien | 1,68 | 90 % |
+| 24.42 | Erzeugung und erste Bearbeitung von Aluminium | 1,62 | 90 % |
+| 17.12 | Herstellung von Papier, Karton und Pappe | 1,53 | 90 % |
+| 24.43 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn | 1,34 | 85 % |
+| 17.11 | Herstellung von Holz- und Zellstoff | 0,97 | 80 % |
+| 23.14 | Herstellung von Glasfasern und Waren daraus | 0,74 | 75 % |
+| 23.20 | Herstellung von feuerfesten keramischen Werkstoffen und Waren | 0,70 | 75 % |
+| 20.12 | Herstellung von Farbstoffen und Pigmenten | 0,62 | 75 % |
+| 10.41 | Herstellung von Ölen und Fetten (ohne Margarine u. ä. Nahrungsfette) | 0,59 | 70 % |
+| 08.93 | Gewinnung von Salz | 0,58 | 70 % |
+| 11.06 | Herstellung von Malz | 0,53 | 70 % |
+| 20.17 | Herstellung von synthetischem Kautschuk in Primärformen | 0,49 | 70 % |
+| 24.44 | Erzeugung und erste Bearbeitung von Kupfer | 0,49 | 70 % |
+| 24.51 | Eisengießereien | 0,47 | 70 % |
+| 23.99 | Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. | 0,46 | 70 % |
+| 16.21 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten | 0,41 | 70 % |
+| 06.10 | Gewinnung von Erdöl | 0,39 | 70 % |
+| 24.31 | Herstellung von Blankstahl | 0,34 | 70 % |
+| 20.60 | Herstellung von Chemiefasern | 0,30 | 65 % |
+| 24.46 | Aufbereitung von Kernbrennstoffen | 0,29 | 65 % |
+| 23.19 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren | 0,27 | 65 % |
+| 23.42 | Herstellung von Sanitärkeramik | 0,27 | 65 % |
+| 24.20 | Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl | 0,19 | 65 % |
+| 20.16 | Herstellung von Kunststoffen in Primärformen | 0,18 | 65 % |
+| 08.91 | Bergbau auf chemische und Düngemittelminerale | 0,16 | 65 % |
+| 23.41 | Herstellung von keramischen Haushaltswaren und Ziergegenständen | 0,13 | 65 % |
+| 13.30 | Veredlung von Textilien und Bekleidung | 0,13 | 65 % |
+| 13.95 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) | 0,06 | 65 % |
+| 21.10 | Herstellung von pharmazeutischen Grundstoffen | 0,05 | 65 % |
+| 24.45 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen | 0,05 | 65 % |
+| 13.10 | Spinnstoffaufbereitung und Spinnerei | 0,01 | 65 % |
+| 05.10 | Steinkohlenbergbau | 0,01 | 65 % |
+
+Tabelle 2 (Beihilfeberechtigte Teilsektoren)
+
+| Sektor | Sektorbezeichnung | Emissions- intensität | Kompensa- tionsgrad |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 10.31.11.30 | Verarbeitete Kartoffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren (auch ganz oder teilweise in Öl gegart und dann gefroren) | 0,30 | 65 % |
+| 10.31.13.00 | Mehl, Grieß, Flocken, Granulat und Pellets aus getrockneten Kartoffeln | 0,30 | 65 % |
+| 10.51.21 | Magermilchpulver | 0,14 | 65 % |
+| 10.51.22 | Vollmilchpulver | 0,14 | 65 % |
+| 10.51.53 | Casein | 0,14 | 65 % |
+| 10.51.54 | Lactose und Lactosesirup | 0,14 | 65 % |
+| 10.51.55.30 | Molke, auch modifiziert, in Form von Pulver und Granulat oder in anderer fester Form; auch konzentriert oder gesüßt | 0,14 | 65 % |
+| 10.39.17.25 | Tomatenmark, konzentriert | 0,10 | 65 % |
+| 10.89.13.34 | Backhefen | 0,04 | 65 % |
+| 20.30.21.50 | Schmelzglasuren und andere verglasbare Massen, Engoben und ähnliche Zubereitungen für die Keramik-, Emaillier- oder Glasindustrie | 0,04 | 65 % |
+| 20.30.21.70 | Flüssige Glanzmittel und ähnliche Zubereitungen; Glasfritte und anderes Glas in Form von Pulver, Granalien, Schuppen oder Flocken | 0,04 | 65 % |
+| 25.50.11.34 | Eisenhaltige Freiformschmiedestücke für Maschinenwellen, Kurbelwellen, Nockenwellen und Kurbeln | 0,04 | 65 % |
+| 08.12.21 | Kaolin und anderer kaolinhaltiger Ton und Lehm, roh oder gebrannt | 0,03 | 65 % |
+
+a. n. g. = anderweitig nicht genannt

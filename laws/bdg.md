@@ -8,6 +8,140 @@
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+|  | Allgemeine Bestimmungen |
+| § 1 | Persönlicher Geltungsbereich |
+| § 2 | Sachlicher Geltungsbereich |
+| § 3 | Ergänzende Anwendung des Verwaltungsverfahrensgesetzes und der Verwaltungsgerichtsordnung |
+| § 4 | Gebot der Beschleunigung |
+| Teil 2 |  |
+|  | Disziplinarmaßnahmen |
+| § 5 | Arten der Disziplinarmaßnahmen |
+| § 6 | Verweis |
+| § 7 | Geldbuße |
+| § 8 | Kürzung der Dienstbezüge |
+| § 9 | Zurückstufung |
+| § 10 | Entfernung aus dem Beamtenverhältnis |
+| § 11 | Kürzung des Ruhegehalts |
+| § 12 | Aberkennung des Ruhegehalts |
+| § 13 | Bemessung der Disziplinarmaßnahme |
+| § 14 | Zulässigkeit von Disziplinarmaßnahmen nach Straf- oder Bußgeldverfahren |
+| § 15 | Disziplinarmaßnahmeverbot wegen Zeitablaufs |
+| § 16 | Verwertungsverbot, Entfernung aus der Personalakte |
+| Teil 3 |  |
+|  | Behördliches Disziplinarverfahren |
+|  | Kapitel 1 |
+|  | Einleitung, Ausdehnung und Beschränkung |
+| § 17 | Einleitung von Amts wegen |
+| § 18 | Einleitung auf Antrag des Beamten |
+| § 19 | Ausdehnung und Beschränkung |
+|  | Kapitel 2 |
+|  | Durchführung |
+| § 20 | Unterrichtung, Belehrung und Anhörung des Beamten |
+| § 21 | Pflicht zur Durchführung von Ermittlungen, Ausnahmen |
+| § 22 | Zusammentreffen von Disziplinarverfahren mit Strafverfahren oder anderen Verfahren, Aussetzung |
+| § 23 | Bindung an tatsächliche Feststellungen aus Strafverfahren oder anderen Verfahren |
+| § 24 | Beweiserhebung |
+| § 25 | Zeugen und Sachverständige |
+| § 26 | Herausgabe von Unterlagen |
+| § 27 | Beschlagnahmen und Durchsuchungen |
+| § 28 | Protokoll |
+| § 29 | Innerdienstliche Informationen |
+| § 29a | Informationen nach Maßgabe des Artikels 56a der Richtlinie 2005/36/EG |
+| § 30 | Abschließende Anhörung |
+| § 31 | Abgabe des Disziplinarverfahrens |
+|  | Kapitel 3 |
+|  | Abschlussentscheidung |
+| § 32 | Einstellungsverfügung |
+| § 33 | Disziplinarverfügung |
+| § 34 | Disziplinarbefugnisse |
+| § 35 | Grenzen der erneuten Ausübung der Disziplinarbefugnisse |
+| § 36 | Wiederaufgreifen des Verfahrens |
+| § 37 | Kostentragungspflicht |
+|  | Kapitel 4 |
+|  | Vorläufige Dienstenthebung und Einbehaltung von Bezügen |
+| § 38 | Zulässigkeit |
+| § 39 | Rechtswirkungen |
+| § 40 | Verfall, Erstattung und Nachzahlung |
+|  | Kapitel 5 |
+|  | Widerspruchsverfahren |
+| § 41 | Erforderlichkeit, Form und Frist des Widerspruchs |
+| § 42 | Widerspruchsbescheid |
+| § 43 | Grenzen der erneuten Ausübung der Disziplinarbefugnisse |
+| § 44 | Kostentragungspflicht |
+| Teil 4 |  |
+|  | Gerichtliches Verfahren |
+|  | Kapitel 1 |
+|  | Disziplinargerichtsbarkeit |
+| § 45 | Zuständigkeit der Verwaltungsgerichtsbarkeit |
+| § 46 | Kammer für Disziplinarsachen |
+| § 47 | Beamtenbeisitzer |
+| § 48 | Ausschluss von der Ausübung des Richteramts |
+| § 49 | Nichtheranziehung eines Beamtenbeisitzers |
+| § 50 | Entbindung vom Amt des Beamtenbeisitzers |
+| § 51 | Senate für Disziplinarsachen |
+|  | Kapitel 2 |
+|  | Verfahren vor dem Verwaltungsgericht |
+|  | Abschnitt 1 |
+|  | Klageverfahren |
+| § 52 | Klageerhebung, Form und Frist der Klage |
+| § 53 | (weggefallen) |
+| § 54 | (weggefallen) |
+| § 55 | (weggefallen) |
+| § 56 | Beschränkung des Disziplinarverfahrens |
+| § 57 | Bindung an tatsächliche Feststellungen aus anderen Verfahren |
+| § 58 | Beweisaufnahme |
+| § 59 | (weggefallen) |
+| § 60 | Mündliche Verhandlung, Entscheidung durch Urteil |
+| § 61 | Grenzen der erneuten Ausübung der Disziplinarbefugnisse |
+|  | Abschnitt 2 |
+|  | Besondere Verfahren |
+| § 62 | Antrag auf gerichtliche Fristsetzung |
+| § 63 | Antrag auf Aussetzung der vorläufigen Dienstenthebung und der Einbehaltung von Bezügen |
+|  | Kapitel 3 |
+|  | Verfahren vor dem Oberverwaltungsgericht |
+|  | Abschnitt 1 |
+|  | Berufung |
+| § 64 | Statthaftigkeit, Form und Frist der Berufung |
+| § 65 | Berufungsverfahren |
+| § 66 | Mündliche Verhandlung, Entscheidung durch Urteil |
+|  | Abschnitt 2 |
+|  | Beschwerde |
+| § 67 | Statthaftigkeit, Form und Frist der Beschwerde |
+| § 68 | Entscheidung des Oberverwaltungsgerichts |
+|  | Kapitel 4 |
+|  | Verfahren vor dem Bundesverwaltungsgericht |
+| § 69 | Form, Frist und Zulassung der Revision |
+| § 70 | Revisionsverfahren, Entscheidung über die Revision |
+|  | Kapitel 5 |
+|  | Wiederaufnahme des gerichtlichen Verfahrens |
+| § 71 | Wiederaufnahmegründe |
+| § 72 | Unzulässigkeit der Wiederaufnahme |
+| § 73 | Frist, Verfahren |
+| § 74 | Entscheidung durch Beschluss |
+| § 75 | Mündliche Verhandlung, Entscheidung des Gerichts |
+| § 76 | Rechtswirkungen, Entschädigung |
+|  | Kapitel 6 |
+|  | Kosten |
+| § 77 | Kostentragung und erstattungsfähige Kosten |
+| § 78 | Gerichtskosten |
+| Teil 5 |  |
+|  | Unterhaltsbeitrag, Unterhaltsleistung und Begnadigung |
+| § 79 | Unterhaltsbeitrag bei Entfernung aus dem Beamtenverhältnis oder bei Aberkennung des Ruhegehalts |
+| § 80 | Unterhaltsleistung bei Mithilfe zur Aufdeckung von Straftaten |
+| § 81 | Begnadigung |
+| Teil 6 |  |
+|  | Besondere Bestimmungen für einzelne Beamtengruppen und für Ruhestandsbeamte |
+| § 82 | Polizeivollzugsbeamte des Bundes |
+| § 83 | Beamte der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts |
+| § 84 | Ausübung der Disziplinarbefugnisse bei Ruhestandsbeamten |
+| Teil 7 |  |
+|  | Übergangs- und Schlussbestimmungen |
+| § 85 | Übergangsbestimmungen |
+| § 86 | Verwaltungsvorschriften |
+| Anlage (zu § 78) | Gebührenverzeichnis |
+
 ## Teil 1: Allgemeine Bestimmungen
 
 ### § 1 — Persönlicher Geltungsbereich
@@ -20,14 +154,17 @@ Dieses Gesetz gilt für Beamte und Ruhestandsbeamte im Sinne des Bundesbeamtenge
 
 1. von Beamten während ihres Beamtenverhältnisses begangenen Dienstvergehen (§ 77 Abs. 1 des Bundesbeamtengesetzes) und
 
-2. von Ruhestandsbeamtena)während ihres Beamtenverhältnisses begangenen Dienstvergehen (§ 77 Abs. 1 des Bundesbeamtengesetzes) undb)nach Eintritt in den Ruhestand begangenen als Dienstvergehen geltenden Handlungen (§ 77 Abs. 2 des Bundesbeamtengesetzes). während ihres Beamtenverhältnisses begangenen Dienstvergehen (§ 77 Abs. 1 des Bundesbeamtengesetzes) und nach Eintritt in den Ruhestand begangenen als Dienstvergehen geltenden Handlungen (§ 77 Abs. 2 des Bundesbeamtengesetzes).
+2. von Ruhestandsbeamten
+
+a) während ihres Beamtenverhältnisses begangenen Dienstvergehen (§ 77 Abs. 1 des Bundesbeamtengesetzes) und
+
+b) nach Eintritt in den Ruhestand begangenen als Dienstvergehen geltenden Handlungen (§ 77 Abs. 2 des Bundesbeamtengesetzes).
 
 (2) Für Beamte und Ruhestandsbeamte, die früher in einem anderen Dienstverhältnis als Beamte, Richter, Berufssoldaten oder Soldaten auf Zeit gestanden haben, gilt dieses Gesetz auch wegen solcher Dienstvergehen, die sie in dem früheren Dienstverhältnis oder als Versorgungsberechtigte aus einem solchen Dienstverhältnis begangen haben; auch bei den aus einem solchen Dienstverhältnis Ausgeschiedenen und Entlassenen gelten Handlungen, die in § 77 Abs. 2 des Bundesbeamtengesetzes bezeichnet sind, als Dienstvergehen. Ein Wechsel des Dienstherrn steht der Anwendung dieses Gesetzes nicht entgegen.
 
 (3) Für Beamte, die Wehrdienst im Rahmen einer Wehrübung, einer Übung, einer besonderen Auslandsverwendung, einer Hilfeleistung im Innern oder einer Hilfeleistung im Ausland leisten, gilt dieses Gesetz auch wegen solcher Dienstvergehen, die während des Wehrdienstes begangen wurden, wenn das Verhalten sowohl soldatenrechtlich als auch beamtenrechtlich ein Dienstvergehen darstellt.
 
-### § 3 — Ergänzende Anwendung des Verwaltungsverfahrensgesetzes und der
-Verwaltungsgerichtsordnung
+### § 3 — Ergänzende Anwendung des Verwaltungsverfahrensgesetzes und der Verwaltungsgerichtsordnung
 
 Zur Ergänzung dieses Gesetzes sind die Bestimmungen des Verwaltungsverfahrensgesetzes und der Verwaltungsgerichtsordnung entsprechend anzuwenden, soweit sie nicht zu den Bestimmungen dieses Gesetzes in Widerspruch stehen oder soweit nicht in diesem Gesetz etwas anderes bestimmt ist.
 
@@ -139,6 +276,8 @@ Die Kürzung des Ruhegehalts ist die bruchteilmäßige Verminderung des monatlic
 
 5. eine Zurückstufung, wenn der Beamte durch ein mittelschweres bis schweres Dienstvergehen das Vertrauen des Dienstherrn oder der Allgemeinheit in die pflichtgemäße Amtsführung nachhaltig erschüttert hat.
 
+Eine Kürzung des Ruhegehalts kann auch ausgesprochen werden, wenn das Dienstvergehen ganz oder teilweise vor dem Eintritt des Beamten in den Ruhestand begangen wurde. Eine Zurückstufung darf unter den Voraussetzungen des Satzes 1 Nummer 5 auch ausgesprochen werden, wenn das Verbleiben des Beamten im bisherigen Amt dem Dienstherrn oder der Allgemeinheit nicht zugemutet werden kann.
+
 (3) Ein schweres Dienstvergehen liegt in der Regel bei einer Mitgliedschaft in einer vom Bundesverfassungsgericht für verfassungswidrig erklärten Partei oder einer unanfechtbar verbotenen Vereinigung oder einer Ersatzorganisation einer solchen Partei oder Vereinigung vor.
 
 (4) Ein Beamter, der durch ein schweres Dienstvergehen das Vertrauen des Dienstherrn oder der Allgemeinheit endgültig verloren hat, ist aus dem Beamtenverhältnis zu entfernen. Dem Ruhestandsbeamten wird das Ruhegehalt aberkannt, wenn er als noch im Dienst befindlicher Beamter aus dem Beamtenverhältnis hätte entfernt werden müssen.
@@ -223,8 +362,7 @@ Die Kürzung des Ruhegehalts ist die bruchteilmäßige Verminderung des monatlic
 
 (2) Von Ermittlungen ist abzusehen, soweit der Sachverhalt auf Grund der tatsächlichen Feststellungen eines rechtskräftigen Urteils im Straf- oder Bußgeldverfahren oder im verwaltungsgerichtlichen Verfahren, durch das nach § 9 des Bundesbesoldungsgesetzes über den Verlust der Besoldung bei schuldhaftem Fernbleiben vom Dienst entschieden worden ist, feststeht. Von Ermittlungen kann auch abgesehen werden, soweit der Sachverhalt auf sonstige Weise aufgeklärt ist, insbesondere nach der Durchführung eines anderen gesetzlich geordneten Verfahrens.
 
-### § 22 — Zusammentreffen von Disziplinarverfahren mit Strafverfahren oder
-anderen Verfahren, Aussetzung
+### § 22 — Zusammentreffen von Disziplinarverfahren mit Strafverfahren oder anderen Verfahren, Aussetzung
 
 (1) Ist gegen den Beamten wegen des Sachverhalts, der dem Disziplinarverfahren zugrunde liegt, im Strafverfahren die öffentliche Klage erhoben worden, wird das Disziplinarverfahren ausgesetzt. Die Aussetzung unterbleibt, wenn keine begründeten Zweifel am Sachverhalt bestehen oder wenn im Strafverfahren aus Gründen nicht verhandelt werden kann, die in der Person des Beamten liegen.
 
@@ -232,8 +370,7 @@ anderen Verfahren, Aussetzung
 
 (3) Das Disziplinarverfahren kann auch ausgesetzt werden, wenn in einem anderen gesetzlich geordneten Verfahren über eine Frage zu entscheiden ist, deren Beurteilung für die Entscheidung im Disziplinarverfahren von wesentlicher Bedeutung ist. Absatz 1 Satz 2 und Absatz 2 gelten entsprechend.
 
-### § 23 — Bindung an tatsächliche Feststellungen aus Strafverfahren oder
-anderen Verfahren
+### § 23 — Bindung an tatsächliche Feststellungen aus Strafverfahren oder anderen Verfahren
 
 (1) Die tatsächlichen Feststellungen eines rechtskräftigen Urteils im Straf- oder Bußgeldverfahren oder im verwaltungsgerichtlichen Verfahren, durch das nach § 9 des Bundesbesoldungsgesetzes über den Verlust der Besoldung bei schuldhaftem Fernbleiben vom Dienst entschieden worden ist, sind im Disziplinarverfahren, das denselben Sachverhalt zum Gegenstand hat, bindend.
 
@@ -296,6 +433,8 @@ Nach Maßgabe des Artikels 56a der Richtlinie 2005/36/EG des Europäischen Parla
 2. Einstellung eines Disziplinarverfahrens, wenn das Disziplinarverfahren wegen Beendigung des Beamtenverhältnisses nach § 41 Absatz 1 des Bundesbeamtengesetzes nicht zu Ende geführt wird, und
 
 3. Einstellung eines Disziplinarverfahrens, wenn die Beamtin oder der Beamte auf Verlangen nach § 33 des Bundesbeamtengesetzes aus dem Beamtenverhältnis entlassen wird und das Disziplinarverfahren voraussichtlich zur Entfernung aus dem Beamtenverhältnis geführt hätte.
+
+Der Zeitraum nach Artikel 56a Absatz 2 Satz 2 Buchstabe e der Richtlinie 2005/36/EG nach Satz 1 ist der Zeitraum bis zum Erreichen der für die jeweilige Laufbahn maßgeblichen gesetzlichen Altersgrenze für den Eintritt in den Ruhestand, längstens jedoch 15 Jahre.
 
 ### § 30 — Abschließende Anhörung
 
@@ -393,8 +532,7 @@ Hält der Dienstvorgesetzte nach dem Ergebnis der Anhörungen und Ermittlungen s
 
 (5) (weggefallen)
 
-## Kapitel 4: Vorläufige Dienstenthebung und Einbehaltung
-von Bezügen
+## Kapitel 4: Vorläufige Dienstenthebung und Einbehaltung von Bezügen
 
 ### § 38 — Zulässigkeit
 
@@ -408,6 +546,8 @@ von Bezügen
 
 4. durch sein Verbleiben im Dienst der Dienstbetrieb oder die Ermittlungen wesentlich beeinträchtigt würden und die vorläufige Dienstenthebung zu der Bedeutung der Sache und der zu erwartenden Disziplinarmaßnahme nicht außer Verhältnis steht.
 
+Spricht die Behörde die Entfernung aus dem Beamtenverhältnis oder die Entlassung aus oder wird der Beamte in einem wegen desselben Sachverhalts eingeleiteten Strafverfahren erstinstanzlich zu einer Strafe verurteilt, die den Verlust der Rechte als Beamter zur Folge hat, so ist der Beamte vorläufig des Dienstes zu entheben, es sei denn, dass die vorläufige Dienstenthebung eine unbillige Härte für den Beamten zur Folge hätte.
+
 (2) Gleichzeitig mit oder nach einer vorläufigen Dienstenthebung nach Absatz 1 Satz 1 Nummer 1 bis 3 kann die zuständige Behörde anordnen, dass bis zu 50 Prozent der monatlichen Dienst- oder Anwärterbezüge des Beamten einbehalten werden. Die Einbehaltung ist anzuordnen, wenn die vorläufige Dienstenthebung nach Absatz 1 Satz 2 erfolgt. Die Einbehaltung nach Satz 2 soll in den ersten sechs Monaten mindestens 30, danach 50 Prozent der monatlichen Bezüge betragen und einen zuvor nach Satz 1 festgelegten Einbehalt nicht unterschreiten. Der sich aus der Pfändungsfreigrenzenbekanntmachung nach § 850c Absatz 4 Satz 1 der Zivilprozessordnung ergebende unpfändbare Teil der monatlichen Bezüge ist jeweils zu belassen.
 
 (3) Bei einem Ruhestandsbeamten können gleichzeitig mit oder nach Einleitung eines Disziplinarverfahrens bis zu 30 Prozent seines Ruhegehalts einbehalten werden, wenn
@@ -415,6 +555,8 @@ von Bezügen
 1. im Disziplinarverfahren voraussichtlich die Aberkennung des Ruhegehalts erfolgen wird oder
 
 2. in einem wegen desselben Sachverhalts eingeleiteten Strafverfahren voraussichtlich eine Strafe verhängt wird, die den Verlust der Rechte als Ruhestandsbeamter zur Folge hat.
+
+Die Einbehaltung ist anzuordnen, wenn die Behörde die Aberkennung des Ruhegehalts ausspricht oder der Ruhestandsbeamte in einem wegen desselben Sachverhalts eingeleiteten Strafverfahren erstinstanzlich zu einer Strafe verurteilt wird, die den Verlust der Rechte als Ruhestandsbeamter zur Folge hat. Die Einbehaltung nach Satz 2 soll in den ersten sechs Monaten mindestens 20, danach 30 Prozent des monatlichen Ruhegehalts betragen und einen zuvor nach Satz 1 festgelegten Einbehalt nicht unterschreiten. Absatz 2 Satz 4 gilt entsprechend.
 
 (4) Bei der Aufnahme oder der Erweiterung einer Nebentätigkeit aus Anlass der vorläufigen Einbehaltung von Bezügen ist § 99 Absatz 2 Satz 2 Nummer 1, Satz 3 und Absatz 3 des Bundesbeamtengesetzes nicht anzuwenden. Einkünfte aus Nebentätigkeit, die zusammen mit den einbehaltenen Bezügen die zuletzt erhaltenen vollen Dienstbezüge übersteigen, sind auf die weiter gewährten Bezüge anzurechnen. Der Beamte ist zur Auskunft über die Einnahmen aus seiner Nebentätigkeit verpflichtet.
 
@@ -493,6 +635,8 @@ Die Aufgaben der Disziplinargerichtsbarkeit nach diesem Gesetz nehmen die Gerich
 2. bei Erledigung des gerichtlichen Disziplinarverfahrens in der Hauptsache und
 
 3. über die Kosten.
+
+Ist ein Berichterstatter bestellt, entscheidet er anstelle des Vorsitzenden.
 
 (4) Die Landesgesetzgebung kann die Besetzung der Kammer für Disziplinarsachen abweichend von den Absätzen 1 bis 3 regeln. Soweit nach Landesrecht für die Verfahren nach dem Landesdisziplinargesetz eine andere Besetzung der Kammer für Disziplinarsachen vorgesehen ist, gilt diese Besetzung, wenn nichts anderes bestimmt wird, auch für die gerichtlichen Verfahren nach diesem Gesetz. Soweit nach Landesrecht Regelungen zur Besetzung der Kammer für Disziplinarsachen im Verfahren der Disziplinarklage getroffen werden, gelten diese Regelungen auch für die in Absatz 2 Satz 2 genannten Verfahren.
 
@@ -600,8 +744,7 @@ Hat das Gericht unanfechtbar über die Klage gegen eine Disziplinarverfügung en
 
 (4) Der rechtskräftige Beschluss nach Absatz 3 steht einem rechtskräftigen Urteil gleich.
 
-### § 63 — Antrag auf Aussetzung der vorläufigen Dienstenthebung und der
-Einbehaltung von Bezügen
+### § 63 — Antrag auf Aussetzung der vorläufigen Dienstenthebung und der Einbehaltung von Bezügen
 
 (1) Der Beamte kann die Aussetzung der vorläufigen Dienstenthebung und der Einbehaltung von Dienst- oder Anwärterbezügen beim Gericht beantragen; Gleiches gilt für den Ruhestandsbeamten bezüglich der Einbehaltung von Ruhegehalt. Der Antrag ist bei dem Oberverwaltungsgericht zu stellen, wenn bei ihm in derselben Sache ein Disziplinarverfahren anhängig ist.
 
@@ -725,8 +868,7 @@ Für die Zulassung der Revision, für die Form und Frist der Einlegung der Revis
 
 In gerichtlichen Disziplinarverfahren werden Gebühren nach dem Gebührenverzeichnis der Anlage zu diesem Gesetz erhoben. Im Übrigen sind die für Kosten in Verfahren vor den Gerichten der Verwaltungsgerichtsbarkeit geltenden Vorschriften des Gerichtskostengesetzes entsprechend anzuwenden.
 
-## Teil 5: Unterhaltsbeitrag bei Entfernung aus dem
-Beamtenverhältnis oder bei Aberkennung des Ruhegehalts
+## Teil 5: Unterhaltsbeitrag bei Entfernung aus dem Beamtenverhältnis oder bei Aberkennung des Ruhegehalts
 
 ### § 79 — Unterhaltsbeitrag bei Entfernung aus dem Beamtenverhältnis oder bei Aberkennung des Ruhegehalts
 
@@ -750,6 +892,8 @@ Beamtenverhältnis oder bei Aberkennung des Ruhegehalts
 
 2. Unterhaltsleistung und Rentenanwartschaft aus der Nachversicherung dürfen zusammen den Betrag nicht übersteigen, der sich als Ruhegehalt nach § 14 Abs. 1 des Beamtenversorgungsgesetzes ergäbe.
 
+Die Höchstgrenzen nach Satz 1 gelten auch für die Zeit des Bezugs der Unterhaltsleistung; an die Stelle der Rentenanwartschaft aus der Nachversicherung tritt die anteilige Rente.
+
 (3) Die Zahlung der Unterhaltsleistung an den früheren Beamten kann erst erfolgen, wenn dieser die Regelaltersgrenze erreicht hat oder eine Rente wegen Erwerbs- oder Berufsunfähigkeit aus der gesetzlichen Rentenversicherung oder eine entsprechende Leistung aus der berufsständischen Versorgung erhält.
 
 (4) Der Anspruch auf die Unterhaltsleistung erlischt bei erneutem Eintritt in den öffentlichen Dienst sowie in den Fällen, die bei einem Ruhestandsbeamten das Erlöschen der Versorgungsbezüge nach § 59 des Beamtenversorgungsgesetzes zur Folge hätten. Der hinterbliebene Ehegatte oder Lebenspartner erhält 55 Prozent der Unterhaltsleistung, wenn zum Zeitpunkt der Entfernung aus dem Beamtenverhältnis oder der Aberkennung des Ruhegehalts die Ehe oder Lebenspartnerschaft bereits bestanden hatte.
@@ -760,8 +904,7 @@ Beamtenverhältnis oder bei Aberkennung des Ruhegehalts
 
 (2) Wird die Entfernung aus dem Beamtenverhältnis oder die Aberkennung des Ruhegehalts im Gnadenweg aufgehoben, gilt § 43 Satz 2 des Bundesbeamtengesetzes entsprechend.
 
-## Teil 6: Besondere Bestimmungen für einzelne
-Beamtengruppen und für Ruhestandsbeamte
+## Teil 6: Besondere Bestimmungen für einzelne Beamtengruppen und für Ruhestandsbeamte
 
 ### § 82 — Polizeivollzugsbeamte des Bundes
 
@@ -789,6 +932,75 @@ Die zur Durchführung dieses Gesetzes erforderlichen Verwaltungsvorschriften erl
 
 ### Anlage (zu § 78) — Gebührenverzeichnis
 
-1. Zurücknahme der Klagea)vor dem Schluss der mündlichen Verhandlung oderb)wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung in der Hauptsache der Geschäftsstelle übermittelt wird, oder vor dem Schluss der mündlichen Verhandlung oder wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung in der Hauptsache der Geschäftsstelle übermittelt wird, oder
+Gebührenverzeichnis
 
-2. Erledigungserklärungen, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt:
+Gliederung
+
+| Abschnitt 1 | Klageverfahren erster Instanz |
+| --- | --- |
+| Abschnitt 2 | Zulassung und Durchführung der Berufung |
+| Abschnitt 3 | Revision |
+| Abschnitt 4 | Besondere Verfahren |
+| Abschnitt 5 | Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |
+| Abschnitt 6 | Beschwerde |
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 10 bis 17 |
+| --- | --- | --- |
+| Vorbemerkung: Das Verfahren über den Antrag auf Wiederaufnahme gilt als neuer Rechtszug. |  |  |
+| Abschnitt 1 Klageverfahren erster Instanz |  |  |
+|  | Verfahren über die Klage gegen eine Disziplinarverfügung, in der als Disziplinarmaßnahme ausgesprochen worden ist |  |
+| 10 | – Entfernung aus dem Beamtenverhältnis .......... | 360,00 € |
+| 11 | – Aberkennung des Ruhegehalts .......... | 360,00 € |
+| 12 | – Zurückstufung .......... | 240,00 € |
+| 13 | – Kürzung der Dienstbezüge .......... | 180,00 € |
+| 14 | – Kürzung des Ruhegehalts .......... | 180,00 € |
+| 15 | – Geldbuße .......... | 120,00 € |
+| 16 | – Verweis .......... | 60,00 € |
+| 17 | Verfahren über die Klage gegen eine Disziplinarverfügung, wenn nur eine Kostenentscheidung in der Disziplinarverfügung angegriffen wird, oder gegen eine Einstellungsverfügung (§ 32 BDG) .......... | 60,00 € |
+| 18 | Beendigung des gesamten Verfahrens durch |  |
+|  | 1. Zurücknahme der Klage a) vor dem Schluss der mündlichen Verhandlung oder b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung in der Hauptsache der Geschäftsstelle übermittelt wird, oder 2. Erledigungserklärungen, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt: |  |
+|  | Die Gebühren 10 bis 17 ermäßigen sich auf .......... | 0,5 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 2 Zulassung und Durchführung der Berufung |  |  |
+| 20 | Verfahren über die Zulassung der Berufung: Soweit der Antrag abgelehnt wird .......... | 1,0 |
+| 21 | Verfahren über die Zulassung der Berufung: Soweit der Antrag zurückgenommen oder das Verfahren durch anderweitige Erledigung beendet wird .......... | 0,5 |
+|  | Die Gebühr entsteht nicht, soweit die Berufung zugelassen wird. |  |
+| 22 | Verfahren über die Berufung im Allgemeinen .......... | 1,5 |
+| 23 | Beendigung des gesamten Verfahrens durch Zurücknahme der Berufung oder der Klage, bevor die Schrift zur Begründung der Berufung bei Gericht eingegangen ist: Die Gebühr 22 ermäßigt sich auf .......... | 0,5 |
+|  | Erledigungserklärungen stehen der Zurücknahme gleich, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt. |  |
+| 24 | Beendigung des gesamten Verfahrens, wenn nicht Nummer 23 erfüllt ist, durch |  |
+|  | 1. Zurücknahme der Berufung oder der Klage a) vor dem Schluss der mündlichen Verhandlung oder b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung in der Hauptsache der Geschäftsstelle übermittelt wird, oder 2. Erledigungserklärungen, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt: |  |
+|  | Die Gebühr 22 ermäßigt sich auf .......... | 1,0 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 3 Revision |  |  |
+| 30 | Verfahren über die Revision im Allgemeinen .......... | 2,0 |
+| 31 | Beendigung des gesamten Verfahrens durch Zurücknahme der Revision oder der Klage, bevor die Schrift zur Begründung der Revision bei Gericht eingegangen ist: Die Gebühr 30 ermäßigt sich auf .......... | 1,0 |
+|  | Erledigungserklärungen stehen der Zurücknahme gleich, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt. |  |
+| 32 | Beendigung des gesamten Verfahrens, wenn nicht Nummer 31 erfüllt ist, durch |  |
+|  | 1. Zurücknahme der Revision oder der Klage a) vor dem Schluss der mündlichen Verhandlung oder b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung in der Hauptsache der Geschäftsstelle übermittelt wird, oder 2. Erledigungserklärungen, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt: |  |
+|  | Die Gebühr 30 ermäßigt sich auf .......... | 1,5 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 40 und 41 |
+| --- | --- | --- |
+| Abschnitt 4 Besondere Verfahren |  |  |
+| 40 | Verfahren über den Antrag auf Aussetzung der vorläufigen Dienstenthebung und der Einbehaltung von Bezügen .......... | 180,00 € |
+| 41 | Verfahren über den Antrag auf gerichtliche Festsetzung einer Frist zum Abschluss des Disziplinarverfahrens einschließlich der Einstellung des Disziplinarverfahrens nach fruchtlosem Ablauf der Frist .......... | 60,00 € |
+| 42 | Beendigung des gesamten Verfahrens durch |  |
+|  | 1. Zurücknahme des Antrags a) vor dem Schluss der mündlichen Verhandlung oder b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung über den Antrag der Geschäftsstelle übermittelt wird, oder 2. Erledigungserklärungen, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt: |  |
+|  | Die Gebühren 40 und 41 ermäßigen sich auf .......... | 0,5 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| Abschnitt 5 Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör |  |  |
+| 50 | Verfahren über die Rüge wegen Verletzung des Anspruchs auf rechtliches Gehör: Die Rüge wird in vollem Umfang verworfen oder zurückgewiesen ......... | 50,00 € |
+
+| Nr. | Gebührentatbestand | Gebührenbetrag oder Satz der jeweiligen Gebühr 10 bis 17 und 40 |
+| --- | --- | --- |
+| Abschnitt 6 Beschwerde |  |  |
+| 60 | Verfahren über die Beschwerde gegen die Entscheidung über den Antrag auf Aussetzung der vorläufigen Dienstenthebung und der Einbehaltung von Bezügen .......... | 1,5 |
+| 61 | (weggefallen) |  |
+| 62 | Verfahren über die Beschwerde gegen die Nichtzulassung der Revision: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 1,5 |
+| 63 | Beendigung des gesamten Verfahrens durch |  |
+|  | 1. Zurücknahme der Beschwerde, der Klage oder des Antrags a) vor dem Schluss der mündlichen Verhandlung oder b) wenn eine solche nicht stattfindet, vor Ablauf des Tages, an dem die Entscheidung über die Beschwerde der Geschäftsstelle übermittelt wird, oder 2. Erledigungserklärungen, wenn keine Entscheidung über die Kosten ergeht oder die Entscheidung einer zuvor mitgeteilten Einigung der Beteiligten über die Kostentragung oder der Kostenübernahmeerklärung eines Beteiligten folgt: |  |
+|  | Die Gebühren 60 bis 62 ermäßigen sich auf .......... | 0,75 |
+|  | Die Gebühr ermäßigt sich auch, wenn mehrere Ermäßigungstatbestände erfüllt sind. |  |
+| 64 | Verfahren über nicht besonders aufgeführte Beschwerden im disziplinargerichtlichen Verfahren, die nicht nach anderen Vorschriften gebührenfrei sind: Die Beschwerde wird verworfen oder zurückgewiesen .......... | 50,00 € |

@@ -1,5 +1,4 @@
-# Verordnung über die Aussetzung der Rechnungsabschläge bei Arzneimitteln
-nach § 311a des Fünften Buches Sozialgesetzbuch
+# Verordnung über die Aussetzung der Rechnungsabschläge bei Arzneimitteln nach § 311a des Fünften Buches Sozialgesetzbuch
 
 **Abkürzung:** ArznRAV
 **Ausfertigungsdatum:** 1993-08-09

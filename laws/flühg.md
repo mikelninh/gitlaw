@@ -2,7 +2,8 @@
 
 **Abkürzung:** FlüHG
 **Ausfertigungsdatum:** 1965-07-15
-**Stand:** Neugefasst durch Bek. v. 15.5.1971 I 681;
+**Stand:** zuletzt geändert durch Art. 6a G v. 21.7.2004 I 1742
+**Hinweis:** Neugefasst durch Bek. v. 15.5.1971 I 681;
 
 ---
 
@@ -24,8 +25,7 @@ Liegen Voraussetzungen im Sinne des § 301 Abs. 2 Satz 2 oder des § 359 Abs. 1 
 
 -
 
-## Abschnitt III: Laufende Beihilfe (Beihilfe
-zum Lebensunterhalt, besondere laufende Beihilfe)
+## Abschnitt III: Laufende Beihilfe (Beihilfe zum Lebensunterhalt, besondere laufende Beihilfe)
 
 ### § 10 — Allgemeine Bestimmungen
 
@@ -33,7 +33,13 @@ zum Lebensunterhalt, besondere laufende Beihilfe)
 
 1. Der Berechtigte und sein entsprechend § 266 Abs. 2 des Lastenausgleichsgesetzes zu berücksichtigender Ehegatte müssen im Schadensgebiet ihre Existenzgrundlage durch Schäden im Sinne des § 3 des Beweissicherungs- und Feststellungsgesetzes oder durch Verlassen des Schadensgebiets verloren haben;
 
-2. die Existenzgrundlage muß im Zeitpunkt des Schadenseintritts überwiegend beruht habena)auf der Ausübung einer selbständigen Erwerbstätigkeit oder b)auf Ansprüchen und anderen Gegenwerten aus der Übertragung, sonstigen Verwertung oder Verpachtung des einer solchen Tätigkeit dienenden Vermögens oder c)auf einer Altersversorgung, die aus den Erträgen einer solchen Tätigkeit begründet worden war; auf der Ausübung einer selbständigen Erwerbstätigkeit oder auf Ansprüchen und anderen Gegenwerten aus der Übertragung, sonstigen Verwertung oder Verpachtung des einer solchen Tätigkeit dienenden Vermögens oder auf einer Altersversorgung, die aus den Erträgen einer solchen Tätigkeit begründet worden war;
+2. die Existenzgrundlage muß im Zeitpunkt des Schadenseintritts überwiegend beruht haben
+
+a) auf der Ausübung einer selbständigen Erwerbstätigkeit oder
+
+b) auf Ansprüchen und anderen Gegenwerten aus der Übertragung, sonstigen Verwertung oder Verpachtung des einer solchen Tätigkeit dienenden Vermögens oder
+
+c) auf einer Altersversorgung, die aus den Erträgen einer solchen Tätigkeit begründet worden war;
 
 3. dem Berechtigten und seinem entsprechend § 266 Abs. 2 des Lastenausgleichsgesetzes zu berücksichtigenden Ehegatten muß im Schadensgebiet ein Vermögensschaden entstanden sein; Hausratschaden gilt nicht als Vermögensschaden im Sinne dieser Vorschrift. Einem solchen Vermögensschaden steht es gleich, wenn ein Schaden durch Verlust der beruflichen oder sonstigen Existenzgrundlage mit Durchschnittsjahreseinkünften aus selbständiger Erwerbstätigkeit von mindestens 2.000 Reichsmark entstanden ist; diese Voraussetzung gilt auch dann als erfüllt, wenn neben der selbständigen Erwerbstätigkeit eine andere bezahlte Tätigkeit nicht oder nur in geringem Umfang ausgeübt und der Lebensunterhalt nicht oder nur unwesentlich aus anderen Einkünften mitbestritten wurde;
 
@@ -63,6 +69,8 @@ zum Lebensunterhalt, besondere laufende Beihilfe)
 
 ### § 12 — Einkommenshöchstbetrag und Höhe der laufenden Beihilfe
 
+Für den Einkommenshöchstbetrag und die Höhe der Beihilfe zum Lebensunterhalt sind die §§ 267 bis 270a, 275 und 277a des Lastenausgleichsgesetzes, für die besondere laufende Beihilfe ist § 301a Abs. 3 des Lastenausgleichsgesetzes entsprechend anzuwenden. Bei der Anwendung des § 269a Abs. 2 des Lastenausgleichsgesetzes ist an Stelle des Endgrundbetrags der Hauptentschädigung von dem Grundbetrag auszugehen, der aus dem Vermögensschaden im Sinne des § 10 Abs. 1 Nr. 3 Satz 1 in entsprechender Anwendung der Rechtsverordnung nach § 301a Abs. 3 des Lastenausgleichsgesetzes errechnet wird.
+
 > § 12 Satz 1: IdF d. § 4 Nr. 2 Buchst. a G v. 24.8.1972 I 1521 mWv 1.1.1974 u. d. § 4 Nr. 2 Buchst. b G v. 24.8.1972 I 1521 mWv 1.1.1972; Kursivdruck § 270a LAG aufgeh. durch § 1 Nr. 8 G v. 16.2.1979 I 181
 
 ### § 13 — Gewährung von laufender Beihilfe
@@ -79,8 +87,7 @@ Nach dem Tode des nach § 10 Berechtigten wird laufende Beihilfe entsprechend de
 
 Zur Beihilfe zum Lebensunterhalt werden Leistungen in entsprechender Anwendung der §§ 276 und 277 des Lastenausgleichsgesetzes gewährt. Bei Bezug einer besonderen laufenden Beihilfe gilt § 276 Abs. 3a des Lastenausgleichsgesetzes entsprechend.
 
-### § 16 — Wirkung von Veränderungen, Meldepflicht, Erstattungspflicht,
-Verhältnis zu Aufbaudarlehen und zur Sozialhilfe
+### § 16 — Wirkung von Veränderungen, Meldepflicht, Erstattungspflicht, Verhältnis zu Aufbaudarlehen und zur Sozialhilfe
 
 Die §§ 288 bis 292 des Lastenausgleichsgesetzes gelten entsprechend.
 

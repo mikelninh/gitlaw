@@ -3,7 +3,7 @@ Build the corpus manifest — one row per law in /laws/, with:
 
   - SHA-256 of the markdown content (proves the bytes haven't drifted)
   - Byte size (sanity check)
-  - Git-commit timestamp of last modification (when we last touched this file)
+  - Date of last modification (when we last changed this file)
   - Source URL convention (gesetze-im-internet.de pattern based on abbreviation)
 
 The output is a single sorted JSON file that becomes the public, version-controlled
@@ -24,7 +24,6 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-import subprocess
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -48,20 +47,6 @@ def _sha256_of_file(path: Path) -> str:
     return h.hexdigest()
 
 
-def _git_last_modified_iso(path: Path) -> str | None:
-    """ISO timestamp of the last git commit touching this file, or None if untracked."""
-    try:
-        out = subprocess.check_output(
-            ["git", "log", "-1", "--format=%cI", "--", str(path.relative_to(ROOT))],
-            cwd=str(ROOT),
-            stderr=subprocess.DEVNULL,
-            text=True,
-        ).strip()
-        return out or None
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        return None
-
-
 def _abbreviation_from_filename(filename: str) -> str:
     """laws/bgb.md → 'BGB'. laws/sgb_5.md → 'SGB V' (approximate)."""
     stem = filename.removesuffix(".md")
@@ -83,17 +68,27 @@ def build_manifest() -> dict[str, Any]:
 
     files = sorted(LAWS_DIR.glob("*.md"))
     entries: list[dict[str, Any]] = []
+    # Unchanged laws keep their date. CI checks out a single commit, so asking
+    # git would give every law today's date, and 6,000 git calls are slow.
+    prior: dict[str, dict[str, Any]] = {}
+    if MANIFEST_PATH.exists():
+        prior = {e["filename"]: e for e in json.loads(MANIFEST_PATH.read_text("utf-8"))["laws"]}
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
 
     for path in files:
+        sha = _sha256_of_file(path)
+        known = prior.get(path.name, {})
         entries.append(
             {
                 "filename": path.name,
                 "abbreviation": _abbreviation_from_filename(path.name),
                 "source_url": _source_url_for_law(path.name),
                 "corpus_path": f"laws/{path.name}",
-                "corpus_sha256": _sha256_of_file(path),
+                "corpus_sha256": sha,
                 "corpus_bytes": path.stat().st_size,
-                "git_last_modified_iso": _git_last_modified_iso(path),
+                "git_last_modified_iso": (
+                    known.get("git_last_modified_iso") if known.get("corpus_sha256") == sha else now
+                ),
             }
         )
 
@@ -104,7 +99,7 @@ def build_manifest() -> dict[str, Any]:
 
     return {
         "schema_version": "1.0",
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generated_at_utc": now,
         "source": SOURCE_URL_BASE,
         "law_count": len(entries),
         "aggregate_sha256": aggregate_hash,

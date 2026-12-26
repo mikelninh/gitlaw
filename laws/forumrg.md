@@ -87,6 +87,10 @@ Organe der Stiftung sind
 
 8. von den Landesjustizverwaltungen insgesamt ein Mitglied.
 
+Mitglied des Kuratoriums kraft Amtes ist der oder die Vorsitzende des Stiftungsbeirats. Für jedes Mitglied ist für den Fall der Verhinderung ein stellvertretendes Mitglied zu bestimmen. Die Bestimmung trifft die entsendungsberechtigte Stelle. Ist das stellvertretende Mitglied auch verhindert, kann das Stimmrecht von einem anderen Mitglied oder stellvertretenden Mitglied des Kuratoriums ausgeübt werden; in diesem Fall bevollmächtigt das Mitglied das andere Mitglied oder das andere stellvertretende Mitglied durch Erklärung gegenüber dem oder der Vorsitzenden des Kuratoriums. Frauen und Männer sollen im Kuratorium in gleicher Anzahl vertreten sein.
+
+(2) Die vom Deutschen Bundestag zu entsendenden Mitglieder (Absatz 1 Satz 1 Nummer 1) werden von den Fraktionen nach dem Verhältnis ihrer Stärke entsandt. Bei der Bestimmung der auf jede Fraktion entfallenden Mitglieder ist das Verfahren nach Sainte-Laguë/Schepers anzuwenden. Die vom Deutschen Bundestag entsandten Mitglieder müssen während der gesamten Zeit der Entsendung Mitglieder des Deutschen Bundestages sein.
+
 (3) Die entsendungsberechtigten Stellen können jedes von ihnen entsandte Mitglied jederzeit abberufen. Scheidet ein Mitglied oder ein stellvertretendes Mitglied aus, so ist für die bis zum Ablauf der fünf Jahre verbleibende Zeit ein neues Mitglied oder ein neues stellvertretendes Mitglied zu entsenden.
 
 (4) Das Kuratorium ist beschlussfähig, wenn mehr als die Hälfte der entsandten Mitglieder anwesend oder vertreten ist.

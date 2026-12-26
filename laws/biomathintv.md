@@ -48,7 +48,13 @@ Anerkannt sind die internationalen Hinterlegungsstellen, die diesen Status nach 
 
 (1) Das hinterlegte biologische Material wird durch Herausgabe einer Probe auf Antrag zugänglich gemacht
 
-1. bis zur Veröffentlichung des Offenlegungshinweises nach § 32 Abs. 5 des Patentgesetzes oder bis zur Eintragung des Gebrauchsmusters nura)für den Hinterleger, b)für das Deutsche Patent- und Markenamt auf Anforderung oder c)für den Anmelder oder einen sonstigen Dritten, wenn dieser aufgrund einer Entscheidung des Deutschen Patent- und Markenamts nach § 31 Abs. 1 Satz 1 des Patentgesetzes oder § 8 Abs. 5 Satz 2 des Gebrauchsmustergesetzes oder aufgrund der Entscheidung eines Gerichts zum Erhalt einer Probe berechtigt ist oder der Hinterleger in die Abgabe der Probe schriftlich eingewilligt hat; für den Hinterleger, für das Deutsche Patent- und Markenamt auf Anforderung oder für den Anmelder oder einen sonstigen Dritten, wenn dieser aufgrund einer Entscheidung des Deutschen Patent- und Markenamts nach § 31 Abs. 1 Satz 1 des Patentgesetzes oder § 8 Abs. 5 Satz 2 des Gebrauchsmustergesetzes oder aufgrund der Entscheidung eines Gerichts zum Erhalt einer Probe berechtigt ist oder der Hinterleger in die Abgabe der Probe schriftlich eingewilligt hat;
+1. bis zur Veröffentlichung des Offenlegungshinweises nach § 32 Abs. 5 des Patentgesetzes oder bis zur Eintragung des Gebrauchsmusters nur
+
+a) für den Hinterleger,
+
+b) für das Deutsche Patent- und Markenamt auf Anforderung oder
+
+c) für den Anmelder oder einen sonstigen Dritten, wenn dieser aufgrund einer Entscheidung des Deutschen Patent- und Markenamts nach § 31 Abs. 1 Satz 1 des Patentgesetzes oder § 8 Abs. 5 Satz 2 des Gebrauchsmustergesetzes oder aufgrund der Entscheidung eines Gerichts zum Erhalt einer Probe berechtigt ist oder der Hinterleger in die Abgabe der Probe schriftlich eingewilligt hat;
 
 2. von der Veröffentlichung des Offenlegungshinweises nach § 32 Abs. 5 des Patentgesetzes bis zur Erteilung des Patents für jedermann; auf Antrag des Hinterlegers wird der Zugang zu dem hinterlegten biologischen Material nur durch Herausgabe einer Probe an einen vom Antragsteller benannten unabhängigen Sachverständigen hergestellt;
 

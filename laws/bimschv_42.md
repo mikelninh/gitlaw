@@ -27,7 +27,11 @@ Die Bundesregierung verordnet auf Grund des § 23 Absatz 1 Satz 1 des Bundes-Imm
 
 1. Verdunstungskühlanlagen, bei denen Kondenswasserbildung durch Taupunktunterschreitung möglich ist, insbesondere Anlagen mit Kaltwassersätzen,
 
-2. Wärmeübertrager, in denen a)das die Prozesswärme aufnehmende Fluid ausschließlich in einem geschlossenen Kreislauf geführt wird undb)die Prozesswärme ausschließlich direkt über Luftwärmeübertragung an die zur Kühlung herangeführte Luft übertragen wird, das die Prozesswärme aufnehmende Fluid ausschließlich in einem geschlossenen Kreislauf geführt wird und die Prozesswärme ausschließlich direkt über Luftwärmeübertragung an die zur Kühlung herangeführte Luft übertragen wird,
+2. Wärmeübertrager, in denen
+
+a) das die Prozesswärme aufnehmende Fluid ausschließlich in einem geschlossenen Kreislauf geführt wird und
+
+b) die Prozesswärme ausschließlich direkt über Luftwärmeübertragung an die zur Kühlung herangeführte Luft übertragen wird,
 
 3. Befeuchtungseinrichtungen in Raumlufttechnischen Anlagen, die integrierter Bestandteil der luftführenden Bereiche dieser Anlagen sind und die bei Bedarf auch zur adiabaten Kühlung eingesetzt werden,
 
@@ -47,43 +51,85 @@ Die Bundesregierung verordnet auf Grund des § 23 Absatz 1 Satz 1 des Bundes-Imm
 
 Im Sinne dieser Verordnung ist
 
-1. „Änderung einer Anlage“: die Änderung der Lage, der Beschaffenheit oder des Betriebs einer Anlage, die sich auf die Vermehrung oder die Ausbreitung von Legionellen auswirken kann;
+1. „Änderung einer Anlage“:
 
-2. „Bestandsanlage“: eine Anlage, die vor dem 19. August 2017 errichtet und vor dem 19. Februar 2018 in Betrieb genommen worden ist;
+die Änderung der Lage, der Beschaffenheit oder des Betriebs einer Anlage, die sich auf die Vermehrung oder die Ausbreitung von Legionellen auswirken kann;
 
-3. „Inbetriebnahme“: die erstmalige Aufnahme des Betriebs einer neu errichteten Anlage;
+2. „Bestandsanlage“:
 
-4. „Koloniebildende Einheit“ (KBE): die Einheit, in der die Anzahl anzüchtbarer und auszählbarer Mikroorganismen ausgedrückt wird;
+eine Anlage, die vor dem 19. August 2017 errichtet und vor dem 19. Februar 2018 in Betrieb genommen worden ist;
 
-5. „Kühlturm“: eine Anlage, bei der durch Verdunstung von Wasser Wärme an die Umgebungsluft abgeführt wird, insbesondere bestehend aus einer Verrieselungs- oder Verregnungseinrichtung für Kühlwasser und einem Wärmeübertrager, in der die Luft im Wesentlichen durch den natürlichen Zug, der im Kaminbauwerk des Kühlturms erzeugt wird, durch den Kühlturm gefördert wird und einer Kühlleistung von mehr als 200 Megawatt je Luftaustritt einschließlich der Nassabscheider, deren gereinigte Rauchgase über den Kühlturm abgeleitet werden; der Einsatz drückend angeordneter Ventilatoren zur Unterstützung der Luftzufuhr ist unschädlich, soweit diese das Charakteristikum des Kühlturms nur unwesentlich beeinflussen;
+3. „Inbetriebnahme“:
 
-6. „Legionellen“: ein Parameter zur Beurteilung der hygienischen Qualität des Nutzwassers; er umfasst alle Legionellenarten (Legionella spp.), die nach genormten Verfahren auf einem definierten Nährmedium anzüchtbar sind und Kolonien bilden;
+die erstmalige Aufnahme des Betriebs einer neu errichteten Anlage;
 
-7. „Nassabscheider“: ein Abscheider, der dem Entfernen fester, flüssiger und gasförmiger Verunreinigungen aus einem Abgas mit Hilfe einer Waschflüssigkeit dient, wobei die Verunreinigungen an die in die Abgasströmung eingebrachte Waschflüssigkeit gebunden und mit dieser zusammen abgeschieden werden; nicht erfasst sind insbesondere Abscheider, bei denen die Reinigungsleistung durch Mikroorganismen bewirkt wird, wie Biofilter oder Rieselbettfilter, unbeschadet einer gegebenenfalls vorhandenen Berieselung des Filters zur Lebenserhaltung der die Abscheideleistung erbringenden Mikroorganismen;
+4. „Koloniebildende Einheit“ (KBE):
 
-8. „Neuanlage“: eine Anlage, die keine Bestandsanlage ist;
+die Einheit, in der die Anzahl anzüchtbarer und auszählbarer Mikroorganismen ausgedrückt wird;
 
-9. „Nutzwasser“: a)das Wasser, das in einer Verdunstungskühlanlage oder einem Kühlturm zum Zweck der Wärmeabfuhr eingesetzt wird und dabei im Kontakt mit der Atmosphäre steht (Kühlwasser) undb)das Wasser, das in einem Nassabscheider zum Zwecke der Reinigung eingesetzt wird und dabei im Kontakt mit der Atmosphäre steht (Waschflüssigkeit); das Wasser, das in einer Verdunstungskühlanlage oder einem Kühlturm zum Zweck der Wärmeabfuhr eingesetzt wird und dabei im Kontakt mit der Atmosphäre steht (Kühlwasser) und das Wasser, das in einem Nassabscheider zum Zwecke der Reinigung eingesetzt wird und dabei im Kontakt mit der Atmosphäre steht (Waschflüssigkeit);
+5. „Kühlturm“:
 
-10. „Referenzwert“: die sich bei ordnungsgemäßem Betrieb einstellende anlagentypische allgemeine Koloniezahl im Nutzwasser;
+eine Anlage, bei der durch Verdunstung von Wasser Wärme an die Umgebungsluft abgeführt wird, insbesondere bestehend aus einer Verrieselungs- oder Verregnungseinrichtung für Kühlwasser und einem Wärmeübertrager, in der die Luft im Wesentlichen durch den natürlichen Zug, der im Kaminbauwerk des Kühlturms erzeugt wird, durch den Kühlturm gefördert wird und einer Kühlleistung von mehr als 200 Megawatt je Luftaustritt einschließlich der Nassabscheider, deren gereinigte Rauchgase über den Kühlturm abgeleitet werden; der Einsatz drückend angeordneter Ventilatoren zur Unterstützung der Luftzufuhr ist unschädlich, soweit diese das Charakteristikum des Kühlturms nur unwesentlich beeinflussen;
 
-11. „Verdunstungskühlanlage“: eine Anlage, bei der durch Verdunstung von Wasser Wärme an die Umgebungsluft abgeführt wird, insbesondere bestehend aus einer Verrieselungs- oder Verregnungseinrichtung für Kühlwasser und einem Wärmeübertrager, ausgenommen Kühltürme;
+6. „Legionellen“:
 
-12. „Wiederinbetriebnahme“: die erneute Aufnahme des Betriebs einer Anlage nach einer Änderung gemäß Nummer 1;
+ein Parameter zur Beurteilung der hygienischen Qualität des Nutzwassers; er umfasst alle Legionellenarten (Legionella spp.), die nach genormten Verfahren auf einem definierten Nährmedium anzüchtbar sind und Kolonien bilden;
 
-13. „Zusatzwasser“: das Wasser, das dem Nutzwasser zugesetzt wird, insbesondere zum Ausgleich von Verdunstungsverlusten oder zur Begrenzung der Eindickung;
+7. „Nassabscheider“:
 
-14. „akkreditierte Inspektionsstelle Typ A“: von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) in der jeweils geltenden Fassung für die Durchführung der erforderlichen Inspektionen akkreditierte Inspektionsstelle die Inspektionen gemäß DIN EN ISO/IEC 17020, Ausgabe Juli 2012, Absatz 4.1.6 Buchstabe a in Verbindung mit Abschnitt A.1 des Anhangs A als unabhängige Dritte anbietet;
+ein Abscheider, der dem Entfernen fester, flüssiger und gasförmiger Verunreinigungen aus einem Abgas mit Hilfe einer Waschflüssigkeit dient, wobei die Verunreinigungen an die in die Abgasströmung eingebrachte Waschflüssigkeit gebunden und mit dieser zusammen abgeschieden werden; nicht erfasst sind insbesondere Abscheider, bei denen die Reinigungsleistung durch Mikroorganismen bewirkt wird, wie Biofilter oder Rieselbettfilter, unbeschadet einer gegebenenfalls vorhandenen Berieselung des Filters zur Lebenserhaltung der die Abscheideleistung erbringenden Mikroorganismen;
 
-15. „akkreditiertes Prüflaboratorium“: von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) in der jeweils geltenden Fassung für die Durchführung der erforderlichen Prüfverfahren in der Matrix Kühl- und Waschwasser akkreditiertes Labor;
+8. „Neuanlage“:
 
-16. „allgemeine Koloniezahl“: ein Parameter zur Beurteilung der hygienischen Qualität des Nutzwassers; er umfasst alle Mikroorganismen, die nach genormten Verfahren auf oder in einem definierten Nähragarmedium anzüchtbar sind und Kolonien bilden;
+eine Anlage, die keine Bestandsanlage ist;
 
-17. „mikrobiologische Untersuchung“: a)die Untersuchung des Nutzwassers nach genormten Prüfverfahren durch ein dafür akkreditiertes Prüflaboratorium (Laboruntersuchung) undb)die Untersuchung zur Differenzierung der Legionellen durch ein dafür akkreditiertes Prüflaboratorium; die Untersuchung des Nutzwassers nach genormten Prüfverfahren durch ein dafür akkreditiertes Prüflaboratorium (Laboruntersuchung) und die Untersuchung zur Differenzierung der Legionellen durch ein dafür akkreditiertes Prüflaboratorium;
+9. „Nutzwasser“:
 
-18. „öffentlich bestellter und vereidigter Sachverständiger“: ein nach § 36, gegebenenfalls in Verbindung mit § 36a, der Gewerbeordnung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 626 Absatz 3 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, öffentlich bestellter und vereidigter Sachverständiger;
+a) das Wasser, das in einer Verdunstungskühlanlage oder einem Kühlturm zum Zweck der Wärmeabfuhr eingesetzt wird und dabei im Kontakt mit der Atmosphäre steht (Kühlwasser) und
 
-19. „hygienisch fachkundige Person“: Person, die an einer Schulung entsprechend der Richtlinie VDI 2047 Blatt 2, Ausgabe Januar 2015, oder der Richtlinie VDI 6022 Blatt 4, Ausgabe August 2012, oder vergleichbarer Art und vergleichbaren Umfangs teilgenommen hat.
+b) das Wasser, das in einem Nassabscheider zum Zwecke der Reinigung eingesetzt wird und dabei im Kontakt mit der Atmosphäre steht (Waschflüssigkeit);
+
+10. „Referenzwert“:
+
+die sich bei ordnungsgemäßem Betrieb einstellende anlagentypische allgemeine Koloniezahl im Nutzwasser;
+
+11. „Verdunstungskühlanlage“:
+
+eine Anlage, bei der durch Verdunstung von Wasser Wärme an die Umgebungsluft abgeführt wird, insbesondere bestehend aus einer Verrieselungs- oder Verregnungseinrichtung für Kühlwasser und einem Wärmeübertrager, ausgenommen Kühltürme;
+
+12. „Wiederinbetriebnahme“:
+
+die erneute Aufnahme des Betriebs einer Anlage nach einer Änderung gemäß Nummer 1;
+
+13. „Zusatzwasser“:
+
+das Wasser, das dem Nutzwasser zugesetzt wird, insbesondere zum Ausgleich von Verdunstungsverlusten oder zur Begrenzung der Eindickung;
+
+14. „akkreditierte Inspektionsstelle Typ A“:
+
+von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) in der jeweils geltenden Fassung für die Durchführung der erforderlichen Inspektionen akkreditierte Inspektionsstelle die Inspektionen gemäß DIN EN ISO/IEC 17020, Ausgabe Juli 2012, Absatz 4.1.6 Buchstabe a in Verbindung mit Abschnitt A.1 des Anhangs A als unabhängige Dritte anbietet;
+
+15. „akkreditiertes Prüflaboratorium“:
+
+von einer nationalen Akkreditierungsstelle im Sinne der Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates (ABl. L 218 vom 13.8.2008, S. 30) in der jeweils geltenden Fassung für die Durchführung der erforderlichen Prüfverfahren in der Matrix Kühl- und Waschwasser akkreditiertes Labor;
+
+16. „allgemeine Koloniezahl“:
+
+ein Parameter zur Beurteilung der hygienischen Qualität des Nutzwassers; er umfasst alle Mikroorganismen, die nach genormten Verfahren auf oder in einem definierten Nähragarmedium anzüchtbar sind und Kolonien bilden;
+
+17. „mikrobiologische Untersuchung“:
+
+a) die Untersuchung des Nutzwassers nach genormten Prüfverfahren durch ein dafür akkreditiertes Prüflaboratorium (Laboruntersuchung) und
+
+b) die Untersuchung zur Differenzierung der Legionellen durch ein dafür akkreditiertes Prüflaboratorium;
+
+18. „öffentlich bestellter und vereidigter Sachverständiger“:
+
+ein nach § 36, gegebenenfalls in Verbindung mit § 36a, der Gewerbeordnung vom 22. Februar 1999 (BGBl. I S. 202), die zuletzt durch Artikel 626 Absatz 3 der Verordnung vom 31. August 2015 (BGBl. I S. 1474) geändert worden ist, öffentlich bestellter und vereidigter Sachverständiger;
+
+19. „hygienisch fachkundige Person“:
+
+Person, die an einer Schulung entsprechend der Richtlinie VDI 2047 Blatt 2, Ausgabe Januar 2015, oder der Richtlinie VDI 6022 Blatt 4, Ausgabe August 2012, oder vergleichbarer Art und vergleichbaren Umfangs teilgenommen hat.
 
 ## Abschnitt 2: Anforderungen an die Errichtung, die Beschaffenheit und den Betrieb
 
@@ -134,6 +180,8 @@ Im Sinne dieser Verordnung ist
 2. bei Anlagen, die bestimmungsgemäß an nicht mehr als 90 aufeinanderfolgenden Tagen im Jahr in Betrieb sind, oder
 
 3. bei Anlagen, für die der Betreiber erklärt, auf die Bestimmung des Referenzwertes nach Satz 1 oder 2 zu verzichten.
+
+Der Betreiber hat unverzüglich nach der Inbetriebnahme oder der Wiederinbetriebnahme die Art der Bestimmung des Referenzwertes nach den Sätzen 1 bis 3 festzulegen und im Betriebstagebuch zu dokumentieren.In den Fällen der Sätze 1 und 2 hat der Betreiber nach Vorliegen des Ergebnisses der sechsten Laboruntersuchung unverzüglich die Höhe des Referenzwertes im Betriebstagebuch zu dokumentieren.
 
 (2) Der Betreiber hat
 
@@ -213,7 +261,15 @@ Im Sinne dieser Verordnung ist
 
 (1) Wird bei einer Laboruntersuchung nach § 4 Absatz 3 oder § 7 Absatz 2 eine Überschreitung der in Anlage 1 genannten Maßnahmenwerte festgestellt, hat der Betreiber unverzüglich
 
-1. eine Untersuchung zur Differenzierung der nachgewiesenen Legionellen nach a)Legionella pneumophila - Serogruppe 1,b)Legionella pneumophila - andere Serogruppen undc)andere Legionellenarten (Legionella non-pneumophila)durch ein akkreditiertes Prüflaboratorium durchführen zu lassen, Legionella pneumophila - Serogruppe 1, Legionella pneumophila - andere Serogruppen und andere Legionellenarten (Legionella non-pneumophila)
+1. eine Untersuchung zur Differenzierung der nachgewiesenen Legionellen nach
+
+a) Legionella pneumophila - Serogruppe 1,
+
+b) Legionella pneumophila - andere Serogruppen und
+
+c) andere Legionellenarten (Legionella non-pneumophila)
+
+durch ein akkreditiertes Prüflaboratorium durchführen zu lassen,
 
 2. bei Verdunstungskühlanlagen und Nassabscheidern die Pflichten nach § 6 Absatz 2 Nummer 1 bis 4 und § 6 Absatz 3 Nummer 2 zu erfüllen oder bei Kühltürmen die Pflichten aus § 8 Absatz 2 zu erfüllen sowie
 
@@ -231,6 +287,8 @@ Wird bei einer Laboruntersuchung eine Überschreitung der in Anlage 1 genannten 
 
 2. innerhalb einer Frist von vier Wochen gemäß Anlage 3 Teil 2 zu informieren.
 
+Informations- oder Meldepflichten nach anderen Vorschriften bleiben unberührt.
+
 ### § 11 — Störungen des Betriebs
 
 Können Anforderungen an den Betrieb einer Anlage im Anwendungsbereich dieser Verordnung aufgrund oder infolge eines technischen Defekts innerhalb oder außerhalb der Anlage, der zur Vermehrung oder Ausbreitung von Legionellen führen kann, nicht eingehalten werden, hat der Betreiber unverzüglich
@@ -238,6 +296,8 @@ Können Anforderungen an den Betrieb einer Anlage im Anwendungsbereich dieser Ve
 1. die Ursachen der Störung zu ermitteln und
 
 2. die erforderlichen Maßnahmen für einen ordnungsgemäßen Betrieb zu ergreifen.
+
+Der Betreiber hat die Ursachen jeweils nach deren Ermittlung und die ergriffenen Maßnahmen jeweils nach deren Durchführung unverzüglich im Betriebstagebuch zu dokumentieren.
 
 ## Abschnitt 6: Anforderungen an die Überwachung
 
@@ -270,6 +330,15 @@ Können Anforderungen an den Betrieb einer Anlage im Anwendungsbereich dieser Ve
 1. einem öffentlich bestellten und vereidigten Sachverständigen oder
 
 2. einer akkreditierten Inspektionsstelle Typ A
+
+eine Überprüfung des ordnungsgemäßen Anlagenbetriebs durchführen zu lassen. Für bestehende Anlagen ist die erste Überprüfung gemäß Satz 1 nach Inkrafttreten dieser Verordnung bis zu den nachstehenden Daten fällig:
+
+| für Anlagen, die in Betrieb gegangen sind vor dem | erste Überprüfung bis zum |
+| --- | --- |
+| 19. August 2011 | 19. August 2019 |
+| 19. August 2013 | 19. August 2020 |
+| 19. August 2015 | 19. August 2021 |
+| 19. August 2017 | 19. August 2022 |
 
 (2) Der Betreiber hat den Sachverständigen und die Inspektionsstelle zu beauftragen, die Ergebnisse der Überprüfungen zeitgleich dem Betreiber und der zuständigen Behörde jeweils innerhalb von vier Wochen nach Abschluss der Überprüfung mitzuteilen.
 
@@ -347,11 +416,67 @@ Diese Verordnung tritt einen Monat nach der Verkündung in Kraft. Abweichend von
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu den §§ 3, 4, 6, 8 bis 10, zu Anlage 3 und Anlage 4)
+### Anlage 1 — (zu den §§ 3, 4, 6, 8 bis 10, zu Anlage 3 und Anlage 4) Prüfwerte und Maßnahmenwerte für die Konzentration von Legionellen im Nutzwasser
 
-### Anlage 2 — (zu § 3 Absatz 6)
+(Fundstelle: BGBl. I 2017, 2387)
+
+| Art der Anlage | Prüfwert 1 | Prüfwert 2 | Maßnahmenwert |
+| --- | --- | --- | --- |
+| Legionellenkonzentration [KBE Legionella spp. je 100 ml] |  |  |  |
+| Verdunstungskühlanlagen | 100 | 1 000 | 10 000 |
+| Nassabscheider | 100 | 1 000 | 10 000 |
+| Kühltürme | 500 | 5 000 | 50 000 |
+
+### Anlage 2 — (zu § 3 Absatz 6) Maßnahmen vor Inbetriebnahme/Wiederinbetriebnahme
+
+(Fundstelle: BGBl. I 2017, 2388)
+
+| Checkliste |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Maßnahmen vor Inbetriebnahme/Wiederinbetriebnahme einer Anlage gemäß § 3 Absatz 6 der Verordnung über Verdunstungskühlanlagen, Kühltürme und Nassabscheider (42. BImSchV) |  |  |  |  |  |  |  |
+| Anlagendaten: |  |  |  |  |  |  |  |
+|  | Anlagen-ID |  |  |  |  |  |  |
+|  | Standort der Anlage |  |  |  |  |  |  |
+|  | Straße, Hausnummer |  |  |  |  |  |  |
+|  | PLZ, Ort |  |  |  |  |  |  |
+| Betreiber der Anlage |  |  |  |  |  |  |  |
+|  | Name |  |  |  |  |  |  |
+|  | Straße, Hausnummer |  |  |  |  |  |  |
+|  | PLZ, Ort |  |  |  |  |  |  |
+|  | Ansprechpartner (Name) |  |  |  |  |  |  |
+| Die Anlage darf erst in Betrieb genommen werden, wenn alle Punkte der Checkliste abgearbeitet sind. |  |  |  |  |  |  |  |
+| 1. | Verunreinigungen, Ablagerungen in der Anlage sowie ggf. Rückstände von Zusatzstoffen wurden entfernt. |  |  |  |  |  |  |
+| 2. | a) Die chemische und mikrobiologische Beschaffenheit des Zusatzwassers wurde bestimmt. |  |  |  |  |  |  |
+|  | b) Die Anforderungen gemäß § 3 Abs. 5 der 42. BImSchV werden eingehalten. |  |  |  |  |  |  |
+| 3. | Zwischen dem Vorliegen der Ergebnisse der Zusatzwasseranalyse nach Punkt 2 und dem Beginn des Befüllens der Anlagen liegen nicht mehr als 7 Tage. |  |  |  |  |  |  |
+| Die Punkte 2 und 3 entfallen, wenn das Zusatzwasser aus einer überwachungspflichtigen Trinkwasserversorgungsanlage stammt und eine aktuelle Netzanalyse vorliegt. |  |  |  |  |  |  |  |
+| 4. | Eine Wasserbehandlung oder Wasseraufbereitung wurde, soweit installiert, entsprechend den Anforderungen an die Wasserqualität bei der Befüllung der Anlage in Betrieb genommen. |  |  |  |  |  |  |
+| 5. | Die hygienerelevante Ausführung der Anlage wurde auf Übereinstimmung mit der Anlagenplanung überprüft, Abweichungen wurden korrigiert; die Anforderungen gemäß § 3 Abs. 2 bis 4 der 42. BImSchV werden eingehalten. |  |  |  |  |  |  |
+| 6. | Die Anlagendokumentation – einschließlich der Dokumentation von Änderungen – sind im Betriebstagebuch nachgewiesen. |  |  |  |  |  |  |
+| 7. | Das Bedienpersonal wurde in den Betrieb der – geänderten – Anlage eingewiesen. |  |  |  |  |  |  |
+| 8. | Die vom Hersteller der Anlage genannten Anforderungen an die Wasserqualität werden erfüllt. |  |  |  |  |  |  |
+| 9. | Vorgenannte Einzelschritte wurden vor Wieder-/Inbetriebnahme durchgeführt. |  |  |  |  |  |  |
+
+| Die vorstehenden Maßnahmen wurden durchgeführt am |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| vom Betreiber |  |  |  |  |  |  |  |  |  |  |
+| von einem Beauftragten |  |  |  |  |  |  |  |  |  |  |
+|  | Name |  |  |  |  |  |  |  |  |  |
+|  | Straße, Hausnummer |  |  |  |  |  |  |  |  |  |
+|  | PLZ, Ort |  |  |  |  |  |  |  |  |  |
+|  | Ansprechpartner (Name) |  |  |  |  |  |  |  |  |  |
+| Die Anlage wurde in Betrieb genommen/wieder in Betrieb genommen am |  |  |  |  |  |  |  |  |  |  |
+| Die vollständig ausgefüllte Checkliste ist vom Betreiber – und soweit zutreffend vom Beauftragten – zu unterschreiben. |  |  |  |  |  |  |  |  |  |  |
+|  | Ort, Datum, Unterschrift Beauftragter |  | Ort, Datum, Unterschrift Betreiber |  |  |  |  |  |  |  |
+| Die unterschriebene Checkliste ist in das Betriebstagebuch einzustellen. |  |  |  |  |  |  |  |  |  |  |
 
 ### Anlage 3 — (zu § 10)
+
+(Fundstelle: BGBl. I 2017, 2389)
+
+Teil 1
+
+Inhalt der Meldung nach § 10 Satz 1 Nummer 1
 
 1. Anlagen-ID
 
@@ -365,13 +490,23 @@ Der Bundesrat hat zugestimmt.
 
 6. Angabe des mit der Untersuchung beauftragten akkreditierten Prüflabors (Name, Adresse, Ansprechpartner)
 
+Teil 2
+
+Inhalt der Meldung nach § 10 Satz 1 Nummer 2
+
 1. Anlagen-ID
 
 2. Angaben zum Standort der Anlage (Geokoordinaten und Adresse des Anlagenstandorts)
 
 3. Angaben zum Betreiber der Anlage (Name, Adresse, Ansprechpartner)
 
-4. Angaben zur Art der Anlage a)Verdunstungskühlanlageb)Nassabscheiderc)Kühlturm Verdunstungskühlanlage Nassabscheider Kühlturm
+4. Angaben zur Art der Anlage
+
+a) Verdunstungskühlanlage
+
+b) Nassabscheider
+
+c) Kühlturm
 
 5. Angaben zum Betriebszustand der Anlage, bei dem die Überschreitung des Maßnahmenwertes nach Anlage 1 festgestellt wurde
 
@@ -387,13 +522,25 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 4 — (zu § 12 und § 13)
 
+(Fundstelle: BGBl. I 2017, 2390)
+
+Teil 1
+
+Inhalt des Betriebstagebuchs nach § 12
+
 1. Anlage-ID
 
 2. Angaben zum Standort der Anlage (Geokoordinaten und Adresse des Anlagenstandorts)
 
 3. Angaben zum Betreiber der Anlage (Name, Adresse, Ansprechpartner)
 
-4. Art der Anlage a)Verdunstungskühlanlageb)Nassabscheiderc)Kühlturm Verdunstungskühlanlage Nassabscheider Kühlturm
+4. Art der Anlage
+
+a) Verdunstungskühlanlage
+
+b) Nassabscheider
+
+c) Kühlturm
 
 5. Datum der erstmaligen Inbetriebnahme
 
@@ -403,15 +550,57 @@ Der Bundesrat hat zugestimmt.
 
 8. Angaben zum Betriebszustand der Anlage mit Datum der Zustandsänderungen, insbesondere Betrieb unter Last, Betrieb ohne Last mit aktiviertem Nutzwasserkreislauf, Betriebsunterbrechung mit gefülltem Nutzwasserkreislauf, Entleerung und Wiederbefüllung des Nutzwasserkreislaufs
 
-9. Überschreitungen der in Anlage 1 genannten Prüfwerte a)wurden Überschreitungen im Berichtszeitraum festgestellt?„Ja/Nein“b)welcher Prüfwert (PW) wurde überschritten?„PW1/PW2“c)wurden Maßnahmen ergriffen?„Ja/Nein“ falls ja, Angaben zu den ergriffenen Maßnahmend)welche Legionellenkonzentration wurde nach Abschluss der Maßnahmen nach § 6 Absatz 3 Nummer 2 oder § 8 Absatz 2 Nummer 3 erreicht?„< PW1/< PW2“ wurden Überschreitungen im Berichtszeitraum festgestellt?„Ja/Nein“ welcher Prüfwert (PW) wurde überschritten?„PW1/PW2“ wurden Maßnahmen ergriffen?„Ja/Nein“ falls ja, Angaben zu den ergriffenen Maßnahmen welche Legionellenkonzentration wurde nach Abschluss der Maßnahmen nach § 6 Absatz 3 Nummer 2 oder § 8 Absatz 2 Nummer 3 erreicht?„< PW1/< PW2“
+9. Überschreitungen der in Anlage 1 genannten Prüfwerte
 
-10. Überschreitungen der in Anlage 1 genannten Maßnahmenwerte a)wurden Überschreitungen im Berichtszeitraum festgestellt?„Ja/Nein“b)Angaben zu den ergriffenen Maßnahmenc)welche Legionellenkonzentration wurde nach Abschluss der Maßnahmen nach § 9 Absatz 1 und 2 erreicht?„< PW1/< PW2“ wurden Überschreitungen im Berichtszeitraum festgestellt?„Ja/Nein“ Angaben zu den ergriffenen Maßnahmen welche Legionellenkonzentration wurde nach Abschluss der Maßnahmen nach § 9 Absatz 1 und 2 erreicht?„< PW1/< PW2“
+a)
+
+| wurden Überschreitungen im Berichtszeitraum festgestellt? | „Ja/Nein“ |
+| --- | --- |
+
+b)
+
+| welcher Prüfwert (PW) wurde überschritten? | „PW1/PW2“ |
+| --- | --- |
+
+c)
+
+| wurden Maßnahmen ergriffen? | „Ja/Nein“ |
+| --- | --- |
+
+falls ja, Angaben zu den ergriffenen Maßnahmen
+
+d)
+
+| welche Legionellenkonzentration wurde nach Abschluss der Maßnahmen nach § 6 Absatz 3 Nummer 2 oder § 8 Absatz 2 Nummer 3 erreicht? | „< PW1/< PW2“ |
+| --- | --- |
+
+10. Überschreitungen der in Anlage 1 genannten Maßnahmenwerte
+
+a)
+
+| wurden Überschreitungen im Berichtszeitraum festgestellt? | „Ja/Nein“ |
+| --- | --- |
+
+b) Angaben zu den ergriffenen Maßnahmen
+
+c)
+
+| welche Legionellenkonzentration wurde nach Abschluss der Maßnahmen nach § 9 Absatz 1 und 2 erreicht? | „< PW1/< PW2“ |
+| --- | --- |
 
 11. Angaben zur Biozidzugabe (Zeitpunkt, Menge und Art des Biozids)
 
 12. sonstige Nachweise gemäß dieser Verordnung
 
-13. Überprüfung nach § 14 a)Datum der letzten Überprüfung nach Absatz 1b)überprüfende Stelle (Name, Adresse, Ansprechpartner) nach Absatz 2 Datum der letzten Überprüfung nach Absatz 1 überprüfende Stelle (Name, Adresse, Ansprechpartner) nach Absatz 2
+13. Überprüfung nach § 14
+
+a) Datum der letzten Überprüfung nach Absatz 1
+
+b) überprüfende Stelle (Name, Adresse, Ansprechpartner) nach Absatz 2
+
+Teil 2
+
+Inhalt der Anzeigen nach § 13
 
 1. Anzeigen nach § 13 Absatz 1 umfassen die Angaben nach Teil 1 Nummer 2 bis 5
 

@@ -1,5 +1,4 @@
-# Gesetz zu dem Abkommen vom 8. Dezember 1990 zwischen der Bundesrepublik
-Deutschland und der Republik Polen über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 8. Dezember 1990 zwischen der Bundesrepublik Deutschland und der Republik Polen über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkPOLG
 **Ausfertigungsdatum:** 1991-06-18

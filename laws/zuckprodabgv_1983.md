@@ -1,9 +1,9 @@
-# Verordnung über die im Rahmen der Produktionsregelung für Zucker zu
-erhebenden Abgaben
+# Verordnung über die im Rahmen der Produktionsregelung für Zucker zu erhebenden Abgaben
 
 **Abkürzung:** ZuckProdAbgV 1983
 **Ausfertigungsdatum:** 1983-03-07
-**Stand:** Neugefasst durch Bek. v. 9.11.2006 I 2596;
+**Stand:** zuletzt geändert durch Art. 2 V v. 2.6.2014 I 700
+**Hinweis:** Neugefasst durch Bek. v. 9.11.2006 I 2596;
 
 ---
 
@@ -23,17 +23,29 @@ Zuständig für die Durchführung dieser Verordnung und der in § 1 genannten Re
 
 Im Sinne dieser Verordnung sind:
 
-1. Hersteller Zuckerhersteller und Isoglukosehersteller,
+1. Hersteller
 
-2. Zuckerhersteller die Inhaber von Unternehmen, die Zucker im Sinne der Nummer 4 herstellen oder gewinnen, auch wenn Zucker im Produktionsablauf nur als Zwischenerzeugnis entsteht,
+Zuckerhersteller und Isoglukosehersteller,
 
-3. Isoglukosehersteller die Inhaber von Unternehmen, die aus Stärke, Glukose oder Glukosepolymeren fruktosehaltige Glukose (Isoglukose) herstellen, auch wenn Isoglukose im Produktionsablauf nur als Zwischenerzeugnis entsteht,
+2. Zuckerhersteller
 
-4. Zucker die in Artikel 3 Absatz 1 der Verordnung (EG) Nr. 952/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Binnenmarktordnung und Quotenregelung für Zucker aufgeführten Erzeugnisse,
+die Inhaber von Unternehmen, die Zucker im Sinne der Nummer 4 herstellen oder gewinnen, auch wenn Zucker im Produktionsablauf nur als Zwischenerzeugnis entsteht,
 
-5. Isoglukose die in Artikel 4 Absatz 1 der Verordnung (EG) Nr. 952/2006 aufgeführten Erzeugnisse,
+3. Isoglukosehersteller
 
-6. Verarbeiter Unternehmen im Sinne des Artikels 137 Absatz 1 der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 992/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung, die Industriezucker, Industrieisoglukose oder Industrieinulinsirup im Sinne der Verordnung (EU) Nr. 1308/2013 zu Erzeugnissen, die im Anhang der Verordnung (EG) Nr. 967/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Nichtquotenerzeugung im Zuckersektor genannt sind, verarbeiten.
+die Inhaber von Unternehmen, die aus Stärke, Glukose oder Glukosepolymeren fruktosehaltige Glukose (Isoglukose) herstellen, auch wenn Isoglukose im Produktionsablauf nur als Zwischenerzeugnis entsteht,
+
+4. Zucker
+
+die in Artikel 3 Absatz 1 der Verordnung (EG) Nr. 952/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Binnenmarktordnung und Quotenregelung für Zucker aufgeführten Erzeugnisse,
+
+5. Isoglukose
+
+die in Artikel 4 Absatz 1 der Verordnung (EG) Nr. 952/2006 aufgeführten Erzeugnisse,
+
+6. Verarbeiter
+
+Unternehmen im Sinne des Artikels 137 Absatz 1 der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 992/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007 (ABl. L 347 vom 20.12.2013, S. 671) in der jeweils geltenden Fassung, die Industriezucker, Industrieisoglukose oder Industrieinulinsirup im Sinne der Verordnung (EU) Nr. 1308/2013 zu Erzeugnissen, die im Anhang der Verordnung (EG) Nr. 967/2006 der Kommission vom 29. Juni 2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 318/2006 des Rates hinsichtlich der Nichtquotenerzeugung im Zuckersektor genannt sind, verarbeiten.
 
 ### § 3a — Anmeldung des Herstellungsbetriebes
 
@@ -105,6 +117,8 @@ Der Hersteller legt dem für ihn zuständigen Hauptzollamt vor der ersten Liefer
 
 3. die Zuckermenge, die von einem anderen Hersteller in der Gemeinschaft erzeugt und als Ersatz für den Industriezucker geliefert worden ist,
 
+für das vorangegangene Wirtschaftsjahr bis zum 31. Oktober mitzuteilen.
+
 ### § 5 — Werkverträge über die Herstellung von Zucker
 
 (1) Soll im Rahmen eines Werkvertrages hergestellter Zucker der Erzeugung des Auftraggebers zugerechnet werden, so ist dies unverzüglich nach Vertragsabschluss zu beantragen. Der Antrag ist
@@ -114,6 +128,8 @@ Der Hersteller legt dem für ihn zuständigen Hauptzollamt vor der ersten Liefer
 2. wenn einer der beteiligten Zuckerhersteller seinen Sitz in einem anderen Mitgliedstaat hat, in drei Stücken an das für den inländischen Zuckerhersteller zuständige Hauptzollamt und
 
 3. wenn ein Fall höherer Gewalt als Grund für den Werkvertrag anerkannt werden soll, in fünf Stücken an das für den Auftraggeber zuständige Hauptzollamt
+
+zu richten. Hat im Fall des Satzes 2 Nr. 3 nur der Verarbeiter nach Artikel 6 Absatz 3 der Verordnung (EG) Nr. 952/2006 seinen Sitz im Inland, so zeigt er den Vertragsabschluss lediglich dem für ihn zuständigen Hauptzollamt schriftlich an.
 
 (2) Die Entscheidung ergeht durch schriftlichen Bescheid. Für die Bekanntgabe der Bescheide gilt § 122 der Abgabenordnung sinngemäß. Mit der Verarbeitung darf nicht vor Bekanntgabe des Bescheides begonnen werden.
 

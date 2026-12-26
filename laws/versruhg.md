@@ -1,5 +1,4 @@
-# Gesetz über das Ruhen von Ansprüchen aus Sonder- und
-Zusatzversorgungssystemen
+# Gesetz über das Ruhen von Ansprüchen aus Sonder- und Zusatzversorgungssystemen
 
 **Abkürzung:** VersRuhG
 **Ausfertigungsdatum:** 1991-07-25

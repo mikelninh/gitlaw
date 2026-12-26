@@ -20,7 +20,25 @@
 
 1. die zu einem Erstinvestitionsvorhaben im Sinne des Absatzes 3 gehören und
 
-2. die mindestens fünf Jahre nach Beendigung des Erstinvestitionsvorhabens (Bindungszeitraum)a)zum Anlagevermögen eines Betriebs oder einer Betriebsstätte eines begünstigten Betriebs im Sinne des § 3 Abs. 1 des Anspruchsberechtigten im Fördergebiet gehören,b)in einer Betriebsstätte eines begünstigten Betriebs im Sinne des § 3 Abs. 1 des Anspruchsberechtigten im Fördergebiet verbleiben,c)in jedem Jahr zu nicht mehr als 10 Prozent privat genutzt werden. zum Anlagevermögen eines Betriebs oder einer Betriebsstätte eines begünstigten Betriebs im Sinne des § 3 Abs. 1 des Anspruchsberechtigten im Fördergebiet gehören, in einer Betriebsstätte eines begünstigten Betriebs im Sinne des § 3 Abs. 1 des Anspruchsberechtigten im Fördergebiet verbleiben, in jedem Jahr zu nicht mehr als 10 Prozent privat genutzt werden.
+2. die mindestens fünf Jahre nach Beendigung des Erstinvestitionsvorhabens (Bindungszeitraum)
+
+a) zum Anlagevermögen eines Betriebs oder einer Betriebsstätte eines begünstigten Betriebs im Sinne des § 3 Abs. 1 des Anspruchsberechtigten im Fördergebiet gehören,
+
+b) in einer Betriebsstätte eines begünstigten Betriebs im Sinne des § 3 Abs. 1 des Anspruchsberechtigten im Fördergebiet verbleiben,
+
+c) in jedem Jahr zu nicht mehr als 10 Prozent privat genutzt werden.
+
+Nicht begünstigt sind Luftfahrzeuge, Personenkraftwagen und geringwertige Wirtschaftsgüter im Sinne des § 6 Abs. 2 Satz 1 des Einkommensteuergesetzes. Der Bindungszeitraum verringert sich auf drei Jahre, wenn die beweglichen Wirtschaftsgüter in einem begünstigten Betrieb verbleiben, der zusätzlich die Begriffsdefinition für kleine und mittlere Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen (ABl. EU Nr. L 124 S. 36) im Zeitpunkt des Beginns des Erstinvestitionsvorhabens erfüllt. Für den Anspruch auf Investitionszulage ist es unschädlich, wenn das begünstigte Wirtschaftsgut
+
+1. innerhalb des Bindungszeitraums
+
+a) in das Anlagevermögen eines begünstigten Betriebs im Sinne des § 3 Abs. 1 eines mit dem Anspruchsberechtigten verbundenen Unternehmens im Fördergebiet übergeht oder
+
+b) in einem begünstigten Betrieb im Sinne des § 3 Abs. 1 eines mit dem Anspruchsberechtigten verbundenen Unternehmens im Fördergebiet verbleibt und
+
+2. innerhalb des Bindungszeitraums dem geförderten Erstinvestitionsvorhaben eindeutig zugeordnet bleibt.
+
+Ersetzt der Anspruchsberechtigte ein begünstigtes bewegliches Wirtschaftsgut wegen rascher technischer Veränderungen vor Ablauf des jeweils maßgebenden Bindungszeitraums durch ein neues abnutzbares bewegliches Wirtschaftsgut, ist Satz 1 Nr. 2 mit der Maßgabe anzuwenden, dass für die verbleibende Zeit des jeweils maßgebenden Bindungszeitraums das Ersatzwirtschaftsgut an die Stelle des begünstigten beweglichen Wirtschaftsguts tritt. Für die Einhaltung der Bindungsvoraussetzungen im Sinne des Satzes 1 Nr. 2 ist es unschädlich, wenn ein begünstigtes Wirtschaftsgut nach Ablauf seiner betriebsgewöhnlichen Nutzungsdauer und vor Ablauf des Bindungszeitraums aus dem Anlagevermögen ausscheidet. Als Privatnutzung im Sinne des Satzes 1 Nr. 2 Buchstabe c gilt auch die Verwendung von Wirtschaftsgütern, die zu einer verdeckten Gewinnausschüttung nach § 8 Abs. 3 des Körperschaftsteuergesetzes führt.
 
 (2) Begünstigte Investitionen sind auch die Anschaffung neuer Gebäude, Eigentumswohnungen, im Teileigentum stehender Räume und anderer Gebäudeteile, die selbständige unbewegliche Wirtschaftsgüter sind (Gebäude), bis zum Ende des Jahres der Fertigstellung sowie die Herstellung neuer Gebäude, soweit die Gebäude zu einem Erstinvestitionsvorhaben im Sinne des Absatzes 3 gehören und mindestens fünf Jahre nach dem Abschluss des Investitionsvorhabens in einem begünstigten Betrieb im Sinne des § 3 Abs. 1 verwendet werden. Im Fall der Anschaffung kann Satz 1 nur angewendet werden, wenn kein anderer Anspruchsberechtigter für das Gebäude Investitionszulage in Anspruch nimmt. Absatz 1 Satz 3 und 4 gilt entsprechend.
 
@@ -42,9 +60,43 @@
 
 1. Betriebe des verarbeitenden Gewerbes;
 
-2. Betriebe der folgenden produktionsnahen Dienstleistungen:a)Rückgewinnung,b)Bautischlerei und Bauschlosserei,c)Verlegen von Büchern und Zeitschriften; sonstiges Verlagswesen (ohne Software),d)Erbringung von Dienstleistungen der Informationstechnologie,e)Datenverarbeitung, Hosting und damit verbundene Tätigkeiten; Webportale,f)Ingenieurbüros für bautechnische Gesamtplanung,g)Ingenieurbüros für technische Fachplanung und Ingenieurdesign,h)technische, physikalische und chemische Untersuchung,i)Forschung und Entwicklung,j)Werbung und Marktforschung,k)Fotografie,l)Reparatur von Telekommunikationsgeräten; Rückgewinnung, Bautischlerei und Bauschlosserei, Verlegen von Büchern und Zeitschriften; sonstiges Verlagswesen (ohne Software), Erbringung von Dienstleistungen der Informationstechnologie, Datenverarbeitung, Hosting und damit verbundene Tätigkeiten; Webportale, Ingenieurbüros für bautechnische Gesamtplanung, Ingenieurbüros für technische Fachplanung und Ingenieurdesign, technische, physikalische und chemische Untersuchung, Forschung und Entwicklung, Werbung und Marktforschung, Fotografie, Reparatur von Telekommunikationsgeräten;
+2. Betriebe der folgenden produktionsnahen Dienstleistungen:
 
-3. folgende Betriebe des Beherbergungsgewerbes:a)Hotels, Gasthöfe und Pensionen,b)Erholungs- und Ferienheime,c)Jugendherbergen und Hütten,d)Campingplätze. Hotels, Gasthöfe und Pensionen, Erholungs- und Ferienheime, Jugendherbergen und Hütten, Campingplätze.
+a) Rückgewinnung,
+
+b) Bautischlerei und Bauschlosserei,
+
+c) Verlegen von Büchern und Zeitschriften; sonstiges Verlagswesen (ohne Software),
+
+d) Erbringung von Dienstleistungen der Informationstechnologie,
+
+e) Datenverarbeitung, Hosting und damit verbundene Tätigkeiten; Webportale,
+
+f) Ingenieurbüros für bautechnische Gesamtplanung,
+
+g) Ingenieurbüros für technische Fachplanung und Ingenieurdesign,
+
+h) technische, physikalische und chemische Untersuchung,
+
+i) Forschung und Entwicklung,
+
+j) Werbung und Marktforschung,
+
+k) Fotografie,
+
+l) Reparatur von Telekommunikationsgeräten;
+
+3. folgende Betriebe des Beherbergungsgewerbes:
+
+a) Hotels, Gasthöfe und Pensionen,
+
+b) Erholungs- und Ferienheime,
+
+c) Jugendherbergen und Hütten,
+
+d) Campingplätze.
+
+Die Zuordnung eines Betriebs zu dem verarbeitenden Gewerbe, den produktionsnahen Dienstleistungen und dem Beherbergungsgewerbe ist nach der vom Statistischen Bundesamt in 65189 Wiesbaden, Gustav-Stresemann-Ring 11, herausgegebenen Klassifikation der Wirtschaftszweige, Ausgabe 2008 (WZ 2008), vorzunehmen. Hat ein Betrieb Betriebsstätten innerhalb und außerhalb des Fördergebiets, gelten für die Einordnung des Betriebs in das verarbeitende Gewerbe, die produktionsnahen Dienstleistungen oder das Beherbergungsgewerbe alle Betriebsstätten im Fördergebiet als ein Betrieb.
 
 (2) § 2 Abs. 1 und 2 gilt für Erstinvestitionsvorhaben in Betriebsstätten in den in der Anlage 1 zu diesem Gesetz aufgeführten Teilen des Landes Berlin nur, wenn der anspruchsberechtigte begünstigte Betrieb im Sinne des Absatzes 1 im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für kleine und mittlere Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 erfüllt. § 2 Abs. 1 und 2 gilt nur, soweit die Förderfähigkeit in den sensiblen Sektoren, die in der Anlage 2 zu diesem Gesetz aufgeführt sind, nicht eingeschränkt oder von vornherein ausgeschlossen ist.
 
@@ -62,6 +114,8 @@
 
 5. nach dem 31. Dezember 2012 und vor dem 1. Januar 2014
 
+begonnen hat und die einzelne begünstigte Investition nach dem 31. Dezember 2009 und vor dem 1. Januar 2014 abgeschlossen wird oder nach dem 31. Dezember 2013 abgeschlossen wird, soweit vor dem 1. Januar 2014 Teilherstellungskosten entstanden oder im Fall der Anschaffung Teillieferungen erfolgt sind.
+
 (2) Ein Erstinvestitionsvorhaben ist begonnen, wenn mit der ersten hierzu gehörenden Einzelinvestition begonnen worden ist. Außer in den Fällen des § 2 Abs. 3 Nr. 5 ist der Grundstückserwerb nicht als Investitionsbeginn anzusehen. Die Investition ist in dem Zeitpunkt begonnen, in dem das Wirtschaftsgut bestellt oder mit seiner Herstellung begonnen worden ist. Gebäude gelten in dem Zeitpunkt als bestellt, in dem über ihre Anschaffung ein rechtswirksam abgeschlossener obligatorischer Vertrag oder ein gleichstehender Rechtsakt vorliegt. Als Beginn der Herstellung gilt bei Gebäuden der Abschluss eines der Ausführung zuzurechnenden Lieferungs- oder Leistungsvertrages oder die Aufnahme von Bauarbeiten. Investitionen sind in dem Zeitpunkt abgeschlossen, in dem die Wirtschaftsgüter angeschafft oder hergestellt sind.
 
 ### § 5 — Bemessungsgrundlage
@@ -70,11 +124,41 @@ Bemessungsgrundlage der Investitionszulage ist die Summe der Anschaffungs- und H
 
 ### § 6 — Höhe der Investitionszulage
 
+(1) Die Investitionszulage beträgt vorbehaltlich der Absätze 4 und 5 für begünstigte Investitionen eines Erstinvestitionsvorhabens
+
+| 1. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 | 12,5 Prozent, |
+| --- | --- | --- |
+| 2. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 1, wenn es sich um Investitionen in Betriebsstätten in den in der Anlage 1 zu diesem Gesetz aufgeführten Teilen des Landes Berlin handelt und der anspruchsberechtigte begünstigte Betrieb im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für mittlere Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 erfüllt, | 10 Prozent, |
+| 3. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 2 | 10 Prozent, |
+| 4. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 3 | 7,5 Prozent, |
+| 5. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 4 | 5 Prozent, |
+| 6. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 5 | 2,5 Prozent |
+
+der Bemessungsgrundlage.
+
+(2) Erfüllt der anspruchsberechtigte begünstigte Betrieb im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für kleine und mittlere Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003, erhöht sich die Investitionszulage vorbehaltlich der Absätze 3 bis 5 für den Teil der Bemessungsgrundlage, der auf Investitionen im Sinne des § 2 Abs. 1 entfällt, bei Erstinvestitionsvorhaben
+
+| 1. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 | auf 25 Prozent, |
+| --- | --- | --- |
+| 2. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 2 | auf 20 Prozent, |
+| 3. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 und 2 im Rahmen eines großen Investitionsvorhabens im Sinne der Leitlinien für staatliche Beihilfen mit regionaler Zielsetzung 2007–2013 (ABl. EU 2006 Nr. C 54 S. 13) in Betriebsstätten in den nicht in der Anlage 1 zu diesem Gesetz aufgeführten Teilen des Landes Berlin | auf 15 Prozent, |
+| 4. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 3 | auf 15 Prozent, |
+| 5. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 4 | auf 10 Prozent, |
+| 6. | im Sinne des § 4 Abs. 1 Satz 1 Nr. 5 | auf 5 Prozent |
+
+der Bemessungsgrundlage.
+
 (3) Abweichend von Absatz 2 erhöht sich die Investitionszulage in den in der Anlage 1 zu diesem Gesetz aufgeführten Teilen des Landes Berlin vorbehaltlich des Absatzes 5 für den Teil der Bemessungsgrundlage, der auf Investitionen im Sinne des § 2 Abs. 1 entfällt, bei Erstinvestitionsvorhaben
 
-1. im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 bis 3 auf 10 Prozent der Bemessungsgrundlage, wenn der anspruchsberechtigte begünstigte Betrieb im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für mittlere Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 erfüllt,
+1. im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 bis 3 auf 10 Prozent
 
-2. im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 auf 20 Prozent der Bemessungsgrundlage, wenn der anspruchsberechtigte begünstigte Betrieb im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für kleine Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 erfüllt.
+der Bemessungsgrundlage, wenn der anspruchsberechtigte begünstigte Betrieb im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für mittlere Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 erfüllt,
+
+2. im Sinne des § 4 Abs. 1 Satz 1 Nr. 1 auf 20 Prozent
+
+der Bemessungsgrundlage, wenn der anspruchsberechtigte begünstigte Betrieb im Zeitpunkt des Beginns des Erstinvestitionsvorhabens die Begriffsdefinition für kleine Unternehmen im Sinne der Empfehlung der Kommission vom 6. Mai 2003 erfüllt.
+
+(4) Bei Investitionen, die zu einem großen Investitionsvorhaben gehören, auf das der multisektorale Regionalbeihilferahmen für große Investitionsvorhaben vom 19. März 2002 (ABl. EG Nr. C 70 S. 8), zuletzt geändert durch die Mitteilung der Kommission vom 1. November 2003 (ABl. EU Nr. C 263 S. 3), oder die Leitlinien für staatliche Beihilfen mit regionaler Zielsetzung 2007–2013 anzuwenden sind, sind die Absätze 1 und 2 nur insoweit anzuwenden, als der jeweils beihilferechtlich geltende Regionalförderhöchstsatz durch die Gewährung von Investitionszulagen nicht überschritten wird.
 
 (5) Für Investitionen eines Erstinvestitionsvorhabens in Betriebsstätten in den in der Anlage 1 zu diesem Gesetz aufgeführten Teilen des Landes Berlin gelten die Absätze 1 bis 3 nur, soweit die Investitionszulage für ein Erstinvestitionsvorhaben den Betrag von 7,5 Millionen Euro nicht überschreitet. Eine höhere Investitionszulage kann nur dann festgesetzt werden, wenn eine Genehmigungsentscheidung der Kommission vor Festsetzung der Investitionszulage erteilt worden ist, in der eine höhere Beihilfeintensität festgelegt worden ist.
 
@@ -103,6 +187,8 @@ Bemessungsgrundlage der Investitionszulage ist die Summe der Anschaffungs- und H
 2. 11,25 Millionen Euro bei Erstinvestitionsvorhaben in Fördergebieten nach Artikel 87 Abs. 3 Buchstabe c des Vertrags zur Gründung der Europäischen Gemeinschaft mit 15 Prozent Beihilfehöchstintensität,
 
 3. 15 Millionen Euro bei Erstinvestitionsvorhaben in Fördergebieten nach Artikel 87 Abs. 3 Buchstabe c des Vertrags zur Gründung der Europäischen Gemeinschaft mit 20 Prozent Beihilfehöchstintensität.
+
+Die Investitionszulage ist in diesen Fällen erst festzusetzen, wenn die Kommission die höchstzulässige Beihilfeintensität festgelegt hat.
 
 (4) Die Investitionszulage für Investitionen in den in der Anlage 2 Nr. 2 und 5 aufgeführten sensiblen Sektoren Fischerei- und Aquakultur sowie Schiffbau ist bei der Kommission einzeln anzumelden und erst nach Genehmigung durch die Kommission festzusetzen. Die Investitionszulage für Investitionen in den in der Anlage 2 Nr. 1 und 4 aufgeführten sensiblen Sektoren Stahl- und Kunstfaserindustrie ist hingegen ausgeschlossen.
 
@@ -152,9 +238,31 @@ Das Bundesministerium der Finanzen wird ermächtigt, den Wortlaut dieses Gesetze
 
 ### Anlage 1 — (zu § 1 Abs. 2)
 
+(Fundstelle: BGBl. I 2008, 2355)
+
+Teile des Landes Berlin, die nach der Fördergebietskarte 2007-2013 (ABl. EU 2006 Nr. C 295 S. 6) zum D-Fördergebiet Deutschlands gehören:
+
 Verkehrszellen:
 
+| Bezirk Mitte (01) | 007 1; 011 1; 011 2 |
+| --- | --- |
+| Bezirk Friedrichshain-Kreuzberg (02) | 114 1 |
+| Bezirk Pankow (03) | 106 2; 107 2; 108 1; 157 1; 160 1; 161 3; 164 1 |
+| Bezirk Charlottenburg-Wilmersdorf (04) | 018 1; 025 3; 026 1; 041 1; 043 2; 048 1 |
+| Bezirk Spandau (05) | 027 2; 027 3; 027 4; 032 1; 032 2; 032 3; 032 4; 037 2; 038 1; 038 2; 039 1 |
+| Bezirk Steglitz-Zehlendorf (06) | 049 2; 050 2; 050 3; 052 2; 052 3; 062 1; 063 4; 064 3 |
+| Bezirk Tempelhof-Schöneberg (07) | 060 1; 070 2; 070 3; 070 4; 074 2 |
+| Bezirk Neukölln (08) | 079 2; 080 4; 080 6; 082 1; 082 2; 083 3 |
+| Bezirk Treptow-Köpenick (09) | 120 2; 124 1; 132 1; 138 1 |
+| Bezirk Marzahn-Hellersdorf (10) | 181 2; 182 1; 184 1; 184 2; 184 3; 188 1; 193 1; 194 1; 194 2 |
+| Bezirk Lichtenberg (11) | 147 1; 147 2; 149 1; 149 2; 152 1; 175 1 |
+| Bezirk Reinickendorf (12) | 089 3; 089 4; 089 5; 090 1; 091 2; 092 1; 092 2; 093 1; 093 2; 095 1 |
+
 ### Anlage 2 — (zu § 3 Abs. 2 Satz 2)
+
+(Fundstelle: BGBl. I 2008, 2355)
+
+Sensible Sektoren sind:
 
 1. Stahlindustrie (Multisektoraler Regionalbeihilferahmen für große Investitionsvorhaben vom 19. März 2002 in Verbindung mit Anhang B sowie Leitlinien für staatliche Beihilfen mit regionaler Zielsetzung 2007–2013 in Verbindung mit Anhang I),
 

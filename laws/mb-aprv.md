@@ -36,7 +36,15 @@
 
 2. einem Beauftragten der Schulverwaltung, wenn die Schule nach den Schulgesetzen eines Landes der staatlichen Aufsicht durch die Schulverwaltung untersteht,
 
-3. folgenden Fachprüfern:a)mindestens einem Arzt,b)mindestens einem an der Schule unterrichtenden Masseur und medizinischen Bademeister oder einem Diplom-Medizinpädagogen oder einem Medizinpädagogen mit einer abgeschlossenen Ausbildung als Physiotherapeut,c)weiteren an der Schule tätigen Unterrichtskräften entsprechend den zu prüfenden Fächern; mindestens einem Arzt, mindestens einem an der Schule unterrichtenden Masseur und medizinischen Bademeister oder einem Diplom-Medizinpädagogen oder einem Medizinpädagogen mit einer abgeschlossenen Ausbildung als Physiotherapeut, weiteren an der Schule tätigen Unterrichtskräften entsprechend den zu prüfenden Fächern; dem Prüfungsausschuß sollen diejenigen Fachprüfer angehören, die den Prüfling in dem Prüfungsfach überwiegend ausgebildet haben.
+3. folgenden Fachprüfern:
+
+a) mindestens einem Arzt,
+
+b) mindestens einem an der Schule unterrichtenden Masseur und medizinischen Bademeister oder einem Diplom-Medizinpädagogen oder einem Medizinpädagogen mit einer abgeschlossenen Ausbildung als Physiotherapeut,
+
+c) weiteren an der Schule tätigen Unterrichtskräften entsprechend den zu prüfenden Fächern;
+
+dem Prüfungsausschuß sollen diejenigen Fachprüfer angehören, die den Prüfling in dem Prüfungsfach überwiegend ausgebildet haben.
 
 (2) Die zuständige Behörde kann abweichend von Absatz 1 Nr. 1 einen dem Prüfungsausschuß angehörenden Beauftragten der Schulverwaltung zum Vorsitzenden bestellen.
 
@@ -66,6 +74,8 @@
 
 2. Prävention und Rehabilitation; Physiologie; Klassische Massagetherapie; Reflexzonentherapie.
 
+Der Prüfling hat in beiden Fächergruppen in jeweils einer Aufsichtsarbeit schriftlich gestellte Fragen zu beantworten. Die Aufsichtsarbeit in der Fächergruppe 1 dauert 120 Minuten, in der Fächergruppe 2 180 Minuten. Der schriftliche Teil der Prüfung ist an zwei Tagen durchzuführen. Die Aufsichtsführenden werden von der Schulleitung bestellt.
+
 (2) Die Aufgaben für die Aufsichtsarbeiten werden von dem Vorsitzenden des Prüfungsausschusses auf Vorschlag der Schule ausgewählt. Jede Aufsichtsarbeit ist von zwei Fachprüfern zu benoten. Aus den Noten der Fachprüfer bildet der Vorsitzende des Prüfungsausschusses die Note für die einzelne Aufsichtsarbeit als das arithmetische Mittel der Noten der einzelnen Fachprüfer sowie aus den Noten der beiden Aufsichtsarbeiten die Prüfungsnote für den schriftlichen Teil der Prüfung als das arithmetische Mittel der Noten der beiden Aufsichtsarbeiten unter Berücksichtigung ihres zeitlichen Umfangs. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 9 zuzuordnen. Der schriftliche Teil der Prüfung ist bestanden, wenn jede der beiden Aufsichtsarbeiten mindestens mit "ausreichend" benotet wird.
 
 ### § 6 — Mündlicher Teil der Prüfung
@@ -75,6 +85,8 @@
 1. Anatomie,
 
 2. Spezielle Krankheitslehre.
+
+Die Prüflinge werden einzeln oder in Gruppen bis zu fünf geprüft. Die Prüfung soll für den einzelnen Prüfling in jedem Fach nicht länger als 30 Minuten dauern.
 
 (2) Jedes Fach wird von zwei Fachprüfern abgenommen und benotet. Der Vorsitzende des Prüfungsausschusses ist berechtigt, am mündlichen Teil der Prüfung teilzunehmen; ihm steht kein Fragerecht zu. Aus den Noten der Fachprüfer bildet der Vorsitzende des Prüfungsausschusses die Note für das jeweilige Fach als das arithmetische Mittel der Noten der beiden Fachprüfer sowie die Prüfungsnote für den mündlichen Teil der Prüfung als das arithmetische Mittel der Noten der einzelnen Fächer. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 9 zuzuordnen. Der mündliche Teil der Prüfung ist bestanden, wenn jedes Fach mindestens mit "ausreichend" benotet wird.
 
@@ -88,6 +100,8 @@
 
 2. Übungsbehandlung im Rahmen der Massage und anderer physikalisch-therapeutischer Verfahren; Elektro-, Licht- und Strahlentherapie; Hydro-, Balneo-, Thermo- und Inhalationstherapie.
 
+Der Prüfling hat in jedem Fach der jeweiligen Fächergruppe fallbezogen seine Kenntnisse und Fertigkeiten nachzuweisen sowie sein Handeln zu erläutern und zu begründen. Die Prüflinge werden einzeln oder in Gruppen bis zu fünf am Patienten oder Probanden geprüft. Die Prüfung soll für den einzelnen Prüfling nicht länger als 20 Minuten je Fach dauern.
+
 (2) Der Prüfling hat weiterhin unter Aufsicht an einem Patienten oder, soweit ein Patient nicht zur Verfügung steht, an einer zugewiesenen Person mit vorgegebener Diagnose eine Behandlung nach vorheriger Befunderhebung und Behandlungsvorschlag durchzuführen und dabei nachzuweisen, daß er die im Unterricht erworbenen Kenntnisse und Fertigkeiten am Patienten umsetzen kann. Die Auswahl und die Zuweisung der Patienten erfolgt durch einen Fachprüfer nach § 3 Abs. 1 Nr. 3 im Einvernehmen mit den Patienten und dem für die Patienten verantwortlichen Arzt. Die Prüfung soll für den Prüfling nicht länger als 60 Minuten dauern.
 
 (3) Der praktische Teil der Prüfung wird in jedem einzelnen Fach der jeweiligen Fächergruppe des Absatzes 1 sowie im Falle des Absatzes 2 von zwei Fachprüfern, darunter mindestens einem Fachprüfer nach § 3 Abs. 1 Nr. 3 Buchstabe b abgenommen und benotet. Der Vorsitzende des Prüfungsausschusses ist berechtigt, am praktischen Teil der Prüfung teilzunehmen; ihm steht kein Fragerecht zu. Aus den Noten der Fachprüfer bildet der Vorsitzende des Prüfungsausschusses die Note für jede Fächergruppe des Absatzes 1 als das arithmetische Mittel der Noten der einzelnen Fachprüfer. Aus den Noten der Fachprüfer bildet der Vorsitzende des Prüfungsausschusses die Note für die Prüfung nach Absatz 2 als das arithmetische Mittel der Noten der einzelnen Fachprüfer. Aus den Noten der beiden Fächergruppen des Absatzes 1 und der Note für die Prüfung nach Absatz 2 bildet der Vorsitzende des Prüfungsausschusses die Prüfungsnote für den praktischen Teil der Prüfung als das arithmetische Mittel der Noten der beiden Fächergruppen des Absatzes 1 und der Note für die Prüfung nach Absatz 2. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 9 zuzuordnen. Der praktische Teil der Prüfung ist bestanden, wenn jede Fächergruppe des Absatzes 1 mindestens mit "ausreichend" und dabei kein Fach schlechter als "mangelhaft" sowie die Prüfung nach Absatz 2 mindestens mit "ausreichend" benotet werden.
@@ -97,6 +111,17 @@
 Über die Prüfung ist eine Niederschrift zu fertigen, aus der Gegenstand, Ablauf und Ergebnisse der Prüfung und etwa vorkommende Unregelmäßigkeiten hervorgehen.
 
 ### § 9 — Benotung von Leistungen in der staatlichen Prüfung
+
+Die in der staatlichen Prüfung erbrachten Leistungen werden wie folgt benotet:
+
+| Berechneter Zahlenwert | Note in Worten (Zahlenwert) | Notendefinition |
+| --- | --- | --- |
+| 1,00 bis 1,49 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 1,50 bis 2,49 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 2,50 bis 3,49 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 3,50 bis 4,49 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,50 bis 5,49 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 5,50 bis 6,00 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
 
 ### § 10 — Bestehen und Wiederholung der Prüfung
 
@@ -170,6 +195,8 @@ Liegen die Voraussetzungen nach § 2 Abs. 1 des Masseur- und Physiotherapeutenge
 
 2. Physikalisch-therapeutische Befundtechniken.
 
+Der mündliche Teil der Prüfung soll für den einzelnen Prüfling mindestens zehn und nicht länger als 45 Minuten dauern. Er wird von zwei Fachprüfern nach § 3 Absatz 1 Nummer 3 abgenommen und bewertet. Der mündliche Teil der Kenntnisprüfung ist erfolgreich abgeschlossen, wenn die Fachprüfer in einer Gesamtbetrachtung die Fächer nach Satz 1 Nummer 1 und 2 übereinstimmend mit „bestanden“ bewerten. Das Bestehen setzt mindestens voraus, dass die Leistung des Prüflings trotz ihrer Mängel noch den Anforderungen genügt. Kommen die Fachprüfer zu einer unterschiedlichen Bewertung, entscheidet der Vorsitzende des Prüfungsausschusses nach Rücksprache mit den Fachprüfern über das Bestehen. Der Vorsitzende des Prüfungsausschusses muss zu diesem Zweck während der Prüfung anwesend sein; ihm steht ein Fragerecht zu.
+
 (5) Für den praktischen Teil der Kenntnisprüfung gilt § 16a Absatz 3 Satz 2 bis 11 entsprechend.
 
 (6) Die Kenntnisprüfung soll mindestens zweimal jährlich angeboten werden und darf im mündlichen Teil sowie jedem Therapiegebiet, das Gegenstand der Prüfung war und nicht bestanden wurde, einmal wiederholt werden.
@@ -194,30 +221,363 @@ Liegen die Voraussetzungen nach § 2 Abs. 1 des Masseur- und Physiotherapeutenge
 
 ### Anlage 1 — (zu § 1 Abs. 1)
 
+Fundstelle des Originaltextes: BGBl. I 1994, 3777 - 3781
+
+| A | Theoretischer und praktischer Unterricht |  |
+| --- | --- | --- |
+|  |  | Stunden |
+| 1 | Berufs-, Gesetzes- und Staatskunde | 40 |
+| 1.1 | Berufskunde und Ethik, Geschichte des Berufs |  |
+| 1.2 | Das Gesundheitswesen in der Bundesrepublik Deutschland und internationale Zusammenarbeit im Gesundheitswesen einschließlich der Gesundheitsprogramme internationaler Organisationen wie insbesondere Weltgesundheitsorganisation und Europarat |  |
+| 1.3 | Aktuelle berufs- und gesundheitspolitische Fragen |  |
+| 1.4 | Masseur- und Physiotherapeutengesetz; gesetzliche Regelungen für die sonstigen Berufe des Gesundheitswesens und ihre Abgrenzung zueinander |  |
+| 1.5 | Arbeits- und berufsrechtliche Regelungen, soweit sie für die Berufsausübung von Bedeutung sind |  |
+| 1.6 | Unfallverhütung, Mutterschutz, Arbeitsschutz, Jugendhilfe, Jugendschutz |  |
+| 1.7 | Einführung in das Krankenhaus-, Seuchen-, Strahlenschutz-, Arznei- und Betäubungsmittelrecht |  |
+| 1.8 | Strafrechtliche, bürgerlich-rechtliche und öffentlichrechtliche Vorschriften, die bei der Berufsausübung von Bedeutung sind; Rechtsstellung des Patienten oder seiner Sorgeberechtigten |  |
+| 1.9 | Sozialpolitik einschließlich Einführung in die Systeme der sozialen Sicherung (Sozialversicherung, Sozialhilfe, Sozialstaatsangebote in der praktischen Realisierung) |  |
+| 1.10 | Die Grundlagen der staatlichen Ordnung in der Bundesrepublik Deutschland |  |
+| 2 | Anatomie | 240 |
+| 2.1 | Allgemeine Anatomie |  |
+| 2.1.1 | Begriffsbestimmung und anatomische Nomenklatur |  |
+| 2.1.2 | Achsen, Ebenen, Orientierungssystem |  |
+| 2.1.3 | Allgemeine Zytologie |  |
+| 2.1.4 | Allgemeine Histologie |  |
+| 2.1.5 | Aufbau des Skelettsystems und allgemeine Gelenklehre |  |
+| 2.2 | Funktionelle Anatomie des Bewegungssystems |  |
+| 2.2.1 | Allgemeine funktionelle Aspekte der Bewegungsorgane |  |
+| 2.2.2 | Palpation der Bewegungsorgane |  |
+| 2.2.3 | Spezielle funktionelle Aspekte des Schultergürtels und der oberen Extremitäten |  |
+| 2.2.4 | Spezielle funktionelle Aspekte des Beckens und der unteren Extremitäten |  |
+| 2.2.5 | Spezielle funktionelle Aspekte der Wirbelsäule und des Kopfes |  |
+| 2.3 | Anatomie der inneren Organe |  |
+| 2.3.1 | Überblick über die inneren Organe |  |
+| 2.3.2 | Herz-Kreislaufsystem |  |
+| 2.3.3 | Respirationssystem |  |
+| 2.3.4 | Blut- und Abwehrsystem |  |
+| 2.3.5 | Verdauungssystem |  |
+| 2.3.6 | Urogenitalsystem |  |
+| 2.3.7 | Endokrines System |  |
+| 2.4 | Anatomie des Nervensystems und der Sinnesorgane |  |
+| 2.4.1 | Einführung in das Nervensystem |  |
+| 2.4.2 | Makroskopische Anatomie des Nervensystems |  |
+| 2.4.3 | Zentrales Nervensystem |  |
+| 2.4.4 | Peripheres Nervensystem |  |
+| 2.4.5 | Vegetatives Nervensystem |  |
+| 2.4.6 | Funktionelle Anatomie des Nervensystems |  |
+| 2.4.7 | Anatomie der Sinnesorgane und der Haut |  |
+| 3 | Physiologie | 90 |
+| 3.1 | Herz-Kreislaufsystem |  |
+| 3.2 | Stoffwechsel |  |
+| 3.3 | Endokrines System |  |
+| 3.4 | Respirationssystem |  |
+| 3.5 | Nerven- und Sinnessystem |  |
+| 3.6 | Haltungs- und Bewegungssystem |  |
+| 3.7 | Physiologische Mechanismen der Infekt- und Immunabwehr |  |
+| 3.8 | Zusammenwirken der Systeme |  |
+| 4 | Allgemeine Krankheitslehre | 30 |
+| 4.1 | Pathologie der Zelle |  |
+| 4.2 | Krankheit und Krankheitsursachen |  |
+| 4.3 | Krankheitsverlauf und -symptome |  |
+| 4.4 | Entzündungen und Ödeme |  |
+| 4.5 | Degenerative Veränderungen |  |
+| 4.6 | Wachstum und seine Störungen, gutartige und bösartige Neubildungen |  |
+| 4.7 | Störungen der immunologischen Reaktionen |  |
+| 4.8 | Örtliche und allgemeine Kreislaufstörungen, Blutungen |  |
+| 4.9 | Störungen des Gasaustausches und der Sauerstoffversorgung |  |
+| 5 | Spezielle Krankheitslehre | 360 |
+| 5.1 | Innere Medizin |  |
+| 5.2 | Orthopädie/Traumatologie |  |
+| 5.3 | Chirurgie/Traumatologie |  |
+| 5.4 | Neurologie |  |
+| 5.5 | Psychiatrie |  |
+| 5.6 | Gynäkologie und Geburtshilfe |  |
+| 5.7 | Pädiatrie |  |
+| 5.8 | Dermatologie |  |
+| 5.9 | Geriatrie |  |
+| 5.10 | Rheumatologie |  |
+| 5.11 | Arbeitsmedizin |  |
+| 5.12 | Sportmedizin |  |
+| 6 | Hygiene | 30 |
+| 6.1 | Allgemeine Hygiene und Umweltschutz |  |
+| 6.2 | Persönliche Hygiene |  |
+| 6.3 | Bakteriologie, Virologie und Parasitologie |  |
+| 6.4 | Verhütung und Bekämpfung von Infektionen |  |
+| 6.5 | Desinfektion, Sterilisation |  |
+| 6.6 | Wasserhygiene |  |
+| 7 | Erste Hilfe und Verbandtechnik | 30 |
+| 7.1 | Allgemeines Verhalten bei Notfällen |  |
+| 7.2 | Erstversorgung von Verletzten |  |
+| 7.3 | Blutstillung und Wundversorgung |  |
+| 7.4 | Maßnahmen bei Schockzuständen und Wiederbelebung |  |
+| 7.5 | Versorgung von Knochenbrüchen |  |
+| 7.6 | Transport von Verletzten |  |
+| 7.7 | Verhalten bei Arbeitsunfällen |  |
+| 7.8 | Verbandtechniken |  |
+| 8 | Angewandte Physik und Biomechanik | 20 |
+| 8.1 | Einführung in die Grundlagen der Kinematik |  |
+| 8.2 | Einführung in die Grundlagen der Dynamik |  |
+| 8.3 | Einführung in die Grundlagen der Statik |  |
+| 9 | Sprache und Schrifttum | 20 |
+| 9.1 | Vortrag und Diskussion, Dokumentation |  |
+| 9.2 | Mündliche und schriftliche Berichterstattung |  |
+| 9.3 | Benutzung und Auswertung deutscher und fremdsprachlicher Fachliteratur |  |
+| 9.4 | Einführung in fachbezogene Terminologie |  |
+| 10 | Psychologie/Pädagogik/Soziologie | 60 |
+| 10.1 | Psychologie |  |
+| 10.1.1 | Der Mensch in seiner psychosomatischen Einheit |  |
+| 10.1.2 | Der Therapeut im Prozeß der Patientenführung, Einführung in die Persönlichkeitspsychologie |  |
+| 10.1.3 | Psychologische Probleme spezieller Patientengruppen, insbesondere akut Erkrankter, chronisch Kranker, Kranker mit infauster Prognose, Kinder, Psychische Besonderheiten Alterskranker und Behinderter |  |
+| 10.1.4 | Einführung in die Gruppendynamik im Therapieprozeß |  |
+| 10.1.5 | Gesprächsführung, Supervision |  |
+| 10.2 | Pädagogik |  |
+| 10.2.1 | Grundlagen der Pädagogik |  |
+| 10.2.2 | Einführung in die Sonderpädagogik |  |
+| 10.3 | Soziologie |  |
+| 10.3.1 | Grundlagen der Soziologie |  |
+| 10.3.2 | Soziales Umfeld - Krankheitserleben |  |
+| 10.3.3 | Soziale Stellung - Einfluß auf die Krankheitsentwicklung und -bewältigung |  |
+| 11 | Prävention und Rehabilitation | 20 |
+| 11.1 | Grundlagen und Stellung der Prävention |  |
+| 11.2 | Gesundheitsgerechtes Verhalten und Gesundheitsförderung |  |
+| 11.3 | Grundlagen der Rehabilitation |  |
+| 11.4 | Einrichtungen der Rehabilitation und ihrer Fachkräfte |  |
+| 11.5 | Medizinische, berufliche und soziale Rehabilitation |  |
+| 11.6 | Rehabilitationsplanung und -durchführung im interdisziplinären Team |  |
+| 12 | Bewegungserziehung | 30 |
+| 12.1 | Grundformen der Bewegung mit und ohne Gerät |  |
+| 12.2 | Bewegungserfahrung in bezug auf Raum, Zeit und Dynamik |  |
+| 12.3 | Kombinationen von Grundformen der Bewegungserziehung aus Gymnastik und Sport |  |
+| 13 | Physikalisch-therapeutische Befundtechniken | 60 |
+| 13.1 | Einführung in die Befunderhebung |  |
+| 13.2 | Techniken der Befunderhebung |  |
+| 14 | Klassische Massagetherapie | 300 |
+| 14.1 | Geschichte und Grundlagen der Massagetherapie |  |
+| 14.2 | Technik und Wirkung der Griffe |  |
+| 14.3 | Wirkungen der klassischen Massagetherapie |  |
+| 14.4 | Sicht- und Tastbefund |  |
+| 14.5 | Klassische Massagetherapie in Verbindung mit anderen physikalisch-therapeutischen Verfahren |  |
+| 14.6 | Indikationen nach Krankheitsbildern, Kontraindikationen |  |
+| 14.7 | Behandlungsdauer, -intervalle und -intensität |  |
+| 15 | Reflexzonentherapie | 150 |
+| 15.1 | Techniken und Wirkungen der Reflexzonentherapie |  |
+| 15.2 | Entstehung von Reflexzonen in Haut, Bindegewebe und Muskulatur und ihre Störungen |  |
+| 15.3 | Sicht- und Tastbefund |  |
+| 15.4 | Reflexzonentherapie in Verbindung mit anderen physikalisch-therapeutischen Verfahren |  |
+| 15.5 | Indikationen nach Krankheitsbildern, Kontraindikationen |  |
+| 15.6 | Behandlungsdauer, -intervalle und -intensität |  |
+| 16 | Sonderformen der Massagetherapie | 200 |
+| 16.1 | Grundlage der manuellen Lymphdrainage/Komplexe physikalische Entstauungstherapie |  |
+| 16.2 | Unterwasserdruckstrahlmasse |  |
+| 16.3 | Colon-, Periost- und Segmenttherapie |  |
+| 16.4 | Tiefenfriktion |  |
+| 16.5 | Sportmassage |  |
+| 16.6 | Fußreflexzonentherapie |  |
+| 16.7 | Apparative Massagetechniken, insbesondere Stäbchen, Saugwelle, Vibrationsgeräte |  |
+| 16.8 | Sonstige Massagetechniken |  |
+| 16.9 | Indikationen nach Krankheitsbildern, Kontraindikationen |  |
+| 16.10 | Behandlungsdauer, -intervalle und -intensität |  |
+| 16.11 | Sonderformen der Massagetherapie in Verbindung mit anderen physikalisch-therapeutischen Verfahren |  |
+| 17 | Übungsbehandlung im Rahmen der Massage und anderer physikalisch-therapeutischer Verfahren | 150 |
+| 17.1 | Aufgaben der Masseure und medizinischen Bademeister im Rahmen der Übungsbehandlung |  |
+| 17.2 | Grundlagen der Übungsbehandlung, Befundaufnahme |  |
+| 17.3 | Techniken und Wirkungen der passiven und aktiven Übungsbehandlung |  |
+| 17.4 | Indikationen nach Krankheitsbildern, Kontraindikationen |  |
+| 17.5 | Übungsbehandlung in Verbindung mit anderen physikalisch-therapeutischen Verfahren |  |
+| 18 | Elektro-, Licht- und Strahlentherapie | 150 |
+| 18.1 | Physikalische und physiologische Grundlagen der Elektro-, Licht- und Strahlentherapie |  |
+| 18.2 | Elektrotherapie |  |
+| 18.2.1 | Stromformen (Niederfrequenz, Mittelfrequenz, Hochfrequenz) |  |
+| 18.2.2 | Ultraschalltherapie |  |
+| 18.2.3 | Hydroelektrische Bäder |  |
+| 18.2.4 | Iontophorese |  |
+| 18.2.5 | Elektrodiagnostik |  |
+| 18.3 | Lichttherapie, UV-Bestrahlungen |  |
+| 18.4 | Strahlentherapie |  |
+| 18.5 | Indikationen nach Krankheitsbildern, Kontraindikationen |  |
+| 18.6 | Behandlungsdauer, -intervalle und -intensität |  |
+| 18.7 | Sicherheitsvorschriften für den Gebrauch elektromedizinischer Geräte |  |
+| 18.8 | Elektro-, Licht- und Strahlentherapie in Verbindung mit anderen physikalisch-therapeutischen Verfahren |  |
+| 19 | Hydro-, Balneo-, Thermo- und Inhalationstherapie | 150 |
+| 19.1 | Physikalische und physiologische Grundlagen |  |
+| 19.2 | Hydrotherapeutische Anwendungen und ihre Wirkungen, insbesondere Kneippsche Verfahren |  |
+| 19.3 | Medizinische Bäder mit festen, flüssigen und gasförmigen medizinischen Zusätzen |  |
+| 19.4 | Spezielle Verfahren der Bäderheilkunde und ihre Wirkungen |  |
+| 19.5 | Wärmetherapie mit gestrahlter und geleiteter Wärme |  |
+| 19.6 | Wärmepackungen und Wärmekompressen |  |
+| 19.7 | Kryotherapie |  |
+| 19.8 | Indikationen nach Krankheitsbildern, Kontraindikationen |  |
+| 19.9 | Behandlungsdauer, -intervalle und -intensität |  |
+| 19.10 | Grundlagen der Kurort- und Klimatherapie |  |
+| 19.11 | Grundlagen der Inhalationstherapie |  |
+| 19.12 | Hydro-, Balneo-, Thermo- und Inhalationstherapie in Verbindung mit anderen physikalisch-therapeutischen Verfahren |  |
+| Zur Verteilung auf die Fächer 1 bis 19 | 100 |  |
+| Stundenzahl insgesamt | 2.230 |  |
+| B | Praktische Ausbildung für Masseure und medizinische Bademeister |  |
+| Praktische Ausbildung in Krankenhäusern oder anderen geeigneten medizinischen Einrichtungen: |  |  |
+| 1. | Klassische Massagetherapie |  |
+| 2. | Reflexzonentherapie |  |
+| 3. | Sonderformen der Massagetherapie |  |
+| 4. | Übungsbehandlung im Rahmen der Massage und anderer physikalisch-therapeutischer Verfahren |  |
+| 5. | Elektro-, Licht- und Strahlentherapie |  |
+| 6. | Hydro-, Balneo-, Thermo- und Inhalationstherapie |  |
+| Mindeststunden | 800 |  |
+
 ### Anlage 2 — (zu § 1 Abs. 3)
+
+(Fundstelle des Originaltextes: BGBl. I 1994, 3782)
+
+.............................................. (Bezeichnung der Schule)
+
+Bescheinigung über die Teilnahme am Lehrgang in der Massage
+
+Name, Vorname ............................................................................... Geburtsdatum Geburtsort ............................................................................... hat in der Zeit vom ............................... bis .......................
+
+regelmäßig und mit Erfolg an dem theoretischen und praktischen Unterricht und der praktischen Ausbildung für Masseure und medizinische Bademeister gemäß § 4 Abs. 1 und 2/§ 18 Satz 1 *) des Masseur- und Physiotherapeutengesetzes teilgenommen.
+
+Die Ausbildung ist - nicht - über die nach dem Masseur- und Physiotherapeutengesetz zulässigen Fehlzeiten hinaus - um ....... Tage *) - unterbrochen worden.
+
+Ort, Datum ................................... (Stempel) ................................... (Unterschrift(en) der Schulleitung) ........... *) Nichtzutreffendes streichen
 
 ### Anlage 3 — (zu § 1 Abs. 6)
 
+(Fundstelle des Originaltextes: BGBl. I 1994, 3783)
+
+....................................... (Bezeichnung der Einrichtung)
+
+Bescheinigung über die Ableistung der praktischen Tätigkeit
+
+Name, Vorname ............................................................................... Geburtsdatum Geburtsort ............................................................................... ist in der Zeit vom ........................ bis ..............................
+
+im Rahmen der Ausbildung für Masseure und medizinische Bademeister nach § 7 Abs. 1 des Masseur- und Physiotherapeutengesetzes erfolgreich als Praktikant tätig gewesen.
+
+Die praktische Tätigkeit ist - nicht - über die nach dem Masseur- und Physiotherapeutengesetz zulässigen Fehlzeiten hinaus - um ...... Tage *) - unterbrochen worden.
+
+Ort, Datum .................................... (Stempel) .................................... ......................................... (Unterschrift(en) der Leitung) (Unterschrift des Masseurs und medizinischen Bademeisters, Krankengymnasten oder Physiotherapeuten) ........... *) Nichtzutreffendes streichen
+
 ### Anlage 4 — (zu § 10 Abs. 2)
+
+(Fundstelle des Originaltextes: BGBl. I 1994, 3784)
+
+Der Vorsitzende des Prüfungsausschusses
+
+Zeugnis über die staatliche Prüfung für Masseure und medizinische Bademeister
+
+Name, Vorname ............................................................................... Geburtsdatum Geburtsort ............................................................................... hat am ...................... die staatliche Prüfung nach § 4 Abs. 2 Satz 2 des Masseur- und Physiotherapeutengesetzes vor dem staatlichen Prüfungsausschuß bei der ...................................................... in ....................... bestanden.
+
+Sie/Er hat folgende Prüfungsnoten erhalten: 1. im schriftlichen Teil der Prüfung "..............." 2. im mündlichen Teil der Prüfung "..............." 3. im praktischen Teil der Prüfung "..............."
+
+Ort, Datum ............................................ (Siegel) ............................................ (Unterschrift des Vorsitzenden des Prüfungsausschusses)
 
 ### Anlage 5 — (zu § 15)
 
+(Fundstelle des Originaltextes: BGBl. I 1994, 3785)
+
+Urkunde über die Erlaubnis zur Führung der Berufsbezeichnung
+
+"......................................................"
+
+Name, Vorname ............................................................................... geboren am in ...............................................................................
+
+erhält auf Grund des Masseur- und Physiotherapeutengesetzes mit Wirkung vom heutigen Tage die Erlaubnis, die Berufsbezeichnung
+
+"......................................................"
+
+zu führen.
+
+Ort, Datum ..................................... (Siegel) ..................................... (Unterschrift)
+
 ### Anlage 5a — (zu § 16a Absatz 2)
+
+(Fundstelle: BGBl. I 2016, 932)
+
+................................................................................. (Bezeichnung der Einrichtung)
+
+Bescheinigung über die Teilnahme am Anpassungslehrgang
 
 Name, Vorname
 
+.................................................................................
+
 Geburtsdatum Geburtsort
 
+..................................................................................
+
+hat in der Zeit vom ........................................bis ............................................ regelmäßig an dem nach § 16a Absatz 2 der Ausbildungs- und Prüfungsverordnung für Masseure und medizinische Bademeister von der zuständigen Behörde vorgeschriebenen Anpassungslehrgang teilgenommen.
+
 Ort, Datum
+
+................................................................ (Stempel)
+
+............................................................................... Unterschrift(en) der Einrichtung
 
 ### Anlage 5b — (zu § 16a Absatz 3)
 
+(Fundstelle: BGBl. I 2016, 932)
+
+Die/Der Vorsitzende des Prüfungsausschusses
+
+Bescheinigung über die staatliche Eignungsprüfung für
+
+|  | .............................................................................................................................................. |
+| --- | --- |
+
 Name, Vorname
+
+.............................................................................................................................................................................
 
 Geburtsdatum Geburtsort
 
+.............................................................................................................................................................................
+
+hat am ................................................................................................ die staatliche Eignungsprüfung nach § 16a Absatz 3 der Ausbildungs- und Prüfungsverordnung für Masseure und medizinische Bademeister bestanden/nicht bestanden*.
+
+| * Nichtzutreffendes streichen. |  |
+| --- | --- |
+
 Ort, Datum
+
+...................................................................................................................... (Siegel)
+
+................................................................................................................................... (Unterschrift(en) der/des Vorsitzenden des Prüfungsausschusses)
 
 ### Anlage 6 — (zu § § 16b Absatz 2)
 
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| --- | --- |
+| (Bezeichnung der Einrichtung) |  |
+| Bescheinigung über die Teilnahme am Anpassungslehrgang |  |
+| Name, Vorname |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Geburtsdatum | Geburtsort |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| hat in der Zeit vom . . . . . . . . . . bis . . . . . . . . . . regelmäßig an dem nach § 16b Absatz 2 der Ausbildungs- und Prüfungsverordnung für Masseure und medizinische Bademeister von der zuständigen Behörde vorgeschriebe- nen Anpassungslehrgang teilgenommen. |  |
+| Das Abschlussgespräch hat sie/er bestanden/nicht bestanden. |  |
+| Ort, Datum |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | (Stempel) |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Unterschrift(en) der Einrichtung |  |
+| Ort, Datum |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | (Stempel) |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Unterschrift(en) der Personen nach § 16b Absatz 2 Satz 7 |  |
+
+Nicht Zutreffendes streichen.
+
 ### Anlage 7 — (zu § § 16b Absatz 7)
+
+| Die/der Vorsitzende des Prüfungsausschusses |  |
+| --- | --- |
+| Bescheinigung über die staatliche Kenntnisprüfung für |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Name, Vorname |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| Geburtsdatum | Geburtsort |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+| hat am . . . . . . . . . . die staatliche Kenntnisprüfung nach § 16b Absatz 3 der Ausbildungs- und Prüfungsverordnung für Masseure und medizinische Bademeister bestanden/nicht bestanden. |  |
+| Ort, Datum |  |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | (Siegel) |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| (Unterschrift(en) der/des Vorsitzenden des Prüfungsausschusses) |  |
+
+Nicht Zutreffendes streichen.

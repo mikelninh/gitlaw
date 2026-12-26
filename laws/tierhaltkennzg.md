@@ -22,31 +22,31 @@
 
 Im Sinne dieses Gesetzes ist oder sind:
 
-1.
+1. Haltungseinrichtungen: Gebäude und Räume (Ställe) oder Behältnisse sowie sonstige Einrichtungen zur dauerhaften Unterbringung von Tieren;
 
-2.
+2. tierhaltender Betrieb: eine aus einer oder mehreren Haltungseinrichtungen bestehende örtliche und wirtschaftliche Einheit zur Haltung von Tieren;
 
-3.
+3. Inhaber des tierhaltenden Betriebs: die natürliche oder juristische Person, für deren Rechnung und in deren Namen der tierhaltende Betrieb bewirtschaftet wird und die rechtlich und wirtschaftlich für den tierhaltenden Betrieb verantwortlich ist;
 
-4.
+4. maßgeblicher Haltungsabschnitt: zeitlich begrenzter Abschnitt der Haltung von Tieren, in dem die Haltung stattgefunden hat, die für die Kennzeichnung der Haltungsform entscheidend ist;
 
-5.
+5. Lebensmittel: Lebensmittel im Sinne des Artikels 2 der Verordnung (EG) Nr. 178/2002;
 
-6.
+6. Lebensmittelunternehmer: Lebensmittelunternehmer im Sinne des Artikels 3 Nummer 3 der Verordnung (EG) Nr. 178/2002;
 
-7.
+7. Inverkehrbringen: Inverkehrbringen im Sinne des Artikels 3 Nummer 8 der Verordnung (EG) Nr. 178/2002;
 
-8.
+8. Endverbraucher: Endverbraucher im Sinne des Artikels 3 Nummer 18 der Verordnung (EG) Nr. 178/2002;
 
-9.
+9. vorverpacktes Lebensmittel: vorverpacktes Lebensmittel im Sinne des Artikels 2 Absatz 2 Buchstabe e der Verordnung (EU) Nr. 1169/2011;
 
-10.
+10. Kennzeichnung: Kennzeichnung im Sinne des Artikels 2 Absatz 2 Buchstabe j der Verordnung (EU) Nr. 1169/2011;
 
-11.
+11. Hauptsichtfeld: Hauptsichtfeld im Sinne des Artikels 2 Absatz 2 Buchstabe l der Verordnung (EU) Nr. 1169/2011;
 
-12.
+12. Etikett: Etikett im Sinne des Artikels 2 Absatz 2 Buchstabe i der Verordnung (EU) Nr. 1169/2011;
 
-13.
+13. Lesbarkeit: Lesbarkeit im Sinne des Artikels 2 Absatz 2 Buchstabe m der Verordnung (EU) Nr. 1169/2011.
 
 ## Unterabschnitt 1: Vorgaben zur Kennzeichnung
 
@@ -58,39 +58,39 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (3) Absatz 1 gilt nicht für Lebensmittel tierischen Ursprungs, die
 
-1.
+1. von Tieren gewonnen wurden, die im Ausland
 
-a)
+a) während des maßgeblichen Haltungsabschnitts gehalten wurden,
 
-b)
+b) geschlachtet wurden oder
 
-c)
+c) zerlegt wurden, oder
 
-2.
+2. im Ausland
 
-a)
+a) hergestellt wurden oder
 
-b)
+b) behandelt wurden.
 
 ### § 4 — Haltungsformen
 
 (1) Die Haltungsformen, die bei der Kennzeichnung nach § 3 Absatz 1 verwendet werden, sind:
 
-1.
+1. Stall,
 
-2.
+2. Stall+Platz,
 
-3.
+3. Frischluftstall,
 
-4.
+4. Auslauf/Weide und
 
-5.
+5. Bio.
 
 (2) Die Haltung von Tieren nach Anlage 2 ist den Haltungsformen Stall, Stall+Platz, Frischluftstall und Auslauf/Weide zuzuordnen, wenn sie
 
-1.
+1. den Anforderungen der entsprechenden Haltungsform in Anlage 4 entspricht oder
 
-2.
+2. Anforderungen erfüllt, die mit den Anforderungen der entsprechenden Haltungsform in Anlage 4 vergleichbar sind.
 
 (3) Die Haltung von Tieren nach Anlage 2 ist der Haltungsform Bio zuzuordnen, wenn die Haltung der Tiere nach Artikel 35 Absatz 1 Satz 1 der Verordnung (EU) 2018/848 zertifiziert ist.
 
@@ -98,11 +98,13 @@ b)
 
 (1) Bei der Kennzeichnung nach § 3 Absatz 1 darf keine andere Bezeichnung verwendet werden als die der nach § 4 Absatz 2 und 3 zugeordneten Haltungsform, in der die Tiere im maßgeblichen Haltungsabschnitt nach § 3 Absatz 2 Satz 1 gehalten wurden.
 
-(2) Abweichend von Absatz 1 darf die Bezeichnung der Haltungsform Bio nur dann verwendet werden, wenn das in Verkehr gebrachte Lebensmittel auch nach Artikel 30 Absatz 1 der Verordnung (EU) 2018/848 gekennzeichnet wird. Die Bezeichnung der Haltungsform Bio darf nicht verwendet werden, wenn Im Fall des Satzes 2 ist das Lebensmittel mit der Haltungsform Auslauf/Weide zu kennzeichnen.
+(2) Abweichend von Absatz 1 darf die Bezeichnung der Haltungsform Bio nur dann verwendet werden, wenn das in Verkehr gebrachte Lebensmittel auch nach Artikel 30 Absatz 1 der Verordnung (EU) 2018/848 gekennzeichnet wird. Die Bezeichnung der Haltungsform Bio darf nicht verwendet werden, wenn
 
-1.
+1. der Lebensmittelunternehmer auf eine Kennzeichnung nach Artikel 30 Absatz 1 Satz 1 der Verordnung (EU) 2018/848 verzichtet oder
 
-2.
+2. das Lebensmittel nicht nach Artikel 30 Absatz 2, 3 Unterabsatz 1 oder Absatz 4 der Verordnung (EU) 2018/848 gekennzeichnet werden darf.
+
+Im Fall des Satzes 2 ist das Lebensmittel mit der Haltungsform Auslauf/Weide zu kennzeichnen.
 
 ### § 6 — Allgemeine Anforderungen an die Kennzeichnung
 
@@ -114,23 +116,29 @@ Die Kennzeichnung nach § 3 Absatz 1 ist leicht zugänglich, deutlich, gut sicht
 
 (2) Die Kennzeichnung hat sich nach der Maßgabe des Musters und der technischen Beschreibung der Anlage 5 zu richten.
 
-(3) Wird ein Lebensmittel aus mehreren Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt oder enthält eine Verpackung mehrere Lebensmittel, die aus Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt wurden, so ist das Lebensmittel oder die Verpackung mit der Haltungsform „Stall“ zu kennzeichnen, wenn Im Falle von Satz 1 hat sich die Kennzeichnung nach Absatz 2 zu richten. Soweit ein Lebensmittel aus mehreren Lebensmitteln aus unterschiedlichen Tierarten hergestellt wurde oder eine Verpackung Lebensmittel von unterschiedlichen Tierarten enthält, hat die Kennzeichnung sich nach Maßgabe des Musters und der technischen Beschreibung der Anlage 6 zu richten.
+(3) Wird ein Lebensmittel aus mehreren Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt oder enthält eine Verpackung mehrere Lebensmittel, die aus Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt wurden, so ist das Lebensmittel oder die Verpackung mit der Haltungsform „Stall“ zu kennzeichnen, wenn
 
-1.
+1. ein Anteil von mindestens 80 Prozent des gesamten Lebensmittels entsprechend der Loszusammensetzung oder der in der Verpackung enthaltenen Lebensmittel der Haltungsform „Stall“ zugeordnet ist und
 
-2.
+2. ein Anteil von insgesamt nicht mehr als 20 Prozent am gesamten Lebensmittel entsprechend der Loszusammensetzung oder der Lebensmittel, die in der Verpackung enthalten sind, nicht gekennzeichnet ist oder den Haltungsformen „Stall+Platz“, „Frischluftstall“ oder „Auslauf/Weide“ zugeordnet ist.
 
-(4) Wird ein Lebensmittel aus mehreren Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt oder enthält eine Verpackung mehrere Lebensmittel, die aus Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt wurden, so ist das Lebensmittel oder die Verpackung mit der Haltungsform „Stall+Platz“ zu kennzeichnen, wenn Absatz 3 Satz 2 und 3 gilt entsprechend.
+Im Falle von Satz 1 hat sich die Kennzeichnung nach Absatz 2 zu richten. Soweit ein Lebensmittel aus mehreren Lebensmitteln aus unterschiedlichen Tierarten hergestellt wurde oder eine Verpackung Lebensmittel von unterschiedlichen Tierarten enthält, hat die Kennzeichnung sich nach Maßgabe des Musters und der technischen Beschreibung der Anlage 6 zu richten.
 
-1.
+(4) Wird ein Lebensmittel aus mehreren Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt oder enthält eine Verpackung mehrere Lebensmittel, die aus Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt wurden, so ist das Lebensmittel oder die Verpackung mit der Haltungsform „Stall+Platz“ zu kennzeichnen, wenn
 
-2.
+1. ein Anteil von mindestens 80 Prozent des gesamten Lebensmittels entsprechend der Loszusammensetzung oder der in der Verpackung enthaltenen Lebensmittel der Haltungsform „Stall+Platz“ zugeordnet ist und
 
-(5) Wird ein Lebensmittel aus mehreren Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt oder enthält eine Verpackung mehrere Lebensmittel, die aus Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt wurden, so ist das Lebensmittel oder die Verpackung mit der Haltungsform „Frischluftstall“ zu kennzeichnen, wenn Absatz 3 Satz 2 und 3 gilt entsprechend.
+2. ein Anteil von insgesamt nicht mehr als 20 Prozent am gesamten Lebensmittel entsprechend der Loszusammensetzung oder der Lebensmittel, die in der Verpackung enthalten sind, den Haltungsformen „Frischluftstall“ oder „Auslauf/Weide“ zugeordnet ist.
 
-1.
+Absatz 3 Satz 2 und 3 gilt entsprechend.
 
-2.
+(5) Wird ein Lebensmittel aus mehreren Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt oder enthält eine Verpackung mehrere Lebensmittel, die aus Lebensmitteln tierischen Ursprungs von Tieren einer in Anlage 2 genannten Tierart hergestellt wurden, so ist das Lebensmittel oder die Verpackung mit der Haltungsform „Frischluftstall“ zu kennzeichnen, wenn
+
+1. ein Anteil von mindestens 80 Prozent des gesamten Lebensmittels entsprechend der Loszusammensetzung oder der in der Verpackung enthaltenen Lebensmittel der Haltungsform „Frischluftstall“ zugeordnet ist und
+
+2. ein Anteil von insgesamt nicht mehr als 20 Prozent am gesamten Lebensmittel entsprechend der Loszusammensetzung oder der Lebensmittel, die in der Verpackung enthalten sind, der Haltungsform „Auslauf/Weide“ zugeordnet ist.
+
+Absatz 3 Satz 2 und 3 gilt entsprechend.
 
 (6) Das Weglassen oder Hinzufügen von Bestandteilen oder sonstige Änderungen der Kennzeichnung sind verboten. Satz 1 gilt nicht, sofern ein in § 11 genannter Fall vorliegt.
 
@@ -146,67 +154,75 @@ Abweichend von § 7 Absatz 2 kann die verpflichtende Kennzeichnung nach § 3 Abs
 
 (3) Im Fall des Absatzes 2 muss bei den Lebensmitteln oder in einem Aushang in der Verkaufsstätte an gut sichtbarer Stelle
 
-1.
+1. eine allgemeine schriftliche oder elektronische Darstellung der Haltungsformen bereitgestellt werden oder
 
-2.
+2. deutlich und gut lesbar in deutscher Sprache darauf hingewiesen werden, dass eine allgemeine schriftliche oder elektronische Darstellung der Haltungsformen dem Endverbraucher auf Anforderung zur Ansicht zur Verfügung gestellt wird.
 
 ### § 10 — Kennzeichnung im Fernabsatz
 
 Wird ein nach § 3 Absatz 1 kennzeichnungspflichtiges Lebensmittel durch den Einsatz von Fernkommunikationstechniken zur Abgabe an den Endverbraucher angeboten, so muss die Kennzeichnung zusätzlich
 
-1.
+1. auf dem Trägermaterial des Fernabsatzgeschäfts erscheinen oder
 
-2.
+2. so bereitgestellt werden, dass
 
-a)
+a) sie leicht und dauerhaft zugänglich ist,
 
-b)
+b) sie vollständig und übersichtlich ist,
 
-c)
+c) dem Endverbraucher keine zusätzlichen Kosten auferlegt werden und
 
-d)
+d) der Endverbraucher ausreichend Zeit hat, sämtliche in der Kennzeichnung enthaltenen Informationen zur Kenntnis nehmen zu können, um eine Kaufentscheidung treffen zu können.
 
 ### § 11 — Sonderfälle der Kennzeichnung
 
-(1) Enthält ein nach § 3 Absatz 1 kennzeichnungspflichtiges Lebensmittel, das aus mehreren kennzeichnungspflichtigen Lebensmitteln hergestellt wurde, die entsprechend der Loszusammensetzung abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1 so sind die Anteile der einzelnen Haltungsformen am gesamten Lebensmittel bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt I anzugeben. Der jeweilige Anteil der Haltungsformen am gesamten Lebensmittel ist in Schritten zu je 5 Prozent ohne Dezimalstellen kaufmännisch gerundet anzugeben. § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
+(1) Enthält ein nach § 3 Absatz 1 kennzeichnungspflichtiges Lebensmittel, das aus mehreren kennzeichnungspflichtigen Lebensmitteln hergestellt wurde, die entsprechend der Loszusammensetzung abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1
 
-1.
+1. einen Anteil von weniger als 80 Prozent Lebensmittel, die der Haltungsform „Stall“ zugeordnet sind,
 
-2.
+2. einen Anteil von weniger als 80 Prozent Lebensmittel, die der Haltungsform „Stall+Platz“ zugeordnet sind,
 
-3.
+3. einen Anteil von weniger als 80 Prozent Lebensmittel, die der Haltungsform „Frischluftstall“ zugeordnet sind oder
 
-4.
+4. einen Anteil von weniger als 100 Prozent Lebensmittel, die der Haltungsform „Auslauf/Weide“ zugeordnet sind,
 
-(2) Enthält ein Lebensmittel, das aus mehreren Lebensmitteln hergestellt wurde, einen Anteil nicht gekennzeichneter Lebensmittel und entsprechend der Loszusammensetzung abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1 so sind die Anteile der einzelnen Haltungsformen sowie der nicht gekennzeichnete Anteil am gesamten Lebensmittel bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt II anzugeben. Absatz 1 Satz 2, § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
+so sind die Anteile der einzelnen Haltungsformen am gesamten Lebensmittel bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt I anzugeben. Der jeweilige Anteil der Haltungsformen am gesamten Lebensmittel ist in Schritten zu je 5 Prozent ohne Dezimalstellen kaufmännisch gerundet anzugeben. § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
 
-1.
+(2) Enthält ein Lebensmittel, das aus mehreren Lebensmitteln hergestellt wurde, einen Anteil nicht gekennzeichneter Lebensmittel und entsprechend der Loszusammensetzung abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1
 
-2.
+1. einen Anteil von weniger als 80 Prozent Lebensmittel, die der Haltungsform „Stall“ zugeordnet sind,
 
-3.
+2. einen Anteil von weniger als 80 Prozent Lebensmittel, die der Haltungsform „Stall+Platz“ zugeordnet sind,
 
-4.
+3. einen Anteil von weniger als 80 Prozent Lebensmittel, die der Haltungsform „Frischluftstall“ zugeordnet sind oder
 
-(3) Sind in einer Verpackung mehrere nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel enthalten und sind diese Lebensmittel abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1 so sind die Anteile der einzelnen Haltungsformen, die in der Verpackung enthalten sind, bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt I anzugeben. Absatz 1 Satz 2, § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
+4. einen Anteil von weniger als 100 Prozent Lebensmittel, die der Haltungsform „Auslauf/Weide“ zugeordnet sind,
 
-1.
+so sind die Anteile der einzelnen Haltungsformen sowie der nicht gekennzeichnete Anteil am gesamten Lebensmittel bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt II anzugeben. Absatz 1 Satz 2, § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
 
-2.
+(3) Sind in einer Verpackung mehrere nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel enthalten und sind diese Lebensmittel abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1
 
-3.
+1. mit einem Anteil von weniger als 80 Prozent der Haltungsform „Stall“ zugeordnet,
 
-4.
+2. mit einem Anteil von weniger als 80 Prozent der Haltungsform „Stall+Platz“ zugeordnet,
 
-(4) Sind in einer Verpackung ein Anteil nicht gekennzeichneter Lebensmittel sowie ein oder mehrere nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel enthalten und sind diese Lebensmittel abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1 so sind die Anteile der einzelnen Haltungsformen, die in der Verpackung enthalten sind und der nicht gekennzeichnete Anteil, bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt II anzugeben. Absatz 1 Satz 2, § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
+3. mit einem Anteil von weniger als 80 Prozent der Haltungsform „Frischluftstall“ zugeordnet oder
 
-1.
+4. mit einem Anteil von weniger als 100 Prozent der Haltungsform „Auslauf/Weide“ zugeordnet,
 
-2.
+so sind die Anteile der einzelnen Haltungsformen, die in der Verpackung enthalten sind, bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt I anzugeben. Absatz 1 Satz 2, § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
 
-3.
+(4) Sind in einer Verpackung ein Anteil nicht gekennzeichneter Lebensmittel sowie ein oder mehrere nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel enthalten und sind diese Lebensmittel abweichend von § 7 Absatz 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1
 
-4.
+1. mit einem Anteil von weniger als 80 Prozent der Haltungsform „Stall“ zugeordnet,
+
+2. mit einem Anteil von weniger als 80 Prozent der Haltungsform „Stall+Platz“ zugeordnet,
+
+3. mit einem Anteil von weniger als 80 Prozent der Haltungsform „Frischluftstall“ zugeordnet oder
+
+4. mit einem Anteil von weniger als 100 Prozent der Haltungsform „Auslauf/Weide“ zugeordnet,
+
+so sind die Anteile der einzelnen Haltungsformen, die in der Verpackung enthalten sind und der nicht gekennzeichnete Anteil, bei der Kennzeichnung nach § 3 Absatz 1 nach Maßgabe des Musters und der technischen Beschreibung der Anlage 8 Abschnitt II anzugeben. Absatz 1 Satz 2, § 7 Absatz 3 Satz 3, Absatz 6 Satz 1 und § 8 gelten entsprechend.
 
 ## Unterabschnitt 2: Mitteilungspflichten und Registrierung inländischer Haltungseinrichtungen
 
@@ -214,35 +230,39 @@ d)
 
 (1) Ein Inhaber eines tierhaltenden Betriebs muss die Haltung von Tieren, von denen nach § 3 Absatz 1 kennzeichnungspflichtige Lebensmittel gewonnen werden, in einer Haltungseinrichtung der zuständigen Behörde nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen, sobald er in dieser Haltungseinrichtung mit der Haltung von Tieren beginnt. Ein Inhaber eines tierhaltenden Betriebs kann die Haltung von Tieren einer in Anlage 2 genannten Tierart, von denen Lebensmittel nach Anlage 1 gewonnen werden, die nicht nach Satz 1 mitgeteilt werden muss, der zuständigen Behörde freiwillig nach Maßgabe der Absätze 2 und 4 Satz 2 schriftlich oder elektronisch mitteilen.
 
-(2) Die Mitteilung nach Absatz 1 hat zu enthalten: Zusätzlich zu den Angaben nach Satz 1 hat der Inhaber des tierhaltenden Betriebs nachzuweisen, dass die Haltungseinrichtung den Anforderungen an die mitgeteilte Haltungsform nach § 4 Absatz 2 oder Absatz 3 entspricht. Geeignete Nachweise sind insbesondere amtliche Bescheinigungen, Bescheinigungen von Kontrollstellen, die nachweislich im Bereich der landwirtschaftlichen Haltung und Produktion von Tieren nach der DIN EN ISO/IEC 17065, Ausgabe Januar 2013, akkreditiert sind und, bei einer ökologisch/biologischen Haltung, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 ausgestellte Zertifikat.
+(2) Die Mitteilung nach Absatz 1 hat zu enthalten:
 
-1.
+1. den Namen und die Anschrift des tierhaltenden Betriebs,
 
-2.
+2. den Namen und die Anschrift des Inhabers des tierhaltenden Betriebs,
 
-3.
+3. sofern vorhanden, die nach § 26 Absatz 2 der Viehverkehrsverordnung in der Fassung der Bekanntmachung vom 26. Mai 2020 (BGBl. I S. 1170) erteilte Registriernummer des tierhaltenden Betriebs,
 
-4.
+4. wenn mehrere Haltungseinrichtungen im tierhaltenden Betrieb vorhanden sind, in denen Tiere derselben Tierart wie in der mitgeteilten Haltungseinrichtung gehalten werden, die Standorte der einzelnen Haltungseinrichtungen des tierhaltenden Betriebs unter Beifügung eines Lageplans und
 
-5.
+5. folgende Angaben zur einzelnen Haltungseinrichtung:
 
-a)
+a) die Größe der uneingeschränkt nutzbaren Bodenfläche der Haltungseinrichtung,
 
-b)
+b) die Anzahl der Tiere, die in der Haltungseinrichtung gehalten werden sollen, und
 
-c)
+c) die Haltungsform nach § 4 Absatz 1, in der die Tiere in der Haltungseinrichtung gehalten werden sollen.
+
+Zusätzlich zu den Angaben nach Satz 1 hat der Inhaber des tierhaltenden Betriebs nachzuweisen, dass die Haltungseinrichtung den Anforderungen an die mitgeteilte Haltungsform nach § 4 Absatz 2 oder Absatz 3 entspricht. Geeignete Nachweise sind insbesondere amtliche Bescheinigungen, Bescheinigungen von Kontrollstellen, die nachweislich im Bereich der landwirtschaftlichen Haltung und Produktion von Tieren nach der DIN EN ISO/IEC 17065, Ausgabe Januar 2013, akkreditiert sind und, bei einer ökologisch/biologischen Haltung, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 ausgestellte Zertifikat.
 
 (3) Abweichend von Absatz 2 Satz 1 bedarf es der Übermittlung von Angaben gemäß Absatz 2 Satz 1 Nummer 4 und 5 nicht, sofern diese der zuständigen oder einer anderen Behörde aufgrund dieses Gesetzes oder anderer Rechtsvorschriften, insbesondere tiergesundheitsrechtlicher Vorschriften über den Verkehr mit Vieh, bereits mitgeteilt worden sind. Der Inhaber des tierhaltenden Betriebs hat der nach Absatz 1 zuständigen Behörde auf Verlangen mitzuteilen, welche Daten welcher Behörde mitgeteilt worden sind. Im Fall des Satzes 1 hat die entsprechende Behörde der nach Absatz 1 zuständigen Behörde die verlangten Angaben auf Anforderung zu übermitteln.
 
 (4) Die zuständige Behörde kann für Mitteilungen nach Absatz 1 Muster veröffentlichen, Vordrucke zur Verfügung stellen oder zur elektronischen Übermittlung der Daten ein zu verwendendes Format vorgeben. Sofern die zuständige Behörde Muster veröffentlicht, Vordrucke zur Verfügung stellt oder ein zu verwendendes Format vorgibt, sind diese zu verwenden.
 
+Diese DIN EN ISO/IEC-Norm ist bei der DIN Media GmbH, Berlin, zu beziehen und bei der Deutschen Nationalbibliothek archivmäßig gesichert, hinterlegt und einsehbar.
+
 ### § 13 — Änderungsmitteilung für inländische Betriebe
 
 (1) Sobald eine Änderung eingetreten ist, hat der Inhaber des tierhaltenden Betriebs diese der nach § 12 Absatz 1 zuständigen Behörde schriftlich oder elektronisch anzuzeigen, wenn
 
-1.
+1. die Änderung Angaben nach § 12 Absatz 2 Satz 1 betrifft oder
 
-2.
+2. die Haltung von Tieren in einer nach § 12 Absatz 1 mitgeteilten Haltungseinrichtung dauerhaft beendet wurde.
 
 (2) Abweichend von Absatz 1 Nummer 1 müssen vorübergehende Änderungen der Haltungsform in einer Haltungseinrichtung nicht mitgeteilt werden, wenn alle Änderungen in Bezug auf das jeweilige Tier zusammengenommen einen Zeitraum von insgesamt zwei Wochen während des maßgeblichen Haltungsabschnitts nicht überschreiten.
 
@@ -258,13 +278,13 @@ c)
 
 (5) Die Kennnummer hat sich zusammenzusetzen aus einer nicht personenbezogenen
 
-1.
+1. Kennung für die Haltung nach Maßgabe der Anlage 9,
 
-2.
+2. einheitlichen Identifizierungsnummer für die zuständige Behörde,
 
-3.
+3. einheitlichen Identifizierungsnummer für den Betrieb und
 
-4.
+4. fortlaufenden Identifizierungsnummer für die Haltungseinrichtung.
 
 ### § 15 — (weggefallen)
 
@@ -294,21 +314,21 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
 
 (1) Der Inhaber des tierhaltenden Betriebs ist verpflichtet, im Hinblick auf jede nach § 12 Absatz 1 mitgeteilte Haltungseinrichtung und die darin gehaltenen Tiere Aufzeichnungen nach Maßgabe des Absatzes 2 zu führen über
 
-1.
+1. das Datum der Aufstallung der Tiere,
 
-2.
+2. das durchschnittliche Gewicht der Tiere je Aufstallungsgruppe bei Aufstallung,
 
-3.
+3. die Anzahl der gehaltenen Tiere,
 
-4.
+4. die Haltungsform nach § 4 Absatz 1,
 
-5.
+5. Änderungen bei
 
-a)
+a) der Anzahl der gehaltenen Tiere,
 
-b)
+b) der Haltungsform und
 
-6.
+6. den Verbleib der Tiere.
 
 (2) Die Aufzeichnungen nach Absatz 1 sind ab dem Zeitpunkt der Aufstallung von Tieren in der Haltungseinrichtung in dauerhafter Weise vorzunehmen und auf dem aktuellen Stand zu halten. Sie sind schriftlich oder elektronisch zu führen und der zuständigen Behörde auf Verlangen zum Zwecke der Überwachung der Einhaltung der Vorschriften dieses Gesetzes vorzulegen.
 
@@ -322,9 +342,9 @@ b)
 
 (1) Lebensmittelunternehmer auf allen Produktions- und Vertriebsstufen von Lebensmitteln nach § 3 Absatz 1 haben vor der Weitergabe von Tieren oder vor dem Inverkehrbringen von Lebensmitteln sicherzustellen, dass
 
-1.
+1. die Verbindung zwischen dem Lebensmittel und der Information über die Haltungsform des Tieres oder der Gruppe von Tieren, von dem oder der das Lebensmittel gewonnen wurde, gewährleistet wird und
 
-2.
+2. die für die Kennzeichnung nach § 3 Absatz 1 notwendigen Informationen zusammen mit dem Tier oder dem Lebensmittel an die Lebensmittelunternehmer in den nachfolgenden Produktions- und Vertriebsstufen übermittelt werden.
 
 (2) Jeder Lebensmittelunternehmer hat in seiner Produktions- oder Vertriebsstufe die Verantwortung nach Absatz 1 zu tragen.
 
@@ -336,37 +356,39 @@ b)
 
 ### § 21 — Freiwillige Kennzeichnung
 
-(1) Wenn ein Lebensmittelunternehmer Lebensmittel nach Anlage 1, die von einer in Anlage 2 genannten Tierart gewonnen wurden und mit einer Kennzeichnung der Haltungsform der Tiere, von denen das Lebensmittel gewonnen wurde, nach § 7 Absatz 1, 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1, § 9 Absatz 1 Satz 1 oder Absatz 2 Satz 1, § 10 oder § 11 Absatz 1 Satz 1, Absatz 2 Satz 1, Absatz 3 Satz 1 und Absatz 4 Satz 1 im Inland an den Endverbraucher abgeben will, bedarf er vorab einer Genehmigung der zuständigen Behörde. § 3 Absatz 2 gilt entsprechend. Die Genehmigung muss vor der ersten Abgabe des Lebensmittels an Endverbraucher im Inland vorliegen.
+(1) Wenn ein Lebensmittelunternehmer Lebensmittel nach Anlage 1, die von einer in Anlage 2 genannten Tierart gewonnen wurden und
 
-1.
+1. von Tieren gewonnen wurden, die im Ausland
 
-a)
+a) während des maßgeblichen Haltungsabschnitts gehalten wurden,
 
-b)
+b) geschlachtet wurden oder
 
-c)
+c) zerlegt wurden, oder
 
-2.
+2. im Ausland
 
-a)
+a) hergestellt wurden oder
 
-b)
+b) behandelt wurden,
+
+mit einer Kennzeichnung der Haltungsform der Tiere, von denen das Lebensmittel gewonnen wurde, nach § 7 Absatz 1, 3 Satz 1, Absatz 4 Satz 1, Absatz 5 Satz 1, § 9 Absatz 1 Satz 1 oder Absatz 2 Satz 1, § 10 oder § 11 Absatz 1 Satz 1, Absatz 2 Satz 1, Absatz 3 Satz 1 und Absatz 4 Satz 1 im Inland an den Endverbraucher abgeben will, bedarf er vorab einer Genehmigung der zuständigen Behörde. § 3 Absatz 2 gilt entsprechend. Die Genehmigung muss vor der ersten Abgabe des Lebensmittels an Endverbraucher im Inland vorliegen.
 
 (2) Für die Kennzeichnung gelten die §§ 4 bis 11 entsprechend.
 
 (3) Der Lebensmittelunternehmer, der das Lebensmittel nach Absatz 1 Satz 1 an den Endverbraucher abgibt, hat im Rahmen der ihm zur Verfügung stehenden Möglichkeiten sicherzustellen, dass
 
-1.
+1. die Verbindung zwischen dem Lebensmittel und der Information über die Haltungsform des Tieres oder der Gruppe von Tieren, von dem oder der das Lebensmittel gewonnen wurde, über die gesamte Lebensmittelkette gewährleistet worden ist,
 
-2.
+2. die für die Kennzeichnung notwendigen Informationen wahrheitsgemäß und vollständig zusammen mit dem Tier oder dem Lebensmittel übermittelt wurden,
 
-3.
+3. die Zuordnung zwischen der Haltungsform, mit der das Lebensmittel gekennzeichnet wird, und der Information über die Haltungsform des Tieres oder der Gruppe von Tieren, von dem oder der das Lebensmittel gewonnen wird, hergestellt wird und
 
-4.
+4. der Inhaber des tierhaltenden Betriebs der Haltungseinrichtungen, in denen die Tiere gehalten wurden, von denen die Lebensmittel nach Absatz 1 Satz 1 gewonnen wurden,
 
-a)
+a) Aufzeichnungen entsprechend § 19 anfertigen, wenn die Haltungseinrichtung im Inland liegt oder
 
-b)
+b) Aufzeichnungen entsprechend § 32 anfertigen, wenn die Haltungseinrichtung im Ausland liegt.
 
 (4) Die Aufzeichnungen nach Absatz 3 Nummer 4 sind auf Verlangen der zuständigen Behörde vorzulegen.
 
@@ -376,23 +398,25 @@ b)
 
 (2) Zuständige Behörde ist, wenn der Lebensmittelunternehmer
 
-1.
+1. seinen Firmensitz im Inland hat, die Behörde, in deren Zuständigkeitsbereich der Sitz liegt,
 
-2.
+2. keinen Firmensitz im Inland hat, die Bundesanstalt für Landwirtschaft und Ernährung.
 
-(3) Im Antrag nach Absatz 1 sind anzugeben: Zusätzlich zu den Angaben nach Satz 1 hat der Lebensmittelunternehmer zu versichern, dass die Anforderungen des § 21 Absatz 3 erfüllt werden.
+(3) Im Antrag nach Absatz 1 sind anzugeben:
 
-1.
+1. der Name und die Anschrift des Lebensmittelunternehmers,
 
-2.
+2. die Lebensmittel, die im Inland in Verkehr gebracht werden sollen,
 
-3.
+3. die Haltungsform der Tiere, von denen die Lebensmittel gewonnen werden, nach § 4 Absatz 1, und
 
-4.
+4. folgende Angaben zu den Haltungseinrichtungen, in denen die Tiere gehalten werden, von denen die Lebensmittel gewonnen werden:
 
-a)
+a) die Kennnummern der Haltungseinrichtungen nach § 14, § 15 oder § 27 oder
 
-b)
+b) die Angaben nach § 25 Absatz 2, wenn keine Kennnummer vorliegt.
+
+Zusätzlich zu den Angaben nach Satz 1 hat der Lebensmittelunternehmer zu versichern, dass die Anforderungen des § 21 Absatz 3 erfüllt werden.
 
 (4) Der Lebensmittelunternehmer hat die Angaben nach Absatz 3 Satz 1 Nummer 4 Buchstabe b, insbesondere hinsichtlich der Einhaltung der Anforderungen der Haltungsform in den einzelnen Haltungseinrichtungen nach § 4 Absatz 2 oder Absatz 3, gegenüber der zuständigen Behörde nachzuweisen. Geeignete Nachweise sind insbesondere amtliche Bescheinigungen, die Teilnahme an einem staatlichen Tierwohllabel, Bescheinigungen von Kontrollstellen, die nachweislich im Bereich der landwirtschaftlichen Haltung und Produktion von Tieren nach der DIN EN ISO/IEC 17065, Ausgabe Januar 2013, akkreditiert sind, und, bei einer ökologischen/biologischen Haltung, das nach Artikel 35 Absatz 1 der Verordnung (EU) 2018/848 ausgestellte Zertifikat. Zusätzlich ist die Einhaltung der Anforderungen des § 21 Absatz 3 nachzuweisen. Die Nachweise sind dem Antrag nach Absatz 1 beizufügen.
 
@@ -400,23 +424,25 @@ b)
 
 (6) Eine Genehmigung nach § 21 Absatz 1 ist nicht erforderlich, wenn
 
-1.
+1. die Lebensmittel
 
-a)
+a) ausschließlich von Tieren aus Haltungseinrichtungen eines Betriebes gewonnen wurden, für die eine Kennnummer nach § 14, § 15 oder § 27 festgelegt wurde, und
 
-b)
+b) durch den Inhaber des tierhaltenden Betriebs der Haltungseinrichtungen nach Buchstabe a im Wege der Direktvermarktung an den Endverbraucher abgegeben werden und
 
-2.
+2. der Inhaber des tierhaltenden Betriebs die Abgabe der Lebensmittel nach Nummer 1 vorab der Bundesanstalt für Landwirtschaft und Ernährung mitgeteilt hat.
 
 (7) Die zuständige Behörde kann für Anträge nach § 21 Absatz 1 Satz 1 Muster veröffentlichen, Vordrucke zur Verfügung stellen oder zur elektronischen Übermittlung der Daten ein zu verwendendes Format vorgeben. Sofern die zuständige Behörde Muster veröffentlicht, Vordrucke zur Verfügung stellt oder ein bestimmtes Format vorgibt, sind diese zu verwenden.
+
+Diese DIN EN ISO/IEC-Norm ist bei der DIN Media GmbH, Berlin, zu beziehen und bei der Deutschen Nationalbibliothek archivmäßig gesichert, hinterlegt und einsehbar.
 
 ### § 23 — Erteilung und Verlängerung der Genehmigung zur Verwendung der Kennzeichnung
 
 (1) Die zuständige Behörde hat die Genehmigung zu erteilen, wenn der antragstellende Lebensmittelunternehmer nachgewiesen hat, dass
 
-1.
+1. die Tiere, von denen ein Lebensmittel nach § 21 Absatz 1 Satz 1 gewonnen wird, im maßgeblichen Haltungsabschnitt in einer Haltungseinrichtung gehalten werden, die die Anforderungen des § 4 Absatz 2 oder Absatz 3 erfüllt, und
 
-2.
+2. die Anforderungen des § 21 Absatz 3 erfüllt werden.
 
 (2) Die Genehmigung ist auf zwei Jahre zu befristen. Sie kann durch die zuständige Behörde jeweils um zwei Jahre verlängert werden, wenn der antragstellende Lebensmittelunternehmer nachweist, dass die Anforderungen des Absatzes 1 weiterhin erfüllt werden. Der Antrag auf Verlängerung ist spätestens zwei Monate vor Ablauf der Befristung zu stellen. Dem Antrag sind Angaben und Erklärungen nach § 22 Absatz 3 sowie Nachweise nach § 22 Absatz 4 beizufügen. Die zuständige Behörde hat vor Ablauf der Befristung eine Entscheidung über den Antrag zu treffen und diese dem antragstellenden Lebensmittelunternehmer mitzuteilen.
 
@@ -426,11 +452,13 @@ b)
 
 (1) Der Lebensmittelunternehmer, der eine Genehmigung nach § 22 Absatz 1 Satz 1 beantragt oder nach § 23 Absatz 1 erhalten hat, hat der zuständigen Behörde schriftlich oder elektronisch alle Änderungen hinsichtlich der Angaben nach § 22 Absatz 3 Satz 1 mitzuteilen, sobald diese eingetreten sind.
 
-(2) Die zuständige Behörde hat die Genehmigung Abweichend von Satz 1 Nummer 1 kann die zuständige Behörde das Ruhen der Genehmigung anordnen, wenn damit zu rechnen ist, dass die Gründe für den Widerruf in angemessener Frist beseitigt werden können.
+(2) Die zuständige Behörde hat die Genehmigung
 
-1.
+1. zu widerrufen, wenn eine Anforderung des § 23 Absatz 1 nicht mehr erfüllt wird, oder
 
-2.
+2. zurückzunehmen, wenn bekannt wird, dass bei der Erteilung eine Voraussetzung des § 23 Absatz 1 nicht erfüllt worden ist.
+
+Abweichend von Satz 1 Nummer 1 kann die zuständige Behörde das Ruhen der Genehmigung anordnen, wenn damit zu rechnen ist, dass die Gründe für den Widerruf in angemessener Frist beseitigt werden können.
 
 (3) Die zuständige Behörde kann die Genehmigung zurücknehmen, wenn sie Kenntnis von einer rechtskräftigen Entscheidung über eine in einem Zeitraum von zwei Jahren vor Antragstellung begangene Straftat oder von einer in diesem Zeitraum ergangenen bestandskräftigen Entscheidung über eine Ordnungswidrigkeit des antragstellenden Lebensmittelunternehmers gegen dieses Gesetz erlangt.
 
@@ -442,25 +470,27 @@ b)
 
 (1) Ein Inhaber eines tierhaltenden Betriebs kann der Bundesanstalt für Landwirtschaft und Ernährung als zuständiger Behörde die Haltung von Tieren einer in Anlage 2 genannten Tierart, von denen Lebensmittel nach Anlage 1 gewonnen werden, in einer Haltungseinrichtung in einem Mitgliedstaat der Europäischen Union oder in einem Drittland mitteilen. Die Mitteilung ist schriftlich oder elektronisch in deutscher oder englischer Sprache nach Maßgabe der Absätze 2, 4 Satz 3 und des Absatzes 5 Satz 2 vorzunehmen.
 
-(2) In der Mitteilung nach Absatz 1 sind anzugeben: Der Inhaber des tierhaltenden Betriebs hat zu erklären, dass die Haltungseinrichtung den Anforderungen an die mitgeteilte Haltungsform nach § 4 Absatz 2 oder Absatz 3 entspricht.
+(2) In der Mitteilung nach Absatz 1 sind anzugeben:
 
-1.
+1. der Name und die Anschrift des tierhaltenden Betriebs,
 
-2.
+2. der Name und die Anschrift des Inhabers des tierhaltenden Betriebs,
 
-3.
+3. sofern vorhanden, die nach Artikel 93 der Verordnung (EU) 2016/429 zugewiesene individuelle Registrierungsnummer des tierhaltenden Betriebs,
 
-4.
+4. wenn mehrere Haltungseinrichtungen im tierhaltenden Betrieb vorhanden sind, in denen Tiere derselben Tierart wie in der mitgeteilten Haltungseinrichtung gehalten werden, die Standorte der einzelnen Haltungseinrichtungen des tierhaltenden Betriebs unter Beifügung eines Lageplans,
 
-5.
+5. die für die Überwachung der Einhaltung tierschutzrechtlicher Vorgaben im Betrieb zuständige Behörde und
 
-6.
+6. folgende Angaben zur einzelnen Haltungseinrichtung:
 
-a)
+a) die Größe der uneingeschränkt nutzbaren Bodenfläche der Haltungseinrichtung,
 
-b)
+b) die Anzahl der Tiere, die in der Haltungseinrichtung gehalten werden, und
 
-c)
+c) die Haltungsform nach § 4 Absatz 1, in der die Tiere in der Haltungseinrichtung gehalten werden sollen.
+
+Der Inhaber des tierhaltenden Betriebs hat zu erklären, dass die Haltungseinrichtung den Anforderungen an die mitgeteilte Haltungsform nach § 4 Absatz 2 oder Absatz 3 entspricht.
 
 (3) Für den Fall, dass die nach Absatz 1 mitgeteilte Haltungseinrichtung nicht die Anforderungen der angegebenen Haltungsform oder vergleichbare Anforderungen erfüllt, kann der Inhaber des tierhaltenden Betriebs beantragen, dass für die Haltungseinrichtung eine Kennnummer mit der Kennung einer anderen Haltungsform festgelegt wird, wenn die Haltungseinrichtung den Anforderungen an diese Haltungsform nach § 4 Absatz 2 oder Absatz 3 entspricht.
 
@@ -468,13 +498,15 @@ c)
 
 (5) Die Bundesanstalt für Landwirtschaft und Ernährung kann für Mitteilungen nach Absatz 1 Muster veröffentlichen, Vordrucke zur Verfügung stellen oder zur elektronischen Übermittlung der Daten ein zu verwendendes Format vorgeben. Sofern die Bundesanstalt für Landwirtschaft und Ernährung Muster veröffentlicht, Vordrucke zur Verfügung stellt oder ein bestimmtes Format vorgibt, sind diese zu verwenden.
 
+Diese DIN EN ISO/IEC-Norm ist bei der DIN Media GmbH, Berlin, zu beziehen und bei der Deutschen Nationalbibliothek archivmäßig gesichert, hinterlegt und einsehbar.
+
 ### § 26 — Änderungsmitteilung für ausländische Betriebe
 
 (1) Sobald eine Änderung eingetreten ist, hat der Inhaber des tierhaltenden Betriebs diese der Bundesanstalt für Landwirtschaft und Ernährung schriftlich oder elektronisch mitzuteilen, wenn
 
-1.
+1. die Änderung Angaben nach § 25 Absatz 2 Satz 1 betrifft oder
 
-2.
+2. die Haltung von Tieren in einer mitgeteilten Haltungseinrichtung dauerhaft beendet wurde.
 
 (2) Abweichend von Absatz 1 Nummer 1 müssen vorübergehende Änderungen der Haltungsform in einer Haltungseinrichtung nicht mitgeteilt werden, wenn alle Änderungen in Bezug auf das jeweilige Tier zusammengenommen einen Zeitraum von insgesamt zwei Wochen während des maßgeblichen Haltungsabschnitts nicht überschreiten.
 
@@ -484,13 +516,13 @@ c)
 
 (2) Die Kennnummer hat sich zusammenzusetzen aus einer nicht personenbezogenen
 
-1.
+1. Kennung für die Haltung nach Maßgabe der Anlage 10,
 
-2.
+2. von der Bundesanstalt für Landwirtschaft und Ernährung festgelegten einheitlichen Identifizierungsnummer für den Betrieb,
 
-3.
+3. fortlaufenden Identifizierungsnummer für die Haltungseinrichtung und
 
-4.
+4. Kennung bestehend aus Monat und Jahr des Ablaufs der Gültigkeit der Kennnummer in numerischer zweistelliger Form.
 
 (3) Die Gültigkeit der Kennnummer ist auf einen Zeitraum von zwei Jahren zu befristen. Sie kann durch die Bundesanstalt für Landwirtschaft und Ernährung jeweils um zwei Jahre verlängert werden, wenn der antragstellende Inhaber des tierhaltenden Betriebs nachweist, dass die Anforderungen der angegebenen Haltungsform erfüllt werden. Der Antrag auf Verlängerung ist spätestens zwei Monate vor Ablauf der Befristung zu stellen. Dem Antrag sind Angaben und Erklärungen nach § 25 Absatz 2 sowie Nachweise nach § 25 Absatz 4 beizufügen. Die Bundesanstalt für Landwirtschaft und Ernährung hat vor Ablauf der Befristung eine Entscheidung über die Verlängerung zu treffen und diese dem antragstellenden Inhaber des tierhaltenden Betriebs mitzuteilen.
 
@@ -526,21 +558,21 @@ Vorbehaltlich anderer gesetzlicher Regelungen sind personenbezogene und nicht pe
 
 (1) Der Inhaber eines tierhaltenden Betriebs ist verpflichtet, im Hinblick auf jede in der Mitteilung nach § 25 Absatz 1 Satz 1 bezeichnete Haltungseinrichtung und die darin gehaltenen Tiere Aufzeichnungen nach Maßgabe des Absatzes 2 zu führen über
 
-1.
+1. das Datum der Aufstallung der Tiere,
 
-2.
+2. das durchschnittliche Gewicht der Tiere je Aufstallungsgruppe bei Aufstallung,
 
-3.
+3. die Anzahl der gehaltenen Tiere,
 
-4.
+4. die Haltungsform nach § 4 Absatz 1,
 
-5.
+5. Änderungen bei
 
-a)
+a) der Anzahl der gehaltenen Tiere,
 
-b)
+b) der Haltungsform und
 
-6.
+6. den Verbleib der Tiere.
 
 (2) Die Aufzeichnungen nach Absatz 1 sind ab dem Zeitpunkt der Aufstallung von Tieren in der Haltungseinrichtung in dauerhafter Weise vorzunehmen und auf dem aktuellen Stand zu halten. Sie sind schriftlich oder elektronisch zu führen und der Bundesanstalt für Landwirtschaft und Ernährung zum Zwecke der Überwachung der Einhaltung der Vorschriften dieses Gesetzes auf Verlangen vorzulegen.
 
@@ -558,29 +590,31 @@ b)
 
 (2) Die zuständige Behörde kann zur Beseitigung festgestellter Verstöße und zur Verhütung künftiger Verstöße insbesondere
 
-1.
+1. den Inhaber des tierhaltenden Betriebs
 
-a)
+a) zur unverzüglichen Abgabe einer Änderungsmitteilung auffordern, wenn sie feststellt, dass Angaben aus früheren Mitteilungen unrichtig geworden sind,
 
-b)
+b) verpflichten, über die in § 19 Absatz 1 und § 32 Absatz 1 vorgeschriebenen Aufzeichnungen hinausgehende Aufzeichnungen anzufertigen,
 
-2.
+2. anordnen, die Kennzeichnung von Lebensmitteln vor dem Inverkehrbringen zu ändern oder dem Endverbraucher berichtigte Informationen bereitzustellen, wenn das Lebensmittel bereits in Verkehr gebracht wurde.
 
 ### § 34 — Durchführung der Überwachung
 
 (1) Soweit es zur Überwachung der Einhaltung der Vorschriften dieses Gesetzes notwendig ist, sind die von der zuständigen Behörde mit der Überwachung beauftragten Personen befugt,
 
-1.
+1. Grundstücke, Haltungseinrichtungen und Betriebsräume im Inland, in oder auf denen
 
-a)
+a) Tiere einer in Anlage 2 genannten Tierart gehalten werden, oder
 
-b)
+b) Lebensmittel tierischen Ursprungs nach Anlage 1 aufbewahrt, hergestellt, behandelt oder in den Verkehr gebracht werden,
 
-2.
+sowie die dazugehörigen Geschäftsräume während der üblichen Betriebs- oder Geschäftszeiten zu betreten,
 
-3.
+2. alle geschäftlichen Schrift- und Datenträger, insbesondere Aufzeichnungen, Frachtbriefe, Herstellungsbeschreibungen und Unterlagen über die bei der Herstellung verwendeten Lebensmittel tierischen Ursprungs, einzusehen und hieraus Abschriften, Auszüge, Ausdrucke oder sonstige Vervielfältigungen, auch von Datenträgern, anzufertigen oder Ausdrucke von elektronisch gespeicherten Daten zu verlangen,
 
-4.
+3. von den in Nummer 1 bezeichneten Grundstücken, Haltungseinrichtungen und Betriebsräumen Bildaufnahmen oder -aufzeichnungen anzufertigen,
+
+4. von dem Inhaber des tierhaltenden Betriebs oder dem Lebensmittelunternehmer oder von dem vom Inhaber des tierhaltenden Betriebs oder Lebensmittelunternehmer benannten Personen alle erforderlichen Auskünfte, insbesondere solche über die Herstellung, die Kennzeichnung und das Inverkehrbringen der Lebensmittel, zu verlangen.
 
 (2) Die Aufnahmen oder Aufzeichnungen nach Absatz 1 sind zu vernichten, sobald sie nicht mehr erforderlich sind, spätestens jedoch mit Ablauf des dritten Jahres nach dem Tag ihrer Aufnahme oder Aufzeichnung. Die Frist nach Satz 1 gilt nicht, wenn wegen eines anhängigen Bußgeldverfahrens, eines staatsanwaltlichen Ermittlungsverfahrens oder eines gerichtlichen Verfahrens eine längere Aufbewahrung erforderlich ist. In diesem Fall sind die Aufnahmen oder Aufzeichnungen mit rechtskräftigem Abschluss des Verfahrens zu vernichten.
 
@@ -590,11 +624,11 @@ b)
 
 (1) Die Inhaber des tierhaltenden Betriebs und Lebensmittelunternehmer und die vom Inhaber des tierhaltenden Betriebs oder Lebensmittelunternehmer benannten Personen, die die in § 34 Absatz 1 Nummer 1 bezeichneten Grundstücke, Haltungseinrichtungen und Betriebsräume innehaben, sind verpflichtet, die Maßnahmen nach § 34 Absatz 1 und 2 zu dulden und die mit der Überwachung beauftragten Personen bei der Erfüllung ihrer Aufgaben zu unterstützen. Insbesondere müssen sie den mit der Überwachung beauftragten Personen auf Verlangen
 
-1.
+1. Auskünfte erteilen,
 
-2.
+2. Haltungseinrichtungen, Räume und Geräte bezeichnen sowie
 
-3.
+3. Räume und Behältnisse öffnen.
 
 (2) Die nach Absatz 1 Satz 2 Nummer 1 zur Auskunft verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
@@ -620,25 +654,25 @@ b)
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 3 Absatz 1 nicht sicherstellt, dass eine Kennzeichnung beigefügt ist,
 
-2.
+2. entgegen § 5 Absatz 1 oder Absatz 2 Satz 2, jeweils auch in Verbindung mit § 21 Absatz 2, eine Bezeichnung verwendet,
 
-3.
+3. entgegen § 12 Absatz 1 Satz 1, § 13 Absatz 1, § 24 Absatz 1 oder § 26 Absatz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
-4.
+4. entgegen § 19 Absatz 1 oder § 32 Absatz 1 eine Aufzeichnung nicht oder nicht richtig führt,
 
-5.
+5. entgegen § 19 Absatz 3 Satz 1 oder § 32 Absatz 3 Satz 1 eine Aufzeichnung nicht oder nicht mindestens drei Jahre aufbewahrt,
 
-6.
+6. entgegen § 20 Absatz 1 Nummer 1 nicht sicherstellt, dass die dort genannte Verbindung gewährleistet wird,
 
-7.
+7. entgegen § 20 Absatz 1 Nummer 2 nicht sicherstellt, dass die dort genannten Informationen übermittelt werden,
 
-8.
+8. entgegen § 20 Absatz 3 eine Kennnummer nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
-9.
+9. ohne Genehmigung nach § 21 Absatz 1 Satz 1 ein Lebensmittel abgibt oder
 
-10.
+10. einer vollziehbaren Anordnung nach § 28 Absatz 2 oder § 33 Absatz 2 zuwiderhandelt.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 1, 6, 8 und 9 mit einer Geldbuße bis zu dreißigtausend Euro und in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 
@@ -646,11 +680,13 @@ b)
 
 ### § 39 — Einziehung
 
-Ist eine Ordnungswidrigkeit nach § 38 Absatz 1 begangen worden, so können eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
+Ist eine Ordnungswidrigkeit nach § 38 Absatz 1 begangen worden, so können
 
-1.
+1. Gegenstände, auf die sich die Ordnungswidrigkeit bezieht, oder
 
-2.
+2. Gegenstände, die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind,
+
+eingezogen werden. § 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
 
 ## Abschnitt 6: Schlussbestimmungen
 
@@ -674,256 +710,476 @@ Dieses Gesetz tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage 1 — Lebensmittel tierischen Ursprungs im Anwendungsbereich dieses Gesetzes
 
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 21)
+
 Frisches Fleisch: Frisches Fleisch im Sinne des Anhangs I Nummer 1.10 der Verordnung (EG) Nr. 853/2004, einschließlich Hackfleisch/Faschiertem und Nebenprodukten der Schlachtung, mit Ausnahme von Fleischzubereitungen.
 
 ### Anlage 2 — Tierarten im Anwendungsbereich dieses Gesetzes
 
-### Anlage 3 — (zu § 3 Absatz 2)
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 22)
+
+| 1 | 2 |
+| --- | --- |
+| Tierart | Kategorie von Tieren |
+| Schwein | Tiere der Art Sus scrofa f. domestica, die zur Schlachtung bestimmt sind, im Alter von zehn Wochen bis zur Schlachtung (Mastschwein) |
+
+### Anlage 3 — (zu § 3 Absatz 2) Maßgeblicher Haltungsabschnitt
+
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 23)
 
 Der maßgebliche Haltungsabschnitt bei Mastschweinen ist, wenn die Tiere im Alter von mehr als zehn Wochen und mit einem Lebendgewicht von mindestens 40 Kilogramm geschlachtet werden, der Haltungsabschnitt, nachdem die Tiere einer Aufstallungsgruppe ein Lebendgewicht von durchschnittlich 30 Kilogramm erreicht haben.
 
-### Anlage 4 — (zu § 4 Absatz 2 Nummer1)
+### Anlage 4 — (zu § 4 Absatz 2 Nummer1) Anforderungen an die Haltung von Tieren
+
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 24 - 27; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt I: Haltungsform „Stall“
 
 Bei der Kennzeichnung von Lebensmitteln, die vom Mastschwein gewonnen wurden, ist die Bezeichnung „Stall“ zu verwenden, wenn die Tiere im maßgeblichen Haltungsabschnitt in einer Haltungseinrichtung gehalten worden sind, die die Anforderungen nach Satz 3 erfüllt. Die Mastschweine müssen in einem befestigten, vollständig überdachten und geschlossenen oder überwiegend geschlossenen Gebäude oder Raum gehalten werden. Das Gebäude oder der Raum muss
 
-1.
+1. die Anforderungen an Haltungseinrichtungen nach den §§ 3 und 22 der Tierschutz-Nutztierhaltungsverordnung in der Fassung der Bekanntmachung vom 22. August 2006 (BGBl. I S. 2043), die zuletzt durch Artikel 1a der Verordnung vom 29. Januar 2021 (BGBl. I S. 146) geändert worden ist, erfüllen und
 
-2.
+2. so gestaltet sein, dass jedem Tier mindestens zur Verfügung steht:
 
-a)
+a) eine uneingeschränkt nutzbare Bodenfläche nach § 29 Absatz 2 Satz 1 der Tierschutz-Nutztierhaltungsverordnung,
 
-b)
+b) ein Liegebereich nach § 29 Absatz 2 Satz 2 der Tierschutz-Nutztierhaltungsverordnung und
 
-c)
+c) gesundheitlich unbedenkliches und in ausreichender Menge vorhandenes organisches und faserreiches Beschäftigungsmaterial, zu dem jedes Schwein jederzeit Zugang hat und das das Schwein untersuchen und bewegen kann und das vom Schwein veränderbar ist und damit dem Erkundungsverhalten dient.
+
+Abschnitt II: Haltungsform „Stall+Platz“
 
 Bei der Kennzeichnung von Lebensmitteln, die vom Mastschwein gewonnen wurden, ist die Bezeichnung „Stall+Platz“ zu verwenden, wenn die Tiere im maßgeblichen Haltungsabschnitt
 
-1.
+1. in einer Haltungseinrichtung gehalten worden sind, die
 
-a)
+a) aus einem befestigten, ganz oder teilweise überdachten und geschlossenen oder überwiegend geschlossenen Gebäude oder Raum besteht,
 
-b)
+b) die Anforderungen an Haltungseinrichtungen nach den §§ 3 und 22 der Tierschutz-Nutztierhaltungsverordnung erfüllt,
 
-c)
+c) jedem Tier, abweichend von § 29 Absatz 2 Satz 1 der Tierschutz-Nutztierhaltungsverordnung, entsprechend dem Durchschnittsgewicht der Tiere mindestens eine uneingeschränkt nutzbare Bodenfläche nach Tabelle 1 bietet,
 
-d)
+d) jedem Tier einen Liegebereich nach § 29 Absatz 2 Satz 2 in Verbindung mit Satz 1 der Tierschutz-Nutztierhaltungsverordnung bietet,
 
-e)
+e) über Buchten verfügt, die mit den nachstehenden Elementen ausgestattet sind, die den Vorgaben der Tierschutz-Nutztierhaltungsverordnung entsprechen:
 
-aa)
+aa) gesundheitlich unbedenkliches und in ausreichender Menge vorhandenes organisches und faserreiches Beschäftigungsmaterial, zu dem jedes Tier jederzeit Zugang hat und das das Schwein untersuchen und bewegen kann und vom Schwein veränderbar ist und damit dem Erkundungsverhalten dient und
 
-bb)
+bb) Raufutter, das zusätzlich zum Beschäftigungsmaterial nach Doppelbuchstabe aa gegeben wird, und
 
-f)
+f) über Buchten verfügt, die jeweils mit mindestens drei der nachstehenden Elemente ausgestattet sind, die den Vorgaben der Tierschutz-Nutztierhaltungsverordnung entsprechen:
 
-aa)
+aa) Kontaktgittern zwischen den Buchten, die mindestens drei Mastschweinen gleichzeitig den Kontakt zu Mastschweinen einer anderen Gruppe ermöglichen,
 
-bb)
+bb) Trennwänden innerhalb der Buchten, die verschiedene Funktionsbereiche voneinander abgrenzen,
 
-cc)
+cc) einer oder mehreren erhöhten Ebenen über der Bodenfläche, die für die Schweine sicher zu nutzen und über eine Rampe leicht zu erreichen sind und deren Flächen nicht auf die uneingeschränkt nutzbare Bodenfläche nach Nummer 1 Buchstabe c angerechnet werden,
 
-dd)
+dd) Mikroklimabereichen, durch die verschiedene Temperaturbereiche innerhalb der Buchten angeboten werden,
 
-ee)
+ee) unterschiedlichen Lichtverhältnissen in den Buchten,
 
-ff)
+ff) geeigneten Scheuervorrichtungen,
 
-gg)
+gg) für jeweils bis zu 24 Mastschweine mindestens einer geeigneten Tränke mit offener Wasserfläche, die zusätzlich zu § 29 Absatz 3 in Verbindung mit § 28 Absatz 2 Nummer 5 der Tierschutz-Nutztierhaltungsverordnung zur Verfügung steht,
 
-hh)
+hh) einem Liegebereich, der einen Perforationsgrad von höchstens fünf Prozent aufweist und weich oder eingestreut sein muss und der entsprechend dem Durchschnittsgewicht der Tiere für jedes Tier mindestens eine Fläche nach Tabelle 2 aufweist,
 
-ii)
+ii) sonstigen Elementen, die eine zusätzliche Strukturierung der Bucht ermöglichen,
 
-2.
+oder
 
-a)
+2. in einer Haltungseinrichtung gehalten worden sind, die
 
-b)
+a) die Anforderungen nach Nummer 1 Buchstabe a bis e Doppelbuchstabe aa erfüllt und
+
+b) in der den Tieren jederzeit eine umgrenzte Fläche außerhalb eines Stalles zur Verfügung steht, die von den Schweinen selbstständig aufgesucht und verlassen werden kann (Auslauf) und dadurch jedem Tier ermöglicht wird, äußere Witterungseinflüsse und Umwelteindrücke wahrzunehmen.
+
+Tabelle 1
+
+| 1 | 2 |
+| --- | --- |
+| Durchschnittsgewicht in Kilogramm | Bodenfläche in Quadratmetern |
+| über 30 bis 50 | 0,563 |
+| über 50 bis 110 | 0,844 |
+| über 110 | 1,125 |
+
+Tabelle 2
+
+| 1 | 2 |
+| --- | --- |
+| Durchschnittsgewicht in Kilogramm | Liegefläche in Quadratmetern |
+| über 30 bis 50 | 0,3 |
+| über 50 bis 110 | 0,6 |
+| über 110 | 0,9 |
+
+Abweichend von Satz 1 Nummer 2 Buchstabe b kann die Zeit, in der den Tieren der Auslauf zur Verfügung steht, für die erforderliche Dauer der Reinigung oder kurzzeitig, soweit dies im Einzelfall aus Gründen des Tierschutzes zwingend erforderlich ist, reduziert werden.
+
+Abschnitt III: Haltungsform „Frischluftstall“
 
 Bei der Kennzeichnung von Lebensmitteln, die vom Mastschwein gewonnen wurden, ist die Bezeichnung „Frischluftstall“ zu verwenden, wenn die Tiere im maßgeblichen Haltungsabschnitt
 
-1.
+1. in einer Haltungseinrichtung gehalten worden sind, die
 
-a)
+a) aus einem befestigten und ganz oder teilweise überdachten Gebäude oder Raum besteht, das oder der die Anforderungen an Haltungseinrichtungen nach den §§ 3 und 22 der Tierschutz-Nutztierhaltungsverordnung erfüllt,
 
-b)
+b) so gestaltet ist, dass
 
-aa)
+aa) das Außenklima in jeder Bucht einen wesentlichen Einfluss auf das Stallklima hat,
 
-bb)
+bb) jedes Tier jederzeit Zugang zu unterschiedlichen Klimabereichen hat und
 
-cc)
+cc) jedes Schwein jederzeit Zugang zu gesundheitlich unbedenklichem und in ausreichender Menge vorhandenem organischen und faserreichen Beschäftigungsmaterial hat, das das Schwein untersuchen und bewegen kann und das vom Schwein veränderbar ist und damit dem Erkundungsverhalten dient, und
 
-c)
+c) entsprechend dem Durchschnittsgewicht der Tiere jedem Schwein insgesamt mindestens eine uneingeschränkt nutzbare Bodenfläche nach folgender Tabelle zur Verfügung stellt:
 
-2.
+| 1 | 2 |
+| --- | --- |
+| Durchschnittsgewicht in Kilogramm | Bodenfläche in Quadratmetern |
+| über 30 bis 50 | 0,7 |
+| über 50 bis 120 | 1,3 |
+| über 120 | 1,5 |
 
-a)
+oder
 
-b)
+2. in einer Haltungseinrichtung gehalten worden sind,
 
-c)
+a) die die Anforderungen nach den §§ 3 und 22 der Tierschutz-Nutztierhaltungsverordnung erfüllt,
 
-d)
+b) die aus einem befestigten, ganz oder teilweise überdachten und geschlossenen oder überwiegend geschlossenen Gebäude oder Raum besteht,
 
-e)
+c) in der den Tieren im Gebäude oder im Raum innerhalb der jeweiligen Bucht ein Liegebereich nach § 29 Absatz 2 Satz 2 in Verbindung mit Satz 1 der Tierschutz-Nutztierhaltungsverordnung zur Verfügung steht,
+
+d) in der den Tieren jederzeit ein Auslauf zur Verfügung steht und dadurch jedem Tier ermöglicht wird, äußere Witterungseinflüsse und Umwelteindrücke wahrzunehmen und
+
+e) in der abweichend von § 29 Absatz 2 Satz 1 der Tierschutz-Nutztierhaltungsverordnung entsprechend dem Durchschnittsgewicht der Tiere jedem Schwein insgesamt mindestens eine uneingeschränkt nutzbare Bodenfläche nach folgender Tabelle zur Verfügung steht:
+
+| 1 | 2 |
+| --- | --- |
+| Durchschnittsgewicht in Kilogramm | Bodenfläche in Quadratmetern |
+| über 30 bis 50 | 0,7 |
+| über 50 bis 120 | 1,1 |
+| über 120 | 1,4 |
+
+Abweichend von Satz 1 Nummer 1 Buchstabe c kann den Tieren eine geringere uneingeschränkt nutzbare Bodenfläche zur Verfügung gestellt werden, soweit Gründe des Tierschutzes nicht entgegenstehen.
+
+Abweichend von Satz 1 Nummer 2 Buchstabe d kann die Zeit, in der den Tieren der Auslauf zur Verfügung steht, für die erforderliche Dauer der Reinigung oder kurzzeitig, soweit dies im Einzelfall aus Gründen des Tierschutzes zwingend erforderlich ist, reduziert werden.
+
+Abschnitt IV: Haltungsform „Auslauf/Weide“
 
 Bei der Kennzeichnung von Lebensmitteln, die vom Mastschwein gewonnen wurden, ist die Bezeichnung „Auslauf/Weide“ zu verwenden, wenn die Tiere im maßgeblichen Haltungsabschnitt in einer Haltungseinrichtung gehalten worden sind, die die Anforderungen nach Satz 2 erfüllt. Die Mastschweine müssen
 
-1.
+1. in einer Haltungseinrichtung gehalten werden,
 
-a)
+a) die die Anforderungen nach den §§ 3 und 22 der Tierschutz-Nutztierhaltungsverordnung erfüllt,
 
-b)
+b) die aus einem befestigten, ganz oder teilweise überdachten und geschlossenen oder überwiegend geschlossenen Gebäude oder Raum besteht,
 
-aa)
+aa) in dem jedem Tier, abweichend von § 29 Absatz 2 Satz 1 der Tierschutz-Nutztierhaltungsverordnung, entsprechend dem Durchschnittsgewicht der Tiere mindestens eine uneingeschränkt nutzbare Bodenfläche nach Tabelle 1 zur Verfügung steht,
 
-bb)
+bb) in dem jedem Tier ein eingestreuter Liegebereich zur Verfügung steht, und
 
-cc)
+cc) in dem abweichend von § 22 Absatz 3 Nummer 4 der Tierschutz-Nutztierhaltungsverordnung ein überwiegender Teil der Bodenfläche geschlossen ist, und
 
-c)
+c) in der jedes Schwein jederzeit Zugang zu gesundheitlich unbedenklichem und in ausreichender Menge vorhandenem organischen und faserreichen Beschäftigungsmaterial hat, das das Schwein untersuchen und bewegen kann und vom Schwein veränderbar ist und damit dem Erkundungsverhalten dient, und
 
-d)
+d) in der den Tieren jederzeit ein Auslauf zur Verfügung steht, der entsprechend dem Durchschnittsgewicht der Tiere je Schwein mindestens eine abweichend von § 22 Absatz 3 Nummer 4 der Tierschutz-Nutztierhaltungsverordnung geschlossene, uneingeschränkt nutzbare Bodenfläche nach Tabelle 2 aufweist,
 
-2.
+oder
 
-a)
+2. in einer Haltungseinrichtung gehalten werden,
 
-b)
+a) die die Anforderungen nach § 3 der Tierschutz-Nutztierhaltungsverordnung erfüllt,
 
-c)
+b) in der sie dauerhaft im Freien ohne festen Stall gehalten werden und
 
-### Anlage 5 — (zu § 7 Absatz 2)
+c) in der jedes Schwein jederzeit Zugang zu gesundheitlich unbedenklichem und in ausreichender Menge vorhandenem organischen und faserreichen Beschäftigungsmaterial hat, das das Schwein untersuchen und bewegen kann und vom Schwein veränderbar ist und damit dem Erkundungsverhalten dient.
 
-1.
+Abweichend von Satz 2 Nummer 1 Buchstabe d oder Nummer 2 Buchstabe b kann die Zeit, in der den Tieren der Auslauf zur Verfügung steht, für die erforderliche Dauer der Reinigung oder kurzzeitig, soweit dies im Einzelfall aus Gründen des Tierschutzes zwingend erforderlich ist, reduziert werden. Für den Zeitraum, in dem die Tiere nicht im Freien ohne festen Stall gehalten werden, müssen abweichend von Satz 2 Nummer 2 Buchstabe b die Tiere in einer Haltungseinrichtung gehalten werden, die die Anforderungen nach den §§ 3, 22 und 29 Absatz 2 Satz 1 der Tierschutz-Nutztierhaltungsverordnung erfüllt.
 
-a)
+Tabelle 1
 
-b)
+| 1 | 2 |
+| --- | --- |
+| Durchschnittsgewicht in Kilogramm | Bodenfläche in Quadratmetern |
+| über 30 bis 50 | 0,5 |
+| über 50 bis 120 | 1,0 |
+| über 120 | 1,5 |
 
-c)
+Tabelle 2
 
-d)
+| 1 | 2 |
+| --- | --- |
+| Durchschnittsgewicht in Kilogramm | Bodenfläche in Quadratmetern |
+| über 30 bis 50 | 0,25 |
+| über 50 bis 120 | 0,5 |
+| über 120 | 0,8 |
 
-e)
+### Anlage 5 — (zu § 7 Absatz 2) Kennzeichnung bei vorverpackten Lebensmitteln in schwarzer Farbe
 
-2.
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 28 - 29)
 
-a)
+1. Muster der Tierhaltungskennzeichnung nach § 7 Absatz 2:
 
-b)
+a) Muster Haltungsform „Stall“
 
-1.
+[Abbildung: siehe amtliche Fassung]
 
-2.
+b) Muster Haltungsform „Stall+Platz“
 
-3.
+[Abbildung: siehe amtliche Fassung]
 
-4.
+c) Muster Haltungsform „Frischluftstall“
 
-5.
+[Abbildung: siehe amtliche Fassung]
 
-c)
+d) Muster Haltungsform „Auslauf/Weide“
 
-d)
+[Abbildung: siehe amtliche Fassung]
 
-e)
+e) Muster Haltungsform „Bio“
 
-f)
+[Abbildung: siehe amtliche Fassung]
 
-### Anlage 6 — (zu § 7 Absatz 3 Satz 3)
+2. Technische Beschreibung der Tierhaltungskennzeichnung nach § 7 Absatz 2:
 
-1.
+a) Farben
 
-2.
+Die Kennzeichnung hat zweifarbig zu sein. Die Buchstaben, die umrandeten abgerundeten Rechtecke und der QR-Code sind in schwarz zu drucken. Der Hintergrund hat weiß zu sein.
 
-a)
+Schwarz-Anteil (black = 100 %)
 
-b)
+b) Ausgestaltung
 
-1.
+Die Kennzeichnung hat aus einem umrandeten abgerundeten Rechteck zu bestehen. In dem Rechteck hat linksseitig vertikal von links unten nach links oben das Wort „Tierhaltung“ zu stehen. Rechts neben dem Wort „Tierhaltung“ haben untereinander fünf umrandete abgerundete Rechtecke zu stehen. Neben jedem Rechteck hat eine der fünf Haltungsformen in nachfolgender Reihenfolge von oben nach unten zu stehen:
 
-2.
+1. „Bio“,
 
-3.
+2. „Auslauf/Weide“,
 
-4.
+3. „Frischluftstall“,
 
-5.
+4. „Stall+Platz“,
 
-c)
+5. „Stall“.
 
-### Anlage 7 — (zu § 8)
+Die einschlägige Haltungsform ist durch eine schwarze Füllung des abgerundeten Rechtecks zu markieren. Rechts neben den Haltungsformen hat sich ein QR-Code zu befinden, mit dem Informationen zu den Haltungsformen auf der Internetseite www.tierhaltungskennzeichnung.de/scan abgerufen werden können.
 
-1.
+c) Schutzzone
 
-2.
+Die Kennzeichnung ist von einer rechteckigen freien Fläche zu umrahmen, in der keine Schriftzüge oder andere Zeichnungen erlaubt sind. Die Breite der Fläche nach Satz 1 muss in jede Richtung mindestens einem Achtel der Breite der Kennzeichnung entsprechen.
 
-a)
+d) Größe
 
-b)
+Bei der Kennzeichnung ist eine Schriftgröße mit einer x-Höhe von mindestens 1,2 Millimetern zu verwenden. Abweichend von Satz 1 darf bei Verpackungen oder Behältnissen, deren größte Oberfläche weniger als 80 Quadratzentimeter beträgt, die x-Höhe der Schriftgröße mindestens 0,9 Millimeter betragen.
 
-### Anlage 8 — (zu § 11)
+Definition der x-Höhe
 
-1.
+[Abbildung: siehe amtliche Fassung]
 
-2.
+Legende
 
-a)
+| 1 | Oberlinie |
+| --- | --- |
+| 2 | Versallinie |
+| 3 | Mittellinie |
+| 4 | Grundlinie |
+| 5 | Unterlinie |
+| 6 | x-Höhe |
+| 7 | Schriftgröße |
 
-b)
+e) Drehung
 
-1.
+Die Kennzeichnung darf in jede Richtung um höchstens 15 Grad gedreht werden.
 
-2.
+f) Größen und Raumverhältnis
 
-3.
+Das Größenverhältnis und das räumliche Verhältnis der Wort- und der Grafikbestandteile der Kennzeichnung zueinander dürfen nicht verändert werden.
 
-4.
+### Anlage 6 — (zu § 7 Absatz 3 Satz 3) Kennzeichnung in schwarzer Farbe bei vorverpackten Lebensmitteln tierischen Ursprungs von unterschiedlichen Tierarten
 
-5.
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 30)
 
-c)
+1. Muster der Tierhaltungskennzeichnung nach § 7 Absatz 3 Satz 3
 
-1.
+[Abbildung: siehe amtliche Fassung]
 
-2.
+2. Technische Beschreibung
 
-a)
+a) Farben
 
-b)
+Die Kennzeichnung hat zweifarbig zu sein. Die Buchstaben, die umrandeten abgerundeten Rechtecke und der QR-Code sind in schwarz zu drucken. Die Zahlen und Zeichen in den schwarz markierten abgerundeten Rechtecken haben weiß zu sein. Der Hintergrund hat weiß zu sein.
 
-1.
+Schwarz-Anteil (black = 100 %)
 
-2.
+b) Ausgestaltung
 
-3.
+Die Kennzeichnung hat aus einem umrandeten abgerundeten Rechteck zu bestehen. In dem Rechteck hat linksseitig vertikal von links unten nach links oben das Wort „Tierhaltung“ zu stehen. Rechts neben dem Wort „Tierhaltung“ haben untereinander fünf umrandete abgerundete Rechtecke zu stehen. Neben jedem Rechteck hat eine der fünf Haltungsformen in der Reihenfolge von oben nach unten zu stehen:
 
-4.
+1. „Bio“,
 
-5.
+2. „Auslauf/Weide“,
 
-c)
+3. „Frischluftstall“,
 
-### Anlage 9 — (zu § 14 Absatz 5)
+4. „Stall+Platz“,
 
-Die Kennung für die Haltung als Bestandteil der Kennnummer für Haltungseinrichtungen inländischer Betriebe hat sich nach Maßgabe der folgenden Tabelle aus einer Kennung für die Tierart, die Haltungsform, das Herkunftsland und das Bundesland, in dem der Betrieb seinen Sitz hat, zusammenzusetzen: Beispiel: SWSTADE01
+5. „Stall“.
 
-### Anlage 10 — (zu § 27 Absatz 2)
+Die einschlägigen Haltungsformen sind durch eine schwarze Füllung der abgerundeten Rechtecke zu markieren.
 
-Die Kennung für die Haltung als Bestandteil der Kennnummer für Haltungseinrichtungen ausländischer Betriebe hat sich nach Maßgabe der folgenden Tabelle aus einer Kennung für die Tierart, die Haltungsform und das Herkunftsland, in dem der Betrieb seinen Sitz hat, zusammenzusetzen: Beispiel: SWSTAEL
+Rechts neben den Haltungsformen hat sich ein QR-Code zu befinden, mit dem Informationen zu den Haltungsformen auf der Internetseite www.tierhaltungskennzeichnung.de/scan abgerufen werden können.
 
-### Anlage 11 — (zu § 41)
+Zusätzlich ist linksbündig über dem umrandeten abgerundeten Rechteck in fettgedruckter schwarzer Schrift das Wort „Tierart“ gefolgt von der Tierart, von denen der kennzeichnungspflichtige Teil des Lebensmittels gewonnen wurde, anzugeben.
 
-1.
+c) Schutzzone, Größe, Drehung, Größen- und Raumverhältnis
 
-2.
+Die technische Beschreibung der Anlage 5 Nummer 2 Buchstabe c bis f gilt entsprechend.
 
-3.
+### Anlage 7 — (zu § 8) Kennzeichnung bei vorverpackten Lebensmitteln in Farbe
 
-4.
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 31)
 
-5.
+1. Muster der Tierhaltungskennzeichnung nach § 8:
 
-6.
+[Abbildung: siehe amtliche Fassung]
+
+2. Technische Beschreibung der Tierhaltungskennzeichnung nach § 8:
+
+a) Farben
+
+Die Kennzeichnung hat vierfarbig zu sein. Die Buchstaben, das umrandete abgerundete Rechteck, das die einschlägige Haltungsform markiert, und der QR-Code sind in schwarz zu drucken. Die abgerundeten Rechtecke, die nicht zu markieren sind, sind ohne Umrandung in weiß zu drucken. Der Hintergrund hat mintgrün zu sein. Der Hintergrund des QR-Codes hat weiß zu sein. Der äußere Rand hat blass mintgrün zu sein.
+
+Schwarz-Anteil (black = 100 %)
+
+Mintgrün-Anteil (Druck-Farbwerte CMYK: C = 65 %, M = 0 %, Y = 30 %, K = 0 %)
+
+Blass-Mintgrün-Anteil (Druck-Farbwerte CMYK: C = 65 % M = 0 % Y = 30 % K = 0 %)
+
+b) Ausgestaltung, Schutzzone, Größe, Drehung, Größen- und Raumverhältnis
+
+Die technische Beschreibung der Anlage 5 Nummer 2 Buchstabe b bis f gilt entsprechend.
+
+### Anlage 8 — (zu § 11) Sonderfälle der Kennzeichnung bei vorverpackten Lebensmitteln in schwarzer Farbe
+
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 32 - 33)
+
+Abschnitt I: Tierhaltungskennzeichnung nach § 11 Absatz 1 und 3
+
+1. Muster
+
+[Abbildung: siehe amtliche Fassung]
+
+2. Technische Beschreibung
+
+a) Farben
+
+Die Kennzeichnung hat zweifarbig zu sein. Die Buchstaben, die umrandeten abgerundeten Rechtecke und der QR-Code sind in schwarz zu drucken. Die Zahlen und Zeichen in den schwarz markierten abgerundeten Rechtecken haben weiß zu sein. Der Hintergrund hat weiß zu sein.
+
+Schwarz-Anteil (black = 100 %)
+
+b) Ausgestaltung
+
+Die Kennzeichnung hat aus einem umrandeten abgerundeten Rechteck zu bestehen. In dem Rechteck hat linksseitig vertikal von links unten nach links oben das Wort „Tierhaltung“ zu stehen. Rechts neben dem Wort „Tierhaltung“ haben untereinander fünf umrandete abgerundete Rechtecke zu stehen. Neben jedem Rechteck hat eine der fünf Haltungsformen in nachfolgender Reihenfolge von oben nach unten zu stehen:
+
+1. „Bio“,
+
+2. „Auslauf/Weide“,
+
+3. „Frischluftstall“,
+
+4. „Stall+Platz“,
+
+5. „Stall“.
+
+Die einschlägigen Haltungsformen sind durch eine schwarze Füllung der abgerundeten Rechtecke zu markieren.
+
+In den markierten abgerundeten Rechtecken ist der jeweilige Anteil der Haltungsform am gesamten Lebensmittel als Prozentwert in weißer Schrift anzugeben.
+
+Rechts neben den Haltungsformen hat sich ein QR-Code zu befinden, mit dem Informationen zu den Haltungsformen auf der Internetseite www.tierhaltungskennzeichnung.de/scan abgerufen werden können.
+
+c) Schutzzone, Größe, Drehung, Größen- und Raumverhältnis
+
+Die technische Beschreibung der Anlage 5 Nummer 2 Buchstabe c bis f gilt entsprechend.
+
+Abschnitt II: Tierhaltungskennzeichnung nach § 11 Absatz 2 und 4
+
+1. Muster
+
+[Abbildung: siehe amtliche Fassung]
+
+2. Technische Beschreibung
+
+a) Farben
+
+Die Kennzeichnung hat zweifarbig zu sein. Die Buchstaben, die umrandeten abgerundeten Rechtecke und der QR-Code sind in schwarz zu drucken. Die Zahlen und Zeichen in den schwarz markierten abgerundeten Rechtecken haben weiß zu sein. Der Hintergrund hat weiß zu sein.
+
+Schwarz-Anteil (black = 100 %)
+
+b) Ausgestaltung
+
+Die Kennzeichnung hat aus einem umrandeten abgerundeten Rechteck zu bestehen. In dem Rechteck hat linksseitig vertikal von links unten nach links oben das Wort „Tierhaltung“ zu stehen. Rechts neben dem Wort „Tierhaltung“ haben untereinander fünf umrandete abgerundete Rechtecke zu stehen. Neben jedem Rechteck hat eine der fünf Haltungsformen in nachfolgender Reihenfolge von oben nach unten zu stehen:
+
+1. „Bio“,
+
+2. „Auslauf/Weide“,
+
+3. „Frischluftstall“,
+
+4. „Stall+Platz“,
+
+5. „Stall“.
+
+Die einschlägigen Haltungsformen sind durch eine schwarze Füllung der abgerundeten Rechtecke zu markieren.
+
+In den abgerundeten Rechtecken ist der jeweilige Anteil der kennzeichnungspflichtigen Haltungsformen am gesamten Lebensmittel als Prozentwert in weißer Schrift anzugeben.
+
+Rechts neben den Haltungsformen hat sich ein QR-Code zu befinden, mit dem Informationen zu den Haltungsformen auf der Internetseite www.tierhaltungskennzeichnung.de/scan abgerufen werden können.
+
+Zusätzlich ist mittig unter dem umrandeten abgerundeten Rechteck in fettgedruckter schwarzer Schrift der Anteil des nicht kennzeichnungspflichtigen Lebensmittels am gesamten Lebensmittel als Prozentwert, gefolgt von der Angabe „kennzeichnungsfreier Anteil“ anzugeben.
+
+c) Schutzzone, Größe, Drehung, Größen- und Raumverhältnis
+
+Die technische Beschreibung der Anlage 5 Nummer 2 Buchstabe c bis f gilt entsprechend.
+
+### Anlage 9 — (zu § 14 Absatz 5) Kennung für die Haltung bei inländischen Betrieben
+
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 34)
+
+Die Kennung für die Haltung als Bestandteil der Kennnummer für Haltungseinrichtungen inländischer Betriebe hat sich nach Maßgabe der folgenden Tabelle aus einer Kennung für die Tierart, die Haltungsform, das Herkunftsland und das Bundesland, in dem der Betrieb seinen Sitz hat, zusammenzusetzen:
+
+| 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- |
+| Tierart | Haltungsform | Herkunftsland | Bundesland |
+| SW – Schwein | STA – Stall STP – Stall+Platz FRI – Frischluftstall AFW – Auslauf/Weide BIO – Bio | DE – Deutschland | 01 – Schleswig-Holstein 02 – Hamburg 03 – Niedersachsen 04 – Bremen 05 – Nordrhein-Westfalen 06 – Hessen 07 – Rheinland-Pfalz 08 – Baden-Württemberg 09 – Bayern 10 – Saarland 11 – Berlin 12 – Brandenburg 13 – Mecklenburg-Vorpommern 14 – Sachsen 15 – Sachsen-Anhalt 16 – Thüringen |
+
+Beispiel: SWSTADE01
+
+### Anlage 10 — (zu § 27 Absatz 2) Kennung für die Haltung bei ausländischen Betrieben
+
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 35)
+
+Die Kennung für die Haltung als Bestandteil der Kennnummer für Haltungseinrichtungen ausländischer Betriebe hat sich nach Maßgabe der folgenden Tabelle aus einer Kennung für die Tierart, die Haltungsform und das Herkunftsland, in dem der Betrieb seinen Sitz hat, zusammenzusetzen:
+
+| 1 | 2 | 3 |
+| --- | --- | --- |
+| Tierart | Haltungsform | Herkunftsland |
+| SW – Schwein | STA – Stall STP – Stall+Platz FRI – Frischluftstall AFW – Auslauf/Weide BIO – Bio | Verwendung des zweistelligen ISO-Codes (ISO 3166 alpha-2), außer für Griechenland (EL) |
+
+Beispiel: SWSTAEL
+
+### Anlage 11 — (zu § 41) Fundstellenverzeichnis der Verordnungen der Europäischen Gemeinschaft oder der Europäischen Union
+
+(Fundstelle: BGBl. 2023 I Nr. 220, S. 36)
+
+1. Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist,
+
+2. Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55; ABl. L 226 vom 25.6.2004, S. 22; ABl. L 204 vom 4.8.2007, S. 26; ABl. L 46 vom 21.2.2008, S. 50; ABl. L 119 vom 13.5.2010, S. 26; ABl. L 160 vom 12.6.2013, S. 15; ABl. L 13 vom 16.1.2019, S. 12), die zuletzt durch die Verordnung (EU) 2021/1756 (ABl. L 357 vom 8.10.2021, S. 27) geändert worden ist,
+
+3. Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/EG und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; ABl. L 331 vom 18.11.2014, S. 40; ABl. L 50 vom 21.2.2015, S. 48; ABl. L 266 vom 30.9.2016, S. 7), die zuletzt durch die Verordnung (EU) 2015/2283 (ABl. L 327 vom 11.12.2015, S. 1) geändert worden ist,
+
+4. Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates vom 9. März 2016 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit (ABl. L 84 vom 31.3.2016, S. 1; ABl. L 57 vom 3.3.2017, S. 65; ABl. L 84 vom 20.3.2020, S. 24; ABl. L 48 vom 11.2.2021, S. 3; ABl. L 224 vom 24.6.2021, S. 42),
+
+5. Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; ABl. L 314 vom 22.11.2016, S. 72; ABl. L 127 vom 23.5.2018, S. 2; ABl. L 74 vom 4.3.2021, S. 35),
+
+6. Verordnung (EU) 2018/848 des Europäischen Parlaments und des Rates vom 30. Mai 2018 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) Nr. 834/2007 des Rates (ABl. L 150 vom 14.6.2018, S. 1; ABl. L 260 vom 17.10.2018, S. 25; ABl. L 262 vom 19.10.2018, S. 90; ABl. L 270 vom 29.10.2018, S. 37; ABl. L 305 vom 26.11.2019, S. 59; ABl. L 37 vom 10.2.2020, S. 26; ABl. L 324 vom 6.10.2020, S. 65; ABl. L 7 vom 11.1.2021, S. 53; ABl. L 204 vom 10.6.2021, S. 47; ABl. L 318 vom 9.9.2021, S. 5), die zuletzt durch die Delegierte Verordnung (EU) 2022/474 (ABl. L 98 vom 25.3.2022, S. 1) geändert worden ist.

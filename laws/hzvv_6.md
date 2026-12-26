@@ -1,5 +1,4 @@
-# Sechste Verordnung über die Versicherung von Arbeitnehmern in der
-hüttenknappschaftlichen Zusatzversicherung
+# Sechste Verordnung über die Versicherung von Arbeitnehmern in der hüttenknappschaftlichen Zusatzversicherung
 
 **Abkürzung:** HZvV 6
 **Ausfertigungsdatum:** 1987-09-28
@@ -26,6 +25,8 @@ In der hüttenknappschaftlichen Zusatzversicherung sind pflichtversichert die in
 
 6. der Firma Krempel Nachfolger A. Backes GmbH, Homburg.
 
+Dies gilt nicht für Personen, die von der Versicherungspflicht in dieser Versicherung befreit sind.
+
 ### § 2
 
 Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 23 des Hüttenknappschaftlichen Zusatzversicherungs-Gesetzes auch im Land Berlin.
@@ -40,8 +41,14 @@ Es treten in Kraft
 
 3. § 1 Satz 1 Nr. 4 mit Wirkung vom 25. Februar 1986,
 
-4. § 1 Satz 1 Nr. 3 mit Wirkung vom 17. Januar 1986 und
+4. § 1 Satz 1 Nr. 3 mit Wirkung vom 17. Januar 1986
+
+und
 
 5. § 1 Satz 1 Nr. 2 mit Wirkung vom 16. Januar 1986.
 
+Im übrigen tritt diese Verordnung mit Wirkung vom 17. Oktober 1984 in Kraft.
+
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

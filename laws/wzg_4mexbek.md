@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage
+
+(Inhalt: Nicht darstellbares Prüf- und Gewährzeichen,
+
+Fundstelle: BGBl. I 1984, 652)

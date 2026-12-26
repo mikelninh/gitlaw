@@ -1,7 +1,4 @@
-# Gesetz über die Berufe des Psychologischen
-Psychotherapeuten und des Kinder- und Jugendlichenpsychotherapeuten,
-zur Änderung des Fünften Buches Sozialgesetzbuch und
-anderer Gesetze
+# Gesetz über die Berufe des Psychologischen Psychotherapeuten und des Kinder- und Jugendlichenpsychotherapeuten, zur Änderung des Fünften Buches Sozialgesetzbuch und anderer Gesetze
 
 **Abkürzung:** PsychThG/SGB5uaÄndG
 **Ausfertigungsdatum:** 1998-06-16

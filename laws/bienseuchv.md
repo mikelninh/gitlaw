@@ -2,7 +2,8 @@
 
 **Abkürzung:** BienSeuchV
 **Ausfertigungsdatum:** 1972-04-10
-**Stand:** Neugefasst durch Bek. v. 3.11.2004 I 2738;
+**Stand:** zuletzt geändert durch Art. 7 V v. 17.4.2014 I 388
+**Hinweis:** Neugefasst durch Bek. v. 3.11.2004 I 2738;
 
 ---
 
@@ -30,6 +31,8 @@ Wer Bienen halten will, hat dies spätestens bei Beginn der Tätigkeit der zust�
 
 3. Seuchenwachs be- oder verarbeitet wird,
 
+unterliegen der Beaufsichtigung durch die zuständige Behörde.
+
 (2) In Betrieben, in denen Honig gewerbsmäßig behandelt wird, müssen zur Aufbewahrung, Be- und Verarbeitung, zum Abfüllen und für die Beförderung von Honig benutzte Gegenstände nach Gebrauch
 
 1. mit kochendem Wasser gründlich gereinigt,
@@ -37,6 +40,8 @@ Wer Bienen halten will, hat dies spätestens bei Beginn der Tätigkeit der zust�
 2. für mindestens 20 Minuten einer Temperatur von mindestens 230 Grad C ausgesetzt oder
 
 3. so aufbewahrt werden, dass sie Bienen nicht zugänglich sind.
+
+Die Betriebsräume sind bienendicht zu halten.
 
 (3) Honig aus Betrieben, in denen Honig gewerbsmäßig behandelt wird, darf nur so beseitigt werden, dass er Bienen nicht zugänglich ist.
 
@@ -74,8 +79,7 @@ Die zuständige Behörde kann anordnen, dass in einem Sperrbezirk, in einem nach
 
 Von Bienen nicht mehr besetzte Bienenwohnungen sind vom Besitzer der Bienen stets bienendicht verschlossen zu halten.
 
-## 2.: Schutzmaßregeln vor amtlicher Feststellung
-der Amerikanischen Faulbrut oder des Seuchenverdachts
+## 2.: Schutzmaßregeln vor amtlicher Feststellung der Amerikanischen Faulbrut oder des Seuchenverdachts
 
 ### § 7
 
@@ -85,10 +89,11 @@ der Amerikanischen Faulbrut oder des Seuchenverdachts
 
 2. Bienenvölker und Bienen nicht in den Bienenstand verbracht
 
+werden. Die Sätze 1 und 2 gelten nicht für Honig, der nicht zur Verfütterung von Bienen bestimmt ist.
+
 (2) Darüber hinaus darf der Bienenstand nur von dem Besitzer, seinem Vertreter, den mit der Beaufsichtigung, Wartung und Pflege der Bienenvölker betrauten Personen, von Tierärzten und von Personen im amtlichen Auftrag betreten werden.
 
-## 3.: Schutzmaßregeln nach amtlicher Feststellung
-der Amerikanischen Faulbrut
+## 3.: Schutzmaßregeln nach amtlicher Feststellung der Amerikanischen Faulbrut
 
 ### § 8
 
@@ -144,6 +149,8 @@ der Amerikanischen Faulbrut
 
 4. Bienenvölker oder Bienen dürfen nicht in den Sperrbezirk verbracht werden.
 
+Im Falle des Satzes 1 Nr. 1 findet § 9 Abs. 2 Satz 2 entsprechend Anwendung.
+
 (2) Die Vorschrift des Absatzes 1 Nr. 3 findet keine Anwendung auf
 
 1. Wachs, Waben, Wabenteile und Wabenabfälle, wenn sie an wachsverarbeitende Betriebe, die über die erforderliche Einrichtung zur Entseuchung des Wachses verfügen, unter der Kennzeichnung "Seuchenwachs" abgegeben werden, und
@@ -162,7 +169,15 @@ der Amerikanischen Faulbrut
 
 1. alle Bienenvölker des verseuchten Bienenstandes verendet oder getötet und unschädlich beseitigt worden sind oder
 
-2. die an der Seuche erkrankten Bienenvölker des verseuchten Bienenstandesa)verendet oder getötet und unschädlich beseitigt oder b)behandelt worden sind und c)die Untersuchung nach § 9 Abs. 2 einen negativen Befund ergeben hatund verendet oder getötet und unschädlich beseitigt oder behandelt worden sind und die Untersuchung nach § 9 Abs. 2 einen negativen Befund ergeben hat und
+2. die an der Seuche erkrankten Bienenvölker des verseuchten Bienenstandes
+
+a) verendet oder getötet und unschädlich beseitigt oder
+
+b) behandelt worden sind und
+
+c) die Untersuchung nach § 9 Abs. 2 einen negativen Befund ergeben hat
+
+und
 
 3. die Entseuchung unter amtlicher Überwachung durchgeführt und vom beamteten Tierarzt abgenommen worden ist.
 
@@ -198,8 +213,7 @@ Der Besitzer von Bienenvölkern hat Honig, Waben, Wabenteile, Wabenabfälle, Wac
 
 (weggefallen)
 
-## 2.: Schutzmaßregeln vor amtlicher Feststellung des Befalls mit dem
-Kleinen Beutenkäfer oder des Verdachts des Befalls
+## 2.: Schutzmaßregeln vor amtlicher Feststellung des Befalls mit dem Kleinen Beutenkäfer oder des Verdachts des Befalls
 
 ### § 17
 
@@ -209,10 +223,11 @@ Kleinen Beutenkäfer oder des Verdachts des Befalls
 
 2. Bienenvölker und Bienen nicht in den Bienenstand verbracht werden.
 
+Die Sätze 1 und 2 Nr. 1 gelten nicht, soweit lebende oder tote Bienen, Waben, Wabenteile, Wabenabfälle, unbehandeltes Wachs, Futtervorräte oder Käferproben zum Zwecke der Untersuchung in einer von der zuständigen Behörde bestimmten Untersuchungseinrichtung entfernt werden.
+
 (2) Darüber hinaus dürfen der Bienenstand und das Futtervorratslager nur von dem Besitzer, seinem Vertreter, den mit der Beaufsichtigung, Wartung und Pflege der Bienenvölker betrauten Personen, von Tierärzten und von Personen im amtlichen Auftrag betreten werden.
 
-## 3.: Schutzmaßregeln nach amtlicher Feststellung des Befalls mit dem
-Kleinen Beutenkäfer
+## 3.: Schutzmaßregeln nach amtlicher Feststellung des Befalls mit dem Kleinen Beutenkäfer
 
 ### § 18
 
@@ -228,6 +243,8 @@ Kleinen Beutenkäfer
 
 5. In dem Bienenstand gewonnener Honig darf an Bienen nicht verfüttert werden.
 
+Abweichend von Satz 1 Nr. 2 dürfen lebende oder tote Bienen, Waben, Wabenteile, Wabenabfälle, Wachs oder Futtervorräte zum Zwecke der Untersuchung in einer von der zuständigen Behörde bestimmten Untersuchungseinrichtung oder zur unschädlichen Beseitigung nach Anweisung des beamteten Tierarztes entfernt werden.
+
 (2) Absatz 1 Satz 1 Nr. 2 findet keine Anwendung auf Honig, der nicht zur Verfütterung an Bienen bestimmt ist.
 
 (3) Die zuständige Behörde untersucht unverzüglich alle Bienenvölker im Umkreis von mindestens drei Kilometern um den betroffenen Bienenstand auf den Befall mit dem Kleinen Beutenkäfer.
@@ -242,9 +259,23 @@ Kleinen Beutenkäfer
 
 (2) Führen die Untersuchungen nach Absatz 1 Nr. 1 zu dem Ergebnis, dass der festgestellte Befall zurückzuführen ist auf
 
-1. das Verbringen von Bienen, Bienenbrut, Waben, Wabenteilen, Wachs oder Futtervorräten aus einem anderen Mitgliedstaat oder die Einfuhr aus einem Drittland und ist das Verbringen oder die Einfuhr innerhalb des letzten Jahres vor der Feststellung des Befalls mit dem Kleinen Beutenkäfer erfolgt, ordnet die zuständige Behördea)die Tötung aller Bienenvölker des Besitzers des befallenen Bienenstandes nach Verschließen der Bienenwohnungen, b)die unschädliche Beseitigung der Bienenwohnungen, der Mittelwände, der Waben, der Wabenteile, der Wabenabfälle, des Wachses und der Futtervorräte sowie ähnlicher Gegenstände, die mit dem Kleinen Beutenkäfer in Berührung gekommen sein können, und c)die Reinigung der Gerätschaften die Tötung aller Bienenvölker des Besitzers des befallenen Bienenstandes nach Verschließen der Bienenwohnungen, die unschädliche Beseitigung der Bienenwohnungen, der Mittelwände, der Waben, der Wabenteile, der Wabenabfälle, des Wachses und der Futtervorräte sowie ähnlicher Gegenstände, die mit dem Kleinen Beutenkäfer in Berührung gekommen sein können, und die Reinigung der Gerätschaften an;
+1. das Verbringen von Bienen, Bienenbrut, Waben, Wabenteilen, Wachs oder Futtervorräten aus einem anderen Mitgliedstaat oder die Einfuhr aus einem Drittland und ist das Verbringen oder die Einfuhr innerhalb des letzten Jahres vor der Feststellung des Befalls mit dem Kleinen Beutenkäfer erfolgt, ordnet die zuständige Behörde
 
-2. eine andere Ursache als das Verbringen oder die Einfuhr nach Nummer 1 oder lässt sich die Ursache für den Befall nicht ermitteln, ordnet die zuständige Behörde unter Berücksichtigung der Befallssituationa)die Schutzmaßregeln nach Nummer 1 oder b)die Behandlung des betroffenen Bienenstandes gegen den Kleinen Beutenkäfer sowie die Reinigung und Entseuchung des Bienenstandes, der Bienenwohnungen, der Mittelwände, der Waben, der Wabenteile, der Wabenabfälle, des Wachses, des Futtervorratslagers und der Gerätschaften die Schutzmaßregeln nach Nummer 1 oder die Behandlung des betroffenen Bienenstandes gegen den Kleinen Beutenkäfer sowie die Reinigung und Entseuchung des Bienenstandes, der Bienenwohnungen, der Mittelwände, der Waben, der Wabenteile, der Wabenabfälle, des Wachses, des Futtervorratslagers und der Gerätschaften an.
+a) die Tötung aller Bienenvölker des Besitzers des befallenen Bienenstandes nach Verschließen der Bienenwohnungen,
+
+b) die unschädliche Beseitigung der Bienenwohnungen, der Mittelwände, der Waben, der Wabenteile, der Wabenabfälle, des Wachses und der Futtervorräte sowie ähnlicher Gegenstände, die mit dem Kleinen Beutenkäfer in Berührung gekommen sein können, und
+
+c) die Reinigung der Gerätschaften
+
+an;
+
+2. eine andere Ursache als das Verbringen oder die Einfuhr nach Nummer 1 oder lässt sich die Ursache für den Befall nicht ermitteln, ordnet die zuständige Behörde unter Berücksichtigung der Befallssituation
+
+a) die Schutzmaßregeln nach Nummer 1 oder
+
+b) die Behandlung des betroffenen Bienenstandes gegen den Kleinen Beutenkäfer sowie die Reinigung und Entseuchung des Bienenstandes, der Bienenwohnungen, der Mittelwände, der Waben, der Wabenteile, der Wabenabfälle, des Wachses, des Futtervorratslagers und der Gerätschaften
+
+an.
 
 ### § 20
 
@@ -270,8 +301,7 @@ Die zuständige Behörde macht den Befall mit dem Kleinen Beutenkäfer öffentli
 
 6. in den Fällen des § 19 Abs. 2 Nr. 2 Buchstabe b eine Untersuchung der behandelten Bienenvölker, der entseuchten Bienenstände und Bienenwohnungen sowie des Futtervorratslagers drei Wochen nach Abschluss der Behandlung durch die zuständige Behörde einen negativen Befund ergeben hat.
 
-## 1.: Schutzmaßregeln vor amtlicher Feststellung des Befalls mit der
-Tropilaelaps-Milbe oder des Verdachts des Befalls
+## 1.: Schutzmaßregeln vor amtlicher Feststellung des Befalls mit der Tropilaelaps-Milbe oder des Verdachts des Befalls
 
 ### § 22
 
@@ -281,10 +311,11 @@ Tropilaelaps-Milbe oder des Verdachts des Befalls
 
 2. Bienenvölker und Bienen nicht in den Bienenstand verbracht
 
+werden. Die Sätze 1 und 2 Nr. 1 gelten nicht, soweit lebende oder tote Bienen oder Bienenbrut zum Zwecke der Untersuchung in einer von der zuständigen Behörde bestimmten Untersuchungseinrichtung entfernt werden.
+
 (2) Darüber hinaus darf der Bienenstand nur von dem Besitzer, seinem Vertreter, den mit der Beaufsichtigung, Wartung und Pflege der Bienenvölker betrauten Personen, von Tierärzten und von Personen im amtlichen Auftrag betreten werden.
 
-## 2.: Schutzmaßregeln nach amtlicher Feststellung des Befalls mit der
-Tropilaelaps-Milbe
+## 2.: Schutzmaßregeln nach amtlicher Feststellung des Befalls mit der Tropilaelaps-Milbe
 
 ### § 23
 
@@ -313,6 +344,8 @@ Tropilaelaps-Milbe
 1. aus dem Sperrbezirk entfernt oder
 
 2. in den Sperrbezirk verbracht
+
+werden dürfen.
 
 (3) Die zuständige Behörde kann ferner unter Berücksichtigung der Befallssituation anordnen, dass
 

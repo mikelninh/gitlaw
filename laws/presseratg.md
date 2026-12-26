@@ -1,5 +1,4 @@
-# Gesetz zur Gewährleistung der Unabhängigkeit des vom Deutschen Presserat
-eingesetzten Beschwerdeausschusses
+# Gesetz zur Gewährleistung der Unabhängigkeit des vom Deutschen Presserat eingesetzten Beschwerdeausschusses
 
 **Abkürzung:** PresseratG
 **Ausfertigungsdatum:** 1976-08-18

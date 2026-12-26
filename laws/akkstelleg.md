@@ -20,7 +20,13 @@
 
 1. unberechtigt eine Akkreditierung im Sinne des Artikels 2 Nummer 10 der Verordnung (EG) Nr. 765/2008 durchzuführen oder
 
-2. durch Bestätigung der Kompetenz von Konformitätsbewertungsstellen oder in sonstiger Weise den Anschein zu erwecken, Akkreditierungen im Sinne des Artikels 2 Nummer 10 der Verordnung (EG) Nr. 765/2008 durchzuführen, insbesondere dadurch, dass a)die Erfüllung von Anforderungen bestätigt wird, die Anforderungen aus harmonisierten Normen im Sinne des Artikels 2 Nummer 9 der Verordnung (EG) Nr. 765/2008 inhaltlich ganz oder teilweise entsprechen, wenn im Übrigen eine unberechtigte Akkreditierung im Sinne der Nummer 1 durchgeführt wird oderb)eine Konformitätsbewertungsstelle im Sinne des Artikels 2 Nummer 13 der Verordnung (EG) Nr. 765/2008 die Bezeichnung „Akkreditierung“ oder eine dieser Bezeichnung entsprechende Bezeichnung in einer anderen Amtssprache der Europäischen Union, jeweils auch in einer abweichenden Schreibweise, unberechtigt für von ihr ausgeführte Konformitätsbewertungen im Sinne des Artikels 2 Nummer 12 der Verordnung (EG) Nr. 765/2008 verwendet. die Erfüllung von Anforderungen bestätigt wird, die Anforderungen aus harmonisierten Normen im Sinne des Artikels 2 Nummer 9 der Verordnung (EG) Nr. 765/2008 inhaltlich ganz oder teilweise entsprechen, wenn im Übrigen eine unberechtigte Akkreditierung im Sinne der Nummer 1 durchgeführt wird oder eine Konformitätsbewertungsstelle im Sinne des Artikels 2 Nummer 13 der Verordnung (EG) Nr. 765/2008 die Bezeichnung „Akkreditierung“ oder eine dieser Bezeichnung entsprechende Bezeichnung in einer anderen Amtssprache der Europäischen Union, jeweils auch in einer abweichenden Schreibweise, unberechtigt für von ihr ausgeführte Konformitätsbewertungen im Sinne des Artikels 2 Nummer 12 der Verordnung (EG) Nr. 765/2008 verwendet.
+2. durch Bestätigung der Kompetenz von Konformitätsbewertungsstellen oder in sonstiger Weise den Anschein zu erwecken, Akkreditierungen im Sinne des Artikels 2 Nummer 10 der Verordnung (EG) Nr. 765/2008 durchzuführen, insbesondere dadurch, dass
+
+a) die Erfüllung von Anforderungen bestätigt wird, die Anforderungen aus harmonisierten Normen im Sinne des Artikels 2 Nummer 9 der Verordnung (EG) Nr. 765/2008 inhaltlich ganz oder teilweise entsprechen, wenn im Übrigen eine unberechtigte Akkreditierung im Sinne der Nummer 1 durchgeführt wird oder
+
+b) eine Konformitätsbewertungsstelle im Sinne des Artikels 2 Nummer 13 der Verordnung (EG) Nr. 765/2008 die Bezeichnung „Akkreditierung“ oder eine dieser Bezeichnung entsprechende Bezeichnung in einer anderen Amtssprache der Europäischen Union, jeweils auch in einer abweichenden Schreibweise, unberechtigt für von ihr ausgeführte Konformitätsbewertungen im Sinne des Artikels 2 Nummer 12 der Verordnung (EG) Nr. 765/2008 verwendet.
+
+In Zweifelsfällen entscheidet die Akkreditierungsstelle, ob im Falle des Satzes 1 Nummer 2 Buchstabe b eine Bezeichnung berechtigt geführt wird. Ist die Bezeichnung in der Firma oder als Zusatz zur Firma oder im Namen oder als Zusatz zum Namen eines Vereines verwendet, teilt die Akkreditierungsstelle dem zuständigen Registergericht ihre Entscheidung mit.
 
 (2) Ein Tätigwerden im Sinne des Absatzes 1 Satz 1 wird nicht durch die Erklärung ausgeschlossen, dass die Tätigkeit keine Akkreditierung im Sinne des Artikels 2 Nummer 10 der Verordnung (EG) Nr. 765/2008 sei.
 
@@ -29,6 +35,8 @@
 1. Tätigkeiten im Sinne des Absatzes 1 Satz 1 ganz oder teilweise untersagen oder
 
 2. im Falle des Absatzes 1 Satz 1 Nummer 1 oder Nummer 2 Buchstabe a die Verwendung der Bezeichnung „Akkreditierung“ oder einer dieser Bezeichnung entsprechenden Bezeichnung in einer anderen Amtssprache der Europäischen Union, jeweils auch in einer abweichenden Schreibweise, untersagen.
+
+Besteht der durch Tatsachen hinreichend begründete Verdacht eines Verstoßes gegen ein Verbot des Absatzes 1 Satz 1 und liegt Gefahr im Verzug vor, kann die Akkreditierungsstelle Maßnahmen nach Satz 1 in Verbindung mit Satz 2 auch vorläufig anordnen. Ist im Falle des Satzes 2 Nummer 2, auch in Verbindung mit Satz 3, die Bezeichnung in der Firma oder als Zusatz zur Firma oder im Namen oder als Zusatz zum Namen eines Vereines verwendet, unterrichtet die Akkreditierungsstelle das zuständige Registergericht.
 
 (4) Die in Rechtsvorschriften geregelte Zuständigkeit anderer Behörden, wegen Tätigkeiten im Sinne des Absatzes 1 Maßnahmen zu erlassen, wird nicht berührt. § 1 Absatz 2 ist entsprechend anzuwenden.
 
@@ -84,6 +92,8 @@
 
 5. der Verbraucher und Verbraucherinnen.
 
+Die Mitgliedschaft ist ehrenamtlich. Hinsichtlich der sachverständigen Personen nach Absatz 4 Nummer 1 und 2, sofern es sich um Stellen der Länder handelt, steht den Ländern das Vorschlagsrecht zu.
+
 (5) Das Bundesministerium für Wirtschaft und Energie beruft im Einvernehmen mit den in § 8 Absatz 1 Nummer 1 bis 7 genannten Bundesministerien für die Dauer von drei Jahren die Mitglieder des Akkreditierungsbeirates und für jedes Mitglied einen Vertreter oder eine Vertreterin. Die Zahl der Mitglieder soll 15 nicht überschreiten. Der Akkreditierungsbeirat wählt den Vorsitzenden oder die Vorsitzende aus seiner Mitte. Die Wahl des Vorsitzenden oder der Vorsitzenden bedarf der Bestätigung durch das Bundesministerium für Wirtschaft und Energie.
 
 (6) Die obersten Bundes- und Landesbehörden oder die von diesen bestimmten Stellen sowie die Akkreditierungsstelle haben das Recht, an Sitzungen des Akkreditierungsbeirates teilzunehmen und gehört zu werden sowie Tagesordnungspunkte anzumelden und Beratungsunterlagen einzubringen.
@@ -128,6 +138,12 @@ Ergänzend zu der Befugnis des § 15 Absatz 1 des Bundesgebührengesetzes kann d
 
 7. Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit
 
+durch Rechtsverordnung mit Zustimmung des Bundesrates eine juristische Person des Privatrechts mit Aufgaben und Befugnissen einer Akkreditierungsstelle beleihen, wenn die Voraussetzungen nach § 10 vorliegen. In der Rechtsverordnung nach Satz 1 können ferner nähere Bestimmungen getroffen werden über
+
+1. die Zuständigkeit der dort genannten Bundesministerien für die Aufsicht und
+
+2. die Ausgestaltung der Aufsicht.
+
 (2) Für den Fall, dass eine juristische Person des Privatrechts nicht nach Absatz 1 beliehen wird oder die Beleihung nach § 10 Absatz 3 beendet wird, kann das Bundesministerium für Wirtschaft und Energie im Einvernehmen mit den in Absatz 1 genannten Ministerien ein Bundesamt für Akkreditierung errichten.
 
 ### § 9 — Aufsicht
@@ -147,6 +163,8 @@ Ergänzend zu der Befugnis des § 15 Absatz 1 des Bundesgebührengesetzes kann d
 2. der Bund an der zu beleihenden juristischen Person des Privatrechts zu zwei Dritteln beteiligt ist oder der Bund und die Länder, soweit letztere dies wünschen, zu jeweils einem Drittel an der juristischen Person des Privatrechts beteiligt sind und
 
 3. die zu beleihende juristische Person des Privatrechts einen Akkreditierungsausschuss eingerichtet hat, der im Innenverhältnis in den in § 1 Absatz 2 Satz 2 genannten Bereichen die Akkreditierungsentscheidung trifft. Bei dessen Besetzung ist sicherzustellen, dass zwei Drittel der Mitglieder aus sach- und fachkundigen Personen, die Angehörige der die Befugnis erteilenden Behörden sind, berufen werden. Dazu sind den in § 8 Absatz 1 genannten Bundesministerien entsprechende Entsenderechte einzuräumen, die sie unter Einbeziehung der nach § 5 Absatz 8 zuständigen Fachbeiräte ausüben.
+
+Ein Anspruch auf Beleihung besteht nicht.
 
 (2) Die zu beleihende juristische Person des Privatrechts muss für die Akkreditierungsstelle über eine angemessene Haftpflichtversicherung mit einer Deckungssumme von wenigstens 10 Millionen Euro verfügen.
 

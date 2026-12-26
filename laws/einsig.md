@@ -2,7 +2,7 @@
 
 **Abkürzung:** EinSiG
 **Ausfertigungsdatum:** 2015-05-28
-**Stand:** Zuletzt geändert durch Art. 7 Abs. 15 G v. 12.5.2021 I 990
+**Stand:** Zuletzt geändert durch Art. 26 Abs. 5 G v. 25.3.2026 I Nr. 81
 
 ---
 
@@ -29,6 +29,16 @@ Die CRR-Kreditinstitute im Sinne des § 1 Absatz 3d Satz 1 des Kreditwesengesetz
 1. sich aus Beträgen, die auf einem Konto verblieben sind, oder aus Zwischenpositionen im Rahmen von Bankgeschäften ergeben und
 
 2. vom CRR-Kreditinstitut nach den geltenden gesetzlichen und vertraglichen Bedingungen zurückzuzahlen sind.
+
+Von Einlagen nach Satz 1 ausgenommen ist ein Guthaben, wenn
+
+1. die Existenz dieses Guthabens nur durch ein Finanzinstrument im Sinne des § 2 Absatz 4 des Wertpapierhandelsgesetzes nachgewiesen werden kann, es sei denn, es handelt sich um ein Sparprodukt, das durch ein auf eine benannte Person lautendes Einlagenzertifikat verbrieft ist und bereits zum 2. Juli 2014 bestand,
+
+2. das Guthaben nicht zum Nennwert rückzahlbar ist oder
+
+3. das Guthaben nur im Rahmen einer bestimmten, vom CRR-Kreditinstitut oder einem Dritten gestellten Garantie oder Vereinbarung rückzahlbar ist.
+
+Als Einlagen im Sinne dieses Gesetzes gelten auch Verbindlichkeiten aus Wertpapiergeschäften eines CRR-Kreditinstituts, das auch die Erlaubnis zum Betreiben von Bankgeschäften nach § 1 Absatz 1 Satz 2 Nummer 4 und 10 des Kreditwesengesetzes oder zur Erbringung von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 des Kreditwesengesetzes besitzt, sofern die Verbindlichkeiten des CRR-Kreditinstituts darin bestehen, den Kunden Besitz oder Eigentum an Geld zu verschaffen.
 
 (4) Entschädigungsfähige Einlagen eines CRR-Kreditinstituts im Sinne dieses Gesetzes sind alle Einlagen mit Ausnahme der nicht entschädigungsfähigen Einlagen gemäß § 6.
 
@@ -110,9 +120,21 @@ Nicht nach § 5 werden folgende Einlagen entschädigt:
 
 (2) Abweichend von Absatz 1 beträgt die Deckungssumme den Gegenwert von bis zu 500 000 Euro, wenn und soweit
 
-1. die Gesamtforderung des Einlegers gegen das CRR-Kreditinstitut den in Absatz 1 genannten Betrag übersteigt durch die Gutschrift folgender nicht regelmäßig ausgezahlter Beträge: a)Beträge, die aus Immobilientransaktionen im Zusammenhang mit privat genutzten Wohnimmobilien resultieren,b)Beträge, die soziale, gesetzlich vorgesehene Zwecke erfüllen und an bestimmte Lebensereignisse eines Einlegers geknüpft sind, wie Heirat, Scheidung, Renteneintritt, Ruhestand, Kündigung, Entlassung, Geburt, Krankheit, Pflegebedürftigkeit, Invalidität, Behinderung oder Tod,c)Beträge, die bestimmte Zwecke erfüllen und auf der Auszahlung von Versicherungsleistungen oder Entschädigungszahlungen für aus Gewalttaten verursachte gesundheitliche Schädigungen oder für durch nicht zu Recht erlittene Strafverfolgungsmaßnahmen verursachte Schäden beruhen,d)Beträge aus Zahlungen nach dem Recht anderer Staaten, die den in den Buchstaben a bis c genannten Leistungen und Zahlungen vergleichbar sind, und Beträge, die aus Immobilientransaktionen im Zusammenhang mit privat genutzten Wohnimmobilien resultieren, Beträge, die soziale, gesetzlich vorgesehene Zwecke erfüllen und an bestimmte Lebensereignisse eines Einlegers geknüpft sind, wie Heirat, Scheidung, Renteneintritt, Ruhestand, Kündigung, Entlassung, Geburt, Krankheit, Pflegebedürftigkeit, Invalidität, Behinderung oder Tod, Beträge, die bestimmte Zwecke erfüllen und auf der Auszahlung von Versicherungsleistungen oder Entschädigungszahlungen für aus Gewalttaten verursachte gesundheitliche Schädigungen oder für durch nicht zu Recht erlittene Strafverfolgungsmaßnahmen verursachte Schäden beruhen, Beträge aus Zahlungen nach dem Recht anderer Staaten, die den in den Buchstaben a bis c genannten Leistungen und Zahlungen vergleichbar sind, und
+1. die Gesamtforderung des Einlegers gegen das CRR-Kreditinstitut den in Absatz 1 genannten Betrag übersteigt durch die Gutschrift folgender nicht regelmäßig ausgezahlter Beträge:
 
-2. der Entschädigungsfall eingetreten ist a)in einem Zeitraum von bis zu sechs Monaten nach Gutschrift der Beträge nach Nummer 1, sofern diese Beträge ab Gutschrift auf rechtlich zulässige Weise übertragen werden können, oderb)in einem Zeitraum ab Gutschrift der Beträge nach Nummer 1 bis zu sechs Monaten nach dem Tag, ab dem diese Beträge nach ihrer Gutschrift erstmalig auf rechtlich zulässige Weise übertragen werden können. in einem Zeitraum von bis zu sechs Monaten nach Gutschrift der Beträge nach Nummer 1, sofern diese Beträge ab Gutschrift auf rechtlich zulässige Weise übertragen werden können, oder in einem Zeitraum ab Gutschrift der Beträge nach Nummer 1 bis zu sechs Monaten nach dem Tag, ab dem diese Beträge nach ihrer Gutschrift erstmalig auf rechtlich zulässige Weise übertragen werden können.
+a) Beträge, die aus Immobilientransaktionen im Zusammenhang mit privat genutzten Wohnimmobilien resultieren,
+
+b) Beträge, die soziale, gesetzlich vorgesehene Zwecke erfüllen und an bestimmte Lebensereignisse eines Einlegers geknüpft sind, wie Heirat, Scheidung, Renteneintritt, Ruhestand, Kündigung, Entlassung, Geburt, Krankheit, Pflegebedürftigkeit, Invalidität, Behinderung oder Tod,
+
+c) Beträge, die bestimmte Zwecke erfüllen und auf der Auszahlung von Versicherungsleistungen oder Entschädigungszahlungen für aus Gewalttaten verursachte gesundheitliche Schädigungen oder für durch nicht zu Recht erlittene Strafverfolgungsmaßnahmen verursachte Schäden beruhen,
+
+d) Beträge aus Zahlungen nach dem Recht anderer Staaten, die den in den Buchstaben a bis c genannten Leistungen und Zahlungen vergleichbar sind, und
+
+2. der Entschädigungsfall eingetreten ist
+
+a) in einem Zeitraum von bis zu sechs Monaten nach Gutschrift der Beträge nach Nummer 1, sofern diese Beträge ab Gutschrift auf rechtlich zulässige Weise übertragen werden können, oder
+
+b) in einem Zeitraum ab Gutschrift der Beträge nach Nummer 1 bis zu sechs Monaten nach dem Tag, ab dem diese Beträge nach ihrer Gutschrift erstmalig auf rechtlich zulässige Weise übertragen werden können.
 
 (3) Beträge im Sinne des Absatzes 2 Nummer 1 Buchstabe b sind insbesondere:
 
@@ -210,6 +232,8 @@ Das Einlagensicherungssystem hat die Einleger des CRR-Kreditinstituts unverzügl
 
 4. der Einleger nicht uneingeschränkt über die Einlage verfügen kann.
 
+Der Entschädigungsanspruch ist im Fall von Satz 1 Nummer 4 innerhalb von drei Monaten nach der Feststellung des Entschädigungsfalls durch die Bundesanstalt, in den übrigen Fällen binnen angemessener Frist zu erfüllen.
+
 (3) Die Erfüllung des Entschädigungsanspruchs kann ausgesetzt werden, wenn
 
 1. die Einlage Gegenstand einer Rechtsstreitigkeit ist, bis zur rechtskräftigen Entscheidung über die Rechtsstreitigkeit,
@@ -244,7 +268,13 @@ Soweit das Einlagensicherungssystem den Entschädigungsanspruch eines Berechtigt
 
 1. diese Zahlungsverpflichtungen vollständig besichert sind und
 
-2. die Sicherheiten für diese Zahlungsverpflichtungen a)für das Einlagensicherungssystem verfügbar sind,b)aus risikoarmen Schuldtiteln bestehen undc)nicht mit Rechten Dritter belastet sind. für das Einlagensicherungssystem verfügbar sind, aus risikoarmen Schuldtiteln bestehen und nicht mit Rechten Dritter belastet sind.
+2. die Sicherheiten für diese Zahlungsverpflichtungen
+
+a) für das Einlagensicherungssystem verfügbar sind,
+
+b) aus risikoarmen Schuldtiteln bestehen und
+
+c) nicht mit Rechten Dritter belastet sind.
 
 (3) Der Gesamtanteil der Zahlungsverpflichtungen nach Absatz 2 an den verfügbaren Finanzmitteln ist im Hinblick auf die Anerkennung der Zielausstattung auf höchstens 30 Prozent der verfügbaren Finanzmittel des jeweiligen Einlagensicherungssystems begrenzt.
 
@@ -290,6 +320,8 @@ Soweit das Einlagensicherungssystem den Entschädigungsanspruch eines Berechtigt
 
 4. die Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder die Strafvollstreckung, einschließlich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit.
 
+Unter diesen Voraussetzungen sind die Einlagensicherungssysteme auch von den Pflichten nach den Artikeln 5, 12 bis 14, 19 und 34 der Verordnung (EU) 2016/679 befreit.
+
 (5) Die jeweils betroffene Person ist über das Ende der Beschränkung in geeigneter Form zu unterrichten, sofern dies nicht dem Zweck der Beschränkung abträglich ist.
 
 (6) Soweit das Einlagensicherungssystem der betroffenen Person in den Fällen des Absatzes 4 keine Auskunft erteilt, ist die Auskunft auf Verlangen der betroffenen Person dem Bundesbeauftragten für den Datenschutz und die Informationsfreiheit zu erteilen, soweit nicht im Einzelfall festgestellt wird, dass dadurch die öffentliche Sicherheit des Bundes oder eines Landes oder die Stabilität und Integrität der Finanzmärkte gefährdet würde. Die Mitteilung des Bundesbeauftragten für den Datenschutz und die Informationsfreiheit an die betroffene Person über das Ergebnis der datenschutzrechtlichen Prüfung darf keine Rückschlüsse auf den Erkenntnisstand der Einlagensicherungssysteme zulassen, sofern diese nicht einer weitergehenden Auskunft zustimmen.
@@ -319,6 +351,8 @@ Soweit das Einlagensicherungssystem den Entschädigungsanspruch eines Berechtigt
 1. die Personen, die nach Gesetz oder Satzung die Geschäftsführung und Vertretung der juristischen Person ausüben, zuverlässig und geeignet sind und
 
 2. sie über die zur Erfüllung ihrer Aufgaben notwendige Ausstattung und Organisation, insbesondere für die Beitragserhebung, die Verwaltung der Mittel und die Auszahlung der Entschädigungen, verfügt und dafür eigene Mittel im Gegenwert von mindestens einer Million Euro vorhält.
+
+Durch die Rechtsverordnung nach Satz 1 kann sich das Bundesministerium der Finanzen die Genehmigung der Satzung und von Änderungen der Satzung der juristischen Person vorbehalten und nähere Bestimmungen über die Auflösung und Abwicklung der Entschädigungseinrichtung erlassen.
 
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, gesetzliche Entschädigungseinrichtungen bei der Kreditanstalt für Wiederaufbau zu errichten und nähere Bestimmungen zur Verwaltung der gesetzlichen Entschädigungseinrichtungen und zur angemessenen Vergütung der Verwaltung zu erlassen, wenn gesetzliche Entschädigungseinrichtungen nach § 22 Absatz 2 Nummer 1 nicht zur Verfügung stehen, insbesondere wenn eine solche Entschädigungseinrichtung aufgelöst oder abgewickelt wird.
 
@@ -482,6 +516,8 @@ Die §§ 27 bis 32 sind im Falle der Inanspruchnahme einer gesetzlichen Entschä
 
 6. die Voraussetzungen für die Berücksichtigung von Zahlungsverpflichtungen nach § 18 Absatz 2 und 3 als verfügbare Finanzmittel.
 
+Vor Erlass der Rechtsverordnung sind die gesetzlichen Entschädigungseinrichtungen zu hören.
+
 (2) Die Europäische Bankenaufsichtsbehörde wird über den Inhalt der Rechtsverordnung unterrichtet.
 
 (3) Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
@@ -606,6 +642,8 @@ Erhält die gesetzliche Entschädigungseinrichtung im Rahmen einer Prüfung nach
 
 4. Angaben zu den bei dem institutsbezogenen Sicherungssystem angehörenden CRR-Kreditinstituten vorhandenen gedeckten Einlagen.
 
+Der Ansparplan hat zudem Schätzungen zu enthalten, wie sich Maßnahmen nach § 49 in der Zukunft auf die Länge der Ansparphase auswirken können, und die Auswirkungen zu berücksichtigen. Soweit die Zielausstattung durch Zahlungsverpflichtungen gemäß § 18 Absatz 2 erreicht werden soll, sind Angaben zur Einhaltung der Voraussetzungen des § 18 Absatz 2 zu machen.
+
 ### § 45 — Anzeigepflichten
 
 (1) Die anerkannten institutsbezogenen Sicherungssysteme haben der Bundesanstalt unverzüglich anzuzeigen:
@@ -697,6 +735,8 @@ Erhält die gesetzliche Entschädigungseinrichtung im Rahmen einer Prüfung nach
 5. diese Maßnahme mit der Zusage seitens des gestützten CRR-Kreditinstituts im Hinblick auf die Gewährleistung des Zugangs des Einlegers zu gedeckten Einlagen verbunden ist und
 
 6. die Bundesanstalt auf Grund einer Bewertung bestätigt, dass die dem institutsbezogenen Sicherungssystem angehörenden CRR-Kreditinstitute in der Lage sind, die nach Absatz 3 zu erhebenden Sonderbeiträge zu zahlen.
+
+Das Nähere regelt das System in seiner Satzung. Es setzt sich mit der Bundesanstalt über die Maßnahmen und die Auflagen für das CRR-Kreditinstitut ins Benehmen.
 
 (2) Wenn die Bundesanstalt nach Abstimmung mit der Abwicklungsbehörde feststellt, dass die Voraussetzungen für eine Abwicklungsmaßnahme gemäß § 62 des Sanierungs- und Abwicklungsgesetzes erfüllt sind, werden die in Absatz 1 genannten Maßnahmen nicht durchgeführt.
 

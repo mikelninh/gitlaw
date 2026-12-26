@@ -1,9 +1,9 @@
-# Gesetz über die Gemeinschaftsaufgabe "Verbesserung der Agrarstruktur und
-des Küstenschutzes"
+# Gesetz über die Gemeinschaftsaufgabe "Verbesserung der Agrarstruktur und des Küstenschutzes"
 
 **Abkürzung:** AgrStruktG
 **Ausfertigungsdatum:** 1969-09-03
-**Stand:** Neugefasst durch Bek. v. 21.7.1988 I 1055;
+**Stand:** Zuletzt geändert durch Art. 1 G v. 11.10.2016 I 2231
+**Hinweis:** Neugefasst durch Bek. v. 21.7.1988 I 1055;
 
 ---
 
@@ -11,7 +11,13 @@ des Küstenschutzes"
 
 (1) Zur Verbesserung der Agrarstruktur und des Küstenschutzes werden als Gemeinschaftsaufgabe im Sinne des Artikels 91a Abs. 1 des Grundgesetzes wahrgenommen:
 
-1. Maßnahmen zur Verbesserung der Produktions- und Arbeitsbedingungen in der Land- und Forstwirtschaft durcha)rationellere Gestaltung land- und forstwirtschaftlicher Betriebe,b)Ausgleich natürlicher Standortnachteile,c)sonstige Maßnahmen, die unter besonderer Berücksichtigung der bäuerlichen Familienbetriebe für die gesamte Land- und Forstwirtschaft bedeutsam sind; rationellere Gestaltung land- und forstwirtschaftlicher Betriebe, Ausgleich natürlicher Standortnachteile, sonstige Maßnahmen, die unter besonderer Berücksichtigung der bäuerlichen Familienbetriebe für die gesamte Land- und Forstwirtschaft bedeutsam sind;
+1. Maßnahmen zur Verbesserung der Produktions- und Arbeitsbedingungen in der Land- und Forstwirtschaft durch
+
+a) rationellere Gestaltung land- und forstwirtschaftlicher Betriebe,
+
+b) Ausgleich natürlicher Standortnachteile,
+
+c) sonstige Maßnahmen, die unter besonderer Berücksichtigung der bäuerlichen Familienbetriebe für die gesamte Land- und Forstwirtschaft bedeutsam sind;
 
 2. Maßnahmen einer markt- und standortangepassten sowie umweltgerechten Landbewirtschaftung einschließlich Vertragsnaturschutz und Landschaftspflege;
 
@@ -21,9 +27,27 @@ des Küstenschutzes"
 
 5. wasserwirtschaftliche und kulturbautechnische Maßnahmen;
 
-6. Maßnahmen zur Verbesserung der Marktstruktur in der Land-, Fisch- und Forstwirtschaft durcha)Förderung von Zusammenschlüssen land-, fisch- und forstwirtschaftlicher Erzeuger,b)Errichtung, Ausbau, Zusammenfassung und Stillegung von Vermarktungseinrichtungen zur Rationalisierung und Verbesserung des Absatzes land-, fisch- und forstwirtschaftlicher Erzeugnisse; Förderung von Zusammenschlüssen land-, fisch- und forstwirtschaftlicher Erzeuger, Errichtung, Ausbau, Zusammenfassung und Stillegung von Vermarktungseinrichtungen zur Rationalisierung und Verbesserung des Absatzes land-, fisch- und forstwirtschaftlicher Erzeugnisse;
+6. Maßnahmen zur Verbesserung der Marktstruktur in der Land-, Fisch- und Forstwirtschaft durch
 
-7. Maßnahmen zur Förderung der Infrastruktur ländlicher Gebiete im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union, welche Investitionen a)in nicht landwirtschaftlichen Kleinstbetrieben,b)in kleine Infrastrukturen,c)in Basisdienstleistungen,d)zur Umnutzung dörflicher Bausubstanz,e)zugunsten des ländlichen Tourismus undf)zur Verbesserung des kulturellen und natürlichen Erbes von Dörfernumfassen können; in nicht landwirtschaftlichen Kleinstbetrieben, in kleine Infrastrukturen, in Basisdienstleistungen, zur Umnutzung dörflicher Bausubstanz, zugunsten des ländlichen Tourismus und zur Verbesserung des kulturellen und natürlichen Erbes von Dörfern
+a) Förderung von Zusammenschlüssen land-, fisch- und forstwirtschaftlicher Erzeuger,
+
+b) Errichtung, Ausbau, Zusammenfassung und Stillegung von Vermarktungseinrichtungen zur Rationalisierung und Verbesserung des Absatzes land-, fisch- und forstwirtschaftlicher Erzeugnisse;
+
+7. Maßnahmen zur Förderung der Infrastruktur ländlicher Gebiete im Rahmen der Gemeinsamen Agrarpolitik der Europäischen Union, welche Investitionen
+
+a) in nicht landwirtschaftlichen Kleinstbetrieben,
+
+b) in kleine Infrastrukturen,
+
+c) in Basisdienstleistungen,
+
+d) zur Umnutzung dörflicher Bausubstanz,
+
+e) zugunsten des ländlichen Tourismus und
+
+f) zur Verbesserung des kulturellen und natürlichen Erbes von Dörfern
+
+umfassen können;
 
 8. Maßnahmen zur Erhöhung der Sicherheit an den Küsten der Nord- und Ostsee sowie an den fließenden oberirdischen Gewässern im Tidegebiet gegen Sturmfluten (Küstenschutz).
 
@@ -38,6 +62,8 @@ des Küstenschutzes"
 2. die nachhaltige Leistungsfähigkeit ländlicher Gebiete, deren integraler Bestandteil eine umwelt- und ressourcenschonende Land- und Forstwirtschaft ist, zu gewährleisten und
 
 3. den Küstenschutz zu verbessern.
+
+Dabei sind die Ziele und Erfordernisse der Raumordnung, Landesplanung, des Umwelt- und Naturschutzes, der Landschaftspflege sowie des Tierschutzes zu beachten.
 
 (2) Bei der Erfüllung der Gemeinschaftsaufgabe sollen räumliche und sachliche Schwerpunkte gebildet werden. Bei den Maßnahmen ist ökologischen Erfordernissen Rechnung zu tragen. Im übrigen sind die Maßnahmen mit anderen öffentlichen Neuordnungs- und Entwicklungsmaßnahmen abzustimmen. Die in § 1 Absatz 1 Nummer 7 genannten Maßnahmen können nur in den von den Ländern definierten Gebieten zur Umsetzung der europäischen Agrarpolitik für den ländlichen Raum durchgeführt werden und im Falle der Buchstaben a bis c außerdem nur, wenn besondere Anstrengungen zur Sicherung der Daseinsvorsorge erforderlich sind.
 
@@ -84,6 +110,8 @@ Die finanzielle Förderung kann in der Gewährung von Zuschüssen, Darlehen, Zin
 1. die Art und den Umfang der jährlich durchzuführenden Maßnahmen sowie
 
 2. die voraussichtlichen Kosten, getrennt nach Maßnahmen, Kostenträgern und Haushaltsjahren.
+
+Die angemeldeten Maßnahmen sind zu begründen. Überjährige Maßnahmen, die bereits in Vorjahren angemeldet, begründet und zur Durchführung beschlossen wurden, müssen in den Folgejahren nicht erneut begründet werden.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft legt die Anmeldungen der Länder und seine eigenen Vorschläge dem Planungsausschuß zur Beschlußfassung vor.
 

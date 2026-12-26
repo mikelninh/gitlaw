@@ -17,6 +17,8 @@
 
 ### Art 2
 
+Soweit das Autobahnbenutzungsgebührengesetz für schwere Nutzfahrzeuge - ABBG - vom 30. August 1994 (BGBl. 1994 II S. 1765, 2476) auf das Übereinkommen vom 9. Februar 1994 verweist, gilt dies als Verweis auf das Übereinkommen in der durch das nachstehend veröffentlichte Protokoll geänderten Fassung und auf das nachstehend veröffentlichte Zusatzübereinkommen als Bestandteil dieses Übereinkommens.
+
 ### Art 3
 
 (1) Artikel 2 dieses Gesetzes tritt an dem Tage in Kraft, an dem das Protokoll nach seinem Artikel 3 Abs. 1 für die Bundesrepublik Deutschland in Kraft tritt oder nach seinem Artikel 3 Abs. 3 vorläufig angewendet wird. Hinsichtlich des Zusatzübereinkommens tritt Artikel 2 dieses Gesetzes an dem Tage in Kraft, an dem das Zusatzübereinkommen nach seinem Artikel 2 Abs. 1 für die Bundesrepublik Deutschland in Kraft tritt. Im übrigen tritt dieses Gesetz am Tage nach seiner Verkündung in Kraft.

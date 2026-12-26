@@ -1,9 +1,9 @@
-# Verordnung über die Gewährung eines Zuschlags bei
-Altersteilzeit
+# Verordnung über die Gewährung eines Zuschlags bei Altersteilzeit
 
 **Abkürzung:** ATZV
 **Ausfertigungsdatum:** 1998-10-21
-**Stand:** Neugefasst durch Bek. v. 23.8.2001 I 2239;
+**Stand:** Zuletzt geändert durch Art. 15 Abs. 38 G v. 5.2.2009 I 160
+**Hinweis:** Neugefasst durch Bek. v. 23.8.2001 I 2239;
 
 ---
 

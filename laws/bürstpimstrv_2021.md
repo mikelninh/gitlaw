@@ -3,6 +3,7 @@
 **Abkürzung:** BürstPiMstrV 2021
 **Ausfertigungsdatum:** 2020-11-17
 **Stand:** Geändert durch Art. 2 Abs. 94 V v. 18.1.2022 I 39
+**Hinweis:** Ersetzt V 7110-3-108 v. 27.7.1993 I 1414 (BürstPiMstrV)
 
 ---
 
@@ -18,7 +19,29 @@ Diese Verordnung regelt das Meisterprüfungsberufsbild sowie die in der Prüfung
 
 In den Teilen I und II der Meisterprüfung im Bürsten- und Pinselmacher-Gewerbe hat der Prüfling den Teil seiner beruflichen Handlungskompetenz nachzuweisen, der sich auf Tätigkeiten seines Gewerbes und die erforderlichen fachtheoretischen Kenntnisse bezieht. Grundlage dafür sind folgende Fertigkeiten und Kenntnisse:
 
-1. einen Bürsten- und Pinselmacher-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung a)der Kostenstrukturen,b)der Wettbewerbssituation,c)der betrieblichen Aus- und Weiterbildung,d)der Betriebsorganisation,e)des Qualitätsmanagements,f)des Arbeitsschutzrechtes,g)des Datenschutzes,h)der Datenverarbeitung,i)des Umweltschutzes,j)der Ressourceneffizienz undk)technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien, der Kostenstrukturen, der Wettbewerbssituation, der betrieblichen Aus- und Weiterbildung, der Betriebsorganisation, des Qualitätsmanagements, des Arbeitsschutzrechtes, des Datenschutzes, der Datenverarbeitung, des Umweltschutzes, der Ressourceneffizienz und technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
+1. einen Bürsten- und Pinselmacher-Betrieb führen und organisieren und dabei technische, kaufmännische und personalwirtschaftliche Entscheidungen treffen und begründen, insbesondere unter Berücksichtigung
+
+a) der Kostenstrukturen,
+
+b) der Wettbewerbssituation,
+
+c) der betrieblichen Aus- und Weiterbildung,
+
+d) der Betriebsorganisation,
+
+e) des Qualitätsmanagements,
+
+f) des Arbeitsschutzrechtes,
+
+g) des Datenschutzes,
+
+h) der Datenverarbeitung,
+
+i) des Umweltschutzes,
+
+j) der Ressourceneffizienz und
+
+k) technologischer sowie gesellschaftlicher Entwicklungen, insbesondere digitaler Technologien,
 
 2. Konzepte für Betriebsstätten einschließlich Betriebs- und Lagerausstattung sowie für logistische Prozesse entwickeln und umsetzen,
 
@@ -26,9 +49,31 @@ In den Teilen I und II der Meisterprüfung im Bürsten- und Pinselmacher-Gewerbe
 
 4. Geschäfts- und Arbeitsprozesse zur Produktherstellung planen, organisieren und überwachen,
 
-5. Produkte herstellen, insbesondere a)Materialien prüfen und auswählen,b)Maschinen einrichten,c)Störungen im Herstellungsprozess beheben,d)Bestückungsmaterialien für Pinsel und Besatzmaterial für Bürsten zurichten,e)Bürsten durch Einziehen, Drehen, Setzen und Stanzen herstellen sowief)Pinsel durch Einringen, Einzwingen und Stanzen herstellen, Materialien prüfen und auswählen, Maschinen einrichten, Störungen im Herstellungsprozess beheben, Bestückungsmaterialien für Pinsel und Besatzmaterial für Bürsten zurichten, Bürsten durch Einziehen, Drehen, Setzen und Stanzen herstellen sowie Pinsel durch Einringen, Einzwingen und Stanzen herstellen,
+5. Produkte herstellen, insbesondere
 
-6. technische, organisatorische und rechtliche Aspekte bei der Produktherstellung berücksichtigen, insbesondere a)den Verwendungszweck und die Umgebungsbedingungen bei der Verwendung der Pinsel oder der Bürsten zur Bestimmung von Anforderungen an Materialeigenschaften und Verarbeitung,b)die berufsbezogenen Rechtsvorschriften und technischen Normen,c)die allgemein anerkannten Regeln der Technik,d)das einzusetzende Personal und das einzusetzende Material sowie die benötigten Maschinen und Werkzeuge sowiee)die Möglichkeiten zum Einsatz von Auszubildenden, den Verwendungszweck und die Umgebungsbedingungen bei der Verwendung der Pinsel oder der Bürsten zur Bestimmung von Anforderungen an Materialeigenschaften und Verarbeitung, die berufsbezogenen Rechtsvorschriften und technischen Normen, die allgemein anerkannten Regeln der Technik, das einzusetzende Personal und das einzusetzende Material sowie die benötigten Maschinen und Werkzeuge sowie die Möglichkeiten zum Einsatz von Auszubildenden,
+a) Materialien prüfen und auswählen,
+
+b) Maschinen einrichten,
+
+c) Störungen im Herstellungsprozess beheben,
+
+d) Bestückungsmaterialien für Pinsel und Besatzmaterial für Bürsten zurichten,
+
+e) Bürsten durch Einziehen, Drehen, Setzen und Stanzen herstellen sowie
+
+f) Pinsel durch Einringen, Einzwingen und Stanzen herstellen,
+
+6. technische, organisatorische und rechtliche Aspekte bei der Produktherstellung berücksichtigen, insbesondere
+
+a) den Verwendungszweck und die Umgebungsbedingungen bei der Verwendung der Pinsel oder der Bürsten zur Bestimmung von Anforderungen an Materialeigenschaften und Verarbeitung,
+
+b) die berufsbezogenen Rechtsvorschriften und technischen Normen,
+
+c) die allgemein anerkannten Regeln der Technik,
+
+d) das einzusetzende Personal und das einzusetzende Material sowie die benötigten Maschinen und Werkzeuge sowie
+
+e) die Möglichkeiten zum Einsatz von Auszubildenden,
 
 7. Pläne, Skizzen, Zeichnungen auch unter Einsatz von Informations- und Kommunikationstechnologien, anfertigen, bewerten und korrigieren,
 
@@ -63,6 +108,8 @@ In den Teilen I und II der Meisterprüfung im Bürsten- und Pinselmacher-Gewerbe
 3. eine Bürste oder
 
 4. einen Satz verschiedener Bürsten.
+
+Die Planungsarbeiten für das nach Satz 1 gewählte Produkt bestehen aus dem Entwurf, der Begründung der Materialauswahl sowie Berechnungen, technischen Zeichnungen und der Preiskalkulation. Auf dieser Grundlage hat der Prüfling einen Prototypen herzustellen. Er hat auf mögliche Störungen im Herstellungsprozess einzugehen, dafür Lösungsalternativen vorzuschlagen und Konsequenzen für eine mögliche Serienherstellung des Produkts zu begründen. Anschließend sind das entwickelte Produkt zu testen, die Qualität des Produkts im Hinblick auf Kundenanforderungen und Qualitätskriterien zu prüfen und die Testergebnisse zu dokumentieren.
 
 (3) Die Anforderungen an das Meisterprüfungsprojekt im Einzelnen werden vom Meisterprüfungsausschuss festgelegt. Der Meisterprüfungsausschuss soll dabei Vorschläge des Prüflings berücksichtigen.
 
@@ -124,11 +171,49 @@ In den Teilen I und II der Meisterprüfung im Bürsten- und Pinselmacher-Gewerbe
 
 (2) Das Handlungsfeld „Anforderungen von Kunden eines Bürsten- und Pinselmacher-Betriebs analysieren, Lösungen erarbeiten und anbieten“ besteht aus folgenden Qualifikationen:
 
-1. Kundenwünsche und Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere: a)Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung im Sinne der Kundenzufriedenheit und Kundenbindung,b)Anfragen analysieren und bewerten,c)Marktsituation produktbezogen analysieren,d)Schutzrechte bestehender Produkte analysieren und bewerten sowiee)Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten, Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung im Sinne der Kundenzufriedenheit und Kundenbindung, Anfragen analysieren und bewerten, Marktsituation produktbezogen analysieren, Schutzrechte bestehender Produkte analysieren und bewerten sowie Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+1. Kundenwünsche und Rahmenbedingungen zu deren Erfüllung analysieren und bewerten und daraus Anforderungen ableiten, hierzu zählen insbesondere:
 
-2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere: a)Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen und Personal, auch unter Berücksichtigung einzusetzender Verfahren der Bürsten- und Pinselherstellung, darstellen, erläutern und begründen,b)Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,c)Skizzen sowie technische Zeichnungen für Bürsten und Pinsel unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren,d)Prototypen entwickeln und zur Überprüfung von Machbarkeit und Anwendbarkeit Testverfahren auswählen, Auswahl erläutern und Testergebnisse bewerten,e)die Wertschöpfungskette vom Bezug der Rohstoffe bis zur Lieferung der Produkte an den Kunden unter Berücksichtigung von Automatisierungsmöglichkeiten planen, darstellen und bewerten,f)Kriterien für die Vergabe von Unteraufträgen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, festlegen und Angebote bewerten,g)Vor- und Nachteile verschiedener Produktvorschläge im Hinblick auf Anforderungen, Kostengesichtspunkte erläutern und abwägen, Lösung auswählen sowie begründen,h)Personal-, Material- und Maschinenaufwand kalkulieren sowiei)Produktpreise unter Berücksichtigung von Zielkosten kalkulieren und Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen und Personal, auch unter Berücksichtigung einzusetzender Verfahren der Bürsten- und Pinselherstellung, darstellen, erläutern und begründen, Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten, Skizzen sowie technische Zeichnungen für Bürsten und Pinsel unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren, Prototypen entwickeln und zur Überprüfung von Machbarkeit und Anwendbarkeit Testverfahren auswählen, Auswahl erläutern und Testergebnisse bewerten, die Wertschöpfungskette vom Bezug der Rohstoffe bis zur Lieferung der Produkte an den Kunden unter Berücksichtigung von Automatisierungsmöglichkeiten planen, darstellen und bewerten, Kriterien für die Vergabe von Unteraufträgen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, festlegen und Angebote bewerten, Vor- und Nachteile verschiedener Produktvorschläge im Hinblick auf Anforderungen, Kostengesichtspunkte erläutern und abwägen, Lösung auswählen sowie begründen, Personal-, Material- und Maschinenaufwand kalkulieren sowie Produktpreise unter Berücksichtigung von Zielkosten kalkulieren und
+a) Vorgehensweise zur strukturierten Ermittlung der Kundenwünsche und der jeweiligen Rahmenbedingungen erläutern und bewerten, insbesondere unter Berücksichtigung von Faktoren für eine zielorientierte Gesprächsführung im Sinne der Kundenzufriedenheit und Kundenbindung,
 
-3. Produkte präsentieren, hierzu zählen insbesondere: a)Konzepte zur Produktpräsentation, zur Produktverpackung und zur Verpackungsgestaltung entwickeln und begründen,b)Produktkennzeichnungen aufgrund rechtlicher Vorgaben oder sonstige Kennzeichnung nach Kundenanforderungen erläutern und begründen,c)Vorgehensweise zur Empfehlung der Produkte erläutern, Produktschulungen, Bedienungs-, Gebrauchs- und Pflegeanleitungen entwickeln,d)auf der Grundlage entwickelter Produktvorschläge Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Angebotsunterlagen vorbereiten, Angebote erstellen unde)Bildung von Produktpreisen erläutern. Konzepte zur Produktpräsentation, zur Produktverpackung und zur Verpackungsgestaltung entwickeln und begründen, Produktkennzeichnungen aufgrund rechtlicher Vorgaben oder sonstige Kennzeichnung nach Kundenanforderungen erläutern und begründen, Vorgehensweise zur Empfehlung der Produkte erläutern, Produktschulungen, Bedienungs-, Gebrauchs- und Pflegeanleitungen entwickeln, auf der Grundlage entwickelter Produktvorschläge Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Angebotsunterlagen vorbereiten, Angebote erstellen und Bildung von Produktpreisen erläutern.
+b) Anfragen analysieren und bewerten,
+
+c) Marktsituation produktbezogen analysieren,
+
+d) Schutzrechte bestehender Produkte analysieren und bewerten sowie
+
+e) Ergebnisse dokumentieren und bewerten, daraus Anforderungen für die Umsetzung ableiten,
+
+2. Lösungsmöglichkeiten entwickeln, erläutern und begründen, hierzu zählen insbesondere:
+
+a) Möglichkeiten und Notwendigkeiten des Einsatzes von Materialien, Maschinen, Werkzeugen und Personal, auch unter Berücksichtigung einzusetzender Verfahren der Bürsten- und Pinselherstellung, darstellen, erläutern und begründen,
+
+b) Sicherheits-, Gesundheits- und Haftungsrisiken bewerten und Konsequenzen ableiten,
+
+c) Skizzen sowie technische Zeichnungen für Bürsten und Pinsel unter Berücksichtigung von Anforderungen erstellen, bewerten und korrigieren,
+
+d) Prototypen entwickeln und zur Überprüfung von Machbarkeit und Anwendbarkeit Testverfahren auswählen, Auswahl erläutern und Testergebnisse bewerten,
+
+e) die Wertschöpfungskette vom Bezug der Rohstoffe bis zur Lieferung der Produkte an den Kunden unter Berücksichtigung von Automatisierungsmöglichkeiten planen, darstellen und bewerten,
+
+f) Kriterien für die Vergabe von Unteraufträgen, insbesondere unter Berücksichtigung von Qualität und Rechtsvorschriften, festlegen und Angebote bewerten,
+
+g) Vor- und Nachteile verschiedener Produktvorschläge im Hinblick auf Anforderungen, Kostengesichtspunkte erläutern und abwägen, Lösung auswählen sowie begründen,
+
+h) Personal-, Material- und Maschinenaufwand kalkulieren sowie
+
+i) Produktpreise unter Berücksichtigung von Zielkosten kalkulieren und
+
+3. Produkte präsentieren, hierzu zählen insbesondere:
+
+a) Konzepte zur Produktpräsentation, zur Produktverpackung und zur Verpackungsgestaltung entwickeln und begründen,
+
+b) Produktkennzeichnungen aufgrund rechtlicher Vorgaben oder sonstige Kennzeichnung nach Kundenanforderungen erläutern und begründen,
+
+c) Vorgehensweise zur Empfehlung der Produkte erläutern, Produktschulungen, Bedienungs-, Gebrauchs- und Pflegeanleitungen entwickeln,
+
+d) auf der Grundlage entwickelter Produktvorschläge Angebotspositionen bestimmen und zu Angebotspaketen zusammenfassen, Angebotsunterlagen vorbereiten, Angebote erstellen und
+
+e) Bildung von Produktpreisen erläutern.
 
 ### § 9 — Handlungsfeld „Produkte eines Bürsten- und Pinselmacher-Betriebs herstellen, kontrollieren und übergeben“
 
@@ -136,11 +221,41 @@ In den Teilen I und II der Meisterprüfung im Bürsten- und Pinselmacher-Gewerbe
 
 (2) Das Handlungsfeld „Produkte eines Bürsten- und Pinselmacher-Betriebs herstellen, kontrollieren und übergeben“ besteht aus folgenden Qualifikationen:
 
-1. Produktherstellung vorbereiten, hierzu zählen insbesondere: a)Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Herstellungsverfahren, der betrieblichen Kapazitäten und der Auftragslage den Einsatz von Personal, Material, Maschinen und Werkzeugen planen,b)mögliche Störungen im Herstellungsprozess, auch in der Zusammenarbeit mit anderen Arbeitsbereichen innerhalb des Betriebs und Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,c)technische Arbeitspläne, Fertigungsskizzen, Zeichnungen, Montageanweisungen und Prüfpläne erarbeiten, bewerten und korrigieren, Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Herstellungsverfahren, der betrieblichen Kapazitäten und der Auftragslage den Einsatz von Personal, Material, Maschinen und Werkzeugen planen, mögliche Störungen im Herstellungsprozess, auch in der Zusammenarbeit mit anderen Arbeitsbereichen innerhalb des Betriebs und Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln, technische Arbeitspläne, Fertigungsskizzen, Zeichnungen, Montageanweisungen und Prüfpläne erarbeiten, bewerten und korrigieren,
+1. Produktherstellung vorbereiten, hierzu zählen insbesondere:
 
-2. Bürsten und Pinsel herstellen, hierzu zählen insbesondere a)berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden,b)Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten,c)Störungen, Fehler und Mängel in der Herstellung der Bürsten sowie Pinsel erläutern und Maßnahmen zur Beseitigung ableiten,d)Vorgehensweise zur Herstellung von Produkten unter Berücksichtigung von Herstellungsverfahren, insbesondere auch automatisierten und additiven Verfahren, erläutern und begründen sowiee)Erfahrungen und Erkenntnisse aus dem Herstellungsprozess bewerten und dokumentieren sowie Schlussfolgerungen für die Weiterentwicklung des Herstellungsprozesses ableiten und berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten, Störungen, Fehler und Mängel in der Herstellung der Bürsten sowie Pinsel erläutern und Maßnahmen zur Beseitigung ableiten, Vorgehensweise zur Herstellung von Produkten unter Berücksichtigung von Herstellungsverfahren, insbesondere auch automatisierten und additiven Verfahren, erläutern und begründen sowie Erfahrungen und Erkenntnisse aus dem Herstellungsprozess bewerten und dokumentieren sowie Schlussfolgerungen für die Weiterentwicklung des Herstellungsprozesses ableiten und
+a) Methoden der Arbeitsplanung und -organisation erläutern, auswählen und Auswahl begründen sowie dabei unter Berücksichtigung einzusetzender Herstellungsverfahren, der betrieblichen Kapazitäten und der Auftragslage den Einsatz von Personal, Material, Maschinen und Werkzeugen planen,
 
-3. Produkte während des gesamten Produktionsprozesses fortlaufend kontrollieren, nach Fertigstellung übergeben und abrechnen, hierzu zählen insbesondere: a)Kriterien zur Feststellung der Qualität der hergestellten Produkte erläutern,b)Produkte kennzeichnen,c)Prüfergebnisse dokumentieren und bewerten,d)Vorgehensweise bei Übergabe der Produkte und Information der Kunden über Handhabung, Pflege und Wartung erläutern,e)Produkte gegenüber dem Kunden abrechnen,f)Möglichkeiten des Aufbaus und Erhalt von Kundenzufriedenheit und Kundenbindung erläutern und beurteilen sowieg)Serviceleistungen als Instrumente zur Kundenzufriedenheit und Kundenbindung erläutern und bewerten. Kriterien zur Feststellung der Qualität der hergestellten Produkte erläutern, Produkte kennzeichnen, Prüfergebnisse dokumentieren und bewerten, Vorgehensweise bei Übergabe der Produkte und Information der Kunden über Handhabung, Pflege und Wartung erläutern, Produkte gegenüber dem Kunden abrechnen, Möglichkeiten des Aufbaus und Erhalt von Kundenzufriedenheit und Kundenbindung erläutern und beurteilen sowie Serviceleistungen als Instrumente zur Kundenzufriedenheit und Kundenbindung erläutern und bewerten.
+b) mögliche Störungen im Herstellungsprozess, auch in der Zusammenarbeit mit anderen Arbeitsbereichen innerhalb des Betriebs und Gewerben, vorhersehen und Auswirkungen bewerten sowie Lösungen entwickeln,
+
+c) technische Arbeitspläne, Fertigungsskizzen, Zeichnungen, Montageanweisungen und Prüfpläne erarbeiten, bewerten und korrigieren,
+
+2. Bürsten und Pinsel herstellen, hierzu zählen insbesondere
+
+a) berufsbezogene Rechtsvorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden,
+
+b) Maßnahmen zur Gefahrenvermeidung und -beseitigung erläutern sowie Folgen ableiten,
+
+c) Störungen, Fehler und Mängel in der Herstellung der Bürsten sowie Pinsel erläutern und Maßnahmen zur Beseitigung ableiten,
+
+d) Vorgehensweise zur Herstellung von Produkten unter Berücksichtigung von Herstellungsverfahren, insbesondere auch automatisierten und additiven Verfahren, erläutern und begründen sowie
+
+e) Erfahrungen und Erkenntnisse aus dem Herstellungsprozess bewerten und dokumentieren sowie Schlussfolgerungen für die Weiterentwicklung des Herstellungsprozesses ableiten und
+
+3. Produkte während des gesamten Produktionsprozesses fortlaufend kontrollieren, nach Fertigstellung übergeben und abrechnen, hierzu zählen insbesondere:
+
+a) Kriterien zur Feststellung der Qualität der hergestellten Produkte erläutern,
+
+b) Produkte kennzeichnen,
+
+c) Prüfergebnisse dokumentieren und bewerten,
+
+d) Vorgehensweise bei Übergabe der Produkte und Information der Kunden über Handhabung, Pflege und Wartung erläutern,
+
+e) Produkte gegenüber dem Kunden abrechnen,
+
+f) Möglichkeiten des Aufbaus und Erhalt von Kundenzufriedenheit und Kundenbindung erläutern und beurteilen sowie
+
+g) Serviceleistungen als Instrumente zur Kundenzufriedenheit und Kundenbindung erläutern und bewerten.
 
 ### § 10 — Handlungsfeld „Einen Bürsten- und Pinselmacher-Betrieb führen und organisieren“
 
@@ -148,15 +263,75 @@ In den Teilen I und II der Meisterprüfung im Bürsten- und Pinselmacher-Gewerbe
 
 (2) Das Handlungsfeld „Einen Bürsten- und Pinselmacher-Betrieb führen und organisieren“ besteht aus folgenden Qualifikationen:
 
-1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)Nachkalkulation durchführen und Konsequenzen daraus ableiten,c)betriebliche Kostenstrukturen überprüfen,d)betriebliche Kennzahlen ermitteln und vergleichen,e)Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten,f)Preise für Produkte und standardisierte Leistungen kalkulieren und anpassen sowie betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, Nachkalkulation durchführen und Konsequenzen daraus ableiten, betriebliche Kostenstrukturen überprüfen, betriebliche Kennzahlen ermitteln und vergleichen, Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten, Preise für Produkte und standardisierte Leistungen kalkulieren und anpassen sowie
+1. betriebliche Kosten analysieren und für die Preisgestaltung und Effizienzsteigerung nutzen, hierzu zählen insbesondere:
 
-2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere: a)Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,b)Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,c)ein Geschäftsmodell entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung,d)Informationen über Produkte und das Leistungsspektrum des Betriebs erstellen,e)informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten undf)Messeauftritte planen und vorbereiten, Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen, Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln, ein Geschäftsmodell entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung, Informationen über Produkte und das Leistungsspektrum des Betriebs erstellen, informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten und Messeauftritte planen und vorbereiten,
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
 
-3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere: a)Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,b)Qualitätsmanagementsysteme unterscheiden und beurteilen,c)Maßnahmen zur Kontrolle und Dokumentation der Produkte erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,d)Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten, insbesondere mit Blick auf Automatisierung von Produktionsprozessen unter Berücksichtigung von Ressourceneffizienz,e)Maßnahmen zur Rückverfolgbarkeit von eingesetzten Produkten, Produktionsmitteln und Materialien erläutern undf)Prüfpläne für Herstellungsprozesse oder Produkte erarbeiten sowieg)Vorgehensweise bei Reklamationen gegenüber Lieferanten und von Kunden erläutern, Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen, Qualitätsmanagementsysteme unterscheiden und beurteilen, Maßnahmen zur Kontrolle und Dokumentation der Produkte erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen, Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten, insbesondere mit Blick auf Automatisierung von Produktionsprozessen unter Berücksichtigung von Ressourceneffizienz, Maßnahmen zur Rückverfolgbarkeit von eingesetzten Produkten, Produktionsmitteln und Materialien erläutern und Prüfpläne für Herstellungsprozesse oder Produkte erarbeiten sowie Vorgehensweise bei Reklamationen gegenüber Lieferanten und von Kunden erläutern,
+b) Nachkalkulation durchführen und Konsequenzen daraus ableiten,
 
-4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten sowie Personalentwicklung planen, hierzu zählen insbesondere: a)Einsatz von Personal disponieren,b)Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,c)Methoden zur Anleitung von Personal erläutern,d)Qualifikationsbedarfe ermitteln unde)Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Bürsten- und Pinselmacher-Gewerbe, planen und Einsatz von Personal disponieren, Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren, Methoden zur Anleitung von Personal erläutern, Qualifikationsbedarfe ermitteln und Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Bürsten- und Pinselmacher-Gewerbe, planen und
+c) betriebliche Kostenstrukturen überprüfen,
 
-5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere: a)Durchführung einer Gefährdungsbeurteilung unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, Folgen aus dem Ergebnis ableiten,b)Ausstattung des Betriebs und des Lagers, insbesondere unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,c)Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a planen und begründen,d)Instandhaltung von Maschinen und Werkzeugen sowie Fahrzeugen planen, Prüffristen für Betriebsausstattung einhalten,e)Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen, Maschinen und Fahrzeugen sowief)Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen. Durchführung einer Gefährdungsbeurteilung unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, Folgen aus dem Ergebnis ableiten, Ausstattung des Betriebs und des Lagers, insbesondere unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen, Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a planen und begründen, Instandhaltung von Maschinen und Werkzeugen sowie Fahrzeugen planen, Prüffristen für Betriebsausstattung einhalten, Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen, Maschinen und Fahrzeugen sowie Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen.
+d) betriebliche Kennzahlen ermitteln und vergleichen,
+
+e) Maßnahmen zur Effizienzsteigerung aus der Kostenanalyse ableiten,
+
+f) Preise für Produkte und standardisierte Leistungen kalkulieren und anpassen sowie
+
+2. Marketingmaßnahmen zur Kundengewinnung und -pflege erarbeiten, hierzu zählen insbesondere:
+
+a) Auswirkungen technologischer, wirtschaftlicher, rechtlicher und gesellschaftlicher Entwicklungen sowie veränderter Kundenanforderungen auf das Leistungsangebot darstellen und begründen,
+
+b) Marketingmaßnahmen zur Kundengewinnung und -pflege entwickeln,
+
+c) ein Geschäftsmodell entwickeln, insbesondere unter Berücksichtigung von Gesichtspunkten der Kundenberatung,
+
+d) Informationen über Produkte und das Leistungsspektrum des Betriebs erstellen,
+
+e) informations- und kommunikationsgestützte Vertriebswege ermitteln und bewerten und
+
+f) Messeauftritte planen und vorbereiten,
+
+3. betriebliches Qualitätsmanagement entwickeln, hierzu zählen insbesondere:
+
+a) Bedeutung des betrieblichen Qualitätsmanagements darstellen und beurteilen,
+
+b) Qualitätsmanagementsysteme unterscheiden und beurteilen,
+
+c) Maßnahmen zur Kontrolle und Dokumentation der Produkte erläutern, begründen und bewerten, insbesondere unter Berücksichtigung von Qualitätsstandards, Rechtsvorschriften und technischen Normen,
+
+d) Maßnahmen zur kontinuierlichen Verbesserung von Arbeits- und Geschäftsprozessen festlegen und bewerten, insbesondere mit Blick auf Automatisierung von Produktionsprozessen unter Berücksichtigung von Ressourceneffizienz,
+
+e) Maßnahmen zur Rückverfolgbarkeit von eingesetzten Produkten, Produktionsmitteln und Materialien erläutern und
+
+f) Prüfpläne für Herstellungsprozesse oder Produkte erarbeiten sowie
+
+g) Vorgehensweise bei Reklamationen gegenüber Lieferanten und von Kunden erläutern,
+
+4. Personal unter Berücksichtigung gewerbespezifischer Bedingungen planen und anleiten sowie Personalentwicklung planen, hierzu zählen insbesondere:
+
+a) Einsatz von Personal disponieren,
+
+b) Einsatz von Auszubildenden auf Grundlage des betrieblichen Ausbildungsplans disponieren,
+
+c) Methoden zur Anleitung von Personal erläutern,
+
+d) Qualifikationsbedarfe ermitteln und
+
+e) Maßnahmen zur fortlaufenden Qualifizierung, insbesondere unter Berücksichtigung des Berufslaufbahnkonzepts im Bürsten- und Pinselmacher-Gewerbe, planen und
+
+5. Betriebs- und Lagerausstattung sowie Abläufe planen, hierzu zählen insbesondere:
+
+a) Durchführung einer Gefährdungsbeurteilung unter Berücksichtigung arbeitsrechtlicher Vorschriften und Vorschriften zur Unfallverhütung erläutern, Folgen aus dem Ergebnis ableiten,
+
+b) Ausstattung des Betriebs und des Lagers, insbesondere unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a, der Gefahrgutlagerung, der Ressourceneffizienz sowie des Umweltschutzes planen und begründen,
+
+c) Maßnahmen, insbesondere zur Unfallverhütung, zum Arbeitsschutz, zur Gefahrgutlagerung und zur Ressourceneffizienz sowie zum Umweltschutz unter Berücksichtigung der Ergebnisse der Gefährdungsbeurteilung nach Buchstabe a planen und begründen,
+
+d) Instandhaltung von Maschinen und Werkzeugen sowie Fahrzeugen planen, Prüffristen für Betriebsausstattung einhalten,
+
+e) Betriebsabläufe planen und verbessern, unter Berücksichtigung der Nachfrage, der betrieblichen Auslastung, des Einsatzes von Personal, Material, Werkzeugen, Maschinen und Fahrzeugen sowie
+
+f) Betriebs-, Lager-, Fahrzeug- und Werkstattausstattung unter Berücksichtigung logistischer Gesichtspunkte planen.
 
 ### § 11 — Gewichtung; Bestehen der Prüfung in Teil II
 

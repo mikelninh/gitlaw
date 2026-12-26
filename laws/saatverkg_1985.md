@@ -2,12 +2,12 @@
 
 **Abkürzung:** SaatVerkG 1985
 **Ausfertigungsdatum:** 1985-08-20
-**Stand:** Neugefasst durch Bek. v. 16.7.2004 I 1673;
+**Stand:** zuletzt geändert durch Art. 2 Abs. 14 G v. 20.12.2022 I 2752
+**Hinweis:** Neugefasst durch Bek. v. 16.7.2004 I 1673;
 
 ---
 
-## Unterabschnitt 1: Allgemeine
-Vorschriften
+## Unterabschnitt 1: Allgemeine Vorschriften
 
 ### § 1 — Anwendungsbereich
 
@@ -19,15 +19,33 @@ Vorschriften
 
 (1) Im Sinne dieses Gesetzes sind
 
-1. Saatgut:a)Samen, der zur Erzeugung von Pflanzen bestimmt ist; ausgenommen sind Samen von Obst und Zierpflanzen,b)Pflanzgut von Kartoffel,c)Pflanzgut von Rebe einschließlich Ruten und Rutenteilen; Samen, der zur Erzeugung von Pflanzen bestimmt ist; ausgenommen sind Samen von Obst und Zierpflanzen, Pflanzgut von Kartoffel, Pflanzgut von Rebe einschließlich Ruten und Rutenteilen;
+1. Saatgut:
 
-1a. Vermehrungsmaterial: Pflanzen und Pflanzenteilea)von Gemüse, Obst oder Zierpflanzen, die für die Erzeugung von Pflanzen und Pflanzenteilen,b)von Gemüse und Obst, die sonst zum Anbau von Gemüse, Obst oder Zierpflanzen, die für die Erzeugung von Pflanzen und Pflanzenteilen, von Gemüse und Obst, die sonst zum Anbau bestimmt sind; ausgenommen sind Samen von Gemüse;
+a) Samen, der zur Erzeugung von Pflanzen bestimmt ist; ausgenommen sind Samen von Obst und Zierpflanzen,
+
+b) Pflanzgut von Kartoffel,
+
+c) Pflanzgut von Rebe einschließlich Ruten und Rutenteilen;
+
+1a. Vermehrungsmaterial: Pflanzen und Pflanzenteile
+
+a) von Gemüse, Obst oder Zierpflanzen, die für die Erzeugung von Pflanzen und Pflanzenteilen,
+
+b) von Gemüse und Obst, die sonst zum Anbau
+
+bestimmt sind; ausgenommen sind Samen von Gemüse;
 
 2. Kategorien (für Saatgut): Basissaatgut, Zertifiziertes Saatgut, Standardpflanzgut, Standardsaatgut, Handelssaatgut und Behelfssaatgut; dem Basissaatgut, Zertifizierten Saatgut, Handelssaatgut und Behelfssaatgut steht jeweils Basispflanzgut, Zertifiziertes Pflanzgut, Handelspflanzgut oder Behelfspflanzgut gleich;
 
 3. Basissaatgut: Saatgut, das nach den Grundsätzen systematischer Erhaltungszüchtung von dem in der Sortenliste für die Sorte eingetragenen Züchter oder unter dessen Aufsicht und nach dessen Anweisung gewonnen und als Basissaatgut anerkannt ist;
 
-4. Zertifiziertes Saatgut:a)Saatgut der im Artenverzeichnis zu diesem Gesetz aufgeführten landwirtschaftlichen Arten und Gemüsearten, das unmittelbar aus Basissaatgut oder anerkannten Vorstufensaatgut oder im Falle des § 5 Abs. 1 Nr. 4 Buchstabe a aus Zertifiziertem Saatgut erwachsen ist und als Zertifiziertes Saatgut oder im Falle der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten als Zertifiziertes Saatgut erster Generation anerkannt ist,b)Saatgut der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten, das unmittelbar aus Basissaatgut, anerkanntem Vorstufensaatgut oder Zertifiziertem Saatgut erster Generation erwachsen ist und als Zertifiziertes Saatgut zweiter Generation anerkannt ist (Zertifiziertes Saatgut zweiter Generation),c)Saatgut der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten, das unmittelbar aus Basissaatgut, anerkanntem Vorstufensaatgut oder Zertifiziertem Saatgut erster oder zweiter Generation erwachsen ist und als Zertifiziertes Saatgut dritter Generation anerkannt ist (Zertifiziertes Saatgut dritter Generation); Saatgut der im Artenverzeichnis zu diesem Gesetz aufgeführten landwirtschaftlichen Arten und Gemüsearten, das unmittelbar aus Basissaatgut oder anerkannten Vorstufensaatgut oder im Falle des § 5 Abs. 1 Nr. 4 Buchstabe a aus Zertifiziertem Saatgut erwachsen ist und als Zertifiziertes Saatgut oder im Falle der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten als Zertifiziertes Saatgut erster Generation anerkannt ist, Saatgut der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten, das unmittelbar aus Basissaatgut, anerkanntem Vorstufensaatgut oder Zertifiziertem Saatgut erster Generation erwachsen ist und als Zertifiziertes Saatgut zweiter Generation anerkannt ist (Zertifiziertes Saatgut zweiter Generation), Saatgut der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten, das unmittelbar aus Basissaatgut, anerkanntem Vorstufensaatgut oder Zertifiziertem Saatgut erster oder zweiter Generation erwachsen ist und als Zertifiziertes Saatgut dritter Generation anerkannt ist (Zertifiziertes Saatgut dritter Generation);
+4. Zertifiziertes Saatgut:
+
+a) Saatgut der im Artenverzeichnis zu diesem Gesetz aufgeführten landwirtschaftlichen Arten und Gemüsearten, das unmittelbar aus Basissaatgut oder anerkannten Vorstufensaatgut oder im Falle des § 5 Abs. 1 Nr. 4 Buchstabe a aus Zertifiziertem Saatgut erwachsen ist und als Zertifiziertes Saatgut oder im Falle der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten als Zertifiziertes Saatgut erster Generation anerkannt ist,
+
+b) Saatgut der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten, das unmittelbar aus Basissaatgut, anerkanntem Vorstufensaatgut oder Zertifiziertem Saatgut erster Generation erwachsen ist und als Zertifiziertes Saatgut zweiter Generation anerkannt ist (Zertifiziertes Saatgut zweiter Generation),
+
+c) Saatgut der durch Rechtsverordnung nach § 5 Abs. 1 Nr. 3 bezeichneten Arten, das unmittelbar aus Basissaatgut, anerkanntem Vorstufensaatgut oder Zertifiziertem Saatgut erster oder zweiter Generation erwachsen ist und als Zertifiziertes Saatgut dritter Generation anerkannt ist (Zertifiziertes Saatgut dritter Generation);
 
 5. Standardpflanzgut: Pflanzgut bestimmter Rebsorten, das als Standardpflanzgut anerkannt ist;
 
@@ -45,7 +63,17 @@ Vorschriften
 
 11a. Klon: eine vegetative Nachkommenschaft einer Sorte, die einer aufgrund der Sortenidentität, der phänotypischen Merkmale und des Gesundheitszustands ausgewählten Rebe entspricht;
 
-12. Inverkehrbringen zu gewerblichen Zwecken: das Anbieten, Vorrätighalten zur Abgabe, Feilhalten und jedes Abgeben an andere im Rahmen eines Gewerbes oder sonst zu Erwerbszwecken; hierzu zählt nicht das Abgebena)von Saatgut oder Vermehrungsmaterial an amtliche Prüf- und Kontrollstellen,b)von Saatgut an Erbringer von Dienstleistungenaa)zur Bearbeitung, insbesondere Aufbereitung oder Verpackung undbb)zur Erzeugung bestimmter landwirtschaftlicher Rohstoffe oder zur Saatgutvermehrung zu diesem Zweck,ohne dass der Erbringer der Dienstleistungen einen Rechtsanspruch auf das Saatgut oder das Erntegut erwirbt; von Saatgut oder Vermehrungsmaterial an amtliche Prüf- und Kontrollstellen, von Saatgut an Erbringer von Dienstleistungenaa)zur Bearbeitung, insbesondere Aufbereitung oder Verpackung undbb)zur Erzeugung bestimmter landwirtschaftlicher Rohstoffe oder zur Saatgutvermehrung zu diesem Zweck, zur Bearbeitung, insbesondere Aufbereitung oder Verpackung und zur Erzeugung bestimmter landwirtschaftlicher Rohstoffe oder zur Saatgutvermehrung zu diesem Zweck, ohne dass der Erbringer der Dienstleistungen einen Rechtsanspruch auf das Saatgut oder das Erntegut erwirbt;
+12. Inverkehrbringen zu gewerblichen Zwecken: das Anbieten, Vorrätighalten zur Abgabe, Feilhalten und jedes Abgeben an andere im Rahmen eines Gewerbes oder sonst zu Erwerbszwecken; hierzu zählt nicht das Abgeben
+
+a) von Saatgut oder Vermehrungsmaterial an amtliche Prüf- und Kontrollstellen,
+
+b) von Saatgut an Erbringer von Dienstleistungen
+
+aa) zur Bearbeitung, insbesondere Aufbereitung oder Verpackung und
+
+bb) zur Erzeugung bestimmter landwirtschaftlicher Rohstoffe oder zur Saatgutvermehrung zu diesem Zweck,
+
+ohne dass der Erbringer der Dienstleistungen einen Rechtsanspruch auf das Saatgut oder das Erntegut erwirbt;
 
 13. Anerkennungsstelle: die nach Landesrecht für die Anerkennung zuständige Behörde;
 
@@ -69,7 +97,13 @@ Vorschriften
 
 1. es als Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut anerkannt ist,
 
-2. sein Inverkehrbringen als Standardsaatgut, Handelssaatgut oder Behelfssaatgut durch Rechtsverordnung nach § 11 gestattet ist und esa)bei Standardsaatgut den dafür festgesetzten Anforderungen entspricht,b)bei Handelssaatgut zugelassen und in den Fällen des § 13 Abs. 2 formecht ist,c)bei Behelfssaatgut den dafür festgesetzten Anforderungen entspricht und in den Fällen des § 14 formecht ist, bei Standardsaatgut den dafür festgesetzten Anforderungen entspricht, bei Handelssaatgut zugelassen und in den Fällen des § 13 Abs. 2 formecht ist, bei Behelfssaatgut den dafür festgesetzten Anforderungen entspricht und in den Fällen des § 14 formecht ist,
+2. sein Inverkehrbringen als Standardsaatgut, Handelssaatgut oder Behelfssaatgut durch Rechtsverordnung nach § 11 gestattet ist und es
+
+a) bei Standardsaatgut den dafür festgesetzten Anforderungen entspricht,
+
+b) bei Handelssaatgut zugelassen und in den Fällen des § 13 Abs. 2 formecht ist,
+
+c) bei Behelfssaatgut den dafür festgesetzten Anforderungen entspricht und in den Fällen des § 14 formecht ist,
 
 3. sein Inverkehrbringen nach Absatz 2 oder nach § 6, auch in Verbindung mit § 13 Abs. 1, genehmigt ist,
 
@@ -81,9 +115,29 @@ Vorschriften
 
 7. sein Inverkehrbringen durch Rechtsverordnung nach Absatz 3 gestattet ist,
 
-8. es für wissenschaftliche Zwecke oder Züchtungszwecke bestimmt ist; für Saatgut einer Sorte nach § 30 Abs. 5 oder 6 gilt dies nur, wenna)im Falle einer Sorte nach § 30 Abs. 5 die dort genannte Zulassung oder Genehmigung,b)im Falle einer Sorte nach § 30 Abs. 6 eine dort genannte Genehmigung im Falle einer Sorte nach § 30 Abs. 5 die dort genannte Zulassung oder Genehmigung, im Falle einer Sorte nach § 30 Abs. 6 eine dort genannte Genehmigung erteilt worden ist oder
+8. es für wissenschaftliche Zwecke oder Züchtungszwecke bestimmt ist; für Saatgut einer Sorte nach § 30 Abs. 5 oder 6 gilt dies nur, wenn
+
+a) im Falle einer Sorte nach § 30 Abs. 5 die dort genannte Zulassung oder Genehmigung,
+
+b) im Falle einer Sorte nach § 30 Abs. 6 eine dort genannte Genehmigung
+
+erteilt worden ist oder
 
 9. sein Inverkehrbringen im Rahmen einer genehmigten Freisetzung nach § 14 Abs. 1 Nr. 1 des Gentechnikgesetzes erfolgt.
+
+Saatgut darf
+
+1. nach Satz 1 Nr. 1, 2, 4 und 7 nur so lange in den Verkehr gebracht werden, als es den durch Rechtsverordnung nach § 5 Abs. 1 Nr. 1 Buchstabe b, Abs. 2 Nr. 1, § 11 Abs. 1, 2 und 3 Nr. 2, § 25 oder bei eingeführtem Saatgut den durch Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union festgesetzten Anforderungen entspricht,
+
+2. nach Satz 1 Nr. 1, 2 Buchstabe a und Nr. 7 nur so lange in den Verkehr gebracht werden, als
+
+a) eine vom Bundessortenamt für das Inverkehrbringen von Saatgut der Sorte nach § 36 Abs. 3 Satz 2 oder § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist oder
+
+b) eine in einem der Gemeinsamen Sortenkataloge veröffentlichte Auslauffrist für das Inverkehrbringen von Saatgut der Sorte noch nicht abgelaufen ist und
+
+3. in Mischungen zu gewerblichen Zwecken nur in den Verkehr gebracht werden, wenn dies durch Rechtsverordnung nach § 26 gestattet ist.
+
+Wer Saatgut einer Sorte, deren Pflanzen gentechnisch veränderte Organismen im Sinne des § 3 Nr. 3 des Gentechnikgesetzes sind, zu gewerblichen Zwecken in den Verkehr bringt, hat beim Anbieten des Saatgutes in Verkaufskatalogen oder mittels eines anderen in schriftlicher Form verfassten Angebotsträgers deutlich auf den Umstand der gentechnischen Veränderung hinzuweisen.
 
 (2) Abweichend von Absatz 1 kann das Bundessortenamt das Inverkehrbringen von Saatgut
 
@@ -91,11 +145,41 @@ Vorschriften
 
 2. von Sorten von Gemüsearten, deren Zulassung oder deren Eintragung in ein der Sortenliste entsprechendes Verzeichnis eines anderen Vertragsstaates beantragt worden ist, für einen begrenzten Zeitraum nach Vorlage von Informationen über die bisherigen Ergebnisse der Prüfung der Zulassungsvoraussetzungen
 
+genehmigen und hierfür Höchstmengen festsetzen. Es hat die Genehmigung mit den zum Schutz des Verbrauchers erforderlichen Auflagen zu verbinden. Der Antrag auf eine Genehmigung nach Satz 1 für Saatgut einer Sorte nach § 30 Abs. 5 oder 6 ist nur zulässig, wenn der Antragsteller gegenüber dem Bundessortenamt nachgewiesen hat, dass
+
+1. im Falle einer Sorte nach § 30 Abs. 5 die dort genannte Zulassung oder Genehmigung und
+
+2. im Falle einer Sorte nach § 30 Abs. 6 eine dort genannte Genehmigung für das Inverkehrbringen
+
+erteilt worden ist.
+
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. über Absatz 1 hinausgehende oder von Absatz 1 abweichende Anforderungen an das Inverkehrbringen von Saatgut vorzuschreiben, soweit diese Saatgut betreffen, dasa)chemisch behandelt ist,b)zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist,c)zur Nutzung im ökologischen Landbau bestimmt ist, chemisch behandelt ist, zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist, zur Nutzung im ökologischen Landbau bestimmt ist,
+1. über Absatz 1 hinausgehende oder von Absatz 1 abweichende Anforderungen an das Inverkehrbringen von Saatgut vorzuschreiben, soweit diese Saatgut betreffen, das
+
+a) chemisch behandelt ist,
+
+b) zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist,
+
+c) zur Nutzung im ökologischen Landbau bestimmt ist,
 
 2. die Voraussetzungen für die Erteilung einer Genehmigung nach Absatz 2 näher zu bestimmen sowie das Verfahren zur Erteilung der Genehmigung zu regeln.
+
+In Rechtsverordnungen nach Satz 1 Nummer 1 Buchstabe b kann insbesondere geregelt werden,
+
+1. dass Saatgut
+
+a) nur in bestimmten Regionen erzeugt und dort in den Verkehr gebracht werden darf,
+
+b) nur unter Beachtung bestimmter Anforderungen, insbesondere an die Menge, in den Verkehr gebracht werden darf,
+
+2. dass das Inverkehrbringen von Saatgut der Genehmigung durch die zuständige Behörde bedarf,
+
+3. dass Aufzeichnungen, insbesondere über die Zusammensetzung von Saatgutpartien, die Herkunft des Saatgutes, die Lage der Vermehrungsflächen, den Erntezeitpunkt und die Saatgutqualität, zu machen und aufzubewahren sind,
+
+4. die Zuständigkeit des Bundessortenamtes zur Festsetzung von Höchstmengen für das Inverkehrbringen sowie
+
+5. das jeweilige Verfahren.
 
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Ordnung des Saatgutverkehrs erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates Höchstmengen für das Inverkehrbringen von Saatgut nach Absatz 1 Satz 1 Nr. 8 festzusetzen.
 
@@ -103,25 +187,75 @@ Vorschriften
 
 (1) Vermehrungsmaterial darf zu gewerblichen Zwecken nur in den Verkehr gebracht werden, wenn
 
-1. es als Vermehrungsmaterial von Obst a)anerkannt ist oderb)ohne anerkannt zu sein, einer Sorte zugehört, aa)die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 des Rates vom 27. Juli 1994 über den gemeinschaftlichen Sortenschutz (ABl. EG Nr. L 227 S. 1) in der jeweils geltenden Fassung geschützt ist,bb)bei der die Voraussetzungen nach Doppelbuchstabe aa noch nicht vorliegen, die Sortenzulassung oder die Erteilung des Sortenschutzes jedoch beantragt ist,cc)deren Eintragung nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist,dd)die bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt,ee)die keinen Wert für den Anbau zu gewerblichen Zwecken hat (Amateursorte) und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt,ff)die zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist und für die dem Bundessortenamt eine ihm vorgelegte Beschreibung vorliegt, odergg)die mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der Registrierung von Versorgern und der Eintragung von Sorten sowie des gemeinsamen Sortenverzeichnisses (ABl. L 298 vom 16.10.2014, S. 16) in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist,und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, oderc)als Unterlage, die keiner Sorte zugehört, ohne anerkannt zu sein, den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, oderd)ohne anerkannt zu sein, für wissenschaftliche Zwecke, Versuchs-, Züchtungs- oder Ausstellungszwecke bestimmt ist und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht. anerkannt ist oder ohne anerkannt zu sein, einer Sorte zugehört, aa)die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 des Rates vom 27. Juli 1994 über den gemeinschaftlichen Sortenschutz (ABl. EG Nr. L 227 S. 1) in der jeweils geltenden Fassung geschützt ist,bb)bei der die Voraussetzungen nach Doppelbuchstabe aa noch nicht vorliegen, die Sortenzulassung oder die Erteilung des Sortenschutzes jedoch beantragt ist,cc)deren Eintragung nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist,dd)die bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt,ee)die keinen Wert für den Anbau zu gewerblichen Zwecken hat (Amateursorte) und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt,ff)die zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist und für die dem Bundessortenamt eine ihm vorgelegte Beschreibung vorliegt, odergg)die mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der Registrierung von Versorgern und der Eintragung von Sorten sowie des gemeinsamen Sortenverzeichnisses (ABl. L 298 vom 16.10.2014, S. 16) in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist,und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, oder die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 des Rates vom 27. Juli 1994 über den gemeinschaftlichen Sortenschutz (ABl. EG Nr. L 227 S. 1) in der jeweils geltenden Fassung geschützt ist, bei der die Voraussetzungen nach Doppelbuchstabe aa noch nicht vorliegen, die Sortenzulassung oder die Erteilung des Sortenschutzes jedoch beantragt ist, deren Eintragung nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist, die bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt, die keinen Wert für den Anbau zu gewerblichen Zwecken hat (Amateursorte) und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt, die zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist und für die dem Bundessortenamt eine ihm vorgelegte Beschreibung vorliegt, oder die mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der Registrierung von Versorgern und der Eintragung von Sorten sowie des gemeinsamen Sortenverzeichnisses (ABl. L 298 vom 16.10.2014, S. 16) in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist, als Unterlage, die keiner Sorte zugehört, ohne anerkannt zu sein, den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, oder ohne anerkannt zu sein, für wissenschaftliche Zwecke, Versuchs-, Züchtungs- oder Ausstellungszwecke bestimmt ist und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht.
+1. es als Vermehrungsmaterial von Obst
 
-2. es als Vermehrungsmaterial von Zierpflanzen, ohne anerkannt zu sein,a)einer Sorte zugehört, die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 in der jeweils geltenden Fassung geschützt ist, oderb)einer Sorte oder Pflanzengruppe zugehört, die bezeichnet und hinreichend genau beschrieben worden ist, ohne dass der Bezeichnung ein Ausschließungsgrund nach § 35 Abs. 2 Nr. 1 bis 3, 5 oder 6 entgegensteht, und einer Sorte zugehört, die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 in der jeweils geltenden Fassung geschützt ist, oder einer Sorte oder Pflanzengruppe zugehört, die bezeichnet und hinreichend genau beschrieben worden ist, ohne dass der Bezeichnung ein Ausschließungsgrund nach § 35 Abs. 2 Nr. 1 bis 3, 5 oder 6 entgegensteht, und den nach § 14a Nr. 3 Buchstabe c und d festgesetzten Anforderungen entspricht,
+a) anerkannt ist oder
+
+b) ohne anerkannt zu sein, einer Sorte zugehört,
+
+aa) die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 des Rates vom 27. Juli 1994 über den gemeinschaftlichen Sortenschutz (ABl. EG Nr. L 227 S. 1) in der jeweils geltenden Fassung geschützt ist,
+
+bb) bei der die Voraussetzungen nach Doppelbuchstabe aa noch nicht vorliegen, die Sortenzulassung oder die Erteilung des Sortenschutzes jedoch beantragt ist,
+
+cc) deren Eintragung nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist,
+
+dd) die bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt,
+
+ee) die keinen Wert für den Anbau zu gewerblichen Zwecken hat (Amateursorte) und für die eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt,
+
+ff) die zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist und für die dem Bundessortenamt eine ihm vorgelegte Beschreibung vorliegt, oder
+
+gg) die mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU der Kommission vom 15. Oktober 2014 zur Durchführung der Richtlinie 2008/90/EG des Rates hinsichtlich der Registrierung von Versorgern und der Eintragung von Sorten sowie des gemeinsamen Sortenverzeichnisses (ABl. L 298 vom 16.10.2014, S. 16) in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist,
+
+und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, oder
+
+c) als Unterlage, die keiner Sorte zugehört, ohne anerkannt zu sein, den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, oder
+
+d) ohne anerkannt zu sein, für wissenschaftliche Zwecke, Versuchs-, Züchtungs- oder Ausstellungszwecke bestimmt ist und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht.
+
+2. es als Vermehrungsmaterial von Zierpflanzen, ohne anerkannt zu sein,
+
+a) einer Sorte zugehört, die nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 in der jeweils geltenden Fassung geschützt ist, oder
+
+b) einer Sorte oder Pflanzengruppe zugehört, die bezeichnet und hinreichend genau beschrieben worden ist, ohne dass der Bezeichnung ein Ausschließungsgrund nach § 35 Abs. 2 Nr. 1 bis 3, 5 oder 6 entgegensteht, und
+
+den nach § 14a Nr. 3 Buchstabe c und d festgesetzten Anforderungen entspricht,
 
 2a. es als Vermehrungsmaterial von Zierpflanzen den nach § 14a Nr. 3 Buchstabe c und d festgesetzten Anforderungen, mit Ausnahme der Sortenechtheit und der Zugehörigkeit zur beschriebenen Pflanzengruppe, entspricht, sofern beim Inverkehrbringen keine Bezugnahme auf eine Sorte oder Pflanzengruppe erfolgt,
 
-3. es als Vermehrungsmaterial von Gemüse einer Sorte zugehört, diea)nach § 30 zugelassen oderb)in einem der Sortenliste entsprechenden Verzeichnis eines anderen Vertragsstaates eingetragen ist und den nach § 14a Nr. 3 Buchstabe c und d festgesetzten Anforderungen entspricht, nach § 30 zugelassen oder in einem der Sortenliste entsprechenden Verzeichnis eines anderen Vertragsstaates eingetragen ist und den nach § 14a Nr. 3 Buchstabe c und d festgesetzten Anforderungen entspricht,
+3. es als Vermehrungsmaterial von Gemüse einer Sorte zugehört, die
+
+a) nach § 30 zugelassen oder
+
+b) in einem der Sortenliste entsprechenden Verzeichnis eines anderen Vertragsstaates eingetragen ist und den nach § 14a Nr. 3 Buchstabe c und d festgesetzten Anforderungen entspricht,
 
 4. seine Einfuhr nach § 15a zulässig oder nach § 18 Abs. 3 in Verbindung mit Abs. 2 genehmigt ist,
 
-5. es als Vermehrungsmaterial von Zierpflanzen oder Gemüse a)für wissenschaftliche Zwecke, Versuchs-, Züchtungs- oder Ausstellungszwecke oderb)zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt istund den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht, für wissenschaftliche Zwecke, Versuchs-, Züchtungs- oder Ausstellungszwecke oder zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist
+5. es als Vermehrungsmaterial von Zierpflanzen oder Gemüse
+
+a) für wissenschaftliche Zwecke, Versuchs-, Züchtungs- oder Ausstellungszwecke oder
+
+b) zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen bestimmt ist
+
+und den nach § 14a Nummer 3 Buchstabe c und d festgesetzten Anforderungen entspricht,
 
 6. es für den Anbau außerhalb eines Vertragsstaates bestimmt ist.
+
+Vermehrungsmaterial darf nur so lange zu gewerblichen Zwecken in den Verkehr gebracht werden, als es den Voraussetzungen nach Satz 1 entspricht. Vermehrungsmaterial von Sorten nach Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe ee und ff darf nur im Inland zu gewerblichen Zwecken in den Verkehr gebracht werden.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union oder zum Schutz des Verbrauchers erforderlich ist,
 
 1. durch Rechtsverordnung mit Zustimmung des Bundesrates vorzuschreiben, dass bestimmtes Vermehrungsmaterial nur dann zu gewerblichen Zwecken in den Verkehr gebracht werden darf, wenn dem Bundessortenamt eine Bezeichnung und Beschreibung nach Absatz 1 Satz 1 Nr. 2 Buchstabe b vorgelegt worden ist;
 
-2. durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, a)die Anforderungen an die in Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe dd und ee genannten Beschreibungen festzusetzen und das jeweilige Verfahren der amtlichen Anerkennung der Beschreibung zu regeln,b)die Anforderungen an die in Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe ff genannte Beschreibung festzusetzen und das Verfahren zu regeln,c)weitere Anforderungen an die Bezeichnung sowie die Anforderungen an die Beschreibung nach Absatz 1 Satz 1 Nummer 2 Buchstabe b festzusetzen undd)die Befugnisse nach Buchstaben a bis c auf das Bundessortenamt zu übertragen. die Anforderungen an die in Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe dd und ee genannten Beschreibungen festzusetzen und das jeweilige Verfahren der amtlichen Anerkennung der Beschreibung zu regeln, die Anforderungen an die in Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe ff genannte Beschreibung festzusetzen und das Verfahren zu regeln, weitere Anforderungen an die Bezeichnung sowie die Anforderungen an die Beschreibung nach Absatz 1 Satz 1 Nummer 2 Buchstabe b festzusetzen und die Befugnisse nach Buchstaben a bis c auf das Bundessortenamt zu übertragen.
+2. durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
+
+a) die Anforderungen an die in Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe dd und ee genannten Beschreibungen festzusetzen und das jeweilige Verfahren der amtlichen Anerkennung der Beschreibung zu regeln,
+
+b) die Anforderungen an die in Absatz 1 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe ff genannte Beschreibung festzusetzen und das Verfahren zu regeln,
+
+c) weitere Anforderungen an die Bezeichnung sowie die Anforderungen an die Beschreibung nach Absatz 1 Satz 1 Nummer 2 Buchstabe b festzusetzen und
+
+d) die Befugnisse nach Buchstaben a bis c auf das Bundessortenamt zu übertragen.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich und mit dem Schutz des Verbrauchers vereinbar ist, durch Rechtsverordnung mit Zustimmung des Bundesrates für bestimmtes Vermehrungsmaterial Ausnahmen von den Voraussetzungen nach Absatz 1 oder den auf Grund des Absatzes 2 erlassenen Rechtsverordnungen vorzusehen; dabei kann es das Inverkehrbringen von Vermehrungsmaterial zu gewerblichen Zwecken von bestimmten Mindestanforderungen abhängig machen. Ist die Versorgung mit Vermehrungsmaterial bestimmter Arten in einem Mitgliedstaat nicht gesichert, so bedarf eine Rechtsverordnung nach Satz 1 nicht der Zustimmung des Bundesrates, wenn das Inverkehrbringen für einen bestimmten Zeitraum von höchstens einem Jahr gestattet wird.
 
@@ -137,13 +271,19 @@ Vorschriften
 
 2. Anforderungen an die Abgabe von Saatgut oder Vermehrungsmaterial nach § 2 Nr. 12 Buchstabe b Doppelbuchstabe aa
 
+festzusetzen.
+
 ## Unterabschnitt 2: Anerkanntes Saatgut
 
 ### § 4 — Voraussetzungen für die Anerkennung
 
 (1) Saatgut wird anerkannt, wenn
 
-1. a)die Sorte nach § 30 zugelassen ist,b)eine vom Bundessortenamt für die Anerkennung von Saatgut der Sorte nach § 36 Abs. 3 Satz 2 oder § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist oderc)das Saatgut der Sorte nach § 55 Abs. 2 anerkannt werden darf; die Sorte nach § 30 zugelassen ist, eine vom Bundessortenamt für die Anerkennung von Saatgut der Sorte nach § 36 Abs. 3 Satz 2 oder § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist oder das Saatgut der Sorte nach § 55 Abs. 2 anerkannt werden darf;
+1. a) die Sorte nach § 30 zugelassen ist,
+
+b) eine vom Bundessortenamt für die Anerkennung von Saatgut der Sorte nach § 36 Abs. 3 Satz 2 oder § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist oder
+
+c) das Saatgut der Sorte nach § 55 Abs. 2 anerkannt werden darf;
 
 2. der Feldbestand der Vermehrungsfläche, auf der das Saatgut erwachsen ist, den festgesetzten Anforderungen entspricht;
 
@@ -153,6 +293,8 @@ Vorschriften
 
 5. mit der Sortenzulassung verbundene Auflagen erfüllt sind.
 
+Die Anerkennung als Standardpflanzgut setzt ferner voraus, dass das Inverkehrbringen von Standardpflanzgut der jeweiligen Rebsorte zu gewerblichen Zwecken durch Rechtsverordnung nach Absatz 3 gestattet ist. Die Anerkennung als Vorstufensaatgut setzt ferner voraus, dass das Saatgut den für Basissaatgut festgesetzten Anforderungen entspricht, soweit nicht durch Rechtsverordnung nach § 5 Abs. 1 Nr. 1 Buchstabe a oder b für Vorstufensaatgut abweichende Anforderungen festgesetzt sind.
+
 (2) Saatgut einer Sorte, die ausschließlich in einem der Sortenliste entsprechenden amtlichen Verzeichnis außerhalb der Vertragsstaaten eingetragen ist, kann anerkannt werden, wenn eine ausreichende Sortenbeschreibung vorliegt und das Saatgut zur Ausfuhr in ein Gebiet außerhalb der Vertragsstaaten bestimmt ist.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit
@@ -161,11 +303,25 @@ Vorschriften
 
 2. dies zur Verbesserung der Wettbewerbsbedingungen für die beteiligten Wirtschaftskreise erforderlich und mit dem Schutz des Verbrauchers vereinbar
 
+ist, durch Rechtsverordnung mit Zustimmung des Bundesrates das Inverkehrbringen von Standardpflanzgut zu gewerblichen Zwecken zu gestatten. Die Rechtsverordnung bedarf nicht der Zustimmung des Bundesrates, wenn das Inverkehrbringen für einen bestimmten Zeitraum von höchstens einem Jahr gestattet wird.
+
 ### § 5 — Ausführungsvorschriften für die Anerkennung
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. zur Förderung der Saatgutqualität festzusetzen:a)die Anforderungen an den Feldbestand der Vermehrungsfläche, insbesondere in Bezug aufaa)den zulässigen Besatz mit Pflanzen anderer Sorten und Arten und mit Pflanzen, die den in der Entscheidung über die Sortenzulassung festgestellten Ausprägungen der wichtigen Merkmale nicht hinreichend entsprechen (Fremdbesatz),bb)den zulässigen Befall mit Schadorganismen und Krankheiten (Gesundheitszustand),cc)Mindestentfernungen zu anderen Beständen,b)die Anforderungen an die Beschaffenheit des Saatgutes, insbesondere in Bezug auf Reinheit, Keimfähigkeit und Gesundheitszustand,c)bei Pfropfrebe die Kombination von Edelreisern und Unterlagen; die Anforderungen an den Feldbestand der Vermehrungsfläche, insbesondere in Bezug aufaa)den zulässigen Besatz mit Pflanzen anderer Sorten und Arten und mit Pflanzen, die den in der Entscheidung über die Sortenzulassung festgestellten Ausprägungen der wichtigen Merkmale nicht hinreichend entsprechen (Fremdbesatz),bb)den zulässigen Befall mit Schadorganismen und Krankheiten (Gesundheitszustand),cc)Mindestentfernungen zu anderen Beständen, den zulässigen Besatz mit Pflanzen anderer Sorten und Arten und mit Pflanzen, die den in der Entscheidung über die Sortenzulassung festgestellten Ausprägungen der wichtigen Merkmale nicht hinreichend entsprechen (Fremdbesatz), den zulässigen Befall mit Schadorganismen und Krankheiten (Gesundheitszustand), Mindestentfernungen zu anderen Beständen, die Anforderungen an die Beschaffenheit des Saatgutes, insbesondere in Bezug auf Reinheit, Keimfähigkeit und Gesundheitszustand, bei Pfropfrebe die Kombination von Edelreisern und Unterlagen;
+1. zur Förderung der Saatgutqualität festzusetzen:
+
+a) die Anforderungen an den Feldbestand der Vermehrungsfläche, insbesondere in Bezug auf
+
+aa) den zulässigen Besatz mit Pflanzen anderer Sorten und Arten und mit Pflanzen, die den in der Entscheidung über die Sortenzulassung festgestellten Ausprägungen der wichtigen Merkmale nicht hinreichend entsprechen (Fremdbesatz),
+
+bb) den zulässigen Befall mit Schadorganismen und Krankheiten (Gesundheitszustand),
+
+cc) Mindestentfernungen zu anderen Beständen,
+
+b) die Anforderungen an die Beschaffenheit des Saatgutes, insbesondere in Bezug auf Reinheit, Keimfähigkeit und Gesundheitszustand,
+
+c) bei Pfropfrebe die Kombination von Edelreisern und Unterlagen;
 
 2. soweit es zur Förderung der Saatgutqualität im Interesse der Verbraucher geboten ist, Arten zu bestimmen, bei denen Basissaatgut nur aus anerkanntem Vorstufensaatgut erwachsen sein darf;
 
@@ -173,7 +329,11 @@ Vorschriften
 
 3a. soweit es zur Sicherstellung der Saatgutversorgung oder zur Ordnung des Saatgutverkehrs erforderlich ist, zu bestimmen, dass bei Zertifiziertem Saatgut von Getreide nicht alle Partien auf die Erfüllung der Anforderungen an die Reinheit und Keimfähigkeit des Saatgutes nach Nummer 1 Buchstabe b geprüft werden müssen und dafür Voraussetzungen festzusetzen;
 
-4. bei Kartoffel, soweit es einerseits zur Sicherstellung der Versorgung mit preisgünstigem Pflanzgut im Interesse des Verbrauchers geboten und andererseits mit der Erhaltung der Pflanzgutqualität vereinbar ist,a)zu bestimmen, dass Basispflanzgut auch aus Basispflanzgut und Zertifiziertes Pflanzgut auch aus Zertifiziertem Pflanzgut erwachsen sein darf; soweit es zur Verbesserung des Pflanzgutwertes erforderlich ist, kann er hierfür Voraussetzungen festsetzen,b)zur Verbesserung des Pflanzgutwertes zu verbieten, dass zur Erzeugung von Pflanzgut nach Buchstabe a Pflanzgut aus fremden Betrieben verwendet wird; zu bestimmen, dass Basispflanzgut auch aus Basispflanzgut und Zertifiziertes Pflanzgut auch aus Zertifiziertem Pflanzgut erwachsen sein darf; soweit es zur Verbesserung des Pflanzgutwertes erforderlich ist, kann er hierfür Voraussetzungen festsetzen, zur Verbesserung des Pflanzgutwertes zu verbieten, dass zur Erzeugung von Pflanzgut nach Buchstabe a Pflanzgut aus fremden Betrieben verwendet wird;
+4. bei Kartoffel, soweit es einerseits zur Sicherstellung der Versorgung mit preisgünstigem Pflanzgut im Interesse des Verbrauchers geboten und andererseits mit der Erhaltung der Pflanzgutqualität vereinbar ist,
+
+a) zu bestimmen, dass Basispflanzgut auch aus Basispflanzgut und Zertifiziertes Pflanzgut auch aus Zertifiziertem Pflanzgut erwachsen sein darf; soweit es zur Verbesserung des Pflanzgutwertes erforderlich ist, kann er hierfür Voraussetzungen festsetzen,
+
+b) zur Verbesserung des Pflanzgutwertes zu verbieten, dass zur Erzeugung von Pflanzgut nach Buchstabe a Pflanzgut aus fremden Betrieben verwendet wird;
 
 5. zur Förderung der Saatgutqualität Anforderungen an die fachgerechte Erzeugung festzusetzen, insbesondere dahin gehend, dass in einem Betrieb nur Saatgut bestimmter Arten oder Kategorien oder einer bestimmten Anzahl von Sorten vermehrt, gelagert oder aufbereitet werden darf und dass Mindestgrößen der Vermehrungsflächen einzuhalten sind;
 
@@ -187,8 +347,7 @@ Vorschriften
 
 2. Arten nach Absatz 1 Nr. 3 bezeichnen.
 
-### § 6 — Inverkehrbringen vor
-Abschluss der Prüfung auf Keimfähigkeit
+### § 6 — Inverkehrbringen vor Abschluss der Prüfung auf Keimfähigkeit
 
 Die Anerkennungsstelle kann bereits vor Abschluss der Prüfung auf Keimfähigkeit das Inverkehrbringen von Saatgut zu gewerblichen Zwecken an bestimmte Händler genehmigen, wenn der Antragsteller die Keimfähigkeit durch das Ergebnis einer vorläufigen Analyse nachgewiesen hat.
 
@@ -199,6 +358,8 @@ Die Anerkennungsstelle kann mit Wirkung für die Anerkennung von Saatgut einer S
 1. deren Zulassung beantragt ist oder
 
 2. deren Eintragung in ein der Sortenliste entsprechendes Verzeichnis eines anderen Vertragsstaates beantragt ist und deren Erhaltungszüchtung im Inland durchgeführt wird,
+
+auch einen Feldbestand, aus dem das Saatgut gewonnen werden soll, sowie die Beschaffenheit des Saatgutes prüfen. Ergibt die Prüfung, dass die Anforderungen an den Feldbestand oder an die Beschaffenheit des Saatgutes nicht erfüllt sind, so kann die Anerkennungsstelle die Verwendung des Saatgutes zur Vermehrung untersagen.
 
 ### § 8 — Verpflichtungen des Saatguterzeugers
 
@@ -212,6 +373,8 @@ Wer Saatgut erzeugt, das anerkannt werden soll, hat Aufzeichnungen zu machen üb
 
 4. den Verbleib von Erntegut, für das der Antrag auf Anerkennung abgelehnt oder zurückgenommen worden ist.
 
+Er hat die Aufzeichnungen und die dazu gehörigen Belege drei Jahre aufzubewahren.
+
 ### § 9 — Nachprüfung
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zum Schutz des Verbrauchers vorzuschreiben, dass anerkanntes Saatgut darauf nachzuprüfen ist, ob das Saatgut oder sein Aufwuchs unter Berücksichtigung der biologischen Gegebenheiten
@@ -219,6 +382,8 @@ Wer Saatgut erzeugt, das anerkannt werden soll, hat Aufzeichnungen zu machen üb
 1. den in der Entscheidung über die Sortenzulassung festgestellten Ausprägungen der wichtigen Merkmale entspricht (sortenecht ist) und
 
 2. erkennen lässt, dass die Anforderungen an den Gesundheitszustand erfüllt waren, soweit eine solche Nachprüfung erforderlich ist.
+
+In der Rechtsverordnung kann das Verfahren geregelt und dabei das Bundessortenamt mit der Durchführung der Nachprüfung auf Sortenechtheit beauftragt werden.
 
 (2) Wird die Anerkennung zurückgenommen, weil die Nachprüfung ergeben hat, dass das Saatgut nicht sortenecht ist oder festgesetzten Anforderungen an seinen Gesundheitszustand nicht entspricht, so besteht kein Anspruch auf Ausgleich eines Vermögensnachteils nach § 48 Abs. 3 des Verwaltungsverfahrensgesetzes sowie nach den entsprechenden Vorschriften der Verwaltungsverfahrensgesetze der Länder.
 
@@ -229,6 +394,8 @@ Wer Saatgut erzeugt, das anerkannt werden soll, hat Aufzeichnungen zu machen üb
 1. als Basissaatgut, wenn es aus anerkanntem Vorstufensaatgut erwachsen ist,
 
 2. als Zertifiziertes Saatgut,
+
+wenn eine der Prüfung des Feldbestandes im Inland gleichstehende Prüfung ergeben hat, dass der Feldbestand den festgesetzten Anforderungen entspricht.
 
 (2) Der Prüfung des Feldbestandes im Inland steht gleich die Prüfung durch eine mit solchen Prüfungen amtlich betraute Stelle
 
@@ -247,6 +414,8 @@ Wer Saatgut erzeugt, das anerkannt werden soll, hat Aufzeichnungen zu machen üb
 1. von Standardsaatgut,
 
 2. von Handelssaatgut, bei Arten mit verschiedenen Formen auch unter Beschränkung auf bestimmte Formen,
+
+zu gewerblichen Zwecken zu gestatten und dabei zur Sicherstellung einer ausreichenden Beschaffenheit die Anforderungen an das Saatgut, insbesondere in Bezug auf Reinheit, Keimfähigkeit und Gesundheitszustand, bei Standardsaatgut auch in Bezug auf Fremdbesatz, festzusetzen.
 
 (2) Eine Rechtsverordnung nach Absatz 1 bedarf nicht der Zustimmung des Bundesrates, wenn das Inverkehrbringen für einen bestimmten Zeitraum von höchstens einem Jahr gestattet wird; in einer solchen Verordnung können die nach Absatz 1 festgesetzten Anforderungen herabgesetzt werden.
 
@@ -306,23 +475,61 @@ Behelfssaatgut muss bei Arten mit einer Sommerform und einer Winterform sowie be
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zum Schutz des Verbrauchers erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. das Inverkehrbringen von Vermehrungsmaterial zu gewerblichen Zwecken abhängig zu machena)von einer Zulassung oder Registrierung des Betriebs, der das Vermehrungsmaterial erzeugt, in den Verkehr bringt oder lagert,b)von der Begleitung durch bestimmte Bescheinigungen; von einer Zulassung oder Registrierung des Betriebs, der das Vermehrungsmaterial erzeugt, in den Verkehr bringt oder lagert, von der Begleitung durch bestimmte Bescheinigungen;
+1. das Inverkehrbringen von Vermehrungsmaterial zu gewerblichen Zwecken abhängig zu machen
+
+a) von einer Zulassung oder Registrierung des Betriebs, der das Vermehrungsmaterial erzeugt, in den Verkehr bringt oder lagert,
+
+b) von der Begleitung durch bestimmte Bescheinigungen;
 
 2. für bestimmtes Vermehrungsmaterial vorzuschreiben, dass es zu gewerblichen Zwecken nur in den Verkehr gebracht werden darf, wenn es anerkannt ist oder einer nach § 30 zugelassenen Sorte zugehört;
 
-3. zur Förderung der Qualität des Vermehrungsmaterials, insbesondere im Hinblick auf den Gesundheitszustand, die Anforderungen festzusetzen ana)den Bestand der Anbau- und Vermehrungsfläche,b)die fachgerechte Erzeugung von Vermehrungsmaterial einschließlich der Ernte oder Entnahme,c)die Beschaffenheit von Vermehrungsmaterial, insbesondere in Bezug auf Sortenechtheit oder Zugehörigkeit zur beschriebenen Pflanzengruppe sowie auf Gesundheitszustand,d)die Veredelung; den Bestand der Anbau- und Vermehrungsfläche, die fachgerechte Erzeugung von Vermehrungsmaterial einschließlich der Ernte oder Entnahme, die Beschaffenheit von Vermehrungsmaterial, insbesondere in Bezug auf Sortenechtheit oder Zugehörigkeit zur beschriebenen Pflanzengruppe sowie auf Gesundheitszustand, die Veredelung;
+3. zur Förderung der Qualität des Vermehrungsmaterials, insbesondere im Hinblick auf den Gesundheitszustand, die Anforderungen festzusetzen an
 
-4. Vorschriften zu erlassen übera)die Durchführung von Untersuchungen,b)die Prüfung des Vermehrungsmaterials und seines Aufwuchses sowie der Einhaltung der Anforderungen nach Nummer 3 Buchstabe a und b,c)das Verfahren der Prüfung nach Buchstabe b einschließlich der Probenahmen,d)Inhalt, Form und Ausstellung der Bescheinigungen nach Nummer 1 Buchstabe b,e)die Aufbewahrung von Bescheinigungen nach Nummer 1 Buchstabe b oder deren Vorlage bei der zuständigen Behörde,f)die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe a einschließlich des Ruhens der Zulassung, von Beschränkungen für zugelassene oder registrierte Betriebe bei der Pflanzenerzeugung und beim Inverkehrbringen oder Lagern von Vermehrungsmaterial sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten,g)die Voraussetzungen und das Verfahren für die Zulassung von Einrichtungen, die die Beschaffenheit von Vermehrungsmaterial untersuchen, einschließlich des Ruhens der Zulassung oder von Beschränkungen der Untersuchungstätigkeit sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten. die Durchführung von Untersuchungen, die Prüfung des Vermehrungsmaterials und seines Aufwuchses sowie der Einhaltung der Anforderungen nach Nummer 3 Buchstabe a und b, das Verfahren der Prüfung nach Buchstabe b einschließlich der Probenahmen, Inhalt, Form und Ausstellung der Bescheinigungen nach Nummer 1 Buchstabe b, die Aufbewahrung von Bescheinigungen nach Nummer 1 Buchstabe b oder deren Vorlage bei der zuständigen Behörde, die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe a einschließlich des Ruhens der Zulassung, von Beschränkungen für zugelassene oder registrierte Betriebe bei der Pflanzenerzeugung und beim Inverkehrbringen oder Lagern von Vermehrungsmaterial sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten, die Voraussetzungen und das Verfahren für die Zulassung von Einrichtungen, die die Beschaffenheit von Vermehrungsmaterial untersuchen, einschließlich des Ruhens der Zulassung oder von Beschränkungen der Untersuchungstätigkeit sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten.
+a) den Bestand der Anbau- und Vermehrungsfläche,
+
+b) die fachgerechte Erzeugung von Vermehrungsmaterial einschließlich der Ernte oder Entnahme,
+
+c) die Beschaffenheit von Vermehrungsmaterial, insbesondere in Bezug auf Sortenechtheit oder Zugehörigkeit zur beschriebenen Pflanzengruppe sowie auf Gesundheitszustand,
+
+d) die Veredelung;
+
+4. Vorschriften zu erlassen über
+
+a) die Durchführung von Untersuchungen,
+
+b) die Prüfung des Vermehrungsmaterials und seines Aufwuchses sowie der Einhaltung der Anforderungen nach Nummer 3 Buchstabe a und b,
+
+c) das Verfahren der Prüfung nach Buchstabe b einschließlich der Probenahmen,
+
+d) Inhalt, Form und Ausstellung der Bescheinigungen nach Nummer 1 Buchstabe b,
+
+e) die Aufbewahrung von Bescheinigungen nach Nummer 1 Buchstabe b oder deren Vorlage bei der zuständigen Behörde,
+
+f) die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe a einschließlich des Ruhens der Zulassung, von Beschränkungen für zugelassene oder registrierte Betriebe bei der Pflanzenerzeugung und beim Inverkehrbringen oder Lagern von Vermehrungsmaterial sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten,
+
+g) die Voraussetzungen und das Verfahren für die Zulassung von Einrichtungen, die die Beschaffenheit von Vermehrungsmaterial untersuchen, einschließlich des Ruhens der Zulassung oder von Beschränkungen der Untersuchungstätigkeit sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten.
 
 ### § 14b — Anerkennung von Vermehrungsmaterial von Obst
 
 (1) Vermehrungsmaterial von Obst wird anerkannt, wenn
 
-1. a)die Sorte nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 in der jeweils geltenden Fassung geschützt ist,b)eine vom Bundessortenamt für die Anerkennung von Vermehrungsmaterial der Sorte nach § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist,c)das Vermehrungsmaterial der Sorte gemäß § 55 Abs. 2 Satz 5 anerkannt werden darf,d)die Eintragung der Sorte nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist,e)die Sorte bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für sie eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt oderf)die Sorte mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist, die Sorte nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 in der jeweils geltenden Fassung geschützt ist, eine vom Bundessortenamt für die Anerkennung von Vermehrungsmaterial der Sorte nach § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist, das Vermehrungsmaterial der Sorte gemäß § 55 Abs. 2 Satz 5 anerkannt werden darf, die Eintragung der Sorte nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist, die Sorte bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für sie eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt oder die Sorte mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist,
+1. a) die Sorte nach § 30 zugelassen oder nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 in der jeweils geltenden Fassung geschützt ist,
+
+b) eine vom Bundessortenamt für die Anerkennung von Vermehrungsmaterial der Sorte nach § 52 Abs. 6 festgesetzte Auslauffrist noch nicht abgelaufen ist,
+
+c) das Vermehrungsmaterial der Sorte gemäß § 55 Abs. 2 Satz 5 anerkannt werden darf,
+
+d) die Eintragung der Sorte nach § 57a Absatz 4 Satz 2 Nummer 2 auch in Verbindung mit Satz 3 erneuert worden ist,
+
+e) die Sorte bereits vor dem 30. September 2012 im Inland oder in einem anderen Mitgliedstaat in den Verkehr gebracht worden ist und für sie eine durch das Bundessortenamt amtlich anerkannte Beschreibung vorliegt oder
+
+f) die Sorte mit amtlicher oder amtlich anerkannter Beschreibung in einem Sortenverzeichnis im Sinne des Artikels 3 Absatz 1 der Durchführungsrichtlinie 2014/97/EU in der jeweils geltenden Fassung eines anderen Mitgliedstaates eingetragen ist,
 
 2. es den für anerkanntes Vermehrungsmaterial auf Grund des § 14a Nr. 3 festgesetzten Anforderungen an den Bestand der Anbau- und Vermehrungsfläche, die Erzeugung und die Beschaffenheit entspricht und
 
 3. die mit der Sortenzulassung verbundenen Auflagen erfüllt sind.
+
+Die Anerkennungsstelle kann mit Wirkung für die Anerkennung von Vermehrungsmaterial einer Sorte, bei der die Voraussetzungen nach Satz 1 Nr. 1 Buchstabe a noch nicht vorliegen und die Sortenzulassung oder die Erteilung des Sortenschutzes beantragt ist, auch einen Feldbestand, aus dem das Vermehrungsmaterial gewonnen werden soll, sowie die Beschaffenheit des Vermehrungsmaterials prüfen. Ergibt die Prüfung nach Satz 2, dass die auf Grund des § 14a Nr. 3 für Standardmaterial festgesetzten Anforderungen an den Bestand der Anbau- und Vermehrungsfläche, die Erzeugung oder die Beschaffenheit nicht erfüllt sind, so kann die Anerkennungsstelle die Verwendung des Vermehrungsmaterials zur Vermehrung untersagen. § 4 Abs. 2 gilt für Vermehrungsmaterial von Obst entsprechend. Das Bundessortenamt übermittelt der Anerkennungsstelle auf Anfrage die für die Anerkennung von Vermehrungsmaterial von Sorten nach Satz 1 Nummer 1 Buchstabe a bis f und Satz 2 erforderlichen Informationen. Es kann diese Informationen auch im für Bekanntmachungen des Bundessortenamtes bestimmten Blatt oder auf seiner Internetseite bekannt machen.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
@@ -340,11 +547,25 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, sowei
 
 (1) Saatgut darf zu gewerblichen Zwecken nur eingeführt werden
 
-1. als Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut, Standardpflanzgut oder Standardsaatgut, wenna)die Sorte, der das Saatgut zugehört,aa)zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht,bb)unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Saatgut der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist,cc)nach den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union keinen Verkehrsbeschränkungen unterliegen darf, es sei denn, dass die Bundesrepublik Deutschland ermächtigt ist, das Inverkehrbringen von Saatgut dieser Sorte für das gesamte Inland zu untersagen, oderdd)unter eine in einem der Gemeinsamen Sortenkataloge veröffentlichte Auslauffrist für das Inverkehrbringen von Saatgut der Sorte fällt, die noch nicht abgelaufen ist, undb)das Saatgut im Inland als Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut anerkannt ist oder als Standardsaatgut den festgesetzten Anforderungen an die Beschaffenheit entspricht; die Sorte, der das Saatgut zugehört,aa)zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht,bb)unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Saatgut der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist,cc)nach den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union keinen Verkehrsbeschränkungen unterliegen darf, es sei denn, dass die Bundesrepublik Deutschland ermächtigt ist, das Inverkehrbringen von Saatgut dieser Sorte für das gesamte Inland zu untersagen, oderdd)unter eine in einem der Gemeinsamen Sortenkataloge veröffentlichte Auslauffrist für das Inverkehrbringen von Saatgut der Sorte fällt, die noch nicht abgelaufen ist, und zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht, unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Saatgut der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist, nach den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union keinen Verkehrsbeschränkungen unterliegen darf, es sei denn, dass die Bundesrepublik Deutschland ermächtigt ist, das Inverkehrbringen von Saatgut dieser Sorte für das gesamte Inland zu untersagen, oder unter eine in einem der Gemeinsamen Sortenkataloge veröffentlichte Auslauffrist für das Inverkehrbringen von Saatgut der Sorte fällt, die noch nicht abgelaufen ist, und das Saatgut im Inland als Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut anerkannt ist oder als Standardsaatgut den festgesetzten Anforderungen an die Beschaffenheit entspricht;
+1. als Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut, Standardpflanzgut oder Standardsaatgut, wenn
+
+a) die Sorte, der das Saatgut zugehört,
+
+aa) zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht,
+
+bb) unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Saatgut der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist,
+
+cc) nach den Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union keinen Verkehrsbeschränkungen unterliegen darf, es sei denn, dass die Bundesrepublik Deutschland ermächtigt ist, das Inverkehrbringen von Saatgut dieser Sorte für das gesamte Inland zu untersagen, oder
+
+dd) unter eine in einem der Gemeinsamen Sortenkataloge veröffentlichte Auslauffrist für das Inverkehrbringen von Saatgut der Sorte fällt, die noch nicht abgelaufen ist, und
+
+b) das Saatgut im Inland als Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut anerkannt ist oder als Standardsaatgut den festgesetzten Anforderungen an die Beschaffenheit entspricht;
 
 2. als Handelssaatgut, wenn das Saatgut im Inland als Handelssaatgut zugelassen ist, oder
 
 3. als Behelfssaatgut.
+
+Die Einfuhr von Standardpflanzgut, Standardsaatgut, Handelssaatgut und Behelfssaatgut setzt voraus, dass das Inverkehrbringen zu gewerblichen Zwecken durch Rechtsverordnung nach § 4 Abs. 3 oder § 11 gestattet ist. Die Einfuhr ist nur zulässig, solange das Saatgut den durch Rechtsverordnung nach § 5 Abs. 1 Nr. 1 Buchstabe b, Abs. 2 Nr. 1, § 11 Abs. 1 und 2 oder § 25 festgesetzten Anforderungen entspricht; ist das Saatgut in einem anderen Vertragsstaat anerkannt oder zugelassen, so genügt es, wenn das Saatgut den Anforderungen dieses Vertragsstaates entspricht, sofern diese mindestens den in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union festgesetzten Voraussetzungen für die Anerkennung oder Zulassung entsprechen.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Sicherstellung der Versorgung mit Saatgut bestimmter Arten erforderlich ist, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, für einen bestimmten Zeitraum von höchstens einem Jahr vorzuschreiben, dass anerkanntes, dem Zertifizierten Saatgut entsprechendes Saatgut bestimmter Sorten, für die die Voraussetzungen des Absatzes 1 Nr. 1 Buchstabe a nicht vorliegen, eingeführt werden darf, wenn die Anerkennung nach § 16 der Anerkennung im Inland gleichsteht.
 
@@ -354,17 +575,47 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, sowei
 
 (1) Vermehrungsmaterial darf zu gewerblichen Zwecken nur eingeführt werden
 
-1. als anerkanntes Vermehrungsmaterial von Obst, wenna)die Sorte, der das Vermehrungsmaterial zugehört,aa)zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht,bb)nach dem Sortenschutzgesetz geschützt ist,cc)unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Vermehrungsmaterial der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist, oderdd)in einem anderen Mitgliedstaat in ein der Sortenliste oder der Sortenschutzrolle entsprechendes Verzeichnis eingetragen ist oderb)das Vermehrungsmaterial im Inland anerkannt ist oder die Sorte, der das Vermehrungsmaterial zugehört,aa)zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht,bb)nach dem Sortenschutzgesetz geschützt ist,cc)unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Vermehrungsmaterial der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist, oderdd)in einem anderen Mitgliedstaat in ein der Sortenliste oder der Sortenschutzrolle entsprechendes Verzeichnis eingetragen ist oder zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht, nach dem Sortenschutzgesetz geschützt ist, unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Vermehrungsmaterial der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist, oder in einem anderen Mitgliedstaat in ein der Sortenliste oder der Sortenschutzrolle entsprechendes Verzeichnis eingetragen ist oder das Vermehrungsmaterial im Inland anerkannt ist oder
+1. als anerkanntes Vermehrungsmaterial von Obst, wenn
+
+a) die Sorte, der das Vermehrungsmaterial zugehört,
+
+aa) zugelassen ist und eine mit der Sortenzulassung verbundene Auflage für das gesamte Inland nicht entgegensteht,
+
+bb) nach dem Sortenschutzgesetz geschützt ist,
+
+cc) unter eine vom Bundessortenamt für die Anerkennung oder das Inverkehrbringen von Vermehrungsmaterial der Sorte festgesetzte Auslauffrist fällt, die noch nicht abgelaufen ist, oder
+
+dd) in einem anderen Mitgliedstaat in ein der Sortenliste oder der Sortenschutzrolle entsprechendes Verzeichnis eingetragen ist oder
+
+b) das Vermehrungsmaterial im Inland anerkannt ist oder
 
 2. wenn es die Voraussetzungen nach § 3a Absatz 1 Satz 1 Nummer 1 Buchstabe b bis d oder Nummer 2 bis 3 erfüllt oder auf Grund einer Rechtsverordnung nach § 3a Abs. 3 in den Verkehr gebracht werden darf.
 
+Aus einem Mitgliedstaat darf Vermehrungsmaterial ferner zu gewerblichen Zwecken eingeführt werden, wenn es den in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union festgesetzten Voraussetzungen für das Inverkehrbringen von Vermehrungsmaterial entspricht.
+
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1. zum Schutz des Verbrauchers die Einfuhr von Vermehrungsmaterial abhängig zu machen vona)einer Gleichstellung mit im Inland erzeugtem Vermehrungsmaterial,b)der Begleitung durch bestimmte Bescheinigungen,c)bestimmten Anforderungen an den Bestand der Anbau- und Vermehrungsfläche,d)dem Nachweis über die fachgerechte Erzeugung des Vermehrungsmaterials einschließlich der Ernte oder Entnahme,e)einer Zulassung oder Registrierung des Betriebes, der das Vermehrungsmaterial einführt; einer Gleichstellung mit im Inland erzeugtem Vermehrungsmaterial, der Begleitung durch bestimmte Bescheinigungen, bestimmten Anforderungen an den Bestand der Anbau- und Vermehrungsfläche, dem Nachweis über die fachgerechte Erzeugung des Vermehrungsmaterials einschließlich der Ernte oder Entnahme, einer Zulassung oder Registrierung des Betriebes, der das Vermehrungsmaterial einführt;
+1. zum Schutz des Verbrauchers die Einfuhr von Vermehrungsmaterial abhängig zu machen von
 
-2. Vorschriften zu erlassen übera)Inhalt, Form, Ausstellung und Aufbewahrung der Bescheinigungen nach Nummer 1 Buchstabe b und der Nachweise nach Nummer 1 Buchstabe d,b)die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe e einschließlich des Ruhens der Zulassung von Beschränkungen für zugelassene oder registrierte Betriebe bei der Einfuhr von Vermehrungsmaterial sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten; Inhalt, Form, Ausstellung und Aufbewahrung der Bescheinigungen nach Nummer 1 Buchstabe b und der Nachweise nach Nummer 1 Buchstabe d, die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe e einschließlich des Ruhens der Zulassung von Beschränkungen für zugelassene oder registrierte Betriebe bei der Einfuhr von Vermehrungsmaterial sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten;
+a) einer Gleichstellung mit im Inland erzeugtem Vermehrungsmaterial,
+
+b) der Begleitung durch bestimmte Bescheinigungen,
+
+c) bestimmten Anforderungen an den Bestand der Anbau- und Vermehrungsfläche,
+
+d) dem Nachweis über die fachgerechte Erzeugung des Vermehrungsmaterials einschließlich der Ernte oder Entnahme,
+
+e) einer Zulassung oder Registrierung des Betriebes, der das Vermehrungsmaterial einführt;
+
+2. Vorschriften zu erlassen über
+
+a) Inhalt, Form, Ausstellung und Aufbewahrung der Bescheinigungen nach Nummer 1 Buchstabe b und der Nachweise nach Nummer 1 Buchstabe d,
+
+b) die Voraussetzungen und das Verfahren für die Zulassung oder Registrierung der Betriebe nach Nummer 1 Buchstabe e einschließlich des Ruhens der Zulassung von Beschränkungen für zugelassene oder registrierte Betriebe bei der Einfuhr von Vermehrungsmaterial sowie der Verarbeitung und Nutzung der in dem Verfahren erhobenen Daten;
 
 3. soweit es mit dem Schutz des Verbrauchers vereinbar ist, die Einfuhr von Vermehrungsmaterial bestimmter Arten zu gestatten, das die Anforderungen des Absatzes 1 nicht erfüllt; dabei kann es die Einfuhr des Vermehrungsmaterials von bestimmten Mindestanforderungen abhängig machen.
+
+Ist die Versorgung mit Vermehrungsmaterial bestimmter Arten nicht gesichert, so bedarf eine Rechtsverordnung nach Satz 1 Nr. 3 nicht der Zustimmung des Bundesrates, wenn das Inverkehrbringen für einen bestimmten Zeitraum von höchstens einem Jahr gestattet wird.
 
 ### § 16 — Gleichstellungen
 
@@ -373,6 +624,8 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, sowei
 1. in einem anderen Vertragsstaat nach den in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union festgesetzten Regeln oder
 
 2. in einem Staat außerhalb der Vertragsstaaten, soweit die Anerkennungen oder Zulassungen durch Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union gleichgestellt sind.
+
+Anderes Vermehrungsmaterial, das nicht im Inland erzeugt worden ist, gilt als gleichgestellt, soweit Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union eine Gleichstellung vorsehen. Das Bundesministerium für Ernährung und Landwirtschaft macht die Gleichstellung im Bundesanzeiger bekannt.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, zum Schutz des Verbrauchers oder zur Sicherung der Versorgung mit bestimmtem Vermehrungsmaterial durch Rechtsverordnung mit Zustimmung des Bundesrates im Ausland erzeugtes Vermehrungsmaterial im Inland erzeugtem Vermehrungsmaterial gleichzustellen.
 
@@ -402,7 +655,11 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt,
 
 4. nach § 10 anerkannt werden soll,
 
-5. für eine Bearbeitung bestimmt ist und nach der Bearbeitunga)wieder ausgeführt werden soll oderb)als Standardsaatgut zu gewerblichen Zwecken in den Verkehr gebracht oder als Handelssaatgut zugelassen werden soll, soweit das Inverkehrbringen von Saatgut dieser Kategorien durch Rechtsverordnung nach § 11 Abs. 1 oder 2 gestattet ist, wieder ausgeführt werden soll oder als Standardsaatgut zu gewerblichen Zwecken in den Verkehr gebracht oder als Handelssaatgut zugelassen werden soll, soweit das Inverkehrbringen von Saatgut dieser Kategorien durch Rechtsverordnung nach § 11 Abs. 1 oder 2 gestattet ist,
+5. für eine Bearbeitung bestimmt ist und nach der Bearbeitung
+
+a) wieder ausgeführt werden soll oder
+
+b) als Standardsaatgut zu gewerblichen Zwecken in den Verkehr gebracht oder als Handelssaatgut zugelassen werden soll, soweit das Inverkehrbringen von Saatgut dieser Kategorien durch Rechtsverordnung nach § 11 Abs. 1 oder 2 gestattet ist,
 
 6. als nicht den Vorschriften dieses Gesetzes entsprechendes Saatgut ausgeführt worden ist,
 
@@ -430,14 +687,15 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt,
 
 2. von einer amtlichen Probenahme für die Sortenüberwachung
 
+abhängig zu machen.
+
 (4) Das Bundesministerium für Ernährung und Landwirtschaft gibt im Einvernehmen mit dem Bundesministerium der Finanzen im Bundesanzeiger die Zollstellen bekannt, bei denen Saatgut oder Vermehrungsmaterial zur Einfuhr abgefertigt wird, wenn die Einfuhr nach Absatz 3 Nr. 1 beschränkt wird.
 
 ### § 19a — Ausfuhr von Vermehrungsmaterial
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, durch Rechtsverordnung mit Zustimmung des Bundesrates vorzuschreiben, dass für die Ausfuhr in ein Gebiet außerhalb der Mitgliedstaaten bestimmtes Vermehrungsmaterial von anderem Vermehrungsmaterial getrennt zu halten und entsprechend zu kennzeichnen ist; es kann dabei Vorschriften über die erforderlichen Angaben und die Art der Kennzeichnung erlassen.
 
-## Unterabschnitt 5: Kennzeichnung,
-Verpackung
+## Unterabschnitt 5: Kennzeichnung, Verpackung
 
 ### § 20 — Angabe der Sortenbezeichnung
 
@@ -495,8 +753,7 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, sowei
 
 5. vorschreiben, dass die Packungen oder Behältnisse durch Beauftragte der nach Landesrecht zuständigen Behörde zu kennzeichnen, zu schließen und mit einer Verschlusssicherung zu versehen sind, sowie das Verfahren hierfür regeln.
 
-## Unterabschnitt 6: Verbot der
-Irreführung, Gewährleistung
+## Unterabschnitt 6: Verbot der Irreführung, Gewährleistung
 
 ### § 23 — Verbot der Irreführung
 
@@ -508,8 +765,7 @@ Irreführung, Gewährleistung
 
 (weggefallen)
 
-## Unterabschnitt 7: Sonstige
-Vorschriften der Saatgutordnung
+## Unterabschnitt 7: Sonstige Vorschriften der Saatgutordnung
 
 ### § 25 — Zusätzliche Anforderungen für das Inverkehrbringen
 
@@ -531,7 +787,11 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, sowei
 
 (1) Wer Saatgut zu gewerblichen Zwecken in den Verkehr bringt, abfüllt oder für andere bearbeitet, hat
 
-1. den Beginn und die Beendigung des Betriebs innerhalb eines Monats der nach Landesrecht zuständigen Behörde anzuzeigen; dies gilt nicht, soweit lediglicha)im eigenen Betrieb erzeugtes Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut in den Verkehr gebracht, abgefüllt oder bearbeitet wird oderb)Saatgut in Kleinpackungen an Letztverbraucher abgegeben wird; im eigenen Betrieb erzeugtes Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut in den Verkehr gebracht, abgefüllt oder bearbeitet wird oder Saatgut in Kleinpackungen an Letztverbraucher abgegeben wird;
+1. den Beginn und die Beendigung des Betriebs innerhalb eines Monats der nach Landesrecht zuständigen Behörde anzuzeigen; dies gilt nicht, soweit lediglich
+
+a) im eigenen Betrieb erzeugtes Basissaatgut, Zertifiziertes Saatgut oder Standardpflanzgut in den Verkehr gebracht, abgefüllt oder bearbeitet wird oder
+
+b) Saatgut in Kleinpackungen an Letztverbraucher abgegeben wird;
 
 2. über Eingänge und Ausgänge von Saatgut Aufzeichnungen zu machen und diese sechs Jahre aufzubewahren.
 
@@ -562,6 +822,8 @@ Die Länder können geschlossene Anbaugebiete für die Erzeugung von Saatgut err
 4. landeskulturellen Wert hat sowie
 
 5. durch eine eintragbare Sortenbezeichnung bezeichnet ist.
+
+Die Zulassung einer Sorte kann versagt werden, wenn hinreichende Gründe für die Annahme bestehen, dass die Sorte ein Risiko für die Gesundheit von Menschen, Tieren oder Pflanzen oder die Umwelt darstellt, insbesondere, wenn der Anbau die Gesundheit von Menschen, Tieren oder Pflanzen oder die Umwelt gefährdet. Von der Versagung ist abzusehen, soweit durch Nebenbestimmungen die Versagungsgründe ausgeräumt werden können.
 
 (2) Die Voraussetzung des landeskulturellen Wertes entfällt bei
 
@@ -605,6 +867,8 @@ Eine Sorte ist unterscheidbar, wenn sie sich in der Ausprägung wenigstens eines
 
 3. in einem anderen Vertragsstaat in ein der Sortenliste entsprechendes Verzeichnis eingetragen oder deren Eintragung in ein solches Verzeichnis beantragt ist.
 
+Das Bundessortenamt teilt auf Anfrage für jede Art die Merkmale mit, die es für die Unterscheidbarkeit der Sorten dieser Art als maßgebend ansieht; die Merkmale müssen genau erkannt und beschrieben werden können.
+
 ### § 32 — Homogenität
 
 Eine Sorte ist homogen, wenn sie, abgesehen von Abweichungen auf Grund der Besonderheiten ihrer Vermehrung, in der Ausprägung der für die Unterscheidbarkeit maßgebenden Merkmale hinreichend einheitlich ist.
@@ -635,11 +899,15 @@ Eine Sorte hat einen landeskulturellen Wert, wenn sie in der Gesamtheit ihrer we
 
 6. Ärgernis erregen kann.
 
+Das Bundessortenamt macht bekannt, welche Arten es als verwandt im Sinne der Nummer 4 ansieht.
+
 (3) Ist die Sorte bereits
 
 1. in einem anderen Vertragsstaat oder von einem anderen Verbandsmitglied oder
 
 2. in einem anderen Staat, der nach einer vom Bundessortenamt bekannt zu machenden Feststellung in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union Sorten nach Regeln beurteilt, die denen der Richtlinien über die Gemeinsamen Sortenkataloge entsprechen,
+
+in einem amtlichen Verzeichnis von Sorten eingetragen oder ist ihre Eintragung in ein solches Verzeichnis beantragt worden, so ist nur die dort eingetragene oder angegebene Sortenbezeichnung eintragbar. Dies gilt nicht, wenn ein Ausschließungsgrund nach Absatz 2 entgegensteht oder der Antragsteller glaubhaft macht, dass ein Recht eines Dritten entgegensteht.
 
 (4) Für eine nach dem Sortenschutzgesetz oder nach der Verordnung (EG) Nr. 2100/94 des Rates vom 27. Juli 1994 über den gemeinschaftlichen Sortenschutz (ABl. EG Nr. L 227 S. 1) in der jeweils geltenden Fassung geschützte Sorte ist nur die im Zusammenhang mit der Sortenschutzerteilung festgelegte Sortenbezeichnung eintragbar.
 
@@ -654,6 +922,8 @@ Eine Sorte hat einen landeskulturellen Wert, wenn sie in der Gesamtheit ihrer we
 1. die Sorte noch unterscheidbar, homogen und beständig ist, oder die durch Rechtsverordnung nach § 30 Abs. 8 festgesetzten Voraussetzungen noch erfüllt sind und
 
 2. die Anbau- und Marktbedeutung eine Verlängerung rechtfertigt, oder die Verlängerung zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen erforderlich ist.
+
+Die Voraussetzung nach Nummer 2 entfällt in den Fällen des § 30 Abs. 2 Nr. 3 bis 5. Der Antrag auf Verlängerung ist spätestens zwei Jahre vor Ablauf der Sortenzulassung zu stellen. Satz 3 gilt nicht für Sorten, die auf Grund einer Rechtsverordnung nach § 30 Abs. 8 zugelassen worden sind.
 
 (3) Wird über einen Antrag auf Verlängerung vor Ablauf der Sortenzulassung nicht unanfechtbar entschieden, so verlängert sich die Dauer der Sortenzulassung bis zum Eintritt der Unanfechtbarkeit der Entscheidung. Wird die Verlängerung abgelehnt, so kann das Bundessortenamt für die Anerkennung und das Inverkehrbringen von Saatgut oder Vermehrungsmaterial dieser Sorte Auslauffristen bis längstens zum 30. Juni des dritten Jahres nach Ablauf der Zulassungsdauer festsetzen.
 
@@ -672,6 +942,8 @@ Das Bundessortenamt ist zuständig für die Sortenzulassung und die hiermit zusa
 1. Sortenausschüsse,
 
 2. Widerspruchsausschüsse für Sortenzulassungssachen.
+
+Der Präsident des Bundessortenamtes setzt ihre Zahl fest und regelt die Geschäftsverteilung.
 
 (2) Die Sortenausschüsse sind zuständig für die Entscheidung über
 
@@ -701,8 +973,7 @@ Die Sortenausschüsse bestehen jeweils aus dem Vorsitzenden und zwei Beisitzern.
 
 (3) Die Widerspruchsausschüsse sind bei Anwesenheit des Vorsitzenden und eines Beisitzers, von denen einer rechtskundig sein muss, sowie dreier ehrenamtlicher Beisitzer beschlussfähig.
 
-## Unterabschnitt 3: Verfahren vor dem
-Bundessortenamt
+## Unterabschnitt 3: Verfahren vor dem Bundessortenamt
 
 ### § 41 — Förmliches Verwaltungsverfahren
 
@@ -764,6 +1035,8 @@ Auf das Verfahren vor den Sortenausschüssen und den Widerspruchsausschüssen si
 
 2. eine andere Sortenbezeichnung anzugeben, wenn die angegebene Sortenbezeichnung nicht eintragbar ist.
 
+§ 43 gilt entsprechend.
+
 ### § 45 — Säumnis
 
 (1) Kommt der Antragsteller einer Aufforderung des Bundessortenamtes,
@@ -773,6 +1046,8 @@ Auf das Verfahren vor den Sortenausschüssen und den Widerspruchsausschüssen si
 2. eine Sortenbezeichnung anzugeben oder
 
 3. fällige Prüfungsgebühren zu entrichten,
+
+innerhalb der ihm gesetzten Frist nicht nach, so kann das Bundessortenamt den Antrag auf Sortenzulassung zurückweisen, wenn es bei der Fristsetzung auf diese Folge der Säumnis hingewiesen hat.
 
 (2) Entrichtet ein Antragsteller oder Widerspruchsführer die fällige Gebühr für die Entscheidung über einen Antrag auf Sortenzulassung oder über einen Widerspruch nicht, so gilt der Antrag als nicht gestellt oder der Widerspruch als nicht erhoben, wenn die Gebühr nicht innerhalb eines Monats entrichtet wird, nachdem das Bundessortenamt die Gebührenentscheidung bekannt gegeben und dabei auf diese Folge der Säumnis hingewiesen hat.
 
@@ -788,7 +1063,13 @@ Wird im Falle des § 42 Abs. 2 Nr. 3 die Sorte von weiteren Züchtern oder unter
 
 2. die festgestellten Ausprägungen der für die Unterscheidbarkeit wichtigen Merkmale; bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, auch der Hinweis hierauf,
 
-3. der Name und die Anschrifta)des Züchters, b)im Falle des § 46 der weiteren Züchter, c)der Verfahrensvertreter, des Züchters, im Falle des § 46 der weiteren Züchter, der Verfahrensvertreter,
+3. der Name und die Anschrift
+
+a) des Züchters,
+
+b) im Falle des § 46 der weiteren Züchter,
+
+c) der Verfahrensvertreter,
 
 4. der Zeitpunkt des Beginns und der Beendigung der Sortenzulassung sowie der Beendigungsgrund,
 
@@ -816,9 +1097,19 @@ Hat jemand die Erhaltungszüchtung einer Sorte von einem in der Sortenliste eing
 
 1. die Sortenliste,
 
-2. die Unterlagena)nach § 47 Abs. 3 Satz 1, b)eines bekannt gemachten Antrags auf Sortenzulassung oder auf Eintragung als weiterer Züchter, c)einer Eintragung in die Sortenliste, nach § 47 Abs. 3 Satz 1, eines bekannt gemachten Antrags auf Sortenzulassung oder auf Eintragung als weiterer Züchter, einer Eintragung in die Sortenliste,
+2. die Unterlagen
 
-3. den Anbaua)zur Prüfung einer Sorte, b)zur Sortenüberwachung. zur Prüfung einer Sorte, zur Sortenüberwachung.
+a) nach § 47 Abs. 3 Satz 1,
+
+b) eines bekannt gemachten Antrags auf Sortenzulassung oder auf Eintragung als weiterer Züchter,
+
+c) einer Eintragung in die Sortenliste,
+
+3. den Anbau
+
+a) zur Prüfung einer Sorte,
+
+b) zur Sortenüberwachung.
 
 (2) Bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, sind die Angaben über die Erbkomponenten auf Antrag desjenigen, der den Antrag auf Sortenzulassung gestellt hat, von der Einsichtnahme auszuschließen. Der Antrag kann nur bis zur Entscheidung über die Sortenzulassung gestellt werden.
 
@@ -845,6 +1136,8 @@ Bei Sorten von Rebe hat jeder eingetragene Züchter jeden für ihn eingetragenen
 4. dem Züchter durch rechtskräftige Entscheidung die Verwendung der Sortenbezeichnung untersagt worden ist oder
 
 5. einem sonst nach § 20 Abs. 1 zur Verwendung der Sortenbezeichnung Verpflichteten durch rechtskräftige Entscheidung die Verwendung der Sortenbezeichnung untersagt worden ist und der Züchter als Nebenintervenient am Rechtsstreit beteiligt oder ihm der Streit verkündet war, sofern er nicht durch einen der in § 68 zweiter Halbsatz der Zivilprozessordnung genannten Umstände an der Wahrnehmung seiner Rechte gehindert war.
+
+Im Falle einer Änderung der Sortenbezeichnung nach Satz 1 Nr. 1 besteht ein Anspruch auf Ausgleich eines Vermögensnachteils nach § 48 Abs. 3 des Verwaltungsverfahrensgesetzes nicht.
 
 (2) Das Bundessortenamt fordert, wenn es das Vorliegen eines Änderungsgrundes nach Absatz 1 feststellt, den Züchter auf, innerhalb einer bestimmten Frist eine andere Sortenbezeichnung anzugeben. Nach fruchtlosem Ablauf der Frist kann es eine Sortenbezeichnung von Amts wegen festsetzen. Auf Antrag des Züchters oder eines Dritten setzt das Bundessortenamt eine Sortenbezeichnung fest, wenn der Antragsteller ein berechtigtes Interesse glaubhaft macht. Für die Festsetzung der anderen Sortenbezeichnung und ihre Bekanntmachung gelten die §§ 43 und 47 Abs. 1 Nr. 1 und Abs. 5 entsprechend.
 
@@ -904,16 +1197,23 @@ Durch Besondere Gebührenverordnung des Bundesministeriums für Ernährung und L
 
 2. für die nach Ende der Veröffentlichung gemäß Nummer 1 in einem anderen Vertragsstaat eine Auslauffrist für das Inverkehrbringen von Saatgut oder Vermehrungsmaterial festgesetzt worden und in einem der Gemeinsamen Sortenkataloge oder im Falle von Rebsorten auch in einem der Sortenliste entsprechenden Verzeichnis eines anderen Vertragsstaates veröffentlicht ist.
 
+Die Bekanntmachung kann sich auf einen Hinweis auf Veröffentlichungen der Gemeinsamen Sortenkataloge im Amtsblatt der Europäischen Union beschränken.
+
 (2) Saatgut von Sorten,
 
 1. die in einem der Sortenliste entsprechenden Verzeichnis eines anderen Vertragsstaates eingetragen sind,
 
 2. für die das Bundessortenamt festgestellt hat, dass Unterlagen vorliegen, die für die Anerkennung und die Nachprüfung die gleichen Informationen ermöglichen wie bei zugelassenen Sorten, und
 
-3. bei denena)die Voraussetzungen nach Absatz 1 vorliegen oderb)die Erhaltungszüchtung im Inland durchgeführt wird, die Voraussetzungen nach Absatz 1 vorliegen oder die Erhaltungszüchtung im Inland durchgeführt wird,
+3. bei denen
 
-## Abschnitt 3: Andere Aufgaben des
-Bundessortenamtes
+a) die Voraussetzungen nach Absatz 1 vorliegen oder
+
+b) die Erhaltungszüchtung im Inland durchgeführt wird,
+
+kann anerkannt werden. Saatgut von Sorten nach Satz 1, bei denen keine der Voraussetzungen nach Satz 1 Nr. 3 vorliegt, kann anerkannt werden, wenn es die Voraussetzungen des § 10 Abs. 1 erfüllt. Das Bundessortenamt macht die Sorten bekannt, für die es die Feststellung nach Satz 1 Nr. 2 getroffen hat. Im Falle von Rebsorten kann sich die Anerkennung nach Satz 1 auf Pflanzgut jedes Klons einer Sorte nach Satz 1 Nr. 1 beziehen, der in dem betreffenden Vertragsstaat zur Anerkennung zugelassen ist. Die Sätze 1 und 3 gelten für Vermehrungsmaterial von Obstsorten entsprechend.
+
+## Abschnitt 3: Andere Aufgaben des Bundessortenamtes
 
 ### § 56 — Beschreibende Sortenliste
 
@@ -977,6 +1277,8 @@ Soweit auf Grund von Rechtsvorschriften bei anderen als den im Artenverzeichnis 
 
 2. die Sorte unterscheidbar, homogen und beständig ist sowie dem Bundessortenamt eine amtliche Beschreibung der Sorte vorliegt.
 
+Abweichend von Satz 1 kann das Bundessortenamt die Eintragung einer Sorte nach Absatz 1 Satz 2 Nummer 1 bis 3 auch ohne schriftlichen Antrag erneuern, wenn dies zur Erhaltung und nachhaltigen Nutzung pflanzengenetischer Ressourcen oder zur Förderung einer nachhaltigen Erzeugung erforderlich ist.
+
 (5) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit es zur Durchführung von Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union oder zum Schutz des Verbrauchers erforderlich ist, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf,
 
 1. das Verfahren für die Eintragung von Sorten nach Absatz 1 Satz 2 Nummer 4 bis 7 einschließlich der Geltungsdauer der Eintragung in die Gesamtliste der Obstsorten zu regeln,
@@ -1005,6 +1307,8 @@ Hat im Vorverfahren der Widerspruchsausschuss entschieden, so ist die Berufung g
 
 3. geschäftliche Unterlagen einsehen.
 
+Der Auskunftspflichtige hat die Maßnahmen zu dulden, die mit der Überwachung beauftragten Personen zu unterstützen und die geschäftlichen Unterlagen vorzulegen. Für Proben, die im Rahmen der Saatgutverkehrskontrolle gezogen werden, ist auf Verlangen eine angemessene Entschädigung zu leisten, es sei denn, dass die unentgeltliche Überlassung wirtschaftlich zumutbar ist.
+
 (3) Der Auskunftspflichtige kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 ### § 59a — Übermittlung von Daten
@@ -1017,7 +1321,17 @@ Hat im Vorverfahren der Widerspruchsausschuss entschieden, so ist die Berufung g
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegena)§ 3 Abs. 1 Satz 1 Nr. 1 bis 5 oder 6, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1,b)§ 3 Abs. 1 Satz 2 Nr. 1 in Verbindung mit einer Rechtsverordnung nach § 5 Abs. 1 Nr. 1 Buchstabe b, nach § 5 Abs. 2 Nr. 1, nach § 11 Abs. 1, 2 oder 3 Nr. 2 oder nach § 25, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1,c)§ 3 Abs. 1 Satz 2 Nr. 2, auch in Verbindung mit einer Rechtsverordnung nach Abs. 3 Nr. 1, oderd)§ 3 Abs. 1 Satz 2 Nr. 3 in Verbindung mit einer Rechtsverordnung nach § 26 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1, § 3 Abs. 1 Satz 1 Nr. 1 bis 5 oder 6, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1, § 3 Abs. 1 Satz 2 Nr. 1 in Verbindung mit einer Rechtsverordnung nach § 5 Abs. 1 Nr. 1 Buchstabe b, nach § 5 Abs. 2 Nr. 1, nach § 11 Abs. 1, 2 oder 3 Nr. 2 oder nach § 25, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1, § 3 Abs. 1 Satz 2 Nr. 2, auch in Verbindung mit einer Rechtsverordnung nach Abs. 3 Nr. 1, oder § 3 Abs. 1 Satz 2 Nr. 3 in Verbindung mit einer Rechtsverordnung nach § 26 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1, Saatgut in den Verkehr bringt,
+1. entgegen
+
+a) § 3 Abs. 1 Satz 1 Nr. 1 bis 5 oder 6, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1,
+
+b) § 3 Abs. 1 Satz 2 Nr. 1 in Verbindung mit einer Rechtsverordnung nach § 5 Abs. 1 Nr. 1 Buchstabe b, nach § 5 Abs. 2 Nr. 1, nach § 11 Abs. 1, 2 oder 3 Nr. 2 oder nach § 25, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1,
+
+c) § 3 Abs. 1 Satz 2 Nr. 2, auch in Verbindung mit einer Rechtsverordnung nach Abs. 3 Nr. 1, oder
+
+d) § 3 Abs. 1 Satz 2 Nr. 3 in Verbindung mit einer Rechtsverordnung nach § 26 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach § 3 Abs. 3 Nr. 1,
+
+Saatgut in den Verkehr bringt,
 
 1a. entgegen § 3 Abs. 1 Satz 3 einen Hinweis nicht oder nicht richtig gibt,
 
@@ -1029,7 +1343,17 @@ Hat im Vorverfahren der Widerspruchsausschuss entschieden, so ist die Berufung g
 
 3b. entgegen § 3b Abs. 1 eine Kopie des Vertrages nicht oder nicht rechtzeitig vorlegt,
 
-3c. einer vollziehbaren Auflage zuwiderhandelt, diea)mit einer Genehmigung nach § 6, auch in Verbindung mit § 13 Abs. 1 Satz 3 oder nach § 18 Abs. 2, auch in Verbindung mit § 18 Abs. 3,b)mit einer auf Grund einer Rechtsverordnung nach § 11 Abs. 3 erteilten Genehmigung, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,c)mit einer Anerkennung oder Zulassung von Saatgut oder Vermehrungsmaterial oderd)mit der Sortenzulassung oder ihrer Verlängerung mit einer Genehmigung nach § 6, auch in Verbindung mit § 13 Abs. 1 Satz 3 oder nach § 18 Abs. 2, auch in Verbindung mit § 18 Abs. 3, mit einer auf Grund einer Rechtsverordnung nach § 11 Abs. 3 erteilten Genehmigung, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, mit einer Anerkennung oder Zulassung von Saatgut oder Vermehrungsmaterial oder mit der Sortenzulassung oder ihrer Verlängerung verbunden ist,
+3c. einer vollziehbaren Auflage zuwiderhandelt, die
+
+a) mit einer Genehmigung nach § 6, auch in Verbindung mit § 13 Abs. 1 Satz 3 oder nach § 18 Abs. 2, auch in Verbindung mit § 18 Abs. 3,
+
+b) mit einer auf Grund einer Rechtsverordnung nach § 11 Abs. 3 erteilten Genehmigung, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
+
+c) mit einer Anerkennung oder Zulassung von Saatgut oder Vermehrungsmaterial oder
+
+d) mit der Sortenzulassung oder ihrer Verlängerung
+
+verbunden ist,
 
 4. entgegen §§ 8, 12 Abs. 2, 3 oder 4 Nr. 1, § 13 Abs. 3, § 27 Abs. 1 Nr. 2 in Verbindung mit einer Rechtsverordnung nach § 27 Abs. 3 oder § 50 Abs. 2 Aufzeichnungen nicht, nicht richtig oder nicht vollständig macht oder die Aufzeichnungen oder Belege nicht aufbewahrt,
 
@@ -1057,9 +1381,25 @@ Hat im Vorverfahren der Widerspruchsausschuss entschieden, so ist die Berufung g
 
 (4) Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-1. das Bundessortenamt in den Fällena)des Absatzes 1 Nr. 2 und 3c Buchstabe d,b)des Absatzes 1 Nr. 4, soweit die Ordnungswidrigkeit eine Zuwiderhandlung gegen § 50 Abs. 2 betrifft, undc)des Absatzes 1 Nr. 12 und 13, soweit die Ordnungswidrigkeit ihm gegenüber begangen worden ist; des Absatzes 1 Nr. 2 und 3c Buchstabe d, des Absatzes 1 Nr. 4, soweit die Ordnungswidrigkeit eine Zuwiderhandlung gegen § 50 Abs. 2 betrifft, und des Absatzes 1 Nr. 12 und 13, soweit die Ordnungswidrigkeit ihm gegenüber begangen worden ist;
+1. das Bundessortenamt in den Fällen
 
-2. die Bundesanstalt für Landwirtschaft und Ernährung in den Fällena)des Absatzes 1 Nr. 3c Buchstabe a, soweit die Ordnungswidrigkeit eine mit einer Genehmigung nach § 18 Abs. 2 oder 3 verbundene Auflage betrifft,b)des Absatzes 1 Nr. 3, soweit die Ordnungswidrigkeit eine Zuwiderhandlung gegen eine Rechtsverordnung nach § 15a Abs. 2, § 19 Abs. 3 oder in Fällen der Einfuhr nach § 22a Satz 1 betrifft,c)des Absatzes 1 Nr. 7,d)des Absatzes 1 Nr. 9, soweit die Ordnungswidrigkeit bei der Einfuhr begangen worden ist, unde)des Absatzes 1 Nr. 12, soweit die Ordnungswidrigkeit ihr gegenüber begangen worden ist. des Absatzes 1 Nr. 3c Buchstabe a, soweit die Ordnungswidrigkeit eine mit einer Genehmigung nach § 18 Abs. 2 oder 3 verbundene Auflage betrifft, des Absatzes 1 Nr. 3, soweit die Ordnungswidrigkeit eine Zuwiderhandlung gegen eine Rechtsverordnung nach § 15a Abs. 2, § 19 Abs. 3 oder in Fällen der Einfuhr nach § 22a Satz 1 betrifft, des Absatzes 1 Nr. 7, des Absatzes 1 Nr. 9, soweit die Ordnungswidrigkeit bei der Einfuhr begangen worden ist, und des Absatzes 1 Nr. 12, soweit die Ordnungswidrigkeit ihr gegenüber begangen worden ist.
+a) des Absatzes 1 Nr. 2 und 3c Buchstabe d,
+
+b) des Absatzes 1 Nr. 4, soweit die Ordnungswidrigkeit eine Zuwiderhandlung gegen § 50 Abs. 2 betrifft, und
+
+c) des Absatzes 1 Nr. 12 und 13, soweit die Ordnungswidrigkeit ihm gegenüber begangen worden ist;
+
+2. die Bundesanstalt für Landwirtschaft und Ernährung in den Fällen
+
+a) des Absatzes 1 Nr. 3c Buchstabe a, soweit die Ordnungswidrigkeit eine mit einer Genehmigung nach § 18 Abs. 2 oder 3 verbundene Auflage betrifft,
+
+b) des Absatzes 1 Nr. 3, soweit die Ordnungswidrigkeit eine Zuwiderhandlung gegen eine Rechtsverordnung nach § 15a Abs. 2, § 19 Abs. 3 oder in Fällen der Einfuhr nach § 22a Satz 1 betrifft,
+
+c) des Absatzes 1 Nr. 7,
+
+d) des Absatzes 1 Nr. 9, soweit die Ordnungswidrigkeit bei der Einfuhr begangen worden ist, und
+
+e) des Absatzes 1 Nr. 12, soweit die Ordnungswidrigkeit ihr gegenüber begangen worden ist.
 
 ## Abschnitt 5: Schlussvorschriften
 

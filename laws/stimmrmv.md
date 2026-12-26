@@ -22,9 +22,19 @@ Die Mitteilung ist elektronisch zu übermitteln.
 
 ### § 4 — Elektronische Übermittlung einer Mitteilung an die Bundesanstalt
 
+(1) Eine elektronische Übermittlung der Mitteilung an die Bundesanstalt hat ausschließlich unter Nutzung des dafür vorgesehenen Fachverfahrens „Stimmrechtsmitteilungen (§§ 33 ff. WpHG)“ auf der Melde- und Veröffentlichungsplattform der Bundesanstalt (MVP) nach den näheren Bestimmungen gemäß § 5 zu erfolgen.
+
 (2) Im Fall einer technischen Störung der MVP, die eine elektronische Übermittlung der Mitteilung nach Absatz 1 unmöglich macht, hat die Übermittlung der Mitteilung an die Bundesanstalt fristwahrend schriftlich im Original oder per Telefax zu erfolgen.
 
+Amtlicher Hinweis: Im Internet abrufbar unter www.bafin.de in der Rubrik „Die BaFin » Service » MVP Portal“.
+
 ### § 5 — Nutzung der MVP
+
+Die Nutzung des Fachverfahrens „Stimmrechtsmitteilungen (§§ 33 ff. WpHG)“ auf der MVP erfordert eine vorherige Registrierung auf der MVP und eine Zulassung zum Fachverfahren durch die Bundesanstalt. Die Voraussetzungen für die Registrierung nach dem Benutzerhandbuch für die MVP sind zu beachten. Die Voraussetzungen für die Zulassung zum Fachverfahren nach dem Informationsblatt zur Nutzung des Fachverfahrens „Stimmrechtsmitteilungen (§§ 33 ff. WpHG)“ sind zu beachten.
+
+Amtlicher Hinweis: Im Internet abrufbar unter www.bafin.de in der Rubrik „Die BaFin » Service » MVP Portal“ am Ende der Seite unter „Zusatzinformationen » Handbücher“.
+
+Amtlicher Hinweis: Im Internet abrufbar unter www.bafin.de in der Rubrik „Recht & Regelungen » Verwaltungspraxis » Merkblätter“.
 
 ### § 6 — Elektronische Übermittlung einer Mitteilung an den Emittenten
 
@@ -32,7 +42,11 @@ Die Mitteilung ist elektronisch zu übermitteln.
 
 (2) Soweit der Meldepflichtige ein durch den Emittenten zur Verfügung gestelltes elektronisches Übermittlungsverfahren nutzt, trägt der Emittent die Verantwortung für die Funktionsfähigkeit des Übermittlungsverfahrens sowie für die Integrität und Vertraulichkeit der Datenübermittlung.
 
+(3) Die Mitteilung muss die Informationen gemäß der Anlage (zu § 12 Absatz 1 bis 3) der Wertpapierhandelsanzeigeverordnung im Dateiformat „Extensible Markup Language“ (XML-Datensatz) enthalten. Sie muss als „Stimmrechtsmitteilung“ kenntlich gemacht werden.
+
 (4) Im Fall einer technischen Störung der für den Empfang von Mitteilungen relevanten elektronischen Systeme des Emittenten, die eine elektronische Übermittlung der Mitteilung unmöglich macht, hat die Übermittlung der Mitteilung an den Emittenten durch den Meldepflichtigen fristwahrend schriftlich im Original oder per Telefax zu erfolgen.
+
+Amtlicher Hinweis: Eine solche zur Veröffentlichung bestimmte XML-Datei ist nach erfolgreicher elektronischer Übermittlung einer Stimmrechtsmitteilung an die Bundesanstalt über die MVP abrufbar. Näheres ergibt sich aus dem Informationsblatt zur Nutzung des Fachverfahrens „Stimmrechtsmitteilungen (§§ 33 ff. WpHG)“ am Ende unter „Schritt 5“.
 
 ### § 7 — Ersatz für die Unterschrift bei der elektronischen Übermittlung einer Mitteilung
 

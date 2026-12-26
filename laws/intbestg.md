@@ -3,6 +3,7 @@
 **Abkürzung:** IntBestG
 **Ausfertigungsdatum:** 1998-09-10
 **Stand:** Geändert durch Art. 5 G v. 20.11.2015 I 2025
+**Hinweis:** G in Kraft gem. Bek. v. 4.2.1999 II 87 mWv 15.2.1999
 
 ---
 
@@ -15,8 +16,7 @@ Dem in Paris am 17. Dezember 1997 von der Bundesrepublik Deutschland unterzeichn
 
 ### § 1 — (weggefallen)
 
-### § 2 — Bestechung ausländischer Abgeordneter im
-Zusammenhang mit internationalem geschäftlichen Verkehr
+### § 2 — Bestechung ausländischer Abgeordneter im Zusammenhang mit internationalem geschäftlichen Verkehr
 
 (1) Wer in der Absicht, sich oder einem Dritten einen Auftrag oder einen unbilligen Vorteil im internationalen geschäftlichen Verkehr zu verschaffen oder zu sichern, einem Mitglied eines Gesetzgebungsorgans eines ausländischen Staates oder einem Mitglied einer parlamentarischen Versammlung einer internationalen Organisation einen Vorteil für dieses oder einen Dritten als Gegenleistung dafür anbietet, verspricht oder gewährt, daß es eine mit seinem Mandat oder seinen Aufgaben zusammenhängende Handlung oder Unterlassung künftig vornimmt, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.
 

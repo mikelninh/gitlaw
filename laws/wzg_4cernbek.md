@@ -18,4 +18,14 @@ Der Bundesminister der Justiz
 
 ### Anlage 1 — Bezeichnungen der Lateinamerikanischen Freihandelszone
 
+(Fundstelle: BGBl. I 1967, 578)
+
+Lateinamerikanische Freihandelszone Association Latino-Americaine de Libre Echange Latin American Free Trade Association Asociacion Latinoamericana de Libre Comercio Associacao Latino-Americana de Livre Comercio ALALE LAFTA ALALC
+
 ### Anlage 2 — Bezeichnungen und Kennzeichen der Europäischen Organisation für Kernforschung
+
+Europäische Organisation für Kernforschung Organisation Europeenne pour la Recherche Nucleaire European Organization for Nuclear Research CERN
+
+(Inhalt: Nicht darstellbares Kennzeichen,
+
+Fundstelle: BGBl. I 1967, 578, bzgl. der einzelnen Änderungen vgl. Fußnote)

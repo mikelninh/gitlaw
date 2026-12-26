@@ -2,7 +2,8 @@
 
 **Abkürzung:** GVG
 **Ausfertigungsdatum:** 1950-09-12
-**Stand:** Neugefasst durch Bek. v. 9.5.1975 I 1077;
+**Stand:** zuletzt geändert durch Art. 3 G v. 30.11.2026 I Nr. 360
+**Hinweis:** Neugefasst durch Bek. v. 9.5.1975 I 1077;
 
 ---
 
@@ -98,8 +99,7 @@ Die Mitglieder der im Geltungsbereich dieses Gesetzes errichteten diplomatischen
 
 Die §§ 18 bis 20 stehen der Erledigung eines Ersuchens um Überstellung und Rechtshilfe eines internationalen Strafgerichtshofes, der durch einen für die Bundesrepublik Deutschland verbindlichen Rechtsakt errichtet wurde, nicht entgegen.
 
-## Zweiter Titel: Allgemeine Vorschriften über das Präsidium
-und die Geschäftsverteilung
+## Zweiter Titel: Allgemeine Vorschriften über das Präsidium und die Geschäftsverteilung
 
 ### § 21a
 
@@ -149,6 +149,8 @@ und die Geschäftsverteilung
 
 3. bei einem Gericht mit einem Präsidium nach § 21a Abs. 2 Nr. 3 zwei Richter.
 
+Neben den nach § 21b Abs. 4 ausscheidenden Mitgliedern scheidet jeweils ein weiteres Mitglied, das durch das Los bestimmt wird, aus.
+
 (3) Ist die Zahl der Richterplanstellen bei einem Gericht mit einem Präsidium nach § 21a Abs. 2 Nr. 2 bis 4 über die für die bisherige Größe des Präsidiums maßgebende Höchstzahl gestiegen, so ist bei der nächsten Wahl, die nach § 21b Abs. 4 stattfindet, die folgende Zahl von Richtern zu wählen:
 
 1. bei einem Gericht mit einem Präsidium nach § 21a Abs. 2 Nr. 2 sechs Richter,
@@ -156,6 +158,8 @@ und die Geschäftsverteilung
 2. bei einem Gericht mit einem Präsidium nach § 21a Abs. 2 Nr. 3 fünf Richter,
 
 3. bei einem Gericht mit einem Präsidium nach § 21a Abs. 2 Nr. 4 vier Richter.
+
+Hiervon scheidet jeweils ein Mitglied, das durch das Los bestimmt wird, nach zwei Jahren aus.
 
 ### § 21e
 
@@ -265,7 +269,21 @@ Die Zuständigkeit der Amtsgerichte umfaßt in bürgerlichen Rechtsstreitigkeite
 
 1. Streitigkeiten über Ansprüche, deren Gegenstand an Geld oder Geldeswert die Summe von zehntausend Euro nicht übersteigt;
 
-2. ohne Rücksicht auf den Wert des Streitgegenstandes:a)Streitigkeiten über Ansprüche aus einem Mietverhältnis über Wohnraum oder über den Bestand eines solchen Mietverhältnisses; diese Zuständigkeit ist ausschließlich;b)Streitigkeiten zwischen Reisenden und Wirten, Fuhrleuten, Schiffern oder Auswanderungsexpedienten in den Einschiffungshäfen, die über Wirtszechen, Fuhrlohn, Überfahrtsgelder, Beförderung der Reisenden und ihrer Habe und über Verlust und Beschädigung der letzteren, sowie Streitigkeiten zwischen Reisenden und Handwerkern, die aus Anlaß der Reise entstanden sind;c)Streitigkeiten nach § 43 Absatz 2 des Wohnungseigentumsgesetzes; diese Zuständigkeit ist ausschließlich;d)Streitigkeiten wegen Wildschadens;e)Streitigkeiten über Ansprüche aus dem Nachbarrecht nach den §§ 910, 911, 923 des Bürgerlichen Gesetzbuchs und nach § 906 des Bürgerlichen Gesetzbuchs sowie nach den landesgesetzlichen Vorschriften im Sinne des Artikels 124 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, sofern es sich nicht um Einwirkungen von einem gewerblichen Betrieb handelt;f)(weggefallen)g)Ansprüche aus einem mit der Überlassung eines Grundstücks in Verbindung stehenden Leibgedings-, Leibzuchts-, Altenteils- oder Auszugsvertrag. Streitigkeiten über Ansprüche aus einem Mietverhältnis über Wohnraum oder über den Bestand eines solchen Mietverhältnisses; diese Zuständigkeit ist ausschließlich; Streitigkeiten zwischen Reisenden und Wirten, Fuhrleuten, Schiffern oder Auswanderungsexpedienten in den Einschiffungshäfen, die über Wirtszechen, Fuhrlohn, Überfahrtsgelder, Beförderung der Reisenden und ihrer Habe und über Verlust und Beschädigung der letzteren, sowie Streitigkeiten zwischen Reisenden und Handwerkern, die aus Anlaß der Reise entstanden sind; Streitigkeiten nach § 43 Absatz 2 des Wohnungseigentumsgesetzes; diese Zuständigkeit ist ausschließlich; Streitigkeiten wegen Wildschadens; Streitigkeiten über Ansprüche aus dem Nachbarrecht nach den §§ 910, 911, 923 des Bürgerlichen Gesetzbuchs und nach § 906 des Bürgerlichen Gesetzbuchs sowie nach den landesgesetzlichen Vorschriften im Sinne des Artikels 124 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, sofern es sich nicht um Einwirkungen von einem gewerblichen Betrieb handelt; (weggefallen) Ansprüche aus einem mit der Überlassung eines Grundstücks in Verbindung stehenden Leibgedings-, Leibzuchts-, Altenteils- oder Auszugsvertrag.
+2. ohne Rücksicht auf den Wert des Streitgegenstandes:
+
+a) Streitigkeiten über Ansprüche aus einem Mietverhältnis über Wohnraum oder über den Bestand eines solchen Mietverhältnisses; diese Zuständigkeit ist ausschließlich;
+
+b) Streitigkeiten zwischen Reisenden und Wirten, Fuhrleuten, Schiffern oder Auswanderungsexpedienten in den Einschiffungshäfen, die über Wirtszechen, Fuhrlohn, Überfahrtsgelder, Beförderung der Reisenden und ihrer Habe und über Verlust und Beschädigung der letzteren, sowie Streitigkeiten zwischen Reisenden und Handwerkern, die aus Anlaß der Reise entstanden sind;
+
+c) Streitigkeiten nach § 43 Absatz 2 des Wohnungseigentumsgesetzes; diese Zuständigkeit ist ausschließlich;
+
+d) Streitigkeiten wegen Wildschadens;
+
+e) Streitigkeiten über Ansprüche aus dem Nachbarrecht nach den §§ 910, 911, 923 des Bürgerlichen Gesetzbuchs und nach § 906 des Bürgerlichen Gesetzbuchs sowie nach den landesgesetzlichen Vorschriften im Sinne des Artikels 124 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche, sofern es sich nicht um Einwirkungen von einem gewerblichen Betrieb handelt;
+
+f) (weggefallen)
+
+g) Ansprüche aus einem mit der Überlassung eines Grundstücks in Verbindung stehenden Leibgedings-, Leibzuchts-, Altenteils- oder Auszugsvertrag.
 
 ### § 23a
 
@@ -274,6 +292,8 @@ Die Zuständigkeit der Amtsgerichte umfaßt in bürgerlichen Rechtsstreitigkeite
 1. Familiensachen;
 
 2. Angelegenheiten der freiwilligen Gerichtsbarkeit, soweit nicht durch gesetzliche Vorschriften eine anderweitige Zuständigkeit begründet ist.
+
+Die Zuständigkeit nach Satz 1 Nummer 1 ist eine ausschließliche.
 
 (2) Angelegenheiten der freiwilligen Gerichtsbarkeit sind
 
@@ -318,6 +338,8 @@ Die Zuständigkeit der Amtsgerichte umfaßt in bürgerlichen Rechtsstreitigkeite
 ### § 23d
 
 Die Landesregierungen werden ermächtigt, durch Rechtsverordnung einem Amtsgericht für die Bezirke mehrerer Amtsgerichte die Familiensachen sowie ganz oder teilweise die Handelssachen, die Angelegenheiten der freiwilligen Gerichtsbarkeit und Entscheidungen über Maßnahmen, die nach den Vollzugsgesetzen der vorherigen gerichtlichen Anordnung oder gerichtlichen Genehmigung bedürfen zuzuweisen, sofern die Zusammenfassung der sachlichen Förderung der Verfahren dient oder zur Sicherung einer einheitlichen Rechtsprechung geboten erscheint. Die Landesregierungen können die Ermächtigungen auf die Landesjustizverwaltungen übertragen.
+
+> § 23d (früher § 23c): Eingef. durch Art. 5 Nr. 2 G v. 14.6.1976 I 1421 mWv 16.6.1976, jetzt § 23d gem. u. idF d. Art. 22 Nr. 10 G v. 17.12.2008 I 2586 mWv 1.9.2009. Mit dem GG vereinbar, BVerfGE v. 28.2.1980 I 283 -1 BvL 17/77 u. a. -
 
 ### § 24
 
@@ -427,7 +449,13 @@ Die Berufung zum Amt eines Schöffen dürfen ablehnen:
 
 1. Mitglieder des Bundestages, des Bundesrates, des Europäischen Parlaments, eines Landtages oder einer zweiten Kammer;
 
-2. Personen, diea)in zwei aufeinanderfolgenden Amtsperioden als ehrenamtlicher Richter in der Strafrechtspflege tätig gewesen sind, sofern die letzte Amtsperiode zum Zeitpunkt der Aufstellung der Vorschlagsliste noch andauert,b)in der vorhergehenden Amtsperiode die Verpflichtung eines ehrenamtlichen Richters in der Strafrechtspflege an mindestens vierzig Tagen erfüllt haben oderc)bereits als ehrenamtliche Richter tätig sind; in zwei aufeinanderfolgenden Amtsperioden als ehrenamtlicher Richter in der Strafrechtspflege tätig gewesen sind, sofern die letzte Amtsperiode zum Zeitpunkt der Aufstellung der Vorschlagsliste noch andauert, in der vorhergehenden Amtsperiode die Verpflichtung eines ehrenamtlichen Richters in der Strafrechtspflege an mindestens vierzig Tagen erfüllt haben oder bereits als ehrenamtliche Richter tätig sind;
+2. Personen, die
+
+a) in zwei aufeinanderfolgenden Amtsperioden als ehrenamtlicher Richter in der Strafrechtspflege tätig gewesen sind, sofern die letzte Amtsperiode zum Zeitpunkt der Aufstellung der Vorschlagsliste noch andauert,
+
+b) in der vorhergehenden Amtsperiode die Verpflichtung eines ehrenamtlichen Richters in der Strafrechtspflege an mindestens vierzig Tagen erfüllt haben oder
+
+c) bereits als ehrenamtliche Richter tätig sind;
 
 3. Ärzte, Zahnärzte, Krankenschwestern, Kinderkrankenschwestern, Krankenpfleger und Hebammen;
 
@@ -509,23 +537,29 @@ Die Namen der gewählten Hauptschöffen und Ersatzschöffen werden bei jedem Amt
 
 (4) Die Schöffenlisten werden bei einem Urkundsbeamten der Geschäftsstelle (Schöffengeschäftsstelle) geführt. Er nimmt ein Protokoll über die Auslosung auf. Der Richter beim Amtsgericht benachrichtigt die Schöffen von der Auslosung. Zugleich sind die Hauptschöffen von den Sitzungstagen, an denen sie tätig werden müssen, unter Hinweis auf die gesetzlichen Folgen des Ausbleibens in Kenntnis zu setzen. Ein Schöffe, der erst im Laufe des Geschäftsjahres zu einem Sitzungstag herangezogen wird, ist sodann in gleicher Weise zu benachrichtigen.
 
+> (+++ § 45: Zur Anwendung vgl. Art. 8 Abs. 8 G v. 5.10.1978 I 1645; in dieser Fassung erstmals auf die am 1.1.1981 beginnende Amtsperiode anzuwenden Die bisherige Fassung des § 45 lautet:
+> 
 > "§ 45
-
-(1) Die Tage der ordentlichen Sitzungen des Schöffengerichts werden für das ganze Jahr im voraus festgestellt.
-
-(2) Die Reihenfolge, in der die Hauptschöffen an den einzelnen ordentlichen Sitzungen des Jahres teilnehmen, wird durch Auslosung in öffentlicher Sitzung des Amtsgerichts bestimmt. Die Auslosung ist so vorzunehmen, daß jeder ausgeloste Hauptschöffe möglichst zu zwölf Sitzungstagen herangezogen wird.
-
-(3) Das Los zieht der Richter beim Amtsgericht.
+> 
+> (1) Die Tage der ordentlichen Sitzungen des Schöffengerichts werden für das ganze Jahr im voraus festgestellt.
+> 
+> (2) Die Reihenfolge, in der die Hauptschöffen an den einzelnen ordentlichen Sitzungen des Jahres teilnehmen, wird durch Auslosung in öffentlicher Sitzung des Amtsgerichts bestimmt. Die Auslosung ist so vorzunehmen, daß jeder ausgeloste Hauptschöffe möglichst zu zwölf Sitzungstagen herangezogen wird.
+> 
+> (3) Das Los zieht der Richter beim Amtsgericht.
+> 
+> (4) Über die Auslosung wird von dem Urkundsbeamten der Geschäftsstelle ein Protokoll aufgenommen." +++) (+++ § 45 Abs. 2 Satz 3 (früher Satz 2): Zur Anwendung vgl. Art. 9 Abs. 9 G v. 9.12.1974 I 3393; erstmals auf die Amtsperiode ab 1.1. 1977 anzuwenden +++)
 
 ### § 46
 
 Wird bei einem Amtsgericht während des Geschäftsjahres ein weiteres Schöffengericht gebildet, so werden für dessen ordentliche Sitzungen die benötigten Hauptschöffen gemäß § 45 Abs. 1, 2 Satz 1, Abs. 3, 4 aus der Ersatzschöffenliste ausgelost. Die ausgelosten Schöffen werden in der Ersatzschöffenliste gestrichen.
 
+> (+++ § 46: Zur Anwendung idF d. Art. 2 Nr. 3 G v. 5.10.1978 I 1645 mWv 1.1.1979 vgl. Art. 8 Abs. 8 dieses G (erstmals auf die am 1.1.1981 beginnende Amtsperiode anzuwenden. Die bisherige Fassung des § 46 lautet:
+> 
 > "§ 46
-
-(1) Der Richter beim Amtsgericht setzt die Schöffen von ihrer Auslosung und den Sitzungstagen, an denen sie in Tätigkeit zu treten haben, unter Hinweis auf die gesetzlichen Folgen des Ausbleibens in Kenntnis.
-
-(2) In gleicher Weise werden die im Laufe des Geschäftsjahres einzuberufenden Schöffen benachrichtigt." +++)
+> 
+> (1) Der Richter beim Amtsgericht setzt die Schöffen von ihrer Auslosung und den Sitzungstagen, an denen sie in Tätigkeit zu treten haben, unter Hinweis auf die gesetzlichen Folgen des Ausbleibens in Kenntnis.
+> 
+> (2) In gleicher Weise werden die im Laufe des Geschäftsjahres einzuberufenden Schöffen benachrichtigt." +++)
 
 ### § 47
 
@@ -569,11 +603,15 @@ Erstreckt sich die Dauer einer Sitzung über die Zeit hinaus, für die der Schö
 
 2. Umstände eintreten oder bekannt werden, bei deren Vorhandensein eine Berufung zum Schöffenamt nicht erfolgen soll.
 
+Im Falle des § 33 Nr. 3 gilt dies jedoch nur, wenn der Schöffe seinen Wohnsitz im Landgerichtsbezirk aufgibt.
+
 (2) Auf seinen Antrag ist ein Schöffe aus der Schöffenliste zu streichen, wenn er
 
 1. seinen Wohnsitz im Amtsgerichtsbezirk, in dem er tätig ist, aufgibt oder
 
 2. während eines Geschäftsjahres an mehr als 24 Sitzungstagen an Sitzungen teilgenommen hat.
+
+Bei Hauptschöffen wird die Streichung nur für Sitzungen wirksam, die später als zwei Wochen nach dem Tag beginnen, an dem der Antrag bei der Schöffengeschäftsstelle eingeht. Ist einem Ersatzschöffen eine Mitteilung über seine Heranziehung zu einem bestimmten Sitzungstag bereits zugegangen, so wird seine Streichung erst nach Abschluß der an diesem Sitzungstag begonnenen Hauptverhandlung wirksam.
 
 (3) Ist der Schöffe verstorben oder aus dem Landgerichtsbezirk verzogen, ordnet der Richter beim Amtsgericht seine Streichung an. Im Übrigen entscheidet er nach Anhörung der Staatsanwaltschaft und des beteiligten Schöffen.
 
@@ -657,9 +695,25 @@ Bis zu welchem Tag die Vorschlagslisten aufzustellen und dem Richter beim Amtsge
 
 3. für die in § 1 Absatz 1 des Kapitalanleger-Musterverfahrensgesetzes genannten Ansprüche;
 
-4. für Verfahren nach a)(weggefallen)b)den §§ 98, 99, 132, 142, 145, 258, 260, 293c und 315 des Aktiengesetzes,c)§ 26 des SE-Ausführungsgesetzes,d)§ 10 des Umwandlungsgesetzes,e)dem Spruchverfahrensgesetz,f)den §§ 39a und 39b des Wertpapiererwerbs- und Übernahmegesetzes; (weggefallen) den §§ 98, 99, 132, 142, 145, 258, 260, 293c und 315 des Aktiengesetzes, § 26 des SE-Ausführungsgesetzes, § 10 des Umwandlungsgesetzes, dem Spruchverfahrensgesetz, den §§ 39a und 39b des Wertpapiererwerbs- und Übernahmegesetzes;
+4. für Verfahren nach
 
-5. in Streitigkeiten a)über das Anordnungsrecht des Bestellers gemäß § 650b des Bürgerlichen Gesetzbuchs,b)über die Höhe des Vergütungsanspruchs infolge einer Anordnung des Bestellers (§ 650c des Bürgerlichen Gesetzbuchs); über das Anordnungsrecht des Bestellers gemäß § 650b des Bürgerlichen Gesetzbuchs, über die Höhe des Vergütungsanspruchs infolge einer Anordnung des Bestellers (§ 650c des Bürgerlichen Gesetzbuchs);
+a) (weggefallen)
+
+b) den §§ 98, 99, 132, 142, 145, 258, 260, 293c und 315 des Aktiengesetzes,
+
+c) § 26 des SE-Ausführungsgesetzes,
+
+d) § 10 des Umwandlungsgesetzes,
+
+e) dem Spruchverfahrensgesetz,
+
+f) den §§ 39a und 39b des Wertpapiererwerbs- und Übernahmegesetzes;
+
+5. in Streitigkeiten
+
+a) über das Anordnungsrecht des Bestellers gemäß § 650b des Bürgerlichen Gesetzbuchs,
+
+b) über die Höhe des Vergütungsanspruchs infolge einer Anordnung des Bestellers (§ 650c des Bürgerlichen Gesetzbuchs);
 
 6. für Ansprüche aus dem Unternehmensstabilisierungs- und -restrukturierungsgesetz;
 
@@ -779,6 +833,8 @@ Bis zu welchem Tag die Vorschlagslisten aufzustellen und dem Richter beim Amtsge
 
 29. des Einschleusens mit Todesfolge (§ 97 Absatz 1 des Aufenthaltsgesetzes)
 
+ist eine Strafkammer als Schwurgericht zuständig. § 120 bleibt unberührt.
+
 (3) Die Strafkammern sind außerdem zuständig für die Verhandlung und Entscheidung über das Rechtsmittel der Berufung gegen die Urteile des Strafrichters und des Schöffengerichts.
 
 ### § 74a
@@ -827,7 +883,13 @@ In Jugendschutzsachen (§ 26 Abs. 1 Satz 1) ist neben der für allgemeine Strafs
 
 5a. der wettbewerbsbeschränkenden Absprachen bei Ausschreibungen, der Bestechlichkeit und Bestechung im geschäftlichen Verkehr, der Bestechlichkeit im Gesundheitswesen, der Bestechung im Gesundheitswesen, der Bestechlichkeit und der Bestechung ausländischer und internationaler Bediensteter sowie nach dem Gesetz zur Bekämpfung internationaler Bestechung,
 
-6. a)der Geldwäsche, des Betruges, des Computerbetruges, der Untreue, des Vorenthaltens und Veruntreuens von Arbeitsentgelt, des Wuchers, der Vorteilsannahme, der Bestechlichkeit, der Vorteilsgewährung und der Bestechung,b)nach dem Arbeitnehmerüberlassungsgesetz, dem EU-Finanzschutzstärkungsgesetz und dem Schwarzarbeitsbekämpfungsgesetz, der Geldwäsche, des Betruges, des Computerbetruges, der Untreue, des Vorenthaltens und Veruntreuens von Arbeitsentgelt, des Wuchers, der Vorteilsannahme, der Bestechlichkeit, der Vorteilsgewährung und der Bestechung, nach dem Arbeitnehmerüberlassungsgesetz, dem EU-Finanzschutzstärkungsgesetz und dem Schwarzarbeitsbekämpfungsgesetz, soweit zur Beurteilung des Falles besondere Kenntnisse des Wirtschaftslebens erforderlich sind,
+6. a) der Geldwäsche, des Betruges, des Computerbetruges, der Untreue, des Vorenthaltens und Veruntreuens von Arbeitsentgelt, des Wuchers, der Vorteilsannahme, der Bestechlichkeit, der Vorteilsgewährung und der Bestechung,
+
+b) nach dem Arbeitnehmerüberlassungsgesetz, dem EU-Finanzschutzstärkungsgesetz und dem Schwarzarbeitsbekämpfungsgesetz,
+
+soweit zur Beurteilung des Falles besondere Kenntnisse des Wirtschaftslebens erforderlich sind,
+
+ist, soweit nach § 74 Abs. 1 als Gericht des ersten Rechtszuges und nach § 74 Abs. 3 für die Verhandlung und Entscheidung über das Rechtsmittel der Berufung gegen die Urteile des Schöffengerichts das Landgericht zuständig ist, eine Strafkammer als Wirtschaftsstrafkammer zuständig. Die §§ 120 und 120b bleiben unberührt.
 
 (2) In den Sachen, in denen die Wirtschaftsstrafkammer nach Absatz 1 zuständig ist, trifft sie auch die in § 73 Abs. 1 bezeichneten Entscheidungen.
 
@@ -841,11 +903,13 @@ In Jugendschutzsachen (§ 26 Abs. 1 Satz 1) ist neben der für allgemeine Strafs
 
 (2) (weggefallen)
 
+> (+++ § 74d Abs. 2: Zur Anwendung des durch Art. 2 Nr. 8 G v. 5.10.1978 I 1645 mWv 1.1.1979 aufgeh. Abs. 2 vgl. Art. 8 Abs. 8 dieses G (erstmals auf die am 1.1.1981 beginnende Amtsperiode anzuwenden) Die bisherige Fassung des § 74d lautet:
+> 
 > "§ 74d
-
-(1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung einem Landgericht für die Bezirke mehrerer Landgerichte die in § 74 Abs. 2 bezeichneten Strafsachen zuzuweisen, sofern dies der sachlichen Förderung der Verfahren dient. Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
-
-(2) Die Landesjustizverwaltung verteilt die Zahl der erforderlichen Hauptschöffen auf sämtliche Amtsgerichte des durch Rechtsverordnung nach Absatz 1 gebildeten Bezirks." +++)
+> 
+> (1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung einem Landgericht für die Bezirke mehrerer Landgerichte die in § 74 Abs. 2 bezeichneten Strafsachen zuzuweisen, sofern dies der sachlichen Förderung der Verfahren dient. Die Landesregierungen können die Ermächtigung auf die Landesjustizverwaltungen übertragen.
+> 
+> (2) Die Landesjustizverwaltung verteilt die Zahl der erforderlichen Hauptschöffen auf sämtliche Amtsgerichte des durch Rechtsverordnung nach Absatz 1 gebildeten Bezirks." +++)
 
 ### § 74e
 
@@ -856,6 +920,8 @@ Unter verschiedenen nach den Vorschriften der §§ 74 bis 74 d zuständigen Stra
 2. in zweiter Linie der Wirtschaftsstrafkammer (§ 74 c),
 
 3. in dritter Linie der Strafkammer nach § 74 a
+
+der Vorrang zu.
 
 ### § 74f
 
@@ -882,6 +948,8 @@ Die Zivilkammern sind, soweit nicht nach den Vorschriften der Prozeßgesetze an 
 2. die Anordnung der Unterbringung in der Sicherungsverwahrung, deren Vorbehalt oder die Anordnung der Unterbringung in einem psychiatrischen Krankenhaus zu erwarten ist oder
 
 3. nach dem Umfang oder der Schwierigkeit der Sache die Mitwirkung eines dritten Richters notwendig erscheint.
+
+Im Übrigen beschließt die große Strafkammer eine Besetzung mit zwei Richtern einschließlich des Vorsitzenden und zwei Schöffen.
 
 (3) Die Mitwirkung eines dritten Richters nach Absatz 2 Satz 3 Nummer 3 ist in der Regel notwendig, wenn die Hauptverhandlung voraussichtlich länger als zehn Tage dauern wird oder die große Strafkammer als Wirtschaftsstrafkammer zuständig ist.
 
@@ -923,6 +991,8 @@ Die Zivilkammern sind, soweit nicht nach den Vorschriften der Prozeßgesetze an 
 
 3. nach den §§ 50, 58 Absatz 2, § 84g Absatz 1, den §§ 84j, 90h Absatz 1, § 90j Absatz 1 und 2 und § 90k Absatz 1 und 2 des Gesetzes über die internationale Rechtshilfe in Strafsachen.
 
+Ist nach § 454b Absatz 3 oder Absatz 4 der Strafprozeßordnung über die Aussetzung der Vollstreckung mehrerer Freiheitsstrafen gleichzeitig zu entscheiden, so entscheidet eine Strafvollstreckungskammer über die Aussetzung der Vollstreckung aller Strafen.
+
 (2) Die Landesregierungen weisen Strafsachen nach Absatz 1 Satz 2 Nr. 3 für die Bezirke der Landgerichte, bei denen keine Strafvollstreckungskammern zu bilden sind, in Absatz 1 Satz 1 bezeichneten Landgerichten durch Rechtsverordnung zu. Die Landesregierungen werden ermächtigt, durch Rechtsverordnung einem der in Absatz 1 bezeichneten Landgerichte für die Bezirke mehrerer Landgerichte die in die Zuständigkeit der Strafvollstreckungskammern fallenden Strafsachen zuzuweisen und zu bestimmen, daß Strafvollstreckungskammern ihren Sitz innerhalb ihres Bezirkes auch oder ausschließlich an Orten haben, an denen das Landgericht seinen Sitz nicht hat, sofern diese Bestimmungen für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig sind. Die Landesregierungen können die Ermächtigungen nach den Sätzen 1 und 2 durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
 (3) Unterhält ein Land eine Anstalt, in der Freiheitsstrafe oder freiheitsentziehende Maßregeln der Besserung und Sicherung vollzogen werden, auf dem Gebiete eines anderen Landes, so können die beteiligten Länder vereinbaren, daß die Strafvollstreckungskammer bei dem Landgericht zuständig ist, in dessen Bezirk die für die Anstalt zuständige Aufsichtsbehörde ihren Sitz hat.
@@ -963,7 +1033,19 @@ Ist bei einem Landgericht eine Kammer für Handelssachen gebildet, so tritt für
 
 3. auf Grund des Scheckgesetzes;
 
-4. aus einem der nachstehend bezeichneten Rechtsverhältnisse:a)aus dem Rechtsverhältnis zwischen den Mitgliedern einer Handelsgesellschaft oder Genossenschaft oder zwischen dieser und ihren Mitgliedern oder zwischen dem stillen Gesellschafter und dem Inhaber des Handelsgeschäfts, sowohl während des Bestehens als auch nach Auflösung des Gesellschaftsverhältnisses, und aus dem Rechtsverhältnis zwischen den Vorstehern oder den Liquidatoren einer Handelsgesellschaft oder Genossenschaft und der Gesellschaft oder deren Mitgliedern;b)aus dem Rechtsverhältnis, welches das Recht zum Gebrauch der Handelsfirma betrifft;c)aus den Rechtsverhältnissen, die sich auf den Schutz der Marken und sonstigen Kennzeichen sowie der eingetragenen Designs beziehen;d)aus dem Rechtsverhältnis, das durch den Erwerb eines bestehenden Handelsgeschäfts unter Lebenden zwischen dem bisherigen Inhaber und dem Erwerber entsteht;e)aus dem Rechtsverhältnis zwischen einem Dritten und dem, der wegen mangelnden Nachweises der Prokura oder Handlungsvollmacht haftet;f)aus den Rechtsverhältnissen des Seerechts, insbesondere aus denen, die sich auf die Reederei, auf die Rechte und Pflichten des Reeders oder Schiffseigners, des Korrespondentreeders und der Schiffsbesatzung, auf die Haverei, auf den Schadensersatz im Falle des Zusammenstoßes von Schiffen, auf die Bergung und auf die Ansprüche der Schiffsgläubiger beziehen; aus dem Rechtsverhältnis zwischen den Mitgliedern einer Handelsgesellschaft oder Genossenschaft oder zwischen dieser und ihren Mitgliedern oder zwischen dem stillen Gesellschafter und dem Inhaber des Handelsgeschäfts, sowohl während des Bestehens als auch nach Auflösung des Gesellschaftsverhältnisses, und aus dem Rechtsverhältnis zwischen den Vorstehern oder den Liquidatoren einer Handelsgesellschaft oder Genossenschaft und der Gesellschaft oder deren Mitgliedern; aus dem Rechtsverhältnis, welches das Recht zum Gebrauch der Handelsfirma betrifft; aus den Rechtsverhältnissen, die sich auf den Schutz der Marken und sonstigen Kennzeichen sowie der eingetragenen Designs beziehen; aus dem Rechtsverhältnis, das durch den Erwerb eines bestehenden Handelsgeschäfts unter Lebenden zwischen dem bisherigen Inhaber und dem Erwerber entsteht; aus dem Rechtsverhältnis zwischen einem Dritten und dem, der wegen mangelnden Nachweises der Prokura oder Handlungsvollmacht haftet; aus den Rechtsverhältnissen des Seerechts, insbesondere aus denen, die sich auf die Reederei, auf die Rechte und Pflichten des Reeders oder Schiffseigners, des Korrespondentreeders und der Schiffsbesatzung, auf die Haverei, auf den Schadensersatz im Falle des Zusammenstoßes von Schiffen, auf die Bergung und auf die Ansprüche der Schiffsgläubiger beziehen;
+4. aus einem der nachstehend bezeichneten Rechtsverhältnisse:
+
+a) aus dem Rechtsverhältnis zwischen den Mitgliedern einer Handelsgesellschaft oder Genossenschaft oder zwischen dieser und ihren Mitgliedern oder zwischen dem stillen Gesellschafter und dem Inhaber des Handelsgeschäfts, sowohl während des Bestehens als auch nach Auflösung des Gesellschaftsverhältnisses, und aus dem Rechtsverhältnis zwischen den Vorstehern oder den Liquidatoren einer Handelsgesellschaft oder Genossenschaft und der Gesellschaft oder deren Mitgliedern;
+
+b) aus dem Rechtsverhältnis, welches das Recht zum Gebrauch der Handelsfirma betrifft;
+
+c) aus den Rechtsverhältnissen, die sich auf den Schutz der Marken und sonstigen Kennzeichen sowie der eingetragenen Designs beziehen;
+
+d) aus dem Rechtsverhältnis, das durch den Erwerb eines bestehenden Handelsgeschäfts unter Lebenden zwischen dem bisherigen Inhaber und dem Erwerber entsteht;
+
+e) aus dem Rechtsverhältnis zwischen einem Dritten und dem, der wegen mangelnden Nachweises der Prokura oder Handlungsvollmacht haftet;
+
+f) aus den Rechtsverhältnissen des Seerechts, insbesondere aus denen, die sich auf die Reederei, auf die Rechte und Pflichten des Reeders oder Schiffseigners, des Korrespondentreeders und der Schiffsbesatzung, auf die Haverei, auf den Schadensersatz im Falle des Zusammenstoßes von Schiffen, auf die Bergung und auf die Ansprüche der Schiffsgläubiger beziehen;
 
 5. auf Grund des Gesetzes gegen den unlauteren Wettbewerb;
 
@@ -1029,6 +1111,8 @@ Bei der Kammer für Handelssachen kann ein Anspruch nach § 64 der Zivilprozeßo
 
 ### § 105
 
+(1) Die Kammern für Handelssachen entscheiden in der Besetzung mit einem Mitglied des Landgerichts als Vorsitzenden und zwei ehrenamtlichen Richtern, soweit nicht nach den Vorschriften der Prozeßgesetze an Stelle der Kammer der Vorsitzende zu entscheiden hat.
+
 (2) Sämtliche Mitglieder der Kammer für Handelssachen haben gleiches Stimmrecht.
 
 (3) (weggefallen)
@@ -1041,9 +1125,17 @@ Im Falle des § 93 Abs. 1 Satz 2 kann ein Richter beim Amtsgericht Vorsitzender 
 
 ### § 107
 
+(1) Die ehrenamtlichen Richter, die weder ihren Wohnsitz noch ihre gewerbliche Niederlassung am Sitz der Kammer für Handelssachen haben, erhalten Tage- und Übernachtungsgelder nach den für Richter am Landgericht geltenden Vorschriften.
+
+(2) Den ehrenamtlichen Richtern werden die Fahrtkosten in entsprechender Anwendung des § 5 des Justizvergütungs- und -entschädigungsgesetzes ersetzt.
+
 > §§ 107 bis 109 Kursivdruck: Jetzt "Handelsrichter", vgl. § 45a Deutsches Richtergesetz 301-1
 
 ### § 108
+
+Die ehrenamtlichen Richter werden auf gutachtlichen Vorschlag der Industrie- und Handelskammern für die Dauer von fünf Jahren ernannt; eine wiederholte Ernennung ist nicht ausgeschlossen.
+
+> §§ 107 bis 109 Kursivdruck: Jetzt "Handelsrichter", vgl. § 45a Deutsches Richtergesetz 301-1
 
 ### § 109
 
@@ -1063,9 +1155,17 @@ Im Falle des § 93 Abs. 1 Satz 2 kann ein Richter beim Amtsgericht Vorsitzender 
 
 3. einem Unternehmen angehört, das in diesem Bezirk seinen Sitz oder seine Niederlassung hat.
 
+Darüber hinaus soll nur ernannt werden
+
+1. ein Prokurist, wenn er im Unternehmen eine der eigenverantwortlichen Tätigkeit des Unternehmers vergleichbare selbständige Stellung einnimmt,
+
+2. ein Vorstandsmitglied einer Genossenschaft, wenn es hauptberuflich in einer Genossenschaft tätig ist, die in ähnliche Weise wie eine Handelsgesellschaft am Handelsverkehr teilnimmt.
+
 (3) Zum ehrenamtlichen Richter kann nicht ernannt werden, wer zu dem Amt eines Schöffen unfähig ist oder nach § 33 Nr. 4 zu dem Amt eines Schöffen nicht berufen werden soll. Zum ehrenamtlichen Richter soll nicht ernannt werden, wer nach § 33 Nr. 6 zu dem Amt eines Schöffen nicht berufen werden soll.
 
 ### § 110
+
+An Seeplätzen können ehrenamtliche Richter auch aus dem Kreis der Schiffahrtskundigen ernannt werden.
 
 > §§ 110, 112 u. 113 Abs. 1 Kursivdruck: Jetzt "Handelsrichter", vgl. § 45a Deutsches Richtergesetz 301-1
 
@@ -1073,9 +1173,13 @@ Im Falle des § 93 Abs. 1 Satz 2 kann ein Richter beim Amtsgericht Vorsitzender 
 
 ### § 112
 
+Die ehrenamtlichen Richter haben während der Dauer ihres Amts in Beziehung auf dasselbe alle Rechte und Pflichten eines Richters.
+
+> §§ 110, 112 u. 113 Abs. 1 Kursivdruck: Jetzt "Handelsrichter", vgl. § 45a Deutsches Richtergesetz 301-1
+
 ### § 113
 
-(1) Ein
+(1) Ein ehrenamtlicher Richter ist seines Amtes zu entheben, wenn er
 
 1. eine der für seine Ernennung erforderlichen Eigenschaften verliert oder Umstände eintreten oder nachträglich bekanntwerden, die einer Ernennung nach § 109 entgegenstehen, oder
 
@@ -1121,7 +1225,11 @@ Die Oberlandesgerichte sind in bürgerlichen Rechtsstreitigkeiten im ersten Rech
 
 (1) Die Oberlandesgerichte sind in Zivilsachen zuständig für die Verhandlung und Entscheidung über die Rechtsmittel:
 
-1. der Beschwerde gegen Entscheidungen der Amtsgerichte a)in den von den Familiengerichten entschiedenen Sachen;b)in den Angelegenheiten der freiwilligen Gerichtsbarkeit mit Ausnahme der Freiheitsentziehungssachen und der von den Betreuungsgerichten entschiedenen Sachen; in den von den Familiengerichten entschiedenen Sachen; in den Angelegenheiten der freiwilligen Gerichtsbarkeit mit Ausnahme der Freiheitsentziehungssachen und der von den Betreuungsgerichten entschiedenen Sachen;
+1. der Beschwerde gegen Entscheidungen der Amtsgerichte
+
+a) in den von den Familiengerichten entschiedenen Sachen;
+
+b) in den Angelegenheiten der freiwilligen Gerichtsbarkeit mit Ausnahme der Freiheitsentziehungssachen und der von den Betreuungsgerichten entschiedenen Sachen;
 
 2. der Berufung und der Beschwerde gegen Entscheidungen der Landgerichte.
 
@@ -1160,6 +1268,8 @@ Die Oberlandesgerichte sind in bürgerlichen Rechtsstreitigkeiten im ersten Rech
 2. Streitigkeiten aus oder im Zusammenhang mit dem Erwerb eines Unternehmens oder von Anteilen an einem Unternehmen,
 
 3. Streitigkeiten zwischen Gesellschaft und Mitgliedern des Leitungsorgans oder Aufsichtsrats.
+
+Die Zuständigkeit des Commercial Courts nach Satz 1 kann auf bestimmte Sachgebiete beschränkt werden. Die Zuständigkeit nach Satz 1 kann auch auf Sachgebiete erstreckt werden, in denen die ausschließliche Zuständigkeit des Landgerichts oder ein sonstiger ausschließlicher Gerichtsstand vorgesehen ist. Die Zuständigkeit des Commercial Courts nach Satz 1 kann nicht vorgesehen werden für Streitigkeiten über die Wirksamkeit oder Rechtmäßigkeit von Beschlüssen von Gesellschaftern oder Gesellschaftsorganen, Verfahren nach § 71 Absatz 2 Nummer 4 des Gerichtsverfassungsgesetzes oder nach § 375 des Gesetzes über Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit.
 
 (2) Der Commercial Court wird durch ausdrückliche oder stillschweigende Vereinbarung der Parteien zuständig, sofern die Voraussetzungen des Absatzes 1 vorliegen. Die vereinbarte Zuständigkeit ist ausschließlich, sofern die Parteien nichts anderes ausdrücklich vereinbart haben. Unter den Voraussetzungen des Absatzes 1 wird der Commercial Court auch zuständig, wenn der Kläger dies in der Klageschrift beantragt hat und der Beklagte sich in der Klageerwiderung rügelos darauf einlässt.
 
@@ -1201,9 +1311,27 @@ Die Oberlandesgerichte sind in bürgerlichen Rechtsstreitigkeiten im ersten Rech
 
 2. bei Mord (§ 211 des Strafgesetzbuches), Totschlag (§ 212 des Strafgesetzbuches) und den in § 129a Abs. 1 Nr. 2 und Abs. 2 des Strafgesetzbuches bezeichneten Straftaten, wenn ein Zusammenhang mit der Tätigkeit einer nicht oder nicht nur im Inland bestehenden Vereinigung besteht, deren Zweck oder Tätigkeit die Begehung von Straftaten dieser Art zum Gegenstand hat, und der Generalbundesanwalt wegen der besonderen Bedeutung des Falles die Verfolgung übernimmt,
 
-3. bei Mord (§ 211 des Strafgesetzbuchs), Totschlag (§ 212 des Strafgesetzbuchs), erpresserischem Menschenraub (§ 239a des Strafgesetzbuchs), Geiselnahme (§ 239b des Strafgesetzbuchs), schwerer und besonders schwerer Brandstiftung (§§ 306a und 306b des Strafgesetzbuchs), Brandstiftung mit Todesfolge (§ 306c des Strafgesetzbuchs), Herbeiführen einer Explosion durch Kernenergie in den Fällen des § 307 Abs. 1 und 3 Nr. 1 des Strafgesetzbuchs, Herbeiführen einer Sprengstoffexplosion in den Fällen des § 308 Absatz 1 bis 4 des Strafgesetzbuchs, Missbrauch ionisierender Strahlen in den Fällen des § 309 Abs. 1 bis 4 des Strafgesetzbuchs, Vorbereitung eines Explosions- oder Strahlungsverbrechens in den Fällen des § 310 Abs. 1 Nr. 1 bis 3 des Strafgesetzbuchs, Herbeiführen einer Überschwemmung in den Fällen des § 313 Abs. 2 in Verbindung mit § 308 Absatz 2 und 4 des Strafgesetzbuchs, gemeingefährlicher Vergiftung in den Fällen des § 314 Abs. 2 in Verbindung mit § 308 Absatz 2 und 4 des Strafgesetzbuchs und Angriff auf den Luft- und Seeverkehr in den Fällen des § 316c Abs. 1 und 3 des Strafgesetzbuchs, wenn die Tat nach den Umständen geeignet ist, a)den Bestand oder die Sicherheit eines Staates zu beeinträchtigen,b)Verfassungsgrundsätze der Bundesrepublik Deutschland zu beseitigen, außer Geltung zu setzen oder zu untergraben,c)die Sicherheit der in der Bundesrepublik Deutschland stationierten Truppen des Nordatlantik-Pakts oder seiner nichtdeutschen Vertragsstaaten zu beeinträchtigen oderd)den Bestand oder die Sicherheit einer internationalen Organisation zu beeinträchtigen,und der Generalbundesanwalt wegen der besonderen Bedeutung des Falles die Verfolgung übernimmt, den Bestand oder die Sicherheit eines Staates zu beeinträchtigen, Verfassungsgrundsätze der Bundesrepublik Deutschland zu beseitigen, außer Geltung zu setzen oder zu untergraben, die Sicherheit der in der Bundesrepublik Deutschland stationierten Truppen des Nordatlantik-Pakts oder seiner nichtdeutschen Vertragsstaaten zu beeinträchtigen oder den Bestand oder die Sicherheit einer internationalen Organisation zu beeinträchtigen,
+3. bei Mord (§ 211 des Strafgesetzbuchs), Totschlag (§ 212 des Strafgesetzbuchs), erpresserischem Menschenraub (§ 239a des Strafgesetzbuchs), Geiselnahme (§ 239b des Strafgesetzbuchs), schwerer und besonders schwerer Brandstiftung (§§ 306a und 306b des Strafgesetzbuchs), Brandstiftung mit Todesfolge (§ 306c des Strafgesetzbuchs), Herbeiführen einer Explosion durch Kernenergie in den Fällen des § 307 Abs. 1 und 3 Nr. 1 des Strafgesetzbuchs, Herbeiführen einer Sprengstoffexplosion in den Fällen des § 308 Absatz 1 bis 4 des Strafgesetzbuchs, Missbrauch ionisierender Strahlen in den Fällen des § 309 Abs. 1 bis 4 des Strafgesetzbuchs, Vorbereitung eines Explosions- oder Strahlungsverbrechens in den Fällen des § 310 Abs. 1 Nr. 1 bis 3 des Strafgesetzbuchs, Herbeiführen einer Überschwemmung in den Fällen des § 313 Abs. 2 in Verbindung mit § 308 Absatz 2 und 4 des Strafgesetzbuchs, gemeingefährlicher Vergiftung in den Fällen des § 314 Abs. 2 in Verbindung mit § 308 Absatz 2 und 4 des Strafgesetzbuchs und Angriff auf den Luft- und Seeverkehr in den Fällen des § 316c Abs. 1 und 3 des Strafgesetzbuchs, wenn die Tat nach den Umständen geeignet ist,
 
-4. bei Straftaten nach dem Außenwirtschaftsgesetz, dem Sanktionsdurchsetzungsgesetz sowie bei Straftaten nach dem Gesetz über die Kontrolle von Kriegswaffen, wenn die Tat oder im Falle des strafbaren Versuchs auch ihre unterstellte Vollendung nach den Umständena)geeignet ist, die äußere Sicherheit oder die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich zu gefährden, oderb)bestimmt und geeignet ist, das friedliche Zusammenleben der Völker zu stören, geeignet ist, die äußere Sicherheit oder die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich zu gefährden, oder bestimmt und geeignet ist, das friedliche Zusammenleben der Völker zu stören, und der Generalbundesanwalt wegen der besonderen Bedeutung des Falles die Verfolgung übernimmt.
+a) den Bestand oder die Sicherheit eines Staates zu beeinträchtigen,
+
+b) Verfassungsgrundsätze der Bundesrepublik Deutschland zu beseitigen, außer Geltung zu setzen oder zu untergraben,
+
+c) die Sicherheit der in der Bundesrepublik Deutschland stationierten Truppen des Nordatlantik-Pakts oder seiner nichtdeutschen Vertragsstaaten zu beeinträchtigen oder
+
+d) den Bestand oder die Sicherheit einer internationalen Organisation zu beeinträchtigen,
+
+und der Generalbundesanwalt wegen der besonderen Bedeutung des Falles die Verfolgung übernimmt,
+
+4. bei Straftaten nach dem Außenwirtschaftsgesetz, dem Sanktionsdurchsetzungsgesetz sowie bei Straftaten nach dem Gesetz über die Kontrolle von Kriegswaffen, wenn die Tat oder im Falle des strafbaren Versuchs auch ihre unterstellte Vollendung nach den Umständen
+
+a) geeignet ist, die äußere Sicherheit oder die auswärtigen Beziehungen der Bundesrepublik Deutschland erheblich zu gefährden, oder
+
+b) bestimmt und geeignet ist, das friedliche Zusammenleben der Völker zu stören,
+
+und der Generalbundesanwalt wegen der besonderen Bedeutung des Falles die Verfolgung übernimmt.
+
+Eine besondere Bedeutung des Falles ist auch anzunehmen, wenn in den Fällen des Satzes 1 eine Ermittlungszuständigkeit des Generalbundesanwalts wegen des länderübergreifenden Charakters der Tat geboten erscheint. Die Oberlandesgerichte verweisen bei der Eröffnung des Hauptverfahrens die Sache in den Fällen der Nummer 1 an das Landgericht, in den Fällen der Nummern 2 bis 4 an das Land- oder Amtsgericht, wenn eine besondere Bedeutung des Falles nicht vorliegt.
 
 (3) In den Sachen, in denen diese Oberlandesgerichte nach Absatz 1 oder 2 zuständig sind, treffen sie auch die in § 73 Abs. 1 bezeichneten Entscheidungen. Sie entscheiden ferner über die Beschwerde gegen Verfügungen der Ermittlungsrichter der Oberlandesgerichte (§ 169 Abs. 1 Satz 1 der Strafprozeßordnung) in den in § 304 Abs. 5 der Strafprozeßordnung bezeichneten Fällen.
 
@@ -1229,7 +1357,13 @@ In Strafsachen sind die Oberlandesgerichte, in deren Bezirk die Landesregierunge
 
 (1) Die Oberlandesgerichte sind in Strafsachen ferner zuständig für die Verhandlung und Entscheidung über die Rechtsmittel:
 
-1. der Revision gegena)die mit der Berufung nicht anfechtbaren Urteile des Strafrichters;b)die Berufungsurteile der kleinen und großen Strafkammern;c)die Urteile des Landgerichts im ersten Rechtszug, wenn die Revision ausschließlich auf die Verletzung einer in den Landesgesetzen enthaltenen Rechtsnorm gestützt wird; die mit der Berufung nicht anfechtbaren Urteile des Strafrichters; die Berufungsurteile der kleinen und großen Strafkammern; die Urteile des Landgerichts im ersten Rechtszug, wenn die Revision ausschließlich auf die Verletzung einer in den Landesgesetzen enthaltenen Rechtsnorm gestützt wird;
+1. der Revision gegen
+
+a) die mit der Berufung nicht anfechtbaren Urteile des Strafrichters;
+
+b) die Berufungsurteile der kleinen und großen Strafkammern;
+
+c) die Urteile des Landgerichts im ersten Rechtszug, wenn die Revision ausschließlich auf die Verletzung einer in den Landesgesetzen enthaltenen Rechtsnorm gestützt wird;
 
 2. der Beschwerde gegen strafrichterliche Entscheidungen, soweit nicht die Zuständigkeit der Strafkammern oder des Bundesgerichtshofes begründet ist;
 
@@ -1246,6 +1380,8 @@ In Strafsachen sind die Oberlandesgerichte, in deren Bezirk die Landesregierunge
 3. nach Absatz 1 Nummer 2 über die Erledigung einer Maßregel der Unterbringung in der Sicherungsverwahrung oder in einem psychiatrischen Krankenhaus oder über die Zulässigkeit ihrer weiteren Vollstreckung von einer nach dem 1. Januar 2010 ergangenen Entscheidung oder
 
 4. nach Absatz 1 Nummer 4 von einer Entscheidung
+
+eines anderen Oberlandesgerichtes oder von einer Entscheidung des Bundesgerichtshofes abweichen, so hat es die Sache dem Bundesgerichtshof vorzulegen.
 
 (3) Ein Land, in dem mehrere Oberlandesgerichte errichtet sind, kann durch Rechtsverordnung der Landesregierung die Entscheidungen nach Absatz 1 Nr. 3 einem Oberlandesgericht für die Bezirke mehrerer Oberlandesgerichte oder dem Obersten Landesgericht zuweisen, sofern die Zuweisung für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen.
 
@@ -1339,8 +1475,7 @@ In Zivilsachen ist der Bundesgerichtshof zuständig für die Verhandlung und Ent
 
 Der Geschäftsgang wird durch eine Geschäftsordnung geregelt, die das Plenum beschließt.
 
-## 9a. Titel: Zuständigkeit für Wiederaufnahmeverfahren
-in Strafsachen
+## 9a. Titel: Zuständigkeit für Wiederaufnahmeverfahren in Strafsachen
 
 ### § 140a
 
@@ -1384,7 +1519,15 @@ Bei jedem Gericht soll eine Staatsanwaltschaft bestehen.
 
 (2) Der Generalbundesanwalt gibt das Verfahren vor Einreichung einer Anklageschrift oder einer Antragsschrift (§ 435 der Strafprozessordnung) an die Landesstaatsanwaltschaft ab,
 
-1. wenn es folgende Straftaten zum Gegenstand hat:a)Straftaten nach den §§ 82, 83 Abs. 2, §§ 98, 99 oder 102 des Strafgesetzbuches,b)Straftaten nach den §§ 105 oder 106 des Strafgesetzbuches, wenn die Tat sich gegen ein Organ eines Landes oder gegen ein Mitglied eines solchen Organs richtet,c)Straftaten nach § 138 des Strafgesetzbuches in Verbindung mit einer der in Buchstabe a bezeichneten Strafvorschriften oderd)Straftaten nach § 52 Abs. 2 des Patentgesetzes, nach § 9 Abs. 2 des Gebrauchsmustergesetzes in Verbindung mit § 52 Abs. 2 des Patentgesetzes oder nach § 4 Abs. 4 des Halbleiterschutzgesetzes in Verbindung mit § 9 Abs. 2 des Gebrauchsmustergesetzes und § 52 Abs. 2 des Patentgesetzes; Straftaten nach den §§ 82, 83 Abs. 2, §§ 98, 99 oder 102 des Strafgesetzbuches, Straftaten nach den §§ 105 oder 106 des Strafgesetzbuches, wenn die Tat sich gegen ein Organ eines Landes oder gegen ein Mitglied eines solchen Organs richtet, Straftaten nach § 138 des Strafgesetzbuches in Verbindung mit einer der in Buchstabe a bezeichneten Strafvorschriften oder Straftaten nach § 52 Abs. 2 des Patentgesetzes, nach § 9 Abs. 2 des Gebrauchsmustergesetzes in Verbindung mit § 52 Abs. 2 des Patentgesetzes oder nach § 4 Abs. 4 des Halbleiterschutzgesetzes in Verbindung mit § 9 Abs. 2 des Gebrauchsmustergesetzes und § 52 Abs. 2 des Patentgesetzes;
+1. wenn es folgende Straftaten zum Gegenstand hat:
+
+a) Straftaten nach den §§ 82, 83 Abs. 2, §§ 98, 99 oder 102 des Strafgesetzbuches,
+
+b) Straftaten nach den §§ 105 oder 106 des Strafgesetzbuches, wenn die Tat sich gegen ein Organ eines Landes oder gegen ein Mitglied eines solchen Organs richtet,
+
+c) Straftaten nach § 138 des Strafgesetzbuches in Verbindung mit einer der in Buchstabe a bezeichneten Strafvorschriften oder
+
+d) Straftaten nach § 52 Abs. 2 des Patentgesetzes, nach § 9 Abs. 2 des Gebrauchsmustergesetzes in Verbindung mit § 52 Abs. 2 des Patentgesetzes oder nach § 4 Abs. 4 des Halbleiterschutzgesetzes in Verbindung mit § 9 Abs. 2 des Gebrauchsmustergesetzes und § 52 Abs. 2 des Patentgesetzes;
 
 2. in Sachen von minderer Bedeutung.
 
@@ -1402,6 +1545,14 @@ Bei jedem Gericht soll eine Staatsanwaltschaft bestehen.
 
 (2) Im Falle des Artikels 25 Absatz 6 der Verordnung (EU) 2017/1939 entscheidet der Generalbundesanwalt auf Antrag der betroffenen Staatsanwaltschaft oder der Europäischen Staatsanwaltschaft. Gegen die Entscheidung des Generalbundesanwalts kann die betroffene Staatsanwaltschaft oder die Europäische Staatsanwaltschaft Beschwerde beim Bundesgerichtshof erheben.
 
+### § 142c — Vermögensabschöpfung und Vermögensverwaltung
+
+Die Staatsanwaltschaften der Länder nehmen die Aufgaben der folgenden Stellen wahr:
+
+1. der Vermögensabschöpfungsstellen nach den Artikeln 5 und 11 Absatz 3 der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024 und
+
+2. der Vermögensverwaltungsstellen nach Artikel 22 Absatz 2 Buchstabe a zweite Alternative, Buchstabe b und c der Richtlinie (EU) 2024/1260 in der Fassung vom 24. April 2024.
+
 ### § 143
 
 (1) Die örtliche Zuständigkeit der Staatsanwaltschaft bestimmt sich nach der örtlichen Zuständigkeit des Gerichts, bei dem die Staatsanwaltschaft besteht. Fehlt es im Geltungsbereich dieses Gesetzes an einem zuständigen Gericht oder ist dieses nicht ermittelt, ist die zuerst mit der Sache befasste Staatsanwaltschaft zuständig. Ergibt sich in den Fällen des Satzes 2 die Zuständigkeit eines Gerichts, ist das Verfahren an die nach Satz 1 zuständige Staatsanwaltschaft abzugeben, sobald alle notwendigen verfahrenssichernden Maßnahmen ergriffen worden sind und der Verfahrensstand eine geordnete Abgabe zulässt. Satz 3 gilt entsprechend, wenn die Zuständigkeit einer Staatsanwaltschaft entfallen ist und eine andere Staatsanwaltschaft zuständig geworden ist.
@@ -1410,7 +1561,7 @@ Bei jedem Gericht soll eine Staatsanwaltschaft bestehen.
 
 (3) Können die Staatsanwaltschaften verschiedener Länder sich nicht darüber einigen, welche von ihnen die Verfolgung zu übernehmen hat, so entscheidet der Generalbundesanwalt. Er entscheidet auf Antrag einer Staatsanwaltschaft auch, wenn die Staatsanwaltschaften verschiedener Länder sich nicht über die Verbindung zusammenhängender Strafsachen einigen.
 
-(4) Den Beamten einer Staatsanwaltschaft kann für die Bezirke mehrerer Land- oder Oberlandesgerichte die Zuständigkeit für die Verfolgung bestimmter Arten von Strafsachen, die Strafvollstreckung in diesen Sachen sowie die Bearbeitung von Rechtshilfeersuchen von Stellen außerhalb des räumlichen Geltungsbereichs dieses Gesetzes zugewiesen werden, sofern dies für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist; in diesen Fällen erstreckt sich die örtliche Zuständigkeit der Beamten der Staatsanwaltschaft in den ihnen zugewiesenen Sachen auf alle Gerichte der Bezirke, für die ihnen diese Sachen zugewiesen sind.
+(4) Den Beamten einer Staatsanwaltschaft kann für die Bezirke mehrerer Land- oder Oberlandesgerichte die Zuständigkeit für die Verfolgung bestimmter Arten von Strafsachen, die Strafvollstreckung in diesen Sachen, die Aufgaben der Vermögensabschöpfungsstellen nach § 142c Nummer 1 sowie die Bearbeitung von Rechtshilfeersuchen von Stellen außerhalb des räumlichen Geltungsbereichs dieses Gesetzes zugewiesen werden, sofern dies für eine sachdienliche Förderung oder schnellere Erledigung der Verfahren zweckmäßig ist; in diesen Fällen erstreckt sich die örtliche Zuständigkeit der Beamten der Staatsanwaltschaft in den ihnen zugewiesenen Sachen auf alle Gerichte der Bezirke, für die ihnen diese Sachen zugewiesen sind. Die Länder weisen die Zuständigkeit für die Aufgaben der Vermögensverwaltungsstellen nach § 142c Nummer 2 den Beamten einer Staatsanwaltschaft zu.
 
 (5) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung einer Staatsanwaltschaft für die Bezirke mehrerer Land- oder Oberlandesgerichte die Zuständigkeit für die Strafvollstreckung und die Vollstreckung von Maßregeln der Besserung und Sicherung ganz oder teilweise zuzuweisen, sofern dies für eine sachdienliche Förderung oder schnellere Erledigung der Vollstreckungsverfahren zweckmäßig ist. Die Landesregierungen können die Ermächtigung durch Rechtsverordnung den Landesjustizverwaltungen übertragen.
 
@@ -1494,9 +1645,21 @@ Die Dienst- und Geschäftsverhältnisse der mit den Zustellungen, Ladungen und V
 
 Der Gerichtsvollzieher ist von der Ausübung seines Amts kraft Gesetzes ausgeschlossen:
 
-I. in bürgerlichen Rechtsstreitigkeiten:1.wenn er selbst Partei oder gesetzlicher Vertreter einer Partei ist oder zu einer Partei in dem Verhältnis eines Mitberechtigten, Mitverpflichteten oder Schadensersatzpflichtigen steht; 2.wenn sein Ehegatte oder Lebenspartner Partei ist, auch wenn die Ehe oder Lebenspartnerschaft nicht mehr besteht; 3.wenn eine Person Partei ist, mit der er in gerader Linie verwandt oder verschwägert, in der Seitenlinie bis zum dritten Grad verwandt oder bis zum zweiten Grad verschwägert ist oder war; wenn er selbst Partei oder gesetzlicher Vertreter einer Partei ist oder zu einer Partei in dem Verhältnis eines Mitberechtigten, Mitverpflichteten oder Schadensersatzpflichtigen steht; wenn sein Ehegatte oder Lebenspartner Partei ist, auch wenn die Ehe oder Lebenspartnerschaft nicht mehr besteht; wenn eine Person Partei ist, mit der er in gerader Linie verwandt oder verschwägert, in der Seitenlinie bis zum dritten Grad verwandt oder bis zum zweiten Grad verschwägert ist oder war;
+I. in bürgerlichen Rechtsstreitigkeiten:
 
-II. in Strafsachen:1.wenn er selbst durch die Straftat verletzt ist; 2.wenn er der Ehegatte oder Lebenspartner des Beschuldigten oder Verletzten ist oder gewesen ist; 3.wenn er mit dem Beschuldigten oder Verletzten in dem unter Nummer I 3 bezeichneten Verwandtschafts- oder Schwägerschaftsverhältnis steht oder stand. wenn er selbst durch die Straftat verletzt ist; wenn er der Ehegatte oder Lebenspartner des Beschuldigten oder Verletzten ist oder gewesen ist; wenn er mit dem Beschuldigten oder Verletzten in dem unter Nummer I 3 bezeichneten Verwandtschafts- oder Schwägerschaftsverhältnis steht oder stand.
+1. wenn er selbst Partei oder gesetzlicher Vertreter einer Partei ist oder zu einer Partei in dem Verhältnis eines Mitberechtigten, Mitverpflichteten oder Schadensersatzpflichtigen steht;
+
+2. wenn sein Ehegatte oder Lebenspartner Partei ist, auch wenn die Ehe oder Lebenspartnerschaft nicht mehr besteht;
+
+3. wenn eine Person Partei ist, mit der er in gerader Linie verwandt oder verschwägert, in der Seitenlinie bis zum dritten Grad verwandt oder bis zum zweiten Grad verschwägert ist oder war;
+
+II. in Strafsachen:
+
+1. wenn er selbst durch die Straftat verletzt ist;
+
+2. wenn er der Ehegatte oder Lebenspartner des Beschuldigten oder Verletzten ist oder gewesen ist;
+
+3. wenn er mit dem Beschuldigten oder Verletzten in dem unter Nummer I 3 bezeichneten Verwandtschafts- oder Schwägerschaftsverhältnis steht oder stand.
 
 ## Dreizehnter Titel: Rechtshilfe
 
@@ -1574,7 +1737,7 @@ Die in einem deutschen Land bestehenden Vorschriften über die Mitteilung von Ak
 
 ### § 170
 
-(1) Verhandlungen, Erörterungen und Anhörungen in Familiensachen sowie in Angelegenheiten der freiwilligen Gerichtsbarkeit sind nicht öffentlich. Das Gericht kann die Öffentlichkeit zulassen, jedoch nicht gegen den Willen eines Beteiligten. In Betreuungs- und Unterbringungssachen ist auf Verlangen des Betroffenen einer Person seines Vertrauens die Anwesenheit zu gestatten.
+(1) Verhandlungen, Erörterungen und Anhörungen in Familiensachen sowie in Angelegenheiten der freiwilligen Gerichtsbarkeit sind nicht öffentlich. Das Gericht kann die Öffentlichkeit zulassen, jedoch nicht gegen den Willen eines Beteiligten. In Betreuungs- und Unterbringungssachen ist auf Verlangen des Betroffenen einer Person seines Vertrauens die Anwesenheit zu gestatten. In Gewaltschutzsachen soll das Gericht auf Verlangen des Antragstellers einer Person seines Vertrauens die Anwesenheit gestatten.
 
 (2) Das Rechtsbeschwerdegericht kann die Öffentlichkeit zulassen, soweit nicht das Interesse eines Beteiligten an der nicht öffentlichen Erörterung überwiegt.
 
@@ -1688,6 +1851,8 @@ Die Gerichtssprache ist deutsch. Das Recht der Sorben, in den Heimatkreisen der 
 
 2. bei dem Commercial Court.
 
+In der Rechtsverordnung nach Satz 1 können die Landesregierungen den Commercial Chambers auch für den Bezirk mehrerer Landgerichte im Rahmen ihrer Zuständigkeit auch in deutscher Sprache zu führende Streitigkeiten übertragen, die ausgewählte Sachgebiete der in § 119b Absatz 1 Satz 1 genannten Streitigkeiten betreffen. In der Rechtsverordnung nach Satz 1 kann die Bestimmung zu den Commercial Chambers auf Zivilkammern oder auf Kammern für Handelssachen beschränkt werden. Werden Zivilkammern als Commercial Chambers bestimmt, findet § 98 keine Anwendung.
+
 (2) Die Landesregierungen können die in Absatz 1 genannte Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen. Mehrere Länder können die Einrichtung einer oder mehrerer gemeinsamer Commercial Chambers über Ländergrenzen hinaus vereinbaren.
 
 (3) Ist aufgrund einer Rechtsverordnung nach Absatz 1 als Gerichtssprache die englische Sprache bestimmt und haben die Parteien diese ausdrücklich oder stillschweigend vereinbart oder lässt sich der Beklagte in seiner Klageerwiderung rügelos in dieser Sprache darauf ein, so ist das gesamte Verfahren abweichend von § 184 mit folgenden Maßgaben in englischer Sprache zu führen:
@@ -1697,6 +1862,8 @@ Die Gerichtssprache ist deutsch. Das Recht der Sorben, in den Heimatkreisen der 
 2. § 142 Absatz 3 der Zivilprozessordnung ist auf englischsprachige Urkunden nicht anzuwenden;
 
 3. für deutschsprachige Urkunden gilt § 142 Absatz 3 der Zivilprozessordnung mit der Maßgabe, dass das Gericht auf Antrag die Beibringung einer Übersetzung in die englische Sprache von der die Urkunde einführenden Partei anordnen kann.
+
+Ist die Gerichtssprache Deutsch oder nach Satz 1 Englisch, so bleibt es den Parteien unbenommen, vor den in Absatz 1 Satz 1 genannten Spruchkörpern auch in der jeweils anderen Sprache vorzutragen, sofern sie dies ausdrücklich oder stillschweigend vereinbart haben oder keine der Parteien unverzüglich widerspricht.
 
 (4) Wird ein Dritter in ein Verfahren, das nach Absatz 3 vollständig in englischer Sprache zu führen ist, als Nebenintervenient oder im Wege der Streitverkündung einbezogen oder soll das Urteil Rechtskraft für und gegen einen Dritten entfalten, so ist auf Antrag des Dritten ein Dolmetscher hinzuzuziehen. § 185 dieses Gesetzes und § 142 Absatz 3 der Zivilprozessordnung sind anzuwenden.
 
@@ -1711,6 +1878,8 @@ Die Gerichtssprache ist deutsch. Das Recht der Sorben, in den Heimatkreisen der 
 2. dies in der Rechtsmittelschrift beantragt wird und
 
 3. der Zivilsenat dem Antrag stattgibt.
+
+Stimmt der Zivilsenat der Verfahrensführung in englischer Sprache zu, so gilt § 184a Absatz 3 und 4 mit der Maßgabe, dass § 142 Absatz 3 der Zivilprozessordnung anwendbar bleibt.
 
 (2) Der Zivilsenat kann zu jedem Zeitpunkt des Verfahrens anordnen, dass das Verfahren in deutscher Sprache fortgeführt wird. Der Zivilsenat kann zudem jederzeit anordnen, dass Teile der Verfahrensakte in die deutsche Sprache übersetzt werden.
 

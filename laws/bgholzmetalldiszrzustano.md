@@ -22,3 +22,5 @@ Die Übertragung dieser Befugnisse gilt auch für die jeweilige Abwesenheitsvert
 Die vorstehende Anordnung tritt am Tage nach ihrer Bekanntmachung in Kraft.
 
 ### Schlussformel
+
+Berufsgenossenschaft Holz und Metall

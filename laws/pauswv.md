@@ -2,7 +2,7 @@
 
 **Abkürzung:** PAuswV
 **Ausfertigungsdatum:** 2010-11-01
-**Stand:** Zuletzt geändert durch Art. 13 G v. 2.12.2025 I Nr. 301
+**Stand:** Zuletzt geändert durch Art. 12 G v. 8.12.2026 I Nr. 372
 
 ---
 
@@ -34,9 +34,35 @@ Auf Grund des § 34 des Personalausweisgesetzes vom 18. Juni 2009 (BGBl. I S. 13
 
 Nach dem Stand der Technik sind zu erfüllen
 
-1. die technischen Anforderungen an a)die Speicherung des Lichtbildes und der Fingerabdrücke,b)den Zugriffsschutz auf die im Chip des Personalausweises abgelegten Daten,c)den Zugriffsschutz auf die in dem Chip eines mobilen Endgeräts abgelegten Daten sowie die Speicherung des Lichtbildes und der Fingerabdrücke, den Zugriffsschutz auf die im Chip des Personalausweises abgelegten Daten, den Zugriffsschutz auf die in dem Chip eines mobilen Endgeräts abgelegten Daten sowie
+1. die technischen Anforderungen an
 
-2. die technischen und organisatorischen Anforderungen an a)die Erfassung, Echtheitsbewertung und Qualitätssicherung des Lichtbildes und der Fingerabdrücke,b)die Übermittlung sämtlicher Ausweisantragsdaten und die in § 8 Absatz 1 Satz 2 genannten Daten von den Personalausweisbehörden an den Ausweishersteller,c)den elektronischen Identitätsnachweis und das Vor-Ort-Auslesen,d)die Geheimnummer, die Sperrung und Entsperrung des elektronischen Identitätsnachweises durch den Ausweisinhaber und die Speicherung und Löschung der Sperrmerkmale und des Sperrkennwortes, insbesondere an die dabei einzusetzenden technischen Systeme und Kommunikationswege,e)das Zurücksetzen und Neusetzen der Geheimnummer durch den Ausweishersteller nach elektronisch gestelltem Antrag undf)das Ändern der Anschrift auf dem Personalausweis unter Verwendung eines Aufklebers nach Anlage 1 sowie auf dem Chip des Personalausweises nach einer elektronischen Anmeldung nach § 23a des Bundesmeldegesetzes,g)die Übermittlung der Daten nach § 10a Absatz 1 Satz 1 des Personalausweisgesetzes,h)den elektronischen Identitätsnachweis mit einem mobilen Endgerät undi)das sichere Verfahren der Übermittlung von Lichtbildern von einem Dienstleister an eine Personalausweisbehörde. die Erfassung, Echtheitsbewertung und Qualitätssicherung des Lichtbildes und der Fingerabdrücke, die Übermittlung sämtlicher Ausweisantragsdaten und die in § 8 Absatz 1 Satz 2 genannten Daten von den Personalausweisbehörden an den Ausweishersteller, den elektronischen Identitätsnachweis und das Vor-Ort-Auslesen, die Geheimnummer, die Sperrung und Entsperrung des elektronischen Identitätsnachweises durch den Ausweisinhaber und die Speicherung und Löschung der Sperrmerkmale und des Sperrkennwortes, insbesondere an die dabei einzusetzenden technischen Systeme und Kommunikationswege, das Zurücksetzen und Neusetzen der Geheimnummer durch den Ausweishersteller nach elektronisch gestelltem Antrag und das Ändern der Anschrift auf dem Personalausweis unter Verwendung eines Aufklebers nach Anlage 1 sowie auf dem Chip des Personalausweises nach einer elektronischen Anmeldung nach § 23a des Bundesmeldegesetzes, die Übermittlung der Daten nach § 10a Absatz 1 Satz 1 des Personalausweisgesetzes, den elektronischen Identitätsnachweis mit einem mobilen Endgerät und das sichere Verfahren der Übermittlung von Lichtbildern von einem Dienstleister an eine Personalausweisbehörde.
+a) die Speicherung des Lichtbildes und der Fingerabdrücke,
+
+b) den Zugriffsschutz auf die im Chip des Personalausweises abgelegten Daten,
+
+c) den Zugriffsschutz auf die in dem Chip eines mobilen Endgeräts abgelegten Daten sowie
+
+2. die technischen und organisatorischen Anforderungen an
+
+a) die Erfassung, Echtheitsbewertung und Qualitätssicherung des Lichtbildes und der Fingerabdrücke,
+
+b) die Übermittlung sämtlicher Ausweisantragsdaten und die in § 8 Absatz 1 Satz 2 genannten Daten von den Personalausweisbehörden an den Ausweishersteller,
+
+c) den elektronischen Identitätsnachweis und das Vor-Ort-Auslesen,
+
+d) die Geheimnummer, die Sperrung und Entsperrung des elektronischen Identitätsnachweises durch den Ausweisinhaber und die Speicherung und Löschung der Sperrmerkmale und des Sperrkennwortes, insbesondere an die dabei einzusetzenden technischen Systeme und Kommunikationswege,
+
+e) das Zurücksetzen und Neusetzen der Geheimnummer durch den Ausweishersteller nach elektronisch gestelltem Antrag und
+
+f) das Ändern der Anschrift auf dem Personalausweis unter Verwendung eines Aufklebers nach Anlage 1 sowie auf dem Chip des Personalausweises nach einer elektronischen Anmeldung nach § 23a des Bundesmeldegesetzes,
+
+g) die Übermittlung der Daten nach § 10a Absatz 1 Satz 1 des Personalausweisgesetzes,
+
+h) den elektronischen Identitätsnachweis mit einem mobilen Endgerät und
+
+i) das sichere Verfahren der Übermittlung von Lichtbildern von einem Dienstleister an eine Personalausweisbehörde.
+
+Die Einhaltung des Standes der Technik wird vermutet, wenn die Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik eingehalten worden sind. Die Übersicht über die Technischen Richtlinien wird vom Bundesamt für Sicherheit in der Informationstechnik im Bundesanzeiger veröffentlicht. Die jeweils geltende Fassung der Technischen Richtlinien wird vom Bundesamt für Sicherheit in der Informationstechnik im Bundesanzeiger durch Verweis auf die Internetseite des Bundesamtes für Sicherheit in der Informationstechnik bekannt gemacht.
 
 ### § 3 — Zertifizierung von Systemkomponenten
 
@@ -53,6 +79,8 @@ Nach dem Stand der Technik sind zu erfüllen
 5. der Dienstleister, die Lichtbildaufnahmegeräte im Sinne des § 5a Absatz 2 Nummer 2 verwenden,
 
 6. der Diensteanbieter und ihrer Auftragsverarbeiter nach Artikel 4 Nummer 8 der Verordnung (EU) 2016/679, deren jeweilige Zertifizierung verpflichtend oder optional ist.
+
+Die Art und die Einzelheiten der Zertifizierung sind den Technischen Richtlinien des Bundesamtes für Sicherheit in der Informationstechnik zu entnehmen.
 
 (2) Für die Zertifizierung gelten § 9 des BSI-Gesetzes sowie die BSI-Zertifizierungs- und -Anerkennungsverordnung.
 
@@ -74,11 +102,35 @@ Nach dem Stand der Technik sind zu erfüllen
 
 (3) Der Sperrlistenbetreiber dokumentiert
 
-1. im Zusammenhang mit der Sperrung des elektronischen Identitätsnachweises a)den Eingang des Sperrantrages mit der Sperrsumme sowie das Datum und die Uhrzeit des Eingangs,b)die Aufnahme des allgemeinen Sperrmerkmals in die Sperrliste sowie das Datum und die Uhrzeit der Sperrung,c)die Anfrage zur Erzeugung der Sperrliste sowie das Datum und die Uhrzeit der Erzeugung undd)den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs; den Eingang des Sperrantrages mit der Sperrsumme sowie das Datum und die Uhrzeit des Eingangs, die Aufnahme des allgemeinen Sperrmerkmals in die Sperrliste sowie das Datum und die Uhrzeit der Sperrung, die Anfrage zur Erzeugung der Sperrliste sowie das Datum und die Uhrzeit der Erzeugung und den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs;
+1. im Zusammenhang mit der Sperrung des elektronischen Identitätsnachweises
 
-2. im Zusammenhang mit der Entsperrung des elektronischen Identitätsnachweises eines Personalausweises a)den Eingang des Entsperrantrages mit der Sperrsumme sowie das Datum und die Uhrzeit des Eingangs,b)die Entfernung des allgemeinen Sperrmerkmals aus der Sperrliste sowie das Datum und die Uhrzeit der Entfernung,c)die Bereitstellung der Sperrliste zum Abruf sowie das Datum und die Uhrzeit der Bereitstellung sowied)den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs sowie den Eingang des Entsperrantrages mit der Sperrsumme sowie das Datum und die Uhrzeit des Eingangs, die Entfernung des allgemeinen Sperrmerkmals aus der Sperrliste sowie das Datum und die Uhrzeit der Entfernung, die Bereitstellung der Sperrliste zum Abruf sowie das Datum und die Uhrzeit der Bereitstellung sowie den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs sowie
+a) den Eingang des Sperrantrages mit der Sperrsumme sowie das Datum und die Uhrzeit des Eingangs,
 
-3. im Zusammenhang mit der Löschung des Sperreintrags des elektronischen Identitätsnachweises nach § 10 Absatz 8 Satz 1 des Personalausweisgesetzes a)die Sperrsumme sowie das Datum und die Uhrzeit der Löschung,b)die Entfernung des allgemeinen Sperrmerkmals aus der Sperrliste sowie das Datum und die Uhrzeit der Entfernung,c)die Bereitstellung der Sperrliste zum Abruf sowie das Datum und die Uhrzeit der Bereitstellung sowied)den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs. die Sperrsumme sowie das Datum und die Uhrzeit der Löschung, die Entfernung des allgemeinen Sperrmerkmals aus der Sperrliste sowie das Datum und die Uhrzeit der Entfernung, die Bereitstellung der Sperrliste zum Abruf sowie das Datum und die Uhrzeit der Bereitstellung sowie den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs.
+b) die Aufnahme des allgemeinen Sperrmerkmals in die Sperrliste sowie das Datum und die Uhrzeit der Sperrung,
+
+c) die Anfrage zur Erzeugung der Sperrliste sowie das Datum und die Uhrzeit der Erzeugung und
+
+d) den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs;
+
+2. im Zusammenhang mit der Entsperrung des elektronischen Identitätsnachweises eines Personalausweises
+
+a) den Eingang des Entsperrantrages mit der Sperrsumme sowie das Datum und die Uhrzeit des Eingangs,
+
+b) die Entfernung des allgemeinen Sperrmerkmals aus der Sperrliste sowie das Datum und die Uhrzeit der Entfernung,
+
+c) die Bereitstellung der Sperrliste zum Abruf sowie das Datum und die Uhrzeit der Bereitstellung sowie
+
+d) den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs sowie
+
+3. im Zusammenhang mit der Löschung des Sperreintrags des elektronischen Identitätsnachweises nach § 10 Absatz 8 Satz 1 des Personalausweisgesetzes
+
+a) die Sperrsumme sowie das Datum und die Uhrzeit der Löschung,
+
+b) die Entfernung des allgemeinen Sperrmerkmals aus der Sperrliste sowie das Datum und die Uhrzeit der Entfernung,
+
+c) die Bereitstellung der Sperrliste zum Abruf sowie das Datum und die Uhrzeit der Bereitstellung sowie
+
+d) den tatsächlichen Abruf sowie das Datum und die Uhrzeit des tatsächlichen Abrufs.
 
 (4) Der Cloudanbieter dokumentiert zum Zwecke der Nachverfolgbarkeit des Übermittlungsvorgangs eines erstellten und übermittelten Lichtbilds
 
@@ -154,11 +206,15 @@ Nach dem Stand der Technik sind zu erfüllen
 
 4. einer Bestätigung eines Finanzamtes über die Anmeldung einer freiberuflichen Tätigkeit als Fotografin oder Fotograf.
 
+Die Dienstleistereigenschaft nach § 5a Absatz 1 Satz 4 ist durch die Übermittlung eines von der Anstaltsleitung unterschriebenen und gesiegelten Schreibens oder durch die Übermittlung eines mit einem qualifizierten elektronischen Siegel der Anstalt versehenen Schreibens zu erbringen.
+
 (3) Bei der Registrierung erfolgt der Nachweis der Identität des Dienstleisters durch
 
 1. einen elektronischen Identitätsnachweis gemäß § 18 des Personalausweisgesetzes, gemäß § 12 des eID-Karte-Gesetzes oder gemäß § 78 Absatz 5 des Aufenthaltsgesetzes oder
 
 2. ein anderes elektronisches Identifizierungsmittel, das nach Artikel 6 der Verordnung (EU) Nr. 910/2014 auf dem Sicherheitsniveau „hoch“ im Sinne des Artikel 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 notifiziert worden ist.
+
+Einem Nutzerkonto können mehrere Personen zugeordnet werden, wenn diese vom Dienstleister auf Dauer angelegt beschäftigt werden. Personen nach Satz 2 müssen sich bei der Registrierung in einem Nutzerkonto ebenfalls mittels eines der in Satz 1 genannten Identifizierungsmittel in dem Nutzerkonto registrieren.
 
 (4) Für jede Person, die sich in einem Nutzerkonto nach Absatz 3 registriert hat, wird durch den Cloudanbieter ein Pseudonym erzeugt.
 
@@ -205,6 +261,8 @@ Der Wohnort in der Anschrift nach § 5 Absatz 2 Nummer 9 Alternative 1 des Perso
 2. die Behördenkennzahl sowie
 
 3. anonymisierte Protokolldaten zur Erfassung und Qualitätssicherung des Lichtbildes und der Fingerabdrücke.
+
+Die Datenübermittlung erfolgt entweder durch Datenübertragung über die informationstechnischen Netze von Bund und Ländern oder über allgemein zugängliche Netze. Soweit die Datenübermittlung zwischen informationstechnischen Netzen von Bund und Ländern stattfindet, ist dafür nach § 3 des Gesetzes über die Verbindung der informationstechnischen Netze des Bundes und der Länder – Gesetz zur Ausführung von Artikel 91c Absatz 4 des Grundgesetzes – vom 10. August 2009 (BGBl. I S. 2706), das zuletzt durch Artikel 3 des Gesetzes vom 19. Juli 2024 (BGBl. 2024 I Nr. 245) geändert worden ist, das Verbindungsnetz zu nutzen. Die zu übermittelnden Daten sind nach dem Stand der Technik elektronisch zu signieren und zu verschlüsseln.
 
 (2) Zum Signieren und Verschlüsseln der nach Absatz 1 zu übermittelnden Daten sind geeignete gültige Zertifikate aus der untergeordneten Zertifizierungsinstanz „Hoheitliche Dokumente“ der DeutschlandOnline-Infrastruktur zu verwenden.
 
@@ -276,7 +334,7 @@ Der Ausweishersteller übermittelt dem Sperrlistenbetreiber auf sicherem elektro
 
 (3) Bis die antragstellende Person die Geheimnummer und die Entsperrnummer erhalten hat, gewährleistet die Personalausweisbehörde, dass Dritte keine Kenntnisnahme der Geheimnummer und der Entsperrnummer erhalten können.
 
-(4) Die Absätze 1 bis 3 sind nicht anzuwenden, wenn die Person, für die der Personalausweis ausgestellt werden soll, bis zum Ablauf der Gültigkeitsdauer des auszustellenden Personalausweises ihr 16. Lebensjahr nicht vollenden wird.
+(4) Die Absätze 1 bis 3 sind nicht anzuwenden, wenn die Person, für die der Personalausweis ausgestellt werden soll, bis zum Ablauf der Gültigkeitsdauer des auszustellenden Personalausweises ihr 13. Lebensjahr nicht vollenden wird.
 
 ## Abschnitt 5: Ausgabe und Versand des Personalausweises; Braille-Aufkleber
 
@@ -285,6 +343,8 @@ Der Ausweishersteller übermittelt dem Sperrlistenbetreiber auf sicherem elektro
 (1) Der Personalausweis wird gemeinsam mit dem Sperrkennwort von der Personalausweisbehörde an die antragstellende Person, an eine andere nach § 9 Absatz 1 oder 2 des Personalausweisgesetzes berechtigte Person oder an eine von der antragstellenden Person bevollmächtigte Person ausgegeben. Hat die antragstellende Person aufgrund von § 17 Absatz 4 kein Kuvert mit einer Geheimnummer und einer Entsperrnummer von der Personalausweisbehörde erhalten, wird nur der Personalausweis ausgegeben.
 
 (2) Der Personalausweis wird gemeinsam mit dem Sperrkennwort durch den Ausweishersteller an die zustellfähige inländische Meldeadresse der antragstellenden Person versendet, wenn sie einen gültigen Lichtbildausweis einer Behörde oder einer öffentlich-rechtlichen Körperschaft besitzt, der eine einwandfreie Feststellung ihrer Identität zulässt, und sie gegenüber der Personalausweisbehörde im Inland in dieses Verfahren eingewilligt hat. Ein Versand nach Satz 1 ist ausgeschlossen, wenn keine zustellfähige inländische Meldeadresse vorhanden ist. Der bisherige Personalausweis ist bei der Beantragung von der Personalausweisbehörde zu entwerten. Der Zusteller hat vor der Übergabe die Identität der antragstellenden Person durch Vorlage eines in Satz 1 genannten Lichtbildausweises zu überprüfen. Der Ausweishersteller informiert die Personalausweisbehörde über die erfolgte Übergabe des Personalausweises und des Sperrkennworts an die antragstellende Person.
+
+(3) Die antragstellende Person soll bei einem Verfahren nach Absatz 2 der Personalausweisbehörde eine E-Mail-Adresse mitteilen, sofern eine solche der Personalausweisbehörde noch nicht vorliegt. Die Personalausweisbehörde übermittelt diese E-Mail-Adresse an den Ausweishersteller, damit dieser die E-Mail-Adresse dem Zusteller übermittelt. Der Zusteller kündigt in diesem Fall der antragstellenden Person den Zeitraum der Übergabe per E-Mail an die hinterlegte E-Mail-Adresse an. Die Ankündigung darf ausschließlich die Anrede, den Hinweis auf die bevorstehende Zustellung des Personalausweises, den voraussichtlichen Zustellzeitpunkt sowie die Modalitäten der Zustellung nach Absatz 2 Satz 4 enthalten. Die E-Mail-Adresse darf nur für die Zwecke verwendet werden, für die sie gespeichert wurde, und ist bei der Personalausweisbehörde, beim Ausweishersteller und beim Zusteller unverzüglich nach der Übergabe des Personalausweises an die antragstellende Person zu löschen, sofern sie ausschließlich für das Verfahren nach Absatz 2 gespeichert wurde. Erfolgt eine Übergabe nicht, so findet Satz 5 mit der Maßgabe Anwendung, dass der Ausweishersteller und der Zusteller die E-Mail-Adresse unverzüglich nach der Hinterlegung des Personalausweises bei der zuständigen Personalausweisbehörde oder die Personalausweisbehörde diese unverzüglich nach der Ausgabe des Personalausweises an die antragstellende Person zu löschen haben.
 
 (4) Abweichend von Absatz 2 darf die Personalausweisbehörde im Ausland Personalausweise gemeinsam mit dem Sperrkennwort auch auf dem Postweg versenden, ohne dass der Zusteller die antragstellende Person identifiziert, sofern die Abholung des Personalausweises für die antragstellende Person nur unter unzumutbaren Umständen möglich wäre und der Wohnort in einem Staat liegt, in dem eine hinreichende Gewähr für eine ordnungsgemäße Übergabe besteht. Als unzustellbar zurückgesandte Personalausweise und Sperrkennwörter gibt die Personalausweisbehörde nach Maßgabe von Absatz 1 an die antragstellende Person aus.
 
@@ -316,7 +376,7 @@ Auf Antrag des Ausweisinhabers wird durch die Personalausweisbehörde entweder b
 
 (1) Kennt der Ausweisinhaber die ursprüngliche Geheimnummer nicht, kann die Personalausweisbehörde die Neusetzung der Geheimnummer durch den Ausweisinhaber einleiten. Die Personalausweisbehörde hat zuvor die Identität des Ausweisinhabers zu überprüfen. Durch technische und organisatorische Maßnahmen hat die Personalausweisbehörde sicherzustellen, dass niemand außer dem Ausweisinhaber Kenntnis von der Geheimnummer erlangt.
 
-(2) Ein Ausweisinhaber, der eine Meldeadresse im Inland hat, kann das Neusetzen der Geheimnummer auch durch Verwendung der Zugangsnummer und eines hierfür vom Ausweishersteller zur Verfügung gestellten elektronischen Formulars beantragen. Der Ausweishersteller schaltet die Funktion zum elektronischen Identitätsnachweis ab und versendet eine neue, zufällig generierte Geheimnummer in einem Brief an die im Chip gespeicherte Anschrift des Ausweisinhabers. Bei der Übergabe ist die Identität des Ausweisinhabers durch den Zusteller durch Vorlage des gültigen Personalausweises oder eines gültigen Reisepasses zu überprüfen. Nach Erhalt der neuen Geheimnummer meldet sich der Ausweisinhaber erneut beim Ausweishersteller unter Verwendung der Zugangsnummer an. Der Ausweishersteller schaltet die Funktion zum elektronischen Identitätsnachweis wieder ein und schreibt die neue, zufällig generierte Geheimnummer in den Chip. Der Ausweisinhaber ändert die neue, zufällig generierte Geheimnummer in eine selbst gewählte Geheimnummer. Der Ausweishersteller kann dem Ausweisinhaber auch die Möglichkeit eröffnen, eine neue Geheimnummer über ein sicheres elektronisches Verfahren festzulegen, wenn sich der Ausweisinhaber zuvor mit einem elektronischen Identifizierungsmittel, das auf dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 notifiziert oder zertifiziert worden ist, elektronisch identifiziert hat. Der Ausweishersteller ist berechtigt, die zur Durchführung des Verfahrens benötigten Daten zu verarbeiten, soweit dies zum Zweck der Neusetzung und Änderung der Geheimnummer erforderlich ist. Die Maßnahmen in den Sätzen 1 und 2 sowie 5, 7 bis 8 können vollständig durch automatische Einrichtungen vorgenommen werden.
+(2) Ein Ausweisinhaber, der eine Meldeadresse im Inland hat, kann das Neusetzen der Geheimnummer auch durch Verwendung der Zugangsnummer und eines hierfür vom Ausweishersteller zur Verfügung gestellten elektronischen Formulars beantragen. Der Ausweishersteller schaltet die Funktion zum elektronischen Identitätsnachweis ab und versendet eine neue, zufällig generierte Geheimnummer in einem Brief an die im Chip gespeicherte Anschrift des Ausweisinhabers. Bei der Übergabe ist die Identität des Ausweisinhabers durch den Zusteller durch Vorlage des gültigen Personalausweises oder eines gültigen Reisepasses zu überprüfen. Nach Erhalt der neuen Geheimnummer meldet sich der Ausweisinhaber erneut beim Ausweishersteller unter Verwendung der Zugangsnummer an. Der Ausweishersteller schaltet die Funktion zum elektronischen Identitätsnachweis wieder ein und schreibt die neue, zufällig generierte Geheimnummer in den Chip. Der Ausweisinhaber ändert die neue, zufällig generierte Geheimnummer in eine selbst gewählte Geheimnummer. Der Ausweishersteller kann dem Ausweisinhaber auch die Möglichkeit eröffnen, eine neue Geheimnummer über ein sicheres elektronisches Verfahren festzulegen, wenn sich der Ausweisinhaber zuvor mit einem elektronischen Identifizierungsmittel, das auf dem Sicherheitsniveau „hoch“ im Sinne des Artikels 8 Absatz 2 Buchstabe c der Verordnung (EU) Nr. 910/2014 anerkannt worden ist, elektronisch identifiziert hat. Der Ausweishersteller ist berechtigt, die zur Durchführung des Verfahrens benötigten Daten zu verarbeiten, soweit dies zum Zweck der Neusetzung und Änderung der Geheimnummer erforderlich ist. Die Maßnahmen in den Sätzen 1 und 2 sowie 5, 7 bis 8 können vollständig durch automatische Einrichtungen vorgenommen werden.
 
 (3) Die antragstellende Person kann bei der Nutzung des elektronischen Formulars des Ausweisherstellers eine gültige E-Mail-Adresse mitteilen. Der Ausweishersteller ist berechtigt, diese E-Mail-Adresse zum Zwecke der Information über den Status des Antrages sowie über den Status des Versands des Briefes zu verarbeiten und dem Zusteller zu übermitteln. Der Zusteller kündigt in diesem Fall der antragstellenden Person den Zeitraum der voraussichtlichen Übergabe des PIN-Rücksetzbriefes per E-Mail an die hinterlegte E-Mail-Adresse an. Die Ankündigung darf ausschließlich die Anrede, den Hinweis auf die bevorstehende Zustellung des PIN-Rücksetzbriefes, den voraussichtlichen Zustellzeitpunkt sowie die Modalitäten der Zustellung nach Absatz 2 Satz 3 enthalten. Die E-Mail-Adresse darf nur für die Zwecke verwendet werden, für die sie gespeichert wurde, und ist beim Ausweishersteller und beim Zusteller unverzüglich nach der Übergabe des Briefes an die antragstellende Person zu löschen. Erfolgt eine Übergabe nicht, so ist zu gewährleisten, dass der Ausweishersteller und der Zusteller die E-Mail-Adresse unverzüglich zu löschen haben.
 
@@ -418,7 +478,11 @@ Der Sperrlistenbetreiber hat die technischen und organisatorischen Vorkehrungen 
 
 (1) Der Antrag auf Erteilung einer Berechtigung nach § 21 Absatz 2 des Personalausweisgesetzes oder der Antrag auf Erteilung einer Vor-Ort-Berechtigung nach § 21a des Personalausweisgesetzes muss folgende Angaben enthalten:
 
-1. Angaben, die zur Feststellung der Identität von juristischen und natürlichen Personen notwendig sind, a)bei natürlichen Personen insbesondere der Familienname, die Vornamen, der Tag und der Ort der Geburt sowie die Anschrift der Hauptwohnung,b)bei juristischen Personen insbesondere der Name, die Anschrift des Sitzes, die Rechtsform und die Bevollmächtigten; außerdem ist in diesem Fall eine Kopie des Handelsregisterauszugs oder der Errichtungsurkunde beizufügen; bei natürlichen Personen insbesondere der Familienname, die Vornamen, der Tag und der Ort der Geburt sowie die Anschrift der Hauptwohnung, bei juristischen Personen insbesondere der Name, die Anschrift des Sitzes, die Rechtsform und die Bevollmächtigten; außerdem ist in diesem Fall eine Kopie des Handelsregisterauszugs oder der Errichtungsurkunde beizufügen;
+1. Angaben, die zur Feststellung der Identität von juristischen und natürlichen Personen notwendig sind,
+
+a) bei natürlichen Personen insbesondere der Familienname, die Vornamen, der Tag und der Ort der Geburt sowie die Anschrift der Hauptwohnung,
+
+b) bei juristischen Personen insbesondere der Name, die Anschrift des Sitzes, die Rechtsform und die Bevollmächtigten; außerdem ist in diesem Fall eine Kopie des Handelsregisterauszugs oder der Errichtungsurkunde beizufügen;
 
 2. Kontaktdaten, insbesondere die telefonische oder elektronische Erreichbarkeit;
 
@@ -426,7 +490,13 @@ Der Sperrlistenbetreiber hat die technischen und organisatorischen Vorkehrungen 
 
 4. eine kurze Beschreibung des Diensteanbieters und seiner Tätigkeitsfelder sowie die Angabe der Unternehmenswebsite, soweit vorhanden;
 
-5. eine kurze Beschreibung des dem Antrag zu Grunde liegenden Interesses an einer Berechtigung; darzulegen ist, welche Funktion a)im Falle eines Antrages auf Erteilung einer Berechtigung nach § 21 Absatz 2 des Personalausweisgesetzes der elektronische Identitätsnachweis oderb)im Falle eines Antrages auf Erteilung einer Vor-Ort-Berechtigung nach § 21a des Personalausweisgesetzes das Vor-Ort-Auslesenim Rahmen der behördlichen Aufgabenwahrnehmung oder der vorgesehenen Geschäftszwecke der antragstellenden Person erfüllen soll; im Falle eines Antrages auf Erteilung einer Berechtigung nach § 21 Absatz 2 des Personalausweisgesetzes der elektronische Identitätsnachweis oder im Falle eines Antrages auf Erteilung einer Vor-Ort-Berechtigung nach § 21a des Personalausweisgesetzes das Vor-Ort-Auslesen
+5. eine kurze Beschreibung des dem Antrag zu Grunde liegenden Interesses an einer Berechtigung; darzulegen ist, welche Funktion
+
+a) im Falle eines Antrages auf Erteilung einer Berechtigung nach § 21 Absatz 2 des Personalausweisgesetzes der elektronische Identitätsnachweis oder
+
+b) im Falle eines Antrages auf Erteilung einer Vor-Ort-Berechtigung nach § 21a des Personalausweisgesetzes das Vor-Ort-Auslesen
+
+im Rahmen der behördlichen Aufgabenwahrnehmung oder der vorgesehenen Geschäftszwecke der antragstellenden Person erfüllen soll;
 
 6. die Angabe der Datenkategorien nach § 18 Absatz 3 des Personalausweisgesetzes, auf die die antragstellende Person zugreifen möchte;
 
@@ -568,31 +638,69 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — Muster des Personalausweises
 
+(Fundstelle: BGBl. 2024 I Nr. 125; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
 Vorderseite
 
+[Abbildung: siehe amtliche Fassung]
+
 Rückseite
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 1a — Muster des Aufklebers zur Anschriftenänderung des Personalausweises
 
+(Fundstelle: BGBl. I 2021, 3691; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 1b — Muster des Aufklebers zur Anschriftenänderung des Personalausweises nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes
+
+(Fundstelle: BGBl. I 2021, 3691; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
 
 ### Anlage 1c — Muster des Aufklebers mit Brailleschrift für den Personalausweis und die eID-Karte
 
+(Fundstelle: BGBl. I 2021, 3692; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 2 — Muster des vorläufigen Personalausweises
+
+(Fundstelle: BGBl. I 2020, 2754; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Vorderseite
 
+[Abbildung: siehe amtliche Fassung]
+
 Rückseite
+
+[Abbildung: siehe amtliche Fassung]
 
 Muster des Aufklebers zur Anschriftenänderung des vorläufigen Personalausweises
 
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 2a — Muster des Ersatz-Personalausweises
+
+(Fundstelle: BGBl. I 2015, 1102; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Vorderseite
 
+[Abbildung: siehe amtliche Fassung]
+
 Rückseite
 
+[Abbildung: siehe amtliche Fassung]
+
 ### Anlage 3
+
+(Fundstelle: BGBl. I 2010, 1471 - 1474; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Abschnitt 1
+
+Formale Anforderungen an die Einträge in Ausweisen im Sinne des § 2 Absatz 1 des Personalausweisgesetzes
 
 Vorbemerkung:
 
@@ -606,7 +714,17 @@ Vorbemerkung:
 
 5. In den Datenfeldern „Name“ (Familienname und Geburtsname) sowie „Vornamen“ sind alle Namensbestandteile komplett darzustellen, soweit dies technisch entsprechend der nachstehenden Tabelle umsetzbar ist.
 
-6. Grundsätzlich sind alle Einträge in den Ausweisen in der Schriftgröße 1 gemäß der nachstehenden Tabelle vorzunehmen. Wird in einem Datenfeld die zur Verfügung stehende Zeichenzahl in der Schriftgröße 1 überschritten, sind sämtliche Zeichen des entsprechenden Datenfeldes in Schriftgröße 2 einzutragen. Sollte auch unter Ausnutzung der Schriftgröße 2 die nach Maßgabe der nachstehenden Tabelle maximal zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) – unter Ausnutzung der maximal zur Verfügung stehenden Zeichenzahl – entsprechend gekürzt vorzunehmen. Bei dem vorläufigen Personalausweis und bei dem Ersatz-Personalausweis ist im Datenfeld „Name“ der Eintrag gemäß den Vorgaben der nachstehenden Tabelle in der Schriftgröße 1 und 2 im Fettdruck zulässig. Einträge in den sonstigen Datenfeldern sind nur in der Schriftgröße 1 zulässig. Sollte unter Ausnutzung dieser Schriftgrößen die zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) entsprechend gekürzt vorzunehmen. Unterschiedliche Schriftgrößen innerhalb eines Datenfeldes sind unzulässig. Bei der Personalisierung des Aufklebers zur Änderung der Anschrift auf dem Personalausweis ist die Seriennummer in der Schriftgröße 3 einzutragen. Die Eintragungen zur Postleitzahl, zum Wohnort sowie zur Straße und Hausnummer sind in der Schriftgröße 3 im Fettsatz vorzunehmen.
+6. Grundsätzlich sind alle Einträge in den Ausweisen in der Schriftgröße 1 gemäß der nachstehenden Tabelle vorzunehmen.
+
+Wird in einem Datenfeld die zur Verfügung stehende Zeichenzahl in der Schriftgröße 1 überschritten, sind sämtliche Zeichen des entsprechenden Datenfeldes in Schriftgröße 2 einzutragen.
+
+Sollte auch unter Ausnutzung der Schriftgröße 2 die nach Maßgabe der nachstehenden Tabelle maximal zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) – unter Ausnutzung der maximal zur Verfügung stehenden Zeichenzahl – entsprechend gekürzt vorzunehmen.
+
+Bei dem vorläufigen Personalausweis und bei dem Ersatz-Personalausweis ist im Datenfeld „Name“ der Eintrag gemäß den Vorgaben der nachstehenden Tabelle in der Schriftgröße 1 und 2 im Fettdruck zulässig. Einträge in den sonstigen Datenfeldern sind nur in der Schriftgröße 1 zulässig. Sollte unter Ausnutzung dieser Schriftgrößen die zur Verfügung stehende Zeichenzahl nicht ausreichen, sind die Einträge des Datenfeldes (zum Beispiel Vornamen) entsprechend gekürzt vorzunehmen.
+
+Unterschiedliche Schriftgrößen innerhalb eines Datenfeldes sind unzulässig.
+
+Bei der Personalisierung des Aufklebers zur Änderung der Anschrift auf dem Personalausweis ist die Seriennummer in der Schriftgröße 3 einzutragen. Die Eintragungen zur Postleitzahl, zum Wohnort sowie zur Straße und Hausnummer sind in der Schriftgröße 3 im Fettsatz vorzunehmen.
 
 7. Sofern neben dem Familiennamen auch ein Geburtsname vorhanden ist, ist der Geburtsname in einer eigenen Zeile einzutragen. Bei vorläufigen Personalausweisen und Ersatz-Personalausweisen ist dem Geburtsnamen die Zeichenfolge „GEB.“ unter Hinzufügung eines Leerzeichens voranzustellen.
 
@@ -616,10 +734,91 @@ Vorbemerkung:
 
 10. Das Lichtbild, das von der antragstellenden Person in den Abmaßen 35 x 45 mm vorzulegen ist, ist bei der Personalisierung im vorläufigen Personalausweis verkleinert mit den Abmessungen 29 x 37 mm darzustellen.
 
+| Datenfelder | Anzahl der zur Verfügung stehenden Zeichen |  |
+| --- | --- | --- |
+| Schriftgröße 1 Schriftfont des Ausweisherstellers: (2 mm) UnicodeDoc: 2,4 mm | Schriftgröße 2 Schriftfont des Ausweisherstellers: (1,3 mm) UnicodeDoc: 2 mm |  |
+| Name (Familienname und Geburtsname) | 26 Zeichen pro Zeile; 2 Zeilen (insgesamt 52 Zeichen) | 40 Zeichen pro Zeile; 3 Zeilen (insgesamt 120 Zeichen) |
+| Vornamen | 26 Zeichen pro Zeile; 1 Zeile (insgesamt 26 Zeichen) | 40 Zeichen pro Zeile; 2 Zeilen (insgesamt 80 Zeichen) |
+| Tag der Geburt | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Ort der Geburt | 26 Zeichen pro Zeile; 1 Zeile (insgesamt 26 Zeichen) | 40 Zeichen pro Zeile; 2 Zeilen (insgesamt 80 Zeichen) |
+| Staatsangehörigkeit | 7 Zeichen pro Zeile; 1 Zeile (insgesamt 7 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Gültig bis (letzter Tag der Gültigkeitsdauer) | 10 Zeichen pro Zeile; 1 Zeile (insgesamt 10 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Wohnort | 25 Zeichen pro Zeile; 2 Zeilen (insgesamt 50 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Straße und Hausnummer | 25 Zeichen pro Zeile; 2 Zeilen (insgesamt 50 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Größe | 3 Zeichen pro Zeile; 1 Zeile (insgesamt 3 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Farbe der Augen | 19 Zeichen pro Zeile; 1 Zeile (insgesamt 19 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+| Doktorgrad | 20 Zeichen pro Zeile; 1 Zeile (insgesamt 20 Zeichen) | 31 Zeichen pro Zeile; 1 Zeile (insgesamt 32 Zeichen) |
+| Ordens- und Künstlername | 20 Zeichen pro Zeile; 1 Zeile (insgesamt 20 Zeichen) | 31 Zeichen pro Zeile; 1 Zeile (insgesamt 32 Zeichen) |
+| ausstellende Behörde | 19 Zeichen pro Zeile; 2 Zeilen (insgesamt 38 Zeichen) | 28 Zeichen pro Zeile; 3 Zeilen (insgesamt 84 Zeichen) |
+| Tag der Ausstellung | 8 Zeichen pro Zeile; 1 Zeile (insgesamt 8 Zeichen) | Einträge in Schriftgröße 2 sind unzulässig |
+
+| Datenfelder – der Aufkleber für Anschriftänderungen | Anzahl der zur Verfügung stehenden Zeichen |
+| --- | --- |
+| Schriftgröße 3 UnicodeDoc: 1,5 mm |  |
+| Anschrift | 25 Zeichen pro Zeile; 4 Zeilen (insgesamt 100 Zeichen) |
+| Seriennummer | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) |
+
+| Datenfelder des Aufklebers für Anschriftenänderungen nach elektronischer Anmeldung nach § 23a des Bundesmeldegesetzes | Anzahl der zur Verfügung stehenden Zeichen |
+| --- | --- |
+| Schriftgröße 3 UnicodeDoc: 1,5 mm |  |
+| Anschrift | 22 Zeichen pro Zeile, 4 Zeilen (insgesamt 88 Zeichen) |
+| Seriennummer | 9 Zeichen pro Zeile; 1 Zeile (insgesamt 9 Zeichen) |
+
+Abschnitt 2 (zu § 7 Absatz 3)
+
+Anforderungen an das Lichtbild für den Ausweis im Sinne des § 2 Absatz 1 des Personalausweisgesetzes
+
+| [Abbildung: siehe amtliche Fassung] | Das Foto zeigt das Gesicht von der Kinnspitze bis zum oberen Kopfende. Beide Gesichtshälften sind deutlich erkennbar. Das Gesicht nimmt 70 bis 80 % der Höhe des Fotos ein. |  |  |  |
+| --- | --- | --- | --- | --- |
+| [Abbildung: siehe amtliche Fassung] | Ausleuchtung Das Gesicht ist an allen Stellen gleichmäßig ausgeleuchtet und reflektiert nicht. Rote Augen sind zu vermeiden. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Schlagschatten | Zu dunkel | Reflexion im Gesicht |  |  |
+| [Abbildung: siehe amtliche Fassung] | Kopfposition Der Kopf ist mittig im Foto positioniert und gerade. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Kopfneigung zur Seite | Nach unten oder oben | Nicht zentriert |  |  |
+| [Abbildung: siehe amtliche Fassung] | Schärfe und Kontrast Das Gesicht ist in allen Bereichen scharf abgebildet und kontrastreich. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Schärfe unzureichend | Mangelnder Kontrast (zu dunkel) | Mangelnder Kontrast (zu hell) |  |  |
+| [Abbildung: siehe amtliche Fassung] | Hintergrund Der schattenfreie Hintergrund ist einfarbig und bildet zum Gesicht sowie zu den Haaren einen deutlichen Kontrast. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Hintergrund mit Muster | Hintergrund ohne Kontrast | Hintergrund mit Schatten |  |  |
+| [Abbildung: siehe amtliche Fassung] | Fotoqualität Die Farben und insbesondere der Hautton werden auf dem Foto realitätsgetreu wiedergegeben. Digitale Fotos liegen in Farbe vor. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Mit Retuschen/Filter | Weichzeichen | Zu geringe Auflösung |  |  |
+| [Abbildung: siehe amtliche Fassung] | Gesichtsausdruck Der Gesichtsausdruck ist neutral. Der Blick ist geradeaus in die Kamera gerichtet und der Mund geschlossen. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Lachen, Mund offen | Augen zu, zusammengekniffen | Grimasse |  |  |
+| [Abbildung: siehe amtliche Fassung] | Sichtbarkeit der Augen Die Augen sind klar und deutlich erkennbar. Sie sind nicht verdeckt. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Brillenrahmen verdeckt Augen | Haare verdecken die Augen, Rote-Augen-Effekt | Brillengläser zu dunkel, Spiegelung |  |  |
+| [Abbildung: siehe amtliche Fassung] | Kopfbedeckung Kopfbedeckungen sind nur aus religiösen Gründen zulässig. In diesen Fällen gilt: Das Gesicht ist von der unteren Kinnkante bis zur Stirn sichtbar. Schatten auf dem Gesicht sind nicht erkennbar. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Mütze | Burka | Gesicht nicht ausreichend sichtbar |  |  |
+| [Abbildung: siehe amtliche Fassung] | Kinder Das Gesicht nimmt 50 bis 80 % der Höhe des Fotos ein. Bis zum vollendeten 10. Lebensjahr sind im Übrigen kleinere Abweichungen zulässig. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Kopfbedeckung | Gegenstand im Bild | Grimasse |  |  |
+| [Abbildung: siehe amtliche Fassung] | (Klein-)Kinder und Babys Es handelt sich um eine Frontalaufnahme. Bis zum vollendeten 6. Lebensjahr sind auf dem Foto weitere Ausnahmen in der Kopfposition, im Gesichtsausdruck und bei der Sichtbarkeit der Augen zulässig. | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| Kopf zu groß | Zweite Person, Gegenstand im Hintergrund | Keine Frontalaufnahme |  |  |
+
+Die Schriftgröße ist am Großbuchstaben E auszurichten.
+
+Gilt nur für den Personalausweis.
+
 ### Anlage 3a — Muster der eID-Karte
+
+(Fundstelle: BGBl. I 2020, 2200; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Vorderseite
 
 Rückseite
 
 ### Anlage 4 — Übersicht über die zu zertifizierenden Systemkomponenten
+
+(Fundstelle: BGBl. I 2010, 1476; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+| Nr. | Bezeichnung der Systemkomponente | Verpflichtung/Option |
+| --- | --- | --- |
+| 1 | Chip auf der Ausweiskarte (Hard- und Software) | Verpflichtung für den Ausweishersteller |
+| 2 | Hardware zur Erfassung und Echtheitsbewertung von Fingerabdrücken | Verpflichtung für die Anbieter dieser Geräte Verpflichtung für den Ausweishersteller Verpflichtung für die Personalausweisbehörden |
+| 3 | Software zur Erfassung, Echtheitsbewertung und Qualitätssicherung des Lichtbildes und der Fingerabdrücke | Verpflichtung für den Ausweishersteller Verpflichtung für die Personalausweisbehörden |
+| 4 | (weggefallen) |  |
+| 5 | Erfassungsstation zur Fertigung des Lichtbildes | Verpflichtung für die Personalausweisbehörden, die das Lichtbild gemäß §§ 6a, 7 Absatz 1 Satz 3 selbst fertigen oder für Dienstleister, die Lichtbildaufnahmegeräte im Sinne des § 5a Absatz 2 Nummer 2 verwenden |
+| 6 | Modul für die Datenübermittlung von den Personalausweisbehörden an den Ausweishersteller | Verpflichtung für den Ausweishersteller Verpflichtung für die Personalausweisbehörden |
+| 7 | Modul zur Sicherung der Authentizität und Vertraulichkeit der Antragsdaten | Verpflichtung für den Ausweishersteller Verpflichtung für die Personalausweisbehörden |
+| 8 | Änderungs- und Visualisierungmodul für den Änderungs- und Visualisierungsdienst in den Personalausweisbehörden | Verpflichtung für den Ausweishersteller Verpflichtung für die Personalausweisbehörden |
+| 9 | Kartenlesegeräte für die Nutzung im Rahmen des § 18 des Personalausweisgesetzes | Optionale Durchführung durch den Anbieter dieser Geräte. |
+| 10 | eID-Client | Optionale Durchführung durch den Anbieter dieser Software. Empfehlung des Einsatzes zertifizierter Software an den Ausweisinhaber |
+| 11 | Hard- und Software zur Durchführung des elektronischen Identitätsnachweises oder des Vor-Ort-Auslesens bei den Diensteanbietern oder ihrer Auftragnehmer (eID-Server) | Verpflichtung für den Diensteanbieter oder dessen Auftragnehmer |
+| 12 | Hard- und Software zum Betrieb der Cloud | Verpflichtung für den Cloudanbieter |
+| 13 | Software zur Verschlüsselung und Übertragung der Lichtbilder von Dienstleistern an die Cloud | Verpflichtung für die Softwarehersteller |

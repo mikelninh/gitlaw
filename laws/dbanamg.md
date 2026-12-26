@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 2. Dezember 1993 zwischen der Bundesrepublik
-Deutschland und der Republik Namibia zur Vermeidung der Doppelbesteuerung auf
-dem Gebiet der Steuern vom Einkommen und vom Vermögen
+# Gesetz zu dem Abkommen vom 2. Dezember 1993 zwischen der Bundesrepublik Deutschland und der Republik Namibia zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
 
 **Abkürzung:** DBANAMG
 **Ausfertigungsdatum:** 1994-08-09

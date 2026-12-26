@@ -2,7 +2,8 @@
 
 **Abkürzung:** FernUSG
 **Ausfertigungsdatum:** 1976-08-24
-**Stand:** Neugefasst durch Bek. v. 4.12.2000 I 1670;
+**Stand:** zuletzt geändert durch Art. 3 G v. 10.8.2021 I 3483
+**Hinweis:** Neugefasst durch Bek. v. 4.12.2000 I 1670;
 
 ---
 
@@ -37,6 +38,8 @@
 3. den Ausschluss oder die Beschränkung von Schadensersatzansprüchen,
 
 4. den Verzicht des Teilnehmers auf das Recht, im Falle der Abtretung der Ansprüche des Veranstalters an einen Dritten Einwendungen, die zur Zeit der Abtretung der Forderung gegen den Veranstalter begründet waren, dem neuen Gläubiger entgegenzusetzen.
+
+Ebenfalls unwirksam ist eine Vereinbarung, durch die sich der Teilnehmer im Zusammenhang mit dem Abschluss des Fernunterrichtsvertrags verpflichtet, Waren zu erwerben oder den Gebrauch von Sachen oder Dienst- oder Werkleistungen in Anspruch zu nehmen, deren Erwerb oder deren Inanspruchnahme nicht den Zielen des Fernunterrichtsvertrags dient.
 
 ### § 3 — Form und Inhalt des Fernunterrichtsvertrags
 
@@ -116,6 +119,8 @@ Von den §§ 2 bis 9 kann nicht zum Nachteil des Teilnehmers abgewichen werden.
 
 4. die Ausgestaltung der vom Veranstalter vorgesehenen Vertragsbedingungen den gesetzlichen Anforderungen nicht entspricht.
 
+Das Landesrecht kann weitere Versagungsgründe vorsehen und die näheren Einzelheiten über Inhalt und Umfang der Versagungsgründe nach Satz 1 bestimmen.
+
 (3) Ein Fernlehrgang, dessen Lehrmaterial noch nicht vollständig vorliegt, soll vorläufig zugelassen werden, wenn
 
 1. eine auf das Lehrgangsziel hinführende Lehrgangsplanung abgeschlossen ist,
@@ -125,6 +130,8 @@ Von den §§ 2 bis 9 kann nicht zum Nachteil des Teilnehmers abgewichen werden.
 3. der Veranstalter auf Grund seiner bisherigen Tätigkeit als Veranstalter oder auf Grund einer anderen Tätigkeit Gewähr dafür bietet, dass das Fernlehrmaterial den gesetzlichen Anforderungen entsprechend innerhalb angemessener Zeit fertiggestellt sein wird, und
 
 4. keine Versagungsgründe nach Absatz 2 Satz 1 Nr. 3 und 4 vorliegen.
+
+Die vorläufige Zulassung wird unter der Bedingung erteilt, dass das restliche Fernlehrmaterial innerhalb zu bestimmender Fristen vorgelegt wird; die Fristen sind so zu bestimmen, dass eine ordnungsgemäße Durchführung des Fernlehrgangs gewährleistet ist.
 
 (4) Die Zulassung kann befristet, unter Bedingungen erteilt und mit Auflagen verbunden werden, die dem Schutz des Teilnehmers und der ordnungsgemäßen Durchführung dieses Gesetzes durch die zuständige Behörde dienen. Nachträgliche Auflagen sind zulässig. Änderungen der tatsächlichen Umstände, die für die Zulassung maßgebend sind, hat der Veranstalter unverzüglich mitzuteilen.
 
@@ -174,12 +181,13 @@ Der Veranstalter oder seine Beauftragten dürfen zum Zweck der Werbung oder der 
 
 2. nach Erhalt des Informationsmaterials schriftlich darum gebeten haben.
 
+Für eine Beratung nach Satz 1 sollen der Veranstalter oder seine Beauftragten die erforderliche Eignung besitzen.
+
 ### § 18 — Ergänzende Fernlehrgänge
 
 Auf Fernlehrgänge, deren Lehrgangsziel ausschließlich in der unselbständigen Ergänzung anderer, in sich abgeschlossener selbständiger Bildungsangebote besteht und die sich nur zu einer Nutzung in Verbindung mit anderen Bildungsangeboten eignen, finden die §§ 12 bis 14, 16 und 17 keine Anwendung. Der Vertrieb dieser Fernlehrgänge ist der zuständigen Behörde anzuzeigen.
 
-## 3. Abschnitt: Organisation; Auskunftspflicht;
-Ordnungswidrigkeiten
+## 3. Abschnitt: Organisation; Auskunftspflicht; Ordnungswidrigkeiten
 
 ### § 19 — Zentralstelle; Zulassungsentscheidung
 
@@ -203,7 +211,11 @@ Ordnungswidrigkeiten
 
 2. entgegen § 12 Abs. 1 Satz 4 den Vertrieb eines Fernlehrgangs, der nach Inhalt und Ziel ausschließlich der Freizeitgestaltung oder der Unterhaltung dient, oder entgegen § 18 Satz 2 den Vertrieb eines ergänzenden Fernlehrgangs nach § 18 Satz 1 nicht anzeigt,
 
-3. a)entgegen § 16 Abs. 1 als Veranstalter Informationsmaterial übermittelt, das keinen vollständigen Überblick über die Vertragsbedingungen und die Anforderungen an den Teilnehmer gibt,b)entgegen § 16 Abs. 2 als Veranstalter in dem Informationsmaterial nicht deutlich kennzeichnet, dass der Fernlehrgang nur vorläufig zugelassen ist,c)entgegen § 16 Abs. 3 als Veranstalter die Anerkennung eines unentgeltlichen berufsbildenden Fernlehrgangs nach § 15 Abs. 1 zur geschäftlichen Werbung für Fernlehrgänge verwendet, entgegen § 16 Abs. 1 als Veranstalter Informationsmaterial übermittelt, das keinen vollständigen Überblick über die Vertragsbedingungen und die Anforderungen an den Teilnehmer gibt, entgegen § 16 Abs. 2 als Veranstalter in dem Informationsmaterial nicht deutlich kennzeichnet, dass der Fernlehrgang nur vorläufig zugelassen ist, entgegen § 16 Abs. 3 als Veranstalter die Anerkennung eines unentgeltlichen berufsbildenden Fernlehrgangs nach § 15 Abs. 1 zur geschäftlichen Werbung für Fernlehrgänge verwendet,
+3. a) entgegen § 16 Abs. 1 als Veranstalter Informationsmaterial übermittelt, das keinen vollständigen Überblick über die Vertragsbedingungen und die Anforderungen an den Teilnehmer gibt,
+
+b) entgegen § 16 Abs. 2 als Veranstalter in dem Informationsmaterial nicht deutlich kennzeichnet, dass der Fernlehrgang nur vorläufig zugelassen ist,
+
+c) entgegen § 16 Abs. 3 als Veranstalter die Anerkennung eines unentgeltlichen berufsbildenden Fernlehrgangs nach § 15 Abs. 1 zur geschäftlichen Werbung für Fernlehrgänge verwendet,
 
 4. entgegen § 17 Satz 1 zum Zweck der Werbung, Beratung oder des Vertragsabschlusses Personen aufsucht, oder
 
@@ -211,8 +223,7 @@ Ordnungswidrigkeiten
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nr. 1, 3 und 4 mit einer Geldbuße bis zu 10 000 Euro, in den Fällen des Absatzes 1 Nr. 2 und 5 mit einer Geldbuße bis zu 1 000 Euro geahndet werden.
 
-## 4. Abschnitt: Übergangsvorschriften; Änderung von
-Bundesgesetzen; Schlussvorschriften
+## 4. Abschnitt: Übergangsvorschriften; Änderung von Bundesgesetzen; Schlussvorschriften
 
 ### § 22
 

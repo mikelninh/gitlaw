@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im fachtheoretischen
-Teil der Meisterprüfung für das Geigenbauer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Geigenbauer-Handwerk
 
 **Abkürzung:** GeigbMstrV
 **Ausfertigungsdatum:** 1998-01-26
@@ -15,6 +13,8 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 ## 1. Abschnitt: Berufsbild
 
 ### § 1 — Berufsbild
+
+(1) Dem Geigenbauer-Handwerk sind folgende Tätigkeiten zuzurechnen: Entwurf, Herstellung, Instandhaltung und Restaurierung von Streichinstrumenten, insbesondere von Geigen, Bratschen, Celli, Kontrabässen und Gamben.
 
 (2) Dem Geigenbauer-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -78,11 +78,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 30. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -136,20 +134,45 @@ Prüfung (Teil I)
 
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
-(Teil II)
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Verschnittberechnungen, b)Mensuren, c)Flächen-, Längen-, Gewichts-, Volumen- und Körperberechnungen; Verschnittberechnungen, Mensuren, Flächen-, Längen-, Gewichts-, Volumen- und Körperberechnungen;
+1. Technische Mathematik:
 
-2. Fachtechnologie:a)Instandhaltung und Restaurierung von Streichinstrumenten, b)berufsbezogene Physik, insbesondere Akustik und Statik, c)Arten und Eigenschaften von Saiten, d)Arten und Eigenschaften von Streichbögen, e)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; Instandhaltung und Restaurierung von Streichinstrumenten, berufsbezogene Physik, insbesondere Akustik und Statik, Arten und Eigenschaften von Saiten, Arten und Eigenschaften von Streichbögen, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+a) Verschnittberechnungen,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Werk- und Hilfsstoffe;
+b) Mensuren,
 
-4. Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:a)Stilkunde, b)Musik- und Musikinstrumentengeschichte, insbesondere der Streichinstrumente, c)Musiktheorie; Stilkunde, Musik- und Musikinstrumentengeschichte, insbesondere der Streichinstrumente, Musiktheorie;
+c) Flächen-, Längen-, Gewichts-, Volumen- und Körperberechnungen;
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+2. Fachtechnologie:
+
+a) Instandhaltung und Restaurierung von Streichinstrumenten,
+
+b) berufsbezogene Physik, insbesondere Akustik und Statik,
+
+c) Arten und Eigenschaften von Saiten,
+
+d) Arten und Eigenschaften von Streichbögen,
+
+e) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Werk- und Hilfsstoffe;
+
+4. Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:
+
+a) Stilkunde,
+
+b) Musik- und Musikinstrumentengeschichte, insbesondere der Streichinstrumente,
+
+c) Musiktheorie;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

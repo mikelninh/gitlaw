@@ -1,5 +1,4 @@
-# Gesetz zur Regelung der Altschulden
-für gesellschaftliche Einrichtungen
+# Gesetz zur Regelung der Altschulden für gesellschaftliche Einrichtungen
 
 **Abkürzung:** ARG
 **Ausfertigungsdatum:** 1997-03-06

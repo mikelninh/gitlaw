@@ -3,6 +3,7 @@
 **Abkürzung:** ATA-OTA-APrV
 **Ausfertigungsdatum:** 2020-11-04
 **Stand:** Geändert durch Art. 8z6 G v. 12.12.2023 I Nr. 359
+**Hinweis:** Änderung durch Art. 3 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -92,13 +93,19 @@ Ab dem zweiten Ausbildungsdrittel hat die oder der Auszubildende in der praktisc
 
 (1) Zur Praxisanleitung geeignet ist eine Person, die
 
-1. über die Erlaubnis zum Führen der Berufsbezeichnung a)nach § 1 Absatz 1, § 2 Absatz 1 oder § 69 Absatz 1 oder 3 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes verfügt oderb)nach § 1, § 58 Absatz 1 oder 2 oder nach § 64 des Pflegeberufegesetzes verfügt und eine Fachweiterbildung für den Operationsdienst oder eine Fachweiterbildung für die Intensivpflege und Anästhesie, für die Anästhesie oder eine gleichwertige Fachweiterbildung erfolgreich absolviert hat, nach § 1 Absatz 1, § 2 Absatz 1 oder § 69 Absatz 1 oder 3 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes verfügt oder nach § 1, § 58 Absatz 1 oder 2 oder nach § 64 des Pflegeberufegesetzes verfügt und eine Fachweiterbildung für den Operationsdienst oder eine Fachweiterbildung für die Intensivpflege und Anästhesie, für die Anästhesie oder eine gleichwertige Fachweiterbildung erfolgreich absolviert hat,
+1. über die Erlaubnis zum Führen der Berufsbezeichnung
+
+a) nach § 1 Absatz 1, § 2 Absatz 1 oder § 69 Absatz 1 oder 3 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes verfügt oder
+
+b) nach § 1, § 58 Absatz 1 oder 2 oder nach § 64 des Pflegeberufegesetzes verfügt und eine Fachweiterbildung für den Operationsdienst oder eine Fachweiterbildung für die Intensivpflege und Anästhesie, für die Anästhesie oder eine gleichwertige Fachweiterbildung erfolgreich absolviert hat,
 
 2. über Berufserfahrung in dem jeweiligen Berufsfeld von mindestens einem Jahr verfügt,
 
 3. eine berufspädagogische Zusatzqualifikation im Umfang von mindestens 300 Stunden absolviert hat und
 
 4. kontinuierlich berufspädagogische Fortbildungen im Umfang von mindestens 24 Stunden jährlich absolviert.
+
+Die Länder können den Zeitraum, in dem die berufspädagogischen Fortbildungen nach Satz 1 Nummer 4 zu absolvieren sind, auf bis zu drei Jahre verlängern. Der Stundenumfang ist entsprechend zu erhöhen.
 
 (2) Zur Praxisanleitung geeignet ist auch eine Person, die
 
@@ -107,6 +114,8 @@ Ab dem zweiten Ausbildungsdrittel hat die oder der Auszubildende in der praktisc
 2. über Berufserfahrung in dem jeweiligen Berufsfeld von mindestens einem Jahr verfügt und
 
 3. kontinuierlich berufspädagogische Fortbildungen im Umfang von mindestens 24 Stunden jährlich absolviert.
+
+Die Länder können den Zeitraum, in dem die berufspädagogischen Fortbildungen nach Satz 1 Nummer 3 zu absolvieren sind, auf bis zu drei Jahre verlängern. Der Stundenumfang ist entsprechend zu erhöhen.
 
 (3) Während der praktischen Ausbildung im ambulanten Kontext gemäß den Anlagen 2 und 4 kann die Praxisanleitung nach § 16 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes auch durch qualifizierte Fachkräfte der ambulanten Einrichtung, die nicht über eine Qualifikation nach Absatz 1 oder 2 verfügen, sichergestellt werden.
 
@@ -158,7 +167,11 @@ Die staatliche Prüfung besteht aus
 
 2. der Schulleiterin oder dem Schulleiter oder einem für die Ausbildung zuständigen Mitglied der Schulleitung,
 
-3. mindestens drei Fachprüferinnen und Fachprüfern, von denen a)mindestens zwei Personen schulische Fachprüferinnen und Fachprüfer sein müssen undb)mindestens eine Person eine praktische Fachprüferin oder ein praktischer Fachprüfer sein muss. mindestens zwei Personen schulische Fachprüferinnen und Fachprüfer sein müssen und mindestens eine Person eine praktische Fachprüferin oder ein praktischer Fachprüfer sein muss.
+3. mindestens drei Fachprüferinnen und Fachprüfern, von denen
+
+a) mindestens zwei Personen schulische Fachprüferinnen und Fachprüfer sein müssen und
+
+b) mindestens eine Person eine praktische Fachprüferin oder ein praktischer Fachprüfer sein muss.
 
 (2) Zur schulischen Fachprüferin oder zum schulischen Fachprüfer darf nur bestellt werden, wer an der Schule unterrichtet.
 
@@ -200,11 +213,23 @@ Die oder der Vorsitzende hat das Recht, an den einzelnen Teilen der staatlichen 
 
 (2) Die Zulassung zur staatlichen Prüfung wird erteilt, wenn
 
-1. die folgenden Nachweise vorliegen: a)ein Identitätsnachweis der oder des Auszubildenden in amtlich beglaubigter Abschrift,b)die Bescheinigung über die regelmäßige und erfolgreiche Teilnahme am theoretischen und praktischen Unterricht sowie der praktischen Ausbildung nach Anlage 5,c)der schriftlich oder elektronisch geführte Ausbildungsnachweis nach § 28 Absatz 2 Nummer 5 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes,d)die Jahreszeugnisse nach § 8, ein Identitätsnachweis der oder des Auszubildenden in amtlich beglaubigter Abschrift, die Bescheinigung über die regelmäßige und erfolgreiche Teilnahme am theoretischen und praktischen Unterricht sowie der praktischen Ausbildung nach Anlage 5, der schriftlich oder elektronisch geführte Ausbildungsnachweis nach § 28 Absatz 2 Nummer 5 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes, die Jahreszeugnisse nach § 8,
+1. die folgenden Nachweise vorliegen:
+
+a) ein Identitätsnachweis der oder des Auszubildenden in amtlich beglaubigter Abschrift,
+
+b) die Bescheinigung über die regelmäßige und erfolgreiche Teilnahme am theoretischen und praktischen Unterricht sowie der praktischen Ausbildung nach Anlage 5,
+
+c) der schriftlich oder elektronisch geführte Ausbildungsnachweis nach § 28 Absatz 2 Nummer 5 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes,
+
+d) die Jahreszeugnisse nach § 8,
 
 2. die Durchschnittsnote der Jahreszeugnisse mindestens „ausreichend“ ist und
 
-3. die Fehlzeiten, a)die nach § 25 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes auf die Dauer der Ausbildung anzurechnen sind, nicht überschritten worden sind oderb)die Verlängerung der Ausbildungsdauer nach § 25 Absatz 4 in Verbindung mit § 24 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes absolviert und nachgewiesen worden ist. die nach § 25 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes auf die Dauer der Ausbildung anzurechnen sind, nicht überschritten worden sind oder die Verlängerung der Ausbildungsdauer nach § 25 Absatz 4 in Verbindung mit § 24 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes absolviert und nachgewiesen worden ist.
+3. die Fehlzeiten,
+
+a) die nach § 25 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes auf die Dauer der Ausbildung anzurechnen sind, nicht überschritten worden sind oder
+
+b) die Verlängerung der Ausbildungsdauer nach § 25 Absatz 4 in Verbindung mit § 24 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes absolviert und nachgewiesen worden ist.
 
 (3) In die Durchschnittsnote der Jahreszeugnisse nach Absatz 2 Nummer 2 fließen jeweils die Jahresnote des theoretischen und praktischen Unterrichts und die Jahresnote der praktischen Ausbildung der Jahreszeugnisse mit gleicher Gewichtung ein.
 
@@ -246,6 +271,8 @@ Die oder der Vorsitzende hat das Recht, an den einzelnen Teilen der staatlichen 
 
 (6) Ihre Entscheidung gibt die zuständige Behörde rechtzeitig und in geeigneter Weise der Prüfungskandidatin oder dem Prüfungskandidaten bekannt.
 
+> (+++ § 21: Zur Geltung vgl. § 56 Abs. 3 +++) (+++ § 21: Zur Geltung vgl. § 67 Abs. 3 +++) (+++ § 21: Zur Geltung vgl. § 94 +++)
+
 ### § 22 — Rücktritt von der staatlichen Prüfung
 
 (1) Tritt die Prüfungskandidatin oder der Prüfungskandidat nach ihrer oder seiner Zulassung von der Prüfung oder einem Teil der staatlichen Prüfung zurück, so hat sie oder er den Grund für ihren Rücktritt unverzüglich der oder dem Vorsitzenden des Prüfungsausschusses schriftlich oder elektronisch mitzuteilen.
@@ -256,11 +283,15 @@ Die oder der Vorsitzende hat das Recht, an den einzelnen Teilen der staatlichen 
 
 (4) Stellt die oder der Vorsitzende des Prüfungsausschusses fest, dass kein wichtiger Grund für den Rücktritt vorliegt, so ist der vom Rücktritt betroffene Teil der staatlichen Prüfung nicht bestanden.
 
+> (+++ § 22 Abs. 1 und Abs. 3 Satz 2: Zur Geltung vgl. § 23 Abs. 2 Satz 3 +++) (+++ § 22: Zur Geltung vgl. § 56 Abs. 3 +++) (+++ § 22: Zur Geltung vgl. § 67 Abs. 3 +++) (+++ § 22: Zur Geltung vgl. § 94 +++)
+
 ### § 23 — Versäumnisfolgen
 
 (1) Versäumt eine Prüfungskandidatin oder ein Prüfungskandidat einen Prüfungstermin, gibt sie eine Aufsichtsarbeit nicht oder nicht rechtzeitig ab oder unterbricht sie die Prüfung oder einen Teil der Prüfung, so gilt die Prüfung oder der betreffende Teil der Prüfung als nicht bestanden, wenn nicht ein wichtiger Grund vorliegt. Die §§ 32, 38 und 44 gelten entsprechend.
 
 (2) Liegt ein wichtiger Grund vor, so gilt die Prüfung oder der betreffende Teil der Prüfung als nicht begonnen. Die Entscheidung darüber, ob ein wichtiger Grund vorliegt, trifft die oder der Vorsitzende des Prüfungsausschusses. § 22 Absatz 1 und 3 Satz 2 gilt entsprechend.
+
+> (+++ § 23: Zur Geltung vgl. § 56 Abs. 3 +++) (+++ § 23: Zur Geltung vgl. § 67 Abs. 3 +++) (+++ § 23: Zur Geltung vgl. § 94 +++)
 
 ### § 24 — Störung der staatlichen Prüfung und Täuschungsversuch
 
@@ -270,15 +301,19 @@ Die oder der Vorsitzende hat das Recht, an den einzelnen Teilen der staatlichen 
 
 (3) Bei einem Täuschungsversuch ist eine solche Entscheidung nur innerhalb von drei Jahren nach Abschluss der staatlichen Prüfung zulässig.
 
+> (+++ § 24: Zur Geltung vgl. § 56 Abs. 3 +++) (+++ § 24: Zur Geltung vgl. § 67 Abs. 3 +++) (+++ § 24: Zur Geltung vgl. § 94 +++)
+
 ### § 25 — Niederschrift
 
 Über die Prüfung ist eine Niederschrift zu fertigen, aus der Gegenstand, Ablauf und Ergebnisse der Prüfung sowie etwa vorkommende Unregelmäßigkeiten hervorgehen. Die Niederschrift kann in schriftlicher oder elektronischer Form erfolgen.
+
+> (+++ § 25: Zur Geltung vgl. § 56 Abs. 3 +++) (+++ § 25: Zur Geltung vgl. § 67 Abs. 3 +++) (+++ § 25: Zur Geltung vgl. § 94 +++)
 
 ### § 26 — Vornoten
 
 (1) Vor Beginn der staatlichen Prüfung setzt die oder der Vorsitzende des Prüfungsausschusses auf Vorschlag der Schule jeweils eine Vornote für den schriftlichen, den mündlichen und den praktischen Teil der staatlichen Prüfung fest. Grundlage der Festsetzung sind die Jahreszeugnisse nach § 8 Absatz 1.
 
-(2) Zur Festsetzung der Vornote für den schriftlichen Teil und den mündlichen Teil der staatlichen Prüfung ist jeweils das arithmetische Mittel aus den Zahlenwerten der drei Jahresnoten für den theoretischen und praktischen Unterricht zu berechnen. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note ist die Vornote für den schriftlichen Teil der staatlichen Prüfung.
+(2) Zur Festsetzung der Vornote für den schriftlichen Teil und den mündlichen Teil der staatlichen Prüfung ist jeweils das arithmetische Mittel aus den Zahlenwerten der drei Jahresnoten für den theoretischen und praktischen Unterricht zu berechnen. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note ist sowohl die Vornote für den schriftlichen Teil als auch für den mündlichen Teil der staatlichen Prüfung.
 
 (3) Zur Festsetzung der Vornote für den praktischen Teil der staatlichen Prüfung ist das arithmetische Mittel aus den Zahlenwerten der drei Jahresnoten für die praktischen Einsätze zu berechnen. Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung. Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen. Die zugeordnete Note ist die Vornote für den praktischen Teil der staatlichen Prüfung.
 
@@ -287,6 +322,17 @@ Die oder der Vorsitzende hat das Recht, an den einzelnen Teilen der staatlichen 
 > (+++ § 26: Zur Geltung vgl. § 94 +++)
 
 ### § 27 — Benotung von Leistungen in der staatlichen Prüfung
+
+Die in der staatlichen Prüfung erbrachten Leistungen werden wie folgt benotet:
+
+| Berechneter Zahlenwert | Note in Worten (Zahlenwert) | Notendefinition |
+| --- | --- | --- |
+| 1,00 bis 1,49 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 1,50 bis 2,49 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 2,50 bis 3,49 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 3,50 bis 4,49 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 4,50 bis 5,49 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 5,50 bis 6,00 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
 
 > (+++ § 27: Zur Geltung vgl. § 94 +++)
 
@@ -305,6 +351,8 @@ Die oder der Vorsitzende hat das Recht, an den einzelnen Teilen der staatlichen 
 2. im Kompetenzschwerpunkt „Bei der medizinischen Diagnostik und Therapie mitwirken und ärztliche Anordnungen eigenständig durchführen“ (Kompetenzschwerpunkt 2 der Anlage 1) und
 
 3. gemeinsam in den beiden Kompetenzschwerpunkten „Das eigene Handeln an rechtlichen Vorgaben und Qualitätskriterien ausrichten“ und „Hygienische Arbeitsweisen umfassend beherrschen und beachten“ (Kompetenzschwerpunkte 5 und 8 der Anlage 1).
+
+Die Aufgabenstellung für die Aufsichtsarbeit im Kompetenzschwerpunkt „Berufsbezogene Aufgaben im ambulanten und stationären Bereich eigenverantwortlich planen und strukturiert ausführen“ muss so gestaltet sein, dass die in Anlage 1 Kompetenzschwerpunkt 1 Buchstabe c genannte Kompetenz in angemessenem Umfang geprüft wird.
 
 (4) Im Fall der Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten ist je eine Aufsichtsarbeit zu schreiben
 
@@ -356,6 +404,8 @@ Der schriftliche Teil der staatlichen Prüfung ist bestanden, wenn jede der drei
 
 2. der Zahlenwert der Vornote für den schriftlichen Teil mit 25 Prozent.
 
+Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung.
+
 (3) Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen.
 
 ## Unterabschnitt 3: Mündlicher Teil der staatlichen Prüfung
@@ -390,7 +440,11 @@ Der schriftliche Teil der staatlichen Prüfung ist bestanden, wenn jede der drei
 
 (4) Die oder der Vorsitzende des Prüfungsausschusses kann die Anwesenheit von höchstens fünf Zuhörerinnen und Zuhörern beim mündlichen Teil gestatten, wenn
 
-1. im Fall a)der Einzelprüfung die Prüfungskandidatin oder der Prüfungskandidat dem zugestimmt hat oderb)der Prüfung zu zweit beide Prüfungskandidatinnen und Prüfungskandidaten dem zugestimmt haben und der Einzelprüfung die Prüfungskandidatin oder der Prüfungskandidat dem zugestimmt hat oder der Prüfung zu zweit beide Prüfungskandidatinnen und Prüfungskandidaten dem zugestimmt haben und
+1. im Fall
+
+a) der Einzelprüfung die Prüfungskandidatin oder der Prüfungskandidat dem zugestimmt hat oder
+
+b) der Prüfung zu zweit beide Prüfungskandidatinnen und Prüfungskandidaten dem zugestimmt haben und
 
 2. ein berechtigtes Interesse besteht.
 
@@ -405,6 +459,8 @@ Der schriftliche Teil der staatlichen Prüfung ist bestanden, wenn jede der drei
 1. der Zahlenwert der Note für die im mündlichen Teil der staatlichen Prüfung gezeigte Leistung mit 75 Prozent und
 
 2. der Zahlenwert der Vornote für den mündlichen Teil mit 25 Prozent.
+
+Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung.
 
 (4) Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen.
 
@@ -476,6 +532,8 @@ Der mündliche Teil der staatlichen Prüfung ist bestanden, wenn die Prüfungsle
 
 4. einem Reflexionsgespräch.
 
+Der Ablaufplan ist schriftlich oder elektronisch unter Aufsicht zu erstellen.
+
 (2) Die gesamte Dauer des praktischen Teils soll einschließlich des Reflexionsgespräches mindestens fünf und höchstens sechs Stunden dauern. Der Ablaufplan ist innerhalb einer Bearbeitungszeit von 90 Minuten zu erstellen. Die Fallvorstellung darf maximal 20 Minuten dauern. Das Reflexionsgespräch darf maximal 20 Minuten dauern.
 
 (3) Der praktische Teil darf maximal für die Dauer eines Werktages unterbrochen werden.
@@ -491,6 +549,8 @@ Der mündliche Teil der staatlichen Prüfung ist bestanden, wenn die Prüfungsle
 1. der Zahlenwert der Note für die im praktischen Teil der staatlichen Prüfung gezeigte Leistung mit 75 Prozent und
 
 2. der Zahlenwert der Vornote für den praktischen Teil mit 25 Prozent.
+
+Die Berechnung erfolgt auf zwei Stellen nach dem Komma ohne Rundung.
 
 (4) Dem berechneten Zahlenwert ist die entsprechende Note nach § 27 zuzuordnen.
 
@@ -550,6 +610,8 @@ Wer die staatliche Prüfung nicht bestanden hat, erhält von der Vorsitzenden od
 
 (2) Nach Abschluss der staatlichen Prüfung ist der betroffenen Person auf Antrag Einsicht in die sie betreffenden Prüfungsunterlagen zu gewähren.
 
+> (+++ § 49: Zur Geltung vgl. § 56 Abs. 3 +++) (+++ § 49: Zur Geltung vgl. § 67 Abs. 3 +++) (+++ § 49: Zur Geltung vgl. § 94 +++)
+
 ## Teil 2: Erlaubnisurkunde
 
 ### § 50 — Ausstellung der Erlaubnisurkunde
@@ -606,7 +668,11 @@ Beantragt eine Person, die ihre Berufsqualifikation außerhalb des Geltungsberei
 
 2. die Themenbereiche oder Ausbildungsbestandteile, bei denen wesentliche Unterschiede festgestellt worden sind,
 
-3. eine inhaltliche Erläuterung der wesentlichen Unterschiede sowie eine Begründung, warum diese dazu führen, dass die antragstellende Person nicht in ausreichender Form über die Kompetenzen verfügt, die in Deutschland erforderlich sind a)zur Ausübung des Berufs der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten oderb)zur Ausübung des Berufs der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten, zur Ausübung des Berufs der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten oder zur Ausübung des Berufs der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten,
+3. eine inhaltliche Erläuterung der wesentlichen Unterschiede sowie eine Begründung, warum diese dazu führen, dass die antragstellende Person nicht in ausreichender Form über die Kompetenzen verfügt, die in Deutschland erforderlich sind
+
+a) zur Ausübung des Berufs der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten oder
+
+b) zur Ausübung des Berufs der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten,
 
 4. eine Begründung, warum die antragstellende Person die wesentlichen Unterschiede nicht nach § 45 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes durch Kenntnisse, Fähigkeiten und Kompetenzen hat ausgleichen können, die sie im Rahmen ihrer nachgewiesenen Berufserfahrung oder durch lebenslanges Lernen erworben hat, und
 
@@ -784,7 +850,7 @@ Der mündliche Teil der Kenntnisprüfung wird von zwei Personen abgenommen, von 
 
 1. im Fall einer Person, die die Erlaubnis zum Führen der Berufsbezeichnung Anästhesietechnische Assistentin oder Anästhesietechnischer Assistent beantragt hat, aus mindestens zwei und höchstens vier anästhesiologischen Situationen oder
 
-2. im Fall einer Person, die das Führen der Berufsbezeichnung der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten beantragt hat, aus mindestens zwei und höchstens vier operativen Situationen.
+2. im Fall einer Person, die das Führen der Berufsbezeichnung der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten beantragt hat, aus mindestens zwei und höchstens vier operativen Situationen.
 
 (2) Die zuständige Behörde legt die Anzahl der anästhesiologischen oder operativen Situationen, auf die sich die praktische Prüfung erstreckt, und die Kompetenzschwerpunkte der Anlagen 1 und 3 fest.
 
@@ -912,7 +978,11 @@ Die Kenntnisprüfung hat bestanden, wer den mündlichen und den praktischen Teil
 
 1. die zuständige Stelle des Herkunftsstaates über diese Tatsachen zu unterrichten und
 
-2. die zuständige Stelle des Herkunftsstaates zu bitten, a)diese Tatsachen zu überprüfen undb)ihr das Ergebnis und die Folgerungen, die die zuständige Stelle des Herkunftsstaates hinsichtlich der von ihr ausgestellten Bescheinigungen und Nachweise daraus zieht, mitzuteilen. diese Tatsachen zu überprüfen und ihr das Ergebnis und die Folgerungen, die die zuständige Stelle des Herkunftsstaates hinsichtlich der von ihr ausgestellten Bescheinigungen und Nachweise daraus zieht, mitzuteilen.
+2. die zuständige Stelle des Herkunftsstaates zu bitten,
+
+a) diese Tatsachen zu überprüfen und
+
+b) ihr das Ergebnis und die Folgerungen, die die zuständige Stelle des Herkunftsstaates hinsichtlich der von ihr ausgestellten Bescheinigungen und Nachweise daraus zieht, mitzuteilen.
 
 (4) Werden von der zuständigen Stelle des Herkunftsstaates innerhalb von zwei Monaten weder die in Absatz 1 genannten Bescheinigungen oder Strafregisterauszüge ausgestellt, noch die nach Absatz 2 oder 3 nachgefragten Bestätigungen oder Mitteilungen gemacht, kann die antragstellende Person sie ersetzen durch Vorlage einer Bescheinigung über
 
@@ -1094,55 +1164,443 @@ Die Nachprüfung ist bestanden, wenn der praktische Teil und der mündliche Teil
 
 (2) Für die Bescheinigung ist das Muster der Anlage 13 zu verwenden.
 
-### Anlage 1 — (zu § 1 Absatz 1 und § 3 Absatz 1 Satz 2 Nummer 1)
+### Anlage 1 — (zu § 1 Absatz 1 und § 3 Absatz 1 Satz 2 Nummer 1) Theoretischer und praktischer Unterricht in der Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten
+
+(Fundstelle: BGBl. I 2020, 2316 - 2318)
 
 Der theoretische und praktische Unterricht umfasst folgende Kompetenzschwerpunkte:
 
-1. Berufsbezogene Aufgaben im ambulanten und stationären Bereich eigenverantwortlichplanen und strukturiert ausführen880 Stunden Die Auszubildenden a)verstehen die Sicherstellung der Patientensicherheit als professionsübergreifende Aufgabe und übernehmen dazu die Verantwortung für den eigenen Aufgabenbereich,b)unterstützen und überwachen fachgerecht Patientinnen und Patienten aller Altersstufen vor, während und nach anästhesiologischen Maßnahmen unter Berücksichtigung ihrer individuellen physischen, kognitiven und psychischen Situation und führen fachgerecht Prophylaxen durch,c)überwachen und unterstützen postoperativ und postanästhesiologisch eigenständig Patientinnen und Patienten aller Altersstufen in Aufwacheinheiten, beurteilen kontinuierlich gewonnene Parameter und Erkenntnisse, erkennen frühzeitig lebensbedrohliche Situationen und reagieren situativ angemessen,d)kennen Medikamente umfassend, die zur und im Rahmen der Anästhesie angewendet werden sowie anästhesiologische Verfahren und Maßnahmen einschließlich deren Abläufe und mögliche Komplikationen,e)bereiten eigenständig geplant und strukturiert anästhesiologische Maßnahmen in unterschiedlichen operativen und diagnostischen Bereichen auch unter Nutzung von Standards und Checklisten vor,f)assistieren geplant und strukturiert auf Grundlage von medizinischen Erkenntnissen und relevanten Kenntnissen von Bezugswissenschaften wie Naturwissenschaften, Anatomie, Physiologie, allgemeiner und spezieller Krankheitslehre und medizinischer Mikrobiologie bei anästhesiologischen Verfahren und Maßnahmen in den verschiedenen operativen und diagnostischen Bereichen,g)koordinieren und kontrollieren situationsgerecht die Arbeitsabläufe unter Beachtung der Sterilzone und unter Beachtung relevanter Schutzvorschriften bezogen auf die Exposition durch Strahlung und elektromagnetische Felder,h)bereiten fachkundig anästhesiologische Verfahren und Maßnahmen nach, die auch Prozeduren der Reinigung und Aufrüstung des Arbeitsplatzes einschließlich deren Überwachung bei der Ausführung durch Dritte sowie die Organisation des Patientenwechsels umfassen,i)setzen spezielle medizinisch-technische Geräte im Bereich der Anästhesie auf Grundlage von Kenntnissen des Aufbaus und des Funktionsprinzips effizient und sicher ein, erkennen technische Probleme und leiten notwendige Maßnahmen zum Patienten- und Eigenschutz ein,j)verfügen über fachspezifisches Wissen mit Blick auf medizinisch-technische Geräte, Medizinprodukte, Instrumente sowie Arzneimittel im Einsatzkontext, gehen sachgerecht mit ihnen um und berücksichtigen dabei die rechtlichen Vorgaben für den Umgang,k)wirken über den anästhesiologischen Versorgungsbereich hinaus bei speziellen Arbeitsablauforganisationen in Ambulanzen, Notfallaufnahmen und weiteren Funktionsbereichen mit, führen berufsbezogene Aufgaben eigenständig durch und unterstützen darüber hinaus bei der medizinischen Diagnostik und Therapie,l)führen zielgerichtet Übergabe- und Übernahmegespräche einschließlich des präzisen Beschreibens und der Dokumentation des gesundheitlichen Zustands und dessen Verlaufs von Patientinnen und Patienten aller Altersstufen. verstehen die Sicherstellung der Patientensicherheit als professionsübergreifende Aufgabe und übernehmen dazu die Verantwortung für den eigenen Aufgabenbereich, unterstützen und überwachen fachgerecht Patientinnen und Patienten aller Altersstufen vor, während und nach anästhesiologischen Maßnahmen unter Berücksichtigung ihrer individuellen physischen, kognitiven und psychischen Situation und führen fachgerecht Prophylaxen durch, überwachen und unterstützen postoperativ und postanästhesiologisch eigenständig Patientinnen und Patienten aller Altersstufen in Aufwacheinheiten, beurteilen kontinuierlich gewonnene Parameter und Erkenntnisse, erkennen frühzeitig lebensbedrohliche Situationen und reagieren situativ angemessen, kennen Medikamente umfassend, die zur und im Rahmen der Anästhesie angewendet werden sowie anästhesiologische Verfahren und Maßnahmen einschließlich deren Abläufe und mögliche Komplikationen, bereiten eigenständig geplant und strukturiert anästhesiologische Maßnahmen in unterschiedlichen operativen und diagnostischen Bereichen auch unter Nutzung von Standards und Checklisten vor, assistieren geplant und strukturiert auf Grundlage von medizinischen Erkenntnissen und relevanten Kenntnissen von Bezugswissenschaften wie Naturwissenschaften, Anatomie, Physiologie, allgemeiner und spezieller Krankheitslehre und medizinischer Mikrobiologie bei anästhesiologischen Verfahren und Maßnahmen in den verschiedenen operativen und diagnostischen Bereichen, koordinieren und kontrollieren situationsgerecht die Arbeitsabläufe unter Beachtung der Sterilzone und unter Beachtung relevanter Schutzvorschriften bezogen auf die Exposition durch Strahlung und elektromagnetische Felder, bereiten fachkundig anästhesiologische Verfahren und Maßnahmen nach, die auch Prozeduren der Reinigung und Aufrüstung des Arbeitsplatzes einschließlich deren Überwachung bei der Ausführung durch Dritte sowie die Organisation des Patientenwechsels umfassen, setzen spezielle medizinisch-technische Geräte im Bereich der Anästhesie auf Grundlage von Kenntnissen des Aufbaus und des Funktionsprinzips effizient und sicher ein, erkennen technische Probleme und leiten notwendige Maßnahmen zum Patienten- und Eigenschutz ein, verfügen über fachspezifisches Wissen mit Blick auf medizinisch-technische Geräte, Medizinprodukte, Instrumente sowie Arzneimittel im Einsatzkontext, gehen sachgerecht mit ihnen um und berücksichtigen dabei die rechtlichen Vorgaben für den Umgang, wirken über den anästhesiologischen Versorgungsbereich hinaus bei speziellen Arbeitsablauforganisationen in Ambulanzen, Notfallaufnahmen und weiteren Funktionsbereichen mit, führen berufsbezogene Aufgaben eigenständig durch und unterstützen darüber hinaus bei der medizinischen Diagnostik und Therapie, führen zielgerichtet Übergabe- und Übernahmegespräche einschließlich des präzisen Beschreibens und der Dokumentation des gesundheitlichen Zustands und dessen Verlaufs von Patientinnen und Patienten aller Altersstufen.
+1.
 
-2. Bei der medizinischen Diagnostik und Therapie mitwirken und ärztliche Anordnungen eigenständig durchführen340 Stunden Die Auszubildenden a)wirken bei der medizinischen Diagnostik und Therapie bei Patientinnen und Patienten aller Altersstufen mit,b)führen ärztlich veranlasste Maßnahmen eigenständig durch,c)kennen und berücksichtigen alle relevanten rechtlichen Aspekte im Zusammenhang mit der eigenständigen Durchführung ärztlicher Anordnungen,d)verfügen über grundlegende Kenntnisse der Schmerzentstehung und der Schmerzarten, kennen und nehmen die Auswirkungen auf Patientinnen und Patienten aller Altersstufen wahr und unterstützen Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen durch Information und Beratung,e)führen die medikamentöse postoperative und postinterventionelle Schmerztherapie nach ärztlicher Anordnung eigenständig auf Grundlage pharmakologischer Kenntnisse durch und überwachen diese, berücksichtigen dabei patientenbezogene und situative Erfordernisse, kennen Schmerzerfassungsinstrumente und wenden diese situationsgerecht an,f)kennen nichtmedikamentöse Schmerztherapieformen und setzten sie nach ärztlicher Rücksprache patientengerecht ein,g)planen mit der behandelnden Ärztin oder dem behandelnden Arzt den Intra- und Interhospitaltransport von Patientinnen und Patienten aller Altersstufen und wirken bei der Durchführung mit,h)kennen Krankheitsbilder, die in der Notaufnahme, in der Endoskopie und in weiteren diagnostischen und therapeutischen Funktionsbereichen häufig auftreten, leiten relevante Bezüge für eigene Tätigkeiten ab und berücksichtigen diese. wirken bei der medizinischen Diagnostik und Therapie bei Patientinnen und Patienten aller Altersstufen mit, führen ärztlich veranlasste Maßnahmen eigenständig durch, kennen und berücksichtigen alle relevanten rechtlichen Aspekte im Zusammenhang mit der eigenständigen Durchführung ärztlicher Anordnungen, verfügen über grundlegende Kenntnisse der Schmerzentstehung und der Schmerzarten, kennen und nehmen die Auswirkungen auf Patientinnen und Patienten aller Altersstufen wahr und unterstützen Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen durch Information und Beratung, führen die medikamentöse postoperative und postinterventionelle Schmerztherapie nach ärztlicher Anordnung eigenständig auf Grundlage pharmakologischer Kenntnisse durch und überwachen diese, berücksichtigen dabei patientenbezogene und situative Erfordernisse, kennen Schmerzerfassungsinstrumente und wenden diese situationsgerecht an, kennen nichtmedikamentöse Schmerztherapieformen und setzten sie nach ärztlicher Rücksprache patientengerecht ein, planen mit der behandelnden Ärztin oder dem behandelnden Arzt den Intra- und Interhospitaltransport von Patientinnen und Patienten aller Altersstufen und wirken bei der Durchführung mit, kennen Krankheitsbilder, die in der Notaufnahme, in der Endoskopie und in weiteren diagnostischen und therapeutischen Funktionsbereichen häufig auftreten, leiten relevante Bezüge für eigene Tätigkeiten ab und berücksichtigen diese.
+| Berufsbezogene Aufgaben im ambulanten und stationären Bereich eigenverantwortlichplanen und strukturiert ausführen | 880 Stunden |
+| --- | --- |
 
-3. Interdisziplinäres und interprofessionelles Handeln verantwortlich mitgestalten120 Stunden Die Auszubildenden a)sind sich der Bedeutung von Abstimmungs- und Koordinierungsprozessen in Teams bewusst, kennen und beachten die jeweils unterschiedlichen Verantwortungs- und Aufgabenbereiche und grenzen diese begründet mit dem eigenen Verantwortungs- und Aufgabenbereich ab,b)übernehmen Mitverantwortung bei der interdisziplinären und interprofessionellen Behandlung und Versorgung von Patientinnen und Patienten aller Altersstufen und unterstützen die Sicherstellung der Versorgungskontinuität an interprofessionellen und institutionellen Schnittstellen,c)übernehmen Mitverantwortung für die Organisation und Gestaltung gemeinsamer Arbeitsprozesse auch im Hinblick auf Patientenorientierung und -partizipation,d)beteiligen sich an Teamentwicklungsprozessen und gehen im Team wertschätzend miteinander um,e)sind aufmerksam für Spannungen und Konflikte im Team, reflektieren diesbezüglich die eigene Rolle und bringen sich zur Bewältigung von Spannungen und Konflikten konstruktiv ein,f)bringen die berufsfachliche Sichtweise in die interprofessionelle Kommunikation ein und kommunizieren fachsprachlich,g)beteiligen sich im Team an der Einarbeitung neuer Kolleginnen und Kollegen, leiten Auszubildende an und beraten Teammitglieder bei fachlichen Fragestellungen,h)kennen die speziellen Abläufe und Organisationsstrukturen im anästhesiologischen Versorgungsbereich und wirken bei der anästhesiologischen Versorgung von Patientinnen und Patienten aller Altersstufen mit. sind sich der Bedeutung von Abstimmungs- und Koordinierungsprozessen in Teams bewusst, kennen und beachten die jeweils unterschiedlichen Verantwortungs- und Aufgabenbereiche und grenzen diese begründet mit dem eigenen Verantwortungs- und Aufgabenbereich ab, übernehmen Mitverantwortung bei der interdisziplinären und interprofessionellen Behandlung und Versorgung von Patientinnen und Patienten aller Altersstufen und unterstützen die Sicherstellung der Versorgungskontinuität an interprofessionellen und institutionellen Schnittstellen, übernehmen Mitverantwortung für die Organisation und Gestaltung gemeinsamer Arbeitsprozesse auch im Hinblick auf Patientenorientierung und -partizipation, beteiligen sich an Teamentwicklungsprozessen und gehen im Team wertschätzend miteinander um, sind aufmerksam für Spannungen und Konflikte im Team, reflektieren diesbezüglich die eigene Rolle und bringen sich zur Bewältigung von Spannungen und Konflikten konstruktiv ein, bringen die berufsfachliche Sichtweise in die interprofessionelle Kommunikation ein und kommunizieren fachsprachlich, beteiligen sich im Team an der Einarbeitung neuer Kolleginnen und Kollegen, leiten Auszubildende an und beraten Teammitglieder bei fachlichen Fragestellungen, kennen die speziellen Abläufe und Organisationsstrukturen im anästhesiologischen Versorgungsbereich und wirken bei der anästhesiologischen Versorgung von Patientinnen und Patienten aller Altersstufen mit.
+Die Auszubildenden
 
-4. Verantwortung für die Entwicklung der eigenen Persönlichkeit übernehmen (lebenslanges Lernen), berufliches Selbstverständnis entwickeln und berufliche Anforderungen bewältigen120 Stunden Die Auszubildenden a)verstehen den Beruf in seiner Eigenständigkeit, positionieren ihn im Kontext der Gesundheitsfachberufe, entwickeln unter Berücksichtigung berufsethischer und eigener ethischer Überzeugungen ein eigenes berufliches Selbstverständnis und bringen sich kritisch in die Weiterentwicklung des Berufs ein,b)verstehen die rechtlichen, politischen und ökonomischen Zusammenhänge im Gesundheitswesen,c)bewerten das lebenslange Lernen als ein Element der persönlichen und beruflichen Weiterentwicklung, übernehmen Eigeninitiative und Verantwortung für das eigene Lernen und nutzen hierfür auch moderne Informations- und Kommunikationstechnologien,d)reflektieren persönliche und berufliche Herausforderungen in einem fortlaufenden, auch im zunehmenden Einsatz digitaler Technologien begründeten, grundlegenden Wandel der Arbeitswelt und leiten daraus ihren Lernbedarf ab,e)schätzen die Zuverlässigkeit und Glaubwürdigkeit von Informationen und Techniken im Zusammenhang mit der digitalen Transformation kriteriengeleitet ein,f)erhalten und fördern die eigene Gesundheit, setzen dabei gezielt Strategien zur Kompensation und Bewältigung unvermeidbarer beruflicher Belastungen ein und nehmen frühzeitig Unterstützungsangebote wahr oder fordern diese aktiv ein. verstehen den Beruf in seiner Eigenständigkeit, positionieren ihn im Kontext der Gesundheitsfachberufe, entwickeln unter Berücksichtigung berufsethischer und eigener ethischer Überzeugungen ein eigenes berufliches Selbstverständnis und bringen sich kritisch in die Weiterentwicklung des Berufs ein, verstehen die rechtlichen, politischen und ökonomischen Zusammenhänge im Gesundheitswesen, bewerten das lebenslange Lernen als ein Element der persönlichen und beruflichen Weiterentwicklung, übernehmen Eigeninitiative und Verantwortung für das eigene Lernen und nutzen hierfür auch moderne Informations- und Kommunikationstechnologien, reflektieren persönliche und berufliche Herausforderungen in einem fortlaufenden, auch im zunehmenden Einsatz digitaler Technologien begründeten, grundlegenden Wandel der Arbeitswelt und leiten daraus ihren Lernbedarf ab, schätzen die Zuverlässigkeit und Glaubwürdigkeit von Informationen und Techniken im Zusammenhang mit der digitalen Transformation kriteriengeleitet ein, erhalten und fördern die eigene Gesundheit, setzen dabei gezielt Strategien zur Kompensation und Bewältigung unvermeidbarer beruflicher Belastungen ein und nehmen frühzeitig Unterstützungsangebote wahr oder fordern diese aktiv ein.
+a) verstehen die Sicherstellung der Patientensicherheit als professionsübergreifende Aufgabe und übernehmen dazu die Verantwortung für den eigenen Aufgabenbereich,
 
-5. Das eigene Handeln an rechtlichen Vorgaben und Qualitätskriterien ausrichten140 Stunden Die Auszubildenden a)üben den Beruf im Rahmen der relevanten rechtlichen Vorgaben sowie unter Berücksichtigung ihrer ausbildungs- und berufsbezogenen Rechte und Pflichten aus,b)kennen das deutsche Gesundheitswesen in seinen wesentlichen Strukturen, erfassen Entwicklungen in diesem Bereich und schätzen die Folgen für den eigenen Beruf ein,c)berücksichtigen im Arbeitsprozess Versorgungskontexte und Systemzusammenhänge und beachten ökonomische und ökologische Prinzipien,d)verstehen Qualitätsentwicklung und -sicherung als rechtlich verankertes und interdisziplinäres Anliegen, wirken an der Entwicklung von qualitätssichernden Maßnahmen mit und integrieren Anforderungen der internen und externen Qualitätssicherung und des Risikomanagements in das berufliche Handeln,e)erkennen unerwünschte Ereignisse und Fehler, nehmen sicherheitsrelevante Ereignisse wahr und nutzen diese Erkenntnisse für die Verbesserung der Patientensicherheit, kennen Berichtssysteme zur Meldung und setzen diese gezielt ein,f)kennen anfallende Dokumentationspflichten und führen diese eigenständig und fach- und zeitgerecht durch,g)kennen die berufsbezogene Bedeutung des Datenschutzes und der Datensicherheit und berücksichtigen diese in ihrer Tätigkeit. üben den Beruf im Rahmen der relevanten rechtlichen Vorgaben sowie unter Berücksichtigung ihrer ausbildungs- und berufsbezogenen Rechte und Pflichten aus, kennen das deutsche Gesundheitswesen in seinen wesentlichen Strukturen, erfassen Entwicklungen in diesem Bereich und schätzen die Folgen für den eigenen Beruf ein, berücksichtigen im Arbeitsprozess Versorgungskontexte und Systemzusammenhänge und beachten ökonomische und ökologische Prinzipien, verstehen Qualitätsentwicklung und -sicherung als rechtlich verankertes und interdisziplinäres Anliegen, wirken an der Entwicklung von qualitätssichernden Maßnahmen mit und integrieren Anforderungen der internen und externen Qualitätssicherung und des Risikomanagements in das berufliche Handeln, erkennen unerwünschte Ereignisse und Fehler, nehmen sicherheitsrelevante Ereignisse wahr und nutzen diese Erkenntnisse für die Verbesserung der Patientensicherheit, kennen Berichtssysteme zur Meldung und setzen diese gezielt ein, kennen anfallende Dokumentationspflichten und führen diese eigenständig und fach- und zeitgerecht durch, kennen die berufsbezogene Bedeutung des Datenschutzes und der Datensicherheit und berücksichtigen diese in ihrer Tätigkeit.
+b) unterstützen und überwachen fachgerecht Patientinnen und Patienten aller Altersstufen vor, während und nach anästhesiologischen Maßnahmen unter Berücksichtigung ihrer individuellen physischen, kognitiven und psychischen Situation und führen fachgerecht Prophylaxen durch,
 
-6. Mit Patientinnen und Patienten aller Altersstufen und deren Bezugspersonen unter Berücksichtigung soziologischer, psychologischer, kognitiver, kultureller und ethischer Aspekte kommunizieren und interagieren120 Stunden Die Auszubildenden a)richten Kommunikation und Interaktion an Grundlagen aus Psychologie und Soziologie aus und orientieren sich an berufsethischen Werten,b)gestalten professionelle Beziehungen mit Patientinnen und Patienten aller Altersstufen, die von Empathie und Wertschätzung gekennzeichnet und auch bei divergierenden Zielsetzungen oder Sichtweisen verständigungsorientiert gestaltet sind,c)nehmen die psychischen, kognitiven und physischen Bedürfnisse und Ressourcen von Patientinnen und Patienten aller Altersstufen sowie von deren Bezugspersonen individuell und situationsbezogen wahr, richten ihr Verhalten und Handeln danach aus und berücksichtigen dabei auch geschlechtsbezogene und soziokulturelle Aspekte,d)beachten die besonderen Bedürfnisse von sterbenden Patientinnen und Patienten aller Altersstufen sowie ihrer Angehörigen,e)erkennen Kommunikationsbarrieren und setzen auch unter Nutzung nonverbaler Möglichkeiten unterstützende und kompensierende Maßnahmen ein,f)informieren und beraten bei Bedarf Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen im beruflichen Kontext. richten Kommunikation und Interaktion an Grundlagen aus Psychologie und Soziologie aus und orientieren sich an berufsethischen Werten, gestalten professionelle Beziehungen mit Patientinnen und Patienten aller Altersstufen, die von Empathie und Wertschätzung gekennzeichnet und auch bei divergierenden Zielsetzungen oder Sichtweisen verständigungsorientiert gestaltet sind, nehmen die psychischen, kognitiven und physischen Bedürfnisse und Ressourcen von Patientinnen und Patienten aller Altersstufen sowie von deren Bezugspersonen individuell und situationsbezogen wahr, richten ihr Verhalten und Handeln danach aus und berücksichtigen dabei auch geschlechtsbezogene und soziokulturelle Aspekte, beachten die besonderen Bedürfnisse von sterbenden Patientinnen und Patienten aller Altersstufen sowie ihrer Angehörigen, erkennen Kommunikationsbarrieren und setzen auch unter Nutzung nonverbaler Möglichkeiten unterstützende und kompensierende Maßnahmen ein, informieren und beraten bei Bedarf Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen im beruflichen Kontext.
+c) überwachen und unterstützen postoperativ und postanästhesiologisch eigenständig Patientinnen und Patienten aller Altersstufen in Aufwacheinheiten, beurteilen kontinuierlich gewonnene Parameter und Erkenntnisse, erkennen frühzeitig lebensbedrohliche Situationen und reagieren situativ angemessen,
 
-7. In lebensbedrohlichen Krisen- und Katastrophensituationen zielgerichtet handeln40 Stunden Die Auszubildenden a)erkennen frühzeitig lebensbedrohliche Situationen, treffen erforderliche Interventionsentscheidungen und leiten lebenserhaltende Sofortmaßnahmen nach den geltenden Richtlinien bis zum Eintreffen der Ärztin oder des Arztes ein,b)wirken interprofessionell und interdisziplinär bei der weiteren Notfallversorgung von Patientinnen und Patienten aller Altersstufen mit,c)erkennen Notsituationen in ambulanten und stationären Gesundheitseinrichtungen und wirken bei der Umsetzung von Notfall- und Katastrophenplänen mit,d)wirken in Not- und Katastrophensituationen bei der Versorgung gefährdeter Patientinnen und Patienten aller Altersstufen mit. erkennen frühzeitig lebensbedrohliche Situationen, treffen erforderliche Interventionsentscheidungen und leiten lebenserhaltende Sofortmaßnahmen nach den geltenden Richtlinien bis zum Eintreffen der Ärztin oder des Arztes ein, wirken interprofessionell und interdisziplinär bei der weiteren Notfallversorgung von Patientinnen und Patienten aller Altersstufen mit, erkennen Notsituationen in ambulanten und stationären Gesundheitseinrichtungen und wirken bei der Umsetzung von Notfall- und Katastrophenplänen mit, wirken in Not- und Katastrophensituationen bei der Versorgung gefährdeter Patientinnen und Patienten aller Altersstufen mit.
+d) kennen Medikamente umfassend, die zur und im Rahmen der Anästhesie angewendet werden sowie anästhesiologische Verfahren und Maßnahmen einschließlich deren Abläufe und mögliche Komplikationen,
 
-8. Hygienische Arbeitsweisen umfassend beherrschen und beachten140 Stunden Die Auszubildenden a)verstehen die Notwendigkeit der allgemeinen- und der Krankenhaushygiene einschließlich betrieblich-organisatorischer und baulich-funktioneller Maßnahmen als wesentliche Grundlage ihrer beruflichen Tätigkeit,b)kennen die jeweils aktuellen evidenzbasierten und rechtlich verbindlichen Hygienerichtlinien, beachten umfassend die jeweils berufsfeldspezifischen Anforderungen der Hygiene im ambulanten und stationären Bereich und wirken verantwortlich an der Infektionsprävention mit,c)beherrschen und setzen die jeweiligen hygienischen Vorgaben und Arbeitsweisen in sterilen und unsterilen Tätigkeitsbereichen einschließlich dem Umgang mit Sterilgut um und greifen gegebenenfalls korrigierend ein,d)arbeiten sach- und fachgerecht Medizinprodukte im Tätigkeitsfeld der Sterilgutaufbereitung und -versorgung nach den Vorgaben geltender Rechtsnormen, Herstellerangaben, Richtlinien und Standards auf und führen sie einer sach- und fachgerechten Lagerung zu,e)gewährleisten in Zusammenarbeit mit anderen Berufsgruppen die Sicherung der Sterilgutversorgung,f)reflektieren auf Grundlage relevanter Rechtsvorschriften, insbesondere aus den Bereichen des Infektionsschutzes und des Arbeitsschutzes, die berufsspezifischen Arbeitsabläufe und wenden diese situationsbezogen unter Berücksichtigung des Fremd- und Eigenschutzes sicher an. verstehen die Notwendigkeit der allgemeinen- und der Krankenhaushygiene einschließlich betrieblich-organisatorischer und baulich-funktioneller Maßnahmen als wesentliche Grundlage ihrer beruflichen Tätigkeit, kennen die jeweils aktuellen evidenzbasierten und rechtlich verbindlichen Hygienerichtlinien, beachten umfassend die jeweils berufsfeldspezifischen Anforderungen der Hygiene im ambulanten und stationären Bereich und wirken verantwortlich an der Infektionsprävention mit, beherrschen und setzen die jeweiligen hygienischen Vorgaben und Arbeitsweisen in sterilen und unsterilen Tätigkeitsbereichen einschließlich dem Umgang mit Sterilgut um und greifen gegebenenfalls korrigierend ein, arbeiten sach- und fachgerecht Medizinprodukte im Tätigkeitsfeld der Sterilgutaufbereitung und -versorgung nach den Vorgaben geltender Rechtsnormen, Herstellerangaben, Richtlinien und Standards auf und führen sie einer sach- und fachgerechten Lagerung zu, gewährleisten in Zusammenarbeit mit anderen Berufsgruppen die Sicherung der Sterilgutversorgung, reflektieren auf Grundlage relevanter Rechtsvorschriften, insbesondere aus den Bereichen des Infektionsschutzes und des Arbeitsschutzes, die berufsspezifischen Arbeitsabläufe und wenden diese situationsbezogen unter Berücksichtigung des Fremd- und Eigenschutzes sicher an.
+e) bereiten eigenständig geplant und strukturiert anästhesiologische Maßnahmen in unterschiedlichen operativen und diagnostischen Bereichen auch unter Nutzung von Standards und Checklisten vor,
 
-9. Freie Verteilung auf die Kompetenzschwerpunkte Stundenanzahl insgesamt: 2 100200 Stunden
+f) assistieren geplant und strukturiert auf Grundlage von medizinischen Erkenntnissen und relevanten Kenntnissen von Bezugswissenschaften wie Naturwissenschaften, Anatomie, Physiologie, allgemeiner und spezieller Krankheitslehre und medizinischer Mikrobiologie bei anästhesiologischen Verfahren und Maßnahmen in den verschiedenen operativen und diagnostischen Bereichen,
 
-### Anlage 2 — (zu § 4 Absatz 2 Nummer 1)
+g) koordinieren und kontrollieren situationsgerecht die Arbeitsabläufe unter Beachtung der Sterilzone und unter Beachtung relevanter Schutzvorschriften bezogen auf die Exposition durch Strahlung und elektromagnetische Felder,
 
-### Anlage 3 — (zu § 1 Absatz 2 und § 3 Absatz 1 Satz 2 Nummer 2)
+h) bereiten fachkundig anästhesiologische Verfahren und Maßnahmen nach, die auch Prozeduren der Reinigung und Aufrüstung des Arbeitsplatzes einschließlich deren Überwachung bei der Ausführung durch Dritte sowie die Organisation des Patientenwechsels umfassen,
+
+i) setzen spezielle medizinisch-technische Geräte im Bereich der Anästhesie auf Grundlage von Kenntnissen des Aufbaus und des Funktionsprinzips effizient und sicher ein, erkennen technische Probleme und leiten notwendige Maßnahmen zum Patienten- und Eigenschutz ein,
+
+j) verfügen über fachspezifisches Wissen mit Blick auf medizinisch-technische Geräte, Medizinprodukte, Instrumente sowie Arzneimittel im Einsatzkontext, gehen sachgerecht mit ihnen um und berücksichtigen dabei die rechtlichen Vorgaben für den Umgang,
+
+k) wirken über den anästhesiologischen Versorgungsbereich hinaus bei speziellen Arbeitsablauforganisationen in Ambulanzen, Notfallaufnahmen und weiteren Funktionsbereichen mit, führen berufsbezogene Aufgaben eigenständig durch und unterstützen darüber hinaus bei der medizinischen Diagnostik und Therapie,
+
+l) führen zielgerichtet Übergabe- und Übernahmegespräche einschließlich des präzisen Beschreibens und der Dokumentation des gesundheitlichen Zustands und dessen Verlaufs von Patientinnen und Patienten aller Altersstufen.
+
+2.
+
+| Bei der medizinischen Diagnostik und Therapie mitwirken und ärztliche Anordnungen eigenständig durchführen | 340 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) wirken bei der medizinischen Diagnostik und Therapie bei Patientinnen und Patienten aller Altersstufen mit,
+
+b) führen ärztlich veranlasste Maßnahmen eigenständig durch,
+
+c) kennen und berücksichtigen alle relevanten rechtlichen Aspekte im Zusammenhang mit der eigenständigen Durchführung ärztlicher Anordnungen,
+
+d) verfügen über grundlegende Kenntnisse der Schmerzentstehung und der Schmerzarten, kennen und nehmen die Auswirkungen auf Patientinnen und Patienten aller Altersstufen wahr und unterstützen Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen durch Information und Beratung,
+
+e) führen die medikamentöse postoperative und postinterventionelle Schmerztherapie nach ärztlicher Anordnung eigenständig auf Grundlage pharmakologischer Kenntnisse durch und überwachen diese, berücksichtigen dabei patientenbezogene und situative Erfordernisse, kennen Schmerzerfassungsinstrumente und wenden diese situationsgerecht an,
+
+f) kennen nichtmedikamentöse Schmerztherapieformen und setzten sie nach ärztlicher Rücksprache patientengerecht ein,
+
+g) planen mit der behandelnden Ärztin oder dem behandelnden Arzt den Intra- und Interhospitaltransport von Patientinnen und Patienten aller Altersstufen und wirken bei der Durchführung mit,
+
+h) kennen Krankheitsbilder, die in der Notaufnahme, in der Endoskopie und in weiteren diagnostischen und therapeutischen Funktionsbereichen häufig auftreten, leiten relevante Bezüge für eigene Tätigkeiten ab und berücksichtigen diese.
+
+3.
+
+| Interdisziplinäres und interprofessionelles Handeln verantwortlich mitgestalten | 120 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) sind sich der Bedeutung von Abstimmungs- und Koordinierungsprozessen in Teams bewusst, kennen und beachten die jeweils unterschiedlichen Verantwortungs- und Aufgabenbereiche und grenzen diese begründet mit dem eigenen Verantwortungs- und Aufgabenbereich ab,
+
+b) übernehmen Mitverantwortung bei der interdisziplinären und interprofessionellen Behandlung und Versorgung von Patientinnen und Patienten aller Altersstufen und unterstützen die Sicherstellung der Versorgungskontinuität an interprofessionellen und institutionellen Schnittstellen,
+
+c) übernehmen Mitverantwortung für die Organisation und Gestaltung gemeinsamer Arbeitsprozesse auch im Hinblick auf Patientenorientierung und -partizipation,
+
+d) beteiligen sich an Teamentwicklungsprozessen und gehen im Team wertschätzend miteinander um,
+
+e) sind aufmerksam für Spannungen und Konflikte im Team, reflektieren diesbezüglich die eigene Rolle und bringen sich zur Bewältigung von Spannungen und Konflikten konstruktiv ein,
+
+f) bringen die berufsfachliche Sichtweise in die interprofessionelle Kommunikation ein und kommunizieren fachsprachlich,
+
+g) beteiligen sich im Team an der Einarbeitung neuer Kolleginnen und Kollegen, leiten Auszubildende an und beraten Teammitglieder bei fachlichen Fragestellungen,
+
+h) kennen die speziellen Abläufe und Organisationsstrukturen im anästhesiologischen Versorgungsbereich und wirken bei der anästhesiologischen Versorgung von Patientinnen und Patienten aller Altersstufen mit.
+
+4.
+
+| Verantwortung für die Entwicklung der eigenen Persönlichkeit übernehmen (lebenslanges Lernen), berufliches Selbstverständnis entwickeln und berufliche Anforderungen bewältigen | 120 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) verstehen den Beruf in seiner Eigenständigkeit, positionieren ihn im Kontext der Gesundheitsfachberufe, entwickeln unter Berücksichtigung berufsethischer und eigener ethischer Überzeugungen ein eigenes berufliches Selbstverständnis und bringen sich kritisch in die Weiterentwicklung des Berufs ein,
+
+b) verstehen die rechtlichen, politischen und ökonomischen Zusammenhänge im Gesundheitswesen,
+
+c) bewerten das lebenslange Lernen als ein Element der persönlichen und beruflichen Weiterentwicklung, übernehmen Eigeninitiative und Verantwortung für das eigene Lernen und nutzen hierfür auch moderne Informations- und Kommunikationstechnologien,
+
+d) reflektieren persönliche und berufliche Herausforderungen in einem fortlaufenden, auch im zunehmenden Einsatz digitaler Technologien begründeten, grundlegenden Wandel der Arbeitswelt und leiten daraus ihren Lernbedarf ab,
+
+e) schätzen die Zuverlässigkeit und Glaubwürdigkeit von Informationen und Techniken im Zusammenhang mit der digitalen Transformation kriteriengeleitet ein,
+
+f) erhalten und fördern die eigene Gesundheit, setzen dabei gezielt Strategien zur Kompensation und Bewältigung unvermeidbarer beruflicher Belastungen ein und nehmen frühzeitig Unterstützungsangebote wahr oder fordern diese aktiv ein.
+
+5.
+
+| Das eigene Handeln an rechtlichen Vorgaben und Qualitätskriterien ausrichten | 140 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) üben den Beruf im Rahmen der relevanten rechtlichen Vorgaben sowie unter Berücksichtigung ihrer ausbildungs- und berufsbezogenen Rechte und Pflichten aus,
+
+b) kennen das deutsche Gesundheitswesen in seinen wesentlichen Strukturen, erfassen Entwicklungen in diesem Bereich und schätzen die Folgen für den eigenen Beruf ein,
+
+c) berücksichtigen im Arbeitsprozess Versorgungskontexte und Systemzusammenhänge und beachten ökonomische und ökologische Prinzipien,
+
+d) verstehen Qualitätsentwicklung und -sicherung als rechtlich verankertes und interdisziplinäres Anliegen, wirken an der Entwicklung von qualitätssichernden Maßnahmen mit und integrieren Anforderungen der internen und externen Qualitätssicherung und des Risikomanagements in das berufliche Handeln,
+
+e) erkennen unerwünschte Ereignisse und Fehler, nehmen sicherheitsrelevante Ereignisse wahr und nutzen diese Erkenntnisse für die Verbesserung der Patientensicherheit, kennen Berichtssysteme zur Meldung und setzen diese gezielt ein,
+
+f) kennen anfallende Dokumentationspflichten und führen diese eigenständig und fach- und zeitgerecht durch,
+
+g) kennen die berufsbezogene Bedeutung des Datenschutzes und der Datensicherheit und berücksichtigen diese in ihrer Tätigkeit.
+
+6.
+
+| Mit Patientinnen und Patienten aller Altersstufen und deren Bezugspersonen unter Berücksichtigung soziologischer, psychologischer, kognitiver, kultureller und ethischer Aspekte kommunizieren und interagieren | 120 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) richten Kommunikation und Interaktion an Grundlagen aus Psychologie und Soziologie aus und orientieren sich an berufsethischen Werten,
+
+b) gestalten professionelle Beziehungen mit Patientinnen und Patienten aller Altersstufen, die von Empathie und Wertschätzung gekennzeichnet und auch bei divergierenden Zielsetzungen oder Sichtweisen verständigungsorientiert gestaltet sind,
+
+c) nehmen die psychischen, kognitiven und physischen Bedürfnisse und Ressourcen von Patientinnen und Patienten aller Altersstufen sowie von deren Bezugspersonen individuell und situationsbezogen wahr, richten ihr Verhalten und Handeln danach aus und berücksichtigen dabei auch geschlechtsbezogene und soziokulturelle Aspekte,
+
+d) beachten die besonderen Bedürfnisse von sterbenden Patientinnen und Patienten aller Altersstufen sowie ihrer Angehörigen,
+
+e) erkennen Kommunikationsbarrieren und setzen auch unter Nutzung nonverbaler Möglichkeiten unterstützende und kompensierende Maßnahmen ein,
+
+f) informieren und beraten bei Bedarf Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen im beruflichen Kontext.
+
+7.
+
+| In lebensbedrohlichen Krisen- und Katastrophensituationen zielgerichtet handeln | 40 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) erkennen frühzeitig lebensbedrohliche Situationen, treffen erforderliche Interventionsentscheidungen und leiten lebenserhaltende Sofortmaßnahmen nach den geltenden Richtlinien bis zum Eintreffen der Ärztin oder des Arztes ein,
+
+b) wirken interprofessionell und interdisziplinär bei der weiteren Notfallversorgung von Patientinnen und Patienten aller Altersstufen mit,
+
+c) erkennen Notsituationen in ambulanten und stationären Gesundheitseinrichtungen und wirken bei der Umsetzung von Notfall- und Katastrophenplänen mit,
+
+d) wirken in Not- und Katastrophensituationen bei der Versorgung gefährdeter Patientinnen und Patienten aller Altersstufen mit.
+
+8.
+
+| Hygienische Arbeitsweisen umfassend beherrschen und beachten | 140 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) verstehen die Notwendigkeit der allgemeinen- und der Krankenhaushygiene einschließlich betrieblich-organisatorischer und baulich-funktioneller Maßnahmen als wesentliche Grundlage ihrer beruflichen Tätigkeit,
+
+b) kennen die jeweils aktuellen evidenzbasierten und rechtlich verbindlichen Hygienerichtlinien, beachten umfassend die jeweils berufsfeldspezifischen Anforderungen der Hygiene im ambulanten und stationären Bereich und wirken verantwortlich an der Infektionsprävention mit,
+
+c) beherrschen und setzen die jeweiligen hygienischen Vorgaben und Arbeitsweisen in sterilen und unsterilen Tätigkeitsbereichen einschließlich dem Umgang mit Sterilgut um und greifen gegebenenfalls korrigierend ein,
+
+d) arbeiten sach- und fachgerecht Medizinprodukte im Tätigkeitsfeld der Sterilgutaufbereitung und -versorgung nach den Vorgaben geltender Rechtsnormen, Herstellerangaben, Richtlinien und Standards auf und führen sie einer sach- und fachgerechten Lagerung zu,
+
+e) gewährleisten in Zusammenarbeit mit anderen Berufsgruppen die Sicherung der Sterilgutversorgung,
+
+f) reflektieren auf Grundlage relevanter Rechtsvorschriften, insbesondere aus den Bereichen des Infektionsschutzes und des Arbeitsschutzes, die berufsspezifischen Arbeitsabläufe und wenden diese situationsbezogen unter Berücksichtigung des Fremd- und Eigenschutzes sicher an.
+
+9.
+
+| Freie Verteilung auf die Kompetenzschwerpunkte Stundenanzahl insgesamt: 2 100 | 200 Stunden |
+| --- | --- |
+
+### Anlage 2 — (zu § 4 Absatz 2 Nummer 1) Praktische Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten
+
+(Fundstelle: BGBl. I 2020, 2319)
+
+Die praktische Ausbildung umfasst folgende Versorgungs- und Funktionsbereiche:
+
+|  |  | Stunden |
+| --- | --- | --- |
+| Berufsspezifischer Orientierungseinsatz | 80* |  |
+| ● | Flexibel gestalteter Einsatz zu Beginn der Ausbildung bei der verantwortlichen Einrichtung der praktischen Ausbildung |  |
+| Allgemeine Pflichteinsätze in folgenden anästhesiologischen Einsatzbereichen |  |  |
+| ● | Anästhesie in der Viszeralchirurgie | 280 |
+| ● | Anästhesie in der Unfallchirurgie oder Orthopädie | 280 |
+| ● | Anästhesie in der Gynäkologie oder Urologie | 220 |
+| ● | Anästhesie im ambulanten Kontext (Krankenhaus/Tagesklinik/Praxis) | 100 |
+| ● | Aufwacheinheiten | 240 |
+| Wahlpflichteinsätze in folgenden anästhesiologischen Einsatzbereichen | 400 |  |
+| (davon mindestens 100 Stunden je Disziplin) |  |  |
+| ● | Anästhesie in der Thoraxchirurgie |  |
+| ● | Anästhesie in der Neurochirurgie |  |
+| ● | Anästhesie in der HNO |  |
+| ● | Anästhesie in der Mund-, Kiefer-, Gesichtschirurgie |  |
+| ● | Anästhesie in der Augenchirurgie |  |
+| ● | Anästhesie in der Gefäßchirurgie |  |
+| ● | Anästhesie bei Kindern |  |
+| ● | Anästhesie in der Geburtshilfe/Kreissaal (geburtshilfliche Anästhesie) |  |
+| ● | Anästhesie in anderen Fachrichtungen |  |
+| Pflichteinsätze in folgenden Funktions- und Versorgungsbereichen |  |  |
+| ● | Pflegepraktikum | 120 |
+| ● | zentrale Sterilgutversorgungsabteilung bzw. Aufbereitungseinheit für Medizinprodukte | 80 |
+| ● | Operationsdienst | 140 |
+| ● | Schmerzambulanz/Schmerzdienst | 120 |
+| ● | Notaufnahme und Ambulanz | 200 |
+| ● | Interventionelle Funktionseinheiten (Endoskopie, Katheterlabore, etc.) | 160 |
+| Stunden zur freien Verteilung | 80* |  |
+| Stundenzahl insgesamt | 2 500 |  |
+| * Berufsspezifischer Orientierungseinsatz fakultativ. Die gegebenenfalls freiwerdenden Stundenkontingente erhöhen entsprechend die Stunden zur freien Verteilung. |  |  |
+
+### Anlage 3 — (zu § 1 Absatz 2 und § 3 Absatz 1 Satz 2 Nummer 2) Theoretischer und praktischer Unterricht in der Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten
+
+(Fundstelle: BGBl. I 2020, 2320 - 2322)
 
 Der theoretische und praktische Unterricht umfasst folgende Kompetenzschwerpunkte:
 
-1. Berufsbezogene Aufgaben im ambulanten und stationären Bereich eigenverantwortlich planen und strukturiert ausführen880 Stunden Die Auszubildenden a)verstehen die Sicherstellung der Patientensicherheit als professionsübergreifende Aufgabe und übernehmen dazu die Verantwortung für den eigenen Aufgabenbereich,b)unterstützen und überwachen fachgerecht Patientinnen und Patienten aller Altersstufen vor, während und nach operativer Maßnahmen unter Berücksichtigung ihrer individuellen physischen, kognitiven und psychischen Situation und führen fachgerecht Prophylaxen durch,c)kennen umfassend auf der Grundlage medizinischer, medizinisch-technischer und weiterer bezugswissenschaftlicher Erkenntnisse unterschiedliche Operationsverfahren einschließlich Möglichkeiten und Einsatz radiologischer Diagnostik und weiterer bildgebender Verfahren sowie deren Abläufe und mögliche Komplikationen,d)bereiten eigenständig geplant und strukturiert operative Eingriffe in unterschiedlichen operativen und diagnostischen Bereichen auch unter Nutzung von Standards und Checklisten vor,e)führen geplant und strukturiert auf Grundlage von medizinischen Erkenntnissen und relevanten Kenntnissen von Bezugswissenschaften wie Naturwissenschaften, Anatomie, Physiologie, allgemeiner und spezieller Krankheitslehre und medizinischer Mikrobiologie die Instrumentiertätigkeit in den verschiedenen operativen und diagnostischen Bereichen eigenständig durch und koordinieren und kontrollieren situationsgerecht die Arbeitsabläufe unter Beachtung der Sterilzone und unter Beachtung relevanter Schutzvorschriften bezogen auf die Exposition durch Strahlung und elektromagnetische Felder,f)bereiten fachkundig operative Eingriffe berufsbezogen nach, unter Beachtung von Prozeduren der Reinigung und Aufrüstung der Eingriffsräume einschließlich deren Überwachung bei der Ausführung durch Dritte sowie die Organisation des Patientenwechsels,g)führen im Rahmen der Springertätigkeit alle notwendigen Maßnahmen fach- und sachgerecht aus und unterstützen dabei durch Koordinierung von Arbeitsprozessen das operierende Team,h)setzen spezielle medizinisch-technische Geräte im operativen Bereich auf Grundlage von Kenntnissen des Aufbaus und des Funktionsprinzips effizient und sicher ein, erkennen technische Probleme und leiten notwendige Maßnahmen zum Patienten- und Eigenschutz ein,i)verfügen über fachspezifisches Wissen mit Blick auf medizinisch-technische Geräte, Medizinprodukte, Instrumente sowie Arzneimittel im Einsatzkontext, gehen sachgerecht mit ihnen um und berücksichtigen dabei die rechtlichen Vorgaben für den Umgang,j)wirken über den operativen Versorgungsbereich hinaus bei speziellen Arbeitsablauforganisationen in Ambulanzen, Notfallaufnahmen und weiteren Funktionsbereichen mit, führen berufsbezogene Aufgaben eigenständig durch und unterstützen darüber hinaus bei der medizinischen Diagnostik und Therapie,k)führen zielgerichtet Übergabe- und Übernahmegespräche einschließlich des präzisen Beschreibens und der Dokumentation des operativen Verlaufs. verstehen die Sicherstellung der Patientensicherheit als professionsübergreifende Aufgabe und übernehmen dazu die Verantwortung für den eigenen Aufgabenbereich, unterstützen und überwachen fachgerecht Patientinnen und Patienten aller Altersstufen vor, während und nach operativer Maßnahmen unter Berücksichtigung ihrer individuellen physischen, kognitiven und psychischen Situation und führen fachgerecht Prophylaxen durch, kennen umfassend auf der Grundlage medizinischer, medizinisch-technischer und weiterer bezugswissenschaftlicher Erkenntnisse unterschiedliche Operationsverfahren einschließlich Möglichkeiten und Einsatz radiologischer Diagnostik und weiterer bildgebender Verfahren sowie deren Abläufe und mögliche Komplikationen, bereiten eigenständig geplant und strukturiert operative Eingriffe in unterschiedlichen operativen und diagnostischen Bereichen auch unter Nutzung von Standards und Checklisten vor, führen geplant und strukturiert auf Grundlage von medizinischen Erkenntnissen und relevanten Kenntnissen von Bezugswissenschaften wie Naturwissenschaften, Anatomie, Physiologie, allgemeiner und spezieller Krankheitslehre und medizinischer Mikrobiologie die Instrumentiertätigkeit in den verschiedenen operativen und diagnostischen Bereichen eigenständig durch und koordinieren und kontrollieren situationsgerecht die Arbeitsabläufe unter Beachtung der Sterilzone und unter Beachtung relevanter Schutzvorschriften bezogen auf die Exposition durch Strahlung und elektromagnetische Felder, bereiten fachkundig operative Eingriffe berufsbezogen nach, unter Beachtung von Prozeduren der Reinigung und Aufrüstung der Eingriffsräume einschließlich deren Überwachung bei der Ausführung durch Dritte sowie die Organisation des Patientenwechsels, führen im Rahmen der Springertätigkeit alle notwendigen Maßnahmen fach- und sachgerecht aus und unterstützen dabei durch Koordinierung von Arbeitsprozessen das operierende Team, setzen spezielle medizinisch-technische Geräte im operativen Bereich auf Grundlage von Kenntnissen des Aufbaus und des Funktionsprinzips effizient und sicher ein, erkennen technische Probleme und leiten notwendige Maßnahmen zum Patienten- und Eigenschutz ein, verfügen über fachspezifisches Wissen mit Blick auf medizinisch-technische Geräte, Medizinprodukte, Instrumente sowie Arzneimittel im Einsatzkontext, gehen sachgerecht mit ihnen um und berücksichtigen dabei die rechtlichen Vorgaben für den Umgang, wirken über den operativen Versorgungsbereich hinaus bei speziellen Arbeitsablauforganisationen in Ambulanzen, Notfallaufnahmen und weiteren Funktionsbereichen mit, führen berufsbezogene Aufgaben eigenständig durch und unterstützen darüber hinaus bei der medizinischen Diagnostik und Therapie, führen zielgerichtet Übergabe- und Übernahmegespräche einschließlich des präzisen Beschreibens und der Dokumentation des operativen Verlaufs.
+1.
 
-2. Bei der medizinischen Diagnostik und Therapie mitwirken und ärztliche Anordnungen eigenständig durchführen340 Stunden Die Auszubildenden a)wirken bei der medizinischen Diagnostik und Therapie bei Patientinnen und Patienten aller Altersgruppen mit,b)führen ärztlich veranlasste Maßnahmen eigenständig durch,c)wirken bei der Anwendung von radiologischen und weiteren bildgebenden Verfahren unter Beachtung des Strahlenschutzes mit,d)kennen und berücksichtigen alle relevanten rechtlichen Aspekte im Zusammenhang mit der eigenständigen Durchführung ärztlicher Anordnungen,e)kennen Krankheitsbilder, die in der Notaufnahme, in der Endoskopie und in weiteren diagnostischen und therapeutischen Funktionsbereichen häufig auftreten, leiten relevante Bezüge für eigene Tätigkeiten ab und berücksichtigen diese. wirken bei der medizinischen Diagnostik und Therapie bei Patientinnen und Patienten aller Altersgruppen mit, führen ärztlich veranlasste Maßnahmen eigenständig durch, wirken bei der Anwendung von radiologischen und weiteren bildgebenden Verfahren unter Beachtung des Strahlenschutzes mit, kennen und berücksichtigen alle relevanten rechtlichen Aspekte im Zusammenhang mit der eigenständigen Durchführung ärztlicher Anordnungen, kennen Krankheitsbilder, die in der Notaufnahme, in der Endoskopie und in weiteren diagnostischen und therapeutischen Funktionsbereichen häufig auftreten, leiten relevante Bezüge für eigene Tätigkeiten ab und berücksichtigen diese.
+| Berufsbezogene Aufgaben im ambulanten und stationären Bereich eigenverantwortlich planen und strukturiert ausführen | 880 Stunden |
+| --- | --- |
 
-3. Interdisziplinäres und interprofessionelles Handeln verantwortlich mitgestalten120 Stunden Die Auszubildenden a)sind sich der Bedeutung von Abstimmungs- und Koordinierungsprozessen in Teams bewusst, kennen und beachten die jeweils unterschiedlichen Verantwortungs- und Aufgabenbereiche und grenzen diese begründet mit dem eigenen Verantwortungs- und Aufgabenbereich ab,b)übernehmen Mitverantwortung bei der interdisziplinären und interprofessionellen Behandlung und Versorgung von Patientinnen und Patienten aller Altersstufen und unterstützen die Sicherstellung der Versorgungskontinuität an interprofessionellen und institutionellen Schnittstellen,c)übernehmen Mitverantwortung für die Organisation und Gestaltung gemeinsamer Arbeitsprozesse auch im Hinblick auf Patientenorientierung und -partizipation,d)beteiligen sich an Teamentwicklungsprozessen und gehen im Team wertschätzend miteinander um,e)sind aufmerksam für Spannungen und Konflikte im Team, reflektieren diesbezüglich die eigene Rolle und bringen sich zur Bewältigung von Spannungen und Konflikten konstruktiv ein,f)bringen die berufsfachliche Sichtweise in die interprofessionelle Kommunikation ein und kommunizieren fachsprachlich,g)beteiligen sich im Team an der Einarbeitung neuer Kolleginnen und Kollegen, leiten Auszubildende an und beraten Teammitglieder bei fachlichen Fragestellungen,h)kennen die speziellen Abläufe und Organisationsstrukturen im operativen Versorgungsbereich und wirken bei der perioperativen Versorgung von Patientinnen und Patienten aller Altersstufen mit. sind sich der Bedeutung von Abstimmungs- und Koordinierungsprozessen in Teams bewusst, kennen und beachten die jeweils unterschiedlichen Verantwortungs- und Aufgabenbereiche und grenzen diese begründet mit dem eigenen Verantwortungs- und Aufgabenbereich ab, übernehmen Mitverantwortung bei der interdisziplinären und interprofessionellen Behandlung und Versorgung von Patientinnen und Patienten aller Altersstufen und unterstützen die Sicherstellung der Versorgungskontinuität an interprofessionellen und institutionellen Schnittstellen, übernehmen Mitverantwortung für die Organisation und Gestaltung gemeinsamer Arbeitsprozesse auch im Hinblick auf Patientenorientierung und -partizipation, beteiligen sich an Teamentwicklungsprozessen und gehen im Team wertschätzend miteinander um, sind aufmerksam für Spannungen und Konflikte im Team, reflektieren diesbezüglich die eigene Rolle und bringen sich zur Bewältigung von Spannungen und Konflikten konstruktiv ein, bringen die berufsfachliche Sichtweise in die interprofessionelle Kommunikation ein und kommunizieren fachsprachlich, beteiligen sich im Team an der Einarbeitung neuer Kolleginnen und Kollegen, leiten Auszubildende an und beraten Teammitglieder bei fachlichen Fragestellungen, kennen die speziellen Abläufe und Organisationsstrukturen im operativen Versorgungsbereich und wirken bei der perioperativen Versorgung von Patientinnen und Patienten aller Altersstufen mit.
+Die Auszubildenden
 
-4. Verantwortung für die Entwicklung der eigenen Persönlichkeit übernehmen (lebenslanges Lernen), berufliches Selbstverständnis entwickeln und berufliche Anforderungen bewältigen120 Stunden Die Auszubildenden a)verstehen den Beruf in seiner Eigenständigkeit, positionieren ihn im Kontext der Gesundheitsfachberufe, entwickeln unter Berücksichtigung berufsethischer und eigener ethischer Überzeugungen ein eigenes berufliches Selbstverständnis und bringen sich kritisch in die Weiterentwicklung des Berufs ein,b)verstehen die rechtlichen, politischen und ökonomischen Zusammenhänge im Gesundheitswesen,c)bewerten das lebenslange Lernen als ein Element der persönlichen und beruflichen Weiterentwicklung, übernehmen Eigeninitiative und Verantwortung für das eigene Lernen und nutzen hierfür auch moderne Informations- und Kommunikationstechnologien,d)reflektieren persönliche und berufliche Herausforderungen in einem fortlaufenden, auch im zunehmende Einsatz digitaler Technologien begründeten, grundlegenden Wandel der Arbeitswelt und leiten daraus ihren Lernbedarf ab,e)schätzen die Zuverlässigkeit und Glaubwürdigkeit von Informationen und Techniken im Zusammenhang mit der digitalen Transformation kriteriengeleitet ein,f)erhalten und fördern die eigene Gesundheit, setzen dabei gezielt Strategien zur Kompensation und Bewältigung unvermeidbarer beruflicher Belastungen ein und nehmen frühzeitig Unterstützungsangebote wahr oder fordern diese aktiv ein. verstehen den Beruf in seiner Eigenständigkeit, positionieren ihn im Kontext der Gesundheitsfachberufe, entwickeln unter Berücksichtigung berufsethischer und eigener ethischer Überzeugungen ein eigenes berufliches Selbstverständnis und bringen sich kritisch in die Weiterentwicklung des Berufs ein, verstehen die rechtlichen, politischen und ökonomischen Zusammenhänge im Gesundheitswesen, bewerten das lebenslange Lernen als ein Element der persönlichen und beruflichen Weiterentwicklung, übernehmen Eigeninitiative und Verantwortung für das eigene Lernen und nutzen hierfür auch moderne Informations- und Kommunikationstechnologien, reflektieren persönliche und berufliche Herausforderungen in einem fortlaufenden, auch im zunehmende Einsatz digitaler Technologien begründeten, grundlegenden Wandel der Arbeitswelt und leiten daraus ihren Lernbedarf ab, schätzen die Zuverlässigkeit und Glaubwürdigkeit von Informationen und Techniken im Zusammenhang mit der digitalen Transformation kriteriengeleitet ein, erhalten und fördern die eigene Gesundheit, setzen dabei gezielt Strategien zur Kompensation und Bewältigung unvermeidbarer beruflicher Belastungen ein und nehmen frühzeitig Unterstützungsangebote wahr oder fordern diese aktiv ein.
+a) verstehen die Sicherstellung der Patientensicherheit als professionsübergreifende Aufgabe und übernehmen dazu die Verantwortung für den eigenen Aufgabenbereich,
 
-5. Das eigene Handeln an rechtlichen Vorgaben und Qualitätskriterien ausrichten140 Stunden Die Auszubildenden a)üben den Beruf im Rahmen der relevanten rechtlichen Vorgaben sowie unter Berücksichtigung ihrer ausbildungs- und berufsbezogenen Rechte und Pflichten aus,b)kennen das deutsche Gesundheitswesen in seinen wesentlichen Strukturen, erfassen Entwicklungen in diesem Bereich und schätzen die Folgen für den eigenen Beruf ein,c)berücksichtigen im Arbeitsprozess Versorgungskontexte und Systemzusammenhänge und beachten ökonomische und ökologische Prinzipien,d)verstehen Qualitätsentwicklung und -sicherung als rechtlich verankertes und interdisziplinäres Anliegen, wirken an der Entwicklung von qualitätssichernden Maßnahmen mit und integrieren Anforderungen der internen und externen Qualitätssicherung und des Risikomanagements in das berufliche Handeln,e)erkennen unerwünschte Ereignisse und Fehler, nehmen sicherheitsrelevante Ereignisse wahr und nutzen diese Erkenntnisse für die Verbesserung der Patientensicherheit, kennen Berichtssysteme zur Meldung und setzen diese gezielt ein,f)kennen anfallende Dokumentationspflichten und führen diese eigenständig und fach- und zeitgerecht durch,g)kennen die berufsbezogene Bedeutung des Datenschutzes und der Datensicherheit und berücksichtigen diese in ihrer Tätigkeit. üben den Beruf im Rahmen der relevanten rechtlichen Vorgaben sowie unter Berücksichtigung ihrer ausbildungs- und berufsbezogenen Rechte und Pflichten aus, kennen das deutsche Gesundheitswesen in seinen wesentlichen Strukturen, erfassen Entwicklungen in diesem Bereich und schätzen die Folgen für den eigenen Beruf ein, berücksichtigen im Arbeitsprozess Versorgungskontexte und Systemzusammenhänge und beachten ökonomische und ökologische Prinzipien, verstehen Qualitätsentwicklung und -sicherung als rechtlich verankertes und interdisziplinäres Anliegen, wirken an der Entwicklung von qualitätssichernden Maßnahmen mit und integrieren Anforderungen der internen und externen Qualitätssicherung und des Risikomanagements in das berufliche Handeln, erkennen unerwünschte Ereignisse und Fehler, nehmen sicherheitsrelevante Ereignisse wahr und nutzen diese Erkenntnisse für die Verbesserung der Patientensicherheit, kennen Berichtssysteme zur Meldung und setzen diese gezielt ein, kennen anfallende Dokumentationspflichten und führen diese eigenständig und fach- und zeitgerecht durch, kennen die berufsbezogene Bedeutung des Datenschutzes und der Datensicherheit und berücksichtigen diese in ihrer Tätigkeit.
+b) unterstützen und überwachen fachgerecht Patientinnen und Patienten aller Altersstufen vor, während und nach operativer Maßnahmen unter Berücksichtigung ihrer individuellen physischen, kognitiven und psychischen Situation und führen fachgerecht Prophylaxen durch,
 
-6. Mit Patientinnen und Patienten aller Altersstufen und deren Bezugspersonen unter Berücksichtigung soziologischer, psychologischer, kognitiver, kultureller und ethischer Aspekte kommunizieren und interagieren120 Stunden Die Auszubildenden a)richten Kommunikation und Interaktion an Grundlagen aus Psychologie und Soziologie aus und orientieren sich an berufsethischen Werten,b)gestalten professionelle Beziehungen mit Patientinnen und Patienten aller Altersstufen, die von Empathie und Wertschätzung gekennzeichnet und auch bei divergierenden Zielsetzungen oder Sichtweisen verständigungsorientiert gestaltet sind,c)nehmen die psychischen, kognitiven und physischen Bedürfnisse und Ressourcen von Patientinnen und Patienten aller Altersstufen sowie von deren Bezugspersonen individuell und situationsbezogen wahr, richten ihr Verhalten und Handeln danach aus und berücksichtigen dabei auch geschlechtsbezogene und soziokulturelle Aspekte,d)beachten die besonderen Bedürfnisse von sterbenden Patientinnen und Patienten aller Altersstufen sowie ihrer Angehörigen,e)erkennen Kommunikationsbarrieren und setzen auch unter Nutzung nonverbaler Möglichkeiten unterstützende und kompensierende Maßnahmen ein,f)informieren und beraten bei Bedarf Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen im beruflichen Kontext. richten Kommunikation und Interaktion an Grundlagen aus Psychologie und Soziologie aus und orientieren sich an berufsethischen Werten, gestalten professionelle Beziehungen mit Patientinnen und Patienten aller Altersstufen, die von Empathie und Wertschätzung gekennzeichnet und auch bei divergierenden Zielsetzungen oder Sichtweisen verständigungsorientiert gestaltet sind, nehmen die psychischen, kognitiven und physischen Bedürfnisse und Ressourcen von Patientinnen und Patienten aller Altersstufen sowie von deren Bezugspersonen individuell und situationsbezogen wahr, richten ihr Verhalten und Handeln danach aus und berücksichtigen dabei auch geschlechtsbezogene und soziokulturelle Aspekte, beachten die besonderen Bedürfnisse von sterbenden Patientinnen und Patienten aller Altersstufen sowie ihrer Angehörigen, erkennen Kommunikationsbarrieren und setzen auch unter Nutzung nonverbaler Möglichkeiten unterstützende und kompensierende Maßnahmen ein, informieren und beraten bei Bedarf Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen im beruflichen Kontext.
+c) kennen umfassend auf der Grundlage medizinischer, medizinisch-technischer und weiterer bezugswissenschaftlicher Erkenntnisse unterschiedliche Operationsverfahren einschließlich Möglichkeiten und Einsatz radiologischer Diagnostik und weiterer bildgebender Verfahren sowie deren Abläufe und mögliche Komplikationen,
 
-7. In lebensbedrohlichen Krisen- und Katastrophensituationen zielgerichtet handeln40 Stunden Die Auszubildenden a)erkennen frühzeitig lebensbedrohliche Situationen, treffen erforderliche Interventionsentscheidungen und leiten lebenserhaltende Sofortmaßnahmen nach den geltenden Richtlinien bis zum Eintreffen der Ärztin oder des Arztes ein,b)wirken interprofessionell und interdisziplinär bei der weiteren Notfallversorgung von Patientinnen und Patienten aller Altersstufen mit,c)erkennen Notsituationen in ambulanten und stationären Gesundheitseinrichtungen und wirken bei der Umsetzung von Notfall- und Katastrophenplänen mit,d)wirken in Not- und Katastrophensituationen bei der Versorgung gefährdeter Patientinnen und Patienten aller Altersstufen mit. erkennen frühzeitig lebensbedrohliche Situationen, treffen erforderliche Interventionsentscheidungen und leiten lebenserhaltende Sofortmaßnahmen nach den geltenden Richtlinien bis zum Eintreffen der Ärztin oder des Arztes ein, wirken interprofessionell und interdisziplinär bei der weiteren Notfallversorgung von Patientinnen und Patienten aller Altersstufen mit, erkennen Notsituationen in ambulanten und stationären Gesundheitseinrichtungen und wirken bei der Umsetzung von Notfall- und Katastrophenplänen mit, wirken in Not- und Katastrophensituationen bei der Versorgung gefährdeter Patientinnen und Patienten aller Altersstufen mit.
+d) bereiten eigenständig geplant und strukturiert operative Eingriffe in unterschiedlichen operativen und diagnostischen Bereichen auch unter Nutzung von Standards und Checklisten vor,
 
-8. Hygienische Arbeitsweisen umfassend beherrschen und beachten140 Stunden Die Auszubildenden a)verstehen die Notwendigkeit der allgemeinen- und Krankenhaushygiene einschließlich betrieblich-organisatorischer und baulich-funktioneller Maßnahmen als wesentliche Grundlage ihrer beruflichen Tätigkeit,b)kennen die jeweils aktuellen evidenzbasierten und rechtlich verbindlichen Hygienerichtlinien und beachten umfassend die jeweils berufsfeldspezifischen Anforderungen der Hygiene im ambulanten und stationären Bereich und wirken verantwortlich an der Infektionsprävention mit,c)beherrschen und setzen die jeweiligen hygienischen Vorgaben und Arbeitsweisen in sterilen und unsterilen Tätigkeitsbereichen einschließlich dem Umgang mit Sterilgut um und greifen gegebenenfalls korrigierend ein,d)arbeiten sach- und fachgerecht Medizinprodukte im Tätigkeitsfeld der Sterilgutaufbereitung und -versorgung nach den Vorgaben geltender Rechtsnormen, Herstellerangaben, Richtlinien und Standards auf und führen sie einer sach- und fachgerechten Lagerung zu,e)gewährleisten in Zusammenarbeit mit anderen Berufsgruppen die Sicherung der Sterilgutversorgung,f)reflektieren auf Grundlage relevanter Rechtsvorschriften, insbesondere aus den Bereichen des Infektionsschutzes und Arbeitsschutzes, die berufsspezifischen Arbeitsabläufe und wenden diese situationsbezogen unter Berücksichtigung des Fremd- und Eigenschutzes sicher an. verstehen die Notwendigkeit der allgemeinen- und Krankenhaushygiene einschließlich betrieblich-organisatorischer und baulich-funktioneller Maßnahmen als wesentliche Grundlage ihrer beruflichen Tätigkeit, kennen die jeweils aktuellen evidenzbasierten und rechtlich verbindlichen Hygienerichtlinien und beachten umfassend die jeweils berufsfeldspezifischen Anforderungen der Hygiene im ambulanten und stationären Bereich und wirken verantwortlich an der Infektionsprävention mit, beherrschen und setzen die jeweiligen hygienischen Vorgaben und Arbeitsweisen in sterilen und unsterilen Tätigkeitsbereichen einschließlich dem Umgang mit Sterilgut um und greifen gegebenenfalls korrigierend ein, arbeiten sach- und fachgerecht Medizinprodukte im Tätigkeitsfeld der Sterilgutaufbereitung und -versorgung nach den Vorgaben geltender Rechtsnormen, Herstellerangaben, Richtlinien und Standards auf und führen sie einer sach- und fachgerechten Lagerung zu, gewährleisten in Zusammenarbeit mit anderen Berufsgruppen die Sicherung der Sterilgutversorgung, reflektieren auf Grundlage relevanter Rechtsvorschriften, insbesondere aus den Bereichen des Infektionsschutzes und Arbeitsschutzes, die berufsspezifischen Arbeitsabläufe und wenden diese situationsbezogen unter Berücksichtigung des Fremd- und Eigenschutzes sicher an.
+e) führen geplant und strukturiert auf Grundlage von medizinischen Erkenntnissen und relevanten Kenntnissen von Bezugswissenschaften wie Naturwissenschaften, Anatomie, Physiologie, allgemeiner und spezieller Krankheitslehre und medizinischer Mikrobiologie die Instrumentiertätigkeit in den verschiedenen operativen und diagnostischen Bereichen eigenständig durch und koordinieren und kontrollieren situationsgerecht die Arbeitsabläufe unter Beachtung der Sterilzone und unter Beachtung relevanter Schutzvorschriften bezogen auf die Exposition durch Strahlung und elektromagnetische Felder,
 
-9. Freie Verteilung auf die KompetenzschwerpunkteStundenanzahl insgesamt: 2 100200 Stunden
+f) bereiten fachkundig operative Eingriffe berufsbezogen nach, unter Beachtung von Prozeduren der Reinigung und Aufrüstung der Eingriffsräume einschließlich deren Überwachung bei der Ausführung durch Dritte sowie die Organisation des Patientenwechsels,
 
-### Anlage 4 — (zu § 4 Absatz 2 Nummer 2)
+g) führen im Rahmen der Springertätigkeit alle notwendigen Maßnahmen fach- und sachgerecht aus und unterstützen dabei durch Koordinierung von Arbeitsprozessen das operierende Team,
 
-### Anlage 5 — (zu § 18 Absatz 2 Nummer 1 Buchstabe b)
+h) setzen spezielle medizinisch-technische Geräte im operativen Bereich auf Grundlage von Kenntnissen des Aufbaus und des Funktionsprinzips effizient und sicher ein, erkennen technische Probleme und leiten notwendige Maßnahmen zum Patienten- und Eigenschutz ein,
+
+i) verfügen über fachspezifisches Wissen mit Blick auf medizinisch-technische Geräte, Medizinprodukte, Instrumente sowie Arzneimittel im Einsatzkontext, gehen sachgerecht mit ihnen um und berücksichtigen dabei die rechtlichen Vorgaben für den Umgang,
+
+j) wirken über den operativen Versorgungsbereich hinaus bei speziellen Arbeitsablauforganisationen in Ambulanzen, Notfallaufnahmen und weiteren Funktionsbereichen mit, führen berufsbezogene Aufgaben eigenständig durch und unterstützen darüber hinaus bei der medizinischen Diagnostik und Therapie,
+
+k) führen zielgerichtet Übergabe- und Übernahmegespräche einschließlich des präzisen Beschreibens und der Dokumentation des operativen Verlaufs.
+
+2.
+
+| Bei der medizinischen Diagnostik und Therapie mitwirken und ärztliche Anordnungen eigenständig durchführen | 340 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) wirken bei der medizinischen Diagnostik und Therapie bei Patientinnen und Patienten aller Altersgruppen mit,
+
+b) führen ärztlich veranlasste Maßnahmen eigenständig durch,
+
+c) wirken bei der Anwendung von radiologischen und weiteren bildgebenden Verfahren unter Beachtung des Strahlenschutzes mit,
+
+d) kennen und berücksichtigen alle relevanten rechtlichen Aspekte im Zusammenhang mit der eigenständigen Durchführung ärztlicher Anordnungen,
+
+e) kennen Krankheitsbilder, die in der Notaufnahme, in der Endoskopie und in weiteren diagnostischen und therapeutischen Funktionsbereichen häufig auftreten, leiten relevante Bezüge für eigene Tätigkeiten ab und berücksichtigen diese.
+
+3.
+
+| Interdisziplinäres und interprofessionelles Handeln verantwortlich mitgestalten | 120 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) sind sich der Bedeutung von Abstimmungs- und Koordinierungsprozessen in Teams bewusst, kennen und beachten die jeweils unterschiedlichen Verantwortungs- und Aufgabenbereiche und grenzen diese begründet mit dem eigenen Verantwortungs- und Aufgabenbereich ab,
+
+b) übernehmen Mitverantwortung bei der interdisziplinären und interprofessionellen Behandlung und Versorgung von Patientinnen und Patienten aller Altersstufen und unterstützen die Sicherstellung der Versorgungskontinuität an interprofessionellen und institutionellen Schnittstellen,
+
+c) übernehmen Mitverantwortung für die Organisation und Gestaltung gemeinsamer Arbeitsprozesse auch im Hinblick auf Patientenorientierung und -partizipation,
+
+d) beteiligen sich an Teamentwicklungsprozessen und gehen im Team wertschätzend miteinander um,
+
+e) sind aufmerksam für Spannungen und Konflikte im Team, reflektieren diesbezüglich die eigene Rolle und bringen sich zur Bewältigung von Spannungen und Konflikten konstruktiv ein,
+
+f) bringen die berufsfachliche Sichtweise in die interprofessionelle Kommunikation ein und kommunizieren fachsprachlich,
+
+g) beteiligen sich im Team an der Einarbeitung neuer Kolleginnen und Kollegen, leiten Auszubildende an und beraten Teammitglieder bei fachlichen Fragestellungen,
+
+h) kennen die speziellen Abläufe und Organisationsstrukturen im operativen Versorgungsbereich und wirken bei der perioperativen Versorgung von Patientinnen und Patienten aller Altersstufen mit.
+
+4.
+
+| Verantwortung für die Entwicklung der eigenen Persönlichkeit übernehmen (lebenslanges Lernen), berufliches Selbstverständnis entwickeln und berufliche Anforderungen bewältigen | 120 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) verstehen den Beruf in seiner Eigenständigkeit, positionieren ihn im Kontext der Gesundheitsfachberufe, entwickeln unter Berücksichtigung berufsethischer und eigener ethischer Überzeugungen ein eigenes berufliches Selbstverständnis und bringen sich kritisch in die Weiterentwicklung des Berufs ein,
+
+b) verstehen die rechtlichen, politischen und ökonomischen Zusammenhänge im Gesundheitswesen,
+
+c) bewerten das lebenslange Lernen als ein Element der persönlichen und beruflichen Weiterentwicklung, übernehmen Eigeninitiative und Verantwortung für das eigene Lernen und nutzen hierfür auch moderne Informations- und Kommunikationstechnologien,
+
+d) reflektieren persönliche und berufliche Herausforderungen in einem fortlaufenden, auch im zunehmende Einsatz digitaler Technologien begründeten, grundlegenden Wandel der Arbeitswelt und leiten daraus ihren Lernbedarf ab,
+
+e) schätzen die Zuverlässigkeit und Glaubwürdigkeit von Informationen und Techniken im Zusammenhang mit der digitalen Transformation kriteriengeleitet ein,
+
+f) erhalten und fördern die eigene Gesundheit, setzen dabei gezielt Strategien zur Kompensation und Bewältigung unvermeidbarer beruflicher Belastungen ein und nehmen frühzeitig Unterstützungsangebote wahr oder fordern diese aktiv ein.
+
+5.
+
+| Das eigene Handeln an rechtlichen Vorgaben und Qualitätskriterien ausrichten | 140 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) üben den Beruf im Rahmen der relevanten rechtlichen Vorgaben sowie unter Berücksichtigung ihrer ausbildungs- und berufsbezogenen Rechte und Pflichten aus,
+
+b) kennen das deutsche Gesundheitswesen in seinen wesentlichen Strukturen, erfassen Entwicklungen in diesem Bereich und schätzen die Folgen für den eigenen Beruf ein,
+
+c) berücksichtigen im Arbeitsprozess Versorgungskontexte und Systemzusammenhänge und beachten ökonomische und ökologische Prinzipien,
+
+d) verstehen Qualitätsentwicklung und -sicherung als rechtlich verankertes und interdisziplinäres Anliegen, wirken an der Entwicklung von qualitätssichernden Maßnahmen mit und integrieren Anforderungen der internen und externen Qualitätssicherung und des Risikomanagements in das berufliche Handeln,
+
+e) erkennen unerwünschte Ereignisse und Fehler, nehmen sicherheitsrelevante Ereignisse wahr und nutzen diese Erkenntnisse für die Verbesserung der Patientensicherheit, kennen Berichtssysteme zur Meldung und setzen diese gezielt ein,
+
+f) kennen anfallende Dokumentationspflichten und führen diese eigenständig und fach- und zeitgerecht durch,
+
+g) kennen die berufsbezogene Bedeutung des Datenschutzes und der Datensicherheit und berücksichtigen diese in ihrer Tätigkeit.
+
+6.
+
+| Mit Patientinnen und Patienten aller Altersstufen und deren Bezugspersonen unter Berücksichtigung soziologischer, psychologischer, kognitiver, kultureller und ethischer Aspekte kommunizieren und interagieren | 120 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) richten Kommunikation und Interaktion an Grundlagen aus Psychologie und Soziologie aus und orientieren sich an berufsethischen Werten,
+
+b) gestalten professionelle Beziehungen mit Patientinnen und Patienten aller Altersstufen, die von Empathie und Wertschätzung gekennzeichnet und auch bei divergierenden Zielsetzungen oder Sichtweisen verständigungsorientiert gestaltet sind,
+
+c) nehmen die psychischen, kognitiven und physischen Bedürfnisse und Ressourcen von Patientinnen und Patienten aller Altersstufen sowie von deren Bezugspersonen individuell und situationsbezogen wahr, richten ihr Verhalten und Handeln danach aus und berücksichtigen dabei auch geschlechtsbezogene und soziokulturelle Aspekte,
+
+d) beachten die besonderen Bedürfnisse von sterbenden Patientinnen und Patienten aller Altersstufen sowie ihrer Angehörigen,
+
+e) erkennen Kommunikationsbarrieren und setzen auch unter Nutzung nonverbaler Möglichkeiten unterstützende und kompensierende Maßnahmen ein,
+
+f) informieren und beraten bei Bedarf Patientinnen und Patienten aller Altersstufen sowie deren Bezugspersonen im beruflichen Kontext.
+
+7.
+
+| In lebensbedrohlichen Krisen- und Katastrophensituationen zielgerichtet handeln | 40 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) erkennen frühzeitig lebensbedrohliche Situationen, treffen erforderliche Interventionsentscheidungen und leiten lebenserhaltende Sofortmaßnahmen nach den geltenden Richtlinien bis zum Eintreffen der Ärztin oder des Arztes ein,
+
+b) wirken interprofessionell und interdisziplinär bei der weiteren Notfallversorgung von Patientinnen und Patienten aller Altersstufen mit,
+
+c) erkennen Notsituationen in ambulanten und stationären Gesundheitseinrichtungen und wirken bei der Umsetzung von Notfall- und Katastrophenplänen mit,
+
+d) wirken in Not- und Katastrophensituationen bei der Versorgung gefährdeter Patientinnen und Patienten aller Altersstufen mit.
+
+8.
+
+| Hygienische Arbeitsweisen umfassend beherrschen und beachten | 140 Stunden |
+| --- | --- |
+
+Die Auszubildenden
+
+a) verstehen die Notwendigkeit der allgemeinen- und Krankenhaushygiene einschließlich betrieblich-organisatorischer und baulich-funktioneller Maßnahmen als wesentliche Grundlage ihrer beruflichen Tätigkeit,
+
+b) kennen die jeweils aktuellen evidenzbasierten und rechtlich verbindlichen Hygienerichtlinien und beachten umfassend die jeweils berufsfeldspezifischen Anforderungen der Hygiene im ambulanten und stationären Bereich und wirken verantwortlich an der Infektionsprävention mit,
+
+c) beherrschen und setzen die jeweiligen hygienischen Vorgaben und Arbeitsweisen in sterilen und unsterilen Tätigkeitsbereichen einschließlich dem Umgang mit Sterilgut um und greifen gegebenenfalls korrigierend ein,
+
+d) arbeiten sach- und fachgerecht Medizinprodukte im Tätigkeitsfeld der Sterilgutaufbereitung und -versorgung nach den Vorgaben geltender Rechtsnormen, Herstellerangaben, Richtlinien und Standards auf und führen sie einer sach- und fachgerechten Lagerung zu,
+
+e) gewährleisten in Zusammenarbeit mit anderen Berufsgruppen die Sicherung der Sterilgutversorgung,
+
+f) reflektieren auf Grundlage relevanter Rechtsvorschriften, insbesondere aus den Bereichen des Infektionsschutzes und Arbeitsschutzes, die berufsspezifischen Arbeitsabläufe und wenden diese situationsbezogen unter Berücksichtigung des Fremd- und Eigenschutzes sicher an.
+
+9.
+
+| Freie Verteilung auf die Kompetenzschwerpunkte Stundenanzahl insgesamt: 2 100 | 200 Stunden |
+| --- | --- |
+
+### Anlage 4 — (zu § 4 Absatz 2 Nummer 2) Praktische Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten
+
+(Fundstelle: BGBl. I 2020, 2323)
+
+Die praktische Ausbildung umfasst folgende Versorgungs- und Funktionsbereiche:
+
+|  |  | Stunden |
+| --- | --- | --- |
+| Berufsspezifischer Orientierungseinsatz | 80* |  |
+| ● | Flexibel gestalteter Einsatz zu Beginn der Ausbildung bei der verantwortlichen Einrichtung der praktischen Ausbildung |  |
+| Allgemeine Pflichteinsätze in folgenden operativen Einsatzbereichen |  |  |
+| ● | Viszeralchirurgie | 480 |
+| ● | Unfallchirurgie oder Orthopädie | 480 |
+| ● | Gynäkologie oder Urologie | 200 |
+| ● | Ambulantes Operieren (Krankenhaus/Tagesklinik/Praxis) | 120 |
+| Wahlpflichteinsätze in folgenden Disziplinen und Einsatzbereichen | 400 |  |
+| (davon mindestens 200 Stunden je Disziplin) |  |  |
+| ● | Thoraxchirurgie |  |
+| ● | Neurochirurgie |  |
+| ● | HNO |  |
+| ● | Mund-, Kiefer-, Gesichtschirurgie |  |
+| ● | Augenchirurgie |  |
+| ● | Gefäßchirurgie |  |
+| ● | Operative Eingriffe bei Kindern |  |
+| ● | und andere Disziplinen |  |
+| Pflichteinsätze in folgenden Funktions- und Versorgungsbereichen |  |  |
+| ● | Pflegepraktikum | 120 |
+| ● | zentrale Sterilgutversorgungsabteilung bzw. Aufbereitungseinheit für Medizinprodukte | 80 |
+| ● | Anästhesie | 140 |
+| ● | Notaufnahme und Ambulanz | 200 |
+| ● | Interventionelle Funktionseinheiten (Endoskopie, Katheterlabore, etc.) | 120 |
+| Stunden zur freien Verteilung | 80* |  |
+| Stundenzahl insgesamt | 2 500 |  |
+
+* Berufsspezifischer Orientierungseinsatz fakultativ. Die gegebenenfalls freiwerdenden Stundenkontingente erhöhen entsprechend die Stunden zur freien Verteilung.
+
+### Anlage 5 — (zu § 18 Absatz 2 Nummer 1 Buchstabe b) Bescheinigung über die Teilnahme am theoretischen und praktischen Unterricht und an der praktischen Ausbildung
+
+(Fundstelle: BGBl. I 2020, 2324)
+
+Bescheinigung über die Teilnahme am theoretischen und praktischen Unterricht und an der praktischen Ausbildung
+
+| Name, Vorname |  |
+| --- | --- |
+| Geburtsdatum | Geburtsort |
 
 hat in der Zeit vom ___________________ bis ___________________ mit Erfolg an dem theoretischen und praktischen Unterricht sowie an der praktischen Ausbildung für
 
@@ -1152,18 +1610,171 @@ hat in der Zeit vom ___________________ bis ___________________ mit Erfolg an de
 
 gemäß § 13 Absatz 1 des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes in Verbindung mit § 1 der Anästhesietechnische- und Operationstechnische-Assistenten-Ausbildungs- und -Prüfungsverordnung teilgenommen.
 
+Die Ausbildung ist – nicht – über die nach dem Anästhesietechnische- und Operationstechnische-Assistenten-Gesetz zulässigen Fehlzeiten hinaus – um _____ Stunden* – unterbrochen worden.
+
+| Ort, Datum |  |  |
+| --- | --- | --- |
+|  | (Stempel) |  |
+| Unterschrift oder qualifizierte elektronische Signatur der Schulleitung |  |  |
+
+Nichtzutreffendes streichen.
+
 ### Anlage 6 — (zu § 47 Absatz 1)
 
-### Anlage 7 — (zu § 50 Absatz 2)
+(Fundstelle: BGBl. I 2020, 2325)
 
-### Anlage 8 — (zu § 50 Absatz 3)
+Die/der Vorsitzende des Prüfungsausschusses
+
+Zeugnis über die staatliche Prüfung zum Führen der Berufsbezeichnung
+
+„______________________________________________“
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| hat am _______________ die staatliche Prüfung nach § 1 Absatz 2 Nummer 1 – § 2 Absatz 2 Nummer 1* des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes vor dem Prüfungsausschuss bei der |  |  |
+|  | (Bezeichnung der Schule) |  |
+| in | bestanden. |  |
+| Sie/Er hat folgende Prüfungsnoten erhalten: |  |  |
+| 1. im schriftlichen Teil der Prüfung | „___________________ “ |  |
+| 2. im mündlichen Teil der Prüfung | „___________________ “ |  |
+| 3. im praktischen Teil der Prüfung | „___________________ “ |  |
+| Gesamtnote der staatlichen Prüfung (auf der Grundlage der Prüfungsnoten der Nummern 1 bis 3) |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift oder qualifizierte elektronische Signatur der/des Vorsitzenden des Prüfungsausschusses) |  |  |
+
+Nichtzutreffendes streichen.
+
+### Anlage 7 — (zu § 50 Absatz 2) Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung
+
+(Fundstelle: BGBl. I 2020, 2326)
+
+Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| erhält auf Grund des § 1 Absatz 1 – § 2 Absatz 1* des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes mit Wirkung vom heutigen Tage die Erlaubnis, die Berufsbezeichnung |  |  |
+| „______________________________________________“ |  |  |
+| zu führen. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |  |
+
+Nichtzutreffendes streichen.
+
+### Anlage 8 — (zu § 50 Absatz 3) Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung
+
+(Fundstelle: BGBl. I 2020, 2327)
+
+Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| erhält auf Grund des § 1 Absatz 1 – § 2 Absatz 1* des Anästhesietechnische- und Operationstechnische-Assistenten-Gesetzes mit Wirkung vom heutigen Tage die Erlaubnis, die Berufsbezeichnung |  |  |
+| „______________________________________________“ |  |  |
+| zu führen. |  |  |
+| Die Berufsqualifikation wurde auf Grundlage von |  |  |
+| erworben. |  |  |
+| Die auf dieser Grundlage erteilte Berechtigung zum Führen der Berufsbezeichnung wurde am ____________________ erteilt. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |  |
+
+Nichtzutreffendes streichen.
 
 ### Anlage 9 — (zu § 62 Absatz 2)
 
+(Fundstelle: BGBl. I 2020, 2328)
+
+Die/der Vorsitzende des Prüfungsausschusses
+
+Bescheinigung über die staatliche Eignungsprüfung
+
+„______________________________________________“
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| hat am _______________________ die staatliche Eignungsprüfung nach den §§ 55 ff. der Anästhesietechnische- und Operationstechnische-Assistenten-Ausbildungs- und -Prüfungsverordnung bestanden/nicht bestanden. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift oder qualifizierte elektronische Signatur der/des Vorsitzenden des Prüfungsausschusses) |  |  |
+
+Nichtzutreffendes streichen.
+
 ### Anlage 10 — (zu § 65 Absatz 2)
+
+(Fundstelle: BGBl. I 2020, 2329)
+
+__________________________________________ Bezeichnung der Einrichtung
+
+Bescheinigung über die Teilnahme am Anpassungslehrgang
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| hat in der Zeit vom ___________________ bis ___________________ regelmäßig und mit Erfolg an dem Anpassungslehrgang teilgenommen, der nach den §§ 63 ff. der Anästhesietechnische- und Operationstechnische-Assistenten-Ausbildungs- und -Prüfungsverordnung von der zuständigen Behörde festgelegt wurde. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift(en) oder qualifizierte elektronische Signatur(en) der Einrichtung) |  |  |
 
 ### Anlage 11 — (zu § 80 Absatz 2)
 
+(Fundstelle: BGBl. I 2020, 2330)
+
+Die/der Vorsitzende des Prüfungsausschusses
+
+Bescheinigung über die staatliche Kenntnisprüfung
+
+„______________________________________________“
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| hat am _____________________ die staatliche Kenntnisprüfung nach den §§ 66 ff. der Anästhesietechnische- und Operationstechnische-Assistenten-Ausbildungs- und -Prüfungsverordnung bestanden/nicht bestanden. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift oder qualifizierte elektronische Signatur der/des Vorsitzenden des Prüfungsausschusses) |  |  |
+
+Nichtzutreffendes streichen.
+
 ### Anlage 12 — (zu § 86 Absatz 2)
 
+(Fundstelle: BGBl. I 2020, 2331)
+
+__________________________________________ Bezeichnung der Einrichtung
+
+Bescheinigung über die Teilnahme am Anpassungslehrgang
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| hat in der Zeit vom ___________________ bis ___________________ regelmäßig und mit Erfolg an dem Anpassungslehrgang teilgenommen, der nach den §§ 81 ff. der Anästhesietechnische- und Operationstechnische-Assistenten-Ausbildungs- und Prüfungsverordnung von der zuständigen Behörde festgelegt wurde. Das Abschlussgespräch hat sie/er bestanden/nicht bestanden. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift(en) oder qualifizierte elektronische Signatur(en) der Einrichtung) |  |  |
+
+Nichtzutreffendes streichen.
+
 ### Anlage 13 — (zu § 105 Absatz 2)
+
+(Fundstelle: BGBl. I 2020, 2332)
+
+Die/der Vorsitzende des Prüfungsausschusses
+
+Bescheinigung über die staatliche Nachprüfung
+
+„______________________________________________“
+
+| Name, Vorname |  |  |
+| --- | --- | --- |
+| Geburtsdatum | Geburtsort |  |
+| hat am __________________________ die staatliche Nachprüfung nach den §§ 91 ff. der Anästhesietechnische- und Operationstechnische-Assistenten-Ausbildungs- und -Prüfungsverordnung bestanden/nicht bestanden. |  |  |
+| Ort, Datum |  |  |
+|  | (Siegel) |  |
+| (Unterschrift oder qualifizierte elektronische Signatur der/des Vorsitzenden des Prüfungsausschusses) |  |  |
+
+Nichtzutreffendes streichen.

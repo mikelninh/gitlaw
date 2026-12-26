@@ -64,19 +64,75 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Im Prüfungsfach "Grundlagen für kostenbewußtes Handeln" soll die zu prüfende Person nachweisen, daß er volks- und betriebswirtschaftliche Grundkenntnisse besitzt und wirtschaftliche Zusammenhänge erkennen und beurteilen kann. Darüber hinaus soll sie insbesondere nachweisen, daß sie organisatorische Erfordernisse des Betriebes, auch in ihrer Bedeutung als Kostenfaktoren, beurteilen und notwendige Organisationstechniken an Hand von Beispielen aus der Praxis anwenden kann. In diesem Rahmen können geprüft werden:
 
-1. Aus der Volkswirtschaftslehre:a)Produktionsformen,b)Wirtschaftssysteme,c)Unternehmens-, Organisations- und Verwaltungsformen und ihre Zusammenschlüsse,d)Organisationen und Verbände der Wirtschaft,e)Verwaltungswirtschaftslehre:aa)Grundkenntnisse des Haushalts- und Kassenwesens,bb)Betriebsabrechnung,cc)Akten- und Karteiführung,dd)Anfertigen von Berichten und Statistiken; Produktionsformen, Wirtschaftssysteme, Unternehmens-, Organisations- und Verwaltungsformen und ihre Zusammenschlüsse, Organisationen und Verbände der Wirtschaft, Verwaltungswirtschaftslehre:aa)Grundkenntnisse des Haushalts- und Kassenwesens,bb)Betriebsabrechnung,cc)Akten- und Karteiführung,dd)Anfertigen von Berichten und Statistiken; Grundkenntnisse des Haushalts- und Kassenwesens, Betriebsabrechnung, Akten- und Karteiführung, Anfertigen von Berichten und Statistiken;
+1. Aus der Volkswirtschaftslehre:
 
-2. Aus der Betriebswirtschaftslehre:a)Betriebsorganisation:aa)Aufbauorganisation,bb)Arbeitsplanung,cc)Arbeitssteuerung,dd)Arbeitskontrolle,b)Organisations- und Informationstechniken, Kommunikationstechnik,c)Kaufmännische Buchführung und Kostenrechnung. Betriebsorganisation:aa)Aufbauorganisation,bb)Arbeitsplanung,cc)Arbeitssteuerung,dd)Arbeitskontrolle, Aufbauorganisation, Arbeitsplanung, Arbeitssteuerung, Arbeitskontrolle, Organisations- und Informationstechniken, Kommunikationstechnik, Kaufmännische Buchführung und Kostenrechnung.
+a) Produktionsformen,
+
+b) Wirtschaftssysteme,
+
+c) Unternehmens-, Organisations- und Verwaltungsformen und ihre Zusammenschlüsse,
+
+d) Organisationen und Verbände der Wirtschaft,
+
+e) Verwaltungswirtschaftslehre:
+
+aa) Grundkenntnisse des Haushalts- und Kassenwesens,
+
+bb) Betriebsabrechnung,
+
+cc) Akten- und Karteiführung,
+
+dd) Anfertigen von Berichten und Statistiken;
+
+2. Aus der Betriebswirtschaftslehre:
+
+a) Betriebsorganisation:
+
+aa) Aufbauorganisation,
+
+bb) Arbeitsplanung,
+
+cc) Arbeitssteuerung,
+
+dd) Arbeitskontrolle,
+
+b) Organisations- und Informationstechniken, Kommunikationstechnik,
+
+c) Kaufmännische Buchführung und Kostenrechnung.
 
 (3) Im Prüfungsfach "Grundlagen für rechtsbewußtes Handeln" soll die zu prüfende Person rechtliche Grundkenntnissen nachweisen. Sie soll insbesondere an Hand von betriebsbezogenen und praxisnahen Fällen nachweisen, daß sie die Bedeutung der Rechtsvorschriften für seinen Funktionsbereich erkennen und beurteilen kann. In diesem Rahmen können geprüft werden:
 
-1. Grundgesetz:a)Grundrechte,b)Gesetzgebungsverfahren; Grundrechte, Gesetzgebungsverfahren;
+1. Grundgesetz:
+
+a) Grundrechte,
+
+b) Gesetzgebungsverfahren;
 
 2. Gerichtsbarkeit und Rechtsprechung;
 
-3. Aus dem Arbeits- und Sozialrecht:a)Arbeitsvertrag,b)Arbeitsschutz und Arbeitssicherheit,c)Betriebsverfassungs- und Personalvertretungsrecht,d)Tarifvertrag,e)Sozialversicherung,f)Mutterschutzgesetz,g)Jugendarbeitsschutzgesetz; Arbeitsvertrag, Arbeitsschutz und Arbeitssicherheit, Betriebsverfassungs- und Personalvertretungsrecht, Tarifvertrag, Sozialversicherung, Mutterschutzgesetz, Jugendarbeitsschutzgesetz;
+3. Aus dem Arbeits- und Sozialrecht:
 
-4. Bürgerliches Gesetzbuch:a)Allgemeiner Teil,b)Recht der Schuldverhältnisse,c)Sachenrecht; Allgemeiner Teil, Recht der Schuldverhältnisse, Sachenrecht;
+a) Arbeitsvertrag,
+
+b) Arbeitsschutz und Arbeitssicherheit,
+
+c) Betriebsverfassungs- und Personalvertretungsrecht,
+
+d) Tarifvertrag,
+
+e) Sozialversicherung,
+
+f) Mutterschutzgesetz,
+
+g) Jugendarbeitsschutzgesetz;
+
+4. Bürgerliches Gesetzbuch:
+
+a) Allgemeiner Teil,
+
+b) Recht der Schuldverhältnisse,
+
+c) Sachenrecht;
 
 5. Strafrecht;
 
@@ -86,13 +142,36 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (4) Im Prüfungsfach "Grundlagen für die Zusammenarbeit im Betrieb" soll die zu prüfende Person nachweisen, daß sie über soziologische Grundkenntnisse verfügt und soziologische Zusammenhänge im Betrieb erkennen und beurteilen kann. In diesem Rahmen können geprüft werden:
 
-1. Grundlagen des Sozialverhaltens der Menschen:a)Entwicklungsprozeß des Einzelnen,b)Gruppenverhalten; Entwicklungsprozeß des Einzelnen, Gruppenverhalten;
+1. Grundlagen des Sozialverhaltens der Menschen:
 
-2. Einflüsse des Betriebes auf das Sozialverhalten:a)Arbeitsorganisation und soziale Maßnahmen,b)Arbeitsplatz- und Betriebsgestaltung,c)Führungsgrundsätze; Arbeitsorganisation und soziale Maßnahmen, Arbeitsplatz- und Betriebsgestaltung, Führungsgrundsätze;
+a) Entwicklungsprozeß des Einzelnen,
 
-3. Einflüsse des Meisters auf die Zusammenarbeit im Betrieb:a)Rolle des Meisters,b)Kooperation und Kommunikation,c)Führungstechniken und Führungsverhalten. Rolle des Meisters, Kooperation und Kommunikation, Führungstechniken und Führungsverhalten.
+b) Gruppenverhalten;
+
+2. Einflüsse des Betriebes auf das Sozialverhalten:
+
+a) Arbeitsorganisation und soziale Maßnahmen,
+
+b) Arbeitsplatz- und Betriebsgestaltung,
+
+c) Führungsgrundsätze;
+
+3. Einflüsse des Meisters auf die Zusammenarbeit im Betrieb:
+
+a) Rolle des Meisters,
+
+b) Kooperation und Kommunikation,
+
+c) Führungstechniken und Führungsverhalten.
 
 (5) Die Prüfung in den in Absatz 1 genannten Prüfungsfächer ist schriftlich und in dem in Absatz 1 Nr. 3 genannten Prüfungsfach auch mündlich durchzuführen.
+
+(6) Die schriftliche Prüfung soll nicht länger als sechs Stunden dauern. Sie besteht je Prüfungsfach aus einer unter Aufsicht anzufertigenden Arbeit. Die Mindestzeiten betragen in den Prüfungsfächern:
+
+| 1. | Grundlagen für kostenbewußtes Handeln | 1,5 Stunden, |
+| --- | --- | --- |
+| 2. | Grundlagen für rechtsbewußtes Handeln | 2 Stunden, |
+| 3. | Grundlagen für die Zusammenarbeit im Betrieb | 1,5 Stunden. |
 
 (7) In der mündlichen Prüfung im Prüfungsfach "Grundlagen für die Zusammenarbeit im Betrieb" soll die zu prüfende Person nachweisen, daß sie in der Lage ist, bestimmte berufstypische Situationen zu erkennen, ihre Ursachen zu klären und sachgerechte Lösungsvorschläge zu machen. Es ist von einer praxisbezogenen, betrieblichen Situationsaufgabe auszugehen. Die Prüfung soll für die zu prüfende Person nicht länger als 30 Minuten dauern.
 
@@ -116,45 +195,170 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Im Prüfungsfach "Mathematische und naturwissenschaftliche Grundlagen" soll die zu prüfende Person nachweisen, daß sie mathematische und naturwissenschaftliche Kenntnisse zur Lösung praxisbezogener Aufgabenstellungen anwenden kann. Sie soll insbesondere deutlich machen, daß sie die Zusammenhänge von abhängigen Größen richtig einschätzen kann. In diesem Rahmen können geprüft werden:
 
-1. Grundkenntnisse über:a)Zahlensysteme und deren Aufbau,b)Einheitensystem und Maßeinheiten,c)Eigenschaften und Verhalten fester, flüssiger und gasförmiger Stoffe,d)Energieformen, Energieumwandlung und Energieträger,e)Zusammenhänge von elektrischem Strom, Spannung und Widerstand,f)chemische Elemente und Verbindungen, chemische und biologische Zustände und Reaktionen im Wasser; Zahlensysteme und deren Aufbau, Einheitensystem und Maßeinheiten, Eigenschaften und Verhalten fester, flüssiger und gasförmiger Stoffe, Energieformen, Energieumwandlung und Energieträger, Zusammenhänge von elektrischem Strom, Spannung und Widerstand, chemische Elemente und Verbindungen, chemische und biologische Zustände und Reaktionen im Wasser;
+1. Grundkenntnisse über:
+
+a) Zahlensysteme und deren Aufbau,
+
+b) Einheitensystem und Maßeinheiten,
+
+c) Eigenschaften und Verhalten fester, flüssiger und gasförmiger Stoffe,
+
+d) Energieformen, Energieumwandlung und Energieträger,
+
+e) Zusammenhänge von elektrischem Strom, Spannung und Widerstand,
+
+f) chemische Elemente und Verbindungen, chemische und biologische Zustände und Reaktionen im Wasser;
 
 2. Rechnen mit Größen-, Zahlenwert- und Einheitengleichungen;
 
-3. Berechnen von:a)Längen, Flächen- und Rauminhalten sowie Massen,b)Kraft, Arbeit, Leistung und Wirkungsgrad,c)Druck und Druckdifferenzen,d)Strömungsvorgänge, Durchflußmengen,e)Mischungsverhältnisse und Dosiermengen. Längen, Flächen- und Rauminhalten sowie Massen, Kraft, Arbeit, Leistung und Wirkungsgrad, Druck und Druckdifferenzen, Strömungsvorgänge, Durchflußmengen, Mischungsverhältnisse und Dosiermengen.
+3. Berechnen von:
+
+a) Längen, Flächen- und Rauminhalten sowie Massen,
+
+b) Kraft, Arbeit, Leistung und Wirkungsgrad,
+
+c) Druck und Druckdifferenzen,
+
+d) Strömungsvorgänge, Durchflußmengen,
+
+e) Mischungsverhältnisse und Dosiermengen.
 
 (3) Im Prüfungsfach "Bädertechnik" soll die zu prüfende Person nachweisen, daß sie über technische Kenntnisse verfügt, Zusammenhänge im Betrieb sowie Störungen erkennen und beurteilen und Maßnahmen zur Behebung einleiten kann. In diesem Rahmen können geprüft werden:
 
-1. Schwimmbeckenwasseraufbereitung:a)Verfahren zur Schwimmbeckenwasseraufbereitung,b)Schwimmbeckenwasserdesinfektion,c)Bemessung von Wasseraufbereitungsanlagen,d)Chemie der Wasseraufbereitung,e)Analyseverfahren zur Kontrolle der Wasserqualität,f)Anlagen und Geräte zur Förderung und Dosierung,g)Chemikalien zur Wasseraufbereitung; Verfahren zur Schwimmbeckenwasseraufbereitung, Schwimmbeckenwasserdesinfektion, Bemessung von Wasseraufbereitungsanlagen, Chemie der Wasseraufbereitung, Analyseverfahren zur Kontrolle der Wasserqualität, Anlagen und Geräte zur Förderung und Dosierung, Chemikalien zur Wasseraufbereitung;
+1. Schwimmbeckenwasseraufbereitung:
 
-2. Heizungsanlagen und Systeme:a)Unterscheidung der verschiedenen Systeme,b)Energiearten; Unterscheidung der verschiedenen Systeme, Energiearten;
+a) Verfahren zur Schwimmbeckenwasseraufbereitung,
 
-3. Lüftungsanlagen:a)Lüftungssysteme,b)Klimaanlagen; Lüftungssysteme, Klimaanlagen;
+b) Schwimmbeckenwasserdesinfektion,
 
-4. Wasserversorgung:a)Auswirkungen auf die Wasseraufbereitung,b)Brunnenwasserversorgung; Auswirkungen auf die Wasseraufbereitung, Brunnenwasserversorgung;
+c) Bemessung von Wasseraufbereitungsanlagen,
 
-5. Sanitäranlagen:a)Armaturen,b)Sanitärinstallationen; Armaturen, Sanitärinstallationen;
+d) Chemie der Wasseraufbereitung,
+
+e) Analyseverfahren zur Kontrolle der Wasserqualität,
+
+f) Anlagen und Geräte zur Förderung und Dosierung,
+
+g) Chemikalien zur Wasseraufbereitung;
+
+2. Heizungsanlagen und Systeme:
+
+a) Unterscheidung der verschiedenen Systeme,
+
+b) Energiearten;
+
+3. Lüftungsanlagen:
+
+a) Lüftungssysteme,
+
+b) Klimaanlagen;
+
+4. Wasserversorgung:
+
+a) Auswirkungen auf die Wasseraufbereitung,
+
+b) Brunnenwasserversorgung;
+
+5. Sanitäranlagen:
+
+a) Armaturen,
+
+b) Sanitärinstallationen;
 
 6. Meß-, Steuer- und Regelanlagen;
 
-7. Umweltschutz und rationelle Energieverwendung:a)Gefahren durch Bäderchemikalien,b)Chemikalienrecht,c)alternative Energien,d)Wärmerückgewinnung. Gefahren durch Bäderchemikalien, Chemikalienrecht, alternative Energien, Wärmerückgewinnung.
+7. Umweltschutz und rationelle Energieverwendung:
+
+a) Gefahren durch Bäderchemikalien,
+
+b) Chemikalienrecht,
+
+c) alternative Energien,
+
+d) Wärmerückgewinnung.
 
 (4) Im Prüfungsfach "Bäderbetrieb" soll die zu prüfende Person nachweisen, daß sie den Badebetrieb durch situationsgerechtes Verhalten steuern, Besucher durch entsprechende Maßnahmen ansprechen, gewinnen und halten kann. In diesem Rahmen können geprüft werden:
 
-1. Gesprächsführung:a)Techniken und Methoden der Gesprächsführung, Motivation,b)Methoden der Konfliktlösung; Techniken und Methoden der Gesprächsführung, Motivation, Methoden der Konfliktlösung;
+1. Gesprächsführung:
 
-2. Spiel-, Spaß- und Sportangebote:a)Bedarfsanalyse,b)Organisation und Durchführung,c)Grundsätze von Werbung und Öffentlichkeitsarbeit. Bedarfsanalyse, Organisation und Durchführung, Grundsätze von Werbung und Öffentlichkeitsarbeit.
+a) Techniken und Methoden der Gesprächsführung, Motivation,
+
+b) Methoden der Konfliktlösung;
+
+2. Spiel-, Spaß- und Sportangebote:
+
+a) Bedarfsanalyse,
+
+b) Organisation und Durchführung,
+
+c) Grundsätze von Werbung und Öffentlichkeitsarbeit.
 
 (5) Im Prüfungsfach "Schwimm- und Rettungslehre" soll die zu prüfende Person nachweisen, daß sie in der Lage ist, die Fachkraft anzuleiten, daß diese Schwimmunterricht und Schwimmtraining planen und durchführen kann, sowie die Theorie des Rettungsschwimmens beherrscht. In diesem Rahmen können geprüft werden:
 
-1. Schwimmunterricht und Trainingslehre:a)Methodik und Didaktik des Schwimmunterrichts,b)Trainingsaufbau, -wirkung und -ziele,c)physiologische Wirkung des Trainings,d)zielgerichtete Ernährung,e)Wettkampfbestimmungen,f)Bedingungen für Schwimmprüfungen; Methodik und Didaktik des Schwimmunterrichts, Trainingsaufbau, -wirkung und -ziele, physiologische Wirkung des Trainings, zielgerichtete Ernährung, Wettkampfbestimmungen, Bedingungen für Schwimmprüfungen;
+1. Schwimmunterricht und Trainingslehre:
 
-2. Rettungslehre:a)Rettungsschwimmen:aa)Flossenschwimmen und Schnorcheln,bb)Methodik und Didaktik des Strecken- und Tieftauchens,cc)physikalische und physiologische Grundlagen des Tauchens,dd)Methodik und Didaktik des Rettungsschwimmens,ee)Bergen und Anlandbringen,b)Rettungsmaßnahmen bei Bade-, Boots- und Eisunfällen,c)Rettungsmaßnahmen an Naturgewässern,d)Ertrinkungstod und Badetod,e)Rettungsgeräte für die Wasserrettung,f)einfache Wiederbelebungsgeräte. Rettungsschwimmen:aa)Flossenschwimmen und Schnorcheln,bb)Methodik und Didaktik des Strecken- und Tieftauchens,cc)physikalische und physiologische Grundlagen des Tauchens,dd)Methodik und Didaktik des Rettungsschwimmens,ee)Bergen und Anlandbringen, Flossenschwimmen und Schnorcheln, Methodik und Didaktik des Strecken- und Tieftauchens, physikalische und physiologische Grundlagen des Tauchens, Methodik und Didaktik des Rettungsschwimmens, Bergen und Anlandbringen, Rettungsmaßnahmen bei Bade-, Boots- und Eisunfällen, Rettungsmaßnahmen an Naturgewässern, Ertrinkungstod und Badetod, Rettungsgeräte für die Wasserrettung, einfache Wiederbelebungsgeräte.
+a) Methodik und Didaktik des Schwimmunterrichts,
+
+b) Trainingsaufbau, -wirkung und -ziele,
+
+c) physiologische Wirkung des Trainings,
+
+d) zielgerichtete Ernährung,
+
+e) Wettkampfbestimmungen,
+
+f) Bedingungen für Schwimmprüfungen;
+
+2. Rettungslehre:
+
+a) Rettungsschwimmen:
+
+aa) Flossenschwimmen und Schnorcheln,
+
+bb) Methodik und Didaktik des Strecken- und Tieftauchens,
+
+cc) physikalische und physiologische Grundlagen des Tauchens,
+
+dd) Methodik und Didaktik des Rettungsschwimmens,
+
+ee) Bergen und Anlandbringen,
+
+b) Rettungsmaßnahmen bei Bade-, Boots- und Eisunfällen,
+
+c) Rettungsmaßnahmen an Naturgewässern,
+
+d) Ertrinkungstod und Badetod,
+
+e) Rettungsgeräte für die Wasserrettung,
+
+f) einfache Wiederbelebungsgeräte.
 
 (6) Im Prüfungsfach "Gesundheitslehre" soll der die zu prüfende Person nachweisen, daß sie die Zusammenhänge zwischen der Funktion des Körpers und der Wirkung des Wasser beurteilen kann. In diesem Rahmen können geprüft werden:
 
-1. Anatomische Grundkenntnisse:a)Gewebe,b)Kreisläufe (Blut, Lymphe),c)Verdauung,d)Bewegungsapparat; Gewebe, Kreisläufe (Blut, Lymphe), Verdauung, Bewegungsapparat;
+1. Anatomische Grundkenntnisse:
 
-2. Physiologische und psychologische Wirkung des Wassers:a)Temperatur, Druck und Auftrieb,b)Streßabbau und Steigerung des Wohlbefindens. Temperatur, Druck und Auftrieb, Streßabbau und Steigerung des Wohlbefindens.
+a) Gewebe,
+
+b) Kreisläufe (Blut, Lymphe),
+
+c) Verdauung,
+
+d) Bewegungsapparat;
+
+2. Physiologische und psychologische Wirkung des Wassers:
+
+a) Temperatur, Druck und Auftrieb,
+
+b) Streßabbau und Steigerung des Wohlbefindens.
+
+(7) In den in Absatz 1 Nr. 1 bis 5 genannten Prüfungsfächern ist schriftlich zu prüfen. Die schriftliche Prüfung soll nicht länger als acht Stunden dauern; sie besteht je Prüfungsfach aus einer unter Aufsicht anzufertigenden Arbeit. Die Mindestzeiten betragen in den Prüfungsfächern:
+
+| 1. | Mathematische und naturwissenschaftliche Grundlagen | 1 Stunde, |
+| --- | --- | --- |
+| 2. | Bädertechnik | 1,5 Stunden, |
+| 3. | Bäderbetrieb | 1,5 Stunden, |
+| 4. | Schwimm- und Rettungslehre | 1 Stunde, |
+| 5. | Gesundheitslehre | 1 Stunde. |
 
 (8) Wurde in nicht mehr als zwei der in Absatz 1 Nummer 1 bis 5 genannten Fächer eine mangelhafte Prüfungsleistung erbracht, ist in diesen eine mündliche Ergänzungsprüfung anzubieten. Bei einer ungenügenden Prüfungsleistung besteht diese Möglichkeit nicht. Die Ergänzungsprüfung soll je Fach und zu prüfender Person in der Regel nicht länger als 20 Minuten dauern. Die Bewertung der schriftlichen Prüfungsleistung und die der mündlichen Ergänzungsprüfung werden zu einer Note zusammengefasst. Dabei wird die Bewertung der schriftlichen Prüfungsleistung doppelt gewichtet.
 
@@ -170,13 +374,15 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 3. Betriebstechnische Situationsaufgabe.
 
-(2) Im Prüfungsfach "Rettungsschwimmen und Schwimmsport" soll die zu prüfende Person nachweisen, daß sie Personen ohne Eigengefährdung retten und versorgen, die Schwimm- und einfachen Sprung- und Tauchtechniken vermitteln, sowie Schwimmtraining organisieren und durchführen kann.
+(2) Im Prüfungsfach "Rettungsschwimmen und Schwimmsport" soll die zu prüfende Person nachweisen, daß sie Personen ohne Eigengefährdung retten und versorgen, die Schwimm- und einfachen Sprung- und Tauchtechniken vermitteln, sowie Schwimmtraining organisieren und durchführen kann. Im Bereich Rettungsschwimmen sind eine praxisnahe Rettungsübung mit anschließender 5-minütiger Herz-Lungen-Wiederbelebung, der Aufbau einer Rettungskette sowie Wiederbelebungsversuche mit Gerät zu prüfen. Weiter können geprüft werden:
 
 1. 100-Meter-Kleiderschwimmen mit Jacke und Hose mit sofort anschließendem 50-Meter-Retten und das Anlandbringen des zu Rettenden (Retter und zu Rettender sind mit Jacke und Hose bekleidet),
 
 2. Anwendung von Befreiungs-, Transport- und Rettungsgriffen an Land und im Wasser,
 
 3. Beherrschung der Techniken des Tauchens.
+
+Im Bereich Schwimmsport hat die zu prüfende Person nachzuweisen, daß sie bei Wettkampftechniken in der Feinform Korrekturen vornehmen und die dazugehörigen Techniken vorführen und vermitteln kann.
 
 (3) Im Prüfungsfach "Management und Führungsaufgaben" soll die zu prüfende Person im Rahmen einer Projektarbeit nachweisen, daß sie als Führungskraft Veranstaltungen planen und durchführen sowie bei der Betriebsführung auftretende Probleme erfassen, darstellen, beurteilen und lösen kann. Das Thema der Projektarbeit soll die betriebliche Praxis der zu prüfenden Person berücksichtigen. Die Projektarbeit kann eine der folgenden oder auch anderen Aufgabenstellungen zum Gegenstand haben:
 
@@ -188,6 +394,26 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 4. Kommunikation, Motivation, Führungsstil und Führungsmitteleinsatz.
 
+Vorschläge der zu prüfenden Person können berücksichtigt werden. Im Rahmen der Projektarbeit ist eine Hausarbeit anzufertigen und 20 Tage nach Aufgabenstellung vorzulegen. Die Hausarbeit soll mindestens folgende Bestandteile aufweisen:
+
+1. Einführung in die Projektarbeit und Konzeption,
+
+2. Aufgaben des Personals und anderer Personen bei der Vorbereitung und Realisierung des Projekts,
+
+3. Arbeits- und Personalplanung,
+
+4. Zeitlicher und technischer Ablauf,
+
+5. Material-, Kosten- und Einnahmenbetrachtung,
+
+6. Aspekte des Einhaltens der gesetzlichen Bestimmungen und Verordnungen,
+
+7. Gesundheitsschutz und Arbeitssicherheit,
+
+8. Nachbereitung.
+
+Bei der Prüfung der Projektarbeit ist die Hausarbeit einschließlich der Präsentation der Lösung der gestellten Aufgabe und das Fachgespräch vom Prüfungsausschuß zu bewerten. Die Präsentation soll nicht länger als 20 Minuten dauern. Die verwendeten Unterlagen sind dem Prüfungsausschuß zu überlassen. Die Hausarbeit und die Präsentation sind Ausgangspunkt des anschließenden Fachgesprächs. Das Fachgespräch soll nicht länger als 15 Minuten dauern.
+
 (4) Im Prüfungsfach "Betriebstechnische Situationsaufgabe" soll die zu prüfende Person im Rahmen von praxisnahen Situationsaufgaben nachweisen, daß sie den technischen Betriebsablauf überwachen und steuern kann und gegebenenfalls durch entsprechende Maßnahmen unter Beachtung der Wirksamkeit, Betriebssicherheit, Arbeitssicherheit, Wirtschaftlichkeit und Umweltverträglichkeit den reibungslosen Betriebsablauf sicherstellen und deren Erfolg unter Anwendung der erworbenen Kenntnisse einschätzen kann. Folgende Situationen können Gegenstand der Aufgabe sein:
 
 1. Normales Betriebsgeschehen,
@@ -195,6 +421,12 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 2. In- und Außerbetriebnahme von Anlagen oder wesentlichen Anlageteilen,
 
 3. Störungen mit Auswirkungen auf die Funktion der Anlage und gegebenenfalls auf Dritte.
+
+(5) In den in Absatz 1 Nr. 1 und 3 genannten Prüfungsfächern ist praktisch zu prüfen. Die Prüfung soll nicht länger als drei Stunden dauern. Die Mindestzeiten betragen in den Prüfungsfächern:
+
+| 1. | Rettungsschwimmen und Schwimmsport | 45 Minuten, |
+| --- | --- | --- |
+| 2. | Betriebstechnische Situationsaufgabe | 1 Stunde. |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
@@ -270,11 +502,71 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 1 — (zu den §§ 8 und 9)
+### Anlage 1 — (zu den §§ 8 und 9) Bewertungsmaßstab und -schlüssel
+
+(Fundstelle: BGBl. I 2019, 2207 - 2208)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
 
 > (+++ Zur Anwendung vgl. §§ 1 u. 3 FortbVenÄndV6AnwV +++)
 
-### Anlage 2 — (zu § 10)
+### Anlage 2 — (zu § 10) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2019, 2208 - 2209)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -287,6 +579,8 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft. Gleichzeitig tritt
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Unterschrift der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

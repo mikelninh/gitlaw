@@ -76,6 +76,8 @@ Vermögensgegenstände und -rechte sowie Verbindlichkeiten der in § 1 genannten
 
 2. im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat für die zugewiesenen Beamten besondere Arbeitszeitvorschriften zu erlassen und dabei von § 88 des Bundesbeamtengesetzes abweichende Regelungen über die Verpflichtung der Beamten, über die regelmäßige wöchentliche Arbeitszeit hinaus Dienst zu tun, sowie über den Ausgleich von Mehrarbeit zu treffen,
 
+soweit es durch die Eigenart des Eisenbahnbetriebes dieser Gesellschaft begründet ist.
+
 (5) Das Bundesministerium für Verkehr und digitale Infrastruktur wird ermächtigt, im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat durch Rechtsverordnung ohne Zustimmung des Bundesrates für die in Absatz 4 genannten Beamten die besonderen Vorschriften für die einzelnen Laufbahnen und Vorbereitungsdienste in sinngemäßer Anwendung des § 26 Abs. 2 des Bundesbeamtengesetzes zu erlassen.
 
 (6) Das Bundesministerium für Verkehr und digitale Infrastruktur kann auf Vorschlag des Präsidenten des Bundeseisenbahnvermögens im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat und dem Bundesministerium der Finanzen ergänzende Bestimmungen über die Reise- und Umzugskosten der Beamten, die der Deutsche Bahn Aktiengesellschaft gemäß § 12 Abs. 2 und 3 des Deutsche Bahn Gründungsgesetzes zugewiesen sind, erlassen, soweit die Eigenart des Eisenbahnbetriebes es erfordert.
@@ -104,6 +106,8 @@ Der Präsident oder die von ihm bestimmten Dienststellen des Bundeseisenbahnverm
 
 2. dienstliche oder betriebliche Gründe bei einer Gesellschaft, der der Beamte gemäß § 12 Abs. 2 und 3 des Deutsche Bahn Gründungsgesetzes zugewiesen ist,
 
+es erfordern. Dienstliche Gründe im Sinne der Nummern 1 und 2 sind solche, die sich aus Änderungen der Organisation des Bundeseisenbahnvermögens oder der Gesellschaft ergeben.
+
 ### § 12 — Besoldungsrechtliche Regelungen
 
 (1) Beim Bundeseisenbahnvermögen können die nach § 26 Abs. 1 des Bundesbesoldungsgesetzes oder den Verordnungen zu § 26 Abs. 4 Nr. 1 und 2 des Bundesbesoldungsgesetzes zulässigen Obergrenzen für Beförderungsämter nach Maßgabe sachgerechter Bewertung überschritten werden, soweit dies zur Vermeidung von Verschlechterungen der Beförderungsverhältnisse infolge laufender Verringerung des Personalbestandes beim Bundeseisenbahnvermögen erforderlich ist. Überschreitungen sind in jeder Besoldungsgruppe im Rahmen sachgerechter Bewertung zulässig.
@@ -129,6 +133,8 @@ Der Präsident oder die von ihm bestimmten Dienststellen des Bundeseisenbahnverm
 1. für Mitglieder mit mitversicherten Angehörigen den halben Beitragssatz der Rentner der Bahnbetriebskrankenkasse,
 
 2. für Mitglieder ohne mitversicherte Angehörige zwei Drittel des vorgenannten Beitragssatzes
+
+nicht übersteigen.
 
 (3) Tarifänderungen der Krankenversorgung der Bundesbahnbeamten oder Änderungen hinsichtlich des erstattungsfähigen Betrages, die nach Inkrafttreten dieses Gesetzes erfolgen, gehen, soweit es sich nicht um Anpassungen an das Beihilferecht des Bundes handelt, zu Lasten der Versicherten.
 
@@ -214,8 +220,7 @@ Liegenschaften des Bundeseisenbahnvermögens, die unmittelbar und ausschließlic
 
 (5) Die in Absatz 1 Satz 1 genannte Anlage kann durch Rechtsverordnung des Bundesministeriums für Verkehr und digitale Infrastruktur im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz geändert werden, um andere Rechtsvorgänger der Bundesrepublik Deutschland Bundeseisenbahnvermögen, der Bundesrepublik Deutschland Sondervermögen "Deutsche Bundesbahn" oder der Deutschen Reichsbahn aufzunehmen.
 
-### § 23 — Feststellung des Übergangs und Vornahme der
-Übertragung
+### § 23 — Feststellung des Übergangs und Vornahme der Übertragung
 
 (1) Der Übergang von Liegenschaften aus dem Bundeseisenbahnvermögen auf Grund des § 21 auf die Deutsche Bahn Aktiengesellschaft wird durch einen Übergabebescheid festgestellt. Durch einen solchen Bescheid können Liegenschaften auch zur Erfüllung der in § 20 genannten Verpflichtung auf die Deutsche Bahn Aktiengesellschaft übertragen werden. Den Übergabebescheid erläßt das Bundeseisenbahnvermögen auf Antrag der Deutsche Bahn Aktiengesellschaft oder von Amts wegen. In den Fällen des Artikels 26 Abs. 1 Satz 2 des Einigungsvertrages ist durch Zuordnungsbescheid nach dem Vermögenszuordnungsgesetz zu entscheiden.
 
@@ -236,6 +241,8 @@ Liegenschaften des Bundeseisenbahnvermögens, die unmittelbar und ausschließlic
 1. inwieweit die in dem Übergabebescheid genannten Liegenschaften bahnnotwendig sind,
 
 2. ob die Ablehnung des Erlasses eines Übergabebescheids hinsichtlich einer beanspruchten Liegenschaft rechtmäßig ist.
+
+Die Schiedsstelle kann auch angerufen werden, wenn das Bundeseisenbahnvermögen auf Antrag der Deutsche Bahn Aktiengesellschaft ohne zureichenden Grund innerhalb einer Frist von drei Monaten nicht entschieden hat. Im übrigen steht der Deutsche Bahn Aktiengesellschaft ein Rechtsmittel nicht zu.
 
 (2) Soweit der Antrag begründet ist, entscheidet die Schiedsstelle durch Schiedsspruch, welche Liegenschaften in welchem Umfang übertragen werden. Der Schiedsspruch steht einem vollziehbaren Übergabebescheid gleich; § 23 Abs. 3 gilt sinngemäß.
 
@@ -269,8 +276,7 @@ Verwaltungsvorschriften zur Durchführung der §§ 20 bis 24 erläßt das Bundes
 
 (7) Für die Übertragung nach Absatz 1 und die Rückübertragung gilt § 11 Abs. 2 des Deutsche Bahn Gründungsgesetzes entsprechend.
 
-### § 27 — Anwendung von Vorschriften auf ausgegliederte
-Gesellschaften
+### § 27 — Anwendung von Vorschriften auf ausgegliederte Gesellschaften
 
 (1) § 7 Abs. 4, 5, § 11 Nr. 2, § 12 Abs. 2 sowie § 15 Abs. 1 Satz 4, Abs. 3 gelten entsprechend für die nach § 2 Abs. 1 des Deutsche Bahn Gründungsgesetzes ausgegliederten Gesellschaften. Für nach § 3 Abs. 3 des genannten Gesetzes ausgegliederte Gesellschaften gilt Satz 1 mit der Maßgabe, daß der neue Rechtsträger Geschäftstätigkeiten im Sinne des § 3 Abs. 1 Nr. 1 oder 2 des genannten Gesetzes ausübt.
 
@@ -320,14 +326,24 @@ B. Selbsthilfeeinrichtungen der bisherigen Bundeseisenbahnen
 
 3. Bahn-Landwirtschaft (BLw-DR)
 
-4. Eisenbahner Sportvereine (ESV) Verband Deutscher Eisenbahner-Sportvereine e.V. (VDES)
+4. Eisenbahner Sportvereine (ESV)
+
+Verband Deutscher Eisenbahner-Sportvereine e.V. (VDES)
 
 5. Bundesbahn-Zentralstelle gegen die Alkoholgefahren (BZAL)
 
-6. DEVK Deutsche Eisenbahn Versicherung Lebensversicherungsverein a.G. DEVK Deutsche Eisenbahn Versicherung Sach- und HUK-Versicherungsverein a.G.
+6. DEVK Deutsche Eisenbahn Versicherung
+
+Lebensversicherungsverein a.G.
+
+DEVK Deutsche Eisenbahn Versicherung
+
+Sach- und HUK-Versicherungsverein a.G.
 
 7. Eisenbahner-Baugenossenschaften (EBG)
 
 8. Sparda-Banken, Verband der Sparda-Banken
 
 ### Anlage — (zu § 22 Abs. 1)
+
+Rechtsvorgänger Deutsches Reich Reichseisenbahnvermögen

@@ -92,6 +92,8 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 6. Dreh-, Falt- oder Schiebeläden.
 
+Für das Konzept sind Entwurfs- und Kalkulationsunterlagen zu erstellen. Aus diesem Konzept ist eine Anlage oder eine Kombination aus zwei Anlagen mit elektrischem Antrieb und automatischer Steuerung zu planen, herzustellen, zu montieren, die Funktions- und Sicherheitsprüfungen durchzuführen und zu dokumentieren.
+
 (4) Die Entwurfs-, Planungs- und Kalkulationsunterlagen werden mit 40 Prozent, die durchgeführten Arbeiten, einschließlich Funktions- und Sicherheitsprüfung, mit 50 Prozent und die Dokumentationsunterlagen mit 10 Prozent gewichtet.
 
 ### § 5 — Fachgespräch
@@ -132,11 +134,75 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (3) In jedem Handlungsfeld ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Fertigungs- und Montagetechnik Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Betrieb für Rollladen- und Sonnenschutztechnik zu bearbeiten; dabei soll er berufsbezogene Sachverhalte analysieren und bewerten; bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis k aufgeführten Qualifikationen verknüpft werden:a)Materialien auswählen und bewerten, Materiallisten erstellen,b)Skizzen, Entwurfs- und Konstruktionszeichnungen anfertigen,c)Bauarten, Konstruktionen und Herstellungstechniken von Rollpanzern, Behängen und Ladenflügeln, Rollabschlüssen und Rolltoren, nicht rollbaren Abschlüssen und Toren sowie Rollladen- und Fensterkombinationen beschreiben und bewerten,d)Bauarten und Einsatzmöglichkeiten von Antrieben beschreiben, bewerten und Verwendungszwecken zuordnen,e)Profile und Konstruktionen berechnen,f)Arten von Dämmmaßnahmen beschreiben, Verwendungszwecken zuordnen und begründen,g)Schaltpläne und Aufrisse anfertigen und verändern,h)Befestigungs- und Montagetechniken auftragsbezogen auswählen, beschreiben und bewerten,i)Bauarten und Funktionen von Automatisierungs- und Steuerungskomponenten beschreiben und bewerten,j)Funktions- und Sicherheitsprüfungen anforderungsbezogen festlegen, beschreiben und bewerten,k)Maßnahmen der Oberflächenbehandlung beschreiben und bewerten; Materialien auswählen und bewerten, Materiallisten erstellen, Skizzen, Entwurfs- und Konstruktionszeichnungen anfertigen, Bauarten, Konstruktionen und Herstellungstechniken von Rollpanzern, Behängen und Ladenflügeln, Rollabschlüssen und Rolltoren, nicht rollbaren Abschlüssen und Toren sowie Rollladen- und Fensterkombinationen beschreiben und bewerten, Bauarten und Einsatzmöglichkeiten von Antrieben beschreiben, bewerten und Verwendungszwecken zuordnen, Profile und Konstruktionen berechnen, Arten von Dämmmaßnahmen beschreiben, Verwendungszwecken zuordnen und begründen, Schaltpläne und Aufrisse anfertigen und verändern, Befestigungs- und Montagetechniken auftragsbezogen auswählen, beschreiben und bewerten, Bauarten und Funktionen von Automatisierungs- und Steuerungskomponenten beschreiben und bewerten, Funktions- und Sicherheitsprüfungen anforderungsbezogen festlegen, beschreiben und bewerten, Maßnahmen der Oberflächenbehandlung beschreiben und bewerten;
+1. Fertigungs- und Montagetechnik
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen; bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation, insbesondere unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Montage und bei Serviceleistungen beurteilen,e)auftragsbezogenen Einsatz von Materialien, Maschinen und Geräten bestimmen und begründen,f)Arbeitsablaufpläne erarbeiten, bewerten und korrigieren,g)Unteraufträge vergeben und kontrollieren,h)Schadensaufnahme an beschädigten Bauteilen darstellen,i)Vor- und Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation, insbesondere unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Montage und bei Serviceleistungen beurteilen, auftragsbezogenen Einsatz von Materialien, Maschinen und Geräten bestimmen und begründen, Arbeitsablaufpläne erarbeiten, bewerten und korrigieren, Unteraufträge vergeben und kontrollieren, Schadensaufnahme an beschädigten Bauteilen darstellen, Vor- und Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, gestalterische, konstruktions- und fertigungstechnische Aufgaben unter Berücksichtigung wirtschaftlicher und ökologischer Aspekte in einem Betrieb für Rollladen- und Sonnenschutztechnik zu bearbeiten; dabei soll er berufsbezogene Sachverhalte analysieren und bewerten; bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis k aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen; bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,d)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,e)betriebliches Qualitätsmanagement planen und darstellen,f)personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,g)betriebsspezifische Maßnahmen zur Einhaltung arbeitsschutzrechtlicher Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,h)Betriebs- und Lagerausstattung planen und darstellen,i)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen, betriebsspezifische Maßnahmen zur Einhaltung arbeitsschutzrechtlicher Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Materialien auswählen und bewerten, Materiallisten erstellen,
+
+b) Skizzen, Entwurfs- und Konstruktionszeichnungen anfertigen,
+
+c) Bauarten, Konstruktionen und Herstellungstechniken von Rollpanzern, Behängen und Ladenflügeln, Rollabschlüssen und Rolltoren, nicht rollbaren Abschlüssen und Toren sowie Rollladen- und Fensterkombinationen beschreiben und bewerten,
+
+d) Bauarten und Einsatzmöglichkeiten von Antrieben beschreiben, bewerten und Verwendungszwecken zuordnen,
+
+e) Profile und Konstruktionen berechnen,
+
+f) Arten von Dämmmaßnahmen beschreiben, Verwendungszwecken zuordnen und begründen,
+
+g) Schaltpläne und Aufrisse anfertigen und verändern,
+
+h) Befestigungs- und Montagetechniken auftragsbezogen auswählen, beschreiben und bewerten,
+
+i) Bauarten und Funktionen von Automatisierungs- und Steuerungskomponenten beschreiben und bewerten,
+
+j) Funktions- und Sicherheitsprüfungen anforderungsbezogen festlegen, beschreiben und bewerten,
+
+k) Maßnahmen der Oberflächenbehandlung beschreiben und bewerten;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen; bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation, insbesondere unter Berücksichtigung der Fertigungstechnik, der Montage sowie des Einsatzes von Material, Geräten und Personal bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie allgemein anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Herstellung, der Montage und bei Serviceleistungen beurteilen,
+
+e) auftragsbezogenen Einsatz von Materialien, Maschinen und Geräten bestimmen und begründen,
+
+f) Arbeitsablaufpläne erarbeiten, bewerten und korrigieren,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Schadensaufnahme an beschädigten Bauteilen darstellen,
+
+i) Vor- und Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen; bei der jeweiligen Aufgabenstellung sollen mehrere der unter Buchstabe a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Informations- und Kommunikationssysteme in Bezug auf ihre betrieblichen Einsatzmöglichkeiten beurteilen,
+
+d) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+e) betriebliches Qualitätsmanagement planen und darstellen,
+
+f) personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,
+
+g) betriebsspezifische Maßnahmen zur Einhaltung arbeitsschutzrechtlicher Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+h) Betriebs- und Lagerausstattung planen und darstellen,
+
+i) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (4) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

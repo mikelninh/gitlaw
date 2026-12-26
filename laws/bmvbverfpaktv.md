@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMVBVerfPAktV
 **Ausfertigungsdatum:** 2026-04-14
-**Stand:** Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft
+**Hinweis:** Die V tritt gem. § 3 mit Ablauf des 31.12.2026 außer Kraft
 
 ---
 

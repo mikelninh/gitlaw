@@ -1,5 +1,4 @@
-# Fünfzehnte Verordnung über Ausnahmen von den Vorschriften der
-Straßenverkehrs-Zulassungs-Ordnung
+# Fünfzehnte Verordnung über Ausnahmen von den Vorschriften der Straßenverkehrs-Zulassungs-Ordnung
 
 **Abkürzung:** StVZOAusnV 15
 **Ausfertigungsdatum:** 1967-02-28

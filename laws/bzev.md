@@ -29,6 +29,8 @@ Auf Grund des § 41a Absatz 6 Satz 1 des Bundeswaldgesetzes, der zuletzt durch A
 
 8. die Daten zum Kronenzustand im Jahr 2022, im Jahr 2023 und im Jahr 2024.
 
+Einzelheiten werden in der mit den Ländern abzustimmenden Arbeitsanleitung geregelt.
+
 (2) Die zur Erhebung der Grunddaten erforderlichen Arbeiten im Gelände finden in den Jahren 2022 bis 2024 statt. Die Arbeiten im Gelände müssen am 31. Dezember 2024 abgeschlossen sein.
 
 ### § 2 — Stichprobenverfahren

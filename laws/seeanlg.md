@@ -24,6 +24,8 @@
 
 4. meereskundlichen Untersuchungen dienen.
 
+Zu den für den Betrieb erforderlichen Nebeneinrichtungen gehören auch andere Kabel als Offshore-Anbindungsleitungen, durch die Strom an Land abgeführt wird, wenn kein unmittelbarer oder mittelbarer Anschluss an das Netz nach § 3 Nummer 35 des Erneuerbare-Energien-Gesetzes erfolgt. Keine Anlagen im Sinn dieses Gesetzes sind Schiffe sowie schwimmfähige Plattformen und zu Plattformen umgestaltete Schiffe, auch wenn sie mit dem Ziel der Wiederinbetriebnahme befestigt werden und nicht unter Satz 1 fallen, Schifffahrtszeichen, Anlagen, die nach bergrechtlichen Vorschriften zugelassen werden, überwachungsbedürftige Anlagen im Sinn produktsicherheitsrechtlicher Vorschriften sowie passives Fanggerät der Fischerei. Öffentlicher Verkehr ist kein wirtschaftlicher Zweck im Sinn des Satzes 1 Nummer 3.
+
 ### § 2 — Planfeststellung
 
 (1) Die Errichtung und der Betrieb von Anlagen im Sinn des § 1 Absatz 2 Satz 1 Nummer 1 bis 3 sowie die wesentliche Änderung solcher Anlagen oder ihres Betriebs bedürfen der Planfeststellung.
@@ -60,6 +62,8 @@
 
 4. den UVP-Bericht nach § 16 des Gesetzes über die Umweltverträglichkeitsprüfung, sofern für das Vorhaben eine UVP-Pflicht besteht.
 
+Reichen die Angaben und Unterlagen für die Prüfung nicht aus, so hat sie der Träger des Vorhabens auf Verlangen der Planfeststellungsbehörde innerhalb einer von dieser gesetzten angemessenen Frist zu ergänzen. Kommt der Träger des Vorhabens dem nicht nach, kann die Planfeststellungsbehörde den Antrag ablehnen.
+
 (2) § 73 Absatz 2, 3 Satz 1, Absatz 4 Satz 1 und Absatz 5 Satz 1 sowie § 74 Absatz 4 Satz 2 des Verwaltungsverfahrensgesetzes sind mit der Maßgabe anzuwenden, dass an die Stelle der Gemeinde die Planfeststellungsbehörde tritt. Auf die Auslegung der Unterlagen ist auf der Internetseite der Planfeststellungsbehörde und in den Nachrichten für Seefahrer (Amtliche Veröffentlichung des Bundesamtes für Seeschifffahrt und Hydrographie) hinzuweisen.
 
 (3) Um eine zügige Durchführung des Planfeststellungsverfahrens zu ermöglichen, kann die Planfeststellungsbehörde dem Träger des Vorhabens nach Anhörung angemessene Fristen vorgeben. Werden die Fristen nicht eingehalten, kann die Planfeststellungsbehörde den Antrag ablehnen.
@@ -72,7 +76,11 @@
 
 (3) Der Plan darf nur festgestellt werden, wenn
 
-1. die Meeresumwelt nicht gefährdet wird, insbesondere a)eine Verschmutzung der Meeresumwelt im Sinn des Artikels 1 Absatz 1 Nummer 4 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798, 1799) nicht zu besorgen ist, undb)der Vogelzug nicht gefährdet wird und eine Verschmutzung der Meeresumwelt im Sinn des Artikels 1 Absatz 1 Nummer 4 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798, 1799) nicht zu besorgen ist, und der Vogelzug nicht gefährdet wird und
+1. die Meeresumwelt nicht gefährdet wird, insbesondere
+
+a) eine Verschmutzung der Meeresumwelt im Sinn des Artikels 1 Absatz 1 Nummer 4 des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (BGBl. 1994 II S. 1798, 1799) nicht zu besorgen ist, und
+
+b) der Vogelzug nicht gefährdet wird und
 
 2. die Sicherheit und Leichtigkeit des Verkehrs nicht beeinträchtigt wird,
 
@@ -118,6 +126,8 @@
 
 5. die privaten Belange
 
+ausgehen und für die keine Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung nach dem Gesetz über die Umweltverträglichkeitsprüfung besteht. Solche Anlagen sind dem Bundesamt für Seeschifffahrt und Hydrographie vor Beginn ihrer Errichtung anzuzeigen. In der Anzeige sind die Art, der Zweck und der genaue Standort der Anlage anzugeben.
+
 ### § 7 — Versagen der Genehmigung
 
 Die Genehmigung darf nur versagt werden, wenn
@@ -138,6 +148,8 @@ Die Feststellung des Plans, die Plangenehmigung oder die Genehmigung bedürfen d
 
 2. Offshore-Anbindungsleitungen, einschließlich Standorten und Suchräumen, grenzüberschreitenden Seekabelsystemen oder Verbindungen der Netzanbindungssysteme untereinander nach den Festlegungen des Bundesfachplans Offshore nach § 17a des Energiewirtschaftsgesetzes in der bis zum 28. Dezember 2023 geltenden Fassung oder des Flächenentwicklungsplans nach § 5 des Windenergie-auf-See-Gesetzes.
 
+Die Veränderungssperre darf nur solche Einrichtungen erfassen, die die Errichtung von Windenergieanlagen auf See, die an das Netz angeschlossen werden, behindern können oder Offshore-Anbindungsleitungen, grenzüberschreitende Seekabelsysteme oder Verbindungen der Netzanbindungssysteme untereinander behindern können.
+
 (2) Das Bundesamt für Seeschifffahrt und Hydrographie legt die Dauer der Veränderungssperre fest. Sie gilt längstens für vier Jahre. Sie kann um weitere drei Jahre verlängert werden. Die Veränderungssperre ist auf der Internetseite des Bundesamtes für Seeschifffahrt und Hydrographie und in den Nachrichten für Seefahrer (Amtliche Veröffentlichung des Bundesamtes für Seeschifffahrt und Hydrographie) bekannt zu machen.
 
 ### § 10 — Sicherheitszonen
@@ -156,7 +168,17 @@ Die im Sinn von § 13 verantwortlichen Personen haben sicherzustellen, dass von 
 
 1. keine Gefahren für die Meeresumwelt und
 
-2. keine Beeinträchtigungen a)der Sicherheit und Leichtigkeit des Verkehrs,b)der Sicherheit der Landes- und Bündnisverteidigungc)sonstiger überwiegender öffentlicher Belange oderd)privater Rechte der Sicherheit und Leichtigkeit des Verkehrs, der Sicherheit der Landes- und Bündnisverteidigung sonstiger überwiegender öffentlicher Belange oder privater Rechte
+2. keine Beeinträchtigungen
+
+a) der Sicherheit und Leichtigkeit des Verkehrs,
+
+b) der Sicherheit der Landes- und Bündnisverteidigung
+
+c) sonstiger überwiegender öffentlicher Belange oder
+
+d) privater Rechte
+
+ausgehen. Abweichende Zustände sind von den verantwortlichen Personen unverzüglich dem Bundesamt für Seeschifffahrt und Hydrographie zu melden.
 
 ### § 13 — Verantwortliche Personen
 
@@ -228,7 +250,9 @@ Für die Durchsetzung der im Planfeststellungsbeschluss oder in der Plangenehmig
 
 2. die am 1. Januar 2017 nach den Vorschriften der Seeanlagenverordnung vom 23. Januar 1997 (BGBl. I S. 57), die zuletzt durch Artikel 55 der Verordnung vom 2. Juni 2016 (BGBl. I S. 1257) geändert worden ist, bestandskräftig planfestgestellt oder genehmigt, aber noch nicht errichtet sind, gilt der Planfeststellungsbeschluss oder die Genehmigung als Planfeststellungsbeschluss oder Genehmigung nach diesem Gesetz.
 
-### Anlage — (zu § 15 Absatz 3)
+### Anlage — (zu § 15 Absatz 3) Anforderungen an Sicherheitsleistungen
+
+(Fundstelle: BGBl. I 2016,2353)
 
 1. Das Bundesamt für Seeschifffahrt und Hydrographie entscheidet über Art, Umfang und Höhe der Sicherheit. Der Inhaber des Planfeststellungsbeschlusses, der Plangenehmigung oder der Genehmigung oder der Betreiber der Anlage leistet vor Beginn der Errichtung der Anlage die im Planfeststellungsbeschluss oder in der Plangenehmigung oder in der Genehmigung geregelte Sicherheit und weist dies gegenüber dem Bundesamt für Seeschifffahrt und Hydrographie nach.
 

@@ -1,5 +1,4 @@
-# Verordnung über die Bildung von Konjunkturausgleichsrücklagen durch Bund
-und Länder im Haushaltsjahr 1969
+# Verordnung über die Bildung von Konjunkturausgleichsrücklagen durch Bund und Länder im Haushaltsjahr 1969
 
 **Abkürzung:** KonjAusglRV 1969
 **Ausfertigungsdatum:** 1969-07-24

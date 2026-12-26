@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMJVVertrAnO 2026
 **Ausfertigungsdatum:** 2026-07-17
-**Stand:** Ersetzt AnO 2030-13-18 v. 1.2.2013 I 167 (BMJVertrAnO 2013)
+**Hinweis:** Ersetzt AnO 2030-13-18 v. 1.2.2013 I 167 (BMJVertrAnO 2013)
 
 ---
 
@@ -65,3 +65,5 @@ Die BMJ-Vertretungsanordnung vom 1. Februar 2013 (BGBl. I S. 167) tritt am 28. J
 Diese Anordnung tritt am Tag nach der Veröffentlichung im Bundesgesetzblatt in Kraft.
 
 ### Schlussformel
+
+Die Bundesministerin der Justiz und für Verbraucherschutz

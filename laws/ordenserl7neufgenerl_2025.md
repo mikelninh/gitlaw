@@ -14,3 +14,5 @@ Nach Artikel 3 Absatz 1 Satz 2 des Gesetzes über Titel, Orden und Ehrenzeichen 
 Die Neufassung des Erlasses über die Stiftung der Einsatzmedaille der Bundeswehr wird als Anlage zu diesem Erlass verkündet.
 
 ### Schlussformel
+
+Der Bundespräsident Der Bundesminister der Verteidigung Der Bundesminister des Innern Der Bundesminister des Auswärtigen

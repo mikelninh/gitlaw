@@ -2,7 +2,7 @@
 
 **Abkürzung:** UNOPSBüroVbgV
 **Ausfertigungsdatum:** 2023-10-19
-**Stand:** Die V tritt gem. Art. 3 Abs. 3 an dem Tag außer Kraft, an dem die Vereinbarung außer Kraft tritt
+**Hinweis:** Die V tritt gem. Art. 3 Abs. 3 an dem Tag außer Kraft, an dem die Vereinbarung außer Kraft tritt
 
 ---
 

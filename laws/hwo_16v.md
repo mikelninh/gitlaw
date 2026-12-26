@@ -1,5 +1,4 @@
-# Verordnung über das Schlichtungsverfahren nach § 16 der
-Handwerksordnung
+# Verordnung über das Schlichtungsverfahren nach § 16 der Handwerksordnung
 
 **Abkürzung:** HwO§16V
 **Ausfertigungsdatum:** 2004-06-22
@@ -33,6 +32,8 @@ Handwerksordnung
 
 2. im Falle des § 16 Abs. 10 der Handwerksordnung Vertreter der beteiligten Kammern sowie der betroffene Gewerbetreibende berechtigt.
 
+Zur mündlichen Verhandlung ist mit einer Frist von mindestens sieben Tagen schriftlich durch eingeschriebenen Brief mit Rückschein einzuladen. Die mündliche Verhandlung ist nicht öffentlich. Die Schlichtungskommission entscheidet im Anschluss an die mündliche Verhandlung in geheimer Beratung.
+
 (3) Über jede Sitzung der Schlichtungskommission sowie jede mündliche Verhandlung der Schlichtungskommission ist eine Niederschrift zu fertigen. Sie hat Ort und Tag der Sitzung oder der mündlichen Verhandlung, die Bezeichnung der Beteiligten und der bei der mündlichen Verhandlung mitwirkenden Personen sowie das Ergebnis zu enthalten, im Falle des § 16 Abs. 10 der Handwerksordnung auch den Vortrag der Beteiligten, wenn sich in der mündlichen Verhandlung neue Tatsachen ergeben haben. Zu den mündlichen Verhandlungen kann ein Schriftführer zugezogen werden.
 
 (4) Die Sitzungsniederschrift oder die Verhandlungsniederschrift ist vom Vorsitzenden und den Beisitzern zu unterzeichnen.
@@ -52,6 +53,8 @@ Handwerksordnung
 1. im Falle des § 16 Abs. 3 Satz 2 der Handwerksordnung der zuständigen Behörde nach Maßgabe des Verwaltungszustellungsgesetzes zuzustellen,
 
 2. im Falle des § 16 Abs. 10 Satz 1 der Handwerksordnung den beteiligten Kammern sowie dem betroffenen Gewerbetreibenden durch eingeschriebenen Brief mit Rückschein bekannt zu geben.
+
+Soweit eine mündliche Verhandlung stattgefunden hat, ist die Verhandlungsniederschrift beizufügen.
 
 ### § 6 — Geschäftsstelle
 

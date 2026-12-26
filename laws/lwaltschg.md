@@ -1,5 +1,4 @@
-# Gesetz zur Änderung der Regelungen über Altschulden
-landwirtschaftlicher Unternehmen
+# Gesetz zur Änderung der Regelungen über Altschulden landwirtschaftlicher Unternehmen
 
 **Abkürzung:** LwAltschG
 **Ausfertigungsdatum:** 2004-06-25
@@ -17,10 +16,11 @@ landwirtschaftlicher Unternehmen
 
 2. über die am 1. Juli 2004 noch bestandskräftige Rangrücktrittsvereinbarungen bestehen, die auf der Grundlage - oder in entsprechender, mit dem Bundesministerium der Finanzen abgestimmter Anwendung - der "Arbeitsanweisung des Bundesministers der Finanzen im Einvernehmen mit dem Bundesminister für Ernährung, Landwirtschaft und Forsten für Maßnahmen zur bilanziellen Entlastung von landwirtschaftlichen Unternehmen in der geänderten Fassung vom 15. Juni 1993" abgeschlossen wurden.
 
+Die landwirtschaftlichen Altschulden umfassen auch aufgelaufene und noch auflaufende Zinsen.
+
 (2) Als Kreditnehmer im Sinne dieses Gesetzes gelten die Schuldner der in Absatz 1 bezeichneten landwirtschaftlichen Altschulden und die Unternehmen, die durch gesonderte Verträge in die Rangrücktrittsvereinbarungen der Schuldner einbezogen sind.
 
-## Teil 2: Änderung von Vertragsinhalten bei
-Rangrücktrittsvereinbarungen über landwirtschaftliche Altschulden
+## Teil 2: Änderung von Vertragsinhalten bei Rangrücktrittsvereinbarungen über landwirtschaftliche Altschulden
 
 ### § 2 — Änderung der Bemessungsgrundlage für Zahlungen auf landwirtschaftliche Altschulden
 
@@ -43,6 +43,8 @@ Rangrücktrittsvereinbarungen über landwirtschaftliche Altschulden
 8. Absetzungen für Substanzverringerung nach § 7 Abs. 6 des Einkommensteuergesetzes, soweit diese die nach § 7 Abs. 1 Satz 1, 2 und 4 des Einkommensteuergesetzes vorgeschriebenen Absetzungen für Abnutzung in gleichen Jahresbeträgen übersteigen;
 
 9. Sonderabschreibungen und Ansparabschreibungen zur Förderung kleiner und mittlerer Betriebe nach § 7g des Einkommensteuergesetzes.
+
+Vor dem 30. Juni 2004 vorgenommene Teilwertabschreibungen gemäß Nummer 1 und Zuschreibungen gemäß Nummer 2 können weiterhin berücksichtigt werden, sofern sie steuerlich weiterhin anerkannt werden.
 
 (2) Die Bemessungsgrundlage nach Absatz 1 erhöht sich um den positiven Differenzbetrag zwischen der vertraglich vereinbarten Pacht des Kreditnehmers an die Grundstückseigentümer und der ortsüblichen Vergleichspacht, soweit die Grundstückseigentümer an dem Kreditnehmer mit mehr als 5 Prozent unmittelbar oder mittelbar gesellschaftsrechtlich beteiligt sind.
 
@@ -80,8 +82,7 @@ Rangrücktrittsvereinbarungen über landwirtschaftliche Altschulden
 
 Mit dem 1. Juli 2004 werden die in den §§ 2 bis 5 enthaltenen Regelungen Bestandteil der zwischen den Kreditnehmern und den Gläubigerbanken geschlossenen Rangrücktrittsvereinbarungen und ersetzen entgegenstehende Regelungen.
 
-## Teil 3: Vorzeitige Ablösung der landwirtschaftlichen
-Altschulden
+## Teil 3: Vorzeitige Ablösung der landwirtschaftlichen Altschulden
 
 ### § 7 — Ablöseregelung
 
@@ -126,6 +127,8 @@ Altschulden
 3. über Umfang und Einzelheiten der nach § 8 Abs. 2 vorzulegenden Unterlagen sowie
 
 4. zur Ermittlung des Ablösebetrages gemäß Absatz 2 und § 7 Abs. 1 Satz 2 bis 4
+
+zu erlassen.
 
 ### § 10 — Vermögensauseinandersetzung
 

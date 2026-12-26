@@ -54,15 +54,43 @@ Begehrt die antragstellende Person den Erlass von Prüfungsleistungen, so hat si
 
 (2) Die Eignungsprüfung erstreckt sich in dem Wahlfach
 
-1. Öffentliches Recht aufa)die Grundrechte, b)das allgemeine Verwaltungsrecht und das allgemeine Verwaltungsverfahrensrecht, c)die Grundzüge des Baurechts und des Rechts der öffentlichen Sicherheit und Ordnung, d)das Verwaltungsprozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht, die Grundrechte, das allgemeine Verwaltungsrecht und das allgemeine Verwaltungsverfahrensrecht, die Grundzüge des Baurechts und des Rechts der öffentlichen Sicherheit und Ordnung, das Verwaltungsprozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+1. Öffentliches Recht auf
 
-2. Strafrecht aufa)die allgemeinen Lehren des Strafrechts, b)den Besonderen Teil des Strafgesetzbuchs, c)das Strafprozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht, die allgemeinen Lehren des Strafrechts, den Besonderen Teil des Strafgesetzbuchs, das Strafprozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+a) die Grundrechte,
 
-3. Zivilrecht aufa)die Grundzüge des Familienrechts und des Erbrechts, b)das dazugehörende Verfahrensrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht, die Grundzüge des Familienrechts und des Erbrechts, das dazugehörende Verfahrensrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+b) das allgemeine Verwaltungsrecht und das allgemeine Verwaltungsverfahrensrecht,
 
-4. Handelsrecht aufa)die Grundzüge des Handelsrechts und des Gesellschaftsrechts, b)die Grundzüge des Wertpapierrechts ohne das Wechsel- und Scheckrecht, c)das dazugehörende Verfahrensrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht, die Grundzüge des Handelsrechts und des Gesellschaftsrechts, die Grundzüge des Wertpapierrechts ohne das Wechsel- und Scheckrecht, das dazugehörende Verfahrensrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+c) die Grundzüge des Baurechts und des Rechts der öffentlichen Sicherheit und Ordnung,
 
-5. Arbeitsrecht aufa)die Grundzüge des Individualarbeitsrechts und des kollektiven Arbeitsrechts, b)das dazugehörende Prozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht. die Grundzüge des Individualarbeitsrechts und des kollektiven Arbeitsrechts, das dazugehörende Prozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht.
+d) das Verwaltungsprozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+
+2. Strafrecht auf
+
+a) die allgemeinen Lehren des Strafrechts,
+
+b) den Besonderen Teil des Strafgesetzbuchs,
+
+c) das Strafprozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+
+3. Zivilrecht auf
+
+a) die Grundzüge des Familienrechts und des Erbrechts,
+
+b) das dazugehörende Verfahrensrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+
+4. Handelsrecht auf
+
+a) die Grundzüge des Handelsrechts und des Gesellschaftsrechts,
+
+b) die Grundzüge des Wertpapierrechts ohne das Wechsel- und Scheckrecht,
+
+c) das dazugehörende Verfahrensrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht,
+
+5. Arbeitsrecht auf
+
+a) die Grundzüge des Individualarbeitsrechts und des kollektiven Arbeitsrechts,
+
+b) das dazugehörende Prozeßrecht einschließlich der Grundlagen im Gerichtsverfassungsrecht.
 
 ### § 7 — Prüfungsleistungen
 
@@ -78,8 +106,7 @@ Begehrt die antragstellende Person den Erlass von Prüfungsleistungen, so hat si
 
 (3) Die Mitglieder der Prüfungskommission müssen während der mündlichen Prüfung ständig anwesend sein.
 
-### § 9 — Versäumnis von Prüfungsterminen und
-Nichtabgabe von Aufsichtsarbeiten
+### § 9 — Versäumnis von Prüfungsterminen und Nichtabgabe von Aufsichtsarbeiten
 
 (1) Folgt der Antragsteller ohne ausreichende Entschuldigung einer Ladung zur Anfertigung einer Aufsichtsarbeit nicht oder gibt er eine Arbeit nicht oder nicht fristgemäß ab, ist die Prüfungsleistung als mißlungen zu bewerten.
 
@@ -95,8 +122,7 @@ Nichtabgabe von Aufsichtsarbeiten
 
 (4) Die Prüfung kann nur innerhalb einer Frist von fünf Jahren seit dem Tag der mündlichen Prüfung für nicht bestanden erklärt werden.
 
-### § 11 — Entscheidung über das Ergebnis der
-Eignungsprüfung
+### § 11 — Entscheidung über das Ergebnis der Eignungsprüfung
 
 (1) Im Anschluß an die mündliche Prüfung berät die Prüfungskommission über das Ergebnis der Prüfung und stellt auf Grund des Gesamteindrucks der in der schriftlichen und mündlichen Prüfung erbrachten Leistungen mit Mehrheit fest, ob der Antragsteller die für die Ausübung des Berufs eines Rechtsanwalts in der Bundesrepublik Deutschland erforderlichen Kenntnisse hat.
 

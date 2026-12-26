@@ -15,6 +15,14 @@
 
 ### § 2 — Geheimhaltungsgrade
 
+(1) VS werden je nach dem Schutz, dessen sie bedürfen, in folgende Geheimhaltungsgrade eingestuft:
+
+| STRENG GEHEIM | Abkürzung: str. geh. |
+| --- | --- |
+| GEHEIM | Abkürzung: geh. |
+| VS-VERTRAULICH | Abkürzung: VS-Vertr. |
+| VS-NUR FÜR DEN DIENSTGEBRAUCH | Abkürzung: VS-NfD. |
+
 (2) Als STRENG GEHEIM eingestuft werden VS, deren Kenntnis durch Unbefugte den Bestand der Bundesrepublik Deutschland oder eines ihrer Länder gefährden würde.
 
 (3) Als GEHEIM eingestuft werden VS, deren Kenntnis durch Unbefugte die Sicherheit der Bundesrepublik Deutschland oder eines ihrer Länder gefährden, ihren Interessen oder ihrem Ansehen schweren Schaden zufügen oder für einen fremden Staat von großem Vorteil sein würde.

@@ -2,7 +2,8 @@
 
 **Abkürzung:** InVorG
 **Ausfertigungsdatum:** 1992-07-14
-**Stand:** Neugefasst durch Bek. v. 4.8.1997 I 1996;
+**Stand:** zuletzt geändert durch Art. 588 V v. 31.8.2015 I 1474
+**Hinweis:** Neugefasst durch Bek. v. 4.8.1997 I 1996;; Das G ist gem. Art. 15 G III-19-2 v. 14.7.1992 I 1257 am 22.7.1992 in Kraft getreten.
 
 ---
 
@@ -12,8 +13,7 @@
 
 Grundstücke, Gebäude und Unternehmen, die Gegenstand von Rückübertragungsansprüchen nach dem Vermögensgesetz sind oder sein können, dürfen nach Maßgabe der nachfolgenden Vorschriften ganz oder teilweise für besondere Investitionszwecke verwendet werden. Der Berechtigte erhält in diesen Fällen einen Ausgleich nach Maßgabe dieses Gesetzes.
 
-### § 2 — Aussetzung der Verfügungsbeschränkung, investive
-Maßnahmen
+### § 2 — Aussetzung der Verfügungsbeschränkung, investive Maßnahmen
 
 (1) § 3 Abs. 3 bis 5 des Vermögensgesetzes ist nicht anzuwenden, wenn der Verfügungsberechtigte
 
@@ -25,11 +25,15 @@ Maßnahmen
 
 4. auf einem Grundstück ein Bauwerk oder Gebäude errichtet, ausbaut, modernisiert, instandsetzt oder wiederherstellt
 
+und durch einen Investitionsvorrangbescheid festgestellt wird, daß dies einem der hierfür bestimmten besonderen Investitionszwecke dient. Ein Ausbau eines Bauwerks oder Gebäudes liegt auch vor, wenn ortsfeste Produktionsanlagen und ähnliche Anlagen darin aufgestellt werden.
+
 (2) § 3 Abs. 3 bis 5 des Vermögensgesetzes ist nicht anzuwenden, wenn der Verfügungsberechtigte
 
 1. ein Unternehmen durch Übertragung seiner Anteile oder seiner Vermögenswerte veräußert oder dieses verpachtet oder
 
 2. selbst Maßnahmen durchführt, sofern er bereit ist, dem Unternehmen das hierfür erforderliche Kapital ohne Besicherung aus dem Unternehmen zuzuführen, und er dieses innerhalb einer festzusetzenden Frist zur Verfügung stellt und durch einen Investitionsvorrangbescheid festgestellt wird, daß dies einem der hierfür bestimmten besonderen Investitionszwecke dient.
+
+Im Falle des Satzes 1 Nr. 2 ist zugeführtes Eigenkapital in eine Kapitalrücklage einzustellen, die für die Dauer von fünf Jahren nach Einbringung nur zur Verrechnung mit Jahresfehlbeträgen verwendet werden darf.
 
 (3) Bei investiven Maßnahmen ist § 3 Abs. 3 bis 5 des Vermögensgesetzes jeweils für alle zur Durchführung des Vorhabens bestimmten rechtsgeschäftlichen und tatsächlichen Handlungen nicht anzuwenden.
 
@@ -39,9 +43,17 @@ Maßnahmen
 
 1. Sicherung oder Schaffung von Arbeitsplätzen, insbesondere durch Errichtung oder Erhaltung einer gewerblichen Betriebsstätte oder eines Dienstleistungsunternehmens,
 
-2. a)Schaffung neuen Wohnraums, b)Wiederherstellung abgegangenen oder vom Abgang bedrohten Wohnraums oder c)Durchführung baulicher Maßnahmen, die den Gebrauchswert bestehenden Wohnraums nachhaltig erhöhen, die allgemeinen Wohnverhältnisse auf Dauer verbessern oder nachhaltige Einsparungen von Heizenergie oder Wasser bewirken, einschließlich Instandsetzungen, die mit Modernisierungsmaßnahmen verbunden werden, Schaffung neuen Wohnraums, Wiederherstellung abgegangenen oder vom Abgang bedrohten Wohnraums oder Durchführung baulicher Maßnahmen, die den Gebrauchswert bestehenden Wohnraums nachhaltig erhöhen, die allgemeinen Wohnverhältnisse auf Dauer verbessern oder nachhaltige Einsparungen von Heizenergie oder Wasser bewirken, einschließlich Instandsetzungen, die mit Modernisierungsmaßnahmen verbunden werden, die Errichtung, Wiederherstellung oder Modernisierung einzelner Ein- und Zweifamilienhäuser in den Fällen der Buchstaben a bis c nur im Rahmen einer städtebaulichen Maßnahme,
+2. a) Schaffung neuen Wohnraums,
+
+b) Wiederherstellung abgegangenen oder vom Abgang bedrohten Wohnraums oder
+
+c) Durchführung baulicher Maßnahmen, die den Gebrauchswert bestehenden Wohnraums nachhaltig erhöhen, die allgemeinen Wohnverhältnisse auf Dauer verbessern oder nachhaltige Einsparungen von Heizenergie oder Wasser bewirken, einschließlich Instandsetzungen, die mit Modernisierungsmaßnahmen verbunden werden,
+
+die Errichtung, Wiederherstellung oder Modernisierung einzelner Ein- und Zweifamilienhäuser in den Fällen der Buchstaben a bis c nur im Rahmen einer städtebaulichen Maßnahme,
 
 3. Schaffung der für Investitionen erforderlichen oder hiervon veranlaßten Infrastrukturmaßnahmen.
+
+Das Grundstück oder Gebäude darf nur insoweit für den besonderen Investitionszweck verwendet werden, als dies für die Verwirklichung des Vorhabens erforderlich ist.
 
 (2) Bei Unternehmen und einem für dieses benötigten Grundstück des Unternehmens liegt ein besonderer Investitionszweck vor, wenn es verwendet wird,
 
@@ -55,8 +67,7 @@ Maßnahmen
 
 (4) Ein Investitionsvorrangbescheid für einen besonderen Investitionszweck nach Absatz 1 Satz 1 Nr. 2 Buchstabe c darf nur erteilt werden, wenn ein Verfahren nach § 21b durchgeführt worden ist, ohne daß eine Rückübertragung erfolgt ist.
 
-## Abschnitt 2: Erteilung des
-Investitionsvorrangbescheids
+## Abschnitt 2: Erteilung des Investitionsvorrangbescheids
 
 ### § 4 — Verfahren
 
@@ -92,11 +103,9 @@ Soweit ein Grundstück nach diesem Gesetz veräußert wird, besteht kein Vorkauf
 
 (2) Im Zusammenhang mit einem Vorhaben für einen besonderen Investitionszweck kann in einem Investitionsvorrangbescheid festgestellt werden, daß die von anzuhörenden Anmeldern beantragte Rückübertragung nach § 5 des Vermögensgesetzes ausgeschlossen ist. Das Amt zur Regelung offener Vermögensfragen ist an diese Feststellung gebunden, sofern der Anspruch im übrigen bestehen würde.
 
-## Abschnitt 3: Investitionsvorrangbescheid
-und investiver Vertrag
+## Abschnitt 3: Investitionsvorrangbescheid und investiver Vertrag
 
-### § 8 — Inhalt des Investitionsvorrangbescheids und
-des investiven Vertrages
+### § 8 — Inhalt des Investitionsvorrangbescheids und des investiven Vertrages
 
 (1) In dem Investitionsvorrangbescheid wird festgestellt, daß § 3 Abs. 3 bis 5 des Vermögensgesetzes für den betroffenen Vermögenswert nicht gilt.
 
@@ -109,6 +118,8 @@ b) den Hinweis auf die Fristen nach den §§ 10 und 12,
 c) bei einer Veräußerung oder der Bestellung eines Erbbaurechts die Auflage, in den Vertrag eine Verpflichtung zur Rückübertragung des Grundstücks oder Gebäudes im Falle des Widerrufs des Investitionsvorrangbescheids aufzunehmen, und
 
 d) bei einem privatrechtlichen Verfügungsberechtigten die Auflage, für die Zahlung des Verkehrswertes eine näher zu bezeichnende Sicherheit zu leisten.
+
+Der investive Vertrag muß eine in dem Bescheid zu bezeichnende Vertragsstrafenregelung enthalten.
 
 (3) Ist der Vermögenswert ein Unternehmen, so ist der Vertrag nur wirksam, wenn er neben einer in dem Bescheid zu bezeichnenden entsprechenden Vertragsstrafenregelung eine Verpflichtung des Erwerbers enthält, das Unternehmen zurückzuübertragen, falls er die für die ersten zwei Jahre zugesagten Maßnahmen nicht durchführt oder hiervon wesentlich abweicht. Die Frist beginnt mit der Übergabe des Vermögenswerts, spätestens mit dem Wirksamwerden des Vertrages. Das gilt auch für Grundstücke und Gebäude, die im Zusammenhang mit einem Unternehmen veräußert oder verpachtet werden.
 
@@ -148,12 +159,13 @@ Der Investitionsvorrangbescheid darf nicht vor Ablauf von zwei Wochen ab seiner 
 
 (3) Bei Aufhebung eines Investitionsvorrangbescheids ist der Vermögenswert zurückzuübertragen. Bei Unternehmen bestimmen sich die Einzelheiten nach dem Vertrag, bei Grundstücken und Gebäuden zusätzlich nach § 7 der Grundstücksverkehrsordnung. Die Regelungen über den Widerruf des Investitionsvorrangbescheids bleiben unberührt. Ansprüche auf Rückübertragung und Wertersatz bestehen nicht, wenn
 
-1. a)der Anmelder nicht innerhalb von zwei Wochen ab Bekanntgabe des Investitionsvorrangbescheids einen Antrag auf Anordnung der aufschiebenden Wirkung eines Widerspruchs oder einer Klage gestellt hat oder b)ein innerhalb der in Buchstabe a genannten Frist gestellter Antrag rechtskräftig abgelehnt wird und der Anmelder nicht innerhalb von zwei Wochen ab Bekanntgabe des Investitionsvorrangbescheids einen Antrag auf Anordnung der aufschiebenden Wirkung eines Widerspruchs oder einer Klage gestellt hat oder ein innerhalb der in Buchstabe a genannten Frist gestellter Antrag rechtskräftig abgelehnt wird und
+1. a) der Anmelder nicht innerhalb von zwei Wochen ab Bekanntgabe des Investitionsvorrangbescheids einen Antrag auf Anordnung der aufschiebenden Wirkung eines Widerspruchs oder einer Klage gestellt hat oder
+
+b) ein innerhalb der in Buchstabe a genannten Frist gestellter Antrag rechtskräftig abgelehnt wird und
 
 2. mit der tatsächlichen Durchführung der zugesagten Investition nachhaltig begonnen worden ist.
 
-## Abschnitt 4: Durchführung der Investition
-und Rückabwicklung fehlgeschlagener Vorhaben
+## Abschnitt 4: Durchführung der Investition und Rückabwicklung fehlgeschlagener Vorhaben
 
 ### § 13 — Grundsatz
 
@@ -179,8 +191,7 @@ und Rückabwicklung fehlgeschlagener Vorhaben
 
 ## Abschnitt 5: Ausgleich für den Berechtigten
 
-### § 16 — Anspruch des Berechtigten auf den Gegenwert
-des Vermögensgegenstandes
+### § 16 — Anspruch des Berechtigten auf den Gegenwert des Vermögensgegenstandes
 
 (1) Ist dem Verfügungsberechtigten infolge seiner Veräußerung die Rückübertragung des Vermögenswertes nicht möglich, so kann jeder Berechtigte nach Feststellung oder Nachweis seiner Berechtigung von dem Verfügungsberechtigten die Zahlung eines Geldbetrages in Höhe aller auf den von ihm zu beanspruchenden Vermögenswert entfallenden Geldleistungen aus dem Vertrag verlangen. Über diesen Anspruch ist auf Antrag des Berechtigten durch Bescheid des Amtes oder Landesamtes zur Regelung offener Vermögensfragen zu entscheiden. Ist ein Erlös nicht erzielt worden, unterschreitet dieser den Verkehrswert, den der Vermögenswert in dem Zeitpunkt hat, in dem der Investitionsvorrangbescheid vollziehbar wird, oder hat der Verfügungsberechtigte selbst investive Maßnahmen durchgeführt, so kann der Berechtigte innerhalb eines Jahres (Ausschlussfrist) Zahlung des Verkehrswertes gerichtlich geltend machen; die Ausschlussfrist beginnt frühestens mit dem 1. November 2003, nicht jedoch vor der Bestandskraft der Entscheidung über die Rückgabe und dem Tag des Zugangs einer schriftlichen, mit einem Hinweis auf die Ausschlussfrist und den erzielten Erlös verbundenen Aufforderung des Verfügungsberechtigten an den Berechtigten, den Anspruch geltend zu machen. Wenn eine Dienstbarkeit bestellt wird, tritt an die Stelle des Verkehrswerts des Grundstücks die Wertminderung, welche bei dem belasteten Grundstück durch die Bestellung der Dienstbarkeit eintritt.
 
@@ -203,6 +214,10 @@ des Vermögensgegenstandes
 ## Abschnitt 6: Besondere Verfahren
 
 ### § 18 — Vorhaben in Vorhaben- und Erschließungsplänen
+
+(1) § 3 Abs. 3 bis 5 des Vermögensgesetzes ist ferner für Vorhaben nicht anzuwenden, die Gegenstand eines Vorhaben- und Erschließungsplans sind, der Bestandteil einer beschlossenen, nicht notwendig auch genehmigten Satzung nach § 246a Abs. 1 Satz 1 Nr. 6 des Baugesetzbuchs in Verbindung mit § 55 der Bauplanungs- und Zulassungsverordnung geworden ist. Ein Vorgehen nach den Abschnitten 1 bis 5 bleibt unberührt.
+
+(2) Anmelder sind nur nach Maßgabe von § 246a Abs. 1 Satz 1 Nr. 6 des Baugesetzbuchs in Verbindung mit § 55 Abs. 3 der Bauplanungs- und Zulassungsverordnung zu beteiligen. Sie können Einwände gegen das Vorhaben nur mit Rechtsbehelfen gegen die Satzung geltend machen. Das Amt zur Regelung offener Vermögensfragen, in dessen Bezirk das Gebiet liegt, ist von der Einleitung des Verfahrens nach § 246a Abs. 1 Satz 1 Nr. 6 des Baugesetzbuchs in Verbindung mit § 55 der Bauplanungs- und Zulassungsverordnung zu benachrichtigen. Es unterrichtet hierüber umgehend alle ihm bekannten Anmelder von Ansprüchen für die in dem Gebiet liegenden Grundstücke.
 
 (3) Das Rückübertragungsverfahren nach dem Vermögensgesetz ist bis zum Beschluß über die Satzung weiterzuführen. Nach diesem Beschluß ist es bis zum Ablauf der zur Durchführung des Vorhabens bestimmten Frist auszusetzen, sofern die Satzung nicht vorher aufgehoben oder nicht genehmigt wird.
 
@@ -269,6 +284,8 @@ des Vermögensgegenstandes
 1. ein Verfahren nach § 21b stattgefunden hat, ohne daß eine Rückübertragung erfolgt ist, und
 
 2. der Verfügungsberechtigte die nach Maßgabe des § 27 der Zweiten Berechnungsverordnung in ihrer jeweiligen Fassung umlagefähigen Betriebskosten auf die vorhandenen Mieter umgelegt hat.
+
+Die Kosten der Modernisierung nach dem von dem Verfügungsberechtigten vorzulegenden Plan dürfen auch bei mehrfacher Antragstellung im Durchschnitt 25.000 Euro für jede Wohneinheit nicht überschreiten.
 
 (4) Für das Verfahren gelten die Vorschriften der Abschnitte 2 und 3 sowie der §§ 13 und 14, soweit im folgenden nichts Abweichendes bestimmt ist. § 4 Abs. 4 gilt nicht. Der Anmelder kann ein eigenes Vorhaben nicht einführen. Die beantragten Kosten der baulichen Maßnahme sind in dem Bescheid festzusetzen.
 

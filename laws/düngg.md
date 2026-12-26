@@ -28,9 +28,23 @@ Zweck dieses Gesetzes ist es,
 
 Im Sinne dieses Gesetzes
 
-1. sind Düngemittel Stoffe, ausgenommen Kohlendioxid und Wasser, die dazu bestimmt sind, a)Nutzpflanzen Nährstoffe zuzuführen, um ihr Wachstum zu fördern, ihren Ertrag zu erhöhen oder ihre Qualität zu verbessern, oderb)die Bodenfruchtbarkeit zu erhalten oder zu verbessern; Nutzpflanzen Nährstoffe zuzuführen, um ihr Wachstum zu fördern, ihren Ertrag zu erhöhen oder ihre Qualität zu verbessern, oder die Bodenfruchtbarkeit zu erhalten oder zu verbessern;
+1. sind Düngemittel Stoffe, ausgenommen Kohlendioxid und Wasser, die dazu bestimmt sind,
 
-2. sind Wirtschaftsdünger: Düngemittel, die a)als tierische Ausscheidungen aa)bei der Haltung von Tieren zur Erzeugung von Lebensmitteln oderbb)bei der sonstigen Haltung von Tieren in der Landwirtschaft oderb)als pflanzliche Stoffe im Rahmen der pflanzlichen Erzeugung oder in der Landwirtschaft,auch in Mischungen untereinander oder nach aerober oder anaerober Behandlung, anfallen oder erzeugt werden; als tierische Ausscheidungen aa)bei der Haltung von Tieren zur Erzeugung von Lebensmitteln oderbb)bei der sonstigen Haltung von Tieren in der Landwirtschaft oder bei der Haltung von Tieren zur Erzeugung von Lebensmitteln oder bei der sonstigen Haltung von Tieren in der Landwirtschaft oder als pflanzliche Stoffe im Rahmen der pflanzlichen Erzeugung oder in der Landwirtschaft,
+a) Nutzpflanzen Nährstoffe zuzuführen, um ihr Wachstum zu fördern, ihren Ertrag zu erhöhen oder ihre Qualität zu verbessern, oder
+
+b) die Bodenfruchtbarkeit zu erhalten oder zu verbessern;
+
+2. sind Wirtschaftsdünger: Düngemittel, die
+
+a) als tierische Ausscheidungen
+
+aa) bei der Haltung von Tieren zur Erzeugung von Lebensmitteln oder
+
+bb) bei der sonstigen Haltung von Tieren in der Landwirtschaft oder
+
+b) als pflanzliche Stoffe im Rahmen der pflanzlichen Erzeugung oder in der Landwirtschaft,
+
+auch in Mischungen untereinander oder nach aerober oder anaerober Behandlung, anfallen oder erzeugt werden;
 
 3. ist Festmist: Wirtschaftsdünger aus tierischen Ausscheidungen, auch mit Einstreu, insbesondere Stroh, Sägemehl, Torf oder anderes pflanzliches Material, das im Rahmen der Tierhaltung zugefügt worden ist, oder mit Futterresten vermischt, dessen Trockensubstanzgehalt 15 vom Hundert übersteigt;
 
@@ -38,7 +52,11 @@ Im Sinne dieses Gesetzes
 
 5. ist Jauche: Wirtschaftsdünger aus tierischen Ausscheidungen, bei dem es sich um ein Gemisch aus Harn und ausgeschwemmten feinen Bestandteilen des Kotes oder der Einstreu sowie von Wasser handelt; Jauche kann in geringem Umfang Futterreste sowie Reinigungs- und Niederschlagswasser enthalten;
 
-6. sind Bodenhilfsstoffe: Stoffe ohne wesentlichen Nährstoffgehalt sowie Mikroorganismen, die dazu bestimmt sind, a)die biologischen, chemischen oder physikalischen Eigenschaften des Bodens zu beeinflussen, um die Wachstumsbedingungen für Nutzpflanzen zu verbessern oderb)die symbiotische Bindung von Stickstoff zu fördern; die biologischen, chemischen oder physikalischen Eigenschaften des Bodens zu beeinflussen, um die Wachstumsbedingungen für Nutzpflanzen zu verbessern oder die symbiotische Bindung von Stickstoff zu fördern;
+6. sind Bodenhilfsstoffe: Stoffe ohne wesentlichen Nährstoffgehalt sowie Mikroorganismen, die dazu bestimmt sind,
+
+a) die biologischen, chemischen oder physikalischen Eigenschaften des Bodens zu beeinflussen, um die Wachstumsbedingungen für Nutzpflanzen zu verbessern oder
+
+b) die symbiotische Bindung von Stickstoff zu fördern;
 
 7. sind Pflanzenhilfsmittel: Stoffe ohne wesentlichen Nährstoffgehalt, die dazu bestimmt sind, auf Pflanzen biologisch oder chemisch einzuwirken, um einen pflanzenbaulichen, produktionstechnischen oder anwendungstechnischen Nutzen zu erzielen, soweit sie nicht Pflanzenstärkungsmittel im Sinne des § 2 Nummer 10 des Pflanzenschutzgesetzes sind;
 
@@ -50,6 +68,8 @@ Im Sinne dieses Gesetzes
 
 11. ist gewerbsmäßig: Tätigkeit im Rahmen eines Gewerbes oder sonst zu Erwerbszwecken.
 
+Dem Inverkehrbringen im Sinne des Satzes 1 Nr. 10 stehen das Verbringen in den Geltungsbereich dieses Gesetzes zur Abgabe an andere sowie die Abgabe zwischen Mitgliedern innerhalb von Personenvereinigungen gleich.
+
 ### § 3 — Anwendung
 
 (1) Stoffe nach § 2 Nr. 1 und 6 bis 8 dürfen nur angewandt werden, soweit sie
@@ -57,6 +77,12 @@ Im Sinne dieses Gesetzes
 1. einem durch einen unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaft oder der Europäischen Union über den Verkehr mit oder die Anwendung von Düngemitteln zugelassenen Typ oder
 
 2. den Anforderungen für das Inverkehrbringen nach einer Rechtsverordnung auf Grund des § 5 Abs. 2 oder 5
+
+entsprechen. Ausgenommen von Satz 1 sind Wirtschaftsdünger, die im eigenen Betrieb angefallen sind, sowie Bodenhilfsstoffe, Kultursubstrate und Pflanzenhilfsmittel, die ausschließlich aus Stoffen, die im eigenen Betrieb des Anwendenden angefallen sind, bestehen oder hergestellt worden sind. Abweichend von Satz 1 Nummer 2 dürfen Stoffe nach § 2 Nummer 1 und 6 bis 8 angewendet werden, wenn diese
+
+1. in einem anderen Mitgliedstaat der Europäischen Union, der Türkei oder einem Staat, der zugleich Vertragspartei des Abkommens über die Gründung der Europäischen Freihandelsassoziation und des Abkommens über den Europäischen Wirtschaftsraum ist, rechtmäßig hergestellt oder rechtmäßig in den Verkehr gebracht worden sind und
+
+2. den Anforderungen zum Schutz vor Gefahren für die Gesundheit von Mensch oder Tier oder den Naturhaushalt gleichermaßen wie inländische Stoffe genügen.
 
 (2) Nach Maßgabe einer Rechtsverordnung auf Grund des Absatzes 4 auch in Verbindung mit Absatz 5 dürfen Stoffe nach § 2 Nummer 1 und 6 bis 8 vorbehaltlich des Absatzes 3 nur nach guter fachlicher Praxis angewandt werden. Düngung nach guter fachlicher Praxis dient der Versorgung der Pflanzen mit notwendigen Nährstoffen sowie der Erhaltung und Förderung der Bodenfruchtbarkeit, um insbesondere die Versorgung der Bevölkerung mit qualitativ hochwertigen Erzeugnissen zu sichern. Zur guten fachlichen Praxis gehört, dass Art, Menge und Zeitpunkt der Anwendung am Bedarf der Pflanzen und des Bodens ausgerichtet werden.
 
@@ -98,6 +124,8 @@ Im Sinne dieses Gesetzes
 
 2. nach Absatz 4 Satz 1 in Verbindung mit Satz 2 Nummer 3, soweit Vorschriften zum Schutz der Gewässer im Sinne des Absatzes 5 erlassen werden,
 
+bedürfen des Einvernehmens mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit.
+
 (7) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung zu Forschungs- oder Versuchszwecken eine von den Absätzen 1 und 2 abweichende Regelung zu treffen, soweit hierfür ein berechtigtes Interesse besteht und Gesundheitsschäden bei Menschen und Tieren oder Gefährdungen des Naturhaushalts nicht zu befürchten sind.
 
 ### § 3a — Nationales Aktionsprogramm zum Schutz von Gewässern vor Verunreinigung durch Nitrat aus landwirtschaftlichen Quellen, Öffentlichkeitsbeteiligung
@@ -121,6 +149,14 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung de
 3. ihre Qualität wesentlich zu verbessern oder
 
 4. die Fruchtbarkeit des Bodens, insbesondere den standort- und nutzungstypischen Humusgehalt, zu erhalten oder nachhaltig zu verbessern,
+
+und die bei sachgerechter Anwendung die Gesundheit von Menschen und Tieren nicht schädigen und den Naturhaushalt nicht gefährden. Abweichend von Satz 1 dürfen Stoffe nach § 2 Nummer 1 und 6 bis 8 in den Verkehr gebracht werden, wenn diese
+
+1. in einem anderen Mitgliedstaat der Europäischen Union oder der Türkei oder einem Staat, der zugleich Vertragspartei des Abkommens über die Gründung der Europäischen Freihandelsassoziation und des Abkommens über den Europäischen Wirtschaftsraum ist, rechtmäßig hergestellt oder rechtmäßig in den Verkehr gebracht worden sind und
+
+2. den Anforderungen zum Schutz vor Gefahren für die Gesundheit von Mensch oder Tier oder den Naturhaushalt gleichermaßen wie inländische Stoffe genügen.
+
+Die Sätze 1 und 2 gelten nicht für Stoffe, die zur Lieferung aus dem Geltungsbereich dieses Gesetzes bestimmt sind.
 
 (2) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit dies zu den in § 1 genannten Zwecken erforderlich ist,
 
@@ -148,15 +184,23 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung mit Zustimmung de
 
 (4) In Rechtsverordnungen nach Absatz 2 kann zum Schutz der Gesundheit von Menschen und Tieren oder des Naturhaushalts ferner
 
-1. vorgeschrieben werden, dass der Hersteller eines Stoffes nach § 2 Nr. 1 und 6 bis 8 Aufzeichnungen zu erstellen hat über a)die Zusammensetzung des Stoffes oderb)die zur Herstellung verwendeten Ausgangsstoffe und deren Herkunft, sowie die Zusammensetzung des Stoffes oder die zur Herstellung verwendeten Ausgangsstoffe und deren Herkunft, sowie
+1. vorgeschrieben werden, dass der Hersteller eines Stoffes nach § 2 Nr. 1 und 6 bis 8 Aufzeichnungen zu erstellen hat über
+
+a) die Zusammensetzung des Stoffes oder
+
+b) die zur Herstellung verwendeten Ausgangsstoffe und deren Herkunft, sowie
 
 2. die Art und Weise der Aufzeichnungen sowie die Dauer ihrer Aufbewahrung geregelt werden.
+
+Soweit für einen Stoff Aufzeichnungen nach Satz 1 Nr. 1 vorgeschrieben werden, hat der Hersteller die Aufzeichnungen auf Verlangen der zuständigen Stelle vorzulegen oder zu übermitteln.
 
 (5) Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
 1. zu Forschungs- oder Versuchszwecken eine von Absatz 1 abweichende Regelung oder
 
 2. bis zu einer Änderung einer auf Grund des Absatzes 2 erlassenen Rechtsverordnung längstens für einen Zeitraum von vier Jahren eine vorläufige Regelung
+
+zu treffen, soweit hierfür ein berechtigtes Interesse besteht und Schäden für die Gesundheit von Menschen und Tieren oder Gefährdungen des Naturhaushalts nicht zu befürchten sind. Das Bundesministerium wird ferner ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Ermächtigung nach Satz 1 ganz oder teilweise auf die Bundesanstalt für Landwirtschaft und Ernährung zu übertragen.
 
 ### § 6 — EG-Düngemittel
 
@@ -240,6 +284,14 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung d
 
 2. vom Betrieb abgegeben werden, insbesondere durch Stoffe nach § 2 Nummer 1 und 6 bis 8, tierische und pflanzliche Erzeugnisse sowie landwirtschaftliche Nutztiere.
 
+In Rechtsverordnungen nach Satz 4 können ferner Vorschriften erlassen werden über
+
+1. Anordnungen der zuständigen Behörden, die für einen nachhaltigen und ressourceneffizienten Umgang mit Nährstoffen im Betrieb, insbesondere zur Verringerung von Nährstoffverlusten in die Umwelt, erforderlich sind,
+
+2. Beratungsangebote der zuständigen Behörden, die für einen nachhaltigen und ressourceneffizienten Umgang mit Nährstoffen im Betrieb, insbesondere zur Vermeidung von Nährstoffverlusten in die Umwelt, erforderlich sind.
+
+Das Bundesministerium untersucht die Auswirkungen der verbindlichen Stoffstrombilanzierung und erstattet dem Deutschen Bundestag hierüber bis spätestens 31. Dezember 2021 Bericht. Dieser Bericht soll Vorschläge für notwendige Anpassungen der Regelungen enthalten.
+
 (3) Eine Rechtsverordnung nach Absatz 2 ist dem Bundestag vor der Zuleitung an den Bundesrat zuzuleiten. Die Rechtsverordnung kann durch Beschluss des Bundestages geändert oder abgelehnt werden. Der Beschluss des Bundestages wird der Bundesregierung zugeleitet. Hat sich der Bundestag nach Ablauf von drei Sitzungswochen seit Eingang der Rechtsverordnung nicht mit ihr befasst, so wird die unveränderte Rechtsverordnung dem Bundesrat zugeleitet. Soweit die Rechtsverordnung auf Grund des Beschlusses des Bundesrates geändert wird, bedarf es einer erneuten Zuleitung an den Bundestag nicht.
 
 ### § 12 — Überwachung, Datenübermittlung
@@ -258,6 +310,8 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung d
 
 3. geschäftliche Unterlagen einsehen.
 
+Der Auskunftspflichtige hat die Maßnahmen nach Satz 1 zu dulden, die mit der Überwachung beauftragten Personen bei diesen Maßnahmen zu unterstützen und die geschäftlichen Unterlagen vorzulegen.
+
 (5) Der Auskunftspflichtige kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 (6) Die für die Durchführung dieses Gesetzes zuständigen Behörden des Bundes und der Länder haben sich gegenseitig
@@ -266,15 +320,49 @@ Das Bundesministerium wird ermächtigt, durch Rechtsverordnung ohne Zustimmung d
 
 2. bei der Ermittlungstätigkeit zu unterstützen.
 
+Die zuständigen Behörden können, soweit dies zur Einhaltung der Anforderungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen erforderlich oder durch Rechtsakte der Europäischen Union vorgeschrieben ist, Daten, die sie im Rahmen der Überwachung gewonnen haben, anderen zuständigen Behörden desselben Landes, den zuständigen Behörden anderer Länder, des Bundes oder anderer Mitgliedstaaten oder der Europäische Kommission mitteilen.
+
 (7) Zum Zweck der Überwachung der Einhaltung der Anforderungen des § 3 Absatz 1 bis 3 und der auf Grund des § 3 Absatz 4 auch in Verbindung mit Absatz 5 und des § 4, jeweils auch in Verbindung mit § 15 Absatz 5, erlassenen Rechtsverordnungen übermitteln die in den Nummern 1 bis 4 genannten Stellen und Behörden den für die Überwachung nach Absatz 1 zuständigen Behörden auf Ersuchen die folgenden Daten:
 
-1. die Zahlstellen im Sinne des § 2 Nummer 3 des InVeKoS-Daten-Gesetzes vom 2. Dezember 2014 (BGBl. I S. 1928, 1931), das zuletzt durch Artikel 2 der Verordnung vom 8. März 2016 (BGBl. I S. 452) geändert worden ist, in der jeweils geltenden Fassung bereits vorhandene Angaben über a)Name oder Firma und Anschrift von Betriebsinhabern sowie die Betriebsnummer,b)landwirtschaftliche Flächen der Betriebe nach Lage und Größe und die jeweiligen Nutzungen,c)Arten, Anzahl und Bestandsregister der in den Betrieben gehaltenen landwirtschaftlichen Nutztiere, Name oder Firma und Anschrift von Betriebsinhabern sowie die Betriebsnummer, landwirtschaftliche Flächen der Betriebe nach Lage und Größe und die jeweiligen Nutzungen, Arten, Anzahl und Bestandsregister der in den Betrieben gehaltenen landwirtschaftlichen Nutztiere,
+1. die Zahlstellen im Sinne des § 2 Nummer 3 des InVeKoS-Daten-Gesetzes vom 2. Dezember 2014 (BGBl. I S. 1928, 1931), das zuletzt durch Artikel 2 der Verordnung vom 8. März 2016 (BGBl. I S. 452) geändert worden ist, in der jeweils geltenden Fassung bereits vorhandene Angaben über
 
-2. die nach der Viehverkehrsverordnung in der Fassung der Bekanntmachung vom 3. März 2010 (BGBl. I S. 203), die zuletzt durch Artikel 6 der Verordnung vom 3. Mai 2016 (BGBl. I S. 1057) geändert worden ist, in der jeweils geltenden Fassung für die Erhebung der Daten für die Anzeige und die Registrierung Vieh haltender Betriebe zuständigen Behörden bereits vorhandene Angaben über a)Name, Anschrift und Registriernummer von Haltern von Tieren nach § 26 Absatz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 der Viehverkehrsverordnung,b)Art und Anzahl der vorhandenen Tiere nach Buchstabe a sowie die Klassifizierung nach Alter, Gewicht und Produktionsrichtung, Name, Anschrift und Registriernummer von Haltern von Tieren nach § 26 Absatz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 der Viehverkehrsverordnung, Art und Anzahl der vorhandenen Tiere nach Buchstabe a sowie die Klassifizierung nach Alter, Gewicht und Produktionsrichtung,
+a) Name oder Firma und Anschrift von Betriebsinhabern sowie die Betriebsnummer,
 
-3. die nach Landesrecht für die Entschädigung bei Tierverlusten nach § 20 Absatz 1 Satz 1 des Tiergesundheitsgesetzes vom 22. Mai 2013 (BGBl. I S. 1324), das zuletzt durch Artikel 4 Absatz 85 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung zuständigen Stellen bereits vorhandene Angaben über a)Name, Anschrift und Registriernummer von Haltern von Tieren nach § 26 Absatz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 der Viehverkehrsverordnung,b)Art und Anzahl der vorhandenen Tiere nach Buchstabe a sowie die Klassifizierung nach Alter, Gewicht und Produktionsrichtung, Name, Anschrift und Registriernummer von Haltern von Tieren nach § 26 Absatz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 der Viehverkehrsverordnung, Art und Anzahl der vorhandenen Tiere nach Buchstabe a sowie die Klassifizierung nach Alter, Gewicht und Produktionsrichtung,
+b) landwirtschaftliche Flächen der Betriebe nach Lage und Größe und die jeweiligen Nutzungen,
 
-4. die für die Erteilung und die Überwachung bau- oder immissionsschutzrechtlicher Genehmigungen zuständigen Behörden bereits vorhandene Angaben über a)Name oder Firma und Anschrift von Betriebsinhabern,b)die in Baugenehmigungen oder immissionsschutzrechtlichen Genehmigungen aa)genehmigten Arten der landwirtschaftlichen Nutztiere und die genehmigte Anzahl der landwirtschaftlichen Nutztiere,bb)genehmigte Anlagenleistung von Biogasanlagen,cc)genehmigten Anlagen zur Lagerung der anfallenden Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten,dd)enthaltenen Angaben über Anlagenteile und Verfahrensschritte zum Betrieb der landwirtschaftlichen Anlage, einschließlich der Abluftreinigung,c)die Menge angefallener Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten,d)Nachweise über vertragliche Vereinbarungen des Genehmigungsinhabers mit einem Dritten über die Abnahme von Wirtschaftsdüngern oder Düngemitteln, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten. Name oder Firma und Anschrift von Betriebsinhabern, die in Baugenehmigungen oder immissionsschutzrechtlichen Genehmigungen aa)genehmigten Arten der landwirtschaftlichen Nutztiere und die genehmigte Anzahl der landwirtschaftlichen Nutztiere,bb)genehmigte Anlagenleistung von Biogasanlagen,cc)genehmigten Anlagen zur Lagerung der anfallenden Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten,dd)enthaltenen Angaben über Anlagenteile und Verfahrensschritte zum Betrieb der landwirtschaftlichen Anlage, einschließlich der Abluftreinigung, genehmigten Arten der landwirtschaftlichen Nutztiere und die genehmigte Anzahl der landwirtschaftlichen Nutztiere, genehmigte Anlagenleistung von Biogasanlagen, genehmigten Anlagen zur Lagerung der anfallenden Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten, enthaltenen Angaben über Anlagenteile und Verfahrensschritte zum Betrieb der landwirtschaftlichen Anlage, einschließlich der Abluftreinigung, die Menge angefallener Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten, Nachweise über vertragliche Vereinbarungen des Genehmigungsinhabers mit einem Dritten über die Abnahme von Wirtschaftsdüngern oder Düngemitteln, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten.
+c) Arten, Anzahl und Bestandsregister der in den Betrieben gehaltenen landwirtschaftlichen Nutztiere,
+
+2. die nach der Viehverkehrsverordnung in der Fassung der Bekanntmachung vom 3. März 2010 (BGBl. I S. 203), die zuletzt durch Artikel 6 der Verordnung vom 3. Mai 2016 (BGBl. I S. 1057) geändert worden ist, in der jeweils geltenden Fassung für die Erhebung der Daten für die Anzeige und die Registrierung Vieh haltender Betriebe zuständigen Behörden bereits vorhandene Angaben über
+
+a) Name, Anschrift und Registriernummer von Haltern von Tieren nach § 26 Absatz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 der Viehverkehrsverordnung,
+
+b) Art und Anzahl der vorhandenen Tiere nach Buchstabe a sowie die Klassifizierung nach Alter, Gewicht und Produktionsrichtung,
+
+3. die nach Landesrecht für die Entschädigung bei Tierverlusten nach § 20 Absatz 1 Satz 1 des Tiergesundheitsgesetzes vom 22. Mai 2013 (BGBl. I S. 1324), das zuletzt durch Artikel 4 Absatz 85 des Gesetzes vom 18. Juli 2016 (BGBl. I S. 1666) geändert worden ist, in der jeweils geltenden Fassung zuständigen Stellen bereits vorhandene Angaben über
+
+a) Name, Anschrift und Registriernummer von Haltern von Tieren nach § 26 Absatz 1 in Verbindung mit Absatz 2 Satz 1 Nummer 1 der Viehverkehrsverordnung,
+
+b) Art und Anzahl der vorhandenen Tiere nach Buchstabe a sowie die Klassifizierung nach Alter, Gewicht und Produktionsrichtung,
+
+4. die für die Erteilung und die Überwachung bau- oder immissionsschutzrechtlicher Genehmigungen zuständigen Behörden bereits vorhandene Angaben über
+
+a) Name oder Firma und Anschrift von Betriebsinhabern,
+
+b) die in Baugenehmigungen oder immissionsschutzrechtlichen Genehmigungen
+
+aa) genehmigten Arten der landwirtschaftlichen Nutztiere und die genehmigte Anzahl der landwirtschaftlichen Nutztiere,
+
+bb) genehmigte Anlagenleistung von Biogasanlagen,
+
+cc) genehmigten Anlagen zur Lagerung der anfallenden Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten,
+
+dd) enthaltenen Angaben über Anlagenteile und Verfahrensschritte zum Betrieb der landwirtschaftlichen Anlage, einschließlich der Abluftreinigung,
+
+c) die Menge angefallener Wirtschaftsdünger oder Düngemittel, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten,
+
+d) Nachweise über vertragliche Vereinbarungen des Genehmigungsinhabers mit einem Dritten über die Abnahme von Wirtschaftsdüngern oder Düngemitteln, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten.
+
+Im Falle des Satzes 1 Nummer 4 Buchstabe d unterbleibt eine Übermittlung, soweit Betriebs- oder Geschäftsgeheimnisse des Dritten anderenfalls gefährdet würden. Die Übermittlung der Daten nach Satz 1 kann im automatisierten Verfahren, nach Maßgabe des § 10 des Bundesdatenschutzgesetzes auch im automatisierten Abrufverfahren erfolgen.
 
 (8) Die für die Überwachung nach Absatz 1 zuständigen Behörden dürfen zu dem in Absatz 7 Satz 1 genannten Zweck die dort genannten Daten erheben, speichern und nutzen. Zu dem in Absatz 7 Satz 1 genannten Zweck dürfen die zuständigen Behörden diese Daten mit Daten abgleichen, die sie nach diesem Gesetz oder den auf Grund des § 3 Absatz 4 oder 5 und des § 4, jeweils auch in Verbindung mit § 15 Absatz 5, erlassenen Rechtsverordnungen erhoben, gespeichert oder genutzt haben. Die in Satz 1 genannten Daten sind durch die nach Absatz 1 zuständige Behörde unverzüglich zu löschen, sobald sie zur Erfüllung des Zwecks, zu dem sie erhoben, gespeichert oder genutzt worden sind, nicht mehr erforderlich sind.
 
@@ -290,6 +378,8 @@ Die zuständige Behörde kann die zur Beseitigung festgestellter Verstöße und 
 
 4. eine Maßnahme überwachen oder, falls erforderlich, anordnen, mit der verhindert werden soll, dass ein Stoff nach § 2 Nr. 1 oder 6 bis 8, der den Verbraucher noch nicht erreicht hat, auch durch andere Wirtschaftsbeteiligte weiter in den Verkehr gebracht wird (Rücknahme), oder die auf die Rückgabe eines in den Verkehr gebrachten Stoffes nach § 2 Nr. 1 oder 6 bis 8 abzielt, der den Verbraucher oder den Verwender bereits erreicht hat oder erreicht haben könnte (Rückruf).
 
+Abweichend von Satz 1 kann die zuständige Behörde Anordnungen zum Umgang mit Nährstoffen im Betrieb im Sinne des § 11a Absatz 1 nur treffen, wenn die Anforderungen der guten fachlichen Praxis beim Umgang mit Nährstoffen im Betrieb in einer Rechtsverordnung nach § 11a Absatz 2 näher bestimmt sind.
+
 ### § 13a — Qualitätssicherung im Bereich von Wirtschaftsdüngern
 
 (1) Zur Förderung der Einhaltung der Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen, die für die Anwendung, das Inverkehrbringen, das Herstellen, das Befördern, die Übernahme oder das Lagern von Wirtschaftsdüngern sowie von Düngemitteln, die als Ausgangsstoff oder Bestandteil Wirtschaftsdünger enthalten, gelten, können Träger einer Qualitätssicherung eine regelmäßige Qualitätssicherung nach Maßgabe der folgenden Vorschriften für die genannten Düngemittel einrichten.
@@ -299,6 +389,8 @@ Die zuständige Behörde kann die zur Beseitigung festgestellter Verstöße und 
 1. natürliche oder juristische Personen oder rechtsfähige Personengesellschaften, die die in Absatz 1 genannten Stoffe anwenden, in Verkehr bringen, herstellen, befördern, übernehmen oder lagern, sowie
 
 2. Fachverbände oder fachkundige Einrichtungen, Institutionen oder Personen
+
+sind.
 
 (3) Qualitätszeichennehmer ist eine natürliche oder juristische Person oder rechtsfähige Personengesellschaft des Privatrechts, die gewerbsmäßig oder im Rahmen wirtschaftlicher Unternehmen die in Absatz 1 genannten Stoffe anwendet, in Verkehr bringt, herstellt, befördert, übernimmt oder lagert und über das Recht verfügt, ein Qualitätszeichen eines Trägers der Qualitätssicherung zu verwenden.
 
@@ -358,7 +450,21 @@ Die zuständige Behörde kann die zur Beseitigung festgestellter Verstöße und 
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer Rechtsverordnung a)nach § 3 Absatz 4 oder 5 Nummer 2, 3, 5, 6, 8 oder 10, auch in Verbindung mit § 15 Absatz 5 Satz 1, oder nach § 11a Absatz 2 Satz 6 Nummer 1, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,b)nach § 3 Absatz 5 Nummer 1 oder 9, jeweils auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, oder nach § 3 Absatz 5 Nummer 4, auch in Verbindung mit § 15 Absatz 5 Satz 1,c)nach § 3 Absatz 5 Nummer 7 oder § 11a Absatz 2 Satz 4 oder 6 Nummer 2, jeweils auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, oder nach § 11 Absatz 3 Nummer 7 oder 8,d)nach § 4, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,e)nach § 5 Abs. 2, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,f)nach § 7, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, nach § 3 Absatz 4 oder 5 Nummer 2, 3, 5, 6, 8 oder 10, auch in Verbindung mit § 15 Absatz 5 Satz 1, oder nach § 11a Absatz 2 Satz 6 Nummer 1, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, nach § 3 Absatz 5 Nummer 1 oder 9, jeweils auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, oder nach § 3 Absatz 5 Nummer 4, auch in Verbindung mit § 15 Absatz 5 Satz 1, nach § 3 Absatz 5 Nummer 7 oder § 11a Absatz 2 Satz 4 oder 6 Nummer 2, jeweils auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, oder nach § 11 Absatz 3 Nummer 7 oder 8, nach § 4, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, nach § 5 Abs. 2, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, nach § 7, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,
+1. einer Rechtsverordnung
+
+a) nach § 3 Absatz 4 oder 5 Nummer 2, 3, 5, 6, 8 oder 10, auch in Verbindung mit § 15 Absatz 5 Satz 1, oder nach § 11a Absatz 2 Satz 6 Nummer 1, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,
+
+b) nach § 3 Absatz 5 Nummer 1 oder 9, jeweils auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, oder nach § 3 Absatz 5 Nummer 4, auch in Verbindung mit § 15 Absatz 5 Satz 1,
+
+c) nach § 3 Absatz 5 Nummer 7 oder § 11a Absatz 2 Satz 4 oder 6 Nummer 2, jeweils auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1, oder nach § 11 Absatz 3 Nummer 7 oder 8,
+
+d) nach § 4, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,
+
+e) nach § 5 Abs. 2, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,
+
+f) nach § 7, auch in Verbindung mit § 15 Absatz 5 Satz 1 oder 2 Nummer 1,
+
+oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2. entgegen § 6 Düngemittel in den Verkehr bringt,
 
@@ -394,6 +500,8 @@ Die zuständige Behörde kann die zur Beseitigung festgestellter Verstöße und 
 
 2. im Falle einer Rechtsverordnung nach § 3 Absatz 4 auch in Verbindung mit Absatz 5 allgemein oder für den Einzelfall Ausnahmen von einzelnen Vorschriften zuzulassen, soweit dies erforderlich ist, um besonderen betrieblichen Gegebenheiten Rechnung zu tragen oder unbillige Härten zu vermeiden.
 
+Im Falle des Satzes 1 in Verbindung mit Satz 2 Nr. 2 gilt § 3a Absatz 1 Satz 4 und 5 sowie Absatz 2 entsprechend.
+
 ### § 16 — Ermächtigung zur Aufhebung von Rechtsvorschriften
 
 Soweit durch Änderungen dieses Gesetzes Ermächtigungen zum Erlass von Rechtsverordnungen des Bundes fortgefallen sind, können Vorschriften, die auf solche Ermächtigungen gestützt sind, durch Rechtsverordnung des Bundesministeriums ohne Zustimmung des Bundesrates aufgehoben werden.
@@ -401,3 +509,7 @@ Soweit durch Änderungen dieses Gesetzes Ermächtigungen zum Erlass von Rechtsve
 ### § 17 — (weggefallen)
 
 ### § 18 — Inkrafttreten, Außerkrafttreten
+
+Dieses Gesetz tritt am … in Kraft.
+
+Hinweis der Schriftleitung: Das Gesetz tritt gemäß Artikel 82 Abs. 2 Satz 2 des Grundgesetzes mit dem vierzehnten Tage nach Ablauf des Tages in Kraft, an dem das Bundesgesetzblatt ausgegeben worden ist.

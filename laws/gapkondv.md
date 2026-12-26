@@ -2,7 +2,7 @@
 
 **Abkürzung:** GAPKondV
 **Ausfertigungsdatum:** 2022-12-07
-**Stand:** Zuletzt geändert durch Art. 1 V v. 18.12.2025 I Nr. 357
+**Stand:** Zuletzt geändert durch Art. 3 V v. 12.8.2026 I Nr. 237
 
 ---
 
@@ -84,13 +84,21 @@ Diese Verordnung dient der Durchführung des GAP-Konditionalitäten-Gesetzes und
 
 2. nach diesen Vorschriften als Dauergrünland gelten.
 
+Eine Ersatzfläche gilt als zu dem Zeitpunkt entstanden, zu dem die Dauergrünlandfläche entstanden ist, für die sie als Ersatz angelegt wird.
+
 (2) Für die Umwandlung einer Ersatzfläche gilt § 5 Absatz 1 Satz 2 Nummer 3 des GAP-Konditionalitäten-Gesetzes entsprechend.
 
 (3) Soweit die Ersatzfläche nicht im Eigentum der antragstellenden Person steht und die umzuwandelnde Fläche und die Ersatzfläche nicht identisch sind, ist die schriftliche oder elektronische Zustimmung des Eigentümers der Fläche zur Umwandlung dieser Fläche in Dauergrünland erforderlich.
 
 (4) Soweit die Ersatzfläche nicht zu dem Betrieb der antragstellenden Person gehört, ist die schriftliche oder elektronische Bereitschaftserklärung des Begünstigten, zu dessen Betrieb die Fläche gehört, zur Umwandlung dieser Fläche in Dauergrünland erforderlich.
 
-(5) Soweit die Ersatzfläche nicht zu dem Betrieb der antragstellenden Person gehört, muss sie zu dem Betrieb eines Begünstigten gehören, der in Bezug auf diese Fläche an dem auf die Genehmigung folgenden Schlusstermin für die Einreichung des Sammelantrages nach § 6 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes den Anforderungen des § 3 Absatz 1 des GAP-Konditionalitäten-Gesetzes unterliegt. Die Ersatzfläche darf zu dem auf die Erteilung der Genehmigung folgenden Schlusstermin für die Einreichung des Sammelantrages nach § 6 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes nicht zu dem Betrieb eines begünstigten Dritten gehören, der teilweise oder insgesamt nach der Verordnung (EU) 2018/848 zertifiziert ist oder bis zu 10 Hektar landwirtschaftlicher Fläche bewirtschaftet.
+(5) Soweit die Ersatzfläche nicht zu dem Betrieb der antragstellenden Person gehört, muss sie zu dem Betrieb eines Begünstigten gehören, der in Bezug auf diese Fläche an dem auf die Genehmigung folgenden Schlusstermin für die Einreichung des Sammelantrages nach § 6 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes den Anforderungen des § 3 Absatz 1 des GAP-Konditionalitäten-Gesetzes unterliegt. Die Ersatzfläche darf zu dem auf die Erteilung der Genehmigung folgenden Schlusstermin für die Einreichung des Sammelantrages nach § 6 des GAP-Integriertes Verwaltungs- und Kontrollsystem-Gesetzes nicht zu dem Betrieb eines begünstigten Dritten gehören, dessen Betrieb
+
+1. bis zu 10 Hektar landwirtschaftlicher Fläche bewirtschaftet,
+
+2. insgesamt gemäß der Verordnung (EU) 2018/848 zertifiziert ist oder
+
+3. sich nach der Verordnung (EU) 2018/848 insgesamt in der Umstellung auf die ökologische/biologische Produktionsweise befindet.
 
 (6) Die antragstellende Person hat sich gegenüber der zuständigen Behörde schriftlich oder elektronisch zu verpflichten, im Falle eines Wechsels des Eigentums oder des Besitzes an einer Ersatzfläche während der Laufzeit der Verpflichtung nach Absatz 1 jeden nachfolgenden Eigentümer und den nachfolgenden Besitzer darüber zu unterrichten, dass und seit wann die Ersatzfläche der Verpflichtung nach Absatz 1 unterliegt. Soweit die Ersatzfläche nicht im Eigentum der antragstellenden Person steht, hat die antragstellende Person der zuständigen Behörde eine schriftliche oder elektronische Verpflichtung des Eigentümers des Ersatzgrundstücks zur Unterrichtung jedes nachfolgenden Eigentümers nach Satz 1 vorzulegen.
 
@@ -168,7 +176,11 @@ Die Umwandlung von Dauergrünland nach § 6 des GAP-Konditionalitäten-Gesetzes 
 
 1. die Mindestgröße für die Aufnahme von Feuchtgebieten und Mooren in die Gebietskulisse bis zu einer Obergrenze von 2 Hektar für zusammenhängende Flächen,
 
-2. Regelungen für a)die anlassbezogene Anpassung der Gebietskulisse undb)die Zuordnung der Gebietskulisse zu den landwirtschaftlichen Parzellen und die anlassbezogene Anpassung der Gebietskulisse und die Zuordnung der Gebietskulisse zu den landwirtschaftlichen Parzellen und
+2. Regelungen für
+
+a) die anlassbezogene Anpassung der Gebietskulisse und
+
+b) die Zuordnung der Gebietskulisse zu den landwirtschaftlichen Parzellen und
 
 3. Ausnahmen von § 10 Absatz 1 des GAP-Konditionalitäten-Gesetzes für ältere Treposole, die nachweislich vor dem 1. Januar 2020 angelegt wurden.
 
@@ -199,6 +211,8 @@ Die Umwandlung von Dauergrünland nach § 6 des GAP-Konditionalitäten-Gesetzes 
 4. die Erneuerung den Belangen des Natur- und Klimaschutzes nicht widerspricht und
 
 5. andere Rechtsvorschriften der Erneuerung nicht entgegenstehen.
+
+Erfolgt die aktive Erneuerung einer Dauergrünlandnarbe nicht in Übereinstimmung mit Satz 3 Nummer 2 und 3, so ist die Genehmigung auch mit Wirkung für die Vergangenheit zu widerrufen.
 
 (2) Sofern Dauergrünland dem Verbot nach § 10 Absatz 1 Satz 1 des GAP-Konditionalitäten-Gesetzes zuwider umgewandelt wurde, hat die zuständige Behörde die Rückumwandlung der Fläche in Dauergrünland anzuordnen. Die Anordnung ist an den Begünstigten zu richten, der zum Zeitpunkt der Anordnung Bewirtschafter der Fläche ist. Die Anordnung ist flächenbezogen und gilt auch für nachfolgende Bewirtschafter, sofern diese Begünstigte sind. Die zuständige Behörde hat eine angemessene Frist für die Rückumwandlung zu setzen.
 
@@ -232,7 +246,13 @@ Stoppelfelder dürfen nicht abgebrannt werden.
 
 2. durch Wind nach Anlage 4.
 
-(4) Eine Ackerfläche, die zur Winderosionsgefährdungsklasse K
+In der Rechtsverordnung nach Satz 2 sind die Gebiete zu bezeichnen, die den Erosionsgefährdungsklassen zugehören.
+
+(2) Eine Ackerfläche, die zur Wassererosionsgefährdungsklasse KWasser1 nach Anlage 3 gehört, darf vom 1. Dezember bis zum 15. Februar nicht gepflügt werden. Das Pflügen nach der Ernte der Vorfrucht ist nur bei einer Aussaat vor dem 1. Dezember zulässig.
+
+(3) Eine Ackerfläche, die zur Wassererosionsgefährdungsklasse KWasser2 nach Anlage 3 gehört, darf vom 1. Dezember bis zum 15. Februar nicht gepflügt werden. Das Pflügen zwischen dem 16. Februar und dem Ablauf des 30. November ist nur bei einer unmittelbar folgenden Aussaat zulässig. Spätester Zeitpunkt der Aussaat ist der 30. November. Vor der Aussaat von Kulturen mit einem Reihenabstand von 45 Zentimetern oder mehr (Reihenkulturen) ist das Pflügen verboten.
+
+(4) Eine Ackerfläche, die zur Winderosionsgefährdungsklasse KWind nach Anlage 4 gehört, darf nur bei einer Aussaat vor dem 1. März gepflügt werden. Abweichend von Satz 1 ist das Pflügen, außer bei Reihenkulturen, ab dem 1. März nur bei einer unmittelbar folgenden Aussaat zulässig. Das Verbot des Pflügens bei Reihenkulturen gilt nicht, soweit
 
 1. Grünstreifen vor dem 1. Oktober quer zur Hauptwindrichtung im Abstand von höchstens 100 Metern zueinander und in einer Breite von jeweils mindestens 2,5 Metern eingesät werden,
 
@@ -244,7 +264,13 @@ Stoppelfelder dürfen nicht abgebrannt werden.
 
 (5) Die Landesregierungen können in der Rechtsverordnung nach Absatz 1 von den Absätzen 2 bis 4 abweichende Anforderungen festlegen, soweit dies erforderlich ist, um
 
-1. in bestimmten Gebieten Folgendem Rechnung zu tragen: a)witterungsbedingten Besonderheiten,b)besonderen Anforderungen bestimmter Kulturen oderc)besonderen Erfordernissen des Pflanzenschutzes nach § 1 Nummer 1 und 2 des Pflanzenschutzgesetzes oder witterungsbedingten Besonderheiten, besonderen Anforderungen bestimmter Kulturen oder besonderen Erfordernissen des Pflanzenschutzes nach § 1 Nummer 1 und 2 des Pflanzenschutzgesetzes oder
+1. in bestimmten Gebieten Folgendem Rechnung zu tragen:
+
+a) witterungsbedingten Besonderheiten,
+
+b) besonderen Anforderungen bestimmter Kulturen oder
+
+c) besonderen Erfordernissen des Pflanzenschutzes nach § 1 Nummer 1 und 2 des Pflanzenschutzgesetzes oder
 
 2. eine sachgerechte Kontrolle der Anforderungen der Absätze 2 bis 4 zu gewährleisten.
 
@@ -261,6 +287,8 @@ Stoppelfelder dürfen nicht abgebrannt werden.
 4. den Verzicht auf Pflügen ab der Ernte der Hauptkultur bis zum Ablauf des 31. Dezember des Antragsjahres, einschließlich Stoppelbrachen, Mulchauflagen, des Belassens von Ernteresten und mulchender nichtwendender Bodenbearbeitung, oder
 
 5. das Abdecken durch Folien, Vliese, engmaschige Netze oder Ähnliches zur Sicherung der landwirtschaftlichen Produktion in Übereinstimmung mit den Grundsätzen der guten fachlichen Praxis möglichst früh nach der Ernte der Hauptkultur bis zum Ablauf des 31. Dezember des Antragsjahres, sofern nicht der Reihenschluss der angebauten Kultur schon vorher erfolgt.
+
+Ein Wechsel der Art der Mindestbodenbedeckung nach Satz 2 ist zulässig, sofern er in Übereinstimmung mit den Grundsätzen der guten fachlichen Praxis erfolgt.
 
 (2) Abweichend von Absatz 1 Satz 1 kann der Begünstigte auf
 
@@ -288,19 +316,43 @@ Stoppelfelder dürfen nicht abgebrannt werden.
 
 2. mit mehrjährigen Kulturen bestandene Flächen,
 
-3. Flächen, die dem Anbau folgender Kulturen dienen: a)Gras oder andere Grünfutterpflanzen, einschließlich des Anbaus zur Erzeugung von Saatgut oder Rollrasen,b)feinkörnige Leguminosen bei der Aussaat in Reinsaat oder in Mischungen von Leguminosen, solange diese Leguminosen auf der Fläche vorherrschen, Gras oder andere Grünfutterpflanzen, einschließlich des Anbaus zur Erzeugung von Saatgut oder Rollrasen, feinkörnige Leguminosen bei der Aussaat in Reinsaat oder in Mischungen von Leguminosen, solange diese Leguminosen auf der Fläche vorherrschen,
+3. Flächen, die dem Anbau folgender Kulturen dienen:
 
-4. Flächen, die dem Anbau folgender Hauptkulturen in Selbstfolge dienen: a)Mais zur Herstellung anerkannten Saatgutes nach § 4 des Saatgutverkehrsgesetzes,b)Tabak oderc)Roggen, Mais zur Herstellung anerkannten Saatgutes nach § 4 des Saatgutverkehrsgesetzes, Tabak oder Roggen,
+a) Gras oder andere Grünfutterpflanzen, einschließlich des Anbaus zur Erzeugung von Saatgut oder Rollrasen,
+
+b) feinkörnige Leguminosen bei der Aussaat in Reinsaat oder in Mischungen von Leguminosen, solange diese Leguminosen auf der Fläche vorherrschen,
+
+4. Flächen, die dem Anbau folgender Hauptkulturen in Selbstfolge dienen:
+
+a) Mais zur Herstellung anerkannten Saatgutes nach § 4 des Saatgutverkehrsgesetzes,
+
+b) Tabak oder
+
+c) Roggen,
 
 5. Flächen in Betrieben mit einer Gesamtgröße des Ackerlandes von bis zu 10 Hektar,
 
-6. Flächen in Betrieben mit einer verbleibenden Gesamtgröße des Ackerlandes von bis zu 50 Hektar, wenn mehr als 75 Prozent des Ackerlandes a)für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden,b)dem Anbau von Leguminosen dienen,c)brachliegendes Land sind oderd)in einer Kombination der Nutzungen nach den Buchstaben a bis c genutzt werden, für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, dem Anbau von Leguminosen dienen, brachliegendes Land sind oder in einer Kombination der Nutzungen nach den Buchstaben a bis c genutzt werden,
+6. Flächen in Betrieben mit einer verbleibenden Gesamtgröße des Ackerlandes von bis zu 50 Hektar, wenn mehr als 75 Prozent des Ackerlandes
 
-7. Flächen in Betrieben mit einer verbleibenden Gesamtgröße des Ackerlandes von bis zu 50 Hektar, wenn mehr als 75 Prozent der förderfähigen landwirtschaftlichen Fläche a)Dauergrünland sind,b)für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden oderc)einer Kombination der Nutzungen nach den Buchstaben a und b unterfallen. Dauergrünland sind, für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden oder einer Kombination der Nutzungen nach den Buchstaben a und b unterfallen.
+a) für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden,
 
-(4) In Betrieben, die nach der Verordnung (EU) 2018/848 zertifiziert sind, gelten die Verpflichtungen nach den Absätzen 1 und 2 auf allen Flächen als erfüllt.
+b) dem Anbau von Leguminosen dienen,
 
-(5) Die Verpflichtungen nach den Absätzen 1 und 2 gelten in dem Umfang als erfüllt, soweit
+c) brachliegendes Land sind oder
+
+d) in einer Kombination der Nutzungen nach den Buchstaben a bis c genutzt werden,
+
+7. Flächen in Betrieben mit einer verbleibenden Gesamtgröße des Ackerlandes von bis zu 50 Hektar, wenn mehr als 75 Prozent der förderfähigen landwirtschaftlichen Fläche
+
+a) Dauergrünland sind,
+
+b) für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden oder
+
+c) einer Kombination der Nutzungen nach den Buchstaben a und b unterfallen.
+
+Abweichend von Satz 1 sind die in Satz 1 Nummer 1 bis 3 genannten Flächen im ersten Jahr berücksichtigungsfähig.
+
+(4) Die Verpflichtungen nach den Absätzen 1 und 2 gelten in dem Umfang als erfüllt, soweit
 
 1. beetweise verschiedene Gemüsekulturen, Küchenkräuter, Heil-, Gewürz- oder Zierpflanzen angebaut werden oder
 
@@ -318,7 +370,13 @@ Stoppelfelder dürfen nicht abgebrannt werden.
 
 3. Feldgehölze: überwiegend mit Gehölzen bewachsene Flächen, die nicht der landwirtschaftlichen Erzeugung dienen, mit einer Größe von mindestens 50 Quadratmetern bis höchstens 2 000 Quadratmetern; Flächen, für die eine Beihilfe zur Aufforstung oder eine Aufforstungsprämie gewährt worden ist, gelten nicht als Feldgehölze,
 
-4. Feuchtgebiete mit einer Größe von höchstens 2 000 Quadratmetern: a)in Biotopen, die nach § 30 Absatz 2 Satz 1 Nummer 1 und 2 des Bundesnaturschutzgesetzes oder weitergehenden landesrechtlichen Vorschriften geschützt und über die Biotopkartierungen der Länder erfasst sind,b)Tümpel, Sölle und Dolinen sowiec)mit Buchstabe b vergleichbare Feuchtgebiete. in Biotopen, die nach § 30 Absatz 2 Satz 1 Nummer 1 und 2 des Bundesnaturschutzgesetzes oder weitergehenden landesrechtlichen Vorschriften geschützt und über die Biotopkartierungen der Länder erfasst sind, Tümpel, Sölle und Dolinen sowie mit Buchstabe b vergleichbare Feuchtgebiete.
+4. Feuchtgebiete mit einer Größe von höchstens 2 000 Quadratmetern:
+
+a) in Biotopen, die nach § 30 Absatz 2 Satz 1 Nummer 1 und 2 des Bundesnaturschutzgesetzes oder weitergehenden landesrechtlichen Vorschriften geschützt und über die Biotopkartierungen der Länder erfasst sind,
+
+b) Tümpel, Sölle und Dolinen sowie
+
+c) mit Buchstabe b vergleichbare Feuchtgebiete.
 
 5. Einzelbäume: Bäume, die als Naturdenkmäler nach § 28 des Bundesnaturschutzgesetzes geschützt sind,
 
@@ -330,7 +388,11 @@ Stoppelfelder dürfen nicht abgebrannt werden.
 
 9. Terrassen: unter Verwendung von Hilfsmaterialien angelegte, linear-vertikale Strukturen in der Agrarlandschaft, die dazu bestimmt sind, die Hangneigung von Nutzflächen zu verringern.
 
-10. Trocken- und Natursteinmauern: Mauern aus mit Erde oder Lehm verfugten oder nicht verfugten Feld- oder Natursteinen, die a)Bestandteile einer Terrasse nach Nummer 9 sind, oderb)mehr als 5 Metern lang und kein Bestandteil einer Terrasse nach Nummer 9 sind. Bestandteile einer Terrasse nach Nummer 9 sind, oder mehr als 5 Metern lang und kein Bestandteil einer Terrasse nach Nummer 9 sind.
+10. Trocken- und Natursteinmauern: Mauern aus mit Erde oder Lehm verfugten oder nicht verfugten Feld- oder Natursteinen, die
+
+a) Bestandteile einer Terrasse nach Nummer 9 sind, oder
+
+b) mehr als 5 Metern lang und kein Bestandteil einer Terrasse nach Nummer 9 sind.
 
 (2) Das Beseitigungsverbot nach Absatz 1 gilt nicht für Gehölze von Agroforstsystemen nach § 4 Absatz 2 der GAP-Direktzahlungen-Verordnung.
 
@@ -382,6 +444,8 @@ Vorschriften der sozialen Konditionalität im Sinne von § 3 Absatz 1 Nummer 3 G
 
 3. sonstige Behörden.
 
+Bei Kontrollen durch Zahlstellen oder sonstige Behörden ist zu gewährleisten, dass die durchgeführten Kontrollen ebenso wirksam sind wie Kontrollen durch spezialisierte Kontrolleinrichtungen.
+
 (3) Die Kontrollbehörden sind für die Durchführung der Kontrollen zuständig.
 
 (4) Die Zahlstellen sind für die Anwendung der Verwaltungssanktionen zuständig.
@@ -399,6 +463,8 @@ Vorschriften der sozialen Konditionalität im Sinne von § 3 Absatz 1 Nummer 3 G
 1. ein verlässliches und repräsentatives Kontrollniveau in Bezug auf die GAB und GLÖZ-Standards gewährleistet sowie
 
 2. im Fall von Flächen mindestens die Hälfte der betroffenen landwirtschaftlichen Parzellen umfasst; sofern die betroffenen Parzellen risikoorientiert ausgewählt werden, können weniger als die Hälfte der Parzellen kontrolliert werden.
+
+Wird bei der Kontrolle der Stichprobe nach Satz 1 und 2 ein Verstoß festgestellt, wird die Kontrolle über die tatsächlich besichtigten landwirtschaftlichen Parzellen oder Betriebseinheiten hinaus ausgeweitet.
 
 ### § 25 — Mindestkontrollsatz
 
@@ -418,13 +484,19 @@ Vorschriften der sozialen Konditionalität im Sinne von § 3 Absatz 1 Nummer 3 G
 
 2. das Risiko, das einem Verstoß gegen die GAB oder GLÖZ-Standards innewohnt.
 
+Im Rahmen der Risikoanalyse kann neben weiteren Kriterien insbesondere auch die Teilnahme an dem betrieblichen Beratungssystem berücksichtigt werden. Die Länder legen Gewichtungsfaktoren für die zu berücksichtigenden Kriterien fest.
+
 ### § 27 — Verwaltungskontrollen
 
 (1) Neben den systematischen Vor-Ort-Kontrollen führen die Kontrollbehörden bei allen Begünstigten Verwaltungskontrollen hinsichtlich der in Absatz 2 genannten Verpflichtungen durch.
 
 (2) Im Rahmen von Verwaltungskontrollen überprüfen die Kontrollbehörden insbesondere, ob
 
-1. im Fall einer Umwandlung von Dauergrünland a)die Genehmigung nach § 5 des GAP-Konditionalitäten-Gesetzes vorliegt oderb)ein Fall von § 6 oder § 7 des GAP-Konditionalitäten-Gesetzes gegeben ist, die Genehmigung nach § 5 des GAP-Konditionalitäten-Gesetzes vorliegt oder ein Fall von § 6 oder § 7 des GAP-Konditionalitäten-Gesetzes gegeben ist,
+1. im Fall einer Umwandlung von Dauergrünland
+
+a) die Genehmigung nach § 5 des GAP-Konditionalitäten-Gesetzes vorliegt oder
+
+b) ein Fall von § 6 oder § 7 des GAP-Konditionalitäten-Gesetzes gegeben ist,
 
 2. der Begünstigte die Vorgaben zum Fruchtwechsel nach § 18 erfüllt.
 
@@ -455,6 +527,8 @@ Zusätzlich zu systematischen Vor-Ort-Kontrollen und Verwaltungskontrollen führ
 4. Zeitpunkt, zu dem eine bestandskräftige Entscheidung über die Begehung eines Verstoßes ergangen ist,
 
 5. Bewertung des Verstoßes.
+
+Die Behörde kann nach pflichtgemäßem Ermessen weitere sachdienliche Angaben mitteilen, insbesondere zur etwaigen Ankündigung der Kontrolle, zu den an der Kontrolle beteiligten Personen, zum Zeitpunkt der Kontrolle oder zum Zeitpunkt, zu dem ein Verstoß gegen eine Vorschrift der sozialen Konditionalität begangen wurde.
 
 (2) Angaben des Begünstigten oder eines Dritten, die mit den nach Absatz 1 mitzuteilenden Angaben in Verbindung stehen, dürfen nur dann übermittelt werden, wenn eine Trennung nicht oder nur mit unvertretbarem Aufwand möglich ist und soweit nicht berechtigte Interessen der betroffenen Person oder eines Dritten an der Geheimhaltung dieser Angaben offensichtlich überwiegen.
 
@@ -510,17 +584,65 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage 1 — (zu § 11)
+### Anlage 1 — (zu § 11) Klassenzeichen für Bodenarten für Feuchtgebiete und Moore
 
-### Anlage 2 — (zu § 11)
+(Fundstelle: BGBl. I 2022, 2256)
 
-### Anlage 3 — (zu § 16)
+| Klassenzeichen für Bodenarten nach dem Bodenschätzungsgesetz | Mo |
+| --- | --- |
+| Mo/S, Mo/Sl, Mo/lS, Mo/SL, Mo/sL, Mo/L, Mo/LT, Mo/T |  |
+| S/Mo, Sl/Mo, lS/Mo, SL/Mo, sL/Mo, L/Mo, LT/Mo, T/Mo |  |
+| SMo, SlMo, lSMo, SLMo, sLMo, LMo, LTMo, TMo |  |
+| MoS, MoSl, MolS, MoSL, MosL, MoL, MoLT, MoT |  |
 
-### Anlage 4 — (zu § 16)
+### Anlage 2 — (zu § 11) Bodentypen und Legendeneinheiten nach aktueller deutscher Bodensystematik und daran angelehnten Kartenwerken
+
+(Fundstelle: BGBl. I 2022, 2257)
+
+| Bodentypen, inklusive Subtypen, Varietäten und Subvarietäten, und Legendeneinheiten nach aktueller deutscher Bodensystematik und daran angelehnten Kartenwerken | Bodentypen der Abteilung Moore |
+| --- | --- |
+| Moor- und Anmoorgleye |  |
+| Hochmoor-, Niedermoor- und Anmoorstagnogleye, Anmoorpseudogleye |  |
+| Überdeckte organische Böden, Sanddeckkulturen |  |
+| Treposole aus organischen Böden, Sandmischkulturen, Tiefpflugsanddeckkulturen, Baggerkuhlungen |  |
+| Bodentypen der Klasse Subhydrische Böden |  |
+
+### Anlage 3 — (zu § 16) Bestimmung der potenziellen Erosionsgefährdung durch Wasser
+
+(Fundstelle: BGBl. I 2022, 2258; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Wassererosionsgefährdungsklasse
+
+| Berechnungsfaktor Erosionsgefährdung/ Wassererosionsgefährdungsklasse | K * S * R | K * S * R * L |
+| --- | --- | --- |
+| KWasser1 | 15 – < 27,5 | 30 – < 55 |
+| KWasser2 | ≥ 27,5 | ≥ 55 |
+
+Bestimmung der potenziellen (standortbedingten) Erosionsgefährdung durch Wasser in Anlehnung an DIN 19708 (Bodenbeschaffenheit – Ermittlung der Erosionsgefährdung von Böden durch Wasser mit Hilfe der ABAG, DIN – Deutsches Institut für Normung e.V.).
+
+Der Regenerosivitätsfaktor R (R-Faktor) ist verpflichtend zu verwenden. Er ist gemäß DIN 19708 Abschnitt 4.2 bzw. Tabelle C.1 gebietsspezifisch zu ermitteln und anzuwenden.
+
+Der Hanglängenfaktor L ist optional zu verwenden. Er ist gemäß DIN 19708 Abschnitt 4.5 standortspezifisch zu ermitteln und anzuwenden.
+
+### Anlage 4 — (zu § 16) Bestimmung der potenziellen Erosionsgefährdung durch Wind
+
+(Fundstelle: BGBl. I 2022, 2259; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Die Erosionsgefährdung durch Wind ist nach DIN 19706 (Bodenbeschaffenheit – Ermittlung der Erosionsgefährdung von Böden durch Wind, DIN – Deutsches Institut für Normung e.V., Februar 2013), zu ermitteln.
 
-### Anlage 5 — (zu den §§ 16 und 17)
+[Abbildung: siehe amtliche Fassung]
+
+Winderosionsgefährdungsklasse
+
+| Winderosionsgefährdungsklasse | Stufe nach DIN 19706 |
+| --- | --- |
+| KWind | Enat5 |
+
+Bestimmung der potenziellen (standortbedingten) Erosionsgefährdung durch Wind nach Tabelle 3 bzw. Tabelle 9 der DIN 19706 (Bodenbeschaffenheit – Ermittlung der Erosionsgefährdung von Böden durch Wind, DIN – Deutsches Institut für Normung e.V., Februar 2013).
+
+### Anlage 5 — (zu den §§ 16 und 17) Frühe Sommerkulturen
+
+(Fundstelle: BGBl. I 2022, 2276; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Frühe Sommerkulturen, soweit deren Aussaat oder Pflanzung in Übereinstimmung mit den Grundsätzen der guten fachlichen Praxis zum frühesten möglichen Zeitpunkt erfolgt:
 
@@ -530,6 +652,25 @@ Frühe Sommerkulturen, soweit deren Aussaat oder Pflanzung in Übereinstimmung m
 
 3. Sonnenblumen, Sommerraps, Sommerrübsen, Körnersenf, Körnerhanf, Leindotter, Lein, Mohn, Heil-, Duft- und Gewürzpflanzen, Küchenkräuter, Faserhanf, Buchweizen, Amaranth, Quinoa, Kleegras, Klee- bzw. Luzernegras-Gemisch, Ackergras, Grünlandeinsaat, Kartoffeln, Rüben, Gemüsekulturen.
 
-### Anlage 6 — (zu § 17)
+### Anlage 6 — (zu § 17) Klassenzeichen für Bodenarten für schwere Böden
 
-### Anlage 7 — (zu § 22)
+(Fundstelle: BGBl. I 2022, 2276)
+
+| Klassenzeichen für Bodenarten nach dem Bodenschätzungsgesetz | L T, LT sL, sL/S T/SL, T/lS, T/Sl, T/S, LT/lS, LT/Sl, LT/S, L/Sl L/S L/Mo, LMo, TMo, T/Mo LT/Mo |
+| --- | --- |
+
+### Anlage 7 — (zu § 22) Vorschriften der sozialen Konditionalität
+
+(Fundstelle: BGBl. 2024 I Nr. 417, S. 8; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+|  |  | Rechtsvorschrift | Anzuwendende Bestimmungen |  |
+| --- | --- | --- | --- | --- |
+|  | 1. | Nachweisgesetz | § 2 Absatz 1, § 3 in Verbindung mit § 2 Absatz 1 |  |
+|  | 2. | Arbeitnehmerüberlassungsgesetz | § 11 Absatz 1 Satz 1 und Absatz 2 Satz 4 Halbsatz 2 |  |
+|  | 3. | Arbeitsschutzgesetz | §§ 3 bis 6, 9, 10, 12 und 17 |  |
+|  | 4. | Arbeitssicherheitsgesetz | §§ 2, 5 und 11 |  |
+|  | 5. | Betriebssicherheitsverordnung | §§ 4 bis 6, 10, 12 und 14 |  |
+|  | 6. | Teilzeit- und Befristungsgesetz | § 12 Absatz 3 und § 15 Absatz 3 |  |
+|  | 7. | Bürgerliches Gesetzbuch | § 622 Absatz 3 |  |
+|  | 8. | Berufsbildungsgesetz | §§ 11 und 20 |  |
+|  | 9. | Gewerbeordnung | § 111 |  |

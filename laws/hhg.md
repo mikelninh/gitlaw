@@ -2,7 +2,8 @@
 
 **Abkürzung:** HHG
 **Ausfertigungsdatum:** 1955-08-06
-**Stand:** Neugefasst durch Bek. v. 2.6.1993 I 838;
+**Stand:** zuletzt geändert durch Art. 2 G v. 25.2.2025 I Nr. 63
+**Hinweis:** Neugefasst durch Bek. v. 2.6.1993 I 838;
 
 ---
 
@@ -15,6 +16,8 @@
 2. Angehörige der in Nummer 1 genannten Personen sind oder
 
 3. Hinterbliebene der in Nummer 1 genannten Personen sind
+
+und den gewöhnlichen Aufenthalt im Geltungsbereich des Gesetzes genommen haben.
 
 (2) (weggefallen)
 
@@ -54,6 +57,8 @@ a) in anderen als den dort bezeichneten Gebieten außerhalb des Geltungsbereiche
 
 b) ohne in Gewahrsam genommen worden zu sein, durch andere Maßnahmen eine gesundheitliche Schädigung erlitten haben,
 
+sowie deren Angehörige und Hinterbliebene den nach diesem Gesetz zum Empfang von Leistungen Berechtigten gleichzustellen.
+
 ### § 4 — Leistungen der Sozialen Entschädigung bei gesundheitlicher Schädigung; Verordnungsermächtigung
 
 (1) Ein nach § 1 Absatz 1 Nummer 1 Berechtigter, der infolge des Gewahrsams eine gesundheitliche Schädigung erlitten hat, erhält wegen der gesundheitlichen und wirtschaftlichen Folgen dieser Schädigung auf Antrag Leistungen der Sozialen Entschädigung in entsprechender Anwendung der Vorschriften des Vierzehnten Buches Sozialgesetzbuch. Dies gilt nicht, soweit ihm wegen desselben schädigenden Ereignisses bereits folgende Leistungen zustehen:
@@ -89,6 +94,8 @@ Ist die geschädigte Person an den Folgen der Schädigung gestorben, so erhalten
 3. Leistungen der Sozialen Entschädigung nach dem Vierzehnten Buch Sozialgesetzbuch oder
 
 4. Leistungen der Sozialen Entschädigung in entsprechender Anwendung des Vierzehnten Buches Sozialgesetzbuch.
+
+§ 4 Absatz 3 dieses Gesetzes und § 148 des Vierzehnten Buches Sozialgesetzbuch sind entsprechend anzuwenden.
 
 ### § 6 — Zusammentreffen von Ansprüchen
 
@@ -129,6 +136,8 @@ Ist die geschädigte Person an den Folgen der Schädigung gestorben, so erhalten
 3. bis zum 31. Dezember 1964 und im Wege der Notaufnahme aus den in § 3 des Bundesvertriebenengesetzes genannten Gebieten zugezogen ist,
 
 4. spätestens sechs Monate nach Entlassung aus dem Gewahrsam oder, wenn er bereits vor dem Gewahrsam den gewöhnlichen Aufenthalt im Geltungsbereich dieses Gesetzes hatte, bei Rückkehr innerhalb dieses Zeitraums; in die Frist werden Zeiten unverschuldeter Verzögerung nicht eingerechnet.
+
+Die Eingliederungshilfe beträgt für jeden Gewahrsamsmonat, frühestens vom 1. Januar 1947 an, 30 Deutsche Mark, vom dritten Gewahrsamsjahr, frühestens vom 1. Januar 1949 an, 60 Deutsche Mark. Bei der Berechnung wird der Gewahrsam nach § 1 Abs. 5 Satz 2 mit längstens 10 Jahren berücksichtigt. Die Eingliederungshilfe wird auf einen Höchstbetrag von 15.420 Deutsche Mark begrenzt.
 
 (2) § 3 Abs. 1 Satz 4 und Abs. 3, die §§ 7 und 27 des Kriegsgefangenenentschädigungsgesetzes in der vor dem 1. Januar 1993 geltenden Fassung gelten sinngemäß. § 5 des Kriegsgefangenenentschädigungsgesetzes in der vor dem 1. Januar 1993 geltenden Fassung gilt sinngemäß mit der Maßgabe, daß nur der Anspruch auf Eingliederungshilfe für einen Gewahrsam nach § 1 Abs. 5 Satz 1 vererblich ist, die Ausschließungsgründe des § 2 auch für Erben gelten und die Eingliederungshilfen beim Zusammentreffen von eigenen Ansprüchen mit Ansprüchen als Erbe auf die jeweiligen Höchstbeträge begrenzt sind.
 
@@ -230,10 +239,34 @@ Die Leistungen nach den §§ 9a bis 9c unterliegen in der Person des unmittelbar
 
 ### § 27
 
-(Inkrafttreten) *)
+(Inkrafttreten) *) -----
 
-*) Gemäß Anlage I Kapitel II Sachgebiet D Abschnitt III Nr. 3 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 920), mit Artikel 1 Nr. 2 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2270) und mit Artikel 6 des Gesetzes vom 21. Dezember 1992 (BGBl. I S. 2094) ist das Häftlingshilfegesetz in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft getreten:a)(weggefallen)b)Für einen Gewahrsam in dem in Artikel 3 des Vertrages genannten Gebiet ist für die Gewährung der Leistungen nach §§ 9a bis 9c und für die Ausstellung der Bescheinigung nach § 10 Abs. 4 in den in Artikel 1 Abs. 1 des Vertrages genannten Ländern die nach § 15 errichtete Stiftung für ehemalige politische Häftlinge zuständig.c)Die Bestimmungen der §§ 4 bis 6 über die entsprechende Anwendung des Bundesversorgungsgesetzes und der zu seiner Durchführung erlassenen Vorschriften gelten in dem in Artikel 3 des Vertrages genannten Gebiet mit den in Anlage I Kapitel VIII Sachgebiet K Abschnitt III aufgeführten Maßgaben.d)Erbrachte Leistungen für Berechtigte nach § 1 Abs. 1 in dem Gebiet, in dem das Häftlingshilfegesetz schon vor dem Beitritt gegolten hat, sind anzurechnen. (weggefallen) Für einen Gewahrsam in dem in Artikel 3 des Vertrages genannten Gebiet ist für die Gewährung der Leistungen nach §§ 9a bis 9c und für die Ausstellung der Bescheinigung nach § 10 Abs. 4 in den in Artikel 1 Abs. 1 des Vertrages genannten Ländern die nach § 15 errichtete Stiftung für ehemalige politische Häftlinge zuständig. Die Bestimmungen der §§ 4 bis 6 über die entsprechende Anwendung des Bundesversorgungsgesetzes und der zu seiner Durchführung erlassenen Vorschriften gelten in dem in Artikel 3 des Vertrages genannten Gebiet mit den in Anlage I Kapitel VIII Sachgebiet K Abschnitt III aufgeführten Maßgaben. Erbrachte Leistungen für Berechtigte nach § 1 Abs. 1 in dem Gebiet, in dem das Häftlingshilfegesetz schon vor dem Beitritt gegolten hat, sind anzurechnen.
+*) Gemäß Anlage I Kapitel II Sachgebiet D Abschnitt III Nr. 3 des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 920), mit Artikel 1 Nr. 2 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2270) und mit Artikel 6 des Gesetzes vom 21. Dezember 1992 (BGBl. I S. 2094) ist das Häftlingshilfegesetz in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft getreten:
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kap. II Sachgebiet D Abschnitt III
+a) (weggefallen)
 
-3. Häftlingshilfegesetz in der Fassung vom 4. Februar 1987 (BGBl. I S. 512), zuletzt geändert durch Artikel 8 des Gesetzes vom 26. Juni 1990 (BGBl. I S. 1211), mit folgenden Maßgaben: a) b)c)Die Bestimmungen der §§ 4 bis 6 über die entsprechende Anwendung des Bundesversorgungsgesetzes und der zu seiner Durchführung erlassenen Vorschriften gelten in dem in Artikel 3 des Vertrages genannten Gebiet mit den in Anlage I Kapitel VIII Sachgebiet K Abschnitt III aufgeführten Maßgaben.d)Erbrachte Leistungen für Berechtigte nach § 1 Abs. 1 in dem Gebiet, in dem das Häftlingshilfegesetz schon vor dem Beitritt gegolten hat, sind anzurechnen. Die Bestimmungen der §§ 4 bis 6 über die entsprechende Anwendung des Bundesversorgungsgesetzes und der zu seiner Durchführung erlassenen Vorschriften gelten in dem in Artikel 3 des Vertrages genannten Gebiet mit den in Anlage I Kapitel VIII Sachgebiet K Abschnitt III aufgeführten Maßgaben. Erbrachte Leistungen für Berechtigte nach § 1 Abs. 1 in dem Gebiet, in dem das Häftlingshilfegesetz schon vor dem Beitritt gegolten hat, sind anzurechnen.
+b) Für einen Gewahrsam in dem in Artikel 3 des Vertrages genannten Gebiet ist für die Gewährung der Leistungen nach §§ 9a bis 9c und für die Ausstellung der Bescheinigung nach § 10 Abs. 4 in den in Artikel 1 Abs. 1 des Vertrages genannten Ländern die nach § 15 errichtete Stiftung für ehemalige politische Häftlinge zuständig.
+
+c) Die Bestimmungen der §§ 4 bis 6 über die entsprechende Anwendung des Bundesversorgungsgesetzes und der zu seiner Durchführung erlassenen Vorschriften gelten in dem in Artikel 3 des Vertrages genannten Gebiet mit den in Anlage I Kapitel VIII Sachgebiet K Abschnitt III aufgeführten Maßgaben.
+
+d) Erbrachte Leistungen für Berechtigte nach § 1 Abs. 1 in dem Gebiet, in dem das Häftlingshilfegesetz schon vor dem Beitritt gegolten hat, sind anzurechnen.
+
+### Anhang EV — Auszug aus EinigVtr Anlage I Kap. II Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 920)
+
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+3. Häftlingshilfegesetz in der Fassung vom 4. Februar 1987 (BGBl. I S. 512), zuletzt geändert durch Artikel 8 des Gesetzes vom 26. Juni 1990 (BGBl. I S. 1211),
+
+mit folgenden Maßgaben:
+
+a)
+
+b)
+
+c) Die Bestimmungen der §§ 4 bis 6 über die entsprechende Anwendung des Bundesversorgungsgesetzes und der zu seiner Durchführung erlassenen Vorschriften gelten in dem in Artikel 3 des Vertrages genannten Gebiet mit den in Anlage I Kapitel VIII Sachgebiet K Abschnitt III aufgeführten Maßgaben.
+
+d) Erbrachte Leistungen für Berechtigte nach § 1 Abs. 1 in dem Gebiet, in dem das Häftlingshilfegesetz schon vor dem Beitritt gegolten hat, sind anzurechnen.
+
+...
+
+> (+++ Abschn. III Nr. 3 Buchst. a: Maßgaben nicht mehr anzuwenden gem. Art. 5 Nr. 1 Buchst. d DBuchst. cc G v. 2.12.2006 I 2674 mWv 7.12.2006 +++) (+++ Abschn. III Nr. 3 Buchst. b: Nicht mehr anzuwenden gem. § 26 Abs. 2 HHG idF Art. 1 Nr. 4 Buchst. b G v. 8.6.1994 I 1214 mWv 1.1.1996 +++)

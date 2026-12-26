@@ -2,7 +2,7 @@
 
 **Abkürzung:** LuftEBV 2008
 **Ausfertigungsdatum:** 2008-02-22
-**Stand:** Die V ersetzt V v. 1.3.1999 I 239 (LuftEBV)
+**Hinweis:** Die V ersetzt V v. 1.3.1999 I 239 (LuftEBV)
 
 ---
 

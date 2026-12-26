@@ -58,6 +58,8 @@ Im Sinne dieses Gesetzes sind
 
 18. EMAS-Registrierungsstelle: die nach § 32 des Umweltauditgesetzes in der Fassung der Bekanntmachung vom 4. September 2002 (BGBl. I S. 3490), das zuletzt durch Artikel 13 des Gesetzes vom 27. Juni 2017 (BGBl. I S. 1966) geändert worden ist, in der jeweils geltenden Fassung für die Eintragung in das EMAS-Register zuständige Industrie- und Handelskammer oder Handwerkskammer.
 
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
 ### § 3 — Energieeinsparziele
 
 (1) Ziel der Maßnahmen nach diesem Gesetz ist es, die Effizienz der Energienutzung durch Endkunden in Deutschland mit Energiedienstleistungen und anderen Energieeffizienzmaßnahmen kostenwirksam zu steigern. Dazu legt die Bundesregierung Energieeinsparrichtwerte fest, die als Energieeinsparziel bis zum Mai des Jahres 2017 erreicht werden sollen, sowie eine Strategie zur Erreichung dieser Ziele. Die Berechnung des Richtwerts erfolgt nach den Anhängen I, II und IV der Richtlinie 2006/32/EG des Europäischen Parlaments und des Rates vom 5. April 2006 über Endenergieeffizienz und Energiedienstleistungen und zur Aufhebung der Richtlinie 93/76/EWG des Rates (ABl. L 114 vom 27.4.2006, S. 64).
@@ -81,6 +83,8 @@ Im Sinne dieses Gesetzes sind
 2. Anbieter von Energieaudits, die unabhängig von den Energieunternehmen sind, und
 
 3. Anbieter von Energieeffizienzmaßnahmen
+
+mit wettbewerbsorientierter Preisgestaltung durchgeführt werden. Diese Informationen können im Rahmen der Abrechnung des Energieverbrauchs durch ausdrücklichen Hinweis auf die Anbieterliste nach § 7 Absatz 1 Satz 1 oder eine Anbieterliste, auf die die Bundesstelle für Energieeffizienz nach § 7 Absatz 1 Satz 3 hinweist, sowie auf die Berichte nach § 6 Absatz 1 gegeben werden.
 
 (2) Energieunternehmen stellen den Endkunden zusammen mit Verträgen, Vertragsänderungen, Abrechnungen oder Quittungen in klarer und verständlicher Form Kontaktinformationen zu Verbraucherorganisationen, Energieagenturen oder ähnlichen Einrichtungen, einschließlich Internetadressen, zur Verfügung, von denen sie Angaben über angebotene Energieeffizienzmaßnahmen, Endkunden-Vergleichsprofile sowie gegebenenfalls technische Spezifikationen von energiebetriebenen Geräten erhalten können.
 
@@ -152,17 +156,25 @@ Energieunternehmen haben alle Handlungen zu unterlassen, die
 
 (3) Die Bundesstelle für Energieeffizienz wirkt darauf hin, dass allen Endkunden wirksame, hochwertige Energieaudits zur Verfügung stehen, die von Anbietern durchgeführt werden, die den Anforderungen des § 7 Absatz 2 Satz 1 und 3 genügen. Sofern hierfür keine ausreichende Zahl unabhängiger Anbieter tätig ist, ergreift die Bundesstelle für Energieeffizienz Maßnahmen, um das Tätigwerden unabhängiger Anbieter zu entwickeln und zu fördern.
 
+Die Norm ist bei der Beuth Verlag GmbH, Berlin, erschienen und bei der Deutschen Nationalbibliothek archivmäßig gesichert niedergelegt.
+
 ### § 8b — Anforderungen an die das Energieaudit durchführenden Personen
 
 (1) Das Energieaudit ist von einer Person durchzuführen, die auf Grund ihrer Ausbildung oder beruflichen Qualifizierung, ihrer praktischen Erfahrung und Fortbildungen über die erforderliche Fachkunde zur ordnungsgemäßen Durchführung eines Energieaudits verfügt. Die Fachkunde erfordert
 
-1. eine einschlägige Ausbildung, nachgewiesen durch a)den Abschluss eines Hochschul- oder Fachhochschulstudiums in einer einschlägigen Fachrichtung oderb)eine berufliche Qualifikation zum staatlich geprüften Techniker oder zur staatlich geprüften Technikerin in einer einschlägigen Fachrichtung oder einen Meisterabschluss oder gleichwertigen Weiterbildungsabschluss, den Abschluss eines Hochschul- oder Fachhochschulstudiums in einer einschlägigen Fachrichtung oder eine berufliche Qualifikation zum staatlich geprüften Techniker oder zur staatlich geprüften Technikerin in einer einschlägigen Fachrichtung oder einen Meisterabschluss oder gleichwertigen Weiterbildungsabschluss,
+1. eine einschlägige Ausbildung, nachgewiesen durch
+
+a) den Abschluss eines Hochschul- oder Fachhochschulstudiums in einer einschlägigen Fachrichtung oder
+
+b) eine berufliche Qualifikation zum staatlich geprüften Techniker oder zur staatlich geprüften Technikerin in einer einschlägigen Fachrichtung oder einen Meisterabschluss oder gleichwertigen Weiterbildungsabschluss,
 
 2. eine mindestens dreijährige hauptberufliche Tätigkeit, bei der praxisbezogene Kenntnisse über die betriebliche Energieberatung erworben wurden,
 
 3. die für die Erbringung von Energieaudits nach DIN 16247-1 erforderlichen Fachkenntnisse und
 
 4. die Teilnahme an einer vom Bundesamt für Wirtschaft und Ausfuhrkontrolle anerkannten Fortbildung im Umfang von 12 Stunden jährlich.
+
+Der Nachweis einer einschlägigen Ausbildung nach Satz 2 Nummer 1 ist auch als erbracht anzusehen, wenn ein Abschluss oder eine berufliche Qualifikation durch eine oberste Bundes- oder Landesbehörde oder durch eine Körperschaft des öffentlichen Rechts als gleichwertig anerkannt ist.
 
 (2) Personen, die beabsichtigen, ein Energieaudit durchzuführen, haben sich vor der Durchführung ihres ersten Energieaudits nach § 8 Absatz 1 nach dem 26. November 2019 beim Bundesamt für Wirtschaft und Ausfuhrkontrolle zu registrieren und dabei die Erfüllung der Anforderungen gemäß Absatz 1 Satz 2 nachzuweisen. Die Registrierungspflicht nach Satz 1 ist nicht für bereits nach § 7 Absatz 3 registrierte Personen anzuwenden.
 
@@ -186,6 +198,8 @@ Energieunternehmen haben alle Handlungen zu unterlassen, die
 
 6. die Kosten des Energieaudits aufgeschlüsselt nach unternehmensinternen und unternehmensexternen Kosten.
 
+Satz 1 ist auch für Unternehmen anzuwenden, für die § 8 Absatz 4 gilt, mit der Maßgabe, dass die Erklärung innerhalb von zwei Monaten nach dem gemäß § 8 Absatz 1 und 2 maßgeblichen Zeitpunkt zu erfolgen hat. Diese haben nur die Angaben nach Satz 2 Nummer 1, 3 und 4 zu übermitteln.
+
 (2) Das Bundesamt für Wirtschaft und Ausfuhrkontrolle hat Stichprobenkontrollen zur Durchführung der Energieaudits im Sinne von § 8 Absatz 1 durchzuführen. Dazu hat es Unternehmen unter Setzung einer angemessenen Frist zur Vorlage des Nachweises aufzufordern, dass das betreffende Unternehmen
 
 1. der Verpflichtung nach § 8 Absatz 1 nachgekommen ist oder
@@ -205,6 +219,24 @@ Energieunternehmen haben alle Handlungen zu unterlassen, die
 1. im Fall von § 8 Absatz 3 Nummer 1 über ein gültiges DIN EN ISO 50001-Zertifikat oder durch einen Nachweis über den Beginn der Einrichtung eines Energiemanagementsystems;
 
 2. im Fall von § 8 Absatz 3 Nummer 2 über eine Erklärung des Unternehmens, dass dieses im EMAS-Register eingetragen ist und diese Eintragung mindestens 90 Prozent des Gesamtenergieverbrauchs abdeckt oder durch einen Nachweis über den Beginn der Einrichtung eines solchen Systems; das Bundesamt für Wirtschaft und Ausfuhrkontrolle kann, soweit erforderlich, darüber hinaus weitere Nachweise anfordern.
+
+Das Unternehmen hat für den Nachweis über den Beginn der Einrichtung eines Systems nach § 8 Absatz 3 durch den Geschäftsführer schriftlich oder elektronisch die nachfolgenden Punkte anzugeben:
+
+1. das Unternehmen verpflichtet sich oder beauftragt eine der in § 55 Absatz 8 des Energiesteuergesetzes vom 15. Juli 2006 (BGBl. I S. 1534; 2008 I S. 660, 1007), das zuletzt durch Artikel 1 der Verordnung vom 26. Juni 2018 (BGBl. I S. 888) geändert worden ist, und § 10 Absatz 7 des Stromsteuergesetzes vom 24. März 1999 (BGBl. I S. 378; 2000 I S. 147), das zuletzt durch Artikel 4 des Gesetzes vom 27. August 2017 (BGBl. I S. 3299; 2018 I S. 126) geändert worden ist, genannten Stellen,
+
+a) ein Energiemanagementsystem nach § 8 Absatz 3 Nummer 1 oder
+
+b) ein Umweltmanagementsystem nach § 8 Absatz 3 Nummer 2
+
+einzuführen, und
+
+2. das Unternehmen hat mit der Einführung des Systems (Nummer 1) begonnen und dabei folgende Maßnahmen umgesetzt:
+
+a) für ein Energiemanagementsystem nach § 8 Absatz 3 Nummer 1 die Nummer 4.4.3 Buchstabe a der DIN EN ISO 50001, Ausgabe Dezember 2011 oder November 2018; Zertifikate nach DIN EN ISO 50001, Ausgabe Dezember 2011, verlieren am 20. August 2021 ihre Gültigkeit;
+
+b) für ein Umweltmanagementsystem nach § 8 Absatz 3 Nummer 2 mindestens die Erfassung und Analyse eingesetzter Energieträger mit einer Bestandsaufnahme der Energieströme und Energieträger, der Ermittlung wichtiger Kenngrößen in Form von absoluten und prozentualen Einsatzmengen gemessen in technischen und bewertet in monetären Einheiten und der Dokumentation der eingesetzten Energieträger mit Hilfe einer Tabelle.
+
+Erfolgt die Nachweisführung nach Satz 1 durch einen Nachweis über den Beginn der Einrichtung eines Systems nach § 8 Absatz 3, so muss spätestens nach zwei Jahren ein gültiges DIN EN ISO 50001-Zertifikat oder ein gültiger Eintragungs- oder Verlängerungsbescheid der zuständigen EMAS-Registrierungsstelle vorgelegt werden. Bei Unternehmen mit mehreren Unternehmensteilen oder mehreren Standorten ist es für die Nachweisführung unschädlich, wenn für die einzelnen Unternehmensteile oder Standorte unterschiedliche Systeme nach § 8 Absatz 3 betrieben werden.
 
 (8) Der Nachweis über das Vorliegen der Voraussetzungen für eine Freistellung nach § 8 Absatz 4 erfolgt durch geeignete Belege.
 
@@ -278,7 +310,11 @@ Das Bundesministerium für Wirtschaft und Klimaschutz wird ermächtigt, durch Re
 
 (2) Die Bundesregierung regelt durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
-1. die Einzelheiten der Datenerhebung nach Absatz 1, insbesondere a)welche Datenarten erhoben werden dürfen,b)wann und wie die Daten zu übermitteln sind und welche Datenarten erhoben werden dürfen, wann und wie die Daten zu übermitteln sind und
+1. die Einzelheiten der Datenerhebung nach Absatz 1, insbesondere
+
+a) welche Datenarten erhoben werden dürfen,
+
+b) wann und wie die Daten zu übermitteln sind und
 
 2. die Verwendung der Daten.
 

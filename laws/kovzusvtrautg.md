@@ -1,7 +1,4 @@
-# Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und
-Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland
-und der Republik Österreich über Kriegsopferversorgung und Beschäftigung
-Schwerbeschädigter
+# Gesetz zu dem Zusatzvertrag vom 7. Februar 1969 zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter
 
 **Abkürzung:** KOVZusVtrAUTG
 **Ausfertigungsdatum:** 1970-04-27
@@ -14,6 +11,10 @@ Schwerbeschädigter
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
 ### Art 1
+
+Dem in Wien am 7. Februar 1969 unterzeichneten Zusatzvertrag zur Durchführung und Ergänzung des Vertrags vom 7. Mai 1963 zwischen der Bundesrepublik Deutschland und der Republik Österreich über Kriegsopferversorgung und Beschäftigung Schwerbeschädigter (Bundesgesetzbl. 1964 II S. 220) wird zugestimmt. Der Zusatzvertrag wird nachstehend veröffentlicht.
+
+> Überschrift u. Art. 1 Satz 1 Kursivdruck: "Schwerbeschädigter" jetzt "Schwerbehinderter" gem. Art. III § 4 G v. 24.4.1974 I 981
 
 ### Art 2
 

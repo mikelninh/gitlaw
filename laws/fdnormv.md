@@ -1,5 +1,4 @@
-# Verordnung zur Anwendung von Normen für voll digitale
-Fernsehdienste
+# Verordnung zur Anwendung von Normen für voll digitale Fernsehdienste
 
 **Abkürzung:** FDNormV
 **Ausfertigungsdatum:** 1999-02-04
@@ -14,11 +13,17 @@ Auf Grund des § 3 Abs. 1 Satz 2 des Fernsehsignalübertragungs-Gesetzes vom 14.
 
 (1) Für Übertragungssysteme für voll digitale Fernsehdienste müssen nachstehende Normen des Europäischen Instituts für Telekommunikationsnormen ETSI angewendet werden:
 
-a) Terrestrische Übertragungssysteme: DIN ETS 300744 "Digitaler Fernsehrundfunk (DVB); Rahmenstruktur, Kanalcodierung und Modulation für das digitale terrestrische Fernsehen (DVB-T)"
+a) Terrestrische Übertragungssysteme:
 
-b) Satelliten-Übertragungssysteme: DIN ETS 300421 "Digitale Rundfunk-Systeme für Fernsehen, Ton und Datendienste; Rahmenstruktur, Kanalcodierung und Modulation für Dienste über Satellit bei 11/12 GHz"
+DIN ETS 300744 "Digitaler Fernsehrundfunk (DVB); Rahmenstruktur, Kanalcodierung und Modulation für das digitale terrestrische Fernsehen (DVB-T)"
 
-c) Kabel-Übertragungssysteme: DIN ETS 300429 "Digitale Rundfunk-Systeme für Fernsehen, Ton und Datendienste; Rahmenstruktur, Kanalcodierung und Modulation bei Kabelsystemen"
+b) Satelliten-Übertragungssysteme:
+
+DIN ETS 300421 "Digitale Rundfunk-Systeme für Fernsehen, Ton und Datendienste; Rahmenstruktur, Kanalcodierung und Modulation für Dienste über Satellit bei 11/12 GHz"
+
+c) Kabel-Übertragungssysteme:
+
+DIN ETS 300429 "Digitale Rundfunk-Systeme für Fernsehen, Ton und Datendienste; Rahmenstruktur, Kanalcodierung und Modulation bei Kabelsystemen"
 
 (2) Für die unter Absatz 1 genannten Normen gilt die jeweilige aktuelle Fassung unter der Voraussetzung, daß die Abwärtskompatibilität gewährleistet ist. Dies schließt das Überführen der Normen von DIN ETS nach DIN EN ein.
 

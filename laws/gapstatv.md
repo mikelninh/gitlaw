@@ -79,6 +79,8 @@ Die Berufsgenossenschaft für Gesundheitsdienst und Wohlfahrtspflege übermittel
 
 ### § 13 — Übermittlungspflicht der Bundeszahnärztekammer
 
+Die Bundeszahnärztekammer übermittelt dem Statistischen Bundesamt für Zwecke der Gesundheitspersonalstatistik jährlich, spätestens bis zum 30. September des dem Berichtsjahr folgenden Kalenderjahres, die Anzahl der Mitglieder der Zahnärztekammern, gegliedert nach Alter, Geschlecht, Tätigkeitsbereich und Kammerbezirk.
+
 ### § 14 — Übermittlungspflicht des Verbands Deutscher Zahntechniker-Innungen
 
 Der Verband Deutscher Zahntechniker-Innungen übermittelt dem Statistischen Bundesamt für Zwecke der Gesundheitspersonalstatistik jährlich, spätestens bis zum 30. September des dem Berichtsjahr folgenden Kalenderjahres, die Anzahl der zahntechnischen Labore sowie die Anzahl der Inhaber und der mithelfenden Familienangehörigen je zahntechnischem Labor.
@@ -87,9 +89,25 @@ Der Verband Deutscher Zahntechniker-Innungen übermittelt dem Statistischen Bund
 
 Die Stellen, die nach Landesrecht für die Wahrnehmung der Aufgaben des Öffentlichen Gesundheitsdienstes zuständig sind, sowie die Stellen des Bundes, die Aufgaben des Öffentlichen Gesundheitsdienstes wahrnehmen, übermitteln dem Statistischen Bundesamt für Zwecke des regionalen Gesundheitspersonalmonitoring jährlich, spätestens bis zum 31. März des dem Berichtsjahr folgenden Kalenderjahres,
 
-1. Einzelangaben zu den bei ihnen im Öffentlichen Gesundheitsdienst tätigen Personen, gegliedert nach a)Beschäftigungsart,b)ausgeübtem Beruf,c)Tätigkeits- oder Funktionsbereich,d)Berufs- oder Hochschulabschluss,e)Geschlecht,f)Geburtsjahr,g)vertraglich vereinbarten Wochenarbeitsstunden, sowie Beschäftigungsart, ausgeübtem Beruf, Tätigkeits- oder Funktionsbereich, Berufs- oder Hochschulabschluss, Geschlecht, Geburtsjahr, vertraglich vereinbarten Wochenarbeitsstunden, sowie
+1. Einzelangaben zu den bei ihnen im Öffentlichen Gesundheitsdienst tätigen Personen, gegliedert nach
+
+a) Beschäftigungsart,
+
+b) ausgeübtem Beruf,
+
+c) Tätigkeits- oder Funktionsbereich,
+
+d) Berufs- oder Hochschulabschluss,
+
+e) Geschlecht,
+
+f) Geburtsjahr,
+
+g) vertraglich vereinbarten Wochenarbeitsstunden, sowie
 
 2. die in den auskunftspflichtigen Behörden tariflich und besoldungsrechtlich vereinbarten Wochenarbeitsstunden bei einer Vollzeitstelle.
+
+Stichtag für die Angaben nach Satz 1 Nummer 1 und 2 ist jeweils der 31. Dezember.
 
 ### § 16 — Keine Beschaffungspflicht
 

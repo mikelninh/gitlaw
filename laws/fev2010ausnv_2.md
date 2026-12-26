@@ -20,6 +20,14 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — (zu § 1)
 
+(Fundstelle: BGBl. I 2011, 3114; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+1. Anforderungen an die Fahrer
+
+Der Kraftfahrzeugführer muss eine vom Bundeskriminalamt oder von den Polizeien der Länder durchgeführte zusätzliche Fahrausbildung nachgewiesen haben. An der zusätzlichen Fahrausbildung können nur Inhaber der Fahrerlaubnis der Klasse B teilnehmen, die zu Beginn der zusätzlichen Fahrausbildung nicht mit Punkten im Fahreignungsregister belastet sind. Der Nachweis erfolgt durch Vorlage eines Auszuges aus dem Fahreignungsregister, der nicht älter als sechs Monate sein darf.
+
+2. Anforderungen an die zusätzliche Fahrausbildung
+
 a) Die Ausbildung umfasst mindestens drei Tage mit jeweils acht Stunden Unterricht.
 
 b) Die Ausbildung enthält einen theoretischen und einen praktischen Teil. In beiden Ausbildungsteilen sind die besonderen Fahreigenschaften der Fahrzeuge sowohl bei Routine- als auch bei konkreten Gefahrensituationen mit unterschiedlichen Geschwindigkeiten, Sichtverhältnissen und Straßenzuständen sowie Bremsvorgängen zu schulen.
@@ -27,6 +35,8 @@ b) Die Ausbildung enthält einen theoretischen und einen praktischen Teil. In be
 c) Der erfolgreiche Abschluss der zusätzlichen Fahrausbildung ist durch eine vom Bundeskriminalamt oder den Polizeien der Länder ausgestellte Bescheinigung nachzuweisen, die beim Führen des Kraftfahrzeuges mitzuführen und zuständigen Personen auf Verlangen zur Prüfung auszuhändigen ist.
 
 d) Nach erfolgreichem Abschluss der zusätzlichen Fahrausbildung hat der Fahrer einmal im Jahr an einem Wiederholungs- und Vertiefungskurs teilzunehmen.
+
+3. Anforderungen an die Fahrzeuge
 
 a) Die eingesetzten Sonderschutzfahrzeuge müssen über eine europäische Typgenehmigung oder eine Einzelgenehmigung gemäß Artikel 24 der Richtlinie 2007/46/EG verfügen.
 

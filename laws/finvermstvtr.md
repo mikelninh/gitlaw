@@ -2,11 +2,19 @@
 
 **Abkürzung:** FinVermStVtr
 **Ausfertigungsdatum:** 2012-12-14
-**Stand:** Der Staatsvertrag ist gem. Art. 9 Satz 2 iVm Bek. v. 8.7.2013 I 2236 am 4.7.2013 in Kraft getreten
+**Hinweis:** Der Staatsvertrag ist gem. Art. 9 Satz 2 iVm Bek. v. 8.7.2013 I 2236 am 4.7.2013 in Kraft getreten
 
 ---
 
 ### Eingangsformel
+
+Die Bundesrepublik Deutschland
+
+als Treuhandverwalterin des Finanzvermögens nach Artikel 22 des Einigungsvertrages, vertreten durch das Bundesministerium der Finanzen, vertreten durch den Bundesminister der Finanzen (im Folgenden Bund),
+
+und die Länder
+
+Berlin, vertreten durch den Senator für Finanzen, Brandenburg, vertreten durch den Ministerpräsidenten, Mecklenburg-Vorpommern, vertreten durch den Ministerpräsidenten, Sachsen, vertreten durch den Ministerpräsidenten, Sachsen-Anhalt, vertreten durch den Ministerpräsidenten, Thüringen, vertreten durch die Ministerpräsidentin,
 
 schließen nachfolgenden Staatsvertrag:
 
@@ -33,6 +41,8 @@ Im Zusammenhang mit dem Finanzvermögen gibt es eine Reihe zwischen dem Bund und
 – die Berücksichtigung der den Belegenheitsgemeinden im Rahmen der Bürgermeistermodellverkäufe übertragenen volkseigenen, ehemals in Rechtsträgerschaft des Freien Deutschen Gewerkschaftsbundes stehenden Feriendienstliegenschaften (FEDI) sowie der an die Gemeinden im Rahmen der FEDI-Erlösauskehr geleisteten Zahlungen,
 
 – die Verwaltung und Verwertung des bislang nicht zur Zuordnung beantragten ehemals volkseigenen Vermögens, soweit es dem Finanzvermögen zuzurechnen ist.
+
+Vor diesem Hintergrund und zur Vermeidung eines unverhältnismäßig hohen Aufwandes zur Klärung aller offenen Fragen haben Bund und Länder die folgende Einigung erzielt:
 
 ### Art 2 — Vermögensaufteilung
 
@@ -85,3 +95,17 @@ Die Feststellung, was dem Finanzvermögen zugehört, erfolgt durch Zuordnungsver
 Dieser Staatsvertrag bedarf der Ratifikation. Er tritt an dem Tag in Kraft, an dem alle Ratifikationsurkunden beim Bund hinterlegt wurden.
 
 ### Schlussformel
+
+Für den Bund, der Bundesminister der Finanzen
+
+Für das Land Berlin, der Senator der Finanzen
+
+Für das Land Brandenburg, der Ministerpräsident
+
+Für das Land Mecklenburg-Vorpommern, der Ministerpräsident
+
+Für den Freistaat Sachsen, der Ministerpräsident
+
+Für das Land Sachsen-Anhalt, der Ministerpräsident
+
+Für den Freistaat Thüringen, die Ministerpräsidentin

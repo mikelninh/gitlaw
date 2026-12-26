@@ -1,5 +1,4 @@
-# Gesetz über den Nachweis der Rechtmäßigkeit des Erwerbs von
-Umstellungsguthaben
+# Gesetz über den Nachweis der Rechtmäßigkeit des Erwerbs von Umstellungsguthaben
 
 **Abkürzung:** UmstGErwNwG
 **Ausfertigungsdatum:** 1990-06-29
@@ -32,13 +31,15 @@ Natürliche Personen und juristische Personen mit Wohnsitz oder Sitz der Niederl
 
 (1) Durch den zeitweiligen Sonderausschuß ist anhand der eingereichten Unterlagen zu prüfen, ob der Erwerb des Gesamtguthabens rechtmäßig erfolgte.
 
-(2) Rechtmäßigkeit des Erwerbs liegt insbesondere dann nicht vor, wenn das Gesamtguthaben oder Teile davon durch erlangt wurde.
+(2) Rechtmäßigkeit des Erwerbs liegt insbesondere dann nicht vor, wenn das Gesamtguthaben oder Teile davon durch
 
--
+- strafbares oder ordnungswidriges Handeln,
 
--
+- Handlungen, die einen gröblichen Verstoß gegen die guten Sitten darstellen,
 
--
+- einen Mißbrauch staatlicher oder gesellschaftlicher Befugnisse oder einer staatlichen oder gesellschaftlichen Stellung oder Tätigkeit zum Nachteil des Gemeinwohls
+
+erlangt wurde.
 
 (3) Die Entscheidung über die Feststellung eines unrechtmäßigen Erwerbs gemäß Absatz 2 ist dem Kontoinhaber und dem kontoführenden Kreditinstitut spätestens bis zum 1. Oktober 1990 mitzuteilen, sofern nicht ein Fall nach Absatz 4 vorliegt.
 
@@ -64,14 +65,18 @@ Dieses Gesetz tritt am 29. Juni 1990 in Kraft.
 
 Die Präsidentin der Volkskammer der Deutschen Demokratischen Republik
 
-### Anhang EV — Auszug aus EinigVtrVbg Art 3
+### Anhang EV — Auszug aus EinigVtrVbg Art 3 (BGBl. II 1990, 1239)
 
 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend.
 
-Zu Kapitel II
+Zu Kapitel II (Geschäftsbereich des Bundesministers des Innern)
 
-12.
+...
 
-a)
+12. Gesetz über den Nachweis der Rechtmäßigkeit des Erwerbs von Umstellungsguthaben vom 29. Juni 1990 (GBl. I Nr. 38 S. 503) mit folgenden Maßgaben:
 
-b)
+a) In den Fällen des § 5 Abs. 4 Satz 2 entscheidet anstelle des zeitweiligen Sonderausschusses eine Kammer für Verwaltungssachen bei dem Kreisgericht, in dessen Bezirk das Gesamtguthaben zur Umstellung angemeldet worden ist.
+
+b) Dieses Gericht entscheidet auch über Beschwerden nach § 6.
+
+...

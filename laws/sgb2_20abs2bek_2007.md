@@ -1,9 +1,8 @@
-# Bekanntmachung über die Höhe der Regelleistung nach § 20 Abs. 2 Satz 1 
-des Zweiten Buches Sozialgesetzbuch für die Zeit ab 1. Juli 2007
+# Bekanntmachung über die Höhe der Regelleistung nach § 20 Abs. 2 Satz 1 des Zweiten Buches Sozialgesetzbuch für die Zeit ab 1. Juli 2007
 
 **Abkürzung:** SGB2§20Abs2Bek 2007
 **Ausfertigungsdatum:** 2007-06-18
-**Stand:** Nach Maßgabe der Entscheidungsformel mit GG unvereinbar gem. BVerfGE v. 9.2.2010 I 193 - 1 BvL 1/09, 1 BvL 3/09,1 BvL 4/09 -
+**Hinweis:** Nach Maßgabe der Entscheidungsformel mit GG unvereinbar gem. BVerfGE v. 9.2.2010 I 193 - 1 BvL 1/09, 1 BvL 3/09,1 BvL 4/09 -
 
 ---
 

@@ -23,6 +23,8 @@ Grundstückseigentümer und Nutzer können von dem jeweils anderen Teil die Anna
 
 2. einem § 2 entsprechenden Verlangen des Grundstückseigentümers oder mit der Annahme eines entsprechenden Angebots des Nutzers.
 
+§ 44 Abs. 2 Satz 2 und 3 des Sachenrechtsbereinigungsgesetzes ist entsprechend anzuwenden.
+
 ### § 4 — Zinsanpassungen
 
 Nutzer und Grundstückseigentümer sind verpflichtet, in den Erbbaurechtsvertrag eine Bestimmung aufzunehmen, die eine Anpassung des Erbbauzinses an veränderte Verhältnisse vorsieht. § 46 des Sachenrechtsbereinigungsgesetzes ist entsprechend anzuwenden.
@@ -36,6 +38,8 @@ Der vom Nutzer zu entrichtende Erbbauzins ermäßigt sich
 2. in den folgenden zwei Jahren auf die Hälfte und
 
 3. in den darauf folgenden zwei Jahren auf drei Viertel
+
+des sich aus § 3 Abs. 1 ergebenden Erbbauzinses (Eingangsphase). Die Eingangsphase beginnt mit dem Eintritt der Zahlungspflicht nach diesem Gesetz, spätestens am 1. Juli 1995.
 
 ### § 6 — Dauer des Erbbaurechts
 

@@ -60,13 +60,51 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1. Pflanzen für den Innen- und Außenbereich:a)Arten und Sorten handelsüblicher Pflanzen, b)Qualitätsmerkmale und Verwendungsmöglichkeiten von Pflanzen sowie deren Ansprüche an Standort und Pflege, c)Pflanzenschäden und -krankheiten, deren Schadbilder und Ursachen, tierische und pflanzliche Schaderreger, d)Pflanzenschutz und Düngung unter besonderer Beachtung des Umweltschutzes, e)Versorgen und Pflegen von Pflanzen, f)der Garten als Lebensraum, g)Pflanzen und ihre Wirkung auf das menschliche Umfeld; Arten und Sorten handelsüblicher Pflanzen, Qualitätsmerkmale und Verwendungsmöglichkeiten von Pflanzen sowie deren Ansprüche an Standort und Pflege, Pflanzenschäden und -krankheiten, deren Schadbilder und Ursachen, tierische und pflanzliche Schaderreger, Pflanzenschutz und Düngung unter besonderer Beachtung des Umweltschutzes, Versorgen und Pflegen von Pflanzen, der Garten als Lebensraum, Pflanzen und ihre Wirkung auf das menschliche Umfeld;
+1. Pflanzen für den Innen- und Außenbereich:
 
-2. Gartenbedarfsartikel:a)Eigenschaften und Verwendungsmöglichkeiten von Erden, Substraten, Bodenverbesserungsmitteln, Kompost sowie Dünge- und Pflanzenschutzmitteln, b)Einsatzmöglichkeiten und Handhabung von Gartengeräten, -maschinen und Pflanzgefäßen, Artikel zur Gartenausstattung, c)Berücksichtigung des Umweltschutzes bei Ein- und Verkauf sowie bei Einsatz und Verwendung von Gartenbedarfsartikeln, d)Rechtsvorschriften und Regelungen für Einsatz und Verwendung von Gartenbedarfsartikeln; Eigenschaften und Verwendungsmöglichkeiten von Erden, Substraten, Bodenverbesserungsmitteln, Kompost sowie Dünge- und Pflanzenschutzmitteln, Einsatzmöglichkeiten und Handhabung von Gartengeräten, -maschinen und Pflanzgefäßen, Artikel zur Gartenausstattung, Berücksichtigung des Umweltschutzes bei Ein- und Verkauf sowie bei Einsatz und Verwendung von Gartenbedarfsartikeln, Rechtsvorschriften und Regelungen für Einsatz und Verwendung von Gartenbedarfsartikeln;
+a) Arten und Sorten handelsüblicher Pflanzen,
 
-3. Sortimentsgestaltung:a)Grundsätze der Sortimentsgestaltung, b)Auswahl von Warengruppen und Artikeln, c)Gestalten von Sortimenten gartenbaulicher Erzeugnisse und Gartenbedarfsartikeln; Grundsätze der Sortimentsgestaltung, Auswahl von Warengruppen und Artikeln, Gestalten von Sortimenten gartenbaulicher Erzeugnisse und Gartenbedarfsartikeln;
+b) Qualitätsmerkmale und Verwendungsmöglichkeiten von Pflanzen sowie deren Ansprüche an Standort und Pflege,
 
-4. Dienstleistungen:a)Grundlagen der floristischen Gestaltung, b)Herstellen einfacher Sträuße und Gestecke, Bepflanzen von Schalen, c)Grundlagen der Gestaltung von Pflanzungen, d)Anlegen und Pflegen von Pflanzungen, e)Verpacken und Liefern von Gartenbauerzeugnissen und Gartenbedarfsartikeln. Grundlagen der floristischen Gestaltung, Herstellen einfacher Sträuße und Gestecke, Bepflanzen von Schalen, Grundlagen der Gestaltung von Pflanzungen, Anlegen und Pflegen von Pflanzungen, Verpacken und Liefern von Gartenbauerzeugnissen und Gartenbedarfsartikeln.
+c) Pflanzenschäden und -krankheiten, deren Schadbilder und Ursachen, tierische und pflanzliche Schaderreger,
+
+d) Pflanzenschutz und Düngung unter besonderer Beachtung des Umweltschutzes,
+
+e) Versorgen und Pflegen von Pflanzen,
+
+f) der Garten als Lebensraum,
+
+g) Pflanzen und ihre Wirkung auf das menschliche Umfeld;
+
+2. Gartenbedarfsartikel:
+
+a) Eigenschaften und Verwendungsmöglichkeiten von Erden, Substraten, Bodenverbesserungsmitteln, Kompost sowie Dünge- und Pflanzenschutzmitteln,
+
+b) Einsatzmöglichkeiten und Handhabung von Gartengeräten, -maschinen und Pflanzgefäßen, Artikel zur Gartenausstattung,
+
+c) Berücksichtigung des Umweltschutzes bei Ein- und Verkauf sowie bei Einsatz und Verwendung von Gartenbedarfsartikeln,
+
+d) Rechtsvorschriften und Regelungen für Einsatz und Verwendung von Gartenbedarfsartikeln;
+
+3. Sortimentsgestaltung:
+
+a) Grundsätze der Sortimentsgestaltung,
+
+b) Auswahl von Warengruppen und Artikeln,
+
+c) Gestalten von Sortimenten gartenbaulicher Erzeugnisse und Gartenbedarfsartikeln;
+
+4. Dienstleistungen:
+
+a) Grundlagen der floristischen Gestaltung,
+
+b) Herstellen einfacher Sträuße und Gestecke, Bepflanzen von Schalen,
+
+c) Grundlagen der Gestaltung von Pflanzungen,
+
+d) Anlegen und Pflegen von Pflanzungen,
+
+e) Verpacken und Liefern von Gartenbauerzeugnissen und Gartenbedarfsartikeln.
 
 (3) Die Prüfung umfaßt eine praktische Arbeit nach Absatz 4 und eine schriftliche Arbeit nach Absatz 5.
 
@@ -80,13 +118,49 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1. psychologische Grundlagen für Beratung und Verkauf:a)Bedürfnisse und Kaufmotive von Kunden, b)Kundentypologien und Kundenverhalten, c)Verhalten bei Beratung und Verkauf; Bedürfnisse und Kaufmotive von Kunden, Kundentypologien und Kundenverhalten, Verhalten bei Beratung und Verkauf;
+1. psychologische Grundlagen für Beratung und Verkauf:
 
-2. Gesprächsführung:a)persönliche Wirkungsmittel und Rhetorik, b)situationsgerechte Gesprächsführung, c)Ablauf und Gestaltung des Kundengespräches, d)Fragetechnik und Einwandsbehandlung, e)Behandlung von Reklamationen und Umtausch; persönliche Wirkungsmittel und Rhetorik, situationsgerechte Gesprächsführung, Ablauf und Gestaltung des Kundengespräches, Fragetechnik und Einwandsbehandlung, Behandlung von Reklamationen und Umtausch;
+a) Bedürfnisse und Kaufmotive von Kunden,
 
-3. Verkaufsvorbereitung und -abwicklung:a)Annahme, Kontrolle und Lagerung von Ware, b)Kennzeichnung, Versorgung und Pflege von Verkaufsware, c)Auftragsannahme, d)Erstellung von Lieferscheinen und Rechnungsbelegen, e)Kassenbedienung und -abrechnung; Annahme, Kontrolle und Lagerung von Ware, Kennzeichnung, Versorgung und Pflege von Verkaufsware, Auftragsannahme, Erstellung von Lieferscheinen und Rechnungsbelegen, Kassenbedienung und -abrechnung;
+b) Kundentypologien und Kundenverhalten,
 
-4. Verkaufsförderung und Werbung:a)Funktionen des Verkäufers im Rahmen des betrieblichen Marketing, b)Erscheinungsbild von Personal und Betrieb, c)verkaufsfördernde Maßnahmen, insbesondere Gestaltung von Verkaufsräumen, Warenpräsentation und Produktinformation, d)Ziele, Wirkung und Grenzen der Werbung, e)Werbemittel, -träger und -maßnahmen. Funktionen des Verkäufers im Rahmen des betrieblichen Marketing, Erscheinungsbild von Personal und Betrieb, verkaufsfördernde Maßnahmen, insbesondere Gestaltung von Verkaufsräumen, Warenpräsentation und Produktinformation, Ziele, Wirkung und Grenzen der Werbung, Werbemittel, -träger und -maßnahmen.
+c) Verhalten bei Beratung und Verkauf;
+
+2. Gesprächsführung:
+
+a) persönliche Wirkungsmittel und Rhetorik,
+
+b) situationsgerechte Gesprächsführung,
+
+c) Ablauf und Gestaltung des Kundengespräches,
+
+d) Fragetechnik und Einwandsbehandlung,
+
+e) Behandlung von Reklamationen und Umtausch;
+
+3. Verkaufsvorbereitung und -abwicklung:
+
+a) Annahme, Kontrolle und Lagerung von Ware,
+
+b) Kennzeichnung, Versorgung und Pflege von Verkaufsware,
+
+c) Auftragsannahme,
+
+d) Erstellung von Lieferscheinen und Rechnungsbelegen,
+
+e) Kassenbedienung und -abrechnung;
+
+4. Verkaufsförderung und Werbung:
+
+a) Funktionen des Verkäufers im Rahmen des betrieblichen Marketing,
+
+b) Erscheinungsbild von Personal und Betrieb,
+
+c) verkaufsfördernde Maßnahmen, insbesondere Gestaltung von Verkaufsräumen, Warenpräsentation und Produktinformation,
+
+d) Ziele, Wirkung und Grenzen der Werbung,
+
+e) Werbemittel, -träger und -maßnahmen.
 
 (3) Die Prüfung umfaßt ein Beratungs- und Verkaufsgespräch nach Absatz 4 und eine Beurteilung eines Verkaufsbereiches nach Absatz 5.
 
@@ -100,15 +174,61 @@ Auf Grund des § 46 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (BGBl.
 
 (2) Die Prüfung erstreckt sich auf folgende Inhalte:
 
-1. Markt und Absatz von gartenbaulichen Produkten und von Gartenbedarfsartikeln:a)Nachfrage und ihre Bestimmungsgründe, b)Bezugs- und Absatzwege, ihre Funktion und Bedeutung, c)Preisbildung bei unterschiedlichen Marktbedingungen, d)Stellung des Betriebes im Wettbewerb, e)für Markt und Absatz bedeutsame Behörden und Organisationen; Nachfrage und ihre Bestimmungsgründe, Bezugs- und Absatzwege, ihre Funktion und Bedeutung, Preisbildung bei unterschiedlichen Marktbedingungen, Stellung des Betriebes im Wettbewerb, für Markt und Absatz bedeutsame Behörden und Organisationen;
+1. Markt und Absatz von gartenbaulichen Produkten und von Gartenbedarfsartikeln:
 
-2. Betrieb und Rechnungswesen:a)Betriebsstruktur und -funktionen, b)Kosten und Preise, Kalkulation, c)Kassenführung, Zahlungsverkehr, Belegwesen, d)Einsatz elektronischer Datenverarbeitung im Verkauf, e)gesetzliche Regelungen für Warenlieferungen und Verkauf, insbesondere Vertragsrecht und Wettbewerbsrecht; Betriebsstruktur und -funktionen, Kosten und Preise, Kalkulation, Kassenführung, Zahlungsverkehr, Belegwesen, Einsatz elektronischer Datenverarbeitung im Verkauf, gesetzliche Regelungen für Warenlieferungen und Verkauf, insbesondere Vertragsrecht und Wettbewerbsrecht;
+a) Nachfrage und ihre Bestimmungsgründe,
 
-3. Warenbeschaffung:a)Informationsquellen für die Warenbeschaffung, b)Form von Angeboten, c)Einkaufskonditionen einschließlich Bezugsnebenkosten und Liefertermine, d)Bestellverfahren und Umgang mit Lieferanten; Informationsquellen für die Warenbeschaffung, Form von Angeboten, Einkaufskonditionen einschließlich Bezugsnebenkosten und Liefertermine, Bestellverfahren und Umgang mit Lieferanten;
+b) Bezugs- und Absatzwege, ihre Funktion und Bedeutung,
 
-4. Personalwesen:a)verfassungsrechtliche Grundlagen, b)Arbeits- und Sozialrecht, c)Betrieb als Sozialgefüge, d)Arbeitsschutz und Unfallverhütung; verfassungsrechtliche Grundlagen, Arbeits- und Sozialrecht, Betrieb als Sozialgefüge, Arbeitsschutz und Unfallverhütung;
+c) Preisbildung bei unterschiedlichen Marktbedingungen,
 
-5. Umweltschutz im Betrieb:a)betriebsbedingte Umweltbelastungen, b)umweltgerechter Einsatz von Maschinen und Geräten, c)umweltschonende Verfahren sowie rationelle Material- und Energieverwendung, d)Abfallvermeidung, -trennung und sachgerechte Entsorgung, e)umweltbezogene Rechtsvorschriften, insbesondere für die Bereiche Artenschutz, Pflanzenschutz sowie Verpackung und Abfallbeseitigung. betriebsbedingte Umweltbelastungen, umweltgerechter Einsatz von Maschinen und Geräten, umweltschonende Verfahren sowie rationelle Material- und Energieverwendung, Abfallvermeidung, -trennung und sachgerechte Entsorgung, umweltbezogene Rechtsvorschriften, insbesondere für die Bereiche Artenschutz, Pflanzenschutz sowie Verpackung und Abfallbeseitigung.
+d) Stellung des Betriebes im Wettbewerb,
+
+e) für Markt und Absatz bedeutsame Behörden und Organisationen;
+
+2. Betrieb und Rechnungswesen:
+
+a) Betriebsstruktur und -funktionen,
+
+b) Kosten und Preise, Kalkulation,
+
+c) Kassenführung, Zahlungsverkehr, Belegwesen,
+
+d) Einsatz elektronischer Datenverarbeitung im Verkauf,
+
+e) gesetzliche Regelungen für Warenlieferungen und Verkauf, insbesondere Vertragsrecht und Wettbewerbsrecht;
+
+3. Warenbeschaffung:
+
+a) Informationsquellen für die Warenbeschaffung,
+
+b) Form von Angeboten,
+
+c) Einkaufskonditionen einschließlich Bezugsnebenkosten und Liefertermine,
+
+d) Bestellverfahren und Umgang mit Lieferanten;
+
+4. Personalwesen:
+
+a) verfassungsrechtliche Grundlagen,
+
+b) Arbeits- und Sozialrecht,
+
+c) Betrieb als Sozialgefüge,
+
+d) Arbeitsschutz und Unfallverhütung;
+
+5. Umweltschutz im Betrieb:
+
+a) betriebsbedingte Umweltbelastungen,
+
+b) umweltgerechter Einsatz von Maschinen und Geräten,
+
+c) umweltschonende Verfahren sowie rationelle Material- und Energieverwendung,
+
+d) Abfallvermeidung, -trennung und sachgerechte Entsorgung,
+
+e) umweltbezogene Rechtsvorschriften, insbesondere für die Bereiche Artenschutz, Pflanzenschutz sowie Verpackung und Abfallbeseitigung.
 
 (3) Die Prüfung umfaßt eine praxisbezogene Aufgabe nach Absatz 4 und eine schriftliche Prüfung nach Absatz 5.
 

@@ -21,6 +21,8 @@ Auf Grund
 
 – des § 52b Absatz 7 der Finanzgerichtsordnung, der durch Artikel 31 Nummer 2 Buchstabe b des Gesetzes vom 12. Juli 2024 (BGBl. 2024 I Nr. 234) eingefügt worden ist,
 
+verordnet die Bundesregierung:
+
 ### § 1 — Anwendungsbereich
 
 Diese Verordnung ist in zivil-, arbeits-, verwaltungs-, sozial- und finanzgerichtlichen Verfahren sowie in Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit anzuwenden auf die Übermittlung elektronischer Akten von
@@ -28,6 +30,8 @@ Diese Verordnung ist in zivil-, arbeits-, verwaltungs-, sozial- und finanzgerich
 1. Behörden und
 
 2. juristischen Personen des öffentlichen Rechts einschließlich der von diesen zur Erfüllung ihrer öffentlichen Aufgaben gebildeten Zusammenschlüsse
+
+an die Gerichte. Besondere Verordnungen über die Standards für die Übermittlung elektronischer Akten gehen dieser Verordnung vor.
 
 ### § 2 — Übermittlung elektronischer Akten
 
@@ -58,6 +62,8 @@ Diese Verordnung ist in zivil-, arbeits-, verwaltungs-, sozial- und finanzgerich
 1. zu befürchten ist, dass inhaltstragende Informationen der Datei, die im ursprünglichen Datei-Format vorhanden sind, aufgrund der Übertragung in das Dateiformat PDF nicht sichtbar oder nicht enthalten sind, oder wenn durch den Formattransfer sonstige Qualitätsverluste zu befürchten sind oder
 
 2. dies zur besseren Bearbeitbarkeit oder Lesbarkeit durch das Gericht erforderlich ist.
+
+Ungeachtet der in Satz 1 genannten Voraussetzungen ist auf Anforderung des Gerichts die Datei im ursprünglichen Format zu übermitteln.
 
 (3) Dokumente der elektronischen Akte, die nicht in das Dateiformat PDF übertragen werden können, sind im ursprünglichen Dateiformat zu übermitteln.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** DtGrJWAbkV
 **Ausfertigungsdatum:** 2019-11-30
-**Stand:** Die V tritt gem. Art. 2 Abs. 2 an dem Tag außer Kraft, an dem das Abkommen nach seinem Artikel 14 für die Bundesrepublik Deutschland außer Kraft tritt
+**Hinweis:** Die V tritt gem. Art. 2 Abs. 2 an dem Tag außer Kraft, an dem das Abkommen nach seinem Artikel 14 für die Bundesrepublik Deutschland außer Kraft tritt; V gem. Art. 2 Abs. 1 iVm Bek. v. 1.4.2021 II 318 am 12.1.2021 in Kraft getreten
 
 ---
 

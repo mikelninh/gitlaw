@@ -2,7 +2,8 @@
 
 **Abkürzung:** VKFV
 **Ausfertigungsdatum:** 2011-08-02
-**Stand:** Neugefasst durch Bek. v. 19.3.2019 I 378
+**Stand:** Zuletzt geändert durch Art. 1 V v. 28.11.2024 I Nr. 376
+**Hinweis:** Neugefasst durch Bek. v. 19.3.2019 I 378
 
 ---
 
@@ -30,13 +31,15 @@ Eingliederungsleistungen sind Leistungen an erwerbsfähige Leistungsberechtigte 
 
 (1) Das Vollzeitäquivalent bildet den Umfang der Tätigkeit einer Beschäftigten oder eines Beschäftigten in der gemeinsamen Einrichtung innerhalb eines Haushaltsjahres, ohne Berücksichtigung der im Wege der Amtshilfe oder Arbeitnehmerüberlassung Beschäftigten, ab. Für eine Beschäftigte oder einen Beschäftigten, dessen regelmäßige wöchentliche Arbeitszeit der einer oder eines vergleichbaren Vollzeitbeschäftigten entspricht und der im gesamten Haushaltsjahr ausschließlich in der gemeinsamen Einrichtung tätig ist, hat das Vollzeitäquivalent einen Wert von eins.
 
-(2) Bei anteiliger Beschäftigung errechnet sich das Vollzeitäquivalent je Beschäftigtem aus dem Anteil Das Vollzeitäquivalent ist auf die vierte Nachkommastelle zu runden.
+(2) Bei anteiliger Beschäftigung errechnet sich das Vollzeitäquivalent je Beschäftigtem aus dem Anteil
 
-1.
+1. der ermäßigten wöchentlichen Arbeitszeit der oder des Beschäftigten an der regelmäßigen wöchentlichen Arbeitszeit einer oder eines vergleichbaren Vollzeitbeschäftigten,
 
-2.
+2. der vertraglich vereinbarten oder vom Dienstherrn festgesetzten Beschäftigungsmonate am Haushaltsjahr und
 
-3.
+3. der Arbeitszeit zur Wahrnehmung von Aufgaben in der gemeinsamen Einrichtung an der gesamten regelmäßigen Arbeitszeit der Beschäftigten oder des Beschäftigten im Haushaltsjahr.
+
+Das Vollzeitäquivalent ist auf die vierte Nachkommastelle zu runden.
 
 ### § 5 — Personalkosten
 
@@ -44,37 +47,37 @@ Eingliederungsleistungen sind Leistungen an erwerbsfähige Leistungsberechtigte 
 
 (2) Bezüge sind alle nach besoldungsrechtlichen und tarifvertraglichen sowie vergleichbaren außertariflichen Regelungen laufend gezahlten Besoldungen und Entgelte an Beamtinnen und Beamte sowie Arbeitnehmerinnen und Arbeitnehmer. Dazu gehören insbesondere:
 
-1.
+1. das Grundgehalt,
 
-2.
+2. der Familienzuschlag,
 
-3.
+3. die Zulagen und Sonderzahlungen,
 
-4.
+4. die Vergütungen,
 
-5.
+5. die vermögenswirksamen Leistungen,
 
-6.
+6. die leistungsorientierte Bezahlung sowie
 
-7.
+7. die Arbeitgeberanteile zur Sozialversicherung und Zusatzversorgung.
 
 ### § 6 — Personalnebenkosten
 
 Personalnebenkosten sind die über die Personalkosten hinausgehenden Aufwendungen für aktive Beamtinnen und Beamte sowie für Arbeitnehmerinnen und Arbeitnehmer, insbesondere für
 
-1.
+1. die Beihilfen und Beihilfeumlagen,
 
-2.
+2. die Fürsorgeleistungen,
 
-3.
+3. die Unterstützungen,
 
-4.
+4. die Beiträge zu Unfallkassen,
 
-5.
+5. das Trennungsgeld,
 
-6.
+6. die Fahrkostenzuschüsse sowie
 
-7.
+7. die Umzugskostenvergütungen.
 
 ### § 7 — Versorgungsaufwendungen für Beamtinnen und Beamte
 
@@ -96,19 +99,19 @@ Kosten der Nachwuchskräfte sind Aufwendungen für Personen, die im Rahmen ihrer
 
 (3) Laufende Sachkosten sind insbesondere Aufwendungen für
 
-1.
+1. den Büro- und Geschäftsbedarf sowie Verbrauchsmittel,
 
-2.
+2. die dezentrale Informationstechnik und Kommunikation,
 
-3.
+3. die Geräte sowie Ausstattungs- und Ausrüstungsgegenstände,
 
-4.
+4. die Unterhaltung von Grundstücken und baulichen Anlagen,
 
-5.
+5. die Bewirtschaftung der Grundstücke, Gebäude und Räume,
 
-6.
+6. die Dienstreisen und die Beschaffung und Haltung von Kraftfahrzeugen sowie
 
-7.
+7. die Dienst- und Schutzkleidung.
 
 (4) Sonstige Sachgemeinkosten sind die Kapitalkosten für die Büroausstattung und deren Unterhaltung, Aufwendungen für Investitionen für den Ersatz und die Neuanschaffung von beweglichen Sachen sowie Aufwendungen für die Instandhaltung und Instandsetzung.
 
@@ -120,9 +123,9 @@ Kosten der Amtshilfe sind die Aufwendungen für Personal, das in der gemeinsamen
 
 Leistungen Dritter sind
 
-1.
+1. die Wahrnehmung von Aufgaben der gemeinsamen Einrichtung durch die Träger nach § 44b Absatz 4 des Zweiten Buches Sozialgesetzbuch oder
 
-2.
+2. die Erbringung von Dienstleistungen für die gemeinsame Einrichtung durch die Träger oder sonstige Auftragnehmer.
 
 ### § 12 — Zentral verwaltete Verfahren der Informationstechnik
 

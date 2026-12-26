@@ -2,7 +2,8 @@
 
 **Abkürzung:** CoronaImpfV 2021-09
 **Ausfertigungsdatum:** 2021-08-30
-**Stand:** Die V tritt gem. § 17 idF d. Art. 1 Nr. 4 V v. 29.11.2024 I Nr. 380 mit Ablauf des 31.12.2028 außer Kraft
+**Stand:** Zuletzt geändert durch Art. 1 V v. 29.11.2024 I Nr. 380
+**Hinweis:** Die V tritt gem. § 17 idF d. Art. 1 Nr. 4 V v. 29.11.2024 I Nr. 380 mit Ablauf des 31.12.2028 außer Kraft; Die Geltung dieser V ist durch § 17 idF d. Art. 1 Nr. 6 V v. 15.11.2021 BAnz AT 15.11.2021 V1, d. Art. 1 Nr. 9 V v. 16.12.2021 BAnz AT 17.12.2021 V1, d. Art. 1 Nr. 14 V v. 23.5.2022 BAnz AT 24.05.2022 V1, d. Art. 8 Nr. 2 G v. 16.9.2022 I 1454, d. Art. 1 Nr. 12 V v. 29.12.2022 BAnz AT 30.12.2022 V1 u. d. Art. 1 Nr. 4 V v. 29.11.2024 I Nr. 380 über den 31.12.2021 hinaus bis zum Ablauf des 31.12.2028 verlängert worden; Ersetzt V 860-5-73 v. 1.6.2021 BAnz AT 02.06.2021 V2 (CoronaImpfV 2021-06)
 
 ---
 
@@ -68,6 +69,8 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 
 2. vom 1. Januar 2021 bis zum 7. April 2023 zu 50 Prozent aus der Liquiditätsreserve des Gesundheitsfonds.
 
+Die Impfzentren und die mobilen Impfteams sind wirtschaftlich zu betreiben, insbesondere hinsichtlich der Ausstattung mit Personal- und Sachmitteln, der genutzten Räumlichkeiten sowie der Dauer des Betriebs.
+
 (2) Notwendige Kosten nach Absatz 1 Satz 1 sind
 
 1. die Personal- und Sachkosten zur Errichtung, Vorhaltung ab dem 15. Dezember 2020 und zum Betrieb der Impfzentren und der mobilen Impfteams, und der für die Terminvergabe durch die Länder oder durch beauftragte Dritte betriebenen Callcenter,
@@ -79,6 +82,8 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 4. die Kosten für die erstmalige oder nachträgliche Erstellung von COVID-19-Impfzertifikaten im Sinne des § 22a Absatz 5 des Infektionsschutzgesetzes und
 
 5. abweichend von Absatz 3 Nummer 3 die Kosten des Transports von COVID-19-Impfstoffen durch einen von einem Land beauftragten Dritten von einem Abholort des Bundes zu einem Lieferort des Landes ausschließlich zu dem Zweck, die COVID-19-Impfstoffe auf Kosten des Landes weiter zu verteilen.
+
+Kosten des Transports von COVID-19-Impfstoffen nach Satz 1 Nummer 5 sind nur bis zur Höhe der Vergütung nach § 8 Absatz 4 Satz 2 notwendige Kosten nach Absatz 1 Satz 1.
 
 (2a) Abweichend von Absatz 2 sind notwendige Kosten nach Absatz 1 Satz 1 im Zeitraum vom 1. Januar 2023 bis zum 7. April 2023 ausschließlich die zur Beendigung des Betriebs der Impfzentren und der mobilen Impfteams erforderlichen Personal- und Sachkosten.
 
@@ -150,6 +155,14 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 
 3. den sich für das Land ergebenden Gesamtbetrag der Abrechnung nach § 8 Absatz 4 und 5.
 
+Sachliche oder rechnerische Fehler in den nach Satz 1 übermittelten Angaben sind durch das Land in der nächsten Übermittlung zu berichtigen; sachliche oder rechnerische Fehler in den letztmalig übermittelten Angaben sind bis zum 30. November 2024 zu berichtigen. Das Bundesamt für Soziale Sicherung zahlt den in § 7 Absatz 1 Satz 1 festgelegten prozentualen Anteil des nach Satz 1 Nummer 2 übermittelten Gesamtbetrags und den nach Satz 1 Nummer 3 übermittelten Gesamtbetrag aus der Liquiditätsreserve des Gesundheitsfonds an das Land. Das Land kann beim Bundesamt für Soziale Sicherung für jeden Monat oder für jedes Quartal eine Abschlagszahlung in Höhe von bis zu 50 Prozent des voraussichtlichen Gesamtbetrags nach Satz 1 Nummer 2 für den Monat oder für das Quartal beantragen. Übersteigt die Abschlagszahlung den in § 7 Absatz 1 Satz 1 festgelegten prozentualen Anteil an dem sich für den Monat oder das Quartal ergebenden Gesamtbetrag, der nach Satz 1 Nummer 2 durch das Land übermittelt wird, ist der Überschreitungsbetrag durch das Land an die Liquiditätsreserve des Gesundheitsfonds zu zahlen. Die für ein Quartal erstattungsfähigen Kosten nach § 7 Absatz 1 Satz 1 sind von den Ländern bis spätestens zum Ende des vierten auf den Abrechnungszeitraum folgenden Monats gegenüber dem Bundesamt für Soziale Sicherung abzurechnen. Abweichend von Satz 6 sind erstattungsfähige Kosten nach § 7 Absatz 1 Satz 1, die
+
+1. bis zum 30. September 2021 entstanden sind, bis spätestens zum 30. Juni 2022 abzurechnen und
+
+2. vom 1. Oktober 2021 bis zum 31. Dezember 2021 entstanden sind, bis spätestens zum 31. Juli 2022 abzurechnen.
+
+Dabei sind Kosten, die für die Errichtung, die Vorhaltung und den Betrieb von Impfzentren im Zeitraum vom 15. Dezember bis zum 31. Dezember 2020 entstanden sind, separat auszuweisen. Jedes Land kann die in Satz 1 Nummer 1 genannten Angaben erstmalig für ein Impfzentrum oder ein mobiles Impfteam sowie Änderungen von nach Satz 1 Nummer 1 und 2 und Satz 2 übermittelten Angaben bis zum 31. Oktober 2028 an das Bundesamt für Soziale Sicherung übermitteln, soweit die erstmalig übermittelten Angaben oder die Änderungen der bis zu den in den Sätzen 1 und 2 genannten Zeitpunkten übermittelten Angaben aus der Berücksichtigung von erstattungsfähigen Kosten nach § 7 Absatz 1 Satz 1 resultieren, die mittels einer rechtskräftigen gerichtlichen Entscheidung oder eines gerichtlichen Vergleichs belegt werden. Sachliche oder rechnerische Fehler in den nach Satz 9 übermittelten Angaben sind bis zum 30. November 2028 zu berichtigen. Das Bundesamt für Soziale Sicherung zahlt den in § 7 Absatz 1 Satz 1 festgelegten prozentualen Anteil der sich aus der Übermittlung nach Satz 9 ergebenden Änderung des in Satz 1 Nummer 2 genannten Gesamtbetrags aus der Liquiditätsreserve des Gesundheitsfonds an das Land. Der Anspruch nach § 7 ist nach Ablauf der Fristen nach den Sätzen 6, 7 und 9 ausgeschlossen.
+
 (1a) Abweichend von Absatz 1 Satz 12 kann die Abrechnung von erstattungsfähigen Kosten nach § 7 Absatz 1 Satz 1 auch nach Ablauf der Frist nach Satz 6 oder Satz 7 erfolgen, wenn
 
 1. eine Abrechnung der für ein Quartal erstattungsfähigen Kosten nach § 7 Absatz 1 Satz 1 gegenüber dem Bundesamt für Soziale Sicherung innerhalb der maßgeblichen Frist nach Satz 6 oder Satz 7 erfolgt ist,
@@ -158,6 +171,8 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 
 3. das Land bei dieser Abrechnung die geschätzte Höhe des Betrags, der nicht fristgemäß abgerechnet werden kann, mitgeteilt hat.
 
+Erfolgt die vollständige Abrechnung nicht bis zum 30. November 2024, ist der Anspruch nach § 7 ausgeschlossen; dies gilt nicht für erstattungsfähige Kosten nach § 7 Absatz 1 Satz 1, aus deren Berücksichtigung eine Übermittlung nach Absatz 1 Satz 9 resultiert.
+
 (2) An das Bundesamt für Soziale Sicherung übermittelt
 
 1. jede Kassenärztliche Vereinigung monatlich oder quartalsweise, letztmalig bis zum 15. Oktober 2023, den Betrag, der sich aus der Abrechnung nach § 6 Absatz 6 Satz 1 in Verbindung mit § 6 Absatz 1 bis 5 jeweils ergibt,
@@ -165,6 +180,16 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 2. jedes Rechenzentrum im Sinne von § 300 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch monatlich, letztmalig bis zum 15. Oktober 2023, den sich für die Apotheken, die das Rechenzentrum in Anspruch nehmen, ergebenden Gesamtbetrag der Abrechnungen nach § 10 Absatz 1 Satz 1 und
 
 3. jede Kassenzahnärztliche Vereinigung monatlich oder quartalsweise, letztmalig bis zum 15. Oktober 2023, den Betrag, der sich aus der Abrechnung nach § 6 Absatz 7 in Verbindung mit § 6 Absatz 1 und 3 ergibt.
+
+Sachliche oder rechnerische Fehler in den nach Satz 1 übermittelten Beträgen sind durch die jeweilige Kassenärztliche Vereinigung, durch das jeweilige Rechenzentrum und durch die jeweilige Kassenzahnärztliche Vereinigung in der nächsten Übermittlung zu berichtigen; sachliche oder rechnerische Fehler in den letztmalig übermittelten Beträgen sind bis zum 15. November 2023 zu berichtigen. Jede Kassenärztliche Vereinigung, jedes Rechenzentrum im Sinne von § 300 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch und jede Kassenzahnärztliche Vereinigung kann Änderungen von nach den Sätzen 1 und 2 übermittelten Angaben bis zum 31. Oktober 2028 an das Bundesamt für Soziale Sicherung übermitteln, soweit diese Änderungen der bis zu den in den Sätzen 1 und 2 genannten Zeitpunkten übermittelten Angaben aus der Berücksichtigung von Beträgen resultieren, die mittels einer rechtskräftigen gerichtlichen Entscheidung oder eines gerichtlichen Vergleichs belegt werden. Sachliche oder rechnerische Fehler in den nach Satz 3 übermittelten Angaben sind bis zum 30. November 2028 zu berichtigen. Das Bundesamt für Soziale Sicherung zahlt aus der Liquiditätsreserve des Gesundheitsfonds soweit sich die jeweiligen Beträge aus der Abrechnung von Leistungen ergeben, die bis zum 31. Dezember 2022 erbracht wurden, 100 Prozent und soweit sich die jeweiligen Beträge aus der Abrechnung von Leistungen ergeben, die ab dem 1. Januar 2023 erbracht wurden, 93 Prozent
+
+1. der nach Satz 1 Nummer 1 und Satz 3 durch eine Kassenärztliche Vereinigung übermittelten Beträge an die jeweilige Kassenärztliche Vereinigung,
+
+2. der nach Satz 1 Nummer 2 und Satz 3 durch ein Rechenzentrum im Sinne von § 300 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch übermittelten Beträge an das jeweilige Rechenzentrum und
+
+3. der nach Satz 1 Nummer 3 und Satz 3 durch eine Kassenzahnärztliche Vereinigung übermittelten Beträge an die jeweilige Kassenzahnärztliche Vereinigung.
+
+Die Rechenzentren leiten den sich aus der Abrechnung nach § 10 Absatz 1 Satz 1 ergebenden Betrag an die Apotheken weiter. Bei der Übermittlung nach Satz 1 sind Beträge, die sich aus der Abrechnung von Leistungen nach § 6 Absatz 1 bis 5 ergeben, die ab dem 1. Januar 2023 erbracht wurden, separat auszuweisen.
 
 (3) Die Kassenärztliche Bundesvereinigung übermittelt quartalsweise, letztmalig bis zum 31. Juli 2023, den Betrag der nach § 5 Absatz 2 erstattungsfähigen Kosten an das Bundesamt für Soziale Sicherung. Sachliche oder rechnerische Fehler in dem nach Satz 1 übermittelten Betrag sind durch die Kassenärztliche Bundesvereinigung in der nächsten Übermittlung zu berichtigen; sachliche oder rechnerische Fehler in dem letztmalig übermittelten Betrag sind bis zum 31. August 2023 zu berichtigen. Das Bundesamt für Soziale Sicherung zahlt den Betrag aus der Liquiditätsreserve des Gesundheitsfonds an die Kassenärztliche Bundesvereinigung. Bei der Übermittlung nach Satz 1 sind erstattungsfähige Kosten nach § 5 Absatz 2, die bis zum 31. Dezember 2020 entstanden sind, und erstattungsfähige Kosten nach § 5 Absatz 2, die ab dem 1. Januar 2023 entstanden sind, jeweils separat auszuweisen.
 
@@ -192,6 +217,8 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 
 2. den nach § 11 Absatz 3 Satz 3 der Coronavirus-Impfverordnung vom 10. März 2021 (BAnz AT 11.03.2021 V1) an die Kassenärztliche Bundesvereinigung gezahlten Betrag, abzüglich der Beträge nach § 11 Absatz 3 Satz 4.
 
+Der Bund erstattet die Beträge an die Liquiditätsreserve des Gesundheitsfonds innerhalb von einer Woche nach der Übermittlung der in Satz 1 genannten Beträge. Das Bundesamt für Soziale Sicherung kann für den Zweck der Übermittlung nach Satz 1 die Verfahrensbestimmung nach § 11 Absatz 4 anpassen.
+
 ### § 13 — Verfahren für die Zahlung von den privaten Krankenversicherungsunternehmen
 
 (1) Jedes Land übermittelt monatlich oder quartalsweise die folgenden Angaben an den Verband der Privaten Krankenversicherung e. V., sofern in dem jeweiligen Zeitraum entstandene Kosten gemäß § 7 Absatz 1 Satz 1 Nummer 1 von den privaten Krankenversicherungsunternehmen anteilig zu erstatten sind:
@@ -199,6 +226,8 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 1. den sich für jedes Impfzentrum einschließlich der angegliederten mobilen Impfteams und für jedes nicht an ein Impfzentrum angegliederte mobile Impfteam ergebenden Gesamtbetrag der erstattungsfähigen Kosten nach § 7 Absatz 1 Satz 1 Nummer 1 einschließlich der Kennnummer des Impfzentrums oder des mobilen Impfteams und des Landkreises, in dem sich das Impfzentrum befindet oder das mobile Impfteam tätig ist, differenziert nach Sach- und Personalkosten, und
 
 2. den sich für das Land ergebenden Gesamtbetrag nach Nummer 1.
+
+Sachliche oder rechnerische Fehler in den nach Satz 1 übermittelten Angaben sind durch das Land in der nächsten Übermittlung zu berichtigen. Der Verband der Privaten Krankenversicherung e. V. zahlt 3,5 Prozent des nach Satz 1 Nummer 2 übermittelten Gesamtbetrages innerhalb von vier Wochen an das jeweilige Land.
 
 (2) Die Länder übermitteln die Angaben nach Absatz 1 Satz 1 und 2 an den Verband der Privaten Krankenversicherung e. V. in der vom Bundesamt für Soziale Sicherung nach § 11 Absatz 4 Satz 1 bestimmten Form.
 
@@ -209,6 +238,16 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des
 2. jedes Rechenzentrum im Sinne von § 300 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch monatlich, letztmalig bis zum 15. Oktober 2023, den sich für die Apotheken, die das Rechenzentrum in Anspruch nehmen, ergebenden Gesamtbetrag der Abrechnungen nach § 10 Absatz 1 Satz 1 und
 
 3. jede Kassenzahnärztliche Vereinigung monatlich oder quartalsweise, letztmalig bis zum 15. Oktober 2023, den Betrag, der sich aus der Abrechnung nach § 6 Absatz 7 in Verbindung mit § 6 Absatz 1 und 3 ergibt.
+
+Sachliche oder rechnerische Fehler in den nach Satz 1 übermittelten Beträgen sind durch die jeweilige Kassenärztliche Vereinigung, durch das jeweilige Rechenzentrum und durch die jeweilige Kassenzahnärztliche Vereinigung in der nächsten Übermittlung zu berichtigen; sachliche oder rechnerische Fehler in den letztmalig übermittelten Beträgen sind bis zum 15. November 2023 zu berichtigen. Jede Kassenärztliche Vereinigung, jedes Rechenzentrum im Sinne von § 300 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch und jede Kassenzahnärztliche Vereinigung kann Änderungen von nach den Sätzen 1 und 2 übermittelten Angaben bis zum 31. Oktober 2028 an den Verband der Privaten Krankenversicherung e.V. übermitteln, soweit diese Änderungen der bis zu den in den Sätzen 1 und 2 genannten Zeitpunkten übermittelten Angaben aus der Berücksichtigung von Beträgen resultieren, die mittels einer rechtskräftigen gerichtlichen Entscheidung oder eines gerichtlichen Vergleichs belegt werden. Sachliche oder rechnerische Fehler in den nach Satz 3 übermittelten Angaben sind bis zum 30. November 2028 zu berichtigen. Der Verband der Privaten Krankenversicherung e. V. zahlt 7 Prozent
+
+1. der nach Satz 1 Nummer 1 und Satz 3 durch eine Kassenärztliche Vereinigung übermittelten Beträge an die jeweilige Kassenärztliche Vereinigung,
+
+2. der nach Satz 1 Nummer 2 und Satz 3 durch ein Rechenzentrum im Sinne von § 300 Absatz 2 Satz 1 des Fünften Buches Sozialgesetzbuch übermittelten Beträge an das jeweilige Rechenzentrum und
+
+3. der nach Satz 1 Nummer 3 und Satz 3 durch eine Kassenzahnärztliche Vereinigung übermittelten Beträge an die jeweilige Kassenzahnärztliche Vereinigung.
+
+Die Rechenzentren leiten den sich aus der Abrechnung nach § 10 Absatz 1 Satz 1 ergebenden Betrag an die Apotheken weiter.
 
 (3) Die privaten Krankenversicherungsunternehmen zahlen die sich nach Absatz 1 Satz 3 und Absatz 2a Satz 5 ergebenden Beträge an den Verband der Privaten Krankenversicherung e. V. Der Verband der Privaten Krankenversicherung e. V. bestimmt das Nähere zur Zahlung dieser Beträge der privaten Krankenversicherungsunternehmen.
 

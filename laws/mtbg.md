@@ -3,6 +3,7 @@
 **Abkürzung:** MTBG
 **Ausfertigungsdatum:** 2021-02-24
 **Stand:** Geändert durch Art. 7 G v. 12.12.2023 I Nr. 359
+**Hinweis:** Ersetzt G 2124-18 v. 2.8.1993 I 1402 (MTAG 1993)
 
 ---
 
@@ -21,6 +22,8 @@
 3. „Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oder
 
 4. „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“
+
+führen will, bedarf der Erlaubnis.
 
 (2) Die jeweilige Erlaubnis wird auf Antrag erteilt, wenn die antragstellende Person
 
@@ -82,6 +85,8 @@
 
 2. Vorbereitung und Aufbereitung von histologischen, zytologischen und weiteren morphologischen Präparaten zur Prüfung für die ärztliche Diagnostik einschließlich Plausibilitätskontrolle und Qualitätssicherung.
 
+Ausgenommen von den in Satz 1 genannten Tätigkeiten sind einfach zu handhabende quantitative und qualitative Laboranalysen sowie entsprechende Untersuchungen von Körperflüssigkeiten und Ausscheidungen.
+
 (2) Die folgenden Tätigkeiten dürfen auf dem Gebiet der Humanmedizin nur von Medizinischen Technologinnen für Radiologie und Medizinischen Technologen für Radiologie ausgeübt werden:
 
 1. technische Durchführung und Beurteilung der Qualität der Ergebnisse der radiologischen Diagnostik und anderer bildgebender Verfahren einschließlich Qualitätssicherung sowie Verabreichung von Pharmaka für die bildgebenden Verfahren nach ärztlicher Anordnung,
@@ -92,11 +97,15 @@
 
 4. Durchführung physikalisch-technischer Aufgaben in der Dosimetrie und im Strahlenschutz in der radiologischen Diagnostik, in der Strahlentherapie und in der Nuklearmedizin sowie Auswertung und Beurteilung der Messergebnisse.
 
+Das Strahlenschutzgesetz und die auf dessen Grundlage erlassenen Rechtsverordnungen bleiben unberührt.
+
 (3) Die folgenden Tätigkeiten dürfen auf dem Gebiet der Humanmedizin nur von Medizinischen Technologinnen für Funktionsdiagnostik und Medizinischen Technologen für Funktionsdiagnostik ausgeübt werden:
 
 1. Durchführung funktionsdiagnostischer Untersuchungen in der Kardiologie, in der Angiologie, in der Pneumologie, in der Hals-Nasen-Ohren-Heilkunde und in der Neurologie einschließlich Plausibilitätskontrolle und Qualitätssicherung,
 
 2. Durchführung der Vorbefundung zu den jeweiligen funktionsdiagnostischen Untersuchungen.
+
+Ausgenommen von den in Satz 1 genannten Tätigkeiten sind einfache vor- oder nachbereitende Tätigkeiten und einfache Funktionsprüfungen.
 
 (4) Die folgenden Tätigkeiten dürfen auf dem Gebiet der Veterinärmedizin nur von Medizinischen Technologinnen für Veterinärmedizin und Medizinischen Technologen für Veterinärmedizin ausgeübt werden:
 
@@ -107,6 +116,8 @@
 3. Vorbereitung und Aufbereitung von histologischen, zytologischen und weiteren morphologischen Präparaten für die tierärztliche Diagnostik einschließlich Plausibilitätskontrolle und Qualitätssicherung,
 
 4. Durchführung von Untersuchungen in der Spermatologie einschließlich Plausibilitätskontrolle, Validierung und Qualitätssicherung.
+
+Ausgenommen von den in Satz 1 genannten Tätigkeiten sind einfach zu handhabende quantitative und qualitative Laboranalysen sowie entsprechende Untersuchungen von Körperflüssigkeiten und Ausscheidungen.
 
 (5) Tätigkeiten, deren Ergebnisse der Erkennung einer Krankheit und der Beurteilung ihres Verlaufs dienen, dürfen von den in den Absätzen 1 bis 4 genannten Personen nur auf ärztliche, zahnärztliche oder tierärztliche Anforderung oder auf Anforderung einer Heilpraktikerin oder eines Heilpraktikers ausgeübt werden.
 
@@ -256,6 +267,8 @@ Auf die Ausbildung und das Ausbildungsverhältnis nach diesem Gesetz findet das 
 
 4. die Qualität der jeweiligen Analyseprozesse und -ergebnisse sicherzustellen.
 
+Die in Satz 1 genannten Kompetenzen sind insbesondere in der Lebensmitteltechnologie und in der Spermatologie zu vermitteln.
+
 (2) Die Auszubildenden zur Medizinischen Technologin für Veterinärmedizin und zum Medizinischen Technologen für Veterinärmedizin sind weiterhin zu befähigen, insbesondere die folgenden übergreifenden fachlichen, methodischen, personalen und sozialen Kompetenzen anzuwenden:
 
 1. interdisziplinäre und interprofessionelle Zusammenarbeit und Kommunikation,
@@ -304,7 +317,11 @@ Auf die Ausbildung und das Ausbildungsverhältnis nach diesem Gesetz findet das 
 
 Die Ausbildung darf nur absolvieren, wer
 
-1. mindestens einen der folgenden Abschlüsse besitzt: a)den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oderb)einen Hauptschulabschluss oder eine gleichwertige Schulbildung und eine erfolgreich abgeschlossene Berufsausbildung in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist, den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oder einen Hauptschulabschluss oder eine gleichwertige Schulbildung und eine erfolgreich abgeschlossene Berufsausbildung in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist,
+1. mindestens einen der folgenden Abschlüsse besitzt:
+
+a) den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oder
+
+b) einen Hauptschulabschluss oder eine gleichwertige Schulbildung und eine erfolgreich abgeschlossene Berufsausbildung in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist,
 
 2. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Absolvierung der Ausbildung ergibt,
 
@@ -320,6 +337,8 @@ Die Ausbildung darf nur absolvieren, wer
 
 2. erfolgreich abgeschlossene Teile einer Ausbildung
 
+im Umfang ihrer Gleichwertigkeit auf die Dauer der Ausbildung anrechnen.
+
 (2) Die Anrechnung kann die Ausbildung um bis zu zwei Drittel der Dauer der Ausbildung nach § 13 Absatz 2 verkürzen.
 
 (3) Durch die Anrechnung darf nicht gefährdet werden, dass die auszubildende Person das allgemeine und berufsspezifische Ausbildungsziel erreicht.
@@ -330,9 +349,15 @@ Die Ausbildung darf nur absolvieren, wer
 
 1. Urlaub, einschließlich Bildungsurlaub,
 
-2. Fehlzeiten wegen Krankheit oder aus anderen, von der auszubildenden Person nicht zu vertretenden Gründen a)bis zu 10 Prozent der Stunden des theoretischen und praktischen Unterrichts sowieb)bis zu 10 Prozent der Stunden der praktischen Ausbildung und bis zu 10 Prozent der Stunden des theoretischen und praktischen Unterrichts sowie bis zu 10 Prozent der Stunden der praktischen Ausbildung und
+2. Fehlzeiten wegen Krankheit oder aus anderen, von der auszubildenden Person nicht zu vertretenden Gründen
+
+a) bis zu 10 Prozent der Stunden des theoretischen und praktischen Unterrichts sowie
+
+b) bis zu 10 Prozent der Stunden der praktischen Ausbildung und
 
 3. Fehlzeiten aufgrund mutterschutzrechtlicher Beschäftigungsverbote.
+
+Die Anrechnung von Fehlzeiten aufgrund mutterschutzrechtlicher Beschäftigungsverbote und von Fehlzeiten nach Satz 1 Nummer 2 darf die Gesamtdauer von 18 Wochen nicht überschreiten.
 
 (2) Auf Antrag der auszubildenden Person kann die zuständige Behörde auch über Absatz 1 hinausgehende Fehlzeiten berücksichtigen, wenn
 
@@ -377,6 +402,10 @@ Die Ausbildung darf nur absolvieren, wer
 1. Krankenhäusern, die zur Versorgung nach § 108 des Fünften Buches Sozialgesetzbuch zugelassen sind, und
 
 2. ambulanten Einrichtungen.
+
+Die Ausbildung in der veterinärmedizinischen Technologie kann darüber hinaus in hierfür geeigneten Einrichtungen stattfinden.
+
+(2) Die praktische Ausbildung darf nur in Krankenhäusern und Einrichtungen durchgeführt werden, die sicherstellen, dass während der praktischen Ausbildung in dem jeweiligen Beruf eine Anleitung der Auszubildenden durch eine praxisanleitende Person im Umfang von mindestens 15 Prozent der zu absolvierenden Stundenzahl erfolgt. Abweichend von Satz 1 können die Länder bis zum 31. Dezember 2030 in dem jeweiligen Beruf einen geringeren Umfang für eine Anleitung der Auszubildenden durch eine praxisanleitende Person vorsehen, jedoch nicht unter 10 Prozent der zu absolvierenden Stundenzahl.
 
 (3) Die Geeignetheit von Krankenhäusern und Einrichtungen für die Durchführung der praktischen Ausbildung bestimmt sich nach den jeweiligen landesrechtlichen Regelungen.
 
@@ -638,7 +667,17 @@ Auf Antrag ist der antragstellenden Person ein gesonderter Bescheid über die Fe
 
 (3) Eine Berufsqualifikation ist mit einer der in diesem Gesetz geregelten Berufsqualifikationen gleichwertig, wenn
 
-1. sie sich nicht wesentlich unterscheidet von der jeweiligen in diesem Gesetz geregelten Berufsqualifikation a)„Medizinische Technologin für Laboratoriumsanalytik“ oder „Medizinischer Technologe für Laboratoriumsanalytik“,b)„Medizinische Technologin für Radiologie“ oder „Medizinischer Technologe für Radiologie“,c)„Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oderd)„Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“oder „Medizinische Technologin für Laboratoriumsanalytik“ oder „Medizinischer Technologe für Laboratoriumsanalytik“, „Medizinische Technologin für Radiologie“ oder „Medizinischer Technologe für Radiologie“, „Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oder „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“
+1. sie sich nicht wesentlich unterscheidet von der jeweiligen in diesem Gesetz geregelten Berufsqualifikation
+
+a) „Medizinische Technologin für Laboratoriumsanalytik“ oder „Medizinischer Technologe für Laboratoriumsanalytik“,
+
+b) „Medizinische Technologin für Radiologie“ oder „Medizinischer Technologe für Radiologie“,
+
+c) „Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oder
+
+d) „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“
+
+oder
 
 2. wesentliche Unterschiede vollständig durch den Nachweis von Kenntnissen, Fähigkeiten und Kompetenzen nach § 48 ausgeglichen werden.
 
@@ -660,6 +699,8 @@ Auf Antrag ist der antragstellenden Person ein gesonderter Bescheid über die Fe
 
 2. durch lebenslanges Lernen.
 
+Die nach Satz 1 Nummer 2 erworbenen Kenntnisse, Fähigkeiten und Kompetenzen werden nur anerkannt, wenn sie von einer dafür im jeweiligen Staat zuständigen Stelle formal als gültig anerkannt worden sind.
+
 (2) Nicht entscheidend ist, in welchem Staat die Kenntnisse, Fähigkeiten und Kompetenzen erworben worden sind.
 
 ### § 49 — Anpassungsmaßnahmen
@@ -676,11 +717,31 @@ Auf Antrag ist der antragstellenden Person ein gesonderter Bescheid über die Fe
 
 2. ein Jahr lang Vollzeit oder während einer entsprechenden Gesamtdauer in Teilzeit einen der in diesem Gesetz geregelten Berufe in den vergangenen zehn Jahren in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat, in dem dieser Beruf nicht reglementiert ist, ausgeübt hat und einen oder mehrere Ausbildungsnachweise aus einem anderen Mitgliedstaat, einem anderen Vertragsstaat oder einem gleichgestellten Staat, in dem dieser Beruf nicht reglementiert ist, vorlegt,
 
-3. einen Ausbildungsnachweis vorlegt, a)der in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist,b)der bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist undc)dem eine Bescheinigung beigefügt ist, dass die antragstellende Person im Hoheitsgebiet des den Ausbildungsnachweis anerkennenden Staates drei Jahre in dem Beruf, für den die Anerkennung angestrebt wird, tätig war, der in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist, der bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist und dem eine Bescheinigung beigefügt ist, dass die antragstellende Person im Hoheitsgebiet des den Ausbildungsnachweis anerkennenden Staates drei Jahre in dem Beruf, für den die Anerkennung angestrebt wird, tätig war,
+3. einen Ausbildungsnachweis vorlegt,
 
-4. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen vorlegt, die a)von einer zuständigen Behörde in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat ausgestellt worden sind,b)den erfolgreichen Abschluss einer in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen undc)von diesem Staat als gleichwertig anerkannt werden und in Bezug auf die Aufnahme oder Ausübung des Berufs, für den die Anerkennung angestrebt wird, dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten,oder von einer zuständigen Behörde in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat ausgestellt worden sind, den erfolgreichen Abschluss einer in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen und von diesem Staat als gleichwertig anerkannt werden und in Bezug auf die Aufnahme oder Ausübung des Berufs, für den die Anerkennung angestrebt wird, dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten,
+a) der in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist,
 
-5. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen vorlegt, die a)von einer zuständigen Behörde in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat ausgestellt worden sind,b)den erfolgreichen Abschluss einer in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen undc)zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften des Herkunftsstaates für die Aufnahme oder Ausübung des Berufs, für den die Anerkennung angestrebt wird, entsprechen, jedoch erworbene Rechte gemäß diesen Vorschriften verleihen. von einer zuständigen Behörde in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat ausgestellt worden sind, den erfolgreichen Abschluss einer in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen und zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften des Herkunftsstaates für die Aufnahme oder Ausübung des Berufs, für den die Anerkennung angestrebt wird, entsprechen, jedoch erworbene Rechte gemäß diesen Vorschriften verleihen.
+b) der bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist und
+
+c) dem eine Bescheinigung beigefügt ist, dass die antragstellende Person im Hoheitsgebiet des den Ausbildungsnachweis anerkennenden Staates drei Jahre in dem Beruf, für den die Anerkennung angestrebt wird, tätig war,
+
+4. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen vorlegt, die
+
+a) von einer zuständigen Behörde in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat ausgestellt worden sind,
+
+b) den erfolgreichen Abschluss einer in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen und
+
+c) von diesem Staat als gleichwertig anerkannt werden und in Bezug auf die Aufnahme oder Ausübung des Berufs, für den die Anerkennung angestrebt wird, dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten,
+
+oder
+
+5. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen vorlegt, die
+
+a) von einer zuständigen Behörde in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat ausgestellt worden sind,
+
+b) den erfolgreichen Abschluss einer in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworbenen Ausbildung bescheinigen und
+
+c) zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften des Herkunftsstaates für die Aufnahme oder Ausübung des Berufs, für den die Anerkennung angestrebt wird, entsprechen, jedoch erworbene Rechte gemäß diesen Vorschriften verleihen.
 
 (2) Die antragstellende Person hat die Wahl zwischen dem Absolvieren einer Eignungsprüfung und eines Anpassungslehrgangs.
 
@@ -708,6 +769,8 @@ Für den Fall einer Einführung eines Europäischen Berufsausweises für den Ber
 
 4. „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“
 
+gelten für den jeweiligen Beruf die Regelungen über die Anerkennung von Berufsqualifikationen dieses Teils entsprechend.
+
 ## Abschnitt 3: Partielle Berufsausübung
 
 ### § 53 — Erlaubnis zur partiellen Berufsausübung
@@ -720,7 +783,13 @@ Für den Fall einer Einführung eines Europäischen Berufsausweises für den Ber
 
 3. die rechtmäßig ausgeübte berufliche Tätigkeit nach Nummer 1 eine oder mehrere der jeweils vorbehaltenen Tätigkeiten nach § 5 umfasst und
 
-4. die antragstellende Person a)sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unzuverlässigkeit zur Ausübung des Berufs ergibt,b)nicht in gesundheitlicher Hinsicht zur Ausübung des Berufs ungeeignet ist undc)über die Kenntnisse der deutschen Sprache verfügt, die für die Ausübung des Berufs erforderlich sind. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unzuverlässigkeit zur Ausübung des Berufs ergibt, nicht in gesundheitlicher Hinsicht zur Ausübung des Berufs ungeeignet ist und über die Kenntnisse der deutschen Sprache verfügt, die für die Ausübung des Berufs erforderlich sind.
+4. die antragstellende Person
+
+a) sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unzuverlässigkeit zur Ausübung des Berufs ergibt,
+
+b) nicht in gesundheitlicher Hinsicht zur Ausübung des Berufs ungeeignet ist und
+
+c) über die Kenntnisse der deutschen Sprache verfügt, die für die Ausübung des Berufs erforderlich sind.
 
 (2) Eine Erlaubnis nach Absatz 1 darf nicht erteilt werden, wenn der Patientenschutz oder der Schutz der öffentlichen Gesundheit der Erteilung entgegensteht.
 
@@ -754,11 +823,19 @@ Für den Fall einer Einführung eines Europäischen Berufsausweises für den Ber
 
 2. ein Nachweis der Berufsqualifikation,
 
-3. eine Bescheinigung über eine zum Zeitpunkt der Vorlage bestehende rechtmäßige Niederlassung in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat a)für die Tätigkeit in einem reglementierten Beruf, der einem in diesem Gesetz geregelten Beruf entspricht, oderb)für die Tätigkeit in einem Beruf, der einem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist, für die Tätigkeit in einem reglementierten Beruf, der einem in diesem Gesetz geregelten Beruf entspricht, oder für die Tätigkeit in einem Beruf, der einem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist,
+3. eine Bescheinigung über eine zum Zeitpunkt der Vorlage bestehende rechtmäßige Niederlassung in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat
+
+a) für die Tätigkeit in einem reglementierten Beruf, der einem in diesem Gesetz geregelten Beruf entspricht, oder
+
+b) für die Tätigkeit in einem Beruf, der einem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist,
 
 4. eine Erklärung, dass die meldende Person über die Kenntnisse der deutschen Sprache verfügt, die zur Ausübung des Berufs erforderlich sind,
 
-5. eine Bescheinigung, aus der sich ergibt, dass a)die Ausübung dieses Berufs der meldenden Person nicht, auch nicht vorübergehend, untersagt ist undb)keine Vorstrafen der meldenden Person vorliegen. die Ausübung dieses Berufs der meldenden Person nicht, auch nicht vorübergehend, untersagt ist und keine Vorstrafen der meldenden Person vorliegen.
+5. eine Bescheinigung, aus der sich ergibt, dass
+
+a) die Ausübung dieses Berufs der meldenden Person nicht, auch nicht vorübergehend, untersagt ist und
+
+b) keine Vorstrafen der meldenden Person vorliegen.
 
 (3) Beabsichtigt die meldende Person nach Ablauf eines Jahres nach der letzten Meldung erneut, vorübergehend und gelegentlich Dienstleistungen im Geltungsbereich dieses Gesetzes zu erbringen, ist die Meldung zu erneuern.
 
@@ -768,7 +845,11 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. über eine zur Dienstleistungserbringung berechtigende Berufsqualifikation verfügt,
 
-2. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat rechtmäßig niedergelassen ist und a)die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in diesem gleichgestellten Staat reglementiert ist oderb)die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in diesem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt hat, die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in diesem gleichgestellten Staat reglementiert ist oder die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in diesem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt hat,
+2. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat rechtmäßig niedergelassen ist und
+
+a) die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in diesem gleichgestellten Staat reglementiert ist oder
+
+b) die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in diesem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt hat,
 
 3. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Ausübung des Berufs ergibt,
 
@@ -782,7 +863,17 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. eine abgeschlossene Ausbildung nach diesem Gesetz oder
 
-2. eine Berufsqualifikation, die a)in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist,b)in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der einem der in diesem Gesetz geregelten Berufe entspricht, undc)entweder aa)nach § 46 Absatz 3, § 47 und § 48 mit einer der in diesem Gesetz geregelten Berufsqualifikationen, in dem die Dienstleistungserbringung angestrebt wird, gleichwertig ist oderbb)wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist, in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der einem der in diesem Gesetz geregelten Berufe entspricht, und entweder aa)nach § 46 Absatz 3, § 47 und § 48 mit einer der in diesem Gesetz geregelten Berufsqualifikationen, in dem die Dienstleistungserbringung angestrebt wird, gleichwertig ist oderbb)wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt. nach § 46 Absatz 3, § 47 und § 48 mit einer der in diesem Gesetz geregelten Berufsqualifikationen, in dem die Dienstleistungserbringung angestrebt wird, gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt.
+2. eine Berufsqualifikation, die
+
+a) in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist,
+
+b) in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der einem der in diesem Gesetz geregelten Berufe entspricht, und
+
+c) entweder
+
+aa) nach § 46 Absatz 3, § 47 und § 48 mit einer der in diesem Gesetz geregelten Berufsqualifikationen, in dem die Dienstleistungserbringung angestrebt wird, gleichwertig ist oder
+
+bb) wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt.
 
 (2) Weist eine Berufsqualifikation wesentliche Unterschiede in einem Umfang auf, der zu einer Gefährdung der öffentlichen Gesundheit führt, so kann die meldende Person zum Erwerb einer zur Dienstleistung berechtigenden Berufsqualifikation eine Eignungsprüfung ablegen, die sich auf diese wesentlichen Unterschiede erstreckt.
 
@@ -822,7 +913,11 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. die antragstellende Person eine Staatsangehörige oder ein Staatsangehöriger eines Mitgliedstaates, eines Vertragsstaates oder eines gleichgestellten Staates ist,
 
-2. die antragstellende Person in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder einem gleichgestellten Staat zur Ausübung des Berufs, dessen Tätigkeit der Tätigkeit in einem der in diesem Gesetz geregelten Berufe nur partiell entspricht, rechtmäßig niedergelassen ist und a)dieser Beruf in diesem Mitgliedstaat, in diesem Vertragsstaat oder in diesem gleichgestellten Staat reglementiert ist oderb)dieser Beruf in diesem Mitgliedstaat, in diesem Vertragsstaat oder in diesem gleichgestellten Staat nicht reglementiert ist und die antragstellende Person diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt hat, dieser Beruf in diesem Mitgliedstaat, in diesem Vertragsstaat oder in diesem gleichgestellten Staat reglementiert ist oder dieser Beruf in diesem Mitgliedstaat, in diesem Vertragsstaat oder in diesem gleichgestellten Staat nicht reglementiert ist und die antragstellende Person diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt hat,
+2. die antragstellende Person in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder einem gleichgestellten Staat zur Ausübung des Berufs, dessen Tätigkeit der Tätigkeit in einem der in diesem Gesetz geregelten Berufe nur partiell entspricht, rechtmäßig niedergelassen ist und
+
+a) dieser Beruf in diesem Mitgliedstaat, in diesem Vertragsstaat oder in diesem gleichgestellten Staat reglementiert ist oder
+
+b) dieser Beruf in diesem Mitgliedstaat, in diesem Vertragsstaat oder in diesem gleichgestellten Staat nicht reglementiert ist und die antragstellende Person diesen Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt hat,
 
 3. die Voraussetzungen nach § 53 Absatz 1 Nummer 1 bis 4 vorliegen.
 
@@ -838,7 +933,15 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 (2) Die Bescheinigung hat zu enthalten:
 
-1. die Bestätigung, dass die antragstellende Person rechtmäßig niedergelassen ist a)als „Medizinische Technologin für Laboratoriumsanalytik“ oder „Medizinischer Technologe für Laboratoriumsanalytik“,b)als „Medizinische Technologin für Radiologie“ oder „Medizinischer Technologe für Radiologie“,c)als „Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oderd)als „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“, als „Medizinische Technologin für Laboratoriumsanalytik“ oder „Medizinischer Technologe für Laboratoriumsanalytik“, als „Medizinische Technologin für Radiologie“ oder „Medizinischer Technologe für Radiologie“, als „Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oder als „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“,
+1. die Bestätigung, dass die antragstellende Person rechtmäßig niedergelassen ist
+
+a) als „Medizinische Technologin für Laboratoriumsanalytik“ oder „Medizinischer Technologe für Laboratoriumsanalytik“,
+
+b) als „Medizinische Technologin für Radiologie“ oder „Medizinischer Technologe für Radiologie“,
+
+c) als „Medizinische Technologin für Funktionsdiagnostik“ oder „Medizinischer Technologe für Funktionsdiagnostik“ oder
+
+d) als „Medizinische Technologin für Veterinärmedizin“ oder „Medizinischer Technologe für Veterinärmedizin“,
 
 2. dass der antragstellenden Person die Ausübung dieses Berufs nicht, auch nicht vorübergehend, untersagt ist und
 
@@ -896,6 +999,8 @@ Die Länder können vereinbaren, dass die Aufgaben nach Teil 4 von einem anderen
 
 4. sonstige Entscheidungen, die im Zusammenhang mit der Richtlinie 2005/36/EG stehen.
 
+Das Bundesministerium für Gesundheit unterrichtet die anderen Mitgliedstaaten, die anderen Vertragsstaaten, die gleichgestellten Staaten und die Europäische Kommission unverzüglich über die Benennung dieser Behörden.
+
 (5) Die für die Entscheidungen nach diesem Gesetz zuständigen Behörden und Stellen übermitteln dem Bundesministerium für Gesundheit statistische Aufstellungen über die getroffenen Entscheidungen, die für den nach Artikel 60 Absatz 1 der Richtlinie 2005/36/EG erforderlichen Bericht benötigt werden. Das Bundesministerium für Gesundheit leitet die ihm übermittelten statistischen Aufstellungen an die Europäische Kommission weiter.
 
 ### § 64 — Warnmitteilung durch die zuständige Behörde
@@ -926,6 +1031,8 @@ Die Länder können vereinbaren, dass die Aufgaben nach Teil 4 von einem anderen
 
 2. nach Bekanntgabe einer Entscheidung nach Absatz 1 Nummer 3.
 
+(4) Für die Warnmitteilung ist das Binnenmarkt-Informationssystem zu verwenden.
+
 (5) Gleichzeitig mit der Warnmitteilung unterrichtet die Behörde, die die Warnmitteilung getätigt hat, die betroffene Person schriftlich über die Warnmitteilung und deren Inhalt. Der Unterrichtung hat sie eine Rechtsbehelfsbelehrung beizufügen. Wird ein Rechtsbehelf gegen die Warnmitteilung eingelegt, ergänzt die Behörde, die die Warnmitteilung getätigt hat, die Warnmitteilung um einen entsprechenden Hinweis.
 
 ### § 65 — Unterrichtung über Änderungen
@@ -946,7 +1053,13 @@ Die zuständige Behörde, die die Warnmitteilung getätigt hat, löscht die Warn
 
 (1) Wird gerichtlich festgestellt, dass eine Person bei ihrem Antrag auf Erteilung der Erlaubnis nach § 1 Absatz 1 gefälschte Berufsqualifikationsnachweise vorgelegt hat, unterrichtet die zuständige Behörde die zuständigen Stellen der anderen Mitgliedstaaten, der anderen Vertragsstaaten und der gleichgestellten Staaten über
 
-1. die Identität dieser Person, insbesondere über deren a)Namen und Vornamen,b)Geburtsdatum,c)Geburtsort und Namen und Vornamen, Geburtsdatum, Geburtsort und
+1. die Identität dieser Person, insbesondere über deren
+
+a) Namen und Vornamen,
+
+b) Geburtsdatum,
+
+c) Geburtsort und
 
 2. den Umstand, dass diese Person gefälschte Berufsqualifikationsnachweise vorgelegt hat.
 
@@ -988,11 +1101,31 @@ Die zuständige Behörde, die die Warnmitteilung getätigt hat, löscht die Warn
 
 3. die Urkunden für die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 Absatz 1,
 
-4. für Inhaberinnen und Inhaber von Ausbildungsnachweisen, die eine Erlaubnis nach § 1 Absatz 1 in Verbindung mit Teil 4 dieses Gesetzes beantragen, a)die Fristen für die Erteilung der Erlaubnis,b)das Verfahren bei der Prüfung der Voraussetzungen des § 1 Absatz 2 Nummer 2 und 3, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,c)die Pflicht von Inhabern anerkannter Berufsqualifikationen, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die Berufsbezeichnung des Aufnahmestaates zu führen und deren etwaige Abkürzung zu verwenden,d)die Regelungen zur Durchführung und zum Inhalt der Anpassungsmaßnahmen nach den §§ 50 und 51 dieses Gesetzes,e)das Verfahren bei der Ausstellung eines Europäischen Berufsausweises nach § 52, die Fristen für die Erteilung der Erlaubnis, das Verfahren bei der Prüfung der Voraussetzungen des § 1 Absatz 2 Nummer 2 und 3, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG, die Pflicht von Inhabern anerkannter Berufsqualifikationen, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die Berufsbezeichnung des Aufnahmestaates zu führen und deren etwaige Abkürzung zu verwenden, die Regelungen zur Durchführung und zum Inhalt der Anpassungsmaßnahmen nach den §§ 50 und 51 dieses Gesetzes, das Verfahren bei der Ausstellung eines Europäischen Berufsausweises nach § 52,
+4. für Inhaberinnen und Inhaber von Ausbildungsnachweisen, die eine Erlaubnis nach § 1 Absatz 1 in Verbindung mit Teil 4 dieses Gesetzes beantragen,
+
+a) die Fristen für die Erteilung der Erlaubnis,
+
+b) das Verfahren bei der Prüfung der Voraussetzungen des § 1 Absatz 2 Nummer 2 und 3, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
+
+c) die Pflicht von Inhabern anerkannter Berufsqualifikationen, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die Berufsbezeichnung des Aufnahmestaates zu führen und deren etwaige Abkürzung zu verwenden,
+
+d) die Regelungen zur Durchführung und zum Inhalt der Anpassungsmaßnahmen nach den §§ 50 und 51 dieses Gesetzes,
+
+e) das Verfahren bei der Ausstellung eines Europäischen Berufsausweises nach § 52,
 
 5. das Verfahren und das Nähere zu den Voraussetzungen der Dienstleistungserbringung,
 
-6. für Berufsangehörige, die einen Antrag nach § 53 oder nach § 59a stellen, a)das Verfahren und das Nähere zu den jeweiligen Voraussetzungen partiellen Berufsausübung, insbesondere aa)die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 53,bb)das Verfahren bei der Prüfung der Voraussetzungen des § 53, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,cc)die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 53 undb)das Verfahren und das Nähere zu den Voraussetzungen der Dienstleistungserbringung im Rahmen einer partiellen Berufsausübung. das Verfahren und das Nähere zu den jeweiligen Voraussetzungen partiellen Berufsausübung, insbesondere aa)die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 53,bb)das Verfahren bei der Prüfung der Voraussetzungen des § 53, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,cc)die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 53 und die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 53, das Verfahren bei der Prüfung der Voraussetzungen des § 53, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG, die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 53 und das Verfahren und das Nähere zu den Voraussetzungen der Dienstleistungserbringung im Rahmen einer partiellen Berufsausübung.
+6. für Berufsangehörige, die einen Antrag nach § 53 oder nach § 59a stellen,
+
+a) das Verfahren und das Nähere zu den jeweiligen Voraussetzungen partiellen Berufsausübung, insbesondere
+
+aa) die Fristen für die Erteilung der Erlaubnis zur partiellen Berufsausübung nach § 53,
+
+bb) das Verfahren bei der Prüfung der Voraussetzungen des § 53, insbesondere die von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
+
+cc) die Urkunde für die Erlaubnis zur partiellen Berufsausübung nach § 53 und
+
+b) das Verfahren und das Nähere zu den Voraussetzungen der Dienstleistungserbringung im Rahmen einer partiellen Berufsausübung.
 
 (2) Abweichungen durch Landesrecht von den Regelungen des Verwaltungsverfahrens in der nach Absatz 1 erlassenen Rechtsverordnung sind ausgeschlossen. Abweichend von Satz 1 können die Länder Abweichungen von den durch Rechtsverordnung im Fall des § 81a des Aufenthaltsgesetzes erlassenen Fristenregelungen vorsehen.
 
@@ -1051,6 +1184,8 @@ Die Entscheidung über einen Antrag auf Anerkennung einer außerhalb dieses Gese
 1. Ausbildungen in den in diesem Gesetz geregelten Berufen der Humanmedizin durchführen und
 
 2. mit Krankenhäusern Kooperationsvereinbarungen über die Durchführung der praktischen Ausbildung nach diesem Gesetz abgeschlossen haben.
+
+Kooperationsvereinbarungen nach Satz 1 Nummer 2 bedürfen der Schriftform.
 
 (2) Die Kooperationsvereinbarung nach Absatz 1 Satz 1 Nummer 2 hat insbesondere Folgendes zu enthalten:
 

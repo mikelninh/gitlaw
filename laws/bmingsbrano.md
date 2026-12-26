@@ -1,16 +1,14 @@
-# Anordnung zur Übertragung beamtenrechtlicher Befugnisse auf die
-Einrichtungen im Geschäftsbereich des Bundesministeriums für Gesundheit und
-Soziale Sicherung
+# Anordnung zur Übertragung beamtenrechtlicher Befugnisse auf die Einrichtungen im Geschäftsbereich des Bundesministeriums für Gesundheit und Soziale Sicherung
 
 **Abkürzung:** BMinGSBRAnO
 **Ausfertigungsdatum:** 2003-09-09
-**Stand:** AnO nicht mehr anzuwenden, soweit sie Regelungen für Bedienstete des Bundessozialgerichts und des Bundesversicherungsamtes enthält, vgl. Abschn. II Satz 2 AnO v. 28.2.2006 I 523 mWv 16.3.2006
+**Hinweis:** AnO nicht mehr anzuwenden, soweit sie Regelungen für Bedienstete des Bundessozialgerichts und des Bundesversicherungsamtes enthält, vgl. Abschn. II Satz 2 AnO v. 28.2.2006 I 523 mWv 16.3.2006; AnO nicht mehr anzuwenden soweit sie Regelungen für die Beamtinnen und Beamten der Bundeszentrale für gesundheitliche Aufklärung, des Deutschen Instituts für medizinische Dokumentation und Information, des Bundesinstituts für Arzneimittel und Medizinprodukte, des Paul-Ehrlich-Instituts und des Robert Koch-Instituts enthält, vgl. Abschn. II Satz 2 AnO v. 11.7.2012 I 1530 mWv 19.7.2012
 
 ---
 
 ### I.
 
-Das Bundesministerium für Gesundheit und Soziale Sicherung überträgt auf
+Das Bundesministerium für Gesundheit und Soziale Sicherung überträgt auf das Bundessozialgericht, das Bundesinstitut für Arzneimittel und Medizinprodukte, das Bundesversicherungsamt, die Bundeszentrale für gesundheitliche Aufklärung, das Deutsche Institut für medizinische Dokumentation und Information, das Paul-Ehrlich-Institut und das Robert Koch-Institut
 
 1. die Befugnis, nach § 174 Abs. 3 des Bundesbeamtengesetzes bei Klagen aus dem Beamtenverhältnis der Beamten bis einschließlich Besoldungsgruppe A 15 der Bundesbesoldungsordnung A (Anlage I des Bundesbesoldungsgesetzes) den Dienstherrn zu vertreten;
 

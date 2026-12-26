@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZKG
 **Ausfertigungsdatum:** 2016-04-11
-**Stand:** Zuletzt geändert durch Art. 26 G v. 11.12.2023 I Nr. 354
+**Stand:** Zuletzt geändert durch Art. 15 G v. 9.4.2026 I Nr. 97
 
 ---
 
@@ -172,7 +172,7 @@ Die Bundesanstalt betreibt eine Vergleichswebsite, die die in § 17 genannten Kr
 
 4. den Sollzinssatz für eingeräumte Überziehungsmöglichkeiten gemäß § 504 des Bürgerlichen Gesetzbuchs und für geduldete Überziehungen gemäß § 505 des Bürgerlichen Gesetzbuchs.
 
-(2) Zahlungsdienstleister sind verpflichtet, der Bundesanstalt die Daten zu Kriterien nach Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 1 Nummer 1 und Absatz 3 zu melden. Änderungen und Aktualisierungen der gemeldeten Daten sowie Daten zu den Kriterien nach Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 1 Nummer 1 für neu angebotene Zahlungskonten sind der Bundesanstalt innerhalb von drei Geschäftstagen ab deren Gültigkeit zu melden. Für das Kriterium Geldautomatennetz ist eine halbjährliche Änderung und Aktualisierung der gemeldeten Daten ausreichend.
+(2) Zahlungsdienstleister sind verpflichtet, der Bundesanstalt die Daten zu Kriterien nach Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 1 und 3 zu melden. Änderungen und Aktualisierungen der gemeldeten Daten sowie Daten zu den Kriterien nach Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 1 für neu angebotene Zahlungskonten sind der Bundesanstalt innerhalb von drei Geschäftstagen ab deren Gültigkeit zu melden. Für das Kriterium Geldautomatennetz ist eine halbjährliche Änderung und Aktualisierung der gemeldeten Daten ausreichend.
 
 ### § 18 — Weitere Anforderungen an die Vergleichswebsite
 
@@ -194,15 +194,15 @@ Die Vergleichswebsite muss
 
 ### § 19 — Verordnungsermächtigung; Verwaltungsvorschriften
 
-(1) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium der Justiz und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz nähere Bestimmungen zu erlassen über die Konkretisierung und Ergänzung der in den §§ 17 und 18 genannten Anforderungen.
+(1) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz nähere Bestimmungen zu erlassen über die Konkretisierung und Ergänzung der in den §§ 17 und 18 genannten Anforderungen.
 
-(2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium der Justiz und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz die für die Ausführung dieses Unterabschnittes und der auf ihm beruhenden Rechtsvorschriften zuständigen Behörden und Stellen zu bestimmen.
+(2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz die für die Ausführung dieses Unterabschnittes und der auf ihm beruhenden Rechtsvorschriften zuständigen Behörden und Stellen zu bestimmen.
 
-(3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium der Justiz und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz zur Erfüllung der in den §§ 16 bis 18 genannten Vorgaben für die Vergleichswebsite nähere Bestimmungen zu erlassen über Art und Form der Bereitstellung oder Übermittlung der nach § 17 Absatz 2 zu meldenden Daten einschließlich der Zeitpunkte, der zulässigen Datenträger, Datenformate und Übertragungswege.
+(3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz zur Erfüllung der in den §§ 16 bis 18 genannten Vorgaben für die Vergleichswebsite nähere Bestimmungen zu erlassen über Art und Form der Bereitstellung oder Übermittlung der nach § 17 Absatz 2 zu meldenden Daten einschließlich der Zeitpunkte, der zulässigen Datenträger, Datenformate und Übertragungswege.
 
-(4) Das Bundesministerium der Finanzen kann im Einvernehmen mit dem Bundesministerium der Justiz und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz Verwaltungsvorschriften erlassen, die für die Ausführung dieses Unterabschnittes und der auf ihm beruhenden Rechtsvorschriften durch die zuständigen Behörden und Stellen erforderlich sind.
+(4) Das Bundesministerium der Finanzen kann im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz Verwaltungsvorschriften erlassen, die für die Ausführung dieses Unterabschnittes und der auf ihm beruhenden Rechtsvorschriften durch die zuständigen Behörden und Stellen erforderlich sind.
 
-(5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Ermächtigungen nach den Absätzen 1 und 3 auf die Bundesanstalt mit der Maßgabe zu übertragen, dass die Rechtsverordnung der Bundesanstalt im Einvernehmen mit dem Bundesministerium der Finanzen, dem Bundesministerium der Justiz und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz ergeht.
+(5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die Ermächtigungen nach den Absätzen 1 und 3 auf die Bundesanstalt mit der Maßgabe zu übertragen, dass die Rechtsverordnung der Bundesanstalt im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium der Justiz und für Verbraucherschutz ergeht.
 
 ## Unterabschnitt 1: Anspruch auf Kontenwechselhilfe
 
@@ -288,7 +288,13 @@ Der empfangende Zahlungsdienstleister hat auf Verlangen des Verbrauchers innerha
 
 6. soweit er nicht über alle Informationen verfügt, die er für die Mitteilung nach Nummer 5 benötigt, den Verbraucher oder den übertragenden Zahlungsdienstleister aufzufordern, ihm die fehlenden Informationen mitzuteilen, sowie
 
-7. den Verbraucher über seine Rechte, soweit einschlägig, zu informieren, a)Lastschrifteinzüge auf einen bestimmten Betrag oder eine bestimmte Periodizität oder beides zu begrenzen,b)den empfangenden Zahlungsdienstleister zu beauftragen, falls das Lastschriftmandat gemäß dem Zahlungsverfahren kein Erstattungsrecht vorsieht, vor Belastung seines Zahlungskontos jede Lastschrift anhand der Mandatsangaben zu überprüfen und zu kontrollieren, ob der Betrag und die Periodizität der vorgelegten Lastschrift den Vereinbarungen im Mandat entsprechen, undc)sämtliche auf sein Zahlungskonto bezogenen Lastschriften oder sämtliche von einem oder mehreren genannten Zahlungsempfängern veranlassten Lastschriften zu blockieren oder lediglich durch einen oder mehrere genannte Zahlungsempfänger veranlasste Lastschriften zu autorisieren. Lastschrifteinzüge auf einen bestimmten Betrag oder eine bestimmte Periodizität oder beides zu begrenzen, den empfangenden Zahlungsdienstleister zu beauftragen, falls das Lastschriftmandat gemäß dem Zahlungsverfahren kein Erstattungsrecht vorsieht, vor Belastung seines Zahlungskontos jede Lastschrift anhand der Mandatsangaben zu überprüfen und zu kontrollieren, ob der Betrag und die Periodizität der vorgelegten Lastschrift den Vereinbarungen im Mandat entsprechen, und sämtliche auf sein Zahlungskonto bezogenen Lastschriften oder sämtliche von einem oder mehreren genannten Zahlungsempfängern veranlassten Lastschriften zu blockieren oder lediglich durch einen oder mehrere genannte Zahlungsempfänger veranlasste Lastschriften zu autorisieren.
+7. den Verbraucher über seine Rechte, soweit einschlägig, zu informieren,
+
+a) Lastschrifteinzüge auf einen bestimmten Betrag oder eine bestimmte Periodizität oder beides zu begrenzen,
+
+b) den empfangenden Zahlungsdienstleister zu beauftragen, falls das Lastschriftmandat gemäß dem Zahlungsverfahren kein Erstattungsrecht vorsieht, vor Belastung seines Zahlungskontos jede Lastschrift anhand der Mandatsangaben zu überprüfen und zu kontrollieren, ob der Betrag und die Periodizität der vorgelegten Lastschrift den Vereinbarungen im Mandat entsprechen, und
+
+c) sämtliche auf sein Zahlungskonto bezogenen Lastschriften oder sämtliche von einem oder mehreren genannten Zahlungsempfängern veranlassten Lastschriften zu blockieren oder lediglich durch einen oder mehrere genannte Zahlungsempfänger veranlasste Lastschriften zu autorisieren.
 
 (2) Statt der Mitteilung an die Zahler gemäß Absatz 1 Nummer 3 oder der Mitteilung an die Zahlungsempfänger gemäß Absatz 1 Nummer 5 kann der Verbraucher vom empfangenden Zahlungsdienstleister verlangen, ihm Musterschreiben zur Verfügung zu stellen, die die Angaben zur neuen Zahlungskontoverbindung sowie das in der Ermächtigung hierzu bestimmte Datum gemäß § 21 Absatz 2 Nummer 5, ab dem Lastschriften von diesem Zahlungskonto abzubuchen sind, enthalten.
 
@@ -336,7 +342,13 @@ Der empfangende und der übertragende Zahlungsdienstleister haften dem Verbrauch
 
 Der Zahlungsdienstleister hat auf Aufforderung durch den Verbraucher zu dem gemäß § 28 Absatz 1 maßgeblichen Datum
 
-1. dem Verbraucher unentgeltlich ein Verzeichnis mit Informationen über die folgenden Positionen zu übermitteln: a)über vom Verbraucher erteilte laufende Daueraufträge,b)über vom Zahler veranlasste, dem Zahlungsdienstleister verfügbare Lastschriftmandate undc)über eingehende Überweisungen sowie über die vom Zahlungsempfänger veranlassten Lastschriften auf dem Zahlungskonto des Verbrauchers, bezogen auf die vorangegangenen 13 Monate; über vom Verbraucher erteilte laufende Daueraufträge, über vom Zahler veranlasste, dem Zahlungsdienstleister verfügbare Lastschriftmandate und über eingehende Überweisungen sowie über die vom Zahlungsempfänger veranlassten Lastschriften auf dem Zahlungskonto des Verbrauchers, bezogen auf die vorangegangenen 13 Monate;
+1. dem Verbraucher unentgeltlich ein Verzeichnis mit Informationen über die folgenden Positionen zu übermitteln:
+
+a) über vom Verbraucher erteilte laufende Daueraufträge,
+
+b) über vom Zahler veranlasste, dem Zahlungsdienstleister verfügbare Lastschriftmandate und
+
+c) über eingehende Überweisungen sowie über die vom Zahlungsempfänger veranlassten Lastschriften auf dem Zahlungskonto des Verbrauchers, bezogen auf die vorangegangenen 13 Monate;
 
 2. einen verbleibenden positiven Saldo auf dem Zahlungskonto des Verbrauchers an den Verbraucher auszuzahlen oder auf dessen Zahlungskonto bei einem anderen europäischen Zahlungsdienstleister zu überweisen, sofern die Aufforderung des Verbrauchers die nach § 28 Absatz 2 und 3 erforderlichen Angaben enthält, und
 
@@ -352,7 +364,11 @@ Der Zahlungsdienstleister hat auf Aufforderung durch den Verbraucher zu dem gem�
 
 1. mit ihm wird mindestens die Erbringung von Zahlungsdiensten im Sinne des § 38 Absatz 2 Nummer 1 und 2 ermöglicht und
 
-2. es wird auf Grund eines Basiskontovertrags geführt, der a)vom Kontoinhaber auf Grund der Geltendmachung eines Anspruchs auf Abschluss eines Basiskontovertrags mit dem nach § 31 Absatz 1 Satz 1 Verpflichteten geschlossen worden ist oderb)zwischen dem Kontoinhaber und dem kontoführenden Institut in anderer als in Buchstabe a bezeichneter Weise auf Grund eines angebotenen Zahlungsdiensterahmenvertrags über die Führung eines Basiskontos bei ausdrücklicher Bezeichnung des Zahlungskontos als Basiskonto geschlossen worden ist. vom Kontoinhaber auf Grund der Geltendmachung eines Anspruchs auf Abschluss eines Basiskontovertrags mit dem nach § 31 Absatz 1 Satz 1 Verpflichteten geschlossen worden ist oder zwischen dem Kontoinhaber und dem kontoführenden Institut in anderer als in Buchstabe a bezeichneter Weise auf Grund eines angebotenen Zahlungsdiensterahmenvertrags über die Führung eines Basiskontos bei ausdrücklicher Bezeichnung des Zahlungskontos als Basiskonto geschlossen worden ist.
+2. es wird auf Grund eines Basiskontovertrags geführt, der
+
+a) vom Kontoinhaber auf Grund der Geltendmachung eines Anspruchs auf Abschluss eines Basiskontovertrags mit dem nach § 31 Absatz 1 Satz 1 Verpflichteten geschlossen worden ist oder
+
+b) zwischen dem Kontoinhaber und dem kontoführenden Institut in anderer als in Buchstabe a bezeichneter Weise auf Grund eines angebotenen Zahlungsdiensterahmenvertrags über die Führung eines Basiskontos bei ausdrücklicher Bezeichnung des Zahlungskontos als Basiskonto geschlossen worden ist.
 
 (3) Wenn es sich bei dem Institut um eine rechtlich nicht selbständige Zweigniederlassung nach § 53b Absatz 1 des Kreditwesengesetzes oder eine Zweigstelle nach § 53 des Kreditwesengesetzes handelt, so ist Träger der Rechte und Pflichten des Instituts nach diesem Abschnitt das Unternehmen mit Sitz im Ausland, das diese Zweigniederlassung oder Zweigstelle betreibt. Maßgeblich für den Umfang des Angebots des Instituts nach § 38 Absatz 4 ist der Umfang des allgemeinen Angebots des Instituts für Verbraucher in Bezug auf diese Zweigniederlassung oder Zweigstelle.
 
@@ -422,7 +438,13 @@ Ein Verpflichteter kann den Antrag auf Abschluss eines Basiskontovertrags ablehn
 
 1. die Dienste, mit denen Bareinzahlungen auf das Zahlungskonto oder Barauszahlungen von dem Zahlungskonto ermöglicht werden (Ein- oder Auszahlungsgeschäft), sowie alle für die Führung eines Zahlungskontos erforderlichen Vorgänge und
 
-2. die Ausführung von Zahlungsvorgängen einschließlich der Übermittlung von Geldbeträgen auf ein Zahlungskonto beim kontoführenden Institut des Kontoinhabers oder bei einem anderen Zahlungsdienstleister durch a)die Ausführung von Lastschriften einschließlich einmaliger Lastschriften (Lastschriftgeschäft),b)die Ausführung von Überweisungen einschließlich Daueraufträgen (Überweisungsgeschäft),c)die Ausführung von Zahlungsvorgängen mittels einer Zahlungskarte oder eines ähnlichen Zahlungsinstruments (Zahlungskartengeschäft). die Ausführung von Lastschriften einschließlich einmaliger Lastschriften (Lastschriftgeschäft), die Ausführung von Überweisungen einschließlich Daueraufträgen (Überweisungsgeschäft), die Ausführung von Zahlungsvorgängen mittels einer Zahlungskarte oder eines ähnlichen Zahlungsinstruments (Zahlungskartengeschäft).
+2. die Ausführung von Zahlungsvorgängen einschließlich der Übermittlung von Geldbeträgen auf ein Zahlungskonto beim kontoführenden Institut des Kontoinhabers oder bei einem anderen Zahlungsdienstleister durch
+
+a) die Ausführung von Lastschriften einschließlich einmaliger Lastschriften (Lastschriftgeschäft),
+
+b) die Ausführung von Überweisungen einschließlich Daueraufträgen (Überweisungsgeschäft),
+
+c) die Ausführung von Zahlungsvorgängen mittels einer Zahlungskarte oder eines ähnlichen Zahlungsinstruments (Zahlungskartengeschäft).
 
 (3) Barauszahlungen nach Absatz 2 Nummer 1 sind innerhalb des Europäischen Wirtschaftsraums an Schaltern sowie unabhängig von den Geschäftszeiten an Geldautomaten des kontoführenden Instituts oder eines Geldautomatennetzes, dem das kontoführende Institut angehört, zu ermöglichen. Zahlungsdienste nach Absatz 2 Nummer 2 sind auch dann zu ermöglichen, wenn der Zahlungsdienstleister des Zahlungsdienstnutzers, an den die Zahlung des Kontoinhabers erfolgt oder von dem der Kontoinhaber eine Zahlung empfängt, seinen Sitz zwar nicht im Geltungsbereich dieses Gesetzes, aber innerhalb des Europäischen Wirtschaftsraums hat.
 
@@ -526,6 +548,8 @@ Institute, die Zahlungskonten auf dem Markt für Verbraucher anbieten, haben Ver
 
 3. ein Basiskonto nicht innerhalb von zehn Geschäftstagen nach Abschluss eines Basiskontovertrags eröffnet.
 
+Die Frist nach Satz 1 Nummer 3 verringert sich um den Zeitraum, der zwischen dem Eingang des Antrags auf Abschluss eines Basiskontovertrags beim Verpflichteten und dem Zugang des Angebots des Abschlusses des Basiskontovertrags durch den Verpflichteten beim Berechtigten verstrichen ist. Die Frist nach Satz 1 Nummer 3 verlängert sich um den Zeitraum, der zwischen dem Zugang des Angebots auf Abschluss des Basiskontovertrags beim Berechtigten und dem Zugang der Annahme dieses Angebots durch den Berechtigten beim Verpflichteten liegt.
+
 (2) Die Beantragung eines Verwaltungsverfahrens nach Absatz 1 ist unzulässig, wenn
 
 1. der Berechtigte wegen der in Absatz 1 Satz 1 Nummer 1 bis 3 genannten Gründe bereits eine Klage gegen den Verpflichteten vor den ordentlichen Gerichten erhoben hat und diese Klage noch anhängig ist oder rechtskräftig über sie entschieden wurde oder
@@ -588,7 +612,13 @@ In Streitigkeiten vor den Zivilgerichten um die Rechte und Pflichten des Berecht
 
 5. entgegen § 15 Satz 2 eine andere Bezeichnung verwendet,
 
-6. entgegen a)§ 17 Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 3 Nummer 1 oderb)§ 17 Absatz 2 Satz 2,jeweils auch in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 1 Nummer 1, auch in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 5, eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht, § 17 Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 3 Nummer 1 oder § 17 Absatz 2 Satz 2,
+6. entgegen
+
+a) § 17 Absatz 2 Satz 1 in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 3 oder
+
+b) § 17 Absatz 2 Satz 2,
+
+jeweils auch in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 1, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 19 Absatz 5, eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
 7. entgegen § 20 Absatz 1 Satz 1 Kontenwechselhilfe nicht oder nicht rechtzeitig erbringt,
 
@@ -618,10 +648,172 @@ In Streitigkeiten vor den Zivilgerichten um die Rechte und Pflichten des Berecht
 
 (3) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Nummer 1 des Gesetzes über Ordnungswidrigkeiten ist die Bundesanstalt.
 
-### Anlage 1 — (zu § 21 Absatz 3)
+### Anlage 1 — (zu § 21 Absatz 3) Ermächtigung durch den Kontoinhaber zur Kontenwechselhilfe
 
-### Anlage 2 — (zu § 27 Absatz 2)
+(Fundstelle: BGBl. I 2016, 738 - 740)
 
-### Anlage 3 — (zu § 33 Absatz 2)
+Ermächtigung durch den Kontoinhaber zur Kontenwechselhilfe
 
-### Anlage 4 — (zu § 34 Absatz 4 Satz 3)
+| Ermächtigung durch den Kontoinhaber zur Kontenwechselhilfe (§ 21 des Zahlungskontengesetzes) |  |  |  |
+| --- | --- | --- | --- |
+| Herr/Frau . . . . . . (Name des Kunden) . . . . . . (ggf. weitere Inhaber des zu übertragenden Kontos) . . . . . . |  |  |  |
+| ist/sind Inhaber des Zahlungskontos _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ (IBAN) bei . . . . . . (übertragender Zahlungsdienstleister). |  |  |  |
+| Der Kunde möchte mit Wirkung zum . . . . . . (bitte Datum des Kontenwechsels einsetzen) zum Konto _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ (IBAN) bei . . . . . . (empfangender Zahlungsdienstleister) wechseln. |  |  |  |
+| Hierzu werden die beteiligten Zahlungsdienstleister durch den Kunden und ggf. die weiteren Kontoinhaber zur Ausführung der folgenden Unterstützungshandlungen beauftragt und ermächtigt: |  |  |  |
+| Anmerkung: ☒ *: Bei Nichtzutreffen bitte streichen ☐ **: Bei Zutreffen bitte ankreuzen |  |  |  |
+| 1. | Der übertragende Zahlungsdienstleister wird beauftragt und ermächtigt, innerhalb von fünf Geschäftstagen nach Erhalt einer entsprechenden Aufforderung durch den empfangenden Zahlungsdienstleister diesem und, soweit nachstehend nichts anderes bestimmt ist, auch dem Kunden Listen mit den folgenden Informationen zu übermitteln: |  |  |
+|  | ☒ * a) | eine Liste der bestehenden Daueraufträge, |  |
+|  |  | ☒ * | wobei diese Liste sämtliche Daueraufträge erfassen soll |
+|  |  | ☐ ** | wobei diese Liste nur bestimmte bzw. nicht sämtliche Daueraufträge erfassen soll; zu den zu erfassenden bzw. auszunehmenden Daueraufträgen siehe die Angaben im Beiblatt |
+|  |  | ☐ ** | wobei diese Liste nicht auch dem Kunden zu übermitteln ist. |
+|  | ☒ * b) | eine Liste der verfügbaren Informationen zu Lastschriftmandaten, die beim Kontenwechsel transferiert werden sollen, |  |
+|  |  | ☒ * | wobei diese Liste Informationen zu sämtlichen Lastschriftmandaten erfassen soll |
+|  |  | ☐ ** | wobei diese Liste Informationen nur zu bestimmten bzw. nicht zu sämtlichen Lastschriftmandaten erfassen soll; zu den zu erfassenden bzw. auszunehmenden Lastschriftmandaten siehe die Angaben im Beiblatt |
+|  |  | ☐ ** | wobei diese Liste nicht auch dem Kunden zu übermitteln ist. |
+|  | ☒ * c) | eine Liste der verfügbaren Informationen über eingehende Überweisungen und vom Zahlungsempfänger veranlasste Lastschriften auf dem Zahlungskonto des Kunden in den vorangegangenen 13 Monaten, |  |
+|  |  | ☒ * | wobei diese Liste Informationen zu sämtlichen eingehenden Überweisungen und vom Zahlungsempfänger veranlassten Lastschriften erfassen soll |
+|  |  | ☐ ** | wobei diese Liste Informationen nur zu bestimmten bzw. nicht zu sämtlichen eingehenden Überweisungen und vom Zahlungsempfänger veranlassten Lastschriften erfassen soll; zu den zu erfassenden bzw. auszunehmenden Überweisungen und Lastschriften siehe die Angaben auf dem Beiblatt |
+|  |  | ☐ ** | wobei diese Liste nicht auch dem Kunden zu übermitteln ist. |
+| 2. | Der übertragende Zahlungsdienstleister wird beauftragt und ermächtigt, nach Erhalt einer entsprechenden Aufforderung durch den empfangenden Zahlungsdienstleister |  |  |
+|  | ☒ * a) | Lastschriften und eingehende Überweisungen nicht mehr zu akzeptieren |  |
+|  |  | ☒ * | ab dem oben angegebenen Datum des Kontenwechsels |
+|  |  | ☐ ** | ab dem . . . . . . (bitte gewünschtes Datum einsetzen), |
+|  |  | ☒ * | wobei dies für alle Lastschriften und eingehende Überweisungen gelten soll |
+|  |  | ☐ ** | wobei dies nur für bestimmte bzw. nicht für sämtliche Lastschriften und eingehende Überweisungen gelten soll; zu den zu erfassenden bzw. auszunehmenden Lastschriften und Überweisungen siehe die Angaben im Beiblatt |
+|  |  | ☒ * | und, soweit Lastschriften oder eingehende Überweisungen nicht mehr akzeptiert werden, den jeweiligen Zahlungsempfänger bzw. Zahler darüber zu informieren, aus welchem Grund der Zahlungsvorgang nicht akzeptiert wurde. |
+|  |  |  | Hinweis: Die Anweisung, Lastschriften und eingehende Überweisungen nicht mehr zu akzeptieren, kann insbesondere dann gestrichen werden, wenn der übertragende Zahlungsdienstleister eine automatische Umleitung der eingehenden Überweisungen und Lastschriften auf das beim empfangenden Zahlungsdienstleister geführte Zahlungskonto des Kunden vorsieht. |
+|  | ☒ * b) | Daueraufträge nicht mehr auszuführen |  |
+|  |  | ☒ * | ab dem oben angegebenen Datum des Kontenwechsels |
+|  |  | ☐ ** | ab dem . . . . . . (bitte gewünschtes Datum einsetzen), |
+|  |  | ☒ * | wobei dies für alle Daueraufträge gelten soll, |
+|  |  | ☐ ** | wobei dies nur für bestimmte bzw. nicht für sämtliche Daueraufträge gelten soll; zu den zu erfassenden bzw. auszunehmenden Daueraufträgen siehe die Angaben im Beiblatt; |
+|  | ☒ * c) | einen positiven Saldo des Zahlungskontos des Kunden beim übertragenden Zahlungsdienstleister auf das Zahlungskonto des Kunden beim empfangenden Zahlungsdienstleister zu überweisen |  |
+|  |  | ☒ * | zum oben angegebenen Datum des Kontenwechsels |
+|  |  | ☐ ** | zum . . . . . . (bitte gewünschtes Datum einsetzen); |
+|  | ☒ * d) | das beim übertragenden Zahlungsdienstleister geführte Zahlungskonto zu schließen, soweit die Schritte nach Ziffer 1 sowie Ziffer 2 Buchstabe a und c vollzogen wurden, |  |
+|  |  | ☒ * | zum oben angegebenen Datum des Kontenwechsels |
+|  |  | ☐ ** | zum . . . . . . (bitte gewünschtes Datum einsetzen). |
+| 3. | Der empfangende Zahlungsdienstleister wird beauftragt und ermächtigt, |  |  |
+|  | ☒ * a) | den übertragenden Zahlungsdienstleister innerhalb von zwei Geschäftstagen nach Erhalt dieser Ermächtigung dazu aufzufordern, die in den Ziffern 1 und 2 bestimmten Handlungen vorzunehmen; |  |
+|  | ☒ * b) | die Daueraufträge gemäß der Liste nach Ziffer 1 Buchstabe a für das beim empfangenden Zahlungsdienstleister geführte Zahlungskonto des Kunden einzurichten und sie auszuführen |  |
+|  |  | ☒ * | ab dem oben angegebenen Datum des Kontenwechsels |
+|  |  | ☐ ** | ab dem . . . . . . (bitte gewünschtes Datum einsetzen), |
+|  |  | ☐ ** | wobei dies nur für bestimmte bzw. nicht für sämtliche Daueraufträge gemäß der Liste nach Ziffer 1 Buchstabe a gelten soll; zu den zu erfassenden bzw. auszunehmenden Daueraufträgen siehe die Angaben auf dem Beiblatt; |
+|  | ☒ * c) | die notwendigen Vorkehrungen zu treffen, um Lastschriften zu akzeptieren, und sie zu akzeptieren |  |
+|  |  | ☒ * | ab dem oben angegebenen Datum des Kontenwechsels |
+|  |  | ☒ ** | ab dem . . . . . . (bitte gewünschtes Datum einsetzen), |
+|  |  | ☒ * | wobei dies für sämtliche Lastschriften gelten soll |
+|  |  | ☐ ** | wobei von einem oder mehreren bestimmten Zahlungsempfängern veranlasste Lastschriften blockiert werden sollen bzw. lediglich von einem oder mehreren bestimmten Zahlungsempfängern veranlasste Lastschriften zugelassen werden sollen; zu den blockierten bzw. zugelassenen Zahlungsempfängern siehe die Angaben auf dem Beiblatt |
+|  |  | ☐ ** | wobei sämtliche oder einzelne Lastschrifteinzüge auf einen bestimmten Betrag oder eine bestimmte Periodizität oder beides begrenzt werden sollen; zu den Begrenzungen siehe die Angaben auf dem Beiblatt; |
+|  | ☒ * d) | innerhalb von fünf Geschäftstagen nach Erhalt der Liste nach Ziffer 1 Buchstabe c vom übertragenden Zahlungsdienstleister den Zahlern, die Überweisungen auf das Zahlungskonto des Kunden tätigen, die Angaben zur neuen Zahlungskontoverbindung des Kunden beim empfangenden Zahlungsdienstleister mitzuteilen und ihnen eine Kopie dieses Punktes der Ermächtigung des Kunden zu übermitteln |  |
+|  |  | ☒ * | wobei dies für alle Zahler gelten soll, die in der Liste der eingehenden Überweisungen nach Ziffer 1 Buchstabe c genannt werden |
+|  |  | ☐ ** | wobei dies nur für bestimmte bzw. nicht für sämtliche Zahler gelten soll; zu den zu erfassenden bzw. auszunehmenden Zahlern siehe die Angaben im Beiblatt; |
+|  | ☒ * e) | soweit der empfangende Zahlungsdienstleister nicht über alle Informationen verfügt, die er zur Mitteilung an die Zahler nach Ziffer 3 Buchstabe d benötigt, |  |
+|  |  | ☒ * | den Kunden, |
+|  |  | ☒ * | den übertragenden Zahlungsdienstleister |
+|  |  | aufzufordern, ihm die fehlenden Informationen mitzuteilen; |  |
+|  | ☒ * f) | innerhalb von fünf Geschäftstagen nach Erhalt der Liste nach Ziffer 1 Buchstabe c vom übertragenden Zahlungsdienstleister den Zahlungsempfängern, die im Lastschriftverfahren Geldbeträge vom Zahlungskonto des Kunden abbuchen, die Angaben zur neuen Zahlungskontoverbindung des Kunden beim empfangenden Zahlungsdienstleister sowie das in Ziffer 3 Buchstabe c genannte Datum, ab dem Lastschriften von diesem Zahlungskonto abzubuchen sind, mitzuteilen und ihnen eine Kopie dieses Punktes der Ermächtigung des Kunden zu übermitteln, |  |
+|  |  | ☒ * | wobei dies für alle in der Liste nach Ziffer 1 Buchstabe c genannten Zahlungsempfänger gelten soll, die in den vorangegangenen 13 Monaten wiederkehrend im Lastschriftverfahren Geldbeträge vom Zahlungskonto des Kunden abgebucht haben |
+|  |  | ☐ ** | wobei dies für alle Zahlungsempfänger gelten soll, die in der Liste nach Ziffer 1 Buchstabe c genannt werden |
+|  |  | ☐ ** | wobei dies nur für bestimmte bzw. nicht für sämtliche Zahlungsempfänger gelten soll; zu den zu erfassenden bzw. auszunehmenden Zahlungsempfängern siehe die Angaben im Beiblatt; |
+|  | ☒ * g) | soweit der empfangende Zahlungsdienstleister nicht über alle Informationen verfügt, die er zur Unterrichtung der Zahlungsempfänger nach Ziffer 3 Buchstabe f benötigt, |  |
+|  |  | ☒ * | den Kunden, |
+|  |  | ☒ * | den übertragenden Zahlungsdienstleister |
+|  |  | aufzufordern, ihm die fehlenden Informationen mitzuteilen; |  |
+|  | ☐ * h) | dem Kunden Musterschreiben zur Verfügung zu stellen für die in der Liste nach Ziffer 1 Buchstabe c genannten Zahler, die Überweisungen auf das Zahlungskonto des Kunden tätigen, sowie für die in der Liste nach Ziffer 1 Buchstabe c genannten Zahlungsempfänger, die im Lastschriftverfahren Geldbeträge vom Zahlungskonto des Kunden abbuchen, wobei diese Musterschreiben Angaben zur neuen Zahlungskontoverbindung des Kunden enthalten müssen sowie das in Ziffer 3 Buchstabe c genannte Datum, ab dem Lastschriften von diesem Zahlungskonto abzubuchen sind. Wählt der Kunde diese Möglichkeit, so tritt dies anstelle der Verpflichtungen des empfangenden Zahlungsdienstleisters nach Ziffer 3 Buchstabe d und Ziffer 3 Buchstabe f. |  |
+| Ort, Datum und Unterschrift des Kunden: . . . . . . |  |  |  |
+
+### Anlage 2 — (zu § 27 Absatz 2) Aufforderung durch den Kontoinhaber zur Erleichterung einer grenzüberschreitenden Kontoeröffnung
+
+(Fundstelle: BGBl. I 2016, 741)
+
+Aufforderung durch den Kontoinhaber zur Erleichterung einer grenzüberschreitenden Kontoeröffnung
+
+| Aufforderung durch den Kontoinhaber zur Vornahme von Handlungen zur Erleichterung einer grenzüberschreitenden Kontoeröffnung (§ 27 Absatz 2 und § 28 des Zahlungskontengesetzes) |  |  |  |
+| --- | --- | --- | --- |
+| Herr/Frau . . . . . . (Name des Kunden) |  |  |  |
+| ist Inhaber des Zahlungskontos: _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ . . . . . . (IBAN) bei . . . . . . (Bezeichnung des Zahlungsdienstleisters). |  |  |  |
+| Der Kunde teilt dem Zahlungsdienstleister hiermit mit, dass er ein Zahlungskonto bei einem Zahlungsdienstleister in einem anderen Mitgliedstaat der Europäischen Union eröffnen möchte. |  |  |  |
+| I. | Der Kunde fordert den Zahlungsdienstleister auf, ihm unentgeltlich ein Verzeichnis zu übermitteln, das Informationen enthält über |  |  |
+|  | 1. | die vom Kunden erteilten laufenden Daueraufträge, |  |
+|  | 2. | die vom Zahler erteilten Lastschriftmandate, soweit vorhanden, und |  |
+|  | 3. | soweit vorhanden, die auf dem Zahlungskonto in den vorangegangenen 13 Monaten |  |
+|  |  | a) | eingegangenen Zahlungen auf Grund von Überweisungen sowie |
+|  |  | b) | vom Zahlungsempfänger veranlassten Lastschriften. |
+|  | Der Kunde wünscht die Übermittlung der Informationen bis zum . . . . . . (bitte gewünschtes Datum einsetzen), frühestens aber sechs Geschäftstage nach dem Eingang der Aufforderung beim Zahlungsdienstleister. |  |  |
+| II. | Der Kunde fordert den Zahlungsdienstleister auf, einen am . . . . . . (bitte gewünschtes Datum einsetzen), frühestens aber sechs Geschäftstage nach dem Eingang der Aufforderung beim Zahlungsdienstleister bestehenden positiven Saldo auf dem Zahlungskonto |  |  |
+|  | 1.* | an den Kunden bar auszuzahlen. |  |
+|  | 2.* | auf folgendes Konto zu überweisen: |  |
+|  |  | – | Kontoinhaber . . . . . . (soweit nicht identisch mit dem Kunden) |
+|  |  | – | IBAN _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ (gleichwertige Angaben zur Identifizierung des betreffenden Zahlungsdienstleisters und/oder des dort geführten Zahlungskontos des Kunden). |
+| III.* | Der Kunde fordert den Zahlungsdienstleister auf, das oben bezeichnete bei ihm geführte Zahlungskonto am . . . . . . (bitte gewünschtes Datum einsetzen), frühestens aber sechs Geschäftstage nach dem Eingang der Aufforderung beim Zahlungsdienstleister zu schließen. |  |  |
+| Ort, Datum und Unterschrift des Kunden: . . . . . . |  |  |  |
+| Anmerkung: * Nicht Zutreffendes bitte streichen. |  |  |  |
+
+### Anlage 3 — (zu § 33 Absatz 2) Antrag auf Abschluss eines Basiskontovertrags
+
+(Fundstelle: BGBl. I 2016, 742 - 743)
+
+Antrag auf Abschluss eines Basiskontovertrags
+
+| Antrag auf Abschluss eines Basiskontovertrags (§ 33 des Zahlungskontengesetzes) |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Antrag eingegangen am. . . . . . (Datum) |  |  |  |  |
+| . . . . . . (Stempel des Kreditinstituts) |  |  |  |  |
+| . . . . . . (Unterschrift der Mitarbeiterin/des Mitarbeiters) |  |  |  |  |
+| 1. | Antrag: |  |  |  |
+|  | Hiermit beantrage ich den Abschluss eines Basiskontovertrags. |  |  |  |
+|  | ☐ | Das Basiskonto soll als Pfändungsschutzkonto (§ 850k der Zivilprozessordnung) geführt werden. Ich versichere, dass ich zurzeit kein Pfändungsschutzkonto habe. |  |  |
+| 2. | Angaben zu meiner Person: |  |  |  |
+|  | Frau/Herr: . . . . . . (Vorname(n) und Nachname) Geburtsdatum: . . . . . . Geburtsort: . . . . . . Anschrift: Straße und Hausnummer: . . . . . . Postleitzahl und Ort: . . . . . . |  |  |  |
+| 3. | Angaben zur beabsichtigten Nutzung meines Basiskontos: |  |  |  |
+|  | Ich beabsichtige, für Ein- und Auszahlungen von Bargeld sowie für Zahlungen (z. B. per Überweisung) vorwiegend |  |  |  |
+|  | ☐ | den Schalter in einer Filiale meines kontoführenden Kreditinstituts zu nutzen. |  |  |
+|  | ☐ | Online-Banking, Telefon-Banking, Geldautomaten, SB-Terminals oder Ähnliches zu nutzen. |  |  |
+|  | Hinweis: Wie hoch die anfallenden Kosten und Entgelte für Ihr Basiskonto sind, kann davon abhängen, welche der beiden Varianten Sie vorwiegend nutzen. Weitere Informationen hierzu erhalten Sie von Ihrem kontoführenden Kreditinstitut. |  |  |  |
+| 4. | Hinweise zum Basiskonto: |  |  |  |
+|  | a) | Sie sind nicht verpflichtet, zusätzliche Dienstleistungen zu erwerben, um ein Basiskonto eröffnen zu können. Eine zusätzliche Dienstleistung ist zum Beispiel, wenn Ihnen die Möglichkeit eingeräumt wird, das Konto zu überziehen. |  |  |
+|  | b) | Nach dem Zahlungskontengesetz haben Sie keinen Anspruch auf Abschluss eines Basiskontovertrags, wenn Sie Ihr Basiskonto überwiegend für gewerbliche Zwecke oder für eine hauptberufliche selbständige Tätigkeit nutzen. |  |  |
+| 5. | Angaben zu gegebenenfalls vorhandenen weiteren Zahlungskonten |  |  |  |
+|  | Die folgenden Angaben werden benötigt, um zu prüfen, ob Sie berechtigt sind, ein Basiskonto zu eröffnen. |  |  |  |
+|  | ☐ | Ich habe bislang kein Zahlungskonto (z. B. Girokonto) in Deutschland. |  |  |
+|  | ☐ | Ich habe bereits ein Zahlungskonto (z. B. Girokonto) in Deutschland. |  |  |
+|  |  | Falls Sie bereits ein Zahlungskonto in Deutschland haben, machen Sie bitte die folgenden Angaben, soweit für Sie zutreffend. Falls Sie mehrere Zahlungskonten haben, machen Sie die entsprechenden Angaben bitte auf einem Zusatzblatt. |  |  |
+|  |  | Dieses Zahlungskonto habe ich bei: . . . . . . (Name des kontoführenden Instituts) Dieses Zahlungskonto hat folgende IBAN-Nummer: _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ Dieses Zahlungskonto wird als Pfändungsschutzkonto geführt: ☐ ja ☐ nein |  |  |
+|  |  | ☐ | Das kontoführende Institut hat dieses Zahlungskonto gekündigt beziehungsweise hat mir mitgeteilt, dass es dieses Zahlungskonto schließen wird. |  |
+|  |  | ☐ | Ich habe dieses Zahlungskonto gekündigt. |  |
+|  |  | ☐ | Obwohl ich bereits ein Zahlungskonto habe, kann ich dieses aus folgenden Gründen* nicht tatsächlich für die Ausführung von Zahlungsvorgängen nutzen: |  |
+|  |  |  | ☐ | Das Guthaben auf meinem Konto wird gepfändet und es handelt sich bei dem Konto nicht um ein Pfändungsschutzkonto. |
+|  |  |  | ☐ | Sonstiges: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+|  |  |  | * Wenn Sie dieses Konto zum Beispiel nicht für Überweisungen nutzen können, weil Ihnen kein Kredit eingeräumt worden ist, gilt dies nicht als Grund. |  |
+| 6. | Datum und Unterschrift: |  |  |  |
+|  | . . . . . . Ort, Datum | . . . . . . Unterschrift |  |  |
+| 7. | Übergabevermerk: Eine Kopie des ausgefüllten Formulars wurde der Antragstellerin/dem Antragsteller übergeben |  |  |  |
+|  | am (Datum) |  |  |  |
+|  | von (Vorname(n) und Name sowie Unterschrift der Mitarbeiterin/des Mitarbeiters des Kreditinstituts) |  |  |  |
+
+### Anlage 4 — (zu § 34 Absatz 4 Satz 3) Antrag auf Durchführung eines Verwaltungsverfahrens bei Ablehnung eines Antrags auf Abschluss eines Basiskontovertrags
+
+(Fundstelle: BGBl. I 2016, 744 bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Antrag auf Durchführung eines Verwaltungsverfahrens bei Ablehnung eines Antrags auf Abschluss eines Basiskontovertrags
+
+| Antrag auf Durchführung eines Verwaltungsverfahrens bei Ablehnung eines Antrags auf Abschluss eines Basiskontovertrags (§ 48 des Zahlungskontengesetzes) |  |
+| --- | --- |
+| An die Bundesanstalt für Finanzdienstleistungsaufsicht Postfach 12 53 53002 Bonn poststelle@bafin.de www.bafin.de/basiskonto |  |
+| Hiermit beantrage ich wegen der Ablehnung meines Antrags auf Abschluss eines Basiskontovertrags die Durchführung eines Verwaltungsverfahrens gegen . . . . . . (Name des Kreditinstituts). |  |
+| Meine Daten sind wie folgt: Herr/Frau . . . . . . Geburtsdatum . . . . . . Geburtsort . . . . . . Staatsangehörigkeit . . . . . . | (Vorname(n) und Nachname des Antragstellers) |
+| Wohnanschrift (Straße und Hausnummer)* . . . . . . Postleitzahl und Ort . . . . . . |  |
+| Telefon . . . . . . E-Mail . . . . . . | (optional) (optional) |
+| * Falls Wohnanschrift nicht vorhanden, etwa bei Obdachlosigkeit, postalische Anschrift. |  |
+| Ich habe beim oben genannten Kreditinstitut einen Antrag auf Abschluss eines Basiskontovertrags gestellt. |  |
+| Dieser Antrag |  |
+| ☒ * | liegt in Kopie bei |
+| ☐ ** | wurde von mir am . . . . . . (bitte Datum einsetzen) gestellt. |
+| Mein Antrag auf Abschluss eines Basiskontovertrags wurde vom Kreditinstitut abgelehnt. |  |
+| Diese Ablehnung |  |
+| ☒ * | liegt in Kopie bei |
+| ☐ ** | wurde mir am . . . . . . (bitte Datum einsetzen) mitgeteilt. Die Ablehnung wurde wie folgt begründet: . . . . . . . . . . . . (bitte ergänzen, soweit eine Begründung mitgeteilt wurde). |
+| ☐ ** | Ich habe zu dieser Ablehnung das Folgende zu erklären: . . . . . . . . . . . . . . . . . . . . . . . . (Hier können Sie eine Begründung Ihres Antrags erklären. Wenn Sie hier keine Erklärung abgeben möchten, wird die Bundesanstalt für Finanzdienstleistungsaufsicht Sie im Verlaufe des Verwaltungsverfahrens um weitere Informationen bitten, soweit erforderlich). |
+| Ort, Datum und Unterschrift des Antragstellers: . . . . . . |  |
+| Anmerkung: ☒ *: Bei Nichtzutreffen bitte streichen. ☐ **: Bei Zutreffen bitte ankreuzen. |  |

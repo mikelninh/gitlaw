@@ -2,7 +2,7 @@
 
 **Abkürzung:** TeleFinV 2026
 **Ausfertigungsdatum:** 2025-12-05
-**Stand:** V aufgeh. durch § 2 Satz 2 mWv 1.1.2027
+**Hinweis:** V aufgeh. durch § 2 Satz 2 mWv 1.1.2027
 
 ---
 

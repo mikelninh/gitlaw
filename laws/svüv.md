@@ -2,7 +2,8 @@
 
 **Abkürzung:** SVÜV
 **Ausfertigungsdatum:** 1991-07-24
-**Stand:** Neugefasst durch Bek. v. 24.3.1993 I 378;
+**Stand:** zuletzt geändert durch Art. 15 G v. 20.8.2021 I 3932
+**Hinweis:** Neugefasst durch Bek. v. 24.3.1993 I 378;
 
 ---
 
@@ -10,13 +11,21 @@
 
 (1) Diese Verordnung regelt die Versorgung im Sinne des Soldatenversorgungsgesetzes sowie des Soldatenentschädigungsgesetzes und der hierzu erlassenen Rechts- und Verwaltungsvorschriften und Richtlinien, die in der Anlage zu dieser Verordnung aufgeführt sind. Diese Verordnung gilt für
 
-1. Soldaten, die nach dem Inkrafttreten des Einigungsvertrages in dem in Artikel 3 des Einigungsvertrages genannten Gebiet (Beitrittsgebiet)a)auf Grund der Wehrpflicht Wehrdienst leisten,b)von ihrer ersten Ernennung oder Wiederernennung an verwendet oder dorthin versetzt wurden, und auf Grund der Wehrpflicht Wehrdienst leisten, von ihrer ersten Ernennung oder Wiederernennung an verwendet oder dorthin versetzt wurden, und
+1. Soldaten, die nach dem Inkrafttreten des Einigungsvertrages in dem in Artikel 3 des Einigungsvertrages genannten Gebiet (Beitrittsgebiet)
+
+a) auf Grund der Wehrpflicht Wehrdienst leisten,
+
+b) von ihrer ersten Ernennung oder Wiederernennung an verwendet oder dorthin versetzt wurden, und
 
 2. die Hinterbliebenen der in Nummer 1 genannten Soldaten.
+
+Sie gilt nach Maßgabe der §§ 3 und 4 auch für Berufssoldaten und Soldaten auf Zeit sowie für Soldaten im Ruhestand und ehemalige Soldaten auf Zeit, die im Beitrittsgebiet tätig werden.
 
 (2) Die in Anlage I Kapitel XIX Sachgebiet B Abschnitt III Nr. 5 des Einigungsvertrages vom 31. August 1990 (BGBl. 1990 II S. 885, 1146) sowie die in § 2 Absatz 2 bis 6, 9 bis 11 und 13 genannten Maßgaben gelten nicht für Soldaten auf Zeit und Berufssoldaten, deren Ernennung in unmittelbarem zeitlichen Anschluß an ein öffentlich-rechtliches Dienstverhältnis im früheren Bundesgebiet erfolgt.
 
 ### § 2 — Maßgaben
+
+(1) Das Soldatenversorgungsgesetz gilt unbeschadet der Regelungen in Anlage I Kapitel XIX Sachgebiet B Abschnitt III Nummer 5 des Einigungsvertrages vom 31. August 1990 (BGBl. 1990 II S. 885, 1146) mit den in den folgenden Absätzen bestimmten weiteren Maßgaben.
 
 (2) Wehrdienstzeiten, die ein Berufssoldat nach Vollendung des 17. Lebensjahres im Dienst der Nationalen Volksarmee zurückgelegt hat, gelten als ruhegehaltfähige Dienstzeit höchstens bis zu fünf Jahren, soweit nicht Absatz 5 oder 6 Anwendung findet.
 
@@ -58,6 +67,8 @@
 
 (1) Für Soldaten im Ruhestand und ehemalige Soldaten auf Zeit, die wegen ihrer besonderen Fachkenntnisse zum Zwecke der Aufbauhilfe im Beitrittsgebiet verwendet werden, findet § 68 des Soldatenversorgungsgesetzes ab dem 3. Oktober 1990 keine Anwendung. Ab dem 1. August 1991 findet § 68 des Soldatenversorgungsgesetzes auf diese Beschäftigungsverhältnisse insoweit Anwendung, als die Summe von Versorgungsbezügen und Verwendungseinkommen eine Höchstgrenze von 130 vom Hundert der Dienstbezüge überschreitet, nach denen sich bei Soldaten im Ruhestand das Ruhegehalt und bei ehemaligen Soldaten auf Zeit die Übergangsgebührnisse bemessen. Die erhöhte Höchstgrenze wird ab 1. August 1991 auf die Mindestkürzungsgrenze des § 68 Abs. 2 Nr. 1 des Soldatenversorgungsgesetzes angewandt.
 
+(2) Die ruhegehaltfähige Dienstzeit erhöht sich um die Zeit, die ein Soldat im Ruhestand in einer seine Arbeitskraft voll beanspruchenden, entgeltlichen Beschäftigung als Arbeitnehmer im öffentlichen Dienst im Beitrittsgebiet zurückgelegt hat, bis zum Höchstsatz von 75 vom Hundert der ruhegehaltfähigen Dienstbezüge.§ 97 Abs. 3 und 4 des Soldatenversorgungsgesetzes gilt entsprechend mit der Maßgabe, dass der in Satz 1 genannte Vomhundertsatz mit dem jeweiligen Anpassungsfaktor zu vervielfältigen ist.
+
 (3) Die Regelungen der Absätze 1 und 2 gelten nicht für Beschäftigungsverhältnisse, die nach dem 31. Dezember 1999 begründet werden.
 
 > § 4 Abs. 2 Satz 2 Kursivdruck: Gemäß Art. 15 Nr. 3 Buchst. b werden die Wörter "§ 96 Abs. 3 und 4 des Soldatenversorgungsgesetzes" durch die Wörter "§ 120 Abs. 3 und 4 des Soldatenversorgungsgesetzes" mWv 1.1.2025 ersetzt. Aufgrund textlicher Unstimmigkeit ist die Ändungsanweisung nicht ausführbar!
@@ -67,6 +78,8 @@
 ### Anlage — Verzeichnis der zum Soldatenversorgungsgesetz erlassenen Rechts- und Verwaltungsvorschriften und Richtlinien
 
 A. Gesetze
+
+(weggefallen)
 
 B. Rechtsverordnungen
 
@@ -83,3 +96,7 @@ B. Rechtsverordnungen
 C. Verwaltungsvorschriften
 
 Allgemeine Verwaltungsvorschriften zum Soldatenversorgungsgesetz in der jeweils geltenden Fassung
+
+D. Richtlinien:
+
+Richtlinien zum Soldatenversorgungsgesetz in der Fassung vom 10. Mai 1973 (BAnz. Nr. 121 vom 4. Juli 1973), zuletzt geändert durch die Richtlinie vom 31. Oktober 1977 (BAnz. Nr. 214 vom 15. November 1977).

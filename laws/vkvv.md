@@ -1,5 +1,4 @@
-# Verordnung über die Versicherungsnummer, die Kontoführung und den
-Versicherungsverlauf in der gesetzlichen Rentenversicherung
+# Verordnung über die Versicherungsnummer, die Kontoführung und den Versicherungsverlauf in der gesetzlichen Rentenversicherung
 
 **Abkürzung:** VKVV
 **Ausfertigungsdatum:** 2001-03-30
@@ -21,15 +20,15 @@ Die Datenstelle der Rentenversicherung vergibt für Versicherte, an die noch kei
 
 (1) Die Versicherungsnummer wird gemäß § 147 Abs. 2 des Sechsten Buches Sozialgesetzbuch nach Maßgabe der folgenden Absätze gebildet aus
 
-a)
+a) der Bereichsnummer,
 
-b)
+b) dem Geburtsdatum,
 
-c)
+c) dem Anfangsbuchstaben des Geburtsnamens,
 
-d)
+d) der Seriennummer und
 
-e)
+e) der Prüfziffer.
 
 (2) Die Bereichsnummer des vergebenden Rentenversicherungsträgers gemäß der Anlage bildet die ersten beiden Stellen.
 
@@ -85,6 +84,42 @@ Die Datenstelle der Rentenversicherung ist zur Aufgabenerfüllung nach § 150 de
 
 Der Bundesrat hat zugestimmt.
 
-### Anlage — (zu § 2 Abs. 2)
+### Anlage — (zu § 2 Abs. 2) Bereichsnummern
 
 Fundstelle des Originaltextes: BGBl. I 2004, 3290 u. 3291
+
+| Rentenversicherungsträger | Bereichsnummer |
+| --- | --- |
+| Regionalträger nach Gebiet: |  |
+| - Mecklenburg-Vorpommern | 02 |
+| - Thüringen | 03 |
+| - Brandenburg | 04 |
+| - Sachsen-Anhalt | 08 |
+| - Sachsen | 09 |
+| - Hannover | 10 |
+| - Westfalen | 11 |
+| - Hessen | 12 |
+| - Rheinprovinz | 13 |
+| - Oberbayern | 14 |
+| - Niederbayern-Oberpfalz | 15 |
+| - Rheinland-Pfalz | 16 |
+| - für das Saarland | 17 |
+| - Oberfranken und Mittelfranken | 18 |
+| - Freie und Hansestadt Hamburg | 19 |
+| - Unterfranken | 20 |
+| - Schwaben | 21 |
+| Württemberg | 23 |
+| Baden | 24 |
+| - Berlin | 25 |
+| - Schleswig-Holstein | 26 |
+| - Oldenburg-Bremen | 28 |
+| - Braunschweig | 29 |
+| Zentrale Zulagenstelle für Altersvermögen Zulagenummer nach § 90 Abs. 1 Satz 2 EStG | 40 |
+| Deutsche Rentenversicherung Bund | Die Bereichsnummer wird durch Addition der Zahl 40 mit der Bereichsnummer des Gebietes - wenn ein Regionalträger zuständig wäre -gebildet. |
+| Deutsche Rentenversicherung Knappschaft-Bahn-See Beschäftigung im Wirtschaftsbereich Bahn | 38 |
+| Beschäftigung im Wirtschaftsbereich Seefahrt | 39 |
+| Sonstige Zuständigkeit der Deutschen Rentenversicherung Knappschaft-Bahn-See für das Gebiet |  |
+| - Berlin, Bremen, Hamburg, Niedersachsen, Westfalen, Schleswig-Holstein | 80 |
+| - Hessen, Rheinprovinz | 81 |
+| - Baden, Württemberg, Bayern, Rheinland-Pfalz, Saarland | 82 |
+| - Brandenburg, Mecklenburg-Vorpommern, Sachsen-Anhalt, Sachsen, Thüringen | 89 |

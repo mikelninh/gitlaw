@@ -3,6 +3,7 @@
 **Abkürzung:** WeinV
 **Ausfertigungsdatum:** 1971-07-15
 **Stand:** Neugefasst durch Bek. v. 1.9.1993 I 1538, 1699 (1994, 1307);
+**Status:** Seit 2026-09-02 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

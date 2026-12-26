@@ -10,8 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Art 4: Kronzeugenregelung bei terroristischen
-Straftaten
+## Art 4: Kronzeugenregelung bei terroristischen Straftaten
 
 ### § 1
 
@@ -22,6 +21,8 @@ Offenbart der Täter oder Teilnehmer einer Straftat nach § 129a des Strafgesetz
 2. die Aufklärung einer solchen Straftat, falls er daran beteiligt war, über seinen eigenen Tatbeitrag hinaus zu fördern oder
 
 3. zur Ergreifung eines Täters oder Teilnehmers einer solchen Straftat zu führen,
+
+so kann der Generalbundesanwalt mit Zustimmung eines Strafsenats des Bundesgerichtshofes von der Verfolgung absehen, wenn die Bedeutung dessen, was der Täter oder Teilnehmer offenbart hat, insbesondere im Hinblick auf die Verhinderung künftiger Straftaten, dies im Verhältnis zu der eigenen Tat rechtfertigt.
 
 > (+++ Art. 4 § 1: Zur Anwendung vgl. Art. 4 § 5 +++)
 

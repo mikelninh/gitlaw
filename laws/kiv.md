@@ -1,5 +1,4 @@
-# Verordnung zur Abgabe von kaliumiodidhaltigen Arzneimitteln
-zur Iodblockade der Schilddrüse bei radiologischen Ereignissen
+# Verordnung zur Abgabe von kaliumiodidhaltigen Arzneimitteln zur Iodblockade der Schilddrüse bei radiologischen Ereignissen
 
 **Abkürzung:** KIV
 **Ausfertigungsdatum:** 2003-06-05

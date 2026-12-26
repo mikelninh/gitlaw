@@ -3,6 +3,7 @@
 **Abkürzung:** FinDPrV
 **Ausfertigungsdatum:** 2012-02-09
 **Stand:** Zuletzt geändert durch Art. 58 V v. 9.12.2019 I 2153
+**Status:** Seit 2026-12-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

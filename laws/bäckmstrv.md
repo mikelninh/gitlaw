@@ -1,7 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im
-fachtheoretischen Teil der Meisterprüfung
-für das Bäcker-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Bäcker-Handwerk
 
 **Abkürzung:** BäckMstrV
 **Ausfertigungsdatum:** 1997-02-28
@@ -16,6 +13,8 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 ## 1. Abschnitt: Berufsbild
 
 ### § 1 — Berufsbild
+
+(1) Dem Bäcker-Handwerk sind folgende Tätigkeiten zuzurechnen: Herstellung von Brot, Brötchen und sonstigem Kleingebäck, Feinen Backwaren, insbesondere Torten, Desserts und Dauerbackwaren, sowie von Speiseeis.
 
 (2) Dem Bäcker-Handwerk sind folgende Kenntnisse und Fertigkeiten zuzurechnen:
 
@@ -93,11 +92,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 37. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte, Maschinen und Anlagen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -112,6 +109,8 @@ Prüfung (Teil I)
 1. ein Sortiment Backwaren aus dem Bereich Brot und Kleingebäck, bestehend aus einer Spezialbrotsorte unter Verwendung von Natursauerteig sowie aus speziellen Kleingebäcken aus mindestens zwei verschiedenen Teigen,
 
 2. ein Sortiment Feiner Backwaren, bestehend aus einer Festtagstorte sowie aus Desserts aus verschiedenen Massen unter Verwendung von Creme und Sahne;
+
+dabei sind die zu verwendenden Sauerteige, Mischungen und Dekormittel selbst herzustellen. Eine der Arbeiten soll als Schaustück gestaltet werden. Außerdem ist ein Schaufenster unter Einbeziehung des Schaustückes zu gestalten, in dem die Meisterprüfungsarbeit Mittelpunkt sein soll.
 
 (2) Mit der Meisterprüfungsarbeit sind die Herstellungsrezepte, eine Aufstellung über die erforderlichen lebensmittelrechtlichen Kennzeichnungen sowie die Kalkulation vorzulegen.
 
@@ -143,20 +142,53 @@ Prüfung (Teil I)
 
 11. verkaufsgerechtes Präsentieren und Dekorieren sowie Verkaufen und Verpacken von Backwaren nach Beratung;
 
+dabei sind die zu verwendenden Sauerteige, Mischungen und Dekormittel selbst herzustellen.
+
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
-(Teil II)
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1. Fachrechnen:a)Ausbeuteberechnungen, insbesondere Teig-, Back- und Volumenausbeute, b)Material- und Verlustberechnungen, c)Berechnung von Mischungsverhältnissen und Sauerteigführungsschemen; Ausbeuteberechnungen, insbesondere Teig-, Back- und Volumenausbeute, Material- und Verlustberechnungen, Berechnung von Mischungsverhältnissen und Sauerteigführungsschemen;
+1. Fachrechnen:
 
-2. Fachtechnologie:a)berufsbezogene Biologie, Physik und Chemie, insbesondere Lebensmittelchemie, b)Gär- und Backvorgang, c)Arten physikalischer, chemischer und biologischer Lockerung, d)Funktionsweise der Backofensysteme, Kälteanlagen und Maschinen, e)Steuerung des Kühlens, Frostens, Entfrostens und Unterbrechens der Gärung, f)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, des Umweltschutzes, insbesondere der Abfallbeseitigung, sowie der rationellen Energieverwendung, g)berufsbezogene Vorschriften und Bestimmungen, insbesondere des Lebensmittelrechts, der Lebensmittelüberwachung und der Hygiene, h)berufsbezogene Produktprüfungen, insbesondere Qualitätsprüfungen nach verschiedenen Systemen, i)Produkthaftung und Qualitätsmanagement, insbesondere Qualitätssicherungssysteme; berufsbezogene Biologie, Physik und Chemie, insbesondere Lebensmittelchemie, Gär- und Backvorgang, Arten physikalischer, chemischer und biologischer Lockerung, Funktionsweise der Backofensysteme, Kälteanlagen und Maschinen, Steuerung des Kühlens, Frostens, Entfrostens und Unterbrechens der Gärung, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, des Umweltschutzes, insbesondere der Abfallbeseitigung, sowie der rationellen Energieverwendung, berufsbezogene Vorschriften und Bestimmungen, insbesondere des Lebensmittelrechts, der Lebensmittelüberwachung und der Hygiene, berufsbezogene Produktprüfungen, insbesondere Qualitätsprüfungen nach verschiedenen Systemen, Produkthaftung und Qualitätsmanagement, insbesondere Qualitätssicherungssysteme;
+a) Ausbeuteberechnungen, insbesondere Teig-, Back- und Volumenausbeute,
 
-3. Roh- und Hilfsstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Frischhaltung, Lagerung und Entsorgung der berufsbezogenen Roh- und Hilfsstoffe;
+b) Material- und Verlustberechnungen,
 
-4. Kalkulation, Verkaufskunde und -förderung:a)Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren, b)berufsbezogene Verkaufskunde und -förderung, insbesondere Verkaufspsychologie und -techniken, c)berufsbezogene Abrechnungssysteme. Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren, berufsbezogene Verkaufskunde und -förderung, insbesondere Verkaufspsychologie und -techniken, berufsbezogene Abrechnungssysteme.
+c) Berechnung von Mischungsverhältnissen und Sauerteigführungsschemen;
+
+2. Fachtechnologie:
+
+a) berufsbezogene Biologie, Physik und Chemie, insbesondere Lebensmittelchemie,
+
+b) Gär- und Backvorgang,
+
+c) Arten physikalischer, chemischer und biologischer Lockerung,
+
+d) Funktionsweise der Backofensysteme, Kälteanlagen und Maschinen,
+
+e) Steuerung des Kühlens, Frostens, Entfrostens und Unterbrechens der Gärung,
+
+f) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes, des Umweltschutzes, insbesondere der Abfallbeseitigung, sowie der rationellen Energieverwendung,
+
+g) berufsbezogene Vorschriften und Bestimmungen, insbesondere des Lebensmittelrechts, der Lebensmittelüberwachung und der Hygiene,
+
+h) berufsbezogene Produktprüfungen, insbesondere Qualitätsprüfungen nach verschiedenen Systemen,
+
+i) Produkthaftung und Qualitätsmanagement, insbesondere Qualitätssicherungssysteme;
+
+3. Roh- und Hilfsstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Frischhaltung, Lagerung und Entsorgung der berufsbezogenen Roh- und Hilfsstoffe;
+
+4. Kalkulation, Verkaufskunde und -förderung:
+
+a) Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren,
+
+b) berufsbezogene Verkaufskunde und -förderung, insbesondere Verkaufspsychologie und -techniken,
+
+c) berufsbezogene Abrechnungssysteme.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

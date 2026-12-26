@@ -34,3 +34,7 @@ b) nach § 4 Abs. 2 G 131 und § 4b Abs. 1 G 131 Personen den in § 4 Abs. 1 Sat
 c) nach § 35 Abs. 1 Satz 2 G 131 die Dienstunfähigkeit eines Beamten zur Wiederverwendung festzustellen.
 
 ### Schlußformel
+
+Diese Anordnung ergeht im Einvernehmen mit dem Bundesminister des Innern und Bundesminister der Finanzen und tritt am Tag nach ihrer Verkündung im Bundesanzeiger in Kraft.
+
+Der Bundesminister für das Post- und Fernmeldewesen

@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### Anlage — Amtliches Gewährzeichen für die Ausfuhrförderung
+
+(Fundstelle: BGBl. I 1972, 455)
+
+[Abbildung: siehe amtliche Fassung]

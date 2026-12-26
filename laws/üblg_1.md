@@ -46,6 +46,8 @@
 
 ### § 2
 
+(Durch Zeitablauf überholt)
+
 ### § 3
 
 (1) Mit Wirkung ab 1. April 1950 gehen auf den Bund über:
@@ -118,6 +120,8 @@ Besatzungskosten und Auftragsausgaben (§ 1 Abs. 1 Ziff. 1) sind die Aufwendunge
 
 (2) Die in Absatz 1 bezeichneten Aufwendungen gehen auf den Bund nur insoweit über, als sie durch Anordnungen der Besatzungsmächte verursacht sind.
 
+(3) Die in Absatz 1 Ziff. 9 bis 12 bezeichneten Aufwendungen gehen nur für das Rechnungsjahr 1950 auf den Bund über.
+
 (4) Die Bundesregierung wird ermächtigt, die in Absatz 1 bezeichneten Aufwendungen durch eine mit Zustimmung des Bundesrates zu erlassende Rechtsverordnung näher zu bestimmen.
 
 ## 2.: Kriegsfolgenhilfe
@@ -140,6 +144,8 @@ Besatzungskosten und Auftragsausgaben (§ 1 Abs. 1 Ziff. 1) sind die Aufwendunge
 
 ### § 8
 
+Fürsorgekosten sind die Pflichtleistungen, die im Rahmen der Verordnung über die Fürsorgepflicht in der Fassung vom 20. August 1953 (Bundesgesetzblatt I S. 967), der Reichsgrundsätze über Voraussetzung, Art und Maß der öffentlichen Fürsorge in der Fassung vom 20. August 1953 (Bundesgesetzbl. I S. 967) und der hierzu ergangenen Ausführungsvorschriften in Verbindung mit den durch die Fürsorgerechtsprechung entwickelten Grundsätzen nach den örtlich maßgebenden, über Anordnungen des Landes nicht hinausgehenden Richtsätzen und Richtlinien der öffentlichen Fürsorge gewährt werden.
+
 > § 8 Kursivdruck: Reichsgrundsätze über Voraussetzung, Art und Maß der öffentlichen Fürsorge v. 4.12.1924 I 765 aufgeh. mit Ausnahme des § 6 Abs. 1 Buchst. d durch § 153 Abs. 2 Nr. 3 BSHG v. 30.6.1961 I 815, 841 2170-1; vgl. auch Abs. 3 u. 4 des vorgen. §; V über die Fürsorgepflicht v. 13.2.1924 I 100 aufgeh. durch § 153 Abs. 2 Nr. 2 BSHG v. 30.6.1961 I 815, 841 2170-1
 
 ### § 9
@@ -154,7 +160,15 @@ Fürsorgekosten sind auch
 
 2. die Kosten der Erholungsfürsorge für Mütter, Kinder und Jugendliche aus dem Kreise der Kriegsfolgenhilfe-Empfänger, wenn die Erholungsfürsorge nach Bescheinigung des Gesundheitsamtes zur Wiederherstellung der Gesundheit oder zur Verhütung einer erkennbar drohenden Gesundheitsschädigung notwendig ist;
 
-3. die auf Grund der folgenden Sonderbestimmungen auf dem Gebiet des Fürsorge- und Gesundheitswesens an die Personengruppen der Kriegsfolgenhilfe geleisteten Zahlungen, auch soweit diese über den örtlich maßgebenden Sätzen der allgemeinen öffentlichen Fürsorge liegen:a)Verordnung über Tuberkulosehilfe vom 8. September 1942 (Reichsgesetzbl. I S. 549), b)Verordnung über die Fürsorge für Kriegsblinde und hirnverletzte Kriegsbeschädigte vom 28. Juni 1940 (Reichsgesetzbl. I S. 937), c)Gesetz zur Bekämpfung der Geschlechtskrankheiten vom 23. Juli 1953 (Bundesgesetzbl. I S. 700) Verordnung über Tuberkulosehilfe vom 8. September 1942 (Reichsgesetzbl. I S. 549), Verordnung über die Fürsorge für Kriegsblinde und hirnverletzte Kriegsbeschädigte vom 28. Juni 1940 (Reichsgesetzbl. I S. 937), Gesetz zur Bekämpfung der Geschlechtskrankheiten vom 23. Juli 1953 (Bundesgesetzbl. I S. 700) mit ihren Ausführungsbestimmungen.
+3. die auf Grund der folgenden Sonderbestimmungen auf dem Gebiet des Fürsorge- und Gesundheitswesens an die Personengruppen der Kriegsfolgenhilfe geleisteten Zahlungen, auch soweit diese über den örtlich maßgebenden Sätzen der allgemeinen öffentlichen Fürsorge liegen:
+
+a) Verordnung über Tuberkulosehilfe vom 8. September 1942 (Reichsgesetzbl. I S. 549),
+
+b) Verordnung über die Fürsorge für Kriegsblinde und hirnverletzte Kriegsbeschädigte vom 28. Juni 1940 (Reichsgesetzbl. I S. 937),
+
+c) Gesetz zur Bekämpfung der Geschlechtskrankheiten vom 23. Juli 1953 (Bundesgesetzbl. I S. 700)
+
+mit ihren Ausführungsbestimmungen.
 
 ### § 11
 
@@ -163,6 +177,8 @@ Fürsorgekosten sind auch
 (2)
 
 ### § 12
+
+Werden auf Grund landesrechtlicher Bestimmungen, die nach dem 8. Mai 1945 erlassen sind, an Stelle von Fürsorgeleistungen Leistungen gewährt, die nach anderen Grundsätzen als denen der Verordnung über die Fürsorgepflicht in der Fassung vom 20. August 1953 (Bundesgesetzbl. I S. 967) bemessen, insbesondere nicht von der im Einzelfall nachgewiesenen Hilfsbedürftigkeit abhängig gemacht worden sind, so übernimmt der Bund nur die Kosten, die bei Anwendung der Vorschriften der Fürsorgepflichtverordnung aufzuwenden gewesen wären. Das gleiche gilt für Fürsorgeleistungen, die Kriegsfolgenhilfe-Empfängern nach anderen Richtsätzen oder Richtlinien (§ 8) gewährt werden als den übrigen Empfängern der öffentlichen Fürsorge.
 
 > § 12 Kursivdruck: V über die Fürsorgepflicht v. 13.2.1924 I 100 aufgeh. durch § 153 Abs. 2 Nr. 2 BSHG v. 30.6.1961 I 815, 841 2170-1
 
@@ -178,11 +194,15 @@ Die Bundesregierung wird ermächtigt, mit Zustimmung des Bundesrates
 
 ### § 14
 
+(1) Der Bund trägt die Kosten der Umsiedlung Heimatvertriebener im Sinne des § 2 der Verordnung über die Umsiedlung von Heimatvertriebenen aus den Ländern Bayern, Niedersachsen und Schleswig-Holstein vom 29. November 1949 (Bundesgesetzbl. 1950 S. 4) und der Personen, die durch Gesetz oder durch Rechtsverordnung auf Grund des Artikels 119 des Grundgesetzes in die Umsiedlung einbezogen werden.
+
 (2) Als Umsiedlung gilt die Umsiedlung von Land zu Land, die Umsiedlung zum Zwecke der Familienzusammenführung und die Umsiedlung innerhalb des Landes, sowohl im Wege des Sammeltransportes wie des Einzeltransportes. Entsprechendes gilt für etwaige Umsiedlungen aus Gebieten außerhalb des Bundes in das Bundesgebiet.
 
 (3) Kosten der Umsiedlung sind die Kosten des Transportes vom bisherigen Aufenthaltsort zum neuen Aufenthaltsort, der Verpflegung während der Reise, des Begleitpersonals und ein Überbrückungsgeld zur Deckung der ersten Bedürfnisse am Aufnahmeort, soweit diese Kosten nicht von anderer Seite, insbesondere von der Arbeitslosenversicherung zu tragen sind.
 
 ### § 14a
+
+(1) Der Bund trägt die Kosten der Auswanderung von Kriegsfolgenhilfe-Empfängern. Als Kriegsfolgenhilfe-Empfänger gelten die in § 7 Abs. 2 genannten Personen auch dann, wenn sie nicht von den Fürsorgeverbänden unterstützt werden, aber andere Sozialleistungen erhalten, oder wenn sie hilfsbedürftig im Sinne der Fürsorgepflichtverordnung (§ 8) sind.
 
 (2) Kosten der Auswanderung sind die Kosten des Transportes vom bisherigen Aufenthaltsort bis zum Grenzübertritt oder bis zur Einschiffung, der Verpflegung während der Reise, des Begleitpersonals, der vorgeschriebenen amtlichen Überprüfung und ärztlichen Untersuchung sowie der lagermäßigen Unterbringung und Versorgung.
 
@@ -236,6 +256,8 @@ i) Rentenauslagen für im Land Rheinland-Pfalz wohnende Berechtigte der frühere
 
 (2) Wenn ein Land vor dem 1. April 1950 Mittel aufgewendet hat, um die fristgerechte Leistung von Zahlungen für den Monat April 1950 sicherzustellen, hat der Bund diese Mittel dem Land zu erstatten. Das gleiche gilt für Vorschüsse und Abschlagszahlungen der Länder an die auszahlenden Stellen, soweit die Vorschüsse und Abschlagszahlungen nicht für die Zeit bis zum 31. März 1950 verwendet worden sind.
 
+(3) Außer den in den §§ 5 und 6 bezeichneten Aufwendungen für Besatzungskosten und Auftragsausgaben trägt der Bund auch die sonstigen Ausgaben, die von den Besatzungsmächten als Besatzungskosten und als Auftragsausgaben vorgeschrieben und in der Zeit nach dem 31. März 1950 zu leisten sind (Auslaufkosten). § 2 Ziff. 1 und Ziff. 2 finden entsprechende Anwendung.
+
 (4) Soweit die von einem Land im Monat März 1950 gemachten Aufwendungen für Besatzungslasten hinter dem Durchschnittsbetrag der monatlichen Aufwendungen in der Zeit vom 1. Oktober 1949 bis 28. Februar 1950 zurückbleiben, hat das Land den Unterschiedsbetrag an den Bund abzuführen. Die Abführung unterbleibt, wenn und soweit das Land nachweist, daß der Rückgang der Ausgaben überwiegend auf Tatbeständen beruht, die von dem Land nicht beeinflußt werden können.
 
 (5) Wenn in einem Lande bis zum 31. März 1950 fällige Zahlungen für Besatzungsleistungen durch ausdrückliche Erklärung oder durch Stillhalten der Besatzungsmacht über den 31. März 1950 hinaus gestundet sind oder nach Ablauf der Stundung vor dem 1. April 1950 im März 1950 nicht erfüllt sind, so fallen diese Verpflichtungen dem Land zur Last.
@@ -247,6 +269,8 @@ i) Rentenauslagen für im Land Rheinland-Pfalz wohnende Berechtigte der frühere
 2. die für die Zeit bis zum 31. März 1950 aufzuwendenden Leistungen (einschließlich Verwaltungskosten) für Kriegsbeschädigte, Kriegshinterbliebene und ihnen gleichgestellte Personen und für die Arbeitslosenfürsorge,
 
 3. die für die Zeit bis zum 31. März 1950 bestimmten Zuschüsse an die Träger der Sozialversicherung und an die Arbeitslosenversicherung
+
+nicht decken, bleibt das Land mit dem Unterschiedsbetrag belastet.
 
 > § 18 Abs. 3 Kursivdruck: § 2 durch Zeitablauf überholt.
 
@@ -266,6 +290,8 @@ a) den Grundsätzen der §§ 18 und 19 dieses Gesetzes entspricht,
 
 b) durch Maßnahmen beeinflußt worden ist, die bei billiger Berücksichtigung der Interessen des Bundes und des Landes mit dem Sinn der Überleitungsregelung nicht vereinbar sind.
 
+Solche Prüfungen sind gemeinsam mit der obersten Rechnungsprüfungsbehörde des Landes vorzunehmen. Die hierbei getroffenen Entscheidungen sind für die Beteiligten verbindlich.
+
 (2) Zur Entscheidung von grundsätzlichen Fragen, die bei diesen Prüfungen auftreten, kann bei Meinungsverschiedenheiten jede der beteiligten obersten Rechnungsprüfungsbehörden den Vereinigten Senat (§ 10 des Gesetzes über Errichtung und Aufgaben des Bundesrechnungshofes vom 27. November 1950 - Bundesgesetzbl. S. 765 -) anrufen.
 
 ### § 21
@@ -278,11 +304,35 @@ b) durch Maßnahmen beeinflußt worden ist, die bei billiger Berücksichtigung d
 
 (1) Die im Geltungsbereich des Gesetzes entstehenden Aufwendungen für die in § 1 Abs. 1 Ziff. 3 bis 6 aufgeführten Sachgebiete werden vom Bund durch Leistung von Pauschbeträgen an die Länder abgegolten. Die Abgeltung erfolgt in den Fällen des § 1 Abs. 1 Ziff. 3 zweiter Halbsatz gemäß § 21b, im übrigen gemäß den nachfolgenden Absätzen.
 
+(2) Der einem Land nach Absatz 1 zustehende Pauschbetrag wird nach einem Grundbetrag errechnet. Der Grundbetrag eines Landes ist die Summe der in den Monaten Juli 1953 bis Juni 1954 (Bezugszeitraum) in seinem Gebiet entstandenen Aufwendungen (Absatz 1). Hierbei werden die Aufwendungen für die in § 10 Ziff. 1, 2, 3a und 3c bezeichneten Sachgebiete mit 110 vom Hundert angesetzt; zu den Aufwendungen in diesem Sinne gehören auch die Aufwendungen für die in § 7 Abs. 2 Ziff. 3 genannten Personen.
+
 (3) Maßgebend für die Errechnung der Grundbeträge sind
 
 1. die nach den Vorschriften dieses Gesetzes für den Bezugszeitraum verrechneten und von den Landesabrechnungsstellen als sachlich richtig bestätigten Aufwendungen und
 
 2. die in dem Bezugszeitraum von den Trägern der gesetzlichen Rentenversicherung nach dem Erlaß des Reichsarbeitsministers vom 3. Juni 1944 (Amtliche Nachrichten des Reichsversicherungsamtes 1944 S. 150) geleisteten Aufwendungen der Tuberkulosehilfe für die in § 7 Abs. 2 genannten Personen, soweit diese Aufwendungen auf die Landesfürsorgeverbände übergegangen sind.
+
+Erhebt der Bundesrechnungshof auf Grund seiner Prüfung Erinnerungen, gilt § 20 Abs. 1 Sätze 2 und 3 und Abs. 2 entsprechend.
+
+(4) Der Pauschbetrag beträgt in vom Hundert des Grundbetrages:
+
+| im Rechnungsjahr 1955: | 100 |
+| --- | --- |
+| im Rechnungsjahr 1956: | 95 |
+| im Rechnungsjahr 1957: | 90 |
+| im Rechnungsjahr 1958: | 85 |
+| im Rechnungsjahr 1959: | 80 |
+| im Rechnungsjahr 1960: | 75 |
+| im Rechnungsjahr 1961: | 70 |
+| im Rechnungsjahr 1962: | 65 |
+| im Rechnungsjahr 1963: | 60 |
+| im Rechnungsjahr 1964: | 55 |
+| im Rechnungsjahr 1965: | 45 |
+| im Rechnungsjahr 1966: | 35 |
+| im Rechnungsjahr 1967: | 25 |
+| im Rechnungsjahr 1968: | 15 |
+
+Ab 1. April 1969 fällt die Leistung von Pauschbeträgen weg.
 
 (5) Die vorstehenden Bestimmungen gelten für die ab 1. April 1955 geleisteten Ausgaben und eingegangenen Einnahmen im Sinne des Absatzes 1. Die Pauschbeträge sind den Ländern in monatlichen Teilbeträgen zu überweisen; die Länder überweisen die Pauschbeträge den Landes- und Bezirksfürsorgeverbänden und den gegebenenfalls sonst beteiligten Aufgabenträgern zur Deckung der von ihnen zu gewährenden Leistungen der Kriegsfolgenhilfe.
 
@@ -293,6 +343,8 @@ b) durch Maßnahmen beeinflußt worden ist, die bei billiger Berücksichtigung d
 > § 21a Abs. 2: Kursivdruck s. Fußnote zu § 10 Nr. 3 Buchst. a) u. Text zu § 10 Nr. 1
 
 ### § 21b
+
+(1) Für die in § 1 Abs. 1 Ziff. 3 zweiter Halbsatz bezeichneten Fürsorgekosten stehen den Ländern jährliche Pauschbeträge in Höhe der in ihrem Gebiet im Haushaltsjahr 1975 entstandenen Aufwendungen zu. Als Aufwendungen gelten auch Leistungen nach § 12 dieses Gesetzes und 75 vom Hundert der Leistungen nach den §§ 276 und 276a des Lastenausgleichsgesetzes in der Fassung der Bekanntmachung vom 1. Oktober 1969 (BGBl. I S. 1909), zuletzt geändert durch Artikel 35 des Einführungsgesetzes zur Abgabenordnung vom 14. Dezember 1976 (BGBl. I S. 3341), für die in § 7 Abs. 2 Ziff. 3 genannten Personen.
 
 (2) Die Pauschbeträge sind in den Haushaltsjahren 1976 bis einschließlich 1981 in vierteljährlich im voraus fälligen Teilbeträgen an die Länder zu überweisen. Soweit die Länder nicht selbst Aufgabenträger sind, überweisen sie die Zahlungen an die beteiligten Aufgabenträger zur pauschalen Abgeltung der von ihnen zu gewährenden Leistungen. Ab 1. Januar 1982 fällt die Leistung von Pauschbeträgen weg.
 
@@ -308,6 +360,16 @@ Die Ansprüche des Bundes auf den Ausgleich von Vorteilen, die den Ländern aus 
 
 (2) Der Bund stellt statt der Länder Baden, Rheinland-Pfalz, Württemberg-Hohenzollern und des bayerischen Kreises Lindau die Schuldverschreibungen aus, die auf Grund von Artikel II der Gesetze Nr. 67 und der Verordnung Nr. 223 der Militärregierungen der Bank deutscher Länder zu übergeben sind. Der Bund erhält die nach Artikel IV der Gesetze Nr. 67 und der Verordnung Nr. 223 der Militärregierungen von der Gebietskörperschaft Groß-Berlin auszustellenden Schuldverschreibungen in voller Höhe.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel IV Sachgebiet B Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel IV Sachgebiet B Abschnitt III (BGBl. II 1990, 889, 994) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-2. Erstes Überleitungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 603-3, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 1 des Gesetzes vom 8. Juni 1977 (BGBl. I S. 801) mit folgenden Maßgaben:a)Bund und Länder tragen die Kosten der Rückführung, der Suchdienste, der Erstaufnahme, der vorläufigen Unterbringung und Eingliederung von Aussiedlern entsprechend der derzeitigen Praxis. b)§ 1 Abs. 1 Nr. 8, Abs. 2 und 3, § 4 Abs. 2 und § 21 treten in dem in Artikel 3 des Vertrages genannten Gebiet am 1. Januar 1991 in Kraft. c)Im übrigen findet das Gesetz keine Anwendung. Bund und Länder tragen die Kosten der Rückführung, der Suchdienste, der Erstaufnahme, der vorläufigen Unterbringung und Eingliederung von Aussiedlern entsprechend der derzeitigen Praxis. § 1 Abs. 1 Nr. 8, Abs. 2 und 3, § 4 Abs. 2 und § 21 treten in dem in Artikel 3 des Vertrages genannten Gebiet am 1. Januar 1991 in Kraft. Im übrigen findet das Gesetz keine Anwendung.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+2. Erstes Überleitungsgesetz in der im Bundesgesetzblatt Teil III, Gliederungsnummer 603-3, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 1 des Gesetzes vom 8. Juni 1977 (BGBl. I S. 801)
+
+mit folgenden Maßgaben:
+
+a) Bund und Länder tragen die Kosten der Rückführung, der Suchdienste, der Erstaufnahme, der vorläufigen Unterbringung und Eingliederung von Aussiedlern entsprechend der derzeitigen Praxis.
+
+b) § 1 Abs. 1 Nr. 8, Abs. 2 und 3, § 4 Abs. 2 und § 21 treten in dem in Artikel 3 des Vertrages genannten Gebiet am 1. Januar 1991 in Kraft.
+
+c) Im übrigen findet das Gesetz keine Anwendung.

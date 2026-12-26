@@ -15,20 +15,17 @@
 
 -
 
-### § 3 — Änderung des Gesetzes zur Einführung von Vorschriften
-des Lastenausgleichsrechts im Saarland
+### § 3 — Änderung des Gesetzes zur Einführung von Vorschriften des Lastenausgleichsrechts im Saarland
 
 -
 
-### § 4 — Änderung des Vierzehnten Gesetzes zur Änderung
-des Lastenausgleichsgesetzes
+### § 4 — Änderung des Vierzehnten Gesetzes zur Änderung des Lastenausgleichsgesetzes
 
 -
 
 ## Art II: Überleitungs- und Schlußvorschriften
 
-### § 5 — Überleitungsvorschrift zu § 230 des
-Lastenausgleichsgesetzes
+### § 5 — Überleitungsvorschrift zu § 230 des Lastenausgleichsgesetzes
 
 Soweit Leistungen aus dem Härtefonds (§§ 301, 301a LAG) an Personen gewährt worden sind, die selbst oder deren Ehegatten Vertreibungsschäden oder Ostschäden geltend machen können, gilt folgendes:
 

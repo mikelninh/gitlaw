@@ -1,6 +1,4 @@
-# Zweiundzwanzigste Verordnung zur Durchführung des Gesetzes über
-Arbeitsvermittlung und Arbeitslosenversicherung (Fach- und Führungskräfte aus
-Entwicklungsländern)
+# Zweiundzwanzigste Verordnung zur Durchführung des Gesetzes über Arbeitsvermittlung und Arbeitslosenversicherung (Fach- und Führungskräfte aus Entwicklungsländern)
 
 **Abkürzung:** AVAVGDV 22
 **Ausfertigungsdatum:** 1967-05-11

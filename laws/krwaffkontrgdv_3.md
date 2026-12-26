@@ -1,5 +1,4 @@
-# Dritte Verordnung zur Durchführung des Gesetzes über die Kontrolle von
-Kriegswaffen
+# Dritte Verordnung zur Durchführung des Gesetzes über die Kontrolle von Kriegswaffen
 
 **Abkürzung:** KrWaffKontrGDV 3
 **Ausfertigungsdatum:** 1969-07-11
@@ -22,3 +21,5 @@ Auf Grund des § 23 des Gesetzes über die Kontrolle von Kriegswaffen vom 20. Ap
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Wirtschaft Der Bundesminister der Finanzen

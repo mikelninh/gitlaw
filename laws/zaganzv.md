@@ -80,6 +80,8 @@ Auf Grund des § 11 Absatz 2 Satz 1 und 3 sowie des § 29 Absatz 2 Satz 1 und 3 
 
 2. der Erhöhung einer bedeutenden Beteiligung nach § 14 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 2c Absatz 1 Satz 6 des Kreditwesengesetzes
 
+ist mit dem Formular „Erwerb-Erhöhung“ der Anlage 1 dieser Verordnung anzuzeigen. Bei komplexen Beteiligungsstrukturen ist der Anzeige zusätzlich das Formular „Komplexe Beteiligungsstrukturen“ der Anlage 2 dieser Verordnung sowie ein Schaubild der beabsichtigten Beteiligungsstruktur unter Angabe der jeweils gehaltenen Kapital- und Stimmrechtsanteile in Prozent beizufügen. Komplexe Beteiligungsstrukturen liegen insbesondere vor bei Beteiligungen, die gleichzeitig unmittelbar und mittelbar über ein oder mehrere Unternehmen, über mehrere Beteiligungsketten, im Zusammenwirken mit anderen, über Treuhandverhältnisse oder in anderen Fällen der Zurechnung von Stimmrechtsanteilen nach § 1 Absatz 9 Satz 2 und 3 des Kreditwesengesetzes in Verbindung mit § 34 Absatz 1 und 2 und § 35 des Wertpapierhandelsgesetzes gehalten werden. Die Absichtsanzeigen sind vollständig im Sinne des § 14 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 2c Absatz 1 Satz 7 und Absatz 1a Satz 1 des Kreditwesengesetzes, wenn das Formular nach Satz 1 vollständig ausgefüllt ist und alle erforderlichen Anlagen beigefügt sind. Können nicht alle erforderlichen Anlagen beigefügt werden, sind die Gründe hierfür anzugeben und die fehlenden Anlagen unverzüglich nachzureichen. Erst mit deren Eingang gelten die Absichtsanzeigen als vollständig. Eine Anzeige gilt für die Zwecke des § 14 Absatz 1 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 2c Absatz 1 Satz 7 des Kreditwesengesetzes als vollständig eingegangen, wenn sie bei der Bundesanstalt vollständig eingegangen ist.
+
 (3) Ist der Anzeigepflichtige ein Institut mit Sitz im Inland, sind den Absichtsanzeigen keine Unterlagen und Erklärungen entsprechend § 8 Nummer 1 bis 5 und den §§ 9 bis 14 der Inhaberkontrollverordnung beizufügen. Ist der Anzeigepflichtige ein in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassenes Institut, sind den Absichtsanzeigen keine Unterlagen und Erklärungen entsprechend den §§ 9 und 10 der Inhaberkontrollverordnung beizufügen.
 
 (4) Der Inhaber einer bedeutenden Beteiligung hat jeden neu bestellten gesetzlichen oder satzungsmäßigen Vertreter oder neuen persönlich haftenden Gesellschafter mit den für die Beurteilung von dessen Zuverlässigkeit wesentlichen Tatsachen entsprechend des § 18 der Inhaberkontrollverordnung anzuzeigen. Das Ausscheiden eines gesetzlichen oder satzungsmäßigen Vertreters oder eines persönlich haftenden Gesellschafters ist ebenfalls anzuzeigen.
@@ -91,6 +93,8 @@ Auf Grund des § 11 Absatz 2 Satz 1 und 3 sowie des § 29 Absatz 2 Satz 1 und 3 
 1. der Verringerung einer bedeutenden Beteiligung nach § 14 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 2c Absatz 3 Satz 1 des Kreditwesengesetzes oder
 
 2. der Aufgabe einer bedeutenden Beteiligung nach § 14 Absatz 1 Satz 2 des Zahlungsdiensteaufsichtsgesetzes in Verbindung mit § 2c Absatz 3 Satz 1 des Kreditwesengesetzes
+
+ist mit dem Formular „Aufgabe-Verringerung“ der Anlage 3 dieser Verordnung anzuzeigen. Bei komplexen Beteiligungsstrukturen ist der Anzeige zusätzlich das Formular „Komplexe Beteiligungsstrukturen“ der Anlage 2 dieser Verordnung beizufügen.
 
 (2) Der Anzeigepflichtige hat in einer Anlage zu dem Formular nach Absatz 1 Satz 1 zu erklären, auf wen er die Kapital- oder Stimmrechtsanteile übertragen wird. Ist ihm diese Angabe nicht möglich, hat er dies in der Anlage zu begründen.
 
@@ -142,9 +146,21 @@ Wird der Jahresabschluss ohne Änderungen festgestellt, so genügt die Mitteilun
 
 15. gegebenenfalls das Datum der letzten und der nächsten geplanten Prüfung durch das Institut beim Auslagerungsunternehmen,
 
-16. gegebenenfalls die Firmen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von durch das Auslagerungsunternehmen beauftragten Subunternehmen, an die wesentliche Teile einer wesentlichen Aktivität oder eines wesentlichen Prozesses weiter ausgelagert werden sollen oder wurden, jeweils einschließlich a)des Staates, in dem diese beauftragten Unternehmen registriert sind,b)des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, undc)gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden, des Staates, in dem diese beauftragten Unternehmen registriert sind, des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, und gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+16. gegebenenfalls die Firmen und die Handelsregisternummern oder andere eindeutige Identifikationsnummern von durch das Auslagerungsunternehmen beauftragten Subunternehmen, an die wesentliche Teile einer wesentlichen Aktivität oder eines wesentlichen Prozesses weiter ausgelagert werden sollen oder wurden, jeweils einschließlich
 
-17. das Ergebnis der Bewertung der Ersetzbarkeit des Auslagerungsunternehmens durch a)die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“,b)die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Institut undc)die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses, die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“, die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Institut und die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses,
+a) des Staates, in dem diese beauftragten Unternehmen registriert sind,
+
+b) des Standorts, an dem die Dienstleistung erbracht werden soll oder wird, und
+
+c) gegebenenfalls des Standorts, an dem die Daten gespeichert werden sollen oder werden,
+
+17. das Ergebnis der Bewertung der Ersetzbarkeit des Auslagerungsunternehmens durch
+
+a) die Zuordnung zu den Kategorien „leicht“, „schwierig“ oder „unmöglich“,
+
+b) die Angabe der Möglichkeit einer Wiedereingliederung der wesentlichen Aktivität oder des wesentlichen Prozesses in das Institut und
+
+c) die Angabe der Auswirkungen einer etwaigen Einstellung der wesentlichen Aktivität oder des wesentlichen Prozesses,
 
 18. die Angabe, ob alternative Auslagerungsunternehmen gemäß der Bewertung nach Nummer 17 Buchstabe a vorhanden sind,
 
@@ -171,6 +187,8 @@ Wird der Jahresabschluss ohne Änderungen festgestellt, so genügt die Mitteilun
 8. Kündigung oder sonstiger Beendigung des Auslagerungsvertrags,
 
 9. Kenntnis des Instituts von der Übernahme der Kontrolle über das Auslagerungsunternehmen durch ein anderes Unternehmen.
+
+Zeigt ein Institut eine wesentliche Änderung einer wesentlichen Auslagerung an, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestand, sind zudem die Daten nach Absatz 2 anzuzeigen.
 
 (4) Anzeigen nach den Absätzen 1 bis 3 sind elektronisch über die Melde- und Veröffentlichungsplattform der Bundesanstalt einzureichen.
 
@@ -212,6 +230,8 @@ Wird der Jahresabschluss ohne Änderungen festgestellt, so genügt die Mitteilun
 
 3. des Vertriebs oder Rücktauschs von E-Geld über E-Geld-Agenten auf Artikel 3 Absatz 3 in Verbindung mit Anhang IV der Delegierten Verordnung (EU) 2017/2055
 
+verwiesen.
+
 (3) Zu den Einzelheiten der einer Anzeige nach § 38 Absatz 2 des Zahlungsdiensteaufsichtsgesetzes über die Absicht, im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig zu werden, beizufügenden Angaben und Unterlagen wird auf die Aufzählung in Artikel 14 Absatz 1 in Verbindung mit Anhang V der Delegierten Verordnung (EU) 2017/2055 verwiesen.
 
 (4) Zu den Einzelheiten einer Anzeige nach § 38 Absatz 6 Satz 2 des Zahlungsdiensteaufsichtsgesetzes über die Aufnahme der Tätigkeit in dem Aufnahmemitgliedstaat beizufügenden Angaben und Unterlagen wird auf Artikel 3 Absatz 1 bis 3 in Verbindung mit Anhang VI der Delegierten Verordnung (EU) 2017/2055 verwiesen.
@@ -229,6 +249,8 @@ Wird der Jahresabschluss ohne Änderungen festgestellt, so genügt die Mitteilun
 4. eine Aufsichtsbehörde eine gewerberechtliche Zuverlässigkeits- oder Eignungsprüfung oder ein aufsichtliches Verfahren zum Erlass von Maßnahmen eingeleitet hat oder ein solches Verfahren bereits mit einer Sanktion abgeschlossen worden ist;
 
 5. durch eine öffentliche Stelle eine auf sie oder auf ein von ihr geleitetes Unternehmen oder Gewerbe lautende Zulassung, Mitgliedschaft oder Registereintragung versagt, aufgehoben, zurückgenommen, widerrufen oder gelöscht wurde oder in sonstiger Weise die Ausübung eines Berufes, der Betrieb eines Gewerbes oder die Vertretung oder Führung der Geschäfte untersagt wurde oder ein entsprechendes Verfahren geführt wird.
+
+Die angegebenen Verfahren und Sanktionen sind zu erläutern. Amtlich beglaubigte Kopien der Urteile, Beschlüsse, anderer Sanktionen oder sonstiger Dokumente über den Abschluss des Verfahrens sind beizufügen. Bei den Angaben nach Satz 1 Nummer 1 können Strafverfahren unberücksichtigt bleiben, die mangels hinreichenden Tatverdachts oder wegen eines Verfahrenshindernisses eingestellt oder mit einem Freispruch beendet worden sind oder bei denen eine ergangene Eintragung im Bundeszentralregister entfernt oder getilgt wurde oder die gemäß § 53 des Bundeszentralregistergesetzes nicht angegeben werden müssen. Entsprechendes gilt für Strafverfahren, die nicht von einer deutschen Strafermittlungsbehörde oder von einem deutschen Gericht beendet worden sind. Die nach den §§ 153 und 153a der Strafprozessordnung eingestellten Verfahren sind anzugeben. Eintragungen, die gemäß § 153 der Gewerbeordnung aus dem Gewerbezentralregister zu tilgen sind, können unerwähnt bleiben. Bei den Angaben nach Satz 1 Nummer 2, 4 und 5 können Verfahren unberücksichtigt bleiben, die vor mehr als fünf Jahren vor dem Beginn des Jahres, in dem die Anzeige eingereicht wird, mit einer Verurteilung, Sanktion oder sonstigen Entscheidung abgeschlossen worden sind.
 
 (2) Zum weiteren Nachweis der Zuverlässigkeit und zum Nachweis angemessener theoretischer und praktischer Kenntnisse und Fähigkeiten zur Erbringung von Zahlungsdiensten ist der Absichtsanzeige nach § 28 Absatz 1 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes ein lückenloser, eigenhändig unterzeichneter Lebenslauf der jeweiligen Person beizufügen, der den vollständigen Namen samt allen Vornamen, den Geburtsnamen, das Geburtsdatum, den Geburtsort, das Geburtsland, den Hauptwohnsitz, die Staatsangehörigkeit, die berufliche Qualifikation einschließlich der erworbenen Abschlüsse, Weiterbildungsmaßnahmen und die Berufserfahrung, welche in chronologischer Reihenfolge beginnend mit dem derzeit ausgeübten Beruf darzustellen ist, enthalten muss. Bei der Berufserfahrung ist der Name und Sitz aller Unternehmen, für die diese Person tätig ist oder war, die Art und Dauer der Tätigkeit, einschließlich Nebentätigkeiten, mit Ausnahme ehrenamtlicher Tätigkeiten, die Vertretungsmacht dieser Person, ihre internen Entscheidungskompetenzen und die ihr innerhalb des Unternehmens unterstellten Geschäftsbereiche anzugeben. Für die Angabe der Nebentätigkeiten ist das Formular gemäß Anlage 5 dieser Verordnung zu verwenden. Das Halten einer unmittelbaren Beteiligung von mindestens 25 Prozent der Anteile am Kapital eines Unternehmens ist anzugeben. Für die Angaben der unmittelbaren Beteiligungen ist das Formular gemäß Anlage 6 dieser Verordnung zu verwenden.
 
@@ -308,16 +330,38 @@ Diese Verordnung tritt am 31. Oktober 2009 in Kraft.
 
 ### Anlage 1 — (zu § 4 Absatz 2 Satz 1)
 
+(Fundstelle: BGBl. I 2018, 2285 - 2299)
+
 ### Anlage 2 — (zu § 4 Absatz 2 Satz 2, § 5 Absatz 1 Satz 2, § 11 Absatz 4 Satz 3 und § 12 Absatz 3 Satz 2)
+
+(Fundstelle: BGBl. I 2018, 2300 - 2301)
 
 ### Anlage 3 — (zu § 5 Absatz 1 Satz 1)
 
+(Fundstelle: BGBl. I 2018, 2302 - 2311)
+
 ### Anlage 4 — (zu § 10 Absatz 1 Satz 1)
 
-### Anlage 5 — (zu § 10 Absatz 2 Satz 3)
+(Fundstelle: BGBl. I 2018, 2312 - 2317)
 
-### Anlage 6 — (zu § 10 Absatz 2 Satz 5)
+### Anlage 5 — (zu § 10 Absatz 2 Satz 3) Nebentätigkeiten von Geschäftsleitern, den für die Geschäftsleitung des Instituts verantwortlichen Personen und soweit es sich um Unternehmen handelt, die neben der Erbringung von Zahlungsdiensten oder dem E-Geld-Geschäft anderen Geschäftsaktivitäten nachgehen, den für die Führung der Zahlungsdienstgeschäfte oder dem E-Geld-Geschäft des Instituts verantwortlichen Personen
 
-### Anlage 7 — (zu § 11 Absatz 1 und 2)
+(Fundstelle: BGBl. I 2018, 2318 - 2319)
 
-### Anlage 8 — (zu § 12 Absatz 1 und 2)
+### Anlage 6 — (zu § 10 Absatz 2 Satz 5) Beteiligungen von Geschäftsleitern, den für die Geschäftsleitung des Instituts verantwortlichen Personen und soweit es sich um Unternehmen handelt, die neben der Erbringung von Zahlungsdiensten oder dem E-Geld-Geschäft anderen Geschäftsaktivitäten nachgehen, den für die Führung der Zahlungsdienstgeschäfte oder dem E-Geld-Geschäft des Instituts verantwortlichen Personen
+
+(Fundstelle: BGBl. I 2018, 2320 - 2322;
+
+bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+### Anlage 7 — (zu § 11 Absatz 1 und 2) Passivische Beteiligungsanzeige
+
+(Fundstelle: BGBl. I 2018, 2323 - 2325;
+
+bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+### Anlage 8 — (zu § 12 Absatz 1 und 2) Aktivische Beteiligungsanzeige
+
+(Fundstelle: BGBl. I 2018, 2326 - 2328;
+
+bzgl. der einzelnen Änderungen vgl. Fußnote)

@@ -2,7 +2,7 @@
 
 **Abkürzung:** Münz5DMBek 1982-07
 **Ausfertigungsdatum:** 1982-07-05
-**Stand:** Bek. v. 31. 8.1982 I 1304
+**Hinweis:** Bek. v. 31. 8.1982 I 1304
 
 ---
 
@@ -18,7 +18,19 @@
 
 (5) Die Bildseite zeigt das Internationale Umweltemblem, umgeben von wirbelförmig gegeneinander wirkenden Kreissegmenten.
 
+(6) Sie trägt die Umschrift:
+
+"UMWELTKONFERENZ . DER . VEREINTEN . NATIONEN . 1972".
+
+(7) Die Wertseite trägt einen Adler und die Umschrift:
+
+"BUNDESREPUBLIK . DEUTSCHLAND . 5 DEUTSCHE . MARK . 1982".
+
 (8) Das Münzzeichen "F" der Staatlichen Münze Stuttgart befindet sich rechts neben der Wertziffer 5.
+
+(9) Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"DIE EINE ERDE SCHUETZEN".
 
 (10) Zwischen Ende und Anfang der Randschrift ist das Internationale Umweltemblem dreifach eingeprägt.
 
@@ -28,4 +40,10 @@
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1982, 1061

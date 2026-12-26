@@ -53,6 +53,8 @@ Das Bundesministerium für Arbeit und Soziales ist zuständige Behörde nach Art
 
 2. nicht Mitglied einer gesetzlichen Krankenkasse, jedoch Mitglied in einer berufsständischen Versorgungseinrichtung ist.
 
+§ 3 Absatz 3 des Gesetzes zur Koordinierung der Systeme der sozialen Sicherheit in Europa gilt entsprechend.
+
 (3) Den zuständigen Trägern der Rentenversicherung wird die Aufgabe übertragen, die weitere Anwendbarkeit der deutschen Rechtsvorschriften zu prüfen und insbesondere für eine Person darüber zu entscheiden, die
 
 1. vorübergehend in das Vereinigte Königreich Großbritannien und Nordirland entsandt oder dort vorübergehend selbständig tätig ist und

@@ -2,7 +2,7 @@
 
 **Abkürzung:** THWMitwV 2023
 **Ausfertigungsdatum:** 2023-10-10
-**Stand:** Ersetzt V 215-10-3 v. 11.1.2004 I 75 (THW-MitwV)
+**Hinweis:** Ersetzt V 215-10-3 v. 11.1.2004 I 75 (THW-MitwV)
 
 ---
 
@@ -30,13 +30,13 @@ Der Dienst im Technischen Hilfswerk beginnt mit einer sechsmonatigen Probezeit. 
 
 (1) Verstößt eine Helferin oder ein Helfer schuldhaft gegen eine Dienstpflicht, so kann sie oder er abhängig von der Schwere des Verstoßes
 
-1.
+1. ermahnt werden,
 
-2.
+2. vorübergehend oder dauerhaft von der Teilnahme an bestimmten dienstlichen Veranstaltungen ausgeschlossen werden,
 
-3.
+3. vorübergehend oder dauerhaft von Funktionen abberufen werden oder
 
-4.
+4. Berechtigungen vorübergehend oder dauerhaft entzogen bekommen.
 
 (2) Eine Helferin oder ein Helfer kann auch ohne Verschulden von Funktionen abberufen werden, wenn das mit der Funktion verbundene Vertrauensverhältnis gestört ist oder ihr oder ihm die notwendige Eignung fehlt.
 
@@ -46,21 +46,23 @@ Der Dienst im Technischen Hilfswerk beginnt mit einer sechsmonatigen Probezeit. 
 
 (1) Das Technische Hilfswerk beendet das Amtsverhältnis einer Helferin oder eines Helfers durch Entlassung, wenn die Helferin oder der Helfer
 
-1.
+1. schuldhaft einen Dienstpflichtverstoß begangen hat, der allein oder im Zusammenhang mit anderen Dienstpflichtverstößen so schwerwiegend ist, dass dem Technischen Hilfswerk die Fortsetzung des Amtsverhältnisses unzumutbar ist,
 
-2.
+2. körperlich, geistig oder fachlich für den Dienst im Technischen Hilfswerk nicht oder nicht mehr geeignet ist,
 
-3.
+3. sich nicht zu der freiheitlichen demokratischen Grundordnung im Sinne des Grundgesetzes bekennt oder diesem Bekenntnis innerhalb oder außerhalb des Dienstes zuwiderhandelt,
 
-4.
+4. nach § 13 des Bundeswahlgesetzes vom Wahlrecht ausgeschlossen ist,
 
-5.
+5. im ordentlichen Strafverfahren durch das Urteil eines deutschen Gerichts
 
-a)
+a) wegen einer vorsätzlichen Tat zu einer Freiheitsstrafe von mindestens einem Jahr oder
 
-b)
+b) wegen einer vorsätzlichen Tat, die nach den Vorschriften über Friedensverrat, Hochverrat, Gefährdung des demokratischen Rechtsstaates, Landesverrat und Gefährdung der äußeren Sicherheit oder Volksverhetzung strafbar ist, zu einer Freiheitsstrafe von mindestens sechs Monaten
 
-6.
+rechtskräftig verurteilt worden ist, oder
+
+6. in einem Ortsverband mitwirkt, der aufgelöst wird, und sie oder er nicht bereit ist, in einem anderen Ortsverband mitzuwirken.
 
 (2) Während der Probezeit kann das Technische Hilfswerk das Amtsverhältnis einer Helferin oder eines Helfers jederzeit durch Entlassung beenden.
 
@@ -74,51 +76,51 @@ b)
 
 (2) Jeder auf Ortsverbandsebene eingerichtete Ortsausschuss hat die Aufgabe, die jeweilige Ortsbeauftragte oder den jeweiligen Ortsbeauftragten zu beraten. Der Ortsausschuss besteht aus
 
-1.
+1. der oder dem Ortsbeauftragten als Vorsitzender oder Vorsitzendem,
 
-2.
+2. den Mitgliedern des Stabes des Ortsverbandes,
 
-3.
+3. den Fachberaterinnen und Fachberatern des Ortsverbandes,
 
-4.
+4. der auf Ortsverbandsebene gewählten Sprecherin oder dem auf Ortsverbandsebene gewählten Sprecher der Helferinnen und Helfer und ihrer oder seiner Vertretungsperson,
 
-5.
+5. den Zugführerinnen und Zugführern sowie
 
-6.
+6. den Gruppenführerinnen und Gruppenführern.
 
 (3) Jeder Landesausschuss hat die Aufgabe, die jeweilige Landesbeauftragte oder den jeweiligen Landesbeauftragten zu beraten. Der Landesausschuss besteht aus
 
-1.
+1. der oder dem Landesbeauftragten als Vorsitzender oder Vorsitzendem,
 
-2.
+2. den auf Landesverbandsebene gewählten Landessprecherinnen und Landessprechern und ihren Vertretungspersonen,
 
-3.
+3. den Landesjugendbeauftragten,
 
-4.
+4. den Referatsleiterinnen und Referatsleitern des Landesverbandes,
 
-5.
+5. bis zu drei Leiterinnen und Leitern der Regionalstellen, die von den Leiterinnen und Leitern der Regionalstellen des Landesverbandes aus ihrer Mitte gewählt werden,
 
-6.
+6. je einer oder einem Ortsbeauftragten pro Zuständigkeitsbereich der Regionalstellen des Landesverbandes, die oder der von den Ortsbeauftragten der jeweiligen Regionalstelle des Landesverbandes aus ihrer Mitte gewählt wird.
 
 (4) Der Bundesausschuss hat die Aufgabe, die Präsidentin oder den Präsidenten des Technischen Hilfswerks zu beraten. Der Bundesausschuss besteht aus
 
-1.
+1. der Präsidentin oder dem Präsidenten als Vorsitzender oder Vorsitzendem,
 
-2.
+2. der Vizepräsidentin oder dem Vizepräsidenten,
 
-3.
+3. der Bundessprecherin oder dem Bundessprecher,
 
-4.
+4. der oder dem Bundesjugendbeauftragten,
 
-5.
+5. den Abteilungsleiterinnen und Abteilungsleitern des Technischen Hilfswerks,
 
-6.
+6. der Leiterin oder dem Leiter des Leitungsstabs des Technischen Hilfswerks,
 
-7.
+7. den auf Landesverbandsebene gewählten Landessprecherinnen und Landessprechern,
 
-8.
+8. den Landesbeauftragten und
 
-9.
+9. der Leiterin oder dem Leiter des Aus- und Fortbildungszentrums.
 
 (5) Das Bundesministerium des Innern und für Heimat hat Gastrecht in allen Ausschüssen. Will es sein Gastrecht wahrnehmen, so teilt es dem Technischen Hilfswerk rechtzeitig vor der Sitzung den Ausschuss und den Namen der für das Bundesministerium des Innern und für Heimat teilnehmenden Person mit. Zu den Sitzungen des Bundesausschusses ist das Bundesministerium des Innern und für Heimat stets als Gast einzuladen.
 

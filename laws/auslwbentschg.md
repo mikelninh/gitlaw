@@ -30,8 +30,7 @@ Für dieses Gesetz gelten folgende Begriffsbestimmungen:
 
 Für die Entschädigungsansprüche gelten §§ 53, 54 AuslWBG mit der sich aus den folgenden Vorschriften ergebenden näheren Regelung.
 
-## Zweiter Abschnitt: Entschädigungsansprüche aus
-Feststellungsbescheiden
+## Zweiter Abschnitt: Entschädigungsansprüche aus Feststellungsbescheiden
 
 ### § 3 — Inhalt des Entschädigungsanspruchs
 
@@ -103,8 +102,7 @@ Nach Beginn der Leistungspflicht wird durch die Anerkennung eines nach § 51 Aus
 
 (2) Durch Landesrecht kann bestimmt werden, daß Entschädigungsansprüche, die sich gegen ein Land richten, unter den in Absatz 1 Satz 1 genannten Voraussetzungen als Schuldbuchforderungen in das Landesschuldbuch einzutragen sind.
 
-## Dritter Abschnitt: Entschädigungsansprüche für
-Tilgungsstücke
+## Dritter Abschnitt: Entschädigungsansprüche für Tilgungsstücke
 
 ### § 11 — Inhalt des Entschädigungsanspruchs
 
@@ -162,8 +160,9 @@ Auf Dritte, die als Schuldner für die Ansprüche aus Auslandsbonds unmittelbar 
 
 Auf die in § 52 AuslWBG genannten Entschädigungsansprüche für kraftlos gewordene Auslandsbonds sind §§ 8, 16, 18 sinngemäß anzuwenden; in § 18 Abs. 3 Satz 2 tritt dabei an die Stelle des 30. Dezember des auf die Verkündung dieses Gesetzes folgenden Jahres der 30. Dezember des Jahres, in dem die Kammer für Wertpapierbereinigung die Voraussetzungen für den Entschädigungsanspruch nach § 52 Abs. 2 AuslWBG rechtskräftig festgestellt hat.
 
-### § 20 — Vorschriften für die in den Niederlanden begebenen
-Auslandsbonds
+### § 20 — Vorschriften für die in den Niederlanden begebenen Auslandsbonds
+
+(1) Die in § 21 Abs. 1 Satz 2 AuslWBG bezeichnete Frist für Anmeldungen beim Auslandsbevollmächtigten wird für die Arten von Auslandsbonds, als deren Begebungsland im Verzeichnis der Auslandsbonds (Anlage zu § 1 Abs. 1 AuslWBG, ergänzt durch § 1 der Ersten Durchführungsverordnung zum Bereinigungsgesetz vom 21. Februar 1953 - Bundesgesetzbl. I S. 31 - und durch § 1 der Neunten Durchführungsverordnung zum Bereinigungsgesetz vom 16. August 1954 - Bundesgesetzbl. I S. 267) die Niederlande angegeben sind, bis zum Ablauf eines Monats nach dem Inkrafttreten dieses Gesetzes verlängert.
 
 (2) Die Fristverlängerung nach Absatz 1 gilt auch für Anmeldungen bei der Prüfstelle, wenn die Anerkennung eines Auslandsbonds beansprucht wird (§ 37 Abs. 1 Nr. 1 AuslWBG), nicht jedoch, wenn ein Feststellungsbescheid beansprucht wird (§ 37 Abs. 1 Nr. 2 AuslWBG).
 
@@ -183,4 +182,39 @@ Dieses Gesetz gilt nach Maßgabe des § 13 Abs. 1 des Dritten Überleitungsgeset
 
 Dieses Gesetz tritt am ersten Tage des zweiten Monats nach seiner Verkündung in Kraft.
 
-### Anlage — (§ 9 Abs. 1)
+### Anlage — (§ 9 Abs. 1) Verzeichnis nach § 9 Abs. 1
+
+(Fundstelle: BGBl. Teil III 4139-3, S. 148)
+
+| Lfd. Nr. | Auslandsbondart | Währung | Aufgeführt im Verzeichnis *) der Auslandsbonds unter |  |
+| --- | --- | --- | --- | --- |
+| 1 | Belgische Ausgabe der Dawes-Anleihe | Pfund | Teil A | lfd. Nr. 1a) |
+| 2 | Holländische Ausgabe der Dawes-Anleihe | Pfund | Teil A | lfd. Nr. 1b) |
+| 3 | Französische Ausgabe der Dawes-Anleihe | Pfund | Teil A | lfd. Nr. 1c) |
+| 4 | Schweizerische Ausgabe der Dawes-Anleihe | Pfund | Teil A | lfd. Nr. 1f) |
+| 5 | Schweizerische Ausgabe der Dawes-Anleihe | sfrs. | Teil A | lfd. Nr. 1g) |
+| 6 | Britische Ausgabe der Dawes-Anleihe | Pfund | Teil A | lfd. Nr. 1h) |
+| 7 | Amerikanische Ausgabe der Dawes-Anleihe | $ | Teil A | lfd. Nr. 1i) |
+| 8 | Holländische Ausgabe der Young-Anleihe | hfl. | Teil A | lfd. Nr. 3b) |
+| 9 | Deutsche Ausgabe der Young-Anleihe | RM | Teil A | lfd. Nr. 3f) |
+| 10 | Schweizerische Ausgabe der Young-Anleihe | sfrs. | Teil A | lfd. Nr. 3g) |
+| 11 | Amerikanische Ausgabe der Young-Anleihe | $ | Teil A | lfd. Nr. 3i) |
+| 12 | 6 1/2%ige Preußische Äußere Anleihe | $ | Teil A | lfd. Nr. 4 |
+| 13 | 6%ige Preußische Äußere Anleihe | $ | Teil A | lfd. Nr. 5 |
+| 14 | 4%ige Schuldverschreibungen der Konversionskasse vom 1.7.1935 - Serie I A | sfrs. | Teil B | lfd. Nr. 4a) |
+| 15 | 4%ige Schuldverschreibungen der Konversionskasse vom 1.7.1935 - Serie I B | sfrs. | Teil B | lfd. Nr. 4b) |
+| 16 | 3%ige Schuldverschreibungen der Konversionskasse vom 1.7.1936 -Alte Ausgabe | $ | Teil B | lfd. Nr. 11 |
+| 17 | 3%ige Schuldverschreibungen der Konversionskasse vom 1.6.1937 -Neue Ausgabe | $ | Teil B | lfd. Nr. 12 |
+| 18 | 6%ige Teilschuldverschreibungen der Badische Landeselektrizitätsversorgung Aktiengesellschaft von 1928 | sfrs. | Teil C II | lfd. Nr. 3 |
+| 19 | 6%ige Teilschuldverschreibungen der Badische Landeselektrizitätsversorgung Aktiengesellschaft von 1930 | sfrs. | Teil C II | lfd. Nr. 4 |
+| 20 | 6%ige Obligationen der Schluchseewerk Aktiengesellschaft von 1929 | sfrs. | Teil C II | lfd. Nr. 25 |
+| 21 | 7%ige Sterling Bonds der Deutsches Kalisyndikat GmbH von 1925 | Pfund | Teil C III | lfd. Nr. 8 |
+| 22 | 7%ige Sterling Bonds der Deutsches Kalisyndikat GmbH von 1926 | Pfund | Teil C III | lfd. Nr. 9 |
+| 23 | 6 1/2%ige Serial Gold Bonds des Freistaates Bayern von 1925 -Serie 20 | $ | Teil C IV | lfd. Nr. 5 |
+| 24 | 6 1/2%ige Gold Bonds des Freistaates Bayern von 1925 | $ | Teil C IV | lfd. Nr. 6 |
+| 25 | 7%ige Gold Bonds des Deutschen Sparkassen- und Giroverbandes von 1926 | $ | Teil C IV | lfd. Nr. 24 |
+| 26 | 6%ige Gold Bonds des Deutschen Sparkassen- und Giroverbandes von 1928 | $ | Teil C IV | lfd. Nr. 25 |
+| 27 | 7%ige Gold Bonds der Rheinisch-Westfälisches Elektrizitätswerk Aktiengesellschaft von 1925 | $ | Teil C IV | lfd. Nr. 65 |
+| 28 | 6%ige Gold Bonds der Rheinisch-Westfälisches Elektrizitätswerk Aktiengesellschaft von 1927 | $ | Teil C IV | lfd. Nr. 66 |
+| 29 | 6%ige Gold Bonds der Rheinisch-Westfälisches Elektrizitätswerk Aktiengesellschaft von 1928 | $ | Teil C IV | lfd. Nr. 67 |
+| 30 | 6%ige Gold Bonds der Rheinisch-Westfälisches Elektrizitätswerk Aktiengesellschaft von 1930 | $ | Teil C IV | lfd. Nr. 68 |

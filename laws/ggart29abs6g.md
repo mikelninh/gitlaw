@@ -1,5 +1,4 @@
-# Gesetz über das Verfahren bei Volksentscheid, Volksbegehren und
-Volksbefragung nach Artikel 29 Abs. 6 des Grundgesetzes
+# Gesetz über das Verfahren bei Volksentscheid, Volksbegehren und Volksbefragung nach Artikel 29 Abs. 6 des Grundgesetzes
 
 **Abkürzung:** GGArt29Abs6G
 **Ausfertigungsdatum:** 1979-07-30
@@ -20,6 +19,8 @@ Das Abstimmungsgebiet besteht aus den Ländern, aus deren Gebieten oder Gebietst
 1. jeder Gebietsteil, der eine neue Landeszugehörigkeit erhalten soll,
 
 2. der übrige Teil jedes betroffenen Landes
+
+jeweils einen eigenen Abstimmungsbereich bilden.
 
 ### § 3 — Bestimmung des Abstimmungstages
 
@@ -49,6 +50,8 @@ Das Abstimmungsgebiet besteht aus den Ländern, aus deren Gebieten oder Gebietst
 
 2. durch Briefabstimmung
 
+teilnehmen.
+
 (4) Der Stimmberechtigte kann sein Stimmrecht nur einmal und nur persönlich ausüben.
 
 ### § 6 — Abstimmungsorgane
@@ -64,6 +67,8 @@ Das Abstimmungsgebiet besteht aus den Ländern, aus deren Gebieten oder Gebietst
 4. ein Abstimmungsvorsteher und ein Abstimmungsvorstand für jeden Stimmbezirk,
 
 5. ein Abstimmungsvorsteher und ein Abstimmungsvorstand für jeden Kreis und jede kreisfreie Stadt zur Feststellung des Briefabstimmungsergebnisses sowie für jeden Abstimmungsbereich, wenn das Kreisgebiet zu mehr als einem Abstimmungsbereich gehört.
+
+Der Gesamtabstimmungsleiter und sein Stellvertreter werden vom Bundesminister des Innern, für Bau und Heimat im Benehmen mit den Regierungen der betroffenen Länder ernannt. In den Gesamtabstimmungsausschuß sind neben dem Gesamtabstimmungsleiter zehn Stimmberechtigte aus den betroffenen Ländern im Verhältnis ihrer Einwohnerzahlen zu berufen, die von den Regierungen der betroffenen Länder bestimmt werden.
 
 (2) Bei der Berufung der Beisitzer der Abstimmungsausschüsse und der Abstimmungsvorstände sind die im jeweiligen Bezirk vertretenen Parteien und solche Vereinigungen, die ein berechtigtes Interesse nachweisen, nach Möglichkeit zu berücksichtigen.
 
@@ -88,6 +93,8 @@ Die Vorschriften des Bundeswahlgesetzes über
 8. die Briefwahl,
 
 9. die Anfechtung von Entscheidungen und Maßnahmen im Wahlverfahren
+
+sind entsprechend anzuwenden.
 
 ### § 8 — Abstimmungszeit
 
@@ -147,6 +154,8 @@ Die Stimmabgabe ist geheim.
 
 8. ein Stimmumschlag benutzt worden ist, der offensichtlich in einer das Abstimmungsgeheimnis gefährdenden Weise von den übrigen abweicht oder einen deutlich fühlbaren Gegenstand enthält.
 
+Die Einsender zurückgewiesener Stimmbriefe werden nicht als Abstimmende gezählt; ihre Stimmen gelten als nicht abgegeben.
+
 (4) Die Stimme eines Abstimmenden, der an der Briefabstimmung teilgenommen hat, wird nicht dadurch ungültig, daß er vor dem oder am Abstimmungstag stirbt, aus dem Abstimmungsgebiet verzieht oder sein Stimmrecht verliert.
 
 ### § 13 — Entscheidung des Abstimmungsvorstandes
@@ -200,6 +209,8 @@ Im Antrag ist anzugeben
 1. der Raum, für den eine einheitliche Landeszugehörigkeit herbeigeführt werden soll, und
 
 2. die für den Raum begehrte Landeszugehörigkeit.
+
+Weitere Zusätze in Überschrift und Wortlaut des Zulassungsantrages sind nicht statthaft; sie sind bei der Veröffentlichung des Antrags nach § 25 wegzulassen.
 
 ### § 21 — Unzulässige Anträge
 
@@ -285,8 +296,7 @@ Eintragungsberechtigt ist, wer am letzten Tag der Eintragungsfrist zum Bundestag
 
 (2) Ein Eintragungsberechtigter, der aus einem von ihm nicht zu vertretenden Grund in das Eintragungsberechtigtenverzeichnis nicht aufgenommen worden ist, erhält auf Antrag einen Eintragungsschein.
 
-### § 30 — Einspruch gegen die Versagung des Eintragungsscheines und
-Beschwerde
+### § 30 — Einspruch gegen die Versagung des Eintragungsscheines und Beschwerde
 
 (1) Gegen die Versagung des Eintragungsscheines kann innerhalb von zwei Tagen Einspruch bei der Gemeindebehörde eingelegt werden.
 
@@ -301,6 +311,8 @@ Beschwerde
 2. ein Landeseintragungsleiter und ein Landeseintragungsausschuß für jedes betroffene Land,
 
 3. ein Kreiseintragungsleiter und ein Kreiseintragungsausschuß für jeden Kreis und jede kreisfreie Stadt; dies gilt auch, wenn Teile von Kreisen nicht mit ihrem gesamten Gebiet im Raum eines zugelassenen Volksbegehrens liegen.
+
+Der Gesamteintragungsleiter und sein Stellvertreter werden vom Bundesminister des Innern, für Bau und Heimat im Benehmen mit den Regierungen der betroffenen Länder ernannt. Der Landeseintragungsleiter und die Kreiseintragungsleiter sowie ihre Stellvertreter werden von der Regierung jedes betroffenen Landes oder von der von ihr bestimmten Stelle ernannt.
 
 (2) Der Gesamteintragungsausschuß besteht aus dem Gesamteintragungsleiter als Vorsitzendem und zehn Beisitzern, die der Gesamteintragungsleiter aus den Eintragungsberechtigten beruft. Für jeden Beisitzer wird ein Stellvertreter benannt.
 

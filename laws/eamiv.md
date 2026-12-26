@@ -3,6 +3,7 @@
 **Abkürzung:** EAMIV
 **Ausfertigungsdatum:** 2019-08-01
 **Stand:** Geändert durch Art. 1 V v. 19.4.2023 I Nr. 104
+**Hinweis:** § 2 und § 3 treten gem. § 7 Abs. 2 dieser V am 1.7.2020 in Kraft
 
 ---
 
@@ -54,6 +55,8 @@ Auf Grund des § 35a Absatz 3a Satz 2 und des § 73 Absatz 9 Satz 2 des Fünften
 
 15. den Hyperlink zur Internet-Seite des Gemeinsamen Bundesausschusses, auf der die Informationen zu dem betreffenden Arzneimittel bereitgestellt werden.
 
+Das elektronische Programm muss gemäß § 73 Absatz 9 Satz 1 Nummer 6 des Fünften Buches Sozialgesetzbuch ferner das genehmigte Schulungsmaterial und die Rote-Hand-Briefe enthalten.
+
 (2) Die Informationen sind in regelmäßigen Abständen, mindestens jedoch zweimal monatlich, auf ihre Aktualität zu überprüfen und im Falle etwaiger Änderungen zu aktualisieren.
 
 ### § 3 — Mindestanforderungen an die Darstellung der Informationen in elektronischen Programmen
@@ -68,6 +71,8 @@ Auf Grund des § 35a Absatz 3a Satz 2 und des § 73 Absatz 9 Satz 2 des Fünften
 
 2. durch ein im elektronischen Programm hinterlegtes Dokument mit dem Wortlaut des genehmigten Schulungsmaterials oder des Rote-Hand-Briefs im Dateiformat PDF.
 
+Die Anzeige eines Rote-Hand-Briefs kann aus der in Satz 1 genannten Anzeige des Arzneimittels oder des Wirkstoffs in Suchergebnissen und Vergleichslisten wieder entfernt werden, wenn mindestens sechs Monate vergangen sind, seit der Rote-Hand-Brief von der zuständigen Bundesoberbehörde zur Verfügung gestellt worden ist. Die zuständige Bundesoberbehörde kann im Einzelfall einen von Satz 3 abweichenden Zeitraum festlegen.
+
 (4) Alle Rote-Hand-Briefe müssen im elektronischen Programm an geeigneter Stelle fortlaufend archiviert angezeigt werden. Die Anzeige erfolgt
 
 1. durch einen Hyperlink zur Internetseite der zuständigen Bundesoberbehörde, auf der der Wortlaut der Rote-Hand-Briefe bereitgestellt wird, oder
@@ -75,6 +80,8 @@ Auf Grund des § 35a Absatz 3a Satz 2 und des § 73 Absatz 9 Satz 2 des Fünften
 2. durch eine Dateiliste mit im elektronischen Programm hinterlegten Dokumenten mit dem Wortlaut der Rote-Hand-Briefe im Dateiformat PDF.
 
 ### § 4 — Veröffentlichung der Beschlüsse des Gemeinsamen Bundesausschusses
+
+(1) Der Gemeinsame Bundesausschuss stellt die maschinenlesbare Fassung eines Beschlusses als strukturierten Datensatz allgemein zugänglich auf seiner Internetseite bereit.
 
 (2) Die in § 2 Absatz 1 genannten Angaben aus den Beschlüssen des Gemeinsamen Bundesausschusses müssen in der maschinenlesbaren Fassung auch einzeln maschinell lesbar und referenzierbar sein.
 

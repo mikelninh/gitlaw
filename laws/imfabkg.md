@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen über den Internationalen Währungsfonds in der
-Fassung von 1976
+# Gesetz zu dem Übereinkommen über den Internationalen Währungsfonds in der Fassung von 1976
 
 **Abkürzung:** IMFAbkG
 **Ausfertigungsdatum:** 1978-01-09

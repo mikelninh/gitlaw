@@ -78,6 +78,8 @@ Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer ande
 
 2. Genossenschaften, genossenschaftliche Prüfungsverbände und deren Spitzenverbände sowie genossenschaftliche Treuhandstellen und ähnliche genossenschaftliche Einrichtungen
 
+im Rahmen ihres satzungsmäßigen Aufgabenbereichs für ihre Mitglieder oder für die Mitglieder der ihnen angehörenden Vereinigungen oder Einrichtungen erbringen, soweit sie gegenüber der Erfüllung ihrer übrigen satzungsmäßigen Aufgaben nicht von übergeordneter Bedeutung sind. Die Rechtsdienstleistungen können durch eine im alleinigen wirtschaftlichen Eigentum der in Satz 1 genannten Vereinigungen oder Zusammenschlüsse stehende juristische Person erbracht werden.
+
 (2) Wer Rechtsdienstleistungen nach Absatz 1 erbringt, muss über die zur sachgerechten Erbringung dieser Rechtsdienstleistungen erforderliche personelle, sachliche und finanzielle Ausstattung verfügen und sicherstellen, dass die Rechtsdienstleistung durch eine Person, der die entgeltliche Erbringung dieser Rechtsdienstleistung erlaubt ist, durch eine Person mit Befähigung zum Richteramt oder unter Anleitung einer solchen Person erfolgt. § 6 Abs. 2 Satz 2 gilt entsprechend.
 
 ### § 8 — Öffentliche und öffentlich anerkannte Stellen
@@ -93,6 +95,8 @@ Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer ande
 4. Verbraucherzentralen und andere mit öffentlichen Mitteln geförderte Verbraucherverbände,
 
 5. Verbände der freien Wohlfahrtspflege im Sinn des § 5 des Zwölften Buches Sozialgesetzbuch, anerkannte Träger der freien Jugendhilfe im Sinn des § 75 des Achten Buches Sozialgesetzbuch und anerkannte Verbände zur Förderung der Belange von Menschen mit Behinderungen im Sinne des § 15 Absatz 3 des Behindertengleichstellungsgesetzes
+
+im Rahmen ihres Aufgaben- und Zuständigkeitsbereichs erbringen.
 
 (2) Für die in Absatz 1 Nr. 4 und 5 genannten Stellen gilt § 7 Abs. 2 entsprechend.
 
@@ -116,6 +120,8 @@ Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer ande
 
 3. Rechtsdienstleistungen in einem ausländischen Recht; ist das ausländische Recht das Recht eines Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Schweiz, darf auch auf dem Gebiet des Rechts der Europäischen Union und des Rechts des Europäischen Wirtschaftsraums beraten werden.
 
+Die Registrierung kann auf einen Teilbereich der in Satz 1 genannten Bereiche beschränkt werden, wenn sich der Teilbereich von den anderen in den Bereich fallenden Tätigkeiten trennen lässt und der Registrierung für den Teilbereich keine zwingenden Gründe des Allgemeininteresses entgegenstehen.
+
 (2) Die Registrierung erfolgt auf Antrag. Soll die Registrierung nach Absatz 1 Satz 2 für einen Teilbereich erfolgen, ist dieser im Antrag zu bezeichnen.
 
 (3) Die Registrierung kann, wenn dies zum Schutz der Rechtsuchenden oder des Rechtsverkehrs erforderlich ist, von Bedingungen abhängig gemacht oder mit Auflagen verbunden werden. Auflagen können jederzeit angeordnet oder geändert werden. Ist die Registrierung auf einen Teilbereich beschränkt, muss der Umfang der beruflichen Tätigkeit den Rechtsuchenden gegenüber eindeutig angegeben werden.
@@ -136,7 +142,21 @@ Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer ande
 
 (1) Voraussetzungen für die Registrierung sind
 
-1. persönliche Eignung und Zuverlässigkeit; hieran fehlt es in der Regel, wenn a)die Person aus gesundheitlichen Gründen nicht nur vorübergehend unfähig ist, die beantragte Tätigkeit ordnungsgemäß auszuüben,b)die Person eine Tätigkeit ausübt, die mit der beantragten Tätigkeit nicht vereinbar ist, insbesondere weil die Wahrscheinlichkeit einer über den Einzelfall hinausgehenden Pflichtenkollision besteht,c)die Vermögensverhältnisse der Person ungeordnet sind,d)einer der in § 7 Satz 1 Nummer 1, 2 oder 6 der Bundesrechtsanwaltsordnung genannten Gründe vorliegt odere)die Person in den letzten drei Jahren vor der Antragstellung aa)wegen eines Verbrechens oder eines die Berufsausübung betreffenden Vergehens rechtskräftig verurteilt worden ist oderbb)aus der Rechts- oder Patentanwaltschaft oder einem im Steuerberatungsgesetz oder in der Wirtschaftsprüferordnung geregelten Beruf ausgeschlossen, im Disziplinarverfahren aus dem notariellen Amt oder dem Dienst in der Rechtspflege entfernt oder im Verfahren über die Richteranklage entlassen worden ist oder sie einer dieser Maßnahmen durch einen Verzicht zuvorgekommen ist, die Person aus gesundheitlichen Gründen nicht nur vorübergehend unfähig ist, die beantragte Tätigkeit ordnungsgemäß auszuüben, die Person eine Tätigkeit ausübt, die mit der beantragten Tätigkeit nicht vereinbar ist, insbesondere weil die Wahrscheinlichkeit einer über den Einzelfall hinausgehenden Pflichtenkollision besteht, die Vermögensverhältnisse der Person ungeordnet sind, einer der in § 7 Satz 1 Nummer 1, 2 oder 6 der Bundesrechtsanwaltsordnung genannten Gründe vorliegt oder die Person in den letzten drei Jahren vor der Antragstellung aa)wegen eines Verbrechens oder eines die Berufsausübung betreffenden Vergehens rechtskräftig verurteilt worden ist oderbb)aus der Rechts- oder Patentanwaltschaft oder einem im Steuerberatungsgesetz oder in der Wirtschaftsprüferordnung geregelten Beruf ausgeschlossen, im Disziplinarverfahren aus dem notariellen Amt oder dem Dienst in der Rechtspflege entfernt oder im Verfahren über die Richteranklage entlassen worden ist oder sie einer dieser Maßnahmen durch einen Verzicht zuvorgekommen ist, wegen eines Verbrechens oder eines die Berufsausübung betreffenden Vergehens rechtskräftig verurteilt worden ist oder aus der Rechts- oder Patentanwaltschaft oder einem im Steuerberatungsgesetz oder in der Wirtschaftsprüferordnung geregelten Beruf ausgeschlossen, im Disziplinarverfahren aus dem notariellen Amt oder dem Dienst in der Rechtspflege entfernt oder im Verfahren über die Richteranklage entlassen worden ist oder sie einer dieser Maßnahmen durch einen Verzicht zuvorgekommen ist,
+1. persönliche Eignung und Zuverlässigkeit; hieran fehlt es in der Regel, wenn
+
+a) die Person aus gesundheitlichen Gründen nicht nur vorübergehend unfähig ist, die beantragte Tätigkeit ordnungsgemäß auszuüben,
+
+b) die Person eine Tätigkeit ausübt, die mit der beantragten Tätigkeit nicht vereinbar ist, insbesondere weil die Wahrscheinlichkeit einer über den Einzelfall hinausgehenden Pflichtenkollision besteht,
+
+c) die Vermögensverhältnisse der Person ungeordnet sind,
+
+d) einer der in § 7 Satz 1 Nummer 1, 2 oder 6 der Bundesrechtsanwaltsordnung genannten Gründe vorliegt oder
+
+e) die Person in den letzten drei Jahren vor der Antragstellung
+
+aa) wegen eines Verbrechens oder eines die Berufsausübung betreffenden Vergehens rechtskräftig verurteilt worden ist oder
+
+bb) aus der Rechts- oder Patentanwaltschaft oder einem im Steuerberatungsgesetz oder in der Wirtschaftsprüferordnung geregelten Beruf ausgeschlossen, im Disziplinarverfahren aus dem notariellen Amt oder dem Dienst in der Rechtspflege entfernt oder im Verfahren über die Richteranklage entlassen worden ist oder sie einer dieser Maßnahmen durch einen Verzicht zuvorgekommen ist,
 
 2. theoretische und praktische Sachkunde in dem Bereich oder den Teilbereichen des § 10 Abs. 1, in denen die Rechtsdienstleistungen erbracht werden sollen,
 
@@ -163,6 +183,8 @@ Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer ande
 4. eine Erklärung, ob ein Insolvenzverfahren anhängig ist oder in den letzten drei Jahren vor Antragstellung eine Eintragung in das Schuldnerverzeichnis (§ 882b der Zivilprozessordnung) erfolgt ist,
 
 5. Unterlagen zum Nachweis der theoretischen und praktischen Sachkunde.
+
+In den Fällen des § 12 Abs. 4 müssen die in Satz 3 genannten Unterlagen sowie Unterlagen zum Nachweis der in § 12 Abs. 4 Satz 2 genannten Voraussetzungen für jede qualifizierte Person gesondert beigebracht werden.
 
 (2) Zur Prüfung der Voraussetzungen nach § 10 Absatz 1 Satz 1 Nummer 1, § 12 Absatz 1 Nummer 2 sowie § 5 Absatz 1 ist mit dem Antrag auf Registrierung einer Inkassodienstleistung eine inhaltliche Darstellung der beabsichtigten Tätigkeiten beizufügen. Diese muss insbesondere Angaben dazu enthalten,
 
@@ -222,7 +244,15 @@ Rechtsdienstleistungen, die unmittelbaren Einfluss auf die Erfüllung einer ande
 
 2. falls Kostenrisiken durch einen Prozessfinanzierer abgesichert werden sollen, einen Hinweis hierauf und auf die mit dem Prozessfinanzierer im Hinblick auf die Prozessführung getroffenen Vereinbarungen,
 
-3. falls der Inkassodienstleister berechtigt sein soll, mit dem Schuldner einen Vergleich zu schließen, einen Hinweis hierauf und insbesondere Erläuterungen dazu, a)ob der Vergleichsschluss der vorherigen Zustimmung des Verbrauchers bedarf oder ob und unter welchen Voraussetzungen er von ihm widerrufen werden kann,b)wie sich die Ablehnung oder der Widerruf eines Vergleichsschlusses durch den Verbraucher auf die Vergütung des Inkassodienstleisters und das weitere Verfahren auswirkt,c)wie sich ein Vergleichsschluss auf die Vergütung des Inkassodienstleisters auswirkt,d)welche Auswirkungen es auf einen Vergleichsschluss haben kann, wenn Forderungen mehrerer Personen zum Gegenstand eines Vergleichs gemacht werden sollen, sofern dies beabsichtigt ist, sowie ob der Vergleichsschluss der vorherigen Zustimmung des Verbrauchers bedarf oder ob und unter welchen Voraussetzungen er von ihm widerrufen werden kann, wie sich die Ablehnung oder der Widerruf eines Vergleichsschlusses durch den Verbraucher auf die Vergütung des Inkassodienstleisters und das weitere Verfahren auswirkt, wie sich ein Vergleichsschluss auf die Vergütung des Inkassodienstleisters auswirkt, welche Auswirkungen es auf einen Vergleichsschluss haben kann, wenn Forderungen mehrerer Personen zum Gegenstand eines Vergleichs gemacht werden sollen, sofern dies beabsichtigt ist, sowie
+3. falls der Inkassodienstleister berechtigt sein soll, mit dem Schuldner einen Vergleich zu schließen, einen Hinweis hierauf und insbesondere Erläuterungen dazu,
+
+a) ob der Vergleichsschluss der vorherigen Zustimmung des Verbrauchers bedarf oder ob und unter welchen Voraussetzungen er von ihm widerrufen werden kann,
+
+b) wie sich die Ablehnung oder der Widerruf eines Vergleichsschlusses durch den Verbraucher auf die Vergütung des Inkassodienstleisters und das weitere Verfahren auswirkt,
+
+c) wie sich ein Vergleichsschluss auf die Vergütung des Inkassodienstleisters auswirkt,
+
+d) welche Auswirkungen es auf einen Vergleichsschluss haben kann, wenn Forderungen mehrerer Personen zum Gegenstand eines Vergleichs gemacht werden sollen, sofern dies beabsichtigt ist, sowie
 
 4. Bezeichnung, Anschrift und elektronische Erreichbarkeit der für den Inkassodienstleister zuständigen Aufsichtsbehörde.
 
@@ -302,6 +332,8 @@ Inkassodienstleister haben fremde Gelder unverzüglich an eine empfangsberechtig
 
 4. die sonst erforderliche Unterstützung zu gewähren.
 
+Der zur Erteilung einer Auskunft Verpflichtete kann die Auskunft verweigern, wenn er sich damit selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde. Er ist auf dieses Recht hinzuweisen.
+
 (6) In Beschwerdeverfahren teilt die Aufsichtsbehörde dem Beschwerdeführer ihre Entscheidung mit, sobald das Verfahren bei ihr abgeschlossen ist. In der Mitteilung sind die wesentlichen Gründe für die Entscheidung kurz darzustellen. Die Mitteilung ist nicht anfechtbar.
 
 ### § 14 — Widerruf der Registrierung
@@ -315,6 +347,8 @@ Das Bundesamt für Justiz widerruft die Registrierung unbeschadet des § 49 des 
 3. wenn begründete Tatsachen die Annahme dauerhaft unqualifizierter Rechtsdienstleistungen zum Nachteil der Rechtsuchenden oder des Rechtsverkehrs rechtfertigen; dies ist in der Regel der Fall, wenn die registrierte Person in erheblichem Umfang Rechtsdienstleistungen über die eingetragene Befugnis hinaus erbringt oder beharrlich gegen Auflagen, Darlegungs- und Informationspflichten nach den §§ 13a oder 13b oder Pflichten nach § 13g verstößt,
 
 4. wenn eine juristische Person oder eine rechtsfähige Personengesellschaft, die keine weitere qualifizierte Person benannt hat, bei Ausscheiden der qualifizierten Person nicht innerhalb von sechs Monaten eine qualifizierte Person benennt.
+
+Für die Entscheidung über einen Widerruf nach Satz 1 Nummer 1 in Verbindung mit § 12 Absatz 1 Nummer 1 Buchstabe a gilt § 15 der Bundesrechtsanwaltsordnung entsprechend.
 
 ### § 14a — Bestellung eines Abwicklers für Rentenberater
 
@@ -337,6 +371,8 @@ Das Bundesamt für Justiz widerruft die Registrierung unbeschadet des § 49 des 
 4. die Angabe der Berufsbezeichnung, unter der die Tätigkeit im Inland zu erbringen ist, und
 
 5. eine Einwilligung zur Veröffentlichung von Telefonnummer und E-Mail-Adresse im Rechtsdienstleistungsregister, falls eine solche erteilt werden soll.
+
+§ 13 Absatz 4 Satz 1 und 2 gilt entsprechend. Die Meldung ist jährlich zu wiederholen, wenn die Person oder Gesellschaft nach Ablauf eines Jahres erneut vorübergehende Rechtsdienstleistungen im Inland erbringen will. In diesem Fall ist der Nachweis oder die Erklärung nach Satz 3 Nummer 3 erneut beizufügen.
 
 (3) Sobald die Meldung nach Absatz 2 vollständig vorliegt, nimmt das Bundesamt für Justiz eine vorübergehende Registrierung oder ihre Verlängerung um ein Jahr vor und veranlasst die öffentliche Bekanntmachung im Rechtsdienstleistungsregister. Das Verfahren ist kostenfrei.
 
@@ -376,9 +412,33 @@ Werden Rechtsdienstleistungen ohne erforderliche Registrierung oder vorübergehe
 
 (2) Im Rechtsdienstleistungsregister hat das Bundesamt für Justiz unter Angabe des Datums der jeweiligen Registrierung öffentlich bekanntzumachen:
 
-1. die Registrierung von Personen, denen Rechtsdienstleistungen in einem oder mehreren der in § 10 Abs. 1 genannten Bereiche oder Teilbereiche erlaubt sind, unter Angabe a)ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind,b)ihres Gründungsjahres,c)ihrer Geschäftsanschrift einschließlich der Anschriften aller Zweigstellen,d)der für sie nach § 12 Abs. 4 benannten qualifizierten Personen unter Angabe des Familiennamens und Vornamens,e)des Inhalts und Umfangs der Rechtsdienstleistungsbefugnis einschließlich erteilter Auflagen,f)gegebenenfalls des Umstands, dass es sich um eine vorübergehende Registrierung nach § 15 handelt, und der Berufsbezeichnung, unter der die Rechtsdienstleistungen nach § 15 Absatz 4 im Inland zu erbringen sind,g)bestehender sofort vollziehbarer Rücknahmen und Widerrufe der Registrierung, ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind, ihres Gründungsjahres, ihrer Geschäftsanschrift einschließlich der Anschriften aller Zweigstellen, der für sie nach § 12 Abs. 4 benannten qualifizierten Personen unter Angabe des Familiennamens und Vornamens, des Inhalts und Umfangs der Rechtsdienstleistungsbefugnis einschließlich erteilter Auflagen, gegebenenfalls des Umstands, dass es sich um eine vorübergehende Registrierung nach § 15 handelt, und der Berufsbezeichnung, unter der die Rechtsdienstleistungen nach § 15 Absatz 4 im Inland zu erbringen sind, bestehender sofort vollziehbarer Rücknahmen und Widerrufe der Registrierung,
+1. die Registrierung von Personen, denen Rechtsdienstleistungen in einem oder mehreren der in § 10 Abs. 1 genannten Bereiche oder Teilbereiche erlaubt sind, unter Angabe
 
-2. die Registrierung von Personen oder Vereinigungen, denen die Erbringung von Rechtsdienstleistungen nach § 9 Abs. 1 bestandskräftig untersagt worden ist, unter Angabe a)ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind,b)ihres Gründungsjahres,c)ihrer Anschrift,d)der Dauer der Untersagung. ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind, ihres Gründungsjahres, ihrer Anschrift, der Dauer der Untersagung.
+a) ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind,
+
+b) ihres Gründungsjahres,
+
+c) ihrer Geschäftsanschrift einschließlich der Anschriften aller Zweigstellen,
+
+d) der für sie nach § 12 Abs. 4 benannten qualifizierten Personen unter Angabe des Familiennamens und Vornamens,
+
+e) des Inhalts und Umfangs der Rechtsdienstleistungsbefugnis einschließlich erteilter Auflagen,
+
+f) gegebenenfalls des Umstands, dass es sich um eine vorübergehende Registrierung nach § 15 handelt, und der Berufsbezeichnung, unter der die Rechtsdienstleistungen nach § 15 Absatz 4 im Inland zu erbringen sind,
+
+g) bestehender sofort vollziehbarer Rücknahmen und Widerrufe der Registrierung,
+
+2. die Registrierung von Personen oder Vereinigungen, denen die Erbringung von Rechtsdienstleistungen nach § 9 Abs. 1 bestandskräftig untersagt worden ist, unter Angabe
+
+a) ihres Familiennamens und Vornamens, ihres Namens oder ihrer Firma einschließlich ihrer gesetzlichen Vertreter sowie des Registergerichts und der Registernummer, unter der sie in das Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister eingetragen sind,
+
+b) ihres Gründungsjahres,
+
+c) ihrer Anschrift,
+
+d) der Dauer der Untersagung.
+
+Bei öffentlichen Bekanntmachungen nach Satz 1 Nummer 1 und 2, die sich auf eine nicht im Gesellschaftsregister eingetragene Gesellschaft bürgerlichen Rechts beziehen, sind anstelle des Registergerichts und der Registernummer Name und Anschrift ihrer vertretungsberechtigten Gesellschafter anzugeben. Bei öffentlichen Bekanntmachungen nach Satz 1 Nummer 1 werden mit der Geschäftsanschrift auch die Telefonnummer und die E-Mail-Adresse der registrierten Person veröffentlicht, wenn sie in die Veröffentlichung dieser Daten in Textform eingewilligt hat. Wird ein Abwickler bestellt, ist auch dies unter Angabe von Familienname, Vorname und Anschrift des Abwicklers zu veröffentlichen.
 
 (3) Die öffentliche Bekanntmachung erfolgt durch eine Veröffentlichung im Internet unter der Adresse www.rechtsdienstleistungsregister.de. Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten der öffentlichen Bekanntmachung im Internet zu regeln.
 
@@ -398,6 +458,8 @@ Werden Rechtsdienstleistungen ohne erforderliche Registrierung oder vorübergehe
 
 6. bei Personen oder Gesellschaften nach § 15 mit Ablauf eines Jahres nach der vorübergehenden Registrierung oder ihrer letzten Verlängerung, im Fall der Untersagung nach § 15 Absatz 6 mit Bestandskraft der Untersagung.
 
+Wird im Fall des Satzes 1 Nummer 2 oder 4 ein Abwickler bestellt, erfolgt eine Löschung erst nach Beendigung der Abwicklung.
+
 (2) Das Bundesministerium der Justiz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Einzelheiten des Löschungsverfahrens zu regeln.
 
 ## Teil 5: Datenübermittlung und Zuständigkeiten, Bußgeldvorschriften
@@ -415,6 +477,8 @@ Werden Rechtsdienstleistungen ohne erforderliche Registrierung oder vorübergehe
 4. eine Maßnahme nach § 15b oder
 
 5. die europäische Verwaltungszusammenarbeit nach Absatz 2.
+
+Satz 1 gilt nur, soweit durch die Übermittlung der Daten schutzwürdige Interessen der Person nicht beeinträchtigt werden oder soweit das öffentliche Interesse das Geheimhaltungsinteresse der Person überwiegt.
 
 (2) Für die Verwaltungszusammenarbeit mit Behörden anderer Mitgliedstaaten der Europäischen Union, anderer Vertragsstaaten des Europäischen Wirtschaftsraums und der Schweiz gelten die §§ 8a bis 8d des Verwaltungsverfahrensgesetzes entsprechend. Für diese Verwaltungszusammenarbeit ist das Binnenmarkt-Informationssystem der Europäischen Union zu nutzen.
 

@@ -80,7 +80,13 @@ Ordnungswidrig im Sinne des § 50 Absatz 2 Satz 1 Nummer 12 des Weingesetzes han
 
 1. entgegen Artikel 78 Absatz 2 in Verbindung mit Anhang VII Teil II oder entgegen Artikel 113 Absatz 1 Satz 1 eine Bezeichnung oder einen Begriff verwendet,
 
-2. entgegen Artikel 147 Absatz 2 in Verbindung mit a)Artikel 28 Absatz 5 Unterabsatz 1 der Delegierten Verordnung (EU) 2018/273 oderb)Artikel 13 Absatz 1 Unterabsatz 1 Buchstabe a, Artikel 13 Absatz 2 Unterabsatz 1, Artikel 14 Absatz 1 Buchstabe a Ziffer i, Ziffer ii, Ziffer iii oder Ziffer iv oder Absatz 3 Satz 1, Artikel 14 Absatz 1 Buchstabe b, Artikel 15 Absatz 1 oder 4, Artikel 16 Absatz 1, Artikel 17, Artikel 18 Absatz 1, Artikel 20 Absatz 1, 2 oder 3, Artikel 21 Satz 4 oder 5 der Durchführungsverordnung (EU) 2018/274 Artikel 28 Absatz 5 Unterabsatz 1 der Delegierten Verordnung (EU) 2018/273 oder Artikel 13 Absatz 1 Unterabsatz 1 Buchstabe a, Artikel 13 Absatz 2 Unterabsatz 1, Artikel 14 Absatz 1 Buchstabe a Ziffer i, Ziffer ii, Ziffer iii oder Ziffer iv oder Absatz 3 Satz 1, Artikel 14 Absatz 1 Buchstabe b, Artikel 15 Absatz 1 oder 4, Artikel 16 Absatz 1, Artikel 17, Artikel 18 Absatz 1, Artikel 20 Absatz 1, 2 oder 3, Artikel 21 Satz 4 oder 5 der Durchführungsverordnung (EU) 2018/274 ein Register nicht, nicht richtig oder nicht vollständig führt,
+2. entgegen Artikel 147 Absatz 2 in Verbindung mit
+
+a) Artikel 28 Absatz 5 Unterabsatz 1 der Delegierten Verordnung (EU) 2018/273 oder
+
+b) Artikel 13 Absatz 1 Unterabsatz 1 Buchstabe a, Artikel 13 Absatz 2 Unterabsatz 1, Artikel 14 Absatz 1 Buchstabe a Ziffer i, Ziffer ii, Ziffer iii oder Ziffer iv oder Absatz 3 Satz 1, Artikel 14 Absatz 1 Buchstabe b, Artikel 15 Absatz 1 oder 4, Artikel 16 Absatz 1, Artikel 17, Artikel 18 Absatz 1, Artikel 20 Absatz 1, 2 oder 3, Artikel 21 Satz 4 oder 5 der Durchführungsverordnung (EU) 2018/274
+
+ein Register nicht, nicht richtig oder nicht vollständig führt,
 
 3. entgegen Anhang VIII Teil II Abschnitt B Nummer 2 Satz 2 eine alkoholische Gärung einleitet,
 
@@ -148,7 +154,9 @@ Soweit nach den in den Artikeln 90 und 91 der Verordnung (EU) 2024/1143 des Euro
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
-### Anlage — (zu § 11)
+### Anlage — (zu § 11) Fundstellenverzeichnis der Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union
+
+(Fundstelle: BGBl. 2023 I Nr. 114, 2 - 3)
 
 1. Verordnung (EG) Nr. 1924/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006 über nährwert- und gesundheitsbezogene Angaben über Lebensmittel (ABl. L 404 vom 30.12.2006, S. 9; L 12 vom 18.1.2007, S. 3; L 86 vom 28.3.2008, S. 34; L 198 vom 30.7.2009, S. 87; L 160 vom 12.6.2013, S. 15), die zuletzt durch die Verordnung (EU) Nr. 1047/2012 (ABl. L 310 vom 9.11.2012, S. 36) geändert worden ist,
 

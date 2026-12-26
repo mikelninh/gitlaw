@@ -19,9 +19,29 @@ Das Bundesministerium für Gesundheit verordnet auf Grund des § 13 Absatz 7 Sat
 
 (1) Zur Ermittlung der intensivmedizinischen Behandlungskapazitäten sind als erforderliche Angaben im Sinne von § 13 Absatz 7 Satz 4 Nummer 2 des Infektionsschutzgesetzes folgende Angaben zu übermitteln:
 
-1. die Anzahl der belegten und der belegbaren Intensivbetten, jeweils differenziert nach Erwachsenen und Kindern und nach Intensivbetten mit a)nicht invasiver Beatmungsmöglichkeit (ICU low care),b)invasiver Beatmungsmöglichkeit (ICU high care) undc)zusätzlicher extrakorporaler Membranoxygenierung (ECMO), nicht invasiver Beatmungsmöglichkeit (ICU low care), invasiver Beatmungsmöglichkeit (ICU high care) und zusätzlicher extrakorporaler Membranoxygenierung (ECMO),
+1. die Anzahl der belegten und der belegbaren Intensivbetten, jeweils differenziert nach Erwachsenen und Kindern und nach Intensivbetten mit
 
-2. ohne Angabe von personenbezogenen Daten die Anzahl der Patientinnen und Patienten mit einer SARS-CoV-2-Infektion, die a)intensivmedizinisch behandelt werden, differenziert aa)nach Erwachsenen und Kindern,bb)nach Schwangeren,cc)wenn bekannt, nach SARS-CoV-2-Virusvarianten,dd)nach bislang erfolgten COVID-19-Schutzimpfungen,b)invasiv beatmet werden oderc)aus der intensivmedizinischen Behandlung des Krankenhauses entlassen wurden, intensivmedizinisch behandelt werden, differenziert aa)nach Erwachsenen und Kindern,bb)nach Schwangeren,cc)wenn bekannt, nach SARS-CoV-2-Virusvarianten,dd)nach bislang erfolgten COVID-19-Schutzimpfungen, nach Erwachsenen und Kindern, nach Schwangeren, wenn bekannt, nach SARS-CoV-2-Virusvarianten, nach bislang erfolgten COVID-19-Schutzimpfungen, invasiv beatmet werden oder aus der intensivmedizinischen Behandlung des Krankenhauses entlassen wurden,
+a) nicht invasiver Beatmungsmöglichkeit (ICU low care),
+
+b) invasiver Beatmungsmöglichkeit (ICU high care) und
+
+c) zusätzlicher extrakorporaler Membranoxygenierung (ECMO),
+
+2. ohne Angabe von personenbezogenen Daten die Anzahl der Patientinnen und Patienten mit einer SARS-CoV-2-Infektion, die
+
+a) intensivmedizinisch behandelt werden, differenziert
+
+aa) nach Erwachsenen und Kindern,
+
+bb) nach Schwangeren,
+
+cc) wenn bekannt, nach SARS-CoV-2-Virusvarianten,
+
+dd) nach bislang erfolgten COVID-19-Schutzimpfungen,
+
+b) invasiv beatmet werden oder
+
+c) aus der intensivmedizinischen Behandlung des Krankenhauses entlassen wurden,
 
 3. ohne Angabe von personenbezogenen Daten die Anzahl der Kinder mit einer Respiratorischen Synzytial-Virus-Infektion oder einer Influenzavirus-Infektion, die intensivmedizinisch behandelt werden, und
 

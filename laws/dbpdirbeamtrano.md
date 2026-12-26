@@ -1,5 +1,4 @@
-# Anordnung über die Übertragung von Befugnissen auf dem Gebiete des
-Beamtenrechts im Geschäftsbereich des Direktoriums der Deutschen Bundespost
+# Anordnung über die Übertragung von Befugnissen auf dem Gebiete des Beamtenrechts im Geschäftsbereich des Direktoriums der Deutschen Bundespost
 
 **Abkürzung:** DBPDirBeamtRAnO
 **Ausfertigungsdatum:** 1990-06-11
@@ -31,3 +30,5 @@ Beamtenrechts im Geschäftsbereich des Direktoriums der Deutschen Bundespost
 6. Für besondere Fälle behalten wir uns Entscheidungen nach den Abschnitten 1 bis 5 dieser Anordnung vor.
 
 7. Diese Anordnung tritt mit Wirkung vom 11. Juni 1990 in Kraft. Gleichzeitig tritt die Anordnung des Bundesministers für das Post- und Fernmeldewesen über die Übertragung von Befugnissen auf dem Gebiete des Beamtenrechts im Bereich der Deutschen Bundespost und der Bundesdruckerei vom 7. Mai 1985 (BGBl. I S. 778) insoweit außer Kraft.
+
+Das Direktorium der Deutschen Bundespost

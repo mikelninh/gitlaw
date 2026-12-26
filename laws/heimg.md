@@ -2,11 +2,41 @@
 
 **Abkürzung:** HeimG
 **Ausfertigungsdatum:** 1974-08-07
-**Stand:** Neugefasst durch Bek. v. 5.11.2001 I 2970;
+**Stand:** Zuletzt geändert durch Art. 3 Satz 2 G v. 29.7.2009 I 2319
+**Hinweis:** Neugefasst durch Bek. v. 5.11.2001 I 2970;
 
 ---
 
 ### Inhaltsübersicht
+
+| § 1 | Anwendungsbereich |
+| --- | --- |
+| § 2 | Zweck des Gesetzes |
+| § 3 | Leistungen des Heims, Rechtsverordnungen |
+| § 4 | Beratung |
+| § 5 | Heimvertrag |
+| § 6 | Anpassungspflicht |
+| § 7 | Erhöhung des Entgelts |
+| § 8 | Vertragsdauer |
+| § 9 | Abweichende Vereinbarungen |
+| § 10 | Mitwirkung der Bewohnerinnen und Bewohner |
+| § 11 | Anforderungen an den Betrieb eines Heims |
+| § 12 | Anzeige |
+| § 13 | Aufzeichnungs- und Aufbewahrungspflicht |
+| § 14 | Leistungen an Träger und Beschäftigte |
+| § 15 | Überwachung |
+| § 16 | Beratung bei Mängeln |
+| § 17 | Anordnungen |
+| § 18 | Beschäftigungsverbot, kommissarische Heimleitung |
+| § 19 | Untersagung |
+| § 20 | Zusammenarbeit, Arbeitsgemeinschaften |
+| § 21 | Ordnungswidrigkeiten |
+| § 22 | Berichte |
+| § 23 | Zuständigkeit und Durchführung des Gesetzes |
+| § 24 | Anwendbarkeit der Gewerbeordnung |
+| § 25 | Fortgeltung von Rechtsverordnungen |
+| § 25a | Erprobungsregelungen |
+| § 26 | Übergangsvorschriften |
 
 ### § 1 — Anwendungsbereich
 
@@ -182,6 +212,8 @@ Die zuständigen Behörden informieren und beraten
 
 10. die für die Bewohnerinnen und Bewohner verwalteten Gelder oder Wertsachen.
 
+Betreibt der Träger mehr als ein Heim, sind für jedes Heim gesonderte Aufzeichnungen zu machen. Dem Träger bleibt es vorbehalten, seine wirtschaftliche und finanzielle Situation durch Vorlage der im Rahmen der Pflegebuchführungsverordnung geforderten Bilanz sowie der Gewinn- und Verlustrechnung nachzuweisen. Aufzeichnungen, die für andere Stellen als die zuständige Behörde angelegt worden sind, können zur Erfüllung der Anforderungen des Satzes 1 verwendet werden.
+
 (2) Der Träger hat die Aufzeichnungen nach Absatz 1 sowie die sonstigen Unterlagen und Belege über den Betrieb eines Heims fünf Jahre aufzubewahren. Danach sind sie zu löschen. Die Aufzeichnungen nach Absatz 1 sind, soweit sie personenbezogene Daten enthalten, so aufzubewahren, dass nur Berechtigte Zugang haben.
 
 (3) Das Bundesministerium für Familie, Senioren, Frauen und Jugend legt im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Art und Umfang der in den Absätzen 1 und 2 genannten Pflichten und das einzuhaltende Verfahren näher fest.
@@ -231,6 +263,8 @@ Die zuständigen Behörden informieren und beraten
 5. bei pflegebedürftigen Bewohnerinnen und Bewohnern mit deren Zustimmung den Pflegezustand in Augenschein zu nehmen,
 
 6. die Beschäftigten zu befragen.
+
+Der Träger hat diese Maßnahmen zu dulden. Es steht der zuständigen Behörde frei, zu ihren Prüfungen weitere fach- und sachkundige Personen hinzuzuziehen. Diese sind zur Verschwiegenheit verpflichtet. Sie dürfen personenbezogene Daten über Bewohnerinnen und Bewohner nicht speichern und an Dritte übermitteln.
 
 (3) Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung können Grundstücke und Räume, die einem Hausrecht der Bewohnerinnen und Bewohner unterliegen oder Wohnzwecken des Auskunftspflichtigen dienen, jederzeit betreten werden. Der Auskunftspflichtige und die Bewohnerinnen und Bewohner haben die Maßnahmen nach Satz 1 zu dulden. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 Abs. 1 des Grundgesetzes) wird insoweit eingeschränkt.
 
@@ -362,6 +396,14 @@ Rechtsverordnungen, die vor Inkrafttreten dieses Gesetzes auf Grund des § 38 Sa
 
 (3) Ansprüche der Bewohnerinnen und Bewohner sowie deren Rechtsnachfolger aus Heimverträgen wegen fehlender Wirksamkeit von Entgelterhöhungen nach § 4c des Heimgesetzes in der vor dem Inkrafttreten dieses Gesetzes geltenden Fassung können gegen den Träger nur innerhalb von drei Jahren nach Inkrafttreten dieses Gesetzes geltend gemacht werden.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kap. X Sachgebiet H Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kap. X Sachgebiet H Abschnitt III (BGBl. II 1990, 889, 1096)
 
-12. Heimgesetz in der Fassung der Bekanntmachung vom 23. April 1990 (BGBl. I S. 763, 1069) mit folgender Maßgabe: Heimverhältnisse, die beim Wirksamwerden des Beitritts bestehen, richten sich von diesem Zeitpunkt an nach dem neuen Recht.
+Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+12. Heimgesetz in der Fassung der Bekanntmachung vom 23. April 1990 (BGBl. I S. 763, 1069)
+
+mit folgender Maßgabe:
+
+Heimverhältnisse, die beim Wirksamwerden des Beitritts bestehen, richten sich von diesem Zeitpunkt an nach dem neuen Recht.
+
+...

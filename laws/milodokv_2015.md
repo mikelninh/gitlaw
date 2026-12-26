@@ -3,6 +3,7 @@
 **Abkürzung:** MiLoDokV 2015
 **Ausfertigungsdatum:** 2015-07-29
 **Stand:** Zuletzt geändert durch Art. 2 V v. 15.12.2023 I Nr. 372
+**Hinweis:** Ersetzt V 802-5-4 v. 18.12.2014 BAnz AT 29.12.2014 V1 (MiLoDokV)
 
 ---
 
@@ -19,3 +20,5 @@ Auf Grund des § 17 Absatz 3 des Mindestlohngesetzes vom 11. August 2014 (BGBl. 
 (3) In Bezug auf die in Absatz 1 oder 2 genannten Arbeitnehmer und Arbeitnehmerinnen hat deren Arbeitgeber diejenigen Unterlagen im Inland in deutscher Sprache bereit zu halten, aus denen sich die Erfüllung der in Absatz 1 oder 2 genannten Voraussetzungen ergibt.
 
 ### § 2
+
+Diese Verordnung tritt am 1. August 2015 in Kraft. Gleichzeitig tritt die Mindestlohndokumentationspflichten-Verordnung vom 18. Dezember 2014 (BAnz AT 29.12.2014 V1) außer Kraft.

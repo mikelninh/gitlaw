@@ -19,10 +19,19 @@ Die Wertseite zeigt einen gut proportionierten und grafisch kraftvoll gestaltete
 
 Der glatte Münzrand enthält in vertiefter Prägung die Inschrift:
 
+„TÖNE SIND HÖHERE WORTE •“
+
 (eine Feststellung Schumanns, festgehalten in seinem Tagebuch von 1828).
 
 Der Entwurf stammt von dem Künstler Professor Christian Höpfner, Berlin.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2010, 449)
+
+| [Abbildung: siehe amtliche Fassung] |  | [Abbildung: siehe amtliche Fassung] |
+| --- | --- | --- |

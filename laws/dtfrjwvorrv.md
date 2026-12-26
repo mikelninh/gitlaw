@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Vorrechten und Immunitäten an das
-Deutsch-Französische Jugendwerk
+# Verordnung über die Gewährung von Vorrechten und Immunitäten an das Deutsch-Französische Jugendwerk
 
 **Abkürzung:** DtFrJWVorRV
 **Ausfertigungsdatum:** 1979-11-28

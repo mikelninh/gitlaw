@@ -23,17 +23,43 @@ Die Ausbildung dauert zwei Jahre.
 
 (2) Die Berufsausbildung zur Servicekraft für Schutz und Sicherheit gliedert sich wie folgt (Ausbildungsberufsbild):
 
+Abschnitt A
+
+Berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten:
+
 1. Rechtsgrundlagen für Sicherheitsdienste;
 
-2. Sicherheitsdienste: 2.1Sicherheitsbereiche,2.2Arbeitsorganisation; Informations- und Kommunikationstechnik,2.3Qualitätssichernde Maßnahmen; Sicherheitsbereiche, Arbeitsorganisation; Informations- und Kommunikationstechnik, Qualitätssichernde Maßnahmen;
+2. Sicherheitsdienste:
 
-3. Kommunikation und Kooperation: 3.1Teamarbeit und Kooperation,3.2Kundenorientierte Kommunikation; Teamarbeit und Kooperation, Kundenorientierte Kommunikation;
+2.1 Sicherheitsbereiche,
+
+2.2 Arbeitsorganisation; Informations- und Kommunikationstechnik,
+
+2.3 Qualitätssichernde Maßnahmen;
+
+3. Kommunikation und Kooperation:
+
+3.1 Teamarbeit und Kooperation,
+
+3.2 Kundenorientierte Kommunikation;
 
 4. Schutz und Sicherheit;
 
 5. Verhalten und Handeln bei Schutz- und Sicherheitsmaßnahmen;
 
 6. Sicherheitstechnische Einrichtungen und Hilfsmittel;
+
+Abschnitt B
+
+Integrative Fertigkeiten, Kenntnisse und Fähigkeiten:
+
+1. Berufsbildung, Arbeits- und Tarifrecht;
+
+2. Aufbau und Organisation des Ausbildungsbetriebes;
+
+3. Sicherheit und Gesundheitsschutz bei der Arbeit;
+
+4. Umweltschutz.
 
 ### § 4 — Durchführung der Berufsausbildung
 
@@ -53,7 +79,17 @@ Die Ausbildung dauert zwei Jahre.
 
 (4) Für den Prüfungsbereich Schutz und Sicherheit bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Gefährdungspotenziale erkennen,b)Maßnahmen der Sicherung durchführen und dokumentieren,c)sein Verhalten an sicherheitsrelevante Situationen anpassen sowied)den rechtlichen Handlungsrahmen beachtenkann; Gefährdungspotenziale erkennen, Maßnahmen der Sicherung durchführen und dokumentieren, sein Verhalten an sicherheitsrelevante Situationen anpassen sowie den rechtlichen Handlungsrahmen beachten
+1. Der Prüfling soll nachweisen, dass er
+
+a) Gefährdungspotenziale erkennen,
+
+b) Maßnahmen der Sicherung durchführen und dokumentieren,
+
+c) sein Verhalten an sicherheitsrelevante Situationen anpassen sowie
+
+d) den rechtlichen Handlungsrahmen beachten
+
+kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -77,7 +113,19 @@ Die Ausbildung dauert zwei Jahre.
 
 (4) Für den Prüfungsbereich Situationsgerechtes Verhalten und Handeln bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Gefährdungs- und Konfliktpotenziale feststellen und bewerten sowie sein Verhalten und Handeln entsprechend anpassen,b)Möglichkeiten der Teamarbeit und Kommunikation nutzen,c)Tätermotive und -verhalten beurteilen,d)Maßnahmen zum Eigenschutz ergreifen und Methoden der Deeskalation anwenden sowiee)bei Unfällen und Zwischenfällen erforderliche Hilfsmaßnahmen einleitenkann; Gefährdungs- und Konfliktpotenziale feststellen und bewerten sowie sein Verhalten und Handeln entsprechend anpassen, Möglichkeiten der Teamarbeit und Kommunikation nutzen, Tätermotive und -verhalten beurteilen, Maßnahmen zum Eigenschutz ergreifen und Methoden der Deeskalation anwenden sowie bei Unfällen und Zwischenfällen erforderliche Hilfsmaßnahmen einleiten
+1. Der Prüfling soll nachweisen, dass er
+
+a) Gefährdungs- und Konfliktpotenziale feststellen und bewerten sowie sein Verhalten und Handeln entsprechend anpassen,
+
+b) Möglichkeiten der Teamarbeit und Kommunikation nutzen,
+
+c) Tätermotive und -verhalten beurteilen,
+
+d) Maßnahmen zum Eigenschutz ergreifen und Methoden der Deeskalation anwenden sowie
+
+e) bei Unfällen und Zwischenfällen erforderliche Hilfsmaßnahmen einleiten
+
+kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -85,7 +133,13 @@ Die Ausbildung dauert zwei Jahre.
 
 (5) Für den Prüfungsbereich Anwendung von Rechtsgrundlagen für Sicherheitsdienste bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Gefährdungssituationen und Rechtsverstöße erkennen und rechtlich bewerten sowieb)Handlungsmöglichkeiten unter Berücksichtigung der Rechte von Personen und Institutionen darstellenkann; Gefährdungssituationen und Rechtsverstöße erkennen und rechtlich bewerten sowie Handlungsmöglichkeiten unter Berücksichtigung der Rechte von Personen und Institutionen darstellen
+1. Der Prüfling soll nachweisen, dass er
+
+a) Gefährdungssituationen und Rechtsverstöße erkennen und rechtlich bewerten sowie
+
+b) Handlungsmöglichkeiten unter Berücksichtigung der Rechte von Personen und Institutionen darstellen
+
+kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
@@ -101,19 +155,45 @@ Die Ausbildung dauert zwei Jahre.
 
 (7) Für den Prüfungsbereich Durchführung von Schutz- und Sicherheitsmaßnahmen bestehen folgende Vorgaben:
 
-1. Der Prüfling soll nachweisen, dass er a)Gefährdungspotenziale im operativen Einsatz beurteilen,b)die Funktionsweise von sicherheitstechnischen Einrichtungen darstellen,c)Sicherheitsbestimmungen berücksichtigen sowied)die Einhaltung von Arbeits-, Brand- und Umweltschutz sowie Vorschriften des Daten- und Informationsschutzes feststellen und bei Mängeln Maßnahmen einleitenkann; Gefährdungspotenziale im operativen Einsatz beurteilen, die Funktionsweise von sicherheitstechnischen Einrichtungen darstellen, Sicherheitsbestimmungen berücksichtigen sowie die Einhaltung von Arbeits-, Brand- und Umweltschutz sowie Vorschriften des Daten- und Informationsschutzes feststellen und bei Mängeln Maßnahmen einleiten
+1. Der Prüfling soll nachweisen, dass er
+
+a) Gefährdungspotenziale im operativen Einsatz beurteilen,
+
+b) die Funktionsweise von sicherheitstechnischen Einrichtungen darstellen,
+
+c) Sicherheitsbestimmungen berücksichtigen sowie
+
+d) die Einhaltung von Arbeits-, Brand- und Umweltschutz sowie Vorschriften des Daten- und Informationsschutzes feststellen und bei Mängeln Maßnahmen einleiten
+
+kann;
 
 2. der Prüfling soll berufstypische Aufgaben schriftlich bearbeiten;
 
 3. die Prüfungszeit beträgt 45 Minuten;
 
-4. der Prüfling soll ferner nachweisen, dass er a)Maßnahmen der Sicherung und präventiven Gefahrenabwehr durchführen einschließlich melden und berichten,b)kunden- und serviceorientiert handeln und kommunizieren sowiec)qualitätssichernde Maßnahmen umsetzenkann; Maßnahmen der Sicherung und präventiven Gefahrenabwehr durchführen einschließlich melden und berichten, kunden- und serviceorientiert handeln und kommunizieren sowie qualitätssichernde Maßnahmen umsetzen
+4. der Prüfling soll ferner nachweisen, dass er
+
+a) Maßnahmen der Sicherung und präventiven Gefahrenabwehr durchführen einschließlich melden und berichten,
+
+b) kunden- und serviceorientiert handeln und kommunizieren sowie
+
+c) qualitätssichernde Maßnahmen umsetzen
+
+kann;
 
 5. der Prüfling soll ein fallbezogenes Fachgespräch führen; Grundlage des Fachgesprächs ist eine von zwei von ihm durchgeführten und dokumentierten betrieblichen Aufgaben aus seinem Einsatzbereich; die Dokumentationen sollen eine Beschreibung der Aufgabenstellung, der Vorgehensweise bei der Ausführung sowie eine Bewertung des Ergebnisses beinhalten; jede Dokumentation soll drei Seiten nicht überschreiten; betriebsübliche Unterlagen sind beizufügen; die Dokumentationen sind dem Prüfungsausschuss vor der Durchführung der Prüfung zuzuleiten; hieraus wählt der Prüfungsausschuss eine aus; der Ausbildende hat zu bestätigen, dass die Aufgaben von dem Prüfling im Betrieb selbstständig durchgeführt worden sind; die Dokumentation wird nicht bewertet;
 
 6. die Prüfungszeit für das fallbezogene Fachgespräch beträgt höchstens 20 Minuten;
 
 7. das Ergebnis der schriftlichen Aufgabenbearbeitung ist mit 30 Prozent, das fallbezogene Fachgespräch mit 70 Prozent zu gewichten.
+
+(8) Die einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
+
+| 1. | Prüfungsbereich Situationsgerechtes Verhalten und Handeln |  | 20 Prozent, |
+| --- | --- | --- | --- |
+| 2. | Prüfungsbereich Anwendung von Rechtsgrundlagen für Sicherheitsdienste |  | 30 Prozent, |
+| 3. | Prüfungsbereich Wirtschafts- und Sozialkunde |  | 10 Prozent, |
+| 4. | Prüfungsbereich Durchführung von Schutz- und Sicherheitsmaßnahmen |  | 40 Prozent. |
 
 (9) Die Abschlussprüfung ist bestanden, wenn die Leistungen
 
@@ -125,6 +205,8 @@ Die Ausbildung dauert zwei Jahre.
 
 4. in keinem Prüfungsbereich mit „ungenügend“
 
+bewertet worden sind.
+
 (10) Auf Antrag des Prüflings ist die Prüfung in einem der mit schlechter als „ausreichend“ bewerteten Prüfungsbereiche, in denen Prüfungsleistungen mit eigener Anforderung und Gewichtung schriftlich zu erbringen sind, durch eine mündliche Prüfung von etwa 15 Minuten zu ergänzen, wenn dies für das Bestehen der Prüfung den Ausschlag geben kann. Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis von 2 : 1 zu gewichten.
 
 ### § 7 — Fortsetzung der Berufsausbildung
@@ -135,4 +217,42 @@ Die erfolgreich abgeschlossene Berufsausbildung im Ausbildungsberuf „Servicekr
 
 Diese Verordnung tritt am 1. August 2008 in Kraft.
 
-### Anlage — (zu § 3)
+### Anlage — (zu § 3) Ausbildungsrahmenplan für die Berufsausbildung zur Servicekraft für Schutz und Sicherheit
+
+(Fundstelle: BGBl. I 2008, 943 - 946)
+
+Abschnitt A: Berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im Ausbildungsjahr |  |
+| --- | --- | --- | --- | --- |
+| 1 | 2 |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Rechtsgrundlagen für Sicherheitsdienste (§ 3 Abs. 2 Abschnitt A Nr. 1) | a) Rechtsgrundlagen des Handlungsrahmens für Sicherheitsdienste beachten und anwenden | 8 |  |
+| b) Rechte von Personen und Institutionen beachten c) Gefährdungssituationen rechtlich bewerten d) Rechtsverstöße erkennen und beurteilen |  | 10 |  |  |
+| 2 | Sicherheitsdienste (§ 3 Abs. 2 Abschnitt A Nr. 2) |  |  |  |
+| 2.1 | Sicherheitsbereiche (§ 3 Abs. 2 Abschnitt A Nr. 2.1) | a) Sicherheitsdienste in den gesamtwirtschaftlichen Zusammenhang einordnen b) Aufgaben, Organisation und Leistungen der unterschiedlichen Sicherheitsbereiche beschreiben und Schnittstellen darstellen c) Stellung des Ausbildungsbetriebes innerhalb der Sicherheitsdienste bewerten | 4 |  |
+| 2.2 | Arbeitsorganisation; Informations- und Kommunikationstechnik (§ 3 Abs. 2 Abschnitt A Nr. 2.2) | a) Kommunikations- und Informationstechnik aufgabenbezogen nutzen b) Arbeits- und Organisationsmittel sowie Lern- und Arbeitstechniken einsetzen c) Standardsoftware und betriebsspezifische Software anwenden d) Daten sichern und pflegen e) Regelungen zum Datenschutz anwenden f) Dienst- und Arbeitsanweisungen beachten g) Dokumentationen anfertigen, beim Melde- und Berichtswesen mitwirken | 5 |  |
+| 2.3 | Qualitätssichernde Maßnahmen (§ 3 Abs. 2 Abschnitt A Nr. 2.3) | a) Ziele, Aufgaben und Methoden des betrieblichen Qualitätsmanagements berücksichtigen b) qualitätssichernde Maßnahmen im eigenen Arbeitsbereich anwenden, dabei zur kontinuierlichen Verbesserung von Arbeitsprozessen beitragen c) den Zusammenhang zwischen Qualität und Kundenzufriedenheit beachten und die Auswirkungen auf das Betriebsergebnis berücksichtigen |  | 2 |
+| 3 | Kommunikation und Kooperation (§ 3 Abs. 2 Abschnitt A Nr. 3) |  |  |  |
+| 3.1 | Teamarbeit und Kooperation (§ 3 Abs. 2 Abschnitt A Nr. 3.1) | a) Möglichkeiten der Teamarbeit nutzen und gegenseitige Informationen gewährleisten b) Kommunikationsregeln anwenden; bei Kommunikationsstörungen Lösungsmöglichkeiten aufzeigen c) interne und externe Kooperationsprozesse beachten, Kommunikationswege nutzen | 2 |  |
+| d) Selbst- und Zeitmanagement in der Teamarbeit beachten e) Auswirkungen von Information und Kommunikation auf Betriebsklima und Arbeitsleistung beachten |  | 2 |  |  |
+| 3.2 | Kundenorientierte Kommunikation (§ 3 Abs. 2 Abschnitt A Nr. 3.2) | a) über Sicherheitsbestimmungen und Sicherheitsdienstleistungen informieren b) Auskünfte auch in einer Fremdsprache erteilen | 3 |  |
+| c) Auswirkungen von Information und Kommunikation mit dem Kunden auf den Geschäftserfolg berücksichtigen d) Kundenkontakte herstellen, nutzen und pflegen e) Kommunikationsmittel und -regeln im Umgang mit dem Kunden situationsgerecht anwenden f) Zufriedenheit von Kunden überprüfen; Beschwerden weiterleiten |  | 4 |  |  |
+| 4 | Schutz und Sicherheit (§ 3 Abs. 2 Abschnitt A Nr. 4) | a) Maßnahmen zur präventiven Gefahrenabwehr durchführen b) Gefährdungspotenziale im operativen Einsatz beurteilen und Sicherungsmaßnahmen einleiten c) Sicherheitsbestimmungen anwenden d) Wirkungsweise und Gefährdungspotenzial von Waffen, gefährlichen Gegenständen und Stoffen identifizieren | 10 |  |
+| e) Einhaltung objektbezogener Arbeitsschutzvorschriften überprüfen, Arbeitsschutzeinrichtungen überwachen und bei Mängeln Maßnahmen einleiten f) Einhaltung von Brandschutzvorschriften überprüfen, Brandschutzeinrichtungen überwachen und bei Mängeln Maßnahmen einleiten g) Einhaltung objektbezogener Umweltschutzvorschriften überprüfen, Umweltschutzeinrichtungen überwachen und bei Mängeln Maßnahmen einleiten h) Vorschriften zum Datenschutz und zur Datensicherheit beachten; Schutz betriebsinterner Daten überwachen i) Großschadensereignisse erkennen und situationsbezogene Maßnahmen berücksichtigen |  | 19 |  |  |
+| 5 | Verhalten und Handeln bei Schutz- und Sicherheitsmaßnahmen (§ 3 Abs. 2 Abschnitt A Nr. 5) | a) Wirkung des eigenen Verhaltens auf Betroffene und die Öffentlichkeit berücksichtigen b) Konfliktpotenziale feststellen und bewerten, Verhalten anpassen und Maßnahmen zur Konfliktvermeidung oder -bewältigung ergreifen c) Methoden der Deeskalation anwenden d) ordnende Anweisungen erteilen, auch in englischer Sprache e) Maßnahmen zum Eigenschutz ergreifen f) Hilfsmaßnahmen einleiten und Erstmaßnahmen durchführen g) Unfälle und Zwischenfälle melden, insbesondere Angaben zu Verletzten, Schäden und Gefahren | 17 |  |
+| h) Verhaltensnormen und -muster von Personen und Gruppen situationsabhängig berücksichtigen i) Tätermotive und -verhalten beurteilen; Besonderheiten von Tätergruppen berücksichtigen |  | 3 |  |  |
+| 6 | Sicherheitstechnische Einrichtungen und Hilfsmittel (§ 3 Abs. 2 Abschnitt A Nr. 6) | a) technische Hilfsmittel auswählen, handhaben, pflegen und deren Funktionsfähigkeit prüfen | 3 |  |
+| b) Funktionsweise von sicherheitstechnischen Einrichtungen darstellen c) Bedienelemente sowie Leitstellen- und Kommunikationstechnik handhaben, Kontrollinstrumente ablesen, Informationen auswerten und Maßnahmen ergreifen |  | 12 |  |  |
+
+Abschnitt B: Integrative Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im Ausbildungsjahr |
+| --- | --- | --- | --- |
+| 1 | 2 |  |  |
+| 1 | 2 | 3 | 4 |
+| 1 | Berufsbildung, Arbeits- und Tarifrecht (§ 3 Abs. 2 Abschnitt B Nr. 1) | a) Bedeutung des Ausbildungsvertrages, insbesondere Abschluss, Dauer und Beendigung, erklären b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den ausbildenden Betrieb geltenden Tarifverträge nennen |  |
+| 2 | Aufbau und Organisation des Ausbildungsbetriebes (§ 3 Abs. 2 Abschnitt B Nr. 2) | a) Aufbau und Aufgaben des ausbildenden Betriebes erläutern b) Grundfunktionen des ausbildenden Betriebes wie Angebot, Beschaffung, Absatz und Verwaltung erklären |  |
+| c) Beziehungen des ausbildenden Betriebes und seiner Beschäftigten zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften darstellen d) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des ausbildenden Betriebes beschreiben |  |  |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 3 Abs. 2 Abschnitt B Nr. 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zu ihrer Vermeidung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden; Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen | während der gesamten Ausbildungszeit zu vermitteln |
+| 4 | Umweltschutz (§ 3 Abs. 2 Abschnitt B Nr. 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden; Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |

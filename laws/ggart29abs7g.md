@@ -1,5 +1,4 @@
-# Gesetz über das Verfahren bei sonstigen Änderungen des Gebietsbestandes
-der Länder nach Artikel 29 Abs. 7 des Grundgesetzes
+# Gesetz über das Verfahren bei sonstigen Änderungen des Gebietsbestandes der Länder nach Artikel 29 Abs. 7 des Grundgesetzes
 
 **Abkürzung:** GGArt29Abs7G
 **Ausfertigungsdatum:** 1979-07-30

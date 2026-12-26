@@ -3,6 +3,7 @@
 **Abkürzung:** LMvitV
 **Ausfertigungsdatum:** 1942-09-01
 **Stand:** Zuletzt geändert durch Art. 24 V v. 5.7.2017 I 2272
+**Status:** Seit 2026-06-14 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

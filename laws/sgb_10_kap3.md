@@ -10,13 +10,19 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Art II: Übergangs- und Schlußvorschriften
-zum Zehnten Buch Sozialgesetzbuch sowie weitere Änderungen von
-Gesetzen
+## Art II: Übergangs- und Schlußvorschriften zum Zehnten Buch Sozialgesetzbuch sowie weitere Änderungen von Gesetzen
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet D Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet D Abschnitt III (BGBl. II 1990, 889, 1032) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-2. Sozialgesetzbuch - Verwaltungsverfahren vom 18. August 1980 (BGBl I S. 1469, 2218) und Sozialgesetzbuch - Zusammenarbeit der Leistungsträger und ihre Beziehungen zu Dritten - vom 4. November 1982 (BGBl. I S. 1450), zuletzt geändert gemäß Artikel 85 Abs. 5 des Gesetzes vom 18. Dezember 1989 (BGBl. I S. 2261, 1990 I S. 1337), mit folgender Maßgabe: Artikel I und II sind für den Bereich der Kranken-, Renten- und Unfallversicherung ab 1. Januar 1991 anzuwenden.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+2. Sozialgesetzbuch - Verwaltungsverfahren vom 18. August 1980 (BGBl I S. 1469, 2218) und Sozialgesetzbuch - Zusammenarbeit der Leistungsträger und ihre Beziehungen zu Dritten - vom 4. November 1982 (BGBl. I S. 1450), zuletzt geändert gemäß Artikel 85 Abs. 5 des Gesetzes vom 18. Dezember 1989 (BGBl. I S. 2261, 1990 I S. 1337),
+
+mit folgender Maßgabe:
+
+Artikel I und II sind für den Bereich der Kranken-, Renten- und Unfallversicherung ab 1. Januar 1991 anzuwenden.
+
+...
 
 ### (XXXX) §§ 1 bis 20 — (weggefallen)
 

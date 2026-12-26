@@ -14,7 +14,23 @@ Auf Grund
 
 - des § 17 des Güterkraftverkehrsgesetzes in der Fassung der Bekanntmachung vom 22. Juni 1998 (BGBl. I S. 1485),
 
+in Verbindung mit Artikel 56 des Zuständigkeitsanpassungs-Gesetzes vom 18. März 1975 (BGBl. I S. 705) und dem Organisationserlass vom 27. Oktober 1998 (BGBl. I S. 3288), verordnet das Bundesministerium für Verkehr, Bau- und Wohnungswesen:
+
 ### Inhaltsübersicht
+
+| § 1 | Persönliche Zuverlässigkeit |
+| --- | --- |
+| § 2 | Finanzielle Leistungsfähigkeit |
+| § 3 | Fachliche Eignung |
+| § 4 | Fachkundeprüfung |
+| § 5 | Prüfungsausschuss |
+| § 6 | Gleichwertige Abschlussprüfungen |
+| § 7 | Anerkennung leitender Tätigkeit |
+| § 8 | Befreiung vom Nachweis der fachlichen Eignung |
+| § 9 | Überwachung |
+| § 10 | Anerkennung von ausländischen Berufsqualifikationen |
+| § 11 | Inkrafttreten, Außerkrafttreten |
+| Anlagen: 6 |  |
 
 ### § 1 — Persönliche Zuverlässigkeit
 
@@ -22,13 +38,53 @@ Auf Grund
 
 1. rechtskräftige Verurteilungen wegen schwerer Verstöße gegen strafrechtliche Vorschriften,
 
-2. schwere Verstöße gegen a)Vorschriften des Personenbeförderungsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen,b)arbeits- oder sozialrechtliche Pflichten, insbesondere gegen die Vorschriften über die Lenk- und Ruhezeiten des Fahrpersonals,c)Vorschriften, die im Interesse der Verkehrs- und Betriebssicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassung-Ordnung,d)die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben,e)§ 6 des Pflichtversicherungsgesetzes,f)umweltschützende Vorschriften, dabei insbesondere des Bundes-Immissionsschutzgesetzes oder solche der Straßenverkehrs-Zulassungs-Ordnung in ihren jeweils geltenden Fassungen. Vorschriften des Personenbeförderungsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen, arbeits- oder sozialrechtliche Pflichten, insbesondere gegen die Vorschriften über die Lenk- und Ruhezeiten des Fahrpersonals, Vorschriften, die im Interesse der Verkehrs- und Betriebssicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassung-Ordnung, die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben, § 6 des Pflichtversicherungsgesetzes, umweltschützende Vorschriften, dabei insbesondere des Bundes-Immissionsschutzgesetzes oder solche der Straßenverkehrs-Zulassungs-Ordnung in ihren jeweils geltenden Fassungen.
+2. schwere Verstöße gegen
+
+a) Vorschriften des Personenbeförderungsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen,
+
+b) arbeits- oder sozialrechtliche Pflichten, insbesondere gegen die Vorschriften über die Lenk- und Ruhezeiten des Fahrpersonals,
+
+c) Vorschriften, die im Interesse der Verkehrs- und Betriebssicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassung-Ordnung,
+
+d) die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben,
+
+e) § 6 des Pflichtversicherungsgesetzes,
+
+f) umweltschützende Vorschriften, dabei insbesondere des Bundes-Immissionsschutzgesetzes oder solche der Straßenverkehrs-Zulassungs-Ordnung in ihren jeweils geltenden Fassungen.
 
 (2) Beim Verkehr mit Kraftomnibussen sind der Unternehmer und der Verkehrsleiter im Sinne des Artikels 4 der Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates (ABl. L 300 vom 14.11.2009, S. 51) zuverlässig im Sinne des Artikels 6 der Verordnung (EG) Nr. 1071/2009, wenn keine Tatsachen dafür vorliegen, dass
 
 1. bei der Führung des Unternehmens gegen gesetzliche Bestimmungen verstoßen oder
 
 2. bei dem Betrieb des Unternehmens die Allgemeinheit geschädigt oder gefährdet wird.
+
+Die erforderliche Zuverlässigkeit besitzen der Unternehmer und der Verkehrsleiter in der Regel nicht, wenn sie wegen eines schwersten Verstoßes gegen Gemeinschaftsvorschriften im Sinne des Anhangs IV der Verordnung (EG) Nr. 1071/2009
+
+1. rechtskräftig verurteilt worden sind oder
+
+2. ein gegen sie ergangener Bußgeldbescheid unanfechtbar geworden ist.
+
+Darüber hinaus können der Unternehmer und der Verkehrsleiter insbesondere dann unzuverlässig sein, wenn eine rechtskräftige Verurteilung oder ein unanfechtbarer Bußgeldbescheid vorliegt
+
+1. wegen eines schwerwiegenden Verstoßes gegen Gemeinschaftsvorschriften im Sinne des Artikels 6 Absatz 1 Unterabsatz 3 Buchstabe b der Verordnung (EG) Nr. 1071/2009 in einem oder mehreren Mitgliedstaaten der Europäischen Union,
+
+2. wegen eines schweren Verstoßes gegen strafrechtliche Vorschriften oder
+
+3. wegen eines schweren Verstoßes gegen
+
+a) Vorschriften des Personenbeförderungsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen,
+
+b) arbeits- oder sozialrechtliche Pflichten,
+
+c) Vorschriften, die im Interesse der Verkehrs- und Betriebssicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassungs-Ordnung,
+
+d) die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben,
+
+e) § 6 des Pflichtversicherungsgesetzes,
+
+f) umweltschützende Vorschriften, insbesondere des Abfall- und Immissionsschutzrechts oder
+
+g) Vorschriften des Handels- und Insolvenzrechts.
 
 (3) Zur Prüfung, ob Verstöße vorliegen, kann die Genehmigungsbehörde Bescheinigungen in Steuersachen der Finanzämter sowie Unbedenklichkeitsbescheinigungen anderer öffentlicher Stellen und Auszüge aus Registern, in denen derartige Verstöße registriert sind, von dem Antragsteller verlangen oder mit dessen Einverständnis anfordern.
 
@@ -46,6 +102,8 @@ Auf Grund
 
 2. einer Eigenkapitalbescheinigung eines Wirtschaftsprüfers, vereidigten Buchprüfers, Steuerberaters, Steuerbevollmächtigten, Fachanwalts für Steuerrecht, einer Wirtschaftsprüfungs-, Buchprüfungs- oder Berufsausübungsgesellschaft im Sinne des Steuerberatungsgesetzes oder eines Kreditinstituts nach dem Muster der Anlage 1. Ist das Unternehmen nach § 316 Abs. 1 des Handelsgesetzbuchs von einem Abschlussprüfer geprüft worden, bedarf es der Bescheinigung des Abschlussprüfers, der den Jahresabschluss geprüft hat. Bei Unternehmen des Taxen- und Mietwagenverkehrs, die keinen Jahresabschluss vorlegen können, ist eine von den vorgenannten Stellen bestätigte Vermögensübersicht vorzulegen. Der Stichtag der Eigenkapitalbescheinigung oder der Vermögensübersicht darf zum Zeitpunkt der Antragstellung nicht länger als ein Jahr zurückliegen.
 
+Der Zeitpunkt der Antragstellung im Sinne der Nummern 1 und 2 ist der Zeitpunkt, zu dem der Behörde sämtliche Antragsunterlagen einschließlich der erforderlichen Nachweise vorliegen.
+
 (3) Als Reserven können dem nach Absatz 2 Nr. 2 nachgewiesenen Eigenkapital hinzugerechnet werden:
 
 1. die nicht realisierten Reserven in Höhe des Unterschiedsbetrages zwischen ihrem Buch- und ihrem Verkehrswert,
@@ -55,6 +113,8 @@ Auf Grund
 3. der Verkehrswert der im Privatvermögen eines persönlich haftenden Unternehmers vorhandenen Vermögensgegenstände, soweit sie unbelastet sind, und
 
 4. die zu Gunsten des Unternehmens beliehenen Gegenstände des Privatvermögens der Gesellschafter von rechtsfähigen Personengesellschaften in Höhe der Beleihung.
+
+Der Nachweis über das Vorliegen der Nummern 1 bis 4 ist zu erbringen durch Vorlage einer Bescheinigung eines Wirtschaftsprüfers, vereidigten Buchprüfers, Steuerberaters, Steuerbevollmächtigten, Fachanwalts für Steuerrecht, einer Wirtschaftsprüfungs-, Buchprüfungs- oder Berufsausübungsgesellschaft im Sinne des Steuerberatungsgesetzes oder eines Kreditinstituts nach dem Muster der Anlage 2 (Zusatzbescheinigung). Absatz 2 Nr. 2 Satz 2 und 3 gilt entsprechend.
 
 (4) Im Zweifelsfall kann die zuständige Behörde verlangen, dass der Antragsteller ihr diejenigen Unterlagen vorlegt, auf Grund derer die Eigenkapitalbescheinigung oder die Vermögensübersicht im Sinne des Absatzes 2 Nr. 2 und die Zusatzbescheinigung im Sinne des Absatzes 3 Satz 2 erstellt wurden.
 
@@ -150,16 +210,142 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 2 Abs. 2 Nr. 2)
 
+(Fundstelle: BGBl. I 2000, 855; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Eigenkapitalbescheinigung nach § 2 Abs. 2 Nr. 2 der Berufszugangsverordnung für den Straßenpersonenverkehr
+
+Das Unternehmen ........................................................................ ........................................................................ verfügt am Stichtag .................................................... über folgendes Eigenkapital: I. Kapital ................. II. Kapitalrücklage ................. III. Gewinnrücklagen: ................. 1. gesetzliche Rücklage ................. 2. Rücklage für eigene Anteile ................. 3. satzungsgemäße Rücklagen ................. 4. andere Gewinnrücklagen ................. IV. Gewinnvortrag/Verlustvortrag ................. V. Jahresüberschuss/Jahresfehlbetrag ................. ------------------------- Eigenkapital .................
+
+Auf Grund der vorgelegten Unterlagen wird hiermit das ausgewiesene Eigenkapital bestätigt. Von der Ordnungsmäßigkeit der Unterlagen habe ich mich/haben wir uns überzeugt.
+
+............................... ..................................... (Ort, Datum) (Stempel und Unterschrift des Wirtschaftsprüfers, vereidigten Buchprüfers, Steuerberaters, Steuerbevollmächtigten, Fachanwalts für Steuerrecht, einer Wirtschaftsprüfungs-, Buchprüfungs- oder Berufsausübungsgesellschaft im Sinne des Steuerberatungsgesetzes oder eines Kreditinstituts)
+
 ### Anlage 2 — (zu § 2 Abs. 3)
+
+(Fundstelle: BGBl. I 2000, 856 - 858; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Zusatzbescheinigung nach § 2 Abs. 3 der Berufszugangsverordnung für den Straßenpersonenverkehr
+
+Das Unternehmen für das Unternehmen .................................................... ....................................................
+
+Dem Eigenkapital, das nach § 2 Abs. 2 Nr. 2 der Berufszugangsverordnung für den Straßenpersonenverkehr nachgewiesen ist, sind folgende Beträge hinzuzurechnen:
+
+1. Nicht realisierte Reserven im a) unbeweglichen Anlagevermögen ................. b) beweglichen Anlagenvermögen ................. ----------------------------- Summe .................
+
+2. Darlehen/Bürgschaften mit Eigenkapitalfunktion im Sinne des § 2 Abs. 3 Nr. 2 der Berufszugangsverordnung für den Straßenpersonen- verkehr a) ................. (Person) ................. b) ................. (Person) ................. c) ................. (Person) ................. ----------------------------- Summe .................
+
+............................... ..................................... (Ort, Datum) (Stempel und Unterschrift des Wirtschaftsprüfers, vereidigten Buchprüfers, Steuerberaters, Steuerbevollmächtigten, Fachanwalts für Steuerrecht, einer Wirtschaftsprüfungs-, Buchprüfungs- oder Berufsausübungsgesellschaft im Sinne des Steuerberatungsgesetzes oder eines Kreditinstituts)
+
+3. Unbelastetes Privatvermögen des persönlich haftenden Unternehmers a) Grundstücke Verkehrswert ................. (Person) ................. ................. (Person) ................. ................. (Person) ................. b) Bankguthaben ................. (Person) ................. ................. (Person) ................. ................. (Person) ................. c) Forderungen (nicht Gesellschafterdarlehen) ................. (Person) ................. ................. (Person) ................. ................. (Person) ................. d) sonstige Vermögensgegenstände (bitte bezeichnen) ................. ................. ................. ................. ................. ................. ----------------------------- Summe .................
+
+............................... ..................................... (Ort, Datum) (Stempel und Unterschrift des Wirtschaftsprüfers, vereidigten Buchprüfers, Steuerberaters, Steuerbevollmächtigten, Fachanwalts für Steuerrecht, einer Wirtschaftsprüfungs-, Buchprüfungs- oder Berufsausübungsgesellschaft im Sinne des Steuerberatungsgesetzes oder eines Kreditinstituts)
+
+4. Zu Gunsten des Unternehmens beliehene Gegenstände des Privatvermögens der Gesellschafter: a) Grundstücke Höhe der Beleihung ................. (Person) ................. ................. (Person) ................. ................. (Person) ................. b) Sicherungsübereignungen: ................. (Person) ................. ................. (Person) ................. ................. (Person) ................. c) Sicherungsabtretungen: ................. (Person) ................. ................. (Person) ................. ................. (Person) ................. ----------------------------- Summe ................. Gesamtsumme aus 1. bis 4.: .................
+
+Die oben aufgeführten Beträge wurden dem Unterzeichner sowohl dem Grunde nach als auch in der Höhe ... nachgewiesen. ... plausibel gemacht. Stichtag ist der ................................
+
+............................... ..................................... (Ort, Datum) (Stempel und Unterschrift des Wirtschaftsprüfers, vereidigten Buchprüfers, Steuerberaters, Steuerbevollmächtigten, Fachanwalts für Steuerrecht, einer Wirtschaftsprüfungs-, Buchprüfungs- oder Berufsausübungsgesellschaft im Sinne des Steuerberatungsgesetzes oder eines Kreditinstituts)
 
 ### Anlage 3 — (zu § 3 und § 7)
 
-A. Sachgebiete, deren Kenntnis für innerstaatliche Beförderungen notwendig ist1.RechtBerufsbezogenes Recht auf folgenden Gebieten: 1.1Personenbeförderungsrechteinschließlich der Tarifbildung im Taxen- und Mietwagenverkehr 1.2StraßenverkehrsrechtDer Bewerber muss insbesonderea)die erforderlichen Qualifikationen des Fahrpersonals (Fahrerlaubnis, ärztliche Bescheinigungen, Befähigungszeugnisse); b)die Vorschriften über die Kindersicherungspflicht kennen. 1.3ArbeitsrechtDer Bewerber muss insbesondere das Arbeitszeitgesetz und die Lenk- und Ruhezeiten des Fahrpersonals im Straßenverkehr kennen. 1.4Sozialversicherungsrecht 1.5Grundzüge des Beförderungsvertragsrechts 1.6Grundzüge des SteuerrechtsDer Bewerber muss insbesondere die Vorschriften für folgende Steuern kennen:a)die Umsatzsteuer auf Verkehrsleistungen, insbesondere die Ausstellung von Rechnungen und Quittungen; b)die Kraftfahrzeugsteuern; c)die Einkommensteuer und die Gewerbesteuer. 2.Kaufmännische und finanzielle Führung des Betriebs 2.1Zahlungsverkehr 2.2Beförderungsentgelte und -bedingungen (Tarife) 2.3Ermittlung der Finanz- und Rentabilitätslage eines Taxen- und Mietwagenunternehmens 2.4BuchführungDer Bewerber muss insbesondere-ein Kassenbuch führen können; -Kenntnisse über die Ermittlung des Gewinns durch eine Betriebseinnahmen-/-ausgaben-Überschussrechnung im Sinne des § 4 Abs. 3 Einkommensteuergesetz haben. 2.5Versicherungswesen 3.Technischer Betrieb und Betriebsdurchführung, insbesondere-Zulassung und Betrieb von Fahrzeugen -Ausrüstung und Beschaffenheit der Fahrzeuge -Instandhaltung und Untersuchung der Fahrzeuge -Bereitstellung der Fahrzeuge -Fernsprech- und Funkverkehr. 4.Straßenverkehrssicherheit, Unfallverhütung sowie Grundregeln des Umweltschutzes bei der Verwendung und Wartung der Fahrzeuge Recht Berufsbezogenes Recht auf folgenden Gebieten: Personenbeförderungsrecht einschließlich der Tarifbildung im Taxen- und Mietwagenverkehr Straßenverkehrsrecht Der Bewerber muss insbesonderea)die erforderlichen Qualifikationen des Fahrpersonals (Fahrerlaubnis, ärztliche Bescheinigungen, Befähigungszeugnisse); b)die Vorschriften über die Kindersicherungspflicht die erforderlichen Qualifikationen des Fahrpersonals (Fahrerlaubnis, ärztliche Bescheinigungen, Befähigungszeugnisse); die Vorschriften über die Kindersicherungspflicht kennen. Arbeitsrecht Der Bewerber muss insbesondere das Arbeitszeitgesetz und die Lenk- und Ruhezeiten des Fahrpersonals im Straßenverkehr kennen. Sozialversicherungsrecht Grundzüge des Beförderungsvertragsrechts Grundzüge des Steuerrechts Der Bewerber muss insbesondere die Vorschriften für folgende Steuern kennen:a)die Umsatzsteuer auf Verkehrsleistungen, insbesondere die Ausstellung von Rechnungen und Quittungen; b)die Kraftfahrzeugsteuern; c)die Einkommensteuer und die Gewerbesteuer. die Umsatzsteuer auf Verkehrsleistungen, insbesondere die Ausstellung von Rechnungen und Quittungen; die Kraftfahrzeugsteuern; die Einkommensteuer und die Gewerbesteuer. Kaufmännische und finanzielle Führung des Betriebs Zahlungsverkehr Beförderungsentgelte und -bedingungen (Tarife) Ermittlung der Finanz- und Rentabilitätslage eines Taxen- und Mietwagenunternehmens Buchführung Der Bewerber muss insbesondere-ein Kassenbuch führen können; -Kenntnisse über die Ermittlung des Gewinns durch eine Betriebseinnahmen-/-ausgaben-Überschussrechnung im Sinne des § 4 Abs. 3 Einkommensteuergesetz haben. ein Kassenbuch führen können; Kenntnisse über die Ermittlung des Gewinns durch eine Betriebseinnahmen-/-ausgaben-Überschussrechnung im Sinne des § 4 Abs. 3 Einkommensteuergesetz haben. Versicherungswesen Technischer Betrieb und Betriebsdurchführung, insbesondere-Zulassung und Betrieb von Fahrzeugen -Ausrüstung und Beschaffenheit der Fahrzeuge -Instandhaltung und Untersuchung der Fahrzeuge -Bereitstellung der Fahrzeuge -Fernsprech- und Funkverkehr. Zulassung und Betrieb von Fahrzeugen Ausrüstung und Beschaffenheit der Fahrzeuge Instandhaltung und Untersuchung der Fahrzeuge Bereitstellung der Fahrzeuge Fernsprech- und Funkverkehr. Straßenverkehrssicherheit, Unfallverhütung sowie Grundregeln des Umweltschutzes bei der Verwendung und Wartung der Fahrzeuge
+Sachgebiete für Unternehmer des Taxen- und Mietwagenverkehrs
 
-B. Sachgebiete, deren zusätzliche Kenntnis für grenzüberschreitende Beförderungen erforderlich ist, soweit solche Beförderungen im Bezirk des Prüfungsausschusses bedeutsam sind5.1Berufsbezogenes Personenbeförderungsrecht, das im Verkehr mit benachbarten Staaten gilt 5.2Paß- und zollrechtliche Vorschriften, die für den internationalen Taxen- und Mietwagenverkehr wichtig sind 5.3Beförderungsdokumente. Berufsbezogenes Personenbeförderungsrecht, das im Verkehr mit benachbarten Staaten gilt Paß- und zollrechtliche Vorschriften, die für den internationalen Taxen- und Mietwagenverkehr wichtig sind Beförderungsdokumente.
+A. Sachgebiete, deren Kenntnis für innerstaatliche Beförderungen notwendig ist
+
+1. Recht
+
+Berufsbezogenes Recht auf folgenden Gebieten:
+
+1.1 Personenbeförderungsrecht
+
+einschließlich der Tarifbildung im Taxen- und Mietwagenverkehr
+
+1.2 Straßenverkehrsrecht
+
+Der Bewerber muss insbesondere
+
+a) die erforderlichen Qualifikationen des Fahrpersonals (Fahrerlaubnis, ärztliche Bescheinigungen, Befähigungszeugnisse);
+
+b) die Vorschriften über die Kindersicherungspflicht
+
+kennen.
+
+1.3 Arbeitsrecht
+
+Der Bewerber muss insbesondere das Arbeitszeitgesetz und die Lenk- und Ruhezeiten des Fahrpersonals im Straßenverkehr kennen.
+
+1.4 Sozialversicherungsrecht
+
+1.5 Grundzüge des Beförderungsvertragsrechts
+
+1.6 Grundzüge des Steuerrechts
+
+Der Bewerber muss insbesondere die Vorschriften für folgende Steuern kennen:
+
+a) die Umsatzsteuer auf Verkehrsleistungen, insbesondere die Ausstellung von Rechnungen und Quittungen;
+
+b) die Kraftfahrzeugsteuern;
+
+c) die Einkommensteuer und die Gewerbesteuer.
+
+2. Kaufmännische und finanzielle Führung des Betriebs
+
+2.1 Zahlungsverkehr
+
+2.2 Beförderungsentgelte und -bedingungen (Tarife)
+
+2.3 Ermittlung der Finanz- und Rentabilitätslage eines Taxen- und Mietwagenunternehmens
+
+2.4 Buchführung
+
+Der Bewerber muss insbesondere
+
+- ein Kassenbuch führen können;
+
+- Kenntnisse über die Ermittlung des Gewinns durch eine Betriebseinnahmen-/-ausgaben-Überschussrechnung im Sinne des § 4 Abs. 3 Einkommensteuergesetz haben.
+
+2.5 Versicherungswesen
+
+3. Technischer Betrieb und Betriebsdurchführung, insbesondere
+
+- Zulassung und Betrieb von Fahrzeugen
+
+- Ausrüstung und Beschaffenheit der Fahrzeuge
+
+- Instandhaltung und Untersuchung der Fahrzeuge
+
+- Bereitstellung der Fahrzeuge
+
+- Fernsprech- und Funkverkehr.
+
+4. Straßenverkehrssicherheit, Unfallverhütung sowie Grundregeln des Umweltschutzes bei der Verwendung und Wartung der Fahrzeuge
+
+B. Sachgebiete, deren zusätzliche Kenntnis für grenzüberschreitende Beförderungen erforderlich ist, soweit solche Beförderungen im Bezirk des Prüfungsausschusses bedeutsam sind
+
+5.1 Berufsbezogenes Personenbeförderungsrecht, das im Verkehr mit benachbarten Staaten gilt
+
+5.2 Paß- und zollrechtliche Vorschriften, die für den internationalen Taxen- und Mietwagenverkehr wichtig sind
+
+5.3 Beförderungsdokumente.
 
 ### Anlage 4 — (weggefallen)
 
 ### Anlage 5 — (zu § 4 Abs. 1, § 6 Abs. 1 und 2, § 7)
+
+(Fundstelle: BGBl. I 2000, 861)
+
+Bundesrepublik Deutschland
+
+--------------------------------- --------------------------------- I D I I IHK I --------------------------------- ---------------------------------
+
+------------------------------------------------------------------------
+
+BESCHEINIGUNG ÜBER DIE FACHLICHE EIGNUNG FÜR DEN INNERSTAATLICHEN UND GRENZÜBERSCHREITENDEN TAXEN- UND MIETWAGENVERKEHR --------------------------------- I Nr. ... I ---------------------------------
+
+Die Industrie- und Handelskammer ................ bescheinigt Folgendes: a) Frau/Herr ............., geboren am ............. in ................ hat am ............ den Nachweis der fachlichen Eignung zum Beruf des Personenverkehrsunternehmers im innerstaatlichen und grenz- überschreitenden Verkehr gemäß § 4 Abs. 1 oder § 6 Abs. 1 und 2 oder § 7 der Berufszugangsverordnung für den Straßenpersonenverkehr vom 15. Juni 2000 (BGBl. I S. 851) erbracht. b) Die unter Buchstabe a bezeichnete Person erfüllt auf Grund ihrer fachlichen Eignung die Voraussetzungen zur Berufsausübung eines Unternehmers des Taxen- und Mietwagenverkehrs.
+
+Ausgestellt in ...................... am ..............................
+
+................................. (Stempel und Unterschrift der zuständigen IHK)
 
 ### Anlage 6 — (weggefallen)

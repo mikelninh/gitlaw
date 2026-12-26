@@ -12,6 +12,62 @@ Auf Grund des § 10a Abs. 1 und 3 des Soldatenversorgungsgesetzes in der Fassung
 
 ### Inhaltsübersicht
 
+| Teil 1 |  |
+| --- | --- |
+| Allgemeine Vorschriften und Berufsberatung nach § 5 des Soldatenversorgungsgesetzes |  |
+| § 1 | Maßnahmen der schulischen und beruflichen Bildung |
+| § 1a | Zuständigkeiten |
+| § 2 | Berufsberatung |
+| § 2a | Erstattung von Aufwendungen für die Berufsberatung |
+| § 3 | Förderungsplan |
+| Teil 2 |  |
+| Dienstzeitbegleitende Förderung der schulischen und beruflichen Bildung nach § 6 des Soldatenversorgungsgesetzes |  |
+| § 4 | Voraussetzungen der Förderungsfähigkeit |
+| § 5 | Durchführung der dienstzeitbegleitenden Förderung |
+| § 6 | Erstattung von Kosten |
+| § 7 | Bestandteile der Bewilligungen nach § 6 des Soldatenversorgungsgesetzes |
+| Teil 3 |  |
+| Förderung der schulischen Bildung nach § 7 des Soldatenversorgungsgesetzes |  |
+| § 8 | Grundsatz zur Förderung der schulischen Bildung |
+| § 9 | Lehrgänge an Bundeswehrfachschulen |
+| § 10 | Zahl der Unterrichtsstunden |
+| § 11 | Zulassung ab einem höheren Studienhalbjahr und Lehrgangswechsel |
+| § 12 | Kosten der Lehrgangsteilnahme |
+| § 13 | Form und Fristen |
+| § 14 | Versetzung und Prüfung |
+| Teil 4 |  |
+| Förderung der beruflichen Bildung nach § 7 des Soldatenversorgungsgesetzes |  |
+| § 15 | Gegenstand der beruflichen Bildung |
+| § 16 | Durchführung der Förderung der beruflichen Bildung |
+| § 17 | Antragstellung |
+| § 18 | Persönliche Förderungsvoraussetzungen |
+| § 19 | Kosten der beruflichen Bildung |
+| § 20 | Lehrgangs- und Studiengebühren |
+| § 21 | Kosten für Ausbildungsmittel |
+| § 22 | (weggefallen) |
+| § 23 | Reise- und Trennungsauslagen |
+| § 24 | Kosten für Studienfahrten aus Anlass der Maßnahme der beruflichen Bildung |
+| § 25 | Kosten für Eignungsfeststellungsverfahren |
+| § 26 | Zuschuss zu den Umzugsauslagen |
+| § 27 | Verbrauch und Verlängerung der Förderungszeiten |
+| § 28 | Pflichten der Förderungsberechtigten |
+| § 29 | Bestandteile der Bewilligungen nach § 7 des Soldatenversorgungsgesetzes |
+| Teil 5 |  |
+| Eingliederung nach § 9 des Soldatenversorgungsgesetzes |  |
+| § 30 | Unterstützung zur Erlangung eines Arbeitsplatzes |
+| § 31 | Eingliederungshilfen |
+| § 32 | Einarbeitungszuschuss |
+| § 32a | Lohnkostenzuschuss |
+| § 33 | Erstattung von Kosten für Vorstellungsreisen |
+| § 34 | Berufsorientierungspraktika nach § 9 Absatz 2 des Soldatenversorgungsgesetzes |
+| § 35 | Berufsorientierungspraktikum nach § 9 Absatz 3 des Soldatenversorgungsgesetzes |
+| § 36 | Erstattung von Kosten für fachberufliche Prüfungen und für Umschreibungen militärischer Erlaubnisse und Berechtigungen |
+| § 36a | Eingliederungsseminar nach § 9 Absatz 5 des Soldatenversorgungsgesetzes |
+| § 37 | Ausstellen von Bescheinigungen und Nachweisen zur zivilberuflichen Anerkennung militärischer Ausbildung und Verwendung |
+| Teil 6 |  |
+| Schlussvorschriften |  |
+| § 38 | Übergangsregelungen |
+
 ## Teil 1: Allgemeine Vorschriften und Berufsberatung nach § 5 des Soldatenversorgungsgesetzes
 
 ### § 1 — Maßnahmen der schulischen und beruflichen Bildung
@@ -77,6 +133,8 @@ Auf Grund des § 10a Abs. 1 und 3 des Soldatenversorgungsgesetzes in der Fassung
 2. der Lebenspartnerin oder des Lebenspartners,
 
 3. einer Person, mit der die oder der Förderungsberechtigte in einem Haushalt zusammenlebt.
+
+Das Beratungsgespräch kann mittels Video-Konferenz durchgeführt werden.
 
 (4) Die Förderungsberechtigten nach § 5 Absatz 3 des Soldatenversorgungsgesetzes haben an der Berufsberatung teilzunehmen. Das Karrierecenter der Bundeswehr – Berufsförderungsdienst – vereinbart mit den truppendienstlichen Vorgesetzten jeweils einen Termin. Die truppendienstlichen Vorgesetzten stellen die Teilnahme sicher. Die Verpflichtung zur Teilnahme entfällt, wenn im Zeitraum nach § 5 Absatz 3 des Soldatenversorgungsgesetzes bereits eine entsprechende Beratung stattgefunden hat.
 
@@ -162,6 +220,8 @@ Auf Grund des § 10a Abs. 1 und 3 des Soldatenversorgungsgesetzes in der Fassung
 
 4. an der Maßnahme nicht teilnimmt und deshalb der erfolgreiche Abschluss gefährdet erscheint.
 
+Tritt die auflösende Bedingung ein, kann die weitere Teilnahme an der Maßnahme gestattet werden. Kosten, die nach Eintritt der Bedingung entstehen, werden im Falle des Satzes 1 Nummer 1 und 4 nicht erstattet.
+
 (3) § 28 Absatz 1 gilt entsprechend.
 
 ## Teil 3: Förderung der schulischen Bildung nach § 7 des Soldatenversorgungsgesetzes
@@ -194,6 +254,14 @@ Die Förderung der schulischen Bildung weicht von der Förderung der beruflichen
 
 10. Studienkurse zur Vorbereitung auf Studiengänge oder vergleichbare Ausbildungen.
 
+Die Lehrgänge nach Satz 1 Nummer 1 bis 6 und 8 bis 10 sind
+
+1. schulische Maßnahmen im Sinne des § 7 Absatz 3 des Soldatenversorgungsgesetzes,
+
+2. Maßnahmen der schulischen Bildung im Sinne des § 8 Absatz 1 Satz 1 des Soldatenversorgungsgesetzes.
+
+Bei diesen Maßnahmen wird der Ausbildungsort vorgegeben.
+
 (2) Die Lehrgänge werden nur bei einer ausreichenden Anzahl von Teilnehmenden eingerichtet. Der Grundsatz der Wirtschaftlichkeit und Sparsamkeit ist zu beachten. Ein Anspruch auf Einrichtung bestimmter Lehrgänge besteht nicht.
 
 (3) Die Zulassung zu den Lehrgängen setzt folgende schulische Vorbildung voraus:
@@ -205,6 +273,8 @@ Die Förderung der schulischen Bildung weicht von der Förderung der beruflichen
 3. für den Lehrgang nach Absatz 1 Satz 1 Nr. 5: Hauptschulabschluss oder gleichwertiger Bildungsabschluss sowie Grundkenntnisse im Fach Englisch,
 
 4. für den Lehrgang nach Absatz 1 Satz 1 Nr. 6: mittlerer Schulabschluss oder gleichwertiger Bildungsstand.
+
+Für Maßnahmen nach Absatz 1 Satz 1 Nummer 7 gelten die von der zuständigen Stelle festgelegten Zugangsvoraussetzungen. Die erforderliche Vorbildung ist durch Vorlage der Zeugnisse oder entsprechender Urkunden nachzuweisen.
 
 (4) Die Lehrgänge nach Absatz 1 Satz 1 Nr. 5 und 6 setzen eine abgeschlossene einschlägige Berufsausbildung oder eine mehrjährige einschlägige Berufstätigkeit voraus. Die endgültige Zulassung kann von einer erfolgreichen Probezeit oder Eignungsfeststellung abhängig gemacht werden.
 
@@ -272,6 +342,8 @@ Ein Studienhalbjahr an einer Bundeswehrfachschule umfasst je nach Lehrgang bis z
 
 2. mindestens 25 Unterrichtsstunden pro Woche umfasst, die jeweils mindestens 45 Minuten dauern.
 
+Dauert die Maßnahme insgesamt weniger als 4 Tage, ist von Vollzeitform auszugehen, wenn sie pro Tag mindestens 6,25 Unterrichtsstunden mit jeweils 45 Minuten umfasst.
+
 (5) Direktunterricht und Fernunterricht werden in gleicher Weise gefördert; die Förderungsberechtigten sind über die besonderen Anforderungen des Fernunterrichts aufzuklären.
 
 (6) Eine Maßnahme innerhalb der Europäischen Union steht förderungs- und abfindungsrechtlich einer Maßnahme im Bundesgebiet gleich. Die Teilnahme an einer Maßnahme der beruflichen Bildung außerhalb der Europäischen Union kann gefördert werden, wenn
@@ -289,6 +361,8 @@ Ein Studienhalbjahr an einer Bundeswehrfachschule umfasst je nach Lehrgang bis z
 1. der Beginn der Maßnahme unabänderlich ist und
 
 2. durch die Förderung eine Verzögerung bei der Umsetzung des Förderungsplans vermieden wird.
+
+Satz 1 gilt für Soldatinnen auf Zeit und Soldaten auf Zeit mit einer Gesamtdienstzeit von mindestens 20 Jahren mit der Maßgabe, dass die Förderung bis zu sechs Monate vor dem Dienstzeitende erfolgen kann. Als Ermessensleistung können die Förderungsberechtigten zur Teilnahme an der Maßnahme vom militärischen Dienst freigestellt werden.
 
 (3) Das Karrierecenter der Bundeswehr – Berufsförderungsdienst – entscheidet auf der Grundlage einer Stellungnahme der oder des nächsten Disziplinarvorgesetzten und im Einvernehmen mit der personalbearbeitenden Stelle über die Freistellung. Die Freistellung kann jederzeit auf der Grundlage einer Stellungnahme der oder des nächsten Disziplinarvorgesetzten und im Einvernehmen mit der personalbearbeitenden Stelle widerrufen werden, wenn
 
@@ -334,13 +408,34 @@ Ein Studienhalbjahr an einer Bundeswehrfachschule umfasst je nach Lehrgang bis z
 
 6. Umzugsauslagen (§ 26).
 
+Sonstige Kosten dürfen nur mit Zustimmung des Bundesministeriums der Verteidigung oder der von ihm bestimmten Stelle erstattet werden. Kosten dürfen nur erstattet werden, wenn sie nach Art und Höhe zur Erreichung des angestrebten schulischen und beruflichen Bildungsziels notwendig sind. Leistungen Dritter, die für denselben Zweck gewährt werden, sind anzurechnen.
+
 (2) Kosten nach Absatz 1 Satz 1 Nummer 1 und 2 werden grundsätzlich nur bis zu folgenden Höchstbeträgen erstattet:
+
+|  | Dauer der Förderung nach § 7 Absatz 5 des Soldatenversorgungsgesetzes in Monaten | Höchstbetrag in Euro |
+| --- | --- | --- |
+| 1 | 1 | 1 200 |
+| 2 | 2 | 2 400 |
+| 3 | 3 | 3 600 |
+| 4 | 12 | 5 000 |
+| 5 | 18 | 7 000 |
+| 6 | 24 | 9 000 |
+| 7 | 30 | 11 000 |
+| 8 | 36 | 13 000 |
+| 9 | 42 | 15 000 |
+| 10 | 48 | 17 000 |
+| 11 | 54 | 19 000 |
+| 12 | 60 | 21 000 |
+
+Wenn sich die Förderungsdauer nicht nach § 7 Absatz 5 des Soldatenversorgungsgesetzes richtet, reduziert oder erhöht sich der Höchstbetrag für jeden Monat, für den Anspruch auf Förderung nicht besteht beziehungsweise besteht, um 333,33 Euro, insbesondere
 
 1. bei einer Verminderung der Förderungsdauer nach § 7 Absatz 7 bis 9 und 11 des Soldatenversorgungsgesetzes,
 
 2. in den Fällen des § 7 Absatz 10 des Soldatenversorgungsgesetzes oder
 
 3. bei einer Kürzung der Förderungsdauer nach den §§ 22 und 23 des Soldatenversorgungsgesetzes.
+
+Der Höchstbetrag erhöht sich bei einer Gesamtdienstzeit von mindestens 15 Jahren um 1 000 Euro, von mindestens 20 Jahren um 2 000 Euro und von 25 Jahren um 3 000 Euro. In Ausnahmefällen kann das Bundesministerium der Verteidigung oder die von ihm bestimmte Stelle eine Überschreitung des Höchstbetrags zulassen. Wird eine ehemalige Soldatin auf Zeit oder ein ehemaliger Soldat auf Zeit erneut in ein Dienstverhältnis als Soldatin auf Zeit oder als Soldat auf Zeit berufen, werden bereits erfolgte Kostenerstattungen nach § 5 des Soldatenversorgungsgesetzes auf den Höchstbetrag angerechnet, der auf Grund der neuen Verpflichtungsdauer besteht. Nicht ausgeschöpfte Beträge werden nicht ausgezahlt.
 
 (3) Ist der Höchstbetrag nach Absatz 2 ausgeschöpft worden und hätte eine sich nachträglich ergebende Verminderung der Förderungsdauer, Kürzung der Förderungshöchstdauer, Dienstzeitverkürzung oder Ernennung zur Berufssoldatin oder zum Berufssoldaten eine geringere Förderung ergeben, führt dies nicht zu einer Rückforderung der Förderungsleistung.
 
@@ -380,6 +475,8 @@ Ein Studienhalbjahr an einer Bundeswehrfachschule umfasst je nach Lehrgang bis z
 
 2. in einem nicht unwesentlichen Umfang für private Zwecke oder eine spätere berufliche Tätigkeit verwendet werden kann,
 
+werden nur anteilig erstattet. Die Höhe des zu erstattenden Anteils entspricht dem Verhältnis der Nutzungsdauer im Rahmen der Maßnahme der beruflichen Bildung zur durchschnittlichen Gesamtnutzungsdauer nach der AfA-Tabelle für die allgemein verwendbaren Anlagegüter vom 15. Dezember 2000 (Bundessteuerblatt I S. 1532) in der jeweils geltenden Fassung.
+
 (4) § 20 Absatz 2 gilt entsprechend.
 
 ### § 22 — (weggefallen)
@@ -414,6 +511,8 @@ Förderungsberechtigte, denen eine Maßnahme der beruflichen Bildung außerhalb 
 
 3. dem Grunde nach ein Anspruch auf Erstattung von Trennungsauslagen besteht.
 
+Der Zuschuss wird begrenzt auf den Betrag, der an Trennungsauslagen nach § 23 eingespart wird. Für die Berechnung eingesparter Trennungsauslagen gelten die Bestimmungen für das auswärtige Verbleiben nach der Trennungsgeldverordnung mit der Maßgabe, dass als Übernachtungskosten ab dem 15. Tag ein Betrag von 6,67 Euro je notwendiger Übernachtung berücksichtigt werden kann. Für die Berechnung der Umzugsauslagen können die Kosten berücksichtigt werden, die nach den §§ 6 bis 10 des Bundesumzugskostengesetzes als Umzugskostenvergütung gewährt werden könnten. Ist zum Zeitpunkt der Bewilligung des Zuschusses zu den Umzugsauslagen bereits bekannt, dass zur Berufsbildungsmaßnahme gehörende Ausbildungsanteile an weiteren Orten durchgeführt werden müssen, kann, sofern die Förderungsberechtigten dies schriftlich oder elektronisch beantragen, die Berechnung des zugrunde liegenden Trennungsgeldes auf den Bewilligungszeitraum beschränkt werden, der sich auf den ersten Ort der bewilligten Maßnahme der beruflichen Bildung bezieht. Für weitere Ausbildungsorte bleibt der Anspruch auf Erstattung der Trennungsauslagen erhalten, wenn die übrigen Anspruchsvoraussetzungen erfüllt sind.
+
 ### § 27 — Verbrauch und Verlängerung der Förderungszeiten
 
 Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbescheid die Gesamtdauer der bewilligten Maßnahme und bei Beendigung der Maßnahme die Zeiträume der Teilnahme voll zugrunde zu legen, unabhängig davon, ob die Berufsbildungsmaßnahme an einzelnen Wochentagen, halbtags oder stundenweise durchgeführt wird. Maßnahmen der schulischen und beruflichen Bildung sind grundsätzlich unterbrechungsfrei zu fördern. Auf Antrag können unterrichtsfreie Zeiten einer Maßnahme aus der Förderung ausgeklammert werden, soweit dies nach der Förderungsplanung zur Erreichung des Eingliederungsziels zwingend notwendig ist. Unzulässig ist die Beschränkung der Förderung auf kostenintensive Teile der Maßnahme.
@@ -431,6 +530,8 @@ Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbe
 3. die Maßnahme vorzeitig beenden oder
 
 4. das Maßnahmeziel, den Maßnahmeort oder den Maßnahmeträger wechseln.
+
+Meldepflichten nach anderen Vorschriften bleiben unberührt.
 
 (2) Die Förderungsberechtigten haben dem Karrierecenter der Bundeswehr – Berufsförderungsdienst – die Teilnahme an der Maßnahme zwei Wochen nach Antritt sowie halbjährlich nachzuweisen; dies gilt unabhängig davon, ob der Maßnahmeträger dem Karrierecenter der Bundeswehr – Berufsförderungsdienst – Teilnahmenachweise übersendet. Der Abschluss der Maßnahme ist dem Karrierecenter der Bundeswehr – Berufsförderungsdienst – unverzüglich nach deren Beendigung nachzuweisen. Im Ausnahmefall können den Förderungsberechtigten zusätzliche Nachweispflichten, insbesondere die Vorlage von Leistungsnachweisen, auferlegt werden.
 
@@ -458,6 +559,8 @@ Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbe
 
 4. aus sonstigen Gründen
 
+nicht erwartet werden kann, dass das Ziel der Bildungsmaßnahme erreicht wird. Die Bewilligung der Förderung kann auch bei Neufestsetzung der Verpflichtungszeit oder Änderung des Dienstzeitendes widerrufen werden.
+
 (2) Eine bewilligte Förderung endet bei
 
 1. Ernennung zur Berufssoldatin oder zum Berufssoldaten,
@@ -467,6 +570,8 @@ Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbe
 3. Nichtteilnahme an der Berufsbildungsmaßnahme oder
 
 4. Entstehen des Rechts aus dem Eingliederungsschein.
+
+Bereits entstandene Kosten werden im Fall der Nummern 1 und 4 gegen Nachweis erstattet; dies gilt auch für zwingend notwendige Kosten, die vor Antritt einer Maßnahme entstanden sind.
 
 ## Teil 5: Eingliederung nach § 9 des Soldatenversorgungsgesetzes
 
@@ -479,6 +584,14 @@ Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbe
 1. innerhalb von zwei Jahren nach Dienstzeitende keine Vermittlung durch den Job-Service erfolgt ist und
 
 2. andernfalls die Eingliederung der Soldatin oder des Soldaten in das zivile Erwerbsleben nach Ablauf des Bezugszeitraums der Übergangsgebührnisse zu scheitern droht.
+
+Eine Vergütung der Arbeitsvermittlung darf nicht vereinbart werden für den Fall, dass das Beschäftigungsverhältnis
+
+1. von vornherein auf weniger als sieben Monate begrenzt ist oder
+
+2. bei einer Arbeitgeberin oder einem Arbeitgeber begründet wird, bei der oder dem die ehemalige Soldatin oder der ehemalige Soldat während der letzten vier Jahre vor Aufnahme der Beschäftigung bereits mehr als drei Monate lang beschäftigt war.
+
+Satz 1 gilt entsprechend für Soldatinnen auf Zeit und Soldaten auf Zeit mit einer Mindestverpflichtungszeit von vier Jahren und einem Lebensalter bei Dienstzeitende von mindestens 50 Jahren.
 
 (3) 50 Prozent der Vergütung nach Absatz 2 werden nach sechswöchiger Dauer des Beschäftigungsverhältnisses und die restlichen 50 Prozent nach sechsmonatiger Dauer des Beschäftigungsverhältnisses gezahlt.
 
@@ -522,6 +635,16 @@ Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbe
 
 (1) Von einem zusätzlichen Unterstützungsbedarf im Sinne des § 9 Absatz 9 des Soldatenversorgungsgesetzes ist auszugehen, wenn nach den Gesamtumständen des Einzelfalls unter Berücksichtigung der Arbeitsmarktsituation nicht von einer baldigen Eingliederung in das zivile Erwerbsleben auf einen zumutbaren Arbeitsplatz ausgegangen werden kann. Ein zusätzlicher Unterstützungsbedarf liegt nicht vor, wenn die ehemalige Soldatin oder der ehemalige Soldat bisher nicht in zumutbarer Weise an der Eingliederung mitgewirkt hat. Die Feststellung des Unterstützungsbedarfs erfolgt schriftlich und ist der ehemaligen Soldatin auf Zeit oder dem ehemaligen Soldaten auf Zeit auszuhändigen.
 
+(2) Der Lohnkostenzuschuss beträgt bei einem regelmäßig gezahlten Arbeitsentgelt von
+
+| 1. | bis zu 1 000 Euro | 400 Euro, höchstens jedoch das tatsächlich gezahlte Arbeitsentgelt, |
+| --- | --- | --- |
+| 2. | mehr als 1 000 Euro bis zu 2 000 Euro | 700 Euro, |
+| 3. | mehr als 2 000 Euro bis zu 3 000 Euro | 1 000 Euro, |
+| 4. | mehr als 3 000 Euro | 1 300 Euro. |
+
+Zuschläge und sonstige Lohnersatzleistungen und Sonderzahlungen gelten nicht als Arbeitsentgelt. Die Zahlung des Zuschusses erfolgt monatlich nachträglich an die Arbeitgeberin oder den Arbeitgeber gegen Vorlage eines Nachweises über den gezahlten Lohn.
+
 (3) Ein Lohnkostenzuschuss wird nicht gewährt, wenn
 
 1. es sich um eine selbstständige Tätigkeit handelt,
@@ -531,6 +654,8 @@ Bei der Berechnung des zeitlichen Umfanges des Verbrauchs sind im Bewilligungsbe
 3. es sich um eine Nebentätigkeit oder eine geringfügige Beschäftigung handelt oder
 
 4. in der Vergangenheit für die ehemalige Soldatin oder den ehemaligen Soldaten bereits ein Lohnkostenzuschuss an die Arbeitgeberin oder den Arbeitgeber gezahlt worden ist.
+
+Ein Lohnkostenzuschuss wird nicht neben einem Einarbeitungszuschuss gewährt.
 
 (4) Die Arbeitgeberin oder der Arbeitgeber hat dem Karrierecenter der Bundeswehr – Berufsförderungsdienst – eine vorzeitige Beendigung des Arbeitsverhältnisses unverzüglich anzuzeigen; ohne Rechtsgrund gezahlte Leistungen sind zu erstatten.
 

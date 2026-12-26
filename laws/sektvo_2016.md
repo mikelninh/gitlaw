@@ -2,7 +2,7 @@
 
 **Abkürzung:** SektVO 2016
 **Ausfertigungsdatum:** 2016-04-12
-**Stand:** Zuletzt geändert durch Art. 4 G v. 10.2.2026 I Nr. 40
+**Stand:** Zuletzt geändert durch Art. 10 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -64,7 +64,7 @@
 
 (5) Einen Antrag nach Absatz 1 kann auch das Bundesministerium für Wirtschaft und Energie stellen. In diesem Fall teilt es der Europäischen Kommission sachdienliche Informationen nach Absatz 1 Satz 3 mit. Es holt zur wettbewerblichen Beurteilung eine Stellungnahme des Bundeskartellamtes ein, die ebenfalls der Kommission der Europäischen Union übermittelt wird. Dies gilt auch für den Fall, dass die Europäische Kommission auf eigene Veranlassung für eine der Sektorentätigkeiten in Deutschland ein solches Verfahren einleitet.
 
-(6) Die Feststellung, dass die betreffende Tätigkeit unmittelbar dem Wettbewerb auf Märkten ausgesetzt ist, die keiner Zugangsbeschränkung unterliegen, gilt als getroffen, wenn die Europäische Kommission dies bestätigt hat oder wenn sie innerhalb der Frist nach Artikel 35 in Verbindung mit Anhang IV der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste und zur Aufhebung der Richtlinie 2004/17/EG (ABl. L 94 vom 28.3.2014, S. 243) keine Feststellung getroffen hat und das Bundesministerium für Wirtschaft und Energie die Feststellung oder den Ablauf der Frist im Bundesanzeiger bekanntgemacht hat.
+(6) Die Feststellung, dass die betreffende Tätigkeit unmittelbar dem Wettbewerb auf Märkten ausgesetzt ist, die keiner Zugangsbeschränkung unterliegen, gilt als getroffen, wenn die Europäische Kommission dies bestätigt hat oder wenn sie innerhalb der Frist nach Artikel 35 in Verbindung mit Anhang IV der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste und zur Aufhebung der Richtlinie 2004/17/EG (ABl. L 94 vom 28.3.2014, S. 243) keine Feststellung getroffen hat.
 
 (7) Die Absätze 1 bis 6 gelten für Auftraggeber im Sinne des § 143 des Gesetzes gegen Wettbewerbsbeschränkungen entsprechend.
 
@@ -96,7 +96,11 @@
 
 2. einen Bewerber oder Bieter beraten oder sonst unterstützen oder als gesetzliche Vertreter oder nur in dem Vergabeverfahren vertreten,
 
-3. beschäftigt oder tätig sind a)bei einem Bewerber oder Bieter gegen Entgelt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs oderb)für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum öffentlichen Auftraggeber und zum Bewerber oder Bieter hat. bei einem Bewerber oder Bieter gegen Entgelt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs oder für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum öffentlichen Auftraggeber und zum Bewerber oder Bieter hat.
+3. beschäftigt oder tätig sind
+
+a) bei einem Bewerber oder Bieter gegen Entgelt oder bei ihm als Mitglied des Vorstandes, Aufsichtsrates oder gleichartigen Organs oder
+
+b) für ein in das Vergabeverfahren eingeschaltetes Unternehmen, wenn dieses Unternehmen zugleich geschäftliche Beziehungen zum öffentlichen Auftraggeber und zum Bewerber oder Bieter hat.
 
 (4) Die Vermutung des Absatzes 3 gilt auch für Personen, deren Angehörige die Voraussetzungen nach Absatz 3 Nummer 1 bis 3 erfüllen. Angehörige sind der Verlobte, der Ehegatte, Lebenspartner, Verwandte und Verschwägerte gerader Linie, Geschwister, Kinder der Geschwister, Ehegatten und Lebenspartner der Geschwister und Geschwister der Ehegatten und Lebenspartner, Geschwister der Eltern sowie Pflegeeltern und Pflegekinder.
 
@@ -210,7 +214,13 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 2. wenn ein Auftrag rein den Zwecken von Forschung, Experimenten, Studien oder der Entwicklung dient und nicht den Zwecken einer Gewinnerzielungsabsicht oder Abdeckung von Forschungs- und Entwicklungskosten und sofern der Zuschlag dem Zuschlag für Folgeaufträge nicht abträglich ist, die insbesondere diesen Zwecken dienen;
 
-3. wenn zum Zeitpunkt der Aufforderung zur Abgabe von Angeboten der Auftrag nur von einem bestimmten Unternehmen erbracht oder bereitgestellt werden kann, a)weil ein einzigartiges Kunstwerk oder eine einzigartige künstlerische Leistung erschaffen oder erworben werden soll,b)weil aus technischen Gründen kein Wettbewerb vorhanden ist oderc)wegen des Schutzes von ausschließlichen Rechten, einschließlich der Rechte des geistigen Eigentums; weil ein einzigartiges Kunstwerk oder eine einzigartige künstlerische Leistung erschaffen oder erworben werden soll, weil aus technischen Gründen kein Wettbewerb vorhanden ist oder wegen des Schutzes von ausschließlichen Rechten, einschließlich der Rechte des geistigen Eigentums;
+3. wenn zum Zeitpunkt der Aufforderung zur Abgabe von Angeboten der Auftrag nur von einem bestimmten Unternehmen erbracht oder bereitgestellt werden kann,
+
+a) weil ein einzigartiges Kunstwerk oder eine einzigartige künstlerische Leistung erschaffen oder erworben werden soll,
+
+b) weil aus technischen Gründen kein Wettbewerb vorhanden ist oder
+
+c) wegen des Schutzes von ausschließlichen Rechten, einschließlich der Rechte des geistigen Eigentums;
 
 4. wenn äußerst dringliche, zwingende Gründe im Zusammenhang mit Ereignissen, die der betreffende Auftraggeber nicht voraussehen konnte, es nicht zulassen, die Mindestfristen einzuhalten, die für das offene und das nicht offene Verfahren sowie für das Verhandlungsverfahren mit Teilnahmewettbewerb vorgeschriebenen sind; die Umstände zur Begründung der äußersten Dringlichkeit dürfen dem Auftraggeber nicht zuzurechnen sein;
 
@@ -262,6 +272,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 2. wenn der Auftraggeber wesentliche Änderungen an den Vergabeunterlagen vornimmt.
 
+Die Fristverlängerung muss in einem angemessenen Verhältnis zur Bedeutung der Information oder Änderung stehen und gewährleisten, dass alle Unternehmen Kenntnis von den Informationen oder Änderungen nehmen können. Dies gilt nicht, wenn die Information oder Änderung nicht rechtzeitig angefordert wurde oder ihre Bedeutung für die Erstellung des Angebots unerheblich ist.
+
 ### § 17 — Wettbewerblicher Dialog
 
 (1) In der Auftragsbekanntmachung oder den Vergabeunterlagen zur Durchführung eines wettbewerblichen Dialogs beschreibt der Auftraggeber seine Bedürfnisse und Anforderungen an die zu beschaffende Leistung. Gleichzeitig nennt und erläutert er die hierbei zugrunde gelegten Zuschlagskriterien und legt einen vorläufigen Zeitrahmen für den Dialog fest.
@@ -305,6 +317,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 1. einer Forschungs- und Entwicklungsphase, die die Herstellung von Prototypen oder die Entwicklung der Dienstleistung umfasst, und
 
 2. einer Leistungsphase, in der die aus der Partnerschaft hervorgegangene Leistung erbracht wird.
+
+Die Phasen sind durch die Festlegung von Zwischenzielen zu untergliedern, bei deren Erreichen die Zahlung der Vergütung in angemessenen Teilbeträgen vereinbart wird. Der Auftraggeber stellt sicher, dass die Struktur der Partnerschaft und insbesondere die Dauer und der Wert der einzelnen Phasen den Innovationsgrad der vorgeschlagenen Lösung und der Abfolge der Forschungs- und Innovationstätigkeiten widerspiegeln. Der geschätzte Wert der Liefer- oder Dienstleistung darf in Bezug auf die für ihre Entwicklung erforderlichen Investitionen nicht unverhältnismäßig sein.
 
 (9) Auf der Grundlage der Zwischenziele kann der Auftraggeber am Ende jedes Entwicklungsabschnittes entscheiden, ob er die Innovationspartnerschaft beendet oder, im Fall einer Innovationspartnerschaft mit mehreren Partnern, die Zahl der Partner durch die Kündigung einzelner Verträge reduziert, sofern der Auftraggeber in der Bekanntmachung oder in den Vergabeunterlagen darauf hingewiesen hat, dass diese Möglichkeiten bestehen und unter welchen Umständen davon Gebrauch gemacht werden kann.
 
@@ -428,13 +442,13 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 ### § 26 — Markterkundung
 
-(1) Vor der Einleitung eines Vergabeverfahrens darf der Auftraggeber eine Markterkundung zur Vorbereitung der Auftragsvergabe und zur Unterrichtung der Marktteilnehmer über seine Auftragsvergabepläne und -anforderungen durchführen.
+(1) Vor der Einleitung eines Vergabeverfahrens darf der Auftraggeber eine Markterkundung zur Vorbereitung der Auftragsvergabe und zur Unterrichtung der Marktteilnehmer über seine Auftragsvergabepläne und -anforderungen durchführen. Die Markterkundung kann auch umweltbezogene und soziale Aspekte sowie Aspekte der Qualität und Innovation umfassen und auch elektronisch durchgeführt werden.
 
 (2) Die Durchführung von Vergabeverfahren lediglich zur Markterkundung und zum Zwecke der Kosten- oder Preisermittlung ist unzulässig.
 
 ### § 27 — Aufteilung nach Losen
 
-(1) Unbeschadet des § 97 Absatz 4 des Gesetzes gegen Wettbewerbsbeschränkungen kann der Auftraggeber festlegen, ob die Angebote nur für ein Los, für mehrere oder für alle Lose eingereicht werden dürfen. Er kann, auch wenn Angebote für mehrere oder alle Lose eingereicht werden dürfen, die Zahl der Lose auf eine Höchstzahl beschränken, für die ein einzelner Bieter den Zuschlag erhalten kann.
+(1) Unbeschadet des § 97a des Gesetzes gegen Wettbewerbsbeschränkungen kann der Auftraggeber festlegen, ob die Angebote nur für ein Los, für mehrere oder für alle Lose eingereicht werden dürfen. Er kann, auch wenn Angebote für mehrere oder alle Lose eingereicht werden dürfen, die Zahl der Lose auf eine Höchstzahl beschränken, für die ein einzelner Bieter den Zuschlag erhalten kann.
 
 (2) Der Auftraggeber gibt die Vorgaben nach Absatz 1 in der Auftragsbekanntmachung, der Aufforderung zur Interessensbestätigung oder im Falle einer Bekanntmachung über das Bestehen eines Qualifizierungssystems in der Aufforderung zu Verhandlungen oder zur Angebotsabgabe bekannt. Er gibt die objektiven und nichtdiskriminierenden Kriterien an, die er bei der Vergabe von Losen anzuwenden beabsichtigt, wenn die Anwendung der Zuschlagskriterien dazu führen würde, dass ein einzelner Bieter den Zuschlag für eine größere Zahl von Losen als die Höchstzahl erhält.
 
@@ -448,9 +462,25 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 1. in Form von Leistungs- oder Funktionsanforderungen oder einer Beschreibung der zu lösenden Aufgabe, die so genau wie möglich zu fassen sind, dass sie ein klares Bild vom Auftragsgegenstand vermitteln und hinreichend vergleichbare Angebote erwarten lassen, die dem Auftraggeber die Erteilung des Zuschlags ermöglichen,
 
-2. unter Bezugnahme auf die in Anlage 1 definierten technischen Anforderungen in der Rangfolge: a)nationale Normen, mit denen europäische Normen umgesetzt werden,b)Europäische Technische Bewertungen,c)gemeinsame technische Spezifikationen,d)internationale Normen und andere technische Bezugssysteme, die von den europäischen Normungsgremien erarbeitet wurden oder,e)falls solche Normen und Spezifikationen fehlen, nationale Normen, nationale technische Zulassungen oder nationale technische Spezifikationen für die Planung, Berechnung und Ausführung von Bauwerken und den Einsatz von Produkten oder nationale Normen, mit denen europäische Normen umgesetzt werden, Europäische Technische Bewertungen, gemeinsame technische Spezifikationen, internationale Normen und andere technische Bezugssysteme, die von den europäischen Normungsgremien erarbeitet wurden oder, falls solche Normen und Spezifikationen fehlen, nationale Normen, nationale technische Zulassungen oder nationale technische Spezifikationen für die Planung, Berechnung und Ausführung von Bauwerken und den Einsatz von Produkten oder
+2. unter Bezugnahme auf die in Anlage 1 definierten technischen Anforderungen in der Rangfolge:
 
-3. als Kombination der Nummern 1 und 2 a)in Form von Leistungs- oder Funktionsanforderungen unter Bezugnahme auf die technischen Anforderungen gemäß Nummer 2 als Mittel zur Vermutung der Konformität mit diesen Leistungs- und Funktionsanforderungen oderb)mit Bezugnahme auf die technischen Anforderungen gemäß Nummer 2 hinsichtlich bestimmter Merkmale und mit Bezugnahme auf die Leistungs- und Funktionsanforderungen gemäß Nummer 1 hinsichtlich anderer Merkmale. in Form von Leistungs- oder Funktionsanforderungen unter Bezugnahme auf die technischen Anforderungen gemäß Nummer 2 als Mittel zur Vermutung der Konformität mit diesen Leistungs- und Funktionsanforderungen oder mit Bezugnahme auf die technischen Anforderungen gemäß Nummer 2 hinsichtlich bestimmter Merkmale und mit Bezugnahme auf die Leistungs- und Funktionsanforderungen gemäß Nummer 1 hinsichtlich anderer Merkmale.
+a) nationale Normen, mit denen europäische Normen umgesetzt werden,
+
+b) Europäische Technische Bewertungen,
+
+c) gemeinsame technische Spezifikationen,
+
+d) internationale Normen und andere technische Bezugssysteme, die von den europäischen Normungsgremien erarbeitet wurden oder,
+
+e) falls solche Normen und Spezifikationen fehlen, nationale Normen, nationale technische Zulassungen oder nationale technische Spezifikationen für die Planung, Berechnung und Ausführung von Bauwerken und den Einsatz von Produkten oder
+
+3. als Kombination der Nummern 1 und 2
+
+a) in Form von Leistungs- oder Funktionsanforderungen unter Bezugnahme auf die technischen Anforderungen gemäß Nummer 2 als Mittel zur Vermutung der Konformität mit diesen Leistungs- und Funktionsanforderungen oder
+
+b) mit Bezugnahme auf die technischen Anforderungen gemäß Nummer 2 hinsichtlich bestimmter Merkmale und mit Bezugnahme auf die Leistungs- und Funktionsanforderungen gemäß Nummer 1 hinsichtlich anderer Merkmale.
+
+Jede Bezugnahme auf eine Anforderung nach Satz 1 Nummer 2 Buchstabe a bis e ist mit dem Zusatz „oder gleichwertig“ zu versehen.
 
 (3) Die Merkmale können auch Aspekte der Qualität und der Innovation sowie soziale und umweltbezogene Aspekte betreffen. Sie können sich auch auf den Prozess oder die Methode zur Herstellung oder Erbringung der Leistung oder auf ein anderes Stadium im Lebenszyklus des Auftragsgegenstandes einschließlich der Produktions- und Lieferkette beziehen, auch wenn derartige Faktoren keine materiellen Bestandteile der Leistung sind, sofern diese Merkmale in Verbindung mit dem Auftragsgegenstand stehen und zu dessen Wert und Beschaffungszielen verhältnismäßig sind.
 
@@ -475,6 +505,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 4. einer internationalen Norm oder
 
 5. einem technischen Bezugssystem, das von den europäischen Normungsgremien erarbeitet wurde, wenn diese technischen Anforderungen die von ihm geforderten Leistungs- und Funktionsanforderungen betreffen.
+
+Das Unternehmen muss in seinem Angebot belegen, dass die jeweilige der Norm entsprechende Liefer- oder Dienstleistung den Leistungs- oder Funktionsanforderungen des Auftraggebers entspricht. Belege können insbesondere eine technische Beschreibung des Herstellers oder ein Prüfbericht einer anerkannten Stelle sein.
 
 ### § 30 — Bekanntmachung technischer Anforderungen
 
@@ -516,9 +548,9 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 ### § 33 — Nebenangebote
 
-(1) Der Auftraggeber kann Nebenangebote zulassen oder vorschreiben. Dabei legt er Mindestanforderungen, denen die Nebenangebote genügen müssen, fest.
+(1) Der Auftraggeber kann Nebenangebote zulassen, vorschreiben oder ausschließen. Werden Nebenangebote zugelassen oder vorgeschrieben, legt er Mindestanforderungen, denen die Nebenangebote genügen müssen, fest.
 
-(2) Die entsprechenden Angaben machen die Auftraggeber in der Bekanntmachung oder den Vergabeunterlagen. Fehlt eine entsprechende Angabe, sind keine Nebenangebote zugelassen. Es ist auch anzugeben, ob ein Nebenangebot unabhängig oder nur in Verbindung mit einem Hauptangebot eingereicht werden darf. Fehlt eine solche Angabe, sind Nebenangebote auch ohne ein Hauptangebot zugelassen.
+(2) Der öffentliche Auftraggeber gibt in der Auftragsbekanntmachung oder in der Aufforderung zur Interessensbestätigung an, ob er Nebenangebote zulässt, vorschreibt oder ausschließt. Eine Begründung ist nicht erforderlich. Es ist auch anzugeben, ob ein Nebenangebot unabhängig oder nur in Verbindung mit einem Hauptangebot eingereicht werden darf. Fehlt eine solche Angabe, sind Nebenangebote auch ohne ein Hauptangebot zugelassen.
 
 (3) Die Zuschlagskriterien sind gemäß § 127 Absatz 4 des Gesetzes gegen Wettbewerbsbeschränkungen so festzulegen, dass sie sowohl auf Hauptangebote als auch auf Nebenangebote anwendbar sind. Nebenangebote können auch zugelassen oder vorgeschrieben werden, wenn der Preis oder die Kosten das alleinige Zuschlagskriterium sind.
 
@@ -574,6 +606,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 5. wenigstens 35 Tage und nicht mehr als zwölf Monate vor dem Zeitpunkt der Absendung der Aufforderung zur Interessensbestätigung veröffentlicht wird.
 
+Ungeachtet der Verpflichtung zur Veröffentlichung der Bekanntmachung können solche regelmäßigen nicht verbindlichen Bekanntmachungen zusätzlich in einem Beschafferprofil veröffentlicht werden.
+
 (5) Der Auftraggeber fordert alle Unternehmen, die auf die Veröffentlichung einer regelmäßigen nicht verbindlichen Bekanntmachung nach Absatz 4 eine Interessensbekundung übermittelt haben, zur Bestätigung ihres Interesses an einer weiteren Teilnahme auf (Aufforderung zur Interessensbestätigung). Mit der Aufforderung zur Interessensbestätigung wird der Teilnahmewettbewerb eingeleitet. Die Frist für den Eingang der Interessensbestätigung beträgt 30 Tage, gerechnet ab dem Tag nach der Absendung der Aufforderung zur Interessensbestätigung.
 
 (6) Der von der regelmäßigen nicht verbindlichen Bekanntmachung abgedeckte Zeitraum beträgt höchstens zwölf Monate ab dem Tag der Übermittlung der regelmäßigen nicht verbindlichen Bekanntmachung an das Amt für Veröffentlichungen der Europäischen Union.
@@ -608,6 +642,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 4. den lauteren Wettbewerb zwischen Unternehmen beeinträchtigen
 
+würde.
+
 (7) Bei vergebenen Dienstleistungsaufträgen auf dem Gebiet der Forschung und Entwicklung (F&E-Dienstleistungen) können die Angaben zur Art und Menge der Dienstleistung auf Folgendes beschränkt werden:
 
 1. auf die Angabe „F&E-Dienstleistungen“, sofern der Auftrag im Zuge eines Verhandlungsverfahrens ohne vorherigen Teilnahmewettbewerb vergeben wurde,
@@ -624,6 +660,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 3. einer Bekanntmachung über das Bestehen eines Qualifizierungssystems gemäß § 37
 
+mit. Dies gilt nicht, wenn ein Verhandlungsverfahren ohne vorherigen Teilnahmewettbewerb nach § 13 Absatz 2 zulässig wäre; § 13 Absatz 2 bleibt unberührt.
+
 (2) Die Auftragsbekanntmachung nach Absatz 1 Nummer 1 erfolgt nach den Vorgaben der Spalte 21 und die nicht verbindliche Bekanntmachung nach Nummer 2 nach den Vorgaben der Spalte 13 der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 jeweils in Verbindung mit § 10a. Die Bekanntmachung über das Bestehen eines Qualifizierungssystems nach Absatz 1 Nummer 3 erfolgt mit einem der Standardformulare nach den Vorgaben der Abschnitte Bekanntmachung und Änderung der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 in Verbindung mit § 10a.
 
 (3) Der Auftraggeber, der einen Auftrag zur Erbringung von sozialen und anderen besonderen Dienstleistungen vergeben hat, teilt die Ergebnisse des Vergabeverfahrens nach den Vorgaben der Spalte 34 der Tabelle 2 des Anhangs der Durchführungsverordnung (EU) 2019/1780 in Verbindung mit § 10a mit. Er kann die Vergabebekanntmachungen quartalsweise bündeln. In diesem Fall versendet er die Zusammenstellung spätestens 30 Tage nach Quartalsende.
@@ -636,9 +674,9 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 (3) Bekanntmachungen auf nationaler Ebene dürfen nach der Veröffentlichung durch das Amt für Veröffentlichungen der Europäischen Union oder 48 Stunden nach der Bestätigung über den Eingang der Bekanntmachung durch das Amt für Veröffentlichungen der Europäischen Union veröffentlicht werden. Die Veröffentlichung darf nur Angaben enthalten, die in den an das Amt für Veröffentlichungen der Europäischen Union übermittelten Bekanntmachungen enthalten sind oder in einem Beschafferprofil veröffentlicht wurden. In der nationalen Bekanntmachung ist der Tag der Übermittlung an das Amt für Veröffentlichungen der Europäischen Union oder der Tag der Veröffentlichung im Beschafferprofil anzugeben.
 
-(4) Der Auftraggeber kann auch Bekanntmachungen über Bau-, Liefer- oder Dienstleistungsaufträge, die nicht der Bekanntmachungspflicht unterliegen, an das Amt für Veröffentlichungen der Europäischen Union übermitteln.
+(4) Der Auftraggeber kann auch Bekanntmachungen über Bau-, Liefer- oder Dienstleistungsaufträge, die nicht der Bekanntmachungspflicht unterliegen, an das Amt für Veröffentlichungen der Europäischen Union übermitteln. Wird bei der Übermittlung an das Amt für Veröffentlichungen der Europäischen Union ein späterer Tag zur Veröffentlichung angegeben, kommt es für Fristberechnungen nicht auf den Tag der Absendung oder dessen Bestätigung, sondern auf den angegebenen Tag zur Veröffentlichung an.
 
-### § 41 — Bereitstellung der Vergabeunterlagen
+### § 41 — Elektronische Bereitstellung von Vergabeunterlagen
 
 (1) Der Auftraggeber gibt in der Auftragsbekanntmachung oder der Aufforderung zur Interessensbestätigung eine elektronische Adresse an, unter der die Vergabeunterlagen unentgeltlich, uneingeschränkt, vollständig und direkt abgerufen werden können.
 
@@ -651,6 +689,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 2. Dateiformate zur Beschreibung der Angebote verwenden, die nicht mit allgemein verfügbaren oder verbreiteten Programmen verarbeitet werden können oder die durch andere als kostenlose und allgemein verfügbare Lizenzen geschützt sind, oder
 
 3. die Verwendung von Bürogeräten voraussetzen, die Auftraggebern nicht allgemein zur Verfügung stehen.
+
+Die Angebotsfrist wird in diesen Fällen um fünf Tage verlängert, sofern nicht ein Fall hinreichend begründeter Dringlichkeit gemäß § 14 Absatz 3 vorliegt oder die Frist gemäß § 15 Absatz 3 im gegenseitigen Einvernehmen festgelegt wurde.
 
 (4) Der Auftraggeber gibt in der Auftragsbekanntmachung oder der Aufforderung zur Interessensbestätigung oder, sofern eine Bekanntmachung über das Bestehen eines Qualifizierungssystems erfolgt, in den Vergabeunterlagen an, welche Maßnahmen er zum Schutz der Vertraulichkeit von Informationen anwendet und wie auf die Vergabeunterlagen zugegriffen werden kann. Die Angebotsfrist wird in diesen Fällen um fünf Tage verlängert, es sei denn, die Maßnahme zum Schutz der Vertraulichkeit besteht ausschließlich in der Abgabe einer Verschwiegenheitserklärung, es liegt ein Fall hinreichend begründeter Dringlichkeit gemäß § 14 Absatz 3 vor oder die Frist wurde gemäß § 15 Absatz 3 im gegenseitigen Einvernehmen festgelegt.
 
@@ -669,6 +709,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 4. die Bezeichnung der gegebenenfalls beizufügenden Unterlagen, sofern nicht bereits in der Auftragsbekanntmachung enthalten,
 
 5. die Gewichtung der Zuschlagskriterien oder gegebenenfalls die Kriterien in der absteigenden Rangfolge ihrer Bedeutung, sofern nicht bereits in der Auftragsbekanntmachung oder der Aufforderung zur Interessensbestätigung enthalten.
+
+Bei öffentlichen Aufträgen, die in einem wettbewerblichen Dialog oder im Rahmen einer Innovationspartnerschaft vergeben werden, sind die in Satz 1 Nummer 2 genannten Angaben nicht in der Aufforderung zur Teilnahme am Dialog oder an den Verhandlungen aufzuführen, sondern zu einem späteren Zeitpunkt in der Aufforderung zur Angebotsabgabe.
 
 (3) Im Falle einer regelmäßigen nicht verbindlichen Bekanntmachung nach § 36 Absatz 4 fordert der Auftraggeber gleichzeitig alle Unternehmen, die eine Interessensbekundung übermittelt haben, nach § 36 Absatz 5 auf, ihr Interesse zu bestätigen. Diese Aufforderung umfasst zumindest folgende Angaben:
 
@@ -724,11 +766,13 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 ### § 46 — Objektive und nichtdiskriminierende Kriterien
 
-(1) Der Auftraggeber wählt die Unternehmen anhand objektiver Kriterien aus, die allen interessierten Unternehmen zugänglich sein müssen.
+(1) Der Auftraggeber wählt die Unternehmen anhand angemessener und objektiver Kriterien aus, die allen interessierten Unternehmen zugänglich sein müssen.
 
-(2) Die objektiven und nichtdiskriminierenden Kriterien für die Auswahl der Unternehmen, die eine Qualifizierung im Rahmen eines Qualifizierungssystems beantragen, sowie für die Auswahl der Bewerber und Bieter im offenen Verfahren, nicht offenen Verfahren, Verhandlungsverfahren, wettbewerblichen Dialog oder in einer Innovationspartnerschaft können nach § 142 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen die Anwendung des § 123 des Gesetzes gegen Wettbewerbsbeschränkungen beinhalten. Handelt es sich um einen Auftraggeber nach § 100 Absatz 1 Nummer 1 des Gesetzes gegen Wettbewerbsbeschränkungen, beinhalten diese Kriterien nach § 142 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen die Anwendung des § 123 des Gesetzes gegen Wettbewerbsbeschränkungen.
+(2) Die angemessenen, objektiven und nichtdiskriminierenden Kriterien für die Auswahl der Unternehmen, die eine Qualifizierung im Rahmen eines Qualifizierungssystems beantragen, sowie für die Auswahl der Bewerber und Bieter im offenen Verfahren, nicht offenen Verfahren, Verhandlungsverfahren, wettbewerblichen Dialog oder in einer Innovationspartnerschaft können nach § 142 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen die Anwendung des § 123 des Gesetzes gegen Wettbewerbsbeschränkungen beinhalten. Handelt es sich um einen Auftraggeber nach § 100 Absatz 1 Nummer 1 des Gesetzes gegen Wettbewerbsbeschränkungen, beinhalten diese Kriterien nach § 142 Nummer 2 des Gesetzes gegen Wettbewerbsbeschränkungen die Anwendung des § 123 des Gesetzes gegen Wettbewerbsbeschränkungen.
 
-(3) Verlangt der Aufraggeber für die wirtschaftliche und finanzielle Leistungsfähigkeit einen bestimmten Mindestjahresumsatz, darf dieser Wert das Zweifache des geschätzten Auftragswerts nur überschreiten, wenn aufgrund der Art des Auftragsgegenstands spezielle Risiken bestehen. Der Auftraggeber hat eine solche Anforderung in den Vergabeunterlagen oder im Vergabevermerk hinreichend zu begründen.
+(3) Verlangt der Auftraggeber für die wirtschaftliche und finanzielle Leistungsfähigkeit einen bestimmten Mindestjahresumsatz, darf dieser Wert das Zweifache des geschätzten Auftragswerts nur überschreiten, wenn aufgrund der Art des Auftragsgegenstands spezielle Risiken bestehen. Der Auftraggeber hat eine solche Anforderung in den Vergabeunterlagen oder im Vergabevermerk hinreichend zu begründen.
+
+(4) Bei der Auswahl der Kriterien und Eignungsnachweise sind die besonderen Umstände von jungen sowie von kleinen und mittleren Unternehmen angemessen zu berücksichtigen. Eine Begründung ist nicht erforderlich.
 
 ### § 47 — Eignungsleihe
 
@@ -776,6 +820,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 2. von akkreditierten Stellen zertifiziert sind.
 
+Der Auftraggeber erkennt auch gleichwertige Bescheinigungen von akkreditierten Stellen aus anderen Staaten an. Konnte ein Bewerber oder Bieter aus Gründen, die er nicht zu vertreten hat, die betreffenden Bescheinigungen nicht innerhalb einer angemessenen Frist einholen, so muss der Auftraggeber auch andere Unterlagen über gleichwertige Qualitätssicherungssysteme anerkennen, sofern der Bewerber oder Bieter nachweist, dass die vorgeschlagenen Qualitätssicherungsmaßnahmen den geforderten Qualitätssicherungsnormen entsprechen.
+
 (2) Verlangt der Auftraggeber als Beleg dafür, dass Bewerber oder Bieter bestimmte Systeme oder Normen des Umweltmanagements erfüllen, die Vorlage von Bescheinigungen unabhängiger Stellen, so bezieht er sich
 
 1. entweder auf das Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung EMAS der Europäischen Union oder
@@ -783,6 +829,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 2. auf andere nach Artikel 45 der Verordnung (EG) Nr. 1221/2009 des Europäischen Parlaments und des Rates vom 25. November 2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (ABl. L 342 vom 22.12.2009, S. 1) anerkannte Umweltmanagementsysteme oder
 
 3. auf andere Normen für das Umweltmanagement, die auf den einschlägigen europäischen oder internationalen Normen beruhen und von akkreditierten Stellen zertifiziert sind.
+
+Der Auftraggeber erkennt auch gleichwertige Bescheinigungen von Stellen in anderen Staaten an. Hatte ein Bewerber oder Bieter aus Gründen, die ihm nicht zugerechnet werden können, nachweislich keinen Zugang zu den betreffenden Bescheinigungen oder aus Gründen, die es nicht zu vertreten hat, keine Möglichkeit, diese innerhalb der einschlägigen Fristen zu erlangen, so muss der Auftraggeber auch andere Unterlagen über gleichwertige Umweltmanagementmaßnahmen anerkennen, sofern der Bewerber oder Bieter nachweist, dass diese Maßnahmen mit denen, die nach dem geltenden System oder den geltenden Normen für das Umweltmanagement erforderlich sind, gleichwertig sind.
 
 ### § 50 — Rechtsform von Unternehmen und Bietergemeinschaften
 
@@ -798,9 +846,9 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 
 ### § 51 — Prüfung und Wertung der Angebote; Nachforderung von Unterlagen
 
-(1) Die Angebote werden geprüft und gewertet, bevor der Zuschlag erteilt wird.
+(1) Die Angebote werden geprüft und gewertet, bevor der Zuschlag erteilt wird. Beim offenen Verfahren führt der Auftraggeber die Angebotsprüfung vor der Eignungsprüfung durch. Er kann von Satz 2 abweichen, soweit ein erhöhter Aufwand oder sonstige verfahrensbezogene Gründe entgegenstehen. Eine Begründung ist nicht erforderlich.
 
-(2) Der Auftraggeber kann den Bewerber oder Bieter unter Einhaltung der Grundsätze der Transparenz und der Gleichbehandlung auffordern, fehlende, unvollständige oder fehlerhafte unternehmensbezogene Unterlagen, insbesondere Eigenerklärungen, Angaben, Bescheinigungen oder sonstige Nachweise, nachzureichen, zu vervollständigen oder zu korrigieren, oder fehlende oder unvollständige leistungsbezogene Unterlagen nachzureichen oder zu vervollständigen. Der Auftraggeber ist berechtigt, in der Auftragsbekanntmachung oder den Vergabeunterlagen festzulegen, dass er keine Unterlagen nachfordern wird.
+(2) Der Auftraggeber kann den Bewerber oder Bieter unter Einhaltung der Grundsätze der Transparenz und der Gleichbehandlung auffordern, fehlende Unterlagen zu übermitteln oder unvollständige oder fehlerhafte Unterlagen zu ergänzen, zu erläutern, zu vervollständigen oder zu korrigieren. Der Auftraggeber ist berechtigt, in der Auftragsbekanntmachung oder den Vergabeunterlagen festzulegen, dass er keine Unterlagen nachfordern wird.
 
 (3) Die Nachforderung von leistungsbezogenen Unterlagen, die die Wirtschaftlichkeitsbewertung der Angebote anhand der Zuschlagskriterien betreffen, ist ausgeschlossen. Dies gilt nicht für Preisangaben, wenn es sich um unwesentliche Einzelpositionen handelt, deren Einzelpreise den Gesamtpreis nicht verändern oder die Wertungsreihenfolge und den Wettbewerb beeinträchtigen.
 
@@ -819,6 +867,8 @@ Für die Erstellung und Übermittlung von Auftragsbekanntmachungen, Vorinformati
 2. die Organisation, Qualifikation und Erfahrung des mit der Ausführung des Auftrags betrauten Personals, wenn die Qualität des eingesetzten Personals erheblichen Einfluss auf das Niveau der Auftragsausführung haben kann, oder
 
 3. die Verfügbarkeit von Kundendienst und technischer Hilfe sowie Lieferbedingungen wie Liefertermin, Lieferverfahren sowie Liefer- oder Ausführungsfristen.
+
+Der Auftraggeber kann auch Festpreise oder Festkosten vorgeben, sodass das wirtschaftlichste Angebot ausschließlich nach qualitativen, umweltbezogenen oder sozialen Zuschlagskriterien nach Satz 1 bestimmt wird.
 
 (3) Der Auftraggeber gibt in der Auftragsbekanntmachung oder den Vergabeunterlagen an, wie er die einzelnen Zuschlagskriterien gewichtet, um das wirtschaftlichste Angebot zu ermitteln. Diese Gewichtung kann auch mittels einer Spanne angegeben werden, deren Bandbreite angemessen sein muss. Ist die Gewichtung aus objektiven Gründen nicht möglich, so gibt der Auftraggeber die Zuschlagskriterien in absteigender Rangfolge an.
 
@@ -968,11 +1018,21 @@ Bis zum Ablauf des sich nach § 83 Absatz 2 der Vergabeverordnung ergebenden Tag
 
 2. die §§ 21, 35, 36, 37, 38, 39, 40 und 61 in ihrer am 23. August 2023 geltenden Fassung weiter anzuwenden.
 
-### Anlage 1 — (zu § 28 Absatz 2)
+### Anlage 1 — (zu § 28 Absatz 2) Technische Anforderungen, Begriffsbestimmungen
 
-1. „Technische Spezifikation“ bei Liefer- oder Dienstleistungen hat eine der folgenden Bedeutungen: eine Spezifikation, die in einem Schriftstück enthalten ist, das Merkmale für ein Produkt oder eine Dienstleistung vorschreibt, wie Qualitätsstufen, Umwelt- und Klimaleistungsstufen, „Design für Alle“ (einschließlich des Zugangs von Menschen mit Behinderungen) und Konformitätsbewertung, Leistung, Vorgaben für Gebrauchstauglichkeit, Sicherheit oder Abmessungen des Produkts, einschließlich der Vorschriften über Verkaufsbezeichnung, Terminologie, Symbole, Prüfungen und Prüfverfahren, Verpackung, Kennzeichnung und Beschriftung, Gebrauchsanleitungen, Produktionsprozesse und -methoden in jeder Phase des Lebenszyklus der Liefer- oder Dienstleistung sowie über Konformitätsbewertungsverfahren;
+(Fundstelle: BGBl. I 2016, 680)
 
-2. „Norm“ bezeichnet eine technische Spezifikation, die von einer anerkannten Normungsorganisation zur wiederholten oder ständigen Anwendung angenommen wurde, deren Einhaltung nicht zwingend ist und die unter eine der nachstehenden Kategorien fällt: a)internationale Norm: Norm, die von einer internationalen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist;b)europäische Norm: Norm, die von einer europäischen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist;c)nationale Norm: Norm, die von einer nationalen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist; internationale Norm: Norm, die von einer internationalen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist; europäische Norm: Norm, die von einer europäischen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist; nationale Norm: Norm, die von einer nationalen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist;
+1. „Technische Spezifikation“ bei Liefer- oder Dienstleistungen hat eine der folgenden Bedeutungen:
+
+eine Spezifikation, die in einem Schriftstück enthalten ist, das Merkmale für ein Produkt oder eine Dienstleistung vorschreibt, wie Qualitätsstufen, Umwelt- und Klimaleistungsstufen, „Design für Alle“ (einschließlich des Zugangs von Menschen mit Behinderungen) und Konformitätsbewertung, Leistung, Vorgaben für Gebrauchstauglichkeit, Sicherheit oder Abmessungen des Produkts, einschließlich der Vorschriften über Verkaufsbezeichnung, Terminologie, Symbole, Prüfungen und Prüfverfahren, Verpackung, Kennzeichnung und Beschriftung, Gebrauchsanleitungen, Produktionsprozesse und -methoden in jeder Phase des Lebenszyklus der Liefer- oder Dienstleistung sowie über Konformitätsbewertungsverfahren;
+
+2. „Norm“ bezeichnet eine technische Spezifikation, die von einer anerkannten Normungsorganisation zur wiederholten oder ständigen Anwendung angenommen wurde, deren Einhaltung nicht zwingend ist und die unter eine der nachstehenden Kategorien fällt:
+
+a) internationale Norm: Norm, die von einer internationalen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist;
+
+b) europäische Norm: Norm, die von einer europäischen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist;
+
+c) nationale Norm: Norm, die von einer nationalen Normungsorganisation angenommen wurde und der Öffentlichkeit zugänglich ist;
 
 3. „Europäische Technische Bewertung“ bezeichnet eine dokumentierte Bewertung der Leistung eines Bauprodukts in Bezug auf seine wesentlichen Merkmale im Einklang mit dem betreffenden Europäischen Bewertungsdokument gemäß der Begriffsbestimmung in Artikel 2 Nummer 12 der Verordnung (EU) Nr. 305/2011 des Europäischen Parlaments und des Rates vom 9. März 2011 zur Festlegung harmonisierter Bedingungen für die Vermarktung von Bauprodukten und zur Aufhebung der Richtlinie 89/106/EWG des Rates (ABl. L 88 vom 4.4.2011, S. 5);
 

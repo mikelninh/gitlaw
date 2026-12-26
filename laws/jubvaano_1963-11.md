@@ -16,12 +16,22 @@ Auf Grund des § 8 Abs. 1 der Verordnung über die Gewährung von Jubiläumszuwe
 
 3. dem Leiter der Grenzschutzschule
 
+für die Beamten in ihrem Dienstbereich.
+
 ### II.
 
 Die Jubiläumsurkunden werden in folgender Form vollzogen:
+
+Für den Bundesminister des Innern
+
+Der (Behördenleiter)
+
+(Name)
 
 ### III.
 
 Die Anordnung tritt mit Wirkung vom Tage nach der Verkündung in Kraft. ...
 
 ### Schlußformel
+
+Der Bundesminister des Innern

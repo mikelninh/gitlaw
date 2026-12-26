@@ -1,5 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 19. September 1979 über die Erhaltung der
-europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume
+# Gesetz zu dem Übereinkommen vom 19. September 1979 über die Erhaltung der europäischen wildlebenden Pflanzen und Tiere und ihrer natürlichen Lebensräume
 
 **Abkürzung:** EuLRaumÜbkG
 **Ausfertigungsdatum:** 1984-07-17
@@ -30,6 +29,8 @@ Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit wird erm�
 4. für Zwecke der Forschung und Erziehung, der Bestandsauffrischung, der Wiederansiedlung und der Aufzucht oder
 
 5. um unter streng überwachten Bedingungen selektiv und in begrenztem Umfang das Fangen, das Halten oder eine andere vernünftige Nutzung bestimmter wildlebender Tiere und Pflanzen in geringen Mengen zu gestatten,
+
+zulassen. Die Ausnahmen dürfen nur zugelassen werden, wenn es keine andere befriedigende Lösung gibt und sie dem Bestand der betreffenden Population nicht schaden.
 
 (3) Im Sinne dieses Gesetzes bedeutet "der Natur entnehmen":
 

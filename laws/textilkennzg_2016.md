@@ -59,11 +59,11 @@ Ein Hersteller, Einführer oder Händler darf ein Textilerzeugnis nur in Verkehr
 
 (1) Die zuständigen Behörden haben zu überwachen, dass
 
-1.
+1. Textilerzeugnisse, die in Verkehr gebracht oder auf dem Markt bereitgestellt werden, mit einer Etikettierung oder Kennzeichnung versehen sind und die auf dem Etikett oder der Kennzeichnung dargestellten Informationen zutreffend im Sinne der Verordnung (EU) Nr. 1007/2011 sind,
 
-2.
+2. die Faserzusammensetzung der in Verkehr gebrachten Textilerzeugnisse mit der auf dem Etikett oder der Kennzeichnung angegebenen Faserzusammensetzung dieser Erzeugnisse nach Maßgabe der Verordnung (EU) Nr. 1007/2011 übereinstimmt,
 
-3.
+3. im Falle des § 4 Absatz 2 die Angaben der Begleitpapiere (Handelsdokumente) den Anforderungen der Verordnung (EU) Nr. 1007/2011 entsprechen.
 
 (2) Absatz 1 ist entsprechend für Textilerzeugnisse, die auf elektronischem Wege zum Verkauf angeboten werden, anzuwenden.
 
@@ -81,33 +81,41 @@ Ein Hersteller, Einführer oder Händler darf ein Textilerzeugnis nur in Verkehr
 
 ### § 9 — Marktüberwachungsmaßnahmen
 
-(1) Die Marktüberwachungsbehörden haben anhand von Stichproben zu kontrollieren, ob Die Kontrolle muss so organisiert und durchgeführt werden, dass das von Artikel 19 Absatz 1 der Verordnung (EG) Nr. 765/2008 vorgegebene Prüfniveau eingehalten wird. Die Marktüberwachungsbehörden können, sofern es im Einzelfall zur Überprüfung der Anforderungen an die Etikettierung oder Kennzeichnung von Textilerzeugnissen nach Maßgabe der Verordnung (EU) Nr. 1007/2011 und dieses Gesetzes erforderlich ist, die erforderlichen Unterlagen überprüfen oder physische Kontrollen oder Laborprüfungen durchführen oder veranlassen.
+(1) Die Marktüberwachungsbehörden haben anhand von Stichproben zu kontrollieren, ob
 
-1.
+1. Textilerzeugnisse die Anforderungen an die Etikettierung oder Kennzeichnung nach Maßgabe der Verordnung (EU) Nr. 1007/2011 und dieses Gesetzes erfüllen,
 
-2.
+2. die Faserzusammensetzung der Textilerzeugnisse mit der angegebenen Faserzusammensetzung dieser Erzeugnisse nach Maßgabe der Verordnung (EU) Nr. 1007/2011 übereinstimmt.
+
+Die Kontrolle muss so organisiert und durchgeführt werden, dass das von Artikel 19 Absatz 1 der Verordnung (EG) Nr. 765/2008 vorgegebene Prüfniveau eingehalten wird. Die Marktüberwachungsbehörden können, sofern es im Einzelfall zur Überprüfung der Anforderungen an die Etikettierung oder Kennzeichnung von Textilerzeugnissen nach Maßgabe der Verordnung (EU) Nr. 1007/2011 und dieses Gesetzes erforderlich ist, die erforderlichen Unterlagen überprüfen oder physische Kontrollen oder Laborprüfungen durchführen oder veranlassen.
 
 (2) Die Marktüberwachungsbehörden haben zur Bestimmung der Faserzusammensetzung von Textilerzeugnissen die in den Artikeln 19 und 20 der Verordnung (EU) Nr. 1007/2011 in Verbindung mit den Anhängen VII, VIII und IX zu Verordnung (EU) Nr. 1007/2011 niedergelegten Bestimmungen anzuwenden.
 
-(3) Die Marktüberwachungsbehörden haben die erforderlichen Maßnahmen zu treffen, wenn sie den begründeten Verdacht haben, dass Textilerzeugnisse die Anforderungen an die Etikettierung oder Kennzeichnung nach Maßgabe der Verordnung (EU) Nr. 1007/2011 und dieses Gesetzes nicht erfüllen oder die angegebene Faserzusammensetzung nicht mit der tatsächlichen Faserzusammensetzung nach Maßgabe der Verordnung (EU) Nr. 1007/2011 übereinstimmt. Sie sind insbesondere befugt, Die Marktüberwachungsbehörde hat eine Maßnahme nach den Sätzen 1 und 2 zu widerrufen oder zu ändern, wenn der Wirtschaftsakteur nachweist, dass er wirksame Maßnahmen ergriffen hat.
+(3) Die Marktüberwachungsbehörden haben die erforderlichen Maßnahmen zu treffen, wenn sie den begründeten Verdacht haben, dass Textilerzeugnisse die Anforderungen an die Etikettierung oder Kennzeichnung nach Maßgabe der Verordnung (EU) Nr. 1007/2011 und dieses Gesetzes nicht erfüllen oder die angegebene Faserzusammensetzung nicht mit der tatsächlichen Faserzusammensetzung nach Maßgabe der Verordnung (EU) Nr. 1007/2011 übereinstimmt. Sie sind insbesondere befugt,
 
-1.
+1. anzuordnen, dass ein Etikett oder eine Kennzeichnung nach § 4 und nach Maßgabe der Verordnung (EU) Nr. 1007/2011 angebracht wird,
 
-2.
+2. anzuordnen, dass ein Textilerzeugnis von einer geeigneten Stelle hinsichtlich der Faserzusammensetzung überprüft wird,
 
-3.
+3. zu verlangen, dass ihnen Unterlagen, die gemäß § 5 aufzubewahren sind, innerhalb von zehn Tagen nach Anforderung vorzulegen sind.
 
-(4) Stellen die Marktüberwachungsbehörden anhand der nach Absatz 1 Satz 2, den Absätzen 2 und 3 Satz 2 erfolgten Überprüfungen fest, dass die Etikettierung oder Kennzeichnung oder die Begleitpapiere nicht den Anforderungen dieses Gesetzes oder der Verordnung (EU) Nr. 1007/2011 entsprechen, so haben sie die erforderlichen Maßnahmen zu treffen. Sie sind insbesondere befugt, Die Marktüberwachungsbehörde hat eine Maßnahme nach den Sätzen 1 und 2 zu widerrufen oder zu ändern, wenn der Wirtschaftsakteur nachweist, dass er wirksame Maßnahmen ergriffen hat.
+Die Marktüberwachungsbehörde hat eine Maßnahme nach den Sätzen 1 und 2 zu widerrufen oder zu ändern, wenn der Wirtschaftsakteur nachweist, dass er wirksame Maßnahmen ergriffen hat.
 
-1.
+(4) Stellen die Marktüberwachungsbehörden anhand der nach Absatz 1 Satz 2, den Absätzen 2 und 3 Satz 2 erfolgten Überprüfungen fest, dass die Etikettierung oder Kennzeichnung oder die Begleitpapiere nicht den Anforderungen dieses Gesetzes oder der Verordnung (EU) Nr. 1007/2011 entsprechen, so haben sie die erforderlichen Maßnahmen zu treffen. Sie sind insbesondere befugt,
 
-2.
+1. Maßnahmen anzuordnen, die gewährleisten, dass eine unrichtige oder unvollständige Etikettierung oder Kennzeichnung oder Begleitdokumente korrigiert werden,
 
-(5) Bei Fortdauern des nach Absatz 4 festgestellten Verstoßes haben die Marktüberwachungsbehörden die erforderlichen Maßnahmen zu treffen. Sie sind insbesondere befugt, Die Marktüberwachungsbehörde hat eine Maßnahme nach den Sätzen 1 und 2 zu widerrufen oder zu ändern, wenn der Wirtschaftsakteur nachweist, dass er wirksame Maßnahmen ergriffen hat.
+2. Maßnahmen anzuordnen, die gewährleisten, dass ein Textilerzeugnis erst dann auf dem Markt bereitgestellt wird, wenn es die Anforderungen nach diesem Gesetz oder der Verordnung (EU) Nr. 1007/2011 erfüllt.
 
-1.
+Die Marktüberwachungsbehörde hat eine Maßnahme nach den Sätzen 1 und 2 zu widerrufen oder zu ändern, wenn der Wirtschaftsakteur nachweist, dass er wirksame Maßnahmen ergriffen hat.
 
-2.
+(5) Bei Fortdauern des nach Absatz 4 festgestellten Verstoßes haben die Marktüberwachungsbehörden die erforderlichen Maßnahmen zu treffen. Sie sind insbesondere befugt,
+
+1. das Anbieten oder Ausstellen eines Textilerzeugnisses zu untersagen,
+
+2. das Inverkehrbringen oder die Bereitstellung auf dem Markt eines Textilerzeugnisses zu untersagen.
+
+Die Marktüberwachungsbehörde hat eine Maßnahme nach den Sätzen 1 und 2 zu widerrufen oder zu ändern, wenn der Wirtschaftsakteur nachweist, dass er wirksame Maßnahmen ergriffen hat.
 
 (6) Die Marktüberwachungsbehörden haben sich gegenseitig bei Marktüberwachungsmaßnahmen nach den Absätzen 1 bis 5 zu informieren und zu unterstützen.
 
@@ -123,13 +131,13 @@ Ein Hersteller, Einführer oder Händler darf ein Textilerzeugnis nur in Verkehr
 
 (1) Die Marktüberwachungsbehörden und ihre Beauftragten sind, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, befugt, zu den üblichen Betriebs- und Geschäftszeiten Geschäftsräume oder Betriebsgrundstücke zu betreten, in oder auf denen im Rahmen einer Geschäftstätigkeit Textilerzeugnisse im Anwendungsbereich dieses Gesetzes
 
-1.
+1. hergestellt werden,
 
-2.
+2. zum Zwecke der Bereitstellung auf dem Markt lagern,
 
-3.
+3. angeboten werden oder
 
-4.
+4. ausgestellt sind.
 
 (2) Die Marktüberwachungsbehörden und ihre Beauftragten sind befugt, die Textilerzeugnisse zu besichtigen, zu prüfen oder prüfen zu lassen.
 
@@ -141,17 +149,17 @@ Ein Hersteller, Einführer oder Händler darf ein Textilerzeugnis nur in Verkehr
 
 (1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 4 Absatz 1 ein Textilerzeugnis auf dem Markt bereitstellt,
 
-2.
+2. entgegen § 4 Absatz 3 die dort genannte Etikettierung oder Kennzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt,
 
-3.
+3. entgegen § 4 Absatz 4 die dort genannte Etikettierung oder Kennzeichnung nicht sicherstellt,
 
-4.
+4. entgegen § 5 eine dort genannte Unterlage nicht oder nicht mindestens zwei Kalenderjahre aufbewahrt,
 
-5.
+5. entgegen § 11 Absatz 4 Satz 1 eine dort genannte Maßnahme nicht duldet oder
 
-6.
+6. entgegen § 11 Absatz 4 Satz 2 eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt.
 
 (2) Die Ordnungswidrigkeit kann mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 

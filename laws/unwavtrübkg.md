@@ -3,12 +3,11 @@
 **Abkürzung:** UNWaVtrÜbkG
 **Ausfertigungsdatum:** 1989-07-05
 **Stand:** Geändert durch Art. 5 Abs. 30 G v. 26.11.2001 I 3138
+**Hinweis:** Art. 2, 3 und 5 treten zukünftig in Kraft gem. Art. 7 Abs. 1 Satz 2 dieses G; iVm Art. 7 Abs. 2 dieses G u. Bek v. 23.10.1990 II 1477 in Kraft mWv 1.1.1991
 
 ---
 
-## Erster Teil: Zustimmung zu dem Übereinkommen vom
-11. April 1980 über Verträge über den internationalen Warenkauf
-sowie Vorschriften zur Ausführung des Übereinkommens
+## Erster Teil: Zustimmung zu dem Übereinkommen vom 11. April 1980 über Verträge über den internationalen Warenkauf sowie Vorschriften zur Ausführung des Übereinkommens
 
 ### Art 1
 
@@ -22,9 +21,7 @@ Führen die Regeln des internationalen Privatrechts zur Anwendung des Rechts ein
 
 Auf die Verjährung der dem Käufer nach Artikel 45 des Übereinkommens von 1980 zustehenden Ansprüche wegen Vertragswidrigkeit der Ware ist § 438 Abs. 3 des Bürgerlichen Gesetzbuchs auch anzuwenden, wenn die Vertragswidrigkeit auf Tatsachen beruht, die der Verkäufer kannte oder über die er nicht in Unkenntnis sein konnte und die er dem Käufer nicht offenbart hat.
 
-## Zweiter Teil: Änderung des Gesetzes zu dem
-Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag
-im internationalen Straßengüterverkehr (CMR)
+## Zweiter Teil: Änderung des Gesetzes zu dem Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im internationalen Straßengüterverkehr (CMR)
 
 ### Art 4
 
@@ -33,6 +30,8 @@ im internationalen Straßengüterverkehr (CMR)
 ## Dritter Teil: Schlußbestimmungen
 
 ### Art 5
+
+(1) Das Einheitliche Gesetz über den internationalen Kauf beweglicher Sachen vom 17. Juli 1973 (BGBl. I S. 856) und das Einheitliche Gesetz über den Abschluß von internationalen Kaufverträgen über bewegliche Sachen vom 17. Juli 1973 (BGBl. I S. 868) werden aufgehoben.
 
 (2) Für Verträge, die Gegenstand des Einheitlichen Gesetzes über den internationalen Kauf beweglicher Sachen sind, bleibt dieses Einheitliche Gesetz maßgebend, sofern der Vertrag vor dem Tage geschlossen wird, an dem das Übereinkommen von 1980 für die Bundesrepublik Deutschland in Kraft tritt. Für den Abschluß solcher Verträge bleibt das Einheitliche Gesetz über den Abschluß von internationalen Kaufverträgen über bewegliche Sachen maßgebend, sofern das Angebot zum Abschluß des Vertrages vor dem Tage gemacht wird, an dem das Übereinkommen von 1980 für die Bundesrepublik Deutschland in Kraft tritt.
 

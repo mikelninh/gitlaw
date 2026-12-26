@@ -3,6 +3,7 @@
 **Abkürzung:** InsO
 **Ausfertigungsdatum:** 1994-10-05
 **Stand:** Zuletzt geändert durch Art. 6 G v. 15.7.2024 I Nr. 236
+**Hinweis:** Mittelbare Änderung durch Art. 33 G v. 8.12.2025 I Nr. 319 ist berücksichtigt
 
 ---
 
@@ -35,6 +36,8 @@ Das Insolvenzverfahren dient dazu, die Gläubiger eines Schuldners gemeinschaftl
 1. die Bilanzsumme des Schuldners mehr als 15 Prozent der zusammengefassten Bilanzsumme der Unternehmensgruppe betrug oder
 
 2. die Umsatzerlöse des Schuldners mehr als 15 Prozent der zusammengefassten Umsatzerlöse der Unternehmensgruppe betrugen.
+
+Haben mehrere gruppenangehörige Schuldner zeitgleich einen Antrag nach Satz 1 gestellt oder ist bei mehreren Anträgen unklar, welcher Antrag zuerst gestellt worden ist, ist der Antrag des Schuldners maßgeblich, der im vergangenen abgeschlossenen Geschäftsjahr die meisten Arbeitnehmer beschäftigt hat; die anderen Anträge sind unzulässig. Erfüllt keiner der gruppenangehörigen Schuldner die Voraussetzungen des Satzes 2, kann der Gruppen-Gerichtsstand jedenfalls bei dem Gericht begründet werden, das für die Eröffnung des Verfahrens für den gruppenangehörigen Schuldner zuständig ist, der im vorangegangenen abgeschlossenen Geschäftsjahr im Jahresdurchschnitt die meisten Arbeitnehmer beschäftigt hat.
 
 (2) Bestehen Zweifel daran, dass eine Verfahrenskonzentration am angerufenen Insolvenzgericht im gemeinsamen Interesse der Gläubiger liegt, kann das Gericht den Antrag nach Absatz 1 Satz 1 ablehnen.
 
@@ -82,9 +85,17 @@ Für das Insolvenzverfahren gelten, soweit dieses Gesetz nichts anderes bestimmt
 
 (3) Die Stundung bewirkt, dass
 
-1. die Bundes- oder Landeskassea)die rückständigen und die entstehenden Gerichtskosten,b)die auf sie übergegangenen Ansprüche des beigeordneten Rechtsanwalts die rückständigen und die entstehenden Gerichtskosten, die auf sie übergegangenen Ansprüche des beigeordneten Rechtsanwalts nur nach den Bestimmungen, die das Gericht trifft, gegen den Schuldner geltend machen kann;
+1. die Bundes- oder Landeskasse
+
+a) die rückständigen und die entstehenden Gerichtskosten,
+
+b) die auf sie übergegangenen Ansprüche des beigeordneten Rechtsanwalts
+
+nur nach den Bestimmungen, die das Gericht trifft, gegen den Schuldner geltend machen kann;
 
 2. der beigeordnete Rechtsanwalt Ansprüche auf Vergütung gegen den Schuldner nicht geltend machen kann.
+
+Die Stundung erfolgt für jeden Verfahrensabschnitt besonders. Bis zur Entscheidung über die Stundung treten die in Satz 1 genannten Wirkungen einstweilig ein. § 4b Abs. 2 gilt entsprechend.
 
 ### § 4b — Rückzahlung und Anpassung der gestundeten Beträge
 
@@ -154,6 +165,8 @@ Das Gericht kann die Stundung aufheben, wenn
 
 2. jederzeit ihrem Ursprung nach zugeordnet werden können.
 
+(3) Die öffentliche Bekanntmachung genügt zum Nachweis der Zustellung an alle Beteiligten, auch wenn dieses Gesetz neben ihr eine besondere Zustellung vorschreibt. ----- www.insolvenzbekanntmachungen.de
+
 ### § 10 — Anhörung des Schuldners
 
 (1) Soweit in diesem Gesetz eine Anhörung des Schuldners vorgeschrieben ist, kann sie unterbleiben, wenn sich der Schuldner im Ausland aufhält und die Anhörung das Verfahren übermäßig verzögern würde oder wenn der Aufenthalt des Schuldners unbekannt ist. In diesem Fall soll ein Vertreter oder Angehöriger des Schuldners gehört werden.
@@ -205,6 +218,16 @@ Das Gericht kann die Stundung aufheben, wenn
 4. die Forderungen der Sozialversicherungsträger sowie
 
 5. die Forderungen aus betrieblicher Altersversorgung.
+
+Der Schuldner hat in diesem Fall auch Angaben zur Bilanzsumme, zu den Umsatzerlösen und zur durchschnittlichen Zahl der Arbeitnehmer des vorangegangenen Geschäftsjahres zu machen. Die Angaben nach Satz 4 sind verpflichtend, wenn
+
+1. der Schuldner Eigenverwaltung beantragt,
+
+2. der Schuldner die Merkmale des § 22a Absatz 1 erfüllt oder
+
+3. die Einsetzung eines vorläufigen Gläubigerausschusses beantragt wurde.
+
+Dem Verzeichnis nach Satz 3 und den Angaben nach den Sätzen 4 und 5 ist die Erklärung beizufügen, dass die enthaltenen Angaben richtig und vollständig sind.
 
 (2) Der Antrag kann zurückgenommen werden, bis das Insolvenzverfahren eröffnet oder der Antrag rechtskräftig abgewiesen ist.
 
@@ -310,7 +333,7 @@ Die Eröffnung des Insolvenzverfahrens setzt voraus, daß ein Eröffnungsgrund g
 
 > § 19 Abs. 2: Gilt infolge Aufhebung des Art. 6 Abs. 3 G v. 17.10.2008 I 1982 (FMStG) durch Art. 18 G v. 5.12.2012 I 2418 mWv 12.12.2012 über den 1.1.2014 hinaus wieder in der am 1.11.2008 geltenden Fassung
 
-### § 20 — Auskunfts- und Mitwirkungspflicht im Eröffnungsverfahren.
+### § 20 — Auskunfts- und Mitwirkungspflicht im Eröffnungsverfahren. Hinweis auf Restschuldbefreiung
 
 (1) Ist der Antrag zulässig, so hat der Schuldner dem Insolvenzgericht die Auskünfte zu erteilen, die zur Entscheidung über den Antrag erforderlich sind, und es auch sonst bei der Erfüllung seiner Aufgaben zu unterstützen. Die §§ 97, 98, 101 Abs. 1 Satz 1, 2, Abs. 2 gelten entsprechend.
 
@@ -333,6 +356,8 @@ Die Eröffnung des Insolvenzverfahrens setzt voraus, daß ein Eröffnungsgrund g
 4. eine vorläufige Postsperre anordnen, für die die §§ 99, 101 Abs. 1 Satz 1 entsprechend gelten;
 
 5. anordnen, dass Gegenstände, die im Falle der Eröffnung des Verfahrens von § 166 erfasst würden oder deren Aussonderung verlangt werden könnte, vom Gläubiger nicht verwertet oder eingezogen werden dürfen und dass solche Gegenstände zur Fortführung des Unternehmens des Schuldners eingesetzt werden können, soweit sie hierfür von erheblicher Bedeutung sind; § 169 Satz 2 und 3 gilt entsprechend; ein durch die Nutzung eingetretener Wertverlust ist durch laufende Zahlungen an den Gläubiger auszugleichen. Die Verpflichtung zu Ausgleichszahlungen besteht nur, soweit der durch die Nutzung entstehende Wertverlust die Sicherung des absonderungsberechtigten Gläubigers beeinträchtigt. Zieht der vorläufige Insolvenzverwalter eine zur Sicherung eines Anspruchs abgetretene Forderung anstelle des Gläubigers ein, so gelten die §§ 170, 171 entsprechend.
+
+Die Anordnung von Sicherungsmaßnahmen berührt nicht die Wirksamkeit von Verfügungen über Finanzsicherheiten nach § 1 Abs. 17 des Kreditwesengesetzes und die Wirksamkeit der Verrechnung von Ansprüchen und Leistungen aus Zahlungsaufträgen, Aufträgen zwischen Zahlungsdienstleistern oder zwischengeschalteten Stellen oder Aufträgen zur Übertragung von Wertpapieren, die in Systeme nach § 1 Abs. 16 des Kreditwesengesetzes eingebracht wurden. Dies gilt auch dann, wenn ein solches Rechtsgeschäft des Schuldners am Tag der Anordnung getätigt und verrechnet oder eine Finanzsicherheit bestellt wird und der andere Teil nachweist, dass er die Anordnung weder kannte noch hätte kennen müssen; ist der andere Teil ein Systembetreiber oder Teilnehmer in dem System, bestimmt sich der Tag der Anordnung nach dem Geschäftstag im Sinne des § 1 Absatz 16b des Kreditwesengesetzes.
 
 (3) Reichen andere Maßnahmen nicht aus, so kann das Gericht den Schuldner zwangsweise vorführen und nach Anhörung in Haft nehmen lassen. Ist der Schuldner keine natürliche Person, so gilt entsprechendes für seine organschaftlichen Vertreter. Für die Anordnung von Haft gilt § 98 Abs. 3 entsprechend.
 
@@ -535,6 +560,8 @@ Die Insolvenzmasse dient zur Befriedigung der persönlichen Gläubiger, die eine
 4. Forderungen auf eine unentgeltliche Leistung des Schuldners;
 
 5. nach Maßgabe der Absätze 4 und 5 Forderungen auf Rückgewähr eines Gesellschafterdarlehens oder Forderungen aus Rechtshandlungen, die einem solchen Darlehen wirtschaftlich entsprechen.
+
+Satz 1 Nummer 5 ist nicht anzuwenden, wenn eine staatliche Förderbank oder eines ihrer Tochterunternehmen einem Unternehmen, an dem die staatliche Förderbank oder eines ihrer Tochterunternehmen beteiligt ist, ein Darlehen gewährt oder eine andere einer Darlehensgewährung wirtschaftlich entsprechende Rechtshandlung vorgenommen hat.
 
 (2) Forderungen, für die zwischen Gläubiger und Schuldner der Nachrang im Insolvenzverfahren vereinbart worden ist, werden im Zweifel nach den in Absatz 1 bezeichneten Forderungen berichtigt.
 
@@ -952,11 +979,19 @@ Ist ein Insolvenzgläubiger zur Zeit der Eröffnung des Insolvenzverfahrens kraf
 
 (1a) Das Gericht kann an Stelle des Gerichtsvollziehers die Maßnahmen nach § 802l Absatz 1 Satz 1 der Zivilprozessordnung durchführen, wenn
 
-1. eine Aufforderung zur Auskunftserteilung nach § 97 Absatz 1 nicht zustellbar ist und a)die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oderb)die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oderc)die Meldebehörde innerhalb von drei Monaten vor der Aufforderung zur Auskunftserteilung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist; die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder die Meldebehörde innerhalb von drei Monaten vor der Aufforderung zur Auskunftserteilung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist;
+1. eine Aufforderung zur Auskunftserteilung nach § 97 Absatz 1 nicht zustellbar ist und
+
+a) die Anschrift, unter der die Zustellung ausgeführt werden sollte, mit der Anschrift übereinstimmt, die von einer der in § 755 Absatz 1 und 2 der Zivilprozessordnung genannten Stellen innerhalb von drei Monaten vor oder nach dem Zustellungsversuch mitgeteilt wurde, oder
+
+b) die Meldebehörde nach dem Zustellungsversuch die Auskunft erteilt, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist, oder
+
+c) die Meldebehörde innerhalb von drei Monaten vor der Aufforderung zur Auskunftserteilung die Auskunft erteilt hat, dass ihr keine derzeitige Anschrift des Schuldners bekannt ist;
 
 2. der Schuldner seiner Auskunftspflicht nach § 97 nicht nachkommt oder
 
 3. dies aus anderen Gründen zur Erreichung der Zwecke des Insolvenzverfahrens erforderlich erscheint.
+
+§ 802l Absatz 2 der Zivilprozessordnung ist entsprechend anzuwenden.
 
 (2) Das Gericht kann den Schuldner zwangsweise vorführen und nach Anhörung in Haft nehmen lassen,
 
@@ -1010,7 +1045,11 @@ Durch § 21 Abs. 2 Nr. 4 und die §§ 99, 101 Abs. 1 Satz 1 wird das Grundrecht 
 
 2. die Lieferung von Finanzinstrumenten oder vergleichbaren Rechten, soweit nicht der Erwerb einer Beteiligung an einem Unternehmen zur Herstellung einer dauernden Verbindung beabsichtigt ist,
 
-3. Geldleistungen, a)die in ausländischer Währung oder in einer Rechnungseinheit zu erbringen sind oderb)deren Höhe unmittelbar oder mittelbar durch den Kurs einer ausländischen Währung oder einer Rechnungseinheit, durch den Zinssatz von Forderungen oder durch den Preis anderer Güter oder Leistungen bestimmt wird, die in ausländischer Währung oder in einer Rechnungseinheit zu erbringen sind oder deren Höhe unmittelbar oder mittelbar durch den Kurs einer ausländischen Währung oder einer Rechnungseinheit, durch den Zinssatz von Forderungen oder durch den Preis anderer Güter oder Leistungen bestimmt wird,
+3. Geldleistungen,
+
+a) die in ausländischer Währung oder in einer Rechnungseinheit zu erbringen sind oder
+
+b) deren Höhe unmittelbar oder mittelbar durch den Kurs einer ausländischen Währung oder einer Rechnungseinheit, durch den Zinssatz von Forderungen oder durch den Preis anderer Güter oder Leistungen bestimmt wird,
 
 4. von Nummer 2 nicht ausgeschlossene Lieferungen und Geldleistungen aus derivativen Finanzinstrumenten,
 
@@ -1018,11 +1057,15 @@ Durch § 21 Abs. 2 Nr. 4 und die §§ 99, 101 Abs. 1 Satz 1 wird das Grundrecht 
 
 6. Finanzsicherheiten im Sinne des § 1 Absatz 17 des Kreditwesengesetzes.
 
+Finanzinstrumente im Sinne von Satz 3 Nummer 2 und 4 sind die in Anhang I Abschnitt C der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35), die zuletzt durch die Richtlinie (EU) 2016/1034 (ABl. L 175 vom 30.6.2016, S. 8) geändert worden ist, genannten Instrumente.
+
 (2) Die Forderung wegen Nichterfüllung bestimmt sich nach dem Markt- oder Börsenwert des Geschäfts. Als Markt- oder Börsenwert gilt
 
 1. der Markt- oder Börsenpreis für ein Ersatzgeschäft, das unverzüglich, spätestens jedoch am fünften Werktag nach der Eröffnung des Verfahrens abgeschlossen wird, oder
 
 2. falls kein Ersatzgeschäft nach Nummer 1 abgeschlossen wird, der Markt- oder Börsenpreis für ein Ersatzgeschäft, das am zweiten Werktag nach der Verfahrenseröffnung hätte abgeschlossen werden können.
+
+Sofern das Marktgeschehen den Abschluss eines Ersatzgeschäfts nach Satz 2 Nummer 1 oder 2 nicht zulässt, ist der Markt- und Börsenwert nach Methoden und Verfahren zu bestimmen, die Gewähr für eine angemessene Bewertung des Geschäfts bieten.
 
 (3) Werden Geschäfte nach Absatz 1 durch einen Rahmenvertrag oder das Regelwerk einer zentralen Gegenpartei im Sinne von § 1 Absatz 31 des Kreditwesengesetzes zu einem einheitlichen Vertrag zusammengefasst, der vorsieht, dass die einbezogenen Geschäfte bei Vorliegen bestimmter Gründe nur einheitlich beendet werden können, gilt die Gesamtheit der einbezogenen Geschäfte als ein Geschäft im Sinne des Absatzes 1. Dies gilt auch dann, wenn zugleich andere Geschäfte einbezogen werden; für letztere gelten die allgemeinen Bestimmungen.
 
@@ -1032,7 +1075,13 @@ Durch § 21 Abs. 2 Nr. 4 und die §§ 99, 101 Abs. 1 Satz 1 wird das Grundrecht 
 
 2. dass einer vertraglichen Beendigung auch solche Geschäfte nach Absatz 1 unterliegen, bei denen die Ansprüche auf die Lieferung der Ware oder die Erbringung der Finanzleistung vor der Verfahrenseröffnung, aber nach dem für die vertragliche Beendigung vorgesehenen Zeitpunkt fällig werden,
 
-3. dass zwecks Bestimmung des Markt- oder Börsenwerts des Geschäfts a)der Zeitpunkt der vertraglichen Beendigung an die Stelle der Verfahrenseröffnung tritt,b)die Vornahme des Ersatzgeschäfts nach Absatz 2 Satz 2 Nummer 1 bis zum Ablauf des 20. Werktags nach der vertraglichen Beendigung erfolgen kann, soweit dies für eine wertschonende Abwicklung erforderlich ist,c)anstelle des in Absatz 2 Satz 2 Nummer 2 genannten Zeitpunkts ein Zeitpunkt oder Zeitraum zwischen der vertraglichen Beendigung und dem Ablauf des fünften darauf folgenden Werktags maßgeblich ist. der Zeitpunkt der vertraglichen Beendigung an die Stelle der Verfahrenseröffnung tritt, die Vornahme des Ersatzgeschäfts nach Absatz 2 Satz 2 Nummer 1 bis zum Ablauf des 20. Werktags nach der vertraglichen Beendigung erfolgen kann, soweit dies für eine wertschonende Abwicklung erforderlich ist, anstelle des in Absatz 2 Satz 2 Nummer 2 genannten Zeitpunkts ein Zeitpunkt oder Zeitraum zwischen der vertraglichen Beendigung und dem Ablauf des fünften darauf folgenden Werktags maßgeblich ist.
+3. dass zwecks Bestimmung des Markt- oder Börsenwerts des Geschäfts
+
+a) der Zeitpunkt der vertraglichen Beendigung an die Stelle der Verfahrenseröffnung tritt,
+
+b) die Vornahme des Ersatzgeschäfts nach Absatz 2 Satz 2 Nummer 1 bis zum Ablauf des 20. Werktags nach der vertraglichen Beendigung erfolgen kann, soweit dies für eine wertschonende Abwicklung erforderlich ist,
+
+c) anstelle des in Absatz 2 Satz 2 Nummer 2 genannten Zeitpunkts ein Zeitpunkt oder Zeitraum zwischen der vertraglichen Beendigung und dem Ablauf des fünften darauf folgenden Werktags maßgeblich ist.
 
 (5) Der andere Teil kann die Forderung wegen Nichterfüllung nur als Insolvenzgläubiger geltend machen.
 
@@ -1168,6 +1217,8 @@ Im Insolvenzverfahren über das Vermögen des Unternehmers gilt § 112 Abs. 2 Sa
 
 2. die soziale Auswahl der Arbeitnehmer kann nur im Hinblick auf die Dauer der Betriebszugehörigkeit, das Lebensalter und die Unterhaltspflichten und auch insoweit nur auf grobe Fehlerhaftigkeit nachgeprüft werden; sie ist nicht als grob fehlerhaft anzusehen, wenn eine ausgewogene Personalstruktur erhalten oder geschaffen wird.
 
+Satz 1 gilt nicht, soweit sich die Sachlage nach Zustandekommen des Interessenausgleichs wesentlich geändert hat.
+
 (2) Der Interessenausgleich nach Absatz 1 ersetzt die Stellungnahme des Betriebsrats nach § 17 Abs. 3 Satz 2 des Kündigungsschutzgesetzes.
 
 > § 125: (+++ Zur Anwendung im Geltungsbereich d. Konkursordnung bis zum 1.1.1999 vgl. Art. 6 G v. 25.9.1996 I 1476 (WFArbRG) +++)
@@ -1213,6 +1264,8 @@ Im Insolvenzverfahren über das Vermögen des Unternehmers gilt § 112 Abs. 2 Sa
 1. wenn sie in den letzten drei Monaten vor dem Antrag auf Eröffnung des Insolvenzverfahrens vorgenommen worden ist, wenn zur Zeit der Handlung der Schuldner zahlungsunfähig war und wenn der Gläubiger zu dieser Zeit die Zahlungsunfähigkeit kannte oder
 
 2. wenn sie nach dem Eröffnungsantrag vorgenommen worden ist und wenn der Gläubiger zur Zeit der Handlung die Zahlungsunfähigkeit oder den Eröffnungsantrag kannte.
+
+Dies gilt nicht, soweit die Rechtshandlung auf einer Sicherungsvereinbarung beruht, die die Verpflichtung enthält, eine Finanzsicherheit, eine andere oder eine zusätzliche Finanzsicherheit im Sinne des § 1 Abs. 17 des Kreditwesengesetzes zu bestellen, um das in der Sicherungsvereinbarung festgelegte Verhältnis zwischen dem Wert der gesicherten Verbindlichkeiten und dem Wert der geleisteten Sicherheiten wiederherzustellen (Margensicherheit).
 
 (2) Der Kenntnis der Zahlungsunfähigkeit oder des Eröffnungsantrags steht die Kenntnis von Umständen gleich, die zwingend auf die Zahlungsunfähigkeit oder den Eröffnungsantrag schließen lassen.
 
@@ -1512,8 +1565,7 @@ Der Insolvenzverwalter kann beim zuständigen Gericht die Zwangsversteigerung od
 
 (3) Die andere Verwertungsmöglichkeit kann auch darin bestehen, daß der Gläubiger den Gegenstand selbst übernimmt. Günstiger ist eine Verwertungsmöglichkeit auch dann, wenn Kosten eingespart werden.
 
-### § 169 — Schutz des Gläubigers vor einer Verzögerung der
-Verwertung
+### § 169 — Schutz des Gläubigers vor einer Verzögerung der Verwertung
 
 Solange ein Gegenstand, zu dessen Verwertung der Insolvenzverwalter nach § 166 berechtigt ist, nicht verwertet wird, sind dem Gläubiger vom Berichtstermin an laufend die geschuldeten Zinsen aus der Insolvenzmasse zu zahlen. Ist der Gläubiger schon vor der Eröffnung des Insolvenzverfahrens auf Grund einer Anordnung nach § 21 an der Verwertung des Gegenstands gehindert worden, so sind die geschuldeten Zinsen spätestens von dem Zeitpunkt an zu zahlen, der drei Monate nach dieser Anordnung liegt. Die Sätze 1 und 2 gelten nicht, soweit nach der Höhe der Forderung sowie dem Wert und der sonstigen Belastung des Gegenstands nicht mit einer Befriedigung des Gläubigers aus dem Verwertungserlös zu rechnen ist.
 
@@ -1771,6 +1823,8 @@ Massegläubiger, deren Ansprüche dem Insolvenzverwalter
 
 3. bei einer Nachtragsverteilung erst nach der öffentlichen Bekanntmachung
 
+bekanntgeworden sind, können Befriedigung nur aus den Mitteln verlangen, die nach der Verteilung in der Insolvenzmasse verbleiben.
+
 ## Dritter Abschnitt: Einstellung des Verfahrens
 
 ### § 207 — Einstellung mangels Masse
@@ -1915,6 +1969,8 @@ Im gestaltenden Teil des Insolvenzplans wird festgelegt, wie die Rechtsstellung 
 
 2. der Zentralbank eines Mitgliedstaats der Europäischen Union oder der Europäischen Zentralbank
 
+gestellt wurden.
+
 (2) Soweit im Plan eine abweichende Regelung getroffen wird, ist im gestaltenden Teil für die absonderungsberechtigten Gläubiger anzugeben, um welchen Bruchteil die Rechte gekürzt, für welchen Zeitraum sie gestundet oder welchen sonstigen Regelungen sie unterworfen werden sollen.
 
 ### § 223a — Gruppeninterne Drittsicherheiten
@@ -1986,6 +2042,8 @@ Sollen die Gläubiger aus den Erträgen des vom Schuldner oder von einem Dritten
 2. wenn ein vom Schuldner vorgelegter Plan offensichtlich keine Aussicht auf Annahme durch die Beteiligten oder auf Bestätigung durch das Gericht hat oder
 
 3. wenn die Ansprüche, die den Beteiligten nach dem gestaltenden Teil eines vom Schuldner vorgelegten Plans zustehen, offensichtlich nicht erfüllt werden können.
+
+Die Entscheidung des Gerichts soll innerhalb von zwei Wochen nach Vorlage des Plans erfolgen.
 
 (2) Hatte der Schuldner in dem Insolvenzverfahren bereits einen Plan vorgelegt, der von den Beteiligten abgelehnt, vom Gericht nicht bestätigt oder vom Schuldner nach der öffentlichen Bekanntmachung des Erörterungstermins zurückgezogen worden ist, so hat das Gericht einen neuen Plan des Schuldners zurückzuweisen, wenn der Insolvenzverwalter mit Zustimmung des Gläubigerausschusses, wenn ein solcher bestellt ist, die Zurückweisung beantragt.
 
@@ -2105,6 +2163,8 @@ Jede Gruppe der stimmberechtigten Beteiligten stimmt gesondert über den Insolve
 
 3. kein Gläubiger, der ohne einen Plan gleichrangig mit den Gläubigern der Gruppe zu befriedigen wäre, bessergestellt wird als diese Gläubiger.
 
+Handelt es sich bei dem Schuldner um eine natürliche Person, deren Mitwirkung bei der Fortführung des Unternehmens infolge besonderer, in der Person des Schuldners liegender Umstände unerlässlich ist, um den Planmehrwert zu verwirklichen, und hat sich der Schuldner im Plan zur Fortführung des Unternehmens sowie dazu verpflichtet, die wirtschaftlichen Werte, die er erhält oder behält, zu übertragen, wenn seine Mitwirkung aus von ihm zu vertretenden Gründen vor Ablauf von fünf Jahren oder einer kürzeren, für den Planvollzug vorgesehenen Frist endet, kann eine angemessene Beteiligung der Gläubigergruppe auch dann vorliegen, wenn der Schuldner in Abweichung von Satz 1 Nummer 2 wirtschaftliche Werte erhält. Satz 2 gilt entsprechend für an der Geschäftsführung beteiligte Inhaber von Anteils- oder Mitgliedschaftsrechten.
+
 (2a) Wird die erforderliche Mehrheit in der nach § 222 Absatz 1 Satz 2 Nummer 5 zu bildenden Gruppe nicht erreicht, gelten die Absätze 1 und 2 für diese Gruppe nur, wenn die für den Eingriff vorgesehene Entschädigung die Inhaber der Rechte aus der gruppeninternen Drittsicherheit für den zu erleidenden Rechtsverlust angemessen entschädigt.
 
 (3) Für eine Gruppe der Anteilsinhaber liegt eine angemessene Beteiligung im Sinne des Absatzes 1 Nummer 2 vor, wenn nach dem Plan
@@ -2201,8 +2261,7 @@ Die Bestätigung ist von Amts wegen zu versagen,
 
 (4) Auf Antrag des Insolvenzverwalters weist das Landgericht die Beschwerde unverzüglich zurück, wenn das alsbaldige Wirksamwerden des Insolvenzplans vorrangig erscheint, weil die Nachteile einer Verzögerung des Planvollzugs nach freier Überzeugung des Gerichts die Nachteile für den Beschwerdeführer überwiegen; ein Abhilfeverfahren nach § 572 Absatz 1 Satz 1 der Zivilprozessordnung findet nicht statt. Dies gilt nicht, wenn ein besonders schwerer Rechtsverstoß vorliegt. Weist das Gericht die Beschwerde nach Satz 1 zurück, ist dem Beschwerdeführer aus der Masse der Schaden zu ersetzen, der ihm durch den Planvollzug entsteht; die Rückgängigmachung der Wirkungen des Insolvenzplans kann nicht als Schadensersatz verlangt werden. Für Klagen, mit denen Schadensersatzansprüche nach Satz 3 geltend gemacht werden, ist das Landgericht ausschließlich zuständig, das die sofortige Beschwerde zurückgewiesen hat.
 
-## Dritter Abschnitt: Wirkungen des bestätigten Plans. Überwachung der
-Planerfüllung
+## Dritter Abschnitt: Wirkungen des bestätigten Plans. Überwachung der Planerfüllung
 
 ### § 254 — Allgemeine Wirkungen des Plans
 
@@ -2468,6 +2527,8 @@ Werden die Insolvenzverfahren über das Vermögen von gruppenangehörigen Schuld
 
 2. keine Umstände bekannt sind, aus denen sich ergibt, dass die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffenden Tatsachen beruht.
 
+Weist die Eigenverwaltungsplanung behebbare Mängel auf, kann das Gericht die vorläufige Eigenverwaltung einstweilen anordnen; in diesem Fall setzt es dem Schuldner eine Frist zur Nachbesserung, die 20 Tage nicht übersteigt.
+
 (2) Sind nach dem gemäß § 270a Absatz 1 Nummer 1 übermittelten Finanzplan die Kosten der Eigenverwaltung und der Fortführung des gewöhnlichen Geschäftsbetriebs nicht gedeckt, übersteigen die nach § 270a Absatz 1 Nummer 5 ausgewiesenen voraussichtlichen Kosten der Eigenverwaltung in wesentlicher Weise die voraussichtlichen Kosten des Regelverfahrens oder sind Umstände bekannt, aus denen sich ergibt, dass
 
 1. Zahlungsrückstände gegenüber Arbeitnehmern oder erhebliche Zahlungsrückstände gegenüber den weiteren in § 270a Absatz 2 Nummer 1 genannten Gläubigern bestehen,
@@ -2475,6 +2536,8 @@ Werden die Insolvenzverfahren über das Vermögen von gruppenangehörigen Schuld
 2. zugunsten des Schuldners in den letzten drei Jahren vor der Stellung des Antrags Vollstreckungs- oder Verwertungssperren nach diesem Gesetz oder nach dem Unternehmensstabilisierungs- und -restrukturierungsgesetz angeordnet worden sind oder
 
 3. der Schuldner in einem der letzten drei Jahre vor der Antragstellung gegen die Offenlegungsverpflichtungen, insbesondere nach den §§ 325 bis 328 oder 339 des Handelsgesetzbuchs verstoßen hat,
+
+erfolgt die Bestellung des vorläufigen Sachwalters nur, wenn trotz dieser Umstände zu erwarten ist, dass der Schuldner bereit und in der Lage ist, seine Geschäftsführung an den Interessen der Gläubiger auszurichten.
 
 (3) Einem vorläufigen Gläubigerausschuss ist vor Erlass der Entscheidung nach Absatz 1 oder Absatz 2 Gelegenheit zur Äußerung zu geben. Ohne Äußerung des Gläubigerausschusses darf eine Entscheidung nur ergehen, wenn seit der Antragstellung zwei Werktage vergangen sind oder wenn offensichtlich mit nachteiligen Veränderungen der Vermögenslage des Schuldners zu rechnen ist, die sich nicht anders als durch Bestellung eines vorläufigen Insolvenzverwalters abwenden lassen. An einen die vorläufige Eigenverwaltung unterstützenden einstimmigen Beschluss des vorläufigen Gläubigerausschusses ist das Gericht gebunden. Stimmt der vorläufige Gläubigerausschuss einstimmig gegen die vorläufige Eigenverwaltung, unterbleibt die Anordnung.
 
@@ -2498,6 +2561,8 @@ Werden die Insolvenzverfahren über das Vermögen von gruppenangehörigen Schuld
 
 (5) Hat der Schuldner den Eröffnungsantrag bei drohender Zahlungsunfähigkeit gestellt und die Eigenverwaltung beantragt, sieht das Gericht jedoch die Voraussetzungen der Eigenverwaltung als nicht gegeben an, so hat es seine Bedenken dem Schuldner mitzuteilen und diesem Gelegenheit zu geben, den Eröffnungsantrag vor der Entscheidung über die Eröffnung zurückzunehmen.
 
+> § 270c Abs. 1 Eingangssatz Kursivdruck: IdF d. Art. 5 Nr. 37 G v. 22.12.2020 I 3256 mWv 1.1.2021 (amtlicher Wortlaut)
+
 ### § 270d — Vorbereitung einer Sanierung; Schutzschirm
 
 (1) Hat der Schuldner mit dem Antrag eine mit Gründen versehene Bescheinigung eines in Insolvenzsachen erfahrenen Steuerberaters, Wirtschaftsprüfers oder Rechtsanwalts oder einer Person mit vergleichbarer Qualifikation vorgelegt, aus der sich ergibt, dass drohende Zahlungsunfähigkeit oder Überschuldung, aber keine Zahlungsunfähigkeit vorliegt und die angestrebte Sanierung nicht offensichtlich aussichtslos ist, so bestimmt das Insolvenzgericht auf Antrag des Schuldners eine Frist zur Vorlage eines Insolvenzplans. Die Frist darf höchstens drei Monate betragen.
@@ -2512,7 +2577,13 @@ Werden die Insolvenzverfahren über das Vermögen von gruppenangehörigen Schuld
 
 (1) Die vorläufige Eigenverwaltung wird durch Bestellung eines vorläufigen Insolvenzverwalters aufgehoben, wenn
 
-1. der Schuldner in schwerwiegender Weise gegen insolvenzrechtliche Pflichten verstößt oder sich auf sonstige Weise zeigt, dass er nicht bereit oder in der Lage ist, seine Geschäftsführung am Interesse der Gläubiger auszurichten, insbesondere, wenn sich erweist, dass a)der Schuldner die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffende Tatsachen gestützt hat oder seinen Pflichten nach § 270c Absatz 2 nicht nachkommt,b)die Rechnungslegung und Buchführung so unvollständig oder mangelhaft sind, dass sie keine Beurteilung der Eigenverwaltungsplanung, insbesondere des Finanzplans, ermöglichen,c)Haftungsansprüche des Schuldners gegen amtierende oder ehemalige Mitglieder seiner Organe bestehen, deren Durchsetzung in der Eigenverwaltung erschwert werden könnte, der Schuldner die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffende Tatsachen gestützt hat oder seinen Pflichten nach § 270c Absatz 2 nicht nachkommt, die Rechnungslegung und Buchführung so unvollständig oder mangelhaft sind, dass sie keine Beurteilung der Eigenverwaltungsplanung, insbesondere des Finanzplans, ermöglichen, Haftungsansprüche des Schuldners gegen amtierende oder ehemalige Mitglieder seiner Organe bestehen, deren Durchsetzung in der Eigenverwaltung erschwert werden könnte,
+1. der Schuldner in schwerwiegender Weise gegen insolvenzrechtliche Pflichten verstößt oder sich auf sonstige Weise zeigt, dass er nicht bereit oder in der Lage ist, seine Geschäftsführung am Interesse der Gläubiger auszurichten, insbesondere, wenn sich erweist, dass
+
+a) der Schuldner die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffende Tatsachen gestützt hat oder seinen Pflichten nach § 270c Absatz 2 nicht nachkommt,
+
+b) die Rechnungslegung und Buchführung so unvollständig oder mangelhaft sind, dass sie keine Beurteilung der Eigenverwaltungsplanung, insbesondere des Finanzplans, ermöglichen,
+
+c) Haftungsansprüche des Schuldners gegen amtierende oder ehemalige Mitglieder seiner Organe bestehen, deren Durchsetzung in der Eigenverwaltung erschwert werden könnte,
 
 2. Mängel der Eigenverwaltungsplanung nicht innerhalb der gemäß § 270b Absatz 1 Satz 2 gesetzten Frist behoben werden,
 
@@ -2548,7 +2619,13 @@ Beantragt die Gläubigerversammlung mit der in § 76 Absatz 2 genannten Mehrheit
 
 (1) Das Insolvenzgericht hebt die Anordnung der Eigenverwaltung auf, wenn
 
-1. der Schuldner in schwerwiegender Weise gegen insolvenzrechtliche Pflichten verstößt oder sich auf sonstige Weise zeigt, dass er nicht bereit oder in der Lage ist, seine Geschäftsführung am Interesse der Gläubiger auszurichten; dies gilt auch dann, wenn sich erweist, dass a)der Schuldner die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffende Tatsachen gestützt hat,b)die Rechnungslegung und Buchführung so unvollständig oder mangelhaft sind, dass sie keine Beurteilung der Eigenverwaltungsplanung, insbesondere des Finanzplans, ermöglichen,c)Haftungsansprüche des Schuldners gegen amtierende oder ehemalige Mitglieder des vertretungsberechtigten Organs bestehen, deren Durchsetzung in der Eigenverwaltung erschwert werden könnte, der Schuldner die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffende Tatsachen gestützt hat, die Rechnungslegung und Buchführung so unvollständig oder mangelhaft sind, dass sie keine Beurteilung der Eigenverwaltungsplanung, insbesondere des Finanzplans, ermöglichen, Haftungsansprüche des Schuldners gegen amtierende oder ehemalige Mitglieder des vertretungsberechtigten Organs bestehen, deren Durchsetzung in der Eigenverwaltung erschwert werden könnte,
+1. der Schuldner in schwerwiegender Weise gegen insolvenzrechtliche Pflichten verstößt oder sich auf sonstige Weise zeigt, dass er nicht bereit oder in der Lage ist, seine Geschäftsführung am Interesse der Gläubiger auszurichten; dies gilt auch dann, wenn sich erweist, dass
+
+a) der Schuldner die Eigenverwaltungsplanung in wesentlichen Punkten auf unzutreffende Tatsachen gestützt hat,
+
+b) die Rechnungslegung und Buchführung so unvollständig oder mangelhaft sind, dass sie keine Beurteilung der Eigenverwaltungsplanung, insbesondere des Finanzplans, ermöglichen,
+
+c) Haftungsansprüche des Schuldners gegen amtierende oder ehemalige Mitglieder des vertretungsberechtigten Organs bestehen, deren Durchsetzung in der Eigenverwaltung erschwert werden könnte,
 
 2. die Erreichung des Eigenverwaltungsziels, insbesondere eine angestrebte Sanierung sich als aussichtslos erweist,
 
@@ -2670,6 +2747,8 @@ Ist der Schuldner eine natürliche Person, so wird er nach Maßgabe der §§ 287
 
 2. dem Schuldner in den letzten drei Jahren vor dem Antrag auf Eröffnung des Insolvenzverfahrens oder nach diesem Antrag Restschuldbefreiung nach § 290 Absatz 1 Nummer 5, 6 oder 7 oder nach § 296 versagt worden ist; dies gilt auch im Falle des § 297a, wenn die nachträgliche Versagung auf Gründe nach § 290 Absatz 1 Nummer 5, 6 oder 7 gestützt worden ist.
 
+In diesen Fällen hat das Gericht dem Schuldner Gelegenheit zu geben, den Eröffnungsantrag vor der Entscheidung über die Eröffnung zurückzunehmen.
+
 ### § 287b — Erwerbsobliegenheit des Schuldners
 
 Ab Beginn der Abtretungsfrist bis zur Beendigung des Insolvenzverfahrens obliegt es dem Schuldner, eine angemessene Erwerbstätigkeit auszuüben und, wenn er ohne Beschäftigung ist, sich um eine solche zu bemühen und keine zumutbare Tätigkeit abzulehnen.
@@ -2743,6 +2822,8 @@ Dem Schuldner obliegt es, in dem Zeitraum zwischen Beendigung des Insolvenzverfa
 4. Zahlungen zur Befriedigung der Insolvenzgläubiger nur an den Treuhänder zu leisten und keinem Insolvenzgläubiger einen Sondervorteil zu verschaffen;
 
 5. keine unangemessenen Verbindlichkeiten im Sinne des § 290 Absatz 1 Nummer 4 zu begründen.
+
+Auf Antrag des Schuldners stellt das Insolvenzgericht fest, ob ein Vermögenserwerb nach Satz 1 Nummer 2 von der Herausgabeobliegenheit ausgenommen ist.
 
 ### § 295a — Obliegenheiten des Schuldners bei selbständiger Tätigkeit
 
@@ -2841,6 +2922,8 @@ Das Insolvenzgericht ordnet die Eintragung in das Schuldnerverzeichnis nach § 8
 1. denen die Restschuldbefreiung nach den §§ 290, 296, 297 oder 297a oder auf Antrag eines Insolvenzgläubigers nach § 300 Absatz 3 versagt worden ist,
 
 2. deren Restschuldbefreiung widerrufen worden ist.
+
+Es übermittelt die Anordnung unverzüglich elektronisch dem zentralen Vollstreckungsgericht nach § 882h Absatz 1 der Zivilprozessordnung. § 882c Absatz 2 und 3 der Zivilprozessordnung gilt entsprechend.
 
 ## Zehnter Teil: Verbraucherinsolvenzverfahren
 
@@ -3156,7 +3239,7 @@ Eine Rechtshandlung kann angefochten werden, wenn die Voraussetzungen der Insolv
 
 (2) Der ausländische Insolvenzverwalter, der einen Antrag nach den §§ 344 bis 346 gestellt hat, unterrichtet das Insolvenzgericht über alle wesentlichen Änderungen in dem ausländischen Verfahren und über alle ihm bekannten weiteren ausländischen Insolvenzverfahren über das Vermögen des Schuldners.
 
-### § 348 — Zuständiges Insolvenzgericht.
+### § 348 — Zuständiges Insolvenzgericht. Zusammenarbeit der Insolvenzgerichte
 
 (1) Für die Entscheidungen nach den §§ 344 bis 346 ist ausschließlich das Insolvenzgericht zuständig, in dessen Bezirk die Niederlassung oder, wenn eine Niederlassung fehlt, Vermögen des Schuldners belegen ist. § 3 Absatz 3 gilt entsprechend.
 

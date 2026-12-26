@@ -1,5 +1,4 @@
-# Gesetz über die Gewichtsbezeichnung an schweren, auf Schiffen beförderten
-Frachtstücken
+# Gesetz über die Gewichtsbezeichnung an schweren, auf Schiffen beförderten Frachtstücken
 
 **Abkürzung:** GewBezG
 **Ausfertigungsdatum:** 1933-06-28

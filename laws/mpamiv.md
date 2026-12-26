@@ -64,6 +64,8 @@ Die zuständigen Bundesoberbehörden veröffentlichen jeweils Hinweise zur Über
 
 2. die für den Ort des schwerwiegenden Vorkommnisses oder mutmaßlichen schwerwiegenden Vorkommnisses zuständige Behörde.
 
+Haben die in Satz 1 Nummer 1 genannten Personen ihren Sitz nicht in Deutschland und ist eine in Deutschland ansässige, vom Hersteller autorisierte Vertriebsorganisation bekannt, erfolgt die Information nach Satz 1 an die für den Sitz der Vertriebsorganisation zuständige Behörde.
+
 ### § 9 — Unterrichtung des Bundesministeriums für Gesundheit durch die zuständige Bundesoberbehörde
 
 Die zuständige Bundesoberbehörde informiert das Bundesministerium für Gesundheit unverzüglich über alle eingehenden Meldungen, die schwerwiegende Vorkommnisse mit Todesfolge oder sonstige besonders bedeutsame schwerwiegende Vorkommnisse betreffen.
@@ -93,3 +95,5 @@ Beim Informationsaustausch nach § 8 und bei der Unterrichtung nach den §§ 9 u
 Die zuständige Bundesoberbehörde kann über durchgeführte Sicherheitskorrekturmaßnahmen im Feld, einschließlich der Sicherheitsanweisungen im Feld, sowie über Empfehlungen und Ergebnisse der wissenschaftlichen Aufarbeitung nach § 71 Absatz 7 des Medizinprodukterecht-Durchführungsgesetzes auf ihrer Internetseite informieren. Die Information erfolgt nach § 12a des Behindertengleichstellungsgesetzes barrierefrei. Die Informationen nach Satz 1 dürfen keine personenbezogenen Daten enthalten; davon abweichend dürfen Sicherheitsanweisungen im Feld die personenbezogenen Daten enthalten, die der Hersteller nach Artikel 89 Absatz 8 der Verordnung (EU) 2017/745 oder Artikel 84 Absatz 8 der Verordnung (EU) 2017/746 bereitstellt.
 
 ### § 14 — Routinesitzungen
+
+Das Bundesinstitut für Arzneimittel und Medizinprodukte führt in Abstimmung mit dem Paul-Ehrlich-Institut regelmäßige Besprechungen (Routinesitzungen) über die Grundlagen und das Verfahren der Risikoerfassung und -bewertung sowie über Fälle von allgemeinem Interesse durch. Bei Abstimmungsbedarf zu speziellen Fragen soll die zuständige Bundesoberbehörde zu einer Sondersitzung einladen. Die Gelegenheit zur Teilnahme an den Routinesitzungen erhalten die für Medizinprodukte zuständigen obersten Bundes- und Landesbehörden sowie die für Benannte Stellen zuständige Behörde. Soweit erforderlich können der Medizinische Dienst Bund, Vertreter der Heilberufe und der Krankenhäuser, die Verbände der Medizinprodukte-Industrie sowie sonstige betroffene Behörden und Organisationen beteiligt werden.

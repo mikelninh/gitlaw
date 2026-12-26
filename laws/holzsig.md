@@ -20,13 +20,21 @@ Der Bundestag hat mit der Mehrheit seiner Mitglieder und mit Zustimmung des Bund
 
 2. die Verordnung (EU) Nr. 995/2010, soweit Holz oder Holzprodukte betroffen sind, die aus einem Drittstaat in den EU-Binnenmarkt eingeführt oder aus einem anderen Mitgliedstaat der Europäischen Union nach Deutschland verbracht werden.
 
+Im Übrigen obliegt die Durchführung den nach Landesrecht zuständigen Behörden.
+
 ### § 2 — Eingriffsbefugnisse
 
 (1) Die zuständige Behörde trifft die erforderlichen Anordnungen und Maßnahmen zur Feststellung von Verstößen gegen die in § 1 Absatz 1 bezeichneten Rechtsakte, zur Beseitigung festgestellter Verstöße oder zur Verhinderung künftiger Verstöße. Die zuständige Behörde kann dabei insbesondere
 
 1. Sendungen von in Anhang II der Verordnung (EG) Nr. 2173/2005 erfassten Holzprodukten aus in Anhang I der Verordnung (EG) Nr. 2173/2005 aufgeführten Partnerländern in Verwahrung nehmen, soweit Zweifel am Vorliegen einer gültigen FLEGT-Genehmigung nach Artikel 2 Nummer 5 der Verordnung (EG) Nr. 2173/2005 bestehen,
 
-2. Holz und Holzprodukte im Sinne des Artikels 2 Buchstabe a der Verordnung (EU) Nr. 995/2010 in Verwahrung nehmen, soweit der durch Tatsachen begründete Verdacht besteht, dass sie entgegen a)Artikel 4 Absatz 1 der Verordnung (EU) Nr. 995/2010 oderb)Artikel 4 Absatz 2 in Verbindung mit Artikel 6 der Verordnung (EU) Nr. 995/2010 und den Artikeln 2 bis 5 der Durchführungsverordnung (EU) Nr. 607/2012 der Kommission vom 6. Juli 2012 über die detaillierten Bestimmungen für die Sorgfaltspflichtregelung und die Häufigkeit und Art der Kontrollen der Überwachungsorganisationen gemäß der Verordnung (EU) Nr. 995/2010 des Europäischen Parlaments und des Rates über die Verpflichtungen von Marktteilnehmern, die Holz und Holzerzeugnisse in Verkehr bringen (ABl. L 177 vom 7.7.2012, S. 16),in Verkehr gebracht worden sind oder werden sollen, Artikel 4 Absatz 1 der Verordnung (EU) Nr. 995/2010 oder Artikel 4 Absatz 2 in Verbindung mit Artikel 6 der Verordnung (EU) Nr. 995/2010 und den Artikeln 2 bis 5 der Durchführungsverordnung (EU) Nr. 607/2012 der Kommission vom 6. Juli 2012 über die detaillierten Bestimmungen für die Sorgfaltspflichtregelung und die Häufigkeit und Art der Kontrollen der Überwachungsorganisationen gemäß der Verordnung (EU) Nr. 995/2010 des Europäischen Parlaments und des Rates über die Verpflichtungen von Marktteilnehmern, die Holz und Holzerzeugnisse in Verkehr bringen (ABl. L 177 vom 7.7.2012, S. 16),
+2. Holz und Holzprodukte im Sinne des Artikels 2 Buchstabe a der Verordnung (EU) Nr. 995/2010 in Verwahrung nehmen, soweit der durch Tatsachen begründete Verdacht besteht, dass sie entgegen
+
+a) Artikel 4 Absatz 1 der Verordnung (EU) Nr. 995/2010 oder
+
+b) Artikel 4 Absatz 2 in Verbindung mit Artikel 6 der Verordnung (EU) Nr. 995/2010 und den Artikeln 2 bis 5 der Durchführungsverordnung (EU) Nr. 607/2012 der Kommission vom 6. Juli 2012 über die detaillierten Bestimmungen für die Sorgfaltspflichtregelung und die Häufigkeit und Art der Kontrollen der Überwachungsorganisationen gemäß der Verordnung (EU) Nr. 995/2010 des Europäischen Parlaments und des Rates über die Verpflichtungen von Marktteilnehmern, die Holz und Holzerzeugnisse in Verkehr bringen (ABl. L 177 vom 7.7.2012, S. 16),
+
+in Verkehr gebracht worden sind oder werden sollen,
 
 3. einen Dritten mit der Verwahrung von Sendungen nach Nummer 1 oder von Holz und Holzprodukten nach Nummer 2 beauftragen,
 
@@ -46,7 +54,11 @@ Der Bundestag hat mit der Mehrheit seiner Mitglieder und mit Zustimmung des Bund
 
 1. im Falle eines Verstoßes gegen Artikel 4 Absatz 2 in Verbindung mit Artikel 6 der Verordnung (EU) Nr. 995/2010 und den Artikeln 2 bis 5 der Durchführungsverordnung (EU) Nr. 607/2012 anordnen, dass das Holz oder die Holzprodukte unverzüglich vom Einführer auf seine Kosten und Gefahr an den Herkunftsort zurückzubringen sind, wenn nicht innerhalb eines Monats die legale Herkunft des Holzes oder der Holzprodukte im Sinne des Artikels 2 Buchstabe f der Verordnung (EU) Nr. 995/2010 nachgewiesen wird,
 
-2. das Holz oder die Holzprodukte einziehen und veräußern sowie die Erlöse einziehen, wenn a)das Holz oder die Holzprodukte aus illegalem Einschlag im Sinne des Artikels 2 Buchstabe g der Verordnung (EU) Nr. 995/2010 stammen oderb)die nach der Sorgfaltspflichtregelung nach Artikel 6 Absatz 1 Buchstabe a Spiegelstrich 6 der Verordnung (EU) Nr. 995/2010 vorzulegenden Legalitätsnachweise gefälscht oder falsche Angaben zur Herkunft des Holzes oder der Holzprodukte gemacht worden sind, oder das Holz oder die Holzprodukte aus illegalem Einschlag im Sinne des Artikels 2 Buchstabe g der Verordnung (EU) Nr. 995/2010 stammen oder die nach der Sorgfaltspflichtregelung nach Artikel 6 Absatz 1 Buchstabe a Spiegelstrich 6 der Verordnung (EU) Nr. 995/2010 vorzulegenden Legalitätsnachweise gefälscht oder falsche Angaben zur Herkunft des Holzes oder der Holzprodukte gemacht worden sind, oder
+2. das Holz oder die Holzprodukte einziehen und veräußern sowie die Erlöse einziehen, wenn
+
+a) das Holz oder die Holzprodukte aus illegalem Einschlag im Sinne des Artikels 2 Buchstabe g der Verordnung (EU) Nr. 995/2010 stammen oder
+
+b) die nach der Sorgfaltspflichtregelung nach Artikel 6 Absatz 1 Buchstabe a Spiegelstrich 6 der Verordnung (EU) Nr. 995/2010 vorzulegenden Legalitätsnachweise gefälscht oder falsche Angaben zur Herkunft des Holzes oder der Holzprodukte gemacht worden sind, oder
 
 3. anordnen, dass das Holz oder die Holzprodukte zu vernichten sind, soweit ein Zurückbringen nach Nummer 1 oder eine Veräußerung nach Nummer 2 nicht in Betracht kommt, insbesondere wenn das Holz oder die Holzprodukte nach Artikel 8 Absatz 1 und 5 der Verordnung (EG) Nr. 338/97 des Rates vom 9. Dezember 1996 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels (ABl. L 61 vom 3.3.1997, S. 1), die zuletzt durch die Verordnung (EU) Nr. 101/2012 (ABl. L 39 vom 11.2.2012, S. 133) geändert worden ist, nicht in den Handel gelangen dürfen.
 

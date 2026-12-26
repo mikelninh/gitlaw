@@ -48,6 +48,8 @@ Die Erhebungen werden jährlich für das vorangegangene Kalenderjahr (Berichtsja
 
 7. Anzahl der nach § 3 Nummer 4 beratenen Personen, die in eine Übermittlung ihrer Daten an das Statistische Bundesamt nicht eingewilligt haben.
 
+Die Angaben zu den Nummern 1 bis 4 werden zum 31. Dezember des Berichtsjahres, die Angaben zu den Nummern 5 bis 7 werden für das Berichtsjahr erfasst.
+
 (2) Für die nach § 3 Nummer 4 beratenen Personen werden folgende Erhebungsmerkmale erfasst:
 
 1. Datum der ersten Kontaktaufnahme sowie des Beginns und gegebenenfalls der Beendigung der Beratung,
@@ -98,6 +100,8 @@ Die Erhebungen werden jährlich für das vorangegangene Kalenderjahr (Berichtsja
 
 24. Verfügung über ein eigenes Konto und Angabe, ob dieses als Pfändungsschutzkonto geführt wird.
 
+Die Angaben zu den Nummern 2 und 3 werden zum 31. Dezember des Berichtsjahres oder zum Zeitpunkt der Beendigung der Beratung, die Angaben zu den Nummern 4, 22 und 23 werden für das Berichtsjahr und die Angaben zu den Nummern 7 bis 21 und 24 werden zu Beginn der Beratung erfasst.
+
 ### § 6 — Hilfsmerkmale
 
 Hilfsmerkmale der Erhebung sind
@@ -109,6 +113,8 @@ Hilfsmerkmale der Erhebung sind
 3. Kennzeichen der Schuldner- oder Insolvenzberatungsstelle für die nach § 3 Nummer 4 beratene Person,
 
 4. Angabe, ob für eine nach § 3 Nummer 4 beratene Person für vorhergehende Berichtsjahre Daten geliefert wurden.
+
+Die Angaben nach den Nummern 1, 3 und 4 dürfen beim Statistischen Bundesamt gespeichert werden, bis die Beratung der Personen bei den Schuldner- oder Insolvenzberatungsstellen beendet ist und die entsprechenden Angaben für die Überschuldungsstatistik vom Statistischen Bundesamt abschließend aufbereitet und geprüft sind.
 
 ### § 7 — Auskunftserteilung
 
@@ -131,6 +137,8 @@ Die Bundesregierung legt dem Deutschen Bundestag bis zum 31. Dezember 2014 einen
 1. welche Auswirkungen dieses Gesetz insbesondere auf die Beteiligung der Schuldner- und Insolvenzberatungsstellen an der Überschuldungsstatistik hat sowie
 
 2. ob eine Weiterentwicklung der Vorschriften dieses Gesetzes erforderlich ist.
+
+Der Bericht darf keine personenbezogenen Daten enthalten.
 
 ### § 10 — Inkrafttreten
 

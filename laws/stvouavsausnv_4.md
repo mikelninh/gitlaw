@@ -17,6 +17,8 @@ Auf Grund des § 6 Absatz 1 Nummer 3 erster Halbsatz und Buchstabe d in Verbindu
 
 2. § 1 Absatz 1 der Ferienreiseverordnung an Samstagen vom 1. Juli bis einschließlich 31. August eines Jahres auf den in § 1 Absatz 2 und 3 der Ferienreiseverordnung genannten Straßen
 
+führen oder in seinem Auftrag führen lassen.
+
 (2) Führt der Inhaber einer Reisegewerbekarte nach § 55 Absatz 1 Nummer 2 der Gewerbeordnung ein in Absatz 1 genanntes Fahrzeug selbst, gilt § 60c Absatz 1 Satz 1 der Gewerbeordnung entsprechend. Die Tätigkeit als Schausteller oder nach Schaustellerart muss sich aus der Reisegewerbekarte ergeben.
 
 (3) Lässt der Inhaber einer Reisegewerbekarte nach § 55 Absatz 1 Nummer 2 der Gewerbeordnung eine andere Person ein in Absatz 1 genanntes Fahrzeug in seinem Auftrag führen, gilt für diese Person Absatz 2 mit der Maßgabe, dass an die Stelle der Reisegewerbekarte eine Zweitschrift oder eine beglaubigte Kopie der Reisegewerbekarte tritt.

@@ -10,8 +10,7 @@
 
 Auf Grund des § 6 Abs. 2 und des § 7 Abs. 3 Satz 2 des Eignungsübungsgesetzes vom 20. Januar 1956 (Bundesgesetzbl. I S. 13) verordnet die Bundesregierung:
 
-### § 1 — Urlaub für Arbeitnehmer bei Ausscheiden aus den
-Streitkräften
+### § 1 — Urlaub für Arbeitnehmer bei Ausscheiden aus den Streitkräften
 
 (1) Ein Arbeitnehmer, der nach Teilnahme an einer Eignungsübung aus den Streitkräften ausscheidet, erhält von den Streitkräften für jeden angefangenen Monat, den er bei den Streitkräften Dienst geleistet hat, ein Zwölftel des Urlaubs, der ihm auf Grund des Arbeitsverhältnisses für das laufende Urlaubsjahr zusteht; der Urlaub wird auch dann gewährt, wenn der Arbeitnehmer eine für den Erwerb des Urlaubsanspruchs vorgesehene Wartezeit noch nicht erfüllt hat.
 
@@ -39,8 +38,7 @@ Der Arbeitgeber hat dem Arbeitnehmer vor Beginn der Eignungsübung eine Beschein
 
 Für Beamte und Richter gelten die §§ 1 bis 3 mit Ausnahme des § 1 Abs. 4 Satz 2 und Abs. 6 sinngemäß.
 
-### § 5 — Zusätzliche Alters- und Hinterbliebenenversorgung für
-Arbeitnehmer im öffentlichen Dienst
+### § 5 — Zusätzliche Alters- und Hinterbliebenenversorgung für Arbeitnehmer im öffentlichen Dienst
 
 (1) Durch die Teilnahme an einer Eignungsübung wird eine bestehende Versicherung in der zusätzlichen Alters- und Hinterbliebenenversorgung für Arbeitnehmer im öffentlichen Dienst nicht berührt; jedoch sind während der Eignungsübung keine Beiträge zu entrichten.
 
@@ -52,8 +50,7 @@ Arbeitnehmer im öffentlichen Dienst
 
 (5) Wird die zusätzliche Alters- und Hinterbliebenenversorgung durch Überversicherung (Höherversicherung) oder auf andere Weise gewährt, gelten die Absätze 1 bis 4 sinngemäß.
 
-### § 6 — Betriebliche und überbetriebliche Alters- und
-Hinterbliebenenversorgung
+### § 6 — Betriebliche und überbetriebliche Alters- und Hinterbliebenenversorgung
 
 (1) Für Betriebe, für die Pensionskassen bestehen, gilt § 5 Abs. 1 und 2 sinngemäß.
 

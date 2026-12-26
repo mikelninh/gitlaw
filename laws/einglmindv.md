@@ -1,5 +1,4 @@
-# Verordnung über die Mindestanforderungen an die Vereinbarungen über
-Leistungen der Eingliederung nach dem Zweiten Buch Sozialgesetzbuch
+# Verordnung über die Mindestanforderungen an die Vereinbarungen über Leistungen der Eingliederung nach dem Zweiten Buch Sozialgesetzbuch
 
 **Abkürzung:** EinglMindV
 **Ausfertigungsdatum:** 2004-11-04
@@ -23,6 +22,8 @@ Eine Vereinbarung über das Erbringen von Eingliederungsleistungen muss mindeste
 2. eine verbindliche Regelung über die Vergütung, die sich aus Pauschalen und Beträgen für einzelne Leistungsbereiche zusammensetzt (Vergütungsvereinbarung),
 
 3. überprüfbare Anforderungen an die Überprüfung von Wirtschaftlichkeit und Qualität der Leistungen (Prüfungsvereinbarung)
+
+sowie Regelungen über Mitteilungspflicht, Befristung und Kündigung beinhalten.
 
 ### § 3 — Leistungsvereinbarung
 
@@ -52,6 +53,8 @@ Die Prüfungsvereinbarung muss mindestens das Recht der Agentur für Arbeit bein
 
 3. Befragung der Maßnahmeteilnehmer
 
+zur Prüfung der Leistungen umfassen.
+
 ### § 6 — Mitteilungspflicht
 
 Eine Vereinbarung über das Erbringen von Eingliederungsleistungen muss mindestens die Verpflichtung der Gemeinde, des Kreises oder des Bezirkes enthalten, der Agentur für Arbeit alle Tatsachen mitzuteilen, von denen sie oder er Kenntnis erhält und die für die in § 31 des Zweiten Buches Sozialgesetzbuch vorgesehenen Rechtsfolgen erheblich sind.
@@ -71,6 +74,8 @@ Eine Vereinbarung über das Erbringen von Eingliederungsleistungen muss vorsehen
 1. bei einer wesentlichen und voraussichtlich nachhaltigen Änderung der Verhältnisse, die im Zeitpunkt der Vereinbarung vorgelegen haben, mit einer Frist von höchstens einem Jahr und
 
 2. aus wichtigem Grund ohne Frist
+
+gekündigt werden kann.
 
 ### § 9 — Inkrafttreten
 

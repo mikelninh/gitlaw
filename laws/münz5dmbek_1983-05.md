@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Karl Marx)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Karl Marx)
 
 **Abkürzung:** Münz5DMBek 1983-05
 **Ausfertigungsdatum:** 1983-05-02
@@ -18,9 +17,19 @@ Deutschen Mark (Gedenkmünze Karl Marx)
 
 (5) Die Bildseite zeigt das Porträt des Philosophen, Sozialwissenschaftlers und -politikers sowie die Umschrift:
 
+"KARL MARX
+
+1818-1883".
+
 (6) Die Wertseite trägt einen Adler, die Jahreszahl, das Münzzeichen und die Umschrift:
 
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK 1983".
+
 (7) Die in "19" und "83" unterteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "J" der Hamburgischen Münze befindet sich in der Umschrift rechts neben dem Wort "MARK". Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"WAHRHEIT ALS WIRKLICHKEIT UND MACHT".
 
 (8) Zwischen Ende und Anfang der Randschrift ist ein doppelblättriges Eichenblattornament mit zwei Eicheln eingeprägt.
 
@@ -30,4 +39,10 @@ Deutschen Mark (Gedenkmünze Karl Marx)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1983, 611

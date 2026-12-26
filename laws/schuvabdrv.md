@@ -34,6 +34,8 @@ Auf Grund des § 882g Absatz 8 der Zivilprozessordnung, der durch Artikel 1 Numm
 
 2. die Listen ihren Mitgliedern oder Mitgliedern anderer Kammern auf Antrag zum laufenden Bezug zu überlassen.
 
+Die Überlassung von Listen ist unzulässig, wenn bei den Listenbeziehern die Voraussetzungen der §§ 882f und 882g Absatz 1 und 2 der Zivilprozessordnung nicht erfüllt sind oder Versagungsgründe entsprechend Absatz 3 vorliegen.
+
 ### § 2 — Zuständigkeit
 
 Über Anträge nach § 882g Absatz 1 Satz 1 der Zivilprozessordnung entscheidet der Leiter oder die Leiterin des zentralen Vollstreckungsgerichts nach § 882h Absatz 1 der Zivilprozessordnung, bei dem das Schuldnerverzeichnis geführt wird.
@@ -104,6 +106,8 @@ Auf Grund des § 882g Absatz 8 der Zivilprozessordnung, der durch Artikel 1 Numm
 
 2. den Leitern oder Leiterinnen der zentralen Vollstreckungsgerichte mitzuteilen, bei denen weitere Anträge auf Erteilung einer Bewilligung zugunsten des ehemaligen Inhabers der Bewilligung gestellt wurden.
 
+Sind aus den Abdrucken Listen gefertigt und weitergegeben worden, so ist die rechtskräftige Entscheidung den Beziehern der Listen unter Hinweis auf ihre Pflichten nach Absatz 4 bekannt zu geben. Betrifft die Entscheidung eine Kammer, erfolgen die Mitteilungen nach Satz 2 Nummer 2 durch diese, im Übrigen durch das entscheidende Gericht. Benachrichtigungen nach Satz 3 erfolgen durch die betroffene Kammer.
+
 (4) Ist eine Bewilligung rechtskräftig widerrufen oder zurückgenommen, so sind Abdrucke sowie daraus gefertigte Dateien, Listen und sonstige Aufzeichnungen unverzüglich und ordnungsgemäß zu löschen oder zu vernichten. Bezieher der Abdrucke und Inhaber von Listen können dazu durch Zwangsgeld angehalten werden. Das einzelne Zwangsgeld darf den Betrag von 25 000 Euro nicht übersteigen. Ist die Verhängung von Zwangsgeld untunlich oder erfolglos, so ist die Ersatzvornahme anzuordnen.
 
 ## Abschnitt 2: Abdrucke und Listen
@@ -134,6 +138,8 @@ Auf Grund des § 882g Absatz 8 der Zivilprozessordnung, der durch Artikel 1 Numm
 
 6. die Verfahrensweisen bei der Verarbeitung personenbezogener Daten vollständig, aktuell und in einer Weise dokumentiert sind, dass sie in zumutbarer Zeit nachvollzogen werden können (Transparenz).
 
+Werden zur Übermittlung öffentliche Telekommunikationsnetze genutzt, ist ein geeignetes Verschlüsselungsverfahren zu verwenden.
+
 (3) Die Abdrucke können dem Bezieher im Einzelfall auch in einem verschlossenen Umschlag gegen Empfangsnachweis zugestellt werden. Die Abdrucke dürfen, außer mit dem Merkblatt nach § 8 Absatz 2 Satz 2, nicht mit anderen Druckerzeugnissen verbunden werden. Ausgeschlossen sind
 
 1. die Ersatzzustellung nach § 178 der Zivilprozessordnung,
@@ -149,6 +155,8 @@ Auf Grund des § 882g Absatz 8 der Zivilprozessordnung, der durch Artikel 1 Numm
 2. bis zu ihrer Vernichtung jederzeit auffindbar sind und
 
 3. gegen unbefugten Zugriff gesichert sind.
+
+Satz 2 gilt auch für Vervielfältigungen und jede andere Form der Bearbeitung der Abdrucke, insbesondere zum Zweck ihrer Maschinenlesbarkeit.
 
 ### § 10 — Einstweiliger Ausschluss vom Bezug von Abdrucken
 
@@ -167,6 +175,8 @@ Auf Grund des § 882g Absatz 8 der Zivilprozessordnung, der durch Artikel 1 Numm
 1. aufgrund von gemeinsamen Merkmalen, nach denen die Angaben aus den Abdrucken ausgewählt werden können (Auswahlmerkmale), sowie
 
 2. aufgrund von Sortieranweisungen, nach denen die Angaben in den Listen zu ordnen sind (Ordnungsmerkmale).
+
+Auswahlmerkmale dürfen sich nur auf Eintragungen nach § 882b Absatz 2 und 3 der Zivilprozessordnung beziehen.
 
 (3) Listen müssen das Datum ihrer Erstellung tragen, den Ersteller benennen und mit Quellenangaben versehen sein. In den Listen ist an gut sichtbarer Stelle auf die Pflichten hinzuweisen, die sich für den Bezieher von Listen aus § 882g der Zivilprozessordnung ergeben. § 8 Absatz 2 Satz 2 ist anzuwenden.
 
@@ -233,6 +243,8 @@ Der Bezieher von Abdrucken, der Einzelauskünfte im automatisierten Abrufverfahr
 4. der Abrufberechtigte seinen Pflichten nach § 17 nicht oder nicht hinreichend nachkommt oder
 
 5. die Unzuverlässigkeit in Bezug auf die Verarbeitung personenbezogener Daten bei dem Abrufberechtigten aus sonstigen Gründen begründet ist.
+
+Die Auskunftsstelle teilt der für die Kontrolle der datenschutzrechtlichen Vorschriften zuständigen Stelle den Ausschluss mit.
 
 (2) Die Aufsichtsbehörde teilt Verstöße gegen Absatz 1 den Leitern oder Leiterinnen der zentralen Vollstreckungsgerichte nach § 882h Absatz 1 der Zivilprozessordnung mit, die die Bewilligungen zum Bezug von Abdrucken zugunsten der Auskunftsstelle erteilt haben.
 

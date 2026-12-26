@@ -2,7 +2,7 @@
 
 **Abkürzung:** BBodSchV 2023
 **Ausfertigungsdatum:** 2021-07-09
-**Stand:** Ersetzt V 2129-32-1 v. 12.7.1999 I 1554 (BBodSchV)
+**Hinweis:** Ersetzt V 2129-32-1 v. 12.7.1999 I 1554 (BBodSchV)
 
 ---
 
@@ -78,7 +78,11 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 19. Wohngebiete: dem Wohnen dienende Gebiete, einschließlich Hausgärten und sonstiger Gärten gleichartiger Nutzung, auch wenn sie nicht im Sinne der Baunutzungsverordnung als Wohngebiet planungsrechtlich dargestellt oder festgesetzt sind, ausgenommen Park- und Freizeitanlagen, Kinderspielflächen sowie befestigte Verkehrsflächen;
 
-20. Park- und Freizeitanlagen: a)Anlagen für soziale, gesundheitliche oder sportliche Zwecke, insbesondere öffentliche und private Grünanlagen, einschließlich Bolzplätzen und Sportflächen,b)unbefestigte Flächen, die regelmäßig zugänglich sind und vergleichbar zu den in Buchstabe a genannten Anlagen genutzt werden; Anlagen für soziale, gesundheitliche oder sportliche Zwecke, insbesondere öffentliche und private Grünanlagen, einschließlich Bolzplätzen und Sportflächen, unbefestigte Flächen, die regelmäßig zugänglich sind und vergleichbar zu den in Buchstabe a genannten Anlagen genutzt werden;
+20. Park- und Freizeitanlagen:
+
+a) Anlagen für soziale, gesundheitliche oder sportliche Zwecke, insbesondere öffentliche und private Grünanlagen, einschließlich Bolzplätzen und Sportflächen,
+
+b) unbefestigte Flächen, die regelmäßig zugänglich sind und vergleichbar zu den in Buchstabe a genannten Anlagen genutzt werden;
 
 21. Industrie- und Gewerbegrundstücke: unbefestigte Flächen von Arbeits- und Produktionsstätten, die nur während der Arbeitszeit genutzt werden;
 
@@ -168,6 +172,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 2. Gemische von Materialien nach Nummer 1 mit solchen Abfällen, die die stofflichen Qualitätsanforderungen nach § 3 Absatz 2 Satz 1, § 3a Satz 2 und § 4 Absatz 1, Absatz 3 Satz 1 bis 3, Absatz 4, auch in Verbindung mit § 5 Absatz 1 der Bioabfallverordnung sowie nach § 8 Absatz 1, Absatz 2 Satz 1 und § 11 der Klärschlammverordnung erfüllen,
 
+verwenden. Mineralische Fremdbestandteile in Bodenmaterial und Baggergut sind zulässig, sofern sie bereits beim Anfall enthalten waren und ihr Anteil 10 Volumenprozent nicht überschreitet. Störstoffe sind nur in einem vernachlässigbaren und unvermeidbaren Anteil zulässig.
+
 (2) Eine schädliche Bodenveränderung im Sinne des § 6 Absatz 2 ist aufgrund von Schadstoffgehalten nicht zu besorgen, wenn die nach Absatz 1 zur Verwendung zulässigen Materialien die Vorsorgewerte nach Anlage 1 Tabelle 1 und 2 dieser Verordnung einhalten oder nach Anlage 1 Tabelle 3 der Ersatzbaustoffverordnung als Bodenmaterial der Klasse 0 oder Baggergut der Klasse 0 – BM-0 oder BG-0 – klassifiziert wurden und auf Grund der Herkunft und der bisherigen Nutzung keine Hinweise auf weitere Belastungen der Materialien vorliegen. Sind die Anforderungen nach Satz 1 erfüllt, bedarf das Auf- oder Einbringen keiner Erlaubnis nach § 8 Absatz 1 des Wasserhaushaltsgesetzes.
 
 (3) Bei der Herstellung einer durchwurzelbaren Bodenschicht mit landwirtschaftlicher oder gartenbaulicher Folgenutzung sollen im Hinblick auf künftige unvermeidliche Schadstoffeinträge durch Bewirtschaftungsmaßnahmen oder atmosphärische Schadstoffeinträge die Schadstoffgehalte in der entstandenen durchwurzelbaren Bodenschicht 70 Prozent der jeweiligen Vorsorgewerte nach Anlage 1 Tabelle 1 und 2 nicht überschreiten. Satz 1 gilt nicht für die Umlagerung von Bodenmaterial im Rahmen der Wiedernutzbarmachung von Tagebauen.
@@ -200,6 +206,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 11. den Kernzonen von Naturschutzgroßprojekten des Bundes von gesamtstaatlicher Bedeutung.
 
+Die für den Schutz der in den Sätzen 1 und 2 Nummer 2 bis 11 genannten Flächen zuständige Behörde und im Falle des Satzes 2 Nummer 1 die Forstbehörde kann im Benehmen mit der für den Bodenschutz zuständigen Behörde Abweichungen von den Verboten der Sätze 1 und 2 zulassen, wenn das Auf- oder Einbringen aus land- oder forstwirtschaftlichen Gründen, aus Gründen des Naturschutzes und der Landschaftspflege oder zum Schutz des Grundwassers erforderlich ist. Regelungen aufgrund der §§ 51 bis 53 des Wasserhaushaltsgesetzes bleiben unberührt.
+
 (7) Beim Auf- oder Einbringen von
 
 1. abgetragenem Bodenmaterial nach Erosionsereignissen,
@@ -208,6 +216,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 3. Baggergut aus der Unterhaltung von Entwässerungsgräben
 
+im räumlichen Umfeld des Herkunftsortes unter vergleichbaren Bodenverhältnissen sowie geologischen und hydrogeologischen Bedingungen ist eine schädliche Bodenveränderung im Sinne des § 6 Absatz 2 aufgrund von Schadstoffgehalten nicht zu besorgen. Überschreiten die Materialien die Vorsorgewerte nach Anlage 1 Tabelle 1 und 2 nicht erheblich und sollen Materialien nach Satz 1 Nummer 2 nicht im räumlichen Umfeld des Herkunftsortes auf- oder eingebracht werden oder ist der Herkunftsort der Materialien nicht mehr eindeutig zuzuordnen, kann die für den Bodenschutz zuständige Behörde im Einzelfall das Auf- oder Einbringen gestatten, wenn nachgewiesen wird, dass trotz der Überschreitung eine ordnungsgemäße und schadlose Verwertung erfolgt und das Entstehen einer schädlichen Bodenveränderung nicht zu besorgen ist.
+
 ### § 8 — Zusätzliche Anforderungen an das Auf- oder Einbringen von Materialien unterhalb oder außerhalb einer durchwurzelbaren Bodenschicht
 
 (1) Die nach § 7 Satz 1 des Bundes-Bodenschutzgesetzes Pflichtigen dürfen für das Auf- oder Einbringen unterhalb oder außerhalb einer durchwurzelbaren Bodenschicht nur
@@ -215,6 +225,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 1. Bodenmaterial ohne Oberboden und
 
 2. Baggergut, das aus Sanden und Kiesen besteht und dessen Feinkornanteil, der kleiner als 63 Mikrometer ist, höchstens 10 Masseprozent beträgt,
+
+verwenden. Mineralische Fremdbestandteile sind zulässig, sofern sie bereits beim Anfall enthalten waren und ihr Anteil 10 Volumenprozent nicht überschreiten. Störstoffe sind nur in einem vernachlässigbaren und unvermeidbaren Anteil zulässig. Ist bei der Umlagerung von Bodenmaterial in Braunkohletagebauen der gesonderte Abtrag des Oberbodens mit einem unverhältnismäßigen Aufwand verbunden, darf abweichend von Satz 1 Nummer 1 Bodenmaterial mit Oberboden unterhalb der durchwurzelbaren Bodenschicht verwendet werden.
 
 (2) Eine schädliche Bodenveränderung im Sinne des § 6 Absatz 2 ist aufgrund von Schadstoffgehalten nicht zu besorgen, wenn die Materialien die Vorsorgewerte nach Anlage 1 Tabelle 1 und 2 dieser Verordnung einhalten oder nach Anlage 1 Tabelle 3 der Ersatzbaustoffverordnung als Bodenmaterial der Klasse 0 oder Baggergut der Klasse 0 Sand – BM-0 oder BG-0 Sand – klassifiziert wurden und auf Grund von Herkunft und bisheriger Nutzung keine Hinweise auf weitere Belastungen der Materialien vorliegen.
 
@@ -238,6 +250,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 3. empfindlichen Gebieten, wie insbesondere Karstgebieten und Gebieten mit stark klüftigem, besonders wasserwegsamem Untergrund.
 
+Die für den Schutz der in den Sätzen 1 und 2 genannten Flächen zuständige Behörde kann im Benehmen mit der für den Bodenschutz zuständigen Behörde Abweichungen von den Sätzen 1 und 2 zulassen, wenn das Auf- oder Einbringen zum Schutz des Grundwassers erforderlich ist. In empfindlichen Gebieten nach Satz 2 Nummer 3 kann das Auf- oder Einbringen von Materialien bis zur Höhe der Vorsorgewerte für die Bodenart Ton nach Anlage 1 Tabelle 1 und 2 auch zugelassen werden, wenn günstige Materialeigenschaften und Standortbedingungen vorliegen. Regelungen aufgrund der §§ 51 bis 53 des Wasserhaushaltsgesetzes bleiben unberührt.
+
 (6) Die für die Zulassung der Verfüllung einer Abgrabung oder eines Tagebaus zuständige Behörde kann im Einvernehmen mit der für den Bodenschutz zuständigen Behörde das Auf- oder Einbringen anderer als der in Absatz 1 genannten mineralischen Materialien gestatten, wenn sie die Anforderungen nach Absatz 2 oder 3 erfüllen und die Werte nach Anlage 1 Tabelle 5 einhalten, dies bau- oder betriebstechnisch erforderlich ist und der Anteil der Materialien 5 Prozent des im Rahmen des Vorhabens jährlich verfüllten Volumens nicht überschreitet.
 
 (7) Die für die Zulassung der Verfüllung einer Abgrabung zuständige Behörde kann im Einvernehmen mit der für den Bodenschutz zuständigen Behörde das Auf- oder Einbringen von in Absatz 1 genannten Materialien gestatten, die die Werte nach Anlage 1 Tabelle 4 nicht erheblich überschreiten, wenn nachgewiesen ist, dass trotz der Überschreitung eine ordnungsgemäße und schadlose Verwertung erfolgt. Dabei sind die Standortverhältnisse, insbesondere die geologischen und hydrogeologischen Bedingungen, die natürlichen Bodenfunktionen des Untergrundes und der Umgebung sowie etwa bereits vorhandene Verfüllkörper zu berücksichtigen. Die für die Zulassung zuständige Behörde kann von dem Träger des Vorhabens, soweit erforderlich, die Durchführung von Eigenkontrollmaßnahmen, insbesondere Boden- und Wasseruntersuchungen sowie die Einrichtung und den Betrieb von Messstellen verlangen. § 15 Absatz 2 Satz 2 bis 4 und Absatz 3 des Bundes-Bodenschutzgesetzes gelten entsprechend. Der Standort des Vorhabens kann in bestehende Bodenkataster oder sonstige Verzeichnisse aufgenommen werden. Die Sätze 1 bis 5 gelten entsprechend für das Auf- oder Einbringen anderer als der in Absatz 1 genannten mineralischen Materialien, die die Werte nach Anlage 1 Tabelle 4 und 5 einhalten oder nicht erheblich überschreiten und sich als Ausgangsmaterial für eine Bodenbildung eignen. Absatz 3 Nummer 4 gilt entsprechend.
@@ -248,7 +262,7 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 ### § 9 — Gefahrenabwehr bei Bodenerosion durch Wasser oder Wind
 
-(1) Von dem Vorliegen einer schädlichen Bodenveränderung auf Grund von Bodenerosion durch Wasser oder Wind ist insbesondere auszugehen, wenn erhebliche Mengen Bodenmaterial von einer Erosionsfläche durch Oberflächenabfluss oder Abwehung abgetragen wurden und weitere erhebliche Bodenabträge zu erwarten sind.
+(1) Von dem Vorliegen einer schädlichen Bodenveränderung auf Grund von Bodenerosion durch Wasser oder Wind ist insbesondere auszugehen, wenn erhebliche Mengen Bodenmaterial von einer Erosionsfläche durch Oberflächenabfluss oder Abwehung abgetragen wurden und weitere erhebliche Bodenabträge zu erwarten sind. Weitere Bodenabträge nach einem Erosionsereignis sind im Sinne des Satzes 1 zu erwarten, wenn
 
 1. in den zurückliegenden zehn Jahren bereits mindestens in einem weiteren Fall erhebliche Mengen Bodenmaterial von derselben Erosionsfläche abgetragen wurden oder
 
@@ -277,6 +291,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 3. erhöhte Schadstoffgehalte in Nahrungs- oder Futterpflanzen am Standort oder
 
 4. das Austreten von Wasser mit erheblichen Frachten an Schadstoffen aus Böden oder Altablagerungen
+
+sowie aus Erkenntnissen auf Grund allgemeiner Untersuchungen oder von Erfahrungswerten aus Vergleichssituationen insbesondere zur Ausbreitung von Schadstoffen.
 
 (3) Bestehen Anhaltspunkte für das Vorliegen einer Altlast oder einer schädlichen Bodenveränderung, soll die altlastverdächtige Fläche oder die Verdachtsfläche zunächst einer orientierenden Untersuchung nach § 12 unterzogen werden.
 
@@ -522,6 +538,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 ### § 24 — Physikalisch-chemische und chemische Analyse
 
+(1) Die physikalisch-chemische und chemische Analyse der Proben ist durch eine nach DIN EN ISO/IEC 17025 akkreditierte Untersuchungsstelle durchzuführen.
+
 (2) Die Bestimmung der physikalisch-chemischen Eigenschaften hat nach Anlage 3 Tabelle 1 zu erfolgen.
 
 (3) Zur Bestimmung der Schadstoffgehalte sind aus den nach § 23 vorbehandelten, vorbereiteten und aufgearbeiteten Proben gemäß den nachfolgenden Absätzen Extrakte und Eluate herzustellen und zu analysieren. Die Schadstoffgehalte sind auf Trockenmasse zu beziehen, die bei 105 °C nach der DIN EN 14346 Methode A gewonnen wurde. Bei summarischen Messgrößen, wie etwa PCB, LHKW, BTEX und PAK, sind neben der Summe auch die zugrunde gelegten Einzelergebnisse anzugeben. Für die Summenbildung bleiben Ergebnisse unterhalb der Bestimmungsgrenze unberücksichtigt.
@@ -538,6 +556,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 5. der Prüf- und Maßnahmenwerte für den Wirkungspfad Boden-Nutzpflanze auf Grünlandflächen im Hinblick auf die Pflanzenqualität nach Anlage 2 Tabelle 7
 
+hat aus dem Königswasser-Extrakt nach der mit den Verfahren nach Nummer 9.2 der DIN EN 13657 oder nach der DIN EN 16174 mit den in Anlage 3 Tabelle 4 angegebenen Verfahren zu erfolgen.
+
 (5) Die Bestimmung der Gehalte an Cyaniden und Chrom VI hinsichtlich der Prüfwerte für den Wirkungspfad Boden-Mensch nach Anlage 2 Tabelle 4 hat mit den in Anlage 3 Tabelle 4 angegebenen Verfahren zu erfolgen.
 
 (6) Die Bestimmung der Gehalte an anorganischen Schadstoffen hinsichtlich
@@ -545,6 +565,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 1. der Prüf- und Maßnahmenwerte für Blei, Cadmium und Thallium für den Wirkungspfad Boden-Nutzpflanze auf Ackerflächen und in Nutzgärten im Hinblick auf die Pflanzenqualität nach Anlage 2 Tabelle 6 und
 
 2. der Prüfwerte auf Ackerflächen im Hinblick auf Wachstumsbeeinträchtigungen bei Kulturpflanzen nach Anlage 2 Tabelle 8
+
+hat aus dem Ammoniumnitrat-Extrakt nach der DIN ISO 19730 mit den in Anlage 3 Tabelle 4 angegebenen Verfahren zu erfolgen.
 
 (7) Die Bestimmung der Gehalte an organischen Schadstoffen hinsichtlich
 
@@ -554,6 +576,8 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 3. der Prüf- und Maßnahmenwerte für den Wirkungspfad Boden-Nutzpflanze nach Anlage 2 Tabelle 6 und 7
 
+hat mit den in Anlage 3 Tabelle 5 angegebenen Verfahren zu erfolgen.
+
 (8) Die Bestimmung der flüchtigen Schadstoffe in der Bodenluft hat mit den in Anlage 3 Tabelle 8 angegebenen Analyseverfahren zu erfolgen.
 
 (9) Die Bestimmung der Konzentration anorganischer Schadstoffe hinsichtlich
@@ -562,11 +586,15 @@ Für diese Verordnung gelten folgende Begriffsbestimmungen:
 
 2. der Prüfwerte für den Wirkungspfad Boden-Grundwasser am Ort der Probennahme nach Anlage 2 Tabelle 1 und im Sickerwasser am Ort der Beurteilung nach Anlage 2 Tabelle 2
 
+hat mit den in Anlage 3 Tabelle 6 angegebenen Verfahren zu erfolgen. Für die Herstellung von Eluaten mit Wasser sind die in Anlage 3 Tabelle 2 angegebenen Verfahren anzuwenden.
+
 (10) Die Bestimmung der Konzentration organischer Schadstoffe hinsichtlich
 
 1. der Eluatwerte nach Anlage 1 Tabelle 4 und
 
 2. der Prüfwerte für den Wirkungspfad Boden-Grundwasser am Ort der Probennahme und im Sickerwasser am Ort der Beurteilung nach Anlage 2 Tabelle 3
+
+hat mit den in Anlage 3 Tabelle 7 angegebenen Verfahren zu erfolgen. Absatz 9 Satz 2 gilt entsprechend.
 
 (11) Abweichend von § 23 und den vorstehenden Absätzen dürfen auch andere Verfahren und Methoden zur Probennahme, -vorbehandlung, -vorbereitung und -aufarbeitung sowie zur physikalisch-chemischen und chemischen Analyse angewendet werden, wenn deren Gleichwertigkeit und praktische Eignung
 
@@ -620,15 +648,446 @@ Ordnungswidrig im Sinne des § 26 Absatz 1 Nummer 1 des Bundes-Bodenschutzgesetz
 
 (2) Die sich aus § 19 Absatz 1 Satz 1 und 2 ergebenden allgemeinen Anforderungen an die Probennahme sind ab dem 1. August 2028 einzuhalten.
 
-### Anlage 1 — (zu § 3 Absatz 1 Satz 1 Nummer 1 und Absatz 2,
+### Anlage 1 — (zu § 3 Absatz 1 Satz 1 Nummer 1 und Absatz 2, § 5, § 6 Absatz 5 Satz 2 und Absatz 6 Nummer 1, § 7 Absatz 2, 3 und 5, § 8 Absatz 2, Absatz 3 Nummer 1, Absatz 6 Nummer 1 und Absatz 7 Satz 1 und 6, § 24 Absatz 4 Nummer 1 und 2, Absatz 7 Nummer 1, Absatz 9 Nummer 1 und Absatz 10 Nummer 1) Vorsorgewerte und Werte zur Beurteilung von Materialien
 
-### Anlage 2 — (zu § 10 Absatz 4, § 12 Absatz 3, § 15 Absatz 1 Satz 1 und Absatz 2,
+(Fundstelle: BGBl. I 2021, 2731 - 2733)
 
-### Anlage 3 — (zu § 6 Absatz 11 Satz 1, § 15 Absatz 1 Satz 2, § 19 Absatz 9,
+Tabelle 1: Vorsorgewerte für anorganische Stoffe
+
+| Stoff | Vorsorgewert bei Bodenart Sand | Vorsorgewert bei Bodenart Lehm/Schluff | Vorsorgewert bei Bodenart Ton |
+| --- | --- | --- | --- |
+|  | [mg/kg TM] |  |  |
+| Arsen | 10 | 20 | 20 |
+| Blei | 40 | 70 | 100 |
+| Cadmium | 0,4 | 1 | 1,5 |
+| Chromgesamt | 30 | 60 | 100 |
+| Kupfer | 20 | 40 | 60 |
+| Nickel | 15 | 50 | 70 |
+| Quecksilber | 0,2 | 0,3 | 0,3 |
+| Thallium | 0,5 | 1 | 1 |
+| Zink | 60 | 150 | 200 |
+
+Tabelle 2: Vorsorgewerte für organische Stoffe
+
+| Stoff | Vorsorgewert bei TOC-Gehalt ≤ 4 % | Vorsorgewert bei TOC-Gehalt > 4 % bis 9 % |
+| --- | --- | --- |
+|  | [mg/kg TM] |  |
+| Summe aus PCB₆ und PCB-118 | 0,05 | 0,1 |
+| Benzo(a)pyren | 0,3 | 0,5 |
+| PAK₁₆ | 3 | 5 |
+
+Tabelle 3: Zulässige zusätzliche jährliche Frachten an Schadstoffen über alle Eintragspfade
+
+| Stoff | Fracht |
+| --- | --- |
+|  | [g/ha·a] |
+| Arsen | 35 |
+| Blei | 200 |
+| Cadmium | 5 |
+| Chromgesamt | 150 |
+| Kupfer | 300 |
+| Nickel | 75 |
+| Quecksilber | 1 |
+| Thallium | 1,5 |
+| Zink | 1 200 |
+| Benzo(a)pyren | 1 |
+
+Tabelle 4: Werte zur Beurteilung von Materialien für das Auf- oder Einbringen unterhalb oder außerhalb einer durchwurzelbaren Bodenschicht
+
+Hinweis: Die Eluatwerte sind mit Ausnahme des Eluatwertes für Sulfat nur maßgeblich, wenn für den betreffenden Stoff der jeweilige Vorsorgewert nach Tabelle 1 oder 2 überschritten wird.
+
+| Stoff | Feststoffwert | Eluatwert |  |
+| --- | --- | --- | --- |
+|  |  | bei TOC-Gehalt < 0,5 % | bei TOC-Gehalt ≥ 0,5 % |
+|  | [mg/kg TM] | [µg/l] |  |
+| Anorganische Stoffe |  |  |  |
+| Arsen | 20 | 8 | 13 |
+| Blei | 140 | 23 | 43 |
+| Cadmium | 1 | 2 | 4 |
+| Chromgesamt | 120 | 10 | 19 |
+| Kupfer | 80 | 20 | 41 |
+| Nickel | 100 | 20 | 31 |
+| Quecksilber | 0,6 | 0,1 | 0,1 |
+| Thallium | 1 | 0,2 | 0,3 |
+| Zink | 300 | 100 | 210 |
+| Sulfat |  | 250 000 | 250 000 |
+| Organische Stoffe |  |  |  |
+| Summe aus PCB₆ und PCB-118 | 0,1 | 0,01 | 0,01 |
+| PAK₁₆ | 6 |  |  |
+| PAK₁₅ |  | 0,2 | 0,2 |
+| Naphthalin und Methylnaphthaline |  | 2 | 2 |
+| Extrahierbare organisch gebundene Halogene (EOX) | 1 |  |  |
+
+Tabelle 5: Werte für zusätzlich zu untersuchende Stoffe beim Auf- oder Einbringen von Materialien mit mehr als 10 % Volumenprozent mineralischer Fremdbestandteile unterhalb oder außerhalb einer durchwurzelbaren Bodenschicht
+
+| Stoff | Feststoffwert | Eluatwert |  |
+| --- | --- | --- | --- |
+|  |  | bei TOC-Gehalt < 0,5 % | bei TOC-Gehalt ≥ 0,5 % |
+|  | [mg/kg TM] | [µg/l] |  |
+| Antimon | 4 | 5 | 5 |
+| Kobalt | 50 | 26 | 62 |
+| Molybdän | 4 | 35 | 35 |
+| Selen | 3 | 5 | 5 |
+| Vanadium | 200 | 20 | 35 |
+
+Die Vorsorgewerte finden für Böden und Materialien mit einem nach Anlage 3 Tabelle 1 bestimmten Gehalt an organischem Kohlenstoff (TOC-Gehalt) von mehr als 9 Masseprozent keine Anwendung. Für diese Böden und Materialien müssen die maßgeblichen Werte im Einzelfall in Anlehnung an regional vergleichbarer Bodenverhältnisse abgeleitet werden.
+
+Bodenarten-Hauptgruppen gemäß Bodenkundlicher Kartieranleitung, 5. Auflage, Hannover 2009 (KA 5); stark schluffige Sande, lehmig-schluffige Sande und stark lehmige Sande sind entsprechend der Bodenart Lehm/Schluff zu bewerten.
+
+Bei Blei gelten bei einem pH-Wert < 5,0 bei der Bodenart Ton die Vorsorgewerte der Bodenart Lehm/Schluff und bei der Bodenart Lehm/Schluff die Vorsorgewerte der Bodenart Sand.
+
+Bei Cadmium gelten bei einem pH-Wert < 6,0 bei der Bodenart Ton die Vorsorgewerte der Bodenart Lehm/Schluff und bei der Bodenart Lehm/Schluff die Vorsorgewerte der Bodenart Sand.
+
+Bei Nickel gelten bei einem pH-Wert < 6,0 bei der Bodenart Ton die Vorsorgewerte der Bodenart Lehm/Schluff und bei der Bodenart Lehm/Schluff die Vorsorgewerte der Bodenart Sand.
+
+Bei Zink gelten bei einem pH-Wert < 6,0 bei der Bodenart Ton die Vorsorgewerte der Bodenart Lehm/Schluff und bei der Bodenart Lehm/Schluff die Vorsorgewerte der Bodenart Sand.
+
+Für Böden mit einem TOC-Gehalt von mehr als 9 Masseprozent müssen die maßgeblichen Werte im Einzelfall abgeleitet werden.
+
+Summe aus PCB₆ und PCB-118: Stellvertretend für die Gruppe der polychlorierten Biphenyle (PCB) werden für PCB-Gemische sechs Leit-Kongenere nach Ballschmiter (PCB-Nummer 28, 52, 101, 138, 153, 180) sowie PCB-118 untersucht.
+
+PAK₁₆: Stellvertretend für die Gruppe der polyzyklischen aromatischen Kohlenwasserstoffe (PAK) werden nach der Liste der Environmental Protection Agency (EPA) 16 ausgewählte PAK untersucht: Acenaphthen, Acenaphthylen, Anthracen, Benzo[a]anthracen, Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[g,h,i]perylen, Benzo[k]fluoranthen, Chrysen, Dibenzo[a,h]anthracen, Fluoranthen, Fluoren, Indeno[1,2,3-cd]pyren, Naphthalin, Phenanthren und Pyren.
+
+Bei Überschreitung des Wertes ist die Ursache zu prüfen. Handelt es sich um naturbedingt erhöhte Sulfatkonzentrationen, ist eine Verwertung innerhalb der betroffenen Gebiete möglich. Außerhalb dieser Gebiete ist über die Verwertungseignung im Einzelfall und in Abstimmung mit der zuständigen Behörde zu entscheiden.
+
+PAK₁₅: PAK₁₆ ohne Naphthalin und Methylnaphthaline.
+
+Eluatwert ist maßgeblich, wenn der Vorsorgewert von PAK₁₆ nach Anlage 1 Tabelle 2 überschritten wird.
+
+Bei Überschreitung des Wertes sind die Materialien auf fallspezifische Belastungen hin zu untersuchen.
+
+### Anlage 2 — (zu § 10 Absatz 4, § 12 Absatz 3, § 15 Absatz 1 Satz 1 und Absatz 2, § 24 Absatz 4 Nummer 3, 4 und 5, Absatz 5 und 6 Nummer 1 und 2, Absatz 7 Nummer 2 und 3, Absatz 9 Nummer 2 und Absatz 10 Nummer 2) Prüf- und Maßnahmenwert
+
+(Fundstelle: BGBl. I 2021, 2734 - 2739)
+
+Tabelle 1: Prüfwerte für anorganische Stoffe für den Wirkungspfad Boden-Grundwasser am Ort der Probennahme
+
+| Stoff | Prüfwert bei TOC-Gehalt < 0,5% | Prüfwert bei TOC-Gehalt ≥ 0,5% |
+| --- | --- | --- |
+|  | [µg/l] |  |
+| Antimon | 10 | 10 |
+| Arsen | 15 | 25 |
+| Blei | 45 | 85 |
+| Bor | 1 000 | 1 000 |
+| Cadmium | 4 | 7,5 |
+| Chromgesamt | 50 | 50 |
+| ChromVI | 8 | 8 |
+| Kobalt | 50 | 125 |
+| Kupfer | 50 | 80 |
+| Molybdän | 70 | 70 |
+| Nickel | 40 | 60 |
+| Quecksilber | 1 | 1 |
+| Selen | 10 | 10 |
+| Zink | 600 | 600 |
+| Cyanidegesamt | 50 | 50 |
+| Cyanidleicht freisetzbar | 10 | 10 |
+| Fluorid | 1 500 | 1 500 |
+
+Tabelle 2: Prüfwerte für anorganische Stoffe für den Wirkungspfad Boden-Grundwasser im Sickerwasser am Ort der Beurteilung
+
+| Stoff | Prüfwert |
+| --- | --- |
+|  | [µg/l] |
+| Antimon | 5 |
+| Arsen | 10 |
+| Blei | 10 |
+| Bor | 1 000 |
+| Cadmium | 3 |
+| Chromgesamt | 50 |
+| ChromVI | 8 |
+| Kobalt | 10 |
+| Kupfer | 50 |
+| Molybdän | 35 |
+| Nickel | 20 |
+| Quecksilber | 1 |
+| Selen | 10 |
+| Zink | 600 |
+| Cyanidegesamt | 50 |
+| Cyanideleicht freisetzbar | 10 |
+| Fluorid | 1 500 |
+
+Tabelle 3: Prüfwerte für organische Stoffe für den Wirkungspfad Boden-Grundwasser am Ort der Probennahme und im Sickerwasser am Ort der Beurteilung
+
+| Stoff | Prüfwert |
+| --- | --- |
+|  | [µg/l] |
+| Aldrin | 0,03 |
+| Summe alkylierte Benzole (BTEX) | 20 |
+| Benzol | 1 |
+| Summe Chlorbenzole | 2 |
+| Chlorethen (Vinylchlorid) | 0,5 |
+| Summe Chlorphenole | 2 |
+| Hexachlorbenzol (HCB) | 0,1 |
+| Summe Kohlenwasserstoffe | 200 |
+| Summe leichtflüchtige Halogenkohlenwasserstoffe (LHKW) | 20 |
+| Summe Tri- und Tetrachlorethen | 10 |
+| Methyl-tertiär-butylether (MTBE) | 10 |
+| Summe Nonylphenole (=4-Nonylphenol, verzweigt und Nonylphenol-Isomere) | 3 |
+| Pentachlorphenol (PCP) | 0,1 |
+| Phenol | 80 |
+| Summe aus PCB₆ und PCB 118 | 0,01 |
+| PAK₁₅ | 0,2 |
+| Naphthalin und Methylnaphthaline | 2 |
+| 2,4-Dinitrotoluol | 0,05 |
+| 2,6-Dinitrotoluol | 0,05 |
+| 2,4,6-Trinitrotoluol (TNT) | 0,2 |
+| 2,2‘, 4,4‘, 6,6‘-Hexanitrodiphenylamin (Hexyl) | 2 |
+| 1,3,5-Trinitro-hexahydro-1,3,5-triazin (Hexogen) | 1 |
+| Nitropenta (Pentaerythrityltetranitrat (PETN)) | 10 |
+| Perfluorbutansäure (PFBA) | 10 |
+| Perfluorhexansäure (PFHxA) | 6 |
+| Perfluoroktansäure (PFOA) | 0,1 |
+| Perfluornonansäure (PFNA) | 0,06 |
+| Perfluorbutansulfonsäure (PFBS) | 6 |
+| Perfluorhexansulfonsäure (PFHxS) | 0,1 |
+| Perfluoroktansulfonsäure (PFOS) | 0,1 |
+
+Tabelle 4: Prüfwerte für den Wirkungspfad Boden-Mensch
+
+| Stoff | Kinder- spielflächen | Wohngebiete | Park- und Freizeitanlagen | Industrie- und Gewerbe- grundstücke |
+| --- | --- | --- | --- | --- |
+|  | [mg/kg TM] |  |  |  |
+| Antimon | 50 | 100 | 250 | 250 |
+| Arsen | 25 | 50 | 125 | 140 |
+| Blei | 200 | 400 | 1 000 | 2 000 |
+| Cadmium | 10 | 20 | 50 | 60 |
+| Cyanide | 50 | 50 | 50 | 100 |
+| Chromgesamt | 200 | 400 | 400 | 200 |
+| ChromVI | 130 | 250 | 250 | 130 |
+| Kobalt | 300 | 600 | 600 | 300 |
+| Nickel | 70 | 140 | 350 | 900 |
+| Quecksilber | 10 | 20 | 50 | 100 |
+| Thallium | 5 | 10 | 25 | – |
+| Aldrin | 2 | 4 | 10 | – |
+| 2,4-Dinitrotoluol | 3 | 6 | 15 | 50 |
+| 2,6-Dinitrotoluol | 0,2 | 0,4 | 1 | 5 |
+| DDT (Dichlordiphenyltrichlorethan) | 40 | 80 | 200 | 400 |
+| Hexachlorbenzol | 4 | 8 | 20 | 200 |
+| Hexachlorcyclohexan (HCH-Gemisch oder β-HCH) | 5 | 10 | 25 | 400 |
+| 2,2‘, 4,4‘, 6,6‘-Hexa-nitrodiphenylamin (Hexyl) | 150 | 300 | 750 | 1 500 |
+| 1,3,5-Trinitro-hexahydro-1,3, 5-triazin (Hexogen) | 100 | 200 | 500 | 1 000 |
+| Nitropenta | 500 | 1 000 | 2 500 | 5 000 |
+| Pentachlorphenol | 50 | 100 | 250 | 500 |
+| Polyzyklische Aromatische Kohlenwasserstoffe (PAK₁₆) vertreten durch Benzo(a)pyren | 0,5 | 1 | 1 | 5 |
+| PCB₆ | 0,4 | 0,8 | 2 | 40 |
+| 2,4,6 Trinitrotoluol (TNT) | 20 | 40 | 100 | 200 |
+
+Tabelle 5: Maßnahmenwerte für den Wirkungspfad Boden-Mensch
+
+| Stoff | Kinderspiel- flächen | Wohngebiete | Park- und Freizeitanlagen | Industrie- und Gewerbe- grundstücke |
+| --- | --- | --- | --- | --- |
+|  | [ng WHO-TEQ/kg TM] |  |  |  |
+| Summe der Dioxine/Furane (PCDD/F) und dl-PCB | 100 | 1 000 | 1 000 | 10 000 |
+
+Tabelle 6: Prüf- und Maßnahmenwerte für den Wirkungspfad Boden-Nutzpflanze auf Ackerflächen und in Nutzgärten im Hinblick auf die Pflanzenqualität
+
+| Stoff | Extraktionsverfahren | Prüfwert | Maßnahmenwert |
+| --- | --- | --- | --- |
+|  |  | [mg/kg TM] |  |
+| Arsen | Königswasser (KW) | 200 | – |
+| Blei | Ammoniumnitrat (AN) | 0,1 | – |
+| Cadmium | AN | – | 0,04/0,1 |
+| Quecksilber | KW | 5 | – |
+| Thallium | AN | 0,1 | – |
+| Benzo(a)pyren | siehe Anlage 3 Tabelle 5 | 1 | – |
+| DDT (Dichlordiphenyl-trichlorethan) | siehe Anlage 3 Tabelle 5 | 1 | – |
+
+Tabelle 7: Prüf- und Maßnahmenwerte für den Wirkungspfad Boden-Nutzpflanze auf Grünlandflächen im Hinblick auf die Pflanzenqualität
+
+| Stoff | Extraktionsverfahren | Prüfwert | Maßnahmenwert |
+| --- | --- | --- | --- |
+|  |  | [mg/kg TM] |  |
+| Arsen | KW | 50 | – |
+| Blei | KW | – | 1 200 |
+| Cadmium | KW | – | 20 |
+| Kupfer | KW | – | 1 300 |
+| Nickel | KW | – | 1 900 |
+| Quecksilber | KW | – | 2 |
+| Thallium | KW | – | 15 |
+| Hexachlorbenzol | siehe Anlage 3 Tabelle 5 | 0,5 | – |
+| Hexachlorcyclohexan, gesamt | siehe Anlage 3 Tabelle 5 | 0,05 | – |
+| PCB₆ | siehe Anlage 3 Tabelle 5 | – | 0,2 |
+|  |  | [ng WHO-TEQ/kg TM] |  |
+| PCDD/F | siehe Anlage 3 Tabelle 5 | 15 | – |
+
+Tabelle 8: Prüfwerte für den Wirkungspfad Boden-Nutzpflanze auf Ackerflächen im Hinblick auf Wachstumsbeeinträchtigungen bei Kulturpflanzen
+
+| Stoff | Extraktionsverfahren | Prüfwert |
+| --- | --- | --- |
+|  |  | [mg/kg TM] |
+| Arsen | Ammoniumnitrat (AN) | 0,4 |
+| Kupfer | AN | 1 |
+| Nickel | AN | 1,5 |
+| Zink | AN | 2 |
+
+Summe Benzol, Toluol, Ethylbenzol und Xylole.
+
+Summe der Kohlenwasserstoffe, die zwischen n-Dekan (C 10) und n-Tetracontan (C 40) von der gaschromatographischen Säule eluieren.
+
+Summe leichtflüchtiger Halogenkohlenwasserstoffe (LHKW): Summe der halogenierten C1- und C2-Kohlenwasserstoffe; einschließlich Trihalogenmethane. Der Prüfwert für Chlorethen ist zusätzlich einzuhalten.
+
+PAK₁₅: PAK₁₆ ohne Naphthalin und Methylnaphthaline.
+
+In Haus- und Kleingärten, die sowohl als Aufenthaltsbereiche für Kinder als auch für den Anbau von Nahrungspflanzen genutzt werden, gilt für Cadmium ein Prüfwert von 2,0 mg/kg Trockenmasse.
+
+Bei Überschreitung der Prüfwerte für Chromgesamt ist der Anteil an ChromVI zu messen und anhand der Prüfwerte für Chrom VI zu bewerten.
+
+Der Boden ist auf alle PAK₁₆ hin zu untersuchen. Die Prüfwerte beziehen sich auf den Gehalt an Benzo(a)pyren im Boden. Benzo(a)pyren repräsentiert dabei die Wirkung typischer PAK-Gemische auf ehemaligen Kokereien, ehemaligen Gaswerksgeländen und ehemaligen Teermischwerken/-ölläger. Weicht das PAK-Muster oder der Anteil von Benzo(a)pyren an der Summe der Toxizitätsäquivalente im zu bewertenden Einzelfall deutlich von diesen typischen PAK-Gemischen ab, so ist dies bei der Anwendung der Prüfwerte zu berücksichtigen. Liegen die siedlungsbedingten Hintergrundwerte oberhalb der Prüfwerte für Benzo(a)pyren, ist dies bei der Bewertung der Untersuchungsergebnisse gemäß § 15 zu berücksichtigen.
+
+Toxizitätsäquivalente, berechnet unter Verwendung der Toxizitätsäquivalenzfaktoren (WHO-TEF) von 2005.
+
+Summe der Dioxine (polychlorierte Dibenzo-para-dioxine (PCDD) und polychlorierte Dibenzofurane (PCDF)) und dioxinähnlichen polychlorierten Biphenyle (dl-PCB) nach der DIN EN 16190:2019-10.
+
+Bei Böden mit zeitweise reduzierenden Verhältnissen gilt ein Prüfwert von 50 mg/kg.
+
+Auf Flächen mit Brotweizenanbau oder Gemüseanbau gilt ein Maßnahmenwert von 0,04 mg/kg; ansonsten gilt ein Maßnahmenwert von 0,1 mg/kg.
+
+Bei Flächen mit pH-Werten unter pH 5 gilt ein Maßnahmenwert von 15 mg/kg.
+
+Bei Grünlandnutzung durch Schafe gilt ein Maßnahmenwert von 200 mg/kg.
+
+Summe der Dioxine, Furane (PCDD/F): polychlorierte Dibenzo-para-dioxine (PCDD) und polychlorierte Dibenzofurane (PCDF)) ausgedrückt in WHO-TEQ (2005).
+
+### Anlage 3 — (zu § 6 Absatz 11 Satz 1, § 15 Absatz 1 Satz 2, § 19 Absatz 9, § 20 Absatz 1 Satz 3 und 4, § 24 Absatz 2 und 4 bis 10) Untersuchungsverfahren
+
+(Fundstelle: BGBl. I 2021, 2740 - 2745)
+
+Tabelle 1: Verfahren zur Bestimmung der physikalisch-chemischen Eigenschaften
+
+| Eigenschaft | Methode | Norm |
+| --- | --- | --- |
+| Bestimmung der Trockenmasse | feldfrische oder luftgetrocknete Bodenproben | DIN EN 14346:2007-03 Verfahren A |
+| DIN EN 15934:2012-11 |  |  |
+| Organischer Kohlenstoff und Gesamtkohlenstoff nach trockener Verbrennung | luftgetrocknete Bodenproben | DIN EN 15936:2012-11 DIN 19539:2016-12 |
+| Organischer Kohlenstoff (TOC 400) nach trockener Verbrennung bis 400 °C | luftgetrocknete Bodenproben | DIN 19539:2016-12 |
+| pH-Wert (CaCl₂) | Suspension der feldfrischen oder luftgetrockneten Bodenprobe in CaCl₂-Lösung; Konzentration (CaCl₂): 0,01 mol/l | DIN EN 15933:2012-11 |
+| Bodenart | Fingerprobe im Gelände | Bodenkundliche Kartieranleitung, 5. Auflage Hannover 2009 (KA 5); Arbeitshilfe für die Bodenansprache im vor- und nachsorgenden Bodenschutz, Hannover 2009; DIN ISO 11277:2002-08 |
+| Korngrößenverteilung/Bodenart | Siebung, Dispergierung, Pipett-Analyse | DIN ISO 11277:2002-08 |
+| Siebung, Dispergierung, Aräometermethode | DIN ISO 11277:2002-08 DIN EN ISO 17892-4:2017-04 |  |
+| Rohdichte | Trocknung einer volumengerecht entnommenen Bodenprobe bei 105 °C, rückwiegen | DIN EN ISO 11272:2017-07 |
+
+Tabelle 2: Verfahren zur Herstellung von Eluaten mit Wasser
+
+| Verfahren | Verfahrenshinweise | Norm |
+| --- | --- | --- |
+| Anorganische und organische Stoffe |  |  |
+| Elution mit Wasser durch Schüttelverfahren oder Säulenschnellverfahren | Flüssigkeits-Feststoffverhältnis 2:1 | DIN 19528:2009-01 DIN 19529:2015-12 |
+
+Tabelle 3: Nutzungsorientierte Beprobungstiefe bei Untersuchungen zu den Wirkungspfaden Boden-Mensch und Boden-Nutzpflanze
+
+| Wirkungspfad | Nutzungsarten | Beprobungstiefe |
+| --- | --- | --- |
+| Boden-Mensch | Kinderspielflächen, Wohngebiete | 0 – 10 cm 10 – 30 cm |
+| Park- und Freizeitanlagen | 0 – 10 cm |  |
+| Industrie- und Gewerbegrundstücke | 0 – 10 cm |  |
+| Boden-Nutzpflanze | Ackerflächen, Nutzgärten | 0 – 30 cm 30 – 60 cm |
+| Grünlandflächen | 0 – 10 cm 10 – 30 cm |  |
+
+Tabelle 4: Verfahren zur Bestimmung anorganischer Stoffgehalte
+
+| Stoff | Methode | Norm |
+| --- | --- | --- |
+| Antimon, Arsen, Blei, Cadmium, Chromgesamt, Kobalt, Kupfer, Nickel, Molybdän, Selen, Thallium, Vanadium, Zink | ICP-Atomemissionsspektrometrie (ICP-AES/ICP-OES) | DIN ISO 22036:2009-06 |
+| induktiv gekoppelte Plasma-Atom-Emissionsspektrometrie (ICP-OES) | DIN EN ISO 11885:2009-09 DIN EN 16170:2017-01 |  |
+| ICP-Massenspektrometrie (ICP-MS) möglich, Berücksichtigung von spektralen Störungen bei hohen Matrixkonzentrationen erforderlich | DIN EN 16171:2017-01 DIN EN ISO 17294-2:2017-01 |  |
+| Arsen | ICP-AES/ICP-OES | DIN ISO 22036:2009-06 |
+| ICP-MS | DIN EN ISO 17294-2:2017-01 |  |
+| Hydrid-Atom-absorptionsspektrometrie (Hydrid-AAS) | E DIN ISO 17378-2:2017-01 DIN ISO 20280:2010-05 |  |
+| Quecksilber | AAS-Kaltdampftechnik; bei der Probenvorbehandlung darf die Trocknungstemperatur 40 ºC nicht überschreiten | DIN EN ISO 15586:2004-02 |
+| ICP-MS | DIN EN ISO 17294-2:2017-01 |  |
+| ChromVI | alkalisches Heiß-Extraktionsverfahren mit Natronlauge (0,5 mol/l)/Na₂CO₃-Lösung (0,28 mol/l) | DIN EN 15192:2007-02 |
+| Cyanide | Verfahren mittels kontinuierlicher Durchflussanalyse | DIN EN ISO 17380:2013-10 |
+
+Tabelle 5: Verfahren zur Bestimmung organischer Stoffgehalte
+
+| Stoff | Methode | Norm |
+| --- | --- | --- |
+| PAK₁₆ Benzo(a)pyren | Extraktion mit Aceton, Zugeben von Petrolether, Entfernen des Acetons, chromatographische Reinigung des Petroletherextraktes; Quantifizierung mittels GC-MS oder Aufnahme des Petroletherextraktes in Acetonitril; Quantifizierung mittels HPLC mit UV/DAD bzw. FLD | DIN ISO 18287:2006-05 DIN EN 16181:2019-08 |
+| Hexachlorbenzol | Extraktion mit Aceton/ Cyclohexan-Gemisch oder Aceton/Petrolether, ggf. chromatographische Reinigung nach Entfernen des Acetons; Quantifizierung mittels GC-ECD oder GC-MS | DIN ISO 10382:2003-05 |
+| Pentachlorphenol | Soxhlet-Extraktion mit Heptan oder Aceton/ Heptan (50:50); Derivatisierung mit Essigsäureanhydrid; Quantifizierung mittels GC-ECD oder GC-MS | DIN ISO 14154:2005-12 |
+| Aldrin, DDT, Hexachlorcyclohexan (HCH-Gemisch oder β-HCH) | Extraktion mit Aceton/ Cyclohexan-Gemisch oder Aceton/Petrolether, ggf. chromatographische Reinigung nach Entfernen des Acetons; Quantifizierung mittels GC-ECD oder GC-MS | DIN ISO 10382:2003-05 |
+| PCB₆ | Extraktion mit Aceton/ Cyclohexan-Gemisch oder Aceton/Petrolether, ggf. chromatographische Reinigung nach Entfernen des Acetons; Quantifizierung mittels GC-ECD oder GC-MS | DIN ISO 10382:2003-05 DIN EN 16167:2019-06 |
+| PCDD/F, dl-PCB | Soxhlet-Extraktion der Proben mit Toluol, chromatographische Reinigung; Quantifizierung mittels HR GC-MS | DIN 38414-24:2000-10 DIN EN 16190:2019-10 |
+| 2,4-Dinitrotoluol, 2,6-Dinitrotoluol, 2,2', 4,4', 6,6'-Hexanitrodiphenylamin (Hexyl), 1,3,5-Trinitro-hexahydro-1,3,5-triazin (Hexogen), Nitropenta, 2,4,6-Trinitrotoluol (TNT) | Extraktion mit Methanol oder Acetonitril und Quantifizierung mittels HPLC mit UV/DAD oder Extraktion mit Methanol, Umlösen in Toluol und Quantifizierung mittels GC-ECD oder GC-MS | DIN ISO 11916-1:2014-11 DIN ISO 11916-2:2014-11 für Hexogen und Hexyl ausschließlich: DIN ISO 11916-1:2014-11 |
+| EOX | Die extrahierbare organisch gebundenen Halogene werden nach Gefriertrocknung und Extraktion mit z. B. Hexan erfasst und im Sauerstoffstrom verbrannt. Die Temperatur im Verbrennungsraum während der gesamten Analysenzeit muss mindestens 950 °C betragen (Gerät, z. B. Microcoulometer) | DIN 38414-17:2017-01 |
+
+Tabelle 6: Verfahren zur Bestimmung der Konzentration anorganischer Stoffe
+
+| Stoff | Methode | Norm |
+| --- | --- | --- |
+| Antimon, Arsen, Barium, Blei, Bor, Cadmium, Chrom gesamt, Kobalt, Kupfer, Molybdän, Nickel, Selen, Thallium, Vanadium, Zink | ICP-AES/ICP-OES | DIN ISO 22036:2009-06 |
+| ICP-MS möglich | DIN EN ISO 17294-2:2017-01 |  |
+| Arsen, Antimon | AAS-Graphitrohr | DIN EN ISO 15586:2004-02 |
+| ICP-AES/ICP-OES | DIN ISO 22036:2009-06 |  |
+| ICP-MS | DIN EN ISO 17294-2:2017-01 |  |
+| ChromVI | Trennung und Bestimmung analog der Behandlung der Extraktionslösung | DIN EN 15192:2007-02 |
+| Quecksilber | AAS | DIN EN 16175-1:2016-12 DIN EN ISO 12846:2012-08 |
+| ICP-MS | DIN EN ISO 17294-2:2017-01 |  |
+| Atomfluoreszenzspektrometrie (AFS) | DIN EN 16175-2:2016-12 DIN EN ISO 17852:2008-04 |  |
+| Selen | ICP-AES/ICP-OES | DIN ISO 22036:2009-06 |
+| ICP-MS | DIN EN ISO 17294-2:2017-01 |  |
+| Cyanidegesamt | Spektralphotometrie | DIN 38405-13:2011-04 DIN EN ISO 14403-1:2012-10 DIN EN ISO 14403-2:2012-10 |
+| Cyanideleicht freisetzbar | Spektralphotometrie | DIN 38405-13:2011-04 DIN EN ISO 14403-1:2012-10 DIN EN ISO 14403-2:2012-10 |
+| Fluorid, Sulfat | Fluoridsensitive Elektrode | DIN 38405-4:1985-07 |
+| Ionenchromatographie | DIN EN ISO 10304-1:2009-07 |  |
+
+Tabelle 7: Verfahren zur Bestimmung der Konzentration organischer Stoffe
+
+| Stoff | Methode | Norm |
+| --- | --- | --- |
+| BTEX | GC-FID (Matrixbelastung beachten), HS-GC-MS | DIN 38407-43:2014-10 |
+| Purge und Trap-Anreicherung und thermischer Desorption | DIN EN ISO 15680:2004-04 |  |
+| Anthracen | HPLC-F, GC-MS | DIN EN ISO 17993:2004-03 DIN 38407-39:2011-09 |
+| Benzo(a)pyren | HPLC-F, GC-MS | DIN EN ISO 17993:2004-03 DIN 38407-39:2011-09 |
+| Benzol | HS-GC-MS, HS-SPME GC-MS | DIN 38407-43:2014-10 DIN EN ISO 17943:2016-10 |
+| Summe Chlorbenzole | GC-MS | DIN 38407-37:2013-11 |
+| Chlorethen (Vinylchlorid) | HS-SPME GC-MS | DIN EN ISO 17943:2016-10 |
+| Summe Chlorphenole | GC-ECD, GC-MS | DIN EN 12673:1999-05 |
+| Pentachlorphenol | GC-ECD, GC-MS | DIN EN 12673:1999-05 |
+| Hexachlorbenzol (HCB) | GC-MS | DIN 38407-37:2013-11 |
+| Summe Kohlenwasserstoffe | Extraktion mit Petrolether, gaschromatographische Quantifizierung | DIN EN ISO 9377-2:2001-07 |
+| LHKW | GC-MS GC HS-SPME GC-MS | DIN 38407-43:2014-10 DIN EN ISO 10301:1997-08 DIN EN ISO 17943:2016-10 |
+| Methyl-tertiär-butylether (MTBE) | GC-MS, HS-SPME GC-MS | DIN 38407-43:2014-10 DIN EN ISO 17943:2016-10 |
+| Naphthalin und Methylnaphthaline | GC-MS Purge und Trap-Anreicherung und thermischer Desorption GC-MS HS-SPME GC-MS | DIN 38407-39:2011-09 DIN EN ISO 15680:2004-04 DIN 38407-43:2014-10 DIN EN ISO 17943:2016-10 |
+| Summe Nonylphenol (= 4‑Nonylphenol, verzweigt, und Nonylphenol-Isomere) | GC-MS | DIN EN ISO 18857-1:2007-02 |
+| Phenole | GC-MS | DIN 38407-27:2012-10 |
+| Summe aus PCB₆ und PCB-118 | GC-MS | DIN 38407-37:2013-11 |
+| PAK₁₆ | HPLC-F, GC-MS | DIN EN ISO 17993:2004-03 DIN 38407-39: 2011-09 |
+| Summe aus Tri- und Tetrachlorethen | GC-MS HS-SPME GC-MS | DIN 38407-43:2014-10 DIN EN ISO 17943:2016-10 |
+| Perfluorbutansäure (PFBA), Perfluoroktansäure (PFOA), Perfluornonansäure (PFNA), Perfluorbutansulfonsäure (PFBS), Perfluorhexansäure (PFHxA), Perfluorhexansulfonsäure (PFHxS), Perfluoroktansulfonsäure (PFOS) | Verfahren mittels Hochleistungs-Flüssigkeitschromatographie und massenspektrometrischer Detektion (HPLC-MS/MS) nach Fest-Flüssig-Extraktion | DIN 38407-42:2011-03 DIN 38414-14:2011-08 |
+| 2,4-Dinitrotoluol, 2,6-Dinitrotoluol, 2,2', 4,4', 6,6'-Hexanitrodiphenylamin (Hexyl), 1,3,5-Trinitro-hexahydro-1,3,5-triazin (Hexogen), Nitropenta, 2,4,6-Trinitrotoluol (TNT) | HPLC mit UV-Detektion | DIN EN ISO 22478:2006-07 |
+
+Tabelle 8: Bodenluft- und Deponiegasuntersuchung
+
+| Stoff | Methode | Norm |
+| --- | --- | --- |
+| BTEX, LHKW, leichtflüchtige aliphatische Kohlenwasserstoffe (Alkane, Cycloalkane und Alkene mit 5 bis 10 C‑ Atomen), MTBE | Messplanung Bodenluft | VDI 3865-1:2005-06 |
+| Probennahmetechnik, Messstellen | VDI 3865-2:1998-01 |  |
+| Anreicherungstechnik | VDI 3865-3:1998-06 |  |
+| Direktmesstechnik | VDI 3865-4:2000-12 |  |
+| CO₂, CH₄, O₂, N₂, H₂S, NH₃ | Messplanung | VDI 3860-4:2012-06 |
+| Bestimmung der Haupt- und Spurenkomponenten | VDI 3860-2:2019-05 |  |
+| Diffuse CH₄-Ausgasung; oberflächennahe CH₄-Bestimmung | VDI 3860-3:2017-11 |  |
+
+Kontaktbereich für orale und dermale Schadstoffaufnahme, zusätzlich 0 – 2 cm bei Relevanz des inhalativen Aufnahmepfades.
+
+30 cm durchschnittliche Mächtigkeit aufgebrachter Bodenschichten, zugleich von Kindern erreichbare Tiefe.
+
+Bei abweichender Mächtigkeit des Bearbeitungshorizontes bis zur Untergrenze des Bearbeitungshorizontes.
+
+Bei abweichender Mächtigkeit des Hauptwurzelbereiches bis zur Untergrenze des Hauptwurzelbereiches.
+
+BTEX: Summe Benzol, Toluol, Ethylbenzol und Xylole.
+
+Summe der Kohlenwasserstoffe, die zwischen n-Dekan (C 10) und n-Tetracontan (C 40) von der gaschromatographischen Säule eluieren.
+
+LHKW, gesamt: Leichtflüchtige Halogenkohlenwasserstoffe, d. h. Summe der halogenierten C1- und C2-Kohlenwasserstoffe; einschließlich Trihalogenmethane.
 
 > Tabelle 6 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Atomfluoreszenz-spektrometrie" durch das Wort "Atomfluoreszenzspektrometrie" ersetzt.
 
-### Anlage 4 — (zu § 27 Absatz 1 Satz 1)
+### Anlage 4 — (zu § 27 Absatz 1 Satz 1) Technische Regeln und Normen
+
+(Fundstelle: BGBl. I 2021, 2746 - 2750)
 
 DIN 18300:2019-09
 
@@ -792,6 +1251,8 @@ Boden, behandelter Bioabfall und Schlamm – Bestimmung von Dioxinen und Furanen
 
 DIN EN ISO 5667-3:2019-07
 
+Wasserbeschaffenheit – Probenahme – Teil 3: Konservierung und Handhabung von Wasserproben (ISO 5667-3:2018); Deutsche Fassung EN ISO 5667-3:2018
+
 DIN EN ISO 9377-2:2001-07
 
 Wasserbeschaffenheit – Bestimmung des Kohlenwasserstoff-Index – Teil 2: Verfahren nach Lösemittelextraktion und Gaschromatographie (ISO 9377-2:2000); Deutsche Fassung EN ISO 9377-2:2000
@@ -877,6 +1338,8 @@ DIN EN ISO 22478:2006-07
 Wasserbeschaffenheit – Bestimmung ausgewählter Explosivstoffe und verwandter Verbindungen – Verfahren mittels Hochleistungs-Flüssigkeitschromatographie (HPLC) mit UV-Detektion (ISO 22478:2006); Deutsche Fassung EN ISO 22478:2006
 
 DIN ISO 10381-1:2003-08
+
+Bodenbeschaffenheit – Probenahme – Teil 1: Anleitung zur Aufstellung von Probenahmeprogrammen (ISO 10381-1:2002)
 
 DIN ISO 10381-2:2003-08
 

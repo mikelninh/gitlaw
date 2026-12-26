@@ -1,6 +1,4 @@
-# Verordnung zur Durchführung des Bundesdisziplinargesetzes bei der
-Bundesanstalt für Finanzdienstleistungsaufsicht im Geschäftsbereich des
-Bundesministeriums der Finanzen
+# Verordnung zur Durchführung des Bundesdisziplinargesetzes bei der Bundesanstalt für Finanzdienstleistungsaufsicht im Geschäftsbereich des Bundesministeriums der Finanzen
 
 **Abkürzung:** BDGBAFinDV
 **Ausfertigungsdatum:** 2003-03-03

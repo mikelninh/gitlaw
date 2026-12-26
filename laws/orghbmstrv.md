@@ -1,7 +1,4 @@
-# Verordnung über das Berufsbild und über die
-Prüfungsanforderungen im praktischen und im
-fachtheoretischen Teil der Meisterprüfung für das
-Orgel- und Harmoniumbauer-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Orgel- und Harmoniumbauer-Handwerk
 
 **Abkürzung:** OrgHbMstrV
 **Ausfertigungsdatum:** 1997-07-23
@@ -77,11 +74,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 26. Pflegen und Instandhalten der berufsbezogenen Werkzeuge, Geräte und Maschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den
-Teilen I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen
-Prüfung (Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -125,20 +120,59 @@ Prüfung (Teil I)
 
 (2) In der Arbeitsprobe sind die wichtigsten Fertigkeiten und Kenntnisse zu prüfen, die in der Meisterprüfungsarbeit nicht oder nur unzureichend nachgewiesen werden konnten.
 
-### § 5 — Prüfung der fachtheoretischen Kenntnisse
-(Teil II)
+### § 5 — Prüfung der fachtheoretischen Kenntnisse (Teil II)
 
 (1) In Teil II sind Kenntnisse in den folgenden fünf Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik:a)Hebel-, Winkel-, Übersetzungs- und Kräfteberechnungen, b)Berechnung von Windanlagen, Ventilen und Windsteuerungen sowie Windverbrauchsberechnungen, c)Berechnung von elektrischen Widerständen, Strömen, Spannungen und Leistungen, d)statische Berechnungen, insbesondere von Gewichtsverteilung und Lastpunkten, e)Mensuration, f)Schallberechnungen, g)Flächen-, Volumen- und Körperberechnungen, insbesondere Abwicklungen; Hebel-, Winkel-, Übersetzungs- und Kräfteberechnungen, Berechnung von Windanlagen, Ventilen und Windsteuerungen sowie Windverbrauchsberechnungen, Berechnung von elektrischen Widerständen, Strömen, Spannungen und Leistungen, statische Berechnungen, insbesondere von Gewichtsverteilung und Lastpunkten, Mensuration, Schallberechnungen, Flächen-, Volumen- und Körperberechnungen, insbesondere Abwicklungen;
+1. Technische Mathematik:
 
-2. Fachtechnologie:a)Dispositionen, Mensuren und Intonation, b)Funktionsweisen und Bearbeitung von berufsbezogenen Instrumententeilen, c)Konstruktion und Zusammenbau, d)Restaurierung von Orgeln und Harmonien, e)berufsbezogene Physik, insbesondere Mechanik, Pneumatik, Elektrik, Akustik und Statik, f)berufsbezogene Bestimmungen und Normen sowie berufsbezogene Vorschriften des Umwelt- und des Denkmalschutzes, g)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; Dispositionen, Mensuren und Intonation, Funktionsweisen und Bearbeitung von berufsbezogenen Instrumententeilen, Konstruktion und Zusammenbau, Restaurierung von Orgeln und Harmonien, berufsbezogene Physik, insbesondere Mechanik, Pneumatik, Elektrik, Akustik und Statik, berufsbezogene Bestimmungen und Normen sowie berufsbezogene Vorschriften des Umwelt- und des Denkmalschutzes, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+a) Hebel-, Winkel-, Übersetzungs- und Kräfteberechnungen,
 
-3. Werkstoffkunde: Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Werk- und Hilfsstoffe;
+b) Berechnung von Windanlagen, Ventilen und Windsteuerungen sowie Windverbrauchsberechnungen,
 
-4. Bau- und Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:a)Baukunde, insbesondere Denkmalpflege, b)Stilkunde, c)Musik- und Musikinstrumentengeschichte, d)Musiktheorie; Baukunde, insbesondere Denkmalpflege, Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie;
+c) Berechnung von elektrischen Widerständen, Strömen, Spannungen und Leistungen,
 
-5. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
+d) statische Berechnungen, insbesondere von Gewichtsverteilung und Lastpunkten,
+
+e) Mensuration,
+
+f) Schallberechnungen,
+
+g) Flächen-, Volumen- und Körperberechnungen, insbesondere Abwicklungen;
+
+2. Fachtechnologie:
+
+a) Dispositionen, Mensuren und Intonation,
+
+b) Funktionsweisen und Bearbeitung von berufsbezogenen Instrumententeilen,
+
+c) Konstruktion und Zusammenbau,
+
+d) Restaurierung von Orgeln und Harmonien,
+
+e) berufsbezogene Physik, insbesondere Mechanik, Pneumatik, Elektrik, Akustik und Statik,
+
+f) berufsbezogene Bestimmungen und Normen sowie berufsbezogene Vorschriften des Umwelt- und des Denkmalschutzes,
+
+g) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+3. Werkstoffkunde:
+
+Arten, Eigenschaften, Bezeichnungen, Verwendung, Verarbeitung, Lagerung und Entsorgung der berufsbezogenen Werk- und Hilfsstoffe;
+
+4. Bau- und Stilkunde, Musik- und Musikinstrumentengeschichte, Musiktheorie:
+
+a) Baukunde, insbesondere Denkmalpflege,
+
+b) Stilkunde,
+
+c) Musik- und Musikinstrumentengeschichte,
+
+d) Musiktheorie;
+
+5. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

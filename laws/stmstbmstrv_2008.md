@@ -32,6 +32,8 @@ Die Meisterprüfung im zulassungspflichtigen Steinmetz- und Steinbildhauer-Handw
 
 3. die Ausbildung durchzuführen und
 
+seine berufliche Handlungskompetenz eigenverantwortlich umzusetzen und an neue Bedarfslagen in diesen Bereichen anzupassen.
+
 (2) Im Steinmetz- und Steinbildhauer-Handwerk sind zum Zwecke der Meisterprüfung folgende Fertigkeiten und Kenntnisse als ganzheitliche Qualifikationen zu berücksichtigen:
 
 1. Kundenwünsche ermitteln, Kunden beraten, Serviceleistungen anbieten, Auftragsverhandlungen führen und Auftragsziele festlegen, Leistungen kalkulieren und Angebote erstellen, Verträge schließen,
@@ -80,9 +82,23 @@ Der Teil I der Meisterprüfung umfasst folgende Prüfungsbereiche:
 
 (3) Als Meisterprüfungsprojekt ist eine Steinmetzarbeit nach Nummer 1 oder eine Steinbildhauerarbeit nach Nummer 2 zu entwerfen, zu planen und zu kalkulieren. Auf dieser Grundlage ist
 
-1. als Steinmetzarbeit ein profiliertes oberflächenbearbeitetes Werkstück oder ein Bauteil aus Naturstein manuell oder maschinengestützt herzustellen oder ein mehrteiliges profiliertes historisches Bauteil unter Beachtung der Oberflächenanforderungen zu restaurieren oder zu rekonstruieren oder ein Belag aus Naturstein oder künstlichem Stein unter konstruktiven und gestalterischen Anforderungen herzustellen und zu verlegen;
+1. als Steinmetzarbeit
 
-2. als Steinbildhauerarbeit ein Bildhauerstück manuell oder maschinengestützt herzustellen, zu restaurieren oder zu rekonstruieren.
+ein profiliertes oberflächenbearbeitetes Werkstück oder ein Bauteil aus Naturstein manuell oder maschinengestützt herzustellen
+
+oder
+
+ein mehrteiliges profiliertes historisches Bauteil unter Beachtung der Oberflächenanforderungen zu restaurieren oder zu rekonstruieren
+
+oder
+
+ein Belag aus Naturstein oder künstlichem Stein unter konstruktiven und gestalterischen Anforderungen herzustellen und zu verlegen;
+
+2. als Steinbildhauerarbeit
+
+ein Bildhauerstück manuell oder maschinengestützt herzustellen, zu restaurieren oder zu rekonstruieren.
+
+Die durchgeführten Arbeiten sind zu dokumentieren.
 
 (4) Die Entwurfs-, Planungs-, Kalkulations- und Dokumentationsarbeiten werden mit 40 Prozent, die Durchführungsarbeiten mit 60 Prozent gewichtet.
 
@@ -126,11 +142,67 @@ Nach Durchführung des Meisterprüfungsprojekts ist hierüber das Fachgespräch 
 
 (2) In jedem der folgenden Handlungsfelder ist mindestens eine Aufgabe zu bearbeiten, die fallorientiert sein muss:
 
-1. Natursteintechnik und -gestaltung Der Prüfling soll nachweisen, dass er in der Lage ist, natursteinbezogene Aufgaben unter Berücksichtigung gestalterischer, wirtschaftlicher und ökologischer Aspekte in einem Steinmetz- und Steinbildhauerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)Entwürfe von Natur- und Kunststeinerzeugnissen unter besonderer Berücksichtigung der Fundamentierungs- und Fügetechniken, statischer, stilkundlicher, heraldischer und kunstgeschichtlicher Aspekte, der historischen und zeitgemäßen Schrift- und Farbgestaltung sowie der Ornamentik erarbeiten, bewerten und korrigieren,b)Skizzen, Zeichnungen, Konstruktionsunterlagen, Stücklisten, Verlege- und Versetzpläne erstellen, bewerten und korrigieren,c)Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen sowie historischen Baustoffen, insbesondere nach gesteinskundlichen, bauphysikalischen und bauchemischen Kriterien beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen,d)Methoden der Konstruktion, Fertigung, Restaurierung, Hydrophobierung, Reinigung, Konservierung, Verfestigung und des Versetzens von Werkstücken und Bauteilen aus Naturstein und künstlichem Stein unter Berücksichtigung historischer und zeitgemäßer Techniken bestimmen und begründen,e)Standsicherheit, insbesondere für Grabmalanlagen, planen, bemessen und beurteilen,f)Naturwerksteinkonstruktionen planen, bewerten und korrigieren sowie Bekleidungen und Beläge aus natürlichen und künstlichen Steinen entwerfen und berechnen,g)Montagetechniken einschließlich Fügeverfahren zur Verbindung von Natur- und Kunststeinerzeugnissen beschreiben, Verwendungszwecken zuordnen und Zuordnung begründen,h)Verfahren zur Oberflächenbehandlung sowie Konservierung von natürlichen und künstlichen Steinen beschreiben und Verwendungszwecken zuordnen; Entwürfe von Natur- und Kunststeinerzeugnissen unter besonderer Berücksichtigung der Fundamentierungs- und Fügetechniken, statischer, stilkundlicher, heraldischer und kunstgeschichtlicher Aspekte, der historischen und zeitgemäßen Schrift- und Farbgestaltung sowie der Ornamentik erarbeiten, bewerten und korrigieren, Skizzen, Zeichnungen, Konstruktionsunterlagen, Stücklisten, Verlege- und Versetzpläne erstellen, bewerten und korrigieren, Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen sowie historischen Baustoffen, insbesondere nach gesteinskundlichen, bauphysikalischen und bauchemischen Kriterien beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen, Methoden der Konstruktion, Fertigung, Restaurierung, Hydrophobierung, Reinigung, Konservierung, Verfestigung und des Versetzens von Werkstücken und Bauteilen aus Naturstein und künstlichem Stein unter Berücksichtigung historischer und zeitgemäßer Techniken bestimmen und begründen, Standsicherheit, insbesondere für Grabmalanlagen, planen, bemessen und beurteilen, Naturwerksteinkonstruktionen planen, bewerten und korrigieren sowie Bekleidungen und Beläge aus natürlichen und künstlichen Steinen entwerfen und berechnen, Montagetechniken einschließlich Fügeverfahren zur Verbindung von Natur- und Kunststeinerzeugnissen beschreiben, Verwendungszwecken zuordnen und Zuordnung begründen, Verfahren zur Oberflächenbehandlung sowie Konservierung von natürlichen und künstlichen Steinen beschreiben und Verwendungszwecken zuordnen;
+1. Natursteintechnik und -gestaltung
 
-2. Auftragsabwicklung Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden: a)Möglichkeiten der Auftragsbeschaffung darstellen,b)Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,c)Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Konstruktions-, Fertigungs-, Verlege- und Montagetechniken, gestalterischer Aspekte sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,d)berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung und Instandhaltung beurteilen,e)Arbeitspläne erstellen sowie vorgegebene Arbeitspläne bewerten und korrigieren,f)auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,g)Unteraufträge vergeben und kontrollieren,h)Schadensaufnahme an Werkstücken und Bauwerken darstellen, Instandsetzungsmethoden vorschlagen, die erforderliche Abwicklung festlegen und begründen,i)Mengen ermitteln und berechnen, Nachkalkulation durchführen; Möglichkeiten der Auftragsbeschaffung darstellen, Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen, Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Konstruktions-, Fertigungs-, Verlege- und Montagetechniken, gestalterischer Aspekte sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen, berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung und Instandhaltung beurteilen, Arbeitspläne erstellen sowie vorgegebene Arbeitspläne bewerten und korrigieren, auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen, Unteraufträge vergeben und kontrollieren, Schadensaufnahme an Werkstücken und Bauwerken darstellen, Instandsetzungsmethoden vorschlagen, die erforderliche Abwicklung festlegen und begründen, Mengen ermitteln und berechnen, Nachkalkulation durchführen;
+Der Prüfling soll nachweisen, dass er in der Lage ist, natursteinbezogene Aufgaben unter Berücksichtigung gestalterischer, wirtschaftlicher und ökologischer Aspekte in einem Steinmetz- und Steinbildhauerbetrieb zu bearbeiten. Dabei soll er berufsbezogene Sachverhalte analysieren und bewerten. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
 
-3. Betriebsführung und Betriebsorganisation Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden: a)betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,b)betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,c)Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,d)betriebliches Qualitätsmanagement planen und darstellen,e)personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,f)betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,g)Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,h)Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen. betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen, betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln, Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten, betriebliches Qualitätsmanagement planen und darstellen, personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen, betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen, Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen, Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
+a) Entwürfe von Natur- und Kunststeinerzeugnissen unter besonderer Berücksichtigung der Fundamentierungs- und Fügetechniken, statischer, stilkundlicher, heraldischer und kunstgeschichtlicher Aspekte, der historischen und zeitgemäßen Schrift- und Farbgestaltung sowie der Ornamentik erarbeiten, bewerten und korrigieren,
+
+b) Skizzen, Zeichnungen, Konstruktionsunterlagen, Stücklisten, Verlege- und Versetzpläne erstellen, bewerten und korrigieren,
+
+c) Arten und Eigenschaften von Werk-, Hilfs- und Betriebsstoffen sowie historischen Baustoffen, insbesondere nach gesteinskundlichen, bauphysikalischen und bauchemischen Kriterien beurteilen, Verwendungszwecken zuordnen und Zuordnung begründen,
+
+d) Methoden der Konstruktion, Fertigung, Restaurierung, Hydrophobierung, Reinigung, Konservierung, Verfestigung und des Versetzens von Werkstücken und Bauteilen aus Naturstein und künstlichem Stein unter Berücksichtigung historischer und zeitgemäßer Techniken bestimmen und begründen,
+
+e) Standsicherheit, insbesondere für Grabmalanlagen, planen, bemessen und beurteilen,
+
+f) Naturwerksteinkonstruktionen planen, bewerten und korrigieren sowie Bekleidungen und Beläge aus natürlichen und künstlichen Steinen entwerfen und berechnen,
+
+g) Montagetechniken einschließlich Fügeverfahren zur Verbindung von Natur- und Kunststeinerzeugnissen beschreiben, Verwendungszwecken zuordnen und Zuordnung begründen,
+
+h) Verfahren zur Oberflächenbehandlung sowie Konservierung von natürlichen und künstlichen Steinen beschreiben und Verwendungszwecken zuordnen;
+
+2. Auftragsabwicklung
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Auftragsabwicklungsprozesse, auch unter Anwendung branchenüblicher Software, erfolgs-, kunden- und qualitätsorientiert zu planen, deren Durchführung zu kontrollieren und sie abzuschließen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis i aufgeführten Qualifikationen verknüpft werden:
+
+a) Möglichkeiten der Auftragsbeschaffung darstellen,
+
+b) Angebotsunterlagen erstellen und Angebote auswerten, Angebotskalkulation durchführen,
+
+c) Methoden und Verfahren der Arbeitsplanung und -organisation unter Berücksichtigung der Konstruktions-, Fertigungs-, Verlege- und Montagetechniken, gestalterischer Aspekte sowie des Einsatzes von Personal, Material und Geräten bewerten, dabei qualitätssichernde Aspekte darstellen sowie Schnittstellen zwischen Arbeitsbereichen berücksichtigen,
+
+d) berufsbezogene rechtliche Vorschriften und technische Normen sowie anerkannte Regeln der Technik anwenden, insbesondere Haftung bei der Fertigung und Instandhaltung beurteilen,
+
+e) Arbeitspläne erstellen sowie vorgegebene Arbeitspläne bewerten und korrigieren,
+
+f) auftragsbezogenen Einsatz von Material, Werkstoffen, Maschinen und Geräten bestimmen und begründen,
+
+g) Unteraufträge vergeben und kontrollieren,
+
+h) Schadensaufnahme an Werkstücken und Bauwerken darstellen, Instandsetzungsmethoden vorschlagen, die erforderliche Abwicklung festlegen und begründen,
+
+i) Mengen ermitteln und berechnen, Nachkalkulation durchführen;
+
+3. Betriebsführung und Betriebsorganisation
+
+Der Prüfling soll nachweisen, dass er in der Lage ist, Aufgaben der Betriebsführung und Betriebsorganisation unter Berücksichtigung der rechtlichen Vorschriften, auch unter Anwendung von Informations- und Kommunikationssystemen, wahrzunehmen. Bei der jeweiligen Aufgabenstellung sollen mehrere der unter den Buchstaben a bis h aufgeführten Qualifikationen verknüpft werden:
+
+a) betriebliche Kosten ermitteln, dabei betriebswirtschaftliche Zusammenhänge berücksichtigen,
+
+b) betriebliche Kostenstrukturen überprüfen; betriebliche Kennzahlen ermitteln,
+
+c) Marketingmaßnahmen zur Kundenpflege und zur Gewinnung neuer Kunden vor dem Hintergrund technischer und wirtschaftlicher Entwicklungen erarbeiten,
+
+d) betriebliches Qualitätsmanagement planen und darstellen,
+
+e) personalwirtschaftliche Aufgaben darstellen; den Zusammenhang zwischen Personalverwaltung sowie Personalführung und -entwicklung aufzeigen,
+
+f) betriebsspezifische Maßnahmen zur Einhaltung der arbeitsschutzrechtlichen Bestimmungen und des Umweltschutzes entwickeln; Gefahrenpotenziale beurteilen und Maßnahmen zur Gefahrenvermeidung und -beseitigung festlegen,
+
+g) Betriebs- und Lagerausstattung sowie logistische Prozesse planen und darstellen,
+
+h) Chancen und Risiken betrieblicher Kooperation darstellen und beurteilen.
 
 (3) Die Prüfung in Teil II ist schriftlich durchzuführen. Sie soll in jedem Handlungsfeld nicht länger als drei Stunden dauern. Eine Prüfungsdauer von sechs Stunden täglich darf nicht überschritten werden.
 

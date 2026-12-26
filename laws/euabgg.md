@@ -42,11 +42,9 @@ Die Indemnität und Immunität der Mitglieder des Europäischen Parlaments besti
 
 Die Mitglieder des Europäischen Parlaments sind berechtigt, über Personen, die ihnen in ihrer Eigenschaft als Mitglieder oder denen sie in dieser Eigenschaft Tatsachen anvertraut haben, sowie über diese Tatsachen selbst das Zeugnis zu verweigern. Soweit dieses Zeugnisverweigerungsrecht reicht, ist die Beschlagnahme von Schriftstücken unzulässig.
 
-## Zweiter Abschnitt: Unvereinbarkeiten, Angehörige
-des öffentlichen Dienstes
+## Zweiter Abschnitt: Unvereinbarkeiten, Angehörige des öffentlichen Dienstes
 
-### § 7 — Unvereinbarkeit von Ämtern, Funktionen und Mandaten mit der
-Mitgliedschaft im Europäischen Parlament
+### § 7 — Unvereinbarkeit von Ämtern, Funktionen und Mandaten mit der Mitgliedschaft im Europäischen Parlament
 
 Die in § 22 Abs. 2 Nr. 7 bis 15 des Europawahlgesetzes aufgeführten Ämter, Funktionen und Mandate sind mit der Mitgliedschaft im Europäischen Parlament unvereinbar. Ihr Inhaber erwirbt die Mitgliedschaft im Europäischen Parlament nach seiner Wahl nur, wenn er spätestens bis zur Eröffnung der ersten Sitzung des Europäischen Parlaments nach der Wahl oder in den Fällen des § 21 Abs. 2 des Europawahlgesetzes bis zur Annahmeerklärung gegenüber dem Bundeswahlleiter aus diesem Amt, dieser Funktion oder diesem Mandat ausscheidet.
 
@@ -58,9 +56,7 @@ Die in § 22 Abs. 2 Nr. 7 bis 15 des Europawahlgesetzes aufgeführten Ämter, Fu
 
 (3) Die §§ 5 bis 9 und 36 Abs. 1 und 2 des Abgeordnetengesetzes, § 36 Abs. 2 des Deutschen Richtergesetzes, § 25 des Soldatengesetzes, soweit er die Wahl zum Deutschen Bundestag betrifft, und die auf Grund des § 10 des Abgeordnetengesetzes erlassenen Gesetze sind entsprechend anzuwenden.
 
-## Dritter Abschnitt: Leistungen an die Mitglieder
-des Europäischen Parlaments, an ehemalige Mitglieder und ihre
-Hinterbliebenen
+## Dritter Abschnitt: Leistungen an die Mitglieder des Europäischen Parlaments, an ehemalige Mitglieder und ihre Hinterbliebenen
 
 ### § 9 — Entschädigung
 
@@ -84,6 +80,8 @@ Die Vorschriften des Fünften Abschnitts und § 32 Abs. 4 bis 8, §§ 35, 35a, 3
 
 3. § 22 Abs. 2 Nr. 3 des Europawahlgesetzes an die Stelle des § 15 Abs. 2 Nr. 2 des Bundeswahlgesetzes tritt.
 
+Zeiten der Mitgliedschaft im Europäischen Parlament gelten als Zeiten der Mitgliedschaft im Bundestag. Versorgungsansprüche nach diesem Gesetz ruhen neben einer Abgeordnetenentschädigung nach § 11 des Abgeordnetengesetzes. § 29 Abs. 3 bis 9 des Abgeordnetengesetzes findet entsprechende Anwendung.
+
 ### § 11 — Zuschuß zu den Kosten in Krankheits-, Pflege- und Geburtsfällen, Unterstützungen
 
 Die Vorschriften des Sechsten Abschnitts des Abgeordnetengesetzes finden auf vor Inkrafttreten des Abgeordnetenstatuts des Europäischen Parlaments ausgeschiedene Mitglieder des Europäischen Parlaments und ihre Hinterbliebenen Anwendung. § 28 des Abgeordnetengesetzes findet auf Mitglieder des Europäischen Parlaments entsprechende Anwendung.
@@ -98,8 +96,7 @@ Die Vorschriften des Sechsten Abschnitts des Abgeordnetengesetzes finden auf vor
 
 (4) Die Bestimmung des § 31 des Abgeordnetengesetzes findet sinngemäß Anwendung auf Leistungen nach diesem Gesetz.
 
-## Vierter Abschnitt: Anrechnung beim Zusammentreffen
-mehrerer Bezüge aus öffentlichen Kassen
+## Vierter Abschnitt: Anrechnung beim Zusammentreffen mehrerer Bezüge aus öffentlichen Kassen
 
 ### § 13 — Anrechnung
 

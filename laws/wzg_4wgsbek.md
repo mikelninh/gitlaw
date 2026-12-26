@@ -16,3 +16,7 @@
 Der Bundesminister der Justiz
 
 ### (XXXX) — Prüf- und Gewährzeichen der Republik Österreich für Wein
+
+(Inhalt: Nicht darstellbare Abbildung,
+
+Fundstelle: BGBl. I 1984, 1259)

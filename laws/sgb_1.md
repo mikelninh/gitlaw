@@ -2,18 +2,28 @@
 
 **Abkürzung:** SGB 1
 **Ausfertigungsdatum:** 1975-12-11
-**Stand:** Zuletzt geändert durch Art. 62 Abs. 3 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 3 G v. 22.7.2026 I Nr. 223
+**Hinweis:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
 ### Inhaltsübersicht
 
-## Erster Abschnitt: Aufgaben des Sozialgesetzbuchs
-und soziale Rechte
+## Erster Abschnitt: Aufgaben des Sozialgesetzbuchs und soziale Rechte
 
 ### § 1 — Aufgaben des Sozialgesetzbuchs
 
 (1) Das Recht des Sozialgesetzbuchs soll zur Verwirklichung sozialer Gerechtigkeit und sozialer Sicherheit Sozialleistungen einschließlich sozialer und erzieherischer Hilfen gestalten. Es soll dazu beitragen,
+
+ein menschenwürdiges Dasein zu sichern,
+
+gleiche Voraussetzungen für die freie Entfaltung der Persönlichkeit, insbesondere auch für junge Menschen, zu schaffen,
+
+die Familie zu schützen und zu fördern,
+
+den Erwerb des Lebensunterhalts durch eine frei gewählte Tätigkeit zu ermöglichen und
+
+besondere Belastungen des Lebens, auch durch Hilfe zur Selbsthilfe, abzuwenden oder auszugleichen.
 
 (2) Das Recht des Sozialgesetzbuchs soll auch dazu beitragen, daß die zur Erfüllung der in Absatz 1 genannten Aufgaben erforderlichen sozialen Dienste und Einrichtungen rechtzeitig und ausreichend zur Verfügung stehen.
 
@@ -47,6 +57,8 @@ und soziale Rechte
 
 2. wirtschaftliche Sicherung bei Krankheit, Mutterschaft, Minderung der Erwerbsfähigkeit und Alter.
 
+Ein Recht auf wirtschaftliche Sicherung haben auch die Hinterbliebenen eines Versicherten.
+
 ### § 5 — Soziale Entschädigung
 
 Wer einen Gesundheitsschaden erleidet, für dessen Folgen die staatliche Gemeinschaft in Abgeltung eines besonderen Opfers oder aus anderen Gründen nach Grundsätzen des Sozialen Entschädigungsrechts einsteht, hat ein Recht auf
@@ -54,6 +66,8 @@ Wer einen Gesundheitsschaden erleidet, für dessen Folgen die staatliche Gemeins
 1. die notwendigen Maßnahmen zur Erhaltung, zur Besserung und zur Wiederherstellung der Gesundheit und der Leistungsfähigkeit und
 
 2. angemessene wirtschaftliche Versorgung.
+
+Ein Recht auf angemessene Leistungen der Sozialen Entschädigung haben auch die Hinterbliebenen eines Geschädigten.
 
 ### § 6 — Minderung des Familienaufwands
 
@@ -85,8 +99,7 @@ Menschen, die körperlich, geistig oder seelisch behindert sind oder denen eine 
 
 5. Benachteiligungen auf Grund der Behinderung entgegenzuwirken.
 
-## Erster Titel: Allgemeines über
-Sozialleistungen und Leistungsträger
+## Erster Titel: Allgemeines über Sozialleistungen und Leistungsträger
 
 ### § 11 — Leistungsarten
 
@@ -142,8 +155,7 @@ Jeder hat Anspruch auf Beratung über seine Rechte und Pflichten nach diesem Ges
 
 (4) Die Leistungsträger arbeiten mit den Betreuungsbehörden bei der Erfüllung ihrer Aufgaben zur Vermittlung geeigneter Hilfen zur Betreuungsvermeidung zusammen. Soziale Rechte dürfen nicht deshalb abgelehnt, versagt oder eingeschränkt werden, weil ein rechtlicher Betreuer nach § 1814 Absatz 1 des Bürgerlichen Gesetzbuchs bestellt worden ist oder bestellt werden könnte.
 
-## Zweiter Titel: Einzelne Sozialleistungen
-und zuständige Leistungsträger
+## Zweiter Titel: Einzelne Sozialleistungen und zuständige Leistungsträger
 
 ### § 18 — Leistungen der Ausbildungsförderung
 
@@ -159,7 +171,19 @@ und zuständige Leistungsträger
 
 2. Ausbildungsvermittlung und Arbeitsvermittlung,
 
-3. Leistungen a)zur Aktivierung und beruflichen Eingliederung,b)zur Berufswahl und Berufsausbildung,c)zur beruflichen Weiterbildung,d)zur Aufnahme einer Erwerbstätigkeit,e)zum Verbleib in Beschäftigung,f)der Teilhabe behinderter Menschen am Arbeitsleben, zur Aktivierung und beruflichen Eingliederung, zur Berufswahl und Berufsausbildung, zur beruflichen Weiterbildung, zur Aufnahme einer Erwerbstätigkeit, zum Verbleib in Beschäftigung, der Teilhabe behinderter Menschen am Arbeitsleben,
+3. Leistungen
+
+a) zur Aktivierung und beruflichen Eingliederung,
+
+b) zur Berufswahl und Berufsausbildung,
+
+c) zur beruflichen Weiterbildung,
+
+d) zur Aufnahme einer Erwerbstätigkeit,
+
+e) zum Verbleib in Beschäftigung,
+
+f) der Teilhabe behinderter Menschen am Arbeitsleben,
 
 4. Arbeitslosengeld, Teilarbeitslosengeld, Arbeitslosengeld bei Weiterbildung und Insolvenzgeld.
 
@@ -195,7 +219,21 @@ und zuständige Leistungsträger
 
 1. Leistungen zur Förderung der Gesundheit, zur Verhütung und zur Früherkennung von Krankheiten,
 
-2. bei Krankheit Krankenbehandlung, insbesonderea)ärztliche und zahnärztliche Behandlung,b)Versorgung mit Arznei-, Verband-, Heil- und Hilfsmitteln,c)häusliche Krankenpflege und Haushaltshilfe,d)Krankenhausbehandlung,e)medizinische und ergänzende Leistungen zur Rehabilitation,f)Betriebshilfe für Landwirte,g)Krankengeld, ärztliche und zahnärztliche Behandlung, Versorgung mit Arznei-, Verband-, Heil- und Hilfsmitteln, häusliche Krankenpflege und Haushaltshilfe, Krankenhausbehandlung, medizinische und ergänzende Leistungen zur Rehabilitation, Betriebshilfe für Landwirte, Krankengeld,
+2. bei Krankheit Krankenbehandlung, insbesondere
+
+a) ärztliche und zahnärztliche Behandlung,
+
+b) Versorgung mit Arznei-, Verband-, Heil- und Hilfsmitteln,
+
+c) häusliche Krankenpflege und Haushaltshilfe,
+
+d) Krankenhausbehandlung,
+
+e) medizinische und ergänzende Leistungen zur Rehabilitation,
+
+f) Betriebshilfe für Landwirte,
+
+g) Krankengeld,
 
 3. bei Schwangerschaft und Mutterschaft ärztliche Betreuung, Hebammenhilfe, stationäre Entbindung, häusliche Pflege, Haushaltshilfe, Betriebshilfe für Landwirte, Mutterschaftsgeld,
 
@@ -209,11 +247,23 @@ und zuständige Leistungsträger
 
 (1) Nach dem Recht der sozialen Pflegeversicherung können in Anspruch genommen werden:
 
-1. Leistungen bei häuslicher Pflege:a)Pflegesachleistung, b)Pflegegeld für selbst beschaffte Pflegehilfen, c)häusliche Pflege bei Verhinderung der Pflegeperson, d)Pflegehilfsmittel und technische Hilfen, Pflegesachleistung, Pflegegeld für selbst beschaffte Pflegehilfen, häusliche Pflege bei Verhinderung der Pflegeperson, Pflegehilfsmittel und technische Hilfen,
+1. Leistungen bei häuslicher Pflege:
+
+a) Pflegesachleistung,
+
+b) Pflegegeld für selbst beschaffte Pflegehilfen,
+
+c) häusliche Pflege bei Verhinderung der Pflegeperson,
+
+d) Pflegehilfsmittel und technische Hilfen,
 
 2. teilstationäre Pflege und Kurzzeitpflege,
 
-3. Leistungen für Pflegepersonen, insbesonderea)soziale Sicherung und b)Pflegekurse, soziale Sicherung und Pflegekurse,
+3. Leistungen für Pflegepersonen, insbesondere
+
+a) soziale Sicherung und
+
+b) Pflegekurse,
 
 4. vollstationäre Pflege.
 
@@ -249,9 +299,31 @@ und zuständige Leistungsträger
 
 (1) Nach dem Recht der gesetzlichen Rentenversicherung einschließlich der Alterssicherung der Landwirte können in Anspruch genommen werden:
 
-1. in der gesetzlichen Rentenversicherung:a)Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Teilhabe am Arbeitsleben, Leistungen zur Nachsorge sowie sonstige Leistungen zur Teilhabe einschließlich wirtschaftlicher Hilfen,b)Renten wegen Alters, Renten wegen verminderter Erwerbsfähigkeit und Knappschaftsausgleichsleistung,c)Renten wegen Todes,d)Witwen- und Witwerrentenabfindungen sowie Beitragserstattungen,e)Zuschüsse zu den Aufwendungen für die Krankenversicherung,f)Leistungen für Kindererziehung, Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Teilhabe am Arbeitsleben, Leistungen zur Nachsorge sowie sonstige Leistungen zur Teilhabe einschließlich wirtschaftlicher Hilfen, Renten wegen Alters, Renten wegen verminderter Erwerbsfähigkeit und Knappschaftsausgleichsleistung, Renten wegen Todes, Witwen- und Witwerrentenabfindungen sowie Beitragserstattungen, Zuschüsse zu den Aufwendungen für die Krankenversicherung, Leistungen für Kindererziehung,
+1. in der gesetzlichen Rentenversicherung:
 
-2. in der Alterssicherung der Landwirte:a)Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Nachsorge sowie ergänzende und sonstige Leistungen zur Teilhabe einschließlich Betriebs- oder Haushaltshilfe,b)Renten wegen Erwerbsminderung und Alters,c)Renten wegen Todes,d)Beitragszuschüsse,e)Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft. Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Nachsorge sowie ergänzende und sonstige Leistungen zur Teilhabe einschließlich Betriebs- oder Haushaltshilfe, Renten wegen Erwerbsminderung und Alters, Renten wegen Todes, Beitragszuschüsse, Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft.
+a) Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Teilhabe am Arbeitsleben, Leistungen zur Nachsorge sowie sonstige Leistungen zur Teilhabe einschließlich wirtschaftlicher Hilfen,
+
+b) Renten wegen Alters, Renten wegen verminderter Erwerbsfähigkeit und Knappschaftsausgleichsleistung,
+
+c) Renten wegen Todes,
+
+d) Witwen- und Witwerrentenabfindungen sowie Beitragserstattungen,
+
+e) Zuschüsse zu den Aufwendungen für die Krankenversicherung,
+
+f) Leistungen für Kindererziehung,
+
+2. in der Alterssicherung der Landwirte:
+
+a) Leistungen zur Prävention, Leistungen zur medizinischen Rehabilitation, Leistungen zur Nachsorge sowie ergänzende und sonstige Leistungen zur Teilhabe einschließlich Betriebs- oder Haushaltshilfe,
+
+b) Renten wegen Erwerbsminderung und Alters,
+
+c) Renten wegen Todes,
+
+d) Beitragszuschüsse,
+
+e) Betriebs- und Haushaltshilfe oder sonstige Leistungen zur Aufrechterhaltung des Unternehmens der Landwirtschaft.
 
 (2) Zuständig sind
 
@@ -341,6 +413,8 @@ Die Entschädigung für Soldatinnen und Soldaten sowie frühere Soldatinnen und 
 
 6. Hilfe in anderen Lebenslagen
 
+sowie die jeweils gebotene Beratung und Unterstützung.
+
 (2) Zuständig sind die Kreise und kreisfreien Städte, die überörtlichen Träger der Sozialhilfe und für besondere Aufgaben die Gesundheitsämter; sie arbeiten mit den Trägern der freien Wohlfahrtspflege zusammen.
 
 ### § 28a — Leistungen der Eingliederungshilfe
@@ -361,15 +435,65 @@ Die Entschädigung für Soldatinnen und Soldaten sowie frühere Soldatinnen und 
 
 (1) Nach dem Recht der Rehabilitation und Teilhabe behinderter Menschen können in Anspruch genommen werden
 
-1. Leistungen zur medizinischen Rehabilitation, insbesonderea)Frühförderung behinderter und von Behinderung bedrohter Kinder,b)ärztliche und zahnärztliche Behandlung,c)Arznei- und Verbandmittel sowie Heilmittel einschließlich physikalischer, Sprach- und Beschäftigungstherapie,d)Körperersatzstücke, orthopädische und andere Hilfsmittel,e)Belastungserprobung und Arbeitstherapie, Frühförderung behinderter und von Behinderung bedrohter Kinder, ärztliche und zahnärztliche Behandlung, Arznei- und Verbandmittel sowie Heilmittel einschließlich physikalischer, Sprach- und Beschäftigungstherapie, Körperersatzstücke, orthopädische und andere Hilfsmittel, Belastungserprobung und Arbeitstherapie,
+1. Leistungen zur medizinischen Rehabilitation, insbesondere
 
-2. Leistungen zur Teilhabe am Arbeitsleben, insbesonderea)Hilfen zum Erhalten oder Erlangen eines Arbeitsplatzes,b)Berufsvorbereitung, berufliche Anpassung, Ausbildung und Weiterbildung,c)sonstige Hilfen zur Förderung der Teilhabe am Arbeitsleben, Hilfen zum Erhalten oder Erlangen eines Arbeitsplatzes, Berufsvorbereitung, berufliche Anpassung, Ausbildung und Weiterbildung, sonstige Hilfen zur Förderung der Teilhabe am Arbeitsleben,
+a) Frühförderung behinderter und von Behinderung bedrohter Kinder,
 
-2a. Leistungen zur Teilhabe an Bildung, insbesondere a)Hilfen zur Schulbildung, insbesondere im Rahmen der allgemeinen Schulpflicht und zum Besuch weiterführender Schulen einschließlich der Vorbereitung hierzu,b)Hilfen zur schulischen Berufsausbildung,c)Hilfen zur Hochschulbildung,d)Hilfen zur schulischen beruflichen Weiterbildung, Hilfen zur Schulbildung, insbesondere im Rahmen der allgemeinen Schulpflicht und zum Besuch weiterführender Schulen einschließlich der Vorbereitung hierzu, Hilfen zur schulischen Berufsausbildung, Hilfen zur Hochschulbildung, Hilfen zur schulischen beruflichen Weiterbildung,
+b) ärztliche und zahnärztliche Behandlung,
 
-3. Leistungen zur Sozialen Teilhabe, insbesondere a)Leistungen für Wohnraum,b)Assistenzleistungen,c)heilpädagogische Leistungen,d)Leistungen zur Betreuung in einer Pflegefamilie,e)Leistungen zum Erwerb und Erhalt praktischer Kenntnisse und Fähigkeiten,f)Leistungen zur Förderung der Verständigung,g)Leistungen zur Mobilität,h)Hilfsmittel, Leistungen für Wohnraum, Assistenzleistungen, heilpädagogische Leistungen, Leistungen zur Betreuung in einer Pflegefamilie, Leistungen zum Erwerb und Erhalt praktischer Kenntnisse und Fähigkeiten, Leistungen zur Förderung der Verständigung, Leistungen zur Mobilität, Hilfsmittel,
+c) Arznei- und Verbandmittel sowie Heilmittel einschließlich physikalischer, Sprach- und Beschäftigungstherapie,
 
-4. unterhaltssichernde und andere ergänzende Leistungen, insbesonderea)Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Verletztengeld, Übergangsgeld, Ausbildungsgeld oder Unterhaltsbeihilfe,b)Beiträge zur gesetzlichen Kranken-, Unfall-, Renten- und Pflegeversicherung sowie zur Bundesagentur für Arbeit,c)Reisekosten,d)Haushalts- oder Betriebshilfe und Kinderbetreuungskosten,e)Rehabilitationssport und Funktionstraining, Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Verletztengeld, Übergangsgeld, Ausbildungsgeld oder Unterhaltsbeihilfe, Beiträge zur gesetzlichen Kranken-, Unfall-, Renten- und Pflegeversicherung sowie zur Bundesagentur für Arbeit, Reisekosten, Haushalts- oder Betriebshilfe und Kinderbetreuungskosten, Rehabilitationssport und Funktionstraining,
+d) Körperersatzstücke, orthopädische und andere Hilfsmittel,
+
+e) Belastungserprobung und Arbeitstherapie,
+
+2. Leistungen zur Teilhabe am Arbeitsleben, insbesondere
+
+a) Hilfen zum Erhalten oder Erlangen eines Arbeitsplatzes,
+
+b) Berufsvorbereitung, berufliche Anpassung, Ausbildung und Weiterbildung,
+
+c) sonstige Hilfen zur Förderung der Teilhabe am Arbeitsleben,
+
+2a. Leistungen zur Teilhabe an Bildung, insbesondere
+
+a) Hilfen zur Schulbildung, insbesondere im Rahmen der allgemeinen Schulpflicht und zum Besuch weiterführender Schulen einschließlich der Vorbereitung hierzu,
+
+b) Hilfen zur schulischen Berufsausbildung,
+
+c) Hilfen zur Hochschulbildung,
+
+d) Hilfen zur schulischen beruflichen Weiterbildung,
+
+3. Leistungen zur Sozialen Teilhabe, insbesondere
+
+a) Leistungen für Wohnraum,
+
+b) Assistenzleistungen,
+
+c) heilpädagogische Leistungen,
+
+d) Leistungen zur Betreuung in einer Pflegefamilie,
+
+e) Leistungen zum Erwerb und Erhalt praktischer Kenntnisse und Fähigkeiten,
+
+f) Leistungen zur Förderung der Verständigung,
+
+g) Leistungen zur Mobilität,
+
+h) Hilfsmittel,
+
+4. unterhaltssichernde und andere ergänzende Leistungen, insbesondere
+
+a) Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Verletztengeld, Übergangsgeld, Ausbildungsgeld oder Unterhaltsbeihilfe,
+
+b) Beiträge zur gesetzlichen Kranken-, Unfall-, Renten- und Pflegeversicherung sowie zur Bundesagentur für Arbeit,
+
+c) Reisekosten,
+
+d) Haushalts- oder Betriebshilfe und Kinderbetreuungskosten,
+
+e) Rehabilitationssport und Funktionstraining,
 
 5. besondere Leistungen und sonstige Hilfen zur Teilhabe schwerbehinderter Menschen am Leben in der Gesellschaft, insbesondere am Arbeitsleben.
 
@@ -427,7 +551,13 @@ Bei der Inanspruchnahme sozialer Rechte darf niemand aus Gründen der Rasse, weg
 
 (1) Jeder hat Anspruch darauf, dass die ihn betreffenden Sozialdaten (§ 67 Absatz 2 Zehntes Buch) von den Leistungsträgern nicht unbefugt verarbeitet werden (Sozialgeheimnis). Die Wahrung des Sozialgeheimnisses umfasst die Verpflichtung, auch innerhalb des Leistungsträgers sicherzustellen, dass die Sozialdaten nur Befugten zugänglich sind oder nur an diese weitergegeben werden. Sozialdaten der Beschäftigten und ihrer Angehörigen dürfen Personen, die Personalentscheidungen treffen oder daran mitwirken können, weder zugänglich sein noch von Zugriffsberechtigten weitergegeben werden. Der Anspruch richtet sich auch gegen die Verbände der Leistungsträger, die Arbeitsgemeinschaften der Leistungsträger und ihrer Verbände, die Datenstelle der Rentenversicherung, die in diesem Gesetzbuch genannten öffentlich-rechtlichen Vereinigungen, Integrationsfachdienste, die Künstlersozialkasse, die Deutsche Post AG, soweit sie mit der Berechnung oder Auszahlung von Sozialleistungen betraut ist, die Behörden der Zollverwaltung, soweit sie Aufgaben nach § 2 oder § 25 des Schwarzarbeitsbekämpfungsgesetzes und § 66 des Zehnten Buches durchführen, die Versicherungsämter und Gemeindebehörden sowie die anerkannten Adoptionsvermittlungsstellen (§ 2 Absatz 3 des Adoptionsvermittlungsgesetzes), soweit sie Aufgaben nach diesem Gesetzbuch wahrnehmen, und die Stellen, die Aufgaben nach § 67c Absatz 4 des Zehnten Buches wahrnehmen. Die Beschäftigten haben auch nach Beendigung ihrer Tätigkeit bei den genannten Stellen das Sozialgeheimnis zu wahren.
 
-(2) Die Vorschriften des Zweiten Kapitels des Zehnten Buches und der übrigen Bücher des Sozialgesetzbuches regeln die Verarbeitung von Sozialdaten abschließend, soweit nicht die Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung unmittelbar gilt. Für die Verarbeitungen von Sozialdaten im Rahmen von nicht in den Anwendungsbereich der Verordnung (EU) 2016/679 fallenden Tätigkeiten finden die Verordnung (EU) 2016/679 und dieses Gesetz entsprechende Anwendung, soweit nicht in diesem oder einem anderen Gesetz Abweichendes geregelt ist.
+(2) Die Vorschriften des Zweiten Kapitels des Zehnten Buches und der übrigen Bücher des Sozialgesetzbuches regeln die Verarbeitung von Sozialdaten abschließend, soweit nicht
+
+1. die Verordnung (EU) 2016/679 in der jeweils geltenden Fassung unmittelbar gilt oder
+
+2. die Verordnung (EU) 2024/1689 in der jeweils geltenden Fassung unmittelbar geltende Rechtsvorschriften zum Schutz personenbezogener Daten bei deren Verarbeitung enthält.
+
+Für die Verarbeitungen von Sozialdaten im Rahmen von nicht in den Anwendungsbereich der Verordnung (EU) 2016/679 fallenden Tätigkeiten finden die Verordnung (EU) 2016/679 und dieses Gesetz entsprechende Anwendung, soweit nicht in diesem oder einem anderen Gesetz Abweichendes geregelt ist.
 
 (2a) Die Verpflichtung zur Wahrung gesetzlicher Geheimhaltungspflichten oder von Berufs- oder besonderen Amtsgeheimnissen, die nicht auf gesetzlichen Vorschriften beruhen, bleibt unberührt.
 
@@ -442,6 +572,8 @@ Bei der Inanspruchnahme sozialer Rechte darf niemand aus Gründen der Rasse, weg
 1. die Sozialdaten im Inland verarbeiten, sofern die Verarbeitung nicht im Rahmen einer Niederlassung in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erfolgt, oder
 
 2. die Sozialdaten im Rahmen der Tätigkeiten einer inländischen Niederlassung verarbeiten.
+
+Sofern die Absätze 1 bis 5 nicht gemäß Satz 1 anzuwenden sind, gelten für den Verantwortlichen oder dessen Auftragsverarbeiter nur die §§ 81 bis 81c des Zehnten Buches.
 
 (7) Bei der Verarbeitung zu Zwecken gemäß Artikel 2 der Verordnung (EU) 2016/679 stehen die Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum und die Schweiz den Mitgliedstaaten der Europäischen Union gleich. Andere Staaten gelten insoweit als Drittstaaten.
 
@@ -459,11 +591,23 @@ Bei der Inanspruchnahme sozialer Rechte darf niemand aus Gründen der Rasse, weg
 
 (2a) Die Schriftform kann auch ersetzt werden
 
-1. durch unmittelbare Abgabe der Erklärung in einem elektronischen Formular, das von der Behörde in einem Eingabegerät oder über öffentlich zugängliche Netze zur Verfügung gestellt wird, wenn a)bei einer Eingabe über öffentlich zugängliche Netze ein elektronischer Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes erfolgt;b)bei der Kommunikation zwischen dem Versicherten und seiner Krankenkasse die Identität mit der elektronischen Gesundheitskarte nach § 291a des Fünften Buches oder mit der digitalen Identität nach § 291 Absatz 8 des Fünften Buches elektronisch nachgewiesen wird;c)die Voraussetzungen nach § 9a Absatz 5 des Onlinezugangsgesetzes vorliegen; bei einer Eingabe über öffentlich zugängliche Netze ein elektronischer Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes erfolgt; bei der Kommunikation zwischen dem Versicherten und seiner Krankenkasse die Identität mit der elektronischen Gesundheitskarte nach § 291a des Fünften Buches oder mit der digitalen Identität nach § 291 Absatz 8 des Fünften Buches elektronisch nachgewiesen wird; die Voraussetzungen nach § 9a Absatz 5 des Onlinezugangsgesetzes vorliegen;
+1. durch unmittelbare Abgabe der Erklärung in einem elektronischen Formular, das von der Behörde in einem Eingabegerät oder über öffentlich zugängliche Netze zur Verfügung gestellt wird, wenn
 
-2. durch Übermittlung einer von dem Erklärenden elektronisch signierten Erklärung an die Behörde a)aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;b)aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;c)aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;d)mit der Versandart nach § 5 Absatz 5 des De-Mail-Gesetzes; aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach; aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde; aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde; mit der Versandart nach § 5 Absatz 5 des De-Mail-Gesetzes;
+a) bei einer Eingabe über öffentlich zugängliche Netze ein elektronischer Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes erfolgt;
 
-3. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde a)indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden;b)durch Versendung einer De-Mail-Nachricht nach § 5 Absatz 5 des De-Mail-Gesetzes, bei der die Bestätigung des akkreditierten Diensteanbieters die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lässt. indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden; durch Versendung einer De-Mail-Nachricht nach § 5 Absatz 5 des De-Mail-Gesetzes, bei der die Bestätigung des akkreditierten Diensteanbieters die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lässt.
+b) bei der Kommunikation zwischen dem Versicherten und seiner Krankenkasse die Identität mit der elektronischen Gesundheitskarte nach § 291a des Fünften Buches oder mit der digitalen Identität nach § 291 Absatz 8 des Fünften Buches elektronisch nachgewiesen wird;
+
+c) die Voraussetzungen nach § 9a Absatz 5 des Onlinezugangsgesetzes vorliegen;
+
+2. durch Übermittlung einer von dem Erklärenden elektronisch signierten Erklärung an die Behörde
+
+a) aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;
+
+b) aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
+
+c) aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
+
+3. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden.
 
 (2b) Ermöglicht die Behörde die unmittelbare Abgabe einer Erklärung in einem elektronischen Formular, das von der Behörde in einem Eingabegerät oder über öffentlich zugängliche Netze zur Verfügung gestellt wird, so hat sie dem Erklärenden vor Abgabe der Erklärung Gelegenheit zu geben, die gesamte Erklärung auf Vollständigkeit und Richtigkeit zu prüfen. Nach der Abgabe ist dem Erklärenden eine Kopie der Erklärung zur Verfügung zu stellen. Die Sätze 1 und 2 gelten nicht für Absatz 2a Nummer 1 Buchstabe c.
 
@@ -475,14 +619,11 @@ Bei der Inanspruchnahme sozialer Rechte darf niemand aus Gründen der Rasse, weg
 
 (5) Die Identifizierung und Authentifizierung der Nutzer im Sinne des § 2 Absatz 4 Nummer 1 des Onlinezugangsgesetzes für die Inanspruchnahme elektronischer Verwaltungsleistungen nach dem Sozialgesetzbuch kann in Ergänzung zum zentralen Bürgerkonto nach § 3 Absatz 1 Satz 1 des Onlinezugangsgesetzes auch über die Nutzerkonten der Leistungsträger erfolgen.
 
-> (+++ Hinweis: Die Änderung d. Art. 6 Abs. 1 G v. 21.6.2019 I 846 durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 (Verschiebung d. Inkrafttretens zum 1.11.2020) ist nicht ausführbar, da Art. 5 d. G v. 21.6.2019 I 846 zum Zeitpunkt d. Inkrafttretens d. G v. 20.11.2019 I 1626 bereits mWv 1.11.2019 in Kraft getreten war +++)
-
 ### § 37 — Vorbehalt abweichender Regelungen
 
 Das Erste und Zehnte Buch gelten für alle Sozialleistungsbereiche dieses Gesetzbuchs, soweit sich aus den übrigen Büchern nichts Abweichendes ergibt; § 68 bleibt unberührt. Der Vorbehalt gilt nicht für die §§ 1 bis 17 und 31 bis 36. Das Zweite Kapitel des Zehnten Buches geht dessen Erstem Kapitel vor, soweit sich die Ermittlung des Sachverhaltes auf Sozialdaten erstreckt.
 
-## Zweiter Titel: Grundsätze des
-Leistungsrechts
+## Zweiter Titel: Grundsätze des Leistungsrechts
 
 ### § 38 — Rechtsanspruch
 
@@ -646,6 +787,8 @@ Der für eine Geldleistung zuständige Leistungsträger kann mit Ermächtigung e
 
 4. dem Haushaltsführer
 
+zu, wenn diese mit dem Berechtigten zur Zeit seines Todes in einem gemeinsamen Haushalt gelebt haben oder von ihm wesentlich unterhalten worden sind. Mehreren Personen einer Gruppe stehen die Ansprüche zu gleichen Teilen zu.
+
 (2) Als Kinder im Sinne des Absatzes 1 Satz 1 Nr. 2 gelten auch
 
 1. Stiefkinder und Enkel, die in den Haushalt des Berechtigten aufgenommen sind,
@@ -678,8 +821,7 @@ Soweit fällige Ansprüche auf Geldleistungen nicht nach den §§ 56 und 57 eine
 
 Ansprüche auf Dienst- und Sachleistungen erlöschen mit dem Tod des Berechtigten. Ansprüche auf Geldleistungen erlöschen nur, wenn sie im Zeitpunkt des Todes des Berechtigten weder festgestellt sind noch ein Verwaltungsverfahren über sie anhängig ist.
 
-## Dritter Titel: Mitwirkung des
-Leistungsberechtigten
+## Dritter Titel: Mitwirkung des Leistungsberechtigten
 
 ### § 60 — Angabe von Tatsachen
 
@@ -690,6 +832,8 @@ Leistungsberechtigten
 2. Änderungen in den Verhältnissen, die für die Leistung erheblich sind oder über die im Zusammenhang mit der Leistung Erklärungen abgegeben worden sind, unverzüglich mitzuteilen,
 
 3. Beweismittel zu bezeichnen und auf Verlangen des zuständigen Leistungsträgers Beweisurkunden vorzulegen oder ihrer Vorlage zuzustimmen.
+
+Satz 1 gilt entsprechend für denjenigen, der Leistungen zu erstatten hat.
 
 (2) Soweit für die in Absatz 1 Satz 1 Nummer 1 und 2 genannten Angaben Vordrucke vorgesehen sind, sollen diese benutzt werden. Soweit diese Vordrucke als elektronische Formulare über öffentlich zugängliche Netze oder in einem Eingabegerät zur Verfügung stehen, sollen diese vorrangig benutzt werden.
 
@@ -728,6 +872,8 @@ Wer wegen Minderung der Erwerbsfähigkeit, anerkannten Schädigungsfolgen oder w
 2. die mit erheblichen Schmerzen verbunden sind oder
 
 3. die einen erheblichen Eingriff in die körperliche Unversehrtheit bedeuten,
+
+können abgelehnt werden.
 
 (3) Angaben, die dem Antragsteller, dem Leistungsberechtigten oder ihnen nahestehende Personen (§ 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung) die Gefahr zuziehen würde, wegen einer Straftat oder einer Ordnungswidrigkeit verfolgt zu werden, können verweigert werden.
 
@@ -771,7 +917,15 @@ Bis zu ihrer Einordnung in dieses Gesetzbuch gelten die nachfolgenden Gesetze mi
 
 6. das Zweite Gesetz über die Krankenversicherung der Landwirte,
 
-7. Gesetze, die eine entsprechende Anwendung der Leistungsvorschriften des Vierzehnten Buches vorsehen, insbesondere a)§ 59 Absatz 1 des Bundesgrenzschutzgesetzes,b)die §§ 4 und 5 des Häftlingshilfegesetzes,c)die §§ 21 und 22 des Strafrechtlichen Rehabilitierungsgesetzes sowied)die §§ 3 und 4 des Verwaltungsrechtlichen Rehabilitierungsgesetzes, § 59 Absatz 1 des Bundesgrenzschutzgesetzes, die §§ 4 und 5 des Häftlingshilfegesetzes, die §§ 21 und 22 des Strafrechtlichen Rehabilitierungsgesetzes sowie die §§ 3 und 4 des Verwaltungsrechtlichen Rehabilitierungsgesetzes,
+7. Gesetze, die eine entsprechende Anwendung der Leistungsvorschriften des Vierzehnten Buches vorsehen, insbesondere
+
+a) § 59 Absatz 1 des Bundesgrenzschutzgesetzes,
+
+b) die §§ 4 und 5 des Häftlingshilfegesetzes,
+
+c) die §§ 21 und 22 des Strafrechtlichen Rehabilitierungsgesetzes sowie
+
+d) die §§ 3 und 4 des Verwaltungsrechtlichen Rehabilitierungsgesetzes,
 
 8. (weggefallen)
 

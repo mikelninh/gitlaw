@@ -62,7 +62,15 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 (3) Die Schutzzone II (Entwicklungs- und Pflegezone) wird in die Zonen in IIa und IIb unterteilt:
 
-1. Die Schutzzone IIa (Entwicklungszone) umfaßt folgende Bereiche:a)alle außerhalb des bisherigen NSG gelegenen Flächen mit Ausnahme der unter Zone I, IIb und III aufgeführten, b)alle mit Nadelhölzern und anderen gebietsfremden Holzarten bestockten Waldflächen des bisherigen NSG, c)Moore mit anthropogen gestörtem Wasserhaushalt, d)alle Äcker und von Wald eingeschlossenen Grünlandflächen. alle außerhalb des bisherigen NSG gelegenen Flächen mit Ausnahme der unter Zone I, IIb und III aufgeführten, alle mit Nadelhölzern und anderen gebietsfremden Holzarten bestockten Waldflächen des bisherigen NSG, Moore mit anthropogen gestörtem Wasserhaushalt, alle Äcker und von Wald eingeschlossenen Grünlandflächen.
+1. Die Schutzzone IIa (Entwicklungszone) umfaßt folgende Bereiche:
+
+a) alle außerhalb des bisherigen NSG gelegenen Flächen mit Ausnahme der unter Zone I, IIb und III aufgeführten,
+
+b) alle mit Nadelhölzern und anderen gebietsfremden Holzarten bestockten Waldflächen des bisherigen NSG,
+
+c) Moore mit anthropogen gestörtem Wasserhaushalt,
+
+d) alle Äcker und von Wald eingeschlossenen Grünlandflächen.
 
 2. Die Schutzzone IIb (Pflegezone) umfaßt die aufgelassenen Kreidebrüche von Quoltitz und Buddenhagen.
 
@@ -168,7 +176,11 @@ Auf Grund des Art. 6 § 6 Nr. 1 des Umweltrahmengesetzes vom 29. Juni 1990 (GBl.
 
 (1) Von den Verboten des § 6 kann auf Antrag im Einzelfall Befreiung gewährt werden, wenn
 
-1. die Durchführung der Vorschriftena)zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparkes (§ 3) zu vereinbaren ist oderb)zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparkes (§ 3) zu vereinbaren ist oder zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
+1. die Durchführung der Vorschriften
+
+a) zu einer nicht beabsichtigten Härte führen würde und die Abweichung mit dem Schutzzweck des Nationalparkes (§ 3) zu vereinbaren ist oder
+
+b) zu einer nicht gewollten Beeinträchtigung von Natur und Landschaft führen würde oder
 
 2. überwiegende Gründe des Gemeinwohls die Befreiung erfordern.
 
@@ -196,9 +208,28 @@ Diese Verordnung tritt am 1. Oktober 1990 in Kraft.
 
 ### Schlußformel
 
+Der Ministerrat der Deutschen Demokratischen Republik
+
 ### Anlage
 
-### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und
-Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg)
+(Inhalt: nicht darstellbare Karte, Fundstelle: GBl. 1990, Sonderdruck Nr. 1467)
+
+### Anhang EV — Auszug aus Artikel 3 der Vereinbarung zur Durchführung und Auslegung des Einigungsvertrages vom 18.9.1990 (EinigVtrVbg) (BGBl. II 1990, 885, 1239)
+
+Artikel 3 Das nachfolgend aufgeführte Recht der Deutschen Demokratischen Republik bleibt nach Wirksamwerden des Beitritts in Kraft. Artikel 9 Abs. 4 des Vertrags gilt entsprechend. ...
 
 1. bis 29. ...
+
+Zu Kapitel XII (Geschäftsbereich des Bundesministers für Umwelt, Naturschutz und Reaktorsicherheit)
+
+30. a) ...
+
+b) Verordnung über die Festsetzung des Nationalparks Jasmund vom 12. September 1990 (Sonderdruck Nr. 1467 des Gesetzblattes)
+
+c) bis n) ...
+
+mit folgender Maßgabe:
+
+Die Verordnungen gelten mit der Maßgabe, daß sie auf den Neubau, den Ausbau und die Unterhaltung von Bundesverkehrswegen keine Anwendung finden. Bei der Durchführung der genannten Maßnahmen ist der Schutzzweck der Verordnungen zu berücksichtigen.
+
+...

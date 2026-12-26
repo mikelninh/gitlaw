@@ -1,9 +1,9 @@
-# Gesetz über steuerrechtliche Maßnahmen bei Erhöhung des Nennkapitals aus
-Gesellschaftsmitteln
+# Gesetz über steuerrechtliche Maßnahmen bei Erhöhung des Nennkapitals aus Gesellschaftsmitteln
 
 **Abkürzung:** KapErhStG
 **Ausfertigungsdatum:** 1959-12-30
-**Stand:** Neugefasst durch Bek. v. 10.10.1967 I 977;
+**Stand:** zuletzt geändert durch Art. 38 G v. 16.12.2022 I 2294
+**Hinweis:** Neugefasst durch Bek. v. 10.10.1967 I 977;
 
 ---
 
@@ -40,6 +40,8 @@ Die Kapitalgesellschaft hat die Erhöhung des Nennkapitals innerhalb von zwei Wo
 2. die neuen Anteilsrechte auf Maßnahmen beruhen, die eine Kapitalerhöhung aus Gesellschaftsmitteln nach den Vorschriften der §§ 207 bis 220 des Aktiengesetzes oder nach den Vorschriften des Gesetzes über die Kapitalerhöhung aus Gesellschaftsmitteln und über die Gewinn- und Verlustrechnung vom 23. Dezember 1959 (Bundesgesetzbl. I S. 789), zuletzt geändert durch das Einführungsgesetz zum Strafgesetzbuch vom 2. März 1974 (Bundesgesetzbl. I S. 469), entsprechen und
 
 3. die neuen Anteilsrechte wirtschaftlich den Anteilsrechten entsprechen, die nach den in Nummer 2 bezeichneten Vorschriften ausgegeben werden.
+
+Der Erwerber der Anteilsrechte oder die ausländische Gesellschaft haben nachzuweisen, daß die Voraussetzungen der Nummern 1 bis 3 erfüllt sind. Zuständig für die Prüfung nach den Sätzen 1 und 2 ist die Finanzbehörde, die im Zeitpunkt der Antragstellung nach § 20 der Abgabenordnung für die Besteuerung der ausländischen Gesellschaft nach dem Einkommen örtlich zuständig ist. Ist im Zeitpunkt der Antragstellung nach § 20 der Abgabenordnung keine Finanzbehörde zuständig, ist das Bundeszentralamt für Steuern zuständig.
 
 (2) (weggefallen)
 

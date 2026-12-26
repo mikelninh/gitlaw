@@ -103,6 +103,8 @@ Stiftungszweck ist die Stärkung und Förderung der Gleichstellung von Frauen un
 
 2. ein Fachbeirat oder mehrere Fachbeiräte.
 
+Bei den Mitgliedern der Gremien wird jeweils eine paritätische Besetzung von Frauen und Männern angestrebt.
+
 (2) Die Mitglieder der Gremien sind ehrenamtlich tätig. Sie haben Anspruch auf Erstattung der notwendigen Auslagen und Aufwendungen, die ihnen durch ihre Tätigkeit als Mitglied des Stiftungsbeirates oder eines Fachbeirates entstanden sind entsprechend der für die unmittelbare Bundesverwaltung geltenden Bestimmungen. Für die Mitglieder der Gremien ist § 5 Absatz 3 entsprechend anzuwenden.
 
 ### § 9 — Stiftungsbeirat
@@ -118,6 +120,8 @@ Stiftungszweck ist die Stärkung und Förderung der Gleichstellung von Frauen un
 3. vier Vertreterinnen oder Vertretern aus dem Bereich der Zivilgesellschaft oder einem Verband, die vom Bundesministerium für Familie, Senioren, Frauen und Jugend vorgeschlagen werden und
 
 4. vier Mitgliedern, die dem wissenschaftlichen Bereich entstammen und durch das Direktorium vorgeschlagen werden.
+
+Für die Mitglieder im Stiftungsbeirat nach Satz 1 Nummer 1 und 2 sind ebenfalls Stellvertretungen zu benennen; für die Mitglieder nach Satz 1 Nummer 3 sollen Stellvertretungen vorgeschlagen werden.
 
 (3) Jedes Mitglied sowie dessen Stellvertretung wird für drei Jahre berufen und darf wiederberufen werden.
 

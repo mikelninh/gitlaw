@@ -72,6 +72,8 @@ Wer als Arzt unter den Voraussetzungen der §§ 2 und 3 einen anderen kastriert 
 
 2. das Betreuungsgericht die nach § 6 erforderliche Genehmigung
 
+erteilt hat, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.
+
 ### (XXXX) §§ 8 und 9
 
 ### § 10

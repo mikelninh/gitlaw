@@ -23,7 +23,17 @@
 
 5. ein Rechtsträger, dessen Tätigkeit vorwiegend in der Finanzierung und Absicherung von Transaktionen mit verbundenen Rechtsträgern oder für verbundene Rechtsträger, die kein Finanzinstitut sind, besteht und der keine Finanzierungs- oder Absicherungsleistungen für Rechtsträger erbringt, die keine verbundenen Rechtsträger sind, mit der Maßgabe, dass der Konzern dieser verbundenen Rechtsträger vorwiegend eine andere Geschäftstätigkeit als die eines Finanzinstituts ausübt, oder
 
-6. ein Rechtsträger, a)der in dem Staat, in dem er steuerlich ansässig ist, ausschließlich für religiöse, gemeinnützige, wissenschaftliche, künstlerische, kulturelle, sportliche oder erzieherische Zwecke errichtet und betrieben wird oder der in diesem Staat errichtet und betrieben wird und ein Berufsverband, ein Wirtschaftsverband, eine Handelskammer, ein Arbeitnehmerverband, ein Landwirtschafts- oder Gartenbauverband, eine Bürgervereinigung oder eine Organisation, die ausschließlich zur Förderung der sozialen Wohlfahrt betrieben wird, ist,b)der in dem Staat, in dem er steuerlich ansässig ist, von der Einkommensteuer oder Körperschaftsteuer befreit ist,c)der keine Anteilseigner oder Mitglieder hat, die Eigentums- oder Nutzungsrechte an seinen Einkünften oder Vermögenswerten haben,d)dessen Einkünfte und Vermögenswerte nach dem geltenden Recht des Ansässigkeitsstaats oder den Gründungsunterlagen des Rechtsträgers nicht an eine Privatperson oder einen nicht gemeinnützigen Rechtsträger ausgeschüttet oder zu deren oder dessen Gunsten verwendet werden dürfen, außer in Übereinstimmung mit der Ausübung der gemeinnützigen Tätigkeit des Rechtsträgers, als Zahlung einer angemessenen Vergütung für erbrachte Leistungen oder als Zahlung in Höhe des Marktwerts eines vom Rechtsträger erworbenen Vermögensgegenstands, unde)dessen Vermögenswerte nach dem geltenden Recht des Sitzstaats oder den Gründungsunterlagen des Rechtsträgers bei seiner Liquidation oder Auflösung an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt werden müssen oder der Regierung des Sitzstaats des Rechtsträgers oder einer seiner Gebietskörperschaften anheimfallen. der in dem Staat, in dem er steuerlich ansässig ist, ausschließlich für religiöse, gemeinnützige, wissenschaftliche, künstlerische, kulturelle, sportliche oder erzieherische Zwecke errichtet und betrieben wird oder der in diesem Staat errichtet und betrieben wird und ein Berufsverband, ein Wirtschaftsverband, eine Handelskammer, ein Arbeitnehmerverband, ein Landwirtschafts- oder Gartenbauverband, eine Bürgervereinigung oder eine Organisation, die ausschließlich zur Förderung der sozialen Wohlfahrt betrieben wird, ist, der in dem Staat, in dem er steuerlich ansässig ist, von der Einkommensteuer oder Körperschaftsteuer befreit ist, der keine Anteilseigner oder Mitglieder hat, die Eigentums- oder Nutzungsrechte an seinen Einkünften oder Vermögenswerten haben, dessen Einkünfte und Vermögenswerte nach dem geltenden Recht des Ansässigkeitsstaats oder den Gründungsunterlagen des Rechtsträgers nicht an eine Privatperson oder einen nicht gemeinnützigen Rechtsträger ausgeschüttet oder zu deren oder dessen Gunsten verwendet werden dürfen, außer in Übereinstimmung mit der Ausübung der gemeinnützigen Tätigkeit des Rechtsträgers, als Zahlung einer angemessenen Vergütung für erbrachte Leistungen oder als Zahlung in Höhe des Marktwerts eines vom Rechtsträger erworbenen Vermögensgegenstands, und dessen Vermögenswerte nach dem geltenden Recht des Sitzstaats oder den Gründungsunterlagen des Rechtsträgers bei seiner Liquidation oder Auflösung an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt werden müssen oder der Regierung des Sitzstaats des Rechtsträgers oder einer seiner Gebietskörperschaften anheimfallen.
+6. ein Rechtsträger,
+
+a) der in dem Staat, in dem er steuerlich ansässig ist, ausschließlich für religiöse, gemeinnützige, wissenschaftliche, künstlerische, kulturelle, sportliche oder erzieherische Zwecke errichtet und betrieben wird oder der in diesem Staat errichtet und betrieben wird und ein Berufsverband, ein Wirtschaftsverband, eine Handelskammer, ein Arbeitnehmerverband, ein Landwirtschafts- oder Gartenbauverband, eine Bürgervereinigung oder eine Organisation, die ausschließlich zur Förderung der sozialen Wohlfahrt betrieben wird, ist,
+
+b) der in dem Staat, in dem er steuerlich ansässig ist, von der Einkommensteuer oder Körperschaftsteuer befreit ist,
+
+c) der keine Anteilseigner oder Mitglieder hat, die Eigentums- oder Nutzungsrechte an seinen Einkünften oder Vermögenswerten haben,
+
+d) dessen Einkünfte und Vermögenswerte nach dem geltenden Recht des Ansässigkeitsstaats oder den Gründungsunterlagen des Rechtsträgers nicht an eine Privatperson oder einen nicht gemeinnützigen Rechtsträger ausgeschüttet oder zu deren oder dessen Gunsten verwendet werden dürfen, außer in Übereinstimmung mit der Ausübung der gemeinnützigen Tätigkeit des Rechtsträgers, als Zahlung einer angemessenen Vergütung für erbrachte Leistungen oder als Zahlung in Höhe des Marktwerts eines vom Rechtsträger erworbenen Vermögensgegenstands, und
+
+e) dessen Vermögenswerte nach dem geltenden Recht des Sitzstaats oder den Gründungsunterlagen des Rechtsträgers bei seiner Liquidation oder Auflösung an einen staatlichen Rechtsträger oder eine andere gemeinnützige Organisation verteilt werden müssen oder der Regierung des Sitzstaats des Rechtsträgers oder einer seiner Gebietskörperschaften anheimfallen.
 
 (2) Anbieter im Sinne dieses Gesetzes sind Kryptowerte-Dienstleister und Kryptowerte-Betreiber, die eine oder mehrere Kryptowerte-Dienstleistungen anbieten, die Tauschgeschäfte für oder im Namen eines zu meldenden Nutzers bewirken.
 
@@ -105,7 +115,15 @@
 
 1. Kryptowerte-Dienstleister, deren Herkunftsmitgliedstaat im Sinne des Artikels 3 Absatz 1 Nummer 33 der Verordnung (EU) 2023/1114 die Bundesrepublik Deutschland ist, und
 
-2. Kryptowerte-Betreiber, die a)im Inland steuerlich ansässig sind,b)ihren Satzungs- oder Vertragssitz im Inland haben und entweder im Inland Träger von Rechten und Pflichten sind oder verpflichtet sind, gegenüber einer inländischen Finanzbehörde Steuererklärungen oder andere Steuerinformationen abzugeben,c)ihren Verwaltungssitz im Inland haben oderd)ihre reguläre Geschäftstätigkeit im Inland ausüben. im Inland steuerlich ansässig sind, ihren Satzungs- oder Vertragssitz im Inland haben und entweder im Inland Träger von Rechten und Pflichten sind oder verpflichtet sind, gegenüber einer inländischen Finanzbehörde Steuererklärungen oder andere Steuerinformationen abzugeben, ihren Verwaltungssitz im Inland haben oder ihre reguläre Geschäftstätigkeit im Inland ausüben.
+2. Kryptowerte-Betreiber, die
+
+a) im Inland steuerlich ansässig sind,
+
+b) ihren Satzungs- oder Vertragssitz im Inland haben und entweder im Inland Träger von Rechten und Pflichten sind oder verpflichtet sind, gegenüber einer inländischen Finanzbehörde Steuererklärungen oder andere Steuerinformationen abzugeben,
+
+c) ihren Verwaltungssitz im Inland haben oder
+
+d) ihre reguläre Geschäftstätigkeit im Inland ausüben.
 
 (2) Ein Kryptowerte-Betreiber, der die Voraussetzungen des Absatzes 1 Nummer 2 Buchstabe b, c oder d erfüllt, unterliegt nicht den Pflichten dieses Gesetzes, wenn er solche Pflichten in einem anderen Mitgliedstaat der Europäischen Union oder einem qualifizierten Drittstaat erfüllt, weil er dort steuerlich ansässig ist.
 
@@ -145,9 +163,31 @@ Ein Anbieter muss einen Kryptowerte-Nutzer oder eine beherrschende Person ab dem
 
 (1) Die Selbstauskunft eines Kryptowerte-Nutzers oder einer beherrschenden Person ist nur dann gültig, wenn sie von diesem Kryptowerte-Nutzer oder dieser beherrschenden Person unterzeichnet oder anderweitig bestätigt wurde, sie spätestens auf den Tag ihres Eingangs beim Anbieter datiert ist und sie die folgenden Informationen enthält:
 
-1. bei Kryptowerte-Nutzern, die natürliche Personen sind, und bei beherrschenden Personen: a)Vor- und Nachname,b)Anschrift,c)jeden Ansässigkeitsstaat,d)Steueridentifikationsnummer oder deren funktionale Entsprechung für jeden Ansässigkeitsstaat unde)Geburtsdatum, Vor- und Nachname, Anschrift, jeden Ansässigkeitsstaat, Steueridentifikationsnummer oder deren funktionale Entsprechung für jeden Ansässigkeitsstaat und Geburtsdatum,
+1. bei Kryptowerte-Nutzern, die natürliche Personen sind, und bei beherrschenden Personen:
 
-2. bei Kryptowerte-Nutzern, die Rechtsträger sind: a)Firma,b)Anschrift,c)jeden Ansässigkeitsstaat,d)Steueridentifikationsnummer oder deren funktionale Entsprechung für jeden Ansässigkeitsstaat unde)sofern es sich bei dem Rechtsträger nicht um einen aktiven Rechtsträger oder eine ausgenommene Person handelt, die Funktion oder die Funktionen, aufgrund derer die jeweilige zu meldende Person als beherrschende Person des Rechtsträgers anzusehen ist, wenn dies noch nicht im Rahmen der Erfüllung der Sorgfaltspflichten nach § 10 Absatz 1 Nummer 2 des Geldwäschegesetzes oder vergleichbaren Vorschriften in einem anderen Staat, denen der Anbieter unterliegt, festgestellt wurde. Firma, Anschrift, jeden Ansässigkeitsstaat, Steueridentifikationsnummer oder deren funktionale Entsprechung für jeden Ansässigkeitsstaat und sofern es sich bei dem Rechtsträger nicht um einen aktiven Rechtsträger oder eine ausgenommene Person handelt, die Funktion oder die Funktionen, aufgrund derer die jeweilige zu meldende Person als beherrschende Person des Rechtsträgers anzusehen ist, wenn dies noch nicht im Rahmen der Erfüllung der Sorgfaltspflichten nach § 10 Absatz 1 Nummer 2 des Geldwäschegesetzes oder vergleichbaren Vorschriften in einem anderen Staat, denen der Anbieter unterliegt, festgestellt wurde.
+a) Vor- und Nachname,
+
+b) Anschrift,
+
+c) jeden Ansässigkeitsstaat,
+
+d) Steueridentifikationsnummer oder deren funktionale Entsprechung für jeden Ansässigkeitsstaat und
+
+e) Geburtsdatum,
+
+2. bei Kryptowerte-Nutzern, die Rechtsträger sind:
+
+a) Firma,
+
+b) Anschrift,
+
+c) jeden Ansässigkeitsstaat,
+
+d) Steueridentifikationsnummer oder deren funktionale Entsprechung für jeden Ansässigkeitsstaat und
+
+e) sofern es sich bei dem Rechtsträger nicht um einen aktiven Rechtsträger oder eine ausgenommene Person handelt, die Funktion oder die Funktionen, aufgrund derer die jeweilige zu meldende Person als beherrschende Person des Rechtsträgers anzusehen ist, wenn dies noch nicht im Rahmen der Erfüllung der Sorgfaltspflichten nach § 10 Absatz 1 Nummer 2 des Geldwäschegesetzes oder vergleichbaren Vorschriften in einem anderen Staat, denen der Anbieter unterliegt, festgestellt wurde.
+
+Satz 1 Nummer 1 Buchstabe d und Nummer 2 Buchstabe d gilt nicht, wenn der Ansässigkeitsstaat des Kryptowerte-Nutzers oder der beherrschenden Person keine oder keine der Steueridentifikationsnummer funktional entsprechende Nummer zuteilt.
 
 (2) Die Selbstauskunft eines Kryptowerte-Nutzers, der ein Rechtsträger ist, hat zudem zu enthalten:
 
@@ -187,9 +227,39 @@ Meldezeitraum ist das Kalenderjahr.
 
 (1) Gemäß § 9 Absatz 1 Satz 1 sind die folgenden Informationen zu melden:
 
-1. zum Anbieter: a)sein Name und gegebenenfalls seine Firma,b)seine Anschrift,c)seine Steueridentifikationsnummer oder deren funktionale Entsprechung undd)falls vorhanden, die ihm nach § 17 Absatz 3 erteilte Registriernummer und die globale Rechtsträgerkennung, sein Name und gegebenenfalls seine Firma, seine Anschrift, seine Steueridentifikationsnummer oder deren funktionale Entsprechung und falls vorhanden, die ihm nach § 17 Absatz 3 erteilte Registriernummer und die globale Rechtsträgerkennung,
+1. zum Anbieter:
 
-2. für jeden zu meldenden Nutzer sowie jede zu meldende beherrschende Person: a)die Informationen nach § 6 Absatz 1 Satz 1 Nummer 1 und 2 Buchstabe a bis d sowie den Geburtsort, sofern der Anbieter nach innerstaatlichem Recht verpflichtet ist, diesen zu beschaffen und zu melden, undb)für jede Art von einem zu meldenden Kryptowert, für den der Anbieter innerhalb des Meldezeitraums eine zu meldende Transaktion durchgeführt hat: aa)die vollständige Bezeichnung der Art des zu meldenden Kryptowerts,bb)bei Erwerben gegen eine Fiat-Währung den gezahlten aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,cc)bei Verkäufen gegen eine Fiat-Währung den erhaltenen aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,dd)bei Erwerben gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,ee)bei Verkäufen gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,ff)den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Massenzahlungstransaktionen,gg)bei nicht unter die Doppelbuchstaben bb und dd fallenden Übertragungen an den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist,hh)bei nicht unter die Doppelbuchstaben cc, ee und ff fallenden Übertragungen durch den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist, undii)bei vom Anbieter durchgeführten Übertragungen an Kryptowert-Adressen, von denen dem Anbieter nicht bekannt ist, ob sie mit einem Anbieter von Kryptowerte-Dienstleistungen oder einem Finanzinstitut verbunden sind, den aggregierten beizulegenden Marktwert sowie die Anzahl der Einheiten und die Informationen nach § 6 Absatz 1 Satz 1 Nummer 1 und 2 Buchstabe a bis d sowie den Geburtsort, sofern der Anbieter nach innerstaatlichem Recht verpflichtet ist, diesen zu beschaffen und zu melden, und für jede Art von einem zu meldenden Kryptowert, für den der Anbieter innerhalb des Meldezeitraums eine zu meldende Transaktion durchgeführt hat: aa)die vollständige Bezeichnung der Art des zu meldenden Kryptowerts,bb)bei Erwerben gegen eine Fiat-Währung den gezahlten aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,cc)bei Verkäufen gegen eine Fiat-Währung den erhaltenen aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,dd)bei Erwerben gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,ee)bei Verkäufen gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,ff)den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Massenzahlungstransaktionen,gg)bei nicht unter die Doppelbuchstaben bb und dd fallenden Übertragungen an den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist,hh)bei nicht unter die Doppelbuchstaben cc, ee und ff fallenden Übertragungen durch den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist, undii)bei vom Anbieter durchgeführten Übertragungen an Kryptowert-Adressen, von denen dem Anbieter nicht bekannt ist, ob sie mit einem Anbieter von Kryptowerte-Dienstleistungen oder einem Finanzinstitut verbunden sind, den aggregierten beizulegenden Marktwert sowie die Anzahl der Einheiten und die vollständige Bezeichnung der Art des zu meldenden Kryptowerts, bei Erwerben gegen eine Fiat-Währung den gezahlten aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, bei Verkäufen gegen eine Fiat-Währung den erhaltenen aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, bei Erwerben gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, bei Verkäufen gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Massenzahlungstransaktionen, bei nicht unter die Doppelbuchstaben bb und dd fallenden Übertragungen an den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist, bei nicht unter die Doppelbuchstaben cc, ee und ff fallenden Übertragungen durch den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist, und bei vom Anbieter durchgeführten Übertragungen an Kryptowert-Adressen, von denen dem Anbieter nicht bekannt ist, ob sie mit einem Anbieter von Kryptowerte-Dienstleistungen oder einem Finanzinstitut verbunden sind, den aggregierten beizulegenden Marktwert sowie die Anzahl der Einheiten und
+a) sein Name und gegebenenfalls seine Firma,
+
+b) seine Anschrift,
+
+c) seine Steueridentifikationsnummer oder deren funktionale Entsprechung und
+
+d) falls vorhanden, die ihm nach § 17 Absatz 3 erteilte Registriernummer und die globale Rechtsträgerkennung,
+
+2. für jeden zu meldenden Nutzer sowie jede zu meldende beherrschende Person:
+
+a) die Informationen nach § 6 Absatz 1 Satz 1 Nummer 1 und 2 Buchstabe a bis d sowie den Geburtsort, sofern der Anbieter nach innerstaatlichem Recht verpflichtet ist, diesen zu beschaffen und zu melden, und
+
+b) für jede Art von einem zu meldenden Kryptowert, für den der Anbieter innerhalb des Meldezeitraums eine zu meldende Transaktion durchgeführt hat:
+
+aa) die vollständige Bezeichnung der Art des zu meldenden Kryptowerts,
+
+bb) bei Erwerben gegen eine Fiat-Währung den gezahlten aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,
+
+cc) bei Verkäufen gegen eine Fiat-Währung den erhaltenen aggregierten Gesamtbruttobetrag, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,
+
+dd) bei Erwerben gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,
+
+ee) bei Verkäufen gegen andere zu meldende Kryptowerte den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen,
+
+ff) den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Massenzahlungstransaktionen,
+
+gg) bei nicht unter die Doppelbuchstaben bb und dd fallenden Übertragungen an den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist,
+
+hh) bei nicht unter die Doppelbuchstaben cc, ee und ff fallenden Übertragungen durch den zu meldenden Nutzer den aggregierten beizulegenden Marktwert, die Anzahl der Einheiten und die Anzahl der zu meldenden Transaktionen, aufgeschlüsselt nach Übertragungsart, sofern diese dem Anbieter bekannt ist, und
+
+ii) bei vom Anbieter durchgeführten Übertragungen an Kryptowert-Adressen, von denen dem Anbieter nicht bekannt ist, ob sie mit einem Anbieter von Kryptowerte-Dienstleistungen oder einem Finanzinstitut verbunden sind, den aggregierten beizulegenden Marktwert sowie die Anzahl der Einheiten und
 
 3. für jede zu meldende beherrschende Person die Funktion oder die Funktionen, aufgrund derer sie als beherrschende Person des Rechtsträgers anzusehen ist.
 
@@ -215,7 +285,17 @@ Anbieter haben jedem zu meldenden Nutzer und jeder zu meldenden beherrschenden P
 
 1. eine Beschreibung der Prozesse, die zur Erfüllung der Sorgfalts- und Meldepflichten für einen Meldezeitraum angewandt werden, einschließlich der automationstechnischen, operativen und organisatorischen Vorkehrungen, insbesondere der relevanten Geschäftsbeziehungen, Zuständigkeiten und Fristen, sowie aller Änderungen hierzu, bis spätestens zum Ablauf des jeweiligen Meldezeitraums, auf den sich die Aufzeichnungen beziehen,
 
-2. für jeden zu meldenden Nutzer und jede zu meldende beherrschende Person die folgenden Informationen sowie den jeweiligen Zeitpunkt und das Ergebnis ihrer Verarbeitung zum Zeitpunkt der jeweiligen Verarbeitung: a)Informationen, die im Zusammenhang mit der Beschaffung der Selbstauskunft nach § 4 Absatz 1 Satz 1, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, anfallen,b)Informationen, die bei der Durchführung der Plausibilitätsprüfung nach § 4 Absatz 1 Satz 3 und 4, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, anfallen,c)Informationen bezüglich der in § 4 Absatz 2 Satz 1, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, genannten Änderung der Umstände sowie die daraufhin eingeholte neue Selbstauskunft oder eine Erklärung einschließlich der dort genannten Belege,d)die in § 5 Absatz 2 Satz 1 genannten Hinweise,e)die Feststellung nach § 5 Absatz 3 Satz 1 und die ihr zugrunde gelegten Informationen. Informationen, die im Zusammenhang mit der Beschaffung der Selbstauskunft nach § 4 Absatz 1 Satz 1, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, anfallen, Informationen, die bei der Durchführung der Plausibilitätsprüfung nach § 4 Absatz 1 Satz 3 und 4, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, anfallen, Informationen bezüglich der in § 4 Absatz 2 Satz 1, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, genannten Änderung der Umstände sowie die daraufhin eingeholte neue Selbstauskunft oder eine Erklärung einschließlich der dort genannten Belege, die in § 5 Absatz 2 Satz 1 genannten Hinweise, die Feststellung nach § 5 Absatz 3 Satz 1 und die ihr zugrunde gelegten Informationen.
+2. für jeden zu meldenden Nutzer und jede zu meldende beherrschende Person die folgenden Informationen sowie den jeweiligen Zeitpunkt und das Ergebnis ihrer Verarbeitung zum Zeitpunkt der jeweiligen Verarbeitung:
+
+a) Informationen, die im Zusammenhang mit der Beschaffung der Selbstauskunft nach § 4 Absatz 1 Satz 1, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, anfallen,
+
+b) Informationen, die bei der Durchführung der Plausibilitätsprüfung nach § 4 Absatz 1 Satz 3 und 4, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, anfallen,
+
+c) Informationen bezüglich der in § 4 Absatz 2 Satz 1, auch in Verbindung mit § 5 Absatz 1 oder 3 Satz 5, genannten Änderung der Umstände sowie die daraufhin eingeholte neue Selbstauskunft oder eine Erklärung einschließlich der dort genannten Belege,
+
+d) die in § 5 Absatz 2 Satz 1 genannten Hinweise,
+
+e) die Feststellung nach § 5 Absatz 3 Satz 1 und die ihr zugrunde gelegten Informationen.
 
 3. für jeden zu meldenden Nutzer und jede zu meldende beherrschende Person die nach § 11 gemeldeten Informationen, den jeweiligen Zeitpunkt der Meldung sowie die maßgeblichen Informationen, die der Anwendung des Meldeverfahrens nach § 12 Satz 1 zugrunde gelegen haben, bis zum 31. Juli des Kalenderjahres, das auf den Meldezeitraum folgt, auf den sich die Aufzeichnungen beziehen, und
 
@@ -264,6 +344,8 @@ Zuständige Behörde im Sinne dieses Gesetzes ist das Bundesministerium der Fina
 5. alle Mitgliedstaaten der Europäischen Union, in denen zu meldende Nutzer steuerlich ansässig sind, und
 
 6. alle qualifizierten Drittstaaten nach § 2 Absatz 2, 3, 4 oder 6 Satz 2.
+
+Der Kryptowerte-Betreiber hat dem Bundeszentralamt für Steuern jede Änderung der in Satz 1 genannten Informationen oder den Wegfall der Voraussetzungen nach Absatz 1 unverzüglich nach Eintritt der Änderung mitzuteilen.
 
 (3) Das Bundeszentralamt für Steuern weist dem Kryptowerte-Betreiber eine individuelle Registriernummer zu und teilt diese sowie die in Absatz 2 Satz 1 genannten Informationen und alle Änderungen dieser Informationen den zuständigen Behörden aller anderen Mitgliedstaaten der Europäischen Union auf elektronischem Wege mit, indem es die Informationen in das Register nach Artikel 8ad Absatz 10 der Richtlinie 2011/16/EU einstellt.
 

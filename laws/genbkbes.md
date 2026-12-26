@@ -1,13 +1,11 @@
-# Statut der Genossenschaftsbank Berlin (Anlage zur Anordnung über das
-Statut der Genossenschaftsbank Berlin)
+# Statut der Genossenschaftsbank Berlin (Anlage zur Anordnung über das Statut der Genossenschaftsbank Berlin)
 
 **Abkürzung:** GenBkBES
 **Ausfertigungsdatum:** 1990-03-30
 
 ---
 
-## I.: Stellung der Genossenschaftsbank
-Berlin
+## I.: Stellung der Genossenschaftsbank Berlin
 
 ### § 1
 
@@ -91,6 +89,8 @@ Die Organe der Bank sind der Vorstand und der Verwaltungsrat.
 
 - drei Vertreter der Belegschaft (darunter mindestens ein Vertreter der Zweigniederlassungen).
 
+Der Verwaltungsrat kann die Anzahl seiner Mitglieder und weitere Vertreter aus dem Kreis der Beteiligten am Eigenkapital der Bank gemäß § 5 Abs. 2 bestimmen, sofern diese nicht bereits vertreten sind.
+
 (3) Die Mitglieder des Verwaltungsrates werden von den sie delegierenden Institutionen gemäß Abs. 2 vorgeschlagen. Der Verwaltungsrat konstituiert sich in Übereinstimmung mit den Genossenschaftsverbänden.
 
 (4) Der Verwaltungsrat ist beschlußfähig, wenn mindestens die Hälfte seiner Mitglieder an der Beschlußfassung teilnimmt. Der Verwaltungsrat faßt seine Beschlüsse mit einfacher Stimmenmehrheit, sofern nichts anderes bestimmt ist. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
@@ -137,8 +137,16 @@ Die Organe der Bank sind der Vorstand und der Verwaltungsrat.
 
 (4) Das bisherige Dienstsiegel der Bank für Landwirtschaft und Nahrungsgüterwirtschaft der DDR gilt bis zur Einführung des Dienstsiegels der Genossenschaftsbank Berlin weiter.
 
-### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel IV Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage II Kapitel IV Abschnitt III (BGBl. II 1990, 889, 1199)
+
+Abschnitt III Folgendes Recht der Deutschen Demokratischen Republik bleibt mit folgenden Maßgaben in Kraft:
 
 1. bis 4. ...
 
-5. Anordnung über das Statut der Genossenschaftsbank Berlin vom 30. März 1990 (GBl. I Nr. 27 S. 251), geändert durch Anordnung Nr. 2 über das Statut der Genossenschaftsbank Berlin vom 23. August 1990 (GBl. I Nr. 58 S. 1426) mit folgender Maßgabe: Der Minister der Finanzen kann im Einvernehmen mit dem Bundesminister der Finanzen durch Rechtsverordnung das Statut der Genossenschaftsbank Berlin ändern, soweit dies zur Herstellung einer gesunden Struktur des genossenschaftlichen Bankwesens und zur Anpassung der Rechtsverhältnisse der Genossenschaftsbank Berlin an die anderer Kreditinstitute erforderlich ist. In der Verordnung kann auch die Umwandlung der Genossenschaftsbank Berlin in eine Kapitalgesellschaft vorgesehen oder zugelassen werden. Nach Herstellung der deutschen Einheit geht die Verordnungsermächtigung auf den Bundesminister der Finanzen über.
+5. Anordnung über das Statut der Genossenschaftsbank Berlin vom 30. März 1990 (GBl. I Nr. 27 S. 251), geändert durch Anordnung Nr. 2 über das Statut der Genossenschaftsbank Berlin vom 23. August 1990 (GBl. I Nr. 58 S. 1426)
+
+mit folgender Maßgabe:
+
+Der Minister der Finanzen kann im Einvernehmen mit dem Bundesminister der Finanzen durch Rechtsverordnung das Statut der Genossenschaftsbank Berlin ändern, soweit dies zur Herstellung einer gesunden Struktur des genossenschaftlichen Bankwesens und zur Anpassung der Rechtsverhältnisse der Genossenschaftsbank Berlin an die anderer Kreditinstitute erforderlich ist. In der Verordnung kann auch die Umwandlung der Genossenschaftsbank Berlin in eine Kapitalgesellschaft vorgesehen oder zugelassen werden. Nach Herstellung der deutschen Einheit geht die Verordnungsermächtigung auf den Bundesminister der Finanzen über.
+
+...

@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Felix Mendelssohn Bartholdy)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Felix Mendelssohn Bartholdy)
 
 **Abkürzung:** Münz5DMBek 1984-09
 **Ausfertigungsdatum:** 1984-09-20
@@ -18,12 +17,30 @@ Deutschen Mark (Gedenkmünze Felix Mendelssohn Bartholdy)
 
 (5) Die Bildseite zeigt das Hüftbild des Komponisten vor dem Hintergrund eines Notenblattausschnitts aus der Ouvertüre zu "Ein Sommernachtstraum". Die Umschrift lautet:
 
+"FELIX MENDELSSOHN BARTHOLDY
+
+1809-1847".
+
 (6) Die Wertseite trägt einen Adler und die Umschrift:
 
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK 1984".
+
 (7) Das Münzzeichen "J" der Hamburgischen Münze befindet sich zwischen zwei Federn der linken Schwinge des Adlers. Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"IHR TÖNE SCHWINGT EUCH FREUDIG
+
+DURCH DIE SAITEN".
 
 (8) Zwischen Ende und Anfang der Randschrift ist ein doppelblättriges Eichenblattornament mit zwei Eicheln eingeprägt.
 
 (9) Der Entwurf der Münze stammt von Carl Vezerfi-Clemm, München.
 
+(10) Dies wird namens der Bundesregierung bekanntgemacht.
+
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: Nichtdarstellbare Abbildung, Fundstelle: BGBl I 1984, 1258)

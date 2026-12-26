@@ -8,19 +8,23 @@
 
 ### § 1 — Anwendungsbereich
 
-(1) Dieses Gesetz gilt für in dem in Artikel 3 des Einigungsvertrages genannten Gebiet belegene Grundstücke privater Eigentümer, sofern sie frühestens seit dem 9. Mai 1945 und vor dem 3. Oktober 1990 für die Erfüllung einer Verwaltungsaufgabe tatsächlich in Anspruch genommen wurden, einer Verwaltungsaufgabe noch dienen und Der Bebauung mit einem Gebäude steht es gleich, wenn das Grundstück oder Gebäude mit erheblichem baulichen Aufwand für die öffentliche Nutzung verändert worden ist. Der Begriff der baulichen Anlage bestimmt sich nach § 12 Abs. 3 des Sachenrechtsbereinigungsgesetzes. Als bauliche Anlage gelten auch Absetzteiche und vergleichbare Anlagen der Abwasserentsorgung sowie Deponien. Dient das Gebäude oder die bauliche Anlage auch anderen als öffentlichen Zwecken, findet dieses Gesetz nur im Fall überwiegender öffentlicher Nutzung Anwendung. Bebauten Grundstücken nach Satz 1 Nr. 2 gleichgestellt sind unbebaute Grundstücke innerhalb militärischer Liegenschaften.
+(1) Dieses Gesetz gilt für in dem in Artikel 3 des Einigungsvertrages genannten Gebiet belegene Grundstücke privater Eigentümer, sofern sie frühestens seit dem 9. Mai 1945 und vor dem 3. Oktober 1990 für die Erfüllung einer Verwaltungsaufgabe tatsächlich in Anspruch genommen wurden, einer Verwaltungsaufgabe noch dienen und
 
-1.
+1. Verkehrsflächen im Sinne dieses Gesetzes sind oder
 
-2.
+2. vor dem 3. Oktober 1990 für die Erfüllung einer sonstigen Verwaltungsaufgabe mit einem Gebäude oder einer sonstigen baulichen Anlage bebaut worden sind.
 
-(2) Das Gesetz findet keine Anwendung, wenn Eine nur vorübergehende Nutzung im Sinne der Nummer 2 liegt nicht vor, wenn nach dem Inhalt des Vertrages oder den Umständen seines Abschlusses die vertragliche Nutzung nur bis zu einer dem öffentlichen Zweck entsprechenden Regelung der Eigentumsverhältnisse an dem Grundstück fortdauern sollte.
+Der Bebauung mit einem Gebäude steht es gleich, wenn das Grundstück oder Gebäude mit erheblichem baulichen Aufwand für die öffentliche Nutzung verändert worden ist. Der Begriff der baulichen Anlage bestimmt sich nach § 12 Abs. 3 des Sachenrechtsbereinigungsgesetzes. Als bauliche Anlage gelten auch Absetzteiche und vergleichbare Anlagen der Abwasserentsorgung sowie Deponien. Dient das Gebäude oder die bauliche Anlage auch anderen als öffentlichen Zwecken, findet dieses Gesetz nur im Fall überwiegender öffentlicher Nutzung Anwendung. Bebauten Grundstücken nach Satz 1 Nr. 2 gleichgestellt sind unbebaute Grundstücke innerhalb militärischer Liegenschaften.
 
-1.
+(2) Das Gesetz findet keine Anwendung, wenn
 
-2.
+1. der Fortbestand der öffentlichen Nutzung auf Grund eines nach dem 3. Oktober 1990 begründeten dinglichen Rechts gesichert ist,
 
-3.
+2. das Grundstück nach einem der öffentlichen Nutzung zugrunde liegenden Miet-, Pacht- oder sonstigen Nutzungsvertrag dem öffentlichen Zweck nur vorübergehend, insbesondere für eine im Vertrag bestimmte Zeit dienen soll, oder
+
+3. vor dem Inkrafttreten dieses Gesetzes zur Bereinigung der Rechtsverhältnisse an dem Grundstück ein anderer Vertrag abgeschlossen oder ein rechtskräftiges Urteil oder ein bestandskräftiger Verwaltungsakt ergangen ist.
+
+Eine nur vorübergehende Nutzung im Sinne der Nummer 2 liegt nicht vor, wenn nach dem Inhalt des Vertrages oder den Umständen seines Abschlusses die vertragliche Nutzung nur bis zu einer dem öffentlichen Zweck entsprechenden Regelung der Eigentumsverhältnisse an dem Grundstück fortdauern sollte.
 
 ### § 2 — Begriffsbestimmungen
 
@@ -28,15 +32,15 @@
 
 (2) Verkehrsflächen im Sinne dieses Gesetzes sind
 
-1.
+1. dem öffentlichen Verkehr gewidmete oder kraft Gesetzes als öffentlich oder gewidmet geltende Straßen, Wege und Plätze einschließlich Zubehör und Nebenanlagen;
 
-2.
+2. die Bundeswasserstraßen nach § 1 Absatz 1 und 6 des Bundeswasserstraßengesetzes, Betten sonstiger oberirdischer Gewässer, Stauanlagen, Anlagen des Hochwasserschutzes und des Küstenschutzes sowie Hafenanlagen;
 
-3.
+3. Flächen mit Eisenbahninfrastruktur im Sinne des § 2 Abs. 3 des Allgemeinen Eisenbahngesetzes oder mit Bahnanlagen im Sinne des § 4 Abs. 1 der Eisenbahn-Bau- und Betriebsordnung, befestigte Haltestellen des Kraftomnibusverkehrs sowie die Betriebsanlagen nach § 1 Abs. 7 der Verordnung über den Bau und Betrieb der Straßenbahnen für Straßenbahnen und Obusse im Sinne von § 4 Abs. 1 bis 3 des Personenbeförderungsgesetzes;
 
-4.
+4. militärische und zivile Flugplätze;
 
-5.
+5. öffentliche Parkflächen und Grünanlagen.
 
 (3) Öffentlicher Nutzer im Sinne dieses Gesetzes ist die juristische Person des öffentlichen Rechts, die für die Verkehrsfläche unterhaltungspflichtig ist oder das Gebäude oder die bauliche Anlage für die Erfüllung der Verwaltungsaufgabe nutzt. Bei Gewässerbetten und Hochwasserschutzanlagen ist öffentlicher Nutzer im Sinne dieses Gesetzes die Körperschaft des öffentlichen Rechts, der die Unterhaltungspflicht obliegt. Wird die Unterhaltungspflicht durch einen Wasser- und Bodenverband wahrgenommen, so ist öffentlicher Nutzer die Gemeinde. Öffentlicher Nutzer ist auch eine juristische Person des Privatrechts, wenn die Mehrheit der Kapitalanteile oder der Stimmrechte juristischen Personen des öffentlichen Rechts unmittelbar oder mittelbar zusteht. Für juristische Personen des Privatrechts, die eine Verwaltungsaufgabe nach Absatz 1 Satz 1 wahrnehmen, kommt es auf die Beteiligungsverhältnisse oder die Verteilung der Stimmrechte nicht an.
 
@@ -58,9 +62,9 @@
 
 (1) Ansprüche nach diesem Gesetz erstrecken sich
 
-1.
+1. bei der Nutzung von Gebäuden auf die Fläche, die für die zweckentsprechende Nutzung eines Gebäudes der entsprechenden Art ortsüblich ist und
 
-2.
+2. bei der Nutzung baulicher Anlagen und Verkehrsflächen auf die zur bestimmungsgemäßen Nutzung erforderliche Fläche (Funktionsfläche).
 
 (2) Grundstücksteile, auf die sich der Anspruch des Nutzers nicht erstreckt, sind mitzuerwerben, wenn sie nicht in angemessenem Umfang baulich oder wirtschaftlich nutzbar sind (Restflächen).
 
@@ -96,8 +100,7 @@
 
 (2) Sind die Rechte des öffentlichen Nutzers aus § 3 Abs. 1 und 3 nach Absatz 1 erloschen, so kann der Grundstückseigentümer verlangen, dass der öffentliche Nutzer das Grundstück nach den Vorschriften dieses Gesetzes ankauft oder dass unter den Voraussetzungen des § 3 Abs. 3 Satz 1 eine entgeltliche Dienstbarkeit nach diesem Gesetz bestellt wird. § 3 Abs. 1 Satz 2 und 3, Abs. 2 und Abs. 3 Satz 2 und 3 gilt entsprechend.
 
-### § 9 — Vorläufiges Nutzungsentgelt, vorläufiges Besitzrecht; Aufgabe der
-öffentlichen Nutzung
+### § 9 — Vorläufiges Nutzungsentgelt, vorläufiges Besitzrecht; Aufgabe der öffentlichen Nutzung
 
 (1) Bis zur Bereinigung der Rechtsverhältnisse nach diesem Gesetz kann der Grundstückseigentümer von dem öffentlichen Nutzer die Zahlung eines Nutzungsentgeltes in Höhe von 8 Prozent des Betrages jährlich verlangen, der im Zeitpunkt der Geltendmachung des Anspruchs als Kaufpreis nach § 5 oder § 6 zu zahlen wäre, sowie die Freistellung von den öffentlichen Lasten des Grundstücks. Der Anspruch entsteht von dem Zeitpunkt an, in dem der Grundstückseigentümer ihn gegenüber dem öffentlichen Nutzer schriftlich geltend macht; einer erneuten schriftlichen Geltendmachung bedarf es nicht, wenn der Grundstückseigentümer nach Artikel 233 § 2a Abs. 9 Satz 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche verfahren ist. § 44 Abs. 1 des Sachenrechtsbereinigungsgesetzes gilt entsprechend. Der öffentliche Nutzer ist gegenüber dem Grundstückseigentümer zum Besitz berechtigt; andere Bestimmungen, aus denen sich ein Besitzrecht des öffentlichen Nutzers ergibt, bleiben unberührt.
 

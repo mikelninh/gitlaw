@@ -2,7 +2,7 @@
 
 **Abkürzung:** SaRegG
 **Ausfertigungsdatum:** 2017-07-17
-**Stand:** Geändert durch Art. 16a Abs. 1 G v. 28.4.2020 I 960
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 6 G v. 12.5.2026 I Nr. 143
 
 ---
 
@@ -20,7 +20,13 @@
 
 2. die Pflicht der Entnahmeeinrichtung, die in Absatz 2 Satz 1 aufgeführten personenbezogenen Daten zu erheben und diese sowie die Spendenkennungssequenz oder die eindeutige Spendennummer nach Absatz 2 Satz 2 für die in Absatz 4 Satz 2 bis 4 genannte Dauer zu speichern,
 
-3. den Umfang der Verarbeitung der personenbezogenen Daten des Samenspenders bei der Entnahmeeinrichtung sowie a)die Übermittlungsverpflichtung bezüglich seiner personenbezogenen Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte,b)die Speicherung seiner personenbezogenen Daten in dem Samenspenderregister sowie deren Speicherungsdauer undc)das Recht, über Absatz 2 hinausgehende freiwillige Angaben jederzeit gemäß Absatz 3 Satz 2 widerrufen zu können, die Übermittlungsverpflichtung bezüglich seiner personenbezogenen Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte, die Speicherung seiner personenbezogenen Daten in dem Samenspenderregister sowie deren Speicherungsdauer und das Recht, über Absatz 2 hinausgehende freiwillige Angaben jederzeit gemäß Absatz 3 Satz 2 widerrufen zu können,
+3. den Umfang der Verarbeitung der personenbezogenen Daten des Samenspenders bei der Entnahmeeinrichtung sowie
+
+a) die Übermittlungsverpflichtung bezüglich seiner personenbezogenen Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte,
+
+b) die Speicherung seiner personenbezogenen Daten in dem Samenspenderregister sowie deren Speicherungsdauer und
+
+c) das Recht, über Absatz 2 hinausgehende freiwillige Angaben jederzeit gemäß Absatz 3 Satz 2 widerrufen zu können,
 
 4. die Tatsache, dass das Bundesinstitut für Arzneimittel und Medizinprodukte den Samenspender von der Speicherung seiner personenbezogenen Daten in Kenntnis setzen und dass es dazu bei Bedarf eine Anfrage zu seinen Anschriftsdaten bei der Meldebehörde durchführen wird,
 
@@ -29,6 +35,8 @@
 6. das Verfahren der Auskunftserteilung und die Verpflichtung des Bundesinstituts für Arzneimittel und Medizinprodukte, den Samenspender über eine ihn betreffende Auskunftserteilung und darüber zu informieren, dass das Bundesinstitut für Arzneimittel und Medizinprodukte dazu eine Anfrage zu seinen Anschriftsdaten bei der Meldebehörde durchführen wird, sowie
 
 7. den Ausschluss der Feststellung der rechtlichen Vaterschaft des Samenspenders gemäß § 1600d Absatz 4 des Bürgerlichen Gesetzbuchs.
+
+Der Samenspender hat der Entnahmeeinrichtung schriftlich zu bestätigen, dass er gemäß Satz 1 aufgeklärt worden ist und die dort genannten Aufklärungsinhalte verstanden hat.
 
 (2) Bei der Gewinnung von Samen zur heterologen Verwendung für eine ärztlich unterstützte künstliche Befruchtung hat die Entnahmeeinrichtung folgende personenbezogene Daten des Samenspenders zu erheben und zu speichern:
 
@@ -42,13 +50,15 @@
 
 5. Anschrift.
 
+Die Entnahmeeinrichtung hat bei der Gewinnung von Samen zusätzlich zu den in Satz 1 genannten Daten des Samenspenders die Spendenkennungssequenz nach § 41b Absatz 1 Satz 3 der Arzneimittel- und Wirkstoffherstellungsverordnung (Spendenkennungssequenz) oder die eindeutige Spendennummer nach § 41b Absatz 2 Satz 1 der Arzneimittel- und Wirkstoffherstellungsverordnung (eindeutige Spendennummer) zu speichern.
+
 (3) Aufgrund einer schriftlichen Einwilligung des Samenspenders hat die Entnahmeeinrichtung zusätzlich zu den in Absatz 2 genannten Pflichtangaben weitere Angaben des Samenspenders zu dessen Person und Beweggründen für die Samenspende zu speichern. Die Einwilligung kann jederzeit schriftlich oder in Textform gegenüber der Entnahmeeinrichtung oder dem Bundesinstitut für Arzneimittel und Medizinprodukte widerrufen werden.
 
 (4) Die Daten nach den Absätzen 2 und 3 sind getrennt von den Angaben zu speichern, die nach § 5 der TPG-Gewebeverordnung von der Entnahmeeinrichtung in der Spenderakte und im Entnahmebericht zu dokumentieren sind. Die Daten sind nach Ablauf von zehn Jahren nach der Gewinnung des Samens zu löschen. Die Daten sind unverzüglich zu löschen, wenn der Samenspender der heterologen Verwendung des Samens vor der Verwendung schriftlich oder in Textform widerspricht. Die Daten nach Absatz 3 Satz 1 sind unverzüglich zu löschen, wenn der Samenspender seine Einwilligung gegenüber der Entnahmeeinrichtung nach Absatz 3 Satz 2 widerrufen hat.
 
 ### § 3 — Pflichten der Entnahmeeinrichtung bei der Abgabe von Samen zur heterologen Verwendung für eine künstliche Befruchtung
 
-(1) Die Entnahmeeinrichtung darf Samen zur heterologen Verwendung nur an eine Einrichtung der medizinischen Versorgung im Sinne des § 1a Nummer 9 des Transplantationsgesetzes (Einrichtung der medizinischen Versorgung) und nur abgeben, wenn die Voraussetzung nach § 2 Absatz 1 Satz 2 erfüllt ist.
+(1) Die Entnahmeeinrichtung darf Samen zur heterologen Verwendung nur an eine Einrichtung der medizinischen Versorgung im Sinne des § 1a Nummer 13 des Transplantationsgesetzes (Einrichtung der medizinischen Versorgung) und nur abgeben, wenn die Voraussetzung nach § 2 Absatz 1 Satz 2 erfüllt ist.
 
 (2) Bei der Abgabe des Samens zur heterologen Verwendung für eine ärztlich unterstützte künstliche Befruchtung hat die Entnahmeeinrichtung der Einrichtung der medizinischen Versorgung die Spendenkennungssequenz oder die eindeutige Spendennummer zu übermitteln.
 
@@ -60,13 +70,19 @@ Eine Einrichtung der medizinischen Versorgung hat vor einer heterologen Verwendu
 
 2. die Pflicht der Einrichtung der medizinischen Versorgung, die in § 5 Absatz 2 Satz 1 aufgeführten personenbezogenen Daten zu erheben und für die in § 5 Absatz 6 Satz 2 genannte Dauer zu speichern,
 
-3. den Umfang der Verarbeitung der personenbezogenen Daten der Empfängerin der Samenspende bei der Einrichtung der medizinischen Versorgung sowie a)die Übermittlungsverpflichtung bezüglich ihrer personenbezogenen Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte undb)die Speicherung ihrer personenbezogenen Daten im Samenspenderregister sowie deren Speicherungsdauer, die Übermittlungsverpflichtung bezüglich ihrer personenbezogenen Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte und die Speicherung ihrer personenbezogenen Daten im Samenspenderregister sowie deren Speicherungsdauer,
+3. den Umfang der Verarbeitung der personenbezogenen Daten der Empfängerin der Samenspende bei der Einrichtung der medizinischen Versorgung sowie
+
+a) die Übermittlungsverpflichtung bezüglich ihrer personenbezogenen Daten an das Bundesinstitut für Arzneimittel und Medizinprodukte und
+
+b) die Speicherung ihrer personenbezogenen Daten im Samenspenderregister sowie deren Speicherungsdauer,
 
 4. die Verpflichtung des Bundesinstituts für Arzneimittel und Medizinprodukte nach § 10 Absatz 4 Satz 1, auf Antrag einer nach § 10 Absatz 1 anspruchsberechtigten Person Auskunft über den Samenspender aus dem Samenspenderregister zu erteilen,
 
 5. das Verfahren der Auskunftserteilung und
 
 6. den Ausschluss der Feststellung der rechtlichen Vaterschaft des Samenspenders gemäß § 1600d Absatz 4 des Bürgerlichen Gesetzbuchs.
+
+Die Empfängerin der Samenspende hat der Einrichtung der medizinischen Versorgung schriftlich zu bestätigen, dass sie gemäß Satz 1 aufgeklärt worden ist und die dort genannten Aufklärungsinhalte verstanden hat. Sie ist verpflichtet, die Einrichtung der medizinischen Versorgung unter Angabe des Geburtsdatums über die Geburt des Kindes oder der Kinder spätestens drei Monate nach der Geburt zu unterrichten, und hat schriftlich zu versichern, dass sie ihrer Verpflichtung nachkommen wird.
 
 ### § 5 — Pflichten der Einrichtung der medizinischen Versorgung bei heterologer Verwendung von Samen zur künstlichen Befruchtung
 
@@ -81,6 +97,8 @@ Eine Einrichtung der medizinischen Versorgung hat vor einer heterologen Verwendu
 3. Geburtstag und Geburtsort und
 
 4. Anschrift.
+
+Die Einrichtung der medizinischen Versorgung hat zusätzlich zu den personenbezogenen Daten der Empfängerin der Samenspende vor der heterologen Verwendung von Samen den Namen und die Anschrift der Entnahmeeinrichtung, von der sie die zu verwendende Samenspende erhalten hat, sowie die Spendenkennungssequenz oder die eindeutige Spendennummer des heterolog verwendeten Samens zu erheben und zu speichern.
 
 (3) Die Einrichtung der medizinischen Versorgung hat nach der heterologen Verwendung von Samen folgende Daten zu erheben und zu speichern:
 
@@ -143,6 +161,8 @@ Die nach § 6 zu übermittelnden Daten werden in dem Samenspenderregister für d
 1. die Entnahmeeinrichtungen, die Einrichtungen der medizinischen Versorgung und
 
 2. das Bundesinstitut für Arzneimittel und Medizinprodukte
+
+die nach § 2 Absatz 2 Satz 1 und § 2 Absatz 3 Satz 1, § 5 Absatz 2 bis 4 oder § 7 Absatz 4 Satz 1 und 3 erhobenen personenbezogenen Daten ausschließlich für den in § 1 Absatz 2 Satz 1 genannten Zweck verwenden.
 
 (2) Für Entnahmeeinrichtungen und Einrichtungen der medizinischen Versorgung gilt § 7 Absatz 1 und 5 entsprechend.
 
@@ -209,3 +229,5 @@ Die nach § 6 zu übermittelnden Daten werden in dem Samenspenderregister für d
 3. den Namen der Entnahmeeinrichtung, von der sie die Samenspende erhalten haben, und
 
 4. den Zeitpunkt der Verwendung des Samens nach § 5 Absatz 3 Nummer 1
+
+110 Jahre nach der heterologen Verwendung des Samens aufzubewahren, soweit solche Angaben zum Zeitpunkt des Inkrafttretens dieses Gesetzes vorhanden sind. Nach Ablauf der Aufbewahrungsdauer sind die Daten zu löschen.

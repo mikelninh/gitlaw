@@ -19,8 +19,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 ### (XXXX) Art 4 bis 6
 
-### Art 7 — Gesetz zur Übernahme der Beamten und Arbeitnehmer der
-Bundesanstalt für Flugsicherung
+### Art 7 — Gesetz zur Übernahme der Beamten und Arbeitnehmer der Bundesanstalt für Flugsicherung
 
 -
 
@@ -34,7 +33,7 @@ Bundesanstalt für Flugsicherung
 
 (1) Dieses Gesetz tritt am ersten Tage des auf die Verkündung folgenden Kalendermonats in Kraft, soweit in den Absätzen 2 bis 4 nichts anderes bestimmt ist.
 
-(2) Die nachstehenden Vorschriften treten am 1. Januar 1993 in Kraft:
+(2) Die nachstehenden Vorschriften treten am 1. Januar 1993 in Kraft: 1.
 
 2. Artikel 2, 4 bis 8.
 

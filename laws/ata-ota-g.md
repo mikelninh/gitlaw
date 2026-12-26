@@ -2,7 +2,7 @@
 
 **Abkürzung:** ATA-OTA-G
 **Ausfertigungsdatum:** 2019-12-14
-**Stand:** Zuletzt geändert durch Art. 8 G v. 20.7.2022 I 1174
+**Stand:** Zuletzt geändert durch Art. 3 G v. 22.7.2026 I Nr. 225
 
 ---
 
@@ -58,7 +58,11 @@
 
 (1) Die Erlaubnis zum Führen der Berufsbezeichnung ist zurückzunehmen, wenn
 
-1. bei der Erteilung a)der Erlaubnis zum Führen der Berufsbezeichnung „Anästhesietechnische Assistentin“ oder „Anästhesietechnischer Assistent“ die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten nicht abgeschlossen gewesen ist oder die Voraussetzungen für die Anerkennung der außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation nicht vorgelegen haben oderb)der Erlaubnis zum Führen der Berufsbezeichnung „Operationstechnische Assistentin“ oder „Operationstechnischer Assistent“ die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten nicht abgeschlossen gewesen ist oder die Voraussetzungen für die Anerkennung der außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation nicht vorgelegen haben oder der Erlaubnis zum Führen der Berufsbezeichnung „Anästhesietechnische Assistentin“ oder „Anästhesietechnischer Assistent“ die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten nicht abgeschlossen gewesen ist oder die Voraussetzungen für die Anerkennung der außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation nicht vorgelegen haben oder der Erlaubnis zum Führen der Berufsbezeichnung „Operationstechnische Assistentin“ oder „Operationstechnischer Assistent“ die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten nicht abgeschlossen gewesen ist oder die Voraussetzungen für die Anerkennung der außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation nicht vorgelegen haben oder
+1. bei der Erteilung
+
+a) der Erlaubnis zum Führen der Berufsbezeichnung „Anästhesietechnische Assistentin“ oder „Anästhesietechnischer Assistent“ die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten nicht abgeschlossen gewesen ist oder die Voraussetzungen für die Anerkennung der außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation nicht vorgelegen haben oder
+
+b) der Erlaubnis zum Führen der Berufsbezeichnung „Operationstechnische Assistentin“ oder „Operationstechnischer Assistent“ die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten nicht abgeschlossen gewesen ist oder die Voraussetzungen für die Anerkennung der außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Berufsqualifikation nicht vorgelegen haben oder
 
 2. die antragstellende Person sich bis zur Erteilung der Erlaubnis eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unzuverlässigkeit zur Berufsausübung ergibt.
 
@@ -106,33 +110,109 @@ Auf die Ausbildung zum Beruf der Anästhesietechnischen Assistentin und des Anä
 
 Alle Auszubildenden sind zu befähigen,
 
-1. eigenverantwortlich insbesondere die folgenden Aufgaben auszuführen: a)Herstellen der Funktions- und Betriebsbereitschaft des jeweiligen Einsatzbereichs unter Beachtung spezifischer Anforderungen von diagnostischen und therapeutischen Versorgungsbereichen im ambulanten und stationären Bereich,b)geplantes und strukturiertes Vorbereiten, Durchführen und Nachbereiten von berufsfeldspezifischen Maßnahmen der medizinischen Diagnostik und Therapie,c)sach- und fachgerechtes Umgehen mit Medikamenten, medizinischen Geräten und Materialien sowie mit Medizinprodukten,d)Sicherstellen der Funktions- und Betriebsbereitschaft des jeweiligen Versorgungsbereichs,e)Einhalten der Hygienevorschriften sowie der rechtlichen Arbeits- und Gesundheitsschutzvorschriften,f)Übernehmen der Patientinnen und Patienten in den jeweiligen Versorgungsbereichen unter Berücksichtigung ihres gesundheitlichen Zustandes,g)Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen,h)fachgerechte Übergabe und Überleitung der Patientinnen und Patienten einschließlich des Beschreibens und der Dokumentation ihres gesundheitlichen Zustandes und dessen Verlaufs,i)angemessenes Kommunizieren mit den Patientinnen und Patienten sowie weiteren beteiligten Personen und Berufsgruppen,j)Durchführen von qualitätssichernden und organisatorischen Maßnahmen in den jeweiligen Einsatzbereichen sowie Dokumentieren der angewendeten Maßnahmen,k)Aufbereiten von Medizinprodukten und medizinischen Geräten undl)Einleiten lebenserhaltender Sofortmaßnahmen bis zum Eintreffen der Ärztin oder des Arztes, Herstellen der Funktions- und Betriebsbereitschaft des jeweiligen Einsatzbereichs unter Beachtung spezifischer Anforderungen von diagnostischen und therapeutischen Versorgungsbereichen im ambulanten und stationären Bereich, geplantes und strukturiertes Vorbereiten, Durchführen und Nachbereiten von berufsfeldspezifischen Maßnahmen der medizinischen Diagnostik und Therapie, sach- und fachgerechtes Umgehen mit Medikamenten, medizinischen Geräten und Materialien sowie mit Medizinprodukten, Sicherstellen der Funktions- und Betriebsbereitschaft des jeweiligen Versorgungsbereichs, Einhalten der Hygienevorschriften sowie der rechtlichen Arbeits- und Gesundheitsschutzvorschriften, Übernehmen der Patientinnen und Patienten in den jeweiligen Versorgungsbereichen unter Berücksichtigung ihres gesundheitlichen Zustandes, Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen, fachgerechte Übergabe und Überleitung der Patientinnen und Patienten einschließlich des Beschreibens und der Dokumentation ihres gesundheitlichen Zustandes und dessen Verlaufs, angemessenes Kommunizieren mit den Patientinnen und Patienten sowie weiteren beteiligten Personen und Berufsgruppen, Durchführen von qualitätssichernden und organisatorischen Maßnahmen in den jeweiligen Einsatzbereichen sowie Dokumentieren der angewendeten Maßnahmen, Aufbereiten von Medizinprodukten und medizinischen Geräten und Einleiten lebenserhaltender Sofortmaßnahmen bis zum Eintreffen der Ärztin oder des Arztes,
+1. eigenverantwortlich insbesondere die folgenden Aufgaben auszuführen:
 
-2. im Rahmen der Mitwirkung insbesondere die folgenden Aufgaben auszuführen: a)fach- und situationsgerechtes Assistieren bei anästhesiologischen Maßnahmen und Verfahren und operativen Eingriffen in anästhesiologischen und operativen Funktionsbereichen und weiteren Versorgungsbereichen undb)eigenständiges Durchführen ärztlich veranlasster Maßnahmen in anästhesiologischen und operativen Funktionsbereichen und weiteren Versorgungsbereichen sowie fach- und situationsgerechtes Assistieren bei anästhesiologischen Maßnahmen und Verfahren und operativen Eingriffen in anästhesiologischen und operativen Funktionsbereichen und weiteren Versorgungsbereichen und eigenständiges Durchführen ärztlich veranlasster Maßnahmen in anästhesiologischen und operativen Funktionsbereichen und weiteren Versorgungsbereichen sowie
+a) Herstellen der Funktions- und Betriebsbereitschaft des jeweiligen Einsatzbereichs unter Beachtung spezifischer Anforderungen von diagnostischen und therapeutischen Versorgungsbereichen im ambulanten und stationären Bereich,
 
-3. insbesondere die folgenden übergreifenden fachlichen, methodischen und personalen Kompetenzen anzuwenden: a)interdisziplinäre und multiprofessionelle Zusammenarbeit und fachliche Kommunikation,b)Entwicklung und Umsetzung berufsübergreifender Lösungen, die die Optimierung der Arbeitsabläufe ermöglichen und die Bedürfnisse der Patientinnen und Patienten berücksichtigen,c)Analyse, Evaluation, Sicherung und Weiterentwicklung der Qualität des eigenen beruflichen Handelns,d)Mitwirkung an der Einarbeitung neuer Mitarbeiterinnen und Mitarbeiter sowie an der praktischen Ausbildung von Angehörigen von Gesundheitsfachberufen unde)Berücksichtigung von Aspekten der Qualitätssicherung, der Patientensicherheit, der Ökologie und der Wirtschaftlichkeit. interdisziplinäre und multiprofessionelle Zusammenarbeit und fachliche Kommunikation, Entwicklung und Umsetzung berufsübergreifender Lösungen, die die Optimierung der Arbeitsabläufe ermöglichen und die Bedürfnisse der Patientinnen und Patienten berücksichtigen, Analyse, Evaluation, Sicherung und Weiterentwicklung der Qualität des eigenen beruflichen Handelns, Mitwirkung an der Einarbeitung neuer Mitarbeiterinnen und Mitarbeiter sowie an der praktischen Ausbildung von Angehörigen von Gesundheitsfachberufen und Berücksichtigung von Aspekten der Qualitätssicherung, der Patientensicherheit, der Ökologie und der Wirtschaftlichkeit.
+b) geplantes und strukturiertes Vorbereiten, Durchführen und Nachbereiten von berufsfeldspezifischen Maßnahmen der medizinischen Diagnostik und Therapie,
+
+c) sach- und fachgerechtes Umgehen mit Medikamenten, medizinischen Geräten und Materialien sowie mit Medizinprodukten,
+
+d) Sicherstellen der Funktions- und Betriebsbereitschaft des jeweiligen Versorgungsbereichs,
+
+e) Einhalten der Hygienevorschriften sowie der rechtlichen Arbeits- und Gesundheitsschutzvorschriften,
+
+f) Übernehmen der Patientinnen und Patienten in den jeweiligen Versorgungsbereichen unter Berücksichtigung ihres gesundheitlichen Zustandes,
+
+g) Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen,
+
+h) fachgerechte Übergabe und Überleitung der Patientinnen und Patienten einschließlich des Beschreibens und der Dokumentation ihres gesundheitlichen Zustandes und dessen Verlaufs,
+
+i) angemessenes Kommunizieren mit den Patientinnen und Patienten sowie weiteren beteiligten Personen und Berufsgruppen,
+
+j) Durchführen von qualitätssichernden und organisatorischen Maßnahmen in den jeweiligen Einsatzbereichen sowie Dokumentieren der angewendeten Maßnahmen,
+
+k) Aufbereiten von Medizinprodukten und medizinischen Geräten und
+
+l) Einleiten lebenserhaltender Sofortmaßnahmen bis zum Eintreffen der Ärztin oder des Arztes,
+
+2. im Rahmen der Mitwirkung insbesondere die folgenden Aufgaben auszuführen:
+
+a) fach- und situationsgerechtes Assistieren bei anästhesiologischen Maßnahmen und Verfahren und operativen Eingriffen in anästhesiologischen und operativen Funktionsbereichen und weiteren Versorgungsbereichen und
+
+b) eigenständiges Durchführen ärztlich veranlasster Maßnahmen in anästhesiologischen und operativen Funktionsbereichen und weiteren Versorgungsbereichen sowie
+
+3. insbesondere die folgenden übergreifenden fachlichen, methodischen und personalen Kompetenzen anzuwenden:
+
+a) interdisziplinäre und multiprofessionelle Zusammenarbeit und fachliche Kommunikation,
+
+b) Entwicklung und Umsetzung berufsübergreifender Lösungen, die die Optimierung der Arbeitsabläufe ermöglichen und die Bedürfnisse der Patientinnen und Patienten berücksichtigen,
+
+c) Analyse, Evaluation, Sicherung und Weiterentwicklung der Qualität des eigenen beruflichen Handelns,
+
+d) Mitwirkung an der Einarbeitung neuer Mitarbeiterinnen und Mitarbeiter sowie an der praktischen Ausbildung von Angehörigen von Gesundheitsfachberufen und
+
+e) Berücksichtigung von Aspekten der Qualitätssicherung, der Patientensicherheit, der Ökologie und der Wirtschaftlichkeit.
 
 ### § 9 — Spezifisches Ausbildungsziel für Anästhesietechnische Assistentinnen und Anästhesietechnische Assistenten
 
 Die zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten Auszubildenden sind zu befähigen,
 
-1. eigenverantwortlich insbesondere die folgenden Aufgaben auszuführen: a)Herstellen der Funktions- und Betriebsfähigkeit des anästhesiologischen Versorgungsbereichs,b)Vorbereiten und Koordinieren der zur Durchführung anästhesiologischer Maßnahmen und Verfahren erforderlichen Arbeitsabläufe sowie deren Nachbereitung,c)sach- und fachgerechtes Umgehen mit Medikamenten, die zur Anästhesie und im Rahmen der Anästhesie in anästhesiologischen Versorgungsbereichen angewendet werden,d)Durchführen von bedarfsgerechten Maßnahmen und Verfahren zur Betreuung der Patientinnen und Patienten während ihres Aufenthaltes im anästhesiologischen Versorgungsbereich unter Berücksichtigung ihres jeweiligen physischen und psychischen Gesundheitszustandes unde)Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen und Aufwacheinheiten außerhalb von Intensivtherapiestationen sowie Herstellen der Funktions- und Betriebsfähigkeit des anästhesiologischen Versorgungsbereichs, Vorbereiten und Koordinieren der zur Durchführung anästhesiologischer Maßnahmen und Verfahren erforderlichen Arbeitsabläufe sowie deren Nachbereitung, sach- und fachgerechtes Umgehen mit Medikamenten, die zur Anästhesie und im Rahmen der Anästhesie in anästhesiologischen Versorgungsbereichen angewendet werden, Durchführen von bedarfsgerechten Maßnahmen und Verfahren zur Betreuung der Patientinnen und Patienten während ihres Aufenthaltes im anästhesiologischen Versorgungsbereich unter Berücksichtigung ihres jeweiligen physischen und psychischen Gesundheitszustandes und Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen und Aufwacheinheiten außerhalb von Intensivtherapiestationen sowie
+1. eigenverantwortlich insbesondere die folgenden Aufgaben auszuführen:
 
-2. im Rahmen der Mitwirkung insbesondere die folgenden Aufgaben auszuführen: a)fach- und situationsgerechtes Assistieren bei anästhesiologischen Maßnahmen und Verfahren in anästhesiologischen Funktionsbereichen und weiteren Versorgungsbereichen undb)eigenständiges Durchführen ärztlich veranlasster Maßnahmen in anästhesiologischen Funktionsbereichen und weiteren Versorgungsbereichen. fach- und situationsgerechtes Assistieren bei anästhesiologischen Maßnahmen und Verfahren in anästhesiologischen Funktionsbereichen und weiteren Versorgungsbereichen und eigenständiges Durchführen ärztlich veranlasster Maßnahmen in anästhesiologischen Funktionsbereichen und weiteren Versorgungsbereichen.
+a) Herstellen der Funktions- und Betriebsfähigkeit des anästhesiologischen Versorgungsbereichs,
+
+b) Vorbereiten und Koordinieren der zur Durchführung anästhesiologischer Maßnahmen und Verfahren erforderlichen Arbeitsabläufe sowie deren Nachbereitung,
+
+c) sach- und fachgerechtes Umgehen mit Medikamenten, die zur Anästhesie und im Rahmen der Anästhesie in anästhesiologischen Versorgungsbereichen angewendet werden,
+
+d) Durchführen von bedarfsgerechten Maßnahmen und Verfahren zur Betreuung der Patientinnen und Patienten während ihres Aufenthaltes im anästhesiologischen Versorgungsbereich unter Berücksichtigung ihres jeweiligen physischen und psychischen Gesundheitszustandes und
+
+e) Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen und Aufwacheinheiten außerhalb von Intensivtherapiestationen sowie
+
+2. im Rahmen der Mitwirkung insbesondere die folgenden Aufgaben auszuführen:
+
+a) fach- und situationsgerechtes Assistieren bei anästhesiologischen Maßnahmen und Verfahren in anästhesiologischen Funktionsbereichen und weiteren Versorgungsbereichen und
+
+b) eigenständiges Durchführen ärztlich veranlasster Maßnahmen in anästhesiologischen Funktionsbereichen und weiteren Versorgungsbereichen.
 
 ### § 10 — Spezifisches Ausbildungsziel für Operationstechnische Assistentinnen und Operationstechnische Assistenten
 
 Die zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten Auszubildenden sind zu befähigen,
 
-1. eigenverantwortlich insbesondere die folgenden Aufgaben auszuführen: a)Herstellen der Funktions- und Betriebsfähigkeit des operativen Versorgungsbereichs,b)Vorbereiten und Koordinieren der zur Durchführung operativer Eingriffe erforderlichen Arbeitsabläufe und deren Nachbereitung,c)geplantes und strukturiertes Ausführen der Springertätigkeit,d)Durchführen von bedarfsgerechten Maßnahmen und Verfahren zur Betreuung der Patientinnen und Patienten während ihres Aufenthaltes im operativen Versorgungsbereich unter Berücksichtigung ihres jeweiligen physischen und psychischen Gesundheitszustandes unde)Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen außerhalb von Aufwacheinheiten und Intensivtherapiestationen sowie Herstellen der Funktions- und Betriebsfähigkeit des operativen Versorgungsbereichs, Vorbereiten und Koordinieren der zur Durchführung operativer Eingriffe erforderlichen Arbeitsabläufe und deren Nachbereitung, geplantes und strukturiertes Ausführen der Springertätigkeit, Durchführen von bedarfsgerechten Maßnahmen und Verfahren zur Betreuung der Patientinnen und Patienten während ihres Aufenthaltes im operativen Versorgungsbereich unter Berücksichtigung ihres jeweiligen physischen und psychischen Gesundheitszustandes und Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen außerhalb von Aufwacheinheiten und Intensivtherapiestationen sowie
+1. eigenverantwortlich insbesondere die folgenden Aufgaben auszuführen:
 
-2. im Rahmen der Mitwirkung insbesondere die folgenden Aufgaben auszuführen: a)fach- und situationsgerechtes Assistieren bei operativen Eingriffen in operativen Funktionsbereichen und weiteren Versorgungsbereichen undb)eigenständiges Durchführen ärztlich veranlasster Maßnahmen in operativen Funktionsbereichen und weiteren Versorgungsbereichen. fach- und situationsgerechtes Assistieren bei operativen Eingriffen in operativen Funktionsbereichen und weiteren Versorgungsbereichen und eigenständiges Durchführen ärztlich veranlasster Maßnahmen in operativen Funktionsbereichen und weiteren Versorgungsbereichen.
+a) Herstellen der Funktions- und Betriebsfähigkeit des operativen Versorgungsbereichs,
+
+b) Vorbereiten und Koordinieren der zur Durchführung operativer Eingriffe erforderlichen Arbeitsabläufe und deren Nachbereitung,
+
+c) geplantes und strukturiertes Ausführen der Springertätigkeit,
+
+d) Durchführen von bedarfsgerechten Maßnahmen und Verfahren zur Betreuung der Patientinnen und Patienten während ihres Aufenthaltes im operativen Versorgungsbereich unter Berücksichtigung ihres jeweiligen physischen und psychischen Gesundheitszustandes und
+
+e) Überwachen des gesundheitlichen Zustandes der Patientinnen und Patienten und seines Verlaufs während des Aufenthaltes in den jeweiligen Versorgungsbereichen außerhalb von Aufwacheinheiten und Intensivtherapiestationen sowie
+
+2. im Rahmen der Mitwirkung insbesondere die folgenden Aufgaben auszuführen:
+
+a) fach- und situationsgerechtes Assistieren bei operativen Eingriffen in operativen Funktionsbereichen und weiteren Versorgungsbereichen und
+
+b) eigenständiges Durchführen ärztlich veranlasster Maßnahmen in operativen Funktionsbereichen und weiteren Versorgungsbereichen.
 
 ### § 11 — Voraussetzungen für den Zugang zur Ausbildung
 
 Die Ausbildung darf nur absolvieren, wer
 
-1. mindestens einen der folgenden Abschlüsse besitzt: a)den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oderb)eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung aa)in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist,bb)in einer landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die Mindestanforderungen, die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 in den „Eckpunkten für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) beschlossen wurden, erfüllt, odercc)in einer bis zum 31. Dezember 2021 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder in der Altenpflegehilfe von jeweils mindestens einjähriger Dauer, den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oder eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung aa)in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist,bb)in einer landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die Mindestanforderungen, die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 in den „Eckpunkten für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) beschlossen wurden, erfüllt, odercc)in einer bis zum 31. Dezember 2021 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder in der Altenpflegehilfe von jeweils mindestens einjähriger Dauer, in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist, in einer landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die Mindestanforderungen, die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 in den „Eckpunkten für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) beschlossen wurden, erfüllt, oder in einer bis zum 31. Dezember 2021 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder in der Altenpflegehilfe von jeweils mindestens einjähriger Dauer,
+1. mindestens einen der folgenden Abschlüsse besitzt:
+
+a) den mittleren Schulabschluss oder einen anderen gleichwertigen Schulabschluss oder
+
+b) eine nach einem Hauptschulabschluss oder einer gleichwertigen Schulbildung erfolgreich abgeschlossene Berufsausbildung
+
+aa) in einem Beruf, für den eine reguläre Ausbildungsdauer von mindestens zwei Jahren vorgeschrieben ist,
+
+bb) in einer landesrechtlich geregelten Assistenz- oder Helferausbildung in der Pflege von mindestens einjähriger Dauer, die die Mindestanforderungen, die von der Arbeits- und Sozialministerkonferenz 2012 und von der Gesundheitsministerkonferenz 2013 in den „Eckpunkten für die in Länderzuständigkeit liegenden Ausbildungen zu Assistenz- und Helferberufen in der Pflege“ (BAnz AT 17.02.2016 B3) beschlossen wurden, erfüllt, oder
+
+cc) in einer bis zum 31. Dezember 2021 begonnenen, erfolgreich abgeschlossenen landesrechtlich geregelten Ausbildung in der Krankenpflegehilfe oder in der Altenpflegehilfe von jeweils mindestens einjähriger Dauer,
 
 2. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Absolvierung der Ausbildung ergibt,
 
@@ -258,9 +338,17 @@ In der praktischen Ausbildung ist ein Pflegepraktikum in dem jeweiligen Versorgu
 
 (4) In jedem Fall verkürzt sich um die Hälfte
 
-1. die Zeit für die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten bei Personen, die die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten erfolgreich abgeschlossen haben a)nach diesem Gesetz oderb)nach einer der in § 69 Absatz 1 Nummer 1 bis 4 genannten Vorschriften und nach diesem Gesetz oder nach einer der in § 69 Absatz 1 Nummer 1 bis 4 genannten Vorschriften und
+1. die Zeit für die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten bei Personen, die die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten erfolgreich abgeschlossen haben
 
-2. die Zeit für die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten bei Personen, die die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten erfolgreich abgeschlossen haben a)nach diesem Gesetz oderb)nach einer der in § 69 Absatz 1 Nummer 1 bis 4 genannten Vorschriften. nach diesem Gesetz oder nach einer der in § 69 Absatz 1 Nummer 1 bis 4 genannten Vorschriften.
+a) nach diesem Gesetz oder
+
+b) nach einer der in § 69 Absatz 1 Nummer 1 bis 4 genannten Vorschriften und
+
+2. die Zeit für die Ausbildung zur Operationstechnischen Assistentin oder zum Operationstechnischen Assistenten bei Personen, die die Ausbildung zur Anästhesietechnischen Assistentin oder zum Anästhesietechnischen Assistenten erfolgreich abgeschlossen haben
+
+a) nach diesem Gesetz oder
+
+b) nach einer der in § 69 Absatz 1 Nummer 1 bis 4 genannten Vorschriften.
 
 ### § 24 — Verlängerung der Ausbildungsdauer
 
@@ -278,9 +366,15 @@ In der praktischen Ausbildung ist ein Pflegepraktikum in dem jeweiligen Versorgu
 
 1. Urlaub, einschließlich Bildungsurlaub, und Ferien,
 
-2. Fehlzeiten wegen Krankheit oder aus anderen Gründen, die die oder der Auszubildende nicht zu vertreten hat, a)bis zu 10 Prozent des theoretischen und des praktischen Unterrichts undb)bis zu 10 Prozent der Stunden der praktischen Ausbildung sowie bis zu 10 Prozent des theoretischen und des praktischen Unterrichts und bis zu 10 Prozent der Stunden der praktischen Ausbildung sowie
+2. Fehlzeiten wegen Krankheit oder aus anderen Gründen, die die oder der Auszubildende nicht zu vertreten hat,
+
+a) bis zu 10 Prozent des theoretischen und des praktischen Unterrichts und
+
+b) bis zu 10 Prozent der Stunden der praktischen Ausbildung sowie
 
 3. Fehlzeiten aufgrund mutterschutzrechtlicher Beschäftigungsverbote.
+
+Die Unterbrechung der Ausbildung wegen Fehlzeiten aufgrund mutterschutzrechtlicher Beschäftigungsverbote und Fehlzeiten wegen Krankheit oder aus anderen Gründen, die die oder der Auszubildende nicht zu vertreten hat, darf eine Gesamtdauer von 18 Wochen nicht überschreiten.
 
 (2) Die oder der Auszubildende kann bei der zuständigen Behörde beantragen, dass ihr oder ihm auch andere als die in Absatz 1 genannten Fehlzeiten und über Absatz 1 hinausgehende Fehlzeiten angerechnet werden. Die Anrechnung hat zu erfolgen, wenn
 
@@ -364,9 +458,19 @@ In der praktischen Ausbildung ist ein Pflegepraktikum in dem jeweiligen Versorgu
 
 (2) Der oder dem Auszubildenden ist die Vergütung auch zu zahlen
 
-1. für die Zeit, in der die oder der Auszubildende teilnimmt a)am theoretischen und praktischen Unterricht,b)an Prüfungen undc)an Ausbildungsmaßnahmen, die außerhalb der Ausbildungsstätte durchgeführt werden, oder am theoretischen und praktischen Unterricht, an Prüfungen und an Ausbildungsmaßnahmen, die außerhalb der Ausbildungsstätte durchgeführt werden, oder
+1. für die Zeit, in der die oder der Auszubildende teilnimmt
 
-2. bis zur Dauer von sechs Wochen, wenn a)Bestandteile der Ausbildung, für die die oder der Auszubildende sich bereitgehalten hat, nicht durchgeführt werden oderb)die oder der Auszubildende ihre oder seine Pflichten aus dem Ausbildungsverhältnis nicht erfüllen kann aus Gründen, die er oder sie nicht zu verschulden hat. Bestandteile der Ausbildung, für die die oder der Auszubildende sich bereitgehalten hat, nicht durchgeführt werden oder die oder der Auszubildende ihre oder seine Pflichten aus dem Ausbildungsverhältnis nicht erfüllen kann aus Gründen, die er oder sie nicht zu verschulden hat.
+a) am theoretischen und praktischen Unterricht,
+
+b) an Prüfungen und
+
+c) an Ausbildungsmaßnahmen, die außerhalb der Ausbildungsstätte durchgeführt werden, oder
+
+2. bis zur Dauer von sechs Wochen, wenn
+
+a) Bestandteile der Ausbildung, für die die oder der Auszubildende sich bereitgehalten hat, nicht durchgeführt werden oder
+
+b) die oder der Auszubildende ihre oder seine Pflichten aus dem Ausbildungsverhältnis nicht erfüllen kann aus Gründen, die er oder sie nicht zu verschulden hat.
 
 ### § 30 — Sachbezüge
 
@@ -396,6 +500,8 @@ Eine über die vereinbarte regelmäßige Ausbildungszeit hinausgehende Beschäft
 
 2. ohne eigenes Verschulden die staatliche Prüfung nicht vor Ablauf der Ausbildungszeit ablegen kann.
 
+Die Ausbildungszeit verlängert sich bis zur nächstmöglichen Durchführung der staatlichen Prüfung, höchstens jedoch um ein Jahr.
+
 ### § 34 — Kündigung des Ausbildungsverhältnisses
 
 (1) Während der Probezeit kann das Ausbildungsverhältnis von jedem Vertragspartner jederzeit ohne Einhalten einer Kündigungsfrist gekündigt werden.
@@ -407,6 +513,8 @@ Eine über die vereinbarte regelmäßige Ausbildungszeit hinausgehende Beschäft
 2. die oder der Auszubildende in gesundheitlicher Hinsicht dauerhaft nicht oder nicht mehr zur Absolvierung der Ausbildung geeignet ist oder
 
 3. ein sonstiger wichtiger Grund vorliegt.
+
+In diesen Fällen ist die Kündigung zu begründen.
 
 (3) Nach der Probezeit kann die oder der Auszubildende mit einer Kündigungsfrist von vier Wochen das Ausbildungsverhältnis ohne Angabe des Kündigungsgrundes kündigen.
 
@@ -482,7 +590,11 @@ Das Berufsqualifikationsfeststellungsgesetz findet mit Ausnahme des § 17 des Be
 
 2. Europäischer Berufsausweis für den Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder für den Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten,
 
-3. ein Ausbildungsnachweis, a)der dem Niveau entspricht, das genannt ist in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2019/608 (ABl. L 104 vom 15.4.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, undb)aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht, oder der dem Niveau entspricht, das genannt ist in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2019/608 (ABl. L 104 vom 15.4.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, und aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht, oder
+3. ein Ausbildungsnachweis,
+
+a) der dem Niveau entspricht, das genannt ist in Artikel 11 Buchstabe a der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22; L 271 vom 16.10.2007, S. 18; L 93 vom 4.4.2008, S. 28; L 33 vom 3.2.2009, S. 49; L 305 vom 24.10.2014, S. 115), die zuletzt durch den Delegierten Beschluss (EU) 2019/608 (ABl. L 104 vom 15.4.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, und
+
+b) aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht, oder
 
 4. ein Diplom, aus dem hervorgeht, dass die antragstellende Person eine Ausbildung erworben hat, die in diesem Staat erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht.
 
@@ -490,7 +602,13 @@ Das Berufsqualifikationsfeststellungsgesetz findet mit Ausnahme des § 17 des Be
 
 (3) Als Diplome gelten auch
 
-1. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die von einer zuständigen Behörde des Herkunftsstaats ausgestellt worden sind, sofern die Ausbildungsnachweise a)den erfolgreichen Abschluss einer Ausbildung bescheinigen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden sind,b)von diesem Herkunftsstaat als gleichwertig anerkannt worden sind,c)in Bezug auf die Aufnahme oder Ausübung des Berufs der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder des Berufs der Operationstechnischen Assistentin und des Operationstechnischen Assistenten dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten und den erfolgreichen Abschluss einer Ausbildung bescheinigen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden sind, von diesem Herkunftsstaat als gleichwertig anerkannt worden sind, in Bezug auf die Aufnahme oder Ausübung des Berufs der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder des Berufs der Operationstechnischen Assistentin und des Operationstechnischen Assistenten dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten und
+1. Ausbildungsnachweise oder eine Gesamtheit von Ausbildungsnachweisen, die von einer zuständigen Behörde des Herkunftsstaats ausgestellt worden sind, sofern die Ausbildungsnachweise
+
+a) den erfolgreichen Abschluss einer Ausbildung bescheinigen, die in einem Mitgliedstaat, einem Vertragsstaat oder einem gleichgestellten Staat auf Vollzeitbasis oder Teilzeitbasis im Rahmen formaler oder nichtformaler Ausbildungsprogramme erworben worden sind,
+
+b) von diesem Herkunftsstaat als gleichwertig anerkannt worden sind,
+
+c) in Bezug auf die Aufnahme oder Ausübung des Berufs der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder des Berufs der Operationstechnischen Assistentin und des Operationstechnischen Assistenten dieselben Rechte verleihen oder auf die Ausübung dieses Berufs vorbereiten und
 
 2. Berufsqualifikationen, die zwar nicht den Erfordernissen der Rechts- oder Verwaltungsvorschriften des Herkunftsstaats für die Aufnahme oder Ausübung des Berufs der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder des Berufs der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entsprechen, ihrer Inhaberin oder ihrem Inhaber jedoch Rechte verleihen, die nach dem Recht des Herkunftsstaats erworben worden sind.
 
@@ -548,7 +666,11 @@ Eine Berufsqualifikation, die außerhalb des Geltungsbereichs dieses Gesetzes ab
 
 1. eine Berufsqualifikation nachweist, die in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist, oder
 
-2. eine Berufsqualifikation nachweist, die a)in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist undb)bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist. in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist und bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist.
+2. eine Berufsqualifikation nachweist, die
+
+a) in einem Drittstaat, der kein gleichgestellter Staat ist, erworben worden ist und
+
+b) bereits in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat anerkannt worden ist.
 
 (2) Die antragstellende Person hat das Recht, zwischen dem Ablegen der Eignungsprüfung oder dem Absolvieren eines Anpassungslehrgangs zu wählen.
 
@@ -606,11 +728,19 @@ Eine Staatsangehörige oder ein Staatsangehöriger eines anderen Mitgliedstaates
 
 2. ein Nachweis der Berufsqualifikation,
 
-3. eine Bescheinigung über eine zum Zeitpunkt der Vorlage bestehende rechtmäßige Niederlassung in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat a)für die Tätigkeit in einem reglementierten Beruf, der einem in diesem Gesetz geregelten Beruf entspricht, oderb)für die Tätigkeit in einem Beruf, der einem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist, für die Tätigkeit in einem reglementierten Beruf, der einem in diesem Gesetz geregelten Beruf entspricht, oder für die Tätigkeit in einem Beruf, der einem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist,
+3. eine Bescheinigung über eine zum Zeitpunkt der Vorlage bestehende rechtmäßige Niederlassung in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat
+
+a) für die Tätigkeit in einem reglementierten Beruf, der einem in diesem Gesetz geregelten Beruf entspricht, oder
+
+b) für die Tätigkeit in einem Beruf, der einem in diesem Gesetz geregelten Beruf entspricht und der nicht reglementiert ist, sowie zusätzlich ein Nachweis in beliebiger Form, dass die Tätigkeit in dem Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten rechtmäßig ausgeübt worden ist,
 
 4. eine Erklärung, dass die meldende Person über die Kenntnisse der deutschen Sprache verfügt, die zur Ausübung des Berufs erforderlich sind, und
 
-5. eine Bescheinigung, aus der sich ergibt, dass a)die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist undb)keine Vorstrafen der meldenden Person vorliegen. die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist und keine Vorstrafen der meldenden Person vorliegen.
+5. eine Bescheinigung, aus der sich ergibt, dass
+
+a) die Ausübung dieser Tätigkeit nicht, auch nicht vorübergehend, untersagt ist und
+
+b) keine Vorstrafen der meldenden Person vorliegen.
 
 (3) Die erstmalige Meldung ist an die zuständige Behörde des Landes zu richten, in dem die Dienstleistung erbracht werden soll.
 
@@ -622,7 +752,11 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. über eine zur Dienstleistungserbringung berechtigende Berufsqualifikation verfügt,
 
-2. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat rechtmäßig niedergelassen ist und a)die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat reglementiert ist oderb)die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten ausgeübt hat, die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat reglementiert ist oder die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten ausgeübt hat,
+2. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat rechtmäßig niedergelassen ist und
+
+a) die Ausübung des Berufs, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat reglementiert ist oder
+
+b) die Ausübung des Berufs oder die Ausbildung zu dem Beruf, der dem Beruf, in dem die Dienstleistungserbringung angestrebt wird, entspricht, in diesem anderen Mitgliedstaat, in diesem anderen Vertragsstaat oder in dem gleichgestellten Staat nicht reglementiert ist und die meldende Person den Beruf während der vorhergehenden zehn Jahre mindestens ein Jahr lang in einem oder in mehreren Mitgliedstaaten, Vertragsstaaten oder gleichgestellten Staaten ausgeübt hat,
 
 3. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Ausübung des Berufs der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten oder des Berufs der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten ergibt,
 
@@ -636,7 +770,13 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. eine abgeschlossene Ausbildung nach diesem Gesetz oder
 
-2. eine Berufsqualifikation, die a)in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist,b)in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht, undc)entweder nach den §§ 43 bis 45 mit der in diesem Gesetz geregelten Ausbildung gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt. in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist, in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht, und entweder nach den §§ 43 bis 45 mit der in diesem Gesetz geregelten Ausbildung gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt.
+2. eine Berufsqualifikation, die
+
+a) in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat erworben worden ist,
+
+b) in dem Staat, in dem sie erworben worden ist, erforderlich ist für den unmittelbaren Zugang zu einem Beruf, der dem Beruf der Anästhesietechnischen Assistentin und des Anästhesietechnischen Assistenten oder dem Beruf der Operationstechnischen Assistentin und des Operationstechnischen Assistenten entspricht, und
+
+c) entweder nach den §§ 43 bis 45 mit der in diesem Gesetz geregelten Ausbildung gleichwertig ist oder wesentliche Unterschiede nur in einem Umfang aufweist, der nicht zu einer Gefährdung der öffentlichen Gesundheit führt.
 
 (2) Weist eine Berufsqualifikation wesentliche Unterschiede in einem Umfang vor, der zu einer Gefährdung der öffentlichen Gesundheit führt, so kann die meldende Person zum Erwerb einer zur Dienstleistung berechtigenden Berufsqualifikation eine Eignungsprüfung ablegen, die sich auf diese wesentlichen Unterschiede erstreckt.
 
@@ -672,6 +812,8 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 5. die Tatsache, dass sie in gesundheitlicher Hinsicht nicht mehr geeignet ist zur Ausübung des Berufs der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten oder des Berufs der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten.
 
+Die Änderungsmeldung ist der zuständigen Behörde des Landes zu machen, in dem die Dienstleistung erbracht wird.
+
 ### § 58 — Pflicht zur erneuten Meldung
 
 (1) Beabsichtigt die dienstleistungserbringende Person nach Ablauf eines Jahres nach der letzten Meldung erneut, vorübergehend und gelegentlich Dienstleistungen im Geltungsbereich dieses Gesetzes zu erbringen, ist die Meldung zu erneuern.
@@ -688,7 +830,11 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 (3) Die Bescheinigung hat zu enthalten:
 
-1. die Bestätigung, dass die antragstellende Person rechtmäßig niedergelassen ist a)als Anästhesietechnische Assistentin oder Anästhesietechnischer Assistent oderb)als Operationstechnische Assistentin oder Operationstechnischer Assistent, als Anästhesietechnische Assistentin oder Anästhesietechnischer Assistent oder als Operationstechnische Assistentin oder Operationstechnischer Assistent,
+1. die Bestätigung, dass die antragstellende Person rechtmäßig niedergelassen ist
+
+a) als Anästhesietechnische Assistentin oder Anästhesietechnischer Assistent oder
+
+b) als Operationstechnische Assistentin oder Operationstechnischer Assistent,
 
 2. dass der antragstellenden Person die Ausübung dieses Berufs nicht, auch nicht vorübergehend, untersagt ist und
 
@@ -714,7 +860,13 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 1. diese Person sich eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Berufsausübung ergibt,
 
-2. bei dieser Person a)die Erlaubnis zum Führen der Berufsbezeichnung zurückgenommen worden ist,b)die Erlaubnis zum Führen der Berufsbezeichnung widerrufen worden ist oderc)das Ruhen der Erlaubnis zum Führen der Berufsbezeichnung angeordnet worden ist, die Erlaubnis zum Führen der Berufsbezeichnung zurückgenommen worden ist, die Erlaubnis zum Führen der Berufsbezeichnung widerrufen worden ist oder das Ruhen der Erlaubnis zum Führen der Berufsbezeichnung angeordnet worden ist,
+2. bei dieser Person
+
+a) die Erlaubnis zum Führen der Berufsbezeichnung zurückgenommen worden ist,
+
+b) die Erlaubnis zum Führen der Berufsbezeichnung widerrufen worden ist oder
+
+c) das Ruhen der Erlaubnis zum Führen der Berufsbezeichnung angeordnet worden ist,
 
 3. dieser Person die Ausübung der Tätigkeit der Anästhesietechnischen Assistentin oder des Anästhesietechnischen Assistenten oder die Ausübung der Tätigkeit der Operationstechnischen Assistentin oder des Operationstechnischen Assistenten untersagt worden ist oder
 
@@ -754,7 +906,13 @@ Zur Dienstleistungserbringung ist nur berechtigt, wer
 
 (2) Die Warnmitteilung enthält folgende Angaben:
 
-1. die zur Identifizierung der betroffenen Person erforderlichen Angaben, insbesondere deren a)Namen und Vornamen,b)Geburtsdatum undc)Geburtsort, Namen und Vornamen, Geburtsdatum und Geburtsort,
+1. die zur Identifizierung der betroffenen Person erforderlichen Angaben, insbesondere deren
+
+a) Namen und Vornamen,
+
+b) Geburtsdatum und
+
+c) Geburtsort,
 
 2. den Beruf der betroffenen Person und
 
@@ -778,7 +936,13 @@ Ist die Entscheidung, die die Warnmitteilung ausgelöst hat, aufgehoben worden, 
 
 (1) Wird gerichtlich festgestellt, dass eine Person bei ihrem Antrag auf Erteilung der Erlaubnis zum Führen der Berufsbezeichnung oder auf Anerkennung der Gleichwertigkeit einer außerhalb des Geltungsbereichs dieses Gesetzes abgeschlossenen Ausbildung gefälschte Ausbildungsnachweise vorgelegt hat, so unterrichtet die zuständige Behörde die zuständigen Behörden der anderen Mitgliedstaaten, der anderen Vertragsstaaten und der gleichgestellten Staaten über
 
-1. die Identität dieser Person, insbesondere über deren a)Namen und Vornamen,b)Geburtsdatum undc)Geburtsort und Namen und Vornamen, Geburtsdatum und Geburtsort und
+1. die Identität dieser Person, insbesondere über deren
+
+a) Namen und Vornamen,
+
+b) Geburtsdatum und
+
+c) Geburtsort und
 
 2. den Umstand, dass diese Person gefälschte Ausbildungsnachweise vorgelegt hat.
 
@@ -824,7 +988,21 @@ Ist die Entscheidung, die die Warnmitteilung ausgelöst hat, aufgehoben worden, 
 
 6. das Nähere über die Nachprüfung nach § 69 Absatz 3 sowie
 
-7. für Inhaberinnen und Inhaber von außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Ausbildungsnachweisen, die eine Erlaubnis nach § 1 oder § 2 in Verbindung mit Abschnitt 3 beantragen: a)das Verfahren bei der Prüfung der Voraussetzungen nach § 1 Absatz 2 Nummer 2 und 3 und § 2 Absatz 2 Nummer 2 und 3, insbesondere aa)die Vorlage der von der antragstellenden Person vorzulegenden Nachweise undbb)die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,b)die Pflicht für Inhaberinnen und Inhabern solcher Ausbildungsnachweise, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die in Deutschland geltende Berufsbezeichnung zu führen und deren etwaige Abkürzung zu verwenden,c)die Fristen für die Erteilung der Erlaubnis,d)das Nähere zur Durchführung und zum Inhalt der Eignungsprüfung, der Kenntnisprüfung und des Anpassungslehrgangs,e)das Verfahren bei der Ausstellung eines Europäischen Berufsausweises und das Verfahren bei der Prüfung der Voraussetzungen nach § 1 Absatz 2 Nummer 2 und 3 und § 2 Absatz 2 Nummer 2 und 3, insbesondere aa)die Vorlage der von der antragstellenden Person vorzulegenden Nachweise undbb)die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG, die Vorlage der von der antragstellenden Person vorzulegenden Nachweise und die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG, die Pflicht für Inhaberinnen und Inhabern solcher Ausbildungsnachweise, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die in Deutschland geltende Berufsbezeichnung zu führen und deren etwaige Abkürzung zu verwenden, die Fristen für die Erteilung der Erlaubnis, das Nähere zur Durchführung und zum Inhalt der Eignungsprüfung, der Kenntnisprüfung und des Anpassungslehrgangs, das Verfahren bei der Ausstellung eines Europäischen Berufsausweises und
+7. für Inhaberinnen und Inhaber von außerhalb des Geltungsbereichs dieses Gesetzes erworbenen Ausbildungsnachweisen, die eine Erlaubnis nach § 1 oder § 2 in Verbindung mit Abschnitt 3 beantragen:
+
+a) das Verfahren bei der Prüfung der Voraussetzungen nach § 1 Absatz 2 Nummer 2 und 3 und § 2 Absatz 2 Nummer 2 und 3, insbesondere
+
+aa) die Vorlage der von der antragstellenden Person vorzulegenden Nachweise und
+
+bb) die Ermittlung durch die zuständige Behörde entsprechend Artikel 50 Absatz 1 bis 3a in Verbindung mit Anhang VII der Richtlinie 2005/36/EG,
+
+b) die Pflicht für Inhaberinnen und Inhabern solcher Ausbildungsnachweise, nach Maßgabe des Artikels 52 Absatz 1 der Richtlinie 2005/36/EG die in Deutschland geltende Berufsbezeichnung zu führen und deren etwaige Abkürzung zu verwenden,
+
+c) die Fristen für die Erteilung der Erlaubnis,
+
+d) das Nähere zur Durchführung und zum Inhalt der Eignungsprüfung, der Kenntnisprüfung und des Anpassungslehrgangs,
+
+e) das Verfahren bei der Ausstellung eines Europäischen Berufsausweises und
 
 8. das Verfahren und das Nähere zu den Voraussetzungen der Dienstleistungserbringung nach Abschnitt 4 Unterabschnitt 1.
 
@@ -868,7 +1046,7 @@ Ist die Entscheidung, die die Warnmitteilung ausgelöst hat, aufgehoben worden, 
 
 8. ein berufspädagogisches Studium absolvieren zur Leitung einer Schule oder Lehrkraft an einer Schule, die Anästhesietechnische und Operationstechnische Assistenten ausbildet, und dieses nach Inkrafttreten dieses Gesetzes erfolgreich abschließen.
 
-(2) Die Genehmigung oder Anerkennung einer Schule ist zurückzunehmen, wenn die Schule der zuständigen Behörde nicht bis zum 1. Januar 2028 nachweist, dass sie die in § 22 genannten Voraussetzungen für die staatliche Anerkennung erfüllt. Die Voraussetzungen des § 22 Absatz 3 Nummer 1 und 3 gelten als erfüllt, wenn als Schulleitung oder als Lehrkräfte Personen eingesetzt werden, die nach dem 1. Januar 2022 mindestens drei Jahre lang in der entsprechenden Position tätig gewesen sind.
+(2) Die Genehmigung oder Anerkennung einer Schule ist zurückzunehmen, wenn die Schule der zuständigen Behörde nicht bis zum 1. Januar 2032 nachweist, dass sie die in § 22 genannten Voraussetzungen für die staatliche Anerkennung erfüllt. Die Voraussetzungen des § 22 Absatz 3 Nummer 1 und 3 gelten als erfüllt, wenn als Schulleitung oder als Lehrkräfte Personen eingesetzt werden, die nach dem 1. Januar 2022 mindestens drei Jahre lang in der entsprechenden Position tätig gewesen sind.
 
 ### § 69 — Weitergeltung für die Erlaubnis zum Führen der Berufsbezeichnung
 
@@ -882,13 +1060,19 @@ Ist die Entscheidung, die die Warnmitteilung ausgelöst hat, aufgehoben worden, 
 
 4. die Berechtigung zum Führen der Berufsbezeichnung „Operationstechnische Assistentin“ oder „Operationstechnischer Assistent“, die erteilt worden ist auf der Grundlage der in Sachsen-Anhalt geltenden Verordnung über die Ausbildung für die operationstechnische Assistenz vom 15. März 2010, die zuletzt durch Verordnung vom 26. Januar 2015 (GVBl. LSA S. 34) geändert worden ist.
 
-(2) Eine Person, die eine der in Absatz 1 genannten Berechtigungen besitzt, kann bei der zuständigen Behörde beantragen, dass ihr eine Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 Absatz 1 oder § 2 Absatz 1 erteilt wird. Die Erlaubnis wird erteilt, wenn die antragstellende Person
+(2) Eine Person, die eine der in Absatz 1 genannten Berechtigungen besitzt, kann bei der nach § 1 Absatz 4 Nummer 1 oder § 2 Absatz 4 Nummer 1 zuständigen Behörde beantragen, dass ihr eine Urkunde über die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 Absatz 1 oder § 2 Absatz 1 erteilt wird. Die Erlaubnis wird erteilt, wenn die antragstellende Person
 
 1. sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich die Unzuverlässigkeit zur Berufsausübung ergibt,
 
 2. in gesundheitlicher Hinsicht zur Berufsausübung nicht ungeeignet ist und
 
 3. über Kenntnisse der deutschen Sprache verfügt, die zur Berufsausübung erforderlich sind.
+
+In diesem Fall sind auf der Erlaubnis zusätzlich anzugeben
+
+1. die ihr zugrunde liegende Berufsqualifikation nach dem bisherigen Recht und
+
+2. das Datum, an dem die ursprüngliche Berechtigung zum Führen der Berufsbezeichnung erteilt oder erworben worden ist.
 
 (3) Will eine Person, die nicht nach einer der in Absatz 1 genannten Grundlagen ausgebildet ist, die Erlaubnis zum Führen der Berufsbezeichnung nach § 1 Absatz 1 oder § 2 Absatz 1 erhalten, so muss sie die Nachprüfung nach der auf Grundlage des § 66 erlassenen Ausbildungs- und Prüfungsverordnung bestehen. Ist ein Ausbildungsabschluss von der Deutschen Krankenhausgesellschaft anerkannt, so ist die Nachprüfung nicht erforderlich.
 
@@ -919,6 +1103,8 @@ Antragstellende Personen sind in Deutschland zum Führen der Berufsbezeichnung d
 1. Ausbildungen nach diesem Gesetz durchführen und
 
 2. mit Krankenhäusern Kooperationsvereinbarungen über die Durchführung der praktischen Ausbildung nach diesem Gesetz abgeschlossen haben.
+
+Kooperationsvereinbarungen nach Satz 1 Nummer 2 bedürfen der Schriftform.
 
 (2) Die Kooperationsvereinbarung nach Absatz 1 Satz 1 Nummer 2 hat insbesondere Folgendes zu enthalten:
 

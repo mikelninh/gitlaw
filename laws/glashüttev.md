@@ -3,6 +3,7 @@
 **Abkürzung:** GlashütteV
 **Ausfertigungsdatum:** 2022-02-22
 **Stand:** Geändert durch Art. 8 G v. 11.1.2026 I Nr. 9
+**Hinweis:** Die V tritt gem. § 6 idF d. Art. 8 G v. 11.1.2026 I Nr. 9 an dem Tag außer Kraft, an dem das Amt der Europäischen Union für geistiges Eigentum auf der Grundlage eines gemäß Artikel 70 Absatz 2 der Verordnung (EU) 2023/2411 gestellten Antrags die hiernach geschützte Angabe in das Unionsregister nach der Verordnung (EU) 2023/2411 einträgt oder über den Antrag anderweitig abschließend entscheidet
 
 ---
 
@@ -22,7 +23,15 @@ Das Herkunftsgebiet umfasst folgende Gebiete im Freistaat Sachsen:
 
 2. die Ortsteile Bärenstein und Lauenstein der Stadt Altenberg für die Zulieferung und Veredlung sowie
 
-3. die Landeshauptstadt Dresden für folgende, konkrete Veredlungsschritte: a)Werkteile plattieren,b)Werkteile galvanisieren,c)Werkteile rhodinieren sowied)Laserarbeiten. Werkteile plattieren, Werkteile galvanisieren, Werkteile rhodinieren sowie Laserarbeiten.
+3. die Landeshauptstadt Dresden für folgende, konkrete Veredlungsschritte:
+
+a) Werkteile plattieren,
+
+b) Werkteile galvanisieren,
+
+c) Werkteile rhodinieren sowie
+
+d) Laserarbeiten.
 
 ### § 3 — Uhren
 
@@ -60,7 +69,17 @@ Uhren im Sinne dieser Verordnung sind Instrumente, deren Hauptfunktion die Zeitm
 
 Eine Uhr ist im Herkunftsgebiet hergestellt, wenn
 
-1. folgende Herstellungsstufen vollständig im Gebiet der Stadt Glashütte im Freistaat Sachsen erfolgt sind: a)Montage und das Ingangsetzen des Uhrwerks,b)die Reglage,c)die Montage des Ziffernblatts,d)das Setzen der Zeiger,e)das Einschalen des Uhrwerks und Montage und das Ingangsetzen des Uhrwerks, die Reglage, die Montage des Ziffernblatts, das Setzen der Zeiger, das Einschalen des Uhrwerks und
+1. folgende Herstellungsstufen vollständig im Gebiet der Stadt Glashütte im Freistaat Sachsen erfolgt sind:
+
+a) Montage und das Ingangsetzen des Uhrwerks,
+
+b) die Reglage,
+
+c) die Montage des Ziffernblatts,
+
+d) das Setzen der Zeiger,
+
+e) das Einschalen des Uhrwerks und
 
 2. in den wesentlichen Herstellungsstufen zusammen mehr als 50 Prozent der Wertschöpfung im Herkunftsgebiet erzielt wurde.
 

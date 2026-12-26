@@ -2,7 +2,7 @@
 
 **Abkürzung:** SchfAusbV 2025
 **Ausfertigungsdatum:** 2025-02-18
-**Stand:** Ersetzt V 7110-6-113 v. 20.6.2012 I 1430 (SchfAusbV 2012)
+**Hinweis:** Ersetzt V 7110-6-113 v. 20.6.2012 I 1430 (SchfAusbV 2012)
 
 ---
 
@@ -38,6 +38,8 @@ Im Sinne dieser Verordnung sind:
 
 6. technische Anlagen sowie Systeme nach den Nummern 1 bis 5.
 
+Zu den Anlagen sowie Systemen nach Satz 1 gehören jeweils auch alle Zusatzeinrichtungen.
+
 ### § 4 — Gegenstand der Berufsausbildung und Ausbildungsrahmenplan
 
 (1) Gegenstand der Berufsausbildung sind mindestens die im Ausbildungsrahmenplan (Anlage) genannten Fertigkeiten, Kenntnisse und Fähigkeiten.
@@ -53,6 +55,8 @@ Im Sinne dieser Verordnung sind:
 1. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten sowie
 
 2. integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten.
+
+Die Fertigkeiten, Kenntnisse und Fähigkeiten sind in Berufsbildpositionen gebündelt.
 
 (2) Die Berufsbildpositionen der berufsprofilgebenden Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
@@ -89,6 +93,8 @@ Im Sinne dieser Verordnung sind:
 16. Kommunizieren mit und Informieren von Kundinnen und Kunden und
 
 17. Durchführen von qualitätssichernden Maßnahmen.
+
+Die Vermittlung der Fertigkeiten, Kenntnisse und Fähigkeiten nach Satz 1 Nummer 10, 12 und 13 erfolgt im Zusammenhang mit der Vermittlung anderer Fertigkeiten, Kenntnisse und Fähigkeiten des Ausbildungsberufs Schornsteinfeger und Schornsteinfegerin.
 
 (3) Die Berufsbildpositionen der integrativ zu vermittelnden Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
@@ -165,6 +171,8 @@ Teil 1 der Gesellenprüfung erstreckt sich auf
 4. Messen und Dokumentieren einzelner Parameter zur Ermittlung der Energieeffizienz sowie der Umwelt- und Klimaeinwirkungen einer Wärmeerzeugungsanlage oder einer Energieerzeugungsanlage und
 
 5. Austauschen von fehlerhaften Komponenten sowie defekten Komponenten oder Einbauen fehlender Komponenten zur Wiederherstellung der Funktionsfähigkeit.
+
+Der Prüfungsausschuss legt fest, welche Wärmeerzeugungsanlagen oder Energieerzeugungsanlagen nach Satz 1 Nummer 3 und 4 sowie welche Tätigkeit nach Satz 1 Nummer 5 zugrunde gelegt werden.
 
 (4) Der Prüfling hat eine Arbeitsaufgabe durchzuführen. Im Anschluss an die Durchführung wird mit ihm ein auftragsbezogenes Fachgespräch über die Arbeitsaufgabe geführt. Weiterhin hat er Aufgaben, die sich auf die Arbeitsaufgabe beziehen, schriftlich zu bearbeiten.
 
@@ -264,6 +272,16 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 11. Kundinnen und Kunden zum Einsatz von Wärmeerzeugungsanlagen sowie von Energieerzeugungsanlagen sowie zu heizungstechnischen Fragen sowie lüftungstechnischen Fragen zu beraten.
 
+Für den Nachweis nach Satz 1 sind folgende Tätigkeiten zugrunde zu legen:
+
+1. Messen und Überprüfen einer Anlage zur Verfeuerung von Biomasse nach immissionsschutzrechtlichen Vorgaben,
+
+2. Durchführen einer energetischen Inspektion und
+
+3. Optimieren der Steuerung und Regelung einer Wärmeerzeugungsanlage oder Energieerzeugungsanlage.
+
+Der Prüfling hat eine Arbeitsaufgabe durchzuführen. Im Anschluss an die Durchführung wird mit ihm ein auftragsbezogenes Fachgespräch über die Arbeitsaufgabe geführt. Die Prüfungszeit für die Durchführung der Arbeitsaufgabe beträgt insgesamt vier Stunden. Das auftragsbezogene Fachgespräch dauert 10 Minuten.
+
 (3) Im zweiten Teil hat der Prüfling nachzuweisen, dass er in der Lage ist,
 
 1. sonstige einschlägige Regelungen anzuwenden,
@@ -285,6 +303,8 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 9. Übergabeprotokolle sowie Abschlussprotokolle zu erstellen und
 
 10. Grundsätze der Gesprächsführung in der Kundenkommunikation anzuwenden, Verhaltensregeln zu berücksichtigen und Konfliktpotenziale zu erkennen.
+
+Die Aufgaben müssen praxisbezogen sein. Der Prüfling hat die Aufgaben schriftlich zu bearbeiten. Die Prüfungszeit für die schriftliche Bearbeitung der Aufgaben beträgt 120 Minuten.
 
 (4) Die Durchführung der Arbeitsaufgabe und das auftragsbezogene Fachgespräch werden in einer Bewertung zusammengefasst. Bei der Ermittlung des Ergebnisses für den Prüfungsbereich sind die Bewertungen wie folgt zu gewichten:
 
@@ -320,6 +340,16 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 11. Kundinnen und Kunden in lüftungstechnischen Fragen zu beraten.
 
+Für den Nachweis nach Satz 1 sind folgende Tätigkeiten zugrunde zu legen:
+
+1. Messen und Einstellen von Volumenströmen,
+
+2. Prüfen oder Reinigen eines Lüftungssystems und
+
+3. Prüfen oder Reinigen eines Dunstabzugssystems.
+
+Der Prüfungsausschuss legt fest, welche Tätigkeit innerhalb des Satzes 2 Nummer 2 und 3 zugrunde gelegt wird. Der Prüfling hat eine Arbeitsaufgabe durchzuführen. Im Anschluss an die Durchführung wird mit ihm ein auftragsbezogenes Fachgespräch über die Arbeitsaufgabe geführt. Die Prüfungszeit für die Durchführung der Arbeitsaufgabe beträgt insgesamt drei Stunden. Das auftragsbezogene Fachgespräch dauert 10 Minuten.
+
 (3) Im zweiten Teil hat der Prüfling nachzuweisen, dass er in der Lage ist,
 
 1. sonstige einschlägige Regelungen anzuwenden,
@@ -335,6 +365,8 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 6. Ursachen von Belästigungen, die von Lüftungs- sowie von Dunstabzugsanlagen ausgehen, zu dokumentieren und
 
 7. einzuleitende Maßnahmen bei festgestellten Abweichungen zu beschreiben.
+
+Die Aufgaben müssen praxisbezogen sein. Der Prüfling hat die Aufgaben schriftlich zu bearbeiten. Die Prüfungszeit für die schriftliche Bearbeitung der Aufgaben beträgt 60 Minuten.
 
 (4) Die Durchführung der Arbeitsaufgabe und das auftragsbezogene Fachgespräch werden in einer Bewertung zusammengefasst. Bei der Ermittlung des Ergebnisses für den Prüfungsbereich sind die Bewertungen wie folgt zu gewichten:
 
@@ -354,15 +386,32 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 (1) Die Bewertungen der einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. „Kehr- und Überprüfungsarbeiten“mit 30 Prozent,
+1.
 
-2. „Betriebssicherheit sowie Brandsicherheit“mit 20 Prozent,
+| „Kehr- und Überprüfungsarbeiten“ | mit 30 Prozent, |
+| --- | --- |
 
-3. „Klimaschutz und Energieeffizienz“mit 25 Prozent,
+2.
 
-4. „Lüftungstechnik“mit 15 Prozent sowie
+| „Betriebssicherheit sowie Brandsicherheit“ | mit 20 Prozent, |
+| --- | --- |
 
-5. „Wirtschafts- und Sozialkunde“mit 10 Prozent.
+3.
+
+| „Klimaschutz und Energieeffizienz“ | mit 25 Prozent, |
+| --- | --- |
+
+4.
+
+| „Lüftungstechnik“ | mit 15 Prozent |
+| --- | --- |
+
+sowie
+
+5.
+
+| „Wirtschafts- und Sozialkunde“ | mit 10 Prozent. |
+| --- | --- |
 
 (2) Die Gesellenprüfung ist bestanden, wenn die Prüfungsleistungen – auch unter Berücksichtigung einer mündlichen Ergänzungsprüfung nach § 17 – wie folgt bewertet worden sind:
 
@@ -374,17 +423,27 @@ Teil 2 der Gesellenprüfung findet in den folgenden Prüfungsbereichen statt:
 
 4. in keinem Prüfungsbereich von Teil 2 mit „ungenügend“.
 
+Über das Bestehen ist ein Beschluss nach § 35a Absatz 1 Nummer 3 der Handwerksordnung zu fassen.
+
 ### § 17 — Mündliche Ergänzungsprüfung
 
 (1) Der Prüfling kann in einem Prüfungsbereich für die schriftlich zu bearbeitenden Aufgaben eine mündliche Ergänzungsprüfung beantragen.
 
 (2) Dem Antrag ist stattzugeben,
 
-1. wenn er für einen der folgenden Prüfungsbereiche gestellt worden ist: a)„Klimaschutz und Energieeffizienz“,b)„Lüftungstechnik“ oderc)„Wirtschafts- und Sozialkunde“, „Klimaschutz und Energieeffizienz“, „Lüftungstechnik“ oder „Wirtschafts- und Sozialkunde“,
+1. wenn er für einen der folgenden Prüfungsbereiche gestellt worden ist:
+
+a) „Klimaschutz und Energieeffizienz“,
+
+b) „Lüftungstechnik“ oder
+
+c) „Wirtschafts- und Sozialkunde“,
 
 2. wenn die schriftlich zu bearbeitenden Aufgaben des benannten Prüfungsbereichs schlechter als mit „ausreichend“ bewertet worden sind und
 
 3. wenn die mündliche Ergänzungsprüfung für das Bestehen der Gesellenprüfung den Ausschlag geben kann.
+
+Die mündliche Ergänzungsprüfung darf nur in einem der Prüfungsbereiche nach Satz 1 Nummer 1 Buchstabe a, Buchstabe b oder Buchstabe c durchgeführt werden.
 
 (3) Die mündliche Ergänzungsprüfung soll 15 Minuten dauern.
 
@@ -404,32 +463,60 @@ Berufsausbildungsverhältnisse, die am 1. August 2025 bestehen, können nach den
 
 Diese Verordnung tritt am 1. August 2025 in Kraft. Gleichzeitig tritt die Schornsteinfeger-Ausbildungsverordnung vom 20. Juni 2012 (BGBl. I S. 1430) außer Kraft.
 
-### Anlage — (zu § 4 Absatz 1)
+### Anlage — (zu § 4 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Schornsteinfeger und zur Schornsteinfegerin
 
-a) Abgrenzungen zwischen hoheitlichen Aufgaben der bevollmächtigten Bezirksschornsteinfeger und freien Dienstleistungen der Schornsteinfegerbetriebe anhand der schornsteinfegerrechtlichen Regelungen darstellen
+(Fundstelle: BGBl. 2025 I Nr. 46, S. 10 - 20)
 
-b) schornsteinfegerrechtliche Regelungen anwenden
+Abschnitt A: Berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
 
-c) Verordnungen über Kehr- und Überprüfungsarbeiten anwenden
+| Lfd. Nr. | Berufsbildpositionen | Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Anwenden von schornsteinfegerrechtlichen Regelungen sowie sonstigen einschlägigen Regelungen (§ 5 Absatz 2 Nummer 1) | a) Abgrenzungen zwischen hoheitlichen Aufgaben der bevollmächtigten Bezirksschornsteinfeger und freien Dienstleistungen der Schornsteinfegerbetriebe anhand der schornsteinfegerrechtlichen Regelungen darstellen b) schornsteinfegerrechtliche Regelungen anwenden c) Verordnungen über Kehr- und Überprüfungsarbeiten anwenden d) sonstige einschlägige Regelungen, insbesondere aus den Bereichen des Immissionsschutzrechts, des Klima- und Umweltschutzes, der Energieeinsparung, der Raumluftqualität, des Brandschutzes und des Baurechts, anwenden e) Regelungen zum Hygiene- und Gesundheitsschutz anwenden | 6 |  |
+| f) Inhalte und Vorgaben aus Bescheiden über technische Anlagen sowie Systeme anwenden und Nachweise erstellen g) kehrbezirksrelevante Verwaltungsunterlagen anwenden und, soweit keine höhere Qualifikation erforderlich ist, erstellen |  | 2 |  |  |
+| 2 | kundenorientiertes Planen und Durchführen von Aufträgen (§ 5 Absatz 2 Nummer 2) | a) Arbeitsabläufe unter Berücksichtigung betrieblicher Abläufe, des Arbeitsschutzes, technischer Unterlagen und von Kundenwünschen sowie terminlichen Vorgaben nach den anerkannten Regeln der Technik planen und vorbereiten b) Arbeitsabläufe unter Beachtung von betrieblichen und rechtlichen Vorgaben sowie betriebswirtschaftlichen Gesichtspunkten, insbesondere Personal- und Werkzeugeinsatz sowie Zeit- und Materialaufwand, planen und vorbereiten c) Prüf-, Mess- und Kehrgeräte, Arbeitsmittel, Werkzeuge und ähnliche Einrichtungen, auch unter Aspekten der Langlebigkeit und Reparierbarkeit, auswählen, deren Funktionsfähigkeit prüfen, diese instand halten, vorbereiten und handhaben d) technische Unterlagen, insbesondere Belegungspläne, Dachskizzen und sonstige Skizzen, erstellen, anwenden und bewerten e) Herstellerunterlagen, insbesondere Einbau- und Bedienungsanleitungen, Handbücher und Wartungsempfehlungen, anwenden f) Gefährdungsbeurteilungen beachten sowie Einrichtungen der Arbeitssicherheit prüfen, beurteilen und nutzen | 6 |  |
+|  |  | g) Soll- und Ist-Werte von technischen Anlagen sowie Systemen sowie baulichen Anlagen erfassen und bewerten h) betriebs- und branchenspezifische Software sowie Kommunikations- und Informationssysteme nutzen, digitale Endgeräte verwenden |  |  |
+|  |  | i) Auftragsbearbeitung mit vor- und nachgelagerten Gewerken und weiteren Beteiligten sowie Kundinnen und Kunden abstimmen und dokumentieren |  | 2 |
+| 3 | brandschutztechnisches Beurteilen, baurechtliches Beurteilen sowie energetisches Beurteilen von Baustoffen, von Bauteilen sowie von Bauwerkskonstruktionen (§ 5 Absatz 2 Nummer 3) | a) Baustoffe, Bauteile und Bauwerkskonstruktionen hinsichtlich ihrer Eigenschaften, ihrer Ökobilanz, ihres Anwendungsbereichs und ihrer Einsatzmöglichkeiten brandschutzrechtlich beurteilen, insbesondere hinsichtlich ihrer Feuerwiderstandsklassen, Sicherheitsabstände und Brandschutzklassen b) Baustoffe, Bauteile und Bauwerkskonstruktionen hinsichtlich ihrer Eigenschaften, ihres Anwendungsbereichs und ihrer Einsatzmöglichkeiten baurechtlich im Hinblick auf Brandschutz, Betriebssicherheit und Energieeffizienz beurteilen, insbesondere hinsichtlich ihrer Zulässigkeit, Verwendbarkeit, Beständigkeit, Nachhaltigkeit und Standsicherheit | 4 |  |
+|  |  | c) Baustoffe, Bauteile und Bauwerkskonstruktionen hinsichtlich ihrer Eigenschaften, ihres Anwendungsbereichs und ihrer Einsatzmöglichkeiten energetisch beurteilen, insbesondere hinsichtlich ihrer Zulässigkeit, Nachhaltigkeit und Wärmeleitfähigkeit d) bauphysikalische Berechnungen durchführen |  | 2 |
+| 4 | brandschutztechnisches Beurteilen, baurechtliches Beurteilen sowie energetisches Beurteilen von baulichen Anlagen sowie von technischen Anlagen sowie Systemen (§ 5 Absatz 2 Nummer 4) | a) Gebäudehüllen unter Berücksichtigung der einschlägigen Gebäudeklassen brandschutz- und baurechtlich sowie energetisch beurteilen b) bauliche Anlagen unter Berücksichtigung ihres Aufbaus, ihrer Aufstellung, Einsatzmöglichkeiten und Funktion brandschutz- und baurechtlich sowie energetisch beurteilen c) technische Anlagen sowie Systeme unter Berücksichtigung ihres Aufbaus, ihrer Funktion, ihrer Aufstellung, ihres Energieträgers und ihrer Einsatzmöglichkeiten brandschutz- und baurechtlich sowie energetisch beurteilen | 4 |  |
+|  |  | d) Beurteilungsergebnisse dokumentieren und hierbei insbesondere Zulässigkeit oder Unzulässigkeit von Gebäudehüllen, baulichen Anlagen sowie technischen Anlagen sowie Systemen feststellen e) bauliche Anlagen sowie technische Anlagen sowie Systeme hinsichtlich ihrer Eigenschaften, ihres Anwendungsbereichs und ihrer Einsatzmöglichkeiten energetisch beurteilen, insbesondere hinsichtlich ihrer Zulässigkeit, Nachhaltigkeit und Wärmeleitfähigkeit |  | 2 |
+| 5 | Überwachen der Betriebssicherheit sowie der Brandsicherheit von technischen Anlagen sowie Systemen (§ 5 Absatz 2 Nummer 5) | a) Einsatzmöglichkeiten von unterschiedlichen Abgasanlagen, Abgassystemen und Zusatzeinrichtungen beurteilen b) Einbau- und Montagefehler erkennen und Lösungsmöglichkeiten ermitteln c) Funktions- und Gebrauchsfähigkeit von Lüftungsanlagen zur Verbrennungsluftversorgung, insbesondere durch Berechnungen, feststellen und dabei Einflussfaktoren auf die Verbrennungsluftversorgung berücksichtigen | 4 |  |
+|  |  | d) bei Prüfungen der Tauglichkeit und sicheren Benutzbarkeit mitwirken e) bei gutachterlichen Tätigkeiten mitwirken f) Ableitbedingungen für Abgase prüfen und beurteilen g) bei Berechnungen von Abgasanlagen, Abgassystemen und Lüftungsanlagen mitwirken und Ergebnisse bewerten h) Einflussfaktoren, insbesondere Aufstellbedingungen und Zusatzeinrichtungen, für den sicheren Betrieb von Wärmeerzeugungsanlagen sowie Energieerzeugungsanlagen beurteilen i) Verfahren der Prüfung der Verbrennungsluftversorgung, insbesondere messtechnische Überprüfungen, durchführen j) Nachweise zur Sicherstellung der Verbrennungsluftversorgung erstellen k) Berechnungen, insbesondere in den Bereichen der Stöchiometrie, Wärme-, Elektro- und Regelungstechnik sowie des Schallschutzes, durchführen |  | 12 |
+| 6 | Prüfen und Bewerten von Energieträgern sowie Gefahr- und Hilfsstoffen (§ 5 Absatz 2 Nummer 6) | a) Energieträger ökologisch und ökonomisch beurteilen b) Energieträger auf ihre Eignung, Zulässigkeit und Verwendung prüfen c) technische Anlagen sowie Systeme sowie bauliche Anlagen für die Brennstofflagerung und -versorgung auf Eignung und Sicherheit beurteilen d) Arbeitsanweisungen beim Umgang mit Gefahr- und Werkstoffen anwenden e) Verbrennungsrückstände sowie Reststoffe sortengerecht aufbewahren, umweltschonend entsorgen sowie Reststoffe der Wiederverwertung zuführen | 4 |  |
+|  |  | f) technische Anlagen sowie Systeme sowie bauliche Anlagen für den Transport und die Speicherung von Energieträgern auf Eignung und Gebrauchsfähigkeit beurteilen g) Gefährdungspotentiale bei der Verwendung von Energieträgern, Werk-, Gefahr- sowie Hilfsstoffen feststellen und dokumentieren sowie Maßnahmen zur Gefahrenabwehr aufzeigen h) Machbarkeit einer Umstellung von Wärmeerzeugungsanlagen sowie Energieerzeugungsanlagen auf andere Energieträger unter Berücksichtigung der Rahmenbedingungen sowie Aspekten der Nachhaltigkeit prüfen und bewerten |  | 4 |
+|  |  | i) Wechsel von klimaschädlichen und gesundheitsgefährdenden Hilfs- und Werkstoffen in technischen Anlagen sowie Systemen unter Beachtung ökologischer und ökonomischer Gesichtspunkte sowie rechtlicher Vorgaben prüfen und bewerten |  |  |
+| 7 | Überprüfen sowie Reinigen oder Kehren von Abgasanlagen, von Abgassystemen, von Wärmeerzeugungsanlagen sowie von Energieerzeugungsanlagen (§ 5 Absatz 2 Nummer 7) | a) Einrichtungen der Arbeitssicherheit überprüfen und beurteilen b) Zusatzeinrichtungen im Hinblick auf Konstruktion und Funktionsweise überprüfen, reinigen, kehren und beurteilen c) technische Anlagen sowie Systeme, insbesondere Abgasanlagen, Abgassysteme, Wärmeerzeugungsanlagen, Energieerzeugungsanlagen sowie Zusatzeinrichtungen, überprüfen, reinigen und kehren d) unterschiedliche Prüfverfahren an Abgasanlagen sowie Abgassystemen durchführen, insbesondere Dichtheitsprüfungen sowie Kamerabefahrungen e) Reinigungsverfahren an Abgasanlagen sowie Abgassystemen durchführen, insbesondere staubfreie sowie besondere Reinigungsverfahren f) Prüf- und Reinigungsverfahren an Wärmeerzeugungsanlagen sowie Energieerzeugungsanlagen durchführen, insbesondere an Einzelraumfeuerungsanlagen, Heizungsanlagen sowie Prozessfeuerungsanlagen g) Messungen zur Gewährleistung der Betriebs- und Brandsicherheit durchführen h) Verbrennungsluftversorgung überprüfen und Verbrennungslufteinrichtungen reinigen i) Prüf- und Messergebnisse ermitteln, beurteilen und dokumentieren, bei Abweichungen Maßnahmen einleiten | 10 |  |
+| 8 | Überprüfen und Reinigen von Lüftungssystemen sowie von Dunstabzugssystemen (§ 5 Absatz 2 Nummer 8) | a) Zusatzeinrichtungen im Hinblick auf ihre Funktionsweise überprüfen, Eignung der Konstruktion beurteilen sowie Zusatzeinrichtungen reinigen b) Lüftungssysteme sowie Dunstabzugssysteme zur Optimierung der Raumluftqualität sowie zur Gewährleistung der Betriebs- und Brandsicherheit überprüfen sowie reinigen | 4 |  |
+|  |  | c) Lüftungskonzepte für ein Gebäude zur Sicherstellung der Raumluftqualität sowie zum Feuchteschutz bewerten und bei der Erstellung mitwirken d) Sicherheitseinrichtungen überprüfen und beurteilen e) Messungen zur Gewährleistung der Betriebs- und Brandsicherheit sowie zur Optimierung der Raumluftqualität durchführen f) Prüf- und Messergebnisse ermitteln, beurteilen und dokumentieren, bei Abweichungen Maßnahmen einleiten |  | 6 |
+| 9 | Feststellen, Beurteilen und Dokumentieren der Energieeffizienz sowie der Umwelt- und Klimaeinwirkungen von Wärmeerzeugungsanlagen sowie von Energieerzeugungsanlagen (§ 5 Absatz 2 Nummer 9) | a) Ist-Zustände nach Vorgaben und Intervallen prüfen b) Messungen nach immissionsschutzrechtlichen Vorgaben durchführen c) Messungen und Prüfungen nach anerkannten Regeln der Technik durchführen d) Abweichungen von Soll-Zuständen feststellen | 6 |  |
+|  | e) energetische Inspektionen an Wärmeerzeugungsanlagen sowie Energieerzeugungsanlagen, insbesondere an Heizungsanlagen und Wärmepumpen, durchführen f) Wärmebedarf und Heizlast ermitteln g) Komponenten der Wärmeverteilung und -übergabe beurteilen h) ordnungsgemäße Durchführung des hydraulischen Abgleichs prüfen und Berechnungen durchführen i) Kohlendioxid- und Schadstoffbilanzierung erstellen j) Emissionsausstoß berechnen und dessen Auswirkungen auf Umwelt und Klima beurteilen k) Möglichkeiten der Energieeffizienzsteigerung aufzeigen l) Arbeitsvorgänge und Ergebnisse dokumentieren |  | 8 |  |
+| 10 | Prüfen der Steuerungstechnik, der Regelungstechnik sowie der Sicherheitstechnik von technischen Anlagen sowie Systemen sowie Optimieren von Einstellungen (§ 5 Absatz 2 Nummer 10) | a) Kundenbedarf unter Berücksichtigung der rechtlichen Vorgaben und der technischen Möglichkeiten der technischen Anlagen sowie Systeme ermitteln b) Ist-Zustände nach Vorgaben und Intervallen prüfen, Abweichungen von Soll-Zuständen feststellen c) betriebs- und brandsicherheitsrelevante Sicherheitseinrichtungen oder -vorrichtungen auf Funktions- und Gebrauchsfähigkeit prüfen d) Wärmeverteilung auf Funktionsfähigkeit und Energieeffizienz prüfen e) Messdaten und Betriebszustände, insbesondere digital, erfassen und auswerten | 4 |  |
+|  |  | f) Optimierungspotenziale hinsichtlich der Energieeffizienz, der Betriebs- und Brandsicherheit, des Gesundheitsschutzes sowie der Wirtschaftlichkeit ermitteln und beurteilen g) Steuerungs-, Regelungs- und Sicherheitstechnik inspizieren, Einstellwerte auf Nutzerebene ohne Instandhaltungseingriffe optimieren sowie bei fehlenden, mangelhaften oder defekten Komponenten weitere Maßnahmen einleiten h) Arbeitsvorgänge und Ergebnisse dokumentieren |  | 6 |
+| 11 | Feststellen, Beurteilen sowie Dokumentieren von Mängeln sowie von Funktionsstörungen an technischen Anlagen sowie Systemen sowie baulichen Anlagen; Feststellen, Beurteilen sowie Dokumentieren von unsachgemäßem Nutzungsverhalten; Einleiten notwendiger Sofortmaßnahmen zur Gefahrenabwehr (§ 5 Absatz 2 Nummer 11) | a) Mängel an Einrichtungen der Arbeitssicherheit feststellen und dokumentieren b) Mängel, Funktionsstörungen und Störgrößen beim Überprüfen, Reinigen und Messen unter Berücksichtigung der Eigenschaften von Baustoffen, Werkstoffen und Bauteilen sowie deren Be- und Verarbeitung feststellen und dokumentieren c) Gefährdungspotenziale erkennen und beurteilen sowie notwendige Maßnahmen zur Gefahrenabwehr einleiten | 4 |  |
+| d) Ursachen von Belästigungen ausgehend von Wärmeerzeugungsanlagen, Energieerzeugungsanlagen, Lüftungssystemen, Dunstabzugssystemen sowie sonstigen Einrichtungen erkennen, dokumentieren sowie deren Beseitigung einleiten e) Veränderungen und Abweichungen an technischen Anlagen sowie Systemen, insbesondere durch verändertes Nutzerverhalten, Verschleiß und Austausche einzelner Bestandteile oder angrenzender Bauteile, erkennen und bewerten f) Präventivmaßnahmen aufzeigen g) Mängel, Funktionsstörungen und Störgrößen an technischen Anlagen sowie Systemen sowie an Gebäuden feststellen |  | 6 |  |  |
+| 12 | Durchführen von Maßnahmen zur Optimierung der Betriebssicherheit sowie der Brandsicherheit, der Raumluftqualität sowie der Energieeffizienz (§ 5 Absatz 2 Nummer 12) | a) defekte und fehlerhafte frei zugängliche Komponenten der Abgasführung und der Luftführung, insbesondere Revisionsöffnungen, Mündungsabschlüsse sowie Zusatzeinrichtungen, zur Wiederherstellung der Funktionsfähigkeit sowie zur Optimierung von technischen Anlagen sowie Systemen tauschen sowie fehlende Komponenten ergänzen b) defekte und fehlerhafte Komponenten außerhalb von technischen Anlagen sowie Systemen zur Gewährleistung der Betriebs- und Brandsicherheit sowie aus Gründen des Klima- und Umweltschutzes, der Raumluftqualität sowie der Energieeinsparung tauschen und fehlende Komponenten ergänzen c) durchgeführte Arbeiten dokumentieren | 6 |  |
+| 13 | Planen sowie Umsetzen von Maßnahmen zur Sicherstellung des Brandschutzes in Gebäuden (§ 5 Absatz 2 Nummer 13) | a) anlagentechnischen Brandschutz planen und insbesondere durch die Montage von Rauch-, Hitze- und Kohlenmonoxidwarnmeldern sowie durch die Prüfung des Einsatzes und der Funktionsfähigkeit von Brandschutzklappen anwenden b) bei Brandverhütungsschauen mitwirken | 4 |  |
+|  |  | c) die vor Ort einschlägigen Vorschriften des Brandschutzes anhand der jeweiligen Gegebenheiten ermitteln und dabei Brandschutznachweise berücksichtigen d) abwehrenden Brandschutz planen und anwenden, insbesondere Lösch- und Rettungsgeräte prüfen e) vorbeugenden Brandschutz planen und anwenden, insbesondere Flucht- und Rettungswege prüfen und Durchdringungen einzelner Leitungen durch Brandabschnitte oder einzelne Bauteile prüfen und beurteilen |  | 6 |
+|  |  | f) organisatorischen Brandschutz planen und anwenden, insbesondere Brandrisiken beurteilen g) Entscheidungshilfen zur Optimierung der Brandsicherheit erstellen sowie bei der Koordinierung und Überwachung von Umsetzungsmaßnahmen mitwirken |  |  |
+| 14 | Beurteilen von Maßnahmen zur Steigerung der Energieeffizienz (§ 5 Absatz 2 Nummer 14) | a) Nutzerverhalten von Kundinnen und Kunden und energetisch relevante Parameter ermitteln und Kundenwünsche berücksichtigen b) Optimierungspotenziale an der Gebäudehülle, der Anlagentechnik und dem Nutzer- sowie Betreiberverhalten darstellen | 4 |  |
+|  |  | c) Energieeffizienz von technischen Anlagen sowie Systemen sowie von Gebäuden anhand von Messungen, Berechnungen und Prüfungen feststellen und die Ergebnisse beurteilen d) Sanierungsmöglichkeiten unter Berücksichtigung der Kundenwünsche und Fördermöglichkeiten sowie der Realisierbarkeit, CO₂-Reduzierung und Nachhaltigkeit ermitteln e) Wechselwirkungen von energetischen und baulichen Maßnahmen im Hinblick auf Sicherheit und Nachhaltigkeit bewerten f) bei der Erstellung von Maßnahmeplänen und beim Einholen von Angeboten mitwirken g) Maßnahmen zur Steigerung der Energieeffizienz an technischen Anlagen sowie Systemen sowie an Gebäuden, insbesondere unter Beachtung der rechtlichen Vorgaben und unter Berücksichtigung von Kundenbedarfen, einleiten h) Maßnahmen, insbesondere durch Luftdichtigkeitsmessungen, Thermografieaufnahmen sowie Materialprüfungen, begleiten und Ergebnisse überprüfen i) durchgeführte Maßnahmen im Hinblick auf die Energieeffizienz, Emissionsminderung, CO₂-Einsparung, Nachhaltigkeit und Sicherheit beurteilen j) Übergabe- und Abschlussprotokolle, insbesondere digital, erstellen |  | 8 |
+| 15 | Beraten von Kundinnen und Kunden (§ 5 Absatz 2 Nummer 15) | a) Abgrenzung gesetzlich vorgeschriebener Aufgaben und freier Dienstleistungen unter Beachtung der gebotenen Neutralität erläutern b) gesetzliche Vorgaben, deren Ziele und die eigenen Aufgaben erläutern c) Realisierbarkeit von Kundenbedarfen abschätzen und auf rechtliche Vorgaben hin prüfen d) Kundinnen und Kunden Kehr-, Prüf- und Messintervalle erläutern e) Kundinnen und Kunden über Lagerung, Eignung und Verwendung von festen Brennstoffen für den Betrieb von Feuerstätten beraten | 2 |  |
+|  |  | f) Kundinnen und Kunden zum Einsatz nachhaltiger Wärmeerzeugungsanlagen, Energieerzeugungsanlagen sowie zu heizungs- und lüftungstechnischen Fragen technologieoffen und unabhängig mündlich beraten g) Kundinnen und Kunden über Fördermöglichkeiten beraten h) Mängel, Funktionsstörungen und Störgrößen an technischen Anlagen sowie Systemen sowie an Gebäuden Kundinnen und Kunden erläutern i) Kundinnen und Kunden über den Einfluss des Nutzerverhaltens auf die Betriebs- und Brandsicherheit, Raumluftqualität, den Gesundheits-, Umwelt- und Klimaschutz sowie auf die Energieeffizienz beraten j) Kundinnen und Kunden zu Aspekten des Arbeitsschutzes beraten k) Kundinnen und Kunden zum Zweck der Betriebs- und Brandsicherheit, der Raumluftqualität, des Arbeits-, Gesundheits-, Umwelt- und Klimaschutzes sowie der Energieeffizienz mündlich beraten l) Kundinnen und Kunden zu Lösungsmöglichkeiten zur Optimierung der Betriebs- und Brandsicherheit, der Raumluftqualität, des Arbeits-, Gesundheits-, Umwelt- und Klimaschutzes, der Energieeffizienz sowie der Ressourcenschonung unter Berücksichtigung von ökonomischen, sozialen und ökologischen Gesichtspunkten mündlich beraten m) Kundinnen und Kunden über Lagerung, Eignung und Verwendung von anderen Energieträgern, erneuerbaren Energien sowie Gefahr- und Hilfsstoffen beraten n) Beratungsergebnisse dokumentieren und Kundinnen und Kunden erläutern |  | 6 |
+| 16 | Kommunizieren mit und Informieren von Kundinnen und Kunden (§ 5 Absatz 2 Nummer 16) | a) Kundenwünsche ermitteln, auf fachliche Umsetzbarkeit und rechtliche Vorgaben prüfen, mit dem betrieblichen Leistungsangebot vergleichen b) Konfliktpotenziale erkennen, situationsgerecht reagieren, Lösungen oder Handlungsalternativen erarbeiten und kommunizieren c) auftragsbezogene Daten erstellen, auswerten und dokumentieren d) Informationen für Kundinnen und Kunden auswerten und erläutern e) Gespräche mit Kundinnen und Kunden und weiteren Beteiligten führen und dabei kulturelle Besonderheiten und Verhaltensregeln berücksichtigen f) fremdsprachliche Fachbegriffe verwenden und erläutern g) Auskünfte, auch in einer Fremdsprache, erteilen h) Gespräche mit Vorgesetzten, Mitarbeiterinnen und Mitarbeitern und im Team, mit Vertreterinnen und Vertretern anderer Gewerke sowie von Institutionen, Behörden und zuständigen Stellen situationsgerecht führen, Sachverhalte darstellen | 4 |  |
+|  |  | i) Maßnahmen zur Steigerung der Kundenzufriedenheit und Kundenbindung durchführen und durch eigenes Verhalten zum Betriebserfolg beitragen j) Kundenbeanstandungen und -beschwerden entgegennehmen, beurteilen und Maßnahmen zur Bearbeitung ergreifen k) Abweichungen von gesetzlichen Anforderungen und deren Folgen situationsgerecht und verständlich kommunizieren |  |  |
+|  |  | l) Verkaufsgespräche kundenorientiert und unter Berücksichtigung der Unternehmensziele planen, durchführen und nachbereiten m) Waren und Dienstleistungen unter Berücksichtigung ökonomischer, ökologischer und sozialer Aspekte anbieten sowie hierzu unverbindliche Kostenabschätzungen abgeben |  | 4 |
+| 17 | Durchführen von qualitätssichernden Maßnahmen (§ 5 Absatz 2 Nummer 17) | a) Bedeutung unterschiedlicher Qualitätssicherungs- und Zertifizierungssysteme erläutern b) Maßnahmen zur Qualitätssicherung im eigenen Arbeitsbereich anwenden und dokumentieren c) Zusammenhänge zwischen Qualität, Kundenzufriedenheit und Betriebserfolg berücksichtigen d) Qualitätskriterien einhalten und die Einhaltung nach einzelnen Arbeitsschritten überprüfen | 2 |  |
+|  |  | e) Produktqualität prüfen und beurteilen f) Prüfverfahren sowie Prüfmittel anforderungsbezogen anwenden g) Arbeitsergebnisse auf Qualität und Plausibilität prüfen, Abweichungen, Fehler und Qualitätsmängel und deren Ursachen feststellen sowie Maßnahmen zu deren Behebung ergreifen und diese dokumentieren h) fertiggestellte Arbeiten an Kunden übergeben i) Tätigkeitsnachweise erstellen, Zeitaufwand und Materialverbrauch erfassen j) zur kontinuierlichen Verbesserung von Arbeitsprozessen im eigenen Arbeitsbereich beitragen |  | 4 |
 
-d) sonstige einschlägige Regelungen, insbesondere aus den Bereichen des Immissionsschutzrechts, des Klima- und Umweltschutzes, der Energieeinsparung, der Raumluftqualität, des Brandschutzes und des Baurechts, anwenden
+Abschnitt B: Integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten
 
-e) Regelungen zum Hygiene- und Gesundheitsschutz anwenden
-
-a) den Aufbau und die grundlegenden Arbeits- und Geschäftsprozesse des Ausbildungsbetriebes erläutern
-
-b) Rechte und Pflichten aus dem Ausbildungsvertrag sowie Dauer und Beendigung des Ausbildungsverhältnisses erläutern und Aufgaben der im System der dualen Berufsausbildung Beteiligten beschreiben
-
-c) die Bedeutung, die Funktion und die Inhalte der Ausbildungsordnung und des betrieblichen Ausbildungsplans erläutern sowie zu deren Umsetzung beitragen
-
-d) die für den Ausbildungsbetrieb geltenden arbeits-, sozial-, tarif- und mitbestimmungsrechtlichen Vorschriften erläutern
-
-e) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des Ausbildungsbetriebes erläutern
-
-f) Beziehungen des Ausbildungsbetriebs und seiner Beschäftigten zu Wirtschaftsorganisationen und Gewerkschaften erläutern
-
-g) Positionen der eigenen Entgeltabrechnung erläutern
-
-h) wesentliche Inhalte von Arbeitsverträgen erläutern
-
-i) Möglichkeiten des beruflichen Aufstiegs und der beruflichen Weiterentwicklung erläutern
+| Lfd. Nr. | Berufsbildpositionen | Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Zuordnung |
+| --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 |
+| 1 | Organisation des Ausbildungsbetriebes, Berufsbildung, Arbeits- und Tarifrecht (§ 5 Absatz 3 Nummer 1) | a) den Aufbau und die grundlegenden Arbeits- und Geschäftsprozesse des Ausbildungsbetriebes erläutern b) Rechte und Pflichten aus dem Ausbildungsvertrag sowie Dauer und Beendigung des Ausbildungsverhältnisses erläutern und Aufgaben der im System der dualen Berufsausbildung Beteiligten beschreiben c) die Bedeutung, die Funktion und die Inhalte der Ausbildungsordnung und des betrieblichen Ausbildungsplans erläutern sowie zu deren Umsetzung beitragen d) die für den Ausbildungsbetrieb geltenden arbeits-, sozial-, tarif- und mitbestimmungsrechtlichen Vorschriften erläutern e) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des Ausbildungsbetriebes erläutern f) Beziehungen des Ausbildungsbetriebs und seiner Beschäftigten zu Wirtschaftsorganisationen und Gewerkschaften erläutern g) Positionen der eigenen Entgeltabrechnung erläutern h) wesentliche Inhalte von Arbeitsverträgen erläutern i) Möglichkeiten des beruflichen Aufstiegs und der beruflichen Weiterentwicklung erläutern |  |
+| 2 | Sicherheit und Gesundheit bei der Arbeit (§ 5 Absatz 3 Nummer 2) | a) Rechte und Pflichten aus den berufsbezogenen Arbeitsschutz- und Unfallverhütungsvorschriften kennen und diese Vorschriften anwenden b) Gefährdungen von Sicherheit und Gesundheit am Arbeitsplatz und auf dem Arbeitsweg prüfen und beurteilen c) sicheres und gesundheitsgerechtes Arbeiten erläutern d) technische und organisatorische Maßnahmen zur Vermeidung von Gefährdungen sowie von psychischen und physischen Belastungen für sich und andere, auch präventiv, ergreifen e) ergonomische Arbeitsweisen beachten und anwenden f) Verhaltensweisen bei Unfällen beschreiben und erste Maßnahmen bei Unfällen einleiten g) betriebsbezogene Vorschriften des vorbeugenden Brandschutzes anwenden, Verhaltensweisen bei Bränden beschreiben und erste Maßnahmen zur Brandbekämpfung ergreifen | während der gesamten Ausbildung |
+| 3 | Umweltschutz und Nachhaltigkeit (§ 5 Absatz 3 Nummer 3) | a) Möglichkeiten zur Vermeidung betriebsbedingter Belastungen für Umwelt und Gesellschaft im eigenen Aufgabenbereich erkennen und zu deren Weiterentwicklung beitragen b) bei Arbeitsprozessen und im Hinblick auf Produkte, Waren oder Dienstleistungen Materialien und Energie unter wirtschaftlichen, umweltverträglichen und sozialen Gesichtspunkten der Nachhaltigkeit nutzen c) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes einhalten d) Abfälle vermeiden sowie Stoffe und Materialien einer umweltschonenden Wiederverwertung oder Entsorgung zuführen |  |
+|  |  | e) Vorschläge für nachhaltiges Handeln für den eigenen Arbeitsbereich entwickeln f) unter Einhaltung betrieblicher Regelungen im Sinne einer ökonomischen, ökologischen und sozial nachhaltigen Entwicklung zusammenarbeiten und adressatengerecht kommunizieren |  |
+| 4 | digitalisierte Arbeitswelt (§ 5 Absatz 3 Nummer 4) | a) mit eigenen und betriebsbezogenen Daten sowie mit Daten Dritter umgehen und dabei die Vorschriften zum Datenschutz und zur Datensicherheit einhalten b) Risiken bei der Nutzung von digitalen Medien und informationstechnischen Systemen einschätzen und bei deren Nutzung betriebliche Regelungen einhalten c) ressourcenschonend, adressatengerecht und effizient kommunizieren sowie Kommunikationsergebnisse dokumentieren d) Störungen in Kommunikationsprozessen erkennen und zu ihrer Lösung beitragen e) Informationen in digitalen Netzen recherchieren und aus digitalen Netzen beschaffen sowie Informationen, auch fremde, prüfen, bewerten und auswählen f) Lern- und Arbeitstechniken sowie Methoden des selbstgesteuerten Lernens anwenden, digitale Lernmedien nutzen und Erfordernisse des lebensbegleitenden Lernens erkennen und ableiten g) Aufgaben zusammen mit Beteiligten, einschließlich der Beteiligten anderer Arbeits- und Geschäftsbereiche, auch unter Nutzung digitaler Medien, planen, bearbeiten und gestalten h) Wertschätzung anderer unter Berücksichtigung gesellschaftlicher Vielfalt praktizieren |  |

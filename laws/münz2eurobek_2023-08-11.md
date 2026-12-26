@@ -19,4 +19,11 @@ Die Wertseite der Münze, die Randschrift (Schriftzug „EINIGKEIT UND RECHT UND
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### Anlage
+
+(Fundstelle: BGBl. 2023 I Nr. 243, S. 2)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

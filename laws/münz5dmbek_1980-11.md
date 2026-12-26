@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Walther von der Vogelweide)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Walther von der Vogelweide)
 
 **Abkürzung:** Münz5DMBek 1980-11
 **Ausfertigungsdatum:** 1980-11-11
@@ -18,11 +17,21 @@ Deutschen Mark (Gedenkmünze Walther von der Vogelweide)
 
 (5) Die Bildseite zeigt das Halbbild Walthers von der Vogelweide aus der Manesse-Handschrift, eingebettet in einem Hintergrund, der mit den Lettern seines Namens ausgefüllt ist. Die Umschrift lautet:
 
+"WALTHER VON DER VOGELWEIDE
+
+geb. UM 1170 gest. UM 1230".
+
 (6) Die Wertseite trägt einen Adler und die Umschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND .
+
+5 DEUTSCHE MARK 1980".
 
 (7) Die in "19" und "80" geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "D" des Bayerischen Hauptmünzamtes München befindet sich rechts unten neben dem Adlerflügel.
 
 (8) Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"WOL VIERZEC JAR HAB ICH GESUNGEN ODER ME".
 
 (9) Zwischen Ende und Anfang der Randschrift ist ein kleiner Punkt eingeprägt.
 
@@ -32,4 +41,10 @@ Deutschen Mark (Gedenkmünze Walther von der Vogelweide)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1980, 2079

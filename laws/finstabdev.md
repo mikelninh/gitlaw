@@ -23,15 +23,39 @@ Diese Verordnung gilt für die Anforderung von Daten von finanziellen Kapitalges
 
 (2) Für die Zwecke der Benennung der nach § 4 dieser Verordnung mitzuteilenden Daten bezeichnet der Ausdruck
 
-1. gewerbliche Darlehensgeber: a)Kreditinstitute im Sinne von § 1 Absatz 1 des Kreditwesengesetzes,b)inländische Zweigniederlassungen von CRR-Kreditinstituten mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums im Sinne von § 53b Absatz 1 des Kreditwesengesetzes,c)Kapitalverwaltungsgesellschaften im Sinne von § 17 Absatz 1 des Kapitalanlagegesetzbuches, die für Rechnung eines Alternativen Investmentfonds (AIF) Gelddarlehen gewähren, sowied)Unternehmen im Sinne von § 1 Absatz 1 Nummer 1 und 5 des Versicherungsaufsichtsgesetzes; Kreditinstitute im Sinne von § 1 Absatz 1 des Kreditwesengesetzes, inländische Zweigniederlassungen von CRR-Kreditinstituten mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums im Sinne von § 53b Absatz 1 des Kreditwesengesetzes, Kapitalverwaltungsgesellschaften im Sinne von § 17 Absatz 1 des Kapitalanlagegesetzbuches, die für Rechnung eines Alternativen Investmentfonds (AIF) Gelddarlehen gewähren, sowie Unternehmen im Sinne von § 1 Absatz 1 Nummer 1 und 5 des Versicherungsaufsichtsgesetzes;
+1. gewerbliche Darlehensgeber:
+
+a) Kreditinstitute im Sinne von § 1 Absatz 1 des Kreditwesengesetzes,
+
+b) inländische Zweigniederlassungen von CRR-Kreditinstituten mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums im Sinne von § 53b Absatz 1 des Kreditwesengesetzes,
+
+c) Kapitalverwaltungsgesellschaften im Sinne von § 17 Absatz 1 des Kapitalanlagegesetzbuches, die für Rechnung eines Alternativen Investmentfonds (AIF) Gelddarlehen gewähren, sowie
+
+d) Unternehmen im Sinne von § 1 Absatz 1 Nummer 1 und 5 des Versicherungsaufsichtsgesetzes;
 
 2. Wohnimmobilie: eine im Inland belegene Wohnimmobilie im Sinne von Artikel 4 Absatz 1 Nummer 75 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 176 vom 27.6.2013, S. 1; L 208 vom 2.8.2013, S. 68; L 321 vom 30.11.2013, S. 6; L 193 vom 21.7.2015, S. 166; L 20 vom 25.1.2017, S. 3; L 13 vom 17.1.2020, S. 58; L 335 vom 13.10.2020, S. 20), die zuletzt durch die Verordnung (EU) 2020/873 (ABl. L 204 vom 26.6.2020, S. 4) geändert worden ist;
 
-3. Marktwert: den aktuellen Wert einer Immobilie, der wie folgt ermittelt wird: a)nach dem geschätzten Wert, zu dem die Immobilie am Tag der Bewertung nach angemessener Vermarktung im Rahmen eines zu marktüblichen Konditionen getätigten Geschäfts, das die Parteien in Kenntnis der Sachlage umsichtig und ohne Zwang abschließen, von einem veräußerungswilligen Verkäufer auf einen kaufwilligen Käufer übergehen dürfte,b)nach einem Wohnimmobilientransaktionswert in der notariellen Urkunde zum Bau oder Erwerb der Wohnimmobilien oderc)nach dem mittels anerkannter Bewertungsverfahren durch einen unabhängigen externen oder internen Sachverständigen festgelegten Marktwert;es ist im Regelfall der niedrigste der ermittelten Werte anzusetzen; falls nur einer der drei Werte ermittelt werden kann, ist dieser Wert anzusetzen; nach dem geschätzten Wert, zu dem die Immobilie am Tag der Bewertung nach angemessener Vermarktung im Rahmen eines zu marktüblichen Konditionen getätigten Geschäfts, das die Parteien in Kenntnis der Sachlage umsichtig und ohne Zwang abschließen, von einem veräußerungswilligen Verkäufer auf einen kaufwilligen Käufer übergehen dürfte, nach einem Wohnimmobilientransaktionswert in der notariellen Urkunde zum Bau oder Erwerb der Wohnimmobilien oder nach dem mittels anerkannter Bewertungsverfahren durch einen unabhängigen externen oder internen Sachverständigen festgelegten Marktwert;
+3. Marktwert: den aktuellen Wert einer Immobilie, der wie folgt ermittelt wird:
+
+a) nach dem geschätzten Wert, zu dem die Immobilie am Tag der Bewertung nach angemessener Vermarktung im Rahmen eines zu marktüblichen Konditionen getätigten Geschäfts, das die Parteien in Kenntnis der Sachlage umsichtig und ohne Zwang abschließen, von einem veräußerungswilligen Verkäufer auf einen kaufwilligen Käufer übergehen dürfte,
+
+b) nach einem Wohnimmobilientransaktionswert in der notariellen Urkunde zum Bau oder Erwerb der Wohnimmobilien oder
+
+c) nach dem mittels anerkannter Bewertungsverfahren durch einen unabhängigen externen oder internen Sachverständigen festgelegten Marktwert;
+
+es ist im Regelfall der niedrigste der ermittelten Werte anzusetzen; falls nur einer der drei Werte ermittelt werden kann, ist dieser Wert anzusetzen;
 
 4. Darlehen: sämtliche entgeltlichen oder unentgeltlichen Darlehensverträge oder Finanzierungshilfen;
 
-5. Darlehen für Wohnimmobilien: Darlehen des jeweiligen gewerblichen Darlehensgebers, die bestimmt sind a)für den Erwerb oder die Erhaltung von Eigentumsrechten oder dinglichen Nutzungsrechten aa)an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstück oderbb)an einer oder mehreren bestehenden oder umzubauenden oder zu sanierenden, zu errichtenden oder geplanten Wohnimmobilien oderb)für den Erwerb oder die Erhaltung von grundstücksgleichen Rechten an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mit mehreren Wohnimmobilien bebauten Grundstück; für den Erwerb oder die Erhaltung von Eigentumsrechten oder dinglichen Nutzungsrechten aa)an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstück oderbb)an einer oder mehreren bestehenden oder umzubauenden oder zu sanierenden, zu errichtenden oder geplanten Wohnimmobilien oder an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstück oder an einer oder mehreren bestehenden oder umzubauenden oder zu sanierenden, zu errichtenden oder geplanten Wohnimmobilien oder für den Erwerb oder die Erhaltung von grundstücksgleichen Rechten an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mit mehreren Wohnimmobilien bebauten Grundstück;
+5. Darlehen für Wohnimmobilien: Darlehen des jeweiligen gewerblichen Darlehensgebers, die bestimmt sind
+
+a) für den Erwerb oder die Erhaltung von Eigentumsrechten oder dinglichen Nutzungsrechten
+
+aa) an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mehreren Wohnimmobilien zu bebauenden oder bebauten Grundstück oder
+
+bb) an einer oder mehreren bestehenden oder umzubauenden oder zu sanierenden, zu errichtenden oder geplanten Wohnimmobilien oder
+
+b) für den Erwerb oder die Erhaltung von grundstücksgleichen Rechten an einem zu Wohnzwecken bebaubaren Grundstück oder an einem mit einer Wohnimmobilie oder mit mehreren Wohnimmobilien bebauten Grundstück;
 
 6. Annuitätendarlehen: Darlehen für Wohnimmobilien, auf das der Darlehensnehmer während der Laufzeit regelmäßig Zins- und Tilgungszahlungen vornimmt, dies umfasst Raten- und Tilgungsdarlehen;
 
@@ -43,7 +67,13 @@ Diese Verordnung gilt für die Anforderung von Daten von finanziellen Kapitalges
 
 10. Ausfallquote: das Verhältnis zwischen den ausgefallenen Darlehen für Wohnimmobilien und dem Gesamtvolumen der vom Darlehensgeber vergebenen Darlehen zum Bau oder Erwerb von Wohnimmobilien in Prozent pro Jahr;
 
-11. interne Risikokennzahlen: Kennzahlen zur Risikosteuerung eines gewerblichen Darlehensgebers, insbesondere Angaben a)zur Ausfallwahrscheinlichkeit im Sinne von Artikel 4 Nummer 54 der Verordnung (EU) Nr. 575/2013 („PD“),b)zur Verlustquote bei Ausfall im Sinne von Artikel 4 Nummer 55 der Verordnung (EU) Nr. 575/2013 („LGD“) oderc)zum erwarteten Verlust im Sinne von Artikel 5 Nummer 3 der Verordnung (EU) Nr. 575/2013 („EL“); zur Ausfallwahrscheinlichkeit im Sinne von Artikel 4 Nummer 54 der Verordnung (EU) Nr. 575/2013 („PD“), zur Verlustquote bei Ausfall im Sinne von Artikel 4 Nummer 55 der Verordnung (EU) Nr. 575/2013 („LGD“) oder zum erwarteten Verlust im Sinne von Artikel 5 Nummer 3 der Verordnung (EU) Nr. 575/2013 („EL“);
+11. interne Risikokennzahlen: Kennzahlen zur Risikosteuerung eines gewerblichen Darlehensgebers, insbesondere Angaben
+
+a) zur Ausfallwahrscheinlichkeit im Sinne von Artikel 4 Nummer 54 der Verordnung (EU) Nr. 575/2013 („PD“),
+
+b) zur Verlustquote bei Ausfall im Sinne von Artikel 4 Nummer 55 der Verordnung (EU) Nr. 575/2013 („LGD“) oder
+
+c) zum erwarteten Verlust im Sinne von Artikel 5 Nummer 3 der Verordnung (EU) Nr. 575/2013 („EL“);
 
 12. Darlehensströme: die neu vergebenen Darlehen für Wohnimmobilien seit dem letzten Meldestichtag unterschieden nach originär neuen Darlehen für Wohnimmobilien und Prolongationen bestehender Darlehen für Wohnimmobilien;
 
@@ -200,6 +230,8 @@ Diese Verordnung gilt für die Anforderung von Daten von finanziellen Kapitalges
 4. schriftliche oder mündliche Erläuterungen zu verlangen und
 
 5. zu diesem Zweck die Geschäftsräume der Mitteilungspflichtigen innerhalb der üblichen Betriebs- und Geschäftszeiten zu betreten.
+
+Mitteilungspflichtige haben Maßnahmen nach den Sätzen 1 und 2 zu dulden und Anforderungen nach Satz 1 zu erfüllen.
 
 (2) Soweit erforderlich, kann die Deutsche Bundesbank die gemeldeten Daten an den Mitteilungspflichtigen zur Überprüfung zurückmelden.
 

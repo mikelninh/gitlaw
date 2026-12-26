@@ -2,7 +2,7 @@
 
 **Abkürzung:** BVerfGGO 2015
 **Ausfertigungsdatum:** 2014-11-19
-**Stand:** Ersetzt Geschäftsordnung 1104-1-4 v. 15.12.1986 I 2529 (BVerfGGO 1986)
+**Hinweis:** Ersetzt Geschäftsordnung 1104-1-4 v. 15.12.1986 I 2529 (BVerfGGO 1986)
 
 ---
 
@@ -45,6 +45,8 @@ b) einen Protokollausschuss,
 c) einen Haushalts- und Personalausschuss,
 
 d) einen Bibliotheksausschuss.
+
+Nach Bedarf können weitere Ausschüsse gebildet werden.
 
 (2) Den ständigen Ausschüssen gehören zwei Richterinnen und Richter aus jedem Senat an, den Ausschüssen nach Absatz 1 Buchstabe a bis c außerdem der Präsident und der Vizepräsident.
 
@@ -497,3 +499,5 @@ Die Geschäftsordnung ist im Bundesgesetzblatt zu veröffentlichen.
 Diese Geschäftsordnung tritt am Tag nach der Bekanntmachung in Kraft; gleichzeitig tritt die Geschäftsordnung des Bundesverfassungsgerichts vom 15. Dezember 1986 (BGBl. I S. 2529), zuletzt geändert durch Artikel 1 der Bekanntmachung von Änderungen der Geschäftsordnung des Bundesverfassungsgerichts vom 7. Januar 2002 (BGBl. I S. 1171), außer Kraft.
 
 ### Schlussformel
+
+Der Präsident des Bundesverfassungsgerichts

@@ -1,5 +1,4 @@
-# Gesetz über die Stellung des Landes Berlin im Finanzsystem
-des Bundes
+# Gesetz über die Stellung des Landes Berlin im Finanzsystem des Bundes
 
 **Abkürzung:** ÜblG 3
 **Ausfertigungsdatum:** 1952-01-04
@@ -21,7 +20,9 @@ des Bundes
 
 ### (XXXX) §§ 17 bis 20
 
-### Anlage 1 — (§ 12 Abs. 2)
+### Anlage 1 — (§ 12 Abs. 2) Bundesabgabenrecht, das mit Wirkung vom 1. Januar 1952 im Land Berlin in Kraft tritt
+
+(Fundstelle: BGBl. I 1952, 5)
 
 1. Gesetz zur Änderung des Gesetzes über das Branntweinmonopol vom 21. Oktober 1948 (WiGBl. S. 103)
 
@@ -57,13 +58,19 @@ des Bundes
 
 17. Verordnung über Kaffeesteuersätze (Durchschnittsteuersätze für Auszüge aus Kaffee - Kaffee-Extrakte - und für Gemische anderer Stoffe mit Kaffee) vom 19. Oktober 1951 (Bundesanzeiger Nr. 209 vom 27. Oktober 1951)
 
-### Anlage 2 — (§ 12 Abs. 3)
+### Anlage 2 — (§ 12 Abs. 3) Abgabenrecht des Landes Berlin, das bis auf weiteres anzuwenden ist
 
 1.
 
 2. Gesetz über eine Ausgleichsabgabe vom 2. März 1950 (Verordnungsblatt für Berlin I S. 91)
 
-### Anlage 3 — (§ 13 Abs. 2)
+3. 4.
+
+5. Artikel II des Gesetzes zur Änderung des Biersteuergesetzes vom 7. August 1950 (Verordnungsblatt für Berlin I S. 395).
+
+### Anlage 3 — (§ 13 Abs. 2) Bundesrecht, das mit dem Inkrafttreten des Dritten Überleitungsgesetzes im Land Berlin in Kraft tritt
+
+(Fundstelle: BGBl. I 1952, 5 - 6)
 
 1. Gesetz über die Errichtung eines Statistischen Amtes des Vereinigten Wirtschaftsgebietes vom 21. Januar 1948 (WiGBl. S. 19) in der Fassung des Zweiten Gesetzes über den vorläufigen Aufbau der Verwaltung des Vereinigten Wirtschaftsgebietes vom 19. Januar 1949 (WiGBl. S. 9)
 
@@ -117,7 +124,9 @@ des Bundes
 
 26. Gesetz zur Änderung und Ergänzung des Gesetzes über Viehzählungen vom 2. August 1951 (Bundesgesetzbl. I S. 481)
 
-### Anlage 4 — (§ 12 Abs. 3)
+### Anlage 4 — (§ 12 Abs. 3) Bundesabgabenrecht, das im Land Berlin für Veranlagungszeiträume und Lohnzahlungszeiträume gilt, die nach dem 31. Dezember 1952 enden*.
+
+(Fundstelle: BGBl. I 1952, 822 - 823; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 1. Verordnung über die Steuerbegünstigung von Stiftungen, die an die Stelle von Familienfideikommissen getreten sind, vom 13. Februar 1926 (Reichsgesetzbl. I S. 101)
 
@@ -144,3 +153,41 @@ des Bundes
 12. Verordnung zur Durchführung des Steuerabzugs vom Kapitalertrag (Kapitalertragsteuer - KapStDV -) vom 2. Juni 1949 (WiGBl. S. 92, Amtliches Mitteilungsblatt der Verwaltung für Finanzen des Vereinigten Wirtschaftsgebietes S. 152)
 
 13. Verordnung über die Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinns aus Land- und Forstwirtschaft vom 2. Juni 1949 (WiGBl. S. 95, Amtliches Mitteilungsblatt der Verwaltung für Finanzen des Vereinigten Wirtschaftsgebietes S. 154)
+
+14.
+
+15. Verordnung über Steuervergünstigungen zur Förderung des Baues von Landarbeiterwohnungen vom 7. November 1950 (Bundesgesetzblatt S. 730)
+
+16. Verordnung betreffend Jahrestabellen für die Einkommensteuer und Lohnsteuer vom 15. Mai 1950 (Bundesgesetzbl. S. 147) in der Fassung der Verordnung zur Änderung einkommensteuerlicher Durchführungsvorschriften vom 10. Dezember 1951 (Bundesgesetzbl. I S. 943)
+
+17. Verordnung über die einkommensteuerliche Behandlung der freien Erfinder vom 30. Mai 1951 (Bundesgesetzbl. I S. 387)
+
+18. Gesetz über steuerliche Maßnahmen zur Förderung der Ausfuhr vom 28. Juni 1951 (Bundesgesetzbl. I S. 405)
+
+19. Verordnung über die steuerliche Behandlung der Vergütungen für Arbeitnehmererfindungen vom 6. Juni 1951 (Bundesgesetzbl. I S. 388)
+
+20. Verordnung zu § 9a des Einkommensteuergesetzes vom 22. Oktober 1951 (Bundesgesetzblatt I S. 871)
+
+21. Gesetz über die Gewährung von Prämien für Wohnbausparer (Wohnungsbau-Prämiengesetz) vom 17. März 1952 (Bundesgesetzbl. I S. 139)
+
+22. Gesetz über die Behandlung von Zuwendungen an betriebliche Pensionskassen und Unterstützungskassen bei den Steuern vom Einkommen und Ertrag vom 26. März 1952 (Bundesgesetzbl. I S. 206)
+
+23. Gesetz über die Steuerberechtigung und die Zerlegung bei der Einkommensteuer und der Körperschaftsteuer (Zerlegungsgesetz) vom 29. März 1952 (Bundesgesetzbl. I S. 225)
+
+24. Körperschaftsteuergesetz in der Fassung vom 23. Mai 1952 - KStG 1951 - (Bundesgesetzbl. I S. 305)
+
+25. § 36, § 38 Nr. 3, § 39 des Gesetzes über die Investitionshilfe der gewerblichen Wirtschaft vom 7. Januar 1952 (Bundesgesetzbl. I S. 7) in der Fassung des Gesetzes zur Änderung des Gesetzes über die Investitionshilfe der gewerblichen Wirtschaft (ÄndIHG) vom 22. August 1952 (Bundesgesetzbl. I S. 585)
+
+26. Einkommensteuer-Durchführungsverordnung in der Fassung vom 17. Januar 1952 - EStDV 1951 - (Bundesgesetzbl. I S. 54) in der Fassung der Verordnung zur Änderung und zur Verlängerung der Geltungsdauer einkommensteuerlicher, lohnsteuerlicher und körperschaftsteuerlicher Durchführungsvorschriften vom 23. August 1952 (Bundesgesetzbl. I S. 598)
+
+27. § 8 der Zweiten Verordnung zur Durchführung des Gesetzes über die Investitionshilfe der gewerblichen Wirtschaft (Zweite IHDV) vom 23. August 1952 (Bundesgesetzbl. I S. 587)
+
+28. Lohnsteuer-Durchführungsverordnung in der Fassung vom 12. Februar 1952 - LStDV 1952 - (Bundesgesetzbl. I S. 97) in der Fassung der Verordnung zur Änderung und zur Verlängerung der Geltungsdauer einkommensteuerlicher, lohnsteuerlicher und körperschaftsteuerlicher Durchführungsvorschriften vom 23. August 1952 (Bundesgesetzbl. I S. 598)
+
+29. Verordnung zur Durchführung des Körperschaftsteuergesetzes in der Fassung vom 23. Mai 1952 - KStDV 1951 - (Bundesgesetzbl. I S. 310) in der Fassung der Verordnung zur Änderung und zur Verlängerung der Geltungsdauer einkommensteuerlicher, lohnsteuerlicher und körperschaftsteuerlicher Durchführungsvorschriften vom 23. August 1952 (Bundesgesetzbl. I S. 598)
+
+30. Einkommensteuergesetz in der Fassung vom 17. Januar 1952 - EStG 1951 - (Bundesgesetzblatt I S. 33) in der Fassung des Gesetzes zur Ergänzung des Einkommensteuergesetzes und des Körperschaftsteuergesetzes (ESt - und KSt-Ergänzungsgesetz) vom 20. Mai 1952 (Bundesgesetzbl. I S. 302) unter Berücksichtigung des § 14 des Gesetzes zur Förderung der Wirtschaft von Berlin (West) in der Fassung vom 9. September 1952 (Bundesgesetzbl. I S. 621)
+
+31. Gesetz zur Förderung der Wirtschaft von Berlin (West) in der Fassung vom 9. September 1952 (Bundesgesetzbl. I S. 621)
+
+32. Erste Verordnung zur Durchführung des Gesetzes über steuerliche Maßnahmen zur Förderung der Ausfuhr vom 7. September 1951 (Bundesgesetzblatt I S. 821) in der Fassung der Verordnung zur Änderung und Ergänzung der Ersten Verordnung zur Durchführung des Gesetzes über steuerliche Maßnahmen zur Förderung der Ausfuhr vom 15. September 1952 (Bundesgesetzbl. I S. 617)

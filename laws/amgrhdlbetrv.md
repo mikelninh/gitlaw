@@ -3,6 +3,7 @@
 **Abkürzung:** AMGrHdlBetrV
 **Ausfertigungsdatum:** 1987-11-10
 **Stand:** Zuletzt geändert durch Art. 20 G v. 9.8.2019 I 1202
+**Hinweis:** Änderung durch Art. 2c G v. 18.11.2020 I 2397 (Nr. 52) textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -13,6 +14,8 @@ Auf Grund
 - des § 12 Abs. 1 Nr. 1 und 2 des Arzneimittelgesetzes vom 24. August 1976 (BGBl. I S. 2445, 2448), dessen Absatz 1 durch Artikel 1 des Gesetzes vom 16. August 1986 (BGBl. I S. 1296) geändert worden ist, wird im Einvernehmen mit den Bundesministern für Wirtschaft, für Arbeit und Sozialordnung und für Ernährung, Landwirtschaft und Forsten und
 
 - des § 54 Abs. 1 bis 2a des Arzneimittelgesetzes, dessen Überschrift sowie Absatz 1 Satz 1 und Absatz 2 Nr. 1 durch Artikel 1 des oben erwähnten Gesetzes vom 16. August 1986 und dessen Absatz 1 Satz 2 gemäß Artikel 1 der Dritten Zuständigkeitsanpassungs-Verordnung vom 26. November 1986 (BGBl. I S. 2089) geändert worden sind und dessen Absatz 2a durch Artikel 1 des Gesetzes vom 24. Februar 1983 (BGBl. I S. 169) eingefügt worden ist, wird im Einvernehmen mit den Bundesministern für Wirtschaft, für Umwelt, Naturschutz und Reaktorsicherheit und für Ernährung, Landwirtschaft und Forsten
+
+mit Zustimmung des Bundesrates verordnet:
 
 ### § 1 — Anwendungsbereich
 
@@ -112,6 +115,8 @@ Betriebe und Einrichtungen müssen die EU-Leitlinien für die Gute Vertriebsprax
 
 4. im Falle der Abgabe von Arzneimitteln, die Sicherheitsmerkmale im Sinne von § 10 Absatz 1c des Arzneimittelgesetzes tragen müssen.
 
+Die nach den Sätzen 1 bis 4 beizufügenden Unterlagen und erforderlichen Angaben können dem Empfänger auch elektronisch übermittelt werden. Bei einer elektronischen Übermittlung hat der Absender sicherzustellen, dass die elektronischen Unterlagen und Angaben für die jeweiligen Empfänger jederzeit abrufbar sind und dass sie in hinreichender Weise vor Manipulationen geschützt sind.
+
 (3) Während des Transports der Arzneimittel ist bis zur Übergabe in den Verantwortungsbereich des Empfängers dafür Sorge zu tragen, dass kein Unbefugter Zugriff zu den Arzneimitteln hat und die Qualität der Arzneimittel nicht beeinträchtigt wird.
 
 ### § 7 — Dokumentation
@@ -176,11 +181,43 @@ Die zuständige Behörde kann die Dienstbereitschaft für Arzneimittelgroßhande
 
 Ordnungswidrig im Sinne des § 97 Abs. 2 Nr. 31 des Arzneimittelgesetzes handelt, wer vorsätzlich oder fahrlässig
 
-1. als Betreiber eines Arzneimittelgroßhandelsa)entgegen § 2 Abs. 1 eine verantwortliche Person nicht bestellt oderb)(weggefallen) entgegen § 2 Abs. 1 eine verantwortliche Person nicht bestellt oder (weggefallen)
+1. als Betreiber eines Arzneimittelgroßhandels
 
-2. als nach § 2 Abs. 1 bestellte Persona)entgegen § 4 Abs. 1 oder 3 Arzneimittel umfüllt oder abpackt,b)entgegen § 4a Absatz 1 ein Arzneimittel erwirbt,c)entgegen § 5 Abs. 1 Arzneimittel nicht in der vorgeschriebenen Weise lagert,d)entgegen § 5 Abs. 3 Satz 1 Arzneimittel nicht in der vorgeschriebenen Weise aufbewahrt,e)entgegen § 5 Abs. 3 Satz 2 Arzneimittel nicht kennzeichnet,f)entgegen § 5 Abs. 3 Satz 3 die zuständige Behörde nicht oder nicht rechtzeitig informiert,g)entgegen § 6 Abs. 2 den Lieferungen keine Unterlagen oder Unterlagen mit nicht richtigen oder nicht vollständigen Angaben beifügt,h)entgegen § 7 Abs. 1 oder Abs. 2 Satz 1 Aufzeichnungen nicht, nicht richtig oder nicht vollständig führt,i)Aufzeichnungen oder Nachweise nicht entsprechend § 7 Abs. 3 Satz 1 oder 2, auch in Verbindung mit § 7a Abs. 2 Satz 3, aufbewahrt oderj)entgegen § 7 Abs. 3 Satz 5 oder 6, jeweils auch in Verbindung mit § 7a Abs. 2 Satz 3 Aufzeichnungen oder Nachweise unleserlich macht oder Veränderungen vornimmt oder entgegen § 4 Abs. 1 oder 3 Arzneimittel umfüllt oder abpackt, entgegen § 4a Absatz 1 ein Arzneimittel erwirbt, entgegen § 5 Abs. 1 Arzneimittel nicht in der vorgeschriebenen Weise lagert, entgegen § 5 Abs. 3 Satz 1 Arzneimittel nicht in der vorgeschriebenen Weise aufbewahrt, entgegen § 5 Abs. 3 Satz 2 Arzneimittel nicht kennzeichnet, entgegen § 5 Abs. 3 Satz 3 die zuständige Behörde nicht oder nicht rechtzeitig informiert, entgegen § 6 Abs. 2 den Lieferungen keine Unterlagen oder Unterlagen mit nicht richtigen oder nicht vollständigen Angaben beifügt, entgegen § 7 Abs. 1 oder Abs. 2 Satz 1 Aufzeichnungen nicht, nicht richtig oder nicht vollständig führt, Aufzeichnungen oder Nachweise nicht entsprechend § 7 Abs. 3 Satz 1 oder 2, auch in Verbindung mit § 7a Abs. 2 Satz 3, aufbewahrt oder entgegen § 7 Abs. 3 Satz 5 oder 6, jeweils auch in Verbindung mit § 7a Abs. 2 Satz 3 Aufzeichnungen oder Nachweise unleserlich macht oder Veränderungen vornimmt oder
+a) entgegen § 2 Abs. 1 eine verantwortliche Person nicht bestellt oder
 
-3. als Arzneimittelvermittler a)entgegen § 7 Absatz 1, auch in Verbindung mit § 9 Absatz 1 Satz 2, oder Absatz 2 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,b)entgegen § 7 Absatz 3 Satz 1, auch in Verbindung mit § 9 Absatz 1 Satz 2, eine Aufzeichnung nicht oder nicht mindestens fünf Jahre aufbewahrt,c)entgegen § 7 Absatz 3 Satz 5 oder 6, auch in Verbindung mit § 9 Absatz 1 Satz 2, eine Aufzeichnung unleserlich macht oder eine Veränderung vornimmt oderd)entgegen § 9 Absatz 3 die zuständige Behörde nicht oder nicht rechtzeitig informiert. entgegen § 7 Absatz 1, auch in Verbindung mit § 9 Absatz 1 Satz 2, oder Absatz 2 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt, entgegen § 7 Absatz 3 Satz 1, auch in Verbindung mit § 9 Absatz 1 Satz 2, eine Aufzeichnung nicht oder nicht mindestens fünf Jahre aufbewahrt, entgegen § 7 Absatz 3 Satz 5 oder 6, auch in Verbindung mit § 9 Absatz 1 Satz 2, eine Aufzeichnung unleserlich macht oder eine Veränderung vornimmt oder entgegen § 9 Absatz 3 die zuständige Behörde nicht oder nicht rechtzeitig informiert.
+b) (weggefallen)
+
+2. als nach § 2 Abs. 1 bestellte Person
+
+a) entgegen § 4 Abs. 1 oder 3 Arzneimittel umfüllt oder abpackt,
+
+b) entgegen § 4a Absatz 1 ein Arzneimittel erwirbt,
+
+c) entgegen § 5 Abs. 1 Arzneimittel nicht in der vorgeschriebenen Weise lagert,
+
+d) entgegen § 5 Abs. 3 Satz 1 Arzneimittel nicht in der vorgeschriebenen Weise aufbewahrt,
+
+e) entgegen § 5 Abs. 3 Satz 2 Arzneimittel nicht kennzeichnet,
+
+f) entgegen § 5 Abs. 3 Satz 3 die zuständige Behörde nicht oder nicht rechtzeitig informiert,
+
+g) entgegen § 6 Abs. 2 den Lieferungen keine Unterlagen oder Unterlagen mit nicht richtigen oder nicht vollständigen Angaben beifügt,
+
+h) entgegen § 7 Abs. 1 oder Abs. 2 Satz 1 Aufzeichnungen nicht, nicht richtig oder nicht vollständig führt,
+
+i) Aufzeichnungen oder Nachweise nicht entsprechend § 7 Abs. 3 Satz 1 oder 2, auch in Verbindung mit § 7a Abs. 2 Satz 3, aufbewahrt oder
+
+j) entgegen § 7 Abs. 3 Satz 5 oder 6, jeweils auch in Verbindung mit § 7a Abs. 2 Satz 3 Aufzeichnungen oder Nachweise unleserlich macht oder Veränderungen vornimmt oder
+
+3. als Arzneimittelvermittler
+
+a) entgegen § 7 Absatz 1, auch in Verbindung mit § 9 Absatz 1 Satz 2, oder Absatz 2 Satz 1 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt,
+
+b) entgegen § 7 Absatz 3 Satz 1, auch in Verbindung mit § 9 Absatz 1 Satz 2, eine Aufzeichnung nicht oder nicht mindestens fünf Jahre aufbewahrt,
+
+c) entgegen § 7 Absatz 3 Satz 5 oder 6, auch in Verbindung mit § 9 Absatz 1 Satz 2, eine Aufzeichnung unleserlich macht oder eine Veränderung vornimmt oder
+
+d) entgegen § 9 Absatz 3 die zuständige Behörde nicht oder nicht rechtzeitig informiert.
 
 ### § 11 — Übergangsbestimmungen
 
@@ -207,3 +244,5 @@ Ordnungswidrig im Sinne des § 97 Abs. 2 Nr. 31 des Arzneimittelgesetzes handelt
 Diese Verordnung tritt am 1. Januar 1988 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie, Frauen und Gesundheit

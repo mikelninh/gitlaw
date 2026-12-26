@@ -18,6 +18,26 @@ Diese Verordnung gilt für
 
 2. das Befördern der in Nummer 1 genannten Stoffe nach anderen Staaten.
 
+Die §§ 3 bis 5 gelten nicht beim Inverkehrbringen, beim Befördern und bei der Übernahme der in Satz 1 Nummer 1 genannten Stoffe,
+
+1. soweit die Handlungen innerhalb eines Umkreises von 50 Kilometern um den Betrieb, in dem die Stoffe angefallen sind,
+
+a) innerhalb eines Betriebes,
+
+b) zwischen zwei Betrieben desselben Verfügungsberechtigten
+
+vorgenommen werden,
+
+2. soweit die Stoffe von Betrieben in den Verkehr gebracht, befördert oder übernommen werden, die der Düngeverordnung unterliegen, und diese Betriebe
+
+a) nach § 10 Absatz 3 der Düngeverordnung nicht zur Erstellung von Aufzeichnungen verpflichtet sind und
+
+b) die Summe aus betrieblichem Nährstoffanfall und aufgenommener Menge 500 Kilogramm Stickstoff im Jahr nicht überschreiten,
+
+3. soweit die von einem Betrieb insgesamt in den Verkehr gebrachte, beförderte und aufgenommene Menge 200 Tonnen Frischmasse im Kalenderjahr nicht überschreitet oder
+
+4. soweit diese in Verpackungen kleiner als 50 Kilogramm an nicht gewerbsmäßige Endverbraucher in den Verkehr gebracht werden.
+
 ### § 2 — Begriffsbestimmungen
 
 Im Sinne dieser Verordnung sind
@@ -27,6 +47,8 @@ Im Sinne dieser Verordnung sind
 2. Beförderer: natürliche oder juristische Person, die einen der in § 1 Satz 1 Nummer 1 genannten Stoffe für sich selbst oder für andere befördert;
 
 3. Empfänger: natürliche oder juristische Person, die einen der in § 1 Satz 1 Nummer 1 genannten Stoffe von anderen übernimmt.
+
+Eine Übernahme im Sinne des Satzes 1 Nummer 3 liegt auch vor, soweit ein in § 1 Satz 1 Nummer 1 genannter Stoff im Auftrag des Empfängers unmittelbar durch Dritte auf Flächen des Empfängers aufgebracht wird.
 
 ### § 3 — Aufzeichnungspflicht
 
@@ -38,11 +60,13 @@ Im Sinne dieser Verordnung sind
 
 3. Menge in Tonnen Frischmasse und Angabe der Wirtschaftsdüngerart oder des sonstigen Stoffes,
 
-4. Gehalte an Stickstoff (Gesamt N) und Phosphat (P2O5) in Kilogramm je Tonne Frischmasse sowie die Menge Stickstoffs aus Wirtschaftsdünger tierischer Herkunft in Kilogramm,
+4. Gehalte an Stickstoff (Gesamt N) und Phosphat (P₂O₅) in Kilogramm je Tonne Frischmasse sowie die Menge Stickstoffs aus Wirtschaftsdünger tierischer Herkunft in Kilogramm,
 
 5. Name und Anschrift des Beförderers,
 
 6. Name und Anschrift des Empfängers.
+
+Ergeben sich die in Satz 1 genannten Angaben ohne Weiteres aus den geschäftlichen Unterlagen, brauchen keine gesonderten Aufzeichnungen erstellt zu werden. Satz 1 Nummer 4 gilt nicht für den Beförderer, der ausschließlich im Auftrag eines anderen befördert. Für Empfänger, die Stoffe nach § 1 Satz 1 im eigenen Betrieb verwenden, gilt Satz 1 mit der Maßgabe, dass die Aufzeichnungen spätestens zwei Monate nach der Übernahme zu erstellen sind.
 
 (2) Wer Aufzeichnungen nach Absatz 1 zu erstellen hat, hat diese für drei Jahre ab dem Datum der Abgabe aufzubewahren. Der Aufzeichnungspflichtige hat die Aufzeichnungen der zuständigen Stelle auf Verlangen vorzulegen.
 

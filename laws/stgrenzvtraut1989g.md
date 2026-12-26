@@ -1,8 +1,4 @@
-# Gesetz zu dem Vertrag vom 3. April 1989 zwischen der Bundesrepublik
-Deutschland und der Republik Österreich über den Verlauf der gemeinsamen
-Staatsgrenze in der Sektion III des Grenzabschnittes "Scheibelberg-Bodensee"
-sowie in einem Teil des Grenzabschnittes "Dreieckmark-Dandlbachmündung" und des
-Grenzabschnittes "Saalach-Scheibelberg"
+# Gesetz zu dem Vertrag vom 3. April 1989 zwischen der Bundesrepublik Deutschland und der Republik Österreich über den Verlauf der gemeinsamen Staatsgrenze in der Sektion III des Grenzabschnittes "Scheibelberg-Bodensee" sowie in einem Teil des Grenzabschnittes "Dreieckmark-Dandlbachmündung" und des Grenzabschnittes "Saalach-Scheibelberg"
 
 **Abkürzung:** StGrenzVtrAUT1989G
 **Ausfertigungsdatum:** 1993-04-02

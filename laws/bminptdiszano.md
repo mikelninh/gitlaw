@@ -1,5 +1,4 @@
-# Anordnung zur Übertragung disziplinarrechtlicher Befugnisse im
-Geschäftsbereich des Bundesministeriums für Post und Telekommunikation
+# Anordnung zur Übertragung disziplinarrechtlicher Befugnisse im Geschäftsbereich des Bundesministeriums für Post und Telekommunikation
 
 **Abkürzung:** BMinPTDiszAnO
 **Ausfertigungsdatum:** 1995-06-26

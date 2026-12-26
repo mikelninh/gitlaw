@@ -1,6 +1,4 @@
-# Anordnung zur Übertragung des Rechtes zur Ernennung
-und Entlassung der Beamten der Museumsstiftung
-Post und Telekommunikation
+# Anordnung zur Übertragung des Rechtes zur Ernennung und Entlassung der Beamten der Museumsstiftung Post und Telekommunikation
 
 **Abkürzung:** PTStiftErnAnO
 **Ausfertigungsdatum:** 1997-12-23

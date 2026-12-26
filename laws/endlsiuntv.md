@@ -89,7 +89,19 @@ Für diese Verordnung sind die Begriffsbestimmungen nach § 2 des Standortauswah
 
 2. es ist davon auszugehen, dass technische und geotechnische Barrieren ihre Funktion grundsätzlich in dem jeweils vorgesehenen Zeitraum erfüllen, sofern dies nach dem aktuellen Stand von Wissenschaft und Technik nicht ausgeschlossen erscheint;
 
-3. in Verbindung mit der vorläufigen Auslegung des Endlagers sind für den Bewertungszeitraum anhand überschlägiger Abschätzungen und Analogiebetrachtungen folgende Aspekte zu bewerten: a)die räumliche Charakterisierbarkeit des Endlagersystems,b)die langfristige Stabilität der geologischen Verhältnisse,c)die thermischen Verhältnisse im Endlagersystem,d)der Flächenbedarf zur Realisierung des Endlagerbergwerkes,e)die Möglichkeit zur Ausweisung eines einschlusswirksamen Gebirgsbereichs undf)für die zu erwartenden Entwicklungen die Möglichkeit des sicheren Einschlusses der Radionuklide nach § 4 der Endlagersicherheitsanforderungsverordnung durch Zusammenwirken verschiedener Sicherheitsfunktionen innerhalb der wesentlichen Barrieren; die räumliche Charakterisierbarkeit des Endlagersystems, die langfristige Stabilität der geologischen Verhältnisse, die thermischen Verhältnisse im Endlagersystem, der Flächenbedarf zur Realisierung des Endlagerbergwerkes, die Möglichkeit zur Ausweisung eines einschlusswirksamen Gebirgsbereichs und für die zu erwartenden Entwicklungen die Möglichkeit des sicheren Einschlusses der Radionuklide nach § 4 der Endlagersicherheitsanforderungsverordnung durch Zusammenwirken verschiedener Sicherheitsfunktionen innerhalb der wesentlichen Barrieren;
+3. in Verbindung mit der vorläufigen Auslegung des Endlagers sind für den Bewertungszeitraum anhand überschlägiger Abschätzungen und Analogiebetrachtungen folgende Aspekte zu bewerten:
+
+a) die räumliche Charakterisierbarkeit des Endlagersystems,
+
+b) die langfristige Stabilität der geologischen Verhältnisse,
+
+c) die thermischen Verhältnisse im Endlagersystem,
+
+d) der Flächenbedarf zur Realisierung des Endlagerbergwerkes,
+
+e) die Möglichkeit zur Ausweisung eines einschlusswirksamen Gebirgsbereichs und
+
+f) für die zu erwartenden Entwicklungen die Möglichkeit des sicheren Einschlusses der Radionuklide nach § 4 der Endlagersicherheitsanforderungsverordnung durch Zusammenwirken verschiedener Sicherheitsfunktionen innerhalb der wesentlichen Barrieren;
 
 4. es ist die grundsätzliche Möglichkeit eines sicheren Betriebs darzustellen, jedoch keine vollständige betriebliche Sicherheitsanalyse durchzuführen;
 
@@ -115,11 +127,17 @@ Für diese Verordnung sind die Begriffsbestimmungen nach § 2 des Standortauswah
 
 1. den sicheren Einschluss der radioaktiven Abfälle entsprechend § 4 der Endlagersicherheitsanforderungsverordnung,
 
-2. im Fall a)des § 4 Absatz 3 Nummer 1 der Endlagersicherheitsanforderungsverordnung die Integrität und Robustheit des einschlusswirksamen Gebirgsbereichs entsprechend § 5 der Endlagersicherheitsanforderungsverordnung sowie die Robustheit der weiteren Barrieren und sonstigen Komponenten des Endlagersystems oderb)des § 4 Absatz 3 Nummer 2 der Endlagersicherheitsanforderungsverordnung die Integrität und Robustheit der wesentlichen technischen und geotechnischen Barrieren entsprechend § 6 der Endlagersicherheitsanforderungsverordnung sowie die Robustheit der weiteren Barrieren und sonstigen Komponenten des Endlagersystems, des § 4 Absatz 3 Nummer 1 der Endlagersicherheitsanforderungsverordnung die Integrität und Robustheit des einschlusswirksamen Gebirgsbereichs entsprechend § 5 der Endlagersicherheitsanforderungsverordnung sowie die Robustheit der weiteren Barrieren und sonstigen Komponenten des Endlagersystems oder des § 4 Absatz 3 Nummer 2 der Endlagersicherheitsanforderungsverordnung die Integrität und Robustheit der wesentlichen technischen und geotechnischen Barrieren entsprechend § 6 der Endlagersicherheitsanforderungsverordnung sowie die Robustheit der weiteren Barrieren und sonstigen Komponenten des Endlagersystems,
+2. im Fall
+
+a) des § 4 Absatz 3 Nummer 1 der Endlagersicherheitsanforderungsverordnung die Integrität und Robustheit des einschlusswirksamen Gebirgsbereichs entsprechend § 5 der Endlagersicherheitsanforderungsverordnung sowie die Robustheit der weiteren Barrieren und sonstigen Komponenten des Endlagersystems oder
+
+b) des § 4 Absatz 3 Nummer 2 der Endlagersicherheitsanforderungsverordnung die Integrität und Robustheit der wesentlichen technischen und geotechnischen Barrieren entsprechend § 6 der Endlagersicherheitsanforderungsverordnung sowie die Robustheit der weiteren Barrieren und sonstigen Komponenten des Endlagersystems,
 
 3. die Abschätzung der Dosiswerte entsprechend § 7 der Endlagersicherheitsanforderungsverordnung und
 
 4. den Ausschluss sich selbst tragender Kettenreaktionen entsprechend § 8 der Endlagersicherheitsanforderungsverordnung.
+
+Bei der Langzeitsicherheitsanalyse ist das Verhalten des Endlagersystems als Ganzes zu betrachten und entsprechend der zu erwartenden und der abweichenden Entwicklungen des Endlagersystems darzustellen.
 
 (2) Für die Analyse des Verhaltens des Endlagersystems im Bewertungszeitraum sind hinreichend qualifizierte numerische Modellierungen auf Grundlage realitätsnaher Annahmen durchzuführen.
 
@@ -142,5 +160,7 @@ Ausgehend von den Ergebnissen der Analyse des Endlagersystems nach § 7 sind die
 1. aufbauend auf den identifizierten geowissenschaftlichen Kenntnisdefiziten im Untersuchungsraum standortbezogene Erkundungsbedarfe zu identifizieren, darzustellen und hinsichtlich ihrer Relevanz für die Sicherheit des Endlagersystems zu priorisieren,
 
 2. sonstige Forschungs- und Entwicklungsbedarfe zu identifizieren, darzustellen und hinsichtlich ihrer Relevanz für die Sicherheit des Endlagersystems zu priorisieren.
+
+Zu den Erkundungs-, Forschungs- und Entwicklungsbedarfen nach den Nummern 1 und 2 ist jeweils darzustellen, welche Zeitdauer für ihre Bearbeitung voraussichtlich erforderlich ist.
 
 (2) In den weiterentwickelten vorläufigen Sicherheitsuntersuchungen nach § 16 Absatz 1 des Standortauswahlgesetzes ist zusätzlich darzustellen, welche der Erkundungsbedarfe nach Absatz 1 Satz 1 Nummer 1 als Prüfkriterium nach § 16 Absatz 2 Satz 3 des Standortauswahlgesetzes geeignet erscheinen.

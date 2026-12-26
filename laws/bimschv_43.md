@@ -10,11 +10,17 @@
 
 (1) „Emission“ im Sinne dieser Verordnung ist die Freisetzung von Stoffen aus einer Punktquelle oder einer diffusen Quelle in die Atmosphäre.
 
+(2) „Feinstaub PM2,5“ im Sinne dieser Verordnung ist Feinstaub mit einem aerodynamischen Durchmesser von höchstens 2,5 Mikrometern.
+
 (3) „Internationaler Seeverkehr“ im Sinne dieser Verordnung sind Fahrten auf See und in Küstengewässern von Wasserfahrzeugen unter beliebiger Flagge, ausgenommen Fischereifahrzeuge, die im Hoheitsgebiet eines Landes beginnen und im Hoheitsgebiet eines anderen Landes enden.
 
 (4) „NMVOC“ im Sinne dieser Verordnung sind alle flüchtigen organischen Verbindungen außer Methan, die durch Reaktion mit Stickstoffoxiden bei Sonnenlicht photochemische Oxidantien erzeugen können.
 
+(5) „NOx“ im Sinne dieser Verordnung sind Stickstoffmonoxid und Stickstoffdioxid, ausgedrückt als Stickstoffdioxid.
+
 (6) „Ruß“ (black carbon) im Sinne dieser Verordnung sind kohlenstoffhaltige lichtabsorbierende Partikel.
+
+(7) „SO₂“ im Sinne dieser Verordnung umfasst neben Schwefeldioxid alle Schwefelverbindungen, einschließlich Schwefeltrioxid (SO₃), Schwefelsäure (H₂SO₄) und reduzierter Schwefelverbindungen wie Schwefelwasserstoff (H₂S), Merkaptane und Dimethylsulfide, ausgedrückt als Schwefeldioxid.
 
 (8) „Start- und Landezyklus“ im Sinne dieser Verordnung ist der Zyklus, der sich aus Rollen, Starten, Steigflug, Anflug und Landung sowie allen anderen Manövern von Luftfahrzeugen ergibt, die unterhalb einer Höhe von 914,4 Metern stattfinden.
 
@@ -22,9 +28,29 @@
 
 (1) Die Bundesrepublik Deutschland ist verpflichtet, die jährlichen durch menschliche Tätigkeiten verursachten Emissionen von Luftschadstoffen gegenüber dem Jahr 2005 wie folgt zu reduzieren:
 
-1. ab dem Jahr 2020: a)SO2: 21 Prozent,b)NOx: 39 Prozent,c)NMVOC: 13 Prozent,d)NH3: 5 Prozent unde)Feinstaub PM2,5: 26 Prozent und SO2: 21 Prozent, NOx: 39 Prozent, NMVOC: 13 Prozent, NH3: 5 Prozent und Feinstaub PM2,5: 26 Prozent und
+1. ab dem Jahr 2020:
 
-2. ab dem Jahr 2030: a)SO2: 58 Prozent,b)NOx: 65 Prozent,c)NMVOC: 28 Prozent,d)NH3: 29 Prozent unde)Feinstaub PM2,5: 43 Prozent. SO2: 58 Prozent, NOx: 65 Prozent, NMVOC: 28 Prozent, NH3: 29 Prozent und Feinstaub PM2,5: 43 Prozent.
+a) SO₂: 21 Prozent,
+
+b) NOx: 39 Prozent,
+
+c) NMVOC: 13 Prozent,
+
+d) NH₃: 5 Prozent und
+
+e) Feinstaub PM2,5: 26 Prozent und
+
+2. ab dem Jahr 2030:
+
+a) SO₂: 58 Prozent,
+
+b) NOx: 65 Prozent,
+
+c) NMVOC: 28 Prozent,
+
+d) NH₃: 29 Prozent und
+
+e) Feinstaub PM2,5: 43 Prozent.
 
 (2) Folgende Emissionen werden nicht berücksichtigt:
 
@@ -44,6 +70,8 @@
 
 2. der Pfad sich ab dem Jahr 2025 schrittweise dem linearen Reduktionspfad annähert.
 
+Der Reduktionspfad ist im nationalen Luftreinhalteprogramm festzulegen und im Fall eines nichtlinearen Reduktionspfads zu begründen.
+
 ### § 4 — Nationales Luftreinhalteprogramm
 
 (1) Die Bundesregierung erstellt ein nationales Luftreinhalteprogramm. Das nationale Luftreinhalteprogramm enthält
@@ -60,7 +88,13 @@
 
 6. eine Darstellung der voraussichtlichen Entwicklung der Emissionsreduktion und der Verbesserung der Luftqualität und eine Darstellung, inwieweit diesbezügliche nationale Verpflichtungen und Verpflichtungen der Europäischen Union eingehalten werden auf Grundlage bereits umgesetzter Maßnahmen,
 
-7. die Strategien und Maßnahmen, die in Betracht gezogen werden a)für die Erfüllung der Emissionsreduktionsverpflichtungen,b)für die Erfüllung der indikativen Emissionsmengen für das Jahr 2025 undc)zur weiteren Verbesserung der Luftqualität, für die Erfüllung der Emissionsreduktionsverpflichtungen, für die Erfüllung der indikativen Emissionsmengen für das Jahr 2025 und zur weiteren Verbesserung der Luftqualität,
+7. die Strategien und Maßnahmen, die in Betracht gezogen werden
+
+a) für die Erfüllung der Emissionsreduktionsverpflichtungen,
+
+b) für die Erfüllung der indikativen Emissionsmengen für das Jahr 2025 und
+
+c) zur weiteren Verbesserung der Luftqualität,
 
 8. die Analyse der Strategien und Maßnahmen nach Nummer 7 und die angewandte Analysemethode; sofern verfügbar, eine Darstellung der einzelnen oder kombinierten Auswirkungen der Strategien und Maßnahmen auf die Emissionsreduktion, die Luftqualität und die Umwelt sowie eine Darstellung der damit verbundenen Unsicherheiten,
 
@@ -75,6 +109,8 @@
 13. den nationalen politischen Rahmen für Luftqualität und Luftreinhaltung, in dessen Kontext das Programm erarbeitet wurde, einschließlich der Schwerpunkte der nationalen Luftreinhaltepolitik und deren Verbindung zu Schwerpunkten in anderen Politikfeldern, einschließlich der Klimapolitik und gegebenenfalls der Landwirtschaft, der Industrie und des Verkehrs,
 
 14. eine Bewertung der Kohärenz ausgewählter Strategien und Maßnahmen mit Plänen und Programmen in anderen wichtigen Politikfeldern.
+
+Die Maßnahmen des nationalen Luftreinhalteprogramms müssen unter Berücksichtigung von Aufwand und Nutzen verhältnismäßig sein.
 
 (2) Die Bundesregierung beschließt das nationale Luftreinhalteprogramm nach Anhörung der Länder und der beteiligten Kreise. Für die Anhörung der beteiligten Kreise gilt § 51 des Bundes-Immissionsschutzgesetzes entsprechend.
 
@@ -107,6 +143,8 @@
 1. der Entwurf des nationalen Luftreinhalteprogramms und
 
 2. Informationen über das Recht der Beteiligung am Entscheidungsverfahren, über einzuhaltende Fristen sowie darüber, an welche Stelle Stellungnahmen oder Fragen gerichtet werden können.
+
+Der Entwurf des ersten und des aktualisierten nationalen Luftreinhalteprogramms ist gleichzeitig mit der Bekanntmachung einen Monat am Dienstsitz des Bundesministeriums für Umwelt, Naturschutz und nukleare Sicherheit zur Einsicht auszulegen.
 
 (2) Die Öffentlichkeit kann innerhalb eines Monats nach Ablauf der Auslegungsfrist zum Entwurf des neuen oder aktualisierten nationalen Luftreinhalteprogramms gegenüber dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit schriftlich oder elektronisch Stellung nehmen. Die Bundesregierung berücksichtigt fristgemäß eingegangene Stellungnahmen beim Beschluss des nationalen Luftreinhalteprogramms.
 
@@ -166,6 +204,8 @@
 
 ### § 10 — Anpassung des nationalen Emissionsinventars im Hinblick auf die Einhaltung der Verpflichtungen zur Emissionsreduktion
 
+(1) Das Umweltbundesamt kann auf Grundlage einer Entscheidung nach § 14 Absatz 1 das nationale Emissionsinventar für SO₂, NOx, NMVOC, NH₃ und Feinstaub PM2,5 im Hinblick auf die Einhaltung der Verpflichtungen zur Emissionsreduktion anpassen, soweit die Anwendung verbesserter Methoden zur Ermittlung der Emission, die dem neuesten wissenschaftlichen Kenntnisstand entsprechen, dazu führt, dass die Verpflichtungen zur Emissionsreduktion nicht erfüllt werden können. Für Luftschadstoffe aus dem Sektor Landwirtschaft erfolgt dies nach Abstimmung mit dem Johann Heinrich von Thünen-Institut.
+
 (2) Um festzustellen, ob die Anforderungen für eine Anpassung des nationalen Emissionsinventars erfüllt sind, gelten die Verpflichtungen zur Emissionsreduktion für die Jahre 2020 bis 2029 als am 4. Mai 2012 festgelegt.
 
 (3) Sofern eine Anpassung des Inventars für die Berichtsjahre ab 2025 mit Sachlagen gemäß § 14 Absatz 4 Buchstabe b oder c begründet werden soll, ist zusätzlich nachzuweisen, dass die erheblich unterschiedlichen Emissionsfaktoren nicht auf die unzureichende innerstaatliche Umsetzung oder Durchführung quellenbezogener Rechtsvorschriften der Europäischen Union zur Reduktion der Luftverschmutzung zurückzuführen sind. Die Europäische Kommission ist zudem vor einer solchen Anpassung über diese unterschiedlichen Emissionsfaktoren zu unterrichten.
@@ -174,13 +214,19 @@
 
 Wenn die nationalen Verpflichtungen zur Emissionsreduktion in einem bestimmten Jahr auf Grund eines außergewöhnlich strengen Winters oder eines außergewöhnlich trockenen Sommers nicht erfüllt werden können, so kann das Umweltbundesamt auf Grundlage einer Entscheidung nach § 14 Absatz 1 bei der Übermittlung des nationalen Emissionsinventars im Nachhinein den Mittelwert der nationalen jährlichen Emissionen aus dem betreffenden Jahr sowie dem vorherigen und dem darauffolgenden Jahr zugrunde legen. In diesem Fall sind die nationalen Verpflichtungen zur Emissionsreduktion eingehalten, wenn der Mittelwert die nationale jährliche Emissionsmenge nicht übersteigt, die sich aus der nationalen Reduktionsverpflichtung ergibt.
 
-### § 12 — Kompensation der Verpflichtungen zur Emissionsreduktion für SO
+### § 12 — Kompensation der Verpflichtungen zur Emissionsreduktion für SO₂, NOx und Feinstaub PM2,5 ab dem Jahr 2030
+
+Die Verpflichtungen zur Emissionsreduktion ab dem Jahr 2030 gelten für SO₂, NOx oder Feinstaub PM2,5 für einen Zeitraum von höchstens fünf Jahren als eingehalten, sofern nach Umsetzung aller kosteneffizienten Maßnahmen in dem betreffenden Zeitraum eine gleichwertige Emissionsreduktion bei einem anderen in § 2 Absatz 1 genannten Schadstoff erfolgt.
 
 ### § 13 — Einhaltung der Verpflichtungen zur Emissionsreduktion bei unvorhersehbaren Entwicklungen im Energiesektor
 
 Die Verpflichtungen zur Emissionsreduktion gelten für einen Zeitraum von höchstens drei Jahren als eingehalten, wenn
 
-1. sich die Nichteinhaltung der Verpflichtung zur Emissionsreduktion für die betreffenden Schadstoffe ergibt aus a)einer abrupten und außergewöhnlichen Unterbrechung von Kapazitäten im Stromversorgungs- oder Stromerzeugungssystem oder im Wärmeversorgungs- oder Wärmeerzeugungssystem oderb)einem abrupten und außergewöhnlichen Verlust von Kapazitäten im Stromversorgungs- oder Stromerzeugungssystem oder im Wärmeversorgungs- oder Wärmeerzeugungssystem und einer abrupten und außergewöhnlichen Unterbrechung von Kapazitäten im Stromversorgungs- oder Stromerzeugungssystem oder im Wärmeversorgungs- oder Wärmeerzeugungssystem oder einem abrupten und außergewöhnlichen Verlust von Kapazitäten im Stromversorgungs- oder Stromerzeugungssystem oder im Wärmeversorgungs- oder Wärmeerzeugungssystem und
+1. sich die Nichteinhaltung der Verpflichtung zur Emissionsreduktion für die betreffenden Schadstoffe ergibt aus
+
+a) einer abrupten und außergewöhnlichen Unterbrechung von Kapazitäten im Stromversorgungs- oder Stromerzeugungssystem oder im Wärmeversorgungs- oder Wärmeerzeugungssystem oder
+
+b) einem abrupten und außergewöhnlichen Verlust von Kapazitäten im Stromversorgungs- oder Stromerzeugungssystem oder im Wärmeversorgungs- oder Wärmeerzeugungssystem und
 
 2. die Unterbrechung oder der Verlust nach vernünftiger Einschätzung nicht vorhersehbar war.
 
@@ -198,7 +244,63 @@ Die Verpflichtungen zur Emissionsreduktion gelten für einen Zeitraum von höchs
 
 3. eine Schätzung, ob und wenn ja, wann die betreffende nationale Emissionsreduktionsverpflichtung erfüllt sein wird, auf der Grundlage der nationalen Emissionsprognose ohne Anpassung,
 
-4. den Nachweis, dass die Anpassung mit mindestens einem der folgenden Sachverhalte begründbar ist: a)mit neuen Kategorien von Emissionsquellen,b)mit der Neubestimmung von Emissionsfaktoren von Emissionen aus Quellen bestimmter Kategorien mit erheblich unterschiedlichen Emissionsfaktoren sowiec)mit einer signifikanten Änderung der Methoden zur Bestimmung von Emissionen aus Quellen bestimmter Kategorien. mit neuen Kategorien von Emissionsquellen, mit der Neubestimmung von Emissionsfaktoren von Emissionen aus Quellen bestimmter Kategorien mit erheblich unterschiedlichen Emissionsfaktoren sowie mit einer signifikanten Änderung der Methoden zur Bestimmung von Emissionen aus Quellen bestimmter Kategorien.
+4. den Nachweis, dass die Anpassung mit mindestens einem der folgenden Sachverhalte begründbar ist:
+
+a) mit neuen Kategorien von Emissionsquellen,
+
+b) mit der Neubestimmung von Emissionsfaktoren von Emissionen aus Quellen bestimmter Kategorien mit erheblich unterschiedlichen Emissionsfaktoren sowie
+
+c) mit einer signifikanten Änderung der Methoden zur Bestimmung von Emissionen aus Quellen bestimmter Kategorien.
+
+Hierbei kann auf frühere Anpassungen verwiesen werden. Im Einzelnen ist Folgendes nachzuweisen:
+
+1. bei neuen Kategorien von Emissionsquellen:
+
+a) Nachweis, dass die neue Emissionsquellkategorie in der wissenschaftlichen Literatur anerkannt ist,
+
+b) Nachweis, dass diese Quellkategorie zu dem Zeitpunkt, an dem die Emissionsreduktionsverpflichtung festgelegt wurde, nicht im damaligen nationalen Emissionsinventar enthalten war,
+
+c) Nachweis, dass die Emissionen aus einer neuen Quellkategorie dazu beitragen, dass Deutschland seine Emissionsreduktionsverpflichtungen nicht erfüllen kann, zusammen mit einer ausführlichen Beschreibung der Methode, Daten und Emissionsfaktoren, anhand derer diese Schlussfolgerung gezogen wurde,
+
+2. bei erheblich unterschiedlichen Emissionsfaktoren:
+
+a) Beschreibung der ursprünglichen Emissionsfaktoren, einschließlich einer eingehenden Beschreibung der wissenschaftlichen Grundlage für die seinerzeitige Ableitung des Emissionsfaktors,
+
+b) Nachweis, dass die Bestimmung der Emissionsreduktionen auf Basis der ursprünglichen Emissionsfaktoren erfolgte,
+
+c) Beschreibung der aktualisierten Emissionsfaktoren, einschließlich genauer Angaben zur wissenschaftlichen Grundlage für ihre Ableitung,
+
+d) Vergleich der anhand der ursprünglichen und der aktualisierten Emissionsfaktoren vorgenommenen Emissionsschätzungen, der zeigt, dass die Änderung der Emissionsfaktoren dazu beiträgt, dass Deutschland seine Reduktionsverpflichtungen nicht erfüllen kann,
+
+e) Gründe, aus denen die Änderungen der Emissionsfaktoren für signifikant gehalten werden,
+
+3. bei signifikanter Änderung der Methoden zur Bestimmung von Emissionen aus Quellen bestimmter Kategorien:
+
+a) Beschreibung der ursprünglich angewandten Methode, einschließlich genauer Angaben zur wissenschaftlichen Grundlage für die Ableitung des Emissionsfaktors,
+
+b) Nachweis, dass die Bestimmung der Emissionsreduktionen auf Basis der ursprünglichen Methode erfolgte,
+
+c) Beschreibung der aktualisierten Methode, einschließlich einer eingehenden Beschreibung der wissenschaftlichen Grundlage für die Ableitung des Emissionsfaktors,
+
+d) Vergleich der anhand der ursprünglichen und der aktualisierten Methoden vorgenommenen Emissionsschätzungen, der zeigt, dass die Änderung der Methode dazu beiträgt, dass Deutschland seine Reduktionsverpflichtung nicht erfüllen kann,
+
+e) Gründe, aus denen die Änderung der Methode für signifikant gehalten wird.
+
+4. bei einer Anpassung des Inventars für das Berichtsjahr 2025 und für die folgenden Berichtsjahre ein Nachweis gemäß § 10 Absatz 3.
+
+Bei Inanspruchnahme der in § 13 aufgeführten Flexibilisierungsregelung übermittelt das Umweltbundesamt der Europäischen Kommission folgende Unterlagen:
+
+1. den Nachweis, dass die Unterbrechung oder der Verlust an Kapazitäten nach vernünftiger Einschätzung nicht vorhersehbar war,
+
+2. den Nachweis, dass alle angemessenen Anstrengungen, einschließlich der Durchführung neuer Maßnahmen und Strategien, unternommen wurden und weiterhin unternommen werden, um den Zeitraum der Nichteinhaltung so kurz wie möglich zu halten, und
+
+3. den Nachweis, dass die Durchführung weiterer Maßnahmen und Strategien zusätzlich zu den unter Nummer 2 genannten Maßnahmen und Strategien
+
+a) unverhältnismäßige Kosten verursachen würde,
+
+b) die nationale Energieversorgungssicherheit erheblich gefährden würde oder
+
+c) einen erheblichen Teil der Bevölkerung der Gefahr der Energiearmut aussetzen würde.
 
 (4) Das Umweltbundesamt nimmt eine Neuberechnung der angepassten Emissionen vor, um so weit wie möglich die Konsistenz der angepassten Emissionsdaten für jedes Jahr zu gewährleisten.
 
@@ -226,6 +328,8 @@ Das Umweltbundesamt übermittelt der Europäischen Kommission und der Europäisc
 
 5. den informativen Inventarbericht.
 
+Die Übermittlung erfolgt gemäß den Berichterstattungsfristen in Anlage 1.
+
 ### § 18 — Übermittlung von Informationen zum Monitoring der Auswirkungen der Luftverschmutzung an die Europäische Kommission
 
 (1) Das Umweltbundesamt übermittelt der Europäischen Kommission und der Europäischen Umweltagentur
@@ -252,10 +356,78 @@ Das Umweltbundesamt veröffentlicht auf seiner Internetseite Folgendes:
 
 4. zusätzliche Berichte und Angaben, die der Europäischen Kommission gemäß den §§ 17 und 18 übermittelt werden.
 
-### Anlage 1 — (zu § 7 Absatz 1 und 2, § 8 Absatz 1, § 9 Absatz 1 und § 17)
+### Anlage 1 — (zu § 7 Absatz 1 und 2, § 8 Absatz 1, § 9 Absatz 1 und § 17) Überwachung von und Berichterstattung über Emissionen
 
-### Anlage 2 — (zu § 7 Absatz 3 und § 8 Absatz 1)
+(Fundstelle: BGBl. I 2018, 1228 - 1229; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-I. Nationales Emissionsinventar1.Die Emissionen aus ermittelten Schlüsselkategorien sind nach dem Stand von Wissenschaft und Technik zu berechnen.2.Für Verkehrsemissionen berechnet und übermittelt das Umweltbundesamt die Emissionen nach Maßgabe der an das Statistische Amt der Europäischen Union übermittelten nationalen Energiebilanzen.3.Emissionen aus dem Straßenverkehr werden anhand der in Deutschland verkauften Kraftstoffe berechnet und mitgeteilt. Die Emissionen aus dem Straßenverkehr können darüber hinaus auch auf Basis der in Deutschland verbrauchten Kraftstoffe oder der zurückgelegten Kilometer mitgeteilt werden.4.Das Umweltbundesamt übermittelt die nationalen Jahresemissionen ausgedrückt in der anwendbaren Einheit, die nach dem Stand von Wissenschaft und Technik des Übereinkommens über weiträumige grenzüberschreitende Luftverunreinigung vorgegeben ist. Die Emissionen aus ermittelten Schlüsselkategorien sind nach dem Stand von Wissenschaft und Technik zu berechnen. Für Verkehrsemissionen berechnet und übermittelt das Umweltbundesamt die Emissionen nach Maßgabe der an das Statistische Amt der Europäischen Union übermittelten nationalen Energiebilanzen. Emissionen aus dem Straßenverkehr werden anhand der in Deutschland verkauften Kraftstoffe berechnet und mitgeteilt. Die Emissionen aus dem Straßenverkehr können darüber hinaus auch auf Basis der in Deutschland verbrauchten Kraftstoffe oder der zurückgelegten Kilometer mitgeteilt werden. Das Umweltbundesamt übermittelt die nationalen Jahresemissionen ausgedrückt in der anwendbaren Einheit, die nach dem Stand von Wissenschaft und Technik des Übereinkommens über weiträumige grenzüberschreitende Luftverunreinigung vorgegeben ist.
+Tabelle A
 
-II. Nationale Emissionsprognose Die nationale Emissionsprognose wird nach Quellkategorien gemäß NFR geschätzt und gemeldet. Falls dies auf Grund des Fehlens hinreichend detaillierter Daten nicht möglich ist, ist in den informativen Inventarbericht eine Begründung für die Berichterstattung auf einer stärker aggregierten Ebene aufzunehmen. Das Umweltbundesamt übermittelt für jeden Schadstoff gemäß dem Stand von Wissenschaft und Technik die Prognose für ein Szenario mit bereits beschlossenen Maßnahmen und gegebenenfalls für ein Szenario mit geplanten Maßnahmen. Die nationale Emissionsprognose stimmt mit dem nationalen jährlichen Emissionsinventar für das dritte vor dem Berichtsjahr liegende Jahr überein und ist mit den Prognosen, die gemäß der Verordnung (EU) Nr. 525/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über ein System für die Überwachung von Treibhausgasemissionen sowie für die Berichterstattung über diese Emissionen und über andere klimaschutzrelevante Informationen auf Ebene der Mitgliedstaaten und der Union und zur Aufhebung der Entscheidung Nr. 280/2004/EG (ABl. L 165 vom 18.6.2013, S. 13) übermittelt werden, so weit wie möglich zu harmonisieren. Die nationale Emissionsprognose ist kohärent mit dem Ergebnis des nationalen Luftreinhalteprogramms gemäß § 4.
+|  | Schadstoffe | Zeitreihe | Berichterstattungs- frist gegenüber der Europäischen Kommission und der Europäischen Umweltagentur |  |
+| --- | --- | --- | --- | --- |
+| Nationale Gesamt- emissionen nach Quellkategorien gemäß NFR | – | SO₂, NOx, NMVOC, NH₃, CO | Jährlich ab dem Jahr 1990 bis zum Berichtsjahr minus 2 (X-2) | 15. Februar |
+| – | Schwermetalle (Cd, Hg, Pb) |  |  |  |
+| – | POP (PAK, Benzo[a]pyren, Benzo(b)fluoranthen, Benzo(k)fluoranthen, Indeno(1, 2, 3-cd)pyren, Dioxine/Furane, PCB, HCB insgesamt) |  |  |  |
+| Nationale Gesamt- emissionen nach Quellkategorien¹ gemäß NFR² | PM2,5, PM₁₀ und falls verfügbar Ruß | Jährlich ab dem Jahr 2000 bis zum Berichtsjahr minus 2 (X-2) | 15. Februar |  |
+
+Tabelle B
+
+|  | Schadstoffe | Zeitreihe/Zieljahre | Berichterstattungs- frist gegenüber der Europäischen Kommission und der Europäischen Umweltagentur |  |
+| --- | --- | --- | --- | --- |
+| Nationale Rasterdaten über Emissionen nach Quellkategorien (GNFR) | – | SO₂, NOx, NMVOC, CO, NH₃, PM₁₀, PM2,5 | Alle vier Jahre, Berichtsjahr minus 2 (X-2) ab dem Jahr 2017 | 1. Mai |
+| – | Schwermetalle (Cd, Hg, Pb) |  |  |  |
+| – | POP (PAK insgesamt, HCB, PCB, Dioxine/Furane) |  |  |  |
+| – | Ruß (falls verfügbar) |  |  |  |
+| Große Punktquellen nach Quellkategorien (GNFR) | – | SO₂, NOx, NMVOC, CO, NH₃, PM₁₀, PM2,5 | Alle vier Jahre, Berichtsjahr minus 2 (X-2) ab dem Jahr 2017 | 1. Mai |
+| – | Schwermetalle (Cd, Hg, Pb) |  |  |  |
+| – | POP (PAK insgesamt, HCB, PCB, Dioxine/Furane) |  |  |  |
+| – | Ruß (falls verfügbar) |  |  |  |
+| Emissionsprognose nach Quellkategorien gemäß der Nomenklatur für die Berichterstattung (NFR) | – | SO₂, NOx, NMVOC, NH₃, PM2,5 und, falls verfügbar, Ruß | Alle zwei Jahre für die Prognosejahre 2020, 2025 und 2030 sowie, sofern verfügbar, für die Prognosejahre 2040 und 2050 ab dem Jahr 2017 | 15. März |
+
+Tabelle C
+
+|  | Schadstoffe | Zeitreihe/Zieljahre | Berichterstattungs- frist gegenüber der Europäischen Kommission und der Europäischen Umweltagentur |  |
+| --- | --- | --- | --- | --- |
+| Informativer Inventar- bericht | – | SO₂, NOx, NMVOC, CO, NH₃, PM₁₀, PM2,5 | Jährlich (wie in den Tabellen A bis C angegeben) | 15. März |
+| – | Schwermetalle (Cd, Hg, Pb) und Ruß |  |  |  |
+| – | POP (PAK insgesamt, Benzo[a]pyren, Benzo(b)fluoranthen, Benzo(k)fluoranthen, Indeno(1,2,3-cd)pyren, Dioxine/Furane, PCB, HCB) |  |  |  |
+| – | gegebenenfalls Schwermetalle (As, Cr, Cu, Ni, Se und Zn und ihre Verbindungen) und Gesamtschwebstaub |  |  |  |
+
+Natürliche Emissionen werden nach den Methoden gemeldet, die nach dem Stand von Wissenschaft und Technik festgelegt sind. Sie werden nicht in die nationalen Gesamtmengen eingerechnet, sondern gesondert gemeldet.
+
+NFR: Nomenklatur für die Berichterstattung gemäß dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung.
+
+CO (Kohlenmonoxid).
+
+Cd (Kadmium), Hg (Quecksilber), Pb (Blei).
+
+POP (persistente organische Schadstoffe).
+
+PAK (polyzyklische aromatische Kohlenwasserstoffe).
+
+PCB (polychlorierte Biphenyle).
+
+HCB (Hexachlorbenzol).
+
+„PM₁₀“ sind Partikel mit einem aerodynamischen Durchmesser von höchstens 10 Mikrometern (μm).
+
+Enthält ein Bericht Fehler, so ist er spätestens vier Wochen nach Identifikation des Fehlers oder der Fehler mit einer genauen Erläuterung der vorgenommenen Änderungen erneut einzureichen.
+
+Enthält ein Bericht Fehler, so ist er innerhalb von vier Wochen nach der Identifikation des Fehlers oder der Fehler mit einer genauen Erläuterung der vorgenommenen Änderungen erneut einzureichen.
+
+### Anlage 2 — (zu § 7 Absatz 3 und § 8 Absatz 1) Methoden für die Erstellung und Aktualisierung des nationalen Emissionsinventars und der nationalen Emissionsprognose
+
+(Fundstelle: BGBl. I 2018, 1230; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+I. Nationales Emissionsinventar
+
+1. Die Emissionen aus ermittelten Schlüsselkategorien sind nach dem Stand von Wissenschaft und Technik zu berechnen.
+
+2. Für Verkehrsemissionen berechnet und übermittelt das Umweltbundesamt die Emissionen nach Maßgabe der an das Statistische Amt der Europäischen Union übermittelten nationalen Energiebilanzen.
+
+3. Emissionen aus dem Straßenverkehr werden anhand der in Deutschland verkauften Kraftstoffe berechnet und mitgeteilt. Die Emissionen aus dem Straßenverkehr können darüber hinaus auch auf Basis der in Deutschland verbrauchten Kraftstoffe oder der zurückgelegten Kilometer mitgeteilt werden.
+
+4. Das Umweltbundesamt übermittelt die nationalen Jahresemissionen ausgedrückt in der anwendbaren Einheit, die nach dem Stand von Wissenschaft und Technik des Übereinkommens über weiträumige grenzüberschreitende Luftverunreinigung vorgegeben ist.
+
+II. Nationale Emissionsprognose
+
+Die nationale Emissionsprognose wird nach Quellkategorien gemäß NFR geschätzt und gemeldet. Falls dies auf Grund des Fehlens hinreichend detaillierter Daten nicht möglich ist, ist in den informativen Inventarbericht eine Begründung für die Berichterstattung auf einer stärker aggregierten Ebene aufzunehmen. Das Umweltbundesamt übermittelt für jeden Schadstoff gemäß dem Stand von Wissenschaft und Technik die Prognose für ein Szenario mit bereits beschlossenen Maßnahmen und gegebenenfalls für ein Szenario mit geplanten Maßnahmen. Die nationale Emissionsprognose stimmt mit dem nationalen jährlichen Emissionsinventar für das dritte vor dem Berichtsjahr liegende Jahr überein und ist mit den Prognosen, die gemäß der Verordnung (EU) Nr. 525/2013 des Europäischen Parlaments und des Rates vom 21. Mai 2013 über ein System für die Überwachung von Treibhausgasemissionen sowie für die Berichterstattung über diese Emissionen und über andere klimaschutzrelevante Informationen auf Ebene der Mitgliedstaaten und der Union und zur Aufhebung der Entscheidung Nr. 280/2004/EG (ABl. L 165 vom 18.6.2013, S. 13) übermittelt werden, so weit wie möglich zu harmonisieren. Die nationale Emissionsprognose ist kohärent mit dem Ergebnis des nationalen Luftreinhalteprogramms gemäß § 4.

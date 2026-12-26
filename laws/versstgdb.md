@@ -2,7 +2,7 @@
 
 **Abkürzung:** VersStGDB
 **Ausfertigungsdatum:** 1937-07-13
-**Stand:** Neugefasst durch Bek. v. 27.4.2021 I 938
+**Hinweis:** Neugefasst durch Bek. v. 27.4.2021 I 938
 
 ---
 
@@ -16,37 +16,39 @@
 
 (3) Amtliche Register im Sinne des § 1 Absatz 2 Satz 1 Nummer 2 des Gesetzes sind insbesondere
 
-1.
+1. für Kraftfahrzeuge das zentrale Fahrzeugregister,
 
-2.
+2. für Schiffe die bei den Amtsgerichten geführten Schiffsregister,
 
-3.
+3. für Luftfahrzeuge die Luftfahrzeugrolle und
 
-4.
+4. für Schienenfahrzeuge das Fahrzeugeinstellungsregister.
 
 (4) Amtlich anerkannte Register im Sinne des § 1 Absatz 2 Satz 1 Nummer 2 des Gesetzes sind insbesondere die in § 5 der Binnenschifffahrt-Kennzeichnungsverordnung genannten Register des
 
-1.
+1. Deutschen Motoryachtverbandes e. V.,
 
-2.
+2. Deutschen Segler-Verbandes e. V. und
 
-3.
+3. Allgemeinen Deutschen Automobilclubs e. V.
 
 (5) Versicherungsnehmer im Sinne des § 1 Absatz 2 Satz 3 des Gesetzes ist bei der Versicherung für fremde Rechnung der materielle Versicherungsnehmer, also die Person, deren Risiken durch die Versicherung gedeckt werden.
 
-(6) Eine Versicherung im Sinne des § 4 Absatz 1 Nummer 5 Buchstabe b des Gesetzes dient der Versorgung der Risikoperson oder von deren nahen Angehörigen im Sinne des § 7 des Pflegezeitgesetzes oder von deren Angehörigen im Sinne des § 15 der Abgabenordnung, wenn die Versicherungsleistung den genannten Personen zugutekommen soll. Dies ist der Fall, wenn Sicherungsabtretung und Verpfändung des Anspruchs aus einer Versicherung im Sinne des § 4 Absatz 1 Nummer 5 Buchstabe b des Gesetzes lassen einen bestehenden Versorgungszweck unberührt; das Gleiche gilt für eine Versicherung, mit der das Risiko der Krankheit, der Pflegebedürftigkeit, der Berufs- oder Erwerbsunfähigkeit oder der verminderten Erwerbsfähigkeit eines Kreditnehmers zugunsten des Kreditinstituts versichert wird.
+(6) Eine Versicherung im Sinne des § 4 Absatz 1 Nummer 5 Buchstabe b des Gesetzes dient der Versorgung der Risikoperson oder von deren nahen Angehörigen im Sinne des § 7 des Pflegezeitgesetzes oder von deren Angehörigen im Sinne des § 15 der Abgabenordnung, wenn die Versicherungsleistung den genannten Personen zugutekommen soll. Dies ist der Fall, wenn
 
-1.
+1. der Risikoperson oder deren Angehörigen ein unbedingter Anspruch oder ein Bezugsrecht zusteht,
 
-2.
+2. die Risikoperson ein Angehöriger im Sinne des Satzes 1 des Versicherungsnehmers ist und der Versicherungsnehmer die Versicherungsleistung für den Angehörigen beanspruchen kann,
 
-3.
+3. der Versicherung eine entsprechende gesetzliche oder vertragliche Verpflichtung des Versicherungsnehmers gegenüber der Risikoperson, einschließlich der Zusage einer Invaliditätsversorgung im Sinne des Betriebsrentengesetzes, zugrunde liegt,
 
-4.
+4. der Versicherungsnehmer die Versicherung zur Abdeckung der Risiken einer Personengruppe nimmt und er die Versicherungsleistung nur für die Gruppenmitglieder beanspruchen kann,
 
-5.
+5. die Risikoperson eine vom Versicherer finanzierte Naturalleistung erhalten soll oder
 
-6.
+6. die Versicherungsleistung in der Anleitung einer Person oder in der Finanzierung einer Anleitung einer Person zur Erbringung von Naturalleistungen gegenüber der Risikoperson besteht.
+
+Sicherungsabtretung und Verpfändung des Anspruchs aus einer Versicherung im Sinne des § 4 Absatz 1 Nummer 5 Buchstabe b des Gesetzes lassen einen bestehenden Versorgungszweck unberührt; das Gleiche gilt für eine Versicherung, mit der das Risiko der Krankheit, der Pflegebedürftigkeit, der Berufs- oder Erwerbsunfähigkeit oder der verminderten Erwerbsfähigkeit eines Kreditnehmers zugunsten des Kreditinstituts versichert wird.
 
 (7) Als zur Entgegennahme des Versicherungsentgelts Bevollmächtigter im Sinne des § 7 Absatz 3 des Gesetzes gilt der nach den Vorschriften des Versicherungsaufsichtsgesetzes von Versicherungsunternehmen eines Drittstaats für die Aufnahme des Geschäftsbetriebs im Inland bestellte Hauptbevollmächtigte, es sei denn, der Versicherer bestimmt eine andere Person mit Wohnsitz oder Sitz im Gebiet der Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum.
 
@@ -68,17 +70,17 @@ Nimmt ein Versicherungsnehmer eine Versicherung bei einem Drittlandversicherer, 
 
 Zur Gewährleistung eines ordnungsgemäßen Besteuerungsverfahrens ist der Steuerentrichtungsschuldner berechtigt, von allen an der Begründung oder Durchführung eines Versicherungsverhältnisses Beteiligten Informationen über die für die Besteuerung erheblichen Tatsachen zu verlangen. Hierzu gehören insbesondere
 
-1.
+1. der Eintritt von Umständen nach Begründung des Versicherungsverhältnisses, die zu einer Steuerpflicht der Zahlung von Versicherungsentgelt führen;
 
-2.
+2. die Höhe eines der Versicherungsteuer unterliegenden Verkaufsaufschlags bei auf Vermarktung durch den Versicherungsnehmer angelegten Gruppenversicherungen, es sei denn, der Versicherungsnehmer nimmt die Anmeldung und die Entrichtung der Steuer für den gesamten Gruppenversicherungsvertrag selbst vor;
 
-3.
+3. der Eintritt der für die Nachversteuerung im Sinne des § 9 Absatz 5 und 6 des Gesetzes maßgebenden Umstände;
 
-4.
+4. die Versicherungsteuernummer eines beteiligten Mitversicherers, auch wenn er durch einen Makler vertreten wird.
 
 ### § 5 — Ausnahme von der Besteuerung bei Viehversicherungen
 
-Sind bei einer Viehversicherung statt einer Versicherungssumme feste Entschädigungsbeträge für jedes Stück Vieh vereinbart, so gilt die Ausnahmevorschrift des § 4 Nummer 9 des Gesetzes nur, wenn der Höchstbetrag der Ersatzpflicht des Versicherers gegenüber einem Versicherungsnehmer im Zeitpunkt der Zahlung des Versicherungsentgelts 4 000 Euro nicht übersteigt.
+Sind bei einer Viehversicherung statt einer Versicherungssumme feste Entschädigungsbeträge für jedes Stück Vieh vereinbart, so gilt die Ausnahmevorschrift des § 4 Nummer 9 des Gesetzes nur, wenn der Höchstbetrag der Ersatzpflicht des Versicherers gegenüber einem Versicherungsnehmer im Zeitpunkt der Zahlung des Versicherungsentgelts 4 000 Euro nicht übersteigt.
 
 ## I.: Allgemeines
 

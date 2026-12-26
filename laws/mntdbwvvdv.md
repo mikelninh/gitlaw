@@ -3,6 +3,7 @@
 **Abkürzung:** MntDBwVVDV
 **Ausfertigungsdatum:** 2022-07-06
 **Stand:** Geändert durch Art. 2 Abs. 29 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-7-12-2 v. 28.11.2001 I 3327 (LAP-mntDBWVV)
 
 ---
 
@@ -32,7 +33,17 @@ Die Ausbildung und die Laufbahnprüfung nach dieser Verordnung sind der Vorberei
 
 4. die digitale Grundbefähigung mit den Themen „Umgang mit Daten im Kontext Datenschutz, Datenmanagement und Datenanalyse“, „digitale Medienkompetenz“ und „Zusammenarbeit in der digitalen Welt“,
 
-5. allgemeine berufliche Fähigkeiten, insbesondere a)die Fähigkeit zur Kommunikation,b)die Fähigkeit zur Zusammenarbeit,c)die Fähigkeit zum kritischen Überprüfen des eigenen Handelns,d)die Fähigkeit zum selbständigen Handeln unde)die Fähigkeit zum wirtschaftlichen Handeln, sowie die Fähigkeit zur Kommunikation, die Fähigkeit zur Zusammenarbeit, die Fähigkeit zum kritischen Überprüfen des eigenen Handelns, die Fähigkeit zum selbständigen Handeln und die Fähigkeit zum wirtschaftlichen Handeln, sowie
+5. allgemeine berufliche Fähigkeiten, insbesondere
+
+a) die Fähigkeit zur Kommunikation,
+
+b) die Fähigkeit zur Zusammenarbeit,
+
+c) die Fähigkeit zum kritischen Überprüfen des eigenen Handelns,
+
+d) die Fähigkeit zum selbständigen Handeln und
+
+e) die Fähigkeit zum wirtschaftlichen Handeln, sowie
 
 6. die Fähigkeit, ihre Kompetenzen weiterzuentwickeln und selbständig neue Kompetenzen zu erwerben, um den sich ständig wandelnden Anforderungen im mittleren nichttechnischen Verwaltungsdienst in der Bundeswehrverwaltung gerecht zu werden.
 
@@ -62,9 +73,32 @@ Der Vorbereitungsdienst dauert in der Regel 24 Monate.
 
 4. berufspraktische Fremdsprachenausbildung.
 
+In der praktischen Ausbildung durchlaufen die Anwärterinnen und Anwärter mehrere Ausbildungsstationen.
+
 (4) Die Ausbildungsabschnitte bauen aufeinander auf.
 
 ### § 5 — Bewertung im Vorbereitungsdienst
+
+(1) In der Ausbildung sowie in der Zwischenprüfung und in der Laufbahnprüfung werden die Leistungen der Anwärterinnen und Anwärter wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Leistungspunkte an den erreichbaren Leistungspunkten | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, die jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 0,00 bis 12,49 | 0 |  |  |
 
 (2) Schriftliche Leistungen werden mit Leistungspunkten bewertet. Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt.
 
@@ -87,6 +121,8 @@ Der Vorbereitungsdienst dauert in der Regel 24 Monate.
 5. in der Zwischenprüfung das Bildungszentrum der Bundeswehr und
 
 6. in der Laufbahnprüfung das Prüfungsamt.
+
+Die Stelle, die über die Gewährung von Erleichterungen entscheidet, ist auch für den Hinweis nach Absatz 1 Satz 2 zuständig.
 
 (3) Art und Umfang der Erleichterungen sind mit der betroffenen Person rechtzeitig zu erörtern. Ist ein schwerbehinderter Mensch oder ein gleichgestellter behinderter Mensch betroffen, so ist in die Erörterung auch die Schwerbehindertenvertretung einzubeziehen. Die Erleichterungen dürfen nicht dazu führen, dass die inhaltlichen Anforderungen herabgesetzt werden.
 
@@ -258,9 +294,17 @@ Für die Zeit der Ausbildung bestimmt die Einstellungsbehörde für jede Anwärt
 
 (2) Die Ausbildungsbeauftragte oder der Ausbildungsbeauftragte hat die Aufgabe,
 
-1. in ihrer oder seiner Dienststelle a)die Ausbildung der Anwärterinnen und Anwärter zu lenken und zu überwachen undb)eine sorgfältige Ausbildung sicherzustellen, die Ausbildung der Anwärterinnen und Anwärter zu lenken und zu überwachen und eine sorgfältige Ausbildung sicherzustellen,
+1. in ihrer oder seiner Dienststelle
 
-2. während der praktischen Ausbildung a)regelmäßig Besprechungen mit den Anwärterinnen und Anwärtern und mit den Ausbildenden durchzuführen undb)die Anwärterinnen und Anwärter und die Ausbildenden in Fragen der praktischen Ausbildung zu beraten sowie regelmäßig Besprechungen mit den Anwärterinnen und Anwärtern und mit den Ausbildenden durchzuführen und die Anwärterinnen und Anwärter und die Ausbildenden in Fragen der praktischen Ausbildung zu beraten sowie
+a) die Ausbildung der Anwärterinnen und Anwärter zu lenken und zu überwachen und
+
+b) eine sorgfältige Ausbildung sicherzustellen,
+
+2. während der praktischen Ausbildung
+
+a) regelmäßig Besprechungen mit den Anwärterinnen und Anwärtern und mit den Ausbildenden durchzuführen und
+
+b) die Anwärterinnen und Anwärter und die Ausbildenden in Fragen der praktischen Ausbildung zu beraten sowie
 
 3. die Ausbildungsleitung regelmäßig über den erreichten Ausbildungsstand zu informieren.
 
@@ -424,6 +468,8 @@ Die fachtheoretische Ausbildung wird beim Bildungszentrum der Bundeswehr durchge
 
 5. praktische Tests.
 
+Welche Formen von Leistungstests in den einzelnen Lehrgebieten eingesetzt werden dürfen, legt das Bildungszentrum der Bundeswehr fest.
+
 (5) Die Aufgaben für die Klausuren und für die Leistungstests bestimmt das Bildungszentrum der Bundeswehr. In jeder Klausur und in jedem Leistungstest dürfen Aufgaben aus mehr als einem Lehrgebiet gestellt werden.
 
 (6) Die Themenstellung für die Aufgaben jeder Klausur muss für alle Klassen des Einführungslehrgangs oder des Abschlusslehrgangs gleich sein.
@@ -479,6 +525,8 @@ Die fachtheoretische Ausbildung wird beim Bildungszentrum der Bundeswehr durchge
 1. die Wiederholung der Klausur oder des Leistungstests anordnen oder
 
 2. die Klausur oder den Leistungstest mit null Rangpunkten bewerten.
+
+Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (4) Die betroffenen Anwärterinnen und Anwärter sind vor einer Entscheidung nach den Absätzen 2 und 3 anzuhören.
 
@@ -1028,17 +1076,37 @@ Die mündliche Prüfung hat bestanden, bei wem die Rangpunktzahl der mündlichen
 
 (3) Je nach der Schwere des Ordnungsverstoßes kann
 
-1. das Bildungszentrum der Bundeswehr bei einer Klausur der Zwischenprüfung a)die Wiederholung der Klausur anordnen,b)die Klausur mit null Rangpunkten bewerten oderc)die Zwischenprüfung für nicht bestanden oder für endgültig nicht bestanden erklären, die Wiederholung der Klausur anordnen, die Klausur mit null Rangpunkten bewerten oder die Zwischenprüfung für nicht bestanden oder für endgültig nicht bestanden erklären,
+1. das Bildungszentrum der Bundeswehr bei einer Klausur der Zwischenprüfung
 
-2. das Prüfungsamt bei einer Klausur der Laufbahnprüfung a)die Wiederholung der Klausur anordnen,b)die Klausur mit null Rangpunkten bewerten oderc)die Laufbahnprüfung für nicht bestanden oder für endgültig nicht bestanden erklären und die Wiederholung der Klausur anordnen, die Klausur mit null Rangpunkten bewerten oder die Laufbahnprüfung für nicht bestanden oder für endgültig nicht bestanden erklären und
+a) die Wiederholung der Klausur anordnen,
 
-3. die Prüfungskommission bei der mündlichen Prüfung a)die Wiederholung der mündlichen Prüfung anordnen oderb)die Laufbahnprüfung für nicht bestanden oder für endgültig nicht bestanden erklären. die Wiederholung der mündlichen Prüfung anordnen oder die Laufbahnprüfung für nicht bestanden oder für endgültig nicht bestanden erklären.
+b) die Klausur mit null Rangpunkten bewerten oder
+
+c) die Zwischenprüfung für nicht bestanden oder für endgültig nicht bestanden erklären,
+
+2. das Prüfungsamt bei einer Klausur der Laufbahnprüfung
+
+a) die Wiederholung der Klausur anordnen,
+
+b) die Klausur mit null Rangpunkten bewerten oder
+
+c) die Laufbahnprüfung für nicht bestanden oder für endgültig nicht bestanden erklären und
+
+3. die Prüfungskommission bei der mündlichen Prüfung
+
+a) die Wiederholung der mündlichen Prüfung anordnen oder
+
+b) die Laufbahnprüfung für nicht bestanden oder für endgültig nicht bestanden erklären.
+
+Der Bescheid über die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (4) Wird eine Täuschung erst nach Abschluss der Zwischenprüfung oder der Laufbahnprüfung bekannt oder kann sie erst dann nachgewiesen werden, so kann nach Anhörung der Einstellungsbehörde
 
 1. im Fall der Zwischenprüfung das Bildungszentrum der Bundeswehr innerhalb von fünf Jahren nach dem Tag, an dem die betroffene Person die letzte Klausur der Zwischenprüfung geschrieben hat, die Zwischenprüfung für nicht bestanden erklären und
 
 2. im Fall der Laufbahnprüfung das Prüfungsamt innerhalb von fünf Jahren nach dem Tag, an dem die betroffene Person die mündliche Prüfung absolviert hat, die Laufbahnprüfung für nicht bestanden erklären.
+
+Der Bescheid über die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (5) Die betroffenen Personen sind vor der Entscheidung nach den Absätzen 3 und 4 anzuhören.
 
@@ -1078,7 +1146,9 @@ Anwärterinnen und Anwärter, die den Vorbereitungsdienst vor Ablauf des 31. Aug
 
 Diese Verordnung tritt am 1. September 2022 in Kraft. Gleichzeitig tritt die Verordnung über die Laufbahn, Ausbildung und Prüfung für den mittleren nichttechnischen Verwaltungsdienst in der Bundeswehrverwaltung vom 28. November 2001 (BGBl. I S. 3327), die zuletzt durch Artikel 57 des Gesetzes vom 20. August 2021 (BGBl. I S. 3932) geändert worden ist, außer Kraft.
 
-### Anlage — (zu § 48 Absatz 2)
+### Anlage — (zu § 48 Absatz 2) Leistungsstufensystem für die Fremdsprachenausbildung im Geschäftsbereich des Bundesministeriums der Verteidigung
+
+(Fundstelle: BGBl. I 2022, 1101)
 
 Der geforderte oder in einer Sprachprüfung nachgewiesene Grad der Kompetenz in der Fremdsprache wird als Standardisiertes Leistungsprofil angegeben. Das Standardisierte Leistungsprofil ist eine vierstellige Kennzahl, die in festgelegter Reihenfolge zu jeder der vier Fertigkeiten angegeben wird:
 
@@ -1089,5 +1159,14 @@ Der geforderte oder in einer Sprachprüfung nachgewiesene Grad der Kompetenz in 
 – Leseverstehen (dritte Stelle) und
 
 – schriftlicher Gebrauch (vierte Stelle).
+
+Die fremdsprachliche Kompetenz wird für jede Fertigkeit in Leistungsstufen nach Maßgabe der folgenden Tabelle angegeben:
+
+| Leistungsstufe | Definition |
+| --- | --- |
+| 1 | elementare Kompetenz in der Fremdsprache in einem begrenzten und vertrauten allgemeinen Rahmen |
+| 2 | funktionale Kompetenz in der Fremdsprache in einem allgemeinen und beruflichen Rahmen |
+| 3 | professionelle Kompetenz in der Fremdsprache im allgemeinen gesellschaftlichen und im beruflich-fachlichen Bereich im Rahmen weniger vertrauter Sachgebiete |
+| 4 | muttersprachenähnliche Kompetenz in der Fremdsprache im allgemeinen gesellschaftlichen und im beruflich-fachlichen Bereich im Rahmen nicht vertrauter Sachgebiete |
 
 Wenn eine Fertigkeit nicht gefordert wird oder nicht geprüft worden ist, wird an der entsprechenden Stelle ein X gesetzt. Ist die geprüfte Leistung in einer Fertigkeit nicht erbracht worden, wird an der entsprechenden Stelle eine 0 gesetzt.

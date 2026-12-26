@@ -1,7 +1,4 @@
-# Gesetz zu dem Vertrag vom 2. Juni 1961 zwischen der Bundesrepublik
-Deutschland und der Italienischen Republik über Leistungen zugunsten
-italienischer Staatsangehöriger, die von nationalsozialistischen
-Verfolgungsmaßnahmen betroffen worden sind
+# Gesetz zu dem Vertrag vom 2. Juni 1961 zwischen der Bundesrepublik Deutschland und der Italienischen Republik über Leistungen zugunsten italienischer Staatsangehöriger, die von nationalsozialistischen Verfolgungsmaßnahmen betroffen worden sind
 
 **Abkürzung:** WGLeistVtrITAG
 **Ausfertigungsdatum:** 1963-06-28
@@ -13,6 +10,8 @@ Verfolgungsmaßnahmen betroffen worden sind
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
 ### Art 1
+
+Dem in Bonn am 2. Juni 1961 unterzeichneten Vertrag zwischen der Bundesrepublik Deutschland und der Italienischen Republik über Leistungen zugunsten italienischer Staatsangehöriger, die von nationalsozialistischen Verfolgungsmaßnahmen betroffen worden sind, sowie dem dazugehörigen Briefwechsel vom gleichen Tage wird zugestimmt. Der Vertrag und der Briefwechsel werden nachstehend veröffentlicht.
 
 > Art. 1 Kursivdruck: Betr. Inkraftsetzung des Vertrages v. 2.6.1961
 

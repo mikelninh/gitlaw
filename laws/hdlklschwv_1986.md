@@ -2,7 +2,8 @@
 
 **Abkürzung:** HdlKlSchwV 1986
 **Ausfertigungsdatum:** 1986-12-18
-**Stand:** Neugefasst durch Bek. v. 16.8.1990 I 1809;
+**Stand:** zuletzt geändert durch Art. 3 V v. 30.10.2024 I Nr. 342
+**Hinweis:** Neugefasst durch Bek. v. 16.8.1990 I 1809;
 
 ---
 
@@ -31,6 +32,8 @@ Für ganze und halbe Schlachtkörper von Schweinen gelten die in Anhang IV Teil 
 2. des in Anlage 2 beschriebenen Verfahrens oder
 
 3. des in Anlage 3 beschriebenen Verfahrens (ZP-Verfahren)
+
+zu ermitteln (Klassifizierungsverfahren). Das ZP-Verfahren darf nur in Schlachtbetrieben verwendet werden, in denen wöchentlich durchschnittlich nicht mehr als 200 Schweine geschlachtet werden. Absatz 1 Satz 2 gilt entsprechend. Je Schlachtkörper darf nur ein Klassifizierungsverfahren im Sinne des Satzes 1 zur Anwendung kommen. Das festgestellte Klassifizierungsergebnis behält bis zur Zerlegung des Schlachtkörpers seine Gültigkeit.
 
 ### § 3 — Protokoll
 
@@ -84,22 +87,77 @@ Zum Zweck der Durchführung von Kontrollen verarbeitet und übermittelt die zust
 
 ### Anlage 1 — (zu § 1, § 2 Absatz 1 und § 4 Absatz 1)
 
-### Anlage 2 — (zu § 2 Absatz 5 Nummer 2)
+(Fundstelle: BGBl. I 2011, 1916)
+
+Handelsklassenschema
+
+| 1 | 2 |
+| --- | --- |
+| Handelsklasse | Anforderungen |
+| I |  |
+|  | Nach § 2 Absatz 5 ermittelter Muskelfleischanteil des Schweineschlachtkörpers mit einem Schlachtgewicht von 50 kg und mehr, jedoch weniger als 120 kg in Prozent |
+| S | 60 und mehr |
+| E | 55 und mehr, jedoch weniger als 60 |
+| U | 50 und mehr, jedoch weniger als 55 |
+| R | 45 und mehr, jedoch weniger als 50 |
+| O | 40 und mehr, jedoch weniger als 45 |
+| P | weniger als 40 |
+| II |  |
+| M | Schlachtkörper von Sauen |
+| V | Schlachtkörper von zur Zucht verwendeten Ebern und Altschneidern |
+
+### Anlage 2 — (zu § 2 Absatz 5 Nummer 2) Verfahren zur Ermittlung des Muskelfleischanteils von Schweineschlachtkörpern nach § 2 Absatz 5 Nummer 2
+
+(Fundstelle: BGBl. I 2011, 1917)
 
 Der Muskelfleischanteil des Schlachtkörpers wird anhand folgender Formel berechnet:
 
 MF= 60,98501 – 0,85831 ⋅ S + 0,16449 ⋅ F.
 
+Dabei sind:
+
+MF= Geschätzter prozentualer Muskelfleischanteil des Schlachtkörpers,
+
+S= Rückenspeckdicke (einschließlich Schwarte) in mm, gemessen 7 cm seitlich der Trennlinie zwischen der zweit- und drittletzten Rippe,
+
+F= Dicke des Rückenmuskels in mm, gleichzeitig und an der gleichen Stelle wie S gemessen.
+
+Die Rückenspeckdicke und die Dicke des Rückenmuskels werden an Schweinehälften, die durch Spaltung des Schlachtkörpers längs der Wirbelsäule hergerichtet wurden, ermittelt (siehe Abbildung).
+
 Bei Klassifizierungsgeräten, die aufgrund der spezifischen biologischen Eigenschaften eines Schlachtkörpers die Dicke des Rückenmuskels nicht direkt bestimmen können, wird anstatt des Fleischmaßes F ersatzweise das Fleischmaß F* für die Berechnung des Muskelfleischanteils verwendet. F* wird wie folgt berechnet:
 
 F*= 0,95 ⋅ G – 3.
 
+Dabei sind:
+
+F*= Hilfsgröße zur Schätzung der Dicke des Rückenmuskels in mm,
+
+G= Gesamtmaß entspricht der Summe der Dicke des Rückenmuskels F und der Dicke des Zwischenrippengewebes Z (siehe Abbildung) und wird gleichzeitig und an der gleichen Stelle wie S in mm gemessen.
+
+Die mit Hilfe von F* geschätzten Muskelfleischanteile sind im Protokoll gemäß § 3 dieser Verordnung deutlich zu kennzeichnen.
+
 Messlinie im Kotelettquerschnitt zwischen der zweit- und drittletzten Rippe
 
-### Anlage 3 — (zu § 2 Absatz 5 Nummer 3)
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 3 — (zu § 2 Absatz 5 Nummer 3) Verfahren zur Ermittlung des Muskelfleischanteils von Schweineschlachtkörpern nach § 2 Absatz 5 Nummer 3
+
+(Fundstelle: BGBl. I 2011, 1918; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
 Der Muskelfleischanteil des Schlachtkörpers wird anhand folgender Formel berechnet:
 
 MF= 58,10122 – 0,56495 ⋅ S + 0,13199 ⋅ F.
+
+Dabei sind:
+
+MF= Geschätzter prozentualer Muskelfleischanteil des Schlachtkörpers,
+
+S= Speckmaß (einschließlich Schwarte) in mm, gemessen an der dünnsten Stelle des Speckes über dem M. glutaeus medius,
+
+F= Fleischmaß (Stärke des Lendenmuskels) in mm, gemessen als kürzeste horizontale Verbindung des vorderen (cranialen) Endes des M. glutaeus medius zur oberen (dorsalen) Kante des Wirbelkanals.
+
+Speck- und Fleischmaß werden an Schweinehälften, die durch Spaltung des Schlachtkörpers längs der Wirbelsäule hergerichtet wurden, ermittelt (siehe Abbildung).
+
+[Abbildung: siehe amtliche Fassung]
 
 Bei einer Kontrolle der Ermittlung des Muskelfleischanteils gilt eine Toleranz von ±2 mm für das Speckmaß und von ±3 mm für das Fleischmaß.

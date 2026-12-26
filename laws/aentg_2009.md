@@ -2,7 +2,7 @@
 
 **Abkürzung:** AEntG 2009
 **Ausfertigungsdatum:** 2009-04-20
-**Stand:** Zuletzt geändert durch Art. 5a G v. 3.2.2026 I Nr. 29
+**Stand:** Zuletzt geändert durch Art. 8 Abs. 4 G v. 12.5.2026 I Nr. 137
 
 ---
 
@@ -66,6 +66,8 @@ Die Rechtsnormen eines bundesweiten Tarifvertrages finden unter den Voraussetzun
 
 2. eine Rechtsverordnung nach § 7 oder § 7a vorliegt.
 
+§ 2 Absatz 2 gilt entsprechend. Eines bundesweiten Tarifvertrages bedarf es nicht, soweit Arbeitsbedingungen im Sinne des § 5 Nummer 2, 3 oder 4 Gegenstand tarifvertraglicher Regelungen sind, die zusammengefasst räumlich den gesamten Geltungsbereich dieses Gesetzes abdecken.
+
 ### § 4 — Branchen
 
 (1) § 3 Satz 1 Nummer 2 gilt für Tarifverträge
@@ -105,6 +107,8 @@ Gegenstand eines Tarifvertrages nach § 3 können sein
 4. die Anforderungen an die Unterkünfte von Arbeitnehmern und Arbeitnehmerinnen, wenn sie vom Arbeitgeber für Arbeitnehmer und Arbeitnehmerinnen, die von ihrem regelmäßigen Arbeitsplatz entfernt eingesetzt werden, unmittelbar oder mittelbar, entgeltlich oder unentgeltlich zur Verfügung gestellt werden, und
 
 5. Arbeitsbedingungen im Sinne des § 2 Nr. 3 bis 8.
+
+Die Arbeitsbedingungen nach Satz 1 Nummer 1 bis 3 umfassen auch Regelungen zur Fälligkeit entsprechender Ansprüche einschließlich hierzu vereinbarter Ausnahmen und deren Voraussetzungen.
 
 ### § 6 — Besondere Regelungen
 
@@ -196,9 +200,23 @@ Dieser Abschnitt findet Anwendung auf die Pflegebranche. Diese umfasst Betriebe 
 
 (4) Das Bundesministerium für Arbeit und Soziales benennt acht geeignete Personen als ordentliche Mitglieder sowie acht geeignete Personen als deren Stellvertreter unter Berücksichtigung von Vorschlägen vorschlagsberechtigter Stellen. Vorschlagsberechtigte Stellen sind
 
-1. Tarifvertragsparteien in der Pflegebranche, wobei a)in der Pflegebranche tarifzuständige Gewerkschaften oder Zusammenschlüsse von Gewerkschaften sowieb)in der Pflegebranche tarifzuständige Vereinigungen von Arbeitgebern oder Zusammenschlüsse von Vereinigungen von Arbeitgebernjeweils für zwei ordentliche Mitglieder und zwei Stellvertreter vorschlagsberechtigt sind, und in der Pflegebranche tarifzuständige Gewerkschaften oder Zusammenschlüsse von Gewerkschaften sowie in der Pflegebranche tarifzuständige Vereinigungen von Arbeitgebern oder Zusammenschlüsse von Vereinigungen von Arbeitgebern
+1. Tarifvertragsparteien in der Pflegebranche, wobei
 
-2. die Dienstnehmerseite und die Dienstgeberseite paritätisch besetzter Kommissionen, die auf der Grundlage kirchlichen Rechts Arbeitsbedingungen für den Bereich kirchlicher Arbeitgeber in der Pflegebranche festlegen, wobei a)die Dienstnehmerseite sowieb)die Dienstgeberseitejeweils für zwei ordentliche Mitglieder und zwei Stellvertreter vorschlagsberechtigt sind. die Dienstnehmerseite sowie die Dienstgeberseite
+a) in der Pflegebranche tarifzuständige Gewerkschaften oder Zusammenschlüsse von Gewerkschaften sowie
+
+b) in der Pflegebranche tarifzuständige Vereinigungen von Arbeitgebern oder Zusammenschlüsse von Vereinigungen von Arbeitgebern
+
+jeweils für zwei ordentliche Mitglieder und zwei Stellvertreter vorschlagsberechtigt sind, und
+
+2. die Dienstnehmerseite und die Dienstgeberseite paritätisch besetzter Kommissionen, die auf der Grundlage kirchlichen Rechts Arbeitsbedingungen für den Bereich kirchlicher Arbeitgeber in der Pflegebranche festlegen, wobei
+
+a) die Dienstnehmerseite sowie
+
+b) die Dienstgeberseite
+
+jeweils für zwei ordentliche Mitglieder und zwei Stellvertreter vorschlagsberechtigt sind.
+
+Vorschlagsberechtigte Stellen, die derselben der in Satz 2 Nummer 1 Buchstabe a bis Nummer 2 Buchstabe b genannten Gruppen angehören, können gemeinsame Vorschläge abgeben.
 
 (5) Das Bundesministerium für Arbeit und Soziales fordert innerhalb einer von ihm zu bestimmenden angemessenen Frist zur Abgabe von Vorschlägen auf. Nach Fristablauf zugehende Vorschläge sind nicht zu berücksichtigen. Das Bundesministerium für Arbeit und Soziales prüft die Vorschläge und kann verlangen, dass für die Prüfung relevante Umstände innerhalb einer von ihm zu bestimmenden angemessenen Frist mitgeteilt und glaubhaft gemacht werden. Nach Fristablauf mitgeteilte oder glaubhaft gemachte Umstände sind nicht zu berücksichtigen.
 
@@ -207,6 +225,14 @@ Dieser Abschnitt findet Anwendung auf die Pflegebranche. Diese umfasst Betriebe 
 1. im Falle mehrerer Vorschläge von in der Pflegebranche tarifzuständigen Gewerkschaften oder Zusammenschlüssen von Gewerkschaften: deren Repräsentativität,
 
 2. im Falle mehrerer Vorschläge von in der Pflegebranche tarifzuständigen Vereinigungen von Arbeitgebern oder Zusammenschlüssen von Vereinigungen von Arbeitgebern: die Abbildung der Vielfalt von freigemeinnützigen, öffentlichen und privaten Trägern sowie gleichermaßen die Repräsentativität der jeweiligen Vereinigung bzw. des jeweiligen Zusammenschlusses.
+
+Die Repräsentativität einer Gewerkschaft oder eines Zusammenschlusses von Gewerkschaften beurteilt sich nach der Zahl der als Arbeitnehmer in der Pflegebranche beschäftigten Mitglieder der jeweiligen Gewerkschaft oder des jeweiligen Zusammenschlusses und der diesem Zusammenschluss angehörenden Gewerkschaften. Die Repräsentativität einer Vereinigung von Arbeitgebern beurteilt sich nach der Zahl der in der Pflegebranche beschäftigten Arbeitnehmer, deren Arbeitgeber Mitglieder der jeweiligen Vereinigung von Arbeitgebern sind und nach der Art ihrer Mitgliedschaft tarifgebunden sein können. Die Repräsentativität eines Zusammenschlusses von Vereinigungen von Arbeitgebern beurteilt sich nach der Zahl der in der Pflegebranche beschäftigten Arbeitnehmer, deren Arbeitgeber
+
+1. Mitglieder des Zusammenschlusses sind und nach der Art ihrer Mitgliedschaft tarifgebunden sein können oder
+
+2. Mitglieder der diesem Zusammenschluss angehörenden Vereinigungen von Arbeitgebern sind und nach der Art ihrer Mitgliedschaft sowie der Mitgliedschaft der jeweiligen Vereinigung von Arbeitgebern tarifgebunden sein können.
+
+Bei gemeinsamen Vorschlägen im Sinne des Absatzes 4 Satz 3 sind die auf die vorschlagsberechtigten Stellen entfallenden maßgeblichen Arbeitnehmerzahlen zu addieren.
 
 (7) Scheidet ein ordentliches Mitglied oder ein Stellvertreter aus, benennt das Bundesministerium für Arbeit und Soziales eine andere geeignete Person. War das Bundesministerium für Arbeit und Soziales mit der Benennung des ausgeschiedenen ordentlichen Mitglieds oder des Stellvertreters dem Vorschlag einer vorschlagsberechtigten Stelle oder, im Falle eines gemeinsamen Vorschlags nach Absatz 4 Satz 3, vorschlagsberechtigter Stellen gefolgt, so erfolgt auch die neue Benennung unter Berücksichtigung deren Vorschlags. Schlägt die Stelle oder schlagen die Stellen innerhalb einer von dem Bundesministerium für Arbeit und Soziales zu bestimmenden angemessenen Frist keine geeignete Person vor, so entscheidet das Bundesministerium für Arbeit und Soziales über die Benennung. Absatz 5 Satz 3 und 4 gilt entsprechend.
 
@@ -227,6 +253,8 @@ Dieser Abschnitt findet Anwendung auf die Pflegebranche. Diese umfasst Betriebe 
 3. der Gruppen nach § 12 Absatz 4 Satz 2 Nummer 1 Buchstabe a und Nummer 2 Buchstabe a sowie
 
 4. der Gruppen nach § 12 Absatz 4 Satz 2 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b
+
+anwesend sind und zustimmen. Ordentliche Mitglieder können durch ihre jeweiligen Stellvertreter vertreten werden.
 
 (4) Die Sitzungen der Kommission werden von einem oder einer nicht stimmberechtigten Beauftragten des Bundesministeriums für Arbeit und Soziales geleitet. Sie sind nicht öffentlich. Der Inhalt ihrer Beratungen ist vertraulich. Die Kommission zieht regelmäßig nicht stimmberechtigte Vertreter des Bundesministeriums für Arbeit und Soziales und des Bundesministeriums für Gesundheit zu den Sitzungen hinzu. Näheres ist in der Geschäftsordnung der Kommission zu regeln.
 
@@ -258,6 +286,8 @@ Die Verordnung (EU) Nr. 1214/2011 des Europäischen Parlaments und des Rates vom
 
 2. die betriebliche Altersversorgung.
 
+§ 2 Absatz 2 gilt entsprechend.
+
 (2) Gibt der Arbeitgeber vor Ablauf einer Beschäftigungsdauer im Inland von zwölf Monaten eine Mitteilung ab, verlängert sich der Zeitraum, nach dessen Ablauf die in Absatz 1 genannten zusätzlichen Arbeitsbedingungen für die betroffenen Arbeitnehmer oder Arbeitnehmerinnen gelten, auf 18 Monate. Die Mitteilung muss in Textform nach § 126b des Bürgerlichen Gesetzbuchs gegenüber der zuständigen Behörde der Zollverwaltung in deutscher Sprache erfolgen und folgende Angaben enthalten:
 
 1. Familienname, Vornamen und Geburtsdatum der Arbeitnehmer und Arbeitnehmerinnen,
@@ -267,6 +297,8 @@ Die Verordnung (EU) Nr. 1214/2011 des Europäischen Parlaments und des Rates vom
 3. die Gründe für die Überschreitung der zwölfmonatigen Beschäftigungsdauer im Inland und
 
 4. die zum Zeitpunkt der Mitteilung anzunehmende voraussichtliche Beschäftigungsdauer im Inland.
+
+Die zuständige Behörde der Zollverwaltung bestätigt den Eingang der Mitteilung.
 
 (3) Das Bundesministerium der Finanzen kann durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales ohne Zustimmung des Bundesrates bestimmen,
 
@@ -298,6 +330,12 @@ Die Verordnung (EU) Nr. 1214/2011 des Europäischen Parlaments und des Rates vom
 
 3. als Leiharbeitnehmer oder Leiharbeitnehmerin bei demselben Entleiher mit Sitz im Inland ausgeführt werden.
 
+Der Arbeitnehmer oder die Arbeitnehmerin übt die Tätigkeit am gleichen Ort im Sinne von Satz 1 aus, wenn er oder sie
+
+1. an derselben Anschrift oder in unmittelbarer Nähe derselben Anschrift wie der Arbeitnehmer oder die Arbeitnehmerin tätig ist, den oder die er oder sie ersetzt, oder
+
+2. im Rahmen derselben Dienst- oder Werkverträge wie der Arbeitnehmer oder die Arbeitnehmerin, den oder die er oder sie ersetzt, an anderen für diese Dienst- oder Werkverträge vorgegebenen Anschriften tätig ist.
+
 (8) Wird ein Arbeitnehmer oder eine Arbeitnehmerin von einem Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums als Fahrer oder Fahrerin oder Beifahrer oder Beifahrerin (Kraftfahrer oder Kraftfahrerin) nach § 36 Absatz 1 im Inland beschäftigt, werden zur Berechnung der Beschäftigungsdauer im Inland die Zeiten dieser Beschäftigung
 
 1. abweichend von Absatz 5 nicht mit den Zeiten einer unmittelbar anschließenden Beschäftigung im Inland zusammengerechnet,
@@ -310,9 +348,13 @@ Die Verordnung (EU) Nr. 1214/2011 des Europäischen Parlaments und des Rates vom
 
 Ein Unternehmer, der einen anderen Unternehmer mit der Erbringung von Werk- oder Dienstleistungen beauftragt, haftet für die Verpflichtungen dieses Unternehmers, eines Nachunternehmers oder eines von dem Unternehmer oder einem Nachunternehmer beauftragten Verleihers zur Zahlung des Mindestentgelts an Arbeitnehmer oder Arbeitnehmerinnen oder zur Zahlung von Beiträgen an eine gemeinsame Einrichtung der Tarifvertragsparteien nach § 8 wie ein Bürge, der auf die Einrede der Vorausklage verzichtet hat. Das Mindestentgelt im Sinne des Satzes 1 umfasst nur den Betrag, der nach Abzug der Steuern und der Beiträge zur Sozialversicherung und zur Arbeitsförderung oder entsprechender Aufwendungen zur sozialen Sicherung an Arbeitnehmer oder Arbeitnehmerinnen auszuzahlen ist (Nettoentgelt).
 
+> (+++ Abschn. 5 (§§ 14 u. 15): Zur Anwendung vgl. §§ 13 u. 13a +++) (+++ Abschn. 5 (§§ 14 u. 15): Zur Anwendung vgl. § 12 SokaSiG +++) (+++ § 14: Zur Anwendung vgl. § 13 G v. 11.8.2014 I 1348 (MiLoG) +++)
+
 ### § 15 — Gerichtsstand
 
 Arbeitnehmer und Arbeitnehmerinnen, die von Arbeitgebern mit Sitz im Ausland im Geltungsbereich dieses Gesetzes beschäftigt sind oder waren, können eine auf den Zeitraum der Beschäftigung im Geltungsbereich dieses Gesetzes bezogene Klage auf Erfüllung der Verpflichtungen nach den §§ 2, 8, 13b oder 14 auch vor einem deutschen Gericht für Arbeitssachen erheben. Diese Klagemöglichkeit besteht auch für eine gemeinsame Einrichtung der Tarifvertragsparteien nach § 5 Satz 1 Nummer 3 in Bezug auf die ihr zustehenden Beiträge.
+
+> (+++ Abschn. 5 (§§ 14 u. 15): Zur Anwendung vgl. §§ 13 u. 13a +++) (+++ Abschn. 5 (§§ 14 u. 15): Zur Anwendung vgl. § 12 SokaSiG +++)
 
 ### § 15a — Unterrichtungspflichten des Entleihers bei grenzüberschreitender Arbeitnehmerüberlassung
 
@@ -338,13 +380,13 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 3. die Behörden der Zollverwaltung zur Prüfung von Arbeitsbedingungen nach § 5 Satz 1 Nummer 4 befugt sind, bei einer dringenden Gefahr für die öffentliche Sicherheit und Ordnung die vom Arbeitgeber zur Verfügung gestellten Unterkünfte für Arbeitnehmer und Arbeitnehmerinnen zu jeder Tages- und Nachtzeit zu betreten.
 
-> (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++)
+Entsandte Arbeitnehmer und Arbeitnehmerinnen können im Rahmen der Prüfungen nach dem Schwarzarbeitsbekämpfungsgesetz auch nach dem Abschluss der Entsendung kontaktiert werden. Für die Datenverarbeitung, die dem in § 16 genannten Zweck oder der Zusammenarbeit mit den Behörden des Europäischen Wirtschaftsraums nach § 20 Abs. 2 dient, findet § 67 Absatz 3 Nummer 4 des Zehnten Buches Sozialgesetzbuch keine Anwendung. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird durch Satz 1 Nummer 3 eingeschränkt.
 
 ### § 18 — Meldepflicht
 
 (1) Soweit Arbeitsbedingungen auf das Arbeitsverhältnis Anwendung finden, deren Einhaltung nach § 16 von den Behörden der Zollverwaltung kontrolliert wird, ist ein Arbeitgeber mit Sitz im Ausland, der einen Arbeitnehmer oder eine Arbeitnehmerin oder mehrere Arbeitnehmer oder Arbeitnehmerinnen innerhalb des Geltungsbereichs dieses Gesetzes beschäftigt, verpflichtet, vor Beginn jeder Werk- oder Dienstleistung eine schriftliche Anmeldung in deutscher Sprache bei der zuständigen Behörde der Zollverwaltung vorzulegen, die die für die Prüfung wesentlichen Angaben enthält. Wesentlich sind die Angaben über
 
-1. Familienname, Vornamen und Geburtsdatum der von ihm im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmer und Arbeitnehmerinnen,
+1. Familienname, Vornamen, Geburtsdatum, Staatsangehörigkeit und Kontaktdaten der von ihm im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmer und Arbeitnehmerinnen,
 
 2. Beginn und voraussichtliche Dauer der Beschäftigung,
 
@@ -352,13 +394,17 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 4. Ort im Inland, an dem die nach § 19 erforderlichen Unterlagen bereitgehalten werden,
 
-5. Familienname, Vornamen, Geburtsdatum und Anschrift in Deutschland des oder der verantwortlich Handelnden,
+5. Familienname, Vornamen und Anschrift in Deutschland eines oder einer Zustellungsbevollmächtigten,
 
-6. Branche, in die die Arbeitnehmer und Arbeitnehmerinnen entsandt werden sollen, und
+6. Branche, in die die Arbeitnehmer und Arbeitnehmerinnen entsandt werden sollen,
 
-7. Familienname, Vornamen und Anschrift in Deutschland eines oder einer Zustellungsbevollmächtigten, soweit dieser oder diese nicht mit dem oder der in Nummer 5 genannten verantwortlich Handelnden identisch ist.
+7. die Tätigkeit oder die Position der im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmer und Arbeitnehmerinnen für die Dauer der Beschäftigung und
 
-(2) Abweichend von Absatz 1 ist ein Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums verpflichtet, der zuständigen Behörde der Zollverwaltung vor Beginn der Beschäftigung eines Kraftfahrers oder einer Kraftfahrerin für die Durchführung von Güter- oder Personenbeförderungen im Inland nach § 36 Absatz 1 eine Anmeldung mit folgenden Angaben elektronisch zuzuleiten:
+8. den Familiennamen, den Vornamen oder die Firma sowie die Anschrift des Auftraggebers.
+
+Änderungen bezüglich dieser Angaben hat der Arbeitgeber im Sinne des Satzes 1 unverzüglich zu melden.
+
+(2) Abweichend von Absatz 1 ist ein Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union, des Europäischen Wirtschaftsraums oder des Vereinigten Königreichs Großbritannien und Nordirland verpflichtet, der zuständigen Behörde der Zollverwaltung vor Beginn der Beschäftigung eines Kraftfahrers oder einer Kraftfahrerin für die Durchführung von Güter- oder Personenbeförderungen im Inland nach § 36 Absatz 1 eine Anmeldung mit folgenden Angaben elektronisch zuzuleiten:
 
 1. Identität des Unternehmens, sofern diese verfügbar ist in Form der Nummer der Gemeinschaftslizenz,
 
@@ -374,9 +420,11 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 7. ob es sich bei den von dem Kraftfahrer oder der Kraftfahrerin zu erbringenden Verkehrsdienstleistungen um Güterbeförderung oder Personenbeförderung und grenzüberschreitende Beförderung oder Kabotage handelt;
 
+die Anmeldung ist mittels der elektronischen Schnittstelle des Binnenmarkt-Informationssystems nach Artikel 1 in Verbindung mit Artikel 5 Buchstabe a der Verordnung (EU) Nr. 1024/2012 des Europäischen Parlaments und des Rates vom 25. Oktober 2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“) (ABI. L 316 vom 14.11.2012, S. 1), die zuletzt durch die Verordnung (EU) 2020/1055 (ABI. L 249 vom 31.7.2020, S. 17) geändert worden ist, zuzuleiten. Absatz 1 Satz 3 gilt entsprechend.
+
 (3) Überlässt ein Verleiher mit Sitz im Ausland einen Arbeitnehmer oder eine Arbeitnehmerin oder mehrere Arbeitnehmer oder Arbeitnehmerinnen zur Arbeitsleistung einem Entleiher, hat der Verleiher unter den Voraussetzungen des Absatzes 1 Satz 1 vor Beginn jeder Werk- oder Dienstleistung der zuständigen Behörde der Zollverwaltung eine schriftliche Anmeldung in deutscher Sprache mit folgenden Angaben zuzuleiten:
 
-1. Familienname, Vornamen und Geburtsdatum der überlassenen Arbeitnehmer und Arbeitnehmerinnen,
+1. Familienname, Vornamen, Geburtsdatum, Staatsangehörigkeit und Kontaktdaten der überlassenen Arbeitnehmer und Arbeitnehmerinnen,
 
 2. Beginn und Dauer der Überlassung,
 
@@ -386,19 +434,25 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 5. Familienname, Vornamen und Anschrift in Deutschland eines oder einer Zustellungsbevollmächtigten des Verleihers,
 
-6. Branche, in die die Arbeitnehmer und Arbeitnehmerinnen entsandt werden sollen, und
+6. Branche, in die die Arbeitnehmer und Arbeitnehmerinnen entsandt werden sollen,
 
-7. Familienname, Vornamen oder Firma sowie Anschrift des Entleihers.
+7. Tätigkeit oder Position der im Geltungsbereich dieses Gesetzes beschäftigten Arbeitnehmer und Arbeitnehmerinnen für die Dauer der Beschäftigung und
+
+8. Familienname, Vornamen oder Firma sowie Anschrift des Entleihers.
+
+Absatz 1 Satz 3 gilt entsprechend.
 
 (4) Das Bundesministerium der Finanzen kann durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales ohne Zustimmung des Bundesrates bestimmen,
 
-1. dass, auf welche Weise und unter welchen technischen und organisatorischen Voraussetzungen eine Anmeldung, Änderungsmeldung und Versicherung abweichend von Absatz 1 Satz 1 und 3, Absatz 2 und 3 Satz 1 und 2 und Absatz 4 elektronisch übermittelt werden kann,
+1. in welchem Fall, auf welche Weise und unter welchen technischen und organisatorischen Voraussetzungen eine Anmeldung oder eine Änderungsmeldung abweichend von Absatz 1 Satz 1 und 3, Absatz 2 und 3 Satz 1 und 2 elektronisch übermittelt werden kann,
 
 2. unter welchen Voraussetzungen eine Änderungsmeldung ausnahmsweise entfallen kann, und
 
 3. wie das Meldeverfahren vereinfacht oder abgewandelt werden kann, sofern die entsandten Arbeitnehmer und Arbeitnehmerinnen im Rahmen einer regelmäßig wiederkehrenden Werk- oder Dienstleistung eingesetzt werden oder sonstige Besonderheiten der zu erbringenden Werk- oder Dienstleistungen dies erfordern.
 
-(5) Das Bundesministerium der Finanzen kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die zuständige Behörde nach Absatz 1 Satz 1 und Absatz 3 Satz 1 bestimmen.
+(5) Das Bundesministerium der Finanzen kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die zuständige Behörde nach Absatz 1 Satz 1, Absatz 2 Satz 1 und Absatz 3 Satz 1 bestimmen.
+
+> (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++) (+++ § 18 Abs. 1 bis 4: Zur Anwendung vgl. § 1 Abs. 2 MiLoDokV +++)
 
 ### § 19 — Erstellen und Bereithalten von Dokumenten
 
@@ -414,6 +468,8 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 3. alle Aufzeichnungen des Fahrtenschreibers, insbesondere die in Artikel 34 Absatz 6 Buchstabe f und Absatz 7 der Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014 über Fahrtenschreiber im Straßenverkehr, zur Aufhebung der Verordnung (EWG) Nr. 3821/85 des Rates über das Kontrollgerät im Straßenverkehr und zur Änderung der Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates zur Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr (ABl. L 60 vom 28.2.2014, S. 1; L 93 vom 9.4.2015, S. 103; L 246 vom 23.9.2015, S. 11), die zuletzt durch die Verordnung (EU) 2020/1054 (ABI. L 249 vom 31.7.2020, S. 1) geändert worden ist, genannten Ländersymbole der Mitgliedstaaten, in denen sich der Kraftfahrer oder die Kraftfahrerin bei grenzüberschreitenden Beförderungen und Kabotagebeförderungen aufgehalten hat, oder die Aufzeichnungen nach § 1 Absatz 6 Satz 1 und 2 der Fahrpersonalverordnung vom 27. Juni 2005 (BGBl. I S. 1882), die zuletzt durch Artikel 1 der Verordnung vom 8. August 2017 (BGBl. I S. 3158) geändert worden ist.
 
+Der Kraftfahrer oder die Kraftfahrerin hat im Falle einer Beschäftigung im Inland nach § 36 Absatz 1 die ihm oder ihr nach Satz 1 zur Verfügung gestellten Unterlagen mit sich zu führen und den Behörden der Zollverwaltung auf Verlangen als Schriftstück oder in einem elektronischen Format vorzulegen; liegt keine Beschäftigung im Inland nach § 36 Absatz 1 vor, gilt die Pflicht nach dem ersten Halbsatz nur im Rahmen einer auf der Straße vorgenommenen Kontrolle für die Unterlagen nach Satz 1 Nummer 2 und 3.
+
 (2b) Nach Beendigung eines Beschäftigungszeitraums des Kraftfahrers oder der Kraftfahrerin im Inland nach § 36 Absatz 1 hat der Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums den Behörden der Zollverwaltung auf Verlangen über die mit dem Binnenmarkt-Informationssystem verbundene elektronische Schnittstelle folgende Unterlagen innerhalb von acht Wochen ab dem Tag des Verlangens zu übermitteln:
 
 1. Kopien der Unterlagen nach Absatz 2a Satz 1 Nummer 2 und 3,
@@ -424,9 +480,13 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 4. Unterlagen über die Zeiterfassung, die sich auf die Arbeit des Kraftfahrers oder der Kraftfahrerin beziehen, insbesondere die Aufzeichnungen des Fahrtenschreibers.
 
+Die Behörden der Zollverwaltung dürfen die Unterlagen nach Satz 1 nur für den Zeitraum der Beschäftigung nach § 36 Absatz 1 verlangen, der zum Zeitpunkt des Verlangens beendet ist. Soweit eine Anmeldung nach § 18 Absatz 2 nicht zugeleitet wurde, obwohl eine Beschäftigung im Inland nach § 36 Absatz 1 vorliegt, hat der Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums den Behörden der Zollverwaltung auf Verlangen die Unterlagen nach Satz 1 außerhalb der mit dem Binnenmarkt-Informationssystem verbundenen elektronischen Schnittstelle als Schriftstück oder in einem elektronischen Format zu übermitteln.
+
 (3) Das Bundesministerium für Arbeit und Soziales kann durch Rechtsverordnung ohne Zustimmung des Bundesrates die Verpflichtungen des Arbeitgebers, des Verleihers oder eines Entleihers nach § 18 und den Absätzen 1 und 2 hinsichtlich einzelner Branchen oder Gruppen von Arbeitnehmern und Arbeitnehmerinnen einschränken.
 
 (4) Das Bundesministerium der Finanzen kann durch Rechtsverordnung im Einvernehmen mit dem Bundesministerium für Arbeit und Soziales ohne Zustimmung des Bundesrates bestimmen, wie die Verpflichtung des Arbeitgebers, die tägliche sowie die zuschlagsbezogene Arbeitszeit bei ihm beschäftigter Arbeitnehmer und Arbeitnehmerinnen aufzuzeichnen und diese Aufzeichnungen aufzubewahren, vereinfacht oder abgewandelt werden kann, sofern Besonderheiten der zu erbringenden Werk- oder Dienstleistungen oder Besonderheiten der Branche dies erfordern.
+
+> (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++) (+++ § 19 Abs. 1 u. 2: Zur Anwendung vgl. § 1 Abs. 2 MiLoDokV +++)
 
 ### § 20 — Zusammenarbeit der in- und ausländischen Behörden
 
@@ -446,11 +506,9 @@ Die §§ 2, 3 bis 7, 13, 14, 15 bis 20, 22 und 23 des Schwarzarbeitsbekämpfungs
 
 (3) Öffentliche Auftraggeber nach Absatz 2 fordern im Rahmen ihrer Tätigkeit beim Wettbewerbsregister Auskünfte über rechtskräftige Bußgeldentscheidungen wegen einer Ordnungswidrigkeit nach § 23 Absatz 1 Nummer 1 bis 11 und 13 oder Absatz 2 an oder verlangen von Bewerbern oder Bewerberinnen eine Erklärung, dass die Voraussetzungen für einen Ausschluss nach Absatz 1 nicht vorliegen. Im Falle einer Erklärung des Bewerbers oder der Bewerberin können öffentliche Auftraggeber nach Absatz 2 jederzeit zusätzlich Auskünfte des Wettbewerbsregisters anfordern.
 
-(4) Bei Aufträgen ab einer Höhe von 30 000 Euro fordert der öffentliche Auftraggeber nach Absatz 2 für den Bewerber oder die Bewerberin, der oder die den Zuschlag erhalten soll, vor der Zuschlagserteilung eine Auskunft aus dem Wettbewerbsregister an.
+(4) Bei Aufträgen mit einem geschätzten Auftragswert ab 50 000 Euro ohne Umsatzsteuer fordert der öffentliche Auftraggeber nach Absatz 2 für den Bewerber oder die Bewerberin, der oder die den Zuschlag erhalten soll, vor der Zuschlagserteilung eine Auskunft aus dem Wettbewerbsregister an.
 
 (5) Vor der Entscheidung über den Ausschluss ist der Bewerber oder die Bewerberin zu hören.
-
-> (+++ Abschn. 6 (§§ 16 bis 23): Zur Anwendung vgl. §§ 13 u. 13a +++)
 
 ### § 22 — (weggefallen)
 
@@ -508,6 +566,8 @@ Dieser Abschnitt regelt die Behandlung von Ersuchen eines anderen Mitgliedstaats
 
 2. die Zustellung von Dokumenten oder die Vollstreckung von Geldbußen, die einem Arbeitgeber mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder des Europäischen Wirtschaftsraums auferlegt wurden wegen des Verstoßes gegen die auf die Entsendung von Arbeitnehmern und Arbeitnehmerinnen im Inland anzuwendenden Rechtsvorschriften (ausgehende Ersuchen).
 
+Regelungen zur Behandlung von Ersuchen um Zustellung von Dokumenten oder um Vollstreckung von finanziellen Verwaltungssanktionen oder Geldbußen in anderen Gesetzen oder völkerrechtlichen Verträgen gehen vor.
+
 ### § 25 — Zuständigkeit
 
 (1) Zentrale Behörde im Sinne dieses Abschnitts ist die Bundesstelle Vollstreckung Zoll beim Hauptzollamt Hannover.
@@ -530,11 +590,25 @@ Ausgehende Ersuchen müssen mindestens folgende Angaben enthalten:
 
 3. das Original der zu vollstreckenden Entscheidung, um deren Zustellung oder Vollstreckung ersucht wird, oder eine beglaubigte Abschrift hiervon und alle sonstigen relevanten Informationen oder Dokumente auch gerichtlicher Art bezüglich der zugrunde liegenden Geldbuße,
 
-4. Name, Anschrift und sonstige Kontaktdaten a)der für die Entscheidung über die Geldbuße zuständigen Stelle undb)der zuständigen Stelle, bei der weitere Informationen über die Geldbuße oder die Möglichkeiten zur Anfechtung der Zahlungsverpflichtung oder der einschlägigen Entscheidung eingeholt werden können, falls diese Stelle nicht mit der in Buchstabe a genannten Stelle identisch ist, der für die Entscheidung über die Geldbuße zuständigen Stelle und der zuständigen Stelle, bei der weitere Informationen über die Geldbuße oder die Möglichkeiten zur Anfechtung der Zahlungsverpflichtung oder der einschlägigen Entscheidung eingeholt werden können, falls diese Stelle nicht mit der in Buchstabe a genannten Stelle identisch ist,
+4. Name, Anschrift und sonstige Kontaktdaten
+
+a) der für die Entscheidung über die Geldbuße zuständigen Stelle und
+
+b) der zuständigen Stelle, bei der weitere Informationen über die Geldbuße oder die Möglichkeiten zur Anfechtung der Zahlungsverpflichtung oder der einschlägigen Entscheidung eingeholt werden können, falls diese Stelle nicht mit der in Buchstabe a genannten Stelle identisch ist,
 
 5. im Fall eines Ersuchens um die Zustellung von Dokumenten den Gegenstand der Zustellung und die Frist für die Erledigung der Zustellung,
 
-6. im Fall eines Ersuchens um die Vollstreckung einer Verwaltungssanktion oder Geldbuße a)das Datum, an dem die Entscheidung rechtskräftig wurde,b)eine Angabe der Art und der Höhe der Verwaltungssanktion oder der Geldbuße,c)alle für das Vollstreckungsverfahren sachdienlichen Daten, einschließlich der Information, ob und gegebenenfalls wie die Entscheidung dem oder den Betroffenen zugestellt wurde und ob es sich um eine Versäumnisentscheidung handelt,d)eine Bestätigung der ersuchenden Behörde, dass gegen die Verwaltungssanktion oder die Geldbuße keine weiteren Rechtsmittel eingelegt werden können, sowiee)die dem Ersuchen zugrunde liegende Forderung und deren verschiedene Bestandteile. das Datum, an dem die Entscheidung rechtskräftig wurde, eine Angabe der Art und der Höhe der Verwaltungssanktion oder der Geldbuße, alle für das Vollstreckungsverfahren sachdienlichen Daten, einschließlich der Information, ob und gegebenenfalls wie die Entscheidung dem oder den Betroffenen zugestellt wurde und ob es sich um eine Versäumnisentscheidung handelt, eine Bestätigung der ersuchenden Behörde, dass gegen die Verwaltungssanktion oder die Geldbuße keine weiteren Rechtsmittel eingelegt werden können, sowie die dem Ersuchen zugrunde liegende Forderung und deren verschiedene Bestandteile.
+6. im Fall eines Ersuchens um die Vollstreckung einer Verwaltungssanktion oder Geldbuße
+
+a) das Datum, an dem die Entscheidung rechtskräftig wurde,
+
+b) eine Angabe der Art und der Höhe der Verwaltungssanktion oder der Geldbuße,
+
+c) alle für das Vollstreckungsverfahren sachdienlichen Daten, einschließlich der Information, ob und gegebenenfalls wie die Entscheidung dem oder den Betroffenen zugestellt wurde und ob es sich um eine Versäumnisentscheidung handelt,
+
+d) eine Bestätigung der ersuchenden Behörde, dass gegen die Verwaltungssanktion oder die Geldbuße keine weiteren Rechtsmittel eingelegt werden können, sowie
+
+e) die dem Ersuchen zugrunde liegende Forderung und deren verschiedene Bestandteile.
 
 ### § 28 — Behandlung ausgehender Ersuchen
 
@@ -640,9 +714,17 @@ Ein Arbeitgeber mit Sitz im Inland, der mit einem Unionsbürger nach § 31 Absat
 
 Die Arbeitsbedingungen nach § 2 Absatz 1 Nummer 1 und 2, § 5 Satz 1 Nummer 1 bis 3 und § 13b dieses Gesetzes sowie nach § 20 des Mindestlohngesetzes sind auf Arbeitnehmer und Arbeitnehmerinnen, die von Arbeitgebern mit Sitz im Ausland im Inland beschäftigt werden, nicht anzuwenden, wenn
 
-1. die Arbeitnehmer und Arbeitnehmerinnen Erstmontage- oder Einbauarbeiten erbringen, die a)Bestandteil eines Liefervertrages sind,b)für die Inbetriebnahme der gelieferten Güter unerlässlich sind undc)von Facharbeitern oder Facharbeiterinnen oder angelernten Arbeitern oder Arbeiterinnen des Lieferunternehmens ausgeführt werden sowie Bestandteil eines Liefervertrages sind, für die Inbetriebnahme der gelieferten Güter unerlässlich sind und von Facharbeitern oder Facharbeiterinnen oder angelernten Arbeitern oder Arbeiterinnen des Lieferunternehmens ausgeführt werden sowie
+1. die Arbeitnehmer und Arbeitnehmerinnen Erstmontage- oder Einbauarbeiten erbringen, die
+
+a) Bestandteil eines Liefervertrages sind,
+
+b) für die Inbetriebnahme der gelieferten Güter unerlässlich sind und
+
+c) von Facharbeitern oder Facharbeiterinnen oder angelernten Arbeitern oder Arbeiterinnen des Lieferunternehmens ausgeführt werden sowie
 
 2. die Dauer der Beschäftigung im Inland acht Tage innerhalb eines Jahres nicht übersteigt.
+
+Satz 1 gilt nicht für Bauleistungen im Sinne des § 101 Absatz 2 des Dritten Buches Sozialgesetzbuch.
 
 ### § 35 — Bestimmte Tätigkeiten ohne Leistungsempfänger im Inland
 
@@ -655,6 +737,8 @@ Die Arbeitsbedingungen nach § 2 Absatz 1 Nummer 1 und 2, § 5 Satz 1 Nummer 1 b
 3. für ihren Arbeitgeber einen inländischen Unternehmensteil gründen oder
 
 4. als Fachkräfte eines international tätigen Konzerns oder Unternehmens zum Zweck der betrieblichen Weiterbildung im inländischen Konzern- oder Unternehmensteil beschäftigt werden.
+
+Vorübergehend ist eine Beschäftigung, wenn der Arbeitnehmer oder die Arbeitnehmerin nicht mehr als 14 Tage ununterbrochen und nicht mehr als 30 Tage innerhalb eines Zeitraums von zwölf Monaten im Inland tätig ist.
 
 ## Unterabschnitt 2: Sonderregelungen für den Straßenverkehrssektor
 

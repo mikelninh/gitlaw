@@ -2,6 +2,7 @@
 
 **Abkürzung:** KryptoFAV
 **Ausfertigungsdatum:** 2022-06-03
+**Stand:** Geändert durch Art. 13 G v. 9.4.2026 I Nr. 97
 
 ---
 
@@ -15,7 +16,7 @@ Anteile an Sondervermögen oder an einzelnen Anteilklassen eines Sondervermögen
 
 ### § 2 — Anwendbare Vorschriften
 
-Auf Kryptofondsanteile sind § 4 Absatz 11, § 8 Absatz 2, die §§ 16 bis 23 mit Ausnahme von § 17 Absatz 1 Nummer 2 und 3, sowie die §§ 30 und 31 Absatz 1 und 2 Nummer 13 bis 15 des Gesetzes über elektronische Wertpapiere entsprechend anzuwenden mit der Maßgabe, dass
+Auf Kryptofondsanteile sind § 4 Absatz 11, § 8, die §§ 16 bis 23 mit Ausnahme von § 17 Absatz 1 Nummer 2 und 3, sowie die §§ 30 und 31 Absatz 1 und 2 Nummer 13 bis 15 des Gesetzes über elektronische Wertpapiere entsprechend anzuwenden mit der Maßgabe, dass
 
 1. an die Stelle des Kryptowertpapiers oder der Schuldverschreibung der Kryptofondsanteil tritt,
 
@@ -25,7 +26,7 @@ Auf Kryptofondsanteile sind § 4 Absatz 11, § 8 Absatz 2, die §§ 16 bis 23 mi
 
 ### § 3 — Registerführende Stelle
 
-Abweichend von § 16 Absatz 2 des Gesetzes über elektronische Wertpapiere ist registerführende Stelle bei Kryptofondsanteilen die Verwahrstelle oder ein anderes von der Verwahrstelle beauftragtes Unternehmen, das gemäß § 1 Absatz 1a Satz 2 Nummer 8 in Verbindung mit § 32 Absatz 1 Satz 1 des Kreditwesengesetzes über eine Erlaubnis zur Kryptowertpapierregisterführung verfügt. Beauftragt die Verwahrstelle gemäß Satz 1 ein anderes Unternehmen, muss sie sicherstellen, dass sie ihren Aufgaben und Verpflichtungen gemäß den §§ 70 bis 78 Absatz 1 und § 79 oder gemäß den §§ 81 bis 89 Absatz 1 und den §§ 89a und 90 des Kapitalanlagegesetzbuchs nachkommen kann.
+Abweichend von § 16 Absatz 2 des Gesetzes über elektronische Wertpapiere ist registerführende Stelle bei Kryptofondsanteilen die Verwahrstelle oder ein anderes von der Verwahrstelle beauftragtes Unternehmen, das gemäß § 1 Absatz 1a Satz 2 Nummer 8 in Verbindung mit § 32 Absatz 1 Satz 1 des Kreditwesengesetzes oder gemäß § 2 Absatz 4 Nummer 4 in Verbindung mit § 15 Absatz 1 des Wertpapierinstitutsgesetzes über eine Erlaubnis zur Kryptowertpapierregisterführung verfügt. Beauftragt die Verwahrstelle gemäß Satz 1 ein anderes Unternehmen, muss sie sicherstellen, dass sie ihren Aufgaben und Verpflichtungen gemäß den §§ 70 bis 78 Absatz 1 und § 79 oder gemäß den §§ 81 bis 89 Absatz 1 und den §§ 89a und 90 des Kapitalanlagegesetzbuchs nachkommen kann.
 
 ### § 4 — Inkrafttreten
 

@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Kant-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Kant-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1974-11
 **Ausfertigungsdatum:** 1974-11-06
@@ -20,12 +19,30 @@ Deutschen Mark (Kant-Gedenkmünze)
 
 (6) Die Bildseite zeigt als Gesamtkomposition das Portrait Kants, den Namenszug des Philosophen und die Aufschrift
 
+"geb. 1724 gest. 1804 IMMANUEL KANT".
+
+(7) Auf der Wertseite sind in der oberen rechten Hälfte der Münze der Adler - in stilistischer Übereinstimmung mit der Bildseite - und in der unteren Hälfte - von links nach rechts gestaffelt - die Aufschrift
+
+"BUNDESREPUBLIK DEUTSCHLAND . 1974 . 5 DEUTSCHE MARK"
+
+untergebracht.
+
 (8) Das Münzzeichen "D" des Bayerischen Hauptmünzamtes ist am äußeren unteren Rand des Bogens der Wertziffer 5 angebracht.
 
 (9) Der glatte Münzrand trägt die vertiefte Inschrift
+
+"ACHTUNG FUERS MORALISCHE GESETZ".
+
+Zwischen den Wörtern "GESETZ" und "ACHTUNG" sind drei punktförmige Vertiefungen eingeprägt.
 
 (10) Dies wird namens der Bundesregierung bekanntgemacht.
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1974, 2908

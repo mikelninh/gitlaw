@@ -1,5 +1,4 @@
-# Verordnung über die Ausbildungsförderung für den Besuch von Instituten
-zur Ausbildung von Fachlehrern und Sportlehrern
+# Verordnung über die Ausbildungsförderung für den Besuch von Instituten zur Ausbildung von Fachlehrern und Sportlehrern
 
 **Abkürzung:** BAföGFachlehrerV
 **Ausfertigungsdatum:** 1983-10-20
@@ -41,3 +40,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt mit Wirkung vom 1. August 1983 in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Bildung und Wissenschaft

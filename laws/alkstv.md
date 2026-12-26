@@ -3,6 +3,7 @@
 **Abkürzung:** AlkStV
 **Ausfertigungsdatum:** 2017-03-06
 **Stand:** Zuletzt geändert durch Art. 10 G v. 24.10.2022 I 1838
+**Hinweis:** Mittelbare Änderung durch Art. 16 G v. 24.10.2022 I 1838 (Nr. 39) ist berücksichtigt
 
 ---
 
@@ -56,11 +57,29 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 (2) Der Alkoholgehalt wird ermittelt
 
-1. in Alkohol-Wasser-Mischungen als Volumenkonzentration des reinen Alkohols bei 20 Grad Celsius a)mit einem Alkoholometer der Genauigkeitsklasse III im Sinne der Richtlinie 76/765/EWG des Rates vom 27. Juli 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Alkoholometer und Aräometer für Alkohol (ABl. L 262 vom 27.9.1976, S. 143, L 60 vom 5.3.1977, S. 26), die durch die Richtlinie 2011/17/EU (ABl. L 71 vom 18.3.2011, S. 1) mit Wirkung vom 1. Dezember 2015 aufgehoben wurde (Kurzbezeichnung: EG-Alkoholometer),b)mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius); mit einem Alkoholometer der Genauigkeitsklasse III im Sinne der Richtlinie 76/765/EWG des Rates vom 27. Juli 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Alkoholometer und Aräometer für Alkohol (ABl. L 262 vom 27.9.1976, S. 143, L 60 vom 5.3.1977, S. 26), die durch die Richtlinie 2011/17/EU (ABl. L 71 vom 18.3.2011, S. 1) mit Wirkung vom 1. Dezember 2015 aufgehoben wurde (Kurzbezeichnung: EG-Alkoholometer), mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius);
+1. in Alkohol-Wasser-Mischungen als Volumenkonzentration des reinen Alkohols bei 20 Grad Celsius
 
-2. in extrakthaltigen Alkoholerzeugnissen, die außer reinen Alkohol und Wasser keine weiteren flüchtigen Stoffe enthalten, a)wenn sie volumetrisch messbar sind, als Volumenkonzentration des reinen Alkohols bei 20 Grad Celsius, jeweils nach Abtrieb, aa)mit einem Alkoholometer nach Nummer 1 Buchstabe a,bb)mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats,b)wenn eine Abmessung nur nach dem Gewicht möglich ist, als Massengehalt des reinen Alkohols mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats nach Abtrieb; wenn sie volumetrisch messbar sind, als Volumenkonzentration des reinen Alkohols bei 20 Grad Celsius, jeweils nach Abtrieb, aa)mit einem Alkoholometer nach Nummer 1 Buchstabe a,bb)mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats, mit einem Alkoholometer nach Nummer 1 Buchstabe a, mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats, wenn eine Abmessung nur nach dem Gewicht möglich ist, als Massengehalt des reinen Alkohols mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats nach Abtrieb;
+a) mit einem Alkoholometer der Genauigkeitsklasse III im Sinne der Richtlinie 76/765/EWG des Rates vom 27. Juli 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Alkoholometer und Aräometer für Alkohol (ABl. L 262 vom 27.9.1976, S. 143, L 60 vom 5.3.1977, S. 26), die durch die Richtlinie 2011/17/EU (ABl. L 71 vom 18.3.2011, S. 1) mit Wirkung vom 1. Dezember 2015 aufgehoben wurde (Kurzbezeichnung: EG-Alkoholometer),
 
-3. in Alkoholerzeugnissen, die außer reinen Alkohol und Wasser andere flüchtige Stoffe enthalten, a)mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats nach Vorbehandlung und Abtrieb als Volumen- oder Massenkonzentration des reinen Alkohols bei 20 Grad Celsius oder als Massengehalt des reinen Alkohols,b)nach einer anderen dem Stand der Technik entsprechenden und anerkannten Methode, wenn die Methode nach Buchstabe a nicht anwendbar ist. mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats nach Vorbehandlung und Abtrieb als Volumen- oder Massenkonzentration des reinen Alkohols bei 20 Grad Celsius oder als Massengehalt des reinen Alkohols, nach einer anderen dem Stand der Technik entsprechenden und anerkannten Methode, wenn die Methode nach Buchstabe a nicht anwendbar ist.
+b) mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius);
+
+2. in extrakthaltigen Alkoholerzeugnissen, die außer reinen Alkohol und Wasser keine weiteren flüchtigen Stoffe enthalten,
+
+a) wenn sie volumetrisch messbar sind, als Volumenkonzentration des reinen Alkohols bei 20 Grad Celsius, jeweils nach Abtrieb,
+
+aa) mit einem Alkoholometer nach Nummer 1 Buchstabe a,
+
+bb) mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats,
+
+b) wenn eine Abmessung nur nach dem Gewicht möglich ist, als Massengehalt des reinen Alkohols mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats nach Abtrieb;
+
+3. in Alkoholerzeugnissen, die außer reinen Alkohol und Wasser andere flüchtige Stoffe enthalten,
+
+a) mit einem Pyknometer aus Glas, einem Flüssigkeits-Dichtemessgerät nach dem Schwingerprinzip oder einem anderen geeichten Messgerät von mindestens der gleichen Genauigkeit aus der Dichte rho (bei 20 Grad Celsius) des Destillats nach Vorbehandlung und Abtrieb als Volumen- oder Massenkonzentration des reinen Alkohols bei 20 Grad Celsius oder als Massengehalt des reinen Alkohols,
+
+b) nach einer anderen dem Stand der Technik entsprechenden und anerkannten Methode, wenn die Methode nach Buchstabe a nicht anwendbar ist.
+
+(3) Der Ermittlung des Alkoholgehalts aus der Dichte nach den Vorschriften des Absatzes 2 liegt die Formel für die Berechnung der Dichte einer Alkohol-Wasser-Mischung im Sinne der Richtlinie 76/766/EWG des Rates der Europäischen Gemeinschaften vom 27. Juli 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Alkoholtafeln (ABl. L 262 vom 27.9.1976, S. 149), die durch die Richtlinie 2011/17/EU (ABl. L 71 vom 18.3.2011, S. 1) mit Wirkung vom 1. Dezember 2015 aufgehoben wurde, zugrunde.
 
 (4) Der Alkoholgehalt wird angegeben
 
@@ -106,6 +125,10 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 2. einzelne Räume und Flächen als nur vorübergehend zum Steuerlager gehörend behandelt werden.
 
+> (+++ § 4: zur Anwendung vgl. § 14 Abs. 1 +++)
+> 
+> (+++ § 4 Abs. 6: zur Anwendung vgl. § 20 Abs. 4 +++)
+
 ### § 5 — Steuerlagerinhaber, Antrag auf Erlaubnis
 
 (1) Der Antrag auf Erlaubnis, als Steuerlagerinhaber tätig zu sein, ist beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu stellen. Wer eine Verschlussbrennerei errichten will, hat den Antrag vor Beginn der Errichtung der Brennerei beim Hauptzollamt zu stellen.
@@ -117,6 +140,8 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 2. eine Betriebserklärung mit der Beschreibung der Betriebsvorgänge bezogen auf die Herstellung, die Be- oder Verarbeitung und die Lagerung der Alkoholerzeugnisse im beantragten Steuerlager und
 
 3. bei Verschlussbrennereien außerdem Zeichnungen der Alkoholgewinnungs- und Alkoholreinigungsanlage mit sämtlichen Rohrleitungen sowie ein Verzeichnis der Betriebseinrichtung.
+
+Wenn die Aufstellung einer amtlichen Messuhr oder einer Privatmessuhr gewünscht wird, ist dies mitzuteilen und zu begründen.
 
 (3) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
@@ -154,6 +179,10 @@ Soweit in dieser Verordnung oder in der Hauptzollamtszuständigkeitsverordnung n
 
 (2) Sind Steuerbelange gefährdet, kann das Hauptzollamt eine Sicherheitsleistung bis zur Höhe des Steuerwerts des tatsächlichen Bestands im Steuerlager sowie bis zur Höhe der entstandenen, aber noch nicht entrichteten Steuer verlangen; § 221 der Abgabenordnung bleibt unberührt.
 
+> (+++ § 7: zur Anwendung vgl. § 14 Abs. 1 +++)
+> 
+> (+++ § 7 Abs. 2: zur Anwendung vgl. § 16 Abs. 3 u. § 50 Abs. 3 +++)
+
 ### § 7a — Überprüfung der Erlaubnis
 
 Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahmen regelmäßig, ob die Verpflichtungen aus der Erlaubnis nach § 6 eingehalten werden. Zudem überprüft es regelmäßig, ob der Erlaubnisinhaber die Bedingungen und Voraussetzungen für die Erlaubnis weiterhin erfüllt. Die regelmäßigen Überprüfungsmaßnahmen werden innerhalb von drei Jahren nach der letzten Überprüfungsmaßnahme oder der Neuerteilung durchgeführt.
@@ -169,6 +198,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 3. die Verlegung des Hauptwohnsitzes sowie bei Unternehmen des Unternehmenssitzes oder des Ortes, von dem aus der Beteiligte sein Unternehmen betreibt, oder
 
 4. die Auflösung des Unternehmens.
+
+Änderungen der räumlichen Ausdehnung des oder der Steuerlager oder der angeordneten Sicherungsmaßnahmen bedürfen der Zustimmung des Hauptzollamts.
 
 (2) Der Steuerlagerinhaber hat dem Hauptzollamt andere Veränderungen als die nach Absatz 1 unverzüglich nach ihrem Eintritt anzuzeigen. Hierzu gehören insbesondere
 
@@ -191,6 +222,10 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 2. die Übernahme des Unternehmens: vom neuen Inhaber oder
 
 3. die Eröffnung des Insolvenzverfahrens oder die Abweisung der Eröffnung des Insolvenzverfahrens: vom Insolvenzverwalter oder, im Falle der angeordneten Eigenverwaltung, vom Erlaubnisinhaber; der gerichtliche Beschluss ist beizufügen.
+
+> (+++ § 8: zur Anwendung vgl. § 14 Abs. 1, § 16 Abs. 6, § 17 Abs. 6, § 26 Abs. 3 u. § 59 Abs. 4 +++)
+> 
+> (+++ § 8 Abs. 1 und Abs. 4 S. 4: zur Anwendung vgl. § 20 Abs. 4 +++)
 
 ### § 9 — Steuerlagerinhaber; Erlöschen und Fortbestand der Erlaubnis
 
@@ -228,6 +263,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 4. dem Inhaber des Unternehmens, das den bisherigen Rechtsträger übernommen hat, für den die Erlaubnis vor der Umwandlung erteilt wurde,
 
+so gilt die Erlaubnis des Rechtsvorgängers für die Antragsteller bis zur Bestandskraft der Entscheidung über den Antrag fort. Wird eine neue Erlaubnis beantragt, kann, soweit sich keine Änderungen ergeben haben, auf die Angaben und Unterlagen Bezug genommen werden, die dem Hauptzollamt bereits vorliegen. Mit Zustimmung des Hauptzollamts kann bei der Antragstellung auf die Verwendung des amtlich vorgeschriebenen Vordrucks verzichtet werden.
+
 (5) Die fortgeltende Erlaubnis erlischt
 
 1. in den Fällen des Absatzes 3 Satz 1, wenn auf die Fortführung des Steuerlagers oder der Steuerlager verzichtet wird,
@@ -238,11 +275,21 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 1. in den Fällen des Absatzes 1 Nummer 1, 4, 5 und 6 der Steuerlagerinhaber,
 
-2. in den Fällen des Absatzes 1 Nummer 2 a)bei einer Nachlasspflegschaft der Nachlasspfleger,b)bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker undc)im Übrigen die Erben, bei einer Nachlasspflegschaft der Nachlasspfleger, bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und im Übrigen die Erben,
+2. in den Fällen des Absatzes 1 Nummer 2
+
+a) bei einer Nachlasspflegschaft der Nachlasspfleger,
+
+b) bei angeordneter Testamentsvollstreckung der Testamentsvollstrecker und
+
+c) im Übrigen die Erben,
 
 3. in den Fällen des Absatzes 1 Nummer 3 die Liquidatoren und
 
 4. in den Fällen des Absatzes 1 Nummer 7 der Insolvenzverwalter
+
+Die Steuer ist sofort fällig. Das Hauptzollamt kann für die Räumung des Steuerlagers eine Frist gewähren. Die Erlaubnis gilt für die Zwecke der Räumung bis zum Fristablauf weiter.
+
+> (+++ § 9: zur Anwendung vgl. § 14 Abs. 1, § 16 Abs. 6, § 17 Abs. 6, § 21 Abs. 2, § 26 Abs. 3, § 50 Abs. 3 u. § 59 Abs. 4 +++)
 
 ### § 10 — Belegheft, Buchführung
 
@@ -252,6 +299,10 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 (3) Der Steuerlagerinhaber hat jeden Zu- und Abgang unverzüglich aufzuzeichnen. Das Hauptzollamt kann zulassen, dass insbesondere die Entnahmen in den steuerrechtlich freien Verkehr in der Lagerbuchführung für längstens einen Kalendermonat zusammengefasst aufgezeichnet werden.
 
+> (+++ § 10: zur Anwendung vgl. § 14 Abs. 1 +++)
+> 
+> (+++ § 10 Abs. 3: zur Anwendung vgl. § 60 Abs. 2 u. § 63 Abs. 2 +++)
+
 ### § 11 — Vollständige Zerstörung, unwiederbringlicher Gesamt- oder Teilverlust und Vernichtung
 
 (1) Sind Alkoholerzeugnisse unbeabsichtigt vollständig zerstört worden oder vollständig oder teilweise unwiederbringlich verloren gegangen, hat der Steuerlagerinhaber dies dem Hauptzollamt unverzüglich anzuzeigen und anhand betrieblicher Unterlagen hinreichend nachzuweisen. Das Hauptzollamt kann hinsichtlich der Anzeigepflicht und der Nachweisführung Vereinfachungen zulassen und Anordnungen treffen.
@@ -260,6 +311,10 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 (3) Die Absätze 1 und 2 gelten für die beabsichtigte Zerstörung von Alkoholerzeugnissen nach § 18 Absatz 3 Satz 2 des Gesetzes entsprechend. Die Anzeige der beabsichtigen Zerstörung ist in den Fällen, in denen die Alkoholerzeugnisse unter Steueraussetzung befördert werden, durch den Versender abzugeben. Soweit die vorgelegten Nachweise anerkannt werden, wird die nach § 41 für die Beförderung geleistete Sicherheit freigegeben.
 
+> (+++ § 11: zur Anwendung vgl. § 61 +++)
+> 
+> (+++ § 11 Abs. 1: zur Anwendung vgl. § 14 Abs. 1 +++)
+
 ### § 12 — Bestandsaufnahme im Steuerlager
 
 (1) Der Steuerlagerinhaber hat einmal jährlich im Steuerlager eine Bestandsaufnahme durchzuführen und innerhalb eines Monats nach Abschluss der Bestandsaufnahme beim Hauptzollamt den Soll- und den Istbestand nach amtlich vorgeschriebenem Vordruck (Bestandsanmeldung) anzumelden und dabei zu Mengenabweichungen Stellung zu nehmen. Ist der Steuerlagerinhaber Hersteller von Alkohol zu Trinkzwecken, hat er eine Bestandsanmeldung sowohl für den Herstellungsbereich als auch für die Fertigwarenlagerung abzugeben. Das Hauptzollamt kann Ausnahmen zulassen, wenn Steuerbelange nicht beeinträchtigt werden. Der Steuerlagerinhaber hat den Beginn der Bestandsaufnahme dem Hauptzollamt spätestens drei Wochen im Voraus anzuzeigen.
@@ -267,6 +322,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 (2) Auf Anordnung des Hauptzollamts sind die Bestände im Steuerlager amtlich festzustellen. Der Steuerlagerinhaber hat dazu auf Verlangen des Hauptzollamts die Bestände nach amtlich vorgeschriebenem Vordruck anzumelden und an der Bestandsaufnahme teilzunehmen. Der Steuerlagerinhaber hat dafür zu sorgen, dass die Bestände mit möglichst geringem Aufwand festgestellt werden können. Kann das Hauptzollamt die Alkoholmenge nicht feststellen, hat sie der Steuerlagerinhaber auf seine Kosten zu ermitteln.
 
 (3) Das Hauptzollamt befreit Inhaber von Versuchs- und Lehrbetrieben von den Verpflichtungen nach Absatz 1, wenn sichergestellt ist, dass Alkoholerzeugnisse dort ausschließlich zu Versuchs- oder Unterrichtszwecken hergestellt und im Rahmen dieser Zwecke verbraucht oder vernichtet werden.
+
+> (+++ § 12: zur Anwendung vgl. § 14 Abs. 1 u. § 61 +++)
 
 ### § 13 — Fehlmengen im Steuerlager
 
@@ -278,17 +335,27 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 2. bei der Herstellung von Alkohol zu Trinkzwecken, von Halberzeugnissen und von Aromen durch Auszugsverfahren oder ähnliche Herstellungsweisen sowie durch Abtrieb oder durch sonstige Warmbehandlungen: 3 Prozent der verarbeiteten Alkoholmenge;
 
-3. beim Abfüllen a)in Fertigpackungen bis 5 Liter Fassungsvermögen: 0,5 Prozent der zur Abfüllung eingesetzten Alkoholmenge;b)in andere Fertigpackungen: 0,3 Prozent der zur Abfüllung eingesetzten Alkoholmenge; in Fertigpackungen bis 5 Liter Fassungsvermögen: 0,5 Prozent der zur Abfüllung eingesetzten Alkoholmenge; in andere Fertigpackungen: 0,3 Prozent der zur Abfüllung eingesetzten Alkoholmenge;
+3. beim Abfüllen
+
+a) in Fertigpackungen bis 5 Liter Fassungsvermögen: 0,5 Prozent der zur Abfüllung eingesetzten Alkoholmenge;
+
+b) in andere Fertigpackungen: 0,3 Prozent der zur Abfüllung eingesetzten Alkoholmenge;
 
 4. bei der Lagerung von Alkohol in anderen Behältnissen als in Fertigpackungen und in Holzfässern ohne innere oder äußere Beschichtung: 1 Prozent des durchschnittlichen jährlichen Lagerbestandes;
 
 5. bei der Lagerung von Alkohol in Holzfässern ohne innere oder äußere Beschichtung: 4 Prozent des durchschnittlichen jährlichen Lagerbestandes.
+
+Der Gesamtverlust in einem Steuerlager wird aus der Summe der vorstehenden Verlustsätze gebildet. Höhere Verluste in Teilbereichen können durch niedrigere Verluste in anderen Teilbereichen ausgeglichen werden.
 
 (3) Übersteigt die tatsächlich festgestellte Fehlmenge den Gesamtverlust nach Absatz 2 Satz 2, wird vermutet, dass die über den Gesamtverlust hinausgehende Fehlmenge aus dem Steuerlager in den steuerrechtlich freien Verkehr entnommen wurde. Die Vermutung kann widerlegt werden. Die Fehlmenge wird nur dann als unwiederbringlich verloren gegangen anerkannt, wenn der Steuerlagerinhaber anhand betrieblicher Unterlagen im Einzelnen hinreichend nachweisen kann, in welchen Teilbereichen sowie in welchem Umfang und aus welchen Gründen die Verlustsätze des Absatzes 2 Satz 1 in den einzelnen Teilbereichen überschritten wurden und dass dies zur Überschreitung des Gesamtverlusts geführt hat.
 
 (4) Der Steuerlagerinhaber hat die Verarbeitungs- und Abfüllverluste (Absatz 2 Satz 1 Nummer 1 bis 3) vom Endprodukt zu errechnen (retrograde Berechnung). Dazu hat er seine Alkoholerzeugnisse unter Angabe der Einzelverluste und des Gesamtverlusts anzumelden. Zur Ermittlung der Lagerungsverluste (Absatz 2 Satz 1 Nummer 4 und 5) hat der Steuerlagerinhaber Aufzeichnungen zu führen. Das Hauptzollamt kann Anordnungen zur retrograden Berechnung nach den Sätzen 1 und 2 und zu den Aufzeichnungen nach Satz 3 treffen. Es kann, wenn Steuerbelange dies erfordern, statt der retrograden Berechnung nach Satz 1 anordnen, dass die Verluste in den einzelnen Teilbereichen durch entsprechende Aufzeichnungen nachgewiesen werden.
 
 (5) Das Hauptzollamt kann amtliche Verlustermittlungen anordnen. Es kann in Ausnahmefällen, soweit Steuerbelange dem nicht entgegenstehen, eine andere Art der Verlustermittlung und -bewertung zulassen, wenn die Ermittlung nach den Absätzen 2 bis 4 zu betrieblichen Schwierigkeiten führt.
+
+> (+++ § 13: zur Anwendung vgl. § 14 Abs. 1 +++)
+> 
+> (+++ § 13 Abs. 1: zur Anwendung vgl. § 61 +++)
 
 ### § 14 — Zwangsanfall
 
@@ -308,6 +375,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 2. mindestens 200 Hektoliter reinen Alkohol im Kalenderjahr
 
+gewinnt und zusammen mit dem Abfindungsalkohol im Steuerlager zu trinkfertigem Alkohol verarbeitet.
+
 (2) Der Steuerlagerinhaber hat die Aufnahme des Alkohols nach amtlich vorgeschriebenem Vordruck anzuzeigen und auf Verlangen des Hauptzollamts die Herkunft des Alkohols als Abfindungsalkohol nachzuweisen. Der Herkunftsnachweis gilt vorbehaltlich gegenteiliger Feststellungen als erbracht, wenn der Steuerlagerinhaber nachweist, dass er oder eine von ihm beauftragte Person den Alkohol von einem Abfindungsbrenner oder Stoffbesitzer als unter Abfindung hergestellt aufgekauft hat. Das Hauptzollamt kann nähere Anordnungen zur Anzeige- und Nachweispflicht nach Satz 1 und Satz 2 treffen. Es kann auch den Herkunftsnachweis eines anderen Aufkäufers anerkennen, wenn dieser den Abfindungsalkohol ausschließlich von Abfindungsbrennern oder Stoffbesitzern erwirbt und Steuerbelange dem nicht entgegenstehen.
 
 (3) Alkohol darf aus dem Steuerlager nur dann unter Steueraussetzung befördert werden, wenn sich eine entsprechende Menge Alkohol gleicher Art buchmäßig im Steuerlager befindet, der nicht Abfindungsalkohol ist und der die gleiche Qualität besitzt wie der zu befördernde Alkohol.
@@ -317,6 +386,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 ### § 15a — Amtliche Bescheinigung für unabhängige Hersteller
 
 (1) Die Ausstellung einer amtlichen Bescheinigung für unabhängige Hersteller zur Gewährung ermäßigter Steuersätze in anderen Mitgliedstaaten gemäß § 2 Absatz 4 des Gesetzes ist beim Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Antragsberechtigt sind Steuerlagerinhaber nach § 5 des Gesetzes.
+
+(2) Für Alkohol nach § 1 Absatz 2 Nummer 1 des Gesetzes stellt das Hauptzollamt die Bescheinigung nach Absatz 1 nur unter der Voraussetzung aus, dass die unabhängige Verschlussbrennerei im vorangegangenen Kalenderjahr nicht mehr als 20 Hektoliter reinen Alkohol hergestellt hat. Der Antragsteller hat dies anhand geeigneter Unterlagen nachzuweisen. Das Hauptzollamt kann hierzu Anweisungen treffen.
 
 (3) Als amtliche Bescheinigung im Sinne von § 2 Absatz 3 Satz 2 des Gesetzes gilt auch eine von einem Versender mit Sitz in einem anderen Mitgliedstaat selbst ausgestellte Bescheinigung, wenn
 
@@ -400,6 +471,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 
 2. im Falle von Intensivobstbau, einschließlich Weinbau, eine Größe von mindestens 1,5 Hektar hat.
 
+Auf Verlangen des Antragstellers erfolgt die Ermittlung der Mindestgröße des landwirtschaftlichen Betriebs nach der in § 10 Absatz 2 Satz 2 und 3 des Gesetzes genannten Methode.
+
 (3) Abweichend von Absatz 2 werden die Mindestgröße sowie der ausreichende Anfall zulässiger Rohstoffe als erreicht angesehen, wenn
 
 1. ein landwirtschaftlicher Betrieb, dessen Inhaber im Besitz einer Erlaubnis zum Betrieb einer Abfindungsbrennerei war, auf Grund des Todes des Erlaubnisinhabers oder auf Grund der Übernahme des landwirtschaftlichen Betriebs an einen neuen Inhaber übergeht,
@@ -407,6 +480,8 @@ Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahme
 2. der neue Inhaber nach Nummer 1 entsprechend § 9 Absatz 4 vor dem Erlöschen der Erlaubnis des vorherigen Inhabers eine neue Erlaubnis zum Betrieb einer Abfindungsbrennerei beantragt, und
 
 3. vor dem Übergang des landwirtschaftlichen Betriebs eine Verkleinerung nach Maßgabe des § 21 Absatz 1 erfolgte.
+
+Das Hauptzollamt kann geeignete Unterlagen als Nachweis anfordern.
 
 ### § 20 — Erteilung der Erlaubnis zum Betrieb einer Abfindungsbrennerei
 
@@ -482,6 +557,8 @@ In Abfindungsbrennereien dürfen auch zugelassene Rohstoffe verarbeitet werden, 
 
 4. der Alkohol wird ausschließlich aus selbstgewonnenen Rohstoffen des Kontingentnehmers gewonnen.
 
+Die im vereinfachten Lohnbrennen in einem Kalenderjahr gewonnene Alkoholmenge in der Abfindungsbrennerei des Kontingentnehmers ist auf 540 Liter reinen Alkohol beschränkt. Sie bleibt bei der Ermittlung der Jahreserzeugung nach § 9 Absatz 1 Satz 2 des Gesetzes der Abfindungsbrennerei des Kontingentnehmers unberücksichtigt.
+
 (3) Die Gewinnung von Alkohol nach Absatz 1 beantragen der Kontingentnehmer und der Kontingentgeber jeweils bei ihrem Hauptzollamt. Die Gewinnung wird schriftlich oder elektronisch unter Widerrufsvorbehalt zugelassen. Änderungen der in dem Antrag nach Satz 1 angegebenen Verhältnisse sind dem jeweils Hauptzollamt unverzüglich anzuzeigen. Die §§ 8 und 9 gelten entsprechend.
 
 (4) Steuerschuldner ist der Kontingentgeber.
@@ -508,6 +585,8 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 
 3. zu einem Ort, an dem die Alkoholerzeugnisse das Verbrauchsteuergebiet der Europäischen Union verlassen oder in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt werden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen ist,
 
+hat der Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des elektronischen Verwaltungsdokuments mit dem in Artikel 3 Absatz 1 der EMCS-Durchführungsverordnung vorgeschriebenen Datensatz zu übermitteln.
+
 (2) Das Hauptzollamt überprüft automatisiert die Angaben in dem Entwurf des elektronischen Verwaltungsdokuments. Bei Beförderungen vom Ort der Einfuhr erfolgt zusätzlich ein Abgleich mit der Zollanmeldung. Gibt es keine Beanstandungen, wird der Entwurf des elektronischen Verwaltungsdokuments mit einem eindeutigen Referenzcode versehen und dem Versender als elektronisches Verwaltungsdokument übermittelt. Beanstandungen werden dem Versender mitgeteilt.
 
 (3) Der Beförderer hat während der Beförderung den eindeutigen Referenzcode mitzuführen und auf Verlangen mitzuteilen. Das Hauptzollamt kann die Vorlage eines Ausdrucks des elektronischen Verwaltungsdokuments oder jedes anderen Handelspapiers verlangen. Bei der Beförderung von Alkoholerzeugnissen aus anderen Mitgliedstaaten gelten die Sätze 1 und 2 entsprechend.
@@ -515,6 +594,14 @@ Die Generalzolldirektion legt durch eine Verfahrensanweisung fest, unter welchen
 (4) Der Versender hat die Alkoholerzeugnisse auf Verlangen des Hauptzollamts unverändert vorzuführen. Dabei kann das Hauptzollamt Verschlussmaßnahmen anordnen.
 
 (5) Ist der Empfänger im Falle des Absatzes 1 Nummer 1 ein Steuerlagerinhaber, leitet das für diesen zuständige Hauptzollamt das elektronische Verwaltungsdokument an ihn weiter. Dies gilt auch für Beförderungen, die über einen anderen Mitgliedstaat erfolgen. Ein elektronisches Verwaltungsdokument, das von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurde, wird vom zuständigen Hauptzollamt an den Empfänger im Steuergebiet weitergeleitet, wenn dieser ein Steuerlagerinhaber oder ein registrierter Empfänger ist.
+
+> (+++ § 29: zur Anwendung vgl. § 34 Abs. 2 +++)
+> 
+> (+++ § 29 Abs. 2: zur Anwendung vgl. § 36 +++)
+> 
+> (+++ § 29 Abs. 4: zur Anwendung vgl. § 36 +++)
+> 
+> (+++ § 29 Abs. 5: zur Anwendung vgl. § 32 Abs. 4 u. § 36 +++)
 
 ### § 30 — Mitführen der Freistellungsbescheinigung
 
@@ -564,11 +651,21 @@ Werden Alkoholerzeugnisse unter Steueraussetzung zu Begünstigten befördert, ha
 
 2. in den Fällen des § 16 Absatz 1 Nummer 2 des Gesetzes bestätigt wird, dass die Alkoholerzeugnisse in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
+Satz 1 gilt auch bei der Ausfuhr von Teilmengen. Das Hauptzollamt übermittelt die Ausfuhrmeldung an den Versender im Steuergebiet. Ausfuhrmeldungen, die von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das zuständige Hauptzollamt an den Versender im Steuergebiet weitergeleitet.
+
 (6) Unbeschadet des § 40 gilt die Eingangsmeldung nach Absatz 1 oder die Ausfuhrmeldung nach Absatz 5 als Nachweis, dass die Beförderung der Alkoholerzeugnisse beendet wurde. Die Ausfuhrmeldung gilt nicht als Nachweis, wenn nachträglich festgestellt wird, dass die Alkoholerzeugnisse das Verbrauchsteuergebiet der Europäischen Union nicht verlassen haben oder nicht in das externe Versandverfahren nach Artikel 226 Absatz 2 des Unionszollkodex überführt wurden, sofern dies nach Artikel 189 Absatz 4 der Delegierten Verordnung zum Unionszollkodex vorgesehen war.
 
 (7) Ist der Empfänger bei Beförderungen von Alkoholerzeugnissen unter Steueraussetzung ein Steuerlagerinhaber im Steuergebiet, der die Alkoholerzeugnisse unter Steueraussetzung in ein anderes Steuerlager im Steuergebiet oder in den Betrieb eines Verwenders nach § 28 Absatz 1 des Gesetzes im Steuergebiet weiterbefördert, kann das Hauptzollamt auf Antrag unter Widerrufsvorbehalt zulassen, dass die Alkoholerzeugnisse als in sein Steuerlager aufgenommen und zugleich entnommen gelten, sobald der Empfänger im Steuergebiet an den Alkoholerzeugnissen Besitz erlangt hat. Die Vorschriften zu den Beförderungen unter Steueraussetzung bleiben unberührt.
 
 (8) Dürfen Alkoholerzeugnisse das Zollgebiet der Europäischen Union nicht verlassen, erstellt das Hauptzollamt eine Meldung auf der Grundlage der von der Ausgangszollstelle übermittelten Informationen. Das Hauptzollamt erstellt auch eine Meldung, wenn Teilmengen das Zollgebiet der Europäischen Union nicht verlassen dürfen. Das Hauptzollamt übermittelt die Meldung über die nicht erfolgte Ausfuhr an den Steuerlagerinhaber als Versender im Steuergebiet oder an den registrierten Versender im Steuergebiet. Meldungen über die nicht erfolgte Ausfuhr, die von den zuständigen Behörden eines anderen Mitgliedstaats übermittelt wurden, werden durch das Hauptzollamt an den Versender im Steuergebiet weitergeleitet. Nach Eingang der Meldung über die nicht erfolgte Ausfuhr annulliert der Versender das elektronische Verwaltungsdokument, wenn die Beförderung noch nicht begonnen hat. Hat die Beförderung bereits begonnen, ändert der Versender den Bestimmungsort oder den Empfänger der Alkoholerzeugnisse.
+
+> (+++ § 33: zur Anwendung vgl. § 34 Abs. 2 u. § 36 +++)
+> 
+> (+++ § 33 Abs. 1: zur Anwendung vgl. § 39 +++)
+> 
+> (+++ § 33 Abs. 2: zur Anwendung vgl. § 39 +++)
+> 
+> (+++ § 33 Abs. 5: zur Anwendung vgl. § 39 +++)
 
 ### § 34 — Beförderungen im Steuergebiet in Sonderfällen
 
@@ -581,6 +678,8 @@ Werden Alkoholerzeugnisse unter Steueraussetzung zu Begünstigten befördert, ha
 2. die Beförderung ausschließlich im Steuergebiet erfolgt und
 
 3. die einzelnen Beförderungen von einem Lieferschein oder einem entsprechenden Handelsdokument mit der deutlich sichtbaren Aufschrift „unversteuerte Alkoholerzeugnisse zur Bevorratung von Schiffen und Luftfahrzeugen“ begleitet werden.
+
+Für das Erstellen des Entwurfs des zusammengefassten elektronischen Verwaltungsdokuments und der Ausfuhrmeldung gelten die §§ 29 und 33 entsprechend.
 
 ### § 35 — Beförderungen im Steuergebiet in Betriebe von Verwendern
 
@@ -598,7 +697,17 @@ Werden Alkoholerzeugnisse unter Steueraussetzung zu Begünstigten befördert, ha
 
 (7) Die Begleitpapiere nach den Absätzen 1 und 4 sind nicht erforderlich, soweit Alkoholerzeugnisse, die mit den in § 54 Absatz 1 und 2 genannten Vergällungsmitteln vergällt worden sind, befördert werden. Die Alkoholerzeugnisse gelten als in den Verwendungsbetrieb des Empfängers aufgenommen, sobald dieser daran Besitz erlangt hat.
 
+(8) Der Versender hat vor der Beförderung von in Absatz 7 genannten Alkoholerzeugnissen ein Handelspapier in zweifacher Ausführung auszufertigen, aus dem der Versender, der Empfänger und die Art und die Menge der Alkoholerzeugnisse hervorgehen. Das Handelspapier ist vom Versender wie folgt zu kennzeichnen:
+
+„Diese Alkoholerzeugnisse sind vergällt. Eine Entgällung oder Verwendung zu Trinkzwecken oder zur Herstellung alkoholhaltiger Getränke sowie der unerlaubte Handel haben straf- und steuerrechtliche Folgen.“
+
+Der Versender hat eine Ausfertigung des Handelspapiers zu seinen Aufzeichnungen zu nehmen. Werden die Alkoholerzeugnisse in Fertigpackungen mit einer Nennfüllmenge von 0,5 bis 10 Liter vom Versender abgegeben, hat er auch auf diesen die Kennzeichnung nach Satz 2 vor der Beförderung anzubringen. Der Beförderer der Alkoholerzeugnisse hat während der Beförderung eine Ausfertigung des Handelspapiers mitzuführen. Der Empfänger der Alkoholerzeugnisse hat eine Ausfertigung des Handelspapiers zu seinen Aufzeichnungen zu nehmen, es sei denn, die gewerbliche Verwendung ist nach § 57 allgemein erlaubt.
+
 (9) Die nach den Absätzen 1 und 4 vorgesehenen Begleitpapiere sind nicht erforderlich, wenn unvergällte Alkoholerzeugnisse aus einem Steuerlager unter Steueraussetzung zu Apotheken befördert werden. Der Versender hat vor der Beförderung der Alkoholerzeugnisse ein Handelspapier in dreifacher Ausführung auszufertigen, aus dem der Versender, der Empfänger und die Art und die Menge der Alkoholerzeugnisse hervorgehen. Das Handelspapier ist vom Versender wie folgt zu kennzeichnen:
+
+„Unversteuerte Alkoholerzeugnisse “.
+
+Der Versender hat eine Ausfertigung des Handelspapiers zu seinen Aufzeichnungen zu nehmen und dem für die Apotheke zuständigen Hauptzollamt die Beförderung durch unverzügliche Übersendung eines Exemplars des Handelspapiers anzuzeigen. Das für den Steuerlagerinhaber zuständige Hauptzollamt kann zulassen, dass die Lieferungen eines Monats zusammengefasst angezeigt werden. Der Beförderer der Alkoholerzeugnisse hat während der Beförderung eine Ausfertigung des Handelspapiers mitzuführen. Der Empfänger der Alkoholerzeugnisse hat eine Ausfertigung des Handelspapiers zu seinen Aufzeichnungen zu nehmen.
 
 ### § 36 — Beginn einer Beförderung im Ausfallverfahren
 
@@ -714,6 +823,8 @@ Alkoholerzeugnisse aus Drittländern oder Drittgebieten sind in den Fällen der 
 
 2. eine Darstellung der Buchführung über den Empfang und den Verbleib der Alkoholerzeugnisse.
 
+Die Sätze 1 und 2 gelten auch für das Verbringen oder Verbringenlassen von Alkoholerzeugnissen in das Steuergebiet, wenn diese nach § 24 Absatz 1 Satz 3 des Gesetzes außerhalb des Steuergebiets in Empfang genommen wurden.
+
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 Satz 2 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (3) Das Hauptzollamt erteilt schriftlich oder elektronisch unter Widerrufsvorbehalt die Erlaubnis als zertifizierter Empfänger für die beantragten Empfangsorte. Mit der Erlaubnis wird für den zertifizierten Empfänger eine Verbrauchsteuernummer vergeben. Vor der Erteilung der Erlaubnis ist eine Sicherheit nach § 24a Absatz 3 des Gesetzes für die entstehende Steuer zu leisten. § 7 Satz 2 und § 41 gelten entsprechend. Die Erlaubnis kann mit Nebenbestimmungen nach § 120 der Abgabenordnung versehen werden.
@@ -727,6 +838,8 @@ Alkoholerzeugnisse aus Drittländern oder Drittgebieten sind in den Fällen der 
 2. die anfallende Sicherheit nach § 24a Absatz 3 des Gesetzes geleistet hat und
 
 3. an dem Verfahren nach § 48b, auch in Verbindung mit § 28, teilnimmt.
+
+Absatz 3 Satz 2 und 4 gilt entsprechend. Beabsichtigt der Erlaubnisinhaber einen weiteren Empfangsort als zertifizierter Empfänger zu betreiben, gilt Absatz 4 entsprechend.
 
 (6) Der zertifizierte Empfänger hat ein Belegheft sowie Aufzeichnungen über die im Rahmen einer Lieferung zu gewerblichen Zwecken empfangenen Alkoholerzeugnisse zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Der Empfang der Alkoholerzeugnisse ist vom zertifizierten Empfänger unverzüglich aufzuzeichnen.
 
@@ -756,6 +869,8 @@ Alkoholerzeugnisse aus Drittländern oder Drittgebieten sind in den Fällen der 
 
 2. an dem Verfahren nach § 48b, auch in Verbindung mit § 28, teilnimmt.
 
+Absatz 3 Satz 2 gilt entsprechend. Beabsichtigt der Erlaubnisinhaber zusätzlich zu den bewilligten Versandorten einen weiteren Versandort als zertifizierter Versender zu betreiben, gilt Absatz 4 entsprechend.
+
 (6) Der zertifizierte Versender hat ein Belegheft sowie Aufzeichnungen über die im Rahmen der Lieferung zu gewerblichen Zwecken in andere Mitgliedstaaten versandten Alkoholerzeugnisse zu führen. Das Hauptzollamt kann dazu Anordnungen treffen. Der Versand der Alkoholerzeugnisse ist vom zertifizierten Versender unverzüglich aufzuzeichnen.
 
 (7) Für die Überprüfung der Erlaubnis, die Änderung von Verhältnissen und das Erlöschen der Erlaubnis gelten die §§ 7a, 8 und 9 entsprechend.
@@ -778,6 +893,8 @@ Alkoholerzeugnisse aus Drittländern oder Drittgebieten sind in den Fällen der 
 
 2. in das Steuergebiet, wenn die Beförderung durch das Gebiet eines anderen Mitgliedstaats erfolgt,
 
+so hat der zertifizierte Versender dem Hauptzollamt vor Beginn der Beförderung unter Verwendung des EDV-gestützten Beförderungs- und Kontrollsystems den Entwurf des vereinfachten elektronischen Verwaltungsdokuments nach amtlich vorgeschriebenem Datensatz zu übermitteln.
+
 (2) Für die Überprüfung der Angaben im Entwurf des vereinfachten elektronischen Verwaltungsdokuments gilt § 29 Absatz 2 entsprechend.
 
 (3) Während der Beförderung ist der eindeutige Referenzcode vom Beförderer mitzuführen und auf Anfrage mitzuteilen. Dies gilt auch bei der Beförderung von Alkoholerzeugnissen aus anderen Mitgliedstaaten. In den Fällen des Absatzes 1 Nummer 2 ist ein Ausdruck des vereinfachten elektronischen Verwaltungsdokuments mitzuführen.
@@ -793,6 +910,8 @@ Alkoholerzeugnisse aus Drittländern oder Drittgebieten sind in den Fällen der 
 1. in einen Lieferort, der von demselben zertifizierten Empfänger in demselben Mitgliedstaat betrieben wird, oder
 
 2. in den Abgangsort.
+
+Die Änderung in den Abgangsort ist auch möglich, wenn der zertifizierte Empfänger die Übernahme der Alkoholerzeugnisse ablehnt.
 
 (2) Für die Änderung des Bestimmungsorts oder des Empfängers von Alkoholerzeugnissen gilt § 32 Absatz 2, 3 und 6 entsprechend.
 
@@ -840,6 +959,8 @@ Steht das EDV-gestützte Beförderungs- und Kontrollsystem nicht zur Verfügung 
 
 2. der Versandhändler die erforderliche Sicherheit nach § 25 Absatz 2 des Gesetzes geleistet hat.
 
+Für die Sicherheitsleistung gelten § 7 Satz 2 und § 41 entsprechend. Das Hauptzollamt kann auf die Sicherheitsleistung verzichten, wenn Steuerbelange dadurch nicht gefährdet werden.
+
 (3) Beauftragt der Versandhändler nach § 25 Absatz 2 des Gesetzes einen Steuervertreter, hat er diesen vor der ersten Lieferung mittels einer Anzeige nach amtlich vorgeschriebenem Vordruck bei dem für den Steuervertreter zuständigen Hauptzollamt zu benennen. Ein Antrag nach Absatz 1 ist in diesem Fall nicht erforderlich. Ist der Versandhändler bei Benennung des Steuervertreters bereits steuerlich in Erscheinung getreten, geht die Zuständigkeit auf das für den Steuervertreter zuständige Hauptzollamt über.
 
 (4) Der Steuervertreter bedarf für seine Tätigkeit für den Versandhändler einer Erlaubnis. Die Erlaubnis ist beim zuständigen Hauptzollamt nach amtlich vorgeschriebenem Vordruck zu beantragen. Auf Verlangen des Hauptzollamts hat der Steuervertreter weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen.
@@ -884,9 +1005,25 @@ Für Fälle vollständiger Zerstörung oder unwiederbringlichen Gesamt- oder Tei
 
 (1) Zur Vergällung von 100 Litern reinen Alkohols werden folgende Vergällungsmittel zugelassen:
 
-1. für alle Zwecke nach § 27 Absatz 1 Nummer 3 und 4 des Gesetzes: a)1,0 Liter Methylethylketon, bestehend aus 95 bis 96 Masseprozent Methylethylketon, 2,5 bis 3 Masseprozent Methylisopropylketon und 1,5 bis 2 Masseprozent Ethylisoamylketon (5-Methyl-3-heptanon),b)6,0 Kilogramm Schellack,c)2,0 Liter Toluol,d)2,0 Liter Cyclohexan; 1,0 Liter Methylethylketon, bestehend aus 95 bis 96 Masseprozent Methylethylketon, 2,5 bis 3 Masseprozent Methylisopropylketon und 1,5 bis 2 Masseprozent Ethylisoamylketon (5-Methyl-3-heptanon), 6,0 Kilogramm Schellack, 2,0 Liter Toluol, 2,0 Liter Cyclohexan;
+1. für alle Zwecke nach § 27 Absatz 1 Nummer 3 und 4 des Gesetzes:
 
-2. zur Herstellung von kosmetischen Mitteln oder Mitteln zur Geruchsverbesserung: a)0,5 Kilogramm Phthalsäurediethylester,b)0,5 Kilogramm Thymol,c)5,0 Kilogramm Isopropanol und 78,0 Gramm Tertiärbutanol,d)0,8 Gramm Denatoniumbenzoat und 78,0 Gramm Tertiärbutanol; 0,5 Kilogramm Phthalsäurediethylester, 0,5 Kilogramm Thymol, 5,0 Kilogramm Isopropanol und 78,0 Gramm Tertiärbutanol, 0,8 Gramm Denatoniumbenzoat und 78,0 Gramm Tertiärbutanol;
+a) 1,0 Liter Methylethylketon, bestehend aus 95 bis 96 Masseprozent Methylethylketon, 2,5 bis 3 Masseprozent Methylisopropylketon und 1,5 bis 2 Masseprozent Ethylisoamylketon (5-Methyl-3-heptanon),
+
+b) 6,0 Kilogramm Schellack,
+
+c) 2,0 Liter Toluol,
+
+d) 2,0 Liter Cyclohexan;
+
+2. zur Herstellung von kosmetischen Mitteln oder Mitteln zur Geruchsverbesserung:
+
+a) 0,5 Kilogramm Phthalsäurediethylester,
+
+b) 0,5 Kilogramm Thymol,
+
+c) 5,0 Kilogramm Isopropanol und 78,0 Gramm Tertiärbutanol,
+
+d) 0,8 Gramm Denatoniumbenzoat und 78,0 Gramm Tertiärbutanol;
 
 3. zur Herstellung von wissenschaftlichen Präparaten zu Lehrzwecken, für chemische Untersuchungen aller Art, zum Ansetzen von Chemikalien und Reagenzien für den eigenen Laborbedarf, zur Herstellung, Aufbewahrung und Sterilisation von medizinischem Nahtmaterial und zur Herstellung von Siegellack: 1,0 Liter Petrolether;
 
@@ -897,6 +1034,8 @@ Für Fälle vollständiger Zerstörung oder unwiederbringlichen Gesamt- oder Tei
 6. zur Herstellung von Ethyl-Tertiär-Butyl-Ether (ETBE): 0,085 Liter ETBE;
 
 7. zur Herstellung oder Verdünnung von Druckfarben: 2 Liter Ethylacetat und 0,1 Liter Isopropylacetat oder 0,1 Liter n-Propanol.
+
+Außersteuerrechtliche, insbesondere lebens- und arzneimittelrechtliche Vorschriften bleiben unberührt.
 
 (2) Auf Antrag des Verwenders kann das Hauptzollamt andere Vergällungsmittel zulassen, wenn die in Absatz 1 genannten Vergällungsmittel nach den Anforderungen des Verwenders im Einzelfall für die in § 27 Absatz 1 Nummer 3 und 4 des Gesetzes genannten Zwecke ungeeignet sind. Handelt es sich um Vergällungsmittel, die in anderen Mitgliedstaaten nachweislich allgemein zugelassen sind, erteilt das Hauptzollamt die Zulassung, wenn Gründe der Sicherung des Steueraufkommens oder des Gesundheitsschutzes dem nicht entgegenstehen. Die Zulassung ist zu widerrufen, wenn bekannt wird, dass das Vergällungsmittel aus Gründen der Sicherung des Steueraufkommens oder des Gesundheitsschutzes ungeeignet ist. Der Antragsteller hat dem Hauptzollamt auf Verlangen unentgeltlich Proben für Untersuchungszwecke zu überlassen.
 
@@ -932,6 +1071,8 @@ Alkoholerzeugnisse nach § 27 Absatz 2 Nummer 5 des Gesetzes aus einem anderen M
 
 2. eine Betriebserklärung über den genauen Zweck und die Art und Weise der Verwendung der Alkoholerzeugnisse.
 
+Arzneimittelhersteller haben außerdem ihre arzneimittelrechtliche Herstellungsberechtigung nachzuweisen. Die Erlaubnis zur steuerfreien Verwendung kann im Rahmen einer Erlaubnis als Steuerlagerinhaber erteilt werden, wenn mit dem Antrag die Unterlagen nach Satz 2 Nummer 1 und 2 vorgelegt werden.
+
 (2) Auf Verlangen des Hauptzollamts hat der Antragsteller weitere Angaben zu machen oder zusätzliche Unterlagen vorzulegen, wenn diese Angaben oder diese Unterlagen zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich erscheinen. Das Hauptzollamt kann auf Anforderungen nach Absatz 1 verzichten, wenn Steuerbelange dadurch nicht beeinträchtigt werden.
 
 (3) Als Lebensmittelaromen im Sinne des § 27 Absatz 1 Nummer 5 des Gesetzes gelten auch
@@ -939,6 +1080,8 @@ Alkoholerzeugnisse nach § 27 Absatz 2 Nummer 5 des Gesetzes aus einem anderen M
 1. zum Verzehr nicht geeignete Zubereitungen und Grundstoffe und
 
 2. Alkohole zu Trinkzwecken, die in einem zugelassenen Verfahren unter amtlicher Aufsicht für Trinkzwecke unbrauchbar gemacht worden sind,
+
+die nachweislich dazu bestimmt sind, unter geringer Dosierung zur Herstellung und Aromatisierung nicht alkoholischer Getränke und anderer Lebensmittel gewerblich eingesetzt zu werden.
 
 > (+++ § 58: zur Anwendung vgl. § 57 +++)
 
@@ -1044,6 +1187,8 @@ Alkoholerzeugnisse nach § 27 Absatz 2 Nummer 5 des Gesetzes aus einem anderen M
 
 5. die Form der Weitervermarktung der Abfindungsalkohole.
 
+Das Hauptzollamt kann weitere Angaben vom Aufkäufer verlangen, wenn diese zur Sicherung des Steueraufkommens oder für die Steueraufsicht erforderlich sind. Der Aufkäufer ist verpflichtet, Aufzeichnungen über den aufgekauften Abfindungsalkohol unter Angabe des Verkäufers sowie über den Verbleib dieses Alkohols zu führen. Absatz 4 Satz 1 und 2 gilt entsprechend.
+
 (6) Die Personen nach Absatz 1 Satz 1, Absatz 2 oder Absatz 5 Satz 1 haben Änderungen der in der Anmeldung dargestellten Betriebsverhältnisse und die Einstellung der Tätigkeit dem zuständigen Hauptzollamt unverzüglich schriftlich anzuzeigen.
 
 (7) Das Hauptzollamt überprüft unbeschadet anlassbezogener Überprüfungsmaßnahmen regelmäßig, ob die Verpflichtungen aus Absatz 4, Absatz 5 Satz 3 und 4 und Absatz 6 eingehalten werden. Zudem überprüft es regelmäßig, ob der Erlaubnisinhaber die Bedingungen und Voraussetzungen für die Erlaubnis nach § 6 weiterhin erfüllt. Die regelmäßigen Überprüfungsmaßnahmen werden innerhalb von drei Jahren nach der letzten Überprüfungsmaßnahme oder der Neuerteilung durchgeführt.
@@ -1072,6 +1217,8 @@ Das Hauptzollamt kann von folgenden Waren, die der Alkoholsteuer unterliegen ode
 
 4. von den Umschließungen dieser Waren.
 
+Auf Verlangen des von der Probenentnahme Betroffenen ist eine Entnahmebestätigung auszustellen.
+
 ### § 68 — Gewerbliche Nutzung von Brenngeräten
 
 (1) Wer ein Brenngerät oder ein sonstiges zur Herstellung oder Reinigung von Alkohol geeignetes Gerät mit einem Raumgehalt von mehr als 2 Litern abgibt, hat dies dem Hauptzollamt anzuzeigen. Die schriftliche Anzeige hat spätestens bei der Abgabe der in Satz 1 genannten Geräte zu erfolgen. Die Anzeige hat den Namen und die Anschrift des Empfängers sowie die Art und den Raumgehalt des Gerätes zu enthalten.
@@ -1083,6 +1230,8 @@ Das Hauptzollamt kann von folgenden Waren, die der Alkoholsteuer unterliegen ode
 2. die Art und den Raumgehalt des Gerätes und
 
 3. den Aufstellungsort und Zweck, dem das Gerät dienen soll.
+
+Wird das Gerät an einem anderen Ort aufgestellt, so ist dies spätestens drei Werktage nach dem Ortswechsel dem Hauptzollamt anzuzeigen.
 
 (3) Soll ein Brenngerät außerhalb einer Abfindungs- oder Verschlussbrennerei zu Zwecken der Alkoholbe- und -verarbeitung verwendet werden, so ist dies dem Hauptzollamt spätestens drei Werktage vor dem beabsichtigten Betriebsbeginn anzuzeigen. Das Hauptzollamt kann die angemeldete Betriebszeit auf die zur Durchführung des Brandes angemessene und erforderliche Zeit beschränken.
 
@@ -1100,9 +1249,33 @@ An Gefäßen, die zur alkoholischen Gärung verwendet werden, dürfen keine Einr
 
 (1) Ordnungswidrig im Sinne des § 381 Absatz 1 Nummer 1 der Abgabenordnung handelt, wer vorsätzlich oder leichtfertig
 
-1. entgegen a)§ 8 Absatz 1 Satz 1, auch in Verbindung mit § 20 Absatz 4, oder entgegen § 8 Absatz 3 Satz 1 oder Absatz 4 Satz 1 oder 2, jeweils auch in Verbindung mit § 16 Absatz 6, § 17 Absatz 6, § 26 Absatz 3 Satz 4, § 48 Absatz 7, § 48a Absatz 7, § 50 Absatz 7 Satz 1 oder § 59 Absatz 4,b)§ 8 Absatz 5, auch in Verbindung mit § 16 Absatz 6, § 17 Absatz 6, § 20 Absatz 4, § 26 Absatz 3 Satz 4, § 48 Absatz 7, § 48a Absatz 7, § 50 Absatz 7 Satz 1 oder § 59 Absatz 4,c)§ 11 Absatz 1 Satz 1, auch in Verbindung mit § 61 Absatz 1 Satz 4, entgegen § 48 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, oder entgegen § 48a Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3,d)§ 11 Absatz 2 Satz 1, auch in Verbindung mit § 51 oder § 61 Absatz 1 Satz 4,e)§ 12 Absatz 1 Satz 4, auch in Verbindung mit § 61 Absatz 3 Satz 2,f)§ 36 Absatz 4 Satz 1, auch in Verbindung § 38 Absatz 4 oder § 48f, oderg)§ 42 Absatz 2 oder 3, § 59 Absatz 2 Satz 2, § 61 Absatz 2 Satz 2 oder § 65 Absatz 2 oder 6eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet, § 8 Absatz 1 Satz 1, auch in Verbindung mit § 20 Absatz 4, oder entgegen § 8 Absatz 3 Satz 1 oder Absatz 4 Satz 1 oder 2, jeweils auch in Verbindung mit § 16 Absatz 6, § 17 Absatz 6, § 26 Absatz 3 Satz 4, § 48 Absatz 7, § 48a Absatz 7, § 50 Absatz 7 Satz 1 oder § 59 Absatz 4, § 8 Absatz 5, auch in Verbindung mit § 16 Absatz 6, § 17 Absatz 6, § 20 Absatz 4, § 26 Absatz 3 Satz 4, § 48 Absatz 7, § 48a Absatz 7, § 50 Absatz 7 Satz 1 oder § 59 Absatz 4, § 11 Absatz 1 Satz 1, auch in Verbindung mit § 61 Absatz 1 Satz 4, entgegen § 48 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, oder entgegen § 48a Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, § 11 Absatz 2 Satz 1, auch in Verbindung mit § 51 oder § 61 Absatz 1 Satz 4, § 12 Absatz 1 Satz 4, auch in Verbindung mit § 61 Absatz 3 Satz 2, § 36 Absatz 4 Satz 1, auch in Verbindung § 38 Absatz 4 oder § 48f, oder § 42 Absatz 2 oder 3, § 59 Absatz 2 Satz 2, § 61 Absatz 2 Satz 2 oder § 65 Absatz 2 oder 6
+1. entgegen
 
-2. entgegen a)§ 10 Absatz 1 Satz 1, Absatz 2 Satz 1 oder 2 oder Absatz 3 Satz 1, auch in Verbindung mit § 60 Absatz 2 Satz 5, § 63 Absatz 1 Satz 2 oder Absatz 2 Satz 2,b)§ 13 Absatz 4 Satz 3, § 14 Absatz 3 Satz 1, § 16 Absatz 5 Satz 1 oder 4 oderc)§ 17 Absatz 5 Satz 1 oder 3, § 22 Absatz 1 Satz 1, § 48 Absatz 6 Satz 1 oder 3, § 48a Absatz 6 Satz 1 oder 3, § 60 Absatz 1 Satz 1 oder Absatz 2 Satz 1, § 61 Absatz 2 Satz 3 oder § 65 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 5,ein Belegheft, ein Lagerbuch, eine Aufzeichnung oder ein Verwendungsbuch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig führt, § 10 Absatz 1 Satz 1, Absatz 2 Satz 1 oder 2 oder Absatz 3 Satz 1, auch in Verbindung mit § 60 Absatz 2 Satz 5, § 63 Absatz 1 Satz 2 oder Absatz 2 Satz 2, § 13 Absatz 4 Satz 3, § 14 Absatz 3 Satz 1, § 16 Absatz 5 Satz 1 oder 4 oder § 17 Absatz 5 Satz 1 oder 3, § 22 Absatz 1 Satz 1, § 48 Absatz 6 Satz 1 oder 3, § 48a Absatz 6 Satz 1 oder 3, § 60 Absatz 1 Satz 1 oder Absatz 2 Satz 1, § 61 Absatz 2 Satz 3 oder § 65 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 5,
+a) § 8 Absatz 1 Satz 1, auch in Verbindung mit § 20 Absatz 4, oder entgegen § 8 Absatz 3 Satz 1 oder Absatz 4 Satz 1 oder 2, jeweils auch in Verbindung mit § 16 Absatz 6, § 17 Absatz 6, § 26 Absatz 3 Satz 4, § 48 Absatz 7, § 48a Absatz 7, § 50 Absatz 7 Satz 1 oder § 59 Absatz 4,
+
+b) § 8 Absatz 5, auch in Verbindung mit § 16 Absatz 6, § 17 Absatz 6, § 20 Absatz 4, § 26 Absatz 3 Satz 4, § 48 Absatz 7, § 48a Absatz 7, § 50 Absatz 7 Satz 1 oder § 59 Absatz 4,
+
+c) § 11 Absatz 1 Satz 1, auch in Verbindung mit § 61 Absatz 1 Satz 4, entgegen § 48 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3, oder entgegen § 48a Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 3,
+
+d) § 11 Absatz 2 Satz 1, auch in Verbindung mit § 51 oder § 61 Absatz 1 Satz 4,
+
+e) § 12 Absatz 1 Satz 4, auch in Verbindung mit § 61 Absatz 3 Satz 2,
+
+f) § 36 Absatz 4 Satz 1, auch in Verbindung § 38 Absatz 4 oder § 48f, oder
+
+g) § 42 Absatz 2 oder 3, § 59 Absatz 2 Satz 2, § 61 Absatz 2 Satz 2 oder § 65 Absatz 2 oder 6
+
+eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,
+
+2. entgegen
+
+a) § 10 Absatz 1 Satz 1, Absatz 2 Satz 1 oder 2 oder Absatz 3 Satz 1, auch in Verbindung mit § 60 Absatz 2 Satz 5, § 63 Absatz 1 Satz 2 oder Absatz 2 Satz 2,
+
+b) § 13 Absatz 4 Satz 3, § 14 Absatz 3 Satz 1, § 16 Absatz 5 Satz 1 oder 4 oder
+
+c) § 17 Absatz 5 Satz 1 oder 3, § 22 Absatz 1 Satz 1, § 48 Absatz 6 Satz 1 oder 3, § 48a Absatz 6 Satz 1 oder 3, § 60 Absatz 1 Satz 1 oder Absatz 2 Satz 1, § 61 Absatz 2 Satz 3 oder § 65 Absatz 4 Satz 1, auch in Verbindung mit Absatz 5 Satz 5,
+
+ein Belegheft, ein Lagerbuch, eine Aufzeichnung oder ein Verwendungsbuch nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig führt,
 
 3. entgegen § 12 Absatz 1 Satz 1 oder 2 oder Absatz 2 Satz 2, § 62 Absatz 2 oder § 65 Absatz 1 Satz 1 oder Absatz 5 Satz 1 eine Anmeldung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig abgibt,
 

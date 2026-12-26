@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Abschnitt: Vollstreckbarerklärung von
-gerichtlichen Entscheidungen, Vergleichen und öffentlichen Urkunden
+## Erster Abschnitt: Vollstreckbarerklärung von gerichtlichen Entscheidungen, Vergleichen und öffentlichen Urkunden
 
 ### § 1
 
@@ -49,14 +48,15 @@ Hängt die Vollstreckung nach dem Inhalt der gerichtlichen Entscheidung, des ger
 
 2. falls die Beschwerde eingelegt worden ist, nach Beendigung dieses Verfahrens
 
+entstanden sind.
+
 ### § 6
 
 (1) Aus den für vollstreckbar erklärten Schuldtiteln findet die Zwangsvollstreckung statt, sofern die Entscheidung über die Vollstreckbarkeit rechtskräftig oder für vorläufig vollstreckbar erklärt ist.
 
 (2) Im Falle des § 3 Abs. 1 gelten für die Zwangsvollstreckung §§ 928, 930 bis 932 der Zivilprozeßordnung sowie § 99 Abs. 2 und § 106 Abs. 3 des Gesetzes über Rechte an Luftfahrzeugen vom 26. Februar 1959 (Bundesgesetzbl. I S. 57) über die Vollziehung eines Arrestes entsprechend. Soll eine Sicherungshypothek eingetragen werden, so ist der um 20 vom Hundert erhöhte Betrag der Forderung als der Höchstbetrag zu bezeichnen, für den das Grundstück oder die Berechtigung haftet. Das gleiche gilt für den Höchstbetrag des Pfandrechts oder des Registerpfandrechts, das in das Schiffsregister, in das Schiffsbauregister oder in das Register für Pfandrechte an Luftfahrzeugen eingetragen werden soll.
 
-## Zweiter Abschnitt: Aufhebung oder Abänderung der
-Vollstreckbarerklärung
+## Zweiter Abschnitt: Aufhebung oder Abänderung der Vollstreckbarerklärung
 
 ### § 7
 
@@ -70,8 +70,7 @@ Vollstreckbarerklärung
 
 Wird die Vollstreckbarerklärung einer noch nicht rechtskräftigen Entscheidung eines österreichischen Gerichts, hinsichtlich deren die Exekution zur Sicherstellung für zulässig erklärt worden war, nach § 7 aufgehoben oder abgeändert, so ist der Gläubiger zum Ersatz des Schadens verpflichtet, der dem Schuldner durch die Vollstreckung der für vollstreckbar erklärten gerichtlichen Entscheidung oder durch eine zur Abwendung der Vollstreckung gemachte Leistung entstanden ist.
 
-## Dritter Abschnitt: Besondere Vorschriften für
-deutsche gerichtliche Entscheidungen
+## Dritter Abschnitt: Besondere Vorschriften für deutsche gerichtliche Entscheidungen
 
 ### § 9
 

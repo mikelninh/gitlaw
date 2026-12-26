@@ -1,5 +1,4 @@
-# Fünfte Durchführungsverordnung zum Bereinigungsgesetz für deutsche
-Auslandsbonds (Verwaltungsabgabe und Vorschußverpflichtung der Aussteller)
+# Fünfte Durchführungsverordnung zum Bereinigungsgesetz für deutsche Auslandsbonds (Verwaltungsabgabe und Vorschußverpflichtung der Aussteller)
 
 **Abkürzung:** AuslWBGDV 5
 **Ausfertigungsdatum:** 1953-07-28
@@ -26,6 +25,27 @@ b) der Stücke, die sich nach den Unterlagen der Konversionskasse für deutsche 
 c) der Stücke, die sich nach den Unterlagen der Deutschen Golddiskontbank (Treuhandverwaltung) am 8. Mai 1945 im Eigenbesitz der Deutschen Golddiskontbank befanden;
 
 d) der Stücke, die durch Sammelanerkennung (§§ 13, 55 bis 58 des Gesetzes) anerkannt worden sind.
+
+(3) Der nach Absatz 2 errechnete Nennbetrag ist vorbehaltlich des Satzes 2 nach folgenden Sätzen in Deutsche Mark umzurechnen:
+
+| 100 hfl. | = | 110,60 DM |
+| --- | --- | --- |
+| 100 ffrs. | = | 1,20 DM |
+| 100 Lire | = | 0,60 DM |
+| 100 skr. | = | 81,20 DM |
+| 100 sfrs. | = | 96,- DM |
+| 1 Pfund | = | 11,80 DM |
+| 1 $ | = | 4,20 DM. |
+
+Für Auslandsbonds, die eine auf Goldbasis beruhende oder mit Goldklausel versehene Schuld verbriefen, sind folgende Umrechnungssätze anzuwenden:
+
+| 100 bfrs. | = | 11,60 DM |
+| --- | --- | --- |
+| 100 hfl. | = | 168,80 DM |
+| 100 ffrs. | = | 16,40 DM |
+| 100 Lire | = | 22,20 DM |
+| 100 skr. | = | 112,60 DM |
+| 1 Pfund | = | 20,40 DM. |
 
 (4)
 

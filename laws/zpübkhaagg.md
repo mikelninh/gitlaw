@@ -6,6 +6,8 @@
 
 ---
 
+## Zustellungsanträge und Rechtshilfeersuchen: (Art 1 bis 16 des Übereinkommens)
+
 ### § 1
 
 Für die Entgegennahme von Zustellungsanträgen (Artikel 1 Abs. 1 des Übereinkommens) oder von Rechtshilfeersuchen (Artikel 8, Artikel 9 Abs. 1), die von einem ausländischen Konsul innerhalb der Bundesrepublik Deutschland übermittelt werden, ist der Präsident des Landgerichts zuständig, in dessen Bezirk die Zustellung bewirkt oder das Rechtshilfeersuchen erledigt werden soll. An die Stelle des Präsidenten des Landgerichts tritt der Präsident des Amtsgerichts, wenn der Zustellungsantrag oder das Rechtshilfeersuchen in dem Bezirk des Amtsgerichts erledigt werden soll, das seiner Dienstaufsicht untersteht.
@@ -19,6 +21,8 @@ Für die Entgegennahme von Zustellungsanträgen (Artikel 1 Abs. 1 des Übereinko
 ### § 3
 
 (weggefallen)
+
+## Vollstreckbarerklärung von Kostenentscheidungen: (Art 18 und 19 des Übereinkommens)
 
 ### § 4
 

@@ -1,5 +1,4 @@
-# Verordnung über die Übertragung der Ermächtigung zum Erlaß von
-Strompolizeiverordnungen nach dem Bundeswasserstraßengesetz
+# Verordnung über die Übertragung der Ermächtigung zum Erlaß von Strompolizeiverordnungen nach dem Bundeswasserstraßengesetz
 
 **Abkürzung:** WaStrGPolVErmV
 **Ausfertigungsdatum:** 1969-04-15
@@ -20,3 +19,5 @@ Der Generaldirektion Wasserstraßen und Schifffahrt wird die Ermächtigung über
 Diese Verordnung tritt am Tage nach ihrer Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr

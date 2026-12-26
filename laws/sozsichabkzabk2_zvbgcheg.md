@@ -1,8 +1,4 @@
-# Gesetz zu dem Zweiten Zusatzabkommen vom 2. März 1989 zum Abkommen vom
-25. Februar 1964 zwischen der Bundesrepublik Deutschland und der
-Schweizerischen Eidgenossenschaft über Soziale Sicherheit und der
-Zusatzvereinbarung vom 2. März 1989 zur Vereinbarung vom 25. August 1978 zur
-Durchführung des Abkommens
+# Gesetz zu dem Zweiten Zusatzabkommen vom 2. März 1989 zum Abkommen vom 25. Februar 1964 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über Soziale Sicherheit und der Zusatzvereinbarung vom 2. März 1989 zur Vereinbarung vom 25. August 1978 zur Durchführung des Abkommens
 
 **Abkürzung:** SozSichAbkZAbk2/ZVbgCHEG
 **Ausfertigungsdatum:** 1989-11-21
@@ -21,6 +17,8 @@ Den folgenden, in Bern am 2. März 1989 unterzeichneten zwischenstaatlichen Übe
 1. dem Zweiten Zusatzabkommen zum Abkommen vom 25. Februar 1964 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über Soziale Sicherheit (BGBl. 1965 II S. 1293), in der durch das Abkommen vom 20. Oktober 1982 zwischen der Bundesrepublik Deutschland und der Schweizerischen Eidgenossenschaft über Arbeitslosenversicherung (BGBl. 1983 II S. 578) geänderten Fassung,
 
 2. der Zusatzvereinbarung zur Vereinbarung vom 25. August 1978 zur Durchführung des Abkommens (BGBl. 1980 II S. 790).
+
+Das Zweite Zusatzabkommen und die Zusatzvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

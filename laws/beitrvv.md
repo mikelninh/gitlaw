@@ -10,8 +10,7 @@
 
 Auf Grund der §§ 28n und 28p Abs. 9 des Vierten Buches Sozialgesetzbuch - Gemeinsame Vorschriften für die Sozialversicherung - in der Fassung der Bekanntmachung vom 23. Januar 2006 (BGBl. I S. 86, 466), in Verbindung mit § 1 des Zuständigkeitsanpassungsgesetzes vom 16. August 2002 (BGBl. I S. 3165) und dem Organisationserlass vom 22. November 2005 (BGBl. I S. 3197), verordnet das Bundesministerium für Arbeit und Soziales:
 
-## Erster Abschnitt: Berechnung des
-Gesamtsozialversicherungsbeitrages und der Beitragsbemessungsgrenzen
+## Erster Abschnitt: Berechnung des Gesamtsozialversicherungsbeitrages und der Beitragsbemessungsgrenzen
 
 ### § 1 — Berechnungsgrundsätze
 
@@ -47,12 +46,13 @@ Gesamtsozialversicherungsbeitrages und der Beitragsbemessungsgrenzen
 
 2. Trägern der Rentenversicherung und der Bundesagentur für Arbeit am Tag der Fälligkeit in Einnahme zu buchen.
 
+Ist eine Krankenkasse der Arbeitgeber, ist der für die Pflegekasse bestimmte Anteil am Gesamtsozialversicherungsbeitrag auf dem entsprechenden Sachbuchkonto der Pflegekasse zu buchen.
+
 ### § 4 — Reihenfolge der Tilgung
 
 Schuldet der Arbeitgeber oder ein sonstiger Zahlungspflichtiger Auslagen der Einzugsstelle, Gebühren, insbesondere Mahn- und Vollstreckungsgebühren sowie wie Gebühren zu behandelnde Entgelte für Rücklastschriften, Gesamtsozialversicherungsbeiträge zuzüglich der Zusatzbeiträge nach § 242 des Fünften Buches Sozialgesetzbuch, Säumniszuschläge, Zinsen, Geldbußen oder Zwangsgelder, kann er bei der Zahlung bestimmen, welche Schuld getilgt werden soll; der Arbeitgeber kann hinsichtlich der Beiträge bestimmen, dass vorrangig die Arbeitnehmeranteile getilgt werden sollen. Trifft der Arbeitgeber keine Bestimmung, werden die Schulden in der genannten Reihenfolge getilgt. Innerhalb der gleichen Schuldenart werden die einzelnen Schulden nach ihrer Fälligkeit, bei gleichzeitiger Fälligkeit anteilmäßig getilgt.
 
-## Dritter Abschnitt: Weiterleitung und Abrechnung durch die
-Einzugsstelle
+## Dritter Abschnitt: Weiterleitung und Abrechnung durch die Einzugsstelle
 
 ### § 5 — Weiterleitung
 
@@ -63,6 +63,8 @@ Einzugsstelle
 2. die Beiträge am Tag der Gutschrift auf ihrem Konto an die Träger der Rentenversicherung, Pflegeversicherung, den Gesundheitsfonds und die Bundesagentur für Arbeit durch Überweisung weiterzuleiten,
 
 3. die Buchungen auf ihrem Konto bei dem Geldinstitut elektronisch so abzufragen, dass die dort gutgeschriebenen Beiträge taggleich vor Bankannahmeschluss weitergeleitet werden können.
+
+Werden die Beiträge vom Arbeitgeber im Wege des Lastschriftverfahrens eingezogen oder durch Scheck gezahlt, sind die Beiträge am Tag der Wertstellung auf dem Konto der Einzugsstelle in die Beiträge nach Satz 2 Nr. 3 einzubeziehen. Einzugsstellen mit dezentralem Beitragseinzug leiten die Beiträge zentral weiter; als Tag der Gutschrift im Sinne des Satzes 2 gilt der Tag der Gutschrift bei der Nebenstelle, als Tag der Wertstellung im Sinne des Satzes 3 gilt der Tag der Wertstellung bei der Nebenstelle. Ergibt sich am Monatsende eine Unter- oder Überzahlung, ist diese innerhalb einer Woche auszugleichen. Die Einzugsstelle kann mit den Zahlungsempfängern ein Verfahren über die Avise zu erwartender Zahlungen vereinbaren.
 
 (2) Die Einzugsstelle hat für die Weiterleitung der Beiträge zur sozialen Pflegeversicherung ein von Absatz 1 Satz 1 abweichendes Verfahren anzuwenden, wenn es für die Pflegekasse wirtschaftlicher als das Überweisungsverfahren ist.
 
@@ -138,6 +140,8 @@ Einzugsstelle
 
 19. Wertguthaben aus flexibler Arbeitszeit bis zum 31. Dezember 2009, für die noch Beiträge zur gesetzlichen Unfallversicherung zu entrichten sind.
 
+Bestehen die Entgeltunterlagen aus mehreren Teilen, sind diese Teile durch ein betriebliches Ordnungsmerkmal zu verbinden. Die Angaben nach Satz 1 Nr. 10 bis 15 und 18 sind für jeden Entgeltabrechnungszeitraum erforderlich. Die Beträge nach Satz 1 Nr. 11 und 12 sind für die Meldungen zu summieren. Berichtigungen zu den Angaben nach Satz 1 Nr. 10 bis 15 und 18 oder Stornierungen sind besonders kenntlich zu machen. Die Angaben nach Satz 1 Nr. 8, 9 und 14 können verschlüsselt werden.
+
 (2) Folgende Unterlagen sind in elektronischer Form zu den Entgeltunterlagen zu nehmen:
 
 1. Unterlagen, aus denen die nach Absatz 1 Satz 1 Nr. 3, 9 und 17 erforderlichen Angaben ersichtlich sind,
@@ -151,6 +155,8 @@ Einzugsstelle
 4. die Erklärung des geringfügig Beschäftigten gegenüber dem Arbeitgeber, dass auf Versicherungsfreiheit in der Rentenversicherung verzichtet wird,
 
 4a. der Antrag auf Befreiung von der Versicherungspflicht nach § 6 Absatz 1b des Sechsten Buches Sozialgesetzbuch, auf dem der Tag des Eingangs beim Arbeitgeber dokumentiert ist,
+
+4b. der Antrag auf Aufhebung der Befreiung von der Versicherungspflicht nach § 6 Absatz 6 des Sechsten Buches Sozialgesetzbuch, auf dem der Tag des Eingangs beim Arbeitgeber dokumentiert ist,
 
 5. (weggefallen)
 
@@ -190,6 +196,8 @@ Einzugsstelle
 
 20. die Zustimmung des Beschäftigten zum Zeitpunkt des Eintritts der Versicherungspflicht aufgrund Beschäftigung nach § 127 Absatz 1 Satz 1 Nummer 2 und Satz 2 des Vierten Buches Sozialgesetzbuch.
 
+In den Fällen des § 126 des Vierten Buches Sozialgesetzbuch kann weiterhin eine Prüfung von schriftlichen Unterlagen erfolgen.
+
 (3) Die in Absatz 2 genannten Entgeltunterlagen, soweit sie nicht elektronisch aus der Abrechnung des Arbeitgebers entnommen werden können, sind dem Arbeitgeber von den zuständigen Stellen oder dem Beschäftigten in elektronischer Form zur Verfügung zu stellen. Bis zum 31. Dezember 2026 kann sich der Arbeitgeber von der Führung elektronischer Unterlagen auf Antrag bei dem für ihn zuständigen Prüfdienst der Deutschen Rentenversicherung nach § 28p des Vierten Buches Sozialgesetzbuch befreien lassen.
 
 ### § 9 — Beitragsabrechnung
@@ -220,6 +228,8 @@ Einzugsstelle
 
 10. den Parametern zur Berechnung der voraussichtlichen Höhe der Beitragsschuld.
 
+Die Beträge nach Satz 1 Nummer 7 sind zu summieren und die hierauf entfallenden Beiträge zur Kranken-, Pflege- und Rentenversicherung anzugeben; die Beträge nach Satz 1 Nummer 6 sind nach Beitragsgruppen zu summieren; die Beträge nach Satz 1 Nummer 6a sind nach Gefahrtarifstellen zu summieren; aus den Einzelsummen ist die Gesamtsumme aller Beiträge zu bilden. Berichtigungen oder Stornierungen sind besonders zu kennzeichnen.
+
 (2) Im Beitragsnachweis nach Absatz 1 sind Beschäftigte mit den Angaben nach Absatz 1 Satz 1 Nr. 1 und dem erzielten Arbeitsentgelt nach § 14 des Vierten Buches Sozialgesetzbuch gesondert zu erfassen, für die Beiträge nicht oder nach den Vorschriften des Übergangsbereichs (§ 20 Abs. 2 des Vierten Buches Sozialgesetzbuch) gezahlt werden. Sind Beitragsnachweise für mehrere Einzugsstellen zu erstellen, hat die Erfassung nach Satz 1 gesondert zu erfolgen.
 
 (3) Berechnet die Einzugsstelle die Beiträge, hat ihr der Arbeitgeber die für die Berechnung der Beiträge notwendigen Angaben mitzuteilen.
@@ -249,6 +259,8 @@ Der Spitzenverband Bund der Krankenkassen, die Deutsche Rentenversicherung Bund,
 3. die Sicherung der ordnungsgemäßen Programmanwendung und
 
 4. die Organisation der manuellen Vor- oder Nachbehandlung von Daten.
+
+Änderungen des Abrechnungsverfahrens sind in der Dokumentation so zu vermerken, dass die zeitliche Abgrenzung einzelner Verfahrensversionen ersichtlich ist.
 
 (5) (weggefallen)
 
@@ -288,7 +300,11 @@ Die Vorschriften dieses Abschnitts finden für die Prüfung der Entrichtung der 
 
 4. das Datum der geplanten nächsten Prüfung,
 
-5. Angaben für besondere Behandlung:5.1Verlangen der zu prüfenden Stelle nach einem besonderen Prüfrhythmus,5.2Verlangen der Einzugsstellen nach alsbaldiger Prüfung und den Grund dafür, Verlangen der zu prüfenden Stelle nach einem besonderen Prüfrhythmus, Verlangen der Einzugsstellen nach alsbaldiger Prüfung und den Grund dafür,
+5. Angaben für besondere Behandlung:
+
+5.1 Verlangen der zu prüfenden Stelle nach einem besonderen Prüfrhythmus,
+
+5.2 Verlangen der Einzugsstellen nach alsbaldiger Prüfung und den Grund dafür,
 
 6. die Bezeichnung der für Meldungen und Beitragsnachweise verwendeten EDV-Programme oder Ausfüllhilfen,
 
@@ -310,7 +326,19 @@ Die Vorschriften dieses Abschnitts finden für die Prüfung der Entrichtung der 
 
 14. den Inhalt der Bescheide nach § 28p Abs. 1 Satz 5 und Absatz 1a Satz 5 des Vierten Buches Sozialgesetzbuch und der Mitteilung an den Unfallversicherungsträger über die Prüfung nach § 166 Abs. 2 des Siebten Buches Sozialgesetzbuch,
 
-15. aus den Mitteilungen der Behörden der Zollverwaltung über Prüfungen nach § 2 des Schwarzarbeitsbekämpfungsgesetzes:1.Datum und Aufbewahrungsort der Mitteilung,2.Name der meldenden Stelle,3.aus dem Inhalt der Mitteilung:3.1Meldepflichtverletzung (§ 28a des Vierten Buches Sozialgesetzbuch),3.2fehlende Entgeltunterlagen,3.3Verdacht der prüfenden Stelle auf Beitragshinterziehung, Verstöße gegen das Arbeitnehmer-Entsendegesetz, Datum und Aufbewahrungsort der Mitteilung, Name der meldenden Stelle, aus dem Inhalt der Mitteilung:3.1Meldepflichtverletzung (§ 28a des Vierten Buches Sozialgesetzbuch),3.2fehlende Entgeltunterlagen,3.3Verdacht der prüfenden Stelle auf Beitragshinterziehung, Verstöße gegen das Arbeitnehmer-Entsendegesetz, Meldepflichtverletzung (§ 28a des Vierten Buches Sozialgesetzbuch), fehlende Entgeltunterlagen, Verdacht der prüfenden Stelle auf Beitragshinterziehung, Verstöße gegen das Arbeitnehmer-Entsendegesetz,
+15. aus den Mitteilungen der Behörden der Zollverwaltung über Prüfungen nach § 2 des Schwarzarbeitsbekämpfungsgesetzes:
+
+1. Datum und Aufbewahrungsort der Mitteilung,
+
+2. Name der meldenden Stelle,
+
+3. aus dem Inhalt der Mitteilung:
+
+3.1 Meldepflichtverletzung (§ 28a des Vierten Buches Sozialgesetzbuch),
+
+3.2 fehlende Entgeltunterlagen,
+
+3.3 Verdacht der prüfenden Stelle auf Beitragshinterziehung, Verstöße gegen das Arbeitnehmer-Entsendegesetz,
 
 16. Informationen über gegen frühere Bescheide eingelegte Rechtsbehelfe und Rechtsmittel sowie über sozialgerichtliche Verfahren,
 

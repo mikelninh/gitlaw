@@ -25,7 +25,19 @@ Im Verfahren zur Beauftragung einer Flugsicherungsorganisation gemäß § 31f Ab
 
 4. das Ergebnis einer durch die Flugsicherungsorganisation durchgeführten Konsultation der Vertreter der Luftraumnutzer zur geplanten Erbringung von Flugsicherungsdiensten und
 
-5. soweit keine Personenidentität zwischen Flugplatzunternehmer und Flugsicherungsorganisation besteht, einen Vertrag mit dem Flugplatzunternehmer, der Regelungen enthält über a)Art und Umfang der zu erbringenden Flugsicherungsdienste,b)die Vergütung von zu erbringenden Flugsicherungsdiensten, soweit sie in der Art und im Umfang durch das Bundesaufsichtsamt für Flugsicherung nicht als notwendig anerkannt wurden oder die konkreten Kosten nicht durch das Bundesaufsichtsamt für Flugsicherung als notwendig anerkannt werden,c)die Vergütung von zu erbringenden Flugsicherungsdiensten, insbesondere in den Fällen, in denen die Differenz zwischen Einnahmen aus Gebühren und festgestellten Kosten nicht oder nicht vollständig durch finanzielle Mittel des Bundes ausgeglichen wird,d)die Rechnungslegung durch den Flugplatzunternehmer, insbesondere zur Einzugsermächtigung und zum Tätigwerden des Flugplatzunternehmers für die Flugsicherungsorganisation hinsichtlich der konkreten Rechnungsstellung mittels Kostenentscheidung von Flugsicherungsgebühren im Einzelfall,e)die Weitergabe sämtlicher notwendiger Unterlagen des Flugplatzunternehmers für die Unterstützung der Erbringung des jeweils notwendigen Flugsicherungsdienstes durch die beauftragte Flugsicherungsorganisation an das Bundesaufsichtsamt für Flugsicherung undf)die Weiterleitung von Gebührenanteilen, die sich auf Kosten nach § 4 Absatz 3 Nummer 6 und 7 beziehen. Art und Umfang der zu erbringenden Flugsicherungsdienste, die Vergütung von zu erbringenden Flugsicherungsdiensten, soweit sie in der Art und im Umfang durch das Bundesaufsichtsamt für Flugsicherung nicht als notwendig anerkannt wurden oder die konkreten Kosten nicht durch das Bundesaufsichtsamt für Flugsicherung als notwendig anerkannt werden, die Vergütung von zu erbringenden Flugsicherungsdiensten, insbesondere in den Fällen, in denen die Differenz zwischen Einnahmen aus Gebühren und festgestellten Kosten nicht oder nicht vollständig durch finanzielle Mittel des Bundes ausgeglichen wird, die Rechnungslegung durch den Flugplatzunternehmer, insbesondere zur Einzugsermächtigung und zum Tätigwerden des Flugplatzunternehmers für die Flugsicherungsorganisation hinsichtlich der konkreten Rechnungsstellung mittels Kostenentscheidung von Flugsicherungsgebühren im Einzelfall, die Weitergabe sämtlicher notwendiger Unterlagen des Flugplatzunternehmers für die Unterstützung der Erbringung des jeweils notwendigen Flugsicherungsdienstes durch die beauftragte Flugsicherungsorganisation an das Bundesaufsichtsamt für Flugsicherung und die Weiterleitung von Gebührenanteilen, die sich auf Kosten nach § 4 Absatz 3 Nummer 6 und 7 beziehen.
+5. soweit keine Personenidentität zwischen Flugplatzunternehmer und Flugsicherungsorganisation besteht, einen Vertrag mit dem Flugplatzunternehmer, der Regelungen enthält über
+
+a) Art und Umfang der zu erbringenden Flugsicherungsdienste,
+
+b) die Vergütung von zu erbringenden Flugsicherungsdiensten, soweit sie in der Art und im Umfang durch das Bundesaufsichtsamt für Flugsicherung nicht als notwendig anerkannt wurden oder die konkreten Kosten nicht durch das Bundesaufsichtsamt für Flugsicherung als notwendig anerkannt werden,
+
+c) die Vergütung von zu erbringenden Flugsicherungsdiensten, insbesondere in den Fällen, in denen die Differenz zwischen Einnahmen aus Gebühren und festgestellten Kosten nicht oder nicht vollständig durch finanzielle Mittel des Bundes ausgeglichen wird,
+
+d) die Rechnungslegung durch den Flugplatzunternehmer, insbesondere zur Einzugsermächtigung und zum Tätigwerden des Flugplatzunternehmers für die Flugsicherungsorganisation hinsichtlich der konkreten Rechnungsstellung mittels Kostenentscheidung von Flugsicherungsgebühren im Einzelfall,
+
+e) die Weitergabe sämtlicher notwendiger Unterlagen des Flugplatzunternehmers für die Unterstützung der Erbringung des jeweils notwendigen Flugsicherungsdienstes durch die beauftragte Flugsicherungsorganisation an das Bundesaufsichtsamt für Flugsicherung und
+
+f) die Weiterleitung von Gebührenanteilen, die sich auf Kosten nach § 4 Absatz 3 Nummer 6 und 7 beziehen.
 
 ### § 3 — Wirtschaftlichkeit eines Angebotes zur Erbringung von Flugsicherungsdiensten
 
@@ -178,6 +190,14 @@ Im Verfahren zur Beauftragung einer Flugsicherungsorganisation gemäß § 31f Ab
 4. die Kennzeichnung bereits erfolgter Zahlung vor Ort sowie Modalitäten der Zahlung, insbesondere die zugrundeliegende Kostenentscheidung, und
 
 5. gegebenenfalls die Umsatzsteuerbefreiung des Luftraumnutzers.
+
+Außer in den Fällen des Absatzes 1 sind zudem zu übermitteln:
+
+1. der Name des Betreibers des Luftfahrzeugs zum Zeitpunkt der Durchführung des Fluges einschließlich der Anschrift,
+
+2. wenn der Luftfahrzeugbetreiber nicht bekannt ist, der Name des Eigentümers des Luftfahrzeugs einschließlich seiner Adresse und
+
+3. die Rechnungsanschrift, wenn sie von der Anschrift nach den Nummern 1 oder 2 abweicht.
 
 (7) Die Flugsicherungsorganisation kann auf die Geltendmachung von Gebühren in geringer Höhe ganz oder teilweise verzichten.
 

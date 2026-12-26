@@ -52,6 +52,8 @@ Der Vorbereitungsdienst für den gehobenen technischen Verwaltungsdienst in der 
 
 3. einer Beamtin oder einem Beamten des gehobenen nichttechnischen oder technischen Verwaltungsdienstes.
 
+Soweit möglich, werden Frauen und Männer bei der Besetzung der Auswahlkommission in einem ausgewogenen Verhältnis berücksichtigt. Als Mitglieder der Auswahlkommission können auch vergleichbare Tarifbeschäftigte bestellt werden, sofern sie über entsprechende Kenntnisse verfügen. Die Auswahlkommission kann durch externe Beraterinnen und Berater ergänzt werden. Die oberste Dienstbehörde oder eine von ihr beauftragte Behörde bestellt die Mitglieder und eine ausreichende Zahl von Ersatzmitgliedern der Auswahlkommission für die Dauer von fünf Jahren. Wiederbestellung ist zulässig.
+
 (5) Die Mitglieder der Auswahlkommission sind in dieser Funktion unabhängig und nicht weisungsgebunden. Die Auswahlkommission entscheidet mit Stimmenmehrheit. Stimmenthaltung ist nicht zulässig.
 
 (6) Die Auswahlkommission bewertet die Ergebnisse des Auswahlverfahrens und legt für jedes Auswahlverfahren eine Rangfolge der geeigneten Bewerberinnen und Bewerber fest. Sind mehrere Auswahlkommissionen für eine Fachrichtung eingerichtet, wird eine Rangfolge aller Bewerberinnen und Bewerber dieser Fachrichtung festgelegt.
@@ -73,6 +75,27 @@ Erholungsurlaub wird gewährt
 (3) Bei Prüfungen durch eine kooperierende Hochschule sind die Absätze 1 und 2 insoweit entsprechend anzuwenden, als sie den Bestimmungen der Hochschule nicht widersprechen.
 
 ### § 6 — Bewertung der Leistungen
+
+(1) Die Leistungen der Anwärterinnen und Anwärter werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkt/ Rangpunktzahl | Note | Erläuterung |
+| --- | --- | --- | --- |
+| 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 93,69 bis 87,50 | 14 |  |  |
+| 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 83,39 bis 79,20 | 12 |  |  |
+| 79,19 bis 75,00 | 11 |  |  |
+| 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 70,89 bis 66,70 | 9 |  |  |
+| 66,69 bis 62,50 | 8 |  |  |
+| 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 58,39 bis 54,20 | 6 |  |  |
+| 54,19 bis 50,00 | 5 |  |  |
+| 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 41,69 bis 33,40 | 3 |  |  |
+| 33,39 bis 25,00 | 2 |  |  |
+| 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 12,49 bis 0,00 | 0 |  |  |
 
 (2) Bei der Bewertung sind neben der fachlichen Leistung auch die Gliederung und Klarheit der Darstellung zu berücksichtigen.
 
@@ -125,6 +148,15 @@ Erholungsurlaub wird gewährt
 ## Abschnitt 3: Studium
 
 ### § 13 — Dauer und Aufbau des Studiums
+
+Das Studium umfasst ein Bachelorstudium sowie zwei berufspraktische Studienzeiten, die in der Regel in Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung einschließlich ihrer Schulungseinrichtungen absolviert werden. Das Studium gliedert sich wie folgt:
+
+| Nr. | Ausbildungsabschnitt | Ausbildungsort | Dauer |
+| --- | --- | --- | --- |
+| 1 | berufspraktische Studienzeit I | in den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes | 1,5 Monate |
+| 2 | Lehrveranstaltungen während des Bachelorstudiums | an einer kooperierenden Hochschule nach den dort geltenden Bestimmungen | je nach Studiengang: 36 oder 42 Monate |
+| 3 | Praxissemester und Praxisphasen während des Bachelorstudiums | in den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung nach den an der kooperierenden Hochschule geltenden Bestimmungen |  |
+| 4 | berufspraktische Studienzeit II | in den Dienststellen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes | insgesamt 6 Monate während der vorlesungsfreien Zeiten des Bachelorstudiums und nach Abschluss des Bachelorstudiums |
 
 ### § 14 — Studium
 
@@ -184,6 +216,8 @@ Für die Organisation und Durchführung der schriftlichen und mündlichen Abschl
 
 4. zwei Beamtinnen oder Beamten des gehobenen technischen Verwaltungsdienstes.
 
+Mindestens zwei Mitglieder einer Prüfungskommission müssen der jeweiligen Fachrichtung angehören.
+
 (3) Soweit möglich, werden Frauen und Männer bei der Besetzung der Prüfungskommission in einem ausgewogenen Verhältnis berücksichtigt. Als Mitglieder einer Prüfungskommission können auch vergleichbare Tarifbeschäftigte bestellt werden, sofern sie über entsprechende Kenntnisse verfügen. Die Spitzenorganisationen der Gewerkschaften und die Berufsverbände des öffentlichen Dienstes können geeignete Personen vorschlagen.
 
 (4) Aus dem Kreis der Prüfungskommission wird eine Vertreterin oder ein Vertreter der oder des Vorsitzenden bestellt. Die Mitglieder und Ersatzmitglieder werden für die Dauer von höchstens fünf Jahren bestellt. Wiederbestellung ist zulässig.
@@ -198,11 +232,31 @@ Für die Organisation und Durchführung der schriftlichen und mündlichen Abschl
 
 (2) Die schriftliche Abschlussprüfung besteht aus drei Klausuren der jeweiligen Fachrichtung. In jedem Prüfungsfach wird eine Klausur geschrieben. Die Aufgaben bestimmt die oder der Vorsitzende der Prüfungskommission auf Vorschlag der oder des Fachprüfenden. Prüfungsfächer sind
 
-1. in der Fachrichtung Bautechnik die Fächer: a)Bau und Unterhaltung der Wasserstraßen, Betrieb der Anlagen,b)fachbezogene Verwaltungsaufgaben sowiec)allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen, Bau und Unterhaltung der Wasserstraßen, Betrieb der Anlagen, fachbezogene Verwaltungsaufgaben sowie allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen,
+1. in der Fachrichtung Bautechnik die Fächer:
 
-2. in der Fachrichtung Schiffbau, Nachrichten-, Elektro- und Maschinentechnik die Fächer: a)Maschinenwesen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes,b)fachbezogene Verwaltungsaufgaben sowiec)allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen und Maschinenwesen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, fachbezogene Verwaltungsaufgaben sowie allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen und
+a) Bau und Unterhaltung der Wasserstraßen, Betrieb der Anlagen,
 
-3. in der Fachrichtung Vermessungstechnik die Fächer: a)Vermessungs- und Liegenschaftswesen,b)fachbezogene Verwaltungsaufgaben sowiec)allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen. Vermessungs- und Liegenschaftswesen, fachbezogene Verwaltungsaufgaben sowie allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen.
+b) fachbezogene Verwaltungsaufgaben sowie
+
+c) allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen,
+
+2. in der Fachrichtung Schiffbau, Nachrichten-, Elektro- und Maschinentechnik die Fächer:
+
+a) Maschinenwesen der Wasserstraßen- und Schifffahrtsverwaltung des Bundes,
+
+b) fachbezogene Verwaltungsaufgaben sowie
+
+c) allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen und
+
+3. in der Fachrichtung Vermessungstechnik die Fächer:
+
+a) Vermessungs- und Liegenschaftswesen,
+
+b) fachbezogene Verwaltungsaufgaben sowie
+
+c) allgemeine Verwaltungsaufgaben und allgemeine Rechtsgrundlagen.
+
+Die Prüfungsvorschläge und -aufgaben sind bis zum Beginn der jeweiligen Prüfung geheim zu halten.
 
 (3) Die Bearbeitungszeit beträgt für jede Klausur vier Zeitstunden. Es dürfen nur die vom Prüfungsamt angegebenen Hilfsmittel benutzt werden. Die Aufsichtführenden haben für jede Anwärterin und jeden Anwärter den Beginn, Unterbrechungen und die Abgabe der Klausur, in Anspruch genommene Prüfungserleichterungen im Sinne des § 5 und besondere Vorkommnisse zu dokumentieren.
 
@@ -223,6 +277,8 @@ Für die Organisation und Durchführung der schriftlichen und mündlichen Abschl
 1. im Fall der berufspraktischen Ausbildung die schriftliche Abschlussprüfung bestanden hat oder
 
 2. im Fall des Studiums die Bachelorprüfung bestanden und eine Praxisrangpunktzahl (§ 17) von mindestens 5 erreicht hat.
+
+Eine Nichtzulassung muss der Anwärterin oder dem Anwärter schriftlich mitgeteilt und mit einer Rechtsbehelfsbelehrung versehen werden.
 
 (2) In der mündlichen Abschlussprüfung sollen die Anwärterinnen und Anwärter zeigen, dass sie komplexe Aufgaben aus Themenbereichen des Vorbereitungsdienstes erörtern und lösen können. Die mündliche Abschlussprüfung wird als Gruppenprüfung durchgeführt. Eine Prüfungsgruppe soll aus höchstens drei Anwärterinnen und Anwärtern bestehen.
 
@@ -276,9 +332,57 @@ Für die Organisation und Durchführung der schriftlichen und mündlichen Abschl
 
 (1) Die Laufbahnprüfung ist bestanden, wenn die Rangpunktzahl der Laufbahnprüfung mindestens 5 beträgt. Die Rangpunktzahl der Laufbahnprüfung wird im Anschluss an die mündliche Prüfung von der Prüfungskommission errechnet. Dabei sind die erreichten Rangpunktzahlen wie folgt zu gewichten:
 
-1. im Fall der berufspraktischen Ausbildung a)die Ausbildungsrangpunktzahl mit 20 Prozent,b)die Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung mit 50 Prozent undc)die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 30 Prozent, die Ausbildungsrangpunktzahl mit 20 Prozent, die Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung mit 50 Prozent und die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 30 Prozent,
+1. im Fall der berufspraktischen Ausbildung
 
-2. im Fall des Studiums a)die Praxisrangpunktzahl mit 20 Prozent,b)die sich aus Satz 4 ergebende Rangpunktzahl des Bachelorzeugnisses mit 40 Prozent undc)die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 40 Prozent.Für die Berücksichtigung der Abschlussnote nach Satz 3 Nummer 2 Buchstabe b wird der Abschlussnote des Bachelorzeugnisses eine Rangpunktzahl zugeordnet: NoteRangpunktzahl1,015,001,114,701,214,401,314,101,413,801,513,501,613,201,712,901,812,601,912,302,012,002,111,702,211,402,311,102,410,802,510,502,610,202,7 9,902,8 9,602,9 9,303,0 9,003,1 8,703,2 8,403,3 8,103,4 7,803,5 7,503,6 7,003,7 6,503,8 6,003,9 5,504,0 5,00 die Praxisrangpunktzahl mit 20 Prozent, die sich aus Satz 4 ergebende Rangpunktzahl des Bachelorzeugnisses mit 40 Prozent und die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 40 Prozent.
+a) die Ausbildungsrangpunktzahl mit 20 Prozent,
+
+b) die Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung mit 50 Prozent und
+
+c) die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 30 Prozent,
+
+2. im Fall des Studiums
+
+a) die Praxisrangpunktzahl mit 20 Prozent,
+
+b) die sich aus Satz 4 ergebende Rangpunktzahl des Bachelorzeugnisses mit 40 Prozent und
+
+c) die Durchschnittsrangpunktzahl der mündlichen Abschlussprüfung mit 40 Prozent.
+
+Für die Berücksichtigung der Abschlussnote nach Satz 3 Nummer 2 Buchstabe b wird der Abschlussnote des Bachelorzeugnisses eine Rangpunktzahl zugeordnet:
+
+| Note | Rangpunktzahl |
+| --- | --- |
+| 1,0 | 15,00 |
+| 1,1 | 14,70 |
+| 1,2 | 14,40 |
+| 1,3 | 14,10 |
+| 1,4 | 13,80 |
+| 1,5 | 13,50 |
+| 1,6 | 13,20 |
+| 1,7 | 12,90 |
+| 1,8 | 12,60 |
+| 1,9 | 12,30 |
+| 2,0 | 12,00 |
+| 2,1 | 11,70 |
+| 2,2 | 11,40 |
+| 2,3 | 11,10 |
+| 2,4 | 10,80 |
+| 2,5 | 10,50 |
+| 2,6 | 10,20 |
+| 2,7 | 9,90 |
+| 2,8 | 9,60 |
+| 2,9 | 9,30 |
+| 3,0 | 9,00 |
+| 3,1 | 8,70 |
+| 3,2 | 8,40 |
+| 3,3 | 8,10 |
+| 3,4 | 7,80 |
+| 3,5 | 7,50 |
+| 3,6 | 7,00 |
+| 3,7 | 6,50 |
+| 3,8 | 6,00 |
+| 3,9 | 5,50 |
+| 4,0 | 5,00 |
 
 (2) Ist die Laufbahnprüfung bestanden, wird die Rangpunktzahl der Laufbahnprüfung zur Ermittlung der Abschlussnote bei einem Nachkommawert ab 50 aufgerundet und bei einem kleineren Nachkommawert abgerundet.
 
@@ -305,6 +409,8 @@ Für die Organisation und Durchführung der schriftlichen und mündlichen Abschl
 3. eine Ausfertigung des Zeugnisses nach § 12 Absatz 1 oder nach § 17 Absatz 1 und
 
 4. eine Ausfertigung des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung.
+
+Die Prüfungsakten sind beim Prüfungsamt mindestens fünf und höchstens zehn Jahre aufzubewahren.
 
 (2) Nach Zustellung des Abschlusszeugnisses oder des Bescheids über die nicht bestandene Laufbahnprüfung können die Betroffenen auf Antrag Einsicht in ihre Prüfungsakten nehmen. Die Einsichtnahme ist in der jeweiligen Akte zu vermerken.
 

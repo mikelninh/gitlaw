@@ -20,6 +20,8 @@
 
 3. zu den Betriebs- und Geschäftszeiten Grundstücke, Geschäftsräume und Betriebsräume zu betreten und zu besichtigen.
 
+Die zur Auskunft verpflichteten Nutzer haben die beauftragten Personen bei der Durchführung der Kontrollen auf Verlangen zu unterstützen und die erforderlichen Unterlagen und Proben genetischer Ressourcen vorzulegen.
+
 (4) Auskunftspflichtige Personen können die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen ihrer in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder Ordnungswidrigkeit aussetzen würde.
 
 (5) Geschäfts- und Betriebsgeheimnisse sind vertraulich zu behandeln.

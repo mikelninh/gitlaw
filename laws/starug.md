@@ -52,6 +52,8 @@ Einer Gestaltung durch einen Restrukturierungsplan sind unzugänglich:
 
 3. Forderungen nach § 39 Absatz 1 Nummer 3 der Insolvenzordnung.
 
+Handelt es sich bei dem Schuldner um eine natürliche Person, gilt dies auch für Forderungen und Absonderungsanwartschaften, die mit dessen unternehmerischer Tätigkeit in keinem Zusammenhang stehen.
+
 ## Abschnitt 2: Anforderungen an den Restrukturierungsplan
 
 ### § 5 — Gliederung des Restrukturierungsplans
@@ -97,6 +99,8 @@ Die Auswahl der Planbetroffenen hat nach sachgerechten Kriterien zu erfolgen, di
 3. den Inhabern von Forderungen, die im Fall der Eröffnung eines Insolvenzverfahrens nach § 39 Absatz 1 Nummer 4, 5 oder Absatz 2 der Insolvenzordnung als nachrangige Insolvenzforderungen anzumelden wären (nachrangige Restrukturierungsgläubiger), wobei für jede Rangklasse eine Gruppe zu bilden ist, und
 
 4. den Inhabern von Anteils- oder Mitgliedschaftsrechten.
+
+Sieht der gestaltende Teil des Restrukturierungsplans Eingriffe in die Rechte von Gläubigern aus gruppeninternen Drittsicherheiten vor, bilden die davon betroffenen Gläubiger eigenständige Gruppen.
 
 (2) Die Gruppen können nach Maßgabe wirtschaftlicher Interessen in weitere Gruppen unterteilt werden. Sie müssen sachgerecht voneinander abgegrenzt werden. Die Kriterien für die Abgrenzung sind im Plan anzugeben. Kleingläubiger sind im Rahmen der nach Absatz 1 zu bildenden Gruppen zu eigenständigen Gruppen zusammenzufassen.
 
@@ -177,6 +181,8 @@ Für die Annahme des Restrukturierungsplans setzt der Schuldner eine Frist. Die 
 (4) In der Versammlung kann auch dann über den Plan abgestimmt werden, wenn dieser aufgrund der Erörterungen in der Versammlung inhaltlich in einzelnen Punkten abgeändert wird.
 
 (5) Jede Gruppe der Planbetroffenen stimmt gesondert ab. Im Übrigen legt der Schuldner die Modalitäten der Abstimmung fest. Üben Planbetroffene ihr Stimmrecht elektronisch aus, ist diesen der Zugang der elektronisch abgegebenen Stimme elektronisch zu bestätigen. Die Stimmabgabe ist auch ohne Teilnahme an der Versammlung bis zum Ende der Abstimmung möglich.
+
+> (+++ § 20 Abs. 3: Zur Anwendung vgl. § 21 Abs. 3 +++) (+++ § 20: Zur Nichtanwendung vgl. § 23 +++)
 
 ### § 21 — Erörterung des Restrukturierungsplans
 
@@ -308,6 +314,8 @@ Der Schuldner kann den Restrukturierungsplan in einem gerichtlichen Verfahren zu
 
 3. eine Darstellung der Vorkehrungen, welche der Schuldner getroffen hat, um seine Fähigkeit sicherzustellen, seine Pflichten nach diesem Gesetz zu erfüllen.
 
+Der Schuldner hat bei der Anzeige zudem anzugeben, ob die Rechte von Verbrauchern oder von mittleren, kleinen oder Kleinstunternehmen berührt werden sollen, insbesondere, weil deren Forderungen oder Absonderungsanwartschaften durch einen Restrukturierungsplan gestaltet oder die Durchsetzung dieser Forderungen durch eine Stabilisierungsanordnung vorübergehend gesperrt werden sollen. Anzugeben ist auch, ob damit zu rechnen ist, dass das Restrukturierungsziel nur gegen den Widerstand einer nach Maßgabe des § 9 zu bildenden Gruppe durchgesetzt werden kann. Des Weiteren sind frühere Restrukturierungssachen unter Angabe des befassten Gerichts und Aktenzeichens anzugeben.
+
 (3) Mit der Anzeige wird die Restrukturierungssache rechtshängig.
 
 (4) Die Anzeige verliert ihre Wirkung, wenn
@@ -348,7 +356,13 @@ Der Schuldner kann den Restrukturierungsplan in einem gerichtlichen Verfahren zu
 
 3. ihm Umstände bekannt sind, aus denen sich ergibt, dass der Schuldner in schwerwiegender Weise gegen die ihm nach § 32 obliegenden Pflichten verstoßen hat, oder
 
-4. in einer früheren Restrukturierungssache a)der Schuldner eine Stabilisierungsanordnung oder eine Planbestätigung erwirkt hat oderb)eine Aufhebung nach Nummer 3 oder nach Absatz 1 Nummer 3 erfolgt ist. der Schuldner eine Stabilisierungsanordnung oder eine Planbestätigung erwirkt hat oder eine Aufhebung nach Nummer 3 oder nach Absatz 1 Nummer 3 erfolgt ist.
+4. in einer früheren Restrukturierungssache
+
+a) der Schuldner eine Stabilisierungsanordnung oder eine Planbestätigung erwirkt hat oder
+
+b) eine Aufhebung nach Nummer 3 oder nach Absatz 1 Nummer 3 erfolgt ist.
+
+Satz 1 Nummer 4 ist nicht anwendbar, wenn der Anlass für die frühere Restrukturierungssache infolge einer nachhaltigen Sanierung bewältigt wurde. Sind seit dem Ende des Anordnungszeitraums oder der Entscheidung über den Antrag auf Planbestätigung in der früheren Restrukturierungssache weniger als drei Jahre vergangen, ist im Zweifel anzunehmen, dass eine nachhaltige Sanierung nicht erfolgt ist. Der Inanspruchnahme von Instrumenten des Restrukturierungsrahmens steht ein in Eigenverwaltung geführtes Insolvenzverfahren gleich.
 
 (3) Eine Aufhebung der Restrukturierungssache unterbleibt, solange das Gericht von einer Aufhebung einer Stabilisierungsanordnung gemäß § 59 Absatz 3 abgesehen hat.
 
@@ -363,6 +377,8 @@ Der Schuldner kann den Restrukturierungsplan in einem gerichtlichen Verfahren zu
 1. innerhalb eines Bezirks die Zuständigkeit eines anderen, für Regelinsolvenzsachen zuständigen Amtsgerichts zu bestimmen oder
 
 2. die Zuständigkeit eines Restrukturierungsgerichts innerhalb eines Landes zusätzlich auf den Bezirk eines oder mehrerer weiterer Oberlandesgerichte zu erstrecken.
+
+Die Landesregierungen können die Ermächtigung durch Rechtsverordnung auf die Landesjustizverwaltungen übertragen. Mehrere Länder können die Errichtung gemeinsamer Abteilungen eines Amtsgerichts für Restrukturierungssachen oder die Ausdehnung von Gerichtsbezirken für Restrukturierungssachen über die Landesgrenzen hinaus vereinbaren.
 
 ### § 35 — Örtliche Zuständigkeit
 
@@ -438,6 +454,8 @@ Für Verfahren in Restrukturierungssachen gelten, soweit dieses Gesetz nichts an
 
 3. für ein Recht des anderen Teils, die diesem obliegende Leistung zu verweigern oder die Anpassung oder anderweitige Gestaltung des Vertrags zu verlangen.
 
+Sie berühren ohne Weiteres auch nicht die Wirksamkeit des Vertrags.
+
 (2) Dem Absatz 1 entgegenstehende Vereinbarungen sind unwirksam.
 
 (3) Die Absätze 1 und 2 gelten nicht für Geschäfte nach § 104 Absatz 1 der Insolvenzordnung und Vereinbarungen über das Liquidationsnetting nach § 104 Absatz 3 und 4 der Insolvenzordnung und Finanzsicherheiten im Sinne von § 1 Absatz 17 des Kreditwesengesetzes. Dies gilt auch für Geschäfte, die im Rahmen eines Systems nach § 1 Absatz 16 des Kreditwesengesetzes der Verrechnung von Ansprüchen und Leistungen unterliegen.
@@ -467,6 +485,8 @@ Für Verfahren in Restrukturierungssachen gelten, soweit dieses Gesetz nichts an
 2. welches Stimmrecht eine Restrukturierungsforderung, eine Absonderungsanwartschaft oder ein Anteils- oder Mitgliedschaftsrecht gewährt oder
 
 3. ob dem Schuldner die Zahlungsunfähigkeit droht.
+
+§ 45 Absatz 3 gilt entsprechend. Die Ladungsfrist beträgt mindestens sieben Tage.
 
 (2) Das Ergebnis der Vorprüfung fasst das Gericht in einem Hinweis zusammen.
 
@@ -528,11 +548,15 @@ Auf Antrag des Schuldners führt das Restrukturierungsgericht auch dann eine Vor
 
 4. die beantragte Anordnung nicht erforderlich ist, um das Restrukturierungsziel zu verwirklichen.
 
+Schlüssig ist die Planung, wenn nicht offensichtlich ist, dass sich das Restrukturierungsziel nicht auf Grundlage der in Aussicht genommenen Maßnahmen erreichen lässt. Weist die Restrukturierungsplanung behebbare Mängel auf, erlässt das Gericht die Anordnung für einen Zeitraum von höchstens 20 Tagen und gibt dem Schuldner auf, die Mängel innerhalb dieses Zeitraums zu beheben.
+
 (2) Sind Umstände bekannt, aus denen sich ergibt, dass
 
 1. erhebliche Zahlungsrückstände gegenüber den in § 50 Absatz 3 Nummer 1 genannten Gläubigern bestehen oder
 
 2. der Schuldner für mindestens eines der letzten drei abgeschlossenen Geschäftsjahre gegen die Offenlegungspflichten nach den §§ 325 bis 328 oder nach § 339 des Handelsgesetzbuchs verstoßen hat,
+
+erfolgt die Stabilisierungsanordnung nur, wenn trotz dieser Umstände zu erwarten ist, dass der Schuldner bereit und in der Lage ist, seine Geschäftsführung an den Interessen der Gläubigergesamtheit auszurichten. Dies gilt auch, wenn zugunsten des Schuldners in den letzten drei Jahren vor der Stellung des Antrags die in § 49 Absatz 1 genannten Vollstreckungs- oder Verwertungssperren oder vorläufige Sicherungsanordnungen nach § 21 Absatz 1 Satz 2 Nummer 3 oder 5 der Insolvenzordnung angeordnet wurden, sofern nicht der Anlass dieser Anordnungen durch eine nachhaltige Sanierung des Schuldners bewältigt wurde.
 
 (3) Liegt zum Zeitpunkt der Stabilisierungsanordnung kein Restrukturierungsplan vor, kann das Gericht dem Schuldner eine Frist setzen, binnen derer der Restrukturierungsplan vorzulegen ist.
 
@@ -553,6 +577,8 @@ Unter den Voraussetzungen des § 51 Absatz 1 und 2 kann eine Stabilisierungsanor
 1. der Schuldner hat den Gläubigern ein Planangebot unterbreitet und
 
 2. es sind keine Umstände bekannt, aus denen sich ergibt, dass mit einer Planannahme innerhalb eines Monats nicht zu rechnen ist.
+
+In diesem Fall verlängert sich die Anordnungshöchstdauer um einen Monat und die Anordnung richtet sich ausschließlich gegen Planbetroffene.
 
 (3) Hat der Schuldner die gerichtliche Bestätigung des von den Planbetroffenen angenommenen Restrukturierungsplans beantragt, können Folge- oder Neuanordnungen bis zur Rechtskraft der Planbestätigung, höchstens aber bis zum Ablauf von acht Monaten nach dem Erlass der Erstanordnung ergehen. Dies gilt nicht, wenn der Restrukturierungsplan offensichtlich nicht bestätigungsfähig ist.
 
@@ -596,7 +622,11 @@ Das Verfahren über den Antrag eines Gläubigers, das Insolvenzverfahren über d
 
 3. der Schuldner es versäumt, dem Gericht nach Ablauf einer zu diesem Zweck eingeräumten angemessenen Frist den Entwurf eines Restrukturierungsplans zu übermitteln oder
 
-4. Umstände bekannt sind, aus denen sich ergibt, dass der Schuldner nicht bereit und in der Lage ist, seine Geschäftsführung an den Interessen der Gläubigergesamtheit auszurichten, insbesondere weil a)die Restrukturierungsplanung in wesentlichen Punkten auf unzutreffenden Tatsachen beruht oderb)die Rechnungslegung und Buchführung des Schuldners so unvollständig oder mangelhaft sind, dass sie eine Beurteilung der Restrukturierungsplanung, insbesondere des Finanzplans, nicht ermöglichen. die Restrukturierungsplanung in wesentlichen Punkten auf unzutreffenden Tatsachen beruht oder die Rechnungslegung und Buchführung des Schuldners so unvollständig oder mangelhaft sind, dass sie eine Beurteilung der Restrukturierungsplanung, insbesondere des Finanzplans, nicht ermöglichen.
+4. Umstände bekannt sind, aus denen sich ergibt, dass der Schuldner nicht bereit und in der Lage ist, seine Geschäftsführung an den Interessen der Gläubigergesamtheit auszurichten, insbesondere weil
+
+a) die Restrukturierungsplanung in wesentlichen Punkten auf unzutreffenden Tatsachen beruht oder
+
+b) die Rechnungslegung und Buchführung des Schuldners so unvollständig oder mangelhaft sind, dass sie eine Beurteilung der Restrukturierungsplanung, insbesondere des Finanzplans, nicht ermöglichen.
 
 (2) Die Stabilisierungsanordnung wird wegen der in Absatz 1 Nummer 2 und 4 genannten Gründe auch auf Antrag eines von der Anordnung betroffenen Gläubigers aufgehoben, wenn dieser das Vorliegen des Beendigungsgrunds glaubhaft macht.
 
@@ -756,6 +786,8 @@ Ist im Restrukturierungsplan vorgesehen, dass vor dessen Bestätigung bestimmte 
 
 3. der Restrukturierungsplan eine Überwachung der Erfüllung der den Gläubigern zustehenden Ansprüche vorsieht (§ 72).
 
+Das Gericht kann im Einzelfall von einer Bestellung absehen, wenn die Bestellung zur Wahrung der Rechte der Beteiligten nicht erforderlich oder offensichtlich unverhältnismäßig ist.
+
 (2) Eine Bestellung erfolgt auch, wenn absehbar ist, dass das Restrukturierungsziel nur gegen den Willen von Inhabern von Restrukturierungsforderungen oder Absonderungsanwartschaften erreichbar ist, ohne deren Zustimmung zum Restrukturierungsplan eine Planbestätigung allein unter den Voraussetzungen des § 26 möglich ist. Dies gilt nicht, wenn an der Restrukturierung allein Unternehmen des Finanzsektors als Planbetroffene beteiligt sind. Den Unternehmen des Finanzsektors stehen Planbetroffene gleich, die als Rechtsnachfolger in die von Unternehmen des Finanzsektors begründeten Forderungen eingetreten sind oder die mit Forderungen aus geld- oder kapitalmarktgehandelten Instrumenten betroffen werden. Den geld- und kapitalmarktgehandelten Instrumenten stehen nicht verbriefte Instrumente gleich, die zu gleichlautenden Bedingungen ausgegeben wurden.
 
 (3) Das Gericht kann einen Restrukturierungsbeauftragten bestellen, um Prüfungen als Sachverständiger vorzunehmen, insbesondere
@@ -790,7 +822,11 @@ Ist im Restrukturierungsplan vorgesehen, dass vor dessen Bestätigung bestimmte 
 
 1. steht dem Restrukturierungsbeauftragten die Entscheidung darüber zu, wie der Restrukturierungsplan zur Abstimmung gebracht wird; erfolgt die Abstimmung nicht im gerichtlichen Verfahren, leitet der Beauftragte die Versammlung der Planbetroffenen und dokumentiert die Abstimmung; der Beauftragte prüft die Forderungen, Absonderungsanwartschaften, gruppeninternen Drittsicherheiten und Anteils- und Mitgliedschaftsrechte der Planbetroffenen; ist eine Restrukturierungsforderung, Absonderungsanwartschaft oder gruppeninterne Drittsicherheit oder ein Anteils- und Mitgliedschaftsrecht dem Grunde oder der Höhe nach streitig oder zweifelhaft, weist er die anderen Planbetroffenen darauf hin und wirkt auf eine Klärung des Stimmrechts im Wege einer Vorprüfung nach den §§ 47 und 48 hin,
 
-2. kann das Gericht dem Beauftragten die Befugnis übertragen, a)die wirtschaftliche Lage des Schuldners zu prüfen und dessen Geschäftsführung zu überwachen,b)von dem Schuldner zu verlangen, dass eingehende Gelder nur von dem Beauftragten entgegengenommen und Zahlungen nur von dem Beauftragten geleistet werden können, die wirtschaftliche Lage des Schuldners zu prüfen und dessen Geschäftsführung zu überwachen, von dem Schuldner zu verlangen, dass eingehende Gelder nur von dem Beauftragten entgegengenommen und Zahlungen nur von dem Beauftragten geleistet werden können,
+2. kann das Gericht dem Beauftragten die Befugnis übertragen,
+
+a) die wirtschaftliche Lage des Schuldners zu prüfen und dessen Geschäftsführung zu überwachen,
+
+b) von dem Schuldner zu verlangen, dass eingehende Gelder nur von dem Beauftragten entgegengenommen und Zahlungen nur von dem Beauftragten geleistet werden können,
 
 3. kann das Gericht dem Schuldner aufgeben, dem Beauftragten Zahlungen anzuzeigen und Zahlungen außerhalb des gewöhnlichen Geschäftsbetriebs nur zu tätigen, wenn der Beauftragte zustimmt,
 
@@ -876,6 +912,8 @@ Der Restrukturierungsbeauftragte hat nach Maßgabe der nachfolgenden Bestimmunge
 
 3. die dem Restrukturierungsbeauftragten übertragenen Aufgaben unter den besonderen Umständen der Restrukturierungssache den Aufgaben nahekommen, die einem Sachwalter in einem in Eigenverwaltung geführten Insolvenzverfahren übertragen sind, insbesondere, weil eine allgemeine Stabilisierungsanordnung ergeht oder weil in den Restrukturierungsplan mit Ausnahme der nach § 4 auszunehmenden Gläubiger alle oder im Wesentlichen alle Gläubiger und an dem Schuldner beteiligten Personen einbezogen werden.
 
+Im Fall des Satzes 1 Nummer 3 kommt auch eine Vergütung nach anderen Grundsätzen, insbesondere eine Bemessung auf Grundlage des Wertes der in den Restrukturierungsplan einbezogenen Forderungen gegen den Schuldner oder des Unternehmensvermögens in Betracht.
+
 (2) Wenn der Restrukturierungsbeauftragte auf Antrag und auf Vorschlag aller voraussichtlichen Auslagenschuldner bestellt wird und der Restrukturierungsbeauftragte und sämtliche Auslagenschuldner eine Vereinbarung über die Vergütung vorlegen, hat das Gericht diese Vereinbarung der Bemessung der Vergütung zugrunde zu legen, wenn die Vereinbarung nicht zu einer unangemessenen Vergütung führt.
 
 > (+++ § 83: Zur Anwendung vgl. § 98 Abs. 2 +++)
@@ -891,6 +929,8 @@ Der Restrukturierungsbeauftragte hat nach Maßgabe der nachfolgenden Bestimmunge
 1. die Gründe, auf denen die internationale Zuständigkeit des Gerichts beruht, sowie
 
 2. ob die Zuständigkeit auf Artikel 3 Absatz 1 oder Absatz 2 der Verordnung (EU) 2015/848 des Europäischen Parlaments und des Rates vom 20. Mai 2015 über Insolvenzverfahren (ABl. L 141 vom 5.6.2015, S. 19; L 349 vom 21.12.2016, S. 6) in der jeweils geltenden Fassung beruht.
+
+Auf Antrag des Schuldners stellt das Gericht in einem Beschluss seine internationale Zuständigkeit und die Art des Verfahrens fest. Artikel 102c § 4 des Einführungsgesetzes zur Insolvenzordnung ist entsprechend anzuwenden.
 
 ### § 85 — Besondere Bestimmungen
 
@@ -918,6 +958,8 @@ Der Restrukturierungsbeauftragte hat nach Maßgabe der nachfolgenden Bestimmunge
 
 ### § 86 — Öffentliche Bekanntmachung; Verordnungsermächtigung
 
+(1) Die öffentliche Bekanntmachung erfolgt durch eine zentrale und länderübergreifende Veröffentlichung im Internet ; diese kann auszugsweise geschehen. Die Bekanntmachung gilt als bewirkt, sobald nach dem Tag der Veröffentlichung zwei weitere Tage verstrichen sind.
+
 (2) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der zentralen und länderübergreifenden Veröffentlichung im Internet zu regeln. Dabei sind insbesondere Löschungsfristen vorzusehen sowie Vorschriften, die sicherstellen, dass die Veröffentlichungen
 
 1. unversehrt, vollständig, sachlich richtig und aktuell bleiben,
@@ -925,6 +967,8 @@ Der Restrukturierungsbeauftragte hat nach Maßgabe der nachfolgenden Bestimmunge
 2. jederzeit ihrem Ursprung nach zugeordnet werden können.
 
 (3) Die öffentliche Bekanntmachung genügt zum Nachweis der Zustellung an alle Beteiligten, auch wenn dieses Gesetz neben ihr eine besondere Zustellung vorschreibt.
+
+www.restrukturierungsbekanntmachung.de
 
 ### § 87 — Restrukturierungsforum; Verordnungsermächtigung
 
@@ -1000,6 +1044,8 @@ Die Verpflichtungen des Schuldners gegenüber den Arbeitnehmervertretungsorganen
 
 2. die Art der wirtschaftlichen oder finanziellen Schwierigkeiten.
 
+Dem Antrag sind ein Verzeichnis der Gläubiger und ein Verzeichnis des Vermögens sowie die Erklärung des Schuldners beizufügen, nicht zahlungsunfähig zu sein. Handelt es sich bei dem Schuldner um eine juristische Person oder eine rechtsfähige Personengesellschaft, für deren Verbindlichkeiten keine natürliche Person als unmittelbarer oder mittelbarer Gesellschafter haftet, hat sich die Erklärung auch darauf zu erstrecken, dass keine Überschuldung vorliegt.
+
 (3) Der Antrag ist an das für Restrukturierungssachen zuständige Gericht zu richten.
 
 ### § 95 — Bestellung
@@ -1072,7 +1118,9 @@ Informationen über die Verfügbarkeit der von öffentlichen Stellen bereitgeste
 
 Bei der Erstellung eines Jahresabschlusses für einen Mandanten haben Steuerberater, Steuerbevollmächtigte, Wirtschaftsprüfer, vereidigte Buchprüfer und Rechtsanwälte den Mandanten auf das Vorliegen eines möglichen Insolvenzgrundes nach den §§ 17 bis 19 der Insolvenzordnung und die sich daran anknüpfenden Pflichten der Geschäftsleiter und Mitglieder der Überwachungsorgane hinzuweisen, wenn entsprechende Anhaltspunkte offenkundig sind und sie annehmen müssen, dass dem Mandanten die mögliche Insolvenzreife nicht bewusst ist.
 
-### Anlage — (zu § 5 Satz 2)
+### Anlage — (zu § 5 Satz 2) Notwendige Angaben im Restrukturierungsplan
+
+(Fundstelle: BGBl. I 2020, 3280)
 
 Neben den sich aus den §§ 5 bis 15 ergebenden Angaben hat der Restrukturierungsplan mindestens die folgenden Angaben zu enthalten:
 

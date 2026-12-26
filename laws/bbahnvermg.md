@@ -1,5 +1,4 @@
-# Gesetz über die vermögensrechtlichen Verhältnisse der Deutschen
-Bundesbahn
+# Gesetz über die vermögensrechtlichen Verhältnisse der Deutschen Bundesbahn
 
 **Abkürzung:** BBahnVermG
 **Ausfertigungsdatum:** 1951-03-02
@@ -62,6 +61,16 @@ Gerichtsgebühren und andere Abgaben, die aus Anlaß und in Durchführung dieses
 
 Dieses Gesetz tritt am Tage nach seiner Verkündung in Kraft.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet A Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel XI Sachgebiet A Abschnitt III (BGBl. II 1990, 889, 1098) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-2. Gesetz über die vermögensrechtlichen Verhältnisse der Deutschen Bundesbahn in der im Bundesgesetzblatt Teil III, Gliederungsnummer 931-2, veröffentlichten bereinigten Fassung mit folgender Maßgabe: Für § 1 finden die Vorschriften des Artikels 26 Abs. 1 und 2 des Vertrages Anwendung.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+2. Gesetz über die vermögensrechtlichen Verhältnisse der Deutschen Bundesbahn in der im Bundesgesetzblatt Teil III, Gliederungsnummer 931-2, veröffentlichten bereinigten Fassung
+
+mit folgender Maßgabe:
+
+Für § 1 finden die Vorschriften des Artikels 26 Abs. 1 und 2 des Vertrages Anwendung.
+
+...
+
+11. Soweit einzelne Bestimmungen der unter den Nummern 1 bis 9 genannten Rechtsvorschriften unter Berücksichtigung besonderer Gegebenheiten nicht oder nicht unmittelbar Anwendung finden können, gelten sie für die Deutsche Reichsbahn sinngemäß. Gleiches gilt für sonstige Gesetze und Rechtsverordnungen des Bundes, die besondere Regelungen für die Deutsche Bundesbahn vorsehen.

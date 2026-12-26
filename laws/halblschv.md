@@ -12,6 +12,23 @@ Auf Grund des § 3 Abs. 3 des Halbleiterschutzgesetzes vom 22. Oktober 1987 (BGB
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |
+| --- | --- |
+|  | Allgemeines |
+| § 1 | Anwendungsbereich |
+| Abschnitt 2 |  |
+|  | Anmeldung einer Topografie |
+| § 2 | Form der Einreichung |
+| § 3 | Anmeldung der Topographie |
+| § 4 | Unterlagen zur Identifizierung oder Veranschaulichung |
+| § 5 | Betriebs- oder Geschäftsgeheimnisse |
+| § 6 | Fremdsprachige Dokumente |
+| Abschnitt 3 |  |
+|  | Schlussvorschriften |
+| § 7 | Übergangsregelung aus Anlass des Inkrafttretens dieser Verordnung |
+| § 8 | Übergangsregelung für künftige Änderungen |
+| § 9 | Inkrafttreten, Außerkrafttreten |
+
 ## Abschnitt 1: Allgemeines
 
 ### § 1 — Anwendungsbereich
@@ -38,7 +55,15 @@ Für die Anmeldung einer Topografie gelten ergänzend zu den Bestimmungen des Ha
 
 4. Angaben über den Verwendungszweck, falls in Betracht kommt, dass die Topografie ein Staatsgeheimnis (§ 93 des Strafgesetzbuches) ist (§ 3 Abs. 2 Nr. 2 des Halbleiterschutzgesetzes);
 
-5. folgende Angaben zum Anmelder: a)wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort,b)wenn der Anmelder eine juristische Person oder eine Personengesellschaft ist: aa)Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;bb)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters; wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort, wenn der Anmelder eine juristische Person oder eine Personengesellschaft ist: aa)Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;bb)bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters; Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen; bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters;
+5. folgende Angaben zum Anmelder:
+
+a) wenn der Anmelder eine natürliche Person ist: Vornamen und Namen oder, falls die Eintragung unter der Firma des Anmelders erfolgen soll, die Firma, wie sie im Handelsregister eingetragen ist, sowie die Anschrift des Wohn- oder Firmensitzes mit Angabe von Straße, Hausnummer, Postleitzahl und Ort,
+
+b) wenn der Anmelder eine juristische Person oder eine Personengesellschaft ist:
+
+aa) Name oder Firma, Rechtsform sowie Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort des Sitzes; die Bezeichnung der Rechtsform kann auf übliche Weise abgekürzt werden; wenn die juristische Person oder Personengesellschaft in einem Register eingetragen ist, müssen die Angaben dem Registereintrag entsprechen;
+
+bb) bei einer Gesellschaft bürgerlichen Rechts, die nicht im Gesellschaftsregister eingetragen ist, zusätzlich Name und Anschrift mit Angabe von Straße, Hausnummer, Postleitzahl und Ort mindestens eines vertretungsberechtigten Gesellschafters;
 
 6. gegebenenfalls die Angabe eines Vertreters;
 
@@ -89,6 +114,8 @@ Werden Unterlagen als Betriebs- oder Geschäftsgeheimnisse gekennzeichnet, so si
 1. nicht zu den Unterlagen der Anmeldung zählen und
 
 2. in englischer, französischer, italienischer oder spanischer Sprache eingereicht wurden,
+
+sind nur auf Anforderung des Deutschen Patent- und Markenamts nachzureichen. Das Deutsche Patent- und Markenamt setzt für die Nachreichung eine angemessene Frist.
 
 (3) Werden Dokumente, die nicht zu den Unterlagen der Anmeldung zählen, in anderen Sprachen eingereicht als in Absatz 2 Satz 1 Nummer 2 aufgeführt, so sind Übersetzungen in die deutsche Sprache innerhalb eines Monats nach Eingang der Dokumente nachzureichen.
 

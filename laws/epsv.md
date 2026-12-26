@@ -19,9 +19,27 @@
 
 (1) Die Fachbereiche nach § 1 gliedern sich in folgende Fachgebiete:
 
-1. der Fachbereich Ingenieurbau, Oberbau und Hochbau in a)das Fachgebiet Ingenieurbau, das sich gliedert in aa)das Teilgebiet Brückenbau einschließlich des konstruktiven Ingenieurbaus undbb)das Teilgebiet Geotechnik und Tunnelbau,b)das Fachgebiet Oberbau undc)das Fachgebiet Hochbau, das Fachgebiet Ingenieurbau, das sich gliedert in aa)das Teilgebiet Brückenbau einschließlich des konstruktiven Ingenieurbaus undbb)das Teilgebiet Geotechnik und Tunnelbau, das Teilgebiet Brückenbau einschließlich des konstruktiven Ingenieurbaus und das Teilgebiet Geotechnik und Tunnelbau, das Fachgebiet Oberbau und das Fachgebiet Hochbau,
+1. der Fachbereich Ingenieurbau, Oberbau und Hochbau in
 
-2. der Fachbereich Signaltechnik, Telekommunikation und Elektrotechnik in a)das Fachgebiet Signaltechnik,b)das Fachgebiet Telekommunikation undc)das Fachgebiet Elektrotechnik. das Fachgebiet Signaltechnik, das Fachgebiet Telekommunikation und das Fachgebiet Elektrotechnik.
+a) das Fachgebiet Ingenieurbau, das sich gliedert in
+
+aa) das Teilgebiet Brückenbau einschließlich des konstruktiven Ingenieurbaus und
+
+bb) das Teilgebiet Geotechnik und Tunnelbau,
+
+b) das Fachgebiet Oberbau und
+
+c) das Fachgebiet Hochbau,
+
+2. der Fachbereich Signaltechnik, Telekommunikation und Elektrotechnik in
+
+a) das Fachgebiet Signaltechnik,
+
+b) das Fachgebiet Telekommunikation und
+
+c) das Fachgebiet Elektrotechnik.
+
+Eine weitere Unterteilung der Fach- und Teilgebiete erfolgt bei Bedarf in Verwaltungsvorschriften.
 
 (2) Prüfsachverständige dürfen folgende Tätigkeiten ausüben:
 
@@ -63,6 +81,8 @@ Das Eisenbahn-Bundesamt ist die zuständige Behörde für die Anerkennung und Ü
 
 7. körperlich geeignet ist.
 
+Amtlicher Hinweis: Dieser Referenzrahmen ist erschienen unter dem Titel „Gemeinsamer europäischer Referenzrahmen für Sprachen, Begleitband mit neuen Deskriptoren“, ISBN: 978-3-12-676999-0, © Ernst Klett Sprachen GmbH, Stuttgart, 2020.
+
 ### § 5 — Antragsverfahren
 
 (1) Die erstmalige Anerkennung als Prüfsachverständiger, die Verlängerung der Anerkennung, die Erweiterung einer vorhandenen Anerkennung und eine projektspezifische Anerkennung als Prüfsachverständiger erfolgen auf Antrag bei der zuständigen Behörde.
@@ -75,7 +95,11 @@ Das Eisenbahn-Bundesamt ist die zuständige Behörde für die Anerkennung und Ü
 
 2. eine Kopie des Hochschulabschlusszeugnisses oder des Zeugnisses über eine vergleichbare Ausbildung nach § 4 Absatz 2 Nummer 1,
 
-3. Nachweise über die bisherige berufliche Tätigkeit unter Darlegung der Sachkunde nach § 4 Absatz 2 Nummer 2 und 3, insbesondere a)Zeugnisse der bisherigen Arbeitgeber undb)Nachweise über die Fachkunde in dem Fachgebiet, für das die Anerkennung beantragt wird, Zeugnisse der bisherigen Arbeitgeber und Nachweise über die Fachkunde in dem Fachgebiet, für das die Anerkennung beantragt wird,
+3. Nachweise über die bisherige berufliche Tätigkeit unter Darlegung der Sachkunde nach § 4 Absatz 2 Nummer 2 und 3, insbesondere
+
+a) Zeugnisse der bisherigen Arbeitgeber und
+
+b) Nachweise über die Fachkunde in dem Fachgebiet, für das die Anerkennung beantragt wird,
 
 4. bereits vorhandene staatliche Anerkennungen,
 
@@ -102,6 +126,8 @@ Das Eisenbahn-Bundesamt ist die zuständige Behörde für die Anerkennung und Ü
 5. ein Führungszeugnis, das nicht älter als drei Monate ist, und
 
 6. ein Nachweis, der auf die Feststellung der körperlichen Eignung nach § 4 Absatz 2 Nummer 7 beschränkt ist.
+
+Der Antrag auf Verlängerung der Anerkennung als Prüfsachverständiger ist spätestens sechs Monate vor Ablauf der Anerkennung zu stellen. Die Verlängerung der Anerkennung gilt im Fall rechtzeitiger Antragstellung als vorläufig erteilt, bis die Entscheidung über den Antrag unanfechtbar ist.
 
 (6) Die zuständige Behörde kann Ausnahmen zu § 4 Absatz 2 Nummer 1, 2 und 3 sowie zu § 5 Absatz 4 zulassen. Näheres regeln Verwaltungsvorschriften.
 
@@ -142,6 +168,8 @@ Das Eisenbahn-Bundesamt ist die zuständige Behörde für die Anerkennung und Ü
 2. nicht über einen Versicherungsschutz gemäß § 16 verfügt oder
 
 3. gegen eine Pflicht nach den §§ 14 bis 23 wiederholt oder gröblich verstoßen hat oder gegen mehrere Pflichten nach den §§ 14 bis 23 verstoßen hat.
+
+Ein Widerruf wegen eines wiederholten Verstoßes setzt voraus, dass wegen eines vorangegangenen Verstoßes eine Ermahnung ausgesprochen und auf die Möglichkeit eines Widerrufes hingewiesen worden ist.
 
 (4) Die Regelungen der §§ 48 bis 51 des Verwaltungsverfahrensgesetzes bleiben unberührt.
 
@@ -190,6 +218,8 @@ Wenn eine Abweichung von den nationalen technischen Vorschriften oder den zu bea
 2. ob ein Vergleich mit einem Referenzsystem angestellt worden ist und ob das gleiche Sicherheitsniveau erreicht wird wie bei der Einhaltung der geltenden nationalen technischen Vorschriften oder
 
 3. ob eine explizite Risikoabschätzung durchgeführt worden ist und ob alle zu ermittelnden Gefährdungen auf einem vertretbaren Niveau gehalten werden.
+
+Dies gilt nicht, wenn die Durchführung eines Risikomanagementverfahrens wegen einer signifikanten Änderung nach der Durchführungsverordnung (EU) Nr. 402/2013 der Kommission vom 30. April 2013 über die gemeinsame Sicherheitsmethode für die Evaluierung und Bewertung von Risiken und zur Aufhebung der Verordnung (EG) Nr. 352/2009 (ABl. L 121 vom 3.5.2013, S. 8), die durch die Durchführungsverordnung (EU) 2015/1136 (ABl. L 185 vom 14.7.2015, S. 6; L 70 vom 16.3.2016, S. 38) geändert worden ist, erforderlich ist.
 
 ## Teil 4: Pflichten der Prüfsachverständigen
 
@@ -242,6 +272,8 @@ Der Prüfsachverständige ist für die zur Ausübung seiner Tätigkeit erforderl
 1. die Aufzeichnungen seiner Prüfergebnisse und
 
 2. sonstige Unterlagen, die sich auf die durchgeführten Prüfungen und seine Tätigkeit als Prüfsachverständiger beziehen.
+
+Die Aufbewahrungsfrist beginnt mit dem Ende des Kalenderjahres, in dem der betreffende Prüfauftrag abgeschlossen worden ist.
 
 (4) Werden die Unterlagen nach Absatz 3 Satz 1 auf Datenträgern gespeichert, muss der Prüfsachverständige durch technische und organisatorische Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung die Daten vor unbefugter Einsichtnahme schützen und sicherstellen, dass die Daten
 
@@ -303,6 +335,83 @@ Der Prüfsachverständige hat sich in den Fachgebieten, für die er anerkannt is
 
 (3) Die Absätze 1 und 2 gelten entsprechend für Prüfer und Gutachter im Fachbereich Signaltechnik, Telekommunikation und Elektrotechnik, die am 1. Dezember 2020 Tätigkeiten nach § 12 oder § 13 ausüben und die bislang keine Anerkennung beim Eisenbahn-Bundesamt haben.
 
-### Anlage 1 — (§ 4 Absatz 2 Nummer 2)
+### Anlage 1 — (§ 4 Absatz 2 Nummer 2) Fachkunde im Eisenbahnwesen
 
-### Anlage 2 — (§ 4 Absatz 2 Nummer 3)
+(Fundstelle: BGBl. I 2020, 2083)
+
+| 1. | Eisenbahn- und Verwaltungsrecht |
+| --- | --- |
+| 1.1 | Grundkenntnisse im allgemeinen Verwaltungsrecht, insbesondere im Verwaltungsverfahren, |
+| 1.2 | vertiefte Kenntnisse über den Ablauf der einschlägigen eisenbahnrechtlichen Verwaltungsverfahren, |
+| 1.3 | vertiefte Kenntnisse über die Rolle des Prüfsachverständigen im Genehmigungsverfahren, insbesondere auch in Abgrenzung zu den anderen Beteiligten eines Verwaltungsverfahrens, |
+| 1.4 | Grundkenntnisse im Eisenbahnrecht, insbesondere über die anerkannten Regeln der Technik. |
+| 2. | Grundlagen des Eisenbahnbetriebs und der Eisenbahntechnik |
+|  | Grundkenntnisse über die Anforderungen im Eisenbahnbereich, insbesondere in Bezug auf die Eisenbahn-Bau- und Betriebsordnung. |
+| 3. | Technik des Fach- und Teilgebietes |
+|  | Vertiefte Kenntnisse in den Bereichen theoretische Grundlagen und Baupraxis in dem Fach- oder Teilgebiet, für das die Anerkennung als Prüfsachverständiger beantragt wird. |
+| 4. | Analytische Nachweise der Sicherheit (nur für Prüfsachverständige erforderlich, die Tätigkeiten nach § 2 Absatz 2 Nummer 5 oder 6 durchführen wollen) |
+| 4.1 | Vertiefte Kenntnisse in der Überprüfung von Nachweisen, ob mindestens die gleiche Sicherheit wie bei der Einhaltung der allgemein anerkannten Regeln der Technik gewährleistet ist, |
+| 4.2 | für Prüfsachverständige erforderlich, die Tätigkeiten nach § 2 Absatz 2 Nummer 5 durchführen wollen: vertiefte Kenntnisse in der Überprüfung von Nachweisen, die anhand eines Vergleichs mit einem Referenzsystem geführt worden sind, |
+| 4.3 | für Prüfsachverständige erforderlich, die Tätigkeiten nach § 2 Absatz 2 Nummer 6 durchführen wollen: vertiefte Kenntnisse in der Überprüfung von Nachweisen, die über eine explizite Risikoabschätzung geführt worden sind. |
+
+### Anlage 2 — (§ 4 Absatz 2 Nummer 3) Berufserfahrung
+
+(Fundstelle: BGBl. I 2020, 2084 - 2085)
+
+1. Für die bautechnische Prüfung der Nachweise von Ingenieurbau-, Oberbau- und Hochbau-Anlagen
+
+| Übersicht über die Voraussetzungen für die Anerkennung als Prüfsachverständiger für die Fach- und Teilgebiete |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| Besondere Anerkennungsvoraussetzungen | Ingenieurbau | Oberbau | Hochbau (vorbeu- gender baulicher Brand- schutz) |  |  |  |
+| Erstmalige Anerkennung: N Erweiterung der Anerkennung: E | Teilgebiet Brückenbau einschließ- lich des konstruk- tiven Inge- nieurbaus | Teilgebiet Brückenbau einschließ- lich des konstruk- tiven Inge- nieurbaus Tätigkeits- bereich: Schweiß- technik | Teilgebiet Geotechnik und Tunnelbau | Teilgebiet Geotechnik und Tunnelbau Tätigkeits- bereich: Felsbau |  |  |
+| Praktische Berufserfahrung mehr als | 10 Jahre | 10 Jahre | 10 Jahre | 10 Jahre | 10 Jahre | 5 Jahre |
+| Berufserfahrung bei der Anfertigung von Standsicherheitsnachweisen von statisch und konstruktiv schwierigen Bauvorhaben | N, E |  | N, E | N, E |  |  |
+| Berufserfahrung bei der bautechnischen Prüfung als Mitarbeiter einer Bauaufsichtsbehörde, eines Prüfamtes oder eines anerkannten Prüfers für bautechnische Nachweise im Eisenbahnbau | N, E | N, E | N, E | N, E |  |  |
+| Berufserfahrung bei der Bauleitung oder der Überwachung statisch und konstruktiv schwieriger Bauvorhaben | N, E | N, E | N, E | N, E |  |  |
+| Anerkennung als Prüfingenieur eines Bundeslandes für das Teilgebiet, für das die Anerkennung als Prüfsachverständiger beantragt wird (fakultativ) | N, E |  |  |  |  |  |
+| Anerkennung als Schweißfachingenieur |  | N, E |  |  |  |  |
+| Anerkennung als Prüfsachverständiger für das Teilgebiet Felsbau oder Nachweis über eine Qualifikation als Geologe |  |  |  | N, E |  |  |
+| Berufserfahrung in der Planung, Prüfung und Ausführung von Oberbauanlagen |  |  |  |  | N |  |
+| Berufserfahrung in der brandschutztechnischen Planung, Prüfung und Ausführung von Gebäuden im Bereich: |  |  |  |  |  | N |
+| – | des abwehrenden Brandschutzes, |  |  |  |  |  |
+| – | des Brandverhaltens von Bauprodukten und |  |  |  |  |  |
+| – | des anlagentechnischen Brandschutzes |  |  |  |  |  |
+| sowie Kenntnis des einschlägigen Regelwerks und der Nachweisverfahren in diesen Bereichen |  |  |  |  |  |  |
+
+| 2. | Für die Planprüfung von Signal-, Telekommunikations- oder elektrotechnischen Anlagen |
+| --- | --- |
+| 2.1 | Bei erstmaliger Anerkennung oder bei Erweiterung der Anerkennung auf ein weiteres Fachgebiet: |
+| 2.1.1 | dreijährige Tätigkeit als Planer oder Planprüfer innerhalb des Fachgebietes und |
+| 2.1.2 | Bearbeitung von mindestens zehn Projekten innerhalb des Fachgebietes, deren Mangelfreiheit im Hinblick auf sicherheitsrelevante Fehler von einem anerkannten Prüfsachverständigen für die Planprüfung bestätigt wird. |
+|  | In Abstimmung mit der zuständigen Behörde kann in besonderen Fällen eine abweichende Anzahl von Projekten nach Nummer 2.1.2 festgelegt werden. |
+| 2.2 | Bei Erweiterung der Anerkennung im selben Teilgebiet: |
+|  | Besuch geeigneter Lehrveranstaltungen. |
+| 2.3 | Bei Erweiterung der Anerkennung für ein weiteres Teilgebiet im selben Fachgebiet: |
+| 2.3.1 | zweijährige Tätigkeit als Planer oder Planprüfer im betreffenden Fachgebiet, |
+| 2.3.2 | Besuch geeigneter Lehrveranstaltungen des neuen Teilgebietes und |
+| 2.3.3 | erfolgreiche Planprüfung einer geeigneten Baumaßnahme im neuen Teilgebiet unter Aufsicht eines anerkannten Prüfsachverständigen für die Planprüfung. |
+| 3. | Für die Abnahmeprüfung von Signal-, Telekommunikations- oder elektrotechnischen Anlagen |
+| 3.1 | Bei erstmaliger Anerkennung oder bei Erweiterung der Anerkennung auf ein weiteres Fachgebiet: |
+| 3.1.1 | zweijährige Tätigkeit als Planer oder Anerkennung als Prüfsachverständiger für die Planprüfung für das Fachgebiet oder Mitarbeit als „Helfer bei der Abnahme der Anlagen“ an zehn geeigneten Projekten und |
+| 3.1.2 | erfolgreiche Abnahmeprüfung im Fachgebiet unter Aufsicht eines anerkannten Prüfsachverständigen für die Abnahmeprüfung einer großen und einer kleinen Baumaßnahme. |
+|  | In Abstimmung mit der zuständigen Behörde kann in besonderen Fällen eine abweichende Anzahl von Projekten nach Nummer 3.1.1 festgelegt werden. |
+| 3.2 | Bei Erweiterung der Anerkennung im selben Teilgebiet: |
+|  | Besuch geeigneter Lehrveranstaltungen. |
+| 3.3 | Bei Erweiterung der Anerkennung für ein weiteres Teilgebiet im selben Fachgebiet: |
+| 3.3.1 | zweijährige Tätigkeit als Abnahmeprüfer im betreffenden Fachgebiet, |
+| 3.3.2 | Besuch geeigneter Lehrveranstaltungen des neuen Teilgebietes und |
+| 3.3.3 | erfolgreiche Abnahmeprüfung einer geeigneten Baumaßnahme im neuen Teilgebiet unter Aufsicht eines anerkannten Prüfsachverständigen für die Abnahmeprüfung. |
+| 4. | Für die Zulassungsprüfung |
+| 4.1 | Bei erstmaliger Anerkennung oder bei Erweiterung der Anerkennung auf ein weiteres Fachgebiet: |
+| 4.1.1 | dreijährige Tätigkeit betreffend die Erstellung von Nachweisen zur Einhaltung von normativ vorgegebenen Anforderungen oder die Begutachtung solcher Nachweise und |
+| 4.1.2 | erfolgreiche Zulassungsprüfung in mindestens zwei geeigneten Projekten unter Aufsicht eines anerkannten Prüfsachverständigen für die Zulassungsprüfung. |
+| 4.2 | Bei Erweiterung der Anerkennung für ein weiteres Teilgebiet im selben Fachgebiet: |
+| 4.2.1 | zweijährige Tätigkeit als Zulassungsprüfer im betreffenden Fachgebiet und |
+| 4.2.2 | erfolgreiche Zulassungsprüfung in mindestens zwei geeigneten Projekten im neuen Teilgebiet unter Aufsicht eines anerkannten Prüfsachverständigen für die Zulassungsprüfung. |
+| 5. | Für die Prüfung bei festgestellten Abweichungen von nationalen technischen Vorschriften oder behördlichen Entscheidungen |
+| 5.1 | Bei erstmaliger Anerkennung oder bei Erweiterung der Anerkennung auf ein weiteres Fachgebiet: |
+| 5.1.1 | dreijährige Tätigkeit nach den §§ 9 bis 12 als Prüfsachverständiger in dem Fachgebiet, für das er künftig die Prüfungen bei festgestellten Abweichungen durchführen möchte, und |
+| 5.1.2 | erfolgreiche Prüfung nach § 13 in mindestens fünf geeigneten Projekten unter Aufsicht eines anerkannten Prüfsachverständigen für die Prüfung nach § 13. |
+| 5.2 | Bei Erweiterung der Anerkennung für ein weiteres Teilgebiet im selben Fachgebiet: |
+| 5.2.1 | zweijährige Tätigkeit als Prüfer, der Tätigkeiten nach § 2 Absatz 2 Nummer 5 oder 6 im betreffenden Fachgebiet durchführt, und |
+| 5.2.2 | erfolgreiche Prüfung nach § 13 in mindestens zwei geeigneten Projekten im neuen Teilgebiet unter Aufsicht eines anerkannten Prüfsachverständigen für die Prüfung nach § 13. |

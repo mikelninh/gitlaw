@@ -2,11 +2,35 @@
 
 **Abkürzung:** VSchwKrSchV
 **Ausfertigungsdatum:** 1994-03-04
-**Stand:** Neugefasst durch Bek. v. 11.4.2001 I 604;
+**Stand:** Zuletzt geändert durch Art. 133 G v. 29.3.2017 I 626
+**Hinweis:** Neugefasst durch Bek. v. 11.4.2001 I 604;
 
 ---
 
 ### Inhaltsübersicht
+
+| Abschnitt 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeine Bestimmungen | §§ 1 bis 3 |  |
+|  |  | Begriffsbestimmungen | § 1 |
+|  |  | Impfverbot | § 2 |
+|  |  | Untersuchungen, Maßregeln beim Einstellen | § 3 |
+| Abschnitt 2 |  |  |  |
+|  | Schutzmaßregeln bei Ausbruch oder Verdacht des Ausbruchs der Seuche | §§ 4 bis 14 |  |
+|  |  | Schutzmaßregeln vor amtlicher Feststellung | § 4 |
+|  |  | Öffentliche Bekanntmachung | § 5 |
+|  |  | Sperre des Betriebes oder sonstigen Standortes | § 6 |
+|  |  | Tötung und unschädliche Beseitigung | § 7 |
+|  |  | Ausnahmen | § 8 |
+|  |  | Sperrbezirk | § 9 |
+|  |  | Beobachtungsgebiet | § 10 |
+|  |  | Schutzmaßregeln bei Ansteckungsverdacht | § 11 |
+|  |  | Desinfektion | § 12 |
+|  |  | Schutzmaßregeln auf Tierausstellungen, auf dem Transport und in Schlachtstätten | § 13 |
+|  |  | Aufhebung von Schutzmaßregeln | § 14 |
+| Abschnitt 3 |  |  |  |
+|  | Schlussbestimmungen | § 15 |  |
+|  |  | Ordnungswidrigkeiten | § 15 |
 
 ## Abschnitt 1: Allgemeine Bestimmungen
 
@@ -14,7 +38,13 @@
 
 Im Sinne dieser Verordnung liegen vor:
 
-1. Ausbruch der Vesikulären Schweinekrankheit, wenn diese durcha)virologische Untersuchung oder b)serologische Untersuchung in Verbindung mit klinischen oder epidemiologischen Anhaltspunkten virologische Untersuchung oder serologische Untersuchung in Verbindung mit klinischen oder epidemiologischen Anhaltspunkten nach dem Anhang der Entscheidung 2000/428/EG der Kommission vom 4. Juli 2000 zur Festlegung von Diagnosemethoden, Probenahmeverfahren und Kriterien für die Auswertung der Ergebnisse von Laboruntersuchungen zur Bestätigung und Differentialdiagnose der vesikulären Schweinekrankheit (ABl. EG Nr. L 167 S. 22) in der jeweils geltenden Fassung nachgewiesen wird;
+1. Ausbruch der Vesikulären Schweinekrankheit, wenn diese durch
+
+a) virologische Untersuchung oder
+
+b) serologische Untersuchung in Verbindung mit klinischen oder epidemiologischen Anhaltspunkten
+
+nach dem Anhang der Entscheidung 2000/428/EG der Kommission vom 4. Juli 2000 zur Festlegung von Diagnosemethoden, Probenahmeverfahren und Kriterien für die Auswertung der Ergebnisse von Laboruntersuchungen zur Bestätigung und Differentialdiagnose der vesikulären Schweinekrankheit (ABl. EG Nr. L 167 S. 22) in der jeweils geltenden Fassung nachgewiesen wird;
 
 2. Verdacht des Ausbruchs der Vesikulären Schweinekrankheit, wenn das Ergebnis der klinischen Untersuchung oder der serologischen Untersuchung nach dem Anhang der Entscheidung 2000/428/EG den Ausbruch der Vesikulären Schweinekrankheit befürchten lässt.
 
@@ -30,10 +60,15 @@ Die zuständige Behörde kann, wenn es aus Gründen der Seuchenbekämpfung erfor
 
 1. für Schweine eines bestimmten Gebietes eine amtstierärztliche Untersuchung auf Vesikuläre Schweinekrankheit einschließlich der Entnahme erforderlicher Proben zur Untersuchung,
 
-2. für Schweine, die in einen Bestand eingestellt werden sollen,a)eine Untersuchung, b)eine Absonderung oder c)eine behördliche Beobachtung. eine Untersuchung, eine Absonderung oder eine behördliche Beobachtung.
+2. für Schweine, die in einen Bestand eingestellt werden sollen,
 
-## Abschnitt 2: Schutzmaßregeln bei Ausbruch oder
-Verdacht des Ausbruchs der Seuche
+a) eine Untersuchung,
+
+b) eine Absonderung oder
+
+c) eine behördliche Beobachtung.
+
+## Abschnitt 2: Schutzmaßregeln bei Ausbruch oder Verdacht des Ausbruchs der Seuche
 
 ### § 4 — Schutzmaßregeln vor amtlicher Feststellung
 
@@ -101,9 +136,25 @@ Bei Betrieben mit gesonderten Betriebseinheiten kann die zuständige Behörde f�
 
 2. Während der ersten 21 Tage nach Festlegung des Sperrbezirks dürfen Schweine nicht aus ihrem Bestand verbracht werden. Die zuständige Behörde kann das Verbringen von Schweinen zu diagnostischen Zwecken oder zur Tötung und unschädlichen Beseitigung genehmigen. Verendete oder getötete Schweine dürfen nur zu diagnostischen Zwecken oder zur unschädlichen Beseitigung verbracht werden.
 
-3. Nach Ablauf der ersten 21 Tage nach Festlegung des Sperrbezirks dürfen Schweine nur mit Genehmigung der zuständigen Behörde innerhalb des Sperrbezirks oder aus dem Sperrbezirk verbracht werden. Das Verbringen aus dem Sperrbezirk wird nur zur sofortigen Schlachtung, zu diagnostischen Zwecken oder zur sofortigen Tötung und unschädlichen Beseitigung genehmigt. Das Verbringen zur sofortigen Schlachtung wird nur genehmigt, wenna)auf Grund der klinischen Untersuchung sämtlicher Schweine des Betriebes oder sonstigen Standortes durch den beamteten Tierarzt das Vorhandensein seuchenverdächtiger Tiere ausgeschlossen werden kann und b)sichergestellt ist, dass die zu verbringenden Schweine durch Ohrmarken oder Tätowierung zusätzlich zur Kennzeichnung nach § 19b der Viehverkehrsverordnung gekennzeichnet und in verplombten Fahrzeugen befördert werden. auf Grund der klinischen Untersuchung sämtlicher Schweine des Betriebes oder sonstigen Standortes durch den beamteten Tierarzt das Vorhandensein seuchenverdächtiger Tiere ausgeschlossen werden kann und sichergestellt ist, dass die zu verbringenden Schweine durch Ohrmarken oder Tätowierung zusätzlich zur Kennzeichnung nach § 19b der Viehverkehrsverordnung gekennzeichnet und in verplombten Fahrzeugen befördert werden. In der Schlachtstätte sind diese Schweine von anderen Schweinen getrennt zu halten und zu schlachten.
+3. Nach Ablauf der ersten 21 Tage nach Festlegung des Sperrbezirks dürfen Schweine nur mit Genehmigung der zuständigen Behörde innerhalb des Sperrbezirks oder aus dem Sperrbezirk verbracht werden. Das Verbringen aus dem Sperrbezirk wird nur zur sofortigen Schlachtung, zu diagnostischen Zwecken oder zur sofortigen Tötung und unschädlichen Beseitigung genehmigt. Das Verbringen zur sofortigen Schlachtung wird nur genehmigt, wenn
 
-4. Frisches Fleisch von Schweinen aus dem Sperrbezirk, die nach Ablauf der ersten 21 Tage nach Festlegung des Sperrbezirks geschlachtet worden sind, darf innerstaatlich nur verbracht werden, soweita)das Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. EG 2003 Nr. L 18 S. 11) in der jeweils geltenden Fassung versehen ist, b)sichergestellt ist, dass das Fleischaa)getrennt gewonnen, zerlegt, befördert oder gelagert wird, soweit es für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt ist, und bb)nicht in Fleischerzeugnisse gelangt oder zu Fleischerzeugnissen verarbeitet wird, die für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt sind. Satz 1 Buchstabe b Doppelbuchstabe bb gilt nicht, soweit das Fleisch nach Anhang III der Richtlinie 2002/99/EG behandelt worden ist. das Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. EG 2003 Nr. L 18 S. 11) in der jeweils geltenden Fassung versehen ist, sichergestellt ist, dass das Fleischaa)getrennt gewonnen, zerlegt, befördert oder gelagert wird, soweit es für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt ist, und bb)nicht in Fleischerzeugnisse gelangt oder zu Fleischerzeugnissen verarbeitet wird, die für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt sind. getrennt gewonnen, zerlegt, befördert oder gelagert wird, soweit es für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt ist, und nicht in Fleischerzeugnisse gelangt oder zu Fleischerzeugnissen verarbeitet wird, die für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt sind. Satz 1 Buchstabe b Doppelbuchstabe bb gilt nicht, soweit das Fleisch nach Anhang III der Richtlinie 2002/99/EG behandelt worden ist.
+a) auf Grund der klinischen Untersuchung sämtlicher Schweine des Betriebes oder sonstigen Standortes durch den beamteten Tierarzt das Vorhandensein seuchenverdächtiger Tiere ausgeschlossen werden kann und
+
+b) sichergestellt ist, dass die zu verbringenden Schweine durch Ohrmarken oder Tätowierung zusätzlich zur Kennzeichnung nach § 19b der Viehverkehrsverordnung gekennzeichnet und in verplombten Fahrzeugen befördert werden.
+
+In der Schlachtstätte sind diese Schweine von anderen Schweinen getrennt zu halten und zu schlachten.
+
+4. Frisches Fleisch von Schweinen aus dem Sperrbezirk, die nach Ablauf der ersten 21 Tage nach Festlegung des Sperrbezirks geschlachtet worden sind, darf innerstaatlich nur verbracht werden, soweit
+
+a) das Fleisch mit einem Genusstauglichkeitskennzeichen nach Anhang II der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. EG 2003 Nr. L 18 S. 11) in der jeweils geltenden Fassung versehen ist,
+
+b) sichergestellt ist, dass das Fleisch
+
+aa) getrennt gewonnen, zerlegt, befördert oder gelagert wird, soweit es für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt ist, und
+
+bb) nicht in Fleischerzeugnisse gelangt oder zu Fleischerzeugnissen verarbeitet wird, die für das innergemeinschaftliche Verbringen oder die Ausfuhr bestimmt sind.
+
+Satz 1 Buchstabe b Doppelbuchstabe bb gilt nicht, soweit das Fleisch nach Anhang III der Richtlinie 2002/99/EG behandelt worden ist.
 
 5. Auf öffentlichen oder privaten Wegen, ausgenommen auf betrieblichen Wegen, dürfen Schweine nicht verbracht werden. Die zuständige Behörde kann Ausnahmen für das Verbringen von Schlachtschweinen, die von außerhalb des Sperrgebietes stammen und in einem im Sperrgebiet gelegenen Schlachthof geschlachtet werden sollen, genehmigen.
 
@@ -114,6 +165,8 @@ Bei Betrieben mit gesonderten Betriebseinheiten kann die zuständige Behörde f�
 1. die erneute Festlegung des Sperrbezirks zu einem Verbringungsverbot von mehr als 21 Tagen führt und
 
 2. ohne ein Verbringen tierschutzrechtliche Vorschriften nicht eingehalten werden können.
+
+Für das Verbringen gilt Absatz 2 Nr. 3 Satz 2, 3 und 4 entsprechend.
 
 (4) Wer in einem Sperrbezirk Schweine hält, hat dies unter Angabe der Nutzungsart und des Standortes der Tiere sowie der Größe des Bestandes unverzüglich der zuständigen Behörde anzuzeigen. In einem Sperrbezirk hat der Besitzer seinen Schweinebestand nach näherer Anweisung der zuständigen Behörde auf Vesikuläre Schweinekrankheit untersuchen zu lassen.
 
@@ -127,7 +180,15 @@ Bei Betrieben mit gesonderten Betriebseinheiten kann die zuständige Behörde f�
 
 2. Innerhalb des Beobachtungsgebietes dürfen Schweine außer zur Schlachtung nur verbracht werden, wenn während der letzten 21 Tage vor dem Verbringen keine Schweine in den Bestand eingestellt worden sind.
 
-3. Die zuständige Behörde kann das Verbringen von Schweinen aus dem Beobachtungsgebiet genehmigen, wenna)auf Grund der klinischen Untersuchung sämtlicher Schweine des Betriebes oder sonstigen Standortes durch den beamteten Tierarzt 48 Stunden vor dem Verbringen das Vorhandensein seuchenverdächtiger Schweine ausgeschlossen werden kann, b)die zu verbringenden Schweine innerhalb von 14 Tagen vor dem Verbringen stichprobenweise serologisch mit negativem Ergebnis auf Vesikuläre Schweinekrankheit untersucht worden sind und c)sichergestellt ist, dass die zu verbringenden Schweine durch Ohrmarken oder Tätowierung zusätzlich zur Kennzeichnung nach § 19b der Viehverkehrsverordnung gekennzeichnet werden. auf Grund der klinischen Untersuchung sämtlicher Schweine des Betriebes oder sonstigen Standortes durch den beamteten Tierarzt 48 Stunden vor dem Verbringen das Vorhandensein seuchenverdächtiger Schweine ausgeschlossen werden kann, die zu verbringenden Schweine innerhalb von 14 Tagen vor dem Verbringen stichprobenweise serologisch mit negativem Ergebnis auf Vesikuläre Schweinekrankheit untersucht worden sind und sichergestellt ist, dass die zu verbringenden Schweine durch Ohrmarken oder Tätowierung zusätzlich zur Kennzeichnung nach § 19b der Viehverkehrsverordnung gekennzeichnet werden. Bei Schlachtschweinen ist die serologische Untersuchung nach Satz 1 Buchstabe b vor dem Verbringen entbehrlich, wenn sichergestellt ist, dass diese Untersuchung nach dem Schlachten durchgeführt wird.
+3. Die zuständige Behörde kann das Verbringen von Schweinen aus dem Beobachtungsgebiet genehmigen, wenn
+
+a) auf Grund der klinischen Untersuchung sämtlicher Schweine des Betriebes oder sonstigen Standortes durch den beamteten Tierarzt 48 Stunden vor dem Verbringen das Vorhandensein seuchenverdächtiger Schweine ausgeschlossen werden kann,
+
+b) die zu verbringenden Schweine innerhalb von 14 Tagen vor dem Verbringen stichprobenweise serologisch mit negativem Ergebnis auf Vesikuläre Schweinekrankheit untersucht worden sind und
+
+c) sichergestellt ist, dass die zu verbringenden Schweine durch Ohrmarken oder Tätowierung zusätzlich zur Kennzeichnung nach § 19b der Viehverkehrsverordnung gekennzeichnet werden.
+
+Bei Schlachtschweinen ist die serologische Untersuchung nach Satz 1 Buchstabe b vor dem Verbringen entbehrlich, wenn sichergestellt ist, dass diese Untersuchung nach dem Schlachten durchgeführt wird.
 
 (3) § 9 Abs. 4 Satz 1 gilt entsprechend.
 
@@ -139,6 +200,8 @@ Bei Betrieben mit gesonderten Betriebseinheiten kann die zuständige Behörde f�
 
 2. in welche die Seuche bereits weiterverschleppt
 
+worden sein kann, die behördliche Beobachtung an. Die zuständige Behörde kann virologische und serologische Untersuchungen anordnen.
+
 (2) Schweine dürfen aus Betrieben oder von sonstigen Standorten, die der behördlichen Beobachtung unterliegen, für die Dauer von 28 Tagen nicht verbracht werden. Die zuständige Behörde kann Ausnahmen für das Verbringen von Schweinen zur sofortigen Schlachtung in einen von ihr bestimmten Schlachthof, zu diagnostischen Zwecken oder zur sofortigen Tötung und unschädlichen Beseitigung genehmigen. Vor Erteilung einer Genehmigung untersucht der beamtete Tierarzt den Bestand so, dass das Vorhandensein seuchenverdächtiger Schweine in dem Betrieb oder an dem sonstigen Standort ausgeschlossen werden kann. Die zuständige Behörde kann für die der behördlichen Beobachtung unterliegenden Betriebe oder sonstigen Standorte die Tötung der ansteckungsverdächtigen Schweine anordnen. Im Übrigen gilt § 4 Abs. 1 Nr. 1, 2, 4 und 5 entsprechend.
 
 (3) Bei Betrieben mit gesonderten Betriebseinheiten kann die zuständige Behörde nicht betroffene Betriebseinheiten von der behördlichen Beobachtung ausnehmen, sofern diese nach dem Gutachten des beamteten Tierarztes auf Grund ihrer Struktur, ihres Umfangs und ihrer Funktion in Bezug auf die Haltung einschließlich der Fütterung so vollständig gesondert sind, dass eine Ausbreitung des Seuchenerregers auf sie nicht anzunehmen ist.
@@ -149,14 +212,19 @@ Bei Betrieben mit gesonderten Betriebseinheiten kann die zuständige Behörde f�
 
 (2) Der Besitzer muss Dung von Schweinen an einen für Schweine unzugänglichen Ort packen, mit einem geeigneten Desinfektionsmittel übergießen und mindestens drei Wochen lagern. Flüssige Stallabgänge muss er nach näherer Anweisung des beamteten Tierarztes desinfizieren. Futter und Einstreu, die Träger des Seuchenerregers sein können, muss er verbrennen oder zusammen mit dem Dung behandeln.
 
-### § 13 — Schutzmaßregeln auf Tierausstellungen, auf dem
-Transport und in Schlachtstätten
+### § 13 — Schutzmaßregeln auf Tierausstellungen, auf dem Transport und in Schlachtstätten
 
 (1) Wird bei Schweinen, die sich auf Tiermärkten, Tierausstellungen oder Veranstaltungen ähnlicher Art oder auf dem Transport befinden, der Ausbruch oder der Verdacht des Ausbruchs der Vesikulären Schweinekrankheit amtlich festgestellt oder liegt Ansteckungsverdacht vor, so kann die zuständige Behörde die Maßregeln nach den §§ 4 bis 12 und 14 sinngemäß anordnen.
 
 (2) Wird bei Schweinen, die sich in einer Schlachtstätte befinden, Vesikuläre Schweinekrankheit festgestellt,
 
-1. ordnet die zuständige Behörde unverzüglicha)die Tötung und unschädliche Beseitigung der seuchenkranken und verdächtigen Schweine und die Schlachtung der übrigen in der Schlachtstätte befindlichen Schweine sowie b)die unschädliche Beseitigung der Tierkörper und Tierkörperteile, die Träger des Seuchenerregers sein können, die Tötung und unschädliche Beseitigung der seuchenkranken und verdächtigen Schweine und die Schlachtung der übrigen in der Schlachtstätte befindlichen Schweine sowie die unschädliche Beseitigung der Tierkörper und Tierkörperteile, die Träger des Seuchenerregers sein können, an;
+1. ordnet die zuständige Behörde unverzüglich
+
+a) die Tötung und unschädliche Beseitigung der seuchenkranken und verdächtigen Schweine und die Schlachtung der übrigen in der Schlachtstätte befindlichen Schweine sowie
+
+b) die unschädliche Beseitigung der Tierkörper und Tierkörperteile, die Träger des Seuchenerregers sein können,
+
+an;
 
 2. sind Gebäude, Einrichtungen und Transportmittel nach näherer Anweisung des beamteten Tierarztes zu reinigen und zu desinfizieren;
 
@@ -168,7 +236,9 @@ Transport und in Schlachtstätten
 
 (2) Die Vesikuläre Schweinekrankheit gilt als erloschen, wenn
 
-1. a)alle Schweine des Betriebes oder sonstigen Standortes verendet oder getötet und unschädlich beseitigt worden sind oder b)im Falle des § 8 die Schweine der betroffenen Betriebseinheit verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen einer nicht betroffenen Betriebseinheit innerhalb von 28 Tagen nach der unschädlichen Beseitigung der Schweine der betroffenen Betriebseinheit keine Anzeichen, die auf die Vesikuläre Schweinekrankheit hinweisen, festgestellt worden sind, alle Schweine des Betriebes oder sonstigen Standortes verendet oder getötet und unschädlich beseitigt worden sind oder im Falle des § 8 die Schweine der betroffenen Betriebseinheit verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen einer nicht betroffenen Betriebseinheit innerhalb von 28 Tagen nach der unschädlichen Beseitigung der Schweine der betroffenen Betriebseinheit keine Anzeichen, die auf die Vesikuläre Schweinekrankheit hinweisen, festgestellt worden sind,
+1. a) alle Schweine des Betriebes oder sonstigen Standortes verendet oder getötet und unschädlich beseitigt worden sind oder
+
+b) im Falle des § 8 die Schweine der betroffenen Betriebseinheit verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen einer nicht betroffenen Betriebseinheit innerhalb von 28 Tagen nach der unschädlichen Beseitigung der Schweine der betroffenen Betriebseinheit keine Anzeichen, die auf die Vesikuläre Schweinekrankheit hinweisen, festgestellt worden sind,
 
 2. die Schadnagerbekämpfung, Reinigung und Desinfektion nach näherer Anweisung des beamteten Tierarztes durchgeführt und von ihm abgenommen worden sind und
 

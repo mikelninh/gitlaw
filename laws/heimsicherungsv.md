@@ -8,6 +8,39 @@
 
 ### Inhaltsübersicht
 
+| Erster Teil |  |  |
+| --- | --- | --- |
+| Allgemeine Vorschriften |  |  |
+|  | Anwendungsbereich | § 1 |
+|  | Begriff des Trägers | § 2 |
+|  | Verpflichtung anderer Personen | § 3 |
+|  | Zwingende Vorschriften | § 4 |
+| Zweiter Teil |  |  |
+| Pflichten des Trägers |  |  |
+|  | Anzeige- und Informationspflicht | § 5 |
+|  | Verwendungszweck | § 6 |
+|  | Beschränkungen | § 7 |
+|  | Getrennte Verwaltung | § 8 |
+|  | Leistungen zum Betrieb | § 9 |
+|  | Verrechnung, Rückzahlung | § 10 |
+|  | Sicherheitsleistungen | § 11 |
+|  | Formen der Sicherheit | § 12 |
+|  | Versicherungspflicht | § 13 |
+|  | Auskunftspflicht | § 14 |
+|  | Rechnungslegung | § 15 |
+| Dritter Teil |  |  |
+| Prüfung der Einhaltung der Pflichten |  |  |
+|  | Prüfung | § 16 |
+|  | Aufzeichnungspflicht | § 17 |
+|  | Prüfer | § 18 |
+|  | Prüfungsbericht | § 19 |
+| Vierter Teil |  |  |
+| Ordnungswidrigkeiten und Schlußvorschriften |  |  |
+|  | Ordnungswidrigkeiten | § 20 |
+|  | Übergangsvorschriften und Befreiungen | § 21 |
+|  | Berlin-Klausel | § 22 |
+|  | Inkrafttreten | § 23 |
+
 ### Eingangsformel
 
 Auf Grund des § 14 Abs. 4 des Heimgesetzes vom 7. August 1974 (BGBl. I S. 1873) wird im Einvernehmen mit dem Bundesminister für Wirtschaft mit Zustimmung des Bundesrates verordnet:
@@ -60,7 +93,13 @@ Die Pflichten des Trägers nach dieser Verordnung einschließlich der Pflichten 
 
 3. in den Fällen des Erwerbs und der Ausstattung von Einrichtungen aus der von dem Träger zu entrichtenden Vergütung.
 
+Für die Ermittlung der Eigenleistungen findet § 15 der Zweiten Berechnungsverordnung entsprechend Anwendung.
+
+(4) Die zuständige Behörde kann Ausnahmen von Absatz 2 zulassen, wenn der Träger unmittelbar und ausschließlich steuerbegünstigte Zwecke im Sinne der §§ 51 bis 68 der Abgabenordnung vom 16. März 1976 (BGBl. I S. 613), zuletzt geändert durch Gesetz vom 28. Februar 1978 (BGBl. I S. 333), verfolgt.
+
 ### § 8 — Getrennte Verwaltung
+
+(1) Der Träger hat die ihm gewährten Leistungen im Sinne des § 1 bis zu ihrer bestimmungsmäßigen Verwendung getrennt von seinem Vermögen durch die Einrichtung eines Sonderkontos für Rechnung der einzelnen Bewerber oder Bewohner bei einem Kreditinstitut zu verwalten. Hierbei sind Name und Anschrift des Bewerbers oder des Bewohners anzugeben. Das Kreditinstitut muß eine Erlaubnis zum Geschäftsbetrieb nach dem Gesetz über das Kreditwesen in der Fassung der Bekanntmachung vom 3. Mai 1976 (BGBl. I S. 1121), geändert durch Artikel 72 des Einführungsgesetzes zur Abgabenordnung vom 14. Dezember 1976 (BGBl. I S. 3341), besitzen.
 
 (2) Der Träger hat das Kreditinstitut zu verpflichten, den Bewohner oder Bewerber unverzüglich zu benachrichtigen, wenn die Einlage von dritter Seite gepfändet oder das Konkursverfahren oder das Vergleichsverfahren zur Abwendung des Konkurses über das Vermögen des Trägers eröffnet wird. Er hat das Kreditinstitut ferner zu verpflichten, dem Bewohner oder Bewerber jederzeit Auskunft über den Stand seines Kontos zu erteilen.
 
@@ -178,7 +217,13 @@ Der Träger hat vom Zeitpunkt der Entgegennahme der Leistungen im Sinne des § 1
 
 1. Wirtschaftsprüfer, vereidigte Buchprüfer, Wirtschaftsprüfungs- und Buchprüfungsgesellschaften,
 
-2. Prüfungsverbände, zu deren gesetzlichem oder satzungsmäßigem Zweck die regelmäßige und außerordentliche Prüfung ihrer Mitglieder gehört, soferna)von ihren gesetzlichen Vertretern mindestens einer Wirtschaftsprüfer ist, b)sie die Voraussetzungen des § 63b Abs. 5 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4125-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 6 Nr. 4 des Gesetzes vom 29. Juli 1976 (BGBl. I S. 2034), erfüllen oder c)sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen, von ihren gesetzlichen Vertretern mindestens einer Wirtschaftsprüfer ist, sie die Voraussetzungen des § 63b Abs. 5 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4125-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 6 Nr. 4 des Gesetzes vom 29. Juli 1976 (BGBl. I S. 2034), erfüllen oder sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen,
+2. Prüfungsverbände, zu deren gesetzlichem oder satzungsmäßigem Zweck die regelmäßige und außerordentliche Prüfung ihrer Mitglieder gehört, sofern
+
+a) von ihren gesetzlichen Vertretern mindestens einer Wirtschaftsprüfer ist,
+
+b) sie die Voraussetzungen des § 63b Abs. 5 des Gesetzes betreffend die Erwerbs- und Wirtschaftsgenossenschaften in der im Bundesgesetzblatt Teil III, Gliederungsnummer 4125-1, veröffentlichten bereinigten Fassung, zuletzt geändert durch Artikel 6 Nr. 4 des Gesetzes vom 29. Juli 1976 (BGBl. I S. 2034), erfüllen oder
+
+c) sie sich für ihre Prüfungstätigkeit selbständiger Wirtschaftsprüfer oder vereidigter Buchprüfer oder einer Wirtschaftsprüfungs- oder Buchprüfungsgesellschaft bedienen,
 
 3. sonstige Personen, die öffentlich bestellt oder zugelassen worden sind und auf Grund ihrer Vorbildung und Erfahrung in der Lage sind, eine ordnungsgemäße Prüfung durchzuführen.
 
@@ -235,3 +280,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung
 Diese Verordnung tritt am ersten Tage des auf die Verkündung folgenden vierten Kalendermonats in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Jugend, Familie und Gesundheit

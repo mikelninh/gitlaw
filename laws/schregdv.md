@@ -2,7 +2,8 @@
 
 **Abkürzung:** SchRegDV
 **Ausfertigungsdatum:** 1980-11-24
-**Stand:** Neugefasst durch Bek. v. 30.11.1994 I 3631; 1995 I 249;
+**Stand:** zuletzt geändert durch Art. 5 G v. 18.6.2026 I Nr. 184
+**Hinweis:** Neugefasst durch Bek. v. 30.11.1994 I 3631; 1995 I 249;
 
 ---
 
@@ -112,9 +113,11 @@ Ist das Registerblatt zu schließen (§ 12 Abs. 1, § 13 Abs. 1, § 14 Abs. 1), 
 
 Zur Bezeichnung des Berechtigten sind im Schiffregister einzutragen:
 
-1. bei natürlichen Personen der Name (Vorname und Familienname), der Beruf und der Wohnort sowie nötigenfalls andere die Berechtigten deutlich kennzeichnende Merkmale;
+1. bei natürlichen Personen Vorname und Familienname, Geburtsdatum und, falls aus den Eintragungsunterlagen ersichtlich, akademische Grade und frühere Familiennamen; ergibt sich das Geburtsdatum nicht aus den Eintragungsunterlagen und ist es dem Registergericht nicht anderweitig bekannt, soll der Wohnort des Berechtigten angegeben werden;
 
 2. bei rechtsfähigen Personengesellschaften und juristischen Personen die Firma oder der Name und der Sitz.
+
+> (+++ § 16: Zur Anwendung vgl. § 81 +++)
 
 ## Dritter Abschnitt: Allgemeine Verfahrensvorschriften
 
@@ -194,6 +197,14 @@ In der Aufschrift sind das Amtsgericht und die Nummer des Registerblatts anzugeb
 
 10. in Spalte 10: die das Flaggenrecht betreffenden Eintragungen (§ 16 Abs. 2, § 17 Abs. 1, 2, § 20 Abs. 4, § 21 Abs. 4 der Schiffsregisterordnung) und ein oder mehrere vom Eigentümer beauftragte Personen, soweit ihre Bestellung Voraussetzung für die Berechtigung zur Führung der Bundesflagge ist.
 
+Für die Eintragungen in Spalte 6 gilt zusätzlich folgendes:
+
+1. Bei Eintragungen in Unterspalte 6c ist den einzutragenden Maßangaben die nach der Überschrift dieser Spalte jeweils maßgebliche Buchstabengruppe beizufügen.
+
+2. Sind die in Spalte 6 Unterspalte a bis d einzutragenden Maßangaben in dem Meßbrief nicht in Metern ausgedrückt, so sind sie in der im Meßbrief angegebenen Maßeinheit einzutragen.
+
+3. In den Fällen des § 11 Abs. 2 der Schiffsregisterordnung sind die Ergebnisse der im Ausland vorgenommenen Vermessung unter Angabe der Urkunde, aus der sie entnommen sind, einzutragen; hierbei sind die Bezeichnung der Urkunde und die Behörde anzugeben, die diese Urkunde ausgestellt hat.
+
 (2) Die erste Eintragung sowie die Löschung sind in Spalte 7, Veränderungen in Spalte 9, die das Flaggenrecht betreffenden Eintragungen in Spalte 10 zu unterschreiben.
 
 ### § 28
@@ -202,13 +213,33 @@ In der Aufschrift sind das Amtsgericht und die Nummer des Registerblatts anzugeb
 
 1. in Spalte 1: die laufende Nummer der Eintragung in Spalte 2;
 
-2. in Spalte 2:a)der Eigentümer, bei einer Reederei die sämtlichen Mitreeder;b)bei mehreren Eigentümern die in § 51 Absatz 1 der Schiffsregisterordnung vorgeschriebenen Angaben;c)bei einer Reederei der Korrespondentreeder; der Eigentümer, bei einer Reederei die sämtlichen Mitreeder; bei mehreren Eigentümern die in § 51 Absatz 1 der Schiffsregisterordnung vorgeschriebenen Angaben; bei einer Reederei der Korrespondentreeder;
+2. in Spalte 2:
+
+a) der Eigentümer, bei einer Reederei die sämtlichen Mitreeder;
+
+b) bei mehreren Eigentümern die in § 51 Absatz 1 der Schiffsregisterordnung vorgeschriebenen Angaben;
+
+c) bei einer Reederei der Korrespondentreeder;
 
 3. in Spalte 3: die Größe der Schiffsparten der einzelnen Mitreeder in Form eines Bruchs; wenn keine Reederei besteht, ist ein waagerechter Strich zu ziehen;
 
 4. in Spalte 4: die laufende Nummer der Eintragung in den Spalten 2 und 3, zu der die Eintragung in Spalte 5 gehört;
 
-5. in Spalte 5:a)bei der ersten Eintragung des Schiffs der Grund des Erwerbs, bei Eigentumsänderungen die Grundlage der Eintragung (Einigungserklärung, Bewilligung der Berichtigung des Schiffsregisters, Erbschein, Europäisches Nachlasszeugnis, Testament, Zuschlagsbeschluß, Ersuchen der zuständigen Behörde usw.);b)der Verzicht auf das Eigentum;c)die Übertragung einer Schiffspart;d)die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum;e)die Schutzvermerke (§ 28 Abs. 2, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen;f)die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen und die Änderungen in der Person des Korrespondentreeders;g)die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke. bei der ersten Eintragung des Schiffs der Grund des Erwerbs, bei Eigentumsänderungen die Grundlage der Eintragung (Einigungserklärung, Bewilligung der Berichtigung des Schiffsregisters, Erbschein, Europäisches Nachlasszeugnis, Testament, Zuschlagsbeschluß, Ersuchen der zuständigen Behörde usw.); der Verzicht auf das Eigentum; die Übertragung einer Schiffspart; die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum; die Schutzvermerke (§ 28 Abs. 2, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen; die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen und die Änderungen in der Person des Korrespondentreeders; die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke.
+5. in Spalte 5:
+
+a) bei der ersten Eintragung des Schiffs der Grund des Erwerbs, bei Eigentumsänderungen die Grundlage der Eintragung (Einigungserklärung, Bewilligung der Berichtigung des Schiffsregisters, Erbschein, Europäisches Nachlasszeugnis, Testament, Zuschlagsbeschluß, Ersuchen der zuständigen Behörde usw.);
+
+b) der Verzicht auf das Eigentum;
+
+c) die Übertragung einer Schiffspart;
+
+d) die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum;
+
+e) die Schutzvermerke (§ 28 Abs. 2, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen;
+
+f) die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen und die Änderungen in der Person des Korrespondentreeders;
+
+g) die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke.
 
 (2) Die Eintragungen sind in Spalte 5 zu unterschreiben.
 
@@ -239,6 +270,8 @@ In der Aufschrift sind das Amtsgericht und die Nummer des Registerblatts anzugeb
 1. wenn sie den Anspruch auf Einräumung eines solchen Rechts sichert, in den Spalten 1 bis 3,
 
 2. in anderen Fällen in den Spalten 4 bis 6.
+
+Bei der Eintragung der Vormerkung ist die rechte Hälfte der Spalte für die endgültige Eintragung freizulassen. Dies gilt jedoch nicht, wenn es sich um eine Vormerkung handelt, die einen Anspruch auf Aufhebung eines Rechts sichert.
 
 (4) Für die Eintragung eines Widerspruchs oder eines Schutzvermerks gilt Absatz 3 entsprechend.
 
@@ -302,13 +335,29 @@ In der Aufschrift sind das Amtsgericht und die Nummer des Registerblatts anzugeb
 
 1. in Spalte 1: die laufende Nummer der Eintragung in Spalte 2;
 
-2. in Spalte 2:a)der Eigentümer des Schiffs oder die Miteigentümer;b)bei mehreren Eigentümern die in § 51 Absatz 1 der Schiffsregisterordnung vorgeschriebenen Angaben; der Eigentümer des Schiffs oder die Miteigentümer; bei mehreren Eigentümern die in § 51 Absatz 1 der Schiffsregisterordnung vorgeschriebenen Angaben;
+2. in Spalte 2:
+
+a) der Eigentümer des Schiffs oder die Miteigentümer;
+
+b) bei mehreren Eigentümern die in § 51 Absatz 1 der Schiffsregisterordnung vorgeschriebenen Angaben;
 
 3. in Spalte 3: bei mehreren Miteigentümern die Größe der den einzelnen Miteigentümern gehörenden Anteile in Form eines Bruchs; bei Alleineigentum ist ein waagerechter Strich zu ziehen;
 
 4. in Spalte 4: die laufende Nummer der Eintragung in den Spalten 2 und 3, zu der die Eintragung in Spalte 5 gehört;
 
-5. in Spalte 5:a)bei der ersten Eintragung des Schiffs der Grund des Erwerbs, bei Eigentumsänderungen die Grundlage der Eintragung (§ 28 Abs. 1 Nr. 5 Buchstabe a);b)der Verzicht auf das Eigentum;c)die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum;d)die Schutzvermerke (§ 28 Abs. 2, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen;e)die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen;f)die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke. bei der ersten Eintragung des Schiffs der Grund des Erwerbs, bei Eigentumsänderungen die Grundlage der Eintragung (§ 28 Abs. 1 Nr. 5 Buchstabe a); der Verzicht auf das Eigentum; die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum; die Schutzvermerke (§ 28 Abs. 2, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen; die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen; die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke.
+5. in Spalte 5:
+
+a) bei der ersten Eintragung des Schiffs der Grund des Erwerbs, bei Eigentumsänderungen die Grundlage der Eintragung (§ 28 Abs. 1 Nr. 5 Buchstabe a);
+
+b) der Verzicht auf das Eigentum;
+
+c) die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum;
+
+d) die Schutzvermerke (§ 28 Abs. 2, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen;
+
+e) die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen;
+
+f) die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke.
 
 (2) Die Eintragungen sind in Spalte 5 zu unterschreiben.
 
@@ -376,9 +425,7 @@ Für den Schiffsbrief sind die Muster maßgebend, die dieser Verordnung als Anla
 
 ### § 45
 
-(1) Das Registergericht hat auf dem Eichschein die Eintragung des Schiffs in das Schiffsregister zu vermerken. In dem Vermerk sind die Nummer des Registerblatts, das Datum der Eintragung und der Heimatort des Schiffs anzugeben. Der Vermerk ist zu unterschreiben und mit dem Stempel des Registergerichts zu versehen.
-
-(2) Die Urkunde ist dem Eigentümer auszuhändigen, wenn der Vermerk nach Absatz 1 erteilt worden ist.
+Für den beglaubigten Auszug aus dem Schiffsbrief ist das Muster maßgebend, das dieser Verordnung als Anlage 7 beigefügt ist. Im Übrigen gelten die §§ 42 und 43 entsprechend.
 
 ## Siebenter Abschnitt: Das Schiffsbauregister
 
@@ -424,9 +471,25 @@ In der Aufschrift sind das Amtsgericht und die Nummer des Registerblatts anzugeb
 
 1. in Spalte 1: die laufende Nummer der Eintragung in Spalte 2;
 
-2. in Spalte 2:a)der Eigentümer des Schiffsbauwerks oder die Miteigentümer, bei einer Baureederei die sämtlichen Mitreeder, gegebenenfalls der Korrespondentreeder;b)bei mehreren Eigentümern die in § 51 Absatz 1 und § 74 der Schiffsregisterordnung vorgeschriebenen Angaben; der Eigentümer des Schiffsbauwerks oder die Miteigentümer, bei einer Baureederei die sämtlichen Mitreeder, gegebenenfalls der Korrespondentreeder; bei mehreren Eigentümern die in § 51 Absatz 1 und § 74 der Schiffsregisterordnung vorgeschriebenen Angaben;
+2. in Spalte 2:
 
-3. in Spalte 3:a)bei der ersten Eintragung des Schiffsbauwerks die Angabe, daß der Eigentümer Inhaber der Schiffswerft ist, oder die Bezeichnung der in § 69 Abs. 2 der Schiffsregisterordnung genannten Urkunde, bei Eigentumsänderungen die Grundlage der Eintragung (§ 28 Abs. 1 Nr. 5 Buchstabe a);b)der Verzicht auf das Eigentum;c)die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum;d)die Schutzvermerke (§ 28 Abs. 2, § 74, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen;e)die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen;f)die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke. bei der ersten Eintragung des Schiffsbauwerks die Angabe, daß der Eigentümer Inhaber der Schiffswerft ist, oder die Bezeichnung der in § 69 Abs. 2 der Schiffsregisterordnung genannten Urkunde, bei Eigentumsänderungen die Grundlage der Eintragung (§ 28 Abs. 1 Nr. 5 Buchstabe a); der Verzicht auf das Eigentum; die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum; die Schutzvermerke (§ 28 Abs. 2, § 74, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen; die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen; die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke.
+a) der Eigentümer des Schiffsbauwerks oder die Miteigentümer, bei einer Baureederei die sämtlichen Mitreeder, gegebenenfalls der Korrespondentreeder;
+
+b) bei mehreren Eigentümern die in § 51 Absatz 1 und § 74 der Schiffsregisterordnung vorgeschriebenen Angaben;
+
+3. in Spalte 3:
+
+a) bei der ersten Eintragung des Schiffsbauwerks die Angabe, daß der Eigentümer Inhaber der Schiffswerft ist, oder die Bezeichnung der in § 69 Abs. 2 der Schiffsregisterordnung genannten Urkunde, bei Eigentumsänderungen die Grundlage der Eintragung (§ 28 Abs. 1 Nr. 5 Buchstabe a);
+
+b) der Verzicht auf das Eigentum;
+
+c) die Vormerkungen und Widersprüche, die sich auf das Eigentum beziehen, sowie Beschränkungen des Eigentümers in der Verfügung über das Eigentum;
+
+d) die Schutzvermerke (§ 28 Abs. 2, § 74, § 81 Abs. 1 der Schiffsregisterordnung), die sich auf das Eigentum beziehen;
+
+e) die Änderungen der Namen, Firmen und sonstigen in Spalte 2 eingetragenen Bezeichnungen;
+
+f) die Löschung der eingetragenen Vormerkungen, Widersprüche, Verfügungsbeschränkungen und Schutzvermerke.
 
 (2) Die Eintragungen sind in Spalte 3 zu unterschreiben.
 
@@ -456,6 +519,8 @@ In der Aufschrift sind das Amtsgericht und die Nummer des Registerblatts anzugeb
 
 2. in anderen Fällen in den Spalten 4 und 5.
 
+Bei der Eintragung der Vormerkung ist die rechte Hälfte der Spalte für die endgültige Eintragung freizulassen. Dies gilt jedoch nicht, wenn es sich um eine Vormerkung handelt, die einen Anspruch auf Aufhebung eines Rechts sichert.
+
 (4) Für die Eintragung eines Widerspruchs oder eines Schutzvermerks gilt Absatz 3 entsprechend.
 
 (5) Die Eintragungen in den Spalten 1 bis 3 sind in Spalte 3, die Eintragungen in den Spalten 4 und 5 in Spalte 5 und die Eintragungen in den Spalten 6 und 7 in Spalte 7 zu unterschreiben.
@@ -470,8 +535,7 @@ Auf im Bau befindliche oder fertiggestellte Schwimmdocks sind die Vorschriften i
 
 3. Im Fall des § 73b der Schiffsregisterordnung ist bei der ersten Eintragung des Schwimmdocks anstelle der in § 52 Abs. 1 Nr. 3 Buchstabe a vorgesehenen Angaben über den Eigentümer als Inhaber der Schiffswerft oder über die in § 69 Abs. 2 der Schiffsregisterordnung genannte Urkunde in der zweiten Abteilung in Spalte 3 der Rechtsgrund für den Erwerb des Eigentums einzutragen.
 
-## Unterabschnitt 1: Maschinell geführte Register und
-ihre Anlegung
+## Unterabschnitt 1: Maschinell geführte Register und ihre Anlegung
 
 ### § 55
 
@@ -509,8 +573,7 @@ Für die Anforderungen an Anlagen, Programme und ihre Sicherung gelten die Artik
 
 (3) Ist die Vornahme von Eintragungen in maschinell geführte Register nicht nur vorübergehend nicht möglich und können die Voraussetzungen des § 93 Satz 1 der Schiffsregisterordnung in Verbindung mit § 126 Abs. 1 der Grundbuchordnung in absehbarer Zeit nicht wiederhergestellt werden, so kann eine auf Grund jener Vorschriften erlassene Rechtsverordnung durch Rechtsverordnung aufgehoben und die Führung des Registers in Papierform bestimmt werden.
 
-## Unterabschnitt 2: Eintragungen in maschinell
-geführte Register
+## Unterabschnitt 2: Eintragungen in maschinell geführte Register
 
 ### § 61
 
@@ -526,8 +589,7 @@ Bei dem maschinell geführten Register soll eine Eintragung nur möglich sein, w
 
 Die äußere Form der Wiedergabe einer Eintragung bestimmt sich im übrigen nach dem Vierten, Fünften und Siebenten Abschnitt. Soweit nach dieser Verordnung Unterstreichungen, Kreuzungen oder ähnliche Kennzeichnungen in rot vorzunehmen sind, können sie in dem maschinell geführten Register schwarz dargestellt werden.
 
-## Unterabschnitt 3: Einsicht in maschinell geführte
-Register und Abschriften hieraus
+## Unterabschnitt 3: Einsicht in maschinell geführte Register und Abschriften hieraus
 
 ### § 64
 
@@ -553,34 +615,29 @@ Für die Einsicht in maschinell geführte Register und die Erteilung von Abschri
 
 ### § 67
 
-(1) Die Einsicht erfolgt durch Wiedergabe des betreffenden Registerblatts auf einem Bildschirm. Der Einsicht nehmenden Person kann gestattet werden, das Registerblatt selbst auf dem Bildschirm aufzurufen, wenn technisch sichergestellt ist, daß der Umfang der nach § 8 der Schiffsregisterordnung oder den Vorschriften dieser Verordnung zulässigen Einsicht nicht überschritten wird und Veränderungen des Registerinhalts nicht vorgenommen werden können.
+(1) Die Einsicht erfolgt durch Wiedergabe des betreffenden Registerblatts auf einem Bildschirm. Der Einsicht nehmenden Person kann gestattet werden, das Registerblatt selbst auf dem Bildschirm aufzurufen, wenn technisch sichergestellt ist, dass der Umfang der nach § 8 der Schiffsregisterordnung oder den Vorschriften dieser Verordnung zulässigen Einsicht nicht überschritten wird und Veränderungen des Registerinhalts nicht vorgenommen werden können. Die Landesjustizverwaltungen können weitere Formen der Einsicht in das elektronische Registerblatt ermöglichen.
 
 (2) Anstelle der Wiedergabe auf einem Bildschirm kann auch die Einsicht in einen Ausdruck gewährt werden.
 
 (3) Die Einsicht nach Absatz 1 oder 2 kann auch durch ein anderes als das Registergericht bewilligt und gewährt werden, welches das Registerblatt führt. Die für diese Aufgabe zuständigen Bediensteten sind besonders zu bestimmen. Sie dürfen Zugang zu den maschinell geführten Registerblättern des anderen Registergerichts nur haben, wenn sie eine Kennung verwenden, die ihnen von der Leitung ihres Registergerichts zugeteilt wird. Diese Form der Einsichtnahme ist auch über die Grenzen des betreffenden Landes hinweg zulässig, wenn die Landesjustizverwaltungen dies vereinbaren. Die Gewährung von Einsicht schließt die Erteilung von Abschriften mit ein.
 
-## Unterabschnitt 4: Automatisierter Abruf von Daten
+## Unterabschnitt 4: Elektronischer Abruf von Daten
 
 ### § 68
 
-Die Gewährung des Abrufs von Daten im automatisierten Verfahren nach § 93 der Schiffsregisterordnung in Verbindung mit § 133 der Grundbuchordnung berechtigt insbesondere zur Einsichtnahme in das Register in dem durch § 8 der Schiffsregisterordnung bestimmten Umfang sowie zur Fertigung von Abdrucken des Registerblatts. Abdrucke stehen den Ausdrucken nicht gleich. Wird die Abrufberechtigung einer nicht-öffentlichen Stelle gewährt, ist diese in der Genehmigung oder dem Vertrag (§ 133 der Grundbuchordnung) darauf hinzuweisen, daß sie die abgerufenen Daten nach § 93 Satz 1 der Schiffsregisterordnung nur zu dem Zweck verarbeiten darf, für den sie ihr übermittelt worden sind.
+Der Abruf von Daten in einem elektronischen Abrufverfahren aufgrund einer Rechtsverordnung nach § 8 Absatz 1 Satz 3 der Schiffsregisterordnung berechtigt zur Einsichtnahme in das Register in dem dort bestimmten Umfang sowie zur Fertigung von Abdrucken des Registerblatts. Abdrucke stehen den Ausdrucken nicht gleich. Für den Abruf der der Einsicht unterliegenden Daten ist technisch sicherzustellen, dass ein Abruf jeweils nur einzeln für jedes Registerblatt und dass keine gezielte Suche nach natürlichen Personen möglich ist.
 
 ### § 69
 
-(1) Die Einrichtung eines automatisierten Abrufverfahrens bedarf bei Gerichten, Strafverfolgungsbehörden, dem Bundesamt für Seeschiffahrt und Hydrographie und der See-Berufsgenossenschaft einer Verwaltungsvereinbarung. Sie kann allgemein auch dem Germanischen Lloyd und, für die in § 93 der Schiffsregisterordnung in Verbindung mit § 133 Abs. 4 der Grundbuchordnung bezeichneten Zwecke, Schiffsbanken und anderen Kreditinstituten durch die Landesjustizverwaltung genehmigt werden, soweit nicht ein öffentlich-rechtlicher Vertrag geschlossen wird.
+(1) Für die Sicherstellung der ordnungsgemäßen Datenverarbeitung und für die Erhebung der Kosten durch die Justizverwaltung protokolliert das Registergericht alle Abrufe. Im Protokoll dürfen nur das Gericht, die Nummer des abgerufenen Registerblatts, die abrufende Person oder Stelle, das Aktenzeichen oder eine sonstige Kennung des Abrufs, der Zeitpunkt des Abrufs sowie die für die Durchführung des Abrufs verwendeten Daten gespeichert werden.
 
-(2) Eine Genehmigung wird nur auf Antrag erteilt. Zuständig ist die Behörde, in deren Bezirk das betreffende Registergericht liegt. In der Rechtsverordnung nach § 73 oder einer Vereinbarung nach § 1 Abs. 3 der Schiffsregisterordnung kann die Zuständigkeit abweichend geregelt werden. Für das Verfahren gelten im übrigen das Verwaltungsverfahrens- und das Verwaltungszustellungsgesetz des das Register führenden Landes entsprechend.
+(2) Die protokollierten Daten dürfen nur für die Zwecke nach Absatz 1 Satz 1 sowie für Zwecke der Datenschutzkontrolle verarbeitet werden. Sie sind in geeigneter Weise vor Missbrauch zu schützen.
 
-(3) Die Genehmigung kann auf entsprechenden Antrag hin auch für die Registergerichte des Landes erteilt werden, bei denen die gesetzlichen Voraussetzungen dafür gegeben sind. In der Genehmigung ist in jedem Fall das Vorliegen der Voraussetzungen nach § 93 Satz 2 der Schiffsregisterordnung in Verbindung mit § 133 Abs. 2 Satz 2 und 3 Nr. 1 und 2 der Grundbuchordnung besonders festzustellen.
+(3) Die nach Absatz 1 gefertigten Protokolle werden vier Jahre nach Ablauf des Kalenderjahres, in dem die Zahlung der Kosten erfolgt ist, vernichtet. Im Fall der Einlegung eines Rechtsbehelfs mit dem Ziel der Rückerstattung verlängert sich die Aufbewahrungsfrist jeweils um den Zeitraum von der Einlegung bis zur rechtskräftigen Entscheidung über den Rechtsbehelf.
 
-(4) Der Widerruf einer Genehmigung erfolgt durch die genehmigende Stelle. Ist eine Gefährdung von Registern zu befürchten, kann in den Fällen des Absatzes 3 Satz 1 die Genehmigung für einzelne Registergerichte auch durch die für diese jeweils zuständige Stelle ausgesetzt werden. Der Widerruf und die Aussetzung einer Genehmigung sind den übrigen Landesjustizverwaltungen unverzüglich mitzuteilen.
+### § 70 — (weggefallen)
 
-### § 70
-
-Im Übrigen gelten die §§ 82 bis 84 der Grundbuchverfügung sinngemäß.
-
-## Unterabschnitt 5: Zusammenarbeit mit Behörden
-der Seeschiffahrt
+## Unterabschnitt 5: Zusammenarbeit mit Behörden der Seeschiffahrt
 
 ### § 71
 
@@ -590,8 +647,7 @@ der Seeschiffahrt
 
 (3) Die Anforderung nach den Absätzen 1 und 2 bedarf keiner besonderen Genehmigung oder Vereinbarung. Auf Ersuchen der berechtigten Stellen übermittelt das Registergericht ihnen die erforderlichen Daten aus dem Register. Die Daten können auch im automatisierten Verfahren übermittelt werden.
 
-## Unterabschnitt 6: Datenverarbeitung im Auftrag,
-ergänzende Vorschriften des Landesrechts
+## Unterabschnitt 6: Datenverarbeitung im Auftrag, ergänzende Vorschriften des Landesrechts
 
 ### § 72
 
@@ -626,6 +682,8 @@ Für die Bestimmung des Datenspeichers für die elektronischen Registerakten, di
 4. welche Zertifikate mit welchen Daten dieser Signatur zugrunde lagen und
 
 5. wann die Feststellungen nach den Nummern 1 bis 4 getroffen wurden.
+
+Satz 1 gilt nicht für elektronische Dokumente des Registergerichts.
 
 (3) Das Registergericht entscheidet vorbehaltlich des Satzes 3 nach pflichtgemäßem Ermessen, ob und in welchem Umfang der in Papierform vorliegende Inhalt der Registerakte in elektronische Dokumente übertragen und in dieser Form zur Registerakte genommen wird. Das Gleiche gilt für Dokumente, die nach der Anlegung der elektronischen Registerakte in Papierform eingereicht werden. Die Landesregierungen oder die von diesen ermächtigten Landesjustizverwaltungen können in der Rechtsverordnung nach § 73i diesbezügliche Verfahrensweisen ganz oder teilweise vorschreiben.
 
@@ -707,21 +765,41 @@ Ist ein Schiff erneuert und daraufhin das Jahr und der Umfang der Erneuerung in 
 
 ### § 81
 
-§ 29 Abs. 1 und § 53 Abs. 1 in der seit dem 24. Februar 1999 geltenden Fassung sind auch auf Eintragungen anzuwenden, die vor diesem Zeitpunkt beantragt, aber zu diesem Zeitpunkt noch nicht vorgenommen worden sind.
+§ 16 Nummer 1 in der seit dem 1. Juli 2026 geltenden Fassung ist auch auf Eintragungen anzuwenden, die vor diesem Zeitpunkt beantragt, aber zu diesem Zeitpunkt noch nicht vorgenommen worden sind.
 
 ### Anlage 1 — (zu § 25)
 
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl. I 1994, 3644 - 3645)
+
 ### Anlage 2 — (zu § 32)
+
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl. I 1994, 3646)
 
 ### Anlage 3 — (zu § 49)
 
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl. I 1994, 3647)
+
 ### Anlage 4 — (zu § 37)
+
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl. I 1994, 3648 - 3649)
 
 ### Anlage 4a — (zu § 39a)
 
+(Fundstelle: BGBl. I 2010, 881 - 882)
+
 (Vorderseite)
 
-auf Grund glaubhafter Nachweisungen unter Nummer ..........
+Bundesrepublik Deutschland Federal Republic of Germany
+
+(Bundesadler)
+
+Schiffszertifikat (Ship Certificate)
+
+In dem vom unterzeichneten Gericht kraft gesetzlicher Anordnung geführten Schiffsregister ist das Schiff (The ship) ..........
+
+(has been entered into the Register of Ships maintained by virtue of pertinent statutory provisions by the Court of Law the seal of which has been appended below;)
+
+auf Grund glaubhafter Nachweisungen unter Nummer .......... eingetragen wie folgt: (the entry, bearing the serial number .......... has been effected on the strength of bona fide evidence and has the wording given here under:)
 
 1. Name des Schiffs (Name of ship): ..........
 
@@ -733,21 +811,68 @@ auf Grund glaubhafter Nachweisungen unter Nummer ..........
 
 5. Heimathafen (Port of registry): ..........
 
-6. I)Ergebnisse der amtlichen Vermessung (a bis d in Metern): (Results of the ship´s official measurement [entries under a to d given in metres]) a)Länge (length): .......... b) Breite (breadth): ..........c)aa)Tiefe: ..........bb)Umfang: ..........cc)Seitenhöhe: ..........(depth)(girth)(moulded depth)d)Länge über alles (length overall): ..........i)Bruttoraumzahl (gross tonnage): .......... k) Nettoraumzahl (net tonnage): ..........l)Messbrief (tonnage certificate): ..........II)m)Maschinenleistung (engine output): .......... Ergebnisse der amtlichen Vermessung (a bis d in Metern): (Results of the ship´s official measurement [entries under a to d given in metres]) a)Länge (length): .......... b) Breite (breadth): ..........c)aa)Tiefe: ..........bb)Umfang: ..........cc)Seitenhöhe: ..........(depth)(girth)(moulded depth)d)Länge über alles (length overall): ..........i)Bruttoraumzahl (gross tonnage): .......... k) Nettoraumzahl (net tonnage): ..........l)Messbrief (tonnage certificate): .......... m)Maschinenleistung (engine output): .......... Maschinenleistung (engine output): ..........
+6. I) Ergebnisse der amtlichen Vermessung (a bis d in Metern): (Results of the ship´s official measurement [entries under a to d given in metres])
 
-7. Eigentümer (owner): Laufende Nummer (serial number)Eigentümer, Korrespondentreeder (name of owner, managing owner)Schiffs- parten (shares in the ship)Erwerbsgrund (legal ground of acquisition)
+| a) | Länge (length): .......... b) Breite (breadth): .......... |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| c) | aa) | Tiefe: .......... | bb) | Umfang: .......... | cc) | Seitenhöhe: .......... |
+|  |  | (depth) |  | (girth) |  | (moulded depth) |
+| d) | Länge über alles (length overall): .......... |  |  |  |  |  |
+| i) | Bruttoraumzahl (gross tonnage): .......... k) Nettoraumzahl (net tonnage): .......... |  |  |  |  |  |
+| l) | Messbrief (tonnage certificate): .......... |  |  |  |  |  |
+
+II) m) Maschinenleistung (engine output): ..........
+
+7. Eigentümer (owner):
+
+| Laufende Nummer (serial number) | Eigentümer, Korrespondentreeder (name of owner, managing owner) | Schiffs- parten (shares in the ship) | Erwerbsgrund (legal ground of acquisition) |
+| --- | --- | --- | --- |
+
+Es wird bezeugt, dass das Schiff nach § .......... des Flaggenrechtsgesetzes das Recht hat, die Bundesflagge der Bundesrepublik Deutschland zu führen, und dass ihm alle Rechte, Eigenschaften und Privilegien eines deutschen Schiffs zustehen. (This is to certify that, under the provisions of section .......... of the Flag Act, the ship is entitled to fly the flag of the Federal Republic of Germany and that all the rights, attributes and privileges inherent in a German ship are lawfully due to her.)
+
+|  | ................................. , | ................................. |
+| --- | --- | --- |
+|  | (place of issue) | (date of issue) |
+| (Siegel) | Amtsgericht |  |
+| (seal) | (local Court) |  |
 
 (Rückseite)
 
+Flaggenrecht (law of the flag):
+
+Eigentumsbeschränkungen (encumbrances on ownership):
+
+Schiffshypotheken, Nießbrauch (hypotheques and mortgages, usufruct provisions):
+
+| Laufende Nummer (serial number) | Betrag (amount) | Inhalt der Eintragung (text of entry in the shipping register) |
+| --- | --- | --- |
+
+| Zu lfd. Nr. (related serial number above) | Beschränkungen (alterations of entries above) |
+| --- | --- |
+
 ### Anlage 5 — (zu § 42)
+
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl. I 1994, 3650 - 3651)
 
 ### Anlage 6 — (zu § 44)
 
+(Inhalt: nicht darstellbares Muster, Fundstelle: BGBl. I 1994, 3652)
+
 ### Anlage 6a — (zu § 44)
+
+(Fundstelle: BGBl. I 2010, 883 - 884)
 
 (Vorderseite)
 
+Bundesrepublik Deutschland
+
+(Bundesadler)
+
+Schiffsbrief
+
 In dem vom unterzeichneten Gericht kraft gesetzlicher Anordnung geführten Schiffsregister ist das Schiff ..........
+
+auf Grund glaubhafter Nachweisungen unter Nummer .......... eingetragen wie folgt:
 
 1. Name, Nummer oder sonstige Merkzeichen: ..........
 
@@ -757,6 +882,63 @@ In dem vom unterzeichneten Gericht kraft gesetzlicher Anordnung geführten Schif
 
 4. Heimatort: ..........
 
-5. Tragfähigkeit, Wasserverdrängung, Maschinenleistung: a)Tragfähigkeit in t/Wasserverdrängung in m3: ..........b)Maschinenleistung: ..........c)Eichschein: .......... Tragfähigkeit in t/Wasserverdrängung in m3: .......... Maschinenleistung: .......... Eichschein: ..........
+5. Tragfähigkeit, Wasserverdrängung, Maschinenleistung:
 
-6. Eigentümer: Laufende NummerEigentümerAnteileErwerbsgrund........................ ,........................(Siegel)Amtsgericht
+a) Tragfähigkeit in t/Wasserverdrängung in m³: ..........
+
+b) Maschinenleistung: ..........
+
+c) Eichschein: ..........
+
+6. Eigentümer:
+
+| Laufende Nummer | Eigentümer | Anteile | Erwerbsgrund |
+| --- | --- | --- | --- |
+
+|  | ........................ , | ........................ |
+| --- | --- | --- |
+| (Siegel) | Amtsgericht |  |
+
+(Rückseite)
+
+Eigentumsbeschränkungen:
+
+| Laufende Nummer | Betrag | Inhalt der Eintragung |
+| --- | --- | --- |
+
+| Zu lfd. Nr. | Beschränkungen |
+| --- | --- |
+
+### Anlage 7 — (zu § 45)
+
+(Fundstelle: BGBl. 2026 I Nr. 184, S. 10)
+
+[Abbildung: siehe amtliche Fassung]
+
+Amtlich beglaubigter Auszug aus dem Schiffsbrief
+
+| In dem vom unterzeichneten Gericht kraft gesetzlicher Anordnung geführten Schiffsregister ist das Schiff: |  |  |
+| --- | --- | --- |
+| . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |  |
+| auf Grund glaubhafter Nachweisungen unter Nummer . . . . . . . . . . |  |  |
+| eingetragen wie folgt: |  |  |
+| 1. | Name, Nummer oder sonstige Merkzeichen: . . . . . . . . . . |  |
+|  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| 2. | Einheitliche europäische Schiffsnummern (ENI): . . . . . . . . . |  |
+|  | (soweit vorhanden) |  |
+| 3. | Gattung, Hauptbaustoff: . . . . . . . . . . |  |
+| 4. | Jahr des Stapellaufs, Bauort, Schiffswerft: . . . . . . . . . . |  |
+|  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+| 5. | Heimatort: . . . . . . . . . . |  |
+| 6. | Tragfähigkeit, Wasserverdrängung, Maschinenleistung: |  |
+|  | a) | Tragfähigkeit in t/Wasserverdrängung in m³: . . . . . . . . . . |
+|  | b) | Maschinenleistung: . . . . . . . . . . |
+|  | c) | Eichschein oder eine andere geeignete Urkunde: . . . . . . . . . . |
+|  |  | . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |
+
+| . . . . . . . . . . . . . . . . . . . . . . , |  | den . . . . . . . . . . . . . . . . . . . . . . |
+| --- | --- | --- |
+| (Ort) |  | (Datum) |
+
+| (Siegel) | Amtsgericht |
+| --- | --- |

@@ -3,6 +3,7 @@
 **Abkürzung:** BTV-3-ImpfgestattungsV
 **Ausfertigungsdatum:** 2024-06-06
 **Stand:** Zuletzt geändert durch Art. 2 V v. 5.3.2025 I Nr. 76
+**Hinweis:** Die V tritt gem. § 2 Satz 2 mWv 7.12.2024 außer Kraft, sofern nicht mit Zustimmung des Bundesrates etwas anderes verordnet wird; gem. § 2 idF d. Art. 1 V v. 25.11.2024 I Nr. 366 ist die Geltung dieser V über den 6.12.2024 hinaus verlängert worden
 
 ---
 

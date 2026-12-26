@@ -1,5 +1,4 @@
-# Verordnung zur Beteiligung von Patientinnen und Patienten in der
-Gesetzlichen Krankenversicherung
+# Verordnung zur Beteiligung von Patientinnen und Patienten in der Gesetzlichen Krankenversicherung
 
 **Abkürzung:** PatBeteiligungsV
 **Ausfertigungsdatum:** 2003-12-19

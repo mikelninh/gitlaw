@@ -1,5 +1,4 @@
-# Anordnung zur Übertragung disziplinarrechtlicher Zuständigkeiten
-und Befugnisse im Bereich des Bundesnachrichtendienstes
+# Anordnung zur Übertragung disziplinarrechtlicher Zuständigkeiten und Befugnisse im Bereich des Bundesnachrichtendienstes
 
 **Abkürzung:** BNDDisRZustAnO
 **Ausfertigungsdatum:** 2002-01-28
@@ -17,3 +16,7 @@ Nach § 33 Abs. 5, § 34 Abs. 2 Satz 2, § 42 Abs. 1 Satz 2 und § 84 Satz 2 des
 3. die Befugnis, nach § 34 Abs. 1 in Verbindung mit Abs. 2 Satz 1 des Bundesdisziplinargesetzes Disziplinarklage zu erheben und
 
 4. die Befugnis, nach § 84 Satz 1 des Bundesdisziplinargesetzes gegenüber Ruhestandsbeamtinnen und Ruhestandsbeamten die Disziplinarbefugnisse auszuüben,
+
+übertragen.
+
+Der Chef des Bundeskanzleramtes

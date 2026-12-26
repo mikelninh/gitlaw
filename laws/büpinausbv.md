@@ -2,7 +2,7 @@
 
 **Abkürzung:** BüPinAusbV
 **Ausfertigungsdatum:** 2017-06-08
-**Stand:** Ersetzt V 806-21-1-116 v. 14.12.1984 I 1558 (BürstPiAusbV)
+**Hinweis:** Ersetzt V 806-21-1-116 v. 14.12.1984 I 1558 (BürstPiAusbV)
 
 ---
 
@@ -38,9 +38,15 @@ Die Berufsausbildung dauert drei Jahre.
 
 1. schwerpunktübergreifende berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten,
 
-2. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten im Schwerpunkt a)Herstellen von Bürsten oderb)Herstellen von Pinseln sowie Herstellen von Bürsten oder Herstellen von Pinseln sowie
+2. berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten im Schwerpunkt
+
+a) Herstellen von Bürsten oder
+
+b) Herstellen von Pinseln sowie
 
 3. schwerpunktübergreifende, integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten.
+
+Die Fertigkeiten, Kenntnisse und Fähigkeiten werden in Berufsbildpositionen als Teil des Ausbildungsberufsbildes gebündelt.
 
 (2) Die Berufsbildpositionen der schwerpunktübergreifenden berufsprofilgebenden Fertigkeiten, Kenntnisse und Fähigkeiten sind:
 
@@ -172,7 +178,11 @@ Die Abschluss- oder Gesellenprüfung findet in den folgenden Prüfungsbereichen 
 
 3. Bürsten manuell durch Portionieren, Abwiegen, Einziehen, Ausputzen und Beschneiden herzustellen,
 
-4. Bürsten maschinell herzustellen durch a)Portionieren, Einstanzen, Ausputzen und Beschneiden oderb)Portionieren, Drehen, Ausputzen und Beschneiden, Portionieren, Einstanzen, Ausputzen und Beschneiden oder Portionieren, Drehen, Ausputzen und Beschneiden,
+4. Bürsten maschinell herzustellen durch
+
+a) Portionieren, Einstanzen, Ausputzen und Beschneiden oder
+
+b) Portionieren, Drehen, Ausputzen und Beschneiden,
 
 5. Pinsel manuell durch Portionieren, Abwiegen, Wegbinden, Formen, Einlagen-Einsetzen, Kitten, Ausputzen, Beschneiden und Stiele-Aufsetzen herzustellen,
 
@@ -198,9 +208,17 @@ Die Abschluss- oder Gesellenprüfung findet in den folgenden Prüfungsbereichen 
 
 (2) Für den Nachweis nach Absatz 1 sind die folgenden Tätigkeiten zugrunde zu legen:
 
-1. im Schwerpunkt Herstellen von Bürsten: a)manuelles Fertigen von drei unterschiedlichen Bürstenarten mit jeweils zwei Bürsten gleicher Größe undb)maschinelles Fertigen einer Bürstenart mit sechs Bürsten einer Größe oder manuelles Fertigen von drei unterschiedlichen Bürstenarten mit jeweils zwei Bürsten gleicher Größe und maschinelles Fertigen einer Bürstenart mit sechs Bürsten einer Größe oder
+1. im Schwerpunkt Herstellen von Bürsten:
 
-2. im Schwerpunkt Herstellen von Pinseln: a)manuelles Fertigen von drei unterschiedlichen Pinselarten mit jeweils zwölf Pinseln unterschiedlicher Größe undb)maschinelles Fertigen einer Pinselart mit zwölf Pinseln einer Größe. manuelles Fertigen von drei unterschiedlichen Pinselarten mit jeweils zwölf Pinseln unterschiedlicher Größe und maschinelles Fertigen einer Pinselart mit zwölf Pinseln einer Größe.
+a) manuelles Fertigen von drei unterschiedlichen Bürstenarten mit jeweils zwei Bürsten gleicher Größe und
+
+b) maschinelles Fertigen einer Bürstenart mit sechs Bürsten einer Größe oder
+
+2. im Schwerpunkt Herstellen von Pinseln:
+
+a) manuelles Fertigen von drei unterschiedlichen Pinselarten mit jeweils zwölf Pinseln unterschiedlicher Größe und
+
+b) maschinelles Fertigen einer Pinselart mit zwölf Pinseln einer Größe.
 
 (3) Der Prüfling soll zwei Arbeitsaufgaben durchführen. Nach der Durchführung wird mit ihm zu jeder der beiden Arbeitsaufgaben ein auftragsbezogenes Fachgespräch geführt.
 
@@ -248,11 +266,20 @@ Die Abschluss- oder Gesellenprüfung findet in den folgenden Prüfungsbereichen 
 
 (1) Die Bewertungen der einzelnen Prüfungsbereiche sind wie folgt zu gewichten:
 
-1. Produktionsauftragmit 60 Prozent,
+1.
 
-2. Arbeitsplanung und Technologiemit 30 Prozent sowie
+| Produktionsauftrag | mit 60 Prozent, |
+| --- | --- |
 
-3. Wirtschafts- und Sozialkundemit 10 Prozent.
+2.
+
+| Arbeitsplanung und Technologie | mit 30 Prozent sowie |
+| --- | --- |
+
+3.
+
+| Wirtschafts- und Sozialkunde | mit 10 Prozent. |
+| --- | --- |
 
 (2) Die Abschluss- oder Gesellenprüfung ist bestanden, wenn die Prüfungsleistungen wie folgt bewertet worden sind:
 
@@ -268,6 +295,8 @@ Die Abschluss- oder Gesellenprüfung findet in den folgenden Prüfungsbereichen 
 
 2. die mündliche Ergänzungsprüfung für das Bestehen der Abschluss- oder Gesellenprüfung den Ausschlag geben kann.
 
+Bei der Ermittlung des Ergebnisses für diesen Prüfungsbereich sind das bisherige Ergebnis und das Ergebnis der mündlichen Ergänzungsprüfung im Verhältnis 2 : 1 zu gewichten.
+
 ## Abschnitt 4: Schlussvorschriften
 
 ### § 17 — Bestehende Berufsausbildungsverhältnisse
@@ -278,4 +307,55 @@ Berufsausbildungsverhältnisse, die bei Inkrafttreten dieser Verordnung bereits 
 
 Diese Verordnung tritt am 1. August 2017 in Kraft. Gleichzeitig tritt die Bürsten- und Pinselmacher-Ausbildungsverordnung vom 14. Dezember 1984 (BGBl. I S. 1558) außer Kraft.
 
-### Anlage — (zu § 3 Absatz 1)
+### Anlage — (zu § 3 Absatz 1) Ausbildungsrahmenplan für die Berufsausbildung zum Bürsten- und Pinselmacher und zur Bürsten- und Pinselmacherin
+
+(Fundstelle: BGBl. I 2017, 1563 - 1568)
+
+Abschnitt A: schwerpunktübergreifende berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Planen und Vorbereiten von Arbeitsabläufen (§ 4 Absatz 2 Nummer 1) | a) Arbeitsaufträge und Kundenanforderungen erfassen und Vorgaben auf Umsetzbarkeit prüfen b) Skizzen anfertigen, technische Zeichnungen lesen und umsetzen c) Informationen beschaffen und nutzen, Normen einhalten d) Arbeitsschritte unter Berücksichtigung konstruktiver und fertigungstechnischer Gesichtspunkte sowie von Materialbedarf und unter wirtschaftlichen Gesichtspunkten eigenständig planen sowie im Team und mit Vorgesetzten abstimmen e) Arbeitsplatz nach ergonomischen und sicherheitsrelevanten Gesichtspunkten einrichten f) Produktionsmuster, Materialien, Prüf-, Mess- und Hilfsmittel bereitstellen | 6 |  |
+| g) Arbeitsabläufe, insbesondere unter Berücksichtigung terminlicher, ergonomischer, ökologischer, wirtschaftlicher und sicherheitstechnischer Gesichtspunkte, eigenständig und im Team planen und Umsetzung überprüfen h) Zeitaufwand und personelle Unterstützung abschätzen i) Arbeitsaufgaben mit Hilfe von Informations- und Kommunikationssystemen lösen, dabei betriebsspezifische Software anwenden, Vorschriften des Datenschutzes beachten und Daten pflegen und sichern j) Gespräche situationsgerecht führen, Sachverhalte darstellen, fremdsprachliche Begriffe anwenden und kulturelle Identitäten beachten |  | 8 |  |  |
+| 2 | Zurichten von Bestückungsmaterialien (§ 4 Absatz 2 Nummer 2) | a) Arten, Eigenschaften und Verwendung von Bestückungsmaterialien, Hölzern, Kunststoffen, Metallen, Halbzeugen und Hilfsstoffen unterscheiden b) Veränderungen von Materialien, insbesondere durch Temperatur und Luftfeuchtigkeit, berücksichtigen c) Artenschutzbestimmungen beachten d) Bestückungsmaterialien auswählen, prüfen und für die Weiterverarbeitung vorbereiten, Verarbeitungsmerkmale berücksichtigen e) Werkzeuge und Maschinen für die Zurichtung unterscheiden, auswählen und unter Beachtung von Sicherheitsbestimmungen einrichten und einsetzen | 18 |  |
+|  |  | f) Bestückungsmaterialien für die Weiterverarbeitung zurichten g) Materialien aus Holz, Kunststoff und Metall, insbesondere Stiele, Bürstenkörper, Zwingen, Zwirne und Drähte, für die Befestigung des Bestückungsmaterials auswählen h) Handwerkzeuge pflegen und instand halten i) Arbeitsergebnisse prüfen, Qualitätsmängel und deren Ursachen feststellen sowie Maßnahmen zur Behebung ergreifen und diese Maßnahmen dokumentieren |  |  |
+|  |  | j) Bestückungsmaterialien zu Mischungen zusammenstellen k) Störungen feststellen und Maßnahmen zur Behebung ergreifen l) Maschinen warten und instand halten |  | 10 |
+| 3 | Lagern von Materialien (§ 4 Absatz 2 Nummer 3) | a) Bestückungsmaterialien lagern und vor Schädlingsbefall schützen; Maßnahmen zur Schädlingsbekämpfung einleiten b) Lagerkriterien, insbesondere Temperatur und Luftfeuchtigkeit, beachten c) Gefahrstoffe lagern, Sicherheitsvorschriften beachten d) Halbzeuge, insbesondere aus Holz, Kunststoff und Metall, lagern e) Fertigprodukte, insbesondere für Kommissionierung, lagern | 3 |  |
+| 4 | Einrichten und Bedienen von Maschinen, technischen Anlagen und Systemen (§ 4 Absatz 2 Nummer 4) | a) Maschinen und Anlagen, insbesondere hinsichtlich des Einsatzes, unterscheiden und auswählen b) Maschinen und Anlagen einrichten, bedienen, warten und instand halten, Sicherheitsbestimmungen beachten c) Produktionsabläufe kontrollieren d) Störungen feststellen und Maßnahmen zur Behebung ergreifen e) qualitätssichernde Maßnahmen durchführen, Ursachen von Qualitätsabweichungen feststellen und Behebung veranlassen | 8 |  |
+| 5 | Einstellen von Fertigungsparametern (§ 4 Absatz 2 Nummer 5) | a) Funktions- und Wirkungsweisen elektrischer, pneumatischer, hydraulischer, halbautomatischer Systeme sowie von Systemkombinationen unterscheiden b) Methoden des Regelns und Steuerns unterscheiden c) Fertigungsparameter unter Beachtung der Sicherheitsvorschriften einstellen d) Fertigungsabläufe steuern und kontrollieren; Änderungen vornehmen e) Störungen feststellen und Maßnahmen zur Behebung ergreifen |  | 14 |
+| 6 | Herstellen von Bürsten (§ 4 Absatz 2 Nummer 6) | a) Bürsten, insbesondere nach Verwendungszweck, Herstellungstechniken und Materialien, unterscheiden b) Herstellungstechniken, insbesondere Binden, Setzen, Einziehen, Stanzen, Gießen und Drehen, nach Materialart und Auftrag unterscheiden und auswählen c) Bestandteile, insbesondere Bestückungsmaterialien, Stiele, Bürstenkörper und Drähte, zur Herstellung von Bürsten auswählen d) Werkzeuge, Maschinen, Geräte und Vorrichtungen auswählen und unter Beachtung der Sicherheitsbestimmungen einrichten und bedienen e) Bestandteile durch Setzen und Einziehen zu Produkten zusammenfügen f) Arbeitsergebnisse prüfen, bewerten und dokumentieren, Nacharbeiten durchführen g) Zwischen- und Endkontrollen anhand des Arbeitsauftrages durchführen | 20 |  |
+| h) qualitätssichernde Maßnahmen und Qualitätskontrollen durchführen, Ursachen von Qualitätsabweichungen feststellen und Maßnahmen zur Behebung ergreifen i) Geräte und Maschinen kontrollieren, warten und instand halten j) Störungen feststellen und Maßnahmen zur Behebung ergreifen |  | 7 |  |  |
+| 7 | Herstellen von Pinseln (§ 4 Absatz 2 Nummer 7) | a) Pinsel, insbesondere nach Verwendungszweck, Herstellungstechniken und Materialien, unterscheiden b) Herstellungstechniken, insbesondere Wegbinden, Einzwingen, Einblechen, Einringen und Fassen, nach Materialart und Auftrag unterscheiden und auswählen c) Bestandteile, insbesondere Bestückungsmaterialien, Zwingen und Stiele, zur Herstellung von Pinseln auswählen d) Werkzeuge, Maschinen, Geräte und Vorrichtungen auswählen und unter Beachtung der Sicherheitsbestimmungen einrichten und bedienen e) Bestandteile durch Einringen und Einzwingen zu Produkten zusammenfügen f) Arbeitsergebnisse prüfen, bewerten und dokumentieren, Nacharbeiten durchführen g) Zwischen- und Endkontrollen anhand des Arbeitsauftrages durchführen | 20 |  |
+| h) qualitätssichernde Maßnahmen und Qualitätskontrollen durchführen, Ursachen von Qualitätsabweichungen feststellen und Maßnahmen zur Behebung ergreifen i) Geräte und Maschinen kontrollieren, warten und instand halten j) Störungen feststellen und Maßnahmen zur Behebung ergreifen |  | 7 |  |  |
+
+Abschnitt B: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten im Schwerpunkt Herstellen von Bürsten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Herstellen von Bürsten (§ 4 Absatz 2 Nummer 6) | a) Bestückungsmaterialien, insbesondere synthetische Fasern, Pflanzenfasern, Grobhaare, Feinhaare, Borsten und Drähte, nach ihren Erkennungsmerkmalen und Eigenschaften auswählen b) Herstellungstechniken, insbesondere Abteilen, Binden, Setzen, Einziehen, Stanzen und Drehen, nach Materialart und Auftrag festlegen c) Bürsten unter Berücksichtigung des Verwendungszwecks in Handeinzug, insbesondere durch Portionieren, Abwiegen, Einziehen, Ausputzen und Beschneiden, herstellen d) Bürsten unter Berücksichtigung des Verwendungszwecks maschinell, insbesondere durch Portionieren, Einstanzen, Drehen, Ausputzen und Beschneiden, herstellen oder Bürsten unter Berücksichtigung des Verwendungszwecks maschinell, insbesondere durch Portionieren, Einsetzen mittels Schablonen, Ausputzen und Beschneiden, herstellen e) Materialverbrauch kontrollieren und dokumentieren f) Produkte mit Hilfe von unterschiedlichen technischen Verfahren kennzeichnen g) Endkontrollen durchführen h) Bürsten verpacken, Verpackungen etikettieren und für Versand und Auslieferung vorbereiten und einlagern i) Reststoffe lagern und Abfallstoffe der Entsorgung zuführen j) bei der Entwicklung und Gestaltung von Produkten im Team mitwirken, Produkte präsentieren |  | 26 |
+
+Abschnitt C: berufsprofilgebende Fertigkeiten, Kenntnisse und Fähigkeiten im Schwerpunkt Herstellen von Pinseln
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Herstellen von Pinseln (§ 4 Absatz 2 Nummer 7) | a) Bestückungsmaterialien, insbesondere Feinhaare, Borsten, synthetische Fasern, Imitationen und Mischungen, nach ihren Erkennungsmerkmalen und Eigenschaften auswählen b) Herstellungstechniken, insbesondere Einzwingen, Einringen, Einblechen und Fassen, nach Materialart und Auftrag festlegen c) Pinsel unter Berücksichtigung des Verwendungszwecks, insbesondere durch Portionieren, Abwiegen, Wegbinden, Formen, Einsetzen von Einlagen, Kitten, Ausputzen, Beschneiden sowie durch das Aufsetzen von Stielen, manuell herstellen |  |  |
+|  |  | d) Pinsel unter Berücksichtigung des Verwendungszwecks, insbesondere durch Abteilen, Einsetzen von Einlagen, Auf-Länge-Ziehen, Kitten, Aufsetzen und Aufpressen von Deckeln und Stielen, maschinell herstellen e) Materialverbrauch kontrollieren und dokumentieren f) Pinsel durch Spitzen zum Konfektionieren vorbereiten g) Produkte mit Hilfe von unterschiedlichen technischen Verfahren kennzeichnen h) Endkontrollen durchführen i) Pinsel verpacken, Verpackungen etikettieren und für Versand und Auslieferung vorbereiten und einlagern j) Reststoffe lagern und Abfallstoffe der Entsorgung zuführen k) bei der Entwicklung und Gestaltung von Produkten im Team mitwirken, Produkte präsentieren |  | 26 |
+
+Abschnitt D: schwerpunktübergreifende, integrativ zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten
+
+| Lfd. Nr. | Teil des Ausbildungsberufsbildes | Zu vermittelnde Fertigkeiten, Kenntnisse und Fähigkeiten | Zeitliche Richtwerte in Wochen im |  |
+| --- | --- | --- | --- | --- |
+| 1. bis 18. Monat | 19. bis 36. Monat |  |  |  |
+| 1 | 2 | 3 | 4 |  |
+| 1 | Berufsbildung sowie Arbeits- und Tarifrecht (§ 4 Absatz 3 Nummer 1) | a) Bedeutung des Ausbildungsvertrages erklären, insbesondere Abschluss, Dauer und Beendigung b) gegenseitige Rechte und Pflichten aus dem Ausbildungsvertrag nennen c) Möglichkeiten der beruflichen Fortbildung nennen d) wesentliche Teile des Arbeitsvertrages nennen e) wesentliche Bestimmungen der für den Ausbildungsbetrieb geltenden Tarifverträge nennen | während der gesamten Ausbildung |  |
+| 2 | Aufbau und Organisation des Ausbildungsbetriebes (§ 4 Absatz 3 Nummer 2) | a) Aufbau und Aufgaben des Ausbildungsbetriebes erläutern b) Grundfunktionen des Ausbildungsbetriebes wie Beschaffung, Fertigung, Absatz und Verwaltung erklären c) Beziehungen des Ausbildungsbetriebes und seiner Belegschaft zu Wirtschaftsorganisationen, Berufsvertretungen und Gewerkschaften nennen d) Grundlagen, Aufgaben und Arbeitsweise der betriebsverfassungs- oder personalvertretungsrechtlichen Organe des Ausbildungsbetriebes beschreiben |  |  |
+| 3 | Sicherheit und Gesundheitsschutz bei der Arbeit (§ 4 Absatz 3 Nummer 3) | a) Gefährdung von Sicherheit und Gesundheit am Arbeitsplatz feststellen und Maßnahmen zur Vermeidung der Gefährdung ergreifen b) berufsbezogene Arbeitsschutz- und Unfallverhütungsvorschriften anwenden c) Verhaltensweisen bei Unfällen beschreiben sowie erste Maßnahmen einleiten d) Vorschriften des vorbeugenden Brandschutzes anwenden sowie Verhaltensweisen bei Bränden beschreiben und Maßnahmen zur Brandbekämpfung ergreifen |  |  |
+| 4 | Umweltschutz (§ 4 Absatz 3 Nummer 4) | Zur Vermeidung betriebsbedingter Umweltbelastungen im beruflichen Einwirkungsbereich beitragen, insbesondere a) mögliche Umweltbelastungen durch den Ausbildungsbetrieb und seinen Beitrag zum Umweltschutz an Beispielen erklären b) für den Ausbildungsbetrieb geltende Regelungen des Umweltschutzes anwenden c) Möglichkeiten der wirtschaftlichen und umweltschonenden Energie- und Materialverwendung nutzen d) Abfälle vermeiden und Stoffe und Materialien einer umweltschonenden Entsorgung zuführen |  |  |
+| 5 | Durchführen von qualitätssichernden Maßnahmen (§ 4 Absatz 3 Nummer 5) | a) Ziele und Aufgaben von qualitätssichernden Maßnahmen unterscheiden b) Materialien auf Vollständigkeit, Qualität und Unversehrtheit kontrollieren, Normen beachten c) Vorgesetzte, Kolleginnen und Kollegen über Störungen im Arbeitsablauf informieren | 3 |  |
+| d) Zusammenhänge zwischen Qualität, Kundenzufriedenheit und Betriebserfolg berücksichtigen e) Lösungsvorschläge zur Behebung von Störungen im Arbeitsablauf aufzeigen f) durchgeführte Arbeiten kontrollieren, bewerten und Ergebnisse dokumentieren g) zur kontinuierlichen Verbesserung von Arbeitsvorgängen im eigenen Arbeitsbereich beitragen |  | 6 |  |  |

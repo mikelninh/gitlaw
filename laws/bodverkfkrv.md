@@ -116,6 +116,8 @@ Zur Umschulungsprüfung ist zuzulassen, wer
 
 3. im Prüfungsbereich „Kommunikation und Kooperation“ mindestens 60 Minuten.
 
+Insgesamt soll die Prüfungsdauer 300 Minuten nicht überschreiten.
+
 ### § 6 — Prüfungsteil „Praxis des Bodenverkehrsdienstes“
 
 (1) Im Prüfungsteil „Praxis des Bodenverkehrsdienstes“ ist in folgenden Prüfungsbereichen zu prüfen:
@@ -190,7 +192,29 @@ Für die Befreiung von einzelnen Prüfungsbestandteilen ist § 62 Absatz 4 des B
 
 (2) Die beiden Prüfungsteile „Theorie des Bodenverkehrsdienstes“ und „Praxis des Bodenverkehrsdienstes“ sind gesondert mit Punkten zu bewerten.
 
+(3) Im Prüfungsteil „Theorie des Bodenverkehrsdienstes“ sind die Prüfungsbereiche wie folgt zu gewichten:
+
+| 1. | Luftfahrzeuge | mit 50 Prozent, |
+| --- | --- | --- |
+| 2. | Rechtsvorschriften | mit 25 Prozent, |
+| 3. | Kommunikation und Kooperation | mit 25 Prozent. |
+
 (4) Im Prüfungsteil „Praxis des Bodenverkehrsdienstes“ sind für jeden Prüfungsbereich die jeweiligen praxisorientierten Arbeitsproben unter Berücksichtigung des situativen Fachgesprächs zu bewerten. Aus den Punktebewertungen der einzelnen Prüfungsleistungen ist eine Note zu bilden.
+
+(5) Im Prüfungsteil „Praxis des Bodenverkehrsdienstes“ sind die Prüfungsbereiche wie folgt zu gewichten:
+
+| 1. | Einweisen, Annehmen und Sichern von Luftfahrzeugen | mit 20 Prozent, |
+| --- | --- | --- |
+| 2. | Überprüfen und Bedienen der für die Abfertigung erforderlichen Geräte und Fahrzeuge sowie Anwenden von Informationssystemen | mit 20 Prozent, |
+| 3. | Abfertigung von Luftfahrzeugen | mit 30 Prozent, |
+| 4. | Baggage Handling | mit 20 Prozent, |
+| 5. | Kommunizieren und Kooperieren mit den an der Abfertigung Beteiligten sowie Übernehmen von verantwortlichen Organisationsaufgaben | mit 10 Prozent. |
+
+(6) Aus den Noten der Prüfungsteile „Theorie des Bodenverkehrsdienstes“ und „Praxis des Bodenverkehrsdienstes“ ist eine Gesamtnote zu bilden. Dabei sind die Prüfungsteile wie folgt zu gewichten:
+
+| 1. | „Theorie des Bodenverkehrsdienstes“ | mit 40 Prozent, |
+| --- | --- | --- |
+| 2. | „Praxis des Bodenverkehrsdienstes“ | mit 60 Prozent. |
 
 (7) Ist die Prüfung bestanden, stellt die zuständige Stelle darüber ein Zeugnis aus.
 
@@ -224,7 +248,9 @@ Für die Befreiung von einzelnen Prüfungsbestandteilen ist § 62 Absatz 4 des B
 
 Diese Verordnung tritt am 1. Mai 2015 in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Abschluß Geprüfter Flugzeugabfertiger vom 15. August 1977 (BGBl. I S. 1565), die durch Artikel 1 der Verordnung vom 15. Juli 1980 (BGBl. I S. 1014) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu § 3 Absatz 2)
+### Anlage 1 — (zu § 3 Absatz 2) Umschulungslehrgang
+
+(Fundstelle: BGBl. I 2015, 309)
 
 Der Umschulungslehrgang gliedert sich in die folgenden fünf Qualifikationsschwerpunkte:
 
@@ -238,7 +264,46 @@ Der Umschulungslehrgang gliedert sich in die folgenden fünf Qualifikationsschwe
 
 5. Arbeits- und sozialrechtliche Bestimmungen.
 
-### Anlage 2 — (zu § 3 Absatz 3)
+| (1) Der Qualifikationsschwerpunkt „Luftfahrzeuge“ umfasst folgende Qualifikationsinhalte: | 32 Tage |  |
+| --- | --- | --- |
+| a) | Kenntnis von Luftfahrzeugtypen und -versionen, |  |
+| b) | Kenntnis und Anwendung von Bezeichnungen und Codes, |  |
+| c) | Kenntnis und Berücksichtigung der Struktur von Luftfahrzeugen, |  |
+| d) | Kenntnis von Anordnung, Merkmalen und Funktionen der Laderäume und -einheiten sowie der Ausstiege, |  |
+| e) | Kenntnis und Zuordnung von Bedienelementen und Versorgungsanschlüssen, |  |
+| f) | Kenntnis und Anwendung von Ladeanweisungen. |  |
+
+| (2) Der Qualifikationsschwerpunkt „Luftfahrtrechtliche Bestimmungen und sonstige Regelungen“ umfasst folgende Qualifikationsinhalte: | 11 Tage |  |
+| --- | --- | --- |
+| a) | Beachten von Rechtsgrundlagen im Luftverkehr, insbesondere behördlichen Bestimmungen, Flughafenbenutzungsordnung und einschlägigen Bestimmungen des Luftsicherheitsgesetzes, |  |
+| b) | Kenntnis und Anwendung von Fachbegriffen und Abkürzungen im Luftverkehr, |  |
+| c) | Beachten von Vorschriften über gefährliche Güter und besondere Ladungen, |  |
+| d) | Kenntnis der Verkehrsgeografie. |  |
+
+| (3) Der Qualifikationsschwerpunkt „Vorschriften über Arbeits-, Umwelt- und Gesundheitsschutz bei der Abfertigung, Gewährleisten der Arbeitssicherheit“ umfasst folgende Qualifikationsinhalte: | 11 Tage |  |
+| --- | --- | --- |
+| a) | Anwenden von Arbeitsschutz-, Arbeitssicherheits- und Unfallverhütungsvorschriften, |  |
+| b) | Beachten von Regeln des Gesundheitsschutzes, Verstehen des Gesundheitsmanagements, |  |
+| c) | Anwenden von Regeln des Umweltschutzes, Verstehen des Umweltschutzmanagements, |  |
+| d) | Einleiten und Anwenden von Erste-Hilfe-Maßnahmen, |  |
+| e) | Anwenden von Vorschriften des Brandschutzes und Ergreifen von Maßnahmen zur Brandbekämpfung. |  |
+
+| (4) Der Qualifikationsschwerpunkt „Kommunikation und Kooperation“ umfasst folgende Qualifikationsinhalte: | 21 Tage |  |
+| --- | --- | --- |
+| a) | Kenntnis und Anwendung von Teamarbeit und Kooperation mit anderen Bereichen, |  |
+| b) | Beherrschen des Kommunikationsverhaltens und Umgehen mit Konflikten, |  |
+| c) | Anwenden fachspezifischer fremdsprachlicher Kenntnisse in englischer Sprache, |  |
+| d) | Erkennen und Melden von Schäden und besonderen Vorkommnissen, |  |
+| e) | Kenntnis von Prozessabläufen bei der Abfertigung. |  |
+
+| (5) Der Qualifikationsschwerpunkt „Arbeits- und sozialrechtliche Bestimmungen“ umfasst folgende Qualifikationsinhalte: | 2 Tage |  |
+| --- | --- | --- |
+| a) | Verstehen der Grundlagen des Berufsbildungsrechts, |  |
+| b) | Verstehen der Grundlagen des Arbeits- und Sozialrechts, insbesondere des Arbeitsvertragsrechts, des Betriebsverfassungs- und Tarifvertragsrechts sowie des Sozialversicherungsrechts. |  |
+
+### Anlage 2 — (zu § 3 Absatz 3) Betriebliche Umschulung
+
+(Fundstelle: BGBl. I 2015, 310 - 311)
 
 Die betriebliche Umschulung umfasst die folgenden sechs Qualifikationsschwerpunkte:
 
@@ -253,3 +318,49 @@ Die betriebliche Umschulung umfasst die folgenden sechs Qualifikationsschwerpunk
 5. Kommunizieren und Kooperieren mit den an der Abfertigung Beteiligten,
 
 6. Übernehmen von verantwortlichen Organisationsaufgaben.
+
+| (1) Der Qualifikationsschwerpunkt „Einweisen, Annehmen und Sichern von Luftfahrzeugen“ umfasst: | 13 Arbeitstage |  |
+| --- | --- | --- |
+| a) | Einweisen von Luftfahrzeugen zur Vorfeldposition, |  |
+| b) | Annehmen von Luftfahrzeugen, Kommunizieren mit dem Cockpit, |  |
+| c) | Anbringen und Entfernen von Sicherungsvorrichtungen. |  |
+
+| (2) Der Qualifikationsschwerpunkt „Überprüfen und Bedienen der für die Abfertigung erforderlichen Geräte und Fahrzeuge sowie Anwenden von Informationssystemen“ umfasst: | 32 Arbeitstage |  |
+| --- | --- | --- |
+| a) | Überprüfen der Betriebsbereitschaft und Verkehrssicherheit von Geräten und Fahrzeugen, |  |
+| b) | Einsetzen von Geräten und Fahrzeugen nach deren Bestimmungen, |  |
+| c) | Erkennen und Melden von Störungen und Schäden an Geräten und Fahrzeugen, |  |
+| d) | Überprüfen der Funktionalität von Informationssystemen und Anwenden von Informationssystemen. |  |
+
+| (3) Der Qualifikationsschwerpunkt „Abfertigen von Luftfahrzeugen“ umfasst: | 75 Arbeitstage |  |
+| --- | --- | --- |
+| a) | Öffnen, Schließen und Sichern der Laderaumtüren, |  |
+| b) | Be- und Entladen von Luftfahrzeugen gemäß Ladeanweisungen, |  |
+| c) | Cargo und Mail Handling an Luftfahrzeugen, |  |
+| d) | Sichern der Ladung, |  |
+| e) | Abfertigen von gefährlichen Gütern und Sonderfrachten. |  |
+
+| (4) Der Qualifikationsschwerpunkt „Baggage Handling“ umfasst: | 15 Arbeitstage |  |
+| --- | --- | --- |
+| Outbound: |  |  |
+| a) | Abfertigen des Gepäcks und Bearbeiten von Besonderheiten, |  |
+| b) | Beladen der Lademitteleinheiten unter Berücksichtigung der Sortierkriterien und Sicherheitsverfahren, |  |
+| c) | Bedienen der Gepäckfördereinrichtungen, |  |
+| d) | Bearbeiten von Besonderheiten, Verfassen von Schadensmeldungen; |  |
+| Inbound: |  |  |
+| a) | Abfertigen des Gepäcks und des Sondergepäcks und Bearbeiten anderer Besonderheiten, |  |
+| b) | Entladen der Lademitteleinheiten unter Berücksichtigung der Sortierkriterien, |  |
+| c) | Bedienen der Gepäckfördereinrichtungen, |  |
+| d) | Bearbeiten von Besonderheiten, Verfassen von Schadensmeldungen. |  |
+
+| (5) Der Qualifikationsschwerpunkt „Kommunizieren und Kooperieren mit den an der Abfertigung Beteiligten“ umfasst: | 3 Arbeitstage |  |
+| --- | --- | --- |
+| a) | Situationsgerechtes Kommunizieren im Team sowie mit internen und externen Partnern, |  |
+| b) | Erteilen von Anweisungen und Auskünften auch in englischer Sprache, |  |
+| c) | Situationsgerechtes Anwenden von Kommunikationsmitteln und -regeln. |  |
+
+| (6) Der Qualifikationsschwerpunkt „Übernehmen von verantwortlichen Organisationsaufgaben“ umfasst: | 2 Arbeitstage |  |
+| --- | --- | --- |
+| a) | Delegieren von Aufgaben, |  |
+| b) | Anleiten von Mitarbeitern und Mitarbeiterinnen, |  |
+| c) | Koordinieren von Aufgaben und Teams. |  |

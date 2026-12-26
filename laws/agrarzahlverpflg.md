@@ -20,6 +20,8 @@
 
 4. zur Durchführung der in den Nummern 1 und 2 bezeichneten Verordnungen erlassene Rechtsakte der Europäischen Union
 
+betroffen sind. Anwendbar sind nur die Vorschriften des Ersten und Zweiten Abschnitts und die §§ 33 und 36 des Marktorganisationsgesetzes, soweit sich diese jeweils auf die Gewährung besonderer Vergünstigungen beziehen. Rechtsverordnungen auf Grund der in Satz 2 bezeichneten Vorschriften können auch erlassen werden, um Regelungen im Sinne des § 1 Absatz 1 sachgerecht durchzuführen, einschließlich der Wahrnehmung der in den in Absatz 1 bezeichneten Rechtsakten der Europäischen Union enthaltenen Optionen für die Mitgliedstaaten, soweit die Ausübung der Optionen für die Durchführung der Regelungen im Sinne des § 1 Absatz 1 sachdienlich ist, es sei denn, in diesem Gesetz wird etwas anderes geregelt.
+
 (3) Im Hinblick auf die in Artikel 92 Satz 1 der Verordnung (EU) Nr. 1306/2013 bezeichneten Prämien nach der Verordnung (EU) Nr. 1305/2013 des Europäischen Parlaments und des Rates vom 17. Dezember 2013 über die Förderung der ländlichen Entwicklung durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) und zur Aufhebung der Verordnung (EG) Nr. 1698/2005 (ABl. L 347 vom 20.12.2013, S. 487) in der jeweils geltenden Fassung gilt dieses Gesetz nur, soweit ein Land die jeweilige Prämie gewährt.
 
 ### § 2 — Grundanforderungen an die Betriebsführung, Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand
@@ -46,6 +48,8 @@
 
 6. aus anderen wichtigen Gründen
 
+Ausnahmen von den Verpflichtungen nach Absatz 1 genehmigen. Ausnahmen im Sinne des Satzes 1 Nummer 2 bis 6 dürfen nicht gewährt werden, soweit wichtige Belange des Naturschutzes oder des Umweltschutzes entgegenstehen.
+
 (4) Ein Begünstigter ist von der Einhaltung der Verpflichtungen nach Absatz 1 insoweit hinsichtlich einzelner landwirtschaftlicher Flächen befreit, als ihm das Einhalten der Verpflichtungen auf Grund einer behördlichen Anordnung im Rahmen eines Verwaltungsverfahrens oder eines behördlichen Planungsverfahrens nicht möglich ist.
 
 ### § 3 — Erhaltung von Dauergrünland nach Artikel 93 Absatz 3 der Verordnung (EU) Nr. 1306/2013
@@ -60,6 +64,8 @@
 
 3. das Land Schleswig-Holstein und die Freie und Hansestadt Hamburg
 
+jeweils eine Region, solange die jeweiligen Länder die in Artikel 92 Satz 1 der Verordnung (EU) Nr. 1306/2013 bezeichneten Zahlungen (Zahlungen) über jeweils eine gemeinsame zuständige Dienststelle oder Einrichtung für die Gewährung von Zahlungen nach Artikel 7 Absatz 1 Satz 1 der Verordnung (EU) Nr. 1306/2013 durchführen.
+
 > (+++ § 3: Zur Anwendung vgl. § 7 Abs. 1 +++)
 
 ### § 4 — Ermächtigungen
@@ -71,6 +77,8 @@
 2. die näheren Einzelheiten der Anforderungen an die Erhaltung von Flächen in gutem landwirtschaftlichen und ökologischen Zustand im Rahmen des Artikels 93 Absatz 1 und des Artikels 94 in Verbindung mit Anhang II der Verordnung (EU) Nr. 1306/2013,
 
 3. die Maßnahmen, die im Rahmen der Artikel 97 und 99 der Verordnung (EU) Nr. 1306/2013 im Falle der Nichteinhaltung der Anforderungen nach Artikel 93 Absatz 1 bis 3 der Verordnung (EU) Nr. 1306/2013 ergriffen werden können, insbesondere die Voraussetzungen für und die Anforderungen an eine Kürzung der Zahlungen oder einen ganzen oder teilweisen Ausschluss von den Zahlungen im Sinne des Artikels 92 Satz 1 der Verordnung (EU) Nr. 1306/2013
+
+zu regeln. § 6 Absatz 4 Satz 2 des Marktorganisationsgesetzes gilt entsprechend.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates
 
@@ -93,6 +101,8 @@
 ### § 5 — Anwendung des Integrierten Verwaltungs- und Kontrollsystems
 
 (1) Das Integrierte Verwaltungs- und Kontrollsystem nach Titel V Kapitel II der Verordnung (EU) Nr. 1306/2013 und insbesondere die Bestandteile des Systems nach Artikel 68 Absatz 1 Buchstabe a, b, d, e und f der Verordnung (EU) Nr. 1306/2013 werden zum Zwecke der Kontrolle der Vorgaben aus Artikel 96 Absatz 1 der Verordnung (EU) Nr. 1306/2013 angewendet.
+
+(2) Artikel 97 Absatz 3 der Verordnung (EU) Nr. 1306/2013 ist nicht anzuwenden.
 
 (3) Die zuständigen Behörden richten ein Frühwarnsystem nach Artikel 99 Absatz 2 Unterabsatz 2 bis 4 der Verordnung (EU) Nr. 1306/2013 in Verbindung mit Artikel 39 Absatz 3 der Delegierten Verordnung (EU) Nr. 640/2014 der Kommission vom 11. März 2014 zur Ergänzung der Verordnung (EU) Nr. 1306/2013 des Europäischen Parlaments und des Rates in Bezug auf das integrierte Verwaltungs- und Kontrollsystem und die Bedingungen für die Ablehnung oder Rücknahme von Zahlungen sowie für Verwaltungssanktionen im Rahmen von Direktzahlungen, Entwicklungsmaßnahmen für den ländlichen Raum und der Cross-Compliance (ABl. L 181 vom 20.6.2014, S. 48) ein.
 

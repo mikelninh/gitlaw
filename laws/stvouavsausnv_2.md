@@ -1,5 +1,4 @@
-# Zweite Verordnung über Ausnahmen von straßenverkehrsrechtlichen
-Vorschriften
+# Zweite Verordnung über Ausnahmen von straßenverkehrsrechtlichen Vorschriften
 
 **Abkürzung:** StVOuaVsAusnV 2
 **Ausfertigungsdatum:** 1989-02-28
@@ -13,17 +12,19 @@ Auf Grund des § 6 Abs. 1 Nr. 1 und Nr. 3 in Verbindung mit Abs. 3 des Straßenv
 
 ### § 1
 
-(1) Zugmaschinen mit einer durch die Bauart bestimmten Höchstgeschwindigkeit von nicht mehr als 60 km/h und Anhänger hinter diesen Zugmaschinen sind von der Zulassungspflicht nach § 3 Abs. 1 Satz 1 der Fahrzeug-Zulassungsverordnung ausgenommen, wenn sie verwendet werden. Dies gilt nur, wenn für jede eingesetzte Zugmaschine ein eigenes Kennzeichen zugeteilt ist.
+(1) Zugmaschinen mit einer durch die Bauart bestimmten Höchstgeschwindigkeit von nicht mehr als 60 km/h und Anhänger hinter diesen Zugmaschinen sind von der Zulassungspflicht nach § 3 Abs. 1 Satz 1 der Fahrzeug-Zulassungsverordnung ausgenommen, wenn sie
 
-1.
+1. auf örtlichen Brauchtumsveranstaltungen,
 
-2.
+2. für nicht gewerbsmäßig durchgeführte Altmaterialsammlungen oder Landschaftssäuberungsaktionen,
 
-3.
+3. zu Feuerwehreinsätzen oder Feuerwehrübungen,
 
-4.
+4. von Feldgeschworenen im Rahmen ihrer Tätigkeit oder
 
-5.
+5. auf den An- oder Abfahrten zu Einsätzen nach den Nummern 1 bis 4
+
+verwendet werden. Dies gilt nur, wenn für jede eingesetzte Zugmaschine ein eigenes Kennzeichen zugeteilt ist.
 
 (1a) Abweichend von § 19 Abs. 2 der Straßenverkehrs-Zulassungs-Ordnung erlischt für Fahrzeuge, die mit An- oder Aufbauten versehen sind, bei der Verwendung nach Absatz 1 Satz 1 Nr. 1 die Betriebserlaubnis nicht, wenn die Verkehrssicherheit dieser Fahrzeuge auf solchen Veranstaltungen nicht beeinträchtigt wird. Abweichend von den §§ 32 und 34 der Straßenverkehrs-Zulassungs-Ordnung dürfen bei der Verwendung von Fahrzeugen nach Absatz 1 Satz 1 Nr. 1 die zulässigen Abmessungen, Achslasten und Gesamtgewichte überschritten werden, wenn durch das Gutachten eines amtlich anerkannten Sachverständigen oder Prüfers für den Kraftfahrzeugverkehr bescheinigt wird, daß keine Bedenken gegen die Verkehrssicherheit des Fahrzeugs auf solchen Veranstaltungen bestehen. Abweichend von § 17 Abs. 1 Satz 2 der Straßenverkehrs-Ordnung und § 49a Abs. 1 Satz 1 der Straßenverkehrs-Zulassungs-Ordnung dürfen an Fahrzeugen bei der Verwendung nach Absatz 1 Satz 1 Nr. 1 die vorgeschriebenen oder für zulässig erklärten lichttechnischen Einrichtungen verdeckt und zusätzliche lichttechnische Einrichtungen angebracht sein, wenn die Benutzung der Beleuchtung nach § 17 Abs. 1 Satz 1 der Straßenverkehrs-Ordnung nicht erforderlich ist. Eine Änderung der Fahrzeugpapiere nach § 15 Absatz 1 der Fahrzeug-Zulassungsverordnung ist nicht erforderlich.
 
@@ -33,11 +34,11 @@ Auf Grund des § 6 Abs. 1 Nr. 1 und Nr. 3 in Verbindung mit Abs. 3 des Straßenv
 
 (4) Die Ausnahmen nach den Absätzen 1 bis 3 gelten nur, wenn
 
-1.
+1. für jedes der eingesetzten Fahrzeuge eine Kraftfahrzeughaftpflichtversicherung besteht, die die Haftung für Schäden abdeckt, die auf den Einsatz der Fahrzeuge im Rahmen der Absätze 1 bis 3 zurückzuführen sind,
 
-2.
+2. die Fahrzeuge mit einer Geschwindigkeit von nicht mehr als 25 km/h, auf den örtlichen Brauchtumsveranstaltungen nur mit Schrittgeschwindigkeit, gefahren werden und
 
-3.
+3. die Fahrzeuge bei der Verwendung nach Absatz 1 Satz 1 Nr. 2 einschließlich An- und Abfahrten für eine Geschwindigkeit von nicht mehr als 25 km/h nach § 58 der Straßenverkehrs-Zulassungs-Ordnung gekennzeichnet sind.
 
 ### § 2
 

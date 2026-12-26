@@ -1,6 +1,4 @@
-# Gesetz über die Bildung von Rückstellungen in der Umstellungsrechnung der
-Geldinstitute, Versicherungsunternehmen und Bausparkassen und in der
-Altbankenrechnung der Berliner Altbanken
+# Gesetz über die Bildung von Rückstellungen in der Umstellungsrechnung der Geldinstitute, Versicherungsunternehmen und Bausparkassen und in der Altbankenrechnung der Berliner Altbanken
 
 **Abkürzung:** UmstRückstG
 **Ausfertigungsdatum:** 1960-12-21

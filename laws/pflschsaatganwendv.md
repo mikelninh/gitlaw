@@ -2,7 +2,7 @@
 
 **Abkürzung:** PflSchSaatgAnwendV
 **Ausfertigungsdatum:** 2016-07-22
-**Stand:** Ersetzt V 7823-7-8 v. 20.7.2015 BAnz AT 20.07.2015 V1, BAnz AT 23.07.2015 V1 (PflSchGetreidesaatgAnwendV)
+**Hinweis:** Ersetzt V 7823-7-8 v. 20.7.2015 BAnz AT 20.07.2015 V1, BAnz AT 23.07.2015 V1 (PflSchGetreidesaatgAnwendV)
 
 ---
 

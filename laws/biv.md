@@ -25,11 +25,21 @@ Auf Grund des § 11a Absatz 1a Satz 1 bis 3, Absatz 4 Satz 2 und 3, Absatz 6 Sat
 
 2. Kryptowerten, die nicht von einer finanziellen Kapitalgesellschaft mit Sitz oder Niederlassung in der EU ausgegeben werden,
 
+erlangen oder erlangen können, sind private Finanzgeschäfte in diese Kryptowerte verboten.
+
 (3) Die Handelsverbote nach Absatz 1 und 2 gelten nicht für
 
 1. E-Geld-Token im Sinne von Artikel 3 Absatz 1 Nummer 7 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40; L, 2024/90275, 2.5.2024; L, 2024/90658, 30.10.2024), die zuletzt durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist, und
 
-2. private Finanzgeschäfte in Kryptowerten, die im Rahmen der Portfolioverwaltung von Kryptowerten gemäß Artikel 3 Absatz 1 Nummer 25 der Verordnung (EU) 2023/1114 abgeschlossen werden durch a)Anbieter von Kryptowerte-Dienstleistungen im Sinne des Artikels 3 Absatz 1 Nummer 15 der Verordnung (EU) 2023/1114,b)CRR-Kreditinstitute nach § 1 Absatz 3d des Kreditwesengesetzes oderc)Wertpapierfirmen nach Artikel 4 Absatz 1 Nummer 1 der Richtlinie (EU) 2014/65 des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349) erbracht werden,sofern die Voraussetzungen des Artikels 60 der Verordnung (EU) 2023/1114 zur Erbringung dieser Dienstleistung erfüllt sind. Anbieter von Kryptowerte-Dienstleistungen im Sinne des Artikels 3 Absatz 1 Nummer 15 der Verordnung (EU) 2023/1114, CRR-Kreditinstitute nach § 1 Absatz 3d des Kreditwesengesetzes oder Wertpapierfirmen nach Artikel 4 Absatz 1 Nummer 1 der Richtlinie (EU) 2014/65 des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349) erbracht werden,
+2. private Finanzgeschäfte in Kryptowerten, die im Rahmen der Portfolioverwaltung von Kryptowerten gemäß Artikel 3 Absatz 1 Nummer 25 der Verordnung (EU) 2023/1114 abgeschlossen werden durch
+
+a) Anbieter von Kryptowerte-Dienstleistungen im Sinne des Artikels 3 Absatz 1 Nummer 15 der Verordnung (EU) 2023/1114,
+
+b) CRR-Kreditinstitute nach § 1 Absatz 3d des Kreditwesengesetzes oder
+
+c) Wertpapierfirmen nach Artikel 4 Absatz 1 Nummer 1 der Richtlinie (EU) 2014/65 des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349) erbracht werden,
+
+sofern die Voraussetzungen des Artikels 60 der Verordnung (EU) 2023/1114 zur Erbringung dieser Dienstleistung erfüllt sind.
 
 (4) Verboten sind den Beschäftigten der Bundesanstalt der Handel in Kryptowerten, die von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörigen Unternehmen ausgegeben werden oder die sich auf diese beziehen.
 
@@ -61,17 +71,35 @@ Auf Grund des § 11a Absatz 1a Satz 1 bis 3, Absatz 4 Satz 2 und 3, Absatz 6 Sat
 
 (1) In Ausweitung von § 11a Absatz 1 des Finanzdienstleistungsaufsichtsgesetzes ist den Beschäftigten der Handel verboten
 
-1. von Anteilen an Investmentvermögen nach § 1 Absatz 1 des Kapitalanlagegesetzbuchs mit Ausnahme von Anteilen an Geldmarktfonds nach § 338b des Kapitalanlagegesetzbuchs, wenn das Investmentvermögen a)überwiegend in von finanziellen Kapitalgesellschaften ausgegebene Finanzinstrumente investiert,b)in Finanzinstrumente von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörige Unternehmen investiert oderc)überwiegend in Kryptowerte investiert, für die ein Handelsverbot für diese Beschäftigten gilt; überwiegend in von finanziellen Kapitalgesellschaften ausgegebene Finanzinstrumente investiert, in Finanzinstrumente von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörige Unternehmen investiert oder überwiegend in Kryptowerte investiert, für die ein Handelsverbot für diese Beschäftigten gilt;
+1. von Anteilen an Investmentvermögen nach § 1 Absatz 1 des Kapitalanlagegesetzbuchs mit Ausnahme von Anteilen an Geldmarktfonds nach § 338b des Kapitalanlagegesetzbuchs, wenn das Investmentvermögen
 
-2. von Finanzinstrumenten nach § 2 Absatz 4 des Wertpapierhandelsgesetzes, a)die im Inland im Freiverkehr, in einem anderen multilateralen Handelssystem oder in einem organisierten Handelssystem gehandelt werden oder die sich auf solche Finanzinstrumente beziehen, wenn die Beschäftigten bei ihren Dienstgeschäften bestimmungsgemäß Kenntnis von nicht-öffentlichen Informationen zu diesen Finanzinstrumenten erlangen oder erlangen können,b)die von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörige Unternehmen ausgegeben werden oder die sich auf solche beziehen oderc)die sich auf Kryptowerte beziehen, für die ein Handelsverbot für diese Beschäftigten gilt; die im Inland im Freiverkehr, in einem anderen multilateralen Handelssystem oder in einem organisierten Handelssystem gehandelt werden oder die sich auf solche Finanzinstrumente beziehen, wenn die Beschäftigten bei ihren Dienstgeschäften bestimmungsgemäß Kenntnis von nicht-öffentlichen Informationen zu diesen Finanzinstrumenten erlangen oder erlangen können, die von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörige Unternehmen ausgegeben werden oder die sich auf solche beziehen oder die sich auf Kryptowerte beziehen, für die ein Handelsverbot für diese Beschäftigten gilt;
+a) überwiegend in von finanziellen Kapitalgesellschaften ausgegebene Finanzinstrumente investiert,
+
+b) in Finanzinstrumente von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörige Unternehmen investiert oder
+
+c) überwiegend in Kryptowerte investiert, für die ein Handelsverbot für diese Beschäftigten gilt;
+
+2. von Finanzinstrumenten nach § 2 Absatz 4 des Wertpapierhandelsgesetzes,
+
+a) die im Inland im Freiverkehr, in einem anderen multilateralen Handelssystem oder in einem organisierten Handelssystem gehandelt werden oder die sich auf solche Finanzinstrumente beziehen, wenn die Beschäftigten bei ihren Dienstgeschäften bestimmungsgemäß Kenntnis von nicht-öffentlichen Informationen zu diesen Finanzinstrumenten erlangen oder erlangen können,
+
+b) die von Unternehmen mit Sitz oder Niederlassung in der Russischen Föderation oder deren gruppenangehörige Unternehmen ausgegeben werden oder die sich auf solche beziehen oder
+
+c) die sich auf Kryptowerte beziehen, für die ein Handelsverbot für diese Beschäftigten gilt;
 
 3. von Finanzinstrumenten nach § 2 Absatz 4 des Wertpapierhandelsgesetzes, für die keine Handelsverbote festgelegt sind, wenn ihnen im Einzelfall nicht-öffentliche Informationen zu Finanzinstrumenten vorliegen.
+
+Bei Satz 1 Nummer 1 Buchstabe a und c ist für die Zusammensetzung des Investmentvermögens der Zeitpunkt der letzten diesbezüglichen Veröffentlichung des Emittenten maßgeblich. Die Handelsverbote nach Satz 1 Nummer 1 Buchstabe a und c sowie Nummer 2 Buchstabe a und c gelten nicht für private Finanzgeschäfte, die durch Wertpapierdienstleister für Beschäftigte im Rahmen einer Finanzportfolioverwaltung gemäß § 2 Absatz 8 Satz 1 Nummer 7 des Wertpapierhandelsgesetzes abgeschlossen werden.
 
 (2) Den Beschäftigten der Bundesanstalt ist der Handel in Ausnahme zu § 11a Absatz 1 des Finanzdienstleistungsaufsichtsgesetzes erlaubt in
 
 1. Staatsanleihen und
 
-2. Finanzinstrumenten nach § 2 Absatz 1 Nummer 3 Buchstabe a des Wertpapierhandelsgesetzes, die an die Wertentwicklung von Rohstoffen gekoppelt sind, wenn a)die Auslieferungsansprüche vollständig besichert sind undb)darin der Kurs des zugrundeliegenden Rohstoffes proportional abgebildet wird. die Auslieferungsansprüche vollständig besichert sind und darin der Kurs des zugrundeliegenden Rohstoffes proportional abgebildet wird.
+2. Finanzinstrumenten nach § 2 Absatz 1 Nummer 3 Buchstabe a des Wertpapierhandelsgesetzes, die an die Wertentwicklung von Rohstoffen gekoppelt sind, wenn
+
+a) die Auslieferungsansprüche vollständig besichert sind und
+
+b) darin der Kurs des zugrundeliegenden Rohstoffes proportional abgebildet wird.
 
 (3) Der Handel mit Finanzinstrumenten innerhalb der Dienstzeit sowie die Nutzung von Einrichtungen und Geräten der Bundesanstalt hierfür sind verboten.
 

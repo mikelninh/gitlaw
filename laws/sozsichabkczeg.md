@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 27. Juli 2001
-zwischen der Bundesrepublik Deutschland und der Tschechischen Republik
-über Soziale Sicherheit
+# Gesetz zu dem Abkommen vom 27. Juli 2001 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über Soziale Sicherheit
 
 **Abkürzung:** SozSichAbkCZEG
 **Ausfertigungsdatum:** 2002-05-22
@@ -18,6 +16,8 @@ Folgenden in Prag am 27. Juli 2001 unterzeichneten zwischenstaatlichen Übereink
 1. dem Abkommen zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über Soziale Sicherheit,
 
 2. der Vereinbarung zur Durchführung des Abkommens vom 27. Juli 2001 zwischen der Bundesrepublik Deutschland und der Tschechischen Republik über Soziale Sicherheit.
+
+Das Abkommen und die Durchführungsvereinbarung werden nachstehend veröffentlicht.
 
 ### Art 2
 

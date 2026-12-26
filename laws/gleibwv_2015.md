@@ -136,6 +136,8 @@ Der Wahlvorstand bereitet die Wahl vor und führt sie durch. Er beschließt mit 
 
 2. die Beschäftigte Mitglied einer Personal- oder Schwerbehindertenvertretung ist oder in ihrem Arbeitsgebiet mit Personalangelegenheiten befasst ist.
 
+Erfüllt die Bewerbung die Vorgaben des Satzes 1 oder des Satzes 3 nicht, hat der Wahlvorstand die Bewerberin unverzüglich über die Ungültigkeit der Bewerbung zu informieren, sofern die Frist nach Satz 2 noch nicht abgelaufen ist. Die Bewerberin kann die Bewerbung innerhalb der Frist nachbessern. Ist die Frist abgelaufen und erfüllt die Bewerbung die Vorgaben nach den Sätzen 1 bis 3 nicht, ist sie ungültig.
+
 ### § 12 — Nachfrist für Bewerbungen
 
 (1) Ist nach Ablauf der Frist nach § 11 Absatz 2 Satz 2 keine gültige Bewerbung für das Amt der Gleichstellungsbeauftragten eingegangen, muss der Wahlvorstand dies unverzüglich in allen Dienststellen, in denen gewählt wird, schriftlich oder elektronisch bekannt geben und eine Nachfrist von einer Woche für die Einreichung von Bewerbungen setzen. In der Bekanntgabe ist darauf hinzuweisen, dass die Wahl der Gleichstellungsbeauftragten nur stattfinden kann, wenn innerhalb der Nachfrist mindestens eine gültige Bewerbung eingereicht wird.
@@ -156,7 +158,11 @@ Der Wahlvorstand gibt unverzüglich nach Ablauf der Frist nach § 11 Absatz 2 Sa
 
 2. bei gültigen Bewerbungen die nach § 11 Absatz 2 Satz 1 und 3 Nummer 1 geforderten Angaben.
 
+Die Bekanntgabe hat in allen Dienststellen, in denen gewählt wird, schriftlich oder elektronisch zu erfolgen.
+
 ### § 14 — Form und Inhalt der Stimmzettel
+
+(1) Für jeden Wahlgang ist ein eigener Stimmzettel vorzusehen. Die Stimmzettel eines Wahlgangs müssen in Größe, Farbe, Beschaffenheit und Beschriftung identisch sein und sich farblich von denen des anderen Wahlgangs deutlich unterscheiden. Stimmzettel müssen so beschaffen sein, dass nach Kennzeichnung und Faltung durch die Wählerin andere Personen vor der Auszählung der Stimmzettel nicht erkennen können, wie die Wählerin gewählt hat.
 
 (2) Auf dem Stimmzettel sind die gültigen Bewerbungen für das Amt der Gleichstellungsbeauftragten in alphabetischer Reihenfolge unter Angabe von Familien- und Vornamen, Organisationseinheit, Funktion sowie bei Wahl in verschiedenen Dienststellen die Dienststelle und bei Dienststellen mit verschiedenen Dienstorten der Dienstort aufzuführen.
 
@@ -206,6 +212,8 @@ Der Wahlvorstand gibt unverzüglich nach Ablauf der Frist nach § 11 Absatz 2 Sa
 
 2. die Stimmen nicht unverzüglich nach Ablauf der Frist für die Stimmabgabe, im Fall der Briefwahl nach Abschluss der Tätigkeiten nach § 18 Absatz 1, ausgezählt werden.
 
+Sie dürfen erst bei der Wiedereröffnung oder für die Stimmauszählung entsiegelt werden.
+
 ### § 17 — Briefwahl
 
 (1) Eine Wahlberechtigte, die an der persönlichen Stimmabgabe verhindert ist, erhält auf Antrag vom Wahlvorstand folgende Unterlagen ausgehändigt oder übersandt:
@@ -219,6 +227,8 @@ Der Wahlvorstand gibt unverzüglich nach Ablauf der Frist nach § 11 Absatz 2 Sa
 4. einen größeren Freiumschlag mit der Anschrift des Wahlvorstandes sowie dem Vermerk „Briefwahl“ und
 
 5. ein Merkblatt mit Hinweisen zur Stimmabgabe bei einer Briefwahl.
+
+Der Wahlvorstand vermerkt die Aushändigung oder Übersendung der Unterlagen in der Wählerinnenliste.
 
 (2) In dem Merkblatt nach Absatz 1 Satz 1 Nummer 5 ist darauf hinzuweisen, dass die Wählerin bei der Stimmabgabe
 
@@ -260,7 +270,15 @@ Der Wahlvorstand gibt unverzüglich nach Ablauf der Frist nach § 11 Absatz 2 Sa
 
 6. die Wiederholung der Stimmenauszählung möglich ist,
 
-7. die Übertragung der Daten im Zusammenhang mit dem Wahlverfahren gegen Veränderung, Austausch, Löschung und unbefugten Zugriff oder Weitergabe geschützt ist; zu schützen sind insbesondere die Daten a)für das Wählerinnenverzeichnis oder für das pseudonymisierte Wählerinnenverzeichnis,b)der einzelnen Stimmen,c)des Wahlergebnisses undd)der Liste der Wählerinnen, die gewählt und die nicht gewählt haben, und für das Wählerinnenverzeichnis oder für das pseudonymisierte Wählerinnenverzeichnis, der einzelnen Stimmen, des Wahlergebnisses und der Liste der Wählerinnen, die gewählt und die nicht gewählt haben, und
+7. die Übertragung der Daten im Zusammenhang mit dem Wahlverfahren gegen Veränderung, Austausch, Löschung und unbefugten Zugriff oder Weitergabe geschützt ist; zu schützen sind insbesondere die Daten
+
+a) für das Wählerinnenverzeichnis oder für das pseudonymisierte Wählerinnenverzeichnis,
+
+b) der einzelnen Stimmen,
+
+c) des Wahlergebnisses und
+
+d) der Liste der Wählerinnen, die gewählt und die nicht gewählt haben, und
 
 8. das Wahlverfahren, insbesondere Beginn und Ende des Wahlverfahrens, protokolliert wird.
 
@@ -328,6 +346,8 @@ Der Wahlvorstand benachrichtigt unverzüglich alle Bewerberinnen schriftlich ode
 
 2. keine Nachrückerin zur Verfügung steht.
 
+Die Bestellung der Gleichstellungsbeauftragten und der Stellvertreterinnen bedarf der Zustimmung der zu bestellenden Beschäftigten. Der zuvor nach Absatz 1 oder Absatz 2 Satz 1 bestellten Gleichstellungsbeauftragten ist Gelegenheit zu geben, einen namentlichen Vorschlag für das Amt der Stellvertreterin zu unterbreiten.
+
 (3) Die Dienststelle bestellt die Stellvertreterinnen auch dann von Amts wegen, wenn trotz Bestellung einer Stellvertreterin nach Absatz 1 Satz 2 oder Absatz 2 Satz 1 Nummer 2 die nach § 6 Absatz 2 Nummer 1 festgelegte Zahl an Stellvertreterinnen noch nicht erreicht ist. In diesem Fall gilt Absatz 2 Satz 3 entsprechend.
 
 ### § 24 — Aufbewahrung der Wahlunterlagen
@@ -355,5 +375,7 @@ Für den Bundesnachrichtendienst gilt diese Verordnung mit der Einschränkung, d
 (1) Wahlverfahren, die nach § 40 Absatz 3 Satz 2 des Bundesgleichstellungsgesetzes unverzüglich durchgeführt werden müssen, sind innerhalb von vier Monaten nach Inkrafttreten dieser Verordnung abzuschließen. Die neu gewählten Stellvertreterinnen werden bis zum Ablauf der Amtszeit der amtierenden Gleichstellungsbeauftragten und Stellvertreterin bestellt.
 
 (2) Wahlverfahren, deren Wahlausschreiben vor dem 23. Dezember 2015 bekannt gegeben worden ist, können fortgeführt werden; in diesem Fall ist die Gleichstellungsbeauftragten-Wahlverordnung vom 6. Dezember 2001 (BGBl. I S. 3374; 2002 I S. 2711) weiter anzuwenden.
+
+(3) Wahlverfahren, deren Wahlausschreiben am 22. Dezember 2015 noch nicht bekannt gegeben worden ist, sind unverzüglich nach dieser Verordnung fortzuführen. Die Dienststelle informiert den Wahlvorstand, dass die Wahl nach dieser Verordnung durchzuführen ist. Die Wahl ist bis zum 22. April 2016 abzuschließen. Die Amtszeiten der amtierenden Gleichstellungsbeauftragten, Stellvertreterinnen und Vertrauensfrauen enden mit Bestellung der Nachfolgerinnen.
 
 > § 27 Abs. 3 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "gegegeben" durch "gegeben" ersetzt

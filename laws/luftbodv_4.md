@@ -1,6 +1,4 @@
-# Vierte Durchführungsverordnung zur
-Betriebsordnung für Luftfahrtgerät (Ausrüstung
-und Betrieb von Heißluftballonen und Heißluft-Luftschiffen)
+# Vierte Durchführungsverordnung zur Betriebsordnung für Luftfahrtgerät (Ausrüstung und Betrieb von Heißluftballonen und Heißluft-Luftschiffen)
 
 **Abkürzung:** LuftBODV 4
 **Ausfertigungsdatum:** 1997-04-15
@@ -13,6 +11,32 @@ und Betrieb von Heißluftballonen und Heißluft-Luftschiffen)
 Auf Grund des § 32 Abs. 1 Satz 1 Nr. 1 und Abs. 3 des Luftverkehrsgesetzes in der Fassung der Bekanntmachung vom 14. Januar 1981 (BGBl. I S. 61), der zuletzt durch Artikel 4 Nr. 6 des Gesetzes vom 17. Dezember 1993 (BGBl. I S. 2123) geändert worden ist, in Verbindung mit § 56 der Betriebsordnung für Luftfahrtgerät vom 4. März 1970 (BGBl. I S. 262) verordnet das Luftfahrt-Bundesamt:
 
 ### Inhaltsübersicht
+
+|  |  | 1. Abschnitt - Allgemeine Vorschriften |
+| --- | --- | --- |
+| § 1 | Geltungsbereich |  |
+| § 1a | Begriffsbestimmungen |  |
+|  |  | 2. Abschnitt - Allgemeine Betriebsvorschriften |
+| § 2 | Herbeiführen simulierter Gefahrenzustände |  |
+| § 3 | Gasreserve |  |
+| § 4 | Ergänzungsausrüstung |  |
+| § 5 | Körbe und Luftschiffgondeln |  |
+| § 6 | Sauerstoffausrüstung |  |
+| § 6a | Wägung |  |
+|  |  | 3. Abschnitt - Betrieb in Luftfahrtunternehmen |
+| § 7 | Verwendungszweck |  |
+| § 8 | Betriebsbeschränkungen |  |
+| § 9 | (weggefallen) |  |
+| § 10 | Körbe |  |
+| § 11 | (weggefallen) |  |
+| § 12 | Ausrüstung am Startplatz |  |
+| § 13 | Handbücher |  |
+| § 14 | Zusammensetzung der Besatzung |  |
+| § 15 | Anforderungen an die Besatzungsmitglieder |  |
+| § 16 | Unterweisung der Fluggäste |  |
+|  |  | 4. Abschnitt - Bußgeld- und Schlußvorschriften |
+| § 17 | Ordnungswidrigkeiten |  |
+| § 18 | Inkrafttreten |  |
 
 ## 1. Abschnitt: Allgemeine Vorschriften
 
@@ -68,6 +92,12 @@ Die betriebliche Ergänzungsausrüstung muß mindestens bestehen aus:
 
 11. 1 Paar feuerhemmende Handschuhe.
 
+Für Körbe für 11 bis 19 Insassen und Luftschiffgondeln für 5 bis 9 Insassen ist
+
+- eine weitere Erste-Hilfe-Ausrüstung nach DIN 13164 oder DIN 13157 und
+
+- ein weiteres Paar feuerhemmende Handschuhe mitzuführen.
+
 ### § 5 — Körbe und Luftschiffgondeln (zu § 19 LuftBO)
 
 (1) Bei Ballonen für mehr als 6 Insassen müssen die Körbe mit Trennwänden versehen sein, die diese in einzelne Abteile für jeweils 6 Personen oder weniger einteilen. Die Trennwände müssen so gestaltet sein, daß sie die beim Landestoß durch die Insassen verursachten Kräfte aufnehmen können. Für Körbe, die vor dem Inkrafttreten dieser Durchführungsverordnung als Bestandteil eines Ballons zum Verkehr zugelassen worden sind, kann die Zulassungsbehörde Ausnahmen zulassen.
@@ -87,6 +117,12 @@ Die Wägung eines Ballons oder Luftschiffs ist durchzuführen
 1. in Verbindung mit der ersten Nachprüfung zum Zweck der Verkehrszulassung
 
 2. in den Fällen, in denen der Hersteller eine Wägung vorschreibt.
+
+Wenn die Masse verändert worden ist und die Daten rechnerisch mit hinreichender Genauigkeit festgestellt werden können, kann eine Wägung entfallen.
+
+1. nach einer Grund- oder Teilüberholung,
+
+2. nach einer großen Änderung oder großen Reparatur.
 
 ## 3. Abschnitt: Betrieb in Luftfahrtunternehmen
 

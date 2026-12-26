@@ -32,6 +32,8 @@
 
 3. Ziffer der Fettklasse und Zeichen der Untergruppe.
 
+Satz 1 gilt nicht für nach Bestimmungen des Lebensmittelhygienerechts zugelassene Schlachtbetriebe, die alle anfallenden Rinderschlachtkörper selbst entbeinen.
+
 (2) Zusätzlich zu den in Absatz 1 genannten Kennzeichnungselementen ist der Schlachtkörper mit dem Schlachtdatum und dem Schlachtgewicht zu kennzeichnen.
 
 ### § 3a — Datenverarbeitung und Datenübermittlung
@@ -66,4 +68,24 @@ Zum Zweck der Durchführung von Kontrollen verarbeitet und übermittelt die zust
 
 (2) Inhaber oder Leiter von Betrieben sowie Klassifizierungsunternehmen sind verpflichtet, das Betreten der Geschäftsräume und Grundstücke, Verkaufseinrichtungen und Transportmittel sowie die dort vorzunehmenden Besichtigungen zu gestatten, das zu besichtigende Rindfleisch selbst oder durch andere so darzulegen, dass die Besichtigung ordnungsgemäß vorgenommen werden kann, selbst oder durch andere die erforderliche Hilfe bei der Besichtigung zu leisten, die geschäftlichen Unterlagen vorzulegen, prüfen zu lassen und Auskünfte zu erteilen.
 
-### Anlage — (zu § 1)
+### Anlage — (zu § 1) I. Fleischigkeitsklassen
+
+(Fundstelle: BGBl. I 2008, 2197)
+
+| Fleischigkeitsklasse | Untergruppe |
+| --- | --- |
+| E | E + E 0 E – |
+| U | U + U 0 U - |
+| R | R + R 0 R – |
+| O | O + O 0 O – |
+| P | P + P 0 P – |
+
+II. Fettklassen
+
+| Fettklasse | Untergruppe |
+| --- | --- |
+| 1 | 1 – 1 0 1 + |
+| 2 | 2 – 2 0 2 + |
+| 3 | 3 – 3 0 3 + |
+| 4 | 4 – 4 0 4 + |
+| 5 | 5 – 5 0 5 + |

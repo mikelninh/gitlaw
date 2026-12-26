@@ -106,7 +106,11 @@ Der deutsche Vertreter im Rat darf einem Vorschlag zum Erlass von Vorschriften g
 
 1. ob es zur Mitwirkung des Bundestages und des Bundesrates eines Gesetzes gemäß Artikel 23 Absatz 1 Satz 2 oder 3 des Grundgesetzes bedarf;
 
-2. wenn das Verfahren nach § 9 in Betracht kommt, ob Entwürfe zu Gesetzgebungsakten gemäß a)Artikel 48 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union wichtige Aspekte des deutschen Systems der sozialen Sicherheit, insbesondere dessen Geltungsbereich, Kosten oder Finanzstruktur, verletzen oder dessen finanzielles Gleichgewicht beeinträchtigen würden,b)Artikel 82 Absatz 2 oder Artikel 83 Absatz 1 oder 2 des Vertrags über die Arbeitsweise der Europäischen Union grundlegende Aspekte der deutschen Strafrechtsordnung berühren würden. Artikel 48 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union wichtige Aspekte des deutschen Systems der sozialen Sicherheit, insbesondere dessen Geltungsbereich, Kosten oder Finanzstruktur, verletzen oder dessen finanzielles Gleichgewicht beeinträchtigen würden, Artikel 82 Absatz 2 oder Artikel 83 Absatz 1 oder 2 des Vertrags über die Arbeitsweise der Europäischen Union grundlegende Aspekte der deutschen Strafrechtsordnung berühren würden.
+2. wenn das Verfahren nach § 9 in Betracht kommt, ob Entwürfe zu Gesetzgebungsakten gemäß
+
+a) Artikel 48 Absatz 1 des Vertrags über die Arbeitsweise der Europäischen Union wichtige Aspekte des deutschen Systems der sozialen Sicherheit, insbesondere dessen Geltungsbereich, Kosten oder Finanzstruktur, verletzen oder dessen finanzielles Gleichgewicht beeinträchtigen würden,
+
+b) Artikel 82 Absatz 2 oder Artikel 83 Absatz 1 oder 2 des Vertrags über die Arbeitsweise der Europäischen Union grundlegende Aspekte der deutschen Strafrechtsordnung berühren würden.
 
 (4) Bei eilbedürftigen Vorlagen verkürzt sich die Frist des Absatzes 3 so, dass eine der Integrationsverantwortung angemessene Behandlung in Bundestag und Bundesrat gewährleistet ist. Ist eine besonders umfangreiche Bewertung erforderlich, kann die Frist verlängert werden.
 

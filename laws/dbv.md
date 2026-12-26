@@ -81,6 +81,8 @@ Antragsberechtigt für einen Zuschuss nach § 7 sind
 
 2. 900 000 Euro für den Träger der Fachstelle.
 
+Die Bewilligungsstelle kann im begründeten Einzelfall und mit Zustimmung des Bundesministeriums für Arbeit und Soziales Abweichungen vom Höchstbetrag festlegen. Ermäßigen sich nach der Bewilligung des Zuschusses die veranschlagten Gesamtausgaben eines Trägers, so ermäßigen sich auch der Zuschuss und die Eigenbeteiligung des Trägers.
+
 (3) Bei der Höhe des Zuschusses sind insbesondere folgende Faktoren zu berücksichtigen:
 
 1. Anzahl der Drittstaatsangehörigen mit Wohnsitz im jeweiligen Land,
@@ -110,6 +112,8 @@ Antragsberechtigt für einen Zuschuss nach § 7 sind
 1. auf Anforderung des Trägers als Vorschuss zum jeweiligen Quartalsbeginn eines Jahres am 1. Januar, 1. April, 1. Juli und 1. Oktober oder
 
 2. auf begründete Sonderanforderung des jeweiligen Trägers.
+
+Die zu erbringende Eigenbeteiligung ist bei der Anforderung der Vorschusszahlung zu berücksichtigen. Die Auszahlung eines Vorschusses setzt die Unanfechtbarkeit des Verwaltungsaktes nach Absatz 1 Satz 1 voraus. Vor Eintritt der Unanfechtbarkeit kann der Vorschuss nur nach Erklärung eines Verzichts auf Rechtsbehelfe gegen den Verwaltungsakt ausgezahlt werden.
 
 (4) Sonderanforderungen dürfen nur für Zahlungen beantragt werden, die in den nächsten drei Monaten nach der Auszahlung fällig sind. Jeder Antrag auf Sonderanforderung muss die zur Beurteilung des Bedarfs erforderlichen Angaben enthalten.
 

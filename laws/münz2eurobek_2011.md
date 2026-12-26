@@ -23,4 +23,11 @@ Der Entwurf der nationalen Seite der Gedenkmünze stammt von Herrn Erich Ott aus
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2011, 2172)
+
+| [Abbildung: siehe amtliche Fassung] | [Abbildung: siehe amtliche Fassung] |
+| --- | --- |

@@ -17,6 +17,8 @@ Auf Grund des § 51 Abs. 1 Ziff. 2 Buchstabe s des Einkommensteuergesetzes in de
 
 2. bei unbeweglichen Wirtschaftsgütern des Anlagevermögens bis zur Höhe von 5 vom Hundert
 
+der Anschaffungs- oder Herstellungskosten.
+
 (2) Die Abschreibungen nach Absatz 1 können auch für abnutzbare Wirtschaftsgüter des Anlagevermögens in Anspruch genommen werden, die vom Steuerpflichtigen innerhalb des Begünstigungszeitraums bestellt und angezahlt worden sind oder mit deren Herstellung der Steuerpflichtige innerhalb des Begünstigungszeitraums begonnen hat. Weitere Voraussetzung für die Anwendung des Absatzes 1 ist in diesen Fällen, daß die Wirtschaftsgüter innerhalb eines Jahres, bei Schiffen innerhalb zweier Jahre nach Ablauf des Begünstigungszeitraums geliefert oder fertiggestellt werden.
 
 (3) Jahr der Anschaffung ist das Jahr der Lieferung, Jahr der Herstellung ist das Jahr der Fertigstellung.

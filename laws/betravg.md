@@ -2,7 +2,7 @@
 
 **Abkürzung:** BetrAVG
 **Ausfertigungsdatum:** 1974-12-19
-**Stand:** Zuletzt geändert durch Art. 14 G v. 20.12.2022 I 2759
+**Stand:** Zuletzt geändert durch Art. 9 Abs. 2 G v. 25.9.2026 I Nr. 275
 
 ---
 
@@ -10,8 +10,7 @@
 
 Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen:
 
-## Erster Abschnitt: Durchführung der betrieblichen
-Altersversorgung
+## Erster Abschnitt: Durchführung der betrieblichen Altersversorgung
 
 ### § 1 — Zusage des Arbeitgebers auf betriebliche Altersversorgung
 
@@ -61,7 +60,7 @@ Altersversorgung
 
 3. muss das Recht zur Verpfändung, Abtretung oder Beleihung durch den Arbeitgeber ausgeschlossen werden.
 
-> (+++ § 1b: Zur Anwendung vgl. §§ 8 Abs. 3, 30f Abs. 3 +++)
+Im Fall einer Direktversicherung ist dem Arbeitnehmer darüber hinaus mit Beginn der Entgeltumwandlung ein unwiderrufliches Bezugsrecht einzuräumen.
 
 ### § 2 — Höhe der unverfallbaren Anwartschaft
 
@@ -75,11 +74,15 @@ Altersversorgung
 
 3. der ausgeschiedene Arbeitnehmer nach dem Versicherungsvertrag das Recht zur Fortsetzung der Versicherung mit eigenen Beiträgen hat.
 
+Die Einstandspflicht des Arbeitgebers nach § 1 Absatz 1 Satz 3 bleibt unberührt. Der ausgeschiedene Arbeitnehmer darf die Ansprüche aus dem Versicherungsvertrag in Höhe des durch Beitragszahlungen des Arbeitgebers gebildeten geschäftsplanmäßigen Deckungskapitals oder, soweit die Berechnung des Deckungskapitals nicht zum Geschäftsplan gehört, des nach § 169 Abs. 3 und 4 des Versicherungsvertragsgesetzes berechneten Wertes weder abtreten noch beleihen. In dieser Höhe darf der Rückkaufswert auf Grund einer Kündigung des Versicherungsvertrags nicht in Anspruch genommen werden; im Falle einer Kündigung wird die Versicherung in eine prämienfreie Versicherung umgewandelt. § 169 Abs. 1 des Versicherungsvertragsgesetzes findet insoweit keine Anwendung. Eine Abfindung des Anspruchs nach § 3 ist weiterhin möglich.
+
 (3) Für Pensionskassen gilt Absatz 1 mit der Maßgabe, daß sich der vom Arbeitgeber zu finanzierende Teilanspruch nach Absatz 1, soweit er über die von der Pensionskasse nach dem aufsichtsbehördlich genehmigten Geschäftsplan oder, soweit eine aufsichtsbehördliche Genehmigung nicht vorgeschrieben ist, nach den allgemeinen Versicherungsbedingungen und den fachlichen Geschäftsunterlagen im Sinne des § 9 Absatz 2 Nummer 2 in Verbindung mit § 219 Absatz 3 Nummer 1 Buchstabe b des Versicherungsaufsichtsgesetzes (Geschäftsunterlagen) auf Grund der Beiträge des Arbeitgebers zu erbringende Leistung hinausgeht, gegen den Arbeitgeber richtet. An die Stelle der Ansprüche nach Satz 1 tritt die von der Pensionskasse auf Grund des Geschäftsplans oder der Geschäftsunterlagen zu erbringende Leistung, wenn nach dem aufsichtsbehördlich genehmigten Geschäftsplan oder den Geschäftsunterlagen
 
 1. vom Beginn der Versicherung, frühestens jedoch vom Beginn der Betriebszugehörigkeit an, Überschußanteile, die auf Grund des Finanzierungsverfahrens regelmäßig entstehen, nur zur Verbesserung der Versicherungsleistung zu verwenden sind oder die Steigerung der Versorgungsanwartschaften des Arbeitnehmers der Entwicklung seines Arbeitsentgelts, soweit es unter den jeweiligen Beitragsbemessungsgrenzen der gesetzlichen Rentenversicherungen liegt, entspricht und
 
 2. der ausgeschiedene Arbeitnehmer das Recht zur Fortsetzung der Versicherung mit eigenen Beiträgen hat.
+
+Absatz 2 Satz 3 bis 7 gilt entsprechend.
 
 (3a) Für Pensionsfonds gilt Absatz 1 mit der Maßgabe, dass sich der vom Arbeitgeber zu finanzierende Teilanspruch, soweit er über die vom Pensionsfonds auf der Grundlage der nach dem geltenden Pensionsplan im Sinne des § 237 Absatz 1 Satz 3 des Versicherungsaufsichtsgesetzes berechnete Deckungsrückstellung hinausgeht, gegen den Arbeitgeber richtet.
 
@@ -97,9 +100,23 @@ Altersversorgung
 
 (2) Abweichend von Absatz 1 darf ein ausgeschiedener Arbeitnehmer im Hinblick auf den Wert seiner unverfallbaren Anwartschaft gegenüber vergleichbaren nicht ausgeschiedenen Arbeitnehmern nicht benachteiligt werden. Eine Benachteiligung gilt insbesondere als ausgeschlossen, wenn
 
-1. die Anwartschaft a)als nominales Anrecht festgelegt ist,b)eine Verzinsung enthält, die auch dem ausgeschiedenen Arbeitnehmer zugutekommt, oderc)über einen Pensionsfonds, eine Pensionskasse oder eine Direktversicherung durchgeführt wird und die Erträge auch dem ausgeschiedenen Arbeitnehmer zugutekommen, oder als nominales Anrecht festgelegt ist, eine Verzinsung enthält, die auch dem ausgeschiedenen Arbeitnehmer zugutekommt, oder über einen Pensionsfonds, eine Pensionskasse oder eine Direktversicherung durchgeführt wird und die Erträge auch dem ausgeschiedenen Arbeitnehmer zugutekommen, oder
+1. die Anwartschaft
 
-2. die Anwartschaft angepasst wird a)um 1 Prozent jährlich,b)wie die Anwartschaften oder die Nettolöhne vergleichbarer nicht ausgeschiedener Arbeitnehmer,c)wie die laufenden Leistungen, die an die Versorgungsempfänger des Arbeitgebers erbracht werden, oderd)entsprechend dem Verbraucherpreisindex für Deutschland. um 1 Prozent jährlich, wie die Anwartschaften oder die Nettolöhne vergleichbarer nicht ausgeschiedener Arbeitnehmer, wie die laufenden Leistungen, die an die Versorgungsempfänger des Arbeitgebers erbracht werden, oder entsprechend dem Verbraucherpreisindex für Deutschland.
+a) als nominales Anrecht festgelegt ist,
+
+b) eine Verzinsung enthält, die auch dem ausgeschiedenen Arbeitnehmer zugutekommt, oder
+
+c) über einen Pensionsfonds, eine Pensionskasse oder eine Direktversicherung durchgeführt wird und die Erträge auch dem ausgeschiedenen Arbeitnehmer zugutekommen, oder
+
+2. die Anwartschaft angepasst wird
+
+a) um 1 Prozent jährlich,
+
+b) wie die Anwartschaften oder die Nettolöhne vergleichbarer nicht ausgeschiedener Arbeitnehmer,
+
+c) wie die laufenden Leistungen, die an die Versorgungsempfänger des Arbeitgebers erbracht werden, oder
+
+d) entsprechend dem Verbraucherpreisindex für Deutschland.
 
 (3) Ist bei der Berechnung des Teilanspruchs eine Rente der gesetzlichen Rentenversicherung zu berücksichtigen, so kann bei einer unmittelbaren oder über eine Unterstützungskasse durchgeführten Versorgungszusage das bei der Berechnung von Pensionsrückstellungen allgemein zulässige Verfahren zugrunde gelegt werden, es sei denn, der ausgeschiedene Arbeitnehmer weist die bei der gesetzlichen Rentenversicherung im Zeitpunkt des Ausscheidens erreichten Entgeltpunkte nach. Bei einer Versorgungszusage, die über eine Pensionskasse oder einen Pensionsfonds durchgeführt wird, sind der aufsichtsbehördlich genehmigte Geschäftsplan, der Pensionsplan oder die sonstigen Geschäftsunterlagen zugrunde zu legen.
 
@@ -138,6 +155,8 @@ Altersversorgung
 1. die betriebliche Altersversorgung über einen Pensionsfonds, eine Pensionskasse oder eine Direktversicherung durchgeführt worden ist und
 
 2. der Übertragungswert die Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung nicht übersteigt.
+
+Der Anspruch richtet sich gegen den Versorgungsträger, wenn die versicherungsförmige Lösung nach § 2 Abs. 2 oder 3 vorliegt oder soweit der Arbeitnehmer die Versicherung oder Versorgung mit eigenen Beiträgen fortgeführt hat. Der neue Arbeitgeber ist verpflichtet, eine dem Übertragungswert wertgleiche Zusage zu erteilen und über einen Pensionsfonds, eine Pensionskasse oder eine Direktversicherung durchzuführen. Für die neue Anwartschaft gelten die Regelungen über Entgeltumwandlung entsprechend. Ist der neue Arbeitgeber zu einer Durchführung über eine Versorgungseinrichtung nach § 22 bereit, ist die betriebliche Altersversorgung dort durchzuführen; die Sätze 3 und 4 sind in diesem Fall nicht anzuwenden.
 
 (4) Wird die Betriebstätigkeit eingestellt und das Unternehmen liquidiert, kann eine Zusage von einer Pensionskasse oder einem Unternehmen der Lebensversicherung ohne Zustimmung des Arbeitnehmers oder Versorgungsempfängers übernommen werden, wenn sichergestellt ist, dass die Überschussanteile ab Rentenbeginn entsprechend § 16 Abs. 3 Nr. 2 verwendet werden. Bei einer Pensionskasse nach § 7 Absatz 1 Satz 2 Nummer 3 muss sichergestellt sein, dass im Zeitpunkt der Übernahme der in der Rechtsverordnung zu § 235 Absatz 1 Nummer 4 des Versicherungsaufsichtsgesetzes in der jeweils geltenden Fassung festgesetzte Höchstzinssatz zur Berechnung der Deckungsrückstellung nicht überschritten wird. § 2 Abs. 2 Satz 4 bis 6 gilt entsprechend.
 
@@ -189,6 +208,14 @@ Einem Arbeitnehmer, der die Altersrente aus der gesetzlichen Rentenversicherung 
 
 3. wenn über das Vermögen oder den Nachlass des Arbeitgebers, dessen Versorgungszusage von einem Pensionsfonds oder einer Pensionskasse durchgeführt wird, das Insolvenzverfahren eröffnet worden ist und soweit der Pensionsfonds oder die Pensionskasse die nach der Versorgungszusage des Arbeitgebers vorgesehene Leistung nicht erbringt; ein Anspruch gegen den Träger der Insolvenzsicherung besteht nicht, wenn eine Pensionskasse einem Sicherungsfonds nach dem Dritten Teil des Versicherungsaufsichtsgesetzes angehört oder in Form einer gemeinsamen Einrichtung nach § 4 des Tarifvertragsgesetzes organisiert ist.
 
+§ 14 des Versicherungsvertragsgesetzes findet entsprechende Anwendung. Der Eröffnung des Insolvenzverfahrens stehen bei der Anwendung der Sätze 1 bis 3 gleich
+
+1. die Abweisung des Antrags auf Eröffnung des Insolvenzverfahrens mangels Masse,
+
+2. der außergerichtliche Vergleich (Stundungs-, Quoten- oder Liquidationsvergleich) des Arbeitgebers mit seinen Gläubigern zur Abwendung eines Insolvenzverfahrens, wenn ihm der Träger der Insolvenzsicherung zustimmt,
+
+3. die vollständige Beendigung der Betriebstätigkeit im Geltungsbereich dieses Gesetzes, wenn ein Antrag auf Eröffnung des Insolvenzverfahrens nicht gestellt worden ist und ein Insolvenzverfahren offensichtlich mangels Masse nicht in Betracht kommt.
+
 (1a) Der Anspruch gegen den Träger der Insolvenzsicherung entsteht mit dem Beginn des Kalendermonats, der auf den Eintritt des Sicherungsfalles folgt. Der Anspruch endet mit Ablauf des Sterbemonats des Begünstigten, soweit in der Versorgungszusage des Arbeitgebers nicht etwas anderen bestimmt ist. In den Fällen des Absatzes 1 Satz 1 und 4 Nr. 1 und 3 umfaßt der Anspruch auch rückständige Versorgungsleistungen, soweit diese bis zu zwölf Monaten vor Entstehen der Leistungspflicht des Trägers der Insolvenzsicherung entstanden sind.
 
 (2) Personen, die bei Eröffnung des Insolvenzverfahrens oder bei Eintritt der nach Absatz 1 Satz 4 gleichstehenden Voraussetzungen (Sicherungsfall) eine nach § 1b unverfallbare Versorgungsanwartschaft haben, und ihre Hinterbliebenen haben bei Eintritt des Versorgungsfalls einen Anspruch gegen den Träger der Insolvenzsicherung, wenn die Anwartschaft beruht
@@ -208,6 +235,8 @@ Einem Arbeitnehmer, der die Altersrente aus der gesetzlichen Rentenversicherung 
 2. bei Direktversicherungen nach § 2 Absatz 2 Satz 2,
 
 3. bei Pensionskassen nach § 2 Absatz 3 Satz 2.
+
+Die Betriebszugehörigkeit wird bis zum Eintritt des Sicherungsfalls berücksichtigt. § 2 Absatz 5 und 6 gilt entsprechend. Veränderungen der Versorgungsregelung und der Bemessungsgrundlagen, die nach dem Eintritt des Sicherungsfalls eintreten, sind nicht zu berücksichtigen; § 2a Absatz 2 findet keine Anwendung.
 
 (3) Ein Anspruch auf laufende Leistungen gegen den Träger der Insolvenzsicherung beträgt jedoch im Monat höchstens das Dreifache der im Zeitpunkt der ersten Fälligkeit maßgebenden monatlichen Bezugsgröße gemäß § 18 des Vierten Buches Sozialgesetzbuch. Satz 1 gilt entsprechend bei einem Anspruch auf Kapitalleistungen mit der Maßgabe, daß zehn vom Hundert der Leistung als Jahresbetrag einer laufenden Leistung anzusetzen sind.
 
@@ -261,7 +290,11 @@ Der Träger der Insolvenzsicherung kann eine Anwartschaft ohne Zustimmung des Ar
 
 3. Bei Arbeitgebern, die eine betriebliche Altersversorgung über eine Unterstützungskasse durchführen, ist Beitragsbemessungsgrundlage das Deckungskapital für die laufenden Leistungen (§ 4d Abs. 1 Nr. 1 Buchstabe a des Einkommensteuergesetzes) zuzüglich des Zwanzigfachen der nach § 4d Abs. 1 Nr. 1 Buchstabe b Satz 1 des Einkommensteuergesetzes errechneten jährlichen Zuwendungen für Leistungsanwärter im Sinne von § 4d Abs. 1 Nr. 1 Buchstabe b Satz 2 des Einkommensteuergesetzes.
 
-4. Bei Arbeitgebern, die eine betriebliche Altersversorgung über einen Pensionsfonds oder eine Pensionskasse nach § 7 Absatz 1 Satz 2 Nummer 3 durchführen, ist Beitragsbemessungsgrundlage a)für unverfallbare Anwartschaften auf lebenslange Altersleistungen die Höhe der jährlichen Versorgungsleistung, die im Versorgungsfall, spätestens zum Zeitpunkt des Erreichens der Regelaltersgrenze in der gesetzlichen Rentenversicherung, erreicht werden kann, bei ausschließlich lebenslangen Invaliditäts- oder lebenslangen Hinterbliebenenleistungen jeweils ein Viertel dieses Wertes; bei Kapitalleistungen gelten 10 Prozent der Kapitalleistung, bei Auszahlungsplänen 10 Prozent der Ratensumme zuzüglich des Restkapitals als Höhe der lebenslangen jährlichen Versorgungsleistung,b)für lebenslang laufende Versorgungsleistungen 20 Prozent des nach Anlage 1 Spalte 2 zu § 4d Absatz 1 des Einkommensteuergesetzes berechneten Deckungskapitals; bei befristeten Versorgungsleistungen gelten 10 Prozent des Produktes aus maximal möglicher Restlaufzeit in vollen Jahren und der Höhe der jährlichen laufenden Leistung, bei Auszahlungsplänen 10 Prozent der zukünftigen Ratensumme zuzüglich des Restkapitals als Höhe der lebenslangen jährlichen Versorgungsleistung. für unverfallbare Anwartschaften auf lebenslange Altersleistungen die Höhe der jährlichen Versorgungsleistung, die im Versorgungsfall, spätestens zum Zeitpunkt des Erreichens der Regelaltersgrenze in der gesetzlichen Rentenversicherung, erreicht werden kann, bei ausschließlich lebenslangen Invaliditäts- oder lebenslangen Hinterbliebenenleistungen jeweils ein Viertel dieses Wertes; bei Kapitalleistungen gelten 10 Prozent der Kapitalleistung, bei Auszahlungsplänen 10 Prozent der Ratensumme zuzüglich des Restkapitals als Höhe der lebenslangen jährlichen Versorgungsleistung, für lebenslang laufende Versorgungsleistungen 20 Prozent des nach Anlage 1 Spalte 2 zu § 4d Absatz 1 des Einkommensteuergesetzes berechneten Deckungskapitals; bei befristeten Versorgungsleistungen gelten 10 Prozent des Produktes aus maximal möglicher Restlaufzeit in vollen Jahren und der Höhe der jährlichen laufenden Leistung, bei Auszahlungsplänen 10 Prozent der zukünftigen Ratensumme zuzüglich des Restkapitals als Höhe der lebenslangen jährlichen Versorgungsleistung.
+4. Bei Arbeitgebern, die eine betriebliche Altersversorgung über einen Pensionsfonds oder eine Pensionskasse nach § 7 Absatz 1 Satz 2 Nummer 3 durchführen, ist Beitragsbemessungsgrundlage
+
+a) für unverfallbare Anwartschaften auf lebenslange Altersleistungen die Höhe der jährlichen Versorgungsleistung, die im Versorgungsfall, spätestens zum Zeitpunkt des Erreichens der Regelaltersgrenze in der gesetzlichen Rentenversicherung, erreicht werden kann, bei ausschließlich lebenslangen Invaliditäts- oder lebenslangen Hinterbliebenenleistungen jeweils ein Viertel dieses Wertes; bei Kapitalleistungen gelten 10 Prozent der Kapitalleistung, bei Auszahlungsplänen 10 Prozent der Ratensumme zuzüglich des Restkapitals als Höhe der lebenslangen jährlichen Versorgungsleistung,
+
+b) für lebenslang laufende Versorgungsleistungen 20 Prozent des nach Anlage 1 Spalte 2 zu § 4d Absatz 1 des Einkommensteuergesetzes berechneten Deckungskapitals; bei befristeten Versorgungsleistungen gelten 10 Prozent des Produktes aus maximal möglicher Restlaufzeit in vollen Jahren und der Höhe der jährlichen laufenden Leistung, bei Auszahlungsplänen 10 Prozent der zukünftigen Ratensumme zuzüglich des Restkapitals als Höhe der lebenslangen jährlichen Versorgungsleistung.
 
 (4) Aus den Beitragsbescheiden des Trägers der Insolvenzsicherung findet die Zwangsvollstreckung in entsprechender Anwendung der Vorschriften der Zivilprozeßordnung statt. Die vollstreckbare Ausfertigung erteilt der Träger der Insolvenzsicherung.
 
@@ -341,6 +374,8 @@ Der Träger der Insolvenzsicherung kann eine Anwartschaft ohne Zustimmung des Ar
 
 3. die Aufsichtsbehörde den Geschäftsbetrieb des in Absatz 1 genannten Trägers untersagt oder die Erlaubnis zum Geschäftsbetrieb widerruft.
 
+In den Fällen der Nummern 2 und 3 geht das Vermögen des in Absatz 1 genannten Trägers einschließlich der Verbindlichkeiten auf die Kreditanstalt für Wiederaufbau über, die es dem Fonds zur Insolvenzsicherung der betrieblichen Altersversorgung zuweist.
+
 (4) Wird die Insolvenzsicherung von der Kreditanstalt für Wiederaufbau durchgeführt, gelten die Vorschriften dieses Abschnittes mit folgenden Abweichungen:
 
 1. In § 7 Abs. 6 entfällt die Zustimmung der Bundesanstalt für Finanzdienstleistungsaufsicht.
@@ -348,6 +383,8 @@ Der Träger der Insolvenzsicherung kann eine Anwartschaft ohne Zustimmung des Ar
 2. § 10 Abs. 2 findet keine Anwendung. Die von der Kreditanstalt für Wiederaufbau zu erhebenden Beiträge müssen den Bedarf für die laufenden Leistungen der Insolvenzsicherung im laufenden Kalenderjahr und die im gleichen Zeitraum entstehenden Verwaltungskosten und sonstigen Kosten, die mit der Gewährung der Leistungen zusammenhängen, decken. Bei einer Zuweisung nach Absatz 2 Nr. 1 beträgt der Beitrag für die ersten 3 Jahre mindestens 0,1 vom Hundert der Beitragsbemessungsgrundlage gemäß § 10 Abs. 3; der nicht benötigte Teil dieses Beitragsaufkommens wird einer Betriebsmittelreserve zugeführt. Bei einer Zuweisung nach Absatz 2 Nr. 2 oder 3 wird in den ersten 3 Jahren zu dem Beitrag nach Nummer 2 Satz 2 ein Zuschlag von 0,08 vom Hundert der Beitragsbemessungsgrundlage gemäß § 10 Abs. 3 zur Bildung einer Betriebsmittelreserve erhoben. Auf die Beiträge können Vorschüsse erhoben werden.
 
 3. In § 12 Abs. 3 tritt an die Stelle der Bundesanstalt für Finanzdienstleistungsaufsicht die Kreditanstalt für Wiederaufbau.
+
+Die Kreditanstalt für Wiederaufbau verwaltet den Fonds im eigenen Namen. Für Verbindlichkeiten des Fonds haftet sie nur mit dem Vermögen des Fonds. Dieser haftet nicht für die sonstigen Verbindlichkeiten der Bank. § 11 Abs. 1 Satz 1 des Gesetzes über die Kreditanstalt für Wiederaufbau in der Fassung der Bekanntmachung vom 23. Juni 1969 (BGBl. I S. 573), das zuletzt durch Artikel 14 des Gesetzes vom 21. Juni 2002 (BGBl. I S. 2010) geändert worden ist, ist in der jeweils geltenden Fassung auch für den Fonds anzuwenden.
 
 ### § 15 — Verschwiegenheitspflicht
 
@@ -364,6 +401,8 @@ Personen, die bei dem Träger der Insolvenzsicherung beschäftigt oder für ihn 
 1. des Verbraucherpreisindexes für Deutschland oder
 
 2. der Nettolöhne vergleichbarer Arbeitnehmergruppen des Unternehmens
+
+im Prüfungszeitraum.
 
 (3) Die Verpflichtung nach Absatz 1 entfällt, wenn
 
@@ -399,9 +438,23 @@ Personen, die bei dem Träger der Insolvenzsicherung beschäftigt oder für ihn 
 
 3. unter das Hamburgische Zusatzversorgungsgesetz oder unter das Bremische Ruhelohngesetz in ihren jeweiligen Fassungen fallen oder auf die diese Gesetze sonst Anwendung finden,
 
+gelten die §§ 2, 2a Absatz 1, 3 und 4 sowie die §§ 5, 16, 27 und 28 nicht, soweit sich aus den nachfolgenden Regelungen nichts Abweichendes ergibt; § 3 Absatz 2 Satz 1, Absatz 2a bis 4 gilt nicht; § 4 gilt nicht, wenn die Anwartschaft oder die laufende Leistung ganz oder teilweise umlage- oder haushaltsfinanziert ist. Soweit die betriebliche Altersversorgung über eine der in Satz 1 genannten Einrichtungen durchgeführt wird, finden die §§ 7 bis 15 keine Anwendung.
+
 (2) Bei Eintritt des Versorgungsfalles vor dem 2. Januar 2002 erhalten die in Absatz 1 Nummer 1 und 2 bezeichneten Personen, deren Anwartschaft nach § 1b fortbesteht und deren Arbeitsverhältnis vor Eintritt des Versorgungsfalles geendet hat, von der Zusatzversorgungseinrichtung aus der Pflichtversicherung eine Zusatzrente nach folgenden Maßgaben:
 
-1. Der monatliche Betrag der Zusatzrente beträgt für jedes Jahr der aufgrund des Arbeitsverhältnisses bestehenden Pflichtversicherung bei einer Zusatzversorgungseinrichtung 2,25 vom Hundert, höchstens jedoch 100 vom Hundert der Leistung, die bei dem höchstmöglichen Versorgungssatz zugestanden hätte (Voll-Leistung). Für die Berechnung der Voll-Leistunga)ist der Versicherungsfall der Regelaltersrente maßgebend,b)ist das Arbeitsentgelt maßgebend, das nach der Versorgungsregelung für die Leistungsbemessung maßgebend wäre, wenn im Zeitpunkt des Ausscheidens der Versicherungsfall im Sinne der Versorgungsregelung eingetreten wäre,c)findet § 2a Absatz 1 entsprechend Anwendung,d)ist im Rahmen einer Gesamtversorgung der im Falle einer Teilzeitbeschäftigung oder Beurlaubung nach der Versorgungsregelung für die gesamte Dauer des Arbeitsverhältnisses maßgebliche Beschäftigungsquotient nach der Versorgungsregelung als Beschäftigungsquotient auch für die übrige Zeit maßgebend,e)finden die Vorschriften der Versorgungsregelung über eine Mindestleistung keine Anwendung undf)ist eine anzurechnende Grundversorgung nach dem bei der Berechnung von Pensionsrückstellungen für die Berücksichtigung von Renten aus der gesetzlichen Rentenversicherung allgemein zulässigen Verfahren zu ermitteln. Hierbei ist das Arbeitsentgelt nach Buchstabe b zugrunde zu legen und - soweit während der Pflichtversicherung Teilzeitbeschäftigung bestand - diese nach Maßgabe der Versorgungsregelung zu berücksichtigen. ist der Versicherungsfall der Regelaltersrente maßgebend, ist das Arbeitsentgelt maßgebend, das nach der Versorgungsregelung für die Leistungsbemessung maßgebend wäre, wenn im Zeitpunkt des Ausscheidens der Versicherungsfall im Sinne der Versorgungsregelung eingetreten wäre, findet § 2a Absatz 1 entsprechend Anwendung, ist im Rahmen einer Gesamtversorgung der im Falle einer Teilzeitbeschäftigung oder Beurlaubung nach der Versorgungsregelung für die gesamte Dauer des Arbeitsverhältnisses maßgebliche Beschäftigungsquotient nach der Versorgungsregelung als Beschäftigungsquotient auch für die übrige Zeit maßgebend, finden die Vorschriften der Versorgungsregelung über eine Mindestleistung keine Anwendung und ist eine anzurechnende Grundversorgung nach dem bei der Berechnung von Pensionsrückstellungen für die Berücksichtigung von Renten aus der gesetzlichen Rentenversicherung allgemein zulässigen Verfahren zu ermitteln. Hierbei ist das Arbeitsentgelt nach Buchstabe b zugrunde zu legen und - soweit während der Pflichtversicherung Teilzeitbeschäftigung bestand - diese nach Maßgabe der Versorgungsregelung zu berücksichtigen.
+1. Der monatliche Betrag der Zusatzrente beträgt für jedes Jahr der aufgrund des Arbeitsverhältnisses bestehenden Pflichtversicherung bei einer Zusatzversorgungseinrichtung 2,25 vom Hundert, höchstens jedoch 100 vom Hundert der Leistung, die bei dem höchstmöglichen Versorgungssatz zugestanden hätte (Voll-Leistung). Für die Berechnung der Voll-Leistung
+
+a) ist der Versicherungsfall der Regelaltersrente maßgebend,
+
+b) ist das Arbeitsentgelt maßgebend, das nach der Versorgungsregelung für die Leistungsbemessung maßgebend wäre, wenn im Zeitpunkt des Ausscheidens der Versicherungsfall im Sinne der Versorgungsregelung eingetreten wäre,
+
+c) findet § 2a Absatz 1 entsprechend Anwendung,
+
+d) ist im Rahmen einer Gesamtversorgung der im Falle einer Teilzeitbeschäftigung oder Beurlaubung nach der Versorgungsregelung für die gesamte Dauer des Arbeitsverhältnisses maßgebliche Beschäftigungsquotient nach der Versorgungsregelung als Beschäftigungsquotient auch für die übrige Zeit maßgebend,
+
+e) finden die Vorschriften der Versorgungsregelung über eine Mindestleistung keine Anwendung und
+
+f) ist eine anzurechnende Grundversorgung nach dem bei der Berechnung von Pensionsrückstellungen für die Berücksichtigung von Renten aus der gesetzlichen Rentenversicherung allgemein zulässigen Verfahren zu ermitteln. Hierbei ist das Arbeitsentgelt nach Buchstabe b zugrunde zu legen und - soweit während der Pflichtversicherung Teilzeitbeschäftigung bestand - diese nach Maßgabe der Versorgungsregelung zu berücksichtigen.
 
 2. Die Zusatzrente vermindert sich um 0,3 vom Hundert für jeden vollen Kalendermonat, den der Versorgungsfall vor Vollendung des 65. Lebensjahres eintritt, höchstens jedoch um den in der Versorgungsregelung für die Voll-Leistung vorgesehenen Vomhundertsatz.
 
@@ -453,11 +506,15 @@ Der Anspruch auf Leistungen aus der betrieblichen Altersversorgung verjährt in 
 
 1. in Textform und mindestens drei Monate vor der ersten Fälligkeit des umzuwandelnden Entgelts gemacht worden ist und
 
-2. deutlich darauf hinweist, a)welcher Betrag und welcher Vergütungsbestandteil umgewandelt werden sollen undb)dass der Arbeitnehmer ohne Angabe von Gründen innerhalb einer Frist von mindestens einem Monat nach dem Zugang des Angebots widersprechen und die Entgeltumwandlung mit einer Frist von höchstens einem Monat beenden kann. welcher Betrag und welcher Vergütungsbestandteil umgewandelt werden sollen und dass der Arbeitnehmer ohne Angabe von Gründen innerhalb einer Frist von mindestens einem Monat nach dem Zugang des Angebots widersprechen und die Entgeltumwandlung mit einer Frist von höchstens einem Monat beenden kann.
+2. deutlich darauf hinweist,
+
+a) welcher Betrag und welcher Vergütungsbestandteil umgewandelt werden sollen und
+
+b) dass der Arbeitnehmer ohne Angabe von Gründen innerhalb einer Frist von mindestens einem Monat nach dem Zugang des Angebots widersprechen und die Entgeltumwandlung mit einer Frist von höchstens einem Monat beenden kann.
+
+Nichttarifgebundene Arbeitgeber können ein einschlägiges tarifvertragliches Optionssystem anwenden oder auf Grund eines einschlägigen Tarifvertrages durch Betriebs- oder Dienstvereinbarung die Einführung eines Optionssystems regeln; Satz 2 gilt entsprechend.
 
 (3) Sind Entgeltansprüche nicht und werden sie auch nicht üblicherweise in einem einschlägigen Tarifvertrag geregelt, können Optionssysteme auch ohne tarifvertragliche Grundlage in einer Betriebs- oder Dienstvereinbarung geregelt werden, wenn der Arbeitgeber zusätzlich zu den Vorgaben nach Absatz 2 mindestens 20 Prozent des umgewandelten Entgelts als Arbeitgeberzuschuss hinzugibt; die Verpflichtung des Arbeitgebers aus § 1a Absatz 1a gilt insoweit als erfüllt.
-
-> (+++ § 20: Zur Anwendung vgl. §§ 30j, 30h +++)
 
 ## Unterabschnitt 2: Tarifvertrag und reine Beitragszusage
 
@@ -477,11 +534,17 @@ Der Anspruch auf Leistungen aus der betrieblichen Altersversorgung verjährt in 
 
 (3) Der Arbeitnehmer hat gegenüber der Versorgungseinrichtung das Recht,
 
-1. nach Beendigung des Arbeitsverhältnisses a)die Versorgung mit eigenen Beiträgen fortzusetzen oderb)innerhalb eines Jahres das gebildete Versorgungskapital auf die neue Versorgungseinrichtung, an die Beiträge auf der Grundlage einer reinen Beitragszusage gezahlt werden, zu übertragen, die Versorgung mit eigenen Beiträgen fortzusetzen oder innerhalb eines Jahres das gebildete Versorgungskapital auf die neue Versorgungseinrichtung, an die Beiträge auf der Grundlage einer reinen Beitragszusage gezahlt werden, zu übertragen,
+1. nach Beendigung des Arbeitsverhältnisses
+
+a) die Versorgung mit eigenen Beiträgen fortzusetzen oder
+
+b) innerhalb eines Jahres das gebildete Versorgungskapital auf die neue Versorgungseinrichtung, an die Beiträge auf der Grundlage einer reinen Beitragszusage gezahlt werden, zu übertragen,
 
 2. entsprechend § 4a Auskunft zu verlangen und
 
 3. entsprechend § 6 vorzeitige Altersleistungen in Anspruch zu nehmen.
+
+Bei einem Wechsel der Versorgungseinrichtung gilt Satz 1 Nummer 1 Buchstabe b entsprechend.
 
 (4) Die bei der Versorgungseinrichtung bestehende Anwartschaft ist nicht übertragbar, nicht beleihbar und nicht veräußerbar. Sie darf vorbehaltlich des Satzes 3 nicht vorzeitig verwertet werden. Die Versorgungseinrichtung kann Anwartschaften und laufende Leistungen bis zu einer von den Tarifvertragsparteien festgelegten Wertgrenze abfinden; § 3 Absatz 2 Satz 3 gilt entsprechend.
 
@@ -589,6 +652,8 @@ Das Bundesministerium für Arbeit und Soziales wird 2027 untersuchen, ob die Ver
 
 2. bei mindestens zwölfjähriger Betriebszugehörigkeit mindestens drei Jahre
 
+bestanden hat; in diesen Fällen bleibt die Anwartschaft auch erhalten, wenn die Zusage ab dem 1. Januar 2001 fünf Jahre bestanden hat und bei Beendigung des Arbeitsverhältnisses das 30. Lebensjahr vollendet ist. § 1b Abs. 5 findet für Anwartschaften aus diesen Zusagen keine Anwendung.
+
 (2) Wenn Leistungen der betrieblichen Altersversorgung vor dem 1. Januar 2009 und nach dem 31. Dezember 2000 zugesagt worden sind, ist § 1b Abs. 1 Satz 1 mit der Maßgabe anzuwenden, dass die Anwartschaft erhalten bleibt, wenn das Arbeitsverhältnis vor Eintritt des Versorgungsfalls, jedoch nach Vollendung des 30. Lebensjahres endet und die Versorgungszusage zu diesem Zeitpunkt fünf Jahre bestanden hat; in diesen Fällen bleibt die Anwartschaft auch erhalten, wenn die Zusage ab dem 1. Januar 2009 fünf Jahre bestanden hat und bei Beendigung des Arbeitsverhältnisses das 25. Lebensjahr vollendet ist.
 
 (3) Wenn Leistungen der betrieblichen Altersversorgung vor dem 1. Januar 2018 und nach dem 31. Dezember 2008 zugesagt worden sind, ist § 1b Absatz 1 Satz 1 mit der Maßgabe anzuwenden, dass die Anwartschaft erhalten bleibt, wenn das Arbeitsverhältnis vor Eintritt des Versorgungsfalls, jedoch nach Vollendung des 25. Lebensjahres endet und die Versorgungszusage zu diesem Zeitpunkt fünf Jahre bestanden hat; in diesen Fällen bleibt die Anwartschaft auch erhalten, wenn die Zusage ab dem 1. Januar 2018 drei Jahre bestanden hat und bei Beendigung des Arbeitsverhältnisses das 21. Lebensjahr vollendet ist.
@@ -627,6 +692,18 @@ Auf Sicherungsfälle, die vor dem 1. Januar 1999 eingetreten sind, ist dieses Ge
 
 Dieses Gesetz tritt vorbehaltlich des Satzes 2 am Tag nach seiner Verkündung in Kraft. Die §§ 7 bis 15 treten am 1. Januar 1975 in Kraft.
 
-### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet A Abschnitt III
+### Anhang EV — Auszug aus EinigVtr Anlage I Kapitel VIII Sachgebiet A Abschnitt III (BGBl. II 1990, 889, 1024) - Maßgaben für das beigetretene Gebiet (Art. 3 EinigVtr) -
 
-16. Gesetz zur Verbesserung der betrieblichen Altersversorgung vom 19. Dezember 1974 (BGBl. I S. 3610), zuletzt geändert durch Artikel 33 des Gesetzes vom 18. Dezember 1986 (BGBl. I S. 2261; 1990 I S. 1337), mit folgenden Maßgaben:a)Dieses Gesetz tritt am 1. Januar 1992 in Kraft. b)§§ 1 bis 18 finden auf Zusagen über Leistungen der betrieblichen Altersversorgung Anwendung, die nach dem 31. Dezember 1991 erteilt werden; die Nachversicherung gemäß § 18 Abs. 6 von Zeiten vor dem 1. Januar 1992 ist ausgeschlossen. c)§§ 26 bis 30 sind nicht anzuwenden. Dieses Gesetz tritt am 1. Januar 1992 in Kraft. §§ 1 bis 18 finden auf Zusagen über Leistungen der betrieblichen Altersversorgung Anwendung, die nach dem 31. Dezember 1991 erteilt werden; die Nachversicherung gemäß § 18 Abs. 6 von Zeiten vor dem 1. Januar 1992 ist ausgeschlossen. §§ 26 bis 30 sind nicht anzuwenden.
+Abschnitt III Bundesrecht tritt in dem in Artikel 3 des Vertrages genannten Gebiet mit folgenden Maßgaben in Kraft: ...
+
+16. Gesetz zur Verbesserung der betrieblichen Altersversorgung vom 19. Dezember 1974 (BGBl. I S. 3610), zuletzt geändert durch Artikel 33 des Gesetzes vom 18. Dezember 1986 (BGBl. I S. 2261; 1990 I S. 1337),
+
+mit folgenden Maßgaben:
+
+a) Dieses Gesetz tritt am 1. Januar 1992 in Kraft.
+
+b) §§ 1 bis 18 finden auf Zusagen über Leistungen der betrieblichen Altersversorgung Anwendung, die nach dem 31. Dezember 1991 erteilt werden; die Nachversicherung gemäß § 18 Abs. 6 von Zeiten vor dem 1. Januar 1992 ist ausgeschlossen.
+
+c) §§ 26 bis 30 sind nicht anzuwenden.
+
+...

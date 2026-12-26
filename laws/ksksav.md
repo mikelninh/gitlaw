@@ -155,3 +155,5 @@ Für die Tätigkeit der Beiratsmitglieder in den Ausschüssen gilt § 9 entsprec
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Arbeit und Sozialordnung

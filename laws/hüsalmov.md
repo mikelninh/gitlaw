@@ -2,7 +2,7 @@
 
 **Abkürzung:** HüSalmoV
 **Ausfertigungsdatum:** 2009-04-06
-**Stand:** Neugefasst durch Bek. v. 18.12.2023 I Nr. 381
+**Hinweis:** Neugefasst durch Bek. v. 18.12.2023 I Nr. 381
 
 ---
 
@@ -14,29 +14,61 @@
 
 (1) Im Sinne dieser Verordnung sind
 
-1. Hühnerzuchtbetrieb: ein Betrieb, in dem mindestens 250 Hühner der Art Gallus gallus (Hühner) erwerbsmäßig zu Zucht- oder Vermehrungszwecken gehalten werden;
+1. Hühnerzuchtbetrieb:
 
-2. Hühneraufzuchtbetrieb: ein Betrieb, in dem mindestens 350 Junghennen erwerbsmäßig zum Zwecke der Zucht von Hühnern für die Konsumeierproduktion gehalten werden;
+ein Betrieb, in dem mindestens 250 Hühner der Art Gallus gallus (Hühner) erwerbsmäßig zu Zucht- oder Vermehrungszwecken gehalten werden;
 
-3. Legehennenbetrieb: ein Betrieb, in dem mindestens 350 Hühner erwerbsmäßig zum Zwecke der Konsumeierproduktion gehalten werden;
+2. Hühneraufzuchtbetrieb:
 
-4. Hähnchenmastbetrieb: ein Betrieb, in dem mindestens 5 000 Hühner erwerbsmäßig zum Zwecke der Fleischgewinnung gehalten werden;
+ein Betrieb, in dem mindestens 350 Junghennen erwerbsmäßig zum Zwecke der Zucht von Hühnern für die Konsumeierproduktion gehalten werden;
 
-5. Hühnerbrüterei: ein Betrieb, in dem erwerbsmäßig Eintagsküken erbrütet werden;
+3. Legehennenbetrieb:
 
-5a. Putenzuchtbetrieb: ein Betrieb, in dem mindestens 250 Puten erwerbsmäßig zu Zucht- oder Vermehrungszwecken gehalten werden;
+ein Betrieb, in dem mindestens 350 Hühner erwerbsmäßig zum Zwecke der Konsumeierproduktion gehalten werden;
 
-5b. Putenmastbetrieb: ein Betrieb, in dem mindestens 500 Puten erwerbsmäßig zum Zwecke der Fleischgewinnung gehalten werden;
+4. Hähnchenmastbetrieb:
 
-5c. Putenbrüterei: ein Betrieb, in dem erwerbsmäßig Putenküken erbrütet werden;
+ein Betrieb, in dem mindestens 5 000 Hühner erwerbsmäßig zum Zwecke der Fleischgewinnung gehalten werden;
 
-6. Untersuchungseinrichtung: eine öffentliche oder private Untersuchungseinrichtung, die eine Erlaubnis nach § 2 Absatz 1 Nummer 1 der Tierseuchenerreger-Verordnung zum Arbeiten mit Tierseuchenerregern besitzt und die a)nach Artikel 37 der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 48 vom 21.2.2018, S. 44; L 322 vom 18.12.2018, S. 85) in der jeweils geltenden Fassung oderb)nach Artikel 12 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates vom 17. November 2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern (ABl. L 325 vom 12.12.2003, S. 1) in der jeweils geltenden Fassungbenannt ist; nach Artikel 37 der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 48 vom 21.2.2018, S. 44; L 322 vom 18.12.2018, S. 85) in der jeweils geltenden Fassung oder nach Artikel 12 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates vom 17. November 2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern (ABl. L 325 vom 12.12.2003, S. 1) in der jeweils geltenden Fassung
+5. Hühnerbrüterei:
 
-7. Salmonellen der Kategorie 1: Salmonella Enteritidis und Salmonella Typhimurium, einschließlich monophasischer Salmonella Typhimurium mit der Antigenformel 1,4,[5],12:i:-, jeweils ausgenommen Impfstämme;
+ein Betrieb, in dem erwerbsmäßig Eintagsküken erbrütet werden;
 
-8. Salmonellen der Kategorie 2: Salmonella Hadar, Salmonella Virchow und Salmonella Infantis, jeweils ausgenommen Impfstämme;
+5a. Putenzuchtbetrieb:
 
-9. Unternehmer: a)Lebensmittelunternehmer im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 2160/2003 in Verbindung mit Artikel 3 Nummer 3 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 vom 20. Juni 2019 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist undb)Futtermittelunternehmer im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 2160/2003 in Verbindung mit Artikel 3 Nummer 6 der Verordnung (EG) Nr. 178/2002. Lebensmittelunternehmer im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 2160/2003 in Verbindung mit Artikel 3 Nummer 3 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 vom 20. Juni 2019 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist und Futtermittelunternehmer im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 2160/2003 in Verbindung mit Artikel 3 Nummer 6 der Verordnung (EG) Nr. 178/2002.
+ein Betrieb, in dem mindestens 250 Puten erwerbsmäßig zu Zucht- oder Vermehrungszwecken gehalten werden;
+
+5b. Putenmastbetrieb:
+
+ein Betrieb, in dem mindestens 500 Puten erwerbsmäßig zum Zwecke der Fleischgewinnung gehalten werden;
+
+5c. Putenbrüterei:
+
+ein Betrieb, in dem erwerbsmäßig Putenküken erbrütet werden;
+
+6. Untersuchungseinrichtung:
+
+eine öffentliche oder private Untersuchungseinrichtung, die eine Erlaubnis nach § 2 Absatz 1 Nummer 1 der Tierseuchenerreger-Verordnung zum Arbeiten mit Tierseuchenerregern besitzt und die
+
+a) nach Artikel 37 der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 48 vom 21.2.2018, S. 44; L 322 vom 18.12.2018, S. 85) in der jeweils geltenden Fassung oder
+
+b) nach Artikel 12 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates vom 17. November 2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern (ABl. L 325 vom 12.12.2003, S. 1) in der jeweils geltenden Fassung
+
+benannt ist;
+
+7. Salmonellen der Kategorie 1:
+
+Salmonella Enteritidis und Salmonella Typhimurium, einschließlich monophasischer Salmonella Typhimurium mit der Antigenformel 1,4,[5],12:i:-, jeweils ausgenommen Impfstämme;
+
+8. Salmonellen der Kategorie 2:
+
+Salmonella Hadar, Salmonella Virchow und Salmonella Infantis, jeweils ausgenommen Impfstämme;
+
+9. Unternehmer:
+
+a) Lebensmittelunternehmer im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 2160/2003 in Verbindung mit Artikel 3 Nummer 3 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 vom 20. Juni 2019 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist und
+
+b) Futtermittelunternehmer im Sinne des Artikels 2 Nummer 1 der Verordnung (EG) Nr. 2160/2003 in Verbindung mit Artikel 3 Nummer 6 der Verordnung (EG) Nr. 178/2002.
 
 (2) Salmonellen der Kategorie 1 oder 2 im Sinne dieser Verordnung sind festgestellt, wenn die Feststellung ihres Auftretens
 
@@ -45,6 +77,8 @@
 2. durch amtliche Untersuchungen nach den §§ 9, 14, 19, 23, 27 oder § 31 oder
 
 3. durch sonstige amtliche Kontrollen nach der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates vom 15. März 2017 über amtliche Kontrollen und andere amtliche Tätigkeiten zur Gewährleistung der Anwendung des Lebens- und Futtermittelrechts und der Vorschriften über Tiergesundheit und Tierschutz, Pflanzengesundheit und Pflanzenschutzmittel, zur Änderung der Verordnungen (EG) Nr. 999/2001, (EG) Nr. 396/2005, (EG) Nr. 1069/2009, (EG) Nr. 1107/2009, (EU) Nr. 1151/2012, (EU) Nr. 652/2014, (EU) 2016/429 und (EU) 2016/2031 des Europäischen Parlaments und des Rates, der Verordnungen (EG) Nr. 1/2005 und (EG) Nr. 1099/2009 des Rates sowie der Richtlinien 98/58/EG, 1999/74/EG, 2007/43/EG, 2008/119/EG und 2008/120/EG des Rates und zur Aufhebung der Verordnungen (EG) Nr. 854/2004 und (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates, der Richtlinien 89/608/EWG, 89/662/EWG, 90/425/EWG, 91/496/EEG, 96/23/EG, 96/93/EG und 97/78/EG des Rates und des Beschlusses 92/438/EWG des Rates (Verordnung über amtliche Kontrollen) (ABl. L 95 vom 7.4.2017, S. 1; L 137 vom 24.5.2017, S. 40; L 48 vom 21.2.2018, S. 44; L 322 vom 18.12.2018, S. 85) in der jeweils geltenden Fassung
+
+erfolgt ist.
 
 ### § 2 — Hygiene
 
@@ -63,6 +97,8 @@ Die zuständige Behörde kann für einen Betrieb, in dem
 2. weniger als 350 Junghennen oder
 
 3. weniger als 350 Hühner zum Zwecke der Konsumeierproduktion
+
+gehalten werden, die Impfung gegen Salmonellen der Kategorie 1 oder 2 anordnen, wenn dies aus Gründen der Tierseuchenbekämpfung erforderlich ist. § 12 bleibt unberührt.
 
 ### § 4 — Mitteilungspflicht
 
@@ -88,6 +124,8 @@ Der Leiter einer Untersuchungseinrichtung hat sicherzustellen, dass eine Untersu
 
 4. eines Putenzuchtbetriebes, eines Putenmastbetriebes oder einer Putenbrüterei erfolgt, nach Maßgabe der Nummer 3 des Anhangs der Verordnung (EU) Nr. 1190/2012 der Kommission vom 12. Dezember 2012 über ein EU-Ziel zur Verringerung von Salmonella Enteritidis und Salmonella Typhimurium bei Truthühnerherden gemäß der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates (ABl. L 340 vom 13.12.2012, S. 29) in der jeweils geltenden Fassung
 
+durchgeführt wird.
+
 ### § 6 — Ursachenermittlung im Betrieb
 
 Der Unternehmer eines Hühnerzuchtbetriebes, eines Hühneraufzuchtbetriebes, eines Legehennenbetriebes, eines Hähnchenmastbetriebes, einer Hühnerbrüterei, eines Putenzuchtbetriebes, eines Putenmastbetriebes oder einer Putenbrüterei hat im Falle der Feststellung von Salmonellen der Kategorie 1 unverzüglich Untersuchungen zur Ermittlung der Ursache unter Hinzuziehung eines Tierarztes durchzuführen oder durchführen zu lassen. Satz 1 gilt im Falle der Feststellung von Salmonellen der Kategorie 2 in einem Hühnerzuchtbetrieb oder in einer Hühnerbrüterei entsprechend.
@@ -101,6 +139,8 @@ Der Unternehmer eines Hühnerzuchtbetriebes, eines Hühneraufzuchtbetriebes, ein
 1. zu verbrennen oder verbrennen zu lassen oder
 
 2. zusammen mit dem Dung zu lagern.
+
+Flüssige Abgänge und Dung aus den Geflügelställen oder sonstigen Standorten des Geflügels sind nach den Anweisungen der zuständigen Behörde zu desinfizieren oder einem Behandlungsverfahren nach den Anweisungen der zuständigen Behörde zu unterziehen. In den Fällen des Satzes 1 Nummer 2 ist der Dung zusammen mit den Futtermitteln und der Einstreu einem Behandlungsverfahren zu unterwerfen, durch das die Abtötung von Salmonellen gewährleistet ist. Abweichend von Satz 3 kann der Dung zusammen mit den Futtermitteln und der Einstreu desinfiziert und mindestens drei Wochen an einem für Geflügel unzugänglichen Platz so gelagert werden, dass keine Gefahr der Verbreitung von Salmonellen besteht. Für flüssige Abgänge, Dung und Einstreu, die anfallen, bevor die Hühner oder Puten sowie jeweils deren Eier aus dem betroffenen Betrieb oder aus der betroffenen Herde entfernt worden sind, gelten die Sätze 1 bis 3 entsprechend.
 
 (3) Abweichend von Absatz 2 Satz 1 dürfen Futtermittel, die außerhalb des Stalles in geschlossenen Behältern gelagert worden sind, auch weiterhin verfüttert werden, soweit
 
@@ -120,9 +160,19 @@ Der Unternehmer eines Hühnerzuchtbetriebes, eines Hühneraufzuchtbetriebes, ein
 
 (1) Zur Erfüllung seiner Probenahme- und Untersuchungspflicht nach Anhang II Buchstabe B Nummer 1 der Verordnung (EG) Nr. 2160/2003 hat der Unternehmer eines Hühnerzuchtbetriebes sicherzustellen, dass
 
-1. im Falle der Aufzucht von Eintagsküken, die als Elterntiere gehalten werden sollen, a)Mekoniumproben von mindestens 300 Eintagsküken aus mindestens drei verschiedenen Transportbehältnissen einer Lieferung entnommen und nach Maßgabe der Nummern 3.1.4 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht werden oderb)jeweils 10 Gramm Kükeneinlegepapier mit Kotverschmutzungen aus 25 verschiedenen Kükenbehältnissen entnommen und in einer Untersuchungseinrichtung zerkleinert werden, von der zerkleinerten Menge eine Probe von 25 Gramm hergestellt und diese Probe nach Maßgabe der Nummern 3.1.2 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht wird, Mekoniumproben von mindestens 300 Eintagsküken aus mindestens drei verschiedenen Transportbehältnissen einer Lieferung entnommen und nach Maßgabe der Nummern 3.1.4 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht werden oder jeweils 10 Gramm Kükeneinlegepapier mit Kotverschmutzungen aus 25 verschiedenen Kükenbehältnissen entnommen und in einer Untersuchungseinrichtung zerkleinert werden, von der zerkleinerten Menge eine Probe von 25 Gramm hergestellt und diese Probe nach Maßgabe der Nummern 3.1.2 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht wird,
+1. im Falle der Aufzucht von Eintagsküken, die als Elterntiere gehalten werden sollen,
 
-2. die Herden seines Hühnerzuchtbetriebes nach Maßgabe der Nummern 2 und 3 des Anhangs der Verordnung (EU) Nr. 200/2010 a)untersucht werden, wenn die Tiere der Herde vier Wochen alt sind undb)erneut untersucht werden 14 Tage bevor die Tiere der Herde in die erste Legephase eintreten.Sind im Falle des Satzes 1 Nummer 1 Buchstabe b weniger als 25 Kükenbehältnisse vorhanden, so sind Proben aus allen Behältnissen zu entnehmen. untersucht werden, wenn die Tiere der Herde vier Wochen alt sind und erneut untersucht werden 14 Tage bevor die Tiere der Herde in die erste Legephase eintreten.
+a) Mekoniumproben von mindestens 300 Eintagsküken aus mindestens drei verschiedenen Transportbehältnissen einer Lieferung entnommen und nach Maßgabe der Nummern 3.1.4 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht werden oder
+
+b) jeweils 10 Gramm Kükeneinlegepapier mit Kotverschmutzungen aus 25 verschiedenen Kükenbehältnissen entnommen und in einer Untersuchungseinrichtung zerkleinert werden, von der zerkleinerten Menge eine Probe von 25 Gramm hergestellt und diese Probe nach Maßgabe der Nummern 3.1.2 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht wird,
+
+2. die Herden seines Hühnerzuchtbetriebes nach Maßgabe der Nummern 2 und 3 des Anhangs der Verordnung (EU) Nr. 200/2010
+
+a) untersucht werden, wenn die Tiere der Herde vier Wochen alt sind und
+
+b) erneut untersucht werden 14 Tage bevor die Tiere der Herde in die erste Legephase eintreten.
+
+Sind im Falle des Satzes 1 Nummer 1 Buchstabe b weniger als 25 Kükenbehältnisse vorhanden, so sind Proben aus allen Behältnissen zu entnehmen.
 
 (2) Der Unternehmer eines Hühnerzuchtbetriebes hat ferner sicherzustellen, dass während der Legephase Proben nach Maßgabe
 
@@ -132,11 +182,25 @@ Der Unternehmer eines Hühnerzuchtbetriebes, eines Hühneraufzuchtbetriebes, ein
 
 3. der Nummern 3.1.3, 3.1.4 und 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 untersucht
 
+werden. Eine Probenahme und Untersuchung nach Satz 1 ist nicht erforderlich, soweit eine amtliche Untersuchung nach § 9 durchgeführt wird.
+
 (3) Der Unternehmer eines Hühnerzuchtbetriebes hat
 
 1. sicherzustellen, dass ihm die Untersuchungseinrichtung das Ergebnis einer Untersuchung nach den Absätzen 1 und 2 unverzüglich schriftlich oder elektronisch mitteilt,
 
-2. der zuständigen Behörde oder einer von dieser beauftragten Stelle die Ergebnisse der Untersuchungen nach Nummer 1 unter Angabe a)des beprobten Betriebes einschließlich der Betriebs- und, soweit vorhanden, der Stallnummer,b)der Betriebsgröße,c)des Monats der Probenahme,d)der Anzahl der befallenen und der nicht befallenen Herden unde)die jeweils isolierten Salmonellen der Kategorie 1 oder 2bei positiven Befunden unverzüglich, bei negativen Befunden spätestens 14 Tage nach Zugang der Ergebnisse der jeweiligen Untersuchung mitzuteilen, des beprobten Betriebes einschließlich der Betriebs- und, soweit vorhanden, der Stallnummer, der Betriebsgröße, des Monats der Probenahme, der Anzahl der befallenen und der nicht befallenen Herden und die jeweils isolierten Salmonellen der Kategorie 1 oder 2
+2. der zuständigen Behörde oder einer von dieser beauftragten Stelle die Ergebnisse der Untersuchungen nach Nummer 1 unter Angabe
+
+a) des beprobten Betriebes einschließlich der Betriebs- und, soweit vorhanden, der Stallnummer,
+
+b) der Betriebsgröße,
+
+c) des Monats der Probenahme,
+
+d) der Anzahl der befallenen und der nicht befallenen Herden und
+
+e) die jeweils isolierten Salmonellen der Kategorie 1 oder 2
+
+bei positiven Befunden unverzüglich, bei negativen Befunden spätestens 14 Tage nach Zugang der Ergebnisse der jeweiligen Untersuchung mitzuteilen,
 
 3. die Protokolle über die Probenahme und die Ergebnisse der Untersuchungen nach Nummer 1 drei Jahre lang, gerechnet vom Datum des Zugangs der Mitteilung der Untersuchungsergebnisse, aufzubewahren.
 
@@ -148,6 +212,8 @@ Der Unternehmer eines Hühnerzuchtbetriebes, eines Hühneraufzuchtbetriebes, ein
 
 3. der verwendeten Impfstoffe
 
+spätestens 30 Tage nach Abschluss der Impfung mitzuteilen.
+
 ### § 9 — Amtliche Untersuchung
 
 Im Falle einer Mitteilung nach § 4 Absatz 1 oder 3 kann die zuständige Behörde eine Untersuchung der betroffenen Herde nach Maßgabe der Nummer 2.2.2.2 Buchstabe a und b in Verbindung mit Nummer 2.1.2 und Nummer 3 des Anhangs der Verordnung (EU) Nr. 200/2010 durchführen.
@@ -156,19 +222,53 @@ Im Falle einer Mitteilung nach § 4 Absatz 1 oder 3 kann die zuständige Behörd
 
 (1) Sind in einem Hühnerzuchtbetrieb Salmonellen der Kategorie 1 festgestellt worden, dürfen Hühner und Eier aus dem betroffenen Betrieb oder aus der betroffenen Herde nicht verbracht werden. Satz 1 gilt nicht, soweit
 
-1. Hühner a)zu diagnostischen Zwecken oderb)mit Genehmigung der zuständigen Behörde aa)nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55) unmittelbar zur Schlachtung oderbb)zur Tötung und unschädlichen Beseitigung, zu diagnostischen Zwecken oder mit Genehmigung der zuständigen Behörde aa)nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55) unmittelbar zur Schlachtung oderbb)zur Tötung und unschädlichen Beseitigung, nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55) unmittelbar zur Schlachtung oder zur Tötung und unschädlichen Beseitigung,
+1. Hühner
+
+a) zu diagnostischen Zwecken oder
+
+b) mit Genehmigung der zuständigen Behörde
+
+aa) nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55) unmittelbar zur Schlachtung oder
+
+bb) zur Tötung und unschädlichen Beseitigung,
 
 2. Eier zu diagnostischen Zwecken oder
 
-3. unbebrütete Eier a)unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte oderb)als Material der Kategorie 2 nach Artikel 9 Buchstabe h der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009, unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte oder als Material der Kategorie 2 nach Artikel 9 Buchstabe h der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009,
+3. unbebrütete Eier
+
+a) unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte oder
+
+b) als Material der Kategorie 2 nach Artikel 9 Buchstabe h der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009,
 
 4. Bruteier als Material der Kategorie 2 gemäß Artikel 9 Buchstabe f Ziffer iii der Verordnung (EG) Nr. 1069/2009 zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009
 
+verbracht werden.
+
 (2) Sind in einem Hühnerzuchtbetrieb Salmonellen der Kategorie 2 festgestellt worden, hat der Unternehmer dieses Betriebes
 
-1. die Hühner des betroffenen Betriebes oder der betroffenen Herde unverzüglich a)unter Beachtung des Artikels 2 der Verordnung (EG) Nr. 1177/2006 der Kommission vom 1. August 2006 zur Durchführung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates hinsichtlich der Bestimmungen über die Anwendung von spezifischen Bekämpfungsmethoden im Rahmen der nationalen Programme zur Bekämpfung von Salmonellen bei Geflügel (ABl. L 212 vom 2.8.2006, S. 3) in der jeweils geltenden Fassung zu behandeln oder behandeln zu lassen,b)unter Beachtung des Artikels 3 Absatz 1 der Verordnung (EG) Nr. 1177/2006 zu impfen oder impfen zu lassen oderc)zu töten oder töten zu lassen und unschädlich zu beseitigen, unter Beachtung des Artikels 2 der Verordnung (EG) Nr. 1177/2006 der Kommission vom 1. August 2006 zur Durchführung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates hinsichtlich der Bestimmungen über die Anwendung von spezifischen Bekämpfungsmethoden im Rahmen der nationalen Programme zur Bekämpfung von Salmonellen bei Geflügel (ABl. L 212 vom 2.8.2006, S. 3) in der jeweils geltenden Fassung zu behandeln oder behandeln zu lassen, unter Beachtung des Artikels 3 Absatz 1 der Verordnung (EG) Nr. 1177/2006 zu impfen oder impfen zu lassen oder zu töten oder töten zu lassen und unschädlich zu beseitigen,
+1. die Hühner des betroffenen Betriebes oder der betroffenen Herde unverzüglich
 
-2. die Eier des betroffenen Betriebes oder der betroffenen Herde unverzüglich a)unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte zu verbringen,b)als Eier der Klasse B nach Artikel 2 Absatz 4 der Verordnung (EG) Nr. 589/2008 zu verbringen oderc)unschädlich zu beseitigen. unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte zu verbringen, als Eier der Klasse B nach Artikel 2 Absatz 4 der Verordnung (EG) Nr. 589/2008 zu verbringen oder unschädlich zu beseitigen.
+a) unter Beachtung des Artikels 2 der Verordnung (EG) Nr. 1177/2006 der Kommission vom 1. August 2006 zur Durchführung der Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates hinsichtlich der Bestimmungen über die Anwendung von spezifischen Bekämpfungsmethoden im Rahmen der nationalen Programme zur Bekämpfung von Salmonellen bei Geflügel (ABl. L 212 vom 2.8.2006, S. 3) in der jeweils geltenden Fassung zu behandeln oder behandeln zu lassen,
+
+b) unter Beachtung des Artikels 3 Absatz 1 der Verordnung (EG) Nr. 1177/2006 zu impfen oder impfen zu lassen oder
+
+c) zu töten oder töten zu lassen und unschädlich zu beseitigen,
+
+2. die Eier des betroffenen Betriebes oder der betroffenen Herde unverzüglich
+
+a) unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte zu verbringen,
+
+b) als Eier der Klasse B nach Artikel 2 Absatz 4 der Verordnung (EG) Nr. 589/2008 zu verbringen oder
+
+c) unschädlich zu beseitigen.
+
+Satz 1 Nummer 1 gilt nicht, soweit die Hühner unverzüglich
+
+1. zu diagnostischen Zwecken oder
+
+2. unmittelbar zur Schlachtung nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004
+
+verbracht werden.
 
 > (+++ § 10: Zur Anwendung vgl. § 11 Abs. 1 +++)
 
@@ -182,6 +282,20 @@ Im Falle einer Mitteilung nach § 4 Absatz 1 oder 3 kann die zuständige Behörd
 
 2. eine Reinigung und Desinfektion nach § 7 Absatz 1 Satz 1 sowie eine Bekämpfung von Schadnagern, Schadinsekten und Parasiten nach § 7 Absatz 1 Satz 2 durchgeführt worden ist.
 
+In den Fällen der Feststellung von Salmonellen der Kategorie 2 gelten diese als bekämpft, sofern
+
+1. alle Hühner
+
+a) nach § 10 Absatz 2 Nummer 1 Buchstabe a behandelt oder nach § 10 Absatz 2 Nummer 1 Buchstabe b geimpft,
+
+b) in einen anderen Betrieb oder eine andere Herde umgestallt und
+
+c) frühestens zwei Wochen nach der Umstallung nach § 9 mit negativem Ergebnis auf Salmonellen der Kategorie 2 untersucht und
+
+2. alle Eier aus dem betroffenen Betrieb oder der betroffenen Herde entfernt
+
+worden sind.
+
 ## Abschnitt 3: Hühneraufzuchtbetriebe
 
 ### § 12 — Impfungen
@@ -192,15 +306,29 @@ Im Falle einer Mitteilung nach § 4 Absatz 1 oder 3 kann die zuständige Behörd
 
 2. zu wissenschaftlichen Zwecken
 
+genehmigen.
+
 (2) Im Falle der Feststellung von Salmonella Typhimurium in dem vorhergehenden Aufzuchtdurchgang hat der Unternehmer des Hühneraufzuchtbetriebes, soweit die Tiere nicht bereits gegen Salmonella Typhimurium geimpft worden sind, die Küken und Junghennen des betroffenen Betriebes oder der betroffenen Herde gegen Salmonella Typhimurium zu impfen oder impfen zu lassen.
 
 ### § 13 — Betriebseigene Kontrollen
 
 (1) Zur Erfüllung seiner Probenahme- und Untersuchungspflicht nach Anhang II Buchstabe B Nummer 1 der Verordnung (EG) Nr. 2160/2003 hat der Unternehmer eines Hühneraufzuchtbetriebes sicherzustellen, dass
 
-1. im Falle von Eintagsküken a)Mekoniumproben von mindestens 300 Eintagsküken aus mindestens drei verschiedenen Transportbehältnissen einer Lieferung entnommen und in einer Untersuchungseinrichtung zerkleinert werden, aus der zerkleinerten Menge eine Probe nach Maßgabe der Nummer 3.1.2 des Anhangs der Verordnung (EU) Nr. 517/2011 hergestellt wird und diese Probe nach Maßgabe der Nummern 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 517/2011 in einer Untersuchungseinrichtung untersucht wird oderb)jeweils 10 Gramm Kükeneinlegepapier mit Kotverschmutzungen aus 25 verschiedenen Kükenbehältnissen entnommen und in einem Laboratorium zerkleinert werden, aus der zerkleinerten Menge eine Probe von 25 Gramm hergestellt wird und diese Probe nach Maßgabe der Nummer 3.1.2 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht wird, Mekoniumproben von mindestens 300 Eintagsküken aus mindestens drei verschiedenen Transportbehältnissen einer Lieferung entnommen und in einer Untersuchungseinrichtung zerkleinert werden, aus der zerkleinerten Menge eine Probe nach Maßgabe der Nummer 3.1.2 des Anhangs der Verordnung (EU) Nr. 517/2011 hergestellt wird und diese Probe nach Maßgabe der Nummern 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 517/2011 in einer Untersuchungseinrichtung untersucht wird oder jeweils 10 Gramm Kükeneinlegepapier mit Kotverschmutzungen aus 25 verschiedenen Kükenbehältnissen entnommen und in einem Laboratorium zerkleinert werden, aus der zerkleinerten Menge eine Probe von 25 Gramm hergestellt wird und diese Probe nach Maßgabe der Nummer 3.1.2 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht wird,
+1. im Falle von Eintagsküken
 
-2. die Herden seines Hühneraufzuchtbetriebes nach Maßgabe der Nummern 2.2 und 3 des Anhangs der Verordnung (EU) Nr. 517/2011 mindestens 14 Tage a)bevor die Tiere der Herde in die erste Legephase eintreten oderb)vor dem Verbringen in einen Legehennenbetriebuntersucht werden. bevor die Tiere der Herde in die erste Legephase eintreten oder vor dem Verbringen in einen Legehennenbetrieb
+a) Mekoniumproben von mindestens 300 Eintagsküken aus mindestens drei verschiedenen Transportbehältnissen einer Lieferung entnommen und in einer Untersuchungseinrichtung zerkleinert werden, aus der zerkleinerten Menge eine Probe nach Maßgabe der Nummer 3.1.2 des Anhangs der Verordnung (EU) Nr. 517/2011 hergestellt wird und diese Probe nach Maßgabe der Nummern 3.2 bis 3.4 des Anhangs der Verordnung (EU) Nr. 517/2011 in einer Untersuchungseinrichtung untersucht wird oder
+
+b) jeweils 10 Gramm Kükeneinlegepapier mit Kotverschmutzungen aus 25 verschiedenen Kükenbehältnissen entnommen und in einem Laboratorium zerkleinert werden, aus der zerkleinerten Menge eine Probe von 25 Gramm hergestellt wird und diese Probe nach Maßgabe der Nummer 3.1.2 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung untersucht wird,
+
+2. die Herden seines Hühneraufzuchtbetriebes nach Maßgabe der Nummern 2.2 und 3 des Anhangs der Verordnung (EU) Nr. 517/2011 mindestens 14 Tage
+
+a) bevor die Tiere der Herde in die erste Legephase eintreten oder
+
+b) vor dem Verbringen in einen Legehennenbetrieb
+
+untersucht werden.
+
+Sind im Falle des Satzes 1 Nummer 1 Buchstabe b weniger als 25 Kükenbehältnisse vorhanden, so sind Proben aus allen Behältnissen zu entnehmen. Eine Probenahme und Untersuchung nach Satz 1 ist nicht erforderlich, soweit eine amtliche Untersuchung nach § 14 durchgeführt wird.
 
 (2) § 8 Absatz 3 und 4 gilt für die Untersuchungen nach Absatz 1 entsprechend.
 
@@ -234,6 +362,8 @@ Der Unternehmer eines Legehennenbetriebes darf Junghennen zum Zwecke der Konsume
 
 2. nach Maßgabe des § 12 Absatz 1 und 2 geimpft worden ist.
 
+Satz 1 gilt auch für Betriebe, in denen weniger als 350 Legehennen erwerbsmäßig gehalten werden.
+
 ### § 18 — Betriebseigene Kontrollen
 
 (1) Zur Erfüllung seiner Probenahme- und Untersuchungspflicht nach Anhang II Buchstabe B Nummer 1 der Verordnung (EG) Nr. 2160/2003 hat der Unternehmer eines Legehennenbetriebes sicherzustellen, dass in den Herden seines Betriebes während der Legephase Proben nach Maßgabe der Nummern 2.1 und 2.2 des Anhangs der Verordnung (EU) Nr. 517/2011 entnommen und diese Proben nach Maßgabe der Nummern 3.1 bis 3.4 des Anhangs der Verordnung (EU) Nr. 517/2011 in einer Untersuchungseinrichtung untersucht werden. Eine Probenahme und Untersuchung nach Satz 1 ist nicht erforderlich, soweit eine amtliche Untersuchung nach § 19 durchgeführt wird. Eine Probenahme und Untersuchung nach Satz 1 bedarf es ferner nicht in Legehennenbetrieben, die weniger als 1000 Legehennen halten, soweit dort Maßnahmen im Rahmen eines betriebseigenen Qualitätssicherungssystems zur Vermeidung der Ein- und Verschleppung von Salmonellen der Kategorie 1 durchgeführt werden. Die Maßnahmen nach Satz 3 sind vor ihrer Anwendung mit der zuständigen Behörde abzustimmen. Der Unternehmer eines Legehennenbetriebes hat über die nach Satz 1 durchgeführten Maßnahmen Aufzeichnungen zu führen und die Aufzeichnungen drei Jahre lang, gerechnet vom Datum der jeweiligen Aufzeichnung, aufzubewahren.
@@ -248,9 +378,25 @@ Soweit durch epidemiologische Untersuchungen die Eier aus einem Legehennenbetrie
 
 (1) Sind in einem Legehennenbetrieb Salmonellen der Kategorie 1 festgestellt worden, dürfen
 
-1. Hühner aus dem Betrieb oder der betroffenen Herde nur verbracht werden a)zu diagnostischen Zwecken,b)unmittelbar zur Schlachtung nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 oderc)zur Tötung und unschädlichen Beseitigung, zu diagnostischen Zwecken, unmittelbar zur Schlachtung nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 oder zur Tötung und unschädlichen Beseitigung,
+1. Hühner aus dem Betrieb oder der betroffenen Herde nur verbracht werden
 
-2. Eier aus dem Betrieb oder der betroffenen Herde nur a)unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte,b)als Eier der Klasse B nach Artikel 2 Absatz 4 der Verordnung (EG) Nr. 589/2008 oderc)zur unschädlichen Beseitigungverbracht werden. unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte, als Eier der Klasse B nach Artikel 2 Absatz 4 der Verordnung (EG) Nr. 589/2008 oder zur unschädlichen Beseitigung
+a) zu diagnostischen Zwecken,
+
+b) unmittelbar zur Schlachtung nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 oder
+
+c) zur Tötung und unschädlichen Beseitigung,
+
+2. Eier aus dem Betrieb oder der betroffenen Herde nur
+
+a) unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte,
+
+b) als Eier der Klasse B nach Artikel 2 Absatz 4 der Verordnung (EG) Nr. 589/2008 oder
+
+c) zur unschädlichen Beseitigung
+
+verbracht werden.
+
+Satz 1 gilt im Falle einer Untersuchung, die nach Maßgabe der Nummer 2.1 Satz 4 des Anhangs der Verordnung (EU) Nr. 517/2011 durchgeführt wird, entsprechend.
 
 (2) Die zuständige Behörde kann auf Basis einer Mitteilung nach § 4 Absatz 2 auch vor der Serotypisierung der Salmonellen Maßnahmen nach Absatz 1 anordnen.
 
@@ -308,6 +454,8 @@ Sind in einem Hähnchenmastbetrieb Salmonellen der Kategorie 1 festgestellt word
 
 2. repräsentative Mekoniumproben von den Eintagsküken entnommen
 
+werden. Diese Proben sind nach den Nummern 2.1.1, 3.1.1, 3.1.4, 3.2, 3.3 und 3.4 des Anhangs der Verordnung (EU) Nr. 200/2010 in einer Untersuchungseinrichtung zu untersuchen.
+
 (2) Für den Fall, dass der Unternehmer einer Hühnerbrüterei Bruteier ausschließlich aus seinem Hühnerzuchtbetrieb bezieht oder die erbrüteten Küken ausschließlich in seinem Hühneraufzuchtbetrieb hält, kann von den Untersuchungen nach Absatz 1 abgesehen werden, soweit dort jeweils Maßnahmen im Rahmen eines betriebseigenen Qualitätssicherungssystems zur Vermeidung der Ein- und Verschleppung von Salmonellen der Kategorien 1 und 2 durchgeführt werden. Der Unternehmer einer Hühnerbrüterei hat über die nach Satz 1 durchgeführten Maßnahmen Aufzeichnungen zu führen und die Aufzeichnungen drei Jahre lang, gerechnet vom Datum der jeweiligen Aufzeichnung, aufzubewahren. Die Sätze 1 und 2 gelten für einen Hühnerzuchtbetrieb oder einen Hühneraufzuchtbetrieb eines anderen Unternehmers entsprechend, soweit in einem betriebsübergreifenden Qualitätssicherungssystem der Hühnerbrüterei und des Hühnerzuchtbetriebes oder der Hühnerbrüterei und des Hühneraufzuchtbetriebes in der Hühnerbrüterei zusätzlich eine Untersuchung auf Salmonellen der Kategorien 1 und 2 nach dem Stand der Wissenschaft und Technik durchgeführt wird.
 
 (3) § 8 Absatz 3 gilt für die Untersuchungen nach Absatz 1 entsprechend.
@@ -326,11 +474,15 @@ Sind in einem Hähnchenmastbetrieb Salmonellen der Kategorie 1 festgestellt word
 
 2. Eier nur zur unschädlichen Beseitigung oder zu diagnostischen Zwecken
 
+verbracht werden.
+
 (2) Abweichend von Absatz 1 dürfen unbebrütete Eier
 
 1. unter amtlicher Aufsicht zum Zwecke der Lagerung in einer Quarantäneeinrichtung oder
 
 2. unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte
+
+verbracht werden.
 
 (3) Abweichend von Satz 1 Nummer 1 dürfen im Falle der Feststellung von Salmonellen der Kategorie 2 Eintagsküken in einen Hühnerzuchtbetrieb oder Hühneraufzuchtbetrieb verbracht werden, sofern sichergestellt ist, dass die Küken in diesem Betrieb nach § 10 Absatz 2 Nummer 1 Buchstabe a behandelt oder nach § 10 Absatz 2 Nummer 1 Buchstabe b geimpft werden.
 
@@ -346,6 +498,18 @@ Sind in einem Hähnchenmastbetrieb Salmonellen der Kategorie 1 festgestellt word
 
 2. eine Reinigung und Desinfektion nach § 7 Absatz 1 Satz 1 sowie eine Bekämpfung von Schadnagern, Schadinsekten und Parasiten nach § 7 Absatz 1 Satz 2 durchgeführt worden ist.
 
+In den Fällen der Feststellung von Salmonellen der Kategorie 2 gelten diese als bekämpft, sofern
+
+1. alle Eintagsküken
+
+a) in einen anderen Betrieb oder in eine andere Herde umgestallt und dort nach § 10 Absatz 2 Nummer 1 Buchstabe a behandelt oder nach § 10 Absatz 2 Nummer 1 Buchstabe b geimpft und
+
+b) frühestens zwei Wochen nach der Umstallung mit negativem Ergebnis auf Salmonellen der Kategorie 2 nach § 9 untersucht und
+
+2. alle Eier aus der betroffenen Brüterei oder dem betroffenen Brüter entfernt
+
+worden sind.
+
 ## Abschnitt 7: Putenbetriebe
 
 ### § 30 — Betriebseigene Kontrollen
@@ -355,6 +519,8 @@ Sind in einem Hähnchenmastbetrieb Salmonellen der Kategorie 1 festgestellt word
 1. Putenzuchtbetriebes sicherzustellen, dass in den Herden seines Betriebes Proben nach Maßgabe der Nummer 2.1 Buchstabe a Ziffern i bis iii und der Nummern 2.2.1, 2.2.2 und 2.2.4 des Anhangs der Verordnung (EU) Nr. 1190/2012 in Verbindung mit Nummer 2.2 des Anhangs der Verordnung (EU) Nr. 200/2010 entnommen und transportiert sowie nach Maßgabe der Nummern 3.1 bis 3.4 des Anhangs der Verordnung (EU) Nr. 1190/2012 behandelt und in einer Untersuchungseinrichtung untersucht werden,
 
 2. Putenmastbetriebes sicherzustellen, dass in den Herden seines Betriebes Proben nach Maßgabe der Nummer 2.1 Buchstabe a Ziffer i und der Nummern 2.2.1, 2.2.2 und 2.2.4 des Anhangs der Verordnung (EU) Nr. 1190/2012 entnommen und transportiert sowie nach Maßgabe der Nummern 3.1 bis 3.4 des Anhangs der Verordnung (EU) Nr. 1190/2012 behandelt und in einer Untersuchungseinrichtung untersucht werden.
+
+Eine Probenahme und Untersuchung nach Satz 1 ist nicht erforderlich, soweit eine amtliche Untersuchung nach § 31 durchgeführt wird. Der Unternehmer eines Putenzuchtbetriebes oder eines Putenmastbetriebes hat über die nach Satz 1 durchgeführten Maßnahmen Aufzeichnungen zu führen und die Aufzeichnungen drei Jahre lang, gerechnet vom Datum der jeweiligen Aufzeichnung, aufzubewahren.
 
 (2) Der Unternehmer einer Putenbrüterei hat sicherzustellen, dass aus jeder Charge Bruteier einer Putenzuchtherde mindestens eine Probe je Brüter nach Maßgabe der Nummern 2.2.1, 2.2.2 und 2.2.4 des Anhangs der Verordnung (EU) Nr. 1190/2012 in Verbindung mit Nummer 2.2.1 des Anhangs der Verordnung (EU) Nr. 200/2010 entnommen und transportiert sowie nach Maßgabe der Nummern 3.1 bis 3.4 des Anhangs der Verordnung (EU) Nr. 1190/2012 in Verbindung mit den Nummern 2.2.2, 3.1.2 und 3.1.4 des Anhangs der Verordnung (EU) Nr. 200/2010 behandelt und in einer Untersuchungseinrichtung untersucht wird. Von den Untersuchungen nach Satz 1 kann abgesehen werden, wenn der Unternehmer einer Putenbrüterei Bruteier ausschließlich aus seinem Putenzuchtbetrieb bezieht oder die erbrüteten Putenküken ausschließlich in seinem Putenzuchtbetrieb hält und dort Maßnahmen im Rahmen eines betriebseigenen Qualitätssicherungssystems zur Vermeidung der Ein- und Verschleppung von Salmonellen der Kategorie 1 durchgeführt werden. Der Unternehmer einer Putenbrüterei hat über die nach Satz 1 durchgeführten Maßnahmen Aufzeichnungen zu führen und die Aufzeichnungen drei Jahre lang, gerechnet vom Datum der jeweiligen Aufzeichnung, aufzubewahren. Die Sätze 2 und 3 gelten für einen Putenzuchtbetrieb eines anderen Unternehmers entsprechend, soweit in einem betriebsübergreifenden Qualitätssicherungssystem der Putenbrüterei und des Putenzuchtbetriebes in der Putenbrüterei zusätzlich eine Untersuchung auf Salmonellen der Kategorie 1 nach dem Stand von Wissenschaft und Technik durchgeführt wird.
 
@@ -368,13 +534,27 @@ Im Falle einer Mitteilung nach § 4 Absatz 1 kann die zuständige Behörde eine 
 
 Sind in einem Putenzuchtbetrieb, einem Putenmastbetrieb oder einer Putenbrüterei Salmonellen der Kategorie 1 festgestellt worden, dürfen Puten und Eier aus dem betroffenen Betrieb oder aus der betroffenen Herde, aus der betroffenen Putenbrüterei oder, im Falle von lüftungstechnisch getrennten Brütern, aus dem betroffenen Brüter nicht verbracht werden. Satz 1 gilt nicht, soweit
 
-1. Puten a)zu diagnostischen Zwecken oderb)mit Genehmigung der zuständigen Behörde aa)nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 unmittelbar zur Schlachtung oderbb)zur Tötung und unschädlichen Beseitigung, zu diagnostischen Zwecken oder mit Genehmigung der zuständigen Behörde aa)nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 unmittelbar zur Schlachtung oderbb)zur Tötung und unschädlichen Beseitigung, nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 unmittelbar zur Schlachtung oder zur Tötung und unschädlichen Beseitigung,
+1. Puten
+
+a) zu diagnostischen Zwecken oder
+
+b) mit Genehmigung der zuständigen Behörde
+
+aa) nach Maßgabe des Anhangs III Abschnitt II Kapitel I Nummer 2 der Verordnung (EG) Nr. 853/2004 unmittelbar zur Schlachtung oder
+
+bb) zur Tötung und unschädlichen Beseitigung,
 
 2. Eier zu diagnostischen Zwecken,
 
-3. unbebrütete Eier a)unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte oderb)als Material der Kategorie 2 gemäß Artikel 9 Buchstabe h der Verordnung (EG) Nr. 1069/2009 zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009 oder unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte oder als Material der Kategorie 2 gemäß Artikel 9 Buchstabe h der Verordnung (EG) Nr. 1069/2009 zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009 oder
+3. unbebrütete Eier
+
+a) unmittelbar zur Verarbeitung in einen nach Artikel 4 Absatz 2 der Verordnung (EG) Nr. 853/2004 zugelassenen Verarbeitungsbetrieb für Eiprodukte oder
+
+b) als Material der Kategorie 2 gemäß Artikel 9 Buchstabe h der Verordnung (EG) Nr. 1069/2009 zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009 oder
 
 4. Bruteier als Material der Kategorie 2 gemäß Artikel 9 Buchstabe f Ziffer iii der Verordnung (EG) Nr. 1069/2009 zur Beseitigung und Verwendung von Material der Kategorie 2 gemäß Artikel 13 der Verordnung (EG) Nr. 1069/2009
+
+verbracht werden.
 
 > (+++ § 32: Zur Anwendung vgl. § 33 Abs. 1 +++)
 
@@ -407,6 +587,8 @@ Die zuständige Behörde übermittelt dem Bundesministerium für Ernährung und 
 3. der Verordnung (EU) Nr. 200/2012,
 
 4. der Verordnung (EU) Nr. 1190/2012
+
+erforderlichen Angaben.
 
 ## Abschnitt 9: Ordnungswidrigkeiten, Schlussvorschriften
 
@@ -448,7 +630,13 @@ Die zuständige Behörde übermittelt dem Bundesministerium für Ernährung und 
 
 2. als Unternehmer eines Hühnerzuchtbetriebes oder eines Hühneraufzuchtbetriebes entgegen Anhang II Buchstabe C Nummer 4 Satz 1 einen Vogel der Herde nicht oder nicht unverzüglich nach Vorliegen einer Probenanalyse, mit der Salmonella Enteritidis oder Salmonella Typhimurium, jeweils ausgenommen Impfstämme, festgestellt wird, schlachtet und nicht oder nicht unverzüglich nach Vorliegen einer solchen Probenanalyse vernichtet.
 
-### Anlage — (zu § 2 Absatz 1)
+### Anlage — (zu § 2 Absatz 1) Anforderungen an gewerbsmäßige Geflügelhaltungen
+
+(Fundstelle: BGBl. 2023 I Nr. 381, S. 18 – 19)
+
+Abschnitt 1
+
+Anforderungen an den Betrieb
 
 1. Geflügelhaltungen in Stalleinheiten oder in Ausläufen sind im Rein-Raus-Verfahren mit Geflügel zu besetzen. Der Unternehmer eines Hühneraufzuchtbetriebes oder eines Legehennenbetriebes kann von den Maßgaben nach Satz 1 abweichen, soweit durch ein betriebseigenes System zur Qualitätssicherung sichergestellt ist, dass über die Maßgaben der §§ 12 und 17 Satz 1 Nummer 2 hinaus ein Impfprogramm mit jeweils einem gegen Salmonella Enteritidis und Salmonella Typhimurium gerichteten Impfstoff nach dem Stand der Wissenschaft und Technik durchgeführt wird und Maßnahmen zur Vermeidung einer Infektion mit Salmonellen in dem Aufzuchtbetrieb oder dem Legehennenbetrieb ergriffen werden, insbesondere die regelmäßige Entfernung der verendeten Tiere aus den Haltungseinrichtungen, die Lagerung der Futtermittel in geschlossenen Räumen sowie die regelmäßige Reinigung und Desinfektion der Räume und Behältnisse, in denen die Futtermittel aufbewahrt werden. In das System zur Qualitätssicherung ist ein Tierarzt einzubeziehen. Der Unternehmer hat über die nach Satz 2 ergriffenen Maßnahmen Aufzeichnungen zu führen und diese Aufzeichnungen drei Jahre lang, gerechnet vom Tag der jeweiligen Aufzeichnung, aufzubewahren.
 
@@ -465,6 +653,10 @@ Die zuständige Behörde übermittelt dem Bundesministerium für Ernährung und 
 7. Transportbehältnisse zum Ausstallen von lebendem Geflügel müssen vor dem Verbringen in den Stallbereich nach dem Stand der Technik gereinigt und desinfiziert werden.
 
 8. Der Unternehmer der Geflügelhaltung hat sicherzustellen, dass Wasser zur Tränkung des Geflügels ausschließlich in einer Qualität angeboten wird, die eine Infektion der Herde mit Salmonellen nicht befürchten lässt.
+
+Abschnitt 2
+
+Bauliche Anforderungen
 
 1. Die Stallgebäude und Auslaufeinrichtungen zur Haltung des Geflügels sowie deren Nebenräume, die der Versorgung, Lagerung oder Entsorgung von Geflügel oder von Geflügel stammenden Produkten dienen, müssen sich in einem baulichen Zustand befinden, der eine ordnungsgemäße Reinigung, eine wirksame Desinfektion sowie eine ordnungsgemäße Fliegen-, Parasiten- und Schadnagerbekämpfung ermöglicht.
 

@@ -1,5 +1,4 @@
-# Erste Verordnung über die Erstattung von pauschalierten Aufwendungen bei 
-Ausführung der Ausbildungsvermittlung
+# Erste Verordnung über die Erstattung von pauschalierten Aufwendungen bei Ausführung der Ausbildungsvermittlung
 
 **Abkürzung:** AusbErstV
 **Ausfertigungsdatum:** 2006-12-20
@@ -21,6 +20,8 @@ Lässt die Agentur für Arbeit als Träger der Grundsicherung für Arbeitsuchend
 1. die Anzahl der Ausbildungsuchenden, für die die für die Arbeitsförderung zuständige Stelle der Bundesagentur für Arbeit die Ausbildungsvermittlung im jeweiligen Monat für die Agentur für Arbeit als Träger der Grundsicherung für Arbeitsuchende wahrgenommen hat,
 
 2. mit den durchschnittlichen monatlichen Aufwendungen für die Ausbildungsvermittlung je Ausbildungsuchendem
+
+multipliziert wird.
 
 (2) Die für die Arbeitsförderung zuständige Stelle der Bundesagentur für Arbeit übermittelt die Anzahl der Ausbildungsuchenden nach Absatz 1 Nr. 1 an die beauftragende Agentur für Arbeit als Träger der Grundsicherung.
 

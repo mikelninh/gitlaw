@@ -2,6 +2,7 @@
 
 **Abkürzung:** GEIG
 **Ausfertigungsdatum:** 2021-03-18
+**Stand:** Geändert durch Art. 7 G v. 23.7.2026 I Nr. 226
 
 ---
 
@@ -50,6 +51,8 @@ Im Sinne dieses Gesetzes ist oder sind
 14. „Stellplatz“ eine Fläche, die dem Abstellen eines Kraftfahrzeugs außerhalb der öffentlichen Verkehrsflächen dient, wobei Ausstellungs-, Verkaufs-, Werk- und Lagerräume für Kraftfahrzeuge keine Stellplätze sind,
 
 15. „Wohngebäude“ ein Gebäude, das nach seiner Zweckbestimmung überwiegend dem Wohnen dient, einschließlich Wohn-, Alten- und Pflegeheimen sowie ähnlicher Einrichtungen.
+
+Amtlicher Hinweis: Alle zitierten DIN-Vornormen und -Normen sind im Beuth-Verlag GmbH, Berlin, veröffentlicht und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
 
 ## Abschnitt 2: Allgemeine Vorschriften
 

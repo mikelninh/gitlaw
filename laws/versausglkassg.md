@@ -2,7 +2,7 @@
 
 **Abkürzung:** VersAusglKassG
 **Ausfertigungsdatum:** 2009-07-15
-**Stand:** Zuletzt geändert durch Art. 426 V v. 31.8.2015 I 1474
+**Stand:** Zuletzt geändert durch Art. 9 Abs. 3 G v. 25.9.2026 I Nr. 275
 
 ---
 
@@ -36,7 +36,7 @@ Aufgabe der Versorgungsausgleichskasse ist es ausschließlich, die Versorgung de
 
 (4) Die Versorgungsausgleichskasse kann angemessene Verwaltungskosten in Abzug bringen. Abschluss- und Vertriebskosten dürfen nicht erhoben werden.
 
-> § 4 Abs. 2 (Kursivdruck): IdF d. Art. 2 Abs. 19 Nr. 3 G v. 1.4.2015 I 434 mWv 1.1.2016; aufgrund offensichtl. Unrichtigkeit (doppeltes Wort) wurden in der Änderungsanweisung die Wörter: "nach der gemäß §  235 Absatz 1 Satz 1 Nummer 4 des Versicherungsaufsichtsgesetzes erlassenen Rechtsverordnung" durch die Wörter: "der gemäß § 235 Absatz 1 Satz 1 Nummer 4 des Versicherungsaufsichtsgesetzes erlassenen Rechtsverordnung" ersetzt.
+> § 4 Abs. 2 (Kursivdruck): IdF d. Art. 2 Abs. 19 Nr. 3 G v. 1.4.2015 I 434 mWv 1.1.2016; aufgrund offensichtl. Unrichtigkeit (doppeltes Wort) wurden in der Änderungsanweisung die Wörter: "nach der gemäß § 235 Absatz 1 Satz 1 Nummer 4 des Versicherungsaufsichtsgesetzes erlassenen Rechtsverordnung" durch die Wörter: "der gemäß § 235 Absatz 1 Satz 1 Nummer 4 des Versicherungsaufsichtsgesetzes erlassenen Rechtsverordnung" ersetzt.
 
 ### § 5 — Beschränkung des Anrechts
 

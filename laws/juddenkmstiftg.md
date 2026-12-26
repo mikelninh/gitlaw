@@ -52,7 +52,11 @@ Organe der Stiftung sind:
 
 (1) In das Kuratorium entsenden:
 
-1. Der Deutsche Bundestaga)den Präsidenten oder die Präsidentin des Deutschen Bundestages undb)aus den im Deutschen Bundestag vertretenen Fraktionen pro angefangene 100 Mitglieder je ein Mitglied, den Präsidenten oder die Präsidentin des Deutschen Bundestages und aus den im Deutschen Bundestag vertretenen Fraktionen pro angefangene 100 Mitglieder je ein Mitglied,
+1. Der Deutsche Bundestag
+
+a) den Präsidenten oder die Präsidentin des Deutschen Bundestages und
+
+b) aus den im Deutschen Bundestag vertretenen Fraktionen pro angefangene 100 Mitglieder je ein Mitglied,
 
 2. die Bundesregierung zwei Mitglieder,
 
@@ -70,6 +74,8 @@ Organe der Stiftung sind:
 
 9. die Arbeitsgemeinschaft der KZ-Gedenkstätten in Deutschland ein Mitglied.
 
+Die Mitglieder können ihre Stimme auf ein anderes Mitglied des Kuratoriums übertragen oder sich durch schriftliche oder elektronische Einzelvollmacht vertreten lassen, wenn sie aus wichtigen Gründen an der Sitzungsteilnahme gehindert sind.
+
 (2) Das Kuratorium beschließt über alle grundsätzlichen Fragen, die zum Aufgabenbereich der Stiftung gehören, insbesondere
 
 1. die Bestellung des Direktors oder der Direktorin,
@@ -77,6 +83,8 @@ Organe der Stiftung sind:
 2. den vom Direktor oder von der Direktorin aufzustellenden Haushaltsplan,
 
 3. die Bestellung der Mitglieder des Beirats.
+
+Das Kuratorium überwacht die Tätigkeit des Direktors oder der Direktorin.
 
 (3) Den Vorsitz führt der Präsident/die Präsidentin des Deutschen Bundestages oder sein Stellvertreter/seine Stellvertreterin. Der Stellvertreter/die Stellvertreterin wird vom Kuratorium aus seiner Mitte bestellt.
 

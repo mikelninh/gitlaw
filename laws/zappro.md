@@ -3,6 +3,7 @@
 **Abkürzung:** ZApprO
 **Ausfertigungsdatum:** 2019-07-08
 **Stand:** Zuletzt geändert durch Art. 1 V v. 21.11.2024 I Nr. 360
+**Hinweis:** Änderung durch Art. 4 V v. 27.10.2026 I Nr. 326 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -14,7 +15,7 @@
 
 (1) Ziel der zahnärztlichen Ausbildung ist der Zahnarzt und die Zahnärztin, der oder die wissenschaftlich und praktisch in der Zahnmedizin ausgebildet und zur eigenverantwortlichen und selbständigen Ausübung der Zahnheilkunde, zur Weiterbildung und zu ständiger Fortbildung befähigt ist.
 
-(2) Die zahnärztliche Ausbildung vermittelt grundlegende Kenntnisse, Fähigkeiten und Fertigkeiten in allen Fächern, die für die zahnmedizinische Versorgung der Bevölkerung erforderlich sind. Sie wird auf wissenschaftlicher Grundlage durchgeführt. Die zahnärztliche Ausbildung vermittelt die Grundsätze einer evidenzbasierten Bewertung medizinischer und zahnmedizinischer Verfahren. Die zahnärztliche Ausbildung beinhaltet auch Gesichtspunkte zahnärztlicher Gesprächsführung sowie zahnärztlicher Qualitätssicherung. Sie fördert die Bereitschaft zur Zusammenarbeit mit anderen Zahnärzten und Zahnärztinnen und mit Ärzten und Ärztinnen sowie mit Angehörigen anderer Berufe des Gesundheitswesens.
+(2) Die zahnärztliche Ausbildung vermittelt grundlegende Kenntnisse, Fähigkeiten und Fertigkeiten in allen Fächern, die für die zahnmedizinische Versorgung der Bevölkerung erforderlich sind. Sie wird auf wissenschaftlicher Grundlage durchgeführt. Die zahnärztliche Ausbildung vermittelt die Grundsätze einer evidenzbasierten Bewertung medizinischer und zahnmedizinischer Verfahren. Die zahnärztliche Ausbildung beinhaltet auch Gesichtspunkte zahnärztlicher Gesprächsführung sowie zahnärztlicher Qualitätssicherung. Sie vermittelt außerdem die für das zahnärztliche Handeln erforderlichen Grundlagen digitaler Technologien, insbesondere in Bezug auf deren Funktionsweise und sichere Nutzung. Sie fördert die Bereitschaft zur Zusammenarbeit mit anderen Zahnärzten und Zahnärztinnen und mit Ärzten und Ärztinnen sowie mit Angehörigen anderer Berufe des Gesundheitswesens zur Gewährleistung einer interprofessionellen gemeinschaftlichen Versorgung.
 
 (3) Das Erreichen des in Absatz 1 genannten Ziels muss von der Universität oder der gleichgestellten Hochschule (Universität) regelmäßig und systematisch bewertet werden.
 
@@ -52,6 +53,8 @@
 
 (4) Sofern in dieser Verordnung nicht etwas Abweichendes geregelt ist, ist das Studium an Lernergebnissen orientiert in Modulen zu organisieren. Jedem Modul sind Leistungspunkte nach dem Europäischen System zur Übertragung und Akkumulierung von Studienleistungen zuzurechnen.
 
+(5) Bei der Organisation des Studiums muss die Universität in angemessenem Umfang die Belange von Studierenden mit Behinderungen, Beeinträchtigungen oder in besonderen Lebenslagen, insbesondere in Schwangerschaft und Stillzeit, berücksichtigen. Bei der Organisation des Studiums soll die Universität gesetzliche und staatsvertraglich festgelegte Feiertage beachten.
+
 ### § 4 — Studienordnung
 
 Die Universität regelt in einer Studienordnung,
@@ -71,6 +74,8 @@ Die Universität regelt in einer Studienordnung,
 2. praktische Übungen und
 
 3. Seminare.
+
+Darüber hinaus kann die Universität weitere Unterrichtsveranstaltungen anbieten, zum Beispiel gegenstandsbezogene Studiengruppen.
 
 (2) Die Universitäten müssen mindestens die in den Anlagen 1 bis 4 festgelegten Unterrichtsveranstaltungen anbieten.
 
@@ -200,6 +205,8 @@ Die Universitäten bescheinigen den Studierenden ihre regelmäßige und erfolgre
 
 8. eine landesrechtlich geregelte Ausbildung von mindestens einjähriger Dauer in der Krankenpflegehilfe oder in der Altenpflegehilfe.
 
+Satz 1 gilt entsprechend, wenn der oder die Studierende im Rahmen der ärztlichen Ausbildung einen Krankenpflegedienst von mindestens einem Monat absolviert hat.
+
 (7) Ein im Ausland abgeleisteter Pflegedienst kann angerechnet werden, wenn er den Anforderungen der Absätze 1 bis 4 entspricht. Eine im Ausland abgeleistete pflegerische Tätigkeit oder eine im Ausland erfolgreich abgeschlossene Ausbildung kann angerechnet werden, wenn sie mit den in Absatz 5 genannten Tätigkeiten oder mit den in Absatz 6 genannten Ausbildungen vergleichbar ist.
 
 (8) Die Ableistung des Pflegedienstes ist bei dem Antrag auf Zulassung zum Ersten Abschnitt der Zahnärztlichen Prüfung nachzuweisen.
@@ -266,6 +273,8 @@ Die Länder richten zuständige Stellen ein, vor denen die Zahnärztliche Prüfu
 
 6. das Zeugnis über den Pflegedienst.
 
+Der Nachweis nach Satz 1 Nummer 5 darf bei Antragstellung nicht älter als drei Jahre sein. Sofern die in Satz 1 Nummer 3 und 4 genannten Unterlagen dem Antrag noch nicht beigefügt werden können, sind sie in einer von der nach § 18 zuständigen Stelle zu bestimmenden Frist nachzureichen. Der oder die Studierende kann die Unterlagen nach Satz 1 auch ganz oder teilweise elektronisch übermitteln. Mit der Einwilligung des oder der Studierenden kann die Universität die Bescheinigungen nach Satz 1 Nummer 4 der nach § 18 zuständigen Stelle elektronisch übermitteln. In diesem Fall sind die Bescheinigungen dem Antrag nicht beizufügen. Die nach § 18 zuständige Stelle kann im Einzelfall, insbesondere bei begründeten Zweifeln an der Echtheit und der inhaltlichen Richtigkeit der Unterlagen, die Vorlage der Unterlagen im Original oder in beglaubigter Kopie von dem oder der Studierenden verlangen.
+
 (2) Dem Antrag auf Zulassung zum Zweiten Abschnitt der Zahnärztlichen Prüfung sind folgende Unterlagen beizufügen:
 
 1. ein Identitätsnachweis,
@@ -275,6 +284,8 @@ Die Länder richten zuständige Stellen ein, vor denen die Zahnärztliche Prüfu
 3. die Bescheinigungen nach dem Muster der Anlage 5 oder eine zusammenfassende Bescheinigung nach dem Muster der Anlage 7 über die regelmäßige und erfolgreiche Teilnahme an den nach Anlage 2 vorgeschriebenen Unterrichtsveranstaltungen und
 
 4. das Zeugnis über das Bestehen des Ersten Abschnitts der Zahnärztlichen Prüfung.
+
+Sofern die in Satz 1 Nummer 2 und 3 genannten Unterlagen dem Antrag noch nicht beigefügt werden können, sind sie in einer von der nach § 18 zuständigen Stelle zu bestimmenden Frist nachzureichen. Der oder die Studierende kann die Unterlagen nach Satz 1 auch ganz oder teilweise elektronisch übermitteln. Mit der Einwilligung des oder der Studierenden kann die Universität die Bescheinigungen nach Satz 1 Nummer 3 der nach § 18 zuständigen Stelle elektronisch übermitteln. In diesem Fall sind die Bescheinigungen dem Antrag nicht beizufügen. Die nach § 18 zuständige Stelle kann im Einzelfall, insbesondere bei begründeten Zweifeln an der Echtheit oder der inhaltlichen Richtigkeit der Unterlagen, die Vorlage der Unterlagen im Original oder in beglaubigter Kopie von dem oder der Studierenden verlangen.
 
 (3) Dem Antrag auf Zulassung zum Dritten Abschnitt der Zahnärztlichen Prüfung sind folgende Unterlagen beizufügen:
 
@@ -289,6 +300,8 @@ Die Länder richten zuständige Stellen ein, vor denen die Zahnärztliche Prüfu
 5. das Zeugnis über das Bestehen des Zweiten Abschnitts der Zahnärztlichen Prüfung und
 
 6. das Zeugnis über die Famulatur.
+
+Sofern die in Satz 1 Nummer 2 und 3 genannten Unterlagen dem Antrag noch nicht beigefügt werden können, sind sie in einer von der nach § 18 zuständigen Stelle zu bestimmenden Frist nachzureichen. Der oder die Studierende kann die Unterlagen nach Satz 1 auch ganz oder teilweise elektronisch übermitteln. Mit der Einwilligung des oder der Studierenden kann die Universität die Bescheinigungen nach Satz 1 Nummer 3 der nach § 18 zuständigen Stelle elektronisch übermitteln. In diesem Fall sind die Bescheinigungen dem Antrag nicht beizufügen. Die nach § 18 zuständige Stelle kann im Einzelfall, insbesondere bei begründeten Zweifeln an der Echtheit oder der inhaltlichen Richtigkeit der Unterlagen, die Vorlage der Unterlagen im Original oder in beglaubigter Kopie von dem oder der Studierenden verlangen.
 
 (4) Studierende, die den Ersten Abschnitt der Ärztlichen Prüfung oder Prüfungen in einem Modellstudiengang, in denen sie über die in dem Ersten Abschnitt der Ärztlichen Prüfung nachzuweisenden Kenntnisse, Fähigkeiten und Fertigkeiten in einer dem Regelstudiengang gleichwertigen Weise geprüft wurden, bestanden haben, haben dem Antrag auf Zulassung zum Ersten Abschnitt der Zahnärztlichen Prüfung keine Unterlagen über die regelmäßige und erfolgreiche Teilnahme an den in Anlage 1 Nummer 1 bis 8 genannten Unterrichtsveranstaltungen beizufügen. Studierende, die die Ärztliche Prüfung bestanden haben, haben dem Antrag auf Zulassung zum Dritten Abschnitt der Zahnärztlichen Prüfung keine Unterlagen über die erfolgreiche Teilnahme an Unterrichtsveranstaltungen in den in Anlage 4 Nummer 1 bis 8 und 11 bis 15 genannten Fächern und Querschnittsbereichen beizufügen.
 
@@ -400,6 +413,8 @@ Der Erste Abschnitt der Zahnärztlichen Prüfung wird frühestens am Ende des vi
 
 (2) Die nach § 18 zuständige Stelle legt die Prüfungstermine im Einvernehmen mit der Universität fest.
 
+(3) Bei der Organisation und Durchführung des Ersten Abschnitts der Zahnärztlichen Prüfung sollen gesetzliche und staatsvertraglich festgelegte Feiertage beachtet werden.
+
 ### § 31 — Ladung zu den Prüfungsterminen
 
 Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung für alle Prüfungstermine spätestens fünf Kalendertage vor dem Prüfungstermin zu. Die Ladung kann schriftlich oder elektronisch erfolgen.
@@ -410,7 +425,7 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 
 1. die Fächergruppe Biochemie und Molekularbiologie, Chemie,
 
-2. die Fächergruppe Mikroskopische und makroskopische Anatomie, Biologie,
+2. die Fächergruppe mikroskopische und makroskopische Anatomie, Biologie einschließlich Genetik und regenerative Medizin,
 
 3. die Fächergruppe Physiologie, Physik und
 
@@ -459,6 +474,8 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 3. das Prüfungsergebnis und
 
 4. schwere Unregelmäßigkeiten, sofern diese vorgekommen sind.
+
+Die Niederschrift ist von der prüfenden und von der beisitzenden Person zu unterzeichnen.
 
 ### § 35 — Anwesenheit weiterer Personen
 
@@ -518,6 +535,14 @@ Der Erste Abschnitt der Zahnärztlichen Prüfung ist bestanden, wenn die Note in
 
 (2) Die Zahlenwerte der Noten für die Fächergruppen und das Fach Zahnmedizinische Propädeutik werden addiert und durch vier geteilt. Die Note wird bis auf die erste Stelle hinter dem Komma ohne Rundung errechnet.
 
+(3) Die Note lautet
+
+| 1. | „sehr gut“ | bei einem Zahlenwert bis 1,5, |
+| --- | --- | --- |
+| 2. | „gut“ | bei einem Zahlenwert von über 1,5 bis 2,5, |
+| 3. | „befriedigend“ | bei einem Zahlenwert von über 2,5 bis 3,5 und |
+| 4. | „ausreichend“ | bei einem Zahlenwert von über 3,5 bis 4,0. |
+
 (3a) Sofern die mündliche Prüfung gemäß § 29 Absatz 2 nur im Fach Zahnmedizinische Propädeutik abgelegt worden ist, wird keine Note nach Absatz 2 gebildet. An Stelle einer Note für den Ersten Abschnitt der Zahnärztlichen Prüfung sind in dem Zeugnis nach dem Muster der Anlage 16 die Note des Ersten Abschnitts der Ärztlichen Prüfung oder das Überprüfungsergebnis für die erste Studienphase des Modellstudiengangs Medizin aufzuführen.
 
 (4) Die der Prüfungskommission vorsitzende Person übermittelt die Note an die nach § 18 zuständige Stelle. Die Übermittlung erfolgt schriftlich oder elektronisch.
@@ -550,6 +575,8 @@ Der Zweite Abschnitt der Zahnärztlichen Prüfung ist eine mündlich-praktische 
 
 (3) Die mündlich-praktische Prüfung soll für jeden Studierenden und jede Studierende innerhalb eines Zeitraums von vier Wochen stattfinden.
 
+(4) Bei der Organisation und Durchführung des Zweiten Abschnitts der Zahnärztlichen Prüfung sollen gesetzliche und staatsvertraglich festgelegte Feiertage beachtet werden.
+
 ### § 45 — Ladung zu den Prüfungsterminen
 
 Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung für alle Prüfungstermine spätestens fünf Kalendertage vor dem ersten Prüfungstermin zu. Die Ladung kann schriftlich oder elektronisch erfolgen.
@@ -572,7 +599,15 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 
 3. das Fach Oralchirurgie und Mund-, Kiefer- und Gesichtschirurgie und
 
-4. die Fächergruppe Zahnerhaltung, die folgende Fächer beinhaltet: a)Endodontologie,b)Kinderzahnheilkunde,c)Parodontologie undd)Zahnhartsubstanzlehre, Prävention und Restauration. Endodontologie, Kinderzahnheilkunde, Parodontologie und Zahnhartsubstanzlehre, Prävention und Restauration.
+4. die Fächergruppe Zahnerhaltung, die folgende Fächer beinhaltet:
+
+a) Endodontologie,
+
+b) Kinderzahnheilkunde,
+
+c) Parodontologie und
+
+d) Zahnhartsubstanzlehre, Prävention und Restauration.
 
 ### § 47 — Praktisches Prüfungselement
 
@@ -594,11 +629,25 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 
 1. im Fach Endodontologie praktische Fertigkeiten in der endodontischen Behandlung nachzuweisen, die in der Regel eine Wurzelkanalbehandlung umfasst,
 
-2. im Fach Kinderzahnheilkunde praktische Fertigkeiten in der Prävention und Restauration in der ersten Dentition oder in der jugendlich bleibenden Dentition nachzuweisen, in der Regel durch a)Legen einer Füllung,b)Anfertigen einer Krone in der ersten Dentition undc)Durchführung einer Fissurenversiegelung, Legen einer Füllung, Anfertigen einer Krone in der ersten Dentition und Durchführung einer Fissurenversiegelung,
+2. im Fach Kinderzahnheilkunde praktische Fertigkeiten in der Prävention und Restauration in der ersten Dentition oder in der jugendlich bleibenden Dentition nachzuweisen, in der Regel durch
 
-3. im Fach Parodontologie praktische Fertigkeiten in der Regel an mindestens einem einwurzeligen Zahn und an einem mehrwurzeligen Zahn nachzuweisen, durch a)Erstellen eines parodontalen Befundes undb)Durchführung einer subgingivalen Wurzelreinigung sowie Erstellen eines parodontalen Befundes und Durchführung einer subgingivalen Wurzelreinigung sowie
+a) Legen einer Füllung,
 
-4. im Fach Zahnhartsubstanzlehre, Prävention und Restauration praktische Fertigkeiten nachzuweisen a)in der Durchführung einer präventiven Maßnahme undb)in der Durchführung von drei verschiedenen restaurativen Maßnahmen unterschiedlicher Invasivität, verteilt auf den Front- und Seitenzahnbereich. in der Durchführung einer präventiven Maßnahme und in der Durchführung von drei verschiedenen restaurativen Maßnahmen unterschiedlicher Invasivität, verteilt auf den Front- und Seitenzahnbereich.
+b) Anfertigen einer Krone in der ersten Dentition und
+
+c) Durchführung einer Fissurenversiegelung,
+
+3. im Fach Parodontologie praktische Fertigkeiten in der Regel an mindestens einem einwurzeligen Zahn und an einem mehrwurzeligen Zahn nachzuweisen, durch
+
+a) Erstellen eines parodontalen Befundes und
+
+b) Durchführung einer subgingivalen Wurzelreinigung sowie
+
+4. im Fach Zahnhartsubstanzlehre, Prävention und Restauration praktische Fertigkeiten nachzuweisen
+
+a) in der Durchführung einer präventiven Maßnahme und
+
+b) in der Durchführung von drei verschiedenen restaurativen Maßnahmen unterschiedlicher Invasivität, verteilt auf den Front- und Seitenzahnbereich.
 
 (6) Das praktische Prüfungselement dauert
 
@@ -609,6 +658,8 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 3. im Fach Oralchirurgie und Mund-, Kiefer- und Gesichtschirurgie einen halben Tag und
 
 4. in der Fächergruppe Zahnerhaltung vier Tage.
+
+Ein Prüfungstag dauert in der Regel acht Stunden. Von Satz 2 kann abgewichen werden, wenn der oder die Studierende den Nachweis der praktischen Fertigkeiten nach Absatz 2 bis 5 bereits in einer kürzeren Zeit erbringen konnte.
 
 ### § 48 — Mündliches Prüfungselement
 
@@ -648,6 +699,8 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 
 3. schwere Unregelmäßigkeiten, sofern diese vorgekommen sind.
 
+Die Niederschrift ist von der prüfenden und von der beisitzenden Person zu unterzeichnen.
+
 ### § 51 — Anwesenheit weiterer Personen
 
 (1) Die nach § 18 zuständige Stelle kann zu den einzelnen Prüfungsterminen des Zweiten Abschnitts der Zahnärztlichen Prüfung beobachtende Personen entsenden.
@@ -667,6 +720,15 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 (3) In der Fächergruppe Zahnerhaltung bewertet jede prüfende Person die Leistung des oder der Studierenden im praktischen Prüfungselement in dem von ihr geprüften Fach nach § 36 Absatz 2 und vergibt jeweils eine Note. Im mündlichen Prüfungselement der Fächergruppe Zahnerhaltung bewertet die prüfende Person die Leistung des oder der Studierenden nach § 36 Absatz 2 und vergibt eine Note. Die prüfenden Personen teilen die von ihnen vergebenen Noten unverzüglich der der Prüfungskommission vorsitzenden Person mit. Die Mitteilung erfolgt schriftlich oder elektronisch. In der Mitteilung ist die Bewertung einer Leistung mit „nicht ausreichend“ kurz zu begründen.
 
 (4) In die Note eines Faches oder der Fächergruppe Zahnerhaltung gehen die Bewertungen der Leistung für das praktische Prüfungselement und der Leistung für das mündliche Prüfungselement zu gleichen Teilen ein. Zur Errechnung der Note des praktischen Prüfungselementes der Fächergruppe Zahnerhaltung addiert die der Prüfungskommission vorsitzende Person die in den einzelnen Fächern vergebenen Zahlenwerte der Noten und teilt diese durch vier. Die der Prüfungskommission vorsitzende Person addiert die Zahlenwerte der Noten des praktischen Prüfungselements und des mündlichen Prüfungselements in dem jeweiligen Fach oder in der Fächergruppe Zahnerhaltung und teilt diese jeweils durch zwei.
+
+(5) Die Note des Faches oder der Fächergruppe Zahnerhaltung lautet
+
+| 1. | „sehr gut“ | bei einem Zahlenwert bis 1,50, |
+| --- | --- | --- |
+| 2. | „gut“ | bei einem Zahlenwert von über 1,50 bis 2,50, |
+| 3. | „befriedigend“ | bei einem Zahlenwert von über 2,50 bis 3,50, |
+| 4. | „ausreichend“ | bei einem Zahlenwert von über 3,50 bis 4,00, |
+| 5. | „nicht ausreichend“ | bei einem Zahlenwert von über 4,00 bis 5,00. |
 
 (6) Jede prüfende Person gibt die Note nach Absatz 2 Satz 1 und Absatz 3 Satz 1 und 2 dem oder der Studierenden bekannt und begründet diese auf Wunsch des oder der Studierenden. Die Bekanntgabe kann auch elektronisch erfolgen.
 
@@ -700,6 +762,14 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung f�
 
 (3) Die mit zwei vervielfachten Zahlenwerte der nach § 52 Absatz 4 und 5 gebildeten Noten im Fach Zahnärztliche Prothetik und in der Fächergruppe Zahnerhaltung und die Zahlenwerte der nach § 52 Absatz 4 und 5 gebildeten Noten in den übrigen Fächern werden addiert und durch sechs geteilt. Die Note wird bis auf die zweite Stelle hinter dem Komma ohne Rundung errechnet.
 
+(4) Die Note lautet
+
+| 1. | „sehr gut“ | bei einem Zahlenwert bis 1,50, |
+| --- | --- | --- |
+| 2. | „gut“ | bei einem Zahlenwert von über 1,50 bis 2,50, |
+| 3. | „befriedigend“ | bei einem Zahlenwert von über 2,50 bis 3,50, |
+| 4. | „ausreichend“ | bei einem Zahlenwert von über 3,50 bis 4,00. |
+
 (5) Die der Prüfungskommission vorsitzende Person übermittelt die Note an die nach § 18 zuständige Stelle. Die Übermittlung erfolgt schriftlich oder elektronisch.
 
 ### § 56 — Zeugnis
@@ -732,6 +802,8 @@ Der Dritte Abschnitt der Zahnärztlichen Prüfung wird frühestens am Ende des v
 
 (3) Die nach § 18 zuständige Stelle legt die Termine für die Prüfungselemente des mündlich-praktischen Teils des Dritten Abschnitts der Zahnärztlichen Prüfung in den einzelnen Fächern im Einvernehmen mit der Universität fest.
 
+(4) Bei der Organisation und Durchführung des Dritten Abschnitts der Zahnärztlichen Prüfung sollen gesetzliche und staatsvertraglich festgelegte Feiertage beachtet werden.
+
 ### § 61 — Ladung zu den Prüfungsterminen
 
 Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zum schriftlichen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung spätestens sieben Kalendertage vor dem Prüfungstermin und die Ladung für alle Prüfungstermine des mündlich-praktischen Teils des Dritten Abschnitts der Zahnärztlichen Prüfung spätestens fünf Kalendertage vor dem ersten Prüfungstermin zu. Die Ladung kann schriftlich oder elektronisch erfolgen.
@@ -742,7 +814,7 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 1. in der Lage ist, die klinisch-zahnmedizinischen und die für die zahnärztliche Tätigkeit notwendigen medizinischen Zusammenhänge zu erfassen und
 
-2. über Kenntnisse, Fähigkeiten und Fertigkeiten auf dem jeweiligen Prüfungsgebiet verfügt, die für die zahnärztliche Versorgung erforderlich sind.
+2. über Kenntnisse, Fähigkeiten und Fertigkeiten auf dem jeweiligen Prüfungsgebiet, einschließlich der Nutzung digitaler Technologien, verfügt, die für die zahnärztliche Versorgung erforderlich sind.
 
 (2) Im Dritten Abschnitt der Zahnärztlichen Prüfung sollen auch die Besonderheiten bei der Behandlung spezieller Patientengruppen geprüft werden. Zu den speziellen Patientengruppen zählen insbesondere junge Menschen, alte Menschen und versehrte Menschen, Menschen mit Behinderungen sowie Menschen mit für die zahnärztliche Behandlung relevanten seltenen Erkrankungen.
 
@@ -756,13 +828,21 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 3. das Fach Zahn-, Mund- und Kieferkrankheiten,
 
-4. das Fach Oralchirurgie,
+4. das Fach Oralchirurgie einschließlich der Grundlagen oraler Implantologie,
 
 5. das Fach Mund-, Kiefer- und Gesichtschirurgie,
 
 6. das Fach Zahnärztliche Radiologie und
 
-7. die Fächergruppe Zahnerhaltung, die folgende Fächer beinhaltet: a)Endodontologie,b)Kinderzahnheilkunde,c)Parodontologie undd)Zahnhartsubstanzlehre, Prävention und Restauration. Endodontologie, Kinderzahnheilkunde, Parodontologie und Zahnhartsubstanzlehre, Prävention und Restauration.
+7. die Fächergruppe Zahnerhaltung, die folgende Fächer beinhaltet:
+
+a) Endodontologie,
+
+b) Kinderzahnheilkunde,
+
+c) Parodontologie und
+
+d) Zahnhartsubstanzlehre, Prävention und Restauration.
 
 (2) Der mündlich-praktische Teil besteht aus einem praktischen und einem mündlichen Prüfungselement.
 
@@ -794,9 +874,15 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 2. im Fach Kinderzahnheilkunde mindestens eine präventive Leistung und eine therapeutische Maßnahme in der ersten Dentition oder in der jugendlichen bleibenden Dentition selbständig an dem Patienten oder an der Patientin durchzuführen,
 
-3. im Fach Parodontologie a)einen Patienten oder eine Patientin über die Vermeidung von Risikofaktoren zu informieren und entsprechende Instruktionen zu geben undb)an mindestens einem parodontal erkrankten Patienten oder einer parodontal erkrankten Patientin selbständig eine komplette Zahnreinigung sowie eine subgingivale Wurzelreinigung an mindestens fünf Zähnen durchzuführen und einen Patienten oder eine Patientin über die Vermeidung von Risikofaktoren zu informieren und entsprechende Instruktionen zu geben und an mindestens einem parodontal erkrankten Patienten oder einer parodontal erkrankten Patientin selbständig eine komplette Zahnreinigung sowie eine subgingivale Wurzelreinigung an mindestens fünf Zähnen durchzuführen und
+3. im Fach Parodontologie
+
+a) einen Patienten oder eine Patientin über die Vermeidung von Risikofaktoren zu informieren und entsprechende Instruktionen zu geben und
+
+b) an mindestens einem parodontal erkrankten Patienten oder einer parodontal erkrankten Patientin selbständig eine komplette Zahnreinigung sowie eine subgingivale Wurzelreinigung an mindestens fünf Zähnen durchzuführen und
 
 4. im Fach Zahnhartsubstanzlehre, Prävention und Restauration eine präventive Maßnahme und mindestens vier verschiedene restaurative Maßnahmen unterschiedlicher Invasivität, die sich auf den Front- und Seitenzahnbereich verteilen, selbständig an dem Patienten oder an der Patientin durchzuführen.
+
+Sofern im Fach Kinderzahnheilkunde und Kieferorthopädie für die Durchführung einer therapeutischen Maßnahme nicht genügend Patienten oder Patientinnen zur Verfügung stehen, kann die Durchführung einer therapeutischen Maßnahme durch eine vergleichbare Leistung am Patientensimulator (Phantom) ersetzt werden.
 
 (8) In allen Fächern muss der oder die Studierende Kenntnisse, Fähigkeiten und Fertigkeiten nachweisen
 
@@ -825,6 +911,8 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 5. im Fach Mund-, Kiefer- und Gesichtschirurgie zwei Tage,
 
 6. in der Fächergruppe Zahnerhaltung in der Regel fünf Tage.
+
+Ein Prüfungstag dauert in der Regel acht Stunden. Von Satz 2 kann abgewichen werden, wenn der oder die Studierende den Nachweis der Kenntnisse, Fähigkeiten und Fertigkeiten nach Absatz 2 bis 8 bereits in einer kürzeren Zeit erbringen konnte.
 
 ### § 65 — Mündliches Prüfungselement
 
@@ -866,6 +954,8 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 3. schwere Unregelmäßigkeiten, sofern diese vorgekommen sind.
 
+Die Niederschrift ist von der prüfenden und von der beisitzenden Person zu unterzeichnen.
+
 ### § 68 — Anwesenheit weiterer Personen beim mündlich-praktischen Teil
 
 (1) Die nach § 18 zuständige Stelle kann zu den einzelnen Prüfungsterminen des mündlich-praktischen Teils des Dritten Abschnitts der Zahnärztlichen Prüfung beobachtende Personen entsenden.
@@ -888,6 +978,15 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 (4) In die Note eines Faches oder der Fächergruppe Zahnerhaltung gehen die Bewertungen der Leistung für das praktische Prüfungselement und der Leistung für das mündliche Prüfungselement zu gleichen Teilen ein. Zur Errechnung der Note des praktischen Prüfungselements der Fächergruppe Zahnerhaltung addiert die der Prüfungskommission vorsitzende Person die in den einzelnen Fächern vergebenen Zahlenwerte der Noten und teilt diese durch vier. Die der Prüfungskommission vorsitzende Person addiert die Zahlenwerte der Noten des praktischen Prüfungselements und des mündlichen Prüfungselements in dem jeweiligen Fach oder in der Fächergruppe Zahnerhaltung und teilt diese jeweils durch zwei. Im Fach Zahnärztliche Radiologie entspricht die Note der Note für das mündliche Prüfungselement.
 
+(5) Die Note des Faches oder der Fächergruppe Zahnerhaltung lautet
+
+| 1. | „sehr gut“ | bei einem Zahlenwert bis 1,50, |
+| --- | --- | --- |
+| 2. | „gut“ | bei einem Zahlenwert von über 1,50 bis 2,50, |
+| 3. | „befriedigend“ | bei einem Zahlenwert von über 2,50 bis 3,50, |
+| 4. | „ausreichend“ | bei einem Zahlenwert von über 3,50 bis 4,00, |
+| 5. | „nicht ausreichend“ | bei einem Zahlenwert von über 4,00 bis 5,00. |
+
 (6) Jede prüfende Person gibt die Note nach Absatz 2 Satz 1 und Absatz 3 Satz 1 und 2 dem oder der Studierenden bekannt und begründet diese auf Wunsch des oder der Studierenden. Die Bekanntgabe kann auch elektronisch erfolgen.
 
 (7) Die Noten dürfen den übrigen prüfenden Personen nicht zugänglich gemacht werden.
@@ -908,6 +1007,14 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 (3) Die mit zwei vervielfachten Zahlenwerte der nach § 69 Absatz 4 und 5 gebildeten Noten im Fach Zahnärztliche Prothetik und in der Fächergruppe Zahnerhaltung und die Zahlenwerte der nach § 69 Absatz 4 und 5 gebildeten Noten in den übrigen Fächern werden addiert und durch neun geteilt. Die Note wird bis auf die zweite Stelle hinter dem Komma ohne Rundung errechnet.
 
+(4) Die Note lautet
+
+| 1. | „sehr gut“ | bei einem Zahlenwert bis 1,50, |
+| --- | --- | --- |
+| 2. | „gut“ | bei einem Zahlenwert von über 1,50 bis 2,50, |
+| 3. | „befriedigend“ | bei einem Zahlenwert von über 2,50 bis 3,50, |
+| 4. | „ausreichend“ | bei einem Zahlenwert von über 3,50 bis 4,00. |
+
 (5) Die der Prüfungskommission vorsitzende Person übermittelt die Note an die nach § 18 zuständige Stelle. Die Übermittlung erfolgt schriftlich oder elektronisch.
 
 ### § 72 — Inhalt des schriftlichen Teils
@@ -923,6 +1030,26 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 4. Innere Medizin,
 
 5. Dermatologie und Allergologie.
+
+Er umfasst außerdem die folgenden Querschnittsbereiche:
+
+1. Notfallmedizin,
+
+2. Schmerzmedizin,
+
+3. Medizin und Zahnmedizin des Alterns und des alten Menschen,
+
+4. Klinische Werkstoffkunde,
+
+5. Orale Medizin und systemische Aspekte,
+
+6. Erkrankungen im Kopf-Hals-Bereich,
+
+7. Gesundheitswissenschaften mit den Schwerpunkten Epidemiologie, Prävention, Gesundheitsförderung, zahnmedizinische öffentliche Gesundheitspflege, Gesundheitsökonomie,
+
+8. Ethik und Geschichte der Medizin und der Zahnmedizin,
+
+9. Wissenschaftliches Arbeiten mit den Schwerpunkten medizinische Biometrie, medizinische Informatik, Literaturrecherche und -bewertung und evidenzbasierte Medizin.
 
 (2) Im schriftlichen Teil hat der oder die Studierende schriftlich gestellte Prüfungsfragen unter Aufsicht zu beantworten (Aufsichtsarbeit). Er oder sie hat die aus seiner oder ihrer Sicht im Sinne der Aufgabenstellung richtige Prüfungsantwort anzugeben. Der schriftliche Teil kann auch rechnergestützt durchgeführt werden.
 
@@ -962,11 +1089,23 @@ Die nach § 18 zuständige Stelle stellt dem oder der Studierenden die Ladung zu
 
 1. der oder die Studierende mindestens 60 Prozent der gestellten Prüfungsfragen richtig beantwortet hat oder
 
-2. die Zahl der von dem oder der Studierenden richtig beantworteten Prüfungsfragen um nicht mehr als 22 Prozent den Durchschnitt der richtig beantworteten Prüfungsfragen (durchschnittlichen Prüfungsleistung) der Studierenden unterschreitet, die frühestens im elften Fachsemester erstmals an dem schriftlichen Teil teilgenommen haben.
+2. die Zahl der von dem oder der Studierenden richtig beantworteten Prüfungsfragen um nicht mehr als 22 Prozent den Durchschnitt der richtig beantworteten Prüfungsfragen (durchschnittlichen Prüfungsleistung) der Studierenden unterschreitet, die im elften Fachsemester erstmals an dem schriftlichen Teil teilgenommen haben.
+
+Die Zahl der für die Bestehensgrenze zu berechnenden Prüfungsfragen ist auf eine ganze Zahl zu runden. Dabei wird bei Nachfolgeziffern von 0 bis 4 abgerundet und bei Nachfolgeziffern von 5 bis 9 aufgerundet.
 
 (2) Stehen Aufsichtsarbeiten desselben schriftlichen Teils am 14. Werktag nach dem schriftlichen Teil für die Auswertung nicht zur Verfügung, so ist die durchschnittliche Prüfungsleistung aus den zu diesem Zeitpunkt zur Verfügung stehenden Aufsichtsarbeiten zu errechnen. Die so ermittelte durchschnittliche Prüfungsleistung gilt auch für später zur Verfügung stehende Aufsichtsarbeiten desselben schriftlichen Teils.
 
 ### § 75 — Bewertung des schriftlichen Teils
+
+(1) Hat der oder die Studierende den schriftlichen Teil nach § 74 Absatz 1 bestanden, lautet die Note
+
+| 1. | „sehr gut“, | wenn er oder sie mindestens 75 Prozent, |
+| --- | --- | --- |
+| 2. | „gut“, | wenn er oder sie mindestens 50, aber weniger als 75 Prozent, |
+| 3. | „befriedigend“, | wenn er oder sie mindestens 25, aber weniger als 50 Prozent, |
+| 4. | „ausreichend“, | wenn er oder sie keine oder weniger als 25 Prozent |
+
+der über die Bestehensgrenze hinaus gestellten Prüfungsfragen richtig beantwortet hat.
 
 (2) Die Zahl der für die Note nach Absatz 1 zu berechnenden Prüfungsfragen ist auf eine ganze Zahl zu runden. Dabei wird bei Nachfolgeziffern von 0 bis 4 abgerundet und bei Nachfolgeziffern von 5 bis 9 aufgerundet.
 
@@ -1009,6 +1148,14 @@ Der Dritte Abschnitt der Zahnärztlichen Prüfung ist bestanden, wenn der schrif
 (1) Ist der Dritte Abschnitt der Zahnärztlichen Prüfung bestanden, ermittelt die nach § 18 zuständige Stelle die Note für den Dritten Abschnitt der Zahnärztlichen Prüfung.
 
 (2) Die Note für den mündlich-praktischen Teil und die Note für den schriftlichen Teil werden addiert und die Summe wird durch zwei geteilt. Die Note wird bis auf die erste Stelle hinter dem Komma ohne Rundung errechnet.
+
+(3) Die Note lautet
+
+| 1. | „sehr gut“ | bei einem Zahlenwert bis 1,5, |
+| --- | --- | --- |
+| 2. | „gut“ | bei einem Zahlenwert von über 1,5 bis 2,5, |
+| 3. | „befriedigend“ | bei einem Zahlenwert von über 2,5 bis 3,5 und |
+| 4. | „ausreichend“ | bei einem Zahlenwert von über 3,5 bis 4,0. |
 
 ### § 80 — Mitteilung bei endgültigem Nichtbestehen der Prüfung
 
@@ -1066,65 +1213,131 @@ Die nach § 18 zuständige Stelle erteilt
 
 ### § 83 — Antrag auf Approbation
 
-Der Antrag auf Approbation als Zahnarzt oder als Zahnärztin ist an die Behörde zu stellen, die nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde für die Erteilung der Approbation als Zahnarzt oder als Zahnärztin zuständig ist.
+Der Antrag auf Approbation als Zahnarzt oder als Zahnärztin ist an die Behörde zu richten, die nach § 16 Absatz 1 Satz 1 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde für die Erteilung der Approbation als Zahnarzt oder als Zahnärztin zuständig ist. Der Antrag kann schriftlich oder elektronisch gestellt werden.
 
-### § 84 — Antragsunterlagen
+### § 83a — Allgemeine Vorgaben für die einzureichenden Unterlagen
 
-(1) Dem Antrag sind folgende Unterlagen beizufügen:
+(1) Die nach diesem Abschnitt einzureichenden Unterlagen sind der zuständigen Behörde in Form von Abschriften vorzulegen oder elektronisch zu übermitteln. Den Unterlagen, die nicht in deutscher oder englischer Sprache ausgestellt wurden, hat die antragstellende Person Übersetzungen in deutscher oder englischer Sprache beizufügen. In begründeten Ausnahmefällen kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Übersetzungen in deutscher Sprache vorzulegen. Die Übersetzungen sind von einem öffentlich bestellten oder beeidigten Übersetzer erstellen zu lassen.
+
+(2) Die zuständige Behörde kann abweichend von Absatz 1 Satz 1 eine andere Form für die vorzulegenden Dokumente zulassen. Die zuständige Behörde kann, abweichend von Absatz 1 Satz 4, die Erstellung von Übersetzungen auch durch andere Übersetzer zulassen oder die Übersetzung der Dokumente mittels eines Übersetzungsprogramms selbst vornehmen, wenn eine gleichwertige Qualität der Übersetzung gesichert ist.
+
+(3) Die zuständige Behörde kann die antragstellende Person auffordern, innerhalb einer angemessenen Frist Informationen zum Inhalt und zur Dauer der im Ausland absolvierten Berufsbildung sowie zu sonstigen Berufsqualifikationen vorzulegen, soweit dies zur Bewertung der Voraussetzungen für die automatische Anerkennung einer Berufsqualifikation nach § 12a Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder zur Bewertung der Voraussetzungen nach § 12a Absatz 4 oder § 12b des Gesetzes über die Ausübung der Zahnheilkunde erforderlich ist. Die zuständige Behörde kann sich auch direkt an die zuständige Stelle des Staats wenden, in dem die Berufsqualifikation erworben worden ist.
+
+(4) Bestehen begründete Zweifel an der Echtheit, der inhaltlichen Richtigkeit oder der Richtigkeit der Übersetzung der vorgelegten Unterlagen, kann die zuständige Behörde die antragstellende Person auffordern, innerhalb einer angemessenen Frist Originale, beglaubigte Abschriften oder weitere geeignete Unterlagen vorzulegen. Bei Unterlagen, die in einem anderen Staat ausgestellt oder anerkannt wurden, kann sich die zuständige Behörde im Fall begründeter Zweifel an der Echtheit der Unterlagen sowohl an die zuständige Stelle des Ausbildungs- oder Anerkennungsstaats wenden als auch die antragstellende Person auffordern, beglaubigte Abschriften vorzulegen.
+
+### § 84 — Antragsunterlagen bei in Deutschland erworbener Berufsqualifikation
+
+(1) Dem Antrag auf Erteilung einer Approbation als Zahnarzt oder als Zahnärztin aufgrund einer im Geltungsbereich dieser Verordnung erworbenen Berufsqualifikation sind folgende Unterlagen beizufügen:
 
 1. ein kurzgefasster Lebenslauf,
 
-2. ein Identitätsnachweis im Original oder in beglaubigter Kopie,
+2. ein Identitätsnachweis,
 
-3. ein amtliches Führungszeugnis,
+3. ein Führungszeugnis,
 
 4. eine Erklärung darüber, ob gegen die antragstellende Person ein gerichtliches Strafverfahren oder ein staatsanwaltliches Ermittlungsverfahren anhängig ist,
 
 5. eine ärztliche Bescheinigung, aus der hervorgeht, dass die antragstellende Person nicht in gesundheitlicher Hinsicht zur Ausübung des Berufs ungeeignet ist, und
 
-6. das Zeugnis über die Zahnärztliche Prüfung im Original oder in beglaubigter Kopie.
+6. das Zeugnis über die Zahnärztliche Prüfung.
 
-(2) Die Unterlagen nach Absatz 1 Nummer 3 und 5 dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde nicht älter als einen Monat sein.
+(2) Die Unterlagen nach Absatz 1 Nummer 3 und 5 dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde jeweils nicht älter als einen Monat sein.
 
-(3) Wenn eine antragstellende Person die Approbation aufgrund einer außerhalb des Geltungsbereichs dieser Verordnung abgeschlossenen Ausbildung für die Ausübung des zahnärztlichen Berufs beantragt, hat sie dem Antrag abweichend von Absatz 1 die in § 2 Absatz 6 des Gesetzes über die Ausübung der Zahnheilkunde aufgeführten Unterlagen und Bescheinigungen beizufügen.
+### § 84a — Antragsunterlagen bei einer außerhalb Deutschlands erworbenen Berufsqualifikation
+
+(1) Wenn eine antragstellende Person die Approbation aufgrund einer außerhalb des Geltungsbereichs dieser Verordnung abgeschlossenen Ausbildung für die Ausübung des zahnärztlichen Berufs beantragt, hat sie dem Antrag die in den Absätzen 2 bis 4 aufgeführten Unterlagen und Bescheinigungen beizufügen.
+
+(2) Dem Antrag nach § 12a Absatz 1 und 2 des Gesetzes über die Ausübung der Zahnheilkunde sind folgende Unterlagen beizufügen:
+
+1. ein Identitätsnachweis,
+
+2. ein Lebenslauf, der eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten enthält,
+
+3. ein Befähigungsnachweis oder ein Ausbildungsnachweis, der zur Aufnahme des zahnärztlichen Berufs berechtigt,
+
+4. eine Erklärung der antragstellenden Person darüber, dass sie zum Zeitpunkt der Antragstellung nicht Beteiligte eines Verfahrens auf Erteilung der Approbation oder der Berufserlaubnis in einem anderen Land im Geltungsbereich dieser Verordnung ist, und
+
+5. Nachweise über das Vorliegen der Voraussetzungen nach § 2 Absatz 1 Satz 1 Nummer 2, 3 und 5 des Gesetzes über die Ausübung der Zahnheilkunde.
+
+Im Fall von § 12a Absatz 2 des Gesetzes über die Ausübung der Zahnheilkunde ist zusätzlich zu den Ausbildungsnachweisen eine Bescheinigung der zuständigen Stelle des Herkunftsstaats darüber, dass die Ausbildung den Mindestanforderungen des Artikels 34 der Richtlinie 2005/36/EG entspricht, und dass die Ausbildungsnachweise den für diesen Staat im Anhang V 5.3.2. der Richtlinie 2005/36/EG aufgeführten Nachweisen gleichstehen, beizufügen.
+
+(3) Dem Antrag nach § 12b Absatz 2 des Gesetzes über die Ausübung der Zahnheilkunde sind die Unterlagen nach Absatz 2 Satz 1 und eine Bescheinigung über die Berechtigung zur Berufsausübung in dem Staat beizufügen, in dem die Berufsqualifikation erworben worden ist.
+
+(4) Dem Antrag nach § 12a Absatz 4 und § 12b Absatz 3 des Gesetzes über die Ausübung der Zahnheilkunde sind folgende Unterlagen beizufügen:
+
+1. die Unterlagen nach Absatz 2 Satz 1 Nummer 1 bis 3,
+
+2. falls vorhanden, eine Bescheinigung über die erworbene Berufserfahrung,
+
+3. bei einer in einem Drittstaat erworbenen Berufsqualifikation eine Bescheinigung über die Berechtigung zur Berufsausübung in diesem Staat,
+
+4. zusätzliche Nachweise, um feststellen zu können, ob die Ausbildung wesentliche Unterschiede gegenüber der Ausbildung aufweist, die im Gesetz über die Ausübung der Zahnheilkunde und in dieser Rechtsverordnung geregelt ist,
+
+5. für den Fall, dass sich Ausbildungsnachweise nach Artikel 3 Absatz 1 Buchstabe c der Richtlinie 2005/36/EG, die von der zuständigen Behörde eines anderen Mitgliedstaats, eines anderen Vertragsstaats oder eines gleichgestellten Staats ausgestellt wurden, auf eine Ausbildung beziehen, die ganz oder teilweise in einer rechtmäßig im Hoheitsgebiet eines anderen der oben genannten Staaten niedergelassenen Einrichtung absolviert wurde, Unterlagen darüber,
+
+a) ob der Ausbildungsgang in der betreffenden Einrichtung von der Ausbildungseinrichtung des ausstellenden Staats offiziell bescheinigt worden ist,
+
+b) ob der ausgestellte Ausbildungsnachweis dem entspricht, der verliehen worden wäre, wenn der Ausbildungsgang vollständig im ausstellenden Staat absolviert worden wäre, und
+
+c) ob mit dem Ausbildungsnachweis im Hoheitsgebiet des ausstellenden Staats dieselben beruflichen Rechte verliehen werden,
+
+6. eine Erklärung der antragstellenden Person darüber, dass sie zum Zeitpunkt der Antragstellung nicht Beteiligte eines Verfahrens auf Erteilung der Approbation oder der Berufserlaubnis in einem anderen Land im Geltungsbereich dieser Verordnung ist, und
+
+7. Nachweise über das Vorliegen der Voraussetzungen nach § 2 Absatz 1 Satz 1 Nummer 2 des Gesetzes über die Ausübung der Zahnheilkunde.
+
+(5) Der Nachweis über das Vorliegen der Voraussetzung nach § 2 Absatz 1 Satz 1 Nummer 2 des Gesetzes über die Ausübung der Zahnheilkunde ist zu erbringen durch:
+
+1. ein Führungszeugnis und
+
+2. Unterlagen, die von den zuständigen Behörden des Staats ausgestellt wurden, in dem die Berufsqualifikation erworben worden ist.
+
+Wenn in dem Staat, in dem die Berufsqualifikation erworben worden ist, der antragstellenden Person keine Unterlagen im Sinne von Satz 1 Nummer 2 ausgestellt werden, ist dem Antrag eine eidesstattliche Erklärung der antragstellenden Person darüber beizufügen, dass sie sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt. Die eidesstattliche Erklärung kann im Geltungsbereich dieser Verordnung oder in dem Staat, in dem die Berufsqualifikation erworben worden ist, von der antragstellenden Person abgegeben werden. Wenn der Staat, in dem die Berufsqualifikation erworben worden ist, keine eidesstattlichen Erklärungen ausstellt, ist dem Antrag statt einer eidesstattlichen Erklärung eine feierliche Erklärung desselben Inhalts beizufügen, die die antragstellende Person in dem Staat, in dem die Berufsqualifikation erworben worden ist, vor einer zuständigen Justiz- oder Verwaltungsbehörde oder gegebenenfalls vor einem Notar oder einer entsprechend bevollmächtigten Berufsorganisation abgegeben hat, die eine diese feierliche Erklärung bestätigende Bescheinigung ausstellt.
+
+(6) Der Nachweis über das Vorliegen der Voraussetzung nach § 2 Absatz 1 Satz 1 Nummer 3 des Gesetzes über die Ausübung der Zahnheilkunde ist zu erbringen durch eine im Geltungsbereich dieser Verordnung ausgestellte ärztliche Bescheinigung, aus der hervorgeht, dass die antragstellende Person nicht in gesundheitlicher Hinsicht zur Ausübung des zahnärztlichen Berufs ungeeignet ist. Wenn sich der Wohnsitz der antragstellenden Person nicht im Geltungsbereich dieser Verordnung befindet, kann statt einer ärztlichen Bescheinigung nach Satz 1 der Nachweis beigefügt werden, der in dem Staat, in dem die Berufsqualifikation erworben worden ist, bei Aufnahme des zahnärztlichen Berufs als Nachweis über die körperliche und geistige Gesundheit der antragstellenden Person gefordert wird. Wenn der Staat, in dem die Berufsqualifikation erworben worden ist, keinen derartigen Nachweis fordert, kann eine von einer zuständigen Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, ausgestellte andere Bescheinigung über die körperliche und geistige Gesundheit der antragstellenden Person beigefügt werden.
+
+(7) Die in den Absätzen 5 und 6 genannten Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 1 Satz 3 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde jeweils nicht älter als drei Monate sein.
+
+(8) Hat die nach § 16 Absatz 1 Satz 3 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Echtheit der in dem jeweiligen Staat ausgestellten Unterlagen, kann sie von der zuständigen Behörde des Staats eine Bestätigung der Echtheit verlangen sowie im Fall eines anderen Mitgliedstaats, Vertragsstaats oder gleichgestellten Staats eine Bestätigung darüber, dass die antragstellende Person die Mindestanforderungen der Ausbildung erfüllt, die in Artikel 34 der Richtlinie 2005/36/EG verlangt werden.
+
+(9) Hat die nach § 16 Absatz 1 Satz 3 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staats, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
 
 ### § 85 — Bestätigung des Antragseingangs
 
-Die nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrags auf Approbation als Zahnarzt oder als Zahnärztin den Antragseingang und den Empfang der Unterlagen und Bescheinigungen und teilt ihr mit, welche Unterlagen und Bescheinigungen fehlen.
+Die nach § 16 Absatz 1 Satz 1 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrags auf Approbation als Zahnarzt oder als Zahnärztin den Antragseingang und den Empfang der Unterlagen und Bescheinigungen und teilt ihr mit, welche Unterlagen und Bescheinigungen fehlen.
 
 ### § 86 — Entscheidung über den Antrag
 
-(1) Die nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf Approbation als Zahnarzt oder als Zahnärztin kurzfristig, spätestens drei Monate nach Eingang der nach § 84 Absatz 1 oder Absatz 3 erforderlichen Unterlagen und Bescheinigungen.
+(1) Die nach § 16 Absatz 1 Satz 1 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf Approbation als Zahnarzt oder als Zahnärztin kurzfristig, spätestens drei Monate nach Eingang der nach den §§ 84 oder 84a erforderlichen Unterlagen und Bescheinigungen.
 
-(2) In den Fällen des § 2 Absatz 2 und 3 des Gesetzes über die Ausübung der Zahnheilkunde verlängert sich die Frist nach Absatz 1 um einen Monat.
+(2) In den Fällen des § 12a Absatz 4 und § 12b Absatz 3 des Gesetzes über die Ausübung der Zahnheilkunde verlängert sich die Frist nach Absatz 1 um einen Monat.
 
-(3) Der Ablauf der Frist nach Absatz 1 ist solange gehemmt, bis der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde eine Bestätigung nach § 2 Absatz 6 Satz 3 oder Satz 4 des Gesetzes über die Ausübung der Zahnheilkunde durch die Behörde des Herkunftsmitgliedstaats der antragstellenden Person oder eines anderen Mitgliedstaates vorliegt, sofern eine solche Bestätigung verlangt wurde.
+(3) Der Ablauf der Frist nach Absatz 1 ist solange gehemmt, bis der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde eine Bestätigung nach § 84a Absatz 8 und 9 durch die Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, oder des anderen Staats vorliegt, sofern eine solche Bestätigung verlangt wurde.
 
 ### § 87 — Bescheid über die Feststellung der wesentlichen Unterschiede
 
-(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde erteilt der antragstellenden Person den Bescheid über die Feststellung der wesentlichen Unterschiede nach § 2 Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde. Der Bescheid hat folgende Angaben zu enthalten:
+(1) Stellt die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hinsichtlich der Gleichwertigkeit der Berufsqualifikation wesentliche Unterschiede fest, so erteilt sie der antragstellenden Person einen rechtsmittelfähigen Bescheid. Der Bescheid hat folgende Angaben zu enthalten:
 
-1. das Niveau der in Deutschland verlangten Qualifikation und das Niveau der von der antragstellenden Person vorgelegten Qualifikation gemäß der Klassifizierung in Artikel 11 der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22), die zuletzt durch den Delegierten Beschluss (EU) 2016/790 (ABl. L 134 vom 24.5.2016, S. 135) geändert worden ist,
+1. das Niveau der in Deutschland verlangten Qualifikation und das Niveau der von der antragstellenden Person vorgelegten Qualifikation gemäß der Klassifizierung in Artikel 11 der Richtlinie 2005/36/EG,
 
 2. die Fächer, bei denen wesentliche Unterschiede zwischen der Ausbildung der antragstellenden Person und der Ausbildung, die im Gesetz über die Ausübung der Zahnheilkunde und in dieser Verordnung geregelt ist, festgestellt wurden,
 
-3. eine inhaltliche Erläuterung der wesentlichen Unterschiede sowie die Begründung, warum die wesentlichen Unterschiede dazu führen, dass die antragstellende Person nicht in ausreichender Form über die in Deutschland zur Ausübung des zahnärztlichen Berufs notwendigen Kenntnisse, Fähigkeiten und Fertigkeiten verfügt, und
+3. eine inhaltliche Erläuterung der wesentlichen Unterschiede sowie die Begründung, warum die wesentlichen Unterschiede dazu führen, dass die antragstellende Person nicht in ausreichender Form über die in Deutschland zur Ausübung des zahnärztlichen Berufs notwendigen Kenntnisse, Fähigkeiten und Fertigkeiten verfügt,
 
-4. eine Begründung, warum die wesentlichen Unterschiede nicht durch Kenntnisse, Fähigkeiten und Fertigkeiten ausgeglichen werden konnten, die die antragstellende Person im Rahmen ihrer zahnärztlichen Berufspraxis in Voll- oder Teilzeit oder durch lebenslanges Lernen im Sinne des § 2 Absatz 2 Satz 5 des Gesetzes über die Ausübung der Zahnheilkunde erworben hat.
+4. eine Begründung, warum die wesentlichen Unterschiede nicht durch Kenntnisse, Fähigkeiten und Fertigkeiten ausgeglichen werden konnten, die die antragstellende Person im Rahmen ihrer zahnärztlichen Berufspraxis in Voll- oder Teilzeit oder durch lebenslanges Lernen erworben hat, und
 
-(2) Wenn die antragstellende Person eine Eignungsprüfung nach § 2 Absatz 2 Satz 7 des Gesetzes über die Ausübung der Zahnheilkunde abzulegen hat, hat der Bescheid über die Feststellung der wesentlichen Unterschiede nach § 2 Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde auch eine Angabe dazu zu enthalten, welche Abschnitte der Eignungsprüfung die antragstellende Person abzulegen hat und welche zahnärztlichen Leistungen gegebenenfalls von der antragstellenden Person im praktischen Abschnitt der Eignungsprüfung zu erbringen sind.
+5. die erforderliche Anpassungsmaßnahme nach den §§ 89 oder 104.
 
-(3) Wenn die antragstellende Person eine Kenntnisprüfung nach § 2 Absatz 3 Satz 3 des Gesetzes über die Ausübung der Zahnheilkunde abzulegen hat, hat der Bescheid über die Feststellung der wesentlichen Unterschiede nach § 2 Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde auch eine Angabe dazu zu enthalten, welches weitere Fach oder welchen weiteren Querschnittsbereich die Kenntnisprüfung gegebenenfalls nach § 107 Absatz 2 umfasst.
+(2) Wenn die antragstellende Person eine Eignungsprüfung nach § 12a Absatz 7 des Gesetzes über die Ausübung der Zahnheilkunde abzulegen hat, hat der Bescheid über die Feststellung der wesentlichen Unterschiede auch eine Angabe dazu zu enthalten, welche Abschnitte der Eignungsprüfung die antragstellende Person abzulegen hat und welche zahnärztlichen Leistungen gegebenenfalls von der antragstellenden Person im praktischen Abschnitt der Eignungsprüfung zu erbringen sind.
 
 ### § 88 — Approbationsurkunde
 
-Die nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde stellt die Approbationsurkunde nach dem Muster der Anlage 20 aus. Sie händigt die Approbationsurkunde der antragstellenden Person gegen Empfangsbekenntnis aus oder stellt sie ihr mit Zustellungsurkunde zu.
+Die nach § 16 Absatz 1 Satz 1 oder Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde oder nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde stellt die Approbationsurkunde nach dem Muster der Anlage 20 aus. Sie händigt die Approbationsurkunde der antragstellenden Person gegen Empfangsbekenntnis aus oder stellt sie ihr mit Zustellungsurkunde zu.
 
-## Unterabschnitt 2: Eignungsprüfung nach § 2 Absatz 2 Satz 7 des Gesetzes über die Ausübung der Zahnheilkunde
+## Unterabschnitt 2: Eignungsprüfung nach § 12a Absatz 7 des Gesetzes über die Ausübung der Zahnheilkunde
 
 ### § 89 — Art der Prüfung
 
-(1) Die Eignungsprüfung nach § 2 Absatz 2 Satz 7 des Gesetzes über die Ausübung der Zahnheilkunde kann aus folgenden Abschnitten bestehen, die nacheinander abzulegen sind:
+(1) Die Eignungsprüfung nach § 12a Absatz 7 des Gesetzes über die Ausübung der Zahnheilkunde kann aus folgenden Abschnitten bestehen, die nacheinander abzulegen sind:
 
 1. einem schriftlichen Abschnitt,
 
@@ -1132,7 +1345,7 @@ Die nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 3. einem praktischen Abschnitt.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet auf der Grundlage der von ihr nach § 2 Absatz 2 Satz 3 bis 5 des Gesetzes über die Ausübung der Zahnheilkunde festgestellten wesentlichen Unterschiede zwischen der Ausbildung der antragstellenden Person und der Ausbildung, die in dem Gesetz über die Ausübung der Zahnheilkunde und in dieser Verordnung geregelt ist, welcher der in Absatz 1 genannten Abschnitte abzulegen ist.
+(2) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet auf der Grundlage der von ihr festgestellten wesentlichen Unterschiede zwischen der Ausbildung der antragstellenden Person und der Ausbildung, die in dem Gesetz über die Ausübung der Zahnheilkunde und in dieser Verordnung geregelt ist, welcher der in Absatz 1 genannten Abschnitte abzulegen ist.
 
 (3) Der mündliche und der praktische Abschnitt der Eignungsprüfung dürfen nur abgelegt werden, wenn der jeweils vorangegangene Abschnitt bestanden wurde.
 
@@ -1140,17 +1353,17 @@ Die nach § 16 Absatz 1 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 (1) Die Eignungsprüfung soll mindestens zweimal jährlich angeboten werden.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zur Durchführung der Eignungsprüfung die regulären Prüfungstermine des Zweiten Abschnitts der Zahnärztlichen Prüfung nach § 44 Absatz 1 nutzen.
+(2) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zur Durchführung der Eignungsprüfung die regulären Prüfungstermine des Zweiten Abschnitts der Zahnärztlichen Prüfung nach § 44 Absatz 1 nutzen.
 
-(3) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat sicherzustellen, dass die antragstellende Person die Eignungsprüfung innerhalb von sechs Monaten, nachdem der antragstellenden Person der Bescheid nach § 2 Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde zugegangen ist, ablegen kann.
+(3) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat sicherzustellen, dass die antragstellende Person die Eignungsprüfung innerhalb von sechs Monaten, nachdem der antragstellenden Person der Bescheid nach § 87 zugegangen ist, ablegen kann.
 
 ### § 91 — Ladung zu den Prüfungsterminen
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde stellt der antragstellenden Person die Ladung zur Eignungsprüfung spätestens fünf Kalendertage vor dem Prüfungstermin zu.
+Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde stellt der antragstellenden Person die Ladung zur Eignungsprüfung spätestens fünf Kalendertage vor dem Prüfungstermin zu.
 
 ### § 92 — Inhalt der Eignungsprüfung
 
-(1) Die Eignungsprüfung umfasst die Fächer und Querschnittsbereiche, in denen die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde wesentliche Unterschiede zwischen der Ausbildung der antragstellenden Person und der Ausbildung, die in dem Gesetz über die Ausübung der Zahnheilkunde und in dieser Verordnung geregelt ist, festgestellt hat.
+(1) Die Eignungsprüfung umfasst die Fächer und Querschnittsbereiche, in denen die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde wesentliche Unterschiede zwischen der Ausbildung der antragstellenden Person und der Ausbildung, die in dem Gesetz über die Ausübung der Zahnheilkunde und in dieser Verordnung geregelt ist, festgestellt hat.
 
 (2) In der Eignungsprüfung hat die antragstellende Person zu zeigen, dass sie in diesen Fächern und Querschnittsbereichen über die Kenntnisse, Fähigkeiten und Fertigkeiten, auch in der zahnärztlichen Gesprächsführung, verfügt, die zur Ausübung des zahnärztlichen Berufs erforderlich sind.
 
@@ -1174,7 +1387,7 @@ Im schriftlichen Abschnitt der Eignungsprüfung hat die antragstellende Person u
 
 (1) Der mündliche Abschnitt und der praktische Abschnitt der Eignungsprüfung werden vor einer Prüfungskommission abgelegt. Die Prüfungskommission bewertet das Ergebnis des schriftlichen Abschnitts der Eignungsprüfung.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestellt die Prüfungskommission. Sie kann diese Aufgabe der Zahnärztekammer des jeweiligen Landes übertragen.
+(2) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestellt die Prüfungskommission. Sie kann diese Aufgabe der Zahnärztekammer des jeweiligen Landes übertragen.
 
 (3) Die Prüfungskommission besteht aus der vorsitzenden Person sowie zwei weiteren Mitgliedern. Für die vorsitzende Person und die weiteren Mitglieder ist jeweils eine stellvertretende Person zu bestellen. Als vorsitzende Person, als weitere Mitglieder und als deren stellvertretende Personen werden Hochschullehrer oder Hochschullehrerinnen oder andere Lehrkräfte der Fächer bestellt, die Gegenstand der Prüfung sind. Als vorsitzende Person, als weitere Mitglieder und als deren stellvertretende Personen können auch dem Lehrkörper einer Universität nicht angehörende approbierte Zahnärzte und Zahnärztinnen bestellt werden.
 
@@ -1202,15 +1415,17 @@ Im schriftlichen Abschnitt der Eignungsprüfung hat die antragstellende Person u
 
 5. schwere Unregelmäßigkeiten, sofern diese vorgekommen sind.
 
+Wenn eine schriftliche Behandlungsplanung zu erstellen war, ist diese der Niederschrift beizufügen.
+
 (3) Wurde die Eignungsprüfung nicht bestanden, vermerkt die Prüfungskommission in der Niederschrift, ob und unter welchen Auflagen eine zahnärztliche Tätigkeit ohne Gefährdung der öffentlichen Gesundheit, insbesondere der gesundheitlichen Belange von Patienten und Patientinnen, möglich ist.
 
 (4) Die Niederschrift ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen.
 
-(5) Die der Prüfungskommission vorsitzende Person leitet die Niederschrift der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde zu.
+(5) Die der Prüfungskommission vorsitzende Person leitet die Niederschrift der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde zu.
 
 ### § 98 — Anwesenheit weiterer Personen
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zum mündlichen Abschnitt und zum praktischen Abschnitt der Eignungsprüfung beobachtende Personen entsenden.
+Die nach § § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zum mündlichen Abschnitt und zum praktischen Abschnitt der Eignungsprüfung beobachtende Personen entsenden.
 
 ### § 99 — Bestehen
 
@@ -1220,7 +1435,7 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 ### § 100 — Ordnungsverstöße, Täuschungsversuche
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann einen Abschnitt der Eignungsprüfung für nicht bestanden erklären, wenn die antragstellende Person
+Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann einen Abschnitt der Eignungsprüfung für nicht bestanden erklären, wenn die antragstellende Person
 
 1. diesen Abschnitt in erheblichem Maße gestört hat oder
 
@@ -1228,9 +1443,9 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 ### § 101 — Rücktritt von der Prüfung
 
-(1) Tritt eine antragstellende Person nach ihrer Zulassung von einzelnen Abschnitten der Eignungsprüfung oder von der gesamten Eignungsprüfung zurück, so hat sie die Gründe für ihren Rücktritt unverzüglich der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
+(1) Tritt eine antragstellende Person nach ihrer Zulassung von einzelnen Abschnitten der Eignungsprüfung oder von der gesamten Eignungsprüfung zurück, so hat sie die Gründe für ihren Rücktritt unverzüglich der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
 
-(2) Genehmigt die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde den Rücktritt, so gilt der jeweilige Abschnitt der Eignungsprüfung oder die gesamte Eignungsprüfung als nicht unternommen. Die Genehmigung ist nur zu erteilen, wenn ein wichtiger Grund vorliegt. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
+(2) Genehmigt die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde den Rücktritt, so gilt der jeweilige Abschnitt der Eignungsprüfung oder die gesamte Eignungsprüfung als nicht unternommen. Die Genehmigung ist nur zu erteilen, wenn ein wichtiger Grund vorliegt. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
 
 (3) Wird die Genehmigung für den Rücktritt nicht erteilt oder unterlässt es die antragstellende Person, die Gründe für ihren Rücktritt unverzüglich mitzuteilen, so gilt der jeweilige Abschnitt der Eignungsprüfung oder die gesamte Eignungsprüfung als nicht bestanden.
 
@@ -1244,19 +1459,19 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 3. die Behandlungsplanung im schriftlichen Abschnitt nicht oder nicht rechtzeitig abgibt.
 
-(2) Liegt ein wichtiger Grund für das Verhalten der antragstellenden Person vor, so gilt der Abschnitt als nicht unternommen. Die antragstellende Person hat die Gründe für ihr Verhalten unverzüglich der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
+(2) Liegt ein wichtiger Grund für das Verhalten der antragstellenden Person vor, so gilt der Abschnitt als nicht unternommen. Die antragstellende Person hat die Gründe für ihr Verhalten unverzüglich der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
 
-(3) Die Entscheidung darüber, ob ein wichtiger Grund vorliegt, trifft die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
+(3) Die Entscheidung darüber, ob ein wichtiger Grund vorliegt, trifft die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
 
 ### § 103 — Wiederholung
 
 Jeder nicht bestandene Abschnitt der Eignungsprüfung kann jeweils zweimal wiederholt werden.
 
-## Unterabschnitt 3: Kenntnisprüfung nach § 2 Absatz 3 Satz 3 des Gesetzes über die Ausübung der Zahnheilkunde
+## Unterabschnitt 3: Kenntnisprüfung nach § 12b Absatz 2 und 3 des Gesetzes über die Ausübung der Zahnheilkunde
 
 ### § 104 — Art der Prüfung
 
-(1) Die Kenntnisprüfung nach § 2 Absatz 3 Satz 3 des Gesetzes über die Ausübung der Zahnheilkunde besteht aus folgenden Abschnitten, die nacheinander abzulegen sind:
+(1) Die Kenntnisprüfung nach § 12b Absatz 2 des Gesetzes über die Ausübung der Zahnheilkunde besteht aus folgenden Abschnitten, die nacheinander abzulegen sind:
 
 1. einem schriftlichen Abschnitt,
 
@@ -1270,13 +1485,13 @@ Jeder nicht bestandene Abschnitt der Eignungsprüfung kann jeweils zweimal wiede
 
 (1) Die Kenntnisprüfung soll mindestens zweimal jährlich angeboten werden.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zur Durchführung der Kenntnisprüfung die regulären Prüfungstermine des Zweiten Abschnitts der Zahnärztlichen Prüfung nach § 44 Absatz 1 nutzen.
+(2) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zur Durchführung der Kenntnisprüfung die regulären Prüfungstermine des Zweiten Abschnitts der Zahnärztlichen Prüfung nach § 44 Absatz 1 nutzen.
 
-(3) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat sicherzustellen, dass die antragstellende Person die Kenntnisprüfung innerhalb von sechs Monaten, nachdem der antragstellenden Person der Bescheid nach § 2 Absatz 3 Satz 2 in Verbindung mit Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde zugegangen ist, ablegen kann.
+(3) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat sicherzustellen, dass die antragstellende Person in den Fällen des § 12b Absatz 3 des Gesetzes über die Ausübung der Zahnheilkunde die Kenntnisprüfung innerhalb von sechs Monaten nachdem der antragstellenden Person der Bescheid nach § 87 zugegangen ist, oder in den anderen Fällen innerhalb von sechs Monaten nach Stellung des Antrags, ablegen kann.
 
 ### § 106 — Ladung zu den Prüfungsterminen
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde stellt der antragstellenden Person die Ladung zur Kenntnisprüfung spätestens fünf Kalendertage vor dem Prüfungstermin zu.
+Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde stellt der antragstellenden Person die Ladung zur Kenntnisprüfung spätestens fünf Kalendertage vor dem Prüfungstermin zu.
 
 ### § 107 — Inhalt der Kenntnisprüfung
 
@@ -1290,9 +1505,19 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 4. das Fach Mund-, Kiefer- und Gesichtschirurgie und
 
-5. die Fächergruppe Zahnerhaltung, die folgende Fächer beinhaltet: a)Endodontologie,b)Kinderzahnheilkunde,c)Parodontologie undd)Zahnhartsubstanzlehre, Prävention und Restauration. Endodontologie, Kinderzahnheilkunde, Parodontologie und Zahnhartsubstanzlehre, Prävention und Restauration.
+5. die Fächergruppe Zahnerhaltung, die folgende Fächer beinhaltet:
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann festlegen, dass die Kenntnisprüfung ein weiteres Fach oder einen weiteren Querschnittsbereich umfasst, wenn sie in diesem Fach oder diesem Querschnittsbereich wesentliche Unterschiede zwischen der Ausbildung der antragstellenden Person und der Ausbildung, die im Gesetz über die Ausübung der Zahnheilkunde und in dieser Verordnung geregelt ist, festgestellt hat. Die Festlegung eines weiteren Faches oder eines weiteren Querschnittsbereichs für die Kenntnisprüfung hat in dem Bescheid nach § 2 Absatz 3 Satz 2 in Verbindung mit Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde zu erfolgen.
+a) Endodontologie,
+
+b) Kinderzahnheilkunde,
+
+c) Parodontologie und
+
+d) Zahnhartsubstanzlehre, Prävention und Restauration.
+
+In der Kenntnisprüfung sollen ergänzend auch Fragen zur Notfallmedizin, klinischen Pharmakologie, Pharmakotherapie, Hygiene und zu Rechtsfragen der zahnärztlichen Berufsausübung gestellt werden.
+
+(2) (weggefallen)
 
 (3) In der Kenntnisprüfung hat die antragstellende Person zu zeigen, dass sie über die Kenntnisse, Fähigkeiten und Fertigkeiten, auch in der zahnärztlichen Gesprächsführung, verfügt, die zur Ausübung des zahnärztlichen Berufs erforderlich sind.
 
@@ -1302,7 +1527,7 @@ Im schriftlichen Abschnitt der Kenntnisprüfung hat die antragstellende Person u
 
 ### § 109 — Mündlicher Abschnitt
 
-(1) Der mündliche Abschnitt der Kenntnisprüfung wird in Form eines Prüfungsgesprächs durchgeführt. Das Prüfungsgespräch bezieht sich auf die in § 107 Absatz 1 aufgeführten Fächer und genannten weiteren Prüfungsinhalte sowie auf das gegebenenfalls nach § 107 Absatz 2 Satz 1 festgelegte weitere Fach oder den gegebenenfalls nach § 107 Absatz 2 Satz 1 festgelegten weiteren Querschnittsbereich. In das Prüfungsgespräch kann die im schriftlichen Abschnitt der Kenntnisprüfung nach § 108 zu erstellende schriftliche Behandlungsplanung einbezogen werden.
+(1) Der mündliche Abschnitt der Kenntnisprüfung wird in Form eines Prüfungsgesprächs durchgeführt. Das Prüfungsgespräch bezieht sich auf die in § 107 Absatz 1 aufgeführten Fächer und genannten weiteren Prüfungsinhalte. In das Prüfungsgespräch kann die im schriftlichen Abschnitt der Kenntnisprüfung nach § 108 zu erstellende schriftliche Behandlungsplanung einbezogen werden.
 
 (2) Jedes Prüfungsgespräch dauert mindestens 60 und höchstens 90 Minuten je antragstellender Person.
 
@@ -1310,11 +1535,31 @@ Im schriftlichen Abschnitt der Kenntnisprüfung hat die antragstellende Person u
 
 (1) Im praktischen Abschnitt der Kenntnisprüfung wird die antragstellende Person anhand standardisierter Ausbildungssituationen geprüft. In der Prüfung hat die antragstellende Person unter simulierten Bedingungen einer zahnärztlichen Praxis folgende oder vergleichbare zahnärztliche Leistungen zu erbringen:
 
-1. im Fach Zahnärztliche Prothetik: a)Präparation und Abformung eines Zahnes für mindestens eine Verblendkrone und temporäre Versorgung des präparierten Zahnes,b)Präparation und Abformung eines Zahnes für mindestens eine Teilkrone,c)einfache zahntechnische Arbeit, zum Beispiel Erstellen von Modellen nach Abformung; Präparation und Abformung eines Zahnes für mindestens eine Verblendkrone und temporäre Versorgung des präparierten Zahnes, Präparation und Abformung eines Zahnes für mindestens eine Teilkrone, einfache zahntechnische Arbeit, zum Beispiel Erstellen von Modellen nach Abformung;
+1. im Fach Zahnärztliche Prothetik:
 
-2. in den Fächern Oralchirurgie und Mund-, Kiefer- und Gesichtschirurgie: a)Auswahl des sachgerechten Instrumentariums nach Vorgabe einer Behandlungssituation undb)richtiger Einsatz der Instrumente; Auswahl des sachgerechten Instrumentariums nach Vorgabe einer Behandlungssituation und richtiger Einsatz der Instrumente;
+a) Präparation und Abformung eines Zahnes für mindestens eine Verblendkrone und temporäre Versorgung des präparierten Zahnes,
 
-3. in der Fächergruppe Zahnerhaltung: a)Präparation mindestens einer großen, dreiflächigen Kavität im Seitenzahngebiet und Füllung mit einem plastischen Material,b)Präparation und Legen mindestens einer Kompositfüllung approximal im Frontzahngebiet,c)endodontische Behandlung eines natürlichen Zahnes zusammen mit den üblichen Maßnahmen wie Trepanation, Wurzelkanalaufbereitung und Wurzelkanalfüllung,d)Auswahl des sachgerechten parodontalen Instrumentariums nach Vorgabe einer Behandlungssituation unde)richtiger Einsatz der parodontalen Instrumente. Präparation mindestens einer großen, dreiflächigen Kavität im Seitenzahngebiet und Füllung mit einem plastischen Material, Präparation und Legen mindestens einer Kompositfüllung approximal im Frontzahngebiet, endodontische Behandlung eines natürlichen Zahnes zusammen mit den üblichen Maßnahmen wie Trepanation, Wurzelkanalaufbereitung und Wurzelkanalfüllung, Auswahl des sachgerechten parodontalen Instrumentariums nach Vorgabe einer Behandlungssituation und richtiger Einsatz der parodontalen Instrumente.
+b) Präparation und Abformung eines Zahnes für mindestens eine Teilkrone,
+
+c) einfache zahntechnische Arbeit, zum Beispiel Erstellen von Modellen nach Abformung;
+
+2. in den Fächern Oralchirurgie und Mund-, Kiefer- und Gesichtschirurgie:
+
+a) Auswahl des sachgerechten Instrumentariums nach Vorgabe einer Behandlungssituation und
+
+b) richtiger Einsatz der Instrumente;
+
+3. in der Fächergruppe Zahnerhaltung:
+
+a) Präparation mindestens einer großen, dreiflächigen Kavität im Seitenzahngebiet und Füllung mit einem plastischen Material,
+
+b) Präparation und Legen mindestens einer Kompositfüllung approximal im Frontzahngebiet,
+
+c) endodontische Behandlung eines natürlichen Zahnes zusammen mit den üblichen Maßnahmen wie Trepanation, Wurzelkanalaufbereitung und Wurzelkanalfüllung,
+
+d) Auswahl des sachgerechten parodontalen Instrumentariums nach Vorgabe einer Behandlungssituation und
+
+e) richtiger Einsatz der parodontalen Instrumente.
 
 (2) Der praktische Abschnitt dauert
 
@@ -1328,7 +1573,7 @@ Im schriftlichen Abschnitt der Kenntnisprüfung hat die antragstellende Person u
 
 (1) Der mündliche Abschnitt und der praktische Abschnitt der Kenntnisprüfung werden vor einer Prüfungskommission abgelegt. Die Prüfungskommission bewertet das Ergebnis des schriftlichen Abschnitts der Kenntnisprüfung.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestellt die Prüfungskommission. Sie kann diese Aufgabe der Zahnärztekammer des jeweiligen Landes übertragen.
+(2) Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestellt die Prüfungskommission. Sie kann diese Aufgabe der Zahnärztekammer des jeweiligen Landes übertragen.
 
 (3) Die Prüfungskommission besteht aus der vorsitzenden Person und zwei weiteren Mitgliedern. Für die vorsitzende Person und die weiteren Mitglieder ist jeweils eine stellvertretende Person zu bestellen. Als vorsitzende Person, weitere Mitglieder und als deren stellvertretende Personen werden Hochschullehrer oder Hochschullehrerinnen oder andere Lehrkräfte der Fächer bestellt, die Gegenstand der Prüfung sind. Als vorsitzende Person, als weitere Mitglieder und als deren stellvertretende Personen können auch dem Lehrkörper einer Universität nicht angehörende approbierte Zahnärzte und Zahnärztinnen bestellt werden.
 
@@ -1356,15 +1601,17 @@ Im schriftlichen Abschnitt der Kenntnisprüfung hat die antragstellende Person u
 
 5. schwere Unregelmäßigkeiten, sofern diese vorgekommen sind.
 
+Wenn eine schriftliche Behandlungsplanung zu erstellen war, ist diese der Niederschrift beizufügen.
+
 (3) Wurde die Kenntnisprüfung nicht bestanden, vermerkt die Prüfungskommission in der Niederschrift, ob und unter welchen Auflagen eine zahnärztliche Tätigkeit ohne Gefährdung der öffentlichen Gesundheit, insbesondere der gesundheitlichen Belange von Patienten und Patientinnen, möglich ist.
 
 (4) Die Niederschrift ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen.
 
-(5) Die der Prüfungskommission vorsitzende Person leitet die Niederschrift der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde zu.
+(5) Die der Prüfungskommission vorsitzende Person leitet die Niederschrift der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde zu.
 
 ### § 113 — Anwesenheit weiterer Personen
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zum mündlichen Abschnitt und zum praktischen Abschnitt der Kenntnisprüfung beobachtende Personen entsenden.
+Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann zum mündlichen Abschnitt und zum praktischen Abschnitt der Kenntnisprüfung beobachtende Personen entsenden.
 
 ### § 114 — Bestehen
 
@@ -1374,7 +1621,7 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 ### § 115 — Ordnungsverstöße, Täuschungsversuche
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann einen Abschnitt der Kenntnisprüfung für nicht bestanden erklären, wenn die antragstellende Person
+Die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde kann einen Abschnitt der Kenntnisprüfung für nicht bestanden erklären, wenn die antragstellende Person
 
 1. diesen Abschnitt in erheblichem Maße gestört hat oder
 
@@ -1382,9 +1629,9 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 ### § 116 — Rücktritt von der Prüfung
 
-(1) Tritt eine antragstellende Person nach ihrer Zulassung von einzelnen Abschnitten der Kenntnisprüfung oder von der gesamten Kenntnisprüfung zurück, so hat sie die Gründe für ihren Rücktritt unverzüglich der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
+(1) Tritt eine antragstellende Person nach ihrer Zulassung von einzelnen Abschnitten der Kenntnisprüfung oder von der gesamten Kenntnisprüfung zurück, so hat sie die Gründe für ihren Rücktritt unverzüglich der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
 
-(2) Genehmigt die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde den Rücktritt, so gilt der jeweilige Abschnitt der Kenntnisprüfung oder die gesamte Kenntnisprüfung als nicht unternommen. Die Genehmigung ist nur zu erteilen, wenn ein wichtiger Grund vorliegt. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
+(2) Genehmigt die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde den Rücktritt, so gilt der jeweilige Abschnitt der Kenntnisprüfung oder die gesamte Kenntnisprüfung als nicht unternommen. Die Genehmigung ist nur zu erteilen, wenn ein wichtiger Grund vorliegt. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
 
 (3) Wird die Genehmigung für den Rücktritt nicht erteilt oder unterlässt es die antragstellende Person, die Gründe für ihren Rücktritt unverzüglich mitzuteilen, so gilt der jeweilige Abschnitt der Kenntnisprüfung oder die gesamte Kenntnisprüfung als nicht bestanden.
 
@@ -1398,93 +1645,107 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 3. die Behandlungsplanung im schriftlichen Abschnitt nicht oder nicht rechtzeitig abgibt.
 
-(2) Liegt ein wichtiger Grund für das Verhalten der antragstellenden Person vor, so gilt der Abschnitt als nicht unternommen. Die antragstellende Person hat die Gründe für ihr Verhalten unverzüglich der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
+(2) Liegt ein wichtiger Grund für das Verhalten der antragstellenden Person vor, so gilt der Abschnitt als nicht unternommen. Die antragstellende Person hat die Gründe für ihr Verhalten unverzüglich der nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde mitzuteilen.
 
-(3) Die Entscheidung darüber, ob ein wichtiger Grund vorliegt, trifft die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
+(3) Die Entscheidung darüber, ob ein wichtiger Grund vorliegt, trifft die nach § 16 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde. Die zuständige Behörde kann verlangen, dass ihr die antragstellende Person bei Krankheit eine ärztliche Bescheinigung vorlegt. Die zuständige Behörde kann auch einen Arzt oder eine Ärztin benennen, von dem oder der die antragstellende Person die ärztliche Bescheinigung vorzulegen hat.
 
 ### § 118 — Wiederholung
 
 Jeder nicht bestandene Abschnitt der Kenntnisprüfung kann jeweils zweimal wiederholt werden.
 
+### § 118a — Mitteilungspflichten bei Nichtbestehen der Kenntnisprüfung
+
+(1) Die nach Landesrecht zuständigen Stellen unterrichten die nach Landesrecht zuständigen Stellen der anderen Länder, wenn die Kenntnisprüfung von einer antragstellenden Person nach zweimaliger Wiederholung nicht bestanden worden ist.
+
+(2) Die nach Landesrecht zuständigen Stellen unterrichten die antragstellenden Personen über jede Mitteilung nach Absatz 1.
+
+(3) Die Mitteilungen nach den Absätzen 1 und 2 können schriftlich oder elektronisch erfolgen.
+
 ## Unterabschnitt 1: Erlaubnis nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde
 
 ### § 119 — Antrag auf erstmalige Erteilung der Erlaubnis
 
-Der Antrag auf erstmalige Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
+Der Antrag auf erstmalige Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten. Der Antrag kann schriftlich oder elektronisch gestellt werden.
+
+### § 119a — Allgemeine Vorgaben für die einzureichenden Unterlagen
+
+Für die nach diesem Abschnitt einzureichenden Unterlagen findet § 83a entsprechende Anwendung.
 
 ### § 120 — Antragsunterlagen
 
-(1) Beantragt die antragstellende Person erstmals die Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde, hat sie dem Antrag folgende Unterlagen beizufügen:
+(1) Beantragt die antragstellende Person erstmals die Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde, hat sie dem Antrag folgende Unterlagen beizufügen:
 
-1. einen Identitätsnachweis im Original oder in beglaubigter Kopie,
+1. einen Identitätsnachweis,
 
-2. eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten,
+2. einen Lebenslauf, der eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten enthält,
 
-3. eine amtlich beglaubigte Kopie der Bescheinigung über eine abgeschlossene zahnärztliche Ausbildung,
+3. eine Bescheinigung über eine abgeschlossene zahnärztliche Ausbildung,
 
-4. gegebenenfalls eine amtlich beglaubigte Kopie der Bescheinigung über die erworbene Berufserfahrung,
+4. gegebenenfalls eine Bescheinigung über die erworbene Berufserfahrung,
 
 5. eine Erklärung, wo und in welcher Weise sie die Zahnheilkunde im Geltungsbereich dieser Verordnung ausüben will,
 
-6. sofern vorhanden, den Bescheid über die Feststellung der wesentlichen Unterschiede nach § 2 Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde,
+6. sofern vorhanden, den Bescheid über die Feststellung der wesentlichen Unterschiede nach § 87,
 
-7. sofern vorhanden, die nach § 112 Absatz 2 anzufertigende Niederschrift über die Kenntnisprüfung nach § 2 Absatz 3 Satz 3 des Gesetzes über die Ausübung der Zahnheilkunde und
+7. sofern vorhanden, die nach § 112 Absatz 2 anzufertigende Niederschrift über die Kenntnisprüfung, und,
 
-8. sofern vorhanden, Nachweise über die Kenntnisse der deutschen Sprache, die der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde eine Beurteilung darüber erlauben, in welchem Umfang die antragstellende Person über die zur Ausübung des zahnärztlichen Berufs erforderlichen Sprachkenntnisse verfügt.
+8. sofern vorhanden, Nachweise, die der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde eine Beurteilung darüber erlauben, in welchem Umfang die antragstellende Person über die zur Ausübung des zahnärztlichen Berufs erforderlichen Kenntnisse der deutschen Sprache verfügt.
 
-(2) Dem Antrag sind ferner beizufügen:
+(2) Dem Antrag ist ferner ein Nachweis über das Vorliegen der Voraussetzung nach § 2 Absatz 1 Satz 1 Nummer 2 des Gesetzes über die Ausübung der Zahnheilkunde beizufügen durch:
 
-1. ein amtliches inländisches Führungszeugnis oder,
+1. ein Führungszeugnis und
 
-2. wenn die antragstellende Person den Antrag vom Ausland aus stellt, Unterlagen, die von den zuständigen Behörden des Herkunftsstaats ausgestellt wurden und belegen, dass die antragstellende Person sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt.
+2. Unterlagen, die von den zuständigen Behörden des Staats, in dem die Berufsqualifikation erworben worden ist, ausgestellt wurden.
 
-(3) Weiterhin beizufügen ist dem Antrag eine im Geltungsbereich dieser Verordnung ausgestellte ärztliche Bescheinigung, aus der hervorgeht, dass die antragstellende Person nicht in gesundheitlicher Hinsicht zur Ausübung des zahnärztlichen Berufs ungeeignet ist. Wenn sich der Wohnsitz der antragstellenden Person nicht im Geltungsbereich dieser Verordnung befindet, kann statt einer ärztlichen Bescheinigung nach Satz 1 der Nachweis beigefügt werden, der im Herkunftsstaat bei Aufnahme des zahnärztlichen Berufs als Nachweis über die körperliche und geistige Gesundheit der antragstellenden Person gefordert wird. Wenn der Herkunftsstaat keinen derartigen Nachweis fordert, kann eine von einer zuständigen Behörde des Herkunftsstaats ausgestellte andere Bescheinigung über die körperliche und geistige Gesundheit der antragstellenden Person beigefügt werden.
+Wenn in dem Staat, in dem die Berufsqualifikation erworben worden ist, der antragstellenden Person keine Unterlagen im Sinne von Satz 1 Nummer 2 ausgestellt werden, ist dem Antrag eine eidesstattliche Erklärung der antragstellenden Person darüber beizufügen, dass sie sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt. Die eidesstattliche Erklärung kann im Geltungsbereich dieser Verordnung oder in dem Staat, in dem die Berufsqualifikation erworben worden ist, von der antragstellenden Person abgegeben werden. Wenn der Staat, in dem die Berufsqualifikation erworben worden ist, keine eidesstattlichen Erklärungen ausstellt, ist dem Antrag statt einer eidesstattlichen Erklärung eine feierliche Erklärung desselben Inhalts beizufügen, die die antragstellende Person in dem Staat, in dem die Berufsqualifikation erworben worden ist, vor einer zuständigen Justiz- oder Verwaltungsbehörde oder gegebenenfalls vor einem Notar oder einer entsprechend bevollmächtigten Berufsorganisation abgegeben hat, die eine diese feierliche Erklärung bestätigende Bescheinigung ausstellt.
 
-(4) Die in den Absätzen 2 und 3 genannten Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde nicht älter als drei Monate sein.
+(3) Weiterhin beizufügen ist dem Antrag eine im Geltungsbereich dieser Verordnung ausgestellte ärztliche Bescheinigung, aus der hervorgeht, dass die antragstellende Person nicht in gesundheitlicher Hinsicht zur Ausübung des zahnärztlichen Berufs ungeeignet ist. Wenn sich der Wohnsitz der antragstellenden Person nicht im Geltungsbereich dieser Verordnung befindet, kann statt einer ärztlichen Bescheinigung nach Satz 1 der Nachweis beigefügt werden, der in dem Staat, in dem die Berufsqualifikation erworben worden ist, bei Aufnahme des zahnärztlichen Berufs als Nachweis über die körperliche und geistige Gesundheit der antragstellenden Person gefordert wird. Wenn der Staat, in dem die Berufsqualifikation erworben worden ist, keinen derartigen Nachweis fordert, kann eine von einer zuständigen Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, ausgestellte andere Bescheinigung über die körperliche und geistige Gesundheit der antragstellenden Person beigefügt werden.
 
-(5) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Authentizität der in dem jeweiligen Herkunftsstaat ausgestellten Unterlagen, kann sie von der zuständigen Behörde des Herkunftsstaats eine Bestätigung der Authentizität verlangen.
+(4) Die in den Absätzen 2 und 3 genannten Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde jeweils nicht älter als drei Monate sein.
 
-(6) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staates, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
+(5) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Echtheit der von dem jeweiligen Staat ausgestellten Unterlagen, kann sie von der zuständigen Behörde des ausstellenden Staats eine Bestätigung der Echtheit verlangen.
+
+(6) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staats, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
 
 ### § 121 — Bestätigung des Antragseingangs
 
-(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrages auf erstmalige Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
+(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrages auf erstmalige Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
 
-(2) Ist zur Beurteilung der Frage, ob die von der antragstellenden Person nach § 120 Absatz 1 Nummer 3 vorgelegten Unterlagen den Abschluss der Ausbildung im Herkunftsstaat belegen, eine Auskunft von der Zentralstelle für ausländisches Bildungswesen erforderlich, so teilt die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde dies der antragstellenden Person mit.
+(2) Ist zur Beurteilung der Frage, ob die von der antragstellenden Person nach § 120 Absatz 1 Nummer 3 vorgelegten Unterlagen den Abschluss der Ausbildung im Staat, in dem die Berufsqualifikation erworben worden ist, belegen, eine Auskunft von der Zentralstelle für ausländisches Bildungswesen erforderlich, so teilt die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde dies der antragstellenden Person mit.
 
 > (+++ § 121 Abs. 1: Zur Geltung vgl. § 123 Abs. 4 +++)
 
 ### § 122 — Entscheidung über den Antrag
 
-(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf erstmalige Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde kurzfristig, spätestens drei Monate nach Eingang der nach § 120 Absatz 1 bis 3 von der antragstellenden Person vorzulegenden Unterlagen. In den Fällen des § 121 Absatz 2 ist der Ablauf der Frist nach Satz 1 solange gehemmt, bis der zuständigen Behörde die Antwort auf ihre Anfrage vorliegt. Der Ablauf der Frist nach Satz 1 ist auch solange gehemmt, bis der zuständigen Behörde eine Bestätigung nach § 120 Absatz 5 oder Absatz 6 durch die zuständige Behörde des Herkunftsstaats der antragstellenden Person oder des anderen Staates vorliegt, sofern eine solche Bestätigung verlangt wurde.
+(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf erstmalige Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde kurzfristig, spätestens drei Monate nach Eingang der nach § 120 Absatz 1 bis 3 von der antragstellenden Person vorzulegenden Unterlagen. In den Fällen des § 121 Absatz 2 ist der Ablauf der Frist nach Satz 1 solange gehemmt, bis der zuständigen Behörde die Antwort auf ihre Anfrage vorliegt. Der Ablauf der Frist nach Satz 1 ist auch solange gehemmt, bis der zuständigen Behörde eine Bestätigung nach § 120 Absatz 5 oder 6 durch die zuständige Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, oder des anderen Staats vorliegt, sofern eine solche Bestätigung verlangt wurde.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat bei der Entscheidung über die erstmalige Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde den Ausbildungsstand der antragstellenden Person einschließlich der nachgewiesenen einschlägigen Berufserfahrung zu berücksichtigen. Sie prüft auf der Grundlage dieses Ausbildungsstandes die fachliche Eignung der antragstellenden Person für die beabsichtigte Ausübung der Zahnheilkunde. Hat die antragstellende Person bereits einen Antrag auf Erteilung der Approbation gestellt, berücksichtigt die zuständige Behörde die Feststellungen des Bescheides nach § 2 Absatz 2 Satz 8 des Gesetzes über die Ausübung der Zahnheilkunde und, sofern vorhanden, die Niederschrift über die Kenntnisprüfung nach § 112 Absatz 2. Ein bereits begonnenes oder noch nicht nach § 2 Absatz 3 des Gesetzes über die Ausübung der Zahnheilkunde mit einer Anerkennung abgeschlossenes Approbationsverfahren steht der Erteilung der Erlaubnis nicht entgegen.
+(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat bei der Entscheidung über die erstmalige Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde den Ausbildungsstand der antragstellenden Person einschließlich der nachgewiesenen einschlägigen Berufserfahrung zu berücksichtigen. Sie prüft auf der Grundlage dieses Ausbildungsstandes die fachliche Eignung der antragstellenden Person für die beabsichtigte Ausübung der Zahnheilkunde. Hat die antragstellende Person bereits einen Antrag auf Erteilung der Approbation gestellt, berücksichtigt die zuständige Behörde soweit vorhanden die Feststellungen des Bescheides nach § 87 und, sofern vorhanden, die Niederschrift über die Kenntnisprüfung nach § 112 Absatz 2. Ein bereits begonnenes oder noch nicht nach § 12b des Gesetzes über die Ausübung der Zahnheilkunde mit einer Anerkennung abgeschlossenes Approbationsverfahren steht der Erteilung der Erlaubnis nicht entgegen.
 
-(3) Die zuständige Behörde versieht die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde mit den Einschränkungen und Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie den Ausbildungsstand der antragstellenden Person einschließlich der nachgewiesenen einschlägigen Berufserfahrung, ihre Kenntnisse der deutschen Sprache und ihre gesundheitliche Eignung.
+(3) Die zuständige Behörde versieht die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde mit den Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie den Ausbildungsstand der antragstellenden Person einschließlich der nachgewiesenen einschlägigen Berufserfahrung, ihre Kenntnisse der deutschen Sprache und ihre gesundheitliche Eignung.
 
-(4) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde ist zu versagen, wenn
+(4) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde ist zu versagen, wenn
 
-1. eine Gefährdung der öffentlichen Gesundheit durch Einschränkungen und Nebenbestimmungen nicht ausgeschlossen werden kann oder
+1. eine Gefährdung der öffentlichen Gesundheit durch Nebenbestimmungen nicht ausgeschlossen werden kann oder
 
 2. die antragstellende Person sich eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt.
 
-(5) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde kann auf weniger als zwei Jahre befristet werden, wenn im Einzelfall die Einschränkungen und Nebenbestimmungen, mit denen die Erlaubnis versehen ist, oder die von der antragstellenden Person beabsichtigte Berufstätigkeit dies erfordern.
+(5) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde kann auf weniger als zwei Jahre befristet werden, wenn im Einzelfall die Nebenbestimmungen, mit denen die Erlaubnis versehen ist, oder die von der antragstellenden Person beabsichtigte Berufstätigkeit dies erfordern.
 
-(6) Wenn die Geltung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde auf ein Land beschränkt wird, die Tätigkeit aber einen Einsatz in mehr als einem Land erfordert, hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde die Erlaubnis mit dem Hinweis zu versehen, in welchen anderen Ländern die Erlaubnis gilt.
+(6) Wenn die Geltung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde auf ein Land beschränkt wird, die Tätigkeit aber einen Einsatz in mehr als einem Land erfordert, hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde die Erlaubnis mit dem Hinweis zu versehen, in welchen anderen Ländern die Erlaubnis gilt.
 
-(7) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 23 ausgestellt.
+(7) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 23 ausgestellt.
 
 > (+++ § 122 Abs. 3 bis 7: Zur Geltung vgl. § 123 Abs. 6 +++)
 
 ### § 123 — Verlängerung der Erlaubnis
 
-(1) Der Antrag auf Verlängerung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
+(1) Der Antrag auf Verlängerung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1 des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
 
 (2) Dem Antrag sind folgende Unterlagen beizufügen:
 
 1. die zuletzt erteilte Erlaubnis, falls diese von einer anderen Behörde ausgestellt wurde,
 
-2. ein amtliches inländisches Führungszeugnis und
+2. ein Führungszeugnis und
 
 3. eine im Geltungsbereich dieser Verordnung ausgestellte ärztliche Bescheinigung, aus der hervorgeht, dass die antragstellende Person nicht in gesundheitlicher Hinsicht zur Ausübung des zahnärztlichen Berufs ungeeignet ist.
 
@@ -1500,79 +1761,81 @@ Der Antrag auf erstmalige Erteilung einer Erlaubnis zur vorübergehenden Ausübu
 
 ### § 124 — Antrag auf erstmalige Erteilung der Erlaubnis
 
-Der Antrag auf erstmalige Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
+Der Antrag auf erstmalige Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten. Der Antrag kann schriftlich oder elektronisch gestellt werden.
 
 ### § 125 — Antragsunterlagen
 
-(1) Beantragt die antragstellende Person erstmals die Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde, hat sie dem Antrag folgende Unterlagen beizufügen:
+(1) Beantragt die antragstellende Person erstmals die Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde, hat sie dem Antrag folgende Unterlagen beizufügen:
 
-1. die Unterlagen, die in § 2 Absatz 6 Satz 1 Nummer 1, 1a, 2 und 3 bis 7 des Gesetzes über die Ausübung der Zahnheilkunde genannt sind, und
+1. die Unterlagen, die in § 120 Absatz 1 Nummer 1 bis 4 und 6 bis 8 und Absatz 2 und 3 genannt sind, und
 
 2. eine Erklärung, wo und in welcher Weise sie die Zahnheilkunde im Geltungsbereich dieser Verordnung ausüben will und inwiefern sich hieraus ein besonderes Interesse an der Erteilung der Erlaubnis ergibt.
 
-(2) Die nach Absatz 1 Nummer 1 in Verbindung mit § 2 Absatz 6 Satz 1 Nummer 3 und 4 des Gesetzes über die Ausübung der Zahnheilkunde beizufügenden Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde nicht älter als drei Monate sein.
+(2) Die nach Absatz 1 Nummer 1 in Verbindung mit § 120 Absatz 2 und 3 beizufügenden Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde jeweils nicht älter als drei Monate sein.
 
 (3) Ein besonderes Interesse im Sinne des § 13 Absatz 1a Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde liegt insbesondere vor, wenn die antragstellende Person
 
-1. die Voraussetzungen nach § 2 Absatz 1 oder Absatz 2 des Gesetzes über die Ausübung der Zahnheilkunde erfüllt, aber nicht nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde als Dienstleistungserbringer oder als Dienstleistungserbringerin vorübergehend und gelegentlich den zahnärztlichen Beruf im Geltungsbereich dieser Verordnung ausüben kann, oder
+1. die Voraussetzungen nach § 2 Absatz 1 Satz 1 in Verbindung mit § 12a des Gesetzes über die Ausübung der Zahnheilkunde erfüllt, aber nicht nach § 13b des Gesetzes über die Ausübung der Zahnheilkunde als Dienstleistungserbringer oder als Dienstleistungserbringerin vorübergehend und gelegentlich den zahnärztlichen Beruf im Geltungsbereich dieser Verordnung ausüben kann, oder
 
 2. die nach Absatz 1 Nummer 2 angestrebte zahnärztliche Tätigkeit ausüben kann, obwohl sie die Voraussetzungen nach § 2 Absatz 1 Satz 1 Nummer 3 oder Nummer 5 des Gesetzes über die Ausübung der Zahnheilkunde nicht erfüllt.
 
-(4) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Authentizität der in dem jeweiligen Herkunftsstaat ausgestellten Unterlagen, kann sie von der zuständigen Behörde des Herkunftsstaats folgende Bestätigungen verlangen:
+(4) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Echtheit der in dem jeweiligen Herkunftsstaat ausgestellten Unterlagen, kann sie von der zuständigen Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, folgende Bestätigungen verlangen:
 
-1. eine Bestätigung der Authentizität sowie
+1. eine Bestätigung der Echtheit sowie
 
 2. eine Bestätigung darüber, dass die antragstellende Person die Mindestanforderungen der Ausbildung nach Artikel 34 der Richtlinie 2005/36/EG erfüllt.
 
-(5) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staates, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
+(5) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staats, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
 
 ### § 126 — Bestätigung des Antragseingangs
 
-(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrages auf erstmalige Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
+(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrages auf erstmalige Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
 
-(2) Ist zur Beurteilung der Frage, ob die von der antragstellenden Person nach § 125 Absatz 1 Nummer 1 in Verbindung mit § 2 Absatz 6 Satz 1 Nummer 2 des Gesetzes über die Ausübung der Zahnheilkunde vorgelegten Unterlagen den Abschluss der Ausbildung im Herkunftsstaat belegen, eine Auskunft von der Zentralstelle für ausländisches Bildungswesen erforderlich, so teilt die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde dies der antragstellenden Person mit.
+(2) Ist zur Beurteilung der Frage, ob die von der antragstellenden Person nach § 125 Absatz 1 Nummer 1 in Verbindung mit § 120 Absatz 1 Nummer 3 und 4 vorgelegten Unterlagen den Abschluss der Ausbildung in dem Staat, in dem die Berufsqualifikation erworben worden ist, belegen, eine Auskunft von der Zentralstelle für ausländisches Bildungswesen erforderlich, so teilt die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde dies der antragstellenden Person mit.
 
 > (+++ § 126 Abs. 1: Zur Geltung vgl. § 128 Abs. 4 +++)
 
 ### § 127 — Entscheidung über den Antrag
 
-(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf erstmalige Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde kurzfristig, spätestens drei Monate nach Eingang der nach § 125 Absatz 1 von der antragstellenden Person vorzulegenden Unterlagen. In den Fällen des § 126 Absatz 2 ist der Ablauf der Frist nach Satz 1 solange gehemmt, bis der zuständigen Behörde die Antwort auf ihre Anfrage vorliegt. Der Ablauf der Frist nach Satz 1 ist auch solange gehemmt, bis der zuständigen Behörde eine Bestätigung nach § 125 Absatz 4 oder Absatz 5 durch die zuständige Behörde des Herkunftsstaats der antragstellenden Person oder des anderen Staates vorliegt, sofern eine solche Bestätigung verlangt wurde.
+(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf erstmalige Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde kurzfristig, spätestens drei Monate nach Eingang der nach § 125 Absatz 1 von der antragstellenden Person vorzulegenden Unterlagen. In den Fällen des § 126 Absatz 2 ist der Ablauf der Frist nach Satz 1 solange gehemmt, bis der zuständigen Behörde die Antwort auf ihre Anfrage vorliegt. Der Ablauf der Frist nach Satz 1 ist auch solange gehemmt, bis der zuständigen Behörde eine Bestätigung nach § 125 Absatz 4 oder 5 durch die zuständige Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, oder des anderen Staats vorliegt, sofern eine solche Bestätigung verlangt wurde.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat bei der Entscheidung über die erstmalige Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde den Ausbildungsstand der antragstellenden Person einschließlich der nachgewiesenen einschlägigen Berufserfahrung zu berücksichtigen, wenn die antragstellende Person nicht die folgenden Voraussetzungen erfüllt:
+(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat bei der Entscheidung über die erstmalige Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde den Ausbildungsstand der antragstellenden Person einschließlich der nachgewiesenen einschlägigen Berufserfahrung zu berücksichtigen, wenn die antragstellende Person nicht die folgenden Voraussetzungen erfüllt:
 
 1. die Voraussetzung des § 2 Absatz 1 Satz 1 Nummer 4 des Gesetzes über die Ausübung der Zahnheilkunde,
 
-2. die Voraussetzungen des § 2 Absatz 1 Satz 2, 3 oder Satz 6 des Gesetzes über die Ausübung der Zahnheilkunde und
+2. die Voraussetzungen des § 12a Absatz 1 oder 2 des Gesetzes über die Ausübung der Zahnheilkunde und
 
 3. die Voraussetzung des § 20a des Gesetzes über die Ausübung der Zahnheilkunde.
 
-(3) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde versieht die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde mit den Einschränkungen und Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie die Kenntnisse der deutschen Sprache der antragstellenden Person, ihre gesundheitliche Eignung und im Fall des Absatzes 2 ihren Ausbildungsstand einschließlich der nachgewiesenen einschlägigen Berufserfahrung.
+Die zuständige Behörde prüft auf der Grundlage dieses Ausbildungsstandes die fachliche Eignung der antragstellenden Person für die beabsichtigte Ausübung der Zahnheilkunde.
 
-(4) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde ist zu versagen, wenn
+(3) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde versieht die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde mit den Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie die Kenntnisse der deutschen Sprache der antragstellenden Person, ihre gesundheitliche Eignung und im Fall des Absatzes 2 ihren Ausbildungsstand einschließlich der nachgewiesenen einschlägigen Berufserfahrung.
 
-1. eine Gefährdung der öffentlichen Gesundheit durch Einschränkungen und Nebenbestimmungen nicht ausgeschlossen werden kann oder
+(4) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde ist zu versagen, wenn
+
+1. eine Gefährdung der öffentlichen Gesundheit durch Nebenbestimmungen nicht ausgeschlossen werden kann oder
 
 2. die antragstellende Person sich eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt.
 
-(5) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde kann auf weniger als zwei Jahre befristet werden, wenn im Einzelfall die Einschränkungen und Nebenbestimmungen, mit denen die Erlaubnis versehen ist, oder die von der antragstellenden Person beabsichtigte Berufstätigkeit dies erfordern.
+(5) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde kann auf weniger als zwei Jahre befristet werden, wenn im Einzelfall die Nebenbestimmungen, mit denen die Erlaubnis versehen ist, oder die von der antragstellenden Person beabsichtigte Berufstätigkeit dies erfordern.
 
-(6) Wenn die Geltung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde auf ein Land beschränkt wird, die Tätigkeit aber einen Einsatz in mehr als einem Land erfordert, hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde die Erlaubnis mit dem Hinweis zu versehen, in welchen anderen Ländern die Erlaubnis gilt.
+(6) Wenn die Geltung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde auf ein Land beschränkt wird, die Tätigkeit aber einen Einsatz in mehr als einem Land erfordert, hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde die Erlaubnis mit dem Hinweis zu versehen, in welchen anderen Ländern die Erlaubnis gilt.
 
-(7) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 24 ausgestellt.
+(7) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 23 ausgestellt.
 
 > (+++ § 127 Abs. 3 bis 7: Zur Geltung vgl. § 128 Abs. 6 +++)
 
 ### § 128 — Verlängerung der Erlaubnis
 
-(1) Der Antrag auf Verlängerung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
+(1) Der Antrag auf Verlängerung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 1a des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
 
 (2) Dem Antrag sind folgende Unterlagen beizufügen:
 
 1. die zuletzt erteilte Erlaubnis, falls diese von einer anderen Behörde ausgestellt wurde, und
 
-2. die Unterlagen, die in § 2 Absatz 6 Satz 1 Nummer 3 und 4 des Gesetzes über die Ausübung der Zahnheilkunde genannt sind.
+2. die Unterlagen, die in § 120 Absatz 2 und 3 genannt sind.
 
-(3) Die nach Absatz 2 Nummer 2 in Verbindung mit § 2 Absatz 6 Satz 1 Nummer 3 und 4 des Gesetzes über die Ausübung der Zahnheilkunde beizufügenden Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde nicht älter als drei Monate sein.
+(3) Die nach § 120 Absatz 2 und 3 beizufügenden Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde nicht älter als drei Monate sein.
 
 (4) Für die Bestätigung des Antragseingangs gilt § 126 Absatz 1 entsprechend.
 
@@ -1580,17 +1843,45 @@ Der Antrag auf erstmalige Erteilung einer Erlaubnis zur vorübergehenden Ausübu
 
 (6) § 127 Absatz 3 bis 7 gilt entsprechend.
 
+## Unterabschnitt 4: Erlaubnis zur partiellen Berufsausübung
+
+### § 128a — Antrag auf Erteilung der Erlaubnis
+
+Der Antrag auf Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 3b des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten. Der Antrag kann schriftlich oder elektronisch gestellt werden.
+
+### § 128b — Antragsunterlagen
+
+(1) Beantragt die antragstellende Person die Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 3b Nummer 1 des Gesetzes über die Ausübung der Zahnheilkunde, hat sie dem Antrag folgende Unterlagen beizufügen:
+
+1. die Unterlagen, die in § 120 Absatz 1 bis 3 genannt sind,
+
+2. einen Nachweis, dass der antragstellenden Person vor dem 1. April 2012 eine Erlaubnis erteilt worden ist, und
+
+3. Unterlagen, die belegen, dass eine zahnärztliche Prüfung oder ein Abschnitt der zahnärztlichen Prüfung nach dieser Verordnung vor der erstmaligen Erteilung einer Erlaubnis nach § 13 des Gesetzes über die Ausübung der Zahnheilkunde endgültig nicht bestanden wurde.
+
+§ 120 Absatz 4 ist entsprechend anzuwenden.
+
+(2) Beantragt die antragstellende Person die Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 3b Nummer 2 des Gesetzes über die Ausübung der Zahnheilkunde, hat sie dem Antrag folgende Unterlagen beizufügen:
+
+1. die Unterlagen, die in § 120 Absatz 1 und 2 genannt sind und
+
+2. Nachweise über die gesundheitliche Eignung, die der zuständigen Behörde eine Beurteilung darüber erlauben, in welchem Umfang die antragstellende Person über die zur Ausübung des zahnärztlichen Berufs erforderliche gesundheitliche Eignung verfügt.
+
+§ 120 Absatz 4 ist entsprechend anzuwenden.
+
+(3) Die zuständige Behörde versieht die Erlaubnis mit den Nebenbestimmungen, die erforderlich sind, um unter Berücksichtigung der besonderen Härte des Falls, der Kenntnisse der deutschen Sprache der antragstellenden Person und ihrer gesundheitlichen Eignung eine Gefährdung der öffentlichen Gesundheit auszuschließen. Die §§ 126 und 127 finden entsprechende Anwendung.
+
 ## Unterabschnitt 3: Erlaubnis nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde
 
 ### § 129 — Antrag auf Erteilung der Erlaubnis
 
-Der Antrag auf Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten.
+Der Antrag auf Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten. Der Antrag kann schriftlich oder elektronisch gestellt werden.
 
 ### § 130 — Antragsunterlagen
 
-(1) Die antragstellende Person hat dem Antrag auf Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde die folgenden Unterlagen beizufügen:
+(1) Die antragstellende Person hat dem Antrag auf Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde die folgenden Unterlagen beizufügen:
 
-1. die Unterlagen, die in § 2 Absatz 6 Satz 1 Nummer 1, 1a, 3, 4, 5 und 7 des Gesetzes über die Ausübung der Zahnheilkunde genannt sind,
+1. die Unterlagen, die in § 120 Absatz 1 Nummer 1, 2, 5 und 8, Absatz 2 und 3 genannt sind,
 
 2. das Zeugnis über den Abschluss des Hochschulstudiums,
 
@@ -1600,39 +1891,87 @@ Der Antrag auf Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahn
 
 5. ein Nachweis der für die Ausübung der zahnärztlichen Tätigkeit erforderlichen Kenntnisse der deutschen Sprache,
 
-6. eine Bescheinigung des Staates, in dem das Hochschulstudium abgeschlossen wurde, dass die antragstellende Person aufgrund der Prüfung, mit der sie das Hochschulstudium abgeschlossen hat, in diesem Staat die Berechtigung zur beschränkten Ausübung des zahnärztlichen Berufs erworben hat und
+6. eine Bescheinigung des Staats, in dem das Hochschulstudium abgeschlossen wurde, dass die antragstellende Person aufgrund der Prüfung, mit der sie das Hochschulstudium abgeschlossen hat, in diesem Staat die Berechtigung zur beschränkten Ausübung des zahnärztlichen Berufs erworben hat und
 
-7. eine Bescheinigung des Staates, in dem das Hochschulstudium abgeschlossen wurde, dass die mit der Erteilung der Erlaubnis zum Abschluss der zahnärztlichen Ausbildung absolvierte zahnärztliche Tätigkeit a)für den Ausbildungsabschluss anerkannt wird oderb)die Durchführung der nach ausländischem Ausbildungsrecht erforderlichen Abschlussprüfung ermöglichen wird. für den Ausbildungsabschluss anerkannt wird oder die Durchführung der nach ausländischem Ausbildungsrecht erforderlichen Abschlussprüfung ermöglichen wird.
+7. eine Bescheinigung des Staats, in dem das Hochschulstudium abgeschlossen wurde, dass die mit der Erteilung der Erlaubnis zum Abschluss der zahnärztlichen Ausbildung absolvierte zahnärztliche Tätigkeit
 
-(2) Die nach Absatz 1 Nummer 1 in Verbindung mit § 2 Absatz 6 Satz 1 Nummer 3 und 4 des Gesetzes über die Ausübung der Zahnheilkunde beizufügenden Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde nicht älter als drei Monate sein.
+a) für den Ausbildungsabschluss anerkannt wird oder
 
-(3) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Authentizität der in dem Staat, in dem das Hochschulstudium abgeschlossen wurde, oder der von dem jeweiligen Herkunftsstaat ausgestellten Unterlagen, kann sie von der zuständigen Behörde des Staates, in dem das Hochschulstudium abgeschlossen wurde, oder von der zuständigen Behörde des Herkunftsstaats folgende Bestätigungen verlangen:
+b) die Durchführung der nach ausländischem Ausbildungsrecht erforderlichen Abschlussprüfung ermöglichen wird.
 
-1. eine Bestätigung der Authentizität sowie
+(2) Die nach Absatz 1 Nummer 1 in Verbindung mit § 120 Absatz 2 und 3 beizufügenden Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde jeweils nicht älter als drei Monate sein.
+
+(3) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Echtheit der in dem Staat, in dem das Hochschulstudium abgeschlossen wurde, oder der von dem jeweiligen Staat, in dem die Berufsqualifikation erworben worden ist, ausgestellten Unterlagen, kann sie von der zuständigen Behörde des Staats, in dem das Hochschulstudium abgeschlossen wurde, oder von der zuständigen Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, folgende Bestätigungen verlangen:
+
+1. eine Bestätigung der Echtheit sowie
 
 2. eine Bestätigung darüber, dass die antragstellende Person die Mindestanforderungen der Ausbildung nach Artikel 34 der Richtlinie 2005/36/EG erfüllt.
 
-(4) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur beschränkten Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staates, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die beschränkte Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
+(4) Hat die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde berechtigte Zweifel an der Berechtigung der antragstellenden Person zur beschränkten Ausübung des zahnärztlichen Berufs, kann sie von der zuständigen Behörde eines anderen Staats, der darüber Erkenntnisse haben könnte, eine Bestätigung verlangen, aus der sich ergibt, dass der antragstellenden Person die beschränkte Ausübung des zahnärztlichen Berufs nicht aufgrund eines schwerwiegenden standeswidrigen Verhaltens oder aufgrund einer Verurteilung wegen strafbarer Handlungen dauerhaft oder vorübergehend untersagt worden ist.
 
 ### § 131 — Bestätigung des Antragseingangs
 
-Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrags auf Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
+Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrags auf Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
 
 ### § 132 — Entscheidung über den Antrag
 
-(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf Erteilung einer Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde kurzfristig, spätestens drei Monate nach Eingang der nach § 130 Absatz 1 von der antragstellenden Person vorzulegenden Unterlagen. Der Ablauf der Frist nach Satz 1 ist solange gehemmt, bis der zuständigen Behörde eine Bestätigung nach § 130 Absatz 3 oder Absatz 4 durch die zuständige Behörde des Staates, in dem das Hochschulstudium abgeschlossen wurde, oder die zuständige Behörde des Herkunftsstaats der antragstellenden Person vorliegt, sofern eine solche Bestätigung verlangt wurde.
+(1) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde entscheidet über den Antrag auf Erteilung einer Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde kurzfristig, spätestens drei Monate nach Eingang der nach § 130 Absatz 1 von der antragstellenden Person vorzulegenden Unterlagen. Der Ablauf der Frist nach Satz 1 ist solange gehemmt, bis der zuständigen Behörde eine Bestätigung nach § 130 Absatz 3 oder Absatz 4 durch die zuständige Behörde des Staates, in dem das Hochschulstudium abgeschlossen wurde, oder durch die zuständige Behörde des Staats, in dem die Berufsqualifikation erworben worden ist, vorliegt, sofern eine solche Bestätigung verlangt wurde.
 
-(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat bei der Entscheidung über die Erteilung der Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde den Ausbildungsstand der antragstellenden Person zu berücksichtigen. Sie prüft auf der Grundlage dieses Ausbildungsstandes die fachliche Eignung der antragstellenden Person für die beabsichtigte Ausübung der Zahnheilkunde.
+(2) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde hat bei der Entscheidung über die Erteilung der Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde den Ausbildungsstand der antragstellenden Person zu berücksichtigen. Sie prüft auf der Grundlage dieses Ausbildungsstandes die fachliche Eignung der antragstellenden Person für die beabsichtigte Ausübung der Zahnheilkunde.
 
-(3) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde versieht die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde mit den Einschränkungen und Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie den Ausbildungsstand der antragstellenden Person, ihre Kenntnisse der deutschen Sprache und ihre gesundheitliche Eignung.
+(3) Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde versieht die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde mit den Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie den Ausbildungsstand der antragstellenden Person, ihre Kenntnisse der deutschen Sprache und ihre gesundheitliche Eignung.
 
-(4) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde ist zu versagen, wenn
+(4) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde ist zu versagen, wenn
 
-1. eine Gefährdung der öffentlichen Gesundheit durch Einschränkungen und Nebenbestimmungen nicht ausgeschlossen werden kann,
+1. eine Gefährdung der öffentlichen Gesundheit durch Nebenbestimmungen nicht ausgeschlossen werden kann,
 
 2. die antragstellende Person sich eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt.
 
-(5) Die Erlaubnis zur vorübergehenden Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 25 ausgestellt.
+(5) Die Erlaubnis zur Ausübung der Zahnheilkunde nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 25 ausgestellt.
+
+### § 132a — Antrag auf Erteilung der Erlaubnis
+
+Der Antrag auf Erteilung einer Erlaubnis zur partiellen Berufsausübung nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde ist an die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde zu richten. Der Antrag kann schriftlich oder elektronisch gestellt werden.
+
+### § 132b — Antragsunterlagen
+
+(1) Personen, die die Erlaubnis zur partiellen Berufsausübung nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde beantragen, haben dem Antrag folgende Unterlagen beizufügen:
+
+1. einen Identitätsnachweis,
+
+2. einen Lebenslauf, der eine tabellarische Aufstellung der absolvierten Ausbildungsgänge und der ausgeübten Erwerbstätigkeiten enthält,
+
+3. eine Bescheinigung über eine Berufsqualifikation, aus der sich ergibt, dass die Berufsqualifikation erforderlich ist für die Ausübung einer beruflichen Tätigkeit in einem anderen Mitgliedstaat, in einem anderen Vertragsstaat oder in einem gleichgestellten Staat, die den zahnärztlichen Tätigkeiten nur partiell entspricht, sowie die Ausbildungsnachweise, die den Erwerb dieser Berufsqualifikation belegen,
+
+4. sofern vorhanden, eine Bescheinigung über die erworbene Berufserfahrung oder Nachweise über Kenntnisse und Fähigkeiten, die durch lebenslanges Lernen erworben worden sind, und
+
+5. Nachweise, die der zuständigen Behörde eine Beurteilung darüber erlauben, in welchem Umfang die antragstellende Person über die zur partiellen Berufsausübung erforderlichen Kenntnisse der deutschen Sprache verfügt.
+
+(2) Dem Antrag ist ferner ein Nachweis über das Vorliegen der Voraussetzung nach § 2 Absatz 1 Satz 1 Nummer 2 des Gesetzes über die Ausübung der Zahnheilkunde beizufügen durch:
+
+1. ein Führungszeugnis und
+
+2. Unterlagen, die von den zuständigen Behörden des Herkunftsstaats ausgestellt wurden.
+
+Wenn im Herkunftsstaat der antragstellenden Person keine Unterlagen im Sinne von Satz 1 Nummer 2 ausgestellt werden, ist dem Antrag eine eidesstattliche Erklärung der antragstellenden Person darüber beizufügen, dass sie sich nicht eines Verhaltens schuldig gemacht hat, aus dem sich ihre Unwürdigkeit oder Unzuverlässigkeit zur Ausübung des zahnärztlichen Berufs ergibt. Die eidesstattliche Erklärung kann im Geltungsbereich dieser Verordnung oder im Herkunftsstaat von der antragstellenden Person abgegeben werden. Wenn der Herkunftsstaat keine eidesstattlichen Erklärungen ausstellt, ist dem Antrag statt einer eidesstattlichen Erklärung eine feierliche Erklärung desselben Inhalts beizufügen, die die antragstellende Person im Herkunftsstaat vor einer zuständigen Justiz- oder Verwaltungsbehörde oder gegebenenfalls vor einem Notar oder einer entsprechend bevollmächtigten Berufsorganisation abgegeben hat, die eine diese feierliche Erklärung bestätigende Bescheinigung ausstellt.
+
+(3) Weiterhin beizufügen ist dem Antrag eine im Geltungsbereich dieser Verordnung ausgestellte ärztliche Bescheinigung, aus der hervorgeht, dass die antragstellende Person nicht in gesundheitlicher Hinsicht zur partiellen Berufsausübung ungeeignet ist. Wenn sich der Wohnsitz der antragstellenden Person nicht im Geltungsbereich dieser Verordnung befindet, kann statt einer ärztlichen Bescheinigung nach Satz 1 der Nachweis beigefügt werden, der im Herkunftsstaat bei Aufnahme des zahnärztlichen Berufs als Nachweis über die körperliche und geistige Gesundheit der antragstellenden Person gefordert wird. Wenn der Herkunftsstaat keinen derartigen Nachweis fordert, kann eine von einer zuständigen Behörde des Herkunftsstaats ausgestellte andere Bescheinigung über die körperliche und geistige Gesundheit der antragstellenden Person beigefügt werden.
+
+(4) Die in den Absätzen 2 und 3 genannten Unterlagen dürfen zum Zeitpunkt ihres Eingangs bei der nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständigen Behörde jeweils nicht älter als drei Monate sein.
+
+(5) Die zuständige Behörde kann von der antragstellenden Person die Vorlage weiterer Unterlagen innerhalb einer angemessenen Frist fordern, soweit dies zur Bewertung der Voraussetzungen nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde erforderlich ist.
+
+### § 132c — Bestätigung des Antragseingangs
+
+Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde zuständige Behörde bestätigt der antragstellenden Person binnen eines Monats nach Eingang des Antrags auf Erteilung einer Erlaubnis zur partiellen Berufsausübung nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde den Antragseingang und den Empfang der Unterlagen und teilt ihr gegebenenfalls mit, welche Unterlagen fehlen.
+
+### § 132d — Entscheidung über den Antrag
+
+(1) Die zuständige Behörde entscheidet kurzfristig über den Antrag, spätestens jedoch drei Monate nach Vorlage der vollständigen Unterlagen durch die antragstellende Person.
+
+(2) Die zuständige Behörde erteilt die Erlaubnis zur partiellen Berufsausübung beschränkt auf die Tätigkeiten und Beschäftigungsstellen, in denen die antragstellende Person eine abgeschlossene Qualifikation im zahnärztlichen Bereich nachgewiesen hat. Sie versieht die Erlaubnis zur partiellen Berufsausübung mit den Nebenbestimmungen, die erforderlich sind, um eine Gefährdung der Patienten oder der öffentlichen Gesundheit auszuschließen. Dabei berücksichtigt sie die Kenntnisse der deutschen Sprache der antragstellenden Person und deren gesundheitliche Eignung.
+
+(3) Die Erlaubnis zur partiellen Berufsausübung nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde wird nach dem Muster der Anlage 26 ausgestellt.
 
 ## Abschnitt 6: Übergangsregelungen
 
@@ -1643,6 +1982,8 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 (2) Die in § 26 Absatz 4 Buchstabe a und § 36 Absatz 1 Buchstabe a der Approbationsordnung für Zahnärzte in der am 30. September 2020 geltenden Fassung genannten Vorlesungen können in digitaler Form durchgeführt werden.
 
 (3) Die in § 26 Absatz 4 Buchstabe b und § 36 Absatz 1 Buchstabe a und b der Approbationsordnung für Zahnärzte in der am 30. September 2020 geltenden Fassung genannten praktischen Übungen und Kurse sowie der Besuch der in § 36 Absatz 1 Buchstabe c der Approbationsordnung für Zahnärzte in der am 30. September 2020 geltenden Fassung genannten Polikliniken und Kliniken können durch digitale Lehrformate begleitet werden.
+
+(4) Die Approbationsordnung für Zahnärzte und Zahnärztinnen in der am 31. Oktober 2026 geltenden Fassung findet weiter Anwendung auf Personen, die bis zum Ablauf des 31. Oktober 2026 einen Antrag auf Erteilung der Approbation als Zahnarzt oder einer Erlaubnis gestellt haben.
 
 ### § 134 — Abweichende Regelungen
 
@@ -1656,7 +1997,7 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 (5) Der Zweite Abschnitt der Zahnärztlichen Prüfung nach § 2 Absatz 2 Nummer 2 kann frühestens ab dem 10. Juli 2022, der Dritte Abschnitt der Zahnärztlichen Prüfung nach § 2 Absatz 2 Nummer 3 frühestens ab dem 10. Juli 2024 durchgeführt werden. Abweichend von Satz 1 wird für Studierende nach Absatz 4, der Zweite Abschnitt der Zahnärztlichen Prüfung nach § 2 Absatz 2 Nummer 2 ab dem 10. Juli 2022, der Dritte Abschnitt der Zahnärztlichen Prüfung nach § 2 Absatz 2 Nummer 3 wird ab dem 10. Juli 2024 durchgeführt.
 
-(6) Ist eine Berechnung der Bestehensgrenze nach § 74 Absatz 1 Satz 2 Nummer 2 noch nicht möglich, weil nicht mehr als 15 Prozent der Studierenden, die an demselben schriftlichen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung teilgenommen haben, an diesem schriftlichen Teil erstmals nach der Mindeststudienzeit frühestens im zehnten Fachsemester teilgenommen haben, so ist der schriftliche Teil des Dritten Abschnitts der Zahnärztlichen Prüfung bestanden, wenn der oder die Studierende mindestens 60 Prozent der gestellten Prüfungsfragen richtig beantwortet hat oder wenn die Zahl der von dem oder der Studierenden richtig beantworteten Prüfungsfragen um nicht mehr als 15 Prozent die durchschnittlichen Prüfungsleistungen aller Studierenden unterschreitet, die an demselben schriftlichen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung teilgenommen haben.
+(6) Ist eine Berechnung der Bestehensgrenze nach § 74 Absatz 1 Satz 2 Nummer 2 noch nicht möglich, weil nicht mehr als 15 Prozent der Studierenden, die an demselben schriftlichen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung teilgenommen haben, an diesem schriftlichen Teil erstmals nach der Mindeststudienzeit im elften Fachsemester teilgenommen haben, so ist der schriftliche Teil des Dritten Abschnitts der Zahnärztlichen Prüfung bestanden, wenn der oder die Studierende mindestens 60 Prozent der gestellten Prüfungsfragen richtig beantwortet hat oder wenn die Zahl der von dem oder der Studierenden richtig beantworteten Prüfungsfragen um nicht mehr als 15 Prozent die durchschnittlichen Prüfungsleistungen aller Studierenden unterschreitet, die an demselben schriftlichen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung teilgenommen haben.
 
 ### § 135 — Übergangsbestimmungen
 
@@ -1666,7 +2007,9 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 (3) Ein Fach oder eine Fächergruppe, das oder die nach §§ 37 Absatz 2, 53 Absatz 2 oder § 70 Absatz 2 der Approbationsordnung für Zahnärzte und Zahnärztinnen in der bis zum 30. November 2024 geltenden Fassung nicht abgelegt worden ist, gilt als nicht unternommen. Wenn die Prüfung in einem Fach nach § 32 Absatz 1 Nummer 1 bis 6 der Approbationsordnung für Zahnärzte in der bis zum 30. November 2024 geltenden Fassung als nicht unternommen gilt und die Prüfung in diesem Fach nach dem 30. November 2024 erstmals unternommen oder wiederholt wird, gilt Absatz 3 entsprechend.
 
-### Anlage 1 — (zu § 5 Absatz 2, § 15 Absatz 3 Satz 2,
+### Anlage 1 — (zu § 5 Absatz 2, § 15 Absatz 3 Satz 2, § 20 Absatz 1 Satz 1 Nummer 4, § 82 Absatz 2 Nummer 9) Unterrichtsveranstaltungen, für die eine regelmäßige und erfolgreiche Teilnahme bei dem Antrag auf Zulassung zum Ersten Abschnitt der Zahnärztlichen Prüfung nachzuweisen ist
+
+(Fundstelle: BGBl. I 2019, 965)
 
 1. Praktikum der Physik für Studierende der Zahnmedizin
 
@@ -1688,7 +2031,11 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 10. Praktikum der Zahnmedizinischen Propädeutik mit Schwerpunkt Dentale Technologie
 
-### Anlage 2 — (zu § 5 Absatz 2 und 3 Satz 1, § 20 Absatz 2 Satz 1 Nummer 3,
+Die Unterrichtsveranstaltungen nach den Nummern 1 bis 8 umfassen eine Gesamtstundenzahl von mindestens 504 Stunden. Die Unterrichtsveranstaltungen nach den Nummern 9 und 10 umfassen eine Gesamtstundenzahl von mindestens 84 Stunden.
+
+### Anlage 2 — (zu § 5 Absatz 2 und 3 Satz 1, § 20 Absatz 2 Satz 1 Nummer 3, § 134 Absatz 1 Satz 4) Unterrichtsveranstaltungen, für die eine regelmäßige und erfolgreiche Teilnahme bei dem Antrag auf Zulassung zum Zweiten Abschnitt der Zahnärztlichen Prüfung nachzuweisen ist
+
+(Fundstelle: BGBl. I 2019, 966)
 
 1. Praktikum der Zahnerhaltungskunde am Phantom
 
@@ -1698,7 +2045,9 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 4. Praktikum der zahnärztlich-chirurgischen Propädeutik und der Notfallmedizin
 
-### Anlage 3 — (zu § 5 Absatz 2 und 3 Satz 2, § 16 Absatz 1 Satz 1
+### Anlage 3 — (zu § 5 Absatz 2 und 3 Satz 2, § 16 Absatz 1 Satz 1 und Absatz 2 Satz 1, § 20 Absatz 3 Satz 1 Nummer 3) Unterrichtsveranstaltungen, für die eine regelmäßige und erfolgreiche Teilnahme bei dem Antrag auf Zulassung zum Dritten Abschnitt der Zahnärztlichen Prüfung nachzuweisen ist
+
+(Fundstelle: BGBl. I 2019, 967)
 
 1. Praktikum in der Klinik oder Poliklinik für Zahn-, Mund- und Kieferkrankheiten I und II
 
@@ -1712,7 +2061,9 @@ Die nach § 16 Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkund
 
 6. Radiologisches Praktikum mit besonderer Berücksichtigung des Strahlenschutzes, das inhaltlich mindestens dem Kurs nach Anlage 3.1 der Richtlinie Fachkunde und Kenntnisse im Strahlenschutz bei dem Betrieb von Röntgeneinrichtungen in der Medizin oder Zahnmedizin vom 22. Dezember 2005 (GMBl 2006 S. 415), die zuletzt durch das Rundschreiben des Bundesministeriums für Umwelt, Naturschutz und Reaktorsicherheit vom 27. Juni 2012 – RS II 4 – 11603/01 (GMBl 2012 S. 724) geändert worden ist, entspricht. Das Radiologische Praktikum umfasst insgesamt mindestens 28 Stunden.
 
-### Anlage 4 — (zu § 5 Absatz 2, § 20 Absatz 3 Satz 1 Nummer 3 und Absatz 4)
+### Anlage 4 — (zu § 5 Absatz 2, § 20 Absatz 3 Satz 1 Nummer 3 und Absatz 4) Weitere Unterrichtsveranstaltungen, für die eine erfolgreiche Teilnahme bei dem Antrag auf Zulassung zum Dritten Abschnitt der Zahnärztlichen Prüfung nachzuweisen ist
+
+(Fundstelle: BGBl. I 2019, 968)
 
 Unterrichtsveranstaltungen in folgenden Fächern und Querschnittsbereichen:
 
@@ -1746,17 +2097,146 @@ Unterrichtsveranstaltungen in folgenden Fächern und Querschnittsbereichen:
 
 15. Querschnittsbereich Wissenschaftliches Arbeiten mit den Schwerpunkten medizinische Biometrie, medizinische Informatik, Literaturrecherche und -bewertung und evidenzbasierte Medizin
 
-### Anlage 5 — (zu § 12, § 20 Absatz 1 Satz 1 Nummer 4, Absatz 2 Satz 1 Nummer 3
+### Anlage 5 — (zu § 12, § 20 Absatz 1 Satz 1 Nummer 4, Absatz 2 Satz 1 Nummer 3 und Absatz 3 Satz 1 Nummer 3) Bescheinigung
+
+(Fundstelle: BGBl. I 2019, 969)
+
+über die regelmäßige und erfolgreiche Teilnahme an der Unterrichtsveranstaltung .........
+
+| Name, Vorname ....................... , .............. |  |
+| --- | --- |
+| Geburtsdatum ........................................ |  |
+| Geburtsort .......................................... |  |
+
+| hat an der oben genannten Unterrichtsveranstaltung |  |
+| --- | --- |
+| im □ Sommersemester □ Wintersemester |  |
+
+| von: .......................................... | bis: .................................... |
+| --- | --- |
+
+regelmäßig und erfolgreich teilgenommen und die in Verbindung mit dieser Unterrichtsveranstaltung in der Studienordnung gegebenenfalls dazu vorgeschriebenen vorbereitenden oder begleitenden Unterrichtsveranstaltungen regelmäßig besucht.
+
+| Note „...................................................... “, |  |
+| --- | --- |
+| Einzelleistungsnachweise: |  |
+| 1. …… Note „ ........................ “ |  |
+| 2. …… Note „ ........................ “ |  |
+
+| Ort, Datum ........................,.............................. |  |
+| --- | --- |
+| Siegel |  |
+| ........................................................................................ .......................................................................................... (Unterschriften der verantwortlichen Lehrkräfte) |  |
 
 ______________
 
-### Anlage 6 — (zu § 12, § 20 Absatz 1 Satz 1 Nummer 4)
+Sofern vorgesehen.
 
-### Anlage 7 — (zu § 12, § 20 Absatz 2 Satz 1 Nummer 3)
+Nicht Zutreffendes streichen.
 
-### Anlage 8 — (zu § 12, § 20 Absatz 3 Satz 1 Nummer 3)
+### Anlage 6 — (zu § 12, § 20 Absatz 1 Satz 1 Nummer 4) Bescheinigung zum Antrag auf Zulassung zum Ersten Abschnitt der Zahnärztlichen Prüfung
 
-### Anlage 9 — (zu § 11 Absatz 2)
+(Fundstelle: BGBl. I 2019, 970)
+
+| Name, Vorname |  |
+| --- | --- |
+| Geburtsdatum |  |
+| Geburtsort |  |
+
+hat an nachstehenden Unterrichtsveranstaltungen regelmäßig und erfolgreich teilgenommen und die in Verbindung mit diesen Unterrichtsveranstaltungen in der Studienordnung gegebenenfalls dazu vorgeschriebenen vorbereitenden oder begleitenden Unterrichtsveranstaltungen regelmäßig besucht:
+
+| Unterrichtsveranstaltung | Semester | von | bis |  |
+| --- | --- | --- | --- | --- |
+| 1. | Praktikum der Physik für Studierende der Zahnmedizin |  |  |  |
+| 2. | Praktikum der Chemie für Studierende der Zahnmedizin |  |  |  |
+| 3. | Praktikum der Physiologie |  |  |  |
+| 4. | Praktikum der Biochemie und Molekularbiologie |  |  |  |
+| 5. | Praktikum der makroskopischen Anatomie |  |  |  |
+| 6. | Praktikum der mikroskopischen Anatomie |  |  |  |
+| 7. | Praktikum der Berufsfelderkundung |  |  |  |
+| 8. | Übung in medizinischer Terminologie |  |  |  |
+| 9. | Praktikum der Zahnmedizinischen Propädeutik mit Schwerpunkt Präventive Zahnheilkunde |  |  |  |
+| 10. | Praktikum der Zahnmedizinischen Propädeutik mit Schwerpunkt Dentale Technologie |  |  |  |
+
+| Ort, Datum.........................,........................ |  |
+| --- | --- |
+| Siegel |  |
+| ..................................................................................................................... (Unterschrift des Studiendekans/der Studiendekanin) |  |
+
+### Anlage 7 — (zu § 12, § 20 Absatz 2 Satz 1 Nummer 3) Bescheinigung zum Antrag auf Zulassung zum Zweiten Abschnitt der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. I 2019, 971)
+
+| Name, Vorname |  |
+| --- | --- |
+| Geburtsdatum |  |
+| Geburtsort |  |
+
+hat an nachstehenden Unterrichtsveranstaltungen regelmäßig und erfolgreich teilgenommen und die in Verbindung mit diesen Unterrichtsveranstaltungen in der Studienordnung gegebenenfalls dazu vorgeschriebenen vorbereitenden oder begleitenden Unterrichtsveranstaltungen regelmäßig besucht:
+
+| Unterrichtsveranstaltung | Semester | von | bis |  |
+| --- | --- | --- | --- | --- |
+| 1. | Praktikum der Zahnerhaltungskunde am Phantom |  |  |  |
+| 2. | Praktikum der zahnärztlichen Prothetik am Phantom |  |  |  |
+| 3. | Praktikum der kieferorthopädischen Propädeutik und Prophylaxe |  |  |  |
+| 4. | Praktikum der zahnärztlich-chirurgischen Propädeutik und der Notfallmedizin |  |  |  |
+
+| Ort, Datum ........................,........................ |  |
+| --- | --- |
+| Siegel |  |
+| ........................................................................................................................ (Unterschrift des Studiendekans/der Studiendekanin) |  |
+
+### Anlage 8 — (zu § 12, § 20 Absatz 3 Satz 1 Nummer 3) Bescheinigung zum Antrag auf Zulassung zum Dritten Abschnitt der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. I 2019, 972 - 973)
+
+| Name, Vorname |  |
+| --- | --- |
+| Geburtsdatum |  |
+| Geburtsort |  |
+
+hat an nachstehenden Unterrichtsveranstaltungen erfolgreich und, soweit praktische Fähigkeiten und Fertigkeiten vermittelt wurden, regelmäßig teilgenommen und die in Verbindung mit diesen Unterrichtsveranstaltungen in der Studienordnung gegebenenfalls dazu vorgeschriebenen vorbereitenden oder begleitenden Unterrichtsveranstaltungen regelmäßig besucht:
+
+| Unterrichtsveranstaltung | Semester | von | bis |  |
+| --- | --- | --- | --- | --- |
+| 1. | Praktikum in der Klinik oder Poliklinik für Zahn-, Mund- und Kieferkrankheiten I |  |  |  |
+| 2. | Praktikum in der Klinik oder Poliklinik für Zahn-, Mund- und Kieferkrankheiten II |  |  |  |
+| 3. | Praktikum der zahnmedizinischen Diagnostik und Behandlungsplanung I |  |  |  |
+| 4. | Praktikum der zahnmedizinischen Diagnostik und Behandlungsplanung II |  |  |  |
+| 5. | Praktikum der kieferorthopädischen Diagnostik und Therapie I |  |  |  |
+| 6. | Praktikum der kieferorthopädischen Diagnostik und Therapie II |  |  |  |
+| 7. | Operationskurs I |  |  |  |
+| 8. | Operationskurs II |  |  |  |
+| 9. | Integrierter Behandlungskurs I |  |  |  |
+| 10. | Integrierter Behandlungskurs II |  |  |  |
+| 11. | Integrierter Behandlungskurs III |  |  |  |
+| 12. | Integrierter Behandlungskurs IV |  |  |  |
+| 13. | Radiologisches Praktikum |  |  |  |
+| 14. | Pathologie |  |  |  |
+| 15. | Pharmakologie und Toxikologie |  |  |  |
+| 16. | Hygiene, Mikrobiologie und Virologie |  |  |  |
+| 17. | Notfallmedizin |  |  |  |
+| 18. | Innere Medizin einschließlich Immunologie |  |  |  |
+| 19. | Dermatologie und Allergologie |  |  |  |
+| 20. | Berufskunde und Praxisführung |  |  |  |
+| 21. | Ethik und Geschichte der Medizin und der Zahnmedizin |  |  |  |
+| 22. | Gesundheitswissenschaften mit den Schwerpunkten Epidemiologie, Prävention, Gesundheitsförderung, öffentliche Gesundheitspflege, Gesundheitsökonomie |  |  |  |
+| 23. | Wissenschaftliches Arbeiten mit den Schwerpunkten medizinische Biometrie, medizinische Informatik, Literaturrecherche und -bewertung und evidenzbasierte Medizin |  |  |  |
+| 24. | Schmerzmedizin |  |  |  |
+| 25. | Medizin und Zahnmedizin des Alterns und des alten Menschen |  |  |  |
+| 26. | Klinische Werkstoffkunde |  |  |  |
+| 27. | Orale Medizin und systemische Aspekte |  |  |  |
+| 28. | Erkrankungen im Kopf-Hals-Bereich |  |  |  |
+| 29. | Wahlfach: ............... mit der Note ............... |  |  |  |
+
+| Ort, Datum ........................,........................ |  |
+| --- | --- |
+| Siegel |  |
+| ............................................................................................ (Unterschrift des Studiendekans/der Studiendekanin) |  |
+
+### Anlage 9 — (zu § 11 Absatz 2) Wahlfächer
+
+(Fundstelle: BGBl. I 2019, 974)
 
 Als Wahlfach, dessen regelmäßige und erfolgreiche Teilnahme bei dem Antrag auf Zulassung zum Dritten Abschnitt der Zahnärztlichen Prüfung nach § 11 Absatz 1 nachzuweisen ist, kommt, sofern es von der Universität angeboten wird, insbesondere in Betracht:
 
@@ -1784,42 +2264,576 @@ Als Wahlfach, dessen regelmäßige und erfolgreiche Teilnahme bei dem Antrag auf
 
 – Pharmakologie und Toxikologie
 
-### Anlage 10 — (zu § 14 Absatz 2 Satz 2)
+### Anlage 10 — (zu § 14 Absatz 2 Satz 2) Zeugnis über den Pflegedienst
 
-### Anlage 11 — (zu § 15 Absatz 2 Satz 3)
+(Fundstelle: BGBl. I 2019, 975)
 
-### Anlage 12 — (zu § 20 Absatz 3 Satz 1 Nummer 4)
+| Name, Vorname ........................ ,........................ |  |
+| --- | --- |
+| Geburtsdatum .................................. |  |
+| Geburtsort ..................................... |  |
 
-### Anlage 13 — (zu § 34 Absatz 3 Satz 1, § 82 Absatz 2 Nummer 9)
+hat im Rahmen der zahnärztlichen Ausbildung in dem unten bezeichneten Krankenhaus oder der unten bezeichneten Rehabilitationseinrichtung unter meiner Leitung den Pflegedienst abgeleistet.
 
-### Anlage 14 — (zu § 50 Absatz 4 Satz 1)
+Dauer des Pflegedienstes:
 
-### Anlage 15 — (zu § 67 Absatz 4 Satz 1)
+| von ................................ | bis ..................................... |
+| --- | --- |
 
-### Anlage 16 — (zu § 10 Absatz 2 Satz 2, § 40, § 82 Absatz 2 Nummer 9, § 134 Absatz 2 Satz 4 und 5)
+| Die Ausbildung ist unterbrochen worden: |  |  |
+| --- | --- | --- |
+| □ nein |  |  |
+| □ ja | vom ..................................... | bis ....................................... |
 
-### Anlage 17 — (zu § 56)
+| Ort, Datum ........................,........................ |  |
+| --- | --- |
+| Siegel oder Stempel |  |
+| Name des Krankenhauses/der Rehabilitationseinrichtung ....................................................... |  |
+| ........................................................................................ |  |
+| ................................................................................................................................... (Unterschrift der Pflegedienstleitung) |  |
 
-### Anlage 18 — (zu § 11 Absatz 3 Satz 2, § 81 Nummer 1)
+### Anlage 11 — (zu § 15 Absatz 2 Satz 3) Zeugnis über die Famulatur
 
-### Anlage 19 — (zu § 81 Nummer 2)
+(Fundstelle: BGBl. I 2019, 976)
 
-### Anlage 20 — (zu § 88 Satz 1)
+| Name, Vorname .....................,...................... |  |
+| --- | --- |
+| Geburtsdatum ................................. |  |
+| Geburtsort .................................... |  |
 
-### Anlage 21 — (zu § 97 Absatz 2 Satz 1)
+hat nach bestandenem Ersten Abschnitt der Zahnärztlichen Prüfung
+
+| vom ................................. | bis zum ................................... |
+| --- | --- |
+
+regelmäßig unter meiner Aufsicht und Leitung die Famulatur absolviert. Während dieser Zeit ist der/die Studierende
+
+in der .................................... (Bezeichnung der Einrichtung)
+
+vorzugsweise mit Tätigkeiten auf dem Gebiet .....................................
+
+.......................beschäftigt worden.
+
+| Die Ausbildung ist unterbrochen worden: |  |  |
+| --- | --- | --- |
+| □ nein |  |  |
+| □ ja | vom ................................... | bis ........................................ |
+
+| Ort, Datum ........................,........................ |  |
+| --- | --- |
+| ................................................................................... (Unterschrift des Zahnarztes bzw. der Zahnärztin) |  |
+
+### Anlage 12 — (zu § 20 Absatz 3 Satz 1 Nummer 4) Nachweis über den Erwerb der Sachkunde im Strahlenschutz nach der Strahlenschutzverordnung
+
+(Fundstelle: BGBl. I 2019, 977)
+
+| Name, Vorname ........................,........................ |  |
+| --- | --- |
+| Geburtsdatum .................................. |  |
+| Geburtsort ................................ |  |
+
+hat in der Zeit vom ............. bis ............. in der Abteilung ..........................................
+
+des Universitätskrankenhauses ...............................
+
+unter meiner Aufsicht und Anleitung das Stellen der rechtfertigenden Indikation, die technische Durchführung und die Befundung von Röntgenuntersuchungen unter den speziellen Gesichtspunkten des Strahlenschutzes in dem Anwendungsgebiet Intraorale Röntgendiagnostik mit dentalen Tubusgeräten, Panoramaschichtaufnahmen und Fernröntgenaufnahmen des Schädels erlernt.
+
+|  | Patient/Patientin | gesamt | davon Indikation | davon technische Durchführung | davon Befundung |
+| --- | --- | --- | --- | --- | --- |
+| Röntgenuntersuchung des/der | ..........: | .......... | .......... | .......... | .......... |
+| Röntgenuntersuchung des/der | ..........: | .......... | .......... | .......... | .......... |
+| Röntgenuntersuchung des/der | ......... : | .......... | .......... | .......... | .......... |
+| Röntgenuntersuchung des/der | ..........: | .......... | .......... | .......... | .......... |
+| Röntgenuntersuchung des/der | ..........: | ........ | .......... | .......... | .......... |
+
+Die Anzahl der von Herrn/Frau ........................ durchgeführten Untersuchungen lassen sich durch den von ihm/ihr geführten und mir vorgelegten Tätigkeitsbericht belegen. Die Befundung erfolgte zu etwa …… Prozent durch eine Fallsammlung.
+
+Ich bin Arzt/Ärztin/Zahnarzt/Zahnärztin/Facharzt/Fachärztin/Fachzahnarzt/Fachzahnärztin für ......................................
+
+..........................................................................
+
+und besitze die Fachkunde im Strahlenschutz nach der Strahlenschutzverordnung im Teilgebiet/in den Teilgebieten
+
+..........................................................................
+
+| Ort, Datum ........................,........................ |  |
+| --- | --- |
+| ................................................................................................ (Unterschrift des beaufsichtigenden Arztes/Zahnarztes bzw. der beaufsichtigenden Ärztin/Zahnärztin) |  |
+
+### Anlage 13 — (zu § 34 Absatz 3 Satz 1, § 82 Absatz 2 Nummer 9) Niederschrift über die mündliche Prüfung des Ersten Abschnitts der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. I 2019, 978; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Der/Die Studierende der Zahnmedizin ...........................
+
+geboren am ......................... in .......................
+
+ist im Fach/in der Fächergruppe .............................
+
+am ............................... in .................................... geprüft worden.
+
+Beginn und Ende der Gruppenprüfung: ...............................
+
+Er/Sie hat die Note „...................................“ erhalten und damit die mündliche Prüfung
+
+bestanden/nicht bestanden.
+
+Gegenstand der Prüfung: ....................................
+
+Verlauf der Prüfung: ...................................
+
+Sonstige Bemerkungen: ..........................
+
+| Ort, Datum ........................,.............................. |  |
+| --- | --- |
+| .................................................. (Unterschrift oder qualifizierte elektronische Signatur der prüfenden Person) | ........................................... (Unterschrift oder qualifizierte elektronische Signatur der beisitzenden Person) |
+
+### Anlage 14 — (zu § 50 Absatz 4 Satz 1) Niederschrift über das mündliche Prüfungselement des Zweiten Abschnitts der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. I 2019, 979; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Der/Die Studierende der Zahnmedizin ............................
+
+geboren am ................................... in .................................
+
+ist im Fach/in der Fächergruppe ............................
+
+am ................................... in .................................. geprüft worden.
+
+Beginn und Ende der Gruppenprüfung: ........................................
+
+Gegenstand der Prüfung: .......................................
+
+Verlauf der Prüfung: .................................
+
+Sonstige Bemerkungen: ................................
+
+| Ort, Datum ........................,........................ |  |
+| --- | --- |
+| ................................................... (Unterschrift oder qualifizierte elektronische Signatur der prüfenden Person) | ............................................. (Unterschrift oder qualifizierte elektronische Signatur der beisitzenden Person) |
+
+### Anlage 15 — (zu § 67 Absatz 4 Satz 1) Niederschrift über das mündliche Prüfungselement des mündlich-praktischen Teils des Dritten Abschnitts der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. I 2019, 980; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Der/Die Studierende der Zahnmedizin .................................
+
+geboren am ............................... in ..........................
+
+ist im Fach/in der Fächergruppe .................................
+
+am .......................... in .......................... geprüft worden.
+
+Beginn und Ende der Gruppenprüfung: ....................................
+
+Gegenstand der Prüfung:.....................................
+
+Verlauf der Prüfung: ...................................
+
+Sonstige Bemerkungen: .................................
+
+| Ort, Datum ........................,............................. |  |
+| --- | --- |
+| .............................................. (Unterschrift oder qualifizierte elektronische Signatur der prüfenden Person) | ................................................. (Unterschrift oder qualifizierte elektronische Signatur der beisitzenden Person) |
+
+### Anlage 16 — (zu § 10 Absatz 2 Satz 2, § 40, § 82 Absatz 2 Nummer 9, § 134 Absatz 2 Satz 4 und 5) Zeugnis über den Ersten Abschnitt der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. 2024 I Nr. 360, S. 10)
+
+| ...................................................................... |  |
+| --- | --- |
+| (Ausstellende Stelle) |  |
+| Zeugnis über den Ersten Abschnitt der Zahnärztlichen Prüfung |  |
+| Der/Die Studierende der Zahnmedizin .................................................................................................... |  |
+| geboren am ............................................................ in ............................................................ |  |
+| hat den Ersten Abschnitt der Zahnärztlichen Prüfung am ...................................................................... |  |
+| in ...................................................................... mit der Note „......................................................................“ |  |
+
+| (................................................................................ ) | bestanden. |
+| --- | --- |
+| (Zahlenwert) |  |
+
+| Er/Sie hat bei der Bewertung der Prüfungsleistungen folgende Noten erreicht: |  |
+| --- | --- |
+| Fächergruppe Biochemie und Molekularbiologie, Chemie | Note „........................................“ |
+| Fächergruppe Mikroskopische und makroskopische Anatomie, Biologie | Note „........................................“ |
+| Fächergruppe Physiologie, Physik | Note „........................................“ |
+| Fach Zahnmedizinische Propädeutik | Note „........................................“ |
+
+Er/Sie hat bis zum Ersten Abschnitt der Zahnärztlichen Prüfung das Wahlfach ..................................................
+
+/ mit der Note „............................................................“ abgeschlossen. /  /
+/ --- / --- /
+
+| Ort, Datum ................................................................................, ................................................................................ |  |
+| --- | --- |
+| Siegel |  |
+| .................................................................................................... |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |
+
+__________
+
+Soweit nach § 39 Absatz 3a keine Note für den Ersten Abschnitt der Zahnärztlichen Prüfung gebildet wird, ist der Text „mit der Note „…“ (…) (Zahlenwert)“ zu streichen. Anschließend ist entweder der Text „Der Erste Abschnitt der Ärztlichen Prüfung wurde mit der Note „…“ (…) (Zahlenwert) bestanden.“ oder der Text „Das Überprüfungsergebnis für die erste Studienphase im Modellstudiengang Medizin ergab die Note „…“.“ einzusetzen.
+
+Bei Studierenden nach § 29 Absatz 2 sind nur Angaben zum Fach Zahnmedizinische Propädeutik aufzunehmen.
+
+Sofern kein Wahlfach belegt wurde, ist dieser Satz zu streichen.
+
+### Anlage 17 — (zu § 56) Zeugnis über den Zweiten Abschnitt der Zahnärztlichen Prüfung
+
+(Fundstelle: BGBl. 2024 I Nr. 360, S. 11)
+
+| ............................................................ |  |
+| --- | --- |
+| (Ausstellende Stelle) |  |
+| Zeugnis über den Zweiten Abschnitt der Zahnärztlichen Prüfung |  |
+| Der/Die Studierende der Zahnmedizin ................................................................................................................. |  |
+| geboren am ...................................................................... in ...................................................................... |  |
+| hat den Zweiten Abschnitt der Zahnärztlichen Prüfung am ................................................................................ |  |
+| in ...................................................................... mit der Note „......................................................................“ |  |
+
+| (................................................................................ ) | bestanden. |
+| --- | --- |
+| (Zahlenwert) |  |
+
+| Er/Sie hat bei der Bewertung der Prüfungsleistungen folgende Noten erreicht: |  |
+| --- | --- |
+| Fach Zahnärztliche Prothetik | Note „........................................“ |
+| Fach Kieferorthopädie | Note „........................................“ |
+| Fach Oralchirurgie und Mund-, Kiefer- und Gesichtschirurgie | Note „........................................“ |
+| Fächergruppe Zahnerhaltung | Note „........................................“ |
+
+| Ort, Datum ................................................................................, ................................................................................ |  |
+| --- | --- |
+| Siegel |  |
+| .................................................................................................... |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |
+
+### Anlage 18 — (zu § 11 Absatz 3 Satz 2, § 81 Nummer 1) Zeugnis über die Zahnärztliche Prüfung
+
+(Fundstelle: BGBl. 2024 I Nr. 360, S. 12)
+
+| ............................................................ |  |
+| --- | --- |
+| (Ausstellende Stelle) |  |
+| Zeugnis über die Zahnärztliche Prüfung |  |
+| Der/Die Studierende der Zahnmedizin .................................................................................................... |  |
+| geboren am ...................................................................... in ...................................................................... |  |
+| hat den schriftlichen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung am ................................................... |  |
+| in ...................................................................... mit der Note „......................................................................“ und |  |
+| den mündlich-praktischen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung am .......................................... |  |
+| in ...................................................................... mit der Note „......................................................................“ |  |
+
+| (................................................................................ ) | abgelegt. |
+| --- | --- |
+| (Zahlenwert) |  |
+
+| Er/Sie hat bei der Bewertung der Prüfungsleistungen im mündlich-praktischen Teil des Dritten Abschnitts der Zahnärztlichen Prüfung folgende Noten erreicht: |  |
+| --- | --- |
+| Fach Zahnärztliche Prothetik | Note „........................................“ |
+| Fach Kieferorthopädie | Note „........................................“ |
+| Fach Zahn-, Mund- und Kieferkrankheiten | Note „........................................“ |
+| Fach Zahnärztliche Radiologie | Note „........................................“ |
+| Fach Oralchirurgie | Note „........................................“ |
+| Fach Mund-, Kiefer- und Gesichtschirurgie | Note „........................................“ |
+| Fächergruppe Zahnerhaltung | Note „........................................“ |
+
+Er/Sie hat den Dritten Abschnitt der Zahnärztlichen Prüfung mit der Note „..................................................“ bestanden.
+
+Er/Sie hat bis zum Dritten Abschnitt der Zahnärztlichen Prüfung das Wahlfach ..................................................
+
+/ mit der Note „............................................................“ abgeschlossen. /  /
+/ --- / --- /
+
+Er/Sie hat damit die Zahnärztliche Prüfung am ............................................................ bestanden.
+
+Herr/Frau ............................................................ hat das Studium der Zahnmedizin
+
+an der ............................................................
+
+(Universität)
+
+abgeschlossen.
+
+| Ort, Datum ................................................................................, ................................................................................ |  |
+| --- | --- |
+| Siegel |  |
+| .................................................................................................... |  |
+| (Unterschrift oder qualifizierte elektronische Signatur) |  |
+
+__________
+
+Der Satzteil zum schriftlichen Teil entfällt bei Studierenden nach § 59 Absatz 2.
+
+### Anlage 19 — (zu § 81 Nummer 2) Bescheinigung über die erforderliche Fachkunde im Strahlenschutz
+
+(Fundstelle: BGBl. I 2019, 984)
+
+|  | .............................. (Ausstellende Stelle) |
+| --- | --- |
+| Durchführung der Strahlenschutzverordnung |  |
+| Bescheinigung über die erforderliche Fachkunde im Strahlenschutz |  |
+| Nach § 47 Absatz 1 Satz 1 in Verbindung mit Absatz 5 der Strahlenschutzverordnung vom 29. November 2018 (BGBl. I S. 2034, 2036) wird |  |
+| Herrn/Frau .................................................................................. |  |
+| (Vorname, Name) |  |
+| Berufsbezeichnung/Gebietsarztbezeichnung ......................................... |  |
+| geboren am ................................. in ............................. |  |
+| der Erwerb der erforderlichen Fachkunde im Strahlenschutz für das folgende Anwendungsgebiet der Zahnheilkunde bescheinigt: |  |
+|  | Intraorale Röntgendiagnostik mit dentalen Tubusgeräten, Panoramaschichtaufnahmen, Fernröntgenaufnahmen des Schädels. |
+| Die Fachkunde im Strahlenschutz ist regelmäßig alle fünf Jahre, erstmals bis zum ............................... , durch erfolgreiche Teilnahme an einem von der zuständigen Stelle anerkannten Kurs oder einer anderen von der zuständigen Stelle als geeignet anerkannten Fortbildungsmaßnahme zu aktualisieren. Der zuständigen Behörde ist diese Bescheinigung auf Anforderung vorzulegen. |  |
+
+| Ort, Datum ........................, ........................ |  |
+| --- | --- |
+| .............................. (Unterschrift) |  |
+
+### Anlage 20 — (zu § 88 Satz 1) Approbationsurkunde
+
+(Fundstelle: BGBl. I 2019, 985)
+
+Herr/Frau ...................................................................................
+
+(Vorname, Name – gegebenenfalls abweichender Geburtsname)
+
+geboren am ................................. in .............................. erfüllt
+
+die Voraussetzungen des § 2 des Gesetzes über die Ausübung der Zahnheilkunde.
+
+Mit Wirkung vom heutigen Tage wird ihm/ihr die
+
+Approbation als Zahnarzt/Zahnärztin
+
+erteilt.
+
+Die Approbation berechtigt zur Ausübung des zahnärztlichen Berufs.
+
+| Ort, Datum ........................, ........................ |  |
+| --- | --- |
+| Siegel |  |
+| ........................................................ (Unterschrift der zuständigen Behörde) |  |
+
+### Anlage 21 — (zu § 97 Absatz 2 Satz 1) Niederschrift über die Eignungsprüfung nach § 12a Absatz 7 Satz 2 des Gesetzes über die Ausübung der Zahnheilkunde
+
+(Fundstelle: BGBl. 2026 I Nr. 326, S. 47 – 48)
+
+Herr/Frau ..............................................................................................................................................................................
+
+geboren am .......................................................................................................................................................................... in ..............................................................................
+
+ist in der Eignungsprüfung wie folgt geprüft worden:
+
+| 1. | Schriftlicher Abschnitt der Eignungsprüfung |
+| --- | --- |
+|  | Beginn und Ende der Prüfung: .............................................................................................................................................................................. |
+|  | Die schriftliche Behandlungsplanung ist beigefügt. |
+|  | Er/Sie hat den schriftlichen Abschnitt der Eignungsprüfung bestanden/nicht bestanden. |
+|  | Tragende Gründe für das Bestehen/Nichtbestehen: .............................................................................................................................................................................. |
+| 2. | Mündlicher Abschnitt der Eignungsprüfung* |
+|  | am .............................................................................................................................................................................. in .................................................................................................................................................................... |
+|  | Beginn und Ende der Einzel-/Gruppenprüfung: .............................................................................................................................................................................. |
+|  | Gegenstand des Prüfungsgesprächs: .............................................................................................................................................................................. |
+|  | .............................................................................................................................................................................. |
+|  | .............................................................................................................................................................................. |
+|  | .............................................................................................................................................................................. |
+|  | (Inhalt und Prüfungsablauf sind stichwortartig wiederzugeben.) |
+|  | Er/Sie hat den mündlichen Abschnitt der Eignungsprüfung bestanden/nicht bestanden. |
+|  | Tragende Gründe für das Bestehen/Nichtbestehen*: .............................................................................................................................................................................. |
+| 3. | Praktischer Abschnitt der Eignungsprüfung |
+|  | am .............................................................................................................................................................................. in .................................................................................................................................................................... |
+|  | Beginn und Ende der Prüfung: .............................................................................................................................................................................. |
+|  | Praktische Prüfungsleistungen anhand standardisierter Ausbildungssituationen: .............................................................................................................................................................................. |
+|  | Er/Sie hat den praktischen Abschnitt der Eignungsprüfung bestanden/nicht bestanden. |
+|  | Tragende Gründe für das Bestehen/Nichtbestehen: .............................................................................................................................................................................. |
+
+Mitglieder der Prüfungskommission nach § 96 Absatz 3 der Approbationsordnung für Zahnärzte und Zahnärztinnen:
+
+Als vorsitzende Person .........................................................................................................................................
+
+..............................................................................................................................................................................
+
+Als weitere Mitglieder ...........................................................................................................................................
+
+.............................................................................................................................................................................
+
+..............................................................................................................................................................................
+
+..............................................................................................................................................................................
+
+..............................................................................................................................................................................
+
+Sonstige Bemerkungen: .........................................................................................................................................
+
+..............................................................................................................................................................................
+
+..............................................................................................................................................................................
+
+..............................................................................................................................................................................
+
+..............................................................................................................................................................................
+
+| Ort, Datum ..................................................................................................................................................... , | .............................................................................................................................................................................. |
+| --- | --- |
+| .............................................................................................................................................................................. |  |
+| .............................................................................................................................................................................. |  |
+| .............................................................................................................................................................................. |  |
+| .............................................................................................................................................................................. | .............................................................................................................................................................................. |
+| (Unterschriften oder qualifizierte elektronische Signaturen der weiteren Mitglieder der Prüfungskommission) | (Unterschrift oder qualifizierte elektronische Signatur der der Prüfungskommission vorsitzenden Person) |
 
 ____________________
 
-### Anlage 22 — (zu § 112 Absatz 2 Satz 1)
+Nicht Zutreffendes streichen.
+
+### Anlage 22 — (zu § 112 Absatz 2 Satz 1) Niederschrift über die Kenntnisprüfung nach § 12b Absatz 2 Satz 1 des Gesetzes über die Ausübung der Zahnheilkunde
+
+(Fundstelle: BGBl. 2026 I Nr. 326, S. 49 – 50)
+
+Herr/Frau .........................................................................................................................
+
+geboren am ......................................................................................................................... in .........................................................................................................................
+
+ist in der Kenntnisprüfung wie folgt geprüft worden:
+
+| 1. | Schriftlicher Abschnitt der Kenntnisprüfung |
+| --- | --- |
+|  | am ......................................................................................................................... in ......................................................................................................................... |
+|  | Beginn und Ende der Prüfung ......................................................................................................................... |
+|  | Die schriftliche Behandlungsplanung ist beigefügt. |
+|  | Er/Sie hat den ersten Abschnitt der Kenntnisprüfung bestanden/nicht bestanden. |
+|  | Tragende Gründe für das Bestehen/Nichtbestehen: ......................................................................................................................... |
+| 2. | Mündlicher Abschnitt der Kenntnisprüfung |
+|  | Beginn und Ende der Einzel-/Gruppenprüfung: ......................................................................................................................... |
+|  | Gegenstand der Prüfung: .............................. |
+|  | ......................................................................................................................... |
+|  | ......................................................................................................................... |
+|  | ........................................................................................................................ |
+|  | (Inhalt und Prüfungsablauf sind stichwortartig wiederzugeben.) |
+|  | Er/Sie hat den mündlichen Abschnitt der Kenntnisprüfung bestanden/nicht bestanden. |
+|  | Tragende Gründe für das Bestehen/Nichtbestehen: ........................................................................................................................ |
+| 3. | Praktischer Abschnitt der Kenntnisprüfung |
+|  | am........................................................................................................................ in........................................................................................................................ |
+|  | Beginn und Ende der Prüfung ........................................................................................................................ |
+|  | Praktische Prüfungsleistungen anhand standardisierter Ausbildungssituationen: ........................................................................................................................ |
+|  | Er/Sie hat den praktischen Abschnitt der Kenntnisprüfung bestanden/nicht bestanden. |
+|  | Tragende Gründe für das Bestehen/Nichtbestehen: ........................................................................................................................ |
+
+Mitglieder der Prüfungskommission nach § 111 Absatz 3 der Approbationsordnung für Zahnärzte und Zahnärztinnen:
+
+Als vorsitzende Person ........................................................................................................................
+
+........................................................................................................................
+
+Als weitere Mitglieder .......................................................................................
+
+........................................................................................................................
+
+........................................................................................................................
+
+........................................................................................................................
+
+........................................................................................................................
+
+Sonstige Bemerkungen: ....................................................................................
+
+........................................................................................................................
+
+........................................................................................................................
+
+........................................................................................................................
+
+........................................................................................................................
+
+| Ort, Datum ........................................................................................................................ , | ........................................................................................................................ |
+| --- | --- |
+| ............................................................... ............................................................... (Unterschriften der weiteren Mitglieder der Prüfungskommission) | ........................................................... (Unterschrift der der Prüfungskommission vorsitzenden Person) |
 
 _______________
 
-### Anlage 23 — (zu § 122 Absatz 7)
+Nicht Zutreffendes streichen.
+
+### Anlage 23 — (zu § 122 Absatz 7 und § 127 Absatz 7) Erlaubnis nach § 13 Absatz 1, 1a und 3b des Gesetzes über die Ausübung der Zahnheilkunde
+
+(Fundstelle: BGBl. 2026 I Nr. 326, S. 51)
+
+Herrn/Frau .................................................................................................................................................................................................................................................................................
+
+(Vorname, Name – gegebenenfalls abweichender Geburtsname)
+
+geboren am ......................................................................................................................................................... in .................................................................................................................
+
+wird gemäß § 13 Absatz 1/1a/3a des Gesetzes über die Ausübung der Zahnheilkunde die Erlaubnis zur Ausübung der Zahnheilkunde
+
+in/an .................................................................................................................................................................................................................................................................................
+
+für die Zeit vom ................................................................................................................................................... bis ...................................................................................................... widerruflich/unbefristet erteilt.
+
+Nebenbestimmungen:
+
+.................................................................................................................................................................................................................................................................................
+
+Die Erlaubnis umfasst zudem die Tätigkeit im Land .....................................................................................................................................................................................................
+
+/in den Ländern .........................................................................................................................................................................................................................................................
+
+/die bundesweite Tätigkeit als ..........................................................................................................................................................................................................................................................................
+
+| Ort, Datum .................................................................................................................................................................................. , ................................................................................................................................... |  |
+| --- | --- |
+|  | ......................................................................................................................................................................................... |
+| Siegel | (Unterschrift oder qualifizierte elektronische Signatur der zuständigen Behörde) |
 
 _______________
 
-### Anlage 24 — (zu § 127 Absatz 7)
+Nicht Zutreffendes streichen.
 
-_________________
+### Anlage 24 — (weggefallen)
 
-### Anlage 25 — (zu § 132 Absatz 5)
+### Anlage 25 — (zu § 132 Absatz 5) Erlaubnis nach § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde
+
+(Fundstelle: BGBl. 2026 I Nr. 326, S. 52)
+
+Herrn/Frau ..........................................................................................................................................................................................................................................................
+
+(Vorname, Name – gegebenenfalls abweichender Geburtsname)
+
+geboren am ..................................................................................................................................................... in .............................................................................................
+
+wird gemäß § 13 Absatz 4 des Gesetzes über die Ausübung der Zahnheilkunde die Erlaubnis zur Ausübung der Zahnheilkunde für die Tätigkeit, die zum Abschluss der zahnärztlichen Ausbildung
+
+in .................................................................................................................................................................................................. erforderlich ist,
+
+für die Zeit vom ............................................................................................................................................ bis ............................................................................................ widerruflich erteilt.
+
+Die Erlaubnis ist beschränkt auf eine nicht selbständige und nicht leitende Tätigkeit unter Aufsicht, Anleitung und Verantwortung von Zahnärzten und Zahnärztinnen, die eine Approbation oder eine unbeschränkte Berufserlaubnis besitzen.
+
+Die Tätigkeit darf nur in/an .............................................................................................................................................................................................................. verrichtet werden.
+
+| Ort, Datum ............................................................................................................................................................. , .............................................................................................................................................. |  |
+| --- | --- |
+|  | .................................................................................................................................................................................................... |
+| Siegel | (Unterschrift oder qualifizierte elektronische Signatur der zuständigen Behörde) |
+
+### Anlage 26 — (zu § 132d Absatz 3) Erlaubnis zur partiellen Berufsausübung nach § 13a des Gesetzes über die Ausübung der Zahnheilkunde
+
+(Fundstelle: BGBl. 2026 I Nr. 326, S. 53)
+
+Herrn/Frau ............................................................................................................................................................................................................................................................................
+
+(Vorname, Name – gegebenenfalls abweichender Geburtsname)
+
+geboren am ........................................................................................................................................... in ........................................................................................................................
+
+wird gemäß § 13a des Gesetzes über die Ausübung der Zahnheilkunde die Erlaubnis zur partiellen Berufsausübung erteilt.
+
+Die zulässige partielle Berufsausübung beschränkt sich auf folgende Tätigkeit(en) und Beschäftigungsstelle(n):
+
+..........................................................................................................................................................................................................................................................................................
+
+Die partielle Berufsausübung erfolgt unter der Berufsbezeichnung des Staats, in dem die Berufsqualifikation erworben worden ist, sowie mit dem Hinweis auf den Namen dieses Staats und die oben genannte(n) Tätigkeit(en) und Beschäftigungsstelle(n), wie folgt:
+
+.........................................................................................................................................................................................................................................................................................
+
+Es wird auf die Pflicht hingewiesen, den Dienstleistungsempfängern eindeutig den Umfang der beruflichen Tätigkeit anzugeben (Artikel 4f Absatz 5 Satz 3 der Richtlinie 2005/36/EG).
+
+| Ort, Datum ........................................................................................................................................... , ........................................................................................................................................... |  |
+| --- | --- |
+|  | ........................................................................................................................................... |
+| Siegel | (Unterschrift oder qualifizierte elektronische Signatur der zuständigen Behörde) |

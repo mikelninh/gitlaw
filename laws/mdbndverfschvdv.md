@@ -3,6 +3,7 @@
 **Abkürzung:** MDBNDVerfSchVDV
 **Ausfertigungsdatum:** 2019-08-09
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 25 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-7-9-2 v. 22.6.2004 I 1303 (LAP-mDBNDV) und V 2030-7-4-1 v. 15.10.2001 I 2652 (LAP-mDVerfSchV)
 
 ---
 
@@ -70,6 +71,28 @@ Erholungsurlaub wird in der Regel während der berufspraktischen Ausbildung gew�
 
 ### § 8 — Bewertung der Leistungen in der Ausbildung und in den Prüfungen
 
+(1) Die Leistungen der Anwärterinnen und Anwärter in der Ausbildung und in den Prüfungen werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Für die Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Anforderungen Punkte zugeordnet. Dabei sind der Schwierigkeitsgrad der Anforderungen und die erforderliche Bearbeitungszeit zu berücksichtigen. Die erreichbare Punktzahl bei schriftlichen Leistungen beträgt in der Regel 100 Punkte.
 
 (3) Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt.
@@ -126,11 +149,15 @@ Erholungsurlaub wird in der Regel während der berufspraktischen Ausbildung gew�
 
 3. einer Beamtin oder einem Beamten des mittleren oder gehobenen nichttechnischen Verwaltungsdienstes des Bundes.
 
+In begründeten Fällen können zwei Mitglieder der Auswahlkommission Tarifbeschäftigte oder Soldatinnen oder Soldaten sein, wenn sie über die erforderliche Qualifikation verfügen.
+
 (3) Die Dienstbehörde kann festlegen, dass eine Auswahlkommission abweichend von Absatz 2 Satz 1 nur aus folgenden Mitgliedern besteht:
 
 1. einer Beamtin oder einem Beamten des gehobenen oder höheren nichttechnischen Verwaltungsdienstes des Bundes als Vorsitzender oder Vorsitzendem und
 
 2. einer Beamtin oder einem Beamten des gehobenen oder mittleren nichttechnischen Verwaltungsdienstes des Bundes.
+
+Eines der Mitglieder kann Arbeitnehmerin oder Arbeitnehmer oder Soldatin oder Soldat sein, wenn sie oder er über die erforderliche Qualifikation verfügt.
 
 (4) Die Dienstbehörde bestellt die Mitglieder der Auswahlkommission und eine ausreichende Anzahl von Ersatzmitgliedern für die Dauer von fünf Jahren. Wiederbestellung ist zulässig.
 
@@ -232,6 +259,17 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn die erforderliche 
 
 (3) Die fachtheoretische Ausbildung unterteilt sich in drei Abschnitte. Die berufspraktische Ausbildung unterteilt sich in zwei Abschnitte.
 
+(4) Die Abfolge und die Dauer der einzelnen Abschnitte sind wie folgt festgesetzt:
+
+|  | Abschnitt | Dauer |
+| --- | --- | --- |
+|  | 1 | 2 |
+| 1 | fachtheoretische Ausbildung: Grundlehrgang | drei Monate |
+| 2 | berufspraktische Ausbildung: Praktikum I | vier Monate |
+| 3 | fachtheoretische Ausbildung: Aufbaulehrgang | drei Monate |
+| 4 | berufspraktische Ausbildung: Praktikum II | zehn Monate |
+| 5 | fachtheoretische Ausbildung: Abschlusslehrgang | vier Monate |
+
 (5) Die Dauer der fachtheoretischen Ausbildung beträgt insgesamt mindestens 900 Lehrstunden.
 
 (6) Für die Lehrveranstaltungen können digitale Lehrformate genutzt werden, wenn die Vorgaben zum Umgang mit Verschlusssachen berücksichtigt werden.
@@ -244,9 +282,21 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn die erforderliche 
 
 1. die Fächer und Inhalte der Lehrgänge der fachtheoretischen Ausbildung,
 
-2. die Verteilung der Fächer und Inhalte der fachtheoretischen Ausbildung auf die beiden Fachrichtungen, und zwar welche Fächer und Inhalte a)in beiden Fachrichtungen vermittelt werden,b)nur in der Fachrichtung „Bundesnachrichtendienst“ vermittelt werden undc)nur in der Fachrichtung „Verfassungsschutz“ vermittelt werden, in beiden Fachrichtungen vermittelt werden, nur in der Fachrichtung „Bundesnachrichtendienst“ vermittelt werden und nur in der Fachrichtung „Verfassungsschutz“ vermittelt werden,
+2. die Verteilung der Fächer und Inhalte der fachtheoretischen Ausbildung auf die beiden Fachrichtungen, und zwar welche Fächer und Inhalte
 
-3. die Absolvierung von Leistungstests während der fachtheoretischen Ausbildung, und zwar insbesondere a)wie viele Leistungstests zu absolvieren sind,b)in welchen Fächern die Leistungstests zu absolvieren sind undc)in welcher Form die Leistungstests zu absolvieren sind, sowie wie viele Leistungstests zu absolvieren sind, in welchen Fächern die Leistungstests zu absolvieren sind und in welcher Form die Leistungstests zu absolvieren sind, sowie
+a) in beiden Fachrichtungen vermittelt werden,
+
+b) nur in der Fachrichtung „Bundesnachrichtendienst“ vermittelt werden und
+
+c) nur in der Fachrichtung „Verfassungsschutz“ vermittelt werden,
+
+3. die Absolvierung von Leistungstests während der fachtheoretischen Ausbildung, und zwar insbesondere
+
+a) wie viele Leistungstests zu absolvieren sind,
+
+b) in welchen Fächern die Leistungstests zu absolvieren sind und
+
+c) in welcher Form die Leistungstests zu absolvieren sind, sowie
 
 4. die Fächer und Inhalte der praxisbezogenen Lehrveranstaltungen.
 
@@ -384,7 +434,13 @@ Für die Organisation und Durchführung der fachtheoretischen Ausbildung ist das
 
 3. die inhaltlichen Anforderungen an die Praktika sowie
 
-4. die Absolvierung von Leistungstests während der praxisbezogenen Lehrveranstaltungen, insbesondere a)wie viele Leistungstests zu absolvieren sind,b)in welchen Fächern die Leistungstests zu absolvieren sind undc)in welcher Form die Leistungstests zu absolvieren sind. wie viele Leistungstests zu absolvieren sind, in welchen Fächern die Leistungstests zu absolvieren sind und in welcher Form die Leistungstests zu absolvieren sind.
+4. die Absolvierung von Leistungstests während der praxisbezogenen Lehrveranstaltungen, insbesondere
+
+a) wie viele Leistungstests zu absolvieren sind,
+
+b) in welchen Fächern die Leistungstests zu absolvieren sind und
+
+c) in welcher Form die Leistungstests zu absolvieren sind.
 
 ### § 35 — Ausbildungsplan für die Praktika
 
@@ -414,9 +470,17 @@ Für die Organisation und Durchführung der fachtheoretischen Ausbildung ist das
 
 (2) In dem Zeugnis sind anzugeben
 
-1. für die Praktika a)die Rangpunkte jeder bewerteten Ausbildungsstation undb)die Rangpunktzahl der Praktika und die Rangpunkte jeder bewerteten Ausbildungsstation und die Rangpunktzahl der Praktika und
+1. für die Praktika
 
-2. für die praxisbezogenen Lehrveranstaltungen a)die Rangpunkte jedes Leistungstests undb)die Rangpunktzahl der Leistungstests in den praxisbezogenen Lehrveranstaltungen. die Rangpunkte jedes Leistungstests und die Rangpunktzahl der Leistungstests in den praxisbezogenen Lehrveranstaltungen.
+a) die Rangpunkte jeder bewerteten Ausbildungsstation und
+
+b) die Rangpunktzahl der Praktika und
+
+2. für die praxisbezogenen Lehrveranstaltungen
+
+a) die Rangpunkte jedes Leistungstests und
+
+b) die Rangpunktzahl der Leistungstests in den praxisbezogenen Lehrveranstaltungen.
 
 (3) Die Rangpunktzahl der Praktika ist das arithmetische Mittel der Einzelbewertungen der bewerteten Ausbildungsstationen.
 
@@ -467,6 +531,8 @@ Das Prüfungsamt am Zentrum für Nachrichtendienstliche Aus- und Fortbildung org
 1. als Erstprüfende oder Erstprüfender eine Beamtin oder ein Beamter des gehobenen oder des höheren nichttechnischen Verwaltungsdienstes des Bundes und
 
 2. als Zweitprüfende oder Zweitprüfender eine Beamtin oder ein Beamter des gehobenen oder des höheren nichttechnischen Verwaltungsdienstes des Bundes.
+
+Eine oder einer der beiden Prüfenden kann auch Tarifbeschäftigte oder Tarifbeschäftigter oder Soldatin oder Soldat sein.
 
 (3) Im Einvernehmen mit der Dienstbehörde kann das Prüfungsamt festlegen, dass nur eine Prüfende oder ein Prüfender bestellt wird. In diesem Fall kann die oder der Prüfende auch Tarifbeschäftigte oder Tarifbeschäftigter oder Soldatin oder Soldat sein. Die oder der Prüfende wird vom Prüfungsamt bestellt.
 
@@ -540,6 +606,8 @@ Die Laufbahnprüfung besteht aus einer schriftlichen und einer mündlichen Absch
 
 2. als Zweitprüfende oder Zweitprüfender eine Beamtin oder ein Beamter des gehobenen oder des höheren nichttechnischen Verwaltungsdienstes des Bundes.
 
+Die oder der Zweitprüfende kann jedoch auch Tarifbeschäftigte oder Tarifbeschäftigter oder Soldatin oder Soldat sein.
+
 ### § 52 — Rangpunktzahl der schriftlichen Abschlussprüfung
 
 Aus den Bewertungen der Klausuren der schriftlichen Abschlussprüfung wird eine Rangpunktzahl berechnet, die das arithmetische Mittel der Bewertungen der einzelnen Klausuren ist.
@@ -575,6 +643,8 @@ Gleichzeitig mit der Zulassung oder Nichtzulassung zur mündlichen Abschlussprü
 2. einer Beamtin oder einem Beamten des gehobenen oder höheren Dienstes als Beisitzender oder Beisitzendem und
 
 3. einer Beamtin oder einem Beamten des gehobenen Dienstes als Beisitzender oder Beisitzendem.
+
+Eine oder einer der beiden Beisitzenden kann auch Tarifbeschäftigte oder Tarifbeschäftigter oder Soldatin oder Soldat sein. Mindestens ein Mitglied einer Prüfungskommission soll Dozentin oder Dozent des Zentrums für Nachrichtendienstliche Aus- und Fortbildung sein.
 
 (3) Die Mitglieder der Prüfungskommission müssen mindestens die Befähigung für die Laufbahn des gehobenen nichttechnischen Verwaltungsdienstes des Bundes, einen Bachelorabschluss oder eine gleichwertige Qualifikation besitzen.
 
@@ -642,7 +712,7 @@ Gleichzeitig mit der Zulassung oder Nichtzulassung zur mündlichen Abschlussprü
 
 Die mündliche Abschlussprüfung hat bestanden, wer in der mündlichen Abschlussprüfung mindestens eine Rangpunktzahl von 5,00 erreicht hat.
 
-## Unterabschnitt 4: Bestehen der Laufbahnprüfung,
+## Unterabschnitt 4: Bestehen der Laufbahnprüfung, Wiederholung der Laufbahnprüfung, Abschlusszeugnis, Bescheid über die nichtbestandene Laufbahnprüfung
 
 ### § 62 — Bestehen der Laufbahnprüfung und Abschlussnote
 

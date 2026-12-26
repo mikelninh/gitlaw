@@ -29,17 +29,47 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 (2) In die vorsorgende Klimaanpassungsstrategie sind mindestens folgende Cluster und ihnen zugeordnete Handlungsfelder aufzunehmen:
 
-1. das Cluster Infrastruktur mit folgenden Handlungsfeldern: a)Energieinfrastruktur,b)Gebäude undc)Verkehr und Verkehrsinfrastruktur, Energieinfrastruktur, Gebäude und Verkehr und Verkehrsinfrastruktur,
+1. das Cluster Infrastruktur mit folgenden Handlungsfeldern:
 
-2. das Cluster Land und Landnutzung mit folgenden Handlungsfeldern: a)biologische Vielfalt,b)Boden,c)Landwirtschaft undd)Wald und Forstwirtschaft, biologische Vielfalt, Boden, Landwirtschaft und Wald und Forstwirtschaft,
+a) Energieinfrastruktur,
+
+b) Gebäude und
+
+c) Verkehr und Verkehrsinfrastruktur,
+
+2. das Cluster Land und Landnutzung mit folgenden Handlungsfeldern:
+
+a) biologische Vielfalt,
+
+b) Boden,
+
+c) Landwirtschaft und
+
+d) Wald und Forstwirtschaft,
 
 3. das Cluster menschliche Gesundheit und Pflege,
 
-4. das Cluster Stadtentwicklung, Raumplanung und Bevölkerungsschutz mit folgenden Handlungsfeldern: a)Bevölkerungs- und Katastrophenschutz,b)Raumplanung undc)Stadt- und Siedlungsentwicklung, Bevölkerungs- und Katastrophenschutz, Raumplanung und Stadt- und Siedlungsentwicklung,
+4. das Cluster Stadtentwicklung, Raumplanung und Bevölkerungsschutz mit folgenden Handlungsfeldern:
 
-5. das Cluster Wasser mit folgenden Handlungsfeldern: a)Fischerei,b)Küsten- und Meeresschutz undc)Wasserhaushalt und Wasserwirtschaft, einschließlich Hoch- und Niedrigwasserrisikomanagement sowie Starkregenrisikomanagement, Fischerei, Küsten- und Meeresschutz und Wasserhaushalt und Wasserwirtschaft, einschließlich Hoch- und Niedrigwasserrisikomanagement sowie Starkregenrisikomanagement,
+a) Bevölkerungs- und Katastrophenschutz,
 
-6. das Cluster Wirtschaft mit folgenden Handlungsfeldern: a)Finanzwirtschaft undb)Industrie und Gewerbe sowie Finanzwirtschaft und Industrie und Gewerbe sowie
+b) Raumplanung und
+
+c) Stadt- und Siedlungsentwicklung,
+
+5. das Cluster Wasser mit folgenden Handlungsfeldern:
+
+a) Fischerei,
+
+b) Küsten- und Meeresschutz und
+
+c) Wasserhaushalt und Wasserwirtschaft, einschließlich Hoch- und Niedrigwasserrisikomanagement sowie Starkregenrisikomanagement,
+
+6. das Cluster Wirtschaft mit folgenden Handlungsfeldern:
+
+a) Finanzwirtschaft und
+
+b) Industrie und Gewerbe sowie
 
 7. ein Cluster mit übergreifenden Handlungsfeldern, wie beispielsweise vulnerable Gruppen oder Arbeitsschutz.
 
@@ -53,7 +83,9 @@ Im Sinne dieses Gesetzes ist oder sind:
 
 4. gibt Empfehlungen zu Maßnahmen, die in die Zuständigkeit der Länder fallen, und
 
-5. legt einen Mechanismus zur Bewertung der Fortschritte in der Zielerreichung fest. Im Rahmen der Benennung von Maßnahmen nach Satz 1 Nummer 3 und der Empfehlung von Maßnahmen nach Satz 1 Nummer 4 sollen im Fall des Vorliegens mehrerer gleich geeigneter Maßnahmen nachhaltige Anpassungsmaßnahmen Vorrang haben, insbesondere solche, die ausgeprägte Synergien zu den Bereichen des natürlichen Klimaschutzes, des Schutzes der biologischen Vielfalt, des resilienten Wasserhaushalts, der blau-grünen Infrastruktur oder der nachhaltigen Stadt- und Siedlungsentwicklung aufweisen.
+5. legt einen Mechanismus zur Bewertung der Fortschritte in der Zielerreichung fest.
+
+Im Rahmen der Benennung von Maßnahmen nach Satz 1 Nummer 3 und der Empfehlung von Maßnahmen nach Satz 1 Nummer 4 sollen im Fall des Vorliegens mehrerer gleich geeigneter Maßnahmen nachhaltige Anpassungsmaßnahmen Vorrang haben, insbesondere solche, die ausgeprägte Synergien zu den Bereichen des natürlichen Klimaschutzes, des Schutzes der biologischen Vielfalt, des resilienten Wasserhaushalts, der blau-grünen Infrastruktur oder der nachhaltigen Stadt- und Siedlungsentwicklung aufweisen.
 
 (4) Die Länder, Verbände und die Öffentlichkeit sind bei der Festlegung von messbaren Zielen und den entsprechenden Indikatoren sowie bei der Auswahl von Maßnahmen zu beteiligen.
 
@@ -104,6 +136,8 @@ Juristische Personen des öffentlichen Rechts unter der Aufsicht des Bundes soll
 3. Bodenerosion oder
 
 4. Erzeugung oder Verstärkung eines lokalen Wärmeinsel-Effekts.
+
+Dabei ist zu berücksichtigen, dass Versickerungs-, Speicher- und Verdunstungsflächen im Rahmen einer wassersensiblen Entwicklung so weit wie möglich erhalten werden.
 
 (2) Soweit Planungen und Entscheidungen der Träger öffentlicher Aufgaben nach der Maßgabe von Fachgesetzen oder anerkannten Regeln der Technik erfolgen, die der Zielsetzung von Absatz 1 entsprechen, ist Absatz 1 durch die Anwendung dieser Fachgesetze oder anerkannten Regeln der Technik Rechnung getragen.
 

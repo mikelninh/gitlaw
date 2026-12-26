@@ -20,6 +20,8 @@ Bei der Anwendung dieses Gesetzes gelten die Begriffsbestimmungen des Artikels 3
 
 (2) Zuständig für die Entgegennahme der Meldungen der Wirtschaftsteilnehmer nach Artikel 9 Absatz 4 der Verordnung (EU) 2019/1148 ist die Kontaktstelle des Landes, in dem der Wirtschaftsteilnehmer seinen Geschäftssitz hat. Zuständig für die Entgegennahme der Meldungen der Online-Marktplätze nach Artikel 9 Absatz 4 der Verordnung (EU) 2019/1148 ist die Kontaktstelle des Landes, in dem die vom Besteller angegebene Lieferadresse liegt. Sofern die Lieferadresse im Falle des Satzes 2 außerhalb des Geltungsbereichs dieses Gesetzes liegt, ist die Kontaktstelle des Landes zuständig, in dem der Online-Marktplatz seinen inländischen Geschäftssitz hat. Zuständig für die Entgegennahme der Meldungen der Wirtschaftsteilnehmer oder gewerblichen Verwender nach Artikel 9 Absatz 5 der Verordnung (EU) 2019/1148 ist die Kontaktstelle des Landes, in dem das Abhandenkommen erfolgte oder der betreffende Diebstahl begangen wurde.
 
+(3) Jede Kontaktstelle nach Absatz 1 muss jeweils eine eindeutig festgelegte E-Mail-Adresse und eine bestimmte Telefonnummer für die Annahme der Meldungen nach Artikel 9 der Verordnung (EU) 2019/1148 bereitstellen. Die Kontaktstellen haben die E-Mail-Adresse und die Telefonnummer für Wirtschaftsteilnehmer, Online-Marktplätze und gewerbliche Verwender leicht erkennbar, unmittelbar erreichbar und ständig verfügbar zu halten.
+
 ### § 4 — Datenverarbeitung durch die Kontaktstellen
 
 Die Kontaktstellen dürfen in den Meldungen nach Artikel 9 der Verordnung (EU) 2019/1148 enthaltene personenbezogene Daten speichern, mit automatisiert geführten Dateien abgleichen, in sonstiger Weise verarbeiten und an andere in- oder ausländische Gefahrenabwehrbehörden übermitteln, soweit dies
@@ -27,6 +29,8 @@ Die Kontaktstellen dürfen in den Meldungen nach Artikel 9 der Verordnung (EU) 2
 1. zur Verhinderung der Verwendung von Ausgangsstoffen für die unerlaubte Herstellung von Explosivstoffen oder
 
 2. zur Verhütung von Straftaten unter Verwendung von Ausgangstoffen für Explosivstoffe
+
+erforderlich ist. Weitergehende Befugnisse der Kontaktstellen aufgrund der Strafprozessordnung sowie der Landesgesetze zum Schutz der öffentlichen Sicherheit und Ordnung bleiben unberührt. Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben unberührt.
 
 ### § 5 — Inspektionsbehörden
 
@@ -43,6 +47,8 @@ Die Landesregierungen haben für den Vollzug der Verordnung (EU) 2019/1148 zust�
 2. bei Unklarheiten über den Inhalt von Behältnissen nach ihrer Auswahl von den nach Absatz 1 Satz 1 Auskunftspflichtigen Proben von Stoffen, Gemischen und Erzeugnissen verlangen, selbst entnehmen, prüfen und auf Kosten des nach Absatz 1 Satz 1 Auskunftspflichtigen durch einen von der Behörde zu bestimmenden Sachverständigen prüfen lassen sowie
 
 3. in die geschäftlichen Unterlagen der nach Absatz 1 Satz 1 Auskunftspflichtigen Einsicht nehmen.
+
+Die beauftragten Personen sind befugt, verdeckte Testkäufe durchzuführen. Zur Verhütung dringender Gefahren durch den Missbrauch von Ausgangsstoffen für Explosivstoffe können die Maßnahmen nach Satz 1 auch in Wohnräumen und zu jeder Tages- und Nachtzeit getroffen werden. Das Grundrecht des Artikels 13 des Grundgesetzes auf Unverletzlichkeit der Wohnung wird insoweit eingeschränkt.
 
 (3) Die den nach Absatz 1 Satz 1 Auskunftspflichtigen durch die Entnahme von Proben von Stoffen, Gemischen und Erzeugnissen entstehenden eigenen Aufwendungen haben diese selbst zu tragen.
 
@@ -78,6 +84,8 @@ Wirtschaftsteilnehmer, Online-Marktplätze sowie gewerbliche Verwender sind verp
 
 3. Maßnahmen nach § 6 Absatz 2 zu dulden und bei der Durchführung der Überwachung mitzuwirken, insbesondere auf Verlangen der mit der Überwachung beauftragten Personen die Stellen zu bezeichnen, an denen sie den Verkehr mit Ausgangsstoffen durchführen, umfriedete Grundstücke, Gebäude, Räume, Behälter und Behältnisse zu öffnen, Unterlagen vorzulegen sowie die Entnahme von Proben zu ermöglichen.
 
+Die Pflicht zur Duldung und Mitwirkung nach Satz 1 Nummer 3 gilt auch für Mitglieder der Allgemeinheit.
+
 ### § 9 — Identitätsnachweis beim Erwerb von Ausgangsstoffen für Explosivstoffe
 
 (1) Wirtschaftsteilnehmer und Online-Marktplätze sind berechtigt, sich vor der Überlassung eines regulierten Ausgangsstoffes für Explosivstoffe an Mitglieder der Allgemeinheit zur Überprüfung der Identität des Erwerbers einen gültigen amtlichen Ausweis vorlegen zu lassen.
@@ -95,6 +103,8 @@ Ein Genehmigungssystem im Sinne von Artikel 5 Absatz 3 der Verordnung (EU) 2019/
 1. Schulungsmaßnahmen nach Artikel 10 Absatz 1 Satz 1 für ihre eigenen Behörden sowie
 
 2. Sensibilisierungsmaßnahmen nach Artikel 10 Absatz 2 für Wirtschaftsteilnehmer mit Geschäftssitz in dem jeweiligen Land
+
+als eigene Angelegenheit durch.
 
 (2) Die Schulungsmaßnahmen für die Behörden des Bundes werden vom Bundeskriminalamt durchgeführt. An den Schulungsmaßnahmen nach Satz 1 können nach Maßgabe freier Plätze auch Mitarbeiter von Behörden der Länder teilnehmen.
 

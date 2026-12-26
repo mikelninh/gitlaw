@@ -12,3 +12,5 @@
 (2) Die mit glattem Rand geprägten Münzen bestehen aus einem Eisenkern mit einer beiderseitigen Kupferplattierung. Die Münzen haben einen Durchmesser von 16,5 Millimeter und ein Gewicht von 2 Gramm.
 
 (3) Die Münzen tragen auf der Wertseite innerhalb des erhabenen Randes in der oberen Hälfte beiderseits je eine Ährengarbe, zwischen deren oberen Enden sich das Münzzeichen befindet. Am unteren Rand ist in Balkenschrift das Wort "PFENNIG" angebracht. In der Mitte befindet sich als arabische Ziffer die Wertbezeichnung "1".
+
+(4) Auf der Schauseite befindet sich im oberen Teil innerhalb des erhabenen Randes in Balkenschrift die Umschrift "BANK DEUTSCHER LÄNDER" und am unteren Rand, durch je einen Punkt von der Umschrift getrennt, die Jahreszahl. Die Mitte zeigt einen aufrecht stehenden fünfblättrigen Eichenzweig. Bank deutscher Länder

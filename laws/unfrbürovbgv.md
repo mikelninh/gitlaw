@@ -2,7 +2,7 @@
 
 **Abkürzung:** UNFrBüroVbgV
 **Ausfertigungsdatum:** 2025-10-09
-**Stand:** Die V tritt gem. Art. 3 Abs. 2 an dem Tag außer Kraft, an dem die durch Notenwechsel geschlossene Vereinbarung außer Kraft tritt
+**Hinweis:** Die V tritt gem. Art. 3 Abs. 2 an dem Tag außer Kraft, an dem die durch Notenwechsel geschlossene Vereinbarung außer Kraft tritt; V in Kraft gem. Art. 3 Abs. 1 dieser V iVm Bek. v. 31.10.2025 II Nr. 279 mWv 23.10.2025
 
 ---
 

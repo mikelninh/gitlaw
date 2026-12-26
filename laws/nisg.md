@@ -3,6 +3,7 @@
 **Abkürzung:** NiSG
 **Ausfertigungsdatum:** 2009-07-29
 **Stand:** Zuletzt geändert durch Art. 9a G v. 28.4.2020 I 960
+**Hinweis:** Mittelbare Änderung durch Art. 15 Abs. 2 Nr. 1 G v. 19.5.2020 I 1018 ist berücksichtigt
 
 ---
 
@@ -34,6 +35,8 @@
 
 2. wer sonst zur Ausübung des ärztlichen oder zahnärztlichen Berufs berechtigt ist
 
+und über die erforderliche Fachkunde verfügt, um die Risiken der jeweiligen Anwendung nichtionisierender Strahlung für den Menschen beurteilen zu können. Die nach Satz 1 erforderliche Fachkunde ist gegenüber der zuständigen Behörde auf Verlangen nachzuweisen.
+
 (3) Die rechtfertigende Indikation nach Absatz 1 ist die Entscheidung, dass und in welcher Weise nichtionisierende Strahlung am Menschen in der Heil- oder Zahnheilkunde angewendet wird. Sie erfordert die Feststellung, dass der gesundheitliche Nutzen einer Anwendung nichtionisierender Strahlung am Menschen größer ist als ihr Risiko.
 
 (4) Bei Anwendungen nach Absatz 1 sind die in einer Rechtsverordnung nach § 5 festgelegten weiteren Anforderungen einzuhalten.
@@ -54,7 +57,11 @@ Die Benutzung von Anlagen nach § 3 zur Bestrahlung der Haut mit künstlicher ul
 
 2. welche Anforderungen an die erforderliche Fachkunde der berechtigten Person zu stellen sind und wie diese Fachkunde gegenüber der zuständigen Behörde nachzuweisen ist und
 
-3. dass die zuständigen Behörden ärztliche und zahnärztliche Stellen bestimmen und festlegen können, a)dass und auf welche Weise diese Prüfungen durchführen, mit denen sichergestellt wird, dass bei der Anwendung nichtionisierender Strahlung in der Heil- und Zahnheilkunde die Erfordernisse der medizinischen Wissenschaft beachtet werden und die angewendeten Verfahren und eingesetzten Anlagen den jeweiligen notwendigen Qualitätsstandards zur Gewährleistung einer möglichst geringen Strahlenbelastung von Patientinnen und Patienten entsprechen, undb)dass und auf welche Weise die Ergebnisse der Prüfungen den zuständigen Behörden mitgeteilt werden. dass und auf welche Weise diese Prüfungen durchführen, mit denen sichergestellt wird, dass bei der Anwendung nichtionisierender Strahlung in der Heil- und Zahnheilkunde die Erfordernisse der medizinischen Wissenschaft beachtet werden und die angewendeten Verfahren und eingesetzten Anlagen den jeweiligen notwendigen Qualitätsstandards zur Gewährleistung einer möglichst geringen Strahlenbelastung von Patientinnen und Patienten entsprechen, und dass und auf welche Weise die Ergebnisse der Prüfungen den zuständigen Behörden mitgeteilt werden.
+3. dass die zuständigen Behörden ärztliche und zahnärztliche Stellen bestimmen und festlegen können,
+
+a) dass und auf welche Weise diese Prüfungen durchführen, mit denen sichergestellt wird, dass bei der Anwendung nichtionisierender Strahlung in der Heil- und Zahnheilkunde die Erfordernisse der medizinischen Wissenschaft beachtet werden und die angewendeten Verfahren und eingesetzten Anlagen den jeweiligen notwendigen Qualitätsstandards zur Gewährleistung einer möglichst geringen Strahlenbelastung von Patientinnen und Patienten entsprechen, und
+
+b) dass und auf welche Weise die Ergebnisse der Prüfungen den zuständigen Behörden mitgeteilt werden.
 
 (2) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates zu bestimmen, dass zum Schutz der Menschen vor schädlichen Wirkungen nichtionisierender Strahlung der Betrieb von Anlagen nach § 3 bestimmten Anforderungen genügen muss, insbesondere
 
@@ -64,11 +71,15 @@ Die Benutzung von Anlagen nach § 3 zur Bestrahlung der Haut mit künstlicher ul
 
 3. in welchen zeitlichen Abständen die Anlagen einer technischen Überprüfung zu unterziehen sind,
 
-4. a)welche Beratungs- und Informationspflichten zu erfüllen sind und unter welchen Voraussetzungen von diesen abgesehen werden kann undb)welche Warnhinweise anzubringen sind und unter welchen Voraussetzungen von diesen abgesehen werden kann, welche Beratungs- und Informationspflichten zu erfüllen sind und unter welchen Voraussetzungen von diesen abgesehen werden kann und welche Warnhinweise anzubringen sind und unter welchen Voraussetzungen von diesen abgesehen werden kann,
+4. a) welche Beratungs- und Informationspflichten zu erfüllen sind und unter welchen Voraussetzungen von diesen abgesehen werden kann und
+
+b) welche Warnhinweise anzubringen sind und unter welchen Voraussetzungen von diesen abgesehen werden kann,
 
 5. welche Anforderungen zum Schutz von Minderjährigen an den Betrieb von Anlagen zu stellen sind, die nicht von § 4 erfasst werden,
 
-6. a)welche Anforderungen an die erforderlichen fachlichen Kenntnisse von im Betrieb tätigen Personen zu stellen undb)welche Nachweise gegenüber der zuständigen Behörde zu erbringen sind. welche Anforderungen an die erforderlichen fachlichen Kenntnisse von im Betrieb tätigen Personen zu stellen und welche Nachweise gegenüber der zuständigen Behörde zu erbringen sind.
+6. a) welche Anforderungen an die erforderlichen fachlichen Kenntnisse von im Betrieb tätigen Personen zu stellen und
+
+b) welche Nachweise gegenüber der zuständigen Behörde zu erbringen sind.
 
 ### § 6 — Befugnisse der zuständigen Behörden
 

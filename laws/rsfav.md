@@ -23,6 +23,8 @@ Zur Verhinderung oder Beseitigung von Missständen im Sinne des § 19 Absatz 1 d
 
 3. dem Treuhänder für das Fondsvermögen (§ 11).
 
+Satz 1 gilt auch für Maßnahmen gegenüber sonstigen Personen, die nach den Bestimmungen des Reisesicherungsfondsgesetzes oder der auf dessen Grundlage erlassenen Rechtsverordnungen Aufgaben wahrnehmen oder Pflichten innehaben. Hierunter fallen auch Dritte, auf die der Reisesicherungsfonds Funktionen ausgegliedert hat.
+
 ### § 3 — Informationsverlangen der Aufsichtsbehörde
 
 (1) Die Aufsichtsbehörde kann vom Reisesicherungsfonds sowie von Dritten, auf die der Reisesicherungsfonds Funktionen ausgegliedert hat, alle Informationen verlangen, die sie zur Erfüllung ihrer Aufgaben benötigt. Die Aufsichtsbehörde kann dem Reisesicherungsfonds und Dritten gemäß Satz 1 für die Übermittlung der Informationen eine Frist setzen und geeignete Vorgaben zur Form machen, in der die Informationen zu übermitteln sind.
@@ -160,6 +162,8 @@ Das Fondsvermögen muss risikoarm, hochliquide und ausreichend diversifiziert an
 1. nach § 8 Absatz 2 sowie
 
 2. nach § 19 Absatz 1 Satz 2 des Reisesicherungsfondsgesetzes, die die Anlage des Fondsvermögens (§ 10) oder Auskunftsverlangen hierüber (§ 5) betreffen,
+
+haben keine aufschiebende Wirkung.
 
 ### § 14 — Inkrafttreten
 

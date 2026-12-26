@@ -60,6 +60,8 @@ Für die Versicherungs- und Beitragspflicht der Personen, die am 31. Dezember 19
 
 2. Sonderversorgungssystem wenigstens der Monatsbetrag, der sich auf der Grundlage der am 31. Dezember 1991 maßgebenden leistungsrechtlichen Regelungen des jeweiligen Versorgungssystems zum 1. Juli 1990 ergibt,
 
+höchstens jedoch der jeweilige Höchstbetrag nach § 10 Abs. 1 oder 2, um 6,84 vom Hundert zu erhöhen und solange zu zahlen, bis die nach den Vorschriften des Sechsten Buches Sozialgesetzbuch berechnete Rente diesen Betrag erreicht. Satz 1 gilt nur, wenn der Berechtigte oder die Person, von der sich die Berechtigung ableitet, einen Anspruch aus dem Versorgungssystem gehabt hätte, wenn die Regelungen der Versorgungssysteme weiter anzuwenden wären. Mindestens ist der anzupassende Betrag zu leisten. Die Anpassung erfolgt zum 1. Juli eines jeden Jahres mit dem aktuellen Rentenwert. Hierfür werden aus dem nach Satz 1 und 2 für den Monat Juli 1990 nach den Vorschriften des Beitrittsgebiets ermittelten Betrag persönliche Entgeltpunkte errechnet, indem dieser Betrag durch den aktuellen Rentenwert und den für die Rente nach dem Sechsten Buch Sozialgesetzbuch maßgebenden Rentenartfaktor geteilt wird. Unterschreitet der Monatsbetrag des angepassten Betrags den Monatsbetrag der nach den Sätzen 1 und 2 festgestellten Leistung, wird dieser so lange gezahlt, bis die angepasste Rente diesen Betrag erreicht. Die Sätze 1 bis 6 sind auch bei Beginn einer Rente wegen Todes nach den Vorschriften des Sechsten Buches Sozialgesetzbuch in der Zeit vom 1. Juli 1995 bis zum 31. Dezember 1996 anzuwenden, wenn der verstorbene Versicherte eine Rente bezogen hat, die unter Anwendung der Sätze 1 bis 6 oder des § 307b Abs. 6 des Sechsten Buches Sozialgesetzbuch festgestellt worden ist.
+
 (5) Für die Überführung der in Versorgungssystemen erworbenen Anwartschaften in die Rentenversicherung gelten die nachfolgenden Vorschriften über die Berücksichtigung von Zeiten der Zugehörigkeit zu einem Versorgungssystem.
 
 ### § 5 — Pflichtbeitragszeiten
@@ -98,6 +100,8 @@ Für die Versicherungs- und Beitragspflicht der Personen, die am 31. Dezember 19
 
 9. Staatsanwalt oder Richter der I-A-Senate,
 
+ist den Pflichtbeitragszeiten als Verdienst höchstens der jeweilige Betrag der Anlage 5 zugrunde zu legen.
+
 (3) (weggefallen)
 
 (4) Für Zeiten der Zugehörigkeit zu dem Versorgungssystem des ehemaligen Ministeriums für Staatssicherheit/Amtes für Nationale Sicherheit wird neben Arbeitsentgelt oder Arbeitseinkommen weiteres im Rahmen der Ausübung der Tätigkeit bezogenes Arbeitsentgelt oder Arbeitseinkommen nicht berücksichtigt. Für Zeiten nach Satz 1 wird ein Arbeitsentgelt oder Arbeitseinkommen nicht berücksichtigt, wenn für denselben Zeitraum Beitragszeiten in der gesetzlichen Rentenversicherung der Bundesrepublik Deutschland ohne das Beitrittsgebiet zu berücksichtigen sind. Soweit Arbeitsentgelt oder Arbeitseinkommen nach § 7 Abs. 1 Satz 2 den Pflichtbeitragszeiten als Verdienst zugrunde gelegt wird, gelten diese Zeiten als Zeiten der Zugehörigkeit zu dem Sonderversorgungssystem nach Anlage 2 Nr. 4.
@@ -111,6 +115,8 @@ Für die Versicherungs- und Beitragspflicht der Personen, die am 31. Dezember 19
 (8) Für die Zuordnung der Zeiten zur knappschaftlichen Rentenversicherung sind die Vorschriften des Sechsten Buches Sozialgesetzbuch anzuwenden. Im übrigen werden die Zeiten der allgemeinen Rentenversicherung zugeordnet.
 
 (9) Die Berechnungsgrundsätze des Sechsten Buches Sozialgesetzbuch sind anzuwenden.
+
+> § 6 Abs. 1 Satz 1 (iVm Anlage 3): Nach Maßgabe der Entscheidungsformel mit dem GG vereinbar gem. BVerfGE v. 28.4.1999 I 1092 - 1 BvR 1926/96, 1 BvR 485/97 - § 6 Abs. 2 Nr. 4: Nach Maßgabe der Entscheidungsformel mit dem GG vereinbar gem. BVerfGE v. 6.7.2010 I 1157 - 1 BvL 9/06, 1 BvL 2/08 -
 
 ### § 7 — Begrenzung des berücksichtigungsfähigen Entgelts
 
@@ -127,6 +133,8 @@ Für die Versicherungs- und Beitragspflicht der Personen, die am 31. Dezember 19
 1. über alle Tatsachen, die für die Durchführung der Überführung erforderlich sind, auf Verlangen unverzüglich Auskunft zu erteilen und
 
 2. auf Verlangen unverzüglich die Unterlagen vorzulegen, aus denen die Tatsachen hervorgehen.
+
+Die Versorgungsträger nach Absatz 4 Nr. 2 und 3 nehmen die Ermittlung der Daten unter Berücksichtigung der bei dem Beauftragten der Bundesregierung für die Unterlagen des Staatssicherheitsdienstes der ehemaligen Deutschen Demokratischen Republik vorhandenen Daten vor. Satz 6 gilt auch für den Versorgungsträger nach Absatz 4 Nr. 1, wenn ihm konkrete Anhaltspunkte dafür vorliegen, daß der Berechtigte oder die Person, von der sich die Berechtigung ableitet, zu dem in § 7 Abs. 2 genannten Personenkreis gehört.
 
 (2) Der Versorgungsträger hat dem für die Feststellung der Leistungen zuständigen Träger der Rentenversicherung das tatsächlich erzielte Arbeitsentgelt oder Arbeitseinkommen oder die Daten mitzuteilen, die sich nach Anwendung von §§ 6 Abs. 2 und 3 sowie 7 ergeben.
 
@@ -152,11 +160,21 @@ Für die Versicherungs- und Beitragspflicht der Personen, die am 31. Dezember 19
 
 (1) In die Rentenversicherung werden nicht überführt:
 
-1. Ansprüche auf Versorgungen aufgrund vorzeitiger Entlassung bei Erreichen besonderer Altersgrenzen oder bestimmter Dienstzeiten, insbesondere aufa)Übergangsrente, b)Vorruhestandsgeld, c)Invalidenrente bei Erreichen besonderer Altersgrenzen und d)befristete erweiterte Versorgung. Übergangsrente, Vorruhestandsgeld, Invalidenrente bei Erreichen besonderer Altersgrenzen und befristete erweiterte Versorgung.
+1. Ansprüche auf Versorgungen aufgrund vorzeitiger Entlassung bei Erreichen besonderer Altersgrenzen oder bestimmter Dienstzeiten, insbesondere auf
+
+a) Übergangsrente,
+
+b) Vorruhestandsgeld,
+
+c) Invalidenrente bei Erreichen besonderer Altersgrenzen und
+
+d) befristete erweiterte Versorgung.
 
 2. Ansprüche auf Invalidenteilrenten und Dienstbeschädigungsteilrenten.
 
 3. Ansprüche auf Elternrenten.
+
+Die Vorschriften des Ersten Buches Sozialgesetzbuch sind entsprechend anzuwenden. Die Leistungen nach Satz 1 gelten als Erwerbsersatzeinkommen im Sinne des § 18a Abs. 1 Nr. 2 des Vierten Buches Sozialgesetzbuch.
 
 (2) Leistungen nach Absatz 1, auf die am 31. Dezember 1991 Anspruch bestand, werden ab 1. Januar 1992 von der Deutschen Rentenversicherung Bund in der vom Versorgungsträger mitgeteilten Höhe ausgezahlt. Die Auszahlung endet zu dem Zeitpunkt, zu dem der Versorgungsträger die Beendigung festgestellt hat.
 
@@ -184,14 +202,15 @@ Für die Versicherungs- und Beitragspflicht der Personen, die am 31. Dezember 19
 
 (5) Die Begrenzung nach den Absätzen 1 und 2 hat der Versorgungsträger durch Bescheid vorzunehmen. Wurde die Leistung in den Fällen des Absatzes 2 im Dezember 1991 von einem Träger der Rentenversicherung gezahlt, hat er die Begrenzung vorzunehmen; der Versorgungsträger teilt ihm auf Anforderung die erforderlichen Daten mit. Die Anhörung eines Beteiligten vor Erlaß des Bescheides ist nicht erforderlich. § 8 Abs. 3 Satz 2 ist anzuwenden.
 
-### § 11 — Anpassung von Versorgungsleistungen aufgrund
-vorzeitiger Entlassung
+### § 11 — Anpassung von Versorgungsleistungen aufgrund vorzeitiger Entlassung
 
 (1) Die Zahlbeträge aus Versorgungsleistungen aufgrund vorzeitiger Entlassung bei Erreichen besonderer Altersgrenzen oder bestimmter Dienstzeiten aus Sonderversorgungssystemen werden vom Ersten des auf die Verkündung dieses Gesetzes folgenden Kalendermonats an auf folgende Höchstbeträge begrenzt:
 
 a) Vorruhestandsgeld, Invalidenrente bei Erreichen besonderer Altersgrenzen und befristete erweiterte Versorgung auf die nach § 10 Abs. 1 Satz 1 und Abs. 2 jeweils maßgebenden Höchstbeträge,
 
 b) Übergangsrente auf den Betrag von 400 DM.
+
+Renten wegen verminderter Erwerbsfähigkeit oder ähnliche Leistungen öffentlich-rechtlicher Art werden auf diese Versorgungsleistungen angerechnet. § 10 Abs. 5 gilt entsprechend.
 
 (2) Neben Versorgungsleistungen nach Absatz 1 Satz 1 Buchstabe a werden vom Ersten des auf die Verkündung dieses Gesetzes folgenden Kalendermonats an Übergangs- und sonstige Teilrenten aus Sonderversorgungssystemen nicht gewährt. § 10 Abs. 5 gilt entsprechend.
 
@@ -204,6 +223,8 @@ b) Übergangsrente auf den Betrag von 400 DM.
 1. eine Rente wegen Alters zuerkannt und
 
 2. erreicht der um die Hälfte des Beitrags zur gesetzlichen Krankenversicherung und zur sozialen Pflegeversicherung verminderte Monatsbetrag der Rente wegen Alters in dem Monat, in dem die Entscheidung über die Bewilligung der Versorgungsleistung wegen der Zuerkennung des Rentenanspruchs aufgehoben wird, nicht die Höhe des auf diesen Monat nach Einkommensanrechnung entfallenden Betrags der um den Beitrag zur gesetzlichen Krankenversicherung und zur sozialen Pflegeversicherung verminderten Versorgungsleistung,
+
+leistet der Versorgungsträger im Anschluß an den Bezug der Versorgungsleistung für Zeiten, für die die Rente zuerkannt ist, anstelle der Versorgungsleistung einen Ausgleichsbetrag. Dieser wird in Höhe des jeweiligen Unterschiedsbetrags nach Satz 1 Nr. 2 so lange gezahlt, wie die Versorgungsleistung sonst zugestanden hätte; § 3 Satz 1 Nr. 3, 4 und § 229a Abs. 1 des Sechsten Buches Sozialgesetzbuch sowie § 3 sind nicht anzuwenden. Der Ausgleichsbetrag ist entsprechend den Sätzen 1 und 2 mit Wirkung ab dem Zeitpunkt neu festzustellen und zu zahlen, zu dem sich der Monatsbetrag der Rente wegen geänderten Hinzuverdienstes verändert. Im übrigen sind die §§ 18b bis 18e des Vierten Buches Sozialgesetzbuch entsprechend anzuwenden.
 
 (4) Absätze 1 bis 3 gelten auch dann, wenn Vorruhestandsgeld oder Invalidenrente bei Erreichen besonderer Altersgrenzen im Anschluß an eine befristete erweiterte Versorgung gewährt wird.
 
@@ -239,8 +260,7 @@ b) Übergangsrente auf den Betrag von 400 DM.
 
 (3) Die Entscheidung nach Absatz 1 hat der Versorgungsträger durch Bescheid vorzunehmen. Die Anhörung eines Beteiligten vor Erlaß des Bescheides ist nicht erforderlich. § 8 Abs. 3 Satz 2 ist anzuwenden.
 
-### § 14 — Übergangsregelungen für Versorgungssysteme
-nach Anlage 1 Nr. 23 bis 27
+### § 14 — Übergangsregelungen für Versorgungssysteme nach Anlage 1 Nr. 23 bis 27
 
 (1) Bei der Überführung der in einem Versorgungssystem nach Anlage 1 Nr. 23 bis 27 erworbenen Ansprüche wird die Rente unter Berücksichtigung der Zeiten der Zugehörigkeit zu einem Versorgungssystem neu berechnet. Dies gilt auch für Renten nach dem Sechsten Buch Sozialgesetzbuch, die in der Zeit vom 1. Januar 1992 bis zum 30. Juni 1993 begonnen haben, wenn Anspruch auf eine Leistung aus dem Versorgungssystem nicht bestand.
 
@@ -285,6 +305,8 @@ Bescheide zur Überführung von Ansprüchen oder Anwartschaften aus Versorgungss
 2. das Bundesministerium des Innern, für Bau und Heimat für die Sonderversorgungssysteme nach Anlage 2 Nr. 2 und 4,
 
 3. das Bundesministerium der Finanzen für das Sonderversorgungssystem nach Anlage 2 Nr. 3
+
+durch Rechtsverordnung mit Zustimmung des Bundesrates in Anlehnung an die Regelungen des Sozialgesetzbuchs und des Versorgungsrechts Grund, Umfang und Durchführung einer Kürzung oder eines Ruhens von Versorgungsleistungen im Sinne der §§ 9 und 11 bei Erwerbseinkommen und berücksichtigungsfähigen Erwerbsersatzeinkommen, die Mitwirkungspflichten des Leistungsberechtigten und die Rückforderung zuviel gezahlter Versorgungsleistungen zu regeln.
 
 ### § 17 — Sozialgerichtsverfahren
 
@@ -372,10 +394,149 @@ Bescheide zur Überführung von Ansprüchen oder Anwartschaften aus Versorgungss
 
 ### Anlage 3 — Jahreshöchstverdienst nach § 6 Abs. 1
 
+Fundstelle des Originaltextes: BGBl. I 1991, 1683; bzgl. d. einzelnen Änderungen vgl. Fußnote
+
+| Kalenderjahr | allgemeine Rentenversicherung Betrag in DM | Knappschaftliche Rentenversicherung Betrag in DM |
+| --- | --- | --- |
+| 1950 | 7.250,03 | 8.458,36 |
+| 1951 | 6.855,84 | 7.998,48 |
+| 1.1.-31. 8.1952 | 6.781,58 | 7.911,84 |
+| 1.9.-31.12.1952 | 8.476,97 | 11.302,63 |
+| 1953 | 8.605,85 | 11.474,47 |
+| 1954 | 8.836,85 | 11.782,03 |
+| 1955 | 8.445,95 | 11.261,26 |
+| 1956 | 8.160,30 | 10.880,41 |
+| 1957 | 8.122,01 | 10.829,35 |
+| 1958 | 8.187,77 | 10.917,03 |
+| 1959 | 8.857,72 | 11.072,15 |
+| 1960 | 8.907,52 | 10.479,43 |
+| 1961 | 8.727,98 | 10.667,53 |
+| 1962 | 8.665,15 | 10.033,44 |
+| 1963 | 8.780,27 | 10.536,33 |
+| 1964 | 9.060,96 | 11.532,13 |
+| 1965 | 9.313,15 | 11.641,44 |
+| 1966 | 9.739,04 | 11.986,52 |
+| 1967 | 10.548,13 | 12.808,44 |
+| 1968 | 11.703,75 | 13.898,20 |
+| 1969 | 11.777,61 | 13.856,01 |
+| 1970 | 11.443,71 | 13.350,99 |
+| 1971 | 11.127,38 | 13.469.99 |
+| 1972 | 11.610,23 | 13.821,70 |
+| 1973 | 11.676,61 | 14.215,00 |
+| 1974 | 11.787,36 | 14.616,32 |
+| 1975 | 12.789,28 | 15.529,84 |
+| 1976 | 13.604,45 | 16.676,42 |
+| 1977 | 14.395,09 | 17.782,17 |
+| 1978 | 15.351,10 | 19.085,16 |
+| 1979 | 16.143,14 | 19.371,76 |
+| 1980 | 16.149,71 | 19.610,36 |
+| 1981 | 16.690,90 | 20.484,29 |
+| 1982 | 17.544,41 | 21.650,54 |
+| 1983 | 18.389,68 | 22.435,41 |
+| 1984 | 18.975,22 | 23.354,11 |
+| 1985 | 19.559,90 | 24.268,77 |
+| 1986 | 20.383,40 | 25.115,26 |
+| 1987 | 21.015,12 | 26.176,72 |
+| 1988 | 22.235,26 | 27.052,90 |
+| 1989 | 22.641,51 | 27.837,92 |
+| 1.1-30.6.1990 | 24.619,65 | 30.481,48 |
+
 ### Anlage 4
 
 (weggefallen)
 
 ### Anlage 5 — Mindestgrenze nach § 6 Abs. 2
 
+Fundstelle des Originaltextes: BGBl. I 1991, 1683 - 1684; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+| Kalenderjahr | Betrag in DM |
+| --- | --- |
+| 1950 | 3.183,00 |
+| 1951 | 3.408,00 |
+| 1952 | 3.628,00 |
+| 1953 | 3.883,00 |
+| 1954 | 4.157,00 |
+| 1955 | 4.268,00 |
+| 1956 | 4.392,00 |
+| 1957 | 4.551,00 |
+| 1958 | 4.849,00 |
+| 1959 | 5.169,00 |
+| 1960 | 5.328,00 |
+| 1961 | 5.433,00 |
+| 1962 | 5.570,00 |
+| 1963 | 5.689,00 |
+| 1964 | 5.812,00 |
+| 1965 | 5.969,00 |
+| 1966 | 6.176,00 |
+| 1967 | 6.416,00 |
+| 1968 | 6.609,00 |
+| 1969 | 6.835,00 |
+| 1970 | 7.069,00 |
+| 1971 | 7.287,00 |
+| 1972 | 7.526,00 |
+| 1973 | 7.740,00 |
+| 1974 | 8.008,00 |
+| 1975 | 8.301,00 |
+| 1976 | 8.534,00 |
+| 1977 | 8.801,00 |
+| 1978 | 9.073,00 |
+| 1979 | 9.311,00 |
+| 1980 | 9.448,00 |
+| 1981 | 9.768,00 |
+| 1982 | 10.016,00 |
+| 1983 | 10.204,00 |
+| 1984 | 10.428,00 |
+| 1985 | 10.651,00 |
+| 1986 | 11.110,00 |
+| 1987 | 11.591,00 |
+| 1988 | 12.012,00 |
+| 1989 | 12.392,00 |
+| 1.1.-30.6.1990 | 13.660,00 |
+
 ### Anlage 6 — Jahreshöchstverdienst nach § 7
+
+Fundstelle des Originaltextes: BGBl. I 2001, 1940
+
+| Kalenderjahr | Betrag in Deutsche Mark |
+| --- | --- |
+| 1950 | 3.183,00 |
+| 1951 | 3.408,00 |
+| 1952 | 3.628,00 |
+| 1953 | 3.883,00 |
+| 1954 | 4.157,00 |
+| 1955 | 4.268,00 |
+| 1956 | 4.392,00 |
+| 1957 | 4.551,00 |
+| 1958 | 4.849,00 |
+| 1959 | 5.169,00 |
+| 1960 | 5.328,00 |
+| 1961 | 5.433,00 |
+| 1962 | 5.570,00 |
+| 1963 | 5.689,00 |
+| 1964 | 5.812,00 |
+| 1965 | 5.969,00 |
+| 1966 | 6.176,00 |
+| 1967 | 6.416,00 |
+| 1968 | 6.609,00 |
+| 1969 | 6.835,00 |
+| 1970 | 7.069,00 |
+| 1971 | 7.287,00 |
+| 1972 | 7.526,00 |
+| 1973 | 7.740,00 |
+| 1974 | 8.008,00 |
+| 1975 | 8.301,00 |
+| 1976 | 8.534,00 |
+| 1977 | 8.801,00 |
+| 1978 | 9.073,00 |
+| 1979 | 9.311,00 |
+| 1980 | 9.448,00 |
+| 1981 | 9.768,00 |
+| 1982 | 10.016,00 |
+| 1983 | 10.204,00 |
+| 1984 | 10.428,00 |
+| 1985 | 10.651,00 |
+| 1986 | 11.110,00 |
+| 1987 | 11.591,00 |
+| 1988 | 12.012,00 |
+| 1989 | 12.392,00 |
+| 1. Januar bis 17. März 1990 | 13.660,00 |

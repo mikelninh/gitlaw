@@ -1,6 +1,4 @@
-# Verordnung über das Berufsbild und über die Prüfungsanforderungen im
-praktischen und im fachtheoretischen Teil der Meisterprüfung für das
-Segelmacher-Handwerk
+# Verordnung über das Berufsbild und über die Prüfungsanforderungen im praktischen und im fachtheoretischen Teil der Meisterprüfung für das Segelmacher-Handwerk
 
 **Abkürzung:** SegelmMstrV
 **Ausfertigungsdatum:** 1993-07-05
@@ -76,11 +74,9 @@ Auf Grund des § 45 der Handwerksordnung in der Fassung der Bekanntmachung vom 2
 
 25. Instandhalten der berufsbezogenen Maschinen, Geräte und Werkzeuge, insbesondere Einstellen von Nähmaschinen.
 
-## 2. Abschnitt: Prüfungsanforderungen in den Teilen
-I und II der Meisterprüfung
+## 2. Abschnitt: Prüfungsanforderungen in den Teilen I und II der Meisterprüfung
 
-### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung
-(Teil I)
+### § 2 — Gliederung, Dauer und Bestehen der praktischen Prüfung (Teil I)
 
 (1) In Teil I sind eine Meisterprüfungsarbeit anzufertigen und eine Arbeitsprobe auszuführen. Bei der Bestimmung der Meisterprüfungsarbeit sollen die Vorschläge des Prüflings nach Möglichkeit berücksichtigt werden.
 
@@ -136,13 +132,37 @@ I und II der Meisterprüfung
 
 (1) In Teil II sind Kenntnisse in den folgenden vier Prüfungsfächern nachzuweisen:
 
-1. Technische Mathematik und Technisches Zeichnen:a)Berechnen der Mengen und Maße der Werk- und Hilfsstoffe, b)Anfertigen von Werkzeichnungen; Berechnen der Mengen und Maße der Werk- und Hilfsstoffe, Anfertigen von Werkzeichnungen;
+1. Technische Mathematik und Technisches Zeichnen:
 
-2. Fachtechnologie:a)segeltechnische Gegebenheiten, b)Zuordnung der Segel zu Bootsklassen, c)Funktionsweise von mechanischen, hydraulischen, pneumatischen und elektrischen Antriebsmaschinen und Geräten einschließlich elektronischer Steuerungen, d)Schneide-, Näh-, Schweiß- und Klebeverfahren, e)Herstellungstechniken in der Einzel- und Serienfertigung einschließlich des Einsatzes von rechnergestützten Geräten, f)Entwicklung von Fertigungsabläufen, g)Gütebestimmungen, h)berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes; segeltechnische Gegebenheiten, Zuordnung der Segel zu Bootsklassen, Funktionsweise von mechanischen, hydraulischen, pneumatischen und elektrischen Antriebsmaschinen und Geräten einschließlich elektronischer Steuerungen, Schneide-, Näh-, Schweiß- und Klebeverfahren, Herstellungstechniken in der Einzel- und Serienfertigung einschließlich des Einsatzes von rechnergestützten Geräten, Entwicklung von Fertigungsabläufen, Gütebestimmungen, berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+a) Berechnen der Mengen und Maße der Werk- und Hilfsstoffe,
 
-3. Werkstoffkunde: Arten, Herstellung, Eigenschaften, Lagerung, Verwendung und Verarbeitung der Werk- und Hilfsstoffe und ihre Entsorgung;
+b) Anfertigen von Werkzeichnungen;
 
-4. Kalkulation: Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren einschließlich der Berechnungen für die Angebots- und Nachkalkulation.
+2. Fachtechnologie:
+
+a) segeltechnische Gegebenheiten,
+
+b) Zuordnung der Segel zu Bootsklassen,
+
+c) Funktionsweise von mechanischen, hydraulischen, pneumatischen und elektrischen Antriebsmaschinen und Geräten einschließlich elektronischer Steuerungen,
+
+d) Schneide-, Näh-, Schweiß- und Klebeverfahren,
+
+e) Herstellungstechniken in der Einzel- und Serienfertigung einschließlich des Einsatzes von rechnergestützten Geräten,
+
+f) Entwicklung von Fertigungsabläufen,
+
+g) Gütebestimmungen,
+
+h) berufsbezogene Vorschriften der Arbeitssicherheit und des Arbeitsschutzes;
+
+3. Werkstoffkunde:
+
+Arten, Herstellung, Eigenschaften, Lagerung, Verwendung und Verarbeitung der Werk- und Hilfsstoffe und ihre Entsorgung;
+
+4. Kalkulation:
+
+Kostenermittlung unter Einbeziehung aller für die Preisbildung wesentlichen Faktoren einschließlich der Berechnungen für die Angebots- und Nachkalkulation.
 
 (2) Die Prüfung ist schriftlich und mündlich durchzuführen.
 

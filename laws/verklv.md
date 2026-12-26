@@ -1,5 +1,4 @@
-# Verordnung über die Bestimmung der zur Aufnahme von Verklarungen
-berechtigten Auslandsvertretungen der Bundesrepublik Deutschland
+# Verordnung über die Bestimmung der zur Aufnahme von Verklarungen berechtigten Auslandsvertretungen der Bundesrepublik Deutschland
 
 **Abkürzung:** VerklV
 **Ausfertigungsdatum:** 2007-05-28
@@ -13,6 +12,34 @@ Auf Grund des § 522 Abs. 2 des Handelsgesetzbuchs in der im Bundesgesetzblatt T
 ### § 1
 
 Außerhalb des Geltungsbereichs des Grundgesetzes werden Verklarungen durch folgende Auslandsvertretungen aufgenommen:
+
+| Botschaften der Bundesrepublik Deutschland in |  |
+| --- | --- |
+| Addis Abeba | Lima |
+| Algier | Lissabon |
+| Athen | London |
+| Bangkok | Montevideo |
+| Beirut | Moskau |
+| Bogotá | Oslo |
+| Brüssel | Paris |
+| Buenos Aires | Rom |
+| Bukarest | Santiago de Chile |
+| Canberra | Singapur |
+| Caracas | Stockholm |
+| Den Haag | Teheran |
+| Dublin | Tel Aviv |
+| Helsinki | Tokyo |
+| Kairo | Washington |
+| Kopenhagen | Zagreb |
+
+| Generalkonsulate der Bundesrepublik Deutschland in |  |
+| --- | --- |
+| Barcelona | Mumbai |
+| Chicago | New York |
+| Hongkong | Rio de Janeiro |
+| Istanbul | São Paulo |
+| Karachi | St. Petersburg |
+| Los Angeles | Toronto. |
 
 ### § 2
 

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BBauG
 **Ausfertigungsdatum:** 1960-06-23
-**Stand:** Neugefasst durch Bek. v. 3.11.2017 I 3634
+**Stand:** zuletzt geändert durch Art. 8 Abs. 2 G v. 23.7.2026 I Nr. 226
+**Hinweis:** Neugefasst durch Bek. v. 3.11.2017 I 3634
 
 ---
 
@@ -36,11 +37,47 @@
 
 6. die von den Kirchen und Religionsgesellschaften des öffentlichen Rechts festgestellten Erfordernisse für Gottesdienst und Seelsorge,
 
-7. die Belange des Umweltschutzes, einschließlich des Naturschutzes und der Landschaftspflege, insbesondere a)die Auswirkungen auf Tiere, Pflanzen, Fläche, Boden, Wasser, Luft, Klima und das Wirkungsgefüge zwischen ihnen sowie die Landschaft und die biologische Vielfalt,b)die Erhaltungsziele und der Schutzzweck der Natura 2000-Gebiete im Sinne des Bundesnaturschutzgesetzes,c)umweltbezogene Auswirkungen auf den Menschen und seine Gesundheit sowie die Bevölkerung insgesamt,d)umweltbezogene Auswirkungen auf Kulturgüter und sonstige Sachgüter,e)die Vermeidung von Emissionen sowie der sachgerechte Umgang mit Abfällen und Abwässern,f)die Nutzung erneuerbarer Energien, insbesondere auch im Zusammenhang mit der Wärmeversorgung von Gebäuden, sowie die sparsame und effiziente Nutzung von Energie,g)die Darstellungen von Landschaftsplänen und sonstigen Plänen, insbesondere des Wasser-, des Abfall- und des Immissionsschutzrechts, sowie die Darstellungen in Wärmeplänen und die Entscheidungen über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet gemäß § 26 des Wärmeplanungsgesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394),h)die Erhaltung der bestmöglichen Luftqualität in Gebieten, in denen die durch Rechtsverordnung zur Erfüllung von Rechtsakten der Europäischen Union festgelegten Immissionsgrenzwerte nicht überschritten werden,i)die Wechselwirkungen zwischen den einzelnen Belangen des Umweltschutzes nach den Buchstaben a bis d,j)unbeschadet des § 50 Satz 1 des Bundes-Immissionsschutzgesetzes, die Auswirkungen, die aufgrund der Anfälligkeit der nach dem Bebauungsplan zulässigen Vorhaben für schwere Unfälle oder Katastrophen zu erwarten sind, auf die Belange nach den Buchstaben a bis d und i, die Auswirkungen auf Tiere, Pflanzen, Fläche, Boden, Wasser, Luft, Klima und das Wirkungsgefüge zwischen ihnen sowie die Landschaft und die biologische Vielfalt, die Erhaltungsziele und der Schutzzweck der Natura 2000-Gebiete im Sinne des Bundesnaturschutzgesetzes, umweltbezogene Auswirkungen auf den Menschen und seine Gesundheit sowie die Bevölkerung insgesamt, umweltbezogene Auswirkungen auf Kulturgüter und sonstige Sachgüter, die Vermeidung von Emissionen sowie der sachgerechte Umgang mit Abfällen und Abwässern, die Nutzung erneuerbarer Energien, insbesondere auch im Zusammenhang mit der Wärmeversorgung von Gebäuden, sowie die sparsame und effiziente Nutzung von Energie, die Darstellungen von Landschaftsplänen und sonstigen Plänen, insbesondere des Wasser-, des Abfall- und des Immissionsschutzrechts, sowie die Darstellungen in Wärmeplänen und die Entscheidungen über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet gemäß § 26 des Wärmeplanungsgesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394), die Erhaltung der bestmöglichen Luftqualität in Gebieten, in denen die durch Rechtsverordnung zur Erfüllung von Rechtsakten der Europäischen Union festgelegten Immissionsgrenzwerte nicht überschritten werden, die Wechselwirkungen zwischen den einzelnen Belangen des Umweltschutzes nach den Buchstaben a bis d, unbeschadet des § 50 Satz 1 des Bundes-Immissionsschutzgesetzes, die Auswirkungen, die aufgrund der Anfälligkeit der nach dem Bebauungsplan zulässigen Vorhaben für schwere Unfälle oder Katastrophen zu erwarten sind, auf die Belange nach den Buchstaben a bis d und i,
+7. die Belange des Umweltschutzes, einschließlich des Naturschutzes und der Landschaftspflege, insbesondere
 
-8. die Belange a)der Wirtschaft, auch ihrer mittelständischen Struktur im Interesse einer verbrauchernahen Versorgung der Bevölkerung, einschließlich ihrer Bestands- und Entwicklungsinteressen,b)der Land- und Forstwirtschaft,c)der Erhaltung, Sicherung und Schaffung von Arbeitsplätzen,d)des Post- und Telekommunikationswesens, insbesondere des Mobilfunkausbaus,e)der Versorgung, insbesondere mit Energie und Wasser, einschließlich der Versorgungssicherheit,f)der Sicherung von Rohstoffvorkommen, der Wirtschaft, auch ihrer mittelständischen Struktur im Interesse einer verbrauchernahen Versorgung der Bevölkerung, einschließlich ihrer Bestands- und Entwicklungsinteressen, der Land- und Forstwirtschaft, der Erhaltung, Sicherung und Schaffung von Arbeitsplätzen, des Post- und Telekommunikationswesens, insbesondere des Mobilfunkausbaus, der Versorgung, insbesondere mit Energie und Wasser, einschließlich der Versorgungssicherheit, der Sicherung von Rohstoffvorkommen,
+a) die Auswirkungen auf Tiere, Pflanzen, Fläche, Boden, Wasser, Luft, Klima und das Wirkungsgefüge zwischen ihnen sowie die Landschaft und die biologische Vielfalt,
 
-9. die Belange des Personen- und Güterverkehrs und der Mobilität der Bevölkerung unter besonderer Berücksichtigung einer auf Vermeidung und Verringerung von Verkehr ausgerichteten städtebaulichen Entwicklung, einschließlich a)des Bestands- und Entwicklungsinteresses bei Verkehrsanlagen undb)der Belange des öffentlichen Personennahverkehrs, des Verkehrs mit elektrisch betriebenen Kraftfahrzeugen und des nicht motorisierten Verkehrs, des Bestands- und Entwicklungsinteresses bei Verkehrsanlagen und der Belange des öffentlichen Personennahverkehrs, des Verkehrs mit elektrisch betriebenen Kraftfahrzeugen und des nicht motorisierten Verkehrs,
+b) die Erhaltungsziele und der Schutzzweck der Natura 2000-Gebiete im Sinne des Bundesnaturschutzgesetzes,
+
+c) umweltbezogene Auswirkungen auf den Menschen und seine Gesundheit sowie die Bevölkerung insgesamt,
+
+d) umweltbezogene Auswirkungen auf Kulturgüter und sonstige Sachgüter,
+
+e) die Vermeidung von Emissionen sowie der sachgerechte Umgang mit Abfällen und Abwässern,
+
+f) die Nutzung erneuerbarer Energien, insbesondere auch im Zusammenhang mit der Wärmeversorgung von Gebäuden, sowie die sparsame und effiziente Nutzung von Energie,
+
+g) die Darstellungen von Landschaftsplänen und sonstigen Plänen, insbesondere des Wasser-, des Abfall- und des Immissionsschutzrechts, sowie die Darstellungen in Wärmeplänen und die Entscheidungen über die Ausweisung als Gebiet zum Neu- oder Ausbau von Wärmenetzen oder als Wasserstoffnetzausbaugebiet gemäß § 26 des Wärmeplanungsgesetzes vom 20. Dezember 2023 (BGBl. 2023 I Nr. 394),
+
+h) die Erhaltung der bestmöglichen Luftqualität in Gebieten, in denen die durch Rechtsverordnung zur Erfüllung von Rechtsakten der Europäischen Union festgelegten Immissionsgrenzwerte nicht überschritten werden,
+
+i) die Wechselwirkungen zwischen den einzelnen Belangen des Umweltschutzes nach den Buchstaben a bis d,
+
+j) unbeschadet des § 50 Satz 1 des Bundes-Immissionsschutzgesetzes, die Auswirkungen, die aufgrund der Anfälligkeit der nach dem Bebauungsplan zulässigen Vorhaben für schwere Unfälle oder Katastrophen zu erwarten sind, auf die Belange nach den Buchstaben a bis d und i,
+
+8. die Belange
+
+a) der Wirtschaft, auch ihrer mittelständischen Struktur im Interesse einer verbrauchernahen Versorgung der Bevölkerung, einschließlich ihrer Bestands- und Entwicklungsinteressen,
+
+b) der Land- und Forstwirtschaft,
+
+c) der Erhaltung, Sicherung und Schaffung von Arbeitsplätzen,
+
+d) des Post- und Telekommunikationswesens, insbesondere des Mobilfunkausbaus,
+
+e) der Versorgung, insbesondere mit Energie und Wasser, einschließlich der Versorgungssicherheit,
+
+f) der Sicherung von Rohstoffvorkommen,
+
+9. die Belange des Personen- und Güterverkehrs und der Mobilität der Bevölkerung unter besonderer Berücksichtigung einer auf Vermeidung und Verringerung von Verkehr ausgerichteten städtebaulichen Entwicklung, einschließlich
+
+a) des Bestands- und Entwicklungsinteresses bei Verkehrsanlagen und
+
+b) der Belange des öffentlichen Personennahverkehrs, des Verkehrs mit elektrisch betriebenen Kraftfahrzeugen und des nicht motorisierten Verkehrs,
 
 10. die Belange der Verteidigung und des Zivilschutzes sowie der zivilen Anschlussnutzung von Militärliegenschaften,
 
@@ -86,6 +123,8 @@ Die Gemeinde hat im Aufstellungsverfahren dem Entwurf des Bauleitplans eine Begr
 
 2. in dem Umweltbericht nach der Anlage 1 zu diesem Gesetzbuch die auf Grund der Umweltprüfung nach § 2 Absatz 4 ermittelten und bewerteten Belange des Umweltschutzes
 
+darzulegen. Der Umweltbericht bildet einen gesonderten Teil der Begründung.
+
 ### § 3 — Beteiligung der Öffentlichkeit
 
 (1) Die Öffentlichkeit ist möglichst frühzeitig über die allgemeinen Ziele und Zwecke der Planung, sich wesentlich unterscheidende Lösungen, die für die Neugestaltung oder Entwicklung eines Gebiets in Betracht kommen, und die voraussichtlichen Auswirkungen der Planung öffentlich zu unterrichten; ihr ist Gelegenheit zur Äußerung und Erörterung zu geben. Auch Kinder und Jugendliche sind Teil der Öffentlichkeit im Sinne des Satzes 1. Von der Unterrichtung und Erörterung kann abgesehen werden, wenn
@@ -93,6 +132,8 @@ Die Gemeinde hat im Aufstellungsverfahren dem Entwurf des Bauleitplans eine Begr
 1. ein Bebauungsplan aufgestellt oder aufgehoben wird und sich dies auf das Plangebiet und die Nachbargebiete nicht oder nur unwesentlich auswirkt oder
 
 2. die Unterrichtung und Erörterung bereits zuvor auf anderer Grundlage erfolgt sind.
+
+An die Unterrichtung und Erörterung schließt sich das Verfahren nach Absatz 2 auch an, wenn die Erörterung zu einer Änderung der Planung führt.
 
 (2) Die Entwürfe der Bauleitpläne sind mit der Begründung und den nach Einschätzung der Gemeinde wesentlichen, bereits vorliegenden umweltbezogenen Stellungnahmen für die Dauer eines Monats, mindestens jedoch für die Dauer von 30 Tagen, oder bei Vorliegen eines wichtigen Grundes für die Dauer einer angemessenen längeren Frist im Internet zu veröffentlichen. Zusätzlich zur Veröffentlichung im Internet nach Satz 1 sind eine oder mehrere andere leicht zu erreichende Zugangsmöglichkeiten, etwa durch öffentlich zugängliche Lesegeräte oder durch eine öffentliche Auslegung der in Satz 1 genannten Unterlagen, zur Verfügung zu stellen. Die nach § 4 Absatz 2 Beteiligten sollen von der Veröffentlichung im Internet auf elektronischem Weg benachrichtigt werden. Die Internetseite oder Internetadresse, unter der die in Satz 1 genannten Unterlagen eingesehen werden können, die Dauer der Veröffentlichungsfrist sowie Angaben dazu, welche Arten umweltbezogener Informationen verfügbar sind, sind vor Beginn der Veröffentlichungsfrist ortsüblich bekannt zu machen; in der Bekanntmachung ist darauf hinzuweisen,
 
@@ -103,6 +144,8 @@ Die Gemeinde hat im Aufstellungsverfahren dem Entwurf des Bauleitplans eine Begr
 3. dass nicht fristgerecht abgegebene Stellungnahmen bei der Beschlussfassung über den Bauleitplan unberücksichtigt bleiben können und
 
 4. welche anderen leicht zu erreichenden Zugangsmöglichkeiten nach Satz 2 bestehen.
+
+Der Inhalt der Bekanntmachung ist zusätzlich in das Internet einzustellen; die nach Satz 1 zu veröffentlichenden Unterlagen und der Inhalt der Bekanntmachung sind über ein zentrales Internetportal des Landes zugänglich zu machen. Die fristgemäß abgegebenen Stellungnahmen sind zu prüfen; das Ergebnis ist mitzuteilen. Haben mehr als 50 Personen Stellungnahmen mit im Wesentlichen gleichem Inhalt abgegeben, kann die Mitteilung dadurch ersetzt werden, dass diesen Personen die Einsicht in das Ergebnis ermöglicht wird; die Stelle, bei der das Ergebnis der Prüfung während der Dienststunden eingesehen werden kann, ist ortsüblich und über das Internet bekannt zu machen. Bei der Vorlage der Bauleitpläne nach § 6 oder § 10 Absatz 2 sind die nicht berücksichtigten Stellungnahmen mit einer Stellungnahme der Gemeinde beizufügen.
 
 (3) Bei Flächennutzungsplänen ist ergänzend zu dem Hinweis nach Absatz 2 Satz 4 zweiter Halbsatz darauf hinzuweisen, dass eine Vereinigung im Sinne des § 4 Absatz 3 Satz 1 Nummer 2 des Umwelt-Rechtsbehelfsgesetzes in einem Rechtsbehelfsverfahren nach § 7 Absatz 2 des Umwelt-Rechtsbehelfsgesetzes gemäß § 7 Absatz 3 Satz 1 des Umwelt-Rechtsbehelfsgesetzes mit allen Einwendungen ausgeschlossen ist, die sie im Rahmen der Veröffentlichungsfrist nicht oder nicht rechtzeitig geltend gemacht hat, aber hätte geltend machen können.
 
@@ -146,7 +189,15 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 1. die für die Bebauung vorgesehenen Flächen nach der allgemeinen Art ihrer baulichen Nutzung (Bauflächen), nach der besonderen Art ihrer baulichen Nutzung (Baugebiete) sowie nach dem allgemeinen Maß der baulichen Nutzung; Bauflächen, für die eine zentrale Abwasserbeseitigung nicht vorgesehen ist, sind zu kennzeichnen;
 
-2. die Ausstattung des Gemeindegebiets a)mit Anlagen und Einrichtungen zur Versorgung mit Gütern und Dienstleistungen des öffentlichen und privaten Bereichs, insbesondere mit der Allgemeinheit dienenden baulichen Anlagen und Einrichtungen des Gemeinbedarfs, wie mit Schulen und Kirchen sowie mit sonstigen kirchlichen, sozialen, gesundheitlichen und kulturellen Zwecken dienenden Gebäuden und Einrichtungen, sowie mit Flächen für Sport- und Spielanlagen,b)mit Anlagen, Einrichtungen und sonstigen Maßnahmen, die dem Klimawandel entgegenwirken, insbesondere zur dezentralen und zentralen Erzeugung, Verteilung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung,c)mit Anlagen, Einrichtungen und sonstigen Maßnahmen, die der Anpassung an den Klimawandel dienen,d)mit zentralen Versorgungsbereichen; mit Anlagen und Einrichtungen zur Versorgung mit Gütern und Dienstleistungen des öffentlichen und privaten Bereichs, insbesondere mit der Allgemeinheit dienenden baulichen Anlagen und Einrichtungen des Gemeinbedarfs, wie mit Schulen und Kirchen sowie mit sonstigen kirchlichen, sozialen, gesundheitlichen und kulturellen Zwecken dienenden Gebäuden und Einrichtungen, sowie mit Flächen für Sport- und Spielanlagen, mit Anlagen, Einrichtungen und sonstigen Maßnahmen, die dem Klimawandel entgegenwirken, insbesondere zur dezentralen und zentralen Erzeugung, Verteilung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung, mit Anlagen, Einrichtungen und sonstigen Maßnahmen, die der Anpassung an den Klimawandel dienen, mit zentralen Versorgungsbereichen;
+2. die Ausstattung des Gemeindegebiets
+
+a) mit Anlagen und Einrichtungen zur Versorgung mit Gütern und Dienstleistungen des öffentlichen und privaten Bereichs, insbesondere mit der Allgemeinheit dienenden baulichen Anlagen und Einrichtungen des Gemeinbedarfs, wie mit Schulen und Kirchen sowie mit sonstigen kirchlichen, sozialen, gesundheitlichen und kulturellen Zwecken dienenden Gebäuden und Einrichtungen, sowie mit Flächen für Sport- und Spielanlagen,
+
+b) mit Anlagen, Einrichtungen und sonstigen Maßnahmen, die dem Klimawandel entgegenwirken, insbesondere zur dezentralen und zentralen Erzeugung, Verteilung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung,
+
+c) mit Anlagen, Einrichtungen und sonstigen Maßnahmen, die der Anpassung an den Klimawandel dienen,
+
+d) mit zentralen Versorgungsbereichen;
 
 3. die Flächen für den überörtlichen Verkehr und für die örtlichen Hauptverkehrszüge;
 
@@ -162,7 +213,9 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 8. die Flächen für Aufschüttungen, Abgrabungen oder für die Gewinnung von Steinen, Erden und anderen Bodenschätzen;
 
-9. a)die Flächen für die Landwirtschaft undb)Wald; die Flächen für die Landwirtschaft und Wald;
+9. a) die Flächen für die Landwirtschaft und
+
+b) Wald;
 
 10. die Flächen für Maßnahmen zum Schutz, zur Pflege und zur Entwicklung von Boden, Natur und Landschaft.
 
@@ -258,11 +311,19 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 15a. die Flächen zur Gewährleistung eines natürlichen Klimaschutzes;
 
-16. a)die Wasserflächen und die Flächen für die Wasserwirtschaft,b)die Flächen für Hochwasserschutzanlagen, für die Regelung des Wasserabflusses, einschließlich des Niederschlagswassers aus Starkregenereignissen,c)Gebiete, in denen bei der Errichtung baulicher Anlagen bestimmte bauliche oder technische Maßnahmen getroffen werden müssen, die der Vermeidung oder Verringerung von Hochwasserschäden einschließlich Schäden durch Starkregen dienen, sowie die Art dieser Maßnahmen,d)die Flächen, die auf einem Baugrundstück für die natürliche Versickerung von Wasser aus Niederschlägen freigehalten werden müssen, um insbesondere Hochwasserschäden, einschließlich Schäden durch Starkregen, vorzubeugen; die Wasserflächen und die Flächen für die Wasserwirtschaft, die Flächen für Hochwasserschutzanlagen, für die Regelung des Wasserabflusses, einschließlich des Niederschlagswassers aus Starkregenereignissen, Gebiete, in denen bei der Errichtung baulicher Anlagen bestimmte bauliche oder technische Maßnahmen getroffen werden müssen, die der Vermeidung oder Verringerung von Hochwasserschäden einschließlich Schäden durch Starkregen dienen, sowie die Art dieser Maßnahmen, die Flächen, die auf einem Baugrundstück für die natürliche Versickerung von Wasser aus Niederschlägen freigehalten werden müssen, um insbesondere Hochwasserschäden, einschließlich Schäden durch Starkregen, vorzubeugen;
+16. a) die Wasserflächen und die Flächen für die Wasserwirtschaft,
+
+b) die Flächen für Hochwasserschutzanlagen, für die Regelung des Wasserabflusses, einschließlich des Niederschlagswassers aus Starkregenereignissen,
+
+c) Gebiete, in denen bei der Errichtung baulicher Anlagen bestimmte bauliche oder technische Maßnahmen getroffen werden müssen, die der Vermeidung oder Verringerung von Hochwasserschäden einschließlich Schäden durch Starkregen dienen, sowie die Art dieser Maßnahmen,
+
+d) die Flächen, die auf einem Baugrundstück für die natürliche Versickerung von Wasser aus Niederschlägen freigehalten werden müssen, um insbesondere Hochwasserschäden, einschließlich Schäden durch Starkregen, vorzubeugen;
 
 17. die Flächen für Aufschüttungen, Abgrabungen oder für die Gewinnung von Steinen, Erden und anderen Bodenschätzen;
 
-18. a)die Flächen für die Landwirtschaft undb)Wald; die Flächen für die Landwirtschaft und Wald;
+18. a) die Flächen für die Landwirtschaft und
+
+b) Wald;
 
 19. die Flächen für die Errichtung von Anlagen für die Kleintierhaltung wie Ausstellungs- und Zuchtanlagen, Zwinger, Koppeln und dergleichen;
 
@@ -272,11 +333,27 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 22. die Flächen für Gemeinschaftsanlagen für bestimmte räumliche Bereiche wie Kinderspielplätze, Freizeiteinrichtungen, Stellplätze und Garagen;
 
-23. Gebiete, in denena)zum Schutz vor schädlichen Umwelteinwirkungen nach § 3 Absatz 1 des Bundes-Immissionsschutzgesetzes aa)bestimmte Werte zum Schutz vor Geräuschimmissionen nicht überschritten werden dürfen, wobei in begründeten Fällen Abweichungen von den Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), die zuletzt durch Verwaltungsvorschrift vom 1. Juni 2017 (BAnz AT 08.06.2017 B5) geändert worden ist, in der jeweils geltenden Fassung, zulässig sind, oderbb)bestimmte Geräuschemissionskontingente nicht überschritten werden dürfen odercc)bestimmte Luft verunreinigende Stoffe nicht oder nur beschränkt verwendet werden dürfen,b)bei der Errichtung von Gebäuden oder bestimmten sonstigen baulichen Anlagen bestimmte bauliche und sonstige technische Maßnahmen für die Erzeugung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung getroffen werden müssen,c)bei der Errichtung, Änderung oder Nutzungsänderung von nach Art, Maß oder Nutzungsintensität zu bestimmenden Gebäuden oder sonstigen baulichen Anlagen in der Nachbarschaft von Betriebsbereichen nach § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes bestimmte bauliche und sonstige technische Maßnahmen, die der Vermeidung oder Minderung der Folgen von Störfällen dienen, getroffen werden müssen; zum Schutz vor schädlichen Umwelteinwirkungen nach § 3 Absatz 1 des Bundes-Immissionsschutzgesetzes aa)bestimmte Werte zum Schutz vor Geräuschimmissionen nicht überschritten werden dürfen, wobei in begründeten Fällen Abweichungen von den Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), die zuletzt durch Verwaltungsvorschrift vom 1. Juni 2017 (BAnz AT 08.06.2017 B5) geändert worden ist, in der jeweils geltenden Fassung, zulässig sind, oderbb)bestimmte Geräuschemissionskontingente nicht überschritten werden dürfen odercc)bestimmte Luft verunreinigende Stoffe nicht oder nur beschränkt verwendet werden dürfen, bestimmte Werte zum Schutz vor Geräuschimmissionen nicht überschritten werden dürfen, wobei in begründeten Fällen Abweichungen von den Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), die zuletzt durch Verwaltungsvorschrift vom 1. Juni 2017 (BAnz AT 08.06.2017 B5) geändert worden ist, in der jeweils geltenden Fassung, zulässig sind, oder bestimmte Geräuschemissionskontingente nicht überschritten werden dürfen oder bestimmte Luft verunreinigende Stoffe nicht oder nur beschränkt verwendet werden dürfen, bei der Errichtung von Gebäuden oder bestimmten sonstigen baulichen Anlagen bestimmte bauliche und sonstige technische Maßnahmen für die Erzeugung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung getroffen werden müssen, bei der Errichtung, Änderung oder Nutzungsänderung von nach Art, Maß oder Nutzungsintensität zu bestimmenden Gebäuden oder sonstigen baulichen Anlagen in der Nachbarschaft von Betriebsbereichen nach § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes bestimmte bauliche und sonstige technische Maßnahmen, die der Vermeidung oder Minderung der Folgen von Störfällen dienen, getroffen werden müssen;
+23. Gebiete, in denen
+
+a) zum Schutz vor schädlichen Umwelteinwirkungen nach § 3 Absatz 1 des Bundes-Immissionsschutzgesetzes
+
+aa) bestimmte Werte zum Schutz vor Geräuschimmissionen nicht überschritten werden dürfen, wobei in begründeten Fällen Abweichungen von den Vorgaben der Technischen Anleitung zum Schutz gegen Lärm vom 26. August 1998 (GMBl S. 503), die zuletzt durch Verwaltungsvorschrift vom 1. Juni 2017 (BAnz AT 08.06.2017 B5) geändert worden ist, in der jeweils geltenden Fassung, zulässig sind, oder
+
+bb) bestimmte Geräuschemissionskontingente nicht überschritten werden dürfen oder
+
+cc) bestimmte Luft verunreinigende Stoffe nicht oder nur beschränkt verwendet werden dürfen,
+
+b) bei der Errichtung von Gebäuden oder bestimmten sonstigen baulichen Anlagen bestimmte bauliche und sonstige technische Maßnahmen für die Erzeugung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung getroffen werden müssen,
+
+c) bei der Errichtung, Änderung oder Nutzungsänderung von nach Art, Maß oder Nutzungsintensität zu bestimmenden Gebäuden oder sonstigen baulichen Anlagen in der Nachbarschaft von Betriebsbereichen nach § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes bestimmte bauliche und sonstige technische Maßnahmen, die der Vermeidung oder Minderung der Folgen von Störfällen dienen, getroffen werden müssen;
 
 24. die von der Bebauung freizuhaltenden Schutzflächen und ihre Nutzung, die Flächen für besondere Anlagen und Vorkehrungen zum Schutz vor schädlichen Umwelteinwirkungen und sonstigen Gefahren im Sinne des Bundes-Immissionsschutzgesetzes sowie die zum Schutz vor solchen Einwirkungen oder zur Vermeidung oder Minderung solcher Einwirkungen zu treffenden baulichen und sonstigen technischen Vorkehrungen, einschließlich von Maßnahmen zum Schutz vor schädlichen Umwelteinwirkungen durch Geräusche, wobei die Vorgaben des Immissionsschutzrechts und Festsetzungen nach § 9 Absatz 1 Nummer 23 Buchstabe a Doppelbuchstabe aa unberührt bleiben;
 
-25. für einzelne Flächen oder für ein Bebauungsplangebiet oder Teile davon sowie für Teile baulicher Anlagen mit Ausnahme der für landwirtschaftliche Nutzungen oder Wald festgesetzten Flächena)das Anpflanzen von Bäumen, Sträuchern und sonstigen Bepflanzungen,b)Bindungen für Bepflanzungen und für die Erhaltung von Bäumen, Sträuchern und sonstigen Bepflanzungen sowie von Gewässern; das Anpflanzen von Bäumen, Sträuchern und sonstigen Bepflanzungen, Bindungen für Bepflanzungen und für die Erhaltung von Bäumen, Sträuchern und sonstigen Bepflanzungen sowie von Gewässern;
+25. für einzelne Flächen oder für ein Bebauungsplangebiet oder Teile davon sowie für Teile baulicher Anlagen mit Ausnahme der für landwirtschaftliche Nutzungen oder Wald festgesetzten Flächen
+
+a) das Anpflanzen von Bäumen, Sträuchern und sonstigen Bepflanzungen,
+
+b) Bindungen für Bepflanzungen und für die Erhaltung von Bäumen, Sträuchern und sonstigen Bepflanzungen sowie von Gewässern;
 
 26. die Flächen für Aufschüttungen, Abgrabungen und Stützmauern, soweit sie zur Herstellung des Straßenkörpers erforderlich sind.
 
@@ -288,6 +365,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 2. bis zum Eintritt bestimmter Umstände zulässig oder unzulässig
 
+sind. Die Folgenutzung soll festgesetzt werden.
+
 (2a) Für im Zusammenhang bebaute Ortsteile (§ 34) kann zur Erhaltung oder Entwicklung zentraler Versorgungsbereiche, auch im Interesse einer verbrauchernahen Versorgung der Bevölkerung und der Innenentwicklung der Gemeinden, in einem Bebauungsplan festgesetzt werden, dass nur bestimmte Arten der nach § 34 Abs. 1 und 2 zulässigen baulichen Nutzungen zulässig oder nicht zulässig sind oder nur ausnahmsweise zugelassen werden können; die Festsetzungen können für Teile des räumlichen Geltungsbereichs des Bebauungsplans unterschiedlich getroffen werden. Dabei ist insbesondere ein hierauf bezogenes städtebauliches Entwicklungskonzept im Sinne des § 1 Abs. 6 Nr. 11 zu berücksichtigen, das Aussagen über die zu erhaltenden oder zu entwickelnden zentralen Versorgungsbereiche der Gemeinde oder eines Gemeindeteils enthält. In den zu erhaltenden oder zu entwickelnden zentralen Versorgungsbereichen sollen die planungsrechtlichen Voraussetzungen für Vorhaben, die diesen Versorgungsbereichen dienen, nach § 30 oder § 34 vorhanden oder durch einen Bebauungsplan, dessen Aufstellung förmlich eingeleitet ist, vorgesehen sein.
 
 (2b) Für im Zusammenhang bebaute Ortsteile (§ 34) kann in einem Bebauungsplan, auch für Teile des räumlichen Geltungsbereichs des Bebauungsplans, festgesetzt werden, dass Vergnügungsstätten oder bestimmte Arten von Vergnügungsstätten zulässig oder nicht zulässig sind oder nur ausnahmsweise zugelassen werden können, um
@@ -295,6 +374,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 1. eine Beeinträchtigung von Wohnnutzungen oder anderen schutzbedürftigen Anlagen wie Kirchen, Schulen und Kindertagesstätten oder
 
 2. eine Beeinträchtigung der sich aus der vorhandenen Nutzung ergebenden städtebaulichen Funktion des Gebiets, insbesondere durch eine städtebaulich nachteilige Häufung von Vergnügungsstätten,
+
+zu verhindern.
 
 (2c) Für im Zusammenhang bebaute Ortsteile nach § 34 und für Gebiete nach § 30 in der Nachbarschaft von Betriebsbereichen nach § 3 Absatz 5a des Bundes-Immissionsschutzgesetzes kann zur Vermeidung oder Verringerung der Folgen von Störfällen für bestimmte Nutzungen, Arten von Nutzungen oder für nach Art, Maß oder Nutzungsintensität zu bestimmende Gebäude oder sonstige bauliche Anlagen in einem Bebauungsplan festgesetzt werden, dass diese zulässig, nicht zulässig oder nur ausnahmsweise zulässig sind; die Festsetzungen können für Teile des räumlichen Geltungsbereichs des Bebauungsplans unterschiedlich getroffen werden.
 
@@ -305,6 +386,20 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 2. Flächen, auf denen nur Gebäude errichtet werden dürfen, bei denen einzelne oder alle Wohnungen die baulichen Voraussetzungen für eine Förderung mit Mitteln der sozialen Wohnraumförderung erfüllen, oder
 
 3. Flächen, auf denen nur Gebäude errichtet werden dürfen, bei denen sich ein Vorhabenträger hinsichtlich einzelner oder aller Wohnungen dazu verpflichtet, die zum Zeitpunkt der Verpflichtung geltenden Förderbedingungen der sozialen Wohnraumförderung, insbesondere die Miet- und Belegungsbindung, einzuhalten und die Einhaltung dieser Verpflichtung in geeigneter Weise sichergestellt wird.
+
+Ergänzend können eine oder mehrere der folgenden Festsetzungen getroffen werden:
+
+1. das Maß der baulichen Nutzung;
+
+2. die Bauweise, die überbaubaren und die nicht überbaubaren Grundstücksflächen sowie die Stellung der baulichen Anlagen;
+
+3. vom Bauordnungsrecht abweichende Maße der Tiefe der Abstandsflächen;
+
+4. Mindestmaße für die Größe, Breite und Tiefe der Baugrundstücke;
+
+5. Höchstmaße für die Größe, Breite und Tiefe der Wohnbaugrundstücke, aus Gründen des sparsamen und schonenden Umgangs mit Grund und Boden.
+
+Die Festsetzungen nach den Sätzen 1 und 2 können für Teile des räumlichen Geltungsbereichs des Bebauungsplans getroffen werden. Die Festsetzungen nach den Sätzen 1 bis 3 können für Teile des räumlichen Geltungsbereichs des Bebauungsplans oder für Geschosse, Ebenen oder sonstige Teile baulicher Anlagen unterschiedlich getroffen werden. Das Verfahren zur Aufstellung eines Bebauungsplans nach diesem Absatz kann nur bis zum Ablauf des 31. Dezember 2024 förmlich eingeleitet werden. Der Satzungsbeschluss nach § 10 Absatz 1 ist bis zum Ablauf des 31. Dezember 2026 zu fassen.
 
 (3) Bei Festsetzungen nach Absatz 1 kann auch die Höhenlage festgesetzt werden. Festsetzungen nach Absatz 1 für übereinanderliegende Geschosse und Ebenen und sonstige Teile baulicher Anlagen können gesondert getroffen werden; dies gilt auch, soweit Geschosse, Ebenen und sonstige Teile baulicher Anlagen unterhalb der Geländeoberfläche vorgesehen sind.
 
@@ -330,7 +425,13 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 (1) Das Bundesministerium für Wohnen, Stadtentwicklung und Bauwesen wird ermächtigt, mit Zustimmung des Bundesrates durch Rechtsverordnung Vorschriften zu erlassen über
 
-1. Darstellungen und Festsetzungen in den Bauleitplänen über a)die Art der baulichen Nutzung,b)das Maß der baulichen Nutzung und seine Berechnung,c)die Bauweise sowie die überbaubaren und die nicht überbaubaren Grundstücksflächen; die Art der baulichen Nutzung, das Maß der baulichen Nutzung und seine Berechnung, die Bauweise sowie die überbaubaren und die nicht überbaubaren Grundstücksflächen;
+1. Darstellungen und Festsetzungen in den Bauleitplänen über
+
+a) die Art der baulichen Nutzung,
+
+b) das Maß der baulichen Nutzung und seine Berechnung,
+
+c) die Bauweise sowie die überbaubaren und die nicht überbaubaren Grundstücksflächen;
 
 2. die in den Baugebieten zulässigen baulichen und sonstigen Anlagen;
 
@@ -369,6 +470,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 4. entsprechend den mit den städtebaulichen Planungen und Maßnahmen verfolgten Zielen und Zwecken die Errichtung und Nutzung von Anlagen und Einrichtungen zur dezentralen und zentralen Erzeugung, Verteilung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung;
 
 5. entsprechend den mit den städtebaulichen Planungen und Maßnahmen verfolgten Zielen und Zwecken die Anforderungen an die energetische Qualität von Gebäuden.
+
+Die Gemeinde kann städtebauliche Verträge auch mit einer juristischen Person abschließen, an der sie beteiligt ist.
 
 (2) Die vereinbarten Leistungen müssen den gesamten Umständen nach angemessen sein. Die Vereinbarung einer vom Vertragspartner zu erbringenden Leistung ist unzulässig, wenn er auch ohne sie einen Anspruch auf die Gegenleistung hätte. Trägt oder übernimmt der Vertragspartner Kosten oder sonstige Aufwendungen, ist unbeschadet des Satzes 1 eine Eigenbeteiligung der Gemeinde nicht erforderlich.
 
@@ -412,6 +515,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 3. den berührten Behörden und sonstigen Trägern öffentlicher Belange Gelegenheit zur Stellungnahme innerhalb angemessener Frist gegeben oder wahlweise die Beteiligung nach § 4 Absatz 2 durchgeführt werden.
 
+Wird nach Satz 1 Nummer 2 die betroffene Öffentlichkeit beteiligt, gilt die Hinweispflicht des § 3 Absatz 2 Satz 4 zweiter Halbsatz entsprechend.
+
 (3) Im vereinfachten Verfahren wird von der Umweltprüfung nach § 2 Absatz 4, von dem Umweltbericht nach § 2a, von der Angabe nach § 3 Absatz 2 Satz 4, welche Arten umweltbezogener Informationen verfügbar sind, sowie von der zusammenfassenden Erklärung nach § 6a Absatz 1 und § 10a Absatz 1 abgesehen; § 4c ist nicht anzuwenden. Bei der Beteiligung nach Absatz 2 Nummer 2 ist darauf hinzuweisen, dass von einer Umweltprüfung abgesehen wird.
 
 ### § 13a — Bebauungspläne der Innenentwicklung
@@ -421,6 +526,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 1. weniger als 20 000 Quadratmetern, wobei die Grundflächen mehrerer Bebauungspläne, die in einem engen sachlichen, räumlichen und zeitlichen Zusammenhang aufgestellt werden, mitzurechnen sind, oder
 
 2. 20 000 Quadratmetern bis weniger als 70 000 Quadratmetern, wenn auf Grund einer überschlägigen Prüfung unter Berücksichtigung der in Anlage 2 dieses Gesetzes genannten Kriterien die Einschätzung erlangt wird, dass der Bebauungsplan voraussichtlich keine erheblichen Umweltauswirkungen hat, die nach § 2 Absatz 4 Satz 4 in der Abwägung zu berücksichtigen wären (Vorprüfung des Einzelfalls); die Behörden und sonstigen Träger öffentlicher Belange, deren Aufgabenbereiche durch die Planung berührt werden können, sind an der Vorprüfung des Einzelfalls zu beteiligen.
+
+Wird in einem Bebauungsplan weder eine zulässige Grundfläche noch eine Größe der Grundfläche festgesetzt, ist bei Anwendung des Satzes 2 die Fläche maßgeblich, die bei Durchführung des Bebauungsplans voraussichtlich versiegelt wird. Das beschleunigte Verfahren ist ausgeschlossen, wenn durch den Bebauungsplan die Zulässigkeit von Vorhaben begründet wird, die einer Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung nach dem Gesetz über die Umweltverträglichkeitsprüfung oder nach Landesrecht unterliegen. Das beschleunigte Verfahren ist auch ausgeschlossen, wenn Anhaltspunkte für eine Beeinträchtigung der in § 1 Absatz 6 Nummer 7 Buchstabe b genannten Schutzgüter oder dafür bestehen, dass bei der Planung Pflichten zur Vermeidung oder Begrenzung der Auswirkungen von schweren Unfällen nach § 50 Satz 1 des Bundes-Immissionsschutzgesetzes zu beachten sind.
 
 (2) Im beschleunigten Verfahren
 
@@ -437,6 +544,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 1. dass der Bebauungsplan im beschleunigten Verfahren ohne Durchführung einer Umweltprüfung nach § 2 Absatz 4 aufgestellt werden soll, in den Fällen des Absatzes 1 Satz 2 Nummer 2 einschließlich der hierfür wesentlichen Gründe, und
 
 2. wo sich die Öffentlichkeit über die allgemeinen Ziele und Zwecke sowie die wesentlichen Auswirkungen der Planung unterrichten kann und dass sich die Öffentlichkeit innerhalb einer bestimmten Frist zur Planung äußern kann, sofern keine frühzeitige Unterrichtung und Erörterung im Sinne des § 3 Absatz 1 stattfindet.
+
+Die Bekanntmachung nach Satz 1 kann mit der ortsüblichen Bekanntmachung nach § 2 Absatz 1 Satz 2 verbunden werden. In den Fällen des Absatzes 1 Satz 2 Nummer 2 erfolgt die Bekanntmachung nach Satz 1 nach Abschluss der Vorprüfung des Einzelfalls.
 
 (4) Die Absätze 1 bis 3 gelten entsprechend für die Änderung, Ergänzung und Aufhebung eines Bebauungsplans.
 
@@ -518,6 +627,8 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 5. die Nutzung von Räumen in Wohngebäuden oder Beherbergungsbetrieben als Nebenwohnung, wenn die Räume insgesamt an mehr als der Hälfte der Tage eines Jahres unbewohnt sind.
 
+Voraussetzung für die Bestimmung ist, dass durch die Begründung oder Teilung der Rechte, durch die Regelung nach § 1010 des Bürgerlichen Gesetzbuchs oder durch die Nutzung als Nebenwohnung die vorhandene oder vorgesehene Zweckbestimmung des Gebiets für den Fremdenverkehr und dadurch die geordnete städtebauliche Entwicklung beeinträchtigt werden kann. Die Zweckbestimmung eines Gebiets für den Fremdenverkehr ist insbesondere anzunehmen bei Kurgebieten, Gebieten für die Fremdenbeherbergung, Wochenend- und Ferienhausgebieten, die im Bebauungsplan festgesetzt sind, und bei im Zusammenhang bebauten Ortsteilen, deren Eigenart solchen Gebieten entspricht, sowie bei sonstigen Gebieten mit Fremdenverkehrsfunktionen, die durch Beherbergungsbetriebe und Wohngebäude mit Fremdenbeherbergung geprägt sind.
+
 (2) Die Gemeinde hat die Satzung ortsüblich bekannt zu machen. Sie kann die Bekanntmachung auch in entsprechender Anwendung des § 10 Absatz 3 Satz 2 bis 5 vornehmen. Für Bestimmungen nach Absatz 1 Satz 1 Nummer 1 bis 4 teilt die Gemeinde dem Grundbuchamt den Beschluss über die Satzung, das Datum ihres Inkrafttretens sowie die genaue Bezeichnung der betroffenen Grundstücke vor ihrer Bekanntmachung rechtzeitig mit. Von der genauen Bezeichnung der betroffenen Grundstücke kann in den Fällen des Absatzes 1 Satz 1 Nummer 1 und 2 abgesehen werden, wenn die gesamte Gemarkung betroffen ist und die Gemeinde dies dem Grundbuchamt mitteilt.
 
 (3) (weggefallen)
@@ -558,7 +669,15 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 7. in Gebieten, die zum Zweck des vorbeugenden Hochwasserschutzes von Bebauung freizuhalten sind, insbesondere in Überschwemmungsgebieten, sowie
 
-8. in Gebieten nach den §§ 30, 33 oder 34, wenn a)in diesen ein städtebaulicher Missstand im Sinne des § 136 Absatz 2 Satz 2 in Verbindung mit Absatz 3 vorliegt oderb)die baulichen Anlagen einen Missstand im Sinne des § 177 Absatz 2 aufweisenund die Grundstücke dadurch erhebliche nachteilige Auswirkungen auf das soziale oder städtebauliche Umfeld aufweisen, insbesondere durch ihren baulichen Zustand oder ihre der öffentlichen Sicherheit und Ordnung widersprechende Nutzung. in diesen ein städtebaulicher Missstand im Sinne des § 136 Absatz 2 Satz 2 in Verbindung mit Absatz 3 vorliegt oder die baulichen Anlagen einen Missstand im Sinne des § 177 Absatz 2 aufweisen
+8. in Gebieten nach den §§ 30, 33 oder 34, wenn
+
+a) in diesen ein städtebaulicher Missstand im Sinne des § 136 Absatz 2 Satz 2 in Verbindung mit Absatz 3 vorliegt oder
+
+b) die baulichen Anlagen einen Missstand im Sinne des § 177 Absatz 2 aufweisen
+
+und die Grundstücke dadurch erhebliche nachteilige Auswirkungen auf das soziale oder städtebauliche Umfeld aufweisen, insbesondere durch ihren baulichen Zustand oder ihre der öffentlichen Sicherheit und Ordnung widersprechende Nutzung.
+
+Im Falle der Nummer 1 kann das Vorkaufsrecht bereits nach Beginn der Veröffentlichungsfrist nach § 3 Absatz 2 Satz 1 ausgeübt werden, wenn die Gemeinde einen Beschluss gefasst hat, einen Bebauungsplan aufzustellen, zu ändern oder zu ergänzen. Im Falle der Nummer 5 kann das Vorkaufsrecht bereits ausgeübt werden, wenn die Gemeinde einen Beschluss gefasst und ortsüblich bekannt gemacht hat, einen Flächennutzungsplan aufzustellen, zu ändern oder zu ergänzen und wenn nach dem Stand der Planungsarbeiten anzunehmen ist, dass der künftige Flächennutzungsplan eine solche Nutzung darstellen wird.
 
 (2) Das Vorkaufsrecht steht der Gemeinde nicht zu beim Kauf von Rechten nach dem Wohnungseigentumsgesetz und von Erbbaurechten.
 
@@ -572,7 +691,13 @@ Die Gemeinden überwachen die erheblichen Umweltauswirkungen, die auf Grund der 
 
 2. in Gebieten, in denen sie städtebauliche Maßnahmen in Betracht zieht, zur Sicherung einer geordneten städtebaulichen Entwicklung durch Satzung Flächen bezeichnen, an denen ihr ein Vorkaufsrecht an den Grundstücken zusteht;
 
-3. im Geltungsbereich eines Bebauungsplans an brachliegenden Grundstücken oder für im Zusammenhang bebaute Ortsteile (§ 34) an unbebauten oder brachliegenden Grundstücken durch Satzung ihr Vorkaufsrecht begründen, wenn a)diese vorwiegend mit Wohngebäuden bebaut werden können undb)es sich um ein nach § 201a bestimmtes Gebiet mit einem angespannten Wohnungsmarkt handelt. diese vorwiegend mit Wohngebäuden bebaut werden können und es sich um ein nach § 201a bestimmtes Gebiet mit einem angespannten Wohnungsmarkt handelt.
+3. im Geltungsbereich eines Bebauungsplans an brachliegenden Grundstücken oder für im Zusammenhang bebaute Ortsteile (§ 34) an unbebauten oder brachliegenden Grundstücken durch Satzung ihr Vorkaufsrecht begründen, wenn
+
+a) diese vorwiegend mit Wohngebäuden bebaut werden können und
+
+b) es sich um ein nach § 201a bestimmtes Gebiet mit einem angespannten Wohnungsmarkt handelt.
+
+Ein Grundstück gilt auch dann als unbebaut, wenn es lediglich mit einer Einfriedung oder zu erkennbar vorläufigen Zwecken bebaut ist. Das Vorkaufsrecht nach Satz 1 Nummer 3 erlischt mit dem Ende der Geltungsdauer der Rechtsverordnung nach § 201a. Auf die Satzung ist § 16 Absatz 2 entsprechend anzuwenden.
 
 (2) § 24 Absatz 2 und 3 Satz 1 und 2 ist anzuwenden. Der Verwendungszweck des Grundstücks ist anzugeben, soweit das bereits zum Zeitpunkt der Ausübung des Vorkaufsrechts möglich ist.
 
@@ -582,7 +707,13 @@ Die Ausübung des Vorkaufsrechts ist ausgeschlossen, wenn
 
 1. der Eigentümer das Grundstück an seinen Ehegatten oder an eine Person verkauft, die mit ihm in gerader Linie verwandt oder verschwägert oder in der Seitenlinie bis zum dritten Grad verwandt ist,
 
-2. das Grundstück a)von einem öffentlichen Bedarfsträger für Zwecke der Landesverteidigung, der Bundespolizei, der Zollverwaltung, der Polizei oder des Zivilschutzes oderb)von Kirchen und Religionsgesellschaften des öffentlichen Rechts für Zwecke des Gottesdienstes oder der Seelsorge von einem öffentlichen Bedarfsträger für Zwecke der Landesverteidigung, der Bundespolizei, der Zollverwaltung, der Polizei oder des Zivilschutzes oder von Kirchen und Religionsgesellschaften des öffentlichen Rechts für Zwecke des Gottesdienstes oder der Seelsorge gekauft wird,
+2. das Grundstück
+
+a) von einem öffentlichen Bedarfsträger für Zwecke der Landesverteidigung, der Bundespolizei, der Zollverwaltung, der Polizei oder des Zivilschutzes oder
+
+b) von Kirchen und Religionsgesellschaften des öffentlichen Rechts für Zwecke des Gottesdienstes oder der Seelsorge
+
+gekauft wird,
 
 3. auf dem Grundstück Vorhaben errichtet werden sollen, für die ein in § 38 genanntes Verfahren eingeleitet oder durchgeführt worden ist, oder
 
@@ -605,6 +736,8 @@ Die Ausübung des Vorkaufsrechts ist ausgeschlossen, wenn
 1. ihr Vorkaufsrecht zugunsten eines Dritten ausüben, wenn der Dritte zu der mit der Ausübung des Vorkaufsrechts bezweckten Verwendung des Grundstücks innerhalb angemessener Frist in der Lage ist und sich hierzu verpflichtet, oder
 
 2. das ihr nach § 24 Absatz 1 Satz 1 Nummer 1 zustehende Vorkaufsrecht zugunsten eines öffentlichen Bedarfs- oder Erschließungsträgers sowie das ihr nach § 24 Absatz 1 Satz 1 Nummer 3 zustehende Vorkaufsrecht zugunsten eines Sanierungs- oder Entwicklungsträgers ausüben, wenn der Träger einverstanden ist.
+
+In den Fällen der Nummer 1 hat die Gemeinde bei der Ausübung des Vorkaufsrechts zugunsten eines Dritten die Frist, in der das Grundstück für den vorgesehenen Zweck zu verwenden ist, zu bezeichnen.
 
 (2) Mit der Ausübung des Vorkaufsrechts kommt der Kaufvertrag zwischen dem Begünstigten und dem Verkäufer zustande. Die Gemeinde haftet für die Verpflichtung aus dem Kaufvertrag neben dem Begünstigten als Gesamtschuldnerin.
 
@@ -652,6 +785,8 @@ Die Ausübung des Vorkaufsrechts ist ausgeschlossen, wenn
 
 3. die Durchführung des Bebauungsplans zu einer offenbar nicht beabsichtigten Härte führen würde
 
+und wenn die Abweichung auch unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist.
+
 (3) Mit Zustimmung der Gemeinde kann im Einzelfall oder in mehreren vergleichbaren Fällen von den Festsetzungen des Bebauungsplans zugunsten des Wohnungsbaus befreit werden, wenn die Befreiung auch unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist. Die Befreiung nach Satz 1 ist mit öffentlichen Belangen insbesondere dann nicht vereinbar, wenn sie aufgrund einer überschlägigen Prüfung voraussichtlich zusätzliche erhebliche Umweltauswirkungen hat.
 
 ### § 32 — Nutzungsbeschränkungen auf künftigen Gemeinbedarfs-, Verkehrs-, Versorgungs- und Grünflächen
@@ -684,11 +819,19 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 
 (3a) Vom Erfordernis des Einfügens in die Eigenart der näheren Umgebung nach Absatz 1 Satz 1 kann im Einzelfall abgewichen werden, wenn die Abweichung
 
-1. einem der nachfolgend genannten Vorhaben dient: a)der Erweiterung, Änderung, Nutzungsänderung oder Erneuerung eines zulässigerweise errichteten Gewerbe- oder Handwerksbetriebs,b)der Erweiterung, Änderung oder Erneuerung zulässigerweise errichteter Gebäude, wenn hierdurch neue Wohnungen geschaffen oder vorhandener Wohnraum wieder nutzbar wird, oderc)der Nutzungsänderung einer zulässigerweise errichteten baulichen Anlage zu Wohnzwecken, einschließlich einer erforderlichen Änderung oder Erneuerung, der Erweiterung, Änderung, Nutzungsänderung oder Erneuerung eines zulässigerweise errichteten Gewerbe- oder Handwerksbetriebs, der Erweiterung, Änderung oder Erneuerung zulässigerweise errichteter Gebäude, wenn hierdurch neue Wohnungen geschaffen oder vorhandener Wohnraum wieder nutzbar wird, oder der Nutzungsänderung einer zulässigerweise errichteten baulichen Anlage zu Wohnzwecken, einschließlich einer erforderlichen Änderung oder Erneuerung,
+1. einem der nachfolgend genannten Vorhaben dient:
+
+a) der Erweiterung, Änderung, Nutzungsänderung oder Erneuerung eines zulässigerweise errichteten Gewerbe- oder Handwerksbetriebs,
+
+b) der Erweiterung, Änderung oder Erneuerung zulässigerweise errichteter Gebäude, wenn hierdurch neue Wohnungen geschaffen oder vorhandener Wohnraum wieder nutzbar wird, oder
+
+c) der Nutzungsänderung einer zulässigerweise errichteten baulichen Anlage zu Wohnzwecken, einschließlich einer erforderlichen Änderung oder Erneuerung,
 
 2. städtebaulich vertretbar ist und
 
 3. auch unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist.
+
+Satz 1 findet keine Anwendung auf Einzelhandelsbetriebe, die die verbrauchernahe Versorgung der Bevölkerung beeinträchtigen oder schädliche Auswirkungen auf zentrale Versorgungsbereiche in der Gemeinde oder in anderen Gemeinden haben können. In den Fällen des Satzes 1 Nummer 1 Buchstabe b und c kann darüber hinaus vom Erfordernis des Einfügens im Einzelfall im Sinne des Satzes 1 in mehreren vergleichbaren Fällen abgewichen werden, wenn die übrigen Voraussetzungen des Satzes 1 vorliegen und die Aufstellung eines Bebauungsplans nicht erforderlich ist.
 
 (3b) Mit Zustimmung der Gemeinde kann im Einzelfall oder in mehreren vergleichbaren Fällen vom Erfordernis des Einfügens in die nähere Umgebung abgewichen werden, wenn das Vorhaben der Errichtung eines Wohngebäudes dient und auch unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist.
 
@@ -700,6 +843,8 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 
 3. einzelne Außenbereichsflächen in die im Zusammenhang bebauten Ortsteile einbeziehen, wenn die einbezogenen Flächen durch die bauliche Nutzung des angrenzenden Bereichs entsprechend geprägt sind.
 
+Die Satzungen können miteinander verbunden werden.
+
 (5) Voraussetzung für die Aufstellung von Satzungen nach Absatz 4 Satz 1 Nummer 2 und 3 ist, dass
 
 1. sie mit einer geordneten städtebaulichen Entwicklung vereinbar sind,
@@ -707,6 +852,8 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 2. die Zulässigkeit von Vorhaben, die einer Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung nach Anlage 1 zum Gesetz über die Umweltverträglichkeitsprüfung oder nach Landesrecht unterliegen, nicht begründet wird und
 
 3. keine Anhaltspunkte für eine Beeinträchtigung der in § 1 Absatz 6 Nummer 7 Buchstabe b genannten Schutzgüter oder dafür bestehen, dass bei der Planung Pflichten zur Vermeidung oder Begrenzung der Auswirkungen von schweren Unfällen nach § 50 Satz 1 des Bundes-Immissionsschutzgesetzes zu beachten sind.
+
+In den Satzungen nach Absatz 4 Satz 1 Nummer 2 und 3 können einzelne Festsetzungen nach § 9 Absatz 1 und 3 Satz 1 sowie Absatz 4 getroffen werden. § 9 Absatz 6 und § 31 sind entsprechend anzuwenden. Auf die Satzung nach Absatz 4 Satz 1 Nummer 3 sind ergänzend § 1a Absatz 2 und 3 und § 9 Absatz 1a entsprechend anzuwenden; ihr ist eine Begründung mit den Angaben entsprechend § 2a Satz 2 Nummer 1 beizufügen.
 
 (6) Bei der Aufstellung der Satzungen nach Absatz 4 Satz 1 Nummer 2 und 3 sind die Vorschriften über die Öffentlichkeits- und Behördenbeteiligung nach § 13 Absatz 2 Satz 1 Nummer 2 und 3 sowie Satz 2 entsprechend anzuwenden. Auf die Satzungen nach Absatz 4 Satz 1 Nummer 1 bis 3 ist § 10 Absatz 3 entsprechend anzuwenden.
 
@@ -724,19 +871,49 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 
 5. der Erforschung, Entwicklung oder Nutzung der Windenergie nach Maßgabe des § 249 oder der Erforschung, Entwicklung oder Nutzung der geothermischen Energie oder der Wasserenergie dient,
 
-6. der energetischen Nutzung von Biomasse im Rahmen eines Betriebs nach Nummer 1 oder 2 oder eines Betriebs nach Nummer 4, der Tierhaltung betreibt, sowie dem Anschluss solcher Anlagen an das öffentliche Versorgungsnetz dient, unter folgenden Voraussetzungen:a)das Vorhaben steht in einem räumlich-funktionalen Zusammenhang mit dem Betrieb,b)die Biomasse stammt überwiegend aus dem Betrieb oder überwiegend aus diesem und aus nahe gelegenen Betrieben nach den Nummern 1, 2 oder 4, soweit letzterer Tierhaltung betreibt,c)es wird je Hofstelle oder Betriebsstandort nur eine Anlage betrieben undd)die Kapazität einer Anlage zur Erzeugung von Biogas überschreitet nicht 2,3 Millionen Normkubikmeter Biogas pro Jahr, die Feuerungswärmeleistung anderer Anlagen überschreitet nicht 2,0 Megawatt, das Vorhaben steht in einem räumlich-funktionalen Zusammenhang mit dem Betrieb, die Biomasse stammt überwiegend aus dem Betrieb oder überwiegend aus diesem und aus nahe gelegenen Betrieben nach den Nummern 1, 2 oder 4, soweit letzterer Tierhaltung betreibt, es wird je Hofstelle oder Betriebsstandort nur eine Anlage betrieben und die Kapazität einer Anlage zur Erzeugung von Biogas überschreitet nicht 2,3 Millionen Normkubikmeter Biogas pro Jahr, die Feuerungswärmeleistung anderer Anlagen überschreitet nicht 2,0 Megawatt,
+6. der energetischen Nutzung von Biomasse im Rahmen eines Betriebs nach Nummer 1 oder 2 oder eines Betriebs nach Nummer 4, der Tierhaltung betreibt, sowie dem Anschluss solcher Anlagen an das öffentliche Versorgungsnetz dient, unter folgenden Voraussetzungen:
+
+a) das Vorhaben steht in einem räumlich-funktionalen Zusammenhang mit dem Betrieb,
+
+b) die Biomasse stammt überwiegend aus dem Betrieb oder überwiegend aus diesem und aus nahe gelegenen Betrieben nach den Nummern 1, 2 oder 4, soweit letzterer Tierhaltung betreibt,
+
+c) es wird je Hofstelle oder Betriebsstandort nur eine Anlage betrieben und
+
+d) die Kapazität einer Anlage zur Erzeugung von Biogas überschreitet nicht 2,3 Millionen Normkubikmeter Biogas pro Jahr, die Feuerungswärmeleistung anderer Anlagen überschreitet nicht 2,0 Megawatt,
 
 7. der Erforschung, Entwicklung oder Nutzung der Kernenergie zu friedlichen Zwecken oder der Entsorgung radioaktiver Abfälle dient, mit Ausnahme der Neuerrichtung von Anlagen zur Spaltung von Kernbrennstoffen zur gewerblichen Erzeugung von Elektrizität,
 
-8. der Nutzung solarer Strahlungsenergie dient a)in, an und auf Dach- und Außenwandflächen von zulässigerweise genutzten Gebäuden, wenn die Anlage dem Gebäude baulich untergeordnet ist, oderb)auf einer Fläche längs von aa)Autobahnen oderbb)Schienenwegen des übergeordneten Netzes im Sinne des § 2b des Allgemeinen Eisenbahngesetzes mit mindestens zwei Hauptgleisenund in einer Entfernung zu diesen von bis zu 200 Metern, gemessen vom äußeren Rand der Fahrbahn, in, an und auf Dach- und Außenwandflächen von zulässigerweise genutzten Gebäuden, wenn die Anlage dem Gebäude baulich untergeordnet ist, oder auf einer Fläche längs von aa)Autobahnen oderbb)Schienenwegen des übergeordneten Netzes im Sinne des § 2b des Allgemeinen Eisenbahngesetzes mit mindestens zwei Hauptgleisenund in einer Entfernung zu diesen von bis zu 200 Metern, gemessen vom äußeren Rand der Fahrbahn, Autobahnen oder Schienenwegen des übergeordneten Netzes im Sinne des § 2b des Allgemeinen Eisenbahngesetzes mit mindestens zwei Hauptgleisen
+8. der Nutzung solarer Strahlungsenergie dient
 
-9. der Nutzung solarer Strahlungsenergie durch besondere Solaranlagen im Sinne des § 48 Absatz 1 Satz 1 Nummer 5 Buchstabe a, b oder c des Erneuerbare-Energien-Gesetzes dient, unter folgenden Voraussetzungen: a)das Vorhaben steht in einem räumlich-funktionalen Zusammenhang mit einem Betrieb nach Nummer 1 oder 2,b)die Grundfläche der besonderen Solaranlage überschreitet nicht 25 000 Quadratmeter undc)es wird je Hofstelle oder Betriebsstandort nur eine Anlage betrieben, das Vorhaben steht in einem räumlich-funktionalen Zusammenhang mit einem Betrieb nach Nummer 1 oder 2, die Grundfläche der besonderen Solaranlage überschreitet nicht 25 000 Quadratmeter und es wird je Hofstelle oder Betriebsstandort nur eine Anlage betrieben,
+a) in, an und auf Dach- und Außenwandflächen von zulässigerweise genutzten Gebäuden, wenn die Anlage dem Gebäude baulich untergeordnet ist, oder
+
+b) auf einer Fläche längs von
+
+aa) Autobahnen oder
+
+bb) Schienenwegen des übergeordneten Netzes im Sinne des § 2b des Allgemeinen Eisenbahngesetzes mit mindestens zwei Hauptgleisen
+
+und in einer Entfernung zu diesen von bis zu 200 Metern, gemessen vom äußeren Rand der Fahrbahn,
+
+9. der Nutzung solarer Strahlungsenergie durch besondere Solaranlagen im Sinne des § 48 Absatz 1 Satz 1 Nummer 5 Buchstabe a, b oder c des Erneuerbare-Energien-Gesetzes dient, unter folgenden Voraussetzungen:
+
+a) das Vorhaben steht in einem räumlich-funktionalen Zusammenhang mit einem Betrieb nach Nummer 1 oder 2,
+
+b) die Grundfläche der besonderen Solaranlage überschreitet nicht 25 000 Quadratmeter und
+
+c) es wird je Hofstelle oder Betriebsstandort nur eine Anlage betrieben,
 
 10. der untertägigen Speicherung von Wärme dient und das Vorhaben in einem räumlich-funktionalen Zusammenhang mit Wärmequellen und Wärmesenken steht,
 
 11. der Speicherung von elektrischer Energie in einer Batteriespeicheranlage dient und das Vorhaben in einem räumlich-funktionalen Zusammenhang mit einer vorhandenen Anlage zur Nutzung erneuerbarer Energien steht oder
 
-12. der Speicherung von elektrischer Energie in einer nicht unter Nummer 11 fallenden Batteriespeicheranlage dient, unter folgenden Voraussetzungen: a)das Vorhaben steht in einer Entfernung von höchstens 200 Metern zu der Grundstücksgrenze einer Umspannanlage von Höchstspannung zu Hochspannung oder von Hochspannung zu Mittelspannung oder zu der Grundstücksgrenze eines in Betrieb befindlichen oder aufgegebenen Kraftwerks mit einer Nennleistung ab 50 Megawatt undb)die Batteriespeicheranlage verfügt über eine Nennleistung von mindestens 4 Megawatt undc)die von allen nach dieser Nummer zugelassenen Batteriespeicheranlagen einschließlich der zugehörigen Nebenanlagen und Freiflächen insgesamt in Anspruch genommene Gesamtfläche in derselben Gemeinde überschreitet nicht 0,5 Prozent der Gemeindefläche und beträgt höchstens 50 000 Quadratmeter. das Vorhaben steht in einer Entfernung von höchstens 200 Metern zu der Grundstücksgrenze einer Umspannanlage von Höchstspannung zu Hochspannung oder von Hochspannung zu Mittelspannung oder zu der Grundstücksgrenze eines in Betrieb befindlichen oder aufgegebenen Kraftwerks mit einer Nennleistung ab 50 Megawatt und die Batteriespeicheranlage verfügt über eine Nennleistung von mindestens 4 Megawatt und die von allen nach dieser Nummer zugelassenen Batteriespeicheranlagen einschließlich der zugehörigen Nebenanlagen und Freiflächen insgesamt in Anspruch genommene Gesamtfläche in derselben Gemeinde überschreitet nicht 0,5 Prozent der Gemeindefläche und beträgt höchstens 50 000 Quadratmeter.
+12. der Speicherung von elektrischer Energie in einer nicht unter Nummer 11 fallenden Batteriespeicheranlage dient, unter folgenden Voraussetzungen:
+
+a) das Vorhaben steht in einer Entfernung von höchstens 200 Metern zu der Grundstücksgrenze einer Umspannanlage von Höchstspannung zu Hochspannung oder von Hochspannung zu Mittelspannung oder zu der Grundstücksgrenze eines in Betrieb befindlichen oder aufgegebenen Kraftwerks mit einer Nennleistung ab 50 Megawatt und
+
+b) die Batteriespeicheranlage verfügt über eine Nennleistung von mindestens 4 Megawatt und
+
+c) die von allen nach dieser Nummer zugelassenen Batteriespeicheranlagen einschließlich der zugehörigen Nebenanlagen und Freiflächen insgesamt in Anspruch genommene Gesamtfläche in derselben Gemeinde überschreitet nicht 0,5 Prozent der Gemeindefläche und beträgt höchstens 50 000 Quadratmeter.
 
 (2) Sonstige Vorhaben können im Einzelfall zugelassen werden, wenn ihre Ausführung oder Benutzung öffentliche Belange nicht beeinträchtigt und die Erschließung gesichert ist.
 
@@ -758,19 +935,51 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 
 8. die Funktionsfähigkeit von Funkstellen und Radaranlagen stört.
 
+Raumbedeutsame Vorhaben dürfen den Zielen der Raumordnung nicht widersprechen; öffentliche Belange stehen raumbedeutsamen Vorhaben nach Absatz 1 nicht entgegen, soweit die Belange bei der Darstellung dieser Vorhaben als Ziele der Raumordnung abgewogen worden sind. Öffentliche Belange stehen einem Vorhaben nach Absatz 1 Nummer 2 bis 6 in der Regel auch dann entgegen, soweit hierfür durch Darstellungen im Flächennutzungsplan oder als Ziele der Raumordnung eine Ausweisung an anderer Stelle erfolgt ist.
+
 (4) Den nachfolgend bezeichneten sonstigen Vorhaben im Sinne des Absatzes 2 kann nicht entgegengehalten werden, dass sie Darstellungen des Flächennutzungsplans oder eines Landschaftsplans widersprechen, die natürliche Eigenart der Landschaft beeinträchtigen oder die Entstehung, Verfestigung oder Erweiterung einer Splittersiedlung befürchten lassen, soweit sie im Übrigen außenbereichsverträglich im Sinne des Absatzes 3 sind:
 
-1. die Änderung der bisherigen Nutzung eines Gebäudes, das unter den Voraussetzungen des Absatzes 1 Nummer 1 errichtet wurde, unter folgenden Voraussetzungen: a)das Vorhaben dient einer zweckmäßigen Verwendung erhaltenswerter Bausubstanz,b)die äußere Gestalt des Gebäudes bleibt im Wesentlichen gewahrt,c)die Aufgabe der bisherigen Nutzung liegt nicht länger als sieben Jahre zurück,d)das Gebäude ist vor mehr als sieben Jahren zulässigerweise errichtet worden,e)das Gebäude steht im räumlich-funktionalen Zusammenhang mit der Hofstelle des land- oder forstwirtschaftlichen Betriebs,f)im Falle der Änderung zu Wohnzwecken entstehen neben den bisher nach Absatz 1 Nummer 1 zulässigen Wohnungen höchstens fünf Wohnungen je Hofstelle undg)es wird eine Verpflichtung übernommen, keine Neubebauung als Ersatz für die aufgegebene Nutzung vorzunehmen, es sei denn, die Neubebauung wird im Interesse der Entwicklung des Betriebs im Sinne des Absatzes 1 Nummer 1 erforderlich, das Vorhaben dient einer zweckmäßigen Verwendung erhaltenswerter Bausubstanz, die äußere Gestalt des Gebäudes bleibt im Wesentlichen gewahrt, die Aufgabe der bisherigen Nutzung liegt nicht länger als sieben Jahre zurück, das Gebäude ist vor mehr als sieben Jahren zulässigerweise errichtet worden, das Gebäude steht im räumlich-funktionalen Zusammenhang mit der Hofstelle des land- oder forstwirtschaftlichen Betriebs, im Falle der Änderung zu Wohnzwecken entstehen neben den bisher nach Absatz 1 Nummer 1 zulässigen Wohnungen höchstens fünf Wohnungen je Hofstelle und es wird eine Verpflichtung übernommen, keine Neubebauung als Ersatz für die aufgegebene Nutzung vorzunehmen, es sei denn, die Neubebauung wird im Interesse der Entwicklung des Betriebs im Sinne des Absatzes 1 Nummer 1 erforderlich,
+1. die Änderung der bisherigen Nutzung eines Gebäudes, das unter den Voraussetzungen des Absatzes 1 Nummer 1 errichtet wurde, unter folgenden Voraussetzungen:
 
-2. die Neuerrichtung eines gleichartigen Wohngebäudes an gleicher Stelle unter folgenden Voraussetzungen: a)das vorhandene Gebäude ist zulässigerweise errichtet worden,b)das vorhandene Gebäude weist Missstände oder Mängel auf,c)das vorhandene Gebäude wurde oder wird seit längerer Zeit vom Eigentümer selbst genutzt undd)Tatsachen rechtfertigen die Annahme, dass das neu errichtete Gebäude für den Eigenbedarf des bisherigen Eigentümers oder seiner Familie genutzt wird; hat der Eigentümer das vorhandene Gebäude im Wege der Erbfolge von einem Voreigentümer erworben, der es seit längerer Zeit selbst genutzt hat, reicht es aus, wenn Tatsachen die Annahme rechtfertigen, dass das neu errichtete Gebäude für den Eigenbedarf des Eigentümers oder seiner Familie genutzt wird, das vorhandene Gebäude ist zulässigerweise errichtet worden, das vorhandene Gebäude weist Missstände oder Mängel auf, das vorhandene Gebäude wurde oder wird seit längerer Zeit vom Eigentümer selbst genutzt und Tatsachen rechtfertigen die Annahme, dass das neu errichtete Gebäude für den Eigenbedarf des bisherigen Eigentümers oder seiner Familie genutzt wird; hat der Eigentümer das vorhandene Gebäude im Wege der Erbfolge von einem Voreigentümer erworben, der es seit längerer Zeit selbst genutzt hat, reicht es aus, wenn Tatsachen die Annahme rechtfertigen, dass das neu errichtete Gebäude für den Eigenbedarf des Eigentümers oder seiner Familie genutzt wird,
+a) das Vorhaben dient einer zweckmäßigen Verwendung erhaltenswerter Bausubstanz,
+
+b) die äußere Gestalt des Gebäudes bleibt im Wesentlichen gewahrt,
+
+c) die Aufgabe der bisherigen Nutzung liegt nicht länger als sieben Jahre zurück,
+
+d) das Gebäude ist vor mehr als sieben Jahren zulässigerweise errichtet worden,
+
+e) das Gebäude steht im räumlich-funktionalen Zusammenhang mit der Hofstelle des land- oder forstwirtschaftlichen Betriebs,
+
+f) im Falle der Änderung zu Wohnzwecken entstehen neben den bisher nach Absatz 1 Nummer 1 zulässigen Wohnungen höchstens fünf Wohnungen je Hofstelle und
+
+g) es wird eine Verpflichtung übernommen, keine Neubebauung als Ersatz für die aufgegebene Nutzung vorzunehmen, es sei denn, die Neubebauung wird im Interesse der Entwicklung des Betriebs im Sinne des Absatzes 1 Nummer 1 erforderlich,
+
+2. die Neuerrichtung eines gleichartigen Wohngebäudes an gleicher Stelle unter folgenden Voraussetzungen:
+
+a) das vorhandene Gebäude ist zulässigerweise errichtet worden,
+
+b) das vorhandene Gebäude weist Missstände oder Mängel auf,
+
+c) das vorhandene Gebäude wurde oder wird seit längerer Zeit vom Eigentümer selbst genutzt und
+
+d) Tatsachen rechtfertigen die Annahme, dass das neu errichtete Gebäude für den Eigenbedarf des bisherigen Eigentümers oder seiner Familie genutzt wird; hat der Eigentümer das vorhandene Gebäude im Wege der Erbfolge von einem Voreigentümer erworben, der es seit längerer Zeit selbst genutzt hat, reicht es aus, wenn Tatsachen die Annahme rechtfertigen, dass das neu errichtete Gebäude für den Eigenbedarf des Eigentümers oder seiner Familie genutzt wird,
 
 3. die alsbaldige Neuerrichtung eines zulässigerweise errichteten, durch Brand, Naturereignisse oder andere außergewöhnliche Ereignisse zerstörten, gleichartigen Gebäudes an gleicher Stelle,
 
 4. die Änderung oder Nutzungsänderung von erhaltenswerten, das Bild der Kulturlandschaft prägenden Gebäuden, auch wenn sie aufgegeben sind, wenn das Vorhaben einer zweckmäßigen Verwendung der Gebäude und der Erhaltung des Gestaltwerts dient,
 
-5. die Erweiterung eines Wohngebäudes auf bis zu höchstens zwei Wohnungen unter folgenden Voraussetzungen: a)das Gebäude ist zulässigerweise errichtet worden,b)die Erweiterung ist im Verhältnis zum vorhandenen Gebäude und unter Berücksichtigung der Wohnbedürfnisse angemessen undc)bei der Errichtung einer weiteren Wohnung rechtfertigen Tatsachen die Annahme, dass das Gebäude vom bisherigen Eigentümer oder seiner Familie selbst genutzt wird, das Gebäude ist zulässigerweise errichtet worden, die Erweiterung ist im Verhältnis zum vorhandenen Gebäude und unter Berücksichtigung der Wohnbedürfnisse angemessen und bei der Errichtung einer weiteren Wohnung rechtfertigen Tatsachen die Annahme, dass das Gebäude vom bisherigen Eigentümer oder seiner Familie selbst genutzt wird,
+5. die Erweiterung eines Wohngebäudes auf bis zu höchstens zwei Wohnungen unter folgenden Voraussetzungen:
+
+a) das Gebäude ist zulässigerweise errichtet worden,
+
+b) die Erweiterung ist im Verhältnis zum vorhandenen Gebäude und unter Berücksichtigung der Wohnbedürfnisse angemessen und
+
+c) bei der Errichtung einer weiteren Wohnung rechtfertigen Tatsachen die Annahme, dass das Gebäude vom bisherigen Eigentümer oder seiner Familie selbst genutzt wird,
 
 6. die bauliche Erweiterung eines zulässigerweise errichteten gewerblichen Betriebs, wenn die Erweiterung im Verhältnis zum vorhandenen Gebäude und Betrieb angemessen ist.
+
+In begründeten Einzelfällen gilt die Rechtsfolge des Satzes 1 auch für die Neuerrichtung eines Gebäudes im Sinne des Absatzes 1 Nummer 1, dem eine andere Nutzung zugewiesen werden soll, wenn das ursprüngliche Gebäude vom äußeren Erscheinungsbild auch zur Wahrung der Kulturlandschaft erhaltenswert ist, keine stärkere Belastung des Außenbereichs zu erwarten ist als in Fällen des Satzes 1 und die Neuerrichtung auch mit nachbarlichen Interessen vereinbar ist; Satz 1 Nummer 1 Buchstabe b bis g gilt entsprechend. In den Fällen des Satzes 1 Nummer 2 und 3 sowie des Satzes 2 sind geringfügige Erweiterungen des neuen Gebäudes gegenüber dem beseitigten oder zerstörten Gebäude sowie geringfügige Abweichungen vom bisherigen Standort des Gebäudes zulässig.
 
 (5) Die nach den Absätzen 1 bis 4 zulässigen Vorhaben sind in einer flächensparenden, die Bodenversiegelung auf das notwendige Maß begrenzenden und den Außenbereich schonenden Weise auszuführen. Für Vorhaben nach Absatz 1 Nummer 2 bis 6, 8 Buchstabe b und Nummer 9 bis 12 ist als weitere Zulässigkeitsvoraussetzung eine Verpflichtungserklärung abzugeben, das Vorhaben nach dauerhafter Aufgabe der zulässigen Nutzung zurückzubauen und Bodenversiegelungen zu beseitigen; bei einer nach Absatz 1 Nummer 2 bis 6, 8 Buchstabe b und Nummer 9 bis 12 zulässigen Nutzungsänderung ist die Rückbauverpflichtung zu übernehmen, bei einer nach Absatz 1 Nummer 1 oder Absatz 2 zulässigen Nutzungsänderung entfällt sie. Die Baugenehmigungsbehörde soll durch nach Landesrecht vorgesehene Baulast oder in anderer Weise die Einhaltung der Verpflichtung nach Satz 2 sowie nach Absatz 4 Satz 1 Nummer 1 Buchstabe g sicherstellen. Im Übrigen soll sie in den Fällen des Absatzes 4 Satz 1 sicherstellen, dass die bauliche oder sonstige Anlage nach Durchführung des Vorhabens nur in der vorgesehenen Art genutzt wird.
 
@@ -782,6 +991,8 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 
 3. keine Anhaltspunkte für eine Beeinträchtigung der in § 1 Absatz 6 Nummer 7 Buchstabe b genannten Schutzgüter oder dafür bestehen, dass bei der Planung Pflichten zur Vermeidung oder Begrenzung der Auswirkungen von schweren Unfällen nach § 50 Satz 1 des Bundes-Immissionsschutzgesetzes zu beachten sind.
 
+Bei Aufstellung der Satzung sind die Vorschriften über die Öffentlichkeits- und Behördenbeteiligung nach § 13 Absatz 2 Satz 1 Nummer 2 und 3 sowie Satz 2 entsprechend anzuwenden. § 10 Absatz 3 ist entsprechend anzuwenden. Von der Satzung bleibt die Anwendung des Absatzes 4 unberührt.
+
 > (+++ § 35 Abs. 5 Satz 1 bis 3: Zur Anwendung vgl. § 37a Abs. 1 +++)
 
 ### § 36 — Einvernehmen der Gemeinde und Zustimmung der höheren Verwaltungsbehörde
@@ -789,6 +1000,8 @@ Sind überbaute Flächen in dem Bebauungsplan als Baugrundstücke für den Gemei
 (1) Über die Zulässigkeit von Vorhaben nach § 31 Absatz 1 und 2, den §§ 33, 34 Absatz 1, 2 und 3a sowie § 35 wird im bauaufsichtlichen Verfahren von der Baugenehmigungsbehörde im Einvernehmen mit der Gemeinde entschieden. Das Einvernehmen der Gemeinde ist auch erforderlich, wenn in einem anderen Verfahren über die Zulässigkeit nach den in Satz 1 bezeichneten Vorschriften entschieden wird; dies gilt nicht für Vorhaben der in § 29 Absatz 1 bezeichneten Art, die der Bergaufsicht unterliegen. Richtet sich die Zulässigkeit von Vorhaben nach § 30 Absatz 1, stellen die Länder sicher, dass die Gemeinde rechtzeitig vor Ausführung des Vorhabens über Maßnahmen zur Sicherung der Bauleitplanung nach den §§ 14 und 15 entscheiden kann. In den Fällen des § 35 Absatz 2 und 4 kann die Landesregierung durch Rechtsverordnung allgemein oder für bestimmte Fälle festlegen, dass die Zustimmung der höheren Verwaltungsbehörde erforderlich ist.
 
 (2) Das Einvernehmen der Gemeinde und die Zustimmung der höheren Verwaltungsbehörde dürfen nur aus den sich aus § 31 Absatz 1 und 2, den §§ 33, 34 Absatz 1, 2 und 3a sowie aus § 35 ergebenden Gründen versagt werden. Das Einvernehmen der Gemeinde und die Zustimmung der höheren Verwaltungsbehörde gelten als erteilt, wenn sie nicht binnen zwei Monaten nach Eingang des Ersuchens der Genehmigungsbehörde verweigert werden; dem Ersuchen gegenüber der Gemeinde steht die Einreichung des Antrags bei der Gemeinde gleich, wenn sie nach Landesrecht vorgeschrieben ist. Die nach Landesrecht zuständige Behörde kann ein rechtswidrig versagtes Einvernehmen der Gemeinde ersetzen.
+
+> (+++ § 36: Zur Anwendung vgl. § 249a Abs. 5 +++) (+++ § 36 Abs. 2 Satz 3: Zur Nichtanwendung vgl. § 37a Abs. 2 +++)
 
 ### § 36a — Zustimmung der Gemeinde
 
@@ -860,11 +1073,15 @@ Haben Eigentümer oder in Ausübung ihrer Nutzungsrechte sonstige Nutzungsberech
 
 14. Flächen zum Schutz, zur Pflege und zur Entwicklung von Boden, Natur und Landschaft
 
+festgesetzt, ist der Eigentümer nach Maßgabe der folgenden Absätze zu entschädigen, soweit ihm Vermögensnachteile entstehen. Dies gilt in den Fällen des Satzes 1 Nummer 1 in Bezug auf Flächen für Sport- und Spielanlagen sowie des Satzes 1 Nummer 4 und 10 bis 14 nicht, soweit die Festsetzungen oder ihre Durchführung den Interessen des Eigentümers oder der Erfüllung einer ihm obliegenden Rechtspflicht dienen.
+
 (2) Der Eigentümer kann die Übernahme der Flächen verlangen,
 
 1. wenn und soweit es ihm mit Rücksicht auf die Festsetzung oder Durchführung des Bebauungsplans wirtschaftlich nicht mehr zuzumuten ist, das Grundstück zu behalten oder es in der bisherigen oder einer anderen zulässigen Art zu nutzen, oder
 
 2. wenn Vorhaben nach § 32 nicht ausgeführt werden dürfen und dadurch die bisherige Nutzung einer baulichen Anlage aufgehoben oder wesentlich herabgesetzt wird.
+
+Der Eigentümer kann anstelle der Übernahme die Begründung von Miteigentum oder eines geeigneten Rechts verlangen, wenn die Verwirklichung des Bebauungsplans nicht die Entziehung des Eigentums erfordert.
 
 (3) Dem Eigentümer ist eine angemessene Entschädigung in Geld zu leisten, wenn und soweit Vorhaben nach § 32 nicht ausgeführt werden dürfen und dadurch die bisherige Nutzung seines Grundstücks wirtschaftlich erschwert wird. Sind die Voraussetzungen des Übernahmeanspruchs nach Absatz 2 gegeben, kann nur dieser Anspruch geltend gemacht werden. Der zur Entschädigung Verpflichtete kann den Entschädigungsberechtigten auf den Übernahmeanspruch verweisen, wenn das Grundstück für den im Bebauungsplan festgesetzten Zweck alsbald benötigt wird.
 
@@ -937,6 +1154,8 @@ Zur Erschließung oder Neugestaltung von Gebieten können bebaute und unbebaute 
 1. im Geltungsbereich eines Bebauungsplans im Sinne des § 30 oder
 
 2. innerhalb eines im Zusammenhang bebauten Ortsteils im Sinne des § 34, wenn sich aus der Eigenart der näheren Umgebung oder einem einfachen Bebauungsplan im Sinne des § 30 Absatz 3 hinreichende Kriterien für die Neuordnung der Grundstücke ergeben,
+
+durchgeführt werden.
 
 ### § 46 — Zuständigkeit und Voraussetzungen
 
@@ -1016,6 +1235,8 @@ Wechselt die Person eines Beteiligten während eines Umlegungsverfahrens, so tri
 
 4. genehmigungs-, zustimmungs- oder anzeigepflichtige bauliche Anlagen errichtet oder geändert werden.
 
+Einer Genehmigung nach Satz 1 bedarf es im förmlich festgelegten Sanierungsgebiet nur, wenn und soweit eine Genehmigungspflicht nach § 144 nicht besteht.
+
 (2) Vorhaben, die vor dem Inkrafttreten der Veränderungssperre baurechtlich genehmigt worden sind, Vorhaben, von denen die Gemeinde nach Maßgabe des Bauordnungsrechts Kenntnis erlangt hat und mit deren Ausführung vor dem Inkrafttreten der Veränderungssperre hätte begonnen werden dürfen, sowie Unterhaltungsarbeiten und die Fortführung einer bisher ausgeübten Nutzung werden von der Veränderungssperre nicht berührt.
 
 (3) Die Genehmigung darf nur versagt werden, wenn Grund zu der Annahme besteht, dass das Vorhaben die Durchführung der Umlegung unmöglich machen oder wesentlich erschweren würde. § 22 Absatz 5 Satz 2 bis 5 ist entsprechend anzuwenden.
@@ -1066,6 +1287,8 @@ Wechselt die Person eines Beteiligten während eines Umlegungsverfahrens, so tri
 
 2. Flächen für Parkplätze, Grünanlagen einschließlich Kinderspielplätze und Anlagen zum Schutz gegen schädliche Umwelteinwirkungen im Sinne des Bundes-Immissionsschutzgesetzes, soweit sie nicht schon Bestandteil der in Nummer 1 genannten Verkehrsanlagen sind, sowie für Regenklär- und Regenüberlaufbecken, wenn die Flächen überwiegend den Bedürfnissen der Bewohner des Umlegungsgebiets dienen sollen.
 
+Zu den vorweg auszuscheidenden Flächen gehören auch die Flächen zum Ausgleich im Sinne des § 1a Absatz 3 für die in Satz 1 genannten Anlagen. Grünflächen nach Satz 1 Nummer 2 können auch bauflächenbedingte Flächen zum Ausgleich im Sinne des § 1a Absatz 3 umfassen.
+
 (3) Mit der Zuteilung ist die Gemeinde oder der sonstige Erschließungsträger für von ihnen in die Umlegungsmasse eingeworfene Flächen nach Absatz 2 abgefunden.
 
 (4) Die verbleibende Masse ist die Verteilungsmasse.
@@ -1105,6 +1328,8 @@ Geht die Umlegungsstelle von dem Verhältnis der Werte aus, so wird die Verteilu
 2. Grundeigentum außerhalb des Umlegungsgebiets oder
 
 3. die Begründung von Miteigentum an einem Grundstück, die Gewährung von grundstücksgleichen Rechten, Rechten nach dem Wohnungseigentumsgesetz oder sonstigen dinglichen Rechten innerhalb und außerhalb des Umlegungsgebiets
+
+vorgesehen werden.
 
 (5) Sofern die Umlegung im Geltungsbereich eines Bebauungsplans durchgeführt wird, können Eigentümer in Geld oder mit außerhalb des Umlegungsgebiets gelegenen Grundstücken abgefunden werden, wenn sie im Gebiet keine bebauungsfähigen Grundstücke erhalten können oder wenn dies sonst zur Erreichung der Ziele und Zwecke des Bebauungsplans erforderlich ist; wer die Abfindung mit Grundstücken außerhalb des Gebiets ablehnt, kann mit Geld abgefunden werden. Die Vorschriften über die Entschädigung im Zweiten Abschnitt des Fünften Teils sind entsprechend anzuwenden.
 
@@ -1155,6 +1380,8 @@ Für bauliche Anlagen, Anpflanzungen und für sonstige Einrichtungen ist nur ein
 1. der Errichtung von Neubauten, dem Wiederaufbau zerstörter Gebäude oder dem Ausbau oder der Erweiterung bestehender Gebäude oder
 
 2. der Durchführung notwendiger außerordentlicher Instandsetzungen an Gebäuden
+
+auf dem belasteten Grundstück dient, ein Grundpfandrecht bestellt, so kann für dieses auf Antrag ein Befriedigungsvorrecht vor der öffentlichen Last nach Absatz 3 oder einem Teil derselben für den Fall der Zwangsvollstreckung in das Grundstück bewilligt werden, wenn dadurch die Sicherheit der öffentlichen Last nicht gefährdet wird und die Zins- und Tilgungssätze für das Grundpfandrecht den üblichen Jahresleistungen für erstrangige Tilgungshypotheken entsprechen. Die Bewilligung kann von der Erfüllung von Bedingungen abhängig gemacht werden.
 
 (5) Soweit die Kosten und Geldleistungen der Umlegung von einem Bedarfs- oder Erschließungsträger verursacht sind, sind sie von ihm der Gemeinde zu erstatten.
 
@@ -1284,6 +1511,8 @@ Die Gemeinde trägt die Verfahrenskosten und die nicht durch Beiträge nach § 6
 
 2. Grundstücke, insbesondere Splittergrundstücke oder Teile von Grundstücken, einseitig zugeteilt
 
+werden. Die auszutauschenden oder einseitig zuzuteilenden Grundstücke oder Grundstücksteile dürfen nicht selbständig bebaubar sein. Eine einseitige Zuteilung muss im öffentlichen Interesse geboten sein.
+
 (2) Auf die vereinfachte Umlegung sind die Vorschriften des Ersten Abschnitts nur anzuwenden, soweit die Vorschriften dieses Abschnitts dies bestimmen. Einer Anordnung der vereinfachten Umlegung durch die Gemeinde bedarf es nicht.
 
 (3) Die vereinfachte Umlegung ist so durchzuführen, dass jedem Eigentümer nach dem Verhältnis des Werts seines früheren Grundstücks zum Wert der übrigen Grundstücke möglichst ein Grundstück in gleicher oder gleichwertiger Lage zugeteilt wird. Eine durch die vereinfachte Umlegung für den Grundstückseigentümer bewirkte Wertminderung darf nur unerheblich sein. Mit Zustimmung der Eigentümer können von den Sätzen 1 und 2 abweichende Regelungen getroffen werden.
@@ -1384,6 +1613,8 @@ Wird die Enteignung eines Grundstücks von der Gemeinde zu den in § 85 Absatz 1
 
 2. die zu ihren Gunsten enteignet worden sind, um sie für eine bauliche Nutzung vorzubereiten oder der baulichen Nutzung zuzuführen.
 
+Dies gilt nicht für Grundstücke, die als Austauschland für beabsichtigte städtebauliche Maßnahmen, zur Entschädigung in Land oder für sonstige öffentliche Zwecke benötigt werden. Die Veräußerungspflicht entfällt, wenn für das Grundstück entsprechendes Ersatzland hergegeben oder Miteigentum an einem Grundstück übertragen wurde oder wenn grundstücksgleiche Rechte, Rechte nach dem Wohnungseigentumsgesetz oder sonstige dingliche Rechte an einem Grundstück begründet oder gewährt wurden.
+
 (2) Die Gemeinde soll ein Grundstück veräußern, sobald der mit dem Erwerb verfolgte Zweck verwirklicht werden kann oder entfallen ist.
 
 (3) Die Gemeinde hat die Grundstücke unter Berücksichtigung weiter Kreise der Bevölkerung an Personen zu veräußern, die sich verpflichten, das Grundstück innerhalb angemessener Frist entsprechend den baurechtlichen Vorschriften oder den Zielen und Zwecken der städtebaulichen Maßnahme zu nutzen. Dabei sind in den Fällen des Absatzes 1 Satz 1 Nummer 1 die früheren Käufer, in den Fällen des Absatzes 1 Satz 1 Nummer 2 die früheren Eigentümer vorrangig zu berücksichtigen.
@@ -1395,6 +1626,8 @@ Wird die Enteignung eines Grundstücks von der Gemeinde zu den in § 85 Absatz 1
 2. grundstücksgleiche Rechte oder Rechte nach dem Wohnungseigentumsgesetz oder
 
 3. sonstige dingliche Rechte
+
+begründet oder gewährt. Die Verschaffung eines Anspruchs auf den Erwerb solcher Rechte steht ihrer Begründung oder Gewährung oder der Eigentumsübertragung gleich.
 
 ### § 90 — Enteignung von Grundstücken zur Entschädigung in Land
 
@@ -1556,6 +1789,8 @@ Die Enteignung zu dem Zweck, durch Enteignung entzogene Rechte durch neue Rechte
 
 3. durch Übertragung von Eigentum an einem Grundstück des Enteignungsbegünstigten, das mit einem Eigenheim oder einer Kleinsiedlung bebaut werden soll.
 
+Bei Wertunterschieden zwischen den Rechten nach Satz 1 und dem zu enteignenden Grundstück gilt § 100 Absatz 5 entsprechend.
+
 (2) Der Antrag nach Absatz 1 muss bis zum Schluss der mündlichen Verhandlung schriftlich oder zur Niederschrift der Enteignungsbehörde gestellt werden.
 
 ### § 102 — Rückenteignung
@@ -1638,6 +1873,8 @@ Der Enteignungsantrag ist bei der Gemeinde, in deren Gemarkung das zu enteignend
 
 3. mit den Beteiligten die Verhandlungen nach § 87 Absatz 2 geführt und die von ihnen gegen den Entwurf des Bebauungsplans fristgemäß vorgebrachten Anregungen erörtert worden sind. Die Gemeinde kann in demselben Termin die Verhandlungen nach § 87 Absatz 2 führen und die Anregungen erörtern.
 
+Das Verfahren ist so zu fördern, dass der Enteignungsbeschluss ergehen kann, sobald der Bebauungsplan rechtsverbindlich geworden ist. Eine Einigung nach § 110 oder § 111 kann auch vor Rechtsverbindlichkeit des Bebauungsplans erfolgen.
+
 (3) Die Ladung muss enthalten
 
 1. die Bezeichnung des Antragstellers und des betroffenen Grundstücks,
@@ -1706,7 +1943,15 @@ Einigen sich die Beteiligten nur über den Übergang oder die Belastung des Eige
 
 3. den Enteignungszweck und die Frist, innerhalb der das Grundstück zu dem vorgesehenen Zweck zu verwenden ist;
 
-4. den Gegenstand der Enteignung, und zwar a)wenn das Eigentum an einem Grundstück Gegenstand der Enteignung ist, das Grundstück nach Größe, grundbuchmäßiger, katastermäßiger und sonst üblicher Bezeichnung; im Falle der Enteignung eines Grundstücksteils ist zu seiner Bezeichnung auf Vermessungsschriften (Vermessungsrisse und -karten) Bezug zu nehmen, die von einer zu Fortführungsvermessungen befugten Stelle oder von einem öffentlich bestellten Vermessungsingenieur gefertigt sind,b)wenn ein anderes Recht an einem Grundstück Gegenstand einer selbständigen Enteignung ist, dieses Recht nach Inhalt und grundbuchmäßiger Bezeichnung,c)wenn ein persönliches Recht, das zum Erwerb, zum Besitz oder zur Nutzung von Grundstücken berechtigt oder den Verpflichteten in der Nutzung von Grundstücken beschränkt, Gegenstand einer selbständigen Enteignung ist, dieses Recht nach seinem Inhalt und dem Grund seines Bestehens,d)die in § 86 Absatz 2 bezeichneten Gegenstände, wenn die Enteignung auf diese ausgedehnt wird; wenn das Eigentum an einem Grundstück Gegenstand der Enteignung ist, das Grundstück nach Größe, grundbuchmäßiger, katastermäßiger und sonst üblicher Bezeichnung; im Falle der Enteignung eines Grundstücksteils ist zu seiner Bezeichnung auf Vermessungsschriften (Vermessungsrisse und -karten) Bezug zu nehmen, die von einer zu Fortführungsvermessungen befugten Stelle oder von einem öffentlich bestellten Vermessungsingenieur gefertigt sind, wenn ein anderes Recht an einem Grundstück Gegenstand einer selbständigen Enteignung ist, dieses Recht nach Inhalt und grundbuchmäßiger Bezeichnung, wenn ein persönliches Recht, das zum Erwerb, zum Besitz oder zur Nutzung von Grundstücken berechtigt oder den Verpflichteten in der Nutzung von Grundstücken beschränkt, Gegenstand einer selbständigen Enteignung ist, dieses Recht nach seinem Inhalt und dem Grund seines Bestehens, die in § 86 Absatz 2 bezeichneten Gegenstände, wenn die Enteignung auf diese ausgedehnt wird;
+4. den Gegenstand der Enteignung, und zwar
+
+a) wenn das Eigentum an einem Grundstück Gegenstand der Enteignung ist, das Grundstück nach Größe, grundbuchmäßiger, katastermäßiger und sonst üblicher Bezeichnung; im Falle der Enteignung eines Grundstücksteils ist zu seiner Bezeichnung auf Vermessungsschriften (Vermessungsrisse und -karten) Bezug zu nehmen, die von einer zu Fortführungsvermessungen befugten Stelle oder von einem öffentlich bestellten Vermessungsingenieur gefertigt sind,
+
+b) wenn ein anderes Recht an einem Grundstück Gegenstand einer selbständigen Enteignung ist, dieses Recht nach Inhalt und grundbuchmäßiger Bezeichnung,
+
+c) wenn ein persönliches Recht, das zum Erwerb, zum Besitz oder zur Nutzung von Grundstücken berechtigt oder den Verpflichteten in der Nutzung von Grundstücken beschränkt, Gegenstand einer selbständigen Enteignung ist, dieses Recht nach seinem Inhalt und dem Grund seines Bestehens,
+
+d) die in § 86 Absatz 2 bezeichneten Gegenstände, wenn die Enteignung auf diese ausgedehnt wird;
 
 5. bei der Belastung eines Grundstücks mit einem Recht die Art, den Inhalt, soweit er durch Vertrag bestimmt werden kann, sowie den Rang des Rechts, den Berechtigten und das Grundstück;
 
@@ -1733,6 +1978,8 @@ Einigen sich die Beteiligten nur über den Übergang oder die Belastung des Eige
 1. der Enteignungsbegünstigte nachweist, dass er den Enteignungszweck ohne Verschulden innerhalb der festgesetzten Frist nicht erfüllen kann, oder
 
 2. vor Ablauf der Frist eine Gesamtrechtsnachfolge eintritt und der Rechtsnachfolger nachweist, dass er den Enteignungszweck innerhalb der festgesetzten Frist nicht erfüllen kann.
+
+Der enteignete frühere Eigentümer ist vor der Entscheidung über die Verlängerung zu hören.
 
 ### § 115 — Verfahren bei der Entschädigung durch Gewährung anderer Rechte
 
@@ -1822,6 +2069,8 @@ Einigen sich die Beteiligten nur über den Übergang oder die Belastung des Eige
 
 3. aus einem Beschluss über die vorzeitige Besitzeinweisung oder deren Aufhebung wegen der darin festgesetzten Leistungen.
 
+Die Zwangsvollstreckung wegen einer Ausgleichszahlung ist erst zulässig, wenn die Ausführungsanordnung wirksam und unanfechtbar geworden ist.
+
 (2) Die vollstreckbare Ausfertigung wird von dem Urkundsbeamten der Geschäftsstelle des Amtsgerichts erteilt, in dessen Bezirk die Enteignungsbehörde ihren Sitz hat und, wenn das Verfahren bei einem Gericht anhängig ist, von dem Urkundsbeamten der Geschäftsstelle dieses Gerichts. In den Fällen der §§ 731, 767 bis 770, 785 und 786 der Zivilprozessordnung tritt das Amtsgericht, in dessen Bezirk die Enteignungsbehörde ihren Sitz hat, an die Stelle des Prozessgerichts.
 
 ## Erster Abschnitt: Allgemeine Vorschriften
@@ -1860,6 +2109,8 @@ Hat die Gemeinde einen Bebauungsplan im Sinne des § 30 Absatz 1 erlassen und le
 
 2. Kennzeichen und Hinweisschildern für Erschließungsanlagen
 
+auf seinem Grundstück zu dulden. Er ist vorher zu benachrichtigen.
+
 (2) Der Erschließungsträger hat Schäden, die dem Eigentümer durch das Anbringen oder das Entfernen der in Absatz 1 bezeichneten Gegenstände entstehen, zu beseitigen; er kann stattdessen eine angemessene Entschädigung in Geld leisten. Kommt eine Einigung über die Entschädigung nicht zustande, so entscheidet die höhere Verwaltungsbehörde; vor der Entscheidung sind die Beteiligten zu hören.
 
 (3) Der Eigentümer hat sein Grundstück mit der von der Gemeinde festgesetzten Nummer zu versehen. Im Übrigen gelten die landesrechtlichen Vorschriften.
@@ -1896,6 +2147,8 @@ Hat die Gemeinde einen Bebauungsplan im Sinne des § 30 Absatz 1 erlassen und le
 
 3. die Übernahme von Anlagen als gemeindliche Erschließungsanlagen.
 
+Der Erschließungsaufwand umfasst auch den Wert der von der Gemeinde aus ihrem Vermögen bereitgestellten Flächen im Zeitpunkt der Bereitstellung. Zu den Kosten für den Erwerb der Flächen für Erschließungsanlagen gehört im Falle einer erschließungsbeitragspflichtigen Zuteilung im Sinne des § 57 Satz 4 und des § 58 Absatz 1 Satz 1 auch der Wert nach § 68 Absatz 1 Nummer 4.
+
 (2) Soweit die Gemeinden nach Landesrecht berechtigt sind, Beiträge zu den Kosten für Erweiterungen oder Verbesserungen von Erschließungsanlagen zu erheben, bleibt dieses Recht unberührt. Die Länder können bestimmen, dass die Kosten für die Beleuchtung der Erschließungsanlagen in den Erschließungsaufwand nicht einzubeziehen sind.
 
 (3) Der Erschließungsaufwand umfasst nicht die Kosten für
@@ -1927,6 +2180,8 @@ Hat die Gemeinde einen Bebauungsplan im Sinne des § 30 Absatz 1 erlassen und le
 2. die Grundstücksflächen;
 
 3. die Grundstücksbreite an der Erschließungsanlage.
+
+Die Verteilungsmaßstäbe können miteinander verbunden werden.
 
 (3) In Gebieten, die nach dem Inkrafttreten des Bundesbaugesetzes erschlossen werden, sind, wenn eine unterschiedliche bauliche oder sonstige Nutzung zulässig ist, die Maßstäbe nach Absatz 2 in der Weise anzuwenden, dass der Verschiedenheit dieser Nutzung nach Art und Maß entsprochen wird.
 
@@ -1994,6 +2249,8 @@ Soweit die Gemeinde Maßnahmen zum Ausgleich nach § 135a Absatz 2 durchführt, 
 
 4. die Schwere der zu erwartenden Eingriffe.
 
+Die Verteilungsmaßstäbe können miteinander verbunden werden.
+
 ### § 135c — Satzungsrecht
 
 Die Gemeinde kann durch Satzung regeln
@@ -2024,9 +2281,31 @@ Die Gemeinde kann durch Satzung regeln
 
 (3) Bei der Beurteilung, ob in einem städtischen oder ländlichen Gebiet städtebauliche Missstände vorliegen, sind insbesondere zu berücksichtigen
 
-1. die Wohn- und Arbeitsverhältnisse oder die Sicherheit der in dem Gebiet wohnenden und arbeitenden Menschen in Bezug auf a)die Belichtung, Besonnung und Belüftung der Wohnungen und Arbeitsstätten,b)die bauliche Beschaffenheit von Gebäuden, Wohnungen und Arbeitsstätten,c)die Zugänglichkeit der Grundstücke,d)die Auswirkungen einer vorhandenen Mischung von Wohn- und Arbeitsstätten,e)die Nutzung von bebauten und unbebauten Flächen nach Art, Maß und Zustand,f)die Einwirkungen, die von Grundstücken, Betrieben, Einrichtungen oder Verkehrsanlagen ausgehen, insbesondere durch Lärm, Verunreinigungen und Erschütterungen,g)die vorhandene Erschließung,h)die energetische Beschaffenheit, die Gesamtenergieeffizienz der vorhandenen Bebauung und der Versorgungseinrichtungen des Gebiets unter Berücksichtigung der allgemeinen Anforderungen an den Klimaschutz und die Klimaanpassung; die Belichtung, Besonnung und Belüftung der Wohnungen und Arbeitsstätten, die bauliche Beschaffenheit von Gebäuden, Wohnungen und Arbeitsstätten, die Zugänglichkeit der Grundstücke, die Auswirkungen einer vorhandenen Mischung von Wohn- und Arbeitsstätten, die Nutzung von bebauten und unbebauten Flächen nach Art, Maß und Zustand, die Einwirkungen, die von Grundstücken, Betrieben, Einrichtungen oder Verkehrsanlagen ausgehen, insbesondere durch Lärm, Verunreinigungen und Erschütterungen, die vorhandene Erschließung, die energetische Beschaffenheit, die Gesamtenergieeffizienz der vorhandenen Bebauung und der Versorgungseinrichtungen des Gebiets unter Berücksichtigung der allgemeinen Anforderungen an den Klimaschutz und die Klimaanpassung;
+1. die Wohn- und Arbeitsverhältnisse oder die Sicherheit der in dem Gebiet wohnenden und arbeitenden Menschen in Bezug auf
 
-2. die Funktionsfähigkeit des Gebiets in Bezug auf a)den fließenden und ruhenden Verkehr,b)die wirtschaftliche Situation und Entwicklungsfähigkeit des Gebiets unter Berücksichtigung seiner Versorgungsfunktion im Verflechtungsbereich,c)die infrastrukturelle Erschließung des Gebiets, seine Ausstattung mit und die Vernetzung von Grün- und Freiflächen unter Berücksichtigung der Belange des Klimaschutzes und der Klimaanpassung, seine Ausstattung mit Spiel- und Sportplätzen und mit Anlagen des Gemeinbedarfs, insbesondere unter Berücksichtigung der sozialen und kulturellen Aufgaben dieses Gebiets im Verflechtungsbereich. den fließenden und ruhenden Verkehr, die wirtschaftliche Situation und Entwicklungsfähigkeit des Gebiets unter Berücksichtigung seiner Versorgungsfunktion im Verflechtungsbereich, die infrastrukturelle Erschließung des Gebiets, seine Ausstattung mit und die Vernetzung von Grün- und Freiflächen unter Berücksichtigung der Belange des Klimaschutzes und der Klimaanpassung, seine Ausstattung mit Spiel- und Sportplätzen und mit Anlagen des Gemeinbedarfs, insbesondere unter Berücksichtigung der sozialen und kulturellen Aufgaben dieses Gebiets im Verflechtungsbereich.
+a) die Belichtung, Besonnung und Belüftung der Wohnungen und Arbeitsstätten,
+
+b) die bauliche Beschaffenheit von Gebäuden, Wohnungen und Arbeitsstätten,
+
+c) die Zugänglichkeit der Grundstücke,
+
+d) die Auswirkungen einer vorhandenen Mischung von Wohn- und Arbeitsstätten,
+
+e) die Nutzung von bebauten und unbebauten Flächen nach Art, Maß und Zustand,
+
+f) die Einwirkungen, die von Grundstücken, Betrieben, Einrichtungen oder Verkehrsanlagen ausgehen, insbesondere durch Lärm, Verunreinigungen und Erschütterungen,
+
+g) die vorhandene Erschließung,
+
+h) die energetische Beschaffenheit, die Gesamtenergieeffizienz der vorhandenen Bebauung und der Versorgungseinrichtungen des Gebiets unter Berücksichtigung der allgemeinen Anforderungen an den Klimaschutz und die Klimaanpassung;
+
+2. die Funktionsfähigkeit des Gebiets in Bezug auf
+
+a) den fließenden und ruhenden Verkehr,
+
+b) die wirtschaftliche Situation und Entwicklungsfähigkeit des Gebiets unter Berücksichtigung seiner Versorgungsfunktion im Verflechtungsbereich,
+
+c) die infrastrukturelle Erschließung des Gebiets, seine Ausstattung mit und die Vernetzung von Grün- und Freiflächen unter Berücksichtigung der Belange des Klimaschutzes und der Klimaanpassung, seine Ausstattung mit Spiel- und Sportplätzen und mit Anlagen des Gemeinbedarfs, insbesondere unter Berücksichtigung der sozialen und kulturellen Aufgaben dieses Gebiets im Verflechtungsbereich.
 
 (4) Städtebauliche Sanierungsmaßnahmen dienen dem Wohl der Allgemeinheit. Sie sollen dazu beitragen, dass
 
@@ -2037,6 +2316,8 @@ Die Gemeinde kann durch Satzung regeln
 3. die Siedlungsstruktur den Erfordernissen des Umweltschutzes, den Anforderungen an gesunde Lebens- und Arbeitsbedingungen der Bevölkerung und der Bevölkerungsentwicklung entspricht oder
 
 4. die vorhandenen Ortsteile erhalten, erneuert und fortentwickelt werden, die Gestaltung des Orts- und Landschaftsbilds verbessert und den Erfordernissen des Denkmalschutzes Rechnung getragen wird.
+
+Die öffentlichen und privaten Belange sind gegeneinander und untereinander gerecht abzuwägen.
 
 ### § 137 — Beteiligung und Mitwirkung der Betroffenen
 
@@ -2099,6 +2380,8 @@ Die Vorbereitung der Sanierung ist Aufgabe der Gemeinde; sie umfasst
 1. für Ersatzbauten oder Ersatzanlagen zur räumlich zusammenhängenden Unterbringung von Bewohnern oder Betrieben aus dem förmlich festgelegten Sanierungsgebiet oder
 
 2. für die durch die Sanierung bedingten Gemeinbedarfs- oder Folgeeinrichtungen
+
+in Anspruch genommen werden müssen (Ersatz- und Ergänzungsgebiete), kann die Gemeinde geeignete Gebiete für diesen Zweck förmlich festlegen. Für die förmliche Festlegung und die sich aus ihr ergebenden Wirkungen sind die für förmlich festgelegte Sanierungsgebiete geltenden Vorschriften anzuwenden.
 
 (3) Die Gemeinde beschließt die förmliche Festlegung des Sanierungsgebiets als Satzung (Sanierungssatzung). In der Sanierungssatzung ist das Sanierungsgebiet zu bezeichnen. Bei dem Beschluss über die Sanierungssatzung ist zugleich durch Beschluss die Frist festzulegen, in der die Sanierung durchgeführt werden soll; die Frist soll 15 Jahre nicht überschreiten. Kann die Sanierung nicht innerhalb der Frist durchgeführt werden, kann die Frist durch Beschluss verlängert werden.
 
@@ -2184,6 +2467,8 @@ Die Durchführung der Ordnungsmaßnahmen ist Aufgabe der Gemeinde; hierzu gehör
 
 5. sonstige Maßnahmen, die notwendig sind, damit die Baumaßnahmen durchgeführt werden können.
 
+Als Ordnungsmaßnahme gilt auch die Bereitstellung von Flächen und die Durchführung von Maßnahmen zum Ausgleich im Sinne des § 1a Absatz 3, soweit sie gemäß § 9 Absatz 1a an anderer Stelle den Grundstücken, auf denen Eingriffe in Natur und Landschaft zu erwarten sind, ganz oder teilweise zugeordnet sind. Durch die Sanierung bedingte Erschließungsanlagen einschließlich Ersatzanlagen können außerhalb des förmlich festgelegten Sanierungsgebiets liegen.
+
 ### § 148 — Baumaßnahmen
 
 (1) Die Durchführung von Baumaßnahmen bleibt den Eigentümern überlassen, soweit die zügige und zweckmäßige Durchführung durch sie gewährleistet ist; der Gemeinde obliegt jedoch
@@ -2191,6 +2476,8 @@ Die Durchführung der Ordnungsmaßnahmen ist Aufgabe der Gemeinde; hierzu gehör
 1. für die Errichtung und Änderung der Gemeinbedarfs- und Folgeeinrichtungen zu sorgen und
 
 2. die Durchführung sonstiger Baumaßnahmen, soweit sie selbst Eigentümerin ist oder nicht gewährleistet ist, dass diese vom einzelnen Eigentümer zügig und zweckmäßig durchgeführt werden.
+
+Ersatzbauten, Ersatzanlagen und durch die Sanierung bedingte Gemeinbedarfs- und Folgeeinrichtungen können außerhalb des förmlich festgelegten Sanierungsgebiets liegen.
 
 (2) Zu den Baumaßnahmen gehören
 
@@ -2203,6 +2490,8 @@ Die Durchführung der Ordnungsmaßnahmen ist Aufgabe der Gemeinde; hierzu gehör
 4. die Verlagerung oder Änderung von Betrieben sowie
 
 5. die Errichtung oder Erweiterung von Anlagen und Einrichtungen zur dezentralen und zentralen Erzeugung, Verteilung, Nutzung oder Speicherung von Strom, Wärme oder Kälte aus erneuerbaren Energien oder Kraft-Wärme-Kopplung.
+
+Als Baumaßnahmen gelten auch Maßnahmen zum Ausgleich im Sinne des § 1a Absatz 3, soweit sie auf den Grundstücken durchgeführt werden, auf denen Eingriffe in Natur und Landschaft zu erwarten sind.
 
 ### § 149 — Kosten- und Finanzierungsübersicht
 
@@ -2240,7 +2529,11 @@ Die Durchführung der Ordnungsmaßnahmen ist Aufgabe der Gemeinde; hierzu gehör
 
 1. der Erwerb eines Grundstücks durch eine Gemeinde oder durch einen Rechtsträger im Sinne der §§ 157 und 205 zur Vorbereitung oder Durchführung von städtebaulichen Sanierungsmaßnahmen. Hierzu gehört auch der Erwerb eines Grundstücks zur Verwendung als Austausch- oder Ersatzland im Rahmen von städtebaulichen Sanierungsmaßnahmen;
 
-2. der Erwerb eines Grundstücks durch eine Person, die zur Vorbereitung oder Durchführung von städtebaulichen Sanierungsmaßnahmen oder zur Verwendung als Austausch- oder Ersatzland ein Grundstück übereignet oder verloren hat. Die Abgabenbefreiung wird nur gewährt a)beim Erwerb eines Grundstücks im Sanierungsgebiet, in dem das übereignete oder verlorene Grundstück liegt, bis zum Abschluss der städtebaulichen Sanierungsmaßnahme,b)in anderen Fällen bis zum Ablauf von zehn Jahren, gerechnet von dem Zeitpunkt ab, in dem das Grundstück übereignet oder verloren wurde; beim Erwerb eines Grundstücks im Sanierungsgebiet, in dem das übereignete oder verlorene Grundstück liegt, bis zum Abschluss der städtebaulichen Sanierungsmaßnahme, in anderen Fällen bis zum Ablauf von zehn Jahren, gerechnet von dem Zeitpunkt ab, in dem das Grundstück übereignet oder verloren wurde;
+2. der Erwerb eines Grundstücks durch eine Person, die zur Vorbereitung oder Durchführung von städtebaulichen Sanierungsmaßnahmen oder zur Verwendung als Austausch- oder Ersatzland ein Grundstück übereignet oder verloren hat. Die Abgabenbefreiung wird nur gewährt
+
+a) beim Erwerb eines Grundstücks im Sanierungsgebiet, in dem das übereignete oder verlorene Grundstück liegt, bis zum Abschluss der städtebaulichen Sanierungsmaßnahme,
+
+b) in anderen Fällen bis zum Ablauf von zehn Jahren, gerechnet von dem Zeitpunkt ab, in dem das Grundstück übereignet oder verloren wurde;
 
 3. der Erwerb eines im förmlich festgelegten Sanierungsgebiet gelegenen Grundstücks, soweit die Gegenleistung in der Hingabe eines in demselben Sanierungsgebiet gelegenen Grundstücks besteht;
 
@@ -2304,6 +2597,8 @@ Die Vorschriften dieses Abschnitts sind im förmlich festgelegten Sanierungsgebi
 
 2. der Verwaltungsaufwand für die Erhebung des Ausgleichsbetrags in keinem Verhältnis zu den möglichen Einnahmen steht.
 
+Die Entscheidung nach Satz 1 kann auch getroffen werden, bevor die Sanierung abgeschlossen ist.
+
 (4) Die Gemeinde kann im Einzelfall von der Erhebung des Ausgleichsbetrags ganz oder teilweise absehen, wenn dies im öffentlichen Interesse oder zur Vermeidung unbilliger Härten geboten ist. Die Freistellung kann auch vor Abschluss der Sanierung erfolgen.
 
 (5) Im Übrigen sind die landesrechtlichen Vorschriften über kommunale Beiträge einschließlich der Bestimmungen über die Stundung und den Erlass entsprechend anzuwenden.
@@ -2337,6 +2632,8 @@ Die Vorschriften dieses Abschnitts sind im förmlich festgelegten Sanierungsgebi
 2. Grundstücke oder Rechte an ihnen zur Vorbereitung oder Durchführung der Sanierung im Auftrag der Gemeinde zu erwerben,
 
 3. der Sanierung dienende Mittel zu bewirtschaften,
+
+nur einem Unternehmen (Sanierungsträger) übertragen, das die Voraussetzungen für die Übernahme der Aufgaben als Sanierungsträger nach § 158 erfüllt.
 
 (2) Die Gemeinde soll die Ausarbeitung der Bauleitpläne und die Aufgaben eines für eigene Rechnung tätigen Sanierungsträgers nicht demselben Unternehmen oder einem rechtlich oder wirtschaftlich von ihm abhängigen Unternehmen übertragen.
 
@@ -2404,6 +2701,8 @@ Dem Unternehmen können die Aufgaben als Sanierungsträger nur übertragen werde
 
 4. die nach § 142 Absatz 3 Satz 3 oder 4 für die Durchführung der Sanierung festgelegte Frist abgelaufen ist.
 
+Sind diese Voraussetzungen nur für einen Teil des förmlich festgelegten Sanierungsgebiets gegeben, ist die Satzung für diesen Teil aufzuheben.
+
 (2) Der Beschluss der Gemeinde, durch den die förmliche Festlegung des Sanierungsgebiets ganz oder teilweise aufgehoben wird, ergeht als Satzung. Die Satzung ist ortsüblich bekannt zu machen. Die Gemeinde kann auch ortsüblich bekannt machen, dass eine Satzung zur Aufhebung der förmlichen Festlegung des Sanierungsgebiets beschlossen worden ist; § 10 Absatz 3 Satz 2 bis 5 ist entsprechend anzuwenden. Mit der Bekanntmachung wird die Satzung rechtsverbindlich.
 
 (3) Die Gemeinde ersucht das Grundbuchamt, die Sanierungsvermerke zu löschen.
@@ -2415,6 +2714,8 @@ Dem Unternehmen können die Aufgaben als Sanierungsträger nur übertragen werde
 1. das Grundstück bebaut ist oder in sonstiger Weise genutzt wird oder
 
 2. das Gebäude modernisiert oder instand gesetzt ist.
+
+Auf Antrag des Eigentümers hat die Gemeinde die Sanierung für das Grundstück als abgeschlossen zu erklären.
 
 (2) Die Gemeinde kann bereits vor dem in Absatz 1 bezeichneten Zeitpunkt die Durchführung der Sanierung für einzelne Grundstücke durch Bescheid an die Eigentümer für abgeschlossen erklären, wenn die den Zielen und Zwecken der Sanierung entsprechende Bebauung oder sonstige Nutzung oder die Modernisierung oder Instandsetzung auch ohne Gefährdung der Ziele und Zwecke der Sanierung zu einem späteren Zeitpunkt möglich ist. Ein Rechtsanspruch auf Abgabe der Erklärung besteht in diesem Falle nicht.
 
@@ -2492,6 +2793,8 @@ Dem Unternehmen können die Aufgaben als Sanierungsträger nur übertragen werde
 
 4. die zügige Durchführung der Maßnahme innerhalb eines absehbaren Zeitraums gewährleistet ist.
 
+Die öffentlichen und privaten Belange sind gegeneinander und untereinander gerecht abzuwägen.
+
 (4) Die Gemeinde hat vor der förmlichen Festlegung des städtebaulichen Entwicklungsbereichs die vorbereitenden Untersuchungen durchzuführen oder zu veranlassen, die erforderlich sind, um Beurteilungsunterlagen über die Festlegungsvoraussetzungen nach Absatz 3 zu gewinnen. Die §§ 137 bis 141 sind entsprechend anzuwenden.
 
 (5) Der städtebauliche Entwicklungsbereich ist so zu begrenzen, dass sich die Entwicklung zweckmäßig durchführen lässt. Einzelne Grundstücke, die von der Entwicklung nicht betroffen werden, können aus dem Bereich ganz oder teilweise ausgenommen werden. Grundstücke, die den in § 26 Nummer 2 und § 35 Absatz 1 Nummer 7 bezeichneten Zwecken dienen, die in § 26 Nummer 3 bezeichneten Grundstücke sowie Grundstücke, für die nach § 1 Absatz 2 des Landbeschaffungsgesetzes ein Anhörungsverfahren eingeleitet worden ist, und bundeseigene Grundstücke, bei denen die Absicht, sie für Zwecke der Landesverteidigung zu verwenden, der Gemeinde bekannt ist, dürfen nur mit Zustimmung des Bedarfsträgers in den städtebaulichen Entwicklungsbereich einbezogen werden. Der Bedarfsträger soll seine Zustimmung erteilen, wenn auch bei Berücksichtigung seiner Aufgaben ein überwiegendes öffentliches Interesse an der Durchführung der städtebaulichen Entwicklungsmaßnahme besteht.
@@ -2515,6 +2818,8 @@ Dem Unternehmen können die Aufgaben als Sanierungsträger nur übertragen werde
 1. bei einem baulich genutzten Grundstück die Art und das Maß der baulichen Nutzung bei der Durchführung der Entwicklungsmaßnahme nicht geändert werden sollen oder
 
 2. der Eigentümer eines Grundstücks, dessen Verwendung nach den Zielen und Zwecken der städtebaulichen Entwicklungsmaßnahme bestimmt oder mit ausreichender Sicherheit bestimmbar ist, in der Lage ist, das Grundstück binnen angemessener Frist dementsprechend zu nutzen, und er sich hierzu verpflichtet.
+
+Erwirbt die Gemeinde ein Grundstück nicht, ist der Eigentümer verpflichtet, einen Ausgleichsbetrag an die Gemeinde zu entrichten, der der durch die Entwicklungsmaßnahme bedingten Erhöhung des Bodenwerts seines Grundstücks entspricht.
 
 (4) Die Vorbereitung und Durchführung der Entwicklungsmaßnahme kann einem Planungsverband nach § 205 Absatz 4 übertragen werden.
 
@@ -2666,6 +2971,8 @@ Nach Maßgabe des Landesrechts können unbeschadet sonstiger Maßnahmen nach die
 
 3. bei städtebaulichen Umstrukturierungen (Absatz 5)
 
+der Rückbau, die Änderung oder die Nutzungsänderung baulicher Anlagen der Genehmigung bedürfen. In den Fällen des Satzes 1 Nummer 1 bedarf auch die Errichtung baulicher Anlagen der Genehmigung. Auf die Satzung ist § 16 Absatz 2 entsprechend anzuwenden. Die Landesregierungen werden ermächtigt, für die Grundstücke in Gebieten einer Satzung nach Satz 1 Nummer 2 durch Rechtsverordnung mit einer Geltungsdauer von höchstens fünf Jahren zu bestimmen, dass die Begründung von Wohnungseigentum oder Teileigentum (§ 1 des Wohnungseigentumsgesetzes) an Gebäuden, die ganz oder teilweise Wohnzwecken zu dienen bestimmt sind, nicht ohne Genehmigung erfolgen darf. Ein solches Verbot gilt als Verbot im Sinne des § 135 des Bürgerlichen Gesetzbuchs. In den Fällen des Satzes 4 ist § 22 Absatz 2 Satz 3 und 4, Absatz 6 und 8 entsprechend anzuwenden.
+
 (2) Ist der Beschluss über die Aufstellung einer Erhaltungssatzung gefasst und ortsüblich bekannt gemacht, ist § 15 Absatz 1 auf die Durchführung eines Vorhabens im Sinne des Absatzes 1 entsprechend anzuwenden.
 
 (3) In den Fällen des Absatzes 1 Satz 1 Nummer 1 darf die Genehmigung nur versagt werden, wenn die bauliche Anlage allein oder im Zusammenhang mit anderen baulichen Anlagen das Ortsbild, die Stadtgestalt oder das Landschaftsbild prägt oder sonst von städtebaulicher, insbesondere geschichtlicher oder künstlerischer Bedeutung ist. Die Genehmigung zur Errichtung der baulichen Anlage darf nur versagt werden, wenn die städtebauliche Gestalt des Gebiets durch die beabsichtigte bauliche Anlage beeinträchtigt wird.
@@ -2674,7 +2981,7 @@ Nach Maßgabe des Landesrechts können unbeschadet sonstiger Maßnahmen nach die
 
 1. die Änderung einer baulichen Anlage der Herstellung des zeitgemäßen Ausstattungszustands einer durchschnittlichen Wohnung unter Berücksichtigung der bauordnungsrechtlichen Mindestanforderungen dient,
 
-1a. die Änderung einer baulichen Anlage der Anpassung an die baulichen oder anlagentechnischen Mindestanforderungen des Gebäudeenergiegesetzes oder der Energieeinsparverordnung vom 24. Juli 2007 (BGBl. I S. 1519), die zuletzt durch Artikel 257 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, wenn diese nach § 111 Absatz 1 des Gebäudeenergiegesetzes weiter anzuwenden ist, dient,
+1a. die Änderung einer baulichen Anlage der Anpassung an die baulichen oder anlagentechnischen Mindestanforderungen des Gebäudemodernisierungsgesetzes oder der Energieeinsparverordnung vom 24. Juli 2007 (BGBl. I S. 1519), die zuletzt durch Artikel 257 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, wenn diese nach § 111 Absatz 1 des Gebäudemodernisierungsgesetzes weiter anzuwenden ist, dient,
 
 2. das Grundstück zu einem Nachlass gehört und Wohnungseigentum oder Teileigentum zugunsten von Miterben oder Vermächtnisnehmern begründet werden soll,
 
@@ -2685,6 +2992,8 @@ Nach Maßgabe des Landesrechts können unbeschadet sonstiger Maßnahmen nach die
 5. das Gebäude im Zeitpunkt der Antragstellung zur Begründung von Wohnungseigentum oder Teileigentum nicht zu Wohnzwecken genutzt wird oder
 
 6. sich der Eigentümer verpflichtet, innerhalb von sieben Jahren ab der Begründung von Wohnungseigentum Wohnungen nur an die Mieter zu veräußern; eine Frist nach § 577a Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs verkürzt sich um fünf Jahre; die Frist nach § 577a Absatz 1 des Bürgerlichen Gesetzbuchs entfällt.
+
+In den Fällen des Satzes 3 Nummer 6 kann in der Genehmigung bestimmt werden, dass auch die Veräußerung von Wohnungseigentum an dem Gebäude während der Dauer der Verpflichtung der Genehmigung der Gemeinde bedarf. Diese Genehmigungspflicht kann auf Ersuchen der Gemeinde in das Wohnungsgrundbuch eingetragen werden; sie erlischt nach Ablauf der Verpflichtung.
 
 (5) In den Fällen des Absatzes 1 Satz 1 Nummer 3 darf die Genehmigung nur versagt werden, um einen den sozialen Belangen Rechnung tragenden Ablauf auf der Grundlage eines Sozialplans (§ 180) zu sichern. Ist ein Sozialplan nicht aufgestellt worden, hat ihn die Gemeinde in entsprechender Anwendung des § 180 aufzustellen. Absatz 4 Satz 2 ist entsprechend anzuwenden.
 
@@ -2728,6 +3037,8 @@ Nach Maßgabe des Landesrechts können unbeschadet sonstiger Maßnahmen nach die
 
 3. sein Grundstück mit einer oder mehreren Wohneinheiten zu bebauen, wenn in dem Bebauungsplan Wohnnutzungen zugelassen sind und wenn es sich um ein nach § 201a bestimmtes Gebiet mit einem angespannten Wohnungsmarkt handelt. Dabei kann die Gemeinde auch ein den Festsetzungen des Bebauungsplans entsprechendes Maß der Nutzung anordnen.
 
+Die Wirksamkeit eines nach Satz 1 Nummer 3 erlassenen Baugebots wird durch das Ende der Geltungsdauer der Rechtsverordnung nach § 201a nicht berührt.
+
 (2) Das Baugebot kann außerhalb der in Absatz 1 bezeichneten Gebiete, aber innerhalb im Zusammenhang bebauter Ortsteile angeordnet werden, um unbebaute oder geringfügig bebaute Grundstücke entsprechend den baurechtlichen Vorschriften zu nutzen oder einer baulichen Nutzung zuzuführen, insbesondere zur Schließung von Baulücken.
 
 (3) Die Gemeinde hat von dem Baugebot abzusehen, wenn die Durchführung des Vorhabens aus wirtschaftlichen Gründen einem Eigentümer nicht zuzumuten ist. Die Gemeinde hat weiter bis zum 23. Juni 2026 von dem Baugebot abzusehen, wenn ein Eigentümer im Falle des Absatzes 1 Satz 1 Nummer 3 glaubhaft macht, dass ihm die Durchführung des Vorhabens aus Gründen des Erhalts der Entscheidungsbefugnis über die Nutzung des Grundstücks für seinen Ehegatten oder eine in gerader Linie verwandte Person nicht zuzumuten ist. Die Regelung ist zu evaluieren.
@@ -2766,6 +3077,8 @@ Nach Maßgabe des Landesrechts können unbeschadet sonstiger Maßnahmen nach die
 
 3. die bauliche Anlage erneuerungsbedürftig ist und wegen ihrer städtebaulichen, insbesondere geschichtlichen oder künstlerischen Bedeutung erhalten bleiben soll.
 
+Kann die Behebung der Mängel einer baulichen Anlage nach landesrechtlichen Vorschriften auch aus Gründen des Schutzes und der Erhaltung von Baudenkmälern verlangt werden, darf das Instandsetzungsgebot nur mit Zustimmung der zuständigen Landesbehörde erlassen werden. In dem Bescheid über den Erlass des Instandsetzungsgebots sind die auch aus Gründen des Denkmalschutzes gebotenen Instandsetzungsmaßnahmen besonders zu bezeichnen.
+
 (4) Der Eigentümer hat die Kosten der von der Gemeinde angeordneten Maßnahmen insoweit zu tragen, als er sie durch eigene oder fremde Mittel decken und die sich daraus ergebenden Kapitalkosten sowie die zusätzlich entstehenden Bewirtschaftungskosten aus Erträgen der baulichen Anlage aufbringen kann. Sind dem Eigentümer Kosten entstanden, die er nicht zu tragen hat, hat die Gemeinde sie ihm zu erstatten, soweit nicht eine andere Stelle einen Zuschuss zu ihrer Deckung gewährt. Dies gilt nicht, wenn der Eigentümer auf Grund anderer Rechtsvorschriften verpflichtet ist, die Kosten selbst zu tragen, oder wenn er Instandsetzungen unterlassen hat und nicht nachweisen kann, dass ihre Vornahme wirtschaftlich unvertretbar oder ihm nicht zuzumuten war. Die Gemeinde kann mit dem Eigentümer den Kostenerstattungsbetrag unter Verzicht auf eine Berechnung im Einzelfall als Pauschale in Höhe eines bestimmten Vomhundertsatzes der Modernisierungs- oder Instandsetzungskosten vereinbaren.
 
 (5) Der vom Eigentümer zu tragende Kostenanteil wird nach der Durchführung der Modernisierungs- oder Instandsetzungsmaßnahmen unter Berücksichtigung der Erträge ermittelt, die für die modernisierte oder instand gesetzte bauliche Anlage bei ordentlicher Bewirtschaftung nachhaltig erzielt werden können; dabei sind die mit einem Bebauungsplan, einem Sozialplan, einer städtebaulichen Sanierungsmaßnahme oder einer sonstigen städtebaulichen Maßnahme verfolgten Ziele und Zwecke zu berücksichtigen.
@@ -2781,6 +3094,8 @@ Die Gemeinde kann den Eigentümer durch Bescheid verpflichten, sein Grundstück 
 1. den Festsetzungen eines Bebauungsplans nicht entspricht und ihnen nicht angepasst werden kann oder
 
 2. Missstände oder Mängel im Sinne des § 177 Absatz 2 und 3 Satz 1 aufweist, die auch durch eine Modernisierung oder Instandsetzung nicht behoben werden können.
+
+Satz 1 Nummer 1 gilt entsprechend für die sonstige Wiedernutzbarmachung von dauerhaft nicht mehr genutzten Flächen, bei denen der durch Bebauung oder Versiegelung beeinträchtigte Boden in seiner Leistungsfähigkeit erhalten oder wiederhergestellt werden soll; die sonstige Wiedernutzbarmachung steht der Beseitigung nach Satz 1 gleich. Diejenigen, für die ein Recht an dem Grundstück oder an einem das Grundstück belastenden Recht im Grundbuch eingetragen oder durch Eintragung gesichert ist, das nicht zur Nutzung berechtigt, sollen von dem Bescheid benachrichtigt werden, wenn sie von der Beseitigung betroffen werden. Unberührt bleibt das Recht des Eigentümers, die Beseitigung selbst vorzunehmen.
 
 (2) Der Bescheid darf bei Wohnraum nur vollzogen werden, wenn im Zeitpunkt der Beseitigung angemessener Ersatzwohnraum für die Bewohner unter zumutbaren Bedingungen zur Verfügung steht. Strebt der Inhaber von Raum, der überwiegend gewerblichen oder beruflichen Zwecken dient (Geschäftsraum), eine anderweitige Unterbringung an, soll der Bescheid nur vollzogen werden, wenn im Zeitpunkt der Beseitigung anderer geeigneter Geschäftsraum unter zumutbaren Bedingungen zur Verfügung steht.
 
@@ -2809,6 +3124,8 @@ Die Gemeinde kann den Eigentümer durch Bescheid verpflichten, sein Grundstück 
 3. einer Vertragspartei, wenn ohne Beendigung des Rechtsverhältnisses die vermieteten oder verpachteten Räume ganz oder teilweise vorübergehend unbenutzbar sind und die Gemeinde bestätigt hat, dass dies durch die alsbaldige Durchführung städtebaulicher Maßnahmen bedingt ist;
 
 4. einem Mieter oder Pächter für die Umzugskosten, die dadurch entstehen, dass er nach der Räumung seiner Wohnung vorübergehend anderweitig untergebracht worden ist und später ein neues Miet- oder Pachtverhältnis in dem Gebiet begründet wird, sofern dies im Sozialplan vorgesehen ist.
+
+Voraussetzung ist, dass der Nachteil für den Betroffenen in seinen persönlichen Lebensumständen eine besondere Härte bedeutet, eine Ausgleichs- oder Entschädigungsleistung nicht zu gewähren ist und auch ein Ausgleich durch sonstige Maßnahmen nicht erfolgt.
 
 (2) Absatz 1 ist entsprechend anzuwenden auf andere Vertragsverhältnisse, die zum Gebrauch oder zur Nutzung eines Grundstücks, Gebäudes oder Gebäudeteils oder einer sonstigen baulichen Einrichtung berechtigen.
 
@@ -2904,6 +3221,8 @@ Im räumlichen Geltungsbereich eines Bebauungsplans oder einer Sanierungssatzung
 
 4. Gerichte und Justizbehörden
 
+es beantragen. Unberührt bleiben Antragsberechtigungen nach anderen Rechtsvorschriften.
+
 (2) Der Gutachterausschuss kann außer über die Höhe der Entschädigung für den Rechtsverlust auch Gutachten über die Höhe der Entschädigung für andere Vermögensnachteile erstatten.
 
 (3) Die Gutachten haben keine bindende Wirkung, soweit nichts anderes bestimmt oder vereinbart ist.
@@ -2920,6 +3239,8 @@ Im räumlichen Geltungsbereich eines Bebauungsplans oder einer Sanierungssatzung
 
 4. Vergleichsfaktoren für bebaute Grundstücke, insbesondere bezogen auf eine Raum- oder Flächeneinheit der baulichen Anlage (Gebäudefaktor) oder auf den nachhaltig erzielbaren jährlichen Ertrag (Ertragsfaktor).
 
+Die erforderlichen Daten im Sinne der Sätze 1 und 2 sind den zuständigen Finanzämtern für Zwecke der steuerlichen Bewertung mitzuteilen.
+
 ### § 194 — Verkehrswert
 
 Der Verkehrswert (Marktwert) wird durch den Preis bestimmt, der in dem Zeitpunkt, auf den sich die Ermittlung bezieht, im gewöhnlichen Geschäftsverkehr nach den rechtlichen Gegebenheiten und tatsächlichen Eigenschaften, der sonstigen Beschaffenheit und der Lage des Grundstücks oder des sonstigen Gegenstands der Wertermittlung ohne Rücksicht auf ungewöhnliche oder persönliche Verhältnisse zu erzielen wäre.
@@ -2928,9 +3249,45 @@ Der Verkehrswert (Marktwert) wird durch den Preis bestimmt, der in dem Zeitpunkt
 
 (1) Zur Führung der Kaufpreissammlung ist jeder Vertrag, durch den sich jemand verpflichtet, Eigentum an einem Grundstück gegen Entgelt, auch im Wege des Tausches, zu übertragen oder ein Erbbaurecht erstmals oder erneut zu bestellen, von der beurkundenden Stelle in Abschrift dem Gutachterausschuss zu übersenden. Dies gilt auch für das Angebot und die Annahme eines Vertrags, wenn diese getrennt beurkundet werden, sowie entsprechend für die Einigung vor einer Enteignungsbehörde, den Enteignungsbeschluss, den Beschluss über die Vorwegnahme einer Entscheidung im Umlegungsverfahren, den Beschluss über die Aufstellung eines Umlegungsplans, den Beschluss über eine vereinfachte Umlegung und für den Zuschlag in einem Zwangsversteigerungsverfahren.
 
-(2) Die Kaufpreissammlung darf nur dem zuständigen Finanzamt für Zwecke der Besteuerung übermittelt werden. Vorschriften, nach denen Urkunden oder Akten den Gerichten oder Staatsanwaltschaften vorzulegen sind, bleiben unberührt.
+(2) Zur Führung und Auswertung der Kaufpreissammlung sind diejenigen, die einen Vertrag im Sinne von Absatz 1 Satz 1 schließen oder ein Angebot oder eine Annahme im Sinne von Absatz 1 Satz 2 erklären, verpflichtet, dem Gutachterausschuss auf dessen Aufforderung hin die erforderlichen Daten über das betroffene Grundstück mitzuteilen. Insbesondere gehören zu den erforderlichen Daten im Sinne von Satz 1 in der Regel folgende Daten:
 
-(3) Auskünfte aus der Kaufpreissammlung sind bei berechtigtem Interesse nach Maßgabe landesrechtlicher Vorschriften zu erteilen (§ 199 Absatz 2 Nummer 4).
+1. die Gemarkung, die Flur und die Flurstücksnummer, soweit im Grundbuch aufgeführt,
+
+2. die Lagemerkmale,
+
+3. die tatsächliche und die zukünftig geplante Nutzung,
+
+4. bei ganz oder teilweise vermieteten oder verpachteten Grundstücken die Erträge,
+
+5. bei bebauten Grundstücken:
+
+a) die Arten der baulichen Anlagen,
+
+b) das Baujahr sowie das Jahr und der Umfang durchgeführter Modernisierungsmaßnahmen,
+
+c) die Wohn- und die Nutzfläche,
+
+d) die Ausstattung und die Qualität der baulichen Anlagen,
+
+e) die Daten des Energieausweises zur Energieeffizienz des Gebäudes,
+
+f) die Absicht, die baulichen Anlagen abzureißen,
+
+6. bei landwirtschaftlichen Grundstücken die Angabe, ob die Mitteilungsverpflichteten Landwirte sind,
+
+7. bei forstwirtschaftlichen Grundstücken Angaben zum Bestand,
+
+8. das mitverkaufte Zubehör, soweit nicht im Kaufvertrag benannt,
+
+9. bei Erbbaurechten und bei mit Erbbaurechten belasteten Grundstücken der Erbbauzins und die Laufzeit des Erbbaurechts.
+
+Liegen den Mitteilungsverpflichteten keine exakten Angaben vor, so ist eine Schätzung ausreichend. Die Schätzung ist als solche zu kennzeichnen. Für die Mitteilung sind die vom Gutachterausschuss zur Verfügung gestellten Mitteilungsmöglichkeiten zu nutzen.
+
+(3) Der Gutachterausschuss muss die Mitteilungsverpflichteten bei der Aufforderung zur Mitteilung auf ihre sich aus Absatz 2 ergebenden Pflichten hinweisen und ihnen in geeigneter Weise Informationen zum Bedeutungsgehalt der angeforderten Daten zugänglich machen.
+
+(4) Die Kaufpreissammlung darf nur dem zuständigen Finanzamt für Zwecke der Besteuerung übermittelt werden. Vorschriften, nach denen Urkunden oder Akten den Gerichten oder Staatsanwaltschaften vorzulegen sind, bleiben unberührt.
+
+(5) Auskünfte aus der Kaufpreissammlung sind bei berechtigtem Interesse nach Maßgabe landesrechtlicher Vorschriften zu erteilen (§ 199 Absatz 2 Nummer 4).
 
 ### § 196 — Bodenrichtwerte
 
@@ -2938,7 +3295,7 @@ Der Verkehrswert (Marktwert) wird durch den Preis bestimmt, der in dem Zeitpunkt
 
 (2) Hat sich in einem Gebiet die Qualität des Bodens durch einen Bebauungsplan oder andere Maßnahmen geändert, sind bei der nächsten Fortschreibung der Bodenrichtwerte auf der Grundlage der geänderten Qualität auch Bodenrichtwerte bezogen auf die Wertverhältnisse zum Zeitpunkt der letzten Hauptfeststellung oder dem letzten sonstigen Feststellungszeitpunkt für steuerliche Zwecke zu ermitteln. Die Ermittlung kann unterbleiben, wenn das zuständige Finanzamt darauf verzichtet.
 
-(3) Die Bodenrichtwerte sind zu veröffentlichen und dem zuständigen Finanzamt mitzuteilen. Jedermann kann von der Geschäftsstelle Auskunft über die Bodenrichtwerte verlangen.
+(3) Die Bodenrichtwerte sind zu veröffentlichen und nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmte Schnittstelle elektronisch an die zuständigen Finanzbehörden zu übermitteln. Jedermann kann von der Geschäftsstelle Auskunft über die Bodenrichtwerte verlangen.
 
 ### § 197 — Befugnisse des Gutachterausschusses
 
@@ -2974,6 +3331,8 @@ Der Verkehrswert (Marktwert) wird durch den Preis bestimmt, der in dem Zeitpunkt
 
 7. die Entschädigung der Mitglieder des Gutachterausschusses und des Oberen Gutachterausschusses
 
+zu regeln.
+
 ## Erster Abschnitt: Allgemeine Vorschriften
 
 ### § 200 — Grundstücke; Rechte an Grundstücken; Baulandkataster
@@ -3003,6 +3362,8 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung Gebiete mit ein
 3. die Wohnbevölkerung wächst, ohne dass durch Neubautätigkeit insoweit erforderlicher Wohnraum geschaffen wird, oder
 
 4. geringer Leerstand bei großer Nachfrage besteht.
+
+Eine Rechtsverordnung nach Satz 1 muss spätestens mit Ablauf des 31. Dezember 2031 außer Kraft treten. Sie muss begründet werden. Aus der Begründung muss sich ergeben, auf Grund welcher Tatsachen ein Gebiet mit einem angespannten Wohnungsmarkt im Einzelfall vorliegt. Die betroffenen Gemeinden und die auf Landesebene bestehenden kommunalen Spitzenverbände sollen vor dem Erlass der Rechtsverordnung beteiligt werden.
 
 ### § 202 — Schutz des Mutterbodens
 
@@ -3066,6 +3427,8 @@ Ist ein Vertreter nicht vorhanden, so hat das Betreuungsgericht, für einen mind
 
 5. bei herrenlosen Grundstücken zur Wahrung der aus dem Eigentum sich ergebenden Rechte und Pflichten.
 
+Für die Bestellung und für das Amt des Vertreters gelten die Vorschriften des Bürgerlichen Gesetzbuchs für die Pflegschaft entsprechend.
+
 ### § 208 — Anordnungen zur Erforschung des Sachverhalts
 
 Die Behörden können zur Erforschung des Sachverhalts auch anordnen, dass
@@ -3075,6 +3438,8 @@ Die Behörden können zur Erforschung des Sachverhalts auch anordnen, dass
 2. Urkunden und sonstige Unterlagen vorgelegt werden, auf die sich ein Beteiligter bezogen hat,
 
 3. Hypotheken-, Grundschuld- und Rentenschuldgläubiger die in ihrem Besitz befindlichen Hypotheken-, Grundschuld- und Rentenschuldbriefe vorlegen.
+
+Für den Fall, dass ein Beteiligter der Anordnung nicht nachkommt, kann ein Zwangsgeld bis zu fünfhundert Euro angedroht und festgesetzt werden. Ist Beteiligter eine juristische Person oder eine nichtrechtsfähige Personenvereinigung, so ist das Zwangsgeld dem nach Gesetz oder Satzung Vertretungsberechtigten anzudrohen und gegen ihn festzusetzen. Androhung und Festsetzung können wiederholt werden.
 
 ### § 209 — Vorarbeiten auf Grundstücken
 
@@ -3103,6 +3468,8 @@ Den nach diesem Gesetzbuch ergehenden Verwaltungsakten ist eine Erklärung beizu
 2. die Bekanntmachung der Unanfechtbarkeit des Umlegungsplans nach § 71 Absatz 1 sowie
 
 3. die vorzeitige Besitzeinweisung nach § 77 oder § 116
+
+keine aufschiebende Wirkung. § 80 Absatz 4 und 5 der Verwaltungsgerichtsordnung ist entsprechend anzuwenden.
 
 ### § 212a — Entfall der aufschiebenden Wirkung
 
@@ -3134,11 +3501,27 @@ Den nach diesem Gesetzbuch ergehenden Verwaltungsakten ist eine Erklärung beizu
 
 1. entgegen § 2 Absatz 3 die von der Planung berührten Belange, die der Gemeinde bekannt waren oder hätten bekannt sein müssen, in wesentlichen Punkten nicht zutreffend ermittelt oder bewertet worden sind und wenn der Mangel offensichtlich und auf das Ergebnis des Verfahrens von Einfluss gewesen ist;
 
-2. die Vorschriften über die Öffentlichkeits- und Behördenbeteiligung nach § 3 Absatz 2, § 4 Absatz 2, § 4a Absatz 3, Absatz 4 Satz 2, nach § 13 Absatz 2 Satz 1 Nummer 2 und 3, auch in Verbindung mit § 13a Absatz 2 Nummer 1, nach § 22 Absatz 9 Satz 2, § 34 Absatz 6 Satz 1 sowie § 35 Absatz 6 Satz 5 verletzt worden sind; dabei ist unbeachtlich, wenn a)bei Anwendung der Vorschriften einzelne Personen, Behörden oder sonstige Träger öffentlicher Belange nicht beteiligt worden sind, die entsprechenden Belange jedoch unerheblich waren oder in der Entscheidung berücksichtigt worden sind,b)einzelne Angaben dazu, welche Arten umweltbezogener Informationen verfügbar sind, gefehlt haben,c)(weggefallen)d)bei Vorliegen eines wichtigen Grundes nach § 3 Absatz 2 Satz 1 nicht für die Dauer einer angemessenen längeren Frist im Internet veröffentlicht worden ist und die Begründung für die Annahme des Nichtvorliegens eines wichtigen Grundes nachvollziehbar ist,e)bei Anwendung des § 3 Absatz 2 Satz 5 der Inhalt der Bekanntmachung zwar in das Internet eingestellt wurde, aber die Bekanntmachung und die nach § 3 Absatz 2 Satz 1 zu veröffentlichenden Unterlagen nicht über das zentrale Internetportal des Landes zugänglich gemacht wurden,f)bei Anwendung des § 13 Absatz 3 Satz 2 die Angabe darüber, dass von einer Umweltprüfung abgesehen wird, unterlassen wurde oderg)bei Anwendung des § 4a Absatz 3 Satz 4 oder des § 13, auch in Verbindung mit § 13a Absatz 2 Nummer 1, die Voraussetzungen für die Durchführung der Beteiligung nach diesen Vorschriften verkannt worden sind; bei Anwendung der Vorschriften einzelne Personen, Behörden oder sonstige Träger öffentlicher Belange nicht beteiligt worden sind, die entsprechenden Belange jedoch unerheblich waren oder in der Entscheidung berücksichtigt worden sind, einzelne Angaben dazu, welche Arten umweltbezogener Informationen verfügbar sind, gefehlt haben, (weggefallen) bei Vorliegen eines wichtigen Grundes nach § 3 Absatz 2 Satz 1 nicht für die Dauer einer angemessenen längeren Frist im Internet veröffentlicht worden ist und die Begründung für die Annahme des Nichtvorliegens eines wichtigen Grundes nachvollziehbar ist, bei Anwendung des § 3 Absatz 2 Satz 5 der Inhalt der Bekanntmachung zwar in das Internet eingestellt wurde, aber die Bekanntmachung und die nach § 3 Absatz 2 Satz 1 zu veröffentlichenden Unterlagen nicht über das zentrale Internetportal des Landes zugänglich gemacht wurden, bei Anwendung des § 13 Absatz 3 Satz 2 die Angabe darüber, dass von einer Umweltprüfung abgesehen wird, unterlassen wurde oder bei Anwendung des § 4a Absatz 3 Satz 4 oder des § 13, auch in Verbindung mit § 13a Absatz 2 Nummer 1, die Voraussetzungen für die Durchführung der Beteiligung nach diesen Vorschriften verkannt worden sind;
+2. die Vorschriften über die Öffentlichkeits- und Behördenbeteiligung nach § 3 Absatz 2, § 4 Absatz 2, § 4a Absatz 3, Absatz 4 Satz 2, nach § 13 Absatz 2 Satz 1 Nummer 2 und 3, auch in Verbindung mit § 13a Absatz 2 Nummer 1, nach § 22 Absatz 9 Satz 2, § 34 Absatz 6 Satz 1 sowie § 35 Absatz 6 Satz 5 verletzt worden sind; dabei ist unbeachtlich, wenn
+
+a) bei Anwendung der Vorschriften einzelne Personen, Behörden oder sonstige Träger öffentlicher Belange nicht beteiligt worden sind, die entsprechenden Belange jedoch unerheblich waren oder in der Entscheidung berücksichtigt worden sind,
+
+b) einzelne Angaben dazu, welche Arten umweltbezogener Informationen verfügbar sind, gefehlt haben,
+
+c) (weggefallen)
+
+d) bei Vorliegen eines wichtigen Grundes nach § 3 Absatz 2 Satz 1 nicht für die Dauer einer angemessenen längeren Frist im Internet veröffentlicht worden ist und die Begründung für die Annahme des Nichtvorliegens eines wichtigen Grundes nachvollziehbar ist,
+
+e) bei Anwendung des § 3 Absatz 2 Satz 5 der Inhalt der Bekanntmachung zwar in das Internet eingestellt wurde, aber die Bekanntmachung und die nach § 3 Absatz 2 Satz 1 zu veröffentlichenden Unterlagen nicht über das zentrale Internetportal des Landes zugänglich gemacht wurden,
+
+f) bei Anwendung des § 13 Absatz 3 Satz 2 die Angabe darüber, dass von einer Umweltprüfung abgesehen wird, unterlassen wurde oder
+
+g) bei Anwendung des § 4a Absatz 3 Satz 4 oder des § 13, auch in Verbindung mit § 13a Absatz 2 Nummer 1, die Voraussetzungen für die Durchführung der Beteiligung nach diesen Vorschriften verkannt worden sind;
 
 3. die Vorschriften über die Begründung des Flächennutzungsplans und der Satzungen sowie ihrer Entwürfe nach §§ 2a, 3 Absatz 2, § 5 Absatz 1 Satz 2 Halbsatz 2 und Absatz 5, § 9 Absatz 8 und § 22 Absatz 10 verletzt worden sind; dabei ist unbeachtlich, wenn die Begründung des Flächennutzungsplans oder der Satzung oder ihr Entwurf unvollständig ist; abweichend von Halbsatz 2 ist eine Verletzung von Vorschriften in Bezug auf den Umweltbericht unbeachtlich, wenn die Begründung hierzu nur in unwesentlichen Punkten unvollständig ist;
 
 4. ein Beschluss der Gemeinde über den Flächennutzungsplan oder die Satzung nicht gefasst, eine Genehmigung nicht erteilt oder der mit der Bekanntmachung des Flächennutzungsplans oder der Satzung verfolgte Hinweiszweck nicht erreicht worden ist.
+
+Soweit in den Fällen des Satzes 1 Nummer 3 die Begründung in wesentlichen Punkten unvollständig ist, hat die Gemeinde auf Verlangen Auskunft zu erteilen, wenn ein berechtigtes Interesse dargelegt wird.
 
 (2) Für die Rechtswirksamkeit der Bauleitpläne ist auch unbeachtlich, wenn
 
@@ -3173,6 +3556,8 @@ Den nach diesem Gesetzbuch ergehenden Verwaltungsakten ist eine Erklärung beizu
 2. eine unter Berücksichtigung des § 214 Absatz 2 beachtliche Verletzung der Vorschriften über das Verhältnis des Bebauungsplans und des Flächennutzungsplans und
 
 3. nach § 214 Absatz 3 Satz 2 beachtliche Mängel des Abwägungsvorgangs,
+
+wenn sie nicht innerhalb eines Jahres seit Bekanntmachung des Flächennutzungsplans oder der Satzung schriftlich gegenüber der Gemeinde unter Darlegung des die Verletzung begründenden Sachverhalts geltend gemacht worden sind. Satz 1 gilt entsprechend, wenn Fehler nach § 214 Absatz 2a beachtlich sind.
 
 (2) Bei Inkraftsetzung des Flächennutzungsplans oder der Satzung ist auf die Voraussetzungen für die Geltendmachung der Verletzung von Vorschriften sowie auf die Rechtsfolgen hinzuweisen.
 
@@ -3263,6 +3648,8 @@ Der Antrag auf gerichtliche Entscheidung gegen
 3. die vorzeitige Besitzeinweisung nach § 77 oder § 116 sowie
 
 4. die Geltendmachung des Kostenerstattungsbetrags nach § 179 Absatz 4
+
+hat keine aufschiebende Wirkung. § 80 Absatz 5 der Verwaltungsgerichtsordnung ist entsprechend anzuwenden.
 
 ### § 225 — Vorzeitige Ausführungsanordnung
 
@@ -3426,6 +3813,8 @@ Hat die Gemeinde den Beschluss über die Grenzregelung (§ 82 in der vor dem 20.
 
 2. die Anzahl der Tierplätze nicht erhöht und die Tierart im Sinne der Nummer 7.8 der Anlage 1 zum Gesetz über die Umweltverträglichkeitsprüfung nicht geändert wird.
 
+Satz 1 gilt auch für bauliche Anlagen zur Tierhaltung im Außenbereich nach § 35, die dem Anwendungsbereich des § 35 Absatz 1 Nummer 1 nicht oder nicht mehr unterfallen und deren Zulassungsentscheidung vor dem 20. September 2013 getroffen worden ist. Unbeschadet von Satz 1 und 2 bleibt die Möglichkeit, ein Vorhaben nach § 35 zuzulassen.
+
 (6) Soweit bei einer Zulassungsentscheidung über Anlagen zur Tierhaltung auf Grund von Absatz 4 § 35 Absatz 1 Nummer 4 in seiner bis zum Ablauf des 20. September 2013 geltenden Fassung anzuwenden war, ist die Änderung der danach errichteten baulichen Anlage zur Tierhaltung ebenfalls unter den Voraussetzungen des § 35 Absatz 1 Nummer 4 in seiner bis zum Ablauf des 20. September 2013 geltenden Fassung zulässig, wenn
 
 1. es sich ausschließlich um eine Änderung handelt, durch die eine vorhandene bauliche Anlage zur Tierhaltung auf eine bauliche Anlage zur Tierhaltung umgestellt wird, die den Anforderungen an die Haltungsform Frischluftstall, Auslauf/Weide oder Bio im Sinne des § 4 Absatz 1 Nummer 3 bis 5 des Tierhaltungskennzeichnungsgesetzes vom 17. August 2023 (BGBl. 2023 I Nr. 220) in der jeweils geltenden Fassung genügt,
@@ -3433,6 +3822,16 @@ Hat die Gemeinde den Beschluss über die Grenzregelung (§ 82 in der vor dem 20.
 2. die Tierart im Sinne der Nummern 7.1 bis 7.9 der Anlage 1 zum Gesetz über die Umweltverträglichkeitsprüfung, die bis zur Änderung in der baulichen Anlage zur Tierhaltung gehalten wurde, nicht geändert wird, es sei denn, mit der Änderung erfolgt zugleich ein Wechsel in eine höhere Haltungsform im Sinne des § 4 Absatz 1 des Tierhaltungskennzeichnungsgesetzes und
 
 3. durch die Änderung die Grundfläche und die Höhe der baulichen Anlage zur Tierhaltung nur insoweit vergrößert wird, als dies unter Beibehaltung der vor dem Umbau zulässigen Höchsttierzahl zur Erfüllung der Anforderungen an die Haltungsform Frischluftstall, Auslauf/Weide oder Bio im Sinne des § 4 Absatz 1 Nummer 3 bis 5 des Tierhaltungskennzeichnungsgesetzes erforderlich ist, wobei Flächen für einen Auslauf, der den Anforderungen an die Haltungsform Frischluftstall, Auslauf/Weide oder Bio im Sinne des § 4 Absatz 1 Nummer 3 bis 5 des Tierhaltungskennzeichnungsgesetzes genügt, nicht in die Grundfläche einzurechnen sind.
+
+Bei einer Änderung der Tierart im Sinne von Satz 1 Nummer 2 bestimmt sich die zulässige Höchsttierzahl im Sinne von Satz 1 Nummer 3 durch die Umrechnung über Großvieheinheiten im Sinne des Anhangs A der technischen Regel VDI 3894 Blatt 1 Ausgabe September 2011, die bei der Beuth Verlag GmbH, Berlin, zu beziehen ist. Satz 1 gilt auch für bauliche Anlagen zur Tierhaltung im Außenbereich nach § 35, die dem Anwendungsbereich des § 35 Absatz 1 Nummer 1 nicht oder nicht mehr unterfallen und deren Zulassungsentscheidung vor dem 20. September 2013 getroffen worden ist. Satz 1 gilt entsprechend für den Rückbau einer vorhandenen baulichen Anlage zur Tierhaltung und die Errichtung eines gleichartigen Ersatzbaus, wenn
+
+1. hierdurch keine stärkere Belastung des Außenbereichs zu erwarten ist als im Fall der Änderung, insbesondere wenn auch die Bodenversiegelung durch die zurückzubauende Anlage beseitigt wird,
+
+2. der Standort des Ersatzbaus im räumlichen Zusammenhang mit dem Standort der zurückzubauenden Anlage steht und
+
+3. die Errichtung des Ersatzbaus mit nachbarlichen Interessen vereinbar ist.
+
+Für Änderungen an baulichen Anlagen zur Tierhaltung, auf deren Zulassungsentscheidung dieses Gesetz in seiner ab dem 20. September 2013 geltenden Fassung anzuwenden war, soll eine Befreiung nach § 31 Absatz 2 erteilt werden, wenn das Änderungsvorhaben die Voraussetzung von Satz 1 erfüllt. Satz 4 gilt entsprechend. Unbeschadet der Sätze 1 bis 5 bleibt die Möglichkeit, ein Vorhaben nach § 35 zuzulassen.
 
 ### § 245b — Überleitungsvorschriften für Vorhaben im Außenbereich
 
@@ -3508,11 +3907,15 @@ Hat die Gemeinde den Beschluss über die Grenzregelung (§ 82 in der vor dem 20.
 
 2. Nutzungsänderung zulässigerweise errichteter baulicher Anlagen in Gewerbe- und Industriegebieten sowie in Sondergebieten nach den §§ 8 bis 11 der Baunutzungsverordnung (auch in Verbindung mit § 34 Absatz 2) in Aufnahmeeinrichtungen, Gemeinschaftsunterkünfte oder sonstige Unterkünfte für Flüchtlinge oder Asylbegehrende
 
+von den Festsetzungen des Bebauungsplans befreit werden, wenn die Befreiung auch unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist. Die in Satz 1 genannte Frist von drei Jahren kann bei Vorliegen der dort genannten Befreiungsvoraussetzungen um weitere drei Jahre verlängert werden, längstens jedoch bis zum Ablauf des 31. Dezember 2030. Sofern die Frist bereits abgelaufen ist, gilt Satz 1 auch für die auf drei Jahre, längstens jedoch bis zum Ablauf des 31. Dezember 2030 zu befristende Fortsetzung der zuvor ausgeübten Nutzung einer bestehenden baulichen Anlage entsprechend. § 36 gilt entsprechend.
+
 (13) Im Außenbereich (§ 35) gilt unbeschadet des Absatzes 9 bis zum Ablauf des 31. Dezember 2027 die Rechtsfolge des § 35 Absatz 4 Satz 1 entsprechend für
 
 1. die auf längstens drei Jahre zu befristende Errichtung mobiler Unterkünfte für Flüchtlinge oder Asylbegehrende,
 
 2. die Nutzungsänderung zulässigerweise errichteter baulicher Anlagen, auch wenn deren bisherige Nutzung aufgegeben wurde, in Aufnahmeeinrichtungen, Gemeinschaftsunterkünfte oder sonstige Unterkünfte für Flüchtlinge oder Asylbegehrende, einschließlich einer erforderlichen Erneuerung oder Erweiterung.
+
+Die in Satz 1 Nummer 1 genannte Frist von drei Jahren kann um weitere drei Jahre, längstens jedoch bis zum Ablauf des 31. Dezember 2030 verlängert werden; für die Verlängerung gilt die Rechtsfolge des § 35 Absatz 4 Satz 1 entsprechend. Sofern die Frist bereits abgelaufen ist, gilt auch für die Entscheidung über die auf drei Jahre, längstens jedoch bis zum Ablauf des 31. Dezember 2030 zu befristende erneute Zulässigkeit einer bereits errichteten mobilen Unterkunft für Flüchtlinge oder Asylbegehrende die Rechtsfolge des § 35 Absatz 4 Satz 1 entsprechend. Für Vorhaben nach Satz 1 gilt § 35 Absatz 5 Satz 2 Halbsatz 1 und Satz 3 entsprechend. Wird zum Zeitpunkt einer Nutzungsänderung nach Satz 1 Nummer 2 eine Nutzung zulässigerweise ausgeübt, kann diese im Anschluss wieder aufgenommen werden; im Übrigen gelten für eine nachfolgende Nutzungsänderung die allgemeinen Regeln. Die Rückbauverpflichtung nach Satz 4 entfällt, wenn eine nach Satz 5 zulässige Nutzung aufgenommen wird oder wenn sich die Zulässigkeit der nachfolgenden Nutzung aus § 30 Absatz 1, 2 oder § 33 ergibt. Die Sicherstellung der Rückbauverpflichtung nach Satz 4 in entsprechender Anwendung des § 35 Absatz 5 Satz 3 ist nicht erforderlich, wenn Vorhabenträger ein Land oder eine Gemeinde ist.
 
 (13a) Von den Absätzen 8 bis 13 darf nur Gebrauch gemacht werden, soweit dringend benötigte Unterkünfte im Gebiet der Gemeinde, in der sie entstehen sollen, nicht oder nicht rechtzeitig bereitgestellt werden können.
 
@@ -3546,7 +3949,13 @@ Anlässlich der Neubekanntmachung eines Flächennutzungsplans nach § 6 Absatz 6
 
 1. zugunsten eines Vorhabens im Wiederaufbaugebiet oder in einer benachbarten Gemeinde, das die Errichtung, Änderung oder Nutzungsänderung einer dringend benötigten baulichen Anlage oder Infrastruktureinrichtung zum Inhalt hat, vorübergehend von den §§ 29 bis 35 abgewichen werden kann, wenn diese oder vergleichbare Anlagen oder Einrichtungen bei Anwendung der genannten Vorschriften im Gebiet der Gemeinde, in der sie entstehen sollen, nicht oder nicht rechtzeitig zur Verfügung gestellt werden könnten; ergänzend sind die Voraussetzungen des Absatzes 4 zu beachten;
 
-2. durch die Katastrophe zerstörte oder beschädigte Gebäude oder Gebäudeteile im Einvernehmen mit der für die jeweilige Katastrophenvorsorge zuständigen Behörde a)an gleicher Stelle in angepasster Weise oder,b)wenn dies unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist, geringfügig vom bisherigen Standort versetzt in gleicher oder angepasster Weiseabweichend von den §§ 29 bis 35 wiederaufgebaut oder instand gesetzt werden können, um so zukünftige Schädigungen durch Katastrophenfälle zu vermeiden oder zu mindern; an gleicher Stelle in angepasster Weise oder, wenn dies unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist, geringfügig vom bisherigen Standort versetzt in gleicher oder angepasster Weise
+2. durch die Katastrophe zerstörte oder beschädigte Gebäude oder Gebäudeteile im Einvernehmen mit der für die jeweilige Katastrophenvorsorge zuständigen Behörde
+
+a) an gleicher Stelle in angepasster Weise oder,
+
+b) wenn dies unter Würdigung nachbarlicher Interessen mit den öffentlichen Belangen vereinbar ist, geringfügig vom bisherigen Standort versetzt in gleicher oder angepasster Weise
+
+abweichend von den §§ 29 bis 35 wiederaufgebaut oder instand gesetzt werden können, um so zukünftige Schädigungen durch Katastrophenfälle zu vermeiden oder zu mindern;
 
 3. bei der Aufstellung, Änderung oder Ergänzung von Bauleitplänen zur Neuausweisung oder Umplanung von Baugebieten in einer Gemeinde mit einem Wiederaufbaugebiet oder in einer benachbarten Gemeinde Beeinträchtigungen des Landschaftsbildes sowie der Leistungs- und Funktionsfähigkeit des Naturhaushalts im Sinne des § 1a Absatz 3 als ausgeglichen gelten, wenn im Wiederaufbaugebiet Flächen im Umfang der neu ausgewiesenen zulässigen Grundfläche im Sinne des § 19 Absatz 2 der Baunutzungsverordnung entsiegelt werden und die Durchführung der Entsiegelung in geeigneter Weise sichergestellt ist;
 
@@ -3578,6 +3987,8 @@ Anlässlich der Neubekanntmachung eines Flächennutzungsplans nach § 6 Absatz 6
 
 2. als Blockheizkraftwerk der Erzeugung von Strom einschließlich dessen Einspeisung in das öffentliche Netz sowie der Erzeugung von Wärme zur Einspeisung in ein bestehendes lokales Wärmenetz oder zur Wärmeversorgung von zulässigerweise errichteten Gebäuden in räumlicher Nähe zum Vorhaben dient,
 
+wenn das Vorhaben in einem räumlich-funktionalen Zusammenhang mit einer am 1. Januar 2024 bestehenden, zulässigerweise nach § 35 Absatz 1 Nummer 6 errichteten Anlage steht und keine größere Grundfläche in Anspruch nimmt als diese Anlage und wenn das verwendete Biogas aus dieser Anlage oder aus nahegelegenen Anlagen nach § 35 Absatz 1 Nummer 6 stammt.
+
 (5) Die Befristung in den Absätzen 1 bis 4 bezieht sich nicht auf die Geltungsdauer einer Genehmigung, sondern auf den Zeitraum, bis zu dessen Ende bei der zuständigen Behörde ein Antrag eingegangen ist. Die Änderung einer Anlage, die nach einem der Absätze 1 bis 4 zugelassen worden ist, ist nach dem 31. Dezember 2028 nach demselben Absatz zulässig, wenn durch die Änderung die Grundfläche oder Höhe der Anlage nicht oder nur insoweit vergrößert wird, als dies zur Erfüllung rechtlicher Anforderungen an die Anlage erforderlich ist.
 
 ### § 246e — Befristete Sonderregelung für den Wohnungsbau
@@ -3589,6 +4000,8 @@ Anlässlich der Neubekanntmachung eines Flächennutzungsplans nach § 6 Absatz 6
 2. der Erweiterung, Änderung oder Erneuerung zulässigerweise errichteter Gebäude, wenn hierdurch neue Wohnungen geschaffen oder vorhandener Wohnraum wieder nutzbar wird, oder
 
 3. der Nutzungsänderung zulässigerweise errichteter baulicher Anlagen zu Wohnzwecken, einschließlich einer erforderlichen Änderung oder Erneuerung.
+
+Hat eine Abweichung für Vorhaben im Außenbereich oder eine Abweichung von Bebauungsplänen nach überschlägiger Prüfung voraussichtlich zusätzliche erhebliche Umweltauswirkungen, ist eine Strategische Umweltprüfung nach den §§ 38 bis 46 des Gesetzes über die Umweltverträglichkeitsprüfung durchzuführen. Bei Vorhaben nach den Nummern 18.7 und 18.8 der Anlage 1 zum Gesetz über die Umweltverträglichkeitsprüfung bleibt die Verpflichtung zur Durchführung einer Umweltverträglichkeitsprüfung oder einer allgemeinen Vorprüfung des Einzelfalls unberührt.
 
 (2) Für die Zustimmung der Gemeinde nach Absatz 1 Satz 1 gilt § 36a entsprechend.
 
@@ -3644,11 +4057,15 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 2. im räumlich-funktionalen Zusammenhang stehen mit einer Anlage, die der Erforschung, Entwicklung oder Nutzung der Windenergie dient, und gegenüber dieser Anlage eine dienende Funktion aufweisen.
 
+Die Art und das Maß der Vorhaben nach Satz 1 können im Plan näher bestimmt werden.
+
 (7) Sobald und solange nach Ablauf des jeweiligen Stichtages gemäß § 3 Absatz 1 Satz 2 des Windenergieflächenbedarfsgesetzes weder der Flächenbeitragswert nach Spalte 1 oder Spalte 2 der Anlage zum Windenergieflächenbedarfsgesetz noch ein daraus abgeleitetes Teilflächenziel nach § 3 Absatz 2 Satz 1 Nummer 2 oder Satz 2 des Windenergieflächenbedarfsgesetzes erreicht wird,
 
 1. entfällt die Rechtsfolge des Absatzes 2 und
 
 2. können Darstellungen in Flächennutzungsplänen, Ziele der Raumordnung sowie sonstige Maßnahmen der Landesplanung einem Vorhaben nach § 35 Absatz 1 Nummer 5, das der Erforschung, Entwicklung oder Nutzung der Windenergie dient, nicht entgegengehalten werden.
+
+Landesgesetze nach Absatz 9 Satz 1 und 4 sind nicht mehr anzuwenden, wenn gemäß § 5 Absatz 3 Satz 2 des Windenergieflächenbedarfsgesetzes festgestellt wurde, dass ein Land den Nachweis gemäß § 3 Absatz 3 des Windenergieflächenbedarfsgesetzes bis zum Ablauf des 30. November 2024 nicht erbracht hat oder wenn der Flächenbeitragswert nach Spalte 1 oder Spalte 2 der Anlage zum Windenergieflächenbedarfsgesetz zum jeweiligen Stichtag nicht erreicht wird.
 
 (8) Nach § 9 Absatz 2 Satz 1 Nummer 2 kann auch festgesetzt werden, dass die im Bebauungsplan festgesetzten Windenergieanlagen nur zulässig sind, wenn sichergestellt ist, dass nach der Errichtung der im Bebauungsplan festgesetzten Windenergieanlagen andere im Bebauungsplan bezeichnete Windenergieanlagen innerhalb einer im Bebauungsplan zu bestimmenden angemessenen Frist zurückgebaut werden. Die Standorte der zurückzubauenden Windenergieanlagen können auch außerhalb des Bebauungsplangebiets oder außerhalb des Gemeindegebiets liegen. Darstellungen im Flächennutzungsplan können mit Bestimmungen entsprechend den Sätzen 1 und 2 mit Wirkung für die Zulässigkeit der Windenergieanlagen nach § 35 Absatz 1 Nummer 5 verbunden sein.
 
@@ -3682,6 +4099,8 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 3. die Voraussetzungen des § 35 Absatz 5 Satz 2 erster Halbsatz und Satz 3 gegeben sind.
 
+§ 36 ist entsprechend anzuwenden.
+
 ### § 249b — Verordnungsermächtigungen zum Ausbau der erneuerbaren Energien in Abbaubereichen des Braunkohletagebaus
 
 (1) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, dass für die Entscheidung über die Zulässigkeit eines Vorhabens nach § 35 Absatz 1 Nummer 5, das der Erforschung, Entwicklung oder Nutzung der Windenergie dient, innerhalb des Abbaubereichs eines Braunkohlen- oder Sanierungsplans folgende Maßgaben gelten, die Zulässigkeitsvoraussetzungen im Übrigen aber unberührt bleiben:
@@ -3689,6 +4108,8 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 1. Darstellungen in Flächennutzungsplänen und Ziele der Raumordnung stehen dem genannten Vorhaben nicht entgegen; die Rekultivierungsziele nach dem Braunkohlen- oder Sanierungsplan sind aber angemessen zu berücksichtigen und
 
 2. das Vorhaben soll die bergbaulichen Tätigkeiten nicht erheblich beeinträchtigen.
+
+Der Geltungsbereich der Rechtsverordnung kann auf bestimmte Teile eines Abbaubereichs beschränkt werden. Die Rechtsfolge des § 249 Absatz 2 Satz 1 und 2 tritt im Geltungsbereich der Rechtsverordnung nicht ein.
 
 (2) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung zu bestimmen, dass ein Vorhaben zur Nutzung solarer Strahlungsenergie innerhalb des Abbaubereichs eines Braunkohlen- oder Sanierungsplans dann zulässig ist, wenn
 
@@ -3700,6 +4121,8 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 4. die Voraussetzungen des § 35 Absatz 5 Satz 2 erster Halbsatz und Satz 3 gegeben sind.
 
+Der Geltungsbereich der Rechtsverordnung kann auf bestimmte Teile eines Abbaubereichs beschränkt werden. Im Geltungsbereich der Rechtsverordnung ist § 36 bei der Entscheidung über die Zulässigkeit eines Vorhabens nach Satz 1 entsprechend anzuwenden.
+
 ### § 249c — Beschleunigungsgebiete für die Windenergie an Land
 
 (1) Werden im Flächennutzungsplan Windenergiegebiete gemäß § 2 Nummer 1 des Windenergieflächenbedarfsgesetzes dargestellt, sind diese vorbehaltlich des Absatzes 2 zugleich als Beschleunigungsgebiete für die Windenergie an Land darzustellen.
@@ -3710,6 +4133,8 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 2. Gebiete mit landesweit bedeutendem Vorkommen mindestens einer durch den Ausbau der Windenergie betroffenen europäischen Vogelart nach § 7 Absatz 2 Nummer 12 des Bundesnaturschutzgesetzes, einer in Anhang IV der Richtlinie 92/43/EWG aufgeführten Art oder einer Art, die in einer Rechtsverordnung nach § 54 Absatz 1 Nummer 2 des Bundesnaturschutzgesetzes aufgeführt ist; diese Gebiete können auf der Grundlage von vorhandenen Daten zu bekannten Artvorkommen oder zu besonders geeigneten Lebensräumen ermittelt werden.
 
+Eine in Satz 1 Nummer 2 genannte Art ist betroffen, wenn durch den Ausbau der Windenergie Verstöße gegen § 44 Absatz 1 Nummer 1 bis 3 des Bundesnaturschutzgesetzes zu erwarten sind. Besonders geeignete Lebensräume sind insbesondere die Lebensraumtypen nach Anhang I der Richtlinie 92/43/EWG, die für durch den Ausbau der Windenergie betroffene Arten als Habitate geeignet sind.
+
 (3) Bei der Darstellung der Beschleunigungsgebiete sind geeignete Regeln für wirksame Minderungsmaßnahmen für die Errichtung und den Betrieb von Anlagen und ihrem Netzanschluss darzustellen, um in der Umweltprüfung nach § 2 Absatz 4 ermittelte mögliche negative Umweltauswirkungen zu vermeiden oder, falls dies nicht möglich ist, erheblich zu verringern. Abweichend von § 2 Absatz 4 und der Anlage 1 sind Umweltauswirkungen nach Satz 1 nur Auswirkungen auf
 
 1. die Erhaltungsziele nach § 7 Absatz 1 Nummer 9 des Bundesnaturschutzgesetzes,
@@ -3718,13 +4143,13 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 3. die Bewirtschaftungsziele nach § 27 des Wasserhaushaltsgesetzes.
 
+Die Darstellung von Regeln für Minderungsmaßnahmen kann entsprechend der Anlage 3 erfolgen.
+
 (4) Die Länder können durch Landesgesetz bestimmen, dass es abweichend von Absatz 1 Satz 1 im Ermessen der Gemeinde steht, zusätzliche Windenergiegebiete als Beschleunigungsgebiete darzustellen, sobald und solange der Flächenbeitragswert nach der Anlage Spalte 2 des Windenergieflächenbedarfsgesetzes oder das jeweilige daraus abgeleitete Teilflächenziel nach § 3 Absatz 2 Satz 1 Nummer 2 oder Satz 2 des Windenergieflächenbedarfsgesetzes erreicht ist.
 
 (5) In einer Rechtsverordnung nach § 249b Absatz 1 können Flächen im Geltungsbereich zu Beschleunigungsgebieten für die Windenergie an Land erklärt werden. Die Absätze 2 und 3 sind entsprechend anzuwenden.
 
 (6) Eine Verletzung der Anforderungen der Absätze 1 bis 3 und 5 an die Ausweisung von Beschleunigungsgebieten ist für die Rechtswirksamkeit des Windenergiegebiets im Übrigen unbeachtlich.
-
-> (+++ EU-Vollzitate: vgl. Liste EU-Rechtsakte G v. 12.8.2025 I Nr. 189 +++)
 
 ### § 250 — Bildung von Wohnungseigentum in Gebieten mit angespannten Wohnungsmärkten
 
@@ -3744,6 +4169,8 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 5. ohne die Genehmigung Ansprüche Dritter auf Übertragung von Wohnungseigentum oder Teileigentum nicht erfüllt werden können, zu deren Sicherung vor dem Wirksamwerden des Genehmigungsvorbehalts eine Vormerkung im Grundbuch eingetragen ist.
 
+In der Genehmigung kann bestimmt werden, dass auch die Veräußerung von Wohnungseigentum oder Teileigentum der Genehmigung entsprechend Satz 1 Nummer 1 bis 3 bedarf. Diese Genehmigungspflicht ist in das Wohnungs- oder Teileigentumsgrundbuch einzutragen; die Eintragung erfolgt auf Ersuchen der nach Absatz 2 Satz 1 zuständigen Stelle. Die Genehmigungspflicht erlischt mit Außerkrafttreten der Verordnung nach Absatz 1 Satz 3.
+
 (4) Unbeschadet des Absatzes 3 darf eine Genehmigung nur versagt werden, wenn dies für die ausreichende Versorgung der Bevölkerung mit Mietwohnraum erforderlich ist. Unter der Voraussetzung von Satz 1 kann die Genehmigung mit einer Auflage erteilt werden.
 
 (5) Bei einem Grundstück, das im Geltungsbereich einer Rechtsverordnung nach Absatz 1 Satz 3 liegt, darf das Grundbuchamt die Eintragungen in das Grundbuch nur vornehmen, wenn ihm die Genehmigung oder das Nichtbestehen der Genehmigungspflicht nachgewiesen ist. Mit der Eintragung gilt die Genehmigung als erteilt.
@@ -3756,33 +4183,113 @@ In Gebieten mit Bebauungsplänen oder Satzungen nach § 34 Absatz 4 Satz 1 Numme
 
 3. bei bestehendem Bruchteilseigentum nach § 1008 des Bürgerlichen Gesetzbuchs an Grundstücken mit Wohngebäuden eine im Grundbuch als Belastung einzutragende Regelung nach § 1010 Absatz 1 des Bürgerlichen Gesetzbuchs, wonach Räume einem oder mehreren Miteigentümern zur ausschließlichen Benutzung zugewiesen sind und die Aufhebung der Gemeinschaft ausgeschlossen ist.
 
+Die Bestimmungen der Absätze 2 bis 5 gelten sinngemäß.
+
 (7) Diese Vorschrift geht im räumlichen Anwendungsbereich von Rechtsverordnungen nach Absatz 1 Satz 3 den Rechtsverordnungen nach § 172 Absatz 1 Satz 4 vor. Satz 1 findet keine Anwendung, wenn nach Absatz 1 Satz 2 und 6 keine Genehmigungspflicht besteht.
 
 ### Anlage 1 — (zu § 2 Absatz 4 und den §§ 2a und 4c)
 
+(Fundstelle: BGBl. I 2017, 3720 — 3721)
+
 Der Umweltbericht nach § 2 Absatz 4 und § 2a Satz 2 Nummer 2 hat folgende Bestandteile:
 
-1. Eine Einleitung mit folgenden Angaben: a)Kurzdarstellung des Inhalts und der wichtigsten Ziele des Bauleitplans, einschließlich einer Beschreibung der Festsetzungen des Plans mit Angaben über Standorte, Art und Umfang sowie Bedarf an Grund und Boden der geplanten Vorhaben;b)Darstellung der in einschlägigen Fachgesetzen und Fachplänen festgelegten Ziele des Umweltschutzes, die für den Bauleitplan von Bedeutung sind, und der Art, wie diese Ziele und die Umweltbelange bei der Aufstellung des Bauleitplans berücksichtigt wurden; Kurzdarstellung des Inhalts und der wichtigsten Ziele des Bauleitplans, einschließlich einer Beschreibung der Festsetzungen des Plans mit Angaben über Standorte, Art und Umfang sowie Bedarf an Grund und Boden der geplanten Vorhaben; Darstellung der in einschlägigen Fachgesetzen und Fachplänen festgelegten Ziele des Umweltschutzes, die für den Bauleitplan von Bedeutung sind, und der Art, wie diese Ziele und die Umweltbelange bei der Aufstellung des Bauleitplans berücksichtigt wurden;
+1. Eine Einleitung mit folgenden Angaben:
 
-2. eine Beschreibung und Bewertung der erheblichen Umweltauswirkungen, die in der Umweltprüfung nach § 2 Absatz 4 Satz 1 ermittelt wurden; hierzu gehören folgende Angaben: a)eine Bestandsaufnahme der einschlägigen Aspekte des derzeitigen Umweltzustands (Basisszenario), einschließlich der Umweltmerkmale der Gebiete, die voraussichtlich erheblich beeinflusst werden, und eine Übersicht über die voraussichtliche Entwicklung des Umweltzustands bei Nichtdurchführung der Planung, soweit diese Entwicklung gegenüber dem Basisszenario mit zumutbarem Aufwand auf der Grundlage der verfügbaren Umweltinformationen und wissenschaftlichen Erkenntnisse abgeschätzt werden kann;b)eine Prognose über die Entwicklung des Umweltzustands bei Durchführung der Planung; hierzu sind, soweit möglich, insbesondere die möglichen erheblichen Auswirkungen während der Bau- und Betriebsphase der geplanten Vorhaben auf die Belange nach § 1 Absatz 6 Nummer 7 Buchstabe a bis i zu beschreiben, unter anderem infolge aa)des Baus und des Vorhandenseins der geplanten Vorhaben, soweit relevant einschließlich Abrissarbeiten,bb)der Nutzung natürlicher Ressourcen, insbesondere Fläche, Boden, Wasser, Tiere, Pflanzen und biologische Vielfalt, wobei soweit möglich die nachhaltige Verfügbarkeit dieser Ressourcen zu berücksichtigen ist,cc)der Art und Menge an Emissionen von Schadstoffen, Lärm, Erschütterungen, Licht, Wärme und Strahlung sowie der Verursachung von Belästigungen,dd)der Art und Menge der erzeugten Abfälle und ihrer Beseitigung und Verwertung,ee)der Risiken für die menschliche Gesundheit, das kulturelle Erbe oder die Umwelt (zum Beispiel durch Unfälle oder Katastrophen),ff)der Kumulierung mit den Auswirkungen von Vorhaben benachbarter Plangebiete unter Berücksichtigung etwaiger bestehender Umweltprobleme in Bezug auf möglicherweise betroffene Gebiete mit spezieller Umweltrelevanz oder auf die Nutzung von natürlichen Ressourcen,gg)der Auswirkungen der geplanten Vorhaben auf das Klima (zum Beispiel Art und Ausmaß der Treibhausgasemissionen) und der Anfälligkeit der geplanten Vorhaben gegenüber den Folgen des Klimawandels,hh)der eingesetzten Techniken und Stoffe;die Beschreibung nach Halbsatz 2 soll sich auf die direkten und die etwaigen indirekten, sekundären, kumulativen, grenzüberschreitenden, kurzfristigen, mittelfristigen und langfristigen, ständigen und vorübergehenden sowie positiven und negativen Auswirkungen der geplanten Vorhaben erstrecken; die Beschreibung nach Halbsatz 2 soll zudem den auf Ebene der Europäischen Union oder auf Bundes-, Landes- oder kommunaler Ebene festgelegten Umweltschutzzielen Rechnung tragen;c)eine Beschreibung der geplanten Maßnahmen, mit denen festgestellte erhebliche nachteilige Umweltauswirkungen vermieden, verhindert, verringert oder soweit möglich ausgeglichen werden sollen, sowie gegebenenfalls geplante Überwachungsmaßnahmen. In dieser Beschreibung ist zu erläutern, inwieweit erhebliche nachteilige Auswirkungen auf die Umwelt vermieden, verhindert, verringert oder ausgeglichen werden, wobei sowohl die Bauphase als auch die Betriebsphase abzudecken ist;d)in Betracht kommende anderweitige Planungsmöglichkeiten, wobei die Ziele und der räumliche Geltungsbereich des Bauleitplans zu berücksichtigen sind, und die Angabe der wesentlichen Gründe für die getroffene Wahl;e)eine Beschreibung der erheblichen nachteiligen Auswirkungen nach § 1 Absatz 6 Nummer 7 Buchstabe j; zur Vermeidung von Mehrfachprüfungen können die vorhandenen Ergebnisse anderer rechtlich vorgeschriebener Prüfungen genutzt werden; soweit angemessen, sollte diese Beschreibung Maßnahmen zur Verhinderung oder Verminderung der erheblichen nachteiligen Auswirkungen solcher Ereignisse auf die Umwelt sowie Einzelheiten in Bezug auf die Bereitschafts- und vorgesehenen Bekämpfungsmaßnahmen für derartige Krisenfälle erfassen; eine Bestandsaufnahme der einschlägigen Aspekte des derzeitigen Umweltzustands (Basisszenario), einschließlich der Umweltmerkmale der Gebiete, die voraussichtlich erheblich beeinflusst werden, und eine Übersicht über die voraussichtliche Entwicklung des Umweltzustands bei Nichtdurchführung der Planung, soweit diese Entwicklung gegenüber dem Basisszenario mit zumutbarem Aufwand auf der Grundlage der verfügbaren Umweltinformationen und wissenschaftlichen Erkenntnisse abgeschätzt werden kann; eine Prognose über die Entwicklung des Umweltzustands bei Durchführung der Planung; hierzu sind, soweit möglich, insbesondere die möglichen erheblichen Auswirkungen während der Bau- und Betriebsphase der geplanten Vorhaben auf die Belange nach § 1 Absatz 6 Nummer 7 Buchstabe a bis i zu beschreiben, unter anderem infolge aa)des Baus und des Vorhandenseins der geplanten Vorhaben, soweit relevant einschließlich Abrissarbeiten,bb)der Nutzung natürlicher Ressourcen, insbesondere Fläche, Boden, Wasser, Tiere, Pflanzen und biologische Vielfalt, wobei soweit möglich die nachhaltige Verfügbarkeit dieser Ressourcen zu berücksichtigen ist,cc)der Art und Menge an Emissionen von Schadstoffen, Lärm, Erschütterungen, Licht, Wärme und Strahlung sowie der Verursachung von Belästigungen,dd)der Art und Menge der erzeugten Abfälle und ihrer Beseitigung und Verwertung,ee)der Risiken für die menschliche Gesundheit, das kulturelle Erbe oder die Umwelt (zum Beispiel durch Unfälle oder Katastrophen),ff)der Kumulierung mit den Auswirkungen von Vorhaben benachbarter Plangebiete unter Berücksichtigung etwaiger bestehender Umweltprobleme in Bezug auf möglicherweise betroffene Gebiete mit spezieller Umweltrelevanz oder auf die Nutzung von natürlichen Ressourcen,gg)der Auswirkungen der geplanten Vorhaben auf das Klima (zum Beispiel Art und Ausmaß der Treibhausgasemissionen) und der Anfälligkeit der geplanten Vorhaben gegenüber den Folgen des Klimawandels,hh)der eingesetzten Techniken und Stoffe; des Baus und des Vorhandenseins der geplanten Vorhaben, soweit relevant einschließlich Abrissarbeiten, der Nutzung natürlicher Ressourcen, insbesondere Fläche, Boden, Wasser, Tiere, Pflanzen und biologische Vielfalt, wobei soweit möglich die nachhaltige Verfügbarkeit dieser Ressourcen zu berücksichtigen ist, der Art und Menge an Emissionen von Schadstoffen, Lärm, Erschütterungen, Licht, Wärme und Strahlung sowie der Verursachung von Belästigungen, der Art und Menge der erzeugten Abfälle und ihrer Beseitigung und Verwertung, der Risiken für die menschliche Gesundheit, das kulturelle Erbe oder die Umwelt (zum Beispiel durch Unfälle oder Katastrophen), der Kumulierung mit den Auswirkungen von Vorhaben benachbarter Plangebiete unter Berücksichtigung etwaiger bestehender Umweltprobleme in Bezug auf möglicherweise betroffene Gebiete mit spezieller Umweltrelevanz oder auf die Nutzung von natürlichen Ressourcen, der Auswirkungen der geplanten Vorhaben auf das Klima (zum Beispiel Art und Ausmaß der Treibhausgasemissionen) und der Anfälligkeit der geplanten Vorhaben gegenüber den Folgen des Klimawandels, der eingesetzten Techniken und Stoffe; die Beschreibung nach Halbsatz 2 soll sich auf die direkten und die etwaigen indirekten, sekundären, kumulativen, grenzüberschreitenden, kurzfristigen, mittelfristigen und langfristigen, ständigen und vorübergehenden sowie positiven und negativen Auswirkungen der geplanten Vorhaben erstrecken; die Beschreibung nach Halbsatz 2 soll zudem den auf Ebene der Europäischen Union oder auf Bundes-, Landes- oder kommunaler Ebene festgelegten Umweltschutzzielen Rechnung tragen; eine Beschreibung der geplanten Maßnahmen, mit denen festgestellte erhebliche nachteilige Umweltauswirkungen vermieden, verhindert, verringert oder soweit möglich ausgeglichen werden sollen, sowie gegebenenfalls geplante Überwachungsmaßnahmen. In dieser Beschreibung ist zu erläutern, inwieweit erhebliche nachteilige Auswirkungen auf die Umwelt vermieden, verhindert, verringert oder ausgeglichen werden, wobei sowohl die Bauphase als auch die Betriebsphase abzudecken ist; in Betracht kommende anderweitige Planungsmöglichkeiten, wobei die Ziele und der räumliche Geltungsbereich des Bauleitplans zu berücksichtigen sind, und die Angabe der wesentlichen Gründe für die getroffene Wahl; eine Beschreibung der erheblichen nachteiligen Auswirkungen nach § 1 Absatz 6 Nummer 7 Buchstabe j; zur Vermeidung von Mehrfachprüfungen können die vorhandenen Ergebnisse anderer rechtlich vorgeschriebener Prüfungen genutzt werden; soweit angemessen, sollte diese Beschreibung Maßnahmen zur Verhinderung oder Verminderung der erheblichen nachteiligen Auswirkungen solcher Ereignisse auf die Umwelt sowie Einzelheiten in Bezug auf die Bereitschafts- und vorgesehenen Bekämpfungsmaßnahmen für derartige Krisenfälle erfassen;
+a) Kurzdarstellung des Inhalts und der wichtigsten Ziele des Bauleitplans, einschließlich einer Beschreibung der Festsetzungen des Plans mit Angaben über Standorte, Art und Umfang sowie Bedarf an Grund und Boden der geplanten Vorhaben;
 
-3. zusätzliche Angaben: a)eine Beschreibung der wichtigsten Merkmale der verwendeten technischen Verfahren bei der Umweltprüfung sowie Hinweise auf Schwierigkeiten, die bei der Zusammenstellung der Angaben aufgetreten sind, zum Beispiel technische Lücken oder fehlende Kenntnisse,b)eine Beschreibung der geplanten Maßnahmen zur Überwachung der erheblichen Auswirkungen der Durchführung des Bauleitplans auf die Umwelt,c)eine allgemein verständliche Zusammenfassung der erforderlichen Angaben nach dieser Anlage,d)eine Referenzliste der Quellen, die für die im Bericht enthaltenen Beschreibungen und Bewertungen herangezogen wurden. eine Beschreibung der wichtigsten Merkmale der verwendeten technischen Verfahren bei der Umweltprüfung sowie Hinweise auf Schwierigkeiten, die bei der Zusammenstellung der Angaben aufgetreten sind, zum Beispiel technische Lücken oder fehlende Kenntnisse, eine Beschreibung der geplanten Maßnahmen zur Überwachung der erheblichen Auswirkungen der Durchführung des Bauleitplans auf die Umwelt, eine allgemein verständliche Zusammenfassung der erforderlichen Angaben nach dieser Anlage, eine Referenzliste der Quellen, die für die im Bericht enthaltenen Beschreibungen und Bewertungen herangezogen wurden.
+b) Darstellung der in einschlägigen Fachgesetzen und Fachplänen festgelegten Ziele des Umweltschutzes, die für den Bauleitplan von Bedeutung sind, und der Art, wie diese Ziele und die Umweltbelange bei der Aufstellung des Bauleitplans berücksichtigt wurden;
+
+2. eine Beschreibung und Bewertung der erheblichen Umweltauswirkungen, die in der Umweltprüfung nach § 2 Absatz 4 Satz 1 ermittelt wurden; hierzu gehören folgende Angaben:
+
+a) eine Bestandsaufnahme der einschlägigen Aspekte des derzeitigen Umweltzustands (Basisszenario), einschließlich der Umweltmerkmale der Gebiete, die voraussichtlich erheblich beeinflusst werden, und eine Übersicht über die voraussichtliche Entwicklung des Umweltzustands bei Nichtdurchführung der Planung, soweit diese Entwicklung gegenüber dem Basisszenario mit zumutbarem Aufwand auf der Grundlage der verfügbaren Umweltinformationen und wissenschaftlichen Erkenntnisse abgeschätzt werden kann;
+
+b) eine Prognose über die Entwicklung des Umweltzustands bei Durchführung der Planung; hierzu sind, soweit möglich, insbesondere die möglichen erheblichen Auswirkungen während der Bau- und Betriebsphase der geplanten Vorhaben auf die Belange nach § 1 Absatz 6 Nummer 7 Buchstabe a bis i zu beschreiben, unter anderem infolge
+
+aa) des Baus und des Vorhandenseins der geplanten Vorhaben, soweit relevant einschließlich Abrissarbeiten,
+
+bb) der Nutzung natürlicher Ressourcen, insbesondere Fläche, Boden, Wasser, Tiere, Pflanzen und biologische Vielfalt, wobei soweit möglich die nachhaltige Verfügbarkeit dieser Ressourcen zu berücksichtigen ist,
+
+cc) der Art und Menge an Emissionen von Schadstoffen, Lärm, Erschütterungen, Licht, Wärme und Strahlung sowie der Verursachung von Belästigungen,
+
+dd) der Art und Menge der erzeugten Abfälle und ihrer Beseitigung und Verwertung,
+
+ee) der Risiken für die menschliche Gesundheit, das kulturelle Erbe oder die Umwelt (zum Beispiel durch Unfälle oder Katastrophen),
+
+ff) der Kumulierung mit den Auswirkungen von Vorhaben benachbarter Plangebiete unter Berücksichtigung etwaiger bestehender Umweltprobleme in Bezug auf möglicherweise betroffene Gebiete mit spezieller Umweltrelevanz oder auf die Nutzung von natürlichen Ressourcen,
+
+gg) der Auswirkungen der geplanten Vorhaben auf das Klima (zum Beispiel Art und Ausmaß der Treibhausgasemissionen) und der Anfälligkeit der geplanten Vorhaben gegenüber den Folgen des Klimawandels,
+
+hh) der eingesetzten Techniken und Stoffe;
+
+die Beschreibung nach Halbsatz 2 soll sich auf die direkten und die etwaigen indirekten, sekundären, kumulativen, grenzüberschreitenden, kurzfristigen, mittelfristigen und langfristigen, ständigen und vorübergehenden sowie positiven und negativen Auswirkungen der geplanten Vorhaben erstrecken; die Beschreibung nach Halbsatz 2 soll zudem den auf Ebene der Europäischen Union oder auf Bundes-, Landes- oder kommunaler Ebene festgelegten Umweltschutzzielen Rechnung tragen;
+
+c) eine Beschreibung der geplanten Maßnahmen, mit denen festgestellte erhebliche nachteilige Umweltauswirkungen vermieden, verhindert, verringert oder soweit möglich ausgeglichen werden sollen, sowie gegebenenfalls geplante Überwachungsmaßnahmen. In dieser Beschreibung ist zu erläutern, inwieweit erhebliche nachteilige Auswirkungen auf die Umwelt vermieden, verhindert, verringert oder ausgeglichen werden, wobei sowohl die Bauphase als auch die Betriebsphase abzudecken ist;
+
+d) in Betracht kommende anderweitige Planungsmöglichkeiten, wobei die Ziele und der räumliche Geltungsbereich des Bauleitplans zu berücksichtigen sind, und die Angabe der wesentlichen Gründe für die getroffene Wahl;
+
+e) eine Beschreibung der erheblichen nachteiligen Auswirkungen nach § 1 Absatz 6 Nummer 7 Buchstabe j; zur Vermeidung von Mehrfachprüfungen können die vorhandenen Ergebnisse anderer rechtlich vorgeschriebener Prüfungen genutzt werden; soweit angemessen, sollte diese Beschreibung Maßnahmen zur Verhinderung oder Verminderung der erheblichen nachteiligen Auswirkungen solcher Ereignisse auf die Umwelt sowie Einzelheiten in Bezug auf die Bereitschafts- und vorgesehenen Bekämpfungsmaßnahmen für derartige Krisenfälle erfassen;
+
+3. zusätzliche Angaben:
+
+a) eine Beschreibung der wichtigsten Merkmale der verwendeten technischen Verfahren bei der Umweltprüfung sowie Hinweise auf Schwierigkeiten, die bei der Zusammenstellung der Angaben aufgetreten sind, zum Beispiel technische Lücken oder fehlende Kenntnisse,
+
+b) eine Beschreibung der geplanten Maßnahmen zur Überwachung der erheblichen Auswirkungen der Durchführung des Bauleitplans auf die Umwelt,
+
+c) eine allgemein verständliche Zusammenfassung der erforderlichen Angaben nach dieser Anlage,
+
+d) eine Referenzliste der Quellen, die für die im Bericht enthaltenen Beschreibungen und Bewertungen herangezogen wurden.
 
 ### Anlage 2 — (zu § 13a Absatz 1 Satz 2 Nummer 2)
 
+(Fundstelle: BGBl. I 2017, 3722)
+
 Nachstehende Kriterien sind anzuwenden, soweit auf Anlage 2 Bezug genommen wird.
 
-### Anlage 3 — (zu § 249c Absatz 3 Satz 3)
+| 1. | Merkmale des Bebauungsplans, insbesondere in Bezug auf |
+| --- | --- |
+| 1.1 | das Ausmaß, in dem der Bebauungsplan einen Rahmen im Sinne des § 35 Absatz 3 des Gesetzes über die Umweltverträglichkeitsprüfung setzt; |
+| 1.2 | das Ausmaß, in dem der Bebauungsplan andere Pläne und Programme beeinflusst; |
+| 1.3 | die Bedeutung des Bebauungsplans für die Einbeziehung umweltbezogener, einschließlich gesundheitsbezogener Erwägungen, insbesondere im Hinblick auf die Förderung der nachhaltigen Entwicklung; |
+| 1.4 | die für den Bebauungsplan relevanten umweltbezogenen, einschließlich gesundheitsbezogener Probleme; |
+| 1.5 | die Bedeutung des Bebauungsplans für die Durchführung nationaler und europäischer Umweltvorschriften. |
+| 2. | Merkmale der möglichen Auswirkungen und der voraussichtlich betroffenen Gebiete, insbesondere in Bezug auf |
+| 2.1 | die Wahrscheinlichkeit, Dauer, Häufigkeit und Umkehrbarkeit der Auswirkungen; |
+| 2.2 | den kumulativen und grenzüberschreitenden Charakter der Auswirkungen; |
+| 2.3 | die Risiken für die Umwelt, einschließlich der menschlichen Gesundheit (zum Beispiel bei Unfällen); |
+| 2.4 | den Umfang und die räumliche Ausdehnung der Auswirkungen; |
+| 2.5 | die Bedeutung und die Sensibilität des voraussichtlich betroffenen Gebiets auf Grund der besonderen natürlichen Merkmale, des kulturellen Erbes, der Intensität der Bodennutzung des Gebiets jeweils unter Berücksichtigung der Überschreitung von Umweltqualitätsnormen und Grenzwerten; |
+| 2.6 | folgende Gebiete: |
+| 2.6.1 | Natura 2000-Gebiete nach § 7 Absatz 1 Nummer 8 des Bundesnaturschutzgesetzes, |
+| 2.6.2 | Naturschutzgebiete gemäß § 23 des Bundesnaturschutzgesetzes, soweit nicht bereits von Nummer 2.6.1 erfasst, |
+| 2.6.3 | Nationalparke gemäß § 24 des Bundesnaturschutzgesetzes, soweit nicht bereits von Nummer 2.6.1 erfasst, |
+| 2.6.4 | Biosphärenreservate und Landschaftsschutzgebiete gemäß den §§ 25 und 26 des Bundesnaturschutzgesetzes, |
+| 2.6.5 | gesetzlich geschützte Biotope gemäß § 30 des Bundesnaturschutzgesetzes, |
+| 2.6.6 | Wasserschutzgebiete gemäß § 51 des Wasserhaushaltsgesetzes, Heilquellenschutzgebiete gemäß § 53 Absatz 4 des Wasserhaushaltsgesetzes sowie Überschwemmungsgebiete gemäß § 76 des Wasserhaushaltsgesetzes, |
+| 2.6.7 | Gebiete, in denen die in Rechtsakten der Europäischen Union festgelegten Umweltqualitätsnormen bereits überschritten sind, |
+| 2.6.8 | Gebiete mit hoher Bevölkerungsdichte, insbesondere Zentrale Orte im Sinne des § 2 Absatz 2 Nummer 2 des Raumordnungsgesetzes, |
+| 2.6.9 | in amtlichen Listen oder Karten verzeichnete Denkmäler, Denkmalensembles, Bodendenkmäler oder Gebiete, die von der durch die Länder bestimmten Denkmalschutzbehörde als archäologisch bedeutende Landschaften eingestuft worden sind. |
+
+### Anlage 3 — (zu § 249c Absatz 3 Satz 3) Darstellung von geeigneten Regeln für wirksame Minderungsmaßnahmen durch die Gemeinde
+
+(Fundstelle: BGBl. 2025 I Nr. 189, S. 10 - 12)
 
 Als Regeln für Minderungsmaßnahmen bestimmt die Gemeinde für das jeweilige Beschleunigungsgebiet und unter Berücksichtigung der dort zu erwartenden Umweltauswirkungen, welche Arten von Minderungsmaßnahmen regelmäßig oder anlassbezogen durchzuführen oder zu prüfen sind.
 
 Hat die Gemeinde auf der Grundlage der nach Nummer I.3 ermittelten Umweltauswirkungen die einschlägigen Kategorien von Minderungsmaßnahmen aus den Kategorien II.1 bis II.2 ausgewählt und der Zulassungsbehörde aufgegeben, hieraus projektbezogene Minderungsmaßnahmen zu entwickeln, werden die Verpflichtungen in § 249c Absatz 3 damit erfüllt. Die Anwendung der Anlage 3 ist für die Gemeinden nicht verbindlich; sie können auch abweichende Konzepte zur Aufstellung von Regeln für Minderungsmaßnahmen anwenden.
 
+I. Kriterien für die Darstellung von geeigneten Regeln für wirksame Minderungsmaßnahmen
+
 Die Gemeinde richtet die Regeln an den folgenden Kriterien nach Artikel 15c Absatz 1 Unterabsatz 2 der Richtlinie (EU) 2018/2001 in der Fassung vom 17. Mai 2024 aus:
+
+I.1 Besonderheiten des jeweiligen Beschleunigungsgebietes
 
 Die Besonderheiten des jeweiligen Beschleunigungsgebietes werden auf der Grundlage aller vorhandenen umweltbezogenen Daten einschließlich der Ergebnisse der Prüfung nach § 1a Absatz 4, sofern diese durchzuführen ist, sowie der Prüfung nach § 2 Absatz 4 bestimmt; dies sind die Prüfungsergebnisse bezogen auf die Windenergiegebiete, die den darzustellenden Beschleunigungsgebieten zugrunde liegen. Auf die Bestandsaufnahme im Umweltbericht auf der Grundlage der Anlage 1 Nummer 2 Buchstabe a kann Bezug genommen werden. Neben bedeutenden Artvorkommen sind die vorhandenen Biotope und deren Wertigkeit, die Habitatausstattung sowie der ökologische Zustand oder das ökologische Potenzial eines oberirdischen Gewässers zu berücksichtigen.
 
+I.2 Art der vorrangigen Erneuerbare-Energien-Technologie
+
 Art der Erneuerbare-Energien-Technologien, für die ein Beschleunigungsgebiet ausgewiesen wird, sind die Windenergie an Land sowie die auf der Grundlage von § 249 Absatz 6a im Plan bestimmten zulässigen Anlagen zur Speicherung von Strom oder Wärme, jeweils einschließlich der zulässigen Nebenanlagen, insbesondere ihres Netzanschlusses.
+
+I.3 Ermittelte Umweltauswirkungen
 
 Bei der Ermittlung der Umweltauswirkungen sind zu berücksichtigen:
 
@@ -3793,6 +4300,8 @@ b) die Prognose im Umweltbericht auf der Grundlage der Anlage 1 Nummer 2 Buchsta
 c) die technologiebezogenen, nicht vorhabenbezogenen Wirkfaktoren von Windenergie, die Konfliktintensität sowie die Wirksamkeit der potenziellen Minderungsmaßnahmen und
 
 d) die Sensibilität und die naturschutzfachliche Bedeutung der betroffenen besonders geschützten Arten unter Berücksichtigung des Erhaltungszustands und des Gefährdungsgrads sowie der besonders geeigneten Lebensräume dieser Arten.
+
+I.4 Auflistung möglicher Umweltauswirkungen
 
 Mögliche Umweltauswirkungen sind:
 
@@ -3806,9 +4315,17 @@ d) erhebliche Beeinträchtigung eines in der Nähe des Beschleunigungsgebiets ge
 
 e) Auswirkungen auf den ökologischen Zustand oder das ökologische Potenzial eines oberirdischen Gewässers (§ 27 des Wasserhaushaltsgesetzes),
 
-f) betriebsbedingte Tötung oder Verletzung von Vorkommen kollisionsgefährdeter europäischer Vogelarten und Arten, die im Anhang IV der Richtlinie 92/43/EWG aufgeführt sind, insbesondere von aa)kollisionsgefährdeten Brutvogelarten als Einzelbrutpaaren nach der Anlage 1 Abschnitt 1 des Bundesnaturschutzgesetzes (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes),bb)kollisionsgefährdeten Brutvogelarten in Kolonien, Schlafplatzgemeinschaften oder sonstigen Ansammlungen (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes),cc)Fledermausarten (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes), kollisionsgefährdeten Brutvogelarten als Einzelbrutpaaren nach der Anlage 1 Abschnitt 1 des Bundesnaturschutzgesetzes (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes), kollisionsgefährdeten Brutvogelarten in Kolonien, Schlafplatzgemeinschaften oder sonstigen Ansammlungen (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes), Fledermausarten (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes),
+f) betriebsbedingte Tötung oder Verletzung von Vorkommen kollisionsgefährdeter europäischer Vogelarten und Arten, die im Anhang IV der Richtlinie 92/43/EWG aufgeführt sind, insbesondere von
+
+aa) kollisionsgefährdeten Brutvogelarten als Einzelbrutpaaren nach der Anlage 1 Abschnitt 1 des Bundesnaturschutzgesetzes (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes),
+
+bb) kollisionsgefährdeten Brutvogelarten in Kolonien, Schlafplatzgemeinschaften oder sonstigen Ansammlungen (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes),
+
+cc) Fledermausarten (§ 44 Absatz 1 Nummer 1 des Bundesnaturschutzgesetzes),
 
 g) betriebsbedingte Störung von europäischen Vogelarten und Arten, die im Anhang IV der Richtlinie 92/43/EWG aufgeführt sind, einschließlich Fledermäusen (§ 44 Absatz 1 Nummer 2 des Bundesnaturschutzgesetzes).
+
+II. Darstellung der geeigneten Regeln für wirksame Minderungsmaßnahmen
 
 Die Gemeinde hat für das jeweilige Beschleunigungsgebiet Regeln für Minderungsmaßnahmen auf Basis der Kriterien nach Nummer I darzustellen.
 
@@ -3818,14 +4335,42 @@ a) die Darlegungen im Umweltbericht auf der Grundlage von Anlage 1 Nummer 2 Buch
 
 b) den nachfolgenden, nicht abschließenden Katalog von Kategorien von Minderungsmaßnahmen einschließlich der allgemeinen Beispiele für Maßnahmen.
 
-a) baubedingte Minderungsmaßnahmen, insbesondere aa)ökologische Baubegleitung und zeitliche Beschränkung der Baufeldfreimachung,bb)Schutzzäune für Amphibien und Reptilien,cc)Schutzmaßnahmen in Anlehnung an vorgezogene Ausgleichsmaßnahmen zur dauerhaften Sicherung der ökologischen Funktion (CEF-Maßnahmen) wie Fledermauskästen; ökologische Baubegleitung und zeitliche Beschränkung der Baufeldfreimachung, Schutzzäune für Amphibien und Reptilien, Schutzmaßnahmen in Anlehnung an vorgezogene Ausgleichsmaßnahmen zur dauerhaften Sicherung der ökologischen Funktion (CEF-Maßnahmen) wie Fledermauskästen;
+II.1 Kategorien von Minderungsmaßnahmen für Windenergieanlagen
+
+a) baubedingte Minderungsmaßnahmen, insbesondere
+
+aa) ökologische Baubegleitung und zeitliche Beschränkung der Baufeldfreimachung,
+
+bb) Schutzzäune für Amphibien und Reptilien,
+
+cc) Schutzmaßnahmen in Anlehnung an vorgezogene Ausgleichsmaßnahmen zur dauerhaften Sicherung der ökologischen Funktion (CEF-Maßnahmen) wie Fledermauskästen;
 
 b) anlagenbedingte Minderungsmaßnahmen;
 
-c) betriebsbedingte Minderungsmaßnahmen, insbesondere aa)Schutzmaßnahmen nach Anlage 1 Abschnitt 2 des Bundesnaturschutzgesetzes für kollisionsgefährdete Brutvogelarten als Einzelbrutpaare,bb)Schutzmaßnahmen in Anlehnung an Anlage 1 Abschnitt 2 des Bundesnaturschutzgesetzes für kollisionsgefährdete Brutvogelarten in Kolonien, Schlafplatzgemeinschaften oder sonstigen Ansammlungen. Schutzmaßnahmen nach Anlage 1 Abschnitt 2 des Bundesnaturschutzgesetzes für kollisionsgefährdete Brutvogelarten als Einzelbrutpaare, Schutzmaßnahmen in Anlehnung an Anlage 1 Abschnitt 2 des Bundesnaturschutzgesetzes für kollisionsgefährdete Brutvogelarten in Kolonien, Schlafplatzgemeinschaften oder sonstigen Ansammlungen.
+c) betriebsbedingte Minderungsmaßnahmen, insbesondere
 
-a) baubedingte Maßnahmen, insbesondere aa)ökologische Baubegleitung und zeitliche Beschränkung der Baufeldfreimachung,bb)Vermeidung der Inanspruchnahme sensibler Bereiche wie gesetzlich geschützter Biotope nach § 30 des Bundesnaturschutzgesetzes,cc)boden- und grundwasserschonender und rückstandsloser Rückbau; ökologische Baubegleitung und zeitliche Beschränkung der Baufeldfreimachung, Vermeidung der Inanspruchnahme sensibler Bereiche wie gesetzlich geschützter Biotope nach § 30 des Bundesnaturschutzgesetzes, boden- und grundwasserschonender und rückstandsloser Rückbau;
+aa) Schutzmaßnahmen nach Anlage 1 Abschnitt 2 des Bundesnaturschutzgesetzes für kollisionsgefährdete Brutvogelarten als Einzelbrutpaare,
 
-b) anlagenbedingte Maßnahmen, insbesondere aa)Begrenzung der maximal versiegelten Fläche,bb)Integration von standortangepassten Typen von Biotopelementen,cc)Dachbegrünung,dd)Sicherstellung, dass bei thermischer Beeinflussung des Grundwassers und von Oberflächengewässern diese gering gehalten wird; Begrenzung der maximal versiegelten Fläche, Integration von standortangepassten Typen von Biotopelementen, Dachbegrünung, Sicherstellung, dass bei thermischer Beeinflussung des Grundwassers und von Oberflächengewässern diese gering gehalten wird;
+bb) Schutzmaßnahmen in Anlehnung an Anlage 1 Abschnitt 2 des Bundesnaturschutzgesetzes für kollisionsgefährdete Brutvogelarten in Kolonien, Schlafplatzgemeinschaften oder sonstigen Ansammlungen.
+
+II.2 Kategorien von Minderungsmaßnahmen für im Plan bestimmte zulässige Anlagen zur Speicherung von Strom oder Wärme und Nebenanlagen
+
+a) baubedingte Maßnahmen, insbesondere
+
+aa) ökologische Baubegleitung und zeitliche Beschränkung der Baufeldfreimachung,
+
+bb) Vermeidung der Inanspruchnahme sensibler Bereiche wie gesetzlich geschützter Biotope nach § 30 des Bundesnaturschutzgesetzes,
+
+cc) boden- und grundwasserschonender und rückstandsloser Rückbau;
+
+b) anlagenbedingte Maßnahmen, insbesondere
+
+aa) Begrenzung der maximal versiegelten Fläche,
+
+bb) Integration von standortangepassten Typen von Biotopelementen,
+
+cc) Dachbegrünung,
+
+dd) Sicherstellung, dass bei thermischer Beeinflussung des Grundwassers und von Oberflächengewässern diese gering gehalten wird;
 
 c) betriebsbedingte Maßnahmen, insbesondere Pflegekonzept zur Förderung und Entwicklung autochthoner, standorttypischer, artenreicher Pflanzengesellschaften.

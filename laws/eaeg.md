@@ -2,11 +2,32 @@
 
 **Abkürzung:** EAEG
 **Ausfertigungsdatum:** 1998-07-16
-**Stand:** Zuletzt geändert durch Art. 18 G v. 27.12.2024 I Nr. 438
+**Stand:** Zuletzt geändert durch Art. 8 G v. 9.4.2026 I Nr. 97
 
 ---
 
 ### Inhaltsübersicht
+
+| § 1 | Begriffsbestimmungen |
+| --- | --- |
+| § 2 | Sicherungspflicht der Institute |
+| § 3 | Entschädigungsanspruch |
+| § 4 | Umfang des Entschädigungsanspruchs |
+| § 5 | Entschädigungsverfahren |
+| § 6 | Entschädigungseinrichtung |
+| § 7 | Beliehene Entschädigungseinrichtung; Verordnungsermächtigung |
+| § 8 | Mittel der Entschädigungseinrichtung |
+| § 9 | Prüfung der Institute |
+| § 10 | Prüfung der Entschädigungseinrichtung |
+| § 11 | Ausschluss aus der Entschädigungseinrichtung |
+| § 12 | Zweigniederlassungen von Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums |
+| § 13 | Verschwiegenheitspflicht |
+| § 13a | Verarbeitung personenbezogener Daten |
+| § 14 | Nichtanwendung des Versicherungsaufsichtsgesetzes |
+| § 15 | Bußgeldvorschriften |
+| § 16 | Zwangsmittel |
+| § 17 | Zeitlicher Anwendungsbereich |
+| § 18 | Anwendungsbestimmung und Übergangsregelung |
 
 ### § 1 — Begriffsbestimmungen
 
@@ -14,9 +35,11 @@
 
 1. Wertpapierinstitute, denen eine Erlaubnis zur Erbringung von Wertpapierdienstleistungen im Sinne des § 2 Absatz 1 Nummer 1 bis 10 Buchstabe a bis c des Wertpapierinstitutsgesetzes erteilt ist,
 
-2. Kreditinstitute oder Finanzdienstleistungsinstitute, denen eine Erlaubnis zum Betreiben von Bankgeschäften im Sinne des § 1 Absatz 1 Satz 2 Nummer 4 oder Nummer 10 Kreditwesengesetzes oder zur Erbringung von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 Buchstabe a bis c Kreditwesengesetzes erteilt ist, soweit sie keine CRR-Kreditinstitute im Sinne des § 1 Absatz 3d Satz 1 des Kreditwesengesetzes sind und nicht in Artikel 2 Absatz 5 Nummer 5 der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338; L 208 vom 2.8.2013, S. 73; L 20 vom 25.1.2017, S. 1; L 203 vom 26.6.2020, S. 95), die zuletzt durch die Richtlinie (EU) 2019/2034 (ABl. L 314 vom 5.12.2019, S. 64) geändert worden ist, genannt werden, und,
+2. Kreditinstitute oder Finanzdienstleistungsinstitute, denen eine Erlaubnis zum Betreiben von Bankgeschäften im Sinne des § 1 Absatz 1 Satz 2 Nummer 4 oder Nummer 10 des Kreditwesengesetzes oder zur Erbringung von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 Buchstabe a bis c des Kreditwesengesetzes erteilt ist, soweit sie keine CRR-Kreditinstitute im Sinne des § 1 Absatz 3d Satz 1 des Kreditwesengesetzes sind und nicht in Artikel 2 Absatz 5 Nummer 5 der Richtlinie 2013/36/EU genannt werden,
 
-3. externe Kapitalverwaltungsgesellschaften, denen eine Erlaubnis nach § 20 Absatz 1 in Verbindung mit § 21 oder § 22 des Kapitalanlagegesetzbuchs erteilt ist und die zur Erbringung der in § 20 Absatz 2 Nummer 1, 2 und 3 oder Absatz 3 Nummer 2 bis 5 des Kapitalanlagegesetzbuchs genannten Dienst- oder Nebendienstleistungen befugt sind.
+3. externe Kapitalverwaltungsgesellschaften, denen eine Erlaubnis nach § 20 Absatz 1 in Verbindung mit den §§ 21 oder 22 des Kapitalanlagegesetzbuchs erteilt ist und die zur Erbringung der in § 20 Absatz 2 Satz 1 Nummer 1, 2 oder Absatz 3 Satz 1 Nummer 2 bis 5 des Kapitalanlagegesetzbuchs genannten Dienst- oder Nebendienstleistungen befugt sind, und
+
+4. Betreiber von multilateralen DLT-Handelssystemen im Sinne von Artikel 2 Nummer 6 der Verordnung (EU) 2022/858 oder von DLT-Handels- und Abwicklungssystemen im Sinne von Artikel 2 Nummer 10 der Verordnung (EU) 2022/858, denen eine besondere Genehmigung nach Artikel 8 Absatz 2 und 9 Satz 1 oder Artikel 10 Absatz 2 und 9 Satz 1 der Verordnung (EU) 2022/858 erteilt ist.
 
 (2) Wertpapiergeschäfte im Sinne dieses Gesetzes sind
 
@@ -25,6 +48,8 @@
 2. Wertpapierdienstleistungen und Wertpapiernebendienstleistungen im Sinne des § 2 Absatz 2 Nummer 1 bis 10 oder Absatz 3 Nummer 1 des Wertpapierinstitutsgesetzes oder
 
 3. Dienstleistungen und Nebendienstleistungen nach § 20 Absatz 2 Nummer 1, 2 und 3 oder Absatz 3 Nummer 2 bis 5 des Kapitalanlagegesetzbuchs,
+
+soweit sie sich nicht auf Rechnungseinheiten im Sinne des § 1 Absatz 11 Satz 1 Nummer 7 des Kreditwesengesetzes beziehen.
 
 (3) Verbindlichkeiten aus Wertpapiergeschäften im Sinne dieses Gesetzes sind die Verpflichtungen eines Instituts zur Rückzahlung von Geldern, die Anlegern aus Wertpapiergeschäften geschuldet werden oder gehören und die für deren Rechnung im Zusammenhang mit Wertpapiergeschäften gehalten werden. Hierzu gehören auch Ansprüche von Anlegern auf Herausgabe von Instrumenten, deren Eigentümer diese sind und die für deren Rechnung im Zusammenhang mit Wertpapiergeschäften gehalten oder verwahrt werden.
 
@@ -59,6 +84,8 @@ Die Institute sind verpflichtet, ihre Verbindlichkeiten aus Wertpapiergeschäfte
 9. Unternehmen, die nach den Vorschriften des Dritten Buchs des Handelsgesetzbuchs einen Lagebericht aufzustellen haben oder nur wegen ihrer Einbeziehung in einen Konzernabschluss von dieser Verpflichtung befreit sind, und vergleichbare Unternehmen mit Sitz im Ausland sowie
 
 10. Gläubiger, deren Ansprüche gegen das Institut im Zusammenhang mit Geschäften stehen, auf Grund derer Personen in einem Strafverfahren wegen Geldwäsche im Sinne des Artikels 1 der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. L 309 vom 25.11.2005, S. 15) rechtskräftig verurteilt worden sind.
+
+Hat der Gläubiger des Instituts für Rechnung eines Dritten gehandelt und ist das Treuhandverhältnis eindeutig als solches gekennzeichnet, so ist für die Feststellung der Berechtigung des Anspruchs nach Satz 1 auf den Dritten abzustellen.
 
 (3) Der Anspruch des Entschädigungsberechtigten gegen die Entschädigungseinrichtung verjährt in fünf Jahren nach Unterrichtung des Entschädigungsberechtigten über den Entschädigungsfall gemäß § 5 Absatz 4 Satz 1.
 
@@ -123,6 +150,8 @@ Die Institute sind verpflichtet, ihre Verbindlichkeiten aus Wertpapiergeschäfte
 1. die Personen, die nach Gesetz oder Satzung die Geschäftsführung und Vertretung der juristischen Person ausüben, zuverlässig und geeignet sind,
 
 2. die juristische Person über die zur Erfüllung der Aufgaben der Entschädigungseinrichtung notwendige Ausstattung und Organisation, insbesondere in Bezug auf die Beitragseinziehung, die Verwaltung der Mittel und die Auszahlung der Entschädigungen, verfügt und dafür eigene Mittel im Gegenwert von mindestens 1 Million Euro vorhält.
+
+Durch die Rechtsverordnung nach Satz 1 kann sich das Bundesministerium der Finanzen die Genehmigung der Satzung der juristischen Person und die Genehmigung von Satzungsänderungen vorbehalten.
 
 (2) Im Fall der Beleihung nach Absatz 1 tritt die juristische Person des Privatrechts in die Rechte und Pflichten der Entschädigungseinrichtung nach § 6 ein. Die Bestimmungen des § 6 Absatz 1 über die Zuordnung der Institute sowie des § 6 Absatz 4 bis 6 sind entsprechend anzuwenden.
 
@@ -213,6 +242,8 @@ Personen, die bei der Entschädigungseinrichtung beschäftigt oder für sie tät
 3. ein sonstiges wichtiges Ziel des allgemeinen öffentlichen Interesses der Bundesrepublik Deutschland oder eines oder mehrerer Mitgliedstaaten des Europäischen Wirtschaftsraums, insbesondere ein wichtiges wirtschaftliches oder finanzielles Interesse, oder
 
 4. die Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder die Strafvollstreckung, einschließlich des Schutzes vor und der Abwehr von Gefahren für die öffentliche Sicherheit.
+
+Unter diesen Voraussetzungen ist die Entschädigungseinrichtung auch von den Pflichten nach den Artikeln 5, 12 bis 14, 19 und 34 der Verordnung (EU) 2016/679 befreit.
 
 (2) Die jeweils betroffene Person ist über das Ende der Beschränkung in geeigneter Form zu unterrichten, sofern dies nicht dem Zweck der Beschränkung abträglich ist.
 

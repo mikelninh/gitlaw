@@ -1,5 +1,4 @@
-# Verordnung über die Zulässigkeit und den Umfang der Wohnungsfürsorge für
-Bedienstete der Träger der Rentenversicherung
+# Verordnung über die Zulässigkeit und den Umfang der Wohnungsfürsorge für Bedienstete der Träger der Rentenversicherung
 
 **Abkürzung:** RVBedWohnV
 **Ausfertigungsdatum:** 2005-04-15

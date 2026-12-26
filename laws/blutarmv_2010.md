@@ -18,13 +18,21 @@ Im Sinne dieser Verordnung liegen vor:
 
 1. Ansteckende Blutarmut der Einhufer (Einhufer-Blutarmut), soweit diese durch serologische Untersuchung oder durch virologische Untersuchung (Genomnachweis des Erregers der Einhufer-Blutarmut) festgestellt ist;
 
-2. Verdacht des Ausbruchs der Einhufer-Blutarmut, soweit das Ergebnis einer a)serologischen oder klinischen Untersuchung oderb)pathologisch-anatomischen Untersuchungden Ausbruch der Einhufer-Blutarmut befürchten lässt; serologischen oder klinischen Untersuchung oder pathologisch-anatomischen Untersuchung
+2. Verdacht des Ausbruchs der Einhufer-Blutarmut, soweit das Ergebnis einer
+
+a) serologischen oder klinischen Untersuchung oder
+
+b) pathologisch-anatomischen Untersuchung
+
+den Ausbruch der Einhufer-Blutarmut befürchten lässt;
 
 3. Ansteckungsverdacht, soweit auf Grund epidemiologischer Nachforschungen eine Ansteckung mit der Einhufer-Blutarmut nicht ausgeschlossen werden kann.
 
 ## Abschnitt 2: Allgemeine Schutzmaßregeln
 
 ### § 2 — Impfungen und Heilversuche
+
+Impfungen und Heilversuche seuchenkranker oder -verdächtiger Einhufer sind verboten. Die zuständige Behörde kann Ausnahmen von Satz 1 zur Durchführung wissenschaftlicher Versuche genehmigen, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
 ### § 3 — Untersuchungen
 
@@ -33,6 +41,8 @@ Die zuständige Behörde kann anordnen, dass
 1. Einhufer, die in einen Betrieb eingestellt werden oder an einer Veranstaltung teilnehmen, an der Pferde verschiedener Bestände zusammenkommen, virologisch oder serologisch auf Einhufer-Blutarmut untersucht werden,
 
 2. Aborte von Einhufern einschließlich der Nachgeburten virologisch oder Stuten, die abortiert haben, serologisch auf Einhufer-Blutarmut untersucht werden,
+
+soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
 
 ### § 3a — Veranstaltungen mit Einhufern
 
@@ -45,6 +55,8 @@ Die zuständige Behörde kann anordnen, dass
 3. den Namen und die Anschrift des Halters,
 
 4. den Standort der Haltung oder des Betriebes nach § 26 Absatz 1 Satz 1 der Viehverkehrsverordnung.
+
+§ 44b der Viehverkehrsverordnung bleibt unberührt. Der Veranstalter hat der zuständigen Behörde auf deren Verlangen das Register nach Satz 1 vorzulegen.
 
 (2) Für die Führung des Registers nach Absatz 1 Satz 1 gilt § 25 Absatz 1 Satz 1 und 2 und Absatz 2 der Viehverkehrsverordnung entsprechend. Für die Aufbewahrung des Registers nach Absatz 1 Satz 1 gilt § 25 Absatz 3 Satz 1 und 2 der Viehverkehrsverordnung entsprechend.
 
@@ -102,6 +114,8 @@ Die zuständige Behörde macht den Ausbruch und das Erlöschen der Einhufer-Blut
 
 2. im Falle verendeter oder getöteter Einhufer eine virologische oder serologische Untersuchung der verendeten oder getöteten Einhufer
 
+auf die Einhufer-Blutarmut an. § 4 Absatz 2 Satz 2 und die §§ 5 und 6 gelten entsprechend.
+
 (2) Der Tierhalter des Betriebes hat unverzüglich an den Eingängen des Betriebes Schilder mit der deutlichen und haltbaren Aufschrift „Einhufer-Blutarmut – unbefugter Zutritt verboten“ gut sichtbar anzubringen.
 
 (3) Die zuständige Behörde ordnet die Tötung von Einhufern und deren unschädliche Beseitigung einschließlich des bei ihrer Tötung anfallenden Blutes an, soweit bei diesen Einhufern die Einhufer-Blutarmut amtlich festgestellt worden ist. Sie kann die Tötung seuchenverdächtiger Einhufer anordnen, wenn dies zur Verhütung der Verbreitung der Einhufer-Blutarmut erforderlich ist.
@@ -124,7 +138,13 @@ Die zuständige Behörde macht den Ausbruch und das Erlöschen der Einhufer-Blut
 
 (3) Mit Bekanntgabe der Festlegung des Sperrbezirks haben Tierhalter im Sperrbezirk
 
-1. der zuständigen Behörde unverzüglich die Anzahl der a)gehaltenen Einhufer unter Angabe der Nutzungsrichtung und des Standortes,b)verendeten oder erkrankten Einhufersowie jede Änderung anzuzeigen und gehaltenen Einhufer unter Angabe der Nutzungsrichtung und des Standortes, verendeten oder erkrankten Einhufer
+1. der zuständigen Behörde unverzüglich die Anzahl der
+
+a) gehaltenen Einhufer unter Angabe der Nutzungsrichtung und des Standortes,
+
+b) verendeten oder erkrankten Einhufer
+
+sowie jede Änderung anzuzeigen und
 
 2. sämtliche Einhufer aufzustallen.
 
@@ -162,7 +182,9 @@ Die zuständige Behörde macht den Ausbruch und das Erlöschen der Einhufer-Blut
 
 (2) Die Einhufer-Blutarmut gilt als erloschen, wenn
 
-1. a)alle Einhufer des Betriebes verendet sind, getötet oder entfernt worden sind oderb)die seuchenkranken und -verdächtigen Einhufer des Betriebes verendet sind, getötet oder entfernt worden sind und bei den übrigen Einhufern des Bestandes keine für Einhufer-Blutarmut verdächtigen Erscheinungen festgestellt worden sind und nach Entfernung der seuchenkranken oder -verdächtigen Einhufer zwei im Abstand von drei Monaten entnommenen Blutproben serologisch mit negativem Ergebnis auf Einhufer-Blutarmut untersucht worden sind, und alle Einhufer des Betriebes verendet sind, getötet oder entfernt worden sind oder die seuchenkranken und -verdächtigen Einhufer des Betriebes verendet sind, getötet oder entfernt worden sind und bei den übrigen Einhufern des Bestandes keine für Einhufer-Blutarmut verdächtigen Erscheinungen festgestellt worden sind und nach Entfernung der seuchenkranken oder -verdächtigen Einhufer zwei im Abstand von drei Monaten entnommenen Blutproben serologisch mit negativem Ergebnis auf Einhufer-Blutarmut untersucht worden sind, und
+1. a) alle Einhufer des Betriebes verendet sind, getötet oder entfernt worden sind oder
+
+b) die seuchenkranken und -verdächtigen Einhufer des Betriebes verendet sind, getötet oder entfernt worden sind und bei den übrigen Einhufern des Bestandes keine für Einhufer-Blutarmut verdächtigen Erscheinungen festgestellt worden sind und nach Entfernung der seuchenkranken oder -verdächtigen Einhufer zwei im Abstand von drei Monaten entnommenen Blutproben serologisch mit negativem Ergebnis auf Einhufer-Blutarmut untersucht worden sind, und
 
 2. die Desinfektion unter amtlicher Überwachung und nach näherer Anweisung der zuständigen Behörde durchgeführt worden ist.
 

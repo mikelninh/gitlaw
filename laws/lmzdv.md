@@ -3,6 +3,7 @@
 **Abkürzung:** LMZDV
 **Ausfertigungsdatum:** 2021-06-02
 **Stand:** Zuletzt geändert durch Art. 4 V v. 11.12.2024 I Nr. 411
+**Hinweis:** Änderung durch Art. 4 V v. 24.8.2026 I Nr. 243 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -10,9 +11,17 @@
 
 (1) Diese Verordnung ist anzuwenden in Ergänzung
 
-1. zu den Regelungen der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe (ABl. L 354 vom 31.12.2008, S. 16; L 105 vom 27.4.2010, S. 114; L 322 vom 21.11.2012, S. 8; L 123 vom 19.5.2015, S. 122), die zuletzt durch die Verordnung (EU) 2020/1819 (ABl. L 406 vom 3.12.2020, S. 26) geändert worden ist, und der auf sie gestützten Rechtsakte der Europäischen Union im Hinblick auf a)die Verwendung von Lebensmittelzusatzstoffen im Sinne des Artikels 3 Absatz 2 Buchstabe a in Verbindung mit Artikel 2 Absatz 2 der Verordnung (EG) Nr. 1333/2008 in der jeweils geltenden Fassung undb)das Inverkehrbringen und die Kennzeichnung von Lebensmittelzusatzstoffen und Lebensmitteln, die Lebensmittelzusatzstoffe enthalten, sowie die Verwendung von Lebensmittelzusatzstoffen im Sinne des Artikels 3 Absatz 2 Buchstabe a in Verbindung mit Artikel 2 Absatz 2 der Verordnung (EG) Nr. 1333/2008 in der jeweils geltenden Fassung und das Inverkehrbringen und die Kennzeichnung von Lebensmittelzusatzstoffen und Lebensmitteln, die Lebensmittelzusatzstoffe enthalten, sowie
+1. zu den Regelungen der Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe (ABl. L 354 vom 31.12.2008, S. 16; L 105 vom 27.4.2010, S. 114; L 322 vom 21.11.2012, S. 8; L 123 vom 19.5.2015, S. 122), die zuletzt durch die Verordnung (EU) 2020/1819 (ABl. L 406 vom 3.12.2020, S. 26) geändert worden ist, und der auf sie gestützten Rechtsakte der Europäischen Union im Hinblick auf
 
-2. zu den Regelungen der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/ und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7), die zuletzt durch die Verordnung (EU) 2015/2283 (ABl. L 327 vom 11.12.2015, S. 1) geändert worden ist, im Hinblick auf die Kennzeichnung von vorverpackten Lebensmitteln im Sinne des Artikels 2 Absatz 2 Buchstabe e der Verordnung (EU) Nr. 1169/2011 in der jeweils geltenden Fassung und nicht vorverpackten Lebensmitteln, die jeweils bestimmt sind zur Abgabe an a)Endverbraucher im Sinne des Artikels 3 Nummer 18 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, oderb)Anbieter von Gemeinschaftsverpflegung im Sinne des Artikels 2 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 1169/2011. Endverbraucher im Sinne des Artikels 3 Nummer 18 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, oder Anbieter von Gemeinschaftsverpflegung im Sinne des Artikels 2 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 1169/2011.
+a) die Verwendung von Lebensmittelzusatzstoffen im Sinne des Artikels 3 Absatz 2 Buchstabe a in Verbindung mit Artikel 2 Absatz 2 der Verordnung (EG) Nr. 1333/2008 in der jeweils geltenden Fassung und
+
+b) das Inverkehrbringen und die Kennzeichnung von Lebensmittelzusatzstoffen und Lebensmitteln, die Lebensmittelzusatzstoffe enthalten, sowie
+
+2. zu den Regelungen der Verordnung (EU) Nr. 1169/2011 des Europäischen Parlaments und des Rates vom 25. Oktober 2011 betreffend die Information der Verbraucher über Lebensmittel und zur Änderung der Verordnungen (EG) Nr. 1924/2006 und (EG) Nr. 1925/2006 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 87/250/EWG der Kommission, der Richtlinie 90/496/EWG des Rates, der Richtlinie 1999/10/EG der Kommission, der Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates, der Richtlinien 2002/67/ und 2008/5/EG der Kommission und der Verordnung (EG) Nr. 608/2004 der Kommission (ABl. L 304 vom 22.11.2011, S. 18; L 331 vom 18.11.2014, S. 41; L 50 vom 21.2.2015, S. 48; L 266 vom 30.9.2016, S. 7), die zuletzt durch die Verordnung (EU) 2015/2283 (ABl. L 327 vom 11.12.2015, S. 1) geändert worden ist, im Hinblick auf die Kennzeichnung von vorverpackten Lebensmitteln im Sinne des Artikels 2 Absatz 2 Buchstabe e der Verordnung (EU) Nr. 1169/2011 in der jeweils geltenden Fassung und nicht vorverpackten Lebensmitteln, die jeweils bestimmt sind zur Abgabe an
+
+a) Endverbraucher im Sinne des Artikels 3 Nummer 18 der Verordnung (EG) Nr. 178/2002 des Europäischen Parlaments und des Rates vom 28. Januar 2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit (ABl. L 31 vom 1.2.2002, S. 1), die zuletzt durch die Verordnung (EU) 2019/1381 (ABl. L 231 vom 6.9.2019, S. 1) geändert worden ist, in der jeweils geltenden Fassung, oder
+
+b) Anbieter von Gemeinschaftsverpflegung im Sinne des Artikels 2 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 1169/2011.
 
 (2) Diese Verordnung regelt das Verbringen, Aufbewahren und Lagern von Nitriten sowie die Anforderungen an das Herstellen von Nitritpökelsalz.
 
@@ -32,7 +41,11 @@ Bei der Herstellung von Bier, das unter der Bezeichnung „nach dem deutschen Re
 
 1. bei der Herstellung von Bier abgefangenes Kohlendioxid oder
 
-2. Kohlendioxid und Stickstoff, wenn a)sie bis auf technisch unvermeidbare Mengen nicht in das Bier übergehen undb)durch die Verwendung keine Erhöhung des Kohlensäuregehaltes des Bieres eintritt. sie bis auf technisch unvermeidbare Mengen nicht in das Bier übergehen und durch die Verwendung keine Erhöhung des Kohlensäuregehaltes des Bieres eintritt.
+2. Kohlendioxid und Stickstoff, wenn
+
+a) sie bis auf technisch unvermeidbare Mengen nicht in das Bier übergehen und
+
+b) durch die Verwendung keine Erhöhung des Kohlensäuregehaltes des Bieres eintritt.
 
 ### § 4 — Nitrite und Nitritpökelsalz
 
@@ -44,6 +57,8 @@ Bei der Herstellung von Bier, das unter der Bezeichnung „nach dem deutschen Re
 
 2. über die zur ordnungsgemäßen Herstellung von Nitritpökelsalz erforderlichen Einrichtungen und Hilfsmittel verfügt.
 
+Nitritpökelsalz darf nur in Räumen hergestellt werden, die ausschließlich zu diesem Zweck bestimmt sind.
+
 ### § 5 — Kennzeichnung
 
 (1) Nicht vorverpackte Lebensmittel nach § 2 Nummer 3, die nicht zur Selbstbedienung angeboten werden, und nicht vorverpackte Lebensmittel nach § 2 Nummer 1 und 2 dürfen durch den Verantwortlichen nach Artikel 8 Absatz 1 oder Absatz 4 Satz 2 der Verordnung (EU) Nr. 1169/2011 mit dem Ziel der Abgabe an Endverbraucher oder Anbieter von Gemeinschaftsverpflegung nur in den Verkehr gebracht werden oder durch den Verantwortlichen nach Artikel 8 Absatz 3 der Verordnung (EU) Nr. 1169/2011 nur abgegeben werden, wenn die bei ihrer Herstellung verwendeten Lebensmittelzusatzstoffe in der nach Absatz 2 bezeichneten Art und Weise mit den folgenden Angaben gekennzeichnet werden:
@@ -54,7 +69,13 @@ Bei der Herstellung von Bier, das unter der Bezeichnung „nach dem deutschen Re
 
 3. bei Lebensmitteln mit Lebensmittelzusatzstoffen, die als Antioxidationsmittel verwendet werden, durch die Angabe „mit Antioxidationsmittel“,
 
-4. bei Lebensmitteln mit Nitrat oder Nitritpökelsalz können die Angaben nach Nummer 2 und 3 durch folgende Angaben ersetzt werden: a)für Lebensmittel mit Nitritpökelsalz durch die Angabe „mit Nitritpökelsalz“,b)für Lebensmittel mit Natrium- oder Kaliumnitrat, auch gemischt, durch die Angabe „mit Nitrat“ undc)für Lebensmittel mit Nitritpökelsalz und Natrium- oder Kaliumnitrat, jeweils auch gemischt, durch die Angabe „mit Nitritpökelsalz und Nitrat“, für Lebensmittel mit Nitritpökelsalz durch die Angabe „mit Nitritpökelsalz“, für Lebensmittel mit Natrium- oder Kaliumnitrat, auch gemischt, durch die Angabe „mit Nitrat“ und für Lebensmittel mit Nitritpökelsalz und Natrium- oder Kaliumnitrat, jeweils auch gemischt, durch die Angabe „mit Nitritpökelsalz und Nitrat“,
+4. bei Lebensmitteln mit Nitrat oder Nitritpökelsalz können die Angaben nach Nummer 2 und 3 durch folgende Angaben ersetzt werden:
+
+a) für Lebensmittel mit Nitritpökelsalz durch die Angabe „mit Nitritpökelsalz“,
+
+b) für Lebensmittel mit Natrium- oder Kaliumnitrat, auch gemischt, durch die Angabe „mit Nitrat“ und
+
+c) für Lebensmittel mit Nitritpökelsalz und Natrium- oder Kaliumnitrat, jeweils auch gemischt, durch die Angabe „mit Nitritpökelsalz und Nitrat“,
 
 5. bei Lebensmitteln mit Lebensmittelzusatzstoffen, die als Geschmacksverstärker verwendet werden, durch die Angabe „mit Geschmacksverstärker“,
 
@@ -102,6 +123,8 @@ Bei der Herstellung von Bier, das unter der Bezeichnung „nach dem deutschen Re
 
 2. für das kein Zutatenverzeichnis nach Artikel 19 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 1169/2011 vorgeschrieben ist und ein Zutatenverzeichnis nicht freiwillig angegeben ist,
 
+gilt Absatz 1 Nummer 7 entsprechend mit der Maßgabe, dass die Angaben gemäß Artikel 12 Absatz 2 der Verordnung (EU) Nr. 1169/2011 bereitzustellen sind.
+
 ### § 6 — Straftaten
 
 (1) Nach § 59 Absatz 1 Nummer 21 Buchstabe a des Lebensmittel- und Futtermittelgesetzbuches wird bestraft, wer
@@ -118,9 +141,15 @@ a) einen Lebensmittelzusatzstoff, der den niedergelegten Spezifikationen nicht e
 
 b) ein Lebensmittel, in dem ein Lebensmittelzusatzstoff vorhanden ist, der den niedergelegten Spezifikationen nicht entspricht, die im Anhang der Verordnung (EU) Nr. 231/2012 genannt sind,
 
-c) in Verbindung mit Satz 1 des Anhangs der Verordnung (EU) Nr. 231/2012 aa)einen Lebensmittelzusatzstoff, der unter Verwendung von Ethylenoxid sterilisiert worden ist, oderbb)ein Lebensmittel, das einen unter Verwendung von Ethylenoxid sterilisierten Lebensmittelzusatzstoff enthält, oder einen Lebensmittelzusatzstoff, der unter Verwendung von Ethylenoxid sterilisiert worden ist, oder ein Lebensmittel, das einen unter Verwendung von Ethylenoxid sterilisierten Lebensmittelzusatzstoff enthält, oder
+c) in Verbindung mit Satz 1 des Anhangs der Verordnung (EU) Nr. 231/2012
 
-d) in Verbindung mit Satz 2 des Anhangs der Verordnung (EU) Nr. 231/2021 einen Lebensmittelzusatzstoff oder ein Gemisch
+aa) einen Lebensmittelzusatzstoff, der unter Verwendung von Ethylenoxid sterilisiert worden ist, oder
+
+bb) ein Lebensmittel, das einen unter Verwendung von Ethylenoxid sterilisierten Lebensmittelzusatzstoff enthält, oder
+
+d) in Verbindung mit Satz 2 des Anhangs der Verordnung (EU) Nr. 231/2012 einen Lebensmittelzusatzstoff oder ein Gemisch
+
+in Verkehr bringt.
 
 ### § 7 — Ordnungswidrigkeiten
 

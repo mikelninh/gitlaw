@@ -2,7 +2,7 @@
 
 **Abkürzung:** KiGAbV
 **Ausfertigungsdatum:** 2018-04-24
-**Stand:** Gem. § 6 Satz 2 dieser V tritt § 3 Abs. 5 am 25.5.2018 außer Kraft
+**Hinweis:** Gem. § 6 Satz 2 dieser V tritt § 3 Abs. 5 am 25.5.2018 außer Kraft
 
 ---
 
@@ -17,6 +17,8 @@ Diese Verordnung gilt für den automatisierten Abruf von Daten, die
 1. bei der Familienkasse der Bundesagentur für Arbeit gespeichert sind und
 
 2. den für eine Kindergeldzahlung maßgebenden Sachverhalt betreffen (Kindergelddaten),
+
+durch Bezügestellen des öffentlichen Dienstes (§ 40 Absatz 7 in Verbindung mit Absatz 6 des Bundesbesoldungsgesetzes).
 
 ### § 2 — Abrufberechtigung
 
@@ -51,6 +53,8 @@ Diese Verordnung gilt für den automatisierten Abruf von Daten, die
 1. Zeiträume, für die ein Kindergeldanspruch für das zu berücksichtigende Kind besteht oder bestand, oder
 
 2. Zeiträume, für die Kindergeld für das zu berücksichtigende Kind zurückgefordert wurde.
+
+Die Familienkasse der Bundesagentur für Arbeit stellt den ergänzten Datensatz zum Abruf bereit.
 
 (4) Die technischen Maßnahmen und organisatorischen Einrichtungen für den Datenabruf stellt jede am automatisierten Abrufverfahren beteiligte Stelle für ihren Bereich bereit.
 

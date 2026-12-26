@@ -1,9 +1,9 @@
-# Gesetz über die Sicherstellung von Leistungen auf dem Gebiet der
-gewerblichen Wirtschaft sowie des Geld- und Kapitalverkehrs
+# Gesetz über die Sicherstellung von Leistungen auf dem Gebiet der gewerblichen Wirtschaft sowie des Geld- und Kapitalverkehrs
 
 **Abkürzung:** WiSiG 1965
 **Ausfertigungsdatum:** 1965-08-24
-**Stand:** Neugefasst durch Bek. v. 3.10.1968 I 1069;
+**Stand:** zuletzt geändert durch Art. 262 V v. 31.8.2015 I 1474
+**Hinweis:** Neugefasst durch Bek. v. 3.10.1968 I 1069;
 
 ---
 
@@ -13,7 +13,11 @@ gewerblichen Wirtschaft sowie des Geld- und Kapitalverkehrs
 
 1. die Gewinnung und Herstellung von Waren der gewerblichen Wirtschaft,
 
-2. die Bearbeitung, die Verarbeitung, die Zuteilung, die Lieferung, den Bezug und die Verwendunga)von Waren der gewerblichen Wirtschaft, b)von Erzeugnissen der Ernährungs- und Landwirtschaft, die ausschließlich zur Herstellung von Waren der gewerblichen Wirtschaft dienen oder zu diesem Zweck von den nach dem Gesetz über die Sicherstellung der Versorgung mit Erzeugnissen der Ernährungs- und Landwirtschaft sowie der Forst- und Holzwirtschaft zuständigen Behörden freigegeben worden sind, von Waren der gewerblichen Wirtschaft, von Erzeugnissen der Ernährungs- und Landwirtschaft, die ausschließlich zur Herstellung von Waren der gewerblichen Wirtschaft dienen oder zu diesem Zweck von den nach dem Gesetz über die Sicherstellung der Versorgung mit Erzeugnissen der Ernährungs- und Landwirtschaft sowie der Forst- und Holzwirtschaft zuständigen Behörden freigegeben worden sind,
+2. die Bearbeitung, die Verarbeitung, die Zuteilung, die Lieferung, den Bezug und die Verwendung
+
+a) von Waren der gewerblichen Wirtschaft,
+
+b) von Erzeugnissen der Ernährungs- und Landwirtschaft, die ausschließlich zur Herstellung von Waren der gewerblichen Wirtschaft dienen oder zu diesem Zweck von den nach dem Gesetz über die Sicherstellung der Versorgung mit Erzeugnissen der Ernährungs- und Landwirtschaft sowie der Forst- und Holzwirtschaft zuständigen Behörden freigegeben worden sind,
 
 3. die Verarbeitung und die gewerbliche Verwendung von Erzeugnissen der Forst- und Holzwirtschaft sowie die Zuteilung und den Bezug solcher Erzeugnisse zum Zweck der Verarbeitung oder gewerblichen Verwendung,
 
@@ -26,6 +30,8 @@ gewerblichen Wirtschaft sowie des Geld- und Kapitalverkehrs
 7. die Herstellung, die Instandhaltung, die Abgabe, die Verbringung und die Verwendung von Produktionsmitteln der gewerblichen Wirtschaft,
 
 8. die Fertigung in Betrieben der gewerblichen Wirtschaft.
+
+Waren der gewerblichen Wirtschaft im Sinne des Satzes 1 sind auch Rohtabak, Tabakerzeugnisse, Kaffee sowie Kaffeemittel und Kaffee-Essenzen mit einem Gehalt an Kaffee oder Koffein.
 
 (2) Um die für Zwecke der Verteidigung, insbesondere zur Deckung des Bedarfs der Zivilbevölkerung und der Streitkräfte erforderliche Versorgung mit Geld und Kredit sicherzustellen, können durch Rechtsverordnung Vorschriften erlassen werden über
 
@@ -69,6 +75,8 @@ Durch Rechtsverordnungen können zu den in § 1 genannten Zwecken Buchführungs-
 
 2. auf die Landesregierungen, auch mit der Ermächtigung zur Weiterübertragung der Befugnis,
 
+übertragen; das Bundesministerium der Finanzen kann die Befugnis nach Satz 1 durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die Landesregierungen, auch mit der Ermächtigung zur Weiterübertragung der Befugnis, übertragen.
+
 ### § 6 — Zustimmungsbedürftigkeit der Rechtsverordnungen
 
 (1) Rechtsverordnungen der Bundesregierung, des Bundesministeriums für Wirtschaft und Energie und des Bundesministeriums der Finanzen nach § 1 bedürfen nicht der Zustimmung des Bundesrates, wenn ihre Geltung auf längstens sechs Monate befristet wird. Eine Verlängerung der Geltungsdauer ist nur mit Zustimmung des Bundesrates möglich.
@@ -92,6 +100,8 @@ Durch Rechtsverordnungen können zu den in § 1 genannten Zwecken Buchführungs-
 a) Landkreisen zugewiesenen Aufgaben ganz oder teilweise von kreisangehörigen Gemeinden,
 
 b) kreisangehörigen Gemeinden zugewiesenen Aufgaben von kommunalen Zusammenschlüssen oder Gemeindeverbänden
+
+wahrgenommen werden.
 
 (3) Absatz 1 Satz 1 gilt auch für die §§ 11 und 14 bis 16 dieses Gesetzes, soweit auf Grund dieser Vorschriften von den Behörden der Länder, Gemeinden oder Gemeindeverbände Maßnahmen für Zwecke des § 1 ergriffen werden sollen.
 
@@ -191,9 +201,17 @@ Wer vorsätzlich oder fahrlässig gegen eine Vorschrift einer auf Grund der §§
 
 Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-1. bei Zuwiderhandlungen gegen Verfügungen nach § 14 Abs. 1 bis 3,a)sofern sie von einer Bundesbehörde erlassen worden sind und der Geld- und Kapitalverkehr betroffen ist, das Bundesministerium der Finanzen, im übrigen das Bundesministerium für Wirtschaft und Energie,b)sofern sie von einer Landesbehörde erlassen worden sind, die zuständige oberste Landesbehörde oder die von der Landesregierung bestimmte Stelle; sofern sie von einer Bundesbehörde erlassen worden sind und der Geld- und Kapitalverkehr betroffen ist, das Bundesministerium der Finanzen, im übrigen das Bundesministerium für Wirtschaft und Energie, sofern sie von einer Landesbehörde erlassen worden sind, die zuständige oberste Landesbehörde oder die von der Landesregierung bestimmte Stelle;
+1. bei Zuwiderhandlungen gegen Verfügungen nach § 14 Abs. 1 bis 3,
 
-2. bei Zuwiderhandlungen gegen eine nach den §§ 1, 3 oder 4 erlassene Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene Verfügung,a)soweit Bundesbehörden zur Durchführung zuständig sind und der Geld- und Kapitalverkehr betroffen ist, das Bundesministerium der Finanzen, im übrigen das Bundesministerium für Wirtschaft und Energie oder die in der Rechtsverordnung bestimmte Behörde,b)soweit Landesbehörden zur Durchführung zuständig sind, die zuständige oberste Landesbehörde oder die in der Rechtsverordnung bestimmte Behörde. soweit Bundesbehörden zur Durchführung zuständig sind und der Geld- und Kapitalverkehr betroffen ist, das Bundesministerium der Finanzen, im übrigen das Bundesministerium für Wirtschaft und Energie oder die in der Rechtsverordnung bestimmte Behörde, soweit Landesbehörden zur Durchführung zuständig sind, die zuständige oberste Landesbehörde oder die in der Rechtsverordnung bestimmte Behörde.
+a) sofern sie von einer Bundesbehörde erlassen worden sind und der Geld- und Kapitalverkehr betroffen ist, das Bundesministerium der Finanzen, im übrigen das Bundesministerium für Wirtschaft und Energie,
+
+b) sofern sie von einer Landesbehörde erlassen worden sind, die zuständige oberste Landesbehörde oder die von der Landesregierung bestimmte Stelle;
+
+2. bei Zuwiderhandlungen gegen eine nach den §§ 1, 3 oder 4 erlassene Rechtsverordnung oder gegen eine auf Grund einer solchen Rechtsverordnung ergangene Verfügung,
+
+a) soweit Bundesbehörden zur Durchführung zuständig sind und der Geld- und Kapitalverkehr betroffen ist, das Bundesministerium der Finanzen, im übrigen das Bundesministerium für Wirtschaft und Energie oder die in der Rechtsverordnung bestimmte Behörde,
+
+b) soweit Landesbehörden zur Durchführung zuständig sind, die zuständige oberste Landesbehörde oder die in der Rechtsverordnung bestimmte Behörde.
 
 ### § 22
 

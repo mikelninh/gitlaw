@@ -3,6 +3,7 @@
 **Abkürzung:** AntarktUmwSchProtAG
 **Ausfertigungsdatum:** 1994-09-22
 **Stand:** Zuletzt geändert durch Art. 16 G v. 10.8.2021 I 3436
+**Hinweis:** § 5 Abs. 7 und § 6 Abs. 5 dieses G sind gem. § 42 Abs. 1 Satz 1 am 1.10.1994 in Kraft getreten*. Im übrigen ist das G gem. § 42 Abs. 1 Satz 2 iVm Bek. v. 10.2.1998 II 299 mWv 14.1.1998 in Kraft getreten*.
 
 ---
 
@@ -14,15 +15,25 @@ Ziele dieses Gesetzes sind der umfassende Schutz der antarktischen Umwelt und de
 
 (1) Im Sinne dieses Gesetzes sind:
 
-1. Antarktis: Gebiet südlich von 60 Grad südlicher Breite;
+1. Antarktis:
 
-2. Tätigkeit: Expeditionen, Reisen, Versorgungsfahrten und -flüge, Inspektionen und sonstige Unternehmungen in die oder in der Antarktis sowie der Bau, Umbau, Abbau oder Betrieb wissenschaftlicher Stationen und sonstiger Anlagen und Einrichtungen, die in der Bundesrepublik Deutschland organisiert werden oder von ihrem Hoheitsgebiet ausgehen. Der Begriff der Tätigkeit schließt jede Veränderung einer Tätigkeit ein;
+Gebiet südlich von 60 Grad südlicher Breite;
 
-3. Umwelterheblichkeitsprüfung: die vorläufige Bewertung der Umweltauswirkungen nach Artikel 2 der Anlage I des Umweltschutzprotokolls zum Antarktis-Vertrag;
+2. Tätigkeit:
 
-4. Umweltverträglichkeitsprüfung: die umfassende Bewertung der Umweltauswirkungen nach Artikel 3 der Anlage I des Umweltschutzprotokolls zum Antarktis-Vertrag;
+Expeditionen, Reisen, Versorgungsfahrten und -flüge, Inspektionen und sonstige Unternehmungen in die oder in der Antarktis sowie der Bau, Umbau, Abbau oder Betrieb wissenschaftlicher Stationen und sonstiger Anlagen und Einrichtungen, die in der Bundesrepublik Deutschland organisiert werden oder von ihrem Hoheitsgebiet ausgehen. Der Begriff der Tätigkeit schließt jede Veränderung einer Tätigkeit ein;
 
-5. Abfälle: bewegliche Sachen, auch flüssige und gasförmige, derer sich der Besitzer entledigen will, oder deren geordnete Entsorgung zur Wahrung des Wohles der Allgemeinheit, insbesondere des Schutzes der Umwelt geboten ist, oder radioaktive Reststoffe sowie ausgebaute oder abgebaute radioaktive Anlagenteile, die nach § 9a Abs. 1 Nr. 2 des Atomgesetzes geordnet zu beseitigen sind.
+3. Umwelterheblichkeitsprüfung:
+
+die vorläufige Bewertung der Umweltauswirkungen nach Artikel 2 der Anlage I des Umweltschutzprotokolls zum Antarktis-Vertrag;
+
+4. Umweltverträglichkeitsprüfung:
+
+die umfassende Bewertung der Umweltauswirkungen nach Artikel 3 der Anlage I des Umweltschutzprotokolls zum Antarktis-Vertrag;
+
+5. Abfälle:
+
+bewegliche Sachen, auch flüssige und gasförmige, derer sich der Besitzer entledigen will, oder deren geordnete Entsorgung zur Wahrung des Wohles der Allgemeinheit, insbesondere des Schutzes der Umwelt geboten ist, oder radioaktive Reststoffe sowie ausgebaute oder abgebaute radioaktive Anlagenteile, die nach § 9a Abs. 1 Nr. 2 des Atomgesetzes geordnet zu beseitigen sind.
 
 (2) Die in den §§ 17, 18, 20 bis 24, 26, 29, 32 und 34 und in Rechtsverordnungen nach § 5 Abs. 7 genannten Gebote und Verbote gelten für Teilnehmer einer Tätigkeit nach Absatz 1 Nr. 2 und für natürliche Personen mit Wohnsitz oder gewöhnlichem Aufenthalt im Gebiet der Bundesrepublik Deutschland.
 
@@ -37,6 +48,8 @@ Ziele dieses Gesetzes sind der umfassende Schutz der antarktischen Umwelt und de
 3. juristischen Personen oder sonstigen Personenvereinigungen mit Sitz im Gebiet der Bundesrepublik Deutschland,
 
 4. ausländischen juristischen Personen oder sonstigen Personenvereinigungen
+
+durchgeführt wird, bedarf einer Genehmigung. Die Genehmigung ist beim Umweltbundesamt schriftlich oder elektronisch zu beantragen. Ausländische juristische Personen müssen eine Person im Sinne der Nummern 1 bis 3 benennen, die als Antragsteller im Sinne dieses Gesetzes gilt. Für eine Gruppe von Personen, die gemeinsam eine Tätigkeit durchführen wollen, kann dem Antragsteller als Bevollmächtigtem nach den §§ 14 bis 21 des Verwaltungsverfahrensgesetzes eine alle Teilnehmer erfassende Genehmigung erteilt werden. Für gleichartige Tätigkeiten, die regelmäßig in der Antarktis durchgeführt werden, kann eine Genehmigung für einen bestimmten Zeitraum, höchstens aber für ein Jahr erteilt werden.
 
 (2) Keiner Genehmigung nach Absatz 1 bedürfen:
 
@@ -66,6 +79,8 @@ Ziele dieses Gesetzes sind der umfassende Schutz der antarktischen Umwelt und de
 
 7. sonstigen erheblichen Beeinträchtigungen der Umwelt und der abhängigen und verbundenen Ökosysteme
 
+besorgen läßt.
+
 (5) Umfaßt die beabsichtigte Tätigkeit Handlungen, die nach § 17 Abs. 1, § 18 Abs. 2 und 4 oder § 29 Abs. 2 und 3 verboten sind, darf die Genehmigung nur erteilt werden, wenn die in § 17 Abs. 2, 3 und 4, § 18 Abs. 5 oder § 30 Abs. 1 und 2 genannten Voraussetzungen erfüllt sind. In diesem Fall gilt die nach § 3 erteilte Genehmigung auch als Genehmigung nach den §§ 17, 18 und 29.
 
 (6) Für Abfälle, die nach § 21 Abs. 4 in die Bundesrepublik Deutschland verbracht werden, hat der Antragsteller einen Nachweis über die vorgesehene Entsorgung nach den §§ 8 und 12 der Abfall- und Reststoffüberwachungsverordnung vom 3. April 1990 (BGBl. I S. 648) oder nach § 9a des Atomgesetzes vom 23. Dezember 1959 in der Fassung der Bekanntmachung vom 25. Juli 1985 (BGBl. I S. 1565) zu führen.
@@ -88,6 +103,8 @@ Ziele dieses Gesetzes sind der umfassende Schutz der antarktischen Umwelt und de
 
 3. mehr als nur geringfügige oder vorübergehende Auswirkungen
 
+auf die in § 3 Abs. 4 genannten Schutzgüter besorgen läßt. Das Umweltbundesamt teilt dem Antragsteller seine Beurteilung mit und unterrichtet ihn über den weiteren Verfahrensablauf.
+
 (4) Im Falle des Absatzes 3 Nr. 1 erteilt das Umweltbundesamt die Genehmigung ohne die Durchführung einer Umwelterheblichkeits- und Umweltverträglichkeitsprüfung innerhalb von sechs Wochen.
 
 (5) Im Falle des Absatzes 3 Nr. 2 oder 3 unterrichtet das Umweltbundesamt den Antragsteller über die Erforderlichkeit einer Umwelterheblichkeitsprüfung gemäß § 7 oder einer Umweltverträglichkeitsprüfung gemäß § 8. Das Umweltbundesamt soll mit dem Antragsteller den Gegenstand, Umfang und Methoden der Umweltverträglichkeitsprüfung sowie sonstige für die Durchführung der Umweltverträglichkeitsprüfung erhebliche Fragen erörtern. Hierzu können andere Behörden, Sachverständige und Dritte hinzugezogen werden. Das Umweltbundesamt soll den Antragsteller über den voraussichtlichen Untersuchungsrahmen einer Umweltverträglichkeitsprüfung sowie über Art und Umfang der voraussichtlich beizubringenden Unterlagen unterrichten. Verfügt das Umweltbundesamt über Informationen, die für die Beibringung der Unterlagen zweckdienlich sind, soll es diese Informationen dem Antragsteller zur Verfügung stellen.
@@ -107,6 +124,8 @@ Ziele dieses Gesetzes sind der umfassende Schutz der antarktischen Umwelt und de
 2. das Seemannsgesetz,
 
 3. das Gesetz über die Beförderung gefährlicher Güter,
+
+sowie die aufgrund dieser Gesetze erlassenen Rechtsverordnungen.
 
 (5) Der Antragsteller hat sicherzustellen, daß im Rahmen einer Tätigkeit im Sinne des § 2 Abs. 1 Nr. 2 Aufzeichnungen über alle beim Schiffsbetrieb anfallenden Abfälle und Abwässer einschließlich aller Einbringungen und Einleitungen in die Meeresumwelt geführt werden, soweit diese Aufzeichnungen nicht bereits im Rahmen der Anwendung des Internationalen Übereinkommens von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe und des Protokolls von 1978 zu diesem Übereinkommen geführt werden. Die Aufzeichnungen sind dem Bundesamt für Seeschiffahrt und Hydrographie auf Verlangen vorzulegen.
 
@@ -196,15 +215,13 @@ Ziele dieses Gesetzes sind der umfassende Schutz der antarktischen Umwelt und de
 
 (3) Nach Ablauf der Auslegungsfrist sind die rechtzeitig erhobenen Einwendungen zu dem Genehmigungsantrag mit dem Antragsteller und den Einwendern zu erörtern.
 
-### § 10 — Unterrichtung der Parteien des Umweltschutzprotokolls
-zum Antarktis-Vertrag und des Ausschusses für Umweltschutz
+### § 10 — Unterrichtung der Parteien des Umweltschutzprotokolls zum Antarktis-Vertrag und des Ausschusses für Umweltschutz
 
 (1) Die Untersuchung nach § 8 Abs. 3 wird jeder Vertragspartei des Umweltschutzprotokolls zum Antarktis-Vertrag übermittelt. Bei der Übermittlung ist darauf hinzuweisen, daß etwaige Stellungnahmen innerhalb einer Frist von neunzig Tagen abzugeben sind.
 
 (2) Die Untersuchung nach § 8 Abs. 3 wird dem Ausschuß für Umweltschutz im Sinne des Artikels 11 des Umweltschutzprotokolls zum Antarktis-Vertrag übermittelt.
 
-### § 11 — Beratung durch eine Konsultativtagung der Vertragsparteien
-des Antarktis-Vertrages
+### § 11 — Beratung durch eine Konsultativtagung der Vertragsparteien des Antarktis-Vertrages
 
 (1) Über den Antrag auf Genehmigung einer Tätigkeit, die gemäß § 8 einer Umweltverträglichkeitsprüfung bedarf, darf erst entschieden werden, wenn eine Konsultativtagung der Vertragsparteien des Antarktis-Vertrages ausreichend Gelegenheit hatte, die Unterlagen nach § 8 Abs. 3 zu prüfen. Ausreichende Gelegenheit zur Prüfung besteht nur, wenn die Untersuchung nach § 8 Abs. 3 dem Ausschuß für Umweltschutz mindestens einhundertundzwanzig Tage vor Beginn der Konsultativtagung zuging. Das Umweltbundesamt hat vor der Entscheidung die Stellungnahme der Konsultativtagung abzuwarten und diese bei ihrer Entscheidung zu berücksichtigen.
 
@@ -246,6 +263,8 @@ des Antarktis-Vertrages
 
 3. erhebliche Informationen aufgrund der Überprüfung nach § 14
 
+zu übermitteln.
+
 (2) Das Umweltbundesamt hat die in Absatz 1 genannten Angaben zur allgemeinen Einsicht bereitzuhalten.
 
 ### § 16 — Umweltverträglichkeitsprüfungen anderer Vertragsparteien
@@ -262,7 +281,19 @@ des Antarktis-Vertrages
 
 1. Säugetiere oder Vögel zu töten, zu verletzen, zu fangen oder zu berühren oder heimische Pflanzen in solchen Mengen zu entfernen oder zu beschädigen, daß Verbreitung oder Dichte dieser Pflanzen erheblich beeinträchtigt wird;
 
-2. auf die in der Antarktis heimische Tier- oder Pflanzenwelt schädlich einzuwirken; als schädliches Einwirken gilt:a)das Fliegen oder Landen von Hubschraubern oder sonstigen Luftfahrzeugen in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden; b)die Benutzung von Land- und Wasserfahrzeugen, einschließlich von Hovercraft-Schiffen und kleinen Booten in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden; c)die Verwendung von Sprengstoffen oder Schußwaffen in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden; d)das absichtliche Beunruhigen brütender Vögel, Vögel in der Mauser oder Vogel- oder Robbenansammlungen durch Menschen zu Fuß; e)das erhebliche Schädigen von Ansammlungen von Landpflanzen durch das Landen von Luftfahrzeugen, das Fahren von Fahrzeugen, durch Niedertreten oder auf andere Weise; f)eine sonstige Handlung, die zu einer erheblichen nachteiligen Veränderung des Lebensraums von Arten oder Populationen von Säugetieren, Vögeln, Pflanzen oder Wirbellosen führt. das Fliegen oder Landen von Hubschraubern oder sonstigen Luftfahrzeugen in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden; die Benutzung von Land- und Wasserfahrzeugen, einschließlich von Hovercraft-Schiffen und kleinen Booten in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden; die Verwendung von Sprengstoffen oder Schußwaffen in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden; das absichtliche Beunruhigen brütender Vögel, Vögel in der Mauser oder Vogel- oder Robbenansammlungen durch Menschen zu Fuß; das erhebliche Schädigen von Ansammlungen von Landpflanzen durch das Landen von Luftfahrzeugen, das Fahren von Fahrzeugen, durch Niedertreten oder auf andere Weise; eine sonstige Handlung, die zu einer erheblichen nachteiligen Veränderung des Lebensraums von Arten oder Populationen von Säugetieren, Vögeln, Pflanzen oder Wirbellosen führt.
+2. auf die in der Antarktis heimische Tier- oder Pflanzenwelt schädlich einzuwirken; als schädliches Einwirken gilt:
+
+a) das Fliegen oder Landen von Hubschraubern oder sonstigen Luftfahrzeugen in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden;
+
+b) die Benutzung von Land- und Wasserfahrzeugen, einschließlich von Hovercraft-Schiffen und kleinen Booten in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden;
+
+c) die Verwendung von Sprengstoffen oder Schußwaffen in einer Weise, daß Vogel- oder Robbenansammlungen beunruhigt werden;
+
+d) das absichtliche Beunruhigen brütender Vögel, Vögel in der Mauser oder Vogel- oder Robbenansammlungen durch Menschen zu Fuß;
+
+e) das erhebliche Schädigen von Ansammlungen von Landpflanzen durch das Landen von Luftfahrzeugen, das Fahren von Fahrzeugen, durch Niedertreten oder auf andere Weise;
+
+f) eine sonstige Handlung, die zu einer erheblichen nachteiligen Veränderung des Lebensraums von Arten oder Populationen von Säugetieren, Vögeln, Pflanzen oder Wirbellosen führt.
 
 (2) Das Umweltbundesamt kann im Einzelfall im Einvernehmen mit dem Bundesamt für Naturschutz im Rahmen des § 3 Abs. 1 Ausnahmen von den Verboten des Absatzes 1 genehmigen. Eine Genehmigung darf nur erteilt werden
 
@@ -408,6 +439,8 @@ Alle aus der Antarktis zu entfernenden oder anderweitig zu entsorgenden Abfälle
 
 4. sonstige laufende und geplante Maßnahmen mit dem Ziel, die Umweltauswirkungen von Abfällen und Abfallentsorgung auf ein Mindestmaß zu beschränken.
 
+Für kleine Boote, die beim Betrieb einer festen Station oder eines Schiffes benutzt werden, sind keine gesonderten Angaben nach Satz 2 Nr. 1 bis 4 erforderlich.
+
 (3) Bei der Erstellung der Pläne sind bestehende Pläne über Abfallverringerung und -entsorgung für Schiffe und Stationen zu berücksichtigen.
 
 (4) Das Umweltbundesamt erstellt, soweit möglich, ein Verzeichnis der Orte früherer Tätigkeiten, das unter anderem Durchquerungswege, Brennstoffdepots, Feldbasen, Luftfahrzeugtrümmer und ähnliches angibt.
@@ -425,6 +458,8 @@ Alle aus der Antarktis zu entfernenden oder anderweitig zu entsorgenden Abfälle
 2. besonders verwaltete Gebiete im Sinne des Artikels 4 der Anlage V des Umweltschutzprotokolls zum Antarktis-Vertrag,
 
 3. historische Stätten und Denkmäler im Sinne des Artikels 8 der Anlage V des Umweltschutzprotokolls zum Antarktis-Vertrag
+
+zu benennen.
 
 (2) Wer die in Rechtsverordnungen nach Absatz 1 Nr. 1 genannten Gebiete betritt, befährt oder überfliegt, bedarf der Genehmigung.
 

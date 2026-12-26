@@ -2,11 +2,86 @@
 
 **Abkürzung:** AktG
 **Ausfertigungsdatum:** 1965-09-06
-**Stand:** Zuletzt geändert durch Art. 23 G v. 4.2.2026 I Nr. 33
+**Stand:** Zuletzt geändert durch Art. 4 G v. 30.11.2026 I Nr. 361
 
 ---
 
 ### Inhaltsübersicht
+
+| Erstes Buch |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Aktiengesellschaft (§§ 1 - 277) |  |  |  |  |  |
+|  | Erster Teil | Allgemeine Vorschriften | §§ 1 - 22 |  |  |
+|  | Zweiter Teil | Gründung der Gesellschaft | §§ 23 - 53 |  |  |
+|  | Dritter Teil | Rechtsverhältnisse der Gesellschaft und der Gesellschafter | §§ 53a - 75 |  |  |
+|  | Vierter Teil | Verfassung der Aktiengesellschaft | §§ 76 - 149 |  |  |
+|  | 1. | Abschnitt | Vorstand | §§ 76 - 94 |  |
+|  | 2. | Abschnitt | Aufsichtsrat | §§ 95 - 116 |  |
+|  | 3. | Abschnitt | Benutzung des Einflusses auf die Gesellschaft | § 117 |  |
+|  | 4. | Abschnitt | Hauptversammlung | §§ 118 - 149 |  |
+|  |  | 1. | Unterabschnitt | Rechte der Hauptversammlung | §§ 118 - 120a |
+|  |  | 2. | Unterabschnitt | Einberufung der Hauptversammlung | §§ 121 - 128 |
+|  |  | 3. | Unterabschnitt | Verhandlungsniederschrift. Auskunftsrecht | §§ 129 – 132 |
+|  |  | 4. | Unterabschnitt | Stimmrecht | §§ 133 - 137 |
+|  |  | 5. | Unterabschnitt | Sonderbeschluß | § 138 |
+|  |  | 6. | Unterabschnitt | Vorzugsaktien ohne Stimmrecht | §§ 139 - 141 |
+|  |  | 7. | Unterabschnitt | Sonderprüfung. Geltendmachung von Ersatzansprüchen | §§ 142 - 149 |
+|  | Fünfter Teil | Rechnungslegung. Gewinnverwendung | §§ 150 - 178 |  |  |
+|  | 1. | Abschnitt | Jahresabschluss und Lagebericht; Entsprechenserklärung und Vergütungsbericht | §§ 150 - 162 |  |
+|  | 2. | Abschnitt | Prüfung des Jahresabschlusses | §§ 163 - 171 |  |
+|  |  | 1. | Unterabschnitt | (weggefallen) | §§ 163 - 169 |
+|  |  | 2. | Unterabschnitt | Prüfung durch den Aufsichtsrat | §§ 170 - 171 |
+|  | 3. | Abschnitt | Feststellung des Jahresabschlusses. Gewinnverwendung | §§ 172 - 176 |  |
+|  |  | 1. | Unterabschnitt | Feststellung des Jahresabschlusses | §§ 172 - 173 |
+|  |  | 2. | Unterabschnitt | Gewinnverwendung | § 174 |
+|  |  | 3. | Unterabschnitt | Ordentliche Hauptversammlung | §§ 175 - 176 |
+|  | 4. | Abschnitt | Bekanntmachung des Jahresabschlusses . | §§ 177 - 178 |  |
+|  | Sechster Teil | Satzungsänderung. Maßnahmen der Kapitalbeschaffung und Kapitalherabsetzung | §§ 179 - 240 |  |  |
+|  | 1. | Abschnitt | Satzungsänderung | §§ 179 - 181 |  |
+|  | 2. | Abschnitt | Maßnahmen der Kapitalbeschaffung | §§ 182 - 221 |  |
+|  |  | 1. | Unterabschnitt | Kapitalerhöhung gegen Einlagen | §§ 182 - 191 |
+|  |  | 2. | Unterabschnitt | Bedingte Kapitalerhöhung | §§ 192 - 201 |
+|  |  | 3. | Unterabschnitt | Genehmigtes Kapital | §§ 202 - 206 |
+|  |  | 4. | Unterabschnitt | Kapitalerhöhung aus Gesellschaftsmitteln | §§ 207 - 220 |
+|  |  | 5. | Unterabschnitt | Wandelschuldverschreibungen. Gewinnschuldverschreibungen | § 221 |
+|  | 3. | Abschnitt | Maßnahmen der Kapitalherabsetzung | §§ 222 - 240 |  |
+|  |  | 1. | Unterabschnitt | Ordentliche Kapitalherabsetzung | §§ 222 - 228 |
+|  |  | 2. | Unterabschnitt | Vereinfachte Kapitalherabsetzung | §§ 229 - 236 |
+|  |  | 3. | Unterabschnitt | Kapitalherabsetzung durch Einziehung von Aktien | §§ 237 - 239 |
+|  |  | 4. | Unterabschnitt | Ausweis der Kapitalherabsetzung | § 240 |
+|  | Siebenter Teil | Nichtigkeit von Hauptversammlungsbeschlüssen und des festgestellten Jahresabschlusses. Sonderprüfung wegen unzulässiger Unterbewertung | §§ 241 - 261 |  |  |
+|  | 1. | Abschnitt | Nichtigkeit von Hauptversammlungsbeschlüssen | §§ 241 - 255 |  |
+|  |  | 1. | Unterabschnitt | Allgemeines | §§ 241 - 249 |
+|  |  | 2. | Unterabschnitt | Nichtigkeit bestimmter Hauptversammlungsbeschlüsse | §§ 250 – 255b |
+|  | 2. | Abschnitt | Nichtigkeit des festgestellten Jahresabschlusses | §§ 256 - 257 |  |
+|  | 3. | Abschnitt | Sonderprüfung wegen unzulässiger Unterbewertung | §§ 258 - 261a |  |
+|  | Achter Teil | Auflösung und Nichtigerklärung der Gesellschaft | §§ 262 – 277 |  |  |
+|  | 1. | Abschnitt | Auflösung | §§ 262 - 274 |  |
+|  |  | 1. | Unterabschnitt | Auflösungsgründe und Anmeldung | §§ 262 - 263 |
+|  |  | 2. | Unterabschnitt | Abwicklung | §§ 264 - 274 |
+|  | 2. | Abschnitt | Nichtigerklärung der Gesellschaft | §§ 275 - 277 |  |
+| Zweites Buch |  |  |  |  |  |
+| Kommanditgesellschaft auf Aktien (§§ 278 - 290) |  |  |  |  |  |
+| Drittes Buch |  |  |  |  |  |
+| Verbundene Unternehmen (§§ 291 - 338) |  |  |  |  |  |
+|  | Erster Teil | Unternehmensverträge | §§ 291 - 307 |  |  |
+|  | 1. | Abschnitt | Arten von Unternehmensverträgen | §§ 291 - 292 |  |
+|  | 2. | Abschnitt | Abschluß, Änderung und Beendigung von Unternehmensverträgen | §§ 293 - 299 |  |
+|  | 3. | Abschnitt | Sicherung der Gesellschaft und der Gläubiger | §§ 300 - 303 |  |
+|  | 4. | Abschnitt | Sicherung der außenstehenden Aktionäre bei Beherrschungsund Gewinnabführungsverträgen | §§ 304 - 307 |  |
+|  | Zweiter Teil | Leitungsmacht und Verantwortlichkeit bei Abhängigkeit von Unternehmen | §§ 308 - 318 |  |  |
+|  | 1. | Abschnitt | Leitungsmacht und Verantwortlichkeit bei Bestehen eines Beherrschungsvertrags | §§ 308 - 310 |  |
+|  | 2. | Abschnitt | Verantwortlichkeit bei Fehlen eines Beherrschungsvertrags | §§ 311 - 318 |  |
+|  | Dritter Teil | Eingegliederte Gesellschaften | §§ 319 - 327 |  |  |
+|  | Vierter Teil | Ausschluss von Minderheitsaktionären | §§ 327a - 327f |  |  |
+|  | Fünfter Teil | Wechselseitig beteiligte Unternehmen | § 328 |  |  |
+|  | Sechster Teil | Rechnungslegung im Konzern | § 337 |  |  |
+|  | Früheres Viertes Buch | (weggefallen) | §§ 339 - 393 |  |  |
+| Viertes Buch |  |  |  |  |  |
+| Sonder-, Straf- und Schlußvorschriften (§§ 393a - 410) |  |  |  |  |  |
+|  | Erster Teil | Sondervorschriften bei Beteiligung von Gebietskörperschaften | §§ 393a - 395 |  |  |
+|  | Zweiter Teil | Gerichtliche Auflösung | §§ 396 - 398 |  |  |
+|  | Dritter Teil | Straf- und Bußgeldvorschriften. Schlußvorschriften | §§ 399 - 410 |  |  |
 
 ### Eingangsformel
 
@@ -74,9 +149,17 @@ Der Mindestnennbetrag des Grundkapitals ist fünfzigtausend Euro.
 
 1. die Gesellschaft börsennotiert ist oder
 
-2. der Anspruch auf Einzelverbriefung ausgeschlossen ist und die Sammelurkunde bei einer der folgenden Stellen hinterlegt wird: a)einer Wertpapiersammelbank im Sinne des § 1 Absatz 3 Satz 1 des Depotgesetzes,b)einem zugelassenen Zentralverwahrer oder einem anerkannten Drittland-Zentralverwahrer gemäß der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1) oderc)einem sonstigen ausländischen Verwahrer, der die Voraussetzungen des § 5 Absatz 4 Satz 1 des Depotgesetzes erfüllt, oder einer Wertpapiersammelbank im Sinne des § 1 Absatz 3 Satz 1 des Depotgesetzes, einem zugelassenen Zentralverwahrer oder einem anerkannten Drittland-Zentralverwahrer gemäß der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1) oder einem sonstigen ausländischen Verwahrer, der die Voraussetzungen des § 5 Absatz 4 Satz 1 des Depotgesetzes erfüllt, oder
+2. der Anspruch auf Einzelverbriefung ausgeschlossen ist und die Sammelurkunde bei einer der folgenden Stellen hinterlegt wird:
+
+a) einer Wertpapiersammelbank im Sinne des § 1 Absatz 3 Satz 1 des Depotgesetzes,
+
+b) einem zugelassenen Zentralverwahrer oder einem anerkannten Drittland-Zentralverwahrer gemäß der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1) oder
+
+c) einem sonstigen ausländischen Verwahrer, der die Voraussetzungen des § 5 Absatz 4 Satz 1 des Depotgesetzes erfüllt, oder
 
 3. die Verbriefung ausgeschlossen ist und die Aktie in einem zentralen Wertpapierregister gemäß § 12 des Gesetzes über elektronische Wertpapiere eingetragen wird.
+
+Solange im Fall des Satzes 2 Nummer 2 die Sammelurkunde nicht hinterlegt ist, ist § 67 entsprechend anzuwenden.
 
 (2) Die Aktien müssen auf Namen lauten, wenn sie vor der vollen Leistung des Ausgabebetrags ausgegeben werden. Der Betrag der Teilleistungen ist in der Aktie anzugeben.
 
@@ -108,8 +191,7 @@ Gericht im Sinne dieses Gesetzes ist, wenn nichts anderes bestimmt ist, das Geri
 
 Verbundene Unternehmen sind rechtlich selbständige Unternehmen, die im Verhältnis zueinander in Mehrheitsbesitz stehende Unternehmen und mit Mehrheit beteiligte Unternehmen (§ 16), abhängige und herrschende Unternehmen (§ 17), Konzernunternehmen (§ 18), wechselseitig beteiligte Unternehmen (§ 19) oder Vertragsteile eines Unternehmensvertrags (§§ 291, 292) sind.
 
-### § 16 — In Mehrheitsbesitz stehende Unternehmen und mit Mehrheit
-beteiligte Unternehmen
+### § 16 — In Mehrheitsbesitz stehende Unternehmen und mit Mehrheit beteiligte Unternehmen
 
 (1) Gehört die Mehrheit der Anteile eines rechtlich selbständigen Unternehmens einem anderen Unternehmen oder steht einem anderen Unternehmen die Mehrheit der Stimmrechte zu (Mehrheitsbeteiligung), so ist das Unternehmen ein in Mehrheitsbesitz stehendes Unternehmen, das andere Unternehmen ein an ihm mit Mehrheit beteiligtes Unternehmen.
 
@@ -251,8 +333,7 @@ Die Aktionäre, die die Satzung festgestellt haben, sind die Gründer der Gesell
 
 Mit der Übernahme aller Aktien durch die Gründer ist die Gesellschaft errichtet.
 
-### § 30 — Bestellung des Aufsichtsrats, des Vorstands und des
-Abschlußprüfers
+### § 30 — Bestellung des Aufsichtsrats, des Vorstands und des Abschlußprüfers
 
 (1) Die Gründer haben den ersten Aufsichtsrat der Gesellschaft und den Abschlußprüfer für das erste Voll- oder Rumpfgeschäftsjahr zu bestellen. Die Bestellung bedarf notarieller Beurkundung.
 
@@ -422,8 +503,7 @@ Abschlußprüfers
 
 -
 
-### § 41 — Handeln im Namen der Gesellschaft vor der Eintragung.
-Verbotene Aktienausgabe
+### § 41 — Handeln im Namen der Gesellschaft vor der Eintragung. Verbotene Aktienausgabe
 
 (1) Vor der Eintragung in das Handelsregister besteht die Aktiengesellschaft als solche nicht. Wer vor der Eintragung der Gesellschaft in ihrem Namen handelt, haftet persönlich; handeln mehrere, so haften sie als Gesamtschuldner.
 
@@ -511,8 +591,7 @@ Ersatzansprüche der Gesellschaft nach den §§ 46 bis 48 verjähren in fünf Ja
 
 Für die Nachgründung gelten die §§ 46, 47, 49 bis 51 über die Ersatzansprüche der Gesellschaft sinngemäß. An die Stelle der Gründer treten die Mitglieder des Vorstands und des Aufsichtsrats. Sie haben die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden. Soweit Fristen mit der Eintragung der Gesellschaft in das Handelsregister beginnen, tritt an deren Stelle die Eintragung des Vertrags über die Nachgründung.
 
-## Dritter Teil: Rechtsverhältnisse der
-Gesellschaft und der Gesellschafter
+## Dritter Teil: Rechtsverhältnisse der Gesellschaft und der Gesellschafter
 
 ### § 53a — Gleichbehandlung der Aktionäre
 
@@ -534,9 +613,7 @@ Aktionäre sind unter gleichen Voraussetzungen gleich zu behandeln.
 
 (2) Die Satzung kann Vertragsstrafen für den Fall festsetzen, daß die Verpflichtung nicht oder nicht gehörig erfüllt wird.
 
-### § 56 — Keine Zeichnung eigener Aktien. Aktienübernahme für Rechnung
-der Gesellschaft oder durch ein abhängiges oder in Mehrheitsbesitz
-stehendes Unternehmen
+### § 56 — Keine Zeichnung eigener Aktien. Aktienübernahme für Rechnung der Gesellschaft oder durch ein abhängiges oder in Mehrheitsbesitz stehendes Unternehmen
 
 (1) Die Gesellschaft darf keine eigenen Aktien zeichnen.
 
@@ -656,6 +733,8 @@ Für wiederkehrende Leistungen, zu denen Aktionäre nach der Satzung neben den E
 
 2. im Übrigen an die Intermediäre, die Aktien der Gesellschaft verwahren.
 
+Für Informationen zur Einberufung der Hauptversammlung gilt § 125.
+
 (2) Die Informationen können durch beauftragte Dritte übermittelt werden. Die Informationen sind den Intermediären elektronisch zu übermitteln. Format, Inhalt und Frist der Informationsübermittlung nach Absatz 1 richten sich nach der Durchführungsverordnung (EU) 2018/1212 der Kommission vom 3. September 2018 zur Festlegung von Mindestanforderungen zur Umsetzung der Bestimmungen der Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates in Bezug auf die Identifizierung der Aktionäre, die Informationsübermittlung und die Erleichterung der Ausübung der Aktionärsrechte (ABl. L 223 vom 4.9.2018, S. 1) in der jeweils geltenden Fassung. Die Übermittlung der Informationen kann gemäß den Anforderungen nach Artikel 8 Absatz 4 in Verbindung mit Tabelle 8 der Durchführungsverordnung (EU) 2018/1212 beschränkt werden.
 
 (3) Ein Intermediär in der Kette hat Informationen nach Absatz 1 Satz 1, die er von einem anderen Intermediär oder der Gesellschaft erhält, innerhalb der Fristen nach Artikel 9 Absatz 2 Unterabsatz 2 oder 3 und Absatz 7 der Durchführungsverordnung (EU) 2018/1212 dem nächsten Intermediär weiterzuleiten, es sei denn, ihm ist bekannt, dass der nächste Intermediär sie von anderer Seite erhält. Dies gilt auch für Informationen einer börsennotierten Gesellschaft mit Sitz in einem anderen Mitgliedstaat der Europäischen Union. Absatz 2 Satz 1 gilt entsprechend.
@@ -710,6 +789,8 @@ Für wiederkehrende Leistungen, zu denen Aktionäre nach der Satzung neben den E
 
 2. bei der Gesellschaft, die Namensaktien ausgegeben hat, die Kosten für die notwendigen Aufwendungen der Intermediäre für die Übermittlung und Weiterleitung von Informationen vom im Aktienregister eingetragenen Intermediär an den Aktionär nach § 125 Absatz 2 und 5 in Verbindung mit den §§ 67a und 67b.
 
+Die Intermediäre legen die Entgelte für die Aufwendungen für jede Dienstleistung, die nach den §§ 67a bis 67e, § 118 Absatz 1 Satz 3 bis 5 sowie Absatz 2 Satz 2, § 118a Absatz 1 Satz 4, § 125 Absatz 1 Satz 1, Absatz 2 und 5 und § 129 Absatz 5 erbracht wird, offen. Die Offenlegung erfolgt getrennt gegenüber der Gesellschaft und denjenigen Aktionären, für die sie die Dienstleistung erbringen. Unterschiede zwischen den Entgelten für die Ausübung von Rechten im Inland und in grenzüberschreitenden Fällen sind nur zulässig, wenn sie gerechtfertigt sind und den Unterschieden bei den tatsächlichen Kosten, die für die Erbringung der Dienstleistungen entstanden sind, entsprechen.
+
 (2) Unbeschadet sonstiger Regelungen nach diesem Gesetz sind für die Pflichten nach den §§ 67a bis 67e, 125 Absatz 1 Satz 1, Absatz 2 und 5 sowie für die Bestätigungen nach § 118 Absatz 1 Satz 3 bis 5 sowie Absatz 2 Satz 2, § 118a Absatz 1 Satz 4 und § 129 Absatz 5 die Anforderungen der Durchführungsverordnung (EU) 2018/1212 zu beachten.
 
 (3) Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Wirtschaft und Energie und dem Bundesministerium der Finanzen durch Rechtsverordnung die Einzelheiten für den Ersatz von Aufwendungen der Intermediäre durch die Gesellschaft für die folgenden Handlungen zu regeln:
@@ -719,6 +800,8 @@ Für wiederkehrende Leistungen, zu denen Aktionäre nach der Satzung neben den E
 2. die Übermittlung und Weiterleitung von Informationen und Mitteilungen gemäß den §§ 67a bis 67d, 118 Absatz 1 Satz 3 bis 5 sowie Absatz 2 Satz 2, § 118a Absatz 1 Satz 4 und § 129 Absatz 5 und
 
 3. die Vervielfältigung, Übermittlung und Weiterleitung der Mitteilungen gemäß § 125 Absatz 1, 2 und 5 in Verbindung mit den §§ 67a und 67b.
+
+Es können Pauschbeträge festgesetzt werden. Die Rechtsverordnung bedarf nicht der Zustimmung des Bundesrates.
 
 ### § 68 — Übertragung von Namensaktien. Vinkulierung
 
@@ -814,8 +897,7 @@ Ein im eigenen Namen, jedoch für Rechnung der Gesellschaft handelnder Dritter d
 
 (4) Soweit zur Herabsetzung des Grundkapitals Aktien zusammengelegt werden, gilt § 226.
 
-### § 74 — Neue Urkunden an Stelle beschädigter oder verunstalteter
-Aktien oder Zwischenscheine
+### § 74 — Neue Urkunden an Stelle beschädigter oder verunstalteter Aktien oder Zwischenscheine
 
 Ist eine Aktie oder ein Zwischenschein so beschädigt oder verunstaltet, daß die Urkunde zum Umlauf nicht mehr geeignet ist, so kann der Berechtigte, wenn der wesentliche Inhalt und die Unterscheidungsmerkmale der Urkunde noch sicher zu erkennen sind, von der Gesellschaft die Erteilung einer neuen Urkunde gegen Aushändigung der alten verlangen. Die Kosten hat er zu tragen und vorzuschießen.
 
@@ -837,7 +919,21 @@ Neue Gewinnanteilscheine dürfen an den Inhaber des Erneuerungsscheins nicht aus
 
 2. aufgrund eines gerichtlichen Urteils oder einer vollziehbaren Entscheidung einer Verwaltungsbehörde einen Beruf, einen Berufszweig, ein Gewerbe oder einen Gewerbezweig nicht ausüben darf, sofern der Unternehmensgegenstand ganz oder teilweise mit dem Gegenstand des Verbots übereinstimmt,
 
-3. wegen einer oder mehrerer vorsätzlich begangener Straftaten a)des Unterlassens der Stellung des Antrags auf Eröffnung des Insolvenzverfahrens (Insolvenzverschleppung),b)nach den §§ 283 bis 283d des Strafgesetzbuchs (Insolvenzstraftaten),c)der falschen Angaben nach § 399 dieses Gesetzes oder § 82 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung,d)der unrichtigen Darstellung nach § 400 dieses Gesetzes, § 331 des Handelsgesetzbuchs, § 346 des Umwandlungsgesetzes oder § 17 des Publizitätsgesetzes,e)nach den §§ 263 bis 264a oder den §§ 265b bis 266a des Strafgesetzbuchs zu einer Freiheitsstrafe von mindestens einem Jahrverurteilt worden ist; dieser Ausschluss gilt für die Dauer von fünf Jahren seit der Rechtskraft des Urteils, wobei die Zeit nicht eingerechnet wird, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist. des Unterlassens der Stellung des Antrags auf Eröffnung des Insolvenzverfahrens (Insolvenzverschleppung), nach den §§ 283 bis 283d des Strafgesetzbuchs (Insolvenzstraftaten), der falschen Angaben nach § 399 dieses Gesetzes oder § 82 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung, der unrichtigen Darstellung nach § 400 dieses Gesetzes, § 331 des Handelsgesetzbuchs, § 346 des Umwandlungsgesetzes oder § 17 des Publizitätsgesetzes, nach den §§ 263 bis 264a oder den §§ 265b bis 266a des Strafgesetzbuchs zu einer Freiheitsstrafe von mindestens einem Jahr
+3. wegen einer oder mehrerer vorsätzlich begangener Straftaten
+
+a) des Unterlassens der Stellung des Antrags auf Eröffnung des Insolvenzverfahrens (Insolvenzverschleppung),
+
+b) nach den §§ 283 bis 283d des Strafgesetzbuchs (Insolvenzstraftaten),
+
+c) der falschen Angaben nach § 399 dieses Gesetzes oder § 82 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung,
+
+d) der unrichtigen Darstellung nach § 400 dieses Gesetzes, § 331 des Handelsgesetzbuchs, § 346 des Umwandlungsgesetzes oder § 17 des Publizitätsgesetzes,
+
+e) nach den §§ 263 bis 264a oder den §§ 265b bis 266a des Strafgesetzbuchs zu einer Freiheitsstrafe von mindestens einem Jahr
+
+verurteilt worden ist; dieser Ausschluss gilt für die Dauer von fünf Jahren seit der Rechtskraft des Urteils, wobei die Zeit nicht eingerechnet wird, in welcher der Täter auf behördliche Anordnung in einer Anstalt verwahrt worden ist.
+
+Satz 2 Nummer 2 gilt entsprechend, wenn die Person in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum einem vergleichbaren Verbot unterliegt. Satz 2 Nr. 3 gilt entsprechend bei einer Verurteilung im Ausland wegen einer Tat, die mit den in Satz 2 Nr. 3 genannten Taten vergleichbar ist.
 
 (3a) Besteht der Vorstand bei börsennotierten Gesellschaften, für die das Mitbestimmungsgesetz, das Gesetz über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie in der im Bundesgesetzblatt Teil III, Gliederungsnummer 801-2, veröffentlichten bereinigten Fassung – Montan-Mitbestimmungsgesetz – oder das Gesetz zur Ergänzung des Gesetzes über die Mitbestimmung der Arbeitnehmer in den Aufsichtsräten und Vorständen der Unternehmen des Bergbaus und der Eisen und Stahl erzeugenden Industrie in der im Bundesgesetzblatt Teil III, Gliederungsnummer 801-3, veröffentlichten bereinigten Fassung – Mitbestimmungsergänzungsgesetz – gilt, aus mehr als drei Personen, so muss mindestens eine Frau und mindestens ein Mann Mitglied des Vorstands sein. Eine Bestellung eines Vorstandsmitglieds unter Verstoß gegen dieses Beteiligungsgebot ist nichtig.
 
@@ -889,8 +985,7 @@ Neue Gewinnanteilscheine dürfen an den Inhaber des Erneuerungsscheins nicht aus
 
 (2) Im Verhältnis der Vorstandsmitglieder zur Gesellschaft sind diese verpflichtet, die Beschränkungen einzuhalten, die im Rahmen der Vorschriften über die Aktiengesellschaft die Satzung, der Aufsichtsrat, die Hauptversammlung und die Geschäftsordnungen des Vorstands und des Aufsichtsrats für die Geschäftsführungsbefugnis getroffen haben.
 
-### § 83 — Vorbereitung und Ausführung von
-Hauptversammlungsbeschlüssen
+### § 83 — Vorbereitung und Ausführung von Hauptversammlungsbeschlüssen
 
 (1) Der Vorstand ist auf Verlangen der Hauptversammlung verpflichtet, Maßnahmen, die in die Zuständigkeit der Hauptversammlung fallen, vorzubereiten. Das gleiche gilt für die Vorbereitung und den Abschluß von Verträgen, die nur mit Zustimmung der Hauptversammlung wirksam werden. Der Beschluß der Hauptversammlung bedarf der Mehrheiten, die für die Maßnahmen oder für die Zustimmung zu dem Vertrag erforderlich sind.
 
@@ -907,6 +1002,8 @@ Hauptversammlungsbeschlüssen
 1. im Fall des Mutterschutzes widerrufen und dabei die Wiederbestellung nach Ablauf des Zeitraums der in § 3 Absatz 1 und 2 des Mutterschutzgesetzes genannten Schutzfristen zusichern,
 
 2. in den Fällen der Elternzeit, der Pflege eines Familienangehörigen oder der Krankheit widerrufen und dabei die Wiederbestellung nach einem Zeitraum von bis zu drei Monaten entsprechend dem Verlangen des Vorstandsmitglieds zusichern; der Aufsichtsrat kann von dem Widerruf der Bestellung absehen, wenn ein wichtiger Grund vorliegt.
+
+In den in Satz 2 Nummer 2 genannten Fällen kann der Aufsichtsrat die Bestellung des Vorstandsmitglieds auf dessen Verlangen mit Zusicherung der Wiederbestellung nach einem Zeitraum von bis zu zwölf Monaten widerrufen. Das vorgesehene Ende der vorherigen Amtszeit bleibt auch als Ende der Amtszeit nach der Wiederbestellung bestehen. Im Übrigen bleiben die Regelungen des Absatzes 1 unberührt. Die Vorgabe des § 76 Absatz 2 Satz 2, dass der Vorstand aus mindestens zwei Personen zu bestehen hat, gilt während des Zeitraums nach den Sätzen 2 oder 3 auch dann als erfüllt, wenn diese Vorgabe ohne den Widerruf eingehalten wäre. Ein Unterschreiten der in der Satzung festgelegten Mindestzahl an Vorstandsmitgliedern ist während des Zeitraums nach den Sätzen 2 oder 3 unbeachtlich. § 76 Absatz 3a und § 393a Absatz 2 Nummer 1 finden auf Bestellungen während des Zeitraums nach den Sätzen 2 oder 3 keine Anwendung, wenn das Beteiligungsgebot ohne den Widerruf eingehalten wäre. § 88 ist während des Zeitraums nach den Sätzen 2 oder 3 entsprechend anzuwenden.
 
 (4) Der Aufsichtsrat kann die Bestellung zum Vorstandsmitglied und die Ernennung zum Vorsitzenden des Vorstands widerrufen, wenn ein wichtiger Grund vorliegt. Ein solcher Grund ist namentlich grobe Pflichtverletzung, Unfähigkeit zur ordnungsmäßigen Geschäftsführung oder Vertrauensentzug durch die Hauptversammlung, es sei denn, daß das Vertrauen aus offenbar unsachlichen Gründen entzogen worden ist. Dies gilt auch für den vom ersten Aufsichtsrat bestellten Vorstand. Der Widerruf ist wirksam, bis seine Unwirksamkeit rechtskräftig festgestellt ist. Für die Ansprüche aus dem Anstellungsvertrag gelten die allgemeinen Vorschriften.
 
@@ -946,21 +1043,41 @@ Hauptversammlungsbeschlüssen
 
 3. alle festen und variablen Vergütungsbestandteile und ihren jeweiligen relativen Anteil an der Vergütung;
 
-4. alle finanziellen und nichtfinanziellen Leistungskriterien für die Gewährung variabler Vergütungsbestandteile einschließlich a)einer Erläuterung, wie diese Kriterien zur Förderung der Ziele gemäß Nummer 2 beitragen, undb)einer Darstellung der Methoden, mit denen die Erreichung der Leistungskriterien festgestellt wird; einer Erläuterung, wie diese Kriterien zur Förderung der Ziele gemäß Nummer 2 beitragen, und einer Darstellung der Methoden, mit denen die Erreichung der Leistungskriterien festgestellt wird;
+4. alle finanziellen und nichtfinanziellen Leistungskriterien für die Gewährung variabler Vergütungsbestandteile einschließlich
+
+a) einer Erläuterung, wie diese Kriterien zur Förderung der Ziele gemäß Nummer 2 beitragen, und
+
+b) einer Darstellung der Methoden, mit denen die Erreichung der Leistungskriterien festgestellt wird;
 
 5. Aufschubzeiten für die Auszahlung von Vergütungsbestandteilen;
 
 6. Möglichkeiten der Gesellschaft, variable Vergütungsbestandteile zurückzufordern;
 
-7. im Falle aktienbasierter Vergütung: a)Fristen,b)die Bedingungen für das Halten von Aktien nach dem Erwerb undc)eine Erläuterung, wie diese Vergütung zur Förderung der Ziele gemäß Nummer 2 beiträgt; Fristen, die Bedingungen für das Halten von Aktien nach dem Erwerb und eine Erläuterung, wie diese Vergütung zur Förderung der Ziele gemäß Nummer 2 beiträgt;
+7. im Falle aktienbasierter Vergütung:
 
-8. hinsichtlich vergütungsbezogener Rechtsgeschäfte: a)die Laufzeiten und die Voraussetzungen ihrer Beendigung, einschließlich der jeweiligen Kündigungsfristen,b)etwaige Zusagen von Entlassungsentschädigungen undc)die Hauptmerkmale der Ruhegehalts- und Vorruhestandsregelungen; die Laufzeiten und die Voraussetzungen ihrer Beendigung, einschließlich der jeweiligen Kündigungsfristen, etwaige Zusagen von Entlassungsentschädigungen und die Hauptmerkmale der Ruhegehalts- und Vorruhestandsregelungen;
+a) Fristen,
+
+b) die Bedingungen für das Halten von Aktien nach dem Erwerb und
+
+c) eine Erläuterung, wie diese Vergütung zur Förderung der Ziele gemäß Nummer 2 beiträgt;
+
+8. hinsichtlich vergütungsbezogener Rechtsgeschäfte:
+
+a) die Laufzeiten und die Voraussetzungen ihrer Beendigung, einschließlich der jeweiligen Kündigungsfristen,
+
+b) etwaige Zusagen von Entlassungsentschädigungen und
+
+c) die Hauptmerkmale der Ruhegehalts- und Vorruhestandsregelungen;
 
 9. eine Erläuterung, wie die Vergütungs- und Beschäftigungsbedingungen der Arbeitnehmer bei der Festsetzung des Vergütungssystems berücksichtigt wurden, einschließlich einer Erläuterung, welcher Kreis von Arbeitnehmern einbezogen wurde;
 
 10. eine Darstellung des Verfahrens zur Fest- und zur Umsetzung sowie zur Überprüfung des Vergütungssystems, einschließlich der Rolle eventuell betroffener Ausschüsse und der Maßnahmen zur Vermeidung und zur Behandlung von Interessenkonflikten;
 
-11. im Fall der Vorlage eines gemäß § 120a Absatz 3 überprüften Vergütungssystems: a)eine Erläuterung aller wesentlichen Änderungen undb)eine Übersicht, inwieweit Abstimmung und Äußerungen der Aktionäre in Bezug auf das Vergütungssystem und die Vergütungsberichte berücksichtigt wurden. eine Erläuterung aller wesentlichen Änderungen und eine Übersicht, inwieweit Abstimmung und Äußerungen der Aktionäre in Bezug auf das Vergütungssystem und die Vergütungsberichte berücksichtigt wurden.
+11. im Fall der Vorlage eines gemäß § 120a Absatz 3 überprüften Vergütungssystems:
+
+a) eine Erläuterung aller wesentlichen Änderungen und
+
+b) eine Übersicht, inwieweit Abstimmung und Äußerungen der Aktionäre in Bezug auf das Vergütungssystem und die Vergütungsberichte berücksichtigt wurden.
 
 (2) Der Aufsichtsrat der börsennotierten Gesellschaft hat die Vergütung der Vorstandsmitglieder in Übereinstimmung mit einem der Hauptversammlung nach § 120a Absatz 1 zur Billigung vorgelegten Vergütungssystem festzusetzen. Der Aufsichtsrat kann vorübergehend von dem Vergütungssystem abweichen, wenn dies im Interesse des langfristigen Wohlergehens der Gesellschaft notwendig ist und das Vergütungssystem das Verfahren des Abweichens sowie die Bestandteile des Vergütungssystems, von denen abgewichen werden kann, benennt.
 
@@ -997,6 +1114,8 @@ Hauptversammlungsbeschlüssen
 3. den Gang der Geschäfte, insbesondere den Umsatz, und die Lage der Gesellschaft;
 
 4. Geschäfte, die für die Rentabilität oder Liquidität der Gesellschaft von erheblicher Bedeutung sein können.
+
+Ist die Gesellschaft Mutterunternehmen (§ 290 Abs. 1, 2 des Handelsgesetzbuchs), so hat der Bericht auch auf Tochterunternehmen und auf Gemeinschaftsunternehmen (§ 310 Abs. 1 des Handelsgesetzbuchs) einzugehen. Außerdem ist dem Vorsitzenden des Aufsichtsrats aus sonstigen wichtigen Anlässen zu berichten; als wichtiger Anlaß ist auch ein dem Vorstand bekanntgewordener geschäftlicher Vorgang bei einem verbundenen Unternehmen anzusehen, der auf die Lage der Gesellschaft von erheblichem Einfluß sein kann.
 
 (2) Die Berichte nach Absatz 1 Satz 1 Nr. 1 bis 4 sind wie folgt zu erstatten:
 
@@ -1070,7 +1189,18 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 
 ### § 95 — Zahl der Aufsichtsratsmitglieder
 
+Der Aufsichtsrat besteht aus drei Mitgliedern. Die Satzung kann eine bestimmte höhere Zahl festsetzen. Die Zahl muß durch drei teilbar sein, wenn dies zur Erfüllung mitbestimmungsrechtlicher Vorgaben erforderlich ist. Die Höchstzahl der Aufsichtsratsmitglieder beträgt bei Gesellschaften mit einem Grundkapital
+
+| bis zu | 1 500 000 Euro neun, |
+| --- | --- |
+| von mehr als | 1 500 000 Euro fünfzehn, |
+| von mehr als | 10 000 000 Euro einundzwanzig. |
+
+Durch die vorstehenden Vorschriften werden hiervon abweichende Vorschriften des Mitbestimmungsgesetzes des Montan-Mitbestimmungsgesetzes und des Mitbestimmungsergänzungsgesetzes nicht berührt.
+
 ### § 96 — Zusammensetzung des Aufsichtsrats
+
+(1) Der Aufsichtsrat setzt sich zusammen bei Gesellschaften, für die das Mitbestimmungsgesetz gilt, aus Aufsichtsratsmitgliedern der Aktionäre und der Arbeitnehmer, bei Gesellschaften, für die das Montan-Mitbestimmungsgesetz gilt, aus Aufsichtsratsmitgliedern der Aktionäre und der Arbeitnehmer und aus weiteren Mitgliedern, bei Gesellschaften, für die die §§ 5 bis 13 des Mitbestimmungsergänzungsgesetzes gelten, aus Aufsichtsratsmitgliedern der Aktionäre und der Arbeitnehmer und aus einem weiteren Mitglied, bei Gesellschaften, für die das Drittelbeteiligungsgesetz gilt, aus Aufsichtsratsmitgliedern der Aktionäre und der Arbeitnehmer, bei Gesellschaften, für die das Gesetz über die Mitbestimmung der Arbeitnehmer bei einer grenzüberschreitenden Verschmelzung vom 21. Dezember 2006 (BGBl. I S. 3332) in der jeweils geltenden Fassung gilt, aus Aufsichtsratsmitgliedern der Aktionäre und der Arbeitnehmer, bei Gesellschaften, für die das Gesetz über die Mitbestimmung der Arbeitnehmer bei grenzüberschreitendem Formwechsel und grenzüberschreitender Spaltung vom 4. Januar 2023 (BGBl. 2023 I Nr. 10) in der jeweils geltenden Fassung gilt, aus Aufsichtsratsmitgliedern der Aktionäre und der Arbeitnehmer, bei den übrigen Gesellschaften nur aus Aufsichtsratsmitgliedern der Aktionäre.
 
 (2) Bei börsennotierten Gesellschaften, für die das Mitbestimmungsgesetz, das Montan-Mitbestimmungsgesetz oder das Mitbestimmungsergänzungsgesetz gilt, setzt sich der Aufsichtsrat zu mindestens 30 Prozent aus Frauen und zu mindestens 30 Prozent aus Männern zusammen. Der Mindestanteil ist vom Aufsichtsrat insgesamt zu erfüllen. Widerspricht die Seite der Anteilseigner- oder Arbeitnehmervertreter auf Grund eines mit Mehrheit gefassten Beschlusses vor der Wahl der Gesamterfüllung gegenüber dem Aufsichtsratsvorsitzenden, so ist der Mindestanteil für diese Wahl von der Seite der Anteilseigner und der Seite der Arbeitnehmer getrennt zu erfüllen. Es ist in allen Fällen auf volle Personenzahlen mathematisch auf- beziehungsweise abzurunden. Verringert sich bei Gesamterfüllung der höhere Frauenanteil einer Seite nachträglich und widerspricht sie nun der Gesamterfüllung, so wird dadurch die Besetzung auf der anderen Seite nicht unwirksam. Eine Wahl der Mitglieder des Aufsichtsrats durch die Hauptversammlung und eine Entsendung in den Aufsichtsrat unter Verstoß gegen das Mindestanteilsgebot ist nichtig. Ist eine Wahl aus anderen Gründen für nichtig erklärt, so verstoßen zwischenzeitlich erfolgte Wahlen insoweit nicht gegen das Mindestanteilsgebot. Auf die Wahl der Aufsichtsratsmitglieder der Arbeitnehmer sind die in Satz 1 genannten Gesetze zur Mitbestimmung anzuwenden.
 
@@ -1112,6 +1242,8 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 
 10. Gewerkschaften, die nach den gesetzlichen Vorschriften, deren Anwendung streitig oder ungewiß ist, ein Vorschlagsrecht hätten.
 
+Ist die Anwendung des Mitbestimmungsgesetzes oder die Anwendung von Vorschriften des Mitbestimmungsgesetzes streitig oder ungewiß, so sind außer den nach Satz 1 Antragsberechtigten auch je ein Zehntel der wahlberechtigten in § 3 Abs. 1 Nr. 1 des Mitbestimmungsgesetzes bezeichneten Arbeitnehmer oder der wahlberechtigten leitenden Angestellten im Sinne des Mitbestimmungsgesetzes antragsberechtigt.
+
 (3) Die Absätze 1 und 2 gelten sinngemäß, wenn streitig ist, ob der Abschlußprüfer das nach § 3 oder § 16 des Mitbestimmungsergänzungsgesetzes maßgebliche Umsatzverhältnis richtig ermittelt hat.
 
 (4) Entspricht die Zusammensetzung des Aufsichtsrats nicht der gerichtlichen Entscheidung, so ist der neue Aufsichtsrat nach den in der Entscheidung angegebenen gesetzlichen Vorschriften zusammenzusetzen. § 97 Abs. 2 gilt sinngemäß mit der Maßgabe, daß die Frist von sechs Monaten mit dem Eintritt der Rechtskraft beginnt.
@@ -1143,6 +1275,8 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 3. gesetzlicher Vertreter einer anderen Kapitalgesellschaft ist, deren Aufsichtsrat ein Vorstandsmitglied der Gesellschaft angehört, oder
 
 4. in den letzten zwei Jahren Vorstandsmitglied derselben börsennotierten Gesellschaft war, es sei denn, seine Wahl erfolgt auf Vorschlag von Aktionären, die mehr als 25 Prozent der Stimmrechte an der Gesellschaft halten.
+
+Auf die Höchstzahl nach Satz 1 Nr. 1 sind bis zu fünf Aufsichtsratssitze nicht anzurechnen, die ein gesetzlicher Vertreter (beim Einzelkaufmann der Inhaber) des herrschenden Unternehmens eines Konzerns in zum Konzern gehörenden Handelsgesellschaften, die gesetzlich einen Aufsichtsrat zu bilden haben, inne hat. Auf die Höchstzahl nach Satz 1 Nr. 1 sind Aufsichtsratsämter im Sinne der Nummer 1 doppelt anzurechnen, für die das Mitglied zum Vorsitzenden gewählt worden ist.
 
 (3) Die anderen persönlichen Voraussetzungen der Aufsichtsratsmitglieder der Arbeitnehmer sowie der weiteren Mitglieder bestimmen sich nach dem Mitbestimmungsgesetz, dem Montan-Mitbestimmungsgesetz, dem Mitbestimmungsergänzungsgesetz, dem Drittelbeteiligungsgesetz, dem Gesetz über die Mitbestimmung der Arbeitnehmer bei einer grenzüberschreitenden Verschmelzung und dem Gesetz über die Mitbestimmung der Arbeitnehmer bei grenzüberschreitendem Formwechsel und grenzüberschreitender Spaltung.
 
@@ -1193,6 +1327,8 @@ Die Vorschriften für die Vorstandsmitglieder gelten auch für ihre Stellvertret
 6. Spitzenorganisationen der Gewerkschaften, die das Recht haben, Aufsichtsratsmitglieder der Arbeitnehmer vorzuschlagen,
 
 7. Gewerkschaften, die das Recht haben, Aufsichtsratsmitglieder der Arbeitnehmer vorzuschlagen.
+
+Hat der Aufsichtsrat nach dem Mitbestimmungsgesetz auch aus Aufsichtsratsmitgliedern der Arbeitnehmer zu bestehen, so sind außer den nach Satz 3 Antragsberechtigten auch je ein Zehntel der wahlberechtigten in § 3 Abs. 1 Nr. 1 des Mitbestimmungsgesetzes bezeichneten Arbeitnehmer oder der wahlberechtigten leitenden Angestellten im Sinne des Mitbestimmungsgesetzes antragsberechtigt. Gegen die Entscheidung ist die Beschwerde zulässig.
 
 (2) Gehören dem Aufsichtsrat länger als drei Monate weniger Mitglieder als die durch Gesetz oder Satzung festgesetzte Zahl an, so hat ihn das Gericht auf Antrag auf diese Zahl zu ergänzen. In dringenden Fällen hat das Gericht auf Antrag den Aufsichtsrat auch vor Ablauf der Frist zu ergänzen. Das Antragsrecht bestimmt sich nach Absatz 1. Gegen die Entscheidung ist die Beschwerde zulässig.
 
@@ -1280,6 +1416,8 @@ Der Vorstand hat bei jeder Änderung in den Personen der Aufsichtsratsmitglieder
 
 2. die mit nahestehenden Personen gemäß Satz 2 getätigt werden.
 
+Nahestehende Personen sind nahestehende Unternehmen oder Personen im Sinne der internationalen Rechnungslegungsstandards, die durch die Verordnung (EG) Nr. 1126/2008 der Kommission vom 3. November 2008 zur Übernahme bestimmter internationaler Rechnungslegungsstandards gemäß der Verordnung (EG) Nr. 1606/2002 des Europäischen Parlaments und des Rates (ABl. L 320 vom 29.11.2008, S. 1; L 29 vom 2.2.2010, S. 34), die zuletzt durch die Verordnung (EU) 2019/412 (ABl. L 73 vom 15.3.2019, S. 93) geändert worden ist, in der jeweils geltenden Fassung übernommen wurden. Ein Unterlassen ist kein Geschäft im Sinne des Satzes 1.
+
 (2) Geschäfte, die im ordentlichen Geschäftsgang und zu marktüblichen Bedingungen mit nahestehenden Personen getätigt werden, gelten nicht als Geschäfte mit nahestehenden Personen im Sinne der §§ 107 und 111a bis 111c. Um regelmäßig zu bewerten, ob die Voraussetzungen nach Satz 1 vorliegen, richtet die börsennotierte Gesellschaft ein internes Verfahren ein, von dem die an dem Geschäft beteiligten nahestehenden Personen ausgeschlossen sind. Die Satzung kann jedoch bestimmen, dass Satz 1 nicht anzuwenden ist.
 
 (3) Nicht als Geschäfte mit nahestehenden Personen im Sinne der §§ 107 und 111a bis 111c gelten ferner
@@ -1288,7 +1426,19 @@ Der Vorstand hat bei jeder Änderung in den Personen der Aufsichtsratsmitglieder
 
 2. Geschäfte, die einer Zustimmung oder Ermächtigung der Hauptversammlung bedürfen;
 
-3. alle in Umsetzung der Hauptversammlungszustimmung oder -ermächtigung vorgenommenen Geschäfte und Maßnahmen, insbesondere a)Maßnahmen der Kapitalbeschaffung oder Kapitalherabsetzung (§§ 182 bis 240), Unternehmensverträge (§§ 291 bis 307) und Geschäfte auf Grundlage eines solchen Vertrages,b)die Übertragung des ganzen Gesellschaftsvermögens gemäß § 179a,c)der Erwerb eigener Aktien nach § 71 Absatz 1 Nummer 7 und 8 Satzteil vor Satz 2,d)Verträge der Gesellschaft mit Gründern im Sinne des § 52 Absatz 1 Satz 1,e)der Ausschluss von Minderheitsaktionären nach den §§ 327a bis 327f sowief)Geschäfte im Rahmen einer Umwandlung im Sinne des Umwandlungsgesetzes; Maßnahmen der Kapitalbeschaffung oder Kapitalherabsetzung (§§ 182 bis 240), Unternehmensverträge (§§ 291 bis 307) und Geschäfte auf Grundlage eines solchen Vertrages, die Übertragung des ganzen Gesellschaftsvermögens gemäß § 179a, der Erwerb eigener Aktien nach § 71 Absatz 1 Nummer 7 und 8 Satzteil vor Satz 2, Verträge der Gesellschaft mit Gründern im Sinne des § 52 Absatz 1 Satz 1, der Ausschluss von Minderheitsaktionären nach den §§ 327a bis 327f sowie Geschäfte im Rahmen einer Umwandlung im Sinne des Umwandlungsgesetzes;
+3. alle in Umsetzung der Hauptversammlungszustimmung oder -ermächtigung vorgenommenen Geschäfte und Maßnahmen, insbesondere
+
+a) Maßnahmen der Kapitalbeschaffung oder Kapitalherabsetzung (§§ 182 bis 240), Unternehmensverträge (§§ 291 bis 307) und Geschäfte auf Grundlage eines solchen Vertrages,
+
+b) die Übertragung des ganzen Gesellschaftsvermögens gemäß § 179a,
+
+c) der Erwerb eigener Aktien nach § 71 Absatz 1 Nummer 7 und 8 Satzteil vor Satz 2,
+
+d) Verträge der Gesellschaft mit Gründern im Sinne des § 52 Absatz 1 Satz 1,
+
+e) der Ausschluss von Minderheitsaktionären nach den §§ 327a bis 327f sowie
+
+f) Geschäfte im Rahmen einer Umwandlung im Sinne des Umwandlungsgesetzes;
 
 4. Geschäfte, die die Vergütung betreffen, die den Mitgliedern des Vorstands oder Aufsichtsrats im Einklang mit § 113 Absatz 3 oder § 87a Absatz 2 gewährt oder geschuldet wird;
 
@@ -1350,8 +1500,7 @@ Vorstandsmitgliedern gegenüber vertritt der Aufsichtsrat die Gesellschaft geric
 
 Für die Sorgfaltspflicht und Verantwortlichkeit der Aufsichtsratsmitglieder gelten § 93 mit Ausnahme des Absatzes 2 Satz 3 über die Sorgfaltspflicht und Verantwortlichkeit der Vorstandsmitglieder und § 15b der Insolvenzordnung sinngemäß. Die Aufsichtsratsmitglieder sind insbesondere zur Verschwiegenheit über erhaltene vertrauliche Berichte und vertrauliche Beratungen verpflichtet. Sie sind namentlich zum Ersatz verpflichtet, wenn sie eine unangemessene Vergütung festsetzen (§ 87 Absatz 1).
 
-## Dritter Abschnitt: Benutzung des Einflusses
-auf die Gesellschaft
+## Dritter Abschnitt: Benutzung des Einflusses auf die Gesellschaft
 
 ### § 117 — Schadenersatzpflicht
 
@@ -1372,6 +1521,8 @@ auf die Gesellschaft
 1. der Leitungsmacht auf Grund eines Beherrschungsvertrags oder
 
 2. der Leitungsmacht einer Hauptgesellschaft (§ 319), in die die Gesellschaft eingegliedert ist,
+
+zu der schädigenden Handlung bestimmt worden ist.
 
 ## Erster Unterabschnitt: Rechte der Hauptversammlung
 
@@ -1404,6 +1555,8 @@ auf die Gesellschaft
 7. den elektronisch zu der Versammlung zugeschalteten Aktionären wird ein Rederecht in der Versammlung im Wege der Videokommunikation nach § 130a Absatz 5 und 6 eingeräumt,
 
 8. den elektronisch zu der Versammlung zugeschalteten Aktionären wird ein Recht zum Widerspruch gegen einen Beschluss der Hauptversammlung im Wege elektronischer Kommunikation eingeräumt.
+
+Für die Fristberechnung nach Satz 2 Nummer 5 gilt § 121 Absatz 7; bei börsennotierten Gesellschaften hat das Zugänglichmachen über die Internetseite der Gesellschaft zu erfolgen. § 118 Absatz 1 Satz 3 und 4 sowie § 67a Absatz 2 Satz 1 und Absatz 3 gelten entsprechend.
 
 (2) Die Mitglieder des Vorstands sollen am Ort der Hauptversammlung teilnehmen. Gleiches gilt für die Mitglieder des Aufsichtsrats, sofern deren Teilnahme nicht nach § 118 Absatz 3 Satz 2 im Wege der Bild- und Tonübertragung erfolgen darf. Der Versammlungsleiter und in den Fällen des § 176 Absatz 2 Satz 1 und 2 der Abschlussprüfer haben am Ort der Hauptversammlung teilzunehmen. Ein von der Gesellschaft nach § 134 Absatz 3 Satz 5 benannter Stimmrechtsvertreter kann am Ort der Hauptversammlung teilnehmen.
 
@@ -1465,8 +1618,7 @@ auf die Gesellschaft
 
 (5) Bei börsennotierten kleinen und mittelgroßen Gesellschaften im Sinne des § 267 Absatz 1 und 2 des Handelsgesetzbuchs bedarf es keiner Beschlussfassung nach Absatz 4, wenn der Vergütungsbericht des letzten Geschäftsjahres als eigener Tagesordnungspunkt in der Hauptversammlung zur Erörterung vorgelegt wird.
 
-## Zweiter Unterabschnitt: Einberufung der
-Hauptversammlung
+## Zweiter Unterabschnitt: Einberufung der Hauptversammlung
 
 ### § 121 — Allgemeines
 
@@ -1478,7 +1630,11 @@ Hauptversammlung
 
 1. die Voraussetzungen für die Teilnahme an der Versammlung und die Ausübung des Stimmrechts sowie gegebenenfalls den Nachweisstichtag nach § 123 Absatz 4 Satz 2 und dessen Bedeutung;
 
-2. das Verfahren für die Stimmabgabe a)durch einen Bevollmächtigten unter Hinweis auf die Formulare, die für die Erteilung einer Stimmrechtsvollmacht zu verwenden sind, und auf die Art und Weise, wie der Gesellschaft ein Nachweis über die Bestellung eines Bevollmächtigten elektronisch übermittelt werden kann sowieb)durch Briefwahl oder im Wege der elektronischen Kommunikation gemäß § 118 Abs. 1 Satz 2, soweit die Satzung eine entsprechende Form der Stimmrechtsausübung vorsieht; durch einen Bevollmächtigten unter Hinweis auf die Formulare, die für die Erteilung einer Stimmrechtsvollmacht zu verwenden sind, und auf die Art und Weise, wie der Gesellschaft ein Nachweis über die Bestellung eines Bevollmächtigten elektronisch übermittelt werden kann sowie durch Briefwahl oder im Wege der elektronischen Kommunikation gemäß § 118 Abs. 1 Satz 2, soweit die Satzung eine entsprechende Form der Stimmrechtsausübung vorsieht;
+2. das Verfahren für die Stimmabgabe
+
+a) durch einen Bevollmächtigten unter Hinweis auf die Formulare, die für die Erteilung einer Stimmrechtsvollmacht zu verwenden sind, und auf die Art und Weise, wie der Gesellschaft ein Nachweis über die Bestellung eines Bevollmächtigten elektronisch übermittelt werden kann sowie
+
+b) durch Briefwahl oder im Wege der elektronischen Kommunikation gemäß § 118 Abs. 1 Satz 2, soweit die Satzung eine entsprechende Form der Stimmrechtsausübung vorsieht;
 
 3. die Rechte der Aktionäre nach § 122 Abs. 2, § 126 Abs. 1, den §§ 127, 131 Abs. 1; die Angaben können sich auf die Fristen für die Ausübung der Rechte beschränken, wenn in der Einberufung im Übrigen auf weitergehende Erläuterungen auf der Internetseite der Gesellschaft hingewiesen wird;
 
@@ -1528,6 +1684,8 @@ Hauptversammlung
 
 2. Angabe, wie viele der Sitze im Aufsichtsrat mindestens jeweils von Frauen und Männern besetzt sein müssen, um das Mindestanteilsgebot nach § 96 Absatz 2 Satz 1 zu erfüllen.
 
+Soll die Hauptversammlung über eine Satzungsänderung oder über einen Vertrag beschließen, der nur mit Zustimmung der Hauptversammlung wirksam wird, so ist bei einer Satzungsänderung der Wortlaut der Satzungsänderung und bei einem vorbezeichneten Vertrag dessen wesentlicher Inhalt bekanntzumachen.
+
 (3) Zu jedem Gegenstand der Tagesordnung, über den die Hauptversammlung beschließen soll, haben der Vorstand und der Aufsichtsrat, zur Beschlussfassung nach § 120a Absatz 1 Satz 1 und zur Wahl von Aufsichtsratsmitgliedern und Prüfern nur der Aufsichtsrat, in der Bekanntmachung Vorschläge zur Beschlußfassung zu machen. Bei Gesellschaften, die Unternehmen von öffentlichem Interesse nach § 316a Satz 2 des Handelsgesetzbuchs sind, ist der Vorschlag des Aufsichtsrats zur Wahl des Abschlussprüfers auf die Empfehlung des Prüfungsausschusses zu stützen. Satz 1 findet keine Anwendung, wenn die Hauptversammlung bei der Wahl von Aufsichtsratsmitgliedern nach § 6 des Montan-Mitbestimmungsgesetzes an Wahlvorschläge gebunden ist, oder wenn der Gegenstand der Beschlußfassung auf Verlangen einer Minderheit auf die Tagesordnung gesetzt worden ist. Der Vorschlag zur Wahl von Aufsichtsratsmitgliedern oder Prüfern hat deren Namen, ausgeübten Beruf und Wohnort anzugeben. Hat der Aufsichtsrat auch aus Aufsichtsratsmitgliedern der Arbeitnehmer zu bestehen, so bedürfen Beschlüsse des Aufsichtsrats über Vorschläge zur Wahl von Aufsichtsratsmitgliedern nur der Mehrheit der Stimmen der Aufsichtsratsmitglieder der Aktionäre; § 8 des Montan-Mitbestimmungsgesetzes bleibt unberührt.
 
 (4) Über Gegenstände der Tagesordnung, die nicht ordnungsgemäß bekanntgemacht sind, dürfen keine Beschlüsse gefaßt werden. Zur Beschlußfassung über den in der Versammlung gestellten Antrag auf Einberufung einer Hauptversammlung, zu Anträgen, die zu Gegenständen der Tagesordnung gestellt werden, und zu Verhandlungen ohne Beschlußfassung bedarf es keiner Bekanntmachung.
@@ -1548,6 +1706,8 @@ Bei börsennotierten Gesellschaften müssen alsbald nach der Einberufung der Hau
 
 6. gegebenenfalls die Formulare, die bei Stimmabgabe durch Vertretung oder bei Stimmabgabe mittels Briefwahl zu verwenden sind, sofern diese Formulare den Aktionären nicht direkt übermittelt werden.
 
+Ein nach Einberufung der Versammlung bei der Gesellschaft eingegangenes Verlangen von Aktionären im Sinne von § 122 Abs. 2 ist unverzüglich nach seinem Eingang bei der Gesellschaft in gleicher Weise zugänglich zu machen.
+
 ### § 125 — Mitteilungen für die Aktionäre und an Aufsichtsratsmitglieder
 
 (1) Der Vorstand einer Gesellschaft, die nicht ausschließlich Namensaktien ausgegeben hat, hat die Einberufung der Hauptversammlung mindestens 21 Tage vor derselben wie folgt mitzuteilen:
@@ -1557,6 +1717,8 @@ Bei börsennotierten Gesellschaften müssen alsbald nach der Einberufung der Hau
 2. den Aktionären und Intermediären, die die Mitteilung verlangt haben, und
 
 3. den Vereinigungen von Aktionären, die die Mitteilung verlangt haben oder die in der letzten Hauptversammlung Stimmrechte ausgeübt haben.
+
+Der Tag der Mitteilung ist nicht mitzurechnen. Ist die Tagesordnung nach § 122 Abs. 2 zu ändern, so ist bei börsennotierten Gesellschaften die geänderte Tagesordnung mitzuteilen. In der Mitteilung ist auf die Möglichkeiten der Ausübung des Stimmrechts durch einen Bevollmächtigten, auch durch eine Vereinigung von Aktionären, hinzuweisen. Bei börsennotierten Gesellschaften sind einem Vorschlag zur Wahl von Aufsichtsratsmitgliedern Angaben zu deren Mitgliedschaft in anderen gesetzlich zu bildenden Aufsichtsräten beizufügen; Angaben zu ihrer Mitgliedschaft in vergleichbaren in- und ausländischen Kontrollgremien von Wirtschaftsunternehmen sollen beigefügt werden.
 
 (2) Die gleiche Mitteilung hat der Vorstand einer Gesellschaft, die Namensaktien ausgegeben hat, den zu Beginn des 21. Tages vor der Hauptversammlung im Aktienregister Eingetragenen zu machen sowie den Aktionären und Intermediären, die die Mitteilung verlangt haben, und den Vereinigungen von Aktionären, die die Mitteilung verlangt oder die in der letzten Hauptversammlung Stimmrechte ausgeübt haben.
 
@@ -1585,6 +1747,8 @@ Bei börsennotierten Gesellschaften müssen alsbald nach der Einberufung der Hau
 6. wenn der Aktionär zu erkennen gibt, daß er an der Hauptversammlung nicht teilnehmen und sich nicht vertreten lassen wird, oder
 
 7. wenn der Aktionär in den letzten zwei Jahren in zwei Hauptversammlungen einen von ihm mitgeteilten Gegenantrag nicht gestellt hat oder nicht hat stellen lassen.
+
+Die Begründung braucht nicht zugänglich gemacht zu werden, wenn sie insgesamt mehr als 5 000 Zeichen beträgt.
 
 (3) Stellen mehrere Aktionäre zu demselben Gegenstand der Beschlußfassung Gegenanträge, so kann der Vorstand die Gegenanträge und ihre Begründungen zusammenfassen.
 
@@ -1650,6 +1814,8 @@ Für den Vorschlag eines Aktionärs zur Wahl von Aufsichtsratsmitgliedern oder v
 
 3. die Zahl der für einen Beschluss abgegebenen Stimmen, Gegenstimmen und gegebenenfalls die Zahl der Enthaltungen.
 
+Abweichend von Satz 2 kann der Versammlungsleiter die Feststellung über die Beschlussfassung für jeden Beschluss darauf beschränken, dass die erforderliche Mehrheit erreicht wurde, falls kein Aktionär eine umfassende Feststellung gemäß Satz 2 verlangt.
+
 (3) Die Belege über die Einberufung der Versammlung sind der Niederschrift als Anlage beizufügen, wenn sie nicht unter Angabe ihres Inhalts in der Niederschrift aufgeführt sind.
 
 (4) Die Niederschrift ist von dem Notar zu unterschreiben. Die Zuziehung von Zeugen ist nicht nötig.
@@ -1706,6 +1872,8 @@ Für den Vorschlag eines Aktionärs zur Wahl von Aufsichtsratsmitgliedern oder v
 
 7. soweit die Auskunft auf der Internetseite der Gesellschaft über mindestens sieben Tage vor Beginn und in der Hauptversammlung durchgängig zugänglich ist.
 
+Aus anderen Gründen darf die Auskunft nicht verweigert werden.
+
 (4) Ist einem Aktionär wegen seiner Eigenschaft als Aktionär eine Auskunft außerhalb der Hauptversammlung gegeben worden, so ist sie jedem anderen Aktionär auf dessen Verlangen in der Hauptversammlung zu geben, auch wenn sie zur sachgemäßen Beurteilung des Gegenstands der Tagesordnung nicht erforderlich ist. Im Fall der virtuellen Hauptversammlung ist zu gewährleisten, dass jeder elektronisch zu der Versammlung zugeschaltete Aktionär sein Verlangen nach Satz 1 im Wege der elektronischen Kommunikation übermitteln kann. Der Vorstand darf die Auskunft nicht nach Absatz 3 Satz 1 Nr. 1 bis 4 verweigern. Die Sätze 1 bis 3 gelten nicht, wenn ein Tochterunternehmen (§ 290 Abs. 1, 2 des Handelsgesetzbuchs), ein Gemeinschaftsunternehmen (§ 310 Abs. 1 des Handelsgesetzbuchs) oder ein assoziiertes Unternehmen (§ 311 Abs. 1 des Handelsgesetzbuchs) die Auskunft einem Mutterunternehmen (§ 290 Abs. 1, 2 des Handelsgesetzbuchs) zum Zwecke der Einbeziehung der Gesellschaft in den Konzernabschluß des Mutterunternehmens erteilt und die Auskunft für diesen Zweck benötigt wird.
 
 (5) Wird einem Aktionär eine Auskunft verweigert, so kann er verlangen, daß seine Frage und der Grund, aus dem die Auskunft verweigert worden ist, in die Niederschrift über die Verhandlung aufgenommen werden. Im Fall der virtuellen Hauptversammlung ist zu gewährleisten, dass jeder elektronisch zu der Versammlung zugeschaltete Aktionär sein Verlangen nach Satz 1 im Wege der elektronischen Kommunikation übermitteln kann.
@@ -1719,6 +1887,8 @@ Für den Vorschlag eines Aktionärs zur Wahl von Aufsichtsratsmitgliedern oder v
 1. jeder Aktionär, dem die verlangte Auskunft nicht gegeben worden ist,
 
 2. jeder Aktionär, der Widerspruch im Wege elektronischer Kommunikation erklärt hat, wenn über den Gegenstand der Tagesordnung, auf den sich die Auskunft bezog, Beschluss gefasst worden ist.
+
+Der Antrag ist binnen zwei Wochen nach der Hauptversammlung zu stellen, in der die Auskunft abgelehnt worden ist.
 
 (3) § 99 Abs. 1, 3 Satz 1, 2 und 4 bis 6 sowie Abs. 5 Satz 1 und 3 gilt entsprechend. Die Beschwerde findet nur statt, wenn das Landgericht sie in der Entscheidung für zulässig erklärt. § 70 Abs. 2 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit ist entsprechend anzuwenden.
 
@@ -1748,11 +1918,25 @@ Für den Vorschlag eines Aktionärs zur Wahl von Aufsichtsratsmitgliedern oder v
 
 (1) Im Sinne der §§ 134b bis 135 ist
 
-1. institutioneller Anleger: a)ein Unternehmen mit Erlaubnis zum Betrieb der Lebensversicherung im Sinne des § 8 Absatz 1 in Verbindung mit Anlage 1 Nummer 19 bis 24 des Versicherungsaufsichtsgesetzes,b)ein Unternehmen mit Erlaubnis zum Betrieb der Rückversicherung im Sinne des § 8 Absatz 1 und 4 des Versicherungsaufsichtsgesetzes, sofern sich diese Tätigkeiten auf Lebensversicherungsverpflichtungen beziehen,c)eine Einrichtung der betrieblichen Altersversorgung gemäß den §§ 232 bis 244d des Versicherungsaufsichtsgesetzes; ein Unternehmen mit Erlaubnis zum Betrieb der Lebensversicherung im Sinne des § 8 Absatz 1 in Verbindung mit Anlage 1 Nummer 19 bis 24 des Versicherungsaufsichtsgesetzes, ein Unternehmen mit Erlaubnis zum Betrieb der Rückversicherung im Sinne des § 8 Absatz 1 und 4 des Versicherungsaufsichtsgesetzes, sofern sich diese Tätigkeiten auf Lebensversicherungsverpflichtungen beziehen, eine Einrichtung der betrieblichen Altersversorgung gemäß den §§ 232 bis 244d des Versicherungsaufsichtsgesetzes;
+1. institutioneller Anleger:
 
-2. Vermögensverwalter: a)ein Finanzdienstleistungsinstitut mit Erlaubnis zur Erbringung der Finanzportfolioverwaltung im Sinne des § 1 Absatz 1a Satz 2 Nummer 3 des Kreditwesengesetzes,b)ein Wertpapierinstitut mit Erlaubnis zur Erbringung der Finanzportfolioverwaltung im Sinne des § 2 Absatz 2 Nummer 9 des Wertpapierinstitutsgesetzes,c)eine Kapitalverwaltungsgesellschaft mit Erlaubnis gemäß § 20 Absatz 1 des Kapitalanlagegesetzbuchs; ein Finanzdienstleistungsinstitut mit Erlaubnis zur Erbringung der Finanzportfolioverwaltung im Sinne des § 1 Absatz 1a Satz 2 Nummer 3 des Kreditwesengesetzes, ein Wertpapierinstitut mit Erlaubnis zur Erbringung der Finanzportfolioverwaltung im Sinne des § 2 Absatz 2 Nummer 9 des Wertpapierinstitutsgesetzes, eine Kapitalverwaltungsgesellschaft mit Erlaubnis gemäß § 20 Absatz 1 des Kapitalanlagegesetzbuchs;
+a) ein Unternehmen mit Erlaubnis zum Betrieb der Lebensversicherung im Sinne des § 8 Absatz 1 in Verbindung mit Anlage 1 Nummer 19 bis 24 des Versicherungsaufsichtsgesetzes,
 
-3. Stimmrechtsberater: ein Unternehmen, das gewerbsmäßig und entgeltlich Offenlegungen und andere Informationen von börsennotierten Gesellschaften analysiert, um Anleger zu Zwecken der Stimmausübung durch Recherchen, Beratungen oder Stimmempfehlungen zu informieren.
+b) ein Unternehmen mit Erlaubnis zum Betrieb der Rückversicherung im Sinne des § 8 Absatz 1 und 4 des Versicherungsaufsichtsgesetzes, sofern sich diese Tätigkeiten auf Lebensversicherungsverpflichtungen beziehen,
+
+c) eine Einrichtung der betrieblichen Altersversorgung gemäß den §§ 232 bis 244d des Versicherungsaufsichtsgesetzes;
+
+2. Vermögensverwalter:
+
+a) ein Finanzdienstleistungsinstitut mit Erlaubnis zur Erbringung der Finanzportfolioverwaltung im Sinne des § 1 Absatz 1a Satz 2 Nummer 3 des Kreditwesengesetzes,
+
+b) ein Wertpapierinstitut mit Erlaubnis zur Erbringung der Finanzportfolioverwaltung im Sinne des § 2 Absatz 2 Nummer 9 des Wertpapierinstitutsgesetzes,
+
+c) eine Kapitalverwaltungsgesellschaft mit Erlaubnis gemäß § 20 Absatz 1 des Kapitalanlagegesetzbuchs;
+
+3. Stimmrechtsberater:
+
+ein Unternehmen, das gewerbsmäßig und entgeltlich Offenlegungen und andere Informationen von börsennotierten Gesellschaften analysiert, um Anleger zu Zwecken der Stimmausübung durch Recherchen, Beratungen oder Stimmempfehlungen zu informieren.
 
 (2) Für institutionelle Anleger, Vermögensverwalter und Stimmrechtsberater sind die §§ 134b bis 135 nur anwendbar, soweit sie den folgenden Bestimmungen der Richtlinie 2007/36/EG des Europäischen Parlaments und des Rates vom 11. Juli 2007 über die Ausübung bestimmter Rechte von Aktionären in börsennotierten Gesellschaften (ABl. L 184 vom 14.7.2007, S. 17), die zuletzt durch die Richtlinie (EU) 2017/828 (ABl. L 132 vom 20.5.2017, S. 1) geändert worden ist, unterfallen:
 
@@ -1802,6 +1986,8 @@ Für den Vorschlag eines Aktionärs zur Wahl von Aufsichtsratsmitgliedern oder v
 
 5. zur Laufzeit der Vereinbarung mit dem Vermögensverwalter.
 
+Wurde zu einzelnen Angaben keine Vereinbarung getroffen, hat der institutionelle Anleger zu erklären, warum dies nicht geschehen ist.
+
 (3) Institutionelle Anleger haben die Informationen nach den Absätzen 1 und 2 im Bundesanzeiger oder auf ihrer Internetseite für einen Zeitraum von mindestens drei Jahren öffentlich zugänglich zu machen und mindestens jährlich zu aktualisieren. Die Veröffentlichung kann auch durch den Vermögensverwalter auf dessen Internetseite oder auf einer anderen kostenfrei und öffentlich zugänglichen Internetseite erfolgen; in diesem Fall genügt die Angabe der Internetseite, auf der die Informationen zu finden sind.
 
 (4) Vermögensverwalter, die eine Vereinbarung nach Absatz 2 geschlossen haben, haben den institutionellen Anlegern jährlich zu berichten, wie ihre Anlagestrategie und deren Umsetzung mit dieser Vereinbarung im Einklang stehen und zur mittel- bis langfristigen Wertentwicklung der Vermögenswerte beitragen. Statt des Berichts an den institutionellen Anleger kann auch eine Veröffentlichung des Berichts entsprechend Absatz 3 Satz 2 erfolgen. Der Bericht enthält Angaben
@@ -1845,6 +2031,8 @@ Für den Vorschlag eines Aktionärs zur Wahl von Aufsichtsratsmitgliedern oder v
 1. entsprechend eigenen Abstimmungsvorschlägen (Absätze 2 und 3) oder
 
 2. entsprechend den Vorschlägen des Vorstands oder des Aufsichtsrats oder für den Fall voneinander abweichender Vorschläge den Vorschlägen des Aufsichtsrats (Absatz 4)
+
+vorsehen. Bietet der Intermediär die Stimmrechtsausübung gemäß Satz 4 Nr. 1 oder Nr. 2 an, so hat er sich zugleich zu erbieten, im Rahmen des Zumutbaren und bis auf Widerruf einer Aktionärsvereinigung oder einem sonstigen Vertreter nach Wahl des Aktionärs die zur Stimmrechtsausübung erforderlichen Unterlagen zuzuleiten. Der Intermediär hat den Aktionär jährlich und deutlich hervorgehoben auf die Möglichkeiten des jederzeitigen Widerrufs der Vollmacht und der Änderung des Bevollmächtigten hinzuweisen. Die Erteilung von Weisungen zu den einzelnen Tagesordnungspunkten, die Erteilung und der Widerruf einer generellen Vollmacht nach Satz 4 und eines Auftrags nach Satz 5 einschließlich seiner Änderung sind dem Aktionär durch ein Formblatt oder Bildschirmformular zu erleichtern.
 
 (2) Ein Intermediär, der das Stimmrecht auf Grund einer Vollmacht nach Absatz 1 Satz 4 Nr. 1 ausüben will, hat dem Aktionär rechtzeitig eigene Vorschläge für die Ausübung des Stimmrechts zu den einzelnen Gegenständen der Tagesordnung zugänglich zu machen. Bei diesen Vorschlägen hat sich der Intermediär vom Interesse des Aktionärs leiten zu lassen und organisatorische Vorkehrungen dafür zu treffen, dass Eigeninteressen aus anderen Geschäftsbereichen nicht einfließen; er hat ein Mitglied der Geschäftsleitung zu benennen, das die Einhaltung dieser Pflichten sowie die ordnungsgemäße Ausübung des Stimmrechts und deren Dokumentation zu überwachen hat. Zusammen mit seinen Vorschlägen hat der Intermediär darauf hinzuweisen, dass er das Stimmrecht entsprechend den eigenen Vorschlägen ausüben werde, wenn der Aktionär nicht rechtzeitig eine andere Weisung erteilt. Gehört ein Vorstandsmitglied oder ein Mitarbeiter des Intermediärs dem Aufsichtsrat der Gesellschaft oder ein Vorstandsmitglied oder ein Mitarbeiter der Gesellschaft dem Aufsichtsrat des Intermediärs an, so hat der Intermediär hierauf hinzuweisen. Gleiches gilt, wenn der Intermediär an der Gesellschaft eine Beteiligung hält, die nach § 33 des Wertpapierhandelsgesetzes meldepflichtig ist, oder einem Konsortium angehörte, das die innerhalb von fünf Jahren zeitlich letzte Emission von Wertpapieren der Gesellschaft übernommen hat.
 
@@ -1890,8 +2078,7 @@ Hat ein Aktionär einen Vorschlag zur Wahl von Aufsichtsratsmitgliedern nach § 
 
 In diesem Gesetz oder in der Satzung vorgeschriebene Sonderbeschlüsse gewisser Aktionäre sind entweder in einer gesonderten Versammlung dieser Aktionäre oder in einer gesonderten Abstimmung zu fassen, soweit das Gesetz nichts anderes bestimmt. Für die Einberufung der gesonderten Versammlung und die Teilnahme an ihr sowie für das Auskunftsrecht gelten die Bestimmungen über die Hauptversammlung, für die Sonderbeschlüsse die Bestimmungen über Hauptversammlungsbeschlüsse sinngemäß. Verlangen Aktionäre, die an der Abstimmung über den Sonderbeschluß teilnehmen können, die Einberufung einer gesonderten Versammlung oder die Bekanntmachung eines Gegenstands zur gesonderten Abstimmung, so genügt es, wenn ihre Anteile, mit denen sie an der Abstimmung über den Sonderbeschluß teilnehmen können, zusammen den zehnten Teil der Anteile erreichen, aus denen bei der Abstimmung über den Sonderbeschluß das Stimmrecht ausgeübt werden kann.
 
-## Sechster Unterabschnitt: Vorzugsaktien
-ohne Stimmrecht
+## Sechster Unterabschnitt: Vorzugsaktien ohne Stimmrecht
 
 ### § 139 — Wesen
 
@@ -1919,8 +2106,7 @@ ohne Stimmrecht
 
 (4) Ist der Vorzug aufgehoben, so gewähren die Aktien das Stimmrecht.
 
-## Siebenter Unterabschnitt: Sonderprüfung.
-Geltendmachung von Ersatzansprüchen
+## Siebenter Unterabschnitt: Sonderprüfung. Geltendmachung von Ersatzansprüchen
 
 ### § 142 — Bestellung der Sonderprüfer
 
@@ -2036,6 +2222,8 @@ Bestellt das Gericht Sonderprüfer, so trägt die Gesellschaft die Gerichtskoste
 
 3. zur Kapitalerhöhung aus Gesellschaftsmitteln nach den §§ 207 bis 220.
 
+Die Verwendung nach den Nummern 1 und 2 ist nicht zulässig, wenn gleichzeitig Gewinnrücklagen zur Gewinnausschüttung aufgelöst werden.
+
 > (+++ § 150: Zur Anwendung vgl. § 140 Abs. 2 KAGB +++)
 
 ### § 150a — (weggefallen)
@@ -2080,11 +2268,29 @@ Bestellt das Gericht Sonderprüfer, so trägt die Gesellschaft die Gerichtskoste
 
 2. Entnahmen aus der Kapitalrücklage
 
-3. Entnahmen aus Gewinnrücklagena)aus der gesetzlichen Rücklageb)aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmenc)aus satzungsmäßigen Rücklagend)aus anderen Gewinnrücklagen aus der gesetzlichen Rücklage aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen aus satzungsmäßigen Rücklagen aus anderen Gewinnrücklagen
+3. Entnahmen aus Gewinnrücklagen
 
-4. Einstellungen in Gewinnrücklagena)in die gesetzliche Rücklageb)in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmenc)in satzungsmäßige Rücklagend)in andere Gewinnrücklagen in die gesetzliche Rücklage in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen in satzungsmäßige Rücklagen in andere Gewinnrücklagen
+a) aus der gesetzlichen Rücklage
+
+b) aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen
+
+c) aus satzungsmäßigen Rücklagen
+
+d) aus anderen Gewinnrücklagen
+
+4. Einstellungen in Gewinnrücklagen
+
+a) in die gesetzliche Rücklage
+
+b) in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen
+
+c) in satzungsmäßige Rücklagen
+
+d) in andere Gewinnrücklagen
 
 5. Bilanzgewinn/Bilanzverlust.
+
+Die Angaben nach Satz 1 können auch im Anhang gemacht werden.
 
 (2) Von dem Ertrag aus einem Gewinnabführungs- oder Teilgewinnabführungsvertrag ist ein vertraglich zu leistender Ausgleich für außenstehende Gesellschafter abzusetzen; übersteigt dieser den Ertrag, so ist der übersteigende Betrag unter den Aufwendungen aus Verlustübernahme auszuweisen. Andere Beträge dürfen nicht abgesetzt werden.
 
@@ -2170,12 +2376,19 @@ Bestellt das Gericht Sonderprüfer, so trägt die Gesellschaft die Gerichtskoste
 
 ### (XXXX) §§ 163 bis 169
 
-## Zweiter Unterabschnitt: Prüfung durch
-den Aufsichtsrat
+## Zweiter Unterabschnitt: Prüfung durch den Aufsichtsrat
 
 ### § 170 — Vorlage an den Aufsichtsrat
 
 (1) Der Vorstand hat den Jahresabschluß und den Lagebericht unverzüglich nach ihrer Aufstellung dem Aufsichtsrat vorzulegen. Satz 1 gilt entsprechend für einen Einzelabschluss nach § 325 Abs. 2a des Handelsgesetzbuchs sowie bei Mutterunternehmen (§ 290 Abs. 1, 2 des Handelsgesetzbuchs) für den Konzernabschluss und den Konzernlagebericht. Nach Satz 1 vorzulegen sind auch der gesonderte nichtfinanzielle Bericht (§ 289b des Handelsgesetzbuchs), der gesonderte nichtfinanzielle Konzernbericht (§ 315b des Handelsgesetzbuchs), der Ertragsteuerinformationsbericht (§§ 342b, 342c, 342d Absatz 2 Nummer 2 des Handelsgesetzbuchs) und die Erklärung nach § 342d Absatz 2 Nummer 1 des Handelsgesetzbuchs, sofern sie erstellt wurden.
+
+(2) Zugleich hat der Vorstand dem Aufsichtsrat den Vorschlag vorzulegen, den er der Hauptversammlung für die Verwendung des Bilanzgewinns machen will. Der Vorschlag ist, sofern er keine abweichende Gliederung bedingt, wie folgt zu gliedern:
+
+| 1. | Verteilung an die Aktionäre | ... |
+| --- | --- | --- |
+| 2. | Einstellung in Gewinnrücklagen | ... |
+| 3. | Gewinnvortrag | ... |
+| 4. | Bilanzgewinn | ... |
 
 (3) Jedes Aufsichtsratsmitglied hat das Recht, von den Vorlagen und Prüfungsberichten Kenntnis zu nehmen. Die Vorlagen und Prüfungsberichte sind auch jedem Aufsichtsratsmitglied oder, soweit der Aufsichtsrat dies beschlossen hat, den Mitgliedern eines Ausschusses zu übermitteln.
 
@@ -2189,8 +2402,7 @@ den Aufsichtsrat
 
 (4) Die Absätze 1 bis 3 gelten auch hinsichtlich eines Einzelabschlusses nach § 325 Abs. 2a des Handelsgesetzbuchs. Der Vorstand darf den in Satz 1 genannten Abschluss erst nach dessen Billigung durch den Aufsichtsrat offen legen.
 
-## Erster Unterabschnitt: Feststellung
-des Jahresabschlusses
+## Erster Unterabschnitt: Feststellung des Jahresabschlusses
 
 ### § 172 — Feststellung durch Vorstand und Aufsichtsrat
 
@@ -2224,8 +2436,7 @@ Billigt der Aufsichtsrat den Jahresabschluß, so ist dieser festgestellt, sofern
 
 (3) Der Beschluß führt nicht zu einer Änderung des festgestellten Jahresabschlusses.
 
-## Dritter Unterabschnitt: Ordentliche
-Hauptversammlung
+## Dritter Unterabschnitt: Ordentliche Hauptversammlung
 
 ### § 175 — Einberufung
 
@@ -2243,8 +2454,7 @@ Hauptversammlung
 
 (2) Ist der Jahresabschluß von einem Abschlußprüfer zu prüfen, so hat der Abschlußprüfer an den Verhandlungen über die Feststellung des Jahresabschlusses teilzunehmen. Satz 1 gilt entsprechend für die Verhandlungen über die Billigung eines Konzernabschlusses. Der Abschlußprüfer ist nicht verpflichtet, einem Aktionär Auskunft zu erteilen.
 
-## Vierter Abschnitt: Bekanntmachung des
-Jahresabschlusses
+## Vierter Abschnitt: Bekanntmachung des Jahresabschlusses
 
 ### § 177
 
@@ -2354,8 +2564,7 @@ Jahresabschlusses
 
 (5) Als Ausschluß des Bezugsrechts ist es nicht anzusehen, wenn nach dem Beschluß die neuen Aktien von einem Kreditinstitut, einem Wertpapierinstitut oder einem nach § 53 Abs. 1 Satz 1 oder § 53b Abs. 1 Satz 1 oder Abs. 7 des Gesetzes über das Kreditwesen tätigen Unternehmen mit der Verpflichtung übernommen werden sollen, sie den Aktionären zum Bezug anzubieten. Der Vorstand hat dieses Bezugsangebot mit den Angaben gemäß Absatz 2 Satz 1 und einen endgültigen Ausgabebetrag gemäß Absatz 2 Satz 2 bekannt zu machen; gleiches gilt, wenn die neuen Aktien von einem anderen als einem Kreditinstitut, Wertpapierinstitut oder Unternehmen im Sinne des Satzes 1 mit der Verpflichtung übernommen werden sollen, sie den Aktionären zum Bezug anzubieten.
 
-### § 187 — Zusicherung von Rechten auf den Bezug neuer
-Aktien
+### § 187 — Zusicherung von Rechten auf den Bezug neuer Aktien
 
 (1) Rechte auf den Bezug neuer Aktien können nur unter Vorbehalt des Bezugsrechts der Aktionäre zugesichert werden.
 
@@ -2393,8 +2602,7 @@ Mit der Eintragung der Durchführung der Erhöhung des Grundkapitals ist das Gru
 
 Vor der Eintragung der Durchführung der Erhöhung des Grundkapitals können die neuen Anteilsrechte nicht übertragen, neue Aktien und Zwischenscheine nicht ausgegeben werden. Die vorher ausgegebenen neuen Aktien und Zwischenscheine sind nichtig. Für den Schaden aus der Ausgabe sind die Ausgeber den Inhabern als Gesamtschuldner verantwortlich.
 
-## Zweiter Unterabschnitt: Bedingte
-Kapitalerhöhung
+## Zweiter Unterabschnitt: Bedingte Kapitalerhöhung
 
 ### § 192 — Voraussetzungen
 
@@ -2413,6 +2621,8 @@ Kapitalerhöhung
 1. Absatz 2 Nummer 1 beschlossenen Kapitals die Hälfte,
 
 2. Absatz 2 Nummer 3 beschlossenen Kapitals zwanzig vom Hundert
+
+des Grundkapitals, das zur Zeit der Beschlussfassung über die bedingte Kapitalerhöhung vorhanden ist, nicht übersteigen. § 182 Abs. 1 Satz 5 gilt sinngemäß. Satz 1 gilt nicht für eine bedingte Kapitalerhöhung nach Absatz 2 Nummer 1, die nur zu dem Zweck beschlossen wird, der Gesellschaft einen Umtausch zu ermöglichen, zu dem sie für den Fall ihrer drohenden Zahlungsunfähigkeit oder zum Zweck der Abwendung einer Überschuldung berechtigt ist. Ist die Gesellschaft ein Institut im Sinne des § 1 Absatz 1b des Kreditwesengesetzes, gilt Satz 1 ferner nicht für eine bedingte Kapitalerhöhung nach Absatz 2 Nummer 1, die zu dem Zweck beschlossen wird, der Gesellschaft einen Umtausch zur Erfüllung bankaufsichtsrechtlicher oder zum Zweck der Restrukturierung oder Abwicklung erlassener Anforderungen zu ermöglichen. Eine Anrechnung von bedingtem Kapital, auf das Satz 3 oder Satz 4 Anwendung findet, auf sonstiges bedingtes Kapital erfolgt nicht.
 
 (4) Ein Beschluß der Hauptversammlung, der dem Beschluß über die bedingte Kapitalerhöhung entgegensteht, ist nichtig.
 
@@ -2482,8 +2692,7 @@ Vor der Eintragung des Beschlusses über die bedingte Kapitalerhöhung können d
 
 (2) Der Vorstand darf Bezugsaktien gegen Wandelschuldverschreibungen nur ausgeben, wenn der Unterschied zwischen dem Ausgabebetrag der zum Umtausch eingereichten Schuldverschreibungen und dem höheren geringsten Ausgabebetrag der für sie zu gewährenden Bezugsaktien aus einer anderen Gewinnrücklage, soweit sie zu diesem Zweck verwandt werden kann, oder durch Zuzahlung des Umtauschberechtigten gedeckt ist. Dies gilt nicht, wenn der Gesamtbetrag, zu dem die Schuldverschreibungen ausgegeben sind, den geringsten Ausgabebetrag der Bezugsaktien insgesamt erreicht oder übersteigt.
 
-### § 200 — Wirksamwerden der bedingten
-Kapitalerhöhung
+### § 200 — Wirksamwerden der bedingten Kapitalerhöhung
 
 Mit der Ausgabe der Bezugsaktien ist das Grundkapital erhöht.
 
@@ -2497,8 +2706,7 @@ Mit der Ausgabe der Bezugsaktien ist das Grundkapital erhöht.
 
 (4) (weggefallen)
 
-## Dritter Unterabschnitt: Genehmigtes
-Kapital
+## Dritter Unterabschnitt: Genehmigtes Kapital
 
 ### § 202 — Voraussetzungen
 
@@ -2548,8 +2756,7 @@ Kapital
 
 Sind vor Eintragung der Gesellschaft Verträge geschlossen worden, nach denen auf das genehmigte Kapital eine Sacheinlage zu leisten ist, so muß die Satzung die Festsetzungen enthalten, die für eine Ausgabe gegen Sacheinlagen vorgeschrieben sind. Dabei gelten sinngemäß § 27 Abs. 3 und 5, die §§ 32 bis 35, 37 Abs. 4 Nr. 2, 4 und 5, die §§ 37a, 38 Abs. 2 und 3 sowie § 49 über die Gründung der Gesellschaft. An die Stelle der Gründer tritt der Vorstand und an die Stelle der Anmeldung und Eintragung der Gesellschaft die Anmeldung und Eintragung der Durchführung der Erhöhung des Grundkapitals.
 
-## Vierter Unterabschnitt: Kapitalerhöhung aus
-Gesellschaftsmitteln
+## Vierter Unterabschnitt: Kapitalerhöhung aus Gesellschaftsmitteln
 
 ### § 207 — Voraussetzungen
 
@@ -2617,6 +2824,8 @@ Neue Aktien stehen den Aktionären im Verhältnis ihrer Anteile am bisherigen Gr
 
 2. in welchem Verhältnis auf die alten Aktien neue Aktien entfallen.
 
+In der Bekanntmachung ist ferner darauf hinzuweisen, daß die Gesellschaft berechtigt ist, Aktien, die nicht innerhalb eines Jahres seit der Bekanntmachung der Aufforderung abgeholt werden, nach dreimaliger Androhung für Rechnung der Beteiligten zu verkaufen.
+
 (2) Nach Ablauf eines Jahres seit der Bekanntmachung der Aufforderung hat die Gesellschaft den Verkauf der nicht abgeholten Aktien anzudrohen. Die Androhung ist dreimal in Abständen von mindestens einem Monat in den Gesellschaftsblättern bekanntzumachen. Die letzte Bekanntmachung muß vor dem Ablauf von achtzehn Monaten seit der Bekanntmachung der Aufforderung ergehen.
 
 (3) Nach Ablauf eines Jahres seit der letzten Bekanntmachung der Androhung hat die Gesellschaft die nicht abgeholten Aktien für Rechnung der Beteiligten zum Börsenpreis und beim Fehlen eines Börsenpreises durch öffentliche Versteigerung zu verkaufen. § 226 Abs. 3 Satz 2 bis 6 gilt sinngemäß.
@@ -2667,8 +2876,7 @@ Als Anschaffungskosten der vor der Erhöhung des Grundkapitals erworbenen Aktien
 
 (4) Auf Wandelschuldverschreibungen, Gewinnschuldverschreibungen und Genußrechte haben die Aktionäre ein Bezugsrecht. Die §§ 186 und 193 Abs. 2 Nr. 4 gelten sinngemäß.
 
-## Erster Unterabschnitt: Ordentliche
-Kapitalherabsetzung
+## Erster Unterabschnitt: Ordentliche Kapitalherabsetzung
 
 ### § 222 — Voraussetzungen
 
@@ -2716,8 +2924,7 @@ Mit der Eintragung des Beschlusses über die Herabsetzung des Grundkapitals ist 
 
 (2) Die Beschlüsse sind nichtig, wenn sie und die Durchführung der Erhöhung nicht binnen sechs Monaten nach der Beschlußfassung in das Handelsregister eingetragen worden sind. Der Lauf der Frist ist gehemmt, solange eine Anfechtungs- oder Nichtigkeitsklage rechtshängig ist. Die Beschlüsse und die Durchführung der Erhöhung des Grundkapitals sollen nur zusammen in das Handelsregister eingetragen werden.
 
-## Zweiter Unterabschnitt: Vereinfachte
-Kapitalherabsetzung
+## Zweiter Unterabschnitt: Vereinfachte Kapitalherabsetzung
 
 ### § 229 — Voraussetzungen
 
@@ -2731,13 +2938,11 @@ Kapitalherabsetzung
 
 Die Beträge, die aus der Auflösung der Kapital- oder Gewinnrücklagen und aus der Kapitalherabsetzung gewonnen werden, dürfen nicht zu Zahlungen an die Aktionäre und nicht dazu verwandt werden, die Aktionäre von der Verpflichtung zur Leistung von Einlagen zu befreien. Sie dürfen nur verwandt werden, um Wertminderungen auszugleichen, sonstige Verluste zu decken und Beträge in die Kapitalrücklage oder in die gesetzliche Rücklage einzustellen. Auch eine Verwendung zu einem dieser Zwecke ist nur zulässig, soweit sie im Beschluß als Zweck der Herabsetzung angegeben ist.
 
-### § 231 — Beschränkte Einstellung in die Kapitalrücklage und
-in die gesetzliche Rücklage
+### § 231 — Beschränkte Einstellung in die Kapitalrücklage und in die gesetzliche Rücklage
 
 Die Einstellung der Beträge, die aus der Auflösung von anderen Gewinnrücklagen gewonnen werden, in die gesetzliche Rücklage und der Beträge, die aus der Kapitalherabsetzung gewonnen werden, in die Kapitalrücklage ist nur zulässig, soweit die Kapitalrücklage und die gesetzliche Rücklage zusammen zehn vom Hundert des Grundkapitals nicht übersteigen. Als Grundkapital gilt dabei der Nennbetrag, der sich durch die Herabsetzung ergibt, mindestens aber der in § 7 bestimmte Mindestnennbetrag. Bei der Bemessung der zulässigen Höhe bleiben Beträge, die in der Zeit nach der Beschlußfassung über die Kapitalherabsetzung in die Kapitalrücklage einzustellen sind, auch dann außer Betracht, wenn ihre Zahlung auf einem Beschluß beruht, der zugleich mit dem Beschluß über die Kapitalherabsetzung gefaßt wird.
 
-### § 232 — Einstellung von Beträgen in die Kapitalrücklage bei zu
-hoch angenommenen Verlusten
+### § 232 — Einstellung von Beträgen in die Kapitalrücklage bei zu hoch angenommenen Verlusten
 
 Ergibt sich bei Aufstellung der Jahresbilanz für das Geschäftsjahr, in dem der Beschluß über die Kapitalherabsetzung gefaßt wurde, oder für eines der beiden folgenden Geschäftsjahre, daß Wertminderungen und sonstige Verluste in der bei der Beschlußfassung angenommenen Höhe tatsächlich nicht eingetreten oder ausgeglichen waren, so ist der Unterschiedsbetrag in die Kapitalrücklage einzustellen.
 
@@ -2799,8 +3004,7 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 
 (2) Anmeldung und Eintragung der Durchführung der Herabsetzung können mit Anmeldung und Eintragung des Beschlusses über die Herabsetzung verbunden werden.
 
-## Vierter Unterabschnitt: Ausweis der
-Kapitalherabsetzung
+## Vierter Unterabschnitt: Ausweis der Kapitalherabsetzung
 
 ### § 240
 
@@ -2811,6 +3015,8 @@ Der aus der Kapitalherabsetzung gewonnene Betrag ist in der Gewinn- und Verlustr
 2. zur Deckung von sonstigen Verlusten oder
 
 3. zur Einstellung in die Kapitalrücklage
+
+verwandt werden. Ist die Gesellschaft eine kleine Kapitalgesellschaft (§ 267 Absatz 1 des Handelsgesetzbuchs), braucht sie Satz 3 nicht anzuwenden.
 
 > (+++ § 240: Zur Anwendung vgl. § 26g AktGEG +++)
 
@@ -2858,6 +3064,8 @@ Ein Beschluß der Hauptversammlung ist außer in den Fällen des § 192 Abs. 4, 
 
 5. auf Gründe, die ein Verfahren nach § 318 Absatz 3 des Handelsgesetzbuchs rechtfertigen.
 
+Eine Anfechtung kann auf die durch eine technische Störung verursachte Verletzung von Rechten aus Satz 1 Nummer 1 und 2 sowie Vorschriften aus Satz 1 Nummer 3 nur gestützt werden, wenn der Gesellschaft grobe Fahrlässigkeit oder Vorsatz vorzuwerfen ist; in der Satzung kann ein strengerer Verschuldensmaßstab bestimmt werden.
+
 (4) Wegen unrichtiger, unvollständiger oder verweigerter Erteilung von Informationen kann nur angefochten werden, wenn ein objektiv urteilender Aktionär die Erteilung der Information als wesentliche Voraussetzung für die sachgerechte Wahrnehmung seiner Teilnahme- und Mitgliedschaftsrechte angesehen hätte. Auf unrichtige, unvollständige oder unzureichende Informationen in der Hauptversammlung über die Ermittlung, Höhe oder Angemessenheit von Ausgleich, Abfindung, Zuzahlung oder über sonstige Kompensationen kann eine Anfechtungsklage nicht gestützt werden, wenn das Gesetz für Bewertungsrügen ein Spruchverfahren vorsieht.
 
 ### § 244 — Bestätigung anfechtbarer Hauptversammlungsbeschlüsse*.
@@ -2877,6 +3085,8 @@ Zur Anfechtung ist befugt
 4. der Vorstand;
 
 5. jedes Mitglied des Vorstands und des Aufsichtsrats, wenn durch die Ausführung des Beschlusses Mitglieder des Vorstands oder des Aufsichtsrats eine strafbare Handlung oder eine Ordnungswidrigkeit begehen oder wenn sie ersatzpflichtig werden würden.
+
+Im Fall der virtuellen Hauptversammlung gelten alle zu der Versammlung elektronisch zugeschalteten Aktionäre als erschienen im Sinne des Satzes 1 Nummer 1.
 
 ### § 246 — Anfechtungsklage
 
@@ -2930,8 +3140,7 @@ Wird der Anfechtungsprozess beendet, hat die börsennotierte Gesellschaft die Ve
 
 (2) Mehrere Nichtigkeitsprozesse sind zur gleichzeitigen Verhandlung und Entscheidung zu verbinden. Nichtigkeits- und Anfechtungsprozesse können verbunden werden.
 
-## Zweiter Unterabschnitt: Nichtigkeit
-bestimmter Hauptversammlungsbeschlüsse
+## Zweiter Unterabschnitt: Nichtigkeit bestimmter Hauptversammlungsbeschlüsse
 
 ### § 250 — Nichtigkeit der Wahl von Aufsichtsratsmitgliedern
 
@@ -2975,15 +3184,13 @@ bestimmter Hauptversammlungsbeschlüsse
 
 (2) Wird die Wahl eines Aufsichtsratsmitglieds durch die Hauptversammlung durch rechtskräftiges Urteil für nichtig erklärt, so wirkt das Urteil für und gegen alle Aktionäre sowie die Mitglieder des Vorstands und Aufsichtsrats, auch wenn sie nicht Partei sind. Im Fall des § 251 Abs. 2 Satz 2 wirkt das Urteil auch für und gegen die nach dieser Vorschrift anfechtungsberechtigten Betriebsräte, Gewerkschaften und Spitzenorganisationen, auch wenn sie nicht Partei sind.
 
-### § 253 — Nichtigkeit des Beschlusses über die Verwendung des
-Bilanzgewinns
+### § 253 — Nichtigkeit des Beschlusses über die Verwendung des Bilanzgewinns
 
 (1) Der Beschluß über die Verwendung des Bilanzgewinns ist außer in den Fällen des § 173 Abs. 3, des § 217 Abs. 2 und des § 241 nur dann nichtig, wenn die Feststellung des Jahresabschlusses, auf dem er beruht, nichtig ist. Die Nichtigkeit des Beschlusses aus diesem Grund kann nicht mehr geltend gemacht werden, wenn die Nichtigkeit der Feststellung des Jahresabschlusses nicht mehr geltend gemacht werden kann.
 
 (2) Für die Klage auf Feststellung der Nichtigkeit gegen die Gesellschaft gilt § 249.
 
-### § 254 — Anfechtung des Beschlusses über die Verwendung des
-Bilanzgewinns
+### § 254 — Anfechtung des Beschlusses über die Verwendung des Bilanzgewinns
 
 (1) Der Beschluß über die Verwendung des Bilanzgewinns kann außer nach § 243 auch angefochten werden, wenn die Hauptversammlung aus dem Bilanzgewinn Beträge in Gewinnrücklagen einstellt oder als Gewinn vorträgt, die nicht nach Gesetz oder Satzung von der Verteilung unter die Aktionäre ausgeschlossen sind, obwohl die Einstellung oder der Gewinnvortrag bei vernünftiger kaufmännischer Beurteilung nicht notwendig ist, um die Lebens- und Widerstandsfähigkeit der Gesellschaft für einen hinsichtlich der wirtschaftlichen und finanziellen Notwendigkeiten übersehbaren Zeitraum zu sichern und dadurch unter die Aktionäre kein Gewinn in Höhe von mindestens vier vom Hundert des Grundkapitals abzüglich von noch nicht eingeforderten Einlagen verteilt werden kann.
 
@@ -3006,6 +3213,8 @@ Bilanzgewinns
 2. ein Verstoß gegen das Verbot der Marktmanipulation nach Artikel 15 der Verordnung (EU) Nr. 596/2014 vorliegt, der den Börsenkurs beeinflusst hat oder hierzu geeignet war oder
 
 3. für die Aktien der Aktiengesellschaft während der letzten drei Monate vor Ablauf des der Entscheidung über die Ausgabe der neuen Aktien vorausgehenden Tages an weniger als einem Drittel der Börsentage Börsenkurse festgestellt wurden und mehrere nacheinander festgestellte Börsenkurse um mehr als 5 Prozent voneinander abweichen.
+
+Für die Berechnung des Börsenkurses ist § 5 Absatz 1 bis 3 der WpÜG-Angebotsverordnung entsprechend anzuwenden mit der Maßgabe, dass anstelle der Veröffentlichung nach § 10 Absatz 1 Satz 1 oder § 35 Absatz 1 Satz 1 des Wertpapiererwerbs- und Übernahmegesetzes der Ablauf des der Entscheidung über die Ausgabe der neuen Aktien vorausgehenden Tages tritt. Ist der Börsenkurs an diesem Tag niedriger, ist dieser Börsenkurs maßgeblich. Satz 3 Nummer 1 und 2 ist nicht anzuwenden, sofern der Verstoß oder die Manipulation keine oder nur unwesentliche Auswirkungen auf den nach Satz 4 errechneten Kurs hatten.
 
 (6) Die Ausgleichszahlung ist nach Ablauf des Tages, an dem die Eintragung der Durchführung der Kapitalerhöhung erfolgt ist, mit jährlich 5 Prozentpunkten über dem jeweiligen Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs zu verzinsen. Die Geltendmachung eines weiteren Schadens ist nicht ausgeschlossen.
 
@@ -3041,6 +3250,8 @@ Bilanzgewinns
 
 2. die Angabe des auf Grund der gerichtlichen Entscheidung oder des Vergleichs zu gewährenden Nennbetrags, bei Stückaktien die Zahl der zu gewährenden Aktien.
 
+§ 182 Absatz 4 sowie die §§ 186, 187 und 203 Absatz 3 sind nicht anzuwenden.
+
 (3) Die Gesellschaft hat einen Treuhänder zu bestellen. Dieser ist ermächtigt, im eigenen Namen
 
 1. die Ansprüche auf Gewährung zusätzlicher Aktien an die Gesellschaft abzutreten,
@@ -3051,14 +3262,15 @@ Bilanzgewinns
 
 4. alle von den anspruchsberechtigten Aktionären abzugebenden Erklärungen abzugeben, soweit diese für den Erwerb der Aktien erforderlich sind.
 
+§ 35 Absatz 3 ist entsprechend anzuwenden.
+
 (4) Den Anmeldungen nach den §§ 184 und 188 ist in Ausfertigung oder öffentlich beglaubigter Abschrift die gerichtliche Entscheidung oder der gerichtlich protokollierte Vergleich, aus der oder dem sich der zusätzlich zu gewährende Nennbetrag oder bei Stückaktien die Zahl der zusätzlich zu gewährenden Aktien ergibt, beizufügen. § 188 Absatz 3 Nummer 2 ist nicht anzuwenden.
 
 (5) § 182 Absatz 4 sowie die §§ 186, 187 und 203 Absatz 3 sind nicht anzuwenden auf Kapitalerhöhungen, die durchgeführt werden, um zusätzliche Aktien auf Grund gemäß § 255a Absatz 2 Satz 3 ausgeübter Bezugsrechte zu gewähren.
 
 (6) Für den Beschluss über die Kapitalerhöhung nach Absatz 1 gilt § 255 Absatz 2 entsprechend.
 
-## Zweiter Abschnitt: Nichtigkeit des
-festgestellten Jahresabschlusses
+## Zweiter Abschnitt: Nichtigkeit des festgestellten Jahresabschlusses
 
 ### § 256 — Nichtigkeit
 
@@ -3068,7 +3280,13 @@ festgestellten Jahresabschlusses
 
 2. er im Falle einer gesetzlichen Prüfungspflicht nicht nach § 316 Abs. 1 und 3 des Handelsgesetzbuchs geprüft worden ist;
 
-3. er im Falle einer gesetzlichen Prüfungspflicht von Personen geprüft worden ist, die nach § 319 Absatz 1 des Handelsgesetzbuchs oder nach Artikel 25 des Einführungsgesetzes zum Handelsgesetzbuch nicht Abschlussprüfer sind oder aus anderen Gründen als den folgenden nicht zum Abschlussprüfer bestellt sind: a)Verstoß gegen § 319 Absatz 2, 3 oder 4 des Handelsgesetzbuchs,b)Verstoß gegen § 319b Absatz 1 des Handelsgesetzbuchs,c)Verstoß gegen die Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77, L 170 vom 11.6.2014, S. 66), Verstoß gegen § 319 Absatz 2, 3 oder 4 des Handelsgesetzbuchs, Verstoß gegen § 319b Absatz 1 des Handelsgesetzbuchs, Verstoß gegen die Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77, L 170 vom 11.6.2014, S. 66),
+3. er im Falle einer gesetzlichen Prüfungspflicht von Personen geprüft worden ist, die nach § 319 Absatz 1 des Handelsgesetzbuchs oder nach Artikel 25 des Einführungsgesetzes zum Handelsgesetzbuch nicht Abschlussprüfer sind oder aus anderen Gründen als den folgenden nicht zum Abschlussprüfer bestellt sind:
+
+a) Verstoß gegen § 319 Absatz 2, 3 oder 4 des Handelsgesetzbuchs,
+
+b) Verstoß gegen § 319b Absatz 1 des Handelsgesetzbuchs,
+
+c) Verstoß gegen die Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77, L 170 vom 11.6.2014, S. 66),
 
 4. bei seiner Feststellung die Bestimmungen des Gesetzes oder der Satzung über die Einstellung von Beträgen in Kapital- oder Gewinnrücklagen oder über die Entnahme von Beträgen aus Kapital- oder Gewinnrücklagen verletzt worden sind.
 
@@ -3090,21 +3308,21 @@ festgestellten Jahresabschlusses
 
 2. Posten unterbewertet sind und dadurch die Vermögens- und Ertragslage der Gesellschaft vorsätzlich unrichtig wiedergegeben oder verschleiert wird.
 
+Überbewertet sind Aktivposten, wenn sie mit einem höheren Wert, Passivposten, wenn sie mit einem niedrigeren Betrag angesetzt sind, als nach §§ 253 bis 256a des Handelsgesetzbuchs zulässig ist. Unterbewertet sind Aktivposten, wenn sie mit einem niedrigeren Wert, Passivposten, wenn sie mit einem höheren Betrag angesetzt sind, als nach §§ 253 bis 256a des Handelsgesetzbuchs zulässig ist. Bei Kreditinstituten, Finanzdienstleistungsinstituten oder bei Wertpapierinstituten sowie bei Kapitalverwaltungsgesellschaften im Sinn des § 17 des Kapitalanlagegesetzbuchs liegt ein Verstoß gegen die Bewertungsvorschriften nicht vor, soweit die Abweichung nach den für sie geltenden Vorschriften, insbesondere den §§ 340e bis 340g des Handelsgesetzbuchs, zulässig ist; dies gilt entsprechend für Versicherungsunternehmen nach Maßgabe der für sie geltenden Vorschriften, insbesondere der §§ 341b bis 341h des Handelsgesetzbuchs.
+
 (6) Die Nichtigkeit nach Absatz 1 Nr. 1, 3 und 4, Absatz 2, Absatz 3 Nr. 1 und 2, Absatz 4 und 5 kann nicht mehr geltend gemacht werden, wenn seit der Einstellung des Jahresabschlusses in das Unternehmensregister in den Fällen des Absatzes 1 Nr. 3 und 4, des Absatzes 2 und des Absatzes 3 Nr. 1 und 2 sechs Monate, in den anderen Fällen drei Jahre verstrichen sind. Ist bei Ablauf der Frist eine Klage auf Feststellung der Nichtigkeit des Jahresabschlusses rechtshängig, so verlängert sich die Frist, bis über die Klage rechtskräftig entschieden ist oder sie sich auf andere Weise endgültig erledigt hat.
 
 (7) Für die Klage auf Feststellung der Nichtigkeit gegen die Gesellschaft gilt § 249 sinngemäß. Ist für die Gesellschaft als Emittentin von zugelassenen Wertpapieren im Sinne des § 2 Absatz 1 des Wertpapierhandelsgesetzes mit Ausnahme von Anteilen und Aktien an offenen Investmentvermögen im Sinne des § 1 Absatz 4 des Kapitalanlagegesetzbuchs die Bundesrepublik Deutschland der Herkunftsstaat (§ 2 Absatz 13 des Wertpapierhandelsgesetzes), so hat das Gericht der Bundesanstalt für Finanzdienstleistungsaufsicht den Eingang einer Klage auf Feststellung der Nichtigkeit sowie jede rechtskräftige Entscheidung über diese Klage mitzuteilen.
 
 > (+++ § 256: Zur Anwendung vgl. § 26g AktGEG +++)
 
-### § 257 — Anfechtung der Feststellung des Jahresabschlusses durch die
-Hauptversammlung
+### § 257 — Anfechtung der Feststellung des Jahresabschlusses durch die Hauptversammlung
 
 (1) Die Feststellung des Jahresabschlusses durch die Hauptversammlung kann nach § 243 angefochten werden. Die Anfechtung kann jedoch nicht darauf gestützt werden, daß der Inhalt des Jahresabschlusses gegen Gesetz oder Satzung verstößt.
 
 (2) Für die Anfechtung gelten die §§ 244 bis 246, 247 bis 248a. Die Anfechtungsfrist beginnt auch dann mit der Beschlußfassung, wenn der Jahresabschluß nach § 316 Abs. 3 des Handelsgesetzbuchs erneut zu prüfen ist.
 
-## Dritter Abschnitt: Sonderprüfung wegen
-unzulässiger Unterbewertung
+## Dritter Abschnitt: Sonderprüfung wegen unzulässiger Unterbewertung
 
 ### § 258 — Bestellung der Sonderprüfer
 
@@ -3113,6 +3331,8 @@ unzulässiger Unterbewertung
 1. in einem festgestellten Jahresabschluß bestimmte Posten nicht unwesentlich unterbewertet sind (§ 256 Abs. 5 Satz 3) oder
 
 2. der Anhang die vorgeschriebenen Angaben nicht oder nicht vollständig enthält und der Vorstand in der Hauptversammlung die fehlenden Angaben, obwohl nach ihnen gefragt worden ist, nicht gemacht hat und die Aufnahme der Frage in die Niederschrift verlangt worden ist,
+
+so hat das Gericht auf Antrag Sonderprüfer zu bestellen. Die Sonderprüfer haben die bemängelten Posten darauf zu prüfen, ob sie nicht unwesentlich unterbewertet sind. Sie haben den Anhang darauf zu prüfen, ob die vorgeschriebenen Angaben nicht oder nicht vollständig gemacht worden sind und der Vorstand in der Hauptversammlung die fehlenden Angaben, obwohl nach ihnen gefragt worden ist, nicht gemacht hat und die Aufnahme der Frage in die Niederschrift verlangt worden ist.
 
 (1a) Bei Kreditinstituten, Finanzdienstleistungsinstituten oder bei Wertpapierinstituten sowie bei Kapitalverwaltungsgesellschaften im Sinn des § 17 des Kapitalanlagegesetzbuchs kann ein Sonderprüfer nach Absatz 1 nicht bestellt werden, soweit die Unterbewertung oder die fehlenden Angaben im Anhang auf der Anwendung des § 340f des Handelsgesetzbuchs beruhen.
 
@@ -3133,6 +3353,8 @@ unzulässiger Unterbewertung
 1. zu welchem Wert die einzelnen Aktivposten mindestens und mit welchem Betrag die einzelnen Passivposten höchstens anzusetzen waren;
 
 2. um welchen Betrag der Jahresüberschuß sich beim Ansatz dieser Werte oder Beträge erhöht oder der Jahresfehlbetrag sich ermäßigt hätte.
+
+Die Sonderprüfer haben ihrer Beurteilung die Verhältnisse am Stichtag des Jahresabschlusses zugrunde zu legen. Sie haben für den Ansatz der Werte und Beträge nach Nummer 1 diejenige Bewertungs- und Abschreibungsmethode zugrunde zu legen, nach der die Gesellschaft die zu bewertenden Gegenstände oder vergleichbare Gegenstände zuletzt in zulässiger Weise bewertet hat.
 
 (3) Sind nach dem Ergebnis der Prüfung die bemängelten Posten nicht oder nur unwesentlich unterbewertet (§ 256 Abs. 5 Satz 3), so haben die Sonderprüfer am Schluß ihres Berichts in einer abschließenden Feststellung zu erklären, daß nach ihrer pflichtmäßigen Prüfung und Beurteilung die bemängelten Posten nicht unzulässig unterbewertet sind.
 
@@ -3166,8 +3388,7 @@ unzulässiger Unterbewertung
 
 Das Gericht hat der Bundesanstalt für Finanzdienstleistungsaufsicht den Eingang eines Antrags auf Bestellung eines Sonderprüfers, jede rechtskräftige Entscheidung über die Bestellung von Sonderprüfern, den Prüfungsbericht sowie eine rechtskräftige gerichtliche Entscheidung über abschließende Feststellungen der Sonderprüfer nach § 260 mitzuteilen, wenn für die Gesellschaft als Emittentin von zugelassenen Wertpapieren im Sinne des § 2 Absatz 1 des Wertpapierhandelsgesetzes mit Ausnahme von Anteilen und Aktien an offenen Investmentvermögen im Sinne des § 1 Absatz 4 des Kapitalanlagegesetzbuchs die Bundesrepublik Deutschland der Herkunftsstaat (§ 2 Absatz 13 des Wertpapierhandelsgesetzes) ist.
 
-## Erster Unterabschnitt: Auflösungsgründe
-und Anmeldung
+## Erster Unterabschnitt: Auflösungsgründe und Anmeldung
 
 ### § 262 — Auflösungsgründe
 
@@ -3305,8 +3526,7 @@ Die Abwickler haben unter Hinweis auf die Auflösung der Gesellschaft die Gläub
 
 (4) Der Fortsetzungsbeschluß wird erst wirksam, wenn er in das Handelsregister des Sitzes der Gesellschaft eingetragen worden ist. Im Falle des Absatzes 2 Nr. 2 hat der Fortsetzungsbeschluß keine Wirkung, solange er und der Beschluß über die Satzungsänderung nicht in das Handelsregister des Sitzes der Gesellschaft eingetragen worden sind; die beiden Beschlüsse sollen nur zusammen in das Handelsregister eingetragen werden.
 
-## Zweiter Abschnitt: Nichtigerklärung der
-Gesellschaft
+## Zweiter Abschnitt: Nichtigerklärung der Gesellschaft
 
 ### § 275 — Klage auf Nichtigerklärung
 
@@ -3438,6 +3658,8 @@ Für die persönlich haftenden Gesellschafter gelten sinngemäß die für den Vo
 
 6. die Wahl von Abschlußprüfern.
 
+Bei diesen Beschlußfassungen kann ihr Stimmrecht auch nicht durch einen anderen ausgeübt werden.
+
 (2) Die Beschlüsse der Hauptversammlung bedürfen der Zustimmung der persönlich haftenden Gesellschafter, soweit sie Angelegenheiten betreffen, für die bei einer Kommanditgesellschaft das Einverständnis der persönlich haftenden Gesellschafter und der Kommanditisten erforderlich ist. Die Ausübung der Befugnisse, die der Hauptversammlung oder einer Minderheit von Kommanditaktionären bei der Bestellung von Prüfern und der Geltendmachung von Ansprüchen der Gesellschaft aus der Gründung oder der Geschäftsführung zustehen, bedarf nicht der Zustimmung der persönlich haftenden Gesellschafter.
 
 (3) Beschlüsse der Hauptversammlung, die der Zustimmung der persönlich haftenden Gesellschafter bedürfen, sind zum Handelsregister erst einzureichen, wenn die Zustimmung vorliegt. Bei Beschlüssen, die in das Handelsregister einzutragen sind, ist die Zustimmung in der Verhandlungsniederschrift oder in einem Anhang zur Niederschrift zu beurkunden.
@@ -3508,8 +3730,7 @@ Für die persönlich haftenden Gesellschafter gelten sinngemäß die für den Vo
 
 > (+++ § 290: Zur Anwendung vgl. § 140 Abs. 2 KAGB +++)
 
-## Erster Abschnitt: Arten von
-Unternehmensverträgen
+## Erster Abschnitt: Arten von Unternehmensverträgen
 
 ### § 291 — Beherrschungsvertrag. Gewinnabführungsvertrag
 
@@ -3533,8 +3754,7 @@ Unternehmensverträgen
 
 (3) Ein Betriebspacht- oder Betriebsüberlassungsvertrag und der Beschluß, durch den die Hauptversammlung dem Vertrag zugestimmt hat, sind nicht deshalb nichtig, weil der Vertrag gegen die §§ 57, 58 und 60 verstößt. Satz 1 schließt die Anfechtung des Beschlusses wegen dieses Verstoßes nicht aus.
 
-## Zweiter Abschnitt: Abschluß, Änderung
-und Beendigung von Unternehmensverträgen
+## Zweiter Abschnitt: Abschluß, Änderung und Beendigung von Unternehmensverträgen
 
 ### § 293 — Zustimmung der Hauptversammlung
 
@@ -3640,8 +3860,7 @@ Der Vorstand der Gesellschaft hat die Beendigung eines Unternehmensvertrags, den
 
 Auf Grund eines Unternehmensvertrags kann der Gesellschaft nicht die Weisung erteilt werden, den Vertrag zu ändern, aufrechtzuerhalten oder zu beendigen.
 
-## Dritter Abschnitt: Sicherung der
-Gesellschaft und der Gläubiger
+## Dritter Abschnitt: Sicherung der Gesellschaft und der Gläubiger
 
 ### § 300 — Gesetzliche Rücklage
 
@@ -3675,9 +3894,7 @@ Eine Gesellschaft kann, gleichgültig welche Vereinbarungen über die Berechnung
 
 (3) Statt Sicherheit zu leisten, kann der andere Vertragsteil sich für die Forderung verbürgen. § 349 des Handelsgesetzbuchs über den Ausschluß der Einrede der Vorausklage ist nicht anzuwenden.
 
-## Vierter Abschnitt: Sicherung der
-außenstehenden Aktionäre bei Beherrschungs- und
-Gewinnabführungsverträgen
+## Vierter Abschnitt: Sicherung der außenstehenden Aktionäre bei Beherrschungs- und Gewinnabführungsverträgen
 
 ### § 304 — Angemessener Ausgleich
 
@@ -3701,6 +3918,8 @@ Gewinnabführungsverträgen
 
 3. in allen anderen Fällen eine Barabfindung
 
+vorsehen.
+
 (3) Werden als Abfindung Aktien einer anderen Gesellschaft gewährt, so ist die Abfindung als angemessen anzusehen, wenn die Aktien in dem Verhältnis gewährt werden, in dem bei einer Verschmelzung auf eine Aktie der Gesellschaft Aktien der anderen Gesellschaft zu gewähren wären, wobei Spitzenbeträge durch bare Zuzahlungen ausgeglichen werden können. Die angemessene Barabfindung muß die Verhältnisse der Gesellschaft im Zeitpunkt der Beschlußfassung ihrer Hauptversammlung über den Vertrag berücksichtigen. Sie ist nach Ablauf des Tages, an dem der Beherrschungs- oder Gewinnabführungsvertrag wirksam geworden ist, mit jährlich 5 Prozentpunkten über dem jeweiligen Basiszinssatz nach § 247 des Bürgerlichen Gesetzbuchs zu verzinsen; die Geltendmachung eines weiteren Schadens ist nicht ausgeschlossen.
 
 (4) Die Verpflichtung zum Erwerb der Aktien kann befristet werden. Die Frist endet frühestens zwei Monate nach dem Tag, an dem die Eintragung des Bestehens des Vertrags im Handelsregister nach § 10 des Handelsgesetzbuchs bekannt gemacht worden ist. Ist ein Antrag auf Bestimmung des Ausgleichs oder der Abfindung durch das in § 2 des Spruchverfahrensgesetzes bestimmte Gericht gestellt worden, so endet die Frist frühestens zwei Monate nach dem Tag, an dem die Entscheidung über den zuletzt beschiedenen Antrag im Bundesanzeiger bekanntgemacht worden ist.
@@ -3711,13 +3930,11 @@ Gewinnabführungsverträgen
 
 (weggefallen)
 
-### § 307 — Vertragsbeendigung zur Sicherung
-außenstehender Aktionäre
+### § 307 — Vertragsbeendigung zur Sicherung außenstehender Aktionäre
 
 Hat die Gesellschaft im Zeitpunkt der Beschlußfassung ihrer Hauptversammlung über einen Beherrschungs- oder Gewinnabführungsvertrag keinen außenstehenden Aktionär, so endet der Vertrag spätestens zum Ende des Geschäftsjahrs, in dem ein außenstehender Aktionär beteiligt ist.
 
-## Erster Abschnitt: Leitungsmacht und
-Verantwortlichkeit bei Bestehen eines Beherrschungsvertrags
+## Erster Abschnitt: Leitungsmacht und Verantwortlichkeit bei Bestehen eines Beherrschungsvertrags
 
 ### § 308 — Leitungsmacht
 
@@ -3727,8 +3944,7 @@ Verantwortlichkeit bei Bestehen eines Beherrschungsvertrags
 
 (3) Wird der Vorstand angewiesen, ein Geschäft vorzunehmen, das nur mit Zustimmung des Aufsichtsrats der Gesellschaft vorgenommen werden darf, und wird diese Zustimmung nicht innerhalb einer angemessenen Frist erteilt, so hat der Vorstand dies dem herrschenden Unternehmen mitzuteilen. Wiederholt das herrschende Unternehmen nach dieser Mitteilung die Weisung, so ist die Zustimmung des Aufsichtsrats nicht mehr erforderlich; die Weisung darf, wenn das herrschende Unternehmen einen Aufsichtsrat hat, nur mit dessen Zustimmung wiederholt werden.
 
-### § 309 — Verantwortlichkeit der gesetzlichen Vertreter des
-herrschenden Unternehmens
+### § 309 — Verantwortlichkeit der gesetzlichen Vertreter des herrschenden Unternehmens
 
 (1) Besteht ein Beherrschungsvertrag, so haben die gesetzlichen Vertreter (beim Einzelkaufmann der Inhaber) des herrschenden Unternehmens gegenüber der Gesellschaft bei der Erteilung von Weisungen an diese die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters anzuwenden.
 
@@ -3740,8 +3956,7 @@ herrschenden Unternehmens
 
 (5) Die Ansprüche aus diesen Vorschriften verjähren in fünf Jahren.
 
-### § 310 — Verantwortlichkeit der Verwaltungsmitglieder der
-Gesellschaft
+### § 310 — Verantwortlichkeit der Verwaltungsmitglieder der Gesellschaft
 
 (1) Die Mitglieder des Vorstands und des Aufsichtsrats der Gesellschaft haften neben dem Ersatzpflichtigen nach § 309 als Gesamtschuldner, wenn sie unter Verletzung ihrer Pflichten gehandelt haben. Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast.
 
@@ -3751,8 +3966,7 @@ Gesellschaft
 
 (4) § 309 Abs. 3 bis 5 ist anzuwenden.
 
-## Zweiter Abschnitt: Verantwortlichkeit
-bei Fehlen eines Beherrschungsvertrags
+## Zweiter Abschnitt: Verantwortlichkeit bei Fehlen eines Beherrschungsvertrags
 
 ### § 311 — Schranken des Einflusses
 
@@ -3762,8 +3976,7 @@ bei Fehlen eines Beherrschungsvertrags
 
 (3) Die §§ 111a bis 111c bleiben unberührt.
 
-### § 312 — Bericht des Vorstands über Beziehungen zu verbundenen
-Unternehmen
+### § 312 — Bericht des Vorstands über Beziehungen zu verbundenen Unternehmen
 
 (1) Besteht kein Beherrschungsvertrag, so hat der Vorstand einer abhängigen Gesellschaft in den ersten drei Monaten des Geschäftsjahrs einen Bericht über die Beziehungen der Gesellschaft zu verbundenen Unternehmen aufzustellen. In dem Bericht sind alle Rechtsgeschäfte, welche die Gesellschaft im vergangenen Geschäftsjahr mit dem herrschenden Unternehmen oder einem mit ihm verbundenen Unternehmen oder auf Veranlassung oder im Interesse dieser Unternehmen vorgenommen hat, und alle anderen Maßnahmen, die sie auf Veranlassung oder im Interesse dieser Unternehmen im vergangenen Geschäftsjahr getroffen oder unterlassen hat, aufzuführen. Bei den Rechtsgeschäften sind Leistung und Gegenleistung, bei den Maßnahmen die Gründe der Maßnahme und deren Vorteile und Nachteile für die Gesellschaft anzugeben. Bei einem Ausgleich von Nachteilen ist im einzelnen anzugeben, wie der Ausgleich während des Geschäftsjahrs tatsächlich erfolgt ist, oder auf welche Vorteile der Gesellschaft ein Rechtsanspruch gewährt worden ist.
 
@@ -3781,9 +3994,21 @@ Unternehmen
 
 3. bei den im Bericht aufgeführten Maßnahmen keine Umstände für eine wesentlich andere Beurteilung als die durch den Vorstand sprechen.
 
+§ 320 Abs. 1 Satz 2 und Abs. 2 Satz 1 und 2 des Handelsgesetzbuchs gilt sinngemäß. Die Rechte nach dieser Vorschrift hat der Abschlußprüfer auch gegenüber einem Konzernunternehmen sowie gegenüber einem abhängigen oder herrschenden Unternehmen.
+
 (2) Der Abschlußprüfer hat über das Ergebnis der Prüfung schriftlich zu berichten. Stellt er bei der Prüfung des Jahresabschlusses, des Lageberichts und des Berichts über die Beziehungen zu verbundenen Unternehmen fest, daß dieser Bericht unvollständig ist, so hat er auch hierüber zu berichten. Der Abschlußprüfer hat seinen Bericht zu unterzeichnen und dem Aufsichtsrat vorzulegen; dem Vorstand ist vor der Zuleitung Gelegenheit zur Stellungnahme zu geben.
 
 (3) Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so hat der Abschlußprüfer dies durch folgenden Vermerk zum Bericht über die Beziehungen zu verbundenen Unternehmen zu bestätigen:
+
+Nach meiner/unserer pflichtmäßigen Prüfung und Beurteilung bestätige ich/bestätigen wir, daß
+
+1. die tatsächlichen Angaben des Berichts richtig sind,
+
+2. bei den im Bericht aufgeführten Rechtsgeschäften die Leistung der Gesellschaft nicht unangemessen hoch war oder Nachteile ausgeglichen worden sind,
+
+3. bei den im Bericht aufgeführten Maßnahmen keine Umstände für eine wesentlich andere Beurteilung als die durch den Vorstand sprechen.
+
+Führt der Bericht kein Rechtsgeschäft auf, so ist Nummer 2, führt er keine Maßnahme auf, so ist Nummer 3 des Vermerks fortzulassen. Hat der Abschlußprüfer bei keinem im Bericht aufgeführten Rechtsgeschäft festgestellt, daß die Leistung der Gesellschaft unangemessen hoch war, so ist Nummer 2 des Vermerks auf diese Bestätigung zu beschränken.
 
 (4) Sind Einwendungen zu erheben oder hat der Abschlußprüfer festgestellt, daß der Bericht über die Beziehungen zu verbundenen Unternehmen unvollständig ist, so hat er die Bestätigung einzuschränken oder zu versagen. Hat der Vorstand selbst erklärt, daß die Gesellschaft durch bestimmte Rechtsgeschäfte oder Maßnahmen benachteiligt worden ist, ohne daß die Nachteile ausgeglichen worden sind, so ist dies in dem Vermerk anzugeben und der Vermerk auf die übrigen Rechtsgeschäfte oder Maßnahmen zu beschränken.
 
@@ -3809,13 +4034,13 @@ Auf Antrag eines Aktionärs hat das Gericht Sonderprüfer zur Prüfung der gesch
 
 3. der Vorstand selbst erklärt hat, daß die Gesellschaft durch bestimmte Rechtsgeschäfte oder Maßnahmen benachteiligt worden ist, ohne daß die Nachteile ausgeglichen worden sind.
 
-### § 316 — Kein Bericht über Beziehungen zu verbundenen Unternehmen
-bei Gewinnabführungsvertrag
+Liegen sonstige Tatsachen vor, die den Verdacht einer pflichtwidrigen Nachteilszufügung rechtfertigen, kann der Antrag auch von Aktionären gestellt werden, deren Anteile zusammen den Schwellenwert des § 142 Abs. 2 erreichen, wenn sie glaubhaft machen, dass sie seit mindestens drei Monaten vor dem Tage der Antragstellung Inhaber der Aktien sind. Über den Antrag entscheidet das Landgericht, in dessen Bezirk die Gesellschaft ihren Sitz hat. § 142 Abs. 8 gilt entsprechend. Gegen die Entscheidung ist die Beschwerde zulässig. Hat die Hauptversammlung zur Prüfung derselben Vorgänge Sonderprüfer bestellt, so kann jeder Aktionär den Antrag nach § 142 Abs. 4 stellen.
+
+### § 316 — Kein Bericht über Beziehungen zu verbundenen Unternehmen bei Gewinnabführungsvertrag
 
 §§ 312 bis 315 gelten nicht, wenn zwischen der abhängigen Gesellschaft und dem herrschenden Unternehmen ein Gewinnabführungsvertrag besteht.
 
-### § 317 — Verantwortlichkeit des herrschenden Unternehmens und seiner
-gesetzlichen Vertreter
+### § 317 — Verantwortlichkeit des herrschenden Unternehmens und seiner gesetzlichen Vertreter
 
 (1) Veranlaßt ein herrschendes Unternehmen eine abhängige Gesellschaft, mit der kein Beherrschungsvertrag besteht, ein für sie nachteiliges Rechtsgeschäft vorzunehmen oder zu ihrem Nachteil eine Maßnahme zu treffen oder zu unterlassen, ohne daß es den Nachteil bis zum Ende des Geschäftsjahrs tatsächlich ausgleicht oder der abhängigen Gesellschaft einen Rechtsanspruch auf einen zum Ausgleich bestimmten Vorteil gewährt, so ist es der Gesellschaft zum Ersatz des ihr daraus entstehenden Schadens verpflichtet. Es ist auch den Aktionären zum Ersatz des ihnen daraus entstehenden Schadens verpflichtet, soweit sie, abgesehen von einem Schaden, der ihnen durch Schädigung der Gesellschaft zugefügt worden ist, geschädigt worden sind.
 
@@ -3825,8 +4050,7 @@ gesetzlichen Vertreter
 
 (4) § 309 Abs. 3 bis 5 gilt sinngemäß.
 
-### § 318 — Verantwortlichkeit der Verwaltungsmitglieder der
-Gesellschaft
+### § 318 — Verantwortlichkeit der Verwaltungsmitglieder der Gesellschaft
 
 (1) Die Mitglieder des Vorstands der Gesellschaft haften neben den nach § 317 Ersatzpflichtigen als Gesamtschuldner, wenn sie es unter Verletzung ihrer Pflichten unterlassen haben, das nachteilige Rechtsgeschäft oder die nachteilige Maßnahme in dem Bericht über die Beziehungen der Gesellschaft zu verbundenen Unternehmen aufzuführen oder anzugeben, daß die Gesellschaft durch das Rechtsgeschäft oder die Maßnahme benachteiligt wurde und der Nachteil nicht ausgeglichen worden war. Ist streitig, ob sie die Sorgfalt eines ordentlichen und gewissenhaften Geschäftsleiters angewandt haben, so trifft sie die Beweislast.
 
@@ -3852,6 +4076,8 @@ Gesellschaft
 
 3. ein ausführlicher schriftlicher Bericht des Vorstands der zukünftigen Hauptgesellschaft, in dem die Eingliederung rechtlich und wirtschaftlich erläutert und begründet wird (Eingliederungsbericht).
 
+Auf Verlangen ist jedem Aktionär der zukünftigen Hauptgesellschaft unverzüglich und kostenlos eine Abschrift der in Satz 1 bezeichneten Unterlagen zu erteilen. Die Verpflichtungen nach den Sätzen 1 und 2 entfallen, wenn die in Satz 1 bezeichneten Unterlagen für denselben Zeitraum über die Internetseite der zukünftigen Hauptgesellschaft zugänglich sind. In der Hauptversammlung sind diese Unterlagen zugänglich zu machen. Jedem Aktionär ist in der Hauptversammlung auf Verlangen Auskunft auch über alle im Zusammenhang mit der Eingliederung wesentlichen Angelegenheiten der einzugliedernden Gesellschaft zu geben.
+
 (4) Der Vorstand der einzugliedernden Gesellschaft hat die Eingliederung und die Firma der Hauptgesellschaft zur Eintragung in das Handelsregister anzumelden. Der Anmeldung sind die Niederschriften der Hauptversammlungsbeschlüsse und ihre Anlagen in Ausfertigung oder öffentlich beglaubigter Abschrift beizufügen.
 
 (5) Bei der Anmeldung nach Absatz 4 hat der Vorstand zu erklären, daß eine Klage gegen die Wirksamkeit eines Hauptversammlungsbeschlusses nicht oder nicht fristgemäß erhoben oder eine solche Klage rechtskräftig abgewiesen oder zurückgenommen worden ist; hierüber hat der Vorstand dem Registergericht auch nach der Anmeldung Mitteilung zu machen. Liegt die Erklärung nicht vor, so darf die Eingliederung nicht eingetragen werden, es sei denn, daß die klageberechtigten Aktionäre durch notariell beurkundete Verzichtserklärung auf die Klage gegen die Wirksamkeit des Hauptversammlungsbeschlusses verzichten.
@@ -3864,6 +4090,8 @@ Gesellschaft
 
 3. das alsbaldige Wirksamwerden des Hauptversammlungsbeschlusses vorrangig erscheint, weil die vom Antragsteller dargelegten wesentlichen Nachteile für die Gesellschaft und ihre Aktionäre nach freier Überzeugung des Gerichts die Nachteile für den Antragsgegner überwiegen, es sei denn, es liegt eine besondere Schwere des Rechtsverstoßes vor.
 
+Der Beschluß kann in dringenden Fällen ohne mündliche Verhandlung ergehen. Der Beschluss soll spätestens drei Monate nach Antragstellung ergehen; Verzögerungen der Entscheidung sind durch unanfechtbaren Beschluss zu begründen. Die vorgebrachten Tatsachen, aufgrund derer der Beschluß nach Satz 3 ergehen kann, sind glaubhaft zu machen. Über den Antrag entscheidet ein Senat des Oberlandesgerichts, in dessen Bezirk die Gesellschaft ihren Sitz hat. Eine Übertragung auf den Einzelrichter ist ausgeschlossen; einer Güteverhandlung bedarf es nicht. Der Beschluss ist unanfechtbar. Erweist sich die Klage als begründet, so ist die Gesellschaft, die den Beschluß erwirkt hat, verpflichtet, dem Antragsgegner den Schaden zu ersetzen, der ihm aus einer auf dem Beschluß beruhenden Eintragung der Eingliederung entstanden ist. Nach der Eintragung lassen Mängel des Beschlusses seine Durchführung unberührt; die Beseitigung dieser Wirkung der Eintragung kann auch nicht als Schadenersatz verlangt werden.
+
 (7) Mit der Eintragung der Eingliederung in das Handelsregister des Sitzes der Gesellschaft wird die Gesellschaft in die Hauptgesellschaft eingegliedert.
 
 ### § 320 — Eingliederung durch Mehrheitsbeschluß
@@ -3875,6 +4103,8 @@ Gesellschaft
 1. sie die Firma und den Sitz der zukünftigen Hauptgesellschaft enthält,
 
 2. ihr eine Erklärung der zukünftigen Hauptgesellschaft beigefügt ist, in der diese den ausscheidenden Aktionären als Abfindung für ihre Aktien eigene Aktien, im Falle des § 320b Abs. 1 Satz 3 außerdem eine Barabfindung anbietet.
+
+Satz 1 Nr. 2 gilt auch für die Bekanntmachung der zukünftigen Hauptgesellschaft.
 
 (3) Die Eingliederung ist durch einen oder mehrere sachverständige Prüfer (Eingliederungsprüfer) zu prüfen. Diese werden auf Antrag des Vorstands der zukünftigen Hauptgesellschaft vom Gericht ausgewählt und bestellt. § 293a Abs. 3, §§ 293c bis 293e sind sinngemäß anzuwenden.
 
@@ -3910,8 +4140,7 @@ Mit der Eintragung der Eingliederung in das Handelsregister gehen alle Aktien, d
 
 (4) Aus einem gegen die eingegliederte Gesellschaft gerichteten vollstreckbaren Schuldtitel findet die Zwangsvollstreckung gegen die Hauptgesellschaft nicht statt.
 
-### § 323 — Leitungsmacht der Hauptgesellschaft und Verantwortlichkeit
-der Vorstandsmitglieder
+### § 323 — Leitungsmacht der Hauptgesellschaft und Verantwortlichkeit der Vorstandsmitglieder
 
 (1) Die Hauptgesellschaft ist berechtigt, dem Vorstand der eingegliederten Gesellschaft hinsichtlich der Leitung der Gesellschaft Weisungen zu erteilen. § 308 Abs. 2 Satz 1, Abs. 3, §§ 309, 310 gelten sinngemäß. §§ 311 bis 318 sind nicht anzuwenden.
 
@@ -4007,8 +4236,7 @@ In der Hauptversammlung sind die in § 327c Abs. 3 bezeichneten Unterlagen zugä
 
 Die Anfechtung des Übertragungsbeschlusses kann nicht auf § 243 Abs. 2 oder darauf gestützt werden, dass die durch den Hauptaktionär festgelegte Barabfindung nicht angemessen ist. Ist die Barabfindung nicht angemessen, so hat das in § 2 des Spruchverfahrensgesetzes bestimmte Gericht auf Antrag die angemessene Barabfindung zu bestimmen. Das Gleiche gilt, wenn der Hauptaktionär eine Barabfindung nicht oder nicht ordnungsgemäß angeboten hat und eine hierauf gestützte Anfechtungsklage innerhalb der Anfechtungsfrist nicht erhoben, zurückgenommen oder rechtskräftig abgewiesen worden ist.
 
-## Fünfter Teil: Wechselseitig
-beteiligte Unternehmen
+## Fünfter Teil: Wechselseitig beteiligte Unternehmen
 
 ### § 328 — Beschränkung der Rechte
 
@@ -4042,7 +4270,13 @@ beteiligte Unternehmen
 
 2. die große Kapitalgesellschaften (§ 267 Absatz 3 des Handelsgesetzbuchs) sind und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit vom Bund gehalten werden, oder
 
-3. die in der Regel mehr als 500 Arbeitnehmerinnen und Arbeitnehmer haben und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit a)vom Bund gehalten werden oderb)von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden. vom Bund gehalten werden oder von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden.
+3. die in der Regel mehr als 500 Arbeitnehmerinnen und Arbeitnehmer haben und deren Anteile zur Mehrheit von Gesellschaften gehalten werden, deren Anteile ihrerseits zur Mehrheit
+
+a) vom Bund gehalten werden oder
+
+b) von Gesellschaften gehalten werden, bei denen sich die Inhaberschaften an den Anteilen in dieser Weise bis zu Gesellschaften fortsetzen, deren Anteile zur Mehrheit vom Bund gehalten werden.
+
+Anteile, die über ein Sondervermögen des Bundes gehalten werden, bleiben außer Betracht. Dem Bund stehen öffentlich-rechtliche Anstalten des Bundes, die unternehmerisch tätig sind, gleich.
 
 (2) Für Aktiengesellschaften mit Mehrheitsbeteiligung des Bundes gelten
 
@@ -4078,8 +4312,7 @@ Ist die Auflösungsklage erhoben, so kann das Gericht auf Antrag der in § 396 A
 
 Die Entscheidungen des Gerichts sind dem Registergericht mitzuteilen. Dieses trägt sie, soweit sie eintragungspflichtige Rechtsverhältnisse betreffen, in das Handelsregister ein.
 
-## Dritter Teil: Straf- und
-Bußgeldvorschriften. Schlußvorschriften
+## Dritter Teil: Straf- und Bußgeldvorschriften. Schlußvorschriften
 
 ### § 399 — Falsche Angaben
 
@@ -4096,6 +4329,8 @@ Bußgeldvorschriften. Schlußvorschriften
 5. als Abwickler zum Zweck der Eintragung der Fortsetzung der Gesellschaft in dem nach § 274 Abs. 3 zu führenden Nachweis oder
 
 6. als Mitglied des Vorstands einer Aktiengesellschaft oder des Leitungsorgans einer ausländischen juristischen Person in der nach § 37 Abs. 2 Satz 1 oder § 81 Abs. 3 Satz 1 abzugebenden Versicherung oder als Abwickler in der nach § 266 Abs. 3 Satz 1 abzugebenden Versicherung
+
+falsche Angaben macht oder erhebliche Umstände verschweigt.
 
 (2) Ebenso wird bestraft, wer als Mitglied des Vorstands oder des Aufsichtsrats zum Zweck der Eintragung einer Erhöhung des Grundkapitals die in § 210 Abs. 1 Satz 2 vorgeschriebene Erklärung der Wahrheit zuwider abgibt.
 
@@ -4137,6 +4372,8 @@ Bußgeldvorschriften. Schlußvorschriften
 
 2. Prüfer oder Gehilfe eines Prüfers
 
+bekanntgeworden ist, unbefugt offenbart; im Falle der Nummer 2 jedoch nur, wenn die Tat nicht in § 333 des Handelsgesetzbuchs mit Strafe bedroht ist.
+
 (2) Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren, bei börsennotierten Gesellschaften bis zu drei Jahren, oder Geldstrafe. Ebenso wird bestraft, wer ein Geheimnis der in Absatz 1 bezeichneten Art, namentlich ein Betriebs- oder Geschäftsgeheimnis, das ihm unter den Voraussetzungen des Absatzes 1 bekanntgeworden ist, unbefugt verwertet.
 
 (3) Die Tat wird nur auf Antrag der Gesellschaft verfolgt. Hat ein Mitglied des Vorstands oder ein Abwickler die Tat begangen, so ist der Aufsichtsrat, hat ein Mitglied des Aufsichtsrats die Tat begangen, so sind der Vorstand oder die Abwickler antragsberechtigt.
@@ -4165,7 +4402,11 @@ Bußgeldvorschriften. Schlußvorschriften
 
 3. Aktien oder Zwischenscheine ausgibt, die auf einen geringeren als den nach § 8 Abs. 2 Satz 1 zulässigen Mindestnennbetrag lauten oder auf die bei einer Gesellschaft mit Stückaktien ein geringerer anteiliger Betrag des Grundkapitals als der nach § 8 Abs. 3 Satz 3 zulässige Mindestbetrag entfällt,
 
-4. a)entgegen § 71 Abs. 1 Nr. 1 bis 4 oder Abs. 2 eigene Aktien der Gesellschaft erwirbt oder, in Verbindung mit § 71e Abs. 1, als Pfand nimmt,b)zu veräußernde eigene Aktien (§ 71c Abs. 1 und 2) nicht anbietet oderc)die zur Vorbereitung der Beschlußfassung über die Einziehung eigener Aktien (§ 71c Abs. 3) erforderlichen Maßnahmen nicht trifft, entgegen § 71 Abs. 1 Nr. 1 bis 4 oder Abs. 2 eigene Aktien der Gesellschaft erwirbt oder, in Verbindung mit § 71e Abs. 1, als Pfand nimmt, zu veräußernde eigene Aktien (§ 71c Abs. 1 und 2) nicht anbietet oder die zur Vorbereitung der Beschlußfassung über die Einziehung eigener Aktien (§ 71c Abs. 3) erforderlichen Maßnahmen nicht trifft,
+4. a) entgegen § 71 Abs. 1 Nr. 1 bis 4 oder Abs. 2 eigene Aktien der Gesellschaft erwirbt oder, in Verbindung mit § 71e Abs. 1, als Pfand nimmt,
+
+b) zu veräußernde eigene Aktien (§ 71c Abs. 1 und 2) nicht anbietet oder
+
+c) die zur Vorbereitung der Beschlußfassung über die Einziehung eigener Aktien (§ 71c Abs. 3) erforderlichen Maßnahmen nicht trifft,
 
 5. entgegen § 120a Absatz 2 eine Veröffentlichung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vornimmt oder
 
@@ -4233,7 +4474,11 @@ Bußgeldvorschriften. Schlußvorschriften
 
 (5) Verwaltungsbehörde im Sinne des § 36 Absatz 1 Satz 1 des Gesetzes über Ordnungswidrigkeiten ist
 
-1. die Bundesanstalt für Finanzdienstleistungsaufsicht a)in den Fällen des Absatzes 2a Nummer 6, soweit die Handlung ein Geschäft nach § 111c Absatz 1 Satz 1 in Verbindung mit Absatz 3 Satz 1 betrifft, undb)in den Fällen der Absätze 3b und 3c bei Gesellschaften, die Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 2 und 3 des Handelsgesetzbuchs sind, in den Fällen des Absatzes 2a Nummer 6, soweit die Handlung ein Geschäft nach § 111c Absatz 1 Satz 1 in Verbindung mit Absatz 3 Satz 1 betrifft, und in den Fällen der Absätze 3b und 3c bei Gesellschaften, die Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 2 und 3 des Handelsgesetzbuchs sind,
+1. die Bundesanstalt für Finanzdienstleistungsaufsicht
+
+a) in den Fällen des Absatzes 2a Nummer 6, soweit die Handlung ein Geschäft nach § 111c Absatz 1 Satz 1 in Verbindung mit Absatz 3 Satz 1 betrifft, und
+
+b) in den Fällen der Absätze 3b und 3c bei Gesellschaften, die Unternehmen von öffentlichem Interesse nach § 316a Satz 2 Nummer 2 und 3 des Handelsgesetzbuchs sind,
 
 2. das Bundesamt für Justiz in den Fällen der Absätze 3b und 3c, in denen nicht die Bundesanstalt für Finanzdienstleistungsaufsicht nach Nummer 1 Buchstabe b Verwaltungsbehörde ist.
 
@@ -4253,8 +4498,7 @@ Bußgeldvorschriften. Schlußvorschriften
 
 (2) In Strafverfahren, die eine Straftat nach § 404a zum Gegenstand haben, übermittelt die Staatsanwaltschaft im Falle der Erhebung der öffentlichen Klage der Abschlussprüferaufsichtsstelle die das Verfahren abschließende Entscheidung. Ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln.
 
-### § 408 — Strafbarkeit persönlich haftender Gesellschafter einer
-Kommanditgesellschaft auf Aktien
+### § 408 — Strafbarkeit persönlich haftender Gesellschafter einer Kommanditgesellschaft auf Aktien
 
 Die §§ 399 bis 407 gelten sinngemäß für die Kommanditgesellschaft auf Aktien. Soweit sie Vorstandsmitglieder betreffen, gelten sie bei der Kommanditgesellschaft auf Aktien für die persönlich haftenden Gesellschafter.
 

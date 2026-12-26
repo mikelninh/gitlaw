@@ -19,6 +19,8 @@ Bei der Prüfung der Zulässigkeit der Auslieferung ist eine schwere Gewalttat i
 
 3. wenn die Tat grausam oder mit gemeingefährlichen Mitteln begangen
 
+worden ist.
+
 ### Art 3
 
 Dieses Gesetz gilt auch im Land Berlin, sofern das Land Berlin die Anwendung dieses Gesetzes feststellt.

@@ -2,7 +2,8 @@
 
 **Abkürzung:** SchwPestV 1988
 **Ausfertigungsdatum:** 1988-08-03
-**Stand:** Neugefasst durch Bek. v. 8.7.2020 I 1605;
+**Stand:** zuletzt geändert durch Art. 1 V v. 6.11.2020 BAnz AT 09.11.2020 V1, dieser geändert durch Art. 1 V v. 7.4.2021 I 764
+**Hinweis:** Neugefasst durch Bek. v. 8.7.2020 I 1605;
 
 ---
 
@@ -14,19 +15,47 @@
 
 (1) Im Sinne dieser Verordnung liegen vor:
 
-1. Ausbruch der Schweinepest (Klassische oder Europäische Schweinepest), wenn diese a)durch virologische Untersuchung (Virus-, Antigen- oder Genomnachweis),b)im Falle von Sekundärausbrüchen durch klinische, pathologisch-anatomische und epidemiologische Untersuchung oderc)durch serologische Untersuchung (Antikörpernachweis) in Verbindung mit epidemiologischen Anhaltspunktenfestgestellt ist; durch virologische Untersuchung (Virus-, Antigen- oder Genomnachweis), im Falle von Sekundärausbrüchen durch klinische, pathologisch-anatomische und epidemiologische Untersuchung oder durch serologische Untersuchung (Antikörpernachweis) in Verbindung mit epidemiologischen Anhaltspunkten
+1. Ausbruch der Schweinepest (Klassische oder Europäische Schweinepest), wenn diese
 
-2. Verdacht auf Schweinepest, wenn das Ergebnis der a)klinischen,b)pathologisch-anatomischen oderc)serologischenUntersuchung den Ausbruch der Schweinepest befürchten lässt; klinischen, pathologisch-anatomischen oder serologischen
+a) durch virologische Untersuchung (Virus-, Antigen- oder Genomnachweis),
 
-3. Ausbruch der Afrikanischen Schweinepest, wenn diese durch a)virologische Untersuchung (Virus-, Antigen- oder Genomnachweis) oderb)serologische Untersuchung (Antikörpernachweis)festgestellt ist; virologische Untersuchung (Virus-, Antigen- oder Genomnachweis) oder serologische Untersuchung (Antikörpernachweis)
+b) im Falle von Sekundärausbrüchen durch klinische, pathologisch-anatomische und epidemiologische Untersuchung oder
+
+c) durch serologische Untersuchung (Antikörpernachweis) in Verbindung mit epidemiologischen Anhaltspunkten
+
+festgestellt ist;
+
+2. Verdacht auf Schweinepest, wenn das Ergebnis der
+
+a) klinischen,
+
+b) pathologisch-anatomischen oder
+
+c) serologischen
+
+Untersuchung den Ausbruch der Schweinepest befürchten lässt;
+
+3. Ausbruch der Afrikanischen Schweinepest, wenn diese durch
+
+a) virologische Untersuchung (Virus-, Antigen- oder Genomnachweis) oder
+
+b) serologische Untersuchung (Antikörpernachweis)
+
+festgestellt ist;
 
 4. Verdacht auf Afrikanische Schweinepest, wenn das Ergebnis einer klinischen oder pathologisch-anatomischen Untersuchung den Ausbruch der Afrikanischen Schweinepest befürchten lässt.
 
+Satz 1 Nummer 1 Buchstabe c und Nummer 2 Buchstabe c gilt nicht für Schweine, die nachweislich gegen Schweinepest geimpft sind.
+
 (2) Im Sinne dieser Verordnung sind:
 
-1. Betrieb: alle Schweineställe oder sonstigen Standorte zur ständigen oder vorübergehenden Haltung von Schweinen einschließlich der dazugehörigen Nebengebäude und des dazugehörigen Geländes, die hinsichtlich der tatsächlichen Nutzung und der räumlichen Anordnung, insbesondere der Ver- und Entsorgung, eine Einheit bilden, mit Ausnahme von Schlachtstätten und Transportmitteln sowie Gehegen, die größer als 25 Hektar sind, mit Wildschweinebesatz;
+1. Betrieb:
 
-2. gesonderte Betriebsabteilung: ein räumlich und lüftungstechnisch abgegrenzter Bereich eines Betriebs, der auf Grund seiner Struktur, seines Umfangs und seiner Funktion in Bezug auf die Haltung einschließlich der Betreuung, Fütterung und Entsorgung vollständig getrennt von anderen Bereichen des Betriebs ist.
+alle Schweineställe oder sonstigen Standorte zur ständigen oder vorübergehenden Haltung von Schweinen einschließlich der dazugehörigen Nebengebäude und des dazugehörigen Geländes, die hinsichtlich der tatsächlichen Nutzung und der räumlichen Anordnung, insbesondere der Ver- und Entsorgung, eine Einheit bilden, mit Ausnahme von Schlachtstätten und Transportmitteln sowie Gehegen, die größer als 25 Hektar sind, mit Wildschweinebesatz;
+
+2. gesonderte Betriebsabteilung:
+
+ein räumlich und lüftungstechnisch abgegrenzter Bereich eines Betriebs, der auf Grund seiner Struktur, seines Umfangs und seiner Funktion in Bezug auf die Haltung einschließlich der Betreuung, Fütterung und Entsorgung vollständig getrennt von anderen Bereichen des Betriebs ist.
 
 ## Unterabschnitt 1: Allgemeine Schutzmaßregeln
 
@@ -50,6 +79,8 @@ Das Verfüttern von Küchen- und Speiseabfällen an Schweine, die keine Nutztier
 
 2. im Falle des Satzes 2 mit Erreichen des Inlandes
 
+und jeweils spätestens, bevor ein Betrieb oder eine Schlachtstätte erreicht wird, durchzuführen.
+
 (3) Der Transportunternehmer hat Nachweis darüber zu führen, dass die Reinigung und Desinfektion nach dieser Vorschrift durchgeführt worden ist. Der Nachweis ist sechs Monate aufzubewahren. Die Frist beginnt mit Ablauf des Tages, an dem die letzte Eintragung gemacht worden ist.
 
 (4) Die Absätze 1 bis 3 gelten für den Transport von tierischen Nebenprodukten entsprechend.
@@ -62,13 +93,27 @@ Die zuständige Behörde kann, soweit es aus Gründen der Seuchenbekämpfung erf
 
 1. für Schweine eines bestimmten Gebiets eine amtstierärztliche Untersuchung auf Schweinepest oder Afrikanische Schweinepest einschließlich der Entnahme erforderlicher Proben zur Untersuchung,
 
-2. für Schweine, die in einen Betrieb eingestellt werden, a)eine Untersuchung,b)eine Absonderung,c)eine behördliche Beobachtung eine Untersuchung, eine Absonderung, eine behördliche Beobachtung
+2. für Schweine, die in einen Betrieb eingestellt werden,
+
+a) eine Untersuchung,
+
+b) eine Absonderung,
+
+c) eine behördliche Beobachtung
+
+anordnen.
 
 ### § 3a — Weitere behördliche Anordnungen
 
 Die zuständige Behörde kann für ein von ihr bestimmtes Gebiet, soweit es zur Vorbeugung vor der Einschleppung oder zur Erkennung der Schweinepest oder der Afrikanischen Schweinepest erforderlich ist, anordnen, dass Jagdausübungsberechtigte
 
-1. geeignete Maßnahmen zur a)Suche nach verendeten Wildschweinen oderb)verstärkten Bejagung von Wildschweinendurchzuführen haben, Suche nach verendeten Wildschweinen oder verstärkten Bejagung von Wildschweinen
+1. geeignete Maßnahmen zur
+
+a) Suche nach verendeten Wildschweinen oder
+
+b) verstärkten Bejagung von Wildschweinen
+
+durchzuführen haben,
 
 2. jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und für jedes erlegte Wildschwein einen von ihr vorgegebenen Begleitschein auszustellen haben,
 
@@ -76,7 +121,13 @@ Die zuständige Behörde kann für ein von ihr bestimmtes Gebiet, soweit es zur 
 
 4. dafür Sorge zu tragen haben, dass das Aufbrechen der Wildschweine und die Sammlung des Aufbruchs zentral an einem Ort erfolgt und der Aufbruch unschädlich beseitigt wird,
 
-5. jedes verendet aufgefundene Wildschwein der zuständigen Behörde unverzüglich unter Angabe des Fundortes anzuzeigen, nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und a)Proben zur virologischen und serologischen Untersuchung auf Schweinepest oder zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von ihr bestimmten Stelle zuzuleiten haben oderb)zu einer von der zuständigen Behörde bestimmten Stelle zu verbringen haben. Proben zur virologischen und serologischen Untersuchung auf Schweinepest oder zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von ihr bestimmten Stelle zuzuleiten haben oder zu einer von der zuständigen Behörde bestimmten Stelle zu verbringen haben.
+5. jedes verendet aufgefundene Wildschwein der zuständigen Behörde unverzüglich unter Angabe des Fundortes anzuzeigen, nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und
+
+a) Proben zur virologischen und serologischen Untersuchung auf Schweinepest oder zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von ihr bestimmten Stelle zuzuleiten haben oder
+
+b) zu einer von der zuständigen Behörde bestimmten Stelle zu verbringen haben.
+
+Die zuständige Behörde kann ferner die Nutzung von Wildkammern in Betrieben einschränken oder verbieten, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist.
 
 ### § 3b — Amtliche Untersuchungen
 
@@ -85,6 +136,8 @@ Bei amtlichen oder amtlich angeordneten Untersuchungen ist das Diagnosehandbuch 
 1. der Schweinepest nach dem Anhang der Entscheidung 2002/106/EG der Kommission vom 1. Februar 2002 zur Genehmigung eines Diagnosehandbuchs mit Diagnosemethoden, Probenahmeverfahren und Kriterien für die Auswertung von Laboruntersuchungen zur Bestätigung der Klassischen Schweinepest (ABl. EG Nr. L 39, S. 71) oder
 
 2. der Afrikanischen Schweinepest nach dem Anhang der Entscheidung 2003/422/EG der Kommission vom 26. Mai 2003 zur Genehmigung eines Diagnosehandbuchs für die Afrikanische Schweinepest (ABl. EU Nr. L 143, S. 35)
+
+in der jeweils geltenden Fassung anzuwenden.
 
 ## A.: Vor amtlicher Feststellung der Schweinepest und der Afrikanischen Schweinepest
 
@@ -96,11 +149,35 @@ Bei amtlichen oder amtlich angeordneten Untersuchungen ist das Diagnosehandbuch 
 
 2. eine Überprüfung des Bestandsregisters und der Kennzeichnung der Schweine nach der Viehverkehrsverordnung auf Übereinstimmung
 
+an. Ergeben sich auf Grund einer der in Satz 1 Nummer 1 aufgeführten Untersuchungen Anhaltspunkte für einen Ausbruch der Schweinepest oder der Afrikanischen Schweinepest, so ordnet die zuständige Behörde
+
+1. die serologische und virologische Untersuchung weiterer Schweine des Verdachtsbetriebs, die nicht bereits nach Satz 1 Nummer 1 untersucht worden sind, sowie
+
+2. die Tötung und unschädliche Beseitigung aller Schweine des Verdachtsbetriebs
+
+an und führt epidemiologische Nachforschungen durch. Diese Nachforschungen erstrecken sich mindestens auf
+
+1. den Zeitraum, in dem das Virus der Schweinepest oder der Afrikanischen Schweinepest bereits im Betrieb vorhanden gewesen sein kann, bevor der Verdacht angezeigt wurde,
+
+2. die mögliche Ursache der Schweinepest oder der Afrikanischen Schweinepest,
+
+3. die Ermittlung anderer Betriebe, aus denen Schweine in den betroffenen Betrieb oder in die Schweine aus dem betroffenen Betrieb verbracht worden sind,
+
+4. Personen, Fahrzeuge, Schweinefleisch, Sperma und alle Gegenstände, mit denen das Virus in den oder aus dem betroffenen Betrieb verschleppt worden sein kann.
+
+Die zuständige Behörde kann von der Tötungsanordnung nach Satz 2 Nummer 2 absehen, soweit Belange der Seuchenbekämpfung nicht entgegenstehen. In diesem Fall ordnet die zuständige Behörde die behördliche Beobachtung des Verdachtsbetriebs an.
+
 (2) Bis zur Bekanntgabe der Anordnung nach Absatz 1 Satz 1 hat der Tierhalter des Verdachtsbetriebs im Falle des Verdachts auf Schweinepest oder Afrikanische Schweinepest
 
 1. sämtliche Schweine des Betriebs abzusondern,
 
-2. täglich Aufzeichnungen über a)die Besuche betriebsfremder Personen unter Angabe von Namen, Anschrift und Besuchsdatum sowieb)bereits erkrankte, verendete und ansteckungsverdächtige Tiere, getrennt nach Ferkeln, Mast- und Zuchtschweinen,zu machen, die Besuche betriebsfremder Personen unter Angabe von Namen, Anschrift und Besuchsdatum sowie bereits erkrankte, verendete und ansteckungsverdächtige Tiere, getrennt nach Ferkeln, Mast- und Zuchtschweinen,
+2. täglich Aufzeichnungen über
+
+a) die Besuche betriebsfremder Personen unter Angabe von Namen, Anschrift und Besuchsdatum sowie
+
+b) bereits erkrankte, verendete und ansteckungsverdächtige Tiere, getrennt nach Ferkeln, Mast- und Zuchtschweinen,
+
+zu machen,
 
 3. verendete oder getötete Schweine so aufzubewahren, dass sie Witterungseinflüssen nicht ausgesetzt sind und Menschen oder Tiere nicht mit ihnen in Berührung kommen können,
 
@@ -108,15 +185,65 @@ Bei amtlichen oder amtlich angeordneten Untersuchungen ist das Diagnosehandbuch 
 
 5. an den Ein- und Ausgängen der Ställe Matten oder sonstige saugfähige Bodenauflagen auszulegen und sie mit einem wirksamen Desinfektionsmittel zu tränken und feucht zu halten,
 
-6. sicherzustellen, a)dass der Betrieb nur mit Schutzkleidung betreten wird und diese unverzüglich nach Verlassen des Stalls oder sonstigen Standorts abgelegt, gereinigt und desinfiziert oder, im Falle von Einwegschutzkleidung, unverzüglich nach Gebrauch so beseitigt wird, dass eine Seuchenverbreitung vermieden wird,b)dass Schuhwerk vor dem Betreten und Verlassen des Betriebs sowie nach Verlassen eines Stalls oder sonstigen Standorts gereinigt und desinfiziert wird,c)dass Schweine weder in den noch aus dem Betrieb verbracht werden,d)dass aa)Schweinefleisch, Schweinefleischerzeugnisse,bb)Sperma, Eizellen und Embryonen von Schweinen,cc)Dung, flüssige Stallabgänge und Einstreu,dd)Futtermittel,ee)Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann,ff)Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind,nicht aus dem Betrieb verbracht werden. dass der Betrieb nur mit Schutzkleidung betreten wird und diese unverzüglich nach Verlassen des Stalls oder sonstigen Standorts abgelegt, gereinigt und desinfiziert oder, im Falle von Einwegschutzkleidung, unverzüglich nach Gebrauch so beseitigt wird, dass eine Seuchenverbreitung vermieden wird, dass Schuhwerk vor dem Betreten und Verlassen des Betriebs sowie nach Verlassen eines Stalls oder sonstigen Standorts gereinigt und desinfiziert wird, dass Schweine weder in den noch aus dem Betrieb verbracht werden, dass aa)Schweinefleisch, Schweinefleischerzeugnisse,bb)Sperma, Eizellen und Embryonen von Schweinen,cc)Dung, flüssige Stallabgänge und Einstreu,dd)Futtermittel,ee)Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann,ff)Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind,nicht aus dem Betrieb verbracht werden. Schweinefleisch, Schweinefleischerzeugnisse, Sperma, Eizellen und Embryonen von Schweinen, Dung, flüssige Stallabgänge und Einstreu, Futtermittel, Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann, Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind,
+6. sicherzustellen,
+
+a) dass der Betrieb nur mit Schutzkleidung betreten wird und diese unverzüglich nach Verlassen des Stalls oder sonstigen Standorts abgelegt, gereinigt und desinfiziert oder, im Falle von Einwegschutzkleidung, unverzüglich nach Gebrauch so beseitigt wird, dass eine Seuchenverbreitung vermieden wird,
+
+b) dass Schuhwerk vor dem Betreten und Verlassen des Betriebs sowie nach Verlassen eines Stalls oder sonstigen Standorts gereinigt und desinfiziert wird,
+
+c) dass Schweine weder in den noch aus dem Betrieb verbracht werden,
+
+d) dass
+
+aa) Schweinefleisch, Schweinefleischerzeugnisse,
+
+bb) Sperma, Eizellen und Embryonen von Schweinen,
+
+cc) Dung, flüssige Stallabgänge und Einstreu,
+
+dd) Futtermittel,
+
+ee) Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann,
+
+ff) Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind,
+
+nicht aus dem Betrieb verbracht werden.
+
+Die zuständige Behörde kann zur Vermeidung unbilliger Härten Ausnahmen von Satz 1 Nummer 6 Buchstabe c und d genehmigen, soweit Belange der Seuchenbekämpfung nicht entgegenstehen.
 
 (3) Mit der Bekanntgabe der Anordnung nach Absatz 1 Satz 1 gilt für den Verdachtsbetrieb zusätzlich zu Absatz 2 Folgendes:
 
 1. Betriebsfremde Personen dürfen den Betrieb nur mit schriftlicher Genehmigung der zuständigen Behörde betreten.
 
-2. Fahrzeuge dürfen nur mit schriftlicher Genehmigung der zuständigen Behörde in den oder aus dem Betrieb gefahren werden. Transportmittel sind vor dem Verlassen des Betriebs nach näherer Anweisung der zuständigen Behörde a)im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG des Rates vom 23. Oktober 2001 über Maßnahmen der Gemeinschaft zur Bekämpfung der klassischen Schweinepest (ABl. L 316 vom 1.12.2001, S. 5; L 168 vom 27.6.2002, S. 58), die zuletzt durch die Richtlinie 2008/73/EG (ABl. L 219 vom 14.8.2008, S. 40) geändert worden ist, in der jeweils geltenden Fassung,b)im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EGzu reinigen, zu desinfizieren und, soweit erforderlich, zu entwesen. im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG des Rates vom 23. Oktober 2001 über Maßnahmen der Gemeinschaft zur Bekämpfung der klassischen Schweinepest (ABl. L 316 vom 1.12.2001, S. 5; L 168 vom 27.6.2002, S. 58), die zuletzt durch die Richtlinie 2008/73/EG (ABl. L 219 vom 14.8.2008, S. 40) geändert worden ist, in der jeweils geltenden Fassung, im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG
+2. Fahrzeuge dürfen nur mit schriftlicher Genehmigung der zuständigen Behörde in den oder aus dem Betrieb gefahren werden. Transportmittel sind vor dem Verlassen des Betriebs nach näherer Anweisung der zuständigen Behörde
 
-3. Aus dem Betrieb dürfen abweichend von Absatz 2 Satz 1 Nummer 6 Buchstabe d a)Schweinefleisch, Schweinefleischerzeugnisse,b)Sperma, Eizellen, Embryonen von Schweinen,c)Dung, flüssige Stallabgänge und Einstreu,d)Futtermittel,e)Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann,f)Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind,nur mit Genehmigung der zuständigen Behörde – im Falle der Buchstaben a und b jedoch nicht zum Zwecke des innergemeinschaftlichen Handels – verbracht werden, soweit Belange der Seuchenbekämpfung nicht entgegenstehen. Die Genehmigung nach Satz 1 Buchstabe c darf nur erteilt werden, wenn der Dung, die flüssigen Stallabgänge oder die Einstreu a)im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 3 der Richtlinie 2001/89/EG,b)im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 3 der Richtlinie 2002/60/EGdesinfiziert worden sind. Schweinefleisch, Schweinefleischerzeugnisse, Sperma, Eizellen, Embryonen von Schweinen, Dung, flüssige Stallabgänge und Einstreu, Futtermittel, Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann, Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind, im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 3 der Richtlinie 2001/89/EG, im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 3 der Richtlinie 2002/60/EG
+a) im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG des Rates vom 23. Oktober 2001 über Maßnahmen der Gemeinschaft zur Bekämpfung der klassischen Schweinepest (ABl. L 316 vom 1.12.2001, S. 5; L 168 vom 27.6.2002, S. 58), die zuletzt durch die Richtlinie 2008/73/EG (ABl. L 219 vom 14.8.2008, S. 40) geändert worden ist, in der jeweils geltenden Fassung,
+
+b) im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG
+
+zu reinigen, zu desinfizieren und, soweit erforderlich, zu entwesen.
+
+3. Aus dem Betrieb dürfen abweichend von Absatz 2 Satz 1 Nummer 6 Buchstabe d
+
+a) Schweinefleisch, Schweinefleischerzeugnisse,
+
+b) Sperma, Eizellen, Embryonen von Schweinen,
+
+c) Dung, flüssige Stallabgänge und Einstreu,
+
+d) Futtermittel,
+
+e) Wildschweinefleisch und Fleischerzeugnisse aus Wildschweinefleisch, soweit Tatsachen die Annahme rechtfertigen, dass damit der Erreger der Schweinepest oder der Afrikanischen Schweinepest verschleppt werden kann,
+
+f) Gegenstände und Abfälle, die den Erreger der Schweinepest oder der Afrikanischen Schweinepest übertragen können, insbesondere wenn sie mit Schweinen in Berührung gekommen sind,
+
+nur mit Genehmigung der zuständigen Behörde – im Falle der Buchstaben a und b jedoch nicht zum Zwecke des innergemeinschaftlichen Handels – verbracht werden, soweit Belange der Seuchenbekämpfung nicht entgegenstehen. Die Genehmigung nach Satz 1 Buchstabe c darf nur erteilt werden, wenn der Dung, die flüssigen Stallabgänge oder die Einstreu
+
+a) im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 3 der Richtlinie 2001/89/EG,
+
+b) im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 3 der Richtlinie 2002/60/EG
+
+desinfiziert worden sind.
 
 (4) Die zuständige Behörde kann anordnen, dass
 
@@ -144,13 +271,27 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 
 3. die unschädliche Beseitigung von Fleisch, Fleischerzeugnissen, Sperma, Eizellen und Embryonen von Schweinen, das oder die zwischen der mutmaßlichen Einschleppung der Seuche in den Betrieb und ihrer amtlichen Feststellung gewonnen worden ist oder sind, sowie
 
-4. im Falle der Afrikanischen Schweinepest, soweit erforderlich, a)die Suche nach Zecken der Art Ornithodorus erraticus im Seuchenbetrieb und in seiner unmittelbaren Umgebung nach Anhang III der Richtlinie 2002/60/EG,b)die Untersuchung aufgefundener Zecken dieser Art auf das Virus der Afrikanischen Schweinepest die Suche nach Zecken der Art Ornithodorus erraticus im Seuchenbetrieb und in seiner unmittelbaren Umgebung nach Anhang III der Richtlinie 2002/60/EG, die Untersuchung aufgefundener Zecken dieser Art auf das Virus der Afrikanischen Schweinepest
+4. im Falle der Afrikanischen Schweinepest, soweit erforderlich,
+
+a) die Suche nach Zecken der Art Ornithodorus erraticus im Seuchenbetrieb und in seiner unmittelbaren Umgebung nach Anhang III der Richtlinie 2002/60/EG,
+
+b) die Untersuchung aufgefundener Zecken dieser Art auf das Virus der Afrikanischen Schweinepest
+
+an. Im Falle des Satzes 1 Nummer 4 unterrichtet die zuständige Behörde das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) über die Durchführung der Maßnahmen zum Zwecke der Mitteilung an die Europäische Kommission.
 
 (2) Mit Bekanntgabe der Anordnung nach Absatz 1 hat der Tierhalter über die Vorschriften des § 4 Absatz 2 Satz 1 hinaus
 
-1. an den Zufahrten und Eingängen des Betriebs Schilder mit der deutlichen und haltbaren Aufschrift a)im Falle der Schweinepest „Schweinepest – Unbefugter Zutritt verboten“,b)im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Unbefugter Zutritt verboten“gut sichtbar anzubringen, im Falle der Schweinepest „Schweinepest – Unbefugter Zutritt verboten“, im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Unbefugter Zutritt verboten“
+1. an den Zufahrten und Eingängen des Betriebs Schilder mit der deutlichen und haltbaren Aufschrift
+
+a) im Falle der Schweinepest „Schweinepest – Unbefugter Zutritt verboten“,
+
+b) im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Unbefugter Zutritt verboten“
+
+gut sichtbar anzubringen,
 
 2. Hunde und Katzen einzusperren.
+
+Für den Seuchenbetrieb gilt § 4 Absatz 3 Nummer 1, 2 und 3 Satz 1 Buchstabe c, d, e und f und Satz 2 entsprechend.
 
 (3) Unbeschadet des § 4 Absatz 2 dürfen in den oder aus dem Seuchenbetrieb andere Haustiere als Schweine, ausgenommen Bienen, nur mit Genehmigung der zuständigen Behörde verbracht werden.
 
@@ -174,7 +315,13 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 
 (2) Die zuständige Behörde
 
-1. bringt an den Hauptzufahrtswegen zu dem Sperrbezirk Schilder mit der deutlichen und haltbaren Aufschrift a)im Falle der Schweinepest „Schweinepest – Sperrbezirk“,b)im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Sperrbezirk“gut sichtbar an, im Falle der Schweinepest „Schweinepest – Sperrbezirk“, im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Sperrbezirk“
+1. bringt an den Hauptzufahrtswegen zu dem Sperrbezirk Schilder mit der deutlichen und haltbaren Aufschrift
+
+a) im Falle der Schweinepest „Schweinepest – Sperrbezirk“,
+
+b) im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Sperrbezirk“
+
+gut sichtbar an,
 
 2. führt in den im Sperrbezirk gelegenen Betrieben innerhalb von sieben Tagen eine klinische Untersuchung der Schweine durch,
 
@@ -186,7 +333,13 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 
 (3) Mit Bekanntgabe der Festlegung des Sperrbezirks haben Tierhalter im Sperrbezirk
 
-1. der zuständigen Behörde a)unverzüglich die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standortes,b)täglich die Anzahl der jeweils verendeten oder erkrankten, insbesondere fieberhaft erkrankten Schweineanzuzeigen, unverzüglich die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standortes, täglich die Anzahl der jeweils verendeten oder erkrankten, insbesondere fieberhaft erkrankten Schweine
+1. der zuständigen Behörde
+
+a) unverzüglich die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standortes,
+
+b) täglich die Anzahl der jeweils verendeten oder erkrankten, insbesondere fieberhaft erkrankten Schweine
+
+anzuzeigen,
 
 2. sämtliche Schweine abzusondern.
 
@@ -206,7 +359,13 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 
 7. Andere Haustiere als Schweine, ausgenommen Bienen, dürfen nur mit Genehmigung der zuständigen Behörde aus einem oder in einen Betrieb mit Schweinehaltung verbracht werden.
 
-8. Fahrzeuge und Ausrüstungen für den Transport von Schweinen, anderen Tieren oder Gegenständen, die mit dem Seuchenerreger in Kontakt gekommen sein können, sind unverzüglich nach der Benutzung a)im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG,b)im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EGund nach näherer Anweisung der zuständigen Behörde zu reinigen, zu desinfizieren und, soweit erforderlich, zu entwesen. im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG, im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG
+8. Fahrzeuge und Ausrüstungen für den Transport von Schweinen, anderen Tieren oder Gegenständen, die mit dem Seuchenerreger in Kontakt gekommen sein können, sind unverzüglich nach der Benutzung
+
+a) im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG,
+
+b) im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG
+
+und nach näherer Anweisung der zuständigen Behörde zu reinigen, zu desinfizieren und, soweit erforderlich, zu entwesen.
 
 9. § 4 Absatz 2 Satz 1 Nummer 6 Buchstabe a und b und Absatz 3 Nummer 1 gilt entsprechend.
 
@@ -216,7 +375,13 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 
 (2) Die zuständige Behörde
 
-1. bringt an den Hauptzufahrtswegen zu dem Beobachtungsgebiet Schilder mit der deutlichen und haltbaren Aufschrift a)im Falle der Schweinepest „Schweinepest – Beobachtungsgebiet“,b)im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Beobachtungsgebiet“gut sichtbar an, im Falle der Schweinepest „Schweinepest – Beobachtungsgebiet“, im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Beobachtungsgebiet“
+1. bringt an den Hauptzufahrtswegen zu dem Beobachtungsgebiet Schilder mit der deutlichen und haltbaren Aufschrift
+
+a) im Falle der Schweinepest „Schweinepest – Beobachtungsgebiet“,
+
+b) im Falle der Afrikanischen Schweinepest „Afrikanische Schweinepest – Beobachtungsgebiet“
+
+gut sichtbar an,
 
 2. führt in den im Beobachtungsgebiet gelegenen Betrieben, in denen Schweine verendet oder erkrankt sind, eine serologische und virologische Untersuchung der Schweine durch.
 
@@ -232,6 +397,62 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 
 3. in einen anderen Betrieb im Sperrbezirk oder Beobachtungsgebiet
 
+genehmigen. Eine Genehmigung darf nur erteilt werden, wenn
+
+1. im Falle der Schweinepest
+
+a) seit der Grobreinigung und Vordesinfektion des Seuchenbetriebs nach Maßgabe des Anhangs II Nummer 2 Buchstabe a der Richtlinie 2001/89/EG
+
+aa) im Falle des Verbringens aus einem Sperrbezirk mindestens 30 Tage,
+
+bb) im Falle des Verbringens aus einem Beobachtungsgebiet mindestens 21 Tage
+
+vergangen sind,
+
+b) sämtliche Schweine des Betriebs innerhalb von 24 Stunden vor dem Verbringen von der zuständigen Behörde klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind,
+
+2. im Falle der Afrikanischen Schweinepest
+
+a) seit der Grobreinigung, Vordesinfektion und, soweit erforderlich, der vorläufigen Entwesung des Seuchenbetriebs nach Maßgabe des Anhangs II der Richtlinie 2002/60/EG, vorbehaltlich des Satzes 4,
+
+aa) im Falle des Verbringens aus einem Sperrbezirk mindestens 40 Tage,
+
+bb) im Falle des Verbringens aus einem Beobachtungsgebiet mindestens 30 Tage
+
+vergangen sind,
+
+b) sämtliche Schweine des Betriebs innerhalb von 24 Stunden vor dem Verbringen von der zuständigen Behörde klinisch mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind,
+
+3. die Übereinstimmung des Bestandsregisters mit der Kennzeichnung der Schweine nach der Viehverkehrsverordnung von der zuständigen Behörde überprüft worden ist,
+
+4. im Falle des Satzes 1 Nummer 3 der Tierhalter glaubhaft dargelegt hat, dass auf Grund der Dauer der Maßnahmen nach § 11 Absatz 3 und 4 eine ordnungsgemäße Haltung der Schweine gefährdet ist und
+
+5. sichergestellt ist, dass
+
+a) von den Schweinen eine ausreichende Anzahl Proben, im Falle der Schweinepest, für eine serologische und virologische Untersuchung oder, im Falle der Afrikanischen Schweinepest, für eine virologische Untersuchung genommen wird,
+
+b) die Schweine in verplombten Fahrzeugen befördert werden,
+
+c) die Schweine, die geschlachtet werden sollen, in der Schlachtstätte getrennt von anderen Schweinen gehalten und geschlachtet werden,
+
+d) das frische Schweinefleisch und die Schweinefleischerzeugnisse nach Artikel 4 Absatz 1 der Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. L 18 vom 23.1.2003, S. 11), die zuletzt durch den Durchführungsbeschluss 2013/417/EU (ABl. L 206 vom 2.8.2013, S. 13; L 298 vom 8.11.2013, S. 50) geändert worden ist, in der jeweils geltenden Fassung gewonnen, befördert, gelagert, gekennzeichnet und behandelt werden und
+
+e) die Fahrzeuge und die beim Transport benutzten Ausrüstungsgegenstände unverzüglich nach dem Transport von dem Transportunternehmer nach näherer Anweisung der zuständigen Behörde und im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG, im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG gereinigt und desinfiziert werden.
+
+Satz 2 gilt nicht in Fällen, in denen Schlachtschweine aus außerhalb des Sperrbezirks oder Beobachtungsgebiets gelegenen Betrieben mit Genehmigung der für die jeweilige Schlachtstätte zuständigen Behörde
+
+1. in innerhalb des Sperrbezirks oder
+
+2. in innerhalb des Beobachtungsgebiets
+
+gelegene Schlachtstätten zur sofortigen Schlachtung transportiert werden. Die Genehmigung nach Satz 3 Nummer 1 darf nur erteilt werden, wenn zuvor über das Bundesministerium eine Stellungnahme der Europäischen Kommission eingeholt worden ist. Die zuständige Behörde kann die Frist nach Satz 2 Nummer 2 Buchstabe a
+
+1. im Falle des Verbringens aus einem Sperrbezirk auf mindestens 30 Tage,
+
+2. im Falle des Verbringens aus einem Beobachtungsgebiet auf mindestens 21 Tage
+
+verkürzen, wenn die amtlichen oder die amtlich angeordneten Untersuchungen ergeben haben, dass die Afrikanische Schweinepest in dem Betrieb ausgeschlossen werden kann.
+
 (2) Im Falle einer Genehmigung nach
 
 1. Absatz 1 Satz 1 Nummer 1 unterrichtet die für den Betrieb zuständige Behörde die für die Schlachtstätte zuständige Behörde über das Verbringen der Schweine; letztere bestätigt der für den Betrieb zuständigen Behörde die Ankunft der Schweine;
@@ -243,6 +464,18 @@ Die zuständige Behörde macht den Ausbruch der Schweinepest oder der Afrikanisc
 1. sich bereits zum Zeitpunkt der Festlegung des Sperrbezirks im Betrieb befunden hat oder
 
 2. mit Genehmigung der zuständigen Behörde unmittelbar von einer Besamungsstation geliefert worden ist.
+
+Die Genehmigung nach Satz 1 Nummer 2 darf nur erteilt werden, wenn die Besamungsstation außerhalb eines Sperrbezirks liegt oder, sofern sie innerhalb eines Sperrbezirks liegt, wenn
+
+1. alle Eber der Besamungsstation
+
+a) im Falle der Schweinepest im Rahmen einer einmaligen serologischen und virologischen Untersuchung oder, im Falle der Afrikanischen Schweinepest im Rahmen einer einmaligen virologischen Untersuchung und
+
+b) im Rahmen einer täglichen klinischen Untersuchung, die eine rektale Messung der Körpertemperatur einschließt,
+
+mit negativem Ergebnis auf Schweinepest oder Afrikanische Schweinepest untersucht worden sind und
+
+2. sichergestellt ist, dass alle Eber der Besamungsstation im Abstand von nicht mehr als zehn Tagen virologisch auf Schweinepest oder Afrikanische Schweinepest untersucht werden.
 
 ### § 11c — Seuchenausbruch in benachbartem Staat
 
@@ -270,6 +503,8 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 3. die unschädliche Beseitigung von Fleisch, Fleischerzeugnissen, Sperma, Eizellen und Embryonen von Schweinen, das oder die zwischen der mutmaßlichen Einschleppung der Seuche in den Betrieb und der Anordnung der behördlichen Beobachtung nach Absatz 1 gewonnen worden ist oder sind,
 
+an.
+
 ## 5.: Notimpfung bei Hausschweinen
 
 ### § 13
@@ -280,7 +515,27 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 1. Für die Dauer der Anordnung muss der Tierhalter bei der Impfung die erforderliche Hilfe leisten und Schweine, die gegen die Schweinepest geimpft worden sind, unverzüglich und deutlich sichtbar durch Ohrmarken mit den Buchstaben „I.SP“ als geimpft kennzeichnen. Die zuständige Behörde kann anstelle der Kennzeichnung durch Ohrmarken bei Mastschweinen, die aus dem Betrieb nur zur Schlachtung abgegeben werden, eine Körpertätowierung in der Schulterblattregion oder Ohrtätowierung genehmigen oder anordnen.
 
-2. Während des Impfzeitraums und für die Dauer von mindestens sechs Monaten, gerechnet von dem von der zuständigen Behörde bekannt gegebenen Tag der Beendigung der Impfung an, a)dürfen geimpfte Schweine außer zur sofortigen Schlachtung in einer von der zuständigen Behörde bezeichneten, innerhalb oder in der Nähe des Impfgebiets gelegenen Schlachtstätte oder zur sofortigen Tötung und unter amtlicher Aufsicht erfolgenden unschädlichen Beseitigung nicht aus dem Impfgebiet verbracht werden,b)ist frisches Fleisch, das von geimpften Schweinen erschlachtet worden ist, unschädlich zu beseitigen oder, sofern es für den menschlichen Genuss bestimmt ist, aa)nur zum Zwecke des innerstaatlichen Handels abzugeben undbb)mit dem Stempel nach Artikel 4 Absatz 1 der Richtlinie 2002/99/EG zu kennzeichnen und in einem von der zuständigen Behörde bestimmten Betrieb zu behandeln und zu diesem Betrieb in verplombten Transportmitteln zu befördern; die Fahrzeuge und die beim Transport benutzten Ausrüstungsgegenstände sind unverzüglich nach dem Transport von dem Transportunternehmer nach näherer Anweisung der zuständigen Behörde und im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG zu reinigen und zu desinfizieren,c)dürfen Ferkel geimpfter Sauen aus dem Ursprungsbetrieb nur aa)direkt oder über einen von der zuständigen Behörde benannten Betrieb in eine Schlachtstätte zur sofortigen Schlachtung oderbb)in einen anderen Betrieb nach serologischer Untersuchung mit negativem Ergebnis auf Antikörper gegen Schweinepestverbracht werden,d)dürfen Sperma, Eizellen und Embryonen den geimpften Schweinen nicht entnommen werden,e)sind Sperma, Eizellen und Embryonen, die während eines Zeitraums von 30 Tagen vor der Impfung entnommen wurden, unter amtlicher Aufsicht unschädlich zu beseitigen. dürfen geimpfte Schweine außer zur sofortigen Schlachtung in einer von der zuständigen Behörde bezeichneten, innerhalb oder in der Nähe des Impfgebiets gelegenen Schlachtstätte oder zur sofortigen Tötung und unter amtlicher Aufsicht erfolgenden unschädlichen Beseitigung nicht aus dem Impfgebiet verbracht werden, ist frisches Fleisch, das von geimpften Schweinen erschlachtet worden ist, unschädlich zu beseitigen oder, sofern es für den menschlichen Genuss bestimmt ist, aa)nur zum Zwecke des innerstaatlichen Handels abzugeben undbb)mit dem Stempel nach Artikel 4 Absatz 1 der Richtlinie 2002/99/EG zu kennzeichnen und in einem von der zuständigen Behörde bestimmten Betrieb zu behandeln und zu diesem Betrieb in verplombten Transportmitteln zu befördern; die Fahrzeuge und die beim Transport benutzten Ausrüstungsgegenstände sind unverzüglich nach dem Transport von dem Transportunternehmer nach näherer Anweisung der zuständigen Behörde und im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG zu reinigen und zu desinfizieren, nur zum Zwecke des innerstaatlichen Handels abzugeben und mit dem Stempel nach Artikel 4 Absatz 1 der Richtlinie 2002/99/EG zu kennzeichnen und in einem von der zuständigen Behörde bestimmten Betrieb zu behandeln und zu diesem Betrieb in verplombten Transportmitteln zu befördern; die Fahrzeuge und die beim Transport benutzten Ausrüstungsgegenstände sind unverzüglich nach dem Transport von dem Transportunternehmer nach näherer Anweisung der zuständigen Behörde und im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG zu reinigen und zu desinfizieren, dürfen Ferkel geimpfter Sauen aus dem Ursprungsbetrieb nur aa)direkt oder über einen von der zuständigen Behörde benannten Betrieb in eine Schlachtstätte zur sofortigen Schlachtung oderbb)in einen anderen Betrieb nach serologischer Untersuchung mit negativem Ergebnis auf Antikörper gegen Schweinepestverbracht werden, direkt oder über einen von der zuständigen Behörde benannten Betrieb in eine Schlachtstätte zur sofortigen Schlachtung oder in einen anderen Betrieb nach serologischer Untersuchung mit negativem Ergebnis auf Antikörper gegen Schweinepest dürfen Sperma, Eizellen und Embryonen den geimpften Schweinen nicht entnommen werden, sind Sperma, Eizellen und Embryonen, die während eines Zeitraums von 30 Tagen vor der Impfung entnommen wurden, unter amtlicher Aufsicht unschädlich zu beseitigen.
+2. Während des Impfzeitraums und für die Dauer von mindestens sechs Monaten, gerechnet von dem von der zuständigen Behörde bekannt gegebenen Tag der Beendigung der Impfung an,
+
+a) dürfen geimpfte Schweine außer zur sofortigen Schlachtung in einer von der zuständigen Behörde bezeichneten, innerhalb oder in der Nähe des Impfgebiets gelegenen Schlachtstätte oder zur sofortigen Tötung und unter amtlicher Aufsicht erfolgenden unschädlichen Beseitigung nicht aus dem Impfgebiet verbracht werden,
+
+b) ist frisches Fleisch, das von geimpften Schweinen erschlachtet worden ist, unschädlich zu beseitigen oder, sofern es für den menschlichen Genuss bestimmt ist,
+
+aa) nur zum Zwecke des innerstaatlichen Handels abzugeben und
+
+bb) mit dem Stempel nach Artikel 4 Absatz 1 der Richtlinie 2002/99/EG zu kennzeichnen und in einem von der zuständigen Behörde bestimmten Betrieb zu behandeln und zu diesem Betrieb in verplombten Transportmitteln zu befördern; die Fahrzeuge und die beim Transport benutzten Ausrüstungsgegenstände sind unverzüglich nach dem Transport von dem Transportunternehmer nach näherer Anweisung der zuständigen Behörde und im Falle der Schweinepest nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2001/89/EG zu reinigen und zu desinfizieren,
+
+c) dürfen Ferkel geimpfter Sauen aus dem Ursprungsbetrieb nur
+
+aa) direkt oder über einen von der zuständigen Behörde benannten Betrieb in eine Schlachtstätte zur sofortigen Schlachtung oder
+
+bb) in einen anderen Betrieb nach serologischer Untersuchung mit negativem Ergebnis auf Antikörper gegen Schweinepest
+
+verbracht werden,
+
+d) dürfen Sperma, Eizellen und Embryonen den geimpften Schweinen nicht entnommen werden,
+
+e) sind Sperma, Eizellen und Embryonen, die während eines Zeitraums von 30 Tagen vor der Impfung entnommen wurden, unter amtlicher Aufsicht unschädlich zu beseitigen.
 
 ## 6.: Tötung im Sperrbezirk, im Beobachtungsgebiet oder im Impfgebiet
 
@@ -300,7 +555,13 @@ Die zuständige Behörde kann über § 4 Absatz 1 Satz 2 Nummer 2 und § 6 Absat
 
 (4) Mit Bekanntgabe der Festlegung des gefährdeten Bezirks haben Tierhalter im gefährdeten Bezirk
 
-1. der zuständigen Behörde unverzüglich a)die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standorts,b)verendete oder erkrankte, insbesondere fieberhaft erkrankte Schweineanzuzeigen, die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standorts, verendete oder erkrankte, insbesondere fieberhaft erkrankte Schweine
+1. der zuständigen Behörde unverzüglich
+
+a) die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standorts,
+
+b) verendete oder erkrankte, insbesondere fieberhaft erkrankte Schweine
+
+anzuzeigen,
 
 2. die Schweine so abzusondern, dass sie nicht mit Wildschweinen in Berührung kommen können,
 
@@ -330,7 +591,31 @@ Die zuständige Behörde kann über § 4 Absatz 1 Satz 2 Nummer 2 und § 6 Absat
 
 (6) Die zuständige Behörde kann Ausnahmen genehmigen
 
-1. von Absatz 5 Nummer 2 a)für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk aa)in einen Betrieb im gefährdeten Bezirk, soweit die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind, oderbb)unmittelbar zur Schlachtung in eine Schlachtstätte innerhalb des gefährdeten Bezirks,b)für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk in einen Betrieb außerhalb des gefährdeten Bezirks im Inland, soweit aa)die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind,bb)innerhalb von sieben Tagen vor dem Verbringen bei den zu verbringenden Schweinen eine virologische Stichprobenuntersuchung durchgeführt worden ist, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenz von 5 vom Hundert bei den zu verbringenden Schweinen Schweinepest festzustellen, undcc)sichergestellt ist, dass aaa)die Schweine von einer amtstierärztlichen Bescheinigung nach dem Muster der Anlage begleitet werden, aus der sich die Kennzeichnung der Tiere sowie das Vorliegen der Voraussetzungen nach Buchstabe b Doppelbuchstabe aa und bb ergibt,bbb)die Schweine unmittelbar und nicht zusammen mit anderen Schweinen zu dem Bestimmungsbetrieb befördert werden undccc)der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für den Bestimmungsbetrieb zuständigen Behörde unter Angabe des Bestimmungsbetriebs angezeigt wird,oderc)für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk in eine von der zuständigen Behörde benannte Schlachtstätte im Inland, soweit die Schweine nach Verlassen des gefährdeten Bezirks unmittelbar zur Schlachtung verbracht werden und sichergestellt ist, dass der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für die Schlachtstätte zuständigen Behörde unter Angabe der Schlachtstätte angezeigt wird; für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk aa)in einen Betrieb im gefährdeten Bezirk, soweit die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind, oderbb)unmittelbar zur Schlachtung in eine Schlachtstätte innerhalb des gefährdeten Bezirks, in einen Betrieb im gefährdeten Bezirk, soweit die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind, oder unmittelbar zur Schlachtung in eine Schlachtstätte innerhalb des gefährdeten Bezirks, für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk in einen Betrieb außerhalb des gefährdeten Bezirks im Inland, soweit aa)die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind,bb)innerhalb von sieben Tagen vor dem Verbringen bei den zu verbringenden Schweinen eine virologische Stichprobenuntersuchung durchgeführt worden ist, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenz von 5 vom Hundert bei den zu verbringenden Schweinen Schweinepest festzustellen, undcc)sichergestellt ist, dass aaa)die Schweine von einer amtstierärztlichen Bescheinigung nach dem Muster der Anlage begleitet werden, aus der sich die Kennzeichnung der Tiere sowie das Vorliegen der Voraussetzungen nach Buchstabe b Doppelbuchstabe aa und bb ergibt,bbb)die Schweine unmittelbar und nicht zusammen mit anderen Schweinen zu dem Bestimmungsbetrieb befördert werden undccc)der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für den Bestimmungsbetrieb zuständigen Behörde unter Angabe des Bestimmungsbetriebs angezeigt wird,oder die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind, innerhalb von sieben Tagen vor dem Verbringen bei den zu verbringenden Schweinen eine virologische Stichprobenuntersuchung durchgeführt worden ist, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenz von 5 vom Hundert bei den zu verbringenden Schweinen Schweinepest festzustellen, und sichergestellt ist, dass aaa)die Schweine von einer amtstierärztlichen Bescheinigung nach dem Muster der Anlage begleitet werden, aus der sich die Kennzeichnung der Tiere sowie das Vorliegen der Voraussetzungen nach Buchstabe b Doppelbuchstabe aa und bb ergibt,bbb)die Schweine unmittelbar und nicht zusammen mit anderen Schweinen zu dem Bestimmungsbetrieb befördert werden undccc)der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für den Bestimmungsbetrieb zuständigen Behörde unter Angabe des Bestimmungsbetriebs angezeigt wird, die Schweine von einer amtstierärztlichen Bescheinigung nach dem Muster der Anlage begleitet werden, aus der sich die Kennzeichnung der Tiere sowie das Vorliegen der Voraussetzungen nach Buchstabe b Doppelbuchstabe aa und bb ergibt, die Schweine unmittelbar und nicht zusammen mit anderen Schweinen zu dem Bestimmungsbetrieb befördert werden und der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für den Bestimmungsbetrieb zuständigen Behörde unter Angabe des Bestimmungsbetriebs angezeigt wird, für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk in eine von der zuständigen Behörde benannte Schlachtstätte im Inland, soweit die Schweine nach Verlassen des gefährdeten Bezirks unmittelbar zur Schlachtung verbracht werden und sichergestellt ist, dass der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für die Schlachtstätte zuständigen Behörde unter Angabe der Schlachtstätte angezeigt wird;
+1. von Absatz 5 Nummer 2
+
+a) für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk
+
+aa) in einen Betrieb im gefährdeten Bezirk, soweit die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind, oder
+
+bb) unmittelbar zur Schlachtung in eine Schlachtstätte innerhalb des gefährdeten Bezirks,
+
+b) für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk in einen Betrieb außerhalb des gefährdeten Bezirks im Inland, soweit
+
+aa) die Schweine aus einem Betrieb stammen, in dem alle Schweine innerhalb von 24 Stunden vor dem Versand klinisch mit negativem Ergebnis auf Schweinepest untersucht worden sind,
+
+bb) innerhalb von sieben Tagen vor dem Verbringen bei den zu verbringenden Schweinen eine virologische Stichprobenuntersuchung durchgeführt worden ist, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenz von 5 vom Hundert bei den zu verbringenden Schweinen Schweinepest festzustellen, und
+
+cc) sichergestellt ist, dass
+
+aaa) die Schweine von einer amtstierärztlichen Bescheinigung nach dem Muster der Anlage begleitet werden, aus der sich die Kennzeichnung der Tiere sowie das Vorliegen der Voraussetzungen nach Buchstabe b Doppelbuchstabe aa und bb ergibt,
+
+bbb) die Schweine unmittelbar und nicht zusammen mit anderen Schweinen zu dem Bestimmungsbetrieb befördert werden und
+
+ccc) der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für den Bestimmungsbetrieb zuständigen Behörde unter Angabe des Bestimmungsbetriebs angezeigt wird,
+
+oder
+
+c) für das Verbringen von Schweinen aus einem Betrieb im gefährdeten Bezirk in eine von der zuständigen Behörde benannte Schlachtstätte im Inland, soweit die Schweine nach Verlassen des gefährdeten Bezirks unmittelbar zur Schlachtung verbracht werden und sichergestellt ist, dass der Versand mindestens vier Arbeitstage vorher der für den Versandort und der für die Schlachtstätte zuständigen Behörde unter Angabe der Schlachtstätte angezeigt wird;
 
 2. von Absatz 5 Nummer 6 für das Versenden von frischem Wildschweinefleisch oder Fleischerzeugnissen aus frischem Wildschweinefleisch aus dem gefährdeten Bezirk in das sonstige Inland, soweit die Wildschweine, von denen das Fleisch gewonnen worden ist, virologisch mit negativem Ergebnis auf klassische Schweinepest untersucht worden sind.
 
@@ -341,6 +626,8 @@ Die zuständige Behörde kann über § 4 Absatz 1 Satz 2 Nummer 2 und § 6 Absat
 1. Maßnahmen in Bezug auf die verstärkte Bejagung oder Tötung von Wildschweinen einschließlich der Verpflichtung der Jagdausübungsberechtigten zur Mitwirkung und
 
 2. die Reinigung von Personen, Hunden, Fahrzeugen und Gegenständen, die mit Wildschweinen oder Teilen von Wildschweinen in Berührung kommen können,
+
+anordnen.
 
 (9) Liegen gesicherte Anhaltspunkte dafür vor, dass die Schweinepest durch Wildschweine verbreitet wird und ist eine Einschleppung der Schweinepest in ein bisher seuchenfreies Gebiet zu befürchten, kann die zuständige Behörde geeignete jagdliche Maßnahmen zur verstärkten Bejagung auch in diesem Gebiet anordnen.
 
@@ -354,13 +641,27 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 (1) Zur Erkennung der Schweinepest bei Wildschweinen gilt im gefährdeten Bezirk Folgendes:
 
-1. Jagdausübungsberechtigte haben a)jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und einen von ihr vorgegebenen Begleitschein auszustellen;b)von jedem erlegten Wildschwein unverzüglich Proben nach näherer Anweisung der zuständigen Behörde zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen, zu kennzeichnen und zusammen mit dem Tierkörper, dem Aufbruch und dem Begleitschein der durch die zuständige Behörde festgelegten Stelle zuzuführen;c)dafür Sorge zu tragen, dass bei Gesellschaftsjagden das Aufbrechen der Tiere und die Sammlung des Aufbruchs zentral an einem Ort erfolgt;d)jedes verendet aufgefundene Wildschwein aa)unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen undbb)nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Schweinepest zuzuleiten. jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und einen von ihr vorgegebenen Begleitschein auszustellen; von jedem erlegten Wildschwein unverzüglich Proben nach näherer Anweisung der zuständigen Behörde zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen, zu kennzeichnen und zusammen mit dem Tierkörper, dem Aufbruch und dem Begleitschein der durch die zuständige Behörde festgelegten Stelle zuzuführen; dafür Sorge zu tragen, dass bei Gesellschaftsjagden das Aufbrechen der Tiere und die Sammlung des Aufbruchs zentral an einem Ort erfolgt; jedes verendet aufgefundene Wildschwein aa)unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen undbb)nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Schweinepest zuzuleiten. unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen und nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Schweinepest zuzuleiten.
+1. Jagdausübungsberechtigte haben
+
+a) jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und einen von ihr vorgegebenen Begleitschein auszustellen;
+
+b) von jedem erlegten Wildschwein unverzüglich Proben nach näherer Anweisung der zuständigen Behörde zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen, zu kennzeichnen und zusammen mit dem Tierkörper, dem Aufbruch und dem Begleitschein der durch die zuständige Behörde festgelegten Stelle zuzuführen;
+
+c) dafür Sorge zu tragen, dass bei Gesellschaftsjagden das Aufbrechen der Tiere und die Sammlung des Aufbruchs zentral an einem Ort erfolgt;
+
+d) jedes verendet aufgefundene Wildschwein
+
+aa) unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen und
+
+bb) nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen und serologischen Untersuchung auf Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Schweinepest zuzuleiten.
 
 2. Die zuständige Behörde ordnet an, dass der Aufbruch jedes erlegten Wildschweins oder jedes verendet aufgefundene Wildschwein in einem Verarbeitungsbetrieb für Material der Kategorie 1 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 unschädlich zu beseitigen ist.
 
 3. Wird bei einem erlegten Wildschwein Schweinepest auf Grund eines virologischen Untersuchungsergebnisses amtlich festgestellt, so ordnet die zuständige Behörde die unschädliche Beseitigung des Tierkörpers in einem Verarbeitungsbetrieb für Material der Kategorie 1 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 an; sie ordnet die unschädliche Beseitigung weiterer Tierkörper an, wenn diese durch Kontakt kontaminiert sein können.
 
 4. Wird bei einem erlegten Wildschwein ein serologischer Befund (Antikörpernachweis) erhoben, so kann die zuständige Behörde die unschädliche Beseitigung des Tierkörpers in einem Verarbeitungsbetrieb für Material der Kategorie 1 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 anordnen.
+
+Die zuständige Behörde kann anordnen, dass erlegte Wildschweine nur an von ihr bestimmten Stellen aufgebrochen werden dürfen. Die zuständige Behörde kann ferner anordnen, dass verendet aufgefundene Wildschweine abweichend von Satz 1 Nummer 1 Buchstabe d Doppelbuchstabe bb zu einer von ihr bestimmten Stelle verbracht werden.
 
 (2) Zur Erkennung der Schweinepest bei Wildschweinen kann die zuständige Behörde für ein von ihr bestimmtes Gebiet anordnen, dass Jagdausübungsberechtigte
 
@@ -383,6 +684,20 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 1. ein Gebiet um die Abschuss- oder Fundstelle als gefährdetes Gebiet und
 
 2. ein Gebiet um das gefährdete Gebiet als Pufferzone
+
+fest. Bei der Festlegung der in Satz 1 genannten Gebiete berücksichtigt sie, vorbehaltlich der Sätze 3 und 4, die mögliche Weiterverbreitung des Erregers, die Wildschweinepopulation, Tierbewegungen innerhalb der Wildschweinepopulation, natürliche Grenzen sowie Überwachungsmöglichkeiten. Ist bereits
+
+1. ein gefährdetes Gebiet in Teil II des Anhangs des Durchführungsbeschlusses 2014/709/EU oder
+
+2. eine Pufferzone in Teil I des Anhangs des Durchführungsbeschlusses 2014/709/EU
+
+aufgeführt, das oder die im Inland liegt, legt die zuständige Behörde ihrer Gebietsfestlegung nach Satz 1 die im Durchführungsbeschluss 2014/709/EU aufgeführten Gebiete zu Grunde. Die zuständige Behörde ändert ihre Gebietsfestlegungen unter Zugrundelegung des Durchführungsbeschlusses 2014/709/EU, soweit im Falle der Festlegung
+
+1. eines gefährdeten Gebietes nach Satz 1 Nummer 1 in Teil II des Anhangs des Durchführungsbeschlusses 2014/709/EU,
+
+2. einer Pufferzone nach Satz 1 Nummer 2 in Teil I des Anhangs des Durchführungsbeschlusses 2014/709/EU
+
+eine abweichende Gebietsfestlegung getroffen worden ist. Die Festlegung des gefährdeten Gebietes und der Pufferzone sowie deren Änderung oder Aufhebung werden von der zuständigen Behörde öffentlich bekannt gemacht und nachrichtlich im Bundesanzeiger veröffentlicht.
 
 (2a) Ist der Ausbruch der Afrikanischen Schweinepest bei einem Wildschwein amtlich festgestellt, kann die zuständige Behörde einen Teil des gefährdeten Gebietes als Kerngebiet festlegen, soweit dies zur Tierseuchenbekämpfung erforderlich ist. Bei der Festlegung des Kerngebietes berücksichtigt sie die mögliche Weiterverbreitung des Erregers, die Wildschweinepopulation, Tierbewegungen innerhalb der Wildschweinepopulation, natürliche Grenzen sowie Überwachungsmöglichkeiten. Absatz 2 Satz 5 gilt für das Kerngebiet entsprechend mit der Maßgabe, dass eine nachrichtliche Veröffentlichung im Bundesanzeiger unterbleiben kann.
 
@@ -408,9 +723,17 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 3. zu dem Kerngebiet und an geeigneten Stellen Schilder mit der deutlichen und haltbaren Aufschrift „Afrikanische Schweinepest bei Wildschweinen – Kerngebiet“, soweit ein Kerngebiet nach Absatz 2a festgelegt worden ist,
 
+gut sichtbar an.
+
 (4) Mit Bekanntgabe der Festlegung des gefährdeten Gebietes haben Tierhalter im gefährdeten Gebiet
 
-1. der zuständigen Behörde unverzüglich a)die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standorts,b)verendete oder erkrankte, insbesondere fieberhaft erkrankte Schweineanzuzeigen, die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standorts, verendete oder erkrankte, insbesondere fieberhaft erkrankte Schweine
+1. der zuständigen Behörde unverzüglich
+
+a) die Anzahl der gehaltenen Schweine unter Angabe ihrer Nutzungsart und ihres Standorts,
+
+b) verendete oder erkrankte, insbesondere fieberhaft erkrankte Schweine
+
+anzuzeigen,
 
 2. die Schweine so abzusondern, dass sie nicht mit Wildschweinen in Berührung kommen können,
 
@@ -428,7 +751,13 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. Personen, die mit Wildschweinen in Berührung gekommen sind, haben Reinigungs- und Desinfektionsmaßnahmen nach näherer Anweisung der zuständigen Behörde durchzuführen.
 
-3. Nach näherer Anweisung der zuständigen Behörde sind a)Hunde undb)Gegenstände, die bei der Jagd verwendet werden,soweit sie mit Wildschweinen oder Teilen von Wildschweinen in Berührung gekommen sind, im Falle des Buchstaben a durch ihren Halter und im Falle des Buchstaben b durch den Jagdausübungsberechtigten zu reinigen und zu desinfizieren. Hunde und Gegenstände, die bei der Jagd verwendet werden,
+3. Nach näherer Anweisung der zuständigen Behörde sind
+
+a) Hunde und
+
+b) Gegenstände, die bei der Jagd verwendet werden,
+
+soweit sie mit Wildschweinen oder Teilen von Wildschweinen in Berührung gekommen sind, im Falle des Buchstaben a durch ihren Halter und im Falle des Buchstaben b durch den Jagdausübungsberechtigten zu reinigen und zu desinfizieren.
 
 4. Erlegte oder verendet aufgefundene Wildschweine oder deren Teile sowie Gegenstände, mit denen Wildschweine in Berührung gekommen sein können, dürfen nicht in einen Betrieb verbracht werden.
 
@@ -439,6 +768,8 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 1. die Nutzung landwirtschaftlicher oder forstwirtschaftlicher Flächen für längstens sechs Monate beschränken oder verbieten,
 
 2. anordnen, dass auf landwirtschaftlich genutzten Flächen oder Brachflächen Jagdschneisen anzulegen sind.
+
+Eine Anordnung nach Satz 1 Nummer 1 kann erneut getroffen werden.
 
 (5b) Soweit es aus Gründen der Tierseuchenbekämpfung im gefährdeten Gebiet erforderlich ist, kann die zuständige Behörde den Jagdausübungsberechtigten zur Suche nach verendeten Wildschweinen verpflichten. Ist eine unverzügliche und wirksame Suche durch den Jagdausübungsberechtigten nicht sichergestellt, hat dieser eine solche Suche durch andere Personen zu dulden und bei einer solchen Suche mitzuwirken.
 
@@ -456,11 +787,33 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 (1) Zur Erkennung der Afrikanischen Schweinepest bei Wildschweinen gilt im gefährdeten Gebiet und in der Pufferzone Folgendes:
 
-1. Jagdausübungsberechtigte haben a)jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und einen von ihr vorgegebenen Begleitschein auszustellen;b)von jedem erlegten Wildschwein unverzüglich Proben nach näherer Anweisung der zuständigen Behörde zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen, zu kennzeichnen und zusammen mit dem Tierkörper, dem Aufbruch und dem Begleitschein der durch die zuständige Behörde bestimmten Stelle zuzuführen;c)dafür Sorge zu tragen, dass bei Gesellschaftsjagden das Aufbrechen der Tiere und die Sammlung des Aufbruchs zentral an einem Ort erfolgt;d)jedes verendet aufgefundene Wildschwein aa)unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen undbb)nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Afrikanische Schweinepest zuzuleiten. jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und einen von ihr vorgegebenen Begleitschein auszustellen; von jedem erlegten Wildschwein unverzüglich Proben nach näherer Anweisung der zuständigen Behörde zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen, zu kennzeichnen und zusammen mit dem Tierkörper, dem Aufbruch und dem Begleitschein der durch die zuständige Behörde bestimmten Stelle zuzuführen; dafür Sorge zu tragen, dass bei Gesellschaftsjagden das Aufbrechen der Tiere und die Sammlung des Aufbruchs zentral an einem Ort erfolgt; jedes verendet aufgefundene Wildschwein aa)unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen undbb)nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Afrikanische Schweinepest zuzuleiten. unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen und nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Afrikanische Schweinepest zuzuleiten.
+1. Jagdausübungsberechtigte haben
+
+a) jedes erlegte Wildschwein unverzüglich nach näherer Anweisung der zuständigen Behörde zu kennzeichnen und einen von ihr vorgegebenen Begleitschein auszustellen;
+
+b) von jedem erlegten Wildschwein unverzüglich Proben nach näherer Anweisung der zuständigen Behörde zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen, zu kennzeichnen und zusammen mit dem Tierkörper, dem Aufbruch und dem Begleitschein der durch die zuständige Behörde bestimmten Stelle zuzuführen;
+
+c) dafür Sorge zu tragen, dass bei Gesellschaftsjagden das Aufbrechen der Tiere und die Sammlung des Aufbruchs zentral an einem Ort erfolgt;
+
+d) jedes verendet aufgefundene Wildschwein
+
+aa) unverzüglich unter Angabe des Fundortes der zuständigen Behörde anzuzeigen und
+
+bb) nach näherer Anweisung der zuständigen Behörde zu kennzeichnen, Proben zur virologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von der zuständigen Behörde bestimmten Stelle zur Untersuchung auf Afrikanische Schweinepest zuzuleiten.
 
 2. Die zuständige Behörde ordnet an, dass der Aufbruch jedes erlegten Wildschweins oder jedes verendet aufgefundene Wildschwein in einem Verarbeitungsbetrieb für Material der Kategorie 1 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 unschädlich zu beseitigen ist.
 
 3. Wird bei einem erlegten Wildschwein Afrikanische Schweinepest auf Grund eines serologischen oder virologischen Untersuchungsergebnisses amtlich festgestellt, so ordnet die zuständige Behörde die unschädliche Beseitigung des Tierkörpers in einem Verarbeitungsbetrieb für Material der Kategorie 1 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 an; sie ordnet die unschädliche Beseitigung weiterer Tierkörper an, wenn diese durch Kontakt kontaminiert sein können.
+
+Die zuständige Behörde kann anordnen, dass erlegte Wildschweine nur an von ihr bestimmten Stellen aufgebrochen werden dürfen. Die zuständige Behörde kann ferner anordnen, dass
+
+1. verendet aufgefundene Wildschweine abweichend von Satz 1 Nummer 1 Buchstabe d Doppelbuchstabe bb zu einer von ihr bestimmten Stelle verbracht werden,
+
+2. von jedem verendet aufgefundenen Wildschwein nach näherer Anweisung der zuständigen Behörde Proben zur serologischen Untersuchung auf Afrikanische Schweinepest entnommen, gekennzeichnet und die Proben mit einem von der zuständigen Behörde vorgegebenen Begleitschein einer von ihr bestimmten Stelle zur Untersuchung auf Afrikanische Schweinepest zugeleitet werden,
+
+3. erlegte Wildschweine in einem von ihr bestimmten Gebiet in einem Verarbeitungsbetrieb für Material der Kategorie 1 nach Artikel 24 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 1069/2009 unschädlich zu beseitigen sind, soweit dies aus Gründen der Tierseuchenbekämpfung erforderlich ist,
+
+4. Jagdausübungsberechtigte zusätzlich zu den in Satz 1 Nummer 1 Buchstabe b genannten Proben zur virologischen Untersuchung auf Afrikanische Schweinepest nach näherer Anweisung der zuständigen Behörde Proben von erlegten Wildschweinen zur serologischen Untersuchung auf Afrikanische Schweinepest zu entnehmen und zu kennzeichnen haben und diese Proben zusammen mit der Probe für die virologische Untersuchung, dem Tierkörper, dem Aufbruch und dem Begleitschein einer von ihr bestimmten Stelle zur Untersuchung auf Afrikanische Schweinepest zuzuleiten haben.
 
 (2) Zur Erkennung der Afrikanischen Schweinepest bei Wildschweinen kann die zuständige Behörde für ein von ihr bestimmtes Gebiet anordnen, dass Jagdausübungsberechtigte
 
@@ -490,21 +843,81 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 1. die Schweine seit ihrer Geburt oder während eines Zeitraums von mindestens 30 Tagen vor dem Verbringen in dem Betrieb gehalten und innerhalb von 30 Tagen vor dem Verbringen keine Schweine aus einem gefährdeten Gebiet in den Betrieb eingestellt worden sind, und
 
-2. die Schweine a)innerhalb von sieben Tagen vor dem Verbringen virologisch auf das Virus der Afrikanischen Schweinepest und innerhalb von 24 Stunden vor dem Verbringen klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepest jeweils mit negativem Ergebnis untersucht worden sind, oderb)aus einem Betrieb stammen, aa)dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind undbb)in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind. innerhalb von sieben Tagen vor dem Verbringen virologisch auf das Virus der Afrikanischen Schweinepest und innerhalb von 24 Stunden vor dem Verbringen klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepest jeweils mit negativem Ergebnis untersucht worden sind, oder aus einem Betrieb stammen, aa)dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind undbb)in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind. dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind und in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind.
+2. die Schweine
+
+a) innerhalb von sieben Tagen vor dem Verbringen virologisch auf das Virus der Afrikanischen Schweinepest und innerhalb von 24 Stunden vor dem Verbringen klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepest jeweils mit negativem Ergebnis untersucht worden sind, oder
+
+b) aus einem Betrieb stammen,
+
+aa) dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind und
+
+bb) in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind.
+
+Handelt es sich um einen Betrieb mit gesonderten Betriebsabteilungen, so gilt Satz 1 Nummer 2 Buchstabe b Doppelbuchstabe bb mit der Maßgabe, dass in jeder gesonderten Betriebsabteilung des Betriebs mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, zu untersuchen sind.
 
 (3) Die zuständige Behörde kann ferner Ausnahmen von Absatz 1 Nummer 1 für das Verbringen von Schweinen unmittelbar zur Schlachtung genehmigen, wenn
 
 1. die Schweine seit ihrer Geburt oder während eines Zeitraums von mindestens 30 Tagen vor dem Verbringen in dem Betrieb gehalten und die über vier Monate alten Schweine des Bestandes klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG untersucht worden sind,
 
-2. die Schweine a)innerhalb von sieben Tagen vor dem Verbringen virologisch im Rahmen einer Stichprobenuntersuchung auf das Virus der Afrikanischen Schweinepest untersucht worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenzschwelle von fünf vom Hundert befallene Bestände zu erkennen und innerhalb von 24 Stunden vor dem Verbringen klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind, oderb)aus einem Betrieb stammen, aa)in dem die Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind undbb)in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind, und innerhalb von sieben Tagen vor dem Verbringen virologisch im Rahmen einer Stichprobenuntersuchung auf das Virus der Afrikanischen Schweinepest untersucht worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenzschwelle von fünf vom Hundert befallene Bestände zu erkennen und innerhalb von 24 Stunden vor dem Verbringen klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind, oder aus einem Betrieb stammen, aa)in dem die Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind undbb)in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind, und in dem die Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind und in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind, und
+2. die Schweine
 
-3. sichergestellt ist, dass a)die Schweine ohne Zwischenhalt zu einer von der zuständigen Behörde bestimmten Schlachtstätte verbracht werden undb)der Versand mindestens 24 Stunden vor dem Verbringen der für den Versandort und der für die Schlachtstätte zuständigen Behörde angezeigt wird. die Schweine ohne Zwischenhalt zu einer von der zuständigen Behörde bestimmten Schlachtstätte verbracht werden und der Versand mindestens 24 Stunden vor dem Verbringen der für den Versandort und der für die Schlachtstätte zuständigen Behörde angezeigt wird.
+a) innerhalb von sieben Tagen vor dem Verbringen virologisch im Rahmen einer Stichprobenuntersuchung auf das Virus der Afrikanischen Schweinepest untersucht worden sind, um mit einer Wahrscheinlichkeit von 95 vom Hundert und einer angenommenen Prävalenzschwelle von fünf vom Hundert befallene Bestände zu erkennen und innerhalb von 24 Stunden vor dem Verbringen klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind, oder
+
+b) aus einem Betrieb stammen,
+
+aa) in dem die Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind und
+
+bb) in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind, und
+
+3. sichergestellt ist, dass
+
+a) die Schweine ohne Zwischenhalt zu einer von der zuständigen Behörde bestimmten Schlachtstätte verbracht werden und
+
+b) der Versand mindestens 24 Stunden vor dem Verbringen der für den Versandort und der für die Schlachtstätte zuständigen Behörde angezeigt wird.
+
+Handelt es sich um einen Betrieb mit gesonderten Betriebsabteilungen, so gilt Satz 1 Nummer 2 Buchstabe b Doppelbuchstabe bb mit der Maßgabe, dass in jeder gesonderten Betriebsabteilung des Betriebs mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, zu untersuchen sind.
 
 (4) Die zuständige Behörde kann Ausnahmen von Absatz 1 Nummer 2 genehmigen
 
-1. für das innergemeinschaftliche Verbringen von Schweinen aus einem Betrieb, der in einem gefährdeten Gebiet gelegen ist, in einen Betrieb, der in einem in Teil II oder Teil III des Anhangs des Durchführungsbeschlusses 2014/709/EU bezeichneten Gebiet eines anderen Mitgliedstaates gelegen ist, wenn a)die Anforderungen nach Absatz 2 erfüllt sind,b)die jeweils zuständige Behörde des Bestimmungsmitgliedstaates und, wenn die Schweine durch weitere Mitgliedstaaten befördert werden, die zuständigen Behörden dieser Mitgliedstaaten dem innergemeinschaftlichen Verbringen zugestimmt haben undc)sichergestellt ist, dass aa)die Beförderung von einem nach § 13 Absatz 1 der Viehverkehrsverordnung zugelassenen Transportunternehmen durchgeführt wird,bb)das Transportmittel während der gesamten Beförderung mit einer von der zuständigen Behörde unmittelbar nach dem Beladen angebrachten Plombe versehen ist,cc)die Beförderung ohne Zwischenhalt auf einer von der zuständigen Behörde festgelegten Route durchgeführt wird,dd)die für den Bestimmungsort zuständige Behörde die für den Versandbetrieb zuständige Behörde unverzüglich nach Ankunft der Schweine über deren Ankunft unterrichtet undee)nach dem Entladen der Schweine die Transportmittel, Gerätschaften und alle sonstigen Gegenstände, mit denen die beförderten Schweine in Berührung gekommen sind, nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG am Bestimmungsort gereinigt und desinfiziert werden, die Anforderungen nach Absatz 2 erfüllt sind, die jeweils zuständige Behörde des Bestimmungsmitgliedstaates und, wenn die Schweine durch weitere Mitgliedstaaten befördert werden, die zuständigen Behörden dieser Mitgliedstaaten dem innergemeinschaftlichen Verbringen zugestimmt haben und sichergestellt ist, dass aa)die Beförderung von einem nach § 13 Absatz 1 der Viehverkehrsverordnung zugelassenen Transportunternehmen durchgeführt wird,bb)das Transportmittel während der gesamten Beförderung mit einer von der zuständigen Behörde unmittelbar nach dem Beladen angebrachten Plombe versehen ist,cc)die Beförderung ohne Zwischenhalt auf einer von der zuständigen Behörde festgelegten Route durchgeführt wird,dd)die für den Bestimmungsort zuständige Behörde die für den Versandbetrieb zuständige Behörde unverzüglich nach Ankunft der Schweine über deren Ankunft unterrichtet undee)nach dem Entladen der Schweine die Transportmittel, Gerätschaften und alle sonstigen Gegenstände, mit denen die beförderten Schweine in Berührung gekommen sind, nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG am Bestimmungsort gereinigt und desinfiziert werden, die Beförderung von einem nach § 13 Absatz 1 der Viehverkehrsverordnung zugelassenen Transportunternehmen durchgeführt wird, das Transportmittel während der gesamten Beförderung mit einer von der zuständigen Behörde unmittelbar nach dem Beladen angebrachten Plombe versehen ist, die Beförderung ohne Zwischenhalt auf einer von der zuständigen Behörde festgelegten Route durchgeführt wird, die für den Bestimmungsort zuständige Behörde die für den Versandbetrieb zuständige Behörde unverzüglich nach Ankunft der Schweine über deren Ankunft unterrichtet und nach dem Entladen der Schweine die Transportmittel, Gerätschaften und alle sonstigen Gegenstände, mit denen die beförderten Schweine in Berührung gekommen sind, nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG am Bestimmungsort gereinigt und desinfiziert werden,
+1. für das innergemeinschaftliche Verbringen von Schweinen aus einem Betrieb, der in einem gefährdeten Gebiet gelegen ist, in einen Betrieb, der in einem in Teil II oder Teil III des Anhangs des Durchführungsbeschlusses 2014/709/EU bezeichneten Gebiet eines anderen Mitgliedstaates gelegen ist, wenn
 
-2. für das innergemeinschaftliche Verbringen oder die Ausfuhr von Schweinen aus einem Betrieb, der in einer Pufferzone gelegen ist, wenn a)die Schweine aa)seit ihrer Geburt oder während eines Zeitraums von mindestens 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr in dem Betrieb gehalten und innerhalb von 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr keine Schweine aus einem gefährdeten Gebiet in den Betrieb eingestellt worden sind undbb)jeweils mit negativem Ergebnis aaa)innerhalb von sieben Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr virologisch auf das Virus der Afrikanischen Schweinepest undbbb)innerhalb von 24 Stunden vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepestuntersucht worden sind oderb)aus einem Betrieb stammen, aa)dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind undbb)in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind.Satz 1 Nummer 1 Buchstabe b gilt nicht, wenn die Schweine ausschließlich durch in Teil I, Teil II oder Teil III des Anhangs des Durchführungsbeschlusses 2014/709/EU bezeichnete Gebiete befördert werden. Satz 1 Nummer 2 Buchstabe b Doppelbuchstabe bb gilt in den Fällen, in denen es sich um einen Betrieb mit gesonderten Betriebsabteilungen handelt, mit der Maßgabe, dass in jeder gesonderten Betriebsabteilung des Betriebs mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, zu untersuchen sind. die Schweine aa)seit ihrer Geburt oder während eines Zeitraums von mindestens 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr in dem Betrieb gehalten und innerhalb von 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr keine Schweine aus einem gefährdeten Gebiet in den Betrieb eingestellt worden sind undbb)jeweils mit negativem Ergebnis aaa)innerhalb von sieben Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr virologisch auf das Virus der Afrikanischen Schweinepest undbbb)innerhalb von 24 Stunden vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepestuntersucht worden sind oder seit ihrer Geburt oder während eines Zeitraums von mindestens 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr in dem Betrieb gehalten und innerhalb von 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr keine Schweine aus einem gefährdeten Gebiet in den Betrieb eingestellt worden sind und jeweils mit negativem Ergebnis aaa)innerhalb von sieben Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr virologisch auf das Virus der Afrikanischen Schweinepest undbbb)innerhalb von 24 Stunden vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepestuntersucht worden sind oder innerhalb von sieben Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr virologisch auf das Virus der Afrikanischen Schweinepest und innerhalb von 24 Stunden vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepest aus einem Betrieb stammen, aa)dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind undbb)in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind. dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind und in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind.
+a) die Anforderungen nach Absatz 2 erfüllt sind,
+
+b) die jeweils zuständige Behörde des Bestimmungsmitgliedstaates und, wenn die Schweine durch weitere Mitgliedstaaten befördert werden, die zuständigen Behörden dieser Mitgliedstaaten dem innergemeinschaftlichen Verbringen zugestimmt haben und
+
+c) sichergestellt ist, dass
+
+aa) die Beförderung von einem nach § 13 Absatz 1 der Viehverkehrsverordnung zugelassenen Transportunternehmen durchgeführt wird,
+
+bb) das Transportmittel während der gesamten Beförderung mit einer von der zuständigen Behörde unmittelbar nach dem Beladen angebrachten Plombe versehen ist,
+
+cc) die Beförderung ohne Zwischenhalt auf einer von der zuständigen Behörde festgelegten Route durchgeführt wird,
+
+dd) die für den Bestimmungsort zuständige Behörde die für den Versandbetrieb zuständige Behörde unverzüglich nach Ankunft der Schweine über deren Ankunft unterrichtet und
+
+ee) nach dem Entladen der Schweine die Transportmittel, Gerätschaften und alle sonstigen Gegenstände, mit denen die beförderten Schweine in Berührung gekommen sind, nach Maßgabe des Anhangs II Nummer 1 der Richtlinie 2002/60/EG am Bestimmungsort gereinigt und desinfiziert werden,
+
+2. für das innergemeinschaftliche Verbringen oder die Ausfuhr von Schweinen aus einem Betrieb, der in einer Pufferzone gelegen ist, wenn
+
+a) die Schweine
+
+aa) seit ihrer Geburt oder während eines Zeitraums von mindestens 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr in dem Betrieb gehalten und innerhalb von 30 Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr keine Schweine aus einem gefährdeten Gebiet in den Betrieb eingestellt worden sind und
+
+bb) jeweils mit negativem Ergebnis
+
+aaa) innerhalb von sieben Tagen vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr virologisch auf das Virus der Afrikanischen Schweinepest und
+
+bbb) innerhalb von 24 Stunden vor dem innergemeinschaftlichen Verbringen oder der Ausfuhr klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG auf Afrikanische Schweinepest
+
+untersucht worden sind oder
+
+b) aus einem Betrieb stammen,
+
+aa) dessen Schweine von der zuständigen Behörde mindestens zweimal jährlich im Abstand von mindestens vier Monaten klinisch nach Kapitel IV Teil D des Anhangs der Entscheidung 2003/422/EG mit negativem Ergebnis auf Afrikanische Schweinepest untersucht worden sind und
+
+bb) in dem mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind.
+
+Satz 1 Nummer 1 Buchstabe b gilt nicht, wenn die Schweine ausschließlich durch in Teil I, Teil II oder Teil III des Anhangs des Durchführungsbeschlusses 2014/709/EU bezeichnete Gebiete befördert werden. Satz 1 Nummer 2 Buchstabe b Doppelbuchstabe bb gilt in den Fällen, in denen es sich um einen Betrieb mit gesonderten Betriebsabteilungen handelt, mit der Maßgabe, dass in jeder gesonderten Betriebsabteilung des Betriebs mindestens die ersten beiden in jeder Kalenderwoche verendeten Schweine, die älter als 60 Tage sind, zu untersuchen sind.
 
 (5) Die zuständige Behörde kann Ausnahmen von Absatz 1 Nummer 4 genehmigen
 
@@ -512,17 +925,25 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. für das Verbringen von Schweinen aus einem Betrieb außerhalb des gefährdeten Gebietes in einen Betrieb im gefährdeten Gebiet, soweit Belange der Tierseuchenbekämpfung nicht entgegenstehen.
 
+Die zuständige Behörde kann ferner Ausnahmen von Absatz 1 Nummer 5 genehmigen, wenn die Anforderungen nach Absatz 3 erfüllt sind.
+
 (6) Falls Schweine nach
 
-1. Absatz 4 Nummer 1 innergemeinschaftlich verbracht werden sollen, ist die Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4, jeweils in Verbindung mit Anlage 3 Abschnitt I Nummer 2 der Binnenmarkt-Tierseuchenschutzverordnung jeweils um folgenden Satz zu ergänzen: „Schweine entsprechend Artikel 3 des Durchführungsbeschlusses 2014/709/EU der Kommission.“,
+1. Absatz 4 Nummer 1 innergemeinschaftlich verbracht werden sollen, ist die Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4, jeweils in Verbindung mit Anlage 3 Abschnitt I Nummer 2 der Binnenmarkt-Tierseuchenschutzverordnung jeweils um folgenden Satz zu ergänzen:
 
-2. Absatz 4 Nummer 2 innergemeinschaftlich verbracht oder ausgeführt werden sollen, ist die Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4, jeweils in Verbindung mit Anlage 3 Abschnitt I Nummer 2 der Binnenmarkt-Tierseuchenschutzverordnung jeweils um folgenden Satz zu ergänzen: „Schweine entsprechend Artikel 8 Absatz 2 des Durchführungsbeschlusses 2014/709/EU der Kommission.“
+„Schweine entsprechend Artikel 3 des Durchführungsbeschlusses 2014/709/EU der Kommission.“,
+
+2. Absatz 4 Nummer 2 innergemeinschaftlich verbracht oder ausgeführt werden sollen, ist die Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4, jeweils in Verbindung mit Anlage 3 Abschnitt I Nummer 2 der Binnenmarkt-Tierseuchenschutzverordnung jeweils um folgenden Satz zu ergänzen:
+
+„Schweine entsprechend Artikel 8 Absatz 2 des Durchführungsbeschlusses 2014/709/EU der Kommission.“
 
 (7) Die zuständige Behörde unterrichtet das Bundesministerium zum Zwecke der Mitteilung an die Europäische Kommission und die anderen Mitgliedstaaten über
 
 1. die nach Absatz 4 Satz 1 Nummer 1 erteilten Genehmigungen und
 
 2. die der Erteilung dieser Genehmigungen zu Grunde liegenden Untersuchungen nach Absatz 2 Nummer 2 sowie deren Ergebnisse.
+
+Satz 1 gilt nicht, wenn die Schweine ausschließlich durch in Teil I, Teil II oder Teil III des Anhangs des Durchführungsbeschlusses 2014/709/EU bezeichnete Gebiete befördert werden.
 
 ### § 14g — Maßregeln bei Afrikanischer Schweinepest für frisches Schweinefleisch und Schweinefleischerzeugnisse
 
@@ -532,9 +953,15 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. Schweinefleischerzeugnisse,
 
+die von Schweinen gewonnen worden sind, die in einem Betrieb gehalten worden sind, der in einem gefährdeten Gebiet gelegen ist, innergemeinschaftlich nicht verbracht oder ausgeführt werden.
+
 (2) Die zuständige Behörde kann Ausnahmen von Absatz 1 für das innergemeinschaftliche Verbringen oder die Ausfuhr von frischem Schweinefleisch oder Schweinefleischerzeugnissen genehmigen, wenn
 
-1. das frische Schweinefleisch oder die Schweinefleischerzeugnisse a)von Schweinen gewonnen worden ist oder sind, die die Anforderungen erfüllen, die nach § 14f Absatz 2 oder 3 für eine Genehmigung für das Verbringen von Schweinen vorgeschrieben sind, und,b)soweit es sich um frisches Schweinefleisch handelt, in einer oder in einem von der zuständigen Behörde nach lebensmittelrechtlichen Vorschriften zum Zweck des innergemeinschaftlichen Handels und der Ausfuhr nach Artikel 12 des Durchführungsbeschlusses 2014/709/EU zugelassenen Schlachtstätte, Zerlegungs- oder Verarbeitungsbetrieb verarbeitet worden ist oder von Schweinen gewonnen worden ist oder sind, die die Anforderungen erfüllen, die nach § 14f Absatz 2 oder 3 für eine Genehmigung für das Verbringen von Schweinen vorgeschrieben sind, und, soweit es sich um frisches Schweinefleisch handelt, in einer oder in einem von der zuständigen Behörde nach lebensmittelrechtlichen Vorschriften zum Zweck des innergemeinschaftlichen Handels und der Ausfuhr nach Artikel 12 des Durchführungsbeschlusses 2014/709/EU zugelassenen Schlachtstätte, Zerlegungs- oder Verarbeitungsbetrieb verarbeitet worden ist oder
+1. das frische Schweinefleisch oder die Schweinefleischerzeugnisse
+
+a) von Schweinen gewonnen worden ist oder sind, die die Anforderungen erfüllen, die nach § 14f Absatz 2 oder 3 für eine Genehmigung für das Verbringen von Schweinen vorgeschrieben sind, und,
+
+b) soweit es sich um frisches Schweinefleisch handelt, in einer oder in einem von der zuständigen Behörde nach lebensmittelrechtlichen Vorschriften zum Zweck des innergemeinschaftlichen Handels und der Ausfuhr nach Artikel 12 des Durchführungsbeschlusses 2014/709/EU zugelassenen Schlachtstätte, Zerlegungs- oder Verarbeitungsbetrieb verarbeitet worden ist oder
 
 2. das frische Schweinefleisch oder die Schweinefleischerzeugnisse nach Artikel 4 Absatz 1 der Richtlinie 2002/99/EG gewonnen, befördert, gelagert, gekennzeichnet und behandelt worden ist oder sind.
 
@@ -542,13 +969,17 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 1. von einer Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4 Satz 1, jeweils in Verbindung mit Anlage 3 Abschnitt II Nummer 1 der Binnenmarkt-Tierseuchenschutzverordnung zu begleiten und
 
-2. von einer Genusstauglichkeitsbescheinigung nach dem Anhang der Verordnung (EG) Nr. 599/2004 der Kommission vom 30. März 2004 zur Festlegung einheitlicher Musterbescheinigungen und Kontrollberichte für den innergemeinschaftlichen Handel mit Tieren und Erzeugnissen tierischen Ursprungs (ABl. L 94 vom 31.3.2004, S. 44) in der jeweils geltenden Fassung zu begleiten, deren Nummer II jeweils um folgenden Satz ergänzt wird: „Erzeugnisse entsprechen dem Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Maßnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten.“
+2. von einer Genusstauglichkeitsbescheinigung nach dem Anhang der Verordnung (EG) Nr. 599/2004 der Kommission vom 30. März 2004 zur Festlegung einheitlicher Musterbescheinigungen und Kontrollberichte für den innergemeinschaftlichen Handel mit Tieren und Erzeugnissen tierischen Ursprungs (ABl. L 94 vom 31.3.2004, S. 44) in der jeweils geltenden Fassung zu begleiten, deren Nummer II jeweils um folgenden Satz ergänzt wird:
+
+„Erzeugnisse entsprechen dem Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Maßnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten.“
 
 (4) Frisches Schweinefleisch und Schweinefleischerzeugnisse, das oder die von Schweinen gewonnen worden ist oder sind, die aus einem Betrieb stammen, der in einem gefährdeten Gebiet gelegen ist, und das oder die innergemeinschaftlich verbracht oder ausgeführt werden soll oder sollen, ist oder sind, wenn die Anforderungen des Absatzes 2 nicht erfüllt worden sind, mit einem Kennzeichen zu versehen, das eindeutig auf die Herkunft des Schweinefleisches oder der Schweinefleischerzeugnisse hinweist. Das Kennzeichen darf nicht oval und mit
 
 1. der Genusstauglichkeitskennzeichnung für frisches Schweinefleisch nach Artikel 5 Nummer 2 Satz 1 in Verbindung mit Anhang I Abschnitt I Kapitel III der Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 206; L 46 vom 21.2.2008, S. 51; L 160 vom 12.6.2013, S. 16), die zuletzt durch die Verordnung (EU) 2015/2285 (ABl. L 323 vom 9.12.2015, S. 2) geändert worden ist, in der jeweils geltenden Fassung oder
 
 2. dem Identitätskennzeichen für von Schweinen stammende Fleischerzeugnisse nach Artikel 5 Absatz 1 Buchstabe b in Verbindung mit Anhang II Abschnitt I der Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139 vom 30.4.2004, S. 55; L 160 vom 12.6.2013, S. 15; L 66 vom 11.3.2015, S. 22), die zuletzt durch die Verordnung (EU) 2017/1981 (ABl. L 285 vom 1.11.2017, S. 10) geändert worden ist, in der jeweils geltenden Fassung
+
+zu verwechseln sein.
 
 ### § 14h — Maßregeln bei Afrikanischer Schweinepest für Sperma, Eizellen und Embryonen
 
@@ -558,17 +989,35 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. Eizellen und Embryonen,
 
+die von Schweinen gewonnen worden sind, die in einem Betrieb gehalten werden, der in einem gefährdeten Gebiet, oder im Falle der Nummer 2 auch in einer Pufferzone, gelegen ist, innergemeinschaftlich nicht verbracht oder ausgeführt werden.
+
 (2) Die zuständige Behörde kann Ausnahmen genehmigen
 
-1. von Absatz 1 Nummer 1 für das innergemeinschaftliche Verbringen oder die Ausfuhr von Sperma, wenn das Sperma in einer Besamungsstation gewonnen worden ist, die a)nach § 15 Absatz 1 der Binnenmarkt-Tierseuchenschutzverordnung zugelassen ist, undb)außerhalb eines gefährdeten Gebietes gelegen ist; nach § 15 Absatz 1 der Binnenmarkt-Tierseuchenschutzverordnung zugelassen ist, und außerhalb eines gefährdeten Gebietes gelegen ist;
+1. von Absatz 1 Nummer 1 für das innergemeinschaftliche Verbringen oder die Ausfuhr von Sperma, wenn das Sperma in einer Besamungsstation gewonnen worden ist, die
 
-2. von Absatz 1 Nummer 2 für das innergemeinschaftliche Verbringen oder die Ausfuhr von Eizellen oder Embryonen, wenn die Eizellen und Embryonen von Sauen gewonnen worden sind, die in einem Betrieb gehalten werden, a)in dem alle Schweine des Betriebs die Anforderungen erfüllen, die nach § 14f Absatz 4 Satz 1 Nummer 2, auch in Verbindung mit Satz 3, für eine Genehmigung des innergemeinschaftlichen Verbringens oder der Ausfuhr von Schweinen vorgeschrieben sind, undb)die Embryonen mit Sperma erzeugt worden sind, das die Anforderungen erfüllt, die nach Nummer 1 für eine Genehmigung des innergemeinschaftlichen Verbringens oder der Ausfuhr von Sperma vorgeschrieben sind. in dem alle Schweine des Betriebs die Anforderungen erfüllen, die nach § 14f Absatz 4 Satz 1 Nummer 2, auch in Verbindung mit Satz 3, für eine Genehmigung des innergemeinschaftlichen Verbringens oder der Ausfuhr von Schweinen vorgeschrieben sind, und die Embryonen mit Sperma erzeugt worden sind, das die Anforderungen erfüllt, die nach Nummer 1 für eine Genehmigung des innergemeinschaftlichen Verbringens oder der Ausfuhr von Sperma vorgeschrieben sind.
+a) nach § 15 Absatz 1 der Binnenmarkt-Tierseuchenschutzverordnung zugelassen ist, und
+
+b) außerhalb eines gefährdeten Gebietes gelegen ist;
+
+2. von Absatz 1 Nummer 2 für das innergemeinschaftliche Verbringen oder die Ausfuhr von Eizellen oder Embryonen, wenn die Eizellen und Embryonen von Sauen gewonnen worden sind, die in einem Betrieb gehalten werden,
+
+a) in dem alle Schweine des Betriebs die Anforderungen erfüllen, die nach § 14f Absatz 4 Satz 1 Nummer 2, auch in Verbindung mit Satz 3, für eine Genehmigung des innergemeinschaftlichen Verbringens oder der Ausfuhr von Schweinen vorgeschrieben sind, und
+
+b) die Embryonen mit Sperma erzeugt worden sind, das die Anforderungen erfüllt, die nach Nummer 1 für eine Genehmigung des innergemeinschaftlichen Verbringens oder der Ausfuhr von Sperma vorgeschrieben sind.
 
 (3) Die zuständige Behörde kann ferner Ausnahmen von Absatz 1 Nummer 1 genehmigen für das innergemeinschaftliche Verbringen von Sperma in einen Betrieb, der in einem in Teil II oder Teil III bezeichneten Gebiet des Anhangs des Durchführungsbeschlusses 2014/709/EU eines anderen Mitgliedstaates gelegen ist, wenn
 
-1. das Sperma a)in einer Besamungsstation gewonnen worden ist, die nach § 15 Absatz 1 der Binnenmarkt-Tierseuchenschutzverordnung zugelassen ist, undb)von Ebern stammt, die die Anforderungen erfüllen, die nach § 14f Absatz 2 für das Verbringen von Schweinen vorgeschrieben sind,und in einer Besamungsstation gewonnen worden ist, die nach § 15 Absatz 1 der Binnenmarkt-Tierseuchenschutzverordnung zugelassen ist, und von Ebern stammt, die die Anforderungen erfüllen, die nach § 14f Absatz 2 für das Verbringen von Schweinen vorgeschrieben sind,
+1. das Sperma
+
+a) in einer Besamungsstation gewonnen worden ist, die nach § 15 Absatz 1 der Binnenmarkt-Tierseuchenschutzverordnung zugelassen ist, und
+
+b) von Ebern stammt, die die Anforderungen erfüllen, die nach § 14f Absatz 2 für das Verbringen von Schweinen vorgeschrieben sind,
+
+und
 
 2. die für den Bestimmungsort zuständige Behörde dem Verbringen zugestimmt hat.
+
+(4) Falls Sperma nach Absatz 3 innergemeinschaftlich verbracht werden soll, ist die Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4, jeweils in Verbindung mit Anlage 3 Abschnitt II Nummer 4 der Binnenmarkt-Tierseuchenschutzverordnung jeweils um folgenden Satz zu ergänzen: „Schweinesamen entspricht Artikel 9 des Durchführungsbeschlusses 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Maßnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses 2014/178/EU.“
 
 (5) Die zuständige Behörde unterrichtet das Bundesministerium zum Zwecke der Mitteilung an die Europäische Kommission und die anderen Mitgliedstaaten über die nach Absatz 3 erteilten Genehmigungen.
 
@@ -580,9 +1029,21 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. frisches Wildschweinefleisch oder Wildschweinefleischerzeugnisse, das oder die von Wildschweinen gewonnen worden ist oder sind, die in einem gefährdeten Gebiet oder einer Pufferzone erlegt worden sind,
 
+in andere Gebiete des Inlands oder innergemeinschaftlich nicht verbracht oder ausgeführt werden.
+
 (2) Die zuständige Behörde kann Ausnahmen von Absatz 1 Nummer 2 für das Verbringen von frischem Wildschweinefleisch und Wildschweinefleischerzeugnissen
 
-1. aus dem gefährdeten Gebiet oder der Pufferzone in das sonstige Inland, einen anderen Mitgliedstaat oder ein Drittland genehmigen, wenn das frische Wildschweinefleisch oder die Wildschweinefleischerzeugnisse a)nach Artikel 4 Absatz 1 in Verbindung mit Anhang III Buchstabe a oder d der Richtlinie 2002/99/EG gewonnen, befördert, gelagert, gekennzeichnet und behandelt worden ist oder sind,b)von einer Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4 Satz 1, jeweils in Verbindung mit Anlage 3 Abschnitt II Nummer 1 der Binnenmarkt-Tierseuchenschutzverordnung begleitet wird oder werden undc)von einer Genusstauglichkeitsbescheinigung nach dem Anhang der Verordnung (EG) Nr. 599/2004 begleitet wird oder werden, deren Nummer II jeweils um folgenden Satz ergänzt wird:„Erzeugnisse entsprechen dem Durchführungsbeschluss 2014/709/EU der Kommission.“oder nach Artikel 4 Absatz 1 in Verbindung mit Anhang III Buchstabe a oder d der Richtlinie 2002/99/EG gewonnen, befördert, gelagert, gekennzeichnet und behandelt worden ist oder sind, von einer Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4 Satz 1, jeweils in Verbindung mit Anlage 3 Abschnitt II Nummer 1 der Binnenmarkt-Tierseuchenschutzverordnung begleitet wird oder werden und von einer Genusstauglichkeitsbescheinigung nach dem Anhang der Verordnung (EG) Nr. 599/2004 begleitet wird oder werden, deren Nummer II jeweils um folgenden Satz ergänzt wird: „Erzeugnisse entsprechen dem Durchführungsbeschluss 2014/709/EU der Kommission.“
+1. aus dem gefährdeten Gebiet oder der Pufferzone in das sonstige Inland, einen anderen Mitgliedstaat oder ein Drittland genehmigen, wenn das frische Wildschweinefleisch oder die Wildschweinefleischerzeugnisse
+
+a) nach Artikel 4 Absatz 1 in Verbindung mit Anhang III Buchstabe a oder d der Richtlinie 2002/99/EG gewonnen, befördert, gelagert, gekennzeichnet und behandelt worden ist oder sind,
+
+b) von einer Gesundheitsbescheinigung nach § 8 Absatz 1 Satz 1, auch in Verbindung mit Absatz 4 Satz 1, jeweils in Verbindung mit Anlage 3 Abschnitt II Nummer 1 der Binnenmarkt-Tierseuchenschutzverordnung begleitet wird oder werden und
+
+c) von einer Genusstauglichkeitsbescheinigung nach dem Anhang der Verordnung (EG) Nr. 599/2004 begleitet wird oder werden, deren Nummer II jeweils um folgenden Satz ergänzt wird:
+
+„Erzeugnisse entsprechen dem Durchführungsbeschluss 2014/709/EU der Kommission.“
+
+oder
 
 2. aus der Pufferzone in das sonstige Inland genehmigen, wenn das frische Wildschweinefleisch und die Wildschweinefleischerzeugnisse von Wildschweinen gewonnen worden ist oder sind, die unmittelbar nach dem Erlegen jeweils virologisch mit negativem Ergebnis auf das Virus der Afrikanischen Schweinepest untersucht worden sind.
 
@@ -592,6 +1053,8 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. dem Identitätskennzeichen für von Schweinen stammende Fleischerzeugnisse nach Artikel 5 Absatz 1 Buchstabe b in Verbindung mit Anhang II Abschnitt I der Verordnung (EG) Nr. 853/2004
 
+zu verwechseln sein.
+
 ### § 14j — Maßregeln bei Afrikanischer Schweinepest für tierische Nebenprodukte
 
 (1) Ist der Ausbruch der Afrikanischen Schweinepest bei einem Wildschwein amtlich festgestellt, dürfen tierische Nebenprodukte und Folgeprodukte aus tierischen Nebenprodukten, die
@@ -600,11 +1063,15 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. von Wildschweinen stammen, die in einem gefährdeten Gebiet oder in einer Pufferzone erlegt worden sind,
 
+innergemeinschaftlich nicht verbracht oder ausgeführt werden.
+
 (2) Die zuständige Behörde kann Ausnahmen von Absatz 1 für das Verbringen oder die Ausfuhr von tierischen Nebenprodukten oder Folgeprodukten aus tierischen Nebenprodukten genehmigen, wenn
 
 1. die tierischen Nebenprodukte oder Folgeprodukte aus tierischen Nebenprodukten mit Verarbeitungsmethoden 1 bis 5 oder 7 des Anhangs IV Kapitel III der Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäß der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54 vom 26.2.2011, S. 1; L 1 vom 6.1.2015, S. 8; L 214 vom 13.8.2015, S. 29), die zuletzt durch die Verordnung (EU) 2017/1262 (ABl. L 182 vom 13.7.2017, S. 34) geändert worden ist, in der jeweils geltenden Fassung behandelt worden sind, und
 
 2. die tierischen Nebenprodukte oder Folgeprodukte jeweils von einem Handelspapier nach Anhang VIII Kapitel III der Verordnung (EU) Nr. 142/2011 begleitet werden.
+
+Das Recht der Beseitigung tierischer Nebenprodukte bleibt unberührt.
 
 ## c.: bei Schweinepest und Afrikanischer Schweinepest
 
@@ -616,11 +1083,15 @@ Die zuständige oberste Landesbehörde kann, vorbehaltlich der Zustimmung durch 
 
 2. im Falle der Afrikanischen Schweinepest bei Wildschweinen einen Plan zur Tilgung gemäß Artikel 16 Absatz 1 und 3 der Richtlinie 2002/60/EG
 
+in der jeweils geltenden Fassung vor.
+
 (2) Die zuständige Behörde übermittelt dem Bundesministerium zum Zwecke der Unterrichtung der Europäischen Kommission jeweils halbjährlich
 
 1. für das erste Kalenderhalbjahr spätestens bis zum 20. Juli des betreffenden Jahres und
 
 2. für das zweite Kalenderhalbjahr spätestens bis zum 20. Januar des darauffolgenden Jahres
+
+die Ergebnisse der Untersuchungen, die in dem von der Europäischen Kommission genehmigten Plan zur Tilgung der Afrikanischen Schweinepest bei Wildschweinen nach Artikel 16 Absatz 3 Buchstabe a und h der Richtlinie 2002/60/EG vorgesehen sind.
 
 ### § 14l — Seuchenausbruch bei Wildschweinen in einem benachbarten Staat
 
@@ -638,7 +1109,13 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 2. die unschädliche Beseitigung von Fleisch der in der Schlachtstätte geschlachteten Schweine,
 
-3. die Reinigung, Desinfektion und, soweit erforderlich, Entwesung der Schlachtstätte sowie des Transportmittels nach näherer Anweisung der zuständigen Behörde und a)nach Maßgabe des Anhangs II Nummer 2 Buchstabe a der Richtlinie 2001/89/EG im Falle der Schweinepest,b)nach Maßgabe des Anhangs II der Richtlinie 2002/60/EG im Falle der Afrikanischen Schweinepest nach Maßgabe des Anhangs II Nummer 2 Buchstabe a der Richtlinie 2001/89/EG im Falle der Schweinepest, nach Maßgabe des Anhangs II der Richtlinie 2002/60/EG im Falle der Afrikanischen Schweinepest
+3. die Reinigung, Desinfektion und, soweit erforderlich, Entwesung der Schlachtstätte sowie des Transportmittels nach näherer Anweisung der zuständigen Behörde und
+
+a) nach Maßgabe des Anhangs II Nummer 2 Buchstabe a der Richtlinie 2001/89/EG im Falle der Schweinepest,
+
+b) nach Maßgabe des Anhangs II der Richtlinie 2002/60/EG im Falle der Afrikanischen Schweinepest
+
+anordnen. Im Falle des Verdachts auf Schweinepest oder Afrikanische Schweinepest in einem Flugzeug kann die zuständige Behörde eine Reinigung, eine Desinfektion und, soweit erforderlich, eine Entwesung des Frachtraums sowie der benutzten Behältnisse und Gerätschaften abweichend von Satz 2 Nummer 3 anordnen.
 
 (2) Wird bei Schweinen, die sich in einer Schlachtstätte oder in einem Transportmittel befinden, der Ausbruch der Schweinepest oder der Afrikanischen Schweinepest amtlich festgestellt, so ordnet die zuständige Behörde die in Absatz 1 Satz 2 vorgesehenen Maßnahmen an. Absatz 1 Satz 3 gilt entsprechend.
 
@@ -654,11 +1131,19 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 (2) Die Schweinepest bei Hausschweinen gilt als erloschen, wenn
 
-1. a)alle Schweine des Betriebs verendet oder getötet und unschädlich beseitigt worden sind oderb)im Falle des § 8 Absatz 1 alle Schweine der betroffenen gesonderten Betriebsabteilungen verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen der nicht betroffenen gesonderten Betriebsabteilungen innerhalb von 40 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine aus der betroffenen gesonderten Betriebsabteilung keine weiteren Erkrankungen festgestellt worden sind oderc)im Falle des § 8 Absatz 2 die seuchenkranken Schweine verendet oder getötet und unschädlich beseitigt worden sind und bei den übrigen Schweinen der betroffenen Einrichtung innerhalb von 40 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine in der betroffenen Einrichtung keine weiteren Erkrankungen festgestellt worden sind, alle Schweine des Betriebs verendet oder getötet und unschädlich beseitigt worden sind oder im Falle des § 8 Absatz 1 alle Schweine der betroffenen gesonderten Betriebsabteilungen verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen der nicht betroffenen gesonderten Betriebsabteilungen innerhalb von 40 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine aus der betroffenen gesonderten Betriebsabteilung keine weiteren Erkrankungen festgestellt worden sind oder im Falle des § 8 Absatz 2 die seuchenkranken Schweine verendet oder getötet und unschädlich beseitigt worden sind und bei den übrigen Schweinen der betroffenen Einrichtung innerhalb von 40 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine in der betroffenen Einrichtung keine weiteren Erkrankungen festgestellt worden sind,
+1. a) alle Schweine des Betriebs verendet oder getötet und unschädlich beseitigt worden sind oder
+
+b) im Falle des § 8 Absatz 1 alle Schweine der betroffenen gesonderten Betriebsabteilungen verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen der nicht betroffenen gesonderten Betriebsabteilungen innerhalb von 40 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine aus der betroffenen gesonderten Betriebsabteilung keine weiteren Erkrankungen festgestellt worden sind oder
+
+c) im Falle des § 8 Absatz 2 die seuchenkranken Schweine verendet oder getötet und unschädlich beseitigt worden sind und bei den übrigen Schweinen der betroffenen Einrichtung innerhalb von 40 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine in der betroffenen Einrichtung keine weiteren Erkrankungen festgestellt worden sind,
 
 2. eine Grobreinigung und eine Vordesinfektion nach Maßgabe des Anhangs II Nummer 2 Buchstabe a der Richtlinie 2001/89/EG, eine Feinreinigung und eine Schlussdesinfektion nach Maßgabe des Anhangs II Nummer 2 Buchstabe b der Richtlinie 2001/89/EG und eine Schadnagerbekämpfung nach näherer Anweisung der zuständigen Behörde durchgeführt und von ihr abgenommen worden sind und
 
-3. im Falle der Nummer 1, ausgenommen bei Anordnung einer Notimpfung nach § 13 Absatz 1 Satz 1, im Rahmen von Untersuchungen a)im Sperrbezirk frühestens 30 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und serologisch mit negativem Ergebnis auf Antikörper gegen Schweinepest untersucht worden sind,b)im Beobachtungsgebiet frühestens 20 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und, soweit erforderlich, serologisch mit negativem Ergebnis auf Antikörper gegen Schweinepest untersucht worden sind. im Sperrbezirk frühestens 30 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und serologisch mit negativem Ergebnis auf Antikörper gegen Schweinepest untersucht worden sind, im Beobachtungsgebiet frühestens 20 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und, soweit erforderlich, serologisch mit negativem Ergebnis auf Antikörper gegen Schweinepest untersucht worden sind.
+3. im Falle der Nummer 1, ausgenommen bei Anordnung einer Notimpfung nach § 13 Absatz 1 Satz 1, im Rahmen von Untersuchungen
+
+a) im Sperrbezirk frühestens 30 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und serologisch mit negativem Ergebnis auf Antikörper gegen Schweinepest untersucht worden sind,
+
+b) im Beobachtungsgebiet frühestens 20 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und, soweit erforderlich, serologisch mit negativem Ergebnis auf Antikörper gegen Schweinepest untersucht worden sind.
 
 (2a) Die zuständige Behörde hebt in einem Impfgebiet angeordnete Schutzmaßregeln auf, wenn alle Schweine in Betrieben, in denen Schweine geimpft worden sind,
 
@@ -676,17 +1161,41 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 (4) Die Afrikanische Schweinepest bei Hausschweinen gilt als erloschen, wenn
 
-1. a)alle Schweine des Betriebs verendet oder getötet und unschädlich beseitigt worden sind oderb)im Falle des § 8 Absatz 1 alle Schweine der betroffenen gesonderten Betriebsabteilungen verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen der nicht betroffenen gesonderten Betriebsabteilungen innerhalb von 45 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine aus der betroffenen gesonderten Betriebsabteilung keine weiteren Erkrankungen festgestellt worden sind oderc)im Falle des § 8 Absatz 2 die seuchenkranken Schweine verendet oder getötet und unschädlich beseitigt worden sind und bei den übrigen Schweinen der betroffenen Einrichtung innerhalb von 45 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine in der betroffenen Einrichtung keine weiteren Erkrankungen festgestellt worden sind, alle Schweine des Betriebs verendet oder getötet und unschädlich beseitigt worden sind oder im Falle des § 8 Absatz 1 alle Schweine der betroffenen gesonderten Betriebsabteilungen verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen der nicht betroffenen gesonderten Betriebsabteilungen innerhalb von 45 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine aus der betroffenen gesonderten Betriebsabteilung keine weiteren Erkrankungen festgestellt worden sind oder im Falle des § 8 Absatz 2 die seuchenkranken Schweine verendet oder getötet und unschädlich beseitigt worden sind und bei den übrigen Schweinen der betroffenen Einrichtung innerhalb von 45 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine in der betroffenen Einrichtung keine weiteren Erkrankungen festgestellt worden sind,
+1. a) alle Schweine des Betriebs verendet oder getötet und unschädlich beseitigt worden sind oder
+
+b) im Falle des § 8 Absatz 1 alle Schweine der betroffenen gesonderten Betriebsabteilungen verendet oder getötet und unschädlich beseitigt worden sind und bei den Schweinen der nicht betroffenen gesonderten Betriebsabteilungen innerhalb von 45 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine aus der betroffenen gesonderten Betriebsabteilung keine weiteren Erkrankungen festgestellt worden sind oder
+
+c) im Falle des § 8 Absatz 2 die seuchenkranken Schweine verendet oder getötet und unschädlich beseitigt worden sind und bei den übrigen Schweinen der betroffenen Einrichtung innerhalb von 45 Tagen nach der Tötung und unschädlichen Beseitigung der Schweine in der betroffenen Einrichtung keine weiteren Erkrankungen festgestellt worden sind,
 
 2. eine Grobreinigung und eine Vordesinfektion nach Maßgabe des Anhangs II Nummer 2 Buchstabe a der Richtlinie 2002/60/EG, eine Feinreinigung und eine Schlussdesinfektion nach Maßgabe des Anhangs II Nummer 2 Buchstabe b der Richtlinie 2002/60/EG, eine Schadnagerbekämpfung und, soweit erforderlich, eine Entwesung nach Maßgabe des Anhangs II der Richtlinie 2002/60/EG nach näherer Anweisung der zuständigen Behörde durchgeführt und von ihr abgenommen worden sind, und
 
-3. im Falle der Nummer 1 Buchstabe a im Rahmen von Untersuchungen vorbehaltlich des Satzes 2 a)im Sperrbezirk frühestens 45 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und serologisch mit negativem Ergebnis auf Antikörper gegen Afrikanische Schweinepest untersucht worden sind,b)im Beobachtungsgebiet frühestens 40 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und, soweit erforderlich, serologisch mit negativem Ergebnis auf Antikörper gegen Afrikanische Schweinepest untersucht worden sind. im Sperrbezirk frühestens 45 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und serologisch mit negativem Ergebnis auf Antikörper gegen Afrikanische Schweinepest untersucht worden sind, im Beobachtungsgebiet frühestens 40 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und, soweit erforderlich, serologisch mit negativem Ergebnis auf Antikörper gegen Afrikanische Schweinepest untersucht worden sind.
+3. im Falle der Nummer 1 Buchstabe a im Rahmen von Untersuchungen vorbehaltlich des Satzes 2
+
+a) im Sperrbezirk frühestens 45 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und serologisch mit negativem Ergebnis auf Antikörper gegen Afrikanische Schweinepest untersucht worden sind,
+
+b) im Beobachtungsgebiet frühestens 40 Tage nach Abnahme der Grobreinigung und Vordesinfektion nach Nummer 2 die Schweine in allen Betrieben klinisch und, soweit erforderlich, serologisch mit negativem Ergebnis auf Antikörper gegen Afrikanische Schweinepest untersucht worden sind.
+
+Die zuständige Behörde kann die Frist nach Satz 1 Nummer 3
+
+1. im Sperrbezirk auf mindestens 30 Tage und
+
+2. im Beobachtungsgebiet auf mindestens 20 Tage
+
+verkürzen, wenn die amtlichen oder amtlich angeordneten Untersuchungen ergeben haben, dass die Afrikanische Schweinepest in dem Betrieb ausgeschlossen werden kann.
 
 (5) Die zuständige Behörde hebt, vorbehaltlich des Satzes 2,
 
 1. im Falle der Schweinepest die Festlegung des gefährdeten Bezirkes,
 
 2. im Falle der Afrikanischen Schweinepest die Festlegung des gefährdeten Gebietes, der Pufferzone und, im Falle der Festlegung eines Kerngebietes, des Kerngebietes
+
+frühestens sechs Monate nach dem letzten Nachweis der Schweinepest oder der Afrikanischen Schweinepest bei einem Wildschwein auf. Sind in einem nach Artikel 16 Absatz 1 der Richtlinie 2001/89/EG oder nach Artikel 16 Absatz 1 der Richtlinie 2002/60/EG genehmigten Tilgungsplan Schutzmaßregeln für den gefährdeten Bezirk, das gefährdete Gebiet, die Pufferzone oder das Kerngebiet vorgesehen, hebt die zuständige Behörde den gefährdeten Bezirk, das gefährdete Gebiet, die Pufferzone oder das Kerngebiet mit der Maßgabe auf, dass
+
+1. § 14c in dem Gebiet, das im Falle der Schweinepest als gefährdeter Bezirk oder
+
+2. § 14e in dem Gebiet, das im Falle der Afrikanischen Schweinepest als gefährdetes Gebiet, Pufferzone oder Kerngebiet
+
+festgelegt war, zwölf Monate nach dem letzten Nachweis der Schweinepest oder der Afrikanischen Schweinepest anzuwenden ist. Die zuständige Behörde kann, auch nach der Aufhebung der Festlegung des gefährdeten Bezirkes, des gefährdeten Gebietes, der Pufferzone oder des Kerngebietes, den in Satz 2 genannten Zeitraum in Abhängigkeit von der Seuchensituation um bis zu sechs Monate verlängern.
 
 ### § 24a — Wiederbelegung
 
@@ -704,7 +1213,15 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 (3) Bei der Wiederbelegung nach Absatz 1 eines Betriebs mit Freilandhaltung hat der Tierhalter sicherzustellen, dass
 
-1. im Rahmen einer Teilbelegung Schweine eingestellt werden, die a)mit negativem Ergebnis auf Antikörper gegen das Schweinepestvirus untersucht worden sind oder die aus Betrieben stammen, die keinen Beschränkungen im Zusammenhang mit der Schweinepest unterliegen,b)über den gesamten Betrieb verteilt werden,c)frühestens 40 Tage nach ihrer Einstellung klinisch und stichprobenweise serologisch auf Schweinepest untersucht werden,d)im Betrieb verbleiben, bis die Negativbefunde der nach Buchstabe c durchgeführten Untersuchung vorliegen und mit negativem Ergebnis auf Antikörper gegen das Schweinepestvirus untersucht worden sind oder die aus Betrieben stammen, die keinen Beschränkungen im Zusammenhang mit der Schweinepest unterliegen, über den gesamten Betrieb verteilt werden, frühestens 40 Tage nach ihrer Einstellung klinisch und stichprobenweise serologisch auf Schweinepest untersucht werden, im Betrieb verbleiben, bis die Negativbefunde der nach Buchstabe c durchgeführten Untersuchung vorliegen und
+1. im Rahmen einer Teilbelegung Schweine eingestellt werden, die
+
+a) mit negativem Ergebnis auf Antikörper gegen das Schweinepestvirus untersucht worden sind oder die aus Betrieben stammen, die keinen Beschränkungen im Zusammenhang mit der Schweinepest unterliegen,
+
+b) über den gesamten Betrieb verteilt werden,
+
+c) frühestens 40 Tage nach ihrer Einstellung klinisch und stichprobenweise serologisch auf Schweinepest untersucht werden,
+
+d) im Betrieb verbleiben, bis die Negativbefunde der nach Buchstabe c durchgeführten Untersuchung vorliegen und
 
 2. eine Vollbelegung erst nach Vorliegen der Negativbefunde nach Nummer 1 Buchstabe d erfolgt.
 
@@ -722,7 +1239,15 @@ Wird auf dem Gebiet eines benachbarten Staates der Ausbruch der Schweinepest ode
 
 (6) Bei der Wiederbelegung nach Absatz 4 eines Betriebs mit Freilandhaltung hat der Tierhalter sicherzustellen, dass
 
-1. im Rahmen einer Teilbelegung Schweine eingestellt werden, die a)mit negativem Ergebnis auf Antikörper gegen das Virus der Afrikanischen Schweinepest untersucht worden sind oder die aus Betrieben stammen, die keinen Beschränkungen im Zusammenhang mit der Afrikanischen Schweinepest unterliegen,b)über den gesamten Betrieb verteilt werden,c)frühestens 45 Tage nach ihrer Einstellung stichprobenweise serologisch und virologisch auf Afrikanische Schweinepest untersucht werden,d)im Betrieb verbleiben, bis die Negativbefunde der nach Buchstabe c durchgeführten Untersuchung vorliegen und mit negativem Ergebnis auf Antikörper gegen das Virus der Afrikanischen Schweinepest untersucht worden sind oder die aus Betrieben stammen, die keinen Beschränkungen im Zusammenhang mit der Afrikanischen Schweinepest unterliegen, über den gesamten Betrieb verteilt werden, frühestens 45 Tage nach ihrer Einstellung stichprobenweise serologisch und virologisch auf Afrikanische Schweinepest untersucht werden, im Betrieb verbleiben, bis die Negativbefunde der nach Buchstabe c durchgeführten Untersuchung vorliegen und
+1. im Rahmen einer Teilbelegung Schweine eingestellt werden, die
+
+a) mit negativem Ergebnis auf Antikörper gegen das Virus der Afrikanischen Schweinepest untersucht worden sind oder die aus Betrieben stammen, die keinen Beschränkungen im Zusammenhang mit der Afrikanischen Schweinepest unterliegen,
+
+b) über den gesamten Betrieb verteilt werden,
+
+c) frühestens 45 Tage nach ihrer Einstellung stichprobenweise serologisch und virologisch auf Afrikanische Schweinepest untersucht werden,
+
+d) im Betrieb verbleiben, bis die Negativbefunde der nach Buchstabe c durchgeführten Untersuchung vorliegen und
 
 2. eine Vollbelegung erst nach Vorliegen der Negativbefunde nach Nummer 1 Buchstabe d erfolgt.
 
@@ -846,4 +1371,41 @@ Die Befugnis der zuständigen Behörde, bei Feststellung der Schweinepest oder A
 
 ### § 26 — (weggefallen)
 
-### Anlage — (zu § 14a Absatz 6 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe cc Dreifachbuchstabe aaa)
+### Anlage — (zu § 14a Absatz 6 Satz 1 Nummer 1 Buchstabe b Doppelbuchstabe cc Dreifachbuchstabe aaa) Tiergesundheitsbescheinigung für den inländischen Versand von Schweinen aus gefährdeten Bezirken im Sinne der Schweinepest-Verordnung
+
+(Fundstelle: BGBl. I 2020, 1629)
+
+|  | Ausstellende Behörde: |  |
+| --- | --- | --- |
+|  | Versandort und -land: |  |
+| I. | Anzahl der Tiere: |  |
+|  |  | (in Worten) |
+| II. | Herkunft der Tiere: |  |
+|  | Name(n) und Anschrift(en) des (der) Herkunftsbetriebs(-e): |  |
+|  | Die Tiere werden versandt von |  |
+|  |  | (vollständige Anschrift des Verladeorts) |
+|  | Name und Anschrift des Versenders: |  |
+| III. | Bestimmung der Tiere: |  |
+|  | Name und Anschrift des Empfängers: |  |
+|  | Die Tiere werden versandt nach |  |
+|  |  | (Bestimmungsland und -ort) |
+|  | mit folgendem Transportmittel: |  |
+| IV. | Angaben zur Identifizierung der Tiere: |  |
+
+| Amtliches Kennzeichen | Geschlecht | Rasse | Alter (Monate) |
+| --- | --- | --- | --- |
+
+| V. | Bescheinigung: |  |
+| --- | --- | --- |
+|  | Die zuständige Behörde bescheinigt, dass die vorstehend genannten Tiere den Bestimmungen des § 14a Absatz 6 Nummer 1 der Schweinepest-Verordnung entsprechen. |  |
+
+| Ausgefertigt in | am |
+| --- | --- |
+| (Ort) | (Datum) |
+
+| (Dienstsiegel) |  |
+| --- | --- |
+|  | (Unterschrift des Vertreters der zuständigen Behörde) |
+|  | (Name in Großbuchstaben, Amtsbezeichnung des Unterzeichners) |
+
+Unterschrift und Siegel müssen sich farblich von der Druckfarbe der Bescheinigung unterscheiden.

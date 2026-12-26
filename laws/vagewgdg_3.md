@@ -1,5 +1,4 @@
-# Drittes Gesetz zur Durchführung versicherungsrechtlicher Richtlinien des
-Rates der Europäischen Gemeinschaften
+# Drittes Gesetz zur Durchführung versicherungsrechtlicher Richtlinien des Rates der Europäischen Gemeinschaften
 
 **Abkürzung:** VAGEWGDG 3
 **Ausfertigungsdatum:** 1994-07-21

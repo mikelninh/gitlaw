@@ -2,6 +2,7 @@
 
 **Abkürzung:** BMJVertrAnO 2013
 **Ausfertigungsdatum:** 2013-02-01
+**Status:** Seit 2026-07-28 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

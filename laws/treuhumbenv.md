@@ -1,5 +1,4 @@
-# Verordnung über die Umbenennung und die Anpassung von Zuständigkeiten der
-Treuhandanstalt
+# Verordnung über die Umbenennung und die Anpassung von Zuständigkeiten der Treuhandanstalt
 
 **Abkürzung:** TreuhUmbenV
 **Ausfertigungsdatum:** 1994-12-20

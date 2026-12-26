@@ -2,11 +2,89 @@
 
 **Abkürzung:** WoFG
 **Ausfertigungsdatum:** 2001-09-13
-**Stand:** Zuletzt geändert durch Art. 12 Abs. 15 G v. 16.12.2022 I 2328
+**Stand:** Zuletzt geändert durch Art. 11 Abs. 2 G v. 16.4.2026 I Nr. 107
 
 ---
 
 ### Inhaltsübersicht
+
+| Teil 1 |  |  |  |
+| --- | --- | --- | --- |
+|  | Allgemeines zur Förderung |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Zweck und Maßnahmen der Förderung |
+| § 1 | Zweck und Anwendungsbereich, Zielgruppe |  |  |
+| § 2 | Fördergegenstände und Fördermittel |  |  |
+| § 3 | Durchführung der Aufgaben und Zuständigkeiten |  |  |
+| § 4 | Bauland, sonstige Rahmenbedingungen |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Grundsätze, Voraussetzungen und Förderzusage |
+| § 5 | Anforderungen an die Förderung |  |  |
+| § 6 | Allgemeine Fördergrundsätze |  |  |
+| § 7 | Besondere Grundsätze zur Förderung von Mietwohnraum |  |  |
+| § 8 | Besondere Grundsätze zur Förderung der Bildung selbst genutzten Wohneigentums |  |  |
+| § 9 | Einkommensgrenzen |  |  |
+| § 10 | Wohnungsgrößen |  |  |
+| § 11 | Förderempfänger |  |  |
+| § 12 | Bevorzugung von Maßnahmen, zusätzliche Förderung |  |  |
+| § 13 | Förderzusage |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Kooperationsvertrag |
+| § 14 | Zweck, Beteiligte |  |  |
+| § 15 | Gegenstände des Kooperationsvertrags |  |  |
+| Teil 2 |  |  |  |
+|  | Begriffsbestimmungen, Durchführung der sozialen Wohnraumförderung |  |  |
+|  |  | Abschnitt 1 |  |
+|  |  |  | Begriffsbestimmungen |
+| § 16 | Wohnungsbau, Modernisierung |  |  |
+| § 17 | Wohnraum |  |  |
+| § 18 | Haushaltsangehörige |  |  |
+| § 19 | Wohnfläche, Betriebskosten |  |  |
+|  |  | Abschnitt 2 |  |
+|  |  |  | Einkommensermittlung |
+| § 20 | Gesamteinkommen |  |  |
+| § 21 | Begriff des Jahreseinkommens |  |  |
+| § 22 | Zeitraum für die Ermittlung des Jahreseinkommens |  |  |
+| § 23 | Pauschaler Abzug |  |  |
+| § 24 | Frei- und Abzugsbeträge |  |  |
+|  |  | Abschnitt 3 |  |
+|  |  |  | Begründung und Sicherung von Belegungs- und Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum |
+| § 25 | Anwendungsbereich |  |  |
+| § 26 | Gegenstände und Arten der Belegungsrechte |  |  |
+| § 27 | Wohnberechtigungsschein, Sicherung der Belegungsrechte |  |  |
+| § 28 | Bestimmung und Sicherung der höchstzulässigen Miete |  |  |
+| § 29 | Dauer der Belegungs- und Mietbindungen |  |  |
+| § 30 | Freistellung von Belegungsbindungen |  |  |
+| § 31 | Übertragung von Belegungs- und Mietbindungen |  |  |
+| § 32 | Sonstige Vorschriften der Sicherung |  |  |
+| § 33 | Geldleistung bei Gesetzesverstößen |  |  |
+|  |  | Abschnitt 4 |  |
+|  |  |  | Ausgleich von Fehlförderungen |
+| § 34 | Grundlagen der Ausgleichszahlung |  |  |
+| § 35 | Einkommensermittlung und Einkommensnachweis |  |  |
+| § 36 | Höhe der Ausgleichszahlung und Leistungszeitraum |  |  |
+| § 37 | Wegfall und Minderung der Ausgleichszahlung |  |  |
+| Teil 3 |  |  |  |
+|  | Bundesmittel |  |  |
+| § 38 | Bereitstellung und Verteilung von Finanzhilfen |  |  |
+| § 39 | Verzinsung und Tilgung |  |  |
+| § 40 | Rückflüsse an den Bund |  |  |
+| Teil 4 |  |  |  |
+|  | Ergänzungsvorschriften |  |  |
+| § 41 | Berichterstattung |  |  |
+| § 42 | Förderstatistik |  |  |
+| § 43 | Maßnahmen zur Baukostensenkung |  |  |
+| § 44 | Sonderregelungen für einzelne Länder |  |  |
+| § 45 | Förderung mit Wohnungsfürsorgemitteln |  |  |
+| Teil 5 |  |  |  |
+|  | Überleitungs- und Schlussvorschriften |  |  |
+| § 46 | Zeitlicher Anwendungsbereich |  |  |
+| § 47 | Darlehen des Bundes und Förderung auf Grund früheren Rechts |  |  |
+| § 48 | Anwendung des Zweiten Wohnungsbaugesetzes |  |  |
+| § 49 | Anwendung des Wohnungsbaugesetzes für das Saarland |  |  |
+| § 50 | Anwendung des Wohnungsbindungsgesetzes, der Neubaumietenverordnung und der Zweiten Berechnungsverordnung |  |  |
+| § 51 | Anwendung des Gesetzes über den Abbau der Fehlsubventionierung im Wohnungswesen |  |  |
+| § 52 | Bußgeldvorschriften |  |  |
 
 ## Abschnitt 1: Zweck und Maßnahmen der Förderung
 
@@ -31,6 +109,8 @@
 3. Erwerb von Belegungsrechten an bestehendem Wohnraum und
 
 4. Erwerb bestehenden Wohnraums,
+
+wenn damit die Unterstützung von Haushalten bei der Versorgung mit Mietwohnraum durch Begründung von Belegungs- und Mietbindungen oder bei der Bildung von selbst genutztem Wohneigentum erfolgt.
 
 (2) Die Förderung erfolgt durch
 
@@ -60,8 +140,7 @@
 
 (4) Aus den Absätzen 1 bis 3 können Ansprüche nicht hergeleitet werden.
 
-## Abschnitt 2: Grundsätze, Voraussetzungen und
-Förderzusage
+## Abschnitt 2: Grundsätze, Voraussetzungen und Förderzusage
 
 ### § 5 — Anforderungen an die Förderung
 
@@ -87,11 +166,19 @@ Die soziale Wohnraumförderung ist der Nachhaltigkeit einer Wohnraumversorgung v
 
 6. die Erhaltung preisgünstigen Wohnraums im Fall der Förderung der Modernisierung;
 
-7. die Anforderungen des Kosten sparenden Bauens, insbesondere durcha)die Begrenzung der Förderung auf einen bestimmten Betrag (Förderpauschale), b)die Festlegung von Kostenobergrenzen, deren Überschreitung eine Förderung ausschließt, oder c)die Vergabe von Fördermitteln im Rahmen von Wettbewerbsverfahren; die Begrenzung der Förderung auf einen bestimmten Betrag (Förderpauschale), die Festlegung von Kostenobergrenzen, deren Überschreitung eine Förderung ausschließt, oder die Vergabe von Fördermitteln im Rahmen von Wettbewerbsverfahren;
+7. die Anforderungen des Kosten sparenden Bauens, insbesondere durch
+
+a) die Begrenzung der Förderung auf einen bestimmten Betrag (Förderpauschale),
+
+b) die Festlegung von Kostenobergrenzen, deren Überschreitung eine Förderung ausschließt, oder
+
+c) die Vergabe von Fördermitteln im Rahmen von Wettbewerbsverfahren;
 
 8. die Anforderungen des barrierefreien Bauens für die Nutzung von Wohnraum und seines Umfelds durch Personen, die infolge von Alter, Behinderung oder Krankheit dauerhaft oder vorübergehend in ihrer Mobilität eingeschränkt sind;
 
 9. der sparsame Umgang mit Grund und Boden, die ökologischen Anforderungen an den Bau und die Modernisierung von Wohnraum sowie Ressourcen schonende Bauweisen.
+
+Maßnahmen der sozialen Wohnraumförderung, die im Zusammenhang mit städtebaulichen Sanierungs- und Entwicklungsmaßnahmen stehen, sind bevorzugt zu berücksichtigen.
 
 ### § 7 — Besondere Grundsätze zur Förderung von Mietwohnraum
 
@@ -99,12 +186,17 @@ Bei der Förderung von Mietwohnraum sind folgende Grundsätze zu berücksichtige
 
 1. Um tragbare Wohnkosten für Haushalte im Sinne des § 1 Abs. 2 Satz 2 Nr. 1 zu erreichen, können Wohnkostenentlastungen durch Bestimmung höchstzulässiger Mieten unterhalb von ortsüblichen Vergleichsmieten oder durch sonstige Maßnahmen vorgesehen werden. Dabei sind insbesondere die Leistungen nach dem Wohngeldgesetz sowie das örtliche Mietenniveau und das Haushaltseinkommen des Mieters sowie deren Entwicklungen zu berücksichtigen.
 
-2. Wohnkostenentlastungen, die nach Förderzweck und Zielgruppe sowie Förderintensität unangemessen sind (Fehlförderungen), sind zu vermeiden oder auszugleichen. Maßnahmen zur Vermeidung von Fehlförderungen sind Vorkehrungen bei der Förderung, durch die die Wohnkostenentlastunga)auf Grund von Bestimmungen in der Förderzusage oder b)auf Grund eines Vorbehalts in der Förderzusage durch Entscheidung der zuständigen Stelle auf Grund von Bestimmungen in der Förderzusage oder auf Grund eines Vorbehalts in der Förderzusage durch Entscheidung der zuständigen Stelle vermindert wird. Eine Maßnahme zum Ausgleich entstandener Fehlförderungen in Fällen der Festlegung von höchstzulässigen Mieten ist die Erhebung von Ausgleichszahlungen nach den §§ 34 bis 37.
+2. Wohnkostenentlastungen, die nach Förderzweck und Zielgruppe sowie Förderintensität unangemessen sind (Fehlförderungen), sind zu vermeiden oder auszugleichen. Maßnahmen zur Vermeidung von Fehlförderungen sind Vorkehrungen bei der Förderung, durch die die Wohnkostenentlastung
+
+a) auf Grund von Bestimmungen in der Förderzusage oder
+
+b) auf Grund eines Vorbehalts in der Förderzusage durch Entscheidung der zuständigen Stelle
+
+vermindert wird. Eine Maßnahme zum Ausgleich entstandener Fehlförderungen in Fällen der Festlegung von höchstzulässigen Mieten ist die Erhebung von Ausgleichszahlungen nach den §§ 34 bis 37.
 
 3. Bei der Vermeidung und dem Ausgleich von Fehlförderungen sind soweit erforderlich Veränderungen der für die Wohnkostenentlastung maßgeblichen Einkommensverhältnisse und der Haushaltsgröße durch Überprüfungen in regelmäßigen zeitlichen Abständen zu berücksichtigen.
 
-### § 8 — Besondere Grundsätze zur Förderung der Bildung selbst genutzten
-Wohneigentums
+### § 8 — Besondere Grundsätze zur Förderung der Bildung selbst genutzten Wohneigentums
 
 Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 Satz 2 Nr. 2 sind folgende Grundsätze zu berücksichtigen:
 
@@ -116,6 +208,15 @@ Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 S
 
 (1) Die Förderung darf nur Haushalte begünstigen, deren Einkommen die Grenzen für das jährliche Einkommen, die in Absatz 2 bezeichnet oder von den Ländern nach Absatz 3 abweichend festgelegt sind, nicht überschreiten. Bei der Ermittlung des Einkommens sind die §§ 20 bis 24 anzuwenden.
 
+(2) Die Einkommensgrenze beträgt:
+
+| für einen Einpersonenhaushalt | 12.000 Euro, |
+| --- | --- |
+| für einen Zweipersonenhaushalt | 18.000 Euro, |
+| zuzüglich für jede weitere zum Haushalt rechnende Person | 4.100 Euro. |
+
+Sind zum Haushalt rechnende Personen Kinder im Sinne des § 32 Abs. 1 bis 5 des Einkommensteuergesetzes, erhöht sich die Einkommensgrenze nach Satz 1 für jedes Kind um weitere 500 Euro.
+
 (3) Die Landesregierungen werden ermächtigt, durch Rechtsverordnung von den in Absatz 2 bezeichneten Einkommensgrenzen nach den örtlichen und regionalen wohnungswirtschaftlichen Verhältnissen insbesondere
 
 1. zur Berücksichtigung von Haushalten mit Schwierigkeiten bei der Wohnraumversorgung,
@@ -123,6 +224,8 @@ Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 S
 2. im Rahmen der Förderung von selbst genutztem Wohneigentum oder
 
 3. zur Schaffung oder Erhaltung sozial stabiler Bewohnerstrukturen
+
+Abweichungen festzulegen. Die Landesregierungen können diese Ermächtigung durch Rechtsverordnung auf eine oberste Landesbehörde übertragen.
 
 ### § 10 — Wohnungsgrößen
 
@@ -160,6 +263,8 @@ Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 S
 
 5. der Bauherr eine angemessene Eigenleistung erbringt, für die eigene Geldmittel, der Wert des nicht durch Fremdmittel finanzierten Baugrundstücks oder Selbsthilfe im Sinne des § 12 Abs. 1 Satz 2 in Betracht kommen.
 
+Fördermittel können auch einem Bauherrn oder einem sonstigen Förderempfänger gewährt werden, für den an einem geeigneten Grundstück ein Erbbaurecht von angemessener Dauer bestellt ist oder der nachweist, dass der Erwerb eines derartigen Erbbaurechts gesichert ist.
+
 ### § 12 — Bevorzugung von Maßnahmen, zusätzliche Förderung
 
 (1) Maßnahmen, bei denen Bauherren in Selbsthilfe tätig werden oder bei denen Mieter von Wohnraum Leistungen erbringen, durch die sie im Rahmen des Mietverhältnisses Vergünstigungen erlangen, können bei der Förderung bevorzugt werden. Selbsthilfe sind die Arbeitsleistungen, die zur Durchführung der geförderten Maßnahmen vom Bauherrn selbst, seinen Angehörigen oder von anderen unentgeltlich oder auf Gegenseitigkeit oder von Mitgliedern von Genossenschaften erbracht werden. Leistungen von Mietern sind die von
@@ -187,6 +292,8 @@ Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 S
 1. über Zweckbestimmung, Einsatzart und Höhe der Förderung, Dauer der Gewährung, Verzinsung und Tilgung der Fördermittel, Einhaltung von Einkommensgrenzen und Wohnungsgrößen, Rechtsfolgen eines Eigentumswechsels an dem geförderten Gegenstand sowie
 
 2. bei der Förderung von Mietwohnraum zusätzlich unter Anwendung des Abschnitts 3 des Teils 2 über Gegenstand, Art und Dauer der Belegungsbindungen sowie Art, Höhe und Dauer der Mietbindungen.
+
+In die Förderzusage können weitere für den jeweiligen Förderzweck erforderliche Bestimmungen aufgenommen werden.
 
 (3) Die Förderzusage erfolgt durch Verwaltungsakt oder durch öffentlich-rechtlichen Vertrag; sie bedarf der Schriftform. Die sich aus der Förderzusage ergebenden Berechtigungen und Verpflichtungen gehen nach den in der Förderzusage für den Fall des Eigentumswechsels enthaltenen Bestimmungen auf den Rechtsnachfolger über.
 
@@ -244,6 +351,8 @@ Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 S
 
 3. nachhaltig Einsparungen von Energie oder Wasser bewirken.
 
+Instandsetzungen, die durch Maßnahmen der Modernisierung verursacht werden, fallen unter die Modernisierung.
+
 ### § 17 — Wohnraum
 
 (1) Wohnraum ist umbauter Raum, der tatsächlich und rechtlich zur dauernden Wohnnutzung geeignet und vom Verfügungsberechtigten dazu bestimmt ist. Wohnraum können Wohnungen oder einzelne Wohnräume sein.
@@ -265,6 +374,8 @@ Bei der Förderung der Bildung selbst genutzten Wohneigentums nach § 1 Abs. 2 S
 3. der Lebenspartner und
 
 4. der Partner einer sonstigen auf Dauer angelegten Lebensgemeinschaft
+
+sowie deren Verwandte in gerader Linie und zweiten Grades in der Seitenlinie, Verschwägerte in gerader Linie und zweiten Grades in der Seitenlinie, Pflegekinder ohne Rücksicht auf ihr Alter und Pflegeeltern.
 
 ### § 19 — Wohnfläche
 
@@ -290,11 +401,25 @@ Maßgebendes Einkommen ist das Gesamteinkommen des Haushalts. Gesamteinkommen de
 
 1.4 die nach § 3 Nr. 3 des Einkommensteuergesetzes steuerfreien Kapitalabfindungen auf Grund der gesetzlichen Rentenversicherung und auf Grund der Beamten-(Pensions-)Gesetze,
 
-1.5 die nach § 3 Nr. 1 Buchstabe a des Einkommensteuergesetzes steuerfreiena)Renten wegen Minderung der Erwerbsfähigkeit nach den §§ 56 bis 62 des Siebten Buches Sozialgesetzbuch,b)Renten und Beihilfen an Hinterbliebene nach den §§ 63 bis 71 des Siebten Buches Sozialgesetzbuch,c)Abfindungen nach den §§ 75 bis 80 des Siebten Buches Sozialgesetzbuch, Renten wegen Minderung der Erwerbsfähigkeit nach den §§ 56 bis 62 des Siebten Buches Sozialgesetzbuch, Renten und Beihilfen an Hinterbliebene nach den §§ 63 bis 71 des Siebten Buches Sozialgesetzbuch, Abfindungen nach den §§ 75 bis 80 des Siebten Buches Sozialgesetzbuch,
+1.5 die nach § 3 Nr. 1 Buchstabe a des Einkommensteuergesetzes steuerfreien
+
+a) Renten wegen Minderung der Erwerbsfähigkeit nach den §§ 56 bis 62 des Siebten Buches Sozialgesetzbuch,
+
+b) Renten und Beihilfen an Hinterbliebene nach den §§ 63 bis 71 des Siebten Buches Sozialgesetzbuch,
+
+c) Abfindungen nach den §§ 75 bis 80 des Siebten Buches Sozialgesetzbuch,
 
 1.6 die Lohn- und Einkommensersatzleistungen nach § 32b Abs. 1 Nr. 1 des Einkommensteuergesetzes, mit Ausnahme der nach § 3 Nr. 1 Buchstabe d des Einkommensteuergesetzes steuerfreien Mutterschutzleistungen und des nach § 3 Nr. 67 des Einkommensteuergesetzes steuerfreien Elterngeldes bis zur Höhe der nach § 10 des Bundeselterngeld- und Elternzeitgesetzes anrechnungsfreien Beträge,
 
-1.7 die Hälfte der nach § 3 Nr. 7 des Einkommensteuergesetzes steuerfreiena)Unterhaltshilfe nach den §§ 261 bis 278a des Lastenausgleichsgesetzes, mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes,b)Beihilfe zum Lebensunterhalt nach den §§ 301 bis 301b des Lastenausgleichsgesetzes,c)Unterhaltshilfe nach § 44 und Unterhaltsbeihilfe nach § 45 des Reparationsschädengesetzes,d)Beihilfe zum Lebensunterhalt nach den §§ 10 bis 15 des Flüchtlingshilfegesetzes, mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes, Unterhaltshilfe nach den §§ 261 bis 278a des Lastenausgleichsgesetzes, mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes, Beihilfe zum Lebensunterhalt nach den §§ 301 bis 301b des Lastenausgleichsgesetzes, Unterhaltshilfe nach § 44 und Unterhaltsbeihilfe nach § 45 des Reparationsschädengesetzes, Beihilfe zum Lebensunterhalt nach den §§ 10 bis 15 des Flüchtlingshilfegesetzes, mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes,
+1.7 die Hälfte der nach § 3 Nr. 7 des Einkommensteuergesetzes steuerfreien
+
+a) Unterhaltshilfe nach den §§ 261 bis 278a des Lastenausgleichsgesetzes, mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes,
+
+b) Beihilfe zum Lebensunterhalt nach den §§ 301 bis 301b des Lastenausgleichsgesetzes,
+
+c) Unterhaltshilfe nach § 44 und Unterhaltsbeihilfe nach § 45 des Reparationsschädengesetzes,
+
+d) Beihilfe zum Lebensunterhalt nach den §§ 10 bis 15 des Flüchtlingshilfegesetzes, mit Ausnahme der Pflegezulage nach § 269 Abs. 2 des Lastenausgleichsgesetzes,
 
 1.8 die nach § 3 Nr. 1 Buchstabe a des Einkommensteuergesetzes steuerfreien Krankentagegelder,
 
@@ -322,19 +447,37 @@ Maßgebendes Einkommen ist das Gesamteinkommen des Haushalts. Gesamteinkommen de
 
 5.3 (weggefallen)
 
-5.4 die Hälfte des für die Kosten zur Erziehung bestimmten Anteils an Leistungen zum Unterhalta)des Kindes oder Jugendlichen in Fällenaa)der Vollzeitpflege nach § 39 in Verbindung mit § 33 oder mit § 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch oderbb)einer vergleichbaren Unterbringung nach § 21 des Achten Buches Sozialgesetzbuch,b)des jungen Volljährigen in Fällen der Vollzeitpflege nach § 41 in Verbindung mit den §§ 39 und 33 oder mit den §§ 39 und 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch, des Kindes oder Jugendlichen in Fällenaa)der Vollzeitpflege nach § 39 in Verbindung mit § 33 oder mit § 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch oderbb)einer vergleichbaren Unterbringung nach § 21 des Achten Buches Sozialgesetzbuch, der Vollzeitpflege nach § 39 in Verbindung mit § 33 oder mit § 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch oder einer vergleichbaren Unterbringung nach § 21 des Achten Buches Sozialgesetzbuch, des jungen Volljährigen in Fällen der Vollzeitpflege nach § 41 in Verbindung mit den §§ 39 und 33 oder mit den §§ 39 und 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch,
+5.4 die Hälfte des für die Kosten zur Erziehung bestimmten Anteils an Leistungen zum Unterhalt
+
+a) des Kindes oder Jugendlichen in Fällen
+
+aa) der Vollzeitpflege nach § 39 in Verbindung mit § 33 oder mit § 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch oder
+
+bb) einer vergleichbaren Unterbringung nach § 21 des Achten Buches Sozialgesetzbuch,
+
+b) des jungen Volljährigen in Fällen der Vollzeitpflege nach § 41 in Verbindung mit den §§ 39 und 33 oder mit den §§ 39 und 35a Abs. 2 Nr. 3 des Achten Buches Sozialgesetzbuch,
 
 5.5 die Hälfte der laufenden Leistungen für die Kosten des notwendigen Unterhalts einschließlich der Unterkunft sowie der Krankenhilfe für Minderjährige und junge Volljährige nach § 13 Abs. 3 Satz 2, § 19 Abs. 3, § 21 Satz 2, § 39 Abs. 1 und § 41 Abs. 2 des Achten Buches Sozialgesetzbuch,
 
 5.6 die Hälfte des Pflegegeldes nach § 37 des Elften Buches Sozialgesetzbuch für Pflegehilfen, die keine Wohn- und Wirtschaftsgemeinschaft mit dem Pflegebedürftigen führen,
 
-6.1 die Hälfte der als Zuschüsse erbrachtena)Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz,b)Leistungen der Begabtenförderungswerke, soweit sie nicht von Nummer 6.2 erfasst sind,c)Stipendien, soweit sie nicht von Buchstabe b, Nummer 6.2 oder Nummer 6.3 erfasst sind,d)Berufsausbildungsbeihilfen und des Ausbildungsgeldes nach dem Dritten Buch Sozialgesetzbuch,e)Beiträge zur Deckung des Unterhaltsbedarfs nach dem Aufstiegsfortbildungsförderungsgesetz, Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz, Leistungen der Begabtenförderungswerke, soweit sie nicht von Nummer 6.2 erfasst sind, Stipendien, soweit sie nicht von Buchstabe b, Nummer 6.2 oder Nummer 6.3 erfasst sind, Berufsausbildungsbeihilfen und des Ausbildungsgeldes nach dem Dritten Buch Sozialgesetzbuch, Beiträge zur Deckung des Unterhaltsbedarfs nach dem Aufstiegsfortbildungsförderungsgesetz,
+6.1 die Hälfte der als Zuschüsse erbrachten
+
+a) Leistungen zur Förderung der Ausbildung nach dem Bundesausbildungsförderungsgesetz,
+
+b) Leistungen der Begabtenförderungswerke, soweit sie nicht von Nummer 6.2 erfasst sind,
+
+c) Stipendien, soweit sie nicht von Buchstabe b, Nummer 6.2 oder Nummer 6.3 erfasst sind,
+
+d) Berufsausbildungsbeihilfen und des Ausbildungsgeldes nach dem Dritten Buch Sozialgesetzbuch,
+
+e) Beiträge zur Deckung des Unterhaltsbedarfs nach dem Aufstiegsfortbildungsförderungsgesetz,
 
 6.2 die als Zuschuss gewährte Graduiertenförderung,
 
 6.3 die Hälfte der nach § 3 Nr. 42 des Einkommensteuergesetzes steuerfreien Zuwendungen, die auf Grund des Fulbright-Abkommens gezahlt werden,
 
-7.1 das Bürgergeld nach § 19 Absatz 1 des Zweiten Buches Sozialgesetzbuch,
+7.1 das Grundsicherungsgeld nach § 19 Absatz 1 des Zweiten Buches Sozialgesetzbuch,
 
 7.2 die Leistungen der Hilfe zum Lebensunterhalt nach den §§ 27 bis 30 des Zwölften Buches Sozialgesetzbuch,
 
@@ -342,7 +485,9 @@ Maßgebendes Einkommen ist das Gesamteinkommen des Haushalts. Gesamteinkommen de
 
 7.4 die Leistungen nach dem Asylbewerberleistungsgesetz,
 
-7.5 die Leistungen der ergänzenden Hilfe zum Lebensunterhalt nach § 27a des Bundesversorgungsgesetzes oder nach einem Gesetz, das dieses für anwendbar erklärt, mit Ausnahme der Leistungen für einmalige Bedarfe, soweit diese Leistungen die bei ihrer Berechnung berücksichtigten Kosten für Wohnraum übersteigen,
+7.5 die Leistungen der ergänzenden Hilfe zum Lebensunterhalt nach § 27a des Bundesversorgungsgesetzes oder nach einem Gesetz, das dieses für anwendbar erklärt, mit Ausnahme der Leistungen für einmalige Bedarfe,
+
+soweit diese Leistungen die bei ihrer Berechnung berücksichtigten Kosten für Wohnraum übersteigen,
 
 8. die ausländischen Einkünfte nach § 32b Abs. 1 Nr. 2 und 3 des Einkommensteuergesetzes.
 
@@ -368,13 +513,19 @@ Maßgebendes Einkommen ist das Gesamteinkommen des Haushalts. Gesamteinkommen de
 
 3. Pflichtbeiträgen zur gesetzlichen Rentenversicherung
 
+vorgenommen.
+
 (2) Werden keine Pflichtbeiträge nach Absatz 1 Nr. 2 oder 3 geleistet, so werden laufende Beiträge zu öffentlichen oder privaten Versicherungen oder ähnlichen Einrichtungen in der tatsächlich geleisteten Höhe, höchstens bis zu jeweils 10 Prozent des sich nach den §§ 21 und 22 ergebenden Betrages abgezogen, wenn die Beiträge der Zweckbestimmung der Pflichtbeiträge nach Absatz 1 Nr. 2 oder 3 entsprechen. Dies gilt auch, wenn die Beiträge zu Gunsten eines zum Haushalt rechnenden Angehörigen geleistet werden. Die Sätze 1 und 2 gelten nicht, wenn eine im Wesentlichen beitragsfreie Sicherung oder eine Sicherung, für die Beiträge von einem Dritten geleistet werden, besteht.
 
 ### § 24 — Frei- und Abzugsbeträge
 
 (1) Bei der Ermittlung des Gesamteinkommens werden folgende Freibeträge abgesetzt:
 
-1. 4.500 Euro für jeden schwerbehinderten Menschen mit einem Grad der Behinderunga)von 100 oder b)von wenigstens 80, wenn der schwerbehinderte Mensch häuslich pflegebedürftig im Sinne des § 14 des Elften Buches Sozialgesetzbuch ist; von 100 oder von wenigstens 80, wenn der schwerbehinderte Mensch häuslich pflegebedürftig im Sinne des § 14 des Elften Buches Sozialgesetzbuch ist;
+1. 4.500 Euro für jeden schwerbehinderten Menschen mit einem Grad der Behinderung
+
+a) von 100 oder
+
+b) von wenigstens 80, wenn der schwerbehinderte Mensch häuslich pflegebedürftig im Sinne des § 14 des Elften Buches Sozialgesetzbuch ist;
 
 2. 2.100 Euro für jeden schwerbehinderten Menschen mit einem Grad der Behinderung von unter 80, wenn der schwerbehinderte Mensch häuslich pflegebedürftig im Sinne des § 14 des Elften Buches Sozialgesetzbuch ist;
 
@@ -392,8 +543,7 @@ Maßgebendes Einkommen ist das Gesamteinkommen des Haushalts. Gesamteinkommen de
 
 3. bis zu 3.000 Euro für eine sonstige nicht zum Haushalt rechnende Person.
 
-## Abschnitt 3: Begründung und Sicherung von Belegungs- und
-Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
+## Abschnitt 3: Begründung und Sicherung von Belegungs- und Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 
 ### § 25 — Anwendungsbereich
 
@@ -411,6 +561,8 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 
 3. nur an anderen Wohnungen (mittelbare Belegung)
 
+begründet werden.
+
 (2) Belegungsrechte können in der Förderzusage als allgemeine Belegungsrechte, Benennungsrechte und Besetzungsrechte begründet werden. Ein allgemeines Belegungsrecht ist das Recht der zuständigen Stelle, von dem durch die Förderung berechtigten und verpflichteten Eigentümer oder sonstigen Verfügungsberechtigten zu fordern, eine bestimmte belegungsgebundene Wohnung einem Wohnungssuchenden zu überlassen, dessen Wohnberechtigung sich aus einer Bescheinigung nach § 27 ergibt. Ein Benennungsrecht ist das Recht der zuständigen Stelle, dem Verfügungsberechtigten für die Vermietung einer bestimmten belegungsgebundenen Wohnung mindestens drei Wohnungssuchende zur Auswahl zu benennen. Ein Besetzungsrecht ist das Recht der zuständigen Stelle, einen Wohnungssuchenden zu bestimmen, dem der Verfügungsberechtigte eine bestimmte belegungsgebundene Wohnung zu überlassen hat.
 
 (3) In der Förderzusage kann bestimmt werden, dass die zuständige Stelle unter in der Förderzusage festgelegten Voraussetzungen befristet oder unbefristet statt eines allgemeinen Belegungsrechts ein Benennungsrecht oder ein Besetzungsrecht im Sinne des Absatzes 2 ausüben kann.
@@ -427,11 +579,19 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 
 2. der Wohnungssuchende durch den Bezug der Wohnung eine andere geförderte Wohnung freimacht, deren Miete, bezogen auf den Quadratmeter Wohnfläche, niedriger ist oder deren Größe die für ihn maßgebliche Wohnungsgröße übersteigt.
 
+Die Erteilung des Wohnberechtigungsscheins ist zu versagen, wenn sie auch bei Einhaltung der nach Satz 1 oder 2 maßgeblichen Einkommensgrenze offensichtlich nicht gerechtfertigt wäre.
+
 (4) In dem Wohnberechtigungsschein ist die für den Wohnungssuchenden und seine Haushaltsangehörigen nach den Bestimmungen des Landes maßgebliche Wohnungsgröße nach der Raumzahl oder nach der Wohnfläche anzugeben. Von der maßgeblichen Grenze kann im Einzelfall
 
-1. zur Berücksichtigunga)besonderer persönlicher oder beruflicher Bedürfnisse eines Haushaltsangehörigen oder b)eines nach der Lebenserfahrung in absehbarer Zeit zu erwartenden zusätzlichen Raumbedarfs oder besonderer persönlicher oder beruflicher Bedürfnisse eines Haushaltsangehörigen oder eines nach der Lebenserfahrung in absehbarer Zeit zu erwartenden zusätzlichen Raumbedarfs oder
+1. zur Berücksichtigung
+
+a) besonderer persönlicher oder beruflicher Bedürfnisse eines Haushaltsangehörigen oder
+
+b) eines nach der Lebenserfahrung in absehbarer Zeit zu erwartenden zusätzlichen Raumbedarfs oder
 
 2. zur Vermeidung besonderer Härten
+
+abgewichen werden.
 
 (5) Soweit Wohnungen nach der Förderzusage bestimmten Haushalten vorbehalten sind und der Wohnungssuchende und seine Haushaltsangehörigen zu diesen Haushalten gehören, sind im Wohnberechtigungsschein Angaben zur Zugehörigkeit zu diesen Haushalten aufzunehmen.
 
@@ -444,6 +604,8 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 2. nicht nur vorübergehend, mindestens drei Monate, leer stehen lassen oder
 
 3. anderen als Wohnzwecken zuführen oder entsprechend baulich ändern.
+
+Im Fall des Satzes 1 Nr. 1 ist die Genehmigung zu erteilen, wenn der Verfügungsberechtigte und seine Haushaltsangehörigen die Voraussetzungen für die Erteilung eines Wohnberechtigungsscheins nach den Absätzen 1 bis 5 erfüllen. Im Fall des Satzes 1 Nr. 2 darf die Genehmigung nur erteilt werden, wenn und solange eine Vermietung nicht möglich ist und der Förderzweck nicht auf andere Weise, auch nicht durch Freistellung von Belegungsbindungen nach § 30 oder durch Übertragung von Belegungs- und Mietbindungen nach § 31, erreicht werden kann. Im Fall des Satzes 1 Nr. 3 kann die Genehmigung erteilt werden, wenn und soweit ein überwiegendes öffentliches Interesse oder ein überwiegendes berechtigtes Interesse des Verfügungsberechtigten oder eines Dritten an der anderen Verwendung oder baulichen Änderung der Wohnung besteht; die Genehmigung kann unter der Verpflichtung zu einem Geldausgleich in angemessener Höhe oder zur vertraglichen Einräumung eines Belegungsrechts für eine andere nicht gebundene Wohnung (Ersatzwohnung) erteilt werden. Wer der sich aus Satz 1 Nr. 3 ergebenden Verpflichtung zuwiderhandelt, hat auf Verlangen der zuständigen Stelle die Eignung für Wohnzwecke auf seine Kosten wiederherzustellen.
 
 (8) Sobald voraussehbar ist, dass eine Wohnung bezugsfertig oder frei wird, hat der Verfügungsberechtigte dies der zuständigen Stelle unverzüglich schriftlich anzuzeigen und den voraussichtlichen Zeitpunkt der Bezugsfertigkeit oder des Freiwerdens mitzuteilen.
 
@@ -461,6 +623,8 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 
 2. eine einmalige oder sonstige Nebenleistung nur insoweit, als sie nach Vorschriften des Landes oder nach den Bestimmungen der Förderzusage zugelassen ist,
 
+fordern, sich versprechen lassen oder annehmen.
+
 (5) Der Mieter kann sich gegenüber dem Vermieter auf die Bestimmung der Förderzusage über die höchstzulässige Miete und auf die sonstigen Bestimmungen der Förderzusage zur Mietbindung berufen. Hierzu hat ihm der Vermieter die erforderlichen Auskünfte zu erteilen. Erteilt der Vermieter die Auskünfte nicht oder nur unzureichend, hat dies auf Verlangen des Mieters durch die zuständige Stelle zu erfolgen.
 
 (6) Von den Absätzen 1 bis 5 abweichende Vereinbarungen im Mietvertrag sind unwirksam.
@@ -472,6 +636,8 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 1. bei Rückzahlung der Darlehen auf Grund einer Kündigung wegen Verstoßes gegen Bestimmungen der Förderzusage bis zu dem in der Förderzusage bestimmten Ende der Bindungen, längstens jedoch bis zum Ablauf des zwölften Kalenderjahres nach dem Jahr der Rückzahlung,
 
 2. bei einer Zwangsversteigerung des Grundstücks bis zu dem in der Förderzusage bestimmten Ende der Bindungen, längstens jedoch bis zum Ablauf des dritten Kalenderjahres nach dem Kalenderjahr, in dem der Zuschlag erteilt worden ist und die auf Grund der Darlehensförderung begründeten Grundpfandrechte mit dem Zuschlag erloschen sind.
+
+Bei der Gewährung von Zuschüssen bleiben die Bindungen im Fall der Rückforderung der Zuschüsse wegen Verstoßes gegen die Bestimmungen der Förderzusage längstens zwölf Kalenderjahre nach dem Jahr der Rückzahlung, im Fall der Zwangsversteigerung des Grundstücks bis zum Zuschlag bestehen.
 
 (2) Die zuständige Stelle hat auf Antrag dem Verfügungsberechtigten und bei berechtigtem Interesse auch einem Wohnungssuchenden und dem Mieter schriftlich zu bestätigen, wie lange die Belegungs- und Mietbindungen dauern. Die Bestätigung ist gegenüber dem Verfügungsberechtigten und dem Mieter in tatsächlicher und rechtlicher Hinsicht verbindlich.
 
@@ -486,6 +652,8 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 3. die Freistellung der Schaffung oder Erhaltung sozial stabiler Bewohnerstrukturen dient oder
 
 4. an der Freistellung ein überwiegendes berechtigtes Interesse des Verfügungsberechtigten oder eines Dritten besteht
+
+und für die Freistellung ein Ausgleich dadurch erfolgt, dass der Verfügungsberechtigte der zuständigen Stelle das Belegungsrecht für Ersatzwohnungen, die bezugsfertig oder frei sind, für die Dauer der Freistellung vertraglich einräumt oder einen Geldausgleich in angemessener Höhe oder einen sonstigen Ausgleich in angemessener Art und Weise leistet.
 
 (2) Freistellungen können für bestimmte Wohnungen, für Wohnungen bestimmter Art oder für Wohnungen in bestimmten Gebieten erteilt werden.
 
@@ -523,6 +691,8 @@ Mietbindungen sowie von Bindungen für selbst genutztes Wohneigentum
 
 5. der höchstzulässigen Mieten
 
+verarbeiten, soweit dies zur Sicherung der Zweckbestimmung der Wohnungen und der sonstigen Bestimmungen der Förderzusage erforderlich ist. Der Vermieter und der Mieter sind verpflichtet, der zuständigen Stelle auf Verlangen Auskunft zu erteilen und Einsicht in ihre Unterlagen zu gewähren und ihr die Besichtigung von Grundstücken, Gebäuden und Wohnungen zu gestatten, soweit dies zur Sicherung der Zweckbestimmung der Wohnungen und der sonstigen Bestimmungen der Förderzusage erforderlich ist. Durch Satz 2 wird das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) eingeschränkt.
+
 (3) Der Vermieter hat der zuständigen Stelle die Veräußerung von belegungs- oder mietgebundenen Wohnungen und die Begründung von Wohnungseigentum an solchen Wohnungen unverzüglich schriftlich mitzuteilen. Der Vermieter, der eine Wohnung erworben hat, an der nach der Überlassung an einen Mieter Wohnungseigentum begründet worden ist, darf sich dem Mieter gegenüber auf berechtigte Interessen an der Beendigung des Mietverhältnisses im Sinne des § 573 Abs. 2 Nr. 2 des Bürgerlichen Gesetzbuchs nicht berufen, solange die Wohnung Belegungs- oder Mietbindungen unterliegt; im Übrigen bleibt § 577a Abs. 1 und 2 des Bürgerlichen Gesetzbuchs unberührt, soweit in dieser Bestimmung auf § 573 Abs. 2 Nr. 2 des Bürgerlichen Gesetzbuchs verwiesen wird.
 
 (4) Finanzbehörden und Arbeitgeber haben der zuständigen Stelle Auskunft über die Einkommensverhältnisse der Wohnungssuchenden zu erteilen, soweit dies zur Sicherung der Zweckbestimmung der Wohnungen und der sonstigen Bestimmungen der Förderzusage erforderlich ist und begründete Zweifel an der Richtigkeit der Angaben und der hierzu vorgelegten Nachweise bestehen. Vor einem Auskunftsersuchen an den Arbeitgeber soll dem Wohnungssuchenden Gelegenheit zur Stellungnahme gegeben werden.
@@ -559,6 +729,8 @@ Für die Zeit, während der der Verfügungsberechtigte oder ein von ihm Beauftra
 
 3. wenn eine Freistellung nach § 30 Abs. 1 und 2 für das Gebiet, in dem die Wohnung liegt, erfolgt ist.
 
+Die Tatsachen für die Ausnahme von der Leistungspflicht nach Satz 1 hat der Mieter nachzuweisen.
+
 (5) Von der Erhebung einer Ausgleichszahlung kann für bestimmte Wohnungen, für Wohnungen bestimmter Art, für Wohnungen in bestimmten Gebieten von Gemeinden oder für Wohnungen in bestimmten Teilen von Gemeinden ganz oder teilweise abgesehen werden, wenn nach dem Förderzweck unter Berücksichtigung der örtlichen wohnungswirtschaftlichen Verhältnisse das Absehen der Schaffung oder Erhaltung sozial stabiler Bewohnerstrukturen dient. Satz 1 gilt entsprechend für bestimmte Wohnungen oder für Wohnungen bestimmter Art, wenn Tatsachen die Annahme rechtfertigen, dass die Vermietbarkeit dieser Wohnungen während des Leistungszeitraums sonst nicht gesichert wäre, oder für eine Wohnung, die vom Verfügungsberechtigten, der mindestens vier geförderte Wohnungen geschaffen hat, selbst genutzt wird.
 
 (6) Die zuständige Stelle hat die eingezogenen Ausgleichszahlungen an das Land abzuführen, soweit nichts anderes bestimmt ist. Das Aufkommen aus der Erhebung der Ausgleichszahlungen ist laufend für die soziale Wohnraumförderung zu verwenden.
@@ -593,6 +765,8 @@ Für die Zeit, während der der Verfügungsberechtigte oder ein von ihm Beauftra
 
 2. wenn ein Mietspiegel nicht besteht oder keine entsprechenden Angaben enthält, die nach statistischen Erhebungen und deren Fortschreibung oder sonstigen Erkenntnismitteln erfahrungsgemäß zu erzielenden Entgelte für Wohnungen vergleichbarer Art, Größe, Ausstattung, Beschaffenheit und Lage nach Gemeinden unterschiedlich
 
+festlegen. Sie können auch bestimmen, dass bei der Festsetzung der Ausgleichszahlung bestimmte eigene Leistungen des Mieters und der sich hieraus ergebende Mietvorteil zu seinen Gunsten berücksichtigt werden.
+
 ### § 37 — Wegfall und Minderung der Ausgleichszahlung
 
 (1) Die Verpflichtung zur Leistung einer Ausgleichszahlung erlischt, sobald die Wohnung nicht mehr der Mietbindung unterliegt oder von keinem der Mieter mehr genutzt wird.
@@ -606,6 +780,8 @@ Für die Zeit, während der der Verfügungsberechtigte oder ein von ihm Beauftra
 3. sich die Zahl der Haushaltsangehörigen und der die Wohnung nicht nur vorübergehend nutzenden sonstigen Personen erhöht hat oder
 
 4. sich die Miete nach § 28 Abs. 1 Satz 1 um mehr als 15 Prozent erhöht hat.
+
+Die Herabsetzung nach Satz 1 soll rückwirkend erfolgen, wenn das die Herabsetzung begründende Ereignis durch eine amtliche Bescheinigung nachgewiesen wird und diese Bescheinigung erst zu einem späteren Zeitpunkt beigebracht werden kann. Der Antrag kann in den Fällen des Satzes 1 nur bis sechs Monate vor Ablauf des Leistungszeitraums, im Fall des Satzes 2 nur bis zum Ablauf des Leistungszeitraums gestellt werden. Die Länder können zur Vermeidung eines unvertretbaren Verwaltungsaufwands von Satz 1 abweichende Bestimmungen erlassen.
 
 ## Teil 3: Bundesmittel
 
@@ -665,7 +841,17 @@ In dem in Artikel 3 des Einigungsvertrags genannten Gebiet gelten:
 
 (1) Folgende Vorschriften des Zweiten Wohnungsbaugesetzes in der bis zum 31. Dezember 2001 geltenden Fassung sind weiter anzuwenden:
 
-1. Auf vor dem 1. Januar 2002 und in den Fällen des § 46 Abs. 2 vor dem 1. Januar 2003a)nach den §§ 42 bis 45 des Zweiten Wohnungsbaugesetzes bewilligte Darlehen für die Bilanzierung von Aufwendungsdarlehen und Annuitätsdarlehen § 42 Abs.1 Satz 3 in Verbindung mit § 88 Abs. 3 des Zweiten Wohnungsbaugesetzes, für Zinserhöhungen und erstmalige Verzinsungen § 44 Abs. 2 und 3 des Zweiten Wohnungsbaugesetzes, für Tilgungserhöhungen § 44 Abs. 4 Satz 2 und 3 des Zweiten Wohnungsbaugesetzes, für Kündigungen § 44 Abs. 5 Satz 2 und 3 des Zweiten Wohnungsbaugesetzes, für die Bewilligung eines Zusatzdarlehens bei Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen § 45 Abs. 3 Satz 2 Halbsatz 2, Abs. 6 Satz 4 und Abs. 7 des Zweiten Wohnungsbaugesetzes, für die Rückzahlung eines Familienzusatzdarlehens § 45 Abs. 8 des Zweiten Wohnungsbaugesetzes;b)nach § 87a des Zweiten Wohnungsbaugesetzes bewilligte Wohnungsfürsorgemittel, mit Ausnahme von Wohnungsfürsorgemitteln des Bundes sowie der früheren öffentlich-rechtlichen Sondervermögen des Bundes oder deren Rechtsnachfolger, § 87a des Zweiten Wohnungsbaugesetzes;c)nach den §§ 87a und 87b des Zweiten Wohnungsbaugesetzes geförderte Wohnungen § 88f Abs. 1 Satz 2 des Zweiten Wohnungsbaugesetzes mit der Maßgabe, dass sich die Aufgaben der zuständigen Stelle auf den nach § 47 Abs. 4 anzuwendenden § 32 Abs. 2 und 4 beziehen;d)nach § 88 des Zweiten Wohnungsbaugesetzes bewilligte Aufwendungsdarlehen und -zuschüsse § 88b Abs. 2 bis 4 und § 88c des Zweiten Wohnungsbaugesetzes und für die Ausweisung eines Aufwendungsdarlehens in der Bilanz § 88 Abs. 3 des Zweiten Wohnungsbaugesetzes;e)nach § 88e des Zweiten Wohnungsbaugesetzes bewilligte einkommensorientierte Förderung § 88e Abs. 2 und 3 und § 88f Abs. 2 des Zweiten Wohnungsbaugesetzes; nach den §§ 42 bis 45 des Zweiten Wohnungsbaugesetzes bewilligte Darlehen für die Bilanzierung von Aufwendungsdarlehen und Annuitätsdarlehen § 42 Abs.1 Satz 3 in Verbindung mit § 88 Abs. 3 des Zweiten Wohnungsbaugesetzes, für Zinserhöhungen und erstmalige Verzinsungen § 44 Abs. 2 und 3 des Zweiten Wohnungsbaugesetzes, für Tilgungserhöhungen § 44 Abs. 4 Satz 2 und 3 des Zweiten Wohnungsbaugesetzes, für Kündigungen § 44 Abs. 5 Satz 2 und 3 des Zweiten Wohnungsbaugesetzes, für die Bewilligung eines Zusatzdarlehens bei Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen § 45 Abs. 3 Satz 2 Halbsatz 2, Abs. 6 Satz 4 und Abs. 7 des Zweiten Wohnungsbaugesetzes, für die Rückzahlung eines Familienzusatzdarlehens § 45 Abs. 8 des Zweiten Wohnungsbaugesetzes; nach § 87a des Zweiten Wohnungsbaugesetzes bewilligte Wohnungsfürsorgemittel, mit Ausnahme von Wohnungsfürsorgemitteln des Bundes sowie der früheren öffentlich-rechtlichen Sondervermögen des Bundes oder deren Rechtsnachfolger, § 87a des Zweiten Wohnungsbaugesetzes; nach den §§ 87a und 87b des Zweiten Wohnungsbaugesetzes geförderte Wohnungen § 88f Abs. 1 Satz 2 des Zweiten Wohnungsbaugesetzes mit der Maßgabe, dass sich die Aufgaben der zuständigen Stelle auf den nach § 47 Abs. 4 anzuwendenden § 32 Abs. 2 und 4 beziehen; nach § 88 des Zweiten Wohnungsbaugesetzes bewilligte Aufwendungsdarlehen und -zuschüsse § 88b Abs. 2 bis 4 und § 88c des Zweiten Wohnungsbaugesetzes und für die Ausweisung eines Aufwendungsdarlehens in der Bilanz § 88 Abs. 3 des Zweiten Wohnungsbaugesetzes; nach § 88e des Zweiten Wohnungsbaugesetzes bewilligte einkommensorientierte Förderung § 88e Abs. 2 und 3 und § 88f Abs. 2 des Zweiten Wohnungsbaugesetzes;
+1. Auf vor dem 1. Januar 2002 und in den Fällen des § 46 Abs. 2 vor dem 1. Januar 2003
+
+a) nach den §§ 42 bis 45 des Zweiten Wohnungsbaugesetzes bewilligte Darlehen für die Bilanzierung von Aufwendungsdarlehen und Annuitätsdarlehen § 42 Abs.1 Satz 3 in Verbindung mit § 88 Abs. 3 des Zweiten Wohnungsbaugesetzes, für Zinserhöhungen und erstmalige Verzinsungen § 44 Abs. 2 und 3 des Zweiten Wohnungsbaugesetzes, für Tilgungserhöhungen § 44 Abs. 4 Satz 2 und 3 des Zweiten Wohnungsbaugesetzes, für Kündigungen § 44 Abs. 5 Satz 2 und 3 des Zweiten Wohnungsbaugesetzes, für die Bewilligung eines Zusatzdarlehens bei Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen § 45 Abs. 3 Satz 2 Halbsatz 2, Abs. 6 Satz 4 und Abs. 7 des Zweiten Wohnungsbaugesetzes, für die Rückzahlung eines Familienzusatzdarlehens § 45 Abs. 8 des Zweiten Wohnungsbaugesetzes;
+
+b) nach § 87a des Zweiten Wohnungsbaugesetzes bewilligte Wohnungsfürsorgemittel, mit Ausnahme von Wohnungsfürsorgemitteln des Bundes sowie der früheren öffentlich-rechtlichen Sondervermögen des Bundes oder deren Rechtsnachfolger, § 87a des Zweiten Wohnungsbaugesetzes;
+
+c) nach den §§ 87a und 87b des Zweiten Wohnungsbaugesetzes geförderte Wohnungen § 88f Abs. 1 Satz 2 des Zweiten Wohnungsbaugesetzes mit der Maßgabe, dass sich die Aufgaben der zuständigen Stelle auf den nach § 47 Abs. 4 anzuwendenden § 32 Abs. 2 und 4 beziehen;
+
+d) nach § 88 des Zweiten Wohnungsbaugesetzes bewilligte Aufwendungsdarlehen und -zuschüsse § 88b Abs. 2 bis 4 und § 88c des Zweiten Wohnungsbaugesetzes und für die Ausweisung eines Aufwendungsdarlehens in der Bilanz § 88 Abs. 3 des Zweiten Wohnungsbaugesetzes;
+
+e) nach § 88e des Zweiten Wohnungsbaugesetzes bewilligte einkommensorientierte Förderung § 88e Abs. 2 und 3 und § 88f Abs. 2 des Zweiten Wohnungsbaugesetzes;
 
 2. für die Ablösung von öffentlichen Baudarlehen durch Eigentümer eines Eigenheims, einer Eigensiedlung oder einer eigen genutzten Eigentumswohnung, für die öffentliche Mittel nach dem 31. Dezember 1969 bewilligt worden sind, bis zum 28. Februar 2002 § 69 des Zweiten Wohnungsbaugesetzes;
 
@@ -677,7 +863,13 @@ In dem in Artikel 3 des Einigungsvertrags genannten Gebiet gelten:
 
 (1) Folgende Vorschriften des Wohnungsbaugesetzes für das Saarland in der bis zum 31. Dezember 2001 geltenden Fassung sind weiter anzuwenden:
 
-1. Auf vor dem 1. Januar 2002 und in den Fällen des § 46 Abs. 2 vor dem 1. Januar 2003a)nach den §§ 24 bis 27 des Wohnungsbaugesetzes für das Saarland bewilligte Darlehen für Zinserhöhungen und erstmalige Verzinsungen § 26 Abs. 2 und 3 des Wohnungsbaugesetzes für das Saarland, für Tilgungserhöhungen § 26 Abs. 4 Satz 2 und 3 des Wohnungsbaugesetzes für das Saarland, für Kündigungen § 26 Abs. 5 Satz 2 und 3 des Wohnungsbaugesetzes für das Saarland, für die Bewilligung eines Zusatzdarlehens bei Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen § 27 Abs. 3 Satz 2 Halbsatz 2, Abs. 6 Satz 4 und Abs. 7 des Wohnungsbaugesetzes für das Saarland, für die Rückzahlung eines Familienzusatzdarlehens § 27 Abs. 8 des Wohnungsbaugesetzes für das Saarland, für die höchstzulässige Miete § 29a des Wohnungsbaugesetzes für das Saarland; b)nach § 38 des Wohnungsbaugesetzes für das Saarland bewilligte Wohnungsfürsorgemittel § 38 des Wohnungsbaugesetzes für das Saarland; c)nach § 51a des Wohnungsbaugesetzes für das Saarland bewilligte Aufwendungsdarlehen und -zuschüsse § 51c Abs. 2 und 3 und § 51d des Wohnungsbaugesetzes für das Saarland, für die Ausweisung eines Aufwendungsdarlehens in der Bilanz § 51a Abs. 3 des Wohnungsbaugesetzes für das Saarland; nach den §§ 24 bis 27 des Wohnungsbaugesetzes für das Saarland bewilligte Darlehen für Zinserhöhungen und erstmalige Verzinsungen § 26 Abs. 2 und 3 des Wohnungsbaugesetzes für das Saarland, für Tilgungserhöhungen § 26 Abs. 4 Satz 2 und 3 des Wohnungsbaugesetzes für das Saarland, für Kündigungen § 26 Abs. 5 Satz 2 und 3 des Wohnungsbaugesetzes für das Saarland, für die Bewilligung eines Zusatzdarlehens bei Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen § 27 Abs. 3 Satz 2 Halbsatz 2, Abs. 6 Satz 4 und Abs. 7 des Wohnungsbaugesetzes für das Saarland, für die Rückzahlung eines Familienzusatzdarlehens § 27 Abs. 8 des Wohnungsbaugesetzes für das Saarland, für die höchstzulässige Miete § 29a des Wohnungsbaugesetzes für das Saarland; nach § 38 des Wohnungsbaugesetzes für das Saarland bewilligte Wohnungsfürsorgemittel § 38 des Wohnungsbaugesetzes für das Saarland; nach § 51a des Wohnungsbaugesetzes für das Saarland bewilligte Aufwendungsdarlehen und -zuschüsse § 51c Abs. 2 und 3 und § 51d des Wohnungsbaugesetzes für das Saarland, für die Ausweisung eines Aufwendungsdarlehens in der Bilanz § 51a Abs. 3 des Wohnungsbaugesetzes für das Saarland;
+1. Auf vor dem 1. Januar 2002 und in den Fällen des § 46 Abs. 2 vor dem 1. Januar 2003
+
+a) nach den §§ 24 bis 27 des Wohnungsbaugesetzes für das Saarland bewilligte Darlehen für Zinserhöhungen und erstmalige Verzinsungen § 26 Abs. 2 und 3 des Wohnungsbaugesetzes für das Saarland, für Tilgungserhöhungen § 26 Abs. 4 Satz 2 und 3 des Wohnungsbaugesetzes für das Saarland, für Kündigungen § 26 Abs. 5 Satz 2 und 3 des Wohnungsbaugesetzes für das Saarland, für die Bewilligung eines Zusatzdarlehens bei Kaufeigenheimen, Trägerkleinsiedlungen und Kaufeigentumswohnungen § 27 Abs. 3 Satz 2 Halbsatz 2, Abs. 6 Satz 4 und Abs. 7 des Wohnungsbaugesetzes für das Saarland, für die Rückzahlung eines Familienzusatzdarlehens § 27 Abs. 8 des Wohnungsbaugesetzes für das Saarland, für die höchstzulässige Miete § 29a des Wohnungsbaugesetzes für das Saarland;
+
+b) nach § 38 des Wohnungsbaugesetzes für das Saarland bewilligte Wohnungsfürsorgemittel § 38 des Wohnungsbaugesetzes für das Saarland;
+
+c) nach § 51a des Wohnungsbaugesetzes für das Saarland bewilligte Aufwendungsdarlehen und -zuschüsse § 51c Abs. 2 und 3 und § 51d des Wohnungsbaugesetzes für das Saarland, für die Ausweisung eines Aufwendungsdarlehens in der Bilanz § 51a Abs. 3 des Wohnungsbaugesetzes für das Saarland;
 
 2. für die Ablösung von öffentlichen Baudarlehen durch Eigentümer eines Eigenheims, einer Eigensiedlung oder einer eigen genutzten Eigentumswohnung, für die öffentliche Mittel nach dem 31. Dezember 1969 bewilligt worden sind, bis zum 28. Februar 2002 § 34 des Wohnungsbaugesetzes für das Saarland;
 
@@ -687,8 +879,7 @@ In dem in Artikel 3 des Einigungsvertrags genannten Gebiet gelten:
 
 (2) Auf der Grundlage des Wohnungsbaugesetzes für das Saarland wirksame Entscheidungen, die auf seiner Grundlage erlassenen Bestimmungen und sonstige Maßnahmen gelten weiter.
 
-### § 50 — Anwendung des Wohnungsbindungsgesetzes, der Neubaumietenverordnung
-und der Zweiten Berechnungsverordnung
+### § 50 — Anwendung des Wohnungsbindungsgesetzes, der Neubaumietenverordnung und der Zweiten Berechnungsverordnung
 
 (1) Das Wohnungsbindungsgesetz in der Fassung der Bekanntmachung vom 19. August 1994 (BGBl. I S. 2166, 2319), geändert durch Artikel 7 Abs. 11 des Gesetzes vom 19. Juni 2001 (BGBl. I S. 1149), die Neubaumietenverordnung in der Fassung der Bekanntmachung vom 12. Oktober 1990 (BGBl. I S. 2203), geändert durch Artikel 2 der Verordnung vom 13. Juli 1992 (BGBl. I S. 1250), und die Zweite Berechnungsverordnung in der Fassung der Bekanntmachung vom 12. Oktober 1990 (BGBl. I S. 2178), zuletzt geändert durch Artikel 8 Abs. 2 des Gesetzes vom 19. Juni 2001 (BGBl. I S. 1149), sind ab 1. Januar 2002 in der jeweils geltenden Fassung auf Wohnraum,
 
@@ -702,10 +893,11 @@ und der Zweiten Berechnungsverordnung
 
 5. (weggefallen)
 
+vorbehaltlich des Absatzes 2 anzuwenden, soweit das Wohnungsbindungsgesetz, die Neubaumietenverordnung und die Zweite Berechnungsverordnung hierfür am 31. Dezember 2001 Anwendung finden. Satz 1 gilt auch, wenn Fördermittel nach § 46 Abs. 2 bewilligt werden.
+
 (2) Verfahren nach dem Wohnungsbindungsgesetz, der Neubaumietenverordnung und der Zweiten Berechnungsverordnung, die vor dem 1. Januar 2002 und im Fall des § 46 Abs. 2 vor dem 1. Januar 2003 förmlich eingeleitet worden sind, werden nach den bis zum 31. Dezember 2001 geltenden Vorschriften abgeschlossen. Auf der Grundlage der jeweils bis zum 31. Dezember 2001 geltenden Fassung des Wohnungsbindungsgesetzes, der Neubaumietenverordnung und der Zweiten Berechnungsverordnung wirksame Entscheidungen und sonstige Maßnahmen gelten weiter. Verfahren, die nach dem 1. Januar 2002 nach § 46 Abs. 2 förmlich eingeleitet worden sind, können nach dem Wohnungsbindungsgesetz, der Neubaumietenverordnung und der Zweiten Berechnungsverordnung in der jeweils ab dem 1. Januar 2002 geltenden Fassung durchgeführt werden.
 
-### § 51 — Anwendung des Gesetzes über den Abbau der Fehlsubventionierung im
-Wohnungswesen
+### § 51 — Anwendung des Gesetzes über den Abbau der Fehlsubventionierung im Wohnungswesen
 
 (1) Das Gesetz über den Abbau der Fehlsubventionierung im Wohnungswesen in der Fassung der Bekanntmachung vom 19. August 1994 (BGBl. I S. 2180), zuletzt geändert durch Artikel 7 Abs. 13 des Gesetzes vom 19. Juni 2001 (BGBl. I S. 1149), ist ab 1. Januar 2002 in der jeweils geltenden Fassung für den in § 50 Abs. 1 Satz 1 Nr. 1 bis 3 und Satz 2 und den in § 2 Abs. 2 Nr. 2 des Wohnraumförderung-Überleitungsgesetzes vom 5. September 2006 (BGBl. I S. 2098, 2100) bezeichneten Wohnraum anzuwenden, bis das Land für die Erhebung von Ausgleichszahlungen nach Maßgabe des § 15 des Gesetzes über den Abbau der Fehlsubventionierung im Wohnungswesen Vorschriften erlassen hat.
 

@@ -1,5 +1,4 @@
-# Gesetz über den Ablauf der durch Kriegs- oder Nachkriegsvorschriften
-gehemmten Fristen
+# Gesetz über den Ablauf der durch Kriegs- oder Nachkriegsvorschriften gehemmten Fristen
 
 **Abkürzung:** KrFrHemmG
 **Ausfertigungsdatum:** 1950-12-28
@@ -35,6 +34,8 @@ gehemmten Fristen
 2. anderen Fristen auf dem Gebiet des bürgerlichen Rechts und der bürgerlichen Rechtspflege, auf die § 203 des Bürgerlichen Gesetzbuches ganz oder teilweise entsprechend anzuwenden ist,
 
 3. Fristen, innerhalb deren Zins-, Renten- und Gewinnanteilscheine auf den Inhaber dem Aussteller zur Einlösung vorzulegen sind.
+
+§ 2 ist jedoch nicht entsprechend anzuwenden auf den Ablauf von Ausschlußfristen, innerhalb deren ein Versicherungsnehmer seinen Anspruch auf die Leistungen des Versicherers gerichtlich geltend zu machen hat.
 
 (2) Die in Absatz 1 Satz 1 Nr. 3 bezeichneten Vorlegungsfristen laufen, soweit zur Einlösung der Scheine eine devisenrechtliche Sondergenehmigung erforderlich ist, erst am Ende des Kalenderjahres ab, vor dessen Beginn das Erfordernis der Sondergenehmigung wegfällt.
 

@@ -1,6 +1,4 @@
-# Verordnung über die Pauschalierung und Zahlung des Ausgleichsbetrags der
-Bundesagentur für Arbeit an die Träger der gesetzlichen Rentenversicherung für
-arbeitsmarktbedingte Renten wegen voller Erwerbsminderung
+# Verordnung über die Pauschalierung und Zahlung des Ausgleichsbetrags der Bundesagentur für Arbeit an die Träger der gesetzlichen Rentenversicherung für arbeitsmarktbedingte Renten wegen voller Erwerbsminderung
 
 **Abkürzung:** BAPauschV
 **Ausfertigungsdatum:** 2002-09-27
@@ -23,6 +21,8 @@ Auf Grund des § 226 Abs. 4 des Sechsten Buches Sozialgesetzbuch - Gesetzliche R
 3. eine durchschnittliche Dauer des Anspruchs auf Arbeitslosengeld von 10,4 Monaten.
 
 (2) Der Ausgleichsbetrag wird nach folgender Formel berechnet:
+
+AB = AE x RA x 10,4.
 
 (3) Die Deutsche Rentenversicherung Bund übermittelt die Angaben nach Absatz 1 Nr. 1 und 2 dem Bundesamt für Soziale Sicherung bis zum 30. Juni des auf das Jahr der Abschlagszahlung folgenden Jahres.
 

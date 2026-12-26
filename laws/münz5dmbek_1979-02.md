@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Gedenkmünze Deutsches Archäologisches Institut)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Gedenkmünze Deutsches Archäologisches Institut)
 
 **Abkürzung:** Münz5DMBek 1979-02
 **Ausfertigungsdatum:** 1979-02-15
@@ -18,14 +17,30 @@ Deutschen Mark (Gedenkmünze Deutsches Archäologisches Institut)
 
 (5) Die Bildseite zeigt als Wappen des Archäologischen Instituts die klassizistische Darstellung eines Greifen, der die Pranke auf ein Gefäß antiker Form setzt, und die Aufschrift:
 
+"150 JAHRE DEUTSCHES ARCHÄOLOGISCHES
+
+^ INSTITUT 1829 - 1979".
+
 (6) Die Angabe "150 JAHRE" befindet sich über, der andere Teil der Aufschrift unter der Greifendarstellung.
 
 (7) Die Wertseite trägt im oberen Teil einen Adler, darunter die Aufschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK 1979".
 
 (8) Die in "19" und "79" geteilte Jahreszahl ist beiderseits der Wertziffer 5 angebracht. Das Münzzeichen "J" der Hamburgischen Münze befindet sich im Bogen der Wertziffer 5.
 
 (9) Der glatte Münzrand enthält die vertiefte Inschrift:
 
+"MONUMENTIS AC LITTERIS".
+
 (10) Zwischen Ende und Anfang der Randschrift ist ein doppelblättriges Eichenblattornament mit zwei Eicheln eingeprägt.
 
+(11) Dies wird namens der Bundesregierung bekanntgemacht.
+
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Münze, Fundstelle: BGBl I 1979, 226)

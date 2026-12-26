@@ -1,4 +1,4 @@
-# Bekanntmachung
+# Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze "UNESCO Welterbe — Hansestadt Lübeck")
 
 **Abkürzung:** Münz100EuroBek 2007
 **Ausfertigungsdatum:** 2007-09-07
@@ -21,4 +21,10 @@ Der Entwurf der Münze stammt von Herrn Bodo Broschat, Berlin.
 
 ### Schlussformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX)
+
+(Fundstelle der Originalgrafik: BGBl. I 2007, 2298)
+
+[Abbildung: siehe amtliche Fassung]

@@ -38,6 +38,8 @@ Institute im Sinn des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes haben a
 
 4. die verbrieften und unverbrieften Verbindlichkeiten gegenüber Unternehmen, mit denen ein Beteiligungsverhältnis besteht, zu den Posten „Verbindlichkeiten gegenüber Kreditinstituten“ (Passivposten 1), „Verbindlichkeiten gegenüber Kunden“ (Passivposten 2), „Verbindlichkeiten gegenüber Instituten im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes“ (Passivposten 3) und „Nachrangige Verbindlichkeiten“ (Passivposten 8).
 
+Die Angaben nach Satz 1 können statt in der Bilanz im Anhang in der Reihenfolge der betroffenen Posten gemacht werden.
+
 ### § 4 — Nachrangige Vermögensgegenstände und Schulden
 
 (1) Vermögensgegenstände und Schulden sind als nachrangig auszuweisen, wenn sie als Forderungen oder Verbindlichkeiten im Fall der Liquidation oder der Insolvenz erst nach den Forderungen der anderen Gläubiger erfüllt werden dürfen.
@@ -98,6 +100,8 @@ Als Forderungen an Kreditinstitute sind alle Arten von Forderungen an in- und au
 
 4. Namensgenussscheine, nicht börsenfähige Inhabergenussscheine und andere nicht in Wertpapieren verbriefte rückzahlbare Genussrechte.
 
+§ 5 bleibt unberührt. Forderungen an Kreditinstitute aus Zahlungsdiensten und aus der Ausgabe von E-Geld, die der Anforderung des § 17 Absatz 1 Satz 2 Nummer 1 des Zahlungsdiensteaufsichtsgesetzes genügen und auf Treuhandkonten unterhalten werden, sind gesondert auszuweisen.
+
 ### § 11 — Forderungen an Kunden – Posten 3
 
 Als Forderungen an Kunden sind alle Arten von Vermögensgegenständen auszuweisen, die Forderungen an in- und ausländische Nichtbanken darstellen, soweit es sich nicht um börsenfähige Schuldverschreibungen im Sinn des Postens 5 „Schuldverschreibungen und andere festverzinsliche Wertpapiere“ handelt. § 5 bleibt unberührt. Als Forderungen an Kunden aus Zahlungsdiensten und aus der Ausgabe von E-Geld aus Krediten sind die gemäß § 3 Absatz 4 des Zahlungsdiensteaufsichtsgesetzes gewährten Kredite auszuweisen.
@@ -117,6 +121,8 @@ Als Forderungen an Kunden sind alle Arten von Vermögensgegenständen auszuweise
 5. Kassenobligationen sowie Schuldbuchforderungen und
 
 6. vor Fälligkeit hereingenommene Zinsscheine.
+
+Als Geldmarktpapiere gelten alle Schuldverschreibungen und andere festverzinsliche Wertpapiere unabhängig von ihrer Bezeichnung, sofern ihre ursprüngliche Laufzeit ein Jahr nicht überschreitet.
 
 (2) Als festverzinslich gelten auch:
 
@@ -216,6 +222,8 @@ Als Provisionsaufwendungen sind Provisionen und ähnliche Aufwendungen aus Diens
 
 3. Aufwendungen für die Altersversorgung, darunter auch die Zuführungen zu den Pensionsrückstellungen.
 
+Der sonstige Personalaufwand (zum Beispiel freiwillige soziale Leistungen) ist dem Unterposten des Personalaufwands zuzurechnen, zu dem er seiner Art nach gehört.
+
 (2) In Posten 8 a) bb) sowie Posten 8 b) bb), jeweils „andere Verwaltungsaufwendungen“, sind die gesamten Aufwendungen sachlicher Art auszuweisen, insbesondere:
 
 1. Raumkosten,
@@ -260,9 +268,19 @@ In diese Posten sind die in § 340c Absatz 2 des Handelsgesetzbuchs bezeichneten
 
 (2) Anstelle der in § 285 Nummer 4, 9 Buchstabe c des Handelsgesetzbuchs vorgeschriebenen Angaben sind die folgenden Angaben zu machen:
 
-1. Gesamtbetrag der folgenden Posten der Gewinn- und Verlustrechnung, aufgegliedert nach geographischen Märkten, soweit diese Märkte sich vom Standpunkt der Organisation des Instituts im Sinn des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes wesentlich voneinander unterscheiden: a)Zinserträge nach Formblatt 2 Posten 1,b)laufende Erträge aus Aktien und anderen nicht festverzinslichen Wertpapieren, Beteiligungen, Anteilen an verbundenen Unternehmen nach Formblatt 2 Posten 3,c)Provisionserträge nach Formblatt 2 Posten 5 undd)sonstige betriebliche Erträge nach Formblatt 2 Posten 7. Zinserträge nach Formblatt 2 Posten 1, laufende Erträge aus Aktien und anderen nicht festverzinslichen Wertpapieren, Beteiligungen, Anteilen an verbundenen Unternehmen nach Formblatt 2 Posten 3, Provisionserträge nach Formblatt 2 Posten 5 und sonstige betriebliche Erträge nach Formblatt 2 Posten 7.
+1. Gesamtbetrag der folgenden Posten der Gewinn- und Verlustrechnung, aufgegliedert nach geographischen Märkten, soweit diese Märkte sich vom Standpunkt der Organisation des Instituts im Sinn des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes wesentlich voneinander unterscheiden:
+
+a) Zinserträge nach Formblatt 2 Posten 1,
+
+b) laufende Erträge aus Aktien und anderen nicht festverzinslichen Wertpapieren, Beteiligungen, Anteilen an verbundenen Unternehmen nach Formblatt 2 Posten 3,
+
+c) Provisionserträge nach Formblatt 2 Posten 5 und
+
+d) sonstige betriebliche Erträge nach Formblatt 2 Posten 7.
 
 2. Der Gesamtbetrag der Vorschüsse und Kredite, die den Mitgliedern des Geschäftsführungsorgans, eines Aufsichtsrats, eines Beirats oder einer ähnlichen Einrichtung gewährt wurden, sowie der Haftungsverhältnisse, die zugunsten dieser Personen eingegangen wurden, ist für jede Personengruppe gesondert anzugeben.
+
+Die Aufgliederung nach Satz 1 Nummer 1 kann unterbleiben, soweit sie nach vernünftiger kaufmännischer Beurteilung geeignet ist, dem Institut im Sinn des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes oder einem Unternehmen, von dem das Institut im Sinn des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes mindestens den fünften Teil der Anteile besitzt, einen erheblichen Nachteil zuzufügen.
 
 (3) Die in § 284 Absatz 3 des Handelsgesetzbuchs verlangten Angaben sind für Vermögensgegenstände im Sinn des § 340e Absatz 1 des Handelsgesetzbuchs zu machen. Die Zuschreibungen, Abschreibungen und Wertberichtigungen auf Beteiligungen, Anteile an verbundenen Unternehmen sowie auf andere Wertpapiere, die wie Anlagevermögen behandelt werden, können mit anderen Posten zusammengefasst werden.
 
@@ -274,11 +292,35 @@ In diese Posten sind die in § 340c Absatz 2 des Handelsgesetzbuchs bezeichneten
 
 (1) Zu den Posten der Bilanz und der Gewinn- und Verlustrechnung sind im Anhang anzugeben:
 
-1. eine Aufgliederung der börsenfähigen Wertpapiere nach börsennotierten und nicht börsennotierten Wertpapieren, die in den folgenden Posten des Formblattes 1 enthalten sind: a)„Schuldverschreibungen und andere festverzinsliche Wertpapiere“ Aktivposten 5,b)„Aktien und andere nicht festverzinsliche Wertpapiere“ Aktivposten 6,c)„Beteiligungen“ Aktivposten 7,d)„Anteile an verbundenen Unternehmen“ Aktivposten 8; „Schuldverschreibungen und andere festverzinsliche Wertpapiere“ Aktivposten 5, „Aktien und andere nicht festverzinsliche Wertpapiere“ Aktivposten 6, „Beteiligungen“ Aktivposten 7, „Anteile an verbundenen Unternehmen“ Aktivposten 8;
+1. eine Aufgliederung der börsenfähigen Wertpapiere nach börsennotierten und nicht börsennotierten Wertpapieren, die in den folgenden Posten des Formblattes 1 enthalten sind:
 
-2. der Betrag der nicht mit dem Niederstwert bewerteten börsenfähigen Wertpapiere jeweils zu folgenden Posten der Bilanz, wobei anzugeben ist, in welcher Weise die so bewerteten Wertpapiere von den mit dem Niederstwert bewerteten börsenfähigen Wertpapieren abgegrenzt worden sind: a)„Schuldverschreibungen und andere festverzinsliche Wertpapiere“ Aktivposten 5 sowieb)„Aktien und andere nicht festverzinsliche Wertpapiere“ Aktivposten 6; „Schuldverschreibungen und andere festverzinsliche Wertpapiere“ Aktivposten 5 sowie „Aktien und andere nicht festverzinsliche Wertpapiere“ Aktivposten 6;
+a) „Schuldverschreibungen und andere festverzinsliche Wertpapiere“ Aktivposten 5,
 
-3. die in den folgenden Posten enthaltenen wichtigsten Einzelbeträge, sofern sie für die Beurteilung des Jahresabschlusses nicht unwesentlich sind, wobei die Beträge und ihre Art zu erläutern sind: a)„Sonstige Vermögensgegenstände“ Aktivposten 12,b)„Sonstige Verbindlichkeiten“ Passivposten 4,c)„Sonstige betriebliche Aufwendungen“ Formblatt 2 Posten 10,d)„Sonstige betriebliche Erträge“ Formblatt 2 Posten 7,e)„Außerordentliche Aufwendungen“ Formblatt 2 Posten 18 undf)„Außerordentliche Erträge“ Formblatt 2 Posten 17; „Sonstige Vermögensgegenstände“ Aktivposten 12, „Sonstige Verbindlichkeiten“ Passivposten 4, „Sonstige betriebliche Aufwendungen“ Formblatt 2 Posten 10, „Sonstige betriebliche Erträge“ Formblatt 2 Posten 7, „Außerordentliche Aufwendungen“ Formblatt 2 Posten 18 und „Außerordentliche Erträge“ Formblatt 2 Posten 17;
+b) „Aktien und andere nicht festverzinsliche Wertpapiere“ Aktivposten 6,
+
+c) „Beteiligungen“ Aktivposten 7,
+
+d) „Anteile an verbundenen Unternehmen“ Aktivposten 8;
+
+2. der Betrag der nicht mit dem Niederstwert bewerteten börsenfähigen Wertpapiere jeweils zu folgenden Posten der Bilanz, wobei anzugeben ist, in welcher Weise die so bewerteten Wertpapiere von den mit dem Niederstwert bewerteten börsenfähigen Wertpapieren abgegrenzt worden sind:
+
+a) „Schuldverschreibungen und andere festverzinsliche Wertpapiere“ Aktivposten 5 sowie
+
+b) „Aktien und andere nicht festverzinsliche Wertpapiere“ Aktivposten 6;
+
+3. die in den folgenden Posten enthaltenen wichtigsten Einzelbeträge, sofern sie für die Beurteilung des Jahresabschlusses nicht unwesentlich sind, wobei die Beträge und ihre Art zu erläutern sind:
+
+a) „Sonstige Vermögensgegenstände“ Aktivposten 12,
+
+b) „Sonstige Verbindlichkeiten“ Passivposten 4,
+
+c) „Sonstige betriebliche Aufwendungen“ Formblatt 2 Posten 10,
+
+d) „Sonstige betriebliche Erträge“ Formblatt 2 Posten 7,
+
+e) „Außerordentliche Aufwendungen“ Formblatt 2 Posten 18 und
+
+f) „Außerordentliche Erträge“ Formblatt 2 Posten 17;
 
 4. die Dritten erbrachten Dienstleistungen für Verwaltung und Vermittlung, sofern ihr Umfang in Bezug auf die Gesamttätigkeit des Instituts im Sinn des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes von wesentlicher Bedeutung ist;
 
@@ -294,7 +336,11 @@ In diese Posten sind die in § 340c Absatz 2 des Handelsgesetzbuchs bezeichneten
 
 1. der Betrag der für nachrangige Verbindlichkeiten angefallenen Aufwendungen,
 
-2. zu jeder 10 Prozent des Gesamtbetrags der nachrangigen Verbindlichkeiten übersteigenden Mittelaufnahme: a)der Betrag, die Währung, auf die sie lautet, ihr Zinssatz und ihre Fälligkeit sowie, ob eine vorzeitige Rückzahlungsverpflichtung entstehen kann,b)die Bedingungen ihrer Nachrangigkeit und ihrer etwaigen Umwandlung in Kapital oder in eine andere Schuldform, der Betrag, die Währung, auf die sie lautet, ihr Zinssatz und ihre Fälligkeit sowie, ob eine vorzeitige Rückzahlungsverpflichtung entstehen kann, die Bedingungen ihrer Nachrangigkeit und ihrer etwaigen Umwandlung in Kapital oder in eine andere Schuldform,
+2. zu jeder 10 Prozent des Gesamtbetrags der nachrangigen Verbindlichkeiten übersteigenden Mittelaufnahme:
+
+a) der Betrag, die Währung, auf die sie lautet, ihr Zinssatz und ihre Fälligkeit sowie, ob eine vorzeitige Rückzahlungsverpflichtung entstehen kann,
+
+b) die Bedingungen ihrer Nachrangigkeit und ihrer etwaigen Umwandlung in Kapital oder in eine andere Schuldform,
 
 3. die wesentlichen Bedingungen zu anderen Mittelaufnahmen.
 
@@ -309,6 +355,8 @@ In den Anhang ist eine Aufstellung über die Arten von am Bilanzstichtag noch ni
 2. zinsbezogene Termingeschäfte, insbesondere Termingeschäfte mit festverzinslichen Wertpapieren, Zinsterminkontrakte, Forward Rate Agreements, Stillhalterverpflichtungen aus Zinsoptionen, Zinsoptionsrechte, Zinsswaps, Abnahmeverpflichtungen aus Forward Forward Deposits; Lieferverpflichtungen aus solchen Geschäften sind in dem Unterposten der Bilanz „Unwiderrufliche Kreditzusagen“ (Passivposten 1 unter dem Strich) zu vermerken;
 
 3. Termingeschäfte mit sonstigen Preisrisiken, insbesondere aktienkursbezogene Termingeschäfte, Stillhalterverpflichtungen aus Aktienoptionen, Aktienoptionsrechte, Indexterminkontrakte, Stillhalterverpflichtungen aus Indexoptionen, Indexoptionsrechte.
+
+Für jeden der drei Gliederungsposten der Termingeschäfte ist anzugeben, ob ein wesentlicher Teil davon zur Deckung von Zins-, Wechselkurs- oder Marktpreisschwankungen abgeschlossen wurde und ob ein wesentlicher Teil davon auf Handelsgeschäfte entfällt.
 
 ## Abschnitt 6: Konzernrechnungslegung
 
@@ -342,7 +390,15 @@ Auf den Konzernabschluss sind, soweit seine Eigenart keine Abweichung bedingt, d
 
 (3) Für das Formblatt 1 gelten folgende Veränderungen:
 
-1. die folgenden Posten entfallen: a)im Aktivposten 9 „Immaterielle Anlagewerte“ aa)der Unterposten a) aa) bis dd),bb)der Unterposten b) aa) bis dd),b)Aktivposten 15 „Aktiver Unterschiedsbetrag aus der Vermögensverrechnung“; im Aktivposten 9 „Immaterielle Anlagewerte“ aa)der Unterposten a) aa) bis dd),bb)der Unterposten b) aa) bis dd), der Unterposten a) aa) bis dd), der Unterposten b) aa) bis dd), Aktivposten 15 „Aktiver Unterschiedsbetrag aus der Vermögensverrechnung“;
+1. die folgenden Posten entfallen:
+
+a) im Aktivposten 9 „Immaterielle Anlagewerte“
+
+aa) der Unterposten a) aa) bis dd),
+
+bb) der Unterposten b) aa) bis dd),
+
+b) Aktivposten 15 „Aktiver Unterschiedsbetrag aus der Vermögensverrechnung“;
 
 1a. die Bezeichnung des Passivpostens 11 a) lautet wie folgt: „gezeichnetes Kapital“;
 
@@ -352,7 +408,11 @@ Auf den Konzernabschluss sind, soweit seine Eigenart keine Abweichung bedingt, d
 
 (4) Für das Formblatt 2 gelten folgende Veränderungen:
 
-1. folgende Posten sind einzufügen: a)nach dem Posten 7 „Sonstige betriebliche Erträge“ der Posten 7a „Erträge aus der Auflösung von Sonderposten mit Rücklageanteil“ undb)nach dem Posten 15 „Aufwendungen aus Verlustübernahme“ der Posten 15a „Einstellungen in Sonderposten mit Rücklageanteil“; nach dem Posten 7 „Sonstige betriebliche Erträge“ der Posten 7a „Erträge aus der Auflösung von Sonderposten mit Rücklageanteil“ und nach dem Posten 15 „Aufwendungen aus Verlustübernahme“ der Posten 15a „Einstellungen in Sonderposten mit Rücklageanteil“;
+1. folgende Posten sind einzufügen:
+
+a) nach dem Posten 7 „Sonstige betriebliche Erträge“ der Posten 7a „Erträge aus der Auflösung von Sonderposten mit Rücklageanteil“ und
+
+b) nach dem Posten 15 „Aufwendungen aus Verlustübernahme“ der Posten 15a „Einstellungen in Sonderposten mit Rücklageanteil“;
 
 2. die Bezeichnung des Postens 27 b „aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen“ wird durch die Bezeichnung „aus der Rücklage für eigene Anteile“ ersetzt;
 
@@ -372,10 +432,283 @@ Auf den Konzernabschluss sind, soweit seine Eigenart keine Abweichung bedingt, d
 
 Diese Verordnung tritt mit Wirkung vom 31. Oktober 2009 in Kraft.
 
-### Anlage 1 — (zu § 2)
+### Anlage 1 — (zu § 2) Formblatt 1
 
-### Anlage 2 — (zu § 2)
+(Fundstelle: BGBl. I 2018, 2621 - 2623)
+
+Jahresbilanz zum ..........
+
+der ...........
+
+| Aktivseite |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | Euro | Euro | Euro |  |  |  |  |
+| 1. | Barreserve |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |  |
+|  |  | Guthaben bei Zentralnotenbanken | ..... |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |  |
+|  |  | Guthaben bei Zentralnotenbanken | ..... |  |  |  |  |
+| 2. | Forderungen an Kreditinstitute |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  |  | davon: |  |  |  |  |  |
+|  |  | auf Treuhandkonten | ..... Euro |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+|  |  | aa) | täglich fällig | ..... |  |  |  |
+|  |  | bb) | andere Forderungen | ..... |  |  |  |
+| 3. | Forderungen an Kunden |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  |  | davon: |  |  |  |  |  |
+|  |  | aa) | aus Provisionen | ..... Euro |  |  |  |
+|  |  | bb) | aus Krediten | ..... Euro |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+| 4. | Forderungen an Institute im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+| 5. | Schuldverschreibungen und andere festverzinsliche Wertpapiere |  |  | ..... |  |  |  |
+|  | a) | Geldmarktpapiere |  | ..... |  |  |  |
+|  |  | aa) | aus Zahlungsdiensten und der Ausgabe von E-Geld | ..... |  |  |  |
+|  |  | bb) | aus sonstigen Tätigkeiten | ..... |  |  |  |
+|  | b) | Anleihen und Schuldverschreibungen |  | ..... |  |  |  |
+|  |  | aa) | aus Zahlungsdiensten und der Ausgabe von E-Geld | ..... |  |  |  |
+|  |  | bb) | aus sonstigen Tätigkeiten | ..... |  |  |  |
+| 6. | Aktien und andere nicht festverzinsliche Wertpapiere |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+| 7. | Beteiligungen |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |  |
+|  |  | aa) | an Kreditinstituten | ..... |  |  |  |
+|  |  | bb) | an Finanzdienstleistungsinstituten | ..... |  |  |  |
+|  |  | cc) | an Instituten im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |  |
+|  |  | aa) | an Kreditinstituten | ..... |  |  |  |
+|  |  | bb) | an Finanzdienstleistungsinstituten | ..... |  |  |  |
+|  |  | cc) | an Instituten im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes | ..... |  |  |  |
+| 8. | Anteile an verbundenen Unternehmen |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |  |
+|  |  | aa) | an Kreditinstituten | ..... |  |  |  |
+|  |  | bb) | an Finanzdienstleistungsinstituten | ..... |  |  |  |
+|  |  | cc) | an Instituten im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |  |
+|  |  | aa) | an Kreditinstituten | ..... |  |  |  |
+|  |  | bb) | an Finanzdienstleistungsinstituten | ..... |  |  |  |
+|  |  | cc) | an Instituten im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes | ..... |  |  |  |
+| 9. | Immaterielle Anlagewerte |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  |  | aa) | selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte | ..... |  |  |  |
+|  |  | bb) | entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten | ..... |  |  |  |
+|  |  | cc) | Geschäfts- oder Firmenwert | ..... |  |  |  |
+|  |  | dd) | geleistete Anzahlungen | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+|  |  | aa) | selbst geschaffene gewerbliche Schutzrechte und ähnliche Rechte und Werte | ..... |  |  |  |
+|  |  | bb) | entgeltlich erworbene Konzessionen, gewerbliche Schutzrechte und ähnliche Rechte und Werte sowie Lizenzen an solchen Rechten und Werten | ..... |  |  |  |
+|  |  | cc) | Geschäfts- oder Firmenwert | ..... |  |  |  |
+|  |  | dd) | geleistete Anzahlungen | ..... |  |  |  |
+| 10. | Sachanlagen |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+| 11. | Eingefordertes, noch nicht eingezahltes Kapital |  |  | ..... |  |  |  |
+| 12. | Sonstige Vermögensgegenstände |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+| 13. | Rechnungsabgrenzungsposten |  |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |  |
+| 14. | Aktive latente Steuern |  |  | ..... |  |  |  |
+| 15. | Aktiver Unterschiedsbetrag aus der Vermögensverrechnung |  |  | ..... |  |  |  |
+| 16. | Nicht durch Eigenkapital gedeckter Fehlbetrag |  |  | ..... |  |  |  |
+| Summe der Aktiva |  |  | ..... ‗‗‗‗‗ |  |  |  |  |
+
+| Passivseite |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Euro | Euro | Euro |  |  |  |
+| 1. | Verbindlichkeiten gegenüber Kreditinstituten |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  |  | aa) | täglich fällig | ..... |  |  |
+|  |  | bb) | mit vereinbarter Laufzeit oder Kündigungsfrist | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+|  |  | aa) | täglich fällig | ..... |  |  |
+|  |  | bb) | mit vereinbarter Laufzeit oder Kündigungsfrist | ..... |  |  |
+| 2. | Verbindlichkeiten gegenüber Kunden |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | ..... |  |  |
+|  |  | davon: |  |  |  |  |
+|  |  | zur Ausführung von Zahlungsvorgängen | ..... |  |  |  |
+|  |  | darunter: |  |  |  |  |
+|  |  | auf Zahlungskonten | ..... Euro |  |  |  |
+|  |  | davon: |  |  |  |  |
+|  |  | aus der Ausgabe von E-Geld | ..... |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+| 3. | Verbindlichkeiten gegenüber Instituten im Sinne des § 1 Absatz 3 des Zahlungsdiensteaufsichtsgesetzes |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+| 4. | Sonstige Verbindlichkeiten |  | ..... |  |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+| 5. | Rechnungsabgrenzungsposten |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+| 6. | Rückstellungen |  |  | ..... |  |  |
+|  | a) | Rückstellungen für Pensionen und ähnliche Verpflichtungen |  | ..... |  |  |
+|  |  | aa) | aus Zahlungsdiensten und der Ausgabe von E-Geld | ..... |  |  |
+|  |  | bb) | aus sonstigen Tätigkeiten | ..... |  |  |
+|  | b) | Steuerrückstellungen |  | ..... |  |  |
+|  |  | aa) | aus Zahlungsdiensten und der Ausgabe von E-Geld | ..... |  |  |
+|  |  | bb) | aus sonstigen Tätigkeiten | ..... |  |  |
+|  | c) | andere Rückstellungen |  | ..... |  |  |
+|  |  | aa) | aus Zahlungsdiensten und der Ausgabe von E-Geld | ..... |  |  |
+|  |  | bb) | aus sonstigen Tätigkeiten | ..... |  |  |
+| 7. | Passive latente Steuern |  |  | ..... |  |  |
+| 8. | Nachrangige Verbindlichkeiten |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+| 9. | Genussrechtskapital |  |  | ..... |  |  |
+|  | darunter: |  |  |  |  |  |
+|  | vor Ablauf von zwei Jahren fällig | ..... |  |  |  |  |
+| 10. | Fonds für allgemeine Bankrisiken |  |  | ..... |  |  |
+| 11. | Eigenkapital |  |  | ..... |  |  |
+|  | a) | Eingefordertes Kapital |  |  |  |  |
+|  |  | Gezeichnetes Kapital | ..... |  |  |  |
+|  |  | abzüglich nicht eingeforderter ausstehender Einlagen | ..... | ..... |  |  |
+|  | b) | Kapitalrücklage |  | ..... |  |  |
+|  | c) | Gewinnrücklagen |  | ..... |  |  |
+|  |  | aa) | gesetzliche Rücklage | ..... |  |  |
+|  |  | bb) | Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen | ..... |  |  |
+|  |  | cc) | satzungsmäßige Rücklagen | ..... |  |  |
+|  |  | dd) | andere Gewinnrücklagen | ..... |  |  |
+|  | d) | Bilanzgewinn/Bilanzverlust |  | ..... |  |  |
+| Summe der Passiva |  |  | ..... ‗‗‗‗‗ |  |  |  |
+| 1. | Unwiderrufliche Kreditzusagen |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+| 2. | Eventualverbindlichkeiten |  |  | ..... |  |  |
+|  | a) | aus Zahlungsdiensten und der Ausgabe von E-Geld |  | ..... |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | ..... |  |  |
+
+### Anlage 2 — (zu § 2) Formblatt 2
+
+(Fundstelle: BGBl. I 2009, 3689 - 3691; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Gewinn- und Verlustrechnung
 
 der ..............................
 
 für die Zeit vom .................. bis ............................
+
+|  | Euro | Euro | Euro |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. | Zinserträge |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  |  | aa) | Kredit- und Geldmarktgeschäften |  |  |  |  |  |  |
+|  |  | bb) | festverzinslichen Wertpapieren und Schuldbuchforderungen |  |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+|  |  | aa) | Kredit- und Geldmarktgeschäften |  |  |  |  |  |  |
+|  |  | bb) | festverzinslichen Wertpapieren und Schuldbuchforderungen |  |  |  |  |  |  |
+| 2. | Zinsaufwendungen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 3. | Laufende Erträge aus |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  |  | aa) | Aktien und anderen nicht festverzinslichen Wertpapieren |  |  |  |  |  |  |
+|  |  | bb) | Beteiligungen |  |  |  |  |  |  |
+|  |  | cc) | Anteilen an verbundenen Unternehmen |  |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+|  |  | aa) | Aktien und anderen nicht festverzinslichen Wertpapieren |  |  |  |  |  |  |
+|  |  | bb) | Beteiligungen |  |  |  |  |  |  |
+|  |  | cc) | Anteilen an verbundenen Unternehmen |  |  |  |  |  |  |
+| 4. | Erträge aus Gewinngemeinschaften, Gewinnabführungs- oder Teilgewinnabführungsverträgen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 5. | Provisionserträge |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 6. | Provisionsaufwendungen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 7. | Sonstige betriebliche Erträge |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 8. | Allgemeine Verwaltungsaufwendungen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  |  | aa) | Personalaufwand | .......... |  |  |  |  |  |
+|  |  |  | aaa) | Löhne und Gehälter | .......... Euro |  |  |  |  |
+|  |  |  | bbb) | Soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung | .......... Euro |  |  |  |  |
+|  |  |  |  | darunter: |  |  |  |  |  |
+|  |  |  |  | für Altersversorgung | .......... Euro |  |  |  |  |
+|  |  | bb) | andere Verwaltungsaufwendungen |  |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+|  |  | aa) | Personalaufwand | .......... |  |  |  |  |  |
+|  |  |  | aaa) | Löhne und Gehälter | .......... Euro |  |  |  |  |
+|  |  |  | bbb) | Soziale Abgaben und Aufwendungen für Altersversorgung und für Unterstützung | .......... Euro |  |  |  |  |
+|  |  |  |  | darunter: |  |  |  |  |  |
+|  |  |  |  | für Altersversorgung | .......... Euro |  |  |  |  |
+|  |  | bb) | andere Verwaltungsaufwendungen |  |  |  |  |  |  |
+| 9. | Abschreibungen und Wertberichtigungen auf immaterielle Anlagewerte und Sachanlagen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 10. | Sonstige betriebliche Aufwendungen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 11. | Abschreibungen und Wertberichtigungen auf Forderungen und bestimmte Wertpapiere sowie Zuführungen zu Rückstellungen im Kreditgeschäft |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 12. | Erträge aus Zuschreibungen zu Forderungen und bestimmten Wertpapieren sowie aus der Auflösung von Rückstellungen im Kreditgeschäft |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 13. | Abschreibungen und Wertberichtigungen auf Beteiligungen, Anteilen an verbundenen Unternehmen und wie Anlagevermögen behandelte Wertpapiere |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 14. | Erträge aus Zuschreibungen zu Beteiligungen, Anteilen an verbundenen Unternehmen und wie Anlagevermögen behandelten Wertpapieren |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 15. | Aufwendungen aus Verlustübernahme |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 16. | Ergebnis der normalen Geschäftstätigkeit |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 17. | Außerordentliche Erträge |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 18. | Außerordentliche Aufwendungen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 19. | Außerordentliches Ergebnis |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 20. | Steuern vom Einkommen und vom Ertrag |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 21. | Sonstige Steuern, soweit nicht unter Posten 10 ausgewiesen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 22. | Erträge aus Verlustübernahme |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 23. | Auf Grund einer Gewinngemeinschaft, eines Gewinnabführungs- oder eines Teilgewinnabführungsvertrags abgeführte Gewinne |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 24. | Jahresüberschuss/Jahresfehlbetrag |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 25. | Gewinnvortrag/Verlustvortrag aus dem Vorjahr |  |  | .......... |  |  |  |  |  |
+|  | a) | aus Zahlungsdiensten und aus der Ausgabe von E-Geld |  | .......... |  |  |  |  |  |
+|  | b) | aus sonstigen Tätigkeiten |  | .......... |  |  |  |  |  |
+| 26. | Entnahmen aus der Kapitalrücklage |  |  | .......... |  |  |  |  |  |
+| 27. | Entnahmen aus Gewinnrücklagen |  |  | .......... |  |  |  |  |  |
+|  | a) | aus der gesetzlichen Rücklage |  | .......... |  |  |  |  |  |
+|  | b) | aus der Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen |  | .......... |  |  |  |  |  |
+|  | c) | aus satzungsmäßigen Rücklagen |  | .......... |  |  |  |  |  |
+|  | d) | aus anderen Gewinnrücklagen |  | .......... |  |  |  |  |  |
+| 28. | Entnahmen aus Genussrechtskapital |  |  | .......... |  |  |  |  |  |
+| 29. | Einstellungen in Gewinnrücklagen |  |  | .......... |  |  |  |  |  |
+|  | a) | in die gesetzliche Rücklage |  | .......... |  |  |  |  |  |
+|  | b) | in die Rücklage für Anteile an einem herrschenden oder mehrheitlich beteiligten Unternehmen |  | .......... |  |  |  |  |  |
+|  | c) | in satzungsmäßige Rücklagen |  | .......... |  |  |  |  |  |
+|  | d) | in andere Gewinnrücklagen |  | .......... |  |  |  |  |  |
+| 30. | Wiederauffüllung des Genussrechtskapitals |  |  | .......... |  |  |  |  |  |
+| 31. | Bilanzgewinn/Bilanzverlust |  |  | .......... |  |  |  |  |  |

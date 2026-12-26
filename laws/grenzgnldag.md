@@ -1,12 +1,9 @@
-# Ausführungsgesetz zum Zusatzprotokoll vom 13. März 1980 zum Abkommen vom
-16. Juni 1959 zwischen der Bundesrepublik Deutschland und dem Königreich der
-Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern
-vom Einkommen und vom Vermögen sowie verschiedener sonstiger Steuern und zur
-Regelung anderer Fragen auf steuerlichem Gebiete
+# Ausführungsgesetz zum Zusatzprotokoll vom 13. März 1980 zum Abkommen vom 16. Juni 1959 zwischen der Bundesrepublik Deutschland und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen sowie verschiedener sonstiger Steuern und zur Regelung anderer Fragen auf steuerlichem Gebiete
 
 **Abkürzung:** GrenzgNLDAG
 **Ausfertigungsdatum:** 1980-10-21
-**Stand:** Neugefasst durch Bek. v. 24.2.1986 I 321,
+**Stand:** zuletzt geändert durch Art. 13 v. 11.10.1995 I 1250
+**Hinweis:** Neugefasst durch Bek. v. 24.2.1986 I 321,
 
 ---
 
@@ -14,7 +11,11 @@ Regelung anderer Fragen auf steuerlichem Gebiete
 
 (1) Arbeitnehmer mit Wohnsitz im Königreich der Niederlande werden abweichend von § 39d Abs. 1 des Einkommensteuergesetzes für die Durchführung des Lohnsteuerabzugs bei in der Bundesrepublik Deutschland bezogenen Einkünften aus nichtselbständiger Arbeit wie folgt in Steuerklassen eingereiht:
 
-1. In die Steuerklasse I gehören Arbeitnehmer, diea)ledig sind, b)verheiratet, verwitwet oder geschieden sind und bei denen die Voraussetzungen für die Steuerklasse III oder IV nicht erfüllt sind. ledig sind, verheiratet, verwitwet oder geschieden sind und bei denen die Voraussetzungen für die Steuerklasse III oder IV nicht erfüllt sind.
+1. In die Steuerklasse I gehören Arbeitnehmer, die
+
+a) ledig sind,
+
+b) verheiratet, verwitwet oder geschieden sind und bei denen die Voraussetzungen für die Steuerklasse III oder IV nicht erfüllt sind.
 
 2. In die Steuerklasse III gehören Arbeitnehmer, die verheiratet sind, wenn die Voraussetzungen des § 2 Abs. 2 erfüllt sind und der Ehegatte des Arbeitnehmers keinen Arbeitslohn in der Bundesrepublik Deutschland bezieht.
 
@@ -32,7 +33,9 @@ Regelung anderer Fragen auf steuerlichem Gebiete
 
 2. Bei der Veranlagung zur Einkommensteuer nach § 5 können die tatsächlichen Vorsorgeaufwendungen im Sinne des § 10 Abs. 1 Nr. 2 und 3 des Einkommensteuergesetzes, die der Arbeitnehmer und sein nicht dauernd getrennt lebender Ehegatte geleistet haben, nach Maßgabe der übrigen hierfür nach § 10 des Einkommensteuergesetzes geltenden Vorschriften als Sonderausgaben abgezogen werden.
 
-3. (unbesetzt) 4. Die §§ 33, 33a sowie 33b Abs. 1 bis 3 des Einkommensteuergesetzes sind anzuwenden, und zwar auch dann, wenn die Voraussetzungen in der Person des nicht dauernd getrennt lebenden Ehegatten des Arbeitnehmers gegeben sind und der Ehegatte den Wohnsitz im Königreich der Niederlande hat.
+3. (unbesetzt) 4.
+
+Die §§ 33, 33a sowie 33b Abs. 1 bis 3 des Einkommensteuergesetzes sind anzuwenden, und zwar auch dann, wenn die Voraussetzungen in der Person des nicht dauernd getrennt lebenden Ehegatten des Arbeitnehmers gegeben sind und der Ehegatte den Wohnsitz im Königreich der Niederlande hat.
 
 5. § 50 Abs. 1 Satz 7 des Einkommensteuergesetzes ist in den Fällen des § 5 nicht anzuwenden.
 
@@ -43,6 +46,8 @@ Regelung anderer Fragen auf steuerlichem Gebiete
 1. die nicht dauernd getrennt leben und bei denen diese Voraussetzung zu Beginn des Kalenderjahrs vorgelegen hat oder im Laufe des Kalenderjahrs eingetreten ist und
 
 2. von denen wenigstens einer Arbeitnehmer ist,
+
+ist für die Anwendung des Absatzes 1 Voraussetzung, daß die Summe der Einkünfte beider Ehegatten mindestens zu 90 vom Hundert in der Bundesrepublik Deutschland der Einkommensteuer unterliegt. § 10 Abs. 3, § 10c Abs. 4, § 32 Abs. 6 Satz 2 und § 32a Abs. 5 des Einkommensteuergesetzes sind sinngemäß anzuwenden.
 
 (3) Beantragt ein Steuerpflichtiger, der die Voraussetzungen des Absatzes 1 oder 2 erfüllt, die Anwendung des § 50 Abs. 4 des Einkommensteuergesetzes, findet dieses Gesetz keine Anwendung.
 
@@ -73,6 +78,8 @@ Bei einem verheirateten Arbeitnehmer mit Wohnsitz im Königreich der Niederlande
 1. in der Bundesrepublik Deutschland unbeschränkt einkommensteuerpflichtig ist und
 
 2. mit seinem Ehegatten die Voraussetzungen des § 2 Abs. 2 erfüllt,
+
+sind auch § 1 Abs. 1 Nr. 2 und 3, § 2 Abs. 1 Nr. 1, 2, 5 und 6, Abs. 2 und 3 sowie §§ 4, 5 Satz 2 dieses Gesetzes anzuwenden. § 33b Abs. 1 bis 3 des Einkommensteuergesetzes ist auch anzuwenden, wenn die Voraussetzungen in der Person des Ehegatten gegeben sind und der Ehegatte den Wohnsitz im Königreich der Niederlande hat. § 46 des Einkommensteuergesetzes ist mit der Maßgabe anzuwenden, daß die von dem beschränkt einkommensteuerpflichtigen Ehegatten in der Bundesrepublik Deutschland bezogenen Einkünfte aus nichtselbständiger Arbeit und die davon einbehaltene Lohnsteuer einzubeziehen sind. Abweichend von § 39 Abs. 3 des Einkommensteuergesetzes ist für die Eintragung der Steuerklassen III und IV das Finanzamt zuständig.
 
 ### § 8
 

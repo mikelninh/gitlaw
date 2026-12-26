@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMVgVerfWDO2025uBVerfPAktV
 **Ausfertigungsdatum:** 2025-12-19
-**Stand:** V aufgeh. durch § 3 dieser V mit Ablauf d. 31.12.2025
+**Hinweis:** V aufgeh. durch § 3 dieser V mit Ablauf d. 31.12.2026
 
 ---
 
@@ -33,6 +33,8 @@ Diese Verordnung gilt für
 2. in Papierform führen sowie
 
 3. in Papierform weiterführen.
+
+Dies gilt auch für die den Wehrdisziplinaranwaltschaften und der Bundeswehrdisziplinaranwaltschaft von anderen Stellen übermittelten Akten.
 
 (2) Abweichend von § 110a Absatz 1 Satz 1 und 2 des Gesetzes über Ordnungswidrigkeiten in der ab dem 1. Januar 2026 geltenden Fassung können die Dienststellen, die Bußgeldverfahren bearbeiten, in Bußgeldverfahren Akten in Papierform anlegen sowie von anderer Stelle übermittelte elektronische Akten in Papierform führen oder weiterführen.
 

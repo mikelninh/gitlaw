@@ -2,7 +2,7 @@
 
 **Abkürzung:** GBZugV 2011
 **Ausfertigungsdatum:** 2011-12-21
-**Stand:** Zuletzt geändert durch Art. 7 Abs. 6 G v. 11.4.2024 I Nr. 119
+**Stand:** Zuletzt geändert durch Art. 3 Abs. 2 G v. 23.2.2026 I Nr. 47
 
 ---
 
@@ -16,11 +16,13 @@ Diese Verordnung regelt den Zugang zum Beruf des Unternehmers im Güterkraftverk
 
 ### § 2 — Persönliche Zuverlässigkeit
 
-(1) Der Unternehmer und der Verkehrsleiter im Sinne des Artikels 4 der Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates (ABl. L 300 vom 14.11.2009, S. 51) sind zuverlässig im Sinne des Artikels 6 der Verordnung (EG)
+(1) Der Unternehmer und der Verkehrsleiter im Sinne des Artikels 4 der Verordnung (EG) Nr. 1071/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 zur Festlegung gemeinsamer Regeln für die Zulassung zum Beruf des Kraftverkehrsunternehmers und zur Aufhebung der Richtlinie 96/26/EG des Rates (ABl. L 300 vom 14.11.2009, S. 51) sind zuverlässig im Sinne des Artikels 6 der Verordnung (EG) Nr. 1071/2009, wenn keine Tatsachen dafür vorliegen, dass
 
 1. bei der Führung des Unternehmens gegen gesetzliche Bestimmungen verstoßen oder
 
 2. bei dem Betrieb des Unternehmens die Allgemeinheit geschädigt oder gefährdet
+
+wird.
 
 (2) Die erforderliche Zuverlässigkeit besitzen der Unternehmer und der Verkehrsleiter in der Regel nicht, wenn sie wegen eines schwersten Verstoßes gegen Gemeinschaftsvorschriften im Sinne des Anhangs IV der Verordnung (EG) Nr. 1071/2009
 
@@ -34,7 +36,21 @@ Diese Verordnung regelt den Zugang zum Beruf des Unternehmers im Güterkraftverk
 
 2. wegen eines schweren Verstoßes gegen strafrechtliche Vorschriften oder
 
-3. wegen eines schweren Verstoßes gegen a)Vorschriften des Güterkraftverkehrsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen,b)arbeits- oder sozialrechtliche Pflichten,c)Vorschriften, die im Interesse der Verkehrs-, Betriebs- oder Lebensmittelsicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassungs-Ordnung,d)die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben,e)§ 6 des Pflichtversicherungsgesetzes,f)umweltschützende Vorschriften, insbesondere des Abfall- und Immissionsschutzrechts oder gegeng)Vorschriften des Handels- und Insolvenzrechts. Vorschriften des Güterkraftverkehrsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen, arbeits- oder sozialrechtliche Pflichten, Vorschriften, die im Interesse der Verkehrs-, Betriebs- oder Lebensmittelsicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassungs-Ordnung, die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben, § 6 des Pflichtversicherungsgesetzes, umweltschützende Vorschriften, insbesondere des Abfall- und Immissionsschutzrechts oder gegen Vorschriften des Handels- und Insolvenzrechts.
+3. wegen eines schweren Verstoßes gegen
+
+a) Vorschriften des Güterkraftverkehrsgesetzes oder der auf diesem Gesetz beruhenden Rechtsverordnungen,
+
+b) arbeits- oder sozialrechtliche Pflichten,
+
+c) Vorschriften, die im Interesse der Verkehrs-, Betriebs- oder Lebensmittelsicherheit erlassen wurden, insbesondere gegen die Vorschriften des Straßenverkehrsgesetzes, der Straßenverkehrs-Ordnung oder der Straßenverkehrs-Zulassungs-Ordnung,
+
+d) die abgabenrechtlichen Pflichten, die sich aus unternehmerischer Tätigkeit ergeben,
+
+e) § 6 des Pflichtversicherungsgesetzes,
+
+f) umweltschützende Vorschriften, insbesondere des Abfall- und Immissionsschutzrechts oder gegen
+
+g) Vorschriften des Handels- und Insolvenzrechts.
 
 (4) Zur Prüfung, ob Verstöße im Sinne der Absätze 2 und 3 vorliegen, kann die nach Landesrecht zuständige Behörde Bescheinigungen und Auszüge aus Registern, in denen derartige Verstöße registriert sind, von dem Antragsteller verlangen oder mit dessen Einverständnis anfordern.
 
@@ -110,7 +126,15 @@ Fachlich geeignet im Sinne des Artikels 3 Absatz 1 Buchstabe d der Verordnung (E
 
 5. Anschriften der Niederlassungen,
 
-6. für das antragstellende Unternehmen die zur Vertretung ermächtigten Personen unter Nachweis ihrer Vertreterstellung und für die Verkehrsleiter jeweils a)Vorname,b)Familienname und abweichender Geburtsname,c)Geburtsdatum, -ort, Staat der Geburt und Staatsangehörigkeit undd)Anschrift und Stellung im Unternehmen, Vorname, Familienname und abweichender Geburtsname, Geburtsdatum, -ort, Staat der Geburt und Staatsangehörigkeit und Anschrift und Stellung im Unternehmen,
+6. für das antragstellende Unternehmen die zur Vertretung ermächtigten Personen unter Nachweis ihrer Vertreterstellung und für die Verkehrsleiter jeweils
+
+a) Vorname,
+
+b) Familienname und abweichender Geburtsname,
+
+c) Geburtsdatum, -ort, Staat der Geburt und Staatsangehörigkeit und
+
+d) Anschrift und Stellung im Unternehmen,
 
 7. Anzahl der benötigten Ausfertigungen,
 
@@ -120,9 +144,31 @@ Fachlich geeignet im Sinne des Artikels 3 Absatz 1 Buchstabe d der Verordnung (E
 
 (2) Mit dem Antrag nach Absatz 1 müssen der Erlaubnisbehörde folgende Unterlagen vorgelegt werden, die zur Prüfung der Voraussetzungen einer Erlaubnis erforderlich sind:
 
-1. für das antragstellende Unternehmen: a)ein Auszug aus dem Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister in beglaubigter Abschrift oder als amtlicher Ausdruck, wenn eine entsprechende Eintragung besteht,b)der Nachweis der Vertretungsberechtigung,c)ein Führungszeugnis und eine Auskunft aus dem Gewerbezentralregister für die zur Vertretung ermächtigte Person,d)die Unterlagen nach Artikel 7 der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,e)der Nachweis der fachlichen Eignung nach Anhang III der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung, ein Auszug aus dem Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister in beglaubigter Abschrift oder als amtlicher Ausdruck, wenn eine entsprechende Eintragung besteht, der Nachweis der Vertretungsberechtigung, ein Führungszeugnis und eine Auskunft aus dem Gewerbezentralregister für die zur Vertretung ermächtigte Person, die Unterlagen nach Artikel 7 der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung, der Nachweis der fachlichen Eignung nach Anhang III der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,
+1. für das antragstellende Unternehmen:
 
-2. für die Verkehrsleiter: a)ein Führungszeugnis,b)eine Auskunft aus dem Gewerbezentralregister,c)der Nachweis der fachlichen Eignung nach Anhang III der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,d)für die Verkehrsleiter im Sinne des Artikels 4 Absatz 1 der Verordnung (EG) Nr. 1071/2009 der Nachweis über das Vorliegen der Voraussetzungen des Artikels 4 Absatz 1 Buchstabe a bis c der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,e)für die Verkehrsleiter im Sinne des Artikels 4 Absatz 2 der Verordnung (EG) Nr. 1071/2009 der Nachweis über das Vorliegen der Voraussetzungen des Artikels 4 Absatz 2 Buchstabe a bis d der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung. ein Führungszeugnis, eine Auskunft aus dem Gewerbezentralregister, der Nachweis der fachlichen Eignung nach Anhang III der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung, für die Verkehrsleiter im Sinne des Artikels 4 Absatz 1 der Verordnung (EG) Nr. 1071/2009 der Nachweis über das Vorliegen der Voraussetzungen des Artikels 4 Absatz 1 Buchstabe a bis c der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung, für die Verkehrsleiter im Sinne des Artikels 4 Absatz 2 der Verordnung (EG) Nr. 1071/2009 der Nachweis über das Vorliegen der Voraussetzungen des Artikels 4 Absatz 2 Buchstabe a bis d der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung.
+a) ein Auszug aus dem Handels-, Genossenschafts-, Gesellschafts-, Partnerschafts- oder Vereinsregister in beglaubigter Abschrift oder als amtlicher Ausdruck, wenn eine entsprechende Eintragung besteht,
+
+b) der Nachweis der Vertretungsberechtigung,
+
+c) ein Führungszeugnis und eine Auskunft aus dem Gewerbezentralregister für die zur Vertretung ermächtigte Person,
+
+d) die Unterlagen nach Artikel 7 der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,
+
+e) der Nachweis der fachlichen Eignung nach Anhang III der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,
+
+2. für die Verkehrsleiter:
+
+a) ein Führungszeugnis,
+
+b) eine Auskunft aus dem Gewerbezentralregister,
+
+c) der Nachweis der fachlichen Eignung nach Anhang III der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,
+
+d) für die Verkehrsleiter im Sinne des Artikels 4 Absatz 1 der Verordnung (EG) Nr. 1071/2009 der Nachweis über das Vorliegen der Voraussetzungen des Artikels 4 Absatz 1 Buchstabe a bis c der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung,
+
+e) für die Verkehrsleiter im Sinne des Artikels 4 Absatz 2 der Verordnung (EG) Nr. 1071/2009 der Nachweis über das Vorliegen der Voraussetzungen des Artikels 4 Absatz 2 Buchstabe a bis d der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung.
+
+Das Führungszeugnis und die Auskunft aus dem Gewerbezentralregister dürfen zum Zeitpunkt der Antragstellung nicht älter als drei Monate sein. Vor Erteilung der Erlaubnis kann die Erlaubnisbehörde über die genannten Personen auch eine Auskunft aus dem Fahreignungsregister einholen.
 
 (3) Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise aus anderen Mitgliedstaaten der Europäischen Union sind von der Erlaubnisbehörde nach Maßgabe des Artikels 21 der Verordnung (EG) Nr. 1071/2009 in der jeweils geltenden Fassung anzuerkennen.
 
@@ -157,5 +203,7 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 10 Absatz 4)
+
+(Fundstelle: BGBl. I 2011, 3124 - 3125)
 
 Die Anlage enthält die Muster für die Erlaubnis und deren Ausfertigungen. Diese sind in DIN-A4-Format auf 100 Gramm schwerem Papier, gelbem Papier (Farbton HKS 2 N 55 %) zu erteilen. Drucktechnische und datenverarbeitungstechnische Abweichungen sind zulässig.

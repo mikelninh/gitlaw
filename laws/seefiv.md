@@ -24,6 +24,8 @@ Die Zuständigkeit der Bundesanstalt für Landwirtschaft und Ernährung (Bundesa
 
 2. in den ICES-Bereichen IIIc und IIId innerhalb von zwölf Seemeilen gemessen von der Basislinie vor der Küste der Länder Mecklenburg-Vorpommern und Schleswig-Holstein mit Fischereifahrzeugen mit einer Motorenstärke von mehr als 221 Kilowatt (300 PS)
 
+nicht gefischt werden. Abweichend von Satz 1 Nummer 1 darf im ICES-Bereich IIIa, IVb und IVc außerhalb von 12 Seemeilen gemessen von der Basislinie vor der Küste der Länder Niedersachsen und Schleswig-Holstein auf Hering, Sprotte und Sandaal mit Fischereifahrzeugen mit einer Bruttoraumzahl von nicht mehr als 1 000 gefischt werden. Abweichend von Satz 1 Nummer 1 darf im ICES-Bereich IIIc und IIId außerhalb von 12 Seemeilen gemessen von der Basislinie vor der Küste der Länder Mecklenburg-Vorpommern und Schleswig-Holstein auf Hering und Sprotte beim Einsatz pelagischer Schleppnetze mit Fischereifahrzeugen mit einer Bruttoraumzahl von nicht mehr als 1 000 gefischt werden. Abweichend von Satz 1 Nummer 2 darf im ICES-Bereich IIIc und IIId innerhalb von zwölf Seemeilen gemessen von der Basislinie vor der Küste des Landes Mecklenburg-Vorpommern auf Hering oder Sprotte beim Einsatz pelagischer Schleppnetze mit Fischereifahrzeugen mit einer Motorenstärke von nicht mehr als 588 Kilowatt (800 PS) gefischt werden. Die ICES-Bereiche sind festgelegt im Anhang III der Verordnung (EG) Nr. 218/2009 des Europäischen Parlaments und des Rates vom 11. März 2009 über die Vorlage von Fangstatistiken durch die Mitgliedstaaten, die im Nordostatlantik Fischfang betreiben (ABl. L 87 vom 31.3.2009, S. 70), die zuletzt durch die Verordnung (EU) Nr. 1350/2013 (ABl. L 351 vom 21.12.2013, S. 1) geändert worden ist, in der jeweils geltenden Fassung.
+
 (3) Die Zertifizierung der Maschinenleistung nach Artikel 40 der Verordnung (EG) Nr. 1224/2009 für Fischereifahrzeuge, die berechtigt sind, die Bundesflagge zu führen, ist durch eine Bescheinigung einer nach Artikel 4 Absatz 1 der Verordnung (EG) Nr. 391/2009 des Europäischen Parlaments und des Rates vom 23. April 2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen (ABl. L 131 vom 28.5.2009, S. 11) von der Europäischen Union anerkannten Organisation zu erbringen.
 
 (4) Wird nach dem Fischereirecht der Europäischen Union eine bestimmte Maschinenleistung als Zulassungserfordernis für Fischereifahrzeuge für die Fischerei in bestimmten Gebieten festgelegt, ist die Fischerei in diesen Gebieten mit Fischereifahrzeugen, die eine höhere als die nach dem Fischereirecht der Europäischen Union vorgesehene Maschinenleistung aufweisen, verboten.
@@ -40,6 +42,8 @@ Die Zuständigkeit der Bundesanstalt für Landwirtschaft und Ernährung (Bundesa
 
 - des Seefischereigesetzes und der auf Grund dieses Gesetzes erlassenen Vorschriften
 
+zu ermöglichen.
+
 (3) Es ist verboten, mit dem Ziel, eine behördliche Überprüfung oder Sicherstellung von Beweismaterial zu erschweren oder zu verhindern,
 
 1. die Fischereitätigkeit betreffende Papiere oder Aufzeichnungen, auch in elektronischer Form,
@@ -51,6 +55,8 @@ Die Zuständigkeit der Bundesanstalt für Landwirtschaft und Ernährung (Bundesa
 4. ein sonstiges Fanggerät oder eine sonstige Fangvorrichtung,
 
 5. eine Maschinenanlage oder
+
+jeweils einen Teil davon zu verbergen, zu manipulieren oder zu vernichten.
 
 (4) Der Kontrollbeamte ist berechtigt, den gesamten Fang zu untersuchen und zu messen sowie die Motorenstärke zu überprüfen. Er ist berechtigt, das Schiffstagebuch, das Logbuch oder alle sonstigen die Fischereitätigkeit betreffenden Papiere zu überprüfen und darin seine Feststellungen über Zeitpunkt, Ort und Art einer Zuwiderhandlung gegen die in Absatz 2 genannten Vorschriften einzutragen. Er ist berechtigt, von jeder die Einhaltung dieser Vorschriften betreffenden Eintragung in einem solchen Papier eine wahrheitsgetreue Abschrift anzufertigen und den Kapitän aufzufordern, auf jeder Seite der Abschrift zu bescheinigen, daß es sich um eine wahrheitsgetreue Abschrift handelt. Der Kontrollbeamte ist berechtigt, den Beweis für eine Zuwiderhandlung durch Fotografieren des Fischereifahrzeugs, Gerätes, Fanges und der in Absatz 3 bezeichneten Papiere zu erbringen. Er kann zudem an beanstandeten Netzen oder Netzteilen eine Kontrollmarke so anbringen, daß erkennbar wird, welche Netze oder Netzteile den in Absatz 2 genannten Vorschriften nicht entsprechen. Eine solche Kontrollmarke darf nicht eigenmächtig, sondern nur mit ausdrücklicher Zustimmung eines Kontrollbeamten entfernt werden. Ein mit einer Kontrollmarke versehenes Netz darf für den Fang nicht weiter benutzt werden.
 
@@ -80,6 +86,8 @@ Die Bundesanstalt kann, soweit dies zur Sicherstellung einer ausreichenden Über
 
 3. Fänge einer Art, für die ein Mehrjahresplan gilt, nach Artikel 43 der Verordnung (EG) Nr. 1224/2009 angelandet werden dürfen,
 
+werden jeweils nach Maßgabe des Absatzes 3 von der Bundesanstalt im Benehmen mit den Ländern, in denen die Orte gelegen sind, festgelegt und im Bundesanzeiger veröffentlicht.
+
 (2) Soweit in einem bezeichneten Hafen oder an einem küstennahen Ort nach Absatz 1 Nummer 1 oder 3 feste Anlande- oder Umladezeiten gelten, dürfen in dem betroffenen Hafen oder an dem küstennahen Ort außerhalb dieser Zeiten Fänge von Drittlandfischereifahrzeugen und Fänge einer Art, für die ein Mehrjahresplan gilt, nicht angelandet oder umgeladen werden. Die festen Anlande- und Umladezeiten werden nach Maßgabe des Absatzes 3 von der Bundesanstalt im Benehmen mit den Ländern, in denen die Orte gelegen sind, festgelegt und im Bundesanzeiger veröffentlicht.
 
 (3) Bei der Bestimmung bezeichneter Häfen und küstennaher Orte nach Absatz 1 und fester Anlande- und Umladezeiten nach Absatz 2 sind insbesondere zu berücksichtigen:
@@ -98,9 +106,17 @@ Die Bundesanstalt kann, soweit dies zur Sicherstellung einer ausreichenden Über
 
 (1) Die Vorschriften dieser Verordnung gelten nicht für Fänge, die
 
-1. nur für Zweckea)der wissenschaftlichen Forschung oderb)für die Bestandsaufstockung der wissenschaftlichen Forschung oder für die Bestandsaufstockung oder bei dieser Gelegenheit oder
+1. nur für Zwecke
+
+a) der wissenschaftlichen Forschung oder
+
+b) für die Bestandsaufstockung
+
+oder bei dieser Gelegenheit oder
 
 2. befristet zur Feststellung der Wirtschaftlichkeit einer Fischerei, wenn die betreffende Fangtätigkeit zur Prüfung der fischereibiologischen Verträglichkeit wissenschaftlich begleitet wird,
+
+von hierzu ermächtigten Fischereifahrzeugen vorgenommen werden.
 
 (2) Die Ermächtigung erfolgt im Falle des Absatzes 1 Nr. 1 durch die Bundesanstalt oder die zuständige Dienststelle eines anderen Mitgliedstaates der Europäischen Union, im Falle des Absatzes 1 Nr. 2 durch das Bundesministerium für Ernährung und Landwirtschaft (Bundesministerium) im Einvernehmen mit den für die Fischerei in den Küstengewässern der Bundesrepublik Deutschland zuständigen obersten Landesbehörden.
 
@@ -134,6 +150,8 @@ Zur Überprüfung der Satellitenortungsanlage oder des elektronischen Aufzeichnu
 
 2. die Maschenöffnung des ab diesem Zeitpunkt verwendeten Netzes
 
+im Fischereilogbuch jeweils auf einer neuen Seite einzutragen.
+
 (3) Der Kapitän eines Fischereifahrzeugs mit einer Länge über alles von 8 Metern oder mehr, aber weniger als 10 Meter, das berechtigt ist, die Bundesflagge zu führen, und das in der Ostsee fischt, hat ein Fischereilogbuch im Sinne des Artikels 14 der Verordnung (EG) Nr. 1224/2009 zu führen und sobald wie möglich, spätestens aber 48 Stunden nach der Anlandung, zu übermitteln.
 
 (4) Der Kapitän eines Fischereifahrzeugs mit einer Länge über alles von weniger als 8 Meter in der Ostsee und von weniger als 10 Meter in der Nordsee, das berechtigt ist, die Bundesflagge zu führen, ist verpflichtet, spätestens fünf Tage nach Ablauf des Monats für den vorangegangenen Monat schriftlich oder elektronisch eine Meldung an die zuständige Landesfischereibehörde zu übermitteln (Monatsmeldung). Die Monatsmeldung enthält mindestens Angaben über
@@ -147,6 +165,8 @@ Zur Überprüfung der Satellitenortungsanlage oder des elektronischen Aufzeichnu
 4. die Bezeichnung des Anlandehafens und
 
 5. den je Art erzielten Erlös.
+
+Erfolgt kein Fangeinsatz, ist eine Fehlmeldung erforderlich. Ist über einen längeren Zeitraum kein Fangeinsatz vorgesehen, kann dies in der letzten Monatsmeldung vermerkt werden. Die Meldungen sind mit Beginn der Fangaufnahme für den betreffenden Monat wieder abzugeben. Statt der Monatsmeldungen dürfen Tagesabrechnungen abgegeben werden, die vollständige Angaben nach Satz 2 enthalten müssen.
 
 ### § 11 — Umladeerklärung
 
@@ -168,6 +188,8 @@ Zur Überprüfung der Satellitenortungsanlage oder des elektronischen Aufzeichnu
 
 2. im Übrigen von zehn Meter oder mehr
 
+hat, ungeachtet des Anlandeortes, nach der Anlandung eine Anlandeerklärung in Papierform für die Zwecke des Artikels 23 der Verordnung (EG) Nr. 1224/2009 zu erstellen, in die er alle Mengen jeder angelandeten Art und die in Artikel 23 Absatz 2 der Verordnung (EG) Nr. 1224/2009 genannten Angaben einzutragen hat und der zuständigen Behörde sobald wie möglich, spätestens aber 48 Stunden nach Ende der Anlandung zu übermitteln.
+
 (2) Der Kapitän eines Fischereifahrzeugs aus einem Mitgliedstaat der Europäischen Union mit einer Länge über alles von 12 Meter oder mehr hat die Angaben nach Absatz 1 elektronisch aufzuzeichnen und diese Angaben spätestens 24 Stunden nach dem Ende der Anlandung an die Bundesanstalt elektronisch zu übermitteln.
 
 (3) Soweit im Rahmen von Bestandsauffüllungsgebieten im Sinne des Artikels 8 oder in Mehrjahresplänen im Sinne des Artikels 9 der Verordnung (EU) Nr. 1380/2013 besondere Regelungen getroffen werden, bleiben diese von den Absätzen 1 und 2 unberührt.
@@ -182,6 +204,8 @@ Zur Überprüfung der Satellitenortungsanlage oder des elektronischen Aufzeichnu
 
 3. zum elektronischen Ausfüllen und Übermitteln der Angaben aus der Umladeerklärung und der Anlandeerklärung
 
+gelten nach Maßgabe des Absatzes 3 nicht für die Kapitäne von Fischereifahrzeugen, die berechtigt sind, die Bundesflagge zu führen, mit einer Länge über alles von weniger als 15 Meter, die ausschließlich im Küstenmeer tätig sind oder zu keinem Zeitpunkt der jeweiligen Fangreise zwischen dem Auslaufen aus dem Hafen und der Rückkehr in einen Hafen länger als 24 Stunden auf See sind. Bei der Berechnung der 24 Stunden nach Satz 1 bleiben Zeiten, die wegen eines Notfalls oder höherer Gewalt auf See verbracht werden, unberücksichtigt.
+
 (2) Die Verpflichtung, die Ausrüstung zur Bergung von verlorenem Fanggerät an Bord mitzuführen, gilt nach Maßgabe des Absatzes 3 nicht für Kapitäne von Fischereifahrzeugen, die berechtigt sind, die Bundesflagge zu führen, mit einer Länge über alles von weniger als 12 Meter, die ausschließlich im Küstenmeer tätig sind oder zu keinem Zeitpunkt der jeweiligen Fangreise zwischen dem Auslaufen aus dem Hafen und der Rückkehr in den Hafen länger als 24 Stunden auf See sind. Absatz 1 Satz 2 gilt entsprechend.
 
 (3) Die Ausnahmen werden auf Antrag des Kapitäns für das betroffene Fahrzeug durch die Bundesanstalt gewährt. Die Ausnahmegenehmigung kann verweigert oder widerrufen werden, wenn für den Inhaber der Fanglizenz oder den Kapitän wegen eines schweren Verstoßes in Form
@@ -191,6 +215,8 @@ a) der Nichterfüllung der Verpflichtungen zur Aufzeichnung und Meldung von Fang
 b) des Fischens in einem Schongebiet, während einer Schonzeit, ohne Quote oder nach Ausschöpfen der Quote oder in nicht zulässigen Tiefen gemäß der laufenden Nummer 8 der Anlage 5 oder
 
 c) der Behinderung von Fischereiinspektoren bei der Wahrnehmung ihrer Aufgabe oder der Behinderung von Beobachtern bei der Wahrnehmung ihrer Aufgabe gemäß der laufenden Nummer 10 der Anlage 5
+
+Punkte festgesetzt worden sind.
 
 (4) Ausnahmen im Sinne des Absatzes 1 dürfen nicht für Fischereifahrzeuge gewährt werden, in deren Schiffssicherheitszeugnis oder Schiffsbesatzungszeugnis der Berufsgenossenschaft für Transport und Verkehrswirtschaft als Einsatzgebiet Gebiete eingetragen sind, die ganz oder teilweise als Meeresgebiete im Sinne des § 57 des Bundesnaturschutzgesetzes ausgewiesen sind.
 
@@ -237,6 +263,8 @@ c) der Behinderung von Fischereiinspektoren bei der Wahrnehmung ihrer Aufgabe od
 2. an einen nach Artikel 59 Absatz 2 der Verordnung (EG) Nr. 1224/2009 in die Liste der registrierten Erstkäufer der Bundesanstalt eingetragenen Käufer oder
 
 3. an eine von der zuständigen Behörde nach Artikel 5 Absatz 2 der Verordnung (EG) Nr. 104/2000 des Rates vom 17. Dezember 1999 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und der Aquakultur (ABl. L 17 vom 21.1.2000, S. 22) anerkannte Erzeugerorganisation erstmalig zu verkaufen.
+
+Nur anerkannte Erzeugerorganisationen und eingetragene Käufer dürfen im Rahmen eines Erstverkaufs im Inland von einem Fischereifahrzeug Seefischereierzeugnisse erwerben; Artikel 59 Absatz 3 der Verordnung (EG) 1224/2009 bleibt unberührt.
 
 ### § 18 — Rückverfolgbarkeit
 
@@ -372,36 +400,264 @@ Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 2 Absatz 1)
+Der Bundesrat hat zugestimmt.
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten
+
+### Anlage 1 — (zu § 2 Absatz 1) Fischarten, bei denen die Ausübung der Seefischerei mengenmäßig beschränkt wird
+
+(Fundstelle: BGBl. I 2019, 437)
+
+| Bastardmakrele (Stöcker) | Blauer Wittling |
+| --- | --- |
+| Blauleng | Butte |
+| Eberfisch | Gabeldorsch |
+| Gelbschwanzflunder | Glattbutt |
+| Goldlachs | Grenadierfische |
+| Hering | Kabeljau |
+| Kaisergranat | Kalmar |
+| Lachs | Leng |
+| Limande | Lodde |
+| Makrele | Rauhe Scharbe (Amerikanische Scholle, Doggerscharbe) |
+| Rotbarsch | Rotzunge |
+| Sämtliche Haie | Sämtliche Rochen |
+| Sämtliche Thunfische | Sandaal |
+| Schellfisch | Scholle |
+| Schwarzer Degenfisch | Schwarzer Heilbutt |
+| Schwertfisch | Seehecht |
+| Seelachs (Köhler) | Seeteufel |
+| Seezunge | Sprotte |
+| Steinbutt | Stintdorsch |
+| Wittling | Wolfsbarsch |
 
 ### Anlage 2 — (zu § 3 Abs. 1)
 
-### Anlage 3 — (zu § 5 Absatz 2)
+Fundstelle des Originaltextes: BGBl. I 1989, 1487; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Bundesrepublik Deutschland Ausweis für den Fischereiaufsichtsdienst Nr. .......
+
+Herr/Frau ........................................................... wird nach den geltenden Vorschriften der Bundesrepublik Deutschland mit der Überwachung der Fischerei beauftragt. (§ 1 Nr. 3 Buchstabe c des Gesetzes über die Aufgaben des Bundes auf dem Gebiet der Seeschiffahrt in der Fassung der Bekanntmachung vom 21. Januar 1987 (BGBl. I S. 541) und gemäß § 6 Abs. 1 des Seefischereigesetzes vom 12. Juli 1984 (BGBl. I S. 876) in Verbindung mit der Bekanntmachung des Bundesministers für Ernährung, Landwirtschaft und Forsten vom 16. Dezember 1986 (BAnz. S. 17 258))
+
+Hamburg, den .....................
+
+(Stempel) Bundesanstalt für Landwirtschaft und Ernährung Im Auftrag
+
+(hellgrün mit schwarzem Aufdruck, Format DIN A6)
+
+### Anlage 3 — (zu § 5 Absatz 2) Verbindliche Anlandeorte
+
+(Fundstelle: BGBl. I 2012, 2553 - 2554)
+
+Nordsee
+
+Westeraccumersiel
+
+Bensersiel
+
+Brake
+
+Bremen
+
+Bremerhaven
+
+Cuxhaven
+
+Ditzum
+
+Dorum
+
+Fedderwardersiel
+
+Greetsiel
+
+Harlesiel
+
+Hooksiel
+
+Neuharlingersiel
+
+Norddeich
+
+Spieka-Neufeld
+
+Varel
+
+Wilhelmshaven (Nassau-Hafen)
+
+Wremen
+
+Hamburg
+
+Büsum
+
+Husum
+
+Hafen am Eidersperrwerk
+
+Schlüttsiel
+
+Dagebüll
+
+Hörnum
+
+Ostsee
+
+Burgstaaken
+
+Eckernförde
+
+Heiligenhafen
+
+Heikendorf
+
+Kappeln
+
+Laboe
+
+Maasholm
+
+Niendorf
+
+Stein-Wendtorf
+
+Travemünde
+
+Wismar
+
+Rostock (nur Frostfisch)
+
+Barhöft
+
+Sassnitz
+
+Mukran
+
+Freest
 
 ### Anlage 4 — (zu § 14 Absatz 1)
 
-1. Konstruktion von Steert und Tunnel des Schleppnetzes a)Steert und Tunnel bestehen jeweils aus zwei gleich großen Netzblättern, die auf jeder Seite durch jeweils eine Lasche oder Laschverstärkung gleicher Länge verbunden sind.b)Die Rautenmaschen des Schleppnetzes haben eine Mindestöffnung von 105 mm. Das Garn besteht aus Polyäthylenfäden, wobei Einfachzwirn eine Stärke von höchstens 6 mm, Doppelzwirn eine Stärke von höchstens 4 mm aufweist. Dies gilt nicht für die letzte handgeflochtene Maschenreihe im Steert, wenn durch diese die Steertleine läuft.c)Die Anzahl der offenen Rautenmaschen im Umfang des Tunnels und des Steerts, ausgenommen der Laschen oder Laschverstärkungen, ist an jeder Stelle gleich und beträgt höchstens 100 offene Maschen. Steert und Tunnel bestehen jeweils aus zwei gleich großen Netzblättern, die auf jeder Seite durch jeweils eine Lasche oder Laschverstärkung gleicher Länge verbunden sind. Die Rautenmaschen des Schleppnetzes haben eine Mindestöffnung von 105 mm. Das Garn besteht aus Polyäthylenfäden, wobei Einfachzwirn eine Stärke von höchstens 6 mm, Doppelzwirn eine Stärke von höchstens 4 mm aufweist. Dies gilt nicht für die letzte handgeflochtene Maschenreihe im Steert, wenn durch diese die Steertleine läuft. Die Anzahl der offenen Rautenmaschen im Umfang des Tunnels und des Steerts, ausgenommen der Laschen oder Laschverstärkungen, ist an jeder Stelle gleich und beträgt höchstens 100 offene Maschen.
+(Fundstelle: BGBl. I 2012, 2555 - 2556)
 
-2. Netztuch des Fluchtfensters a)Es handelt sich um knotenloses Netztuch aus geflochtenem Einfachgarn, bei dem die Verbindung der Zwirne durch Verflechtung gegeben ist. Das Netztuch besteht aus Quadratmaschen, das heißt alle vier Seiten des Fenster-Netztuches sind im Schenkelschnitt geschnitten.b)Die Maschenöffnung beträgt mindestens 120 mm.c)Das Einfachgarn weist eine Stärke von mindestens 5 mm auf. Es handelt sich um knotenloses Netztuch aus geflochtenem Einfachgarn, bei dem die Verbindung der Zwirne durch Verflechtung gegeben ist. Das Netztuch besteht aus Quadratmaschen, das heißt alle vier Seiten des Fenster-Netztuches sind im Schenkelschnitt geschnitten. Die Maschenöffnung beträgt mindestens 120 mm. Das Einfachgarn weist eine Stärke von mindestens 5 mm auf.
+Abschnitt 1
 
-3. Anbringung des Fluchtfensters a)Das Fenster wird in das obere Netzblatt des Steerts eingefügt.b)Das Fenster endet in einem Abstand von maximal vier Maschen zur Steertleine, die handgeflochtene Maschenreihe, durch die die Steertleine läuft, eingeschlossen.c)Das Fenster ist so angelascht, dass die Schenkel parallel und senkrecht zur Längsachse des Steerts verlaufen. Das Fenster wird in das obere Netzblatt des Steerts eingefügt. Das Fenster endet in einem Abstand von maximal vier Maschen zur Steertleine, die handgeflochtene Maschenreihe, durch die die Steertleine läuft, eingeschlossen. Das Fenster ist so angelascht, dass die Schenkel parallel und senkrecht zur Längsachse des Steerts verlaufen.
+Technische Beschreibung des Steerts eines Fanggeräts mit Fluchtfenster des Typs BACOMA
 
-4. Größe des Fluchtfensters a)Die Breite des Fensters in Anzahl der Schenkel entspricht der Hälfte der Anzahl offener Rautenmaschen im oberen Netzblatt. Bei der Verwendung eines Fensters von geringerer Breite dürfen höchstens 20 % der Anzahl offener Rautenmaschen im oberen Netzblatt, auf beide Seiten des Fensters gleichmäßig verteilt, stehen bleiben.b)Die Länge des Fensters beträgt mindestens 5,5 m. Abweichend hiervon beträgt die Länge des Fensters mindestens 6 m, wenn am Fenster Sensoren zur Messung der Fangmenge angebracht sind. Es dürfen höchstens zwei Sensoren angebracht sein. Die Breite des Fensters in Anzahl der Schenkel entspricht der Hälfte der Anzahl offener Rautenmaschen im oberen Netzblatt. Bei der Verwendung eines Fensters von geringerer Breite dürfen höchstens 20 % der Anzahl offener Rautenmaschen im oberen Netzblatt, auf beide Seiten des Fensters gleichmäßig verteilt, stehen bleiben. Die Länge des Fensters beträgt mindestens 5,5 m. Abweichend hiervon beträgt die Länge des Fensters mindestens 6 m, wenn am Fenster Sensoren zur Messung der Fangmenge angebracht sind. Es dürfen höchstens zwei Sensoren angebracht sein.
+1. Konstruktion von Steert und Tunnel des Schleppnetzes
 
-5. Reparatur des Fensters Der Einsatz eines Fanggeräts mit einem BACOMA-Fluchtfenster, an dem eine Reparatur vorgenommen worden ist, ist nur dann zulässig, wenn die Selektivität des Fanggeräts infolge der Reparatur des Fluchtfensters nicht eingeschränkt ist. Von einem Fortbestehen der Selektivität ist in der Regel auszugehen, wenn bei der Reparatur des BACOMA-Fluchtfensters nicht mehr als 10 % der Maschen ausgebessert werden. Als ausgebesserte Masche gilt hierbei jede Masche, deren Öffnung durch das Ausbessern beschädigter Maschen oder durch das Zusammenfügen von zwei Stücken knotenlosem Quadratmaschennetztuch verändert wurde.
+a) Steert und Tunnel bestehen jeweils aus zwei gleich großen Netzblättern, die auf jeder Seite durch jeweils eine Lasche oder Laschverstärkung gleicher Länge verbunden sind.
 
-6. Sonstige Vorschriften zu Schleppnetzen a)Das Fluchtfenster darf nicht von einem Entlastungsstropp (hinterster Stropp) umschlossen sein.b)Soweit eine Steertboje eingesetzt wird, ist eine kugelförmige Steertboje mit einem maximalen Durchmesser von 40 cm zulässig. Die Steertboje ist über eine Bojenleine an der Steertleine befestigt.c)Das Fluchtfenster darf nicht durch einen Flapper abgedeckt werden. Das Fluchtfenster darf nicht von einem Entlastungsstropp (hinterster Stropp) umschlossen sein. Soweit eine Steertboje eingesetzt wird, ist eine kugelförmige Steertboje mit einem maximalen Durchmesser von 40 cm zulässig. Die Steertboje ist über eine Bojenleine an der Steertleine befestigt. Das Fluchtfenster darf nicht durch einen Flapper abgedeckt werden.
+b) Die Rautenmaschen des Schleppnetzes haben eine Mindestöffnung von 105 mm. Das Garn besteht aus Polyäthylenfäden, wobei Einfachzwirn eine Stärke von höchstens 6 mm, Doppelzwirn eine Stärke von höchstens 4 mm aufweist. Dies gilt nicht für die letzte handgeflochtene Maschenreihe im Steert, wenn durch diese die Steertleine läuft.
 
-1. Begriffsbestimmung T90-Schleppnetze sind Schleppnetze, Snurrewaden und ähnliche Netze mit einem Steert und Tunnel aus geknotetem Rautenmaschennetztuch, das um 90 Grad gedreht wurde. Die Hauptlaufrichtung der Maschen des Netztuchgarns verläuft senkrecht zur Längsachse des Netzes.
+c) Die Anzahl der offenen Rautenmaschen im Umfang des Tunnels und des Steerts, ausgenommen der Laschen oder Laschverstärkungen, ist an jeder Stelle gleich und beträgt höchstens 100 offene Maschen.
 
-2. Maschenöffnung Die Maschenöffnung beträgt mindestens 120 mm.
+2. Netztuch des Fluchtfensters
 
-3. Garnstärke Das im Steert und im Tunnel verwendete Garn besteht aus Polyäthylenfäden, wobei Einfachzwirn eine Stärke von höchstens 6 mm und Doppelzwirn eine Stärke von höchstens 4 mm aufweist. Dies gilt nicht für die letzte handgeflochtene Maschenreihe im Steert, wenn durch diese die Steertleine läuft.
+a) Es handelt sich um knotenloses Netztuch aus geflochtenem Einfachgarn, bei dem die Verbindung der Zwirne durch Verflechtung gegeben ist. Das Netztuch besteht aus Quadratmaschen, das heißt alle vier Seiten des Fenster-Netztuches sind im Schenkelschnitt geschnitten.
 
-4. Konstruktion a)Steert und Tunnel mit um 90 Grad gedrehten Maschen (T90) müssen jeweils aus zwei Netzblättern gleicher Größe hergestellt sein, die auf jeder Seite durch jeweils eine Lasche oder Laschverstärkung gleicher Länge verbunden sind. Die Länge des Steerts und Tunnels beträgt mindestens 50 Maschen.b)Die Anzahl offener Maschen im Umfang des Steerts und des Tunnels ist an jeder Stelle gleich und darf nicht mehr als 50 betragen, Verbindungsnähte, Laschverstärkungen oder Laschen ausgenommen.c)An der Verbindung zwischen Steert oder Tunnel mit dem sich verjüngenden Teil des Schleppnetzes muss die Anzahl der T90-Maschen im Umfang des Steerts oder Tunnels 50 % der Maschenzahl der letzten Maschenreihe des sich verjüngenden Teils des Schleppnetzes betragen. Die Netzblätter von Steert oder Tunnel müssen mit den Netzblättern des sich verjüngenden Teils des Schleppnetzes durch Einhänger verbunden sein. Steert und Tunnel mit um 90 Grad gedrehten Maschen (T90) müssen jeweils aus zwei Netzblättern gleicher Größe hergestellt sein, die auf jeder Seite durch jeweils eine Lasche oder Laschverstärkung gleicher Länge verbunden sind. Die Länge des Steerts und Tunnels beträgt mindestens 50 Maschen. Die Anzahl offener Maschen im Umfang des Steerts und des Tunnels ist an jeder Stelle gleich und darf nicht mehr als 50 betragen, Verbindungsnähte, Laschverstärkungen oder Laschen ausgenommen. An der Verbindung zwischen Steert oder Tunnel mit dem sich verjüngenden Teil des Schleppnetzes muss die Anzahl der T90-Maschen im Umfang des Steerts oder Tunnels 50 % der Maschenzahl der letzten Maschenreihe des sich verjüngenden Teils des Schleppnetzes betragen. Die Netzblätter von Steert oder Tunnel müssen mit den Netzblättern des sich verjüngenden Teils des Schleppnetzes durch Einhänger verbunden sein.
+b) Die Maschenöffnung beträgt mindestens 120 mm.
 
-1. Technische Merkmale Siebnetz/Trichternetz a)Definition: Das Hauptnetz ist der Teil des Grundschleppnetzes, welcher sich vor dem Steert befindet.b)Ein Siebnetz/Trichternetz ist ein Stück Netzwerk, dessen maximale Maschenöffnung 70 mm beträgt.c)Das Siebnetz/Trichternetz wird im Innern des Hauptnetzes vor dem Steert angebracht. Die gestreckte Länge des Siebnetzes darf nicht mehr als 1 m aus der Fluchtöffnung herausragen. Das Siebnetz/Trichternetz ist an der Innenseite des Fanggerätes befestigt, so dass Organismen nur durch dieses Siebnetz/Trichternetz in den Steert gelangen können.d)Das Siebnetz/Trichternetz mündet in einer Fluchtöffnung, die entweder an der Ober- oder Unterseite des Hauptnetzes angebracht ist. Die (Flucht-)Öffnung des Siebnetzes/Trichternetzes muss frei sein. Der Abstand der Fluchtöffnung zum Steertanfang beträgt höchstens 100 Maschen. Die Breite der Fluchtöffnung (in Querrichtung des Fanggerätes) umfasst mindestens jeweils 15 Maschen des Hauptnetzes.e)Es dürfen gleichzeitig höchstens zwei Siebnetzteile verwendet werden, sofern sie an der oberen beziehungsweise an der unteren Hälfte des Grundschleppnetzes angebracht sind und sich an keiner Stelle überlappen. Definition: Das Hauptnetz ist der Teil des Grundschleppnetzes, welcher sich vor dem Steert befindet. Ein Siebnetz/Trichternetz ist ein Stück Netzwerk, dessen maximale Maschenöffnung 70 mm beträgt. Das Siebnetz/Trichternetz wird im Innern des Hauptnetzes vor dem Steert angebracht. Die gestreckte Länge des Siebnetzes darf nicht mehr als 1 m aus der Fluchtöffnung herausragen. Das Siebnetz/Trichternetz ist an der Innenseite des Fanggerätes befestigt, so dass Organismen nur durch dieses Siebnetz/Trichternetz in den Steert gelangen können. Das Siebnetz/Trichternetz mündet in einer Fluchtöffnung, die entweder an der Ober- oder Unterseite des Hauptnetzes angebracht ist. Die (Flucht-)Öffnung des Siebnetzes/Trichternetzes muss frei sein. Der Abstand der Fluchtöffnung zum Steertanfang beträgt höchstens 100 Maschen. Die Breite der Fluchtöffnung (in Querrichtung des Fanggerätes) umfasst mindestens jeweils 15 Maschen des Hauptnetzes. Es dürfen gleichzeitig höchstens zwei Siebnetzteile verwendet werden, sofern sie an der oberen beziehungsweise an der unteren Hälfte des Grundschleppnetzes angebracht sind und sich an keiner Stelle überlappen.
+c) Das Einfachgarn weist eine Stärke von mindestens 5 mm auf.
 
-2. Technische Merkmale Sortiergittereinsatz a)Die Konstruktion des Sortiergitters im Krabbennetz kann rechteckig oder elliptisch sein und muss aus festem Material bestehen. Beim rechteckigen Sortiergitter sind die Stäbe parallel zur Längsachse und bei den elliptischen Sortiergittern parallel zur längeren Achse auszurichten.b)Die Stäbe des Sortiergitters dürfen einen maximalen Abstand von 20 mm aufweisen. Die Konstruktion des Sortiergitters im Krabbennetz kann rechteckig oder elliptisch sein und muss aus festem Material bestehen. Beim rechteckigen Sortiergitter sind die Stäbe parallel zur Längsachse und bei den elliptischen Sortiergittern parallel zur längeren Achse auszurichten. Die Stäbe des Sortiergitters dürfen einen maximalen Abstand von 20 mm aufweisen.
+3. Anbringung des Fluchtfensters
 
-### Anlage 5 — (zu § 16 Absatz 1)
+a) Das Fenster wird in das obere Netzblatt des Steerts eingefügt.
+
+b) Das Fenster endet in einem Abstand von maximal vier Maschen zur Steertleine, die handgeflochtene Maschenreihe, durch die die Steertleine läuft, eingeschlossen.
+
+c) Das Fenster ist so angelascht, dass die Schenkel parallel und senkrecht zur Längsachse des Steerts verlaufen.
+
+4. Größe des Fluchtfensters
+
+a) Die Breite des Fensters in Anzahl der Schenkel entspricht der Hälfte der Anzahl offener Rautenmaschen im oberen Netzblatt. Bei der Verwendung eines Fensters von geringerer Breite dürfen höchstens 20 % der Anzahl offener Rautenmaschen im oberen Netzblatt, auf beide Seiten des Fensters gleichmäßig verteilt, stehen bleiben.
+
+b) Die Länge des Fensters beträgt mindestens 5,5 m. Abweichend hiervon beträgt die Länge des Fensters mindestens 6 m, wenn am Fenster Sensoren zur Messung der Fangmenge angebracht sind. Es dürfen höchstens zwei Sensoren angebracht sein.
+
+5. Reparatur des Fensters
+
+Der Einsatz eines Fanggeräts mit einem BACOMA-Fluchtfenster, an dem eine Reparatur vorgenommen worden ist, ist nur dann zulässig, wenn die Selektivität des Fanggeräts infolge der Reparatur des Fluchtfensters nicht eingeschränkt ist. Von einem Fortbestehen der Selektivität ist in der Regel auszugehen, wenn bei der Reparatur des BACOMA-Fluchtfensters nicht mehr als 10 % der Maschen ausgebessert werden. Als ausgebesserte Masche gilt hierbei jede Masche, deren Öffnung durch das Ausbessern beschädigter Maschen oder durch das Zusammenfügen von zwei Stücken knotenlosem Quadratmaschennetztuch verändert wurde.
+
+6. Sonstige Vorschriften zu Schleppnetzen
+
+a) Das Fluchtfenster darf nicht von einem Entlastungsstropp (hinterster Stropp) umschlossen sein.
+
+b) Soweit eine Steertboje eingesetzt wird, ist eine kugelförmige Steertboje mit einem maximalen Durchmesser von 40 cm zulässig. Die Steertboje ist über eine Bojenleine an der Steertleine befestigt.
+
+c) Das Fluchtfenster darf nicht durch einen Flapper abgedeckt werden.
+
+Abschnitt 2
+
+Technische Beschreibung eines T90-Schleppnetzes
+
+1. Begriffsbestimmung
+
+T90-Schleppnetze sind Schleppnetze, Snurrewaden und ähnliche Netze mit einem Steert und Tunnel aus geknotetem Rautenmaschennetztuch, das um 90 Grad gedreht wurde. Die Hauptlaufrichtung der Maschen des Netztuchgarns verläuft senkrecht zur Längsachse des Netzes.
+
+2. Maschenöffnung
+
+Die Maschenöffnung beträgt mindestens 120 mm.
+
+3. Garnstärke
+
+Das im Steert und im Tunnel verwendete Garn besteht aus Polyäthylenfäden, wobei Einfachzwirn eine Stärke von höchstens 6 mm und Doppelzwirn eine Stärke von höchstens 4 mm aufweist. Dies gilt nicht für die letzte handgeflochtene Maschenreihe im Steert, wenn durch diese die Steertleine läuft.
+
+4. Konstruktion
+
+a) Steert und Tunnel mit um 90 Grad gedrehten Maschen (T90) müssen jeweils aus zwei Netzblättern gleicher Größe hergestellt sein, die auf jeder Seite durch jeweils eine Lasche oder Laschverstärkung gleicher Länge verbunden sind. Die Länge des Steerts und Tunnels beträgt mindestens 50 Maschen.
+
+b) Die Anzahl offener Maschen im Umfang des Steerts und des Tunnels ist an jeder Stelle gleich und darf nicht mehr als 50 betragen, Verbindungsnähte, Laschverstärkungen oder Laschen ausgenommen.
+
+c) An der Verbindung zwischen Steert oder Tunnel mit dem sich verjüngenden Teil des Schleppnetzes muss die Anzahl der T90-Maschen im Umfang des Steerts oder Tunnels 50 % der Maschenzahl der letzten Maschenreihe des sich verjüngenden Teils des Schleppnetzes betragen. Die Netzblätter von Steert oder Tunnel müssen mit den Netzblättern des sich verjüngenden Teils des Schleppnetzes durch Einhänger verbunden sein.
+
+Abschnitt 3
+
+Technische Beschreibung eines Siebnetzes/Trichternetzes und eines Sortiergittereinsatzes
+
+1. Technische Merkmale Siebnetz/Trichternetz
+
+a) Definition: Das Hauptnetz ist der Teil des Grundschleppnetzes, welcher sich vor dem Steert befindet.
+
+b) Ein Siebnetz/Trichternetz ist ein Stück Netzwerk, dessen maximale Maschenöffnung 70 mm beträgt.
+
+c) Das Siebnetz/Trichternetz wird im Innern des Hauptnetzes vor dem Steert angebracht. Die gestreckte Länge des Siebnetzes darf nicht mehr als 1 m aus der Fluchtöffnung herausragen. Das Siebnetz/Trichternetz ist an der Innenseite des Fanggerätes befestigt, so dass Organismen nur durch dieses Siebnetz/Trichternetz in den Steert gelangen können.
+
+d) Das Siebnetz/Trichternetz mündet in einer Fluchtöffnung, die entweder an der Ober- oder Unterseite des Hauptnetzes angebracht ist. Die (Flucht-)Öffnung des Siebnetzes/Trichternetzes muss frei sein. Der Abstand der Fluchtöffnung zum Steertanfang beträgt höchstens 100 Maschen. Die Breite der Fluchtöffnung (in Querrichtung des Fanggerätes) umfasst mindestens jeweils 15 Maschen des Hauptnetzes.
+
+e) Es dürfen gleichzeitig höchstens zwei Siebnetzteile verwendet werden, sofern sie an der oberen beziehungsweise an der unteren Hälfte des Grundschleppnetzes angebracht sind und sich an keiner Stelle überlappen.
+
+2. Technische Merkmale Sortiergittereinsatz
+
+a) Die Konstruktion des Sortiergitters im Krabbennetz kann rechteckig oder elliptisch sein und muss aus festem Material bestehen. Beim rechteckigen Sortiergitter sind die Stäbe parallel zur Längsachse und bei den elliptischen Sortiergittern parallel zur längeren Achse auszurichten.
+
+b) Die Stäbe des Sortiergitters dürfen einen maximalen Abstand von 20 mm aufweisen.
+
+### Anlage 5 — (zu § 16 Absatz 1) Bezeichnung und Bewertung der Straftaten und Ordnungswidrigkeiten im Rahmen des Punktesystems
+
+(Fundstelle: BGBl. 2024 I Nr. 311, S. 1 – 6)
+
+| 1 | 2 | 3 | 4 |  |
+| --- | --- | --- | --- | --- |
+| Lfd. Nr. | Schwerer Verstoß nach Artikel 90 Absatz 1 der Verordnung (EG) Nr. 1224/2009 | Ordnungswidrigkeiten- und Strafvorschriften | Punkte |  |
+| 1 | Nichterfüllung der Verpflichtungen zur Aufzeichnung und Meldung von Fangdaten oder fangrelevanten Daten, einschließlich der über das satellitengestützte Schiffsüberwachungssystem (VMS) zu übermittelnden Daten | § 18 Absatz 3 Nummer 4 des Seefischereigesetzes, § 22 Absatz 2 Nummer 5 der Seefischereiverordnung, § 22 Absatz 2 Nummer 7 der Seefischereiverordnung, § 22 Absatz 2 Nummer 8 der Seefischereiverordnung, § 22 Absatz 2 Nummer 9 der Seefischereiverordnung, § 22 Absatz 2 Nummer 10 der Seefischereiverordnung, | 3 |  |
+|  |  | § 15 Absatz 2 Nummer 1 der Seefischerei-Bußgeldverordnung, § 15 Absatz 2 Nummer 2 der Seefischerei-Bußgeldverordnung, § 15 Absatz 2 Nummer 4 der Seefischerei-Bußgeldverordnung, § 15 Absatz 2 Nummer 5 der Seefischerei-Bußgeldverordnung, § 18 Absatz 1 Nummer 3 der Seefischerei-Bußgeldverordnung, § 18 Absatz 1 Nummer 5 der Seefischerei-Bußgeldverordnung, § 18 Absatz 1 Nummer 8 der Seefischerei-Bußgeldverordnung, § 18 Absatz 1 Nummer 9 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 9 der Seefischerei-Bußgeldverordnung, § 21 Nummer 2 der Seefischerei-Bußgeldverordnung |  |  |
+| 2 | Einsatz von verbotenem oder nicht vorschriftsmäßigem Fanggerät | § 18 Absatz 2 Nummer 10 zweite Alternative des Seefischereigesetzes, § 1 Nummer 1 der Seefischerei-Bußgeldverordnung, § 1 Nummer 4 der Seefischerei-Bußgeldverordnung, § 1 Nummer 5 der Seefischerei-Bußgeldverordnung, § 1 Nummer 6 der Seefischerei-Bußgeldverordnung, § 1 Nummer 8 der Seefischerei-Bußgeldverordnung, § 1 Nummer 9 erste Alternative der Seefischerei-Bußgeldverordnung, § 1 Nummer 13 der Seefischerei-Bußgeldverordnung, § 2 der Seefischerei-Bußgeldverordnung, § 3 der Seefischerei-Bußgeldverordnung, § 6 Nummer 1 zweite Alternative der Seefischerei-Bußgeldverordnung, § 6 Nummer 2 der Seefischerei-Bußgeldverordnung, § 6 Nummer 3 zweite Alternative der Seefischerei-Bußgeldverordnung, § 6 Nummer 4 der Seefischerei-Bußgeldverordnung, § 7 Nummer 1 der Seefischerei-Bußgeldverordnung, § 7 Nummer 2 zweite Alternative der Seefischerei-Bußgeldverordnung, § 7 Nummer 3 der Seefischerei-Bußgeldverordnung, § 7 Nummer 4 der Seefischerei-Bußgeldverordnung, § 7 Nummer 5 der Seefischerei-Bußgeldverordnung, | 4 |  |
+|  |  | § 18 Absatz 1 Nummer 2 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 5 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 6 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 7 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 1 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 4 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 5 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 6 zweite Alternative der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 7 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 14 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 17 Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 18 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 20 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 21 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 25 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 26 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 32 zweite Alternative der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 33 der Seefischerei-Bußgeldverordnung |  |  |
+| 3 | Fälschen oder Verbergen von Kennzeichnung, Identität oder Registrierung | § 18 Absatz 2 Nummer 1 der Seefischerei-Bußgeldverordnung | 5 |  |
+| 4 | Verbergen, Manipulieren oder Vernichten von Beweismaterial für eine Untersuchung | § 22 Absatz 2 Nummer 1 der Seefischereiverordnung | 5 |  |
+| 5 | Anbordnehmen, Umladen oder Anlanden von untermaßigen Fischen unter Verstoß gegen die geltenden Rechtsvorschriften | § 19 Absatz 1 Nummer 2 der Seefischerei-Bußgeldverordnung | 5 |  |
+| 6 | Fischen im Gebiet einer regionalen Fischereiorganisation in einer Weise, die mit den Erhaltungs- und Bewirtschaftungsmaßnahmen dieser Organisation nicht vereinbar ist oder gegen diese verstößt | a) | Nordwestatlantische Fischereiorganisation (NAFO) | 5 |
+|  | § 27 Absatz 1 Nummer 15 der Seefischerei-Bußgeldverordnung, § 27 Absatz 1 Nummer 16 der Seefischerei-Bußgeldverordnung, § 27 Absatz 1 Nummer 18 der Seefischerei-Bußgeldverordnung, § 27 Absatz 1 Nummer 19 der Seefischerei-Bußgeldverordnung, § 27 Absatz 1 Nummer 23 der Seefischerei-Bußgeldverordnung, § 27 Absatz 2 Nummer 19 der Seefischerei-Bußgeldverordnung, |  |  |  |
+|  |  |  | § 27 Absatz 2 Nummer 21 der Seefischerei-Bußgeldverordnung, |  |
+|  |  | b) | Kommission für die Fischerei im Nordostatlantik (NEAFC) |  |
+|  |  |  | § 17 Absatz 1 Nummer 2 der Seefischerei-Bußgeldverordnung, § 17 Absatz 1 Nummer 3 der Seefischerei-Bußgeldverordnung, § 17 Absatz 1 Nummer 4 der Seefischerei-Bußgeldverordnung |  |
+| 7 | Fischen ohne eine vom Flaggenstaat oder von dem betreffenden Küstenstaat erteilte gültige Lizenz, Genehmigung oder Erlaubnis | § 18 Absatz 2 Nummer 1 des Seefischereigesetzes, § 18 Absatz 2 Nummer 2 des Seefischereigesetzes, § 18 Absatz 2 Nummer 3 des Seefischereigesetzes, § 18 Absatz 3 Nummer 7 des Seefischereigesetzes, § 15 Absatz 1 Nummer 6 der Seefischerei-Bußgeldverordnung, § 26 Absatz 1 Nummer 2 der Seefischerei-Bußgeldverordnung, § 26 Absatz 1 Nummer 3 der Seefischerei-Bußgeldverordnung | 7 |  |
+| 8 | Fischen in einem Schongebiet, während einer Schonzeit, ohne Quote, nach Ausschöpfen der Quote oder in nicht zulässigen Tiefen | § 18 Absatz 2 Nummer 1 des Seefischereigesetzes, § 18 Absatz 2 Nummer 2 des Seefischereigesetzes, § 28 Absatz 1 Nummer 22 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 23 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 24 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 27 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 29 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 30 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 31 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 34 der Seefischerei-Bußgeldverordnung, § 28 Absatz 1 Nummer 35 der Seefischerei-Bußgeldverordnung | 6 |  |
+| 9 | Gezielte Befischung eines Bestands, für den ein Moratorium oder ein Fangverbot gilt | § 18 Absatz 1 des Seefischereigesetzes | 7 |  |
+| 10 | Behinderung von Fischereiinspektoren bei der Wahrnehmung ihrer Aufgabe, die Einhaltung der geltenden Erhaltungs- und Bewirtschaftungsmaßnahmen zu überwachen, oder Behinderung von Beobachtern bei der Wahrnehmung ihrer Aufgabe, die Einhaltung der geltenden EU-Rechtsvorschriften zu beachten | § 18 Absatz 2 Nummer 5 des Seefischereigesetzes, § 18 Absatz 2 Nummer 6 des Seefischereigesetzes, § 22 Absatz 2 Nummer 2 der Seefischereiverordnung, § 22 Absatz 2 Nummer 3 der Seefischereiverordnung, | 7 |  |
+|  |  | § 22 Absatz 2 Nummer 4 der Seefischereiverordnung, § 15 Absatz 2 Nummer 15 der Seefischerei-Bußgeldverordnung, § 15 Absatz 2 Nummer 16 der Seefischerei-Bußgeldverordnung, § 15 Absatz 2 Nummer 17 der Seefischerei-Bußgeldverordnung, § 17 Absatz 2 Nummer 4 der Seefischerei-Bußgeldverordnung, § 17 Absatz 2 Nummer 5 der Seefischerei-Bußgeldverordnung, § 17 Absatz 2 Nummer 6 der Seefischerei-Bußgeldverordnung, § 17 Absatz 2 Nummer 7 der Seefischerei-Bußgeldverordnung, § 17 Absatz 2 Nummer 8 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 35 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 36 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 38 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 39 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 40 der Seefischerei-Bußgeldverordnung, § 18 Absatz 2 Nummer 43 der Seefischerei-Bußgeldverordnung, § 27 Absatz 1 Nummer 36 der Seefischerei-Bußgeldverordnung, § 27 Absatz 2 Nummer 19 bis 38 der Seefischerei-Bußgeldverordnung |  |  |
+| 11 | Umladung von Fängen von Fischereifahrzeugen, die nachweislich an IUU-Fischerei im Sinne der Verordnung (EG) Nr. 1005/2008 beteiligt waren, insbesondere von Schiffen, die in der EU-Liste von IUU-Schiffen oder in der IUU-Liste einer regionalen Fischereiorganisation geführt sind, oder Durchführung gemeinsamer Fangeinsätze mit solchen Schiffen oder Unterstützung oder Versorgung solcher Schiffe | § 18 Absatz 3 Nummer 1 des Seefischereigesetzes, § 13 Absatz 1 Nummer 5 der Seefischerei-Bußgeldverordnung | 7 |  |
+| 12 | Einsatz eines Fischereifahrzeugs ohne Staatszugehörigkeit, d. h. eines nach dem Völkerrecht staatenlosen Schiffes | § 18 Absatz 3 Nummer 2 des Seefischereigesetzes | 7 |  |
+| 13 | Durchführung von unmittelbar mit IUU-Fischerei im Sinne der Verordnung (EG) Nr. 1005/2008 zusammenhängenden Geschäften, einschließlich des Handels mit oder der Einfuhr von Fischereierzeugnissen | § 18 Absatz 3 Nummer 3 des Seefischereigesetzes, § 13 Absatz 1 Nummer 3 erste Alternative der Seefischerei-Bußgeldverordnung | 6 |  |
+| 14 | Fälschung von in der Verordnung (EG) Nr. 1005/2008 genannten Dokumenten oder die Verwendung solcher gefälschter oder ungültiger Dokumente | § 267 Absatz 1, 2 des Strafgesetzbuches, § 269 des Strafgesetzbuches, § 13 Absatz 2 Nummer 1 Variante 2, 3 der Seefischerei-Bußgeldverordnung, § 13 Absatz 2 Nummer 2 Variante 2, 3 der Seefischerei-Bußgeldverordnung, § 13 Absatz 2 Nummer 3 Variante 2 der Seefischerei-Bußgeldverordnung | 5 |  |
+| 15 | Nichtübermittlung einer Anlandeerklärung oder eines Verkaufsbelegs, wenn die Anlandung der Fänge in einem Drittlandshafen erfolgte | § 18 Absatz 3 Nummer 4 des Seefischereigesetzes, § 18 Absatz 3 Nummer 5 des Seefischereigesetzes | 3 |  |
+| 16 | Manipulation an Maschinen mit dem Ziel, deren Leistung über die im Maschinenzertifikat angegebene höchste Dauerleistung zu steigern | § 18 Absatz 3 Nummer 6 des Seefischereigesetzes | 6 |  |
+| 17 | Versäumnis, Fänge von Arten, die der Anlandeverpflichtung nach Artikel 15 der Verordnung (EU) Nr. 1380/2013 unterliegen, an Bord des Fischereifahrzeugs zu bringen und zu behalten und anzulanden, es sei denn, das Anbordbringen und Mitführen sowie die Anlandung würden – in Fischereien oder Fischereizonen, in denen entsprechende Verpflichtungen bestehen oder Regelungen gelten – gegen Verpflichtungen im Rahmen der Vorschriften der Gemeinsamen Fischereipolitik verstoßen oder in diesen Vorschriften vorgesehenen Ausnahmeregelungen unterliegen | § 19 Absatz 1 Nummer 1 der Seefischerei-Bußgeldverordnung | 5 |  |

@@ -1,5 +1,4 @@
-# Verordnung über die Gewährung von Vergünstigungen im Rahmen der
-gemeinsamen Marktorganisation für Fischereierzeugnisse
+# Verordnung über die Gewährung von Vergünstigungen im Rahmen der gemeinsamen Marktorganisation für Fischereierzeugnisse
 
 **Abkürzung:** FischVergünstV
 **Ausfertigungsdatum:** 1983-01-13
@@ -34,6 +33,8 @@ Die Vorschriften dieser Verordnung gelten für die Durchführung der Rechtsakte 
 4. Name und Anschrift der Personen, die sie mit der Klassifizierung der Erzeugnisse beauftragt hat,
 
 5. ihr Tätigkeitsgebiet
+
+und die Einhaltung der Verpflichtungen nach § 6 nachweist.
 
 (2) Eine gegenüber der Bundesanstalt mündlich oder fernmündlich abgegebene Erklärung über die Anwendung einer nach den in § 1 genannten Rechtsakten zulässigen Toleranzspanne ist unverzüglich schriftlich zu bestätigen.
 
@@ -71,6 +72,8 @@ Die Bundesanstalt kann für Anträge, Meldungen und Erklärungen, die zur Durchf
 
 7. Ort und Zeit der Übergabe zur vorgesehenen Verwendung.
 
+Die Angaben sind der zuständigen Landesstelle spätestens am folgenden Tage schriftlich zu bestätigen.
+
 (2) Die Übergabe zur vorgesehenen Verwendung darf erst erfolgen, wenn die zuständige Landesstelle die Erzeugnisse hierzu freigegeben hat. Die Freigabe gilt als erteilt, wenn die zuständige Landesstelle zwei Stunden nach Abgabe der mündlichen oder fernmündlichen Anzeige nach Absatz 1 keine Entscheidung getroffen hat.
 
 ### § 7 — Kennzeichnungspflicht bei der Übertragungsprämie
@@ -96,3 +99,5 @@ Wer als Lohnverarbeiter aus dem Handel genommene Fischereierzeugnisse verarbeite
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

@@ -1,7 +1,4 @@
-# Gesetz zu dem Übereinkommen vom 10. März 1988 zur Bekämpfung
-widerrechtlicher Handlungen gegen die Sicherheit der Seeschiffahrt und zum
-Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen
-die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
+# Gesetz zu dem Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschiffahrt und zum Protokoll vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden
 
 **Abkürzung:** SeeSchSiÜbkG
 **Ausfertigungsdatum:** 1990-06-13

@@ -2,7 +2,8 @@
 
 **Abkürzung:** BEEG
 **Ausfertigungsdatum:** 2006-12-05
-**Stand:** Neugefasst durch Bek. v. 27.01.2015 I 33;
+**Stand:** zuletzt geändert durch Art. 19 Abs. 2 G v. 22.12.2025 I Nr. 370
+**Hinweis:** Neugefasst durch Bek. v. 27.01.2015 I 33;
 
 ---
 
@@ -20,6 +21,8 @@
 
 4. keine oder keine volle Erwerbstätigkeit ausübt.
 
+Bei Mehrlingsgeburten besteht nur ein Anspruch auf Elterngeld.
+
 (2) Anspruch auf Elterngeld hat auch, wer, ohne eine der Voraussetzungen des Absatzes 1 Satz 1 Nummer 1 zu erfüllen,
 
 1. nach § 4 des Vierten Buches Sozialgesetzbuch dem deutschen Sozialversicherungsrecht unterliegt oder im Rahmen seines in Deutschland bestehenden öffentlich-rechtlichen Dienst- oder Amtsverhältnisses vorübergehend ins Ausland abgeordnet, versetzt oder kommandiert ist,
@@ -28,6 +31,8 @@
 
 3. die deutsche Staatsangehörigkeit besitzt und nur vorübergehend bei einer zwischen- oder überstaatlichen Einrichtung tätig ist, insbesondere nach den Entsenderichtlinien des Bundes beurlaubte Beamte und Beamtinnen, oder wer vorübergehend eine nach § 123a des Beamtenrechtsrahmengesetzes oder § 29 des Bundesbeamtengesetzes zugewiesene Tätigkeit im Ausland wahrnimmt.
 
+Dies gilt auch für mit der nach Satz 1 berechtigten Person in einem Haushalt lebende Ehegatten oder Ehegattinnen.
+
 (3) Anspruch auf Elterngeld hat abweichend von Absatz 1 Satz 1 Nummer 2 auch, wer
 
 1. mit einem Kind in einem Haushalt lebt, das er mit dem Ziel der Annahme als Kind aufgenommen hat,
@@ -35,6 +40,8 @@
 2. ein Kind des Ehegatten oder der Ehegattin in seinen Haushalt aufgenommen hat oder
 
 3. mit einem Kind in einem Haushalt lebt und die von ihm erklärte Anerkennung der Vaterschaft nach § 1594 Absatz 2 des Bürgerlichen Gesetzbuchs noch nicht wirksam oder über die von ihm beantragte Vaterschaftsfeststellung nach § 1600d des Bürgerlichen Gesetzbuchs noch nicht entschieden ist.
+
+Für angenommene Kinder und Kinder im Sinne des Satzes 1 Nummer 1 sind die Vorschriften dieses Gesetzes mit der Maßgabe anzuwenden, dass statt des Zeitpunktes der Geburt der Zeitpunkt der Aufnahme des Kindes bei der berechtigten Person maßgeblich ist.
 
 (4) Können die Eltern wegen einer schweren Krankheit, Schwerbehinderung oder Todes der Eltern ihr Kind nicht betreuen, haben Verwandte bis zum dritten Grad und ihre Ehegatten oder Ehegattinnen Anspruch auf Elterngeld, wenn sie die übrigen Voraussetzungen nach Absatz 1 erfüllen und wenn von anderen Berechtigten Elterngeld nicht in Anspruch genommen wird.
 
@@ -58,13 +65,21 @@
 
 1. eine Niederlassungserlaubnis oder eine Erlaubnis zum Daueraufenthalt-EU besitzt,
 
-2. eine Blaue Karte EU, eine ICT-Karte, eine Mobiler-ICT-Karte oder eine Aufenthaltserlaubnis besitzt, die für einen Zeitraum von mindestens sechs Monaten zur Ausübung einer Erwerbstätigkeit berechtigen oder berechtigt haben oder diese erlauben, es sei denn, die Aufenthaltserlaubnis wurde a)nach § 16e des Aufenthaltsgesetzes zu Ausbildungszwecken, nach § 19c Absatz 1 des Aufenthaltsgesetzes zum Zweck der Beschäftigung als Au-Pair oder zum Zweck der Saisonbeschäftigung, nach § 19e des Aufenthaltsgesetzes zum Zweck der Teilnahme an einem Europäischen Freiwilligendienst oder nach § 20a Absatz 5 Satz 1 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt,b)nach § 16b des Aufenthaltsgesetzes zum Zweck eines Studiums, nach § 16d des Aufenthaltsgesetzes für Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen, nach § 20 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach § 20a Absatz 5 Satz 2 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt und die Person ist weder erwerbstätig noch nimmt sie Elternzeit nach § 15 dieses Gesetzes oder laufende Geldleistungen nach dem Dritten Buch Sozialgesetzbuch in Anspruch,c)nach § 23 Absatz 1 des Aufenthaltsgesetzes wegen eines Krieges im Heimatland dieser Person oder nach § 23a oder § 25 Absatz 3 bis 5 des Aufenthaltsgesetzes erteilt, nach § 16e des Aufenthaltsgesetzes zu Ausbildungszwecken, nach § 19c Absatz 1 des Aufenthaltsgesetzes zum Zweck der Beschäftigung als Au-Pair oder zum Zweck der Saisonbeschäftigung, nach § 19e des Aufenthaltsgesetzes zum Zweck der Teilnahme an einem Europäischen Freiwilligendienst oder nach § 20a Absatz 5 Satz 1 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt, nach § 16b des Aufenthaltsgesetzes zum Zweck eines Studiums, nach § 16d des Aufenthaltsgesetzes für Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen, nach § 20 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach § 20a Absatz 5 Satz 2 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt und die Person ist weder erwerbstätig noch nimmt sie Elternzeit nach § 15 dieses Gesetzes oder laufende Geldleistungen nach dem Dritten Buch Sozialgesetzbuch in Anspruch, nach § 23 Absatz 1 des Aufenthaltsgesetzes wegen eines Krieges im Heimatland dieser Person oder nach § 23a oder § 25 Absatz 3 bis 5 des Aufenthaltsgesetzes erteilt,
+2. eine Blaue Karte EU, eine ICT-Karte, eine Mobiler-ICT-Karte oder eine Aufenthaltserlaubnis besitzt, die für einen Zeitraum von mindestens sechs Monaten zur Ausübung einer Erwerbstätigkeit berechtigen oder berechtigt haben oder diese erlauben, es sei denn, die Aufenthaltserlaubnis wurde
+
+a) nach § 16e des Aufenthaltsgesetzes zu Ausbildungszwecken, nach § 19c Absatz 1 des Aufenthaltsgesetzes zum Zweck der Beschäftigung als Au-Pair oder zum Zweck der Saisonbeschäftigung, nach § 19e des Aufenthaltsgesetzes zum Zweck der Teilnahme an einem Europäischen Freiwilligendienst oder nach § 20a Absatz 5 Satz 1 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt,
+
+b) nach § 16b des Aufenthaltsgesetzes zum Zweck eines Studiums, nach § 16d des Aufenthaltsgesetzes für Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen, nach § 20 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach § 20a Absatz 5 Satz 2 des Aufenthaltsgesetzes zur Suche nach einer Erwerbstätigkeit oder nach Maßnahmen zur Anerkennung ausländischer Berufsqualifikationen erteilt und die Person ist weder erwerbstätig noch nimmt sie Elternzeit nach § 15 dieses Gesetzes oder laufende Geldleistungen nach dem Dritten Buch Sozialgesetzbuch in Anspruch,
+
+c) nach § 23 Absatz 1 des Aufenthaltsgesetzes wegen eines Krieges im Heimatland dieser Person oder nach § 23a oder § 25 Absatz 3 bis 5 des Aufenthaltsgesetzes erteilt,
 
 3. eine in Nummer 2 Buchstabe c genannte Aufenthaltserlaubnis besitzt und im Bundesgebiet berechtigt erwerbstätig ist oder Elternzeit nach § 15 dieses Gesetzes oder laufende Geldleistungen nach dem Dritten Buch Sozialgesetzbuch in Anspruch nimmt,
 
 4. eine in Nummer 2 Buchstabe c genannte Aufenthaltserlaubnis besitzt und sich seit mindestens 15 Monaten erlaubt, gestattet oder geduldet im Bundesgebiet aufhält oder
 
 5. eine Beschäftigungsduldung gemäß § 60d in Verbindung mit § 60a Absatz 2 Satz 3 des Aufenthaltsgesetzes besitzt.
+
+Abweichend von Satz 1 Nummer 3 erste Alternative ist ein minderjähriger nicht freizügigkeitsberechtigter Ausländer oder eine minderjährige nicht freizügigkeitsberechtigte Ausländerin unabhängig von einer Erwerbstätigkeit anspruchsberechtigt.
 
 (8) Ein Anspruch entfällt, wenn die berechtigte Person im letzten abgeschlossenen Veranlagungszeitraum vor der Geburt des Kindes ein zu versteuerndes Einkommen nach § 2 Absatz 5 des Einkommensteuergesetzes in Höhe von mehr als 175 000 Euro erzielt hat. Erfüllt auch eine andere Person die Voraussetzungen des Absatzes 1 Satz 1 Nummer 2 oder der Absätze 3 oder 4, entfällt abweichend von Satz 1 der Anspruch, wenn die Summe des zu versteuernden Einkommens beider Personen mehr als 175 000 Euro beträgt.
 
@@ -75,6 +90,8 @@
 1. nichtselbständiger Arbeit nach § 2 Absatz 1 Satz 1 Nummer 4 des Einkommensteuergesetzes sowie
 
 2. Land- und Forstwirtschaft, Gewerbebetrieb und selbständiger Arbeit nach § 2 Absatz 1 Satz 1 Nummer 1 bis 3 des Einkommensteuergesetzes,
+
+die im Inland zu versteuern sind und die die berechtigte Person durchschnittlich monatlich im Bemessungszeitraum nach § 2b oder in Lebensmonaten der Bezugszeit nach § 2 Absatz 3 hat.
 
 (2) In den Fällen, in denen das Einkommen aus Erwerbstätigkeit vor der Geburt geringer als 1 000 Euro war, erhöht sich der Prozentsatz von 67 Prozent um 0,1 Prozentpunkte für je 2 Euro, um die dieses Einkommen den Betrag von 1 000 Euro unterschreitet, auf bis zu 100 Prozent. In den Fällen, in denen das Einkommen aus Erwerbstätigkeit vor der Geburt höher als 1 200 Euro war, sinkt der Prozentsatz von 67 Prozent um 0,1 Prozentpunkte für je 2 Euro, um die dieses Einkommen den Betrag von 1 200 Euro überschreitet, auf bis zu 65 Prozent.
 
@@ -89,6 +106,8 @@
 1. zwei Kindern, die noch nicht drei Jahre alt sind, oder
 
 2. drei oder mehr Kindern, die noch nicht sechs Jahre alt sind,
+
+wird das Elterngeld um 10 Prozent, mindestens jedoch um 75 Euro erhöht (Geschwisterbonus). Zu berücksichtigen sind alle Kinder, für die die berechtigte Person die Voraussetzungen des § 1 Absatz 1 und 3 erfüllt und für die sich das Elterngeld nicht nach Absatz 4 erhöht.
 
 (2) Für angenommene Kinder, die noch nicht 14 Jahre alt sind, gilt als Alter des Kindes der Zeitraum seit der Aufnahme des Kindes in den Haushalt der berechtigten Person. Dies gilt auch für Kinder, die die berechtigte Person entsprechend § 1 Absatz 3 Satz 1 Nummer 1 mit dem Ziel der Annahme als Kind in ihren Haushalt aufgenommen hat. Für Kinder mit Behinderung im Sinne von § 2 Absatz 1 Satz 1 des Neunten Buches Sozialgesetzbuch liegt die Altersgrenze nach Absatz 1 Satz 1 bei 14 Jahren.
 
@@ -108,6 +127,8 @@
 
 4. Wehrdienst nach dem Wehrpflichtgesetz oder nach dem Vierten Abschnitt des Soldatengesetzes oder Zivildienst nach dem Zivildienstgesetz geleistet hat.
 
+Abweichend von Satz 2 sind Kalendermonate im Sinne des Satzes 2 Nummer 1 bis 4 auf Antrag der berechtigten Person zu berücksichtigen. Abweichend von Satz 2 bleiben auf Antrag bei der Ermittlung des Einkommens für die Zeit vom 1. März 2020 bis zum Ablauf des 23. September 2022 auch solche Kalendermonate unberücksichtigt, in denen die berechtigte Person aufgrund der COVID-19-Pandemie ein geringeres Einkommen aus Erwerbstätigkeit hatte und dies glaubhaft machen kann. Satz 2 Nummer 1 gilt in den Fällen des § 27 Absatz 1 Satz 1 mit der Maßgabe, dass auf Antrag auch Kalendermonate mit Elterngeldbezug für ein älteres Kind nach Vollendung von dessen 14. Lebensmonat unberücksichtigt bleiben, soweit der Elterngeldbezug von der Zeit vor Vollendung des 14. Lebensmonats auf danach verschoben wurde.
+
 (2) Für die Ermittlung des Einkommens aus selbstständiger Erwerbstätigkeit im Sinne von § 2d vor der Geburt sind die jeweiligen steuerlichen Gewinnermittlungszeiträume maßgeblich, die dem letzten abgeschlossenen steuerlichen Veranlagungszeitraum vor der Geburt des Kindes zugrunde liegen. Haben in einem Gewinnermittlungszeitraum die Voraussetzungen des Absatzes 1 Satz 2 oder Satz 4 vorgelegen, sind auf Antrag die Gewinnermittlungszeiträume maßgeblich, die dem diesen Ereignissen vorangegangenen abgeschlossenen steuerlichen Veranlagungszeitraum zugrunde liegen.
 
 (3) Abweichend von Absatz 1 ist für die Ermittlung des Einkommens aus nichtselbstständiger Erwerbstätigkeit vor der Geburt der letzte abgeschlossene steuerliche Veranlagungszeitraum vor der Geburt maßgeblich, wenn die berechtigte Person in den Zeiträumen nach Absatz 1 oder Absatz 2 Einkommen aus selbstständiger Erwerbstätigkeit hatte. Haben im Bemessungszeitraum nach Satz 1 die Voraussetzungen des Absatzes 1 Satz 2 oder Satz 4 vorgelegen, ist Absatz 2 Satz 2 mit der zusätzlichen Maßgabe anzuwenden, dass für die Ermittlung des Einkommens aus nichtselbstständiger Erwerbstätigkeit vor der Geburt der vorangegangene steuerliche Veranlagungszeitraum maßgeblich ist.
@@ -117,6 +138,8 @@
 1. in den jeweiligen steuerlichen Gewinnermittlungszeiträumen, die dem letzten abgeschlossenen steuerlichen Veranlagungszeitraum vor der Geburt des Kindes zugrunde liegen, durchschnittlich weniger als 35 Euro im Kalendermonat betrug und
 
 2. in den jeweiligen steuerlichen Gewinnermittlungszeiträumen, die dem steuerlichen Veranlagungszeitraum der Geburt des Kindes zugrunde liegen, bis einschließlich zum Kalendermonat vor der Geburt des Kindes durchschnittlich weniger als 35 Euro im Kalendermonat betrug.
+
+Abweichend von § 2 Absatz 1 Satz 3 Nummer 2 ist für die Berechnung des Elterngeldes im Fall des Satzes 1 allein das Einkommen aus nichtselbstständiger Erwerbstätigkeit maßgeblich. Die für die Entscheidung über den Antrag notwendige Ermittlung der Höhe der Einkünfte aus Land- und Forstwirtschaft, Gewerbebetrieb und selbstständiger Arbeit erfolgt für die Zeiträume nach Satz 1 Nummer 1 entsprechend § 2d Absatz 2; in Fällen, in denen zum Zeitpunkt der Entscheidung kein Einkommensteuerbescheid vorliegt, und für den Zeitraum nach Satz 1 Nummer 2 erfolgt die Ermittlung der Höhe der Einkünfte entsprechend § 2d Absatz 3. Die Entscheidung über den Antrag erfolgt abschließend auf der Grundlage der Höhe der Einkünfte, wie sie sich aus den gemäß Satz 3 vorgelegten Nachweisen ergibt.
 
 ### § 2c — Einkommen aus nichtselbstständiger Erwerbstätigkeit
 
@@ -148,7 +171,13 @@
 
 1. der Arbeitnehmer-Pauschbetrag nach § 9a Satz 1 Nummer 1 Buchstabe a des Einkommensteuergesetzes, wenn die berechtigte Person von ihr zu versteuernde Einnahmen hat, die unter § 2c fallen, und
 
-2. eine Vorsorgepauschale a)mit den Teilbeträgen nach § 39b Absatz 2 Satz 5 Nummer 3 Buchstabe b, c und e des Einkommensteuergesetzes, falls die berechtigte Person von ihr zu versteuernde Einnahmen nach § 2c hat, ohne in der gesetzlichen Rentenversicherung oder einer vergleichbaren Einrichtung versicherungspflichtig gewesen zu sein, oderb)mit den Teilbeträgen nach § 39b Absatz 2 Satz 5 Nummer 3 Buchstabe a bis c und e des Einkommensteuergesetzes in allen übrigen Fällen,wobei die Höhe der Teilbeträge ohne Berücksichtigung der besonderen Regelungen zur Berechnung der Beiträge nach § 55 Absatz 3 und § 58 Absatz 3 des Elften Buches Sozialgesetzbuch bestimmt wird. mit den Teilbeträgen nach § 39b Absatz 2 Satz 5 Nummer 3 Buchstabe b, c und e des Einkommensteuergesetzes, falls die berechtigte Person von ihr zu versteuernde Einnahmen nach § 2c hat, ohne in der gesetzlichen Rentenversicherung oder einer vergleichbaren Einrichtung versicherungspflichtig gewesen zu sein, oder mit den Teilbeträgen nach § 39b Absatz 2 Satz 5 Nummer 3 Buchstabe a bis c und e des Einkommensteuergesetzes in allen übrigen Fällen,
+2. eine Vorsorgepauschale
+
+a) mit den Teilbeträgen nach § 39b Absatz 2 Satz 5 Nummer 3 Buchstabe b, c und e des Einkommensteuergesetzes, falls die berechtigte Person von ihr zu versteuernde Einnahmen nach § 2c hat, ohne in der gesetzlichen Rentenversicherung oder einer vergleichbaren Einrichtung versicherungspflichtig gewesen zu sein, oder
+
+b) mit den Teilbeträgen nach § 39b Absatz 2 Satz 5 Nummer 3 Buchstabe a bis c und e des Einkommensteuergesetzes in allen übrigen Fällen,
+
+wobei die Höhe der Teilbeträge ohne Berücksichtigung der besonderen Regelungen zur Berechnung der Beiträge nach § 55 Absatz 3 und § 58 Absatz 3 des Elften Buches Sozialgesetzbuch bestimmt wird.
 
 (3) Als Abzug für die Einkommensteuer ist der Betrag anzusetzen, der sich unter Berücksichtigung der Steuerklasse und des Faktors nach § 39f des Einkommensteuergesetzes nach § 2c Absatz 3 ergibt; die Steuerklasse VI bleibt unberücksichtigt. War die berechtigte Person im Bemessungszeitraum nach § 2b in keine Steuerklasse eingereiht oder ist ihr nach § 2d zu berücksichtigender Gewinn höher als ihr nach § 2c zu berücksichtigender Überschuss der Einnahmen über ein Zwölftel des Arbeitnehmer-Pauschbetrags, ist als Abzug für die Einkommensteuer der Betrag anzusetzen, der sich unter Berücksichtigung der Steuerklasse IV ohne Berücksichtigung eines Faktors nach § 39f des Einkommensteuergesetzes ergibt.
 
@@ -178,7 +207,11 @@
 
 (1) Auf das der berechtigten Person nach § 2 oder nach § 2 in Verbindung mit § 2a zustehende Elterngeld werden folgende Einnahmen angerechnet:
 
-1. Mutterschaftsleistungen a)in Form des Mutterschaftsgeldes nach dem Fünften Buch Sozialgesetzbuch oder nach dem Zweiten Gesetz über die Krankenversicherung der Landwirte mit Ausnahme des Mutterschaftsgeldes nach § 19 Absatz 2 des Mutterschutzgesetzes oderb)in Form des Zuschusses zum Mutterschaftsgeld nach § 20 des Mutterschutzgesetzes, die der berechtigten Person für die Zeit ab dem Tag der Geburt des Kindes zustehen, in Form des Mutterschaftsgeldes nach dem Fünften Buch Sozialgesetzbuch oder nach dem Zweiten Gesetz über die Krankenversicherung der Landwirte mit Ausnahme des Mutterschaftsgeldes nach § 19 Absatz 2 des Mutterschutzgesetzes oder in Form des Zuschusses zum Mutterschaftsgeld nach § 20 des Mutterschutzgesetzes, die der berechtigten Person für die Zeit ab dem Tag der Geburt des Kindes zustehen,
+1. Mutterschaftsleistungen
+
+a) in Form des Mutterschaftsgeldes nach dem Fünften Buch Sozialgesetzbuch oder nach dem Zweiten Gesetz über die Krankenversicherung der Landwirte mit Ausnahme des Mutterschaftsgeldes nach § 19 Absatz 2 des Mutterschutzgesetzes oder
+
+b) in Form des Zuschusses zum Mutterschaftsgeld nach § 20 des Mutterschutzgesetzes, die der berechtigten Person für die Zeit ab dem Tag der Geburt des Kindes zustehen,
 
 2. Dienst- und Anwärterbezüge sowie Zuschüsse, die der berechtigten Person nach beamten- oder soldatenrechtlichen Vorschriften für die Zeit eines Beschäftigungsverbots ab dem Tag der Geburt des Kindes zustehen,
 
@@ -186,7 +219,13 @@
 
 4. Elterngeld, das der berechtigten Person für ein älteres Kind zusteht, oder dem Elterngeld oder den Mutterschaftsleistungen vergleichbare Leistungen für ein älteres Kind, auf die die berechtigte Person außerhalb Deutschlands oder gegenüber einer über- oder zwischenstaatlichen Einrichtung Anspruch hat,
 
-5. Einnahmen, die der berechtigten Person als Ersatz für Erwerbseinkommen zustehen und a)die nicht bereits für die Berechnung des Elterngeldes nach § 2 berücksichtigt werden oderb)bei deren Berechnung das Elterngeld nicht berücksichtigt wird. die nicht bereits für die Berechnung des Elterngeldes nach § 2 berücksichtigt werden oder bei deren Berechnung das Elterngeld nicht berücksichtigt wird.
+5. Einnahmen, die der berechtigten Person als Ersatz für Erwerbseinkommen zustehen und
+
+a) die nicht bereits für die Berechnung des Elterngeldes nach § 2 berücksichtigt werden oder
+
+b) bei deren Berechnung das Elterngeld nicht berücksichtigt wird.
+
+Stehen der berechtigten Person die Einnahmen nur für einen Teil des Lebensmonats des Kindes zu, sind sie nur auf den entsprechenden Teil des Elterngeldes anzurechnen. Für jeden Kalendermonat, in dem Einnahmen nach Satz 1 Nummer 4 oder Nummer 5 im Bemessungszeitraum bezogen worden sind, wird der Anrechnungsbetrag um ein Zwölftel gemindert. Beginnt der Bezug von Einnahmen nach Satz 1 Nummer 5 nach der Geburt des Kindes und berechnen sich die anzurechnenden Einnahmen auf der Grundlage eines Einkommens, das geringer ist als das Einkommen aus Erwerbstätigkeit im Bemessungszeitraum, so ist der Teil des Elterngeldes in Höhe des nach § 2 Absatz 1 oder 2 maßgeblichen Prozentsatzes des Unterschiedsbetrages zwischen dem durchschnittlichen monatlichen Einkommen aus Erwerbstätigkeit im Bemessungszeitraum und dem durchschnittlichen monatlichen Bemessungseinkommen der anzurechnenden Einnahmen von der Anrechnung freigestellt.
 
 (2) Bis zu einem Betrag von 300 Euro ist das Elterngeld von der Anrechnung nach Absatz 1 frei, soweit nicht Einnahmen nach Absatz 1 Satz 1 Nummer 1 bis 3 auf das Elterngeld anzurechnen sind. Dieser Betrag erhöht sich bei Mehrlingsgeburten um je 300 Euro für das zweite und jedes weitere Kind.
 
@@ -212,6 +251,40 @@
 
 4. mindestens 16 Wochen vor dem voraussichtlichen Tag der Entbindung geboren wurde: 16 Monatsbeträge Basiselterngeld.
 
+Für die Berechnung des Zeitraums zwischen dem voraussichtlichen Tag der Entbindung und dem tatsächlichen Tag der Geburt ist der voraussichtliche Tag der Entbindung maßgeblich, wie er sich aus dem ärztlichen Zeugnis oder dem Zeugnis einer Hebamme oder eines Entbindungspflegers ergibt. Im Fall von
+
+1. Satz 1 Nummer 1
+
+a) hat ein Elternteil abweichend von Absatz 4 Satz 1 Anspruch auf höchstens 13 Monatsbeträge Basiselterngeld zuzüglich der höchstens vier zustehenden Monatsbeträge Partnerschaftsbonus nach § 4b,
+
+b) kann Basiselterngeld abweichend von Absatz 1 Satz 3 bis zur Vollendung des 15. Lebensmonats des Kindes bezogen werden und
+
+c) kann Elterngeld Plus abweichend von Absatz 1 Satz 4 bis zur Vollendung des 32. Lebensmonats des Kindes bezogen werden, solange es ab dem 16. Lebensmonat in aufeinander folgenden Lebensmonaten von zumindest einem Elternteil in Anspruch genommen wird;
+
+2. Satz 1 Nummer 2
+
+a) hat ein Elternteil abweichend von Absatz 4 Satz 1 Anspruch auf höchstens 14 Monatsbeträge Basiselterngeld zuzüglich der höchstens vier zustehenden Monatsbeträge Partnerschaftsbonus nach § 4b,
+
+b) kann Basiselterngeld abweichend von Absatz 1 Satz 3 bis zur Vollendung des 16. Lebensmonats des Kindes bezogen werden und
+
+c) kann Elterngeld Plus abweichend von Absatz 1 Satz 4 bis zur Vollendung des 32. Lebensmonats des Kindes bezogen werden, solange es ab dem 17. Lebensmonat in aufeinander folgenden Lebensmonaten von zumindest einem Elternteil in Anspruch genommen wird;
+
+3. Satz 1 Nummer 3
+
+a) hat ein Elternteil abweichend von Absatz 4 Satz 1 Anspruch auf höchstens 15 Monatsbeträge Basiselterngeld zuzüglich der höchstens vier zustehenden Monatsbeträge Partnerschaftsbonus nach § 4b,
+
+b) kann Basiselterngeld abweichend von Absatz 1 Satz 3 bis zur Vollendung des 17. Lebensmonats des Kindes bezogen werden und
+
+c) kann Elterngeld Plus abweichend von Absatz 1 Satz 4 bis zur Vollendung des 32. Lebensmonats des Kindes bezogen werden, solange es ab dem 18. Lebensmonat in aufeinander folgenden Lebensmonaten von zumindest einem Elternteil in Anspruch genommen wird;
+
+4. Satz 1 Nummer 4
+
+a) hat ein Elternteil abweichend von Absatz 4 Satz 1 Anspruch auf höchstens 16 Monatsbeträge Basiselterngeld zuzüglich der höchstens vier zustehenden Monatsbeträge Partnerschaftsbonus nach § 4b,
+
+b) kann Basiselterngeld abweichend von Absatz 1 Satz 3 bis zur Vollendung des 18. Lebensmonats des Kindes bezogen werden und
+
+c) kann Elterngeld Plus abweichend von Absatz 1 Satz 4 bis zur Vollendung des 32. Lebensmonats des Kindes bezogen werden, solange es ab dem 19. Lebensmonat in aufeinander folgenden Lebensmonaten von zumindest einem Elternteil in Anspruch genommen wird.
+
 (6) Ein gleichzeitiger Bezug von Basiselterngeld beider Elternteile ist nur in einem der ersten zwölf Lebensmonate des Kindes möglich. Bezieht einer der beiden Elternteile Elterngeld Plus, so kann dieser Elternteil das Elterngeld Plus gleichzeitig zum Bezug von Basiselterngeld oder von Elterngeld Plus des anderen Elternteils beziehen. § 4b bleibt unberührt. Abweichend von Satz 1 können bei Mehrlingsgeburten und Frühgeburten im Sinne des Absatzes 5 sowie bei Kindern, bei denen eine Behinderung im Sinne von § 2 Absatz 1 Satz 1 des Neunten Buches Sozialgesetzbuch ärztlich festgestellt wird und bei Kindern, die einen Geschwisterbonus nach § 2a Absatz 1 in Verbindung mit Absatz 2 Satz 3 auslösen, beide Elternteile gleichzeitig Basiselterngeld beziehen.
 
 ### § 4a — Berechnung von Basiselterngeld und Elterngeld Plus
@@ -235,6 +308,8 @@
 1. nicht weniger als 24 und nicht mehr als 32 Wochenstunden im Durchschnitt des Lebensmonats erwerbstätig sind und
 
 2. die Voraussetzungen des § 1 erfüllen,
+
+hat jeder Elternteil für diesen Lebensmonat Anspruch auf einen zusätzlichen Monatsbetrag Elterngeld Plus (Partnerschaftsbonus).
 
 (2) Die Eltern haben je Elternteil Anspruch auf höchstens vier Monatsbeträge Partnerschaftsbonus. Sie können den Partnerschaftsbonus nur beziehen, wenn sie ihn jeweils für mindestens zwei Lebensmonate in Anspruch nehmen.
 
@@ -286,6 +361,8 @@ Elterngeld wird im Laufe des Lebensmonats gezahlt, für den es bestimmt ist.
 
 2. der Behörde anzeigen, wie viele Monatsbeträge sie beansprucht, wenn mit ihrem Anspruch die Höchstgrenzen nach § 4 Absatz 3 in Verbindung mit § 4b überschritten würden.
 
+Liegt der Behörde von der anderen berechtigten Person weder ein Antrag auf Elterngeld noch eine Anzeige nach Satz 2 vor, so werden sämtliche Monatsbeträge der berechtigten Person ausgezahlt, die den Antrag gestellt hat; die andere berechtigte Person kann bei einem späteren Antrag abweichend von § 5 Absatz 2 nur die unter Berücksichtigung von § 4 Absatz 3 in Verbindung mit § 4b vom Gesamtanspruch verbleibenden Monatsbeträge erhalten.
+
 ### § 8 — Auskunftspflicht, Nebenbestimmungen
 
 (1) Soweit im Antrag auf Elterngeld Angaben zum voraussichtlichen Einkommen aus Erwerbstätigkeit gemacht wurden, ist nach Ablauf des Bezugszeitraums für diese Zeit das tatsächliche Einkommen aus Erwerbstätigkeit nachzuweisen.
@@ -295,6 +372,8 @@ Elterngeld wird im Laufe des Lebensmonats gezahlt, für den es bestimmt ist.
 1. im Falle des § 1 Absatz 8 Satz 2 auch für die andere Person im Sinne des § 1 Absatz 8 Satz 2 und
 
 2. im Falle des § 4b oder des § 4b in Verbindung mit § 4d Satz 1 für beide Personen, die den Partnerschaftsbonus beantragt haben.
+
+§ 65 Absatz 1 und 3 des Ersten Buches Sozialgesetzbuch gilt entsprechend.
 
 (2) Elterngeld wird in den Fällen, in denen die berechtigte Person nach ihren Angaben im Antrag im Bezugszeitraum voraussichtlich kein Einkommen aus Erwerbstätigkeit haben wird, unter dem Vorbehalt des Widerrufs für den Fall gezahlt, dass sie entgegen ihren Angaben im Antrag Einkommen aus Erwerbstätigkeit hat. In den Fällen, in denen zum Zeitpunkt der Antragstellung der Steuerbescheid für den letzten abgeschlossenen steuerlichen Veranlagungszeitraum vor der Geburt des Kindes nicht vorliegt und nach den Angaben im Antrag die Beträge nach § 1 Absatz 8 voraussichtlich nicht überschritten werden, wird das Elterngeld unter dem Vorbehalt des Widerrufs für den Fall gezahlt, dass entgegen den Angaben im Antrag die Beträge nach § 1 Absatz 8 überschritten werden.
 
@@ -368,15 +447,25 @@ Unterhaltsverpflichtungen werden durch die Zahlung des Elterngeldes und vergleic
 
 (1) Arbeitnehmerinnen und Arbeitnehmer haben Anspruch auf Elternzeit, wenn sie
 
-1. a)mit ihrem Kind,b)mit einem Kind, für das sie die Anspruchsvoraussetzungen nach § 1 Absatz 3 oder 4 erfüllen, oderc)mit einem Kind, das sie in Vollzeitpflege nach § 33 des Achten Buches Sozialgesetzbuch aufgenommen haben,in einem Haushalt leben und mit ihrem Kind, mit einem Kind, für das sie die Anspruchsvoraussetzungen nach § 1 Absatz 3 oder 4 erfüllen, oder mit einem Kind, das sie in Vollzeitpflege nach § 33 des Achten Buches Sozialgesetzbuch aufgenommen haben,
+1. a) mit ihrem Kind,
+
+b) mit einem Kind, für das sie die Anspruchsvoraussetzungen nach § 1 Absatz 3 oder 4 erfüllen, oder
+
+c) mit einem Kind, das sie in Vollzeitpflege nach § 33 des Achten Buches Sozialgesetzbuch aufgenommen haben,
+
+in einem Haushalt leben und
 
 2. dieses Kind selbst betreuen und erziehen.
+
+Nicht sorgeberechtigte Elternteile und Personen, die nach Satz 1 Nummer 1 Buchstabe b und c Elternzeit nehmen können, bedürfen der Zustimmung des sorgeberechtigten Elternteils.
 
 (1a) Anspruch auf Elternzeit haben Arbeitnehmerinnen und Arbeitnehmer auch, wenn sie mit ihrem Enkelkind in einem Haushalt leben und dieses Kind selbst betreuen und erziehen und
 
 1. ein Elternteil des Kindes minderjährig ist oder
 
 2. ein Elternteil des Kindes sich in einer Ausbildung befindet, die vor Vollendung des 18. Lebensjahres begonnen wurde und die Arbeitskraft des Elternteils im Allgemeinen voll in Anspruch nimmt.
+
+Der Anspruch besteht nur für Zeiten, in denen keiner der Elternteile des Kindes selbst Elternzeit beansprucht.
 
 (2) Der Anspruch auf Elternzeit besteht bis zur Vollendung des dritten Lebensjahres eines Kindes. Ein Anteil von bis zu 24 Monaten kann zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes in Anspruch genommen werden. Die Zeit der Mutterschutzfrist nach § 3 Absatz 2 und 3 des Mutterschutzgesetzes wird für die Elternzeit der Mutter auf die Begrenzung nach den Sätzen 1 und 2 angerechnet. Bei mehreren Kindern besteht der Anspruch auf Elternzeit für jedes Kind, auch wenn sich die Zeiträume im Sinne der Sätze 1 und 2 überschneiden. Bei einem angenommenen Kind und bei einem Kind in Vollzeit- oder Adoptionspflege kann Elternzeit von insgesamt bis zu drei Jahren ab der Aufnahme bei der berechtigten Person, längstens bis zur Vollendung des achten Lebensjahres des Kindes genommen werden; die Sätze 2 und 4 sind entsprechend anwendbar, soweit sie die zeitliche Aufteilung regeln. Der Anspruch kann nicht durch Vertrag ausgeschlossen oder beschränkt werden.
 
@@ -398,7 +487,21 @@ Unterhaltsverpflichtungen werden durch die Zahlung des Elterngeldes und vergleic
 
 4. dem Anspruch stehen keine dringenden betrieblichen Gründe entgegen und
 
-5. der Anspruch auf Teilzeit wurde dem Arbeitgeber a)für den Zeitraum bis zum vollendeten dritten Lebensjahr des Kindes sieben Wochen undb)für den Zeitraum zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes 13 Wochenvor Beginn der Teilzeittätigkeit in Textform mitgeteilt. für den Zeitraum bis zum vollendeten dritten Lebensjahr des Kindes sieben Wochen und für den Zeitraum zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes 13 Wochen
+5. der Anspruch auf Teilzeit wurde dem Arbeitgeber
+
+a) für den Zeitraum bis zum vollendeten dritten Lebensjahr des Kindes sieben Wochen und
+
+b) für den Zeitraum zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes 13 Wochen
+
+vor Beginn der Teilzeittätigkeit in Textform mitgeteilt.
+
+Der Antrag muss den Beginn und den Umfang der verringerten Arbeitszeit enthalten. Die gewünschte Verteilung der verringerten Arbeitszeit soll im Antrag angegeben werden. Falls der Arbeitgeber die beanspruchte Verringerung oder Verteilung der Arbeitszeit ablehnt, muss die Ablehnung innerhalb der in Satz 5 genannten Frist und mit Begründung in Textform erfolgen. Hat ein Arbeitgeber die Verringerung der Arbeitszeit
+
+1. in einer Elternzeit zwischen der Geburt und dem vollendeten dritten Lebensjahr des Kindes nicht spätestens vier Wochen nach Zugang des Antrags oder
+
+2. in einer Elternzeit zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes nicht spätestens acht Wochen nach Zugang des Antrags
+
+in Textform abgelehnt, gilt die Zustimmung als erteilt und die Verringerung der Arbeitszeit entsprechend den Wünschen der Arbeitnehmerin oder des Arbeitnehmers als festgelegt. Haben Arbeitgeber und Arbeitnehmerin oder Arbeitnehmer über die Verteilung der Arbeitszeit kein Einvernehmen nach Absatz 5 Satz 2 erzielt und hat der Arbeitgeber nicht innerhalb der in Satz 5 genannten Fristen die gewünschte Verteilung in Textform abgelehnt, gilt die Verteilung der Arbeitszeit entsprechend den Wünschen der Arbeitnehmerin oder des Arbeitnehmers als festgelegt. Soweit der Arbeitgeber den Antrag auf Verringerung oder Verteilung der Arbeitszeit rechtzeitig ablehnt, kann die Arbeitnehmerin oder der Arbeitnehmer Klage vor dem Gericht für Arbeitssachen erheben.
 
 ### § 16 — Inanspruchnahme der Elternzeit
 
@@ -407,6 +510,8 @@ Unterhaltsverpflichtungen werden durch die Zahlung des Elterngeldes und vergleic
 1. für den Zeitraum bis zum vollendeten dritten Lebensjahr des Kindes spätestens sieben Wochen und
 
 2. für den Zeitraum zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes spätestens 13 Wochen
+
+vor Beginn der Elternzeit in Textform vom Arbeitgeber verlangen. Verlangt die Arbeitnehmerin oder der Arbeitnehmer Elternzeit nach Satz 1 Nummer 1, muss sie oder er gleichzeitig erklären, für welche Zeiten innerhalb von zwei Jahren Elternzeit genommen werden soll. Bei dringenden Gründen ist ausnahmsweise eine angemessene kürzere Frist möglich. Nimmt die Mutter die Elternzeit im Anschluss an die Mutterschutzfrist, wird die Zeit der Mutterschutzfrist nach § 3 Absatz 2 und 3 des Mutterschutzgesetzes auf den Zeitraum nach Satz 2 angerechnet. Nimmt die Mutter die Elternzeit im Anschluss an einen auf die Mutterschutzfrist folgenden Erholungsurlaub, werden die Zeit der Mutterschutzfrist nach § 3 Absatz 2 und 3 des Mutterschutzgesetzes und die Zeit des Erholungsurlaubs auf den Zweijahreszeitraum nach Satz 2 angerechnet. Jeder Elternteil kann seine Elternzeit auf drei Zeitabschnitte verteilen; eine Verteilung auf weitere Zeitabschnitte ist nur mit der Zustimmung des Arbeitgebers möglich. Der Arbeitgeber kann die Inanspruchnahme eines dritten Abschnitts einer Elternzeit innerhalb von acht Wochen nach Zugang des Antrags aus dringenden betrieblichen Gründen ablehnen, wenn dieser Abschnitt im Zeitraum zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes liegen soll. Der Arbeitgeber hat dem Arbeitnehmer oder der Arbeitnehmerin die Elternzeit zu bescheinigen. Bei einem Arbeitgeberwechsel ist bei der Anmeldung der Elternzeit auf Verlangen des neuen Arbeitgebers eine Bescheinigung des früheren Arbeitgebers über bereits genommene Elternzeit durch die Arbeitnehmerin oder den Arbeitnehmer vorzulegen.
 
 (2) Können Arbeitnehmerinnen aus einem von ihnen nicht zu vertretenden Grund eine sich unmittelbar an die Mutterschutzfrist des § 3 Absatz 2 und 3 des Mutterschutzgesetzes anschließende Elternzeit nicht rechtzeitig verlangen, können sie dies innerhalb einer Woche nach Wegfall des Grundes nachholen.
 
@@ -433,6 +538,8 @@ Unterhaltsverpflichtungen werden durch die Zahlung des Elterngeldes und vergleic
 1. frühestens acht Wochen vor Beginn einer Elternzeit bis zum vollendeten dritten Lebensjahr des Kindes und
 
 2. frühestens 14 Wochen vor Beginn einer Elternzeit zwischen dem dritten Geburtstag und dem vollendeten achten Lebensjahr des Kindes.
+
+Während der Elternzeit darf der Arbeitgeber das Arbeitsverhältnis nicht kündigen. In besonderen Fällen kann ausnahmsweise eine Kündigung für zulässig erklärt werden. Die Zulässigkeitserklärung erfolgt durch die für den Arbeitsschutz zuständige oberste Landesbehörde oder die von ihr bestimmte Stelle. Die Bundesregierung kann mit Zustimmung des Bundesrates allgemeine Verwaltungsvorschriften zur Durchführung des Satzes 4 erlassen.
 
 (2) Absatz 1 gilt entsprechend, wenn Arbeitnehmer oder Arbeitnehmerinnen
 
@@ -488,7 +595,21 @@ Der Arbeitnehmer oder die Arbeitnehmerin kann das Arbeitsverhältnis zum Ende de
 
 7. Geburtstag des Kindes,
 
-8. für die Elterngeld beziehende Person: a)Geschlecht, Geburtsjahr und -monat,b)Staatsangehörigkeit,c)Wohnsitz oder gewöhnlicher Aufenthalt,d)Familienstand und unverheiratetes Zusammenleben mit dem anderen Elternteil,e)Vorliegen der Voraussetzungen nach § 4c Absatz 1 Nummer 1 undf)Anzahl der im Haushalt lebenden Kinder. Geschlecht, Geburtsjahr und -monat, Staatsangehörigkeit, Wohnsitz oder gewöhnlicher Aufenthalt, Familienstand und unverheiratetes Zusammenleben mit dem anderen Elternteil, Vorliegen der Voraussetzungen nach § 4c Absatz 1 Nummer 1 und Anzahl der im Haushalt lebenden Kinder.
+8. für die Elterngeld beziehende Person:
+
+a) Geschlecht, Geburtsjahr und -monat,
+
+b) Staatsangehörigkeit,
+
+c) Wohnsitz oder gewöhnlicher Aufenthalt,
+
+d) Familienstand und unverheiratetes Zusammenleben mit dem anderen Elternteil,
+
+e) Vorliegen der Voraussetzungen nach § 4c Absatz 1 Nummer 1 und
+
+f) Anzahl der im Haushalt lebenden Kinder.
+
+Die Angaben nach den Nummern 2, 3, 5 und 6 sind für jeden Lebensmonat des Kindes bezogen auf den nach § 4 Absatz 1 möglichen Zeitraum des Leistungsbezugs zu melden.
 
 (3) Hilfsmerkmale sind:
 

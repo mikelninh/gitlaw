@@ -28,6 +28,8 @@ Dieses Gesetz dient der Bekämpfung des Einsatzes von Dopingmitteln und Dopingme
 
 2. eine Dopingmethode, die in der Anlage I des Internationalen Übereinkommens gegen Doping aufgeführt ist,
 
+zum Zwecke des Dopings im Sport bei einer anderen Person anzuwenden.
+
 (3) Es ist verboten, ein Dopingmittel, das ein in der Anlage zu diesem Gesetz aufgeführter Stoff ist oder einen solchen enthält, in nicht geringer Menge zum Zwecke des Dopings beim Menschen im Sport zu erwerben, zu besitzen oder in oder durch den Geltungsbereich dieses Gesetzes zu verbringen.
 
 ### § 3 — Selbstdoping
@@ -37,6 +39,8 @@ Dieses Gesetz dient der Bekämpfung des Einsatzes von Dopingmitteln und Dopingme
 1. ein Dopingmittel, das ein in der Anlage I des Internationalen Übereinkommens gegen Doping aufgeführter Stoff ist oder einen solchen enthält, sofern dieser Stoff nach der Anlage I des Internationalen Übereinkommens gegen Doping nicht nur in bestimmten Sportarten verboten ist, oder
 
 2. eine Dopingmethode, die in der Anlage I des Internationalen Übereinkommens gegen Doping aufgeführt ist,
+
+ohne medizinische Indikation bei sich in der Absicht, sich in einem Wettbewerb des organisierten Sports einen Vorteil zu verschaffen, anzuwenden oder anwenden zu lassen. Das Verbot nach Satz 1 gilt nicht, wenn das Dopingmittel außerhalb eines Wettbewerbs des organisierten Sports angewendet wird und das Dopingmittel ein Stoff ist oder einen solchen enthält, der nach der Anlage I des Internationalen Übereinkommens gegen Doping nur im Wettbewerb verboten ist.
 
 (2) Ebenso ist es verboten, an einem Wettbewerb des organisierten Sports unter Anwendung eines Dopingmittels nach Absatz 1 Satz 1 Nummer 1 oder einer Dopingmethode nach Absatz 1 Satz 1 Nummer 2 teilzunehmen, wenn diese Anwendung ohne medizinische Indikation und in der Absicht erfolgt, sich in dem Wettbewerb einen Vorteil zu verschaffen.
 
@@ -68,9 +72,19 @@ Dieses Gesetz dient der Bekämpfung des Einsatzes von Dopingmitteln und Dopingme
 
 (4) Mit Freiheitsstrafe von einem Jahr bis zu zehn Jahren wird bestraft, wer
 
-1. durch eine der in Absatz 1 Nummer 1, 2 oder Nummer 3 bezeichneten Handlungen a)die Gesundheit einer großen Zahl von Menschen gefährdet,b)einen anderen der Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit aussetzt oderc)aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder die Gesundheit einer großen Zahl von Menschen gefährdet, einen anderen der Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit aussetzt oder aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder
+1. durch eine der in Absatz 1 Nummer 1, 2 oder Nummer 3 bezeichneten Handlungen
 
-2. in den Fällen des Absatzes 1 Nummer 1 oder Nummer 2 a)ein Dopingmittel an eine Person unter 18 Jahren veräußert oder abgibt, einer solchen Person verschreibt oder ein Dopingmittel oder eine Dopingmethode bei einer solchen Person anwendet oderb)gewerbsmäßig oder als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat. ein Dopingmittel an eine Person unter 18 Jahren veräußert oder abgibt, einer solchen Person verschreibt oder ein Dopingmittel oder eine Dopingmethode bei einer solchen Person anwendet oder gewerbsmäßig oder als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat.
+a) die Gesundheit einer großen Zahl von Menschen gefährdet,
+
+b) einen anderen der Gefahr des Todes oder einer schweren Schädigung an Körper oder Gesundheit aussetzt oder
+
+c) aus grobem Eigennutz für sich oder einen anderen Vermögensvorteile großen Ausmaßes erlangt oder
+
+2. in den Fällen des Absatzes 1 Nummer 1 oder Nummer 2
+
+a) ein Dopingmittel an eine Person unter 18 Jahren veräußert oder abgibt, einer solchen Person verschreibt oder ein Dopingmittel oder eine Dopingmethode bei einer solchen Person anwendet oder
+
+b) gewerbsmäßig oder als Mitglied einer Bande handelt, die sich zur fortgesetzten Begehung solcher Taten verbunden hat.
 
 (5) In minder schweren Fällen des Absatzes 4 ist die Strafe Freiheitsstrafe von drei Monaten bis zu fünf Jahren.
 
@@ -92,6 +106,8 @@ Das Gericht kann die Strafe nach § 49 Absatz 1 des Strafgesetzbuches mildern od
 
 2. freiwillig sein Wissen so rechtzeitig einer Dienststelle offenbart, dass eine Straftat nach § 4 Absatz 4, die mit seiner Tat in Zusammenhang steht und von deren Planung er weiß, noch verhindert werden kann.
 
+War der Täter an der Tat beteiligt, muss sich sein Beitrag zur Aufklärung nach Satz 1 Nummer 1 über den eigenen Tatbeitrag hinaus erstrecken. § 46b Absatz 2 und 3 des Strafgesetzbuches gilt entsprechend.
+
 ### § 5 — Einziehung
 
 Gegenstände, auf die sich eine Straftat nach § 4 bezieht, können eingezogen werden. § 74a des Strafgesetzbuchs ist anzuwenden.
@@ -103,6 +119,8 @@ Gegenstände, auf die sich eine Straftat nach § 4 bezieht, können eingezogen w
 1. die nicht geringe Menge der in der Anlage zu diesem Gesetz genannten Stoffe zu bestimmen,
 
 2. weitere Stoffe in die Anlage zu diesem Gesetz aufzunehmen, die zu Dopingzwecken im Sport geeignet sind und deren Anwendung bei nicht therapeutischer Bestimmung gefährlich ist.
+
+Durch Rechtsverordnung nach Satz 1 können Stoffe aus der Anlage zu diesem Gesetz gestrichen werden, wenn die Voraussetzungen von Satz 1 Nummer 2 nicht mehr vorliegen.
 
 (2) Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium des Innern, für Bau und Heimat durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Stoffe oder Dopingmethoden zu bestimmen, auf die § 2 Absatz 1 und 2 Anwendung findet, soweit dies geboten ist, um eine unmittelbare oder mittelbare Gefährdung der Gesundheit des Menschen durch Doping im Sport zu verhüten.
 
@@ -148,6 +166,8 @@ Die Stiftung Nationale Anti Doping Agentur Deutschland ist berechtigt, folgende 
 
 2. die für die Erteilung einer medizinischen Ausnahmegenehmigung für die erlaubte Anwendung verbotener Dopingmittel oder Dopingmethoden erforderlichen Angaben.
 
+Die Analyse der Dopingproben ist durch von der Welt Anti-Doping Agentur akkreditierte oder anerkannte Labore durchzuführen.
+
 (2) Die Stiftung Nationale Anti Doping Agentur Deutschland ist berechtigt, Ergebnisse von Dopingproben und Disziplinarverfahren im Rahmen des Dopingkontrollsystems sowie eine erteilte medizinische Ausnahmegenehmigung gemäß Absatz 1 Satz 1 Nummer 2 an eine andere nationale Anti-Doping-Organisation, einen internationalen Sportfachverband, einen internationalen Veranstalter von Sportwettkämpfen oder die Welt Anti-Doping Agentur zu übermitteln, soweit dieser oder diese für die Dopingbekämpfung nach dem Dopingkontrollsystem der Stiftung Nationale Anti Doping Agentur Deutschland und der Welt Anti-Doping Agentur zuständig ist und die Übermittlung zur Durchführung dieses Dopingkontrollsystems erforderlich ist. Die Gesundheitsdaten, die die Stiftung Nationale Anti Doping Agentur Deutschland bei der Beantragung von medizinischen Ausnahmegenehmigungen für eine erlaubte Anwendung verbotener Dopingmittel oder Dopingmethoden erhält, dürfen ausschließlich auf gesonderten Antrag der Welt Anti-Doping Agentur an diese übermittelt werden.
 
 ### § 11 — Schiedsgerichtsbarkeit
@@ -160,10 +180,352 @@ Die Landesregierungen werden ermächtigt, durch Rechtsverordnung die strafrechtl
 
 ### Anlage — (zu § 2 Absatz 3)
 
+(Fundstelle: BGBl. 2023 I, Nr. 67, 1 - 5)
+
 Stoffe gemäß § 2 Absatz 3 sind:
 
-I. Anabole Stoffe 1.Anabol-androgene SteroideAndrost-4-en-3,11,17-trionAndrostanolon, synonym Dihydrotestosteron1-AndrostendiolAndrostendiol1-AndrostendionAndrostendion1-AndrosteronBolasteronBoldenonBoldionCalusteronClostebolDanazolDehydrochlormethyltestosteronDesoxymethyltestosteronDrostanolonEpistanEthylestrenolFluoxymesteronFormebolonFurazabolGestrinon4-HydroxytestosteronMestanolonMesterolonMetandienonMetenolonMethandriolMethasteronMethyldienolonMethyl-1-testosteronMethylnortestosteronMethylstenbolonMethyltestosteronMetribolon, synonym MethyltrienolonMiboleronNandrolon19-NorandrostendionNorboletonNorclostebolNorethandrolonOxabolonOxandrolonOxymesteronOxymetholonPrasteron, synonym Dehydroepiandrosteron (DHEA)ProstanozolQuinbolonStanozololStenbolon1-TestosteronTestosteronTetrahydrogestrinonTibolonTrenbolonAndere mit anabol-androgenen Steroiden verwandte Stoffe– mit 17alpha-Methyl-Struktur– mit anderen Strukturen2.Andere anabole StoffeClenbuterolOsilodrostatSelektive Androgen-Rezeptor-Modulatoren (SARMs) Zum Beispiel: Andarin (S-4) Ligandrol (LGD-4033, VK 5211) Ostarin, synonym Enobosarm (S-22, MK-2866) RAD-140, synonym Testolon S-23 YK-11ZeranolZilpaterol Anabol-androgene Steroide Androst-4-en-3,11,17-trion Androstanolon, synonym Dihydrotestosteron 1-Androstendiol Androstendiol 1-Androstendion Androstendion 1-Androsteron Bolasteron Boldenon Boldion Calusteron Clostebol Danazol Dehydrochlormethyltestosteron Desoxymethyltestosteron Drostanolon Epistan Ethylestrenol Fluoxymesteron Formebolon Furazabol Gestrinon 4-Hydroxytestosteron Mestanolon Mesterolon Metandienon Metenolon Methandriol Methasteron Methyldienolon Methyl-1-testosteron Methylnortestosteron Methylstenbolon Methyltestosteron Metribolon, synonym Methyltrienolon Miboleron Nandrolon 19-Norandrostendion Norboleton Norclostebol Norethandrolon Oxabolon Oxandrolon Oxymesteron Oxymetholon Prasteron, synonym Dehydroepiandrosteron (DHEA) Prostanozol Quinbolon Stanozolol Stenbolon 1-Testosteron Testosteron Tetrahydrogestrinon Tibolon Trenbolon Andere mit anabol-androgenen Steroiden verwandte Stoffe – mit 17alpha-Methyl-Struktur – mit anderen Strukturen Andere anabole Stoffe Clenbuterol Osilodrostat Selektive Androgen-Rezeptor-Modulatoren (SARMs) Zum Beispiel: Andarin (S-4) Ligandrol (LGD-4033, VK 5211) Ostarin, synonym Enobosarm (S-22, MK-2866) RAD-140, synonym Testolon S-23 YK-11 Zeranol Zilpaterol
+I. Anabole Stoffe
 
-II. Peptidhormone, Wachstumsfaktoren, verwandte Stoffe und Mimetika1.Erythropoese stimulierende StoffeErythropoetin human (EPO)Epoetin alfa, beta, delta, omega, theta, zeta und analoge rekombinante humane ErythropoetineDarbepoetin alfa (dEPO)Methoxy-Polyethylenglycol-Epoetin beta, synonym PEG-Epoetin beta, Continuous Erythropoiesis Receptor Activator (CERA)Peginesatid, synonym HematidHypoxie-induzierbarer-Faktor (HIF)-Aktivatoren Zum Beispiel: Daprodustat (GSK1278863) Molidustat Roxadustat (FG-4592) Vadadustat (AKB-6548)2.Peptidhormone und ihre Releasingfaktoren2.1.Choriongonadotropin (CG) und Luteinisierendes Hormon (LH) sowie ihre ReleasingfaktorenBuserelinChoriongonadotropin (HCG)Choriongonadotropin alfaDeslorelinGonadorelinGoserelinLeuprorelinLutropin alfaNafarelinTriptorelin2.2.CorticotropineCorticotropinTetracosactid2.3.Wachstumshormon (-Analoga und -Fragmente), Releasingfaktoren und ReleasingpeptideLonapegsomatropinSomapacitanSomatrogonSomatropin, synonym Wachstumshormon human, Growth Hormone (GH)Somatrem, synonym Somatotropin (methionyl), humanWachstumshormon-Fragmente Zum Beispiel: AOD-9604 hGH-Fragment 176-1912.4.Wachstumshormon ReleasingfaktorenWachstumshormon-Releasing-Hormon, synonym Growth Hormone Releasing Hormones (GHRH) Zum Beispiel: Sermorelin Somatorelin Tesamorelin mod-GRF CJC-1295Wachstumshormon-Sekretagoge (GHS) und ihre Mimetika Zum Beispiel: Anamorelin Ipamorelin Lenomorelin, synonym Ghrelin Macimorelin Ibutamoren, synonym MK-677, Nutrabol TabimorelinPeptide mit gleicher Wirkung wie Wachstumshormon Releasingfaktoren, synonym Growth Hormone Releasing Peptides (GHRP) Zum Beispiel: GHRP-2, synonym Pralmorelin GHRP-2-Gly GHRP-6 GHRP-6-Gly Hexarelin3.Wachstumsfaktoren und Wachstumsfaktor-ModulatorenMecasermin, synonym Insulin-ähnlicher Wachstumsfaktor 1, Insulin-like Growth Factor -1 (IGF-1)IGF-1 AnalogaMechano Growth Factor (MGF) und MGF-VariantenThymosin-beta-4 und seine Derivate Zum Beispiel: TB-500 Erythropoese stimulierende Stoffe Erythropoetin human (EPO) Epoetin alfa, beta, delta, omega, theta, zeta und analoge rekombinante humane Erythropoetine Darbepoetin alfa (dEPO) Methoxy-Polyethylenglycol-Epoetin beta, synonym PEG-Epoetin beta, Continuous Erythropoiesis Receptor Activator (CERA) Peginesatid, synonym Hematid Hypoxie-induzierbarer-Faktor (HIF)-Aktivatoren Zum Beispiel: Daprodustat (GSK1278863) Molidustat Roxadustat (FG-4592) Vadadustat (AKB-6548) Peptidhormone und ihre Releasingfaktoren Choriongonadotropin (CG) und Luteinisierendes Hormon (LH) sowie ihre Releasingfaktoren Buserelin Choriongonadotropin (HCG) Choriongonadotropin alfa Deslorelin Gonadorelin Goserelin Leuprorelin Lutropin alfa Nafarelin Triptorelin Corticotropine Corticotropin Tetracosactid Wachstumshormon (-Analoga und -Fragmente), Releasingfaktoren und Releasingpeptide Lonapegsomatropin Somapacitan Somatrogon Somatropin, synonym Wachstumshormon human, Growth Hormone (GH) Somatrem, synonym Somatotropin (methionyl), human Wachstumshormon-Fragmente Zum Beispiel: AOD-9604 hGH-Fragment 176-191 Wachstumshormon Releasingfaktoren Wachstumshormon-Releasing-Hormon, synonym Growth Hormone Releasing Hormones (GHRH) Zum Beispiel: Sermorelin Somatorelin Tesamorelin mod-GRF CJC-1295 Wachstumshormon-Sekretagoge (GHS) und ihre Mimetika Zum Beispiel: Anamorelin Ipamorelin Lenomorelin, synonym Ghrelin Macimorelin Ibutamoren, synonym MK-677, Nutrabol Tabimorelin Peptide mit gleicher Wirkung wie Wachstumshormon Releasingfaktoren, synonym Growth Hormone Releasing Peptides (GHRP) Zum Beispiel: GHRP-2, synonym Pralmorelin GHRP-2-Gly GHRP-6 GHRP-6-Gly Hexarelin Wachstumsfaktoren und Wachstumsfaktor-Modulatoren Mecasermin, synonym Insulin-ähnlicher Wachstumsfaktor 1, Insulin-like Growth Factor -1 (IGF-1) IGF-1 Analoga Mechano Growth Factor (MGF) und MGF-Varianten Thymosin-beta-4 und seine Derivate Zum Beispiel: TB-500
+1. Anabol-androgene Steroide
 
-III. Hormon- und Stoffwechsel-Modulatoren1.AromatasehemmerAminoglutethimidAnastrozolAndrosta-3,5-dien-7,17-dion, synonym ArimistanAndrosta-1,4,6-trien-3,17-dion, synonym Androstatriendion4-Androsten-3,6,17-trion, synonym 6-oxoExemestanFormestanLetrozolTestolacton2.Antiestrogene StoffeClomifenCyclofenilFulvestrantRaloxifenTamoxifenToremifen3.Myostatinfunktionen verändernde StoffeFollistatin und seine DerivateStamulumab4.Stoffwechsel-ModulatorenInsulinePPARδ (Peroxisome Proliferator Activated Receptor Delta)-Agonisten, synonym PPAR-delta-Agonisten Zum Beispiel: GW501516, synonym GW1516, Cardarin, EndurobolAMPK (PPARδ-AMP-activated protein kinase)-Axis-Agonisten Zum Beispiel: AICARMeldoniumSR9009, synonym Stenabolic. Aromatasehemmer Aminoglutethimid Anastrozol Androsta-3,5-dien-7,17-dion, synonym Arimistan Androsta-1,4,6-trien-3,17-dion, synonym Androstatriendion 4-Androsten-3,6,17-trion, synonym 6-oxo Exemestan Formestan Letrozol Testolacton Antiestrogene Stoffe Clomifen Cyclofenil Fulvestrant Raloxifen Tamoxifen Toremifen Myostatinfunktionen verändernde Stoffe Follistatin und seine Derivate Stamulumab Stoffwechsel-Modulatoren Insuline PPARδ (Peroxisome Proliferator Activated Receptor Delta)-Agonisten, synonym PPAR-delta-Agonisten Zum Beispiel: GW501516, synonym GW1516, Cardarin, Endurobol AMPK (PPARδ-AMP-activated protein kinase)-Axis-Agonisten Zum Beispiel: AICAR Meldonium SR9009, synonym Stenabolic.
+Androst-4-en-3,11,17-trion
+
+Androstanolon, synonym Dihydrotestosteron
+
+1-Androstendiol
+
+Androstendiol
+
+1-Androstendion
+
+Androstendion
+
+1-Androsteron
+
+Bolasteron
+
+Boldenon
+
+Boldion
+
+Calusteron
+
+Clostebol
+
+Danazol
+
+Dehydrochlormethyltestosteron
+
+Desoxymethyltestosteron
+
+Drostanolon
+
+Epistan
+
+Ethylestrenol
+
+Fluoxymesteron
+
+Formebolon
+
+Furazabol
+
+Gestrinon
+
+4-Hydroxytestosteron
+
+Mestanolon
+
+Mesterolon
+
+Metandienon
+
+Metenolon
+
+Methandriol
+
+Methasteron
+
+Methyldienolon
+
+Methyl-1-testosteron
+
+Methylnortestosteron
+
+Methylstenbolon
+
+Methyltestosteron
+
+Metribolon, synonym Methyltrienolon
+
+Miboleron
+
+Nandrolon
+
+19-Norandrostendion
+
+Norboleton
+
+Norclostebol
+
+Norethandrolon
+
+Oxabolon
+
+Oxandrolon
+
+Oxymesteron
+
+Oxymetholon
+
+Prasteron, synonym Dehydroepiandrosteron (DHEA)
+
+Prostanozol
+
+Quinbolon
+
+Stanozolol
+
+Stenbolon
+
+1-Testosteron
+
+Testosteron
+
+Tetrahydrogestrinon
+
+Tibolon
+
+Trenbolon
+
+Andere mit anabol-androgenen Steroiden verwandte Stoffe
+
+– mit 17alpha-Methyl-Struktur
+
+– mit anderen Strukturen
+
+2. Andere anabole Stoffe
+
+Clenbuterol
+
+Osilodrostat
+
+Selektive Androgen-Rezeptor-Modulatoren (SARMs)
+
+Zum Beispiel:
+
+Andarin (S-4)
+
+Ligandrol (LGD-4033, VK 5211)
+
+Ostarin, synonym Enobosarm (S-22, MK-2866)
+
+RAD-140, synonym Testolon
+
+S-23
+
+YK-11
+
+Zeranol
+
+Zilpaterol
+
+II. Peptidhormone, Wachstumsfaktoren, verwandte Stoffe und Mimetika
+
+1. Erythropoese stimulierende Stoffe
+
+Erythropoetin human (EPO)
+
+Epoetin alfa, beta, delta, omega, theta, zeta und analoge rekombinante humane Erythropoetine
+
+Darbepoetin alfa (dEPO)
+
+Methoxy-Polyethylenglycol-Epoetin beta, synonym PEG-Epoetin beta, Continuous Erythropoiesis Receptor Activator (CERA)
+
+Peginesatid, synonym Hematid
+
+Hypoxie-induzierbarer-Faktor (HIF)-Aktivatoren
+
+Zum Beispiel:
+
+Daprodustat (GSK1278863)
+
+Molidustat
+
+Roxadustat (FG-4592)
+
+Vadadustat (AKB-6548)
+
+2. Peptidhormone und ihre Releasingfaktoren
+
+2.1. Choriongonadotropin (CG) und Luteinisierendes Hormon (LH) sowie ihre Releasingfaktoren
+
+Buserelin
+
+Choriongonadotropin (HCG)
+
+Choriongonadotropin alfa
+
+Deslorelin
+
+Gonadorelin
+
+Goserelin
+
+Leuprorelin
+
+Lutropin alfa
+
+Nafarelin
+
+Triptorelin
+
+2.2. Corticotropine
+
+Corticotropin
+
+Tetracosactid
+
+2.3. Wachstumshormon (-Analoga und -Fragmente), Releasingfaktoren und Releasingpeptide
+
+Lonapegsomatropin
+
+Somapacitan
+
+Somatrogon
+
+Somatropin, synonym Wachstumshormon human, Growth Hormone (GH)
+
+Somatrem, synonym Somatotropin (methionyl), human
+
+Wachstumshormon-Fragmente
+
+Zum Beispiel:
+
+AOD-9604
+
+hGH-Fragment 176-191
+
+2.4. Wachstumshormon Releasingfaktoren
+
+Wachstumshormon-Releasing-Hormon, synonym Growth Hormone Releasing Hormones (GHRH)
+
+Zum Beispiel:
+
+Sermorelin
+
+Somatorelin
+
+Tesamorelin
+
+mod-GRF
+
+CJC-1295
+
+Wachstumshormon-Sekretagoge (GHS) und ihre Mimetika
+
+Zum Beispiel:
+
+Anamorelin
+
+Ipamorelin
+
+Lenomorelin, synonym Ghrelin
+
+Macimorelin
+
+Ibutamoren, synonym MK-677, Nutrabol
+
+Tabimorelin
+
+Peptide mit gleicher Wirkung wie Wachstumshormon Releasingfaktoren, synonym Growth Hormone Releasing Peptides (GHRP)
+
+Zum Beispiel:
+
+GHRP-2, synonym Pralmorelin
+
+GHRP-2-Gly
+
+GHRP-6
+
+GHRP-6-Gly
+
+Hexarelin
+
+3. Wachstumsfaktoren und Wachstumsfaktor-Modulatoren
+
+Mecasermin, synonym Insulin-ähnlicher Wachstumsfaktor 1, Insulin-like Growth Factor -1 (IGF-1)
+
+IGF-1 Analoga
+
+Mechano Growth Factor (MGF) und MGF-Varianten
+
+Thymosin-beta-4 und seine Derivate
+
+Zum Beispiel:
+
+TB-500
+
+III. Hormon- und Stoffwechsel-Modulatoren
+
+1. Aromatasehemmer
+
+Aminoglutethimid
+
+Anastrozol
+
+Androsta-3,5-dien-7,17-dion, synonym Arimistan
+
+Androsta-1,4,6-trien-3,17-dion, synonym Androstatriendion
+
+4-Androsten-3,6,17-trion, synonym 6-oxo
+
+Exemestan
+
+Formestan
+
+Letrozol
+
+Testolacton
+
+2. Antiestrogene Stoffe
+
+Clomifen
+
+Cyclofenil
+
+Fulvestrant
+
+Raloxifen
+
+Tamoxifen
+
+Toremifen
+
+3. Myostatinfunktionen verändernde Stoffe
+
+Follistatin und seine Derivate
+
+Stamulumab
+
+4. Stoffwechsel-Modulatoren
+
+Insuline
+
+PPARδ (Peroxisome Proliferator Activated Receptor Delta)-Agonisten, synonym PPAR-delta-Agonisten
+
+Zum Beispiel:
+
+GW501516, synonym GW1516, Cardarin, Endurobol
+
+AMPK (PPARδ-AMP-activated protein kinase)-Axis-Agonisten
+
+Zum Beispiel:
+
+AICAR
+
+Meldonium
+
+SR9009, synonym Stenabolic.
+
+Die Aufzählung schließt die verschiedenen Salze, Ester, Ether, Isomere, Mischungen von Isomeren, Komplexe oder Derivate mit ein.

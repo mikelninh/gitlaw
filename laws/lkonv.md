@@ -1,6 +1,4 @@
-# Verordnung über die fachlichen Anforderungen gemäß § 42 Abs. 1 Satz 2 
-Nr. 3 Buchstabe b des Lebensmittel- und Futtermittelgesetzbuches an die in der
-Überwachung tätigen Lebensmittelkontrolleure
+# Verordnung über die fachlichen Anforderungen gemäß § 42 Abs. 1 Satz 2 Nr. 3 Buchstabe b des Lebensmittel- und Futtermittelgesetzbuches an die in der Überwachung tätigen Lebensmittelkontrolleure
 
 **Abkürzung:** LKonV
 **Ausfertigungsdatum:** 2001-08-17
@@ -26,11 +24,37 @@ Auf Grund des § 41 Abs. 2 Satz 2 des Lebensmittel- und Bedarfsgegenständegeset
 
 (2) Sie müssen insbesondere zu folgenden Tätigkeiten befähigt sein:
 
-1. Überwachung des Verkehrs mit Lebensmitteln, Lebensmittel-Zusatzstoffen, kosmetischen Mitteln und Bedarfsgegenständen im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnissen im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes durch Kontrolle der Einhaltung der Bestimmungen übera)Schutz der Gesundheit,b)Hygiene,c)Zusatzstoffe,d)Behandlung mit ionisierenden Strahlen,e)Rückstände und Umweltkontaminanten,f)Schadstoffe,g)Stoffe mit pharmakologischer Wirkung,h)betriebseigene Maßnahmen und Kontrollen,i)neuartige Lebensmittel; Schutz der Gesundheit, Hygiene, Zusatzstoffe, Behandlung mit ionisierenden Strahlen, Rückstände und Umweltkontaminanten, Schadstoffe, Stoffe mit pharmakologischer Wirkung, betriebseigene Maßnahmen und Kontrollen, neuartige Lebensmittel;
+1. Überwachung des Verkehrs mit Lebensmitteln, Lebensmittel-Zusatzstoffen, kosmetischen Mitteln und Bedarfsgegenständen im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnissen im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes durch Kontrolle der Einhaltung der Bestimmungen über
+
+a) Schutz der Gesundheit,
+
+b) Hygiene,
+
+c) Zusatzstoffe,
+
+d) Behandlung mit ionisierenden Strahlen,
+
+e) Rückstände und Umweltkontaminanten,
+
+f) Schadstoffe,
+
+g) Stoffe mit pharmakologischer Wirkung,
+
+h) betriebseigene Maßnahmen und Kontrollen,
+
+i) neuartige Lebensmittel;
 
 2. Beobachtungen über mögliche nachteilige Beeinflussung von Lebensmitteln durch die Umwelt;
 
-3. Überwachung des Verkehrs mit Lebensmitteln, Lebensmittel-Zusatzstoffen, kosmetischen Mitteln und Bedarfsgegenständen im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnissen im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes durch Kontrolle der Einhaltung der Bestimmungen übera)Kennzeichnung,b)Kenntlichmachung,c)Verbote zum Schutz vor Täuschung,d)Werbung; Kennzeichnung, Kenntlichmachung, Verbote zum Schutz vor Täuschung, Werbung;
+3. Überwachung des Verkehrs mit Lebensmitteln, Lebensmittel-Zusatzstoffen, kosmetischen Mitteln und Bedarfsgegenständen im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnissen im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes durch Kontrolle der Einhaltung der Bestimmungen über
+
+a) Kennzeichnung,
+
+b) Kenntlichmachung,
+
+c) Verbote zum Schutz vor Täuschung,
+
+d) Werbung;
 
 4. sensorische Prüfung der Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetischen Mittel und Bedarfsgegenstände im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnisse im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes hinsichtlich einer Abweichung von der Norm;
 
@@ -40,7 +64,11 @@ Auf Grund des § 41 Abs. 2 Satz 2 des Lebensmittel- und Bedarfsgegenständegeset
 
 7. Probenahme;
 
-8. a)Sicherstellung und Überwachung der aus dem Verkehr genommenen Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetischen Mittel und Bedarfsgegenstände im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnisse im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes,b)Erlass von Ordnungsverfügungen,c)im Rahmen der Gefahrenabwehr Veranlassung notwendiger Maßnahmen; Sicherstellung und Überwachung der aus dem Verkehr genommenen Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetischen Mittel und Bedarfsgegenstände im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnisse im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes, Erlass von Ordnungsverfügungen, im Rahmen der Gefahrenabwehr Veranlassung notwendiger Maßnahmen;
+8. a) Sicherstellung und Überwachung der aus dem Verkehr genommenen Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetischen Mittel und Bedarfsgegenstände im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnisse im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes,
+
+b) Erlass von Ordnungsverfügungen,
+
+c) im Rahmen der Gefahrenabwehr Veranlassung notwendiger Maßnahmen;
 
 9. Prüfung der Schrift- und Datenträger;
 
@@ -70,6 +98,8 @@ Auf Grund des § 41 Abs. 2 Satz 2 des Lebensmittel- und Bedarfsgegenständegeset
 
 3. Personen, die eine Ausbildung an einer Fachhochschule, in deren Verlauf Kenntnisse und Fertigkeiten auf dem Gebiet des Verkehrs mit Lebensmitteln, Lebensmittel-Zusatzstoffen, kosmetischen Mitteln und Bedarfsgegenständen im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnissen im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes vermittelt werden, erfolgreich abgeschlossen haben,
 
+den Personen nach Absatz 1 Nr. 1 gleichstellen. Absatz 1 Nr. 2 bleibt unberührt.
+
 ### § 3 — Lehrgang
 
 (1) Der Lehrgang dauert mindestens 24 Monate. Er gliedert sich in
@@ -77,6 +107,8 @@ Auf Grund des § 41 Abs. 2 Satz 2 des Lebensmittel- und Bedarfsgegenständegeset
 1. tätigkeitsbezogenen theoretischen Unterricht von mindestens sechs Monaten und
 
 2. geregelte praktische Unterweisung einschließlich Praktika in den mit der Untersuchung und Beurteilung von Lebensmitteln, Lebensmittel-Zusatzstoffen, kosmetischen Mitteln und Bedarfsgegenständen im Sinne des Lebensmittel- und Futtermittelgesetzbuches sowie Erzeugnissen im Sinne von § 2 Nummer 1 des Tabakerzeugnisgesetzes betrauten Ämtern.
+
+Bei überdurchschnittlichen Leistungen kann die Lehrgangsdauer um bis zu sechs Monate verkürzt werden.
 
 (2) Im Rahmen des Lehrgangs sind Kenntnisse und Fertigkeiten auf folgenden Gebieten zu vermitteln:
 
@@ -119,6 +151,8 @@ Die zuständigen obersten Landesbehörden können im Rahmen dieser Verordnung n�
 1. eine Eignungsprüfung zur Ergänzung des Anforderungsnachweises nach § 2,
 
 2. das Anrechnen einer erfolgreich abgeschlossenen Ausbildung zum Polizeivollzugsbeamten bis zu sechs Monaten auf die Dauer des Lehrgangs
+
+vorschreiben. Im Fall des § 3 Abs. 1 Satz 3 gilt Satz 1 Nr. 2 nicht.
 
 ### § 6 — Ausnahmen und Übergangsvorschriften
 

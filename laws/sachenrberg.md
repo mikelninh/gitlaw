@@ -2,11 +2,52 @@
 
 **Abkürzung:** SachenRBerG
 **Ausfertigungsdatum:** 1994-09-21
-**Stand:** Zuletzt geändert durch Art. 15 Abs. 20 G v. 4.5.2021 I 882
+**Stand:** Zuletzt geändert durch Art. 18 G v. 22.6.2026 I Nr. 192
 
 ---
 
 ### Inhaltsübersicht
+
+| Kapitel 1 | Gegenstände der Sachenrechtsbereinigung | §§ 1 und 2 |  |  |
+| --- | --- | --- | --- | --- |
+| Kapitel 2 | Nutzung fremder Grundstücke durch den Bau oder den Erwerb von Gebäuden | §§ 3 bis 111 |  |  |
+|  | Abschnitt 1 | Allgemeine Bestimmungen | §§ 3 bis 31 |  |
+|  |  | Unterabschnitt 1 | Grundsätze | § 3 |
+|  |  | Unterabschnitt 2 | Anwendungsbereich | §§ 4 bis 8 |
+|  |  | Unterabschnitt 3 | Begriffsbestimmungen | §§ 9 bis 13 |
+|  |  | Unterabschnitt 4 | Erbbaurecht und Ankauf | §§ 14 bis 18 |
+|  |  | Unterabschnitt 5 | Bodenwertermittlung | §§ 19 und 20 |
+|  |  | Unterabschnitt 6 | Erfaßte Flächen | §§ 21 bis 27 |
+|  |  | Unterabschnitt 7 | Einwendungen und Einreden | §§ 28 bis 31 |
+|  | Abschnitt 2 | Bestellung von Erbbaurechten | §§ 32 bis 60 |  |
+|  |  | Unterabschnitt 1 | Gesetzliche Ansprüche auf Erbbaurechtsbestellung | § 32 |
+|  |  | Unterabschnitt 2 | Gesetzliche Ansprüche wegen dinglicher Rechte | §§ 33 bis 37 |
+|  |  | Unterabschnitt 3 | Überlassungsverträge | § 38 |
+|  |  | Unterabschnitt 4 | Besondere Gestaltungen | §§ 39 bis 41 |
+|  |  | Unterabschnitt 5 | Gesetzlicher und vertragsmäßiger Inhalt des Erbbaurechts | § 42 |
+|  |  | Unterabschnitt 6 | Bestimmungen zum Vertragsinhalt | § 43 bis 58 |
+|  |  | Unterabschnitt 7 | Folgen der Erbbaurechtsbestellung | §§ 59 und 60 |
+|  | Abschnitt 3 | Gesetzliches Ankaufsrecht | §§ 61 bis 84 |  |
+|  |  | Unterabschnitt 1 | Gesetzliche Ansprüche auf Vertragsschluß | § 61 |
+|  |  | Unterabschnitt 2 | Gesetzliche Ansprüche wegen dinglicher Rechte | §§ 62 bis 64 |
+|  |  | Unterabschnitt 3 | Bestimmungen zum Inhalt des Vertrages | §§ 65 bis 74 |
+|  |  | Unterabschnitt 4 | Folgen des Ankaufs | §§ 75 bis 78 |
+|  |  | Unterabschnitt 5 | Leistungsstörungen | §§ 79 und 80 |
+|  |  | Unterabschnitt 6 | Besondere Bestimmungen für den Hinzuerwerb des Gebäudes durch den Grundstückseigentümer | §§ 81 bis 84 |
+|  | Abschnitt 4 | Verfahrensvorschriften | §§ 85 bis 108 |  |
+|  |  | Unterabschnitt 1 | Feststellung von Nutzungs- und Grundstücksgrenzen | §§ 85 und 86 |
+|  |  | Unterabschnitt 2 | Notarielles Vermittlungsverfahren | §§ 87 bis 102 |
+|  |  | Unterabschnitt 3 | Gerichtliches Verfahren | §§ 103 bis 108 |
+|  | Abschnitt 5 | Nutzungstausch | § 109 |  |
+|  | Abschnitt 6 | Nutzungsrechte für ausländische Staaten | § 110 |  |
+|  | Abschnitt 7 | Rechtsfolgen nach Wiederherstellung des öffentlichen Glaubens des Grundbuchs | § 111 |  |
+| Kapitel 3 | Alte Erbbaurechte | § 112 |  |  |
+| Kapitel 4 | Rechte aus Miteigentum nach § 459 des Zivilgesetzbuchs der Deutschen Demokratischen Republik | §§ 113 bis 115 |  |  |
+| Kapitel 5 | Ansprüche auf Bestellung von Dienstbarkeiten | §§ 116 bis 119 |  |  |
+| Kapitel 6 | Schlußvorschriften | §§ 120 bis 123 |  |  |
+|  | Abschnitt 1 | Behördliche Prüfung der Teilung | § 120 |  |
+|  | Abschnitt 2 | Rückübertragung von Grundstücken und dinglichen Rechten | §§ 121 und 122 |  |
+|  | Abschnitt 3 | Übergangsregelung | § 123 |  |
 
 ## Kapitel 1: Gegenstände der Sachenrechtsbereinigung
 
@@ -14,7 +55,13 @@
 
 (1) Dieses Gesetz regelt Rechtsverhältnisse an Grundstücken in dem in Artikel 3 des Einigungsvertrages genannten Gebiet (Beitrittsgebiet),
 
-1. a)an denen Nutzungsrechte verliehen oder zugewiesen wurden, b)auf denen vom Eigentum am Grundstück getrenntes selbständiges Eigentum an Gebäuden oder an baulichen Anlagen entstanden ist, c)die mit Billigung staatlicher Stellen von einem anderen als dem Grundstückseigentümer für bauliche Zwecke in Anspruch genommen wurden oder d)auf denen nach einem nicht mehr erfüllten Kaufvertrag ein vom Eigentum am Grundstück getrenntes selbständiges Eigentum am Gebäude oder an einer baulichen Anlage entstehen sollte, an denen Nutzungsrechte verliehen oder zugewiesen wurden, auf denen vom Eigentum am Grundstück getrenntes selbständiges Eigentum an Gebäuden oder an baulichen Anlagen entstanden ist, die mit Billigung staatlicher Stellen von einem anderen als dem Grundstückseigentümer für bauliche Zwecke in Anspruch genommen wurden oder auf denen nach einem nicht mehr erfüllten Kaufvertrag ein vom Eigentum am Grundstück getrenntes selbständiges Eigentum am Gebäude oder an einer baulichen Anlage entstehen sollte,
+1. a) an denen Nutzungsrechte verliehen oder zugewiesen wurden,
+
+b) auf denen vom Eigentum am Grundstück getrenntes selbständiges Eigentum an Gebäuden oder an baulichen Anlagen entstanden ist,
+
+c) die mit Billigung staatlicher Stellen von einem anderen als dem Grundstückseigentümer für bauliche Zwecke in Anspruch genommen wurden oder
+
+d) auf denen nach einem nicht mehr erfüllten Kaufvertrag ein vom Eigentum am Grundstück getrenntes selbständiges Eigentum am Gebäude oder an einer baulichen Anlage entstehen sollte,
 
 2. die mit Erbbaurechten, deren Inhalt gemäß § 5 Abs. 2 des Einführungsgesetzes zum Zivilgesetzbuch der Deutschen Demokratischen Republik umgestaltet wurde, belastet sind,
 
@@ -28,7 +75,9 @@
 
 1. durch Inanspruchnahmeentscheidung nach dem Aufbaugesetz vom 6. September 1950 (GBl. Nr. 104 S. 965) und die zu seinem Vollzug erlassenen Vorschriften oder
 
-2. durch bestandskräftigen Beschluß über den Entzug des Eigentumsrechts nach dem Baulandgesetz vom 15. Juni 1984 (GBl. I Nr. 17 S. 201) und die zu seinem Vollzug erlassenen Vorschriften entzogen worden ist oder in sonstiger Weise Volkseigentum am Grundstück entstanden war. Grundbucheintragungen, die abweichende Eigentumsverhältnisse ausweisen, sind unbeachtlich.
+2. durch bestandskräftigen Beschluß über den Entzug des Eigentumsrechts nach dem Baulandgesetz vom 15. Juni 1984 (GBl. I Nr. 17 S. 201) und die zu seinem Vollzug erlassenen Vorschriften
+
+entzogen worden ist oder in sonstiger Weise Volkseigentum am Grundstück entstanden war. Grundbucheintragungen, die abweichende Eigentumsverhältnisse ausweisen, sind unbeachtlich.
 
 ### § 2 — Nicht einbezogene Rechtsverhältnisse
 
@@ -36,13 +85,19 @@
 
 1. am 2. Oktober 1990 aufgrund eines Vertrages oder eines verliehenen Nutzungsrechts zur Erholung, Freizeitgestaltung oder kleingärtnerischen Bewirtschaftung oder als Standort für ein persönlichen, jedoch nicht Wohnzwecken dienendes Gebäude genutzt hat,
 
-2. aufgrund eines Miet-, Pacht- oder sonstigen Nutzungsvertrages zu anderen als den in Nummer 1 genannten Zwecken bebaut hat, es sei denn, daß der Nutzer auf vertraglicher Grundlage eine bauliche Investition vorgenommen hat,a)die in den §§ 5 bis 7 bezeichnet ist oder b)zu deren Absicherung nach den Rechtsvorschriften der Deutschen Demokratischen Republik das Grundstück hätte als Bauland bereitgestellt werden und eine der in § 3 Abs. 2 Satz 1 bezeichneten Rechtspositionen begründet werden müssen, die in den §§ 5 bis 7 bezeichnet ist oder zu deren Absicherung nach den Rechtsvorschriften der Deutschen Demokratischen Republik das Grundstück hätte als Bauland bereitgestellt werden und eine der in § 3 Abs. 2 Satz 1 bezeichneten Rechtspositionen begründet werden müssen,
+2. aufgrund eines Miet-, Pacht- oder sonstigen Nutzungsvertrages zu anderen als den in Nummer 1 genannten Zwecken bebaut hat, es sei denn, daß der Nutzer auf vertraglicher Grundlage eine bauliche Investition vorgenommen hat,
+
+a) die in den §§ 5 bis 7 bezeichnet ist oder
+
+b) zu deren Absicherung nach den Rechtsvorschriften der Deutschen Demokratischen Republik das Grundstück hätte als Bauland bereitgestellt werden und eine der in § 3 Abs. 2 Satz 1 bezeichneten Rechtspositionen begründet werden müssen,
 
 3. mit Anlagen zur Verbesserung der land- und forstwirtschaftlichen Bodennutzung (wie Anlagen zur Beregnung, Drainagen) bebaut hat,
 
 4. mit Gebäuden, die öffentlichen Zwecken gewidmet sind und bestimmten Verwaltungsaufgaben dienen (insbesondere Dienstgebäude, Universitäten, Schulen), oder mit dem Gemeingebrauch gewidmeten Anlagen bebaut hat, es sei denn, daß die Grundstücke im komplexen Wohnungsbau oder Siedlungsbau verwendet wurden oder in einem anderen nach einer einheitlichen Bebauungskonzeption überbauten Gebiet liegen, oder
 
 5. aufgrund öffentlich-rechtlicher Bestimmungen der Deutschen Demokratischen Republik, die nach dem Einigungsvertrag fortgelten, bebaut hat.
+
+Satz 1 Nr. 1 ist entsprechend anzuwenden auf die von den in § 459 Abs. 1 Satz 1 des Zivilgesetzbuchs der Deutschen Demokratischen Republik bezeichneten juristischen Personen auf vertraglich genutzten Grundstücken zur Erholung, Freizeitgestaltung oder kleingärtnerischen Bewirtschaftung errichteten Gebäude, wenn diese allein zur persönlichen Nutzung durch Betriebsangehörige oder Dritte bestimmt waren. Dies gilt auch für Gebäude und bauliche Anlagen, die innerhalb einer Ferienhaus- oder Wochenendhaus- oder anderen Erholungszwecken dienenden Siedlung belegen sind und dieser als gemeinschaftliche Einrichtung dienen oder gedient haben.
 
 (2) Dieses Gesetz gilt ferner nicht, wenn der Nutzer
 
@@ -65,6 +120,8 @@
 2. Absicherung aufgrund von Rechtsträgerschaften vorgenommener baulicher Investitionen, soweit den Nutzern nicht das Eigentum an den Grundstücken zugewiesen worden ist, und
 
 3. Regelung der Rechte am Grundstück beim Auseinanderfallen von Grundstücks- und Gebäudeeigentum.
+
+Nach Absatz 1 sind auch die Rechtsverhältnisse zu bereinigen, denen bauliche Investitionen zugrunde liegen, zu deren Absicherung nach den Rechtsvorschriften der Deutschen Demokratischen Republik eine in Satz 1 bezeichnete Rechtsposition vorgesehen war, auch wenn die Absicherung nicht erfolgt ist.
 
 (3) Nach diesem Gesetz sind auch die Fälle zu bereinigen, in denen der Nutzer ein Gebäude oder eine bauliche Anlage gekauft hat, die Bestellung eines Nutzungsrechts aber ausgeblieben und selbständiges, vom Eigentum am Grundstück getrenntes Eigentum am Gebäude nicht entstanden ist, wenn der Nutzer aufgrund des Vertrags Besitz am Grundstück erlangt hat oder den Besitz ausgeübt hat. Dies gilt nicht, wenn der Vertrag
 
@@ -96,7 +153,23 @@ Die Bestimmungen dieses Kapitels sind anzuwenden auf
 
 2. Nutzungsrechte verliehen oder zugewiesen worden sind (§§ 287, 291 des Zivilgesetzbuchs der Deutschen Demokratischen Republik) oder
 
-3. Grundstücke mit Billigung staatlicher Stellen in Besitz genommen und mit einem Eigenheim bebaut worden sind. Dies ist insbesondere der Fall, wenna)Wohn- und Stallgebäude für die persönliche Hauswirtschaft auf zugewiesenen, ehemals genossenschaftlich genutzten Grundstücken nach den Musterstatuten für die landwirtschaftlichen Produktionsgenossenschaften errichtet wurden, b)Eigenheime von einem Betrieb oder einer Produktionsgenossenschaft errichtet und anschließend auf einen Bürger übertragen wurden, c)Bebauungen mit oder an Eigenheimen aufgrund von Überlassungsverträgen erfolgten, d)staatlichen Stellen von einer landwirtschaftlichen Produktionsgenossenschaft als Bauland übertragen wurden, e)als Wohnhäuser geeignete und hierzu dienende Gebäude aufgrund eines Vertrages zur Nutzung von Bodenflächen zur Erholung (§§ 312 bis 315 des Zivilgesetzbuchs der Deutschen Demokratischen Republik) mit Billigung staatlicher Stellen errichtet wurden, es sei denn, daß der Überlassende dieser Nutzung widersprochen hatte, f)Eigenheime auf vormals volkseigenen, kohlehaltigen Siedlungsflächen, für die Bodenbenutzungsscheine nach den Ausführungsverordnungen zur Bodenreform ausgestellt wurden, mit Billigung staatlicher Stellen errichtet worden sind oder g)Eigenheime aufgrund einer die bauliche Nutzung des fremden Grundstücks gestattenden Zustimmung nach der Eigenheimverordnung der Deutschen Demokratischen Republik vom 31. August 1978 (GBl. I Nr. 40 S. 425) oder einer anderen Billigung staatlicher Stellen errichtet wurden, die Verleihung oder Zuweisung eines Nutzungsrechts jedoch ausblieb, die nach den Rechtsvorschriften der Deutschen Demokratischen Republik für diese Art der Bebauung vorgeschrieben war, h)Wohn- und Stallgebäude nach den Vorschriften über den Besitzwechsel bei ehemals volkseigenen Grundstücken aus der Bodenreform einem Bürger auch ohne förmlichen Beschluß verbindlich zugewiesen oder auf Grund einer solchen Zuweisung errichtet worden sind. Wohn- und Stallgebäude für die persönliche Hauswirtschaft auf zugewiesenen, ehemals genossenschaftlich genutzten Grundstücken nach den Musterstatuten für die landwirtschaftlichen Produktionsgenossenschaften errichtet wurden, Eigenheime von einem Betrieb oder einer Produktionsgenossenschaft errichtet und anschließend auf einen Bürger übertragen wurden, Bebauungen mit oder an Eigenheimen aufgrund von Überlassungsverträgen erfolgten, staatlichen Stellen von einer landwirtschaftlichen Produktionsgenossenschaft als Bauland übertragen wurden, als Wohnhäuser geeignete und hierzu dienende Gebäude aufgrund eines Vertrages zur Nutzung von Bodenflächen zur Erholung (§§ 312 bis 315 des Zivilgesetzbuchs der Deutschen Demokratischen Republik) mit Billigung staatlicher Stellen errichtet wurden, es sei denn, daß der Überlassende dieser Nutzung widersprochen hatte, Eigenheime auf vormals volkseigenen, kohlehaltigen Siedlungsflächen, für die Bodenbenutzungsscheine nach den Ausführungsverordnungen zur Bodenreform ausgestellt wurden, mit Billigung staatlicher Stellen errichtet worden sind oder Eigenheime aufgrund einer die bauliche Nutzung des fremden Grundstücks gestattenden Zustimmung nach der Eigenheimverordnung der Deutschen Demokratischen Republik vom 31. August 1978 (GBl. I Nr. 40 S. 425) oder einer anderen Billigung staatlicher Stellen errichtet wurden, die Verleihung oder Zuweisung eines Nutzungsrechts jedoch ausblieb, die nach den Rechtsvorschriften der Deutschen Demokratischen Republik für diese Art der Bebauung vorgeschrieben war, Wohn- und Stallgebäude nach den Vorschriften über den Besitzwechsel bei ehemals volkseigenen Grundstücken aus der Bodenreform einem Bürger auch ohne förmlichen Beschluß verbindlich zugewiesen oder auf Grund einer solchen Zuweisung errichtet worden sind.
+3. Grundstücke mit Billigung staatlicher Stellen in Besitz genommen und mit einem Eigenheim bebaut worden sind. Dies ist insbesondere der Fall, wenn
+
+a) Wohn- und Stallgebäude für die persönliche Hauswirtschaft auf zugewiesenen, ehemals genossenschaftlich genutzten Grundstücken nach den Musterstatuten für die landwirtschaftlichen Produktionsgenossenschaften errichtet wurden,
+
+b) Eigenheime von einem Betrieb oder einer Produktionsgenossenschaft errichtet und anschließend auf einen Bürger übertragen wurden,
+
+c) Bebauungen mit oder an Eigenheimen aufgrund von Überlassungsverträgen erfolgten,
+
+d) staatlichen Stellen von einer landwirtschaftlichen Produktionsgenossenschaft als Bauland übertragen wurden,
+
+e) als Wohnhäuser geeignete und hierzu dienende Gebäude aufgrund eines Vertrages zur Nutzung von Bodenflächen zur Erholung (§§ 312 bis 315 des Zivilgesetzbuchs der Deutschen Demokratischen Republik) mit Billigung staatlicher Stellen errichtet wurden, es sei denn, daß der Überlassende dieser Nutzung widersprochen hatte,
+
+f) Eigenheime auf vormals volkseigenen, kohlehaltigen Siedlungsflächen, für die Bodenbenutzungsscheine nach den Ausführungsverordnungen zur Bodenreform ausgestellt wurden, mit Billigung staatlicher Stellen errichtet worden sind oder
+
+g) Eigenheime aufgrund einer die bauliche Nutzung des fremden Grundstücks gestattenden Zustimmung nach der Eigenheimverordnung der Deutschen Demokratischen Republik vom 31. August 1978 (GBl. I Nr. 40 S. 425) oder einer anderen Billigung staatlicher Stellen errichtet wurden, die Verleihung oder Zuweisung eines Nutzungsrechts jedoch ausblieb, die nach den Rechtsvorschriften der Deutschen Demokratischen Republik für diese Art der Bebauung vorgeschrieben war,
+
+h) Wohn- und Stallgebäude nach den Vorschriften über den Besitzwechsel bei ehemals volkseigenen Grundstücken aus der Bodenreform einem Bürger auch ohne förmlichen Beschluß verbindlich zugewiesen oder auf Grund einer solchen Zuweisung errichtet worden sind.
 
 (2) Eigenheime sind Gebäude, die für den Wohnbedarf bestimmt sind und eine oder zwei Wohnungen enthalten. Die Bestimmungen über Eigenheime gelten auch für mit Billigung staatlicher Stellen errichtete Nebengebäude (wie Werkstätten, Lagerräume).
 
@@ -128,7 +201,15 @@ Auf den staatlichen oder genossenschaftlichen Wohnungsbau findet dieses Kapitel 
 
 6. Handwerker oder Gewerbetreibende für die Ausübung ihres Berufes genutzte, vormals volkseigene Grundstücke mit Billigung staatlicher Stellen mit einem Gebäude oder einer baulichen Anlage bebaut haben oder
 
-7. a)staatliche Stellen fremde, in Privateigentum stehende Grundstückeaa)mit Gebäuden oder baulichen Anlagen bebaut haben, die nicht öffentlichen Zwecken gewidmet sind und nicht unmittelbar Verwaltungsaufgaben dienen, oder bb)für den Bau von Gebäuden, baulichen Anlagen, Verkehrsflächen und für Zwecke des Gemeingebrauchs verwendet haben, wenn diese im komplexen Wohnungsbau oder im Siedlungsbau (§ 11) belegen sind, staatliche Stellen fremde, in Privateigentum stehende Grundstückeaa)mit Gebäuden oder baulichen Anlagen bebaut haben, die nicht öffentlichen Zwecken gewidmet sind und nicht unmittelbar Verwaltungsaufgaben dienen, oder bb)für den Bau von Gebäuden, baulichen Anlagen, Verkehrsflächen und für Zwecke des Gemeingebrauchs verwendet haben, wenn diese im komplexen Wohnungsbau oder im Siedlungsbau (§ 11) belegen sind, mit Gebäuden oder baulichen Anlagen bebaut haben, die nicht öffentlichen Zwecken gewidmet sind und nicht unmittelbar Verwaltungsaufgaben dienen, oder für den Bau von Gebäuden, baulichen Anlagen, Verkehrsflächen und für Zwecke des Gemeingebrauchs verwendet haben, wenn diese im komplexen Wohnungsbau oder im Siedlungsbau (§ 11) belegen sind,
+7. a) staatliche Stellen fremde, in Privateigentum stehende Grundstücke
+
+aa) mit Gebäuden oder baulichen Anlagen bebaut haben, die nicht öffentlichen Zwecken gewidmet sind und nicht unmittelbar Verwaltungsaufgaben dienen, oder
+
+bb) für den Bau von Gebäuden, baulichen Anlagen, Verkehrsflächen und für Zwecke des Gemeingebrauchs verwendet haben, wenn diese im komplexen Wohnungsbau oder im Siedlungsbau (§ 11) belegen sind,
+
+b)
+
+vormals volkseigene Betriebe im Sinne der Nummer 4 oder Genossenschaften im Sinne der Nummer 1 fremde, in Privateigentum stehende Grundstücke mit betrieblich genutzten Gebäuden oder baulichen Anlagen ohne eine der Bebauung entsprechende Regelung der Eigentumsverhältnisse oder ohne vertragliche Berechtigung bebaut haben.
 
 ### § 8 — Zeitliche Begrenzung
 
@@ -158,7 +239,9 @@ Die Bestimmungen dieses Kapitels sind nur anzuwenden, wenn der Bau oder Erwerb d
 
 6. derjenige, der ein Gebäude oder eine bauliche Anlage gekauft hat, wenn die Bestellung eines Nutzungsrechts ausgeblieben und selbständiges, vom Eigentum am Grundstück getrenntes Eigentum am Gebäude nicht entstanden ist,
 
-7. der in § 121 bezeichnete Käufer eines Grundstücks, eines Gebäudes oder einer baulichen Anlage oder deren Rechtsnachfolger. Satz 1 ist nicht anzuwenden, wenn eine andere Person rechtskräftig als Nutzer festgestellt und in dem Rechtsstreit dem Grundstückseigentümer der Streit verkündet worden ist.
+7. der in § 121 bezeichnete Käufer eines Grundstücks, eines Gebäudes oder einer baulichen Anlage
+
+oder deren Rechtsnachfolger. Satz 1 ist nicht anzuwenden, wenn eine andere Person rechtskräftig als Nutzer festgestellt und in dem Rechtsstreit dem Grundstückseigentümer der Streit verkündet worden ist.
 
 (2) Rechtsnachfolger sind auch
 
@@ -192,11 +275,21 @@ Die Bestimmungen dieses Kapitels sind nur anzuwenden, wenn der Bau oder Erwerb d
 
 2. die Nutzungsart des Gebäudes verändert wurde
 
+und die baulichen Maßnahmen nach ihrem Umfang und Aufwand einer Neuerrichtung entsprechen.
+
 (2) Hat der Nutzer das Grundstück aufgrund eines Überlassungsvertrages vom staatlichen Verwalter erhalten, sind
 
 1. Aus- und Umbauten, durch die die Wohnfläche oder bei gewerblicher Nutzung die Nutzfläche um mehr als 50 vom Hundert vergrößert wurden, oder
 
 2. Aufwendungen für bauliche Investitionen an Gebäuden und massiven Nebengebäuden, insbesondere Garagen, Werkstätten oder Lagerräume, deren Wert die Hälfte des Sachwerts des überlassenen Gebäudes und überlassener Nebengebäude ohne Berücksichtigung der baulichen Investitionen des Nutzers zum Zeitpunkt der Vornahme der Aufwendungen überstiegen,
+
+baulichen Maßnahmen im Sinne des Absatzes 1 gleichzustellen; räumlich und zeitlich zusammenhängende bauliche Investitionen des Nutzers gelten als einheitliche Investition, sofern sie sich über einen Zeitraum von höchstens drei Jahren erstreckt haben. Für die Zeit vom Abschluss des Überlassungsvertrages bis zum Ablauf des 2. Oktober 1990 sind unabhängig vom Zeitpunkt der durch den Nutzer erbrachten nachweisbaren Investitionen jährlich
+
+a) für die ersten fünf Jahre nach dem Vertragsabschluss zwei vom Hundert des jeweiligen Gebäuderestwertes,
+
+b) für die folgenden Jahre einhalb vom Hundert des jeweiligen Gebäuderestwertes
+
+für nicht nachweisbare bauliche Investitionen des Nutzers zusätzlich zu den nachgewiesenen Aufwendungen in Ansatz zu bringen. Frühere Investitionen des Nutzers sind mit ihrem Restwert zu berücksichtigen. Ist der Zeitpunkt der Aufwendungen nicht festzustellen, ist der 2. Oktober 1990 als Wertermittlungsstichtag zugrunde zu legen. Hat der Nutzer nach Ablauf des 2. Oktober 1990 notwendige Verwendungen vorgenommen, sind die dadurch entstandenen Aufwendungen dem nach Satz 1 Nr. 2 zu ermittelnden Wert seiner baulichen Investitionen hinzuzurechnen. Satz 5 ist nicht anzuwenden, wenn mit den Arbeiten nach dem 20. Juli 1993 begonnen wurde. Die nach Satz 1 Nr. 2 erforderlichen Wertermittlungen sind gemäß den §§ 21 bis 25 in Verbindung mit § 7 der Wertermittlungsverordnung vom 6. Dezember 1988 (BGBl. I S. 2209), die durch Artikel 3 des Gesetzes vom 18. August 1997 (BGBl. I S. 2081) geändert worden ist, vorzunehmen.
 
 (3) Der Bebauung eines Grundstücks mit einem Gebäude steht die Errichtung oder die bauliche Maßnahme an einer baulichen Anlage im Sinne des Satzes 2 gleich. Bauliche Anlagen sind alle Bauwerke, die nicht Gebäude sind, wenn
 
@@ -272,6 +365,8 @@ Die Bestimmungen dieses Kapitels sind nur anzuwenden, wenn der Bau oder Erwerb d
 
 3. einer anderen juristischen Person des öffentlichen oder privaten Rechts, wenn der Vertreter bei dieser als Mitglied des Vorstands, Aufsichtsrats oder eines gleichartigen Organs tätig oder gegen Entgelt beschäftigt ist.
 
+Der Vertreter ist für den Abschluß von Erbbaurechtsverträgen oder Kaufverträgen über das Grundstück oder das Gebäude von den Beschränkungen des § 181 des Bürgerlichen Gesetzbuchs nicht befreit. Für die Erteilung der Genehmigung nach § 1850 des Bürgerlichen Gesetzbuchs ist statt des Landkreises das Betreuungsgericht zuständig; ist der Vertretene minderjährig, tritt an die Stelle des Betreuungsgerichts das Familiengericht.
+
 ### § 18 — Aufgebotsverfahren gegen den Nutzer
 
 (1) Liegen die in § 17 Abs. 1 Nr. 1, 2 oder 3 (erste Alternative) bezeichneten Umstände in der Person des Nutzers vor, ist der Grundstückseigentümer berechtigt, den Nutzer mit seinen Rechten am Grundstück und am Gebäude, seinen vertraglichen Ansprüchen gegen den Grundstückseigentümer und seinen Ansprüchen aus diesem Kapitel im Wege des Aufgebotsverfahrens auszuschließen.
@@ -302,6 +397,8 @@ Die Bestimmungen dieses Kapitels sind nur anzuwenden, wenn der Bau oder Erwerb d
 
 3. 10 DM/qm in Gemeinden bis zu 10.000 Einwohnern.
 
+Als Bodenwert ist jedoch mindestens der Wert zugrunde zu legen, der sich für das Grundstück im Entwicklungszustand des Rohbaulandes ergeben würde.
+
 (4) Der Abzug nach Absatz 2 Satz 3 Nr. 2 darf nicht zu einer Minderung des Bodenwerts unter das Doppelte des in § 82 Abs. 5 bestimmten Entschädigungswertes führen. Der Abzug ist nicht vorzunehmen, wenn die Erforderlichkeit alsbaldigen Abbruchs auf unterlassener Instandhaltung des Gebäudes oder der baulichen Anlage durch den Nutzer beruht oder der Nutzer sich vertraglich zum Abbruch verpflichtet hat.
 
 (5) Soweit für das Grundstück Bodenrichtwerte nach § 196 des Baugesetzbuchs vorliegen, soll der Wert des baureifen Grundstücks hiernach bestimmt werden. Jeder Beteiligte kann eine hiervon abweichende Bestimmung verlangen, wenn
@@ -321,6 +418,8 @@ Die Bestimmungen dieses Kapitels sind nur anzuwenden, wenn der Bau oder Erwerb d
 2. den Bau von Gebäuden oder baulichen Anlagen, die öffentlichen Zwecken gewidmet sind und unmittelbar Verwaltungsaufgaben dienen, oder
 
 3. die Errichtung der im Gebiet belegenen Maßnahmen der Infrastruktur
+
+verwendet worden sind. Der Bodenwert dieser Grundstücke ist in der Weise zu bestimmen, daß von dem nach § 19 Abs. 2 Satz 2 ermittelten Wert des baureifen Grundstücks ein Betrag von einem Drittel für die Maßnahmen zur Baureifmachung des Grundstücks und anderer Maßnahmen zur Entwicklung des Gebiets sowie wegen der eingeschränkten oder aufgrund der öffentlichen Zweckbestimmung nicht vorhandenen Ertragsfähigkeit des Grundstücks abzuziehen ist.
 
 (3) In den Verfahren zur Bodenneuordnung nach § 5 des Bodensonderungsgesetzes ist für die Bestimmung der nach § 15 Abs. 1 jenes Gesetzes zu leistenden Entschädigungen der Bodenwert der Grundstücke im Plangebiet nach § 8 des Bodensonderungsgesetzes nach dem durchschnittlichen Bodenwert aller im Gebiet belegenen Grundstücke zu ermitteln. Für die Bemessung der Entschädigung für den Rechtsverlust ist § 68 entsprechend anzuwenden.
 
@@ -360,8 +459,7 @@ Soweit Nutzungsrechte auf unvermessenen, vormals volkseigenen Grundstücken verl
 
 3. dem für ein Gebäude der entsprechenden Art zweckentsprechenden, ortsüblichen Umfang oder der Funktionsfläche der baulichen Anlage.
 
-### § 24 — Wohn-, Gewerbe- und Industriebauten ohne Klärung
-der Eigentumsverhältnisse
+### § 24 — Wohn-, Gewerbe- und Industriebauten ohne Klärung der Eigentumsverhältnisse
 
 (1) Soweit im komplexen Wohnungsbau oder Siedlungsbau oder durch gewerbliche (einschließlich industrielle) Vorhaben Bebauungen ohne Klärung der Eigentumsverhältnisse über Grundstücksgrenzen hinweg vorgenommen worden sind, erstrecken sich die Ansprüche nach diesem Kapitel in folgender Reihenfolge auf die Flächen,
 
@@ -389,9 +487,15 @@ Ergibt sich der Umfang der Flächen, auf die sich die Ansprüche des Nutzers ers
 
 (3) Der Nutzer darf der Begrenzung seiner Ansprüche nach Absatz 1 widersprechen, wenn diese zu einer unzumutbaren Härte führte. Eine solche Härte liegt insbesondere dann vor, wenn
 
-1. die abzutrennende Teilfläche mit einem Bauwerk (Gebäude oder bauliche Anlage) bebaut worden ist, dasa)den Wert der Nutzung des Eigenheims wesentlich erhöht oder b)für den vom Nutzer ausgeübten Beruf unentbehrlich ist und für das in der Nähe mit einem für den Nutzer zumutbaren Aufwand kein Ersatz bereitgestellt werden kann, oder den Wert der Nutzung des Eigenheims wesentlich erhöht oder für den vom Nutzer ausgeübten Beruf unentbehrlich ist und für das in der Nähe mit einem für den Nutzer zumutbaren Aufwand kein Ersatz bereitgestellt werden kann, oder
+1. die abzutrennende Teilfläche mit einem Bauwerk (Gebäude oder bauliche Anlage) bebaut worden ist, das
+
+a) den Wert der Nutzung des Eigenheims wesentlich erhöht oder
+
+b) für den vom Nutzer ausgeübten Beruf unentbehrlich ist und für das in der Nähe mit einem für den Nutzer zumutbaren Aufwand kein Ersatz bereitgestellt werden kann, oder
 
 2. durch die Abtrennung ein ungünstig geschnittenes und im Wert besonders vermindertes Grundstück entstehen würde.
+
+Auf Flächen, die über eine Gesamtgröße von 1.000 Quadratmetern hinausgehen, ist Satz 1 in der Regel nicht anzuwenden.
 
 (4) Der Nutzer kann den Anspruch des Grundstückseigentümers nach Absatz 1 abwenden, indem er diesem ein nach Lage, Bodenbeschaffenheit und Größe gleichwertiges Grundstück zur Verfügung stellt.
 
@@ -417,14 +521,17 @@ Die Beteiligten können Ansprüche nach diesem Kapitel nicht verfolgen, wenn
 
 2. in einem Verfahren auf Zusammenführung des Grundstücks- und Gebäudeeigentums nach § 64 des Landwirtschaftsanpassungsgesetzes Anordnungen zur Durchführung eines freiwilligen Landtausches oder eines Bodenordnungsverfahrens ergangen sind.
 
-### § 29 — Nicht mehr nutzbare Gebäude und nicht ausgeübte
-Nutzungen
+Nummer 2 ist nicht anzuwenden, wenn das Verfahren ohne einen Landtausch oder eine bestandskräftige Entscheidung zur Feststellung und Neuordnung der Eigentumsverhältnisse beendet worden ist.
+
+### § 29 — Nicht mehr nutzbare Gebäude und nicht ausgeübte Nutzungen
 
 (1) Der Grundstückseigentümer kann die Bestellung des Erbbaurechts oder den Verkauf des Grundstücks an den Nutzer verweigern, wenn das Gebäude oder die bauliche Anlage
 
 1. nicht mehr nutzbar und mit einer Rekonstruktion durch den Nutzer nicht mehr zu rechnen ist, oder
 
 2. nicht mehr genutzt wird und mit einem Gebrauch durch den Nutzer nicht mehr zu rechnen ist.
+
+Ist die Nutzung für mindestens ein Jahr aufgegeben worden, so ist zu vermuten, daß eine Nutzung auch in Zukunft nicht stattfinden wird.
 
 (2) Ist ein Nutzungsrecht bestellt worden, steht dem Grundstückseigentümer die in Absatz 1 bezeichnete Einrede nur dann zu, wenn
 
@@ -440,6 +547,8 @@ Nutzungen
 
 3. der Rechtsnachfolger das Grundstück nicht bebaut oder das Gebäude oder die bauliche Anlage nicht wiederhergestellt hat.
 
+Hat der Rechtsnachfolger des Nutzers das Grundstück bebaut, so kann der Grundstückseigentümer die Bestellung eines Erbbaurechts oder den Ankauf des Grundstücks nicht verweigern. In diesem Fall bestimmen sich der Erbbauzins nach § 47 Abs. 3 und der Ankaufspreis nach § 70 Abs. 4.
+
 (4) Die Absätze 1 und 2 sind nicht anzuwenden, wenn
 
 1. das Gebäude oder die bauliche Anlage noch nutzbar ist,
@@ -447,6 +556,8 @@ Nutzungen
 2. als Teil eines Unternehmens veräußert wird und
 
 3. der Erwerber das Gebäude oder die bauliche Anlage nutzt und das Geschäft des Veräußerers fortführt.
+
+Satz 1 ist auf Veräußerungen von Unternehmen oder Unternehmensteilen durch einen Insolvenzverwalter im Wege eines Verfahrens nach der Insolvenzordnung entsprechend anzuwenden.
 
 (5) Erhebt der Grundstückseigentümer die in den Absätzen 1 und 2 bezeichnete Einrede, kann der Nutzer vom Grundstückseigentümer den Ankauf des Gebäudes oder der baulichen Anlage oder die Ablösung der aus der baulichen Investition begründeten Rechte nach § 81 Abs. 1 Satz 1 Nr. 2 verlangen. Der Grundstückseigentümer kann den Anspruch des Nutzers aus Satz 1 abwenden, indem er das Grundstück oder die Teilfläche, auf die sich die Ansprüche nach diesem Kapitel erstrecken, zu einem Verkauf mit dem Gebäude oder der baulichen Anlage bereitstellt. § 79 Abs. 1, 2 Satz 2 und Abs. 3 ist entsprechend anzuwenden. Eine Versteigerung ist entsprechend den §§ 180 bis 185 des Gesetzes über die Zwangsversteigerung und die Zwangsverwaltung vorzunehmen.
 
@@ -471,6 +582,8 @@ Nutzungen
 1. zehn Jahre seit dem Beginn der Zinszahlungspflicht oder bei späteren Anpassungen drei Jahre seit der letzten Zinsanpassung vergangen sind und
 
 2. der ortsübliche Zins sich seit der letzten Anpassung um mehr als zehn vom Hundert verändert hat.
+
+Das Anpassungsverlangen ist gegenüber dem anderen Teil in Textform geltend zu machen und zu begründen. Der angepaßte Zins wird von dem Beginn des dritten Kalendermonats an geschuldet, der auf den Zugang des Anpassungsverlangens folgt.
 
 (5) Nach Beendigung des Mietverhältnisses kann der Nutzer vom Grundstückseigentümer den Ankauf oder, wenn selbständiges Gebäudeeigentum nicht begründet worden ist, Wertersatz für das Gebäude oder die bauliche Anlage verlangen. Der Grundstückseigentümer kann den Anspruch dadurch abwenden, daß er dem Nutzer die Verlängerung des Mietvertrages für die restliche Standdauer des Gebäudes oder der baulichen Anlage anbietet; § 27 Abs. 4 des Erbbaurechtsgesetzes ist entsprechend anzuwenden. Ist das Gebäude oder die bauliche Anlage nicht mehr nutzbar, bestimmen sich die Ansprüche des Grundstückseigentümers gegen den Nutzer nach § 82.
 
@@ -506,6 +619,8 @@ Soweit selbständiges Gebäudeeigentum nicht besteht, können die Inhaber solche
 
 2. das vom Nutzer errichtete oder erworbene Gebäude oder dessen bauliche Anlage und die hierfür in Anspruch genommene Fläche nach den vertraglichen Regelungen nicht zum Haftungsverband gehören sollten oder deren Nichtzugehörigkeit zum Haftungsverband für den Inhaber des dinglichen Rechts bei dessen Begründung oder Erwerb erkennbar war.
 
+Ist ein Darlehen für den Betrieb des Grundstückseigentümers gewährt worden, ist zu vermuten, daß ein vom Nutzer errichtetes oder erworbenes Eigenheim und die ihm zuzuordnende Fläche nicht als Sicherheit für das Darlehen dienen sollten.
+
 (2) Der Nutzer ist berechtigt, das dingliche Recht nach Absatz 1 Satz 1 durch eine dem Umfang des Rechts entsprechende Befriedigung des Gläubigers zum nächstmöglichen Kündigungstermin abzulösen.
 
 ### § 37 — Anspruch auf Befreiung von dinglicher Haftung
@@ -526,8 +641,7 @@ Der Nutzer kann vom Grundstückseigentümer Befreiung von einer dinglichen Haftu
 
 ## Unterabschnitt 4: Besondere Gestaltungen
 
-### § 39 — Mehrere Erbbaurechte auf einem Grundstück, Gesamterbbaurechte,
-Nachbarerbbaurechte
+### § 39 — Mehrere Erbbaurechte auf einem Grundstück, Gesamterbbaurechte, Nachbarerbbaurechte
 
 (1) An einem Grundstück können mehrere Erbbaurechte bestellt werden, wenn jedes von ihnen nach seinem Inhalt nur an einer jeweils anderen Grundstücksteilfläche ausgeübt werden kann. In den Erbbaurechtsverträgen muß jeweils in einem Lageplan bestimmt sein, auf welche Teilfläche des Grundstücks sich die Nutzungsbefugnis des Erbbauberechtigten erstreckt. Der Lageplan hat den in § 8 Abs. 2 Satz 1 bis 3 des Bodensonderungsgesetzes genannten Anforderungen für eine nach jenem Gesetz aufzustellende Grundstückskarte zu entsprechen. Der Vertrag muß die Verpflichtung für die jeweiligen Erbbauberechtigten und Grundstückseigentümer enthalten, die Teilfläche nach Vermessung vom belasteten Grundstück abzuschreiben und der Eintragung als selbständiges Grundstück in das Grundbuch zuzustimmen. Mehrere nach Satz 1 bestellte Erbbaurechte haben untereinander Gleichrang, auch wenn sie zu unterschiedlichen Zeiten in das Grundbuch eingetragen werden. Der gleiche Rang ist im Grundbuch zu vermerken; einer Zustimmung der Inhaber der anderen Erbbaurechte wie der Inhaber dinglicher Rechte an diesen bedarf es nicht. Wird eines dieser Erbbaurechte zwangsweise versteigert, so sind die anderen im Gleichrang an erster Rangstelle bestellten Erbbaurechte wie Rechte an einem anderen Grundstück zu behandeln.
 
@@ -541,6 +655,8 @@ Nachbarerbbaurechte
 
 3. die Erbbaurechtsverträge keinen Anspruch auf den Erwerb des Erbbaurechts (Heimfall) enthalten oder das Heimfallrecht nur dann ausgeübt werden kann, wenn das Grundstückseigentum und die sich auf das Gebäude beziehenden Erbbaurechte in einer Hand bleiben.
 
+Über das Erbbaurecht kann nur zusammen mit dem Eigentum am herrschenden Grundstück verfügt werden. Das Erbbaurecht ist im Grundbuch als Nachbarerbbaurecht zu bezeichnen, im Grundbuch des belasteten Grundstücks als Belastung und im Grundbuch des herrschenden Grundstücks als Bestandteil einzutragen.
+
 ### § 40 — Wohnungserbbaurecht
 
 (1) Der Anspruch ist auf die Erbbaurechtsbestellung und Begründung von Erbbaurechten nach § 30 des Wohnungseigentumsgesetzes zu richten, wenn
@@ -548,6 +664,8 @@ Nachbarerbbaurechte
 1. natürliche Personen Gebäude (Mehrfamilien- und zusammenhängende Siedlungshäuser) als Miteigentümer erworben oder gemeinsam errichtet haben und abgeschlossene Teile eines Gebäudes unter Ausschluß der anderen nutzen,
 
 2. staatliche Stellen, Gemeinden oder Genossenschaften Gebäude gemeinsam errichtet haben und abgeschlossene Teile des Gebäudes unter Ausschluß der anderen nutzen.
+
+Ein Wohnungserbbaurecht ist auch dann zu bestellen, wenn die Genehmigung zu einer Teilung durch Abschreibung der mit den Erbbaurechten belasteten Grundstücke nach § 120 Abs. 1 versagt wird.
 
 (2) Jeder Nutzer kann von den anderen Nutzern und von dem Grundstückseigentümer den Abschluß der für die Begründung eines Erbbaurechts und die Bestellung von Wohnungserbbaurechten erforderlichen Verträge auch dann verlangen, wenn eine Teilung des Grundstücks wegen gemeinschaftlicher Erschließungsanlagen oder gemeinschaftlich genutzter Anbauten unzweckmäßig ist. Eine Realteilung ist in der Regel unzweckmäßig, wenn zur Sicherung der Nutzung der Gebäude mehrere Dienstbarkeiten auf verschiedenen Grundstücken zu bestellen sind und Verträge über die Unterhaltung gemeinschaftlicher Anlagen und Anbauten zu schließen sind, die auch für Rechtsnachfolger verbindlich sein müssen.
 
@@ -583,6 +701,8 @@ Ein Erbbaurechtsvertrag nach diesem Kapitel kann mit dem Inhalt abgeschlossen we
 
 5. die Vereinbarung über die Sicherung künftig fällig werdender Erbbauzinsen (§ 52)
 
+als Inhalt des Erbbaurechts bestimmt werden.
+
 ## Unterabschnitt 6: Bestimmungen zum Vertragsinhalt
 
 ### § 43 — Regelmäßiger Zins
@@ -591,11 +711,17 @@ Ein Erbbaurechtsvertrag nach diesem Kapitel kann mit dem Inhalt abgeschlossen we
 
 (2) Als Zinssatz ist in Ansatz zu bringen
 
-1. für Eigenheimea)zwei vom Hundert jährlich des Bodenwerts, b)vier vom Hundert jährlich des Bodenwerts, soweit die Größe des belasteten Grundstücks die gesetzliche Regelgröße von 500 Quadratmetern übersteigt und die darüber hinausgehende Fläche abtrennbar und selbständig baulich nutzbar ist oder soweit die Größe des belasteten Grundstücks 1.000 Quadratmeter übersteigt und die darüber hinausgehende Fläche abtrennbar und angemessen wirtschaftlich nutzbar ist, zwei vom Hundert jährlich des Bodenwerts, vier vom Hundert jährlich des Bodenwerts, soweit die Größe des belasteten Grundstücks die gesetzliche Regelgröße von 500 Quadratmetern übersteigt und die darüber hinausgehende Fläche abtrennbar und selbständig baulich nutzbar ist oder soweit die Größe des belasteten Grundstücks 1.000 Quadratmeter übersteigt und die darüber hinausgehende Fläche abtrennbar und angemessen wirtschaftlich nutzbar ist,
+1. für Eigenheime
+
+a) zwei vom Hundert jährlich des Bodenwerts,
+
+b) vier vom Hundert jährlich des Bodenwerts, soweit die Größe des belasteten Grundstücks die gesetzliche Regelgröße von 500 Quadratmetern übersteigt und die darüber hinausgehende Fläche abtrennbar und selbständig baulich nutzbar ist oder soweit die Größe des belasteten Grundstücks 1.000 Quadratmeter übersteigt und die darüber hinausgehende Fläche abtrennbar und angemessen wirtschaftlich nutzbar ist,
 
 2. für im staatlichen oder genossenschaftlichen Wohnungsbau errichtete Gebäude zwei vom Hundert jährlich des Bodenwerts,
 
 3. für öffentlichen Zwecken dienende oder land-, forstwirtschaftlich oder gewerblich genutzte Gebäude dreieinhalb vom Hundert jährlich des Bodenwerts.
+
+In den Fällen des Satzes 1 Nr. 3 kann jeder Beteiligte verlangen, daß ein anderer Zinssatz der Erbbauzinsberechnung zugrunde gelegt wird, wenn der für diese Nutzung übliche Zinssatz mehr oder weniger als sieben vom Hundert jährlich beträgt.
 
 ### § 44 — Fälligkeit des Anspruchs auf den Erbbauzins
 
@@ -606,6 +732,8 @@ Ein Erbbaurechtsvertrag nach diesem Kapitel kann mit dem Inhalt abgeschlossen we
 1. der Ladung des Nutzers zum Termin im notariellen Vermittlungsverfahren auf Abschluß eines Erbbaurechtsvertrages, wenn der Grundstückseigentümer den Antrag gestellt hat oder sich auf eine Verhandlung über den Inhalt des Erbbaurechts einläßt, oder
 
 2. einem § 32 entsprechenden Verlangen des Grundstückseigentümers zur Bestellung eines Erbbaurechts oder der Annahme eines entsprechenden Angebots des Nutzers.
+
+Der Nutzer hat auch dann ein Entgelt zu zahlen, wenn das Angebot von dem Inhalt des abzuschließenden Vertrages verhältnismäßig geringfügig abweicht. Bis zur Eintragung des Erbbaurechts in das Grundbuch hat der Nutzer an den Grundstückseigentümer ein Nutzungsentgelt in Höhe des Erbbauzinses zu zahlen.
 
 ### § 45 — Verzinsung bei Überlassungsverträgen
 
@@ -625,15 +753,23 @@ Ein Erbbaurechtsvertrag nach diesem Kapitel kann mit dem Inhalt abgeschlossen we
 
 3. den Preisen für die allgemeine Lebenshaltung in allen übrigen Fällen
 
+vorzunehmen. Weitere Anpassungen des Erbbauzinses können frühestens nach Ablauf von drei Jahren seit der jeweils letzten Anpassung des Erbbauzinses geltend gemacht werden.
+
 (2) Die Anpassung nach Absatz 1 Satz 3 und 4 ist auf den Betrag zu begrenzen, der sich aus der Entwicklung der Grundstückspreise ergibt. Die Begrenzung ist auf der Grundlage der Bodenrichtwerte nach § 196 des Baugesetzbuchs, soweit diese vorliegen, andernfalls in folgender Reihenfolge nach der allgemeinen Entwicklung der Grundstückspreise in dem Land, in dem das Grundstück ganz oder zum größten Teil belegen ist, dem in § 1 bezeichneten Gebiet oder im gesamten Bundesgebiet zu bestimmen. Abweichende Vereinbarungen und Zinsanpassungen sind gegenüber den Inhabern dinglicher Rechte am Erbbaurecht, die einen Anspruch auf Zahlung oder Befriedigung gewähren, unwirksam, es sei denn, daß der Erbbauzins nur als schuldrechtliche Verpflichtung zwischen dem Grundstückseigentümer und dem Nutzer vereinbart wird.
 
 ### § 47 — Zinsanpassung an Nutzungsänderungen
 
 (1) Nutzungsänderungen, zu denen der Erbbauberechtigte nach § 54 Abs. 2 und 3 berechtigt ist, rechtfertigen keine Anpassung des Erbbauzinses. Für Nutzungsänderungen nach § 54 Abs. 1 und 4 kann die Aufnahme der folgenden Zinsanpassungen im Erbbaurechtsvertrag verlangt werden:
 
-1. Der Zinssatz ist heraufzusetzen,a)von zwei auf sieben vom Hundert jährlich des Bodenwerts, wenn ein zu Wohnzwecken errichtetes Gebäude zu gewerblichen, land-, forstwirtschaftlichen oder zu öffentlichen Zwecken genutzt wird, b)von dreieinhalb auf sieben vom Hundert jährlich des Bodenwerts, wenn land- oder forstwirtschaftlich genutzte Gebäude gewerblich genutzt werden oder wenn ein anderer Wechsel in der bisherigen Art der Nutzung erfolgt; von zwei auf sieben vom Hundert jährlich des Bodenwerts, wenn ein zu Wohnzwecken errichtetes Gebäude zu gewerblichen, land-, forstwirtschaftlichen oder zu öffentlichen Zwecken genutzt wird, von dreieinhalb auf sieben vom Hundert jährlich des Bodenwerts, wenn land- oder forstwirtschaftlich genutzte Gebäude gewerblich genutzt werden oder wenn ein anderer Wechsel in der bisherigen Art der Nutzung erfolgt;
+1. Der Zinssatz ist heraufzusetzen,
+
+a) von zwei auf sieben vom Hundert jährlich des Bodenwerts, wenn ein zu Wohnzwecken errichtetes Gebäude zu gewerblichen, land-, forstwirtschaftlichen oder zu öffentlichen Zwecken genutzt wird,
+
+b) von dreieinhalb auf sieben vom Hundert jährlich des Bodenwerts, wenn land- oder forstwirtschaftlich genutzte Gebäude gewerblich genutzt werden oder wenn ein anderer Wechsel in der bisherigen Art der Nutzung erfolgt;
 
 2. der Zinssatz ist von dreieinhalb auf zwei vom Hundert jährlich des Bodenwerts herabzusetzen, wenn eine am 2. Oktober 1990 ausgeübte gewerbliche Nutzung nicht mehr ausgeübt werden kann und das Gebäude zu Wohnzwecken genutzt wird.
+
+In den Fällen des Satzes 2 Nr. 1 kann jeder Beteiligte verlangen, daß ein anderer Zinssatz zugrunde gelegt wird, wenn der für diese Nutzung übliche Zins mehr oder weniger als sieben vom Hundert jährlich beträgt. Wird in den Fällen des Satzes 2 Nr. 2 das Gebäude nunmehr zu land- oder forstwirtschaftlichen Zwecken genutzt, kann der Nutzer eine Anpassung des regelmäßigen Zinses verlangen, wenn der für diese Nutzung übliche Zins weniger als sieben vom Hundert jährlich beträgt.
 
 (2) Der Grundstückseigentümer kann vom Erbbauberechtigten verlangen, daß sich dieser ihm gegenüber verpflichtet, in einem Vertrag über die Veräußerung des Erbbaurechts die in den Absätzen 1 und 2 bestimmten Pflichten zur Zinsanpassung seinem Rechtsnachfolger aufzuerlegen.
 
@@ -673,6 +809,8 @@ Jeder Beteiligte kann verlangen, daß sich der andere Teil zu einer Zinsanpassun
 
 3. drei Viertel in den darauf folgenden drei Jahren
 
+des sich aus den vorstehenden Bestimmungen ergebenden Erbbauzinses. Die Eingangsphase beginnt mit dem Eintritt der Zahlungspflicht nach § 44, spätestens am 1. Januar 1995.
+
 (2) Ist ein Erbbaurecht für ein Eigenheim (§ 5 Abs. 2) zu bestellen und beträgt der zu verzinsende Bodenwert mehr als 250.000 Deutsche Mark, so verlängert sich der für die Stufen der Zinsanhebung in Absatz 1 Satz 2 genannte Zeitraum von jeweils drei auf vier Jahre. Der vom Nutzer zu zahlende Erbbauzins beträgt in diesem Falle mindestens
 
 1. 104 Deutsche Mark monatlich in den ersten drei Jahren,
@@ -697,7 +835,11 @@ Jeder Beteiligte kann verlangen, daß sich der andere Teil zu einer Zinsanpassun
 
 (2) Die regelmäßige Dauer des Erbbaurechts beträgt vom Vertragsschluß an
 
-1. 90 Jahrea)für Ein- und Zweifamilienhäuser oder b)für die sozialen Zwecken dienenden Gebäude (insbesondere Schulen, Krankenhäuser, Kindergärten), für Ein- und Zweifamilienhäuser oder für die sozialen Zwecken dienenden Gebäude (insbesondere Schulen, Krankenhäuser, Kindergärten),
+1. 90 Jahre
+
+a) für Ein- und Zweifamilienhäuser oder
+
+b) für die sozialen Zwecken dienenden Gebäude (insbesondere Schulen, Krankenhäuser, Kindergärten),
 
 2. 80 Jahre für die im staatlichen oder genossenschaftlichen Wohnungsbau errichteten Gebäude sowie für Büro- und andere Dienstgebäude,
 
@@ -801,7 +943,15 @@ Der Grundstückseigentümer kann verlangen, daß der Erbbauberechtigte vom Tage 
 
 1. Vorkaufsrechte, die aufgrund gesetzlicher Bestimmungen oder aufgrund Überlassungsvertrags eingetragen worden sind, und
 
-2. die in § 62 Abs. 1 bezeichneten Rechte, wenna)das Grundstück bereits vor der Bestellung des Nutzungsrechts oder der Bebauung des Grundstücks belastet war, b)die Belastung vor Ablauf des 2. Oktober 1990 auf Veranlassung staatlicher Stellen erfolgt ist, c)der Grundstückseigentümer aufgrund gesetzlicher Bestimmungen zur Belastung seines Grundstücks mit einem solchen Recht verpflichtet gewesen ist oder d)der Nutzer der Belastung zugestimmt hat. das Grundstück bereits vor der Bestellung des Nutzungsrechts oder der Bebauung des Grundstücks belastet war, die Belastung vor Ablauf des 2. Oktober 1990 auf Veranlassung staatlicher Stellen erfolgt ist, der Grundstückseigentümer aufgrund gesetzlicher Bestimmungen zur Belastung seines Grundstücks mit einem solchen Recht verpflichtet gewesen ist oder der Nutzer der Belastung zugestimmt hat.
+2. die in § 62 Abs. 1 bezeichneten Rechte, wenn
+
+a) das Grundstück bereits vor der Bestellung des Nutzungsrechts oder der Bebauung des Grundstücks belastet war,
+
+b) die Belastung vor Ablauf des 2. Oktober 1990 auf Veranlassung staatlicher Stellen erfolgt ist,
+
+c) der Grundstückseigentümer aufgrund gesetzlicher Bestimmungen zur Belastung seines Grundstücks mit einem solchen Recht verpflichtet gewesen ist oder
+
+d) der Nutzer der Belastung zugestimmt hat.
 
 (2) Übernimmt der Nutzer nach § 63 Abs. 3 eine dingliche Haftung für eine vom Grundstückseigentümer eingegangene Verpflichtung, so kann er von diesem Befreiung verlangen. Ist die gesicherte Forderung noch nicht fällig, so kann der Nutzer vom Grundstückseigentümer statt der Befreiung Sicherheit fordern.
 
@@ -889,6 +1039,8 @@ Der Grundstückseigentümer kann verlangen, daß der Erbbauberechtigte vom Tage 
 
 3. der Nutzer das erworbene land-, forstwirtschaftlich oder gewerblich genutzte oder öffentlichen Zwecken dienende Grundstück an einen Dritten veräußert.
 
+Dies gilt nicht, wenn das Grundstück als Teil eines Unternehmens veräußert wird und der Erwerber das Geschäft des Veräußerers fortführt.
+
 (2) Für Nutzungsänderungen oder Veräußerungen nach Absatz 1 in den folgenden drei Jahren kann der Grundstückseigentümer vom Nutzer die Begründung einer Verpflichtung in Höhe der Hälfte des in Absatz 1 bestimmten Differenzbetrags verlangen.
 
 (3) Maßgebender Zeitpunkt für die in den Absätzen 1 und 2 bezeichneten Fristen ist der jeweilige Zeitpunkt des Abschlusses des die Verpflichtung zum Erwerb und zur Veräußerung begründenden schuldrechtlichen Geschäfts.
@@ -907,6 +1059,8 @@ Der Grundstückseigentümer kann verlangen, daß der Erbbauberechtigte vom Tage 
 
 3. ab 200 Deutsche Mark drei vom Hundert
 
+nicht überschreiten.
+
 (3) Ansprüche nach Absatz 1 verjähren in einem Jahr nach der Vermessung.
 
 ### § 73 — Preisbemessung im Wohnungsbau
@@ -917,11 +1071,15 @@ Der Grundstückseigentümer kann verlangen, daß der Erbbauberechtigte vom Tage 
 
 2. das Grundstück innerhalb von zehn Jahren nach dem Vertragsschluß weiterveräußert wird (Absatz 3).
 
+Der Nutzer kann die Vereinbarung von Nachzahlungspflichten verweigern und verlangen, daß im Grundstückskaufvertrag der Kaufpreis nach dem sich aus § 19 Abs. 2 ergebenden Bodenwert bestimmt wird.
+
 (2) Eine Nutzungsänderung nach Absatz 1 Satz 2 Nr. 1 tritt ein, wenn das Gebäude nicht mehr zu Wohnzwecken genutzt oder abgebrochen wird. Satz 1 ist nicht anzuwenden, wenn nur einzelne Räume des Gebäudes zu anderen Zwecken, aber mehr als 50 vom Hundert der gesamten Nutzfläche zu Wohnzwecken genutzt werden. Die Höhe des Nachzahlungsanspruchs bestimmt sich nach
 
 1. der Differenz zwischen dem gezahlten und dem regelmäßigen Kaufpreis auf der Basis des Werts eines unbebauten Grundstücks nach § 19 Abs. 2, wenn die Veränderung innerhalb von zehn Jahren nach Vertragsschluß eintritt,
 
 2. der Hälfte dieses Betrags in den folgenden zehn Jahren.
+
+Der Bodenwert ist auf den Zeitpunkt festzustellen, in dem der Nachzahlungsanspruch entstanden ist.
 
 (3) Veräußerungen nach Absatz 1 Satz 2 Nr. 2 sind auch die Begründung und Veräußerung von Wohnungseigentum oder Wohnungserbbaurechten sowie ähnliche Rechtsgeschäfte, durch die einem Dritten eigentümerähnliche Rechte übertragen werden. Die Nachzahlungspflicht bemißt sich nach dem bei der Veräußerung erzielten Mehrerlös für den Bodenanteil. Der Mehrerlös ist die Differenz zwischen dem auf den Boden entfallenden Teil des bei der Weiterveräußerung erzielten Kaufpreises und dem bei der Veräußerung zwischen dem Grundstückseigentümer und dem Nutzer vereinbarten Kaufpreis. Der Nutzer ist verpflichtet, in dem Vertrag mit dem Dritten den auf Grund und Boden entfallenden Teil des Kaufpreises gesondert auszuweisen und die Weiterveräußerung dem früheren Grundstückseigentümer anzuzeigen. Die Höhe des Nachzahlungsanspruchs bestimmt sich nach
 
@@ -961,8 +1119,7 @@ Der Verkäufer haftet nicht für Sachmängel des Grundstücks.
 
 Die Kosten des Vertrages und seiner Durchführung sind zwischen den Vertragsparteien zu teilen.
 
-### § 78 — Rechtsfolgen des Erwerbs des Grundstückseigentums
-durch den Nutzer
+### § 78 — Rechtsfolgen des Erwerbs des Grundstückseigentums durch den Nutzer
 
 (1) Vereinigen sich Grundstücks- und Gebäudeeigentum in einer Person, so ist eine Veräußerung oder Belastung allein des Gebäudes oder des Grundstücks ohne das Gebäude nicht mehr zulässig. Die Befugnis zur Veräußerung im Wege der Zwangsversteigerung oder zu deren Abwendung bleibt unberührt. Der Eigentümer ist verpflichtet, das Eigentum am Gebäude nach § 875 des Bürgerlichen Gesetzbuchs aufzugeben, sobald dieses unbelastet ist oder sich die dinglichen Rechte am Gebäude mit dem Eigentum am Gebäude in seiner Person vereinigt haben. Der Eigentümer des Gebäudes und der Inhaber einer Grundschuld sind verpflichtet, das Recht aufzugeben, wenn die Forderung, zu deren Sicherung die Grundschuld bestellt worden ist, nicht entstanden oder erloschen ist. Das Grundbuchamt hat den Eigentümer zur Erfüllung der in den Sätzen 3 und 4 bestimmten Pflichten anzuhalten. Die Vorschriften über den Grundbuchberichtigungszwang im Fünften Abschnitt der Grundbuchordnung finden entsprechende Anwendung.
 
@@ -973,6 +1130,8 @@ durch den Nutzer
 1. die in § 73 Abs. 1 bezeichneten Voraussetzungen vorliegen und
 
 2. er sich gegenüber dem Eigentümer wie in § 73 Abs. 1 Satz 2 verpflichtet.
+
+Der frühere Grundstückseigentümer erwirbt mit dem Entstehen einer Nachzahlungsverpflichtung des Eigentümers aus § 73 Abs. 1 ein vorrangiges Pfandrecht an den Ansprüchen des Eigentümers gegen den Erwerber aus einer Nutzungsänderung.
 
 ## Unterabschnitt 5: Leistungsstörungen
 
@@ -998,8 +1157,9 @@ Dem Grundstückseigentümer stehen nach fruchtlosem Ablauf einer zur Leistung ge
 
 2. das Gebäude oder die bauliche Anlage nach Maßgabe des nachfolgenden Unterabschnitts ankaufen.
 
-## Unterabschnitt 6: Besondere Bestimmungen für den Hinzuerwerb des Gebäudes
-durch den Grundstückseigentümer
+Der Grundstückseigentümer kann über die in Satz 1 bezeichneten Ansprüche hinaus vom Nutzer Ersatz der ihm durch den Vertragsschluß entstandenen Vermögensnachteile sowie vom Ablauf der Nachfrist an ein Nutzungsentgelt in Höhe des nach dem Abschnitt 2 zu zahlenden Erbbauzinses verlangen. Die Regelungen über eine Zinsermäßigung in § 51 sind nicht anzuwenden, auch wenn nach Satz 1 Nr. 1 auf Verlangen des Grundstückseigentümers ein Erbbaurechtsvertrag geschlossen wird.
+
+## Unterabschnitt 6: Besondere Bestimmungen für den Hinzuerwerb des Gebäudes durch den Grundstückseigentümer
 
 ### § 81 — Voraussetzungen, Kaufgegenstand, Preisbestimmung
 
@@ -1011,7 +1171,13 @@ durch den Grundstückseigentümer
 
 3. der Anspruch des Nutzers auf Bestellung eines Erbbaurechts oder auf Ankauf des Grundstücks nach § 31 wegen geringer Restnutzungsdauer des Gebäudes oder der baulichen Anlage ausgeschlossen ist und der Grundstückseigentümer für Wohn- oder betriebliche Zwecke auf eine eigene Nutzung des Grundstücks angewiesen ist oder
 
-4. der Grundstückseigentümer Inhaber eines Unternehmens ist unda)das Gebäude oder die bauliche Anlage auf dem Betriebsgrundstück steht und die betriebliche Nutzung des Grundstücks erheblich beeinträchtigt oder b)das Gebäude, die bauliche Anlage oder die Funktionsfläche für betriebliche Erweiterungen in Anspruch genommen werden soll und der Grundstückseigentümer die in § 3 Abs. 1 Nr. 1 des Investitionsvorranggesetzes bezeichneten Zwecke verfolgt oder der Nutzer keine Gewähr für eine Fortsetzung der betrieblichen Nutzung des Wirtschaftsgebäudes bietet. das Gebäude oder die bauliche Anlage auf dem Betriebsgrundstück steht und die betriebliche Nutzung des Grundstücks erheblich beeinträchtigt oder das Gebäude, die bauliche Anlage oder die Funktionsfläche für betriebliche Erweiterungen in Anspruch genommen werden soll und der Grundstückseigentümer die in § 3 Abs. 1 Nr. 1 des Investitionsvorranggesetzes bezeichneten Zwecke verfolgt oder der Nutzer keine Gewähr für eine Fortsetzung der betrieblichen Nutzung des Wirtschaftsgebäudes bietet.
+4. der Grundstückseigentümer Inhaber eines Unternehmens ist und
+
+a) das Gebäude oder die bauliche Anlage auf dem Betriebsgrundstück steht und die betriebliche Nutzung des Grundstücks erheblich beeinträchtigt oder
+
+b) das Gebäude, die bauliche Anlage oder die Funktionsfläche für betriebliche Erweiterungen in Anspruch genommen werden soll und der Grundstückseigentümer die in § 3 Abs. 1 Nr. 1 des Investitionsvorranggesetzes bezeichneten Zwecke verfolgt oder der Nutzer keine Gewähr für eine Fortsetzung der betrieblichen Nutzung des Wirtschaftsgebäudes bietet.
+
+Satz 1 Nr. 4 Buchstabe b ist nicht anzuwenden, wenn den betrieblichen Belangen des Nutzers eine höhere Bedeutung zukommt als den investiven Interessen des Grundstückseigentümers.
 
 (2) Der vom Grundstückseigentümer zu zahlende Kaufpreis ist nach dem Wert des Gebäudes oder der baulichen Anlage zu dem Zeitpunkt zu bemessen, in dem ein Beteiligter ein Angebot zum Ankauf macht. In den Fällen des Absatzes 1 Nr. 1 und 4 hat der Grundstückseigentümer auch den durch Nutzungsrecht oder bauliche Investition begründeten Bodenwertanteil abzulösen. Der Bodenwertanteil des Nutzers wird dadurch bestimmt, daß vom Verkehrswert der Betrag abgezogen wird, den der Nutzer im Falle des Hinzuerwerbs des Grundstücks zu zahlen hätte. In den Fällen des Absatzes 1 Nr. 3 kann der Nutzer eine Entschädigung verlangen, soweit ihm dadurch ein Vermögensnachteil entsteht, daß ein Mietvertrag mit einer nach der Restnutzungsdauer des Gebäudes bemessenen Laufzeit (§ 31 Abs. 2) nicht abgeschlossen wird.
 
@@ -1028,6 +1194,8 @@ durch den Grundstückseigentümer
 1. Ersatz seiner Aufwendungen für die Beseitigung der vorhandenen Bausubstanz oder
 
 2. den Erwerb der Fläche, auf der das Gebäude oder die bauliche Anlage errichtet wurde,
+
+verlangen.
 
 (2) Ist die Nutzung des vom Nutzer errichteten oder erworbenen Gebäudes oder der baulichen Anlage aus anderen als den in Absatz 1 genannten Gründen, insbesondere infolge der durch den Beitritt nach dem Einigungsvertrag eingetretenen Veränderungen, aufgegeben worden und der alsbaldige Abbruch des Gebäudes oder der baulichen Anlage zur ordnungsgemäßen Bewirtschaftung des Grundstücks erforderlich, kann der Grundstückseigentümer vom Nutzer
 
@@ -1058,6 +1226,8 @@ durch den Grundstückseigentümer
 1. den Abschluß eines Erbbaurechtsvertrages nach Abschnitt 2 oder, wenn ein Nutzungsrecht nicht bestellt wurde und die Restnutzungsdauer des Gebäudes weniger als 25 Jahre beträgt, den Abschluß eines Mietvertrages nach § 31 oder
 
 2. den Abschluß eines Grundstückskaufvertrages nach Abschnitt 3
+
+verlangen. Dem Nutzer stehen weiter die in § 80 Satz 2 bezeichneten Ansprüche zu.
 
 ## Unterabschnitt 1: Feststellung von Nutzungs- und Grundstücksgrenzen
 
@@ -1117,6 +1287,14 @@ Die Neuregelung der Grundstücksgrenzen in Verfahren zur Flurbereinigung nach de
 
 5. die Fläche, auf die sich die Nutzungsbefugnis des Erbbauberechtigten erstrecken soll,
 
+enthalten. Wird der Ankauf des Grundstücks oder des Gebäudes begehrt, soll der Antrag auch Angaben über
+
+1. das Grundstück oder die davon abzutrennende Teilfläche oder das Gebäude und
+
+2. den Kaufpreis
+
+enthalten. Satz 2 ist entsprechend anzuwenden, wenn der Antragsteller nach § 81 Abs. 1 Satz 1 die Ablösung der aus der baulichen Investition des Nutzers begründeten Rechte begehrt.
+
 (3) Der Antragsteller soll außerdem erklären, ob
 
 1. ein Anspruch auf Rückübertragung des Grundstücks nach den Vorschriften des Vermögensgesetzes angemeldet,
@@ -1127,12 +1305,13 @@ Die Neuregelung der Grundstücksgrenzen in Verfahren zur Flurbereinigung nach de
 
 4. die Zusammenführung von Grundstücks- und Gebäudeeigentum nach § 64 des Landwirtschaftsanpassungsgesetzes beantragt
 
+worden ist. Der Antrag soll weiter Angaben darüber enthalten, wie das Grundstück, das Gebäude oder die bauliche Anlage am Ablauf des 2. Oktober 1990 genutzt wurde und zum Zeitpunkt der Antragstellung genutzt wird.
+
 (4) Beantragt der Nutzer die Durchführung eines Vermittlungsverfahrens, so soll er in dem Antrag auch erklären, wie das Grundstück in den in § 8 genannten Zeitpunkten genutzt worden ist.
 
 (5) Fehlt es an den in Absatz 1 bezeichneten Erklärungen, hat der Notar dem Antragsteller eine angemessene Frist zur Ergänzung des Antrags zu bestimmen. Verstreicht die Frist fruchtlos, so weist der Notar den Antrag auf Kosten des Antragstellers als unzulässig zurück. Der Antragsteller kann ein neues Verfahren beantragen, wenn er seinen Antrag vervollständigt hat.
 
-### § 91 — Akteneinsicht und Anforderung von Abschriften durch
-den Notar
+### § 91 — Akteneinsicht und Anforderung von Abschriften durch den Notar
 
 Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude bei allen Gerichten und Behörden einzusehen und Abschriften hieraus anzufordern. Er hat beim Amt zur Regelung offener Vermögensfragen und beim Bundesamt für zentrale Dienste und offene Vermögensfragen, oder, falls das Grundstück zu einem Unternehmen gehört, auch beim Landesamt zur Regelung offener Vermögensfragen, in deren Bezirk das Grundstück belegen ist, nachzufragen, ob ein Anspruch auf Rückübertragung des Grundstücks oder des Gebäudes angemeldet oder ein Antrag auf Aufhebung des Nutzungsrechts gestellt worden ist. Für Auskünfte und Abschriften werden keine Gebühren erhoben.
 
@@ -1145,6 +1324,8 @@ Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude be
 1. die für die erstrangige Bestellung des Erbbaurechts erforderlichen Zustimmungen zu einem Rangrücktritt nicht in der in § 29 der Grundbuchordnung vorgesehenen Form vorgelegt worden sind oder dies einer der in § 90 Abs. 1 bezeichneten Beteiligten beantragt,
 
 2. von dem Nutzer oder dem Grundstückseigentümer Ansprüche nach § 33 oder § 63 geltend gemacht werden.
+
+Einer Ladung der Inhaber dinglicher Rechte bedarf es nicht, wenn das Verfahren aus den in den §§ 94 und 95 genannten Gründen auszusetzen oder einzustellen ist.
 
 (3) Sind für das Grundstück oder das vom Nutzer errichtete oder erworbene Gebäude Rückübertragungsansprüche nach dem Vermögensgesetz angemeldet worden, hat der Notar auch den Anmelder von dem Termin zu unterrichten.
 
@@ -1164,9 +1345,17 @@ Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude be
 
 (4) Mit den Inhabern dinglicher Rechte ist zu erörtern
 
-1. im Falle der Bestellung von Erbbaurechten,a)welche Hindernisse einem Rangrücktritt entgegenstehen, b)ob und welche anderweitige Sicherheit für eine vom Nutzer nach § 36 Abs. 1 Satz 1 zu übernehmende Sicherheit in Betracht kommt, welche Hindernisse einem Rangrücktritt entgegenstehen, ob und welche anderweitige Sicherheit für eine vom Nutzer nach § 36 Abs. 1 Satz 1 zu übernehmende Sicherheit in Betracht kommt,
+1. im Falle der Bestellung von Erbbaurechten,
 
-2. im Falle des Ankaufs des Grundstücks,a)welche Hindernisse einer lastenfreien Abschreibung entgegenstehen, b)ob und welche andere Sicherheit für eine vom Nutzer nach § 63 übernommene Sicherheit gestellt werden kann. welche Hindernisse einer lastenfreien Abschreibung entgegenstehen, ob und welche andere Sicherheit für eine vom Nutzer nach § 63 übernommene Sicherheit gestellt werden kann.
+a) welche Hindernisse einem Rangrücktritt entgegenstehen,
+
+b) ob und welche anderweitige Sicherheit für eine vom Nutzer nach § 36 Abs. 1 Satz 1 zu übernehmende Sicherheit in Betracht kommt,
+
+2. im Falle des Ankaufs des Grundstücks,
+
+a) welche Hindernisse einer lastenfreien Abschreibung entgegenstehen,
+
+b) ob und welche andere Sicherheit für eine vom Nutzer nach § 63 übernommene Sicherheit gestellt werden kann.
 
 ### § 94 — Aussetzung des Verfahrens
 
@@ -1176,6 +1365,8 @@ Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude be
 
 2. ein Antrag auf Aufhebung des Nutzungsrechts nach § 16 Abs. 3 des Vermögensgesetzes gestellt worden ist
 
+und noch keine bestandskräftige Entscheidung des Amtes zur Regelung offener Vermögensfragen vorliegt.
+
 (2) Der Notar soll die Vermittlung aussetzen, wenn
 
 1. ein Antrag auf Feststellung der Eigentums- oder Nutzungsrechtsgrenzen in einem Bodensonderungsverfahren gestellt und das Verfahren noch nicht abgeschlossen worden ist,
@@ -1183,6 +1374,8 @@ Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude be
 2. der Grundstückseigentümer oder der Nutzer die Anspruchsberechtigung bestreitet oder
 
 3. ein Inhaber eines dinglichen Rechts am Grundstück dem Anspruch auf Rangrücktritt für ein an erster Rangstelle einzutragendes Erbbaurecht oder einer lastenfreien Um- oder Abschreibung des Grundstücks auf den Nutzer widerspricht.
+
+In den Fällen des Satzes 1 Nr. 2 und 3 sind die Beteiligten auf den Klageweg zu verweisen, wenn in der Erörterung mit den Beteiligten keine Einigung erzielt werden kann.
 
 (3) Der Notar kann die in § 100 Abs. 1 Satz 2 Nr. 2 bestimmte Gebühr bei einer Aussetzung in Ansatz bringen. Die Gebühr ist nach Aufnahme des ausgesetzten Vermittlungsverfahrens auf die danach entstehenden Gebühren anzurechnen.
 
@@ -1214,7 +1407,7 @@ Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude be
 
 (1) Der Notar kann auf Antrag eines Beteiligten Ermittlungen durchführen. Er kann insbesondere
 
-1. Auskünfte aus der Kaufpreissammlung und über Bodenrichtwerte (§ 195 Abs. 3 und § 196 Abs. 3 des Baugesetzbuchs) einholen,
+1. Auskünfte aus der Kaufpreissammlung und über Bodenrichtwerte (§ 195 Absatz 5 und § 196 Absatz 3 des Baugesetzbuchs) einholen,
 
 2. ein Verfahren zur Bodensonderung beantragen,
 
@@ -1227,6 +1420,8 @@ Der Notar ist berechtigt, die Akten der betroffenen Grundstücke und Gebäude be
 2. das in § 36 Abs. 1 und § 63 Abs. 3 bestimmte Verhältnis des Werts der mit dem Erbbaurecht belasteten oder zu veräußernden Fläche zu dem des Gesamtgrundstücks und
 
 3. den Umfang und den Wert baulicher Maßnahmen im Sinne des § 12
+
+einholen und diese seinem Vorschlag nach § 98 zugrunde legen.
 
 (3) Eine Beweiserhebung im Vermittlungsverfahren nach Absatz 2 steht in einem anschließenden Rechtsstreit einer Beweisaufnahme vor dem Prozeßgericht gleich. § 493 der Zivilprozeßordnung ist entsprechend anzuwenden.
 
@@ -1249,6 +1444,8 @@ Kommt es nicht zu einer Einigung, so hält der Notar das Ergebnis des Verfahrens
 1. einen Gebührensatz von 2,0, wenn das Verfahren vor Ausarbeitung eines Vermittlungsvorschlags beendet wird,
 
 2. einen Gebührensatz von 0,5, wenn sich das Verfahren vor dem Erörterungstermin erledigt.
+
+Als Auslagen des Verfahrens erhebt der Notar auch die durch Ermittlungen nach § 97 Abs. 1 entstandenen Kosten.
 
 (2) Die Gebühren nach Absatz 1 bestimmen sich nach dem Geschäftswert, der sich aus den folgenden Vorschriften ergibt. Maßgebend ist das Fünfundzwanzigfache des Jahreswertes des Erbbauzinses ohne Rücksicht auf die Zinsermäßigung in der Eingangsphase oder der Kaufpreis, in jedem Fall jedoch mindestens die Hälfte des nach den §§ 19 und 20 Abs. 1 und 6 ermittelten Wertes. Endet das Verfahren ohne eine Vermittlung, bestimmt sich die Gebühr nach dem in Satz 2 genannten Mindestwert.
 
@@ -1300,6 +1497,8 @@ In der Klageschrift hat sich der Kläger auf den notariellen Vermittlungsvorschl
 
 3. einer im Vermittlungsvorschlag vorgeschlagenen Regelung, die von den Parteien nicht in den Rechtsstreit einbezogen worden ist,
 
+widerspricht.
+
 (2) Im Urteil sind die Rechte und Pflichten der Parteien festzustellen. Die rechtskräftige Feststellung ist für die Parteien in gleicher Weise verbindlich wie eine vertragsmäßige Vereinbarung.
 
 (3) Das Gericht kann auf Antrag einer Partei im Urteil einen Notar und eine andere geeignete Person im Namen der Parteien beauftragen, die zur Erfüllung notwendigen Rechtshandlungen vorzunehmen, sobald die hierfür erforderlichen Voraussetzungen vorliegen. Die Beauftragten sind für beide Parteien vertretungsberechtigt.
@@ -1342,8 +1541,7 @@ In der Klageschrift hat sich der Kläger auf den notariellen Vermittlungsvorschl
 
 Die von der Deutschen Demokratischen Republik an andere Staaten verliehenen Nutzungsrechte sind nach den Regelungen in diesem Kapitel anzupassen, soweit dem nicht völkerrechtliche Vereinbarungen entgegenstehen. Artikel 12 des Einigungsvertrages bleibt unberührt.
 
-## Abschnitt 7: Rechtsfolgen nach Wiederherstellung des öffentlichen
-Glaubens des Grundbuchs
+## Abschnitt 7: Rechtsfolgen nach Wiederherstellung des öffentlichen Glaubens des Grundbuchs
 
 ### § 111 — Gutgläubiger lastenfreier Erwerb
 
@@ -1353,7 +1551,11 @@ Glaubens des Grundbuchs
 
 2. ein Zustimmungsvorbehalt zu Verfügungen über das Grundstück in einem Verfahren zur Bodensonderung oder zur Neuordnung der Eigentumsverhältnisse nach dem Achten Abschnitt des Landwirtschaftsanpassungsgesetzes eingetragen oder dessen Eintragung beantragt worden ist oder
 
-3. dem Erwerber bekannt war, daßa)ein im Grundbuch nicht eingetragenes selbständiges Eigentum am Gebäude oder dingliches Nutzungsrecht besteht oder b)ein anderer als der Eigentümer des Grundstücks mit Billigung staatlicher Stellen ein Gebäude oder eine bauliche Anlage errichtet hatte und Ansprüche auf Erbbaurechtsbestellung oder Ankauf des Grundstücks nach diesem Kapitel bestanden. ein im Grundbuch nicht eingetragenes selbständiges Eigentum am Gebäude oder dingliches Nutzungsrecht besteht oder ein anderer als der Eigentümer des Grundstücks mit Billigung staatlicher Stellen ein Gebäude oder eine bauliche Anlage errichtet hatte und Ansprüche auf Erbbaurechtsbestellung oder Ankauf des Grundstücks nach diesem Kapitel bestanden.
+3. dem Erwerber bekannt war, daß
+
+a) ein im Grundbuch nicht eingetragenes selbständiges Eigentum am Gebäude oder dingliches Nutzungsrecht besteht oder
+
+b) ein anderer als der Eigentümer des Grundstücks mit Billigung staatlicher Stellen ein Gebäude oder eine bauliche Anlage errichtet hatte und Ansprüche auf Erbbaurechtsbestellung oder Ankauf des Grundstücks nach diesem Kapitel bestanden.
 
 (2) Mit dem Erwerb des Eigentums am Grundstück erlöschen die in diesem Kapitel begründeten Ansprüche. Der Nutzer kann vom Veräußerer Wertersatz für den Rechtsverlust verlangen. Artikel 231 § 5 Abs. 3 Satz 2 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche ist entsprechend anzuwenden.
 
@@ -1365,18 +1567,23 @@ Glaubens des Grundbuchs
 
 (2) Hat der Erbbauberechtigte nach dem 31. Dezember 1975 das Grundstück bebaut oder bauliche Maßnahmen nach § 12 Abs. 1 vorgenommen, so endet das Erbbaurecht mit dem Ablauf von
 
-1. 90 Jahren, wenna)ein Ein- oder Zweifamilienhaus errichtet wurde oder b)ein sozialen Zwecken dienendes Gebäude gebaut wurde, ein Ein- oder Zweifamilienhaus errichtet wurde oder ein sozialen Zwecken dienendes Gebäude gebaut wurde,
+1. 90 Jahren, wenn
+
+a) ein Ein- oder Zweifamilienhaus errichtet wurde oder
+
+b) ein sozialen Zwecken dienendes Gebäude gebaut wurde,
 
 2. 80 Jahren, wenn das Grundstück im staatlichen oder genossenschaftlichen Wohnungsbau bebaut wurde, oder
 
 3. 50 Jahren in allen übrigen Fällen
 
+nach dem Inkrafttreten dieses Gesetzes. Ein Heimfallanspruch kann nur aus den in § 56 genannten Gründen ausgeübt werden. Die Verlängerung der Laufzeit des Erbbaurechts ist in das Grundbuch einzutragen. Der Grundstückseigentümer ist berechtigt, eine Anpassung des Erbbauzinses bis zu der sich aus den §§ 43, 45 bis 48 und 51 ergebenden Höhe zu verlangen.
+
 (3) Vorstehende Bestimmungen finden keine Anwendung, wenn das Erbbaurecht auf einem vormals volkseigenen Grundstück bestellt worden ist und bei Ablauf des 2. Oktober 1990 noch bestand. Auf diese Erbbaurechte finden die Bestimmungen dieses Gesetzes für verliehene Nutzungsrechte entsprechende Anwendung.
 
 (4) § 5 Abs. 2 des Einführungsgesetzes zum Zivilgesetzbuch der Deutschen Demokratischen Republik ist vom Inkrafttreten dieses Gesetzes an nicht mehr anzuwenden.
 
-## Kapitel 4: Rechte aus Miteigentum nach § 459 des Zivilgesetzbuchs
-der Deutschen Demokratischen Republik
+## Kapitel 4: Rechte aus Miteigentum nach § 459 des Zivilgesetzbuchs der Deutschen Demokratischen Republik
 
 ### § 113 — Berichtigungsanspruch
 
@@ -1391,6 +1598,8 @@ der Deutschen Demokratischen Republik
 2. ein Widerspruch zugunsten des aus Absatz 1 berechtigten Miteigentümers eingetragen oder dessen Eintragung beantragt worden ist oder
 
 3. dem Erwerber bekannt war, daß das Grundbuch in Ansehung eines nach § 459 Abs. 1 Satz 2 oder Abs. 4 Satz 1 des Zivilgesetzbuchs der Deutschen Demokratischen Republik entstandenen Miteigentumsanteils unrichtig gewesen ist.
+
+Ist ein Rechtsstreit um die Eintragung des Miteigentumsanteils anhängig, so hat das Prozeßgericht auf Antrag einer Partei das Grundbuchamt über die Eröffnung und das Ende des Rechtsstreits zu unterrichten und das Grundbuchamt auf Ersuchen des Prozeßgerichts einen Vermerk über den anhängigen Berichtigungsanspruch einzutragen. Der Vermerk hat die Wirkung eines Widerspruchs.
 
 (4) § 111 Abs. 2 ist entsprechend anzuwenden.
 
@@ -1428,6 +1637,8 @@ Das Rechtsverhältnis der Miteigentümer bestimmt sich nach den Vorschriften üb
 
 2. die Nachteile für das zu belastende Grundstück die Vorteile für das herrschende Grundstück überwiegen und eine anderweitige Erschließung oder Entsorgung mit einem im Verhältnis zu den Nachteilen geringen Aufwand hergestellt werden kann.
 
+Die Kosten einer Verlegung haben die Beteiligten zu teilen.
+
 (2) Sind Erschließungs- oder Entsorgungsanlagen zu verlegen, so besteht ein Recht zur Mitbenutzung des Grundstücks im bisherigen Umfange für die Zeit, die für eine solche Verlegung erforderlich ist. Der Grundstückseigentümer hat dem Nutzer eine angemessene Frist einzuräumen. Können sich die Parteien über die Dauer, für die das Recht nach Satz 1 fortbesteht, nicht einigen, so kann die Frist durch gerichtliche Entscheidung bestimmt werden. Eine richterliche Fristbestimmung wirkt auch gegenüber den Rechtsnachfolgern der Parteien.
 
 ### § 118 — Entgelt
@@ -1452,6 +1663,8 @@ Die Vorschriften dieses Kapitels finden keine Anwendung, wenn die Mitbenutzung d
 
 2. durch andere Rechtsvorschriften
 
+gestattet ist.
+
 ## Abschnitt 1: Behördliche Prüfung der Teilung
 
 ### § 120 — Genehmigungen nach dem Baugesetzbuch
@@ -1466,6 +1679,8 @@ Die Vorschriften dieses Kapitels finden keine Anwendung, wenn die Mitbenutzung d
 
 4. ist eine Teilung zum Zwecke der Vorbereitung einer Nutzungsänderung oder baulichen Erweiterung beantragt, die nach § 20 des Baugesetzbuchs nicht genehmigungsfähig wäre, kann eine Teilungsgenehmigung nach dem Bestand erteilt werden.
 
+Wird die Teilungsgenehmigung nach Satz 2 erteilt, findet § 21 des Baugesetzbuchs keine Anwendung. Die Maßgaben nach Satz 2 gelten entsprechend für die Erteilung einer Teilungsgenehmigung nach § 144 Abs. 1 Nr. 2 und § 145 des Baugesetzbuchs im förmlich festgelegten Sanierungsgebiet sowie nach § 169 Abs. 1 Nr. 1 in Verbindung mit § 144 Abs. 1 Nr. 2 und § 145 des Baugesetzbuchs im städtebaulichen Entwicklungsbereich.
+
 (2) Die Bestellung eines Erbbaurechts nach diesem Gesetz bedarf einer Genehmigung entsprechend Absatz 1, wenn nach dem Erbbaurechtsvertrag die Nutzungsbefugnis des Erbbauberechtigten sich nicht auf das Grundstück insgesamt erstreckt.
 
 (3) Ist die Genehmigung für die Bestellung eines Erbbaurechts nach Absatz 2 erteilt worden, gilt § 21 des Baugesetzbuchs entsprechend für den Antrag auf Erteilung einer Teilungsgenehmigung, der innerhalb von sieben Jahren seit der Erteilung der Genehmigung nach Absatz 2 gestellt wurde.
@@ -1474,8 +1689,7 @@ Die Vorschriften dieses Kapitels finden keine Anwendung, wenn die Mitbenutzung d
 
 (5) Im übrigen bleiben die Vorschriften des Baugesetzbuchs unberührt.
 
-## Abschnitt 2: Rückübertragung von Grundstücken und dinglichen
-Rechten
+## Abschnitt 2: Rückübertragung von Grundstücken und dinglichen Rechten
 
 ### § 121 — Ansprüche nach Abschluß eines Kaufvertrags
 

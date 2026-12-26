@@ -2,7 +2,7 @@
 
 **Abkürzung:** KAGB
 **Ausfertigungsdatum:** 2013-07-04
-**Stand:** Zuletzt geändert durch Art. 22 G v. 25.3.2026 I Nr. 81
+**Stand:** Zuletzt geändert durch Art. 3 G v. 9.4.2026 I Nr. 97
 
 ---
 
@@ -32,6 +32,8 @@
 
 2. semiprofessionellen Anlegern im Sinne des Absatzes 19 Nummer 33; ein Anleger, der kraft Gesetzes Anteile an einem Spezial-AIF erwirbt, gilt als semiprofessioneller Anleger im Sinne des Absatzes 19 Nummer 33.
 
+Alle übrigen Investmentvermögen sind Publikumsinvestmentvermögen.
+
 (7) Inländische Investmentvermögen sind Investmentvermögen, die dem inländischen Recht unterliegen.
 
 (8) EU-Investmentvermögen sind Investmentvermögen, die dem Recht eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegen.
@@ -58,19 +60,37 @@
 
 2. an einen Verwalter alternativer Investmentfonds im Sinne der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 über die Verwalter alternativer Investmentfonds und zur Änderung der Richtlinien 2003/41/EG und 2009/65/EG und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 1095/2010 (ABl. L 174 vom 1.7.2011, S. 1)
 
+entsprechen.
+
 (18) Ausländische AIF-Verwaltungsgesellschaften sind Unternehmen mit Sitz in einem Drittstaat, die den Anforderungen an einen Verwalter alternativer Investmentfonds im Sinne der Richtlinie 2011/61/EU entsprechen.
 
 (19) Die folgenden Begriffe werden für die Zwecke dieses Gesetzes wie folgt bestimmt:
 
-1. Anfangskapital sind a)bei Aktiengesellschaften das eingezahlte Grundkapital ohne die Aktien, die mit einem nachzuzahlenden Vorzug bei der Verteilung des Gewinns ausgestattet sind (Vorzugsaktien), und die Rücklagen,b)bei Gesellschaften mit beschränkter Haftung das eingezahlte Stammkapital und die Rücklagen,c)bei Kommanditgesellschaften das eingezahlte Geschäftskapital und die Rücklagen nach Abzug der Entnahmen der persönlich haftenden Gesellschafter und der diesen gewährten Kredite.Als Rücklagen im Sinne der Buchstaben a bis c gelten die Posten im Sinne des Artikels 26 Absatz 1 Buchstabe b bis e in Verbindung mit Artikel 26 Absatz 2 bis 4 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1). bei Aktiengesellschaften das eingezahlte Grundkapital ohne die Aktien, die mit einem nachzuzahlenden Vorzug bei der Verteilung des Gewinns ausgestattet sind (Vorzugsaktien), und die Rücklagen, bei Gesellschaften mit beschränkter Haftung das eingezahlte Stammkapital und die Rücklagen, bei Kommanditgesellschaften das eingezahlte Geschäftskapital und die Rücklagen nach Abzug der Entnahmen der persönlich haftenden Gesellschafter und der diesen gewährten Kredite.
+1. Anfangskapital sind
+
+a) bei Aktiengesellschaften das eingezahlte Grundkapital ohne die Aktien, die mit einem nachzuzahlenden Vorzug bei der Verteilung des Gewinns ausgestattet sind (Vorzugsaktien), und die Rücklagen,
+
+b) bei Gesellschaften mit beschränkter Haftung das eingezahlte Stammkapital und die Rücklagen,
+
+c) bei Kommanditgesellschaften das eingezahlte Geschäftskapital und die Rücklagen nach Abzug der Entnahmen der persönlich haftenden Gesellschafter und der diesen gewährten Kredite.
+
+Als Rücklagen im Sinne der Buchstaben a bis c gelten die Posten im Sinne des Artikels 26 Absatz 1 Buchstabe b bis e in Verbindung mit Artikel 26 Absatz 2 bis 4 der Verordnung (EU) Nr. 575/2013 des Europäischen Parlaments und des Rates vom 26. Juni 2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 646/2012 (ABl. L 176 vom 27.6.2013, S. 1).
 
 1a. Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als unzuverlässig, wenn nach einem im Amtsblatt der Europäischen Gemeinschaften oder der Europäischen Union veröffentlichten unmittelbar geltenden Rechtsakt der Europäischen Gemeinschaften oder der Europäischen Union, der der Durchführung einer vom Rat der Europäischen Union im Bereich der Gemeinsamen Außen- und Sicherheitspolitik beschlossenen wirtschaftlichen Sanktionsmaßnahme dient, ihre Gelder und wirtschaftlichen Ressourcen eingefroren sind oder ihr weder unmittelbar noch mittelbar Gelder oder wirtschaftliche Ressourcen zur Verfügung gestellt werden oder zu Gute kommen dürfen. Eine natürliche Person gilt in der Regel als unzuverlässig, wenn sie als Geschäftsleiter, Aufsichtsratsmitglied oder in vergleichbarer Position für eine Person oder Personengesellschaft nach Satz 1 tätig ist; dies gilt nicht für Arbeitnehmervertreter. Eine natürliche Person gilt in der Regel auch dann als unzuverlässig, wenn sie die Interessen einer Person oder Personengesellschaft nach Satz 1 als Mitglied eines Aufsichts- oder Verwaltungsrats oder eines vergleichbaren Kontrollgremiums in einer Kapitalverwaltungsgesellschaft wahrnimmt, die nicht unter Satz 1 fällt.
 
 2. Arbeitnehmervertreter sind Vertreter der Arbeitnehmer im Sinne von Artikel 2 Buchstabe e der Richtlinie 2002/14/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Festlegung eines allgemeinen Rahmens für die Unterrichtung und Anhörung der Arbeitnehmer in der Europäischen Gemeinschaft (ABl. L 80 vom 23.3.2002, S. 29).
 
-3. Aufnahmemitgliedstaat einer OGAW-Kapitalverwaltungsgesellschaft ist ein anderer Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem eine OGAW-Kapitalverwaltungsgesellschaft a)eine Zweigniederlassung unterhält oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird, oderb)die Absicht anzeigt, Anteile oder Aktien an einem inländischen OGAW-Investmentvermögen zu vertreiben. eine Zweigniederlassung unterhält oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird, oder die Absicht anzeigt, Anteile oder Aktien an einem inländischen OGAW-Investmentvermögen zu vertreiben.
+3. Aufnahmemitgliedstaat einer OGAW-Kapitalverwaltungsgesellschaft ist ein anderer Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem eine OGAW-Kapitalverwaltungsgesellschaft
 
-4. Aufnahmemitgliedstaat einer AIF-Kapitalverwaltungsgesellschaft ist ein anderer Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem eine AIF-Kapitalverwaltungsgesellschafta)einen EU-AIF verwaltet oder Dienstleistungen- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU erbringt oderb)Anteile oder Aktien an einem AIF vertreibt. einen EU-AIF verwaltet oder Dienstleistungen- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU erbringt oder Anteile oder Aktien an einem AIF vertreibt.
+a) eine Zweigniederlassung unterhält oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig wird, oder
+
+b) die Absicht anzeigt, Anteile oder Aktien an einem inländischen OGAW-Investmentvermögen zu vertreiben.
+
+4. Aufnahmemitgliedstaat einer AIF-Kapitalverwaltungsgesellschaft ist ein anderer Mitgliedstaat der Europäischen Union oder ein anderer Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem eine AIF-Kapitalverwaltungsgesellschaft
+
+a) einen EU-AIF verwaltet oder Dienstleistungen- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU erbringt oder
+
+b) Anteile oder Aktien an einem AIF vertreibt.
 
 4a. Aufsichtsorganmitglieder einer Kapitalverwaltungsgesellschaft sind Aufsichtsrats- und Beiratsmitglieder.
 
@@ -86,7 +106,11 @@
 
 9. Eigenmittel sind Eigenmittel gemäß Artikel 72 der Verordnung (EU) Nr. 575/2013. Wenn Zweck einer Kapitalüberlassung die Überlassung solcher Eigenmittel ist, sind die §§ 313 und 314 des Bürgerlichen Gesetzbuchs und § 297 Absatz 1, § 304 Absatz 4 und § 305 Absatz 5 Satz 4 des Aktiengesetzes nicht anzuwenden.
 
-10. Eine enge Verbindung besteht, wenn eine Kapitalverwaltungsgesellschaft oder eine extern verwaltete Investmentgesellschaft und eine andere natürliche oder juristische Person verbunden sind a)durch das unmittelbare oder mittelbare Halten durch ein oder mehrere Tochterunternehmen oder Treuhänder von mindestens 20 Prozent des Kapitals oder der Stimmrechte oderb)als Mutter- und Tochterunternehmen, durch ein gleichartiges Verhältnis oder als Schwesterunternehmen. durch das unmittelbare oder mittelbare Halten durch ein oder mehrere Tochterunternehmen oder Treuhänder von mindestens 20 Prozent des Kapitals oder der Stimmrechte oder als Mutter- und Tochterunternehmen, durch ein gleichartiges Verhältnis oder als Schwesterunternehmen.
+10. Eine enge Verbindung besteht, wenn eine Kapitalverwaltungsgesellschaft oder eine extern verwaltete Investmentgesellschaft und eine andere natürliche oder juristische Person verbunden sind
+
+a) durch das unmittelbare oder mittelbare Halten durch ein oder mehrere Tochterunternehmen oder Treuhänder von mindestens 20 Prozent des Kapitals oder der Stimmrechte oder
+
+b) als Mutter- und Tochterunternehmen, durch ein gleichartiges Verhältnis oder als Schwesterunternehmen.
 
 10a. Entwicklungsförderungsfonds sind Spezial-AIF, die nach den Anlagebedingungen das bei ihnen angelegte Kapital vorbehaltlich des § 292b ausschließlich in Vermögensgegenstände anlegen, die messbar zur Erreichung von Zielen für nachhaltige Entwicklung gemäß der Resolution der Generalversammlung der Vereinten Nationen vom 25. September 2015 (A/RES/70/1 vom 21. Oktober 2015, https://www.un.org/depts/ german/gv-70/band1/ar70001.pdf) in Ländern beitragen, die zum Zeitpunkt der Gründung des AIF in der Liste der Entwicklungsländer und -gebiete (https://www.bmz.de/de/ministerium/zahlen-fakten/oda-zahlen/hintergrund/dac-laenderliste-35294) enthalten sind, die vom Ausschuss für Entwicklungshilfe der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung geführt wird, oder während der Laufzeit des AIF dieser Länderliste hinzugefügt werden, vorausgesetzt, dass diese Investitionen keines dieser Ziele erheblich beeinträchtigen.
 
@@ -98,35 +122,97 @@
 
 12a. Geschlossene Masterfonds sind geschlossene Publikums-AIF, die Anteile an mindestens einen geschlossenen Feederfonds ausgegeben haben, selbst keine geschlossenen Feederfonds sind und keine Anteile eines geschlossenen Feederfonds halten.
 
-13. Feeder-AIF bezeichnet einen AIF, der a)mindestens 85 Prozent seines Wertes in Anteilen eines Master-AIF anlegt, oderb)mindestens 85 Prozent seines Wertes in mehr als einem Master-AIF anlegt, die jeweils identische Anlagestrategien verfolgen, oderc)anderweitig ein Engagement von mindestens 85 Prozent seines Wertes in einem Master-AIF hat. mindestens 85 Prozent seines Wertes in Anteilen eines Master-AIF anlegt, oder mindestens 85 Prozent seines Wertes in mehr als einem Master-AIF anlegt, die jeweils identische Anlagestrategien verfolgen, oder anderweitig ein Engagement von mindestens 85 Prozent seines Wertes in einem Master-AIF hat.
+13. Feeder-AIF bezeichnet einen AIF, der
+
+a) mindestens 85 Prozent seines Wertes in Anteilen eines Master-AIF anlegt, oder
+
+b) mindestens 85 Prozent seines Wertes in mehr als einem Master-AIF anlegt, die jeweils identische Anlagestrategien verfolgen, oder
+
+c) anderweitig ein Engagement von mindestens 85 Prozent seines Wertes in einem Master-AIF hat.
 
 14. Master-AIF sind AIF, an dem ein Feeder-AIF Anteile hält.
 
 15. Geschäftsleiter sind diejenigen natürlichen Personen, die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Führung der Geschäfte und zur Vertretung einer Kapitalverwaltungsgesellschaft berufen sind sowie diejenigen natürlichen Personen, die die Geschäfte der Kapitalverwaltungsgesellschaft tatsächlich leiten.
 
+15a. Gesellschafterdarlehen ist ein Kredit, den ein AIF einem Unternehmen gewährt, an dem er direkt oder indirekt mindestens 5 Prozent des Kapitals oder der Stimmrechte hält, und der nicht unabhängig von den Kapitalinstrumenten, die der AIF an demselben Unternehmen hält, an Dritte verkauft werden darf.
+
 16. Gesetzlicher Vertreter einer ausländischen AIF-Verwaltungsgesellschaft ist jede natürliche Person mit Wohnsitz in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder jede juristische Person mit satzungsmäßigem Sitz oder satzungsmäßiger Zweigniederlassung in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, die von einer ausländischen AIF-Verwaltungsgesellschaft ausdrücklich dazu ernannt worden ist, im Namen dieser ausländischen AIF-Verwaltungsgesellschaft gegenüber Behörden, Kunden, Einrichtungen und Gegenparteien der ausländischen AIF-Verwaltungsgesellschaft in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hinsichtlich der Verpflichtungen der ausländischen AIF-Verwaltungsgesellschaft nach der Richtlinie 2011/61/EU zu handeln.
+
+16a. Hebelfinanzierter AIF ist ein AIF, dessen Risiko durch die AIF-Verwaltungsgesellschaft, die ihn verwaltet, entweder durch Kreditaufnahme, durch Wertpapierleihe oder durch in Derivate eingebettete Hebelfinanzierungen oder auf andere Weise erhöht wird.
 
 17. Herkunftsmitgliedstaat des OGAW ist der Mitgliedsstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der OGAW zugelassen wurde.
 
-18. Herkunftsmitgliedstaat des AIF ist a)der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der AIF zugelassen oder registriert ist, oder im Fall der mehrfachen Zulassung oder Registrierung der Mitgliedstaat oder der Vertragsstaat, in dem der AIF zum ersten Mal zugelassen oder registriert wurde, oderb)für den Fall, dass der AIF in keinem Mitgliedstaat der Europäischen Union oder keinem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen oder registriert ist, der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der AIF seinen Sitz oder seine Hauptverwaltung hat. der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der AIF zugelassen oder registriert ist, oder im Fall der mehrfachen Zulassung oder Registrierung der Mitgliedstaat oder der Vertragsstaat, in dem der AIF zum ersten Mal zugelassen oder registriert wurde, oder für den Fall, dass der AIF in keinem Mitgliedstaat der Europäischen Union oder keinem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen oder registriert ist, der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der AIF seinen Sitz oder seine Hauptverwaltung hat.
+18. Herkunftsmitgliedstaat des AIF ist
+
+a) der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der AIF zugelassen oder registriert ist, oder im Fall der mehrfachen Zulassung oder Registrierung der Mitgliedstaat oder der Vertragsstaat, in dem der AIF zum ersten Mal zugelassen oder registriert wurde, oder
+
+b) für den Fall, dass der AIF in keinem Mitgliedstaat der Europäischen Union oder keinem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen oder registriert ist, der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem der AIF seinen Sitz oder seine Hauptverwaltung hat.
 
 19. Herkunftsmitgliedstaat der OGAW-Verwaltungsgesellschaft ist der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem die OGAW-Verwaltungsgesellschaft ihren Sitz hat.
 
-20. Herkunftsmitgliedstaat der AIF-Verwaltungsgesellschaft ist, a)im Fall einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem diese AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat,b)im Fall einer ausländischen AIF-Verwaltungsgesellschaft der Referenzmitgliedstaat im Sinne von Artikel 37 der Richtlinie 2011/61/EU. im Fall einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem diese AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat, im Fall einer ausländischen AIF-Verwaltungsgesellschaft der Referenzmitgliedstaat im Sinne von Artikel 37 der Richtlinie 2011/61/EU.
+20. Herkunftsmitgliedstaat der AIF-Verwaltungsgesellschaft ist,
+
+a) im Fall einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem diese AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat,
+
+b) im Fall einer ausländischen AIF-Verwaltungsgesellschaft der Referenzmitgliedstaat im Sinne von Artikel 37 der Richtlinie 2011/61/EU.
 
 21. Immobilien sind Grundstücke, grundstücksgleiche Rechte und vergleichbare Rechte nach dem Recht anderer Staaten. Als grundstücksgleiche Rechte im Sinne von Satz 1 gelten auch Nießbrauchrechte im Sinne des § 231 Absatz 1 Satz 1 Nummer 6.
 
 22. Immobilien-Gesellschaften sind Gesellschaften, die nach dem Gesellschaftsvertrag oder der Satzung nur Immobilien sowie die in § 231 Absatz 3 genannten Gegenstände erwerben dürfen.
 
+22a. Immobilien-Investmentvermögen sind Investmentvermögen, die nach den Anlagebedingungen das bei ihnen eingelegte Geld in Immobilien anlegen.
+
 23. Immobilien-Sondervermögen sind Sondervermögen, die nach den Anlagebedingungen das bei ihnen eingelegte Geld in Immobilien anlegen.
 
 23a. Infrastruktur-Projektgesellschaften sind Gesellschaften, die nach dem Gesellschaftsvertrag oder der Satzung gegründet wurden, um dem Funktionieren des Gemeinwesens dienende Einrichtungen, Anlagen, Bauwerke oder jeweils Teile davon zu errichten, zu sanieren, zu betreiben oder zu bewirtschaften.
 
-24. Kollektive Vermögensverwaltung umfasst die Portfolioverwaltung, das Risikomanagement, administrative Tätigkeiten, den Vertrieb von eigenen Investmentanteilen sowie bei AIF Tätigkeiten im Zusammenhang mit den Vermögensgegenständen des AIF.
+23b. Kapital des AIF ist das aggregierte eingebrachte Kapital und das noch nicht eingeforderte, einem AIF zugesagte Kapital, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher mittelbar oder unmittelbar von den Anlegern getragenen Gebühren, Entgelte und sonstigen Kosten für Anlagen zur Verfügung stehen.
 
-24a. Kryptowerte im Sinne dieses Gesetzes sind solche nach Artikel 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist. Keine Kryptowerte im Sinne dieses Gesetzes sind solche nach Artikel 4 Absatz 3 Buchstabe c der Verordnung (EU) 2023/1114.
+24. Kollektive Vermögensverwaltung umfasst die Portfolioverwaltung, das Risikomanagement, administrative Tätigkeiten, den Vertrieb von eigenen Investmentanteilen sowie bei AIF Tätigkeiten im Zusammenhang mit den Vermögensgegenständen des AIF, die Vergabe von Krediten im Namen eines AIF sowie die Verwaltung von Verbriefungszweckgesellschaften
 
-25. Leverage ist jede Methode, mit der die Verwaltungsgesellschaft den Investitionsgrad eines von ihr verwalteten Investmentvermögens durch Kreditaufnahme, Wertpapier-Darlehen, in Derivate eingebettete Hebelfinanzierungen oder auf andere Weise erhöht. Kriterien a)zur Festlegung der Methoden für Leverage von AIF, einschließlich jeglicher Finanz- oder Rechtsstrukturen, an denen Dritte beteiligt sind, die von dem betreffenden AIF kontrolliert werden, undb)darüber, wie Leverage von AIF zu berechnen ist,ergeben sich aus den Artikeln 6 bis 11 der Delegierten Verordnung (EU) Nr. 231/2013 der Kommission vom 19. Dezember 2012 zur Ergänzung der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates im Hinblick auf Ausnahmen, die Bedingungen für die Ausübung der Tätigkeit, Verwahrstellen, Hebelfinanzierung, Transparenz und Beaufsichtigung (ABl. L 83 vom 22.3.2013, S. 1). zur Festlegung der Methoden für Leverage von AIF, einschließlich jeglicher Finanz- oder Rechtsstrukturen, an denen Dritte beteiligt sind, die von dem betreffenden AIF kontrolliert werden, und darüber, wie Leverage von AIF zu berechnen ist,
+24a. Kryptowerte im Sinne dieses Gesetzes sind solche nach Artikel 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist. Keine Kryptowerte im Sinne dieses Gesetzes sind solche nach Artikel 2 Absatz 4 Buchstabe a und nach Artikel 4 Absatz 3 Buchstabe c der Verordnung (EU) 2023/1114.
+
+24b. Kreditvergabe oder Vergabe eines Kredits ist die Gewährung eines Kredits
+
+a) direkt durch einen AIF als ursprünglicher Kreditgeber oder
+
+b) indirekt über einen Dritten oder eine Kreditvergabezweckgesellschaft nach Nummer 24c, der oder die einen Kredit für den AIF oder in seinem Namen oder für eine AIF-Verwaltungsgesellschaft oder in deren Namen in Bezug auf den AIF vergibt, wenn der AIF oder die AIF-Verwaltungsgesellschaft an der Strukturierung des Kredits oder der Festlegung oder Vorabvereinbarung seiner Merkmale beteiligt ist, bevor der AIF oder die AIF-Verwaltungsgesellschaft ein Kreditrisiko erlangt.
+
+24c. Kreditvergabezweckgesellschaften sind von mindestens einem AIF oder mindestens einer AIF-Verwaltungsgesellschaft beherrschte Gesellschaften, deren Zweck darin besteht, Kredite für einen AIF oder für eine AIF-Verwaltungsgesellschaft in Bezug auf den AIF oder in deren Namen zu vergeben, wenn die AIF-Verwaltungsgesellschaft oder der AIF an der Strukturierung des Kredits oder der Festlegung oder Vorabvereinbarung seiner Merkmale beteiligt ist, bevor er ein Kreditrisiko erlangt.
+
+24d. Kreditvergebender AIF ist ein AIF,
+
+a) dessen Anlagestrategie hauptsächlich darin besteht, Kredite zu vergeben, oder
+
+b) dessen vergebene Kredite einen Nominalwert haben, der mindestens 50 Prozent seines Nettoinventarwerts ausmacht.
+
+25. Leverage ist jede Methode, mit der die Verwaltungsgesellschaft den Investitionsgrad eines von ihr verwalteten Investmentvermögens durch Kreditaufnahme, Wertpapier-Darlehen, in Derivate eingebettete Hebelfinanzierungen oder auf andere Weise erhöht. Kriterien
+
+a) zur Festlegung der Methoden für Leverage von AIF, einschließlich jeglicher Finanz- oder Rechtsstrukturen, an denen Dritte beteiligt sind, die von dem betreffenden AIF kontrolliert werden, und
+
+b) darüber, wie Leverage von AIF zu berechnen ist,
+
+ergeben sich aus den Artikeln 6 bis 11 der Delegierten Verordnung (EU) Nr. 231/2013 der Kommission vom 19. Dezember 2012 zur Ergänzung der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates im Hinblick auf Ausnahmen, die Bedingungen für die Ausübung der Tätigkeit, Verwahrstellen, Hebelfinanzierung, Transparenz und Beaufsichtigung (ABl. L 83 vom 22.3.2013, S. 1).
+
+25a. Liquiditätsmanagementinstrumente im Sinne von § 30a sind:
+
+a) Aussetzung von Ausgaben, Zeichnungen, Rückkäufen und Rücknahmen: Die Aussetzung von Ausgaben, Zeichnungen, Rückkäufen und Rücknahmen bedeutet, dass den Anlegern die Zeichnung, der Rückkauf oder die Rückgabe von Anteilen oder Aktien des Investmentvermögens vorübergehend untersagt wird.
+
+b) Rücknahmebeschränkung: Eine Rücknahmebeschränkung bedeutet eine vorübergehende und teilweise Beschränkung des Rechts der Anleger auf Rückgabe ihrer Anteile oder Aktien, sodass die Anleger nur einen bestimmten Teil ihrer Anteile oder Aktien zurückgeben können.
+
+c) Verlängerung der Rückgabefristen: Die Verlängerung der Rückgabefrist bedeutet, dass die Rückgabefrist über eine dem Investmentvermögen angemessene Mindestfrist hinaus verlängert wird, die die Anleger den Kapitalverwaltungsgesellschaften vor der Rückgabe oder Kündigung ihrer Anteile oder Aktien einräumen müssen.
+
+d) Rückgabegebühr: Eine Rückgabegebühr ist eine Gebühr innerhalb einer vorgegebenen Bandbreite, die unter Berücksichtigung der Liquiditätskosten von den Anlegern bei der Rückgabe von Anteilen oder Aktien an das Investmentvermögen gezahlt wird und mit der sichergestellt wird, dass Anleger, die im Investmentvermögen verbleiben, nicht unangemessen benachteiligt werden.
+
+e) Swing Pricing: Swing Pricing ist ein im Voraus festgelegter Mechanismus, bei dem der Nettoinventarwert der Anteile oder Aktien eines Investmentvermögens durch Anwendung eines Faktors („Swing-Faktor“) angepasst wird, der die Liquiditätskosten berücksichtigt.
+
+f) Dual Pricing: Dual Pricing ist ein im Voraus festgelegter Mechanismus, bei dem die Ausgabe-, Zeichnungs-, Rückkaufs- und Rücknahmepreise für die Anteile oder Aktien eines Investmentvermögens festgelegt werden, indem der Nettoinventarwert pro Anteil oder Aktie um einen Faktor, der die Liquiditätskosten abbildet, angepasst wird.
+
+g) Verwässerungsschutzgebühr: Die Verwässerungsschutzgebühr ist eine Gebühr, die ein Anleger bei der Ausgabe, der Zeichnung, dem Rückkauf oder der Rücknahme von Anteilen oder Aktien an das Investmentvermögen zahlt, die das Investmentvermögen für die aufgrund des Umfangs dieser Transaktion entstandenen Liquiditätskosten entschädigt und die sicherstellt, dass andere Anleger nicht in ungerechtfertigter Weise benachteiligt werden.
+
+h) Sachauskehr: Sachauskehr ist die Übertragung von Vermögenswerten, die vom oder für das Investmentvermögen gehalten werden, an einen Anleger anstelle der Auszahlung des Rücknahmepreises, um Rückgaben von Anteilen oder Aktien auszuführen.
+
+i) Abspaltung illiquider Anlagen: Die Abspaltung illiquider Anlagen bedeutet, dass bestimmte Vermögenswerte, deren wirtschaftliche oder rechtliche Merkmale sich erheblich verändert haben oder aufgrund außergewöhnlicher Umstände unsicher geworden sind, von den anderen Vermögenswerten des Investmentvermögens getrennt werden.
 
 26. Mutterunternehmen sind Unternehmen, die Mutterunternehmen im Sinne des § 290 des Handelsgesetzbuchs sind.
 
@@ -144,17 +230,57 @@
 
 32. Professioneller Anleger ist jeder Anleger, der im Sinne von Anhang II der Richtlinie 2014/65/EU als professioneller Kunde angesehen wird oder auf Antrag als ein professioneller Kunde behandelt werden kann.
 
-33. Semiprofessioneller Anleger ist a)jeder Anleger, aa)der sich verpflichtet, mindestens 200 000 Euro zu investieren,bb)der in Textform in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument angibt, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Verpflichtung oder Investition bewusst ist,cc)dessen Sachverstand, Erfahrungen und Kenntnisse die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft bewertet, ohne von der Annahme auszugehen, dass der Anleger über die Marktkenntnisse und -erfahrungen der in Anhang II Abschnitt I der Richtlinie 2014/65/EU genannten Anleger verfügt,dd)bei dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft unter Berücksichtigung der Art der beabsichtigten Verpflichtung oder Investition hinreichend davon überzeugt ist, dass er in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die damit einhergehenden Risiken versteht und dass eine solche Verpflichtung für den betreffenden Anleger angemessen ist, undee)dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft in Textform bestätigt, dass sie die unter Doppelbuchstabe cc genannte Bewertung vorgenommen hat und die unter Doppelbuchstabe dd genannten Voraussetzungen gegeben sind,b)ein in § 37 Absatz 1 genannter Geschäftsleiter oder Mitarbeiter der AIF-Verwaltungsgesellschaft, sofern er in von der AIF-Verwaltungsgesellschaft verwaltete AIF investiert, oder ein Mitglied der Geschäftsführung oder des Vorstands einer extern verwalteten Investmentgesellschaft, sofern es in die extern verwaltete Investmentgesellschaft investiert,c)jeder Anleger, der sich verpflichtet, mindestens 10 Millionen Euro in ein Investmentvermögen zu investieren,d)jeder Anleger in der Rechtsform aa)einer Anstalt des öffentlichen Rechts,bb)einer Stiftung des öffentlichen Rechts odercc)einer Gesellschaft, an der der Bund oder ein Land mehrheitlich beteiligt ist,wenn der Bund oder das Land zum Zeitpunkt der Investition der Anstalt, der Stiftung oder der Gesellschaft in den betreffenden Spezial-AIF investiert oder investiert ist. jeder Anleger, aa)der sich verpflichtet, mindestens 200 000 Euro zu investieren,bb)der in Textform in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument angibt, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Verpflichtung oder Investition bewusst ist,cc)dessen Sachverstand, Erfahrungen und Kenntnisse die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft bewertet, ohne von der Annahme auszugehen, dass der Anleger über die Marktkenntnisse und -erfahrungen der in Anhang II Abschnitt I der Richtlinie 2014/65/EU genannten Anleger verfügt,dd)bei dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft unter Berücksichtigung der Art der beabsichtigten Verpflichtung oder Investition hinreichend davon überzeugt ist, dass er in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die damit einhergehenden Risiken versteht und dass eine solche Verpflichtung für den betreffenden Anleger angemessen ist, undee)dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft in Textform bestätigt, dass sie die unter Doppelbuchstabe cc genannte Bewertung vorgenommen hat und die unter Doppelbuchstabe dd genannten Voraussetzungen gegeben sind, der sich verpflichtet, mindestens 200 000 Euro zu investieren, der in Textform in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument angibt, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Verpflichtung oder Investition bewusst ist, dessen Sachverstand, Erfahrungen und Kenntnisse die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft bewertet, ohne von der Annahme auszugehen, dass der Anleger über die Marktkenntnisse und -erfahrungen der in Anhang II Abschnitt I der Richtlinie 2014/65/EU genannten Anleger verfügt, bei dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft unter Berücksichtigung der Art der beabsichtigten Verpflichtung oder Investition hinreichend davon überzeugt ist, dass er in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die damit einhergehenden Risiken versteht und dass eine solche Verpflichtung für den betreffenden Anleger angemessen ist, und dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft in Textform bestätigt, dass sie die unter Doppelbuchstabe cc genannte Bewertung vorgenommen hat und die unter Doppelbuchstabe dd genannten Voraussetzungen gegeben sind, ein in § 37 Absatz 1 genannter Geschäftsleiter oder Mitarbeiter der AIF-Verwaltungsgesellschaft, sofern er in von der AIF-Verwaltungsgesellschaft verwaltete AIF investiert, oder ein Mitglied der Geschäftsführung oder des Vorstands einer extern verwalteten Investmentgesellschaft, sofern es in die extern verwaltete Investmentgesellschaft investiert, jeder Anleger, der sich verpflichtet, mindestens 10 Millionen Euro in ein Investmentvermögen zu investieren, jeder Anleger in der Rechtsform aa)einer Anstalt des öffentlichen Rechts,bb)einer Stiftung des öffentlichen Rechts odercc)einer Gesellschaft, an der der Bund oder ein Land mehrheitlich beteiligt ist,wenn der Bund oder das Land zum Zeitpunkt der Investition der Anstalt, der Stiftung oder der Gesellschaft in den betreffenden Spezial-AIF investiert oder investiert ist. einer Anstalt des öffentlichen Rechts, einer Stiftung des öffentlichen Rechts oder einer Gesellschaft, an der der Bund oder ein Land mehrheitlich beteiligt ist,
+33. Semiprofessioneller Anleger ist
 
-34. Sitz eines a)AIF ist der satzungsmäßige Sitz oder, falls der AIF keine eigene Rechtspersönlichkeit hat, der Staat, dessen Recht der AIF unterliegt;b)gesetzlichen Vertreters, der eine juristische Person ist, ist der satzungsmäßige Sitz oder die Zweigniederlassung der juristischen Person;c)gesetzlichen Vertreters, der eine natürliche Person ist, ist sein Wohnsitz. AIF ist der satzungsmäßige Sitz oder, falls der AIF keine eigene Rechtspersönlichkeit hat, der Staat, dessen Recht der AIF unterliegt; gesetzlichen Vertreters, der eine juristische Person ist, ist der satzungsmäßige Sitz oder die Zweigniederlassung der juristischen Person; gesetzlichen Vertreters, der eine natürliche Person ist, ist sein Wohnsitz.
+a) jeder Anleger,
 
-34a. Swing Pricing ist eine Methode zur Berücksichtigung der durch den Überschuss an Rückgabe- oder Ausgabeverlangen von Anteilen oder Aktien verursachten Transaktionskosten bei der Berechnung des Nettoinventarwertes. Bei der Berechnung des Nettoinventarwertes werden die durch den Netto-Überschuss an Rückgabe- oder Ausgabeverlangen von Anteilen oder Aktien verursachten Transaktionskosten mit einbezogen (modifizierter Nettoinventarwert). Swing Pricing kann als dauerhafte Maßnahme vorgesehen werden, die bei jeder Ausgabe und Rücknahme von Anteilen oder Aktien zur Anwendung kommt (vollständiges Swing Pricing), oder als Maßnahme, die erst bei Überschreiten eines zuvor festgelegten Schwellenwertes des Netto-Überschusses greift (teilweises Swing Pricing).
+aa) der sich verpflichtet, mindestens 200 000 Euro zu investieren,
+
+bb) der in Textform in einem vom Vertrag über die Investitionsverpflichtung getrennten Dokument angibt, dass er sich der Risiken im Zusammenhang mit der beabsichtigten Verpflichtung oder Investition bewusst ist,
+
+cc) dessen Sachverstand, Erfahrungen und Kenntnisse die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft bewertet, ohne von der Annahme auszugehen, dass der Anleger über die Marktkenntnisse und -erfahrungen der in Anhang II Abschnitt I der Richtlinie 2014/65/EU genannten Anleger verfügt,
+
+dd) bei dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft unter Berücksichtigung der Art der beabsichtigten Verpflichtung oder Investition hinreichend davon überzeugt ist, dass er in der Lage ist, seine Anlageentscheidungen selbst zu treffen und die damit einhergehenden Risiken versteht und dass eine solche Verpflichtung für den betreffenden Anleger angemessen ist, und
+
+ee) dem die AIF-Verwaltungsgesellschaft oder die von ihr beauftragte Vertriebsgesellschaft in Textform bestätigt, dass sie die unter Doppelbuchstabe cc genannte Bewertung vorgenommen hat und die unter Doppelbuchstabe dd genannten Voraussetzungen gegeben sind,
+
+b) ein in § 37 Absatz 1 genannter Geschäftsleiter oder Mitarbeiter der AIF-Verwaltungsgesellschaft, sofern er in von der AIF-Verwaltungsgesellschaft verwaltete AIF investiert, oder ein Mitglied der Geschäftsführung oder des Vorstands einer extern verwalteten Investmentgesellschaft, sofern es in die extern verwaltete Investmentgesellschaft investiert,
+
+c) jeder Anleger, der sich verpflichtet, mindestens 10 Millionen Euro in ein Investmentvermögen zu investieren,
+
+d) jeder Anleger in der Rechtsform
+
+aa) einer Anstalt des öffentlichen Rechts,
+
+bb) einer Stiftung des öffentlichen Rechts oder
+
+cc) einer Gesellschaft, an der der Bund oder ein Land mehrheitlich beteiligt ist,
+
+wenn der Bund oder das Land zum Zeitpunkt der Investition der Anstalt, der Stiftung oder der Gesellschaft in den betreffenden Spezial-AIF investiert oder investiert ist.
+
+34. Sitz eines
+
+a) AIF ist der satzungsmäßige Sitz oder, falls der AIF keine eigene Rechtspersönlichkeit hat, der Staat, dessen Recht der AIF unterliegt;
+
+b) gesetzlichen Vertreters, der eine juristische Person ist, ist der satzungsmäßige Sitz oder die Zweigniederlassung der juristischen Person;
+
+c) gesetzlichen Vertreters, der eine natürliche Person ist, ist sein Wohnsitz.
+
+34a. (weggefallen)
 
 35. Tochterunternehmen sind Unternehmen, die Tochterunternehmen im Sinne des § 290 des Handelsgesetzbuchs sind.
 
-36. Verbriefungszweckgesellschaften im Sinne des § 2 Absatz 1 Nummer 7 sind Gesellschaften, deren einziger Zweck darin besteht, eine oder mehrere Verbriefungen im Sinne von Artikel 1 Absatz 2 der Verordnung (EG) Nr. 1075/2013 der Europäischen Zentralbank vom 18. Oktober 2013 über die Statistik über die Aktiva und Passiva von finanziellen Mantelkapitalgesellschaften, die Verbriefungsgeschäfte betreiben (Neufassung) (ABl. L 297 vom 7.11.2013, S. 107), und weitere zur Erfüllung dieses Zwecks geeignete Tätigkeiten durchzuführen.
+36. Verbriefungszweckgesellschaften im Sinne des § 2 Absatz 1 Nummer 7 sind Gesellschaften, deren einziger Zweck darin besteht, eine oder mehrere Verbriefungen im Sinne von Artikel 1 Absatz 2 der Verordnung (EU) Nr. 1075/2013 der Europäischen Zentralbank vom 18. Oktober 2013 über die Statistik über die Aktiva und Passiva von finanziellen Mantelkapitalgesellschaften, die Verbriefungsgeschäfte betreiben (Neufassung) (ABl. L 297 vom 7.11.2013, S. 107), und weitere zur Erfüllung dieses Zwecks geeignete Tätigkeiten durchzuführen.
 
-37. Verschmelzungen im Sinne dieses Gesetzes sind Auflösungen ohne Abwicklung eines Sondervermögens, einer Investmentaktiengesellschaft mit veränderlichem Kapital oder einer offenen Investmentkommanditgesellschaft a)durch Übertragung sämtlicher Vermögensgegenstände und Verbindlichkeiten eines oder mehrerer übertragender offener Investmentvermögen auf ein anderes bestehendes übernehmendes Sondervermögen, auf einen anderen bestehenden übernehmenden EU-OGAW, auf eine andere bestehende übernehmende Investmentaktiengesellschaft mit veränderlichem Kapital oder auf eine andere bestehende übernehmende offene Investmentkommanditgesellschaft (Verschmelzung durch Aufnahme) oderb)durch Übertragung sämtlicher Vermögensgegenstände und Verbindlichkeiten zweier oder mehrerer übertragender offener Investmentvermögen auf ein neues, dadurch gegründetes übernehmendes Sondervermögen, auf einen neuen, dadurch gegründeten übernehmenden EU-OGAW, auf eine neue, dadurch gegründete übernehmende Investmentaktiengesellschaft mit veränderlichem Kapital oder auf eine neue, dadurch gegründete übernehmende offene Investmentkommanditgesellschaft (Verschmelzung durch Neugründung)jeweils gegen Gewährung von Anteilen oder Aktien des übernehmenden Investmentvermögens an die Anleger oder Aktionäre des übertragenden Investmentvermögens sowie gegebenenfalls einer Barzahlung in Höhe von nicht mehr als 10 Prozent des Wertes eines Anteils oder einer Aktie am übertragenden Investmentvermögen. durch Übertragung sämtlicher Vermögensgegenstände und Verbindlichkeiten eines oder mehrerer übertragender offener Investmentvermögen auf ein anderes bestehendes übernehmendes Sondervermögen, auf einen anderen bestehenden übernehmenden EU-OGAW, auf eine andere bestehende übernehmende Investmentaktiengesellschaft mit veränderlichem Kapital oder auf eine andere bestehende übernehmende offene Investmentkommanditgesellschaft (Verschmelzung durch Aufnahme) oder durch Übertragung sämtlicher Vermögensgegenstände und Verbindlichkeiten zweier oder mehrerer übertragender offener Investmentvermögen auf ein neues, dadurch gegründetes übernehmendes Sondervermögen, auf einen neuen, dadurch gegründeten übernehmenden EU-OGAW, auf eine neue, dadurch gegründete übernehmende Investmentaktiengesellschaft mit veränderlichem Kapital oder auf eine neue, dadurch gegründete übernehmende offene Investmentkommanditgesellschaft (Verschmelzung durch Neugründung)
+37. Verschmelzungen im Sinne dieses Gesetzes sind Auflösungen ohne Abwicklung eines Sondervermögens, einer Investmentaktiengesellschaft mit veränderlichem Kapital oder einer offenen Investmentkommanditgesellschaft
+
+a) durch Übertragung sämtlicher Vermögensgegenstände und Verbindlichkeiten eines oder mehrerer übertragender offener Investmentvermögen auf ein anderes bestehendes übernehmendes Sondervermögen, auf einen anderen bestehenden übernehmenden EU-OGAW, auf eine andere bestehende übernehmende Investmentaktiengesellschaft mit veränderlichem Kapital oder auf eine andere bestehende übernehmende offene Investmentkommanditgesellschaft (Verschmelzung durch Aufnahme) oder
+
+b) durch Übertragung sämtlicher Vermögensgegenstände und Verbindlichkeiten zweier oder mehrerer übertragender offener Investmentvermögen auf ein neues, dadurch gegründetes übernehmendes Sondervermögen, auf einen neuen, dadurch gegründeten übernehmenden EU-OGAW, auf eine neue, dadurch gegründete übernehmende Investmentaktiengesellschaft mit veränderlichem Kapital oder auf eine neue, dadurch gegründete übernehmende offene Investmentkommanditgesellschaft (Verschmelzung durch Neugründung)
+
+jeweils gegen Gewährung von Anteilen oder Aktien des übernehmenden Investmentvermögens an die Anleger oder Aktionäre des übertragenden Investmentvermögens sowie gegebenenfalls einer Barzahlung in Höhe von nicht mehr als 10 Prozent des Wertes eines Anteils oder einer Aktie am übertragenden Investmentvermögen.
+
+37a. Zentralverwahrer ist ein Zentralverwahrer im Sinne von Artikel 2 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 909/2014.
 
 38. Zweigniederlassung ist in Bezug auf eine Verwaltungsgesellschaft eine Betriebsstelle, die einen rechtlich unselbstständigen Teil der Verwaltungsgesellschaft bildet und die die Dienstleistungen erbringt, für die der Verwaltungsgesellschaft eine Zulassung oder Genehmigung erteilt wurde; alle Betriebsstellen einer Verwaltungsgesellschaft mit satzungsmäßigem Sitz in einem anderen Mitgliedstaat der Europäischen Union, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat, die sich in ein und demselben Mitgliedstaat oder Vertragsstaat befinden, gelten als eine einzige Zweigniederlassung.
 
@@ -164,11 +290,27 @@
 
 (1) Dieses Gesetz ist nicht anzuwenden auf
 
-1. Holdinggesellschaften, die eine Beteiligung an einem oder mehreren anderen Unternehmen halten, a)deren Unternehmensgegenstand darin besteht, durch ihre Tochterunternehmen oder verbundenen Unternehmen oder Beteiligungen jeweils eine Geschäftsstrategie zu verfolgen, den langfristigen Wert der Tochterunternehmen, der verbundenen Unternehmen oder der Beteiligungen zu fördern, undb)die aa)entweder auf eigene Rechnung tätig sind und deren Anteile zum Handel auf einem organisierten Markt im Sinne des § 2 Absatz 11 des Wertpapierhandelsgesetzes in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, oderbb)ausweislich ihres Jahresberichts oder anderer amtlicher Unterlagen nicht mit dem Hauptzweck gegründet wurden, ihren Anlegern durch Veräußerung ihrer Tochterunternehmen oder verbundenen Unternehmen eine Rendite zu verschaffen; deren Unternehmensgegenstand darin besteht, durch ihre Tochterunternehmen oder verbundenen Unternehmen oder Beteiligungen jeweils eine Geschäftsstrategie zu verfolgen, den langfristigen Wert der Tochterunternehmen, der verbundenen Unternehmen oder der Beteiligungen zu fördern, und die aa)entweder auf eigene Rechnung tätig sind und deren Anteile zum Handel auf einem organisierten Markt im Sinne des § 2 Absatz 11 des Wertpapierhandelsgesetzes in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, oderbb)ausweislich ihres Jahresberichts oder anderer amtlicher Unterlagen nicht mit dem Hauptzweck gegründet wurden, ihren Anlegern durch Veräußerung ihrer Tochterunternehmen oder verbundenen Unternehmen eine Rendite zu verschaffen; entweder auf eigene Rechnung tätig sind und deren Anteile zum Handel auf einem organisierten Markt im Sinne des § 2 Absatz 11 des Wertpapierhandelsgesetzes in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, oder ausweislich ihres Jahresberichts oder anderer amtlicher Unterlagen nicht mit dem Hauptzweck gegründet wurden, ihren Anlegern durch Veräußerung ihrer Tochterunternehmen oder verbundenen Unternehmen eine Rendite zu verschaffen;
+1. Holdinggesellschaften, die eine Beteiligung an einem oder mehreren anderen Unternehmen halten,
 
-2. Einrichtungen der betrieblichen Altersversorgung, die unter die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. L 235 vom 23.9.2003, S. 10) fallen, gegebenenfalls einschließlich a)der in Artikel 2 Absatz 1 der Richtlinie 2003/41/EG aufgeführten zugelassenen Stellen, die für die Verwaltung solcher Einrichtungen verantwortlich und in ihrem Namen tätig sind, oderb)der nach Artikel 19 Absatz 1 der Richtlinie 2003/41/EG bestellten Vermögensverwalter, sofern sie nicht Investmentvermögen verwalten; der in Artikel 2 Absatz 1 der Richtlinie 2003/41/EG aufgeführten zugelassenen Stellen, die für die Verwaltung solcher Einrichtungen verantwortlich und in ihrem Namen tätig sind, oder der nach Artikel 19 Absatz 1 der Richtlinie 2003/41/EG bestellten Vermögensverwalter, sofern sie nicht Investmentvermögen verwalten;
+a) deren Unternehmensgegenstand darin besteht, durch ihre Tochterunternehmen oder verbundenen Unternehmen oder Beteiligungen jeweils eine Geschäftsstrategie zu verfolgen, den langfristigen Wert der Tochterunternehmen, der verbundenen Unternehmen oder der Beteiligungen zu fördern, und
 
-3. die Europäische Zentralbank, die Europäische Investitionsbank, der Europäische Investitionsfonds, die europäischen Entwicklungsfinanzierungsinstitute und bilaterale Entwicklungsbanken, die Weltbank, den Internationalen Währungsfonds und sonstige supranationale Einrichtungen und vergleichbare internationale Organisationen, soweit diese Einrichtungen oder Organisationen jeweils a)Investmentvermögen verwalten undb)diese Investmentvermögen im öffentlichen Interesse handeln; Investmentvermögen verwalten und diese Investmentvermögen im öffentlichen Interesse handeln;
+b) die
+
+aa) entweder auf eigene Rechnung tätig sind und deren Anteile zum Handel auf einem organisierten Markt im Sinne des § 2 Absatz 11 des Wertpapierhandelsgesetzes in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind, oder
+
+bb) ausweislich ihres Jahresberichts oder anderer amtlicher Unterlagen nicht mit dem Hauptzweck gegründet wurden, ihren Anlegern durch Veräußerung ihrer Tochterunternehmen oder verbundenen Unternehmen eine Rendite zu verschaffen;
+
+2. Einrichtungen der betrieblichen Altersversorgung, die unter die Richtlinie 2003/41/EG des Europäischen Parlaments und des Rates vom 3. Juni 2003 über die Tätigkeiten und die Beaufsichtigung von Einrichtungen der betrieblichen Altersversorgung (ABl. L 235 vom 23.9.2003, S. 10) fallen, gegebenenfalls einschließlich
+
+a) der in Artikel 2 Absatz 1 der Richtlinie 2003/41/EG aufgeführten zugelassenen Stellen, die für die Verwaltung solcher Einrichtungen verantwortlich und in ihrem Namen tätig sind, oder
+
+b) der nach Artikel 19 Absatz 1 der Richtlinie 2003/41/EG bestellten Vermögensverwalter, sofern sie nicht Investmentvermögen verwalten;
+
+3. die Europäische Zentralbank, die Europäische Investitionsbank, der Europäische Investitionsfonds, die europäischen Entwicklungsfinanzierungsinstitute und bilaterale Entwicklungsbanken, die Weltbank, den Internationalen Währungsfonds und sonstige supranationale Einrichtungen und vergleichbare internationale Organisationen, soweit diese Einrichtungen oder Organisationen jeweils
+
+a) Investmentvermögen verwalten und
+
+b) diese Investmentvermögen im öffentlichen Interesse handeln;
 
 4. nationale Zentralbanken;
 
@@ -182,7 +324,15 @@
 
 (3) Dieses Gesetz ist nicht anzuwenden auf AIF-Kapitalverwaltungsgesellschaften, soweit sie einen oder mehrere AIF verwalten, deren Anleger
 
-1. ausschließlich eine der folgenden Gesellschaften sind: a)die AIF-Kapitalverwaltungsgesellschaft selbst,b)eine Muttergesellschaft der AIF-Kapitalverwaltungsgesellschaft,c)eine Tochtergesellschaft der AIF-Kapitalverwaltungsgesellschaft oderd)eine andere Tochtergesellschaft einer Muttergesellschaft der AIF-Kapitalverwaltungsgesellschaft und die AIF-Kapitalverwaltungsgesellschaft selbst, eine Muttergesellschaft der AIF-Kapitalverwaltungsgesellschaft, eine Tochtergesellschaft der AIF-Kapitalverwaltungsgesellschaft oder eine andere Tochtergesellschaft einer Muttergesellschaft der AIF-Kapitalverwaltungsgesellschaft und
+1. ausschließlich eine der folgenden Gesellschaften sind:
+
+a) die AIF-Kapitalverwaltungsgesellschaft selbst,
+
+b) eine Muttergesellschaft der AIF-Kapitalverwaltungsgesellschaft,
+
+c) eine Tochtergesellschaft der AIF-Kapitalverwaltungsgesellschaft oder
+
+d) eine andere Tochtergesellschaft einer Muttergesellschaft der AIF-Kapitalverwaltungsgesellschaft und
 
 2. selbst keine AIF sind.
 
@@ -192,11 +342,25 @@
 
 2. § 20 Absatz 10 entsprechend,
 
-3. § 44 Absatz 1, 4 bis 9, die §§ 45 und 45a,
+3. die §§ 44 bis 45a,
 
-4. im Hinblick auf eine Vergabe von Gelddarlehen für Rechnung eines AIF § 20 Absatz 9 entsprechend, § 34 Absatz 6, § 282 Absatz 2 Satz 3 und § 285 Absatz 2 und 3 sowie im Hinblick auf eine Vergabe von Gelddarlehen nach § 285 Absatz 2 § 26 Absatz 1, 2 und 7 Satz 1, § 27 Absatz 1, 2 und 5, § 29 Absatz 1, 2, 5 und 5a, § 30 Absatz 1 bis 4 und § 286 und
+4. (weggefallen)
 
 5. im Hinblick auf die Verwaltung von Entwicklungsförderungsfonds gemäß Kapitel 3 Abschnitt 4 § 28a sowie abweichend von Nummer 4 § 20 Absatz 9a
+
+anzuwenden, wenn sie die Voraussetzungen des Satzes 2 erfüllt. Die Voraussetzungen sind:
+
+1. die AIF-Kapitalverwaltungsgesellschaft verwaltet entweder direkt oder indirekt über eine Gesellschaft, mit der die AIF-Kapitalverwaltungsgesellschaft über eine gemeinsame Geschäftsführung, ein gemeinsames Kontrollverhältnis oder durch eine wesentliche unmittelbare oder mittelbare Beteiligung verbunden ist, ausschließlich Spezial-AIF,
+
+2. die verwalteten Vermögensgegenstände der verwalteten Spezial-AIF
+
+a) überschreiten einschließlich der durch den Einsatz von Leverage erworbenen Vermögensgegenstände insgesamt nicht den Wert von 100 Millionen Euro oder
+
+b) überschreiten insgesamt nicht den Wert von 500 Millionen Euro, sofern für die Spezial-AIF kein Leverage eingesetzt wird und die Anleger für die Spezial-AIF keine Rücknahmerechte innerhalb von fünf Jahren nach Tätigung der ersten Anlage ausüben können, und
+
+3. die AIF-Kapitalverwaltungsgesellschaft hat nicht beschlossen, sich diesem Gesetz in seiner Gesamtheit zu unterwerfen.
+
+Die Berechnung der in Satz 2 Nummer 2 Buchstabe a und b genannten Schwellenwerte und die Behandlung von AIF-Kapitalverwaltungsgesellschaften im Sinne des Satzes 1, deren verwaltete Vermögensgegenstände innerhalb eines Kalenderjahres gelegentlich den betreffenden Schwellenwert über- oder unterschreiten, bestimmen sich nach den Artikeln 2 bis 5 der Delegierten Verordnung (EU) Nr. 231/2013. Ist die AIF-Kapitalverwaltungsgesellschaft zugleich nach Absatz 6 oder Absatz 7 registriert, darf sie abweichend von Satz 2 Nummer 1 außer Spezial-AIF auch die entsprechenden AIF verwalten.
 
 (4a) (weggefallen)
 
@@ -206,15 +370,19 @@
 
 (6) Auf eine AIF-Kapitalverwaltungsgesellschaft ist nur Kapitel 5 anzuwenden, wenn sie
 
-1. gemäß Artikel 14 der Verordnung (EU) Nr. 345/2013 des Europäischen Parlaments und des Rates vom 17. April 2013 über Europäische Risikokapitalfonds (ABl. L 115 vom 25.4.2013, S. 1) registriert ist und
+1. gemäß Artikel 14 der Verordnung (EU) Nr. 345/2013 registriert ist und
 
 2. nicht Artikel 2 Absatz 2 der Verordnung (EU) Nr. 345/2013 unterfällt.
 
+Ist eine AIF-Kapitalverwaltungsgesellschaft im Sinne des Satzes 1 eine externe Kapitalverwaltungsgesellschaft und hat sie zugleich eine Erlaubnis als externe OGAW-Kapitalverwaltungsgesellschaft nach den §§ 20 und 21, kann sie abweichend von Satz 1 neben Portfolios qualifizierter Risikokapitalfonds auch OGAW verwalten; in diesem Fall sind auf die AIF-Kapitalverwaltungsgesellschaft neben Kapitel 5 auch die für die Verwaltung von OGAW geltenden Vorschriften dieses Gesetzes anzuwenden.
+
 (7) Auf eine AIF-Kapitalverwaltungsgesellschaft ist nur Kapitel 6 anzuwenden, wenn sie
 
-1. gemäß Artikel 15 der Verordnung (EU) Nr. 346/2013 des Europäischen Parlaments und des Rates vom 17. April 2013 über Europäische Fonds für soziales Unternehmertum (ABl. L 115 vom 25.4.2013, S. 18) registriert ist und
+1. gemäß Artikel 15 der Verordnung (EU) Nr. 346/2013 registriert ist und
 
 2. nicht Artikel 2 Absatz 2 der Verordnung (EU) Nr. 346/2013 unterfällt.
+
+Ist eine AIF-Kapitalverwaltungsgesellschaft im Sinne des Satzes 1 eine externe Kapitalverwaltungsgesellschaft und hat sie zugleich eine Erlaubnis als externe OGAW-Kapitalverwaltungsgesellschaft nach den §§ 20 und 21, kann sie abweichend von Satz 1 neben Portfolios Europäischer Fonds für soziales Unternehmertum auch OGAW verwalten; in diesem Fall sind auf die AIF-Kapitalverwaltungsgesellschaft neben Kapitel 6 auch die für die Verwaltung von OGAW geltenden Vorschriften dieses Gesetzes anzuwenden.
 
 > (+++ § 2: Zur Anwendung vgl. § 5 Abs. 5a +++)
 
@@ -230,6 +398,8 @@
 
 (5) Die §§ 42 und 43 des Kreditwesengesetzes sind entsprechend anzuwenden.
 
+> (+++ § 3: Zur Anwendung vgl. § 5 Abs. 5a u. § 353 Abs. 5 +++) (+++ § 3 Abs. 1, 4 u. 5: Zur Anwendung vgl. § 51 Abs. 4 Satz 1, § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++)
+
 ### § 4 — Namensgebung; Fondskategorien
 
 (1) Die Bezeichnung des Sondervermögens, der Investmentaktiengesellschaft oder der Investmentkommanditgesellschaft darf nicht irreführen.
@@ -242,7 +412,7 @@
 
 (1) Die Bundesanstalt übt die Aufsicht nach den Vorschriften dieses Gesetzes aus.
 
-(2) Soweit die externe Kapitalverwaltungsgesellschaft Dienst- und Nebendienstleistungen im Sinne des § 20 Absatz 2 Nummer 1 bis 3 und Absatz 3 Nummer 2 bis 5 erbringt, gelten die §§ 63 bis 68, 70, 80, 82 Absatz 1 bis 9 und 13, die §§ 83 und 84 des Wertpapierhandelsgesetzes entsprechend. Soweit die externe Kapitalverwaltungsgesellschaft in den Fällen des Satzes 1 nur Dienst- und Nebendienstleistungen im Sinne des § 20 Absatz 2 Nummer 1 und 2 oder Absatz 3 Nummer 2, 3 und 5 erbringt, muss sie zusätzlich zu den Anforderungen gemäß § 25 Absatz 1 Nummer 1 Buchstabe b mit einem Anfangskapital in Höhe der Hälfte des in § 17 Absatz 1 Nummer 2 des Wertpapierinstitutsgesetzes genannten Betrages ausgestattet sein. Soweit sie auch die Dienst- und Nebendienstleistung im Sinne des § 20 Absatz 2 Nummer 3 oder Absatz 3 Nummer 4 erbringt, muss die externe Kapitalverwaltungsgesellschaft zusätzlich zu den Anforderungen gemäß § 25 Absatz 1 Nummer 1 Buchstabe b mit einem Anfangskapital in Höhe der Hälfte des in § 17 Absatz 1 Nummer 3 des Wertpapierinstitutsgesetzes genannten Betrages ausgestattet sein.
+(2) Soweit die externe Kapitalverwaltungsgesellschaft die in § 20 Absatz 2 Nummer 1 bis 3, 8 und 10 und Absatz 3 Nummer 2 bis 5 und 11 genannten Dienst- und Nebendienstleistungen in Bezug auf eines oder mehrere der in Anhang I Abschnitt C der Richtlinie 2014/65/EU aufgeführten Instrumente erbringt, gelten § 63 Absatz 1 bis 12 Satz 1, 2 und 6 sowie Absatz 14, § 64 Absatz 1 Satz 1 und 2 sowie Absatz 3 bis 8, die §§ 66, 67, 70, 80 Absatz 1 Satz 1 und 2 Nummer 1 und 2 sowie Absatz 9 bis 11, § 83 Absatz 1 bis 8, § 84 Absatz 1, 4 und 7 sowie § 87 Absatz 1 und 2 des Wertpapierhandelsgesetzes entsprechend. Soweit die externe Kapitalverwaltungsgesellschaft in den Fällen des Satzes 1 nur Dienst- und Nebendienstleistungen im Sinne des § 20 Absatz 2 Nummer 1 und 2 oder Absatz 3 Nummer 2, 3 und 5 erbringt, muss sie zusätzlich zu den Anforderungen gemäß § 25 Absatz 1 Nummer 1 Buchstabe b mit einem Anfangskapital in Höhe der Hälfte des in § 17 Absatz 1 Nummer 2 des Wertpapierinstitutsgesetzes genannten Betrages ausgestattet sein. Soweit sie auch die Dienst- und Nebendienstleistung im Sinne des § 20 Absatz 2 Nummer 3 oder Absatz 3 Nummer 4 erbringt, muss die externe Kapitalverwaltungsgesellschaft zusätzlich zu den Anforderungen gemäß § 25 Absatz 1 Nummer 1 Buchstabe b mit einem Anfangskapital in Höhe der Hälfte des in § 17 Absatz 1 Nummer 3 des Wertpapierinstitutsgesetzes genannten Betrages ausgestattet sein. Satz 1 gilt für die in § 20 Absatz 2 Satz 1 Nummer 10 und Absatz 3 Satz 1 Nummer 11 genannten Nebendienstleistungen nur, wenn und soweit sich diese auf die in § 20 Absatz 2 Satz 1 Nummer 1 bis 3 und 8 oder auf die in § 20 Absatz 3 Satz 1 Nummer 2 bis 5 genannten Dienst- und Nebendienstleistungen beziehen.
 
 (3) Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein inländisches Unternehmen den Vorschriften dieses Gesetzes unterliegt oder dass ein Investmentvermögen im Sinne des § 1 Absatz 1 vorliegt. Ihre Entscheidung bindet die Verwaltungsbehörden.
 
@@ -256,6 +426,8 @@
 
 3. nach dem Zeitpunkt nach Nummer 2 die Einhaltung der §§ 322 und 324 bis 328
 
+durch die Verwaltungsgesellschaften und durch andere von der Bundesanstalt beaufsichtigte Unternehmen.
+
 (5a) Für Kapitalverwaltungsgesellschaften ist die Bundesanstalt sektoral zuständige Behörde im Sinne des Artikels 25a der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über Ratingagenturen (ABl. L 302 vom 17.11.2009, S. 1), die zuletzt durch die Verordnung (EU) Nr. 462/2013 (ABl. L 146 vom 31.5.2013, S. 1) geändert worden ist, in der jeweils geltenden Fassung. Soweit in der Verordnung (EG) Nr. 1060/2009 oder den auf ihrer Grundlage erlassenen Rechtsakten nichts Abweichendes geregelt ist, sind für die Ausübung ihrer diesbezüglichen Aufsicht die §§ 1 bis 16, mit Ausnahme von § 8 Satz 2 dieses Gesetzes in Verbindung mit § 9 Absatz 1 Satz 4 des Kreditwesengesetzes, entsprechend anzuwenden.
 
 (6) Die Bundesanstalt überwacht die Einhaltung der Verbote und Gebote dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Bestimmungen und kann Anordnungen treffen, die zu ihrer Durchsetzung geeignet und erforderlich sind. Die Bundesanstalt ist ferner befugt, im Rahmen der Aufsicht alle Anordnungen zu treffen, die erforderlich und geeignet sind, um die Einhaltung der in den Anlagebedingungen, der Satzung oder dem Gesellschaftsvertrag vorgesehenen Regelungen sicherzustellen. Soweit Anhaltspunkte dafür vorliegen, dass dies für die Überwachung eines Verbots oder Gebots dieses Gesetzes erforderlich ist, kann die Bundesanstalt dabei insbesondere
@@ -263,6 +435,8 @@
 1. von jedermann Auskünfte einholen, die Vorlage von Unterlagen und die Überlassung von Kopien verlangen, Personen laden und vernehmen sowie
 
 2. bereits existierende Aufzeichnungen von Telefongesprächen und Datenübermittlungen anfordern; das Grundrecht des Artikels 10 des Grundgesetzes wird insoweit eingeschränkt.
+
+Sofern aus Aufzeichnungen von Telefongesprächen Daten aus dem Kernbereich privater Lebensgestaltung erlangt werden, dürfen diese nicht gespeichert, verwertet oder weitergegeben werden und sind unverzüglich zu löschen. Die Wirtschaftsprüfer haben der Bundesanstalt auf Verlangen Auskünfte zu erteilen und Unterlagen vorzulegen, soweit dies zur Prüfung erforderlich ist; die Auskunftspflicht der Abschlussprüfer beschränkt sich auf Tatsachen, die ihnen im Rahmen der Prüfung bekannt geworden sind. Für das Recht zur Auskunftsverweigerung und die Belehrungspflicht gilt § 6 Absatz 15 des Wertpapierhandelsgesetzes entsprechend. Die Bundesanstalt hat im Rahmen der ihr zugewiesenen Aufgaben Missständen entgegenzuwirken, welche die ordnungsgemäße Verwaltung von Investmentvermögen, den Vertrieb von Investmentvermögen, die ordnungsgemäße Erbringung von Dienstleistungen oder Nebendienstleistungen nach § 20 Absatz 2 und 3 oder die Tätigkeit einer Verwahrstelle nach diesem Gesetz beeinträchtigen oder erhebliche Nachteile für den Finanzmarkt oder den Markt für ein Finanzinstrument bewirken können. Die Bundesanstalt kann Anordnungen treffen, die geeignet und erforderlich sind, diese Missstände zu beseitigen oder zu verhindern.
 
 (6a) Die Bundesanstalt ist die nach diesem Gesetz zuständige Behörde im Sinne der Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates vom 26. November 2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) (ABl. L 352 vom 9.12.2014, S. 1, L 358 vom 13.12.2014, S. 50) für Verwaltungsgesellschaften, die PRIIP im Sinne des Artikels 4 Nummer 3 dieser Verordnung herstellen, verkaufen oder über diese beraten, sofern es sich bei diesen PRIIP zugleich um Investmentvermögen handelt. Die Bundesanstalt kann gegenüber jeder Verwaltungsgesellschaft, die über ein PRIIP im Sinne des Artikels 4 Nummer 3 der Verordnung (EU) Nr. 1286/2014 berät oder es verkauft oder die Hersteller von PRIIP im Sinne des Artikels 4 Nummer 4 der Verordnung (EU) Nr. 1286/2014 ist, alle Maßnahmen treffen, die geeignet und erforderlich sind, um die Einhaltung der Anforderungen der Verordnung (EU) Nr. 1286/2014 und der auf Grundlage dieser Verordnung erlassenen delegierten Rechtsakte der Europäischen Kommission und technischen Regulierungsstandards zu überwachen. Insbesondere kann sie
 
@@ -284,7 +458,7 @@
 
 (8) Von einer EU-AIF-Verwaltungsgesellschaft oder einer ausländischen AIF-Verwaltungsgesellschaft, die im Inland AIF verwaltet oder vertreibt, kann die Bundesanstalt die Vorlage der Informationen verlangen, die erforderlich sind, um zu überprüfen, ob die maßgeblichen Bestimmungen, für deren Überwachung die Bundesanstalt verantwortlich ist, durch die EU-AIF-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft eingehalten werden. Satz 1 gilt für EU-OGAW-Verwaltungsgesellschaften, die im Inland OGAW verwalten, entsprechend.
 
-(8a) Die Bundesanstalt kann gegenüber Kapitalverwaltungsgesellschaften, die für Rechnung eines AIF Gelddarlehen gewähren, im Wege der Allgemeinverfügung Beschränkungen bei der Vergabe von Darlehen zum Bau oder zum Erwerb von im Inland belegenen Wohnimmobilien festlegen, wenn und soweit dies erforderlich ist, um einer Störung der Funktionsfähigkeit des inländischen Finanzsystems oder einer Gefährdung der Finanzstabilität im Inland entgegenzuwirken. § 48u Absatz 1 Satz 2 bis 5 und Absatz 2 bis 4 und 6 des Kreditwesengesetzes gilt entsprechend. Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Regelungen nach Maßgabe des entsprechend anzuwendenden § 48u Absatz 5 Nummer 1 bis 5 des Kreditwesengesetzes zu erlassen.
+(8a) Die Bundesanstalt kann gegenüber Kapitalverwaltungsgesellschaften, die für Rechnung eines AIF Kredite vergeben, im Wege der Allgemeinverfügung Beschränkungen bei der Vergabe von Krediten zum Bau oder zum Erwerb von im Inland belegenen Wohnimmobilien festlegen, wenn und soweit dies erforderlich ist, um einer Störung der Funktionsfähigkeit des inländischen Finanzsystems oder einer Gefährdung der Finanzstabilität im Inland entgegenzuwirken. § 48u Absatz 1 Satz 2 bis 5 und Absatz 2 bis 4 und 6 des Kreditwesengesetzes gilt entsprechend. Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Regelungen nach Maßgabe des entsprechend anzuwendenden § 48u Absatz 5 Nummer 1 bis 5 des Kreditwesengesetzes zu erlassen.
 
 (9) Die Bundesanstalt ist zuständige Behörde im Sinne der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates vom 25. November 2015 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 337 vom 23.12.2015, S. 1), soweit diese Verordnung Rechte und Pflichten enthält, die die Verwaltungsgesellschaften und Investmentvermögen im Sinne dieses Gesetzes betreffen. Die Bundesanstalt ist befugt, alle Maßnahmen zu treffen, die geeignet und erforderlich sind, um zu überwachen, ob die Verordnung (EU) 2015/2365 und die auf ihrer Grundlage erlassenen delegierten Rechtsakte und technischen Regulierungsstandards der Europäischen Kommission eingehalten werden. Insbesondere kann sie die in den Artikeln 22 und 28 der Verordnung (EU) 2015/2365 genannten Befugnisse und die Befugnisse, auf die dort verwiesen wird, ausüben.
 
@@ -310,6 +484,8 @@
 
 4. Korrektur- und Abhilfemaßnahmen vorzunehmen.
 
+Die Bundesanstalt kann Untersuchungen über die Einhaltung der Vorgaben der Verordnung (EU) 2022/2554 im Anwendungsbereich dieses Gesetzes vornehmen. Unbeschadet sonstiger in diesem Gesetz geregelter Befugnisse kann die Bundesanstalt zu diesem Zweck Mitglieder der Organe einer Kapitalverwaltungsgesellschaft zu einer Befragung vorladen, damit diese mündliche oder schriftliche Erklärungen zu Sachverhalten oder Unterlagen abgeben, die mit Gegenstand und Zweck der Untersuchung in Zusammenhang stehen, und die mündlichen Erklärungen aufzeichnen. Für das Recht zur Auskunftsverweigerung und die Belehrungspflicht gilt § 6 Absatz 15 des Wertpapierhandelsgesetzes entsprechend.
+
 > (+++ § 5: Zur Anwendung vgl. § 5 Abs. 5a u. § 353 Abs. 5 +++)
 
 ### § 6 — Besondere Aufgaben
@@ -320,7 +496,7 @@
 
 ### § 7 — Sofortige Vollziehbarkeit
 
-(1) Widerspruch und Anfechtungsklage gegen Maßnahmen der Bundesanstalt einschließlich der Androhung und Festsetzung von Zwangsmitteln auf Grundlage von § 5 Absatz 5a und 15, der §§ 6, 14, 15, 16, 19 Absatz 2 und 3, §§ 39, 40, 41, 42, 44 Absatz 5, § 68 Absatz 7, § 113 Absatz 2 und 3, § 311 Absatz 1 und 3 Satz 1 Nummer 1, § 314 Absatz 1 und 2, § 329 Absatz 2 Satz 3 Nummer 2 Buchstabe c und § 330 Absatz 2 Satz 3 Nummer 2 Buchstabe c haben keine aufschiebende Wirkung.
+(1) Widerspruch und Anfechtungsklage gegen Maßnahmen der Bundesanstalt einschließlich der Androhung und Festsetzung von Zwangsmitteln auf der Grundlage von § 5 Absatz 5a und 15, der §§ 6, 14, 15, 16 und 19 Absatz 2 und 3, von § 36 Absatz 5a, der §§ 39, 40, 40a, 41, 42 und 44 Absatz 5, von § 68 Absatz 7, § 113 Absatz 2 und 3, § 311 Absatz 1 und 3 Satz 1 Nummer 1, § 314 Absatz 1 und 2, § 329 Absatz 2 Satz 3 Nummer 2 Buchstabe c und § 330 Absatz 2 Satz 3 Nummer 2 Buchstabe c haben keine aufschiebende Wirkung.
 
 (2) Ergreift die Bundesanstalt gemäß den §§ 5, 11 Absatz 4 oder 6, § 311 Absatz 1 und 3 Satz 1 Nummer 1, § 314, § 316 Absatz 3 Satz 2 auch in Verbindung mit § 320 Absatz 2 oder § 330 Absatz 4, oder gemäß § 321 Absatz 3 Satz 2 auch in Verbindung mit § 322 Absatz 4, § 325 Absatz 2, § 326 Absatz 3 oder § 329 Absatz 4 zum Schutz der Anleger Maßnahmen, einschließlich einer Untersagung des Vertriebs von Anteilen oder Aktien an AIF, die im Geltungsbereich dieses Gesetzes vertrieben werden, haben Widerspruch und Anfechtungsklage gegen diese Maßnahmen einschließlich der Androhung und Festsetzung von Zwangsmitteln ebenfalls keine aufschiebende Wirkung.
 
@@ -338,9 +514,37 @@
 
 (1) Verwaltungsgesellschaften, Investmentgesellschaften, Verwahrstellen, interessierte Erwerber nach § 19 Absatz 1 Satz 1 oder Inhaber bedeutender Beteiligungen haben elektronisch über das Verfahren gemäß Absatz 2 zu übermitteln:
 
-1. Anzeigen gemäß § 18 Absatz 4 Satz 2, § 19 Absatz 1 Satz 1 und Absatz 5, § 34, § 38 Absatz 2 Satz 1 in Verbindung mit § 28 Absatz 1 Satz 1 des Kreditwesengesetzes, § 49 Absatz 1, 4 Satz 1, Absatz 5 Satz 1, Absatz 6 Satz 4, § 51 Absatz 2 Satz 3 und Absatz 3 Satz 3, § 53 Absatz 1 und 5, § 65 Absatz 5, § 80 Absatz 3 Satz 4, § 100 Absatz 3 Satz 4, § 112 Absatz 1 Satz 5 Nummer 2 Buchstabe b, § 114 Satz 1, § 121 Absatz 2 Satz 5 in Verbindung mit § 28 Absatz 1 Satz 1 des Kreditwesengesetzes, § 129 Absatz 2 Satz 1, § 130 Satz 1, § 144 Satz 5 Nummer 2 Buchstabe b, § 145 Satz 1, § 154 Absatz 2 Satz 1 Nummer 1, § 155 Satz 1, § 200 Absatz 4, auch in Verbindung mit § 204 Absatz 1, § 295a Absatz 4, § 295b Absatz 2 Satz 2, § 306b Absatz 4 Satz 1, Absatz 5, § 312 Absatz 1 und 4 Satz 3, § 312 Absatz 6a, § 313a Absatz 3 und Absatz 5 Satz 1, § 316 Absatz 1, 2 und 4, § 320 Absatz 1, 2 in Verbindung mit § 316 Absatz 2, § 320 Absatz 4 in Verbindung mit § 316 Absatz 4, § 321 Absatz 1, 2 und 4, § 329 Absatz 2, 4 in Verbindung mit § 321 Absatz 2 und 3 Satz 3, § 330 Absatz 2 und 4 in Verbindung mit § 316 Absatz 2 und 3, § 330a Absatz 2, § 331 Absatz 1 und 7 Satz 1, § 331a Absatz 3, § 337 Absatz 1 Nummer 2 in Verbindung mit Artikel 15 der Verordnung (EU) Nr. 345/2013, § 338 Absatz 1 Nummer 2 in Verbindung mit Artikel 16 der Verordnung (EU) Nr. 346/2013 sowie die Unterlagen und Informationen, die gegebenenfalls im Rahmen des mit der Anzeige begonnenen Verwaltungsverfahrens einzureichen sind,
+1. Anzeigen gemäß § 18 Absatz 4 Satz 2, § 19 Absatz 1 Satz 1 und Absatz 5, den §§ 34 und 38 Absatz 2 Satz 1 in Verbindung mit § 28 Absatz 1 Satz 1 des Kreditwesengesetzes, § 49 Absatz 1, 4 Satz 1, Absatz 5 Satz 1, Absatz 6 Satz 4, § 51 Absatz 2 Satz 3 und Absatz 3 Satz 3, § 53 Absatz 1 und 5, § 65 Absatz 5, § 80 Absatz 3 Satz 4, § 100 Absatz 3 Satz 4, § 112 Absatz 1 Satz 5 Nummer 2 Buchstabe b, § 114 Satz 1, § 119 Absatz 2 Satz 2, § 121 Absatz 2 Satz 5 in Verbindung mit § 28 Absatz 1 Satz 1 des Kreditwesengesetzes, § 129 Absatz 2 Satz 1, § 130 Satz 1, § 144 Satz 5 Nummer 2 Buchstabe b, § 145 Satz 1, § 147 Absatz 2 Satz 2, § 153 Absatz 2 Satz 2, § 154 Absatz 2 Satz 1 Nummer 1, § 155 Satz 1, § 200 Absatz 4, auch in Verbindung mit § 204 Absatz 1, § 295a Absatz 4, § 295b Absatz 2 Satz 2, § 306b Absatz 4 Satz 1, § 312 Absatz 1 und 4 Satz 3, § 312 Absatz 6a, § 313a Absatz 3 und 5 Satz 1, § 316 Absatz 1, 2 und 4, § 320 Absatz 1, 2 in Verbindung mit § 316 Absatz 2, § 320 Absatz 4 in Verbindung mit § 316 Absatz 4, § 321 Absatz 1, 2 und 4, § 329 Absatz 2, 4 in Verbindung mit § 321 Absatz 2 und 3 Satz 3, § 330 Absatz 2 und 4 in Verbindung mit § 316 Absatz 2 und 3, § 330a Absatz 2, § 331 Absatz 1 und 7 Satz 1, § 331a Absatz 3, § 337 Absatz 1 Nummer 2 in Verbindung mit Artikel 15 der Verordnung (EU) Nr. 345/2013, § 338 Absatz 1 Nummer 2 in Verbindung mit Artikel 16 der Verordnung (EU) Nr. 346/2013 sowie die Unterlagen und Informationen, die gegebenenfalls im Rahmen des mit der Anzeige begonnenen Verwaltungsverfahrens einzureichen sind,
 
-2. Anträge aufa)Erlaubniserteilungen gemäß § 20 Absatz 1 Satz 1, Absatz 2 und 3, § 58 Absatz 1, § 113 Absatz 1 Satz 1,b)Genehmigungen gemäß § 36 Absatz 1 Satz 1 Nummer 3, § 69 Absatz 1 Satz 1 und Absatz 4 Satz 2, auch in Verbindung mit § 87, § 96 Absatz 2 Satz 3, § 100 Absatz 3 Satz 1, § 100b Absatz 1 Satz 1 oder Absatz 4, § 110 Absatz 4, § 163 Absatz 1 Satz 1, § 117 Absatz 5 Satz 3, § 171 Absatz 1 und 4, § 178 Absatz 2, § 179 Absatz 2, § 182 Absatz 1 und 2, auch in Verbindung mit den §§ 191, 267 Absatz 1, § 272a Absatz 1 Satz 2, Absatz 4 Satz 1, § 272g Absatz 2,c)Zulassungen gemäß § 338a in Verbindung mit Artikel 5 Absatz 1 und 2 der Verordnung (EU) 2015/760,d)Befreiungen gemäß § 38 Absatz 4 Satz 6,e)Registrierungen gemäß § 44 Absatz 4 Satz 1, auch in Verbindung mit § 337 Absatz 1 Nummer 1 oder § 338 Absatz 1 Nummer 1, und Artikel 6 der Verordnung (EU) 2019/1238 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über ein Paneuropäisches Privates Pensionsprodukt (PEPP) (ABl. L 198 vom 25.7.2019, S. 1),f)Bestätigungen gemäß § 163 Absatz 2 Satz 6, § 171 Absatz 5 Satz 5, 178 Absatz 3 Satz 5, 179 Absatz 4 Satz 5, § 330a Absatz 3 Satz 2 sowie nach § 10 Absatz 2 Satz 2 der Derivateverordnung,g)Zustimmungen gemäß § 163 Absatz 4 Satz 7, § 239 Absatz 2,h)Bescheinigungen gemäß § 171 Absatz 6 Satz 1, § 246 Absatz 2, § 264 Absatz 2, § 312 Absatz 6, § 335 Absatz 1 und 2,i)Gestattungen gemäß Artikel 14 Absatz 4 und 5 der Delegierten Verordnung (EU) Nr. 231/2013, Erlaubniserteilungen gemäß § 20 Absatz 1 Satz 1, Absatz 2 und 3, § 58 Absatz 1, § 113 Absatz 1 Satz 1, Genehmigungen gemäß § 36 Absatz 1 Satz 1 Nummer 3, § 69 Absatz 1 Satz 1 und Absatz 4 Satz 2, auch in Verbindung mit § 87, § 96 Absatz 2 Satz 3, § 100 Absatz 3 Satz 1, § 100b Absatz 1 Satz 1 oder Absatz 4, § 110 Absatz 4, § 163 Absatz 1 Satz 1, § 117 Absatz 5 Satz 3, § 171 Absatz 1 und 4, § 178 Absatz 2, § 179 Absatz 2, § 182 Absatz 1 und 2, auch in Verbindung mit den §§ 191, 267 Absatz 1, § 272a Absatz 1 Satz 2, Absatz 4 Satz 1, § 272g Absatz 2, Zulassungen gemäß § 338a in Verbindung mit Artikel 5 Absatz 1 und 2 der Verordnung (EU) 2015/760, Befreiungen gemäß § 38 Absatz 4 Satz 6, Registrierungen gemäß § 44 Absatz 4 Satz 1, auch in Verbindung mit § 337 Absatz 1 Nummer 1 oder § 338 Absatz 1 Nummer 1, und Artikel 6 der Verordnung (EU) 2019/1238 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über ein Paneuropäisches Privates Pensionsprodukt (PEPP) (ABl. L 198 vom 25.7.2019, S. 1), Bestätigungen gemäß § 163 Absatz 2 Satz 6, § 171 Absatz 5 Satz 5, 178 Absatz 3 Satz 5, 179 Absatz 4 Satz 5, § 330a Absatz 3 Satz 2 sowie nach § 10 Absatz 2 Satz 2 der Derivateverordnung, Zustimmungen gemäß § 163 Absatz 4 Satz 7, § 239 Absatz 2, Bescheinigungen gemäß § 171 Absatz 6 Satz 1, § 246 Absatz 2, § 264 Absatz 2, § 312 Absatz 6, § 335 Absatz 1 und 2, Gestattungen gemäß Artikel 14 Absatz 4 und 5 der Delegierten Verordnung (EU) Nr. 231/2013,
+2. Anträge auf
+
+a) Erlaubniserteilungen gemäß § 20 Absatz 1 Satz 1, Absatz 2 und 3, § 58 Absatz 1, § 113 Absatz 1 Satz 1,
+
+b) Genehmigungen gemäß § 36 Absatz 1 Satz 1 Nummer 3, § 69 Absatz 1 Satz 1 und Absatz 4 Satz 2, auch in Verbindung mit § 87, § 96 Absatz 2 Satz 3, § 100 Absatz 3 Satz 1, § 100b Absatz 1 Satz 1 oder Absatz 4, § 110 Absatz 4, § 163 Absatz 1 Satz 1, § 117 Absatz 5 Satz 3, § 171 Absatz 1 und 4, § 178 Absatz 2, § 179 Absatz 2, § 182 Absatz 1 und 2, auch in Verbindung mit den §§ 191, 267 Absatz 1, § 272a Absatz 1 Satz 2, Absatz 4 Satz 1, § 272g Absatz 2,
+
+c) Zulassungen gemäß § 338a in Verbindung mit Artikel 5 Absatz 1 und 2 der Verordnung (EU) 2015/760,
+
+d) Befreiungen gemäß § 38 Absatz 4 Satz 6,
+
+e) Registrierungen gemäß § 44 Absatz 4 Satz 1, auch in Verbindung mit § 337 Absatz 1 Nummer 1 oder § 338 Absatz 1 Nummer 1, und Artikel 6 der Verordnung (EU) 2019/1238 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über ein Paneuropäisches Privates Pensionsprodukt (PEPP) (ABl. L 198 vom 25.7.2019, S. 1),
+
+f) Bestätigungen gemäß § 163 Absatz 2 Satz 6, § 171 Absatz 5 Satz 5, 178 Absatz 3 Satz 5, 179 Absatz 4 Satz 5, § 330a Absatz 3 Satz 2 sowie nach § 10 Absatz 2 Satz 2 der Derivateverordnung,
+
+g) Zustimmungen gemäß § 163 Absatz 4 Satz 7, § 239 Absatz 2,
+
+h) Bescheinigungen gemäß § 171 Absatz 6 Satz 1, § 246 Absatz 2, § 264 Absatz 2, § 312 Absatz 6, § 335 Absatz 1 und 2,
+
+i) Gestattungen gemäß Artikel 14 Absatz 4 und 5 der Delegierten Verordnung (EU) Nr. 231/2013,
+
+sowie die Unterlagen und Informationen, die gegebenenfalls im Rahmen des mit einem solchen Antrag begonnenen Verwaltungsverfahrens einzureichen sind,
+
+3. Mitteilungen gemäß § 44 Absatz 1 Satz 1 Nummer 5, § 61 Absatz 1 Satz 2 bis 4, § 80 Absatz 4 Satz 1, § 176 Absatz 3 Satz 1 und Absatz 6 Satz 2, § 178 Absatz 5 Satz 1, § 179 Absatz 6, § 215 Absatz 1, auch in Verbindung mit § 263 Absatz 2 oder mit § 274 Satz 1, § 216 Absatz 5, auch in Verbindung mit § 271 Absatz 4 sowie mit § 278 oder mit § 286 Absatz 1, § 272e Absatz 3, § 272g Absatz 5 und 6 Satz 2, § 289, § 312 Absatz 6a Satz 1, § 330a Absatz 2 Satz 2 Nummer 2 und Artikel 4 Absatz 2 und 3 der Delegierten Verordnung (EU) Nr. 231/2013,
+
+4. Berichte, Unterlagen und Informationen nach § 38 Absatz 1 Satz 2, § 65 Absatz 1 und 2, § 96 Absatz 2 Satz 4, § 117 Absatz 5 Satz 4, § 132 Absatz 2 Satz 2, § 164 Absatz 4 und 5, § 173 Absatz 5, § 179 Absatz 1 Satz 2, § 186 Absatz 4 Satz 1, § 187 Absatz 3, auch in Verbindung mit § 191, § 215 Absatz 1, § 226, § 263 Absatz 2, § 273 Satz 2, § 272b Absatz 5, § 274 Satz 1, § 290 Absatz 1 Nummer 3, Absatz 5, § 313a Absatz 5 Satz 1, Artikel 5 Absatz 5 der Delegierten Verordnung (EU) Nr. 231/2013, Artikel 12 Absatz 1 Satz 1 und Absatz 2 der Verordnung (EU) Nr. 345/2013, Artikel 13 Absatz 1 der Verordnung (EU) Nr. 346/2013 und
+
+5. Nachweise gemäß § 315 Absatz 1 Satz 1, Absatz 2 Satz 2 und gemäß § 250 Absatz 2 Satz 3
+
+elektronisch über das Verfahren gemäß Absatz 2 zu übermitteln.
 
 (2) Verwaltungsgesellschaften, extern verwaltete OGAW-Investmentaktiengesellschaften und Verwahrstellen sind verpflichtet, für die elektronische Übermittlung von in Absatz 1 aufgeführten Anzeigen, Anträgen, Mitteilungen, Berichten, Unterlagen, Informationen und Nachweise ein von der Bundesanstalt bereitgestelltes elektronisches Kommunikationsverfahren zu nutzen und hierfür den elektronischen Zugang einzurichten. Sie haben sicherzustellen, dass regelmäßig, spätestens alle fünf Kalendertage, überprüft wird, ob ihnen Mitteilungen über das elektronische Kommunikationsverfahren bereitgestellt wurden. Dies gilt auch für Verwaltungsakte, die gemäß § 4f des Finanzdienstleistungsaufsichtsgesetzes elektronisch bekanntgegeben oder gemäß § 4g des Finanzdienstleistungsaufsichtsgesetzes elektronisch zugestellt werden. Verwaltungsgesellschaften, extern verwaltete OGAW-Investmentaktiengesellschaften und Verwahrstellen können für die elektronische Kommunikation gegenüber der Bundesanstalt auch Bevollmächtigte einsetzen.
 
@@ -349,6 +553,8 @@
 1. zum Inhalt und zur Form der Anzeigen, Anträge, Mitteilungen, Unterlagen und Informationen nach Absatz 1 sowie zu den beizufügenden Unterlagen und
 
 2. zum Zugang zum elektronischen Kommunikationsverfahren und dessen Nutzung sowie zu den Datenformaten für Anzeigen, Anträge, Mitteilungen, Berichte, Unterlagen, Informationen und Nachweise nach Absatz 2.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 8 — Verschwiegenheitspflicht
 
@@ -360,7 +566,7 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 (1) Die Bundesanstalt arbeitet eng mit der Europäischen Wertpapier- und Marktaufsichtsbehörde, dem Europäischen Ausschuss für Systemrisiken und den zuständigen Stellen der Europäischen Union, der anderen Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zusammen. Sie übermittelt ihnen unverzüglich Auskünfte und Informationen, wenn dies zur Wahrnehmung der in der Richtlinie 2009/65/EG oder der in der Richtlinie 2011/61/EU festgelegten Aufgaben und Befugnisse oder der durch nationale Rechtsvorschriften übertragenen Befugnisse erforderlich ist. Für die Übermittlung personenbezogener Daten an die zuständigen Stellen durch die Bundesanstalt gelten die allgemeinen datenschutzrechtlichen Vorschriften. Personenbezogene Daten, die automatisiert verarbeitet oder in nicht automatisierten Dateien gespeichert sind, sind zu löschen, wenn ihre Kenntnis für die Bundesanstalt zur Erfüllung der in ihrer Zuständigkeit liegenden Aufgaben nicht mehr erforderlich ist, spätestens jedoch nach fünf Jahren.
 
-(2) Mitteilungen der zuständigen Stellen eines anderen Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder der Europäischen Wertpapier- und Marktaufsichtsbehörde dürfen nur für folgende Zwecke verwendet werden:
+(2) Mitteilungen der zuständigen Stellen eines anderen Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, der Europäischen Wertpapier- und Marktaufsichtsbehörde der Europäischen Bankenaufsichtsbehörde, der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung und des Europäischen Ausschusses für Systemrisiken dürfen nur für folgende Zwecke verwendet werden:
 
 1. zur Erfüllung der der Bundesanstalt obliegenden Aufgaben,
 
@@ -370,15 +576,29 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 4. im Rahmen von Verfahren vor Verwaltungsgerichten, Insolvenzgerichten, Staatsanwaltschaften oder vor Gerichten, die für Straf- und Bußgeldsachen zuständig sind.
 
+Die Bundesanstalt darf diese Informationen unter Beachtung der Zweckbestimmung der übermittelnden Stelle der Deutschen Bundesbank mitteilen, sofern dies für die Erfüllung der Aufgaben der Deutschen Bundesbank erforderlich ist. Eine anderweitige Verwendung der Informationen ist nur mit Zustimmung der übermittelnden Stelle zulässig.
+
+(2a) Informationen der zuständigen Stellen eines anderen Mitgliedstaates der Europäischen Union, eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, der Europäischen Wertpapier- und Marktaufsichtsbehörde, der Europäischen Bankenaufsichtsbehörde, der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung und des Europäischen Ausschusses für Systemrisiken sind als vertraulich zu betrachten, es sei denn,
+
+1. die betreffende Behörde oder Stelle erklärt zum Zeitpunkt der Mitteilung, dass diese Informationen offengelegt werden können;
+
+2. die Offenlegung ist für ein Gerichtsverfahren erforderlich oder
+
+3. die offengelegten Informationen werden in einer Zusammenfassung oder in einer aggregierten Form verwendet, bei der die einzelnen Finanzmarktteilnehmer nicht identifiziert werden können.
+
+(2b) Absatz 2 Satz 4 und § 8 stehen dem Informationsaustausch zwischen der Bundesanstalt und Finanzbehörden im Sinne von § 6 Absatz 2 der Abgabenordnung nicht entgegen. Stammen die Informationen aus einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, so dürfen sie nur mit ausdrücklicher Zustimmung der zuständigen Behörden, die sie offengelegt haben, nach Satz 1 weitergegeben werden.
+
 (3) Die Bundesanstalt übermittelt Informationen an die zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die Europäische Wertpapier- und Marktaufsichtsbehörde und den Europäischen Ausschuss für Systemrisiken, soweit dies erforderlich ist, um
 
 1. die Geschäfte einzelner oder aller AIF-Kapitalverwaltungsgesellschaften, EU-AIF-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften zu überwachen und
 
 2. auf mögliche Auswirkungen dieser Geschäfte auf die Stabilität systemrelevanter Finanzinstitute und das ordnungsgemäße Funktionieren der Märkte, auf denen diese tätig sind, zu reagieren.
 
+Der Inhalt der nach Satz 1 auszutauschenden Informationen bestimmt sich nach Artikel 116 der Delegierten Verordnung (EU) Nr. 231/2013.
+
 (4) Die Bundesanstalt übermittelt der Europäischen Wertpapier- und Marktaufsichtsbehörde und dem Europäischen Ausschuss für Systemrisiken zusammengefasste Informationen über die Geschäfte von AIF-Kapitalverwaltungsgesellschaften und ausländischen AIF-Verwaltungsgesellschaften, deren Referenzstaat nach § 56 die Bundesrepublik Deutschland ist. Die Übermittlung erfolgt nach Maßgabe des Artikels 35 der Verordnung (EU) Nr. 1095/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 84).
 
-(5) Die Bundesanstalt übermittelt die Informationen, die sie gemäß den §§ 22 und 35 erhoben hat, den zuständigen Stellen anderer Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, der Europäischen Wertpapier- und Marktaufsichtsbehörde und dem Europäischen Ausschuss für Systemrisiken. Sie informiert die Stellen nach Satz 1 auch unverzüglich, wenn von einer AIF-Kapitalverwaltungsgesellschaft, einer ausländischen AIF-Verwaltungsgesellschaft, deren Referenzstaat die Bundesrepublik Deutschland ist, oder einem von diesen verwalteten AIF ein erhebliches Kontrahentenrisiko für ein Kreditinstitut im Sinne des Artikels 4 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 oder sonstige systemrelevante Institute in anderen Mitgliedstaaten der Europäischen Union oder anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum ausgeht.
+(5) Die Bundesanstalt stellt sämtliche Informationen, die sie nach den §§ 21, 22 und 35 erhoben hat, den zuständigen Stellen anderer Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, der Europäischen Wertpapier- und Marktaufsichtsbehörde, der Europäischen Bankenaufsichtsbehörde, der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung und dem Europäischen Ausschuss für Systemrisiken zur Verfügung, wenn dies zur Erfüllung ihrer Aufgaben erforderlich ist. Die Bundesanstalt stellt dem Europäischen System der Zentralbanken die Informationen, die sie nach § 35 erhoben hat, allein für statistische Zwecke zur Verfügung. Die Bundesanstalt unterrichtet unverzüglich die zuständigen Stellen der direkt betroffenen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, falls von einer ihrer Aufsicht unterliegenden Verwaltungsgesellschaft oder einem von dieser Verwaltungsgesellschaft verwalteten Investmentvermögen ein erhebliches Kontrahentenrisiko für ein Kreditinstitut, für sonstige systemrelevante Institute in diesen anderen Mitgliedstaaten oder für die Stabilität des Finanzsystems in einem anderen Mitgliedstaat ausgehen könnte.
 
 (6) Die Bundesanstalt unterrichtet die zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen die OGAW-Kapitalverwaltungsgesellschaft Zweigniederlassungen errichtet hat oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig ist oder war, über eine Aufhebung der Erlaubnis. Maßnahmen, die in Bezug auf einen inländischen OGAW getroffen wurden, insbesondere eine Anordnung der Aussetzung einer Rücknahme von Anteilen oder Aktien, hat die Bundesanstalt unverzüglich den zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen jeweils Anteile oder Aktien an einem inländischen OGAW gemäß den Vorschriften der Richtlinie 2009/65/EG vertrieben werden, mitzuteilen. Betrifft die Maßnahme einen inländischen OGAW, der von einer EU-OGAW-Verwaltungsgesellschaft verwaltet wird, hat die Bundesanstalt die Mitteilung nach Satz 2 auch gegenüber den zuständigen Stellen des Herkunftsstaates der EU-OGAW-Verwaltungsgesellschaft abzugeben.
 
@@ -388,7 +608,7 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 (9) Hat die Bundesanstalt hinreichende Anhaltspunkte für einen Verstoß gegen Bestimmungen der Richtlinie 2009/65/EG durch ein Unternehmen, das nicht ihrer Aufsicht unterliegt, teilt sie dies den zuständigen Stellen des Mitgliedstaates der Europäischen Union oder des Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum mit, auf dessen Gebiet die vorschriftswidrige Handlung stattfindet oder stattgefunden hat oder der nach dem Recht der Europäischen Union für die Verfolgung des Verstoßes zuständig ist.
 
-(10) Hat die Bundesanstalt hinreichende Anhaltspunkte für einen Verstoß gegen Bestimmungen der Richtlinie 2011/61/EU durch eine AIF-Verwaltungsgesellschaft, die nicht ihrer Aufsicht unterliegt, teilt sie dies der Europäischen Wertpapier- und Marktaufsichtsbehörde und den zuständigen Stellen des Herkunftsmitgliedstaates und des Aufnahmemitgliedstaates der betreffenden AIF-Verwaltungsgesellschaft mit.
+(10) Hat die Bundesanstalt hinreichende Anhaltspunkte, dass eine AIF-Verwaltungsgesellschaft, die nicht ihrer Aufsicht unterliegt, gegen Bestimmungen der Richtlinie 2011/61/EU verstößt, so teilt sie dies der Europäischen Wertpapier- und Marktaufsichtsbehörde und den zuständigen Stellen des Herkunftsmitgliedstaates und des Aufnahmemitgliedstaates der betreffenden AIF-Verwaltungsgesellschaft so genau wie möglich mit.
 
 (11) Die Bundesanstalt ergreift ihrerseits geeignete Maßnahmen, wenn sie eine Mitteilung nach Artikel 50 Absatz 5 Satz 1 der Richtlinie 2011/61/EU von einer anderen zuständigen Stelle erhalten hat, und unterrichtet diese Stelle über die Wirkung dieser Maßnahmen und so weit wie möglich über wesentliche zwischenzeitlich eingetretene Entwicklungen. Im Fall von Mitteilungen in Bezug auf eine AIF-Verwaltungsgesellschaft unterrichtet sie auch die Europäische Wertpapier- und Marktaufsichtsbehörde. Die Bundesanstalt teilt den zuständigen Stellen eines Aufnahmemitgliedstaates einer OGAW-Kapitalverwaltungsgesellschaft auch Maßnahmen mit, die sie ergreifen wird, um Verstöße der OGAW-Kapitalverwaltungsgesellschaft gegen Rechtsvorschriften des Aufnahmemitgliedstaates zu beenden, über die sie durch die zuständigen Stellen des Aufnahmemitgliedstaates unterrichtet worden ist.
 
@@ -410,6 +630,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 4. eine Ermittlung im Hoheitsgebiet dieses anderen Staates.
 
+Erfolgt die Überprüfung vor Ort oder die Ermittlung durch die zuständigen ausländischen Stellen, kann die Bundesanstalt beantragen, dass ihre Bediensteten an den Untersuchungen teilnehmen. Mit Einverständnis der zuständigen ausländischen Stellen kann sie die Überprüfung vor Ort oder die Ermittlung selbst vornehmen oder mit der Überprüfung vor Ort oder der Ermittlung Wirtschaftsprüfer oder Sachverständige beauftragen; die zuständigen ausländischen Stellen, auf deren Hoheitsgebiet die Überprüfung vor Ort oder die Ermittlung erfolgen soll, können verlangen, dass ihre eigenen Bediensteten an den Untersuchungen teilnehmen. Bei Untersuchungen einer Zweigniederlassung einer Kapitalverwaltungsgesellschaft in einem Aufnahmemitgliedstaat durch die Bundesanstalt genügt eine vorherige Unterrichtung der zuständigen Stellen dieses Staates.
+
 (2) Wird die Bundesanstalt von den zuständigen Stellen eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum um eine Überprüfung vor Ort oder eine Ermittlung ersucht,
 
 1. führt sie die Überprüfung vor Ort oder die Ermittlung selbst durch,
@@ -418,6 +640,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 3. gestattet sie Wirtschaftsprüfern oder Sachverständigen, die Überprüfung vor Ort oder die Ermittlung durchzuführen.
 
+Im Fall einer Überprüfung vor Ort oder einer Ermittlung nach Satz 1 Nummer 1 kann die ersuchende Stelle beantragen, dass ihre eigenen Bediensteten an den von der Bundesanstalt durchgeführten Untersuchungen teilnehmen. Erfolgt die Überprüfung vor Ort oder die Ermittlung nach Satz 1 Nummer 2, kann die Bundesanstalt verlangen, dass ihre eigenen Bediensteten an den Untersuchungen teilnehmen.
+
 (3) Die Bundesanstalt kann den Informationsaustausch und ein Ersuchen um Überprüfung oder Ermittlung nach Absatz 2 Satz 1 oder um eine Teilnahme nach Absatz 2 Satz 2 nur verweigern, wenn
 
 1. hierdurch die Souveränität, die Sicherheit oder die öffentliche Ordnung der Bundesrepublik Deutschland beeinträchtigt werden könnten,
@@ -425,6 +649,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 2. auf Grund desselben Sachverhalts gegen die betreffenden Personen bereits ein gerichtliches Verfahren eingeleitet worden ist oder eine unanfechtbare Entscheidung ergangen ist oder
 
 3. hierdurch bei Ersuchen im Zusammenhang mit OGAW wahrscheinlich ihre eigenen Ermittlungen oder Durchsetzungsmaßnahmen oder strafrechtliche Ermittlungen beeinträchtigt würden.
+
+Kommt die Bundesanstalt einem Ersuchen nicht nach oder macht sie von ihrem Verweigerungsrecht nach Satz 1 Gebrauch, teilt sie dies der ersuchenden Stelle unverzüglich mit und legt die Gründe dar; bei einer Verweigerung nach Satz 1 Nummer 2 sind genaue Informationen über das gerichtliche Verfahren oder die unanfechtbare Entscheidung zu übermitteln.
 
 (4) Die Bundesanstalt kann nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1095/2010 die Europäische Wertpapier- und Marktaufsichtsbehörde um Hilfe ersuchen, wenn
 
@@ -450,6 +676,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 2. ersucht sie die betreffenden zuständigen Stellen in Drittstaaten unverzüglich um Übermittlung der erforderlichen Informationen.
 
+Die Art der Maßnahmen gemäß Nummer 1 ist den zuständigen Stellen des Aufnahmemitgliedstaates der AIF-Kapitalverwaltungsgesellschaft oder der ausländischen AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, mitzuteilen.
+
 (4) Weigert sich die EU-AIF-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft weiterhin, die von der Bundesanstalt gemäß § 5 Absatz 8 geforderten Informationen vorzulegen oder verstößt sie weiterhin gegen die in Absatz 1 genannten Bestimmungen,
 
 1. obwohl eine Maßnahme gemäß Artikel 45 Absatz 5 Satz 2 der Richtlinie 2011/61/EU von den zuständigen Stellen ihres Herkunftsmitgliedstaates oder Referenzmitgliedstaates getroffen worden ist, oder
@@ -457,6 +685,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 2. weil sich eine Maßnahme nach Nummer 1 als unzureichend erweist oder
 
 3. weil eine Maßnahme nach Nummer 1 in dem fraglichen Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum nicht verfügbar ist,
+
+kann die Bundesanstalt nach Unterrichtung der zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft oder des Referenzmitgliedstaates der ausländischen AIF-Verwaltungsgesellschaft geeignete Maßnahmen, einschließlich der Maßnahmen nach den §§ 5, 40 bis 42, 339 und 340, ergreifen, um die Verstöße zu ahnden oder weitere Verstöße zu verhindern. Soweit erforderlich, kann sie dieser EU-AIF-Verwaltungsgesellschaft oder ausländischen AIF-Verwaltungsgesellschaft auch neue Geschäfte im Inland untersagen. Verwaltet die EU-AIF-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft AIF im Inland, kann die Bundesanstalt die Einstellung der Verwaltung verlangen.
 
 (5) Hat die Bundesanstalt hinreichende Anhaltspunkte für einen Verstoß einer EU-AIF-Verwaltungsgesellschaft oder einer ausländischen AIF-Verwaltungsgesellschaft gegen die Verpflichtungen nach diesem Gesetz, teilt sie ihre Erkenntnisse der zuständigen Stelle des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft oder des Referenzmitgliedstaates der ausländischen AIF-Verwaltungsgesellschaft mit. Wenn die Bundesanstalt eine Mitteilung nach Satz 1 von einer anderen zuständigen Stelle erhalten hat,
 
@@ -472,15 +702,27 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 3. weil der Herkunftsmitgliedstaat der AIF-Verwaltungsgesellschaft nicht rechtzeitig handelt,
 
+kann die Bundesanstalt nach Unterrichtung der zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft oder des Referenzmitgliedsstaates der ausländischen AIF-Verwaltungsgesellschaft alle erforderlichen Maßnahmen ergreifen, um die Anleger des betreffenden AIF, die Finanzstabilität und die Integrität des Marktes in der Bundesrepublik Deutschland zu schützen; sie hat auch die Möglichkeit, der EU-AIF-Verwaltungsgesellschaft oder der ausländischen AIF-Verwaltungsgesellschaft den weiteren Vertrieb von Anteilen des betreffenden AIF im Inland zu untersagen.
+
 (7) Das Verfahren nach den Absätzen 5 und 6 wird ferner angewendet, wenn die Bundesanstalt klare und belegbare Einwände gegen die Erlaubnis einer ausländischen AIF-Verwaltungsgesellschaft durch den Referenzmitgliedstaat hat.
 
 (8) Besteht zwischen der Bundesanstalt und den betreffenden zuständigen Stellen keine Einigkeit in Bezug auf eine von der Bundesanstalt oder einer zuständigen Stelle nach den Absätzen 1 bis 7 getroffene Maßnahme, kann die Bundesanstalt nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1095/2010 die Europäische Wertpapier- und Marktaufsichtsbehörde um Hilfe ersuchen.
 
 (9) Auf Verlangen der Europäischen Wertpapier- und Marktaufsichtsbehörde gemäß Artikel 47 Absatz 4 der Richtlinie 2011/61/EU ergreift die Bundesanstalt nach Maßgabe des Absatzes 10 eine der folgenden Maßnahmen:
 
-1. Untersagung des Vertriebs von Anteilen an AIF, die von ausländischen AIF-Verwaltungsgesellschaften verwaltet werden, oder von Anteilen an ausländischen AIF, die von AIF-Kapitalverwaltungsgesellschaften oder EU-AIF-Verwaltungsgesellschaften verwaltet werden, ohne dass a)eine Erlaubnis nach § 57 erteilt wurde oderb)die Anzeige nach § 320 Absatz 1, § 322 Absatz 2, § 324 Absatz 2, § 325 Absatz 1, § 326 Absatz 2, § 327 Absatz 1, § 328 Absatz 2, § 330 Absatz 2, § 332 Absatz 2, § 333 Absatz 1 oder § 334 Absatz 2 erstattet worden ist. eine Erlaubnis nach § 57 erteilt wurde oder die Anzeige nach § 320 Absatz 1, § 322 Absatz 2, § 324 Absatz 2, § 325 Absatz 1, § 326 Absatz 2, § 327 Absatz 1, § 328 Absatz 2, § 330 Absatz 2, § 332 Absatz 2, § 333 Absatz 1 oder § 334 Absatz 2 erstattet worden ist.
+1. Untersagung des Vertriebs von Anteilen an AIF, die von ausländischen AIF-Verwaltungsgesellschaften verwaltet werden, oder von Anteilen an ausländischen AIF, die von AIF-Kapitalverwaltungsgesellschaften oder EU-AIF-Verwaltungsgesellschaften verwaltet werden, ohne dass
 
-2. Beschränkungen für die Verwaltung eines AIF durch eine ausländische AIF-Verwaltungsgesellschaft, wenn a)übermäßige Risikokonzentrationen in einem Markt auf grenzüberschreitender Grundlage vorliegen oderb)ein erhebliches Kontrahentenrisiko für ein Kreditinstitut im Sinne des Artikels 4 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 oder sonstige systemrelevante Institute von der ausländischen AIF-Verwaltungsgesellschaft den oder dem AIF ausgeht. übermäßige Risikokonzentrationen in einem Markt auf grenzüberschreitender Grundlage vorliegen oder ein erhebliches Kontrahentenrisiko für ein Kreditinstitut im Sinne des Artikels 4 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 oder sonstige systemrelevante Institute von der ausländischen AIF-Verwaltungsgesellschaft den oder dem AIF ausgeht.
+a) eine Erlaubnis nach § 57 erteilt wurde oder
+
+b) die Anzeige nach § 320 Absatz 1, § 322 Absatz 2, § 324 Absatz 2, § 325 Absatz 1, § 326 Absatz 2, § 327 Absatz 1, § 328 Absatz 2, § 330 Absatz 2, § 332 Absatz 2, § 333 Absatz 1 oder § 334 Absatz 2 erstattet worden ist.
+
+2. Beschränkungen für die Verwaltung eines AIF durch eine ausländische AIF-Verwaltungsgesellschaft, wenn
+
+a) übermäßige Risikokonzentrationen in einem Markt auf grenzüberschreitender Grundlage vorliegen oder
+
+b) ein erhebliches Kontrahentenrisiko für ein Kreditinstitut im Sinne des Artikels 4 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 oder sonstige systemrelevante Institute von der ausländischen AIF-Verwaltungsgesellschaft den oder dem AIF ausgeht.
+
+3. Verlangen der Aktivierung oder Deaktivierung des in Anhang V Nummer 1 der Richtlinie 2011/61/EU genannten Liquiditätsmanagementinstruments durch ausländische AIF-Verwaltungsgesellschaften, welche die von ihnen verwalteten AIF im Geltungsbereich dieses Gesetzes vertreiben, oder durch EU-AIF-Verwaltungsgesellschaften, die ausländische AIF verwalten, im Interesse der Anleger, unter außergewöhnlichen Umständen und nach Anhörung der AIF-Verwaltungsgesellschaft, wenn Risiken für den Anlegerschutz oder die Finanzstabilität bestehen, die bei vernünftiger und ausgewogener Betrachtung eine solche Aktivierung oder Deaktivierung erforderlich machen.
 
 (10) Die Maßnahmen nach Absatz 9 können nur ergriffen werden, sofern sie die folgenden Voraussetzungen erfüllen:
 
@@ -491,6 +733,20 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 3. sie haben keine unverhältnismäßigen negativen Auswirkungen auf die Funktionsfähigkeit des Finanzmarktes, einschließlich der Verringerung der Liquidität der Märkte, oder führen nicht in unverhältnismäßiger Weise zur Unsicherheit für Marktteilnehmer.
 
 (11) Die Bundesanstalt kann die Europäische Wertpapier- und Marktaufsichtsbehörde auffordern, ihren Beschluss zu überprüfen. Dabei kommt das in Artikel 44 Absatz 1 Unterabsatz 2 der Verordnung (EU) Nr. 1095/2010 vorgesehene Verfahren zur Anwendung.
+
+(12) Die Bundesanstalt informiert die zuständigen Stellen eines Aufnahmemitgliedstaates unverzüglich über alle nach § 35 Absatz 4a und 4b erhaltenen Mitteilungen über die Aktivierung oder Deaktivierung von Liquiditätsmanagementinstrumenten.
+
+(13) Die Bundesanstalt kann die zuständigen Behörden des Herkunftsmitgliedstaates einer AIF-Verwaltungsgesellschaft ersuchen, die in Artikel 46 Absatz 2 Buchstabe j der Richtlinie 2011/61/EU festgelegten Befugnisse auszuüben, wobei sie die Gründe für das Ersuchen angibt und die Europäische Wertpapier- und Marktaufsichtsbehörde und, falls potenzielle Risiken für die Stabilität und Integrität des Finanzsystems bestehen, den Europäischen Ausschuss für Systemrisiken davon in Kenntnis setzt.
+
+(14) Stimmt die Bundesanstalt einem in Artikel 50 Absatz 5b der Richtlinie 2011/61/EU genannten Antrag nicht zu, so unterrichtet sie die zuständige Behörde des Aufnahmemitgliedstaates der AIF-Verwaltungsgesellschaft, die Europäische Wertpapier- und Marktaufsichtsbehörde und, sofern der Europäische Ausschuss für Systemrisiken nach Artikel 50 Absatz 5b der Richtlinie 2011/61/EU über das Ersuchen unterrichtet wurde, auch diesen unter Angabe der Gründe für die Nichtzustimmung.
+
+(15) Befolgt die Bundesanstalt eine Stellungnahme der Europäischen Wertpapier- und Marktaufsichtsbehörde nach Artikel 50 Absatz 5d der Richtlinie 2011/61/EU nicht oder beabsichtigt sie nicht, eine solche Stellungnahme zu befolgen, so unterrichtet sie die Europäische Wertpapier- und Marktaufsichtsbehörde und die zuständigen Behörden des Aufnahmemitgliedstaates der AIF-Verwaltungsgesellschaft unter Angabe der Gründe für ihre Nichtbefolgung oder ihre entsprechende Absicht.
+
+(16) Die Bundesanstalt kann in begründeten Fällen die zuständigen Behörden des Herkunftsmitgliedstaates eines OGAW ersuchen, unverzüglich die Befugnisse nach Artikel 98 Absatz 2 der Richtlinie 2009/65/EG mit Ausnahme von Absatz 2 Buchstabe j desselben Artikels auszuüben. Die Bundesanstalt kann in begründeten Fällen die zuständigen Behörden des Herkunftsmitgliedstaates einer AIF-Verwaltungsgesellschaft ersuchen, unverzüglich die Befugnisse nach Artikel 46 Absatz 2 der Richtlinie 2011/61/EU mit Ausnahme von Absatz 2 Buchstabe j desselben Artikels auszuüben. In den Ersuchen nach den Sätzen 1 und 2 hat die Bundesanstalt die Gründe für ihr Ersuchen so genau wie möglich anzugeben und die Europäische Wertpapier- und Marktaufsichtsbehörde und, falls potenzielle Risiken für die Stabilität und Integrität des Finanzsystems bestehen, den Europäischen Ausschuss für Systemrisiken von den Ersuchen und den Gründen in Kenntnis zu setzen.
+
+(17) In dem Fall, dass ein Ersuchen nach Artikel 98 Absatz 3 Unterabsatz 1 der Richtlinie 2009/65/EG oder nach Artikel 50 Absatz 5f Unterabsatz 1 der Richtlinie 2011/61/EU an die Bundesanstalt gerichtet wurde, unterrichtet diese unverzüglich die zuständigen Behörden des Aufnahmemitgliedstaates des OGAW oder der AIF-Verwaltungsgesellschaft, die Europäische Wertpapier- und Marktaufsichtsbehörde und, falls potenzielle Risiken für die Stabilität und Integrität des Finanzsystems bestehen, den Europäischen Ausschuss für Systemrisiken über die ausgeübten Befugnisse und ihre Erkenntnisse.
+
+(18) In dem Fall, dass die Bundesanstalt Informationen nach Artikel 50 Absatz 5g Satz 1 der Richtlinie 2011/61/EU empfangen hat, ergreift sie geeignete Maßnahmen und unterrichten die Europäische Wertpapier- und Marktaufsichtsbehörde und die zuständigen Behörden, die die Informationen übermittelt haben, über den Ausgang dieser Maßnahmen.
 
 > (+++ § 11: Zur Anwendung vgl. § 5 Abs. 5a u. § 353 Abs. 5 +++)
 
@@ -538,17 +794,33 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 3. das Ergebnis des Erlaubnisverfahrens, Änderungen hinsichtlich der Erlaubnis und die Aufhebung der Erlaubnis einer ausländischen AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, nach § 60 Absatz 1,
 
-4. die Änderungen in Bezug auf die Beendigung des Vertriebs oder des zusätzlichen Vertriebs von AIF gemäß § 322 Absatz 1 Satz 1 durch AIF-Kapitalverwaltungsgesellschaften a)im Inland nach § 322 Absatz 5 Satz 3 undb)in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 332 Absatz 3 Nummer 2, im Inland nach § 322 Absatz 5 Satz 3 und in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 332 Absatz 3 Nummer 2,
+4. die Änderungen in Bezug auf die Beendigung des Vertriebs oder des zusätzlichen Vertriebs von AIF gemäß § 322 Absatz 1 Satz 1 durch AIF-Kapitalverwaltungsgesellschaften
 
-5. die Änderungen in Bezug auf die Beendigung des Vertriebs oder des zusätzlichen Vertriebs von EU-AIF oder inländischen AIF durch AIF-Verwaltungsgesellschaften, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, a)im Inland nach § 325 Absatz 2 Nummer 3 undb)in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 333 Absatz 2 Nummer 3, im Inland nach § 325 Absatz 2 Nummer 3 und in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 333 Absatz 2 Nummer 3,
+a) im Inland nach § 322 Absatz 5 Satz 3 und
 
-6. die Änderungen in Bezug auf die Beendigung des Vertriebs oder des zusätzlichen Vertriebs von ausländischen AIF durch AIF-Verwaltungsgesellschaften, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, a)im Inland nach § 326 Absatz 3 in Verbindung mit § 322 Absatz 5 undb)in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 334 Absatz 3 Nummer 3. im Inland nach § 326 Absatz 3 in Verbindung mit § 322 Absatz 5 und in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 334 Absatz 3 Nummer 3.
+b) in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 332 Absatz 3 Nummer 2,
+
+5. die Änderungen in Bezug auf die Beendigung des Vertriebs oder des zusätzlichen Vertriebs von EU-AIF oder inländischen AIF durch AIF-Verwaltungsgesellschaften, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist,
+
+a) im Inland nach § 325 Absatz 2 Nummer 3 und
+
+b) in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 333 Absatz 2 Nummer 3,
+
+6. die Änderungen in Bezug auf die Beendigung des Vertriebs oder des zusätzlichen Vertriebs von ausländischen AIF durch AIF-Verwaltungsgesellschaften, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist,
+
+a) im Inland nach § 326 Absatz 3 in Verbindung mit § 322 Absatz 5 und
+
+b) in anderen Mitgliedstaaten der Europäischen Union und anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 334 Absatz 3 Nummer 3,
+
+7. die Aktivierung oder Deaktivierung von Liquiditätsmanagementinstrumenten nach Eingang einer Mitteilung nach § 35 Absatz 4a und 4b.
+
+Die Bundesanstalt hat die Information nach Satz 1 Nummer 7 gleichzeitig zusätzlich dem Europäischen Ausschuss für Systemrisiken zu übermitteln, wenn die Aktivierung oder die Deaktivierung mit potenziellen Risiken für die Stabilität und die Integrität des Finanzsystems verbunden ist.
 
 (5) Die Bundesanstalt meldet der Europäischen Wertpapier- und Marktaufsichtsbehörde vierteljährlich
 
 1. die nach § 22 erteilten Erlaubnisse und nach § 39 aufgehobenen Erlaubnisse,
 
-2. Informationen zu AIF-Verwaltungsgesellschaften, die der Aufsicht der Bundesanstalt unterliegende AIF entweder gemäß der unionsrechtlich vorgesehenen Passregelung oder den nationalen Regelungen verwalten oder vertreiben.
+2. Informationen zu AIF-Verwaltungsgesellschaften, die der Aufsicht der Bundesanstalt unterliegende AIF entweder gemäß der unionsrechtlich vorgesehenen Passregelung oder den nationalen Regelungen verwalten oder vertreiben, und alle Änderungen der Liste der vorgenannten AIF, die von der AIF-Kapitalverwaltungsgesellschaft verwaltet oder vertrieben werden.
 
 (6) Ferner informiert die Bundesanstalt die Europäische Wertpapier- und Marktaufsichtsbehörde über
 
@@ -566,11 +838,23 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 7. die abschließende Entscheidung unter Angabe der Gründe, sofern diese in Widerspruch zu der Empfehlung der Europäischen Wertpapier- und Marktaufsichtsbehörde steht, gemäß § 61 Absatz 5 Nummer 1,
 
-8. den möglichen Beginn des Vertriebs von AIF gemäß § 322 Absatz 1 Satz 1 durch AIF-Kapitalverwaltungsgesellschaften a)im Inland nach § 322 Absatz 4 undb)in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 332 Absatz 3 Nummer 1, im Inland nach § 322 Absatz 4 und in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 332 Absatz 3 Nummer 1,
+8. den möglichen Beginn des Vertriebs von AIF gemäß § 322 Absatz 1 Satz 1 durch AIF-Kapitalverwaltungsgesellschaften
 
-9. den möglichen Beginn des Vertriebs von EU-AIF oder inländischen AIF durch eine ausländische AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, a)im Inland nach § 325 Absatz 2 Nummer 3 undb)in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 333 Absatz 2 Nummer 2, im Inland nach § 325 Absatz 2 Nummer 3 und in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 333 Absatz 2 Nummer 2,
+a) im Inland nach § 322 Absatz 4 und
 
-10. den möglichen Beginn des Vertriebs von ausländischen AIF durch eine ausländische AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, a)im Inland nach § 326 Absatz 3 in Verbindung mit § 322 Absatz 4 undb)in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 334 Absatz 3 Nummer 2, im Inland nach § 326 Absatz 3 in Verbindung mit § 322 Absatz 4 und in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 334 Absatz 3 Nummer 2,
+b) in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 332 Absatz 3 Nummer 1,
+
+9. den möglichen Beginn des Vertriebs von EU-AIF oder inländischen AIF durch eine ausländische AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist,
+
+a) im Inland nach § 325 Absatz 2 Nummer 3 und
+
+b) in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 333 Absatz 2 Nummer 2,
+
+10. den möglichen Beginn des Vertriebs von ausländischen AIF durch eine ausländische AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist,
+
+a) im Inland nach § 326 Absatz 3 in Verbindung mit § 322 Absatz 4 und
+
+b) in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 334 Absatz 3 Nummer 2,
 
 11. die Möglichkeit des Beginns der Verwaltung von EU-AIF durch eine ausländische AIF-Verwaltungsgesellschaft, deren Referenzmitgliedstaat die Bundesrepublik Deutschland ist, in anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach § 65 Absatz 4,
 
@@ -592,7 +876,11 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 20. jede Erlaubnis zur Wiederverbriefung gemäß Artikel 8 Absatz 2 der Verordnung (EU) 2017/2402,
 
-21. alle verhängten verwaltungsrechtlichen Sanktionen sowie gegebenenfalls diesbezügliche Rechtsbehelfsverfahren und deren Ausgang, sofern sie auf die Verordnung (EU) 2017/2402 gestützt werden.
+21. alle verhängten verwaltungsrechtlichen Sanktionen sowie gegebenenfalls diesbezügliche Rechtsbehelfsverfahren und deren Ausgang, sofern sie auf die Verordnung (EU) 2017/2402 gestützt werden,
+
+22. Anordnungen nach § 98 Absatz 3 Satz 1.
+
+Die Bundesanstalt hat die Informationen nach Satz 1 Nummer 15 und 17 zusätzlich dem Europäischen Ausschuss für Systemrisiken und die Informationen nach Satz 1 Nummer 16 zusätzlich der Europäischen Kommission zu übermitteln. Die Bundesanstalt hat die Informationen nach Satz 1 Nummer 22 gleichzeitig zusätzlich den zuständigen Behörden des Aufnahmemitgliedstaates des Investmentvermögens, den zuständigen Behörden des Herkunftsmitgliedstaates der Verwaltungsgesellschaft und, falls potenzielle Risiken für die Stabilität und Integrität des Finanzsystems bestehen, dem Europäischen Ausschuss für Systemrisiken zu übermitteln.
 
 (7) Die Bundesanstalt meldet der Europäischen Bankenaufsichtsbehörde, der Europäischen Wertpapier- und Marktaufsichtsbehörde und der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung unter Beachtung des Verfahrens nach Artikel 36 Absatz 6 der Verordnung (EU) 2017/2402, wenn sie als zuständige Behörde der gemäß Artikel 27 Absatz 1 dieser Verordnung benannten ersten Anlaufstelle von einem Verstoß gegen die Anforderungen des Artikels 27 Absatz 1 erfährt.
 
@@ -600,13 +888,31 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 1. externer Kapitalverwaltungsgesellschaften,
 
-2. offener OGAW-Investmentaktiengesellschaften,
+2. registrierter AIF-Kapitalverwaltungsgesellschaften,
 
-3. offener AIF-Investmentaktiengesellschaften,
+3. OGAW-Investmentaktiengesellschaften,
 
-4. geschlossener Publikumsinvestmentaktiengesellschaften sowie
+4. AIF-Publikumsinvestmentaktiengesellschaften mit variablem Kapital,
 
-5. geschlossener Publikumsinvestmentkommanditgesellschaften.
+5. AIF-Spezialinvestmentaktiengesellschaften mit variablem Kapital,
+
+6. offener Investmentkommanditgesellschaften,
+
+7. Publikumsinvestmentaktiengesellschaften mit fixem Kapital,
+
+8. Spezialinvestmentaktiengesellschaften mit fixem Kapital,
+
+9. geschlossener Publikumsinvestmentkommanditgesellschaften sowie
+
+10. geschlossener Spezialinvestmentkommanditgesellschaften.
+
+Ein Bekanntwerden im Sinne des Satzes 1 ist gegeben:
+
+1. bei Kapitalverwaltungsgesellschaften mit Erteilung der Erlaubnis oder Bestätigung der Registrierung,
+
+2. bei Publikumsinvestmentvermögen mit Genehmigung der Anlagebedingungen,
+
+3. bei Spezialinvestmentvermögen mit der Vorlage der Anlagebedingungen bei der Bundesanstalt.
 
 > (+++ § 12: Zur Anwendung vgl. § 5 Abs. 5a u. § 353 Abs. 5 +++)
 
@@ -618,19 +924,19 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 1. § 19 Absatz 1 Satz 1 und 2 und Absatz 5 auch in Verbindung mit § 108 Absatz 3,
 
-2. § 34 Absatz 3 Nummer 3, 4 und 6 bis 11 und Absatz 4, den §§ 35, 38 Absatz 1 Satz 2 und Absatz 4 Satz 2,
+2. § 34 Absatz 3 Nummer 3, 4 und 7 bis 11 und Absatz 4, den §§ 35, 38 Absatz 1 Satz 2 und Absatz 4 Satz 2,
 
 3. § 49 Absatz 1 und 4 Satz 1, § 53 Absatz 2 und, soweit es sich um eine Änderung der in § 53 Absatz 2 genannten Angaben handelt, § 53 Absatz 5,
 
 4. § 68 Absatz 7 Satz 4,
 
-5. § 98 Absatz 2 Satz 3 auch in Verbindung mit § 116 Absatz 2 Satz 6 und § 133 Absatz 1 Satz 5,
+5. § 121 Absatz 3 Satz 4, auch in Verbindung mit § 148 Absatz 1 Satz 1, § 159 Satz 2, soweit interne Kapitalverwaltungsgesellschaften geprüft wurden,
 
-6. § 121 Absatz 3 Satz 4, auch in Verbindung mit § 148 Absatz 1 Satz 1, § 159 Satz 2, soweit interne Kapitalverwaltungsgesellschaften geprüft wurden,
+6. § 114 Satz 1, § 130 Satz 1, § 145 Satz 1, § 155 Satz 1,
 
-7. § 114 Satz 1, § 130 Satz 1, § 145 Satz 1, § 155 Satz 1,
+7. § 200 Absatz 4
 
-8. § 200 Absatz 4
+zur Verfügung zu stellen.
 
 (3) Die Deutsche Bundesbank hat der Bundesanstalt insbesondere die Angaben zur Verfügung zu stellen, die sie auf Grund statistischer Erhebungen nach § 18 des Gesetzes über die Deutsche Bundesbank erlangt. Sie hat vor Anordnung einer solchen Erhebung die Bundesanstalt zu hören; § 18 Satz 5 des Gesetzes über die Deutsche Bundesbank gilt entsprechend.
 
@@ -652,6 +958,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 2. Unterlagen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt.
 
+Die Durchsuchungen sind, außer bei Gefahr im Verzug, durch den Richter anzuordnen. Bei Gefahr im Verzug kann die Einsatzleitung der Bundesanstalt die Anordnung treffen, soweit nicht lediglich mit einer nur unerheblichen Verzögerung zu rechnen ist. Durchsuchungen von Räumen, die als Wohnung dienen, sind immer durch den Richter anzuordnen. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt. Zuständig ist das Amtsgericht, in dessen Bezirk sich die Räume befinden. Gegen die richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muss die verantwortliche Dienststelle, Grund, Zeit und Ort der Durchsuchung und ihr Ergebnis und, falls keine richterliche Anordnung ergangen ist, auch die Tatsachen, welche die Annahme einer Gefahr im Verzug begründet haben, enthalten. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
+
 (4) Die Bediensteten der Bundesanstalt dürfen Gegenstände sicherstellen, die als Beweismittel für die Ermittlung des Sachverhalts von Bedeutung sein können. Werden die Gegenstände für das Verwaltungsverfahren nicht mehr benötigt, so werden diese an den letzten Gewahrsamsinhaber herausgegeben. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
 
 > (+++ § 14: Zur Anwendung vgl. § 5 Abs. 5a, § 51 Abs. 4 Satz 1, § 54 Abs. 4 Satz 1 u. 2, § 66 Abs. 4 Satz 1 u. § 353 Abs. 5 +++)
@@ -667,6 +975,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 2. für die Abwicklung Weisungen erlassen und
 
 3. eine geeignete Person als Abwickler bestellen.
+
+Die Bundesanstalt kann ihre Maßnahmen nach den Nummern 1 bis 3 bekannt machen; personenbezogene Daten dürfen nur veröffentlicht werden, soweit dies zur Gefahrenabwehr erforderlich ist.
 
 (3) Die Befugnisse der Bundesanstalt nach den Absätzen 1 und 2 bestehen auch gegenüber einem Unternehmen, das in die Anbahnung, den Abschluss oder die Abwicklung dieser Geschäfte einbezogen ist, sowie gegenüber seinen Gesellschaftern und den Mitgliedern seiner Organe.
 
@@ -688,6 +998,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 3. Räume, die auch als Wohnung dienen, betreten und besichtigen, um dringende Gefahren für die öffentliche Ordnung und Sicherheit zu verhüten;
 
+das Grundrecht des Artikels 13 des Grundgesetzes wird insoweit eingeschränkt.
+
 (3) Die Bediensteten der Bundesanstalt dürfen die Räume des Unternehmens sowie die Räume der nach Absatz 1 auskunfts- und vorlegungspflichtigen Personen durchsuchen. Im Rahmen der Durchsuchung dürfen die Bediensteten auch die auskunfts- und vorlegungspflichtigen Personen zum Zwecke der Sicherstellung von Gegenständen im Sinne des Absatzes 4 durchsuchen. Das Grundrecht des Artikels 13 des Grundgesetzes wird insoweit eingeschränkt. Durchsuchungen von Geschäftsräumen und Personen sind, außer bei Gefahr im Verzug, durch den Richter anzuordnen. Durchsuchungen von Räumen, die als Wohnung dienen, sind durch den Richter anzuordnen. Zuständig ist das Amtsgericht, in dessen Bezirk sich die Räume befinden. Gegen die gerichtliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muss die verantwortliche Dienststelle, Grund, Zeit und Ort der Durchsuchung und ihr Ergebnis und, falls keine gerichtliche Anordnung ergangen ist, auch Tatsachen, welche die Annahme einer Gefahr im Verzug begründet haben, enthalten.
 
 (4) Die Bediensteten der Bundesanstalt können Gegenstände sicherstellen, die als Beweismittel für die Ermittlung des Sachverhaltes von Bedeutung sein können.
@@ -705,6 +1017,10 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 (8) Soweit und solange Tatsachen die Annahme rechtfertigen oder feststeht, dass ein Unternehmen unerlaubte Investmentgeschäfte betreibt, kann die Bundesanstalt die Öffentlichkeit unter Nennung des Namens oder der Firma des Unternehmens über diesen Verdacht oder diese Feststellung informieren. Satz 1 ist entsprechend anzuwenden, wenn ein Unternehmen die unerlaubten Investmentgeschäfte zwar nicht betreibt, aber in der Öffentlichkeit einen entsprechenden Anschein erweckt. Vor der Entscheidung über die Veröffentlichung der Information ist das Unternehmen anzuhören. Stellen sich die von der Bundesanstalt veröffentlichten Informationen als falsch oder die zugrundeliegenden Umstände als unrichtig wiedergegeben heraus, so informiert die Bundesanstalt die Öffentlichkeit hierüber in der gleichen Art und Weise, wie sie die betreffende Information zuvor bekannt gegeben hat.
 
 > (+++ § 16: Zur Anwendung vgl. § 5 Abs. 5a u. § 353 Abs. 5 +++)
+
+### § 16a — Verbot von Verbraucherkrediten
+
+AIF dürfen im Geltungsbereich dieses Gesetzes keine Kredite an Verbraucher im Sinne von § 13 des Bürgerlichen Gesetzbuchs vergeben und keine Kreditdienstleistungen für solche Verbraucher erbringen.
 
 ## Unterabschnitt 1: Erlaubnis
 
@@ -752,6 +1068,8 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 3. einer der in § 2c Absatz 1b Satz 1 Nummer 1 und 3 bis 6 des Kreditwesengesetzes genannten Fälle, die entsprechend gelten, vorliegt.
 
+§ 2c Absatz 1b Satz 2 bis 8 des Kreditwesengesetzes ist entsprechend anzuwenden.
+
 (3) In den in § 2c Absatz 2 Satz 1 Nummer 1 bis 3 des Kreditwesengesetzes genannten Fällen kann die Bundesanstalt dem Inhaber der bedeutenden Beteiligung und den von ihm kontrollierten Unternehmen die Ausübung des Stimmrechts untersagen und anordnen, dass über die Anteile nur mit ihrer Zustimmung verfügt werden darf. Im Fall einer Verfügung nach Satz 1 hat das Gericht am Sitz der externen OGAW-Kapitalverwaltungsgesellschaft auf Antrag der Bundesanstalt, der externen OGAW-Kapitalverwaltungsgesellschaft oder eines an ihr Beteiligten einen Treuhänder zu bestellen, auf den es die Ausübung des Stimmrechts überträgt. § 2c Absatz 2 Satz 3 bis 11 des Kreditwesengesetzes ist entsprechend anzuwenden.
 
 (4) Bei der Beurteilung nach Absatz 2 arbeitet die Bundesanstalt mit den zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zusammen, wenn der Anzeigepflichtige eine der in § 8 Absatz 3 Satz 2 Nummer 1 bis 3 des Kreditwesengesetzes aufgeführten natürlichen oder juristischen Personen ist. § 8 Absatz 3 Satz 3 und 4 des Kreditwesengesetzes gilt entsprechend. Die Bundesanstalt hat in ihrer Entscheidung alle Bemerkungen oder Vorbehalte der für den Anzeigepflichtigen zuständigen Stelle anzugeben.
@@ -770,9 +1088,9 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 1. die Verwaltung einzelner in Finanzinstrumenten im Sinne des § 1 Absatz 11 des Kreditwesengesetzes angelegter Vermögen für andere mit Entscheidungsspielraum einschließlich der Portfolioverwaltung fremder Investmentvermögen (Finanzportfolioverwaltung),
 
-2. soweit die Erlaubnis die Dienstleistung nach Nummer 1 umfasst, die Anlageberatung,
+2. die Anlageberatung im Sinne des § 2 Absatz 8 Satz 1 Nummer 10 des Wertpapierhandelsgesetzes,
 
-3. soweit die Erlaubnis die Dienstleistung nach Nummer 1 umfasst, die Verwahrung und Verwaltung von Anteilen an inländischen Investmentvermögen, EU-Investmentvermögen oder ausländischen AIF für andere,
+3. die Verwahrung und Verwaltung von Anteilen an inländischen Investmentvermögen, EU-Investmentvermögen oder ausländischen AIF für andere,
 
 4. den Vertrieb und das Pre-Marketing von Anteilen oder Aktien an fremden Investmentvermögen,
 
@@ -782,7 +1100,13 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 7. die Abgabe einer Zusage gegenüber dem Anleger, dass bei Rücknahme von Anteilen, bei Beendigung der Verwaltung von Vermögen im Sinne der Nummer 1 und der Beendigung der Verwahrung und Verwaltung von Anteilen im Sinne der Nummer 3 mindestens ein bestimmter oder bestimmbarer Betrag an den Anleger gezahlt wird (Mindestzahlungszusage),
 
-8. sonstige Tätigkeiten, die mit den in diesem Absatz genannten Dienstleistungen und Nebendienstleistungen unmittelbar verbunden sind.
+8. die Vermittlung von Geschäften über die Anschaffung und Veräußerung von Finanzinstrumenten (Anlagevermittlung),
+
+9. die Verwaltung von Referenzwerten nach der Verordnung (EU) 2016/1011,
+
+10. jede andere Funktion oder Tätigkeit, die die externe OGAW-Kapitalverwaltungsgesellschaft in Bezug auf einen OGAW, den sie nach den Vorschriften dieses Gesetzes verwaltet, oder in Bezug auf Dienstleistungen, die sie nach diesem Satz erbringt, bereits wahrnimmt, sofern ein potenzieller Interessenkonflikt, der durch die Erbringung dieser Funktion oder Tätigkeit für andere Parteien entsteht, angemessen beigelegt wird.
+
+Soweit die Erlaubnis die Finanzportfolioverwaltung oder die Anlageberatung umfasst, ist eine externe OGAW-Kapitalverwaltungsgesellschaft nicht befugt, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen.
 
 (3) Externe AIF-Kapitalverwaltungsgesellschaften dürfen neben der kollektiven Vermögensverwaltung von AIF folgende Dienstleistungen und Nebendienstleistungen erbringen:
 
@@ -790,11 +1114,11 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 2. die Verwaltung einzelner in Finanzinstrumenten im Sinne des § 1 Absatz 11 des Kreditwesengesetzes angelegter Vermögen für andere mit Entscheidungsspielraum einschließlich der Portfolioverwaltung fremder Investmentvermögen (Finanzportfolioverwaltung),
 
-3. soweit die Erlaubnis die Dienstleistung nach Nummer 2 umfasst, die Anlageberatung,
+3. die Anlageberatung im Sinne des § 2 Absatz 8 Satz 1 Nummer 10 des Wertpapierhandelsgesetzes,
 
-4. soweit die Erlaubnis die Dienstleistung nach Nummer 2 umfasst, die Verwahrung und Verwaltung von Anteilen an inländischen Investmentvermögen, EU-Investmentvermögen oder ausländischen AIF für andere,
+4. die Verwahrung und Verwaltung von Anteilen an inländischen Investmentvermögen, EU-Investmentvermögen oder ausländischen AIF für andere,
 
-5. soweit die Erlaubnis die Dienstleistung nach Nummer 2 umfasst, die Vermittlung von Geschäften über die Anschaffung und Veräußerung von Finanzinstrumenten (Anlagevermittlung),
+5. die Vermittlung von Geschäften über die Anschaffung und Veräußerung von Finanzinstrumenten (Anlagevermittlung),
 
 6. den Vertrieb und das Pre-Marketing von Anteilen oder Aktien an fremden Investmentvermögen,
 
@@ -802,9 +1126,17 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 8. den Abschluss von Altersvorsorgeverträgen gemäß § 1 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes sowie von Verträgen zum Aufbau einer eigenen kapitalgedeckten Altersversorgung im Sinne des § 10 Absatz 1 Nummer 2 Buchstabe b des Einkommensteuergesetzes,
 
-9. sonstige Tätigkeiten, die mit den in diesem Absatz genannten Dienstleistungen und Nebendienstleistungen unmittelbar verbunden sind.
+9. die Verwaltung von Referenzwerten nach der Verordnung (EU) 2016/1011,
 
-(4) Externe OGAW-Kapitalverwaltungsgesellschaften und externe AIF-Kapitalverwaltungsgesellschaften dürfen nicht ausschließlich die in Absatz 2 Nummer 1 bis 4 und in Absatz 3 Nummer 1 bis 6 genannten Dienstleistungen und Nebendienstleistungen erbringen, ohne auch die kollektive Vermögensverwaltung zu erbringen.
+10. Kreditdienstleistungen nach § 2 Absatz 3 des Kreditzweitmarktgesetzes,
+
+11. jede andere Funktion oder Tätigkeit, die die externe AIF-Kapitalverwaltungsgesellschaft in Bezug auf einen AIF, den sie nach den Vorschriften dieses Gesetzes verwaltet, oder in Bezug auf Dienstleistungen, die sie nach diesem Satz erbringt, bereits wahrnimmt, sofern ein potenzieller Interessenkonflikt, der durch die Erbringung dieser Funktion oder Tätigkeit für andere Parteien entsteht, angemessen beigelegt wird.
+
+Soweit die Erlaubnis die Finanzportfolioverwaltung, die Anlageberatung oder die Anlagevermittlung umfasst, ist eine externe AIF-Kapitalverwaltungsgesellschaft nicht befugt, sich Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen.
+
+(3a) Externe Kapitalverwaltungsgesellschaften dürfen neben der kollektiven Vermögensverwaltung von Investmentvermögen außerdem Kryptowerte-Dienstleistungen nach Artikel 60 Absatz 5 der Verordnung (EU) 2023/1114 erbringen.
+
+(4) Externe OGAW-Kapitalverwaltungsgesellschaften und externe AIF-Kapitalverwaltungsgesellschaften dürfen nicht ausschließlich die in Absatz 2 Satz 1 Nummer 1 bis 4 und in Absatz 3 Satz 1 Nummer 1 bis 6 genannten Dienstleistungen und Nebendienstleistungen erbringen, ohne auch die kollektive Vermögensverwaltung zu erbringen. Externe OGAW-Kapitalverwaltungsgesellschaften und externe AIF-Kapitalverwaltungsgesellschaften dürfen keine Referenzwerte nach der Verordnung (EU) 2016/1011 verwalten, die in den von ihnen verwalteten Investmentvermögen genutzt werden.
 
 (5) In der Satzung oder dem Gesellschaftsvertrag der externen OGAW-Kapitalverwaltungsgesellschaft muss bestimmt sein, dass außer den Geschäften, die zur Anlage ihres eigenen Vermögens erforderlich sind, nur die in Absatz 2 genannten Geschäfte und Tätigkeiten betrieben werden. In der Satzung oder dem Gesellschaftsvertrag der externen AIF-Kapitalverwaltungsgesellschaft muss bestimmt sein, dass außer den Geschäften, die zur Anlage ihres eigenen Vermögens erforderlich sind, nur die in Absatz 3 genannten Geschäfte und Tätigkeiten betrieben werden.
 
@@ -812,13 +1144,21 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 (7) Intern verwaltete OGAW-Kapitalverwaltungsgesellschaften dürfen keine andere Tätigkeit ausüben als die Verwaltung des eigenen OGAW; intern verwaltete AIF-Kapitalverwaltungsgesellschaften dürfen keine andere Tätigkeit ausüben als die Verwaltung des eigenen AIF.
 
-(8) OGAW-Kapitalverwaltungsgesellschaften dürfen für Rechnung des OGAW weder Gelddarlehen gewähren noch Verpflichtungen aus einem Bürgschafts- oder einem Garantievertrag eingehen.
+(8) OGAW-Kapitalverwaltungsgesellschaften dürfen für Rechnung des OGAW weder Kredite vergeben noch Verpflichtungen aus einem Bürgschafts- oder einem Garantievertrag eingehen.
 
-(9) AIF-Kapitalverwaltungsgesellschaften dürfen im Rahmen der kollektiven Vermögensverwaltung ein Gelddarlehen nur gewähren, wenn dies auf Grund der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013, der Verordnung (EU) 2015/760 des Europäischen Parlaments und des Rates vom 29. April 2015 über europäische langfristige Investmentfonds (ABl. L 123 vom 19.5.2015, S. 98), § 3 Absatz 2 in Verbindung mit § 4 Absatz 7 des Gesetzes über Unternehmensbeteiligungsgesellschaften, §§ 240, 261 Absatz 1 Nummer 8, § 282 Absatz 2 Satz 3, § 284 Absatz 5 oder § 285 Absatz 2 oder Absatz 3 erlaubt ist. Die Gewährung eines Gelddarlehens im Sinne des Satzes 1 liegt nicht vor bei einer der Darlehensgewährung nachfolgenden Änderung der Darlehensbedingungen.
+(9) AIF-Kapitalverwaltungsgesellschaften dürfen im Rahmen der kollektiven Vermögensverwaltung Kredite vergeben, wenn die Kreditvergabe
 
-(9a) Abweichend von Absatz 9 dürfen AIF-Kapitalverwaltungsgesellschaften im Rahmen der kollektiven Vermögensverwaltung für Entwicklungsförderungsfonds gemäß § 292a Absatz 2 Gelddarlehen gewähren sowie Bürgschaften, Garantien und sonstige Gewährleistungen für andere übernehmen.
+1. durch einen Spezial-AIF erfolgt,
 
-(10) Externe Kapitalverwaltungsgesellschaften dürfen ihren Mutter-, Tochter- und Schwesterunternehmen Gelddarlehen für eigene Rechnung gewähren.
+2. nach § 221 Absatz 1 Nummer 4 und Absatz 5 Satz 1, § 222 Absatz 1 Satz 5 und Absatz 4, § 240 oder § 261 Absatz 1 Nummer 8 und 10 erfolgt oder
+
+3. aufgrund der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013, der Verordnung (EU) 2015/760 oder des § 3 Absatz 2 in Verbindung mit § 4 Absatz 7 des Gesetzes über Unternehmensbeteiligungsgesellschaften erlaubt ist.
+
+Die Vergabe eines Kredits liegt nicht vor bei einer der Kreditvergabe nachfolgenden Änderung der Kreditbedingungen; Absatz 3 Satz 1 Nummer 10 bleibt unberührt.
+
+(9a) AIF-Kapitalverwaltungsgesellschaften dürfen im Rahmen der kollektiven Vermögensverwaltung für Entwicklungsförderungsfonds nach § 292a Absatz 2 Bürgschaften, Garantien und sonstige Gewährleistungen für andere übernehmen.
+
+(10) Externe Kapitalverwaltungsgesellschaften dürfen an ihre Mutter-, Tochter- und Schwesterunternehmen Kredite für eigene Rechnung vergeben.
 
 ### § 21 — Erlaubnisantrag für eine OGAW-Kapitalverwaltungsgesellschaft und Erlaubniserteilung
 
@@ -826,7 +1166,13 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 1. einen geeigneten Nachweis der zum Geschäftsbetrieb erforderlichen Mittel nach § 25 und im Fall des § 5 Absatz 2 Satz 1 nach § 5 Absatz 2 Satz 2 oder 3 dieses Gesetzes in Verbindung mit § 17 Absatz 1 Nummer 2 oder 3 des Wertpapierinstitutsgesetzes,
 
-2. die Angabe der Geschäftsleiter,
+2. die Angabe der Geschäftsleiter, einschließlich
+
+a) einer Beschreibung der Funktion, des Titels und der Position der betreffenden Personen,
+
+b) einer Beschreibung der Berichtslinien und Zuständigkeiten der betreffenden Personen innerhalb und außerhalb der OGAW-Kapitalverwaltungsgesellschaft,
+
+c) eines Überblicks über die Zeit, die jede dieser Personen für jede Aufgabe aufwendet,
 
 3. Angaben zur Beurteilung der Zuverlässigkeit der Geschäftsleiter,
 
@@ -836,11 +1182,39 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 6. die Angaben der Tatsachen, die auf eine enge Verbindung zwischen der OGAW-Kapitalverwaltungsgesellschaft und anderen natürlichen oder juristischen Personen hinweisen,
 
-7. einen tragfähigen Geschäftsplan, aus dem die Art der geplanten Geschäfte sowie der organisatorische Aufbau und die geplanten internen Kontrollverfahren der OGAW-Kapitalverwaltungsgesellschaft hervorgehen und
+7. die Angabe der offiziellen Bezeichnung und der einschlägigen Rechtsträgerkennung der OGAW-Kapitalverwaltungsgesellschaft,
 
-8. die Satzung oder den Gesellschaftsvertrag, die den Anforderungen dieses Gesetzes entsprechen.
+7a. einen tragfähigen Geschäftsplan, aus dem die Art der geplanten Geschäfte sowie der organisatorische Aufbau, die geplanten internen Kontrollverfahren und Angaben zu den personellen und technischen Ressourcen, die für die Führung der Geschäfte der OGAW-Kapitalverwaltungsgesellschaft eingesetzt werden, hervorgehen, einschließlich Angaben darüber, wie die OGAW-Kapitalverwaltungsgesellschaft ihren Pflichten nach diesem Gesetz sowie ihren Pflichten nach Artikel 3 Absatz 1, Artikel 6 Absatz 1 Buchstabe a und Artikel 13 Absatz 1 der Verordnung (EU) 2019/2088 nachzukommen gedenkt, sowie eine ausführliche Beschreibung der geeigneten personellen und technischen Ressourcen, die die OGAW-Kapitalverwaltungsgesellschaft zu diesem Zweck einsetzen wird,
 
-(2) Die Bundesanstalt hat über die Erteilung der Erlaubnis innerhalb von sechs Monaten nach Einreichung des vollständigen Antrags zu entscheiden.
+8. die Satzung oder den Gesellschaftsvertrag, die den Anforderungen dieses Gesetzes entsprechen, und
+
+9. Angaben über Auslagerungen und Unterauslagerungen nach § 36 mit zumindest folgenden Informationen:
+
+a) für jedes Auslagerungsunternehmen
+
+aa) die offizielle Bezeichnung und die einschlägige Rechtsträgerkennung,
+
+bb) das Land, in dem es ansässig ist, und
+
+cc) gegebenenfalls die Aufsichtsbehörde,
+
+b) eine ausführliche Beschreibung der von der OGAW-Kapitalverwaltungsgesellschaft eingesetzten personellen und technischen Ressourcen für
+
+aa) die Wahrnehmung der täglichen Aufgaben der Portfolioverwaltung oder des Risikomanagements innerhalb der OGAW-Kapitalverwaltungsgesellschaft,
+
+bb) die Überwachung der übertragenen Tätigkeit,
+
+c) in Bezug auf jeden OGAW, der von der OGAW-Kapitalverwaltungsgesellschaft verwaltet wird oder den sie zu verwalten beabsichtigt,
+
+aa) eine kurze Beschreibung der übertragenen Portfolioverwaltungsfunktion, einschließlich der Frage, ob es sich bei einer solchen Übertragung um eine anteilige oder eine vollständige Übertragung handelt,
+
+bb) eine kurze Beschreibung der übertragenen Risikomanagementfunktion, einschließlich der Frage, ob es sich bei einer solchen Übertragung um eine anteilige oder eine vollständige Übertragung handelt,
+
+d) eine Beschreibung der Maßnahmen im Rahmen der Sorgfaltspflichten, die die OGAW-Kapitalverwaltungsgesellschaft zur Überwachung der übertragenen Tätigkeit in regelmäßigen Abständen durchführen muss.
+
+(2) Die Bundesanstalt hat über die Erteilung der Erlaubnis innerhalb von sechs Monaten nach Einreichung des vollständigen Antrags zu entscheiden. Als vollständig im Sinne des Satzes 1 gilt ein Antrag, wenn die OGAW-Kapitalverwaltungsgesellschaft mindestens die in Absatz 1 Nummer 1 bis 5, 7 und 7a genannten Angaben gemacht und Unterlagen eingereicht hat.
+
+(2a) Die OGAW-Kapitalverwaltungsgesellschaft kann mit der Verwaltung von OGAW beginnen, sobald die Erlaubnis erteilt ist, frühestens jedoch einen Monat nachdem sie etwaige fehlende in Absatz 1 Nummer 6, 8 und 9 genannte Angaben nachträglich gemacht und Unterlagen nachgereicht hat.
 
 (3) Sofern der OGAW-Kapitalverwaltungsgesellschaft auch die Erlaubnis zum Erbringen der Finanzportfolioverwaltung nach § 20 Absatz 2 Nummer 1 erteilt wird, ist ihr mit der Erteilung der Erlaubnis die Entschädigungseinrichtung mitzuteilen, der sie zugeordnet ist.
 
@@ -854,7 +1228,15 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 1. einen geeigneten Nachweis der zum Geschäftsbetrieb erforderlichen Mittel nach § 25 und im Fall des § 5 Absatz 2 Satz 1 nach § 5 Absatz 2 Satz 2 oder 3 dieses Gesetzes in Verbindung mit § 17 Absatz 1 Nummer 2 oder 3 des Wertpapierinstitutsgesetzes,
 
-2. die Angabe der Geschäftsleiter,
+2. die Angabe der Geschäftsleiter, insbesondere die Angabe in Bezug auf die in Anhang I der Richtlinie 2011/61/EU genannten Funktionen, einschließlich
+
+a) einer Beschreibung der Funktion, des Titels und der Position der betreffenden Personen,
+
+b) einer Beschreibung der Berichtslinien und Zuständigkeiten der betreffenden Personen innerhalb und außerhalb der AIF-Kapitalverwaltungsgesellschaft,
+
+c) eines Überblicks über die Zeit, die jede dieser Personen für jede Aufgabe aufwendet,
+
+d) einer Beschreibung der personellen und technischen Ressourcen, die die Aktivitäten der betreffenden Personen unterstützen,
 
 3. Angaben zur Beurteilung der Zuverlässigkeit der Geschäftsleiter,
 
@@ -864,13 +1246,43 @@ Die bei der Bundesanstalt beschäftigten und von ihr beauftragten Personen sowie
 
 6. die Angaben der Tatsachen, die auf eine enge Verbindung zwischen der AIF-Kapitalverwaltungsgesellschaft und anderen natürlichen oder juristischen Personen hinweisen,
 
-7. einen Geschäftsplan, der neben der Organisationsstruktur der AIF-Kapitalverwaltungsgesellschaft auch Angaben darüber enthält, wie die AIF-Kapitalverwaltungsgesellschaft ihren Pflichten nach diesem Gesetz nachkommen will,
+7. die Angabe der offiziellen Bezeichnung und der einschlägigen Rechtsträgerkennung der AIF-Kapitalverwaltungsgesellschaft,
 
-8. Angaben über die Vergütungspolitik und Vergütungspraxis nach § 37,
+7a. einen Geschäftsplan, der neben der Organisationsstruktur der AIF-Kapitalverwaltungsgesellschaft auch Angaben darüber enthält, wie die AIF-Kapitalverwaltungsgesellschaft ihren Pflichten nach diesem Gesetz sowie ihren Pflichten nach Artikel 3 Absatz 1, Artikel 6 Absatz 1 Buchstabe a und Artikel 13 der Verordnung (EU) 2019/2088 nachkommen will, sowie eine detaillierte Beschreibung der angemessenen personellen und technischen Ressourcen, die die AIF-Kapitalverwaltungsgesellschaft zu diesem Zweck einsetzen wird,
 
-9. Angaben über Auslagerungsvereinbarungen nach § 36,
+8. Angaben über die Vergütungspolitik und Vergütungspraxis der AIF-Kapitalverwaltungsgesellschaft nach § 37,
 
-10. Angaben zu den Anlagestrategien, einschließlich a)der Arten der Zielfonds, falls es sich bei dem AIF um einen Dachfonds handelt,b)der Grundsätze, die die AIF-Kapitalverwaltungsgesellschaft im Zusammenhang mit dem Einsatz von Leverage anwendet sowiec)der Risikoprofile und sonstiger Eigenschaften der AIF, die die AIF-Kapitalverwaltungsgesellschaft verwaltet oder zu verwalten beabsichtigt, einschließlich Angaben zu den Mitgliedstaaten der Europäischen Union, Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder Drittstaaten, in denen sich der Sitz solcher AIF befindet oder voraussichtlich befinden wird, der Arten der Zielfonds, falls es sich bei dem AIF um einen Dachfonds handelt, der Grundsätze, die die AIF-Kapitalverwaltungsgesellschaft im Zusammenhang mit dem Einsatz von Leverage anwendet sowie der Risikoprofile und sonstiger Eigenschaften der AIF, die die AIF-Kapitalverwaltungsgesellschaft verwaltet oder zu verwalten beabsichtigt, einschließlich Angaben zu den Mitgliedstaaten der Europäischen Union, Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder Drittstaaten, in denen sich der Sitz solcher AIF befindet oder voraussichtlich befinden wird,
+9. Angaben über Auslagerungen und Unterauslagerungen nach § 36 mit zumindest folgenden Informationen
+
+a) für jedes Auslagerungsunternehmen:
+
+aa) die offizielle Bezeichnung und die einschlägige Rechtsträgerkennung,
+
+bb) das Land, in dem es ansässig ist,
+
+cc) gegebenenfalls die Aufsichtsbehörde,
+
+b) eine ausführliche Beschreibung der von der AIF-Kapitalverwaltungsgesellschaft eingesetzten personellen und technischen Ressourcen für
+
+aa) die Wahrnehmung der täglichen Aufgaben der Portfolioverwaltung oder des Risikomanagements innerhalb der AIF-Kapitalverwaltungsgesellschaft,
+
+bb) die Überwachung der übertragenen Tätigkeit,
+
+c) in Bezug auf jeden AIF, der von der AIF-Kapitalverwaltungsgesellschaft verwaltet wird oder den sie zu verwalten beabsichtigt,
+
+aa) eine kurze Beschreibung der übertragenen Aufgaben der Portfolioverwaltung, einschließlich der Frage, ob es sich bei einer solchen Übertragung um eine anteilige oder eine vollständige Übertragung handelt,
+
+bb) eine kurze Beschreibung der übertragenen Risikomanagementfunktion, einschließlich der Frage, ob es sich bei einer solchen Übertragung um eine anteilige oder eine vollständige Übertragung handelt,
+
+d) eine Beschreibung der Maßnahmen im Rahmen der Sorgfaltspflichten, die die AIF-Kapitalverwaltungsgesellschaft zur Überwachung der übertragenen Tätigkeit in regelmäßigen Abständen durchführen muss,
+
+10. Angaben zu den Anlagestrategien, einschließlich
+
+a) der Arten der Zielfonds, falls es sich bei dem AIF um einen Dachfonds handelt,
+
+b) der Grundsätze, die die AIF-Kapitalverwaltungsgesellschaft im Zusammenhang mit dem Einsatz von Leverage anwendet sowie
+
+c) der Risikoprofile und sonstiger Eigenschaften der AIF, die die AIF-Kapitalverwaltungsgesellschaft verwaltet oder zu verwalten beabsichtigt, einschließlich Angaben zu den Mitgliedstaaten der Europäischen Union, Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum oder Drittstaaten, in denen sich der Sitz solcher AIF befindet oder voraussichtlich befinden wird,
 
 11. wenn es sich bei dem AIF um einen Feederfonds oder einen Feeder-AIF handelt, Angaben zum Sitz des Masterfonds oder des Master-AIF,
 
@@ -895,6 +1307,12 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 1. das Anfangskapital nach § 25 oder im Fall des § 5 Absatz 2 Satz 1 nach § 5 Absatz 2 Satz 2 oder 3 dieses Gesetzes in Verbindung mit § 17 Absatz 1 Nummer 2 oder 3 des Wertpapierinstitutsgesetzes und die zusätzlichen Eigenmittel nach § 25 nicht zur Verfügung stehen;
 
 2. die Kapitalverwaltungsgesellschaft nicht mindestens zwei Geschäftsleiter hat;
+
+2a. Tatsachen vorliegen, aus denen sich ergibt, dass die zwei Geschäftsleiter
+
+a) nicht auf Vollzeitbasis bei dieser Kapitalverwaltungsgesellschaft beschäftigt oder nicht leitende Mitglieder oder Mitglieder des Leitungsorgans dieser Kapitalverwaltungsgesellschaft sind, die auf Vollzeitbasis die Geschäfte der Kapitalverwaltungsgesellschaft führen, oder
+
+b) ihren Wohnsitz nicht in der Europäischen Union haben;
 
 3. Tatsachen vorliegen, aus denen sich ergibt, dass die Geschäftsleiter der Kapitalverwaltungsgesellschaft nicht zuverlässig sind oder die zur Leitung erforderliche fachliche Eignung im Sinne von § 25c Absatz 1 des Kreditwesengesetzes nicht haben;
 
@@ -924,13 +1342,19 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 2. durch dieselben natürlichen oder juristischen Personen kontrolliert wird, die eine in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum zugelassene EU-Verwaltungsgesellschaft oder eine ausländische AIF-Verwaltungsgesellschaft, eine Wertpapierfirma im Sinne des Artikels 4 Absatz 1 Nummer 1 der Richtlinie 2014/65/EU, ein Kreditinstitut im Sinne des Artikels 4 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 oder ein Versicherungsunternehmen kontrollieren,
 
+hat die Bundesanstalt vor Erteilung der Erlaubnis die zuständigen Stellen des Herkunftsstaates anzuhören.
+
 (2) Auf die Beziehungen zwischen OGAW-Kapitalverwaltungsgesellschaften und Drittstaaten sind die Bestimmungen des Artikels 15 der Richtlinie 2004/39/EG entsprechend anzuwenden. Für diesen Zweck sind die in Artikel 15 der Richtlinie 2004/39/EG genannten Ausdrücke „Wertpapierfirma“ und „Wertpapierfirmen“ als „OGAW-Kapitalverwaltungsgesellschaft“ beziehungsweise „OGAW-Kapitalverwaltungsgesellschaften“ zu verstehen; der in Artikel 15 der Richtlinie 2004/39/EG genannte Ausdruck „Erbringung von Wertpapierdienstleistungen“ ist als „Erbringung von Dienstleistungen“ zu verstehen.
 
 ### § 25 — Kapitalanforderungen
 
 (1) Eine Kapitalverwaltungsgesellschaft muss
 
-1. mit einem Anfangskapital von a)mindestens 300 000 Euro ausgestattet sein, sofern es sich um eine interne Kapitalverwaltungsgesellschaft handelt,b)mindestens 125 000 Euro ausgestattet sein, sofern es sich um eine externe Kapitalverwaltungsgesellschaft handelt, mindestens 300 000 Euro ausgestattet sein, sofern es sich um eine interne Kapitalverwaltungsgesellschaft handelt, mindestens 125 000 Euro ausgestattet sein, sofern es sich um eine externe Kapitalverwaltungsgesellschaft handelt,
+1. mit einem Anfangskapital von
+
+a) mindestens 300 000 Euro ausgestattet sein, sofern es sich um eine interne Kapitalverwaltungsgesellschaft handelt,
+
+b) mindestens 125 000 Euro ausgestattet sein, sofern es sich um eine externe Kapitalverwaltungsgesellschaft handelt,
 
 2. über zusätzliche Eigenmittel in Höhe von wenigstens 0,02 Prozent des Betrages, um den der Wert der verwalteten Investmentvermögen 250 Millionen Euro übersteigt, verfügen, wenn der Wert der von der AIF-Kapitalverwaltungsgesellschaft oder von der externen OGAW-Kapitalverwaltungsgesellschaft verwalteten Investmentvermögen 250 Millionen Euro überschreitet; die geforderte Gesamtsumme des Anfangskapitals und der zusätzlichen Eigenmittel darf jedoch 10 Millionen Euro nicht überschreiten.
 
@@ -948,6 +1372,8 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 2. die bei der Berechnung der Relation nach den Sätzen 1 und 2 anzusetzenden Kosten für das laufende Geschäftsjahr auf Antrag der Kapitalverwaltungsgesellschaft herabsetzen, wenn dies durch eine gegenüber dem Vorjahr nachweislich erhebliche Reduzierung der Geschäftstätigkeit der AIF-Kapitalverwaltungsgesellschaft oder der externen OGAW-Kapitalverwaltungsgesellschaft im laufenden Geschäftsjahr angezeigt ist.
 
+AIF-Kapitalverwaltungsgesellschaften und externe OGAW-Kapitalverwaltungsgesellschaften haben der Bundesanstalt die Angaben und Nachweise zu übermitteln, die für die Überprüfung der Relation und der Erfüllung der Anforderungen nach den Sätzen 1 und 3 erforderlich sind.
+
 (5) Werden Altersvorsorgeverträge nach § 20 Absatz 2 Nummer 6 oder § 20 Absatz 3 Nummer 8 abgeschlossen oder Mindestzahlungszusagen nach § 20 Absatz 2 Nummer 7 abgegeben, müssen externe Kapitalverwaltungsgesellschaften im Interesse der Erfüllung ihrer Verpflichtungen gegenüber Anlegern und Aktionären, insbesondere im Interesse der Sicherheit der ihnen anvertrauten Vermögenswerte, über angemessene Eigenmittel verfügen.
 
 (6) Um die potenziellen Berufshaftungsrisiken aus den Geschäftstätigkeiten, denen die AIF-Kapitalverwaltungsgesellschaften nach der Richtlinie 2011/61/EU nachgehen können, abzudecken, müssen AIF-Kapitalverwaltungsgesellschaften über
@@ -955,6 +1381,8 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 1. zusätzliche Eigenmittel, um potenzielle Haftungsrisiken aus beruflicher Fahrlässigkeit angemessen abzudecken, oder
 
 2. eine bezüglich der abgedeckten Risiken geeignete Versicherung für die sich aus beruflicher Fahrlässigkeit ergebende Haftung
+
+verfügen. Im Fall von Satz 1 Nummer 2 ist der Versicherer im Versicherungsvertrag zu verpflichten, der Bundesanstalt den Beginn und die Beendigung oder Kündigung des Versicherungsvertrages sowie Umstände, die den vorgeschriebenen Versicherungsschutz beeinträchtigen, unverzüglich über ein von ihr bereitgestelltes elektronisches Kommunikationsverfahren mitzuteilen.
 
 (7) Eigenmittel, einschließlich der zusätzlichen Eigenmittel gemäß Absatz 6 Nummer 1, sind entweder in liquiden Mitteln zu halten oder in Vermögensgegenstände zu investieren, die kurzfristig unmittelbar in Bankguthaben umgewandelt werden können und keine spekulativen Positionen enthalten.
 
@@ -972,7 +1400,11 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 2. im besten Interesse der von ihr verwalteten Investmentvermögen oder der Anleger dieser Investmentvermögen und der Integrität des Marktes zu handeln,
 
-3. alle angemessenen Maßnahmen zur Vermeidung von Interessenkonflikten und, wo diese nicht vermieden werden können, zur Ermittlung, Beilegung, Beobachtung und gegebenenfalls Offenlegung dieser Interessenkonflikte zu treffen, um a)zu vermeiden, dass sich diese nachteilig auf die Interessen der Investmentvermögen und der Anleger auswirken undb)sicherzustellen, dass den von ihr verwalteten Investmentvermögen eine faire Behandlung zukommt, zu vermeiden, dass sich diese nachteilig auf die Interessen der Investmentvermögen und der Anleger auswirken und sicherzustellen, dass den von ihr verwalteten Investmentvermögen eine faire Behandlung zukommt,
+3. alle angemessenen Maßnahmen zur Vermeidung von Interessenkonflikten und, wo diese nicht vermieden werden können, zur Ermittlung, Beilegung, Beobachtung und gegebenenfalls Offenlegung dieser Interessenkonflikte zu treffen, um
+
+a) zu vermeiden, dass sich diese nachteilig auf die Interessen der Investmentvermögen und der Anleger auswirken und
+
+b) sicherzustellen, dass den von ihr verwalteten Investmentvermögen eine faire Behandlung zukommt,
 
 4. über die für eine ordnungsgemäße Geschäftstätigkeit erforderlichen Mittel und Verfahren zu verfügen und diese wirksam einzusetzen,
 
@@ -996,6 +1428,10 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 2. über die Mittel und Verfahren, die für eine ordnungsgemäße Geschäftstätigkeit solcher Kapitalverwaltungsgesellschaften erforderlich sind.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 26: Zur Anwendung vgl. § 353 Abs. 5 +++) (+++ § 26 Abs. 2: Zur Anwendung vgl. § 51 Abs. 4 Satz 1, § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++) (+++ § 26 Abs. 3 u. 7: Zur Anwendung vgl. § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++) (+++ § 26 Abs. 7 Satz 3: Zur Anwendung vgl. § 359 +++)
+
 ### § 27 — Interessenkonflikte; Verordnungsermächtigung
 
 (1) Eine Kapitalverwaltungsgesellschaft hat alle angemessenen Maßnahmen zu treffen, um Interessenkonflikte zu ermitteln, die im Zusammenhang mit der Verwaltung von Investmentvermögen auftreten zwischen
@@ -1014,13 +1450,29 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 (4) Reichen die von der AIF-Kapitalverwaltungsgesellschaft zur Ermittlung, Vorbeugung, Beilegung und Beobachtung von Interessenkonflikten getroffenen organisatorischen Vorkehrungen nicht aus, um nach vernünftigem Ermessen zu gewährleisten, dass das Risiko einer Beeinträchtigung von Anlegerinteressen vermieden wird, so setzt die AIF-Kapitalverwaltungsgesellschaft die Anleger, bevor sie in ihrem Auftrag Geschäfte tätigt, unmissverständlich über die allgemeine Art und die Quellen der Interessenkonflikte in Kenntnis und entwickelt angemessene Strategien und Verfahren.
 
+(4a) Verwaltet eine Kapitalverwaltungsgesellschaft ein Investmentvermögen auf Initiative eines Dritten oder beabsichtigt sie dies, so
+
+1. legt eine AIF-Kapitalverwaltungsgesellschaft der Bundesanstalt ausführliche Erläuterungen und Belege unter Berücksichtigung etwaiger Interessenkonflikte für die Einhaltung der Vorgaben der Absätze 1 bis 4 vor,
+
+2. legt eine OGAW-Kapitalverwaltungsgesellschaft der Bundesanstalt ausführliche Erläuterungen und Belege unter Berücksichtigung etwaiger Interessenkonflikte für die Einhaltung der Vorgaben der Absätze 1 und 2 vor.
+
+Die Kapitalverwaltungsgesellschaft legt insbesondere dar, welche angemessenen Schritte sie unternommen hat, um Interessenkonflikte zu verhindern, die sich aus der Beziehung zu dem Dritten ergeben, oder, falls sich diese Konflikte nicht verhindern lassen, wie sie diese Interessenkonflikte ermittelt, handhabt, überwacht und gegebenenfalls offenlegt, damit sie die Interessen des Investmentvermögens und seiner Anleger nicht beeinträchtigen. Die Sätze 1 und 2 gelten auch für Fälle, in denen das Investmentvermögen den Namen eines als Initiator auftretenden Dritten verwendet oder in denen eine Kapitalverwaltungsgesellschaft einen als Initiator auftretenden Dritten als Auslagerungsunternehmen nach § 36 Absatz 1 bestellt.
+
 (5) Im Hinblick auf AIF-Kapitalverwaltungsgesellschaften bestimmen sich die Arten der in Absatz 1 genannten Interessenkonflikte und die angemessenen Maßnahmen, die hinsichtlich der Strukturen und der organisatorischen und administrativen Verfahren von einer AIF-Kapitalverwaltungsgesellschaft erwartet werden, um Interessenkonflikte zu ermitteln, ihnen vorzubeugen, sie zu steuern, zu beobachten und offenzulegen nach den Artikeln 30 bis 37 der Delegierten Verordnung (EU) Nr. 231/2013.
 
 (6) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, für Kapitalverwaltungsgesellschaften in Bezug auf Publikums-AIF zusätzliche Bestimmungen zu den in den Artikeln 30 bis 37 der Delegierten Verordnung (EU) Nr. 231/2013 aufgeführten Maßnahmen und Verfahren nach Absatz 5 und in Bezug auf OGAW jeweils nähere Bestimmungen zu erlassen
 
-1. über die Maßnahmen, die eine solche Kapitalverwaltungsgesellschaft zu ergreifen hat, um a)Interessenkonflikte zu erkennen, ihnen vorzubeugen, mit ihnen umzugehen und sie offenzulegen sowieb)geeignete Kriterien zur Abgrenzung der Arten von Interessenkonflikten festzulegen, die den Interessen des Investmentvermögens schaden könnten und Interessenkonflikte zu erkennen, ihnen vorzubeugen, mit ihnen umzugehen und sie offenzulegen sowie geeignete Kriterien zur Abgrenzung der Arten von Interessenkonflikten festzulegen, die den Interessen des Investmentvermögens schaden könnten und
+1. über die Maßnahmen, die eine solche Kapitalverwaltungsgesellschaft zu ergreifen hat, um
+
+a) Interessenkonflikte zu erkennen, ihnen vorzubeugen, mit ihnen umzugehen und sie offenzulegen sowie
+
+b) geeignete Kriterien zur Abgrenzung der Arten von Interessenkonflikten festzulegen, die den Interessen des Investmentvermögens schaden könnten und
 
 2. über die Strukturen und organisatorischen Anforderungen, die zur Verringerung von Interessenkonflikten nach Absatz 1 erforderlich sind.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 27: Zur Anwendung vgl. § 353 Abs. 5 +++) (+++ § 27 Abs. 1 bis 4: Zur Anwendung vgl. § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++)
 
 ### § 28 — Allgemeine Organisationspflichten; Verordnungsermächtigung
 
@@ -1044,21 +1496,27 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 9. einen Prozess, der es den Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglicht, potenzielle oder tatsächliche Verstöße gegen dieses Gesetz, gegen auf Grund dieses Gesetzes erlassene Rechtsverordnungen oder gegen unmittelbar geltende Vorschriften in Rechtsakten der Europäischen Union über Europäische Risikokapitalfonds, über Europäische Fonds für soziales Unternehmertum, über europäische langfristige Investmentfonds, über Geldmarktfonds, über ein Paneuropäisches Privates Pensionsprodukt, über Ratingagenturen, über Marktmissbrauch, über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung, über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung, über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen oder über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte sowie etwaige strafbare Handlungen innerhalb der Kapitalverwaltungsgesellschaft an geeignete Stellen zu melden.
 
+Die §§ 77, 78 und 80 Absatz 2 und 3 des Wertpapierhandelsgesetzes gelten entsprechend. Die §§ 24c, 25h und 25j bis 25m des Kreditwesengesetzes sowie § 93 Absatz 7 und 8 in Verbindung mit § 93b der Abgabenordnung gelten entsprechend.
+
 (2) Eine ordnungsgemäße Geschäftsorganisation von OGAW-Kapitalverwaltungsgesellschaften umfasst zusätzlich zu den in Absatz 1 genannten Kriterien insbesondere
 
 1. geeignete Verfahren und Vorkehrungen, die gewährleisten, dass die OGAW-Kapitalverwaltungsgesellschaft ordnungsgemäß mit Anlegerbeschwerden umgeht und dass Anleger und Aktionäre der von ihr verwalteten OGAW ihre Rechte uneingeschränkt wahrnehmen können; dies gilt insbesondere, falls die OGAW-Kapitalverwaltungsgesellschaft EU-OGAW verwaltet; Anleger und Aktionäre eines von ihr verwalteten EU-OGAW müssen die Möglichkeit erhalten, Beschwerde in der Amtssprache oder einer der Amtssprachen des Herkunftsstaates des EU-OGAW einzureichen und
 
 2. geeignete Verfahren und Vorkehrungen, die gewährleisten, dass die OGAW-Kapitalverwaltungsgesellschaft ihren Informationspflichten gegenüber den Anlegern, Aktionären der von ihr verwalteten OGAW und Kunden, ihren Vertriebsgesellschaften sowie der Bundesanstalt oder den zuständigen Stellen des Herkunftsstaates des EU-OGAW nachkommt.
 
+Für AIF-Kapitalverwaltungsgesellschaften, die inländische Publikums-AIF verwalten, gilt Satz 1 Nummer 1 Halbsatz 1 und Satz 1 Nummer 2 entsprechend.
+
 (3) Im Hinblick auf AIF-Kapitalverwaltungsgesellschaften bestimmen sich die in Absatz 1 Satz 2 Nummer 1 bis 8 genannten Verfahren und Regelungen nach den Artikeln 57 bis 66 der Delegierten Verordnung (EU) Nr. 231/2013.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen für Kapitalverwaltungsgesellschaften, die OGAW oder Publikums-AIF verwalten, zu den Verfahren und Vorkehrungen für eine ordnungsgemäße Geschäftsorganisation nach den Absätzen 1 und 2 zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
+> (+++ § 28: Zur Anwendung vgl. § 353 Abs. 5 +++) (+++ § 28 Abs. 1 Satz 4: Zur Anwendung vgl. § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++)
+
 ### § 28a — Zusätzliche Organisationsanforderungen bei der Verwaltung von Entwicklungsförderungsfonds
 
-(1) AIF-Kapitalverwaltungsgesellschaften, die einen Entwicklungsförderungsfonds verwalten, müssen sich den Anforderungen der Maßgeblichen Prinzipien für Wirkungsmanagement der Internationalen Finanz-Corporation der Weltbankgruppe vom 4. Oktober 2019 (https://www.impactprinciples.org/resource-library/impact-principles-german) unterworfen haben und diese im Hinblick auf die verwalteten Entwicklungsförderungsfonds während der gesamten Laufzeit des Fonds anwenden. Die erste nach Prinzip 9 der Maßgeblichen Prinzipien für Wirkungsmanagement erforderliche unabhängige Überprüfung der Anforderungen nach Satz 1 hat durch einen geeigneten Prüfer zum Ende des zweiten Geschäftsjahres ab dem Zeitpunkt der Auflegung des Entwicklungsförderungsfonds und im Übrigen jährlich zu erfolgen. Die Einhaltung der Maßgeblichen Prinzipien für Wirkungsmanagement ist der AIF-Kapitalverwaltungsgesellschaft vom Prüfer zu bescheinigen.
+(1) AIF-Kapitalverwaltungsgesellschaften, die einen Entwicklungsförderungsfonds verwalten, müssen sich den Anforderungen der Maßgeblichen Prinzipien für Wirkungsmanagement der Internationalen FinanzCorporation der Weltbankgruppe vom 4. Oktober 2019 (https://www.impactprinciples.org/9-principles/) unterworfen haben und diese im Hinblick auf die verwalteten Entwicklungsförderungsfonds während der gesamten Laufzeit des Fonds anwenden. Die erste nach Prinzip 9 der Maßgeblichen Prinzipien für Wirkungsmanagement erforderliche unabhängige Überprüfung der Anforderungen nach Satz 1 hat durch einen geeigneten Prüfer zum Ende des zweiten Geschäftsjahres ab dem Zeitpunkt der Auflegung des Entwicklungsförderungsfonds oder der Kategorisierung eines bestehenden Fonds als Entwicklungsförderungsfonds zu erfolgen; danach hat die Überprüfung mindestens alle drei Jahre zu erfolgen. Bei Erfüllung der Anforderungen ist die Einhaltung der Maßgeblichen Prinzipien für Wirkungsmanagement der AIF-Kapitalverwaltungsgesellschaft vom Abschlussprüfer nach jeder Überprüfung zu bescheinigen.
 
-(2) Hat die AIF-Kapitalverwaltungsgesellschaft die Portfolioverwaltung für einen Entwicklungsförderungsfonds ausgelagert oder wird sie im Hinblick auf dessen Portfolioverwaltung beraten, muss nur das Auslagerungsunternehmen oder das Beratungsunternehmen die Anforderungen gemäß Absatz 1 Satz 1 erfüllen. Handelt es sich bei dem Auslagerungsunternehmen oder dem Beratungsunternehmen um eine AIF-Kapitalverwaltungsgesellschaft, gilt Absatz 1 Satz 2 und 3 entsprechend. Andernfalls hat die AIF-Kapitalverwaltungsgesellschaft dafür Sorge zu tragen, dass die Einhaltung der Maßgeblichen Prinzipien für Wirkungsmanagement durch das Auslagerungsunternehmen oder das Beratungsunternehmen jährlich von einem geeigneten Prüfer geprüft und bei Vorliegen der Voraussetzungen dem Auslagerungsunternehmen oder Beratungsunternehmen bescheinigt wird. Die AIF-Kapitalverwaltungsgesellschaft muss sich die Bescheinigung vorlegen lassen. Die erste nach Prinzip 9 der Maßgeblichen Prinzipien für Wirkungsmanagement erforderliche unabhängige Überprüfung des Auslagerungsunternehmens oder des Beratungsunternehmens sowie der Verwaltung des Entwicklungsförderungsfonds hat spätestens zum Ende des zweiten Geschäftsjahres ab dem Zeitpunkt der Auflegung des Fonds zu erfolgen.
+(2) Hat die AIF-Kapitalverwaltungsgesellschaft die Portfolioverwaltung für einen Entwicklungsförderungsfonds ausgelagert oder wird sie im Hinblick auf dessen Portfolioverwaltung beraten, muss nur das Auslagerungsunternehmen oder das Beratungsunternehmen die Anforderungen gemäß Absatz 1 Satz 1 erfüllen. Handelt es sich bei dem Auslagerungsunternehmen oder dem Beratungsunternehmen um eine AIF-Kapitalverwaltungsgesellschaft, gilt Absatz 1 Satz 2 und 3 entsprechend. Andernfalls hat die AIF-Kapitalverwaltungsgesellschaft dafür Sorge zu tragen, dass die Einhaltung der Maßgeblichen Prinzipien für Wirkungsmanagement durch das Auslagerungsunternehmen oder das Beratungsunternehmen mindestens alle drei Jahre von einem geeigneten Prüfer geprüft und bei Vorliegen der Voraussetzungen dem Auslagerungsunternehmen oder Beratungsunternehmen bescheinigt wird. Die AIF-Kapitalverwaltungsgesellschaft muss sich die Bescheinigung vorlegen lassen. Die erste nach Prinzip 9 der Maßgeblichen Prinzipien für Wirkungsmanagement erforderliche unabhängige Überprüfung des Auslagerungsunternehmens oder des Beratungsunternehmens sowie der Verwaltung des Entwicklungsförderungsfonds hat spätestens zum Ende des zweiten Geschäftsjahres ab dem Zeitpunkt der Auflegung des Fonds oder der Kategorisierung eines bestehenden Fonds als Entwicklungsförderungsfonds zu erfolgen.
 
 ### § 29 — Risikomanagement; Verordnungsermächtigung
 
@@ -1074,7 +1532,9 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 2. sie gewährleistet, dass die mit den einzelnen Anlagepositionen des Investmentvermögens verbundenen Risiken sowie deren jeweilige Wirkung auf das Gesamtrisikoprofil des Investmentvermögens laufend ordnungsgemäß erfasst, gemessen, gesteuert und überwacht werden können; sie nutzt hierzu unter anderem angemessene Stresstests;
 
-3. sie gewährleistet, dass die Risikoprofile der Investmentvermögen der Größe, der Zusammensetzung sowie den Anlagestrategien und Anlagezielen entsprechen, wie sie in den Anlagebedingungen, dem Verkaufsprospekt und den sonstigen Verkaufsunterlagen des Investmentvermögens festgelegt sind.
+3. sie gewährleistet, dass die Risikoprofile der Investmentvermögen der Größe, der Zusammensetzung sowie den Anlagestrategien und Anlagezielen entsprechen, wie sie in den Anlagebedingungen, dem Verkaufsprospekt und den sonstigen Verkaufsunterlagen des Investmentvermögens festgelegt sind,
+
+4. ist sie eine AIF-Kapitalverwaltungsgesellschaft, so sorgt sie bei der Kreditvergabe für wirksame Strategien, Verfahren und Prozesse für die Vergabe.
 
 (4) Die Kapitalverwaltungsgesellschaft legt ein Höchstmaß an Leverage fest, den sie für jedes der von ihr verwalteten Investmentvermögen einsetzen kann, sowie den Umfang des Rechts der Wiederverwendung von Sicherheiten oder sonstigen Garantien, die im Rahmen der Vereinbarung über den Leverage gewährt werden könnten, wobei sie Folgendes berücksichtigt:
 
@@ -1106,11 +1566,83 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 5. die Anforderungen nach Absatz 3 nach den Artikeln 38 bis 45 der Delegierten Verordnung (EU) Nr. 231/2013.
 
-(5a) AIF-Kapitalverwaltungsgesellschaften, die für Rechnung des AIF Gelddarlehen gewähren oder in unverbriefte Darlehensforderungen investieren, haben darüber hinaus über eine diesen Geschäften und deren Umfang angemessene Aufbau- und Ablauforganisation zu verfügen, die insbesondere Prozesse für die Kreditbearbeitung, die Kreditbearbeitungskontrolle und die Behandlung von Problemkrediten sowie Verfahren zur Früherkennung von Risiken vorsieht. Satz 1 ist nicht anzuwenden, wenn die Darlehensvergabe zulässig ist nach § 3 Absatz 2 in Verbindung mit § 4 Absatz 7 des Gesetzes über Unternehmensbeteiligungsgesellschaften, §§ 240, 261 Absatz 1 Nummer 8, § 282 Absatz 2 Satz 3, § 284 Absatz 5, § 285 Absatz 3 oder § 292a Absatz 2.
+(5a) (weggefallen)
 
 (5b) Die Kriterien für die Anforderungen, die ein Originator, ein Sponsor oder ein ursprünglicher Kreditgeber erfüllen muss, damit eine Kapitalverwaltungsgesellschaft im Namen von durch sie verwaltete Investmentvermögen in Verbriefungen investieren darf, bestimmen sich nach der Verordnung (EU) 2017/2402. Für OGAW-Kapitalverwaltungsgesellschaften gilt Artikel 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402 entsprechend. Sind Kapitalverwaltungsgesellschaften eine Verbriefung eingegangen, die die Anforderungen der Verordnung (EU) 2017/2402 nicht mehr erfüllt, so handeln sie im besten Interesse der Anleger in den einschlägigen Investmentvermögen und ergreifen gegebenenfalls Korrekturmaßnahmen.
 
 (6) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen für Kapitalverwaltungsgesellschaften, die OGAW oder Publikums-AIF verwalten, zu den Risikomanagementsystemen und -verfahren zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+### § 29a — Risikomanagement bei Kreditvergabe durch AIF-Kapitalverwaltungsgesellschaften; Verordnungsermächtigung
+
+(1) Für die Zwecke von § 29 Absatz 3 Nummer 4 setzen AIF-Kapitalverwaltungsgesellschaften, die AIF verwalten, die Kredite vergeben, ebenfalls wirksame Strategien, Verfahren und Prozesse für die Bewertung des Kreditrisikos sowie die Verwaltung und Überwachung ihres Kreditportfolios um, halten diese Strategien, Verfahren und Prozesse auf dem neuesten Stand, stellen sicher, dass sie wirksam bleiben, und überprüfen sie regelmäßig, mindestens jedoch einmal pro Jahr. Satz 1 gilt auch, wenn AIF über Dritte Kreditrisiken erlangen.
+
+(2) Die in Absatz 1 und in § 29 Absatz 3 Nummer 4 genannten Anforderungen gelten nicht für die Gewährung von Gesellschafterdarlehen, wenn der Nominalwert dieser Darlehen insgesamt 150 Prozent des Kapitals des AIF nicht übersteigt; § 26 Absatz 2 Nummer 2 bleibt unberührt.
+
+(3) Eine AIF-Kapitalverwaltungsgesellschaft stellt sicher, dass in Fällen, in denen ein von ihr verwalteter AIF Kredite vergibt, der Nominalwert der von diesem AIF an einen einzelnen Kreditnehmer vergebenen Kredite insgesamt 20 Prozent des Kapitals des AIF nicht übersteigt, wenn es sich bei dem Kreditnehmer um einen der folgenden Akteure handelt:
+
+1. ein Finanzunternehmen im Sinne von Artikel 13 Nummer 25 der Richtlinie 2009/138/EG,
+
+2. einen AIF oder
+
+3. einen OGAW.
+
+Die in Satz 1 genannte Beschränkung gilt unbeschadet der Schwellenwerte, Beschränkungen und Bedingungen nach den Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) 2015/760.
+
+(4) Die in Absatz 3 Satz 1 festgelegte Anlagebeschränkung
+
+1. gilt ab dem in den Anlagebedingungen, in der Satzung, im Gesellschaftsvertrag, im Verkaufsprospekt oder in den Informationen nach § 307 Absatz 1 und 2 des AIF genannten Datum, wobei das Datum vorbehaltlich des Satzes 2 nicht mehr als 24 Monate nach dem Tag der ersten Zeichnung von Anteilen des AIF liegen darf und dieser Anwendungszeitpunkt den besonderen Merkmalen und Eigenschaften der von der AIF-Kapitalverwaltungsgesellschaft anzulegenden Vermögenswerte Rechnung tragen muss,
+
+2. gilt nicht mehr, sobald die AIF-Kapitalverwaltungsgesellschaft mit der Veräußerung der Vermögenswerte des AIF beginnt, um die Anteile seiner Anleger als Teil der Auflösung des AIF zurücknehmen zu können,
+
+3. wird vorübergehend ausgesetzt, wenn das Kapital des AIF erhöht oder verringert wird; die Aussetzung ist auf den unbedingt erforderlichen Zeitraum zu begrenzen, wobei den Interessen der Anleger des AIF gebührend Rechnung zu tragen ist, und darf in keinem Fall länger als zwölf Monate dauern.
+
+Unter außergewöhnlichen Umständen kann die Bundesanstalt eine höchstens zwölfmonatige Verschiebung des Anwendungszeitpunkts nach Satz 1 Nummer 1 genehmigen, wenn die AIF-Kapitalverwaltungsgesellschaft einen ausreichend begründeten Anlageplan vorlegt.
+
+(5) Eine AIF-Kapitalverwaltungsgesellschaft stellt sicher, dass das Leverage eines von ihr verwalteten kreditvergebenden AIF den folgenden Wert nicht übersteigt:
+
+1. 175 Prozent, wenn es sich um einen offenen AIF handelt,
+
+2. 300 Prozent, wenn es sich um einen geschlossenen AIF handelt.
+
+Das Leverage des kreditvergebenden AIF wird ausgedrückt als das Verhältnis zwischen dem Risiko dieses AIF, berechnet nach der Commitment-Methode, die in den nach Artikel 4 Absatz 3 der Richtlinie 2011/61/EU angenommenen delegierten Rechtsakten festgelegt ist, und seinem Nettoinventarwert. Kreditvereinbarungen, die vollständig durch vertragliche Kapitalverpflichtungen von Anlegern des kreditvergebenden AIF abgedeckt sind, gelten für die Berechnung des in Satz 2 genannten Verhältnisses nicht als Risiko. Unbeschadet der in § 215 Absatz 2, § 263 Absatz 2 und § 274 genannten Befugnisse der Bundesanstalt gelten die Anforderungen nach Satz 1 nicht für einen kreditvergebenden AIF, dessen Kreditvergabe ausschließlich in der Gewährung von Gesellschafterdarlehen besteht, sofern der Nominalwert dieser Darlehen insgesamt 150 Prozent des Kapitals dieses AIF nicht übersteigt.
+
+(6) Verstößt ein kreditvergebender AIF gegen die in Absatz 5 festgelegten Anforderungen und liegt der Verstoß außerhalb der Kontrolle der AIF-Kapitalverwaltungsgesellschaft, die ihn verwaltet, so hat die AIF-Kapitalverwaltungsgesellschaft innerhalb einer angemessenen Frist die erforderlichen Maßnahmen zu treffen, um die Situation zu korrigieren, wobei sie den Interessen der Anleger des kreditvergebenden AIF gebührend Rechnung zu tragen hat.
+
+(7) Die AIF-Kapitalverwaltungsgesellschaft stellt sicher, dass ein AIF, den sie verwaltet, keine Kredite an folgende Kreditnehmer vergibt:
+
+1. die AIF-Kapitalverwaltungsgesellschaft oder deren Personal,
+
+2. die Verwahrstelle des AIF oder die Unternehmen, denen die Verwahrstelle nach Artikel 21 der Richtlinie 2011/61/EU Funktionen in Bezug auf den AIF übertragen hat,
+
+3. ein Unternehmen, dem die AIF-Kapitalverwaltungsgesellschaft nach § 36 Funktionen übertragen hat, oder das Personal dieses Unternehmens,
+
+4. ein Unternehmen innerhalb derselben Gruppe im Sinne von Artikel 2 Nummer 11 der Richtlinie 2013/34/EU wie die AIF-Kapitalverwaltungsgesellschaft, es sei denn, es handelt sich um ein Finanzunternehmen, das ausschließlich Kreditnehmer finanziert, die nicht in den Nummern 1 bis 3 genannt sind.
+
+(8) Vergibt ein AIF Kredite, so werden die Erlöse aus den Krediten abzüglich etwaiger zulässiger Verwaltungsgebühren diesem AIF in voller Höhe zugerechnet. Alle Kosten und Ausgaben im Zusammenhang mit der Verwaltung des Kredits sind nach § 165 Absatz 3 Nummer 3 oder § 307 Absatz 1 Satz 2 Nummer 13 anzugeben.
+
+(9) Die Anlagestrategie eines AIF darf weder ganz noch teilweise darin bestehen, Kredite zu dem alleinigen Zweck zu vergeben, diese Kredite oder Risiken aus der Kreditvergabe auf Dritte zu übertragen.
+
+(10) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen für Kapitalverwaltungsgesellschaften, die AIF verwalten, die Kredite vergeben, zu den Risikomanagementsystemen und -verfahren zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+### § 29b — Risikomanagement bei Kreditvergabe durch AIF-Kapitalverwaltungsgesellschaften; Einbehalt
+
+(1) Eine AIF-Kapitalverwaltungsgesellschaft stellt sicher, dass ein von ihr verwalteter AIF 5 Prozent des Nominalwerts jedes Kredits, der vom AIF vergeben und anschließend auf Dritte übertragen worden ist, einbehält. Dieser Prozentsatz jedes Kredits wird wie folgt einbehalten:
+
+1. bis zur Fälligkeit bei Krediten mit einer Laufzeit von bis zu acht Jahren oder bei Krediten, die Verbrauchern gewährt werden, unabhängig von ihrer Laufzeit, und
+
+2. für einen Zeitraum von mindestens acht Jahren bei sonstigen Krediten.
+
+(2) Absatz 1 gilt nicht, wenn
+
+1. die AIF-Kapitalverwaltungsgesellschaft mit der Veräußerung der Vermögenswerte des AIF beginnt, um als Teil der Auflösung des AIF Anteile zurücknehmen zu können,
+
+2. der Verkauf für die Einhaltung der nach Artikel 215 des Vertrags über die Arbeitsweise der Europäischen Union (ABl. C 202 vom 7.6.2016, S. 1) erlassenen restriktiven Maßnahmen oder der Produktanforderungen erforderlich ist,
+
+3. der Verkauf des Kredits erforderlich ist, damit die AIF-Kapitalverwaltungsgesellschaft die Anlagestrategie des von ihr verwalteten AIF im besten Interesse der Anleger des AIF umsetzen kann, oder
+
+4. der Verkauf des Kredits auf eine Verschlechterung des mit dem Kredit verbundenen Risikos zurückzuführen ist, die die AIF-Kapitalverwaltungsgesellschaft im Rahmen ihrer Verfahren zur Erfüllung der Sorgfaltspflicht nach § 29 Absatz 3 Nummer 1 und zur Wahrnehmung des Risikomanagements nach § 29 Absatz 3 Nummer 2 bis 4 sowie Absatz 1 dieses Paragraphen festgestellt hat, und der Käufer beim Kauf des Kredits über diese Verschlechterung informiert wird.
+
+(3) Die AIF-Kapitalverwaltungsgesellschaft hat auf Ersuchen der Bundesanstalt dieser nachzuweisen, dass die Bedingungen für die Anwendung der Ausnahmen nach Absatz 2 erfüllt sind.
 
 ### § 30 — Liquiditätsmanagement; Verordnungsermächtigung
 
@@ -1120,9 +1652,21 @@ Einer Kapitalverwaltungsgesellschaft ist die Erlaubnis zu versagen, wenn
 
 (3) Die Kapitalverwaltungsgesellschaft hat zu gewährleisten, dass die Anlagestrategie, das Liquiditätsprofil und die Rücknahmegrundsätze eines jeden von ihr verwalteten Investmentvermögens übereinstimmen.
 
+(3a) Eine AIF-Kapitalverwaltungsgesellschaft stellt sicher, dass von ihr verwaltete kreditvergebende AIF geschlossene Fonds sind. Abweichend von Satz 1 kann ein kreditvergebender AIF ein offener Fonds sein, sofern die AIF-Kapitalverwaltungsgesellschaft, die ihn verwaltet, gegenüber der Bundesanstalt nachweisen kann, dass das Liquiditätsrisikomanagementsystem des AIF mit der Anlagestrategie und der Rücknahmepolitik der AIF-Kapitalverwaltungsgesellschaft vereinbar ist. Die in Satz 1 genannte Anforderung gilt unbeschadet der Schwellenwerte, Beschränkungen und Bedingungen nach der Verordnung (EU) Nr. 345/2013, der Verordnung (EU) Nr. 346/2013 und der Verordnung (EU) 2015/760.
+
 (4) Für AIF-Kapitalverwaltungsgesellschaften bestimmen sich für die von ihnen verwalteten AIF die Kriterien für die Liquiditätsmanagementsysteme und -verfahren und die Übereinstimmung von Anlagestrategie, Liquiditätsprofil und Rücknahmegrundsätzen nach Absatz 3 nach den Artikeln 46 bis 49 der Delegierten Verordnung (EU) Nr. 231/2013.
 
 (5) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, für Kapitalverwaltungsgesellschaften in Bezug auf Publikums-AIF zusätzliche Bestimmungen zu den in den Artikeln 46 bis 49 der Delegierten Verordnung (EU) Nr. 231/2013 aufgeführten Kriterien nach Absatz 4 und in Bezug auf OGAW nähere Bestimmungen zu den Liquiditätsmanagementsystemen und -verfahren zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+### § 30a — Auswahl von Liquiditätsmanagementinstrumenten; Verordnungsermächtigung
+
+(1) Eine Kapitalverwaltungsgesellschaft hat für jedes von ihr verwaltete offene Investmentvermögen mindestens zwei geeignete Liquiditätsmanagementinstrumente auszuwählen. Für OGAW muss die Auswahl aus der Liste in Anhang IIA Nummer 2 bis 8 der Richtlinie 2009/65/EG und für AIF muss die Auswahl aus der Liste in Anhang V Nummer 2 bis 8 der Richtlinie 2011/61/EU erfolgen. Für OGAW darf sich die Auswahl nicht ausschließlich auf die Instrumente der Nummern 5 und 6 in Anhang IIA der Richtlinie 2009/65/EG beschränken. Für AIF darf sich die Auswahl nicht ausschließlich auf die Instrumente der Nummern 5 und 6 in Anhang V der Richtlinie 2011/61/EU beschränken.
+
+(2) Eine Kapitalverwaltungsgesellschaft hat vor der Auswahl nach Absatz 1 die Eignung im Hinblick auf die verfolgte Anlagestrategie, das Liquiditätsprofil und die Rücknahmepolitik des Investmentvermögens zu bewerten. Die Kapitalverwaltungsgesellschaft hat detaillierte Strategien und Verfahren für die Aktivierung und die Deaktivierung der ausgewählten Liquiditätsmanagementinstrumente und operative und administrative Vorkehrungen für den Einsatz solcher Instrumente umzusetzen. Die Kapitalverwaltungsgesellschaft hat die nach Absatz 1 ausgewählten Liquiditätsmanagementinstrumente in die Anlagebedingungen oder die Satzung des Investmentvermögens aufzunehmen, sofern es sich um Liquiditätsmanagementinstrumente aus der Liste in Anhang IIA Nummer 2 bis 8 der Richtlinie 2009/65/EG oder aus der Liste in Anhang V Nummer 2 bis 8 der Richtlinie 2011/61/EU handelt.
+
+(3) Abweichend von Absatz 1 kann eine Kapitalverwaltungsgesellschaft beschließen, für Geldmarktfonds im Sinne der Verordnung (EU) 2017/1131 nur ein geeignetes Liquiditätsmanagementinstrument aus der Liste in Anhang IIA Nummer 2 bis 8 der Richtlinie 2009/65/EG oder aus der Liste in Anhang V Nummer 2 bis 8 der Richtlinie 2011/61/EU auszuwählen.
+
+(4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, für Kapitalverwaltungsgesellschaften in Bezug auf die Auswahl und den Einsatz von Liquiditätsmanagementinstrumenten zusätzliche Bestimmungen zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 31 — Primebroker
 
@@ -1188,25 +1732,53 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 3. die Übernahme und die Aufgabe einer unmittelbaren Beteiligung an einem Unternehmen sowie Veränderungen in der Höhe der Beteiligung.
 
+Als unmittelbare Beteiligung im Sinne des Satzes 1 Nummer 3 gilt das Halten von mindestens 25 Prozent der Anteile am Kapital des Unternehmens.
+
 (6) Für AIF-Kapitalverwaltungsgesellschaften, die für Rechnung eines AIF Gelddarlehen gewähren oder unverbriefte Darlehensforderungen erwerben, gilt § 14 des Kreditwesengesetzes entsprechend.
 
 > (+++ § 34 Abs. 3 Nr. 8: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 § 54 Abs. 4 Satz 1 u. § 66 Abs. 4 Satz 1 +++)
 
-### § 35 — Meldepflichten von AIF-Verwaltungsgesellschaften
+### § 35 — Meldepflichten von Verwaltungsgesellschaften
 
-(1) Eine AIF-Kapitalverwaltungsgesellschaft unterrichtet die Bundesanstalt regelmäßig über die wichtigsten Märkte und Instrumente, auf beziehungsweise mit denen sie für Rechnung der von ihr verwalteten AIF handelt. Sie legt Informationen zu den wichtigsten Instrumenten, mit denen sie handelt, zu den Märkten, in denen sie Mitglied ist oder am Handel aktiv teilnimmt, sowie zu den größten Risiken und Konzentrationen jedes von ihr verwalteten AIF vor.
+(1) Eine Kapitalverwaltungsgesellschaft unterrichtet die Bundesanstalt regelmäßig über die Märkte und Instrumente, auf beziehungsweise mit denen sie für Rechnung der von ihr verwalteten Investmentvermögen handelt. Sie legt in Bezug auf jedes von ihr verwaltete Investmentvermögen Informationen zu den Instrumenten, mit denen sie handelt, zu den Märkten, in denen sie Mitglied ist oder auf denen sie am Handel aktiv teilnimmt, sowie zu den Risiken und Vermögenswerten jedes von ihr verwalteten Investmentvermögens vor. Diese Angaben umfassen die Kennungen, die erforderlich sind, um die bereitgestellten Daten über Vermögenswerte, Investmentvermögen und Verwaltungsgesellschaften eindeutig identifizieren und mit anderen aufsichtlichen oder öffentlich zugänglichen Datenquellen verknüpfen zu können.
 
-(2) Die AIF-Kapitalverwaltungsgesellschaft legt der Bundesanstalt für jeden von ihr verwalteten inländischen AIF und EU-AIF sowie für jeden AIF, der von ihr in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum vertrieben wird, die folgenden Informationen vor:
+(2) Die Kapitalverwaltungsgesellschaft legt der Bundesanstalt für jedes von ihr verwaltete inländische Investmentvermögen und EU-Investmentvermögen sowie für jedes Investmentvermögen, das von ihr in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum vertrieben wird, die folgenden Informationen vor:
 
-1. den prozentualen Anteil der Vermögensgegenstände des AIF, die schwer zu liquidieren sind und für die deshalb besondere Regelungen gelten;
+1. den prozentualen Anteil der Vermögensgegenstände eines AIF, die schwer zu liquidieren sind und für die deshalb besondere Regelungen gelten;
 
-2. jegliche neuen Vorkehrungen zum Liquiditätsmanagement des AIF;
+2. die Auswahl der Liquiditätsmanagementinstrumente nach § 30a Absatz 1 und 3 sowie Informationen über die detaillierten Strategien und Verfahren für die Aktivierung und Deaktivierung nach § 30a Absatz 2 Satz 2 sowie für OGAW jegliche weiteren Vorkehrungen zum Liquiditätsmanagement;
 
-3. das aktuelle Risikoprofil des AIF und Angaben zu den Risikomanagementsystemen, die von der AIF-Kapitalverwaltungsgesellschaft zur Steuerung des Marktrisikos, des Liquiditätsrisikos, des Kontrahentenrisikos sowie sonstiger Risiken, einschließlich des operationellen Risikos, eingesetzt werden;
+3. das aktuelle Risikoprofil des Investmentvermögens, einschließlich des Marktrisikos, des Liquiditätsrisikos, des Kontrahentenrisikos sowie sonstiger Risiken, einschließlich des operationellen Risikos und des Gesamtbetrags des vom Investmentvermögen eingesetzten Leverage;
 
-4. Angaben zu den wichtigsten Kategorien von Vermögensgegenständen, in die der AIF investiert hat, und
+4. die folgenden Informationen über Auslagerungsvereinbarungen in Bezug auf Funktionen der Portfolioverwaltung oder des Risikomanagements:
 
-5. die Ergebnisse der nach § 29 Absatz 3 Nummer 2 und § 30 Absatz 2 durchgeführten Stresstests.
+a) folgende Angaben zum Auslagerungsunternehmen:
+
+aa) die Angabe der Firma, des Geschäftssitzes oder des Sitzes der Zweigniederlassung,
+
+bb) die Angabe, ob es enge Verbindungen zur Kapitalverwaltungsgesellschaft hat,
+
+cc) die Angabe, ob es ein für die Zwecke der Vermögensverwaltung zugelassenes oder beaufsichtigtes Unternehmen ist, gegebenenfalls Angaben zu seiner Aufsichtsbehörde,
+
+dd) seine Rechtsträgerkennung, die erforderlich ist, um die bereitgestellten Informationen mit anderen aufsichtlichen oder öffentlich zugänglichen Datenquellen zu verknüpfen,
+
+b) die Zahl der Mitarbeiter in Vollzeitäquivalenten, die die Kapitalverwaltungsgesellschaft für die laufenden Portfolioverwaltungs- oder Risikomanagementaufgaben selbst einsetzt,
+
+c) eine Liste und die Beschreibung der Tätigkeiten, die im Zusammenhang mit der Portfolioverwaltung und dem Risikomanagement ausgelagert werden,
+
+d) im Falle der Auslagerung der Portfolioverwaltung den Betrag und den prozentualen Anteil der Vermögenswerte des Investmentvermögens, die der Auslagerungsvereinbarung in Bezug auf die Portfolioverwaltung unterliegen,
+
+e) die Zahl der Mitarbeiter in Vollzeitäquivalenten, die die Kapitalverwaltungsgesellschaft zur Überwachung der Auslagerungsvereinbarung einsetzt,
+
+f) die Anzahl und die Daten der regelmäßigen Überprüfungen im Rahmen der Sorgfaltspflichten, die die Kapitalverwaltungsgesellschaft zur Überwachung der übertragenen Tätigkeit durchführt, eine Liste der ermittelten Probleme und gegebenenfalls der zur Behebung dieser Probleme ergriffenen Maßnahmen sowie den Zeitpunkt, bis zu dem diese Maßnahmen umgesetzt werden müssen,
+
+g) im Fall einer Unterauslagerungsvereinbarung die nach den Buchstaben a, c und d erforderlichen Informationen über das Unterauslagerungsunternehmen und die Tätigkeiten im Zusammenhang mit der Portfolioverwaltung und dem Risikomanagement, die weiter ausgelagert werden,
+
+h) das Datum des Beginns und des Endes der Vertragslaufzeit der Auslagerungs- und Unterauslagerungsvereinbarung;
+
+5. die Ergebnisse der nach § 29 Absatz 3 Nummer 2 und § 30 Absatz 2 durchgeführten Stresstests und
+
+6. die Liste der Mitgliedstaaten, in denen die Anteile des Investmentvermögens von der Kapitalverwaltungsgesellschaft oder von einer Vertriebsstelle, die im Namen dieser Kapitalverwaltungsgesellschaft handelt, tatsächlich vertrieben werden.
 
 (3) Eine AIF-Kapitalverwaltungsgesellschaft legt der Bundesanstalt auf Verlangen die folgenden Unterlagen vor:
 
@@ -1222,7 +1794,23 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 3. die Identität der fünf größten Finanzierungsgeber, von denen Kredite oder Wertpapier-Darlehen aufgenommen wurden, sowie den Umfang dieser jeweils aufgenommenen Kredite oder Wertpapier-Darlehen.
 
-(5) Die Bundesanstalt kann für AIF-Kapitalverwaltungsgesellschaften regelmäßig oder ad hoc zusätzliche Meldepflichten festlegen, sofern dies für die wirksame Überwachung von Systemrisiken erforderlich ist oder die Bundesanstalt durch die Europäische Wertpapier- und Marktaufsichtsbehörde ersucht wurde, solche zusätzlichen Meldepflichten aufzuerlegen. Die Bundesanstalt informiert die Europäische Wertpapier- und Marktaufsichtsbehörde über die zusätzlichen Meldepflichten nach Satz 1 Halbsatz 2 erste Alternative.
+Die Kriterien zur Bestimmung, wann davon auszugehen ist, dass für die Zwecke des Satzes 1 Leverage in beträchtlichem Umfang eingesetzt wird, bestimmt sich nach Artikel 111 der Delegierten Verordnung (EU) Nr. 231/2013. Die Bundesanstalt nutzt die Informationen nach Satz 1, um festzustellen, inwieweit die Nutzung von Leverage zur Entstehung von Systemrisiken im Finanzsystem, zur Entstehung des Risikos von Marktstörungen oder zur Entstehung von Risiken für das langfristige Wirtschaftswachstum beiträgt. Die Bundesanstalt leitet die Informationen gemäß § 9 weiter.
+
+(4a) Die Kapitalverwaltungsgesellschaft informiert die Bundesanstalt unverzüglich über
+
+1. die Aktivierung oder Deaktivierung des in der Liste in Anhang IIA Nummer 1 der Richtlinie 2009/65/EG genannten Liquiditätsmanagementinstruments für einen inländischen OGAW oder des in der Liste in Anhang V Nummer 1 der Richtlinie 2011/61/EU genannten Liquiditätsmanagementinstruments;
+
+2. die Aktivierung oder Deaktivierung eines der in der Liste in Anhang IIA Nummer 2 bis 8 der Richtlinie 2009/65/EG genannten Liquiditätsmanagementinstrumente für einen inländischen OGAW oder der in der Liste in Anhang V Nummer 2 bis 8 der Richtlinie 2011/61/EU genannten Liquiditätsmanagementinstrumente, wenn dies nicht dem normalen Geschäftsverlauf nach den Anlagebedingungen, nach der Satzung oder nach dem Gesellschaftsvertrag des Investmentvermögens entspricht.
+
+(4b) Die Kapitalverwaltungsgesellschaft informiert die Bundesanstalt innerhalb eines angemessenen Zeitraums vor der Aktivierung oder Deaktivierung der Abspaltung illiquider Anlagen nach § 98 Absatz 5.
+
+(5) Die Bundesanstalt kann für Kapitalverwaltungsgesellschaften regelmäßig oder ad hoc zusätzliche Meldepflichten festlegen, sofern
+
+1. dies für die wirksame Überwachung von Systemrisiken erforderlich ist oder
+
+2. die Europäische Wertpapier- und Marktaufsichtsbehörde nach Anhörung des Europäischen Ausschusses für Systemrisiken die Bundesanstalt ersucht, solche zusätzlichen Meldepflichten aufzuerlegen, soweit dies zur Sicherung der Stabilität und Integrität des Finanzsystems oder zur Förderung eines langfristigen nachhaltigen Wachstums erforderlich ist.
+
+Die Bundesanstalt informiert die Europäische Wertpapier- und Marktaufsichtsbehörde über die zusätzlichen Meldepflichten nach Satz 1 Nummer 1.
 
 (6) Für eine ausländische AIF-Verwaltungsgesellschaft,
 
@@ -1230,21 +1818,23 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 2. deren Referenzmitgliedstaat die Bundesrepublik Deutschland gemäß § 56 ist,
 
+gelten die Absätze 1 bis 5 gemäß § 58 Absatz 11, § 317 Absatz 1 Nummer 3 und § 330 Absatz 1 Satz 1 Nummer 1 Buchstabe a und Nummer 2 entsprechend mit der Maßgabe, dass die Angaben gemäß Absatz 4 auf die von ihr verwalteten inländischen Spezial-AIF, EU-AIF und die von ihr in einem Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum vertriebenen AIF beschränkt sind.
+
 (7) Eine EU-AIF-Verwaltungsgesellschaft und eine ausländische AIF-Verwaltungsgesellschaft legen der Bundesanstalt auf Verlangen einen Jahresbericht über jeden von ihr verwalteten inländischen Spezial-AIF für jedes Geschäftsjahr gemäß § 101 Absatz 1 Satz 1, § 120 Absatz 1, § 135 Absatz 1 Satz 1, § 148 Absatz 1 oder § 158 vor.
 
 (8) Die Kriterien zur Konkretisierung der Meldepflichten nach dieser Vorschrift bestimmen sich nach Artikel 110 der Delegierten Verordnung (EU) Nr. 231/2013.
 
-(9) AIF-Verwaltungsgesellschaften haben die Meldungen nach den Absätzen 1, 2 und 3 Nummer 2 und den Absätzen 4 bis 6 elektronisch über das Melde- und Veröffentlichungssystem der Bundesanstalt zu übermitteln.
+(9) Verwaltungsgesellschaften haben die Meldungen nach den Absätzen 1, 2 und 3 Nummer 2 und den Absätzen 4 bis 6 elektronisch über das Melde- und Veröffentlichungssystem der Bundesanstalt zu übermitteln.
 
 (10) Die Bundesanstalt kann durch Allgemeinverfügung nähere Bestimmungen über Art, Umfang, Form und Turnus der einzureichenden Meldungen nach Absatz 9 und über die zulässigen Datenträger, Datenstrukturen und Übertragungswege festlegen.
 
 ### § 36 — Auslagerung; Verordnungsermächtigung
 
-(1) Die Kapitalverwaltungsgesellschaft kann Aufgaben auf ein anderes Unternehmen (Auslagerungsunternehmen) unter den folgenden Bedingungen auslagern:
+(1) Die Kapitalverwaltungsgesellschaft kann Aufgaben nach § 1 Absatz 19 Nummer 24 oder die Dienst- und Nebendienstleistungen nach § 20 Absatz 2 Satz 1 Nummer 1 bis 3 und 8 bis 10 sowie Absatz 3 Satz 1 Nummer 2 bis 5 und 9 bis 11 auf ein anderes Unternehmen (Auslagerungsunternehmen) unter den folgenden Bedingungen auslagern:
 
 1. die Kapitalverwaltungsgesellschaft muss in der Lage sein, ihre gesamte Auslagerungsstruktur anhand von objektiven Gründen zu rechtfertigen;
 
-2. das Auslagerungsunternehmen muss über ausreichende Ressourcen für die Ausführung der ihm übertragenen Aufgaben verfügen und die Personen, die die Geschäfte des Auslagerungsunternehmens tatsächlich leiten, müssen zuverlässig sein und über ausreichende Erfahrung verfügen;
+2. das Auslagerungsunternehmen muss über ausreichende Ressourcen für die Ausführung der ihm übertragenen Aufgaben und Dienst- und Nebendienstleistungen verfügen und die Personen, die die Geschäfte des Auslagerungsunternehmens tatsächlich leiten, müssen zuverlässig sein und über ausreichende Erfahrung verfügen;
 
 3. sofern die Auslagerung bei einer OGAW-Kapitalverwaltungsgesellschaft die Portfolioverwaltung und bei einer AIF-Kapitalverwaltungsgesellschaft die Portfolioverwaltung oder das Risikomanagement betrifft, dürfen damit nur Auslagerungsunternehmen beauftragt werden, die für die Zwecke der Vermögensverwaltung oder Finanzportfolioverwaltung zugelassen oder registriert sind und einer Aufsicht unterliegen; § 2 Absatz 6 Satz 1 Nummer 5 des Kreditwesengesetzes findet insoweit keine Anwendung; kann diese Bedingung bei AIF-Kapitalverwaltungsgesellschaften nicht erfüllt werden, kann eine Auslagerung nach Genehmigung durch die Bundesanstalt erfolgen;
 
@@ -1252,11 +1842,25 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 5. die Auslagerung darf die Wirksamkeit der Beaufsichtigung der Kapitalverwaltungsgesellschaft nicht beeinträchtigen; insbesondere darf sie weder die Kapitalverwaltungsgesellschaft daran hindern, im Interesse ihrer Anleger zu handeln, noch darf sie verhindern, dass das Investmentvermögen im Interesse der Anleger verwaltet wird;
 
-6. die Kapitalverwaltungsgesellschaft muss darlegen können, dass das Auslagerungsunternehmen a)unter Berücksichtigung der ihm übertragenen Aufgaben über die erforderliche Qualifikation verfügt,b)in der Lage ist, die übernommenen Aufgaben ordnungsgemäß wahrzunehmen undc)sorgfältig ausgewählt wurde; unter Berücksichtigung der ihm übertragenen Aufgaben über die erforderliche Qualifikation verfügt, in der Lage ist, die übernommenen Aufgaben ordnungsgemäß wahrzunehmen und sorgfältig ausgewählt wurde;
+6. die Kapitalverwaltungsgesellschaft muss darlegen können, dass das Auslagerungsunternehmen
 
-7. die Kapitalverwaltungsgesellschaft muss in der Lage sein, die ausgelagerten Aufgaben jederzeit wirksam zu überwachen; sie hat sich insbesondere die erforderlichen Weisungsbefugnisse und die Kündigungsrechte vertraglich zu sichern; darüber hinaus hat sie bei einer Auslagerung auf ein Unternehmen in einem Drittstaat vertraglich sicherzustellen, dass das Auslagerungsunternehmen einen inländischen Zustellungsbevollmächtigten zu benennen hat, an den Bekanntgaben und Zustellungen durch die Bundesanstalt bewirkt werden können, und
+a) unter Berücksichtigung der ihm übertragenen Aufgaben und Dienst- und Nebendienstleistungen über die erforderliche Qualifikation verfügt,
+
+b) in der Lage ist, die übernommenen Aufgaben und Dienst- und Nebendienstleistungen ordnungsgemäß wahrzunehmen, und
+
+c) sorgfältig ausgewählt wurde;
+
+7. die Kapitalverwaltungsgesellschaft muss in der Lage sein, die ausgelagerten Aufgaben und Dienst- und Nebendienstleistungen jederzeit wirksam zu überwachen und sicherzustellen, dass die Wahrnehmung der übertragenen Aufgaben und die Erbringung der übertragenen Dienst- und Nebendienstleistungen unabhängig vom aufsichtsrechtlichen Status und Standort des Auslagerungs- oder Unterauslagerungsunternehmens im Fall von OGAW-Kapitalverwaltungsgesellschaften der Richtlinie 2009/65/EG und im Fall von AIF-Kapitalverwaltungsgesellschaften der Richtlinie 2011/61/EU entsprechen; die Kapitalverwaltungsgesellschaft hat sich insbesondere die erforderlichen Weisungsbefugnisse und die Kündigungsrechte vertraglich zu sichern; darüber hinaus hat sie bei einer Auslagerung auf ein Unternehmen in einem Drittstaat vertraglich sicherzustellen, dass das Auslagerungsunternehmen einen inländischen Zustellungsbevollmächtigten zu benennen hat, an den Bekanntgaben und Zustellungen durch die Bundesanstalt bewirkt werden können, und
 
 8. die Kapitalverwaltungsgesellschaft überprüft fortwährend die vom Auslagerungsunternehmen erbrachten Dienstleistungen.
+
+Die Genehmigung der Auslagerung nach Satz 1 Nummer 3 durch die Bundesanstalt ist innerhalb einer Frist von vier Wochen nach Eingang des Genehmigungsantrags zu erteilen, wenn die Voraussetzungen für die Genehmigung erfüllt sind. Sind die Voraussetzungen für die Genehmigung nicht erfüllt, hat die Bundesanstalt dies dem Antragsteller innerhalb der Frist nach Satz 2 unter Angabe der Gründe mitzuteilen und fehlende oder geänderte Angaben oder Unterlagen anzufordern. Mit dem Eingang der angeforderten Angaben oder Unterlagen beginnt der Lauf der in Satz 2 genannten Frist erneut.
+
+(1a) Ungeachtet von Vertriebsvereinbarungen zwischen einer Kapitalverwaltungsgesellschaft und einer Vertriebsstelle gilt dieser Paragraph nicht in Fällen, in denen
+
+1. die in Anhang II Spiegelstrich 3 der Richtlinie 2009/65/EG oder in Anhang I Nummer 2 Buchstabe b der Richtlinie 2011/61/EU genannte Vertriebsfunktion von einer oder mehreren Vertriebstellen wahrgenommen wird, die in eigenem Namen handelt oder handeln, und
+
+2. die Investmentvermögen im Einklang mit der Richtlinie 2014/65/EU oder über Versicherungsanlageprodukte nach der Richtlinie (EU) 2016/97 vertrieben werden.
 
 (2) Die Kapitalverwaltungsgesellschaft hat der Bundesanstalt eine Auslagerung anzuzeigen, bevor die Auslagerungsvereinbarung in Kraft tritt. Sie hat der Bundesanstalt darüber hinaus wesentliche Änderungen einer Auslagerung anzuzeigen.
 
@@ -1264,15 +1868,19 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 1. die Verwahrstelle oder einen Unterverwahrer oder
 
-2. ein anderes Unternehmen, dessen Interessen mit denen der Kapitalverwaltungsgesellschaft oder der Anleger des Investmentvermögens im Konflikt stehen könnten, außer wenn ein solches Unternehmen a)die Ausführung seiner Aufgaben bei der Portfolioverwaltung oder dem Risikomanagement funktional und hierarchisch von seinen anderen potenziell dazu im Interessenkonflikt stehenden Aufgaben trennt undb)die potenziellen Interessenkonflikte ordnungsgemäß ermittelt, steuert, beobachtet und den Anlegern des Investmentvermögens gegenüber offenlegt. die Ausführung seiner Aufgaben bei der Portfolioverwaltung oder dem Risikomanagement funktional und hierarchisch von seinen anderen potenziell dazu im Interessenkonflikt stehenden Aufgaben trennt und die potenziellen Interessenkonflikte ordnungsgemäß ermittelt, steuert, beobachtet und den Anlegern des Investmentvermögens gegenüber offenlegt.
+2. ein anderes Unternehmen, dessen Interessen mit denen der Kapitalverwaltungsgesellschaft oder der Anleger des Investmentvermögens im Konflikt stehen könnten, außer wenn ein solches Unternehmen
+
+a) die Ausführung seiner Aufgaben bei der Portfolioverwaltung oder dem Risikomanagement funktional und hierarchisch von seinen anderen potenziell dazu im Interessenkonflikt stehenden Aufgaben trennt und
+
+b) die potenziellen Interessenkonflikte ordnungsgemäß ermittelt, steuert, beobachtet und den Anlegern des Investmentvermögens gegenüber offenlegt.
 
 (4) Die Kapitalverwaltungsgesellschaft hat ein Verschulden des Auslagerungsunternehmens in gleichem Umfang zu vertreten wie eigenes Verschulden.
 
-(5) Die Kapitalverwaltungsgesellschaft darf Aufgaben nicht in einem Umfang übertragen, der dazu führt, dass sie nicht länger als Verwaltungsgesellschaft angesehen werden kann und zu einer Briefkastenfirma wird.
+(5) Die Kapitalverwaltungsgesellschaft darf Aufgaben und Dienst- und Nebendienstleistungen nach Absatz 1 Satz 1 nicht in einem Umfang übertragen, der dazu führt, dass sie nicht länger als Verwaltungsgesellschaft oder als Erbringer der in Absatz 1 Satz 1 genannten Dienst- und Nebendienstleistungen angesehen werden kann und zu einer Briefkastenfirma wird.
 
 (5a) Die Bundesanstalt kann im Einzelfall unmittelbar gegenüber Auslagerungsunternehmen Anordnungen treffen, die geeignet und erforderlich sind, um die Ordnungsmäßigkeit der Tätigkeit der Kapitalverwaltungsgesellschaft zu gewährleisten, insbesondere um zu verhindern, dass die Kapitalverwaltungsgesellschaft zu einer Briefkastenfirma im Sinne des Absatzes 5 wird.
 
-(6) Das Auslagerungsunternehmen darf die auf ihn ausgelagerten Aufgaben unter den folgenden Bedingungen weiter übertragen (Unterauslagerung):
+(6) Das Auslagerungsunternehmen darf die auf ihn ausgelagerten Aufgaben und Dienst- und Nebendienstleistungen nach Absatz 1 Satz 1 unter den folgenden Bedingungen weiter übertragen (Unterauslagerung):
 
 1. die Kapitalverwaltungsgesellschaft hat der Unterauslagerung vorher zuzustimmen,
 
@@ -1280,21 +1888,25 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 3. die in Absatz 1 Nummer 2 bis 8 festgelegten Bedingungen werden auf das Verhältnis zwischen Auslagerungsunternehmen und Unterauslagerungsunternehmen entsprechend angewendet.
 
+Satz 1 gilt entsprechend bei jeder weiteren Unterauslagerung.
+
 (7) Absatz 3 gilt entsprechend bei jeder Unterauslagerung der Portfolioverwaltung oder des Risikomanagements.
 
 (8) Bei OGAW-Kapitalverwaltungsgesellschaften muss die Auslagerung mit den von der OGAW-Kapitalverwaltungsgesellschaft regelmäßig festgesetzten Vorgaben für die Verteilung der Anlagen in Einklang stehen.
 
-(9) Die Kapitalverwaltungsgesellschaft hat im Verkaufsprospekt nach § 165 oder § 269 die Aufgaben aufzulisten, die sie ausgelagert hat.
+(9) Die Kapitalverwaltungsgesellschaft hat im Verkaufsprospekt nach § 165 oder § 269 die Aufgaben und Dienst- und Nebendienstleistungen nach Absatz 1 Satz 1 aufzulisten, die sie ausgelagert hat.
 
 (10) Im Hinblick auf AIF-Kapitalverwaltungsgesellschaften bestimmen sich die Bedingungen zur Erfüllung der Anforderungen nach den Absätzen 1 bis 3 und 6 und 7 sowie die Umstände, unter denen angenommen wird, dass die AIF-Kapitalverwaltungsgesellschaft im Sinne von Absatz 5 ihre Funktionen in einem Umfang übertragen hat, der sie zu einer Briefkastenfirma werden lässt, so dass sie nicht länger als Verwalter des AIF angesehen werden kann, nach den Artikeln 75 bis 82 der Delegierten Verordnung (EU) Nr. 231/2013. Für OGAW-Kapitalverwaltungsgesellschaften sind die Artikel 75 bis 82 der Delegierten Verordnung (EU) Nr. 231/2013 hinsichtlich der Bedingungen zur Erfüllung der Anforderungen nach den Absätzen 1 bis 3 und 6 und 7 sowie der Umstände, unter denen angenommen wird, dass die OGAW-Kapitalverwaltungsgesellschaft im Sinne von Absatz 5 ihre Funktionen in einem Umfang übertragen hat, der sie zu einer Briefkastenfirma werden lässt, so dass sie nicht länger als Verwalter des OGAW angesehen werden kann, entsprechend anzuwenden.
 
 (11) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu erlassen über
 
-1. Art, Umfang, Zeitpunkt und Form der nach diesem Gesetz vorgesehenen Anzeigen und einzureichenden Unterlagen,
+1. Art, Umfang, Zeitpunkt und Form der nach den Absätzen 2 und 6 Satz 1 Nummer 2 vorgesehenen Anzeigen und einzureichenden Unterlagen,
 
 2. die zulässigen Datenträger, Übertragungswege und Datenformate und
 
 3. zu verwendende und anzuzeigende Zusatzinformationen zu den Hauptinformationen, etwa besondere Rechtsträgerkennungen sowie Angaben zu deren Aktualität oder Validität.
+
+Das Bundesministerium der Finanzen wird weiterhin ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, die bestehenden Anzeigepflichten durch die Verpflichtung zur Erstellung von Sammelanzeigen und zur Einreichung von Sammelaufstellungen zu ergänzen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung der von den Kapitalverwaltungsgesellschaften durchgeführten Geschäften zu erhalten. In der Rechtsverordnung können ebenfalls nähere Bestimmungen erlassen werden für die Führung eines öffentlichen Registers durch die Bundesanstalt sowie über die Zugriffsmöglichkeiten auf dieses öffentliche Register und über die Zuweisung von Verantwortlichkeiten für die Richtigkeit und Aktualität des öffentlichen Registers. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 37 — Vergütungssysteme; Verordnungsermächtigung
 
@@ -1311,6 +1923,8 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 3. die Möglichkeit, die Auszahlung variabler Vergütungsbestandteile zu untersagen oder auf einen bestimmten Anteil des Jahresergebnisses zu beschränken,
 
 4. die Offenlegung der Ausgestaltung der Vergütungssysteme und der Zusammensetzung der Vergütung sowie das Offenlegungsmedium und die Häufigkeit der Offenlegung.
+
+Die Regelungen haben sich insbesondere an Größe und Vergütungsstruktur der Kapitalverwaltungsgesellschaft und der von ihr verwalteten Investmentvermögen sowie ihrer internen Organisation und der Art, des Umfangs, der Komplexität, des Risikogehalts und der Internationalität ihrer Geschäfte zu orientieren. Im Rahmen der Bestimmungen nach Satz 1 Nummer 4 müssen die auf Offenlegung der Vergütung bezogenen handelsrechtlichen Bestimmungen nach § 340a Absatz 1 und 2 in Verbindung mit § 340l Absatz 1 Satz 1 des Handelsgesetzbuchs unberührt bleiben. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 38 — Jahresabschluss, Lagebericht, Prüfungsbericht und Abschlussprüfer der externen Kapitalverwaltungsgesellschaft; Verordnungsermächtigung
 
@@ -1330,13 +1944,15 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 5. den Artikeln 4 bis 6, 9 bis 21, 23 bis 34 und 36 der Verordnung (EU) 2017/1131,
 
-6. den Artikeln 6 bis 9 und 18 bis 27 der Verordnung (EU) 2017/2402,
+6. den Artikeln 5 bis 9 und 18 bis 27 der Verordnung (EU) 2017/2402,
 
 7. den Artikeln 3 bis 10 und 12 bis 13 der Verordnung (EU) 2019/2088,
 
 8. den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 sowie
 
 9. nach den Artikeln 5 bis 14, 17 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554
+
+erfüllt hat. § 29 Absatz 3 des Kreditwesengesetzes ist mit der Maßgabe entsprechend anzuwenden, dass die dort geregelten Pflichten gegenüber der Deutschen Bundesbank nicht gelten. Die Bundesanstalt kann die Prüfung nach Satz 1 und 2 ohne besonderen Anlass anstelle des Prüfers selbst oder durch Beauftragte durchführen. Die Kapitalverwaltungsgesellschaft ist hierüber rechtzeitig zu informieren.
 
 (4) Soweit die externe Kapitalverwaltungsgesellschaft Nebendienstleistungen nach § 20 Absatz 2 oder 3 erbringt, hat der Abschlussprüfer diese Nebendienstleistungen besonders zu prüfen. Werden Nebendienstleistungen im Sinne des § 20 Absatz 2 Nummer 1 bis 3 oder Absatz 3 Nummer 2 bis 5 erbracht, umfasst die Prüfung auch die Einhaltung der in § 5 Absatz 2 Satz 1 genannten Vorschriften und der in § 5 Absatz 2 Satz 2 und 3 genannten Anforderungen an das Anfangskapital. Die Prüfung kann auch ein geeigneter Prüfer im Sinne des § 89 Absatz 1 Satz 6 des Wertpapierhandelsgesetzes vornehmen. § 89 Absatz 4 und 5 des Wertpapierhandelsgesetzes gilt entsprechend. Die Bundesanstalt kann auf Antrag von der gesonderten Prüfung der in § 5 Absatz 2 genannten Vorschriften des Wertpapierhandelsgesetzes, mit Ausnahme der Prüfung der Einhaltung der Anforderungen nach § 84 des Wertpapierhandelsgesetzes ganz oder teilweise absehen, soweit dies aus besonderen Gründen, insbesondere wegen der Art und des Umfangs der betriebenen Geschäfte, angezeigt ist.
 
@@ -1358,7 +1974,9 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 3. ausdrücklich auf sie verzichtet oder
 
-4. im Zuge einer Umwandlung nach § 305, § 320 oder § 333 des Umwandlungsgesetzes ihren satzungsmäßigen Sitz ins Ausland verlegt.
+4. im Zuge einer Umwandlung nach § 305 des Umwandlungsgesetzes auf eine EU-Verwaltungsgesellschaft verschmolzen wird, sofern der übernehmende oder neue Rechtsträger nach § 320 des Umwandlungsgesetzes eine EU-Verwaltungsgesellschaft ist oder nach § 333 des Umwandlungsgesetzes seinen satzungsmäßigen Sitz ins Ausland verlegt.
+
+Bei Investmentaktiengesellschaften mit veränderlichem Kapital, bei Investmentaktiengesellschaften mit fixem Kapital, bei offenen Investmentkommanditgesellschaften oder bei geschlossenen Investmentkommanditgesellschaften muss der Verzicht im Sinne von Satz 1 Nummer 3 gegenüber der Bundesanstalt durch Vorlage eines Handelsregisterauszuges nachgewiesen werden, aus dem sich die entsprechende Änderung des Unternehmensgegenstandes wie auch die Änderung der Firma ergibt.
 
 (2) Soweit die externe Kapitalverwaltungsgesellschaft auch über die Erlaubnis zur Finanzportfolioverwaltung nach § 20 Absatz 2 Nummer 1 oder Absatz 3 Nummer 2 verfügt, erlischt diese Erlaubnis, wenn die Kapitalverwaltungsgesellschaft nach § 11 des Anlegerentschädigungsgesetzes von der Entschädigungseinrichtung ausgeschlossen wird.
 
@@ -1380,11 +1998,13 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 (4) § 38 des Kreditwesengesetzes ist entsprechend anzuwenden, wenn die Bundesanstalt die Erlaubnis der Kapitalverwaltungsgesellschaft aufhebt oder die Erlaubnis erlischt.
 
+(5) Mit dem Erlöschen der Erlaubnis beziehungsweise der Aufhebung der Erlaubnis erlischt das Recht der Kapitalverwaltungsgesellschaft, ein Investmentvermögen zu verwalten.
+
 ### § 40 — Maßnahmen gegen Geschäftsleiter und Aufsichtsorganmitglieder
 
 (1) In den Fällen des § 39 Absatz 3 kann die Bundesanstalt, statt die Erlaubnis aufzuheben, die Abberufung der verantwortlichen Geschäftsleiter verlangen und diesen auch die Ausübung ihrer Tätigkeit bei Kapitalverwaltungsgesellschaften untersagen.
 
-(2) Die Bundesanstalt kann die Organbefugnisse abberufener Geschäftsleiter so lange auf einen geeigneten Sonderbeauftragten übertragen, bis die Kapitalverwaltungsgesellschaft über neue Geschäftsleiter verfügt, die den in § 23 Nummer 3 genannten Anforderungen genügen. § 45c Absatz 6 und 7 des Kreditwesengesetzes ist entsprechend anzuwenden.
+(2) (weggefallen)
 
 (2a) Die Bundesanstalt kann einen Geschäftsleiter verwarnen, wenn dieser verstoßen hat gegen
 
@@ -1452,13 +2072,73 @@ Auf die Werbung von Kapitalverwaltungsgesellschaften und extern verwalteten Inve
 
 32. die zur Durchführung der Richtlinie 2013/36/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG (ABl. L 176 vom 27.6.2013, S. 338; L 208 vom 2.8.2013, S. 73; L 20 vom 25.1.2017, S. 1; L 203 vom 26.6.2020, S. 95; L 436 vom 28.12.2020, S. 77), die zuletzt durch die Richtlinie (EU) 2022/2556 (ABl. L 333 vom 27.12.2022, S. 153) geändert worden ist, erlassenen Rechtsakte,
 
-33. die zur Durchführung der Verordnung (EU) Nr. 909/2014 des Europäischen Parlaments und des Rates vom 23. Juli 2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012 (ABl. L 257 vom 28.8.2014, S. 1; L 349 vom 21.12.2016, S. 5), die zuletzt durch die Verordnung (EU) 2022/2554 (ABl. L 333 vom 27.12.2022, S. 1) geändert worden ist, erlassenen Rechtsakte oder
+33. die zur Durchführung der Verordnung (EU) Nr. 909/2014 erlassenen Rechtsakte oder
 
 34. Anordnungen der Bundesanstalt.
+
+Gegenstand der Verwarnung ist die Feststellung des entscheidungserheblichen Sachverhaltes und des hierdurch begründeten Verstoßes. Die Bundesanstalt kann auch die Abberufung eines Geschäftsleiters verlangen und diesem Geschäftsleiter die Ausübung seiner Tätigkeit bei Kapitalverwaltungsgesellschaften untersagen, wenn dieser gegen die in Satz 1 genannten Rechtsakte oder gegen Anordnungen der Bundesanstalt verstoßen hat und trotz Verwarnung nach Satz 1 dieses Verhalten vorsätzlich oder leichtfertig fortsetzt.
 
 (3) Die Bundesanstalt kann die Abberufung eines Aufsichtsorganmitglieds verlangen und einer solchen Person auch die Ausübung ihrer Tätigkeit untersagen, wenn Tatsachen vorliegen, aus denen sich ergibt, dass ihrer Persönlichkeit oder ihrer Sachkunde nach die Wahrung der Interessen der Anleger nicht gewährleistet ist. Die Abberufung von Arbeitnehmervertretern im Aufsichtsorgan erfolgt allein nach den Vorschriften der Mitbestimmungsgesetze.
 
 > (+++ § 40 Abs. 2: Zur Anwendung vgl. § 44 Abs. 5 Satz 3 +++)
+
+### § 40a — Bestellung eines Sonderbeauftragten
+
+(1) Die Bundesanstalt kann aus besonderem Anlass einen Sonderbeauftragten bestellen und diesen mit der Wahrnehmung von Aufgaben bei einer Kapitalverwaltungsgesellschaft betrauen. Sie überträgt ihm die hierfür erforderlichen Befugnisse.
+
+(2) Der Sonderbeauftragte muss unabhängig, zuverlässig und zur ordnungsgemäßen Wahrnehmung der ihm übertragenen Aufgaben im Sinne einer nachhaltigen Geschäftspolitik der Kapitalverwaltungsgesellschaft und der Wahrung der Finanzmarktstabilität geeignet sein; soweit der Sonderbeauftragte Aufgaben eines Geschäftsleiters oder eines Aufsichtsorganmitglieds übernimmt, muss er Gewähr für die erforderliche fachliche Eignung bieten.
+
+(3) Soweit dem Sonderbeauftragten nicht die Wahrnehmung der Befugnisse eines Geschäftsleiters oder eines Aufsichtsorganmitglieds übertragen wird, kann auch eine juristische Person bestellt werden. Bei der Auswahl einer Wirtschaftsprüfungsgesellschaft oder einer Buchprüfungsgesellschaft als Sonderbeauftragter darf die Bundesanstalt ohne Prüfung davon ausgehen, dass die Wirtschaftsprüfungsgesellschaft oder die Buchprüfungsgesellschaft nur Personal einsetzen, das zuverlässig und zur ordnungsgemäßen Wahrnehmung der übertragenen Aufgaben geeignet ist.
+
+### § 40b — Rechte und Pflichten des Sonderbeauftragten
+
+(1) Der Sonderbeauftragte ist im Rahmen seiner Aufgaben berechtigt,
+
+1. von den Aufsichtsorganmitgliedern, Geschäftsleitern und den Beschäftigten der Kapitalverwaltungsgesellschaft Auskünfte und die Vorlage von Unterlagen zu verlangen,
+
+2. an allen Sitzungen und Versammlungen der Aufsichtsorgane und sonstiger Gremien der Kapitalverwaltungsgesellschaft in beratender Funktion teilzunehmen,
+
+3. die Geschäftsräume der Kapitalverwaltungsgesellschaft zu betreten,
+
+4. Einsicht in deren Geschäftspapiere und Bücher zu nehmen und Nachforschungen anzustellen.
+
+Die Geschäftsleiter und Aufsichtsorganmitglieder haben den Sonderbeauftragten bei der Wahrnehmung seiner Aufgaben zu unterstützen.
+
+(2) Der Sonderbeauftragte ist gegenüber der Bundesanstalt zur Auskunft über alle Erkenntnisse im Rahmen seiner Tätigkeit verpflichtet.
+
+### § 40c — Mögliche Aufgaben und Befugnisse des Sonderbeauftragten
+
+(1) Die Bundesanstalt kann dem Sonderbeauftragten insbesondere übertragen:
+
+1. die Aufgaben und Befugnisse eines oder mehrerer Geschäftsleiter wahrzunehmen, wenn Tatsachen vorliegen, aus denen sich ergibt, dass der oder die Geschäftsleiter der Kapitalverwaltungsgesellschaft nicht zuverlässig ist oder sind oder nicht die zur Leitung der Kapitalverwaltungsgesellschaft erforderliche fachliche Eignung hat oder haben;
+
+2. die Aufgaben und Befugnisse eines oder mehrerer Geschäftsleiter wahrzunehmen, wenn die Kapitalverwaltungsgesellschaft nicht mehr über die erforderliche Anzahl von Geschäftsleitern verfügt, insbesondere, weil die Bundesanstalt die Abberufung eines Geschäftsleiters verlangt oder ihm die Ausübung seiner Tätigkeit untersagt hat;
+
+3. die Aufgaben und Befugnisse von Geschäftsleitern oder Aufsichtsorganmitgliedern der Kapitalverwaltungsgesellschaft jeweils insgesamt oder teilweise wahrzunehmen, wenn entweder die Voraussetzungen des § 23 Nummer 3 oder des § 40 Absatz 3 vorliegen;
+
+4. geeignete Maßnahmen zur Herstellung und Sicherung einer ordnungsgemäßen Geschäftsorganisation einschließlich eines angemessenen Risikomanagements oder Liquiditätsmanagements zu ergreifen, wenn die Kapitalverwaltungsgesellschaft nachhaltig gegen Bestimmungen dieses Gesetzes, des Geldwäschegesetzes oder des Wertpapierhandelsgesetzes, gegen die zur Durchführung dieser Gesetze erlassenen Verordnungen oder gegen Anordnungen der Bundesanstalt verstoßen hat;
+
+5. zu überwachen, dass Anordnungen der Bundesanstalt gegenüber der Kapitalverwaltungsgesellschaft befolgt werden;
+
+6. Maßnahmen der Kapitalverwaltungsgesellschaft zur Abwendung einer Gefahr im Sinne des § 42 zu überwachen, selbst Maßnahmen zur Abwendung einer Gefahr zu ergreifen oder die Befolgung von Maßnahmen der Bundesanstalt nach § 42 zu überwachen;
+
+7. Schadensersatzansprüche gegen Geschäftsleiter oder Aufsichtsorganmitglieder oder ehemalige Geschäftsleiter oder Aufsichtsorganmitglieder zu prüfen, wenn Anhaltspunkte für einen Schaden der Kapitalverwaltungsgesellschaft durch eine Pflichtverletzung von Geschäftsleitern oder Aufsichtsorganmitgliedern vorliegen.
+
+(2) Soweit der Sonderbeauftragte die Aufgaben und Befugnisse eines Geschäftsleiters oder Aufsichtsorganmitglieds der Kapitalverwaltungsgesellschaft insgesamt wahrnimmt, ruhen die Aufgaben und Befugnisse des betroffenen Geschäftsleiters oder Aufsichtsorganmitglieds. Werden dem Sonderbeauftragten für die Wahrnehmung einer Aufgabe nur teilweise die Befugnisse eines Geschäftsleiters oder Aufsichtsorganmitglieds eingeräumt, hat dies keine Auswirkung auf die übrigen Befugnisse des Geschäftsleiters oder Aufsichtsorganmitglieds der Kapitalverwaltungsgesellschaft.
+
+(3) Der Sonderbeauftragte kann nicht gleichzeitig die Funktion eines oder mehrerer Geschäftsleiter und eines oder mehrerer Aufsichtsorganmitglieder wahrnehmen. Die umfassende Übertragung aller Aufgaben und Befugnisse eines oder mehrerer Geschäftsleiter auf den Sonderbeauftragten kann nur in den Fällen des Absatzes 1 Nummer 1 und 2 erfolgen. Seine Vertretungsbefugnis richtet sich dabei nach der Vertretungsbefugnis des oder der Geschäftsleiter, an dessen oder deren Stelle der Sonderbeauftragte bestellt ist.
+
+(4) Solange die Bundesanstalt einem Sonderbeauftragten die Funktion eines Geschäftsleiters übertragen hat, können die nach anderen Rechtsvorschriften hierzu berufenen Personen oder Aufsichtsorgane ihr Recht, einen Geschäftsleiter zu bestellen, nur mit Zustimmung der Bundesanstalt ausüben.
+
+(5) Überträgt die Bundesanstalt die Aufgaben und Befugnisse eines Geschäftsleiters nach Absatz 1 Nummer 1 oder Nummer 2 auf einen Sonderbeauftragten, werden die Übertragung, die Vertretungsbefugnis sowie die Aufhebung der Übertragung von Amts wegen in das Handelsregister eingetragen.
+
+(6) Das Aufsichtsorgan der Kapitalverwaltungsgesellschaft, das für den Ausschluss von Gesellschaftern von der Geschäftsführung und Vertretung oder die Abberufung geschäftsführungs- oder vertretungsbefugter Personen zuständig ist, kann bei Vorliegen eines wichtigen Grundes beantragen, die Übertragung der Funktion eines Geschäftsleiters auf den Sonderbeauftragten aufzuheben.
+
+(7) Die durch die Bestellung des Sonderbeauftragten entstehenden Kosten einschließlich der diesem zu gewährenden angemessenen Auslagen und der Vergütung fallen der Kapitalverwaltungsgesellschaft zur Last. Die Höhe der Vergütung setzt die Bundesanstalt fest. Die Bundesanstalt schießt die Auslagen und die Vergütung auf Antrag des Sonderbeauftragten vor.
+
+### § 40d — Haftung des Sonderbeauftragten
+
+Sonderbeauftragte haften bei Handlungen im Rahmen des § 40c Absatz 1, sofern sie selbst Maßnahmen zur Abwendung einer Gefahr ergreifen, für Vorsatz und Fahrlässigkeit. Wurde der Sonderbeauftragte nach § 40c Absatz 1 Nummer 5 oder Nummer 6 ausschließlich für die Überwachung von Anordnungen der Bundesanstalt gegenüber der Kapitalverwaltungsgesellschaft, für die Überwachung von Maßnahmen der Kapitalverwaltungsgesellschaft zur Abwendung einer Gefahr im Sinne des § 42 oder für die Überwachung der Einhaltung von Maßnahmen der Bundesanstalt nach § 42 bestellt, so haftet er nur für Vorsatz. Bei fahrlässigem Handeln beschränkt sich die Ersatzpflicht des Sonderbeauftragten auf 1 Million Euro. Handelt es sich um eine Aktiengesellschaft, deren Aktien zum Handel im regulierten Markt zugelassen sind, beschränkt sich die Ersatzpflicht auf 50 Millionen Euro.
 
 ### § 41 — Maßnahmen bei unzureichenden Eigenmitteln
 
@@ -1494,21 +2174,47 @@ Die Bundesanstalt kann zur Abwendung einer Gefahr in folgenden Fällen geeignete
 
 3. legen der Bundesanstalt zum Zeitpunkt ihrer Registrierung Informationen zu den Anlagestrategien der von ihnen verwalteten AIF vor,
 
-4. unterrichten die Bundesanstalt regelmäßig über a)die wichtigsten Instrumente, mit denen sie handeln undb)die größten Risiken und die Konzentrationen der von ihnen verwalteten AIF,um der Bundesanstalt eine effektive Überwachung der Systemrisiken zu ermöglichen, die wichtigsten Instrumente, mit denen sie handeln und die größten Risiken und die Konzentrationen der von ihnen verwalteten AIF,
+4. unterrichten die Bundesanstalt regelmäßig über
+
+a) die wichtigsten Instrumente, mit denen sie handeln und
+
+b) die größten Risiken und die Konzentrationen der von ihnen verwalteten AIF,
+
+um der Bundesanstalt eine effektive Überwachung der Systemrisiken zu ermöglichen,
 
 5. teilen der Bundesanstalt unverzüglich mit, wenn die in § 2 Absatz 4 genannten Voraussetzungen nicht mehr erfüllt sind,
 
 6. müssen juristische Personen oder Personenhandelsgesellschaften sein und
 
-7. dürfen nur AIF in der Rechtsform a)einer juristischen Person oderb)einer Personenhandelsgesellschaft, bei der persönlich haftender Gesellschafter ausschließlich eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder eine Kommanditgesellschaft ist, bei der persönlich haftender Gesellschafter ausschließlich eine Gesellschaft mit beschränkter Haftung ist, undbei der die Nachschusspflicht der Anleger ausgeschlossen ist, verwalten. einer juristischen Person oder einer Personenhandelsgesellschaft, bei der persönlich haftender Gesellschafter ausschließlich eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder eine Kommanditgesellschaft ist, bei der persönlich haftender Gesellschafter ausschließlich eine Gesellschaft mit beschränkter Haftung ist, und
+7. dürfen nur AIF in der Rechtsform
 
-(2) AIF-Kapitalverwaltungsgesellschaften, bei denen die Voraussetzungen nach § 2 Absatz 4 Satz 2 vorliegen, übermitteln der Bundesanstalt mit dem Antrag auf Registrierung zusätzlich zu den in Absatz 1 genannten Angaben eine Erklärung, nach der
+a) einer juristischen Person oder
 
-1. die Voraussetzungen nach Absatz 1 Satz 1 Nummer 7 und § 2 Absatz 4 Satz 2 und 3 erfüllt sind und
+b) einer Personenhandelsgesellschaft, bei der persönlich haftender Gesellschafter ausschließlich eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder eine Kommanditgesellschaft ist, bei der persönlich haftender Gesellschafter ausschließlich eine Gesellschaft mit beschränkter Haftung ist, und
 
-2. die eingereichten Unterlagen im Hinblick auf die Angaben nach Absatz 1 Nummer 2 und 3 sowie auf das Vorliegen der Voraussetzungen nach Absatz 1 Nummern 6 und 7 vollständig und richtig sind.
+bei der die Nachschusspflicht der Anleger ausgeschlossen ist, verwalten.
 
-(3) (weggefallen)
+Wird der AIF als offener AIF in der Rechtsform der Investmentaktiengesellschaft mit veränderlichem Kapital aufgelegt, gelten die §§ 108 bis 112, 114 bis 118 und 120 bis 123 entsprechend. Wird der AIF als offener AIF in der Rechtsform der offenen Investmentkommanditgesellschaft aufgelegt, gelten die §§ 124 bis 127 und 129 bis 138 entsprechend. Wird der AIF als geschlossener AIF in der Rechtsform der Investmentaktiengesellschaft mit fixem Kapital aufgelegt, gelten die §§ 140 bis 146 und 148 entsprechend. Wird der AIF als geschlossener AIF in der Rechtsform der geschlossenen Investmentkommanditgesellschaft aufgelegt, gelten die §§ 149 bis 152 und 155 bis 161 entsprechend.
+
+(2) AIF-Kapitalverwaltungsgesellschaften, bei denen die Voraussetzungen nach § 2 Absatz 4 Satz 2 vorliegen, übermitteln der Bundesanstalt mit dem Antrag auf Registrierung zusätzlich zu den in Absatz 1 genannten Angaben
+
+1. die Angabe der Geschäftsleiter,
+
+2. die Namen der an der jeweiligen AIF-Kapitalverwaltungsgesellschaft bedeutend beteiligten Inhaber und
+
+3. eine Erklärung, nach der
+
+a) die Voraussetzungen nach Absatz 1 Satz 1 Nummer 7 und § 2 Absatz 4 Satz 2 und 3 erfüllt sind und
+
+b) die eingereichten Unterlagen im Hinblick auf die Angaben nach den Nummern 1 und 2 und Absatz 1 Satz 1 Nummer 2 und 3 sowie im Hinblick auf das Vorliegen der Voraussetzungen nach Absatz 1 Satz 1 Nummer 6 und 7 vollständig und richtig sind.
+
+(3) Die AIF-Kapitalverwaltungsgesellschaft hat der Bundesanstalt unverzüglich Folgendes anzuzeigen:
+
+1. die Bestellung einer Person zum Geschäftsleiter;
+
+2. das Ausscheiden eines Geschäftsleiters;
+
+3. den Erwerb oder die Aufgabe einer bedeutenden Beteiligung an der AIF-Kapitalverwaltungsgesellschaft allein oder im Zusammenwirken mit anderen Personen oder Unternehmen unter Angabe des Namens und der Anschrift sowie der Höhe der Beteiligung.
 
 (4) Die Bundesanstalt bestätigt der AIF-Kapitalverwaltungsgesellschaft die Registrierung innerhalb einer Frist von zwei Wochen nach Eingang des vollständigen Registrierungsantrags, wenn die Voraussetzungen für die Registrierung erfüllt sind. Die Bundesanstalt versagt der AIF-Kapitalverwaltungsgesellschaft die Registrierung, wenn
 
@@ -1530,6 +2236,8 @@ Die Bundesanstalt kann zur Abwendung einer Gefahr in folgenden Fällen geeignete
 
 4. die AIF-Kapitalverwaltungsgesellschaft schwerwiegend, wiederholt oder systematisch gegen die Bestimmungen des Geldwäschegesetzes verstoßen hat.
 
+Statt der Aufhebung der Registrierung kann die Bundesanstalt die Abberufung der verantwortlichen Geschäftsleiter verlangen und ihnen auch die Ausübung ihrer Tätigkeit bei Kapitalverwaltungsgesellschaften untersagen. § 39 Absatz 4 und 5, § 40 Absatz 2a und die §§ 40a bis 40d sind entsprechend anzuwenden.
+
 (5a) Die Registrierung erlischt, wenn die AIF-Kapitalverwaltungsgesellschaft
 
 1. von ihr nicht innerhalb eines Jahres seit ihrer Erteilung Gebrauch macht,
@@ -1540,7 +2248,15 @@ Die Bundesanstalt kann zur Abwendung einer Gefahr in folgenden Fällen geeignete
 
 4. im Zuge einer Umwandlung nach § 305, § 320 oder § 333 des Umwandlungsgesetzes ihren satzungsmäßigen Sitz ins Ausland verlegt.
 
-(6) Sind die in § 2 Absatz 4 genannten Voraussetzungen nicht mehr erfüllt, hat die AIF-Kapitalverwaltungsgesellschaft die Erlaubnis nach den §§ 20 und 22 innerhalb von 30 Kalendertagen zu beantragen.
+§ 39 Absatz 1 Satz 2 findet entsprechend Anwendung.
+
+(6) Sind die in § 2 Absatz 4, 6 oder 7 genannten Voraussetzungen nicht mehr erfüllt, hat die AIF-Kapitalverwaltungsgesellschaft innerhalb von 30 Tagen
+
+1. die Erlaubnis nach den §§ 20 und 22 innerhalb von 30 Kalendertagen zu beantragen oder
+
+2. das Verwaltungsrecht auf eine andere AIF-Kapitalverwaltungsgesellschaft zu übertragen.
+
+(6a) Hat die AIF-Kapitalverwaltungsgesellschaft eine Erlaubnis nach Absatz 6 Nummer 1 beantragt und wird sie von der Bundesanstalt aufgefordert, die für die Erteilung der Erlaubnis nach § 22 erforderlichen Angaben und Unterlagen bei der Bundesanstalt vollständig einzureichen, hat sie innerhalb von drei Monaten dieser Aufforderung nachzukommen. Nach erfolglosem Ablauf dieser Frist gilt der Erlaubnisantrag der AIF-Kapitalverwaltungsgesellschaft als zurückgenommen.
 
 (7) Nähere Bestimmungen zu den Pflichten der AIF-Kapitalverwaltungsgesellschaften zur Registrierung und zur Vorlage von Informationen, um eine effektive Überwachung von Systemrisiken zu ermöglichen und zur Mitteilungspflicht gegenüber den zuständigen Behörden nach Absatz 1 ergeben sich aus den Artikeln 2 bis 5 der Delegierten Verordnung (EU) Nr. 231/2013.
 
@@ -1552,11 +2268,13 @@ Die Bundesanstalt kann zur Abwendung einer Gefahr in folgenden Fällen geeignete
 
 ### § 45 — Jahresabschluss und Lagebericht von registrierungspflichtigen AIF-Kapitalverwaltungsgesellschaften
 
-Bei einer Kapitalverwaltungsgesellschaft, bei der die Voraussetzungen nach § 2 Absatz 4 Satz 2 vorliegen und auf die § 44 Absatz 1 Nummer 7 Satz 2 und 3 nicht anzuwenden ist, sind für den Jahresabschluss die Bestimmungen des Ersten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs und für den Lagebericht die Bestimmungen des § 289 des Handelsgesetzbuchs einzuhalten, soweit sich nichts anderes ergibt
+Bei einer Kapitalverwaltungsgesellschaft, bei der zum einen die Voraussetzungen nach § 2 Absatz 4 Satz 2 vorliegen oder die nach Artikel 14 der Verordnung (EU) Nr. 345/2013 oder nach Artikel 15 der Verordnung (EU) Nr. 346/2013 registriert ist und auf die zum anderen § 44 Absatz 1 Nummer 7 Satz 2 bis 5 nicht anzuwenden ist, sind für den Jahresabschluss die Bestimmungen des Ersten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs und für den Lagebericht die Bestimmungen des § 289 des Handelsgesetzbuchs einzuhalten, soweit sich nichts anderes ergibt aus
 
-1. aus dem entsprechend anwendbaren § 120 Absatz 2 bis 8 bei internen Kapitalverwaltungsgesellschaften, die Gelddarlehen nach § 285 Absatz 2 oder § 292a Absatz 2 vergeben, und in der Rechtsform einer juristischen Person betrieben werden;
+1. dem entsprechend anwendbaren § 120 Absatz 2 bis 8 bei internen Kapitalverwaltungsgesellschaften, die kreditvergebende AIF sind und in der Rechtsform einer juristischen Person betrieben werden, oder
 
-2. aus dem entsprechend anwendbaren § 135 Absatz 3 bis 11 bei internen Kapitalverwaltungsgesellschaften, die Gelddarlehen nach § 285 Absatz 2 oder § 292a Absatz 2 vergeben und in der Rechtsform einer Personenhandelsgesellschaft betrieben werden.
+2. dem entsprechend anwendbaren § 135 Absatz 3 bis 11 bei internen Kapitalverwaltungsgesellschaften, die kreditvergebende AIF sind und in der Rechtsform einer Personenhandelsgesellschaft betrieben werden.
+
+§ 264 Absatz 1 Satz 4 erster Halbsatz, Absatz 3 und 4, § 264b sowie die §§ 289b bis 289e und 289g des Handelsgesetzbuchs sind nicht anzuwenden.
 
 ### § 45a — Abschlussprüfung bei registrierungspflichtigen AIF-Kapitalverwaltungsgesellschaften; Verordnungsermächtigung
 
@@ -1564,9 +2282,9 @@ Bei einer Kapitalverwaltungsgesellschaft, bei der die Voraussetzungen nach § 2 
 
 (2) Auf die Bestellung eines Abschlussprüfers ist § 28 des Kreditwesengesetzes mit der Maßgabe entsprechend anzuwenden, dass die dort geregelten Pflichten gegenüber der Deutschen Bundesbank nicht gelten.
 
-(3) Der Abschlussprüfer hat auch zu prüfen, ob die Kapitalverwaltungsgesellschaft ihren Verpflichtungen nach dem Geldwäschegesetz nachgekommen ist und die Bestimmungen dieses Gesetzes beachtet hat. Das Ergebnis dieser Prüfung hat der Abschlussprüfer im Prüfungsbericht gesondert wiederzugeben.
+(3) Der Abschlussprüfer hat auch zu prüfen, ob die Kapitalverwaltungsgesellschaft die Bestimmungen dieses Gesetzes beachtet hat und ihren Verpflichtungen nach dem Geldwäschegesetz nachgekommen ist. Das Ergebnis dieser Prüfung hat der Abschlussprüfer im Prüfungsbericht gesondert wiederzugeben.
 
-(4) Bei Kapitalverwaltungsgesellschaften im Sinne von § 45 Satz 1 Nummer 1 oder 2 hat der Abschlussprüfer auch festzustellen, ob die Bestimmungen des Gesellschaftsvertrags oder der Satzung beachtet worden sind. Bei Kapitalverwaltungsgesellschaften im Sinne von § 45 Satz 1 Nummer 2 hat der Abschlussprüfer darüber hinaus die Zuweisung von Gewinnen, Verlusten, Einlagen und Entnahmen zu den einzelnen Kapitalkonten zu prüfen und deren Ordnungsmäßigkeit zu bestätigen. Dies gilt auch für den Fall, dass der Anteil am AIF für den Anleger durch einen Treuhänder gehalten wird.
+(4) Bei Kapitalverwaltungsgesellschaften im Sinne von § 45 Satz 1 Nummer 1 oder 2 hat der Abschlussprüfer auch festzustellen, ob die Bestimmungen des Gesellschaftsvertrags oder der Satzung beachtet worden sind. Bei Kapitalverwaltungsgesellschaften im Sinne von § 45 Satz 1 Nummer 2 hat der Abschlussprüfer darüber hinaus die Zuweisung von Gewinnen, Verlusten, Einlagen und Entnahmen zu den einzelnen Kapitalkonten zu prüfen und deren Ordnungsmäßigkeit zu bestätigen. Dies gilt auch für den Fall, dass der Anteil am AIF für den Anleger durch einen Treuhänder gehalten wird. Die Sätze 1 bis 3 sind nicht auf Kapitalverwaltungsgesellschaften, die nach Artikel 14 der Verordnung (EU) Nr. 345/2013 oder nach Artikel 15 der Verordnung (EU) Nr. 346/2013 registriert sind, anzuwenden.
 
 (4a) Unbeschadet der besonderen Pflichten des Abschlussprüfers nach den Absätzen 3 und 4 kann die Bundesanstalt auch gegenüber der Kapitalverwaltungsgesellschaft Bestimmungen über den Inhalt der Prüfung treffen, die vom Abschlussprüfer im Rahmen der Jahresabschlussprüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
 
@@ -1574,27 +2292,29 @@ Bei einer Kapitalverwaltungsgesellschaft, bei der die Voraussetzungen nach § 2 
 
 (6) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Gegenstand der Prüfung nach den Absätzen 3 und 4 und über weitere Inhalte, Umfang und Darstellung des Prüfungsberichts sowie zur Art und Weise seiner Einreichung bei der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung der Tätigkeit der Kapitalverwaltungsgesellschaften zu erhalten, die die Voraussetzungen von § 2 Absatz 4 Satz 2 erfüllen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
-### § 46 — Jahresabschluss und Lagebericht von extern verwalteten Spezial-AIF, für deren Rechnung Gelddarlehen nach § 285 Absatz 2 oder § 292a Absatz 2 vergeben werden
+### § 46 — Jahresabschluss und Lagebericht von extern verwalteten kreditvergebenden Spezial-AIF
 
-Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für dessen Rechnung eine AIF-Kapitalverwaltungsgesellschaft, die die Voraussetzungen des § 2 Absatz 4 Satz 2 erfüllt, Gelddarlehen gemäß § 285 Absatz 2 oder § 292a Absatz 2 vergibt, und auf den § 44 Absatz 1 Nummer 7 Satz 3 nicht anzuwenden ist, sind für den Jahresabschluss die Bestimmungen des Ersten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs und für den Lagebericht die Bestimmungen des § 289 des Handelsgesetzbuchs einzuhalten, soweit sich nichts anderes ergibt
+Bei einem extern verwalteten inländischen kreditvergebenden Spezial-AIF, der von einer AIF-Kapitalverwaltungsgesellschaft, die die Voraussetzungen des § 2 Absatz 4 Satz 2 erfüllt, verwaltet wird, für den § 44 Absatz 1 Nummer 7 Satz 2 bis 5 nicht anzuwenden ist, sind für den Jahresabschluss die Bestimmungen des Ersten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs und für den Lagebericht die Bestimmungen des § 289 des Handelsgesetzbuchs anzuwenden, soweit sich nichts anderes ergibt aus
 
-1. aus dem entsprechend anwendbaren § 120 Absatz 2 bis 8 bei geschlossenen Spezial-AIF in der Rechtsform einer juristischen Person oder
+1. dem entsprechend anwendbaren § 120 Absatz 2 bis 8 bei Spezial-AIF in der Rechtsform einer juristischen Person oder
 
-2. dem entsprechend anwendbaren § 135 Absatz 3 bis 11 bei geschlossenen Spezial-AIF in der Rechtsform einer Personenhandelsgesellschaft.
+2. dem entsprechend anwendbaren § 135 Absatz 3 bis 11 bei Spezial-AIF in der Rechtsform einer Personenhandelsgesellschaft.
 
-### § 47 — Abschlussprüfung bei extern verwalteten Spezial-AIF, für deren Rechnung Gelddarlehen nach § 285 Absatz 2 oder § 292a Absatz 2 vergeben werden; Verordnungsermächtigung
+§ 264 Absatz 1 Satz 4 erster Halbsatz, Absatz 3 und 4, § 264b sowie die §§ 289b bis 289e und 289g des Handelsgesetzbuchs sind nicht anzuwenden.
 
-(1) Der Jahresabschluss und der Lagebericht eines geschlossenen inländischen Spezial-AIF im Sinne des § 46 sind durch einen Abschlussprüfer nach Maßgabe der Bestimmungen des Dritten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs zu prüfen.
+### § 47 — Abschlussprüfung bei extern verwalteten kreditvergebenden Spezial-AIF; Verordnungsermächtigung
+
+(1) Der Jahresabschluss und der Lagebericht eines inländischen Spezial-AIF im Sinne des § 46 sind durch einen Abschlussprüfer nach Maßgabe der Bestimmungen des Dritten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs zu prüfen.
 
 (2) Der Abschlussprüfer hat bei seiner Prüfung auch festzustellen, ob der Spezial-AIF im Sinne des § 46 sowohl die Bestimmungen dieses Gesetzes als auch jene eines dem AIF zugrundeliegenden Gesellschaftsvertrags oder einer dem AIF zugrundeliegenden Satzung beachtet hat.
 
-(3) Bei einem geschlossenen inländischen Spezial-AIF in der Rechtsform einer Personenhandelsgesellschaft hat der Abschlussprüfer auch die Zuweisung von Gewinnen, Verlusten, Einlagen und Entnahmen zu den einzelnen Kapitalkonten zu prüfen und deren Ordnungsmäßigkeit zu bestätigen. Dies gilt auch für den Fall, dass der Anteil am AIF für den Anleger durch einen Treuhänder gehalten wird.
+(3) Bei einem inländischen Spezial-AIF in der Rechtsform einer Personenhandelsgesellschaft hat der Abschlussprüfer auch die Zuweisung von Gewinnen, Verlusten, Einlagen und Entnahmen zu den einzelnen Kapitalkonten zu prüfen und deren Ordnungsmäßigkeit zu bestätigen. Dies gilt auch für den Fall, dass der Anteil am AIF für den Anleger durch einen Treuhänder gehalten wird.
 
 (3a) Unbeschadet der besonderen Pflichten des Abschlussprüfers nach den Absätzen 2 und 3 kann die Bundesanstalt auch gegenüber Spezial-AIF im Sinne des § 46 Bestimmungen über den Inhalt der Prüfung treffen, die vom Abschlussprüfer im Rahmen der Jahresabschlussprüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
 
 (4) Der Prüfungsbericht ist der Bundesanstalt auf Verlangen vom Abschlussprüfer einzureichen.
 
-(5) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Gegenstand der Prüfung nach den Absätzen 2 und 3 und über weitere Inhalte, Umfang und Darstellung des Prüfungsberichts des Abschlussprüfers sowie zur Art und Weise der Einreichung des Prüfungsberichts des Abschlussprüfers bei der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung der Tätigkeit von geschlossenen inländischen Spezial-AIF zu erhalten, für deren Rechnung AIF-Kapitalverwaltungsgesellschaften, die die Voraussetzungen des § 2 Absatz 4 Satz 2 erfüllen, Gelddarlehen gemäß § 285 Absatz 2 oder § 292a Absatz 2 vergeben. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+(5) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Gegenstand der Prüfung nach den Absätzen 2 und 3 und über weitere Inhalte, Umfang und Darstellung des Prüfungsberichts des Abschlussprüfers sowie zur Art und Weise der Einreichung des Prüfungsberichts des Abschlussprüfers bei der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung der Tätigkeit von inländischen kreditvergebenden Spezial-AIF zu erhalten, die von AIF-Kapitalverwaltungsgesellschaften, die die Voraussetzungen des § 2 Absatz 4 Satz 2 erfüllen, verwaltet werden. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 ### § 48 — (weggefallen)
 
@@ -1604,33 +2324,21 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 ### § 49 — Zweigniederlassung und grenzüberschreitender Dienstleistungsverkehr durch OGAW-Kapitalverwaltungsgesellschaften; Verordnungsermächtigung
 
-(1) Eine OGAW-Kapitalverwaltungsgesellschaft hat der Bundesanstalt die Absicht, eine Zweigniederlassung in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu errichten, um die kollektive Vermögensverwaltung oder Tätigkeiten nach § 20 Absatz 2 Nummer 1, 2, 3 oder 4 auszuüben, unverzüglich anzuzeigen. Das Anzeigeschreiben muss neben der Erklärung der Absicht nach Satz 1 Folgendes enthalten:
-
-1. die Bezeichnung des Staates, in dem die Zweigniederlassung errichtet werden soll,
-
-2. einen Geschäftsplan, a)aus dem die geplanten Dienstleistungen und Nebendienstleistungen gemäß Artikel 6 Absatz 2 und 3 der Richtlinie 2009/65/EG und der organisatorische Aufbau der Zweigniederlassung hervorgehen,b)der eine Beschreibung des Risikomanagementverfahrens umfasst, das von der OGAW-Kapitalverwaltungsgesellschaft erarbeitet wurde undc)der eine Beschreibung der Verfahren und Vereinbarungen zur Einhaltung von Artikel 15 der Richtlinie 2009/65/EG enthält, aus dem die geplanten Dienstleistungen und Nebendienstleistungen gemäß Artikel 6 Absatz 2 und 3 der Richtlinie 2009/65/EG und der organisatorische Aufbau der Zweigniederlassung hervorgehen, der eine Beschreibung des Risikomanagementverfahrens umfasst, das von der OGAW-Kapitalverwaltungsgesellschaft erarbeitet wurde und der eine Beschreibung der Verfahren und Vereinbarungen zur Einhaltung von Artikel 15 der Richtlinie 2009/65/EG enthält,
-
-3. die Anschrift, unter der Unterlagen der OGAW-Kapitalverwaltungsgesellschaft im Aufnahmemitgliedstaat angefordert und Schriftstücke zugestellt werden können und
-
-4. die Namen der Personen, die die Zweigniederlassung leiten werden.
+(1) Eine OGAW-Kapitalverwaltungsgesellschaft hat der Bundesanstalt die Absicht, eine Zweigniederlassung in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu errichten, um die kollektive Vermögensverwaltung oder Tätigkeiten nach § 20 Absatz 2 Nummer 1, 2, 3 oder 4 auszuüben, unverzüglich anzuzeigen. Das Anzeigeschreiben muss neben der Erklärung der Absicht nach Satz 1 die Informationen nach Artikel 1 der Delegierten Verordnung (EU) 2024/911 enthalten.
 
 (2) Besteht in Anbetracht der geplanten Tätigkeiten kein Grund, die Angemessenheit der Organisationsstruktur und der Finanzlage der OGAW-Kapitalverwaltungsgesellschaft anzuzweifeln, übermittelt die Bundesanstalt die Angaben nach Absatz 1 Satz 2 innerhalb von zwei Monaten nach Eingang der vollständigen Unterlagen den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft und teilt dies der anzeigenden OGAW-Kapitalverwaltungsgesellschaft unverzüglich mit. Sie unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft gegebenenfalls über die Sicherungseinrichtung, der die OGAW-Kapitalverwaltungsgesellschaft angehört. Lehnt die Bundesanstalt es ab, die Anzeige nach Absatz 1 an die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft weiterzuleiten, teilt sie dies der OGAW-Kapitalverwaltungsgesellschaft unverzüglich, spätestens jedoch innerhalb von zwei Monaten nach Eingang der vollständigen Anzeige nach Absatz 1 Satz 2 unter Angabe der Gründe mit. Die Bundesanstalt teilt den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft Änderungen ihrer Einschätzung der Angemessenheit der Organisationsstruktur und der Finanzlage der OGAW-Kapitalverwaltungsgesellschaft sowie Änderungen der Sicherungseinrichtung unverzüglich mit.
 
 (3) Die OGAW-Kapitalverwaltungsgesellschaft darf erst die Zweigniederlassung errichten und ihre Tätigkeit aufnehmen, wenn ihr eine Mitteilung der zuständigen Stelle des Aufnahmemitgliedstaates über die Meldepflichten und die anzuwendenden Bestimmungen zugegangen ist oder, sofern diese Stelle sich nicht äußert, wenn seit der Übermittlung der Angaben durch die Bundesanstalt an die zuständige Stelle des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft nach Absatz 2 Satz 1 zwei Monate vergangen sind.
 
-(4) Ändern sich die Verhältnisse, die nach Absatz 1 Satz 2 Nummer 2 bis 4 angezeigt wurden, hat die OGAW-Kapitalverwaltungsgesellschaft der Bundesanstalt und den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft die Änderungen mindestens einen Monat vor dem Wirksamwerden der Änderungen anzuzeigen. Die Bundesanstalt entscheidet darüber, ob hinsichtlich der Änderungen nach Satz 1 Gründe bestehen, die Angemessenheit der Organisationsstruktur und der Finanzlage der OGAW-Kapitalverwaltungsgesellschaft anzuzweifeln.
+(4) Ändern sich die Verhältnisse, die nach Absatz 1 Satz 2 angezeigt wurden, hat die OGAW-Kapitalverwaltungsgesellschaft der Bundesanstalt und den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft die Änderungen unter Beachtung von Artikel 4 der Delegierten Verordnung (EU) 2024/911 mindestens einen Monat vor dem Wirksamwerden der Änderungen anzuzeigen. Die Bundesanstalt entscheidet darüber, ob hinsichtlich der Änderungen nach Satz 1 Gründe bestehen, die Angemessenheit der Organisationsstruktur und der Finanzlage der OGAW-Kapitalverwaltungsgesellschaft anzuzweifeln.
 
 (4a) Verstößt die OGAW-Kapitalverwaltungsgesellschaft infolge einer in Absatz 4 Satz 1 genannten Änderung nunmehr gegen dieses Gesetz oder aufgrund dieses Gesetzes erlassene Bestimmungen, so teilt die Bundesanstalt der OGAW-Kapitalverwaltungsgesellschaft innerhalb von 15 Arbeitstagen nach Eingang der in Absatz 4 Satz 1 genannten Anzeige mit, dass sie die Änderung nicht durchführen darf. In diesem Fall setzt die Bundesanstalt die zuständigen Behörden des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft entsprechend in Kenntnis.
 
 (4b) Wird eine in Absatz 4 Satz 1 genannte Änderung nach einer Mitteilung gemäß Absatz 4a Satz 1 durchgeführt und verstößt die OGAW-Kapitalverwaltungsgesellschaft infolge dieser Änderung nunmehr gegen dieses Gesetz oder aufgrund dieses Gesetzes erlassene Bestimmungen, so trifft die Bundesanstalt geeignete Maßnahmen und setzt die zuständigen Behörden des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft unverzüglich über die getroffenen Maßnahmen in Kenntnis.
 
-(5) Absatz 1 Satz 1 gilt entsprechend für die Absicht, im Wege des grenzüberschreitenden Dienstleistungsverkehrs in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum die kollektive Vermögensverwaltung oder Tätigkeiten nach § 20 Absatz 2 Nummer 1, 2, 3 oder 4 auszuüben. Die Anzeige muss neben der Erklärung der Absicht nach Satz 1 Folgendes enthalten:
+(5) Absatz 1 Satz 1 gilt entsprechend für die Absicht, im Wege des grenzüberschreitenden Dienstleistungsverkehrs in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum die kollektive Vermögensverwaltung oder Tätigkeiten nach § 20 Absatz 2 Nummer 1, 2, 3 oder 4 auszuüben. Das Anzeigeschreiben muss neben der Erklärung der Absicht nach Satz 1 die Informationen nach Artikel 2 der Delegierten Verordnung (EU) 2024/911 enthalten.
 
-1. die Bezeichnung des Staates, in dem die grenzüberschreitende Dienstleistung ausgeübt werden soll und
-
-2. einen Geschäftsplan, a)aus dem die geplanten Dienstleistungen und Nebendienstleistungen gemäß Artikel 6 Absatz 2 und 3 der Richtlinie 2009/65/EG hervorgehen,b)der eine Beschreibung des Risikomanagementverfahrens umfasst, das von der OGAW-Kapitalverwaltungsgesellschaft erarbeitet wurde undc)der eine Beschreibung der Verfahren und Vereinbarungen zur Einhaltung von Artikel 15 der Richtlinie 2009/65/EG enthält. aus dem die geplanten Dienstleistungen und Nebendienstleistungen gemäß Artikel 6 Absatz 2 und 3 der Richtlinie 2009/65/EG hervorgehen, der eine Beschreibung des Risikomanagementverfahrens umfasst, das von der OGAW-Kapitalverwaltungsgesellschaft erarbeitet wurde und der eine Beschreibung der Verfahren und Vereinbarungen zur Einhaltung von Artikel 15 der Richtlinie 2009/65/EG enthält.
-
-(6) Die Bundesanstalt übermittelt die Angaben nach Absatz 5 Satz 2 innerhalb eines Monats nach Eingang der vollständigen Unterlagen den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft und teilt dies der anzeigenden OGAW-Kapitalverwaltungsgesellschaft unverzüglich mit. Die Bundesanstalt unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft gegebenenfalls über die Sicherungseinrichtung, der die OGAW-Kapitalverwaltungsgesellschaft angehört. Unmittelbar nachdem die Bundesanstalt die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft unterrichtet hat, kann die OGAW-Kapitalverwaltungsgesellschaft ihre Tätigkeit im Aufnahmemitgliedstaat aufnehmen. Ändern sich die Verhältnisse, die nach Absatz 5 Satz 2 Nummer 2 angezeigt wurden, hat die OGAW-Kapitalverwaltungsgesellschaft der Bundesanstalt und den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft die Änderungen vor dem Wirksamwerden der Änderungen anzuzeigen.
+(6) Die Bundesanstalt übermittelt die Angaben nach Absatz 5 Satz 2 innerhalb eines Monats nach Eingang der vollständigen Unterlagen den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft und teilt dies der anzeigenden OGAW-Kapitalverwaltungsgesellschaft unverzüglich mit. Die Bundesanstalt unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft gegebenenfalls über die Sicherungseinrichtung, der die OGAW-Kapitalverwaltungsgesellschaft angehört. Unmittelbar nachdem die Bundesanstalt die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft unterrichtet hat, kann die OGAW-Kapitalverwaltungsgesellschaft ihre Tätigkeit im Aufnahmemitgliedstaat aufnehmen. Ändern sich die Verhältnisse, die nach Absatz 5 Satz 2 angezeigt wurden, hat die OGAW-Kapitalverwaltungsgesellschaft der Bundesanstalt und den zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft die Änderungen unter Beachtung von Artikel 4 der Delegierten Verordnung (EU) 2024/911 vor dem Wirksamwerden der Änderungen anzuzeigen.
 
 (7) OGAW-Kapitalverwaltungsgesellschaften, die beabsichtigen, gemäß Absatz 1 eine Zweigniederlassung zu errichten oder gemäß Absatz 5 im Wege des grenzüberschreitenden Dienstleistungsverkehrs Tätigkeiten nach § 20 Absatz 2 Nummer 1, 2, 3 oder 4 auszuüben, müssen mindestens einen OGAW verwalten.
 
@@ -1638,15 +2346,17 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 ### § 50 — Besonderheiten für die Verwaltung von EU-OGAW durch OGAW-Kapitalverwaltungsgesellschaften
 
-(1) Beabsichtigt eine OGAW-Kapitalverwaltungsgesellschaft, über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs EU-OGAW zu verwalten, fügt die Bundesanstalt der Anzeige nach § 49 Absatz 1 Satz 2 oder § 49 Absatz 5 Satz 2 eine Bescheinigung darüber bei, dass die OGAW-Kapitalverwaltungsgesellschaft eine Erlaubnis zum Geschäftsbetrieb erhalten hat, die einer Zulassung gemäß der Richtlinie 2009/65/EG entspricht, sowie eine Beschreibung des Umfangs dieser Erlaubnis. In diesem Fall hat die OGAW-Kapitalverwaltungsgesellschaft den zuständigen Stellen des Aufnahmemitgliedstaates darüber hinaus folgende Unterlagen zu übermitteln:
+(1) Beabsichtigt eine OGAW-Kapitalverwaltungsgesellschaft, über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs EU-OGAW zu verwalten, so übermittelt die Bundesanstalt den zuständigen Stellen des Aufnahmemitgliedstaates ein Anzeigeschreiben nach Artikel 1 oder 2 der Delegierten Verordnung (EU) 2024/911 jeweils in Verbindung mit Anhang III oder VII der Durchführungsverordnung (EU) 2024/910 und fügt der Anzeige Bescheinigungen nach den Anhängen IV und V der Durchführungsverordnung (EU) 2024/910 bei. In diesem Fall hat die OGAW-Kapitalverwaltungsgesellschaft den zuständigen Stellen des Aufnahmemitgliedstaates darüber hinaus folgende Unterlagen zu übermitteln:
 
 1. den in Textform geschlossenen Vertrag mit der Verwahrstelle im Sinne des § 68 Absatz 1 Satz 2 und
 
-2. Angaben über die Auslagerung von Aufgaben nach § 36 bezüglich der Aufgaben der Portfolioverwaltung und der administrativen Tätigkeiten im Sinne des Anhangs II der Richtlinie 2009/65/EG.
+2. Angaben nach Artikel 3 der Delegierten Verordnung (EU) 2024/911.
 
-(2) Die Bundesanstalt unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft über jede Änderung des Umfangs der Erlaubnis der OGAW-Kapitalverwaltungsgesellschaft. Sie aktualisiert die Informationen, die in der Bescheinigung nach Absatz 1 Satz 1 enthalten sind. Alle nachfolgenden inhaltlichen Änderungen zu den Unterlagen nach Absatz 1 Satz 2 hat die OGAW-Kapitalverwaltungsgesellschaft den zuständigen Stellen des Aufnahmemitgliedstaates unmittelbar mitzuteilen.
+Verwaltet die OGAW-Kapitalverwaltungsgesellschaft in diesem Aufnahmemitgliedstaat bereits EU-OGAW der gleichen Art, ist ein Hinweis auf die bereits übermittelten Unterlagen ausreichend, sofern sich keine Änderungen ergeben.
 
-(3) Fordert die zuständige Stelle des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft von der Bundesanstalt auf Grundlage der Bescheinigung nach Absatz 1 Satz 1 Auskünfte darüber an, ob die Art des EU-OGAW, dessen Verwaltung beabsichtigt ist, von der Erlaubnis der OGAW-Kapitalverwaltungsgesellschaft erfasst ist oder fordert sie Erläuterungen zu den nach Absatz 1 Satz 2 übermittelten Unterlagen an, gibt die Bundesanstalt ihre Stellungnahme binnen zehn Arbeitstagen ab.
+(2) Die Bundesanstalt unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft über jede Änderung des Umfangs der Erlaubnis der OGAW-Kapitalverwaltungsgesellschaft. Sie aktualisiert die Informationen, die in der Bescheinigung nach Anhang V der Verordnung (EU) 2024/910 enthalten sind. Alle nachfolgenden inhaltlichen Änderungen zu den Unterlagen nach Absatz 1 Satz 2 hat die OGAW-Kapitalverwaltungsgesellschaft den zuständigen Stellen des Aufnahmemitgliedstaates unter Beachtung von Artikel 4 der Delegierten Verordnung (EU) 2024/911 unmittelbar mitzuteilen.
+
+(3) Fordert die zuständige Stelle des Aufnahmemitgliedstaates der OGAW-Kapitalverwaltungsgesellschaft von der Bundesanstalt auf Grundlage der Bescheinigung nach Anhang V der Verordnung (EU) 2024/910 Auskünfte darüber an, ob die Art des EU-OGAW, dessen Verwaltung beabsichtigt ist, von der Erlaubnis der OGAW-Kapitalverwaltungsgesellschaft erfasst ist oder fordert sie Erläuterungen zu den nach Absatz 1 Satz 2 übermittelten Unterlagen an, gibt die Bundesanstalt ihre Stellungnahme binnen zehn Arbeitstagen ab.
 
 (4) Auf die Tätigkeit einer OGAW-Kapitalverwaltungsgesellschaft, die EU-OGAW verwaltet, sind die §§ 1 bis 43 sowie die im Herkunftsmitgliedstaat des EU-OGAW anzuwendenden Vorschriften, die Artikel 19 Absatz 3 und 4 der Richtlinie 2009/65/EG umsetzen, entsprechend anzuwenden. Soweit diese Tätigkeit über eine Zweigniederlassung ausgeübt wird, sind § 26 Absatz 2 in Verbindung mit einer Rechtsverordnung nach § 26 Absatz 8 sowie § 27 Absatz 1 in Verbindung mit einer Rechtsverordnung nach § 27 Absatz 6 nicht anzuwenden.
 
@@ -1656,7 +2366,9 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 1. durch ihre Erlaubnis die im Inland beabsichtigten Tätigkeiten abgedeckt haben und
 
-2. der Bundesanstalt eine Anzeige über die Absicht der EU-OGAW-Verwaltungsgesellschaft übermittelt haben, a)eine inländische Zweigniederlassung im Sinne des Artikels 17 Absatz 3 Unterabsatz 1 der Richtlinie 2009/65/EG zu errichten oderb)Tätigkeiten im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Sinne des Artikels 18 Absatz 2 Unterabsatz 1 der Richtlinie 2009/65/EG zu erbringen. eine inländische Zweigniederlassung im Sinne des Artikels 17 Absatz 3 Unterabsatz 1 der Richtlinie 2009/65/EG zu errichten oder Tätigkeiten im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Sinne des Artikels 18 Absatz 2 Unterabsatz 1 der Richtlinie 2009/65/EG zu erbringen.
+2. der Bundesanstalt ein Anzeigeschreiben nach Artikel 1 oder 2 der Delegierten Verordnung (EU) 2024/911 jeweils in Verbindung mit den Anhängen III und VII der Durchführungsverordnung (EU) 2024/910 und Bescheinigungen nach Anhang IV der Durchführungsverordnung (EU) 2024/910 übermittelt haben.
+
+Beabsichtigt eine EU-OGAW-Verwaltungsgesellschaft, die Anteile eines von ihr verwalteten EU-OGAW im Inland zu vertreiben, ohne eine inländische Zweigniederlassung zu errichten oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs über diesen Vertrieb hinaus weitere Tätigkeiten zu erbringen, unterliegt dieser Vertrieb lediglich den §§ 293, 294, 295a, 295b, 297, 298, 301 bis 306a sowie 309 bis 311. § 53 des Kreditwesengesetzes ist im Fall des Satzes 1 nicht anzuwenden.
 
 (2) Die Bundesanstalt hat eine EU-OGAW-Verwaltungsgesellschaft, die beabsichtigt, eine Zweigniederlassung im Inland zu errichten, innerhalb von zwei Monaten nach Eingang der Anzeige gemäß Absatz 1 Satz 1 auf Folgendes hinzuweisen:
 
@@ -1664,11 +2376,15 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 2. die nach Absatz 4 Satz 1 anzuwendenden Bestimmungen.
 
+Nach Eingang der Mitteilung der Bundesanstalt, spätestens nach Ablauf der in Satz 1 genannten Frist, kann die Zweigniederlassung errichtet werden und ihre Tätigkeit aufnehmen. Ändern sich die Verhältnisse, die die EU-OGAW-Verwaltungsgesellschaft entsprechend Artikel 17 Absatz 2 Buchstabe b bis d der Richtlinie 2009/65/EG der zuständigen Stelle ihres Herkunftsmitgliedstaates angezeigt hat, hat die EU-OGAW-Verwaltungsgesellschaft dies der Bundesanstalt mindestens einen Monat vor dem Wirksamwerden der Änderungen anzuzeigen. § 35 Absatz 3 und 5 des Wertpapierhandelsgesetzes sowie die §§ 293, 294, 309 bis 311 bleiben unberührt.
+
 (3) Die Bundesanstalt hat eine EU-OGAW-Verwaltungsgesellschaft, die beabsichtigt, im Inland im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig zu werden, innerhalb eines Monats nach Eingang der Anzeige gemäß Absatz 1 Satz 1 auf Folgendes hinzuweisen:
 
 1. die Meldungen an die Bundesanstalt, die für ihre geplanten Tätigkeiten vorgeschriebenen sind, und
 
 2. die nach Absatz 4 Satz 3 anzuwendenden Bestimmungen.
+
+Die EU-OGAW-Verwaltungsgesellschaft kann ihre Tätigkeit unmittelbar nach Unterrichtung der Bundesanstalt durch die zuständigen Stellen des Herkunftsmitgliedstaates der EU-OGAW-Verwaltungsgesellschaft aufnehmen. Ändern sich die Verhältnisse, die die EU-OGAW-Verwaltungsgesellschaft entsprechend Artikel 18 Absatz 1 Buchstabe b der Richtlinie 2009/65/EG der zuständigen Stelle ihres Herkunftsmitgliedstaates angezeigt hat, hat die EU-OGAW-Verwaltungsgesellschaft dies der Bundesanstalt vor dem Wirksamwerden der Änderungen anzuzeigen. § 35 Absatz 3 und 5 des Wertpapierhandelsgesetzes sowie die §§ 293, 294 und die §§ 309 bis 311 bleiben unberührt.
 
 (4) Auf die Zweigniederlassungen im Sinne des Absatzes 1 Satz 1 sind § 3 Absatz 1, 4 und 5, die §§ 14, 26 Absatz 2, auch in Verbindung mit einer Rechtsverordnung nach § 26 Absatz 8, und § 27 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach § 27 Absatz 6, die §§ 33, 34 Absatz 3 Nummer 8 sowie die §§ 293, 294, 295 Absatz 1 bis 5 und 8, die §§ 297, 301 bis 306, 306b und 312 bis 313a dieses Gesetzes anzuwenden. Soweit diese Zweigniederlassungen Dienst- und Nebendienstleistungen im Sinne des § 20 Absatz 2 Nummer 1, 2, 3 oder 4 erbringen, sind darüber hinaus §§ 63 bis 68, 70, 82 Absatz 1 bis 9 und 13 und § 83 des Wertpapierhandelsgesetzes sowie § 18 des Gesetzes über die Deutsche Bundesbank mit der Maßgabe entsprechend anzuwenden, dass mehrere Niederlassungen derselben EU-OGAW-Verwaltungsgesellschaft als eine Zweigniederlassung gelten. Soweit diese Zweigniederlassungen Dienst- und Nebendienstleistungen im Sinne des § 20 Absatz 2 Nummer 1, 2, 3 oder 4 erbringen, hat ein geeigneter Prüfer mindestens einmal jährlich zu prüfen, ob sie die in Satz 2 genannten Vorschriften des Wertpapierhandelsgesetzes einhalten; § 38 Absatz 4 Satz 3 bis 5 und Absatz 5 gilt entsprechend. Auf die Tätigkeiten im Wege des grenzüberschreitenden Dienstleistungsverkehrs nach Absatz 1 Satz 1 sind die §§ 14, 293, 294, 295 Absatz 1 bis 5 und 8, die §§ 297, 301 bis 306, 306b und 312 bis 313a dieses Gesetzes entsprechend anzuwenden.
 
@@ -1686,6 +2402,8 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 2. zu gestatten, dass die ersuchende Stelle, ein Wirtschaftsprüfer oder ein Sachverständiger diese Daten überprüft.
 
+Die Bundesanstalt kann nach pflichtgemäßem Ermessen gegenüber Aufsichtsstellen in Drittstaaten entsprechend verfahren, wenn Gegenseitigkeit gewährleistet ist. § 5 Absatz 2 des Verwaltungsverfahrensgesetzes über die Grenzen der Amtshilfe gilt entsprechend. Die EU-OGAW-Verwaltungsgesellschaften im Sinne des Absatzes 1 Satz 1 haben die Prüfung zu dulden.
+
 (8) Die §§ 24c und 25h bis 25m des Kreditwesengesetzes sowie § 93 Absatz 7 und 8 in Verbindung mit § 93b der Abgabenordnung gelten für die Zweigniederlassungen im Sinne des Absatzes 1 Satz 1 entsprechend.
 
 ### § 52 — Besonderheiten für die Verwaltung inländischer OGAW durch EU-OGAW-Verwaltungsgesellschaften
@@ -1694,11 +2412,13 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 1. die in Textform geschlossene Vereinbarung mit der Verwahrstelle im Sinne des Artikels 22 Absatz 2 der Richtlinie 2009/65/EG und
 
-2. Angaben über die Auslagerung von Aufgaben bezüglich der Portfolioverwaltung und der administrativen Tätigkeiten im Sinne des Anhangs II der Richtlinie 2009/65/EG.
+2. Angaben nach Artikel 3 der Delegierten Verordnung (EU) 2024/911.
+
+Verwaltet die EU-OGAW-Verwaltungsgesellschaft bereits inländische OGAW der gleichen Art, ist ein Hinweis auf die bereits übermittelten Unterlagen ausreichend, sofern sich keine Änderungen ergeben. Die §§ 162 und 163 bleiben unberührt. Satz 2 findet keine Anwendung, sofern die EU-OGAW-Verwaltungsgesellschaft im Inland lediglich EU-OGAW vertreiben will.
 
 (2) Soweit es die Ausübung der Aufsicht über die EU-OGAW-Verwaltungsgesellschaft bei der Verwaltung eines inländischen OGAW erfordert, kann die Bundesanstalt von den zuständigen Stellen des Herkunftsmitgliedstaates der EU-OGAW-Verwaltungsgesellschaft Erläuterungen zu den Unterlagen nach Absatz 1 anfordern sowie auf Grundlage der Bescheinigung nach Absatz 1 Satz 1 Auskünfte darüber anfordern, ob die Art des inländischen OGAW, dessen Verwaltung beabsichtigt ist, von der Zulassung der EU-OGAW-Verwaltungsgesellschaft erfasst ist.
 
-(3) Die EU-OGAW-Verwaltungsgesellschaft hat der Bundesanstalt alle nachfolgenden inhaltlichen Änderungen zu den Unterlagen nach Absatz 1 Satz 2 unmittelbar mitzuteilen.
+(3) Die EU-OGAW-Verwaltungsgesellschaft hat der Bundesanstalt alle nachfolgenden inhaltlichen Änderungen zu den Unterlagen nach Absatz 1 Satz 2 unter Beachtung von Artikel 4 der Delegierten Verordnung (EU) 2024/911 unmittelbar mitzuteilen.
 
 (4) Die Bundesanstalt kann die Verwaltung eines inländischen OGAW untersagen, wenn
 
@@ -1708,25 +2428,19 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 3. die EU-OGAW-Verwaltungsgesellschaft die Unterlagen nach Absatz 1 nicht eingereicht hat.
 
+Vor einer Untersagung hat die Bundesanstalt die zuständigen Stellen des Herkunftsmitgliedstaates der EU-OGAW-Verwaltungsgesellschaft anzuhören.
+
+(5) Auf die Tätigkeit einer EU-OGAW-Verwaltungsgesellschaft, die inländische OGAW verwaltet, sind ungeachtet der Anforderungen nach § 51 Absatz 4 die §§ 68 bis 79, 91 bis 123, 162 bis 213, 293, 294, 301 bis 306, 312 bis 313a entsprechend anzuwenden.
+
 > § 52 Abs. 5 Kursivdruck: IdF d. Art. 2 Nr. 16 G v. 15.7.2014 I 934 mWv 19.7.2014 (ersetzt wurden die Wörter "294 Absatz 1, §§ 297, 306, 312 und 313"); idF d. Art. 1 Nr. 21 Buchst. b G v. 3.6.2021 I 1498 mWv 2.8.2021
 
 ## Unterabschnitt 6: Grenzüberschreitender Dienstleistungsverkehr und Drittstaatenbezug bei AIF-Verwaltungsgesellschaften
 
 ### § 53 — Verwaltung von EU-AIF durch AIF-Kapitalverwaltungsgesellschaften
 
-(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, die über eine Erlaubnis nach den §§ 20, 22 verfügt, erstmals im Wege des grenzüberschreitenden Dienstleistungsverkehrs oder über eine Zweigniederlassung EU-AIF zu verwalten oder Dienst- und Nebendienstleistungen nach § 20 Absatz 3 Nummer 2 bis 5 zu erbringen, so übermittelt sie der Bundesanstalt folgende Angaben:
+(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, die über eine Erlaubnis nach den §§ 20 und 22 verfügt, erstmals im Wege des grenzüberschreitenden Dienstleistungsverkehrs EU-AIF zu verwalten oder Dienst- und Nebendienstleistungen nach § 20 Absatz 3 Satz 1 Nummer 2 bis 5 zu erbringen, so übermittelt sie der Bundesanstalt die Angaben nach Artikel 1 der Delegierten Verordnung (EU) 2024/912 und nach Anhang III der Durchführungsverordnung (EU) 2024/913.
 
-1. den Mitgliedstaat der Europäischen Union oder den Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem sie EU-AIF im Wege des grenzüberschreitenden Dienstleistungsverkehrs oder über eine Zweigniederlassung zu verwalten oder Dienst- und Nebendienstleistungen nach § 20 Absatz 3 Nummer 2 bis 5 zu erbringen beabsichtigt,
-
-2. einen Geschäftsplan, aus dem insbesondere hervorgeht, welche EU-AIF sie zu verwalten oder welche Dienst- und Nebendienstleistungen sie zu erbringen beabsichtigt.
-
-(2) Beabsichtigt die AIF-Kapitalverwaltungsgesellschaft, eine Zweigniederlassung in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu errichten, so hat sie der Bundesanstalt zusätzlich zu den Angaben nach Absatz 1 folgende Informationen zu übermitteln:
-
-1. den organisatorischen Aufbau der Zweigniederlassung,
-
-2. die Anschrift, unter der im Herkunftsmitgliedstaat des EU-AIF Unterlagen angefordert werden können, sowie
-
-3. die Namen und Kontaktangaben der Geschäftsführer der Zweigniederlassung.
+(2) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, eine Zweigniederlassung in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu errichten, so hat sie der Bundesanstalt die Angaben nach Artikel 2 der Delegierten Verordnung (EU) 2024/912 und nach den Anhängen III und V der Durchführungsverordnung (EU) 2024/913 zu übermitteln.
 
 (3) Besteht kein Grund zur Annahme, dass die Verwaltung des EU-AIF durch die AIF-Kapitalverwaltungsgesellschaft oder die Erbringung von Dienst- und Nebendienstleistungen nach § 20 Absatz 3 Nummer 2 bis 5 gegen dieses Gesetz verstößt oder verstoßen wird, übermittelt die Bundesanstalt binnen eines Monats nach dem Eingang der vollständigen Unterlagen nach Absatz 1 oder binnen zwei Monaten nach dem Eingang der vollständigen Unterlagen nach Absatz 2 diese zusammen mit einer Bescheinigung über die Erlaubnis der betreffenden AIF-Kapitalverwaltungsgesellschaft an die zuständigen Behörden des Aufnahmemitgliedstaates der AIF-Kapitalverwaltungsgesellschaft.
 
@@ -1744,21 +2458,17 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 ### § 54 — Zweigniederlassung und grenzüberschreitender Dienstleistungsverkehr von EU-AIF-Verwaltungsgesellschaften im Inland
 
-(1) Die Verwaltung eines inländischen Spezial-AIF oder die Erbringung von Dienst- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU durch eine EU-AIF-Verwaltungsgesellschaft im Inland über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs setzt voraus, dass die zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft der Bundesanstalt folgende Angaben und Unterlagen übermittelt haben:
+(1) Die Verwaltung eines inländischen Spezial-AIF oder die Erbringung von Dienst- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU durch eine EU-AIF-Verwaltungsgesellschaft im Inland im Wege des grenzüberschreitenden Dienstleistungsverkehrs setzt voraus, dass die zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft der Bundesanstalt folgende Angaben und Unterlagen übermittelt haben:
 
 1. eine Bescheinigung darüber, dass die EU-AIF-Verwaltungsgesellschaft eine Zulassung gemäß der Richtlinie 2011/61/EU erhalten hat, durch die die im Inland beabsichtigten Tätigkeiten abgedeckt sind,
 
-2. die Anzeige der Absicht der EU-AIF-Verwaltungsgesellschaft, in der Bundesrepublik Deutschland über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs inländische Spezial-AIF zu verwalten oder Dienst- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU zu erbringen sowie
+2. ein Anzeigeschreiben nach Artikel 1 der Delegierten Verordnung (EU) 2024/912 und nach Anhang III der Durchführungsverordnung (EU) 2024/913.
 
-3. einen Geschäftsplan, aus dem insbesondere hervorgeht, welche inländischen Spezial-AIF die EU-AIF-Verwaltungsgesellschaft zu verwalten und welche Dienst- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU sie zu erbringen beabsichtigt.
+(2) Die Errichtung einer Zweigniederlassung durch eine EU-AIF-Verwaltungsgesellschaft setzt voraus, dass die zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft der Bundesanstalt folgende Informationen übermittelt haben:
 
-(2) Die Errichtung einer Zweigniederlassung durch eine EU-AIF-Verwaltungsgesellschaft setzt voraus, dass die zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft der Bundesanstalt zusätzlich zu den Angaben nach Absatz 1 folgende Informationen übermittelt haben:
+1. eine Bescheinigung darüber, dass die EU-AIF-Verwaltungsgesellschaft eine Zulassung nach der Richtlinie 2011/61/EU erhalten hat, durch die die im Inland beabsichtigten Tätigkeiten abgedeckt sind, und
 
-1. den organisatorischen Aufbau der Zweigniederlassung,
-
-2. die Anschrift, unter der im Inland Unterlagen angefordert werden können, sowie
-
-3. die Namen und Kontaktangaben der Geschäftsführer der Zweigniederlassung.
+2. ein Anzeigeschreiben nach Artikel 2 der Delegierten Verordnung (EU) 2024/912 und nach Anhang III der Durchführungsverordnung (EU) 2024/913.
 
 (3) Die EU-AIF-Verwaltungsgesellschaft kann unmittelbar nach dem Erhalt der Übermittlungsmeldung durch ihren Herkunftsmitgliedstaat gemäß Artikel 33 Absatz 4 der Richtlinie 2011/61/EU mit der Verwaltung von inländischen Spezial-AIF oder der Erbringung von Dienst- und Nebendienstleistungen nach Artikel 6 Absatz 4 der Richtlinie 2011/61/EU im Inland beginnen.
 
@@ -1838,9 +2548,9 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 4. es bestehen geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt, den zuständigen Stellen des Herkunftsmitgliedstaates der betreffenden EU-AIF und den Aufsichtsbehörden des Drittstaates, in dem die ausländische AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat, damit zumindest ein effizienter Informationsaustausch gewährleistet ist, der es den zuständigen Stellen ermöglicht, ihre Aufgaben gemäß der Richtlinie 2011/61/EU wahrzunehmen;
 
-5. der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat, steht nicht auf der Liste der nicht kooperativen Länder und Gebiete, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde;
+5. der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, ist nicht als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft;
 
-6. der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat, hat mit der Bundesrepublik Deutschland eine Vereinbarung unterzeichnet, die den Standards gemäß Artikel 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet;
+6. der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren satzungsmäßigen Sitz hat, hat mit der Bundesrepublik Deutschland eine Vereinbarung unterzeichnet, die den Standards gemäß Artikel 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet, und dieser Drittstaat ist nicht in Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt;
 
 7. die auf ausländische AIF-Verwaltungsgesellschaften anwendbaren Rechts- und Verwaltungsvorschriften eines Drittstaates oder die Beschränkungen der Aufsichts- und Ermittlungsbefugnisse der Aufsichtsbehörden dieses Drittstaates hindern die zuständigen Stellen nicht an der effektiven Wahrnehmung ihrer Aufsichtsfunktionen gemäß der Richtlinie 2011/61/EU.
 
@@ -1848,7 +2558,15 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 (9) Die Erlaubnis durch die Bundesanstalt wird im Einklang mit den für die Erlaubnis von AIF-Kapitalverwaltungsgesellschaften geltenden Vorschriften dieses Gesetzes erteilt. Diese gelten vorbehaltlich folgender Kriterien entsprechend:
 
-1. die Angaben gemäß § 22 Absatz 1 Nummer 1 bis 9 werden durch folgende Angaben und Unterlagen ergänzt: a)eine Begründung der ausländischen AIF-Verwaltungsgesellschaft für die von ihr vorgenommene Beurteilung bezüglich des Referenzmitgliedstaates gemäß den Kriterien nach Artikel 37 Absatz 4 der Richtlinie 2011/61/EU sowie Angaben zur Vertriebsstrategie;b)eine Liste der Bestimmungen der Richtlinie 2011/61/EU, deren Einhaltung der ausländischen AIF-Verwaltungsgesellschaft unmöglich ist, da ihre Einhaltung durch die ausländische AIF-Verwaltungsgesellschaft gemäß § 57 Absatz 2 Satz 2 nicht vereinbar ist mit der Einhaltung einer zwingenden Rechtsvorschrift des Drittstaates, der die ausländische AIF-Verwaltungsgesellschaft oder der in den Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum vertriebene ausländische AIF unterliegt;c)Belege in Textform auf der Grundlage der von der Europäischen Wertpapier- und Marktaufsichtsbehörde ausgearbeiteten technischen Regulierungsstandards gemäß Artikel 37 Absatz 23 Buchstabe b der Richtlinie 2011/61/EU, dass die betreffenden Rechtsvorschriften des Drittstaates Vorschriften enthalten, die den Vorschriften, die nicht eingehalten werden können, gleichwertig sind, denselben regulatorischen Zweck verfolgen und den Anlegern der betreffenden AIF dasselbe Maß an Schutz bieten und dass die ausländische AIF-Verwaltungsgesellschaft sich an diese gleichwertigen Vorschriften hält; diese Belege in Textform werden durch ein Rechtsgutachten zum Bestehen der betreffenden inkompatiblen zwingenden Vorschrift im Recht des Drittstaates untermauert, das auch eine Beschreibung des Regulierungszwecks und der Merkmale des Anlegerschutzes enthält, die mit der Vorschrift angestrebt werden, undd)den Namen des gesetzlichen Vertreters der ausländischen AIF-Verwaltungsgesellschaft und den Ort, an dem er seinen Sitz hat; eine Begründung der ausländischen AIF-Verwaltungsgesellschaft für die von ihr vorgenommene Beurteilung bezüglich des Referenzmitgliedstaates gemäß den Kriterien nach Artikel 37 Absatz 4 der Richtlinie 2011/61/EU sowie Angaben zur Vertriebsstrategie; eine Liste der Bestimmungen der Richtlinie 2011/61/EU, deren Einhaltung der ausländischen AIF-Verwaltungsgesellschaft unmöglich ist, da ihre Einhaltung durch die ausländische AIF-Verwaltungsgesellschaft gemäß § 57 Absatz 2 Satz 2 nicht vereinbar ist mit der Einhaltung einer zwingenden Rechtsvorschrift des Drittstaates, der die ausländische AIF-Verwaltungsgesellschaft oder der in den Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum vertriebene ausländische AIF unterliegt; Belege in Textform auf der Grundlage der von der Europäischen Wertpapier- und Marktaufsichtsbehörde ausgearbeiteten technischen Regulierungsstandards gemäß Artikel 37 Absatz 23 Buchstabe b der Richtlinie 2011/61/EU, dass die betreffenden Rechtsvorschriften des Drittstaates Vorschriften enthalten, die den Vorschriften, die nicht eingehalten werden können, gleichwertig sind, denselben regulatorischen Zweck verfolgen und den Anlegern der betreffenden AIF dasselbe Maß an Schutz bieten und dass die ausländische AIF-Verwaltungsgesellschaft sich an diese gleichwertigen Vorschriften hält; diese Belege in Textform werden durch ein Rechtsgutachten zum Bestehen der betreffenden inkompatiblen zwingenden Vorschrift im Recht des Drittstaates untermauert, das auch eine Beschreibung des Regulierungszwecks und der Merkmale des Anlegerschutzes enthält, die mit der Vorschrift angestrebt werden, und den Namen des gesetzlichen Vertreters der ausländischen AIF-Verwaltungsgesellschaft und den Ort, an dem er seinen Sitz hat;
+1. die Angaben gemäß § 22 Absatz 1 Nummer 1 bis 9 werden durch folgende Angaben und Unterlagen ergänzt:
+
+a) eine Begründung der ausländischen AIF-Verwaltungsgesellschaft für die von ihr vorgenommene Beurteilung bezüglich des Referenzmitgliedstaates gemäß den Kriterien nach Artikel 37 Absatz 4 der Richtlinie 2011/61/EU sowie Angaben zur Vertriebsstrategie;
+
+b) eine Liste der Bestimmungen der Richtlinie 2011/61/EU, deren Einhaltung der ausländischen AIF-Verwaltungsgesellschaft unmöglich ist, da ihre Einhaltung durch die ausländische AIF-Verwaltungsgesellschaft gemäß § 57 Absatz 2 Satz 2 nicht vereinbar ist mit der Einhaltung einer zwingenden Rechtsvorschrift des Drittstaates, der die ausländische AIF-Verwaltungsgesellschaft oder der in den Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum vertriebene ausländische AIF unterliegt;
+
+c) Belege in Textform auf der Grundlage der von der Europäischen Wertpapier- und Marktaufsichtsbehörde ausgearbeiteten technischen Regulierungsstandards gemäß Artikel 37 Absatz 23 Buchstabe b der Richtlinie 2011/61/EU, dass die betreffenden Rechtsvorschriften des Drittstaates Vorschriften enthalten, die den Vorschriften, die nicht eingehalten werden können, gleichwertig sind, denselben regulatorischen Zweck verfolgen und den Anlegern der betreffenden AIF dasselbe Maß an Schutz bieten und dass die ausländische AIF-Verwaltungsgesellschaft sich an diese gleichwertigen Vorschriften hält; diese Belege in Textform werden durch ein Rechtsgutachten zum Bestehen der betreffenden inkompatiblen zwingenden Vorschrift im Recht des Drittstaates untermauert, das auch eine Beschreibung des Regulierungszwecks und der Merkmale des Anlegerschutzes enthält, die mit der Vorschrift angestrebt werden, und
+
+d) den Namen des gesetzlichen Vertreters der ausländischen AIF-Verwaltungsgesellschaft und den Ort, an dem er seinen Sitz hat;
 
 2. die Angaben gemäß § 22 Absatz 1 Nummer 10 bis 14 können beschränkt werden auf die inländischen Spezial-AIF oder EU-AIF, die die ausländische AIF-Verwaltungsgesellschaft zu verwalten beabsichtigt, und auf die von der ausländischen AIF-Verwaltungsgesellschaft verwalteten AIF, die sie mit einem Pass in den Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum zu vertreiben beabsichtigt;
 
@@ -1862,11 +2580,15 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 (11) Ausländische AIF-Verwaltungsgesellschaften, denen die Bundesanstalt die Erlaubnis nach den Vorschriften dieses Gesetzes erteilt hat, haben die für AIF-Kapitalverwaltungsgesellschaften, die Spezial-AIF verwalten, geltenden Vorschriften entsprechend einzuhalten, soweit sich aus diesem Gesetz nichts anderes ergibt.
 
+(12) Wird ein Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, entsprechend Absatz 7 Nummer 5 als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft oder entsprechend Absatz 7 Nummer 6 in den Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke nach der Zulassung der ausländischen AIF-Verwaltungsgesellschaft aufgenommen, so ergreift die ausländische AIF-Verwaltungsgesellschaft innerhalb einer angemessenen Frist die erforderlichen Maßnahmen, um die Situation in Bezug auf die von ihr verwalteten AIF zu bereinigen, wobei sie den Interessen der Anleger gebührend Rechnung zu tragen hat. Diese Frist beträgt höchstens zwei Jahre.
+
 > (+++ § 58: Zur Anwendung vgl. § 344 +++)
 
 ### § 59 — Befreiung einer ausländischen AIF-Verwaltungsgesellschaft von Bestimmungen der Richtlinie 2011/61/EU
 
 (1) Ist die Bundesanstalt der Auffassung, dass die ausländische AIF-Verwaltungsgesellschaft gemäß § 57 Absatz 2 Satz 2 von der Einhaltung bestimmter Vorschriften der Richtlinie 2011/61/EU befreit werden kann, so setzt sie die Europäische Wertpapier-und Marktaufsichtsbehörde hiervon unverzüglich in Kenntnis. Zur Begründung dieser Beurteilung zieht sie die von der ausländischen AIF-Verwaltungsgesellschaft gemäß § 58 Absatz 9 Nummer 1 Buchstabe b und c vorgelegten Angaben heran.
+
+(2) Innerhalb eines Monats nach Eingang der Mitteilung nach Absatz 1 spricht die Europäische Wertpapier- und Marktaufsichtsbehörde eine an die Bundesanstalt gerichtete Empfehlung hinsichtlich der Anwendung der Ausnahme von der Einhaltung der Richtlinie 2011/61/EU auf Grund der Unvereinbarkeit gemäß § 57 Absatz 2 Satz 2 aus. Während der Überprüfung durch die Europäische Wertpapier- und Marktaufsichtsbehörde gemäß Artikel 37 Absatz 9 Unterabsatz 2 der Richtlinie 2011/61/EU wird die Frist nach § 22 Absatz 2 Satz 1 oder 2 gehemmt.
 
 (3) Wenn die Bundesanstalt entgegen der Empfehlung der Europäischen Wertpapier- und Marktaufsichtsbehörde gemäß Absatz 2 vorschlägt, die Erlaubnis zu erteilen, setzt sie die Europäische Wertpapier- und Marktaufsichtsbehörde davon unter Angabe ihrer Gründe in Kenntnis.
 
@@ -1916,7 +2638,7 @@ Bei einem extern verwalteten geschlossenen inländischen Spezial-AIF, für desse
 
 ### § 63 — Verweismöglichkeiten der Bundesanstalt an die Europäische Wertpapier- und Marktaufsichtsbehörde
 
-Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapier- und Marktaufsichtsbehörde zur Kenntnis bringen, die im Rahmen der ihr durch Artikel 19 der Verordnung (EU) Nr.
+Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapier- und Marktaufsichtsbehörde zur Kenntnis bringen, die im Rahmen der ihr durch Artikel 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden kann:
 
 1. wenn die Bundesanstalt nicht mit der Entscheidung einer ausländischen AIF-Verwaltungsgesellschaft hinsichtlich ihres Referenzmitgliedstaates einverstanden ist,
 
@@ -2018,6 +2740,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 6. die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, aufgegliedert nach Führungskräften und Mitarbeitern der Kapitalverwaltungsgesellschaft, deren Tätigkeit sich wesentlich auf das Risikoprofil des AIF auswirkt.
 
+Inhalt und Form des Jahresberichts bestimmen sich im Übrigen nach den Artikeln 103 bis 107 der Delegierten Verordnung (EU) Nr. 231/2013.
+
 (4) Die im Jahresbericht enthaltenen Zahlenangaben werden gemäß den Rechnungslegungsstandards des Herkunftsmitgliedstaates des AIF oder gemäß den Rechnungslegungsstandards des Drittstaates, in dem der ausländische AIF seinen Sitz hat, oder gemäß den in den Anlagebedingungen, der Satzung oder dem Gesellschaftsvertrag des AIF festgelegten Rechnungslegungsstandards erstellt. Dies gilt nicht im Fall des Absatzes 2.
 
 (5) Die im Jahresbericht enthaltenen Zahlenangaben werden von einer oder mehreren Personen geprüft, die gemäß der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen (ABl. L 157 vom 9.6.2006, S. 87) gesetzlich zur Abschlussprüfung zugelassen sind. Der Abschlussprüfer hat das Ergebnis der Prüfung in einem Bestätigungsvermerk zusammenzufassen. Der Bestätigungsvermerk des Abschlussprüfers einschließlich etwaiger Einschränkungen ist in jedem Jahresbericht vollständig wiederzugeben. Abweichend von den Sätzen 1 und 2 können AIF-Kapitalverwaltungsgesellschaften, die ausländische AIF verwalten, die Jahresberichte dieser AIF einer Prüfung entsprechend den internationalen Prüfungsstandards unterziehen, die in dem Staat verbindlich vorgeschrieben oder zugelassen sind, in dem der ausländische AIF seinen satzungsmäßigen Sitz hat.
@@ -2029,6 +2753,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 (1) Die OGAW-Kapitalverwaltungsgesellschaft hat sicherzustellen, dass für jeden von ihr verwalteten OGAW eine Verwahrstelle im Sinne des Absatzes 2 beauftragt wird. Die Beauftragung der Verwahrstelle ist in einem in Textform geschlossenen Vertrag zu vereinbaren. Der Vertrag regelt unter anderem den Informationsaustausch, der für erforderlich erachtet wird, damit die Verwahrstelle nach den Vorschriften dieses Gesetzes und gemäß den anderen einschlägigen Rechts- und Verwaltungsvorschriften ihren Aufgaben für den OGAW, für den sie als Verwahrstelle beauftragt wurde, nachkommen kann.
 
 (2) Die Verwahrstelle ist ein Kreditinstitut im Sinne des Artikels 4 Absatz 1 Nummer 1 der Verordnung (EU) Nr. 575/2013 mit satzungsmäßigem Sitz in der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, das gemäß § 32 des Kreditwesengesetzes oder den im Herkunftsmitgliedstaat des EU-OGAW anzuwendenden Vorschriften, die die Richtlinie 2013/36/EU umsetzen, zugelassen ist.
+
+(3) Verwaltet die OGAW-Kapitalverwaltungsgesellschaft inländische OGAW, muss die Verwahrstelle ihren Sitz im Geltungsbereich dieses Gesetzes haben. Bei der Verwahrstelle für einen inländischen OGAW muss es sich um ein CRR-Kreditinstitut im Sinne des § 1 Absatz 3d des Kreditwesengesetzes handeln, das über die Erlaubnis zum Betreiben des Depotgeschäfts nach § 1 Absatz 1 Satz 2 Nummer 5 des Kreditwesengesetzes verfügt. Als Verwahrstelle für inländische OGAW kann auch eine Zweigniederlassung eines CRR-Kreditinstitut im Sinne des § 53b Absatz 1 Satz 1 des Kreditwesengesetzes im Geltungsbereich dieses Gesetzes beauftragt werden.
 
 (4) Mindestens ein Geschäftsleiter des Kreditinstituts, das als Verwahrstelle beauftragt werden soll, muss über die für die Verwahrstellenaufgaben erforderliche Erfahrung verfügen. Das Kreditinstitut muss bereit und in der Lage sein, die für die Erfüllung der Verwahrstellenaufgaben erforderlichen organisatorischen Vorkehrungen zu schaffen. Diese umfassen einen Prozess, der es den Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglicht, potenzielle oder tatsächliche Verstöße gegen dieses Gesetz oder gegen auf Grund dieses Gesetzes erlassene Rechtsverordnungen sowie etwaige strafbare Handlungen innerhalb der Verwahrstelle an geeignete Stellen im Sinne des § 25a Absatz 1 Satz 6 Nummer 3 des Kreditwesengesetzes zu melden.
 
@@ -2043,6 +2769,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 (7b) Unbeschadet der besonderen Pflichten des Abschlussprüfers nach Absatz 7a kann die Bundesanstalt auch gegenüber der Verwahrstelle Bestimmungen über den Inhalt der Prüfung treffen, die vom Abschlussprüfer im Rahmen der Prüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
 
 (8) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Gegenstand der Prüfung nach Absatz 7 und über Art, Umfang und Zeitpunkt der Prüfung nach Absatz 7 Satz 1 sowie zur Art und Weise der Einreichung des Prüfungsberichts bei der Deutschen Bundesbank und der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung der Tätigkeit als Verwahrstelle zu erhalten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 68: Zur Anwendung vgl. § 52 Abs. 5 +++) § 68 Abs. 3 Satz 3 Kursivdruck: IdF d. Art. 6 Abs. 11 Nr. 8 Buchst. b DBuchst. bb G v. 28.8.2013 I 3395 mWv 1.1.2014 (ersetzt wurde das Wort "Kreditinstituts")
 
 ### § 69 — Aufsicht
 
@@ -2074,7 +2802,13 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 3. die Wiederverwendung dem inländischen OGAW zugutekommt sowie im Interesse der Anleger liegt und
 
-4. die Transaktion durch liquide Sicherheiten hoher Qualität gedeckt ist, a)die der inländische OGAW gemäß einer Vereinbarung über eine Vollrechtsübertragung erhalten hat undb)deren Verkehrswert jederzeit mindestens so hoch ist wie der Verkehrswert der wiederverwendeten Vermögensgegenstände zuzüglich eines Zuschlags. die der inländische OGAW gemäß einer Vereinbarung über eine Vollrechtsübertragung erhalten hat und deren Verkehrswert jederzeit mindestens so hoch ist wie der Verkehrswert der wiederverwendeten Vermögensgegenstände zuzüglich eines Zuschlags.
+4. die Transaktion durch liquide Sicherheiten hoher Qualität gedeckt ist,
+
+a) die der inländische OGAW gemäß einer Vereinbarung über eine Vollrechtsübertragung erhalten hat und
+
+b) deren Verkehrswert jederzeit mindestens so hoch ist wie der Verkehrswert der wiederverwendeten Vermögensgegenstände zuzüglich eines Zuschlags.
+
+Als Wiederverwendung gilt jede Transaktion verwahrter Vermögensgegenstände, einschließlich Übertragung, Verpfändung, Verkauf und Leihe; hinsichtlich der Weiterverwendung von als Sicherheit erhaltenen Finanzinstrumenten wird auf Artikel 15 der Verordnung (EU) 2015/2365 verwiesen.
 
 > (+++ § 70: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
@@ -2082,9 +2816,9 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 (1) Die Verwahrstelle hat die Anteile oder Aktien eines inländischen OGAW auszugeben und zurückzunehmen. Anteile oder Aktien dürfen nur gegen volle Leistung des Ausgabepreises ausgegeben werden. Sacheinlagen sind vorbehaltlich von § 180 Absatz 4 sowie § 190 Absatz 1 und 2 unzulässig.
 
-(2) Der Preis für die Ausgabe von Anteilen oder Aktien (Ausgabepreis) muss dem Nettoinventarwert des Anteils oder der Aktie am inländischen OGAW zuzüglich eines in den Anlagebedingungen festzusetzenden Aufschlags gemäß § 165 Absatz 2 Nummer 8 entsprechen. Der Ausgabepreis ist an die Verwahrstelle zu entrichten und von dieser abzüglich des Aufschlags unverzüglich auf einem für den inländischen OGAW eingerichteten gesperrten Konto zu verbuchen. Bei Anwendung des Swing Pricing ist dem Ausgabepreis statt des Nettoinventarwertes der modifizierte Nettoinventarwert zugrunde zu legen.
+(2) Der Preis für die Ausgabe von Anteilen oder Aktien (Ausgabepreis) muss dem Nettoinventarwert des Anteils oder der Aktie am inländischen OGAW zuzüglich eines in den Anlagebedingungen festzusetzenden Aufschlags gemäß § 165 Absatz 2 Nummer 8 entsprechen. Der Ausgabepreis ist an die Verwahrstelle zu entrichten und von dieser abzüglich des Aufschlags unverzüglich auf einem für den inländischen OGAW eingerichteten gesperrten Konto zu verbuchen. Bei Anwendung von Swing Pricing oder Dual Pricing ist dem Ausgabepreis statt des Nettoinventarwertes der modifizierte Nettoinventarwert zugrunde zu legen.
 
-(3) Der Preis für die Rücknahme von Anteilen oder Aktien (Rücknahmepreis) muss dem Nettoinventarwert des Anteils oder der Aktie am inländischen OGAW abzüglich eines in den Anlagebedingungen festzusetzenden Abschlags gemäß § 165 Absatz 2 Nummer 8 entsprechen. Der Rücknahmepreis ist, abzüglich des Abschlags, von dem gesperrten Konto an den Anleger zu zahlen. Bei Anwendung des Swing Pricing ist dem Rücknahmepreis statt des Nettoinventarwertes der modifizierte Nettoinventarwert zugrunde zu legen.
+(3) Der Preis für die Rücknahme von Anteilen oder Aktien (Rücknahmepreis) muss dem Nettoinventarwert des Anteils oder der Aktie am inländischen OGAW abzüglich eines in den Anlagebedingungen festzusetzenden Abschlags gemäß § 165 Absatz 2 Nummer 8 entsprechen. Der Rücknahmepreis ist, abzüglich des Abschlags, von dem gesperrten Konto an den Anleger zu zahlen. Bei Anwendung von Swing Pricing oder Dual Pricing ist dem Rücknahmepreis statt des Nettoinventarwertes der modifizierte Nettoinventarwert zugrunde zu legen.
 
 (4) Der Ausgabeaufschlag nach Maßgabe von Absatz 2 Satz 1 und der Rücknahmeabschlag nach Maßgabe von Absatz 3 Satz 1 können an die OGAW-Verwaltungsgesellschaft ausgezahlt werden.
 
@@ -2094,9 +2828,19 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 (1) Die Verwahrstelle hat die Vermögensgegenstände des inländischen OGAW oder der für Rechnung des inländischen OGAW handelnden OGAW-Verwaltungsgesellschaft wie folgt zu verwahren:
 
-1. für Finanzinstrumente im Sinne des Anhangs I Abschnitt C der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349), die in Verwahrung genommen werden können, gilt: a)die Verwahrstelle verwahrt sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können;b)die Verwahrstelle stellt sicher, dass alle Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, nach den in Artikel 16 der Richtlinie 2006/73/EG der Kommission vom 10. August 2006 zur Durchführung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 241 vom 2.9.2006, S. 26) festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten, die im Namen des inländischen OGAW oder der für ihn tätigen OGAW-Verwaltungsgesellschaft eröffnet wurden, registriert werden, sodass die Finanzinstrumente jederzeit nach geltendem Recht eindeutig als zum inländischen OGAW gehörend identifiziert werden können; die Verwahrstelle verwahrt sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können; die Verwahrstelle stellt sicher, dass alle Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, nach den in Artikel 16 der Richtlinie 2006/73/EG der Kommission vom 10. August 2006 zur Durchführung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 241 vom 2.9.2006, S. 26) festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten, die im Namen des inländischen OGAW oder der für ihn tätigen OGAW-Verwaltungsgesellschaft eröffnet wurden, registriert werden, sodass die Finanzinstrumente jederzeit nach geltendem Recht eindeutig als zum inländischen OGAW gehörend identifiziert werden können;
+1. für Finanzinstrumente im Sinne des Anhangs I Abschnitt C der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349), die in Verwahrung genommen werden können, gilt:
 
-2. für sonstige Vermögensgegenstände gilt: a)die Verwahrstelle prüft das Eigentum des inländischen OGAW oder der für Rechnung des inländischen OGAW tätigen OGAW-Verwaltungsgesellschaft an solchen Vermögensgegenständen und führt Aufzeichnungen derjenigen Vermögensgegenstände, bei denen sie sich vergewissert hat, dass der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft an diesen Vermögensgegenständen das Eigentum hat;b)die Beurteilung, ob der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft Eigentümer ist, beruht auf Informationen oder Unterlagen, die vom inländischen OGAW oder von der OGAW-Verwaltungsgesellschaft vorgelegt werden und, soweit verfügbar, auf externen Nachweisen;c)die Verwahrstelle hält ihre Aufzeichnungen auf dem neuesten Stand; die Verwahrstelle prüft das Eigentum des inländischen OGAW oder der für Rechnung des inländischen OGAW tätigen OGAW-Verwaltungsgesellschaft an solchen Vermögensgegenständen und führt Aufzeichnungen derjenigen Vermögensgegenstände, bei denen sie sich vergewissert hat, dass der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft an diesen Vermögensgegenständen das Eigentum hat; die Beurteilung, ob der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft Eigentümer ist, beruht auf Informationen oder Unterlagen, die vom inländischen OGAW oder von der OGAW-Verwaltungsgesellschaft vorgelegt werden und, soweit verfügbar, auf externen Nachweisen; die Verwahrstelle hält ihre Aufzeichnungen auf dem neuesten Stand;
+a) die Verwahrstelle verwahrt sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können;
+
+b) die Verwahrstelle stellt sicher, dass alle Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, nach den in Artikel 16 der Richtlinie 2006/73/EG der Kommission vom 10. August 2006 zur Durchführung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 241 vom 2.9.2006, S. 26) festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten, die im Namen des inländischen OGAW oder der für ihn tätigen OGAW-Verwaltungsgesellschaft eröffnet wurden, registriert werden, sodass die Finanzinstrumente jederzeit nach geltendem Recht eindeutig als zum inländischen OGAW gehörend identifiziert werden können;
+
+2. für sonstige Vermögensgegenstände gilt:
+
+a) die Verwahrstelle prüft das Eigentum des inländischen OGAW oder der für Rechnung des inländischen OGAW tätigen OGAW-Verwaltungsgesellschaft an solchen Vermögensgegenständen und führt Aufzeichnungen derjenigen Vermögensgegenstände, bei denen sie sich vergewissert hat, dass der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft an diesen Vermögensgegenständen das Eigentum hat;
+
+b) die Beurteilung, ob der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft Eigentümer ist, beruht auf Informationen oder Unterlagen, die vom inländischen OGAW oder von der OGAW-Verwaltungsgesellschaft vorgelegt werden und, soweit verfügbar, auf externen Nachweisen;
+
+c) die Verwahrstelle hält ihre Aufzeichnungen auf dem neuesten Stand;
 
 3. die Verwahrstelle übermittelt der OGAW-Verwaltungsgesellschaft regelmäßig eine umfassende Aufstellung sämtlicher Vermögensgegenstände des inländischen OGAW.
 
@@ -2105,6 +2849,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 1. auf andere Sperrkonten bei Kreditinstituten mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder
 
 2. auf andere Sperrkonten bei Kreditinstituten mit Sitz in Drittstaaten, deren Aufsichtsbestimmungen nach Auffassung der Bundesanstalt denjenigen des Rechts der Europäischen Union gleichwertig sind,
+
+zu übertragen.
 
 (3) Für nähere Einzelheiten zu den Verwahrpflichten nach Absatz 1 wird auf die Artikel 12 bis 14 der Delegierten Verordnung (EU) 2016/438 verwiesen.
 
@@ -2118,13 +2864,33 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 2. die Verwahrstelle kann darlegen, dass es einen objektiven Grund für die Unterverwahrung gibt;
 
-3. die Verwahrstelle geht mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor a)bei der Auswahl und Bestellung eines Unterverwahrers, dem sie Teile ihrer Aufgaben übertragen möchte, undb)bei der laufenden Kontrolle und regelmäßigen Überprüfung von Unterverwahrern, denen sie Teile ihrer Aufgaben übertragen hat, und von Vorkehrungen des Unterverwahrers hinsichtlich der ihm übertragenen Aufgaben; bei der Auswahl und Bestellung eines Unterverwahrers, dem sie Teile ihrer Aufgaben übertragen möchte, und bei der laufenden Kontrolle und regelmäßigen Überprüfung von Unterverwahrern, denen sie Teile ihrer Aufgaben übertragen hat, und von Vorkehrungen des Unterverwahrers hinsichtlich der ihm übertragenen Aufgaben;
+3. die Verwahrstelle geht mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor
 
-4. die Verwahrstelle stellt sicher, dass der Unterverwahrer jederzeit bei der Ausführung der ihm übertragenen Aufgaben die folgenden Bedingungen einhält: a)der Unterverwahrer verfügt über eine Organisationsstruktur und die Fachkenntnisse, die für die Art und die Komplexität der ihm anvertrauten Vermögensgegenstände des inländischen OGAW oder der für dessen Rechnung handelnden OGAW-Verwaltungsgesellschaft angemessen und geeignet sind,b)in Bezug auf die Verwahraufgaben nach § 72 Absatz 1 Nummer 1 unterliegt der Unterverwahrer einer wirksamen Regulierung der Aufsichtsanforderungen, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion sowie einer regelmäßigen externen Rechnungsprüfung durch die sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden,c)der Unterverwahrer trennt die Vermögensgegenstände der Kunden der Verwahrstelle von seinen eigenen Vermögensgegenständen und von den Vermögensgegenständen der Verwahrstelle in einer solchen Weise, dass sie zu jeder Zeit eindeutig den Kunden einer bestimmten Verwahrstelle zugeordnet werden können,d)der Unterverwahrer unternimmt alle notwendigen Schritte, um zu gewährleisten, dass im Fall seiner Insolvenz die von ihm unterverwahrten Vermögensgegenstände des inländischen OGAW nicht an seine Gläubiger ausgeschüttet oder zu deren Gunsten verwendet werden können,e)der Unterverwahrer hält die Pflichten und Verbote nach § 68 Absatz 1 Satz 2 und 3 und nach den §§ 70 und 72 ein. der Unterverwahrer verfügt über eine Organisationsstruktur und die Fachkenntnisse, die für die Art und die Komplexität der ihm anvertrauten Vermögensgegenstände des inländischen OGAW oder der für dessen Rechnung handelnden OGAW-Verwaltungsgesellschaft angemessen und geeignet sind, in Bezug auf die Verwahraufgaben nach § 72 Absatz 1 Nummer 1 unterliegt der Unterverwahrer einer wirksamen Regulierung der Aufsichtsanforderungen, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion sowie einer regelmäßigen externen Rechnungsprüfung durch die sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden, der Unterverwahrer trennt die Vermögensgegenstände der Kunden der Verwahrstelle von seinen eigenen Vermögensgegenständen und von den Vermögensgegenständen der Verwahrstelle in einer solchen Weise, dass sie zu jeder Zeit eindeutig den Kunden einer bestimmten Verwahrstelle zugeordnet werden können, der Unterverwahrer unternimmt alle notwendigen Schritte, um zu gewährleisten, dass im Fall seiner Insolvenz die von ihm unterverwahrten Vermögensgegenstände des inländischen OGAW nicht an seine Gläubiger ausgeschüttet oder zu deren Gunsten verwendet werden können, der Unterverwahrer hält die Pflichten und Verbote nach § 68 Absatz 1 Satz 2 und 3 und nach den §§ 70 und 72 ein.
+a) bei der Auswahl und Bestellung eines Unterverwahrers, dem sie Teile ihrer Aufgaben übertragen möchte, es sei denn, bei diesem Unterverwahrer handelt es sich um einen Zentralverwahrer, der in seiner Eigenschaft als Zentralverwahrer auf Investorenseite im Sinne des auf der Grundlage von Artikel 29 Absatz 3 und Artikel 48 Absatz 10 der Verordnung (EU) Nr. 909/2014 angenommenen delegierten Rechtsakts handelt, und
+
+b) bei der laufenden Kontrolle und regelmäßigen Überprüfung von Unterverwahrern, denen sie Teile ihrer Aufgaben übertragen hat, und von Vorkehrungen des Unterverwahrers hinsichtlich der ihm übertragenen Aufgaben;
+
+4. die Verwahrstelle stellt sicher, dass der Unterverwahrer jederzeit bei der Ausführung der ihm übertragenen Aufgaben die folgenden Bedingungen einhält:
+
+a) der Unterverwahrer verfügt über eine Organisationsstruktur und die Fachkenntnisse, die für die Art und die Komplexität der ihm anvertrauten Vermögensgegenstände des inländischen OGAW oder der für dessen Rechnung handelnden OGAW-Verwaltungsgesellschaft angemessen und geeignet sind,
+
+b) in Bezug auf die Verwahraufgaben nach § 72 Absatz 1 Nummer 1 unterliegt der Unterverwahrer einer wirksamen Regulierung der Aufsichtsanforderungen, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion sowie einer regelmäßigen externen Rechnungsprüfung durch die sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden,
+
+c) der Unterverwahrer trennt die Vermögensgegenstände der Kunden der Verwahrstelle von seinen eigenen Vermögensgegenständen und von den Vermögensgegenständen der Verwahrstelle in einer solchen Weise, dass sie zu jeder Zeit eindeutig den Kunden einer bestimmten Verwahrstelle zugeordnet werden können,
+
+d) der Unterverwahrer unternimmt alle notwendigen Schritte, um zu gewährleisten, dass im Fall seiner Insolvenz die von ihm unterverwahrten Vermögensgegenstände des inländischen OGAW nicht an seine Gläubiger ausgeschüttet oder zu deren Gunsten verwendet werden können,
+
+e) der Unterverwahrer hält die Pflichten und Verbote nach § 68 Absatz 1 Satz 2 und 3 und nach den §§ 70 und 72 ein.
 
 (2) Wenn nach den Rechtsvorschriften eines Drittstaates vorgeschrieben ist, dass bestimmte Finanzinstrumente von einer ortsansässigen Einrichtung verwahrt werden müssen und wenn es keine ortsansässigen Einrichtungen gibt, die die Anforderungen für eine Beauftragung nach Absatz 1 Nummer 4 Buchstabe b erfüllen, dass der Unterverwahrer in Bezug auf die Verwahraufgaben nach § 72 Absatz 1 Nummer 1 einer wirksamen Regulierung der Aufsichtsanforderungen, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion unterliegt, darf die Verwahrstelle ihre Verwahraufgaben an eine solche ortsansässige Einrichtung nur insoweit und so lange übertragen, als es von dem Recht des Drittstaates gefordert wird und es keine ortsansässigen Einrichtungen gibt, die die Anforderungen für eine Unterverwahrung erfüllen; der erste Halbsatz gilt vorbehaltlich der folgenden Bedingungen:
 
-1. die OGAW-Verwaltungsgesellschaft hat die Anleger des jeweiligen inländischen OGAW vor Tätigung ihrer Anlage ordnungsgemäß unterrichtet a)darüber, dass eine solche Unterverwahrung auf Grund rechtlicher Vorgaben im Recht des Drittstaates erforderlich ist,b)über die Risiken, die mit einer solchen Übertragung verbunden sind, undc)über die Umstände, die die Übertragung rechtfertigen und darüber, dass eine solche Unterverwahrung auf Grund rechtlicher Vorgaben im Recht des Drittstaates erforderlich ist, über die Risiken, die mit einer solchen Übertragung verbunden sind, und über die Umstände, die die Übertragung rechtfertigen und
+1. die OGAW-Verwaltungsgesellschaft hat die Anleger des jeweiligen inländischen OGAW vor Tätigung ihrer Anlage ordnungsgemäß unterrichtet
+
+a) darüber, dass eine solche Unterverwahrung auf Grund rechtlicher Vorgaben im Recht des Drittstaates erforderlich ist,
+
+b) über die Risiken, die mit einer solchen Übertragung verbunden sind, und
+
+c) über die Umstände, die die Übertragung rechtfertigen und
 
 2. der inländische OGAW oder die für Rechnung des inländischen OGAW tätige OGAW-Verwaltungsgesellschaft muss die Verwahrstelle anweisen, die Verwahrung dieser Finanzinstrumente einer solchen ortsansässigen Einrichtung zu übertragen.
 
@@ -2132,7 +2898,7 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 (4) Mit Ausnahme der Verwahraufgaben nach § 72 darf die Verwahrstelle ihre nach diesem Unterabschnitt festgelegten Aufgaben nicht auslagern.
 
-(5) Die Erbringung von Dienstleistungen nach der Richtlinie 98/26/EG durch Wertpapierliefer- und Abrechnungssysteme, wie es für die Zwecke jener Richtlinie vorgesehen ist, oder die Erbringung ähnlicher Dienstleistungen durch Wertpapierliefer- und Abrechnungssysteme von Drittstaaten wird für Zwecke dieser Vorschrift nicht als Auslagerung von Verwahraufgaben angesehen.
+(5) Für die Zwecke dieses Paragraphen wird die Erbringung von Dienstleistungen durch einen Zentralverwahrer, der in seiner Eigenschaft als Zentralverwahrer auf Emittentenseite im Sinne des auf der Grundlage von Artikel 29 Absatz 3 und Artikel 48 Absatz 10 der Verordnung (EU) Nr. 909/2014 angenommenen delegierten Rechtsakts handelt, nicht als Auslagerung von Verwahraufgaben der Verwahrstelle betrachtet. Für die Zwecke dieses Paragraphen gilt die Erbringung von Dienstleistungen durch einen Zentralverwahrer, der in seiner Eigenschaft als Zentralverwahrer auf Investorenseite im Sinne des entsprechenden delegierten Rechtsakts handelt, als Auslagerung von Verwahraufgaben der Verwahrstelle.
 
 (6) Für nähere Einzelheiten zu den Pflichten einer Verwahrstelle nach Absatz 1 Nummer 3 sowie zu der Trennungspflicht nach Absatz 1 Nummer 4 Buchstabe c wird auf Artikel 15 Absatz 1 bis 8 und Artikel 16 der Delegierten Verordnung (EU) 2016/438 verwiesen. Für nähere Einzelheiten zu den notwendigen Schritten, die der Unterverwahrer sowie die ein Unternehmen, auf das der Unterverwahrer Verwahraufgaben nach Absatz 3 unterausgelagert hat, nach Absatz 1 Nummer 4 Buchstabe d unternehmen muss, wird auf Artikel 17 der Delegierten Verordnung (EU) 2016/438 verwiesen. Für nähere Einzelheiten zu den Pflichten der Verwahrstelle zur Sicherstellung, dass der Unterverwahrer die Bedingungen nach Absatz 1 Nummer 4 Buchstabe d einhält, wird auf Artikel 15 Absatz 1 bis 8, die Artikel 16 und 17 der Delegierten Verordnung (EU) 2016/438 verwiesen.
 
@@ -2218,6 +2984,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 2. im Wege einer Klage nach § 771 der Zivilprozessordnung Widerspruch zu erheben, wenn in einen inländischen OGAW wegen eines Anspruchs vollstreckt wird, für den der inländische OGAW nicht haftet; die Anleger können nicht selbst Widerspruch gegen die Zwangsvollstreckung erheben.
 
+Satz 1 Nummer 1 schließt die Geltendmachung von Ansprüchen gegen die OGAW-Kapitalverwaltungsgesellschaft durch die Anleger nicht aus.
+
 (2) Die OGAW-Kapitalverwaltungsgesellschaft ist berechtigt und verpflichtet, im eigenen Namen Ansprüche der Anleger gegen die Verwahrstelle geltend zu machen. Satz 1 schließt die Geltendmachung von Ansprüchen gegen die Verwahrstelle durch die Anleger nicht aus.
 
 (3) Die OGAW-Kapitalverwaltungsgesellschaft hat unter Beteiligung der Verwahrstelle für die Fälle einer fehlerhaften Berechnung von Anteilswerten und ohne Beteiligung der Verwahrstelle für die Fälle einer Verletzung von Anlagegrenzen oder Erwerbsvorgaben bei einem inländischen OGAW geeignete Entschädigungsverfahren für die betroffenen Anleger vorzusehen. Die Verfahren müssen insbesondere die Erstellung eines Entschädigungsplans umfassen sowie die Prüfung des Entschädigungsplans und der Entschädigungsmaßnahmen durch einen Wirtschaftsprüfer vorsehen. Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu den Entschädigungsverfahren und deren Durchführung zu erlassen, insbesondere zu
@@ -2233,6 +3001,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 5. Inhalt und Aufbau des zu erstellenden Entschädigungsplans und Einzelheiten der Entschädigungsmaßnahmen sowie
 
 6. Inhalt und Umfang der Prüfung des Entschädigungsplans und der Entschädigungsmaßnahmen durch einen Wirtschaftsprüfer.
+
+Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 > (+++ § 78: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
@@ -2262,13 +3032,25 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 1. bei den geschlossenen AIF innerhalb von fünf Jahren nach Tätigung der ersten Anlagen keine Rücknahmerechte ausgeübt werden können,
 
-2. die geschlossenen AIF im Einklang mit ihrer Hauptanlagestrategie in der Regel a)nicht in Vermögensgegenstände investieren, die nach § 81 Absatz 1 Nummer 1 verwahrt werden müssen, oderb)in Emittenten oder nicht börsennotierte Unternehmen investieren, um nach § 261 Absatz 7, den §§ 287, 288 möglicherweise die Kontrolle über solche Unternehmen zu erlangen. nicht in Vermögensgegenstände investieren, die nach § 81 Absatz 1 Nummer 1 verwahrt werden müssen, oder in Emittenten oder nicht börsennotierte Unternehmen investieren, um nach § 261 Absatz 7, den §§ 287, 288 möglicherweise die Kontrolle über solche Unternehmen zu erlangen.
+2. die geschlossenen AIF im Einklang mit ihrer Hauptanlagestrategie in der Regel
+
+a) nicht in Vermögensgegenstände investieren, die nach § 81 Absatz 1 Nummer 1 verwahrt werden müssen, oder
+
+b) in Emittenten oder nicht börsennotierte Unternehmen investieren, um nach § 261 Absatz 7, den §§ 287, 288 möglicherweise die Kontrolle über solche Unternehmen zu erlangen.
+
+In Bezug auf die berufliche oder geschäftliche Tätigkeit muss der Treuhänder
+
+1. einer gesetzlich anerkannten obligatorischen berufsmäßigen Registrierung oder
+
+2. Rechts- und Verwaltungsvorschriften oder berufsständischen Regeln unterliegen,
+
+die ausreichend finanzielle und berufliche Garantien bieten können, um es ihm zu ermöglichen, die relevanten Aufgaben einer Verwahrstelle wirksam auszuführen und die mit diesen Funktionen einhergehenden Verpflichtungen zu erfüllen. Die ausreichende finanzielle und berufliche Garantie ist laufend zu gewährleisten. Der Treuhänder hat Änderungen, die seine finanziellen und beruflichen Garantien betreffen, der Bundesanstalt unverzüglich anzuzeigen. Sofern der Treuhänder zum Zwecke der finanziellen Garantie eine Versicherung abschließt, ist das Versicherungsunternehmen im Versicherungsvertrag zu verpflichten, der Bundesanstalt den Beginn und die Beendigung oder Kündigung des Versicherungsvertrages sowie Umstände, die den vorgeschriebenen Versicherungsschutz beeinträchtigen, unverzüglich über ein von ihr bereitgestelltes elektronisches Kommunikationsverfahren mitzuteilen.
 
 (4) Der Treuhänder im Sinne von Absatz 3 muss der Bundesanstalt vor Beauftragung benannt werden. Hat die Bundesanstalt gegen die Beauftragung Bedenken, kann sie verlangen, dass binnen angemessener Frist ein anderer Treuhänder benannt wird. Unterbleibt dies oder hat die Bundesanstalt auch gegen die Beauftragung des neu vorgeschlagenen Treuhänders Bedenken, so hat die AIF-Kapitalverwaltungsgesellschaft eine Verwahrstelle im Sinne von Absatz 2 zu beauftragen.
 
 (5) Unbeschadet von Absatz 6 Satz 3 kann die Verwahrstelle für ausländische AIF auch ein Kreditinstitut oder ein Unternehmen sein, das den in Absatz 2 Satz 1 Nummer 1 und 2 genannten Unternehmen vergleichbar ist, sofern die Bedingungen des Absatzes 8 Satz 1 Nummer 2 eingehalten sind.
 
-(6) Verwaltet die AIF-Kapitalverwaltungsgesellschaft einen inländischen AIF, muss die Verwahrstelle ihren satzungsmäßigen Sitz oder ihre satzungsmäßige Zweigniederlassung im Geltungsbereich dieses Gesetzes haben. Verwaltet die AIF-Kapitalverwaltungsgesellschaft einen EU-AIF, muss die Verwahrstelle ihren satzungsmäßigen Sitz oder ihre satzungsmäßige Zweigniederlassung im Herkunftsmitgliedstaat des EU-AIF haben. Bei ausländischen AIF kann die Verwahrstelle ihren satzungsmäßigen Sitz oder ihre satzungsmäßige Zweigniederlassung in dem Drittstaat haben, in dem der ausländische AIF seinen Sitz hat oder im Geltungsbereich dieses Gesetzes, wenn die AIF-Kapitalverwaltungsgesellschaft einen ausländischen AIF verwaltet oder in dem Referenzmitgliedstaat der ausländischen AIF-Verwaltungsgesellschaft, die den ausländischen AIF verwaltet; § 55 bleibt unberührt.
+(6) Verwaltet die AIF-Kapitalverwaltungsgesellschaft einen inländischen AIF, muss die Verwahrstelle ihren satzungsmäßigen Sitz oder ihre satzungsmäßige Zweigniederlassung im Geltungsbereich dieses Gesetzes haben. Verwaltet die AIF-Kapitalverwaltungsgesellschaft einen EU-AIF, muss die Verwahrstelle ihren satzungsmäßigen Sitz oder ihre satzungsmäßige Zweigniederlassung im Herkunftsmitgliedstaat des EU-AIF haben, es sei denn, dieser Herkunftsmitgliedstaat hat von der Möglichkeit nach Artikel 21 Absatz 5a der Richtlinie 2011/61/EU Gebrauch gemacht. Bei ausländischen AIF kann die Verwahrstelle ihren satzungsmäßigen Sitz oder ihre satzungsmäßige Zweigniederlassung in dem Drittstaat haben, in dem der ausländische AIF seinen Sitz hat oder im Geltungsbereich dieses Gesetzes, wenn die AIF-Kapitalverwaltungsgesellschaft einen ausländischen AIF verwaltet oder in dem Referenzmitgliedstaat der ausländischen AIF-Verwaltungsgesellschaft, die den ausländischen AIF verwaltet; § 55 bleibt unberührt.
 
 (7) Wird für den inländischen AIF eine Verwahrstelle im Sinne des Absatzes 2 Nummer 1 beauftragt, muss es sich um ein CRR-Kreditinstitut im Sinne des § 1 Absatz 3d des Kreditwesengesetzes handeln, das über die Erlaubnis zum Betreiben des Depotgeschäfts nach § 1 Absatz 1 Satz 2 Nummer 5 des Kreditwesengesetzes oder zur Erbringung des eingeschränkten Verwahrgeschäfts nach § 1 Absatz 1a Satz 2 Nummer 12 des Kreditwesengesetzes verfügt. Wird für den inländischen AIF eine Verwahrstelle im Sinne des Absatzes 2 Nummer 2 beauftragt, muss es sich um ein Finanzdienstleistungsinstitut handeln, das über die Erlaubnis zum eingeschränkten Verwahrgeschäft nach § 1 Absatz 1a Satz 2 Nummer 12 des Kreditwesengesetzes verfügt; wird das in § 83 Absatz 6 Satz 2 aufgeführte Geldkonto bei der Verwahrstelle eröffnet, muss es sich bei der Verwahrstelle um ein Kreditinstitut handeln, das über die Erlaubnis zum Betreiben des Einlagengeschäfts nach § 1 Absatz 1 Satz 2 Nummer 1 des Kreditwesengesetzes verfügt.
 
@@ -2278,11 +3060,13 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 2. die Verwahrstelle unterliegt einer wirksamen Regulierung der Aufsichtsanforderungen, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht, die jeweils den Rechtsvorschriften der Europäischen Union entsprechen und die wirksam durchgesetzt werden,
 
-3. der Drittstaat, in dem die Verwahrstelle ihren Sitz hat, steht nicht auf der Liste der nicht kooperativen Länder und Gebiete, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde,
+3. der Drittstaat, in dem die Verwahrstelle ihren Sitz hat, wird nicht als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft,
 
-4. die Mitgliedstaaten der Europäischen Union oder die anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen die Anteile des ausländischen AIF vertrieben werden sollen, und, soweit verschieden, der Herkunftsmitgliedstaat der AIF-Kapitalverwaltungsgesellschaft oder EU-AIF-Verwaltungsgesellschaft haben mit dem Drittstaat, in dem die Verwahrstelle ihren Sitz hat, eine Vereinbarung abgeschlossen, die den Standards des Artikels 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, einschließlich multilateraler Steuerabkommen, gewährleistet,
+4. die Mitgliedstaaten der Europäischen Union oder die anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen die Anteile des ausländischen AIF vertrieben werden sollen, und, soweit verschieden, der Herkunftsmitgliedstaat der AIF-Kapitalverwaltungsgesellschaft oder EU-AIF-Verwaltungsgesellschaft haben mit dem Drittstaat, in dem die Verwahrstelle ihren Sitz hat, eine Vereinbarung abgeschlossen, die den Standards des Artikels 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, einschließlich multilateraler Steuerabkommen, gewährleistet, und dieser Drittstaat ist nicht in Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt,
 
 5. die Verwahrstelle haftet vertraglich gegenüber dem ausländischen AIF oder gegenüber den Anlegern des ausländischen AIF entsprechend § 88 Absatz 1 bis 4 und erklärt sich ausdrücklich zur Einhaltung von § 82 bereit.
+
+Ist eine zuständige Behörde eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nicht mit der Bewertung der Anwendung von Satz 1 Nummer 1, 3 oder 5 durch die zuständigen Behörden des Herkunftsmitgliedstaates der AIF-Kapitalverwaltungsgesellschaft oder EU-AIF-Verwaltungsgesellschaft einverstanden, kann die betreffende zuständige Behörde die Angelegenheit der Europäischen Wertpapier- und Marktaufsichtsbehörde zur Kenntnis bringen; diese kann nach den ihr durch Artikel 19 der Verordnung (EU) Nr. 1095/2010 übertragenen Befugnisse tätig werden. Abweichend vom einleitenden Teil von Satz 1 gelten die Bedingungen von Satz 1 Nummer 3 und 4 zum Zeitpunkt der Bestellung der Verwahrstelle. Wird ein Drittstaat, in dem eine Verwahrstelle ihren Sitz hat, entsprechend Satz 1 Nummer 3 als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft oder entsprechend Satz 1 Nummer 4 in den Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgenommen, so hat die AIF-Kapitalverwaltungsgesellschaft oder die EU-AIF-Verwaltungsgesellschaft innerhalb einer angemessenen Frist eine neue Verwahrstelle zu bestellen, wobei den Interessen der Anleger gebührend Rechnung zu tragen ist. Die Frist nach Satz 3 beträgt höchstens zwei Jahre.
 
 (9) Mindestens ein Geschäftsleiter der Einrichtung, die als Verwahrstelle beauftragt werden soll, muss über die für die Verwahrstellenaufgaben erforderliche Erfahrung verfügen. Diese Einrichtung muss bereit und in der Lage sein, die für die Erfüllung der Verwahrstellenaufgaben erforderlichen organisatorischen Vorkehrungen zu schaffen. Wird eine natürliche Person als Treuhänder nach den Absätzen 3 und 4 mit der Verwahrstellenfunktion beauftragt, muss dieser über die für die Verwahrstellenaufgaben erforderliche Erfahrung verfügen sowie die für die Erfüllung der Verwahrstellenaufgaben notwendigen organisatorischen Vorkehrungen schaffen.
 
@@ -2294,9 +3078,19 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 (1) Die Verwahrstelle hat die Vermögensgegenstände des inländischen AIF oder der für Rechnung des inländischen AIF handelnden AIF-Verwaltungsgesellschaft wie folgt zu verwahren:
 
-1. für Finanzinstrumente im Sinne der Richtlinie 2011/61/EU, die in Verwahrung genommen werden können, gilt: a)die Verwahrstelle verwahrt sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können;b)zu diesem Zweck stellt die Verwahrstelle sicher, dass alle Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, nach den in Artikel 16 der Richtlinie 2006/73/EG festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten, die im Namen des inländischen AIF oder der für ihn tätigen AIF-Verwaltungsgesellschaft eröffnet wurden, registriert werden, so dass die Finanzinstrumente jederzeit nach geltendem Recht eindeutig als zum inländischen AIF gehörend identifiziert werden können; die Verwahrstelle verwahrt sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können; zu diesem Zweck stellt die Verwahrstelle sicher, dass alle Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, nach den in Artikel 16 der Richtlinie 2006/73/EG festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten, die im Namen des inländischen AIF oder der für ihn tätigen AIF-Verwaltungsgesellschaft eröffnet wurden, registriert werden, so dass die Finanzinstrumente jederzeit nach geltendem Recht eindeutig als zum inländischen AIF gehörend identifiziert werden können;
+1. für Finanzinstrumente im Sinne der Richtlinie 2011/61/EU, die in Verwahrung genommen werden können, gilt:
 
-2. für sonstige Vermögensgegenstände gilt: a)die Verwahrstelle prüft das Eigentum des inländischen AIF oder der für Rechnung des inländischen AIF tätigen AIF-Verwaltungsgesellschaft an solchen Vermögensgegenständen und führt Aufzeichnungen derjenigen Vermögensgegenstände, bei denen sie sich vergewissert hat, dass der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft an diesen Vermögensgegenständen das Eigentum hat;b)die Beurteilung, ob der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft Eigentümer oder Eigentümerin ist, beruht auf Informationen oder Unterlagen, die vom inländischen AIF oder von der AIF-Verwaltungsgesellschaft vorgelegt werden und, soweit verfügbar, auf externen Nachweisen;c)die Verwahrstelle hält ihre Aufzeichnungen auf dem neuesten Stand. die Verwahrstelle prüft das Eigentum des inländischen AIF oder der für Rechnung des inländischen AIF tätigen AIF-Verwaltungsgesellschaft an solchen Vermögensgegenständen und führt Aufzeichnungen derjenigen Vermögensgegenstände, bei denen sie sich vergewissert hat, dass der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft an diesen Vermögensgegenständen das Eigentum hat; die Beurteilung, ob der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft Eigentümer oder Eigentümerin ist, beruht auf Informationen oder Unterlagen, die vom inländischen AIF oder von der AIF-Verwaltungsgesellschaft vorgelegt werden und, soweit verfügbar, auf externen Nachweisen; die Verwahrstelle hält ihre Aufzeichnungen auf dem neuesten Stand.
+a) die Verwahrstelle verwahrt sämtliche Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, und sämtliche Finanzinstrumente, die der Verwahrstelle physisch übergeben werden können;
+
+b) zu diesem Zweck stellt die Verwahrstelle sicher, dass alle Finanzinstrumente, die im Depot auf einem Konto für Finanzinstrumente verbucht werden können, nach den in Artikel 16 der Richtlinie 2006/73/EG festgelegten Grundsätzen in den Büchern der Verwahrstelle auf gesonderten Konten, die im Namen des inländischen AIF oder der für ihn tätigen AIF-Verwaltungsgesellschaft eröffnet wurden, registriert werden, so dass die Finanzinstrumente jederzeit nach geltendem Recht eindeutig als zum inländischen AIF gehörend identifiziert werden können;
+
+2. für sonstige Vermögensgegenstände gilt:
+
+a) die Verwahrstelle prüft das Eigentum des inländischen AIF oder der für Rechnung des inländischen AIF tätigen AIF-Verwaltungsgesellschaft an solchen Vermögensgegenständen und führt Aufzeichnungen derjenigen Vermögensgegenstände, bei denen sie sich vergewissert hat, dass der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft an diesen Vermögensgegenständen das Eigentum hat;
+
+b) die Beurteilung, ob der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft Eigentümer oder Eigentümerin ist, beruht auf Informationen oder Unterlagen, die vom inländischen AIF oder von der AIF-Verwaltungsgesellschaft vorgelegt werden und, soweit verfügbar, auf externen Nachweisen;
+
+c) die Verwahrstelle hält ihre Aufzeichnungen auf dem neuesten Stand.
 
 (2) Die Bedingungen für die Ausübung der Aufgaben einer Verwahrstelle nach Absatz 1, einschließlich
 
@@ -2305,6 +3099,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 2. der Bedingungen, unter denen die Verwahrstelle ihre Verwahraufgaben über bei einem Zentralverwahrer registrierte Finanzinstrumente ausüben kann, und
 
 3. der Bedingungen, unter denen die Verwahrstelle in nominativer Form emittierte und beim Emittenten oder bei einer Registrierstelle registrierte Finanzinstrumente nach Absatz 1 Nummer 2 zu verwahren hat,
+
+bestimmen sich nach den Artikeln 85 bis 97 der Delegierten Verordnung (EU) Nr. 231/2013.
 
 > (+++ § 81: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 353 Abs. 5 +++)
 
@@ -2316,13 +3112,31 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 2. die Verwahrstelle kann darlegen, dass es einen objektiven Grund für die Unterverwahrung gibt;
 
-3. die Verwahrstelle geht mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor a)bei der Auswahl und Bestellung eines Unterverwahrers, dem sie Teile ihrer Aufgaben übertragen möchte, undb)bei der laufenden Kontrolle und regelmäßigen Überprüfung von Unterverwahrern, denen sie Teile ihrer Aufgaben übertragen hat, und von Vorkehrungen des Unterverwahrers hinsichtlich der ihm übertragenen Aufgaben; bei der Auswahl und Bestellung eines Unterverwahrers, dem sie Teile ihrer Aufgaben übertragen möchte, und bei der laufenden Kontrolle und regelmäßigen Überprüfung von Unterverwahrern, denen sie Teile ihrer Aufgaben übertragen hat, und von Vorkehrungen des Unterverwahrers hinsichtlich der ihm übertragenen Aufgaben;
+3. die Verwahrstelle geht mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit vor
 
-4. die Verwahrstelle stellt sicher, dass der Unterverwahrer jederzeit bei der Ausführung der ihm übertragenen Aufgaben die folgenden Bedingungen einhält: a)der Unterverwahrer verfügt über eine Organisationsstruktur und die Fachkenntnisse, die für die Art und die Komplexität der ihm anvertrauten Vermögensgegenstände des inländischen AIF oder der für dessen Rechnung handelnden AIF-Verwaltungsgesellschaft angemessen und geeignet sind,b)in Bezug auf die Verwahraufgaben nach § 81 Absatz 1 Nummer 1 unterliegt der Unterverwahrer einer wirksamen aufsichtlichen Regulierung, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion sowie einer regelmäßigen externen Rechnungsprüfung, durch die sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden,c)der Unterverwahrer trennt die Vermögensgegenstände der Kunden der Verwahrstelle von seinen eigenen Vermögensgegenständen und von den Vermögensgegenständen der Verwahrstelle in einer solchen Weise, dass sie zu jeder Zeit eindeutig den Kunden einer bestimmten Verwahrstelle zugeordnet werden können,d)im Hinblick auf Spezial-AIF darf der Unterverwahrer die Vermögensgegenstände nicht ohne vorherige Zustimmung des inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft und vorherige Mitteilung an die Verwahrstelle verwenden; bei Publikums-AIF ist eine Wiederverwendung nur unter den Voraussetzungen des § 70 Absatz 5 zulässig; hinsichtlich der Weiterverwendung von als Sicherheit erhaltenen Finanzinstrumenten wird auf Artikel 15 der Verordnung (EU) 2015/2365 sowohl für Spezial-AIF als auch für Publikums-AIF verwiesen unde)der Unterverwahrer hält die Pflichten und Verbote nach den §§ 81 und 85 Absatz 1, 2 und 5 ein. der Unterverwahrer verfügt über eine Organisationsstruktur und die Fachkenntnisse, die für die Art und die Komplexität der ihm anvertrauten Vermögensgegenstände des inländischen AIF oder der für dessen Rechnung handelnden AIF-Verwaltungsgesellschaft angemessen und geeignet sind, in Bezug auf die Verwahraufgaben nach § 81 Absatz 1 Nummer 1 unterliegt der Unterverwahrer einer wirksamen aufsichtlichen Regulierung, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion sowie einer regelmäßigen externen Rechnungsprüfung, durch die sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden, der Unterverwahrer trennt die Vermögensgegenstände der Kunden der Verwahrstelle von seinen eigenen Vermögensgegenständen und von den Vermögensgegenständen der Verwahrstelle in einer solchen Weise, dass sie zu jeder Zeit eindeutig den Kunden einer bestimmten Verwahrstelle zugeordnet werden können, im Hinblick auf Spezial-AIF darf der Unterverwahrer die Vermögensgegenstände nicht ohne vorherige Zustimmung des inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft und vorherige Mitteilung an die Verwahrstelle verwenden; bei Publikums-AIF ist eine Wiederverwendung nur unter den Voraussetzungen des § 70 Absatz 5 zulässig; hinsichtlich der Weiterverwendung von als Sicherheit erhaltenen Finanzinstrumenten wird auf Artikel 15 der Verordnung (EU) 2015/2365 sowohl für Spezial-AIF als auch für Publikums-AIF verwiesen und der Unterverwahrer hält die Pflichten und Verbote nach den §§ 81 und 85 Absatz 1, 2 und 5 ein.
+a) bei der Auswahl und Bestellung eines Unterverwahrers, dem sie Teile ihrer Aufgaben übertragen möchte, es sei denn, bei diesem Unterverwahrer handelt es sich um einen Zentralverwahrer, der in seiner Eigenschaft als Zentralverwahrer auf Investorenseite im Sinne des auf der Grundlage von Artikel 29 Absatz 3 und Artikel 48 Absatz 10 der Verordnung (EU) Nr. 909/2014 angenommenen delegierten Rechtsakts handelt, und
+
+b) bei der laufenden Kontrolle und regelmäßigen Überprüfung von Unterverwahrern, denen sie Teile ihrer Aufgaben übertragen hat, und von Vorkehrungen des Unterverwahrers hinsichtlich der ihm übertragenen Aufgaben;
+
+4. die Verwahrstelle stellt sicher, dass der Unterverwahrer jederzeit bei der Ausführung der ihm übertragenen Aufgaben die folgenden Bedingungen einhält:
+
+a) der Unterverwahrer verfügt über eine Organisationsstruktur und die Fachkenntnisse, die für die Art und die Komplexität der ihm anvertrauten Vermögensgegenstände des inländischen AIF oder der für dessen Rechnung handelnden AIF-Verwaltungsgesellschaft angemessen und geeignet sind,
+
+b) in Bezug auf die Verwahraufgaben nach § 81 Absatz 1 Nummer 1 unterliegt der Unterverwahrer einer wirksamen aufsichtlichen Regulierung, einschließlich Mindesteigenkapitalanforderungen, und einer Aufsicht in der betreffenden Jurisdiktion sowie einer regelmäßigen externen Rechnungsprüfung, durch die sichergestellt wird, dass sich die Finanzinstrumente in seinem Besitz befinden,
+
+c) der Unterverwahrer trennt die Vermögensgegenstände der Kunden der Verwahrstelle von seinen eigenen Vermögensgegenständen und von den Vermögensgegenständen der Verwahrstelle in einer solchen Weise, dass sie zu jeder Zeit eindeutig den Kunden einer bestimmten Verwahrstelle zugeordnet werden können,
+
+d) im Hinblick auf Spezial-AIF darf der Unterverwahrer die Vermögensgegenstände nicht ohne vorherige Zustimmung des inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft und vorherige Mitteilung an die Verwahrstelle verwenden; bei Publikums-AIF ist eine Wiederverwendung nur unter den Voraussetzungen des § 70 Absatz 5 zulässig; hinsichtlich der Weiterverwendung von als Sicherheit erhaltenen Finanzinstrumenten wird auf Artikel 15 der Verordnung (EU) 2015/2365 sowohl für Spezial-AIF als auch für Publikums-AIF verwiesen und
+
+e) der Unterverwahrer hält die Pflichten und Verbote nach den §§ 81 und 85 Absatz 1, 2 und 5 ein.
 
 (2) Wenn es nach den Rechtsvorschriften eines Drittstaates vorgeschrieben ist, dass bestimmte Finanzinstrumente von einer ortsansässigen Einrichtung verwahrt werden müssen und wenn es keine ortsansässigen Einrichtungen gibt, die die Anforderungen für eine Beauftragung nach Absatz 1 Nummer 4 Buchstabe b erfüllen, darf die Verwahrstelle ihre Verwahrstellenaufgaben an eine solche ortsansässige Einrichtung nur insoweit und so lange übertragen, als es von dem Recht des Drittstaates gefordert wird und es keine ortsansässigen Einrichtungen gibt, die die Anforderungen für eine Unterverwahrung erfüllen; der erste Halbsatz gilt vorbehaltlich der folgenden Bedingungen:
 
-1. die AIF-Verwaltungsgesellschaft hat die Anleger des jeweiligen inländischen AIF vor Tätigung ihrer Anlage ordnungsgemäß unterrichtet a)darüber, dass eine solche Unterverwahrung auf Grund rechtlicher Vorgaben im Recht des Drittstaates erforderlich ist, undb)über die Umstände, die die Übertragung rechtfertigen, und darüber, dass eine solche Unterverwahrung auf Grund rechtlicher Vorgaben im Recht des Drittstaates erforderlich ist, und über die Umstände, die die Übertragung rechtfertigen, und
+1. die AIF-Verwaltungsgesellschaft hat die Anleger des jeweiligen inländischen AIF vor Tätigung ihrer Anlage ordnungsgemäß unterrichtet
+
+a) darüber, dass eine solche Unterverwahrung auf Grund rechtlicher Vorgaben im Recht des Drittstaates erforderlich ist, und
+
+b) über die Umstände, die die Übertragung rechtfertigen, und
 
 2. der inländische AIF oder die für Rechnung des inländischen AIF tätige AIF-Verwaltungsgesellschaft muss die Verwahrstelle anweisen, die Verwahrung dieser Finanzinstrumente einer solchen ortsansässigen Einrichtung zu übertragen.
 
@@ -2330,9 +3144,11 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 (4) Mit Ausnahme der Verwahraufgaben nach § 81 darf die Verwahrstelle ihre nach diesem Unterabschnitt festgelegten Aufgaben nicht auslagern.
 
-(5) Die Erbringung von Dienstleistungen nach der Richtlinie 98/26/EG durch Wertpapierliefer- und Abrechnungssysteme, wie es für die Zwecke jener Richtlinie vorgesehen ist, oder die Erbringung ähnlicher Dienstleistungen durch Wertpapierliefer- und Abrechnungssysteme von Drittstaaten wird für Zwecke dieser Vorschrift nicht als Auslagerung von Verwahraufgaben angesehen.
+(5) Für die Zwecke dieses Paragraphen wird die Erbringung von Dienstleistungen durch einen Zentralverwahrer, der in seiner Eigenschaft als Zentralverwahrer auf Emittentenseite im Sinne des auf der Grundlage von Artikel 29 Absatz 3 und Artikel 48 Absatz 10 der Verordnung (EU) Nr. 909/2014 angenommenen delegierten Rechtsakts handelt, nicht als Auslagerung von Verwahraufgaben der Verwahrstelle betrachtet. Für die Zwecke dieses Paragraphen gilt die Erbringung von Dienstleistungen durch einen Zentralverwahrer, der in seiner Eigenschaft als Zentralverwahrer auf Investorenseite im Sinne des entsprechenden delegierten Rechtsakts handelt, als Auslagerung von Verwahraufgaben der Verwahrstelle.
 
 (6) Die Sorgfaltspflichten von Verwahrstellen nach Absatz 1 Nummer 3 sowie die Trennungspflicht nach Absatz 1 Nummer 4 Buchstabe c bestimmen sich nach den Artikeln 98 und 99 der Delegierten Verordnung (EU) Nr. 231/2013. Für Verwahrstellen, die Vermögenswerte von Publikums-AIF verwahren, gelten zudem § 73 Absatz 1 Nummer 4 Buchstabe d, Artikel 15 Absatz 1 bis 8 und die Artikel 16 und 17 der Delegierten Verordnung (EU) 2016/438 entsprechend.
+
+> (+++ § 82: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 353 Abs. 5+++) (+++ § 82 Abs. 6 Satz 2: Zur Anwendung vgl. § 359 +++)
 
 ### § 83 — Kontrollfunktion
 
@@ -2354,7 +3170,11 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 2. bei EU- oder ausländischen Immobilien die Sicherstellung der Wirksamkeit der Verfügungsbeschränkung,
 
-3. bei den sonstigen Vermögensgegenständen im Sinne des § 261 Absatz 2 Nummer 2 bis 8, a)sofern ein Register für den jeweiligen Vermögensgegenstand besteht, die Eintragung der Verfügungsbeschränkung in dieses Register oder,b)wenn kein Register besteht, die Sicherstellung der Wirksamkeit der Verfügungsbeschränkung. sofern ein Register für den jeweiligen Vermögensgegenstand besteht, die Eintragung der Verfügungsbeschränkung in dieses Register oder, wenn kein Register besteht, die Sicherstellung der Wirksamkeit der Verfügungsbeschränkung.
+3. bei den sonstigen Vermögensgegenständen im Sinne des § 261 Absatz 2 Nummer 2 bis 8,
+
+a) sofern ein Register für den jeweiligen Vermögensgegenstand besteht, die Eintragung der Verfügungsbeschränkung in dieses Register oder,
+
+b) wenn kein Register besteht, die Sicherstellung der Wirksamkeit der Verfügungsbeschränkung.
 
 (5) Die Verwahrstelle hat die Weisungen der AIF-Verwaltungsgesellschaft auszuführen, sofern diese nicht gegen gesetzliche Vorschriften oder die Anlagebedingungen verstoßen.
 
@@ -2363,6 +3183,8 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 1. einer Stelle nach Artikel 18 Absatz 1 Buchstabe a, b und c der Richtlinie 2006/73/EG oder
 
 2. einer Stelle der gleichen Art in dem entsprechenden Markt, in dem Geldkonten verlangt werden, solange eine solche Stelle einer wirksamen Regulierung der Aufsichtsanforderungen und einer Aufsicht unterliegt, die jeweils den Rechtsvorschriften der Europäischen Union entsprechen, wirksam durchgesetzt werden und insbesondere mit den Grundsätzen nach Artikel 16 der Richtlinie 2006/73/EG übereinstimmen.
+
+Sofern Geldkonten im Namen der Verwahrstelle, die für Rechnung des inländischen AIF handelt, eröffnet werden, sind keine Geldmittel der in Satz 2 genannten Stelle und keine Geldmittel der Verwahrstelle selbst auf solchen Konten zu verbuchen.
 
 (7) Die Bedingungen für die Ausübung der Aufgaben einer Verwahrstelle nach den Absätzen 1, 5 und 6 bestimmen sich nach den Artikeln 85 bis 97 der Delegierten Verordnung (EU) Nr. 231/2013.
 
@@ -2376,7 +3198,7 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 2. die Anlage von Mitteln des Publikums-AIF in Bankguthaben bei anderen Kreditinstituten sowie Verfügungen über solche Bankguthaben,
 
-3. die Verfügung über zum Immobilien-Sondervermögen gehörende Immobilien und zum geschlossenen Publikums-AIF gehörende Vermögensgegenstände im Sinne des § 261 Absatz 1 Nummer 1,
+3. die Verfügung über zum offenen Immobilien-Investmentvermögen gehörende Immobilien und zum geschlossenen Publikums-AIF gehörende Vermögensgegenstände im Sinne des § 261 Absatz 1 Nummer 1,
 
 4. die Belastung von in Nummer 3 genannten Vermögensgegenständen sowie die Abtretung von Forderungen aus Rechtsverhältnissen, die sich auf diese Vermögensgegenstände beziehen und
 
@@ -2402,15 +3224,19 @@ Die Bundesanstalt kann die folgenden Angelegenheiten der Europäischen Wertpapie
 
 (5) Geschäftsleiter, Prokuristen und die zum gesamten Geschäftsbetrieb ermächtigten Handlungsbevollmächtigten der Verwahrstelle dürfen nicht gleichzeitig Angestellte der AIF-Kapitalverwaltungsgesellschaft sein. Geschäftsleiter, Prokuristen und die zum gesamten Geschäftsbetrieb ermächtigten Handlungsbevollmächtigten der AIF-Kapitalverwaltungsgesellschaft dürfen nicht gleichzeitig Angestellte der Verwahrstelle sein. Wird eine natürliche Person als Treuhänder nach § 80 Absatz 3 und 4 mit der Verwahrstellenfunktion beauftragt, darf dieser nicht gleichzeitig Mitglied des Vorstands oder des Aufsichtsrats, Gesellschafter oder Angestellter der AIF-Kapitalverwaltungsgesellschaft oder eines mit ihr verbundenen Unternehmens sein. Für die Anforderungen an die Verwahrstelle, die Vermögenswerte von Publikums-AIF verwahrt, zur Erfüllung ihrer Pflicht, im Sinne des Absatzes 1 bei der Wahrnehmung ihrer Aufgaben unabhängig von der AIF-Kapitalverwaltungsgesellschaft zu handeln, gelten Artikel 21 Buchstabe a bis c und e, Artikel 22 Absatz 5, die Artikel 23 und 24 der Delegierten Verordnung (EU) 2016/438 entsprechend.
 
-### § 86 — Informationspflichten gegenüber der Bundesanstalt
+> (+++ § 85: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 353 Abs. 5 +++) (+++ § 85 Abs. 5 Satz 4: Zur Anwendung vgl. § 359 +++)
 
-Die Verwahrstelle stellt der Bundesanstalt auf Anfrage alle Informationen zur Verfügung, die sie im Rahmen der Erfüllung ihrer Aufgaben erhalten hat und die die zuständigen Behörden des AIF oder der AIF-Verwaltungsgesellschaft benötigen können. Ist die Bundesanstalt nicht die zuständige Behörde des AIF oder der AIF-Verwaltungsgesellschaft, stellt sie den zuständigen Behörden des AIF und der AIF-Verwaltungsgesellschaft die erhaltenen Informationen unverzüglich zur Verfügung.
+### § 86 — Informationspflichten gegenüber Aufsichtsbehörden
+
+(1) Die Verwahrstelle hat der Bundesanstalt, den zuständigen Behörden des AIF und den zuständigen Behörden der AIF-Verwaltungsgesellschaft auf Anfrage alle Informationen zur Verfügung zu stellen, die sie im Rahmen der Erfüllung ihrer Aufgaben erhalten hat.
+
+(2) Ist die Bundesanstalt nicht die zuständige Behörde des AIF oder der AIF-Verwaltungsgesellschaft, stellt die Bundesanstalt den zuständigen Behörden des AIF und der AIF-Verwaltungsgesellschaft unverzüglich alle Informationen zur Verfügung, die für die Ausübung der Aufsichtsbefugnisse dieser Behörden von Belang sind. Ist die Bundesanstalt nicht die zuständige Behörde der Verwahrstelle, stellt die Bundesanstalt den zuständigen Behörden der Verwahrstelle unverzüglich alle Informationen zur Verfügung, die für die Ausübung der Aufsichtsbefugnisse dieser Behörden von Belang sind.
 
 > (+++ § 86: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 353 Abs. 5+++)
 
 ### § 87 — Anwendbare Vorschriften für Publikums-AIF und bestimmte Spezial-AIF
 
-(1) Für Verwahrstellen, die mit der Verwahrung von Publikums-AIF beauftragt sind, gelten zusätzlich zu den Vorschriften dieses Unterabschnitts die Regelungen des § 68 Absatz 7 bis 8 sowie des § 69 Absatz 1, 2 und 4 entsprechend. Die Bundesanstalt kann auf Antrag von der Prüfung nach § 68 Absatz 7 und 7a eines Treuhänders gemäß § 80 Absatz 3 ganz oder teilweise absehen, soweit dies aus besonderen Gründen angezeigt ist, insbesondere wegen der Art und des Umfangs der betriebenen Geschäfte, und wenn in der letzten Prüfung des Treuhänders keine wesentlichen Feststellungen getroffen wurden.
+(1) Für Verwahrstellen, die mit der Verwahrung von Publikums-AIF beauftragt sind, gelten zusätzlich zu den Vorschriften dieses Unterabschnitts die Regelungen des § 68 Absatz 7 bis 8 sowie des § 69 Absatz 1, 2 und 4 entsprechend. Die Bundesanstalt kann auf Antrag von der Prüfung nach § 68 Absatz 7 und 7a eines Treuhänders gemäß § 80 Absatz 3 ganz oder teilweise absehen, soweit dies aus besonderen Gründen angezeigt ist, insbesondere wegen der Art und des Umfangs der betriebenen Geschäfte, und wenn in der letzten Prüfung des Treuhänders keine wesentlichen Feststellungen getroffen wurden. Die Auswahl und der Wechsel zu einer Verwahrstelle, die die Bundesanstalt als Verwahrstelle eines entsprechenden Publikums-AIF bereits genehmigt hat, sind der Bundesanstalt lediglich mitzuteilen und bedürfen keiner weiteren Genehmigung.
 
 (2) Für Verwahrstellen, die mit der Verwahrung von Spezial-AIF beauftragt sind und für deren Anteile oder Aktien das Kryptowertpapierregister führen, gelten hinsichtlich der Kryptowertpapierregisterführung zusätzlich zu den Vorschriften dieses Unterabschnitts die Regelungen des § 68 Absatz 7 bis 8 entsprechend. Die Bundesanstalt kann auf Antrag von der Prüfung absehen, soweit dies aus besonderen Gründen, insbesondere wegen der Art der verwahrten Vermögensgegenstände und des Umfangs der betriebenen Geschäfte, angezeigt ist.
 
@@ -2428,7 +3254,11 @@ Die Verwahrstelle stellt der Bundesanstalt auf Anfrage alle Informationen zur Ve
 
 1. alle Bedingungen für die Auslagerung ihrer Verwahraufgaben nach § 82 erfüllt sind,
 
-2. es einen in Textform geschlossenen Vertrag zwischen der Verwahrstelle und dem Unterverwahrer gibt, a)in dem die Haftung der Verwahrstelle ausdrücklich auf diesen Unterverwahrer übertragen wird undb)der es dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF handelnden AIF-Verwaltungsgesellschaft ermöglicht, seinen oder ihren Anspruch wegen des Abhandenkommens von Finanzinstrumenten gegenüber dem Unterverwahrer geltend zu machen oder der es der Verwahrstelle ermöglicht, solch einen Anspruch für sie geltend zu machen und in dem die Haftung der Verwahrstelle ausdrücklich auf diesen Unterverwahrer übertragen wird und der es dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF handelnden AIF-Verwaltungsgesellschaft ermöglicht, seinen oder ihren Anspruch wegen des Abhandenkommens von Finanzinstrumenten gegenüber dem Unterverwahrer geltend zu machen oder der es der Verwahrstelle ermöglicht, solch einen Anspruch für sie geltend zu machen und
+2. es einen in Textform geschlossenen Vertrag zwischen der Verwahrstelle und dem Unterverwahrer gibt,
+
+a) in dem die Haftung der Verwahrstelle ausdrücklich auf diesen Unterverwahrer übertragen wird und
+
+b) der es dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF handelnden AIF-Verwaltungsgesellschaft ermöglicht, seinen oder ihren Anspruch wegen des Abhandenkommens von Finanzinstrumenten gegenüber dem Unterverwahrer geltend zu machen oder der es der Verwahrstelle ermöglicht, solch einen Anspruch für sie geltend zu machen und
 
 3. es einen schriftlichen Vertrag zwischen der Verwahrstelle und dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF handelnden AIF-Verwaltungsgesellschaft gibt, in dem eine Haftungsbefreiung der Verwahrstelle ausdrücklich gestattet ist und ein objektiver Grund für die vertragliche Vereinbarung einer solchen Haftungsbefreiung angegeben wird.
 
@@ -2442,7 +3272,11 @@ Die Verwahrstelle stellt der Bundesanstalt auf Anfrage alle Informationen zur Ve
 
 4. es gibt einen in Textform geschlossenen Vertrag zwischen der Verwahrstelle und dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft, in dem solch eine Haftungsbefreiung ausdrücklich gestattet ist und
 
-5. es gibt einen schriftlichen Vertrag zwischen der Verwahrstelle und dem Unterverwahrer, a)in dem die Haftung der Verwahrstelle ausdrücklich auf den Unterverwahrer übertragen wird undb)der es dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft ermöglicht, seinen oder ihren Anspruch wegen des Abhandenkommens von Finanzinstrumenten gegenüber dem Unterverwahrer geltend zu machen oder der es der Verwahrstelle ermöglicht, solch einen Anspruch für sie geltend zu machen. in dem die Haftung der Verwahrstelle ausdrücklich auf den Unterverwahrer übertragen wird und der es dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft ermöglicht, seinen oder ihren Anspruch wegen des Abhandenkommens von Finanzinstrumenten gegenüber dem Unterverwahrer geltend zu machen oder der es der Verwahrstelle ermöglicht, solch einen Anspruch für sie geltend zu machen.
+5. es gibt einen schriftlichen Vertrag zwischen der Verwahrstelle und dem Unterverwahrer,
+
+a) in dem die Haftung der Verwahrstelle ausdrücklich auf den Unterverwahrer übertragen wird und
+
+b) der es dem inländischen Spezial-AIF oder der für Rechnung des inländischen Spezial-AIF tätigen AIF-Verwaltungsgesellschaft ermöglicht, seinen oder ihren Anspruch wegen des Abhandenkommens von Finanzinstrumenten gegenüber dem Unterverwahrer geltend zu machen oder der es der Verwahrstelle ermöglicht, solch einen Anspruch für sie geltend zu machen.
 
 (6) Die Artikel 100 bis 102 der Delegierten Verordnung (EU) Nr. 231/2013 bestimmen näher
 
@@ -2464,6 +3298,8 @@ Die Verwahrstelle stellt der Bundesanstalt auf Anfrage alle Informationen zur Ve
 
 3. im Wege einer Klage nach § 771 der Zivilprozessordnung Widerspruch zu erheben, wenn in einen inländischen AIF wegen eines Anspruchs vollstreckt wird, für den der inländische AIF nicht haftet; die Anleger können nicht selbst Widerspruch gegen die Zwangsvollstreckung erheben.
 
+Satz 1 Nummer 1 schließt die Geltendmachung von Ansprüchen gegen die AIF-Kapitalverwaltungsgesellschaft durch die Anleger nicht aus.
+
 (2) Die AIF-Kapitalverwaltungsgesellschaft ist berechtigt und verpflichtet, im eigenen Namen Ansprüche der Anleger gegen die Verwahrstelle geltend zu machen. Satz 1 schließt die Geltendmachung von Ansprüchen gegen die Verwahrstelle durch die Anleger nicht aus.
 
 (3) Die AIF-Kapitalverwaltungsgesellschaft hat für die Fälle einer fehlerhaften Berechnung von Anteilswerten oder einer Verletzung von Anlagegrenzen oder Erwerbsvorgaben bei einem inländischen AIF geeignete Entschädigungsverfahren für die betroffenen Anleger vorzusehen. Die Verfahren müssen insbesondere die Erstellung eines Entschädigungsplans umfassen sowie die Prüfung des Entschädigungsplans und der Entschädigungsmaßnahmen durch einen Wirtschaftsprüfer vorsehen. Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zu den Entschädigungsverfahren und deren Durchführung zu erlassen, insbesondere zu
@@ -2479,6 +3315,8 @@ Die Verwahrstelle stellt der Bundesanstalt auf Anfrage alle Informationen zur Ve
 5. Inhalt und Aufbau des zu erstellenden Entschädigungsplans und zu den Einzelheiten der Entschädigungsmaßnahmen sowie
 
 6. Inhalt und Umfang der Prüfung des Entschädigungsplans und der Entschädigungsmaßnahmen durch einen Wirtschaftsprüfer.
+
+Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 > (+++ § 89: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 353 Abs. 5 +++)
 
@@ -2502,7 +3340,7 @@ Verwaltet eine AIF-Kapitalverwaltungsgesellschaft einen ausländischen AIF und b
 
 (2) Abweichend von Absatz 1 dürfen offene inländische Investmentvermögen, die nicht inländische OGAW sind und deren Anteile nach dem Gesellschaftsvertrag ausschließlich von professionellen und semiprofessionellen Anlegern erworben werden dürfen, zusätzlich als offene Investmentkommanditgesellschaft gemäß den Vorschriften des Unterabschnitts 4 aufgelegt werden.
 
-(3) Abweichend von Absatz 1 dürfen offene inländische Investmentvermögen, die nach den Anlagebedingungen das bei ihnen eingelegte Geld in Immobilien oder Beteiligungen an Infrastruktur-Projektgesellschaften anlegen, nur als Sondervermögen oder offene Investmentkommanditgesellschaften aufgelegt werden, sofern die offenen Investmentkommanditgesellschaften als Spezial-AIF aufgelegt werden.
+(3) (weggefallen)
 
 > (+++ § 91: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -2530,6 +3368,14 @@ Verwaltet eine AIF-Kapitalverwaltungsgesellschaft einen ausländischen AIF und b
 
 (3) Die Kapitalverwaltungsgesellschaft kann sich wegen ihrer Ansprüche auf Vergütung und auf Ersatz von Aufwendungen aus den für gemeinschaftliche Rechnung der Anleger getätigten Geschäften nur aus dem Sondervermögen befriedigen; die Anleger haften ihr nicht persönlich.
 
+(3a) Die Kapitalverwaltungsgesellschaft kann die Erfüllung von Verbindlichkeiten aus für gemeinschaftliche Rechnung der Anleger eines Sondervermögens getätigten Rechtsgeschäften solange und in dem Umfang verweigern, wie sie sich nicht gemäß Absatz 3 aus dem Sondervermögen tatsächlich befriedigen kann. Die Einrede nach Satz 1 hat insbesondere
+
+1. keine Auswirkungen auf den Eintritt des Verzugs,
+
+2. keine Stundungswirkung und
+
+3. keine Auswirkungen auf die Verwertbarkeit von Sicherheiten, die für Verbindlichkeiten aus für gemeinschaftliche Rechnung der Anleger getätigten Geschäften bestehen.
+
 (4) Gegenstände, die zu einem Sondervermögen gehören, dürfen nicht verpfändet oder sonst belastet, zur Sicherung übereignet oder zur Sicherung abgetreten werden; eine unter Verstoß gegen diese Vorschrift vorgenommene Verfügung ist gegenüber den Anlegern unwirksam. Satz 1 ist nicht anzuwenden, wenn für Rechnung eines Sondervermögens nach den §§ 199, 221 Absatz 6, §§ 254, 274, 283 Absatz 1 Satz 1 Nummer 1, § 284 Absatz 4 Kredite aufgenommen, einem Dritten Optionsrechte eingeräumt oder Wertpapier-Pensionsgeschäfte nach § 203 oder Finanzterminkontrakte, Devisenterminkontrakte, Swaps oder ähnliche Geschäfte nach Maßgabe des § 197 abgeschlossen werden oder wenn für Rechnung eines Sondervermögens nach § 283 Absatz 1 Satz 1 Nummer 2 Leerverkäufe getätigt oder einem Sondervermögen im Sinne des § 283 Absatz 1 Wertpapier-Darlehen gewährt werden; hinsichtlich der Weiterverwendung von als Sicherheit erhaltenen Finanzinstrumenten wird auf Artikel 15 der Verordnung (EU) 2015/2365 verwiesen.
 
 (5) Forderungen gegen die Kapitalverwaltungsgesellschaft und Forderungen, die zu einem Sondervermögen gehören, können nicht gegeneinander aufgerechnet werden. Dies gilt nicht für Rahmenverträge über Geschäfte nach § 197 Absatz 1 Satz 1, nach den §§ 200 und 203 oder mit Primebrokern, für die vereinbart ist, dass die auf Grund dieser Geschäfte oder des Rahmenvertrages für Rechnung des Sondervermögens begründeten Ansprüche und Forderungen selbsttätig oder durch Erklärung einer Partei aufgerechnet oder im Fall der Beendigung des Rahmenvertrages wegen Nichterfüllung oder Insolvenz durch eine einheitliche Ausgleichsforderung ersetzt werden.
@@ -2537,6 +3383,8 @@ Verwaltet eine AIF-Kapitalverwaltungsgesellschaft einen ausländischen AIF und b
 (6) Werden nicht voll eingezahlte Aktien in ein Sondervermögen aufgenommen, so haftet die Kapitalverwaltungsgesellschaft für die Leistung der ausstehenden Einlagen nur mit dem eigenen Vermögen.
 
 (7) Sind Anteile in den Verkehr gelangt, ohne dass der Anteilswert dem Sondervermögen zugeflossen ist, so hat die Kapitalverwaltungsgesellschaft aus ihrem eigenen Vermögen den fehlenden Betrag in das Sondervermögen einzulegen.
+
+> (+++ § 93: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5 u. § 66 Abs. 5 +++) (+++ § 93 Abs. 8: Zur Anwendung vgl. § 108 Abs. 4 u. § 149 Abs. 2 +++)
 
 ### § 94 — Stimmrechtsausübung
 
@@ -2550,13 +3398,15 @@ Die Kapitalverwaltungsgesellschaft bedarf zur Ausübung des Stimmrechts aus den 
 
 (2) Lauten verbriefte Anteilscheine auf den Inhaber, sind sie in einer Sammelurkunde zu verbriefen und ist der Anspruch auf Einzelverbriefung auszuschließen. Lauten verbriefte Anteilscheine auf den Namen, so gelten für sie die §§ 67 und 68 des Aktiengesetzes entsprechend. Die Anteilscheine können über einen oder mehrere Anteile desselben Sondervermögens ausgestellt werden. Die Anteilscheine sind von der Kapitalverwaltungsgesellschaft und von der Verwahrstelle zu unterzeichnen. Die Unterzeichnung kann durch mechanische Vervielfältigung erfolgen.
 
-(3) Auf elektronische Anteilscheine im Sinne von Absatz 1 sind § 2 Absatz 1 Satz 2, Absatz 2 und 3, die §§ 3 und 4 Absatz 1 Nummer 1, Absatz 2, 4 bis 6, 8 bis 10, die §§ 6 bis 8 Absatz 1, Abschnitt 4, § 31 Absatz 2 Nummer 1 bis 12, Absatz 3 und 4 und § 33 sowie die §§ 9 bis 15 mit Ausnahme von § 13 Absatz 1 Nummer 2 und 3 des Gesetzes über elektronische Wertpapiere mit der Maßgabe entsprechend anzuwenden, dass
+(3) Auf elektronische Anteilscheine im Sinne von Absatz 1 sind § 2 Absatz 1 Satz 2, Absatz 2 und 3, die §§ 3 und 4 Absatz 1 Nummer 1, Absatz 2, 4 bis 6, 8 bis 10, die §§ 6 bis 8, Abschnitt 4, § 31 Absatz 2 Nummer 1 bis 12, Absatz 3 und 4 und § 33 sowie die §§ 9 bis 15 mit Ausnahme von § 13 Absatz 1 Nummer 2 und 3 des Gesetzes über elektronische Wertpapiere mit der Maßgabe entsprechend anzuwenden, dass
 
 1. an die Stelle des elektronischen Wertpapiers der elektronische Anteilschein tritt,
 
 2. an die Stelle der Emissionsbedingungen die Anlagebedingungen treten,
 
 3. an die Stelle des Berechtigten der Anleger tritt.
+
+Satz 1 gilt nicht, soweit sich aus den Vorschriften dieses Gesetzes etwas anderes ergibt.
 
 (4) Stehen die zum Sondervermögen gehörenden Gegenstände den Anlegern gemeinschaftlich zu, so geht mit der Übertragung der durch den Anteilschein vermittelten Ansprüche auch der Anteil des Veräußerers an den zum Sondervermögen gehörenden Gegenständen auf den Erwerber über. Entsprechendes gilt für sonstige rechtsgeschäftliche Verfügungen sowie für Verfügungen, die im Wege der Zwangsvollstreckung oder Arrestvollziehung erfolgen. Über den Anteil an den zum Sondervermögen gehörenden Gegenständen kann in keiner anderen Weise verfügt werden.
 
@@ -2573,6 +3423,8 @@ Die Kapitalverwaltungsgesellschaft bedarf zur Ausübung des Stimmrechts aus den 
 (3) Die jeweiligen Teilsondervermögen einer Umbrella-Konstruktion sind von den übrigen Teilsondervermögen der Umbrella-Konstruktion vermögensrechtlich und haftungsrechtlich getrennt. Im Verhältnis der Anleger untereinander wird jedes Teilsondervermögen als eigenständiges Zweckvermögen behandelt. Die Rechte von Anlegern und Gläubigern im Hinblick auf ein Teilsondervermögen, insbesondere dessen Auflegung, Verwaltung, Übertragung und Auflösung, beschränken sich auf die Vermögensgegenstände dieses Teilsondervermögens. Für die auf das einzelne Teilsondervermögen entfallenden Verbindlichkeiten haftet nur das betreffende Teilsondervermögen. Absatz 1 Satz 4 gilt entsprechend.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zur buchhalterischen Darstellung, Rechnungslegung und Ermittlung des Wertes jeder Anteilklasse oder jedes Teilsondervermögens zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 96: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5, § 66 Abs. 5 u. § 108 Abs. 4 +++) (+++ § 96 Abs. 1: Zur Anwendung vgl. § 149 Abs. 2 +++)
 
 ### § 97 — Sammelverwahrung, Verlust von Anteilscheinen
 
@@ -2592,23 +3444,33 @@ Die Kapitalverwaltungsgesellschaft bedarf zur Ausübung des Stimmrechts aus den 
 
 > (+++ § 97: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
-### § 98 — Rücknahme von Anteilen, Aussetzung
+### § 98 — Ausgabe und Rückgabe von Anteilen; Liquiditätsmanagementinstrumente; Verordnungsermächtigung
 
 (1) Jeder Anleger kann mindestens zweimal im Monat verlangen, dass ihm gegen Rückgabe des Anteils sein Anteil an dem Sondervermögen aus diesem ausgezahlt wird; die Einzelheiten sind in den Anlagebedingungen festzulegen. Für ein Spezialsondervermögen kann abweichend von Satz 1 vereinbart werden, dass die Rücknahme von Anteilen nur zu bestimmten Rücknahmeterminen erfolgt.
 
-(1a) In den Anlagebedingungen kann vorgesehen werden, dass die Rückgabe von Anteilen durch eine unwiderrufliche Rückgabeerklärung gegenüber der Kapitalverwaltungsgesellschaft unter Einhaltung einer in den Anlagebedingungen festgelegten Rückgabefrist erfolgen muss, die höchstens einen Monat betragen darf. Die Rückgabefrist von höchstens einem Monat nach Satz 1 gilt nicht für Spezial-AIF. Die Regelungen in § 223 Absatz 1 und 2, § 227 Absatz 1 und 2, § 255 Absatz 2 bis 4 sowie § 283 Absatz 3 bleiben unberührt. Die Anteile, auf die sich die Rückgabeerklärung bezieht, sind bis zur tatsächlichen Rückgabe von der depotführenden Stelle zu sperren. Bei nicht im Inland in einem Depot verwahrten Anteilen wird die Rückgabeerklärung erst wirksam und beginnt die Frist erst zu laufen, wenn die Verwahrstelle die zurückgegebenen Anteile in ein Sperrdepot übertragen hat. Die Anlagebedingungen können abweichend von den Sätzen 4 und 5 eine andere Form für den Nachweis vorsehen, dass die Rückgabe in Einklang mit Satz 1 erfolgt.
+(1a) In den Anlagebedingungen kann vorgesehen werden, dass die Rückgabe von Anteilen durch eine unwiderrufliche Rückgabeerklärung gegenüber der Kapitalverwaltungsgesellschaft unter Einhaltung einer Rückgabefrist erfolgen muss, die nach Einschätzung der Kapitalverwaltungsgesellschaft dem Sondervermögen angemessen ist. Die Regelungen in § 223 Absatz 1 und 2, § 227 Absatz 1 und 2, § 255 Absatz 2 bis 4 sowie § 283 Absatz 3 bleiben unberührt. Die Anteile, auf die sich die Rückgabeerklärung bezieht, sind bis zur tatsächlichen Rückgabe von der depotführenden Stelle zu sperren. Bei nicht im Inland in einem Depot verwahrten Anteilen wird die Rückgabeerklärung erst wirksam und beginnt die Frist erst zu laufen, wenn die Verwahrstelle die zurückgegebenen Anteile in ein Sperrdepot übertragen hat. Die Anlagebedingungen können abweichend von den Sätzen 3 und 4 eine andere Form für den Nachweis vorsehen, dass die Rückgabe in Einklang mit Satz 1 erfolgt.
 
-(1b) In den Anlagebedingungen kann vorgesehen werden, dass die Kapitalverwaltungsgesellschaft die Rücknahme der Anteile abweichend von Absatz 1 beschränken kann, wenn die Rückgabeverlangen der Anleger einen zuvor festgelegten Schwellenwert erreichen, ab dem die Rückgabeverlangen aufgrund der Liquiditätssituation der Vermögensgegenstände des Sondervermögens nicht mehr im Interesse der Gesamtheit der Anleger ausgeführt werden können. Die Beschränkung der Rücknahme der Anteile darf höchstens 15 Arbeitstage dauern. Die Kapitalverwaltungsgesellschaft hat die Bundesanstalt unverzüglich über die Beschränkung der Rücknahme der Anteile sowie deren Aufhebung zu informieren. Die Kapitalverwaltungsgesellschaft hat die Beschränkung der Rücknahme der Anteile sowie deren Aufhebung zudem unverzüglich auf ihrer Internetseite zu veröffentlichen. Satz 4 findet auf Spezial-AIF keine Anwendung. § 223 Absatz 1 und 2, § 227 Absatz 1 und 2, § 255 Absatz 2 bis 4 sowie § 283 Absatz 3 bleiben unberührt.
+(1b) (weggefallen)
 
-(2) In den Anlagebedingungen kann vorgesehen werden, dass die Kapitalverwaltungsgesellschaft die Rücknahme der Anteile aussetzen darf, wenn außergewöhnliche Umstände vorliegen, die eine Aussetzung unter Berücksichtigung der Interessen der Anleger erforderlich erscheinen lassen. Solange die Rücknahme ausgesetzt ist, dürfen keine Anteile ausgegeben werden. Die Kapitalverwaltungsgesellschaft hat der Bundesanstalt und den zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen sie Anteile des Sondervermögens vertreibt, die Entscheidung zur Aussetzung der Rücknahme unverzüglich anzuzeigen. Die Kapitalverwaltungsgesellschaft hat die Aussetzung und die Wiederaufnahme der Rücknahme der Anteile im Bundesanzeiger und darüber hinaus in einer hinreichend verbreiteten Wirtschafts- oder Tageszeitung oder in den in dem Verkaufsprospekt bezeichneten elektronischen Informationsmedien bekannt zu machen. Die Anleger sind über die Aussetzung und Wiederaufnahme der Rücknahme der Anteile unverzüglich nach der Bekanntmachung im Bundesanzeiger mittels eines dauerhaften Datenträgers zu unterrichten. Satz 4 findet auf Spezial-AIF keine Anwendung.
+(2) Die Kapitalverwaltungsgesellschaft darf die Ausgabe, Zeichnungen, Rückkäufe und Rücknahme der Anteile aussetzen, wenn außergewöhnliche Umstände vorliegen, die eine Aussetzung unter Berücksichtigung der Interessen der Anleger erforderlich erscheinen lassen. Solange die Rücknahme ausgesetzt ist, dürfen keine Anteile ausgegeben werden. Die Kapitalverwaltungsgesellschaft hat die Aussetzung und die Wiederaufnahme der Rücknahme der Anteile im Bundesanzeiger und darüber hinaus in einer hinreichend verbreiteten Wirtschafts- oder Tageszeitung oder in den in dem Verkaufsprospekt bezeichneten elektronischen Informationsmedien bekannt zu machen. Die Anleger sind über die Aussetzung und Wiederaufnahme der Rückkäufe und Rücknahme der Anteile unverzüglich nach der Bekanntmachung im Bundesanzeiger mittels eines dauerhaften Datenträgers zu unterrichten. Die Sätze 3 und 4 finden auf Spezial-AIF keine Anwendung.
 
-(3) Die Bundesanstalt kann anordnen, dass die Kapitalverwaltungsgesellschaft die Rücknahme der Anteile auszusetzen hat, wenn dies im Interesse der Anleger oder der Öffentlichkeit erforderlich ist; die Bundesanstalt soll die Aussetzung der Rücknahme anordnen, wenn die AIF-Kapitalverwaltungsgesellschaft bei einem Immobilien-Sondervermögen oder Infrastruktur-Sondervermögen im Fall des Absatzes 2 Satz 1 die Aussetzung nicht vornimmt oder im Fall des § 257 der Verpflichtung zur Aussetzung nicht nachkommt. Absatz 2 Satz 2 und 4 bis 6 ist entsprechend anzuwenden.
+(3) Die Bundesanstalt kann nach Anhörung der Kapitalverwaltungsgesellschaft anordnen, dass die Kapitalverwaltungsgesellschaft die Ausgabe, Zeichnungen, Rückkäufe und Rücknahme der Anteile aussetzt oder wieder aufnimmt, wenn Risiken für den Anlegerschutz oder die Finanzstabilität bestehen, die bei vernünftiger und ausgewogener Betrachtung eine Aussetzung oder Wiederaufnahme der Ausgabe, Zeichnungen, Rückkäufe und Rücknahme erforderlich machen. Die Bundesanstalt soll nach Anhörung der Kapitalverwaltungsgesellschaft die Aussetzung der Rücknahme anordnen, wenn die AIF-Kapitalverwaltungsgesellschaft bei einem Immobilien-Investmentvermögen oder bei einem Infrastruktur-Investmentvermögen im Fall des Absatzes 2 Satz 1 die Aussetzung nicht vornimmt oder im Fall des § 257 der Verpflichtung zur Aussetzung nicht nachkommt. Absatz 2 Satz 2 und 4 bis 6 ist entsprechend anzuwenden.
+
+(4) In den Anlagebedingungen kann vorgesehen werden, dass die Sachauskehr nach Anhang IIA Nummer 8 der Richtlinie 2009/65/EG oder Anhang V Nummer 8 der Richtlinie 2011/61/EU als Liquiditätsmanagementinstrument nach § 30a Absatz 1 Satz 1 angewendet werden darf, um Rückgabeverlangen professioneller Anleger zu erfüllen. Die Sachauskehr nach Satz 1 muss einem proportionalen Anteil an den gehaltenen Vermögenswerten entsprechen, außer wenn
+
+1. das Sondervermögen ausschließlich an professionelle Anleger vertrieben wird oder
+
+2. das Ziel der Anlagepolitik des Sondervermögens darin besteht, die Zusammensetzung eines bestimmten Indexes nachzubilden, und wenn dieses Sondervermögen ein börsengehandelter Fonds im Sinne von Artikel 4 Absatz 1 Nummer 46 der Richtlinie 2014/65/EU ist.
+
+(5) Eine Kapitalverwaltungsgesellschaft darf im Interesse der Anleger eines Sondervermögens illiquide Anlagen abspalten. Die Abspaltung darf nur in außergewöhnlichen Fällen eingesetzt werden, wenn Umstände vorliegen, die dies erforderlich machen, und wenn es unter Berücksichtigung der Interessen der Anleger des Sondervermögens gerechtfertigt ist.
+
+(6) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, für Kapitalverwaltungsgesellschaften in Bezug auf die Durchführung der Abspaltung illiquider Anlagen zusätzliche Bestimmungen zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 > (+++ § 98: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
 ### § 99 — Kündigung und Verlust des Verwaltungsrechts
 
-(1) Die Kapitalverwaltungsgesellschaft ist berechtigt, die Verwaltung eines Sondervermögens unter Einhaltung einer Kündigungsfrist von sechs Monaten durch Bekanntmachung im Bundesanzeiger und darüber hinaus im Jahresbericht oder Halbjahresbericht zu kündigen. Die Anlagebedingungen können eine längere Kündigungsfrist vorsehen. Die Anleger sind über eine nach Satz 1 bekannt gemachte Kündigung mittels eines dauerhaften Datenträgers unverzüglich zu unterrichten. Abweichend von Satz 1 kann für ein Spezialsondervermögen in den Anlagebedingungen auch eine kürzere Kündigungsfrist vereinbart werden; bei Spezialsondervermögen ist eine Bekanntmachung der Kündigung im Bundesanzeiger und im Jahresbericht nicht erforderlich.
+(1) Die Kapitalverwaltungsgesellschaft ist berechtigt, die Verwaltung eines Sondervermögens durch Bekanntmachung im Bundesanzeiger und darüber hinaus im Jahresbericht oder Halbjahresbericht zu kündigen. Die Anleger sind über eine nach Satz 1 bekannt gemachte Kündigung mittels eines dauerhaften Datenträgers unverzüglich zu unterrichten; bei Spezialsondervermögen ist eine Bekanntmachung der Kündigung im Bundesanzeiger und im Jahresbericht nicht erforderlich. Ab Bekanntmachung ihrer Kündigung nach Satz 1 oder im Fall von Spezialsondervermögen ab Unterrichtung ihrer Anleger nach Satz 2 ist die Kapitalverwaltungsgesellschaft verpflichtet, das Sondervermögen abzuwickeln und an die Anleger zu verteilen. Anlagegrenzen müssen im Rahmen der Abwicklung nicht mehr eingehalten werden. Die Verpflichtung zur Verwaltung des Sondervermögens endet erst, wenn die Kapitalverwaltungsgesellschaft das Sondervermögen abgewickelt hat.
 
 (2) Die Kapitalverwaltungsgesellschaft kann ihre Auflösung nicht für einen früheren als den Zeitpunkt beschließen, in dem ihr Recht zur Verwaltung aller Sondervermögen erlischt.
 
@@ -2618,6 +3480,8 @@ Die Kapitalverwaltungsgesellschaft bedarf zur Ausübung des Stimmrechts aus den 
 
 (5) Kein Anleger kann die Aufhebung der in Ansehung des Sondervermögens bestehenden Gemeinschaft der Anleger verlangen; ein solches Recht steht auch nicht einem Gläubiger, Pfandgläubiger, Pfändungsgläubiger oder dem Insolvenzverwalter über das Vermögen eines Anlegers zu.
 
+> (+++ § 99: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5, § 66 Abs. 5 u. § 112 Abs. 1 Satz 4+++) (+++ § 99 Abs. 1 bis 4: Zur Anwendung vgl. § 154 Abs. 1 Satz 5 +++)
+
 ### § 100 — Abwicklung des Sondervermögens
 
 (1) Erlischt das Recht der Kapitalverwaltungsgesellschaft, ein Sondervermögen zu verwalten, so geht,
@@ -2626,7 +3490,7 @@ Die Kapitalverwaltungsgesellschaft bedarf zur Ausübung des Stimmrechts aus den 
 
 2. wenn es im Miteigentum der Anleger steht, das Verwaltungs- und Verfügungsrecht über das Sondervermögen auf die Verwahrstelle über.
 
-(2) Die Verwahrstelle hat das Sondervermögen abzuwickeln und an die Anleger zu verteilen.
+(2) Die Verwahrstelle hat das Sondervermögen unter Wahrung der Interessen der Anleger abzuwickeln und an die Anleger zu verteilen. Anlagegrenzen müssen im Rahmen der Abwicklung nicht mehr eingehalten werden. Für die Vergütung und den Ersatz von Aufwendungen der Verwahrstelle im Rahmen der Abwicklung gilt § 93 Absatz 3 entsprechend.
 
 (3) Mit Genehmigung der Bundesanstalt kann die Verwahrstelle von der Abwicklung und Verteilung absehen und einer anderen Kapitalverwaltungsgesellschaft die Verwaltung des Sondervermögens nach Maßgabe der bisherigen Anlagebedingungen übertragen. Die Bundesanstalt kann die Genehmigung mit Nebenbestimmungen verbinden. § 415 des Bürgerlichen Gesetzbuchs ist nicht anzuwenden. Abweichend von Satz 1 bedarf die Übertragung der Verwaltung eines Spezialsondervermögens auf eine andere AIF-Kapitalverwaltungsgesellschaft keiner Genehmigung der Bundesanstalt; die Übertragung ist der Bundesanstalt anzuzeigen. Die Bundesanstalt hat der Kapitalverwaltungsgesellschaft das Datum des Eingangs der Anzeige zu bestätigen.
 
@@ -2639,6 +3503,8 @@ Erwerbsvorgänge im Sinne des § 1 des Grunderwerbsteuergesetzes, die sich aus d
 1. gemäß § 99 Absatz 1 aufgrund der Kündigung des Verwaltungsrechts während einer Aussetzung der Rücknahme gemäß § 257 oder
 
 2. gemäß § 257 Absatz 4
+
+erloschen ist, und das Immobilien-Sondervermögen gemäß § 100 Absatz 2 abgewickelt und an die Anleger verteilt wird. Die Befreiung von der Grunderwerbsteuer entfällt rückwirkend für die Grundstücke bzw. die Anteile an Immobilien-Gesellschaften oder Beteiligungen am Gesellschaftsvermögen von Immobilien-Gesellschaften, die von der Verwahrstelle nicht innerhalb von drei Jahren durch einen der Grunderwerbsteuer unterliegenden Erwerbsvorgang veräußert oder übertragen werden. Die Verwahrstelle hat innerhalb von zwei Wochen nach Ablauf der Frist nach Satz 4 den Verbleib aller inländischen erhaltenen Grundstücke sowie der Anteile an Immobilien-Gesellschaften oder Beteiligungen am Gesellschaftsvermögen von Immobilien-Gesellschaften dem zuständigen Finanzamt nachzuweisen. Wird die Nachweispflicht nach Satz 5 nicht erfüllt, entfällt die Befreiung rückwirkend.
 
 > (+++ § 100a: Zur Anwendung vgl. § 357 +++)
 
@@ -2688,6 +3554,8 @@ Erwerbsvorgänge im Sinne des § 1 des Grunderwerbsteuergesetzes, die sich aus d
 
 3. bei Publikumssondervermögen jede während des abgelaufenen Geschäftsjahres eingetretene wesentliche Änderung der im Verkaufsprospekt aufgeführten Informationen und bei Spezialsondervermögen jede während des abgelaufenen Geschäftsjahres eingetretene wesentliche Änderung hinsichtlich der nach § 307 Absatz 1 oder Absatz 2 Satz 1 und § 308 Absatz 4 zur Verfügung zu stellenden Informationen.
 
+Die näheren Anforderungen zu Inhalt und Form des Jahresberichts bestimmen sich für AIF nach den Artikeln 103 bis 107 der Delegierten Verordnung (EU) Nr. 231/2013.
+
 (4) Der Jahresbericht eines inländischen OGAW-Sondervermögens muss zusätzlich folgende Angaben enthalten:
 
 1. die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, gegliedert in feste und variable von der Kapitalverwaltungsgesellschaft an ihre Mitarbeiter gezahlte Vergütungen und gegebenenfalls alle direkt von dem inländischen OGAW-Sondervermögen selbst gezahlte Beträge, einschließlich Anlageerfolgsprämien unter Angabe der Zahl der Begünstigten;
@@ -2700,15 +3568,25 @@ Erwerbsvorgänge im Sinne des § 1 des Grunderwerbsteuergesetzes, die sich aus d
 
 5. wesentliche Änderungen an der festgelegten Vergütungspolitik.
 
+> (+++ § 101: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5, § 66 Abs. 5, § 120 Abs. 2 u. 3 u. § 135 Abs. 3, 4 u. 7 +++) (+++ § 101 Abs. 2: Zur Nichtanwendung vgl. §§ 234 Abs. 4 VAG 2016 +++)
+
 ### § 102 — Prüfung
 
 Der Jahresbericht des Sondervermögens ist durch einen Abschlussprüfer zu prüfen. Der Abschlussprüfer wird von den Gesellschaftern der Kapitalverwaltungsgesellschaft gewählt und von den gesetzlichen Vertretern, bei Zuständigkeit des Aufsichtsrats oder des Beirats von diesem, beauftragt; § 318 Absatz 1 Satz 2, 4 und 5 des Handelsgesetzbuchs bleibt unberührt. § 318 Absatz 3 bis 8 sowie die §§ 319, 319b und 323 des Handelsgesetzbuchs gelten entsprechend. Das Ergebnis der Prüfung hat der Abschlussprüfer in einem besonderen Vermerk zusammenzufassen; der Vermerk ist in vollem Wortlaut im Jahresbericht wiederzugeben. Bei der Prüfung hat der Prüfer auch festzustellen, ob bei der Verwaltung des Sondervermögens
 
 1. die Vorschriften dieses Gesetzes,
 
-2. die Anforderungen nach a)Artikel 13 Absatz 2 in Verbindung mit Anhang Abschnitt A zur Verordnung (EU) 2015/2365,b)Artikel 11 der Verordnung (EU) 2019/2088 undc)den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 sowie Artikel 13 Absatz 2 in Verbindung mit Anhang Abschnitt A zur Verordnung (EU) 2015/2365, Artikel 11 der Verordnung (EU) 2019/2088 und den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 sowie
+2. die Anforderungen nach
+
+a) Artikel 13 Absatz 2 in Verbindung mit Anhang Abschnitt A zur Verordnung (EU) 2015/2365,
+
+b) Artikel 11 der Verordnung (EU) 2019/2088 und
+
+c) den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 sowie
 
 3. die Bestimmungen der Anlagebedingungen
+
+beachtet worden sind. Unbeschadet der besonderen Pflichten des Prüfers nach Satz 5 kann die Bundesanstalt auch gegenüber der Kapitalverwaltungsgesellschaft Bestimmungen über den Inhalt der Prüfung treffen, die vom Prüfer im Rahmen der Prüfung des Jahresberichts zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen. Der Abschlussprüfer hat den Bericht über die Prüfung des Publikumssondervermögens unverzüglich nach Beendigung der Prüfung der Bundesanstalt einzureichen, der Bericht über die Prüfung des Spezialsondervermögens ist der Bundesanstalt auf Verlangen einzureichen.
 
 > (+++ § 102: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5, § 66 Abs. 5, § 104 Abs. 2 u. § 105 Abs. 2 Satz 2 +++)
 
@@ -2728,9 +3606,9 @@ Die Kapitalverwaltungsgesellschaft hat für die Publikumssondervermögen für di
 
 ### § 105 — Auflösungs- und Abwicklungsbericht
 
-(1) Wird ein Sondervermögen aufgelöst, so hat die Kapitalverwaltungsgesellschaft auf den Tag, an dem ihr Verwaltungsrecht nach Maßgabe des § 99 erlischt, einen Auflösungsbericht zu erstellen, der den Anforderungen an einen Jahresbericht entspricht.
+(1) Wird ein Publikumssondervermögen aufgelöst, so hat die Kapitalverwaltungsgesellschaft auf den Tag, an dem ihr Verwaltungsrecht nach Maßgabe des § 99 erlischt, einen Auflösungsbericht zu erstellen, der den Anforderungen an einen Jahresbericht entspricht.
 
-(2) Wird ein Sondervermögen abgewickelt, hat die Verwahrstelle jährlich sowie auf den Tag, an dem die Abwicklung beendet ist, einen Abwicklungsbericht zu erstellen, der den Anforderungen an einen Jahresbericht nach § 101 entspricht.
+(2) Wird ein Publikumssondervermögen abgewickelt, hat die Verwahrstelle jährlich sowie auf den Tag, an dem die Abwicklung beendet ist, einen Abwicklungsbericht zu erstellen, der den Anforderungen an einen Jahresbericht nach § 101 entspricht.
 
 (3) Auflösungs- und Abwicklungsberichte nach den Absätzen 1 und 2 sind ebenfalls durch einen Abschlussprüfer zu prüfen. Auf die Prüfung nach Satz 1 ist § 102 entsprechend anzuwenden.
 
@@ -2749,6 +3627,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bun
 1. eines OGAW-Sondervermögens ist spätestens vier Monate nach Ablauf des Geschäftsjahres,
 
 2. eines AIF-Publikumssondervermögens spätestens sechs Monate nach Ablauf des Geschäftsjahres
+
+im Bundesanzeiger bekannt zu machen. Der Halbjahresbericht eines Publikumssondervermögens ist spätestens zwei Monate nach dem Stichtag im Bundesanzeiger bekannt zu machen.
 
 (2) Der Auflösungs- und der Abwicklungsbericht eines Publikumssondervermögens sind spätestens drei Monate nach dem Stichtag im Bundesanzeiger bekannt zu machen.
 
@@ -2806,6 +3686,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bun
 
 3. bei Spezialinvestmentaktiengesellschaften mit veränderlichem Kapital gemäß Kapitel 3 Abschnitt 1 und 2 und, sofern es sich um einen offenen Entwicklungsförderungsfonds handelt, gemäß den §§ 292a bis 292c
 
+zum Nutzen ihrer Aktionäre sein. Die Satzung hat vorzusehen, dass die Aktionäre ein Recht zur Rückgabe ihrer Aktien nach den Vorgaben dieses Gesetzes haben.
+
 (3) Die Satzung von Spezialinvestmentaktiengesellschaften mit veränderlichem Kapital muss zusätzlich festlegen, dass die Aktien ausschließlich von professionellen Anlegern und semiprofessionellen Anlegern erworben werden dürfen.
 
 (4) Die Änderungen der Satzung einer OGAW-Investmentaktiengesellschaft bedürfen der Genehmigung. § 163 Absatz 2 Satz 1, 2 und 4 bis 8 gilt entsprechend.
@@ -2822,9 +3704,19 @@ Die Anlagebedingungen der Investmentaktiengesellschaft mit veränderlichem Kapit
 
 (1) Die Investmentaktiengesellschaft mit veränderlichem Kapital kann eine ihrem Unternehmensgegenstand entsprechende externe Kapitalverwaltungsgesellschaft bestellen. Dieser obliegt neben der Ausführung der allgemeinen Verwaltungstätigkeit insbesondere auch die Anlage und Verwaltung der Mittel der Investmentaktiengesellschaft mit veränderlichem Kapital. Die Bestellung einer externen Kapitalverwaltungsgesellschaft ist kein Fall des § 36 und auch nicht als Unternehmensvertrag im Sinne des Aktiengesetzes anzusehen. § 99 ist entsprechend anzuwenden. § 100 ist entsprechend anzuwenden mit der Maßgabe, dass das Verwaltungs- und Verfügungsrecht über das Gesellschaftsvermögen nur dann auf die Verwahrstelle zur Abwicklung übergeht, wenn
 
-1. die Investmentaktiengesellschaft mit veränderlichem Kapital a)sich nicht in eine intern verwaltete Investmentaktiengesellschaft mit veränderlichem Kapital umwandelt oderb)keine andere Kapitalverwaltungsgesellschaft bestellt und sich nicht in eine intern verwaltete Investmentaktiengesellschaft mit veränderlichem Kapital umwandelt oder keine andere Kapitalverwaltungsgesellschaft bestellt und
+1. die Investmentaktiengesellschaft mit veränderlichem Kapital
 
-2. dies a)bei Publikumsinvestmentaktiengesellschaften mit veränderlichem Kapital jeweils von der Bundesanstalt genehmigt wird undb)bei Spezialinvestmentaktiengesellschaften mit veränderlichem Kapital jeweils der Bundesanstalt angezeigt wird. bei Publikumsinvestmentaktiengesellschaften mit veränderlichem Kapital jeweils von der Bundesanstalt genehmigt wird und bei Spezialinvestmentaktiengesellschaften mit veränderlichem Kapital jeweils der Bundesanstalt angezeigt wird.
+a) sich nicht in eine intern verwaltete Investmentaktiengesellschaft mit veränderlichem Kapital umwandelt oder
+
+b) keine andere Kapitalverwaltungsgesellschaft bestellt und
+
+2. dies
+
+a) bei Publikumsinvestmentaktiengesellschaften mit veränderlichem Kapital jeweils von der Bundesanstalt genehmigt wird und
+
+b) bei Spezialinvestmentaktiengesellschaften mit veränderlichem Kapital jeweils der Bundesanstalt angezeigt wird.
+
+Im Fall der Bestellung einer anderen Kapitalverwaltungsgesellschaft ist § 100b entsprechend anzuwenden.
 
 (2) Eine intern verwaltete Investmentaktiengesellschaft mit veränderlichem Kapital darf bewegliches und unbewegliches Vermögen erwerben, das für den Betrieb der Investmentaktiengesellschaft notwendig ist (Investmentbetriebsvermögen). Den Erwerb darf sie nicht mit Kapital aus der Begebung von Anlageaktien bestreiten. Als Publikumsinvestmentaktiengesellschaft mit veränderlichem Kapital darf sie maximal Kredite in Höhe von bis zu 10 Prozent ihres Gesellschaftsvermögens aufnehmen, soweit dies den Erwerb von unbeweglichem Vermögen ermöglichen soll, das für die Ausübung ihrer Tätigkeit notwendig ist; die Kreditaufnahme darf jedoch zusammen mit der Kreditaufnahme gemäß § 199 nicht mehr als 15 Prozent oder zusammen mit der Kreditaufnahme gemäß § 221 Absatz 6 nicht mehr als 25 Prozent des Gesellschaftsvermögens betragen.
 
@@ -2840,6 +3732,8 @@ Die Anlagebedingungen der Investmentaktiengesellschaft mit veränderlichem Kapit
 
 3. die Satzung der OGAW-Investmentaktiengesellschaft den Anforderungen dieses Gesetzes entspricht.
 
+Dem Antragsteller ist binnen zwei Monaten nach Einreichung eines vollständigen Antrags mitzuteilen, ob eine Erlaubnis erteilt wird. Die Ablehnung des Antrags ist zu begründen.
+
 (2) Die Bundesanstalt kann die Erlaubnis außer nach den Vorschriften des Verwaltungsverfahrensgesetzes insbesondere dann aufheben oder, soweit dies im Einzelfall ausreichend ist, aussetzen, wenn
 
 1. die OGAW-Investmentaktiengesellschaft die Erlaubnis auf Grund falscher Erklärungen oder auf sonstige rechtswidrige Weise erhalten hat,
@@ -2849,6 +3743,8 @@ Die Anlagebedingungen der Investmentaktiengesellschaft mit veränderlichem Kapit
 3. gegen die OGAW-Investmentgesellschaft auf Grund einer Ordnungswidrigkeit nach § 340 Absatz 1 Nummer 1 oder Absatz 2 Nummer 1 Buchstabe a oder Nummer 3 oder auf Grund einer wiederholten Ordnungswidrigkeit nach § 340 Absatz 2 Nummer 24 Buchstabe c oder Nummer 32 eine Geldbuße festgesetzt werden kann oder
 
 4. die OGAW-Investmentaktiengesellschaft nachhaltig gegen die Bestimmungen dieses Gesetzes verstößt.
+
+Die §§ 15, 16 und 39 Absatz 4 gelten entsprechend.
 
 (3) In den Fällen des Absatzes 2 kann die Bundesanstalt statt der Aufhebung der Erlaubnis die Abberufung der verantwortlichen Geschäftsleiter verlangen und ihnen oder einer anderen verantwortlichen natürlichen Person, die in der OGAW-Investmentaktiengesellschaft tätig ist, die Ausübung ihrer Tätigkeit untersagen.
 
@@ -2870,7 +3766,7 @@ Der Vorstand einer Investmentaktiengesellschaft mit veränderlichem Kapital ist 
 
 (1) Die Investmentaktiengesellschaft mit veränderlichem Kapital kann in den Grenzen eines in der Satzung festzulegenden Mindestkapitals und Höchstkapitals nach Maßgabe der folgenden Bestimmungen jederzeit ihre Aktien ausgeben und zurücknehmen.
 
-(2) Aktionäre können von der Investmentaktiengesellschaft mit veränderlichem Kapital verlangen, dass ihnen gegen Rückgabe von Aktien ihr Anteil am Gesellschaftskapital ausgezahlt wird; bei einer Publikumsinvestmentaktiengesellschaft besteht dieses Recht mindestens zweimal im Monat. Die Verpflichtung zur Rücknahme besteht bei einer intern verwalteten Investmentaktiengesellschaft mit veränderlichem Kapital nur, wenn durch die Erfüllung des Rücknahmeanspruchs das Gesellschaftsvermögen den Betrag des Anfangskapitals und der zusätzlich erforderlichen Eigenmittel gemäß § 25 nicht unterschreitet. Unternehmensaktionäre können die Rücknahme ihrer Aktien ferner nur verlangen, wenn alle Unternehmensaktionäre zustimmen und bezogen auf alle Einlagen der Unternehmensaktionäre der Betrag des Anfangskapitals und der zusätzlich erforderlichen Eigenmittel gemäß § 25 nicht unterschritten wird; bei einer extern verwalteten Investmentaktiengesellschaft mit veränderlichem Kapital darf bezogen auf alle Einlagen der Unternehmensaktionäre ein Betrag von 50 000 Euro nicht unterschritten werden. Die Einzelheiten der Rücknahme regelt die Satzung. Die Zahlung des Erwerbspreises bei der Rücknahme von Aktien gilt nicht als Rückgewähr von Einlagen. Für die Beschränkung des Rechts der Aktionäre auf Rückgabe der Aktien in der Satzung gelten § 98 Absatz 1a, 1b, 2 und 3, die §§ 223, 227 oder 283 Absatz 3 entsprechend.
+(2) Aktionäre können von der Investmentaktiengesellschaft mit veränderlichem Kapital verlangen, dass ihnen gegen Rückgabe von Aktien ihr Anteil am Gesellschaftskapital ausgezahlt wird; bei einer Publikumsinvestmentaktiengesellschaft besteht dieses Recht mindestens zweimal im Monat. Die Verpflichtung zur Rücknahme besteht bei einer intern verwalteten Investmentaktiengesellschaft mit veränderlichem Kapital nur, wenn durch die Erfüllung des Rücknahmeanspruchs das Gesellschaftsvermögen den Betrag des Anfangskapitals und der zusätzlich erforderlichen Eigenmittel gemäß § 25 nicht unterschreitet. Unternehmensaktionäre können die Rücknahme ihrer Aktien ferner nur verlangen, wenn alle Unternehmensaktionäre zustimmen und bezogen auf alle Einlagen der Unternehmensaktionäre der Betrag des Anfangskapitals und der zusätzlich erforderlichen Eigenmittel gemäß § 25 nicht unterschritten wird; bei einer extern verwalteten Investmentaktiengesellschaft mit veränderlichem Kapital darf bezogen auf alle Einlagen der Unternehmensaktionäre ein Betrag von 50 000 Euro nicht unterschritten werden. Die Einzelheiten der Rücknahme regelt die Satzung. Die Zahlung des Erwerbspreises bei der Rücknahme von Aktien gilt nicht als Rückgewähr von Einlagen. Für die Beschränkung des Rechts der Aktionäre auf Rückgabe der Aktien in der Satzung gelten § 98 Absatz 1a bis 5, die §§ 223 oder 227 entsprechend.
 
 (3) Mit der Rücknahme der Aktien ist das Gesellschaftskapital herabgesetzt.
 
@@ -2880,7 +3776,7 @@ Der Vorstand einer Investmentaktiengesellschaft mit veränderlichem Kapital ist 
 
 (1) Die Investmentaktiengesellschaft mit veränderlichem Kapital kann Teilgesellschaftsvermögen bilden. Die Bildung neuer Teilgesellschaftsvermögen durch den Vorstand bedarf der Zustimmung des Aufsichtsrats; die Zustimmung der Hauptversammlung ist nicht erforderlich.
 
-(2) Die Teilgesellschaftsvermögen sind haftungs- und vermögensrechtlich voneinander getrennt. Im Verhältnis der Aktionäre untereinander wird jedes Teilgesellschaftsvermögen als eigenständiges Gesellschaftsvermögen behandelt. Die Rechte von Aktionären und Gläubigern im Hinblick auf ein Teilgesellschaftsvermögen, insbesondere dessen Bildung, Verwaltung und Auflösung, beschränken sich auf die Vermögensgegenstände dieses Teilgesellschaftsvermögens. Für die auf das einzelne Teilgesellschaftsvermögen entfallenden Verbindlichkeiten haftet nur das betreffende Teilgesellschaftsvermögen. Die haftungs- und vermögensrechtliche Trennung gilt auch für den Fall der Insolvenz der Investmentaktiengesellschaft mit veränderlichem Kapital und die Abwicklung eines Teilgesellschaftsvermögens.
+(2) Die Teilgesellschaftsvermögen sind haftungs- und vermögensrechtlich voneinander getrennt und haften auch nicht für das Investmentbetriebsvermögen nach § 112 Absatz 2 Satz 1. Im Verhältnis der Aktionäre untereinander wird jedes Teilgesellschaftsvermögen als eigenständiges Gesellschaftsvermögen behandelt. Die Rechte von Aktionären und Gläubigern im Hinblick auf ein Teilgesellschaftsvermögen, insbesondere dessen Bildung, Verwaltung und Auflösung, beschränken sich auf die Vermögensgegenstände dieses Teilgesellschaftsvermögens. Für die auf das einzelne Teilgesellschaftsvermögen entfallenden Verbindlichkeiten haftet nur das betreffende Teilgesellschaftsvermögen. Die haftungs- und vermögensrechtliche Trennung gilt auch für den Fall der Insolvenz der Investmentaktiengesellschaft mit veränderlichem Kapital und die Abwicklung eines Teilgesellschaftsvermögens.
 
 (3) § 109 Absatz 1 Satz 3 gilt bei der Investmentaktiengesellschaft mit Teilgesellschaftsvermögen mit der Maßgabe, dass die Aktien eines Teilgesellschaftsvermögens denselben Anteil an dem jeweiligen Teilgesellschaftsvermögen oder Bruchteile davon verkörpern.
 
@@ -2892,7 +3788,7 @@ Der Vorstand einer Investmentaktiengesellschaft mit veränderlichem Kapital ist 
 
 (7) Eine Investmentaktiengesellschaft mit veränderlichem Kapital, die Teilgesellschaftsvermögen bildet, hat in ihre Satzung einen Hinweis aufzunehmen, dass für die Teilgesellschaftsvermögen besondere Anlagebedingungen gelten. In allen Fällen, in denen die Satzung veröffentlicht, ausgehändigt oder in anderer Weise zur Verfügung gestellt werden muss, sind die jeweiligen Anlagebedingungen ebenfalls zu veröffentlichen, auszuhändigen oder in anderer Weise zur Verfügung zu stellen.
 
-(8) Die Satzung der Investmentaktiengesellschaft mit veränderlichem Kapital, die Teilgesellschaftsvermögen bildet, kann vorsehen, dass der Vorstand mit Zustimmung des Aufsichtsrats oder der Verwahrstelle die Auflösung eines Teilgesellschaftsvermögens beschließen kann. Der Auflösungsbeschluss des Vorstands wird sechs Monate nach seiner Bekanntgabe im Bundesanzeiger wirksam. Der Auflösungsbeschluss ist in den nächsten Jahresbericht oder Halbjahresbericht aufzunehmen. Für die Abwicklung des Teilgesellschaftsvermögens gilt § 100 Absatz 1 und 2 entsprechend.
+(8) Die Satzung der Investmentaktiengesellschaft mit veränderlichem Kapital, die Teilgesellschaftsvermögen oder die Übertragung des Teilgesellschaftsvermögens auf eine andere Investmentaktiengesellschaft mit veränderlichem Kapital bildet, kann vorsehen, dass der Vorstand mit Zustimmung des Aufsichtsrats oder der Verwahrstelle die Auflösung eines Teilgesellschaftsvermögens beschließen kann. Der Beschluss nach Satz 1 wird sechs Monate nach seiner Bekanntgabe im Bundesanzeiger wirksam. Der Beschluss nach Satz 1 ist in den nächsten Jahresabschluss oder Halbjahresbericht aufzunehmen. Für die Abwicklung des Teilgesellschaftsvermögens gilt § 100 Absatz 1 und 2 entsprechend. Für die Übertragung auf eine andere Investmentaktiengesellschaft mit veränderlichem Kapital gilt § 100b entsprechend.
 
 (9) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zur buchhalterischen Darstellung, Rechnungslegung und Ermittlung des Wertes jedes Teilgesellschaftsvermögens zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
@@ -2915,6 +3811,8 @@ Der Vorstand einer Investmentaktiengesellschaft mit veränderlichem Kapital ist 
 2. seine Tätigkeit mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit im besten Interesse des von ihm verwalteten Vermögens und der Integrität des Marktes auszuüben und
 
 3. sich um die Vermeidung von Interessenkonflikten zu bemühen und, wenn diese sich nicht vermeiden lassen, dafür zu sorgen, dass unvermeidbare Konflikte unter der gebotenen Wahrung der Interessen der Aktionäre gelöst werden.
+
+Der Vorstand hat bei der Wahrnehmung seiner Aufgaben unabhängig von der Verwahrstelle zu handeln.
 
 (2) Die Mitglieder des Vorstands der Investmentaktiengesellschaft mit veränderlichem Kapital müssen zuverlässig sein und die zur Leitung der Investmentaktiengesellschaft mit veränderlichem Kapital erforderliche fachliche Eignung haben, auch in Bezug auf die Art des Unternehmensgegenstandes der Investmentaktiengesellschaft mit veränderlichem Kapital. Die Bestellung und das Ausscheiden von Mitgliedern des Vorstands ist der Bundesanstalt unverzüglich anzuzeigen.
 
@@ -2962,13 +3860,33 @@ Der Vorstand einer Investmentaktiengesellschaft mit veränderlichem Kapital ist 
 
 1. die Vorschriften dieses Gesetzes,
 
-2. die Anforderungen a)nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, Artikel 4a und 9 Absatz 1 bis 4 sowie Artikel 11 Absatz 1 bis 10, 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012,b)nach den Artikeln 4 und 15 der Verordnung (EU) 2015/2365,c)nach Artikel 16 Absatz 1 bis 4, Artikel 23 Absatz 3 und 10 und Artikel 28 Absatz 2 der Verordnung (EU) 2016/1011,d)nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014,e)nach den Artikeln 5 bis 9, 18 bis 27 und 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402,f)nach Artikel 3 bis 13 der Verordnung (EU) 2019/2088,g)nach den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 undh)nach den Artikeln 5 bis 14, 17 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554, sowie nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, Artikel 4a und 9 Absatz 1 bis 4 sowie Artikel 11 Absatz 1 bis 10, 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012, nach den Artikeln 4 und 15 der Verordnung (EU) 2015/2365, nach Artikel 16 Absatz 1 bis 4, Artikel 23 Absatz 3 und 10 und Artikel 28 Absatz 2 der Verordnung (EU) 2016/1011, nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014, nach den Artikeln 5 bis 9, 18 bis 27 und 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402, nach Artikel 3 bis 13 der Verordnung (EU) 2019/2088, nach den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 und nach den Artikeln 5 bis 14, 17 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554, sowie
+2. die Anforderungen
+
+a) nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, Artikel 4a und 9 Absatz 1 bis 4 sowie Artikel 11 Absatz 1 bis 10, 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012,
+
+b) nach den Artikeln 4 und 15 der Verordnung (EU) 2015/2365,
+
+c) nach Artikel 16 Absatz 1 bis 4, Artikel 23 Absatz 3 und 10 und Artikel 28 Absatz 2 der Verordnung (EU) 2016/1011,
+
+d) nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014,
+
+e) nach den Artikeln 5 bis 9, 18 bis 27 und 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402,
+
+f) nach Artikel 3 bis 13 der Verordnung (EU) 2019/2088,
+
+g) nach den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 und
+
+h) nach den Artikeln 5 bis 14, 17 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554, sowie
 
 3. die Bestimmungen der Satzung und der Anlagebedingungen
+
+beachtet worden sind. Bei der Prüfung hat er insbesondere festzustellen, ob die Investmentaktiengesellschaft mit veränderlichem Kapital die Anzeigepflicht nach § 34 Absatz 1, 3 Nummer 1 bis 3, 5, 7 bis 11, Absatz 4, 5 und § 35 sowie die Anforderungen nach den §§ 36 und 37 erfüllt hat und ihren Verpflichtungen nach dem Geldwäschegesetz nachgekommen ist. Das Ergebnis dieser Prüfung hat der Abschlussprüfer im Prüfungsbericht gesondert wiederzugeben. Der Abschlussprüfer hat den Bericht über die Prüfung der Publikumsinvestmentaktiengesellschaft mit veränderlichem Kapital unverzüglich nach Beendigung der Prüfung der Bundesanstalt einzureichen, der Bericht über die Prüfung der Spezialinvestmentaktiengesellschaft mit veränderlichem Kapital ist der Bundesanstalt auf Verlangen einzureichen. § 29 Absatz 3 des Kreditwesengesetzes ist mit der Maßgabe entsprechend anzuwenden, dass die dort geregelten Pflichten gegenüber der Deutschen Bundesbank nicht gelten. Die Bundesanstalt kann die Prüfung nach Satz 1 und 2 ohne besonderen Anlass anstelle des Prüfers selbst oder durch Beauftragte durchführen. Die Investmentaktiengesellschaft mit veränderlichem Kapital ist hierüber rechtzeitig zu informieren.
 
 (3a) Unbeschadet der besonderen Pflichten des Abschlussprüfers nach Absatz 3 kann die Bundesanstalt auch gegenüber der Investmentaktiengesellschaft mit veränderlichem Kapital Bestimmungen über den Inhalt der Prüfung treffen, die vom Abschlussprüfer im Rahmen der Jahresabschlussprüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Gegenstand der Prüfung nach Absatz 3 und über weitere Inhalte, Umfang und Darstellungen des Prüfungsberichts des Abschlussprüfers sowie zur Art und Weise der Einreichung des Prüfungsberichts des Abschlussprüfers bei der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere, um einheitliche Unterlagen zur Beurteilung der Tätigkeit der Investmentaktiengesellschaften mit veränderlichem Kapital zu erhalten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 121: Zur Anwendung vgl. § 52 Abs. 5, § 54 Abs. 5, § 66 Abs. 5, § 122 Abs. 2 u. § 148 Abs. 1 +++) (+++ § 121 Abs. 3 Satz 1 Nr. 2 Buchst. h: Zur erstmaligen Anwendung vgl. § 365 +++)
 
 ### § 122 — Halbjahres- und Liquidationsbericht
 
@@ -2985,6 +3903,8 @@ Der Vorstand einer Investmentaktiengesellschaft mit veränderlichem Kapital ist 
 1. die Frist zur Offenlegung nach § 325 Absatz 1a Satz 1 des Handelsgesetzbuchs bei einer OGAW-Investmentaktiengesellschaft vier Monate und bei einer AIF-Publikumsinvestmentaktiengesellschaft mit veränderlichem Kapital sechs Monate beträgt und
 
 2. die größenabhängigen Erleichterungen bei der Offenlegung nach den §§ 326 und 327 des Handelsgesetzbuchs bei einer Investmentaktiengesellschaft, die in Nummer 1 genannt ist, nicht in Anspruch genommen werden dürfen.
+
+Die Ordnungsgeldvorschriften der §§ 335 bis 335b des Handelsgesetzbuchs sind auf die Verletzung von Pflichten der Mitglieder des vertretungsberechtigten Organs der Investmentaktiengesellschaft mit veränderlichem Kapital entsprechend anzuwenden.
 
 (2) Die Offenlegung des Halbjahresberichts erfolgt nach Maßgabe des § 115 des Wertpapierhandelsgesetzes. Der Halbjahresbericht ist unverzüglich im Bundesanzeiger zu veröffentlichen.
 
@@ -3050,6 +3970,8 @@ Die Anlagebedingungen der offenen Investmentkommanditgesellschaft sind zusätzli
 
 3. sich um die Vermeidung von Interessenkonflikten zu bemühen und, wenn diese sich nicht vermeiden lassen, dafür zu sorgen, dass unvermeidbare Konflikte unter der gebotenen Wahrung der Interessen der Gesellschafter gelöst werden.
 
+Die Geschäftsführung hat bei der Wahrnehmung ihrer Aufgaben unabhängig von der Verwahrstelle zu handeln.
+
 (2) Die Mitglieder der Geschäftsführung der offenen Investmentkommanditgesellschaft müssen zuverlässig sein und die zur Leitung der offenen Investmentkommanditgesellschaft erforderliche fachliche Eignung haben, auch in Bezug auf die Art des Unternehmensgegenstandes der offenen Investmentkommanditgesellschaft. Die Bestellung und das Ausscheiden von Mitgliedern der Geschäftsführung sind der Bundesanstalt unverzüglich anzuzeigen.
 
 (3) Mitglieder der Geschäftsführung der offenen Investmentkommanditgesellschaft dürfen Vermögensgegenstände weder an die offene Investmentkommanditgesellschaft veräußern noch von dieser erwerben. Erwerb und Veräußerung von Kommanditanteilen durch die Mitglieder der Geschäftsführung sind davon nicht erfasst.
@@ -3106,7 +4028,7 @@ Eine intern verwaltete offene Investmentkommanditgesellschaft hat der Bundesanst
 
 ### § 133 — Veränderliches Kapital, Kündigung von Kommanditanteilen
 
-(1) Kommanditisten können ihre Kommanditbeteiligung in voller Höhe oder zu einem Teilbetrag kündigen. Kündigt ein Kommanditist, erhält er einen Abfindungsanspruch gegen die offene Investmentkommanditgesellschaft in Höhe seines gekündigten Anteils am Wert des Gesellschaftsvermögens, gegebenenfalls abzüglich der Aufwendungen, die der offenen Investmentkommanditgesellschaft entstanden sind. Das Recht zur Kündigung nach Satz 1 besteht bei der intern verwalteten offenen Investmentkommanditgesellschaft nur, wenn durch die Erfüllung des Abfindungsanspruchs das Gesellschaftsvermögen den Betrag des Anfangskapitals und der zusätzlich erforderlichen Eigenmittel gemäß § 25 nicht unterschreitet. Die Einzelheiten der Kündigung regelt der Gesellschaftsvertrag. Für die Beschränkung des Rechts der Anleger auf Kündigung nach Satz 1 im Gesellschaftsvertrag gelten § 98 Absatz 1a, 1b, 2 und 3 und § 283 Absatz 3 entsprechend.
+(1) Kommanditisten können ihre Kommanditbeteiligung in voller Höhe oder zu einem Teilbetrag kündigen. Kündigt ein Kommanditist, erhält er einen Abfindungsanspruch gegen die offene Investmentkommanditgesellschaft in Höhe seines gekündigten Anteils am Wert des Gesellschaftsvermögens, gegebenenfalls abzüglich der Aufwendungen, die der offenen Investmentkommanditgesellschaft entstanden sind. Das Recht zur Kündigung nach Satz 1 besteht bei der intern verwalteten offenen Investmentkommanditgesellschaft nur, wenn durch die Erfüllung des Abfindungsanspruchs das Gesellschaftsvermögen den Betrag des Anfangskapitals und der zusätzlich erforderlichen Eigenmittel gemäß § 25 nicht unterschreitet. Die Einzelheiten der Kündigung regelt der Gesellschaftsvertrag. Für die Beschränkung des Rechts der Anleger auf Kündigung nach Satz 1 im Gesellschaftsvertrag gelten § 98 Absatz 1a bis 5 und § 283 Absatz 3 entsprechend.
 
 (2) Die Erfüllung des Abfindungsanspruchs gilt nicht als Rückzahlung der Einlage des Kommanditisten. Ab dem Zeitpunkt des Ausscheidens haftet der ausgeschiedene Kommanditist nicht für Verbindlichkeiten der offenen Investmentkommanditgesellschaft.
 
@@ -3152,6 +4074,8 @@ Eine intern verwaltete offene Investmentkommanditgesellschaft hat der Bundesanst
 
 (11) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über weitere Inhalte, Umfang und Darstellung des Jahresabschlusses und des Lageberichts sowie zur Art und Weise ihrer Einreichung bei der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere, um einheitliche Unterlagen zur Beurteilung der Tätigkeit der offenen Investmentkommanditgesellschaft zu erhalten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
+> (+++ § 135: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++) (+++ § 135 Abs. 3 bis 11: Zur Anwendung vgl. § 46 Satz 1 +++)
+
 ### § 136 — Abschlussprüfung; Verordnungsermächtigung
 
 (1) Der Jahresabschluss und der Lagebericht der offenen Investmentkommanditgesellschaft sind durch einen Abschlussprüfer nach Maßgabe der Bestimmungen des Dritten Unterabschnitts des Zweiten Abschnitts des Dritten Buches des Handelsgesetzbuchs zu prüfen.
@@ -3176,9 +4100,13 @@ Eine intern verwaltete offene Investmentkommanditgesellschaft hat der Bundesanst
 
 8. den Artikeln 5 bis 14, 17 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554
 
+erfüllt hat und ihren Verpflichtungen nach dem Geldwäschegesetz nachgekommen ist. Das Ergebnis dieser Prüfung hat der Abschlussprüfer im Prüfungsbericht gesondert wiederzugeben. Der Bericht über die Prüfung der offenen Investmentkommanditgesellschaft ist der Bundesanstalt auf Verlangen vom Abschlussprüfer einzureichen. § 29 Absatz 3 des Kreditwesengesetzes ist mit der Maßgabe entsprechend anzuwenden, dass die dort geregelten Pflichten gegenüber der Deutschen Bundesbank nicht gelten. Die Bundesanstalt kann die Prüfung nach Satz 1 und 2 ohne besonderen Anlass anstelle des Prüfers selbst oder durch Beauftragte durchführen. Die offene Investmentkommanditgesellschaft ist hierüber rechtzeitig zu informieren.
+
 (3a) Unbeschadet der besonderen Pflichten des Abschlussprüfers nach den Absätzen 2 und 3 kann die Bundesanstalt auch gegenüber der offenen Investmentkommanditgesellschaft Bestimmungen über den Inhalt der Prüfung treffen, die vom Abschlussprüfer im Rahmen der Jahresabschlussprüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Gegenstand der Prüfung nach den Absätzen 2 und 3 und über weitere Inhalte, Umfang und Darstellungen des Prüfungsberichts des Abschlussprüfers sowie zur Art und Weise der Einreichung des Prüfungsberichts bei der Bundesanstalt zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere, um einheitliche Unterlagen zur Beurteilung der Tätigkeit der offenen Investmentkommanditgesellschaft zu erhalten. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 136: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 159 +++) (+++ § 136 Abs. 3 Satz 2 Nr. 8: Zur erstmaligen Anwendung vgl. § 365 +++)
 
 ### § 137 — Vorlage von Berichten
 
@@ -3198,7 +4126,7 @@ Einem Anleger wird der Jahresbericht auf Anfrage vorgelegt.
 
 ### § 139 — Rechtsform
 
-Geschlossene inländische Investmentvermögen dürfen nur als Investmentaktiengesellschaft mit fixem Kapital gemäß den Vorschriften des Unterabschnitts 2 oder als geschlossene Investmentkommanditgesellschaft gemäß den Vorschriften des Unterabschnitts 3 aufgelegt werden. Geschlossene inländische Spezial-AIF dürfen auch als Sondervermögen aufgelegt werden; die §§ 92 bis 97, 99 bis 107 und 144 Satz 4, 5 Nummer 1 Buchstabe b und Nummer 2 Buchstabe b gelten entsprechend.
+Geschlossene inländische Investmentvermögen dürfen nur als Sondervermögen, als Investmentaktiengesellschaft mit fixem Kapital nach den Vorschriften des Unterabschnitts 2 oder als geschlossene Investmentkommanditgesellschaft nach den Vorschriften des Unterabschnitts 3 aufgelegt werden. Werden geschlossene inländische Investmentvermögen als Sondervermögen aufgelegt, gelten die §§ 92 bis 97, 99 bis 102, 104 bis 107 Absatz 1 Satz 1, Absatz 2, 4 und 5 sowie § 144 Satz 4, 5 Nummer 1 Buchstabe b und Nummer 2 entsprechend.
 
 > (+++ § 139: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -3206,7 +4134,7 @@ Geschlossene inländische Investmentvermögen dürfen nur als Investmentaktienge
 
 ### § 140 — Rechtsform, anwendbare Vorschriften
 
-(1) Investmentaktiengesellschaften mit fixem Kapital dürfen nur in der Rechtsform der Aktiengesellschaft betrieben werden. Die Vorschriften des Aktiengesetzes sind anzuwenden, soweit sich aus den Vorschriften dieses Unterabschnitts nichts anderes ergibt.
+(1) Investmentaktiengesellschaften mit fixem Kapital dürfen nur in der Rechtsform der Aktiengesellschaft betrieben werden. Die Vorschriften des Aktiengesetzes sind anzuwenden, soweit sich aus den Vorschriften dieses Unterabschnitts und im Hinblick auf die §§ 182 bis 240 des Aktiengesetzes aus der Satzung der Investmentaktiengesellschaft mit fixem Kapital nichts anderes ergibt.
 
 (2) § 23 Absatz 5, die §§ 150 bis 158, 161 und 278 bis 290 des Aktiengesetzes sind nicht anzuwenden.
 
@@ -3230,6 +4158,8 @@ Satzungsmäßig festgelegter Unternehmensgegenstand der Investmentaktiengesellsc
 
 2. bei Spezialinvestmentaktiengesellschaften mit fixem Kapital nach den §§ 273 bis 277 und 285 bis 292c
 
+zum Nutzen der Aktionäre sein. Die Satzung von Spezialinvestmentaktiengesellschaften mit fixem Kapital muss zusätzlich festlegen, dass die Aktien der Gesellschaft ausschließlich von professionellen Anlegern und semiprofessionellen Anlegern erworben werden dürfen.
+
 > (+++ § 142: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
 ### § 143 — Anlagebedingungen
@@ -3245,6 +4175,22 @@ Die Investmentaktiengesellschaft mit fixem Kapital kann eine ihrem Unternehmensg
 1. eine Kündigung kann nur aus wichtigem Grund erfolgen;
 
 2. die Kündigungsfrist muss im angemessenen Verhältnis zu dem Zeitraum stehen, der erforderlich ist, um die zum Investmentvermögen gehörenden Vermögensgegenstände zu liquidieren; bei Publikumsinvestmentaktiengesellschaften muss die Kündigungsfrist jedoch mindestens sechs Monate betragen.
+
+§ 100 ist entsprechend anzuwenden mit der Maßgabe, dass das Verwaltungs- und Verfügungsrecht über das Gesellschaftsvermögen nur dann auf die Verwahrstelle zur Abwicklung übergeht, wenn
+
+1. die Investmentaktiengesellschaft mit fixem Kapital
+
+a) sich nicht in eine intern verwaltete Investmentaktiengesellschaft mit fixem Kapital umwandelt oder
+
+b) keine andere externe AIF-Kapitalverwaltungsgesellschaft bestellt und
+
+2. dies
+
+a) bei Publikumsinvestmentaktiengesellschaften mit fixem Kapital jeweils von der Bundesanstalt genehmigt wird und
+
+b) bei Spezialinvestmentaktiengesellschaften mit fixem Kapital jeweils der Bundesanstalt angezeigt wird.
+
+Im Fall der Bestellung einer anderen externen AIF-Kapitalverwaltungsgesellschaft ist § 100b Absatz 1, 3 und 4 entsprechend anzuwenden mit der Maßgabe, dass die Übertragung bei Publikumsinvestmentaktiengesellschaften frühestens mit Erteilung der Genehmigung wirksam wird.
 
 > (+++ § 144: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -3269,6 +4215,8 @@ Die Firma einer Investmentaktiengesellschaft mit fixem Kapital muss abweichend v
 2. seine Tätigkeit mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit im besten Interesse des von ihm verwalteten Vermögens und der Integrität des Marktes auszuüben und
 
 3. sich um die Vermeidung von Interessenkonflikten zu bemühen und, wenn diese sich nicht vermeiden lassen, dafür zu sorgen, dass unvermeidbare Konflikte unter der gebotenen Wahrung der Interessen der Aktionäre gelöst werden.
+
+Der Vorstand hat bei der Wahrnehmung seiner Aufgaben unabhängig von der Verwahrstelle zu handeln.
 
 (2) Die Mitglieder des Vorstands der Investmentaktiengesellschaft mit fixem Kapital müssen zuverlässig sein und die zur Leitung der Investmentaktiengesellschaft erforderliche fachliche Eignung haben, auch in Bezug auf die Art des Unternehmensgegenstandes der Investmentaktiengesellschaft mit fixem Kapital. Die Bestellung und das Ausscheiden von Mitgliedern des Vorstands sind der Bundesanstalt unverzüglich anzuzeigen.
 
@@ -3296,6 +4244,8 @@ Die Firma einer Investmentaktiengesellschaft mit fixem Kapital muss abweichend v
 
 3. die Höhe der Beteiligung und der Zeitpunkt ihres Erwerbs durch die AIF-Kapitalverwaltungsgesellschaft.
 
+Als Verkehrswert der Beteiligung ist der nach § 271 Absatz 3 Satz 3 ermittelte Wert anzusetzen.
+
 > (+++ § 148: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
 ## Unterabschnitt 3: Allgemeine Vorschriften für geschlossene Investmentkommanditgesellschaften
@@ -3317,6 +4267,8 @@ Die Firma einer Investmentaktiengesellschaft mit fixem Kapital muss abweichend v
 1. bei geschlossenen Publikumsinvestmentkommanditgesellschaften nach den §§ 261 bis 272 und
 
 2. bei geschlossenen Spezialinvestmentkommanditgesellschaften nach den §§ 273 bis 277 und 285 bis 292c
+
+zum Nutzen der Anleger sein. Der Gesellschaftsvertrag von geschlossenen Spezialinvestmentkommanditgesellschaften muss zusätzlich festlegen, dass die Anteile der Gesellschaft ausschließlich von professionellen Anlegern und semiprofessionellen Anlegern erworben werden dürfen.
 
 (3) Der Gesellschaftsvertrag hat vorzusehen, dass
 
@@ -3362,6 +4314,8 @@ Die Anlagebedingungen der geschlossenen Investmentkommanditgesellschaft sind zus
 
 3. sich um die Vermeidung von Interessenkonflikten zu bemühen und, wenn diese sich nicht vermeiden lassen, dafür zu sorgen, dass unvermeidbare Konflikte unter der gebotenen Wahrung der Interessen der Gesellschafter gelöst werden.
 
+Die Geschäftsführung hat bei der Wahrnehmung ihrer Aufgaben unabhängig von der Verwahrstelle zu handeln.
+
 (2) Die Mitglieder der Geschäftsführung müssen zuverlässig sein und die zur Leitung der geschlossenen Investmentkommanditgesellschaft erforderliche fachliche Eignung haben, auch in Bezug auf die Art des Unternehmensgegenstandes der geschlossenen Investmentkommanditgesellschaft. Die Bestellung und das Ausscheiden von Mitgliedern der Geschäftsführung sind der Bundesanstalt unverzüglich anzuzeigen.
 
 (3) Die intern verwaltete geschlossene Publikumsinvestmentkommanditgesellschaft hat einen Beirat zu bilden, der die Geschäftsführung bei der Umsetzung der Anlagebedingungen überwacht. § 18 Absatz 2 Satz 4 und Absatz 3 Satz 2 und 4 gilt entsprechend. Die Persönlichkeit und die Sachkunde der Mitglieder des Beirats müssen Gewähr dafür bieten, dass die Interessen der Anleger gewahrt werden. Die Bestellung und das Ausscheiden von Mitgliedern des Beirats ist der Bundesanstalt unverzüglich anzuzeigen.
@@ -3388,9 +4342,11 @@ Die Anlagebedingungen der geschlossenen Investmentkommanditgesellschaft sind zus
 
 1. das Verwaltungs- und Verfügungsrecht über das Gesellschaftsvermögen nur dann auf die Verwahrstelle zur Abwicklung übergeht, wenn die geschlossene Investmentkommanditgesellschaft sich nicht in eine intern verwaltete geschlossene Investmentkommanditgesellschaft umwandelt oder keine andere externe AIF-Kapitalverwaltungsgesellschaft benennt und dies bei geschlossenen Publikumsinvestmentkommanditgesellschaften jeweils von der Bundesanstalt genehmigt wird und bei geschlossenen Spezialinvestmentkommanditgesellschaften jeweils der Bundesanstalt angezeigt wird;
 
-2. die Gesellschafter die Bestellung eines anderen Liquidators als der Verwahrstelle beschließen können.
+2. die Gesellschafter anstelle der Verwahrstelle die Bestellung der Kapitalverwaltungsgesellschaft als Liquidator beschließen können.
 
-(3) Wird eine geschlossene Publikumsinvestmentkommanditgesellschaft aufgelöst, hat sie auf den Tag, an dem das Recht der AIF-Kapitalverwaltungsgesellschaft zur Verwaltung des Gesellschaftsvermögens erlischt, einen Auflösungsbericht zu erstellen, der den Anforderungen nach § 158 entspricht.
+Im Fall der Bestellung einer anderen externen AIF-Kapitalverwaltungsgesellschaft ist § 100b Absatz 1, 3 und 4 entsprechend anzuwenden mit der Maßgabe, dass die Übertragung bei Publikumsinvestmentkommanditgesellschaften frühestens mit Erteilung der Genehmigung der Bundesanstalt wirksam wird.
+
+(3) Wird eine geschlossene Publikumsinvestmentkommanditgesellschaft aufgelöst, hat sie auf den Tag, an dem das Recht der AIF-Kapitalverwaltungsgesellschaft zur Verwaltung des Gesellschaftsvermögens erlischt, einen Auflösungsbericht zu erstellen, der den Anforderungen nach § 158 entspricht. Auf die Prüfung des Auflösungsberichts ist § 159 entsprechend anzuwenden. Die §§ 159a und 160 gelten entsprechend. Die Pflicht zur Erstellung einer Bilanz auf den Beginn der Liquidation nach § 148 Absatz 4 Satz 1 des Handelsgesetzbuchs bleibt hiervon unberührt.
 
 > (+++ § 154: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -3410,7 +4366,7 @@ Eine intern verwaltete geschlossene Investmentkommanditgesellschaft hat der Bund
 
 ### § 157 — Firma
 
-Die Firma der geschlossenen Investmentkommanditgesellschaft muss abweichend von § 19 Absatz 1 Nummer 3 des Handelsgesetzbuchs die Bezeichnung „geschlossene Investmentkommanditgesellschaft“ oder eine allgemein verständliche Abkürzung dieser Bezeichnung enthalten.
+Die Firma der geschlossenen Investmentkommanditgesellschaft muss abweichend von § 19 Absatz 1 Nummer 3 des Handelsgesetzbuchs die Bezeichnung „geschlossene Investmentkommanditgesellschaft“ oder eine allgemein verständliche Abkürzung oder eine Übersetzung dieser Bezeichnung enthalten.
 
 > (+++ § 157: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -3446,9 +4402,11 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 (2) Ein Gesellschafter der geschlossenen Investmentkommanditgesellschaft kann die Gesellschaft vor dem Ablauf der für ihre Dauer bestimmten Zeit außerordentlich kündigen und aus ihr ausscheiden, wenn ein wichtiger Grund vorliegt. § 132 Absatz 2 Satz 2 und Absatz 6 des Handelsgesetzbuchs ist entsprechend anzuwenden.
 
-(3) Wird eine geschlossene Publikumsinvestmentkommanditgesellschaft abgewickelt, hat der Liquidator jährlich sowie auf den Tag, an dem die Abwicklung beendet ist, einen Abwicklungsbericht zu erstellen, der den Anforderungen nach § 158 entspricht.
+(3) Wird eine geschlossene Publikumsinvestmentkommanditgesellschaft abgewickelt, hat der Liquidator jährlich sowie auf den Tag, an dem die Abwicklung beendet ist, einen Abwicklungsbericht zu erstellen, der den Anforderungen nach § 158 entspricht. Auf die Prüfung des Abwicklungsberichts ist § 159 entsprechend anzuwenden. Die §§ 159a, 160 gelten entsprechend. Die Pflicht zur Erstellung einer Bilanz auf die Beendigung der Liquidation gemäß § 148 Absatz 4 Satz 1 des Handelsgesetzbuchs bleibt hiervon unberührt.
 
 (4) Die Kommanditisten haften nach Beendigung der Liquidation nicht für die Verbindlichkeiten der geschlossenen Investmentkommanditgesellschaft.
+
+> (+++ § 161: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++) (+++ § 161 Abs. 1: Zur Anwendung vgl. § 353 Abs. 6 Satz 5, Abs. 9 Satz 2 u. Abs. 11 Satz 2 +++)
 
 ## Unterabschnitt 1: Allgemeines
 
@@ -3460,6 +4418,8 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 2. in Verbindung mit der Satzung der Publikumsinvestmentaktiengesellschaft mit veränderlichem Kapital das Rechtsverhältnis dieser Investmentaktiengesellschaft zu ihren Anlegern oder der EU-OGAW-Verwaltungsgesellschaft zu den Anlegern einer inländischen OGAW-Investmentaktiengesellschaft bestimmt,
 
+sind vor Ausgabe der Anteile oder Aktien in Textform festzuhalten.
+
 (2) Die Anlagebedingungen müssen neben der Bezeichnung des Investmentvermögens sowie der Angabe des Namens und des Sitzes der Verwaltungsgesellschaft mindestens folgende Angaben enthalten:
 
 1. nach welchen Grundsätzen die Auswahl der zu beschaffenden Vermögensgegenstände erfolgt, insbesondere, welche Vermögensgegenstände in welchem Umfang erworben werden dürfen, die Arten der Investmentvermögen, deren Anteile oder Aktien für das Investmentvermögen erworben werden dürfen sowie der Anteil des Investmentvermögens, der höchstens in Anteilen oder Aktien der jeweiligen Art gehalten werden darf; ob, in welchem Umfang und mit welchem Zweck Geschäfte mit Derivaten getätigt werden dürfen und welcher Anteil in Bankguthaben und Geldmarktinstrumenten gehalten wird; Techniken und Instrumente, von denen bei der Verwaltung des Investmentvermögens Gebrauch gemacht werden kann; Zulässigkeit von Kreditaufnahmen für Rechnung des Investmentvermögens;
@@ -3468,7 +4428,11 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 3. ob die zum Sondervermögen gehörenden Gegenstände im Eigentum der Verwaltungsgesellschaft oder im Miteigentum der Anleger stehen;
 
-4. unter welchen Voraussetzungen, zu welchen Bedingungen und bei welchen Stellen die Anleger die Rücknahme, gegebenenfalls den Umtausch der Anteile oder Aktien von der Verwaltungsgesellschaft verlangen können; ob und unter welchen Voraussetzungen die Rücknahme und gegebenenfalls der Umtausch der Anteile oder Aktien beschränkt werden kann sowie die maximale Dauer einer solchen Beschränkung; Voraussetzungen, unter denen die Rücknahme und gegebenenfalls der Umtausch der Anteile oder Aktien ausgesetzt werden kann;
+3a. welche Liquiditätsmanagementinstrumente, die in der Liste in Anhang IIA Nummer 2 bis 8 der Richtlinie 2009/65/EG oder in der Liste in Anhang V Nummer 2 bis 8 der Richtlinie 2011/61/EU genannt werden, ausgewählt worden sind;
+
+3b. ob und gegebenenfalls welche nicht von Nummer 3a erfassten Liquiditätsmanagementinstrumente ausgewählt worden sind;
+
+4. unter welchen Voraussetzungen, zu welchen Bedingungen und bei welchen Stellen die Anleger die Rücknahme, gegebenenfalls den Umtausch der Anteile oder Aktien von der Verwaltungsgesellschaft verlangen können, ob und unter welchen Voraussetzungen die Rücknahme und gegebenenfalls der Umtausch der Anteile oder Aktien beschränkt werden kann, ob und unter welchen Voraussetzungen die Rückgabefrist verlängert werden kann;
 
 5. in welcher Weise und zu welchen Stichtagen der Jahresbericht und der Halbjahresbericht über die Entwicklung des Investmentvermögens und seine Zusammensetzung erstellt und dem Publikum zugänglich gemacht werden;
 
@@ -3484,7 +4448,7 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 11. nach welcher Methode, in welcher Höhe und auf Grund welcher Berechnung die Vergütungen und Aufwendungserstattungen aus dem Investmentvermögen an die Verwaltungsgesellschaft, die Verwahrstelle und Dritte zu leisten sind;
 
-12. Höhe des Aufschlags bei der Ausgabe der Anteile oder Aktien oder der Abschlag bei der Rücknahme sowie sonstige vom Anleger zu entrichtende Kosten einschließlich deren Berechnung;
+12. Höhe des Aufschlags bei der Ausgabe der Anteile oder Aktien oder der Abschlag bei der Rücknahme sowie sonstige vom Anleger zu entrichtende Kosten und Gebühren einschließlich deren Berechnung;
 
 13. falls in den Anlagebedingungen für die Vergütungen und Kosten eine Pauschalgebühr vereinbart wird, die Angabe, aus welchen Vergütungen und Kosten sich die Pauschalgebühr zusammensetzt und den Hinweis, ob und welche Kosten dem Investmentvermögen gesondert in Rechnung gestellt werden;
 
@@ -3492,7 +4456,17 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 15. die Voraussetzungen für eine Übertragung der Verwaltung auf eine andere Kapitalverwaltungsgesellschaft und für einen Wechsel der Verwahrstelle;
 
-16. falls in den Anlagebedingungen Swing Pricing vereinbart wird, die Art des Swing Pricing (vollständiges oder teilweises Swing Pricing) sowie unter welchen Voraussetzungen diese Methode angewandt wird.
+16. falls in den Anlagebedingungen Swing Pricing vereinbart wird, die Art des Swing Pricing (vollständiges oder teilweises Swing Pricing) sowie unter welchen Voraussetzungen diese Methode angewandt wird;
+
+17. falls in den Anlagebedingungen Dual Pricing vereinbart wird, unter welchen Voraussetzungen diese Methode angewandt wird;
+
+18. falls das Investmentvermögen die Möglichkeit der Sachauskehr an professionelle Anleger nach § 98 Absatz 4 vorsieht, unter welchen Voraussetzungen die Sachauskehr angewandt wird;
+
+19. dass illiquide Anlagen abgespaltet werden können;
+
+20. falls Liquiditätsmanagementinstrumente nach Nummer 3b ausgewählt wurden, die Voraussetzungen zur Anwendung.
+
+> (+++ § 162: Zur Anwendung vgl. § 52 Abs. 5 +++) (+++ § 162 Abs. 2 Nr. 1: Zur Anwendung vgl. § 266 Abs. 2 Satz 2 +++)
 
 ### § 163 — Genehmigung der Anlagebedingungen
 
@@ -3510,7 +4484,19 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 2. soweit möglich, den Umtausch ihrer Anteile oder Aktien ohne weitere Kosten zu verlangen in Anteile oder Aktien eines anderen Investmentvermögens, das mit den bisherigen Anlagegrundsätzen vereinbar ist und von derselben Verwaltungsgesellschaft oder von einem Unternehmen, das zu der Verwaltungsgesellschaft in einer Verbindung im Sinne des § 290 des Handelsgesetzbuchs steht, verwaltet wird.
 
+Dieses Recht nach Satz 1 Nummer 1 oder 2 besteht spätestens ab dem Zeitpunkt, in dem die Anleger über die geplante Änderung der Anlagebedingungen nach Absatz 4 unterrichtet werden. Sind die Änderungen genehmigt oder gelten diese als genehmigt, dürfen sie frühestens vier Wochen nach der in Absatz 4 Satz 1 bestimmten Bekanntmachung in Kraft treten. § 255 Absatz 3 und 4 bleibt unberührt.
+
 (4) Vorgesehene Änderungen der Anlagebedingungen, die von der Bundesanstalt genehmigt sind, sind im Bundesanzeiger und, sofern die Anteile oder Aktien des betreffenden Investmentvermögens im Geltungsbereich dieses Gesetzes vertrieben werden dürfen, darüber hinaus in einer hinreichend verbreiteten Wirtschafts- oder Tageszeitung oder in den in dem Verkaufsprospekt bezeichneten elektronischen Informationsmedien bekannt zu machen. Im Fall von anlegerbenachteiligenden Änderungen von Angaben nach § 162 Absatz 2 Nummer 11 oder anlegerbenachteiligenden Änderungen von Angaben in Bezug auf wesentliche Anlegerrechte sowie im Falle von Änderungen im Sinne des Absatzes 3 Satz 1 sind den Anlegern zeitgleich mit der Bekanntmachung nach Satz 1 die wesentlichen Inhalte der vorgesehenen Änderungen der Anlagebedingungen und ihre Hintergründe in einer verständlichen Art und Weise mittels eines dauerhaften Datenträgers zu übermitteln; im Falle von Änderungen der bisherigen Anlagegrundsätze im Sinne des Absatzes 3 Satz 1 müssen die Anleger zusätzlich über ihre Rechte nach Absatz 3 informiert werden. Dabei ist mitzuteilen, wo und auf welche Weise weitere Informationen über die Änderung der Anlagebedingungen erlangt werden können. Die Übermittlung gilt drei Tage nach der Aufgabe zur Post oder Absendung als erfolgt. Dies gilt nicht, wenn feststeht, dass der dauerhafte Datenträger den Empfänger nicht oder zu einem späteren Zeitpunkt erreicht hat. Die Änderungen dürfen frühestens am Tag nach der Bekanntmachung im Bundesanzeiger in Kraft treten, im Fall von Änderungen der Angaben nach § 162 Absatz 2 Nummer 11 jedoch nicht vor Ablauf von vier Wochen nach der entsprechenden Bekanntmachung. Mit Zustimmung der Bundesanstalt kann ein früherer Zeitpunkt bestimmt werden, soweit es sich um eine Änderung handelt, die den Anleger begünstigt.
+
+(5) Der Inhalt bestehender Verträge zwischen der Verwaltungsgesellschaft nach Absatz 1 Satz 2 und den Anlegern wird automatisch an nach dem Vertragsschluss genehmigte Änderungen der Anlagebedingungen, die Inhalt des Vertrages geworden sind, angepasst,
+
+1. soweit die Änderungen der Anlagebedingungen zur Umsetzung neuer zwingender gesetzlicher oder aufsichtlicher Anforderungen notwendig sind und
+
+2. wenn die Änderungen der Anlagebedingungen durch die Genehmigung wirksam geworden sind.
+
+Die Verwaltungsgesellschaft hat die Anleger über die Änderungen der Verträge nach Satz 1 zu unterrichten.
+
+> (+++ § 163: Zur Anwendung vgl. § 52 Abs. 5 u. § 345 Abs. 1 Satz 5 +++) (+++ § 163 Abs. 2 Satz 2 u. 4 bis 10: Zur Geltung vgl. § 272a Abs. 5 Satz 4 +++)
 
 ### § 164 — Erstellung von Verkaufsprospekt, Basisinformationsblatt und wesentlichen Anlegerinformationen
 
@@ -3580,7 +4566,13 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 21. Verfahren und Bedingungen für die Ausgabe und die Rücknahme sowie gegebenenfalls den Umtausch von Anteilen oder Aktien;
 
-22. Beschreibung des Liquiditätsmanagements des Investmentvermögens, einschließlich der Rückgaberechte unter normalen und außergewöhnlichen Umständen, und der bestehenden Rücknahmevereinbarungen mit den Anlegern einschließlich der Voraussetzungen, unter denen die Rücknahme und gegebenenfalls auch der Umtausch von Anteilen oder Aktien beschränkt oder ausgesetzt werden kann; im Hinblick auf eine Beschränkung der Rücknahme von Anteilen oder Aktien ist zudem der Verfahrensablauf sowie deren maximale Dauer darzustellen;
+22. Beschreibung des Liquiditätsmanagements des Investmentvermögens, einschließlich
+
+a) der Rückgaberechte unter normalen und außergewöhnlichen Umständen,
+
+b) der bestehenden Rücknahmevereinbarungen mit den Anlegern einschließlich der Möglichkeit zur Aussetzung der Ausgabe, Zeichnungen, Rückkäufe und Rücknahme und gegebenenfalls auch des Umtauschs von Anteilen oder Aktien und
+
+c) einer Beschreibung der Möglichkeit und der Bedingungen für den Einsatz der nach § 30a Absatz 1 oder Absatz 3 ausgewählten und gegebenenfalls weiterer Liquiditätsmanagementinstrumente;
 
 23. die getroffenen Maßnahmen, um die Zahlungen an die Anleger, die Rücknahme der Anteile oder Aktien sowie die Verbreitung der Berichte und sonstigen Informationen über das Investmentvermögen vorzunehmen; falls Anteile oder Aktien in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum vertrieben werden, sind Angaben über die in diesem Staat getroffenen Maßnahmen zu machen und in den dort bekannt zu machenden Verkaufsprospekt aufzunehmen;
 
@@ -3618,7 +4610,9 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 40. die in Artikel 14 der Verordnung (EU) 2015/2365 sowie für OGAW die in Artikel 29 Absatz 2 der Verordnung (EU) 2016/1011 genannten Informationen;
 
-41. falls Swing Pricing vorgesehen ist, Angaben zu dessen Art (vollständiges oder teilweises Swing Pricing) und Funktionsweise sowie zur Berechnung des modifizierten Nettoinventarwertes;
+41. die in den Artikeln 6 bis 9 der Verordnung (EU) 2019/2088 und in den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 genannten Informationen,
+
+42. Informationen zur Funktionsweise der Abspaltung illiquider Anlagen.
 
 42. die in den Artikeln 6 bis 9 der Verordnung (EU) 2019/2088 und in den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 genannten Informationen.
 
@@ -3642,7 +4636,11 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 9. Angabe gemäß § 162 Absatz 2 Nummer 14; Art der möglichen Gebühren, Kosten, Steuern, Provisionen und sonstigen Aufwendungen unter Angabe der jeweiligen Höchstbeträge, die mittelbar oder unmittelbar von den Anlegern des Investmentvermögens zu tragen sind; Hinweis, dass dem Investmentvermögen neben der Vergütung zur Verwaltung des Investmentvermögens eine Verwaltungsvergütung für die im Investmentvermögen gehaltenen Anteile oder Aktien berechnet wird;
 
-10. hinsichtlich der Vergütungspolitik der Verwaltungsgesellschaft: a)die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung darüber, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, oderb)eine Zusammenfassung der Vergütungspolitik und eine Erklärung darüber, dass die Einzelheiten der aktuellen Vergütungspolitik auf einer Internetseite veröffentlicht sind, wie die Internetseite lautet und dass auf Anfrage kostenlos eine Papierversion der Internetseite zur Verfügung gestellt wird; die Erklärung umfasst auch, dass zu den auf der Internetseite einsehbaren Einzelheiten der aktuellen Vergütungspolitik eine Beschreibung der Berechnung der Vergütung und der sonstigen Zuwendungen sowie die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, gehört. die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung darüber, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, oder eine Zusammenfassung der Vergütungspolitik und eine Erklärung darüber, dass die Einzelheiten der aktuellen Vergütungspolitik auf einer Internetseite veröffentlicht sind, wie die Internetseite lautet und dass auf Anfrage kostenlos eine Papierversion der Internetseite zur Verfügung gestellt wird; die Erklärung umfasst auch, dass zu den auf der Internetseite einsehbaren Einzelheiten der aktuellen Vergütungspolitik eine Beschreibung der Berechnung der Vergütung und der sonstigen Zuwendungen sowie die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, gehört.
+10. hinsichtlich der Vergütungspolitik der Verwaltungsgesellschaft:
+
+a) die Einzelheiten der aktuellen Vergütungspolitik, darunter eine Beschreibung darüber, wie die Vergütung und die sonstigen Zuwendungen berechnet werden, und die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, oder
+
+b) eine Zusammenfassung der Vergütungspolitik und eine Erklärung darüber, dass die Einzelheiten der aktuellen Vergütungspolitik auf einer Internetseite veröffentlicht sind, wie die Internetseite lautet und dass auf Anfrage kostenlos eine Papierversion der Internetseite zur Verfügung gestellt wird; die Erklärung umfasst auch, dass zu den auf der Internetseite einsehbaren Einzelheiten der aktuellen Vergütungspolitik eine Beschreibung der Berechnung der Vergütung und der sonstigen Zuwendungen sowie die Identität der für die Zuteilung der Vergütung und sonstigen Zuwendungen zuständigen Personen, einschließlich der Zusammensetzung des Vergütungsausschusses, falls es einen solchen Ausschuss gibt, gehört.
 
 (4) Sofern die Verwaltungsgesellschaft für Rechnung des Investmentvermögens Geschäfte mit Derivaten tätigen darf, muss der Verkaufsprospekt an hervorgehobener Stelle erläutern, ob diese Geschäfte zu Absicherungszwecken oder als Teil der Anlagestrategie getätigt werden dürfen und wie sich die Verwendung von Derivaten möglicherweise auf das Risikoprofil des Investmentvermögens auswirkt.
 
@@ -3654,15 +4652,19 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 1. Identität des Primebrokers, Beschreibung jeder wesentlichen Vereinbarung zwischen dem Investmentvermögen und seinen Primebrokern, Art und Weise der Beilegung diesbezüglicher Interessenkonflikte;
 
-2. Angaben über jede eventuell bestehende Haftungsübertragung auf den Primebroker.
+2. Angaben über jede eventuell bestehende Haftungsübertragung auf den Primebroker;
+
+3. eine Liste der Gebühren, Entgelte und sonstigen Kosten, die von der Kapitalverwaltungsgesellschaft im Zusammenhang mit der Verwaltung des AIF getragen werden und die direkt und indirekt dem AIF zugeordnet werden.
 
 (8) Die Bundesanstalt kann verlangen, dass in den Verkaufsprospekt weitere Angaben aufgenommen werden, wenn sie Grund zu der Annahme hat, dass die Angaben für die Erwerber erforderlich sind.
 
 (9) Etwaige Prognosen im Verkaufsprospekt sind deutlich als solche zu kennzeichnen.
 
+> (+++ § 165: Zur Anwendung vgl. § 52 Abs. 5 +++) § 165 Abs. 2 Nr. 34 Kursivdruck: Eingef. durch Art. 1 Nr. 58 Buchst. a DBuchst. bb G v. 3.3.2016 I 348 mWv 18.3.2016 (abweichend vom Bundesgesetzblatt wurde das Zeichen "," duch das Zeichen ";" ersetzt)
+
 ### § 166 — Inhalt, Form und Gestaltung der wesentlichen Anlegerinformationen; Verordnungsermächtigung
 
-(1) Die wesentlichen Anlegerinformationen sollen den Anleger in die Lage versetzen, Art und Risiken des angebotenen Anlageproduktes zu verstehen und auf dieser Grundlage eine fundierte Anlageentscheidung zu treffen.
+(1) Die wesentlichen Anlegerinformationen, einschließlich des Namens des OGAW, sind vorvertragliche Informationen und sollen den Anleger in die Lage versetzen, Art und Risiken des angebotenen Anlageproduktes zu verstehen und auf dieser Grundlage eine fundierte Anlageentscheidung zu treffen.
 
 (2) Die wesentlichen Anlegerinformationen müssen folgende Angaben zu den wesentlichen Merkmalen des betreffenden Investmentvermögens enthalten:
 
@@ -3700,7 +4702,7 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 (2) Abweichend von Absatz 1 ist in den Fällen des § 179 Absatz 1 Satz 1, Absatz 6 Satz 1, des § 180 Absatz 1 Satz 2 und Absatz 2 Satz 1, des § 186 Absatz 3 Satz 3, des § 297 Absatz 4 Satz 1 und des § 298 Absatz 2 Nummer 4 und 5 die Verwendung eines anderen dauerhaften Datenträgers als Papier nur zulässig, wenn dies auf Grund der Rahmenbedingungen, unter denen das Geschäft ausgeführt wird, angemessen ist und der Anleger sich ausdrücklich für diese andere Form der Übermittlung von Informationen entschieden hat. Eine elektronische Übermittlung von Informationen gilt im Hinblick auf die Rahmenbedingungen, unter denen das Geschäft ausgeführt wird oder werden soll, als angemessen, wenn der Anleger für die Ausführung dieses Geschäfts eine E-Mail-Adresse angegeben hat.
 
-(3) Soweit die Kapitalverwaltungsgesellschaft Anteile oder Aktien nicht selbst verwahrt oder die Übermittlung von Informationen nicht selbst vornehmen kann, hat sie den depotführenden Stellen der Anleger die Informationen in angemessener Weise für eine Übermittlung an die Anleger bereitzustellen. Die depotführenden Stellen haben den Anlegern die Informationen unverzüglich nach der Bereitstellung zu übermitteln. Die Kapitalverwaltungsgesellschaft hat der depotführenden Stelle die Aufwendungen zu erstatten, die diese für die Vervielfältigung von Mitteilungen und für die Verwendung des dauerhaften Datenträgers an die Anleger erbracht hat. Für die Höhe des Aufwendungsersatzanspruchs gilt § 67f Absatz 1 des Aktiengesetzes und eine auf Grund der Ermächtigung in § 67f Absatz 3 des Aktiengesetzes erlassene Verordnung. Bis zum Inkrafttreten einer solchen Verordnung, jedoch längstens bis einschließlich 3. September 2025, ist die Verordnung über den Ersatz von Aufwendungen der Kreditinstitute vom 17. Juni 2003 (BGBl. I S. 885), die durch Artikel 15 des Gesetzes vom 30. Juli 2009 (BGBl. I S. 2479) geändert worden ist, in der bis einschließlich 2. September 2020 geltenden Fassung weiter sinngemäß anwendbar.
+(3) Soweit die Kapitalverwaltungsgesellschaft Anteile oder Aktien nicht selbst verwahrt oder die Übermittlung von Informationen nicht selbst vornehmen kann, hat sie den depotführenden Stellen der Anleger die Informationen in angemessener Weise für eine Übermittlung an die Anleger bereitzustellen. Die depotführenden Stellen haben den Anlegern die Informationen unverzüglich nach der Bereitstellung zu übermitteln. Die Kapitalverwaltungsgesellschaft hat der depotführenden Stelle die Aufwendungen zu erstatten, die diese für die Vervielfältigung von Mitteilungen und für die Verwendung des dauerhaften Datenträgers an die Anleger erbracht hat. Für die Höhe des Aufwendungsersatzanspruchs gilt § 4 Absatz 1 Nummer 2 und 3 sowie Absatz 2 der Intermediäre-Aufwendungsersatz-Verordnung vom 1. April 2025 (BGBl. 2025 I Nr. 104) in der jeweils geltenden Fassung entsprechend.
 
 > (+++ § 167: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
@@ -3708,7 +4710,9 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 (1) Der Nettoinventarwert je Anteil oder je Aktie ergibt sich aus der Teilung des Wertes des offenen Publikumsinvestmentvermögens durch die Zahl der in den Verkehr gelangten Anteile oder Aktien. Der Wert eines offenen Publikumsinvestmentvermögens ist auf Grund der jeweiligen Verkehrswerte der zu ihm gehörenden Vermögensgegenstände abzüglich der aufgenommenen Kredite und sonstigen Verbindlichkeiten zu ermitteln. Zur Bestimmung des Verkehrswertes des Vermögensgegenstandes ist das jeweilige gesetzliche oder marktübliche Verfahren zugrunde zu legen.
 
-(1a) Falls die Kapitalverwaltungsgesellschaft von der Möglichkeit des Swing Pricing Gebrauch macht, ist zusätzlich zum Nettoinventarwert der modifizierte Nettoinventarwert je Anteil oder je Aktie zu berechnen. Die Vorgaben der §§ 170, 212, 216 Absatz 7, des § 217 Absatz 3 Satz 1 sowie des § 297 Absatz 2 Satz 1 gelten für den modifizierten Nettoinventarwert entsprechend mit der Maßgabe, dass jeweils anstelle des Nettoinventarwertes der modifizierte Nettoinventarwert zu veröffentlichen oder bekanntzugeben ist.
+(1a) Falls die Kapitalverwaltungsgesellschaft von der Möglichkeit des Swing Pricing Gebrauch macht, ist zusätzlich zum Nettoinventarwert je Anteil oder je Aktie der modifizierte Nettoinventarwert je Anteil oder je Aktie zu berechnen. Die Vorgaben der §§ 170, 212, 216 Absatz 7, des § 217 Absatz 3 Satz 1 sowie des § 297 Absatz 2 Satz 1 gelten für den modifizierten Nettoinventarwert je Anteil oder je Aktie entsprechend mit der Maßgabe, dass jeweils anstelle des Nettoinventarwertes je Anteil oder je Aktie der modifizierte Nettoinventarwert je Anteil oder je Aktie zu veröffentlichen oder bekanntzugeben ist.
+
+(1b) Falls die Kapitalverwaltungsgesellschaft von der Möglichkeit des Dual Pricing Gebrauch macht, ist zusätzlich zum Nettoinventarwert je Anteil oder je Aktie der für den Ausgabe- und Rücknahmepreise jeweils zugrunde zu legenden Nettoinventarwert je Anteil oder je Aktie zu berechnen. Die Vorgaben der §§ 170, 212, 216 Absatz 7, des § 217 Absatz 3 Satz 1 sowie des § 297 Absatz 2 Satz 1 gelten entsprechend mit der Maßgabe, dass jeweils anstelle des Nettoinventarwertes je Anteil oder je Aktie der für den Ausgabe- und Rücknahmepreise jeweils zugrunde zu legende Nettoinventarwert je Anteil oder je Aktie zu veröffentlichen oder bekanntzugeben ist.
 
 (2) Bei Vermögensgegenständen, die zum Handel an einer Börse zugelassen oder an einem anderen organisierten Markt zugelassen oder in diesen einbezogen sind, ist als Verkehrswert der Kurswert der Vermögensgegenstände anzusetzen, sofern dieser eine verlässliche Bewertung gewährleistet.
 
@@ -3730,6 +4734,8 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 
 4. Merkmale der Ausführungsplätze, an die der Auftrag weitergeleitet werden kann.
 
+Geschäftsabschlüsse für das offene Publikumsinvestmentvermögen zu nicht marktgerechten Bedingungen sind unzulässig, wenn sie für das offene Publikumsinvestmentvermögen nachteilig sind.
+
 (8) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, weitere Bestimmungen über die Bewertung der Vermögensgegenstände und die Anteil- oder Aktienwertermittlung sowie über die Berücksichtigung ungewisser Steuerverpflichtungen bei der Anteil- oder Aktienwertermittlung zu erlassen. Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 > (+++ § 168: Zur Anwendung vgl. § 52 Abs. 5 u. § 248 +++)
@@ -3739,6 +4745,8 @@ Der Jahresabschluss einer geschlossenen Publikumsinvestmentkommanditgesellschaft
 (1) Die Kapitalverwaltungsgesellschaft hat eine interne Bewertungsrichtlinie zu erstellen. Die Bewertungsrichtlinie legt geeignete und kohärente Verfahren für die ordnungsgemäße, transparente und unabhängige Bewertung der Vermögensgegenstände des Investmentvermögens fest. Die Bewertungsrichtlinie soll vorsehen, dass für jeden Vermögensgegenstand ein geeignetes, am jeweiligen Markt anerkanntes Wertermittlungsverfahren zugrunde zu legen ist und dass die Auswahl des Verfahrens zu begründen ist.
 
 (2) Die Bewertung der Vermögensgegenstände hat unparteiisch und mit der gebotenen Sachkenntnis, Sorgfalt und Gewissenhaftigkeit zu erfolgen.
+
+(3) Die Kriterien für die Verfahren für die ordnungsgemäße Bewertung der Vermögensgegenstände und für die Berechnung des Nettoinventarwertes pro Anteil oder Aktie sowie deren konsistente Anwendung und die Überprüfung der Verfahren, Methoden und für Berechnungen bestimmen sich nach den Artikeln 67 bis 74 der Delegierten Verordnung (EU) Nr. 231/2013. Für das Bewertungsverfahren bei inländischen OGAW sind die Artikel 67 bis 74 der Delegierten Verordnung (EU) Nr. 231/2013 entsprechend anzuwenden.
 
 > (+++ § 169: Zur Anwendung vgl. § 52 Abs. 5 u. § 249 Abs. 1 +++)
 
@@ -3770,6 +4778,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 6. gegebenenfalls die Informationen für die Anleger nach § 180 Absatz 1.
 
+Bei einem EU-OGAW, der Anteile an mindestens einen OGAW-Feederfonds ausgegeben hat, selbst kein Feederfonds ist und keine Anteile eines Feederfonds hält (EU-Master-OGAW) hat die Kapitalverwaltungsgesellschaft, die den Feederfonds verwaltet, außerdem eine Bestätigung der zuständigen Stelle des Herkunftsstaates des Masterfonds beizufügen, dass dieser ein EU-OGAW ist, selbst nicht Feederfonds ist und keine Anteile an einem anderen Feederfonds hält. Fremdsprachige Unterlagen sind mit einer deutschen Übersetzung vorzulegen.
+
 (4) Der beabsichtigte Wechsel der Anlage in einen anderen Masterfonds bedarf der vorherigen Genehmigung durch die Bundesanstalt gemäß Absatz 1. Dem Antrag auf Genehmigung sind folgende Angaben und Unterlagen beizufügen:
 
 1. der Antrag auf Genehmigung der Änderung der Anlagebedingungen unter Bezeichnung des Masterfonds,
@@ -3789,6 +4799,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 (1) Verwaltet eine Kapitalverwaltungsgesellschaft Masterfonds und Feederfonds, muss sie so organisiert sein, dass das Risiko von Interessenkonflikten zwischen Feederfonds und Masterfonds oder zwischen Feederfonds und anderen Anlegern des Masterfonds möglichst gering ist. Die Kapitalverwaltungsgesellschaft muss insbesondere geeignete Regelungen zu den Kosten und Gebühren festlegen, die der Feederfonds zu tragen hat. Sie muss gegebenenfalls geeignete Regelungen festlegen zu Rückerstattungen des Masterfonds an den Feederfonds sowie zu den Anteil-oder Aktienklassen des Masterfonds, die von Feederfonds erworben werden können.
 
 (2) Bei der Anwendung von angemessenen Grundsätzen und Verfahren gemäß § 26 Absatz 6 zur Verhinderung von Beeinträchtigungen der Marktstabilität und Marktintegrität sind insbesondere angemessene Maßnahmen zur Abstimmung der Zeitpläne für die Berechnung und Veröffentlichung des Wertes von Investmentvermögen, insbesondere von Masterfonds und Feederfonds, zu treffen.
+
+> (+++ § 172: Zur Anwendung vgl. § 52 Abs. 5 +++) (+++ § 172: Zur Geltung vgl. § 272a Abs. 6 +++)
 
 ### § 173 — Verkaufsprospekt, Anlagebedingungen, Jahresbericht
 
@@ -3828,6 +4840,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 2. Derivate nach § 197 Absatz 1, sofern diese ausschließlich für Absicherungszwecke verwendet werden.
 
+§ 112 Absatz 2 Satz 1 und 2 bleibt unberührt.
+
 (2) Die Kapitalverwaltungsgesellschaft darf für Rechnung eines Masterfonds keine Anteile an einem Feederfonds halten.
 
 (3) Die Kapitalverwaltungsgesellschaft muss für die Zwecke der Einhaltung des § 197 Absatz 2 das Marktrisikopotenzial eines Feederfonds berechnen aus der Kombination seines Marktrisikopotenzials durch den Einsatz von Derivaten nach Absatz 1 Satz 3 Nummer 2 mit
@@ -3836,7 +4850,7 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 2. dem höchstmöglichen Marktrisikopotenzial des Masterfonds durch den Einsatz von Derivaten gemäß seiner Anlagebedingungen oder seiner Satzung im Verhältnis zur Anlage des Feederfonds in dem Masterfonds.
 
-(4) Wird die Rücknahme der Anteile eines Masterfonds zeitweilig ausgesetzt, ist die den Feederfonds verwaltende Kapitalverwaltungsgesellschaft abweichend von § 98 Absatz 2 Satz 1 oder § 116 Absatz 2 Satz 6 dazu berechtigt, die Rücknahme der Anteile des Feederfonds während des gleichen Zeitraums auszusetzen.
+(4) Werden die Rückkäufe oder wird die Rücknahme der Anteile eines Masterfonds zeitweilig ausgesetzt, ist die den Feederfonds verwaltende Kapitalverwaltungsgesellschaft abweichend von § 98 Absatz 2 Satz 1 oder § 116 Absatz 2 Satz 6 dazu berechtigt, die Rückkäufe oder die Rücknahme der Anteile des Feederfonds während des gleichen Zeitraums auszusetzen.
 
 > (+++ § 174: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
@@ -3886,6 +4900,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 4. alle nach § 38 Absatz 3 Satz 4 in Verbindung mit § 29 Absatz 3 des Kreditwesengesetzes mitgeteilten Tatsachen,
 
+die den Masterfonds, seine Verwahrstelle oder seinen Abschlussprüfer betreffen.
+
 (2) Sind nur die Anlagebedingungen des Masterfonds nach den Vorschriften dieses Gesetzes genehmigt worden, unterrichtet die Bundesanstalt die zuständigen Stellen des Herkunftsstaates des EU-Feeder-OGAW unverzüglich über
 
 1. jede Entscheidung,
@@ -3895,6 +4911,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 3. jede Feststellung von Zuwiderhandlungen gegen die Bestimmungen dieses Unterabschnitts sowie
 
 4. alle nach § 38 Absatz 3 Satz 4 in Verbindung mit § 29 Absatz 3 des Kreditwesengesetzes mitgeteilten Tatsachen,
+
+die den Masterfonds, seine Verwahrstelle oder seinen Abschlussprüfer betreffen.
 
 (3) Sind nur die Anlagebedingungen des Feederfonds nach den Vorschriften dieses Gesetzes genehmigt worden und erhält die Bundesanstalt Informationen entsprechend Absatz 2 von den zuständigen Stellen des Herkunftsstaates des EU-Master-OGAW, unterrichtet sie die Kapitalverwaltungsgesellschaft, die den Feederfonds verwaltet, unverzüglich darüber.
 
@@ -3906,9 +4924,23 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 (2) Bei der Abwicklung eines inländischen Masterfonds ist auch der inländische Feederfonds abzuwickeln, es sei denn, die Bundesanstalt genehmigt ein Weiterbestehen als Feederfonds durch Anlage in einem anderen Masterfonds oder eine Umwandlung des Feederfonds in ein inländisches Investmentvermögen, das kein Feederfonds ist. Für die Genehmigung nach Satz 1 hat die Kapitalverwaltungsgesellschaft folgende Angaben und Unterlagen spätestens zwei Monate nach Kenntnis der verbindlichen Entscheidung über die Abwicklung des Masterfonds bei der Bundesanstalt einzureichen:
 
-1. bei Anlage in einem anderen Masterfonds a)den Antrag auf Genehmigung des Weiterbestehens,b)den Antrag auf Genehmigung der Änderung der Anlagebedingungen mit der Bezeichnung des Masterfonds, in dessen Anteile mindestens 85 Prozent des Wertes des Investmentvermögens angelegt werden sollen,c)die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen undd)die Angaben und Unterlagen nach § 171 Absatz 3; den Antrag auf Genehmigung des Weiterbestehens, den Antrag auf Genehmigung der Änderung der Anlagebedingungen mit der Bezeichnung des Masterfonds, in dessen Anteile mindestens 85 Prozent des Wertes des Investmentvermögens angelegt werden sollen, die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen und die Angaben und Unterlagen nach § 171 Absatz 3;
+1. bei Anlage in einem anderen Masterfonds
 
-2. bei Umwandlung des inländischen Feederfonds in ein inländisches Investmentvermögen, das kein Feederfonds ist, a)den Antrag auf Genehmigung der Änderung der Anlagebedingungen,b)die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen. den Antrag auf Genehmigung der Änderung der Anlagebedingungen, die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen.
+a) den Antrag auf Genehmigung des Weiterbestehens,
+
+b) den Antrag auf Genehmigung der Änderung der Anlagebedingungen mit der Bezeichnung des Masterfonds, in dessen Anteile mindestens 85 Prozent des Wertes des Investmentvermögens angelegt werden sollen,
+
+c) die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen und
+
+d) die Angaben und Unterlagen nach § 171 Absatz 3;
+
+2. bei Umwandlung des inländischen Feederfonds in ein inländisches Investmentvermögen, das kein Feederfonds ist,
+
+a) den Antrag auf Genehmigung der Änderung der Anlagebedingungen,
+
+b) die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen.
+
+Wenn die Verwaltungsgesellschaft des Masterfonds die Kapitalverwaltungsgesellschaft des Feederfonds mehr als fünf Monate vor dem Beginn der Abwicklung des Masterfonds über ihre verbindliche Entscheidung zur Abwicklung informiert hat, hat die Kapitalverwaltungsgesellschaft des Feederfonds abweichend von der Frist nach Satz 2 den Genehmigungsantrag und die Angaben und Unterlagen nach Satz 2 spätestens drei Monate vor der Abwicklung des Masterfonds bei der Bundesanstalt einzureichen.
 
 (3) Die Bundesanstalt hat die Genehmigung innerhalb einer Frist von 15 Arbeitstagen zu erteilen, wenn alle in Absatz 2 genannten Angaben und Unterlagen vollständig vorliegen und die Anforderungen nach diesem Abschnitt erfüllen. Liegen die Voraussetzungen für die Genehmigung nicht vor, hat die Bundesanstalt dies der Kapitalverwaltungsgesellschaft innerhalb der Frist nach Satz 1 unter Angabe der Gründe mitzuteilen und fehlende oder geänderte Angaben oder Unterlagen anzufordern. Mit dem Eingang der angeforderten Angaben oder Unterlagen beginnt der Lauf der in Satz 1 genannten Frist erneut. Die Genehmigung gilt als erteilt, wenn über den Genehmigungsantrag nicht innerhalb der Frist nach Satz 1 entschieden worden ist und eine Mitteilung nach Satz 2 nicht erfolgt ist. Auf Antrag der Kapitalverwaltungsgesellschaft hat die Bundesanstalt die Genehmigung nach Satz 4 zu bestätigen.
 
@@ -3922,6 +4954,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 2. ganz oder neben einer Barzahlung zumindest teilweise in Form einer Übertragung von Vermögensgegenständen, wenn die Kapitalverwaltungsgesellschaft des Feederfonds damit einverstanden ist und die Master-Feeder-Vereinbarung oder die internen Regelungen für Geschäftstätigkeiten und die verbindliche Entscheidung zur Abwicklung des Masterfonds dies vorsehen.
 
+Bankguthaben, die der Feederfonds vor Genehmigung nach Absatz 2 als Abwicklungserlöse erhalten hat, dürfen vor einer Wiederanlage gemäß Absatz 2 Satz 2 Nummer 1 oder Nummer 2 lediglich für ein effizientes Liquiditätsmanagement angelegt werden. Die Kapitalverwaltungsgesellschaft darf erhaltene Vermögensgegenstände nach Satz 1 Nummer 2 jederzeit gegen Barzahlung veräußern.
+
 > (+++ § 178: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
 ### § 179 — Verschmelzung oder Spaltung des Masterfonds
@@ -3932,7 +4966,11 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 1. Feederfonds desselben Masterfonds bleibt und der Masterfonds übernehmendes Investmentvermögen einer Verschmelzung ist oder ohne wesentliche Veränderungen aus einer Spaltung hervorgeht,
 
-2. Feederfonds eines anderen aus der Verschmelzung oder Spaltung hervorgegangenen Masterfonds wird und a)der Masterfonds übertragendes Investmentvermögen einer Verschmelzung ist und der Feederfonds Anteile am übernehmenden Masterfonds erhält oderb)der Feederfonds nach einer Spaltung eines Masterfonds Anteile am Investmentvermögen erhält und dieses sich nicht wesentlich vom Masterfonds unterscheidet, der Masterfonds übertragendes Investmentvermögen einer Verschmelzung ist und der Feederfonds Anteile am übernehmenden Masterfonds erhält oder der Feederfonds nach einer Spaltung eines Masterfonds Anteile am Investmentvermögen erhält und dieses sich nicht wesentlich vom Masterfonds unterscheidet,
+2. Feederfonds eines anderen aus der Verschmelzung oder Spaltung hervorgegangenen Masterfonds wird und
+
+a) der Masterfonds übertragendes Investmentvermögen einer Verschmelzung ist und der Feederfonds Anteile am übernehmenden Masterfonds erhält oder
+
+b) der Feederfonds nach einer Spaltung eines Masterfonds Anteile am Investmentvermögen erhält und dieses sich nicht wesentlich vom Masterfonds unterscheidet,
 
 3. Feederfonds eines anderen nicht aus der Verschmelzung oder Spaltung hervorgegangenen Masterfonds wird oder
 
@@ -3940,11 +4978,27 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 (3) Dem Antrag gemäß Absatz 2 sind folgende Angaben und Unterlagen spätestens einen Monat nach Kenntnis der Verschmelzung oder Spaltung des Masterfonds bei der Bundesanstalt einzureichen:
 
-1. bei einem Antrag nach Absatz 2 Satz 2 Nummer 1 a)gegebenenfalls der Antrag auf Genehmigung der Änderung der Anlagebedingungen undb)gegebenenfalls die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen; gegebenenfalls der Antrag auf Genehmigung der Änderung der Anlagebedingungen und gegebenenfalls die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen;
+1. bei einem Antrag nach Absatz 2 Satz 2 Nummer 1
 
-2. bei einem Antrag nach Absatz 2 Satz 2 Nummer 2 oder Nummer 3 a)der Antrag auf Genehmigung der Änderung der Anlagebedingungen unter Bezeichnung des Masterfonds,b)die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen undc)die Angaben und Unterlagen nach § 171 Absatz 3; der Antrag auf Genehmigung der Änderung der Anlagebedingungen unter Bezeichnung des Masterfonds, die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen und die Angaben und Unterlagen nach § 171 Absatz 3;
+a) gegebenenfalls der Antrag auf Genehmigung der Änderung der Anlagebedingungen und
 
-3. bei einem Antrag nach Absatz 2 Satz 2 Nummer 4 a)der Antrag auf Genehmigung der Änderung der Anlagebedingungen undb)die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen. der Antrag auf Genehmigung der Änderung der Anlagebedingungen und die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen.
+b) gegebenenfalls die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen;
+
+2. bei einem Antrag nach Absatz 2 Satz 2 Nummer 2 oder Nummer 3
+
+a) der Antrag auf Genehmigung der Änderung der Anlagebedingungen unter Bezeichnung des Masterfonds,
+
+b) die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen und
+
+c) die Angaben und Unterlagen nach § 171 Absatz 3;
+
+3. bei einem Antrag nach Absatz 2 Satz 2 Nummer 4
+
+a) der Antrag auf Genehmigung der Änderung der Anlagebedingungen und
+
+b) die vorgenommenen Änderungen des Verkaufsprospekts und entweder des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen.
+
+Hat die Verwaltungsgesellschaft des Masterfonds der Kapitalverwaltungsgesellschaft des Feederfonds die Verschmelzungsinformationen nach § 177 mehr als vier Monate vor der geplanten Verschmelzung oder Spaltung übermittelt, hat die Kapitalverwaltungsgesellschaft des Feederfonds abweichend von der Frist nach Satz 1 den Genehmigungsantrag und die Angaben und Unterlagen nach Satz 1 spätestens drei Monate vor dem Wirksamwerden der Verschmelzung eines Masterfonds oder der Spaltung eines ausländischen Masterfonds bei der Bundesanstalt einzureichen.
 
 (4) Die Bundesanstalt hat die Genehmigung innerhalb einer Frist von 15 Arbeitstagen zu erteilen, wenn alle in Absatz 3 genannten Angaben und Unterlagen vollständig vorliegen und die Anforderungen nach diesem Abschnitt erfüllen. Liegen die Voraussetzungen für die Genehmigung nicht vor, hat die Bundesanstalt dies der Kapitalverwaltungsgesellschaft innerhalb der Frist nach Satz 1 unter Angabe der Gründe mitzuteilen und fehlende oder geänderte Angaben oder Unterlagen anzufordern. Mit dem Eingang der angeforderten Angaben oder Unterlagen beginnt der Lauf der in Satz 1 genannten Frist erneut. Die Genehmigung gilt als erteilt, wenn über den Genehmigungsantrag nicht innerhalb der Frist nach Satz 1 entschieden worden ist und eine Mitteilung nach Satz 2 nicht erfolgt ist. Auf Antrag der Kapitalverwaltungsgesellschaft hat die Bundesanstalt die Genehmigung nach Satz 4 zu bestätigen.
 
@@ -3960,6 +5014,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 2. ganz oder neben einer Barzahlung zumindest teilweise in Form einer Übertragung von Vermögensgegenständen, wenn sie damit einverstanden ist und die Master-Feeder-Vereinbarung dies vorsieht.
 
+Die Kapitalverwaltungsgesellschaft des Feederfonds darf erhaltene Vermögensgegenstände, die sie nach Satz 1 Nummer 2 erhalten hat, jederzeit gegen Barzahlung veräußern. Sie darf Barzahlungen, die sie nach Satz 1 Nummer 1 erhalten hat, vor einer Wiederanlage gemäß Absatz 2 Satz 2 Nummer 2 oder Nummer 3 lediglich für ein effizientes Liquiditätsmanagement anlegen.
+
 > (+++ § 179: Zur Anwendung vgl. § 52 Abs. 5 +++)
 
 ### § 180 — Umwandlung in Feederfonds oder Änderung des Masterfonds
@@ -3974,11 +5030,15 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 4. den Hinweis, dass die Anleger das Recht haben, innerhalb von 30 Tagen die kostenlose Rücknahme ihrer Anteile zu verlangen, gegebenenfalls unter Anrechnung der Gebühren, die zur Abdeckung der Rücknahmekosten entstanden sind.
 
+Diese Informationen müssen spätestens 30 Tage vor dem in Satz 1 Nummer 3 genannten Datum auf einem dauerhaften Datenträger zur Verfügung gestellt werden. Die in Satz 1 Nummer 4 genannte Frist beginnt mit dem Zugang der Informationen.
+
 (2) Wurde ein EU-OGAW in einen EU-Feeder-OGAW umgewandelt oder ändert ein EU-OGAW als Feederfonds seinen Masterfonds und wurde der EU-OGAW oder der EU-Feeder-OGAW bereits gemäß § 310 zum Vertrieb angezeigt, sind die in Artikel 64 Absatz 1 der Richtlinie 2009/65/EG genannten Informationen den Anlegern in deutscher Sprache auf einem dauerhaften Datenträger zur Verfügung zu stellen. Die EU-OGAW-Verwaltungsgesellschaft oder die Kapitalverwaltungsgesellschaft, die den EU-Feeder-OGAW verwaltet, ist für die Erstellung der Übersetzung verantwortlich. Die Übersetzung muss den Inhalt des Originals richtig und vollständig wiedergeben.
 
 (3) Die Kapitalverwaltungsgesellschaft darf für Rechnung des Feederfonds vor Ablauf der in Absatz 1 Satz 2 genannten Frist nur Anteile des Masterfonds unter Berücksichtigung der bisher geltenden Anlagegrenzen erwerben.
 
 (4) In den Fällen der Umwandlung in einen Feederfonds nach Absatz 1 ist die Übertragung aller Vermögensgegenstände des in den Feederfonds umgewandelten Investmentvermögens an den Masterfonds gegen Ausgabe von Anteilen am Masterfonds zulässig.
+
+> (+++ § 180: Zur Anwendung vgl. § 52 Abs. 5 +++) (+++ § 180 Abs. 3: Zur Geltung vgl. § 272h Abs. 2 +++)
 
 ## Unterabschnitt 3: Verschmelzung von offenen Publikumsinvestmentvermögen
 
@@ -4004,6 +5064,8 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 4. die Verschmelzungsinformationen nach § 186 Absatz 1 oder bei einer grenzüberschreitenden Verschmelzung gemäß Artikel 43 der Richtlinie 2009/65/EG, die den Anlegern des übertragenden Sondervermögens und des übernehmenden Sondervermögens oder des EU-OGAW zu der geplanten Verschmelzung übermittelt werden sollen.
 
+Bei einer Verschmelzung durch Neugründung eines Sondervermögens ist dem Antrag auf Genehmigung zusätzlich zu den in Satz 1 genannten Angaben und Unterlagen ein Antrag auf Genehmigung der Anlagebedingungen des neu zu gründenden Sondervermögens nach den §§ 162 und 163 beizufügen. Bei einer Verschmelzung durch Neugründung eines EU-OGAW ist dem Antrag auf Genehmigung zusätzlich zu den in Satz 1 genannten Angaben und Unterlagen ein Nachweis darüber beizufügen, dass die Genehmigung der Anlagebedingungen des neu zu gründenden EU-OGAW bei der zuständigen Stelle des Herkunftsmitgliedstaates beantragt wurde. Die Angaben und Unterlagen nach Satz 1 Nummer 1 bis 4 sind in deutscher Sprache und bei einer grenzüberschreitenden Verschmelzung auch in der Amtssprache oder in einer der Amtssprachen der zuständigen Stellen des Herkunftsmitgliedstaates des übernehmenden EU-OGAW oder einer von diesen gebilligten Sprache einzureichen.
+
 (3) Fehlende Angaben und Unterlagen fordert die Bundesanstalt innerhalb von zehn Arbeitstagen nach Eingang des Genehmigungsantrags an. Liegt der vollständige Antrag vor, übermittelt die Bundesanstalt bei einer grenzüberschreitenden Verschmelzung den zuständigen Stellen des Herkunftsstaates des übernehmenden EU-OGAW unverzüglich Abschriften der Angaben und Unterlagen nach Absatz 2.
 
 (4) Die Bundesanstalt prüft, ob den Anlegern angemessene Verschmelzungsinformationen zur Verfügung gestellt werden; dabei berücksichtigt sie die potenziellen Auswirkungen der geplanten Verschmelzung auf die Anleger des übertragenden und des übernehmenden Sondervermögens. Sie kann von der Kapitalverwaltungsgesellschaft des übertragenden Sondervermögens verlangen, dass die Verschmelzungsinformationen für die Anleger des übertragenden Sondervermögens klarer gestaltet werden. Soweit sie eine Nachbesserung der Verschmelzungsinformationen für die Anleger des übernehmenden Sondervermögens für erforderlich hält, kann sie innerhalb von 15 Arbeitstagen nach dem Erhalt des vollständigen Antrags gemäß Absatz 2 eine Änderung verlangen.
@@ -4014,7 +5076,11 @@ Gibt die Kapitalverwaltungsgesellschaft oder die Verwahrstelle den Ausgabepreis 
 
 2. bei einer grenzüberschreitenden Verschmelzung für den übernehmenden EU-OGAW der Vertrieb der Anteile sowohl gemäß § 310 im Inland als auch gemäß Artikel 93 der Richtlinie 2009/65/EG zumindest in denjenigen Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum angezeigt wurde, in denen auch für das übertragende OGAW-Sondervermögen der Vertrieb der Anteile gemäß Artikel 93 der Richtlinie 2009/65/EG angezeigt wurde,
 
-3. die Bundesanstalt a)keine oder keine weitere Nachbesserung der Verschmelzungsinformationen nach Absatz 4 verlangt hat oderb)bei einer grenzüberschreitenden Verschmelzung keinen Hinweis der zuständigen Stellen des Herkunftsmitgliedstaates des übernehmenden EU-OGAW erhalten hat, dass die Verschmelzungsinformationen nicht zufriedenstellend im Sinne des Artikels 39 Absatz 3 Unterabsatz 4 Satz 1 der Richtlinie 2009/65/EG sind, oder eine Mitteilung der zuständigen Stellen des Herkunftsmitgliedstaates im Sinne des Artikels 39 Absatz 3 Unterabsatz 4 Satz 2 der Richtlinie 2009/65/EG erhalten hat, dass die Nachbesserung der Verschmelzungsinformationen zufriedenstellend ist, und keine oder keine weitere Nachbesserung der Verschmelzungsinformationen nach Absatz 4 verlangt hat oder bei einer grenzüberschreitenden Verschmelzung keinen Hinweis der zuständigen Stellen des Herkunftsmitgliedstaates des übernehmenden EU-OGAW erhalten hat, dass die Verschmelzungsinformationen nicht zufriedenstellend im Sinne des Artikels 39 Absatz 3 Unterabsatz 4 Satz 1 der Richtlinie 2009/65/EG sind, oder eine Mitteilung der zuständigen Stellen des Herkunftsmitgliedstaates im Sinne des Artikels 39 Absatz 3 Unterabsatz 4 Satz 2 der Richtlinie 2009/65/EG erhalten hat, dass die Nachbesserung der Verschmelzungsinformationen zufriedenstellend ist, und
+3. die Bundesanstalt
+
+a) keine oder keine weitere Nachbesserung der Verschmelzungsinformationen nach Absatz 4 verlangt hat oder
+
+b) bei einer grenzüberschreitenden Verschmelzung keinen Hinweis der zuständigen Stellen des Herkunftsmitgliedstaates des übernehmenden EU-OGAW erhalten hat, dass die Verschmelzungsinformationen nicht zufriedenstellend im Sinne des Artikels 39 Absatz 3 Unterabsatz 4 Satz 1 der Richtlinie 2009/65/EG sind, oder eine Mitteilung der zuständigen Stellen des Herkunftsmitgliedstaates im Sinne des Artikels 39 Absatz 3 Unterabsatz 4 Satz 2 der Richtlinie 2009/65/EG erhalten hat, dass die Nachbesserung der Verschmelzungsinformationen zufriedenstellend ist, und
 
 4. bei einer Verschmelzung durch Neugründung eines EU-OGAW ein Nachweis der Genehmigung der Anlagebedingungen des neu gegründeten EU-OGAW durch die zuständige Stelle des Herkunftsstaates von der EU-OGAW-Verwaltungsgesellschaft des neu gegründeten EU-OGAW der Bundesanstalt eingereicht wurde.
 
@@ -4052,6 +5118,8 @@ Die Vertretungsorgane der an der Verschmelzung beteiligten Rechtsträger haben f
 
 8. bei einer Verschmelzung durch Neugründung gemäß § 1 Absatz 19 Nummer 37 Buchstabe b die Anlagebedingungen oder die Satzung des neuen Sondervermögens oder EU-OGAW.
 
+Weitere Angaben sind zulässig, können aber nicht von der Bundesanstalt verlangt werden.
+
 > (+++ § 184: Zur Anwendung vgl. § 52 Abs. 5, § 191 Abs 1 u. § 281 Abs. 1 +++)
 
 ### § 185 — Prüfung der Verschmelzung; Verordnungsermächtigung
@@ -4065,6 +5133,8 @@ Die Vertretungsorgane der an der Verschmelzung beteiligten Rechtsträger haben f
 2. die Barzahlung, sofern eine Barzahlung erfolgt, je Anteil entsprechend den getroffenen Vereinbarungen berechnet wurde und
 
 3. die Methode, die zur Berechnung des Umtauschverhältnisses beschlossen worden ist, beachtet wurde und das tatsächliche Umtauschverhältnis zu dem Zeitpunkt, auf den die Berechnung dieses Umtauschverhältnisses erfolgte, nach dieser Methode berechnet wurde.
+
+§ 318 Absatz 3 bis 8 sowie die §§ 319, 319b und 323 des Handelsgesetzbuchs gelten entsprechend.
 
 (3) Das Bundesministerium der Finanzen wird ermächtigt, im Einvernehmen mit dem Bundesministerium der Justiz und für Verbraucherschutz durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über den Zeitpunkt der Prüfung, Inhalte der Prüfung sowie Umfang und Darstellungen des Prüfungsberichts zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
@@ -4088,6 +5158,8 @@ Die Vertretungsorgane der an der Verschmelzung beteiligten Rechtsträger haben f
 
 5. eine aktuelle Fassung des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen gemäß den §§ 164 und 166 oder gemäß Artikel 78 der Richtlinie 2009/65/EG des übernehmenden Sondervermögens oder EU-OGAW nach Maßgabe des Artikels 5 der Richtlinie 2010/44/EU.
 
+Werden zu Beginn der Verschmelzungsinformationen die wesentlichen Punkte der Verschmelzung zusammengefasst, ist darin auf den jeweiligen Abschnitt im Dokument zu verweisen, der die weiteren Informationen enthält. Die Verschmelzungsinformationen sind den Anlegern auf einem dauerhaften Datenträger zu übermitteln und auf der Internetseite der Kapitalverwaltungsgesellschaft zugänglich zu machen. Die Kapitalverwaltungsgesellschaft hat die Übermittlung der Verschmelzungsinformationen an die Anleger im Bundesanzeiger bekannt zu machen; dabei ist mitzuteilen, wo und auf welche Weise weitere Informationen zur Verschmelzung erlangt werden können. Die Übermittlung der Verschmelzungsinformationen gilt drei Tage nach der Aufgabe zur Post oder Absendung als erfolgt. Dies gilt nicht, wenn feststeht, dass der dauerhafte Datenträger den Empfänger nicht oder zu einem späteren Zeitpunkt erreicht hat.
+
 (4) Wurde die Absicht, EU-OGAW-Investmentanteile am übertragenden oder übernehmenden EU-OGAW im Geltungsbereich dieses Gesetzes zu vertreiben, gemäß § 310 angezeigt, müssen die Verschmelzungsinformationen der Bundesanstalt unverzüglich in deutscher Sprache eingereicht werden. Die EU-OGAW-Verwaltungsgesellschaft oder die Kapitalverwaltungsgesellschaft, die diese Informationen zu übermitteln hat, ist für die Übersetzung verantwortlich. Die Übersetzung hat den Inhalt des Originals richtig und vollständig wiederzugeben.
 
 > (+++ § 186: Zur Anwendung vgl. § 52 Abs. 5 u. § 191 Abs 1 u. 2 +++)
@@ -4099,6 +5171,8 @@ Die Vertretungsorgane der an der Verschmelzung beteiligten Rechtsträger haben f
 1. die Rücknahme ihrer Anteile ohne weitere Kosten, mit Ausnahme der Kosten, die zur Deckung der Auflösungskosten einbehalten werden, oder
 
 2. soweit möglich, den Umtausch ihrer Anteile ohne weitere Kosten in Anteile eines anderen Sondervermögens oder EU-OGAW, das mit den bisherigen Anlagegrundsätzen vereinbar ist und von derselben Kapitalverwaltungsgesellschaft oder von einem Unternehmen, das zu der Kapitalverwaltungsgesellschaft in einer Verbindung im Sinne des § 290 Absatz 1 Satz 1 des Handelsgesetzbuchs steht, verwaltet wird.
+
+Dieses Recht auf Rücknahme oder Umtausch besteht ab dem Zeitpunkt, in dem die Anleger sowohl des übertragenden Sondervermögens als auch des übernehmenden Sondervermögens oder EU-OGAW nach § 186 Absatz 2 über die geplante Verschmelzung unterrichtet werden; es erlischt fünf Arbeitstage vor dem Zeitpunkt der Berechnung des Umtauschverhältnisses nach § 189 Absatz 1 Nummer 3 oder Artikel 47 Absatz 1 Unterabsatz 1 der Richtlinie 2009/65/EG. § 255 Absatz 3 und 4 bleibt unberührt. Rückgabeerklärungen, die ein Anleger vor der Verschmelzung bezüglich der von ihm gehaltenen Anteile abgibt, gelten nach der Verschmelzung weiter und beziehen sich dann auf Anteile des Anlegers an dem übernehmenden Investmentvermögen mit entsprechendem Wert.
 
 (2) Unbeschadet der Bestimmungen des Absatzes 1 kann die Bundesanstalt bei Verschmelzungen abweichend von § 98 Absatz 1 die zeitweilige Aussetzung der Rücknahme der Anteile verlangen oder gestatten, wenn eine solche Aussetzung aus Gründen des Anlegerschutzes gerechtfertigt ist.
 
@@ -4206,6 +5280,8 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf für einen inländischen OGAW nur d
 
 8. in Form von Finanzinstrumenten, die die in Artikel 2 Absatz 2 Buchstabe c der Richtlinie 2007/16/EG genannten Kriterien erfüllen.
 
+Der Erwerb von Wertpapieren nach Satz 1 Nummer 1 bis 4 darf nur erfolgen, wenn zusätzlich die Voraussetzungen des Artikels 2 Absatz 1 Unterabsatz 1 Buchstabe a bis c Ziffer i, Buchstabe d Ziffer i und Buchstabe e bis g der Richtlinie 2007/16/EG erfüllt sind.
+
 (2) Wertpapiere nach Maßgabe des Absatzes 1 sind auch Bezugsrechte, sofern sich die Wertpapiere, aus denen die Bezugsrechte herrühren, im inländischen OGAW befinden können.
 
 > (+++ § 193: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
@@ -4222,9 +5298,19 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf für einen inländischen OGAW nur d
 
 4. von einem Unternehmen begeben werden, dessen Wertpapiere auf den unter den Nummern 1 und 2 bezeichneten Märkten gehandelt werden,
 
-5. begeben oder garantiert werden a)von einem Kreditinstitut, das nach den im Recht der Europäischen Union festgelegten Kriterien einer Aufsicht unterstellt ist, oderb)einem Kreditinstitut, das Aufsichtsbestimmungen, die nach Auffassung der Bundesanstalt denjenigen des Rechts der Europäischen Union gleichwertig sind, unterliegt und diese einhält oder von einem Kreditinstitut, das nach den im Recht der Europäischen Union festgelegten Kriterien einer Aufsicht unterstellt ist, oder einem Kreditinstitut, das Aufsichtsbestimmungen, die nach Auffassung der Bundesanstalt denjenigen des Rechts der Europäischen Union gleichwertig sind, unterliegt und diese einhält oder
+5. begeben oder garantiert werden
 
-6. von anderen Emittenten begeben werden und es sich bei dem jeweiligen Emittenten a)um ein Unternehmen mit einem Eigenkapital von mindestens 10 Millionen Euro handelt, das seinen Jahresabschluss nach den Vorschriften der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19) erstellt und veröffentlicht,b)um einen Rechtsträger handelt, der innerhalb einer Unternehmensgruppe, die eine oder mehrere börsennotierte Gesellschaften umfasst, für die Finanzierung dieser Gruppe zuständig ist, oderc)um einen Rechtsträger handelt, der die wertpapiermäßige Unterlegung von Verbindlichkeiten durch Nutzung einer von einer Bank eingeräumten Kreditlinie finanzieren soll; für die wertpapiermäßige Unterlegung und die von einer Bank eingeräumte Kreditlinie gilt Artikel 7 der Richtlinie 2007/16/EG. um ein Unternehmen mit einem Eigenkapital von mindestens 10 Millionen Euro handelt, das seinen Jahresabschluss nach den Vorschriften der Richtlinie 2013/34/EU des Europäischen Parlaments und des Rates vom 26. Juni 2013 über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG des Rates (ABl. L 182 vom 29.6.2013, S. 19) erstellt und veröffentlicht, um einen Rechtsträger handelt, der innerhalb einer Unternehmensgruppe, die eine oder mehrere börsennotierte Gesellschaften umfasst, für die Finanzierung dieser Gruppe zuständig ist, oder um einen Rechtsträger handelt, der die wertpapiermäßige Unterlegung von Verbindlichkeiten durch Nutzung einer von einer Bank eingeräumten Kreditlinie finanzieren soll; für die wertpapiermäßige Unterlegung und die von einer Bank eingeräumte Kreditlinie gilt Artikel 7 der Richtlinie 2007/16/EG.
+a) von einem Kreditinstitut, das nach den im Recht der Europäischen Union festgelegten Kriterien einer Aufsicht unterstellt ist, oder
+
+b) einem Kreditinstitut, das Aufsichtsbestimmungen, die nach Auffassung der Bundesanstalt denjenigen des Rechts der Europäischen Union gleichwertig sind, unterliegt und diese einhält oder
+
+6. von anderen Emittenten begeben werden und es sich bei dem jeweiligen Emittenten
+
+a) um ein Unternehmen mit einem Eigenkapital von mindestens 10 Millionen Euro handelt, das seinen Jahresabschluss nach den Vorschriften der Richtlinie 2013/34/EU erstellt und veröffentlicht,
+
+b) um einen Rechtsträger handelt, der innerhalb einer Unternehmensgruppe, die eine oder mehrere börsennotierte Gesellschaften umfasst, für die Finanzierung dieser Gruppe zuständig ist, oder
+
+c) um einen Rechtsträger handelt, der die wertpapiermäßige Unterlegung von Verbindlichkeiten durch Nutzung einer von einer Bank eingeräumten Kreditlinie finanzieren soll; für die wertpapiermäßige Unterlegung und die von einer Bank eingeräumte Kreditlinie gilt Artikel 7 der Richtlinie 2007/16/EG.
 
 (2) Geldmarktinstrumente im Sinne des Absatzes 1 dürfen nur erworben werden, wenn sie die Voraussetzungen des Artikels 4 Absatz 1 und 2 der Richtlinie 2007/16/EG erfüllen. Für Geldmarktinstrumente im Sinne des Absatzes 1 Nummer 1 und 2 gilt Artikel 4 Absatz 3 der Richtlinie 2007/16/EG.
 
@@ -4250,6 +5336,8 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf für Rechnung eines inländischen O
 
 4. die Anteile dem Publikum ohne eine zahlenmäßige Begrenzung angeboten werden und die Anleger das Recht zur Rückgabe der Anteile haben.
 
+Anteile an inländischen Sondervermögen, an Investmentaktiengesellschaften mit veränderlichem Kapital, an EU-OGAW, an offenen EU-AIF und an ausländischen offenen AIF dürfen nur erworben werden, wenn nach den Anlagebedingungen oder der Satzung der Kapitalverwaltungsgesellschaft, der Investmentaktiengesellschaft mit veränderlichem Kapital, des EU-Investmentvermögens, der EU-Verwaltungsgesellschaft, des ausländischen AIF oder der ausländischen AIF-Verwaltungsgesellschaft insgesamt höchstens 10 Prozent des Wertes ihres Vermögens in Anteilen an anderen inländischen Sondervermögen, Investmentaktiengesellschaften mit veränderlichem Kapital, offenen EU-Investmentvermögen oder ausländischen offenen AIF angelegt werden dürfen.
+
 (2) Beim Erwerb von Anteilen im Sinne des Absatzes 1, die direkt oder indirekt von derselben OGAW-Kapitalverwaltungsgesellschaft oder von einer Gesellschaft verwaltet werden, mit der die OGAW-Kapitalverwaltungsgesellschaft durch eine wesentliche unmittelbare oder mittelbare Beteiligung verbunden ist, darf die OGAW-Kapitalverwaltungsgesellschaft oder die andere Gesellschaft für den Erwerb und die Rücknahme keine Ausgabeaufschläge und Rücknahmeabschläge berechnen.
 
 > (+++ § 196: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
@@ -4274,6 +5362,8 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf für Rechnung eines inländischen O
 
 6. weitere Voraussetzungen für den Abschluss von Geschäften, die Derivate zum Gegenstand haben, festzulegen, insbesondere für Derivate, deren Wertentwicklung zur Wertentwicklung des dazugehörigen Basiswertes entgegengesetzt verläuft.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
 > (+++ § 197: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
 
 ### § 198 — Sonstige Anlageinstrumente
@@ -4286,7 +5376,17 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf nur bis zu 10 Prozent des Wertes de
 
 3. Aktien, welche die Anforderungen des § 193 Absatz 1 Nummer 3 und 4 erfüllen,
 
-4. Forderungen aus Gelddarlehen, die nicht unter § 194 fallen, Teilbeträge eines von einem Dritten gewährten Gesamtdarlehens sind und über die ein Schuldschein ausgestellt ist (Schuldscheindarlehen), sofern diese Forderungen nach dem Erwerb für den inländischen OGAW mindestens zweimal abgetreten werden können und das Darlehen gewährt wurde a)dem Bund, einem Sondervermögen des Bundes, einem Land, der Europäischen Union oder einem Staat, der Mitglied der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist,b)einer anderen inländischen Gebietskörperschaft oder einer Regionalregierung oder örtlichen Gebietskörperschaft eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, sofern die Forderung an die Regionalregierung oder an die Gebietskörperschaft gemäß Artikel 115 Absatz 2 der Verordnung (EU) Nr. 575/2013 in derselben Weise behandelt werden kann wie eine Forderung an den Zentralstaat, auf dessen Hoheitsgebiet die Regionalregierung oder die Gebietskörperschaft ansässig ist,c)sonstigen Körperschaften oder Anstalten des öffentlichen Rechts mit Sitz im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum,d)Unternehmen, die Wertpapiere ausgegeben haben, die an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen sind oder die an einem anderen organisierten Markt, der die wesentlichen Anforderungen an geregelte Märkte im Sinne der Richtlinie 2014/65/EU in der jeweils geltenden Fassung erfüllt, zum Handel zugelassen sind, odere)gegen Übernahme der Gewährleistung für die Verzinsung und Rückzahlung durch eine der in den Buchstaben a bis c bezeichneten Stellen. dem Bund, einem Sondervermögen des Bundes, einem Land, der Europäischen Union oder einem Staat, der Mitglied der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist, einer anderen inländischen Gebietskörperschaft oder einer Regionalregierung oder örtlichen Gebietskörperschaft eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, sofern die Forderung an die Regionalregierung oder an die Gebietskörperschaft gemäß Artikel 115 Absatz 2 der Verordnung (EU) Nr. 575/2013 in derselben Weise behandelt werden kann wie eine Forderung an den Zentralstaat, auf dessen Hoheitsgebiet die Regionalregierung oder die Gebietskörperschaft ansässig ist, sonstigen Körperschaften oder Anstalten des öffentlichen Rechts mit Sitz im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, Unternehmen, die Wertpapiere ausgegeben haben, die an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen sind oder die an einem anderen organisierten Markt, der die wesentlichen Anforderungen an geregelte Märkte im Sinne der Richtlinie 2014/65/EU in der jeweils geltenden Fassung erfüllt, zum Handel zugelassen sind, oder gegen Übernahme der Gewährleistung für die Verzinsung und Rückzahlung durch eine der in den Buchstaben a bis c bezeichneten Stellen.
+4. Forderungen aus Gelddarlehen, die nicht unter § 194 fallen, Teilbeträge eines von einem Dritten gewährten Gesamtdarlehens sind und über die ein Schuldschein ausgestellt ist (Schuldscheindarlehen), sofern diese Forderungen nach dem Erwerb für den inländischen OGAW mindestens zweimal abgetreten werden können und das Darlehen gewährt wurde
+
+a) dem Bund, einem Sondervermögen des Bundes, einem Land, der Europäischen Union oder einem Staat, der Mitglied der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung ist,
+
+b) einer anderen inländischen Gebietskörperschaft oder einer Regionalregierung oder örtlichen Gebietskörperschaft eines anderen Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, sofern die Forderung an die Regionalregierung oder an die Gebietskörperschaft gemäß Artikel 115 Absatz 2 der Verordnung (EU) Nr. 575/2013 in derselben Weise behandelt werden kann wie eine Forderung an den Zentralstaat, auf dessen Hoheitsgebiet die Regionalregierung oder die Gebietskörperschaft ansässig ist,
+
+c) sonstigen Körperschaften oder Anstalten des öffentlichen Rechts mit Sitz im Inland oder in einem anderen Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum,
+
+d) Unternehmen, die Wertpapiere ausgegeben haben, die an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen sind oder die an einem anderen organisierten Markt, der die wesentlichen Anforderungen an geregelte Märkte im Sinne der Richtlinie 2014/65/EU in der jeweils geltenden Fassung erfüllt, zum Handel zugelassen sind, oder
+
+e) gegen Übernahme der Gewährleistung für die Verzinsung und Rückzahlung durch eine der in den Buchstaben a bis c bezeichneten Stellen.
 
 > (+++ § 198: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
 
@@ -4304,7 +5404,15 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der
 
 1. auf Sperrkonten bei der Verwahrstelle oder mit ihrer Zustimmung auf Sperrkonten bei anderen Kreditinstituten mit Sitz in einem Mitgliedstaat der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum oder bei einem anderen Kreditinstitut mit Sitz in einem Drittstaat nach Maßgabe des § 195 Satz 2 Halbsatz 2 unterhalten werden oder
 
-2. in der Währung des Guthabens angelegt werden a)in Schuldverschreibungen, die eine hohe Qualität aufweisen und die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat ausgegeben worden sind,b)in Geldmarktfonds mit kurzer Laufzeitstruktur entsprechend von der Bundesanstalt auf Grundlage von § 4 Absatz 2 erlassenen Richtlinien oderc)im Wege eines Pensionsgeschäftes mit einem Kreditinstitut, das die jederzeitige Rückforderung des aufgelaufenen Guthabens gewährleistet. in Schuldverschreibungen, die eine hohe Qualität aufweisen und die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat ausgegeben worden sind, in Geldmarktfonds mit kurzer Laufzeitstruktur entsprechend von der Bundesanstalt auf Grundlage von § 4 Absatz 2 erlassenen Richtlinien oder im Wege eines Pensionsgeschäftes mit einem Kreditinstitut, das die jederzeitige Rückforderung des aufgelaufenen Guthabens gewährleistet.
+2. in der Währung des Guthabens angelegt werden
+
+a) in Schuldverschreibungen, die eine hohe Qualität aufweisen und die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum oder einem Drittstaat ausgegeben worden sind,
+
+b) in Geldmarktfonds mit kurzer Laufzeitstruktur entsprechend von der Bundesanstalt auf Grundlage von § 4 Absatz 2 erlassenen Richtlinien oder
+
+c) im Wege eines Pensionsgeschäftes mit einem Kreditinstitut, das die jederzeitige Rückforderung des aufgelaufenen Guthabens gewährleistet.
+
+Die Erträge aus der Anlage der Sicherheiten stehen dem inländischen OGAW zu. Als Sicherheit unzulässig sind Wertpapiere, die vom Wertpapier-Darlehensnehmer oder von einem zu demselben Konzern gehörenden Unternehmen ausgestellt sind.
 
 (3) Der Kurswert der als Wertpapier-Darlehen zu übertragenden Wertpapiere bildet zusammen mit den zugehörigen Erträgen den zu sichernden Wert (Sicherungswert). Der Umfang der Sicherheitsleistung ist insbesondere unter Berücksichtigung der wirtschaftlichen Verhältnisse des Wertpapier-Darlehensnehmers zu bestimmen. Die Sicherheitsleistung darf den Sicherungswert zuzüglich eines marktüblichen Aufschlags nicht unterschreiten. Die OGAW-Kapitalverwaltungsgesellschaft hat unverzüglich die Leistung weiterer Sicherheiten zu verlangen, wenn sich auf Grund der börsentäglichen Ermittlung des Sicherungswertes und der erhaltenen Sicherheitsleistung oder einer Veränderung der wirtschaftlichen Verhältnisse des Wertpapier-Darlehensnehmers ergibt, dass die Sicherheiten nicht mehr ausreichen.
 
@@ -4340,19 +5448,27 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf für Rechnung eines inländischen O
 
 (1) Für die weiteren in den §§ 192 bis 211 genannten Vermögensgegenstände gelten die §§ 200 bis 203 sinngemäß.
 
+(2) Die in den §§ 200 und 203 genannten Geschäfte müssen die in Artikel 11 Absatz 1 der Richtlinie 2007/16/EG genannten Kriterien erfüllen.
+
 (3) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, weitere Kriterien für die in den §§ 200 und 203 genannten Geschäfte vorzuschreiben, insbesondere Bestimmungen über die Berechnung und Begrenzung des Marktrisikopotenzials und des Kontrahentenrisikos sowie über die Beschaffenheit und die Anlage der Sicherheiten oder der Gegenstände der Pensionsgeschäfte und deren Anrechnung auf die Anlagegrenzen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 > (+++ § 204: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
 
 ### § 205 — Leerverkäufe
 
-Die Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der Anleger keine Vermögensgegenstände nach Maßgabe der §§ 193, 194 und 196 verkaufen, wenn die jeweiligen Vermögensgegenstände im Zeitpunkt des Geschäftsabschlusses nicht zum inländischen OGAW gehören; § 197 bleibt unberührt. Die Wirksamkeit des Rechtsgeschäfts wird durch einen Verstoß gegen Satz 1 nicht berührt.
+Die Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der Anleger keine Vermögensgegenstände nach Maßgabe der §§ 193, 194, 196 und 198 Nummer 1 bis 3 verkaufen, wenn die jeweiligen Vermögensgegenstände im Zeitpunkt des Geschäftsabschlusses nicht zum inländischen OGAW gehören; § 197 bleibt unberührt. Die Wirksamkeit des Rechtsgeschäfts wird durch einen Verstoß gegen Satz 1 nicht berührt.
 
 > (+++ § 205: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
 
 ### § 206 — Emittentengrenzen
 
-(1) Die OGAW-Kapitalverwaltungsgesellschaft darf in Wertpapiere und Geldmarktinstrumente desselben Emittenten nur bis zu 5 Prozent des Wertes des inländischen OGAW anlegen; in diesen Werten dürfen jedoch bis zu 10 Prozent des Wertes des inländischen OGAW angelegt werden, wenn dies in den Anlagebedingungen vorgesehen ist und der Gesamtwert der Wertpapiere und Geldmarktinstrumente dieser Emittenten 40 Prozent des Wertes des inländischen OGAW nicht übersteigt. Die Emittenten von Wertpapieren und Geldmarktinstrumenten sind auch dann im Rahmen der in Satz 1 genannten Grenzen zu berücksichtigen, wenn die von diesen emittierten Wertpapiere und Geldmarktinstrumente mittelbar über andere im OGAW enthaltenen Wertpapiere, die an deren Wertentwicklung gekoppelt sind, erworben werden.
+(1) Die OGAW-Kapitalverwaltungsgesellschaft darf in Wertpapiere und Geldmarktinstrumente desselben Emittenten nur bis zu 5 Prozent des Wertes des inländischen OGAW anlegen; in diesen Werten dürfen jedoch bis zu 10 Prozent des Wertes des inländischen OGAW angelegt werden, wenn dies in den Anlagebedingungen vorgesehen ist und der Gesamtwert der Wertpapiere und Geldmarktinstrumente dieser Emittenten 40 Prozent des Wertes des inländischen OGAW nicht übersteigt. Die Emittentengrenze von 40 Prozent gilt nicht für
+
+1. Einlagen bei Instituten gemäß § 1 Absatz 1b des Kreditwesengesetzes und Wertpapierinstituten gemäß § 2 Absatz 1 des Wertpapierinstitutsgesetzes und
+
+2. Geschäfte, die Derivate zum Gegenstand haben, mit Instituten gemäß § 1 Absatz 1b des Kreditwesengesetzes und Wertpapierinstituten gemäß § 2 Absatz 1 des Wertpapierinstitutsgesetzes.
+
+Die Emittenten von Wertpapieren und Geldmarktinstrumenten sind auch dann im Rahmen der in Satz 1 genannten Grenzen zu berücksichtigen, wenn die von diesen emittierten Wertpapiere und Geldmarktinstrumente mittelbar über andere im OGAW enthaltenen Wertpapiere, die an deren Wertentwicklung gekoppelt sind, erworben werden.
 
 (2) Die OGAW-Kapitalverwaltungsgesellschaft darf in Schuldverschreibungen, Schuldscheindarlehen und Geldmarktinstrumente, die vom Bund, von einem Land, der Europäischen Union, einem Mitgliedstaat der Europäischen Union oder seinen Gebietskörperschaften, einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, einem Drittstaat oder von einer internationalen Organisation, der mindestens ein Mitgliedstaat der Europäischen Union angehört, ausgegeben oder garantiert worden sind, jeweils bis zu 35 Prozent des Wertes des inländischen OGAW nur anlegen, wenn dies in den Anlagebedingungen vorgesehen ist.
 
@@ -4366,7 +5482,9 @@ Die Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der Anle
 
 2. Einlagen bei dieser Einrichtung und
 
-3. Anrechnungsbeträgen für das Kontrahentenrisiko der mit dieser Einrichtung eingegangenen Geschäfte
+3. Anrechnungsbeträgen für das Kontrahentenrisiko der mit dieser Einrichtung eingegangenen Geschäfte, die Derivate zum Gegenstand haben, die nicht durch eine gemäß Artikel 14 der Verordnung (EU) 648/2012 zugelassene oder gemäß Artikel 25 dieser Verordnung anerkannte zentrale Gegenpartei gecleart werden,
+
+20 Prozent des Wertes des jeweiligen inländischen OGAW nicht übersteigt. Satz 1 gilt für die in den Absätzen 2 und 3 genannten Emittenten und Garantiegeber mit der Maßgabe, dass die OGAW-Kapitalverwaltungsgesellschaft sicherzustellen hat, dass eine Kombination der in Satz 1 genannten Vermögensgegenstände und Anrechnungsbeträge 35 Prozent des Wertes des jeweiligen inländischen OGAW nicht übersteigt. Die jeweiligen Einzelobergrenzen bleiben in beiden Fällen unberührt.
 
 (6) Die in den Absätzen 2 und 3 genannten Schuldverschreibungen, Schuldscheindarlehen und Geldmarktinstrumente werden bei der Anwendung der in Absatz 1 genannten Grenze von 40 Prozent nicht berücksichtigt. Die in den Absätzen 1 bis 5 genannten Grenzen dürfen abweichend von der Regelung in Absatz 5 nicht kumuliert werden.
 
@@ -4379,6 +5497,8 @@ Die Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der Anle
 (1) Die OGAW-Kapitalverwaltungsgesellschaft darf in Anteile an einem einzigen Investmentvermögen nach Maßgabe des § 196 Absatz 1 nur bis zu 20 Prozent des Wertes des inländischen OGAW anlegen.
 
 (2) Die OGAW-Kapitalverwaltungsgesellschaft darf in Anteile an Investmentvermögen nach Maßgabe des § 196 Absatz 1 Satz 2 insgesamt nur bis zu 30 Prozent des Wertes des inländischen OGAW anlegen.
+
+> (+++ § 207: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++) (+++ § 207 Abs. 2: Zur Anwendung vgl. § 219 Abs. 5 Satz 2 +++)
 
 ### § 208 — Erweiterte Anlagegrenzen
 
@@ -4399,6 +5519,8 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf abweichend von § 206 Absatz 1 in W
 2. er eine adäquate Bezugsgrundlage für den Markt darstellt, auf den er sich bezieht,
 
 3. er in angemessener Weise veröffentlicht wird.
+
+Ein Wertpapierindex stellt eine adäquate Bezugsgrundlage für den Markt dar, wenn er die Anforderungen des Artikels 12 Absatz 3 der Richtlinie 2007/16/EG erfüllt. Ein Wertpapierindex wird in angemessener Weise veröffentlicht, wenn die Kriterien des Artikels 12 Absatz 4 der Richtlinie 2007/16/EG erfüllt sind.
 
 (2) Die in § 206 Absatz 1 bestimmte Grenze darf für Wertpapiere eines Emittenten auf bis zu 35 Prozent des Wertes des inländischen OGAW angehoben werden, wenn die Anforderungen nach Maßgabe des Absatzes 1 erfüllt sind. Eine Anlage bis zu der Grenze nach Satz 1 ist nur bei einem einzigen Emittenten zulässig.
 
@@ -4422,6 +5544,8 @@ Die OGAW-Kapitalverwaltungsgesellschaft darf abweichend von § 206 Absatz 1 in W
 
 (3) Die in den §§ 206 bis 209 bestimmten Grenzen dürfen in den ersten sechs Monaten seit Errichtung eines inländischen OGAW sowie nach vollzogener Verschmelzung durch den übernehmenden inländischen OGAW jeweils unter Beachtung des Grundsatzes der Risikostreuung überschritten werden.
 
+(4) Aktiviert eine OGAW-Kapitalverwaltungsgesellschaft die Abspaltung illiquider Anlagen mittels Trennung der Vermögenswerte, so können die getrennten Vermögenswerte von der Berechnung der in diesem Abschnitt festgelegten Obergrenzen ausgenommen werden.
+
 > (+++ § 211: Zur Anwendung vgl. § 52 Abs. 5 u. § 218 Satz 2 +++)
 
 ### § 212 — Bewerter; Häufigkeit der Bewertung und Berechnung
@@ -4440,7 +5564,7 @@ Inländische OGAW dürfen nicht in AIF umgewandelt werden.
 
 ### § 214 — Risikomischung, Arten
 
-Offene Publikums-AIF müssen nach dem Grundsatz der Risikomischung angelegt sein und dürfen nur als Gemischte Investmentvermögen gemäß den §§ 218 und 219, als Sonstige Investmentvermögen gemäß den §§ 220 bis 224, als Dach-Hedgefonds gemäß den §§ 225 bis 229 oder als Immobilien-Sondervermögen gemäß den §§ 230 bis 260 oder als Infrastruktur-Sondervermögen gemäß den §§ 260a bis 260d aufgelegt werden.
+Offene Publikums-AIF müssen nach dem Grundsatz der Risikomischung angelegt sein und dürfen nur als Gemischte Investmentvermögen gemäß den §§ 218 und 219, als Sonstige Investmentvermögen gemäß den §§ 220 bis 224, als Dach-Hedgefonds gemäß den §§ 225 bis 229 oder als Immobilien-Investmentvermögen gemäß den §§ 230 bis 260 oder als Infrastruktur-Investmentvermögen gemäß den §§ 260a bis 260d aufgelegt werden.
 
 ### § 215 — Begrenzung von Leverage durch die Bundesanstalt
 
@@ -4461,6 +5585,8 @@ Offene Publikums-AIF müssen nach dem Grundsatz der Risikomischung angelegt sein
 1. entweder durch einen externen Bewerter, der eine natürliche oder juristische Person oder eine Personengesellschaft ist, die unabhängig vom offenen Publikums-AIF, von der AIF-Kapitalverwaltungsgesellschaft und von anderen Personen mit engen Verbindungen zum Publikums-AIF oder zur AIF-Kapitalverwaltungsgesellschaft ist, oder
 
 2. von der AIF-Kapitalverwaltungsgesellschaft selbst, vorausgesetzt die Bewertungsaufgabe ist von der Portfolioverwaltung und der Vergütungspolitik funktional unabhängig und die Vergütungspolitik und andere Maßnahmen stellen sicher, dass Interessenkonflikte gemindert und ein unzulässiger Einfluss auf die Mitarbeiter verhindert werden.
+
+Die für einen Publikums-AIF bestellte Verwahrstelle kann nicht als externer Bewerter dieses Publikums-AIF bestellt werden, es sei denn, es liegt eine funktionale und hierarchische Trennung der Ausführung ihrer Verwahrfunktionen von ihren Aufgaben als externer Bewerter vor und die potenziellen Interessenkonflikte werden ordnungsgemäß ermittelt, gesteuert, beobachtet und den Anlegern des Publikums-AIF gegenüber offengelegt.
 
 (2) Wird ein externer Bewerter für die Bewertung herangezogen, so weist die AIF-Kapitalverwaltungsgesellschaft nach, dass
 
@@ -4504,7 +5630,11 @@ Gemischte Investmentvermögen sind offene inländische Publikums-AIF, die in Ver
 
 1. Vermögensgegenstände nach Maßgabe der §§ 193 bis 198,
 
-2. Anteile oder Aktien an a)inländischen AIF nach Maßgabe der §§ 218, 219 sowie Anteile an vergleichbaren EU- oder ausländischen AIF,b)inländischen AIF nach Maßgabe der §§ 220 bis 224 sowie Anteile an vergleichbaren EU- oder ausländischen AIF. inländischen AIF nach Maßgabe der §§ 218, 219 sowie Anteile an vergleichbaren EU- oder ausländischen AIF, inländischen AIF nach Maßgabe der §§ 220 bis 224 sowie Anteile an vergleichbaren EU- oder ausländischen AIF.
+2. Anteile oder Aktien an
+
+a) inländischen AIF nach Maßgabe der §§ 218, 219 sowie Anteile an vergleichbaren EU- oder ausländischen AIF,
+
+b) inländischen AIF nach Maßgabe der §§ 220 bis 224 sowie Anteile an vergleichbaren EU- oder ausländischen AIF.
 
 (2) Anteile oder Aktien nach Absatz 1 Nummer 2 Buchstabe a dürfen nur erworben werden, soweit der Publikums-AIF seine Mittel nach den Anlagebedingungen insgesamt zu höchstens 10 Prozent des Wertes seines Vermögens in Anteile an anderen Investmentvermögen anlegen darf. Anteile oder Aktien nach Absatz 1 Nummer 2 Buchstabe b dürfen nur erworben werden, soweit der Publikums-AIF seine Mittel nach den Anlagebedingungen nicht in Anteile oder Aktien an anderen Investmentvermögen anlegen darf.
 
@@ -4530,7 +5660,7 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 
 ### § 221 — Zulässige Vermögensgegenstände, Anlagegrenzen, Kreditaufnahme
 
-(1) Die AIF-Kapitalverwaltungsgesellschaft darf für ein Sonstiges Investmentvermögen nur erwerben:
+(1) Die AIF-Kapitalverwaltungsgesellschaft darf für ein Sonstiges Investmentvermögen nur investieren in
 
 1. Vermögensgegenstände nach Maßgabe der §§ 193 bis 198, wobei sie nicht den Erwerbsbeschränkungen nach § 197 Absatz 1 unterworfen ist,
 
@@ -4538,7 +5668,7 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 
 3. Edelmetalle,
 
-4. unverbriefte Darlehensforderungen,
+4. Kredite und unverbriefte Darlehensforderungen,
 
 5. Kryptowerte zu Anlagezwecken, wenn deren Verkehrswert ermittelt werden kann.
 
@@ -4548,7 +5678,7 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 
 (4) Die AIF-Kapitalverwaltungsgesellschaft darf in Vermögensgegenstände im Sinne des § 198 nur bis zu 20 Prozent des Wertes des Sonstigen Investmentvermögens anlegen.
 
-(5) Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass der Anteil der für Rechnung des Sonstigen Investmentvermögens gehaltenen Edelmetalle, Derivate und unverbrieften Darlehensforderungen einschließlich solcher, die als sonstige Anlageinstrumente im Sinne des § 198 erwerbbar sind, 30 Prozent des Wertes des Sonstigen Investmentvermögens nicht übersteigt. Derivate im Sinne des § 197 Absatz 1 werden auf diese Grenze nicht angerechnet. Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass der Anteil der für Rechnung des Sonstigen Investmentvermögens gehaltenen Kryptowerte zehn Prozent des Wertes des Sonstigen Investmentvermögens nicht übersteigt.
+(5) Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass der Anteil der für Rechnung des Sonstigen Investmentvermögens gehaltenen Edelmetalle, Derivate und unverbrieften Darlehensforderungen einschließlich solcher, die als sonstige Anlageinstrumente im Sinne des § 198 erwerbbar sind, sowie der für das Sonstige Investmentvermögen vergebenen Kredite 30 Prozent des Wertes des Sonstigen Investmentvermögens nicht übersteigt. Derivate im Sinne des § 197 Absatz 1 werden auf diese Grenze nicht angerechnet. Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass der Anteil der für Rechnung des Sonstigen Investmentvermögens gehaltenen Kryptowerte zehn Prozent des Wertes des Sonstigen Investmentvermögens nicht übersteigt.
 
 (6) Die AIF-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der Anleger kurzfristige Kredite nur bis zur Höhe von 20 Prozent des Wertes des Sonstigen Investmentvermögens und nur aufnehmen, wenn die Bedingungen der Kreditaufnahme marktüblich sind und dies in den Anlagebedingungen vorgesehen ist.
 
@@ -4566,13 +5696,25 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 
 3. bei denen 60 Prozent der jeweiligen Finanzierungen von einzelnen Klein- und Kleinstunternehmern den Betrag von insgesamt 30 000 Euro nicht überschreitet.
 
+Abweichend von § 221 Absatz 5 Satz 1 darf die AIF-Kapitalverwaltungsgesellschaft auch bis zu 75 Prozent des Wertes des Sonstigen Investmentvermögens in unverbriefte Darlehensforderungen von unregulierten Mikrofinanzinstituten und in unverbriefte Darlehensforderungen gegen unregulierte Mikrofinanzinstitute anlegen, deren Geschäftstätigkeit jeweils die in Satz 2 Nummer 2 und 3 genannten Kriterien erfüllt und
+
+1. die seit mindestens drei Jahren neben der allgemeinen fachlichen Eignung über ein ausreichendes Erfahrungswissen für die Tätigkeit im Mikrofinanzsektor verfügen,
+
+2. die ein nachhaltiges Geschäftsmodell vorweisen können und
+
+3. deren ordnungsgemäße Geschäftsorganisation sowie deren Risikomanagement von einem im Staat des Mikrofinanzinstituts niedergelassenen Wirtschaftsprüfer geprüft sowie von der AIF-Kapitalverwaltungsgesellschaft regelmäßig kontrolliert werden.
+
+Die AIF-Kapitalverwaltungsgesellschaft darf für das Sonstige Investmentvermögen Kredite an Mikrofinanzinstitute vergeben, die die Anforderungen von Satz 2 oder 3 erfüllen. Die AIF-Kapitalverwaltungsgesellschaft darf Vermögensgegenstände desselben Mikrofinanzinstituts jedoch nur in Höhe von bis zu 10 Prozent und von mehreren Mikrofinanzinstituten desselben Staates nur in Höhe von bis zu 15 Prozent des Wertes des Sonstigen Investmentvermögens erwerben.
+
 (2) Macht eine AIF-Kapitalverwaltungsgesellschaft von den Anlagemöglichkeiten nach Absatz 1 Gebrauch, darf sie für Rechnung des Sonstigen Investmentvermögens auch Wertpapiere erwerben, die von Mikrofinanzinstituten im Sinne des Absatzes 1 Satz 2 begeben werden, ohne dass die Erwerbsbeschränkungen nach § 193 Absatz 1 Satz 1 Nummer 2 und 4 gelten. Die AIF-Kapitalverwaltungsgesellschaft darf in Wertpapiere im Sinne des Satzes 1 nur bis zu 15 Prozent des Wertes des Sonstigen Investmentvermögens anlegen.
 
 (3) In den Fällen des Absatzes 1 müssen die Personen, die für die Anlageentscheidungen bei dem Sonstigen Investmentvermögen verantwortlich sind, neben der allgemeinen fachlichen Eignung für die Durchführung von Investmentgeschäften ausreichendes Erfahrungswissen in Bezug auf die in Absatz 1 genannten Anlagemöglichkeiten haben.
 
+(4) Der Wert der an regulierte Mikrofinanzinstitute vergebenen Kredite darf 60 Prozent des Wertes des Sonstigen Investmentvermögens nicht überschreiten. Der Wert der an unregulierte Mikrofinanzinstitute vergebenen Kredite darf 40 Prozent des Wertes des Sonstigen Investmentvermögens nicht überschreiten. Absatz 1 Satz 4 gilt entsprechend.
+
 ### § 223 — Sonderregelungen für die Ausgabe und Rücknahme von Anteilen oder Aktien
 
-(1) Die Anlagebedingungen von Sonstigen Investmentvermögen können abweichend von § 98 Absatz 1, Absatz 1b Satz 1 bis 3 oder § 116 Absatz 2 Satz 1 vorsehen, dass die Rücknahme von Anteilen oder Aktien höchstens einmal halbjährlich und mindestens einmal jährlich zu einem in den Anlagebedingungen bestimmten Termin erfolgt, wenn zum Zeitpunkt der Rückgabe der Anteile oder Aktien die Summe der Werte der zurückgegebenen Anteile oder Aktien einen in den Anlagebedingungen bestimmten Betrag überschreitet. In den Fällen des Satzes 1 müssen die Anlagebedingungen vorsehen, dass die Rückgabe eines Anteils oder von Aktien durch eine unwiderrufliche Rückgabeerklärung gegenüber der AIF-Kapitalverwaltungsgesellschaft unter Einhaltung einer Rückgabefrist erfolgen muss, die mindestens einen Monat betragen muss und höchstens zwölf Monate betragen darf; § 227 Absatz 3 gilt entsprechend.
+(1) Die Anlagebedingungen von Sonstigen Investmentvermögen können abweichend von § 98 Absatz 1 oder § 116 Absatz 2 Satz 1 vorsehen, dass die Rücknahme von Anteilen oder Aktien höchstens einmal halbjährlich und mindestens einmal jährlich zu einem in den Anlagebedingungen bestimmten Termin erfolgt, wenn zum Zeitpunkt der Rückgabe der Anteile oder Aktien die Summe der Werte der zurückgegebenen Anteile oder Aktien einen in den Anlagebedingungen bestimmten Betrag überschreitet. In den Fällen des Satzes 1 müssen die Anlagebedingungen vorsehen, dass die Rückgabe eines Anteils oder von Aktien durch eine unwiderrufliche Rückgabeerklärung gegenüber der AIF-Kapitalverwaltungsgesellschaft unter Einhaltung einer Rückgabefrist erfolgen muss, die mindestens einen Monat betragen muss und höchstens zwölf Monate betragen darf; § 227 Absatz 3 gilt entsprechend.
 
 (2) In den Fällen des § 222 Absatz 1 ist § 98 Absatz 1 oder § 116 Absatz 2 Satz 1 mit der Maßgabe anzuwenden, dass die Anlagebedingungen vorsehen müssen, dass die Rücknahme von Anteilen oder Aktien nur zu bestimmten Rücknahmeterminen erfolgt, jedoch höchstens einmal vierteljährlich und mindestens einmal jährlich. Die Rückgabe von Anteilen oder Aktien ist nur zulässig durch eine unwiderrufliche Rückgabeerklärung unter Einhaltung einer Rückgabefrist, die zwischen einem Monat und 24 Monaten betragen muss; § 227 Absatz 3 gilt entsprechend.
 
@@ -4580,9 +5722,11 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 
 (1) Der Verkaufsprospekt muss bei Sonstigen Investmentvermögen zusätzlich zu den Angaben nach § 165 folgende Angaben enthalten:
 
-1. ob und in welchem Umfang in Vermögensgegenstände im Sinne des § 198, in Edelmetalle, Derivate, unverbriefte Darlehensforderungen und Kryptowerte angelegt werden darf;
+1. ob und in welchem Umfang in Vermögensgegenstände im Sinne des § 198, in Edelmetalle, Derivate, unverbriefte Darlehensforderungen und Kryptowerte angelegt werden darf oder Kredite vergeben werden dürfen;
 
 2. eine Beschreibung der wesentlichen Merkmale der für das Sonstige Investmentvermögen erwerbbaren unverbrieften Darlehensforderungen oder Kryptowerte;
+
+2a. eine Beschreibung der Grundsätze, nach denen Kredite vergeben werden;
 
 3. Angaben zu dem Umfang, in dem Kredite aufgenommen werden dürfen, verbunden mit einer Erläuterung der Risiken, die damit verbunden sein können;
 
@@ -4602,6 +5746,8 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 
 3. den Anteil des Sonstigen Investmentvermögens, der mindestens in Bankguthaben, Geldmarktinstrumenten oder anderen liquiden Mitteln gehalten werden muss;
 
+3a. ob und in welchem Umfang Kredite für das Sonstige Investmentvermögen vergeben werden dürfen;
+
 4. alle Voraussetzungen und Bedingungen für die Rücknahme und Auszahlung von Anteilen oder Aktien aus dem Sonstigen Investmentvermögen Zug um Zug gegen Rückgabe der Anteile oder Aktien.
 
 ## Unterabschnitt 4: Dach-Hedgefonds
@@ -4617,6 +5763,8 @@ Auf die Verwaltung von Sonstigen Investmentvermögen nach Maßgabe der §§ 220 
 2. Geldmarktinstrumente und
 
 3. Anteile an Investmentvermögen im Sinne des § 196, die ausschließlich in Bankguthaben und Geldmarktinstrumente anlegen dürfen, sowie Anteile an entsprechenden EU-AIF oder ausländischen AIF
+
+anlegen. Nur zur Währungskurssicherung von in Fremdwährung gehaltenen Vermögensgegenständen dürfen Devisenterminkontrakte verkauft sowie Verkaufsoptionsrechte auf Devisen oder auf Devisenterminkontrakte erworben werden, die auf dieselbe Fremdwährung lauten.
 
 (3) Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung eines Dach-Hedgefonds ausländische Zielfonds nur erwerben, wenn deren Vermögensgegenstände von einer Verwahrstelle oder einem Primebroker, der die Voraussetzungen des § 85 Absatz 4 Nummer 2 erfüllt, verwahrt werden.
 
@@ -4692,6 +5840,8 @@ AIF-Kapitalverwaltungsgesellschaften, die Dach-Hedgefonds verwalten, haben der B
 
 (2) Das Immobilien-Sondervermögen darf nicht für eine begrenzte Dauer gebildet werden.
 
+(3) Die Absätze 1 und 2 gelten für offene Immobilien-Investmentvermögen, welche nicht als Sondervermögen aufgelegt werden, entsprechend.
+
 > (+++ § 230: Zur Anwendung vgl. § 260a +++)
 
 ### § 231 — Zulässige Vermögensgegenstände; Anlagegrenzen
@@ -4700,7 +5850,13 @@ AIF-Kapitalverwaltungsgesellschaften, die Dach-Hedgefonds verwalten, haben der B
 
 1. Mietwohngrundstücke, Geschäftsgrundstücke und gemischt genutzte Grundstücke;
 
-2. Grundstücke im Zustand der Bebauung, wenn a)die genehmigte Bauplanung die Nutzung als Mietwohngrundstücke, Geschäftsgrundstücke oder gemischt genutzte Grundstücke vorsieht,b)mit einem Abschluss der Bebauung in angemessener Zeit zu rechnen ist undc)die Aufwendungen für die Grundstücke insgesamt 20 Prozent des Wertes des Sondervermögens nicht überschreiten; die genehmigte Bauplanung die Nutzung als Mietwohngrundstücke, Geschäftsgrundstücke oder gemischt genutzte Grundstücke vorsieht, mit einem Abschluss der Bebauung in angemessener Zeit zu rechnen ist und die Aufwendungen für die Grundstücke insgesamt 20 Prozent des Wertes des Sondervermögens nicht überschreiten;
+2. Grundstücke im Zustand der Bebauung, wenn
+
+a) die genehmigte Bauplanung die Nutzung als Mietwohngrundstücke, Geschäftsgrundstücke oder gemischt genutzte Grundstücke vorsieht,
+
+b) mit einem Abschluss der Bebauung in angemessener Zeit zu rechnen ist und
+
+c) die Aufwendungen für die Grundstücke insgesamt 20 Prozent des Wertes des Sondervermögens nicht überschreiten;
 
 3. unbebaute Grundstücke, die für eine alsbaldige eigene Bebauung zur Nutzung als Mietwohngrundstücke, Geschäftsgrundstücke oder gemischt genutzte Grundstücke bestimmt und geeignet sind, wenn zur Zeit des Erwerbs ihr Wert zusammen mit dem Wert der unbebauten Grundstücke, die sich bereits in dem Sondervermögen befinden, 20 Prozent des Wertes des Sondervermögens nicht übersteigt;
 
@@ -4714,15 +5870,25 @@ AIF-Kapitalverwaltungsgesellschaften, die Dach-Hedgefonds verwalten, haben der B
 
 8. Beteiligungen an Infrastruktur-Projektgesellschaften, deren Unternehmensgegenstand im Gesellschaftsvertrag oder in der Satzung darauf beschränkt ist, Anlagen zu errichten, zu erwerben, zu betreiben, zu bewirtschaften oder zu halten, die zur Bewirtschaftung von erneuerbaren Energien im Sinne von § 1 Absatz 19 Nummer 6a bestimmt und geeignet sind, wenn zur Zeit des Erwerbs der Beteiligung ihr Wert zusammen mit dem Wert weiterer solcher Beteiligungen, die sich bereits in dem Sondervermögen befinden, 15 Prozent des Wertes des Sondervermögens nicht übersteigt.
 
+Weitere Voraussetzung für den Erwerb der in den Nummern 5 und 6 genannten Vermögensgegenstände ist, dass deren Erwerb in den Anlagebedingungen vorgesehen sein muss und dass die Vermögensgegenstände einen dauernden Ertrag erwarten lassen müssen.
+
 (2) Ein in Absatz 1 Nummer 1 bis 6 genannter Vermögensgegenstand darf nur erworben werden, wenn
 
-1. der Vermögensgegenstand zuvor bei einem Wert des a)Vermögensgegenstands bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oderb)Vermögensgegenstands über 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstands unabhängig voneinander vornehmen,bewertet wurde, Vermögensgegenstands bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oder Vermögensgegenstands über 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstands unabhängig voneinander vornehmen,
+1. der Vermögensgegenstand zuvor bei einem Wert des
+
+a) Vermögensgegenstands bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oder
+
+b) Vermögensgegenstands über 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstands unabhängig voneinander vornehmen,
+
+bewertet wurde,
 
 2. der externe Bewerter im Sinne von Nummer 1 Buchstabe a oder die externen Bewerter im Sinne von Nummer 1 Buchstabe b Objektbesichtigungen vorgenommen haben,
 
 3. der externe Bewerter im Sinne von Nummer 1 Buchstabe a oder die externen Bewerter im Sinne von Nummer 1 Buchstabe b nicht zugleich die regelmäßige Bewertung gemäß den §§ 249 und 251 Absatz 1 durchführt oder durchführen und
 
 4. die aus dem Sondervermögen zu erbringende Gegenleistung den ermittelten Wert nicht oder nur unwesentlich übersteigt.
+
+§ 250 Absatz 2 gilt entsprechend. Entsprechendes gilt für Vereinbarungen über die Bemessung des Erbbauzinses und über dessen etwaige spätere Änderung.
 
 (3) Für ein Immobilien-Sondervermögen dürfen auch Gegenstände erworben werden, die
 
@@ -4788,6 +5954,8 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung des Immobilien-Sonderv
 
 6. die AIF-Kapitalverwaltungsgesellschaft für Rechnung des Immobilien-Sondervermögens unmittelbar oder mittelbar mit 100 Prozent des Kapitals und der Stimmrechte an der Immobilien-Gesellschaft beteiligt ist, es sei denn, dass die Immobilien-Gesellschaft mit 100 Prozent des Kapitals und der Stimmrechte an allen von ihr unmittelbar oder mittelbar gehaltenen Immobilien-Gesellschaften beteiligt ist.
 
+Abweichend von Satz 1 Nummer 4 darf die AIF-Kapitalverwaltungsgesellschaft Beteiligungen an einer Immobilien-Gesellschaft auch dann erwerben und halten, wenn sie nicht die für eine Änderung der Satzung erforderliche Stimmen- und Kapitalmehrheit hat (Minderheitsbeteiligung). In diesem Fall ist die Anlagegrenze nach § 237 Absatz 3 zu beachten.
+
 > (+++ § 234: Zur Anwendung vgl. § 260a +++)
 
 ### § 235 — Anforderungen an die Immobilien-Gesellschaften
@@ -4806,6 +5974,8 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung des Immobilien-Sonderv
 
 3. die Immobilien-Gesellschaft eine Immobilie oder eine Beteiligung an einer anderen Immobilien-Gesellschaft nur erwerben darf, wenn der dem Umfang der Beteiligung entsprechende Wert der Immobilie oder der Beteiligung an der anderen Immobilien-Gesellschaft 15 Prozent des Wertes des Immobilien-Sondervermögens, für dessen Rechnung eine Beteiligung an der Immobilien-Gesellschaft gehalten wird, nicht übersteigt.
 
+§ 243 Absatz 2 und § 250 Absatz 2 gelten entsprechend.
+
 (3) Entspricht der Gesellschaftsvertrag oder die Satzung der Immobilien-Gesellschaft nicht den Vorschriften der Absätze 1 und 2, so darf die AIF-Kapitalverwaltungsgesellschaft die Beteiligung an der Immobilien-Gesellschaft nur erwerben, wenn sichergestellt ist, dass der Gesellschaftsvertrag oder die Satzung unverzüglich nach dem Erwerb der Beteiligung entsprechend geändert wird.
 
 (4) Die Gesellschafter einer Immobilien-Gesellschaft, an der die AIF-Kapitalverwaltungsgesellschaft für Rechnung des Immobilien-Sondervermögens beteiligt ist, müssen ihre Einlagen vollständig eingezahlt haben.
@@ -4820,9 +5990,21 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung des Immobilien-Sonderv
 
 (3) Für die Bewertung gelten die §§ 248 und 250 Absatz 1 Nummer 2 und Absatz 2 mit der Maßgabe, dass die im Jahresabschluss oder in der Vermögensaufstellung der Immobilien-Gesellschaft ausgewiesenen Immobilien mit dem Wert anzusetzen sind, der
 
-1. zuvor bei einem Wert der Immobilie von a)bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oderb)mehr als 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung der Vermögensgegenstände unabhängig voneinander vornehmen,festgestellt wurde und wobei bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oder mehr als 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung der Vermögensgegenstände unabhängig voneinander vornehmen,
+1. zuvor bei einem Wert der Immobilie von
 
-2. der Bewerter im Sinne von Nummer 1 Buchstabe a oder die Bewerter im Sinne von Nummer 1 Buchstabe b a)Objektbesichtigungen vorgenommen hat oder haben,b)nicht zugleich die regelmäßige Bewertung gemäß den §§ 249 und 251 Absatz 1 durchführt oder durchführen undc)nicht zugleich Abschlussprüfer ist oder sind. Objektbesichtigungen vorgenommen hat oder haben, nicht zugleich die regelmäßige Bewertung gemäß den §§ 249 und 251 Absatz 1 durchführt oder durchführen und nicht zugleich Abschlussprüfer ist oder sind.
+a) bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oder
+
+b) mehr als 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung der Vermögensgegenstände unabhängig voneinander vornehmen,
+
+festgestellt wurde und wobei
+
+2. der Bewerter im Sinne von Nummer 1 Buchstabe a oder die Bewerter im Sinne von Nummer 1 Buchstabe b
+
+a) Objektbesichtigungen vorgenommen hat oder haben,
+
+b) nicht zugleich die regelmäßige Bewertung gemäß den §§ 249 und 251 Absatz 1 durchführt oder durchführen und
+
+c) nicht zugleich Abschlussprüfer ist oder sind.
 
 > (+++ § 236: Zur Anwendung vgl. § 260a +++)
 
@@ -4881,6 +6063,8 @@ Für Beteiligungen von Immobilien-Gesellschaften an anderen Immobilien-Gesellsch
 1. die Summe der Darlehen, die einer Immobilien-Gesellschaft für Rechnung des Immobilien-Sondervermögens insgesamt gewährt werden, 50 Prozent des Wertes der von der Immobilien-Gesellschaft gehaltenen Grundstücke nicht übersteigt und
 
 2. die Summe der Darlehen, die den Immobilien-Gesellschaften insgesamt für Rechnung des Immobilien-Sondervermögens gewährt werden, 25 Prozent des Wertes des Immobilien-Sondervermögens nicht übersteigt; bei der Berechnung der Grenze sind die aufgenommenen Darlehen nicht abzuziehen.
+
+Satz 1 gilt nicht für Darlehen, die für Rechnung des Immobilien-Sondervermögens an Immobilien-Gesellschaften gewährt werden, an denen die AIF-Kapitalverwaltungsgesellschaft für Rechnung des Immobilien-Sondervermögens unmittelbar oder mittelbar zu 100 Prozent des Kapitals und der Stimmrechte beteiligt ist. Bei einer vollständigen Veräußerung der Beteiligung an einer Immobilien-Gesellschaft, die selbst unmittelbar Grundstücke hält oder erwirbt, ist das Darlehen abweichend von Absatz 1 Nummer 4 vor der Veräußerung zurückzuzahlen. Bei einer Verringerung der Beteiligung an einer Immobilien-Gesellschaft, die selbst nicht unmittelbar Grundstücke hält oder erwirbt, ist das Darlehen abweichend von Absatz 1 Nummer 4 vor der Verringerung zurückzuzahlen.
 
 (3) Einer Darlehensgewährung nach den Absätzen 1 und 2 Satz 1 steht gleich, wenn ein Dritter im Auftrag der AIF-Kapitalverwaltungsgesellschaft der Immobilien-Gesellschaft ein Darlehen im eigenen Namen für Rechnung des Immobilien-Sondervermögens gewährt.
 
@@ -4946,6 +6130,8 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 8. sonstige wesentliche Merkmale der zum Sondervermögen gehörenden Immobilien und sonstigen Vermögensgegenstände.
 
+Die im Berichtszeitraum getätigten Käufe und Verkäufe von Immobilien und Beteiligungen an Immobilien-Gesellschaften sind in einer Anlage zur Vermögensaufstellung anzugeben.
+
 (2) Bei einer Beteiligung nach § 234 hat die AIF-Kapitalverwaltungsgesellschaft oder die Immobilien-Gesellschaft in der Vermögensaufstellung anzugeben:
 
 1. Firma, Rechtsform und Sitz der Immobilien-Gesellschaft,
@@ -4955,6 +6141,8 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 3. die Höhe der Beteiligung und den Zeitpunkt ihres Erwerbs durch die AIF-Kapitalverwaltungsgesellschaft und
 
 4. Anzahl der durch die AIF-Kapitalverwaltungsgesellschaft oder Dritte nach § 240 gewährten Darlehen sowie die jeweiligen Beträge.
+
+Als Verkehrswert der Beteiligung ist der nach § 248 Absatz 4 ermittelte Wert anzusetzen. Die Angaben nach Absatz 1 für die Immobilien und sonstigen Vermögensgegenstände der Immobilien-Gesellschaft sind nachrichtlich aufzuführen und besonders zu kennzeichnen.
 
 > (+++ § 247: Zur Anwendung vgl. § 260a +++)
 
@@ -5028,11 +6216,17 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 3. Investmentanteilen nach Maßgabe des § 196 oder Anteilen an Spezial-Sondervermögen nach Maßgabe des § 196 Absatz 1 Satz 2, die nach den Anlagebedingungen ausschließlich in Vermögensgegenstände nach den Nummern 1, 2 und 4 Buchstabe a anlegen dürfen; die §§ 207 und 210 Absatz 3 sind auf Spezial-Sondervermögen nicht anzuwenden;
 
-4. Wertpapieren, die a)zur Sicherung der in Artikel 18.1 des Protokolls über die Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank vom 7. Februar 1992 (BGBl. 1992 II S. 1299) genannten Kreditgeschäfte von der Europäischen Zentralbank oder der Deutschen Bundesbank zugelassen sind oder deren Zulassung nach den Emissionsbedingungen beantragt wird, sofern die Zulassung innerhalb eines Jahres nach ihrer Ausgabe erfolgt,b)entweder an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen sind oder die festverzinsliche Wertpapiere sind, soweit ihr Wert einen Betrag von 5 Prozent des Wertes des Sondervermögens nicht übersteigt; zur Sicherung der in Artikel 18.1 des Protokolls über die Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank vom 7. Februar 1992 (BGBl. 1992 II S. 1299) genannten Kreditgeschäfte von der Europäischen Zentralbank oder der Deutschen Bundesbank zugelassen sind oder deren Zulassung nach den Emissionsbedingungen beantragt wird, sofern die Zulassung innerhalb eines Jahres nach ihrer Ausgabe erfolgt, entweder an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen sind oder die festverzinsliche Wertpapiere sind, soweit ihr Wert einen Betrag von 5 Prozent des Wertes des Sondervermögens nicht übersteigt;
+4. Wertpapieren, die
+
+a) zur Sicherung der in Artikel 18.1 des Protokolls über die Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank vom 7. Februar 1992 (BGBl. 1992 II S. 1299) genannten Kreditgeschäfte von der Europäischen Zentralbank oder der Deutschen Bundesbank zugelassen sind oder deren Zulassung nach den Emissionsbedingungen beantragt wird, sofern die Zulassung innerhalb eines Jahres nach ihrer Ausgabe erfolgt,
+
+b) entweder an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen sind oder die festverzinsliche Wertpapiere sind, soweit ihr Wert einen Betrag von 5 Prozent des Wertes des Sondervermögens nicht übersteigt;
 
 5. Aktien von REIT-Aktiengesellschaften oder vergleichbare Anteile ausländischer juristischer Personen, die an einem der in § 193 Absatz 1 Satz 1 Nummer 1 und 2 bezeichneten Märkte zugelassen oder in einen dieser Märkte einbezogen sind, soweit der Wert dieser Aktien oder Anteile einen Betrag von 5 Prozent des Wertes des Sondervermögens nicht überschreitet und die in Artikel 2 Absatz 1 der Richtlinie 2007/16/EG genannten Kriterien erfüllt sind, und
 
 6. Derivaten zu Absicherungszwecken.
+
+Die AIF-Kapitalverwaltungsgesellschaft hat sicherzustellen, dass hiervon ein nach den überprüfbaren und dokumentierten Berechnungen des Liquiditätsmanagements ausreichender Betrag, der mindestens 5 Prozent des Wertes des Sondervermögens entspricht, für die Rücknahme von Anteilen verfügbar ist.
 
 (2) Bei der Berechnung der Anlagegrenze nach Absatz 1 Satz 1 sind folgende gebundene Mittel des Immobilien-Sondervermögens abzuziehen:
 
@@ -5040,7 +6234,19 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 2. die Mittel, die für die nächste Ausschüttung vorgesehen sind;
 
-3. die Mittel, die erforderlich werden zur Erfüllung von Verbindlichkeiten a)aus rechtswirksam geschlossenen Grundstückskaufverträgen,b)aus Darlehensverträgen,c)für die bevorstehenden Anlagen in bestimmten Immobilien,d)für bestimmte Baumaßnahmen sowiee)aus Bauverträgen,sofern die Verbindlichkeiten in den folgenden zwei Jahren fällig werden. aus rechtswirksam geschlossenen Grundstückskaufverträgen, aus Darlehensverträgen, für die bevorstehenden Anlagen in bestimmten Immobilien, für bestimmte Baumaßnahmen sowie aus Bauverträgen,
+3. die Mittel, die erforderlich werden zur Erfüllung von Verbindlichkeiten
+
+a) aus rechtswirksam geschlossenen Grundstückskaufverträgen,
+
+b) aus Darlehensverträgen,
+
+c) für die bevorstehenden Anlagen in bestimmten Immobilien,
+
+d) für bestimmte Baumaßnahmen sowie
+
+e) aus Bauverträgen,
+
+sofern die Verbindlichkeiten in den folgenden zwei Jahren fällig werden.
 
 (3) Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung eines Immobilien-Sondervermögens Wertpapier-Darlehen nur auf unbestimmte Zeit gewähren.
 
@@ -5058,6 +6264,8 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 4. die Grenze nach § 260 Absatz 3 Nummer 3 nicht überschritten wird.
 
+Eine Kreditaufnahme zur Finanzierung der Rücknahme von Anteilen ist nur nach Maßgabe des § 199 zulässig.
+
 (2) Entsprechend der Beteiligungshöhe sind die von der Immobilien-Gesellschaft aufgenommenen Kredite bei dem Immobilien-Sondervermögen bei der Berechnung der in Absatz 1 genannten Grenzen zu berücksichtigen.
 
 > (+++ § 254: Zur Anwendung vgl. § 260a +++)
@@ -5072,7 +6280,9 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 (4) Anteilrückgaben sind unter Einhaltung einer Rückgabefrist von zwölf Monaten durch eine unwiderrufliche Rückgabeerklärung gegenüber der AIF-Kapitalverwaltungsgesellschaft zu erklären. § 227 Absatz 3 gilt entsprechend; die Anlagebedingungen können eine andere Form für den Nachweis vorsehen, dass die Rückgabe in Einklang mit Satz 1 erfolgt.
 
-(5) Swing Pricing ist bei Immobilien-Sondervermögen unzulässig.
+(5) Mit Einhaltung der Voraussetzungen von § 257 Absatz 1 gelten die Anforderungen des § 30a Absatz 1 dahingehend als erfüllt, dass die Kapitalverwaltungsgesellschaft mit dem Liquiditätsmanagementinstrument der Verlängerung der Rückgabefrist im Sinne von § 1 Absatz 19 Nummer 25a Buchstabe c ein geeignetes Liquiditätsmanagementinstrument ausgewählt hat.
+
+(6) Die nach Absatz 5 und § 30a Absatz 1 ausgewählten Liquiditätsmanagementinstrumente gelten auch für Anteile im Sinne von § 346 Absatz 1.
 
 > (+++ § 255: Zur Anwendung vgl. § 260a +++)
 
@@ -5080,11 +6290,13 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 (1) Der Verkaufsprospekt muss zusätzlich zu den Angaben nach § 165 folgende Angaben enthalten:
 
-1. einen ausdrücklichen, drucktechnisch hervorgehobenen Hinweis, dass der Anleger abweichend von § 98 Absatz 1 Satz 1 von der AIF-Kapitalverwaltungsgesellschaft die Rücknahme von Anteilen und die Auszahlung des Anteilswertes nur zu den Rücknahmeterminen verlangen kann, die in den Anlagebedingungen bestimmt sind, sowie
+1. einen ausdrücklichen, drucktechnisch hervorgehobenen Hinweis, dass der Anleger abweichend von § 98 Absatz 1 Satz 1 von der AIF-Kapitalverwaltungsgesellschaft die Rücknahme von Anteilen und die Auszahlung des Anteilswertes nur zu den Rücknahmeterminen verlangen kann, die in den Anlagebedingungen bestimmt sind,
 
-2. alle Voraussetzungen und Bedingungen für die Rückgabe und Auszahlung von Anteilen aus dem Sondervermögen Zug um Zug gegen Rückgabe der Anteile.
+2. alle Voraussetzungen und Bedingungen für die Rückgabe und Auszahlung von Anteilen aus dem Sondervermögen Zug um Zug gegen Rückgabe der Anteile und
 
-(2) Die Angaben nach Absatz 1 Nummer 2 sind in die Anlagebedingungen aufzunehmen.
+3. sofern ergänzend zu § 255 in den Anlagebedingungen Liquiditätsmanagementinstrumente im Sinne des § 1 Absatz 19 Nummer 25a vereinbart sind, die Angabe, dass diese Liquiditätsmanagementinstrumente auch auf Anteile im Sinne des § 346 Absatz 1 angewendet werden.
+
+(2) Die Angaben nach Absatz 1 Nummer 2 und 3 sind in die Anlagebedingungen aufzunehmen.
 
 > (+++ § 256: Zur Anwendung vgl. § 260a +++)
 
@@ -5096,7 +6308,7 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 (3) Reichen die liquiden Mittel gemäß § 253 Absatz 1 auch 24 Monate nach der Aussetzung der Rücknahme gemäß Absatz 1 Satz 1 nicht aus, hat die AIF-Kapitalverwaltungsgesellschaft die Rücknahme der Anteile weiterhin zu verweigern und durch Veräußerung von Vermögensgegenständen des Sondervermögens weitere liquide Mittel zu beschaffen. Der Veräußerungserlös kann abweichend von § 260 Absatz 1 Satz 1 den dort genannten Wert um bis zu 20 Prozent unterschreiten. 36 Monate nach der Aussetzung der Rücknahme gemäß Absatz 1 Satz 1 kann jeder Anleger verlangen, dass ihm gegen Rückgabe des Anteils sein Anteil am Sondervermögen aus diesem ausgezahlt wird.
 
-(4) Reichen auch 36 Monate nach der Aussetzung der Rücknahme die Bankguthaben und die liquiden Mittel nicht aus, so erlischt das Recht der AIF-Kapitalverwaltungsgesellschaft, dieses Immobilien-Sondervermögen zu verwalten; dies gilt auch, wenn eine AIF-Kapitalverwaltungsgesellschaft zum dritten Mal binnen fünf Jahren die Rücknahme von Anteilen aussetzt. Ein erneuter Fristlauf nach den Absätzen 1 bis 3 kommt nicht in Betracht, wenn die AIF-Kapitalverwaltungsgesellschaft die Anteilrücknahme binnen drei Monaten erneut aussetzt oder wenn sie, falls die Anlagebedingungen nicht mehr als vier Rückgabetermine im Jahr vorsehen, die Anteilrücknahme nur zu einem Rücknahmetermin wieder aufgenommen hatte, aber zum darauf folgenden Rücknahmetermin die Anteilrücknahme erneut unter Berufung auf Absatz 1 Satz 1 verweigert.
+(4) Reichen auch 36 Monate nach der Aussetzung der Rücknahme die Bankguthaben und die liquiden Mittel nicht aus, hat die AIF-Kapitalverwaltungsgesellschaft dieses Immobilien-Sondervermögen abzuwickeln und an die Anleger zu verteilen; dies gilt auch, wenn eine AIF-Kapitalverwaltungsgesellschaft zum dritten Mal binnen fünf Jahren die Rücknahme von Anteilen aussetzt. Ein erneuter Fristlauf nach den Absätzen 1 bis 3 kommt nicht in Betracht, wenn die AIF-Kapitalverwaltungsgesellschaft die Anteilrücknahme binnen drei Monaten erneut aussetzt oder wenn sie, falls die Anlagebedingungen nicht mehr als vier Rückgabetermine im Jahr vorsehen, die Anteilrücknahme nur zu einem Rücknahmetermin wieder aufgenommen hatte, aber zum darauf folgenden Rücknahmetermin die Anteilrücknahme erneut unter Berufung auf Absatz 1 Satz 1 verweigert. § 99 Absatz 1 Satz 4 gilt entsprechend.
 
 > (+++ § 257: Zur Anwendung vgl. § 260a +++)
 
@@ -5128,6 +6340,8 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 3. an die Stelle der Gläubigerversammlung die Anlegerversammlung tritt.
 
+Eine einberufene Anlegerversammlung bleibt von der Wiederaufnahme der Anteilrücknahme unberührt.
+
 (3) Die Abstimmung soll ohne Versammlung durchgeführt werden, wenn nicht außergewöhnliche Umstände eine Versammlung zur Information der Anleger erforderlich machen.
 
 > (+++ § 259: Zur Anwendung vgl. § 260a +++)
@@ -5139,6 +6353,8 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 1. dies in den Anlagebedingungen vorgesehen ist und
 
 2. die Gegenleistung den gemäß § 249 Absatz 1 ermittelten Wert nicht oder nicht wesentlich unterschreitet.
+
+Werden durch ein einheitliches Rechtsgeschäft zwei oder mehr der in Satz 1 genannten Vermögensgegenstände an denselben Erwerber veräußert, darf die insgesamt vereinbarte Gegenleistung die Summe der Werte, die für die veräußerten Vermögensgegenstände ermittelt wurden, um höchstens 5 Prozent unterschreiten, wenn dies den Interessen der Anleger nicht zuwiderläuft.
 
 (2) Von der Bewertung gemäß § 249 Absatz 1 kann abgesehen werden, wenn
 
@@ -5166,7 +6382,7 @@ Abweichend von § 92 Absatz 1 können Vermögensgegenstände, die zum Immobilien
 
 ### § 260a — Infrastruktur-Sondervermögen
 
-Auf die Verwaltung von Infrastruktur-Sondervermögen nach Maßgabe der §§ 260b bis 260d finden die Vorschriften der §§ 230 bis 260 entsprechende Anwendung, soweit sich aus den nachfolgenden Vorschriften nichts anderes ergibt.
+Auf die Verwaltung von Infrastruktur-Sondervermögen nach Maßgabe der §§ 260b bis 260d finden die Vorschriften der §§ 230 bis 260 entsprechende Anwendung, soweit sich aus den nachfolgenden Vorschriften nichts anderes ergibt. Satz 1 gilt für offene Infrastruktur-Investmentvermögen, welche nicht als Sondervermögen aufgelegt werden, entsprechend.
 
 ### § 260b — Zulässige Vermögensgegenstände, Anlagegrenzen
 
@@ -5236,15 +6452,17 @@ Auf die Verwaltung von Infrastruktur-Sondervermögen nach Maßgabe der §§ 260b
 
 4. Beteiligungen an Unternehmen, die nicht zum Handel an einer Börse zugelassen oder in einen organisierten Markt einbezogen sind,
 
-5. Anteile oder Aktien an geschlossenen inländischen Publikums-AIF nach Maßgabe der §§ 261 bis 272 oder an europäischen oder ausländischen geschlossenen Publikums-AIF, deren Anlagepolitik vergleichbaren Anforderungen unterliegt,
+5. Anteile oder Aktien an inländischen Publikums-AIF oder an europäischen oder ausländischen Publikums-AIF, deren Anlagepolitik vergleichbaren Anforderungen unterliegt,
 
-6. Anteile oder Aktien an geschlossenen inländischen Spezial-AIF nach Maßgabe der §§ 285 bis 292 in Verbindung mit den §§ 273 bis 277, der §§ 337 und 338 oder an geschlossenen EU-Spezial-AIF oder ausländischen geschlossenen Spezial-AIF, deren Anlagepolitik vergleichbaren Anforderungen unterliegt,
+6. Anteile oder Aktien an inländischen Spezial-AIF oder an EU-Spezial-AIF oder ausländischen Spezial-AIF, deren Anlagepolitik vergleichbaren Anforderungen unterliegt,
 
 7. Vermögensgegenstände nach den §§ 193 bis 195,
 
-8. Gelddarlehen nach § 285 Absatz 3 Satz 1 und 3, der mit der Maßgabe entsprechend anwendbar ist, dass abweichend von § 285 Absatz 3 Satz 1 höchstens 30 Prozent des aggregierten eingebrachten Kapitals und des noch nicht eingeforderten zugesagten Kapitals des geschlossenen Publikums-AIF für diese Darlehen verwendet werden und im Fall des § 285 Absatz 3 Satz 1 Nummer 3 die dem jeweiligen Unternehmen gewährten Darlehen nicht die Anschaffungskosten der an dem Unternehmen gehaltenen Beteiligungen überschreiten,
+8. Gesellschafterdarlehen mit der Maßgabe, dass höchstens 30 Prozent des Kapitals des AIF für diese Kredite verwendet werden und die dem jeweiligen Unternehmen gewährten Kredite nicht die Anschaffungskosten der an dem Unternehmen gehaltenen Beteiligungen überschreiten,
 
-9. Kryptowerte zu Anlagezwecken, wenn deren Verkehrswert ermittelt werden kann.
+9. Kryptowerte zu Anlagezwecken, wenn deren Verkehrswert ermittelt werden kann,
+
+10. Kredite mit der Maßgabe, dass höchstens 50 Prozent des Kapitals des AIF für die Kreditvergabe verwendet werden.
 
 (2) Sachwerte im Sinne von Absatz 1 Nummer 1 sind insbesondere
 
@@ -5266,21 +6484,37 @@ Auf die Verwaltung von Infrastruktur-Sondervermögen nach Maßgabe der §§ 260b
 
 (3) Geschäfte, die Derivate zum Gegenstand haben, dürfen nur zur Absicherung von im geschlossenen inländischen Publikums-AIF gehaltenen Vermögensgegenständen gegen einen Wertverlust getätigt werden.
 
-(4) Die AIF-Kapitalverwaltungsgesellschaft hat sicherzustellen, dass die Vermögensgegenstände eines geschlossenen inländischen Publikums-AIF nur insoweit einem Währungsrisiko unterliegen, als der Wert der einem solchen Risiko unterliegenden Vermögensgegenstände 30 Prozent des aggregierten eingebrachten Kapitals und noch nicht eingeforderten zugesagten Kapitals dieses AIF, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen, nicht übersteigt. Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass der Anteil der für Rechnung des geschlossenen inländischen Publikums-AIF gehaltenen Kryptowerte zehn Prozent des Wertes des geschlossenen inländischen Publikums-AIF nicht übersteigt.
+(4) Die AIF-Kapitalverwaltungsgesellschaft hat sicherzustellen, dass die Vermögensgegenstände eines geschlossenen inländischen Publikums-AIF nur insoweit einem Währungsrisiko unterliegen, als der Wert der einem solchen Risiko unterliegenden Vermögensgegenstände 30 Prozent des Kapitals des AIF nicht übersteigt. Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass der Anteil der für Rechnung des geschlossenen inländischen Publikums-AIF gehaltenen Kryptowerte zehn Prozent des Wertes des geschlossenen inländischen Publikums-AIF nicht übersteigt.
 
 (5) In einen Vermögensgegenstand im Sinne des Absatzes 1 Nummer 1 darf nur investiert werden, wenn
 
-1. der Vermögensgegenstand zuvor bei einem Wert des a)Vermögensgegenstandes bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oderb)Vermögensgegenstandes über 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstandes unabhängig voneinander vornehmen,bewertet wurde, Vermögensgegenstandes bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oder Vermögensgegenstandes über 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstandes unabhängig voneinander vornehmen,
+1. der Vermögensgegenstand zuvor bei einem Wert des
+
+a) Vermögensgegenstandes bis zu einschließlich 50 Millionen Euro von einem externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, oder
+
+b) Vermögensgegenstandes über 50 Millionen Euro von zwei externen, voneinander unabhängigen Bewertern, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstandes unabhängig voneinander vornehmen,
+
+bewertet wurde,
 
 2. der externe Bewerter im Sinne von Nummer 1 Buchstabe a oder die externen Bewerter im Sinne von Nummer 1 Buchstabe b nicht zugleich die jährliche Bewertung der Vermögensgegenstände gemäß § 272 durchführt oder durchführen und
 
 3. die aus dem geschlossenen inländischen Publikums-AIF zu erbringende Gegenleistung den ermittelten Wert nicht oder nur unwesentlich übersteigt.
 
+§ 250 Absatz 2 und § 271 Absatz 2 gelten entsprechend.
+
 (6) Vor der Investition in einen Vermögensgegenstand im Sinne des Absatzes 1 Nummer 2 bis 6 ist der Wert der ÖPP-Projektgesellschaft, der Infrastruktur-Projektgesellschaft, der Gesellschaft im Sinne des Absatzes 1 Nummer 3, des Unternehmens im Sinne des Absatzes 1 Nummer 4 oder des geschlossenen AIF im Sinne des Absatzes 1 Nummer 5 oder Nummer 6
 
-1. durch a)einen externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, wenn der Wert des Vermögensgegenstandes 50 Millionen Euro nicht übersteigt, oderb)zwei externe, voneinander unabhängige Bewerter, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstandes unabhängig voneinander vornehmen,zu ermitteln, wobei einen externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, wenn der Wert des Vermögensgegenstandes 50 Millionen Euro nicht übersteigt, oder zwei externe, voneinander unabhängige Bewerter, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstandes unabhängig voneinander vornehmen,
+1. durch
+
+a) einen externen Bewerter, der die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllt, wenn der Wert des Vermögensgegenstandes 50 Millionen Euro nicht übersteigt, oder
+
+b) zwei externe, voneinander unabhängige Bewerter, die die Anforderungen nach § 216 Absatz 1 Satz 1 Nummer 1 und Satz 2, Absatz 2 bis 5 erfüllen und die die Bewertung des Vermögensgegenstandes unabhängig voneinander vornehmen,
+
+zu ermitteln, wobei
 
 2. der externe Bewerter im Sinne von Nummer 1 Buchstabe a oder die externen Bewerter im Sinne von Nummer 1 Buchstabe b nicht zugleich die jährliche Bewertung der Vermögensgegenstände gemäß § 272 durchführt oder durchführen.
+
+§ 250 Absatz 2 gilt entsprechend. Bei der Bewertung ist von dem letzten mit Bestätigungsvermerk eines Abschlussprüfers versehenen Jahresabschluss der ÖPP-Projektgesellschaft, der Infrastruktur-Projektgesellschaft, der Gesellschaft im Sinne des Absatzes 1 Nummer 3, des Unternehmens im Sinne des Absatzes 1 Nummer 4 oder des geschlossenen AIF im Sinne des Absatzes 1 Nummer 5 oder Nummer 6 oder, wenn der Jahresabschluss mehr als drei Monate vor dem Bewertungsstichtag liegt, von den Vermögenswerten und Verbindlichkeiten der ÖPP-Projektgesellschaft, der Infrastruktur-Projektgesellschaft, der Gesellschaft im Sinne des Absatzes 1 Nummer 3, des Unternehmens im Sinne des Absatzes 1 Nummer 4 oder des geschlossenen AIF im Sinne des Absatzes 1 Nummer 5 oder Nummer 6 auszugehen, die in einer vom Abschlussprüfer geprüften aktuellen Vermögensaufstellung nachgewiesen sind.
 
 (7) Investiert die AIF-Kapitalverwaltungsgesellschaft für einen geschlossenen inländischen Publikums-AIF in Vermögensgegenstände im Sinne von Absatz 1 Nummer 4, gelten die §§ 287 bis 292 entsprechend.
 
@@ -5290,19 +6524,43 @@ Auf die Verwaltung von Infrastruktur-Sondervermögen nach Maßgabe der §§ 260b
 
 (1) Die AIF-Kapitalverwaltungsgesellschaft darf für einen geschlossenen inländischen Publikums-AIF nur nach dem Grundsatz der Risikomischung investieren. Der Grundsatz der Risikomischung im Sinne des Satzes 1 gilt als erfüllt, wenn
 
-1. entweder in mindestens drei Sachwerte im Sinne des § 261 Absatz 2 investiert wird und die Anteile jedes einzelnen Sachwertes am aggregierten eingebrachten Kapital und noch nicht eingeforderten zugesagten Kapital des AIF, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen, im Wesentlichen gleichmäßig verteilt sind oder
+1. entweder in mindestens drei Sachwerte im Sinne des § 261 Absatz 2 investiert wird und die Anteile jedes einzelnen Sachwertes am Kapital des AIF im Wesentlichen gleichmäßig verteilt sind oder
 
 2. bei wirtschaftlicher Betrachtungsweise eine Streuung des Ausfallrisikos gewährleistet ist.
+
+Der geschlossene inländische Publikums-AIF muss spätestens 18 Monate nach Beginn des Vertriebs risikogemischt investiert sein. Für den Zeitraum nach Satz 3, in dem der geschlossene Publikums-AIF noch nicht risikogemischt investiert ist, sind die Anleger in dem Verkaufsprospekt darauf hinzuweisen.
 
 (2) Abweichend von Absatz 1 darf die AIF-Kapitalverwaltungsgesellschaft für den geschlossenen inländischen Publikums-AIF ohne Einhaltung des Grundsatzes der Risikomischung investieren, wenn
 
 1. sie für den geschlossenen inländischen Publikums-AIF nicht in Vermögensgegenstände im Sinne des § 261 Absatz 1 Nummer 4 investiert und
 
-2. die Anteile oder Aktien dieses AIF nur von solchen Privatanlegern erworben werden, a)die sich verpflichten, mindestens 20 000 Euro zu investieren, undb)für die die in § 1 Absatz 19 Nummer 33 Buchstabe a Doppelbuchstabe bb bis ee genannten Voraussetzungen erfüllt sind. die sich verpflichten, mindestens 20 000 Euro zu investieren, und für die die in § 1 Absatz 19 Nummer 33 Buchstabe a Doppelbuchstabe bb bis ee genannten Voraussetzungen erfüllt sind.
+2. die Anteile oder Aktien dieses AIF nur von solchen Privatanlegern erworben werden,
+
+a) die sich verpflichten, mindestens 20 000 Euro zu investieren, und
+
+b) für die die in § 1 Absatz 19 Nummer 33 Buchstabe a Doppelbuchstabe bb bis ee genannten Voraussetzungen erfüllt sind.
+
+Ein nachfolgender Erwerb der Anteile oder Aktien dieses AIF kraft Gesetzes durch einen Privatanleger, der die Anforderungen nach Satz 1 Nummer 2 nicht erfüllt, ist unbeachtlich. Wenn für den geschlossenen inländischen Publikums-AIF ohne Einhaltung des Grundsatzes der Risikomischung investiert wird, müssen der Verkaufsprospekt an hervorgehobener Stelle auf das Ausfallrisiko mangels Risikomischung hinweisen.
+
+(3) Abweichend von Absatz 1 darf die AIF-Kapitalverwaltungsgesellschaft für den geschlossenen inländischen Publikums-AIF ohne Einhaltung des Grundsatzes der Risikomischung investieren, wenn
+
+1. sie für den geschlossenen inländischen Publikums-AIF ausschließlich in Vermögensgegenstände nach § 261 Absatz 2 Nummer 4 investiert und
+
+2. die Anleger ausschließlich ansässig sind
+
+a) in der Gemeinde oder den Gemeinden, auf deren Gemeindegebiet sich der Vermögensgegenstand befindet, oder in einer unmittelbar an diese Gemeinde oder diese Gemeinden angrenzenden Gemeinde oder
+
+b) im Fall einer Windenergieanlage an Land im Sinne von § 3 Nummer 48 des Erneuerbare-Energien-Gesetzes in einer Gemeinde im Sinne von § 6 Absatz 2 Satz 2 des Erneuerbare-Energien-Gesetzes.
+
+(4) Anleger gelten als ansässig im Sinne von Absatz 3, wenn sie
+
+1. als natürliche Personen ihren Haupt- oder Nebenwohnsitz in einer der in Absatz 3 Nummer 2 genannten Gemeinden haben oder
+
+2. Eigentümer eines Grundstückes in einer der in Absatz 3 Nummer 2 genannten Gemeinden sind, ohne bereits als Anleger des geschlossenen inländischen Publikums-AIF Miteigentümer des Grundstücks zu sein, auf dem sich die in Absatz 3 Nummer 1 genannten Vermögensgegenstände befinden oder errichtet werden sollen.
 
 ### § 263 — Beschränkung von Leverage und Belastung
 
-(1) Für einen geschlossenen inländischen Publikums-AIF dürfen Kredite nur bis zur Höhe von 150 Prozent des aggregierten eingebrachten Kapitals und noch nicht eingeforderten zugesagten Kapitals des geschlossenen Publikums-AIF, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen und nur dann aufgenommen werden, wenn die Bedingungen der Kreditaufnahme marktüblich sind und dies in den Anlagebedingungen vorgesehen ist. Die von Gesellschaften im Sinne des § 261 Absatz 1 Nummer 3 aufgenommenen Kredite sind bei der Berechnung der in Satz 1 genannten Grenze entsprechend der Beteiligungshöhe des geschlossenen Publikums-AIF zu berücksichtigen.
+(1) Für einen geschlossenen inländischen Publikums-AIF dürfen Kredite nur bis zur Höhe von 150 Prozent des Kapitals des AIF und nur dann aufgenommen werden, wenn die Bedingungen der Kreditaufnahme marktüblich sind und dies in den Anlagebedingungen vorgesehen ist. Die von Gesellschaften im Sinne des § 261 Absatz 1 Nummer 3 aufgenommenen Kredite sind bei der Berechnung der in Satz 1 genannten Grenze entsprechend der Beteiligungshöhe des geschlossenen Publikums-AIF zu berücksichtigen.
 
 (2) Für die Informationspflicht der AIF-Kapitalverwaltungsgesellschaft im Hinblick auf das eingesetzte Leverage sowie die Befugnis der Bundesanstalt zur Beschränkung des eingesetzten Leverage einschließlich der diesbezüglichen Mitteilungspflichten der Bundesanstalt gilt § 215 entsprechend.
 
@@ -5312,7 +6570,7 @@ Auf die Verwaltung von Infrastruktur-Sondervermögen nach Maßgabe der §§ 260b
 
 2. die Verwahrstelle den vorgenannten Maßnahmen zustimmt, weil sie die Bedingungen, unter denen die Maßnahmen erfolgen sollen, für marktüblich erachtet.
 
-(4) Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass die Belastung nach Absatz 3 insgesamt 150 Prozent des aggregierten eingebrachten Kapitals und noch nicht eingeforderten zugesagten Kapitals des geschlossenen Publikums-AIF, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen nicht überschreitet.
+(4) Die AIF-Kapitalverwaltungsgesellschaft muss sicherstellen, dass die Belastung nach Absatz 3 insgesamt 150 Prozent des Kapitals des AIF nicht überschreitet.
 
 (5) Die in den Absätzen 1 und 4 genannten Grenzen gelten nicht während der Dauer des erstmaligen Vertriebs eines geschlossenen inländischen Publikums-AIF, längstens jedoch für einen Zeitraum von 18 Monaten ab Beginn des Vertriebs, sofern dies in den Anlagebedingungen vorgesehen ist. In dem Verkaufsprospekt sind die Anleger auf die fehlenden Begrenzungen hinzuweisen.
 
@@ -5336,11 +6594,15 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der 
 
 2. in Verbindung mit dem Gesellschaftsvertrag der geschlossenen Publikumsinvestmentkommanditgesellschaft das Rechtsverhältnis dieser Investmentkommanditgesellschaft zu ihren Anlegern bestimmt,
 
+sind vor Ausgabe der Anteile oder Aktien in Textform festzuhalten.
+
 (2) Die Anlagebedingungen müssen neben der Bezeichnung des geschlossenen Publikums-AIF, der Angabe des Namens und des Sitzes der AIF-Kapitalverwaltungsgesellschaft sowie den in § 162 Absatz 2 Nummer 5 bis 7 und 9 bis 14 genannten Angaben mindestens folgende Angaben und Vorgaben enthalten:
 
 1. die Angaben in § 162 Absatz 2 Nummer 4, sofern den Anlegern Rückgaberechte eingeräumt werden, und
 
 2. die Staaten und der jeweilige Anteil des geschlossenen Publikums-AIF, der in diesen Staaten höchstens angelegt werden darf, wenn eine AIF-Kapitalverwaltungsgesellschaft für einen geschlossenen Publikums-AIF Vermögensgegenstände, die außerhalb eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum gelegen sind, erwirbt.
+
+§ 162 Absatz 2 Nummer 1 ist mit der Maßgabe anzuwenden, dass anstelle der Angabe, welche Vermögensgegenstände in welchem Umfang erworben werden dürfen, die AIF-Kapitalverwaltungsgesellschaft in den Anlagebedingungen festlegen muss, in welche Vermögensgegenstände in welchem Umfang für den geschlossenen Publikums-AIF investiert wird.
 
 ### § 267 — Genehmigung der Anlagebedingungen
 
@@ -5360,21 +6622,45 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der 
 
 (1) Die AIF-Kapitalverwaltungsgesellschaft hat für die von ihr verwalteten geschlossenen Publikums-AIF den Verkaufsprospekt und, falls der geschlossene Publikums-AIF nicht ausschließlich an professionelle Anleger vertrieben wird, das Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014 zu erstellen. Sobald die AIF-Kapitalverwaltungsgesellschaft mit dem Vertrieb des geschlossenen Publikums-AIF gemäß § 316 beginnen darf, hat sie dem Publikum die aktuelle Fassung des Verkaufsprospekts und des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 auf der Internetseite der AIF-Kapitalverwaltungsgesellschaft zugänglich zu machen. Die Pflicht zur Erstellung eines Verkaufsprospekts gilt nicht für solche geschlossenen AIF-Publikumsinvestmentaktiengesellschaften, die einen Prospekt nach der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12) erstellen müssen und in diesen Prospekt zusätzlich die Angaben gemäß § 269 als ergänzende Informationen aufnehmen.
 
-(2) Die wesentlichen Anlegerinformationen sowie die Angaben von wesentlicher Bedeutung im Verkaufsprospekt sind auf dem neusten Stand zu halten. Bei geschlossenen Publikums-AIF mit einer einmaligen Vertriebsphase gilt dies nur für die Dauer der Vertriebsphase.
+(2) Die Angaben von wesentlicher Bedeutung im Verkaufsprospekt sind auf dem neusten Stand zu halten. Bei geschlossenen Publikums-AIF mit einer einmaligen Vertriebsphase gilt dies nur für die Dauer der Vertriebsphase.
 
 ### § 269 — Mindestangaben im Verkaufsprospekt
 
-(1) Für den Verkaufsprospekt von geschlossenen Publikums-AIF gilt § 165 Absatz 1, 2 Nummer 1 bis 25 und 27 bis 40 und 42, Absatz 3 bis 5, 7 bis 9 entsprechend mit der Maßgabe, dass an die Stelle des in § 165 Absatz 2 Nummer 19 genannten Verweises auf die §§ 168 bis 170, 212, 216 und 217 der Verweis auf die §§ 271 und 272 tritt und die Regelungen, soweit sie sich auf Teilinvestmentvermögen beziehen, nicht anzuwenden sind.
+(1) Für den Verkaufsprospekt von geschlossenen Publikums-AIF gelten § 164 Absatz 2 und § 165 Absatz 1, 2 Nummer 1 bis 25 und 27 bis 40 und 42, Absatz 3 bis 5, 7 bis 9 entsprechend mit der Maßgabe, dass an die Stelle des in § 165 Absatz 2 Nummer 19 genannten Verweises auf die §§ 168 bis 170, 212, 216 und 217 der Verweis auf die §§ 271 und 272 tritt und die Regelungen, soweit sie sich auf Teilinvestmentvermögen beziehen, nicht anzuwenden sind.
 
 (2) Zusätzlich sind folgende Informationen in den Verkaufsprospekt aufzunehmen:
 
 1. bei geschlossenen Publikums-AIF in Form der geschlossenen Investmentkommanditgesellschaft die Angabe, wie die Anteile übertragen werden können und in welcher Weise ihre freie Handelbarkeit eingeschränkt ist;
 
-2. gegebenenfalls in Bezug auf den Treuhandkommanditisten: a)Name und Anschrift, bei juristischen Personen Firma und Sitz;b)Aufgaben und Rechtsgrundlage der Tätigkeit;c)seine wesentlichen Rechte und Pflichten;d)der Gesamtbetrag der für die Wahrnehmung der Aufgaben vereinbarten Vergütung; Name und Anschrift, bei juristischen Personen Firma und Sitz; Aufgaben und Rechtsgrundlage der Tätigkeit; seine wesentlichen Rechte und Pflichten; der Gesamtbetrag der für die Wahrnehmung der Aufgaben vereinbarten Vergütung;
+2. gegebenenfalls in Bezug auf den Treuhandkommanditisten:
 
-3. bei geschlossenen Publikums-AIF, die in Vermögensgegenstände gemäß § 261 Absatz 1 Nummer 2 investieren, a)eine Beschreibung der wesentlichen Merkmale von ÖPP-Projektgesellschaften;b)die Arten von ÖPP-Projektgesellschaften, die für den geschlossenen Publikums-AIF erworben werden dürfen, und nach welchen Grundsätzen sie ausgewählt werden;c)ein Hinweis, dass in Beteiligungen an ÖPP-Projektgesellschaften, die nicht zum Handel an einer Börse zugelassen oder in einen anderen organisierten Markt einbezogen sind, angelegt werden darf; eine Beschreibung der wesentlichen Merkmale von ÖPP-Projektgesellschaften; die Arten von ÖPP-Projektgesellschaften, die für den geschlossenen Publikums-AIF erworben werden dürfen, und nach welchen Grundsätzen sie ausgewählt werden; ein Hinweis, dass in Beteiligungen an ÖPP-Projektgesellschaften, die nicht zum Handel an einer Börse zugelassen oder in einen anderen organisierten Markt einbezogen sind, angelegt werden darf;
+a) Name und Anschrift, bei juristischen Personen Firma und Sitz;
 
-4. bei geschlossenen Publikums-AIF, die in Vermögensgegenstände gemäß § 261 Absatz 1 Nummer 9 investieren, a)in welchem Umfang in Kryptowerte angelegt werden darf;b)eine Beschreibung der wesentlichen Merkmale der für den geschlossenen Publikums-AIF erwerbbaren Kryptowerte. in welchem Umfang in Kryptowerte angelegt werden darf; eine Beschreibung der wesentlichen Merkmale der für den geschlossenen Publikums-AIF erwerbbaren Kryptowerte.
+b) Aufgaben und Rechtsgrundlage der Tätigkeit;
+
+c) seine wesentlichen Rechte und Pflichten;
+
+d) der Gesamtbetrag der für die Wahrnehmung der Aufgaben vereinbarten Vergütung;
+
+3. bei geschlossenen Publikums-AIF, die in Vermögensgegenstände gemäß § 261 Absatz 1 Nummer 2 investieren,
+
+a) eine Beschreibung der wesentlichen Merkmale von ÖPP-Projektgesellschaften;
+
+b) die Arten von ÖPP-Projektgesellschaften, die für den geschlossenen Publikums-AIF erworben werden dürfen, und nach welchen Grundsätzen sie ausgewählt werden;
+
+c) ein Hinweis, dass in Beteiligungen an ÖPP-Projektgesellschaften, die nicht zum Handel an einer Börse zugelassen oder in einen anderen organisierten Markt einbezogen sind, angelegt werden darf;
+
+4. bei geschlossenen Publikums-AIF, die in Vermögensgegenstände gemäß § 261 Absatz 1 Nummer 9 investieren,
+
+a) in welchem Umfang in Kryptowerte angelegt werden darf;
+
+b) eine Beschreibung der wesentlichen Merkmale der für den geschlossenen Publikums-AIF erwerbbaren Kryptowerte;
+
+5. bei geschlossenen Publikums-AIF, die Kredite nach § 261 Absatz 1 Nummer 10 vergeben,
+
+a) in welchem Umfang Kredite vergeben werden;
+
+b) eine Beschreibung der Grundsätze, nach denen Kredite vergeben werden.
 
 (3) Sofern bereits feststeht, in welche konkreten Anlageobjekte im Sinne von § 261 Absatz 1 Nummer 1 investiert werden soll, sind folgende Angaben zu den Anlageobjekten zusätzlich in den Verkaufsprospekt mit aufzunehmen:
 
@@ -5391,6 +6677,8 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der 
 6. den Namen der Person oder Gesellschaft, die ein Bewertungsgutachten für das Anlageobjekt erstellt hat, das Datum des Bewertungsgutachtens und dessen Ergebnis;
 
 7. die voraussichtlichen Gesamtkosten des Anlageobjekts in einer Aufgliederung, die insbesondere Anschaffungs- und Herstellungskosten sowie sonstige Kosten ausweist und die geplante Finanzierung in einer Gliederung, die Eigen- und Fremdmittel gesondert ausweist, jeweils untergliedert nach Zwischenfinanzierungs- und Endfinanzierungsmitteln; zu den Eigen- und Fremdmitteln sind die Konditionen und Fälligkeiten anzugeben und in welchem Umfang und von wem diese bereits verbindlich zugesagt sind.
+
+Steht noch nicht fest, in welche konkreten Anlageobjekte investiert werden soll, ist dies im Verkaufsprospekt anzugeben.
 
 ### § 270 — (weggefallen)
 
@@ -5409,6 +6697,8 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der 
 1. auf den Zeitpunkt der Bewertung gemäß § 272 bei der AIF-Kapitalverwaltungsgesellschaft und der Verwahrstelle einzureichen und
 
 2. einmal jährlich anhand des von einem Abschlussprüfer mit einem Bestätigungsvermerk versehenen Jahresabschlusses der Gesellschaft prüfen zu lassen.
+
+Die Anforderung des Satzes 1 gilt auch für eine Unterbeteiligung an einer Gesellschaft im Sinne des § 261 Absatz 1 Nummer 2 bis 6. Der auf Grund der Vermögensaufstellungen ermittelte Wert der Beteiligung an einer Gesellschaft ist bei den Bewertungen zur laufenden Preisermittlung zugrunde zu legen.
 
 (4) Für die Anforderungen an den Bewerter, die Pflichten der AIF-Kapitalverwaltungsgesellschaft bei der Bestellung eines Bewerters sowie die Rechte der Bundesanstalt im Hinblick auf den Bewerter gilt § 216 entsprechend.
 
@@ -5455,6 +6745,8 @@ Die AIF-Kapitalverwaltungsgesellschaft darf für gemeinschaftliche Rechnung der 
 2. die vorgenommenen Änderungen des Verkaufsprospekts und des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 und
 
 3. die Unterlagen gemäß Absatz 4.
+
+Die Genehmigung ist innerhalb einer Frist von vier Wochen nach Eingang des Antrags zu erteilen, wenn alle in Satz 2 genannten Unterlagen vollständig vorliegen und der geschlossene Feederfonds, seine Verwahrstelle und sein Abschlussprüfer sowie der geschlossenen Masterfonds die Anforderungen nach diesem Unterabschnitt erfüllen. § 163 Absatz 2 Satz 2 und 4 bis 10 gilt entsprechend. § 267 Absatz 3 bleibt unberührt.
 
 (6) § 172 gilt entsprechend.
 
@@ -5534,15 +6826,31 @@ Sind die Anlagebedingungen sowohl des geschlossenen Masterfonds als auch des ges
 
 4. alle nach § 38 Absatz 3 Satz 4 in Verbindung mit § 29 Absatz 3 des Kreditwesengesetzes mitgeteilten Tatsachen,
 
+die den Masterfonds, seine Verwahrstelle oder seinen Abschlussprüfer betreffen.
+
 ### § 272g — Abwicklung des geschlossenen Masterfonds
 
 (1) Die Abwicklung eines inländischen geschlossenen Masterfonds darf frühestens drei Monate nach dem Zeitpunkt beginnen, zu dem alle Anleger des Masterfonds und bei einem inländischen geschlossenen Feederfonds die Bundesanstalt über die verbindliche Entscheidung der Abwicklung informiert worden sind.
 
 (2) Bei der Abwicklung eines inländischen geschlossenen Masterfonds ist auch der inländische geschlossene Feederfonds abzuwickeln, es sei denn, die Bundesanstalt genehmigt ein Weiterbestehen als geschlossener Feederfonds durch Anlage in einem anderen Masterfonds oder eine Umwandlung des geschlossenen Feederfonds in ein inländisches Investmentvermögen, das kein geschlossener Feederfonds ist. Für die Genehmigung nach Satz 1 hat die Kapitalverwaltungsgesellschaft folgende Angaben und Unterlagen spätestens zwei Monate nach Kenntnis der verbindlichen Entscheidung über die Abwicklung des Masterfonds bei der Bundesanstalt einzureichen:
 
-1. bei Anlage in einem anderen geschlossenen Masterfonds a)den Antrag auf Genehmigung des Weiterbestehens,b)den Antrag auf Genehmigung der Änderung der Anlagebedingungen mit der Bezeichnung des Masterfonds, in dessen Anteile mindestens 85 Prozent des Wertes des Investmentvermögens angelegt werden sollen,c)die geänderten Stellen des Verkaufsprospekts und des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 undd)die Angaben und Unterlagen nach § 272a Absatz 3; den Antrag auf Genehmigung des Weiterbestehens, den Antrag auf Genehmigung der Änderung der Anlagebedingungen mit der Bezeichnung des Masterfonds, in dessen Anteile mindestens 85 Prozent des Wertes des Investmentvermögens angelegt werden sollen, die geänderten Stellen des Verkaufsprospekts und des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 und die Angaben und Unterlagen nach § 272a Absatz 3;
+1. bei Anlage in einem anderen geschlossenen Masterfonds
 
-2. bei Umwandlung des inländischen geschlossenen Feederfonds in ein inländisches Investmentvermögen, das kein geschlossener Feederfonds ist, a)den Antrag auf Genehmigung der Änderung der Anlagebedingungen,b)die vorgenommenen Änderungen des Verkaufsprospekts des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014. den Antrag auf Genehmigung der Änderung der Anlagebedingungen, die vorgenommenen Änderungen des Verkaufsprospekts des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014.
+a) den Antrag auf Genehmigung des Weiterbestehens,
+
+b) den Antrag auf Genehmigung der Änderung der Anlagebedingungen mit der Bezeichnung des Masterfonds, in dessen Anteile mindestens 85 Prozent des Wertes des Investmentvermögens angelegt werden sollen,
+
+c) die geänderten Stellen des Verkaufsprospekts und des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 und
+
+d) die Angaben und Unterlagen nach § 272a Absatz 3;
+
+2. bei Umwandlung des inländischen geschlossenen Feederfonds in ein inländisches Investmentvermögen, das kein geschlossener Feederfonds ist,
+
+a) den Antrag auf Genehmigung der Änderung der Anlagebedingungen,
+
+b) die vorgenommenen Änderungen des Verkaufsprospekts und des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014.
+
+Wenn die Verwaltungsgesellschaft des geschlossenen Masterfonds die Kapitalverwaltungsgesellschaft des geschlossenen Feederfonds mehr als fünf Monate vor dem Beginn der Abwicklung des Masterfonds über ihre verbindliche Entscheidung zur Abwicklung informiert hat, hat die Kapitalverwaltungsgesellschaft des geschlossenen Feederfonds abweichend von der Frist nach Satz 2 den Antrag auf Genehmigung und die Angaben und Unterlagen nach Satz 2 spätestens drei Monate vor der Abwicklung des Masterfonds bei der Bundesanstalt einzureichen.
 
 (3) Für die Genehmigung nach Absatz 2 gilt § 267 Absatz 3 entsprechend.
 
@@ -5556,6 +6864,8 @@ Sind die Anlagebedingungen sowohl des geschlossenen Masterfonds als auch des ges
 
 2. ganz oder neben einer Barzahlung zumindest teilweise in Form einer Übertragung von Vermögensgegenständen, wenn die Kapitalverwaltungsgesellschaft des Feederfonds damit einverstanden ist und die Master-Feeder-Vereinbarung oder die internen Regelungen für Geschäftstätigkeiten und die verbindliche Entscheidung zur Abwicklung des Masterfonds dies vorsehen.
 
+Bankguthaben, die der geschlossene Feederfonds vor Genehmigung nach Absatz 2 als Abwicklungserlöse erhalten hat, dürfen vor einer Wiederanlage gemäß Absatz 2 Satz 2 Nummer 1 oder Nummer 2 lediglich für ein effizientes Liquiditätsmanagement angelegt werden. Die Kapitalverwaltungsgesellschaft darf erhaltene Vermögensgegenstände nach Satz 1 Nummer 2 jederzeit gegen Barzahlung veräußern.
+
 ### § 272h — Änderung des geschlossenen Masterfonds
 
 (1) Wird die Anlage eines geschlossenen Feederfonds in Anteile eines geschlossenen Masterfonds bei einem beabsichtigten Wechsel des Masterfonds gemäß § 272a Absatz 1 und 4 erneut genehmigt, hat die Kapitalverwaltungsgesellschaft den Anlegern folgende Informationen zur Verfügung zu stellen:
@@ -5565,6 +6875,8 @@ Sind die Anlagebedingungen sowohl des geschlossenen Masterfonds als auch des ges
 2. das Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014 über den geschlossenen Feederfonds und den geschlossenen Masterfonds und
 
 3. das Datum der ersten Anlage des geschlossenen Feederfonds in dem geschlossenen Masterfonds oder, wenn er bereits in dem Masterfonds angelegt hat, das Datum des Tages, an dem seine Anlagen die bisher für ihn geltenden Anlagegrenzen übersteigen werden.
+
+Diese Informationen müssen spätestens 30 Tage vor dem in Satz 1 Nummer 3 genannten, jeweils zutreffenden Datum auf einem dauerhaften Datenträger zur Verfügung gestellt werden. Die in Satz 2 genannte Frist beginnt mit dem Zugang der Informationen.
 
 (2) § 180 Absatz 3 gilt entsprechend.
 
@@ -5580,7 +6892,13 @@ Die Anlagebedingungen, nach denen sich
 
 3. in Verbindung mit dem Gesellschaftsvertrag einer Spezialinvestmentkommanditgesellschaft das Rechtsverhältnis dieser Investmentkommanditgesellschaft zu ihren Anlegern bestimmt,
 
+sind vor Ausgabe der Anteile oder Aktien in Textform festzuhalten. Die Anlagebedingungen von inländischen Spezial-AIF sowie die wesentlichen Änderungen der Anlagebedingungen sind der Bundesanstalt von der AIF-Kapitalverwaltungsgesellschaft vorzulegen.
+
 > (+++ § 273 Satz 1: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
+
+### § 273a — Kreditvergabe
+
+Durch und für inländische Spezial-AIF dürfen Kredite vergeben werden.
 
 ### § 274 — Begrenzung von Leverage
 
@@ -5634,7 +6952,7 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 (3) Die Bewertungen der Vermögensgegenstände und Berechnungen des Nettoinventarwertes je Anteil oder Aktie sind entsprechend den diesbezüglichen Anlagebedingungen gegenüber den Anlegern offenzulegen.
 
-(4) Falls die Kapitalverwaltungsgesellschaft von der Möglichkeit des Swing Pricings Gebrauch macht, ist zusätzlich zum Nettoinventarwert der modifizierte Nettoinventarwert je Anteil oder je Aktie zu berechnen. Die Absätze 1 und 3 gelten für den modifizierten Nettoinventarwert entsprechend.
+(4) (weggefallen)
 
 > (+++ § 279: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -5649,6 +6967,8 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 2. mit Zustimmung der Anleger kann eine Prüfung durch die Verwahrstellen nach § 185 Absatz 1 unterbleiben, der gesamte Verschmelzungsvorgang ist jedoch vom Abschlussprüfer zu prüfen;
 
 3. Bekanntmachungen, Veröffentlichungen oder Unterrichtungen nach § 189 Absatz 4 sind nicht erforderlich.
+
+Eine Genehmigung der Verschmelzung von Spezialsondervermögen gemäß § 182 durch die Bundesanstalt ist nicht erforderlich, die Anleger müssen der Verschmelzung nach Vorlage des Verschmelzungsplans jedoch zustimmen.
 
 (2) Absatz 1 ist entsprechend anzuwenden auf die Verschmelzung
 
@@ -5672,7 +6992,7 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 (1) Die AIF-Kapitalverwaltungsgesellschaft muss die Mittel des allgemeinen offenen inländischen Spezial-AIF nach dem Grundsatz der Risikomischung zur gemeinschaftlichen Kapitalanlage anlegen.
 
-(2) Die AIF-Kapitalverwaltungsgesellschaft darf für den Spezial-AIF nur in Vermögensgegenstände investieren, deren Verkehrswert ermittelt werden kann. Die Zusammensetzung der Vermögensgegenstände des Spezial-AIF muss im Einklang mit den für den Spezial-AIF geltenden Regelungen zur Rücknahme von Anteilen oder Aktien stehen. § 285 Absatz 3 ist auf die Vergabe von Gelddarlehen für Rechnung eines allgemeinen offenen inländischen Spezial-AIF entsprechend anzuwenden.
+(2) Die AIF-Kapitalverwaltungsgesellschaft darf für den Spezial-AIF nur in Vermögensgegenstände investieren, deren Verkehrswert ermittelt werden kann. Die Zusammensetzung der Vermögensgegenstände des Spezial-AIF muss im Einklang mit den für den Spezial-AIF geltenden Regelungen zur Rücknahme von Anteilen oder Aktien stehen.
 
 (3) Erfüllt eine AIF-Kapitalverwaltungsgesellschaft, die einen oder mehrere allgemeine offene inländische Spezial-AIF verwaltet, die in § 287 genannten Voraussetzungen, sind die §§ 287 bis 292 anzuwenden.
 
@@ -5688,9 +7008,11 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 2. den Verkauf von Vermögensgegenständen für gemeinschaftliche Rechnung der Anleger, die im Zeitpunkt des Geschäftsabschlusses nicht zum AIF gehören (Leerverkauf).
 
+Die Kriterien zur Bestimmung, wann Leverage in beträchtlichem Umfang eingesetzt wird, richten sich nach Artikel 111 der Delegierten Verordnung (EU) Nr. 231/2013.
+
 (2) Die Anlagebedingungen von Hedgefonds müssen Angaben darüber enthalten, ob die Vermögensgegenstände bei einer Verwahrstelle oder bei einem Primebroker verwahrt werden.
 
-(3) Für die Rücknahme von Anteilen oder Aktien gilt § 227 entsprechend mit der Maßgabe, dass abweichend von § 227 Absatz 2 Anteil- oder Aktienrückgaben bei Hedgefonds bis zu 40 Kalendertage vor dem jeweiligen Rücknahmetermin, zu dem auch der Anteil- oder Aktienpreis ermittelt wird, durch eine unwiderrufliche Rückgabeerklärung gegenüber der AIF-Kapitalverwaltungsgesellschaft zu erklären sind.
+(3) (weggefallen)
 
 > (+++ § 283: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -5704,9 +7026,29 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 1. die Anleger zustimmen;
 
-2. für den entsprechenden Spezial-AIF nur die folgenden Vermögensgegenstände erworben werden: a)Wertpapiere,b)Geldmarktinstrumente,c)Derivate,d)Bankguthaben,e)Immobilien,f)Beteiligungen an Immobilien-Gesellschaften,g)Anteile oder Aktien an Investmentvermögen,h)Beteiligungen an ÖPP-Projektgesellschaften und Infrastruktur-Projektgesellschaften, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann,i)Edelmetalle, unverbriefte Darlehensforderungen und Unternehmensbeteiligungen, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann,j)Kryptowerte zu Anlagezwecken, wenn deren Verkehrswert ermittelt werden kann; Wertpapiere, Geldmarktinstrumente, Derivate, Bankguthaben, Immobilien, Beteiligungen an Immobilien-Gesellschaften, Anteile oder Aktien an Investmentvermögen, Beteiligungen an ÖPP-Projektgesellschaften und Infrastruktur-Projektgesellschaften, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann, Edelmetalle, unverbriefte Darlehensforderungen und Unternehmensbeteiligungen, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann, Kryptowerte zu Anlagezwecken, wenn deren Verkehrswert ermittelt werden kann;
+2. für den entsprechenden Spezial-AIF nur die folgenden Vermögensgegenstände erworben werden:
 
-3. § 197 Absatz 2, § 276 Absatz 1, § 240 Absatz 1 und 2 Satz 1 Nummer 1 und § 260 Absatz 3 mit der Maßgabe, dass die Belastung nach § 260 Absatz 3 Satz 1 insgesamt 60 Prozent des Verkehrswertes der im Sondervermögen befindlichen Immobilien nicht überschreiten darf, unberührt bleiben und
+a) Wertpapiere,
+
+b) Geldmarktinstrumente,
+
+c) Derivate,
+
+d) Bankguthaben,
+
+e) Immobilien,
+
+f) Beteiligungen an Immobilien-Gesellschaften,
+
+g) Anteile oder Aktien an Investmentvermögen,
+
+h) Beteiligungen an ÖPP-Projektgesellschaften und Infrastruktur-Projektgesellschaften, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann,
+
+i) Edelmetalle, unverbriefte Darlehensforderungen und Unternehmensbeteiligungen, wenn der Verkehrswert dieser Beteiligungen ermittelt werden kann,
+
+j) Kryptowerte zu Anlagezwecken, wenn deren Verkehrswert ermittelt werden kann;
+
+3. § 197 Absatz 2, § 276 Absatz 1 und § 260 Absatz 3 mit der Maßgabe, dass die Belastung nach § 260 Absatz 3 Satz 1 insgesamt 60 Prozent des Verkehrswertes der im Sondervermögen befindlichen Immobilien nicht überschreiten darf, unberührt bleiben und
 
 4. die Anlagegrenze nach § 221 Absatz 4 hinsichtlich der in § 198 Satz 1 Nummer 1 genannten Vermögensgegenstände, sofern es sich um Aktien handelt, unberührt bleibt.
 
@@ -5716,9 +7058,11 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 2. Kryptowerte
 
+nur jeweils bis zu 20 Prozent des Wertes des offenen inländischen Spezial-AIF mit festen Anlagebedingungen anlegen. § 282 Absatz 3 gilt entsprechend.
+
 (4) Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung eines offenen inländischen Spezial-AIF mit festen Anlagebedingungen kurzfristige Kredite nur bis zur Höhe von 30 Prozent des Wertes des AIF aufnehmen und darüber hinaus kein Leverage in beträchtlichem Umfang einsetzen. Die Kriterien zur Bestimmung, wann Leverage in beträchtlichem Umfang eingesetzt wird, richten sich nach Artikel 111 der Delegierten Verordnung (EU) Nr. 231/2013. § 254 bleibt unberührt; soweit Kredite zulasten der im Sondervermögen befindlichen Immobilien aufgenommen werden, ist dieser jedoch mit der Maßgabe anzuwenden, dass für gemeinschaftliche Rechnung der Anleger Kredite bis zur Höhe von 60 Prozent des Verkehrswertes der im Sondervermögen befindlichen Immobilien aufgenommen werden dürfen.
 
-(5) § 285 Absatz 3 ist auf die Vergabe von Gelddarlehen für Rechnung eines offenen inländischen Spezial-AIF mit festen Anlagebedingungen entsprechend anzuwenden; Absatz 2 Nummer 3 in Verbindung mit § 240 bleibt unberührt.
+(5) (weggefallen)
 
 > (+++ § 284: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -5728,21 +7072,9 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 (1) Die AIF-Kapitalverwaltungsgesellschaft darf für das Investmentvermögen nur in Vermögensgegenstände investieren, deren Verkehrswert ermittelt werden kann.
 
-(2) Die AIF-Kapitalverwaltungsgesellschaft darf für Rechnung eines geschlossenen Spezial-AIF Gelddarlehen nur unter den folgenden Bedingungen gewähren:
+(2) (weggefallen)
 
-1. für den geschlossenen Spezial-AIF werden Kredite nur bis zur Höhe von 30 Prozent des aggregierten eingebrachten Kapitals und noch nicht eingeforderten zugesagten Kapitals aufgenommen, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen;
-
-2. das Gelddarlehen wird nicht an Verbraucher im Sinne des § 13 des Bürgerlichen Gesetzbuchs vergeben;
-
-3. an einen Darlehensnehmer werden Gelddarlehen nur bis zur Höhe von insgesamt 20 Prozent des aggregierten eingebrachten Kapitals und noch nicht eingeforderten zugesagten Kapitals des geschlossenen Spezial-AIF vergeben, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen.
-
-(3) Abweichend von Absatz 2 darf die AIF-Kapitalverwaltungsgesellschaft für Rechnung eines geschlossenen Spezial-AIF Gelddarlehen an Unternehmen gewähren, an denen der geschlossene Spezial-AIF bereits beteiligt ist, wenn höchstens 50 Prozent des aggregierten eingebrachten Kapitals und noch nicht eingeforderten zugesagten Kapitals des geschlossenen Spezial-AIF für diese Darlehen verwendet werden, berechnet auf der Grundlage der Beträge, die nach Abzug sämtlicher direkt oder indirekt von den Anlegern getragener Gebühren, Kosten und Aufwendungen für Anlagen zur Verfügung stehen, und zudem eine der folgenden Bedingungen erfüllt ist:
-
-1. bei dem jeweiligen Unternehmen handelt es sich um ein Tochterunternehmen des geschlossenen Spezial-AIF,
-
-2. das Darlehen muss nur aus dem frei verfügbaren Jahres- oder Liquidationsüberschuss oder aus dem die sonstigen Verbindlichkeiten des Unternehmens übersteigenden frei verfügbaren Vermögen und in einem Insolvenzverfahren über das Vermögen des Unternehmens nur nach der Befriedigung sämtlicher Unternehmensgläubiger erfüllt werden, oder
-
-3. die dem jeweiligen Unternehmen gewährten Darlehen überschreiten nicht das Zweifache der Anschaffungskosten der an dem Unternehmen gehaltenen Beteiligungen.
+(3) (weggefallen)
 
 > (+++ § 285: Zur Anwendung vgl. § 54 Abs. 5 u. § 66 Abs. 5 +++)
 
@@ -5778,6 +7110,8 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 2. dessen Wertpapiere im Sinne von Artikel 4 Absatz 1 Nummer 21 der Richtlinie 2014/65/EU zum Handel auf einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zugelassen sind.
 
+Für die Zwecke dieser Paragraphen gelten die Absätze 1 und 2 entsprechend.
+
 (5) Die §§ 287 bis 292 gelten vorbehaltlich der Bedingungen und Beschränkungen, die in Artikel 6 der Richtlinie 2002/14/EG festgelegt sind.
 
 > (+++ § 287: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 282 Abs. 3 +++)
@@ -5792,6 +7126,8 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 2. von natürlichen oder juristischen Personen, die in ihrem eigenen Namen, aber im Auftrag des AIF oder eines von dem AIF kontrollierten Unternehmens handeln.
 
+Der Anteil der Stimmrechte wird ausgehend von der Gesamtzahl der mit Stimmrechten versehenen Anteile berechnet, auch wenn die Ausübung dieser Stimmrechte ausgesetzt ist.
+
 (3) Kontrolle in Bezug auf Emittenten wird für die Zwecke der §§ 290 und 292 gemäß Artikel 5 Absatz 3 der Richtlinie 2004/25/EG des Europäischen Parlaments und des Rates vom 21. April 2004 betreffend Übernahmeangebote (ABl. L 142 vom 30.4.2004, S. 12) definiert.
 
 > (+++ § 288: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5 u. § 282 Abs. 3 u. § 287 Abs. 1 u. 2 +++)
@@ -5804,7 +7140,13 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 1. das nicht börsennotierte Unternehmen,
 
-2. die Anteilseigner, soweit deren Identität und Adresse der AIF-Kapitalverwaltungsgesellschaft a)vorliegen,b)von dem nicht börsennotierten Unternehmen zur Verfügung gestellt werden können oderc)über ein Register, zu dem die AIF-Kapitalverwaltungsgesellschaft Zugang hat oder erhalten kann, zur Verfügung gestellt werden können und vorliegen, von dem nicht börsennotierten Unternehmen zur Verfügung gestellt werden können oder über ein Register, zu dem die AIF-Kapitalverwaltungsgesellschaft Zugang hat oder erhalten kann, zur Verfügung gestellt werden können und
+2. die Anteilseigner, soweit deren Identität und Adresse der AIF-Kapitalverwaltungsgesellschaft
+
+a) vorliegen,
+
+b) von dem nicht börsennotierten Unternehmen zur Verfügung gestellt werden können oder
+
+c) über ein Register, zu dem die AIF-Kapitalverwaltungsgesellschaft Zugang hat oder erhalten kann, zur Verfügung gestellt werden können und
 
 3. die Bundesanstalt.
 
@@ -5820,13 +7162,21 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 (5) Die Mitteilungen gemäß den Absätzen 1, 2 und 3 werden so rasch wie möglich, aber nicht später als zehn Arbeitstage nach dem Tag, an dem der AIF die entsprechende Schwelle erreicht, über- oder unterschritten hat oder die Kontrolle über das nicht börsennotierte Unternehmen erlangt hat, gemacht.
 
+> (+++ § 289: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5, § 282 Abs. 3 u. § 287 Abs. 1 u. 2 +++) (+++ § 289 Abs. 1: Zur Anwendung vgl. § 287 Abs. 3 +++)
+
 ### § 290 — Offenlegungspflicht bei Erlangen der Kontrolle
 
 (1) Erlangt ein AIF allein oder gemeinsam mit anderen AIF die Kontrolle über ein nicht börsennotiertes Unternehmen oder einen Emittenten gemäß § 287 Absatz 1 in Verbindung mit § 288 Absatz 1, legt die AIF-Kapitalverwaltungsgesellschaft den folgenden Stellen die in Absatz 2 genannten Informationen vor:
 
 1. dem betreffenden Unternehmen,
 
-2. den Anteilseignern, soweit deren Identität und Adresse der AIF-Kapitalverwaltungsgesellschaft a)vorliegen,b)von dem nicht börsennotierten Unternehmen zur Verfügung gestellt werden können oderc)über ein Register, zu dem die AIF-Kapitalverwaltungsgesellschaft Zugang hat oder erhalten kann, zur Verfügung gestellt werden können und vorliegen, von dem nicht börsennotierten Unternehmen zur Verfügung gestellt werden können oder über ein Register, zu dem die AIF-Kapitalverwaltungsgesellschaft Zugang hat oder erhalten kann, zur Verfügung gestellt werden können und
+2. den Anteilseignern, soweit deren Identität und Adresse der AIF-Kapitalverwaltungsgesellschaft
+
+a) vorliegen,
+
+b) von dem nicht börsennotierten Unternehmen zur Verfügung gestellt werden können oder
+
+c) über ein Register, zu dem die AIF-Kapitalverwaltungsgesellschaft Zugang hat oder erhalten kann, zur Verfügung gestellt werden können und
 
 3. der Bundesanstalt.
 
@@ -5846,7 +7196,11 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 2. die voraussichtlichen Auswirkungen auf die Beschäftigung, einschließlich wesentlicher Änderungen der Arbeitsbedingungen.
 
+Ferner ersucht die AIF-Kapitalverwaltungsgesellschaft den Vorstand des nicht börsennotierten Unternehmens, die in diesem Absatz genannten Informationen entweder den Arbeitnehmervertretern oder, falls es keine solchen Vertreter gibt, den Arbeitnehmern des nicht börsennotierten Unternehmens selbst zur Verfügung zu stellen und bemüht sich nach besten Kräften, dies sicherzustellen.
+
 (5) Sobald ein AIF die Kontrolle über ein nicht börsennotiertes Unternehmen gemäß § 287 Absatz 1 in Verbindung mit § 288 Absatz 1 erlangt, legt die AIF-Kapitalverwaltungsgesellschaft, die den betreffenden AIF verwaltet, der Bundesanstalt und den Anlegern des AIF Angaben zur Finanzierung des Erwerbs vor.
+
+> (+++ § 290: Zur Anwendung vgl. § 54 Abs. 5, § 66 Abs. 5, § 282 Abs. 3 u. § 287 Abs. 1 u. 2 +++) (+++ § 290 Abs. 1 bis 3: Zur Anwendung vgl. § 287 Abs. 4 +++)
 
 ### § 291 — Besondere Vorschriften hinsichtlich des Jahresabschlusses und des Lageberichts
 
@@ -5906,7 +7260,7 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 (1) Entwicklungsförderungsfonds dürfen als offene inländische Spezial-AIF gemäß Abschnitt 2 Unterabschnitt 1, 2 und 4 oder als geschlossene inländische Spezial-AIF gemäß Abschnitt 3 aufgelegt werden.
 
-(2) Die AIF-Kapitalverwaltungsgesellschaft darf im Rahmen der kollektiven Vermögensverwaltung für Entwicklungsförderungsfonds Gelddarlehen gewähren sowie Bürgschaften, Garantien und sonstige Gewährleistungen für andere übernehmen, wenn sie über eine diesen Geschäften und deren Umfang angemessene Aufbau- und Ablauforganisation verfügt, die insbesondere klar definierte und angemessene Verfahren zur Vergabe von Gelddarlehen und zur Übernahme von Bürgschaften, Garantien und sonstigen Gewährleistungen für andere vorsieht. § 282 Absatz 2 Satz 3 und § 285 Absatz 2 und 3 sind nicht anzuwenden.
+(2) Die AIF-Kapitalverwaltungsgesellschaft darf im Rahmen der kollektiven Vermögensverwaltung für Entwicklungsförderungsfonds Bürgschaften, Garantien und sonstige Gewährleistungen für andere übernehmen, wenn sie über eine Aufbau- und Ablauforganisation verfügt, die diesen Geschäften und deren Umfang angemessen ist und insbesondere klar definierte und angemessene Verfahren zur Übernahme von Bürgschaften, Garantien und sonstigen Gewährleistungen für andere vorsieht.
 
 (3) Die AIF-Kapitalverwaltungsgesellschaft hat für jeden Vermögensgegenstand des Entwicklungsförderungsfonds im Voraus Verfahren festzulegen, um zu messen, inwieweit konkretes positives Auswirkungspotenzial des Vermögensgegenstands zur Erreichung von Zielen für nachhaltige Entwicklung gemäß der Resolution der Generalversammlung der Vereinten Nationen vom 25. September 2015 in Ländern besteht, die zum Zeitpunkt der Gründung des AIF in der Liste der Entwicklungsländer und -gebiete enthalten sind, die vom Ausschuss für Entwicklungshilfe der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung geführt wird, oder während der Laufzeit des Fonds dieser Länderliste hinzugefügt werden. Die AIF-Kapitalverwaltungsgesellschaft hat dafür Sorge zu tragen, dass diese Verfahren klar und transparent sind und gemäß Prinzip 4 der Maßgeblichen Prinzipien für Wirkungsmanagement im Voraus eine Bewertung und, falls möglich, eine Quantifizierung des konkreten, positiven Auswirkungspotenzials erlauben. § 292b bleibt unberührt.
 
@@ -5920,7 +7274,11 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 3. Anteilen an Spezial-AIF nach Maßgabe des § 196 Absatz 1 Satz 2, die nach den Anlagebedingungen ausschließlich in Vermögensgegenstände nach den Nummern 1, 2 und 4 Buchstabe a anlegen dürfen, und
 
-4. Wertpapieren, die a)zur Sicherung der in Artikel 18.1 des Protokolls über die Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank vom 7. Februar 1992 (BGBl. 1992 II S. 1297), das durch das Protokoll Nr. 1 zur Änderung der Protokolle zum Vertrag über die Europäische Union, zum Vertrag zur Gründung der Europäischen Gemeinschaft und/oder zum Vertrag zur Gründung der Europäischen Atomgemeinschaft vom 13. Dezember 2007 (ABl. C 306 vom 17.12.2007, S. 165, 172) geändert worden ist, genannten Kreditgeschäfte von der Europäischen Zentralbank oder der Deutschen Bundesbank zugelassen sind oder deren Zulassung nach den Emissionsbedingungen beantragt wird, sofern die Zulassung innerhalb eines Jahres nach ihrer Ausgabe erfolgt,b)entweder an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen oder die festverzinsliche Wertpapiere sind, soweit ihr Wert einen Betrag von 5 Prozent des Wertes des Entwicklungsförderungsfonds nicht übersteigt. zur Sicherung der in Artikel 18.1 des Protokolls über die Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank vom 7. Februar 1992 (BGBl. 1992 II S. 1297), das durch das Protokoll Nr. 1 zur Änderung der Protokolle zum Vertrag über die Europäische Union, zum Vertrag zur Gründung der Europäischen Gemeinschaft und/oder zum Vertrag zur Gründung der Europäischen Atomgemeinschaft vom 13. Dezember 2007 (ABl. C 306 vom 17.12.2007, S. 165, 172) geändert worden ist, genannten Kreditgeschäfte von der Europäischen Zentralbank oder der Deutschen Bundesbank zugelassen sind oder deren Zulassung nach den Emissionsbedingungen beantragt wird, sofern die Zulassung innerhalb eines Jahres nach ihrer Ausgabe erfolgt, entweder an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen oder die festverzinsliche Wertpapiere sind, soweit ihr Wert einen Betrag von 5 Prozent des Wertes des Entwicklungsförderungsfonds nicht übersteigt.
+4. Wertpapieren, die
+
+a) zur Sicherung der in Artikel 18.1 des Protokolls über die Satzung des Europäischen Systems der Zentralbanken und der Europäischen Zentralbank vom 7. Februar 1992 (BGBl. 1992 II S. 1297), das durch das Protokoll Nr. 1 zur Änderung der Protokolle zum Vertrag über die Europäische Union, zum Vertrag zur Gründung der Europäischen Gemeinschaft und/oder zum Vertrag zur Gründung der Europäischen Atomgemeinschaft vom 13. Dezember 2007 (ABl. C 306 vom 17.12.2007, S. 165, 172) geändert worden ist, genannten Kreditgeschäfte von der Europäischen Zentralbank oder der Deutschen Bundesbank zugelassen sind oder deren Zulassung nach den Emissionsbedingungen beantragt wird, sofern die Zulassung innerhalb eines Jahres nach ihrer Ausgabe erfolgt,
+
+b) entweder an einem organisierten Markt im Sinne von § 2 Absatz 11 des Wertpapierhandelsgesetzes zum Handel zugelassen oder die festverzinsliche Wertpapiere sind, soweit ihr Wert einen Betrag von 5 Prozent des Wertes des Entwicklungsförderungsfonds nicht übersteigt.
 
 (2) Die AIF-Kapitalanlagegesellschaft hat sicherzustellen, dass durch die Anlagen gemäß Absatz 1 Nummer 2 bis 4 keines der in § 1 Absatz 19 Nummer 10a genannten Ziele erheblich beeinträchtigt wird. Die Anlagegrenze von 30 Prozent gemäß Absatz 1 gilt erst, wenn seit dem Zeitpunkt der Bildung des Entwicklungsförderungsfonds eine Frist von vier Jahren verstrichen ist.
 
@@ -5948,11 +7306,19 @@ Für die Bewertung, das Bewertungsverfahren und den Bewerter gelten die §§ 168
 
 4. die Besteuerungsgrundlagen nach § 5 des Investmentsteuergesetzes genannt oder bekannt gemacht werden,
 
-5. Angaben zu einem Investmentvermögen auf Grund gesetzlich vorgeschriebener Veröffentlichungen oder Informationen erfolgen, insbesondere wenn a)in einen Prospekt für Wertpapiere Mindestangaben nach der Verordnung (EU) 2017/1129 und den Vorgaben in den Kapiteln II bis IV der Delegierten Verordnung (EU) 2019/980 der Kommission vom 14. März 2019 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates hinsichtlich der Aufmachung, des Inhalts, der Prüfung und der Billigung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Verordnung (EG) Nr. 809/2004 der Kommission (ABl. L 166 vom 21.6.2019, S. 26) oder Zusatzangaben gemäß § 268 oder § 307 aufgenommen werden,b)in einen Prospekt für Vermögensanlagen Mindestangaben nach § 8g des Verkaufsprospektgesetzes oder Angaben nach § 7 des Vermögensanlagengesetzes aufgenommen werden oderc)bei einer fondsgebundenen Lebensversicherung Informationen nach § 7 Absatz 1 Satz 1 des Versicherungsvertragsgesetzes in Verbindung mit § 2 Absatz 1 Nummer 7 der VVG-Versicherungsvertragsgesetz-Informationspflichtenverordnung zur Verfügung gestellt werden, in einen Prospekt für Wertpapiere Mindestangaben nach der Verordnung (EU) 2017/1129 und den Vorgaben in den Kapiteln II bis IV der Delegierten Verordnung (EU) 2019/980 der Kommission vom 14. März 2019 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates hinsichtlich der Aufmachung, des Inhalts, der Prüfung und der Billigung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Verordnung (EG) Nr. 809/2004 der Kommission (ABl. L 166 vom 21.6.2019, S. 26) oder Zusatzangaben gemäß § 268 oder § 307 aufgenommen werden, in einen Prospekt für Vermögensanlagen Mindestangaben nach § 8g des Verkaufsprospektgesetzes oder Angaben nach § 7 des Vermögensanlagengesetzes aufgenommen werden oder bei einer fondsgebundenen Lebensversicherung Informationen nach § 7 Absatz 1 Satz 1 des Versicherungsvertragsgesetzes in Verbindung mit § 2 Absatz 1 Nummer 7 der VVG-Versicherungsvertragsgesetz-Informationspflichtenverordnung zur Verfügung gestellt werden,
+5. Angaben zu einem Investmentvermögen auf Grund gesetzlich vorgeschriebener Veröffentlichungen oder Informationen erfolgen, insbesondere wenn
+
+a) in einen Prospekt für Wertpapiere Mindestangaben nach der Verordnung (EU) 2017/1129 und den Vorgaben in den Kapiteln II bis IV der Delegierten Verordnung (EU) 2019/980 der Kommission vom 14. März 2019 zur Ergänzung der Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates hinsichtlich der Aufmachung, des Inhalts, der Prüfung und der Billigung des Prospekts, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist, und zur Aufhebung der Verordnung (EG) Nr. 809/2004 der Kommission (ABl. L 166 vom 21.6.2019, S. 26) oder Zusatzangaben gemäß § 268 oder § 307 aufgenommen werden,
+
+b) in einen Prospekt für Vermögensanlagen Mindestangaben nach § 8g des Verkaufsprospektgesetzes oder Angaben nach § 7 des Vermögensanlagengesetzes aufgenommen werden oder
+
+c) bei einer fondsgebundenen Lebensversicherung Informationen nach § 7 Absatz 1 Satz 1 des Versicherungsvertragsgesetzes in Verbindung mit § 2 Absatz 1 Nummer 7 der VVG-Versicherungsvertragsgesetz-Informationspflichtenverordnung zur Verfügung gestellt werden,
 
 6. Verwaltungsgesellschaften nur ihre gesetzlichen Veröffentlichungspflichten im Bundesanzeiger oder ausschließlich ihre regelmäßigen Informationspflichten gegenüber dem bereits in das betreffende Investmentvermögen investierten Anleger nach diesem Gesetz oder nach dem Recht des Herkunftsstaates erfüllen,
 
 7. ein EU-Master-OGAW ausschließlich Anteile an einen oder mehrere inländische OGAW-Feederfonds ausgibt
+
+und darüber hinaus kein Vertrieb im Sinne des Satzes 1 stattfindet. Ein Vertrieb an semiprofessionelle und professionelle Anleger ist nur dann gegeben, wenn dieser auf Initiative der Verwaltungsgesellschaft oder in deren Auftrag erfolgt und sich an semiprofessionelle oder professionelle Anleger mit Wohnsitz oder Sitz im Inland oder einem anderen Mitgliedstaat der Europäischen Union oder Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum richtet. Die Bundesanstalt kann Richtlinien aufstellen, nach denen sie für den Regelfall beurteilt, wann ein Vertrieb im Sinne der Sätze 1 und 3 vorliegt.
 
 (2) Enthalten die Vorschriften dieses Kapitels Regelungen für Investmentvermögen, gelten diese entsprechend auch für Teilinvestmentvermögen, es sei denn, aus den Vorschriften dieses Kapitels geht etwas anderes hervor.
 
@@ -5974,11 +7340,23 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 2. ab dem Zeitpunkt, auf den in Nummer 1 verwiesen wird, nach den Voraussetzungen der §§ 321 bis 328 oder § 330a.
 
+Abweichend von Satz 1 darf eine AIF-Verwaltungsgesellschaft, die bis zu dem in Nummer 1 genannten Zeitpunkt inländische Spezial-Feeder-AIF, EU-Feeder-AIF, EU-AIF oder ausländische AIF gemäß § 329 oder § 330 vertreiben darf, diese AIF auch nach diesem Zeitpunkt an professionelle Anleger im Inland weiterhin vertreiben. Die Befugnis der Bundesanstalt, nach § 11 oder nach § 314 erforderliche Maßnahmen zu ergreifen, bleibt unberührt.
+
 (3) Der Vertrieb von Anteilen oder Aktien an inländischen Spezial-AIF, EU-AIF und ausländischen AIF an semiprofessionelle Anleger im Inland ist nur zulässig
 
-1. bis zu dem in dem auf Grundlage des Artikels 66 Absatz 3 in Verbindung mit Artikel 67 Absatz 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakt der Europäischen Kommission genannten Zeitpunkt a)nach den für den Vertrieb an semiprofessionelle Anleger genannten Voraussetzungen des §§ 321, 323, 329, 330 oder 330a oderb)nach den Voraussetzungen der §§ 317 bis 320; nach den für den Vertrieb an semiprofessionelle Anleger genannten Voraussetzungen des §§ 321, 323, 329, 330 oder 330a oder nach den Voraussetzungen der §§ 317 bis 320;
+1. bis zu dem in dem auf Grundlage des Artikels 66 Absatz 3 in Verbindung mit Artikel 67 Absatz 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakt der Europäischen Kommission genannten Zeitpunkt
 
-2. ab dem Zeitpunkt, auf den in Nummer 1 verwiesen wird, a)nach den für den Vertrieb an semiprofessionelle Anleger genannten Voraussetzungen der §§ 321 bis 328 oder § 330a oderb)nach den Voraussetzungen der §§ 317 bis 320. nach den für den Vertrieb an semiprofessionelle Anleger genannten Voraussetzungen der §§ 321 bis 328 oder § 330a oder nach den Voraussetzungen der §§ 317 bis 320.
+a) nach den für den Vertrieb an semiprofessionelle Anleger genannten Voraussetzungen des §§ 321, 323, 329, 330 oder 330a oder
+
+b) nach den Voraussetzungen der §§ 317 bis 320;
+
+2. ab dem Zeitpunkt, auf den in Nummer 1 verwiesen wird,
+
+a) nach den für den Vertrieb an semiprofessionelle Anleger genannten Voraussetzungen der §§ 321 bis 328 oder § 330a oder
+
+b) nach den Voraussetzungen der §§ 317 bis 320.
+
+Absatz 2 Satz 2 und 5 gilt entsprechend.
 
 (4) Werden im Geltungsbereich dieses Gesetzes Anteile oder Aktien an inländischen Publikums-AIF, an zum Vertrieb an Privatanleger berechtigten EU-AIF oder an zum Vertrieb an Privatanleger berechtigten ausländischen AIF an Privatanleger vertrieben oder von diesen erworben, so gelten die Vorschriften des Unterabschnitts 2 dieses Abschnitts, soweit sie sich auf den Vertrieb oder den Erwerb von inländischen Publikums-AIF, EU-AIF oder ausländischen AIF beziehen.
 
@@ -5992,11 +7370,15 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 4. zum Vertrieb an professionelle Anleger berechtigten ausländischen AIF
 
+an semiprofessionelle oder professionelle Anleger vertrieben oder durch diese erworben, gelten die Vorschriften des Unterabschnitts 3 dieses Abschnitts.
+
 (6) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an von ihr verwalteten inländischen AIF, an EU-AIF oder, ab dem Zeitpunkt, auf den in Absatz 2 Nummer 1 verwiesen wird, an ausländischen AIF an professionelle Anleger in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu vertreiben, gelten den §§ 331, 331a und ab dem Zeitpunkt, auf den in Absatz 2 Nummer 1 verwiesen wird, § 332. Die AIF-Kapitalverwaltungsgesellschaft stellt den am Erwerb eines Anteils oder einer Aktie Interessierten in den anderen Mitgliedstaaten der Europäischen Union und Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum für jeden von ihr verwalteten inländischen AIF oder EU-AIF und für jeden von ihr vertriebenen AIF vor Vertragsschluss
 
 1. die in § 307 Absatz 1 genannten Informationen einschließlich aller wesentlichen Änderungen dieser Informationen unter Berücksichtigung von § 307 Absatz 4 in der in den Anlagebedingungen, der Satzung oder dem Gesellschaftsvertrag des AIF festgelegten Art und Weise zur Verfügung und
 
 2. unterrichtet die am Erwerb eines Anteils oder einer Aktie Interessierten nach § 307 Absatz 2 Satz 1.
+
+Zudem informiert die AIF-Kapitalverwaltungsgesellschaft die Anleger nach § 308 Absatz 1 bis 4, auch in Verbindung mit § 300 Absatz 1 bis 3, und über Änderungen der Informationen nach § 307 Absatz 2 Satz 1.
 
 (7) Beabsichtigt eine ausländische AIF-Verwaltungsgesellschaft ab dem Zeitpunkt, auf den in Absatz 2 Nummer 1 verwiesen wird, Anteile oder Aktien an von ihr verwalteten inländischen AIF, an EU-AIF oder an ausländischen AIF an professionelle Anleger in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu vertreiben, gelten die §§ 333 und 334. Absatz 6 Satz 2 gilt entsprechend.
 
@@ -6006,15 +7388,19 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 2. aus den Vorschriften dieses Kapitels nichts anderes hervorgeht.
 
+> (+++ § 295 Abs. 1 bis 5: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 u. 3, § 54 Abs. 4 Satz 1 u. 3 +++) (+++ § 295 Abs. 5: Zur Anwendung vgl. § 66 Abs. 4 Satz 1 u. 2 +++) (+++ § 295 Abs. 5 u. 7: Zur Anwendung vgl. § 54 Abs. 4 Satz 1 u. 2 F. 2013-07-04 +++) (+++ § 295 Abs. 8: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 u. 3, § 54 Abs. 4 Satz 1 u. 3 +++)
+
 ### § 295a — Widerruf des grenzüberschreitenden Vertriebs im Inland
 
-(1) Eine OGAW-Verwaltungsgesellschaft kann den Vertrieb von Anteilen oder Aktien, gegebenenfalls bezogen auf eine oder mehrere Anteilklassen, eines von ihr verwalteten und im Geltungsbereich dieses Gesetzes gemäß § 310 vertriebenen EU-OGAW widerrufen. Eine AIF-Verwaltungsgesellschaft kann den Vertrieb von Anteilen oder Aktien, gegebenenfalls bezogen auf eine oder mehrere, eines von ihr verwalteten und im Geltungsbereich dieses Gesetzes gemäß den §§ 320, 323, auch in Verbindung mit Artikel 31 der Verordnung (EU) 2015/760, gemäß den §§ 329 oder 330 vertriebenen AIF widerrufen. Zum Widerruf nach Satz 1 und 2 müssen folgende Voraussetzungen erfüllt sein:
+(1) Eine OGAW-Verwaltungsgesellschaft kann den Vertrieb von Anteilen oder Aktien, gegebenenfalls bezogen auf eine oder mehrere Anteilklassen, eines von ihr verwalteten und im Geltungsbereich dieses Gesetzes gemäß § 310 vertriebenen EU-OGAW widerrufen. Eine AIF-Verwaltungsgesellschaft kann den Vertrieb von Anteilen oder Aktien eines von ihr verwalteten und im Geltungsbereich dieses Gesetzes gemäß den §§ 320, 323, auch in Verbindung mit Artikel 31 der Verordnung (EU) 2015/760, gemäß den §§ 329 oder 330 vertriebenen AIF widerrufen. Zum Widerruf nach Satz 1 und 2 müssen folgende Voraussetzungen erfüllt sein:
 
 1. es ist ein Pauschalangebot zum Rückkauf oder zur Rücknahme – ohne Kosten oder Abzüge – sämtlicher Anteile oder Aktien, gegebenenfalls bezogen auf eine oder mehrere Anteilklassen, für die der Vertrieb im Inland widerrufen werden soll, abgegeben worden, das für die Dauer von mindestens 30 Arbeitstagen öffentlich zugänglich und individuell – direkt oder über Finanzintermediäre – an alle Anleger gerichtet ist, deren Identität bekannt ist; diese Verpflichtung besteht nicht, wenn es sich um geschlossene AIF oder um AIF handelt, die durch die Verordnung (EU) 2015/760 reguliert sind;
 
 2. die Absicht, den Vertrieb zu widerrufen, ist mittels eines allgemein verfügbaren Mediums, einschließlich elektronischer Mittel, das für den Vertrieb von OGAW oder AIF üblich und für einen typischen OGAW-Anleger oder AIF-Anleger geeignet ist, bekannt gemacht worden;
 
 3. vertragliche Vereinbarungen mit Finanzintermediären oder Vertretern sind mit Wirkung vom Datum des Widerrufs geändert oder beendet worden, um jedes neue oder weitere unmittelbare oder mittelbare Anbieten oder Platzieren der betreffenden Anteile oder Aktien zu verhindern.
+
+Im Fall von EU-OGAW oder an Privatanleger vertriebener EU-AIF oder ausländischer AIF werden die unter Satz 3 Nummer 1 und 2 genannten Informationen in deutscher Sprache bereitgestellt und enthalten eine eindeutige Beschreibung dazu, welche Folgen es für die Anleger hat, wenn sie das Angebot zur Rücknahme oder zum Rückkauf ihrer Anteile oder Aktien nicht annehmen.
 
 (2) Ab dem Datum des Widerrufs darf die OGAW-Verwaltungsgesellschaft oder die AIF-Verwaltungsgesellschaft die betroffenen Anteile oder Aktien nicht mehr vertreiben.
 
@@ -6026,13 +7412,13 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 (6) In den Fällen des § 323, auch in Verbindung mit Artikel 31 der Verordnung (EU) 2015/760, prüft die Bundesanstalt, ob die zuständige Stelle des Herkunftsmitgliedstaates einer EU-AIF-Verwaltungsgesellschaft der Bundesanstalt eine Anzeige der EU-AIF-Verwaltungsgesellschaft über den beabsichtigten Widerruf des Vertriebs übermittelt hat, die Angaben zu den in Absatz 1 Satz 3 genannten Voraussetzungen enthält. Ab dem Datum des Widerrufs gilt § 323 Absatz 3, auch in Verbindung mit Artikel 31 der Verordnung (EU) 2015/760, entsprechend weiter.
 
-### § 295b — Informationspflichten nach Widerruf des grenzüberschreitenden Vertriebs im Inland
+### § 295b — Pflichten nach Widerruf des grenzüberschreitenden Vertriebs im Inland
 
 (1) Wird der Vertrieb von Anteilen oder Aktien eines EU-OGAW im Inland widerrufen, gegebenenfalls bezogen auf eine oder mehrere Anteilklassen, hat die OGAW-Verwaltungsgesellschaft den verbliebenen Anlegern ab dem Datum des Widerrufs die in § 298 Absatz 1 Satz 1 Nummer 1 bis 4 genannten Unterlagen, die in § 298 Absatz 1 Satz 1 Nummer 5 genannten Angaben sowie die in § 298 Absatz 1 Satz 2 genannten Informationen in jeweils aktueller Fassung zur Verfügung zu stellen. Weiterhin sind auch die in § 298 Absatz 1 Satz 1 Nummer 6 genannten Unterlagen und Angaben zur Verfügung zu stellen. Die in § 298 Absatz 1 Satz 1 genannten Informationen und Unterlagen müssen nicht veröffentlicht werden. Die in § 298 Absatz 2 genannten Informationen und Unterlagen müssen nicht mittels eines dauerhaften Datenträgers übermittelt werden, sondern können den Anlegern mit Ausnahme der in § 298 Absatz 1 Satz 1 Nummer 5 genannten Ausgabepreise gemäß Absatz 4 zur Verfügung gestellt werden.
 
-(2) Wird der Vertrieb von Anteilen oder Aktien eines EU-AIF oder ausländischen AIF, die im Inland zum Vertrieb gemäß § 320 Absatz 2 zugelassen sind, widerrufen, gegebenenfalls bezogen auf eine oder mehrere Anteilklassen, hat die EU-AIF-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft den verbliebenen Anlegern ab dem Datum des Widerrufs die in § 299 Absatz 1 Satz 1 Nummer 1 bis 4 genannten Unterlagen und die in § 299 Absatz 1 Satz 1 Nummer 5, Absatz 4 Satz 2 und 3, § 300 Absatz 1 und 2 sowie § 301 genannten Informationen in jeweils aktueller Fassung zur Verfügung zu stellen. Die in Satz 1 genannten Informationen und Unterlagen müssen nicht veröffentlicht und die in § 299 Absatz 5 in Verbindung mit § 298 Absatz 2 genannten Informationen und Unterlagen nicht mittels eines dauerhaften Datenträgers übermittelt werden, sondern können den Anlegern mit Ausnahme der in § 299 Absatz 1 Nummer 5 genannten Ausgabepreise gemäß Absatz 4 zur Verfügung gestellt werden. § 320 Absatz 4 gilt ab dem Datum des Widerrufs entsprechend weiter, solange im Inland noch Anleger investiert sind.
+(2) Wird der Vertrieb von Anteilen oder Aktien eines EU-AIF oder ausländischen AIF, die im Inland zum Vertrieb gemäß § 320 Absatz 2 zugelassen sind, widerrufen, hat die EU-AIF-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft den verbliebenen Anlegern ab dem Datum des Widerrufs die in § 299 Absatz 1 Satz 1 Nummer 1 bis 4 genannten Unterlagen und die in § 299 Absatz 1 Satz 1 Nummer 5, Absatz 4 Satz 2 und 3, § 300 Absatz 1 und 2 sowie § 301 genannten Informationen in jeweils aktueller Fassung zur Verfügung zu stellen. Die in Satz 1 genannten Informationen und Unterlagen müssen nicht veröffentlicht und die in § 299 Absatz 5 in Verbindung mit § 298 Absatz 2 genannten Informationen und Unterlagen nicht mittels eines dauerhaften Datenträgers übermittelt werden, sondern können den Anlegern mit Ausnahme der in § 299 Absatz 1 Nummer 5 genannten Ausgabepreise gemäß Absatz 4 zur Verfügung gestellt werden. § 320 Absatz 4 gilt ab dem Datum des Widerrufs entsprechend weiter, solange im Inland noch Anleger investiert sind.
 
-(3) Wird der Vertrieb von Anteilen oder Aktien eines AIF, der im Inland zum Vertrieb gemäß § 323 Absatz 2 Satz 1 oder 2, auch in Verbindung mit Artikel 31 der Verordnung (EU) 2015/760, § 329 Absatz 1 oder § 330 Absatz 1 zugelassen ist, widerrufen, gegebenenfalls bezogen auf eine oder mehrere Anteilklassen, hat die AIF-Verwaltungsgesellschaft den verbliebenen Anlegern ab dem Datum des Widerrufs die in § 307 Absatz 1 Satz 1 und in § 308 Absatz 1 und 3 Satz 1 genannten Unterlagen und die in § 307 Absatz 1 Satz 2 genannten Informationen gemäß Absatz 4 in jeweils aktueller Fassung zur Verfügung zu stellen. § 329 Absatz 2 Nummer 2 und § 330 Absatz 2 Satz 3 Nummer 2 gelten ab dem Datum des Widerrufs entsprechend weiter, solange im Inland noch Anleger investiert sind.
+(3) Wird der Vertrieb von Anteilen oder Aktien eines AIF, der im Inland zum Vertrieb gemäß § 323 Absatz 2 Satz 1 oder 2, auch in Verbindung mit Artikel 31 der Verordnung (EU) 2015/760, § 329 Absatz 1 oder § 330 Absatz 1 zugelassen ist, widerrufen, hat die AIF-Verwaltungsgesellschaft den verbliebenen Anlegern ab dem Datum des Widerrufs die in § 307 Absatz 1 Satz 1 und in § 308 Absatz 1 und 3 Satz 1 genannten Unterlagen und die in § 307 Absatz 1 Satz 2 genannten Informationen gemäß Absatz 4 in jeweils aktueller Fassung zur Verfügung zu stellen. § 329 Absatz 2 Nummer 2 und § 330 Absatz 1 Satz 1 Nummer 1 Buchstabe b und Absatz 2 Satz 3 Nummer 2 gelten ab dem Datum des Widerrufs entsprechend weiter, solange im Inland noch Anleger investiert sind.
 
 (4) Um die Anleger gemäß Absatz 1 bis 3 zu informieren, kann die Verwaltungsgesellschaft alle elektronischen oder sonstigen Mittel der Fernkommunikation verwenden, sofern die Kommunikationsmittel dem Anleger in der Sprache zur Verfügung stehen, in der die Informationen bereitzustellen sind.
 
@@ -6043,6 +7429,8 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 1. die §§ 310 und 311 auf Anteile an ausländischen AIF, die in dem Drittstaat gemäß den Anforderungen der Richtlinie 2009/65/EG aufgelegt und verwaltet werden, entsprechend anzuwenden sind, sofern diese AIF im Geltungsbereich dieses Gesetzes vertrieben werden sollen, und
 
 2. die §§ 312 bis 313a entsprechend anzuwenden sind, wenn Anteile an inländischen OGAW auf dem Hoheitsgebiet des Drittstaates vertrieben werden sollen.
+
+§ 310 gilt dabei mit der Maßgabe, dass zusätzlich zu der Bescheinigung nach § 310 Absatz 1 Satz 1 Nummer 2 auch eine Bescheinigung der zuständigen Stelle des Drittstaates zu übermitteln ist, dass der angezeigte AIF gemäß der Richtlinie 2011/61/EU verwaltet wird.
 
 (2) Die Bundesanstalt darf die Vereinbarung nach Absatz 1 nur abschließen, wenn
 
@@ -6082,6 +7470,8 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 (9) Auf Verlangen des am Erwerb eines Anteils oder einer Aktie Interessierten muss die Kapitalverwaltungsgesellschaft, die EU-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft zusätzlich über die Anlagegrenzen des Risikomanagements des Investmentvermögens, die Risikomanagementmethoden und die jüngsten Entwicklungen bei den Risiken und Renditen der wichtigsten Kategorien von Vermögensgegenständen des Investmentvermögens informieren.
 
+> (+++ § 297: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 +++) (+++ § 297: Zur Anwendung vgl. § 54 Abs. 4 Satz 1 u. 3 +++) (+++ § 297: Zur Anwendung vgl. § 296 Abs. 3 Satz 1 +++) (+++ § 297 Abs. 7: Zur Geltung vgl. § 307 Abs. 2 Satz 2 +++)
+
 ### § 298 — Veröffentlichungspflichten und laufende Informationspflichten für EU-OGAW
 
 (1) Für nach § 310 zum Vertrieb angezeigte Anteile oder Aktien an EU-OGAW hat die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft folgende Unterlagen und Angaben im Geltungsbereich dieses Gesetzes in deutscher Sprache oder in einer in internationalen Finanzkreisen üblichen Sprache zu veröffentlichen:
@@ -6097,6 +7487,8 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 5. die Ausgabe- und Rücknahmepreise der Anteile oder Aktien sowie
 
 6. sonstige Unterlagen und Angaben, die in dem Herkunftsmitgliedstaat des EU-OGAW zu veröffentlichen sind.
+
+Die wesentlichen Anlegerinformationen gemäß Artikel 78 der Richtlinie 2009/65/EG sind ohne Änderung gegenüber der im Herkunftsmitgliedstaat verwendeten Fassung in deutscher Sprache zu veröffentlichen. Die in den Sätzen 1 und 2 beschriebenen Anforderungen gelten auch für jegliche Änderungen der genannten Informationen und Unterlagen. Für die Häufigkeit der Veröffentlichungen von Ausgabe- und Rücknahmepreis gelten die Vorschriften des Herkunftsmitgliedstaates des EU-OGAW entsprechend.
 
 (2) Neben der Veröffentlichung in einem im Verkaufsprospekt zu benennenden Informationsmedium sind die Anleger entsprechend § 167 unverzüglich mittels eines dauerhaften Datenträgers zu unterrichten über
 
@@ -6120,11 +7512,31 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 2. die Anlagebedingungen, die Satzung oder den Gesellschaftsvertrag und alle Änderungen derselben auf der Internetseite der AIF-Verwaltungsgesellschaft;
 
-3. einen Jahresbericht für den Schluss eines jeden Geschäftsjahres im Bundesanzeiger spätestens sechs Monate nach Ablauf des Geschäftsjahres; der Bericht hat folgende Angaben zu enthalten: a)eine Vermögensaufstellung, die in einer dem § 101 Absatz 1 Satz 3 Nummer 1 und 2, ausgenommen Nummer 1 Satz 3 und 7, und § 247 Absatz 1 vergleichbaren Weise ausgestaltet ist und die im Berichtszeitraum getätigten Käufe und Verkäufe von Vermögensgegenständen im Sinne von § 261 Absatz 1 Nummer 1 benennt;b)eine nach der Art der Aufwendungen und Erträge gegliederte Aufwands- und Ertragsrechnung;c)einen Bericht über die Tätigkeiten der AIF-Verwaltungsgesellschaft im vergangenen Geschäftsjahr einschließlich einer Übersicht über die Entwicklung des Investmentvermögens in einer § 101 Absatz 1 Satz 3 Nummer 4 Satz 3 vergleichbaren Weise; die Übersicht ist mit dem ausdrücklichen Hinweis zu verbinden, dass die vergangenheitsbezogenen Werte keine Rückschlüsse für die Zukunft gewähren;d)die Anzahl der am Berichtsstichtag umlaufenden Anteile oder Aktien und den Wert eines Anteils oder einer Aktie;e)jede wesentliche Änderung der im Verkaufsprospekt aufgeführten Informationen während des Geschäftsjahres, auf das sich der Bericht bezieht;f)die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, aufgegliedert nach festen und variablen von der Verwaltungsgesellschaft an ihre Mitarbeiter gezahlten Vergütungen, sowie die Zahl der Begünstigten und gegebenenfalls die vom EU-AIF oder ausländischen AIF gezahlten Carried Interest;g)die Gesamtsumme der gezahlten Vergütungen, aufgegliedert nach Vergütungen für Führungskräfte und Mitarbeiter der Verwaltungsgesellschaft, deren Tätigkeit sich wesentlich auf das Risikoprofil des AIF auswirkt;h)eine Wiedergabe des vollständigen Berichts des Rechnungsprüfers einschließlich etwaiger Vorbehalte;i)eine Gesamtkostenquote entsprechend § 166 Absatz 5 oder § 270 Absatz 1 in Verbindung mit § 166 Absatz 5; gegebenenfalls zusätzlich eine Kostenquote für erfolgsabhängige Verwaltungsvergütungen und zusätzliche Verwaltungsvergütungen nach § 166 Absatz 5 Satz 4 oder § 270 Absatz 4; eine Vermögensaufstellung, die in einer dem § 101 Absatz 1 Satz 3 Nummer 1 und 2, ausgenommen Nummer 1 Satz 3 und 7, und § 247 Absatz 1 vergleichbaren Weise ausgestaltet ist und die im Berichtszeitraum getätigten Käufe und Verkäufe von Vermögensgegenständen im Sinne von § 261 Absatz 1 Nummer 1 benennt; eine nach der Art der Aufwendungen und Erträge gegliederte Aufwands- und Ertragsrechnung; einen Bericht über die Tätigkeiten der AIF-Verwaltungsgesellschaft im vergangenen Geschäftsjahr einschließlich einer Übersicht über die Entwicklung des Investmentvermögens in einer § 101 Absatz 1 Satz 3 Nummer 4 Satz 3 vergleichbaren Weise; die Übersicht ist mit dem ausdrücklichen Hinweis zu verbinden, dass die vergangenheitsbezogenen Werte keine Rückschlüsse für die Zukunft gewähren; die Anzahl der am Berichtsstichtag umlaufenden Anteile oder Aktien und den Wert eines Anteils oder einer Aktie; jede wesentliche Änderung der im Verkaufsprospekt aufgeführten Informationen während des Geschäftsjahres, auf das sich der Bericht bezieht; die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, aufgegliedert nach festen und variablen von der Verwaltungsgesellschaft an ihre Mitarbeiter gezahlten Vergütungen, sowie die Zahl der Begünstigten und gegebenenfalls die vom EU-AIF oder ausländischen AIF gezahlten Carried Interest; die Gesamtsumme der gezahlten Vergütungen, aufgegliedert nach Vergütungen für Führungskräfte und Mitarbeiter der Verwaltungsgesellschaft, deren Tätigkeit sich wesentlich auf das Risikoprofil des AIF auswirkt; eine Wiedergabe des vollständigen Berichts des Rechnungsprüfers einschließlich etwaiger Vorbehalte; eine Gesamtkostenquote entsprechend § 166 Absatz 5 oder § 270 Absatz 1 in Verbindung mit § 166 Absatz 5; gegebenenfalls zusätzlich eine Kostenquote für erfolgsabhängige Verwaltungsvergütungen und zusätzliche Verwaltungsvergütungen nach § 166 Absatz 5 Satz 4 oder § 270 Absatz 4;
+3. einen Jahresbericht für den Schluss eines jeden Geschäftsjahres im Bundesanzeiger spätestens sechs Monate nach Ablauf des Geschäftsjahres; der Bericht hat folgende Angaben zu enthalten:
+
+a) eine Vermögensaufstellung, die in einer dem § 101 Absatz 1 Satz 3 Nummer 1 und 2, ausgenommen Nummer 1 Satz 3 und 7, und § 247 Absatz 1 vergleichbaren Weise ausgestaltet ist und die im Berichtszeitraum getätigten Käufe und Verkäufe von Vermögensgegenständen im Sinne von § 261 Absatz 1 Nummer 1 benennt;
+
+b) eine nach der Art der Aufwendungen und Erträge gegliederte Aufwands- und Ertragsrechnung;
+
+c) einen Bericht über die Tätigkeiten der AIF-Verwaltungsgesellschaft im vergangenen Geschäftsjahr einschließlich einer Übersicht über die Entwicklung des Investmentvermögens in einer § 101 Absatz 1 Satz 3 Nummer 4 Satz 3 vergleichbaren Weise; die Übersicht ist mit dem ausdrücklichen Hinweis zu verbinden, dass die vergangenheitsbezogenen Werte keine Rückschlüsse für die Zukunft gewähren;
+
+d) die Anzahl der am Berichtsstichtag umlaufenden Anteile oder Aktien und den Wert eines Anteils oder einer Aktie;
+
+e) jede wesentliche Änderung der im Verkaufsprospekt aufgeführten Informationen während des Geschäftsjahres, auf das sich der Bericht bezieht;
+
+f) die Gesamtsumme der im abgelaufenen Geschäftsjahr gezahlten Vergütungen, aufgegliedert nach festen und variablen von der Verwaltungsgesellschaft an ihre Mitarbeiter gezahlten Vergütungen, sowie die Zahl der Begünstigten und gegebenenfalls die vom EU-AIF oder ausländischen AIF gezahlten Carried Interest;
+
+g) die Gesamtsumme der gezahlten Vergütungen, aufgegliedert nach Vergütungen für Führungskräfte und Mitarbeiter der Verwaltungsgesellschaft, deren Tätigkeit sich wesentlich auf das Risikoprofil des AIF auswirkt;
+
+h) eine Wiedergabe des vollständigen Berichts des Rechnungsprüfers einschließlich etwaiger Vorbehalte;
+
+i) eine Gesamtkostenquote entsprechend § 166 Absatz 5 oder § 270 Absatz 1 in Verbindung mit § 166 Absatz 5; gegebenenfalls zusätzlich eine Kostenquote für erfolgsabhängige Verwaltungsvergütungen und zusätzliche Verwaltungsvergütungen nach § 166 Absatz 5 Satz 4 oder § 270 Absatz 4;
 
 4. einen Halbjahresbericht für die Mitte eines jeden Geschäftsjahres, falls es sich um einen offenen AIF handelt; der Bericht ist im Bundesanzeiger spätestens zwei Monate nach dem Stichtag zu veröffentlichen und muss die Angaben nach Nummer 3 Buchstabe a und d enthalten; außerdem sind die Angaben nach Nummer 3 Buchstabe b und c aufzunehmen, wenn für das Halbjahr Zwischenausschüttungen erfolgt oder vorgesehen sind;
 
 5. die Ausgabe- und Rücknahmepreise und den Nettoinventarwert je Anteil oder Aktie bei jeder Ausgabe oder Rücknahme von Anteilen oder Aktien, jedoch mindestens einmal im Jahr, in einer im Verkaufsprospekt anzugebenden hinreichend verbreiteten Wirtschafts- oder Tageszeitung mit Erscheinungsort im Geltungsbereich dieses Gesetzes oder in den im Verkaufsprospekt bezeichneten elektronischen Informationsmedien; dabei ist der für den niedrigsten Anlagebetrag berechnete Ausgabepreis zu nennen; abweichend erfolgt die Veröffentlichung bei mit OGAW nach § 192 vergleichbaren Investmentvermögen mindestens zweimal im Monat.
+
+Inhalt und Form des Jahresberichtes bestimmen sich im Übrigen nach den Artikeln 103 bis 107 der Delegierten Verordnung (EU) Nr. 231/2013. Der Jahres- und Halbjahresbericht eines Feederfonds muss zudem die Anforderungen entsprechend § 173 Absatz 4 erfüllen; der Jahresbericht eines geschlossenen Feederfonds muss die Anforderungen entsprechend § 272b Absatz 4 erfüllen. Die Berichte nach § 299 Absatz 1 Satz 1 Nummer 3 und 4 sind dem Anleger auf Verlangen zur Verfügung zu stellen. Ist der AIF nach der Richtlinie 2004/109/EG verpflichtet, Jahresfinanzberichte zu veröffentlichen, so sind dem Anleger die Angaben nach Satz 1 Nummer 3 auf Verlangen gesondert oder in Form einer Ergänzung zum Jahresfinanzbericht zur Verfügung zu stellen. In letzterem Fall ist der Jahresfinanzbericht spätestens vier Monate nach Ende des Geschäftsjahres zu veröffentlichen.
 
 (2) Ausgabe- und Rücknahmepreise der Anteile oder Aktien an ausländischen AIF und EU-AIF dürfen in Bekanntgaben nur gemeinsam genannt werden; dabei ist der für den niedrigsten Anlagebetrag berechnete Ausgabepreis zu nennen.
 
@@ -6136,6 +7548,8 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 2. den Nettoinventarwert des AIF entsprechend den Vorschriften für inländische geschlossene Publikums-AIF nach § 272.
 
+In sonstigen Veröffentlichungen und Werbeschriften über den AIF im Sinne von Satz 3 dürfen der Kurs der Anteile oder Aktien und der Nettoinventarwert des Investmentvermögens nur gemeinsam genannt werden.
+
 (5) Die Veröffentlichungs- und Unterrichtungspflichten gemäß § 298 Absatz 2 gelten für EU-AIF-Verwaltungsgesellschaften oder ausländische AIF-Verwaltungsgesellschaften entsprechend.
 
 ### § 300 — Zusätzliche Informationspflichten bei AIF
@@ -6144,9 +7558,15 @@ Auf den Vertrieb und den Erwerb von Anteilen oder Aktien an inländischen OGAW o
 
 1. den prozentualen Anteil der Vermögensgegenstände des AIF, die schwer zu liquidieren sind und für die deshalb besondere Regelungen gelten,
 
-2. jegliche neue Regelungen zum Liquiditätsmanagement des AIF und
+2. jegliche neue Regelungen zum Liquiditätsmanagement des AIF,
 
-3. das aktuelle Risikoprofil des AIF und die von der AIF-Verwaltungsgesellschaft zur Steuerung dieser Risiken eingesetzten Risikomanagementsysteme.
+3. das aktuelle Risikoprofil des AIF und die von der AIF-Verwaltungsgesellschaft zur Steuerung dieser Risiken eingesetzten Risikomanagementsysteme,
+
+4. die Zusammensetzung des Portfolios der vergebenen Kredite,
+
+5. auf Jahresbasis sämtliche Gebühren, Entgelte und sonstige Kosten, die direkt oder indirekt von den Anlegern getragen wurden, und
+
+6. auf Jahresbasis jedes Mutterunternehmen, jedes Tochterunternehmen oder jede Zweckgesellschaft, die in Bezug auf die Anlagen des inländischen AIF oder des EU-AIF im Namen der Kapitalverwaltungsgesellschaft genutzt wurde.
 
 (2) Für jeden von ihr verwalteten, Leverage einsetzenden inländischen AIF, EU-AIF oder ausländischen AIF muss die AIF-Verwaltungsgesellschaft den Anlegern im Geltungsbereich dieses Gesetzes regelmäßig Folgendes offenlegen:
 
@@ -6200,7 +7620,7 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 ### § 305 — Widerrufsrecht
 
-(1) Ist der Käufer von Anteilen oder Aktien eines offenen Investmentvermögens durch mündliche Verhandlungen außerhalb der ständigen Geschäftsräume desjenigen, der die Anteile oder Aktien verkauft oder den Verkauf vermittelt hat, dazu bestimmt worden, eine auf den Kauf gerichtete Willenserklärung abzugeben, so ist er an diese Erklärung nur gebunden, wenn er sie nicht innerhalb einer Frist von zwei Wochen bei der Verwaltungsgesellschaft oder einem Repräsentanten im Sinne des § 319 in Textform widerruft; dies gilt auch dann, wenn derjenige, der die Anteile oder Aktien verkauft oder den Verkauf vermittelt, keine ständigen Geschäftsräume hat. Bei Fernabsatzgeschäften gilt § 312g Absatz 2 Nummer 8 des Bürgerlichen Gesetzbuchs entsprechend.
+(1) Ist der Käufer von Anteilen oder Aktien eines offenen Investmentvermögens durch mündliche Verhandlungen außerhalb der ständigen Geschäftsräume desjenigen, der die Anteile oder Aktien verkauft oder den Verkauf vermittelt hat, dazu bestimmt worden, eine auf den Kauf gerichtete Willenserklärung abzugeben, so ist er an diese Erklärung nur gebunden, wenn er sie nicht innerhalb einer Frist von zwei Wochen bei der Verwaltungsgesellschaft oder einem Repräsentanten im Sinne des § 319 in Textform widerruft; dies gilt auch dann, wenn derjenige, der die Anteile oder Aktien verkauft oder den Verkauf vermittelt, keine ständigen Geschäftsräume hat. Das Widerrufsrecht bei Fernabsatzverträgen (§ 312c des Bürgerlichen Gesetzbuchs) richtet sich nach dem Bürgerlichen Gesetzbuch.
 
 (2) Zur Wahrung der Frist genügt die rechtzeitige Absendung der Widerrufserklärung. Die Widerrufsfrist beginnt erst zu laufen, wenn dem Käufer die Durchschrift des Antrags auf Vertragsabschluss ausgehändigt oder eine Kaufabrechnung übersandt worden ist und in der Durchschrift oder der Kaufabrechnung eine Belehrung über das Widerrufsrecht enthalten ist, die den Anforderungen des Artikels 246 Absatz 3 Satz 2 und 3 des Einführungsgesetzes zum Bürgerlichen Gesetzbuche genügt. Ist der Fristbeginn nach Satz 2 streitig, trifft die Beweislast den Verkäufer.
 
@@ -6220,6 +7640,8 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 (8) Anleger, die vor der Veröffentlichung eines Nachtrags zum Verkaufsprospekt eine auf den Erwerb eines Anteils oder einer Aktie eines geschlossenen Publikums-AIF gerichtete Willenserklärung abgegeben haben, können diese innerhalb einer Frist von zwei Werktagen nach Veröffentlichung des Nachtrags widerrufen, sofern noch keine Erfüllung eingetreten ist. Der Widerruf muss keine Begründung enthalten und ist in Textform gegenüber der im Nachtrag als Empfänger des Widerrufs bezeichneten Verwaltungsgesellschaft oder Person zu erklären; zur Fristwahrung reicht die rechtzeitige Absendung. Auf die Rechtsfolgen des Widerrufs ist § 357b des Bürgerlichen Gesetzbuchs entsprechend anzuwenden.
 
+> (+++ § 305: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 u. 3, § 52 Abs. 5, § 54 Abs. 4 Satz 1 u. 3, § 296 Abs. 3 Satz 1 +++) (+++ § 305: Zur Geltung vgl. § 307 Abs. 2 Satz 2 +++)
+
 ### § 306 — Prospekthaftung und Haftung für die wesentlichen Anlegerinformationen
 
 (1) Sind in dem Verkaufsprospekt Angaben, die für die Beurteilung der Anteile oder Aktien von wesentlicher Bedeutung sind, unrichtig oder unvollständig, so kann der Käufer von der Verwaltungsgesellschaft, von denjenigen, die neben der Verwaltungsgesellschaft für den Verkaufsprospekt die Verantwortung übernommen haben oder von denen der Erlass des Verkaufsprospekts ausgeht, und von demjenigen, der diese Anteile oder Aktien im eigenen Namen gewerbsmäßig verkauft hat, als Gesamtschuldner die Übernahme der Anteile oder Aktien gegen Erstattung des von ihm gezahlten Betrages verlangen. Ist der Käufer in dem Zeitpunkt, in dem er von der Unrichtigkeit oder Unvollständigkeit des Verkaufsprospekts Kenntnis erlangt hat, nicht mehr Inhaber des Anteils oder der Aktie, so kann er die Zahlung des Betrages verlangen, um den der von ihm gezahlte Betrag den Rücknahmepreis des Anteils oder der Aktie oder andernfalls den Wert des Anteils oder der Aktie im Zeitpunkt der Veräußerung übersteigt.
@@ -6237,6 +7659,8 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 (5) Wurde ein Verkaufsprospekt entgegen § 164 Absatz 1, § 268 Absatz 1, § 298 Absatz 1 oder § 299 Absatz 1 nicht veröffentlicht, so kann der Erwerber eines Anteils oder einer Aktie an einem Investmentvermögen von dem Anbieter die Übernahme der Anteile oder Aktien gegen Erstattung des Erwerbspreises, soweit dieser den ersten Erwerbspreis nicht überschreitet, und der mit dem Erwerb verbundenen üblichen Kosten verlangen, sofern das Erwerbsgeschäft vor Veröffentlichung eines Verkaufsprospekts und innerhalb von zwei Jahren nach dem ersten Anbieten oder Platzieren von Anteilen oder Aktien dieses Investmentvermögens im Inland abgeschlossen wurde. Ist der Erwerber nicht mehr Inhaber der Anteile oder Aktien des Investmentvermögens, kann er die Zahlung des Unterschiedsbetrags zwischen dem Erwerbspreis und dem Veräußerungspreis der Anteile oder Aktien sowie der mit dem Erwerb und der Veräußerung verbundenen üblichen Kosten verlangen. Die Ansprüche dieses Absatzes bestehen nicht, sofern der Erwerber die Pflicht, einen Verkaufsprospekt zu veröffentlichen, bei dem Erwerb kannte.
 
 (6) Eine Vereinbarung, durch die der Anspruch nach Absatz 1, 2, 4 oder 5 im Voraus ermäßigt oder erlassen wird, ist unwirksam. Weitergehende Ansprüche, die sich aus den Vorschriften des bürgerlichen Rechts auf Grund von Verträgen oder unerlaubten Handlungen ergeben können, bleiben unberührt.
+
+> (+++ § 306: Zur Anwendung vgl. § 51 Abs. 4 Satz 1 u. 3, § 52 Abs. 5, § 54 Abs. 4 Satz 1 u. 3, § 296 Abs. 3 Satz 1 +++) (+++ § 306 Abs. 1, 3, 4 u. 6: Zur Geltung vgl. § 307 Abs. 3 +++)
 
 ### § 306a — Einrichtung beim Vertrieb an Privatanleger
 
@@ -6274,6 +7698,12 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 3. Gründungsdokumente, Prospekte oder Angebotsunterlagen eines noch nicht zugelassenen AIF in endgültiger Form sind.
 
+Werden Entwürfe von Prospekten oder Angebotsunterlagen bereitgestellt, so dürfen diese keine Informationen enthalten, die Anlegern für das Treffen einer Anlageentscheidung genügen, und es ist darin klar und deutlich darzulegen, dass
+
+1. es sich dabei nicht um ein Angebot oder eine Aufforderung zur Zeichnung von Anteilen oder Aktien eines AIF handelt und
+
+2. die darin dargelegten Informationen nicht als zuverlässig erachtet werden sollten, da sie unvollständig sind und noch geändert werden können.
+
 (2) Die AIF-Verwaltungsgesellschaft stellt sicher, dass Anleger durch das Pre-Marketing keine Anteile oder Aktien eines AIF erwerben und dass Anleger, die im Rahmen des Pre-Marketings kontaktiert wurden, Anteile oder Aktien dieses AIF ausschließlich im Rahmen des gemäß diesem Gesetz zugelassenen Vertriebs erwerben. Eine durch professionelle oder semiprofessionelle Anleger innerhalb von 18 Monaten, nachdem die AIF-Verwaltungsgesellschaft das Pre-Marketing aufgenommen hat, vorgenommene Zeichnung von Anteilen oder Aktien eines AIF, der in den im Rahmen des Pre-Marketings bereitgestellten Informationen genannt wird, oder eines infolge des Pre-Marketings registrierten AIF gilt als Vertriebsergebnis und unterliegt den gemäß diesem Gesetz geltenden Anzeigeverfahren. Die AIF-Verwaltungsgesellschaft stellt sicher, dass das Pre-Marketing angemessen dokumentiert wird.
 
 (3) Die AIF-Kapitalverwaltungsgesellschaft hat innerhalb von zwei Wochen nach Aufnahme des Pre-Marketings die Aufnahme der Bundesanstalt mitzuteilen. In der Mitteilung sind folgende Angaben zu machen:
@@ -6288,6 +7718,8 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 5. gegebenenfalls eine Erklärung, wonach die AIF-Kapitalverwaltungsgesellschaft in den Mitgliedstaaten, in denen das Pre-Marketing stattfindet oder stattgefunden hat, nicht einen Widerruf des Vertriebs in Bezug auf die gemäß Nummer 4 genannten AIF angezeigt hat, die innerhalb der letzten 36 Monate vor dem Beginn des Pre-Marketings wirksam geworden ist und wonach die nach Nummer 3 vorgestellten Anlagestrategien auch nicht vergleichbare Anlagestrategien oder Anlagekonzepte in Bezug zu den von der Vertriebseinstellung betroffenen AIF sind.
 
+Die Bundesanstalt setzt die zuständigen Behörden der Mitgliedstaaten, in denen die AIF-Kapitalverwaltungsgesellschaft Pre-Marketing betreibt oder betrieben hat, unverzüglich in Kenntnis. Die Bundesanstalt stellt auf Ersuchen der zuständigen Behörden eines Mitgliedstaates, in dem das Pre-Marketing stattfindet oder stattgefunden hat, weitere Angaben zum Pre-Marketing bereit, das in seinem Hoheitsgebiet stattfindet oder stattgefunden hat.
+
 (4) Die ausländische AIF-Verwaltungsgesellschaft, die Pre-Marketing im Geltungsbereich dieses Gesetzes betreibt, hat innerhalb von zwei Wochen nach Aufnahme des Pre-Marketings dies der Bundesanstalt mitzuteilen. In der Mitteilung sind folgende Angaben zu machen:
 
 1. die entsprechenden Zeiträume des Pre-Marketings,
@@ -6298,7 +7730,7 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 (5) Erhält die Bundesanstalt durch Mitteilung der zuständigen Behörde eines Mitgliedstaates Kenntnis davon, dass eine EU-AIF-Verwaltungsgesellschaft Pre-Marketing im Geltungsbereich dieses Gesetzes betreibt oder betrieben hat, so kann sie die zuständige Behörde des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft ersuchen, weitere Angaben zum Pre-Marketing bereitzustellen, das im Geltungsbereich dieses Gesetzes stattfindet oder stattgefunden hat.
 
-(6) Ein Dritter darf im Geltungsbereich dieses Gesetzes nur dann Pre-Marketing im Namen einer AIF-Verwaltungsgesellschaft betreiben, wenn er als vertraglich gebundener Vermittler im Sinne von § 2 Absatz 10 Satz 1 des Kreditwesengesetzes handelt oder
+(6) Ein Dritter darf im Geltungsbereich dieses Gesetzes nur dann Pre-Marketing im Namen einer AIF-Verwaltungsgesellschaft betreiben, wenn er als vertraglich gebundener Vermittler im Sinne von § 2 Absatz 10 Satz 1 des Kreditwesengesetzes oder nach § 3 Absatz 2 des Wertpapierinstitutsgesetzes handelt oder
 
 1. als Wertpapierdienstleistungsunternehmen im Sinne von § 2 Absatz 10 des Wertpapierhandelsgesetzes,
 
@@ -6308,11 +7740,13 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 4. als AIF-Verwaltungsgesellschaft
 
+zugelassen ist. Dieser Dritte unterliegt den Bedingungen dieses Paragraphen.
+
 ### § 307 — Informationspflichten gegenüber semiprofessionellen und professionellen Anlegern und Haftung
 
 (1) Dem am Erwerb eines Anteils oder einer Aktie interessierten professionellen Anleger oder semiprofessionellen Anleger ist vor Vertragsschluss der letzte Jahresbericht nach den §§ 67, 101, 102, 106, 107, 120 bis 123, 135 bis 137, 148, 158 bis 161 oder Artikel 22 der Richtlinie 2011/61/EU zur Verfügung zu stellen. Zusätzlich sind ihm folgende Informationen einschließlich aller wesentlichen Änderungen in der in den Anlagebedingungen, der Satzung oder des Gesellschaftsvertrages des AIF festgelegten Art und Weise zur Verfügung zu stellen:
 
-1. eine Beschreibung der Anlagestrategie und der Ziele des AIF;
+1. der Name sowie eine Beschreibung der Anlagestrategie und der Ziele des AIF;
 
 2. eine Beschreibung der Art der Vermögenswerte, in die der AIF investieren darf, und der Techniken, die er einsetzen darf, und aller damit verbundenen Risiken;
 
@@ -6334,11 +7768,17 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 11. eine Beschreibung des Bewertungsverfahrens des AIF und der Kalkulationsmethoden für die Bewertung von Vermögenswerten, einschließlich der Verfahren für die Bewertung schwer zu bewertender Vermögenswerte gemäß den §§ 278, 279, 286 oder gemäß Artikel 19 der Richtlinie 2011/61/EU;
 
-12. eine Beschreibung des Liquiditätsrisikomanagements des AIF, einschließlich der Rücknahmerechte unter normalen und außergewöhnlichen Umständen, und der bestehenden Rücknahmevereinbarungen mit den Anlegern;
+12. eine Beschreibung des Liquiditätsrisikomanagements des AIF, einschließlich der Rücknahmerechte unter normalen und außergewöhnlichen Umständen, und der bestehenden Rücknahmevereinbarungen mit den Anlegern sowie der Möglichkeit und der Bedingungen für den Einsatz der nach § 30a Absatz 1 oder Absatz 3 ausgewählten Liquiditätsmanagementinstrumente;
 
-13. eine Beschreibung sämtlicher Entgelte, Gebühren und sonstiger Kosten unter Angabe der jeweiligen Höchstbeträge, die von den Anlegern mittel- oder unmittelbar getragen werden;
+13. eine Beschreibung sämtlicher Entgelte, Gebühren und sonstiger Kosten unter Angabe der jeweiligen Höchstbeträge, die von den Anlegern mittel- oder unmittelbar getragen werden, sowie eine Liste der Gebühren, Entgelte und sonstigen Kosten, die von der Kapitalverwaltungsgesellschaft im Zusammenhang mit der Verwaltung des AIF getragen werden und die direkt und indirekt dem AIF zugeordnet werden;
 
-14. eine Beschreibung, in welcher Weise die AIF-Verwaltungsgesellschaft eine faire Behandlung der Anleger gewährleistet, sowie, wann immer Anleger eine Vorzugsbehandlung oder einen Anspruch darauf erhalten, eine Erläuterung a)dieser Behandlung,b)der Art der Anleger, die eine solche Behandlung erhalten sowiec)gegebenenfalls der rechtlichen oder wirtschaftlichen Verbindungen zwischen diesen Anlegern und dem AIF oder der AIF-Verwaltungsgesellschaft; dieser Behandlung, der Art der Anleger, die eine solche Behandlung erhalten sowie gegebenenfalls der rechtlichen oder wirtschaftlichen Verbindungen zwischen diesen Anlegern und dem AIF oder der AIF-Verwaltungsgesellschaft;
+14. eine Beschreibung, in welcher Weise die AIF-Verwaltungsgesellschaft eine faire Behandlung der Anleger gewährleistet, sowie, wann immer Anleger eine Vorzugsbehandlung oder einen Anspruch darauf erhalten, eine Erläuterung
+
+a) dieser Behandlung,
+
+b) der Art der Anleger, die eine solche Behandlung erhalten sowie
+
+c) gegebenenfalls der rechtlichen oder wirtschaftlichen Verbindungen zwischen diesen Anlegern und dem AIF oder der AIF-Verwaltungsgesellschaft;
 
 15. eine Beschreibung der Verfahren und Bedingungen für die Ausgabe und den Verkauf von Anteilen oder Aktien;
 
@@ -6350,9 +7790,7 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 19. eine Beschreibung, wann und wie die Informationen offengelegt werden, die gemäß § 308 Absatz 4 Satz 2 in Verbindung mit § 300 Absatz 1 bis 3 oder Artikel 23 Absatz 4 und 5 der Richtlinie 2011/61/EU erforderlich sind;
 
-20. die in Artikel 14 Absatz 1 und 2 der Verordnung (EU) 2015/2365, die in den Artikeln 6 bis 9 der Verordnung (EU) 2019/2088 sowie die in den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 genannten Informationen;
-
-21. falls Swing Pricing vorgesehen ist, Angaben zu dessen Art (vollständiges oder teilweises Swing Pricing) und Funktionsweise sowie zur Berechnung des modifizierten Nettoinventarwertes.
+20. die in Artikel 14 Absatz 1 und 2 der Verordnung (EU) 2015/2365, die in den Artikeln 6 bis 9 der Verordnung (EU) 2019/2088 sowie die in den Artikeln 5 bis 7 der Verordnung (EU) 2020/852 genannten Informationen.
 
 (2) Der am Erwerb eines Anteils oder einer Aktie Interessierte ist auf eine bestehende Vereinbarung hinzuweisen, die die Verwahrstelle getroffen hat, um sich vertraglich von der Haftung gemäß § 88 Absatz 4 freizustellen. § 297 Absatz 7 sowie § 305 gelten entsprechend.
 
@@ -6378,9 +7816,13 @@ Wurde die Abnahme von Anteilen oder Aktien für einen mehrjährigen Zeitraum ver
 
 4. die in § 299 Absatz 1 Satz 1 Nummer 3 Buchstabe e bis h genannten Angaben.
 
+§ 299 Absatz 1 Satz 2 gilt entsprechend.
+
 (3) Ist der AIF nach der Richtlinie 2004/109/EG verpflichtet, Jahresfinanzberichte zu veröffentlichen, so sind dem Anleger die Angaben nach Absatz 2 auf Verlangen gesondert oder in Form einer Ergänzung zum Jahresfinanzbericht zur Verfügung zu stellen. In letzterem Fall ist der Jahresfinanzbericht spätestens vier Monate nach Ende des Geschäftsjahres zu veröffentlichen.
 
 (4) Die AIF-Verwaltungsgesellschaft informiert die Anleger unverzüglich über alle Änderungen, die sich in Bezug auf die Haftung der Verwahrstelle ergeben. Zudem gilt § 300 Absatz 1 bis 3 entsprechend.
+
+> (+++ § 308: Zur Anwendung vgl. § 54 Abs. 4 Satz 1 u. 3 u. § 66 Abs. 4 Satz 1 u. 2 +++) (+++ § 308: Zur Anwendung vgl. § 54 Abs. 4 Satz 2 F. 2013-07-04 +++)
 
 ## Unterabschnitt 1: Anzeigeverfahren beim Vertrieb von EU-OGAW im Inland
 
@@ -6394,13 +7836,15 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (1) Beabsichtigt eine EU-OGAW-Verwaltungsgesellschaft oder eine OGAW-Kapitalverwaltungsgesellschaft, Anteile oder Aktien im Geltungsbereich dieses Gesetzes an EU-OGAW zu vertreiben, so prüft die Bundesanstalt, ob die zuständigen Stellen des Herkunftsmitgliedstaates des EU-OGAW folgende Unterlagen an die Bundesanstalt übermittelt haben:
 
-1. das Anzeigeschreiben gemäß Anhang I der Verordnung (EU) Nr. 584/2010,
+1. das Anzeigeschreiben gemäß Anhang I der Durchführungsverordnung (EU) 2024/910,
 
-2. die Bescheinigung gemäß Anhang II der Verordnung (EU) Nr. 584/2010 darüber, dass es sich um einen EU-OGAW handelt,
+2. die Bescheinigung gemäß Anhang VI der Durchführungsverordnung (EU) 2024/910 darüber, dass es sich um einen EU-OGAW handelt,
 
 3. die Anlagebedingungen oder die Satzung des EU-OGAW, den Verkaufsprospekt sowie den letzten Jahresbericht und den anschließenden Halbjahresbericht gemäß Artikel 93 Absatz 2 Buchstabe a der Richtlinie 2009/65/EG und
 
 4. das Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014 oder die in Artikel 78 der Richtlinie 2009/65/EG genannten wesentlichen Anlegerinformationen.
+
+Der Vertrieb kann aufgenommen werden, wenn die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft von der zuständigen Stelle des Herkunftsmitgliedstaates des EU-OGAW über diese Übermittlung unterrichtet wurde. Die näheren Inhalte, die Form und die Gestaltung des Anzeigeverfahrens bestimmen sich nach den Artikeln 1 und 2 der Durchführungsverordnung (EU) 2024/910.
 
 (2) Die in Absatz 1 Satz 1 Nummer 3 genannten Unterlagen sind entweder in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache vorzulegen. Das in Absatz 1 Satz 1 Nummer 4 genannte Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014 oder die dort genannten wesentlichen Anlegerinformationen sind in deutscher Sprache vorzulegen. Verantwortlich für die Übersetzungen ist die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft; der Inhalt der ursprünglichen Informationen muss richtig und vollständig wiedergeben werden. Das Anzeigeschreiben gemäß Absatz 1 Satz 1 Nummer 1 und die Bescheinigung gemäß Absatz 1 Satz 1 Nummer 2 sind in einer in internationalen Finanzkreisen gebräuchlichen Sprache vorzulegen, sofern die Bundesanstalt und die zuständige Stelle des Herkunftsmitgliedstaates nicht vereinbart haben, dass diese in einer Amtssprache beider Mitgliedstaaten übermittelt werden können.
 
@@ -6408,7 +7852,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (4) Die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft hat die Bundesanstalt über Änderungen der Anlagebedingungen oder der Satzung, des Verkaufsprospekts, des Jahresberichts, des Halbjahresberichts sowie des Basisinformationsblattes gemäß Verordnung (EU) Nr. 1286/2014 oder der wesentlichen Anlegerinformationen gemäß Artikel 78 der Richtlinie 2009/65/EG jeweils unverzüglich zu unterrichten und unverzüglich darüber zu informieren, wo diese Unterlagen in elektronischer Form verfügbar sind. Die Bundesanstalt hat eine E-Mail-Adresse anzugeben, an die die Aktualisierungen und Änderungen sämtlicher in Satz 1 genannter Unterlagen übermittelt werden müssen. Die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft hat bei der Übersendung die Änderungen oder Aktualisierungen zu beschreiben oder eine geänderte Fassung des jeweiligen Dokuments als Anlage in einem gebräuchlichen elektronischen Format beizufügen.
 
-(5) Werden Informationen über die Modalitäten der Vermarktung oder vertriebene Anteil- oder Aktienklassen, die im Anzeigeschreiben gemäß Artikel 93 Absatz 1 der Richtlinie 2009/65/EG mitgeteilt wurden, geändert, so teilt die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft diese Änderung der Bundesanstalt vor Umsetzung der Änderung in Textform mit.
+(5) Werden Informationen über die Modalitäten der Vermarktung oder vertriebene Anteil- oder Aktienklassen, die im Anzeigeschreiben gemäß Artikel 93 Absatz 1 der Richtlinie 2009/65/EG mitgeteilt wurden, geändert, so teilt die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft diese Änderung der Bundesanstalt mindestens einen Monat vor Umsetzung der Änderung in Textform mit.
 
 ### § 311 — Untersagung des Vertriebs von EU-OGAW
 
@@ -6416,7 +7860,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 1. die Art und Weise des Vertriebs gegen sonstige Vorschriften des deutschen Rechts verstoßen,
 
-2. die Pflichten nach § 309 nicht oder nicht mehr erfüllt sind,
+2. die Pflichten nach § 306a oder § 309 nicht oder nicht mehr erfüllt sind,
 
 3. entgegen einer Anzeige des Vertriebswiderrufs gemäß § 295a Absatz 5 Satz 1 nach dem Datum des Widerrufs weiter vertrieben oder den Pflichten nach § 295b Absatz 1 nicht nachgekommen wird.
 
@@ -6428,13 +7872,15 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 2. die Europäische Wertpapier- und Marktaufsichtsbehörde nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1095/2010 um Hilfe zu ersuchen.
 
+Maßnahmen gemäß Satz 1 Nummer 1 und 2 sind auch zu ergreifen, wenn der Herkunftsmitgliedstaat des EU-OGAW nicht innerhalb einer angemessenen Frist Maßnahmen ergreift und die EU-OGAW-Verwaltungsgesellschaft oder die OGAW-Kapitalverwaltungsgesellschaft, die Anteile oder Aktien dieses EU-OGAW im Geltungsbereich dieses Gesetzes vertreibt, deshalb weiterhin auf eine Weise tätig ist, die den Interessen der Anleger im Geltungsbereich dieses Gesetzes eindeutig zuwiderläuft. Die Europäische Kommission und die Europäische Wertpapier- und Marktaufsichtsbehörde sind unverzüglich über jede nach Satz 1 Nummer 1 ergriffene Maßnahme zu unterrichten.
+
 (4) Die Bundesanstalt teilt den zuständigen Stellen des Herkunftsmitgliedstaates des EU-OGAW die Untersagung des Vertriebs mit. Sofern der Herkunftsmitgliedstaat dieses EU-OGAW ein anderer ist als der Herkunftsmitgliedstaat der verwaltenden EU-OGAW-Verwaltungsgesellschaft, teilt die Bundesanstalt die Untersagung auch den zuständigen Stellen des Herkunftsmitgliedstaates der EU-OGAW-Verwaltungsgesellschaft mit. Sie macht die Untersagung im Bundesanzeiger bekannt, falls ein Vertrieb stattgefunden hat. Entstehen der Bundesanstalt durch die Bekanntmachung nach Satz 2 Kosten, sind diese der Bundesanstalt von der EU-OGAW-Verwaltungsgesellschaft oder der OGAW-Kapitalverwaltungsgesellschaft zu erstatten.
 
 ## Unterabschnitt 2: Anzeigeverfahren für den Vertrieb von inländischen OGAW in anderen Mitgliedstaaten der Europäischen Union oder in Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
 
 ### § 312 — Anzeigepflicht
 
-(1) Beabsichtigt eine OGAW-Kapitalverwaltungsgesellschaft oder eine EU-OGAW-Verwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten inländischen OGAW in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu vertreiben, so hat sie dies der Bundesanstalt mit einem Anzeigeschreiben gemäß Anhang I der Verordnung (EU) Nr. 584/2010 anzuzeigen. Die Anzeige muss in einer in internationalen Finanzkreisen gebräuchlichen Sprache gefasst sein, wenn nicht vereinbart wurde, dass sie in einer der Amtssprachen der beiden Mitgliedstaaten gefasst wird. Der Anzeige sind in jeweils geltender Fassung beizufügen:
+(1) Beabsichtigt eine OGAW-Kapitalverwaltungsgesellschaft oder eine EU-OGAW-Verwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten inländischen OGAW in einem anderen Mitgliedstaat der Europäischen Union oder in einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zu vertreiben, so hat sie dies der Bundesanstalt mit einem Anzeigeschreiben gemäß Anhang I der Durchführungsverordnung (EU) 2024/910 anzuzeigen. Die Anzeige muss in einer in internationalen Finanzkreisen gebräuchlichen Sprache gefasst sein, wenn nicht vereinbart wurde, dass sie in einer der Amtssprachen der beiden Mitgliedstaaten gefasst wird. Der Anzeige sind in jeweils geltender Fassung beizufügen:
 
 1. die Anlagebedingungen und gegebenenfalls die Satzung, der Verkaufsprospekt sowie der letzte Jahresbericht und der anschließende Halbjahresbericht,
 
@@ -6456,9 +7902,9 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (4) Die Bundesanstalt prüft, ob die gemäß Absatz 1 übermittelten Unterlagen vollständig sind. Fehlende Angaben und Unterlagen fordert sie innerhalb von zehn Arbeitstagen als Ergänzungsanzeige an. Die Ergänzungsanzeige ist der Bundesanstalt innerhalb von sechs Monaten nach der Erstattung der Anzeige oder der letzten Ergänzungsanzeige einzureichen; anderenfalls ist eine Übermittlung der Anzeige nach Absatz 5 ausgeschlossen. Die Frist nach Satz 3 ist eine Ausschlussfrist. Eine erneute Anzeige ist jederzeit möglich.
 
-(5) Spätestens zehn Arbeitstage nach Eingang der vollständigen Anzeige bei der Bundesanstalt übermittelt sie den zuständigen Stellen des Aufnahmestaates diese Anzeige sowie eine Bescheinigung gemäß Anhang II der Verordnung (EU) Nr. 584/2010 darüber, dass es sich um einen inländischen OGAW handelt. Das Anzeigeschreiben und die Bescheinigung sind den zuständigen Stellen des Aufnahmestaates in einer in internationalen Finanzkreisen gebräuchlichen Sprache zu übermitteln, wenn nicht vereinbart wurde, dass sie in einer der Amtssprachen der beiden Mitgliedstaaten gefasst werden. Die Bundesanstalt benachrichtigt die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft unmittelbar über die Übermittlung. Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft kann ihre Anteile oder Aktien ab dem Datum dieser Benachrichtigung im Aufnahmestaat auf den Markt bringen. Die näheren Inhalte, die Form und die Gestaltung des Anzeigeverfahrens bestimmen sich nach den Artikeln 1 bis 5 der Verordnung (EU) Nr. 584/2010.
+(5) Spätestens zehn Arbeitstage nach Eingang der vollständigen Anzeige bei der Bundesanstalt übermittelt sie den zuständigen Stellen des Aufnahmestaates diese Anzeige sowie eine Bescheinigung gemäß Anhang VI der Durchführungsverordnung (EU) 2024/910 darüber, dass es sich um einen inländischen OGAW handelt. Das Anzeigeschreiben und die Bescheinigung sind den zuständigen Stellen des Aufnahmestaates in einer in internationalen Finanzkreisen gebräuchlichen Sprache zu übermitteln, wenn nicht vereinbart wurde, dass sie in einer der Amtssprachen der beiden Mitgliedstaaten gefasst werden. Die Bundesanstalt benachrichtigt die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft unmittelbar über die Übermittlung. Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft kann ihre Anteile oder Aktien ab dem Datum dieser Benachrichtigung im Aufnahmestaat auf den Markt bringen. Die näheren Inhalte, die Form und die Gestaltung des Anzeigeverfahrens bestimmen sich nach den Artikeln 1 und 2 der Durchführungsverordnung (EU) 2024/910.
 
-(6) Unbeschadet der Anzeige nach Absatz 1 stellt die Bundesanstalt auf Antrag der OGAW-Kapitalverwaltungsgesellschaft oder der EU-OGAW-Verwaltungsgesellschaft eine Bescheinigung gemäß Anhang II der Verordnung (EU) Nr. 584/2010 aus, dass die Vorschriften der Richtlinie 2009/65/EG erfüllt sind.
+(6) Unbeschadet der Anzeige nach Absatz 1 stellt die Bundesanstalt auf Antrag der OGAW-Kapitalverwaltungsgesellschaft oder der EU-OGAW-Verwaltungsgesellschaft eine Bescheinigung gemäß Anhang VI der Durchführungsverordnung (EU) 2024/910 aus, dass die Vorschriften der Richtlinie 2009/65/EG erfüllt sind.
 
 (6a) Im Fall einer Änderung der Vorkehrungen für die Vermarktung, die im gemäß Absatz 1 Satz 1 übermittelten Anzeigeschreiben genannt werden, oder einer Änderung der zu vertreibenden Anteilklassen teilt die OGAW-Verwaltungsgesellschaft der Bundesanstalt und den zuständigen Behörden des Aufnahmestaates diese mindestens einen Monat vor Umsetzung der Änderung mit. Verstieße die OGAW-Verwaltungsgesellschaft infolge einer in Satz 1 genannten Änderung gegen die Vorschriften dieses Gesetzes, so würde die Bundesanstalt der OGAW-Verwaltungsgesellschaft innerhalb von 15 Arbeitstagen nach Eingang sämtlicher in Satz 1 genannten Informationen mitteilen, dass sie die Änderung nicht durchführen darf. In diesem Fall setzt die Bundesanstalt die zuständigen Behörden des Aufnahmestaates der OGAW-Verwaltungsgesellschaft entsprechend in Kenntnis.
 
@@ -6468,7 +7914,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 ### § 313 — Veröffentlichungspflichten
 
-(1) Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft hat sämtliche in § 312 Absatz 1 und 2 genannten Unterlagen sowie deren Änderungen auf ihrer Internetseite oder einer Internetseite, die sie im Anzeigeschreiben gemäß Anhang I der Verordnung (EU) Nr. 584/2010 genannt hat, zu veröffentlichen. Sie hat den zuständigen Stellen des Aufnahmestaates Zugang zu dieser Internetseite zu gewähren.
+(1) Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft hat sämtliche in § 312 Absatz 1 und 2 genannten Unterlagen sowie deren Änderungen auf ihrer Internetseite oder einer Internetseite, die sie im Anzeigeschreiben gemäß Anhang I der Durchführungsverordnung (EU) 2024/910 genannt hat, zu veröffentlichen. Sie hat den zuständigen Stellen des Aufnahmestaates Zugang zu dieser Internetseite zu gewähren.
 
 (2) Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft hat die veröffentlichten Unterlagen und Übersetzungen auf dem neuesten Stand zu halten. Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft hat die zuständigen Stellen des Aufnahmestaates auf elektronischem Wege über jede Änderung an den in § 312 genannten Unterlagen sowie darüber, wo diese Unterlagen im Internet verfügbar sind, zu unterrichten. Die OGAW-Kapitalverwaltungsgesellschaft oder die EU-OGAW-Verwaltungsgesellschaft hat hierbei entweder die Änderungen oder Aktualisierungen zu beschreiben oder eine geänderte Fassung des jeweiligen Dokuments als Anlage in einem gebräuchlichen elektronischen Format beizufügen.
 
@@ -6483,6 +7929,8 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 2. die Absicht, den Vertrieb dieser Anteile oder Aktien in diesem Staat aufzuheben, ist mittels eines allgemein verfügbaren Mediums, einschließlich elektronischer Mittel, das für den Vertrieb von OGAW üblich und für einen typischen OGAW-Anleger geeignet ist, bekannt gemacht worden;
 
 3. vertragliche Vereinbarungen mit Finanzintermediären oder Vertretern sind mit Wirkung vom Datum des Widerrufs geändert oder beendet worden, um jedes neue oder weitere unmittelbare oder mittelbare Anbieten oder Platzieren der in der Anzeige gemäß Absatz 2 genannten Anteile oder Aktien zu verhindern.
+
+Die in Satz 1 Nummer 1 und 2 genannten Angebote und Bekanntmachungen enthalten eine eindeutige Beschreibung dazu, welche Folgen es für die Anleger hat, wenn sie das Pauschalangebot zur Rücknahme ihrer Anteile oder Aktien nicht annehmen.
 
 (2) Die unter Absatz 1 Satz 1 Nummer 1 und 2 genannten Informationen werden in der Amtssprache oder in einer der Amtssprachen des Staates, für den eine Anzeige gemäß § 312 durch die OGAW-Verwaltungsgesellschaft erfolgt ist, oder in einer Sprache bereitgestellt, die von den zuständigen Behörden dieses Staats gebilligt wurde. Ab dem in Absatz 1 Satz 1 Nummer 3 genannten Datum unterlässt die OGAW-Verwaltungsgesellschaft in diesem Staat jedes neue oder weitere unmittelbare oder mittelbare Anbieten oder Platzieren seiner widerrufenen Anteile oder Aktien.
 
@@ -6538,17 +7986,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 ### § 316 — Anzeigepflicht einer AIF-Kapitalverwaltungsgesellschaft beim beabsichtigten Vertrieb von inländischen Publikums-AIF im Inland
 
-(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten inländischen Publikums-AIF im Geltungsbereich dieses Gesetzes zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. Das Anzeigeschreiben muss folgende Angaben und Unterlagen in jeweils geltender Fassung enthalten:
-
-1. einen Geschäftsplan, der Angaben zu dem angezeigten Publikums-AIF enthält;
-
-2. die Anlagebedingungen oder einen Verweis auf die zur Genehmigung eingereichten Anlagebedingungen und gegebenenfalls die Satzung oder den Gesellschaftsvertrag des angezeigten AIF;
-
-3. die Angabe der Verwahrstelle oder einen Verweis auf die von der Bundesanstalt gemäß den §§ 87, 69 Absatz 1 genehmigte Verwahrstelle des angezeigten AIF;
-
-4. den Verkaufsprospekt und das Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014 des angezeigten AIF;
-
-5. falls es sich bei dem angezeigten AIF um einen Feederfonds oder geschlossenen Feederfonds handelt, einen Verweis auf die von der Bundesanstalt genehmigten Anlagebedingungen des Masterfonds oder geschlossenen Masterfonds, einen Verweis auf die von der Bundesanstalt gemäß § 87 in Verbindung mit § 69 genehmigte Verwahrstelle des Masterfonds oder geschlossenen Masterfonds, den Verkaufsprospekt und das Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014 des Masterfonds oder geschlossenen Masterfonds sowie die Angabe, ob der Masterfonds oder geschlossene Masterfonds im Geltungsbereich dieses Gesetzes an Privatanleger vertrieben werden darf.
+(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten inländischen Publikums-AIF im Geltungsbereich dieses Gesetzes zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. Das Anzeigeschreiben muss dem Anhang I der Durchführungsverordnung (EU) 2024/913 entsprechen.
 
 (2) Die Bundesanstalt prüft, ob die gemäß Absatz 1 übermittelten Angaben und Unterlagen vollständig sind. Fehlende Angaben und Unterlagen fordert die Bundesanstalt innerhalb einer Frist von 20 Arbeitstagen nach dem Tag, an dem sämtliche der folgenden Voraussetzungen vorliegen, als Ergänzungsanzeige an:
 
@@ -6558,11 +7996,15 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 3. Genehmigung der Verwahrstelle.
 
+Mit Eingang der Ergänzungsanzeige beginnt die in Satz 2 genannte Frist erneut. Die Ergänzungsanzeige ist der Bundesanstalt innerhalb von sechs Monaten nach der Erstattung der Anzeige oder der letzten Ergänzungsanzeige einzureichen; andernfalls ist eine Mitteilung nach Absatz 3 ausgeschlossen. Die Frist nach Satz 4 ist eine Ausschlussfrist. Eine erneute Anzeige ist jederzeit möglich.
+
 (3) Innerhalb von 20 Arbeitstagen nach Eingang der vollständigen Anzeigeunterlagen nach Absatz 1 sowie der Genehmigung der Anlagebedingungen und der Verwahrstelle teilt die Bundesanstalt der AIF-Kapitalverwaltungsgesellschaft mit, ob sie mit dem Vertrieb des im Anzeigeschreiben nach Absatz 1 genannten AIF im Geltungsbereich dieses Gesetzes beginnen kann. Die Bundesanstalt kann die Aufnahme des Vertriebs innerhalb der in Satz 1 genannten Frist untersagen, wenn die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des angezeigten AIF durch die AIF-Kapitalverwaltungsgesellschaft gegen die Vorschriften dieses Gesetzes verstößt. Teilt sie der AIF-Kapitalverwaltungsgesellschaft entsprechende Beanstandungen der eingereichten Angaben und Unterlagen innerhalb der Frist von Satz 1 mit, wird die Frist unterbrochen und beginnt die in Satz 1 genannte Frist mit der Einreichung der geänderten Angaben und Unterlagen erneut. Die AIF-Kapitalverwaltungsgesellschaft kann ab dem Datum der entsprechenden Mitteilung nach Satz 1 mit dem Vertrieb des angezeigten AIF im Geltungsbereich dieses Gesetzes beginnen.
 
 (4) Bei einer Änderung der nach Absatz 1 übermittelten Angaben oder Unterlagen teilt die AIF-Kapitalverwaltungsgesellschaft der Bundesanstalt diese Änderung mit und übermittelt der Bundesanstalt gegebenenfalls zeitgleich aktualisierte Angaben und Unterlagen. Geplante Änderungen sind mindestens 20 Arbeitstage vor Durchführung der Änderung mitzuteilen, ungeplante Änderungen unverzüglich nach deren Eintreten. Sollte die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des betreffenden AIF durch die geplante Änderung gegen dieses Gesetz verstoßen, so teilt die Bundesanstalt der AIF-Kapitalverwaltungsgesellschaft unverzüglich mit, dass sie die Änderung nicht durchführen darf. Wird eine geplante Änderung ungeachtet der Sätze 1 bis 3 durchgeführt oder führt eine durch einen unvorhersehbaren Umstand ausgelöste Änderung dazu, dass die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des betreffenden AIF durch diese Änderung nunmehr gegen dieses Gesetz verstößt, so ergreift die Bundesanstalt alle gebotenen Maßnahmen gemäß § 5 einschließlich der ausdrücklichen Untersagung des Vertriebs des betreffenden AIF.
 
 (5) Betrifft die Änderung nach Absatz 4 einen wichtigen neuen Umstand oder eine wesentliche Unrichtigkeit in Bezug auf die im Verkaufsprospekt eines geschlossenen inländischen Publikums-AIF enthaltenen Angaben, die die Beurteilung des Investmentvermögens oder der AIF-Kapitalverwaltungsgesellschaft beeinflussen könnten, so ist diese Änderung auch als Nachtrag zum Verkaufsprospekt, der den Empfänger des Widerrufs bezeichnen sowie einen Hinweis, wo der Nachtrag zur kostenlosen Ausgabe bereitgehalten wird, und an hervorgehobener Stelle auch eine Belehrung über das Widerrufsrecht enthalten muss, unverzüglich im Bundesanzeiger und in einer hinreichend verbreiteten Wirtschafts- oder Tageszeitung oder in den im Verkaufsprospekt zu bezeichneten elektronischen Informationsmedien zu veröffentlichen.
+
+> (+++ § 316 Abs. 2 u. 3: Zur Anwendung vgl. § 320 Abs. 2 Eingangssatz +++) (+++ § 316 Abs. 4 Satz 1 bis 3: Zur Anwendung vgl. § 320 Abs. 4 Satz 1 +++) (+++ § 316 Abs. 5: Zur Geltung vgl. § 320 Abs. 4 Satz 3 +++)
 
 ### § 317 — Zulässigkeit des Vertriebs von EU-AIF oder von ausländischen AIF an Privatanleger
 
@@ -6580,13 +8022,49 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 6. eine Einrichtung gemäß § 306a bereitgestellt wird;
 
-7. die Anlagebedingungen, die Satzung oder der Gesellschaftsvertrag a)bei offenen AIF die Mindestinhalte nach § 162 und gegebenenfalls aa)bei mit Sonstigen Investmentvermögen vergleichbaren AIF die Angaben nach § 224 Absatz 2,bb)bei mit Dach-Hedgefonds vergleichbaren AIF die Angaben nach § 229,cc)bei mit Immobilien-Sondervermögen vergleichbaren AIF die Angaben nach § 256 Absatz 2,dd)bei mit Infrastruktur-Sondervermögen vergleichbaren AIF die Angaben nach § 260d Absatz 2aufweisen,b)bei geschlossenen AIF die Mindestinhalte nach § 266 aufweisen,c)Regelungen enthalten, die bei offenen AIF die Einhaltung der Vorschriften in den §§ 192 bis 213 oder den §§ 218, 219 oder den §§ 220, 221, 222 oder § 225 oder den §§ 230 bis 246, 252 bis 254, 258 bis 260 und bei geschlossenen AIF die Einhaltung der Vorschriften in den §§ 261 bis 265 sicherstellen,d)vorsehen, dass die zum AIF gehörenden Vermögensgegenstände nicht verpfändet oder sonst belastet, zur Sicherung übereignet oder zur Sicherung abgetreten werden dürfen, es sei denn, es werden für den AIF Kredite unter Berücksichtigung der Anforderungen nach den §§ 199, 221 Absatz 6, nach § 254 aufgenommen, einem Dritten Optionsrechte eingeräumt oder Wertpapierpensionsgeschäfte nach § 203 oder Finanzterminkontrakte, Devisenterminkontrakte, Swaps oder ähnliche Geschäfte nach Maßgabe des § 197 abgeschlossen,e)bei offenen AIF mit Ausnahme von offenen Immobilien-Investmentvermögen oder offenen Infrastruktur-Investmentvermögen vorsehen, dass die Anleger täglich die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können, es sei denn, sie sehen bei mit Sonstigen Investmentvermögen vergleichbaren AIF Regelungen entsprechend § 223 Absatz 1, bei mit Sonstigen Investmentvermögen mit Anlagemöglichkeiten entsprechend § 222 Absatz 1 vergleichbaren AIF Regelungen entsprechend § 223 Absatz 2 oder bei mit Dach-Hedgefonds vergleichbaren AIF Regelungen entsprechend § 227 vor,f)bei mit Immobilien-Sondervermögen vergleichbaren Investmentvermögen eine Regelung entsprechend den §§ 255, 257 vorsehen,g)bei geschlossenen AIF vorsehen, dass die Anleger zumindest am Ende der Laufzeit die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können,h)Regelungen enthalten, die sicherstellen, dass die Bewertung des AIF bei offenen AIF in einer den §§ 168 bis 170, 216 und 217, bei mit Immobilien-Sondervermögen oder Infrastruktur-Sondervermögen vergleichbaren AIF unter Berücksichtigung der Sonderregelung in den §§ 248 bis 251 und bei geschlossenen AIF in einer den §§ 271 und 272 entsprechenden Weise erfolgt,i)vorsehen, dass eine Kostenvorausbelastung nach Maßgabe des § 304 eingeschränkt ist und dass im Jahresbericht und gegebenenfalls in den Halbjahresberichten die Angaben gemäß § 101 Absatz 2 Nummer 4 zu machen sind,j)bei mit Infrastruktur-Sondervermögen vergleichbaren Investmentvermögen eine Regelung entsprechend § 260c, § 260a in Verbindung mit den §§ 255, 257 vorsehen; bei offenen AIF die Mindestinhalte nach § 162 und gegebenenfalls aa)bei mit Sonstigen Investmentvermögen vergleichbaren AIF die Angaben nach § 224 Absatz 2,bb)bei mit Dach-Hedgefonds vergleichbaren AIF die Angaben nach § 229,cc)bei mit Immobilien-Sondervermögen vergleichbaren AIF die Angaben nach § 256 Absatz 2,dd)bei mit Infrastruktur-Sondervermögen vergleichbaren AIF die Angaben nach § 260d Absatz 2aufweisen, bei mit Sonstigen Investmentvermögen vergleichbaren AIF die Angaben nach § 224 Absatz 2, bei mit Dach-Hedgefonds vergleichbaren AIF die Angaben nach § 229, bei mit Immobilien-Sondervermögen vergleichbaren AIF die Angaben nach § 256 Absatz 2, bei mit Infrastruktur-Sondervermögen vergleichbaren AIF die Angaben nach § 260d Absatz 2 bei geschlossenen AIF die Mindestinhalte nach § 266 aufweisen, Regelungen enthalten, die bei offenen AIF die Einhaltung der Vorschriften in den §§ 192 bis 213 oder den §§ 218, 219 oder den §§ 220, 221, 222 oder § 225 oder den §§ 230 bis 246, 252 bis 254, 258 bis 260 und bei geschlossenen AIF die Einhaltung der Vorschriften in den §§ 261 bis 265 sicherstellen, vorsehen, dass die zum AIF gehörenden Vermögensgegenstände nicht verpfändet oder sonst belastet, zur Sicherung übereignet oder zur Sicherung abgetreten werden dürfen, es sei denn, es werden für den AIF Kredite unter Berücksichtigung der Anforderungen nach den §§ 199, 221 Absatz 6, nach § 254 aufgenommen, einem Dritten Optionsrechte eingeräumt oder Wertpapierpensionsgeschäfte nach § 203 oder Finanzterminkontrakte, Devisenterminkontrakte, Swaps oder ähnliche Geschäfte nach Maßgabe des § 197 abgeschlossen, bei offenen AIF mit Ausnahme von offenen Immobilien-Investmentvermögen oder offenen Infrastruktur-Investmentvermögen vorsehen, dass die Anleger täglich die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können, es sei denn, sie sehen bei mit Sonstigen Investmentvermögen vergleichbaren AIF Regelungen entsprechend § 223 Absatz 1, bei mit Sonstigen Investmentvermögen mit Anlagemöglichkeiten entsprechend § 222 Absatz 1 vergleichbaren AIF Regelungen entsprechend § 223 Absatz 2 oder bei mit Dach-Hedgefonds vergleichbaren AIF Regelungen entsprechend § 227 vor, bei mit Immobilien-Sondervermögen vergleichbaren Investmentvermögen eine Regelung entsprechend den §§ 255, 257 vorsehen, bei geschlossenen AIF vorsehen, dass die Anleger zumindest am Ende der Laufzeit die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können, Regelungen enthalten, die sicherstellen, dass die Bewertung des AIF bei offenen AIF in einer den §§ 168 bis 170, 216 und 217, bei mit Immobilien-Sondervermögen oder Infrastruktur-Sondervermögen vergleichbaren AIF unter Berücksichtigung der Sonderregelung in den §§ 248 bis 251 und bei geschlossenen AIF in einer den §§ 271 und 272 entsprechenden Weise erfolgt, vorsehen, dass eine Kostenvorausbelastung nach Maßgabe des § 304 eingeschränkt ist und dass im Jahresbericht und gegebenenfalls in den Halbjahresberichten die Angaben gemäß § 101 Absatz 2 Nummer 4 zu machen sind, bei mit Infrastruktur-Sondervermögen vergleichbaren Investmentvermögen eine Regelung entsprechend § 260c, § 260a in Verbindung mit den §§ 255, 257 vorsehen;
+7. die Anlagebedingungen, die Satzung oder der Gesellschaftsvertrag
+
+a) bei offenen AIF die Mindestinhalte nach § 162 und gegebenenfalls
+
+aa) bei mit Sonstigen Investmentvermögen vergleichbaren AIF die Angaben nach § 224 Absatz 2,
+
+bb) bei mit Dach-Hedgefonds vergleichbaren AIF die Angaben nach § 229,
+
+cc) bei mit Immobilien-Sondervermögen vergleichbaren AIF die Angaben nach § 256 Absatz 2,
+
+dd) bei mit Infrastruktur-Sondervermögen vergleichbaren AIF die Angaben nach § 260d Absatz 2
+
+aufweisen,
+
+b) bei geschlossenen AIF die Mindestinhalte nach § 266 aufweisen,
+
+c) Regelungen enthalten, die bei offenen AIF die Einhaltung der Vorschriften in den §§ 192 bis 213 oder den §§ 218, 219 oder den §§ 220, 221, 222 oder § 225 oder den §§ 230 bis 246, 252 bis 254, 258 bis 260 und bei geschlossenen AIF die Einhaltung der Vorschriften in den §§ 261 bis 265 sicherstellen,
+
+d) vorsehen, dass die zum AIF gehörenden Vermögensgegenstände nicht verpfändet oder sonst belastet, zur Sicherung übereignet oder zur Sicherung abgetreten werden dürfen, es sei denn, es werden für den AIF Kredite unter Berücksichtigung der Anforderungen nach den §§ 199, 221 Absatz 6, nach § 254 aufgenommen, einem Dritten Optionsrechte eingeräumt oder Wertpapierpensionsgeschäfte nach § 203 oder Finanzterminkontrakte, Devisenterminkontrakte, Swaps oder ähnliche Geschäfte nach Maßgabe des § 197 abgeschlossen,
+
+e) bei offenen AIF mit Ausnahme von offenen Immobilien-Investmentvermögen oder offenen Infrastruktur-Investmentvermögen vorsehen, dass die Anleger grundsätzlich täglich die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können, es sei denn, sie sehen bei mit Sonstigen Investmentvermögen vergleichbaren AIF Regelungen entsprechend § 223 Absatz 1, bei mit Sonstigen Investmentvermögen mit Anlagemöglichkeiten entsprechend § 222 Absatz 1 vergleichbaren AIF Regelungen entsprechend § 223 Absatz 2 oder bei mit Dach-Hedgefonds vergleichbaren AIF Regelungen entsprechend § 227 vor,
+
+f) bei mit Immobilien-Sondervermögen vergleichbaren Investmentvermögen eine Regelung entsprechend den §§ 255, 257 vorsehen,
+
+g) bei geschlossenen AIF vorsehen, dass die Anleger zumindest am Ende der Laufzeit die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können,
+
+h) Regelungen enthalten, die sicherstellen, dass die Bewertung des AIF bei offenen AIF in einer den §§ 168 bis 170, 216 und 217, bei mit Immobilien-Sondervermögen oder Infrastruktur-Sondervermögen vergleichbaren AIF unter Berücksichtigung der Sonderregelung in den §§ 248 bis 251 und bei geschlossenen AIF in einer den §§ 271 und 272 entsprechenden Weise erfolgt,
+
+i) vorsehen, dass eine Kostenvorausbelastung nach Maßgabe des § 304 eingeschränkt ist und dass im Jahresbericht und gegebenenfalls in den Halbjahresberichten die Angaben gemäß § 101 Absatz 2 Nummer 4 zu machen sind,
+
+j) bei mit Infrastruktur-Sondervermögen vergleichbaren Investmentvermögen eine Regelung entsprechend § 260c, § 260a in Verbindung mit den §§ 255, 257 vorsehen;
 
 8. die in § 297 Absatz 2 bis 6, 8 und 9, in den §§ 299 bis 301, 303 Absatz 1 und 3 und in § 318 genannten Pflichten zur Unterrichtung der am Erwerb eines Anteils oder einer Aktie Interessierten oder des Anlegers ordnungsgemäß erfüllt werden.
 
 (2) Sofern es sich bei dem angezeigten AIF um einen ausländischen AIF handelt, der von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, ist der Vertrieb nur zulässig, wenn zusätzlich folgende Anforderungen erfüllt sind:
 
-1. Es bestehen geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt und den für die Aufsicht zuständigen Stellen des Drittstaates, in dem der ausländische AIF und die ausländische AIF-Verwaltungsgesellschaft ihren Sitz haben; die Vereinbarungen müssena)der Überwachung von Systemrisiken dienen,b)im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen undc)einen wirksamen Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in § 5 festgelegten Aufgaben zu erfüllen. der Überwachung von Systemrisiken dienen, im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen und einen wirksamen Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in § 5 festgelegten Aufgaben zu erfüllen.
+1. Es bestehen geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt und den für die Aufsicht zuständigen Stellen des Drittstaates, in dem der ausländische AIF und die ausländische AIF-Verwaltungsgesellschaft ihren Sitz haben; die Vereinbarungen müssen
+
+a) der Überwachung von Systemrisiken dienen,
+
+b) im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen und
+
+c) einen wirksamen Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in § 5 festgelegten Aufgaben zu erfüllen.
 
 2. Der Herkunftsstaat des angezeigten AIF steht nicht auf der Liste der nicht kooperativen Länder und Gebiete, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde.
 
@@ -6604,6 +8082,8 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 5. die in § 175 oder § 272d vorgesehenen Vereinbarungen wurden abgeschlossen.
 
+(4) Vertreibt eine EU-AIF-Verwaltungsgesellschaft Anteile eines EU-AIF, der überwiegend in Anteile eines bestimmten Unternehmens investiert, im Geltungsbereich dieses Gesetzes nur an die Beschäftigten dieses Unternehmens oder der mit ihm verbundenen Unternehmen im Rahmen von Arbeitnehmerbeteiligungssystemen oder Arbeitnehmersparplänen, so gilt Absatz 1 mit der Maßgabe, dass die Nummern 1, 7 und 8 keine Anwendung finden und stattdessen die Anforderungen des Herkunftsmitgliedstaates des EU-AIF in Bezug auf den Vertrieb solcher AIF an Privatanleger Anwendung finden.
+
 ### § 318 — Verkaufsprospekt beim Vertrieb von EU-AIF oder von ausländischen AIF an Privatanleger
 
 (1) Der Verkaufsprospekt des EU-AIF oder des ausländischen AIF muss mit einem Datum versehen sein und alle Angaben enthalten, die zum Zeitpunkt der Antragstellung für die Beurteilung der Anteile oder Aktien des EU-AIF oder des ausländischen AIF von wesentlicher Bedeutung sind. Er muss zumindest die in § 165 Absatz 2 bis 7 und 9 geforderten Angaben enthalten. Der Verkaufsprospekt eines geschlossenen AIF muss keine Angaben entsprechend § 165 Absatz 3 Nummer 2 und Absatz 4 bis 7, dafür aber Angaben entsprechend § 269 Absatz 2 Nummer 2 und 3 und Absatz 3 sowie einen Hinweis enthalten, wie die Anteile oder Aktien übertragen werden können und gegebenenfalls Hinweise entsprechend § 262 Absatz 1 Satz 4, § 262 Absatz 2 Satz 3, § 263 Absatz 5 Satz 2 und gegebenenfalls einen Hinweis, in welcher Weise ihre freie Handelbarkeit eingeschränkt ist. Der Verkaufsprospekt eines Feeder-AIF muss zusätzlich die Angaben nach § 173 Absatz 1 oder § 272b Absatz 1 enthalten. Darüber hinaus muss der Verkaufsprospekt eines EU-AIF oder ausländischen AIF insbesondere Angaben enthalten
@@ -6613,6 +8093,8 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 2. über Name oder Firma, Sitz und Anschrift des Repräsentanten und der Zahlstellen,
 
 3. über die Voraussetzungen und Bedingungen, zu denen die Anleger die Auszahlung des auf den Anteil oder die Aktie entfallenden Vermögensteils verlangen können sowie über die für die Auszahlung zuständigen Stellen.
+
+Der Verkaufsprospekt muss ferner ausdrückliche Hinweise darauf enthalten, dass der EU-AIF oder der ausländische AIF und seine Verwaltungsgesellschaft nicht einer staatlichen Aufsicht durch die Bundesanstalt unterstehen. Die Bundesanstalt kann verlangen, dass in den Verkaufsprospekt weitere Angaben aufgenommen werden, wenn sie Grund zu der Annahme hat, dass die Angaben für den Erwerber erforderlich sind.
 
 (2) Der Verkaufsprospekt von EU-AIF und ausländischen AIF, die hinsichtlich ihrer Anlagepolitik Anforderungen unterliegen, die denen von Dach-Hedgefonds nach § 225 Absatz 1 und 2 vergleichbar sind, muss darüber hinaus Angaben entsprechend den in § 228 genannten Angaben enthalten. Der Verkaufsprospekt von EU-AIF oder ausländischen AIF, die hinsichtlich ihrer Anlagepolitik Anforderungen unterliegen, die denen von Sonstigen Investmentvermögen nach den §§ 220, 221, 222 vergleichbar sind, muss darüber hinaus Angaben entsprechend den in § 224 Absatz 1 genannten Angaben enthalten. Der Verkaufsprospekt von EU-AIF oder ausländischen AIF, die hinsichtlich ihrer Anlagepolitik Anforderungen unterliegen, die denen von Immobilien-Sondervermögen nach § 230 vergleichbar sind, muss darüber hinaus Angaben entsprechend den Angaben nach § 256 Absatz 1 enthalten. Der Verkaufsprospekt von EU-AIF oder ausländischen AIF, die hinsichtlich ihrer Anlagepolitik Anforderungen unterliegen, die denen von Infrastruktur-Sondervermögen nach § 260a vergleichbar sind, muss darüber hinaus Angaben entsprechend den Angaben nach § 260d Absatz 1 enthalten.
 
@@ -6628,9 +8110,11 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (6) Angaben von wesentlicher Bedeutung im Verkaufsprospekt sind auf dem neusten Stand zu halten. Bei geschlossenen AIF mit einer einmaligen Vertriebsphase gilt dies nur für die Dauer der Vertriebsphase.
 
+(7) Vertreibt eine EU-AIF-Verwaltungsgesellschaft Anteile eines EU-AIF, der überwiegend in Anteile eines bestimmten Unternehmens investiert, im Geltungsbereich dieses Gesetzes nur an die Beschäftigten dieses Unternehmens oder der mit ihm verbundenen Unternehmen im Rahmen von Arbeitnehmerbeteiligungssystemen oder Arbeitnehmersparplänen, so gelten für den Verkaufsprospekt dieses EU-AIF ausschließlich die Anforderungen des Herkunftsmitgliedstaates des EU-AIF.
+
 ### § 319 — Vertretung der Gesellschaft, Gerichtsstand beim Vertrieb von EU-AIF oder von ausländischen AIF an Privatanleger
 
-(1) Der Repräsentant vertritt den EU-AIF oder ausländischen AIF gerichtlich und außergerichtlich. Er ist ermächtigt, für die AIF-Verwaltungsgesellschaft und die Vertriebsgesellschaft bestimmten Schriftstücke zu empfangen. Diese Befugnisse können nicht beschränkt werden.
+(1) Der Repräsentant vertritt den EU-AIF oder ausländischen AIF gerichtlich und außergerichtlich. Er ist ermächtigt, für die ausländische AIF-Verwaltungsgesellschaft und die Vertriebsgesellschaft bestimmten Schriftstücke zu empfangen. Diese Befugnisse können nicht beschränkt werden.
 
 (2) Für Klagen gegen einen EU-AIF oder einen ausländischen AIF, eine AIF-Verwaltungsgesellschaft oder eine Vertriebsgesellschaft, die zum Vertrieb von Anteilen oder Aktien an EU-AIF oder ausländischen AIF an Privatanleger im Geltungsbereich dieses Gesetzes Bezug haben, ist das Gericht zuständig, in dessen Bezirk der Repräsentant seinen Wohnsitz oder Sitz hat. Dieser Gerichtsstand kann durch Vereinbarung nicht ausgeschlossen werden.
 
@@ -6640,7 +8124,11 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (1) Beabsichtigt eine EU-AIF-Verwaltungsgesellschaft oder eine ausländische AIF-Verwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten EU-AIF oder an einem ausländischen AIF im Geltungsbereich dieses Gesetzes an Privatanleger zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. Das Anzeigeschreiben muss folgende Angaben und Unterlagen in jeweils geltender Fassung enthalten:
 
-1. bei der Anzeige a)einer EU-AIF-Verwaltungsgesellschaft oder ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, einer ausländischen AIF-Verwaltungsgesellschaft eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates oder ihres Referenzmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese der Richtlinie 2011/61/EU entsprechen und dass die AIF-Verwaltungsgesellschaft über eine Erlaubnis zur Verwaltung von AIF mit einer bestimmten Anlagestrategie verfügt,b)einer ausländischen AIF-Verwaltungsgesellschaft vor dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, Angaben und Unterlagen entsprechend § 22 Absatz 1 Nummer 1 bis 9 und 13; einer EU-AIF-Verwaltungsgesellschaft oder ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, einer ausländischen AIF-Verwaltungsgesellschaft eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates oder ihres Referenzmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese der Richtlinie 2011/61/EU entsprechen und dass die AIF-Verwaltungsgesellschaft über eine Erlaubnis zur Verwaltung von AIF mit einer bestimmten Anlagestrategie verfügt, einer ausländischen AIF-Verwaltungsgesellschaft vor dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, Angaben und Unterlagen entsprechend § 22 Absatz 1 Nummer 1 bis 9 und 13;
+1. bei der Anzeige
+
+a) einer EU-AIF-Verwaltungsgesellschaft oder ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, einer ausländischen AIF-Verwaltungsgesellschaft eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates oder ihres Referenzmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese der Richtlinie 2011/61/EU entsprechen und dass die AIF-Verwaltungsgesellschaft über eine Erlaubnis zur Verwaltung von AIF mit einer bestimmten Anlagestrategie verfügt,
+
+b) einer ausländischen AIF-Verwaltungsgesellschaft vor dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, Angaben und Unterlagen entsprechend § 22 Absatz 1 Nummer 1 bis 9 und 13;
 
 2. alle wesentlichen Angaben zur AIF-Verwaltungsgesellschaft, zum AIF, zum Repräsentanten, zur Verwahrstelle und zur Zahlstelle sowie die Bestätigungen des Repräsentanten, der Verwahrstelle und der Zahlstelle über die Übernahme dieser Funktionen; Angaben zur Verwahrstelle sind nur insoweit erforderlich, als sie von der Bescheinigung nach Nummer 1 Buchstabe a nicht erfasst werden;
 
@@ -6652,7 +8140,17 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 6. Angaben zu den Vorkehrungen für den Vertrieb des angezeigten AIF;
 
-7. die Erklärung der EU-AIF-Verwaltungsgesellschaft oder der ausländischen AIF-Verwaltungsgesellschaft, dass sie sich verpflichtet, a)der Bundesanstalt den Jahresabschluss der Verwaltungsgesellschaft und den nach § 299 Absatz 1 Satz 1 Nummer 3 zu veröffentlichenden Jahresbericht spätestens sechs Monate nach Ende jedes Geschäftsjahres sowie für offene AIF zusätzlich den nach § 299 Absatz 1 Satz 1 Nummer 4 zu veröffentlichenden Halbjahresbericht spätestens drei Monate nach Ende jedes Geschäftshalbjahres einzureichen; der Jahresabschluss und der Jahresbericht müssen mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein;b)die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind oder die der Bescheinigung der zuständigen Stelle nach Nummer 1 Buchstabe a zugrunde liegen, gemäß Absatz 4 zu unterrichten und die Änderungsangaben nachzuweisen;c)der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen;d)auf Verlangen der Bundesanstalt den Einsatz von Leverage auf den von der Bundesanstalt geforderten Umfang zu beschränken oder einzustellen unde)falls es sich um eine ausländische AIF-Verwaltungsgesellschaft handelt, gegenüber der Bundesanstalt die Berichtspflichten nach § 35 zu erfüllen; der Bundesanstalt den Jahresabschluss der Verwaltungsgesellschaft und den nach § 299 Absatz 1 Satz 1 Nummer 3 zu veröffentlichenden Jahresbericht spätestens sechs Monate nach Ende jedes Geschäftsjahres sowie für offene AIF zusätzlich den nach § 299 Absatz 1 Satz 1 Nummer 4 zu veröffentlichenden Halbjahresbericht spätestens drei Monate nach Ende jedes Geschäftshalbjahres einzureichen; der Jahresabschluss und der Jahresbericht müssen mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein; die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind oder die der Bescheinigung der zuständigen Stelle nach Nummer 1 Buchstabe a zugrunde liegen, gemäß Absatz 4 zu unterrichten und die Änderungsangaben nachzuweisen; der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen; auf Verlangen der Bundesanstalt den Einsatz von Leverage auf den von der Bundesanstalt geforderten Umfang zu beschränken oder einzustellen und falls es sich um eine ausländische AIF-Verwaltungsgesellschaft handelt, gegenüber der Bundesanstalt die Berichtspflichten nach § 35 zu erfüllen;
+7. die Erklärung der EU-AIF-Verwaltungsgesellschaft oder der ausländischen AIF-Verwaltungsgesellschaft, dass sie sich verpflichtet,
+
+a) der Bundesanstalt den Jahresabschluss der Verwaltungsgesellschaft und den nach § 299 Absatz 1 Satz 1 Nummer 3 zu veröffentlichenden Jahresbericht spätestens sechs Monate nach Ende jedes Geschäftsjahres sowie für offene AIF zusätzlich den nach § 299 Absatz 1 Satz 1 Nummer 4 zu veröffentlichenden Halbjahresbericht spätestens drei Monate nach Ende jedes Geschäftshalbjahres einzureichen; der Jahresabschluss und der Jahresbericht müssen mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein;
+
+b) die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind oder die der Bescheinigung der zuständigen Stelle nach Nummer 1 Buchstabe a zugrunde liegen, gemäß Absatz 4 zu unterrichten und die Änderungsangaben nachzuweisen;
+
+c) der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen;
+
+d) auf Verlangen der Bundesanstalt den Einsatz von Leverage auf den von der Bundesanstalt geforderten Umfang zu beschränken oder einzustellen und
+
+e) falls es sich um eine ausländische AIF-Verwaltungsgesellschaft handelt, gegenüber der Bundesanstalt die Berichtspflichten nach § 35 zu erfüllen;
 
 8. den Nachweis über die Zahlung der Gebühr für die Anzeige;
 
@@ -6660,15 +8158,29 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 10. gegebenenfalls die nach § 175 oder § 272d erforderlichen Vereinbarungen für Master-Feeder-Strukturen.
 
+Fremdsprachige Unterlagen sind mit einer deutschen Übersetzung vorzulegen.
+
 (2) § 316 Absatz 2 und 3 ist mit der Maßgabe entsprechend anzuwenden, dass es statt „AIF-Kapitalverwaltungsgesellschaft“ „EU-AIF-Verwaltungsgesellschaft oder ausländische AIF-Verwaltungsgesellschaft“ heißen muss und dass die in § 316 Absatz 3 Satz 1 genannte Frist bei der Anzeige
 
 1. einer EU-AIF-Verwaltungsgesellschaft oder ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, einer ausländischen AIF-Verwaltungsgesellschaft drei Monate,
 
 2. einer ausländischen AIF-Verwaltungsgesellschaft vor dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, sechs Monate
 
+beträgt.
+
 (3) Hat die anzeigende ausländische AIF-Verwaltungsgesellschaft im Sinne von Absatz 1 Buchstabe b bereits einen AIF zum Vertrieb an Privatanleger im Geltungsbereich dieses Gesetzes nach Absatz 1 Satz 1 angezeigt, so prüft die Bundesanstalt bei der Anzeige eines weiteren AIF der gleichen Art nicht erneut das Vorliegen der Voraussetzungen nach § 317 Absatz 1 Satz 1 Nummer 1 und 3, wenn die anzeigende AIF-Verwaltungsgesellschaft im Anzeigeschreiben versichert, dass in Bezug auf die Anforderungen nach § 317 Absatz 1 Satz 1 Nummer 1 und 3 seit der letzten Anzeige keine Änderungen erfolgt sind. In diesem Fall müssen die in § 22 Absatz 1 Nummer 1 bis 9 genannten Angaben nicht eingereicht werden und die in Absatz 2 Nummer 2 genannte Frist beträgt drei Monate.
 
 (4) § 316 Absatz 4 Satz 1 bis 3 ist mit der Maßgabe entsprechend anzuwenden, dass es statt „AIF-Kapitalverwaltungsgesellschaft“ „EU-AIF-Verwaltungsgesellschaft oder ausländische AIF-Verwaltungsgesellschaft“ heißen muss. Wird eine geplante Änderung ungeachtet von § 316 Absatz 4 Satz 1 bis 3 durchgeführt oder führt eine durch einen unvorhersehbaren Umstand ausgelöste Änderung dazu, dass die EU-AIF-Verwaltungsgesellschaft, ausländische AIF-Verwaltungsgesellschaft oder die Verwaltung des betreffenden AIF durch die EU-AIF-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft gegen dieses Gesetz verstößt, so ergreift die Bundesanstalt alle gebotenen Maßnahmen einschließlich der ausdrücklichen Untersagung des Vertriebs des betreffenden AIF. § 316 Absatz 5 gilt entsprechend.
+
+(5) Beabsichtigt eine EU-AIF-Verwaltungsgesellschaft, Anteile eines EU-AIF, der überwiegend in Anteile eines bestimmten Unternehmens investiert, im Geltungsbereich dieses Gesetzes nur an die Beschäftigten dieses Unternehmens oder der mit ihm verbundenen Unternehmen im Rahmen von Arbeitnehmerbeteiligungssystemen oder Arbeitnehmersparplänen zu vertreiben, so muss das Anzeigeschreiben abweichend von Absatz 1 Satz 2 folgende Angaben und Unterlagen in jeweils geltender Fassung enthalten:
+
+1. eine Bescheinigung der zuständigen Stelle des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese der Richtlinie 2011/61/EU entsprechen;
+
+2. das Anzeigeschreiben nach Anhang I der Durchführungsverordnung (EU) 2024/913;
+
+3. das Basisinformationsblatt nach der Verordnung (EU) Nr. 1286/2014;
+
+4. eine Bescheinigung der zuständigen Stelle des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft, dass der Vertrieb solcher AIF an Privatanleger den Anforderungen des Herkunftsmitgliedstaates entspricht.
 
 > (+++ § 320: Zur Anwendung vgl. § 353 Abs. 8 +++)
 
@@ -6676,23 +8188,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 ### § 321 — Anzeigepflicht einer AIF-Kapitalverwaltungsgesellschaft beim beabsichtigten Vertrieb von EU-AIF oder von inländischen Spezial-AIF an semiprofessionelle und professionelle Anleger im Inland
 
-(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten EU-AIF oder an einem von ihr verwalteten inländischen Spezial-AIF an semiprofessionelle oder professionelle Anleger im Geltungsbereich dieses Gesetzes zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. Das Anzeigeschreiben muss folgende Angaben und Unterlagen in jeweils geltender Fassung enthalten:
-
-1. einen Geschäftsplan, der Angaben zum angezeigten AIF sowie zu seinem Sitz enthält;
-
-2. die Anlagebedingungen, die Satzung oder den Gesellschaftsvertrag des angezeigten AIF;
-
-3. den Namen der Verwahrstelle des angezeigten AIF;
-
-4. eine Beschreibung des angezeigten AIF und alle für die Anleger verfügbaren Informationen über den angezeigten AIF;
-
-5. Angaben zum Sitz des Master-AIF und seiner Verwaltungsgesellschaft, falls es sich bei dem angezeigten AIF um einen Feeder-AIF handelt;
-
-6. alle in § 307 Absatz 1 genannten weiteren Informationen für jeden angezeigten AIF;
-
-6a. im Fall des beabsichtigten Vertriebs an semiprofessionelle Anleger das Basisinformationsblatt gemäß Verordnung (EU) Nr. 1286/2014;
-
-7. Angaben zu den Vorkehrungen, die getroffen wurden, um zu verhindern, dass Anteile oder Aktien des angezeigten AIF an Privatanleger vertrieben werden, insbesondere wenn die AIF-Kapitalverwaltungsgesellschaft für die Erbringung von Wertpapierdienstleistungen für den angezeigten AIF auf unabhängige Unternehmen zurückgreift.
+(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten EU-AIF oder an einem von ihr verwalteten inländischen Spezial-AIF an semiprofessionelle oder professionelle Anleger im Geltungsbereich dieses Gesetzes zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. Das Anzeigeschreiben muss dem Anhang I der Durchführungsverordnung (EU) 2024/913 entsprechen. Im Fall des beabsichtigten Vertriebs an semiprofessionelle Anleger ist zusätzlich das Basisinformationsblatt nach der Verordnung (EU) Nr. 1286/2014 zu übermitteln. Ist der EU-AIF oder der inländische Spezial-AIF, den die AIF-Kapitalverwaltungsgesellschaft an semiprofessionelle oder professionelle Anleger im Geltungsbereich dieses Gesetzes zu vertreiben beabsichtigt, ein Feeder-AIF, ist eine Anzeige nach Satz 1 nur zulässig, wenn der Master-AIF ebenfalls ein EU-AIF oder ein inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird. Andernfalls richtet sich das Anzeigeverfahren ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, nach § 322 und vor diesem Zeitpunkt nach § 329.
 
 (2) Die Bundesanstalt prüft, ob die gemäß Absatz 1 übermittelten Angaben und Unterlagen vollständig sind. Fehlende Angaben und Unterlagen fordert sie innerhalb einer Frist von 20 Arbeitstagen als Ergänzungsanzeige an. Mit Eingang der Ergänzungsanzeige beginnt die in Satz 2 genannte Frist erneut. Die Ergänzungsanzeige ist der Bundesanstalt innerhalb von sechs Monaten nach der Erstattung der Anzeige oder der letzten Ergänzungsanzeige einzureichen; andernfalls ist eine Mitteilung nach Absatz 4 ausgeschlossen. Die Frist nach Satz 3 ist eine Ausschlussfrist. Eine erneute Anzeige ist jederzeit möglich.
 
@@ -6700,15 +8196,17 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (4) Die AIF-Kapitalverwaltungsgesellschaft teilt der Bundesanstalt wesentliche Änderungen der nach Absatz 1 oder 2 übermittelten Angaben mit. Änderungen, die von der AIF-Kapitalverwaltungsgesellschaft geplant sind, sind mindestens einen Monat vor Durchführung der Änderung mitzuteilen. Ungeplante Änderungen sind unverzüglich nach ihrem Eintreten mitzuteilen. Führt die geplante Änderung dazu, dass die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des betreffenden AIF durch die AIF-Kapitalverwaltungsgesellschaft nunmehr gegen die Vorschriften dieses Gesetzes oder gegen die Vorschriften der Richtlinie 2011/61/EU verstößt, so teilt die Bundesanstalt der AIF-Kapitalverwaltungsgesellschaft unverzüglich mit, dass sie die Änderung nicht durchführen darf. Wird eine geplante Änderung ungeachtet der Sätze 1 bis 4 durchgeführt oder führt eine durch einen unvorhersehbaren Umstand ausgelöste Änderung dazu, dass die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des betreffenden AIF durch die AIF-Kapitalverwaltungsgesellschaft nunmehr gegen die Vorschriften dieses Gesetzes oder der Richtlinie 2011/61/EU verstößt, so ergreift die Bundesanstalt alle gebotenen Maßnahmen gemäß § 5 einschließlich der ausdrücklichen Untersagung des Vertriebs des betreffenden AIF.
 
+> (+++ § 321: Zur Anwendung vgl. § 353 Abs. 8 +++) (+++ § 321 Abs. 2 u. 3: Zur Anwendung vgl. § 325 Abs. 2 +++) (+++ § 321 Abs. 4: Zur Anwendung vgl. § 325 Abs. 2 u. § 331 Abs. 7 Satz 1 +++)
+
 ### § 322 — Anzeigepflicht einer AIF-Kapitalverwaltungsgesellschaft beim beabsichtigten Vertrieb von ausländischen AIF oder von inländischen Spezial-Feeder-AIF oder EU-Feeder-AIF, deren jeweiliger Master-AIF kein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird, an semiprofessionelle und professionelle Anleger im Inland
 
 (1) Der Vertrieb von Anteilen oder Aktien an ausländischen AIF und von Anteilen oder Aktien an EU-Feeder-AIF oder inländischen Spezial-Feeder-AIF, deren jeweiliger Master-AIF kein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird, an semiprofessionelle und professionelle Anleger im Geltungsbereich dieses Gesetzes durch eine AIF-Kapitalverwaltungsgesellschaft ist nur zulässig, wenn
 
 1. geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt und den Aufsichtsbehörden des Drittstaates bestehen, in dem der ausländische AIF seinen Sitz hat, damit unter Berücksichtigung von § 9 Absatz 8 zumindest ein effizienter Informationsaustausch gewährleistet ist, der es der Bundesanstalt ermöglicht, ihre Aufgaben gemäß der Richtlinie 2011/61/EU wahrzunehmen;
 
-2. der Drittstaat, in dem der ausländische AIF seinen Sitz hat, nicht auf der Liste der nicht kooperativen Länder und Gebiete steht, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde;
+2. der Drittstaat, in dem der ausländische AIF seinen Sitz hat, nicht als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft ist;
 
-3. der Drittstaat, in dem der ausländische AIF seinen Sitz hat, mit der Bundesrepublik Deutschland eine Vereinbarung unterzeichnet hat, die den Normen des Artikels 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet;
+3. der Drittstaat, in dem der ausländische AIF seinen Sitz hat, mit der Bundesrepublik Deutschland eine Vereinbarung unterzeichnet hat, die den Normen des Artikels 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet, und dieser Drittstaat nicht in Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt ist;
 
 4. die AIF-Kapitalverwaltungsgesellschaft bei der Verwaltung eines ausländischen AIF abweichend von § 55 Absatz 1 Nummer 1 alle in der Richtlinie 2011/61/EU für diese AIF festgelegten Anforderungen erfüllt.
 
@@ -6724,13 +8222,17 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (1) Beabsichtigt eine EU-AIF-Verwaltungsgesellschaft im Geltungsbereich dieses Gesetzes, Anteile oder Aktien an EU-AIF oder an inländischen Spezial-AIF an semiprofessionelle oder professionelle Anleger zu vertreiben, so prüft die Bundesanstalt, ob die zuständige Stelle des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft Folgendes übermittelt hat:
 
-1. eine von ihr ausgestellte Bescheinigung über die Erlaubnis der betreffenden EU-AIF-Verwaltungsgesellschaft zur Verwaltung von AIF mit einer bestimmten Anlagestrategie sowie
+1. eine von ihr ausgestellte Bescheinigung nach Anhang IV der Durchführungsverordnung (EU) 2024/913 in seiner jeweils geltenden Fassung sowie
 
-2. ein Anzeigeschreiben für jeden angezeigten AIF,
+2. ein Anzeigeschreiben nach Anhang II der Durchführungsverordnung (EU) 2024/913 in seiner jeweils geltenden Fassung,
+
+jeweils in einer in der internationalen Finanzwelt gebräuchlichen Sprache.
 
 (2) Der Vertrieb kann aufgenommen werden, wenn die EU-AIF-Verwaltungsgesellschaft von der zuständigen Stelle ihres Herkunftsmitgliedstaates über die Übermittlung nach Absatz 1 unterrichtet wurde. Ist der AIF im Sinne von Absatz 1 Satz 1 ein Feeder-AIF, so besteht ein Recht zum Vertrieb gemäß Satz 1 nur, wenn der Master-AIF ebenfalls ein EU-AIF oder ein inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird. Die Bundesanstalt prüft, ob die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, um einen Vertrieb an Privatanleger wirksam zu verhindern und ob die Vorkehrungen nach § 323 Absatz 1 Satz 2 gegen dieses Gesetz verstoßen.
 
 (3) Wird die Bundesanstalt von den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft über eine Änderung der Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 und § 323 Absatz 1 Satz 2 unterrichtet, prüft die Bundesanstalt, ob die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 weiterhin geeignet sind, um einen Vertrieb an Privatanleger wirksam zu verhindern und ob die Vorkehrungen nach § 323 Absatz 1 Satz 2 weiterhin nicht gegen dieses Gesetz verstoßen.
+
+> (+++ § 323: Zur Anwendung vgl. § 353 Abs. 8 +++) (+++ § § 323 Abs. 2 Satz 1: Zur Anwendung vgl. § 324 Abs. 3 +++) (+++ § § 323 Abs. 2 Satz 3: Zur Anwendung vgl. § 324 Abs. 3 u. § 327 Abs. 2 Satz 2 +++) (+++ § § 323 Abs. 3: Zur Anwendung vgl. § 324 Abs. 3 u. § 327 Abs. 2 Satz 2 +++)
 
 ### § 324 — Anzeigepflicht einer EU-AIF-Verwaltungsgesellschaft beim beabsichtigten Vertrieb von ausländischen AIF oder von inländischen Spezial-Feeder-AIF oder EU-Feeder-AIF, deren jeweiliger Master-AIF kein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird, an semiprofessionelle und professionelle Anleger im Inland
 
@@ -6768,6 +8270,8 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 2. ein Anzeigeschreiben für jeden angezeigten AIF,
 
+jeweils in einer in der internationalen Finanzwelt gebräuchlichen Sprache. Für den Inhalt des Anzeigeschreibens einschließlich der erforderlichen Dokumentation und Angaben gilt § 321 Absatz 1 Satz 2 entsprechend mit der Maßgabe, dass es statt „AIF-Kapitalverwaltungsgesellschaft“ „ausländische AIF-Verwaltungsgesellschaft“ heißen muss, die Vorkehrungen zum Vertrieb des angezeigten AIF angegeben sein müssen und die Bundesrepublik Deutschland als Staat genannt sein muss, in dem Anteile oder Aktien des angezeigten AIF an professionelle Anleger vertrieben werden sollen.
+
 (2) Der Vertrieb kann aufgenommen werden, wenn die ausländische AIF-Verwaltungsgesellschaft von der zuständigen Stelle ihres Referenzmitgliedstaates über die Übermittlung nach Absatz 1 unterrichtet wurde. § 323 Absatz 2 Satz 3 und Absatz 3 ist entsprechend anzuwenden.
 
 > (+++ § § 327 Abs. 2: Zur Anwendung vgl. § 328 Abs. 3 +++)
@@ -6782,23 +8286,45 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 2. ein Anzeigeschreiben für jeden angezeigten AIF,
 
+jeweils in einer in der internationalen Finanzwelt gebräuchlichen Sprache. § 327 Absatz 1 Satz 2 gilt entsprechend.
+
 (3) § 327 Absatz 2 ist entsprechend anzuwenden.
 
 ### § 329 — Anzeigepflicht einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft beim beabsichtigten Vertrieb von von ihr verwalteten inländischen Spezial-Feeder-AIF oder EU-Feeder-AIF, deren jeweiliger Master- AIF kein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird, oder ausländischen AIF an semiprofessionelle und professionelle Anleger im Inland
 
 (1) Der Vertrieb von Anteilen oder Aktien an von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwalteten inländischen Spezial-Feeder-AIF oder EU-Feeder-AIF, deren jeweiliger Master-AIF kein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird, oder ausländischen AIF an semiprofessionelle oder professionelle Anleger im Geltungsbereich dieses Gesetzes ist zulässig, wenn
 
-1. bei einem Vertrieb an professionelle Anleger a)die AIF-Kapitalverwaltungsgesellschaft und die Verwaltung des AIF durch die AIF-Kapitalverwaltungsgesellschaft die Anforderungen dieses Gesetzes mit Ausnahme der §§ 80 bis 90 und die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese die Anforderungen der von ihrem Herkunftsmitgliedstaat zur Umsetzung der Richtlinie 2011/61/EU erlassenen Vorschriften mit Ausnahme der in Artikel 21 der Richtlinie 2011/61/EU genannten Voraussetzungen erfüllt undb)die AIF-Kapitalverwaltungsgesellschaft oder die EU-AIF-Verwaltungsgesellschaft eine oder mehrere Stellen benannt hat, die sie nicht selbst ist und die die Aufgaben nach Artikel 21 Absatz 7, 8 und 9 der Richtlinie 2011/61/EU wahrnehmen, und sie diese Stelle oder Stellen der Bundesanstalt oder der in ihrem Herkunftsmitgliedstaat zuständigen Stelle angezeigt hat; die AIF-Kapitalverwaltungsgesellschaft und die Verwaltung des AIF durch die AIF-Kapitalverwaltungsgesellschaft die Anforderungen dieses Gesetzes mit Ausnahme der §§ 80 bis 90 und die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese die Anforderungen der von ihrem Herkunftsmitgliedstaat zur Umsetzung der Richtlinie 2011/61/EU erlassenen Vorschriften mit Ausnahme der in Artikel 21 der Richtlinie 2011/61/EU genannten Voraussetzungen erfüllt und die AIF-Kapitalverwaltungsgesellschaft oder die EU-AIF-Verwaltungsgesellschaft eine oder mehrere Stellen benannt hat, die sie nicht selbst ist und die die Aufgaben nach Artikel 21 Absatz 7, 8 und 9 der Richtlinie 2011/61/EU wahrnehmen, und sie diese Stelle oder Stellen der Bundesanstalt oder der in ihrem Herkunftsmitgliedstaat zuständigen Stelle angezeigt hat;
+1. bei einem Vertrieb an professionelle Anleger
+
+a) die AIF-Kapitalverwaltungsgesellschaft und die Verwaltung des AIF durch die AIF-Kapitalverwaltungsgesellschaft die Anforderungen dieses Gesetzes mit Ausnahme der §§ 80 bis 90 und die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese die Anforderungen der von ihrem Herkunftsmitgliedstaat zur Umsetzung der Richtlinie 2011/61/EU erlassenen Vorschriften mit Ausnahme der in Artikel 21 der Richtlinie 2011/61/EU genannten Voraussetzungen erfüllt und
+
+b) die AIF-Kapitalverwaltungsgesellschaft oder die EU-AIF-Verwaltungsgesellschaft eine oder mehrere Stellen benannt hat, die sie nicht selbst ist und die die Aufgaben nach Artikel 21 Absatz 7, 8 und 9 der Richtlinie 2011/61/EU wahrnehmen, und sie diese Stelle oder Stellen der Bundesanstalt oder der in ihrem Herkunftsmitgliedstaat zuständigen Stelle angezeigt hat;
 
 2. bei einem Vertrieb an semiprofessionelle Anleger die AIF-Kapitalverwaltungsgesellschaft oder die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese den Anforderungen dieses Gesetzes oder den von ihrem Herkunftsmitgliedstaat zur Umsetzung der Richtlinie 2011/61/EU erlassenen Vorschriften entsprechen;
 
-3. bei einem Vertrieb an semiprofessionelle Anleger oder professionelle Anleger a)bei einem ausländischen AIF geeignete, der Überwachung der Systemrisiken dienende und im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 213/2013 stehende Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt oder den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft und den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, bestehen, sodass ein effizienter Informationsaustausch gewährleistet ist, der es der Bundesanstalt oder den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen;b)der Drittstaat, in dem der ausländische AIF seinen Sitz hat, nicht auf der Liste der nicht kooperativen Länder und Gebiete steht, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde;c)die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, einen Vertrieb an Privatanleger zu verhindern. bei einem ausländischen AIF geeignete, der Überwachung der Systemrisiken dienende und im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 213/2013 stehende Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt oder den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft und den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, bestehen, sodass ein effizienter Informationsaustausch gewährleistet ist, der es der Bundesanstalt oder den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen; der Drittstaat, in dem der ausländische AIF seinen Sitz hat, nicht auf der Liste der nicht kooperativen Länder und Gebiete steht, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde; die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, einen Vertrieb an Privatanleger zu verhindern.
+3. bei einem Vertrieb an semiprofessionelle Anleger oder professionelle Anleger
+
+a) bei einem ausländischen AIF geeignete, der Überwachung der Systemrisiken dienende und im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 213/2013 stehende Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt oder den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft und den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, bestehen, sodass ein effizienter Informationsaustausch gewährleistet ist, der es der Bundesanstalt oder den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen;
+
+b) der Drittstaat, in dem der ausländische AIF seinen Sitz hat, nicht als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft ist;
+
+c) der Drittstaat, in dem der ausländische AIF seinen Sitz hat, mit der Bundesrepublik Deutschland eine Vereinbarung unterzeichnet hat, die den Normen des Artikels 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet, und dieser Drittstaat nicht in Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt ist;
+
+d) die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, einen Vertrieb an Privatanleger zu verhindern.
+
+Ist der angezeigte AIF ein Feeder-AIF, sind zusätzlich die Anforderungen des Absatzes 1 Satz 1 Nummer 1 oder 2 und 3 von dem Master-AIF und dessen Verwaltungsgesellschaft entsprechend einzuhalten.
 
 (2) Beabsichtigt eine EU-AIF-Verwaltungsgesellschaft oder eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an von ihr verwalteten AIF im Sinne von Absatz 1 Satz 1 im Geltungsbereich dieses Gesetzes an semiprofessionelle oder professionelle Anleger zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. § 321 Absatz 1 Satz 2 gilt entsprechend. Darüber hinaus sind der Anzeige folgende Angaben und Dokumente beizufügen:
 
 1. bei der Anzeige durch eine EU-AIF-Verwaltungsgesellschaft eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese der Richtlinie 2011/61/EU entsprechen, dass die AIF-Verwaltungsgesellschaft über eine Erlaubnis zur Verwaltung von AIF mit einer bestimmten Anlagestrategie verfügt und gegebenenfalls, dass geeignete Vereinbarungen im Sinne von Absatz 1 Satz 1 Nummer 3 Buchstabe a über die Zusammenarbeit zwischen den zuständigen Stellen im Herkunftsmitgliedstaat der EU-AIF-Verwaltungsgesellschaft und den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, bestehen; ist nur ein Vertrieb an professionelle Anleger beabsichtigt, muss sich die Bescheinigung nicht auf die gesamten in Artikel 21 der Richtlinie 2011/61/EU genannten Anforderungen erstrecken, sondern nur auf die in Artikel 21 Absatz 7, 8 und 9 genannten Voraussetzungen;
 
-2. eine Erklärung der EU-AIF-Verwaltungsgesellschaft darüber, dass sie sich verpflichtet, a)der Bundesanstalt den Jahresbericht des AIF, der den Anforderungen des Artikels 22 und gegebenenfalls des Artikels 29 der Richtlinie 2011/61/EU entsprechen muss, spätestens sechs Monate nach Ende eines jeden Geschäftsjahres einzureichen; der Jahresbericht muss mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein;b)die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind oder die der Bescheinigung der zuständigen Stelle nach Nummer 1 zugrunde liegen, zu unterrichten und die Änderungsangaben nachzuweisen;c)der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen; der Bundesanstalt den Jahresbericht des AIF, der den Anforderungen des Artikels 22 und gegebenenfalls des Artikels 29 der Richtlinie 2011/61/EU entsprechen muss, spätestens sechs Monate nach Ende eines jeden Geschäftsjahres einzureichen; der Jahresbericht muss mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein; die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind oder die der Bescheinigung der zuständigen Stelle nach Nummer 1 zugrunde liegen, zu unterrichten und die Änderungsangaben nachzuweisen; der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen;
+2. eine Erklärung der EU-AIF-Verwaltungsgesellschaft darüber, dass sie sich verpflichtet,
+
+a) der Bundesanstalt den Jahresbericht des AIF, der den Anforderungen des Artikels 22 und gegebenenfalls des Artikels 29 der Richtlinie 2011/61/EU entsprechen muss, spätestens sechs Monate nach Ende eines jeden Geschäftsjahres einzureichen; der Jahresbericht muss mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein;
+
+b) die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind oder die der Bescheinigung der zuständigen Stelle nach Nummer 1 zugrunde liegen, zu unterrichten und die Änderungsangaben nachzuweisen;
+
+c) der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen;
 
 3. eine Erklärung der AIF-Kapitalverwaltungsgesellschaft, dass sie sich entsprechend Nummer 2 Buchstabe b verpflichtet;
 
@@ -6806,7 +8332,13 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (3) Ist der angezeigte AIF ein Feeder-AIF,
 
-1. sind der Anzeige zusätzlich in Bezug auf den Master-AIF und seine Verwaltungsgesellschaft Angaben und Dokumente entsprechend a)Absatz 2 Satz 3 Nummer 1 oder, sofern es sich bei der Verwaltungsgesellschaft des Master-AIF um eine ausländische AIF-Verwaltungsgesellschaft handelt, Angaben und Dokumente entsprechend § 22 Absatz 1 Nummer 1 bis 9 und 13, und alle weiteren wesentlichen Angaben über die Verwahrstelle oder die Stellen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b sowieb)§ 321 Absatz 1 Satz 2beizufügen und Absatz 2 Satz 3 Nummer 1 oder, sofern es sich bei der Verwaltungsgesellschaft des Master-AIF um eine ausländische AIF-Verwaltungsgesellschaft handelt, Angaben und Dokumente entsprechend § 22 Absatz 1 Nummer 1 bis 9 und 13, und alle weiteren wesentlichen Angaben über die Verwahrstelle oder die Stellen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b sowie § 321 Absatz 1 Satz 2
+1. sind der Anzeige zusätzlich in Bezug auf den Master-AIF und seine Verwaltungsgesellschaft Angaben und Dokumente entsprechend
+
+a) Absatz 2 Satz 3 Nummer 1 oder, sofern es sich bei der Verwaltungsgesellschaft des Master-AIF um eine ausländische AIF-Verwaltungsgesellschaft handelt, Angaben und Dokumente entsprechend § 22 Absatz 1 Nummer 1 bis 9 und 13, und alle weiteren wesentlichen Angaben über die Verwahrstelle oder die Stellen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b sowie
+
+b) § 321 Absatz 1 Satz 2
+
+beizufügen und
 
 2. muss sich die Erklärung nach Absatz 2 Satz 3 Nummer 2 oder 3 auch auf den Master-AIF und seine Verwaltungsgesellschaft erstrecken.
 
@@ -6816,23 +8348,57 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 2. dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, fünf Monate
 
+beträgt.
+
 > (+++ § 329: Zur Anwendung vgl. § 353 Abs. 8 +++)
 
 ### § 330 — Anzeigepflicht einer ausländischen AIF-Verwaltungsgesellschaft beim beabsichtigten Vertrieb von von ihr verwalteten ausländischen AIF oder EU-AIF an semiprofessionelle und professionelle Anleger im Inland
 
 (1) Der Vertrieb von Anteilen oder Aktien an von einer ausländischen AIF-Verwaltungsgesellschaft verwalteten ausländischen AIF oder EU-AIF an professionelle oder semiprofessionelle Anleger im Geltungsbereich dieses Gesetzes ist zulässig, wenn
 
-1. bei einem Vertrieb an professionelle Anleger a)die ausländische AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch die ausländische AIF-Verwaltungsgesellschaft den Anforderungen des § 35 und gegebenenfalls der §§ 287 bis 292 entsprechen,b)die ausländische AIF-Verwaltungsgesellschaft eine oder mehrere Stellen benannt hat, die die Aufgaben nach Artikel 21 Absatz 7 bis 9 der Richtlinie 2011/61/EU wahrnehmen, die ausländische AIF-Verwaltungsgesellschaft diese Aufgaben nicht selbst wahrnimmt und sie diese Stelle oder Stellen der Bundesanstalt angezeigt hat undc)die in § 307 Absatz 1 und 2 Satz 1 sowie § 308 vorgesehenen Pflichten zur Unterrichtung der am Erwerb eines Anteils oder einer Aktie Interessierten oder des Anlegers ordnungsgemäß erfüllt werden; die ausländische AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch die ausländische AIF-Verwaltungsgesellschaft den Anforderungen des § 35 und gegebenenfalls der §§ 287 bis 292 entsprechen, die ausländische AIF-Verwaltungsgesellschaft eine oder mehrere Stellen benannt hat, die die Aufgaben nach Artikel 21 Absatz 7 bis 9 der Richtlinie 2011/61/EU wahrnehmen, die ausländische AIF-Verwaltungsgesellschaft diese Aufgaben nicht selbst wahrnimmt und sie diese Stelle oder Stellen der Bundesanstalt angezeigt hat und die in § 307 Absatz 1 und 2 Satz 1 sowie § 308 vorgesehenen Pflichten zur Unterrichtung der am Erwerb eines Anteils oder einer Aktie Interessierten oder des Anlegers ordnungsgemäß erfüllt werden;
+1. bei einem Vertrieb an professionelle Anleger
+
+a) die ausländische AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch die ausländische AIF-Verwaltungsgesellschaft den Anforderungen des § 35 und gegebenenfalls der §§ 287 bis 292 entsprechen,
+
+b) die ausländische AIF-Verwaltungsgesellschaft eine oder mehrere Stellen benannt hat, die die Aufgaben nach Artikel 21 Absatz 7 bis 9 der Richtlinie 2011/61/EU wahrnehmen, die ausländische AIF-Verwaltungsgesellschaft diese Aufgaben nicht selbst wahrnimmt und sie diese Stelle oder Stellen der Bundesanstalt angezeigt hat und
+
+c) die in § 307 Absatz 1 und 2 Satz 1 sowie § 308 vorgesehenen Pflichten zur Unterrichtung der am Erwerb eines Anteils oder einer Aktie Interessierten oder des Anlegers ordnungsgemäß erfüllt werden;
 
 2. bei einem Vertrieb an semiprofessionelle Anleger die ausländische AIF-Verwaltungsgesellschaft und die Verwaltung des AIF durch diese den in diesem Gesetz umgesetzten Anforderungen der Richtlinie 2011/61/EU entsprechen;
 
-3. bei einem Vertrieb an semiprofessionelle Anleger oder professionelle Anleger a)geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt und den zuständigen Stellen des Drittstaates, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, und gegebenenfalls den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, und den zuständigen Stellen des Herkunftsmitgliedstaates des EU-AIF bestehen; die Vereinbarungen müssen aa)der Überwachung der Systemrisiken dienen,bb)im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen undcc)einen effizienten Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen;b)weder der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, noch der Drittstaat, in dem der ausländische AIF seinen Sitz hat, auf der Liste der nicht kooperativen Länder und Gebiete steht, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde;c)die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, einen Vertrieb an Privatanleger zu verhindern. geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt und den zuständigen Stellen des Drittstaates, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, und gegebenenfalls den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, und den zuständigen Stellen des Herkunftsmitgliedstaates des EU-AIF bestehen; die Vereinbarungen müssen aa)der Überwachung der Systemrisiken dienen,bb)im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen undcc)einen effizienten Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen; der Überwachung der Systemrisiken dienen, im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen und einen effizienten Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen; weder der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, noch der Drittstaat, in dem der ausländische AIF seinen Sitz hat, auf der Liste der nicht kooperativen Länder und Gebiete steht, die von der Arbeitsgruppe „Finanzielle Maßnahmen gegen die Geldwäsche und die Terrorismusfinanzierung“ aufgestellt wurde; die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, einen Vertrieb an Privatanleger zu verhindern.
+3. bei einem Vertrieb an semiprofessionelle Anleger oder professionelle Anleger
+
+a) geeignete Vereinbarungen über die Zusammenarbeit zwischen der Bundesanstalt und den zuständigen Stellen des Drittstaates, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, und gegebenenfalls den zuständigen Stellen des Drittstaates, in dem der ausländische AIF seinen Sitz hat, und den zuständigen Stellen des Herkunftsmitgliedstaates des EU-AIF bestehen; die Vereinbarungen müssen
+
+aa) der Überwachung der Systemrisiken dienen,
+
+bb) im Einklang mit den internationalen Standards und den Artikeln 113 bis 115 der Delegierten Verordnung (EU) Nr. 231/2013 stehen und
+
+cc) einen effizienten Informationsaustausch gewährleisten, der es der Bundesanstalt ermöglicht, ihre in der Richtlinie 2011/61/EU festgelegten Aufgaben zu erfüllen;
+
+b) weder der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, noch der Drittstaat, in dem der ausländische AIF seinen Sitz hat, als Drittstaat mit hohem Risiko nach Artikel 9 Absatz 2 der Richtlinie (EU) 2015/849 eingestuft ist;
+
+c) der Drittstaat, in dem die ausländische AIF-Verwaltungsgesellschaft ihren Sitz hat, und der Drittstaat, in dem der ausländische AIF seinen Sitz hat, mit der Bundesrepublik Deutschland eine Vereinbarung unterzeichnet hat, die den Normen des Artikels 26 des OECD-Musterabkommens zur Vermeidung der Doppelbesteuerung von Einkommen und Vermögen vollständig entspricht und einen wirksamen Informationsaustausch in Steuerangelegenheiten, gegebenenfalls einschließlich multilateraler Abkommen über die Besteuerung, gewährleistet, und diese Drittstaaten nicht in Anhang I der Schlussfolgerungen des Rates zur überarbeiteten EU-Liste nicht kooperativer Länder und Gebiete für Steuerzwecke aufgeführt ist;
+
+d) die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 geeignet sind, einen Vertrieb an Privatanleger zu verhindern.
+
+Ist der angezeigte AIF ein Feeder-AIF, sind zusätzlich die Anforderungen des Absatzes 1 Satz 1 Nummer 1 oder 2 und 3 von dem Master-AIF und dessen Verwaltungsgesellschaft entsprechend einzuhalten.
 
 (2) Beabsichtigt eine ausländische AIF-Verwaltungsgesellschaft, Anteile oder Aktien an von ihr verwalteten ausländischen AIF oder EU-AIF im Geltungsbereich dieses Gesetzes an semiprofessionelle oder professionelle Anleger zu vertreiben, so hat sie dies der Bundesanstalt anzuzeigen. § 321 Absatz 1 Satz 2 gilt entsprechend. Darüber hinaus sind der Anzeige folgende Dokumente und Angaben beizufügen:
 
-1. alle wesentlichen Angaben über a)die Verwaltungsgesellschaft des angezeigten AIF und ihre Organe sowieb)die Verwahrstelle oder die Stellen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b, einschließlich der Angaben entsprechend § 22 Absatz 1 Nummer 13; die Verwaltungsgesellschaft des angezeigten AIF und ihre Organe sowie die Verwahrstelle oder die Stellen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b, einschließlich der Angaben entsprechend § 22 Absatz 1 Nummer 13;
+1. alle wesentlichen Angaben über
 
-2. eine Erklärung der ausländischen AIF-Verwaltungsgesellschaft darüber, dass sie sich verpflichtet, a)der Bundesanstalt den Jahresbericht des AIF, der den Anforderungen des Artikels 22 und gegebenenfalls des Artikels 29 der Richtlinie 2011/61/EU entsprechen muss, spätestens sechs Monate nach Ende jedes Geschäftsjahres einzureichen; der Jahresbericht muss mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein;b)die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind, zu unterrichten und die Änderungsangaben nachzuweisen;c)der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen und gegenüber der Bundesanstalt die sich aus Absatz 1 Satz 1 Nummer 1 oder 2 ergebenden Melde- und Informationspflichten zu erfüllen; der Bundesanstalt den Jahresbericht des AIF, der den Anforderungen des Artikels 22 und gegebenenfalls des Artikels 29 der Richtlinie 2011/61/EU entsprechen muss, spätestens sechs Monate nach Ende jedes Geschäftsjahres einzureichen; der Jahresbericht muss mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein; die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind, zu unterrichten und die Änderungsangaben nachzuweisen; der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen und gegenüber der Bundesanstalt die sich aus Absatz 1 Satz 1 Nummer 1 oder 2 ergebenden Melde- und Informationspflichten zu erfüllen;
+a) die Verwaltungsgesellschaft des angezeigten AIF und ihre Organe sowie
+
+b) die Verwahrstelle oder die Stellen nach Absatz 1 Satz 1 Nummer 1 Buchstabe b, einschließlich der Angaben entsprechend § 22 Absatz 1 Nummer 13;
+
+2. eine Erklärung der ausländischen AIF-Verwaltungsgesellschaft darüber, dass sie sich verpflichtet,
+
+a) der Bundesanstalt den Jahresbericht des AIF, der den Anforderungen des Artikels 22 und gegebenenfalls des Artikels 29 der Richtlinie 2011/61/EU entsprechen muss, spätestens sechs Monate nach Ende jedes Geschäftsjahres einzureichen; der Jahresbericht muss mit dem Bestätigungsvermerk eines Wirtschaftsprüfers versehen sein;
+
+b) die Bundesanstalt über alle wesentlichen Änderungen von Umständen, die bei der Vertriebsanzeige angegeben worden sind, zu unterrichten und die Änderungsangaben nachzuweisen;
+
+c) der Bundesanstalt auf Verlangen über ihre Geschäftstätigkeit Auskunft zu erteilen und Unterlagen vorzulegen und gegenüber der Bundesanstalt die sich aus Absatz 1 Satz 1 Nummer 1 oder 2 ergebenden Melde- und Informationspflichten zu erfüllen;
 
 3. bei einem Vertrieb an semiprofessionelle Anleger zusätzlich die Angaben und Unterlagen entsprechend § 22 Absatz 1 Nummer 1 bis 9 in Bezug auf die ausländische AIF-Verwaltungsgesellschaft;
 
@@ -6840,15 +8406,43 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (3) Ist der angezeigte AIF ein Feeder-AIF,
 
-1. sind der Anzeige zusätzlich in Bezug auf den Master-AIF und seine Verwaltungsgesellschaft Angaben und Dokumente a)entsprechend Absatz 2 Satz 3 Nummer 1 sowie entsprechend § 321 Absatz 1 Satz 2 undb)bei einem Vertrieb an semiprofessionelle Anleger aa)entsprechend Absatz 2 Satz 3 Nummer 3 in Bezug auf die ausländische AIF-Verwaltungsgesellschaft, sofern der Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, oderbb)eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des Master-AIF durch diese der Richtlinie 2011/61/EU entsprechen, sofern der Master-AIF von einer EU-AIF-Verwaltungsgesellschaft verwaltet wird,beizufügen und entsprechend Absatz 2 Satz 3 Nummer 1 sowie entsprechend § 321 Absatz 1 Satz 2 und bei einem Vertrieb an semiprofessionelle Anleger aa)entsprechend Absatz 2 Satz 3 Nummer 3 in Bezug auf die ausländische AIF-Verwaltungsgesellschaft, sofern der Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, oderbb)eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des Master-AIF durch diese der Richtlinie 2011/61/EU entsprechen, sofern der Master-AIF von einer EU-AIF-Verwaltungsgesellschaft verwaltet wird, entsprechend Absatz 2 Satz 3 Nummer 3 in Bezug auf die ausländische AIF-Verwaltungsgesellschaft, sofern der Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, oder eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des Master-AIF durch diese der Richtlinie 2011/61/EU entsprechen, sofern der Master-AIF von einer EU-AIF-Verwaltungsgesellschaft verwaltet wird,
+1. sind der Anzeige zusätzlich in Bezug auf den Master-AIF und seine Verwaltungsgesellschaft Angaben und Dokumente
+
+a) entsprechend Absatz 2 Satz 3 Nummer 1 sowie entsprechend § 321 Absatz 1 Satz 2 und
+
+b) bei einem Vertrieb an semiprofessionelle Anleger
+
+aa) entsprechend Absatz 2 Satz 3 Nummer 3 in Bezug auf die ausländische AIF-Verwaltungsgesellschaft, sofern der Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, oder
+
+bb) eine Bescheinigung der zuständigen Stelle ihres Herkunftsmitgliedstaates in einer in der internationalen Finanzwelt gebräuchlichen Sprache, dass die EU-AIF-Verwaltungsgesellschaft und die Verwaltung des Master-AIF durch diese der Richtlinie 2011/61/EU entsprechen, sofern der Master-AIF von einer EU-AIF-Verwaltungsgesellschaft verwaltet wird,
+
+beizufügen und
 
 2. muss sich die Erklärung nach Absatz 2 Satz 3 Nummer 2 auch auf den Master-AIF und seine Verwaltungsgesellschaft erstrecken.
 
 (4) Fremdsprachige Unterlagen sind in deutscher Übersetzung oder in englischer Sprache vorzulegen. § 316 Absatz 2 und 3 gilt entsprechend mit der Maßgabe, dass es statt „AIF-Kapitalverwaltungsgesellschaft“ „ausländische AIF-Verwaltungsgesellschaft“ heißen muss und dass die in § 316 Absatz 3 Satz 1 genannte Frist
 
-1. bei einem Vertrieb an professionelle Anleger a)für den Fall, dass der angezeigte AIF kein Feeder-AIF ist, zwei Monate,b)für den Fall, dass der angezeigte AIF ein Feeder-AIF ist, aa)dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, drei Monate,bb)dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, vier Monate, für den Fall, dass der angezeigte AIF kein Feeder-AIF ist, zwei Monate, für den Fall, dass der angezeigte AIF ein Feeder-AIF ist, aa)dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, drei Monate,bb)dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, vier Monate, dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, drei Monate, dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, vier Monate,
+1. bei einem Vertrieb an professionelle Anleger
 
-2. bei einem Vertrieb an semiprofessionelle Anleger a)für den Fall, dass der angezeigte AIF kein Feeder-AIF ist, vier Monate,b)für den Fall, dass der angezeigte AIF ein Feeder-AIF ist, aa)dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, fünf Monate,bb)dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, acht Monate für den Fall, dass der angezeigte AIF kein Feeder-AIF ist, vier Monate, für den Fall, dass der angezeigte AIF ein Feeder-AIF ist, aa)dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, fünf Monate,bb)dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, acht Monate dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, fünf Monate, dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, acht Monate
+a) für den Fall, dass der angezeigte AIF kein Feeder-AIF ist, zwei Monate,
+
+b) für den Fall, dass der angezeigte AIF ein Feeder-AIF ist,
+
+aa) dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, drei Monate,
+
+bb) dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, vier Monate,
+
+2. bei einem Vertrieb an semiprofessionelle Anleger
+
+a) für den Fall, dass der angezeigte AIF kein Feeder-AIF ist, vier Monate,
+
+b) für den Fall, dass der angezeigte AIF ein Feeder-AIF ist,
+
+aa) dessen Master-AIF nicht von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, fünf Monate,
+
+bb) dessen Master-AIF von einer ausländischen AIF-Verwaltungsgesellschaft verwaltet wird, acht Monate
+
+beträgt.
 
 (5) Hat die anzeigende ausländische AIF-Verwaltungsgesellschaft bereits einen AIF zum Vertrieb an semiprofessionelle Anleger im Geltungsbereich dieses Gesetzes nach Absatz 2 Satz 1 angezeigt, so prüft die Bundesanstalt bei der Anzeige eines weiteren AIF der gleichen Art nicht erneut das Vorliegen der Voraussetzungen nach Absatz 1 Satz 1 Nummer 2 mit Ausnahme der Artikel 22 und 23 der Richtlinie 2011/61/EU, wenn die anzeigende AIF-Verwaltungsgesellschaft im Anzeigeschreiben versichert, dass in Bezug auf die gemäß Absatz 2 Satz 3 Nummer 1 und 3 gemachten Angaben seit der letzten Anzeige keine Änderungen erfolgt sind. In diesem Fall sind die in Absatz 2 Satz 3 Nummer 1 und 3 genannten Angaben nicht erforderlich und die in Absatz 4 Satz 2 Nummer 2 genannten Fristen für den Vertrieb an semiprofessionelle Anleger verkürzen sich jeweils um zwei Monate.
 
@@ -6872,19 +8466,23 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 4. ein Nachweis über die Zahlung der Gebühr für die Anzeige.
 
+Fremdsprachige Unterlagen sind in deutscher Übersetzung oder in englischer Sprache vorzulegen.
+
 (3) Der Vertrieb kann aufgenommen werden, wenn die Zulässigkeitsvoraussetzungen nach Absatz 1 gegeben sind und eine vollständige Anzeige nach Absatz 2 bei der Bundesanstalt eingegangen ist. Auf Antrag der EU-AIF-Verwaltungsgesellschaft hat die Bundesanstalt das Vorliegen der Zulässigkeitsvoraussetzungen nach Absatz 1 und den Eingang der vollständigen Anzeige nach Absatz 2 zu bestätigen.
+
+(4) § 295 Absatz 5 findet keine Anwendung für den Vertrieb und den Erwerb von AIF, die von einer EU-AIF-Verwaltungsgesellschaft verwaltet werden, die die Bedingungen nach Artikel 3 Absatz 2 der Richtlinie 2011/61/EU erfüllt, und die im Inland gemäß § 330a vertrieben werden dürfen.
 
 ## Unterabschnitt 3: Anzeigeverfahren für den Vertrieb von AIF an professionelle Anleger in anderen Mitgliedstaaten der Europäischen Union und in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
 
 ### § 331 — Anzeigepflicht einer AIF-Kapitalverwaltungsgesellschaft beim Vertrieb von EU-AIF oder inländischen AIF an professionelle Anleger in anderen Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
 
-(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten EU-AIF oder an einem von ihr verwalteten inländischen AIF in anderen Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum an professionelle Anleger zu vertreiben, so hat sie dies der Bundesanstalt in einer in internationalen Finanzkreisen gebräuchlichen Sprache anzuzeigen. Das Anzeigeschreiben muss die in § 321 Absatz 1 Satz 2 geforderten Angaben und Unterlagen in jeweils geltender Fassung enthalten. Zusätzlich müssen in dem Schreiben Angaben zu den Vorkehrungen für den Vertrieb des angezeigten AIF gemacht und der Mitgliedstaat der Europäischen Union oder der Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, in dem Anteile oder Aktien des angezeigten AIF an professionelle Anleger vertrieben werden sollen, angegeben werden. Das Schreiben enthält ebenfalls die Angaben, die für die Inrechnungstellung oder die Mitteilung etwaiger geltender behördlicher Gebühren oder Entgelte durch die zuständigen Behörden des Aufnahmestaats erforderlich sind, einschließlich der Anschrift, und Angaben zu den Einrichtungen, die für die Ausübung der in § 306a Absatz 1 genannten Aufgaben zuständig sind. Ist der AIF im Sinne von Satz 1 ein Feeder-AIF, so ist eine Anzeige nach Satz 1 nur zulässig, wenn der Master-AIF ebenfalls ein EU-AIF oder ein inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird. Ist dies nicht der Fall, so richtet sich das Anzeigeverfahren ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, nach § 332.
+(1) Beabsichtigt eine AIF-Kapitalverwaltungsgesellschaft, Anteile oder Aktien an einem von ihr verwalteten EU-AIF oder an einem von ihr verwalteten inländischen AIF in anderen Mitgliedstaaten der Europäischen Union oder in anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum an professionelle Anleger zu vertreiben, so hat sie dies der Bundesanstalt in einer in internationalen Finanzkreisen gebräuchlichen Sprache anzuzeigen. Das Anzeigeschreiben muss die Angaben und Unterlagen nach Anhang II der Durchführungsverordnung (EU) 2024/913 in seiner jeweils geltenden Fassung enthalten. Ist der AIF im Sinne von Satz 1 ein Feeder-AIF, so ist eine Anzeige nach Satz 1 nur zulässig, wenn der Master-AIF ebenfalls ein EU-AIF oder ein inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird. Ist dies nicht der Fall, so richtet sich das Anzeigeverfahren ab dem Zeitpunkt, auf den in § 295 Absatz 2 Nummer 1 verwiesen wird, nach § 332.
 
 (2) (weggefallen)
 
 (3) § 321 Absatz 2 ist entsprechend anzuwenden mit der Maßgabe, dass nach Ablauf der in § 321 Absatz 2 Satz 4 genannten Frist eine Übermittlung der Anzeige nach Absatz 4 ausgeschlossen ist.
 
-(4) Liegen keine Anhaltspunkte dafür vor, dass die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des angezeigten AIF durch die AIF-Kapitalverwaltungsgesellschaft den Vorschriften dieses Gesetzes oder der Richtlinie 2011/61/EU nicht entspricht oder künftig nicht entsprechen wird, übermittelt die Bundesanstalt spätestens 20 Arbeitstage nach dem Eingang der vollständigen Anzeigeunterlagen nach Absatz 1 die vollständigen Anzeigeunterlagen an die zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen der angezeigte AIF an professionelle Anleger vertrieben werden soll. Die Bundesanstalt fügt eine in einer in internationalen Finanzkreisen gebräuchlichen Sprache erstellte Bescheinigung über die Erlaubnis der AIF-Kapitalverwaltungsgesellschaft zur Verwaltung von AIF mit einer bestimmten Anlagestrategie bei. Die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 und § 331 Absatz 1 Satz 3 sind von der Bundesanstalt nicht zu überprüfen.
+(4) Liegen keine Anhaltspunkte dafür vor, dass die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des angezeigten AIF durch die AIF-Kapitalverwaltungsgesellschaft den Vorschriften dieses Gesetzes oder der Richtlinie 2011/61/EU nicht entspricht oder künftig nicht entsprechen wird, übermittelt die Bundesanstalt spätestens 20 Arbeitstage nach dem Eingang der vollständigen Anzeigeunterlagen nach Absatz 1 die vollständigen Anzeigeunterlagen an die zuständigen Stellen der anderen Mitgliedstaaten der Europäischen Union oder der anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, in denen der angezeigte AIF an professionelle Anleger vertrieben werden soll. Die Bundesanstalt fügt eine in einer in internationalen Finanzkreisen gebräuchlichen Sprache erstellte Bescheinigung nach Anhang IV der Durchführungsverordnung (EU) 2024/913 in seiner jeweils geltenden Fassung bei. Die Vorkehrungen nach § 321 Absatz 1 Satz 2 Nummer 7 und § 331 Absatz 1 Satz 3 sind von der Bundesanstalt nicht zu überprüfen.
 
 (5) Die Bundesanstalt unterrichtet die AIF-Kapitalverwaltungsgesellschaft unverzüglich über den Versand der Anzeigeunterlagen. Die AIF-Kapitalverwaltungsgesellschaft kann ab dem Datum dieser Mitteilung mit dem Vertrieb des angezeigten AIF an professionelle Anleger in dem betreffenden Mitgliedstaat der Europäischen Union oder im Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum beginnen. Falls es sich bei dem angezeigten AIF um einen EU-AIF handelt, für den eine andere Stelle als die Stelle des Mitgliedstaates der Europäischen Union oder des Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, in dem der angezeigte AIF an professionelle Anleger vertrieben werden soll, zuständig ist, teilt die Bundesanstalt zudem der für den EU-AIF zuständigen Stelle mit, dass die AIF-Kapitalverwaltungsgesellschaft mit dem Vertrieb von Anteilen oder Aktien des EU-AIF an professionelle Anleger im Aufnahmestaat der AIF-Kapitalverwaltungsgesellschaft beginnen kann.
 
@@ -6895,6 +8493,8 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 (8) Nimmt eine AIF-Kapitalverwaltungsgesellschaft ungeachtet von Absatz 7 Satz 4 eine geplante Änderung vor oder führt eine durch einen unvorhersehbaren Umstand ausgelöste Änderung dazu, dass die AIF-Kapitalverwaltungsgesellschaft oder die Verwaltung des betreffenden AIF durch die AIF-Kapitalverwaltungsgesellschaft nunmehr gegen die Vorschriften dieses Gesetzes verstoßen würde, so trifft die Bundesanstalt geeignete Maßnahmen einschließlich der Untersagung des Vertriebs des betreffenden AIF und setzt unverzüglich die zuständigen Behörden des Aufnahmestaates der AIF-Kapitalverwaltungsgesellschaft entsprechend in Kenntnis.
 
 (9) Bei zulässigen Änderungen unterrichtet die Bundesanstalt innerhalb eines Monats die zuständigen Behörden des Aufnahmestaates der AIF-Kapitalverwaltungsgesellschaft von diesen Änderungen.
+
+> (+++ § 331: Zur Anwendung vgl. § 353 Abs. 8 +++) (+++ § 331 Abs. 2 bis 4: Zur Anwendung vgl. § 332 Abs. 3, § 333 Abs. 2 u. § 334 Abs. 3 +++) (+++ § 331 Abs. 5: Zur Anwendung vgl. § 332 Abs. 3 u. § 333 Abs. 2 +++) (+++ § 331 Abs. 5 Satz 1 u. 2: Zur Anwendung vgl. § 334 Abs. 3 +++) (+++ § 331 Abs. 6 u. 7: Zur Anwendung vgl. § 332 Abs. 3, § 333 Abs. 2 u. § 334 Abs. 3 +++)
 
 ### § 331a — Widerruf des Vertriebs von EU-AIF oder inländischen AIF in anderen Staaten des Abkommens über den Europäischen Wirtschaftsraum
 
@@ -6978,7 +8578,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (1) Für AIF-Kapitalverwaltungsgesellschaften, die die Voraussetzungen nach § 2 Absatz 6 erfüllen, gelten
 
-1. die §§ 1, 2, 5 Absatz 1 und die §§ 6, 7, 7b, 13, 14, 44 Absatz 1 Nummer 1, 2, 5 bis 7, Absatz 2 und Absatz 4 bis 7 entsprechend sowie
+1. die §§ 1, 2, 5 Absatz 1 und die §§ 6, 7, 7b, 13, 14, 44 Absatz 1 Nummer 1, 2, 5 bis 7, Absatz 2 und 4 bis 9 entsprechend sowie
 
 2. die Vorschriften der Verordnung (EU) Nr. 345/2013.
 
@@ -6990,7 +8590,7 @@ Angaben über die nach § 306a getroffenen Vorkehrungen und Maßnahmen sind in d
 
 (1) Für AIF-Kapitalverwaltungsgesellschaften, die die Voraussetzungen nach § 2 Absatz 7 erfüllen, gelten
 
-1. die §§ 1, 2, 5 Absatz 1 und die §§ 6, 7, 7b, 13, 14, 44 Absatz 1 Nummer 1, 2, 5 bis 7, Absatz 2 und Absatz 4 bis 7 entsprechend sowie
+1. die §§ 1, 2, 5 Absatz 1 und die §§ 6, 7, 7b, 13, 14, 44 Absatz 1 Nummer 1, 2, 5 bis 7, Absatz 2 und 4 bis 9 entsprechend sowie
 
 2. die Vorschriften der Verordnung (EU) Nr. 346/2013.
 
@@ -7036,7 +8636,7 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 1. einer vollziehbaren Anordnung nach § 40 Absatz 1 oder 3 Satz 1, § 113 Absatz 3, § 119 Absatz 5, § 128 Absatz 4, § 147 Absatz 5 oder § 153 Absatz 5 zuwiderhandelt,
 
-2. entgegen § 20 Absatz 8 oder Absatz 9 ein Gelddarlehen gewährt oder eine in § 20 Absatz 8 genannte Verpflichtung eingeht,
+2. entgegen § 20 Absatz 8 einen Kredit vergibt oder eine dort genannte Verpflichtung eingeht,
 
 3. entgegen § 112 Absatz 2 Satz 3, den §§ 199, 221 Absatz 6, § 263 Absatz 1, § 284 Absatz 4 Satz 1 einen Kredit aufnimmt,
 
@@ -7046,7 +8646,21 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. einer vollziehbaren Anordnung nach a)§ 5 Absatz 6 Satz 2 oder Satz 14,b)§ 11 Absatz 4 Satz 1 oder Satz 2 oder Absatz 6,c)§ 19 Absatz 2 Satz 2 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit § 108 Absatz 3,d)§ 41 Satz 1 oder Satz 2 oder § 42,e)§ 311 Absatz 1 oder Absatz 3 Satz 1 Nummer 1 oderf)§ 314 Absatz 1 oder Absatz 2zuwiderhandelt, § 5 Absatz 6 Satz 2 oder Satz 14, § 11 Absatz 4 Satz 1 oder Satz 2 oder Absatz 6, § 19 Absatz 2 Satz 2 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit § 108 Absatz 3, § 41 Satz 1 oder Satz 2 oder § 42, § 311 Absatz 1 oder Absatz 3 Satz 1 Nummer 1 oder § 314 Absatz 1 oder Absatz 2
+1. einer vollziehbaren Anordnung nach
+
+a) § 5 Absatz 6 Satz 2,
+
+b) § 11 Absatz 4 Satz 1 oder Satz 2 oder Absatz 6,
+
+c) § 19 Absatz 2 Satz 2 oder Absatz 3 Satz 1, jeweils auch in Verbindung mit § 108 Absatz 3,
+
+d) § 41 Satz 1 oder Satz 2 oder § 42,
+
+e) § 311 Absatz 1 oder Absatz 3 Satz 1 Nummer 1 oder
+
+f) § 314 Absatz 1 oder Absatz 2
+
+zuwiderhandelt,
 
 1a. einer vollziehbaren Anordnung nach § 5 Absatz 8a zuwiderhandelt,
 
@@ -7068,21 +8682,41 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 10. entgegen § 34 Absatz 3, 4 oder Absatz 5 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-11. entgegen § 35 Absatz 1, 2, 4, 5 oder Absatz 6, jeweils auch in Verbindung mit der Delegierten Verordnung (EU) Nr. 231/2013, oder entgegen § 35 Absatz 9 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
+11. entgegen § 35 Absatz 1 Satz 2 oder Absatz 2, jeweils in Verbindung mit Artikel 110 Absatz 1 Unterabsatz 2 Satz 1 der Delegierten Verordnung (EU) Nr. 231/2013 in der Fassung vom 18. Oktober 2023, eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
 12. entgegen § 35 Absatz 3, auch in Verbindung mit Absatz 6, oder entgegen § 35 Absatz 7 eine dort genannte Unterlage oder einen Jahresbericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
-13. entgegen § 36 Absatz 1 Satz 1, Absatz 2, 3, 5, 6, 7, 8 oder Absatz 10 eine Aufgabe auf ein anderes Unternehmen auslagert oder entgegen Absatz 9 eine ausgelagerte Aufgabe nicht im Verkaufsprospekt auflistet,
+12a. entgegen § 35 Absatz 4 Satz 1 in Verbindung mit Artikel 110 Absatz 5 der Delegierten Verordnung (EU) 231/2013 in der Fassung vom 18. Oktober 2023 eine dort genannte Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
 
-13a. entgegen § 38 Absatz 1 Satz 2 in Verbindung mit § 26 Absatz 1 Satz 1 oder 3 des Kreditwesengesetzes, entgegen § 102 Satz 6, § 107 Absatz 3 Satz 1 oder § 121 Absatz 3 Satz 4, auch in Verbindung mit § 148 Absatz 1, oder entgegen § 136 Absatz 3 Satz 4, auch in Verbindung mit § 159 Satz 2, einen dort genannten Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht,
+12b. entgegen § 35 Absatz 4a Satz 1 die Bundesanstalt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig informiert,
+
+12c. einer vollziehbaren Anordnung nach § 35 Absatz 5 Satz 1 zuwiderhandelt,
+
+13. entgegen § 36 Absatz 2 Satz 1 oder § 44 Absatz 3 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+
+13a entgegen § 36 Absatz 3, auch in Verbindung mit § 36 Absatz 7, die Portfolioverwaltung oder das Risikomanagement auslagert oder unterauslagert,
+
+13b. entgegen § 36 Absatz 5 eine Aufgabe oder eine Dienst- oder Nebendienstleistung überträgt,
+
+13c. entgegen § 36 Absatz 9 eine Aufgabe oder eine Dienst- oder Nebendienstleistung nicht richtig oder nicht vollständig auflistet,
+
+13d. entgegen § 38 Absatz 1 Satz 2 in Verbindung mit § 26 Absatz 1 Satz 1 oder 3 des Kreditwesengesetzes, entgegen § 121 Absatz 3 Satz 4, auch in Verbindung mit § 148 Absatz 1 Satz 1, oder entgegen § 136 Absatz 3 Satz 4, auch in Verbindung mit § 159 Satz 2, einen dort genannten Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht,
 
 14. die Erlaubnis einer Kapitalverwaltungsgesellschaft gemäß § 39 Absatz 3 Nummer 1 auf Grund falscher Erklärungen oder auf sonstige rechtswidrige Weise erwirkt hat,
 
-15. entgegen § 44 Absatz 1 Nummer 4, auch in Verbindung mit der Delegierten Verordnung (EU) Nr. 231/2013, oder entgegen § 44 Absatz 8 eine Information nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
+15. entgegen § 44 Absatz 1 Satz 1 Nummer 4 in Verbindung mit Artikel 110 Absatz 1 Unterabsatz 2 Satz 1 der Delegierten Verordnung (EU) Nr. 231/2013 in der Fassung vom 18. Oktober 2023 die Bundesanstalt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig unterrichtet,
 
 15a. entgegen § 45a Absatz 5 oder § 123 Absatz 5 einen dort genannten Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
-16. entgegen a)§ 49 Absatz 1 Satz 1, auch in Verbindung mit Absatz 5 oder einer Rechtsverordnung nach Absatz 8,b)§ 49 Absatz 4 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 8, oderc)§ 49 Absatz 6 Satz 4eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht, § 49 Absatz 1 Satz 1, auch in Verbindung mit Absatz 5 oder einer Rechtsverordnung nach Absatz 8, § 49 Absatz 4 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 8, oder § 49 Absatz 6 Satz 4
+16. entgegen
+
+a) § 49 Absatz 1 Satz 1, auch in Verbindung mit Absatz 5 oder einer Rechtsverordnung nach Absatz 8,
+
+b) § 49 Absatz 4 Satz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 8, oder
+
+c) § 49 Absatz 6 Satz 4
+
+eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
 17. entgegen § 53 Absatz 1, auch in Verbindung mit Absatz 2, eine dort genannte Angabe nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
@@ -7098,7 +8732,17 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 23. entgegen § 65 Absatz 5 eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
-24. entgegen a)§ 67 Absatz 1 Satz 1 einen Jahresbericht,b)§ 101 Absatz 1 Satz 1, den §§ 103, 104 Absatz 1 Satz 1 oder § 105 Absatz 1 oder Absatz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 106 Satz 1, einen Jahresbericht, einen Halbjahresbericht, einen Zwischenbericht, einen Auflösungsbericht oder einen Abwicklungsbericht,c)§ 120 Absatz 1 Satz 2, in Verbindung mit einer Rechtsverordnung nach Absatz 8, jeweils auch in Verbindung mit § 122 Absatz 1 Satz 1 oder Absatz 2 oder § 148 Absatz 1 oder Absatz 2 Satz 1, jeweils auch in Verbindung mit § 291 Absatz 1 Nummer 2, einen Jahresabschluss, einen Lagebericht, einen Halbjahresfinanzbericht, einen Auflösungsbericht oder einen Abwicklungsbericht oderd)§ 135 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 11 Satz 1, jeweils auch in Verbindung mit § 158, auch in Verbindung mit § 291 Absatz 1 Nummer 2, einen Jahresberichtnicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstellt oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig aufstellt, § 67 Absatz 1 Satz 1 einen Jahresbericht, § 101 Absatz 1 Satz 1, den §§ 103, 104 Absatz 1 Satz 1 oder § 105 Absatz 1 oder Absatz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 106 Satz 1, einen Jahresbericht, einen Halbjahresbericht, einen Zwischenbericht, einen Auflösungsbericht oder einen Abwicklungsbericht, § 120 Absatz 1 Satz 2, in Verbindung mit einer Rechtsverordnung nach Absatz 8, jeweils auch in Verbindung mit § 122 Absatz 1 Satz 1 oder Absatz 2 oder § 148 Absatz 1 oder Absatz 2 Satz 1, jeweils auch in Verbindung mit § 291 Absatz 1 Nummer 2, einen Jahresabschluss, einen Lagebericht, einen Halbjahresfinanzbericht, einen Auflösungsbericht oder einen Abwicklungsbericht oder § 135 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 11 Satz 1, jeweils auch in Verbindung mit § 158, auch in Verbindung mit § 291 Absatz 1 Nummer 2, einen Jahresbericht
+24. entgegen
+
+a) § 67 Absatz 1 Satz 1 einen Jahresbericht,
+
+b) § 101 Absatz 1 Satz 1, den §§ 103, 104 Absatz 1 Satz 1 oder § 105 Absatz 1 oder Absatz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 106 Satz 1, einen Jahresbericht, einen Halbjahresbericht, einen Zwischenbericht, einen Auflösungsbericht oder einen Abwicklungsbericht,
+
+c) § 120 Absatz 1 Satz 2, in Verbindung mit einer Rechtsverordnung nach Absatz 8, jeweils auch in Verbindung mit § 122 Absatz 1 Satz 1 oder Absatz 2 oder § 148 Absatz 1 oder Absatz 2 Satz 1, jeweils auch in Verbindung mit § 291 Absatz 1 Nummer 2, einen Jahresabschluss, einen Lagebericht, einen Halbjahresfinanzbericht, einen Auflösungsbericht oder einen Abwicklungsbericht oder
+
+d) § 135 Absatz 1, auch in Verbindung mit einer Rechtsverordnung nach Absatz 11 Satz 1, jeweils auch in Verbindung mit § 158, auch in Verbindung mit § 291 Absatz 1 Nummer 2, einen Jahresbericht
+
+nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstellt oder nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig aufstellt,
 
 25. entgegen § 70 Absatz 5 oder § 85 Absatz 3 einen dort genannten Vermögensgegenstand wiederverwendet,
 
@@ -7126,11 +8770,11 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 37. entgegen § 163 Absatz 2 Satz 9 die Anlagebedingungen dem Publikum nicht, nicht richtig oder nicht vollständig zugänglich macht,
 
-38. entgegen § 164 Absatz 1 Satz 1 oder entgegen den §§ 165 und 166 einen dort genannten Verkaufsprospekt oder die wesentlichen Anlegerinformationen nicht, nicht richtig oder nicht vollständig erstellt oder dem Publikum nicht, nicht richtig oder nicht vollständig zugänglich macht,
+38. entgegen § 164 Absatz 1 Satz 1 oder entgegen den §§ 165 und 166 einen dort genannten Verkaufsprospekt nicht, nicht richtig oder nicht vollständig erstellt oder dem Publikum nicht, nicht richtig oder nicht vollständig zugänglich macht,
 
-39. entgegen § 164 Absatz 1 Satz 2 einen dort genannten Verkaufsprospekt oder die wesentlichen Anlegerinformationen dem Publikum zugänglich macht,
+39. entgegen § 164 Absatz 1 Satz 2 einen dort genannten Verkaufsprospekt dem Publikum zugänglich macht,
 
-40. entgegen § 164 Absatz 4 Satz 1 einen dort genannten Verkaufsprospekt oder die wesentlichen Anlegerinformationen oder entgegen § 164 Absatz 5 eine Änderung eines dort genannten Verkaufsprospekts oder der wesentlichen Anlegerinformationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bei der Bundesanstalt einreicht oder entgegen § 164 Absatz 4 Satz 2 einen dort genannten Verkaufsprospekt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig der Bundesanstalt zur Verfügung stellt,
+40. entgegen § 164 Absatz 4 Satz 1 einen dort genannten Verkaufsprospekt oder entgegen § 164 Absatz 5 eine Änderung eines dort genannten Verkaufsprospekts nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig bei der Bundesanstalt einreicht oder entgegen § 164 Absatz 4 Satz 2 einen dort genannten Verkaufsprospekt nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig der Bundesanstalt zur Verfügung stellt,
 
 41. entgegen § 170 Satz 2 einen Ausgabe- oder Rücknahmepreis oder den Nettoinventarwert nicht, nicht richtig oder nicht rechtzeitig veröffentlicht,
 
@@ -7148,7 +8792,13 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 48. entgegen § 186 Absatz 4 Satz 1, auch in Verbindung mit § 191 Absatz 1 oder Absatz 2, eine Verschmelzungsinformation der Bundesanstalt nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig einreicht,
 
-49. entgegen a)den §§ 192, 193 Absatz 1, den §§ 194, 196 Absatz 1, § 210 Absatz 1 Satz 1 oder Satz 4, Absatz 2 oder Absatz 3, § 219 Absatz 1 oder Absatz 2, § 221 Absatz 1 oder § 225 Absatz 2 Satz 2 oderb)§ 231 Absatz 1, § 234 Satz 1, § 239 oder § 261 Absatz 1einen Vermögensgegenstand erwirbt oder in einen dort genannten Vermögensgegenstand investiert, den §§ 192, 193 Absatz 1, den §§ 194, 196 Absatz 1, § 210 Absatz 1 Satz 1 oder Satz 4, Absatz 2 oder Absatz 3, § 219 Absatz 1 oder Absatz 2, § 221 Absatz 1 oder § 225 Absatz 2 Satz 2 oder § 231 Absatz 1, § 234 Satz 1, § 239 oder § 261 Absatz 1
+49. entgegen
+
+a) den §§ 192, 193 Absatz 1, den §§ 194, 196 Absatz 1, § 210 Absatz 1 Satz 1 oder Satz 4, Absatz 2 oder Absatz 3, § 219 Absatz 1 oder Absatz 2, § 221 Absatz 1 oder § 225 Absatz 2 Satz 2 oder
+
+b) § 231 Absatz 1, § 234 Satz 1, § 239 oder § 261 Absatz 1
+
+einen Vermögensgegenstand erwirbt oder in einen dort genannten Vermögensgegenstand investiert,
 
 50. entgegen den §§ 195, 234 Satz 1 oder § 253 Absatz 1 Satz 1 einen dort genannten Vermögensgegenstand oder Betrag hält,
 
@@ -7168,7 +8818,17 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 58. entgegen § 203 Satz 1 auch in Verbindung mit § 204 Absatz 1 oder Absatz 2 oder einer Rechtsverordnung nach Absatz 3, ein Pensionsgeschäft abschließt,
 
-59. entgegen a)§ 205 Satz 1, auch in Verbindung mit § 218 Satz 2, § 220 oder § 284 Absatz 1,b)§ 225 Absatz 1 Satz 3,c)§ 265 Satz 1 oderd)§ 276 Absatz 1 Satz 1einen Leerverkauf durchführt, § 205 Satz 1, auch in Verbindung mit § 218 Satz 2, § 220 oder § 284 Absatz 1, § 225 Absatz 1 Satz 3, § 265 Satz 1 oder § 276 Absatz 1 Satz 1
+59. entgegen
+
+a) § 205 Satz 1, auch in Verbindung mit § 218 Satz 2, § 220 oder § 284 Absatz 1,
+
+b) § 225 Absatz 1 Satz 3,
+
+c) § 265 Satz 1 oder
+
+d) § 276 Absatz 1 Satz 1
+
+einen Leerverkauf durchführt,
 
 60. entgegen § 206 Absatz 3 Satz 2 nicht sicherstellt, dass der Gesamtwert der Schuldverschreibungen 80 Prozent des Wertes des inländischen OGAW nicht übersteigt,
 
@@ -7306,7 +8966,17 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 (6a) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 1286/2014 des Europäischen Parlaments und des Rates vom 26. November 2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP) (ABl. L 352 vom 9.12.2014, S. 1, L 358 vom 13.12.2014, S. 50) verstößt, indem er vorsätzlich oder leichtfertig
 
-1. entgegen a)Artikel 5 Absatz 1,b)Artikel 5 Absatz 1 in Verbindung mit Artikel 6,c)Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2,d)Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3ein Basisinformationsblatt nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abfasst oder veröffentlicht, Artikel 5 Absatz 1, Artikel 5 Absatz 1 in Verbindung mit Artikel 6, Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2, Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3
+1. entgegen
+
+a) Artikel 5 Absatz 1,
+
+b) Artikel 5 Absatz 1 in Verbindung mit Artikel 6,
+
+c) Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2,
+
+d) Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3
+
+ein Basisinformationsblatt nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abfasst oder veröffentlicht,
 
 2. entgegen Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 1 ein Basisinformationsblatt nicht in der vorgeschriebenen Weise abfasst oder übersetzt,
 
@@ -7382,7 +9052,7 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 3. als für die Verwendung einer Marketing-Anzeige im Sinne von Artikel 4 verantwortliche Person nicht sicherstellt, dass die in Artikel 4 Absatz 3 genannten Angaben enthalten sind.
 
-(6h) Zuwiderhandlungen gegen die Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) durch Personen im Anwendungsbereich dieses Gesetzes können nach § 56 Absatz 5e und 6 Nummer 1 und 2 des Kreditwesengesetzes geahndet werden.
+(6h) § 56 Absatz 5e und 6 Nummer 1 und 3 des Kreditwesengesetzes gilt für Personen im Anwendungsbereich dieses Gesetzes entsprechend.
 
 (7) Die Ordnungswidrigkeit kann wie folgt geahndet werden:
 
@@ -7394,6 +9064,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 3. in den übrigen Fällen der Absätze 2 bis 6, 6b und 6g mit einer Geldbuße bis zu zweihunderttausend Euro.
 
+Über die in Satz 1 genannten Beträge hinaus kann die Ordnungswidrigkeit mit einer Geldbuße bis zur Höhe des Zweifachen des aus dem Verstoß gezogenen wirtschaftlichen Vorteils geahndet werden. Der wirtschaftliche Vorteil umfasst auch vermiedene wirtschaftliche Nachteile und kann geschätzt werden.
+
 (8) Gesamtumsatz im Sinne von Absatz 7 ist
 
 1. im Fall von Kreditinstituten, Zahlungsinstituten und Finanzdienstleistungsinstituten der sich aus dem auf das Institut anwendbaren nationalen Recht im Einklang mit Artikel 27 Nummer 1, 3, 4, 6 und 7 oder Artikel 28 Nummer B1, B2, B3, B4 und B7 der Richtlinie 86/635/EWG des Rates vom 8. Dezember 1986 über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten (ABl. L 372 vom 31.12.1986, S. 1) ergebende Gesamtbetrag, abzüglich der Umsatzsteuer und sonstigen direkt auf diese Erträge erhobenen Steuern,
@@ -7401,6 +9073,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 2. im Fall von Versicherungsunternehmen der sich aus dem auf das Versicherungsunternehmen anwendbaren nationalen Recht im Einklang mit Artikel 63 der Richtlinie 91/674/EWG des Rates vom 19. Dezember 1991 über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen (ABl. L 374 vom 31.12.1991, S. 7) ergebende Gesamtbetrag, abzüglich der Umsatzsteuer und sonstigen direkt auf diese Erträge erhobenen Steuern,
 
 3. im Übrigen der Betrag der Nettoumsatzerlöse nach Maßgabe des auf das Unternehmen anwendbaren nationalen Rechts im Einklang mit Artikel 2 Nummer 5 der Richtlinie 2013/34/EU.
+
+Handelt es sich bei der juristischen Person oder Personenvereinigung um ein Mutterunternehmen oder um eine Tochtergesellschaft, so ist anstelle des Gesamtumsatzes der juristischen Person oder Personenvereinigung der jeweilige Gesamtbetrag in dem Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Wird der Konzernabschluss für den größten Kreis von Unternehmen nicht nach den in Satz 1 genannten Vorschriften aufgestellt, ist der Gesamtumsatz nach Maßgabe der den in Satz 1 vergleichbaren Posten des Konzernabschlusses zu ermitteln. Maßgeblich ist der Jahres- oder Konzernabschluss des der Behördenentscheidung unmittelbar vorausgehenden Geschäftsjahres. Ist dieser nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorausgehende Geschäftsjahr maßgeblich. Ist auch dieser nicht verfügbar, kann der Gesamtumsatz für das der Behördenentscheidung unmittelbar vorausgehende Geschäftsjahr geschätzt werden.
 
 (9) § 17 Absatz 2 des Gesetzes über Ordnungswidrigkeiten ist nicht anzuwenden bei Verstößen gegen Gebote und Verbote im Zusammenhang mit OGAW, die in Absatz 7 Nummer 1 in Bezug genommen werden. § 30 des Gesetzes über Ordnungswidrigkeiten gilt auch für juristische Personen oder Personenvereinigungen, die über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland tätig sind. Die Verfolgung der Ordnungswidrigkeiten nach Absatz 1 bis 6 verjährt in drei Jahren.
 
@@ -7417,6 +9091,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 2. den Antrag auf Erlass eines Strafbefehls und
 
 3. die das Verfahren abschließende Entscheidung mit Begründung
+
+zu übermitteln; ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. In Verfahren wegen fahrlässig begangener Straftaten werden die in den Nummern 1 und 2 bestimmten Übermittlungen nur vorgenommen, wenn aus der Sicht der übermittelnden Stelle unverzüglich Entscheidungen oder andere Maßnahmen der Bundesanstalt geboten sind.
 
 (2) In Strafverfahren, die Straftaten nach § 339 zum Gegenstand haben, hat die Staatsanwaltschaft die Bundesanstalt bereits über die Einleitung des Ermittlungsverfahrens zu unterrichten, soweit dadurch eine Gefährdung des Ermittlungszwecks nicht zu erwarten ist. Erwägt die Staatsanwaltschaft, das Verfahren einzustellen, so hat sie die Bundesanstalt zu hören.
 
@@ -7436,6 +9112,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 3. wegen Verstößen gegen die Verordnung (EU) 2015/2365, die Verordnung (EU) 2016/1011 und die Verordnung (EU) 2022/2554 im Zusammenhang mit OGAW und AIF muss die Bundesanstalt
 
+nach Unterrichtung des Adressaten der Maßnahme oder Bußgeldentscheidung auf ihrer Internetseite bekanntmachen. In der Bekanntmachung sind Art und Charakter des Verstoßes und die für den Verstoß verantwortlichen natürlichen Personen und juristischen Personen oder Personenvereinigungen zu benennen. Betreffen die bestandskräftigen Maßnahmen oder unanfechtbar gewordenen Bußgeldentscheidungen nach Satz 1 Nummer 1 Verstöße gegen die Verordnung (EU) 2017/2402, so ist zusätzlich die verhängte Maßnahme oder Bußgeldentscheidung zu nennen.
+
 (2) Die Bekanntmachung nach Absatz 1 ist solange aufzuschieben, bis die Gründe für die Nichtbekanntmachung entfallen sind, wenn
 
 1. die Bekanntmachung der Identität der juristischen Personen oder Personenvereinigung oder der personenbezogenen Daten natürlicher Personen unverhältnismäßig wäre,
@@ -7443,6 +9121,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 2. die Bekanntmachung die Stabilität der Finanzmärkte gefährden würde oder
 
 3. die Bekanntmachung laufende Ermittlungen gefährden würde.
+
+Anstelle einer Aufschiebung kann die Bekanntmachung auf anonymisierter Basis erfolgen, wenn hierdurch ein wirksamer Schutz der Informationen nach Satz 1 Nummer 1 gewährleistet ist. Erfolgt die Bekanntmachung gemäß Satz 2 auf anonymisierter Basis und ist vorhersehbar, dass die Gründe der anonymisierten Bekanntmachung innerhalb eines überschaubaren Zeitraums wegfallen werden, so kann die Bekanntmachung der Informationen nach Satz 1 Nummer 1 entsprechend aufgeschoben werden.
 
 (3) Eine Bekanntmachung darf nicht erfolgen, wenn die Maßnahmen nach Absatz 2 nicht ausreichend sind, um eine Gefährdung der Finanzmarktstabilität auszuschließen oder die Verhältnismäßigkeit der Bekanntmachung in Ansehung des Verstoßes sicherzustellen. Zudem darf eine Bekanntmachung nach Absatz 1 Satz 1 Nummer 2 nicht erfolgen, wenn sich diese nachteilig auf die Interessen der Anleger auswirken würde.
 
@@ -7474,15 +9154,19 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 2. im Zeitraum vom 22. Juli 2014 bis zum 21. Januar 2015 auf den eingereichten, noch nicht beschiedenen Antrag auf Erlaubnis nach den §§ 20 und 22 verweist.
 
+Auf die Genehmigung der Anlagebedingungen findet § 163 Absatz 2 Satz 5 keine Anwendung. In dem Verkaufsprospekt und den wesentlichen Anlegerinformationen gemäß § 164 oder § 268 sind die Anleger drucktechnisch herausgestellt an hervorgehobener Stelle über die fehlende Erlaubnis der AIF-Kapitalverwaltungsgesellschaft und die Folgen einer unterlassenen Antragstellung oder Erlaubnisversagung hinzuweisen. Bei Spezial-AIF muss dieser Hinweis im Rahmen der Informationen gemäß § 307 erfolgen. Als neuer AIF im Sinne von Satz 1 gilt ein AIF, der nach dem 21. Juli 2013 aufgelegt wird.
+
 (4) Ein AIF gilt mit dem Zeitpunkt als aufgelegt im Sinne dieses Abschnitts, in dem mindestens ein Anleger durch den unbedingten und unbefristeten Abschluss des auf die Ausgabe eines Anteils oder einer Aktie gerichteten schuldrechtlichen Verpflichtungsgeschäfts einen Anteil oder eine Aktie des AIF gezeichnet hat.
 
 (5) AIF-Kapitalverwaltungsgesellschaften im Sinne des Absatzes 1, die weder die Voraussetzungen des § 2 Absatz 4 erfüllen noch binnen der in Absatz 1 Satz 2 vorgesehenen Frist einen Erlaubnisantrag stellen oder denen die Erlaubnis gemäß § 23 versagt wurde, können mit Zustimmung von Anlegern, die mehr als 50 Prozent der Anteile des AIF halten, die Abwicklung des inländischen AIF binnen drei Monaten nach Ablauf der in Absatz 1 Satz 2 genannten Frist oder nach Versagung der Erlaubnis dadurch abwenden, dass sie die Verwaltung auf eine AIF-Kapitalverwaltungsgesellschaft übertragen, die über eine Erlaubnis nach den §§ 20 und 22 verfügt und sich zur Übernahme der Verwaltung bereit erklärt. Die Bundesanstalt kann im öffentlichen Interesse bestimmen, dass die Verwaltung des AIF auf eine AIF-Kapitalverwaltungsgesellschaft, die über eine Erlaubnis nach den §§ 20 und 22 verfügt und sich zur Übernahme der Verwaltung bereit erklärt, übergeht. Die Verwaltung von inländischen Spezial-AIF kann auch auf EU-AIF-Verwaltungsgesellschaften übertragen werden, für welche die erforderlichen Angaben gemäß § 54 übermittelt wurden.
 
 (6) Für EU-AIF-Verwaltungsgesellschaften im Sinne des Absatzes 2, für die nicht binnen der in Absatz 2 Satz 2 vorgesehenen Frist die Angaben gemäß § 54 übermittelt wurden, gilt Absatz 5 entsprechend mit der Maßgabe, dass die Übertragung binnen drei Monaten nach Ablauf der in Absatz 2 Satz 2 genannten Frist erfolgen kann. Für EU-AIF-Verwaltungsgesellschaften, die vor dem 22. Juli 2013 inländische Publikums-AIF verwalten, und für ausländische AIF-Verwaltungsgesellschaften, die vor dem 22. Juli 2013 inländische AIF verwalten, gilt Absatz 5 entsprechend mit der Maßgabe, dass die Übertragung innerhalb von 15 Monaten nach dem 21. Juli 2013 erfolgen kann.
 
-(7) § 34 Absatz 6 ist erst ab dem 1. Januar 2017 anzuwenden.
+(7) § 34 Absatz 6 in der bis zum 30. Dezember 2026 geltenden Fassung ist erst ab dem 1. Januar 2017 anzuwenden.
 
 (8) Die Anlagebedingungen, die wesentlichen Anlegerinformationen und der Verkaufsprospekt für Publikums-AIF sind spätestens zum 18. März 2017 an die ab dem 18. März 2016 geltende Fassung dieses Gesetzes anzupassen. § 163 gilt mit der Maßgabe, dass die in § 163 Absatz 2 Satz 1 genannte Frist drei Monate beträgt. § 163 Absatz 3 und 4 Satz 2 bis 5 ist nicht anzuwenden.
+
+> (+++ § 343: Zur Anwendung vgl. § 353 Abs. 5 u. 7 +++) (+++ § 343 Abs. 5: Zur Anwendung vgl. § 345 Abs. 2 Satz 4 +++)
 
 ### § 344 — Übergangsvorschriften für ausländische AIF-Verwaltungsgesellschaften und für andere Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum
 
@@ -7504,6 +9188,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 2. inländische offene Publikums-AIF verwaltet, die vor dem 22. Juli 2013 im Sinne des § 343 Absatz 4 aufgelegt und deren Anlagebedingungen gemäß den §§ 43, 43a des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung genehmigt wurden,
 
+hat die Anlagebedingungen und gegebenenfalls die Satzung dieser inländischen offenen Publikums-AIF an die Vorschriften dieses Gesetzes anzupassen; die geänderten Anlagebedingungen müssen spätestens am 21. Juli 2014 in Kraft treten. Die für die Anpassung erforderlichen Änderungen der Anlagebedingungen müssen nur dann von der Bundesanstalt genehmigt werden, wenn es sich bei diesen Änderungen nicht um rein redaktionelle Änderungen auf Grund der Anpassungen an die Begrifflichkeiten nach diesem Gesetz handelt. Andere als die zur Anpassung der Anlagebedingungen an die Vorschriften dieses Gesetzes notwendigen Änderungen dürfen in den Anlagebedingungen nicht vorgenommen werden. Für die Genehmigung der Anlagebedingungen gilt nur § 163 Absatz 2 Satz 1 bis 4, 7 bis 10 und Absatz 4 Satz 1, 6 und 7 mit der Maßgabe, dass die in § 163 Absatz 2 Satz 1 genannte Frist zwei Monate ab Einreichung des Antrags auf Genehmigung der Anlagebedingungen beträgt. Auf rein redaktionelle Änderungen von Anlagebedingungen im Sinne des Satzes 2 ist § 163 nicht anzuwenden, jedoch gilt für die Bekanntmachung der Änderungen und deren Inkrafttreten § 163 Absatz 4 Satz 1 und 6 erster Halbsatz entsprechend; die redaktionell angepassten Anlagebedingungen sind bei der Bundesanstalt einzureichen. Der Antrag auf Genehmigung der Änderungen der Anlagebedingungen oder, falls ein solcher nach Satz 2 nicht erforderlich ist, die redaktionell angepassten Anlagebedingungen dürfen nicht nach dem Erlaubnisantrag gemäß § 22 bei der Bundesanstalt eingereicht werden. Wird der Antrag auf Genehmigung der Änderungen der Anlagebedingungen oder werden, falls ein solcher nach Satz 2 nicht erforderlich ist, die redaktionell angepassten Anlagebedingungen vor dem Erlaubnisantrag gemäß § 22 eingereicht, muss die AIF-Kapitalverwaltungsgesellschaft bei der Einreichung verbindlich gegenüber der Bundesanstalt erklären, spätestens bis zum 21. Juli 2014 einen Antrag auf Erlaubnis nach den §§ 20 und 22 zu stellen. Die Bundesanstalt ist unverzüglich über den Zeitpunkt des Inkrafttretens der Änderungen der Anlagebedingungen zu informieren. Bis zum Inkrafttreten der Änderungen der Anlagebedingungen der verwalteten inländischen offenen Publikums-AIF im Sinne des Satzes 1 Nummer 2, spätestens jedoch bis zum 21. Juli 2014, sind für diese AIF die für entsprechende Publikums-AIF geltenden Vorschriften des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung weiter anzuwenden. Die §§ 1 und 2 sowie die Vorschriften dieses Gesetzes betreffend die für Umstellung auf das neue Recht erforderlichen Anträge, Verwaltungsverfahren und Bescheide sowie die Übergangsvorschriften nach diesem Gesetz bleiben unberührt. Ab Inkrafttreten der geänderten Anlagebedingungen, spätestens jedoch ab dem 22. Juli 2014, sind auf die inländischen offenen Publikums-AIF die Vorschriften dieses Gesetzes anzuwenden.
+
 (2) Bis zum Eingang des Erlaubnisantrags nach § 22 bei der Bundesanstalt, spätestens jedoch bis zum Ablauf des 21. Juli 2014, gelten für eine AIF-Kapitalverwaltungsgesellschaft im Sinne des Absatzes 1 Satz 1 die Vorschriften des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung weiter. Absatz 1 Satz 10 gilt entsprechend. Soweit sich aus Absatz 1 Satz 9 nichts anderes ergibt, ist ab Eingang des Erlaubnisantrags nach § 22, spätestens jedoch ab dem 22. Juli 2014, dieses Gesetz vollständig auf die AIF-Kapitalverwaltungsgesellschaft im Sinne des Absatzes 1 Satz 1 anzuwenden mit der Maßgabe, dass im Hinblick auf die Verwaltung und den Vertrieb von Publikums-AIF im Sinne des Absatzes 1 Satz 1 Nummer 2 im Geltungsbereich dieses Gesetzes und so lange der Erlaubnisantrag, der bis zum 21. Juli 2014 einzureichen ist, noch nicht beschieden wurde, das Erfordernis der Erlaubnis durch den noch nicht beschiedenen vollständigen Erlaubnisantrag ersetzt wird. Haben die in Absatz 1 Satz 1 genannten AIF-Kapitalverwaltungsgesellschaften bis zum Ablauf des 21. Juli 2014 keinen Antrag auf Erlaubnis gemäß § 22 gestellt, ist § 343 Absatz 5 anzuwenden.
 
 (3) Eine AIF-Kapitalverwaltungsgesellschaft, die bei Inkrafttreten dieses Gesetzes
@@ -7511,6 +9197,8 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 1. über eine Erlaubnis als Kapitalanlagegesellschaft nach § 7 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung oder über eine Erlaubnis als Investmentaktiengesellschaft nach § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung verfügt und
 
 2. inländische offene Spezial-AIF verwaltet, die vor dem 22. Juli 2013 im Sinne des § 343 Absatz 4 aufgelegt wurden,
+
+hat die Anlagebedingungen und gegebenenfalls die Satzung dieser inländischen offenen Spezial-AIF spätestens bis zum 21. Juli 2014 an die Vorschriften dieses Gesetzes anzupassen und zusammen mit dem Erlaubnisantrag gemäß § 22 einzureichen. Absatz 1 Satz 8 und 9 und Absatz 2 gelten entsprechend.
 
 (4) Erfüllt eine AIF-Kapitalverwaltungsgesellschaft im Sinne des Absatzes 3 Satz 1 die Voraussetzungen des § 2 Absatz 4, gelten für sie und die von ihr verwalteten inländischen offenen Spezial-AIF im Sinne des Absatzes 3 Satz 1 bis zum Eingang des Antrags auf Registrierung nach § 44 bei der Bundesanstalt, spätestens jedoch bis zum 21. Juli 2014, die Vorschriften des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung weiter. Die Übergangsvorschriften, die Vorschriften zur Registrierung sowie die Befugnisse der Bundesanstalt nach diesem Gesetz bleiben unberührt. Ab dem Eingang des Antrags auf Registrierung bei der Bundesanstalt, spätestens ab dem 22. Juli 2014, sind die für diese AIF-Kapitalverwaltungsgesellschaft geltenden Vorschriften dieses Gesetzes anzuwenden.
 
@@ -7526,19 +9214,55 @@ Für Kapitalverwaltungsgesellschaften, die PEPPs im Sinne der Verordnung (EU) 20
 
 4. spätestens jedoch mit Ablauf des 21. Juli 2014.
 
+Ein Vertrieb der in Satz 1 genannten inländischen offenen Publikums-AIF nach dem 21. Juli 2014 oder, sofern die Änderungen der Anlagebedingungen nach Absatz 2 früher in Kraft treten, nach dem Inkrafttreten der Änderungen der Anlagebedingungen gemäß Absatz 2 ist nur zulässig, wenn die AIF-Kapitalverwaltungsgesellschaft bis zu dem früheren der beiden Zeitpunkte das Anzeigeverfahren nach § 316 erfolgreich durchlaufen hat. § 316 Absatz 1 bis 3 ist für das Anzeigeverfahren im Sinne des Satzes 3 mit den Maßgaben anzuwenden, dass
+
+1. die Frist nach § 316 Absatz 3 zwei Monate beträgt,
+
+2. die Vertriebsanzeige zusammen mit dem Erlaubnisantrag gemäß § 22 eingereicht werden muss,
+
+3. solange der bei der Bundesanstalt eingereichte Erlaubnisantrag gemäß § 22 noch nicht beschieden ist, das Erfordernis der Erlaubnis nach § 22 durch den bei der Bundesanstalt eingereichten, aber noch nicht beschiedenen vollständigen Erlaubnisantrag ersetzt wird.
+
+Der Vertrieb nach den Vorschriften dieses Gesetzes darf erst nach der Mitteilung nach § 316 Absatz 3 und nach Inkrafttreten der Änderungen der Anlagebedingungen fortgesetzt werden. In dem Zeitraum, in dem das Erfordernis der Erlaubnis nach § 22 durch den bei der Bundesanstalt eingereichten, aber noch nicht beschiedenen Erlaubnisantrag ersetzt wird, sind in dem Verkaufsprospekt und den wesentlichen Anlegerinformationen die Anleger drucktechnisch herausgestellt an hervorgehobener Stelle über die fehlende Erlaubnis der AIF-Kapitalverwaltungsgesellschaft und die Folgen einer Erlaubnisversagung hinzuweisen. Das Vertriebsrecht erlischt, wenn die Erlaubnis gemäß § 23 versagt wird.
+
 (7) Für eine AIF-Kapitalverwaltungsgesellschaft im Sinne des Absatzes 3 Satz 1 und den Vertrieb der von ihr verwalteten inländischen offenen Spezial-AIF im Sinne des Absatzes 3 Satz 1 Nummer 2 nach dem 21. Juli 2013 im Geltungsbereich dieses Gesetzes an professionelle oder semiprofessionelle Anleger gilt Absatz 6 entsprechend mit der Maßgabe, dass jeweils an die Stelle des § 316 der § 321 und an die Stelle von inländischen offenen Publikums-AIF inländische offene Spezial-AIF treten.
 
 (8) AIF-Verwaltungsgesellschaften, die bei Inkrafttreten dieses Gesetzes eine Anzeige nach § 139 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung oder nach § 7 Absatz 1 des Auslandsinvestmentgesetzes in der bis zum 31. Dezember 2003 geltenden Fassung erstattet haben und zum öffentlichen Vertrieb von Anteilen oder Aktien eines von ihr verwalteten AIF berechtigt sind und diese auch nach dem 21. Juli 2014 im Geltungsbereich dieses Gesetzes zu vertreiben beabsichtigen, müssen
 
-1. in Bezug auf a)EU-AIF undb)ausländische AIF,die im Geltungsbereich dieses Gesetzes an Privatanleger vertrieben werden, eine Anzeige nach § 320 an die Bundesanstalt übermitteln, EU-AIF und ausländische AIF,
+1. in Bezug auf
 
-2. in Bezug auf a)ausländische AIF undb)EU-Feeder-AIF, deren Master-AIF keine EU-AIF oder inländischen AIF sind, die von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet werden,und die im Geltungsbereich dieses Gesetzes von einer AIF-Kapitalverwaltungsgesellschaft oder einer EU-AIF-Verwaltungsgesellschaft an professionelle oder semiprofessionelle Anleger vertrieben werden, eine Anzeige nach § 329 an die Bundesanstalt übermitteln, ausländische AIF und EU-Feeder-AIF, deren Master-AIF keine EU-AIF oder inländischen AIF sind, die von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet werden,
+a) EU-AIF und
 
-3. in Bezug auf a)EU-AIF undb)EU-Feeder-AIF, deren Master-AIF ein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird,und die im Geltungsbereich dieses Gesetzes von einer EU-AIF-Verwaltungsgesellschaft an professionelle oder semiprofessionelle Anleger vertrieben werden, über die zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft eine Anzeige nach § 323 übermitteln, EU-AIF und EU-Feeder-AIF, deren Master-AIF ein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird,
+b) ausländische AIF,
 
-4. in Bezug auf a)ausländische AIF undb)EU-AIF,die im Geltungsbereich dieses Gesetzes von einer ausländischen AIF-Verwaltungsgesellschaft an professionelle oder semiprofessionelle Anleger vertrieben werden, eine Anzeige nach § 330 an die Bundesanstalt übermitteln, ausländische AIF und EU-AIF,
+die im Geltungsbereich dieses Gesetzes an Privatanleger vertrieben werden, eine Anzeige nach § 320 an die Bundesanstalt übermitteln,
+
+2. in Bezug auf
+
+a) ausländische AIF und
+
+b) EU-Feeder-AIF, deren Master-AIF keine EU-AIF oder inländischen AIF sind, die von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet werden,
+
+und die im Geltungsbereich dieses Gesetzes von einer AIF-Kapitalverwaltungsgesellschaft oder einer EU-AIF-Verwaltungsgesellschaft an professionelle oder semiprofessionelle Anleger vertrieben werden, eine Anzeige nach § 329 an die Bundesanstalt übermitteln,
+
+3. in Bezug auf
+
+a) EU-AIF und
+
+b) EU-Feeder-AIF, deren Master-AIF ein EU-AIF oder inländischer AIF ist, der von einer EU-AIF-Verwaltungsgesellschaft oder einer AIF-Kapitalverwaltungsgesellschaft verwaltet wird,
+
+und die im Geltungsbereich dieses Gesetzes von einer EU-AIF-Verwaltungsgesellschaft an professionelle oder semiprofessionelle Anleger vertrieben werden, über die zuständigen Stellen des Herkunftsmitgliedstaates der EU-AIF-Verwaltungsgesellschaft eine Anzeige nach § 323 übermitteln,
+
+4. in Bezug auf
+
+a) ausländische AIF und
+
+b) EU-AIF,
+
+die im Geltungsbereich dieses Gesetzes von einer ausländischen AIF-Verwaltungsgesellschaft an professionelle oder semiprofessionelle Anleger vertrieben werden, eine Anzeige nach § 330 an die Bundesanstalt übermitteln,
 
 5. in Bezug auf AIF, die im Geltungsbereich dieses Gesetzes von einer EU-AIF-Verwaltungsgesellschaft, die die Bedingungen nach Artikel 3 Absatz 2 der Richtlinie 2011/61/EU erfüllt, an professionelle oder semiprofessionelle Anleger vertrieben werden, eine Anzeige nach § 330a an die Bundesanstalt übermitteln.
+
+Die AIF-Verwaltungsgesellschaft darf den AIF im Sinne von Satz 1 noch bis zum Abschluss des Anzeigeverfahrens im Geltungsbereich dieses Gesetzes nach den Vertriebsvorschriften des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung vertreiben. Das Vertriebsrecht nach Satz 2 endet spätestens am 21. Juli 2014. Wird kein weiterer Vertrieb des AIF im Sinne von Satz 1 beabsichtigt, gilt § 315 entsprechend. Eine neue Vertriebsanzeige nach Satz 1 ist jederzeit möglich.
 
 (9) AIF-Verwaltungsgesellschaften, die in Bezug auf ihre EU-AIF oder ausländischen AIF nach dem 21. Juli 2014 Tätigkeiten ausüben oder ausüben lassen, die zwar nach dem Investmentgesetz in der bis zum 21. Juli 2013 geltenden Fassung nicht als öffentlicher Vertrieb galten, nach diesem Gesetz aber als Vertrieb anzusehen sind, haben, gegebenenfalls über die zuständigen Stellen des Herkunftsmitgliedstaates, eine Anzeige nach den §§ 320, 323, 329, 330 oder 330a zu übermitteln. Absatz 8 Satz 2, 3 und 5 gilt entsprechend.
 
@@ -7588,6 +9312,8 @@ Gemischte Sondervermögen oder Gemischte Investmentaktiengesellschaften, die vor
 
 4. Anteile oder Aktien an mit Nummer 2 oder 3 vergleichbaren EU-AIF oder ausländischen AIF
 
+unter Einhaltung der Anlagegrenzen, der zusätzlichen Angaben im Verkaufsprospekt und in den Vertragsbedingungen gemäß § 84 Absatz 2, 3 in Verbindung mit § 113 Absatz 3 und 4 Satz 2 und 3, in Verbindung mit § 117 Absatz 1 Satz 2, in Verbindung mit § 118 Satz 2 sowie § 85 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung erworben haben, dürfen diese gehaltenen Anteile oder Aktien abweichend von § 219 auch nach dem 21. Juli 2013 weiter halten. Auf die Verwaltung von Gemischten Investmentvermögen im Sinne des Satzes 1 Nummer 1 oder 4, deren Vertragsbedingungen es erlauben, die Mittel zu mehr als 50 Prozent des Wertes des Vermögens des Gemischten Investmentvermögens in Anteile an Immobilien-Sondervermögen in Form von Publikumsinvestmentvermögen sowie in Anteile an vergleichbaren EU-AIF oder ausländischen AIF anzulegen, ist § 255 Absatz 3 und 4 anzuwenden, solange die Anteile nach Satz 1 Nummer 1 oder Nummer 4 weiter gehalten werden. Im Übrigen gelten für diese Gemischten Investmentvermögen im Sinne des Satzes 1 die Vorschriften dieses Gesetzes einschließlich der Übergangsvorschriften.
+
 ### § 349 — Besondere Übergangsvorschriften für Sonstige Sondervermögen und Sonstige Investmentaktiengesellschaften
 
 Sonstige Sondervermögen oder Sonstige Investmentaktiengesellschaften, die vor dem 22. Juli 2013 gemäß den §§ 90g bis 90k des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung aufgelegt wurden und die zu diesem Zeitpunkt
@@ -7602,6 +9328,8 @@ Sonstige Sondervermögen oder Sonstige Investmentaktiengesellschaften, die vor d
 
 5. Beteiligungen an Unternehmen, sofern der Verkehrswert der Beteiligungen ermittelt werden kann,
 
+unter Einhaltung der Anlagegrenzen, der zusätzlichen Angaben im Verkaufsprospekt und in den Vertragsbedingungen gemäß § 90h Absatz 2 in Verbindung mit § 113 Absatz 3 und 4 Satz 2 und 3, § 90h Absatz 3 und 4, § 90j Absatz 2 Nummer 1, § 117 Absatz 1 Satz 2 sowie § 118 Satz 2 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung erworben haben, dürfen diese gehaltenen Anteile, Aktien oder Beteiligungen abweichend von § 221 auch nach dem 21. Juli 2013 weiter halten. Im Übrigen gelten für die Sonstigen Investmentvermögen im Sinne des Satzes 1 die Vorschriften dieses Gesetzes einschließlich der Übergangsvorschriften.
+
 ### § 350 — Besondere Übergangsvorschriften für Hedgefonds und offene Spezial-AIF
 
 (1) Für eine AIF-Kapitalverwaltungsgesellschaft, die bei Inkrafttreten dieses Gesetzes
@@ -7609,6 +9337,8 @@ Sonstige Sondervermögen oder Sonstige Investmentaktiengesellschaften, die vor d
 1. über eine Erlaubnis als Kapitalanlagegesellschaft nach § 7 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung oder über eine Erlaubnis als Investmentaktiengesellschaft nach § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung verfügt und
 
 2. Sondervermögen oder Investmentaktiengesellschaften mit zusätzlichen Risiken im Sinne des § 112 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung verwaltet, die vor dem 22. Juli 2013 aufgelegt im Sinne des § 343 Absatz 4 wurden, an Privatanleger vertrieben werden durften und deren Anlagebedingungen gemäß den §§ 43, 43a des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung genehmigt wurden,
+
+gilt § 345 Absatz 1 und 2 entsprechend mit der Maßgabe, dass in § 345 Absatz 1 Satz 11 an die Stelle des Begriffs „Publikums-AIF“ der Begriff „Spezial-AIF“ tritt und ein Vertrieb an Privatanleger oder ein Erwerb der Anteile oder Aktien durch Privatanleger ab dem 22. Juli 2013 nicht mehr zulässig ist, soweit sich aus Satz 2 nichts anderes ergibt. Solange Anteile oder Aktien von Privatanlegern gehalten werden, gelten abweichend von § 345 Absatz 1 Satz 11 ab Inkrafttreten der Änderungen der Anlagebedingungen die §§ 112, 116 und 118 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung entsprechend, sofern sie Sondervermögen oder Investmentaktiengesellschaften mit zusätzlichen Risiken im Sinne des § 112 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung betreffen; ein Vertrieb an oder ein Erwerb durch Privatanleger ist ausgeschlossen. Solange Anteile oder Aktien von Privatanlegern gehalten werden, gelten ferner die §§ 162, 163 und 297, soweit sich diese Vorschriften auf Anleger beziehen, und die §§ 300, 301, 305 und 306 im Hinblick auf diejenigen Privatanleger, die noch Anteile oder Aktien halten.
 
 (2) Werden Anteile oder Aktien von inländischen offenen Spezial-AIF im Sinne des § 345 Absatz 3 Satz 1 Nummer 2, die von einer AIF-Kapitalverwaltungsgesellschaft im Sinne von § 345 Absatz 3 Satz 1 Nummer 1 verwaltet werden, von Privatanlegern gehalten, die diese Anteile oder Aktien vor dem 22. Juli 2013 erworben haben, so dürfen diese Privatanleger diese vor dem 22. Juli 2013 erworbenen Anteile oder Aktien auch nach dem 22. Juli 2013 weiter halten, bis sie diese Anteile oder Aktien zurückgeben, ohne dass sich die Qualifikation des Investmentvermögens als inländischer Spezial-AIF nach § 1 Absatz 6 ändert.
 
@@ -7619,6 +9349,8 @@ Sonstige Sondervermögen oder Sonstige Investmentaktiengesellschaften, die vor d
 1. nicht über eine Erlaubnis als Kapitalanlagegesellschaft nach § 7 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung oder eine Erlaubnis als Investmentaktiengesellschaft nach § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung verfügt und
 
 2. inländische offene Publikums-AIF verwaltet, die vor dem 22. Juli 2013 aufgelegt im Sinne des § 343 Absatz 4 wurden,
+
+hat die Anlagebedingungen, Satzungen oder Gesellschaftsverträge dieser inländischen offenen Publikums-AIF an die Vorschriften dieses Gesetzes anzupassen; die geänderten Anlagebedingungen müssen spätestens am 21. Juli 2014 in Kraft treten. Für die Genehmigung der Anlagebedingungen gilt nur § 163 Absatz 2 Satz 1 bis 4, 7 bis 10 und Absatz 4. Der Antrag auf Genehmigung der Anlagebedingungen darf nicht nach dem Erlaubnisantrag gemäß § 22 bei der Bundesanstalt eingereicht werden. Wird der Antrag auf Genehmigung der Änderungen der Anlagebedingungen vor dem Erlaubnisantrag gemäß § 22 eingereicht, muss die AIF-Kapitalverwaltungsgesellschaft bei der Einreichung verbindlich gegenüber der Bundesanstalt erklären, spätestens bis zum 21. Juli 2014 einen Antrag auf Erlaubnis nach den §§ 20 und 22 zu stellen. Ab Inkrafttreten der Anlagebedingungen, spätestens jedoch ab dem 22. Juli 2014, finden auf diese inländischen offenen Publikums-AIF die für sie nach diesem Gesetz geltenden Vorschriften Anwendung. Die §§ 1 und 2 sowie die Vorschriften dieses Gesetzes betreffend die für Umstellung auf das neue Recht erforderlichen Anträge, Verwaltungsverfahren und Bescheide sowie die Übergangsvorschriften nach diesem Gesetz bleiben bis zu dem in Satz 5 genannten Zeitpunkt unberührt.
 
 (2) Soweit sich aus Absatz 1 Satz 5 nichts anderes ergibt, ist ab Eingang des Erlaubnisantrags nach § 22 bei der Bundesanstalt dieses Gesetz vollständig auf die AIF-Kapitalverwaltungsgesellschaft mit der Maßgabe anzuwenden, dass im Hinblick auf die Verwaltung und den Vertrieb von Publikums-AIF im Sinne des Satzes 1 Nummer 2 im Geltungsbereich dieses Gesetzes und solange der Erlaubnisantrag, der bis zum 21. Juli 2014 einzureichen ist, noch nicht beschieden wurde, das Erfordernis der Erlaubnis durch den noch nicht beschiedenen vollständigen Erlaubnisantrag ersetzt wird. Absatz 1 Satz 6 gilt entsprechend.
 
@@ -7631,6 +9363,8 @@ Sonstige Sondervermögen oder Sonstige Investmentaktiengesellschaften, die vor d
 1. offene EU-AIF oder offene ausländische AIF verwalten, die keine ausländischen Investmentvermögen im Sinne des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung sind und im Inland vor dem 22. Juli 2013 vertrieben werden durften, und
 
 2. ab dem 22. Juli 2013 Tätigkeiten ausüben oder ausüben lassen, die nach diesem Gesetz als Vertrieb eines Investmentvermögens anzusehen sind,
+
+übermitteln, gegebenenfalls über die zuständigen Stellen des Herkunftsmitgliedstaates, eine Anzeige nach den §§ 320, 323, 329, 330 oder 330a. § 345 Absatz 8 Satz 2, 3 und 5 gilt entsprechend mit der Maßgabe, dass an die Stelle der Wörter „nach den Vertriebsvorschriften des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung“ die Wörter „nach den Vertriebsvorschriften, die für diese Investmentvermögen vor dem 22. Juli 2013 anwendbar waren“ treten.
 
 ### § 352 — Übergangsvorschrift zu § 127 des Investmentgesetzes
 
@@ -7666,11 +9400,15 @@ Abweichend von § 1 Absatz 4 Nummer 2 und Absatz 5 sind geschlossene AIF im Sinn
 
 2. zwischen dem 22. Juli 2013 und dem 19. Juli 2014 nach den Vorschriften dieses Gesetzes im Sinne von § 343 Absatz 4 aufgelegt wurden.
 
+Abweichend von Satz 1 gelten sie als offene Investmentvermögen im Sinne von § 30, anstelle der §§ 272 und 286 Absatz 2 gilt für die Häufigkeit der Bewertung der Vermögensgegenstände und die Berechnung des Nettoinventarwertes je Anteil oder Aktie § 217 Absatz 1 und 2 entsprechend und § 161 Absatz 1 ist nicht anzuwenden.
+
 (10) Die einem inländischen AIF, der
 
 1. nicht die Voraussetzungen von Artikel 1 Absatz 3 der Delegierten Verordnung (EU) Nr. 694/2014 erfüllt und
 
 2. die Voraussetzungen von § 1 Absatz 5 dieses Gesetzes in seiner bis zum 18. Juli 2014 geltenden Fassung erfüllt,
+
+vor dem 19. Juli 2014 erteilte Genehmigung von Anlagebedingungen gemäß § 268 oder mitgeteilte Vertriebsfreigabe gemäß § 316 Absatz 3 oder § 321 Absatz 3 erlöschen am 19. Juli 2014, wenn der inländische AIF nicht vor dem 19. Juli 2014 im Sinne von § 343 Absatz 4 aufgelegt wurde. Der Antrag einer AIF-Kapitalverwaltungsgesellschaft, der auf eine Genehmigung der Anlagebedingungen eines inländischen AIF im Sinne von Satz 1 durch die Bundesanstalt nach diesem Gesetz in der bis zum 18. Juli 2014 geltenden Fassung gerichtet ist und der vor dem 19. Juli 2014 bei der Bundesanstalt eingegangen ist, jedoch bis zum Ablauf des 18. Juli 2014 noch nicht genehmigt war, gilt als am 19. Juli 2014 gestellter Antrag auf Genehmigung der Anlagebedingungen nach diesem Gesetz in der ab 19. Juli 2014 geltenden Fassung. Sofern erforderliche Angaben oder Dokumente fehlen, hat die Bundesanstalt diese nachzufordern.
 
 (11) Inländische AIF, die
 
@@ -7680,11 +9418,15 @@ Abweichend von § 1 Absatz 4 Nummer 2 und Absatz 5 sind geschlossene AIF im Sinn
 
 3. vor dem 19. Juli 2014 im Sinne von § 343 Absatz 4 aufgelegt wurden,
 
+gelten auch in den übrigen Vorschriften dieses Gesetzes als geschlossene AIF, wenn ihre Anlagebedingungen und gegebenenfalls die Satzung oder der Gesellschaftsvertrag der AIF an die Voraussetzungen nach Artikel 1 Absatz 5 der Delegierten Verordnung (EU) Nr. 694/2014 angepasst werden und die Anpassungen spätestens am 19. Januar 2015 in Kraft treten. Abweichend von Satz 1 gelten sie als offene Investmentvermögen im Sinne von § 30, anstelle der §§ 272 und 286 Absatz 2 gilt für die Häufigkeit der Bewertung der Vermögensgegenstände und die Berechnung des Nettoinventarwertes je Anteil oder Aktie § 217 Absatz 1 und 2 entsprechend und § 161 Absatz 1 ist nicht anzuwenden. Die vor dem 19. Juli 2015 erteilte Genehmigung von Anlagebedingungen nach § 268 oder mitgeteilte Vertriebsfreigabe gemäß § 316 Absatz 3 oder § 321 Absatz 3 erlöschen am 19. Januar 2015, wenn die nach Satz 1 geänderten Anlagebedingungen und gegebenenfalls die Satzung oder der Gesellschaftsvertrag der AIF nicht bis zum 19. Januar 2015 in Kraft getreten sind. Bis zum 19. Januar 2015 sind die Anleger in dem Verkaufsprospekt und den wesentlichen Anlegerinformationen drucktechnisch herausgestellt an hervorgehobener Stelle auf die notwendige Anpassung der Rückgaberechte an die Anforderungen in Artikel 1 Absatz 5 der der Delegierten Verordnung (EU) Nr. 694/2014 und die Folgen einer unterbliebenen Anpassung hinzuweisen. Bei Spezial-AIF muss dieser Hinweis im Rahmen der Informationen gemäß § 307 erfolgen.
+
 (12) Für den Vertrieb von geschlossenen EU-AIF und ausländischen geschlossenen AIF, die
 
 1. nicht die Voraussetzungen von Artikel 1 Absatz 3 der Delegierten Verordnung (EU) Nr. 694/2014 erfüllen und
 
 2. zwischen dem 22. Juli 2013 und dem 19. Juli 2014 eine Vertriebsberechtigung nach den Vorschriften dieses Gesetzes erhalten haben,
+
+an Privatanleger im Inland gelten die Vorschriften für den Vertrieb von geschlossenen AIF nach diesem Gesetz.
 
 (13) Für den Vertrieb von EU-AIF und ausländischen AIF, die
 
@@ -7693,6 +9435,8 @@ Abweichend von § 1 Absatz 4 Nummer 2 und Absatz 5 sind geschlossene AIF im Sinn
 2. die Voraussetzungen von § 1 Absatz 5 dieses Gesetzes in seiner bis zum 18. Juli 2014 geltenden Fassung erfüllen und
 
 3. zwischen dem 22. Juli 2013 und dem 19. Juli 2014 eine Vertriebsberechtigung nach den Vorschriften dieses Gesetzes erhalten haben,
+
+an Privatanleger im Inland gelten die Vorschriften für den Vertrieb von geschlossenen AIF nach diesem Gesetz, wenn die Anlagebedingungen und gegebenenfalls die Satzung oder der Gesellschaftsvertrag der AIF an die Voraussetzungen nach Artikel 1 Absatz 5 der Delegierten Verordnung (EU) Nr. 694/2014 angepasst werden und die in Kraft getretene Anpassung der Bundesanstalt bis spätestens 19. Januar 2015 angezeigt wird; andernfalls erlischt die Vertriebsberechtigung für diese AIF am 19. Januar 2015. Absatz 11 Satz 5 gilt entsprechend.
 
 > (+++ § 353: Zur Anwendung vgl. § 353 Abs. 5 +++)
 
@@ -7740,6 +9484,8 @@ Die §§ 45 und 48 in der Fassung des Bilanzrichtlinie-Umsetzungsgesetzes vom 17
 
 2. gemäß § 81 Absatz 4 des Investmentgesetzes in der Fassung vom 5. April 2011
 
+erloschen ist und das Immobilien-Sondervermögen gemäß § 39 Absatz 2 des Investmentgesetzes abgewickelt und an die Anleger verteilt wird, sofern der Übergang des Immobilien-Sondervermögens auf die Verwahrstelle erst ab dem 31. Dezember 2015 erfolgt ist.
+
 ### § 358 — Übergangsvorschriften zu § 95 Absatz 2 und § 97 Absatz 1
 
 (1) Für in Sammelverwahrung befindliche Inhaberanteilscheine und noch nicht fällige Gewinnanteilscheine kann eine Auslieferung einzelner Wertpapiere auf Grund der §§ 7 und 8 des Depotgesetzes nicht verlangt werden.
@@ -7779,3 +9525,25 @@ Die §§ 12, 160 und 353 in der ab dem 1. August 2022 geltenden Fassung sind ers
 ### § 365 — Übergangsvorschrift zum Finanzmarktdigitalisierungsgesetz
 
 § 38 Absatz 3 Satz 2 Nummer 9, § 121 Absatz 3 Satz 1 Nummer 2 Buchstabe h und § 136 Absatz 3 Satz 2 Nummer 8 sind erstmals anzuwenden auf Rechnungslegungsunterlagen für ein nach dem 31. Dezember 2024 beginnendes Geschäftsjahr.
+
+### § 366 — Übergangsvorschrift zum Fondsrisikobegrenzungsgesetz
+
+(1) Die Anlagebedingungen und der Verkaufsprospekt für inländische OGAW oder inländische offene Publikums-AIF sind zum 16. April 2026 an die ab dem 16. April 2026 geltende Fassung dieses Gesetzes anzupassen. Der Antrag auf Genehmigung der geänderten Anlagebedingungen darf neben redaktionellen nur solche Änderungen der Anlagebedingungen beinhalten, die für eine Anpassung an die Anforderungen der ab dem 16. April 2026 geltenden Fassung dieses Gesetzes erforderlich sind. § 163 Absatz 3 und 4 Satz 2 bis 5 sowie § 298 Absatz 2 Nummer 3 ist nicht anzuwenden. Die Anlagebedingungen und die Informationen nach § 307 Absatz 1 und 2 für inländische offene Spezial-AIF sind zum 16. April 2026 an die ab dem 16. April 2026 geltende Fassung dieses Gesetzes anzupassen.
+
+(2) § 35 Absatz 1, 2, 5 Satz 1 und Absatz 9 in der ab dem 16. April 2026 geltenden Fassung und § 36 Absatz 3a sind erstmals ab dem 16. April 2027 anzuwenden. Bis zum 15. April 2027 findet weiterhin § 35 Absatz 1, 2, 5 Satz 1 und Absatz 9 in der bis zum 15. April 2026 geltenden Fassung Anwendung.
+
+(3) § 139 Satz 2 in der ab dem 16. April 2026 geltenden Fassung ist in Bezug auf die entsprechende Geltung von § 95 erstmals ab dem 16. April 2028 anzuwenden.
+
+(4) Verwaltungsgesellschaften nach § 163 Absatz 1 Satz 2 können in den Verträgen mit Anlegern, in denen sie sich das Recht vorbehalten haben, den Vertrag einseitig zu ändern (Vorbehaltsklauseln), diese Vorbehaltsklauseln durch Erklärung gegenüber den Anlegern bis zum 1. Oktober 2027 gegen eine andere von der Bundesanstalt genehmigte Vorbehaltsklausel austauschen.
+
+### § 367 — Übergangsvorschrift zu den §§ 29a und 30 Absatz 3a
+
+(1) Bei AIF-Kapitalverwaltungsgesellschaften, die AIF, welche Kredite vergeben, verwalten, die vor dem 15. April 2024 aufgelegt wurden, wird bis zum 16. April 2029 davon ausgegangen, dass sie die Vorgaben von § 29a Absatz 3 bis 6 und § 30 Absatz 3a einhalten.
+
+(2) Wenn der Nominalwert der von einem AIF an einen einzelnen Kreditnehmer vergebenen Kredite oder das Leverage eines AIF über den in § 29a Absatz 3 und 5 genannten Obergrenzen liegt, dürfen die AIF-Kapitalverwaltungsgesellschaften, die diese AIF verwalten, diesen Wert oder dieses Leverage bis zum 16. April 2029 nicht erhöhen. Liegt der Nominalwert der von einem AIF an einen einzelnen Kreditnehmer vergebenen Kredite oder das Leverage eines AIF unter den in § 29a Absatz 3 und 5 genannten Obergrenzen, dürfen AIF-Kapitalverwaltungsgesellschaften, die diese AIF verwalten, diesen Wert oder dieses Leverage nicht über diese Obergrenzen hinaus erhöhen.
+
+(3) Bei AIF-Kapitalverwaltungsgesellschaften, die AIF, welche Kredite vergeben, verwalten, die vor dem 15. April 2024 aufgelegt wurden und die nach dem 15. April 2024 kein zusätzliches Kapital aufnehmen, wird davon ausgegangen, dass sie die Vorgaben von § 29a Absatz 3 bis 6 und § 30 Absatz 3a in Bezug auf diese AIF einhalten.
+
+(4) Ungeachtet der Absätze 1 bis 3 kann sich eine AIF-Kapitalverwaltungsgesellschaft, die AIF, welche Kredite vergeben, verwaltet, die vor dem 15. April 2024 aufgelegt wurden, dafür entscheiden, § 29a Absatz 3 bis 6 und § 30 Absatz 3a zu befolgen, sofern die Bundesanstalt davon in Kenntnis gesetzt wird.
+
+(5) Wenn AIF vor dem 15. April 2024 Kredite vergeben haben, können die AIF-Kapitalverwaltungsgesellschaften diese AIF weiterhin verwalten, ohne § 29 Absatz 3 Nummer 4 und § 29a Absatz 7 bis 10 sowie § 29b in Bezug auf diese Kredite einzuhalten.

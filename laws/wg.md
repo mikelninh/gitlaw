@@ -10,8 +10,7 @@
 
 Die Reichsregierung hat zur Durchführung der Abkommen zur Vereinheitlichung des Wechselrechts (Reichsgesetzbl. 1933 II S. 377) das folgende Gesetz beschlossen, das hiermit verkündet wird:
 
-## Erster Abschnitt: Ausstellung und Form des
-gezogenen Wechsels
+## Erster Abschnitt: Ausstellung und Form des gezogenen Wechsels
 
 ### Art 1
 
@@ -249,7 +248,13 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 ### Art 33
 
-(1) Ein Wechsel kann gezogen werden auf Sicht; auf eine bestimmte Zeit nach Sicht; auf eine bestimmte Zeit nach der Ausstellung; auf einen bestimmten Tag.
+(1) Ein Wechsel kann gezogen werden auf Sicht;
+
+auf eine bestimmte Zeit nach Sicht;
+
+auf eine bestimmte Zeit nach der Ausstellung;
+
+auf einen bestimmten Tag.
 
 (2) Wechsel mit anderen oder mit mehreren aufeinanderfolgenden Verfallzeiten sind nichtig.
 
@@ -327,8 +332,7 @@ Der Wechsel kann von dem Inhaber oder von jedem, der den Wechsel auch nur in Hä
 
 Wird der Wechsel nicht innerhalb der in Artikel 38 bestimmten Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.
 
-## Siebenter Abschnitt: Rückgriff mangels Annahme
-und mangels Zahlung
+## Siebenter Abschnitt: Rückgriff mangels Annahme und mangels Zahlung
 
 ### Art 43
 
@@ -434,7 +438,13 @@ Bei dem Rückgriff nach einer Teilannahme kann derjenige, der den nicht angenomm
 
 ### Art 53
 
-(1) Mit der Versäumung der Fristen für die Vorlegung eines Wechsels, der auf Sicht oder auf eine bestimmte Zeit nach Sicht lautet, für die Erhebung des Protestes mangels Annahme oder mangels Zahlung, für die Vorlegung zur Zahlung im Falle des Vermerkes "ohne Kosten"
+(1) Mit der Versäumung der Fristen für die Vorlegung eines Wechsels, der auf Sicht oder auf eine bestimmte Zeit nach Sicht lautet,
+
+für die Erhebung des Protestes mangels Annahme oder mangels Zahlung,
+
+für die Vorlegung zur Zahlung im Falle des Vermerkes "ohne Kosten"
+
+verliert der Inhaber seine Rechte gegen die Indossanten, den Aussteller und alle anderen Wechselverpflichteten, mit Ausnahme des Annehmers.
 
 (2) Versäumt der Inhaber die vom Aussteller für die Vorlegung zur Annahme vorgeschriebene Frist, so verliert er das Recht, mangels Annahme und mangels Zahlung Rückgriff zu nehmen, sofern nicht der Wortlaut des Vermerkes ergibt, daß der Aussteller nur die Haftung für die Annahme hat ausschließen wollen.
 
@@ -634,6 +644,24 @@ Der eigene Wechsel enthält:
 
 (1) Für den eigenen Wechsel gelten, soweit sie nicht mit seinem Wesen in Widerspruch stehen, die für den gezogenen Wechsel gegebenen Vorschriften über
 
+das Indossament (Artikel 11 bis 20),
+
+den Verfall (Artikel 33 bis 37),
+
+die Zahlung (Artikel 38 bis 42),
+
+den Rückgriff mangels Zahlung (Artikel 43 bis 50, 52 bis 54),
+
+die Ehrenzahlung (Artikel 55, 59 bis 63),
+
+die Abschriften (Artikel 67 und 68),
+
+die Änderungen (Artikel 69),
+
+die Verjährung (Artikel 70 und 71),
+
+die Feiertage, die Fristenberechnung und das Verbot der Respekttage (Artikel 72 bis 74).
+
 (2) Ferner gelten für den eigenen Wechsel die Vorschriften über gezogene Wechsel, die bei einem Dritten oder an einem von dem Wohnort des Bezogenen verschiedenen Ort zahlbar sind (Artikel 4 und 27), über den Zinsvermerk (Artikel 5), über die Abweichungen bei der Angabe der Wechselsumme (Artikel 6), über die Folgen einer ungültigen Unterschrift (Artikel 7) oder die Unterschrift einer Person, die ohne Vertretungsbefugnis handelt oder ihre Vertretungsbefugnis überschreitet (Artikel 8), und über den Blankowechsel (Artikel 10).
 
 (3) Ebenso finden auf den eigenen Wechsel die Vorschriften über die Wechselbürgschaft Anwendung (Artikel 30 bis 32); im Falle des Artikels 31 Abs. 4 gilt die Wechselbürgschaft, wenn die Erklärung nicht angibt, für wen sie geleistet wird, für den Aussteller des eigenen Wechsels.
@@ -734,8 +762,7 @@ Proteste sollen in der Zeit von neun Uhr vormittags bis sechs Uhr abends erhoben
 
 (2) Gegen die Indossanten, deren wechselmäßige Verbindlichkeit erloschen ist, findet ein solcher Anspruch nicht statt.
 
-## Dritter Abschnitt: Abhanden gekommene Wechsel
-und Protesturkunden
+## Dritter Abschnitt: Abhanden gekommene Wechsel und Protesturkunden
 
 ### Art 90
 

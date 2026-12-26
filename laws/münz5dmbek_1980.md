@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5
-Deutschen Mark (Otto Hahn-Gedenkmünze)
+# Bekanntmachung über die Ausprägung von Bundesmünzen im Nennwert von 5 Deutschen Mark (Otto Hahn-Gedenkmünze)
 
 **Abkürzung:** Münz5DMBek 1980
 **Ausfertigungsdatum:** 1980-07-28
@@ -20,11 +19,21 @@ Deutschen Mark (Otto Hahn-Gedenkmünze)
 
 (6) Unter dieser Darstellung befindet sich die Aufschrift:
 
+"OTTO HAHN
+
+1879-1968".
+
 (7) Die Wertseite trägt im oberen Teil einen Adler, darunter die Aufschrift:
+
+"BUNDESREPUBLIK DEUTSCHLAND
+
+5 DEUTSCHE MARK 1979".
 
 (8) Die Jahreszahl "1979" befindet sich links, das Münzzeichen "G" der Staatlichen Münze Karlsruhe rechts von der Wertziffer 5.
 
 (9) Der glatte Münzrand enthält die vertiefte Inschrift:
+
+"ERSTE SPALTUNG DES URANKERNS 1938".
 
 (10) Der Entwurf der Münze stammt von Herrn Helmut Stromsky, Esslingen.
 
@@ -34,4 +43,10 @@ Deutschen Mark (Otto Hahn-Gedenkmünze)
 
 ### Schlußformel
 
+Der Bundesminister der Finanzen
+
 ### (XXXX) — Abbildung der Münze
+
+(Inhalt: nicht darstellbare Abbildung)
+
+Fundstelle: BGBl I 1980, 1135

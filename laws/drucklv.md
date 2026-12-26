@@ -8,6 +8,35 @@
 
 ### Inhaltsverzeichnis
 
+| § 1 | Geltungsbereich |
+| --- | --- |
+| § 2 | Begriffsbestimmungen |
+| § 3 | Anzeige |
+| § 4 | Allgemeine Anforderungen |
+| § 5 | Weitergehende Anforderungen |
+| § 6 | Ausnahmebewilligung |
+| § 7 | Prüfung durch Sachverständige |
+| § 8 | (weggefallen) |
+| § 9 | Beschäftigungsverbot |
+| § 10 | Ärztliche Untersuchung |
+| § 11 | Weitere ärztliche Maßnahmen |
+| § 12 | Allgemeine Aufgaben und Erreichbarkeit des ermächtigten Arztes |
+| § 13 | Ermächtigte Ärzte |
+| § 14 | Veranlassung der ärztlichen Maßnahmen |
+| § 15 | (weggefallen) |
+| § 16 | (weggefallen) |
+| § 17 | Krankendruckluftkammern, Erholungsräume und sanitäre Einrichtungen |
+| § 18 | Bestellung von Fachkräften |
+| § 19 | Nachweise |
+| § 20 | Belehrung der Arbeitnehmer |
+| § 21 | Ausschleusungs- und Wartezeiten |
+| § 22 | Straftaten und Ordnungswidrigkeiten nach dem Arbeitsschutzgesetz |
+| § 22a | Ordnungswidrigkeit nach dem Jugendarbeitsschutzgesetz |
+| § 23 | Ordnungswidrigkeiten nach dem Arbeitszeitgesetz |
+| § 24 | (weggefallen) |
+| § 25 | (weggefallen) |
+| § 26 | Inkrafttreten |
+
 ### Eingangsformel
 
 Auf Grund
@@ -19,6 +48,8 @@ Auf Grund
 3. des § 37 Abs. 2 des Jugendarbeitsschutzgesetzes vom 9. August 1960 (Bundesgesetzbl. I S. 665), zuletzt geändert durch Artikel 75 des Ersten Gesetzes zur Reform des Strafrechts vom 25. Juni 1969 (Bundesgesetzbl. I S. 645),
 
 4. des § 4 Abs. 4 des Mutterschutzgesetzes in der Fassung der Bekanntmachung vom 18. April 1968 (Bundesgesetzbl. I S. 315), geändert durch Artikel 127 des Einführungsgesetzes zum Gesetz über Ordnungswidrigkeiten vom 24. Mai 1968 (Bundesgesetzbl. I S. 503),
+
+in Verbindung mit Artikel 129 Abs. 1 des Grundgesetzes wird mit Zustimmung des Bundesrates verordnet:
 
 ### § 1 — Geltungsbereich
 
@@ -64,6 +95,18 @@ Auf Grund
 
 8. (weggefallen)
 
+Ihr sind als Unterlagen beizufügen:
+
+1. eine behördlich beglaubigte Abschrift der Befähigungsscheine nach § 18 Abs. 2 und des nach § 20 Abs. 2 vorgesehenen Merkblatts,
+
+2. einen Lageplan der Arbeitsstelle,
+
+3. eine Beschreibung der Arbeitsweise bei den Arbeiten in Druckluft,
+
+4. Beschreibung und Übersichtszeichnungen der Arbeitskammer, der Schleusen und der Verdichteranlagen,
+
+5. Angaben über die Einrichtungen nach § 17 Abs. 1.
+
 (3) Sind nach Erstattung der Anzeige Veränderungen gegenüber dem Inhalt der Anzeige oder der Unterlagen eingetreten oder vorgesehen, ist dies der zuständigen Behörde unverzüglich schriftlich oder elektronisch anzuzeigen.
 
 (4) Erfolgt die Anzeige nach Absatz 1 oder nach Absatz 3 elektronisch, kann die zuständige Behörde Mehrfertigungen sowie die Übermittlung der beizufügenden Unterlagen auch in schriftlicher Form verlangen.
@@ -92,17 +135,39 @@ Die zuständige Behörde kann von den Vorschriften des § 4 Abs. 1, § 9 Abs. 1,
 
 2. die elektrischen Anlagen
 
+von einem behördlich anerkannten Sachverständigen nach Maßgabe der Absätze 2 und 3 geprüft worden sind und dieser festgestellt hat, daß sie den Anforderungen der Verordnung entsprechen, und er darüber eine Prüfbescheinigung erteilt hat.
+
 (2) Es müssen geprüft werden
 
-1. Schleusen und Schachtrohrea)vor ihrer ersten Inbetriebnahme, b)wiederkehrend vor ihrer Inbetriebnahme, nachdem sie zum dritten Mal neu installiert worden sind, zumindest aber vor Ablauf von 3 Jahren seit Abschluß der letzten Prüfung durch einen behördlich anerkannten Sachverständigen, c)nach wesentlichen Änderungen, vor ihrer ersten Inbetriebnahme, wiederkehrend vor ihrer Inbetriebnahme, nachdem sie zum dritten Mal neu installiert worden sind, zumindest aber vor Ablauf von 3 Jahren seit Abschluß der letzten Prüfung durch einen behördlich anerkannten Sachverständigen, nach wesentlichen Änderungen,
+1. Schleusen und Schachtrohre
+
+a) vor ihrer ersten Inbetriebnahme,
+
+b) wiederkehrend vor ihrer Inbetriebnahme, nachdem sie zum dritten Mal neu installiert worden sind, zumindest aber vor Ablauf von 3 Jahren seit Abschluß der letzten Prüfung durch einen behördlich anerkannten Sachverständigen,
+
+c) nach wesentlichen Änderungen,
 
 2. die elektrischen Anlagen vor der Inbetriebnahme der Arbeitskammer und nach wesentlichen Änderungen.
 
 (3) Die Prüfung der Schleusen und Schachtrohre besteht
 
-1. vor der ersten Inbetriebnahme ausa)einer Bauprüfung, b)einer Wasserdruckprüfung mit einem Prüfdruck, der das 1,5fache des höchstzulässigen Arbeitsdrucks betragen muß, c)einer Abnahmeprüfung, einer Bauprüfung, einer Wasserdruckprüfung mit einem Prüfdruck, der das 1,5fache des höchstzulässigen Arbeitsdrucks betragen muß, einer Abnahmeprüfung,
+1. vor der ersten Inbetriebnahme aus
 
-2. bei den wiederkehrenden Prüfungen vor der Inbetriebnahme ausa)einer inneren Prüfung, b)einer Wasserdruckprüfung mit einem Prüfdruck, der das 1,5fache des höchstzulässigen Arbeitsdrucks betragen muß, c)einer äußeren Prüfung. einer inneren Prüfung, einer Wasserdruckprüfung mit einem Prüfdruck, der das 1,5fache des höchstzulässigen Arbeitsdrucks betragen muß, einer äußeren Prüfung.
+a) einer Bauprüfung,
+
+b) einer Wasserdruckprüfung mit einem Prüfdruck, der das 1,5fache des höchstzulässigen Arbeitsdrucks betragen muß,
+
+c) einer Abnahmeprüfung,
+
+2. bei den wiederkehrenden Prüfungen vor der Inbetriebnahme aus
+
+a) einer inneren Prüfung,
+
+b) einer Wasserdruckprüfung mit einem Prüfdruck, der das 1,5fache des höchstzulässigen Arbeitsdrucks betragen muß,
+
+c) einer äußeren Prüfung.
+
+Ist die Schleusenanlage Teil des Baukörpers und eine Wasserdruckprüfung nach der Nummer 1 Buchstabe b und der Nummer 2 Buchstabe b deshalb technisch nicht möglich, so ist eine andere gleichwertige Prüfung vorzunehmen. Die Wasserdruckprüfung nach Nummer 2 Buchstabe b entfällt, wenn zu besorgen ist, daß dabei fest eingebaute Geräte und Installationsteile beschädigt werden und wenn eine Luftdruckprüfung mit dem 1,1fachen des höchstzulässigen Arbeitsdrucks vorgenommen wird.
 
 (4) Die zuständige Behörde kann bei Schadensfällen oder aus besonderem Anlaß im Einzelfall außerordentliche Prüfungen anordnen. Dies gilt auch bei Arbeitskammern mit einem höchstzulässigen Arbeitsdruck von weniger als 0,5 bar.
 
@@ -122,6 +187,8 @@ Die zuständige Behörde kann von den Vorschriften des § 4 Abs. 1, § 9 Abs. 1,
 
 2. vor Ablauf von einem Jahr seit der letzten Untersuchung
 
+von einem nach § 13 ermächtigten Arzt oder einer nach § 13 ermächtigten Ärztin untersucht worden ist und eine von diesem Arzt oder dieser Ärztin ausgestellte Bescheinigung darüber vorliegt, dass keine gesundheitlichen Bedenken gegen die Beschäftigung oder Weiterbeschäftigung bestehen.
+
 (2) Die ärztliche Untersuchung muss vorgenommen worden sein
 
 1. innerhalb von zwölf Wochen vor Beginn der Beschäftigung und
@@ -137,6 +204,8 @@ Die zuständige Behörde kann von den Vorschriften des § 4 Abs. 1, § 9 Abs. 1,
 2. ihre Arbeit wegen anderer Erkrankungen länger als einen Tag unterbrochen haben oder
 
 3. erkältet sind oder sich sonst nicht wohl fühlen,
+
+dürfen in Druckluft erst weiterbeschäftigt werden, nachdem sie dem ermächtigten Arzt vorgestellt worden sind und dieser festgestellt hat, daß gesundheitliche Bedenken gegen die Weiterbeschäftigung nicht bestehen.
 
 (2) Der Arzt hat auf Verlangen des Arbeitgebers oder Arbeitnehmers eine Bescheinigung über seine Feststellung nach Absatz 1 auszustellen. Halten der untersuchte Arbeitnehmer oder der Arbeitgeber das Untersuchungsergebnis für unzutreffend, so entscheidet auf Antrag die zuständige Behörde.
 
@@ -176,6 +245,8 @@ Die zuständige Behörde kann von den Vorschriften des § 4 Abs. 1, § 9 Abs. 1,
 
 7. Rettungseinrichtungen zur Bergung Verletzter oder Kranker aus der Arbeitskammer.
 
+Ist die Zahl der Arbeitnehmer gering, so kann die zuständige Behörde zulassen, daß ein Raum zugleich als Erholungs- und Umkleideraum verwendet wird.
+
 (2) Die in Absatz 1 aufgeführten Einrichtungen müssen der Nummer 3 des Anhangs 1 und im übrigen den allgemein anerkannten Regeln der Technik entsprechend beschaffen sein. § 4 Abs. 2 und 3 sowie die §§ 5 und 6 sind entsprechend anzuwenden.
 
 (3) Der Arbeitgeber hat dafür zu sorgen, daß die Krankendruckluftkammer von einem behördlich anerkannten Sachverständigen daraufhin geprüft wird, ob sie den Anforderungen des Absatzes 2 entspricht, und zwar
@@ -185,6 +256,8 @@ Die zuständige Behörde kann von den Vorschriften des § 4 Abs. 1, § 9 Abs. 1,
 2. jeweils vor Ablauf von 3 Jahren seit der letzten Prüfung durch einen Sachverständigen und
 
 3. nach wesentlichen Änderungen.
+
+Er hat den Sachverständigen zu veranlassen, hierüber Prüfbescheinigungen zu erteilen. § 7 Abs. 3 ist entsprechend anzuwenden.
 
 ### § 18 — Bestellung von Fachkräften
 
@@ -207,6 +280,8 @@ Die zuständige Behörde kann von den Vorschriften des § 4 Abs. 1, § 9 Abs. 1,
 1. eine ausreichende praktische Erfahrung bei Arbeiten in Druckluft besitzt und
 
 2. über ausreichende Kenntnisse der bei Arbeiten in Druckluft auftretenden Gefahren und der zur Abwendung solcher Gefahren zu treffenden Maßnahmen verfügt.
+
+Der Befähigungsschein ist in der Regel für die Dauer von drei Jahren zu erteilen.
 
 (3) Es ist zulässig, daß mehrere Aufgaben nach Absatz 1 von einer Person wahrgenommen werden; jedoch dürfen der Fachkundige und sein ständiger Vertreter (Abs. 1 Nr. 1) nicht für Aufgaben nach Absatz 1 Nr. 4, 5 oder 6, der Schleusenwärter (Abs. 1 Nr. 4) nicht für Aufgaben nach den Nummern 5 oder 6 bestellt werden.
 
@@ -320,15 +395,289 @@ Ordnungswidrig im Sinne des § 22 Abs. 1 Nr. 4 des Arbeitszeitgesetzes handelt, 
 
 ### Schlußformel
 
+Der Bundesminister für Arbeit und Sozialordnung
+
 ### Anhang 1 — (§§ 4 und 17 Abs. 2 der Verordnung über Arbeiten in Druckluft)
 
-1. Beschaffenheit der Arbeitskammern und der ihrem Betrieb dienenden Einrichtungen1.1Arbeitskammern(1) Arbeitskammern sollen so hoch sein, daß die Arbeitnehmer darin während der Arbeit aufrecht stehen und Geräte gefahrlos bedienen können.(2) Schächte zum Ein- und Aussteigen müssen in ihrem oberen Ende gegen das Hineingleiten von Werkzeugen, Geräten und Material gesichert sein. Der Abstand zwischen den Leitersprossen und der Wand des Schachtes sowie die Breite der Leitern sind so zu bemessen, daß beide Füße nebeneinander sicheren Halt finden. 1.2Personenschleusen, Materialschleusen, kombinierte Schleusen(1) Personenschleusen müssen mindestens 1,60 m hoch und so bemessen sein, daß auf jede Person ein Luftraum von mindestens 0,75 cbm entfällt. Die Höchstzahl der Personen, für die die Schleuse bemessen ist, muß in der Schleuse an leicht sichtbarer Stelle dauerhaft und lesbar angegeben sein.(2) Die Türen der Personen- und der Materialschleusen müssen so angebracht sein, daß sie durch den Luftdruck gegen die Dichtung gepreßt werden.(3) In der Personenschleuse muß für jede Person eine Sitzgelegenheit aus wärmedämmendem Stoff mit einer Rückenlehne und eine trockene wärmende Decke vorhanden sein.(4) Für kombinierte Schleusen gelten die Vorschriften für Personenschleusen. Die Vorschrift der Nr. 2.3 Abs. 2 gilt für solche Schleusen nicht.(5) Die innere Klappe einer Förder- oder Betonhose der kombinierten Schleuse darf sich nur öffnen lassen, wenn die äußere Klappe geschlossen ist; entsprechendes gilt für die äußere Klappe.(6) Personenschleusen, die für das Ausschleusen mit Sauerstoff vorgesehen sind, müssen mit einer Sauerstoffatmungsanlage einschließlich Sauerstoffatemmasken ausgerüstet sein. Aus der Sauerstoffatmungsanlage darf kein Sauerstoff in die Schleusenluft gelangen. 1.3Meßgeräte(1) In der Arbeitskammer, der Verdichterstation sowie in und vor Personenschleusen und kombinierten Schleusen ist je ein Druckmeßgerät anzubringen. In Personenschleusen ist das Druckmeßgerät so anzubringen, daß der Schleusenwärter danach die Lufthähne bedienen kann. Das Druckmeßgerät in der Kompressorenstation hat den Arbeitsdruck in der Arbeitskammer anzuzeigen. Druckmeßgeräte müssen wenigstens der Güteklasse 1 entsprechen und einen Mindestdurchmesser von 160 mm haben; sie sind vor Beginn erstmals und während der Arbeiten in Druckluft regelmäßig mindestens alle 4 Monate auf ihre Genauigkeit zu prüfen.(2) Bei einem Arbeitsdruck in der Arbeitskammer von mehr als 0,7 bar Überdruck muß der Druckverlauf in der Personenschleuse abhängig von der Zeit durch einen Druckschreiber selbsttätig aufgezeichnet werden. Die Aufzeichnungen sind dem ermächtigten Arzt vorzulegen und mit der Gesundheitskartei zusammen aufzubewahren.(3) In und vor der Personenschleuse ist außer dem Druckmeßgerät eine Uhr so anzubringen, daß der Schleusenwärter danach die Lufthähne bedienen kann.(4) In der Arbeitskammer und im Freien ist an geeigneter Stelle je ein geeichtes Quecksilber-Thermometer, dessen Meßbereich von + 50 Grad C bis - 30 Grad C reicht, aufzuhängen. Die Thermometer müssen in ihrer Ausführung und Skaleneinteilung übereinstimmen und gegen Beschädigungen geschützt sein. 1.4Elektrische Anlagen und Betriebsmittel(1) Elektrische Anlagen und Betriebsmittel müssen für nasse und durchtränkte Räume geeignet und gegen Staubablagerung und Strahlwasser geschützt sein.(2) Elektrische Anlagen und Betriebsmittel dürfen in Arbeitskammern, Personen- und Materialschleusen nur betrieben werden, wenn sie durch Schutzisolierung, Schutzkleinspannung, Fehlerstrom(FI)-Schutzschaltung (Auslösestromstärke maximal 30 mA) oder durch Schutztrennung gegen zu hohe Berührungsspannung gesichert sind. Elektrische Beleuchtungsanlagen in Arbeitskammern sind durch Schutzkleinspannung gegen zu hohe Berührungsspannung zu sichern.(3) Die elektrischen Anlagen in der Arbeitskammer müssen sich durch in der Arbeitskammer befindliche, auffällig gekennzeichnete Hauptschalter allpolig abschalten lassen. Die Schaltstellung muß erkennbar sein. 1.5BeleuchtungArbeitskammern sowie Personen- und Materialschleusen und deren Zugänge sind elektrisch zu beleuchten. 1.6Belüftung(1) Für jeden Arbeitnehmer sind in der Minute mindestens 0,5 cbm Frischluft in die Arbeitskammern einzublasen.(2) Frischluft, die in Arbeitskammern und Personenschleusen eingeblasen wird, ist unter Verwendung von Luftfiltern und Ölabscheidern zu reinigen und muß den Anforderungen genügen, die an Atemluft zu stellen sind.(3) Die Arbeitskammer muß mit einer Vorrichtung zum Abblasen der verbrauchten Luft versehen sein. 1.7Lufttemperatur(1) Die Lufttemperatur in Arbeitskammern soll nicht weniger als 10 Grad C und nicht mehr als 25 Grad C betragen.(2) In Personenschleusen soll die Lufttemperatur 15 Grad C nicht unterschreiten; sie soll 28 Grad C nicht überschreiten. 1.8Fernsprechverbindung, VerständigungZwischen der Arbeitskammer, der Personen- und Materialschleuse, dem Schleusenwärter, dem Baubüro, dem Arztraum und dem Maschinenhaus muß eine jederzeitige Verständigung durch Fernsprechanlage möglich sein. 1.9Verdichter(1) Für die Erzeugung der Luftmenge, die erforderlich ist, um den notwendigen Arbeitsdruck zu erzeugen und zu halten und um die Arbeitskammer und die Personenschleuse mit Frischluft zu versorgen, müssen mindestens zwei voneinander unabhängige Energiequellen zur Verfügung stehen. Bei Störungen in der Energieversorgung muß die zweite Energiequelle sofort von selbst in Tätigkeit treten.(2) Für jede Arbeitskammer muß mindestens ein Betriebs- und ein Reserveverdichter vorhanden sein. Ist für eine Arbeitskammer nur je ein Betriebs- und ein Reserveverdichter vorhanden, muß jeder Betriebs- und jeder Reserveverdichter alleine die nach Absatz 1 erforderliche Luftmenge liefern können.(3) Wenn für eine Arbeitskammer mehr als 2 Verdichter vorhanden sind, müssen 2/3 der beliebig ausgewählten Verdichter die nach Absatz 1 erforderliche Luftmenge liefern können. Diese Regelung gilt nur dann, wenn alle Verdichter elektrisch angetrieben werden und als Reserve-Energiequelle eine Notstromanlage zur Verfügung steht, oder wenn alle Verdichter unmittelbar durch Verbrennungsmotoren angetrieben werden. Wenn die Betriebsverdichter durch Elektromotoren angetrieben werden und die Reserveverdichter unmittelbaren Antrieb durch Verbrennungsmotoren haben, muß die Leistung dieser Verdichter und ihres Antriebs ausreichen, um die gesamte nach Absatz 1 erforderliche Luftmenge zu liefern. 1.10Zufuhr der Druckluft, Druckbehälter, Ventile(1) Möglichst nahe an jeden Verdichter ist ein einstellbares Sicherheitsventil einzubauen, daß mindestens die Hälfte der geförderten Luft abblasen kann. Zwischen Verdichter und Sicherheitsventil darf keine Absperrvorrichtung vorhanden sein.(2) Jeder Verdichter ist an einen Druckbehälter zum Ausgleich von Mengen- und Druckschwankungen anzuschließen; es können mehrere Verdichter an einen gemeinsamen Druckbehälter angeschlossen werden.(3) Durch Verbindung der Druckluftleitungen und durch Einbau von Absperrvorrichtungen ist sicherzustellen, daß den Arbeitskammern auch beim Brechen einer Leitung an beliebiger Stelle oder beim Versagen eines Verdichters die erforderliche Luftmenge zugeführt wird.(4) Die Druckluft muß Arbeitskammern durch mindestens zwei getrennte Leitungen zugeführt werden können. Jede Leitung muß an ihrem Ende mit einem Rückschlagventil versehen sein. 1.11Notstromaggregat für Beleuchtung und KühlwasserDer Unternehmer hat ein Notstromaggregat bereitzustellen, das bei Stromausfall sich selbsttätig einschaltet und die für die Beleuchtung und für das Kühlwasser erforderliche Energie liefert. Auf das Notstromaggregat kann bei ausschließlicher Verwendung von luftgekühlten Verbrennungsmotoren und batteriebetriebener Notbeleuchtung verzichtet werden. 1.12Brandschutz(1) In der Arbeitskammer müssen mindestens 2 Feuerlöschgeräte vorhanden sein, die unter dem höchstzulässigen Arbeitsdruck der Kammer funktionsfähig sind.(2) Brennbare und brandfördernde Stoffe sowie hoch- und leichtentzündliche Flüssigkeiten dürfen bei Arbeiten in Druckluft nur verwendet werden, wenn besondere Schutzmaßnahmen getroffen sind. Diese Stoffe und Flüssigkeiten dürfen in der Arbeitskammer nicht über den Tagesbedarf hinaus gelagert werden. 1.13Anschlag am Eingang der PersonenschleuseAm Eingang der Personenschleuse ist ein Anschlag mit folgendem Wortlaut anzubringen:ACHTUNG! Eingeschleust darf nur werden, wem die Tauglichkeit ärztlich bescheinigt ist!Die Ausschleusungszeit und die Verweildauer auf den einzelnen Druckstufen sind genau einzuhalten!Wer krank, insbesondere erkältet ist oder sich sonst nicht wohl fühlt, darf nicht eingeschleust werden!Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusen verboten!Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen!Schleusenwärter ist ............................. 1.14SchleusenbuchDer Arbeitgeber hat dafür zu sorgen, daß an der Schleuse ein Schleusenbuch ausliegt, in welches der Schleusenwärter die nachfolgenden Angaben für jeden Schleusengang einträgt:-Datum, -Name der geschleusten Personen, -Beginn und Ende der Schleusung, -Beginn der Sauerstoffschleusung, -Besondere Vorkommnisse. Arbeitskammern (1) Arbeitskammern sollen so hoch sein, daß die Arbeitnehmer darin während der Arbeit aufrecht stehen und Geräte gefahrlos bedienen können. (2) Schächte zum Ein- und Aussteigen müssen in ihrem oberen Ende gegen das Hineingleiten von Werkzeugen, Geräten und Material gesichert sein. Der Abstand zwischen den Leitersprossen und der Wand des Schachtes sowie die Breite der Leitern sind so zu bemessen, daß beide Füße nebeneinander sicheren Halt finden. Personenschleusen, Materialschleusen, kombinierte Schleusen (1) Personenschleusen müssen mindestens 1,60 m hoch und so bemessen sein, daß auf jede Person ein Luftraum von mindestens 0,75 cbm entfällt. Die Höchstzahl der Personen, für die die Schleuse bemessen ist, muß in der Schleuse an leicht sichtbarer Stelle dauerhaft und lesbar angegeben sein. (2) Die Türen der Personen- und der Materialschleusen müssen so angebracht sein, daß sie durch den Luftdruck gegen die Dichtung gepreßt werden. (3) In der Personenschleuse muß für jede Person eine Sitzgelegenheit aus wärmedämmendem Stoff mit einer Rückenlehne und eine trockene wärmende Decke vorhanden sein. (4) Für kombinierte Schleusen gelten die Vorschriften für Personenschleusen. Die Vorschrift der Nr. 2.3 Abs. 2 gilt für solche Schleusen nicht. (5) Die innere Klappe einer Förder- oder Betonhose der kombinierten Schleuse darf sich nur öffnen lassen, wenn die äußere Klappe geschlossen ist; entsprechendes gilt für die äußere Klappe. (6) Personenschleusen, die für das Ausschleusen mit Sauerstoff vorgesehen sind, müssen mit einer Sauerstoffatmungsanlage einschließlich Sauerstoffatemmasken ausgerüstet sein. Aus der Sauerstoffatmungsanlage darf kein Sauerstoff in die Schleusenluft gelangen. Meßgeräte (1) In der Arbeitskammer, der Verdichterstation sowie in und vor Personenschleusen und kombinierten Schleusen ist je ein Druckmeßgerät anzubringen. In Personenschleusen ist das Druckmeßgerät so anzubringen, daß der Schleusenwärter danach die Lufthähne bedienen kann. Das Druckmeßgerät in der Kompressorenstation hat den Arbeitsdruck in der Arbeitskammer anzuzeigen. Druckmeßgeräte müssen wenigstens der Güteklasse 1 entsprechen und einen Mindestdurchmesser von 160 mm haben; sie sind vor Beginn erstmals und während der Arbeiten in Druckluft regelmäßig mindestens alle 4 Monate auf ihre Genauigkeit zu prüfen. (2) Bei einem Arbeitsdruck in der Arbeitskammer von mehr als 0,7 bar Überdruck muß der Druckverlauf in der Personenschleuse abhängig von der Zeit durch einen Druckschreiber selbsttätig aufgezeichnet werden. Die Aufzeichnungen sind dem ermächtigten Arzt vorzulegen und mit der Gesundheitskartei zusammen aufzubewahren. (3) In und vor der Personenschleuse ist außer dem Druckmeßgerät eine Uhr so anzubringen, daß der Schleusenwärter danach die Lufthähne bedienen kann. (4) In der Arbeitskammer und im Freien ist an geeigneter Stelle je ein geeichtes Quecksilber-Thermometer, dessen Meßbereich von + 50 Grad C bis - 30 Grad C reicht, aufzuhängen. Die Thermometer müssen in ihrer Ausführung und Skaleneinteilung übereinstimmen und gegen Beschädigungen geschützt sein. Elektrische Anlagen und Betriebsmittel (1) Elektrische Anlagen und Betriebsmittel müssen für nasse und durchtränkte Räume geeignet und gegen Staubablagerung und Strahlwasser geschützt sein. (2) Elektrische Anlagen und Betriebsmittel dürfen in Arbeitskammern, Personen- und Materialschleusen nur betrieben werden, wenn sie durch Schutzisolierung, Schutzkleinspannung, Fehlerstrom(FI)-Schutzschaltung (Auslösestromstärke maximal 30 mA) oder durch Schutztrennung gegen zu hohe Berührungsspannung gesichert sind. Elektrische Beleuchtungsanlagen in Arbeitskammern sind durch Schutzkleinspannung gegen zu hohe Berührungsspannung zu sichern. (3) Die elektrischen Anlagen in der Arbeitskammer müssen sich durch in der Arbeitskammer befindliche, auffällig gekennzeichnete Hauptschalter allpolig abschalten lassen. Die Schaltstellung muß erkennbar sein. Beleuchtung Arbeitskammern sowie Personen- und Materialschleusen und deren Zugänge sind elektrisch zu beleuchten. Belüftung (1) Für jeden Arbeitnehmer sind in der Minute mindestens 0,5 cbm Frischluft in die Arbeitskammern einzublasen. (2) Frischluft, die in Arbeitskammern und Personenschleusen eingeblasen wird, ist unter Verwendung von Luftfiltern und Ölabscheidern zu reinigen und muß den Anforderungen genügen, die an Atemluft zu stellen sind. (3) Die Arbeitskammer muß mit einer Vorrichtung zum Abblasen der verbrauchten Luft versehen sein. Lufttemperatur (1) Die Lufttemperatur in Arbeitskammern soll nicht weniger als 10 Grad C und nicht mehr als 25 Grad C betragen. (2) In Personenschleusen soll die Lufttemperatur 15 Grad C nicht unterschreiten; sie soll 28 Grad C nicht überschreiten. Fernsprechverbindung, Verständigung Zwischen der Arbeitskammer, der Personen- und Materialschleuse, dem Schleusenwärter, dem Baubüro, dem Arztraum und dem Maschinenhaus muß eine jederzeitige Verständigung durch Fernsprechanlage möglich sein. Verdichter (1) Für die Erzeugung der Luftmenge, die erforderlich ist, um den notwendigen Arbeitsdruck zu erzeugen und zu halten und um die Arbeitskammer und die Personenschleuse mit Frischluft zu versorgen, müssen mindestens zwei voneinander unabhängige Energiequellen zur Verfügung stehen. Bei Störungen in der Energieversorgung muß die zweite Energiequelle sofort von selbst in Tätigkeit treten. (2) Für jede Arbeitskammer muß mindestens ein Betriebs- und ein Reserveverdichter vorhanden sein. Ist für eine Arbeitskammer nur je ein Betriebs- und ein Reserveverdichter vorhanden, muß jeder Betriebs- und jeder Reserveverdichter alleine die nach Absatz 1 erforderliche Luftmenge liefern können. (3) Wenn für eine Arbeitskammer mehr als 2 Verdichter vorhanden sind, müssen 2/3 der beliebig ausgewählten Verdichter die nach Absatz 1 erforderliche Luftmenge liefern können. Diese Regelung gilt nur dann, wenn alle Verdichter elektrisch angetrieben werden und als Reserve-Energiequelle eine Notstromanlage zur Verfügung steht, oder wenn alle Verdichter unmittelbar durch Verbrennungsmotoren angetrieben werden. Wenn die Betriebsverdichter durch Elektromotoren angetrieben werden und die Reserveverdichter unmittelbaren Antrieb durch Verbrennungsmotoren haben, muß die Leistung dieser Verdichter und ihres Antriebs ausreichen, um die gesamte nach Absatz 1 erforderliche Luftmenge zu liefern. Zufuhr der Druckluft, Druckbehälter, Ventile (1) Möglichst nahe an jeden Verdichter ist ein einstellbares Sicherheitsventil einzubauen, daß mindestens die Hälfte der geförderten Luft abblasen kann. Zwischen Verdichter und Sicherheitsventil darf keine Absperrvorrichtung vorhanden sein. (2) Jeder Verdichter ist an einen Druckbehälter zum Ausgleich von Mengen- und Druckschwankungen anzuschließen; es können mehrere Verdichter an einen gemeinsamen Druckbehälter angeschlossen werden. (3) Durch Verbindung der Druckluftleitungen und durch Einbau von Absperrvorrichtungen ist sicherzustellen, daß den Arbeitskammern auch beim Brechen einer Leitung an beliebiger Stelle oder beim Versagen eines Verdichters die erforderliche Luftmenge zugeführt wird. (4) Die Druckluft muß Arbeitskammern durch mindestens zwei getrennte Leitungen zugeführt werden können. Jede Leitung muß an ihrem Ende mit einem Rückschlagventil versehen sein. Notstromaggregat für Beleuchtung und Kühlwasser Der Unternehmer hat ein Notstromaggregat bereitzustellen, das bei Stromausfall sich selbsttätig einschaltet und die für die Beleuchtung und für das Kühlwasser erforderliche Energie liefert. Auf das Notstromaggregat kann bei ausschließlicher Verwendung von luftgekühlten Verbrennungsmotoren und batteriebetriebener Notbeleuchtung verzichtet werden. Brandschutz (1) In der Arbeitskammer müssen mindestens 2 Feuerlöschgeräte vorhanden sein, die unter dem höchstzulässigen Arbeitsdruck der Kammer funktionsfähig sind. (2) Brennbare und brandfördernde Stoffe sowie hoch- und leichtentzündliche Flüssigkeiten dürfen bei Arbeiten in Druckluft nur verwendet werden, wenn besondere Schutzmaßnahmen getroffen sind. Diese Stoffe und Flüssigkeiten dürfen in der Arbeitskammer nicht über den Tagesbedarf hinaus gelagert werden. Anschlag am Eingang der Personenschleuse Am Eingang der Personenschleuse ist ein Anschlag mit folgendem Wortlaut anzubringen:ACHTUNG! Eingeschleust darf nur werden, wem die Tauglichkeit ärztlich bescheinigt ist!Die Ausschleusungszeit und die Verweildauer auf den einzelnen Druckstufen sind genau einzuhalten!Wer krank, insbesondere erkältet ist oder sich sonst nicht wohl fühlt, darf nicht eingeschleust werden!Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusen verboten!Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen!Schleusenwärter ist ............................. ACHTUNG! ACHTUNG! ACHTUNG! Eingeschleust darf nur werden, wem die Tauglichkeit ärztlich bescheinigt ist! Die Ausschleusungszeit und die Verweildauer auf den einzelnen Druckstufen sind genau einzuhalten! Wer krank, insbesondere erkältet ist oder sich sonst nicht wohl fühlt, darf nicht eingeschleust werden! Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusen verboten! Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen! Schleusenwärter ist ............................. Schleusenbuch Der Arbeitgeber hat dafür zu sorgen, daß an der Schleuse ein Schleusenbuch ausliegt, in welches der Schleusenwärter die nachfolgenden Angaben für jeden Schleusengang einträgt:-Datum, -Name der geschleusten Personen, -Beginn und Ende der Schleusung, -Beginn der Sauerstoffschleusung, -Besondere Vorkommnisse. Datum, Name der geschleusten Personen, Beginn und Ende der Schleusung, Beginn der Sauerstoffschleusung, Besondere Vorkommnisse.
+Fundstelle des Originaltextes: BGBl. I 1972, 1915 - 1918; bzgl. der einzelnen Änderungen vgl. Fußnote
 
-2. Betrieb der Arbeitskammern2.1Verhalten der Arbeitnehmer(1) Die Arbeitnehmer haben in der Arbeitskammer einen vom Arbeitgeber zur Verfügung zu stellenden Schutzhelm zu tragen.(2) Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusens verboten.(3) In der Arbeitskammer darf sich ein Arbeitnehmer nicht allein aufhalten.(4) Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen. 2.2Allgemeine Betriebsvorschriften für Arbeitskammern(1) Arbeitskammern sind sauber und frei von Gerüchen sowie gesundheitsschädlichen Gasen, Dämpfen und Stäuben zu halten.(2) Solange sich in der Arbeitskammer Personen aufhalten, sind Luftdruckschwankungen zu vermeiden.(3) Während Material durch den Schacht befördert wird, der zum Ein- und Aussteigen dient, ist dieser und der Bereich unter der Schachtöffnung für Personen zu sperren.(4) In Arbeitskammern, die abgesenkt werden, dürfen sich während des Absinkens nur die Personen aufhalten, die zur Durchführung und Überwachung des Absenkvorganges benötigt werden.(5) Aufsichtspersonen in der Arbeitskammer haben eine elektrische Taschenlampe bei sich zu führen.(6) In der Arbeitskammer dürfen sich gleichzeitig nur so viele Arbeitnehmer aufhalten wie gleichzeitig ausgeschleust werden können. 2.3Verwendung der Schleusen(1) Während der Zeit, in der Personenschleusen zur Rekompression Druckluftkranker benötigt werden, dürfen sie für andere Zwecke nicht verwendet werden.(2) Materialschleusen dürfen nicht zum Schleusen von Personen verwendet werden. Personenschleusen dürfen nicht zum Schleusen von Material verwendet werden.(3) Krankendruckluftkammern dürfen nur zur Rekompression und Behandlung Druckluftkranker sowie zu Probeschleusungen nach ärztlicher Anweisung benutzt werden.(4) Beim Ausschleusen mit Sauerstoff sind die in Nr. 1.2 Abs. 6 bezeichneten Sauerstoffatmungsanlagen und Atemmasken zu verwenden. Mit der Sauerstoffatmung darf erst begonnen werden, wenn der Druck in der Schleuse auf 1,0 bar abgesenkt worden ist. 2.4Sprengungen in der Arbeitskammer(1) Bei Sprengungen in der Arbeitskammer darf nur elektrisch gezündet werden.(2) Sprengstoffe und Zündmittel müssen getrennt voneinander eingeschleust und in die Arbeitskammer gebracht werden.(3) Vor der Sprengung ist die Arbeitskammer zu räumen. Nach der Sprengung darf sie erst wieder betreten werden, wenn die Sprengschwaden entfernt sind. 2.5Schweißen und Schneiden in der Arbeitskammer(1) Der Arbeitgeber hat dafür zu sorgen, daß für Schweiß- und Schneidarbeiten in Überdruck eine Betriebsanweisung vorliegt.(2) Schlauchleitungen für Brenngase und Sauerstoff sind mit einer Leckgassicherung auszurüsten.(3) Duckgasflaschen dürfen nur für die Dauer der Schweiß- und Schneidarbeiten in die Arbeitskammer gebracht werden. 2.6Heiße GetränkeDen in Druckluft Beschäftigten ist heißer Tee oder heißer Kaffee zur Verfügung zu stellen. Verhalten der Arbeitnehmer (1) Die Arbeitnehmer haben in der Arbeitskammer einen vom Arbeitgeber zur Verfügung zu stellenden Schutzhelm zu tragen. (2) Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusens verboten. (3) In der Arbeitskammer darf sich ein Arbeitnehmer nicht allein aufhalten. (4) Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen. Allgemeine Betriebsvorschriften für Arbeitskammern (1) Arbeitskammern sind sauber und frei von Gerüchen sowie gesundheitsschädlichen Gasen, Dämpfen und Stäuben zu halten. (2) Solange sich in der Arbeitskammer Personen aufhalten, sind Luftdruckschwankungen zu vermeiden. (3) Während Material durch den Schacht befördert wird, der zum Ein- und Aussteigen dient, ist dieser und der Bereich unter der Schachtöffnung für Personen zu sperren. (4) In Arbeitskammern, die abgesenkt werden, dürfen sich während des Absinkens nur die Personen aufhalten, die zur Durchführung und Überwachung des Absenkvorganges benötigt werden. (5) Aufsichtspersonen in der Arbeitskammer haben eine elektrische Taschenlampe bei sich zu führen. (6) In der Arbeitskammer dürfen sich gleichzeitig nur so viele Arbeitnehmer aufhalten wie gleichzeitig ausgeschleust werden können. Verwendung der Schleusen (1) Während der Zeit, in der Personenschleusen zur Rekompression Druckluftkranker benötigt werden, dürfen sie für andere Zwecke nicht verwendet werden. (2) Materialschleusen dürfen nicht zum Schleusen von Personen verwendet werden. Personenschleusen dürfen nicht zum Schleusen von Material verwendet werden. (3) Krankendruckluftkammern dürfen nur zur Rekompression und Behandlung Druckluftkranker sowie zu Probeschleusungen nach ärztlicher Anweisung benutzt werden. (4) Beim Ausschleusen mit Sauerstoff sind die in Nr. 1.2 Abs. 6 bezeichneten Sauerstoffatmungsanlagen und Atemmasken zu verwenden. Mit der Sauerstoffatmung darf erst begonnen werden, wenn der Druck in der Schleuse auf 1,0 bar abgesenkt worden ist. Sprengungen in der Arbeitskammer (1) Bei Sprengungen in der Arbeitskammer darf nur elektrisch gezündet werden. (2) Sprengstoffe und Zündmittel müssen getrennt voneinander eingeschleust und in die Arbeitskammer gebracht werden. (3) Vor der Sprengung ist die Arbeitskammer zu räumen. Nach der Sprengung darf sie erst wieder betreten werden, wenn die Sprengschwaden entfernt sind. Schweißen und Schneiden in der Arbeitskammer (1) Der Arbeitgeber hat dafür zu sorgen, daß für Schweiß- und Schneidarbeiten in Überdruck eine Betriebsanweisung vorliegt. (2) Schlauchleitungen für Brenngase und Sauerstoff sind mit einer Leckgassicherung auszurüsten. (3) Duckgasflaschen dürfen nur für die Dauer der Schweiß- und Schneidarbeiten in die Arbeitskammer gebracht werden. Heiße Getränke Den in Druckluft Beschäftigten ist heißer Tee oder heißer Kaffee zur Verfügung zu stellen.
+1. Beschaffenheit der Arbeitskammern und der ihrem Betrieb dienenden Einrichtungen
 
-3. Beschaffenheit von Krankendruckluftkammern, Erholungs-, Umkleide- und Trockenräumen sowie sanitären Einrichtungen3.1Krankendruckluftkammern Krankendruckluftkammern
+1.1 Arbeitskammern
 
-### Anhang 2 — (§ 21 Abs. 1)
+(1) Arbeitskammern sollen so hoch sein, daß die Arbeitnehmer darin während der Arbeit aufrecht stehen und Geräte gefahrlos bedienen können.
+
+(2) Schächte zum Ein- und Aussteigen müssen in ihrem oberen Ende gegen das Hineingleiten von Werkzeugen, Geräten und Material gesichert sein. Der Abstand zwischen den Leitersprossen und der Wand des Schachtes sowie die Breite der Leitern sind so zu bemessen, daß beide Füße nebeneinander sicheren Halt finden.
+
+1.2 Personenschleusen, Materialschleusen, kombinierte Schleusen
+
+(1) Personenschleusen müssen mindestens 1,60 m hoch und so bemessen sein, daß auf jede Person ein Luftraum von mindestens 0,75 cbm entfällt. Die Höchstzahl der Personen, für die die Schleuse bemessen ist, muß in der Schleuse an leicht sichtbarer Stelle dauerhaft und lesbar angegeben sein.
+
+(2) Die Türen der Personen- und der Materialschleusen müssen so angebracht sein, daß sie durch den Luftdruck gegen die Dichtung gepreßt werden.
+
+(3) In der Personenschleuse muß für jede Person eine Sitzgelegenheit aus wärmedämmendem Stoff mit einer Rückenlehne und eine trockene wärmende Decke vorhanden sein.
+
+(4) Für kombinierte Schleusen gelten die Vorschriften für Personenschleusen. Die Vorschrift der Nr. 2.3 Abs. 2 gilt für solche Schleusen nicht.
+
+(5) Die innere Klappe einer Förder- oder Betonhose der kombinierten Schleuse darf sich nur öffnen lassen, wenn die äußere Klappe geschlossen ist; entsprechendes gilt für die äußere Klappe.
+
+(6) Personenschleusen, die für das Ausschleusen mit Sauerstoff vorgesehen sind, müssen mit einer Sauerstoffatmungsanlage einschließlich Sauerstoffatemmasken ausgerüstet sein. Aus der Sauerstoffatmungsanlage darf kein Sauerstoff in die Schleusenluft gelangen.
+
+1.3 Meßgeräte
+
+(1) In der Arbeitskammer, der Verdichterstation sowie in und vor Personenschleusen und kombinierten Schleusen ist je ein Druckmeßgerät anzubringen. In Personenschleusen ist das Druckmeßgerät so anzubringen, daß der Schleusenwärter danach die Lufthähne bedienen kann. Das Druckmeßgerät in der Kompressorenstation hat den Arbeitsdruck in der Arbeitskammer anzuzeigen. Druckmeßgeräte müssen wenigstens der Güteklasse 1 entsprechen und einen Mindestdurchmesser von 160 mm haben; sie sind vor Beginn erstmals und während der Arbeiten in Druckluft regelmäßig mindestens alle 4 Monate auf ihre Genauigkeit zu prüfen.
+
+(2) Bei einem Arbeitsdruck in der Arbeitskammer von mehr als 0,7 bar Überdruck muß der Druckverlauf in der Personenschleuse abhängig von der Zeit durch einen Druckschreiber selbsttätig aufgezeichnet werden. Die Aufzeichnungen sind dem ermächtigten Arzt vorzulegen und mit der Gesundheitskartei zusammen aufzubewahren.
+
+(3) In und vor der Personenschleuse ist außer dem Druckmeßgerät eine Uhr so anzubringen, daß der Schleusenwärter danach die Lufthähne bedienen kann.
+
+(4) In der Arbeitskammer und im Freien ist an geeigneter Stelle je ein geeichtes Quecksilber-Thermometer, dessen Meßbereich von + 50 Grad C bis - 30 Grad C reicht, aufzuhängen. Die Thermometer müssen in ihrer Ausführung und Skaleneinteilung übereinstimmen und gegen Beschädigungen geschützt sein.
+
+1.4 Elektrische Anlagen und Betriebsmittel
+
+(1) Elektrische Anlagen und Betriebsmittel müssen für nasse und durchtränkte Räume geeignet und gegen Staubablagerung und Strahlwasser geschützt sein.
+
+(2) Elektrische Anlagen und Betriebsmittel dürfen in Arbeitskammern, Personen- und Materialschleusen nur betrieben werden, wenn sie durch Schutzisolierung, Schutzkleinspannung, Fehlerstrom(FI)-Schutzschaltung (Auslösestromstärke maximal 30 mA) oder durch Schutztrennung gegen zu hohe Berührungsspannung gesichert sind. Elektrische Beleuchtungsanlagen in Arbeitskammern sind durch Schutzkleinspannung gegen zu hohe Berührungsspannung zu sichern.
+
+(3) Die elektrischen Anlagen in der Arbeitskammer müssen sich durch in der Arbeitskammer befindliche, auffällig gekennzeichnete Hauptschalter allpolig abschalten lassen. Die Schaltstellung muß erkennbar sein.
+
+1.5 Beleuchtung
+
+Arbeitskammern sowie Personen- und Materialschleusen und deren Zugänge sind elektrisch zu beleuchten.
+
+1.6 Belüftung
+
+(1) Für jeden Arbeitnehmer sind in der Minute mindestens 0,5 cbm Frischluft in die Arbeitskammern einzublasen.
+
+(2) Frischluft, die in Arbeitskammern und Personenschleusen eingeblasen wird, ist unter Verwendung von Luftfiltern und Ölabscheidern zu reinigen und muß den Anforderungen genügen, die an Atemluft zu stellen sind.
+
+(3) Die Arbeitskammer muß mit einer Vorrichtung zum Abblasen der verbrauchten Luft versehen sein.
+
+1.7 Lufttemperatur
+
+(1) Die Lufttemperatur in Arbeitskammern soll nicht weniger als 10 Grad C und nicht mehr als 25 Grad C betragen.
+
+(2) In Personenschleusen soll die Lufttemperatur 15 Grad C nicht unterschreiten; sie soll 28 Grad C nicht überschreiten.
+
+1.8 Fernsprechverbindung, Verständigung
+
+Zwischen der Arbeitskammer, der Personen- und Materialschleuse, dem Schleusenwärter, dem Baubüro, dem Arztraum und dem Maschinenhaus muß eine jederzeitige Verständigung durch Fernsprechanlage möglich sein.
+
+1.9 Verdichter
+
+(1) Für die Erzeugung der Luftmenge, die erforderlich ist, um den notwendigen Arbeitsdruck zu erzeugen und zu halten und um die Arbeitskammer und die Personenschleuse mit Frischluft zu versorgen, müssen mindestens zwei voneinander unabhängige Energiequellen zur Verfügung stehen. Bei Störungen in der Energieversorgung muß die zweite Energiequelle sofort von selbst in Tätigkeit treten.
+
+(2) Für jede Arbeitskammer muß mindestens ein Betriebs- und ein Reserveverdichter vorhanden sein. Ist für eine Arbeitskammer nur je ein Betriebs- und ein Reserveverdichter vorhanden, muß jeder Betriebs- und jeder Reserveverdichter alleine die nach Absatz 1 erforderliche Luftmenge liefern können.
+
+(3) Wenn für eine Arbeitskammer mehr als 2 Verdichter vorhanden sind, müssen 2/3 der beliebig ausgewählten Verdichter die nach Absatz 1 erforderliche Luftmenge liefern können. Diese Regelung gilt nur dann, wenn alle Verdichter elektrisch angetrieben werden und als Reserve-Energiequelle eine Notstromanlage zur Verfügung steht, oder wenn alle Verdichter unmittelbar durch Verbrennungsmotoren angetrieben werden. Wenn die Betriebsverdichter durch Elektromotoren angetrieben werden und die Reserveverdichter unmittelbaren Antrieb durch Verbrennungsmotoren haben, muß die Leistung dieser Verdichter und ihres Antriebs ausreichen, um die gesamte nach Absatz 1 erforderliche Luftmenge zu liefern.
+
+1.10 Zufuhr der Druckluft, Druckbehälter, Ventile
+
+(1) Möglichst nahe an jeden Verdichter ist ein einstellbares Sicherheitsventil einzubauen, daß mindestens die Hälfte der geförderten Luft abblasen kann. Zwischen Verdichter und Sicherheitsventil darf keine Absperrvorrichtung vorhanden sein.
+
+(2) Jeder Verdichter ist an einen Druckbehälter zum Ausgleich von Mengen- und Druckschwankungen anzuschließen; es können mehrere Verdichter an einen gemeinsamen Druckbehälter angeschlossen werden.
+
+(3) Durch Verbindung der Druckluftleitungen und durch Einbau von Absperrvorrichtungen ist sicherzustellen, daß den Arbeitskammern auch beim Brechen einer Leitung an beliebiger Stelle oder beim Versagen eines Verdichters die erforderliche Luftmenge zugeführt wird.
+
+(4) Die Druckluft muß Arbeitskammern durch mindestens zwei getrennte Leitungen zugeführt werden können. Jede Leitung muß an ihrem Ende mit einem Rückschlagventil versehen sein.
+
+1.11 Notstromaggregat für Beleuchtung und Kühlwasser
+
+Der Unternehmer hat ein Notstromaggregat bereitzustellen, das bei Stromausfall sich selbsttätig einschaltet und die für die Beleuchtung und für das Kühlwasser erforderliche Energie liefert. Auf das Notstromaggregat kann bei ausschließlicher Verwendung von luftgekühlten Verbrennungsmotoren und batteriebetriebener Notbeleuchtung verzichtet werden.
+
+1.12 Brandschutz
+
+(1) In der Arbeitskammer müssen mindestens 2 Feuerlöschgeräte vorhanden sein, die unter dem höchstzulässigen Arbeitsdruck der Kammer funktionsfähig sind.
+
+(2) Brennbare und brandfördernde Stoffe sowie hoch- und leichtentzündliche Flüssigkeiten dürfen bei Arbeiten in Druckluft nur verwendet werden, wenn besondere Schutzmaßnahmen getroffen sind. Diese Stoffe und Flüssigkeiten dürfen in der Arbeitskammer nicht über den Tagesbedarf hinaus gelagert werden.
+
+1.13 Anschlag am Eingang der Personenschleuse
+
+Am Eingang der Personenschleuse ist ein Anschlag mit folgendem Wortlaut anzubringen:
+
+ACHTUNG!
+
+Eingeschleust darf nur werden, wem die Tauglichkeit ärztlich bescheinigt ist!
+
+Die Ausschleusungszeit und die Verweildauer auf den einzelnen Druckstufen sind genau einzuhalten!
+
+Wer krank, insbesondere erkältet ist oder sich sonst nicht wohl fühlt, darf nicht eingeschleust werden!
+
+Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusen verboten!
+
+Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen!
+
+Schleusenwärter ist .............................
+
+1.14 Schleusenbuch
+
+Der Arbeitgeber hat dafür zu sorgen, daß an der Schleuse ein Schleusenbuch ausliegt, in welches der Schleusenwärter die nachfolgenden Angaben für jeden Schleusengang einträgt:
+
+- Datum,
+
+- Name der geschleusten Personen,
+
+- Beginn und Ende der Schleusung,
+
+- Beginn der Sauerstoffschleusung,
+
+- Besondere Vorkommnisse.
+
+2. Betrieb der Arbeitskammern
+
+2.1 Verhalten der Arbeitnehmer
+
+(1) Die Arbeitnehmer haben in der Arbeitskammer einen vom Arbeitgeber zur Verfügung zu stellenden Schutzhelm zu tragen.
+
+(2) Der Genuß alkoholischer oder kohlensäurehaltiger Getränke sowie die Einnahme größerer Mahlzeiten und das Rauchen sind vom Beginn des Einschleusens bis zum Ende des Ausschleusens verboten.
+
+(3) In der Arbeitskammer darf sich ein Arbeitnehmer nicht allein aufhalten.
+
+(4) Die Anordnungen des Schleusenwärters sind unverzüglich zu befolgen.
+
+2.2 Allgemeine Betriebsvorschriften für Arbeitskammern
+
+(1) Arbeitskammern sind sauber und frei von Gerüchen sowie gesundheitsschädlichen Gasen, Dämpfen und Stäuben zu halten.
+
+(2) Solange sich in der Arbeitskammer Personen aufhalten, sind Luftdruckschwankungen zu vermeiden.
+
+(3) Während Material durch den Schacht befördert wird, der zum Ein- und Aussteigen dient, ist dieser und der Bereich unter der Schachtöffnung für Personen zu sperren.
+
+(4) In Arbeitskammern, die abgesenkt werden, dürfen sich während des Absinkens nur die Personen aufhalten, die zur Durchführung und Überwachung des Absenkvorganges benötigt werden.
+
+(5) Aufsichtspersonen in der Arbeitskammer haben eine elektrische Taschenlampe bei sich zu führen.
+
+(6) In der Arbeitskammer dürfen sich gleichzeitig nur so viele Arbeitnehmer aufhalten wie gleichzeitig ausgeschleust werden können.
+
+2.3 Verwendung der Schleusen
+
+(1) Während der Zeit, in der Personenschleusen zur Rekompression Druckluftkranker benötigt werden, dürfen sie für andere Zwecke nicht verwendet werden.
+
+(2) Materialschleusen dürfen nicht zum Schleusen von Personen verwendet werden. Personenschleusen dürfen nicht zum Schleusen von Material verwendet werden.
+
+(3) Krankendruckluftkammern dürfen nur zur Rekompression und Behandlung Druckluftkranker sowie zu Probeschleusungen nach ärztlicher Anweisung benutzt werden.
+
+(4) Beim Ausschleusen mit Sauerstoff sind die in Nr. 1.2 Abs. 6 bezeichneten Sauerstoffatmungsanlagen und Atemmasken zu verwenden. Mit der Sauerstoffatmung darf erst begonnen werden, wenn der Druck in der Schleuse auf 1,0 bar abgesenkt worden ist.
+
+2.4 Sprengungen in der Arbeitskammer
+
+(1) Bei Sprengungen in der Arbeitskammer darf nur elektrisch gezündet werden.
+
+(2) Sprengstoffe und Zündmittel müssen getrennt voneinander eingeschleust und in die Arbeitskammer gebracht werden.
+
+(3) Vor der Sprengung ist die Arbeitskammer zu räumen. Nach der Sprengung darf sie erst wieder betreten werden, wenn die Sprengschwaden entfernt sind.
+
+2.5 Schweißen und Schneiden in der Arbeitskammer
+
+(1) Der Arbeitgeber hat dafür zu sorgen, daß für Schweiß- und Schneidarbeiten in Überdruck eine Betriebsanweisung vorliegt.
+
+(2) Schlauchleitungen für Brenngase und Sauerstoff sind mit einer Leckgassicherung auszurüsten.
+
+(3) Duckgasflaschen dürfen nur für die Dauer der Schweiß- und Schneidarbeiten in die Arbeitskammer gebracht werden.
+
+2.6 Heiße Getränke
+
+Den in Druckluft Beschäftigten ist heißer Tee oder heißer Kaffee zur Verfügung zu stellen.
+
+3. Beschaffenheit von Krankendruckluftkammern, Erholungs-, Umkleide- und Trockenräumen sowie sanitären Einrichtungen
+
+3.1 Krankendruckluftkammern
+
+(1) Krankendruckluftkammern müssen mindestens 1,85 m hoch sein und aus einer Krankenkammer sowie aus einer Vorkammer zum Ein- und Ausschleusen bestehen.
+
+(2) Krankendruckluftkammern müssen ausgerüstet sein mit
+
+1. Vorrichtungen zur Bedienung der Krankendruckluftkammer einschließlich ihrer Heizungs- und Beleuchtungsanlagen sowie ihrer Anlagen zur Regulierung der Zu- und Abluft von innen und von außen,
+
+2. einer Gegensprechanlage,
+
+3. mindestens zwei Beobachtungsfenstern,
+
+4. einer Medikamentenschleuse,
+
+5. zwei gleichen Druckmeßgeräten der Güteklasse 0,6 mit einem Mindestdurchmesser von 160 mm, von denen eines innen und das andere außen angebracht sein muß,
+
+6. einem Druckschreiber,
+
+7. einem Öl- und Wasserabscheider in der Druckluftzuleitung,
+
+8. einem Schalldämpfer für die Zuluft,
+
+9. mehreren mit Blindflanschen verschlossenen Rohrstutzen für nachträgliche Installationen,
+
+10. einer Sitzgelegenheit und einer gepolsterten Liege, die keine scharfen Kanten haben darf,
+
+11. einem Abortkübel mit geruchsbindenden Chemikalien.
+
+(3) Um den für die Krankenbehandlung erforderlichen Druck jederzeit gewährleisten zu können, muß eine Luftversorgungsanlage vorhanden sein, mit der kurzfristig der maximale Behandlungsdruck erreicht werden kann.
+
+(4) Die für Arbeitskammern und Personenschleusen geltenden Vorschriften der
+
+Nummer 1.2 Absatz 1 Satz 2;
+
+Nummer 1.2 Absatz 2;
+
+Nummer 1.2 Absatz 3;
+
+Nummer 1.3 Absatz 1 Satz 2;
+
+Nummer 1.3 Absatz 1 Satz 4 zweiter Halbsatz;
+
+Nummer 1.3 Absatz 2;
+
+Nummer 1.3 Absatz 3;
+
+Nummer 1.3 Absatz 4;
+
+Nummer 1.4 Absatz 2 Satz 1;
+
+Nummer 1.5;
+
+Nummer 1.6;
+
+Nummer 1.7 Absatz 2;
+
+Nummer 1.8;
+
+Nummer 1.10 Absatz 4 und
+
+Nummer 1.11
+
+finden auf Krankendruckluftkammern entsprechend Anwendung.
+
+3.2 Räume für ärztliche Untersuchungen und Behandlungen
+
+Räume für ärztliche Untersuchungen und Behandlungen müssen mit einem leicht zu reinigenden Fußboden versehen, hell und heizbar sein sowie einen Telefonanschluß, drei Steckdosen und ein Waschbecken mit fließendem warmem und kaltem Wasser haben. Sie müssen mindestens ausgestattet sein mit einem verschließbaren Schrank für Instrumente und Medikamente, einer Deckenleuchte, einer Stehlampe mit flexiblem Beleuchtungsteil, einer Liege, einem Stuhl, einem Hocker und einem Handtuchspender und Seife.
+
+3.3 Erholungsräume
+
+(1) Erholungsräume müssen heizbar sein; die Temperatur hat mindestens 20 Grad C zu betragen.
+
+(2) Jeder Arbeitnehmer muß in den Erholungsräumen eine Sitzgelegenheit aus wärmedämmendem Werkstoff und Platz an einem Tisch sowie die Möglichkeit zum Wärmen von Speisen haben.
+
+3.4 Umkleideräume
+
+(1) Umkleideräume müssen heizbar sein; die Temperatur hat mindestens 20 Grad C zu betragen.
+
+(2) In den Umkleideräumen ist jedem Arbeitnehmer ein verschließbarer Kleiderbehälter zur Verfügung zu stellen.
+
+3.5 Trockenräume
+
+Trockenräume müssen heizbar und mit Vorrichtungen zum Trocknen nasser Arbeitskleidung ausgestattet sein.
+
+3.6 Waschräume und Aborte
+
+(1) Waschräume und Aborte müssen den Anforderungen der Hygiene entsprechen und in räumlicher Verbindung mit den Umkleideräumen stehen.
+
+(2) In den Waschräumen muß für je 3 Arbeitnehmer einer Schicht eine Wasserzapfstelle mit Waschbecken und eine Dusche vorhanden sein. Die Zapfstellen und Duschen müssen für kaltes und warmes Wasser eingerichtet sein.
+
+(3) In Waschräumen und Aborten dürfen keine Bodenbeläge aus Holz oder ähnlichen organischen Stoffen verwendet werden.
+
+(4) Waschräume müssen heizbar sein. Die Temperatur hat mindestens 20 Grad C zu betragen.
+
+### Anhang 2 — (§ 21 Abs. 1) Ausschleusungs- und Wartezeiten
+
+Fundstelle des Originaltextes: BGBl. I 1997, 1387 - 1401
 
 (1) Die Ausschleusung der Arbeitnehmer in Druckluft hat nach der Tabelle 1 mit Sauerstoff zu erfolgen.
 
@@ -338,9 +687,20 @@ Ordnungswidrig im Sinne des § 22 Abs. 1 Nr. 4 des Arbeitszeitgesetzes handelt, 
 
 (4) Muß in Notfallsituationen die gemäß Tabelle 1 zulässige Aufenthaltszeit überschritten werden, ist die Ausschleusung mit Sauerstoff in Abstimmung mit dem ermächtigten Arzt nach der Notfalltabelle 2 vorzunehmen. Läßt eine solche Notfallsituation die Ausschleusung mit Sauerstoff wegen technischen Versagens der Sauerstoffanlage nicht zu, kann die Ausschleusung mit Druckluft nach der Notfalltabelle 3 vorgenommen werden.
 
+(5) Nach Beendigung der Arbeiten in Druckluft sind bei einem Arbeitsdruck von mehr als 1 bar folgende Wartezeiten einzuhalten:
+
+| - nach Ausschleusungen mit einer Druckstufe | 30 Minuten, |
+| --- | --- |
+| - nach Ausschleusungen mit mehreren Druckstufen | 60 Minuten, |
+| - vor Entfernung von der Arbeitsstelle länger als 12 Stunden | 90 Minuten. |
+
 (6) Der Arbeitgeber hat sicherzustellen, daß die Arbeitnehmer von dem ermächtigten Arzt über den Antritt von Flugreisen beraten werden.
 
 ### Anhang 3 — (Nach § 18 Abs. 1 Nr. 4 der Verordnung über Arbeiten in Druckluft)
+
+Fundstelle des Originaltextes: BGBl. I 1972, 1927 - 1928; bzgl. der einzelnen Änderungen vgl. Fußnote
+
+Anweisung für Schleusenwärter
 
 1. Der Schleusenwärter darf seinen Posten erst verlassen, nachdem er abgelöst worden ist, oder sämtliche Personen die Arbeitskammer und die Schleuse verlassen haben.
 
@@ -350,7 +710,23 @@ Ordnungswidrig im Sinne des § 22 Abs. 1 Nr. 4 des Arbeitszeitgesetzes handelt, 
 
 4. Der Schleusenwärter ist dafür verantwortlich, daß kein Unbefugter die Druckluftventile bedient und daß nicht mehr Personen gleichzeitig ein- oder ausgeschleust werden, als auf dem in der Schleuse befindlichen Anschlag angegeben ist.
 
-5. Der Schleusenwärter ist für die Einhaltung der für das Ein- und Ausschleusen festgelegten Bestimmungen verantwortlich. Er hat dabei insbesondere folgendes zu beachten:a)Der Zeitbedarf für das Einschleusen hat sich nach dem Schleuseninsassen zu richten, der den Druckausgleich am langsamsten erreicht. Während des Einschleusens sind die geschleusten Personen ständig im Auge zu behalten. Treten bei einer Person Beschwerden auf, ist der Druck in der Schleuse umgehend wieder abzusenken und langsamer als vorher zu steigern. Treten dabei erneut Beschwerden auf, ist die betreffende Person auszuschleusen und dem nach § 18 Abs. 1 Nr. 1 bestellten Fachkundigen oder seinem Stellvertreter hierüber Mitteilung zu machen. b)Das Ausschleusen von Personen hat bei Arbeitsdrücken von 0,7 bar oder darüber grundsätzlich mit Sauerstoff zu erfolgen, dabei ist Tabelle 1 des Anhanges 2 einzuhalten. Dabei müssen alle Personen die Sauerstoffatemmaske fest anlegen. c)Ist wegen technischen Versagens der Sauerstoffanlage das Ausschleusen mit Sauerstoffatmung nicht möglich, hat die Ausschleusung mit Druckluft gemäß Notfalltabelle 1 des Anhanges 2 zu erfolgen. d)Wird in Notfallsituationen die zulässige Aufenthaltsdauer von Personen in der Arbeitskammer überschritten, sind diese nach der Notfalltabelle 2 des Anhanges 2 mit Sauerstoffatmung auszuschleusen. e)Kann in Notfallsituationen nach Buchstabe d nicht mit Sauerstoff ausgeschleust werden, hat die Ausschleusung mit Druckluft gemäß Notfalltabelle 3 des Anhanges 2 zu erfolgen. f)Liegen die Aufenthaltszeiten in der Arbeitskammer zwischen den in den Tabellen angegebenen Werten, ist jeweils die für die höhere Aufenthaltszeit angegebene Ausschleusungszeit einzuhalten. g)Schwankt der Druck in der Arbeitskammer regelmäßig, z.B. durch Ebbe und Flut bedingt, oder vorübergehend, müssen die Ausschleusungszeiten dem höchsten Druck der jeweiligen Arbeitsschicht entsprechen. h)Während des Ausschleusens ist die Schleuse mit Frischluft zu spülen. Der Zeitbedarf für das Einschleusen hat sich nach dem Schleuseninsassen zu richten, der den Druckausgleich am langsamsten erreicht. Während des Einschleusens sind die geschleusten Personen ständig im Auge zu behalten. Treten bei einer Person Beschwerden auf, ist der Druck in der Schleuse umgehend wieder abzusenken und langsamer als vorher zu steigern. Treten dabei erneut Beschwerden auf, ist die betreffende Person auszuschleusen und dem nach § 18 Abs. 1 Nr. 1 bestellten Fachkundigen oder seinem Stellvertreter hierüber Mitteilung zu machen. Das Ausschleusen von Personen hat bei Arbeitsdrücken von 0,7 bar oder darüber grundsätzlich mit Sauerstoff zu erfolgen, dabei ist Tabelle 1 des Anhanges 2 einzuhalten. Dabei müssen alle Personen die Sauerstoffatemmaske fest anlegen. Ist wegen technischen Versagens der Sauerstoffanlage das Ausschleusen mit Sauerstoffatmung nicht möglich, hat die Ausschleusung mit Druckluft gemäß Notfalltabelle 1 des Anhanges 2 zu erfolgen. Wird in Notfallsituationen die zulässige Aufenthaltsdauer von Personen in der Arbeitskammer überschritten, sind diese nach der Notfalltabelle 2 des Anhanges 2 mit Sauerstoffatmung auszuschleusen. Kann in Notfallsituationen nach Buchstabe d nicht mit Sauerstoff ausgeschleust werden, hat die Ausschleusung mit Druckluft gemäß Notfalltabelle 3 des Anhanges 2 zu erfolgen. Liegen die Aufenthaltszeiten in der Arbeitskammer zwischen den in den Tabellen angegebenen Werten, ist jeweils die für die höhere Aufenthaltszeit angegebene Ausschleusungszeit einzuhalten. Schwankt der Druck in der Arbeitskammer regelmäßig, z.B. durch Ebbe und Flut bedingt, oder vorübergehend, müssen die Ausschleusungszeiten dem höchsten Druck der jeweiligen Arbeitsschicht entsprechen. Während des Ausschleusens ist die Schleuse mit Frischluft zu spülen.
+5. Der Schleusenwärter ist für die Einhaltung der für das Ein- und Ausschleusen festgelegten Bestimmungen verantwortlich. Er hat dabei insbesondere folgendes zu beachten:
+
+a) Der Zeitbedarf für das Einschleusen hat sich nach dem Schleuseninsassen zu richten, der den Druckausgleich am langsamsten erreicht. Während des Einschleusens sind die geschleusten Personen ständig im Auge zu behalten. Treten bei einer Person Beschwerden auf, ist der Druck in der Schleuse umgehend wieder abzusenken und langsamer als vorher zu steigern. Treten dabei erneut Beschwerden auf, ist die betreffende Person auszuschleusen und dem nach § 18 Abs. 1 Nr. 1 bestellten Fachkundigen oder seinem Stellvertreter hierüber Mitteilung zu machen.
+
+b) Das Ausschleusen von Personen hat bei Arbeitsdrücken von 0,7 bar oder darüber grundsätzlich mit Sauerstoff zu erfolgen, dabei ist Tabelle 1 des Anhanges 2 einzuhalten. Dabei müssen alle Personen die Sauerstoffatemmaske fest anlegen.
+
+c) Ist wegen technischen Versagens der Sauerstoffanlage das Ausschleusen mit Sauerstoffatmung nicht möglich, hat die Ausschleusung mit Druckluft gemäß Notfalltabelle 1 des Anhanges 2 zu erfolgen.
+
+d) Wird in Notfallsituationen die zulässige Aufenthaltsdauer von Personen in der Arbeitskammer überschritten, sind diese nach der Notfalltabelle 2 des Anhanges 2 mit Sauerstoffatmung auszuschleusen.
+
+e) Kann in Notfallsituationen nach Buchstabe d nicht mit Sauerstoff ausgeschleust werden, hat die Ausschleusung mit Druckluft gemäß Notfalltabelle 3 des Anhanges 2 zu erfolgen.
+
+f) Liegen die Aufenthaltszeiten in der Arbeitskammer zwischen den in den Tabellen angegebenen Werten, ist jeweils die für die höhere Aufenthaltszeit angegebene Ausschleusungszeit einzuhalten.
+
+g) Schwankt der Druck in der Arbeitskammer regelmäßig, z.B. durch Ebbe und Flut bedingt, oder vorübergehend, müssen die Ausschleusungszeiten dem höchsten Druck der jeweiligen Arbeitsschicht entsprechen.
+
+h) Während des Ausschleusens ist die Schleuse mit Frischluft zu spülen.
 
 6. Der Schleusenwärter darf nur bei Gefahr für Leben oder Gesundheit von Personen von den Ausschleusungszeiten der Tabellen des Anhanges 2 abweichen. Hiervon sind der für den Druckluftbetrieb verantwortliche Betriebsleiter oder sein Stellvertreter und der ermächtigte Arzt sofort zu benachrichtigen. Die zu schnell ausgeschleusten Personen sind so bald wie möglich in der Krankendruckluftkammer oder - soweit eine solche nicht vorhanden ist - in der Personenschleuse unter den Druck zu setzen, der in der Arbeitskammer bestanden hat und nach den vorgeschriebenen Zeiten der Tabellen des Anhanges 2 auszuschleusen.
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** ZStVBetrV
 **Ausfertigungsdatum:** 2005-09-23
-**Stand:** Zuletzt geändert durch Art. 9 G v. 25.6.2021 I 2099
+**Stand:** Zuletzt geändert durch Art. 6 G v. 11.1.2026 I Nr. 6
 
 ---
 
@@ -66,6 +66,8 @@ In dem Register werden die in § 4 bezeichneten Daten zu in der Bundesrepublik D
 
 6. die Angabe, dass es Mitbeschuldigte gibt.
 
+Die Angaben nach Satz 1 Nr. 3 und 4 können unter Verwendung eines Straftatenschlüssels erfolgen.
+
 (3) Es werden die folgenden Vorgangsdaten gespeichert:
 
 1. die mitteilende Stelle,
@@ -104,7 +106,11 @@ Die Berichtigung, Löschung und Einschränkung der Verarbeitung der gespeicherte
 
 2. die Polizei- und Sonderpolizeibehörden, soweit sie im Einzelfall strafverfolgend tätig sind,
 
-2a. das Bundeskriminalamt, a)nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 39 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1 des Bundeskriminalamtgesetzes erforderlich ist, oderb)nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 9 Absatz 2 und 5 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 6 Absatz 1 oder § 7 Absatz 1 oder Absatz 2 des Bundeskriminalamtgesetzes erforderlich ist, nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 39 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1 des Bundeskriminalamtgesetzes erforderlich ist, oder nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 9 Absatz 2 und 5 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 6 Absatz 1 oder § 7 Absatz 1 oder Absatz 2 des Bundeskriminalamtgesetzes erforderlich ist,
+2a. das Bundeskriminalamt,
+
+a) nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 39 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 5 Absatz 1 des Bundeskriminalamtgesetzes erforderlich ist, oder
+
+b) nach Maßgabe des § 492 Absatz 3 Satz 3 der Strafprozessordnung und des § 9 Absatz 2 und 5 des Bundeskriminalamtgesetzes, soweit dies im Einzelfall zur Erfüllung seiner Aufgaben nach § 6 Absatz 1 oder § 7 Absatz 1 oder Absatz 2 des Bundeskriminalamtgesetzes erforderlich ist,
 
 3. die Finanzbehörden in steuerstrafrechtlichen Ermittlungsverfahren der Staatsanwaltschaft (§ 402 der Abgabenordnung),
 
@@ -134,8 +140,7 @@ Die Berichtigung, Löschung und Einschränkung der Verarbeitung der gespeicherte
 
 (4) Auskunft wird nicht erteilt, soweit eine Maßgabe nach § 3 Abs. 2 entgegensteht.
 
-### § 7 — Automatisiertes Anfrage- und Auskunftsverfahren; automatisiertes
-Abrufverfahren
+### § 7 — Automatisiertes Anfrage- und Auskunftsverfahren; automatisiertes Abrufverfahren
 
 (1) Auskunftsersuchen und Auskünfte werden im Wege eines automatisierten Anfrage- und Auskunftsverfahrens übermittelt. Die Registerbehörde kann Maßnahmen zur Einführung eines automatisierten Abrufverfahrens treffen.
 

@@ -8,6 +8,73 @@
 
 ### Inhaltsübersicht
 
+| Abschnitt 1 |  |  |
+| --- | --- | --- |
+|  | Errichtung |  |
+| § 1 | Errichtung, Rechtsform, Sitz |  |
+| § 2 | Aufsicht |  |
+| Abschnitt 2 |  |  |
+|  | Aufgaben |  |
+| § 3 | Aufgaben |  |
+| Abschnitt 3 |  |  |
+|  | Organisation |  |
+| § 4 | Leitung |  |
+| § 5 | Verwaltungsrat |  |
+| § 6 | Einspruch gegen Beschlüsse des Verwaltungsrats |  |
+| § 7 | Genehmigungen |  |
+| § 8 | (weggefallen) |  |
+| Abschnitt 4 |  |  |
+|  | Postbeamtenversorgungskasse |  |
+| § 9 | Grundsätze |  |
+| § 10 | Wirtschaftsführung, Rechnungslegung |  |
+| § 11 | Rechtsnachfolge des Bundes-Pensions-Service für Post und Telekommunikation e. V. |  |
+| § 12 | Überleitung der Arbeitnehmerinnen und Arbeitnehmer des Bundes-Pensions-Service für Post und Telekommunikation e. V. |  |
+| § 13 | Überleitung der Beamtinnen und Beamten |  |
+| Abschnitt 5 |  |  |
+|  | Dienstrechtliche Aufgaben |  |
+| § 14 | Prüfungen bei Disziplinarverfahren, Entlassungen und Zurruhesetzungen |  |
+| § 15 | Ausübung der dienstrechtlichen Befugnisse bei Versorgungsempfängerinnen und Versorgungsempfängern aus dem Bereich der früheren Deutschen Bundespost |  |
+| § 16 | Beihilfebearbeitung |  |
+| § 17 | Ausübung der dienstrechtlichen Befugnisse bei der Auflösung von Postnachfolgeunternehmen |  |
+| § 18 | (weggefallen) |  |
+| Abschnitt 6 |  |  |
+|  | Wirtschaftsführung |  |
+| § 19 | Finanzierung |  |
+| § 20 | Wirtschaftsplan |  |
+| § 21 | Rechnungslegung |  |
+| § 22 | Prüfung und Entlastung der Präsidentin oder des Präsidenten |  |
+| Abschnitt 7 |  |  |
+|  | Personal |  |
+| § 23 | Beamtinnen und Beamte, Arbeitnehmerinnen und Arbeitnehmer |  |
+| § 24 | Überleitungsmaßnahmen für das Personal |  |
+| § 25 | Vorübergehende geringerwertige Verwendung |  |
+| Abschnitt 8 |  |  |
+|  | Soziale Aufgaben |  |
+| § 26 | Betriebliche Sozialeinrichtungen |  |
+|  | Unterabschnitt 1 |  |
+|  |  | Verwaltung der Postbeamtenkrankenkasse |
+| § 26a | Organe |  |
+| § 26b | Vorstand, Verwaltungsrat |  |
+| § 26c | Satzung |  |
+| § 26d | Aufgaben |  |
+|  | Unterabschnitt 2 |  |
+|  |  | Wirtschaftsführung der Postbeamtenkrankenkasse |
+| § 26e | Wirtschaftsplan |  |
+| § 26f | Grundsätze der Beitragsgestaltung |  |
+| § 26g | Beiträge in der Grundversicherung |  |
+| § 26h | Ausgleichsfonds |  |
+| § 26i | Sonstige Einnahmen |  |
+| § 26j | Freistellung der Bundesrepublik Deutschland |  |
+| § 26k | Verteilung des Verwaltungsaufwands, Verordnungsermächtigung |  |
+| § 26l | Beihilfebearbeitung für andere Stellen |  |
+|  | Unterabschnitt 3 |  |
+|  |  | Wohnungsfürsorge |
+| § 27 | Wohnungsfürsorge |  |
+| Abschnitt 9 |  |  |
+|  | Übergangsregelungen |  |
+| § 28 | Übergangsregelung im Sozialwesen |  |
+| § 29 | Vermögensübergang |  |
+
 ## Abschnitt 1: Errichtung
 
 ### § 1 — Errichtung, Rechtsform, Sitz
@@ -58,6 +125,8 @@ Die Bundesanstalt untersteht der Rechts- und Fachaufsicht des Bundesministeriums
 
 3. vom Bundesministerium der Finanzen benannte Personen, die zusammen so viele Stimmen haben, wie die Vertreterinnen und Vertreter nach den Nummern 1 und 2 zusammen.
 
+Die oder der Vorsitzende und die weiteren Mitglieder des Verwaltungsrats werden durch das Bundesministerium der Finanzen bestellt und abberufen.
+
 (2) Die Einzelheiten der Bestellung und Abberufung der Mitglieder des Verwaltungsrats, die Verteilung der Stimmen auf die Mitglieder des Verwaltungsrats sowie die Dauer der Amtszeit werden durch die Satzung geregelt.
 
 (3) Der Verwaltungsrat gibt sich eine Geschäftsordnung, die der Genehmigung durch das Bundesministerium der Finanzen bedarf.
@@ -71,6 +140,8 @@ Die Bundesanstalt untersteht der Rechts- und Fachaufsicht des Bundesministeriums
 3. die Entlastung der Präsidentin oder des Präsidenten,
 
 4. Änderungen der Satzung.
+
+Die Entlastung gemäß Satz 1 Nr. 3 befreit nicht von der dienstvertraglichen Haftung.
 
 (5) Über eine Vorlage der Präsidentin oder des Präsidenten nach Absatz 4 hat der Verwaltungsrat binnen zwei Monaten zu beschließen. Ergeht innerhalb dieser Frist kein Beschluß, gilt die Vorlage als genehmigt.
 
@@ -104,7 +175,7 @@ Die Bundesanstalt nimmt die der Postbeamtenversorgungskasse in den §§ 14 bis 1
 
 (3) Die Präsidentin oder der Präsident stellt für die Postbeamtenversorgungskasse einen Jahresabschluss und einen Lagebericht auf. § 21 Absatz 1 und 3 und § 22 gelten mit der Maßgabe entsprechend, dass die Entlastung der Präsidentin oder des Präsidenten erst nach der Entlastung der Bundesregierung (Artikel 114 Absatz 1 des Grundgesetzes) erfolgen darf.
 
-### § 11 — Rechtsnachfolge des Bundes-Pensions-Service für Post und Telekommunikation e. V.
+### § 11 — Rechtsnachfolge des Bundes-Pensions-Service für Post und Telekommunikation e. V.
 
 (1) Die Bundesanstalt tritt in die Rechte und Pflichten des Bundes-Pensions-Service für Post und Telekommunikation e. V. als Postbeamtenversorgungskasse ein.
 
@@ -112,7 +183,7 @@ Die Bundesanstalt nimmt die der Postbeamtenversorgungskasse in den §§ 14 bis 1
 
 (3) (weggefallen)
 
-### § 12 — Überleitung der Arbeitnehmerinnen und Arbeitnehmer des Bundes-Pensions-Service für Post und Telekommunikation e. V.
+### § 12 — Überleitung der Arbeitnehmerinnen und Arbeitnehmer des Bundes-Pensions-Service für Post und Telekommunikation e. V.
 
 (1) Die Bundesanstalt tritt in die Rechte und Pflichten der mit dem Bundes-Pensions-Service für Post und Telekommunikation e. V. bestehenden Arbeitsverhältnisse ein. Die betroffenen Arbeitnehmerinnen und Arbeitnehmer können dem Übergang ihres Arbeitsverhältnisses innerhalb eines Monats nach der Überleitung schriftlich widersprechen. Der Widerspruch kann gegenüber dem Bundes-Pensions-Service für Post und Telekommunikation e. V. oder der Bundesanstalt erklärt werden. § 613a des Bürgerlichen Gesetzbuchs findet keine Anwendung.
 
@@ -136,7 +207,15 @@ In Disziplinarverfahren, bei Entlassungen und Zurruhesetzungen sowie bei Herabse
 
 (1) Die Bundesanstalt nimmt die dem Dienstherrn Bund obliegenden Aufgaben und Befugnisse gegenüber folgenden Personen wahr:
 
-1. Ruhestandsbeamtinnen und Ruhestandsbeamten sowie Versorgungsempfängerinnen und Versorgungsempfängern a)des ehemaligen Sondervermögens Deutsche Bundespost,b)des ehemaligen Teilsondervermögens Deutsche Bundespost POSTDIENST,c)des ehemaligen Teilsondervermögens Deutsche Bundespost POSTBANK undd)des ehemaligen Teilsondervermögens Deutsche Bundespost TELEKOM, des ehemaligen Sondervermögens Deutsche Bundespost, des ehemaligen Teilsondervermögens Deutsche Bundespost POSTDIENST, des ehemaligen Teilsondervermögens Deutsche Bundespost POSTBANK und des ehemaligen Teilsondervermögens Deutsche Bundespost TELEKOM,
+1. Ruhestandsbeamtinnen und Ruhestandsbeamten sowie Versorgungsempfängerinnen und Versorgungsempfängern
+
+a) des ehemaligen Sondervermögens Deutsche Bundespost,
+
+b) des ehemaligen Teilsondervermögens Deutsche Bundespost POSTDIENST,
+
+c) des ehemaligen Teilsondervermögens Deutsche Bundespost POSTBANK und
+
+d) des ehemaligen Teilsondervermögens Deutsche Bundespost TELEKOM,
 
 2. Ruhestandsbeamtinnen und Ruhestandsbeamten, die zuletzt bei einem Postnachfolgeunternehmen beschäftigt waren,
 
@@ -147,6 +226,8 @@ In Disziplinarverfahren, bei Entlassungen und Zurruhesetzungen sowie bei Herabse
 4. früheren Beamtinnen und Beamten, die zuletzt bei einem Postnachfolgeunternehmen beschäftigt waren und denen Altersgeld gewährt wird, und
 
 5. Hinterbliebenen der in den Nummern 1 bis 4 genannten Personen.
+
+Im Rahmen der Zuständigkeit nach Satz 1 vertritt die Präsidentin der Bundesanstalt oder der Präsident der Bundesanstalt die Bundesrepublik Deutschland gerichtlich und außergerichtlich.
 
 (2) Die Präsidentin oder der Präsident nimmt die Befugnisse der obersten Dienstbehörde und die Befugnisse der Dienstvorgesetzten oder des Dienstvorgesetzten wahr. Sie oder er nimmt darüber hinaus die Befugnisse der obersten Dienstbehörde nach § 49 Absatz 1 des Beamtenversorgungsgesetzes für die bei den Postnachfolgeunternehmen beschäftigten Beamtinnen und Beamten sowie die sich aus § 2 Absatz 1 Nummer 5 des Dienstrechtlichen Kriegsfolgen-Abschlussgesetzes und aus § 10 des Altersgeldgesetzes ergebenden Zuständigkeiten in Versorgungs- und Altersgeldangelegenheiten wahr.
 
@@ -198,6 +279,8 @@ Die Bundesanstalt nimmt insoweit die Befugnisse der obersten Dienstbehörde wahr
 
 3. einen Stellenplan
 
+umfasst. Geschäftsjahr ist das Kalenderjahr.
+
 (2) Bestandteil des Wirtschaftsplans ist auch eine im Einzelnen aufgeschlüsselte Zuordnung der Planaufwendungen und Planinvestitionen zu folgenden Bereichen:
 
 1. Versorgungsanstalt der Deutschen Bundespost gemäß § 26 Abs. 1 und 4,
@@ -209,6 +292,8 @@ Die Bundesanstalt nimmt insoweit die Befugnisse der obersten Dienstbehörde wahr
 4. Postbeamtenkrankenkasse gemäß § 26 Abs. 2 und §§ 26a bis 26k und
 
 5. übrige Aufgaben der Bundesanstalt.
+
+Die Einzelheiten regelt die Satzung.
 
 (3) Der Wirtschaftsplan bedarf der Genehmigung gemäß § 7 Abs. 1.
 
@@ -270,6 +355,8 @@ Einer Beamtin oder einem Beamten, deren oder dessen Aufgabengebiet von Umstruktu
 
 2. im Übrigen die Berufsgenossenschaft Verkehrswirtschaft Post-Logistik Telekommunikation, die Museumsstiftung Post und Telekommunikation und die Bundesrepublik Deutschland für ihre Berechtigten oder Begünstigten.
 
+Für die Weiterführung des Erholungswerks und die Aufrechterhaltung des Betreuungswerks können besondere Vereinbarungen zum Zwecke der teilweisen Eigenfinanzierung geschlossen werden.
+
 (5) Die Bundesanstalt ist verpflichtet, die Wirtschaftlichkeit der betrieblichen Sozialeinrichtungen zu kontrollieren. Die Bundesanstalt führt die Aufsicht über die Postbeamtenkrankenkasse und die Versorgungsanstalt der Deutschen Bundespost. Die §§ 88 und 89 Abs. 1 und 3 des Vierten Buches Sozialgesetzbuch gelten entsprechend.
 
 (6) Die in Teil VI der Bundeshaushaltsordnung enthaltenen Vorschriften über die Beteiligungsrechte des Bundesministeriums der Finanzen finden auf die betrieblichen Sozialeinrichtungen keine Anwendung. Die Rechte des zuständigen Ministeriums werden von der Bundesanstalt wahrgenommen.
@@ -315,6 +402,8 @@ Einer Beamtin oder einem Beamten, deren oder dessen Aufgabengebiet von Umstruktu
 7. die Höhe der Beiträge und die Beitragsstruktur und
 
 8. die Höhe der Aufwandsentschädigung nach Absatz 6.
+
+Die Beschlüsse nach Satz 1 bedürfen der Genehmigung der Bundesanstalt. Der Verwaltungsrat kann die Bundesanstalt für Finanzdienstleistungsaufsicht um Stellungnahme bitten. Satzungsändernde Beschlüsse bedürfen einer Zweidrittelmehrheit der Mitglieder des Verwaltungsrats.
 
 ### § 26c — Satzung
 
@@ -399,6 +488,8 @@ Die Postbeamtenkrankenkasse kann nach Maßgabe öffentlich-rechtlicher Geschäft
 2. die Führung der Beihilfeakten und
 
 3. die Geltendmachung von Schadensersatzansprüchen, soweit diese Beihilfeleistungen betreffen.
+
+Die Übernahme bedarf der Zustimmung der jeweils zuständigen obersten Dienstbehörde und der Bundesanstalt.
 
 ## Unterabschnitt 3: Wohnungsfürsorge
 

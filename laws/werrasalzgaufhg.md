@@ -1,5 +1,4 @@
-# Gesetz zur Aufhebung des Gesetzes über den Abbau von Salzen im
-Grenzgebiet an der Werra
+# Gesetz zur Aufhebung des Gesetzes über den Abbau von Salzen im Grenzgebiet an der Werra
 
 **Abkürzung:** WerraSalzGAufhG
 **Ausfertigungsdatum:** 1996-01-17

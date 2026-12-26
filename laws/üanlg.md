@@ -25,7 +25,11 @@
 
 Im Sinne dieses Gesetzes sind
 
-1. überwachungsbedürftige Anlagen solche Anlagen, a)die gewerblichen oder wirtschaftlichen Zwecken dienen oder durch die Beschäftigte gefährdet werden können undb)von denen beim Betrieb erhebliche Risiken für die Sicherheit und die Gesundheit insbesondere Beschäftigter ausgehen können und die deshalb in einer auf Grund des § 31 erlassenen Rechtsverordnung als überwachungsbedürftige Anlagen bestimmt sind, die gewerblichen oder wirtschaftlichen Zwecken dienen oder durch die Beschäftigte gefährdet werden können und von denen beim Betrieb erhebliche Risiken für die Sicherheit und die Gesundheit insbesondere Beschäftigter ausgehen können und die deshalb in einer auf Grund des § 31 erlassenen Rechtsverordnung als überwachungsbedürftige Anlagen bestimmt sind,
+1. überwachungsbedürftige Anlagen solche Anlagen,
+
+a) die gewerblichen oder wirtschaftlichen Zwecken dienen oder durch die Beschäftigte gefährdet werden können und
+
+b) von denen beim Betrieb erhebliche Risiken für die Sicherheit und die Gesundheit insbesondere Beschäftigter ausgehen können und die deshalb in einer auf Grund des § 31 erlassenen Rechtsverordnung als überwachungsbedürftige Anlagen bestimmt sind,
 
 2. Beschäftigte solche im Sinne von § 2 Absatz 2 des Arbeitsschutzgesetzes,
 
@@ -75,6 +79,8 @@ Der Betreiber einer überwachungsbedürftigen Anlage ist verpflichtet, mit Betre
 
 4. regelmäßig wiederkehrend.
 
+Der Betreiber hat weiterhin sicherzustellen, dass die in § 10 Absatz 1 Nummer 3 oder Absatz 2 vorgeschriebenen Nachprüfungen durchgeführt werden.
+
 (2) Bei der Prüfung vor der ersten Inbetriebnahme müssen Prüfinhalte, die im Rahmen von Konformitätsbewertungsverfahren nach dem Produktsicherheitsrecht geprüft und dokumentiert wurden, nicht erneut geprüft werden.
 
 (3) Der Betreiber einer überwachungsbedürftigen Anlage hat die bei einer Prüfung festgestellten Mängel innerhalb eines angemessenen Zeitraums, spätestens innerhalb eines Jahres, zu beseitigen. Die Vorschriften des § 10 bleiben unberührt.
@@ -93,7 +99,13 @@ Der Betreiber einer überwachungsbedürftigen Anlage ist verpflichtet, mit Betre
 
 2. für überwachungsbedürftige Anlagen im Geschäftsbereich des Bundesministeriums der Verteidigung dieses Bundesministerium,
 
-3. für überwachungsbedürftige Anlagen a)der Eisenbahnen des Bundes, die dem Eisenbahnbetrieb dienen, undb)der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, soweit die Anlagen dem § 48 des Bundeswasserstraßengesetzes unterliegen,das Bundesministerium für Verkehr und digitale Infrastruktur. der Eisenbahnen des Bundes, die dem Eisenbahnbetrieb dienen, und der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, soweit die Anlagen dem § 48 des Bundeswasserstraßengesetzes unterliegen,
+3. für überwachungsbedürftige Anlagen
+
+a) der Eisenbahnen des Bundes, die dem Eisenbahnbetrieb dienen, und
+
+b) der Wasserstraßen- und Schifffahrtsverwaltung des Bundes, soweit die Anlagen dem § 48 des Bundeswasserstraßengesetzes unterliegen,
+
+das Bundesministerium für Verkehr und digitale Infrastruktur.
 
 ### § 8 — Betriebsverbot
 
@@ -333,6 +345,8 @@ Die Zulassungsbehörde übermittelt der Aufsichtsbehörde gemäß § 26 auf Anfo
 
 3. die Vorlage und Übersendung von Unterlagen verlangen sowie die dazu erforderlichen Anordnungen treffen.
 
+Werden der zuständigen Behörde dabei Tatsachen bekannt, die auf ein nicht rechtskonformes Verhalten einer zugelassenen Überwachungsstelle schließen lassen, hat sie die Zulassungsbehörde zu unterrichten.
+
 (2) Die zugelassene Überwachungsstelle hat die Maßnahmen nach Absatz 1 Nummer 2 zu dulden. Das Grundrecht der Unverletzlichkeit der Wohnung gemäß Artikel 13 des Grundgesetzes wird insoweit eingeschränkt.
 
 ### § 29 — Betriebs- und Geschäftsgeheimnisse
@@ -353,13 +367,25 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 
 2. die Anforderungen, die an die Errichtung, die Änderung und den Betrieb überwachungsbedürftiger Anlagen im Hinblick auf die Sicherheit und den Gesundheitsschutz Beschäftigter und anderer Personen zu stellen sind,
 
-3. die Umstände, unter denen überwachungsbedürftige Anlagen a)angezeigt werden müssen oderb)einer Erlaubnis bedürfen und die Umstände, unter denen eine solche Erlaubnis erlischt, angezeigt werden müssen oder einer Erlaubnis bedürfen und die Umstände, unter denen eine solche Erlaubnis erlischt,
+3. die Umstände, unter denen überwachungsbedürftige Anlagen
+
+a) angezeigt werden müssen oder
+
+b) einer Erlaubnis bedürfen und die Umstände, unter denen eine solche Erlaubnis erlischt,
 
 4. Art, Umfang und Fristen von Prüfungen überwachungsbedürftiger Anlagen gemäß § 7 Absatz 1,
 
 5. Informationen, die an überwachungsbedürftigen Anlagen an geeigneter Stelle vorhanden sein müssen,
 
-6. die Bildung eines Ausschusses, dem die Aufgaben übertragen werden, a)das Bundesministerium für Arbeit und Soziales zu Fragen der Errichtung und des Betriebes überwachungsbedürftiger Anlagen zu beraten,b)dem Stand der Technik entsprechende Regeln und sonstige gesicherte wissenschaftliche Erkenntnisse zum sicheren Betrieb überwachungsbedürftiger Anlagen zu ermitteln sowiec)Regeln zu ermitteln, wie die Anforderungen, die in diesem Gesetz sowie in Rechtsverordnung nach Satz 1 gestellt werden, erfüllt werden können;das Bundesministerium für Arbeit und Soziales kann die Regeln und Erkenntnisse nach Prüfung amtlich bekannt machen, das Bundesministerium für Arbeit und Soziales zu Fragen der Errichtung und des Betriebes überwachungsbedürftiger Anlagen zu beraten, dem Stand der Technik entsprechende Regeln und sonstige gesicherte wissenschaftliche Erkenntnisse zum sicheren Betrieb überwachungsbedürftiger Anlagen zu ermitteln sowie Regeln zu ermitteln, wie die Anforderungen, die in diesem Gesetz sowie in Rechtsverordnung nach Satz 1 gestellt werden, erfüllt werden können;
+6. die Bildung eines Ausschusses, dem die Aufgaben übertragen werden,
+
+a) das Bundesministerium für Arbeit und Soziales zu Fragen der Errichtung und des Betriebes überwachungsbedürftiger Anlagen zu beraten,
+
+b) dem Stand der Technik entsprechende Regeln und sonstige gesicherte wissenschaftliche Erkenntnisse zum sicheren Betrieb überwachungsbedürftiger Anlagen zu ermitteln sowie
+
+c) Regeln zu ermitteln, wie die Anforderungen, die in diesem Gesetz sowie in Rechtsverordnung nach Satz 1 gestellt werden, erfüllt werden können;
+
+das Bundesministerium für Arbeit und Soziales kann die Regeln und Erkenntnisse nach Prüfung amtlich bekannt machen,
 
 7. besondere Anforderungen, die eine zugelassene Überwachungsstelle über die in den §§ 15 bis 17 und § 20 genannten Anforderungen für die Erteilung einer Zulassung hinaus erfüllen muss,
 
@@ -391,11 +417,23 @@ Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen
 
 11. entgegen § 14 Satz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-12. einer vollziehbaren Anordnung nach a)§ 21 Satz 2, § 22 Nummer 1, § 23 Absatz 1 Satz 1, § 27 Absatz 1 Satz 1 oder Absatz 2 Satz 3 oder § 28 Absatz 1 Satz 1 Nummer 1 oder 3 oderb)§ 27 Absatz 5 Nummer 2, 3, 4 oder 5zuwiderhandelt, § 21 Satz 2, § 22 Nummer 1, § 23 Absatz 1 Satz 1, § 27 Absatz 1 Satz 1 oder Absatz 2 Satz 3 oder § 28 Absatz 1 Satz 1 Nummer 1 oder 3 oder § 27 Absatz 5 Nummer 2, 3, 4 oder 5
+12. einer vollziehbaren Anordnung nach
+
+a) § 21 Satz 2, § 22 Nummer 1, § 23 Absatz 1 Satz 1, § 27 Absatz 1 Satz 1 oder Absatz 2 Satz 3 oder § 28 Absatz 1 Satz 1 Nummer 1 oder 3 oder
+
+b) § 27 Absatz 5 Nummer 2, 3, 4 oder 5
+
+zuwiderhandelt,
 
 13. entgegen § 24 Satz 1, § 27 Absatz 4 Satz 1 oder § 28 Absatz 2 Satz 1 eine Maßnahme nicht duldet oder
 
-14. einer Rechtsverordnung nach § 31 Satz 2 a)Nummer 2 oder 3 Buchstabe b oderb)Nummer 3 Buchstabe a odereiner vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist. Nummer 2 oder 3 Buchstabe b oder Nummer 3 Buchstabe a oder
+14. einer Rechtsverordnung nach § 31 Satz 2
+
+a) Nummer 2 oder 3 Buchstabe b oder
+
+b) Nummer 3 Buchstabe a oder
+
+einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
 (2) Die Ordnungswidrigkeit kann in den Fällen des Absatzes 1 Nummer 4, 5, 8, 12 Buchstabe b und Nummer 14 Buchstabe a mit einer Geldbuße bis zu hunderttausend Euro, in den übrigen Fällen mit einer Geldbuße bis zu zehntausend Euro geahndet werden.
 

@@ -1,5 +1,4 @@
-# Verordnung zur Einführung von Vordrucken für die Zustellung im
-gerichtlichen Verfahren
+# Verordnung zur Einführung von Vordrucken für die Zustellung im gerichtlichen Verfahren
 
 **Abkürzung:** ZustVV
 **Ausfertigungsdatum:** 2002-02-12
@@ -51,8 +50,16 @@ Der Bundesrat hat zugestimmt.
 
 ### Anlage 1 — (zu § 1 Nummer 1)
 
+(Fundstelle: BGBl. 2025 I Nr. 103, S. 3 – 4)
+
 ### Anlage 2 — (zu § 1 Nummer 2)
 
-### Anlage 3 — (zu § 1 Nr. 3)
+(Fundstelle: BGBl. 2025 I Nr. 103, S. 5)
 
-### Anlage 4 — (zu § 1 Nr. 4)
+### Anlage 3 — (zu § 1 Nr. 3) Äußerer Umschlag/Auftrag
+
+(Fundstelle: BGBl. I 2002, 675)
+
+### Anlage 4 — (zu § 1 Nr. 4) Benachrichtigung
+
+(Fundstelle: BGBl. I 2002, 676)

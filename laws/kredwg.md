@@ -2,13 +2,318 @@
 
 **Abkürzung:** KredWG
 **Ausfertigungsdatum:** 1961-07-10
-**Stand:** Neugefasst durch Bek. v. 9.9.1998 I 2776
+**Stand:** Zuletzt geändert durch Art. 9 G v. 12.5.2026 I Nr. 139
+**Hinweis:** Neugefasst durch Bek. v. 9.9.1998 I 2776
 
 ---
 
 ### Inhaltsübersicht
 
-1. Kreditinstitute, Finanzdienstleistungsinstitute, Finanzholding-Gesellschaften, gemischte Finanzholding-Gesellschaften und gemischte Holdinggesellschaften sowie Finanzunternehmen
+| Erster Abschnitt |  |
+| --- | --- |
+|  | Allgemeine Vorschriften |
+|  | 1. Kreditinstitute, Finanzdienstleistungsinstitute, Finanzholding-Gesellschaften, gemischte Finanzholding-Gesellschaften und gemischte Holdinggesellschaften sowie Finanzunternehmen |
+| § 1 | Begriffsbestimmungen; Verordnungsermächtigung |
+| § 1a | Geltung der Richtlinie 2013/36/EU und der Verordnungen (EU) Nr. 575/2013, (EG) Nr. 1060/2009, (EU) 2015/534 und (EU) 2017/2402 für Kredit- und Finanzdienstleistungsinstitute |
+| § 1b | Unzuverlässigkeit von sanktionierten Personen |
+| § 2 | Ausnahmen |
+| § 2a | Ausnahmen für gruppenangehörige Institute und Institute, die institutsbezogenen Sicherungssystemen angehören |
+| § 2b | Rechtsform |
+| § 2c | Inhaber bedeutender Beteiligungen |
+| § 2d | Leitungsorgane von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften |
+| § 2e | Ausnahmen für gemischte Finanzholding-Gesellschaften |
+| § 2f | Zulassung von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften; Verordnungsermächtigung |
+| § 2g | Einrichtung eines zwischengeschalteten EU-Mutterunternehmens bei Mutterunternehmen mit Sitz in einem Drittstaat; Verordnungsermächtigung |
+| § 2h | Erwerb einer wesentlichen Beteiligung |
+| § 2i | Verschmelzungen und Spaltungen |
+| § 3 | Verbotene Geschäfte |
+| § 4 | Entscheidungen der Bundesanstalt für Finanzdienstleistungsaufsicht |
+|  | 2. Bundesanstalt für Finanzdienstleistungsaufsicht |
+| § 5 | Elektronische Übermittlung von Verwaltungsakten; Verordnungsermächtigung |
+| § 6 | Aufgaben |
+| § 6a | Besondere Aufgaben |
+| § 6b | Aufsichtliche Überprüfung und Beurteilung |
+| § 6c | Zusätzliche Eigenmittelanforderungen |
+| § 6d | Eigenmittelempfehlung |
+| § 7 | Zusammenarbeit mit der Deutschen Bundesbank |
+| § 7a | Zusammenarbeit mit der Europäischen Kommission |
+| § 7b | Zusammenarbeit mit der Europäischen Bankenaufsichtsbehörde, der Europäischen Wertpapier- und Marktaufsichtsbehörde und der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung |
+| § 7c | (weggefallen) |
+| § 7d | Zusammenarbeit mit dem Europäischen Ausschuss für Systemrisiken |
+| § 8 | Zusammenarbeit mit anderen Stellen |
+| § 8a | Besondere Aufgaben bei der Aufsicht auf zusammengefasster Basis |
+| § 8b | Zuständigkeit für die Aufsicht auf zusammengefasster Basis |
+| § 8c | Übertragung der Zuständigkeit für die Aufsicht über Institutsgruppen, Finanzholding-Gruppen, gemischte Finanzholding-Gruppen und gruppenangehörige Institute |
+| § 8d | (weggefallen) |
+| § 8e | Aufsichtskollegien |
+| § 8f | Zusammenarbeit bei der Aufsicht über bedeutende Zweigniederlassungen |
+| § 8g | Zusammenarbeit bei der Aufsicht über Zweigstellen und Kreditinstitute, die derselben Drittstaatengruppe angehören |
+| § 8h | Zusammenarbeit mit Abwicklungsbehörden |
+| § 9 | Verschwiegenheitspflicht |
+| Zweiter Abschnitt |  |
+|  | Vorschriften für Institute, Institutsgruppen, Finanzholding-Gruppen, gemischte Finanzholding-Gruppen und gemischte Holdinggesellschaften |
+|  | 1. Eigenmittel und Liquidität |
+| § 10 | Ergänzende Anforderungen an die Eigenmittelausstattung von Instituten, Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen; Verordnungsermächtigung |
+| § 10a | Ermittlung der Eigenmittelausstattung von Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen; Verordnungsermächtigung |
+| § 10b | Verhältnis der Kapitalpufferanforderungen zu anderen Kapitalanforderungen und zur Eigenmittelempfehlung |
+| § 10c | Kapitalerhaltungspuffer |
+| § 10d | Antizyklischer Kapitalpuffer |
+| § 10e | Kapitalpuffer für systemische Risiken |
+| § 10f | Kapitalpuffer für global systemrelevante Institute |
+| § 10g | Kapitalpuffer für anderweitig systemrelevante Institute |
+| § 10h | Zusammenwirken der Kapitalpuffer für systemische Risiken, für global systemrelevante Institute und für anderweitig systemrelevante Institute |
+| § 10i | Kombinierte Kapitalpufferanforderung |
+| § 10j | Anforderung an den Puffer der Verschuldungsquote |
+| § 11 | Liquidität; Verordnungsermächtigung |
+| § 12 | Potentiell systemrelevante Institute |
+| § 12a | Begründung von Unternehmensbeziehungen |
+|  | 2. Kreditgeschäft |
+| § 13 | Großkredite; Verordnungsermächtigung |
+| §§ 13a und 13b | (weggefallen) |
+| § 13c | Gruppeninterne Transaktionen mit gemischten Holdinggesellschaften |
+| § 13d | (weggefallen) |
+| § 14 | Millionenkredite |
+| § 15 | Organtransaktionen |
+| § 16 | (aufgehoben) |
+| § 17 | Haftungsbestimmung |
+| § 18 | Kreditunterlagen |
+| § 18a | Verbraucherdarlehen und Finanzierungshilfen; Verordnungsermächtigung |
+| § 19 | Begriff des Kredits für § 14 und des Kreditnehmers für die §§ 14, 15 und 18 |
+| § 20 | Ausnahmen von den Verpflichtungen nach § 14 |
+| §§ 20a bis 20c | (weggefallen) |
+| § 21 | Begriff des Kredits für die §§ 15 bis 18 |
+| § 22 | Verordnungsermächtigung für Millionenkredite |
+|  | 2a. Refinanzierungsregister |
+| § 22a | Registerführendes Unternehmen |
+| § 22b | Führung des Refinanzierungsregisters für Dritte |
+| § 22c | Refinanzierungsmittler |
+| § 22d | Refinanzierungsregister; Verordnungsermächtigung |
+| § 22e | Bestellung des Verwalters |
+| § 22f | Verhältnis des Verwalters zur Bundesanstalt |
+| § 22g | Aufgaben des Verwalters |
+| § 22h | Verhältnis des Verwalters zum registerführenden Unternehmen und zum Refinanzierungsunternehmen |
+| § 22i | Vergütung des Verwalters |
+| § 22j | Wirkungen der Eintragung in das Refinanzierungsregister |
+| § 22k | Beendigung und Übertragung der Registerführung |
+| § 22l | Bestellung des Sachwalters bei Eröffnung des Insolvenzverfahrens |
+| § 22m | Bekanntmachung der Bestellung des Sachwalters |
+| § 22n | Aufgaben und Rechtsstellung des Sachwalters |
+| § 22o | Bestellung des Sachwalters bei Insolvenzgefahr |
+|  | 3. Kundenrechte |
+| § 22p | (weggefallen) |
+|  | 4. Werbung und Hinweispflichten der Institute |
+| § 23 | Werbung |
+| § 23a | Sicherungseinrichtung |
+|  | 5. Besondere Pflichten |
+| § 24 | Anzeigen; Verordnungsermächtigung |
+| § 24a | Errichtung einer Zweigniederlassung und Erbringung grenzüberschreitender Dienstleistungen in anderen Staaten des Europäischen Wirtschaftsraums |
+| § 24b | Teilnahme an Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen sowie interoperablen Systemen |
+| § 24c | Automatisierter Abruf von Kontoinformationen |
+| § 25 | Finanzinformationen, Informationen zur Risikotragfähigkeit und zur Liquiditätssteuerung, Refinanzierungspläne; Verordnungsermächtigung |
+| § 25a | Besondere organisatorische Pflichten, Bestimmungen für Risikoträger; Verordnungsermächtigung |
+| § 25b | Auslagerung von Aktivitäten und Prozessen; Verordnungsermächtigung |
+| § 25c | Geschäftsleiter |
+| § 25d | Verwaltungs- oder Aufsichtsorgan |
+| § 25e | Anforderungen bei Inhabern von Schlüsselfunktionen und vertraglich gebundenen Vermittlern |
+| § 25f | Besondere Anforderungen an die ordnungsgemäße Geschäftsorganisation von CRR-Kreditinstituten sowie von Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen, denen ein CRR-Kreditinstitut angehört; Verordnungsermächtigung |
+|  | 5a. Bargeldloser Zahlungsverkehr; Verhinderung von Geldwäsche, Terrorismusfinanzierung und sonstigen strafbaren Handlungen zu Lasten der Institute |
+| § 25g | Einhaltung der besonderen organisatorischen Pflichten im bargeldlosen Zahlungsverkehr |
+| § 25h | Interne Sicherungsmaßnahmen |
+| § 25i | Allgemeine Sorgfaltspflichten in Bezug auf E-Geld |
+| § 25j | Zeitpunkt der Identitätsprüfung |
+| § 25k | Verstärkte Sorgfaltspflichten |
+| § 25l | Geldwäscherechtliche Pflichten für Finanzholding-Gesellschaften |
+| § 25m | Verbotene Geschäfte |
+| § 25n | (weggefallen) |
+|  | 5b. Vorlage von Rechnungslegungsunterlagen |
+| § 26 | Vorlage von Jahresabschluss, Lagebericht und Prüfungsberichten |
+|  | 5c. Offenlegung |
+| § 26a | Offenlegung durch die Institute |
+|  | 5d. Besondere Pflichten bei qualifizierter Kryptoverwahrung |
+| § 26b | Vermögenstrennung |
+|  | 5e. Besondere Pflichten in Bezug auf Umwelt-, Sozial- und Unternehmensführungsrisiken |
+| § 26c | ESG-Risiken im Risikomanagement |
+| § 26d | ESG-Risikoplan |
+|  | 6. Prüfung und Prüferbestellung |
+| § 27 | (aufgehoben) |
+| § 28 | Bestellung des Prüfers in besonderen Fällen |
+| § 29 | Besondere Pflichten des Prüfers |
+| § 30 | Bestimmung von Prüfungsinhalten |
+|  | 7. Befreiungen |
+| § 31 | Befreiungen; Verordnungsermächtigung |
+| Dritter Abschnitt |  |
+|  | Vorschriften über die Beaufsichtigung der Institute |
+|  | 1. Zulassung zum Geschäftsbetrieb |
+| § 32 | Erlaubnis |
+| § 33 | Versagung der Erlaubnis |
+| § 33a | Aussetzung oder Beschränkung der Erlaubnis bei Unternehmen mit Sitz außerhalb der Europäischen Union |
+| § 33b | Anhörung der zuständigen Stellen eines anderen Staates des Europäischen Wirtschaftsraums |
+| § 34 | Stellvertretung und Fortführung bei Todesfall |
+| § 35 | Erlöschen und Aufhebung der Erlaubnis |
+| § 36 | Maßnahmen gegen Geschäftsleiter und Mitglieder des Verwaltungs- oder Aufsichtsorgans |
+| § 36a | Tätigkeitsverbot für natürliche Personen |
+| § 37 | Einschreiten gegen unerlaubte oder verbotene Geschäfte |
+| § 38 | Folgen der Aufhebung und des Erlöschens der Erlaubnis, Maßnahmen bei der Abwicklung |
+|  | 2. Bezeichnungsschutz |
+| § 39 | Bezeichnungen "Bank" und "Bankier" |
+| § 40 | Bezeichnung "Sparkasse" |
+| § 41 | Ausnahmen |
+| § 42 | Entscheidung der Bundesanstalt |
+| § 43 | Registervorschriften |
+|  | 3. Auskünfte und Prüfungen |
+| § 44 | Auskünfte und Prüfungen von Instituten, Anbietern von Nebendienstleistungen, Finanzholding-Gesellschaften, gemischten Finanzholding-Gesellschaften und anderen Unternehmen |
+| § 44a | Grenzüberschreitende Auskünfte und Prüfungen |
+| § 44b | Prüfung der Inhaber bedeutender Beteiligungen |
+| § 44c | Verfolgung unerlaubter Bankgeschäfte und Finanzdienstleistungen |
+|  | 4. Maßnahmen in besonderen Fällen |
+| § 45 | Maßnahmen zur Sicherstellung einer dauerhaften Erfüllung der regulatorischen Anforderungen |
+| § 45a | Maßnahmen gegenüber Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften |
+| § 45b | Maßnahmen bei organisatorischen Mängeln |
+| § 45c | Sonderbeauftragter |
+| § 46 | Maßnahmen bei Gefahr |
+| § 46a | Untersagungs- und Anordnungsbefugnis bei Verwenden externer Ratings |
+| § 46b | Insolvenzantrag |
+| § 46c | Insolvenzrechtliche Fristen und Haftungsfragen |
+| § 46d | Unterrichtung der anderen Staaten des Europäischen Wirtschaftsraums über Sanierungsmaßnahmen |
+| § 46e | Insolvenzverfahren in den Staaten des Europäischen Wirtschaftsraums |
+| § 46f | Unterrichtung der Gläubiger im Insolvenzverfahren und Insolvenzrangfolge |
+| § 46g | Moratorium, Einstellung des Bank- und Börsenverkehrs |
+| § 46h | Wiederaufnahme des Bank- und Börsenverkehrs |
+| § 46i | Zuordnung verwahrter kryptografischer Instrumente, Kosten der Aussonderung |
+| § 47 | Anordnungsbefugnis nach der Verordnung (EU) Nr. 1286/2014 |
+| § 47a | Besondere Befugnisse nach der Verordnung (EU) 2022/2554 |
+| § 48 | Maßnahmen bei Verstößen gegen die Verordnung (EU) 2017/2402 |
+| § 48a | Maßnahmen bei Risiko einer übermäßigen Konzentration von Risikopositionen gegenüber einer zentralen Gegenpartei |
+|  | 4a. Maßnahmen gegenüber Kreditinstituten bei Gefahren für die Stabilität des Finanzsystems |
+| § 48b | (weggefallen) |
+| § 48c | (weggefallen) |
+| § 48d | (weggefallen) |
+| § 48e | (weggefallen) |
+| § 48f | (weggefallen) |
+| § 48g | (weggefallen) |
+| § 48h | (weggefallen) |
+| § 48i | (weggefallen) |
+| § 48j | (weggefallen) |
+| § 48k | (weggefallen) |
+| § 48l | (weggefallen) |
+| § 48m | (weggefallen) |
+| § 48n | (weggefallen) |
+| § 48o | (weggefallen) |
+| § 48p | (weggefallen) |
+| § 48q | (weggefallen) |
+| § 48r | (weggefallen) |
+| § 48s | (weggefallen) |
+| § 48t | Maßnahmen zur Begrenzung makroprudenzieller oder systemischer Risiken |
+| § 48u | Maßnahmen zur Begrenzung makroprudenzieller Risiken im Bereich der Darlehensvergabe zum Bau oder zum Erwerb von Wohnimmobilien; Verordnungsermächtigung |
+|  | 5. Vollziehbarkeit, Zwangsmittel, Umlage und Kosten |
+| § 49 | Sofortige Vollziehbarkeit |
+| § 50 | Periodische Zwangsgelder |
+| § 51 | Umlage und Kosten |
+| Vierter Abschnitt |  |
+|  | Besondere Vorschriften für Wohnungsunternehmen mit Spareinrichtung |
+| § 51a | Anforderungen an die Eigenkapitalausstattung für Wohnungsunternehmen mit Spareinrichtung |
+| § 51b | Anforderungen an die Liquidität für Wohnungsunternehmen mit Spareinrichtung |
+| § 51c | Sonstige Sondervorschriften für Wohnungsunternehmen mit Spareinrichtung |
+| Fünfter Abschnitt |  |
+|  | Sondervorschriften |
+| § 52 | Sonderaufsicht |
+| § 52a | Verjährung von Ansprüchen gegen Organmitglieder von Kreditinstituten |
+| § 53 | Zweigstellen von Unternehmen mit Sitz im Ausland; Verordnungsermächtigung |
+| § 53a | Repräsentanzen von Instituten mit Sitz im Ausland |
+| § 53b | Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums |
+| § 53c | Besondere Anforderungen an CRD-Drittstaatenzweigstellen |
+| § 53ca | Einstufung von CRD-Drittstaatenzweigstellen in Risikoklassen |
+| § 53cb | Qualifizierte CRD-Drittstaatenzweigstellen |
+| § 53cc | Voraussetzungen der Erlaubniserteilung |
+| § 53cd | Versagungs-, Erlöschens- und Aufhebungsgründe |
+| § 53ce | Kapitalausstattung |
+| § 53cf | Liquiditätsanforderungen |
+| § 53cg | Interne Unternehmensführung und Risikomanagement |
+| § 53ch | Buchungs- und Rechnungslegungsvorschriften |
+| § 53ci | Verpflichtung zur Gründung eines Tochterunternehmens |
+| § 53cj | Bewertung der Systemrelevanz |
+| § 53ck | Meldepflichten |
+| § 53cl | Häufigkeit der Meldung |
+| § 53cm | Aufsichtliches Prüfungsprogramm |
+| § 53cn | Aufsichtliche Überprüfung und Beurteilung |
+| § 53co | Aufsichtsmaßnahmen |
+| § 53cp | Zusammenarbeit und Aufsichtskollegien |
+| § 53cq | Meldung an die Europäische Bankenaufsichtsbehörde |
+| § 53d | Mutterunternehmen mit Sitz in einem Drittstaat |
+| Sechster Abschnitt |  |
+|  | Sondervorschriften für zentrale Gegenparteien und Zentralverwahrer |
+|  | 1. Zentrale Gegenparteien |
+| § 53e | Inhaber bedeutender Beteiligungen |
+| § 53f | Aufsichtskollegien |
+| § 53g | Finanzmittelausstattung von zentralen Gegenparteien |
+| § 53h | Liquidität |
+| § 53i | Gewährung des Zugangs nach den Artikeln 7 und 8 der Verordnung (EU) Nr. 648/2012 |
+| § 53j | Anzeigen; Verordnungsermächtigung |
+| § 53k | Auslagerung von Aktivitäten und Prozessen |
+| § 53l | Anordnungsbefugnis; Maßnahmen bei organisatorischen Mängeln |
+| § 53m | Inhalt des Zulassungsantrags; Anforderung von Unterlagen; Verzicht auf die Anhörung |
+| § 53n | Maßnahmen zur Verbesserung der Finanzmittel und der Liquidität einer nach der Verordnung (EU) Nr. 648/2012 zugelassenen zentralen Gegenpartei |
+|  | 2. Zentralverwahrer |
+| § 53o | Anträge nach der Verordnung (EU) Nr. 909/2014; Verschwiegenheitspflicht |
+| § 53p | Anordnungsbefugnis für die Aufsicht nach der Verordnung (EU) Nr. 909/2014 |
+| § 53q | Eigentumsrechte an Zentralverwahrern |
+| Abschnitt 6a |  |
+|  | DLT-Pilotregelung nach der Verordnung (EU) 2022/858 |
+| § 53r | Zuständigkeit |
+| § 53s | Ausnahmen von der Erlaubnispflicht nach § 32 |
+| § 53t | DLT-Abwicklungssysteme und DLT-Handels- und Abwicklungssysteme |
+| § 53u | Unterlagen und Anträge nach der Verordnung (EU) 2022/858 |
+| § 53v | Betreiber organisierter Märkte |
+| Siebenter Abschnitt |  |
+|  | Strafvorschriften, Bußgeldvorschriften |
+| § 54 | Verbotene Geschäfte, Handeln ohne Erlaubnis |
+| § 54a | Strafvorschriften |
+| § 55 | Verletzung der Pflicht zur Anzeige der Zahlungsunfähigkeit oder der Überschuldung |
+| § 55a | Unbefugte Verwertung von Angaben über Millionenkredite |
+| § 55b | Unbefugte Offenbarung von Angaben über Millionenkredite |
+| § 56 | Bußgeldvorschriften |
+| § 57 | Bußgeldvorschriften |
+| § 58 | (weggefallen) |
+| § 59 | Geldbußen gegen Unternehmen |
+| § 60 | Zuständige Verwaltungsbehörde |
+| § 60a | Beteiligung der Bundesanstalt und Mitteilungen in Strafsachen |
+| § 60b | Bekanntmachung von Maßnahmen |
+| § 60c | Bekanntmachung von Maßnahmen und Sanktionen wegen Verstößen gegen die Verordnung (EU) Nr. 909/2014, die Verordnung (EU) 2015/2365, die Verordnung (EU) 2016/1011, die Verordnung (EU) 2017/2402 oder die Verordnung (EU) 2022/2554 |
+| § 60d | Bekanntmachung von Maßnahmen und Sanktionen gegen Wertpapierdienstleistungsunternehmen |
+| Achter Abschnitt |  |
+|  | Übergangs- und Schlußvorschriften |
+| § 61 | Erlaubnis für bestehende Kreditinstitute |
+| § 62 | Überleitungsbestimmungen |
+| § 63 | (Aufhebung und Änderung von Rechtsvorschriften) |
+| § 63a | Sondervorschriften für das in Artikel 3 des Einigungsvertrages genannte Gebiet |
+| § 64 | Nachfolgeunternehmen der Deutschen Bundespost |
+| § 64a | Übergangsvorschrift zum Risikoreduzierungsgesetz |
+| § 64b | Übergangsvorschrift zu § 24 Absatz 1d |
+| § 64c | Übergangsvorschriften zum Bankenrichtlinienumsetzungs- und Bürokratieentlastungsgesetz |
+| § 64d | (weggefallen) |
+| § 64e | Übergangsvorschriften zum Sechsten Gesetz zur Änderung des Gesetzes über das Kreditwesen |
+| § 64f | Übergangsvorschriften zum Vierten Finanzmarktförderungsgesetz |
+| § 64g | Übergangsvorschriften zum Finanzkonglomeraterichtlinie-Umsetzungsgesetz |
+| § 64h | Übergangsvorschriften zum Gesetz zur Umsetzung der neu gefassten Bankenrichtlinie und der neu gefassten Kapitaladäquanzrichtlinie |
+| § 64i | Übergangsvorschriften zum Finanzmarktrichtlinie-Umsetzungsgesetz |
+| § 64j | Übergangsvorschriften zum Jahressteuergesetz 2009 |
+| § 64k | Übergangsvorschrift zum Gesetz zur Umsetzung der Beteiligungsrichtlinie |
+| § 64l | Übergangsvorschrift zur Erlaubnis für die Anlageverwaltung |
+| § 64m | Übergangsvorschrift zum Brexit-Steuerbegleitgesetz |
+| § 64n | Übergangsvorschrift zum Gesetz zur Novellierung des Finanzanlagenvermittler- und Vermögensanlagenrechts |
+| § 64o | Übergangsvorschriften zum EMIR-Ausführungsgesetz |
+| § 64p | Übergangsvorschrift zum Hochfrequenzhandelsgesetz |
+| § 64q | Übergangsvorschrift zum AIFM-Umsetzungsgesetz |
+| § 64r | Übergangsvorschriften zum CRD IV-Umsetzungsgesetz |
+| § 64s | (weggefallen) |
+| § 64t | (weggefallen) |
+| § 64u | (weggefallen) |
+| § 64v | Übergangsvorschriften zum Ersten Finanzmarktnovellierungsgesetz |
+| § 64w | (weggefallen) |
+| § 64x | Übergangsvorschrift zum Zweiten Finanzmarktnovellierungsgesetz |
+| § 64y | (weggefallen) |
+| § 65 | Übergangsvorschrift zum Gesetz zur Einführung von elektronischen Wertpapieren |
+| § 65a | Übergangsvorschrift zum Finanzmarktdigitalisierungsgesetz |
 
 ## 1.: Kreditinstitute, Finanzdienstleistungsinstitute, Finanzholding-Gesellschaften, gemischte Finanzholding-Gesellschaften und gemischte Holdinggesellschaften sowie Finanzunternehmen
 
@@ -58,11 +363,31 @@
 
 3. die Verwaltung einzelner in Finanzinstrumenten angelegter Vermögen für andere mit Entscheidungsspielraum (Finanzportfolioverwaltung),
 
-4. der Eigenhandel durch das a)kontinuierliche Anbieten des An- und Verkaufs von Finanzinstrumenten zu selbst gestellten Preisen für eigene Rechnung unter Einsatz des eigenen Kapitals,b)häufige organisierte und systematische Betreiben von Handel mit Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten für eigene Rechnung außerhalb eines organisierten Marktes oder eines multilateralen oder organisierten Handelssystems, wenn Kundenaufträge außerhalb eines geregelten Marktes oder eines multilateralen oder organisierten Handelssystems ausgeführt werden, ohne dass ein multilaterales Handelssystem betrieben wird (systematische Internalisierung),c)Anschaffen oder Veräußern von Finanzinstrumenten für eigene Rechnung als Dienstleistung für andere oderd)Kaufen oder Verkaufen von Finanzinstrumenten für eigene Rechnung als unmittelbarer oder mittelbarer Teilnehmer eines inländischen organisierten Marktes oder eines multilateralen oder organisierten Handelssystems mittels einer hochfrequenten algorithmischen Handelstechnik, die gekennzeichnet ist durch aa)eine Infrastruktur zur Minimierung von Netzwerklatenzen und anderen Verzögerungen bei der Orderübertragung (Latenzen), die mindestens eine der folgenden Vorrichtungen für die Eingabe algorithmischer Aufträge aufweist: Kollokation, Proximity Hosting oder direkter elektronischer Hochgeschwindigkeitszugang,bb)die Fähigkeit des Systems, einen Auftrag ohne menschliche Intervention im Sinne des Artikels 18 der Delegierten Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1) in der jeweils geltenden Fassung, einzuleiten, zu erzeugen, weiterzuleiten oder auszuführen undcc)ein hohes untertägiges Mitteilungsaufkommen im Sinne des Artikels 19 der Delegierten Verordnung (EU) 2017/565 in Form von Aufträgen, Kursangaben oder Stornierungenauch ohne dass eine Dienstleistung für andere vorliegt (Hochfrequenzhandel), kontinuierliche Anbieten des An- und Verkaufs von Finanzinstrumenten zu selbst gestellten Preisen für eigene Rechnung unter Einsatz des eigenen Kapitals, häufige organisierte und systematische Betreiben von Handel mit Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten für eigene Rechnung außerhalb eines organisierten Marktes oder eines multilateralen oder organisierten Handelssystems, wenn Kundenaufträge außerhalb eines geregelten Marktes oder eines multilateralen oder organisierten Handelssystems ausgeführt werden, ohne dass ein multilaterales Handelssystem betrieben wird (systematische Internalisierung), Anschaffen oder Veräußern von Finanzinstrumenten für eigene Rechnung als Dienstleistung für andere oder Kaufen oder Verkaufen von Finanzinstrumenten für eigene Rechnung als unmittelbarer oder mittelbarer Teilnehmer eines inländischen organisierten Marktes oder eines multilateralen oder organisierten Handelssystems mittels einer hochfrequenten algorithmischen Handelstechnik, die gekennzeichnet ist durch aa)eine Infrastruktur zur Minimierung von Netzwerklatenzen und anderen Verzögerungen bei der Orderübertragung (Latenzen), die mindestens eine der folgenden Vorrichtungen für die Eingabe algorithmischer Aufträge aufweist: Kollokation, Proximity Hosting oder direkter elektronischer Hochgeschwindigkeitszugang,bb)die Fähigkeit des Systems, einen Auftrag ohne menschliche Intervention im Sinne des Artikels 18 der Delegierten Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1) in der jeweils geltenden Fassung, einzuleiten, zu erzeugen, weiterzuleiten oder auszuführen undcc)ein hohes untertägiges Mitteilungsaufkommen im Sinne des Artikels 19 der Delegierten Verordnung (EU) 2017/565 in Form von Aufträgen, Kursangaben oder Stornierungenauch ohne dass eine Dienstleistung für andere vorliegt (Hochfrequenzhandel), eine Infrastruktur zur Minimierung von Netzwerklatenzen und anderen Verzögerungen bei der Orderübertragung (Latenzen), die mindestens eine der folgenden Vorrichtungen für die Eingabe algorithmischer Aufträge aufweist: Kollokation, Proximity Hosting oder direkter elektronischer Hochgeschwindigkeitszugang, die Fähigkeit des Systems, einen Auftrag ohne menschliche Intervention im Sinne des Artikels 18 der Delegierten Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1) in der jeweils geltenden Fassung, einzuleiten, zu erzeugen, weiterzuleiten oder auszuführen und ein hohes untertägiges Mitteilungsaufkommen im Sinne des Artikels 19 der Delegierten Verordnung (EU) 2017/565 in Form von Aufträgen, Kursangaben oder Stornierungen
+4. der Eigenhandel durch das
+
+a) kontinuierliche Anbieten des An- und Verkaufs von Finanzinstrumenten zu selbst gestellten Preisen für eigene Rechnung unter Einsatz des eigenen Kapitals,
+
+b) häufige organisierte und systematische Betreiben von Handel mit Aktien, Aktienzertifikaten, börsengehandelten Fonds, Zertifikaten und anderen vergleichbaren Finanzinstrumenten für eigene Rechnung außerhalb eines organisierten Marktes oder eines multilateralen oder organisierten Handelssystems, wenn Kundenaufträge außerhalb eines geregelten Marktes oder eines multilateralen oder organisierten Handelssystems ausgeführt werden, ohne dass ein multilaterales Handelssystem betrieben wird (systematische Internalisierung),
+
+c) Anschaffen oder Veräußern von Finanzinstrumenten für eigene Rechnung als Dienstleistung für andere oder
+
+d) Kaufen oder Verkaufen von Finanzinstrumenten für eigene Rechnung als unmittelbarer oder mittelbarer Teilnehmer eines inländischen organisierten Marktes oder eines multilateralen oder organisierten Handelssystems mittels einer hochfrequenten algorithmischen Handelstechnik, die gekennzeichnet ist durch
+
+aa) eine Infrastruktur zur Minimierung von Netzwerklatenzen und anderen Verzögerungen bei der Orderübertragung (Latenzen), die mindestens eine der folgenden Vorrichtungen für die Eingabe algorithmischer Aufträge aufweist: Kollokation, Proximity Hosting oder direkter elektronischer Hochgeschwindigkeitszugang,
+
+bb) die Fähigkeit des Systems, einen Auftrag ohne menschliche Intervention im Sinne des Artikels 18 der Delegierten Verordnung (EU) 2017/565 der Kommission vom 25. April 2016 zur Ergänzung der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie (ABl. L 87 vom 31.3.2017, S. 1) in der jeweils geltenden Fassung, einzuleiten, zu erzeugen, weiterzuleiten oder auszuführen und
+
+cc) ein hohes untertägiges Mitteilungsaufkommen im Sinne des Artikels 19 der Delegierten Verordnung (EU) 2017/565 in Form von Aufträgen, Kursangaben oder Stornierungen
+
+auch ohne dass eine Dienstleistung für andere vorliegt (Hochfrequenzhandel),
 
 5. die Vermittlung von Einlagengeschäften mit Unternehmen mit Sitz außerhalb des Europäischen Wirtschaftsraums (Drittstaateneinlagenvermittlung),
 
-6. das qualifizierte Kryptoverwahrgeschäft durch a)die Verwahrung und Verwaltung kryptografischer Instrumente für andere oderb)die Sicherung privater kryptografischer Schlüssel für andere, die dazu dienen, kryptografische Instrumente oder Kryptowertpapiere, Kryptofondsanteile oder in- und ausländische Wertpapiere, die unter Verwendung der Distributed-Ledger-Technologie oder einer ähnlichen Technologie übertragen und gespeichert werden können, zu speichern oder darüber zu verfügen, die Verwahrung und Verwaltung kryptografischer Instrumente für andere oder die Sicherung privater kryptografischer Schlüssel für andere, die dazu dienen, kryptografische Instrumente oder Kryptowertpapiere, Kryptofondsanteile oder in- und ausländische Wertpapiere, die unter Verwendung der Distributed-Ledger-Technologie oder einer ähnlichen Technologie übertragen und gespeichert werden können, zu speichern oder darüber zu verfügen,
+6. das qualifizierte Kryptoverwahrgeschäft durch
+
+a) die Verwahrung und Verwaltung kryptografischer Instrumente für andere oder
+
+b) die Sicherung privater kryptografischer Schlüssel für andere, die dazu dienen, kryptografische Instrumente oder Kryptowertpapiere, Kryptofondsanteile oder in- und ausländische Wertpapiere, die unter Verwendung der Distributed-Ledger-Technologie oder einer ähnlichen Technologie übertragen und gespeichert werden können, zu speichern oder darüber zu verfügen,
 
 7. der Handel mit Sorten (Sortengeschäft),
 
@@ -76,9 +401,35 @@
 
 12. die Verwahrung und die Verwaltung von Wertpapieren ausschließlich für alternative Investmentfonds (AIF) im Sinne des § 1 Absatz 3 des Kapitalanlagegesetzbuchs (eingeschränktes Verwahrgeschäft).
 
+Die Anschaffung und die Veräußerung von Finanzinstrumenten für eigene Rechnung, die nicht Eigenhandel im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 ist (Eigengeschäft), gilt als Finanzdienstleistung, wenn das Eigengeschäft von einem Unternehmen betrieben wird, das
+
+1. dieses Geschäft, ohne bereits aus anderem Grunde Institut oder Wertpapierinstitut zu sein, gewerbsmäßig oder in einem Umfang betreibt, der einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, und
+
+2. einer Instituts-, einer Finanzholding- oder gemischten Finanzholding-Gruppe oder einem Finanzkonglomerat angehört, der oder dem ein CRR-Kreditinstitut angehört.
+
+Ein Unternehmen, das als Finanzdienstleistung geltendes Eigengeschäft nach Satz 3 betreibt, gilt als Finanzdienstleistungsinstitut. Die Sätze 3 und 4 gelten nicht für Abwicklungsanstalten nach § 8a Absatz 1 Satz 1 des Stabilisierungsfondsgesetzes. Die Voraussetzungen der systematischen Internalisierung nach Nummer 4 Buchstabe b sind auch dann erfüllt, wenn ein Unternehmen sich freiwillig den für die systematische Internalisierung geltenden Regelungen unterworfen und eine Erlaubnis zum Betreiben der systematischen Internalisierung bei der Bundesanstalt beantragt hat. Dies gilt auch für die systematische Internalisierung von Schuldverschreibungen, strukturierten Finanzprodukten und Emissionszertifikaten sowie von den in Artikel 8a Absatz 2 Satz 1 der Verordnung (EU) Nr. 600/2014 genannten Derivaten. Kryptografische Instrumente im Sinne dieses Gesetzes sind digitale Darstellungen eines Wertes, der von keiner Zentralbank oder öffentlichen Stelle emittiert wurde oder garantiert wird und nicht den gesetzlichen Status einer Währung oder von Geld besitzt, aber von natürlichen oder juristischen Personen aufgrund einer Vereinbarung oder tatsächlichen Übung als Tausch- oder Zahlungsmittel akzeptiert wird oder Anlagezwecken dient und der auf elektronischem Wege übertragen, gespeichert und gehandelt werden kann. Keine kryptografischen Instrumente im Sinne dieses Gesetzes sind
+
+1. E-Geld im Sinne des § 1 Absatz 2 Satz 3 des Zahlungsdiensteaufsichtsgesetzes,
+
+2. monetäre Werte, die die Vorgaben nach § 2 Absatz 1 Nummer 10 des Zahlungsdiensteaufsichtsgesetzes erfüllen oder nur für Zahlungsvorgänge im Sinne des § 2 Absatz 1 Nummer 11 des Zahlungsdiensteaufsichtsgesetzes eingesetzt werden,
+
+3. Kryptowerte im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114 des Europäischen Parlaments und des Rates vom 31. Mai 2023 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937 (ABl. L 150 vom 9.6.2023, S. 40), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist, im Anwendungsbereich der Verordnung (EU) 2023/1114 und
+
+4. Wertpapiere im Sinne des Depotgesetzes.
+
 (1b) Institute im Sinne dieses Gesetzes sind Kreditinstitute und Finanzdienstleistungsinstitute.
 
-(2) Geschäftsleiter im Sinne dieses Gesetzes sind diejenigen natürlichen Personen, die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Führung der Geschäfte und zur Vertretung eines Instituts oder eines Unternehmens in der Rechtsform einer juristischen Person oder einer Personenhandelsgesellschaft berufen sind.
+(1c) Große Unternehmen im Sinne dieses Gesetzes sind große Institute und große Tochterunternehmen sowie nach § 2f Absatz 1 zugelassene Mutterfinanzholding-Gesellschaften und gemischte Mutterfinanzholding-Gesellschaften, die ein großes Institut in ihrer Gruppe haben.
+
+(2) Geschäftsleiter im Sinne dieses Gesetzes sind diejenigen natürlichen Personen, die nach Gesetz, Satzung oder Gesellschaftsvertrag zur Führung der Geschäfte und zur Vertretung eines Instituts oder eines Unternehmens in der Rechtsform einer juristischen Person oder einer Personenhandelsgesellschaft berufen sind, sowie diejenigen natürlichen Personen, die die Geschäfte tatsächlich führen.
+
+(2a) Interne Kontrollfunktionen im Sinne dieses Gesetzes sind die Risikocontrolling-Funktion, die Compliance-Funktion und die Interne Revision.
+
+(2b) Inhaber von Schlüsselfunktionen im Sinne dieses Gesetzes sind Personen, die einen wesentlichen Einfluss auf die Leitung von Instituten oder von Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften haben, die nicht von der Zulassung nach § 2f Absatz 4 befreit sind, jedoch weder Geschäftsleiter noch Mitglieder des Verwaltungs- oder Aufsichtsorgans sind.
+
+(2c) Leiter der internen Kontrollfunktionen im Sinne dieses Gesetzes sind Personen, die auf der höchsten Hierarchieebene mit Ausnahme der Geschäftsleiter für die tatsächliche Leitung des Tagesgeschäfts der internen Kontrollfunktionen des Instituts verantwortlich sind.
+
+(2d) Inhaber besonderer Schlüsselfunktionen im Sinne dieses Gesetzes sind Inhaber von Schlüsselfunktionen, die besondere Funktionen wahrnehmen. Hierzu zählen die Leiter der internen Kontrollfunktionen sowie der Leiter Finanzen, soweit sie nicht Geschäftsleiter sind.
 
 (3) Finanzunternehmen sind Unternehmen, die keine Institute und keine Kapitalverwaltungsgesellschaften oder extern verwaltete Investmentgesellschaften sind und deren Haupttätigkeit darin besteht,
 
@@ -97,6 +448,8 @@
 7. Unternehmen über die Kapitalstruktur, die industrielle Strategie und die damit verbundenen Fragen zu beraten sowie bei Zusammenschlüssen und Übernahmen von Unternehmen diese zu beraten und ihnen Dienstleistungen anzubieten oder
 
 8. Darlehen zwischen Kreditinstituten zu vermitteln (Geldmaklergeschäfte).
+
+Das Bundesministerium der Finanzen kann nach Anhörung der Deutschen Bundesbank durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, weitere Unternehmen als Finanzunternehmen bezeichnen, deren Haupttätigkeit in einer Tätigkeit besteht, um welche die Liste in Anhang I zu der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erweitert wird.
 
 (3a) (weggefallen)
 
@@ -146,9 +499,45 @@
 
 (7f) (weggefallen)
 
-(8) (weggefallen)
+(8) Ein EU-Einzelinstitut ist ein Institut, das in der Europäischen Union nicht der aufsichtlichen Konsolidierung nach Teil 1 Titel II Kapitel 2 der Verordnung (EU) Nr. 575/2013 unterliegt und kein EU-Mutterunternehmen hat, das einer solchen aufsichtlichen Konsolidierung unterliegt.
 
 (9) Eine bedeutende Beteiligung im Sinne dieses Gesetzes ist eine qualifizierte Beteiligung gemäß Artikel 4 Absatz 1 Nummer 36 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung. Für die Berechnung des Anteils der Stimmrechte gelten § 33 Absatz 1 in Verbindung mit einer Rechtsverordnung nach Absatz 5, § 34 Absatz 1 und 2, § 35 Absatz 1 bis 3 in Verbindung mit einer Rechtsverordnung nach Absatz 6 und § 36 des Wertpapierhandelsgesetzes entsprechend. Unberücksichtigt bleiben die Stimmrechte oder Kapitalanteile, die Institute oder Wertpapierinstitute im Rahmen des Emissionsgeschäfts nach Absatz 1 Satz 2 Nummer 10 oder nach § 2 Absatz 2 Nummer 2 des Wertpapierinstitutsgesetzes halten, vorausgesetzt, diese Rechte werden nicht ausgeübt oder anderweitig benutzt, um in die Geschäftsführung des Emittenten einzugreifen, und sie werden innerhalb eines Jahres nach dem Zeitpunkt des Erwerbs veräußert.
+
+(9a) Eine wesentliche Übertragung im Sinne dieses Gesetzes ist eine Übertragung von Vermögenswerten oder Verbindlichkeiten durch Veräußerung oder eine andere Art von Geschäft, wenn sie mindestens 10 Prozent der gesamten Vermögenswerte oder Verbindlichkeiten des Unternehmens ausmacht, es sei denn, die geplante Übertragung findet zwischen Unternehmen derselben Gruppe statt. In diesem Fall gilt die Übertragung für ein Unternehmen als wesentlich, wenn sie mindestens 15 Prozent der gesamten Vermögenswerte oder Verbindlichkeiten des Unternehmens ausmacht. Bei der Berechnung der Prozentsätze werden nicht berücksichtigt:
+
+1. Übertragungen notleidender Vermögenswerte,
+
+2. Übertragungen von Vermögenswerten, die zur Aufnahme in einen Deckungspool im Sinne von Artikel 3 Nummer 3 der Richtlinie (EU) 2019/2162 in der Fassung vom 13. Dezember 2023 bestimmt sind,
+
+3. Übertragungen von Vermögenswerten, die zur Verbriefung bestimmt sind, oder
+
+4. Übertragungen von Vermögenswerten oder Verbindlichkeiten im Zusammenhang mit der Anwendung der in Titel IV der Richtlinie 2014/59/EU in der Fassung vom 11. April 2024 vorgesehenen Abwicklungsinstrumente, -befugnisse und -mechanismen.
+
+Für Mutterfinanzholding-Gesellschaften und gemischte Mutterfinanzholding-Gesellschaften gelten die Prozentsätze auf konsolidierter Basis.
+
+(9b) Eine wesentliche Beteiligung im Sinne dieses Gesetzes ist eine Beteiligung an einem anderen Unternehmen, wenn sie 15 Prozent oder mehr der eigenen anrechenbaren Eigenmittel entspricht.
+
+(9c) Eine Verschmelzung im Sinne dieses Gesetzes ist ein Vorgang, bei dem
+
+1. eine oder mehrere Gesellschaften zum Zeitpunkt ihrer Auflösung ohne Abwicklung ihr Aktiv- und Passivvermögen vollständig oder teilweise auf eine bereits bestehende Gesellschaft, die übernehmende Gesellschaft, übertragen, und zwar gegen Gewährung von Aktien oder sonstigen Anteilen am Gesellschaftskapital der übernehmenden Gesellschaft an ihre eigenen Gesellschafter und gegebenenfalls Gewährung einer baren Zuzahlung, die 10 Prozent des Nennwerts oder, bei Fehlen eines solchen, des rechnerischen Werts dieser Aktien oder sonstigen Anteile nicht überschreiten darf,
+
+2. eine oder mehrere Gesellschaften zum Zeitpunkt ihrer Auflösung ohne Abwicklung ihr Aktiv- und Passivvermögen vollständig oder teilweise auf eine bereits bestehende Gesellschaft, die übernehmende Gesellschaft, übertragen, ohne dass die übernehmende Gesellschaft neue Anteile ausgibt, sofern eine Person unmittelbar oder mittelbar alle Aktien oder sonstigen Anteile an den sich verschmelzenden Gesellschaften besitzt oder die Aktien und sonstigen Anteile der Gesellschafter der sich verschmelzenden Gesellschaften bei allen sich verschmelzenden Gesellschaften dasselbe Verhältnis haben,
+
+3. mehrere Gesellschaften zum Zeitpunkt ihrer Auflösung ohne Abwicklung ihr Aktiv- und Passivvermögen vollständig oder teilweise auf eine Gesellschaft übertragen, die sie gegen Gewährung von Aktien oder sonstigen Anteilen am Gesellschaftskapital der neuen Gesellschaft an ihre eigenen Gesellschafter und gegebenenfalls Gewährung einer baren Zuzahlung gründen, die 10 Prozent des Nennwerts oder, bei Fehlen eines solchen, des rechnerischen Werts dieser Aktien oder sonstigen Anteile nicht überschreiten darf, oder
+
+4. eine Gesellschaft zum Zeitpunkt ihrer Auflösung ohne Abwicklung ihr Aktiv- und Passivvermögen vollständig oder teilweise auf die Gesellschaft überträgt, die sämtliche Aktien oder sonstigen Anteile an ihrem Gesellschaftskapital besitzt.
+
+(9d) Eine Spaltung im Sinne dieses Gesetzes ist ein Vorgang, bei dem
+
+1. eine Gesellschaft nach Auflösung ohne Abwicklung ihr gesamtes Aktiv- und Passivvermögen auf mehrere Gesellschaften überträgt, und zwar gegen Gewährung von Aktien oder sonstigen Anteilen der begünstigten Gesellschaften an die Gesellschafter der aufgespaltenen Gesellschaft und gegebenenfalls Gewährung einer baren Zuzahlung, die 10 Prozent des Nennbetrags oder, bei Fehlen eines solchen, des rechnerischen Werts der gewährten Aktien oder sonstigen Anteile nicht überschreiten darf,
+
+2. eine Gesellschaft nach Auflösung ohne Abwicklung ihr gesamtes Aktiv- und Passivvermögen auf mehrere neu gegründete Gesellschaften überträgt, und zwar gegen Gewährung von Aktien oder sonstigen Anteilen der begünstigten Gesellschaften an die Gesellschafter der aufgespaltenen Gesellschaft und gegebenenfalls Gewährung einer baren Zuzahlung, die 10 Prozent des Nennbetrags oder, bei Fehlen eines solchen, des rechnerischen Werts der gewährten Aktien oder sonstigen Anteile nicht überschreiten darf,
+
+3. eine Kombination der unter den Nummern 1 und 2 beschriebenen Vorgänge vorliegt,
+
+4. eine abspaltende Gesellschaft einen Teil ihres Aktiv- und Passivvermögens auf eine oder mehrere begünstigte Gesellschaften überträgt, und zwar gegen Gewährung von Aktien oder sonstigen Anteilen der begünstigten Gesellschaften, der gespaltenen Gesellschaft oder sowohl der begünstigten Gesellschaften als auch der gespaltenen Gesellschaft an die Gesellschafter der abspaltenden Gesellschaft und gegebenenfalls Gewährung einer baren Zuzahlung, die 10 Prozent des Nennbetrags oder, bei Fehlen eines solchen, des rechnerischen Werts der gewährten Aktien oder sonstigen Anteile nicht überschreiten darf, oder
+
+5. eine abspaltende Gesellschaft einen Teil ihres Aktiv- und Passivvermögens auf eine oder mehrere begünstigte Gesellschaften überträgt, und zwar gegen Gewährung von Aktien oder sonstigen Anteilen der begünstigten Gesellschaften an die abspaltende Gesellschaft.
 
 (10) Auslagerungsunternehmen sind Unternehmen, auf die ein Institut oder ein übergeordnetes Unternehmen Aktivitäten und Prozesse zur Durchführung von Bankgeschäften, Finanzdienstleistungen oder sonstigen institutstypischen Dienstleistungen ausgelagert hat, sowie deren Subunternehmen bei Weiterverlagerungen von Aktivitäten und Prozessen, die für die Durchführung von Bankgeschäften, Finanzdienstleistungen oder sonstigen institutstypischen Dienstleistungen wesentlich sind.
 
@@ -176,6 +565,38 @@
 
 11. für Schwarmfinanzierungszwecke nach Artikel 2 Absatz 1 Buchstabe n der Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates vom 7. Oktober 2020 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937 (ABl. L 347 vom 20.10.2020, S. 1), in der jeweils geltenden Fassung, zugelassene Instrumente (Schwarmfinanzierungsinstrumente).
 
+Hinterlegungsscheine im Sinne dieses Gesetzes sind Wertpapiere, die auf dem Kapitalmarkt handelbar sind, ein Eigentumsrecht an Wertpapieren von Emittenten mit Sitz im Ausland verbriefen, zum Handel auf einem organisierten Markt zugelassen sind und unabhängig von den Wertpapieren des jeweiligen gebietsfremden Emittenten gehandelt werden können. Geldmarktinstrumente sind Instrumente im Sinne des Artikels 11 der Delegierten Verordnung (EU) 2017/565 mit Ausnahme von Zahlungsinstrumenten. Kryptowerte sind solche im Sinne des Artikels 3 Absatz 1 Nummer 5 der Verordnung (EU) 2023/1114. Keine Kryptowerte im Sinne dieses Gesetzes sind solche nach Artikel 4 Absatz 3 Buchstabe c der Verordnung (EU) 2023/1114. Derivate sind
+
+1. als Kauf, Tausch oder anderweitig ausgestaltete Festgeschäfte oder Optionsgeschäfte, die zeitlich verzögert zu erfüllen sind und deren Wert sich unmittelbar oder mittelbar vom Preis oder Maß eines Basiswertes ableitet (Termingeschäfte) mit Bezug auf die folgenden Basiswerte:
+
+a) Wertpapiere oder Geldmarktinstrumente,
+
+b) Devisen, soweit das Geschäft nicht die Voraussetzungen des Artikels 10 der Delegierten Verordnung (EU) 2017/565 erfüllt, Rechnungseinheiten oder Kryptowerte,
+
+c) Zinssätze oder andere Erträge,
+
+d) Indices der Basiswerte des Buchstaben a, b, c oder f andere Finanzindices oder Finanzmessgrößen,
+
+e) Derivate oder
+
+f) Emissionszertifikate;
+
+2. Termingeschäfte mit Bezug auf Waren, Frachtsätze, Klima- oder andere physikalische Variablen, Inflationsraten oder andere volkswirtschaftliche Variablen oder sonstige Vermögenswerte, Indices oder Messwerte als Basiswerte, sofern sie
+
+a) durch Barausgleich zu erfüllen sind oder einer Vertragspartei das Recht geben, einen Barausgleich zu verlangen, ohne dass dieses Recht durch Ausfall oder ein anderes Beendigungsereignis begründet ist,
+
+b) auf einem organisierten Markt oder in einem multilateralen oder organisierten Handelssystem geschlossen werden, soweit es sich nicht um über ein organisiertes Handelssystem gehandelte Energiegroßhandelsprodukte handelt, die effektiv geliefert werden müssen, oder
+
+c) die Merkmale anderer Derivatekontrakte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 aufweisen und nichtkommerziellen Zwecken dienen,
+
+und sofern sie keine Kassageschäfte im Sinne des Artikels 7 der Delegierten Verordnung (EU) 2017/565 sind;
+
+3. finanzielle Differenzgeschäfte;
+
+4. als Kauf, Tausch oder anderweitig ausgestaltete Festgeschäfte oder Optionsgeschäfte, die zeitlich verzögert zu erfüllen sind und dem Transfer von Kreditrisiken dienen (Kreditderivate);
+
+5. Termingeschäfte mit Bezug auf die in Artikel 8 der Delegierten Verordnung (EU) 2017/565 genannten Basiswerte, sofern sie die Bedingungen der Nummer 2 erfüllen.
+
 (12) (weggefallen)
 
 (13) (weggefallen)
@@ -199,6 +620,8 @@ a) die Anschaffung und die Veräußerung von Finanzinstrumenten,
 b) Pensions-, Darlehens- sowie vergleichbare Geschäfte auf Finanzinstrumente oder
 
 c) Darlehen zur Finanzierung des Erwerbs von Finanzinstrumenten
+
+dient. Gehört der Sicherungsgeber zu den in Artikel 1 Abs. 2 Buchstabe e der Richtlinie 2002/47/EG genannten Personen oder Gesellschaften, so sind eigene Anteile des Sicherungsgebers oder Anteile an verbundenen Unternehmen im Sinne von § 290 Abs. 2 des Handelsgesetzbuches keine Finanzsicherheiten; maßgebend ist der Zeitpunkt der Bestellung der Sicherheit. Sicherungsgeber aus Drittstaaten stehen den in Satz 1 genannten Sicherungsgebern gleich, sofern sie im Wesentlichen den in Artikel 1 Abs. 2 Buchstabe a bis e aufgeführten Körperschaften, Finanzinstituten und Einrichtungen entsprechen.
 
 (18) Branchenvorschriften im Sinne dieses Gesetzes sind die Rechtsvorschriften der Europäischen Union im Bereich der Finanzaufsicht, insbesondere die Richtlinien 73/239/EWG, 98/78/EG, 2004/39/EG, 2006/48/EG, 2006/49/EG und 2009/65/EG sowie Anhang V Teil A der Richtlinie 2002/83/EG, die darauf beruhenden inländischen Gesetze, insbesondere dieses Gesetz, das Versicherungsaufsichtsgesetz, das Wertpapierhandelsgesetz, das Kapitalanlagegesetzbuch, das Pfandbriefgesetz, das Gesetz über Bausparkassen, das Geldwäschegesetz einschließlich der dazu ergangenen Rechtsverordnungen sowie der sonstigen im Bereich der Finanzaufsicht erlassenen Rechts- und Verwaltungsvorschriften.
 
@@ -230,11 +653,13 @@ c) Darlehen zur Finanzierung des Erwerbs von Finanzinstrumenten
 
 6. eine in § 2 Absatz 1 Nummer 1, 2 oder 3a genannte Einrichtung.
 
+Unschädlich ist, wenn die Refinanzierungsunternehmen daneben wirtschaftliche Risiken weitergeben, ohne dass damit ein Rechtsübergang einhergeht.
+
 (25) Refinanzierungsmittler sind inländische Kreditinstitute, die von Refinanzierungsunternehmen oder anderen Refinanzierungsmittlern Gegenstände aus dem Geschäftsbetrieb eines Refinanzierungsunternehmens oder Ansprüche auf deren Übertragung erwerben, um diese an Zweckgesellschaften oder Refinanzierungsmittler zu veräußern; unschädlich ist, wenn sie daneben wirtschaftliche Risiken weitergeben, ohne dass damit ein Rechtsübergang einhergeht.
 
 (26) Zweckgesellschaften sind Unternehmen, deren wesentlicher Zweck darin besteht, durch Emission von Finanzinstrumenten oder auf sonstige Weise Gelder aufzunehmen oder andere vermögenswerte Vorteile zu erlangen, um von Refinanzierungsunternehmen oder Refinanzierungsmittlern Gegenstände aus dem Geschäftsbetrieb eines Refinanzierungsunternehmens oder Ansprüche auf deren Übertragung zu erwerben; unschädlich ist, wenn sie daneben wirtschaftliche Risiken übernehmen, ohne dass damit ein Rechtsübergang einhergeht.
 
-(27) Interne Ansätze im Sinne dieses Gesetzes sind die Ansätze nach Artikel 143 Absatz 1, Artikel 221, 225 und 265 Absatz 2, Artikel 283, 312 Absatz 2 und Artikel 363 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung.
+(27) Interne Ansätze im Sinne dieses Gesetzes sind die auf internen Beurteilungen basierenden Ansätze nach Artikel 143 Absatz 1 der Verordnung (EU) Nr. 575/2013, die auf internen Modellen beruhenden Ansätze nach Artikel 221 der Verordnung (EU) Nr. 575/2013, die auf internen Modellen beruhenden Methoden nach Artikel 283 der Verordnung (EU) Nr. 575/2013, die alternativen auf einem internen Modell beruhenden Ansätze nach Artikel 325az der Verordnung (EU) Nr. 575/2013 und die internen Bemessungsansätze nach Artikel 265 Absatz 2 der Verordnung (EU) Nr. 575/2013.
 
 (28) Hartes Kernkapital im Sinne dieses Gesetzes ist das harte Kernkapital gemäß Artikel 26 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung.
 
@@ -244,9 +669,37 @@ c) Darlehen zur Finanzierung des Erwerbs von Finanzinstrumenten
 
 2. deren Unternehmensgegenstand überwiegend darin besteht, den eigenen Wohnungsbestand zu bewirtschaften,
 
-3. die daneben als Bankgeschäft ausschließlich das Einlagengeschäft im Sinne des Absatzes 1 Satz 2 Nummer 1 betreiben, jedoch beschränkt auf a)die Entgegennahme von Spareinlagen,b)die Ausgabe von Namensschuldverschreibungen undc)die Begründung von Bankguthaben mit Zinsansammlung zu Zwecken des § 1 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes vom 26. Juni 2001 (BGBl. I S. 1310, 1322) in der jeweils geltenden Fassung, und die Entgegennahme von Spareinlagen, die Ausgabe von Namensschuldverschreibungen und die Begründung von Bankguthaben mit Zinsansammlung zu Zwecken des § 1 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes vom 26. Juni 2001 (BGBl. I S. 1310, 1322) in der jeweils geltenden Fassung, und
+3. die daneben als Bankgeschäft ausschließlich das Einlagengeschäft im Sinne des Absatzes 1 Satz 2 Nummer 1 betreiben, jedoch beschränkt auf
 
-4. die kein Handelsbuch führen, es sei denn, a)der Anteil des Handelsbuchs überschreitet in der Regel nicht 5 Prozent der Gesamtsumme der bilanz- und außerbilanzmäßigen Geschäfte,b)die Gesamtsumme der einzelnen Positionen des Handelsbuchs überschreitet in der Regel nicht den Gegenwert von 15 Millionen Euro undc)der Anteil des Handelsbuchs überschreitet zu keiner Zeit 6 Prozent der Gesamtsumme der bilanz- und außerbilanzmäßigen Geschäfte und die Gesamtsumme aller Positionen des Handelsbuchs überschreitet zu keiner Zeit den Gegenwert von 20 Millionen Euro. der Anteil des Handelsbuchs überschreitet in der Regel nicht 5 Prozent der Gesamtsumme der bilanz- und außerbilanzmäßigen Geschäfte, die Gesamtsumme der einzelnen Positionen des Handelsbuchs überschreitet in der Regel nicht den Gegenwert von 15 Millionen Euro und der Anteil des Handelsbuchs überschreitet zu keiner Zeit 6 Prozent der Gesamtsumme der bilanz- und außerbilanzmäßigen Geschäfte und die Gesamtsumme aller Positionen des Handelsbuchs überschreitet zu keiner Zeit den Gegenwert von 20 Millionen Euro.
+a) die Entgegennahme von Spareinlagen,
+
+b) die Ausgabe von Namensschuldverschreibungen und
+
+c) die Begründung von Bankguthaben mit Zinsansammlung zu Zwecken des § 1 Absatz 1 des Altersvorsorgeverträge-Zertifizierungsgesetzes vom 26. Juni 2001 (BGBl. I S. 1310, 1322) in der jeweils geltenden Fassung, und
+
+4. die kein Handelsbuch führen, es sei denn,
+
+a) der Anteil des Handelsbuchs überschreitet in der Regel nicht 5 Prozent der Gesamtsumme der bilanz- und außerbilanzmäßigen Geschäfte,
+
+b) die Gesamtsumme der einzelnen Positionen des Handelsbuchs überschreitet in der Regel nicht den Gegenwert von 15 Millionen Euro und
+
+c) der Anteil des Handelsbuchs überschreitet zu keiner Zeit 6 Prozent der Gesamtsumme der bilanz- und außerbilanzmäßigen Geschäfte und die Gesamtsumme aller Positionen des Handelsbuchs überschreitet zu keiner Zeit den Gegenwert von 20 Millionen Euro.
+
+Spareinlagen im Sinne des Satzes 1 Nummer 3 Buchstabe a sind
+
+1. unbefristete Gelder, die
+
+a) durch Ausfertigung einer Urkunde, insbesondere eines Sparbuchs, als Spareinlagen gekennzeichnet sind,
+
+b) nicht für den Zahlungsverkehr bestimmt sind,
+
+c) nicht von Kapitalgesellschaften, Genossenschaften, wirtschaftlichen Vereinen, Personenhandelsgesellschaften oder von Unternehmen mit Sitz im Ausland mit vergleichbarer Rechtsform angenommen werden, es sei denn, diese Unternehmen dienen gemeinnützigen, mildtätigen oder kirchlichen Zwecken oder bei den von diesen Unternehmen angenommenen Geldern handelt es sich um Sicherheiten gemäß § 551 des Bürgerlichen Gesetzbuchs, und
+
+d) eine Kündigungsfrist von mindestens drei Monaten aufweisen;
+
+2. Einlagen, deren Sparbedingungen dem Kunden das Recht einräumen, über seine Einlagen mit einer Kündigungsfrist von drei Monaten bis zu einem bestimmten Betrag, der je Sparkonto und Kalendermonat 2 000 Euro nicht überschreiten darf, ohne Kündigung zu verfügen;
+
+3. Geldbeträge, die auf Grund von Vermögensbildungsgesetzen geleistet werden.
 
 (30) (weggefallen)
 
@@ -258,9 +711,13 @@ c) Darlehen zur Finanzierung des Erwerbs von Finanzinstrumenten
 
 (34) Modellrisiko ist der mögliche Verlust, den ein Institut als Folge von im Wesentlichen auf der Grundlage von Ergebnissen interner Modelle getroffenen Entscheidungen erleiden kann, die in der Entwicklung, Umsetzung oder Anwendung fehlerhaft sind.
 
-(35) Im Übrigen gelten für die Zwecke dieses Gesetzes die Definitionen aus Artikel 4 Absatz 1 Nummer 5, 6, 8, 13 bis 18, 20 bis 22, 26, 29 bis 33, 35, 37, 38, 43, 44, 48, 49, 51, 54, 57, 61 bis 63, 66, 67, 73, 74, 82, 86 und 94 der Verordnung (EU) Nr. 575/2013.
+(35) Im Übrigen gelten für die Zwecke dieses Gesetzes die Definitionen aus Artikel 4 Absatz 1 Unterabsatz 1 Nummer 5, 6, 8, 13 bis 18, 20 bis 22, 26, 29 bis 33, 35, 37, 38, 43, 44, 48, 49, 51, 52d bis 52i, 54, 57, 61 bis 63, 66, 67, 73, 74, 82, 86, 94, 146 und 147 der Verordnung (EU) Nr. 575/2013.
 
-### § 1a — Geltung der Verordnungen (EU) Nr. 575/2013, (EG) Nr. 1060/2009, (EU) 2015/534 und (EU) 2017/2402 für Kredit- und Finanzdienstleistungsinstitute
+(36) Für die Zwecke dieses Gesetzes gilt ein Institut als der Output-Floor-Eigenmitteluntergrenze unterliegend, wenn der nach Artikel 92 Absatz 3 Buchstabe a der Verordnung (EU) Nr. 575/2013 berechnete Gesamtrisikobetrag des Instituts seinen nach Artikel 92 Absatz 4 jener Verordnung berechneten Gesamtrisikobetrag ohne Output-Floor-Eigenmitteluntergrenze überschreitet.
+
+> (+++ § 1 Abs. 1a in der am 21.7.2013 geltenden Fassung: Zur Weiteranwendung vgl. § 64q Abs. 1 +++) (+++ § 1: Zur Anwendung vgl. § 2 Nr. 2 KfWV +++)
+
+### § 1a — Geltung der Richtlinie 2013/36/EU und der Verordnungen (EU) Nr. 575/2013, (EG) Nr. 1060/2009, (EU) 2015/534 und (EU) 2017/2402 für Kredit- und Finanzdienstleistungsinstitute
 
 (1) Für Institute, die keine
 
@@ -269,6 +726,10 @@ c) Darlehen zur Finanzierung des Erwerbs von Finanzinstrumenten
 2. Kreditinstitute, die ausschließlich über eine Zulassung nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 verfügen, die Tätigkeit als Zentralverwahrer nach Abschnitt A oder nach den Abschnitten A und B des Anhangs zu der Verordnung (EU) Nr. 909/2014 auszuüben oder
 
 3. Wohnungsunternehmen mit Spareinrichtung
+
+sind, gelten vorbehaltlich des § 2 Absatz 7 bis 9f die Vorgaben der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, die Vorgaben der Verordnung (EU) Nr. 575/2013 und des Kapitels 2 der Verordnung (EU) 2017/2402 des Europäischen Parlaments und des Rates vom 12. Dezember 2017 zur Festlegung eines allgemeinen Rahmens für Verbriefungen und zur Schaffung eines spezifischen Rahmens für einfache, transparente und standardisierte Verbriefung und zur Änderung der Richtlinien 2009/65/EG, 2009/138/EG, 2011/61/EU und der Verordnungen (EG) Nr. 1060/2009 und (EU) Nr. 648/2012 (ABl. L 347 vom 28.12.2017, S. 35), die Vorgaben der auf Grundlage der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, der Verordnung (EU) Nr. 575/2013 und des Kapitels 2 der Verordnung (EU) 2017/2402 erlassenen Rechtsakte, die Bestimmungen dieses Gesetzes, die auf Vorgaben der Verordnung (EU) Nr. 575/2013 oder des Kapitels 2 der Verordnung (EU) 2017/2402 verweisen, sowie die in Ergänzung der Verordnung (EU) Nr. 575/2013 erlassenen Rechtsverordnungen nach § 10 Absatz 1 Satz 1 und § 13 Absatz 1 so, als seien diese Institute CRR-Kreditinstitute.
+
+(2) Für Einrichtungen, die in Artikel 2 Absatz 5 Nummer 5 der Richtlinie 2013/36/EU namentlich genannt werden, gelten die Vorgaben der Verordnung (EU) 2022/2554 des Europäischen Parlaments und des Rates vom 14. Dezember 2022 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011 (ABl. L 333 vom 27.12.2022, S. 1) und die Vorgaben der auf Grundlage der Verordnung (EU) 2022/2554 erlassenen Rechtsakte sowie die Bestimmungen dieses Gesetzes, die auf Vorgaben der Verordnung (EU) 2022/2554 verweisen, als wenn diese Einrichtungen CRR-Kreditinstitute wären.
 
 (2a) Für Institute, die nicht nach Artikel 2 der Verordnung (EU) 2022/2554 im Geltungsbereich der Verordnung (EU) 2022/2554 liegen, gelten die Vorgaben der Verordnung (EU) 2022/2554 und die Vorgaben der auf Grundlage der Verordnung (EU) 2022/2554 erlassenen Rechtsakte sowie die Bestimmungen dieses Gesetzes, die auf Vorgaben der Verordnung (EU) 2022/2554 verweisen so, als wären diese Institute CRR-Kreditinstitute. Abweichend von Satz 1 finden
 
@@ -281,6 +742,8 @@ c) Darlehen zur Finanzierung des Erwerbs von Finanzinstrumenten
 (3) Für Kreditinstitute und Finanzdienstleistungsinstitute, die keine CRR-Kreditinstitute und keine Wohnungsunternehmen mit Spareinrichtung sind, gelten die Vorgaben von Artikel 4 Absatz 1 Unterabsatz 1, Artikel 5a Absatz 1, der Artikel 8b bis 8d der Verordnung (EG) Nr. 1060/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 über Ratingagenturen (ABl. L 302 vom 17.11.2009, S. 1; L 350 vom 29.12.2009, S. 59; L 145 vom 31.5.2011, S. 57; L 267 vom 6.9.2014, S. 30), die zuletzt durch die Verordnung (EU) 2017/2402 (ABl. L 347 vom 28.12.2017, S. 35) geändert worden ist, und die auf ihrer Grundlage erlassenen Rechtsakte so, als seien diese Kreditinstitute und Finanzdienstleistungsinstitute CRR-Kreditinstitute.
 
 (4) Für Kreditinstitute, die zwar über eine Erlaubnis verfügen, Bankgeschäfte im Sinne von § 1 Absatz 1 Satz 2 Nummer 1 und 2 zu betreiben, die aber weder CRR-Kreditinstitute noch Zweigstellen im Sinne des § 53 Absatz 1 Satz 1 sind, gelten die Meldeanforderungen der Verordnung (EU) 2015/534 der Europäischen Zentralbank vom 17. März 2015 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13) (ABl. L 86 vom 31.3.2015, S. 13; L 65 vom 8.3.2018, S. 48), die zuletzt durch die Verordnung (EU) 2020/605 (ABl. L 145 vom 7.5.2020, S. 1) geändert worden ist, so, als seien diese Kreditinstitute CRR-Kreditinstitute. Die für die Bestimmung des Meldeumfangs erforderliche Einstufung als bedeutendes oder weniger bedeutendes Kreditinstitut erfolgt auf der Grundlage des Größenkriteriums „Gesamtwert der Aktiva“ nach Artikel 50 der Verordnung (EU) Nr. 468/2014 der Europäischen Zentralbank vom 16. April 2014 zur Einrichtung eines Rahmenwerks für die Zusammenarbeit zwischen der Europäischen Zentralbank und den nationalen zuständigen Behörden und den nationalen benannten Behörden innerhalb des einheitlichen Aufsichtsmechanismus (SSM-Rahmenverordnung) (EZB/2014/17) (ABl. L 141 vom 14.5.2014, S. 1; L 113 vom 29.4.2017, S. 64; L 65 vom 8.3.2018, S. 49). Die Meldungen sind der Deutschen Bundesbank elektronisch einzureichen.
+
+> (+++ § 1a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 1a Abs. 2a: Zur Anwendung vgl. § 65a Abs. 3 Satz 1 +++)
 
 ### § 1b — Unzuverlässigkeit von sanktionierten Personen
 
@@ -300,6 +763,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 2. die Kreditanstalt für Wiederaufbau;
 
+2a. die vom Anwendungsbereich der Richtlinie 2013/36/EU ausgenommenen Institute anderer Mitgliedstaaten in Artikel 2 Absatz 5 Nummer 3 bis 4a sowie Nummer 6 bis 23 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024; diese gelten als Finanzunternehmen für die Zwecke des § 53b Absatz 7;
+
 3. die Sozialversicherungsträger und die Bundesagentur für Arbeit;
 
 3a. die öffentliche Schuldenverwaltung des Bundes oder eines Landes, eines ihrer Sondervermögen oder eines anderen Staates des Europäischen Wirtschaftsraums, sofern diese nicht fremde Gelder als Einlagen oder andere rückzahlbare Gelder des Publikums annimmt und das Kreditgeschäft betreibt;
@@ -309,6 +774,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 3c. EU-Verwaltungsgesellschaften und, unter der Voraussetzung, dass der Vertrieb der betreffenden Investmentvermögen im Inland nach dem Kapitalanlagegesetzbuch auf der Basis einer Vertriebsanzeige zulässig ist, ausländische AIF-Verwaltungsgesellschaften, sofern die EU-Verwaltungsgesellschaft oder die ausländische AIF-Verwaltungsgesellschaft als Bankgeschäfte nur die kollektive Vermögensverwaltung, gegebenenfalls einschließlich der Gewährung von Gelddarlehen, oder daneben ausschließlich die in Artikel 6 Absatz 3 der Richtlinie 2009/65/EG oder die in Artikel 6 Absatz 4 der Richtlinie 2011/61/EU aufgeführten Dienstleistungen oder Nebendienstleistungen betreibt; ein Vertrieb von ausländischen AIF oder EU-AIF an professionelle Anleger nach § 330 des Kapitalanlagegesetzbuchs gilt nicht als zulässiger Vertrieb im Sinne dieser Vorschrift;
 
 3d. EU-Investmentvermögen und, unter der Voraussetzung, dass der Vertrieb der betreffenden Investmentvermögen im Inland nach dem Kapitalanlagegesetzbuch auf der Basis einer Vertriebsanzeige zulässig ist, ausländische AIF, sofern das EU-Investmentvermögen oder der ausländische AIF als Bankgeschäfte nur die kollektive Vermögensverwaltung, gegebenenfalls einschließlich der Gewährung von Gelddarlehen, oder daneben ausschließlich die in Artikel 6 Absatz 3 der Richtlinie 2009/65/EG oder die in Artikel 6 Absatz 4 der Richtlinie 2011/61/EU aufgeführten Dienstleistungen oder Nebendienstleistungen betreibt; ein Vertrieb von ausländischen AIF oder EU-AIF an professionelle Anleger nach § 330 des Kapitalanlagegesetzbuchs gilt nicht als zulässiger Vertrieb im Sinne dieser Vorschrift;
+
+3e. Kreditvergabezweckgesellschaften im Sinne des § 1 Absatz 19 Nummer 24c des Kapitalanlagegesetzbuchs, sofern sie als Bankgeschäfte nur die Gewährung von Gelddarlehen betreiben;
 
 4. private und öffentlich-rechtliche Versicherungsunternehmen;
 
@@ -322,7 +789,17 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 8. Unternehmen, die als Bankgeschäft nur das Einlagen- oder Kreditgeschäft, beides jeweils nur über einen nach Artikel 12 Absatz 1 der Verordnung (EU) 2020/1503 zugelassenen Schwarmfinanzierungsdienstleister, betreiben;
 
-9. Unternehmen, die außer dem Finanzkommissionsgeschäft und dem Emissionsgeschäft, jeweils ausschließlich mit Warentermingeschäften, Emissionszertifikaten und Derivaten auf Emissionszertifikate, kein Bankgeschäft betreiben und keinen Eigenhandel im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe d erbringen, unter den weiteren Voraussetzungen, dass a)das Unternehmen nicht Teil einer Unternehmensgruppe ist, deren Haupttätigkeit in dem Betreiben von Bankgeschäften oder dem Erbringen von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 besteht,b)das Bankgeschäft in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellt; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt,c)dieses Nebengeschäft ausschließlich als Dienstleistung für die Kunden oder Zulieferer ihrer Haupttätigkeit betrieben wird,d)das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt;e)(weggefallen) das Unternehmen nicht Teil einer Unternehmensgruppe ist, deren Haupttätigkeit in dem Betreiben von Bankgeschäften oder dem Erbringen von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 besteht, das Bankgeschäft in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellt; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt, dieses Nebengeschäft ausschließlich als Dienstleistung für die Kunden oder Zulieferer ihrer Haupttätigkeit betrieben wird, das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt; (weggefallen)
+9. Unternehmen, die außer dem Finanzkommissionsgeschäft und dem Emissionsgeschäft, jeweils ausschließlich mit Warentermingeschäften, Emissionszertifikaten und Derivaten auf Emissionszertifikate, kein Bankgeschäft betreiben und keinen Eigenhandel im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe d erbringen, unter den weiteren Voraussetzungen, dass
+
+a) das Unternehmen nicht Teil einer Unternehmensgruppe ist, deren Haupttätigkeit in dem Betreiben von Bankgeschäften oder dem Erbringen von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 besteht,
+
+b) das Bankgeschäft in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellt; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt,
+
+c) dieses Nebengeschäft ausschließlich als Dienstleistung für die Kunden oder Zulieferer ihrer Haupttätigkeit betrieben wird,
+
+d) das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt;
+
+e) (weggefallen)
 
 10. Unternehmen, die das Finanzkommissionsgeschäft ausschließlich als Dienstleistung für Anbieter oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes oder von geschlossenen AIF im Sinne des § 1 Absatz 5 des Kapitalanlagegesetzbuchs betreiben;
 
@@ -330,7 +807,13 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 12. Unternehmen, die das Depotgeschäft im Sinne des § 1 Absatz 1 Satz 2 Nummer 5 ausschließlich für AIF betreiben und damit das eingeschränkte Verwahrgeschäft im Sinne des § 1 Absatz 1a Satz 2 Nummer 12 erbringen;
 
-13. folgende Unternehmen, sofern sie das Finanzkommissionsgeschäft und das Emissionsgeschäft im Sinne des § 1 Absatz 1 Satz 2 Nummer 4 und 10 in Bezug auf Warenderivate betreiben und sofern diese Geschäfte mit der jeweiligen Haupttätigkeit der Unternehmen in Zusammenhang stehen und die Unternehmen weder einen Sekundärmarkt noch eine Plattform für den Sekundärhandel mit finanziellen Übertragungsrechten betreiben: a)Übertragungsnetzbetreiber gemäß Artikel 2 Nummer 35 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) oder Artikel 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch die Verordnungen (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) und (EU) Nr. 347/2013 (ABl. L 115 vom 25.4.2013, S. 39) geändert worden ist, oder gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen,b)Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowiec)Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben; Übertragungsnetzbetreiber gemäß Artikel 2 Nummer 35 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) oder Artikel 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch die Verordnungen (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) und (EU) Nr. 347/2013 (ABl. L 115 vom 25.4.2013, S. 39) geändert worden ist, oder gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen, Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowie Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben;
+13. folgende Unternehmen, sofern sie das Finanzkommissionsgeschäft und das Emissionsgeschäft im Sinne des § 1 Absatz 1 Satz 2 Nummer 4 und 10 in Bezug auf Warenderivate betreiben und sofern diese Geschäfte mit der jeweiligen Haupttätigkeit der Unternehmen in Zusammenhang stehen und die Unternehmen weder einen Sekundärmarkt noch eine Plattform für den Sekundärhandel mit finanziellen Übertragungsrechten betreiben:
+
+a) Übertragungsnetzbetreiber gemäß Artikel 2 Nummer 35 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) oder Artikel 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch die Verordnungen (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) und (EU) Nr. 347/2013 (ABl. L 115 vom 25.4.2013, S. 39) geändert worden ist, oder gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen,
+
+b) Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowie
+
+c) Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben;
 
 14. Zentralverwahrer, die gemäß Artikel 16 der Verordnung (EU) Nr. 909/2014 zugelassen sind, soweit sie das Finanzkommissionsgeschäft und das Emissionsgeschäft im Sinne des § 1 Absatz 1 Satz 2 Nummer 4 und 10 betreiben.
 
@@ -338,9 +821,9 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 (3) Für Unternehmen der in Absatz 1 Nr. 4 bis 6 bezeichneten Art gelten die Vorschriften dieses Gesetzes insoweit, als sie Bankgeschäfte betreiben, die nicht zu den ihnen eigentümlichen Geschäften gehören.
 
-(4) Die Bundesanstalt kann im Einzelfall bestimmen, dass auf ein Institut die §§ 1a, 2c, 10 bis 18, 24, 24a, 25, 25a bis 25e, 26 bis 38, 45, 46 bis 46c und 51 Absatz 1 dieses Gesetzes insgesamt nicht anzuwenden sind, solange das Unternehmen wegen der Art der von ihm betriebenen Geschäfte insoweit nicht der Aufsicht bedarf; auf der Grundlage einer Freistellung nach Halbsatz 1 kann sie auch bestimmen, dass auf das Institut auch die §§ 6a und 24c nicht anzuwenden sind, solange das Unternehmen wegen der Art der von ihm betriebenen Geschäfte auch insoweit nicht der Aufsicht bedarf. Die Entscheidung ist im Bundesanzeiger bekanntzumachen.
+(4) Die Bundesanstalt kann im Einzelfall bestimmen, dass auf ein Institut die §§ 1a, 2c, 10 bis 18, 24, 24a, 25, 25a bis 25e, 26 bis 38, 45, 46 bis 46c und 51 Absatz 1 dieses Gesetzes insgesamt nicht anzuwenden sind, solange das Unternehmen wegen der Art der von ihm betriebenen Geschäfte insoweit nicht der Aufsicht bedarf; auf der Grundlage einer Freistellung nach Halbsatz 1 kann sie auch bestimmen, dass auf das Institut § 24c nicht anzuwenden ist, solange das Unternehmen wegen der Art der von ihm betriebenen Geschäfte auch insoweit nicht der Aufsicht bedarf. Die Entscheidung ist im Bundesanzeiger bekanntzumachen.
 
-(5) Vorbehaltlich der Regelungen in Titel VIII der Verordnung (EU) Nr. 600/2014 in der Fassung vom 23. Oktober 2024 sowie von Beschlüssen der Europäischen Kommission gemäß Artikel 25 Absatz 4 Unterabsatz 3 der Richtlinie 2014/65/EU in der Fassung vom 28. Februar 2024 und gemäß Artikel 28 Absatz 4 Unterabsatz 1 der Verordnung (EU) Nr. 600/2014 in der Fassung vom 23. Oktober 2024 kann die Bundesanstalt im Einzelfall bestimmen, dass auf ein Institut mit Sitz in einem Drittstaat, das im Inland im Wege des grenzüberschreitenden Dienstleistungsverkehrs gewerbsmäßig oder in einem Umfang, der einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, Bankgeschäfte betreiben oder Finanzdienstleistungen erbringen will, die §§ 1a, 2c, 10 bis 18, 24, 24a, 25, 25a bis 25e, 26 bis 38, 45, 46 bis 46c und 51 Absatz 1 insgesamt nicht anzuwenden sind, solange das Institut im Hinblick auf seine im Inland betriebenen Geschäfte wegen seiner Aufsicht durch die im Herkunftsstaat zuständige Behörde insoweit nicht zusätzlich der Aufsicht durch die Bundesanstalt bedarf. Auf Grundlage einer Freistellung nach Satz 1 kann sie auch bestimmen, dass auf das Institut auch § 24c nicht anzuwenden ist. Die Sätze 1 und 2 gelten entsprechend für Institute mit Sitz im Europäischen Wirtschaftsraum, für die der Marktzutritt nicht in § 53b Absatz 1 geregelt ist.
+(5) Vorbehaltlich der Regelungen in Titel VIII der Verordnung (EU) Nr. 600/2014 in der Fassung vom 23. Oktober 2024 sowie von Beschlüssen der Europäischen Kommission nach Artikel 25 Absatz 4 Unterabsatz 3 der Richtlinie 2014/65/EU in der Fassung vom 28. Februar 2024 und nach Artikel 28 Absatz 4 Unterabsatz 1 der Verordnung (EU) Nr. 600/2014 in der Fassung vom 23. Oktober 2024 und sofern Artikel 21c und Artikel 47 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 nicht entgegenstehen, kann die Bundesanstalt im Einzelfall bestimmen, dass auf ein Institut mit Sitz in einem Drittstaat, das im Inland im Wege des grenzüberschreitenden Dienstleistungsverkehrs gewerbsmäßig oder in einem Umfang, der einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, Bankgeschäfte betreiben oder Finanzdienstleistungen erbringen will, die §§ 1a, 2c, 10 bis 18, 24, 24a, 25, 25a bis 25e, 26 bis 38, 45, 46 bis 46c und 51 Absatz 1 insgesamt nicht anzuwenden sind, solange das Institut im Hinblick auf seine im Inland betriebenen Geschäfte wegen seiner Aufsicht durch die im Herkunftsstaat zuständige Behörde insoweit nicht zusätzlich der Aufsicht durch die Bundesanstalt bedarf. Die Bundesanstalt hat die bestehenden Freistellungen zu widerrufen, soweit die Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 für die betreffenden Geschäfte die Errichtung einer inländischen Zweigstelle verlangt. Auf Grundlage einer Freistellung nach Satz 1 kann sie auch bestimmen, dass auf das Institut auch § 24c nicht anzuwenden ist. Die Sätze 1 und 3 gelten entsprechend für Institute mit Sitz im Europäischen Wirtschaftsraum, für die der Marktzutritt nicht in § 53b Absatz 1 geregelt ist.
 
 (6) Als Finanzdienstleistungsinstitute gelten nicht
 
@@ -364,13 +847,35 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 7. Unternehmen, die ausschließlich Finanzdienstleistungen im Sinne sowohl der Nummer 5 als auch der Nummer 6 erbringen;
 
-8. Unternehmen, die als Finanzdienstleistungen für andere ausschließlich die Anlageberatung und die Anlagevermittlung zwischen Kunden unda)inländischen Instituten oder Wertpapierinstituten,b)Instituten oder Finanzunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, die die Voraussetzungen nach § 53b Absatz 1 Satz 1 oder Absatz 7 erfüllen, oder Wertpapierinstituten nach § 73 Absatz 1 Satz 1 oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes,c)Unternehmen, die auf Grund einer Rechtsverordnung nach § 53c gleichgestellt oder freigestellt sind,d)Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften odere)Anbietern oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes inländischen Instituten oder Wertpapierinstituten, Instituten oder Finanzunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, die die Voraussetzungen nach § 53b Absatz 1 Satz 1 oder Absatz 7 erfüllen, oder Wertpapierinstituten nach § 73 Absatz 1 Satz 1 oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes, Unternehmen, die auf Grund einer Rechtsverordnung nach § 53c gleichgestellt oder freigestellt sind, Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften oder Anbietern oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes betreiben, sofern sich diese Finanzdienstleistungen auf Anteile oder Aktien an inländischen Investmentvermögen, die von einer Kapitalverwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach § 7 oder § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung erhalten hat, die für den in § 345 Absatz 2 Satz 1, Absatz 3 Satz 2, in Verbindung mit Absatz 2 Satz 1, oder Absatz 4 Satz 1 des Kapitalanlagegesetzbuchs vorgesehenen Zeitraum noch fortbesteht, oder eine Erlaubnis nach den §§ 20, 21 oder §§ 20, 22 des Kapitalanlagegesetzbuchs erhalten hat oder die von einer EU-Verwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach Artikel 6 der Richtlinie 2009/65/EG oder der Richtlinie 2011/61/EU erhalten hat, oder auf Anteile oder Aktien an EU-Investmentvermögen oder ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, mit Ausnahme solcher AIF, die nach § 330a des Kapitalanlagegesetzbuchs vertrieben werden dürfen, oder auf Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes, die erstmals öffentlich angeboten werden, beschränken und die Unternehmen nicht befugt sind, sich bei der Erbringung dieser Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Anteilen von Kunden zu verschaffen, es sei denn, das Unternehmen beantragt und erhält eine entsprechende Erlaubnis nach § 32 Absatz 1 dieses Gesetzes oder nach § 15 Absatz 1 des Wertpapierinstitutsgesetzes; Anteile oder Aktien an Hedgefonds im Sinne von § 283 des Kapitalanlagegesetzbuchs gelten nicht als Anteile an Investmentvermögen im Sinne dieser Vorschrift;
+8. Unternehmen, die als Finanzdienstleistungen für andere ausschließlich die Anlageberatung und die Anlagevermittlung zwischen Kunden und
+
+a) inländischen Instituten oder Wertpapierinstituten,
+
+b) Instituten oder Finanzunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, die die Voraussetzungen nach § 53b Absatz 1 Satz 1 oder Absatz 7 erfüllen, oder Wertpapierinstituten nach § 73 Absatz 1 Satz 1 oder nach § 74 Absatz 1 des Wertpapierinstitutsgesetzes,
+
+c) Unternehmen, die auf Grund einer Rechtsverordnung nach § 53c gleichgestellt oder freigestellt sind,
+
+d) Kapitalverwaltungsgesellschaften, extern verwalteten Investmentgesellschaften, EU-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften oder
+
+e) Anbietern oder Emittenten von Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes
+
+betreiben, sofern sich diese Finanzdienstleistungen auf Anteile oder Aktien an inländischen Investmentvermögen, die von einer Kapitalverwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach § 7 oder § 97 Absatz 1 des Investmentgesetzes in der bis zum 21. Juli 2013 geltenden Fassung erhalten hat, die für den in § 345 Absatz 2 Satz 1, Absatz 3 Satz 2, in Verbindung mit Absatz 2 Satz 1, oder Absatz 4 Satz 1 des Kapitalanlagegesetzbuchs vorgesehenen Zeitraum noch fortbesteht, oder eine Erlaubnis nach den §§ 20, 21 oder §§ 20, 22 des Kapitalanlagegesetzbuchs erhalten hat oder die von einer EU-Verwaltungsgesellschaft ausgegeben werden, die eine Erlaubnis nach Artikel 6 der Richtlinie 2009/65/EG oder der Richtlinie 2011/61/EU erhalten hat, oder auf Anteile oder Aktien an EU-Investmentvermögen oder ausländischen AIF, die nach dem Kapitalanlagegesetzbuch vertrieben werden dürfen, mit Ausnahme solcher AIF, die nach § 330a des Kapitalanlagegesetzbuchs vertrieben werden dürfen, oder auf Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes, die erstmals öffentlich angeboten werden, beschränken und die Unternehmen nicht befugt sind, sich bei der Erbringung dieser Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Anteilen von Kunden zu verschaffen, es sei denn, das Unternehmen beantragt und erhält eine entsprechende Erlaubnis nach § 32 Absatz 1 dieses Gesetzes oder nach § 15 Absatz 1 des Wertpapierinstitutsgesetzes; Anteile oder Aktien an Hedgefonds im Sinne von § 283 des Kapitalanlagegesetzbuchs gelten nicht als Anteile an Investmentvermögen im Sinne dieser Vorschrift;
 
 9. Unternehmen mit einer Zulassung nach Artikel 12 Absatz 1 der Verordnung (EU) 2020/1503 als Schwarmfinanzierungsdienstleister, soweit sie im Rahmen von Schwarmfinanzierungen Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1, 1a, 1c oder 3 und darüber hinaus keine anderen Finanzdienstleistungen erbringen;
 
 10. Angehörige freier Berufe, die Finanzdienstleistungen im Sinne des § 1 Abs. 1a Satz 2 Nr. 1 bis 4 nur gelegentlich im Sinne des Artikels 4 der Delegierten Verordnung (EU) 2017/565 und im Rahmen eines Mandatsverhältnisses als Freiberufler erbringen und einer Berufskammer in der Form der Körperschaft des öffentlichen Rechts angehören, deren Berufsrecht die Erbringung von Finanzdienstleistungen nicht ausschließt;
 
-11. Unternehmen, die außer Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 3 und 4 Buchstabe a bis c, jeweils ausschließlich mit Warentermingeschäften, Emissionszertifikaten und mit Derivaten auf Emissionszertifikate, keine Finanzdienstleistungen erbringen, unter den weiteren Voraussetzungen, dass a)das Unternehmen nicht Teil einer Unternehmensgruppe ist, die in der Haupttätigkeit Bankgeschäfte betreibt oder Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt,b)die Finanzdienstleistungen in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellen; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt,c)dieses Nebengeschäft, soweit das Unternehmen nicht die Finanzdienstleistung im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe a erbringt, ausschließlich als Dienstleistung für die Kunden oder Zulieferer ihrer Haupttätigkeit betrieben wird,d)das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt.e)(weggefallen) das Unternehmen nicht Teil einer Unternehmensgruppe ist, die in der Haupttätigkeit Bankgeschäfte betreibt oder Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt, die Finanzdienstleistungen in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellen; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt, dieses Nebengeschäft, soweit das Unternehmen nicht die Finanzdienstleistung im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe a erbringt, ausschließlich als Dienstleistung für die Kunden oder Zulieferer ihrer Haupttätigkeit betrieben wird, das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt. (weggefallen)
+11. Unternehmen, die außer Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 3 und 4 Buchstabe a bis c, jeweils ausschließlich mit Warentermingeschäften, Emissionszertifikaten und mit Derivaten auf Emissionszertifikate, keine Finanzdienstleistungen erbringen, unter den weiteren Voraussetzungen, dass
+
+a) das Unternehmen nicht Teil einer Unternehmensgruppe ist, die in der Haupttätigkeit Bankgeschäfte betreibt oder Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt,
+
+b) die Finanzdienstleistungen in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellen; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt,
+
+c) dieses Nebengeschäft, soweit das Unternehmen nicht die Finanzdienstleistung im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe a erbringt, ausschließlich als Dienstleistung für die Kunden oder Zulieferer ihrer Haupttätigkeit betrieben wird,
+
+d) das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt.
+
+e) (weggefallen)
 
 12. Unternehmen, deren einzige Finanzdienstleistung im Sinne des § 1 Abs. 1a Satz 2 der Handel mit Sorten ist, sofern ihre Haupttätigkeit nicht im Sortengeschäft besteht;
 
@@ -390,9 +895,17 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 20. Unternehmen, die außer der Finanzportfolioverwaltung und der Anlageverwaltung keine Finanzdienstleistungen erbringen, sofern die Finanzportfolioverwaltung und Anlageverwaltung nur auf Vermögensanlagen im Sinne des § 1 Absatz 2 des Vermögensanlagengesetzes oder von geschlossenen AIF im Sinne des § 1 Absatz 5 des Kapitalanlagegesetzbuchs beschränkt erbracht werden;
 
-21. folgende Unternehmen, sofern sie Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 in Bezug auf Warenderivate erbringen und sofern diese Finanzdienstleistungen mit der jeweiligen Haupttätigkeit der Unternehmen in Zusammenhang stehen und die Unternehmen weder einen Sekundärmarkt noch eine Plattform für den Sekundärhandel mit finanziellen Übertragungsrechten betreiben: a)Übertragungsnetzbetreiber gemäß Artikel 2 Nummer 35 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) oder Artikel 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch die Verordnungen (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) und (EU) Nr. 347/2013 (ABl. L 115 vom 25.4.2013, S. 39) geändert worden ist, oder gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen,b)Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowiec)Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben; Übertragungsnetzbetreiber gemäß Artikel 2 Nummer 35 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) oder Artikel 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch die Verordnungen (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) und (EU) Nr. 347/2013 (ABl. L 115 vom 25.4.2013, S. 39) geändert worden ist, oder gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen, Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowie Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben;
+21. folgende Unternehmen, sofern sie Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 in Bezug auf Warenderivate erbringen und sofern diese Finanzdienstleistungen mit der jeweiligen Haupttätigkeit der Unternehmen in Zusammenhang stehen und die Unternehmen weder einen Sekundärmarkt noch eine Plattform für den Sekundärhandel mit finanziellen Übertragungsrechten betreiben:
+
+a) Übertragungsnetzbetreiber gemäß Artikel 2 Nummer 35 der Richtlinie (EU) 2019/944 des Europäischen Parlaments und des Rates vom 5. Juni 2019 mit gemeinsamen Vorschriften für den Elektrizitätsbinnenmarkt und zur Änderung der Richtlinie 2012/27/EU (ABl. L 158 vom 14.6.2019, S. 125; L 15 vom 20.1.2020, S. 8) oder Artikel 2 Nummer 4 der Richtlinie 2009/73/EG, wenn sie ihre Aufgaben gemäß diesen Richtlinien, gemäß der Verordnung (EU) 2019/943 des Europäischen Parlaments und des Rates vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 158 vom 14.6.2019, S. 54), der Verordnung (EG) Nr. 714/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Netzzugangsbedingungen für den grenzüberschreitenden Stromhandel und zur Aufhebung der Verordnung (EG) Nr. 1228/2003 (ABl. L 211 vom 14.8.2009, S. 15), die zuletzt durch die Verordnung (EU) Nr. 543/2013 (ABl. L 163 vom 15.6.2013, S. 1) geändert worden ist, der Verordnung (EG) Nr. 715/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005 (ABl. L 211 vom 14.8.2009, S. 36; L 229 vom 1.9.2009, S. 29; L 309 vom 24.11.2009, S. 87), die zuletzt durch die Verordnungen (EU) 2018/1999 (ABl. L 328 vom 21.12.2018, S. 1) und (EU) Nr. 347/2013 (ABl. L 115 vom 25.4.2013, S. 39) geändert worden ist, oder gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrnehmen,
+
+b) Personen, die in ihrem Namen als Dienstleister handeln, um die Aufgaben eines Übertragungsnetzbetreibers gemäß diesen Gesetzgebungsakten sowie gemäß den nach diesen Verordnungen erlassenen Netzcodes oder Leitlinien wahrzunehmen, sowie
+
+c) Betreiber oder Verwalter eines Energieausgleichssystems, eines Rohrleitungsnetzes oder eines Systems zum Ausgleich von Energieangebot und -verbrauch bei der Wahrnehmung solcher Aufgaben;
 
 22. Zentralverwahrer, die gemäß Artikel 16 der Verordnung (EU) Nr. 909/2014 zugelassen sind, soweit sie Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringen.
+
+Für Einrichtungen und Unternehmen im Sinne des Satzes 1 Nr. 3 und 4 gelten die Vorschriften dieses Gesetzes insoweit, als sie Finanzdienstleistungen erbringen, die nicht zu den ihnen eigentümlichen Geschäften gehören.
 
 (7) Auf Finanzdienstleistungsinstitute, die außer der Drittstaateneinlagenvermittlung und dem Sortengeschäft keine weiteren Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 erbringen, sind die §§ 10, 10c bis 10i, 11 bis 18 und 24 Absatz 1 Nummer 4, 9, 14 bis 14b, die §§ 24a, 25a Absatz 5, die §§ 26a und 33 Absatz 1 Satz 1 Nummer 1, die §§ 45 und 46 Absatz 1 Satz 2 Nummer 4 bis 6 und die §§ 46b und 46c dieses Gesetzes sowie die Artikel 24 bis 403 und 411 bis 455 der Verordnung (EU) Nr. 575/2013 nicht anzuwenden.
 
@@ -408,7 +921,7 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 (9) (weggefallen)
 
-(9a) Auf Kreditinstitute, die ausschließlich über eine Erlaubnis verfügen, die Tätigkeit einer zentralen Gegenpartei im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 auszuüben, sind die §§ 2c, 6b, 10, 10c bis 10i, 11, 12a bis 18, 24 Absatz 1 Nummer 6, 10, 14 bis 14b, 16, Absatz 1a Nummer 4 bis 6, die §§ 24a, 24c, 25 Absatz 1 Satz 2, die §§ 25a bis 25e, 26a, 32, 33, 34, 36 Absatz 3 und die §§ 45 bis 45b dieses Gesetzes sowie die Artikel 25 bis 455 der Verordnung (EU) Nr. 575/2013 nicht anzuwenden. § 24 Absatz 1 Nummer 9 gilt mit der Maßgabe, dass das Absinken des Anfangskapitals unter die Mindestanforderungen nach Artikel 16 der Verordnung (EU) Nr. 648/2012 anzuzeigen ist.
+(9a) Auf Kreditinstitute, die ausschließlich über eine Erlaubnis verfügen, die Tätigkeit einer zentralen Gegenpartei im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 auszuüben, sind die §§ 2c, 6b, 10, 10c bis 10i, 11, 12a bis 18, 24 Absatz 1 Nummer 6, 10, 14 bis 14b, 16, Absatz 1a Nummer 4 bis 6, die §§ 24a, 24c, 25 Absatz 1 Satz 2, die §§ 25a bis 25e, 26a, 26c, 26d, 32, 33, 34, 36 Absatz 3 und die §§ 45 bis 45b dieses Gesetzes sowie die Artikel 25 bis 455 der Verordnung (EU) Nr. 575/2013 nicht anzuwenden. § 24 Absatz 1 Nummer 9 gilt mit der Maßgabe, dass das Absinken des Anfangskapitals unter die Mindestanforderungen nach Artikel 16 der Verordnung (EU) Nr. 648/2012 anzuzeigen ist.
 
 (9b) Sofern ein Kreditinstitut sowohl Tätigkeiten im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 ausübt als auch weitere nach diesem Gesetz erlaubnispflichtige Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, ist auf die Tätigkeit im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 der Absatz 9a anzuwenden; diese Kreditinstitute haben dafür Sorge zu tragen, dass sowohl die Anforderungen nach diesem Gesetz als auch die Anforderungen der Verordnung (EU) Nr. 648/2012 eingehalten werden. Bezüglich der Anforderungen an das Anfangskapital nach § 33 Absatz 1 sowie nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 648/2012 haben die betroffenen Kreditinstitute die im jeweiligen Einzelfall höheren Anforderungen zu erfüllen. Anzeige- und Informationspflichten, die sowohl nach § 2c Absatz 1 als auch nach Artikel 31 Absatz 2 der Verordnung (EU) Nr. 648/2012 bestehen, können in einer gemeinsamen Anzeige oder Mitteilung zusammengefasst werden.
 
@@ -416,7 +929,7 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 (9d) Auf Bilanzaktiva in Form von Forderungen eines Förderinstituts des Bundes oder eines Landes im Sinne des § 5 Absatzes 1 Nummer 2 des Körperschaftsteuergesetzes an Kreditinstitute sowie sonstige Risikopositionen dieser Förderinstitute gegenüber Kreditinstituten, sofern die betreffenden Forderungen und Positionen auf Grund von Darlehen bestehen, die dem Förderauftrag entsprechen und über diese Kreditinstitute an die Begünstigten weitergereicht werden, findet Artikel 121 Absatz 1 der Verordnung (EU) Nr. 575/2013 in der am 31. Dezember 2024 geltenden Fassung Anwendung.
 
-(9e) Auf Kreditinstitute, die ausschließlich über eine Zulassung nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 verfügen, die Tätigkeit als Zentralverwahrer nach Abschnitt A oder nach den Abschnitten A und B des Anhangs zur Verordnung (EU) Nr. 909/2014 auszuüben, sind die §§ 2c, 6b Absatz 1 Nummer 1, Absatz 2 und 3, die §§ 10, 10c bis 18, 24 Absatz 1 Nummer 4, 6, 9, 11, 14, 14a, 16 und 17, Absatz 1a Nummer 4 bis 8, Absatz 1b, die §§ 24a, 24c, 25 Absatz 1 Satz 2, die §§ 25a bis 25e, 33 bis 33b, 36 Absatz 3, die §§ 45 bis 45b, 53 und 53a dieses Gesetzes nicht anzuwenden.
+(9e) Auf Kreditinstitute, die ausschließlich über eine Zulassung nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 verfügen, die Tätigkeit als Zentralverwahrer nach Abschnitt A oder nach den Abschnitten A und B des Anhangs zur Verordnung (EU) Nr. 909/2014 auszuüben, sind die §§ 2c, 6b Absatz 1 Nummer 1, Absatz 2 und 3, die §§ 10, 10c bis 18, 24 Absatz 1 Nummer 4, 6, 9, 11, 14, 14a, 16 und 17, Absatz 1a Nummer 4 bis 8, Absatz 1b, die §§ 24a, 24c, 25 Absatz 1 Satz 2, die §§ 25a bis 25e, 26c, 26d, 33 bis 33b, 36 Absatz 3, die §§ 45 bis 45b, 53 und 53a dieses Gesetzes nicht anzuwenden.
 
 (9f) Auf Kreditinstitute, die ausschließlich über eine Zulassung nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 verfügen, die Tätigkeit als Zentralverwahrer nach Abschnitt A oder nach den Abschnitten A und B des Anhangs zur Verordnung (EU) Nr. 909/2014 auszuüben sowie weitere Bankgeschäfte zu betreiben oder Finanzdienstleistungen zu erbringen, die zugleich Wertpapierdienstleistungen im Sinne des § 2 Absatz 3 des Wertpapierhandelsgesetzes sind, sind die §§ 2c, 24 Absatz 1 Nummer 1 und 2, § 25c Absatz 1, § 33 Absatz 1 Nummer 2 und 4a und § 35 nicht anzuwenden.
 
@@ -432,6 +945,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 (12) Für Betreiber organisierter Märkte mit Sitz im Ausland, die als einzige Finanzdienstleistung ein multilaterales oder organisiertes Handelssystem im Inland betreiben, gelten die Anforderungen der §§ 25a, 25b und 33 Abs. 1 Nr. 1 bis 4 sowie die Anzeigepflichten nach § 2c Abs. 1 und 4 sowie § 24 Absatz 1 Nummer 1 und 2 und Abs. 1a Nr. 2 entsprechend. Die in Satz 1 genannten Anforderungen gelten entsprechend auch für Träger einer inländischen Börse, die außer dem Freiverkehr nach § 48 des Börsengesetzes oder einem organisierten Handelssystem nach § 48b des Börsengesetzes als einzige Finanzdienstleistung ein multilaterales oder organisiertes Handelsystem im Inland betreiben. Es wird vermutet, dass Geschäftsführer einer inländischen Börse und Personen, die die Geschäfte eines ausländischen organisierten Marktes tatsächlich leiten, den Anforderungen nach § 33 Abs. 1 Nr. 2 und 4 genügen. Die Befugnisse der Bundesanstalt nach den §§ 2c und 25a Absatz 2 Satz 1 sowie den §§ 44 bis 46h gelten entsprechend. Die Bundesanstalt kann den in Satz 1 genannten Personen den Betrieb eines multilateralen oder organisierten Handelssystems in den Fällen des § 35 Absatz 2 Nummer 4 und 6 sowie dann untersagen, wenn sie die Anforderungen des § 33 Abs. 1 Satz 1 Nr. 1 bis 4 nicht erfüllen. Die in Satz 1 genannten Personen haben der Bundesanstalt die Aufnahme des Betriebs unverzüglich anzuzeigen.
 
+> (+++ § 2 Abs. 8a: Zur Anwendung bis 31.12.2014 vgl. § 64h Abs. 7 +++) (+++ § 2 Abs. 9a u. 9b: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 1 +++) (+++ § 2 Abs. 9e u. 9f: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++)
+
 ### § 2a — Ausnahmen für gruppenangehörige Institute und Institute, die institutsbezogenen Sicherungssystemen angehören
 
 (1) Institute können eine Freistellung nach Artikel 7 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung bei der Aufsichtsbehörde beantragen. Dem Antrag sind geeignete Unterlagen beizufügen, die nachweisen, dass die Voraussetzungen für eine Freistellung nach Artikel 7 der Verordnung (EU) Nr. 575/2013 vorliegen.
@@ -446,6 +961,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 (6) Die Aufsichtsbehörde kann das Institut oder das übergeordnete Unternehmen auch nach einer nach den Absätzen 1 bis 4 gewährten oder nach einer nach Absatz 5 fortgeltenden Freistellung auffordern, die erforderlichen Nachweise für die Einhaltung der Voraussetzungen vorzulegen. Sie kann sie auch dazu auffordern, Vorkehrungen zu treffen, die geeignet und erforderlich sind, bestehende Mängel zu beseitigen und hierfür eine angemessene Frist bestimmen. Werden die Nachweise nicht oder nicht fristgerecht vorgelegt oder werden die Mängel nicht oder nicht fristgerecht behoben, kann die Aufsichtsbehörde die Freistellung aufheben oder anordnen, dass das Institut die Vorschriften, auf die sich die Freistellung bezog, wieder anzuwenden hat.
 
+> (+++ § 2a: Zur Nichtanwendung vgl. § 25f Abs. 2 +++) (+++ § 2a: Zur Anwendung vgl. § 2 Nr. 3 KfWV +++)
+
 ### § 2b — Rechtsform
 
 (1) Kreditinstitute, die eine Erlaubnis nach § 32 Absatz 1 benötigen, dürfen nicht in der Rechtsform des Einzelkaufmanns betrieben werden.
@@ -454,27 +971,61 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 ### § 2c — Inhaber bedeutender Beteiligungen
 
-(1) Wer beabsichtigt, allein oder im Zusammenwirken mit anderen Personen oder Unternehmen eine bedeutende Beteiligung an einem Institut direkt oder indirekt zu erwerben (interessierter Erwerber), hat dies der Bundesanstalt und der Deutschen Bundesbank nach Maßgabe des Satzes 2 unverzüglich anzuzeigen. In der Anzeige hat der interessierte Erwerber die für die Höhe der Beteiligung und die für die Begründung des maßgeblichen Einflusses, die Beurteilung seiner Zuverlässigkeit und die Prüfung der weiteren Untersagungsgründe nach Absatz 1b Satz 1 wesentlichen Tatsachen und Unterlagen, die durch Rechtsverordnung nach § 24 Abs. 4 näher zu bestimmen sind, sowie die Personen oder Unternehmen anzugeben, von denen er die entsprechenden Anteile erwerben will. In der Rechtsverordnung kann, insbesondere auch als Einzelfallentscheidung oder allgemeine Regelung, vorgesehen werden, dass der interessierte Erwerber die in § 32 Abs. 1 Satz 2 Nr. 6 Buchstabe d und e genannten Unterlagen vorzulegen hat. Ist der interessierte Erwerber eine juristische Person oder Personenhandelsgesellschaft, hat er in der Anzeige die für die Beurteilung der Zuverlässigkeit seiner gesetzlichen oder satzungsmäßigen Vertreter oder persönlich haftenden Gesellschafter wesentlichen Tatsachen anzugeben. Der Inhaber einer bedeutenden Beteiligung hat jeden neu bestellten gesetzlichen oder satzungsmäßigen Vertreter oder neuen persönlich haftenden Gesellschafter mit den für die Beurteilung von dessen Zuverlässigkeit wesentlichen Tatsachen der Bundesanstalt und der Deutschen Bundesbank unverzüglich anzuzeigen. Der Inhaber einer bedeutenden Beteiligung hat der Bundesanstalt und der Deutschen Bundesbank ferner unverzüglich anzuzeigen, wenn er beabsichtigt, allein oder im Zusammenwirken mit anderen Personen oder Unternehmen den Betrag der bedeutenden Beteiligung so zu erhöhen, dass die Schwellen von 20 Prozent, 30 Prozent oder 50 Prozent der Stimmrechte oder des Kapitals erreicht oder überschritten werden oder dass das Institut unter seine Kontrolle kommt. Wer unabsichtlich eine bedeutende Beteiligung an einem Institut erwirbt oder eine bedeutende Beteiligung so erhöht, dass die Schwellen von 20 Prozent, 30 Prozent oder 50 Prozent der Stimmrechte oder des Kapitals erreicht oder überschritten werden, oder eine bedeutende Beteiligung so erhöht, dass das Institut unter seine Kontrolle kommt, hat dies der Bundesanstalt und der Deutschen Bundesbank unverzüglich anzuzeigen, sobald er von dem Erwerb oder der Erhöhung Kenntnis erlangt hat. Dies gilt auch, wenn er beabsichtigt, die Beteiligung so zurückzuführen, dass sie erneut unter eine der Schwellen fällt, sofern die Beteiligung nicht unverzüglich nach Kenntnis von dem Erwerb oder der Erhöhung zurückgeführt wird. Die Bundesanstalt hat den Eingang einer vollständigen Anzeige nach Satz 1, 6 oder 7 umgehend, spätestens jedoch innerhalb von zwei Arbeitstagen nach deren Zugang schriftlich oder elektronisch gegenüber dem Anzeigepflichtigen zu bestätigen.
+(1) Wer beabsichtigt, allein oder im Zusammenwirken mit anderen Personen oder Unternehmen eine bedeutende Beteiligung an einem Institut direkt oder indirekt zu erwerben (interessierter Erwerber), hat dies der Bundesanstalt und der Deutschen Bundesbank nach Maßgabe des Satzes 2 unverzüglich anzuzeigen. In der Anzeige hat der interessierte Erwerber die für die Höhe der Beteiligung und die für die Begründung des maßgeblichen Einflusses, die Beurteilung seiner Zuverlässigkeit und die Prüfung der weiteren Untersagungsgründe nach Absatz 1b Satz 1 wesentlichen Tatsachen und Unterlagen, die durch Rechtsverordnung nach § 24 Abs. 4 näher zu bestimmen sind, sowie die Personen oder Unternehmen anzugeben, von denen er die entsprechenden Anteile erwerben will. In der Rechtsverordnung kann, insbesondere auch als Einzelfallentscheidung oder allgemeine Regelung, vorgesehen werden, dass der interessierte Erwerber die in § 32 Abs. 1 Satz 2 Nr. 6 Buchstabe d und e genannten Unterlagen vorzulegen hat. Ist der interessierte Erwerber eine juristische Person oder Personenhandelsgesellschaft, hat er in der Anzeige die für die Beurteilung der Zuverlässigkeit seiner gesetzlichen oder satzungsmäßigen Vertreter oder persönlich haftenden Gesellschafter wesentlichen Tatsachen anzugeben. Der Inhaber einer bedeutenden Beteiligung hat jeden neu bestellten gesetzlichen oder satzungsmäßigen Vertreter oder neuen persönlich haftenden Gesellschafter mit den für die Beurteilung von dessen Zuverlässigkeit wesentlichen Tatsachen der Bundesanstalt und der Deutschen Bundesbank unverzüglich anzuzeigen. Der Inhaber einer bedeutenden Beteiligung hat der Bundesanstalt und der Deutschen Bundesbank ferner unverzüglich anzuzeigen, wenn er beabsichtigt, allein oder im Zusammenwirken mit anderen Personen oder Unternehmen den Betrag der bedeutenden Beteiligung so zu erhöhen, dass die Schwellen von 20 Prozent, 30 Prozent oder 50 Prozent der Stimmrechte oder des Kapitals erreicht oder überschritten werden oder dass das Institut unter seine Kontrolle kommt. Wer unabsichtlich eine bedeutende Beteiligung an einem Institut erwirbt oder eine bedeutende Beteiligung so erhöht, dass die Schwellen von 20 Prozent, 30 Prozent oder 50 Prozent der Stimmrechte oder des Kapitals erreicht oder überschritten werden, oder eine bedeutende Beteiligung so erhöht, dass das Institut unter seine Kontrolle kommt, hat dies der Bundesanstalt und der Deutschen Bundesbank unverzüglich anzuzeigen, sobald er von dem Erwerb oder der Erhöhung Kenntnis erlangt hat. Dies gilt auch, wenn er beabsichtigt, die Beteiligung so zurückzuführen, dass sie erneut unter eine der Schwellen fällt, sofern die Beteiligung nicht unverzüglich nach Kenntnis von dem Erwerb oder der Erhöhung zurückgeführt wird. Die Bundesanstalt hat den Eingang einer vollständigen Anzeige nach Satz 1, 6 oder 7 umgehend, spätestens jedoch innerhalb von zehn Arbeitstagen nach deren Zugang schriftlich oder elektronisch gegenüber dem Anzeigepflichtigen zu bestätigen.
 
-(1a) Die Bundesanstalt hat die Anzeige nach Absatz 1 innerhalb von 60 Arbeitstagen ab dem Datum des Schreibens, mit dem sie den Eingang der vollständigen Anzeige schriftlich oder elektronisch bestätigt hat, zu beurteilen (Beurteilungszeitraum). In der Bestätigung nach Absatz 1 Satz 9 hat die Bundesanstalt dem Anzeigepflichtigen den Tag mitzuteilen, an dem der Beurteilungszeitraum endet. Bis spätestens zum 50. Arbeitstag innerhalb des Beurteilungszeitraums kann die Bundesanstalt schriftlich oder elektronisch weitere Informationen anfordern, die für den Abschluss der Beurteilung notwendig sind. Die Anforderung ergeht schriftlich oder elektronisch unter Angabe der zusätzlich benötigten Informationen. Die Bundesanstalt hat den Eingang der weiteren Informationen umgehend, spätestens jedoch innerhalb von zwei Arbeitstagen nach deren Zugang schriftlich oder elektronisch gegenüber dem Anzeigepflichtigen zu bestätigen. Der Beurteilungszeitraum ist vom Zeitpunkt der Anforderung der weiteren Informationen bis zu deren Eingang bei der Bundesanstalt gehemmt. Der Beurteilungszeitraum beträgt im Falle einer Hemmung nach Satz 6 höchstens 80 Arbeitstage. Die Bundesanstalt kann Ergänzungen oder Klarstellungen zu diesen Informationen anfordern; dies führt nicht zu einer erneuten Hemmung des Beurteilungszeitraums. Abweichend von Satz 7 kann der Beurteilungszeitraum im Falle einer Hemmung auf höchstens 90 Arbeitstage ausgedehnt werden, wenn der Anzeigepflichtige
+(1a) Die Bundesanstalt hat die Anzeige nach Absatz 1 innerhalb von 60 Arbeitstagen ab dem Datum des Schreibens, mit dem sie den Eingang der vollständigen Anzeige schriftlich oder elektronisch bestätigt hat, zu beurteilen (Beurteilungszeitraum). In der Bestätigung nach Absatz 1 Satz 9 hat die Bundesanstalt dem Anzeigepflichtigen den Tag mitzuteilen, an dem der Beurteilungszeitraum endet. Bis spätestens zum 50. Arbeitstag innerhalb des Beurteilungszeitraums kann die Bundesanstalt schriftlich oder elektronisch weitere Informationen anfordern, die für den Abschluss der Beurteilung notwendig sind. Die Anforderung ergeht schriftlich oder elektronisch unter Angabe der zusätzlich benötigten Informationen. Die Bundesanstalt hat den Eingang der weiteren Informationen umgehend, spätestens jedoch innerhalb von zehn Arbeitstagen nach deren Zugang schriftlich oder elektronisch gegenüber dem Anzeigepflichtigen zu bestätigen. Der Beurteilungszeitraum ist vom Zeitpunkt der Anforderung der weiteren Informationen bis zu deren Eingang bei der Bundesanstalt gehemmt. Der Beurteilungszeitraum beträgt im Falle einer Hemmung nach Satz 6 höchstens 80 Arbeitstage. Die Bundesanstalt kann Ergänzungen oder Klarstellungen zu diesen Informationen anfordern; dies führt nicht zu einer erneuten Hemmung des Beurteilungszeitraums. Abweichend von Satz 7 kann der Beurteilungszeitraum im Falle einer Hemmung auf höchstens 90 Arbeitstage ausgedehnt werden, wenn der Anzeigepflichtige
 
 1. außerhalb des Europäischen Wirtschaftsraums ansässig ist oder beaufsichtigt wird oder
 
-2. eine natürliche Person oder ein Unternehmen ist, die oder das nicht der Beaufsichtigung unterliegt nach a)der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32; L 269 vom 13.10.2010, S. 27), die zuletzt durch die Richtlinie (EU) 2019/2162 (ABl. L 328 vom 18.12.2019, S. 29) geändert worden ist,b)der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1; L 219 vom 25.7.2014, S. 66; L 108 vom 28.4.2015, S. 8), die zuletzt durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist,c)der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Richtlinie (EU) 2019/2115 (ABl. L 320 vom 11.12.2019, S. 1) geändert worden ist, oderd)der Richtlinie 2013/36/EU. der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32; L 269 vom 13.10.2010, S. 27), die zuletzt durch die Richtlinie (EU) 2019/2162 (ABl. L 328 vom 18.12.2019, S. 29) geändert worden ist, der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1; L 219 vom 25.7.2014, S. 66; L 108 vom 28.4.2015, S. 8), die zuletzt durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist, der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Richtlinie (EU) 2019/2115 (ABl. L 320 vom 11.12.2019, S. 1) geändert worden ist, oder der Richtlinie 2013/36/EU.
+2. eine natürliche Person oder ein Unternehmen ist, die oder das nicht der Beaufsichtigung unterliegt nach
 
-(1b) Die Aufsichtsbehörde kann in den Fällen des Absatzes 1 Satz 1 oder Satz 6 innerhalb des Beurteilungszeitraums den beabsichtigten Erwerb der bedeutenden Beteiligung oder ihre Erhöhung untersagen, wenn Tatsachen die Annahme rechtfertigen, daß
+a) der Richtlinie 2009/65/EG des Europäischen Parlaments und des Rates vom 13. Juli 2009 zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) (ABl. L 302 vom 17.11.2009, S. 32; L 269 vom 13.10.2010, S. 27), die zuletzt durch die Richtlinie (EU) 2019/2162 (ABl. L 328 vom 18.12.2019, S. 29) geändert worden ist,
+
+b) der Richtlinie 2009/138/EG des Europäischen Parlaments und des Rates vom 25. November 2009 betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (ABl. L 335 vom 17.12.2009, S. 1; L 219 vom 25.7.2014, S. 66; L 108 vom 28.4.2015, S. 8), die zuletzt durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist,
+
+c) der Richtlinie 2014/65/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU (ABl. L 173 vom 12.6.2014, S. 349; L 74 vom 18.3.2015, S. 38; L 188 vom 13.7.2016, S. 28; L 273 vom 8.10.2016, S. 35; L 64 vom 10.3.2017, S. 116; L 278 vom 27.10.2017, S. 56), die zuletzt durch die Richtlinie (EU) 2019/2115 (ABl. L 320 vom 11.12.2019, S. 1) geändert worden ist, oder
+
+d) der Richtlinie 2013/36/EU.
+
+Wird der interessierte Erwerber von der Aufsichtsbehörde gleichzeitig mit einer Beurteilung nach Satz 1 aufgrund eines Antrags nach § 2f oder in den Fällen des § 8 Absatz 3 Satz 3 von einer zuständigen Stelle in einem Staat des Europäischen Wirtschaftsraums aufgrund eines Antrags nach Artikel 21a der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 beurteilt, so wird der Beurteilungszeitraum unterbrochen, bis das Verfahren nach § 2f oder Artikel 21a der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 abgeschlossen ist. Soweit es sich bei der Anzeige um den Erwerb einer bedeutenden Beteiligung an einem CRR-Kreditinstitut handelt, legt die Bundesanstalt nach Abschluss ihrer Beurteilung der Europäischen Zentralbank einen Beschlussentwurf gemäß Artikel 15 Absatz 2 der Verordnung (EU) Nr. 1024/2013 vor. Auf diesen Beschlussentwurf der Bundesanstalt ist Absatz 1b entsprechend anzuwenden.
+
+(1b) Die Aufsichtsbehörde kann in den Fällen des Absatzes 1 Satz 1 oder Satz 6 innerhalb des Beurteilungszeitraums den beabsichtigten Erwerb der bedeutenden Beteiligung oder ihre Erhöhung untersagen, wenn Tatsachen die Annahme rechtfertigen, dass
 
 1. der Anzeigepflichtige oder, wenn er eine juristische Person ist, auch ein gesetzlicher oder satzungsmäßiger Vertreter, oder, wenn er eine Personenhandelsgesellschaft ist, auch ein Gesellschafter, nicht zuverlässig ist oder aus anderen Gründen nicht den im Interesse einer soliden und umsichtigen Führung des Instituts zu stellenden Ansprüchen genügt; dies gilt im Zweifel auch dann, wenn Tatsachen die Annahme rechtfertigen, dass er die von ihm aufgebrachten Mittel für den Erwerb der bedeutenden Beteiligung durch eine Handlung erbracht hat, die objektiv einen Straftatbestand erfüllt;
 
-2. das Institut nicht in der Lage sein oder bleiben wird, den Aufsichtsanforderungen insbesondere nach a)der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024,b)der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025,c)der Richtlinie 2014/65/EU in der Fassung vom 28. Februar 2024,d)der Richtlinie 2009/110/EG in der Fassung vom 25. November 2015,e)der Richtlinie (EU) 2015/2366 in der Fassung vom 13. März 2024 undf)der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023zu genügen, oder das Institut durch die Begründung oder Erhöhung der bedeutenden Beteiligung mit dem Inhaber der bedeutenden Beteiligung in einen Unternehmensverbund eingebunden würde, der durch die Struktur des Beteiligungsgeflechtes oder mangelhafte wirtschaftliche Transparenz eine wirksame Aufsicht über das Institut oder einen wirksamen Austausch von Informationen zwischen den zuständigen Stellen oder die Festlegung der Aufteilung der Zuständigkeiten zwischen diesen beeinträchtigt; der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025, der Richtlinie 2014/65/EU in der Fassung vom 28. Februar 2024, der Richtlinie 2009/110/EG in der Fassung vom 25. November 2015, der Richtlinie (EU) 2015/2366 in der Fassung vom 13. März 2024 und der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023
+2. das Institut nicht in der Lage sein oder bleiben wird, den Aufsichtsanforderungen insbesondere nach
+
+a) der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024,
+
+b) der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025,
+
+c) der Richtlinie 2014/65/EU in der Fassung vom 28. Februar 2024,
+
+d) der Richtlinie 2009/110/EG in der Fassung vom 25. November 2015,
+
+e) der Richtlinie (EU) 2015/2366 in der Fassung vom 13. März 2024 und
+
+f) der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023
+
+zu genügen, oder das Institut durch die Begründung oder Erhöhung der bedeutenden Beteiligung mit dem Inhaber der bedeutenden Beteiligung in einen Unternehmensverbund eingebunden würde, der durch die Struktur des Beteiligungsgeflechtes oder mangelhafte wirtschaftliche Transparenz eine wirksame Aufsicht über das Institut oder einen wirksamen Austausch von Informationen zwischen den zuständigen Stellen oder die Festlegung der Aufteilung der Zuständigkeiten zwischen diesen beeinträchtigt;
 
 3. das Institut durch die Begründung oder Erhöhung der bedeutenden Beteiligung Tochterunternehmen eines Instituts mit Sitz in einem Drittstaat würde, das im Staat seines Sitzes oder seiner Hauptverwaltung nicht wirksam beaufsichtigt wird oder dessen zuständige Aufsichtsstelle zu einer befriedigenden Zusammenarbeit mit der Aufsichtsbehörde nicht bereit ist;
 
 4. der künftige Geschäftsleiter nicht zuverlässig oder nicht fachlich geeignet ist;
 
-5. im Zusammenhang mit dem beabsichtigten Erwerb oder der Erhöhung der Beteiligung Geldwäsche oder Terrorismusfinanzierung im Sinne des Artikels 1 der Richtlinie 2005/60/EG stattfinden, stattgefunden haben, diese Straftaten versucht wurden oder der Erwerb oder die Erhöhung das Risiko eines solchen Verhaltens erhöhen könnte oder
+5. im Zusammenhang mit dem beabsichtigten Erwerb oder der Erhöhung der Beteiligung Geldwäsche oder Terrorismusfinanzierung im Sinne des Artikels 1 der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 stattfinden, stattgefunden haben, diese Straftaten versucht wurden oder der Erwerb oder die Erhöhung das Risiko eines solchen Verhaltens erhöhen könnte oder
 
 6. der Anzeigepflichtige nicht über die notwendige finanzielle Solidität verfügt; dies ist insbesondere dann der Fall, wenn der Anzeigepflichtige auf Grund seiner Kapitalausstattung oder Vermögenssituation nicht den besonderen Anforderungen gerecht werden kann, die von Gesetzes wegen an die Eigenmittel und die Liquidität eines Instituts gestellt werden.
+
+Die Aufsichtsbehörde kann den Erwerb oder die Erhöhung der Beteiligung auch untersagen, wenn die Angaben nach Absatz 1 Satz 2 oder Satz 6 oder die zusätzlich nach Absatz 1a Satz 3 angeforderten Informationen unvollständig oder nicht richtig sind oder nicht den Anforderungen der Rechtsverordnung nach § 24 Abs. 4 entsprechen. Die Aufsichtsbehörde kann in den Fällen des Satzes 1, statt den beabsichtigten Erwerb der bedeutenden Beteiligung oder ihre beabsichtigte Erhöhung zu untersagen, sowie in den Fällen des Absatzes 1 Satz 7 innerhalb des Beurteilungszeitraums auch Anordnungen gegenüber dem Anzeigepflichtigen treffen, die geeignet und erforderlich sind, um das Eintreten der in Satz 1 Nummer 1 bis 6 genannten Untersagungsgründe auszuschließen. Die Aufsichtsbehörde darf weder Vorbedingungen an die Höhe der zu erwerbenden Beteiligung oder der beabsichtigten Erhöhung der Beteiligung stellen noch darf sie bei ihrer Prüfung auf die wirtschaftlichen Bedürfnisse des Marktes abstellen. Entscheidet die Aufsichtsbehörde nach Abschluss der Beurteilung, den Erwerb oder die Erhöhung der Beteiligung zu untersagen oder Anordnungen nach Satz 3 zu erlassen, teilt sie dem Anzeigepflichtigen die Entscheidung innerhalb von zwei Arbeitstagen und unter Einhaltung des Beurteilungszeitraums schriftlich oder elektronisch unter Angabe der Gründe mit. Bemerkungen und Vorbehalte der für den Anzeigepflichtigen zuständigen Stellen sind in der Entscheidung wiederzugeben. Die Untersagung darf nur aus den in den Sätzen 1 und 2 genannten Gründen erfolgen, die Anordnung nur aus den in Satz 1 genannten Gründen. Der Vollzug des Erwerbs oder der Erhöhung der Beteiligung ist bis zum Ablauf des Beurteilungszeitraums oder einer vorherigen schriftlichen oder elektronischen Bestätigung der Aufsichtsbehörde untersagt; die Befugnisse der Bundesanstalt nach Absatz 2 bleiben unberührt. Die Aufsichtsbehörde kann eine Frist setzen, nach deren Ablauf ihr der Anzeigepflichtige den Vollzug oder den Nichtvollzug des beabsichtigten Erwerbs oder der Erhöhung anzuzeigen hat. Nach Ablauf der Frist hat der Anzeigepflichtige die Anzeige unverzüglich bei der Bundesanstalt einzureichen.
+
+(1c) Im Rahmen der Prüfung des Untersagungsgrundes nach § 2c Absatz 1b Satz 1 Nummer 5 konsultiert die Aufsichtsbehörde die Behörden, die nach der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Beaufsichtigung von Kreditinstituten verantwortlich sind. Die Aufsichtsbehörde kann Einwände gegen den beabsichtigten Erwerb erheben, wenn der interessierte Erwerber nach Einschätzung der Aufsichtsbehörde nicht in der Lage ist, den Anforderungen des Systems zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung zu genügen, und wenn er in einem Drittland ansässig ist,
+
+1. das gemäß Artikel 9 der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 als Drittland mit hohem Risiko geführt wird oder
+
+2. das restriktiven Maßnahmen der Union unterliegt.
+
+Eine negative Stellungnahme der konsultierten Behörden, die innerhalb von 30 Arbeitstagen nach dem Datum der ursprünglichen Konsultation durch die Aufsichtsbehörde bei dieser eingeht, wird von der Aufsichtsbehörde bei der Bewertung des beabsichtigten Erwerbs gebührend berücksichtigt und kann einen berechtigten Untersagungsgrund darstellen.
 
 (2) Die Aufsichtsbehörde kann dem Inhaber einer bedeutenden Beteiligung sowie den seine bedeutende Beteiligung begründenden Unternehmen die Ausübung der Stimmrechte untersagen und anordnen, daß über die Anteile nur mit ihrer Zustimmung verfügt werden darf, wenn
 
@@ -488,15 +1039,19 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 5. der Inhaber der bedeutenden Beteiligung eine vollziehbare Anordnung nach Absatz 1b Satz 3 nicht erfüllt hat.
 
+Im Falle einer Untersagung nach Satz 1 bestellt das Gericht am Sitz des Instituts auf Antrag der Bundesanstalt, des Instituts oder eines an ihm Beteiligten einen Treuhänder, auf den es die Ausübung der Stimmrechte überträgt. Der Treuhänder hat bei der Ausübung der Stimmrechte den Interessen einer soliden und umsichtigen Führung des Instituts Rechnung zu tragen. Über die Maßnahmen nach Satz 1 hinaus kann die Bundesanstalt den Treuhänder mit der Veräußerung der Anteile, soweit sie eine bedeutende Beteiligung begründen, beauftragen, wenn der Inhaber der bedeutenden Beteiligung ihr nicht innerhalb einer von ihr bestimmten angemessenen Frist einen zuverlässigen Erwerber nachweist; die Inhaber der Anteile haben bei der Veräußerung in dem erforderlichen Umfang mitzuwirken. Sind die Voraussetzungen des Satzes 1 entfallen, hat die Bundesanstalt den Widerruf der Bestellung des Treuhänders zu beantragen. Der Treuhänder hat Anspruch auf Ersatz angemessener Auslagen und auf Vergütung für seine Tätigkeit. Das Gericht setzt auf Antrag des Treuhänders die Auslagen und die Vergütung fest; die Rechtsbeschwerde gegen die Vergütungsfestsetzung ist ausgeschlossen. Für die Kosten, die durch die Bestellung des Treuhänders entstehen, die diesem zu gewährenden Auslagen sowie die Vergütung haften das Institut und der betroffene Inhaber der bedeutenden Beteiligung als Gesamtschuldner. Die Bundesanstalt schießt die Auslagen und die Vergütung vor. Bei fahrlässigem Handeln beschränkt sich die Ersatzpflicht des Treuhänders auf 1 Million Euro. Handelt es sich um eine Aktiengesellschaft, deren Aktien zum Handel im regulierten Markt zugelassen sind, beschränkt sich die Ersatzpflicht auf 50 Millionen Euro.
+
 (2a) Die Aufsichtsbehörde kann in den Fällen des Absatzes 2 auch gegenüber einem die bedeutende Beteiligung begründenden Unternehmen anordnen, Weisungen des Inhabers einer bedeutenden Beteiligung, der an dem begründenden Unternehmen beteiligt ist, nicht zu befolgen.
 
 (3) Wer beabsichtigt, eine bedeutende Beteiligung an einem Institut aufzugeben oder den Betrag seiner bedeutenden Beteiligung unter die Schwellen von 20 Prozent, 30 Prozent oder 50 Prozent der Stimmrechte oder des Kapitals abzusenken oder die Beteiligung so zu verändern, daß das Institut nicht mehr kontrolliertes Unternehmen ist, hat dies der Bundesanstalt und der Deutschen Bundesbank unverzüglich anzuzeigen. Gleiches gilt, wenn der Inhaber einer bedeutenden Beteiligung an einem Institut unabsichtlich seine bedeutende Beteiligung aufgibt oder den Betrag seiner bedeutenden Beteiligung unter die Schwellen von 20 Prozent, 30 Prozent oder 50 Prozent der Stimmrechte oder des Kapitals absenkt oder die Beteiligung so verändert, dass das Institut nicht mehr kontrolliertes Unternehmen ist. Dabei ist die beabsichtigte verbleibende Höhe der Beteiligung anzugeben. Die Bundesanstalt kann eine Frist festsetzen, nach deren Ablauf ihr die Person oder Personenhandelsgesellschaft, welche die Anzeige nach Satz 1 erstattet hat, den Vollzug oder den Nichtvollzug der beabsichtigten Absenkung oder Veränderung anzuzeigen hat. Nach Ablauf der Frist hat die Person oder Personenhandelsgesellschaft, welche die Anzeige nach Satz 1 erstattet hat, die Anzeige unverzüglich bei der Bundesanstalt zu erstatten.
 
-(4) (weggefallen)
+(4) Die Regelungen des § 2h bleiben unberührt. Endet der Beurteilungszeitraum des § 2h später als der Beurteilungszeitraum nach Absatz 1a, verlängert sich dieser entsprechend.
+
+> (+++ § 2c: Zur Anwendung vgl. § 64k +++) (+++ § 2c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e, Abs. 9f +++) (+++ § 2c: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 2c Abs. 1: Zur Geltung vgl. § 2 Abs. 12 Satz 1 u. 2 +++) (+++ § 2c Abs. 1 Satz 4: Zur Geltung vgl. § 10 Abs. 2 Nr. 13 ZAG 2018 +++) (+++ § 2c Abs. 1 bis 3: Zur Anwendung vgl. § 14 Abs. 1 Satz 2 ZAG 2018 +++) (+++ § 2c Abs. 2 iVm Abs. 1b Satz 1 Nr. 1, 3, 4 bis 6: Zur Geltung vgl. § 53e Halbsatz 1 +++) (+++ § 2c Abs. 2 Satz 2 bis 9: Zur Geltung vgl. § 53q Abs. 2 Satz 2 +++) (+++ § 2c Abs. 4 Satz 2: Zur Geltung vgl. § 2h Abs. 5 Satz 2 +++)
 
 ### § 2d — Leitungsorgane von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften
 
-(1) Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft tatsächlich führen, müssen zuverlässig sein, die zur Führung der Gesellschaft erforderliche fachliche Eignung haben und der Wahrnehmung ihrer Aufgaben ausreichend Zeit widmen.
+(1) Die Geschäftsleiter einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft müssen zuverlässig sein, die zur Führung der Gesellschaft erforderliche fachliche Eignung haben und der Wahrnehmung ihrer Aufgaben ausreichend Zeit widmen. Für Geschäftsleiter von nach § 2f zugelassenen Finanzholding-Gesellschaften und von nach § 2f zugelassenen gemischten Finanzholding-Gesellschaften gilt § 25c.
 
 (2) Bei Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften, die übergeordnete Unternehmen einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe nach § 10a Absatz 2 Satz 2 sind, kann die Bundesanstalt die Abberufung der Personen im Sinne des Absatzes 1 verlangen und ihnen die Ausübung ihrer Tätigkeit untersagen, wenn
 
@@ -504,15 +1059,23 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 2. sie vorsätzlich oder leichtfertig gegen die Bestimmung dieses Gesetzes, gegen die zur Durchführung dieses Gesetzes erlassenen Verordnungen oder gegen Anordnungen der Bundesanstalt verstoßen haben und trotz Verwarnung durch die Bundesanstalt dieses Verhalten fortsetzen.
 
+> (+++ § 2d: Zur Anwendung vgl. § 2 Nr. 4 KfWV +++) § 2d Abs. 2 Eingangssatz Kursivdruck: IdF d. Art. 1 Nr. 9 Buchst. b G v. 28.8.2013 I 3395 mWv 1.1.2014 (abweichend vom Bundesgesetzblatt wurden an Stelle der Wörter „§ 10a Abs. 3 Satz 6 oder Satz 7 oder § 10a Absatz 3 Satz 6 oder 7“ die Wörter „§ 10a Abs. 3 Satz 6 oder Satz 7 oder § 10a Absatz 3a Satz 6 oder 7“ ersetzt durch „§ 10a Absatz 2 Satz 2 oder Satz 3“)
+
 ### § 2e — Ausnahmen für gemischte Finanzholding-Gesellschaften
 
 (1) Unterliegt eine gemischte Finanzholding-Gesellschaft, insbesondere im Hinblick auf eine risikobasierte Beaufsichtigung, gleichwertigen Bestimmungen nach Maßgabe der Richtlinie 2013/36/EU und der Richtlinie 2002/87/EG, so kann die Aufsichtsbehörde nach Konsultation der für die Beaufsichtigung von Tochterunternehmen zuständigen Stellen auf die gemischte Finanzholding-Gesellschaft nur die einschlägigen Bestimmungen der Richtlinie 2002/87/EG anwenden.
 
 (2) Unterliegt eine gemischte Finanzholding-Gesellschaft, insbesondere im Hinblick auf eine risikobasierte Beaufsichtigung, gleichwertigen Bestimmungen nach Maßgabe der Richtlinie 2013/36/EU und der Richtlinie 2009/138/EG, so kann die Aufsichtsbehörde im Einvernehmen mit der für die Gruppenaufsicht im Versicherungswesen zuständigen Stelle auf die gemischte Finanzholding-Gesellschaft nur die Bestimmungen der Richtlinie anwenden, die sich auf die am stärksten vertretene Finanzbranche nach § 8 Absatz 2 des Finanzkonglomerate-Aufsichtsgesetzes bezieht.
 
-### § 2f — Zulassung von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften
+### § 2f — Zulassung von Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften; Verordnungsermächtigung
 
-(1) Mutterfinanzholding-Gesellschaften und gemischte Mutterfinanzholding-Gesellschaften sowie EU-Mutterfinanzholding-Gesellschaften und gemischte EU-Mutterfinanzholding-Gesellschaften, die an der Spitze einer Gruppe stehen, die von der Aufsichtsbehörde auf zusammengefasster Basis beaufsichtigt wird, bedürfen der schriftlichen Zulassung durch die Aufsichtsbehörde. Die Zulassungspflicht gilt auch für sonstige Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften, die auf teilkonsolidierter Basis zur Einhaltung der Anforderungen nach diesem Gesetz oder nach der Verordnung (EU) Nr. 575/2013 verpflichtet sind, sofern die Aufsichtsbehörde für die Aufsicht über die jeweilige Teilgruppe auf zusammengefasster Basis zuständig ist.
+(1) Mutterfinanzholding-Gesellschaften und gemischte Mutterfinanzholding-Gesellschaften sowie EU-Mutterfinanzholding-Gesellschaften und gemischte EU-Mutterfinanzholding-Gesellschaften, die an der Spitze einer Gruppe stehen, die von der Aufsichtsbehörde auf zusammengefasster Basis beaufsichtigt wird, bedürfen der schriftlichen Zulassung durch die Aufsichtsbehörde. Die Zulassungspflicht gilt auch für sonstige Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften, die
+
+1. als übergeordnete Unternehmen im Sinne des Absatzes 4 Satz 1 Nummer 3 bestimmt werden sollen oder
+
+2. auf teilkonsolidierter Basis zur Einhaltung der Anforderungen nach diesem Gesetz oder nach der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 verpflichtet sind, sofern die Aufsichtsbehörde für die Aufsicht über die jeweilige Teilgruppe auf zusammengefasster Basis zuständig ist.
+
+(1a) Die Aufsichtsbehörde überprüft regelmäßig, in jedem Fall mindestens einmal jährlich, ob ein CRR-Kreditinstitut, ein Unternehmen, das eine Erlaubnis nach § 32 Absatz 1 Satz 1 beantragt hat, nach deren Erteilung es ein CRR-Kreditinstitut sein würde, oder ein übergeordnetes Unternehmen ordnungsgemäß jedes Mutterunternehmen des CRR-Kreditinstituts oder des Unternehmens, das eine Erlaubnis nach § 32 Absatz 1 Satz 1 beantragt, identifiziert hat, das die Kriterien für die Einstufung als Mutterfinanzholding-Gesellschaft, gemischte Mutterfinanzholding-Gesellschaft, EU-Mutterfinanzholding-Gesellschaft oder gemischte EU-Mutterfinanzholding-Gesellschaft erfüllt. Hat ein Mutterunternehmen seinen Sitz in einem anderen Mitgliedstaat, so arbeitet die Aufsichtsbehörde mit den dort zuständigen Behörden bei der Prüfung nach Satz 1 eng zusammen.
 
 (2) Der Antragsteller muss seinem Zulassungsantrag Folgendes beifügen:
 
@@ -528,9 +1091,17 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 5. alle sonstigen Angaben, die erforderlich sind, um die Bewertung nach den Absätzen 3 und 4 durchzuführen.
 
+Die Aufsichtsbehörde kann weitere Informationen anfordern, die für die Beurteilung des Antrags notwendig sind. Hat der Antragsteller seinen Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, reicht er die Unterlagen nach Satz 1 auch bei der zuständigen Behörde dieses Staates ein. Hat der Antragsteller seinen Sitz im Inland und ist die für die Aufsicht auf zusammengefasster Basis zuständige Behörde die Europäische Zentralbank, so sind die Unterlagen nach Satz 1 auch bei der Bundesanstalt einzureichen.
+
 (3) Die Aufsichtsbehörde erteilt die Zulassung nach Absatz 1, wenn
 
-1. die internen Vereinbarungen und die Aufgabenverteilung innerhalb der Gruppe für die Einhaltung der Anforderungen nach diesem Gesetz sowie nach der Verordnung (EU) Nr. 575/2013 auf zusammengefasster oder teilkonsolidierter Basis angemessen sind und insbesondere dazu geeignet sind, a)alle Tochterunternehmen des Antragstellers zu steuern, erforderlichenfalls auch durch eine angemessene Aufgabenverteilung zwischen den Tochterinstituten,b)Konflikte innerhalb der Gruppe zu verhindern oder zu entschärfen oder zu lösen undc)die vom Antragsteller für die Gruppe insgesamt festgelegten Strategien innerhalb der gesamten Gruppe durchzusetzen; alle Tochterunternehmen des Antragstellers zu steuern, erforderlichenfalls auch durch eine angemessene Aufgabenverteilung zwischen den Tochterinstituten, Konflikte innerhalb der Gruppe zu verhindern oder zu entschärfen oder zu lösen und die vom Antragsteller für die Gruppe insgesamt festgelegten Strategien innerhalb der gesamten Gruppe durchzusetzen;
+1. die internen Vereinbarungen und die Aufgabenverteilung innerhalb der Gruppe für die Einhaltung der Anforderungen nach diesem Gesetz sowie nach der Verordnung (EU) Nr. 575/2013 auf zusammengefasster oder teilkonsolidierter Basis angemessen sind und insbesondere dazu geeignet sind,
+
+a) alle Tochterunternehmen des Antragstellers zu steuern, erforderlichenfalls auch durch eine angemessene Aufgabenverteilung zwischen den Tochterinstituten,
+
+b) Konflikte innerhalb der Gruppe zu verhindern oder zu entschärfen oder zu lösen und
+
+c) die vom Antragsteller für die Gruppe insgesamt festgelegten Strategien innerhalb der gesamten Gruppe durchzusetzen;
 
 2. der organisatorische Aufbau der Gruppe die wirksame Aufsicht über die gruppenangehörigen Institute auf Einzelbasis, zusammengefasster oder teilkonsolidierter Basis nicht beeinträchtigt;
 
@@ -538,17 +1109,21 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 4. die Inhaber einer bedeutenden Beteiligung an einem CRR-Kreditinstitut der Gruppe oder, sofern keine bedeutende Beteiligung an diesem CRR-Kreditinstitut gehalten wird, die maximal 20 größten Anteilseigner an diesem CRR-Kreditinstitut zuverlässig sind und auch ansonsten den im Interesse einer soliden und umsichtigen Führung des CRR-Kreditinstituts zu stellenden Ansprüchen genügen.
 
-(4) Eine Zulassung nach Absatz 1 ist nicht erforderlich, wenn
+Bei der Beurteilung des organisatorischen Aufbaus nach Satz 1 Nummer 2 berücksichtigt die Aufsichtsbehörde insbesondere die Stellung des Antragstellers innerhalb einer sich über mehrere Konzernebenen erstreckenden Gruppe, die Beteiligungsstruktur und die Rolle des Antragstellers innerhalb der Gruppe.
+
+(4) Auf Antrag der nach Absatz 1 Satz 1 oder Absatz 1 Satz 2 Nummer 2 zulassungspflichtigen Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft erteilt die Aufsichtsbehörde eine Befreiung von der Zulassungspflicht, wenn
 
 1. die Haupttätigkeit des Antragstellers in Bezug auf Institute und Finanzinstitute im Erwerb und im Halten von Beteiligungen an Tochterunternehmen besteht,
 
-2. es sich bei dem Antragsteller nicht um eine Abwicklungseinheit im Sinne von Artikel 2 Absatz 1 Nummer 83a Buchstabe a der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG des Rates, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates (ABl. L 173 vom 12.6.2014, S. 190), die zuletzt durch die Richtlinie (EU) 2019/2162 (ABl. L 328 vom 18.12.2019, S. 29) geändert worden ist, handelt,
+2. es sich bei dem Antragsteller nicht um eine Abwicklungseinheit im Sinne von Artikel 2 Absatz 1 Nummer 83a Buchstabe a der Richtlinie 2014/59/EU in der Fassung vom 11. April 2024 handelt,
 
-3. ein CRR-Kreditinstitut als übergeordnetes Unternehmen für die Einhaltung der Pflichten auf zusammengefasster Basis verantwortlich ist,
+3. ein Tochter-CRR-Kreditinstitut oder eine nach Absatz 3 zugelassene Tochterfinanzholding-Gesellschaft oder gemischte Tochterfinanzholding-Gesellschaft zum übergeordneten Unternehmen bestimmt worden und für die Einhaltung der Anforderungen nach diesem Gesetz und nach der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 auf zusammengefasster Basis verantwortlich ist sowie über alle erforderlichen Mittel und rechtlichen Befugnisse hierfür verfügt,
 
 4. der Antragsteller nicht an der Führung der Geschäfte auf Gruppenebene beteiligt ist sowie
 
 5. auch im Übrigen kein Hindernis für eine wirksame Aufsicht über die Gruppe auf zusammengefasster Basis besteht.
+
+Der Antragsteller hat seinem Antrag auf Befreiung von der Zulassungspflicht die Informationen beizufügen, die erforderlich sind, um das Vorliegen der Voraussetzungen des Satzes 1 zu beurteilen. Die Aufsichtsbehörde kann weitere Informationen anfordern, die für die Beurteilung des Antrags notwendig sind. Antragsteller, die nach diesem Absatz von der Zulassungspflicht nach Absatz 1 befreit werden, sind vorbehaltlich des § 10a Absatz 3 dennoch weiterhin in den Konsolidierungskreis nach diesem Gesetz und der Verordnung (EU) Nr. 575/2013 einzubeziehen.
 
 (5) Die Aufsichtsbehörde kontrolliert fortlaufend, ob der Antragsteller die Voraussetzungen von Absatz 3 oder 4 einhält. Der Antragsteller übermittelt der Aufsichtsbehörde unverzüglich alle Informationen, die für diese fortlaufende Kontrolle erforderlich sind. Hat der Antragsteller seinen Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, so übermittelt die Aufsichtsbehörde die Informationen auch an die zuständige Aufsichtsbehörde des Staates, in dem der Antragsteller seinen Sitz hat.
 
@@ -566,11 +1141,15 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 6. anordnen, unverzüglich einen Plan zur Wiederherstellung der Voraussetzungen vorzulegen, die zur Erteilung der Zulassung nach Absatz 3 geführt haben.
 
-(7) Liegen die Voraussetzungen nach Absatz 4 nicht mehr vor, ist unverzüglich ein Zulassungsantrag nach Absatz 2 zu stellen.
+Die Aufsichtsbehörde kann außerdem gegenüber den Inhabern und Geschäftsleitern des Antragstellers oder der nach Absatz 1 zugelassenen Gesellschaft einstweilige Maßnahmen treffen, um Gefahren für die Erfüllung der aufsichtsrechtlichen Anforderungen, denen die Gruppe auf zusammengefasster Basis unterliegt, abzuwehren. Im Fall einer gemischten Finanzholding-Gesellschaft sind insbesondere die Auswirkungen der Maßnahmen nach den Sätzen 1 und 2 auf das Finanzkonglomerat zu berücksichtigen.
 
-(8) In Fällen des Absatzes 2 Satz 3 und 4 arbeitet die Aufsichtsbehörde bei Entscheidungen nach den Absätzen 3 bis 7 in umfassender Abstimmung mit der zuständigen Behörde des Staates des Europäischen Wirtschaftsraums zusammen, in dem die Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft nach Absatz 1 ihren Sitz hat. Dazu übermittelt die Aufsichtsbehörde der zuständigen Behörde dieses Staates eine Bewertung der Angelegenheit sowie einen Entscheidungsvorschlag diesbezüglich. Beide Behörden treffen innerhalb einer Frist von zwei Monaten nach der Übermittlung eine gemeinsame Entscheidung, die die Aufsichtsbehörde der Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft nach Absatz 1 übermittelt. Ist es den beiden Behörden nicht möglich, innerhalb der Frist nach Satz 3 eine gemeinsame Entscheidung zu treffen, überweisen sie die Angelegenheit vor Ablauf der Frist gemäß Artikel 19 der Verordnung (EU) Nr. 1093/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 12; L 101 vom 18.4.2015, S. 62), die zuletzt durch die Verordnung (EU) 2019/2175 (ABl. L 334 vom 27.12.2019, S. 1) geändert worden ist, an die Europäische Bankenaufsichtsbehörde und treffen ihre gemeinsame Entscheidung im Einklang mit dem Beschluss der Europäischen Bankenaufsichtsbehörde. Ist die Gesellschaft nach Absatz 1 eine gemischte Finanzholding-Gesellschaft, so ist für eine Entscheidung nach den Absätzen 3 bis 7 die Zustimmung des gemäß Artikel 10 der Richtlinie 2002/87/EG zuständigen Koordinators des Finanzkonglomerats erforderlich. Erteilt dieser die Zustimmung nicht, überweist die Aufsichtsbehörde die Angelegenheit an die zuständige europäische Aufsichtsbehörde, also die Europäische Bankenaufsichtsbehörde oder die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung.
+(7) Liegen die Voraussetzungen nach Absatz 4 Satz 1 nicht mehr vor, ist eine erteilte Befreiung von der Zulassungspflicht von der Aufsichtsbehörde zu widerrufen. Es ist unverzüglich ein Zulassungsantrag nach Absatz 2 zu stellen.
 
-(9) Die Aufsichtsbehörde muss dem Antragsteller innerhalb von vier Monaten nach Eingang der vollständigen Unterlagen, spätestens aber innerhalb von sechs Monaten nach Eingang des Zulassungsantrags mitteilen, ob die Zulassung erteilt oder versagt wird.
+(8) In Fällen des Absatzes 2 Satz 3 und 4 arbeitet die Aufsichtsbehörde bei Entscheidungen nach den Absätzen 3 bis 7 sowie bei der Entscheidung nach § 10a Absatz 3 in umfassender Abstimmung mit der zuständigen Behörde des Staates des Europäischen Wirtschaftsraums zusammen, in dem die Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft nach Absatz 1 ihren Sitz hat. Dazu übermittelt die Aufsichtsbehörde der zuständigen Behörde dieses Staates eine Bewertung der Angelegenheit sowie einen Entscheidungsvorschlag diesbezüglich. Beide Behörden treffen innerhalb einer Frist von zwei Monaten nach der Übermittlung eine gemeinsame Entscheidung, die die Aufsichtsbehörde der Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft nach Absatz 1 übermittelt; die Entscheidung ist durch die Bundesanstalt auch dann umzusetzen, wenn die Finanzholding-Gesellschaft oder die gemischte Finanzholding-Gesellschaft im Inland niedergelassen ist, die Aufsicht auf zusammengefasster Basis aber durch die zuständige Stelle eines anderen Staates des Europäischen Wirtschaftsraums ausgeübt wird. Ist es den beiden Behörden nicht möglich, innerhalb der Frist nach Satz 3 eine gemeinsame Entscheidung zu treffen, überweisen sie die Angelegenheit vor Ablauf der Frist gemäß Artikel 19 der Verordnung (EU) Nr. 1093/2010 des Europäischen Parlaments und des Rates vom 24. November 2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission (ABl. L 331 vom 15.12.2010, S. 12; L 101 vom 18.4.2015, S. 62), die zuletzt durch die Verordnung (EU) 2019/2175 (ABl. L 334 vom 27.12.2019, S. 1) geändert worden ist, an die Europäische Bankenaufsichtsbehörde und treffen ihre gemeinsame Entscheidung im Einklang mit dem Beschluss der Europäischen Bankenaufsichtsbehörde. Ist die Gesellschaft nach Absatz 1 eine gemischte Finanzholding-Gesellschaft, so ist für eine Entscheidung nach den Absätzen 3 bis 7 die Zustimmung des gemäß Artikel 10 der Richtlinie 2002/87/EG zuständigen Koordinators des Finanzkonglomerats erforderlich. Erteilt dieser die Zustimmung nicht, überweist die Aufsichtsbehörde die Angelegenheit an die zuständige europäische Aufsichtsbehörde, also die Europäische Bankenaufsichtsbehörde oder die Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung.
+
+(9) Die Aufsichtsbehörde muss dem Antragsteller innerhalb von vier Monaten nach Eingang der vollständigen Unterlagen, spätestens aber innerhalb von sechs Monaten nach Eingang des Zulassungsantrags oder des Antrags auf Befreiung von der Zulassungspflicht mitteilen, ob die Zulassung oder die Befreiung von der Zulassungspflicht erteilt oder versagt wird.
+
+(10) Die Aufsichtsbehörde hat auf ihrer Internetseite ein Register zu führen, in das sie einmal jährlich alle im Inland zugelassenen oder nach Absatz 4 Satz 1 von der Zulassungspflicht befreiten Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften einzutragen hat. Bei einer nach Absatz 4 Satz 1 von der Zulassungspflicht befreiten Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft ist zusätzlich das im Sinne des Absatzes 4 Satz 1 Nummer 3 übergeordnete Unternehmen einzutragen. Das Bundesministerium der Finanzen kann durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen zum Inhalt des Registers und zu den Mitwirkungspflichten der Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften bei der Führung des Registers erlassen.
 
 ### § 2g — Einrichtung eines zwischengeschalteten EU-Mutterunternehmens bei Mutterunternehmen mit Sitz in einem Drittstaat; Verordnungsermächtigung
 
@@ -581,6 +1160,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 1. mit einer zwingenden Regelung des Drittstaates, in dem das oberste Mutterunternehmen der Unternehmensgruppe seinen Hauptsitz hat, oder einer zwingenden Anforderung der dort zuständigen Behörde zur Trennung der Geschäftsbereiche unvereinbar wäre, oder
 
 2. die Abwicklungsfähigkeit der Drittstaatengruppe innerhalb des Europäischen Wirtschaftsraums nach Einschätzung der zuständigen Abwicklungsbehörde im Vergleich zur Situation mit zwei zwischengeschalteten EU-Mutterunternehmen schwächen würde.
+
+Sind neben der Aufsichtsbehörde weitere Stellen in anderen Staaten des Europäischen Wirtschaftsraums für die Beaufsichtigung von CRR-Kreditinstituten oder Wertpapierinstituten mit dem gleichen Mutterunternehmen mit Sitz in einem Drittstaat zuständig, trifft die Aufsichtsbehörde die Entscheidung nach Satz 1 im Einvernehmen mit den weiteren zuständigen Stellen.
 
 (3) Ein zwischengeschaltetes EU-Mutterunternehmen nach Absatz 1 oder Absatz 2 muss ein CRR-Kreditinstitut oder eine nach Maßgabe des Artikels 21a der Richtlinie 2013/36/EU zugelassene Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft sein. Auch eine gemäß Artikel 5 Absatz 1 der Richtlinie 2014/65/EU zugelassene Wertpapierfirma, die der Richtlinie 2014/59/EU des Europäischen Parlaments und des Rates vom 15. Mai 2014 zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG des Rates, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates (ABl. L 173 vom 12.6.2014, S. 190), die zuletzt durch die Richtlinie (EU) 2019/2162 (ABl. L 328 vom 18.12.2019, S. 29) geändert worden ist, unterliegt, kann zwischengeschaltetes EU-Mutterunternehmen sein, wenn eine der beiden weiteren Voraussetzungen erfüllt ist:
 
@@ -630,6 +1211,8 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 8. die im Europäischen Wirtschaftsraum zugelassenen Zweigstellen.
 
+Vor Einrichtung eines zwischengeschalteten EU-Mutterunternehmens übermitteln die Zweigstellen nach Satz 1 Nummer 8 die Daten nach Satz 1 den Unternehmen nach Satz 1 Nummer 1 bis 6. Nach erfolgter Einrichtung des zwischengeschalteten EU-Mutterunternehmens nach Absatz 1 übermitteln die Zweigstellen die Daten an dieses. Im Falle der Einrichtung von zwei zwischengeschalteten EU-Mutterunternehmen nach Absatz 2 übermitteln die Zweigstellen die Daten an diese. Die Unternehmen nach Satz 1 Nummer 1 bis 7 haben sich über die Einberechnung des Gesamtwerts der Vermögenswerte der Zweigstellen in den Gesamtwert der Drittstaatengruppe innerhalb des Europäischen Wirtschaftsraums abzustimmen.
+
 (8) Vor Einrichtung eines zwischengeschalteten EU-Mutterunternehmens übermitteln die im Inland ansässigen Unternehmen nach Absatz 7 Satz 1 Nummer 1 bis 6 der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich nach Ablauf eines jeden Quartals eine Berechnung des Gesamtwerts der Vermögenswerte der Drittstaatengruppe innerhalb des Europäischen Wirtschaftsraums nach Absatz 1 sowie die der Berechnung zugrundeliegenden Daten. Nach erfolgter Einrichtung übermittelt ein im Inland ansässiges zwischengeschaltetes EU-Mutterunternehmen der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich nach Ablauf eines jeden Quartals die Berechnung und Daten nach Satz 1.
 
 (9) Vor Einrichtung eines zwischengeschalteten EU-Mutterunternehmens haben die Unternehmen nach Absatz 7 Satz 1 Nummer 1 bis 6 vorausschauend zu überwachen, ob der Gesamtbetrag der Vermögenswerte der Drittstaatengruppe innerhalb des Europäischen Wirtschaftsraums nach Absatz 1 den Schwellenwert nach Absatz 1 innerhalb der nächsten drei Jahre erreichen oder überschreiten wird. Wird der Schwellenwert nach Absatz 1 innerhalb der nächsten drei Jahre erreicht oder überschritten, so informieren sie eine der folgenden Stellen unverzüglich hierüber:
@@ -639,6 +1222,134 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 2. in dem Fall, dass keines der Institute der Drittstaatengruppe ein CRR-Kreditinstitut ist, die zuständige Stelle, die als für die Gruppenaufsicht zuständige Behörde gemäß Artikel 46 der Richtlinie (EU) 2019/2034 in der Fassung vom 27. November 2024 zu bestimmen ist.
 
 (10) Das Bundesministerium der Finanzen kann im Benehmen mit der Deutschen Bundesbank durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen treffen über Einreichungsweg, Art, Form und Umfang der nach Absatz 8 zu übermittelnden Daten. Das Bundesministerium der Finanzen kann die Ermächtigung zum Erlass einer Rechtsverordnung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
+
+> (+++ § 2g Abs. 5: Zur Anwendung vgl. § 53cq +++)
+
+### § 2h — Erwerb einer wesentlichen Beteiligung
+
+(1) CRR-Kreditinstitute haben die Absicht, direkt oder indirekt eine wesentliche Beteiligung zu erwerben, im Voraus anzuzeigen. In der Anzeige sind der Umfang des beabsichtigten Erwerbs und die zur Beurteilung erforderlichen Informationen anzugeben. Wird der Schwellenwert nach § 1 Absatz 9b ausschließlich auf Einzelbasis erreicht oder überschritten, so ist die Anzeige gegenüber der Aufsichtsbehörde und der Deutschen Bundesbank abzugeben. Wird der Schwellenwert nach § 1 Absatz 9b zugleich auf Basis der konsolidierten Lage des Mutterinstituts in der Europäischen Union erreicht oder überschritten, so ist die Anzeige auch gegenüber der konsolidierenden Aufsichtsbehörde abzugeben. Handelt es sich bei der konsolidierenden Aufsichtsbehörde um die Aufsichtsbehörde, ist die Anzeige auch gegenüber der Deutschen Bundesbank abzugeben. Die Aufsichtsbehörde veröffentlicht auf ihrer Internetseite eine Liste der nach Satz 2 erforderlichen Informationen und kann dort im Einvernehmen mit der Bundesbank Einreichungsweg, Art, Form und Umfang der Angaben und der Übermittlung näher festlegen.
+
+(2) Die Anzeigepflicht nach Absatz 1 gilt entsprechend für Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften, die nach § 10a Absatz 2 Satz 2 die Konsolidierung vorzunehmen haben, wenn der Schwellenwert auf Basis der konsolidierten Lage erreicht oder überschritten wird.
+
+(3) Die Aufsichtsbehörde bestätigt umgehend, in jedem Fall jedoch innerhalb von zehn Arbeitstagen nach Erhalt der in den Absätzen 1 und 2 genannten Anzeigen oder der nach Absatz 8 vorgelegten ergänzenden Informationen, schriftlich oder elektronisch deren Eingang.
+
+(4) Die Aufsichtsbehörde verfügt ab dem Tag der schriftlichen oder elektronischen Bestätigung des Eingangs der Anzeige und aller zur Beurteilung erforderlichen Informationen über 60 Arbeitstage (Beurteilungszeitraum), um eine Beurteilung vorzunehmen.
+
+(5) Die Regelungen des § 2c bleiben unberührt. § 2c Absatz 4 Satz 2 gilt entsprechend.
+
+(6) Erfolgt der beabsichtigte Erwerb einer wesentlichen Beteiligung zwischen Unternehmen derselben Gruppe, die unter Artikel 113 Absatz 6 der Verordnung (EU) Nr. 575/2013 fallen, oder zwischen demselben institutsbezogenen Sicherungssystem angehörenden Unternehmen, die unter Artikel 113 Absatz 7 der Verordnung (EU) Nr. 575/2013 fallen, ist die Aufsichtsbehörde nicht verpflichtet, eine Beurteilung nach Absatz 4 vorzunehmen. Sieht die Aufsichtsbehörde von einer Beurteilung ab, unterrichtet sie den Anzeigepflichtigen über diese Entscheidung.
+
+(7) Die Aufsichtsbehörde teilt dem interessierten Erwerber zum Zeitpunkt der Eingangsbestätigung nach Absatz 3 mit, an welchem Datum der Beurteilungszeitraum abläuft.
+
+(8) Bis spätestens zum 50. Arbeitstag innerhalb des Beurteilungszeitraums kann die Aufsichtsbehörde in Textform weitere Informationen anfordern, die für den Abschluss der Beurteilung nach Absatz 4 notwendig sind.
+
+(9) Der Beurteilungszeitraum ist vom Zeitpunkt der Anforderung der weiteren Informationen bis zu deren Eingang bei der Aufsichtsbehörde gehemmt. Die Hemmung nach Satz 1 beträgt höchstens 20 Arbeitstage. Die Aufsichtsbehörde kann weitere Ergänzungen oder Klarstellungen zu den vorgelegten Informationen anfordern, doch führt dies nicht zu einer weiteren Hemmung des Beurteilungszeitraums.
+
+(10) Abweichend von Absatz 9 Satz 2 beträgt die Hemmung maximal 30 Arbeitstage, wenn
+
+1. das zu erwerbende Unternehmen in einem Drittstaat ansässig ist oder in einem Drittstaat reguliert wird oder
+
+2. die Durchführung der Beurteilung einen Informationsaustausch mit den Behörden, die gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Beaufsichtigung des interessierten Erwerbers verantwortlich sind, erfordert.
+
+(11) Erfolgt die Prüfung eines Antrags einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft auf Zulassung nach Artikel 21a der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 zeitgleich mit der Beurteilung nach Absatz 4, so wird der Beurteilungszeitraum ausgesetzt, bis das andere Verfahren abgeschlossen ist.
+
+(12) Die Aufsichtsbehörde kann in den Fällen des Absatzes 1 Satz 1 und des Absatzes 1 Satz 5 in Verbindung mit Satz 4 und des Absatzes 2 Satz 2 den beabsichtigten Erwerb einer wesentlichen Beteiligung innerhalb des Beurteilungszeitraums untersagen, wenn
+
+1. Tatsachen die Annahme rechtfertigen, dass der interessierte Erwerber nicht in der Lage sein oder bleiben wird, den Aufsichtsanforderungen nach diesem Gesetz, der Verordnung (EU) Nr. 575/2013 oder gegebenenfalls anderer Rechtsakte der Europäischen Union zu genügen,
+
+2. ein begründeter Verdacht besteht, dass im Zusammenhang mit dem beabsichtigten Erwerb Geldwäsche oder Terrorismusfinanzierung im Sinne des Artikels 1 der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 stattfinden, stattgefunden haben, diese Straftaten versucht wurden oder der beabsichtigte Erwerb die Gefahr eines solchen Verhaltens erhöhen könnte, oder
+
+3. die vom interessierten Erwerber vorgelegten Informationen trotz einer Anforderung nach Absatz 8 unvollständig sind.
+
+Die Aufsichtsbehörde hat eine Bestätigung der für die Beaufsichtigung des interessierten Erwerbers gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 zuständigen Behörden anzufordern, dass keine Anhaltspunkte vorliegen, die einen hinreichenden Verdacht im Sinne des Satzes 1 Nummer 2 begründen können. Eine gegenteilige Stellungnahme, die innerhalb von 30 Arbeitstagen nach der Anforderung eingeht, hat die Aufsichtsbehörde gebührend zu berücksichtigen. Die Aufsichtsbehörde darf weder Vorbedingungen an die Höhe des beabsichtigten Erwerbs stellen noch darf sie bei ihrer Prüfung auf die wirtschaftlichen Bedürfnisse des Marktes abstellen.
+
+(13) Entscheidet die Aufsichtsbehörde, den beabsichtigten Erwerb zu untersagen, so setzt sie den interessierten Erwerber innerhalb von zwei Arbeitstagen nach Abschluss der Beurteilung nach Absatz 4 und vor dem Ende des Beurteilungszeitraums in Textform unter Angabe der Gründe davon in Kenntnis.
+
+(14) Untersagt die Aufsichtsbehörde innerhalb des Beurteilungszeitraums den beabsichtigten Erwerb nicht schriftlich oder elektronisch, so gilt dieser als genehmigt. Der Vollzug des Erwerbs der wesentlichen Beteiligung ist bis zum Ablauf des Beurteilungszeitraums oder einer vorherigen schriftlichen oder elektronischen Bestätigung der Aufsichtsbehörde untersagt; die Befugnisse der Aufsichtsbehörde nach Absatz 22 bleiben unberührt.
+
+(15) Die Aufsichtsbehörde kann eine Frist für den Vollzug des beabsichtigten Erwerbs festlegen und diese Frist verlängern.
+
+(16) Bei der Beurteilung nach Absatz 4 konsultiert die Aufsichtsbehörde die maßgeblichen mit der Beaufsichtigung anderer Unternehmen der Finanzbranche betrauten Behörden, falls sich der beabsichtigte Erwerb auf eines der folgenden Unternehmen bezieht:
+
+1. ein Kreditinstitut, ein Versicherungs- oder Rückversicherungsunternehmen, eine Wertpapierfirma oder eine Vermögensverwaltungsgesellschaft, das beziehungsweise die in einem anderen Mitgliedstaat oder anderen Wirtschaftszweig als dem des interessierten Erwerbers zugelassen ist,
+
+2. ein Mutterunternehmen eines Kreditinstituts, eines Versicherungs- oder Rückversicherungsunternehmens, einer Wertpapierfirma oder einer Vermögensverwaltungsgesellschaft, das beziehungsweise die in einem anderen Mitgliedstaat oder anderen Wirtschaftszweig als dem des interessierten Erwerbers zugelassen ist, oder
+
+3. eine juristische Person, die ein Kreditinstitut, ein Versicherungs- oder Rückversicherungsunternehmen, eine Wertpapierfirma oder eine Vermögensverwaltungsgesellschaft kontrolliert, das beziehungsweise die in einem anderen Mitgliedstaat oder anderen Wirtschaftszweig als dem, in dem der Erwerb beabsichtigt ist, zugelassen ist.
+
+(17) Im Fall eines beabsichtigen Erwerbs nach Absatz 1 Satz 3 zeigt die Aufsichtsbehörde der konsolidierenden Aufsichtsbehörde den beabsichtigten Erwerb innerhalb von zehn Arbeitstagen nach Erhalt der Anzeige des interessierten Erwerbers an, wenn der interessierte Erwerber Teil einer Gruppe ist und die Aufsichtsbehörde nicht die konsolidierende Aufsichtsbehörde ist. Sie leitet ihre Beurteilung der konsolidierenden Aufsichtsbehörde zu.
+
+(18) Handelt es sich bei dem interessierten Erwerber um eine Finanzholding-Gesellschaft oder eine gemischte Finanzholding-Gesellschaft nach Absatz 2, so zeigt die Aufsichtsbehörde als konsolidierende Aufsichtsbehörde der zuständigen Behörde des Mitgliedstaats, in dem der interessierte Erwerber niedergelassen ist, den beabsichtigten Erwerb innerhalb von zehn Arbeitstagen nach Erhalt der Anzeige des interessierten Erwerbers an, wenn es sich hierbei um eine andere Behörde handelt. Die Aufsichtsbehörde leitet dieser anderen Behörde ihre Beurteilung zu.
+
+(19) Wird der Schwellenwert nach § 1 Absatz 9b bei einem Erwerb nach Absatz 1 durch ein CRR-Kreditinstitut sowohl auf Einzelbasis als auch auf Basis der konsolidierten Lage der Gruppe überschritten und ist die Aufsichtsbehörde entweder nach Absatz 1 Satz 3 oder nach Absatz 1 Satz 4 Empfängerin der Anzeige, bemüht sie sich, ihre Beurteilung mit der anderen Behörde zu koordinieren, insbesondere im Hinblick auf die Konsultationen nach Absatz 16.
+
+(20) Muss die Beurteilung der wesentlichen Beteiligung eines CRR-Kreditinstituts nach Absatz 1 von der konsolidierenden Aufsichtsbehörde und von der zuständigen Behörde des Mitgliedstaats, in dem das CRR-Kreditinstitut zugelassen ist, vorgenommen werden und ist die Aufsichtsbehörde eine dieser Behörden, so arbeitet sie mit der anderen Behörde in umfassender Abstimmung zusammen. Die Aufsichtsbehörde stellt der anderen Behörde die Informationen, die für die Beurteilung erforderlich oder relevant sind, unverzüglich von sich aus oder auf Anfrage zur Verfügung. Wenn die Aufsichtsbehörde konsolidierende Aufsichtsbehörde ist, erstellt sie eine Beurteilung des beabsichtigten Erwerbs und leitet sie der zuständigen Behörde des Mitgliedstaats zu, in dem der interessierte Erwerber niedergelassen ist. Die Aufsichtsbehörde setzt alles daran, um innerhalb von zwei Monaten nach Eingang dieser Beurteilung zu einer gemeinsamen Entscheidung mit der anderen Behörde zu gelangen. Die gemeinsame Entscheidung ist ordnungsgemäß zu dokumentieren und zu begründen.
+
+(21) Im Fall des Absatzes 20 teilt die Aufsichtsbehörde, wenn sie konsolidierende Aufsichtsbehörde ist, dem interessierten Erwerber diese gemeinsame Entscheidung mit und nennt darin alle Standpunkte und Vorbehalte der anderen Behörde. Wird nicht innerhalb von zwei Monaten nach Eingang der Beurteilung bei der zuständigen Behörde des Mitgliedstaats, in dem der interessierte Erwerber niedergelassen ist, eine gemeinsame Entscheidung getroffen, so verzichtet die Aufsichtsbehörde auf eine Entscheidung und befasst nach Artikel 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde mit der Angelegenheit. Die Aufsichtsbehörde trifft daraufhin mit der anderen Behörde im Einklang mit dem Beschluss, den die Europäische Bankenaufsichtsbehörde nach Artikel 27c Absatz 3 Unterabsatz 2 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 gefasst hat, eine gemeinsame Entscheidung.
+
+(22) Die Aufsichtsbehörde kann Unternehmen, die einen nach Absatz 1 oder Absatz 2 geplanten Erwerb einer wesentlichen Beteiligung trotz Untersagung nach Absatz 12 vollzogen oder nicht vorab unverzüglich angezeigt und innerhalb der gesetzten Frist nachgeholt haben, die Ausübung der Stimmrechte untersagen und anordnen, dass über die Anteile nur mit ihrer Zustimmung verfügt werden darf. Im Fall einer Untersagung der Ausübung der Stimmrechte nach Satz 1 bestellt das Gericht am Sitz des Unternehmens auf Antrag der Aufsichtsbehörde, des Unternehmens oder eines an ihm Beteiligten einen Treuhänder, auf den es die Ausübung der Stimmrechte überträgt. Der Treuhänder hat bei der Ausübung der Stimmrechte den Interessen einer soliden und umsichtigen Führung des Unternehmens Rechnung zu tragen. Über die Maßnahmen nach Satz 1 hinaus kann die Aufsichtsbehörde den Treuhänder mit der Veräußerung der Anteile beauftragen, soweit sie eine wesentliche Beteiligung begründen, wenn das Unternehmen nach Satz 1 ihr nicht innerhalb einer von ihr bestimmten angemessenen Frist einen zuverlässigen Erwerber nachweist; das Unternehmen hat bei der Veräußerung in dem erforderlichen Umfang mitzuwirken.
+
+(23) Sind die Voraussetzungen des Absatzes 22 entfallen, hat die Aufsichtsbehörde den Widerruf der Bestellung des Treuhänders zu beantragen. Der Treuhänder hat Anspruch auf Ersatz angemessener Auslagen und auf Vergütung für seine Tätigkeit. Das Gericht setzt auf Antrag des Treuhänders die Auslagen und die Vergütung fest; die Rechtsbeschwerde gegen die Vergütungsfestsetzung ist ausgeschlossen. Für die Kosten, die durch die Bestellung des Treuhänders entstehen, die diesem zu gewährenden Auslagen sowie die Vergütung haftet das Unternehmen nach Satz 1. Die Aufsichtsbehörde schießt die Auslagen und die Vergütung vor. Bei fahrlässigem Handeln beschränkt sich die Ersatzpflicht des Treuhänders auf 1 Million Euro. Handelt es sich um eine Aktiengesellschaft, deren Aktien zum Handel im regulierten Markt zugelassen sind, beschränkt sich die Ersatzpflicht auf 50 Millionen Euro.
+
+### § 2i — Verschmelzungen und Spaltungen
+
+(1) CRR-Kreditinstitute, Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften müssen der Aufsichtsbehörde und der Deutschen Bundesbank eine geplante Verschmelzung oder Spaltung nach Annahme des Verschmelzungs- oder Spaltungsplans und vor Abschluss des geplanten Vorgangs mit allen erforderlichen Informationen anzeigen, wenn die Aufsichtsbehörde die Aufsichtsbehörde des aus der geplanten Verschmelzung oder Spaltung hervorgehenden Unternehmens ist. Im Fall einer geplanten Spaltung ist die Anzeige an die Behörde zu richten, die für die Beaufsichtigung des Unternehmens, das die Spaltung durchführt, zuständig ist. Die Behörden nach den Sätzen 1 und 2 sind für die Beurteilung nach Absatz 11 verantwortlich. Die Aufsichtsbehörde veröffentlicht auf ihrer Internetseite eine Liste der nach Satz 1 erforderlichen Informationen und kann dort im Einvernehmen mit der Bundesbank Einreichungsweg, Art, Form und Umfang der Angaben und der Übermittlung nach den Sätzen 1 und 2 näher festlegen. Die erforderlichen Informationen müssen angemessen im Verhältnis zur Art und Bedeutung der Verschmelzung oder Spaltung sein. Auf die Besonderheiten von Verschmelzungen oder Spaltungen, bei denen alle beteiligten Unternehmen demselben institutsbezogenen Sicherungssystem angehören, ist Rücksicht zu nehmen.
+
+(2) Abweichend von Absatz 1 ist die Aufsichtsbehörde nicht verpflichtet, eine Beurteilung nach Absatz 11 durchzuführen, wenn es sich bei dem geplanten Vorgang um eine Verschmelzung handelt, an der nur CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften derselben Gruppe beteiligt sind.
+
+(3) Die Beurteilung nach Absatz 11 wird nicht durchgeführt, wenn für die geplante Verschmelzung oder Spaltung eine Zulassung nach § 32 oder § 2f erforderlich ist.
+
+(4) Die Aufsichtsbehörde bestätigt umgehend, in jedem Fall jedoch innerhalb von zehn Arbeitstagen nach Erhalt der in Absatz 1 genannten Anzeige oder der nach Absatz 5 vorgelegten zusätzlichen Informationen, in Textform deren Eingang. Sind an der geplanten Spaltung oder Verschmelzung nur CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften derselben Gruppe beteiligt, so verfügt die zuständige Behörde über 60 Arbeitstage ab dem Datum der in Textform erfolgten Bestätigung des Eingangs der Anzeige und des Eingangs aller erforderlichen Informationen, um die Beurteilung nach Absatz 11 vorzunehmen (Beurteilungszeitraum). Aus der Eingangsbestätigung der Aufsichtsbehörde geht hervor, an welchem Datum der Beurteilungszeitraum abläuft.
+
+(5) Die Aufsichtsbehörde kann zusätzliche Informationen anfordern, die für den Abschluss der Beurteilung nach Absatz 11 erforderlich sind. Eine solche Anforderung ergeht in Textform und führt die benötigten Informationen im Einzelnen auf. Sind an der geplanten Spaltung oder Verschmelzung nur CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften derselben Gruppe beteiligt, kann die Aufsichtsbehörde bis spätestens zum 50. Arbeitstag des Beurteilungszeitraums zusätzliche Informationen anfordern. In diesem Fall wird der Beurteilungszeitraum für die Dauer ab dem Zeitpunkt der Anforderung zusätzlicher Informationen durch die Aufsichtsbehörde bis zum Zeitpunkt des Eingangs der Antwort mit allen erbetenen Informationen gehemmt. Diese Hemmung darf 20 Arbeitstage nicht überschreiten. Es liegt im Ermessen der Aufsichtsbehörde, weitere Ergänzungen oder Klarstellungen zu den vorgelegten Informationen anzufordern, doch führt dies nicht zu einer Hemmung des Beurteilungszeitraums.
+
+(6) Die Aufsichtsbehörde kann die in Absatz 5 Satz 5 genannte Hemmung auf maximal 30 Arbeitstage ausdehnen, wenn
+
+1. mindestens eines der an einer Spaltung oder einer Verschmelzung nach Absatz 5 Satz 3 beteiligten Unternehmen in einem Drittstaat ansässig ist oder in einem Drittstaat reguliert wird oder
+
+2. die Durchführung der Beurteilung nach Absatz 11 einen Informationsaustausch mit den Behörden erfordert, die gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Beaufsichtigung des an der Spaltung oder der Verschmelzung nach Absatz 5 Satz 3 beteiligten Unternehmens verantwortlich sind.
+
+(7) Eine geplante Verschmelzung oder Spaltung nach Absatz 1 darf nicht abgeschlossen werden, bevor die Aufsichtsbehörde eine befürwortende Stellungnahme abgegeben hat.
+
+(8) Die Aufsichtsbehörde gibt innerhalb von zwei Arbeitstagen nach Abschluss ihrer Beurteilung in Textform eine befürwortende oder ablehnende Stellungnahme an die CRR-Kreditinstitute, Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften ab, die eine Anzeige nach Absatz 1 Satz 1 abgegeben haben. Das Votum ist zu begründen. Die in Satz 1 genannten Unternehmen übermitteln die Stellungnahme den für die Prüfung des geplanten Vorgangs zuständigen Behörden.
+
+(9) Erhebt die Aufsichtsbehörde gegen geplante Spaltungen oder Verschmelzungen nach Absatz 4 Satz 2 innerhalb des Beurteilungszeitraums keinen Einspruch in Textform, so gilt der Vorgang als von ihr befürwortet.
+
+(10) In einer befürwortenden Stellungnahme nach Absatz 8 kann die Aufsichtsbehörde eine begrenzte Frist für die Durchführung der geplanten Verschmelzung oder Spaltung vorsehen.
+
+(11) Die Aufsichtsbehörde beurteilt eine Anzeige nach Absatz 1 mit allen nach Absatz 1 erforderlichen Informationen sowie nach Absatz 5 zusätzlich angeforderten Informationen anhand folgender Kriterien:
+
+1. der Zuverlässigkeit der an der geplanten Verschmelzung oder Spaltung beteiligten CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften,
+
+2. der finanziellen Solidität der an der geplanten Verschmelzung oder Spaltung beteiligten CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften, insbesondere in Bezug auf die Art der tatsächlichen und geplanten Geschäfte der aus dem geplanten Vorgang hervorgehenden Unternehmen,
+
+3. der Fähigkeit der aus der geplanten Verschmelzung oder Spaltung hervorgehenden Unternehmen, den Aufsichtsanforderungen der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, der Verordnung (EU) Nr. 575/2013 und gegebenenfalls anderer Rechtsakte der Union, insbesondere der Richtlinie 2002/87/EG in der Fassung vom 13. Dezember 2023 und der Richtlinie 2009/110/EG in der Fassung vom 25. November 2015, zu genügen,
+
+4. der Einschätzung, ob der Plan zur Umsetzung der geplanten Verschmelzung oder Spaltung aus aufsichtlicher Sicht realistisch und solide ist, sowie
+
+5. des Fehlens eines begründeten Verdachts, dass im Zusammenhang mit der geplanten Verschmelzung oder Spaltung Geldwäsche oder Terrorismusfinanzierung im Sinne des Artikels 1 der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 stattfindet oder stattgefunden haben könnte, diese Straftaten versucht wurden oder der geplante Vorgang die Gefahr eines solchen Verhaltens erhöhen könnte.
+
+Der Plan zur Umsetzung der geplanten Spaltung oder Verschmelzung nach Satz 1 Nummer 4 wird bis zum Abschluss des geplanten Vorgangs von der zuständigen Behörde angemessen überwacht.
+
+(12) Für den Zweck der Beurteilung des in Absatz 11 Satz 1 Nummer 5 festgelegten Kriteriums konsultiert die Aufsichtsbehörde im Rahmen ihrer Überprüfungen die Behörden, die gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Beaufsichtigung der beteiligten CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften verantwortlich sind.
+
+(13) Die Aufsichtsbehörde kann in Bezug auf die geplante Verschmelzung oder Spaltung nur dann eine ablehnende Stellungnahme abgeben, wenn die in Absatz 11 Satz 1 festgelegten Kriterien nicht erfüllt sind oder die von den beteiligten CRR-Kreditinstituten, Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften vorgelegten Informationen trotz Anforderung unvollständig sind. Bezüglich des in Absatz 11 Satz 1 Nummer 5 festgelegten Kriteriums wird eine ablehnende Stellungnahme der gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Beaufsichtigung der beteiligten CRR-Kreditinstitute, Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften verantwortlichen Behörden, die innerhalb von 30 Arbeitstagen nach dem ursprünglichen Antrag bei der Aufsichtsbehörde eingeht, von dieser bei der Beurteilung der geplanten Spaltung oder Verschmelzung gebührend berücksichtigt und kann einen berechtigten Untersagungsgrund darstellen.
+
+(14) Die Aufsichtsbehörde stellt bei ihrer Prüfung nach Absatz 11 nicht auf die wirtschaftlichen Bedürfnisse des Marktes ab.
+
+(15) Bei der Durchführung der Beurteilung nach Absatz 11 konsultiert die Aufsichtsbehörde die im öffentlichen Auftrag mit der Beaufsichtigung anderer betroffener Unternehmen der Finanzbranche betrauten Behörden, wenn an der geplanten Verschmelzung oder Spaltung neben den beteiligten CRR-Kreditinstituten, Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften eines der folgenden Unternehmen beteiligt ist:
+
+1. ein Kreditinstitut, ein Versicherungs- oder Rückversicherungsunternehmen, eine Wertpapierfirma oder eine Vermögensverwaltungsgesellschaft, das beziehungsweise die in einem anderen Mitgliedstaat oder anderen Wirtschaftszweig als dem der Durchführung der geplanten Spaltung oder Verschmelzung zugelassen ist,
+
+2. ein Mutterunternehmen eines Kreditinstituts, eines Versicherungs- oder Rückversicherungsunternehmens, einer Wertpapierfirma oder einer Vermögensverwaltungsgesellschaft, das in einem anderen Mitgliedstaat oder anderen Wirtschaftszweig als dem der Durchführung der geplanten Verschmelzung oder Spaltung zugelassen ist, oder
+
+3. eine juristische Person, die ein Kreditinstitut, ein Versicherungs- oder Rückversicherungsunternehmen, eine Wertpapierfirma oder eine Vermögensverwaltungsgesellschaft kontrolliert, das beziehungsweise die in einem anderen Mitgliedstaat oder anderen Wirtschaftszweig als dem der Durchführung der geplanten Spaltung oder Verschmelzung zugelassen ist.
+
+(16) Die Aufsichtsbehörde tauscht die Informationen, die für die Beurteilung relevant sind, unverzüglich mit den nach Absatz 15 konsultierten Behörden aus. Sie teilt alle relevanten Informationen auf Anfrage mit und übermittelt alle erforderlichen Informationen von sich aus. Die Aufsichtsbehörde vermerkt in ihrer Stellungnahme nach Absatz 8 alle Standpunkte oder Vorbehalte der nach Absatz 15 konsultierten Behörden. Soweit möglich koordiniert die Aufsichtsbehörde ihre Beurteilung nach Absatz 11 Satz 1 mit den Beurteilungen der nach Absatz 15 konsultierten Behörden und verfasst ihre Stellungnahme nach Absatz 8 in Kohärenz zu den Beteiligungen der nach Absatz 15 konsultierten Behörden.
+
+(17) Die Regelungen der Verordnung (EG) Nr. 139/2004 in der Fassung vom 20. Januar 2004 und die Regelungen des Umwandlungsgesetzes bleiben unberührt.
+
+(18) Die Absätze 1 bis 17 gelten nicht für Verschmelzungen und Spaltungen, die sich aus der Anwendung des Sanierungs- und Abwicklungsgesetzes ergeben.
 
 ### § 3 — Verbotene Geschäfte
 
@@ -656,17 +1367,47 @@ Eine natürliche oder juristische Person oder eine Personengesellschaft gilt als
 
 2. bei den sonstigen der Rechnungslegung des Handelsgesetzbuchs unterliegenden CRR-Kreditinstituten und Institutsgruppen, Finanzholding-Gruppen oder gemischten Finanzholding-Gruppen, denen ein CRR-Kreditinstitut angehört, die dem Handelsbestand nach § 340e Absatz 3 des Handelsgesetzbuchs und der Liquiditätsreserve nach § 340e Absatz 1 Satz 2 des Handelsgesetzbuchs zuzuordnenden Positionen zum Abschlussstichtag des vorangegangenen Geschäftsjahrs den Wert von 100 Milliarden Euro übersteigen oder, wenn die Bilanzsumme des CRR-Kreditinstituts oder der Institutsgruppe, Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut angehört, zum Abschlussstichtag der letzten drei Geschäftsjahre jeweils mindestens 90 Milliarden Euro erreicht, 20 Prozent der Bilanzsumme des CRR-Kreditinstituts, der Institutsgruppe, Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut angehört, des vorausgegangenen Geschäftsjahrs übersteigen, es sei denn, die Geschäfte werden in einem Finanzhandelsinstitut im Sinne des § 25f Absatz 1 betrieben.
 
+Nach Maßgabe von Satz 1 verbotene Geschäfte sind
+
+1. Eigengeschäfte;
+
+2. Kredit- und Garantiegeschäfte mit
+
+a) Hedgefonds im Sinne des § 283 Absatz 1 des Kapitalanlagegesetzbuches oder Dach-Hedgefonds im Sinne des § 225 Absatz 1 des Kapitalanlagegesetzbuches oder, sofern die Geschäfte im Rahmen der Verwaltung eines Hedgefonds oder Dach-Hedgefonds getätigt werden, mit deren Verwaltungsgesellschaften;
+
+b) EU-AIF oder ausländischen AIF im Sinne des Kapitalanlagegesetzbuches, die im beträchtlichem Umfang Leverage im Sinne des Artikels 111 der Delegierten Verordnung (EU) Nr. 231/2013 der Kommission vom 19. Dezember 2012 zur Ergänzung der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates im Hinblick auf Ausnahmen, die Bedingungen für die Ausübung der Tätigkeit, Verwahrstellen, Hebelfinanzierung, Transparenz und Beaufsichtigung (ABl. L 83 vom 22.3.2013, S. 1) einsetzen, oder, sofern die Geschäfte im Rahmen der Verwaltung des EU-AIF oder ausländischen AIF getätigt werden, mit deren EU-AIF-Verwaltungsgesellschaften oder ausländischen AIF-Verwaltungsgesellschaften;
+
+3. der Eigenhandel im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe d mit Ausnahme der Market-Making-Tätigkeiten im Sinne des Artikels 2 Absatz 1 Buchstabe k der Verordnung (EU) Nr. 236/2012 vom 14. März 2012 über Leerverkäufe und bestimmte Aspekte von Credit Default Swaps (ABl. L 86 vom 24.3.2012, S. 1) (Market-Making-Tätigkeiten); die Ermächtigung der Bundesanstalt zu Einzelfallregelungen nach Absatz 4 Satz 1 bleibt unberührt.
+
+Nicht unter die Geschäfte im Sinne des Satzes 2 fallen:
+
+1. Geschäfte zur Absicherung von Geschäften mit Kunden außer AIF oder Verwaltungsgesellschaften im Sinne von Satz 2 Nummer 2;
+
+2. Geschäfte, die der Zins-, Währungs-, Liquiditäts-, und Kreditrisikosteuerung des CRR-Kreditinstituts, der Institutsgruppe, der Finanzholding-Gruppe, der gemischten Finanzholding-Gruppe oder des Verbundes dienen; einen Verbund in diesem Sinne bilden Institute, die demselben institutsbezogenen Sicherungssystem im Sinne des Artikels 113 Nummer 7 Buchstabe c der Verordnung des Europäischen Parlaments und des Rates über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen angehören;
+
+3. Geschäfte im Dienste des Erwerbs und der Veräußerung langfristig angelegter Beteiligungen sowie Geschäfte, die nicht zu dem Zweck geschlossen werden, bestehende oder erwartete Unterschiede zwischen den Kauf- und Verkaufspreisen oder Schwankungen von Marktkursen, -preisen, -werten oder Zinssätzen kurzfristig zu nutzen, um so Gewinne zu erzielen.
+
 (3) CRR-Kreditinstitute und Unternehmen, die einer Institutsgruppe, einer Finanzholdinggruppe oder einer gemischten Finanzholdinggruppe angehören, der ein CRR-Kreditinstitut angehört, und die einen der Schwellenwerte des § 3 Absatz 2 Satz 1 Nummer 1 oder Nummer 2 überschreiten, haben
 
 1. binnen sechs Monaten nach dem Überschreiten eines der Schwellenwerte anhand einer Risikoanalyse zu ermitteln, welche ihrer Geschäfte im Sinne des Absatzes 2 Satz 1 verboten sind, und
 
 2. binnen 12 Monaten nach dem Überschreiten eines der Schwellenwerte die nach Satz 1 Nummer 1 ermittelten bereits betriebenen verbotenen Geschäfte zu beenden oder auf ein Finanzhandelsinstitut zu übertragen.
 
+Die Risikoanalyse nach Satz 1 Nummer 1 hat plausibel, umfassend und nachvollziehbar zu sein und ist schriftlich oder elektronisch zu dokumentieren. Die Bundesanstalt kann die Frist nach Satz 1 Nummer 2 im Einzelfall um bis zu 12 Monate verlängern; der Antrag ist zu begründen. Verboten ist das Betreiben von
+
+1. nach Satz 1 Nummer 1 ermittelten Geschäften nach Ablauf von zwölf Monaten nach dem Überschreiten eines der in Absatz 2 Satz 1 genannten Schwellenwerte, im Falle des Satzes 3 nach Ablauf der gewährten Fristverlängerung, und
+
+2. Geschäften, die nach Satz 1 Nummer 1 unter Beachtung der im Verkehr erforderlichen Sorgfalt hätten ermittelt werden müssen, nach Ablauf von zwölf Monaten nach dem Überschreiten eines der in Absatz 2 Satz 1 genannten Schwellenwerte.
+
 (4) Die Bundesanstalt kann einem CRR-Kreditinstitut oder einem Unternehmen, das einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe angehört, der auch ein CRR-Kreditinstitut angehört, unabhängig davon, ob die Geschäfte nach Absatz 2 den Wert nach Absatz 2 Satz 1 überschreiten, die nachfolgenden Geschäfte verbieten und anordnen, dass die Geschäfte einzustellen oder auf ein Finanzhandelsinstitut im Sinne des § 25f Absatz 1 zu übertragen sind, wenn zu besorgen ist, dass diese Geschäfte, insbesondere gemessen am sonstigen Geschäftsvolumen, am Ertrag oder an der Risikostruktur des CRR-Kreditinstituts oder des Unternehmens, das einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe angehört, der auch ein CRR-Kreditinstitut angehört, die Solvenz des CRR-Kreditinstituts oder des Unternehmens, das einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe angehört, der auch ein CRR-Kreditinstitut angehört, zu gefährden drohen:
 
 1. Market-Making-Tätigkeiten;
 
 2. sonstige Geschäfte im Sinne von Absatz 2 Satz 2 oder Geschäfte mit Finanzinstrumenten, die ihrer Art nach in der Risikointensität mit den Geschäften des Absatzes 2 Satz 2 oder des Satzes 1 Nummer 1 vergleichbar sind.
+
+Die Bundesanstalt hat bei Anordnung im Sinne des Satzes 1 dem Institut eine angemessene Frist einzuräumen.
+
+> (+++ § 3 Abs. 1: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1 +++) (+++ § 3 Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
 
 ### § 4 — Entscheidung der Bundesanstalt für Finanzdienstleistungsaufsicht
 
@@ -680,9 +1421,19 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 (2) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Benehmen mit der Deutschen Bundesbank,
 
-1. Regelungen vorzusehen, mit denen die in diesem Gesetz genannten Adressaten verpflichtet werden können, a)einen elektronischen Zugang zu den in Absatz 1 genannten Verfahren zu eröffnen undb)die in Absatz 1 genannten Verfahren zu nutzen sowie einen elektronischen Zugang zu den in Absatz 1 genannten Verfahren zu eröffnen und die in Absatz 1 genannten Verfahren zu nutzen sowie
+1. Regelungen vorzusehen, mit denen die in diesem Gesetz genannten Adressaten verpflichtet werden können,
 
-2. nähere Bestimmungen zu treffen a)zum Zugang zu den in Absatz 1 genannten Verfahren der elektronischen Kommunikation undb)zur Durchführung und Nutzung der in Absatz 1 genannten elektronischen Kommunikation. zum Zugang zu den in Absatz 1 genannten Verfahren der elektronischen Kommunikation und zur Durchführung und Nutzung der in Absatz 1 genannten elektronischen Kommunikation.
+a) einen elektronischen Zugang zu den in Absatz 1 genannten Verfahren zu eröffnen und
+
+b) die in Absatz 1 genannten Verfahren zu nutzen sowie
+
+2. nähere Bestimmungen zu treffen
+
+a) zum Zugang zu den in Absatz 1 genannten Verfahren der elektronischen Kommunikation und
+
+b) zur Durchführung und Nutzung der in Absatz 1 genannten elektronischen Kommunikation.
+
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
 
 ### § 6 — Aufgaben
 
@@ -704,17 +1455,21 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 3. Dritte im Sinne des Artikels 28 der Verordnung (EU) 2017/2402
 
+und setzt ihnen gegenüber in Fällen der Nummer 1 die Einhaltung der Anforderungen nach den Artikeln 6 bis 9, in Fällen der Nummer 2 die Einhaltung der Anforderungen nach den Artikeln 18 bis 27 und in Fällen der Nummer 3 die Einhaltung der Anforderungen nach Artikel 28 der Verordnung (EU) 2017/2402 und der auf Grundlage der Verordnung (EU) 2017/2402 erlassenen Rechtsakte nach den Vorschriften dieses Gesetzes durch, soweit nicht § 295 Absatz 1 Nummer 4 des Versicherungsaufsichtsgesetzes oder § 5 Absatz 12 des Kapitalanlagegesetzbuchs anzuwenden sind. Im Fall einer als „europäische grüne Anleihe“ bezeichneten Verbriefungsanleihe im Sinne des Artikels 16 der Verordnung (EU) 2023/2631 des Europäischen Parlaments und des Rates vom 22. November 2023 über europäische grüne Anleihen sowie fakultative Offenlegungen zu als ökologisch nachhaltig vermarkteten Anleihen und zu an Nachhaltigkeitsziele geknüpften Anleihen (ABl. L, 2023/2631, 30.11.2023), die durch die Verordnung (EU) 2023/2869 (ABl. L, 2023/2869, 20.12.2023) geändert worden ist, setzt die Bundesanstalt gemäß Artikel 44 Absatz 2 der Verordnung (EU) 2023/2631 als zuständige Behörde die an einen Originator gestellten Anforderungen nach der Verordnung (EU) 2023/2631 und nach der auf ihrer Grundlage erlassenen delegierten Rechtsakte und technischen Durchführungs- und Regulierungsstandards der Europäischen Kommission sowie die dazu erlassenen gesetzlichen Regelungen im Wertpapierprospektgesetz und Wertpapierhandelsgesetz durch, soweit nicht § 295 Absatz 1 Nummer 4a des Versicherungsaufsichtsgesetzes oder § 5 Absatz 12 des Kapitalanlagegesetzbuchs anzuwenden sind.
+
 (1f) Die Bundesanstalt ist zuständige Behörde im Sinne des Artikels 2 Nummer 18 der Verordnung (EU) 2019/1238 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über ein Paneuropäisches Privates Pensionsprodukt (PEPP) (ABl. L 198 vom 25.7.2019, S. 1) nach den Vorschriften dieses Gesetzes, soweit nicht § 295 Absatz 1 Nummer 7 des Versicherungsaufsichtsgesetzes, § 32a Absatz 1 des Wertpapierhandelsgesetzes oder § 5 Absatz 13 des Kapitalanlagegesetzbuchs anzuwenden sind.
 
 (1g) Die Aufsichtsbehörden nach § 1 Absatz 5 sind zuständige Behörden nach Artikel 46 der Verordnung (EU) 2022/2554. Bei der Durchführung der Aufgaben nach den Artikeln 26 und 27 der Verordnung (EU) 2022/2554 wirkt die Bundesanstalt mit der Deutschen Bundesbank zusammen. Die Deutsche Bundesbank nimmt die operativen Aufgaben nach den Artikeln 26 und 27 der Verordnung (EU) 2022/2554 wahr. § 7 Absatz 3 und 4 gilt entsprechend.
 
 (2) Die Bundesanstalt hat Mißständen im Kredit- und Finanzdienstleistungswesen entgegenzuwirken, welche die Sicherheit der den Instituten anvertrauten Vermögenswerte gefährden, die ordnungsmäßige Durchführung der Bankgeschäfte oder Finanzdienstleistungen beeinträchtigen oder erhebliche Nachteile für die Gesamtwirtschaft herbeiführen können.
 
-(3) Die Bundesanstalt kann im Rahmen der ihr gesetzlich zugewiesenen Aufgaben gegenüber den Instituten und ihren Geschäftsleitern Anordnungen treffen, die geeignet und erforderlich sind, um Verstöße gegen aufsichtsrechtliche Bestimmungen zu verhindern oder zu unterbinden oder um Missstände in einem Institut zu verhindern oder zu beseitigen, welche die Sicherheit der dem Institut anvertrauten Vermögenswerte gefährden können oder die ordnungsgemäße Durchführung der Bankgeschäfte oder Finanzdienstleistungen beeinträchtigen. Die Anordnungsbefugnis nach Satz 1 besteht auch gegenüber Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften sowie gegenüber den Personen, die die Geschäfte dieser Gesellschaften tatsächlich führen.
+(3) Die Bundesanstalt kann im Rahmen der ihr gesetzlich zugewiesenen Aufgaben gegenüber den Instituten und ihren Geschäftsleitern, den Mitgliedern des Verwaltungs- oder Aufsichtsorgans, den Inhabern von Schlüsselfunktionen und den Risikoträgern sowie gegenüber anderen natürlichen Personen, die für einen Verstoß verantwortlich sind, Anordnungen treffen, die geeignet und erforderlich sind, um Verstöße gegen aufsichtsrechtliche Bestimmungen oder vollziehbare Anordnungen der Aufsichtsbehörde zu verhindern oder zu unterbinden oder um Missstände in einem Institut zu verhindern oder zu beseitigen, welche die Sicherheit der dem Institut anvertrauten Vermögenswerte gefährden können oder die ordnungsgemäße Durchführung der Bankgeschäfte oder Finanzdienstleistungen beeinträchtigen. Die Anordnungsbefugnis nach Satz 1 besteht auch gegenüber Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften sowie gegenüber deren Geschäftsleitern, Mitgliedern des Verwaltungs- oder Aufsichtsorgans, Inhabern von Schlüsselfunktionen und Risikoträgern.
 
 (4) Die Bundesanstalt hat bei der Ausübung ihrer Aufgaben in angemessener Weise die möglichen Auswirkungen ihrer Entscheidungen auf die Stabilität des Finanzsystems in den jeweils betroffenen Staaten des Europäischen Wirtschaftsraums zu berücksichtigen.
 
 (5) (weggefallen)
+
+> (+++ § 6 Abs. 1c: Zur Geltung vgl. § 53o Abs. 3 +++) (+++ § 6 Abs. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1 +++) (+++ §§ 6, 6a u. 7: Zur Anwendung vgl. § 2 Nr. 5 KfWV +++)
 
 ### § 6a — Besondere Aufgaben
 
@@ -736,6 +1491,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 (6) Die Möglichkeit zur Anordnung von Beschränkungen des Kapital- und Zahlungsverkehrs nach § 4 Absatz 1 des Außenwirtschaftsgesetzes bleibt unberührt.
 
+> (+++ § 6a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 +++) (+++ §§ 6, 6a u. 7: Zur Anwendung vgl. § 2 Nr. 5 KfWV +++)
+
 ### § 6b — Aufsichtliche Überprüfung und Beurteilung
 
 (1) Im Rahmen der Beaufsichtigung beurteilt die Aufsichtsbehörde
@@ -744,13 +1501,15 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 2. die Risiken, denen ein Institut ausgesetzt ist oder sein könnte, insbesondere auch die Risiken, die unter Berücksichtigung der Art, des Umfangs und der Komplexität der Geschäftstätigkeit eines Instituts bei Stresstests festgestellt wurden.
 
-(2) Die Aufsichtsbehörde bewertet anhand der Überprüfung und Beurteilung zusammenfassend und zukunftsgerichtet, ob die von einem Institut geschaffenen Regelungen, Strategien, Verfahren und Prozesse sowie seine Liquiditäts- und Eigenmittelausstattung ein angemessenes und wirksames Risikomanagement und eine solide Risikoabdeckung gewährleisten. Neben Kreditrisiken, Marktrisiken und operationellen Risiken berücksichtigt sie dabei insbesondere
+Die Bundesanstalt arbeitet hierbei mit der Deutschen Bundesbank nach Maßgabe des § 7 zusammen.
+
+(2) Die Aufsichtsbehörde bewertet anhand der Überprüfung und Beurteilung zusammenfassend und zukunftsgerichtet, ob die von einem Institut geschaffenen Regelungen, Strategien, Verfahren und Prozesse sowie seine Liquiditäts- und Eigenmittelausstattung ein angemessenes und wirksames Risikomanagement und eine solide Risikoabdeckung gewährleisten. Neben Kreditrisiken, Marktrisiken und operationellen Risiken sowie jeweils auf diese und weitere Risikoarten einwirkenden ESG-Risiken berücksichtigt sie dabei insbesondere
 
 1. die Ergebnisse der internen Stresstests eines Instituts, das einen IRB-Ansatz verwendet oder das zur Berechnung der in den Artikeln 362 bis 377 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung festgelegten Eigenmittelanforderungen für das Marktrisiko ein internes Modell verwendet;
 
 2. die Fähigkeit eines Instituts, auf Grund von gemäß Artikel 105 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung vorgenommenen Bewertungskorrekturen seine Positionen des Handelsbuchs unter normalen Marktbedingungen kurzfristig ohne wesentliche Verluste zu veräußern oder abzusichern;
 
-3. das Ausmaß, in dem ein Institut Risikokonzentrationen ausgesetzt ist, und deren Steuerung durch das Institut, einschließlich der Erfüllung der aufsichtlichen Anforderungen;
+3. das Ausmaß, in dem ein Institut Risikokonzentrationen ausgesetzt ist, und deren Steuerung durch das Institut, einschließlich der Erfüllung der aufsichtlichen Anforderungen, insbesondere hinsichtlich des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, einschließlich der gemäß § 25c Absatz 4a Nummer 7 ausgearbeiteten Pläne, sowie der Fortschritte bei der Anpassung der Geschäftsmodelle der Institute an die in Artikel 7a der Verordnung (EU) Nr. 648/2012 festgelegten Anforderungen;
 
 4. die Auswirkung von Diversifikationseffekten und auf welche Art und Weise sie in das Risikomesssystem eines Instituts einbezogen werden;
 
@@ -772,13 +1531,19 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 13. das Risiko einer übermäßigen Verschuldung eines Instituts, wie es aus den Indikatoren für eine übermäßige Verschuldung hervorgeht, wozu auch die gemäß Artikel 429 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung bestimmte Verschuldungsquote zählt; bei der Beurteilung der Angemessenheit der Verschuldungsquote eines Instituts und der vom Institut zur Steuerung des Risikos einer übermäßigen Verschuldung eingeführten Regelungen, Strategien, Verfahren und Mechanismen berücksichtigt die Aufsichtsbehörde das Geschäftsmodell des Instituts;
 
-14. die Regelungen zur Sicherstellung einer ordnungsgemäßen Geschäftsführung eines Instituts, die Art und Weise ihrer Implementierung und praktischen Durchführung sowie die Fähigkeit der Mitglieder des Leitungsorgans zur Erfüllung ihrer Pflichten.
+14. die Regelungen zur Sicherstellung einer ordnungsgemäßen Geschäftsführung eines Instituts, die Art und Weise ihrer Implementierung und praktischen Durchführung sowie die Fähigkeit der Mitglieder des Leitungsorgans zur Erfüllung ihrer Pflichten;
+
+15. den nach § 26c Absatz 1 Nummer 1 in Verbindung mit § 26d zu erstellenden ESG-Risikoplan sowie die Fortschritte des Instituts in Bezug auf die Handhabung von ESG-Risiken in der Geschäftsorganisation, insbesondere in der Geschäfts- und Risikostrategie und im Risikomanagement, unter Berücksichtigung des Geschäftsmodells, eines etwaigen nachhaltigkeitsbezogenen Produktangebots, der Strategie des Instituts zur Finanzierung der Transformation der Wirtschaft, damit zusammenhängenden Richtlinien zur Kreditbearbeitung sowie Zielen, Kennzahlen und Obergrenzen im Zusammenhang mit ESG-Risiken im Sinne von § 26c Absatz 4 Nummer 2 und § 26d Absatz 1 Nummer 3; für Fragen des Klimaschutzes, der Transformation und Umwelt-, Sozial- und Unternehmensführungsfaktoren zuständige Behörden und Einrichtungen des Bundes unterstützen die Bundesanstalt auf Anfrage bei dieser Bewertung, und
+
+16. das Kreditspreadrisiko eines Instituts aus Geschäften, die nicht unter das Handelsbuch fallen.
 
 (3) Die Aufsichtsbehörde kann ein Institut aufsichtlichen Stresstests unterziehen oder, soweit die Bundesanstalt Aufsichtsbehörde ist, die Deutsche Bundesbank hierzu beauftragen. Hierzu kann die Aufsichtsbehörde und, soweit die Bundesanstalt Aufsichtsbehörde ist, auch die Deutsche Bundesbank
 
 1. das Institut auffordern, seine Risiko-, Eigenmittel- und Liquiditätspositionen unter Nutzung der institutseigenen Risikomanagement-Methoden bei aufsichtlich vorgegebenen Szenarien zu berechnen und die Daten sowie die Ergebnisse an die Aufsichtsbehörde, die Deutsche Bundesbank und, soweit Aufsichtsbehörde die Europäische Zentralbank ist, auch an die Bundesanstalt zu übermitteln und
 
 2. die Auswirkungen von Schocks auf das Institut auf der Grundlage aufsichtlicher Stresstest-Methoden anhand der verfügbaren Daten bestimmen.
+
+Institute und Dritte, die im Zusammenhang mit Stresstests in beratender Funktion für Institute tätig sind, unterlassen Tätigkeiten, die einen Stresstest beeinträchtigen können.
 
 (4) Die Aufsichtsbehörde bestimmt Häufigkeit und Intensität der Überprüfungen, Beurteilungen und möglicher aufsichtlicher Stresstests unter Berücksichtigung der Größe, der Systemrelevanz sowie der Art, des Umfangs und der Komplexität der Geschäfte eines Instituts. Die Überprüfungen und Beurteilungen werden mindestens einmal jährlich aktualisiert. Die Aufsichtsbehörde wendet bei der Überprüfung und Beurteilung nach Absatz 1 den Grundsatz der Verhältnismäßigkeit nach Maßgabe der von ihr veröffentlichten Kriterien an. Soweit die Bundesanstalt Aufsichtsbehörde ist, nimmt sie die Aufgaben nach Satz 1 in Abstimmung mit der Deutschen Bundesbank wahr.
 
@@ -789,6 +1554,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 2. hat die angemessene Berücksichtigung spezifischer Risiken zu ermöglichen, denen ein Institut möglicherweise ausgesetzt ist, und
 
 3. darf den institutsspezifischen Charakter von Anordnungen, die im Zusammenhang mit dem aufsichtlichen Überprüfungs- und Beurteilungsverfahren, der laufenden Überprüfung der Erlaubnis zur Verwendung interner Ansätze oder zur Abwehr von Verstößen gegen dieses Gesetz oder gegen die Anforderungen der Verordnung (EU) Nr. 575/2013 erlassen wurden, nicht beeinträchtigen.
+
+> (+++ § 6b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. § 51c Abs. 4 +++) (+++ § 6b Abs. 1 Nr. 1, Abs. 2 u. 3: Zur Nichtanwendung vgl. § 2 Abs. 9e +++) (+++ § 6b bis 6d: Zur Anwendung vgl. § 2 Nr. 6 KfWV +++)
 
 ### § 6c — Zusätzliche Eigenmittelanforderungen
 
@@ -806,6 +1573,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 6. andere institutsspezifische Situationen vorliegen, die zu wesentlichen aufsichtlichen Bedenken führen.
 
+Die zusätzliche Eigenmittelanforderung nach Satz 1 darf nur für die Zwecke der Deckung der Risiken angeordnet werden, die sich aus der Geschäftstätigkeit des einzelnen Instituts ergeben. Dies schließt die Auswirkungen bestimmter Wirtschafts- und Marktentwicklungen nur ein, wenn sie sich im Risikoprofil des Instituts widerspiegeln.
+
 (2) Das Vorhalten zusätzlicher Eigenmittel auf Grund einer Feststellung nach Absatz 1 Satz 1 Nummer 1 kann nur angeordnet werden, wenn die Beträge, die Arten und die Verteilung des Kapitals, die die Aufsichtsbehörde unter Berücksichtigung der aufsichtlichen Überprüfung der Verfahren zur Ermittlung und Sicherstellung der Risikotragfähigkeit als angemessen betrachtet, über die in den Teilen 3, 4 und 7 der Verordnung (EU) Nr. 575/2013 und in Kapitel 2 der Verordnung (EU) 2017/2402 festgelegten Eigenmittelanforderungen hinausgehen. Die Aufsichtsbehörde bewertet dazu insbesondere auch
 
 1. die institutsspezifischen Risiken oder Risikoelemente, die von den in den Teilen 3, 4 und 7 der Verordnung (EU) Nr. 575/2013 und in Kapitel 2 der Verordnung (EU) 2017/2402 festgelegten Eigenmittelanforderungen ausdrücklich ausgenommen oder von diesen nicht erfasst werden,
@@ -814,11 +1583,27 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 3. die wesentlichen Zinsänderungsrisiken aus Positionen des Anlagebuchs gemäß Absatz 3.
 
+Bei Risiken und Risikoelementen, die den Übergangsregelungen oder Bestandsschutzklauseln gemäß der Richtlinie 2013/36/EU oder der Verordnung (EU) Nr. 575/2013 unterliegen, ist grundsätzlich keine Unterschätzung der Risiken oder Risikoelemente gegeben. Für die Zwecke des Satzes 1 deckt das als angemessen betrachtete Kapital alle gemäß Satz 2 als wesentlich ermittelten Risiken oder Risikoelemente ab, die nicht oder nicht ausreichend von den in den Teilen 3, 4 und 7 der Verordnung (EU) Nr. 575/2013 und in Kapitel 2 der Verordnung (EU) 2017/2402 festgelegten Eigenmittelanforderungen abgedeckt sind.
+
+(2a) Unterliegt ein Institut, eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe der Output-Floor-Eigenmitteluntergrenze,
+
+1. darf sich der Nominalbetrag der zusätzlichen Eigenmittel, die von der Aufsichtsbehörde nach Absatz 1 und 2 verlangt werden, um andere Risiken als das Risiko einer übermäßigen Verschuldung zu bewältigen, dadurch nicht erhöhen und
+
+2. überprüft die Aufsichtsbehörde unverzüglich, in jedem Fall jedoch spätestens bis zum Enddatum des aufsichtlichen Überprüfungs- und Beurteilungsverfahrens, die nach Absatz 1 und 2 verlangten zusätzlichen Eigenmittel und streicht Teile davon, wenn Risiken, die bereits vollständig abgedeckt sind, da das Institut der Output-Floor-Eigenmitteluntergrenze unterliegt, andernfalls doppelt berücksichtigt würden.
+
+Sobald die Aufsichtsbehörde die Überprüfung nach Nummer 2 abgeschlossen hat, findet Nummer 1 keine Anwendung mehr.
+
+(2b) Solange ein Institut, eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe der Output-Floor-Eigenmitteluntergrenze unterliegt, schreibt die Aufsichtsbehörde für die Zwecke des Absatzes 1 keine zusätzliche Eigenmittelanforderung vor, wenn dadurch Risiken, die bereits vollständig dadurch abgedeckt sind, dass das Institut der Output-Floor-Eigenmitteluntergrenze unterliegt, doppelt berücksichtigt würden.
+
 (3) Zinsänderungsrisiken aus Positionen des Anlagebuchs können insbesondere als wesentlich gelten, wenn
 
 1. sich der Barwert eines Instituts auf Grund einer plötzlichen und unerwarteten Zinsänderung, wie sie sich aus einem der sechs aufsichtlichen Zinsschockszenarien ergibt, um mehr als 15 Prozent seines Kernkapitals verringert oder
 
 2. der Nettozinsertrag eines Instituts auf Grund einer plötzlichen und unerwarteten Zinsänderung, wie sie sich aus einem der zwei aufsichtlichen Zinsschockszenarien ergibt, stark rückläufig ist.
+
+Wenn die Aufsichtsbehörde im Rahmen des Überprüfungs- und Beurteilungsverfahrens nach § 6b zu dem Ergebnis kommt, dass die Steuerung des sich aus Geschäften des Anlagebuchs ergebenden Zinsänderungsrisikos durch das Institut angemessen ist und dass das Institut diesem Zinsänderungsrisiko nicht übermäßig ausgesetzt ist, werden diese Risiken als nicht wesentlich betrachtet.
+
+(4) Die Höhe der zusätzlichen Eigenmittelanforderungen, die zur Abdeckung des Risikos einer übermäßigen Verschuldung angeordnet sind, das nicht ausreichend durch Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 abgedeckt ist, richtet sich nach der Differenz zwischen dem nach Absatz 2 als angemessen betrachteten Kapital und den in den Teilen 3 und 7 der Verordnung (EU) Nr. 575/2013 festgelegten Eigenmittelanforderungen; Absatz 2 Satz 2 Nummer 3 findet keine Anwendung. In allen anderen Fällen richtet sich die Höhe der zusätzlichen Eigenmittelanforderung nach der Differenz zwischen dem nach Absatz 2 als angemessen betrachteten Kapital und den in den Teilen 3 und 4 der Verordnung (EU) Nr. 575/2013 und in Kapitel 2 der Verordnung (EU) 2017/2402 festgelegten Eigenmittelanforderungen.
 
 (5) Das Institut, die Institutsgruppe, die Finanzholding-Gruppe oder die gemischte Finanzholding-Gruppe hat die zusätzliche Eigenmittelanforderung, um andere Risiken als das Risiko einer übermäßigen Verschuldung abzudecken, zu mindestens drei Vierteln mit Kernkapital zu erfüllen. Das Kernkapital nach Satz 1 muss zu mindestens drei Vierteln aus hartem Kernkapital bestehen. Das Institut, die Institutsgruppe, die Finanzholding-Gruppe oder die gemischte Finanzholding-Gruppe hat die zusätzliche Eigenmittelanforderung, um das Risiko einer übermäßigen Verschuldung abzudecken, mit Kernkapital zu erfüllen. Die Aufsichtsbehörde kann gegenüber dem Institut anordnen, dass die zusätzliche Eigenmittelanforderung mit einem höheren Anteil an Kernkapital oder hartem Kernkapital zu erfüllen ist, soweit dies unter Berücksichtigung der Situation des Instituts erforderlich ist.
 
@@ -834,15 +1619,33 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 5. der Eigenmittelempfehlung nach § 6d, sofern sich diese Empfehlung auf die Risiken einer übermäßigen Verschuldung bezieht.
 
+Die Eigenmittel, die zur Erfüllung der zusätzlichen Eigenmittelanforderung für sonstige Risiken eingesetzt werden, dürfen nicht zur Erfüllung einer der folgenden Anforderungen eingesetzt werden:
+
+1. der in Artikel 92 Absatz 1 Buchstabe a, b und c der Verordnung (EU) Nr. 575/2013 festgelegten Eigenmittelanforderungen,
+
+2. der erhöhten Eigenmittelanforderungen zur Absicherung von Risiken und Risikoelementen nach § 10 Absatz 3, die nicht von Artikel 1 der Verordnung (EU) Nr. 575/2013 abgedeckt sind,
+
+3. der erhöhten Eigenmittelanforderungen nach § 10 Absatz 4,
+
+4. der Kapitalpufferanforderungen nach den §§ 10c bis 10g,
+
+5. der Eigenmittelempfehlung nach § 6d, sofern sich diese Empfehlung auf andere Risiken als das Risiko einer übermäßigen Verschuldung bezieht.
+
+> (+++ § 6c: Zur Nichtanwendung vgl. § 51c Abs. 4 +++) (+++ § 6b bis 6d: Zur Anwendung vgl. § 2 Nr. 6 KfWV +++)
+
 ### § 6d — Eigenmittelempfehlung
 
 (1) Die Aufsichtsbehörde ermittelt auf Grundlage der Bewertung nach § 6b Absatz 2 und des nach § 6b Absatz 3 durchgeführten Stresstests für jedes Institut, jede Institutsgruppe, jede Finanzholding-Gruppe und jede gemischte Finanzholding-Gruppe die angemessene Gesamthöhe der Eigenmittel und spricht auf dieser Grundlage gegenüber dem Institut, der Institutsgruppe, der Finanzholding-Gruppe oder der gemischten Finanzholding-Gruppe eine Eigenmittelempfehlung aus. Die Höhe dieser Eigenmittelempfehlung ergibt sich aus der Differenz der vom Institut, von der Institutsgruppe, der Finanzholding-Gruppe oder der gemischten Finanzholding-Gruppe einzuhaltenden Eigenmittelanforderungen gemäß den Teilen 3, 4 und 7 der Verordnung (EU) Nr. 575/2013, Kapitel 2 der Verordnung (EU) 2017/2402, den §§ 6c, 10i und Artikel 92 Absatz 1a der Verordnung (EU) Nr. 575/2013 und der nach Satz 1 ermittelten angemessenen Gesamthöhe der Eigenmittel.
+
+(1a) Unterliegt ein Institut, eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe der Output-Floor-Eigenmitteluntergrenze, so kann die Aufsichtsbehörde ihre Leitlinien für zusätzliche Eigenmittel überprüfen, die sie diesem Institut, dieser Institutsgruppe, dieser Finanzholding-Gruppe oder dieser gemischten Finanzholding-Gruppe mitgeteilt hat, um sicherzustellen, dass die Kalibrierung weiterhin angemessen ist.
 
 (2) Die Eigenmittelempfehlung darf Risiken, die durch die nach § 6c Absatz 1 angeordnete zusätzliche Eigenmittelanforderung erfasst werden, nur insoweit abdecken, als sie Aspekte dieser Risiken abdeckt, die nicht bereits durch die zusätzliche Eigenmittelanforderung nach § 6c Absatz 1 abgedeckt werden.
 
 (3) Eigenmittel, die zur Einhaltung der Eigenmittelempfehlung eingesetzt werden, um das Risiko einer übermäßigen Verschuldung abzudecken, dürfen nicht zur Erfüllung der zusätzlichen Eigenmittelanforderungen nach § 6c, die angeordnet wurden, um das Risiko einer übermäßigen Verschuldung abzudecken, verwendet werden und auch nicht zur Erfüllung der in § 6c Absatz 6 Satz 1 Nummer 1 bis 4 aufgezählten Anforderungen. Eigenmittel, die zur Einhaltung der Eigenmittelempfehlungen eingesetzt werden, um sonstige Risiken abzudecken, dürfen nicht zur Erfüllung der zusätzlichen Eigenmittelanforderungen nach § 6c, die angeordnet wurden, um andere Risiken als das Risiko einer übermäßigen Verschuldung abzudecken, verwendet werden und auch nicht zur Erfüllung der in § 6c Absatz 6 Satz 2 Nummer 1 bis 4 aufgezählten Anforderungen.
 
 (4) Solange ein Institut, eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe die in den Teilen 3, 4 und 7 der Verordnung (EU) Nr. 575/2013 und in Kapitel 2 der Verordnung (EU) 2017/2402 festgelegten Anforderungen, die zusätzliche Eigenmittelanforderung nach § 6c, die kombinierte Kapitalpufferanforderung nach § 10i und die Anforderung an den Puffer der Verschuldungsquote nach Artikel 92 Absatz 1a der Verordnung (EU) Nr. 575/2013 erfüllt, löst die Abdeckung der Eigenmittelempfehlung nicht in voller Höhe keine der Beschränkungen nach § 10i Absatz 1a bis 3 und § 10j Absatz 2 und 3 aus.
+
+> (+++ § 6d: Zur Nichtanwendung vgl. § 51c Abs. 4 +++) (+++ § 6b bis 6d: Zur Anwendung vgl. § 2 Nr. 6 KfWV +++)
 
 ### § 7 — Zusammenarbeit mit der Deutschen Bundesbank
 
@@ -857,6 +1660,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 (4) Die Zusammenarbeit nach den Absätzen 1 und 1a sowie die Mitteilungen nach Absatz 3 schließen die Übermittlung der zur Erfüllung der Aufgaben der empfangenden Stelle erforderlichen personenbezogenen Daten ein. Zur Erfüllung ihrer Aufgaben nach diesem Gesetz dürfen die Bundesanstalt und die Deutsche Bundesbank gegenseitig die bei der anderen Stelle jeweils gespeicherten Daten im automatisierten Verfahren abrufen. Die Deutsche Bundesbank hat bei jedem zehnten von der Bundesanstalt durchgeführten Abruf personenbezogener Daten den Zeitpunkt, die Angaben, welche die Feststellung der aufgerufenen Datensätze ermöglichen, sowie die für den Abruf verantwortliche Person zu protokollieren. Die Protokolldaten dürfen nur für Zwecke der Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsmäßigen Betriebs der Datenverarbeitungsanlage verarbeitet werden. Sie sind am Ende des auf das Jahr der Protokollierung folgenden Kalenderjahres zu löschen, soweit sie nicht für ein laufendes Kontrollverfahren benötigt werden. Die Sätze 3 bis 5 gelten entsprechend für die Datenabrufe der Deutschen Bundesbank bei der Bundesanstalt. Im Übrigen bleiben die allgemeinen datenschutzrechtlichen Vorschriften unberührt.
 
 (5) Die Bundesanstalt und die Deutsche Bundesbank können gemeinsame Dateisysteme einrichten. Jede der beiden Stellen darf nur die von ihr eingegebenen Daten verändern oder löschen oder ihre Verarbeitung einschränken und ist nur hinsichtlich der von ihr eingegebenen Daten Verantwortlicher. Hat eine der beiden Stellen Anhaltspunkte dafür, dass von der anderen Stelle eingegebene Daten unrichtig sind, teilt sie dies der anderen Stelle unverzüglich mit. Bei der Errichtung eines gemeinsamen Dateisystems ist festzulegen, welche Stelle die technischen und organisatorischen Maßnahmen nach den Artikeln 24, 25 und 32 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (ABl. L 119 vom 4.5.2016, S. 1; L 314 vom 22.11.2016, S. 72; L 127 vom 23.5.2018, S. 2) in der jeweils geltenden Fassung zu treffen hat. Die nach Satz 4 bestimmte Stelle hat sicherzustellen, dass die Beschäftigten Zugang zu personenbezogenen Daten nur in dem Umfang erhalten, der zur Erfüllung ihrer Aufgaben erforderlich ist.
+
+> (+++ § 7 Abs. 3 u. 4: Zur Geltung vgl. § 6 Abs. 1g Satz 4 +++) (+++ § 7 Abs. 3 u. 4: Zur Geltung vgl. § 295 Abs. 3 Satz 3 VAG 2016 +++) (+++ §§ 6, 6a u. 7: Zur Anwendung vgl. § 2 Nr. 5 KfWV +++) (+++ § 7 Abs. 1 Satz 2 bis 4 u. Abs. 1a bis 5: Zur Geltung vgl. § 3 Abs. 2 Satz 2 KrZwMG +++)
 
 ### § 7a — Zusammenarbeit mit der Europäischen Kommission
 
@@ -888,6 +1693,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 (3) Die Bundesanstalt übermittelt der Europäischen Kommission Verzeichnisse der Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften, bei denen die Bundesanstalt die Aufsicht auf zusammengefasster Basis ausübt.
 
+> (+++ § 7a: Zur Nichtanwendung vgl. § 51c Abs. 4 +++) (+++ §§ 7a bis 8: Zur Geltung vgl. § 7 Abs. 2 KMAG +++)
+
 ### § 7b — Zusammenarbeit mit der Europäischen Bankenaufsichtsbehörde, der Europäischen Wertpapier- und Marktaufsichtsbehörde und der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung
 
 (1) Die Bundesanstalt beteiligt sich nach Maßgabe
@@ -898,11 +1705,19 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 3. dieses Gesetzes
 
+an den Tätigkeiten der Europäischen Bankenaufsichtsbehörde und der Europäischen Wertpapier- und Marktaufsichtsbehörde sowie an den Aktivitäten der sie betreffenden Aufsichtskollegien. Hierbei beteiligt sie die Deutsche Bundesbank nach Maßgabe der Verordnung (EU) Nr. 1093/2010 sowie nach Maßgabe dieses Gesetzes. Die Bundesanstalt stellt der Europäischen Bankenaufsichtsbehörde nach Maßgabe des Artikels 35 der Verordnung (EU) Nr. 1093/2010 und der Europäischen Wertpapier- und Marktaufsichtsbehörde nach Maßgabe des Artikels 35 der Verordnung (EU) Nr. 1095/2010 auf Verlangen unverzüglich alle für die Erfüllung ihrer Aufgaben erforderlichen Informationen zur Verfügung. Sie wendet die Leitlinien und Empfehlungen der Europäischen Bankenaufsichtsbehörde im Einklang mit Artikel 16 der Verordnung (EU) Nr. 1093/2010 und der Europäischen Wertpapier- und Marktaufsichtsbehörde bei Anwendung dieses Gesetzes an. Weicht die Bundesanstalt von diesen Leitlinien und Empfehlungen ab oder beabsichtigt sie dies, begründet sie dies gegenüber der betreffenden Europäischen Aufsichtsbehörde.
+
 (2) Die Bundesanstalt meldet der Europäischen Bankenaufsichtsbehörde
 
 1. die Erteilung der Erlaubnis nach § 32 Absatz 1, das Erlöschen oder die Aufhebung der Erlaubnis nach § 35 an ein CRR-Kreditinstitut,
 
-1a. zu den Zweigstellen eines Unternehmens mit Sitz in einem Drittstaat im Sinne des § 53: a)die Erteilung einer Erlaubnis nach § 32 Absatz 1 an die Zweigstelle sowie alle Änderungen dieser Erlaubnis,b)die gemeldeten gesamten Vermögenswerte und Verbindlichkeiten der Zweigstelle,c)den Namen der Drittstaatengruppe, der eine Zweigstelle angehört, die Erteilung einer Erlaubnis nach § 32 Absatz 1 an die Zweigstelle sowie alle Änderungen dieser Erlaubnis, die gemeldeten gesamten Vermögenswerte und Verbindlichkeiten der Zweigstelle, den Namen der Drittstaatengruppe, der eine Zweigstelle angehört,
+1a. zu den Zweigstellen eines Unternehmens mit Sitz in einem Drittstaat im Sinne des § 53:
+
+a) die Erteilung einer Erlaubnis nach § 32 Absatz 1 an die Zweigstelle sowie alle Änderungen dieser Erlaubnis,
+
+b) die gemeldeten gesamten Vermögenswerte und Verbindlichkeiten der Zweigstelle,
+
+c) den Namen der Drittstaatengruppe, der eine Zweigstelle angehört,
 
 2. die in § 7a Absatz 1 Nummer 1, 3 und 4 genannten Sachverhalte,
 
@@ -930,6 +1745,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 12. den Verdacht, dass im Zusammenhang mit diesem CRR-Kreditinstitut Geldwäsche oder Terrorismusfinanzierung stattfindet oder stattgefunden hat oder diese Straftaten versucht wurden oder ein erhöhtes Risiko hierfür besteht, wenn sich dieser Verdacht auf Grund der Überprüfung, insbesondere der Evaluierung der Unternehmensführungsregelung, des Geschäftsmodells oder der Tätigkeiten eines CRR-Kreditinstituts ergeben hat.
 
+Die Bundesanstalt meldet der Europäischen Aufsichtsbehörde in den vorstehenden Fällen auch die Einlegung von Rechtsmitteln gegen die von ihr erlassenen Maßnahmen und Bußgelder sowie den Ausgang der Rechtsmittelverfahren.
+
 (3) Die Bundesanstalt unterrichtet die Europäische Bankenaufsichtsbehörde über
 
 1. (weggefallen)
@@ -940,17 +1757,19 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 4. Entscheidungen nach § 2e,
 
-5. die Struktur von Institutsgruppen, Finanzholding-Gruppen oder gemischten Finanzholding-Gruppen, bei denen die Bundesanstalt die Aufsicht auf zusammengefasster Basis ausübt; dazu gehören insbesondere Informationen über die rechtliche und organisatorische Struktur sowie die Grundsätze einer ordnungsgemäßen Geschäftsführung der Gruppe,
+5. die Struktur von Institutsgruppen, Finanzholding-Gruppen oder gemischten Finanzholding-Gruppen, bei denen die Bundesanstalt die Aufsicht auf zusammengefasster Basis ausübt; dazu gehören insbesondere Informationen über die rechtliche und organisatorische Struktur sowie die Grundsätze einer ordnungsgemäßen Geschäftsführung der Gruppe, und
 
-6. die Stellen im Sinne des § 9 Absatz 1 Satz 5, der die Bundesanstalt Tatsachen offenbaren kann, ohne gegen ihre Verschwiegenheitspflicht zu verstoßen, und
-
-7. die Genehmigung, ein weiteres Mandat in einem Verwaltungs- oder Aufsichtsorgan gemäß § 25c Absatz 2 Satz 7, § 25d Absatz 3 Satz 7 innezuhaben.
+6. die Stellen im Sinne des § 9 Absatz 1 Satz 5, denen die Bundesanstalt Tatsachen offenbaren kann, ohne gegen ihre Verschwiegenheitspflicht zu verstoßen.
 
 (3a) Die Bundesanstalt übermittelt der Europäischen Bankenaufsichtsbehörde Verzeichnisse im Sinne des § 7a Absatz 3.
 
 (4) Die Bundesanstalt meldet der Europäischen Wertpapier- und Marktaufsichtsbehörde
 
-1. sofern ein Wertpapierdienstleistungsunternehmen im Sinne des § 2 Absatz 10 des Wertpapierhandelsgesetzes betroffen ist, a)die Erteilung sowie das Erlöschen oder die Aufhebung einer Erlaubnis nach § 32 undb)die Genehmigung, ein weiteres Mandat in dem Verwaltungs- oder Aufsichtsorgan gemäß § 25c Absatz 2 Satz 7 oder § 25d Absatz 3 Satz 7 innezuhaben, die Erteilung sowie das Erlöschen oder die Aufhebung einer Erlaubnis nach § 32 und die Genehmigung, ein weiteres Mandat in dem Verwaltungs- oder Aufsichtsorgan gemäß § 25c Absatz 2 Satz 7 oder § 25d Absatz 3 Satz 7 innezuhaben,
+1. sofern ein Wertpapierdienstleistungsunternehmen im Sinne des § 2 Absatz 10 des Wertpapierhandelsgesetzes betroffen ist,
+
+a) die Erteilung sowie das Erlöschen oder die Aufhebung einer Erlaubnis nach § 32 und
+
+b) die Genehmigung, ein weiteres Mandat in dem Verwaltungs- oder Aufsichtsorgan gemäß § 25c Absatz 2 Satz 7 oder § 25d Absatz 3 Satz 7 innezuhaben,
 
 2. den in § 7a Absatz 1 Nummer 5 genannten Sachverhalt,
 
@@ -972,6 +1791,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, dass ein Unternehmen den Vorsc
 
 (6) Die Bundesanstalt meldet der Europäischen Bankenaufsichtsbehörde, der Europäischen Wertpapier- und Marktaufsichtsbehörde und der Europäischen Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung unter Beachtung des Verfahrens nach Artikel 36 Absatz 6 der Verordnung (EU) 2017/2402, wenn sie als zuständige Behörde einer gemäß Artikel 27 Absatz 1 dieser Verordnung benannten ersten Anlaufstelle von einem Verstoß gegen die Anforderungen des Artikels 27 Absatz 1 dieser Verordnung erfährt.
 
+> (+++ Hinweis: Gem. Art. 1 Nr. 13 Buchst. a DBuchst. bb G v. 28.8.2013 I 3395 sollen mWv 1.1.2014 in § 7b Abs. 1 Satz 4 nach dem Wort "Bankenaufsichtsbehörde" die Wörter "im Einklang mit Artikel 16 der Verordnung (EU) Nr. 1093/2010" eingefügt werden. Die Änderungsanweisung kann nicht ausgeführt werden. Sie bezieht sich offensichtlich auf Satz 3. +++) (+++ § 7b Abs. 2 Nr. 1a: Zur Anwendung vgl. § 53cq +++) (+++ § 7b Abs. 2 Nr. 12: Zur Anwendung vgl. § 53cn Abs. 4 Satz 1 +++) (+++ §§ 7a bis 8: Zur Geltung vgl. § 7 Abs. 2 KMAG +++)
+
 ### § 7c — (weggefallen)
 
 ### § 7d — Zusammenarbeit mit dem Europäischen Ausschuss für Systemrisiken
@@ -984,7 +1805,7 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 (1) (weggefallen)
 
-(2) Werden gegen Inhaber oder Geschäftsleiter von Instituten sowie gegen Inhaber bedeutender Beteiligungen von Instituten oder deren gesetzliche oder satzungsmäßige Vertreter oder persönlich haftende Gesellschafter oder gegen Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft tatsächlich führen, Steuerstrafverfahren eingeleitet oder unterbleibt dies auf Grund einer Selbstanzeige nach § 371 der Abgabenordnung, so steht § 30 der Abgabenordnung Mitteilungen an die Bundesanstalt über das Verfahren und über den zugrunde liegenden Sachverhalt nicht entgegen; das Gleiche gilt, wenn sich das Verfahren gegen Personen richtet, die das Vergehen als Bedienstete eines Instituts oder eines Inhabers einer bedeutenden Beteiligung an einem Institut begangen haben.
+(2) Werden gegen Inhaber oder Geschäftsleiter von Instituten oder Finanzholding-Gesellschaften oder gemischten Finanzholding-Gesellschaften sowie gegen Inhaber bedeutender Beteiligungen von Instituten oder deren gesetzliche oder satzungsmäßige Vertreter oder persönlich haftende Gesellschafter Steuerstrafverfahren eingeleitet oder unterbleibt dies aufgrund einer Selbstanzeige nach § 371 der Abgabenordnung, so steht § 30 der Abgabenordnung Mitteilungen an die Bundesanstalt über das Verfahren und über den zugrunde liegenden Sachverhalt nicht entgegen; das Gleiche gilt, wenn sich das Verfahren gegen Personen richtet, die das Vergehen als Bedienstete eines Instituts oder eines Inhabers einer bedeutenden Beteiligung an einem Institut begangen haben.
 
 (3) Die Bundesanstalt und, soweit sie im Rahmen dieses Gesetzes tätig wird, die Deutsche Bundesbank arbeiten bei der Aufsicht über Institute, die in einem anderen Staat des Europäischen Wirtschaftsraums Bankgeschäfte betreiben oder Finanzdienstleistungen erbringen, sowie bei der Aufsicht über Institutsgruppen, Finanzholding-Gruppen oder gemischte Finanzholding-Gruppen im Sinne des § 10a Absatz 1 und 2 mit den zuständigen Stellen im Europäischen Wirtschaftsraum sowie der Europäischen Bankenaufsichtsbehörde und der Europäischen Wertpapier- und Marktaufsichtsbehörde zusammen. Bei der Beurteilung nach § 2c Absatz 1a und 1b arbeitet die Bundesanstalt mit den zuständigen Stellen im Europäischen Wirtschaftsraum zusammen, wenn der Anzeigepflichtige
 
@@ -994,11 +1815,41 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 3. eine natürliche oder juristische Person ist, die ein CRR-Kreditinstitut, ein Erst- oder Rückversicherungsunternehmen oder eine OGAW-Verwaltungsgesellschaft kontrolliert, das beziehungsweise die in einem anderen Mitgliedstaat oder anderen Sektor als dem, in dem der Erwerb beabsichtigt wird, zugelassen ist.
 
+Die Bundesanstalt stimmt sich bei der Prüfung eines Erlaubnisantrags nach § 32 und bei der Beurteilung einer Anzeige nach § 2c Absatz 1a oder nach § 2h Absatz 4, sofern gleichzeitig ein Antrag auf Befreiung von der Zulassungspflicht nach Artikel 21a der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 geprüft wird, mit folgenden Stellen ab:
+
+1. der Stelle, die für die Beaufsichtigung der Finanzholding-Gruppe auf zusammengefasster Basis zuständig ist, und
+
+2. der zuständigen Stelle des Staates des Europäischen Wirtschaftsraums, in dem die Finanzholding-Gesellschaft oder die gemischte Finanzholding-Gesellschaft, die den Antrag auf Zulassung oder Befreiung von der Zulassungspflicht stellt, ihren Sitz hat, sofern es sich um eine andere Stelle handelt als die Stelle nach Nummer 1.
+
+Vorbehaltlich der allgemeinen datenschutzrechtlichen Vorschriften, insbesondere des § 25 Absatz 1 des Bundesdatenschutzgesetzes, tauschen die Bundesanstalt und die Deutsche Bundesbank mit den zuständigen Stellen im Europäischen Wirtschaftsraum alle zweckdienlichen und grundlegenden Informationen aus, die für die Durchführung der Aufsicht erforderlich sind. Grundlegende Informationen können auch ohne entsprechende Anfrage der zuständigen Stelle weitergegeben werden. Als grundlegend in diesem Sinne gelten alle Informationen, die Einfluss auf die Beurteilung der Finanzlage eines Instituts in dem betreffenden Staat des Europäischen Wirtschaftsraums haben können. Hierzu gehören insbesondere:
+
+1. die Offenlegung der rechtlichen und organisatorischen Struktur sowie die Grundlagen einer ordnungsgemäßen Geschäftsführung der Gruppe, einschließlich aller beaufsichtigten Unternehmen, nichtbeaufsichtigten Unternehmen, nichtbeaufsichtigten Tochtergesellschaften und bedeutender Zweigniederlassungen der Gruppe, sowie Ermittlung der jeweils für die Aufsicht zuständigen Stellen,
+
+2. Verfahren für die Sammlung und Überprüfung von Informationen von gruppenangehörigen Instituten,
+
+3. nachteilige Entwicklungen bei Instituten oder anderen Unternehmen einer Gruppe, die die Institute ernsthaft beeinträchtigen könnten, und
+
+4. schwerwiegende oder außergewöhnliche bankaufsichtliche Maßnahmen, die die Bundesanstalt nach Maßgabe dieses Gesetzes oder der zu seiner Durchführung erlassenen Rechtsverordnungen ergriffen hat.
+
+Die Bundesanstalt übermittelt der zuständigen Stelle im Aufnahmemitgliedstaat
+
+1. alle Informationen für die Beurteilung der Zuverlässigkeit und fachlichen Eignung der in § 1 Absatz 2 Satz 1 genannten Personen;
+
+2. alle Informationen für die Beurteilung der Zuverlässigkeit der Inhaber einer bedeutenden Beteiligung an Unternehmen derselben Gruppe mit Sitz im Inland, die erforderlich sind für die Erteilung einer Erlaubnis und die laufende Aufsicht über ein Unternehmen im Sinne des § 33b Satz 1, das beabsichtigt, im Aufnahmemitgliedstaat Bankgeschäfte entsprechend § 1 Absatz 1 Satz 2 Nummer 1, 2, 4 und 10 oder Finanzdienstleistungen entsprechend § 1 Absatz 1a Satz 2 Nummer 1 bis 4 zu erbringen;
+
+3. unverzüglich bei der Überwachung der Liquidität des Instituts gewonnene Informationen und Erkenntnisse, die für die Beaufsichtigung der Zweigstelle aus Gründen des Einleger- und Anlegerschutzes oder der Finanzstabilität des Aufnahmemitgliedstaates notwendig sind, und
+
+4. Informationen darüber, dass Liquiditätsschwierigkeiten auftreten oder aller Wahrscheinlichkeit nach zu erwarten sind, sowie Einzelheiten zur Planung und Umsetzung eines Sanierungsplans und zu allen in diesem Zusammenhang ergriffenen aufsichtlichen Maßnahmen.
+
+Informationen nach Satz 7 Nummer 3 und 4 sind auch der zuständigen Stelle in dem Aufnahmemitgliedstaat zu übermitteln, in dem ein CRR-Kreditinstitut über Zweigniederlassungen verfügt, die als bedeutend eingestuft worden sind. Übermittelt eine zuständige Stelle in einem anderen Staat des Europäischen Wirtschaftsraums erforderliche Informationen nicht, kann die Bundesanstalt nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde um Hilfe ersuchen. Sie kann ferner die Europäische Bankenaufsichtsbehörde oder die Europäische Wertpapier- und Marktaufsichtsbehörde nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 und der Verordnung (EU) Nr. 1095/2010 um Hilfe ersuchen, wenn ein Ersuchen um Zusammenarbeit, insbesondere um Informationsaustausch, von einer zuständigen Stelle zurückgewiesen oder einem solchen Ersuchen nicht innerhalb einer angemessenen Frist nachgekommen wurde.
+
 (3a) Die zuständige Stelle im Sinne des Absatzes 3 Satz 1 kann die Bundesanstalt um Zusammenarbeit bei einer Überwachung, einer Prüfung oder Ermittlung ersuchen. Die Bundesanstalt macht bei Ersuchen im Sinne des Satzes 1 zum Zwecke der Überwachung der Einhaltung dieses Gesetzes und entsprechender Bestimmungen dieser Staaten von allen ihr nach dem Gesetz zustehenden Befugnissen Gebrauch, soweit dies geeignet und erforderlich ist, den Ersuchen nachzukommen. Die Bundesanstalt kann eine Untersuchung, die Übermittlung von Informationen oder die Teilnahme von Bediensteten dieser ausländischen Stellen an solchen Prüfungen verweigern, wenn
 
 1. hierdurch die Souveränität, die Sicherheit oder die öffentliche Ordnung der Bundesrepublik Deutschland beeinträchtigt werden könnte oder
 
 2. auf Grund desselben Sachverhaltes gegen die betreffenden Personen bereits ein gerichtliches Verfahren eingeleitet worden oder eine unanfechtbare Entscheidung ergangen ist.
+
+Kommt die Bundesanstalt einem entsprechenden Ersuchen nicht nach oder macht sie von ihrem Recht nach Satz 1 Gebrauch, teilt sie dies der ersuchenden Stelle unverzüglich mit und legt die Gründe dar; im Falle einer Verweigerung nach Satz 3 Nr. 2 sind genaue Informationen über das gerichtliche Verfahren oder die unanfechtbare Entscheidung zu übermitteln.
 
 (3b) Die Bundesanstalt arbeitet im Rahmen ihrer Aufsicht über Institute eng mit den zentralen Meldestellen und den Behörden in anderen Staaten des Europäischen Wirtschaftsraums zusammen, die gemäß der Richtlinie (EU) 2015/849 des Europäischen Parlaments und des Rates vom 20. Mai 2015 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission (ABl. L 141 vom 5.6.2015, S. 73), die durch die Richtlinie (EU) 2018/843 (ABl. L 156 vom 19.6.2018, S. 43) geändert worden ist, für die Überwachung der in Artikel 2 Absatz 1 Nummer 1 und 2 der Richtlinie aufgeführten Verpflichteten zuständig sind. Sie stellt den zentralen Meldestellen und den genannten Behörden die für die Wahrnehmung ihrer Aufgaben relevanten Informationen bereit, sofern hierdurch keine laufenden Ermittlungen gefährdet werden. Beinhalten diese Informationen personenbezogene Daten im Sinne der Verordnung (EU) 2016/679, sind die Informationen zu übermitteln, soweit sie für die Wahrnehmung von Aufgaben nach der Richtlinie 2013/36/EU, der Verordnung (EU) Nr. 575/2013 oder der Richtlinie (EU) 2015/849 erforderlich sind.
 
@@ -1022,6 +1873,8 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 2. schwerwiegende oder außergewöhnliche bankaufsichtliche Maßnahmen. In diesen Fällen ist stets zumindest die für die Aufsicht auf zusammengefasster Basis zuständige Stelle anzuhören, sofern diese Zuständigkeit nicht bei der Bundesanstalt liegt.
 
+Die Bundesanstalt kann bei Gefahr im Verzug von einer vorherigen Anhörung der zuständigen Stellen absehen. Das Gleiche gilt, wenn die vorherige Anhörung die Wirksamkeit der Maßnahme gefährden könnte; in diesen Fällen informiert die Bundesanstalt die zuständigen Stellen unverzüglich nach Erlass oder Durchführung der Maßnahme.
+
 (7) Ist die Bundesanstalt für die Aufsicht über eine Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe auf zusammengefasster Basis zuständig und tritt eine Krisensituation auf, insbesondere bei widrigen Entwicklungen an den Finanzmärkten, die eine Gefahr für die Marktliquidität und die Stabilität des Finanzsystems eines Staates innerhalb des Europäischen Wirtschaftsraums darstellt, in dem eines der gruppenangehörigen Unternehmen seinen Sitz hat oder eine Zweigniederlassung als bedeutend angesehen wurde, hat die Bundesanstalt unverzüglich das Bundesministerium der Finanzen, die Europäische Bankenaufsichtsbehörde, den Europäischen Ausschuss für Systemrisiken, die Deutsche Bundesbank sowie die Zentralregierungen der anderen Mitgliedstaaten, sofern sie betroffen sind, zu unterrichten und ihnen alle für die Durchführung ihrer Aufgaben wesentlichen Informationen zu übermitteln. Erhält die Bundesanstalt in sonstigen Fällen Kenntnis von einer Krisensituation im Sinne des Satzes 1, hat sie unverzüglich die für die Aufsicht auf zusammengefasster Basis über die betroffenen Institutsgruppen, Finanzholding-Gruppen oder gemischte Finanzholding-Gruppen zuständigen Stellen und die Europäische Bankenaufsichtsbehörde zu unterrichten. § 9 bleibt unberührt.
 
 (8) Die Bundesanstalt teilt den zuständigen Stellen des Aufnahmemitgliedstaates Maßnahmen mit, die sie ergreifen wird, um Verstöße eines Instituts gegen Rechtsvorschriften des Aufnahmemitgliedstaates zu beenden, über die sie durch die zuständigen Stellen des Aufnahmemitgliedstaates unterrichtet worden ist und erteilt auf Aufforderung entsprechende Erläuterungen. Ist die Bundesanstalt mit Maßnahmen, die eine zuständige Stelle des Aufnahmemitgliedstaates ergreift, um Verstöße eines Instituts gegen Rechtsvorschriften des Aufnahmemitgliedstaates zu beenden, nicht einverstanden, kann sie die Angelegenheit nach Maßgabe von Artikel 19 der Verordnung (EU) Nr. 1093/2010 an die Europäische Bankenaufsichtsbehörde verweisen und diese um Unterstützung bitten.
@@ -1032,6 +1885,10 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 (11) Ergibt sich für die Bundesanstalt auf Grund der Überprüfung, insbesondere der Evaluierung der Unternehmensführungsregelung, des Geschäftsmodells oder der Tätigkeiten eines CRR-Kreditinstituts, der begründete Verdacht, dass im Zusammenhang mit diesem CRR-Kreditinstitut Geldwäsche oder Terrorismusfinanzierung stattfindet, stattgefunden hat oder diese Straftaten versucht wurden oder dass ein erhöhtes Risiko hierfür besteht, so meldet die Bundesanstalt diesen Verdacht unverzüglich der Behörde oder Stelle, die das Institut gemäß der Richtlinie (EU) 2015/849 beaufsichtigt und die Einhaltung dieser Richtlinie sicherzustellen hat. Besteht der Verdacht auf ein erhöhtes Risiko für Geldwäsche oder Terrorismusfinanzierung und ist die Bundesanstalt die zuständige Behörde, so nimmt die Bundesanstalt zusammen mit der Behörde oder Stelle, die das CRR-Kreditinstitut gemäß der Richtlinie (EU) 2015/849 beaufsichtigt und dafür zuständig ist, die Einhaltung dieser Richtlinie sicherzustellen, Kontakt mit der Europäischen Bankenaufsichtsbehörde auf, um ihre gemeinsame Bewertung unverzüglich zu übermitteln. Ist die Bundesanstalt die zuständige Behörde, so ergreift sie Maßnahmen, soweit dies erforderlich ist.
 
+(12) Die Bundesanstalt und die für die Aufsicht über Kreditvermittler zuständigen Stellen haben einander Beobachtungen und Feststellungen mitzuteilen, die für die Erfüllung ihrer Aufgaben erforderlich sind.
+
+> (+++ § 8 Abs. 2: Zur Anwendung vgl. § 2 Nr. 7 KfWV +++) (+++ §§ 7a bis 8: Zur Geltung vgl. § 7 Abs. 2 KMAG +++) (+++ § 8 Abs. 5: Zur Geltung vgl. § 4 Abs. 3 KrZwMG +++)
+
 ### § 8a — Besondere Aufgaben bei der Aufsicht auf zusammengefasster Basis
 
 (1) Ist die Bundesanstalt für die Aufsicht auf zusammengefasster Basis über eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe im Sinne des § 10a zuständig, an deren Spitze ein EU-Mutterinstitut, eine EU-Mutterfinanzholding-Gesellschaft oder eine gemischte EU-Mutterfinanzholding-Gesellschaft steht, obliegen ihr neben den sonstigen, sich aus diesem Gesetz ergebenden Aufgaben folgende Aufgaben:
@@ -1041,6 +1898,8 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 2. Planung und Koordinierung der Aufsichtstätigkeiten im Rahmen der laufenden Aufsicht und in Krisensituationen, insbesondere bei widrigen Entwicklungen bei Instituten oder an den Finanzmärkten; die Bundesanstalt und, soweit sie im Rahmen dieses Gesetzes tätig wird, die Deutsche Bundesbank arbeiten hierbei, soweit erforderlich, mit den jeweils zuständigen Stellen der anderen Staaten des Europäischen Wirtschaftsraums zusammen; im Rahmen der laufenden Aufsicht umfasst die Zusammenarbeit insbesondere die laufende Überwachung des Risikomanagements der Institute, grenzüberschreitende Prüfungen, Maßnahmen bei organisatorischen Mängeln nach § 45b, die Offenlegung durch die Institute und die in den Artikeln 76 bis 87 und 92 bis 96 der Richtlinie 2013/36/EU genannten technischen Vorgaben für die Organisation und Behandlung von Risiken; in Krisensituationen, insbesondere bei widrigen Entwicklungen in Instituten oder an den Finanzmärkten, schließt die Zusammenarbeit die Anordnung von Maßnahmen nach den §§ 45 bis 46b, die Ausarbeitung gemeinsamer Bewertungen, die Durchführung von Notfallkonzepten und die Kommunikation mit der Öffentlichkeit ein;
 
 3. die Übersendung der Verzeichnisse im Sinne des § 7a Absatz 3 an die jeweils zuständigen Stellen der anderen Staaten des Europäischen Wirtschaftsraums.
+
+Arbeiten die zuständigen Stellen der anderen Staaten des Europäischen Wirtschaftsraums mit der Bundesanstalt nicht in dem Umfang zusammen, der zur Erfüllung der Aufgaben nach Satz 1 erforderlich ist, kann die Bundesanstalt nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde um Hilfe ersuchen.
 
 (2) Die Bundesanstalt und die zuständigen Stellen im Europäischen Wirtschaftsraum können in Kooperationsvereinbarungen die näheren Bestimmungen für die Beaufsichtigung von Institutsgruppen, Finanzholding-Gruppen oder gemischte Finanzholding-Gruppen im Sinne von § 10a regeln. In diesen Vereinbarungen können der jeweils für die Aufsicht auf zusammengefasster Basis zuständigen Stelle weitere Aufgaben übertragen und Verfahren für die Beschlussfassung und die Zusammenarbeit mit anderen zuständigen Behörden festgelegt werden. Ist die Bundesanstalt für die Aufsicht auf zusammengefasster Basis über eine Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe zuständig, deren zugelassene Mutterfinanzholding-Gesellschaft oder gemischte Mutterfinanzholding-Gesellschaft ihren Sitz nicht im Inland hat, so sind diese Vereinbarungen auch mit der zuständigen Behörde des Mitgliedstaats abzuschließen, in dem die Mutterfinanzholding-Gesellschaft oder gemischte Mutterfinanzholding-Gesellschaft ihren Sitz hat.
 
@@ -1053,6 +1912,8 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 3. welche Maßnahmen im Rahmen der Liquiditätsaufsicht und über institutsspezifische Liquiditätsanforderungen beabsichtigt sind und
 
 4. in welcher Höhe zusätzliche Eigenmittel empfohlen werden.
+
+Bei der Entscheidung ist die von den jeweils zuständigen Stellen durchgeführte Risikobewertung der Tochterunternehmen angemessen zu berücksichtigen. Die Entscheidung ist umfassend schriftlich zu begründen. Die Bundesanstalt gibt die Entscheidung dem übergeordneten Unternehmen der Gruppe bekannt. Stimmen nicht alle für die Beaufsichtigung der gruppenangehörigen Unternehmen zuständigen Stellen im Europäischen Wirtschaftsraum der Entscheidung der Bundesanstalt zu, so beteiligt die Bundesanstalt von sich aus oder auf Antrag einer der anderen zuständigen Stellen die Europäische Bankenaufsichtsbehörde. Deren Stellungnahme ist im weiteren Verfahren zu berücksichtigen. Erhebliche Abweichungen hiervon sind in der Entscheidung zu begründen.
 
 (4) Kommt in den Fällen des Absatzes 3 Satz 1 innerhalb von vier Monaten nach der Übermittlung einer Risikobewertung der Gruppe an die zuständigen Stellen keine gemeinsame Entscheidung zustande, so entscheidet die Bundesanstalt allein und gibt die Entscheidung dem übergeordneten Unternehmen der Gruppe bekannt. Dabei berücksichtigt die Bundesanstalt in angemessener Weise die von den jeweils zuständigen Stellen durchgeführten Risikobewertungen der Tochterunternehmen. Die Entscheidung ist umfassend schriftlich zu begründen. Hat die Bundesanstalt oder eine zuständige Stelle eines anderen Staates des Europäischen Wirtschaftsraums innerhalb der Frist von vier Monaten gemäß Satz 1 nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde um Hilfe ersucht, so stellt die Bundesanstalt ihre Entscheidung bis zu einem Beschluss der Europäischen Bankenaufsichtsbehörde gemäß Artikel 19 Absatz 3 der Verordnung (EU) Nr. 1093/2010 zurück und entscheidet dann in Übereinstimmung mit dem Beschluss der Europäischen Bankenaufsichtsbehörde. Nach Ablauf der Frist gemäß Satz 1 oder nachdem eine gemeinsame Entscheidung getroffen wurde, kann die Europäische Bankenaufsichtsbehörde nicht mehr um Hilfe ersucht werden. Die Bundesanstalt übermittelt ihre gemäß Absatz 3 Satz 1 getroffenen Festlegungen hinsichtlich der gruppenangehörigen Unternehmen, die nicht von der Bundesanstalt auf Einzelbasis oder teilkonsolidierter Basis beaufsichtigt werden, an die jeweils zuständige Stelle. Erhält die Bundesanstalt von einer anderen zuständigen Stelle eine begründete Entscheidung nach Artikel 113 Absatz 3 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, die der Risikobewertung und den Auffassungen Rechnung trägt, die die anderen zuständigen Stellen nach Artikel 113 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 durchgeführt und geäußert haben, so erkennt sie diese Entscheidung als maßgebend an, wendet sie an und übermittelt dieses Dokument allen betroffenen zuständigen Stellen.
 
@@ -1072,7 +1933,13 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 3. das Mutterunternehmen eine EU-Mutterfinanzholding-Gesellschaft, eine Mutterfinanzholding-Gesellschaft mit Sitz in einem Staat des Europäischen Wirtschaftsraums, eine gemischte EU-Mutterfinanzholding-Gesellschaft oder eine gemischte Mutterfinanzholding-Gesellschaft mit Sitz in einem Staat des Europäischen Wirtschaftsraums ist oder nach Artikel 10a der Verordnung (EU) Nr. 575/2013 als solche gilt, ihm ein CRR-Kreditinstitut oder ein Großes Wertpapierinstitut im Sinne des § 2 Absatz 18 des Wertpapierinstitutsgesetzes mit Sitz im Inland nachgeordnet ist und die Bundesanstalt auf Einzelinstitutsebene für die Aufsicht über das nachgeordnete Kreditinstitut oder Große Wertpapierinstitut zuständig ist;
 
-4. das Mutterunternehmen eine EU-Mutterfinanzholding-Gesellschaft, eine Mutterfinanzholding-Gesellschaft mit Sitz in einem Staat des Europäischen Wirtschaftsraums, eine gemischte EU-Mutterfinanzholding-Gesellschaft oder eine gemischte Mutterfinanzholding-Gesellschaft mit Sitz in einem Staat des Europäischen Wirtschaftsraums ist oder nach Artikel 10a der Verordnung (EU) Nr. 575/2013 als solche gilt, ihm zwei oder mehr CRR-Kreditinstitute oder Große Wertpapierinstitute im Sinne des § 2 Absatz 18 des Wertpapierinstitutsgesetzes mit Sitz innerhalb des Europäischen Wirtschaftsraums nachgeordnet sind und die Bundesanstalt auf Einzelinstitutsebene zuständig ist für die Aufsicht über a)das einzige nachgeordnete CRR-Kreditinstitut,b)das CRR-Kreditinstitut mit der größten Bilanzsumme oderc)das Große Wertpapierinstitut mit der größten Bilanzsumme, wenn die Gruppe keine CRR-Kreditinstitute umfasst. das einzige nachgeordnete CRR-Kreditinstitut, das CRR-Kreditinstitut mit der größten Bilanzsumme oder das Große Wertpapierinstitut mit der größten Bilanzsumme, wenn die Gruppe keine CRR-Kreditinstitute umfasst.
+4. das Mutterunternehmen eine EU-Mutterfinanzholding-Gesellschaft, eine Mutterfinanzholding-Gesellschaft mit Sitz in einem Staat des Europäischen Wirtschaftsraums, eine gemischte EU-Mutterfinanzholding-Gesellschaft oder eine gemischte Mutterfinanzholding-Gesellschaft mit Sitz in einem Staat des Europäischen Wirtschaftsraums ist oder nach Artikel 10a der Verordnung (EU) Nr. 575/2013 als solche gilt, ihm zwei oder mehr CRR-Kreditinstitute oder Große Wertpapierinstitute im Sinne des § 2 Absatz 18 des Wertpapierinstitutsgesetzes mit Sitz innerhalb des Europäischen Wirtschaftsraums nachgeordnet sind und die Bundesanstalt auf Einzelinstitutsebene zuständig ist für die Aufsicht über
+
+a) das einzige nachgeordnete CRR-Kreditinstitut,
+
+b) das CRR-Kreditinstitut mit der größten Bilanzsumme oder
+
+c) das Große Wertpapierinstitut mit der größten Bilanzsumme, wenn die Gruppe keine CRR-Kreditinstitute umfasst.
 
 (2) Sind dem Mutterunternehmen in den Fällen des Absatzes 1 Nummer 2 und 4 Buchstabe b CRR-Kreditinstitute mit Sitz in verschiedenen Mitgliedstaaten des Europäischen Wirtschaftsraums nachgeordnet, ist die Bundesanstalt für die Aufsicht auf zusammengefasster Basis zuständig, wenn die Gesamtbilanzsumme der nachgeordneten CRR-Kreditinstitute, für deren Beaufsichtigung auf Einzelebene sie nach diesem Gesetz zuständig ist, die Gesamtbilanzsumme der jeweils von den sonstigen zuständigen Behörden auf Einzelebene beaufsichtigten nachgeordneten CRR-Kreditinstituten übersteigt. Sind dem Mutterunternehmen in den Fällen des Absatzes 1 Nummer 4 Buchstabe c Wertpapierinstitute mit Sitz in verschiedenen Mitgliedstaaten des Europäischen Wirtschaftsraums nachgeordnet, ist die Bundesanstalt für die Aufsicht auf zusammengefasster Basis zuständig, wenn die zusammengefasste Bilanzsumme der nachgeordneten Wertpapierinstitute, für deren Beaufsichtigung sie zuständig ist, die zusammengefasste Bilanzsumme der jeweils von den sonstigen zuständigen Behörden auf Einzelebene beaufsichtigten nachgeordneten Wertpapierinstitute übersteigt.
 
@@ -1086,6 +1953,8 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 2. um eine fortlaufende Überwachung auf zusammengefasster Basis durch dieselbe zuständige Stelle zu gewährleisten, wenn Institutsgruppen, Finanzholding-Gruppen oder gemischte Finanzholding-Gruppen von der zuständigen Stelle des anderen Staates des Europäischen Wirtschaftsraums auf zusammengefasster Basis gemäß der Verordnung (EU) Nr. 575/2013 beaufsichtigt werden.
 
+Die Bundesanstalt stellt in diesen Fällen das übergeordnete Unternehmen widerruflich von den Vorschriften dieses Gesetzes über die Beaufsichtigung auf zusammengefasster Basis frei. Vor der Freistellung und der Übertragung der Zuständigkeit ist das übergeordnete Unternehmen anzuhören. Die Europäische Kommission und die Europäische Bankenaufsichtsbehörde sind unverzüglich über den Abschluss und den Inhalt entsprechender Vereinbarungen zu unterrichten.
+
 (2) Übernimmt die Bundesanstalt auf Grund einer Übereinkunft mit einer zuständigen Stelle innerhalb des Europäischen Wirtschaftsraums die Aufsicht auf zusammengefasster Basis über eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe, kann sie ein Institut der Gruppe mit Sitz im Inland als übergeordnetes Unternehmen bestimmen. § 10a gilt entsprechend.
 
 (3) Die Bundesanstalt kann nach Maßgabe des Artikels 28 der Verordnung (EU) Nr. 1093/2010 die Zuständigkeit für die Beaufsichtigung eines Instituts, für dessen Zulassung sie zuständig ist, widerruflich auf eine andere zuständige Stelle innerhalb des Europäischen Wirtschaftsraums übertragen, wenn das Institut Tochterunternehmen eines Instituts ist, für dessen Zulassung und Beaufsichtigung diese zuständige Stelle nach Maßgabe der Verordnung (EU) Nr. 575/2013 zuständig ist. Vor der Übertragung der Zuständigkeit ist dieses Institut anzuhören. Die Europäische Bankenaufsichtsbehörde ist über das Bestehen und den Inhalt dieser Vereinbarungen zu unterrichten.
@@ -1094,7 +1963,7 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 
 ### § 8e — Aufsichtskollegien
 
-(1) Ist die Bundesanstalt für die Aufsicht auf zusammengefasster Basis über eine Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe zuständig, richtet sie Aufsichtskollegien ein. Ziel der Einrichtung von Aufsichtskollegien ist es, die Aufgabenwahrnehmung nach § 8 Absatz 7
+(1) Ist die Bundesanstalt für die Aufsicht auf zusammengefasster Basis über eine Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe zuständig, richtet sie Aufsichtskollegien ein. Ziel der Einrichtung von Aufsichtskollegien ist es, die Aufgabenwahrnehmung nach § 8 Absatz 7, § 8a und den Bestimmungen der Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 3 zu erleichtern und eine angemessene Zusammenarbeit mit den zuständigen Stellen im Europäischen Wirtschaftsraum, zu denen auch die Europäische Bankenaufsichtsbehörde gehört, sowie mit den zuständigen Stellen in Drittstaaten zu gewährleisten. Die Aufsichtskollegien dienen
 
 1. dem Austausch von Informationen,
 
@@ -1129,6 +1998,8 @@ Die Bundesanstalt arbeitet eng mit dem Europäischen Ausschuss für Systemrisike
 2. die Ergebnisse der Risikobewertungen des CRR-Kreditinstituts und
 
 3. die Entscheidungen über das erstmalige oder das weitere Verwenden interner Ansätze und über Maßnahmen nach § 6 Absatz 3, sofern sie Auswirkungen auf die bedeutende Zweigniederlassung haben.
+
+Die Bundesanstalt plant und koordiniert die Aufsichtstätigkeiten im Sinne des § 8a Absatz 1 Nummer 2 in Zusammenarbeit mit den zuständigen Stellen im Sinne von Satz 1.
 
 (2) Die Bundesanstalt hört die zuständigen Stellen im Sinne von Absatz 1 Satz 1 über Entscheidungen im Hinblick auf den institutseigenen Plan zur Wiederherstellung der Liquidität an, wenn dies für Liquiditätsrisiken in Zusammenhang mit der Währung des Aufnahmemitgliedstaates oder des Staates des Europäischen Wirtschaftsraums relevant ist. Unterlässt sie dies oder hält die Bundesanstalt an ihrer Auffassung fest, kann die zuständige Stelle die Europäische Bankenaufsichtsbehörde nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 um Hilfe ersuchen.
 
@@ -1202,6 +2073,20 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 25. natürliche oder juristische Personen, die als Sonderbeauftragte nach § 45c, als Abwickler nach § 37 Absatz 1 Satz 2 oder § 38 Absatz 2 Satz 2 oder 3 oder als Treuhänder nach § 2c Absatz 2 Satz 2 oder in einem vergleichbaren Verhältnis tätig werden; das Gleiche gilt für die Informationsweitergabe an diesen Personenkreis, die im Rahmen der Anbahnung einer Beauftragung oder Bestellung notwendig ist,
 
+soweit diese Stellen oder Personen die Informationen zur Erfüllung ihrer Aufgaben oder zur Prüfung, ob sie eine der in Nummer 25 genannten Aufgaben ausüben können, benötigen. Für die bei den in Satz 5 Nummer 1 bis 11, 13 bis 19, 21, 23 und 25 genannten Stellen oder Personen beschäftigten Personen und die von diesen Stellen oder Personen beauftragten Personen sowie für die Mitglieder der in Satz 5 Nummer 12 und 19 genannten Ausschüsse gilt die Verschwiegenheitspflicht nach Satz 1 entsprechend. Befindet sich eine in Satz 5 Nummer 1 bis 11, 16 bis 18, 21 und 22 genannte Stelle in einem anderen Staat, so dürfen die Tatsachen nur weitergegeben werden, wenn die bei dieser Stelle beschäftigten und die von dieser Stelle beauftragten Personen einer dem Satz 1 weitgehend entsprechenden Verschwiegenheitspflicht unterliegen. Die ausländische Stelle ist darauf hinzuweisen, daß sie Informationen nur zu dem Zweck verarbeiten darf, zu deren Erfüllung sie ihr übermittelt werden. Eine Weitergabe an die in Satz 5 Nummer 16 und 17 genannten Stellen darf nur erfolgen, wenn
+
+1. die Anfrage unter Berücksichtigung der übertragenen spezifischen Aufgaben hinreichend begründet und hinreichend genau in Bezug auf Art, Umfang und Format der angeforderten Informationen und in Bezug auf die Mittel für deren Übermittlung ist,
+
+2. die angeforderten Informationen
+
+a) unbedingt erforderlich sind, damit die anfragende Stelle ihre spezifischen Aufgaben wahrnehmen kann, und
+
+b) nicht über die der anfragenden Stelle übertragenen gesetzlichen Aufgaben hinausgehen und
+
+3. die Informationen ausschließlich den Personen übermittelt werden, die bei der anfragenden Stelle unmittelbar mit der Wahrnehmung der spezifischen Aufgabe befasst sind, für deren Erfüllung die angeforderten Informationen unbedingt erforderlich sind.
+
+Andere Informationen als aggregierte und anonymisierte Informationen dürfen mit den in Satz 5 Nummer 16 und 17 genannten Stellen nur in den Räumlichkeiten der Aufsichtsbehörde und der Deutschen Bundesbank ausgetauscht werden. Informationen, die aus einem anderen Staat stammen, dürfen nur mit ausdrücklicher Zustimmung der zuständigen Stellen, die diese Informationen mitgeteilt haben, und nur für solche Zwecke weitergegeben werden, denen diese Stellen zugestimmt haben.
+
 (2) Ein unbefugtes Offenbaren oder Verwerten von Tatsachen im Sinne des Absatzes 1 Satz 1 liegt nicht vor, wenn die Ergebnisse von im Einklang mit Artikel 100 der Richtlinie 2013/36/EU oder Artikel 32 der Verordnung (EU) Nr. 1093/2010 in der jeweils geltenden Fassung durchgeführten Stresstests veröffentlicht oder der Europäischen Bankenaufsichtsbehörde zur Veröffentlichung EU-weiter Stresstestergebnisse übermittelt werden.
 
 (2a) Ein unbefugtes Offenbaren oder Verwerten von Tatsachen im Sinne des Absatzes 1 Satz 1 liegt nicht vor, soweit Informationen im Einklang mit § 5 Absatz 5 und 6 der Insolvenzordnung zugänglich gemacht werden.
@@ -1210,11 +2095,15 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 (4) Tritt eine Krisensituation ein, so kann die Bundesanstalt zu Aufsichtszwecken Tatsachen auch an die zuständigen Stellen in anderen Staaten weitergeben.
 
-(5) Die §§ 93, 97 und 105 Absatz 1, § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung gelten für die in Absatz 1 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat sowie eines damit zusammenhängenden Besteuerungsverfahrens benötigen. Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
+(5) Die §§ 93, 97 und 105 Absatz 1, § 111 Absatz 5 in Verbindung mit § 105 Absatz 1 sowie § 116 Absatz 1 der Abgabenordnung gelten für die in Absatz 1 bezeichneten Personen nur, soweit die Finanzbehörden die Kenntnisse für die Durchführung eines Verfahrens wegen einer Steuerstraftat oder eines Besteuerungsverfahrens benötigen, es sei denn, der Weitergabe der Informationen stehen andere Vorschriften entgegen. Die in Satz 1 genannten Vorschriften sind jedoch nicht anzuwenden, soweit Tatsachen betroffen sind,
 
-1. die den in Absatz 1 Satz 1 oder Satz 3 bezeichneten Personen durch die zuständige Aufsichtsstelle eines anderen Staates oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind oder
+1. die den in Absatz 1 Satz 1 oder Satz 3 bezeichneten Personen durch die zuständige Aufsichtsstelle eines anderen Staates oder durch von dieser Stelle beauftragte Personen mitgeteilt worden sind,
 
-2. von denen bei der Bundesanstalt beschäftigte Personen dadurch Kenntnis erlangen, dass sie an der Aufsicht über direkt von der Europäischen Zentralbank beaufsichtigte Institute mitwirken, insbesondere in gemeinsamen Aufsichtsteams nach Artikel 2 Nummer 6 der Verordnung (EU) Nr. 468/2014 der Europäischen Zentralbank, und die nach den Regeln der Europäischen Zentralbank geheim sind.
+2. von denen bei der Bundesanstalt beschäftigte Personen dadurch Kenntnis erlangen, dass sie an der Aufsicht über direkt von der Europäischen Zentralbank beaufsichtigte Institute mitwirken, insbesondere in gemeinsamen Aufsichtsteams nach Artikel 2 Nummer 6 der Verordnung (EU) Nr. 468/2014 der Europäischen Zentralbank, und die nach den Regeln der Europäischen Zentralbank geheim sind oder
+
+3. die der Bundesanstalt von der Deutschen Bundesbank nach § 7 Absatz 3 Satz 2 zur Verfügung gestellt worden sind und die der Geheimhaltung nach § 16 des Bundesstatistikgesetzes unterliegen.
+
+> (+++ § 9: Zur Geltung vgl. § 53o Abs. 3 +++) (+++ § 9 Abs. 1 Satz 5, 6 u. Abs. 2: Zur Geltung vgl. § 24c Abs. 3 Satz 8 +++) (+++ § 9: Zur Anwendung vgl. § 8 Satz 2 KAGB +++) (+++ § 9: Zur Anwendung vgl. § 53 Abs. 3 Satz 2 EinSiG +++) (+++ § 9: Zur Geltung vgl. § 6 Satz 3 ZAG 2018 +++) (+++ § 9 (außer Abs. 1 Satz 4 Nr. 7, 9 bis 11 u. 16 bis 18): Zur Geltung vgl. § 9 Abs. 3 KfWV +++)
 
 ## 1.: Eigenmittel und Liquidität
 
@@ -1230,7 +2119,19 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 4. nähere Bestimmungen zur Überprüfung der Anforderungen an interne Ansätze durch die Aufsichtsbehörde, insbesondere zu Eignungs- und Nachschauprüfungen,
 
-5. nähere Bestimmungen zur a)Anordnung und Ermittlung der Quote für den antizyklischen Kapitalpuffer nach § 10d, insbesondere zur Bestimmung eines Puffer-Richtwerts, zum Verfahren der Anerkennung antizyklischer Kapitalpuffer von Staaten des Europäischen Wirtschaftsraums und Drittstaaten, zu den Veröffentlichungspflichten der Bundesanstalt und zur Berechnung der institutsspezifischen Kapitalpufferquote,b)Anordnung und Ermittlung der Quote für den Kapitalpuffer für systemische Risiken nach § 10e, insbesondere zur Berücksichtigung systemischer oder makroprudenzieller Risiken, zur Bestimmung der zu berücksichtigenden Risikopositionen und deren Belegenheit und zum Verfahren der Anerkennung der Kapitalpuffer für systemische Risiken von Staaten des Europäischen Wirtschaftsraums und Drittstaaten,c)Anordnung und Ermittlung der Quote für den Kapitalpuffer für global systemrelevante Institute nach § 10f, insbesondere zur Bestimmung der global systemrelevanten Institute und deren Zuordnung zu Größenklassen, zur Herauf- und Herabstufung zwischen den Größenklassen sowie zur Veröffentlichung der der quantitativen Analyse zugrunde liegenden Indikatoren,d)Anordnung und Ermittlung der Quote für den Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g, insbesondere zur Bestimmung der anderweitig systemrelevanten Institute und zur Festlegung der Quote auf Einzelinstitutsebene, konsolidierter oder teilkonsolidierter Ebene,e)Höhe und zu den näheren Einzelheiten der Berechnung des maximal ausschüttungsfähigen Betrags für die kombinierte Kapitalpufferanforderung nach § 10i,f)Höhe und zu den näheren Einzelheiten der Berechnung des maximal ausschüttungsfähigen Betrags für die Anforderung an den Puffer der Verschuldungsquote nach § 10j, Anordnung und Ermittlung der Quote für den antizyklischen Kapitalpuffer nach § 10d, insbesondere zur Bestimmung eines Puffer-Richtwerts, zum Verfahren der Anerkennung antizyklischer Kapitalpuffer von Staaten des Europäischen Wirtschaftsraums und Drittstaaten, zu den Veröffentlichungspflichten der Bundesanstalt und zur Berechnung der institutsspezifischen Kapitalpufferquote, Anordnung und Ermittlung der Quote für den Kapitalpuffer für systemische Risiken nach § 10e, insbesondere zur Berücksichtigung systemischer oder makroprudenzieller Risiken, zur Bestimmung der zu berücksichtigenden Risikopositionen und deren Belegenheit und zum Verfahren der Anerkennung der Kapitalpuffer für systemische Risiken von Staaten des Europäischen Wirtschaftsraums und Drittstaaten, Anordnung und Ermittlung der Quote für den Kapitalpuffer für global systemrelevante Institute nach § 10f, insbesondere zur Bestimmung der global systemrelevanten Institute und deren Zuordnung zu Größenklassen, zur Herauf- und Herabstufung zwischen den Größenklassen sowie zur Veröffentlichung der der quantitativen Analyse zugrunde liegenden Indikatoren, Anordnung und Ermittlung der Quote für den Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g, insbesondere zur Bestimmung der anderweitig systemrelevanten Institute und zur Festlegung der Quote auf Einzelinstitutsebene, konsolidierter oder teilkonsolidierter Ebene, Höhe und zu den näheren Einzelheiten der Berechnung des maximal ausschüttungsfähigen Betrags für die kombinierte Kapitalpufferanforderung nach § 10i, Höhe und zu den näheren Einzelheiten der Berechnung des maximal ausschüttungsfähigen Betrags für die Anforderung an den Puffer der Verschuldungsquote nach § 10j,
+5. nähere Bestimmungen zur
+
+a) Anordnung und Ermittlung der Quote für den antizyklischen Kapitalpuffer nach § 10d, insbesondere zur Bestimmung eines Puffer-Richtwerts, zum Verfahren der Anerkennung antizyklischer Kapitalpuffer von Staaten des Europäischen Wirtschaftsraums und Drittstaaten, zu den Veröffentlichungspflichten der Bundesanstalt und zur Berechnung der institutsspezifischen Kapitalpufferquote,
+
+b) Anordnung und Ermittlung der Quote für den Kapitalpuffer für systemische Risiken nach § 10e, insbesondere zur Berücksichtigung systemischer oder makroprudenzieller Risiken, zur Bestimmung der zu berücksichtigenden Risikopositionen und deren Belegenheit und zum Verfahren der Anerkennung der Kapitalpuffer für systemische Risiken von Staaten des Europäischen Wirtschaftsraums und Drittstaaten,
+
+c) Anordnung und Ermittlung der Quote für den Kapitalpuffer für global systemrelevante Institute nach § 10f, insbesondere zur Bestimmung der global systemrelevanten Institute und deren Zuordnung zu Größenklassen, zur Herauf- und Herabstufung zwischen den Größenklassen sowie zur Veröffentlichung der der quantitativen Analyse zugrunde liegenden Indikatoren,
+
+d) Anordnung und Ermittlung der Quote für den Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g, insbesondere zur Bestimmung der anderweitig systemrelevanten Institute und zur Festlegung der Quote auf Einzelinstitutsebene, konsolidierter oder teilkonsolidierter Ebene,
+
+e) Höhe und zu den näheren Einzelheiten der Berechnung des maximal ausschüttungsfähigen Betrags für die kombinierte Kapitalpufferanforderung nach § 10i,
+
+f) Höhe und zu den näheren Einzelheiten der Berechnung des maximal ausschüttungsfähigen Betrags für die Anforderung an den Puffer der Verschuldungsquote nach § 10j,
 
 6. nähere Bestimmungen zur Festsetzung der Prozentsätze und Faktoren nach Artikel 465 Absatz 2, Artikel 467 Absatz 3, Artikel 468 Absatz 3, Artikel 478 Absatz 3, Artikel 479 Absatz 4, Artikel 480 Absatz 3, Artikel 481 Absatz 5 und Artikel 486 Absatz 6 der Verordnung (EU) Nr. 575/2013,
 
@@ -1242,6 +2143,8 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 10. die Pflicht der CRR-Institute zur Offenlegung der in § 26a Absatz 1 Satz 2 genannten Angaben auf konsolidierter Ebene sowie der Kapitalrendite nach § 26a Absatz 1 Satz 4, einschließlich des Gegenstands der Offenlegungsanforderung, sowie des Mediums, des Übermittlungsweges, der Häufigkeit der Offenlegung und den Umfang der nach § 26a Absatz 1 Satz 5 vertraulich an die Europäische Kommission zu übermittelnden Daten.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute zu hören.
+
 (2) Institute dürfen personenbezogene Daten ihrer Kunden, von Personen, mit denen sie Vertragsverhandlungen über Adressenausfallrisiken begründende Geschäfte aufnehmen, sowie von Personen, die für die Erfüllung eines Adressenausfallrisikos einstehen sollen, für die Zwecke der Verordnung (EU) Nr. 575/2013 und der nach Absatz 1 Satz 1 zu erlassenden Rechtsverordnung verarbeiten, soweit
 
 1. diese Daten unter Zugrundelegung eines wissenschaftlich anerkannten mathematisch-statistischen Verfahrens nachweisbar für die Bestimmung und Berücksichtigung von Adressenausfallrisiken erheblich sind,
@@ -1250,11 +2153,35 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 3. es sich nicht um Angaben zur Staatsangehörigkeit oder um besondere Kategorien personenbezogener Daten nach Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 handelt.
 
+Betriebs- und Geschäftsgeheimnisse stehen personenbezogenen Daten gleich. Zur Entwicklung und Weiterentwicklung der Ratingsysteme dürfen abweichend von Satz 1 Nummer 1 auch Daten verarbeitet werden, die bei nachvollziehbarer wirtschaftlicher Betrachtungsweise für die Bestimmung und Berücksichtigung von Adressenausfallrisiken erheblich sein können. Für die Bestimmung und Berücksichtigung von Adressenausfallrisiken können insbesondere Daten erheblich sein, die den folgenden Kategorien angehören oder aus Daten der folgenden Kategorien gewonnen worden sind:
+
+1. Einkommens-, Vermögens- und Beschäftigungsverhältnisse sowie die sonstigen wirtschaftlichen Verhältnisse, insbesondere Art, Umfang und Wirtschaftlichkeit der Geschäftstätigkeit der betroffenen Person,
+
+2. Zahlungsverhalten und Vertragstreue der betroffenen Person,
+
+3. vollstreckbare Forderungen sowie Zwangsvollstreckungsverfahren und ‑maßnahmen gegen die betroffene Person,
+
+4. Insolvenzverfahren über das Vermögen der betroffenen Person, sofern diese eröffnet worden sind oder die Eröffnung beantragt worden ist.
+
+Diese Daten dürfen erhoben werden
+
+1. bei der betroffenen Person,
+
+2. bei Instituten, die derselben Institutsgruppe angehören,
+
+3. bei Ratingagenturen und Auskunfteien und
+
+4. aus allgemein zugänglichen Quellen.
+
+Institute dürfen anderen Instituten derselben Institutsgruppe und in pseudonymisierter Form auch von den mit dem Aufbau und Betrieb einschließlich der Entwicklung und Weiterentwicklung von Ratingsystemen beauftragten Dienstleistern nach Satz 1 erhobene personenbezogene Daten übermitteln, soweit dies zum Aufbau und Betrieb einschließlich der Entwicklung und Weiterentwicklung von internen Ratingsystemen für die Schätzung von Risikoparametern des Adressenausfallrisikos erforderlich ist.
+
 (3) Die Aufsichtsbehörde kann anordnen, dass ein Institut, eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe Eigenmittelanforderungen in Bezug auf nicht durch Artikel 1 der Verordnung (EU) Nr. 575/2013 erfasste Risiken und Risikoelemente einhalten muss, die über die Eigenmittelanforderungen nach der Verordnung (EU) Nr. 575/2013 sowie die zusätzliche Eigenmittelanforderung nach § 6c und nach einer nach Absatz 1 erlassenen Rechtsverordnung hinausgehen. Die Aufsichtsbehörde kann zusätzliche Eigenmittelanforderungen nach Satz 1 insbesondere anordnen,
 
 1. um einer besonderen Geschäftssituation des Instituts, der Institutsgruppe, der Finanzholding-Gruppe oder der gemischten Finanzholding-Gruppe, etwa bei Aufnahme der Geschäftstätigkeit, Rechnung zu tragen oder
 
 2. wenn das Institut, die Institutsgruppe, die Finanzholding-Gruppe oder die gemischte Finanzholding-Gruppe nicht über eine ordnungsgemäße Geschäftsorganisation im Sinne des § 25a Absatz 1 verfügt.
+
+Bei Instituten, für die Aufsichtskollegien nach § 8e eingerichtet sind, berücksichtigt die Aufsichtsbehörde bei der Entscheidung über eine Anordnung nach Satz 1 die Einschätzungen des jeweiligen Aufsichtskollegiums.
 
 (3a) Hat ein Institut eine Verbriefung mehr als einmal stillschweigend unterstützt, so ordnet die Aufsichtsbehörde an, dass der wesentliche Risikotransfer für sämtliche Verbriefungen, für die das Institut als Originator gilt, zur Berücksichtigung zu erwartender weiterer stillschweigender Unterstützungen nicht oder nur teilweise bei der Berechnung der erforderlichen Eigenmittel anerkannt wird.
 
@@ -1263,6 +2190,8 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 1. um einer drohenden Störung der Funktionsfähigkeit des Finanzmarktes oder einer Gefahr für die Finanzmarktstabilität entgegenzuwirken und
 
 2. um erhebliche negative Auswirkungen auf andere Unternehmen des Finanzsektors sowie auf das allgemeine Vertrauen der Einleger und anderer Marktteilnehmer in ein funktionsfähiges Finanzsystem zu vermeiden.
+
+Eine drohende Störung der Funktionsfähigkeit des Finanzmarktes kann insbesondere dann gegeben sein, wenn auf Grund außergewöhnlicher Marktverhältnisse die Refinanzierungsfähigkeit mehrerer für den Finanzmarkt relevanter Institute beeinträchtigt zu werden droht. Soweit sie Aufsichtsbehörde ist, kann die Bundesanstalt in diesem Fall die Beurteilung der Angemessenheit der Eigenmittel nach von der Verordnung (EU) Nr. 575/2013 und von der Rechtsverordnung nach Absatz 1 abweichenden Maßstäben vornehmen, die diesen besonderen Marktverhältnissen Rechnung tragen. Zusätzliche Eigenmittel können insbesondere im Rahmen eines abgestimmten Vorgehens auf Ebene der Europäischen Union zur Stärkung des Vertrauens in die Widerstandsfähigkeit des europäischen Bankensektors und zur Abwehr einer drohenden Gefahr für die Finanzmarktstabilität in Europa verlangt werden. Bei der Festlegung von Höhe und maßgeblicher Zusammensetzung der zusätzlichen Eigenmittel und des maßgeblichen Zeitpunktes für die Einhaltung der erhöhten Eigenmittelanforderungen berücksichtigt die Bundesanstalt die Standards, auf deren Anwendung sich die zuständigen europäischen Stellen im Rahmen eines abgestimmten Vorgehens auf Unionsebene verständigt haben. In diesem Rahmen kann die Bundesanstalt verlangen, dass die Institute in einem Plan nachvollziehbar darlegen, durch welche Maßnahmen sie die erhöhten Eigenmittelanforderungen zu dem von der Bundesanstalt nach Satz 5 festgelegten Zeitpunkt einhalten werden. Soweit der Plan die Belange des Finanzmarktstabilisierungsfonds im Sinne des § 1 des Stabilisierungsfondsgesetzes berührt, erfolgt die Beurteilung des Plans im Einvernehmen mit dem Lenkungsausschuss nach § 4 Absatz 1 Satz 2 des Stabilisierungsfondsgesetzes (Lenkungsausschuss). Die Bundesanstalt kann die kurzfristige Nachbesserung des vorgelegten Plans verlangen, wenn sie die angegebenen Maßnahmen und Umsetzungsfristen für nicht ausreichend hält oder das Institut sie nicht einhält. In diesem Fall haben die Institute auch die Möglichkeit eines Antrags auf Stabilisierungsmaßnahmen nach dem Stabilisierungsfondsgesetz zu prüfen, wenn keine alternativen Maßnahmen zur Verfügung stehen. Sofern nach Feststellung der Bundesanstalt im Einvernehmen mit dem Lenkungsausschuss keine oder nur eine unzureichende Nachbesserung des Plans erfolgt ist, kann die Bundesanstalt einen Sonderbeauftragten im Sinne des § 45c Absatz 1 bestellen und ihn mit der Aufgabe nach § 45c Absatz 2 Nummer 7a beauftragen. Zudem kann sie anordnen, dass Entnahmen durch die Inhaber oder Gesellschafter, die Ausschüttung von Gewinnen und die Auszahlung variabler Vergütungsbestandteile nicht zulässig sind, solange die angeordneten erhöhten Eigenmittelanforderungen nicht erreicht sind. Entgegenstehende Beschlüsse über die Gewinnausschüttung sind nichtig; aus entgegenstehenden Regelungen in Verträgen können keine Rechte hergeleitet werden.
 
 (5) § 309 Nummer 3, die §§ 313, 314, 489, 490, 724 Absatz 2 sowie die §§ 725, 726 und 731 des Bürgerlichen Gesetzbuchs, § 131 Absatz 2 und 5 Satz 2 sowie die §§ 132, 133 und 139 des Handelsgesetzbuchs und die §§ 254, 297 Absatz 1, § 304 Absatz 4 und § 305 Absatz 5 Satz 4 des Aktiengesetzes sind nicht anzuwenden, wenn Zweck einer Kapitalüberlassung die Überlassung von Eigenmitteln im Sinne des Artikels 72 der Verordnung (EU) Nr. 575/2013 ist. § 309 Nummer 3 des Bürgerlichen Gesetzbuchs findet auch keine Anwendung auf Verbindlichkeiten des Instituts, welche die Voraussetzungen des Artikels 12 Absatz 16 Satz 1 der Verordnung (EU) Nr. 806/2014 des Europäischen Parlaments und des Rates vom 15. Juli 2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010 (ABl. L 225 vom 30.7.2014, S. 1; L 101 vom 18.4.2015, S. 62) mit Ausnahme von dessen Buchstaben d oder des § 49 Absatz 2 des Sanierungs- und Abwicklungsgesetzes mit Ausnahme von dessen Nummer 4 erfüllen und eine Mindestlaufzeit von einem Jahr haben. Die §§ 313, 314 und 490 Absatz 1 des Bürgerlichen Gesetzbuchs finden auf Verträge, die Verbindlichkeiten des Instituts begründen, welche die Voraussetzungen des Artikels 12 Absatz 16 Satz 1 der Verordnung (EU) Nr. 806/2014 mit Ausnahme von dessen Buchstaben d oder des § 49 Absatz 2 des Sanierungs- und Abwicklungsgesetzes mit Ausnahme von dessen Nummer 4 erfüllen und eine Mindestlaufzeit von einem Jahr haben, während der vereinbarten Laufzeit keine Anwendung. Kündigt ein stiller Gesellschafter, der sich am Handelsgewerbe eines Instituts mit einer Vermögenseinlage beteiligt, welche die in Satz 3 genannten Voraussetzungen erfüllt und eine Mindestlaufzeit von einem Jahr hat, die Gesellschaft oder seine Beteiligung außerordentlich, so wird der gesetzliche oder vertragliche Abfindungs- oder Auszahlungsanspruch nicht vor Ablauf der vereinbarten Laufzeit fällig.
 
@@ -1278,13 +2207,21 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 (9) Ein Institut darf für die Berechnung des Standard-Gesamtrisikobetrags des Unternehmens (S-TREA) die Risikogewichte nach Artikel 465 Absatz 5 und 9 der Verordnung (EU) Nr. 575/2013 für die dort bezeichneten Risikopositionen anwenden, wenn für das Institut die dort dafür festgelegten Voraussetzungen erfüllt sind.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ § 10: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 7b, Abs. 9a Satz 1, Abs. 9e +++) (+++ § 10 Abs. 1 bis 8: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++) (+++ § 10 Abs. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 1a +++) (+++ §§ 10 u. 12a: Zur Anwendung vgl. § 3 Nr. 1 KfWV +++)
+
 ### § 10a — Ermittlung der Eigenmittelausstattung von Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen; Verordnungsermächtigung
 
 (1) Eine Institutsgruppe besteht aus einem übergeordneten Unternehmen und einem oder mehreren nachgeordneten Unternehmen. Übergeordnete Unternehmen sind CRR-Kreditinstitute oder Große Wertpapierinstitute im Sinne des § 2 Absatz 18 des Wertpapierinstitutsgesetzes, die nach Artikel 11 der Verordnung (EU) Nr. 575/2013 die Konsolidierung vorzunehmen haben, sowie Institute, die nach § 1a in Verbindung mit Artikel 11 der Verordnung (EU) Nr. 575/2013 die Konsolidierung vorzunehmen haben. Nachgeordnete Unternehmen sind Unternehmen, die nach Artikel 18 der Verordnung (EU) Nr. 575/2013 zu konsolidieren sind oder freiwillig konsolidiert werden; Institute, die nach § 1a als CRR-Kreditinstitute gelten und die nicht ausschließlich über eine Erlaubnis verfügen, die Tätigkeit einer zentralen Gegenpartei im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 auszuüben, gelten hierbei als Institute im Sinne des Artikels 18 der Verordnung (EU) Nr. 575/2013. Abweichend von Satz 2 kann die Bundesanstalt auf Antrag des übergeordneten Unternehmens ein anderes gruppenangehöriges Institut als übergeordnetes Unternehmen bestimmen; das gruppenangehörige Institut ist vorab anzuhören. Erfüllt bei wechselseitigen Beteiligungen kein Unternehmen der Institutsgruppe die Voraussetzungen des Satzes 2, bestimmt die Bundesanstalt das übergeordnete Unternehmen der Gruppe. Ist das übergeordnete Unternehmen ein Kreditinstitut, das ausschließlich über eine Erlaubnis verfügt, die Tätigkeit einer zentralen Gegenpartei im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 auszuüben, oder ein Finanzdienstleistungsinstitut, das ausschließlich Finanzdienstleistungen im Sinne von § 1 Absatz 1a Satz 2 Nummer 9 oder 10 erbringt, besteht nur dann eine Institutsgruppe im Sinne dieser Vorschrift, wenn ihm mindestens ein CRR-Kreditinstitut mit Sitz im Inland als Tochterunternehmen nachgeordnet ist.
 
 (2) Eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe besteht aus einem übergeordneten Unternehmen und einem oder mehreren nachgeordneten Unternehmen. Übergeordnetes Unternehmen ist das Unternehmen, das nach Artikel 11 der Verordnung (EU) Nr. 575/2013 die Konsolidierung vorzunehmen hat. Nachgeordnete Unternehmen sind Unternehmen, die nach Artikel 18 der Verordnung (EU) Nr. 575/2013 zu konsolidieren sind oder freiwillig konsolidiert werden. Institute, die nach § 1a als CRR-Kreditinstitute gelten und die nicht ausschließlich über eine Erlaubnis verfügen, die Tätigkeit einer zentralen Gegenpartei im Sinne des § 1 Absatz 1 Satz 2 Nummer 12 auszuüben, gelten hierbei als Institute im Sinne des Artikels 18 der Verordnung (EU) Nr. 575/2013. Die Bundesanstalt hat gegenüber einem übergeordneten Unternehmen nach Satz 2 und seinen Organen alle Befugnisse, die ihr gegenüber einem Institut als übergeordnetem Unternehmen und dessen Organen zustehen.
 
-(3) (weggefallen)
+(3) Die nach § 2f Absatz 1 zuständige Aufsichtsbehörde kann Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften, die von ihr nach § 2f Absatz 4 Satz 1 von der Zulassungspflicht nach § 2f Absatz 1 befreit wurden, im Einzelfall unter Beachtung des § 2f Absatz 8 aus dem Konsolidierungskreis nach diesem Gesetz und der Verordnung (EU) Nr. 575/2013 ausnehmen, wenn
+
+1. die Ausnahme nicht die Wirksamkeit der Beaufsichtigung des Tochterkreditinstituts oder der Gruppe beeinträchtigt,
+
+2. die Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft keine anderen Beteiligungen hält als die Beteiligung an dem Tochterkreditinstitut oder der zwischengeschalteten Mutterfinanzholding-Gesellschaft oder zwischengeschalteten gemischten Mutterfinanzholding-Gesellschaft, die das Tochterkreditinstitut kontrolliert, und
+
+3. die Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft nicht in erheblichem Umfang auf Verschuldung zurückgreift und keine Risikopositionen hat, die nicht mit ihrem Eigentum an dem Tochterkreditinstitut oder der zwischengeschalteten Mutterfinanzholding-Gesellschaft oder zwischengeschalteten gemischten Mutterfinanzholding-Gesellschaft, die das Tochterkreditinstitut kontrolliert, verbunden sind.
 
 (4) Zur Ermittlung der Angemessenheit der Eigenmittel nach den Artikeln 92 bis 386 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung auf konsolidierter Ebene und zur Begrenzung der Großkreditrisiken nach den Artikeln 387 bis 403 der Verordnung (EU) Nr. 575/2013 haben die übergeordneten Unternehmen jeweils die Eigenmittel und die maßgeblichen Risikopositionen der Gruppe zusammenzufassen. Von den nach Satz 1 zusammenzufassenden Eigenmitteln sind die auf gruppenangehörige Unternehmen entfallenden Buchwerte der Kapitalinstrumente gemäß Artikel 26 Absatz 1 Buchstabe a, Artikel 51 Buchstabe a und Artikel 62 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung abzuziehen. Bei Beteiligungen, die über nicht gruppenangehörige Unternehmen vermittelt werden, sind solche Buchwerte jeweils quotal in Höhe desjenigen Anteils abzuziehen, der der durchgerechneten Kapitalbeteiligung entspricht. Ist der Buchwert einer Beteiligung höher als der nach Satz 1 unter Eigenmitteln zusammenzufassende Teil der Posten des harten Kernkapitals nach Artikel 26 Absatz 1 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung des nachgeordneten Unternehmens, hat das übergeordnete Unternehmen den Unterschiedsbetrag von dem harten Kernkapital gemäß Artikel 50 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung der Gruppe abzuziehen. Die Adressenausfallpositionen, die sich aus Rechtsverhältnissen zwischen gruppenangehörigen Unternehmen ergeben, sind nicht zu berücksichtigen. Bei nachgeordneten Unternehmen, die keine Tochterunternehmen sind, hat das übergeordnete Unternehmen seine Eigenmittel und die im Rahmen der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgeblichen Risikopositionen mit den Eigenmitteln und den maßgeblichen Risikopositionen der nachgeordneten Unternehmen jeweils quotal in Höhe desjenigen Anteils zusammenzufassen, der seiner Kapitalbeteiligung an dem nachgeordneten Unternehmen entspricht. Im Übrigen gelten die Sätze 2 bis 5, jeweils auch in Verbindung mit der Rechtsverordnung nach Absatz 7, entsprechend.
 
@@ -1296,6 +2233,8 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 2. die Behandlung der nach der Äquivalenzmethode bewerteten Beteiligungen bei Anwendung des Verfahrens nach Absatz 5.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute anzuhören.
+
 (7) Das übergeordnete Unternehmen hat fortwährend auf zusammengefasster Basis die Einhaltung aller Anforderungen nach diesem Gesetz oder nach der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 durch die jeweilige Gruppe sicherzustellen, insbesondere
 
 1. die Einhaltung der Anforderungen, die in den Teilen 3, 4, 6 und 7 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 festgelegt sind,
@@ -1304,9 +2243,13 @@ Die Aufsichtsbehörde meldet den zuständigen Abwicklungsbehörden
 
 3. die Erfüllung der nach § 11 Absatz 3 Satz 1 angeordneten spezifischen Liquiditätsanforderungen.
 
+Es darf jedoch zur Erfüllung seiner Verpflichtungen nach Satz 1 auf die gruppenangehörigen Unternehmen nur einwirken, soweit dem das allgemein geltende Gesellschaftsrecht nicht entgegensteht.
+
 (8) Gruppen sind von der Anwendung der Anforderungen nach den Artikeln 11 bis 23 der Verordnung (EU) Nr. 575/2013 auf zusammengefasster Basis befreit, wenn sämtliche gruppenangehörigen Institute die Artikel 92 bis 386, 429 bis 429g sowie 430 Absatz 1 Unterabsatz 1 Buchstabe a, b, e bis g und Absatz 2 bis 5 sowie die Artikel 430a und 430b der Verordnung (EU) Nr. 575/2013 nicht auf Einzelinstitutsebene anzuwenden haben, es sei denn, sie wurden nach Artikel 7 der Verordnung (EU) Nr. 575/2013 von der Anwendung der Artikel 92 bis 386, 429 bis 429g, des Artikels 430 Absatz 1 Unterabsatz 1 Buchstabe a, b, e bis g und Absatz 2 bis 5 sowie der Artikel 430a und 430b der Verordnung (EU) Nr. 575/2013 auf Einzelinstitutsebene freigestellt.
 
 (9) Für die Teilkonsolidierung gemäß Artikel 22 der Verordnung (EU) Nr. 575/2013 sind die Absätze 4 bis 8 entsprechend anzuwenden.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ § 10a: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++) (+++ § 10a: Zur Anwendung vgl. § 53d Abs. 2 Satz 2 +++) (+++ § 10a: Zur Geltung vgl. § 8c Abs. 2 Satz 2 +++) (+++ § 10a Abs. 1 u. 2: Zur Geltung ab 28.6.2021 vgl. § 11 Abs. 3 Satz 4 +++) (+++ § 10a Abs. 8: Zur Geltung vgl. § 13c Abs. 4 Satz 2 +++) (+++ §§ 10a: Zur Anwendung vgl. § 3 Nr. 3 KfWV +++)
 
 ### § 10b — Verhältnis der Kapitalpufferanforderungen zu anderen Kapitalanforderungen und zur Eigenmittelempfehlung
 
@@ -1328,11 +2271,17 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 8. Einhaltung der Eigenmittelanforderung gemäß den §§ 49 bis 51 des Sanierungs- und Abwicklungsgesetzes.
 
+Satz 1 gilt entsprechend für Institutsgruppen, Finanzholding-Gruppen und gemischte Finanzholding-Gruppen, denen mindestens ein Institut angehört, das die Anforderung nach Satz 1 auf Einzelinstitutsebene erfüllen muss, sowie für Institute im Sinne des Artikels 22 der Verordnung (EU) Nr. 575/2013.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
+
 ### § 10c — Kapitalerhaltungspuffer
 
 (1) Ein Institut muss einen aus hartem Kernkapital bestehenden Kapitalerhaltungspuffer vorhalten. Seine Höhe beträgt 2,5 Prozent des nach Artikel 92 Absatz 3 der Verordnung (EU) Nr. 575/2013 ermittelten Gesamtrisikobetrags.
 
 (2) Absatz 1 gilt entsprechend für Institutsgruppen, Finanzholding-Gruppen und gemischte Finanzholding-Gruppen, denen mindestens ein Institut angehört, das die Anforderung in Absatz 1 auf Einzelinstitutsebene erfüllen muss, sowie für Institute im Sinne des Artikels 22 der Verordnung (EU) Nr. 575/2013.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
 
 ### § 10d — Antizyklischer Kapitalpuffer
 
@@ -1362,15 +2311,21 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 (10) Das Nähere regelt die Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5 Buchstabe a.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ § 10d: Zur Nichtanwendung vgl. § 2 Abs. 9c +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
+
 ### § 10e — Kapitalpuffer für systemische Risiken
 
 (1) Die Bundesanstalt kann anordnen, dass alle Institute oder bestimmte Arten oder Gruppen von Instituten einen aus hartem Kernkapital bestehenden Kapitalpuffer für systemische Risiken vorhalten müssen. Der Kapitalpuffer für systemische Risiken kann angeordnet werden für alle Risikopositionen, die im Inland, in einem anderen Staat des Europäischen Wirtschaftsraums oder in einem Drittstaat belegen sind, oder für eine Teilgruppe dieser Risikopositionen. Die Quote wird von der Bundesanstalt in Schritten von 0,5 Prozentpunkten oder einem Vielfachen davon festgesetzt. Die Sätze 1 bis 3 gelten entsprechend für Institutsgruppen, Finanzholding-Gruppen und gemischte Finanzholding-Gruppen, denen mindestens ein CRR-Kreditinstitut angehört, das die Anforderungen nach den Sätzen 1 bis 3 auf Einzelinstitutsebene erfüllt, sowie für Kreditinstitute im Sinne des Artikels 22 der Verordnung (EU) Nr. 575/2013.
 
-(2) Der Kapitalpuffer für systemische Risiken kann angeordnet werden, um systemische oder makroprudenzielle Risiken zu vermindern oder abzuwehren, die
+(2) Der Kapitalpuffer für systemische Risiken kann angeordnet werden, um systemische oder makroprudenzielle Risiken, einschließlich solcher, die durch Umweltrisiken insbesondere aufgrund des Klimawandels verursacht oder begünstigt werden, zu vermindern oder abzuwehren, die
 
 1. zu einer Störung mit schwerwiegenden negativen Auswirkungen auf das nationale Finanzsystem und die Realwirtschaft im Inland führen können und
 
 2. nicht durch die Verordnung (EU) Nr. 575/2013 oder die Kapitalpuffer gemäß den §§ 10d, 10f und 10g abgedeckt sind.
+
+Die Anordnung darf nur erfolgen, wenn der Kapitalpuffer für systemische Risiken keine unverhältnismäßige Beeinträchtigung des Finanzsystems oder von Teilen des Finanzsystems eines anderen Staates oder des Europäischen Wirtschaftsraums insgesamt darstellt, so dass das Funktionieren des Binnenmarkts oder des Europäischen Wirtschaftsraums behindert wird. Der Kapitalpuffer für systemische Risiken ist mindestens alle zwei Jahre zu überprüfen. Für Risikopositionen, die in einem anderen Staat des Europäischen Wirtschaftsraums belegen sind, kann ein Kapitalpuffer für systemische Risiken nur angeordnet werden, sofern dies einheitlich für alle Risikopositionen, die in Staaten des Europäischen Wirtschaftsraums belegen sind, erfolgt. Davon ausgenommen sind die Fälle des Absatzes 9.
+
+(2a) Gilt ein Kapitalpuffer für systemische Risiken für den Gesamtrisikobetrag eines Instituts und unterliegt dieses Institut der Output-Floor-Eigenmitteluntergrenze, stellt die Bundesanstalt spätestens bei der Überprüfung nach Absatz 2 sicher, dass die Höhe des vorzuhaltenden Kapitalpuffers auch weiterhin angemessen ist.
 
 (3) Vor der Veröffentlichung eines Kapitalpuffers für systemische Risiken nach Absatz 7 zeigt die Bundesanstalt diese Anordnung dem Europäischen Ausschuss für Systemrisiken an. Ist ein Institut, für das ein Kapitalpuffer für systemische Risiken angeordnet wird, ein Tochterunternehmen eines Unternehmens mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums, so zeigt die Bundesanstalt die Entscheidung auch der zuständigen Behörde dieses Staates des Europäischen Wirtschaftsraums an. Betrifft die Anordnung des Kapitalpuffers für systemische Risiken in Drittstaaten belegene Risikopositionen, so zeigt die Bundesanstalt dies dem Europäischen Ausschuss für Systemrisiken ebenfalls an. Bei einem Kapitalpuffer für systemische Risiken oder einer Kombination von Kapitalpuffern für systemische Risiken, der oder die eine Höhe von 3 Prozent für jede betroffene Risikoposition nicht überschreitet, muss die Anzeige einen Monat vor der Veröffentlichung nach Absatz 7 erfolgen. Die Anzeige soll jeweils mindestens folgende Angaben enthalten:
 
@@ -1386,11 +2341,13 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 6. sofern der Kapitalpuffer für alle Risikopositionen gilt, eine Begründung, weshalb keine Überschneidung mit dem Kapitalpuffer nach § 10g gegeben ist.
 
-(4) Bei einem Kapitalpuffer für systemische Risiken oder einer Kombination von Kapitalpuffern für systemische Risiken, der oder die für eine der betroffenen Risikopositionen eine Höhe von über 3 Prozent und bis zu 5 Prozent erreicht, ersucht die Bundesanstalt im Rahmen der Anzeige nach Absatz 3 um eine Stellungnahme der Europäischen Kommission. Einen Kapitalpuffer für systemische Risiken oder eine Kombination von Kapitalpuffern für systemische Risiken nach Satz 1 für Risikopositionen, die im Inland oder in Drittstaaten belegen sind, kann die Bundesanstalt anordnen, nachdem
+(4) Bei einem Kapitalpuffer für systemische Risiken oder einer Kombination von Kapitalpuffern für systemische Risiken, der oder die für eine der betroffenen Risikopositionen eine Höhe von über 3 Prozent und bis zu 5 Prozent erreicht, ersucht die Bundesanstalt im Rahmen der Anzeige nach Absatz 3 um eine Stellungnahme der Europäischen Kommission und des Europäischen Ausschusses für Systemrisiken. Einen Kapitalpuffer für systemische Risiken oder eine Kombination von Kapitalpuffern für systemische Risiken nach Satz 1 für Risikopositionen, die im Inland oder in Drittstaaten belegen sind, kann die Bundesanstalt anordnen, nachdem
 
-1. die Europäische Kommission eine zustimmende Empfehlung abgegeben hat oder
+1. die Europäische Kommission eine zustimmende Stellungnahme abgegeben hat oder
 
-2. die Bundesanstalt, sofern die Europäische Kommission eine ablehnende Empfehlung abgegeben hat, gegenüber der Europäischen Kommission begründet hat, dass die Anordnung des Kapitalpuffers entgegen der Empfehlung der Europäischen Kommission erforderlich ist.
+2. die Bundesanstalt, sofern die Europäische Kommission eine ablehnende Stellungnahme abgegeben hat, gegenüber der Europäischen Kommission begründet hat, dass die Anordnung des Kapitalpuffers entgegen der Stellungnahme der Europäischen Kommission erforderlich ist.
+
+Sind von der Anordnung des Kapitalpuffers für systemische Risiken nach Satz 1 auch Institute betroffen, deren Mutterinstitut seinen Sitz in einem anderen Staat des Europäischen Wirtschaftsraums hat, so kann die Bundesanstalt den Kapitalpuffer für systemische Risiken nur anordnen, wenn sie in der Anzeige gemäß Absatz 3 die Europäische Kommission und den Europäischen Ausschuss für Systemrisiken um eine Stellungnahme ersucht hat. Widerspricht die zuständige Behörde eines betroffenen Staates des Europäischen Wirtschaftsraums der Anordnung des Kapitalpuffers für systemische Risiken nach Satz 1 gegenüber einem Institut, dessen Mutterinstitut seinen Sitz in diesem Staat hat, oder geben sowohl die Europäische Kommission als auch der Europäische Ausschuss für Systemrisiken ablehnende Stellungnahmen ab, so kann die Bundesanstalt die Angelegenheit der Europäischen Bankenaufsichtsbehörde zur Durchführung eines Verfahrens zur Beilegung von Meinungsverschiedenheiten nach Artikel 19 der Verordnung (EU) Nr. 1093/2010 vorlegen. Im Fall einer Vorlage nach Satz 4 setzt die Bundesanstalt die Entscheidung über die Festsetzung des Kapitalpuffers aus, bis die Europäische Bankenaufsichtsbehörde einen Beschluss gefasst hat.
 
 (5) Für einen Kapitalpuffer für systemische Risiken oder eine Kombination von Kapitalpuffern für systemische Risiken, der oder die eine Höhe von mehr als 5 Prozent für eine der betroffenen Risikopositionen erreicht, holt die Bundesanstalt die Erlaubnis der Europäischen Kommission nach Artikel 133 Absatz 12 Unterabsatz 3 der Richtlinie 2013/36/EU ein.
 
@@ -1410,6 +2367,8 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 6. die Staaten, in denen Risikopositionen belegen sind, die in die Anordnung des Kapitalpuffers für systemische Risiken einfließen.
 
+Die Veröffentlichung der Angabe nach Nummer 4 hat zu unterbleiben, wenn zu befürchten ist, dass dadurch die Stabilität der Finanzmärkte gefährdet werden könnte.
+
 (8) Für die Aufhebung oder Neufestsetzung der Anordnung eines Kapitalpuffers für systemische Risiken gelten die Absätze 6 und 7 Satz 1 und 2 entsprechend. Führt die Neufestsetzung eines Kapitalpuffers für systemische Risiken zu einer Verringerung seiner Höhe für einzelne Risikopositionen, so sind die Absätze 4 und 5 nicht anzuwenden.
 
 (9) Die Bundesanstalt kann einen Kapitalpuffer für systemische Risiken, der in einem anderen Staat des Europäischen Wirtschaftsraums angeordnet wurde, anerkennen. Hierzu ordnet sie an, dass alle Institute oder Arten oder Gruppen von Instituten den in diesem anderen Staat des Europäischen Wirtschaftsraums angeordneten Kapitalpuffer für systemische Risiken anzuwenden haben, soweit dieser sich auf Risikopositionen bezieht, die in diesem anderen Staat des Europäischen Wirtschaftsraums belegen sind. Die Absätze 6 und 7 gelten für die Anerkennung entsprechend. Bei der Entscheidung über die Anerkennung hat die Bundesanstalt die Angaben zu berücksichtigen, die von dem anderen Staat des Europäischen Wirtschaftsraums bei der Anordnung des Kapitalpuffers für systemische Risiken veröffentlicht worden sind. Die Bundesanstalt hat den Europäischen Ausschuss für Systemrisiken von der Anerkennung zu unterrichten. Für die Zwecke der Absätze 3, 4 und 5 ist die Höhe eines nach Satz 1 anerkannten Kapitalpuffers nicht zu berücksichtigen.
@@ -1419,6 +2378,8 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 (11) Erkennt die Bundesanstalt einen Kapitalpuffer für systemische Risiken, der in einem anderen Staat des Europäischen Wirtschaftsraums angeordnet wurde, gemäß Absatz 9 an, so kann dieser Kapitalpuffer für systemische Risiken zusätzlich zu einem Kapitalpuffer für systemische Risiken nach Absatz 1 gelten, sofern diese Kapitalpuffer unterschiedliche Risiken abdecken. Deckt der gemäß Absatz 9 anerkannte Kapitalpuffer dieselben Risiken ab wie der angeordnete Kapitalpuffer nach Absatz 1, ist nur der höhere Kapitalpuffer für systemische Risiken einzuhalten.
 
 (12) Das Nähere regelt eine gemäß § 10 Absatz 1 Satz 1 Nummer 5 Buchstabe b erlassene Rechtsverordnung.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
 
 ### § 10f — Kapitalpuffer für global systemrelevante Institute
 
@@ -1436,11 +2397,15 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 5. Komplexität der Gruppe.
 
+Die Institute und Finanzholding-Gesellschaften sind verpflichtet, der Bundesanstalt und der Deutschen Bundesbank die zur Durchführung der quantitativen Analyse benötigten Einzeldaten jährlich zu melden.
+
 (2a) Die Bundesanstalt führt zusätzlich mindestens jährlich eine quantitative Analyse der Institute, die nicht Tochterunternehmen eines EU-Mutterinstituts, einer EU-Mutterfinanzholding-Gesellschaft oder einer gemischten EU-Mutterfinanzholding-Gesellschaft sind, der EU-Mutterinstitute, EU-Mutterfinanzholding-Gesellschaften und gemischten EU-Mutterfinanzholding-Gesellschaften mit Sitz im Inland auf zusammengefasster Basis durch. Bei der Analyse berücksichtigt die Bundesanstalt mit jeweils gleichem Gewicht
 
 1. die in Absatz 2 Satz 3 Nummer 1 und 3 bis 5 genannten Kategorien und
 
 2. die grenzüberschreitenden Tätigkeiten der Gruppe mit Ausnahme der Tätigkeiten der Gruppe in teilnehmenden Mitgliedstaaten nach Artikel 4 der Verordnung (EU) Nr. 806/2014.
+
+Die Indikatoren für die in Satz 2 Nummer 1 genannten Kategorien entsprechen den Indikatoren, die nach Absatz 2 Satz 3 bestimmt werden. Die Institute und Finanzholding-Gesellschaften sind verpflichtet, der Bundesanstalt und der Deutschen Bundesbank die zur Durchführung der quantitativen Analyse benötigten Einzeldaten jährlich zu melden.
 
 (3) In Abhängigkeit von den Ergebnissen der quantitativen Analyse nach Absatz 2 weist die Bundesanstalt ein global systemrelevantes Institut einer von mindestens fünf Größenklassen zu. Abweichend davon kann die Bundesanstalt auf Grundlage des Ergebnisses einer ergänzenden Analyse der Systemrelevanz
 
@@ -1458,6 +2423,8 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 (6) Das Nähere regelt die Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5 Buchstabe c.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
+
 ### § 10g — Kapitalpuffer für anderweitig systemrelevante Institute
 
 (1) Die Bundesanstalt kann anordnen, dass ein anderweitig systemrelevantes Institut einen aus hartem Kernkapital bestehenden Kapitalpuffer für anderweitig systemrelevante Institute in Höhe von bis zu 3 Prozent des nach Artikel 92 Absatz 3 der Verordnung (EU) Nr. 575/2013 ermittelten Gesamtrisikobetrags auf zusammengefasster oder teilkonsolidierter Basis oder auf Einzelinstitutsebene vorhalten muss.
@@ -1474,7 +2441,7 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 4. Verflechtungen mit dem Finanzsystem.
 
-(3) Die Bundesanstalt überprüft mindestens jährlich, ob und in welcher Höhe der Kapitalpuffer für anderweitig systemrelevante Institute erforderlich ist. Dabei sind jeweils die insoweit bestehenden Vorgaben und Empfehlungen der Europäischen Bankenaufsichtsbehörde und des Europäischen Ausschusses für Systemrisiken zu beachten. Die Anordnung darf nur erfolgen, wenn der Kapitalpuffer für anderweitig systemrelevante Institute keine unverhältnismäßige Beeinträchtigung des Finanzsystems oder von Teilen des Finanzsystems eines anderen Staates oder des Europäischen Wirtschaftsraums insgesamt darstellt, so dass das Funktionieren des Binnenmarkts des Europäischen Wirtschaftsraums behindert wird.
+(3) Die Bundesanstalt überprüft mindestens jährlich, ob und in welcher Höhe der Kapitalpuffer für anderweitig systemrelevante Institute erforderlich ist. Dabei sind jeweils die insoweit bestehenden Vorgaben und Empfehlungen der Europäischen Bankenaufsichtsbehörde und des Europäischen Ausschusses für Systemrisiken zu beachten. Die Anordnung darf nur erfolgen, wenn der Kapitalpuffer für anderweitig systemrelevante Institute keine unverhältnismäßige Beeinträchtigung des Finanzsystems oder von Teilen des Finanzsystems eines anderen Staates oder des Europäischen Wirtschaftsraums insgesamt darstellt, so dass das Funktionieren des Binnenmarkts des Europäischen Wirtschaftsraums behindert wird. Unterliegt ein anderweitig systemrelevantes Institut bei der Ermittlung des Gesamtrisikobetrags nach Artikel 92 der Verordnung (EU) Nr. 575/2013 der Output-Floor-Eigenmitteluntergrenze, stellt die Bundesanstalt spätestens bei der Überprüfung des Kapitalpuffers nach Satz 1 sicher, dass die Höhe des vorzuhaltenden Kapitalpuffers auch weiterhin angemessen ist.
 
 (3a) Die Bundesanstalt veröffentlicht die für die Einstufung der anderweitig systemrelevanten Institute und die Festsetzung der Höhe des Kapitalpuffers angewandte Methodik unter Berücksichtigung der maßgeblichen quantitativen und qualitativen Indikatoren und Schwellenwerte. Dabei sind die insoweit bestehenden Leitlinien der Europäischen Bankenaufsichtsbehörde zu beachten.
 
@@ -1496,15 +2463,19 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 (7) Das Nähere regelt die Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5 Buchstabe d.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
+
 ### § 10h — Zusammenwirken der Kapitalpuffer für systemische Risiken, für global systemrelevante Institute und für anderweitig systemrelevante Institute
 
 (1) Solange neben einem Kapitalpuffer für global systemrelevante Institute nach § 10f auch ein Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g auf konsolidierter Ebene besteht, ist nur der höhere der beiden Kapitalpuffer einzuhalten.
 
-(2) Besteht neben einem Kapitalpuffer für global systemrelevante Institute nach § 10f oder einem Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g auch ein Kapitalpuffer für systemische Risiken nach § 10e, so sind diese Kapitalpuffer kumulativ einzuhalten. Führt die Höhe der kumulativ einzuhaltenden Puffer nach Satz 1 zu einer Kapitalpufferanforderung in Höhe von mehr als 5 Prozent, verfährt die Bundesanstalt gemäß den Vorgaben nach § 10g Absatz 1a.
+(2) Besteht neben einem Kapitalpuffer für global systemrelevante Institute nach § 10f oder einem Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g auch ein Kapitalpuffer für systemische Risiken nach § 10e, so sind diese Kapitalpuffer kumulativ einzuhalten. Beträgt die Summe der kumulativ einzuhaltenden Puffer nach Satz 1 mehr als 5 Prozentpunkte, verfährt die Bundesanstalt gemäß den Vorgaben nach § 10g Absatz 1a. Satz 2 gilt nicht, wenn bei der Anordnung, einen Kapitalpuffer für systemische Risiken nach § 10e, einen Kapitalpuffer für global systemrelevante Institute nach § 10f oder einen Kapitalpuffer für anderweitig systemrelevante Institute nach § 10g vorhalten zu müssen, die jeweils zuvor festgesetzte Quote entweder unterschritten wird oder unverändert bleibt.
 
 (3) (weggefallen)
 
 (4) (weggefallen)
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
 
 ### § 10i — Kombinierte Kapitalpufferanforderung
 
@@ -1514,7 +2485,13 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 2. des institutsspezifischen antizyklischen Kapitalpuffers nach § 10d sowie
 
-3. nach Maßgabe des § 10h a)des Kapitalpuffers für systemische Risiken nach § 10e,b)des Kapitalpuffers für global systemrelevante Institute nach § 10f undc)des Kapitalpuffers für anderweitig systemrelevante Institute nach § 10g. des Kapitalpuffers für systemische Risiken nach § 10e, des Kapitalpuffers für global systemrelevante Institute nach § 10f und des Kapitalpuffers für anderweitig systemrelevante Institute nach § 10g.
+3. nach Maßgabe des § 10h
+
+a) des Kapitalpuffers für systemische Risiken nach § 10e,
+
+b) des Kapitalpuffers für global systemrelevante Institute nach § 10f und
+
+c) des Kapitalpuffers für anderweitig systemrelevante Institute nach § 10g.
 
 (1a) Die kombinierte Kapitalpufferanforderung ist dann nicht oder nicht mehr erfüllt, wenn ein Institut nicht über Eigenmittel in erforderlicher Höhe und Qualität verfügt, um gleichzeitig die kombinierte Kapitalpufferanforderung zu erfüllen und zusätzlich die Anforderungen gemäß
 
@@ -1534,15 +2511,31 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 3. keine Zahlungen aus zusätzlichen Kernkapitalinstrumenten vornehmen.
 
+Das Nähere regelt die Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5 Buchstabe e.
+
 (4) Ein Institut, das die kombinierte Kapitalpufferanforderung nicht oder nicht mehr erfüllt und beabsichtigt, nach Absatz 7 Satz 4 oder Absatz 8 Satz 1 Nummer 2 eine Ausschüttung ausschüttungsfähiger Gewinne oder eine Maßnahme nach Absatz 3 Satz 3 Nummer 1 bis 3 durchzuführen, teilt diese Absicht der Aufsichtsbehörde und der Deutschen Bundesbank unter Angabe der folgenden Informationen mit:
 
-1. vom Institut vorgehaltene Eigenmittel, aufgeschlüsselt nach a)hartem Kernkapital;b)zusätzlichem Kernkapital undc)Ergänzungskapital; hartem Kernkapital; zusätzlichem Kernkapital und Ergänzungskapital;
+1. vom Institut vorgehaltene Eigenmittel, aufgeschlüsselt nach
+
+a) hartem Kernkapital;
+
+b) zusätzlichem Kernkapital und
+
+c) Ergänzungskapital;
 
 2. Höhe der Zwischengewinne und Gewinne zum Jahresende;
 
 3. Höhe des maximal ausschüttungsfähigen Betrages und
 
-4. Höhe der ausschüttungsfähigen Gewinne und deren beabsichtigte Aufteilung auf a)Ausschüttungen an Anteilseigner oder Eigentümer;b)Rückkauf oder Rückerwerb von Anteilen;c)Zahlungen aus zusätzlichen Kernkapitalinstrumenten undd)Zahlung einer variablen Vergütung oder freiwillige Rentenzahlungen, entweder aufgrund der Übernahme einer neuen Zahlungsverpflichtung oder einer Zahlungsverpflichtung, die in einem Zeitraum übernommen wurde, in dem das Kreditinstitut die kombinierte Kapitalpufferanforderung nicht erfüllt hat. Ausschüttungen an Anteilseigner oder Eigentümer; Rückkauf oder Rückerwerb von Anteilen; Zahlungen aus zusätzlichen Kernkapitalinstrumenten und Zahlung einer variablen Vergütung oder freiwillige Rentenzahlungen, entweder aufgrund der Übernahme einer neuen Zahlungsverpflichtung oder einer Zahlungsverpflichtung, die in einem Zeitraum übernommen wurde, in dem das Kreditinstitut die kombinierte Kapitalpufferanforderung nicht erfüllt hat.
+4. Höhe der ausschüttungsfähigen Gewinne und deren beabsichtigte Aufteilung auf
+
+a) Ausschüttungen an Anteilseigner oder Eigentümer;
+
+b) Rückkauf oder Rückerwerb von Anteilen;
+
+c) Zahlungen aus zusätzlichen Kernkapitalinstrumenten und
+
+d) Zahlung einer variablen Vergütung oder freiwillige Rentenzahlungen, entweder aufgrund der Übernahme einer neuen Zahlungsverpflichtung oder einer Zahlungsverpflichtung, die in einem Zeitraum übernommen wurde, in dem das Kreditinstitut die kombinierte Kapitalpufferanforderung nicht erfüllt hat.
 
 (5) Eine Ausschüttung aus hartem Kernkapital oder auf harte Kernkapitalinstrumente umfasst
 
@@ -1576,9 +2569,13 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 2. erlaubt die Aufsichtsbehörde dem Institut die Durchführung von Maßnahmen im Sinne des Absatzes 3 Satz 3 Nummer 1 bis 3 bis zu einem bestimmten Betrag, der den maximal ausschüttungsfähigen Betrag nicht übersteigen darf.
 
+Daneben kann sie von dem Institut verlangen, seine Eigenmittel innerhalb eines bestimmten Zeitraums auf eine bestimmte Höhe aufzustocken.
+
 (9) Die in dieser Vorschrift festgelegten Beschränkungen finden ausschließlich auf Zahlungen und Ausschüttungen Anwendung, die zu einer Verringerung des harten Kernkapitals oder der Gewinne führen, und sofern die Aussetzung einer Zahlung oder eine versäumte Zahlung weder einen Ausfall noch eine Voraussetzung für die Einleitung eines Verfahrens nach den für das Institut geltenden Insolvenzvorschriften darstellt.
 
 (10) Die Absätze 1 bis 9 gelten entsprechend für Institutsgruppen, Finanzholding-Gruppen und gemischte Finanzholding-Gruppen.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 9a Satz 1 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
 
 ### § 10j — Anforderung an den Puffer der Verschuldungsquote
 
@@ -1594,15 +2591,29 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 3. Zahlungen aus zusätzlichen Kernkapitalinstrumenten vornehmen.
 
+Das Nähere regelt eine nach § 10 Absatz 1 Satz 1 Nummer 5 Buchstabe f erlassene Rechtsverordnung.
+
 (4) Ein global systemrelevantes Institut, das die Anforderung an den Puffer der Verschuldungsquote nicht erfüllt und beabsichtigt, eine Ausschüttung ausschüttungsfähiger Gewinne oder eine Maßnahme nach Absatz 3 Satz 4 Nummer 1 bis 3 durchzuführen, teilt diese Absicht der Aufsichtsbehörde unter Angabe der folgenden Informationen mit:
 
-1. von dem global systemrelevanten Institut vorgehaltene Eigenmittel, aufgeschlüsselt nach a)hartem Kernkapital,b)zusätzlichem Kernkapital; hartem Kernkapital, zusätzlichem Kernkapital;
+1. von dem global systemrelevanten Institut vorgehaltene Eigenmittel, aufgeschlüsselt nach
+
+a) hartem Kernkapital,
+
+b) zusätzlichem Kernkapital;
 
 2. Höhe der Zwischengewinne und der Gewinne zum Jahresende;
 
 3. Höhe des maximal ausschüttungsfähigen Betrags in Bezug auf die Verschuldungsquote;
 
-4. Höhe der ausschüttungsfähigen Gewinne und deren beabsichtigte Aufteilung auf: a)Dividendenzahlungen,b)Aktienrückkäufe,c)Zahlungen in Bezug auf zusätzliche Kernkapitalinstrumente,d)Zahlung einer variablen Vergütung oder freiwilliger Altersvorsorgeleistungen, entweder auf Grund der Übernahme einer neuen Zahlungsverpflichtung oder auf Grund einer Zahlungsverpflichtung, die in einem Zeitraum übernommen wurde, in dem das global systemrelevante Institut die Anforderung an den Puffer der Verschuldungsquote nicht erfüllt hat. Dividendenzahlungen, Aktienrückkäufe, Zahlungen in Bezug auf zusätzliche Kernkapitalinstrumente, Zahlung einer variablen Vergütung oder freiwilliger Altersvorsorgeleistungen, entweder auf Grund der Übernahme einer neuen Zahlungsverpflichtung oder auf Grund einer Zahlungsverpflichtung, die in einem Zeitraum übernommen wurde, in dem das global systemrelevante Institut die Anforderung an den Puffer der Verschuldungsquote nicht erfüllt hat.
+4. Höhe der ausschüttungsfähigen Gewinne und deren beabsichtigte Aufteilung auf:
+
+a) Dividendenzahlungen,
+
+b) Aktienrückkäufe,
+
+c) Zahlungen in Bezug auf zusätzliche Kernkapitalinstrumente,
+
+d) Zahlung einer variablen Vergütung oder freiwilliger Altersvorsorgeleistungen, entweder auf Grund der Übernahme einer neuen Zahlungsverpflichtung oder auf Grund einer Zahlungsverpflichtung, die in einem Zeitraum übernommen wurde, in dem das global systemrelevante Institut die Anforderung an den Puffer der Verschuldungsquote nicht erfüllt hat.
 
 (5) Eine Ausschüttung aus dem Kernkapital oder auf Kernkapitalinstrumente umfasst
 
@@ -1612,7 +2623,15 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 3. eine Ausschüttung der in Artikel 51 Absatz 1 Buchstabe b der Verordnung (EU) Nr. 575/2013 genannten Position.
 
-(6) Ein global systemrelevantes Institut, das die Anforderung an den Puffer der Verschuldungsquote nicht erfüllt, muss einen Kapitalerhaltungsplan erstellen. Der Kapitalerhaltungsplan ist innerhalb von fünf Arbeitstagen nachdem das global systemrelevante Institut festgestellt hat, dass es die Anforderung an den Puffer der Verschuldungsquote nicht erfüllen kann, der Aufsichtsbehörde vorzulegen. Die Aufsichtsbehörde kann die Frist zur Vorlage auf längstens zehn Arbeitstage verlängern, wenn dies im Einzelfall und unter Berücksichtigung des Umfangs und der Komplexität der Geschäftstätigkeit angemessen erscheint. Der Kapitalerhaltungsplan umfasst die Elemente nach § 10i Absatz 6 Satz 3 Nummer 1 bis 3 und weitere Informationen, die die Aufsichtsbehörde für die in Absatz 7 vorgeschriebene Bewertung als notwendig erachtet.
+(6) Ein global systemrelevantes Institut, das die Anforderung an den Puffer der Verschuldungsquote nicht erfüllt, muss einen Kapitalerhaltungsplan erstellen. Der Kapitalerhaltungsplan ist innerhalb von fünf Arbeitstagen nachdem das global systemrelevante Institut festgestellt hat, dass es die Anforderung an den Puffer der Verschuldungsquote nicht erfüllen kann, der Aufsichtsbehörde vorzulegen. Die Aufsichtsbehörde kann die Frist zur Vorlage auf längstens zehn Arbeitstage verlängern, wenn dies im Einzelfall und unter Berücksichtigung des Umfangs und der Komplexität der Geschäftstätigkeit angemessen erscheint. Der Kapitalerhaltungsplan umfasst
+
+1. eine Einnahmen- und Ausgabenschätzung und eine Bilanzprognose,
+
+2. Maßnahmen zur Erhöhung der Kapitalquoten des Instituts,
+
+3. einen Plan und einen Zeitplan für die Erhöhung der Eigenmittel, um die Anforderungen an den Puffer der Verschuldungsquote vollständig zu erfüllen, und
+
+4. weitere Informationen, die die Aufsichtsbehörde für die in Absatz 7 vorgeschriebene Bewertung als notwendig erachtet.
 
 (7) Die Aufsichtsbehörde bewertet den Kapitalerhaltungsplan und genehmigt ihn, wenn sie der Auffassung ist, dass durch seine Umsetzung sehr wahrscheinlich ausreichend Kernkapital erhalten oder aufgenommen wird, damit das global systemrelevante Institut die Anforderung an den Puffer der Verschuldungsquote innerhalb des von der Aufsichtsbehörde als angemessen erachteten Zeitraums erfüllen kann. Die Aufsichtsbehörde entscheidet über die Genehmigung innerhalb von 14 Tagen nach Eingang des Kapitalerhaltungsplans.
 
@@ -1624,11 +2643,15 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 2. erlaubt die Aufsichtsbehörde dem global systemrelevanten Institut die Durchführung von Maßnahmen im Sinne des Absatzes 3 Satz 4 Nummer 1 bis 3 bis zu einem Betrag, der den maximal ausschüttungsfähigen Betrag in Bezug auf die Verschuldungsquote nicht übersteigen darf.
 
+Daneben kann die Aufsichtsbehörde von dem global systemrelevanten Institut verlangen, seine Eigenmittel innerhalb eines bestimmten Zeitraums auf eine bestimmte Höhe aufzustocken.
+
 (10) Die Beschränkungen nach den Absätzen 2 und 3 finden ausschließlich Anwendung
 
 1. auf Zahlungen und Ausschüttungen, die zu einer Verringerung des Kernkapitals oder der Gewinne führen, und
 
 2. sofern die Aussetzung einer Zahlung oder eine versäumte Zahlung weder einen Ausfall noch eine Voraussetzung für die Einleitung eines Verfahrens nach den für das global systemrelevante Institut geltenden Insolvenzvorschriften darstellt.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ § 10c bis 10i: Zur Nichtanwendung vgl. § 2 Abs. 7 u. 9a Satz 1+++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b u. 9e +++) (+++ §§ 10b bis 10j: Zur Anwendung vgl. § 3 Nr. 4 KfWV +++)
 
 ### § 11 — Liquidität; Verordnungsermächtigung
 
@@ -1640,11 +2663,15 @@ Zur Erfüllung der Kapitalpufferanforderungen nach den §§ 10c bis 10g dürfen 
 
 3. Pflicht der Institute zur Übermittlung der zum Nachweis der ausreichenden Liquidität erforderlichen Angaben an die Aufsichtsbehörde und die Deutsche Bundesbank, einschließlich Bestimmungen zu Inhalt, Art, Umfang und Form der Angaben, zu der Häufigkeit ihrer Übermittlung und über die zulässigen Datenträger, Übertragungswege und Datenformate.
 
+In der Rechtsverordnung ist an die Definition der Spareinlagen aus § 21 Abs. 4 der Kreditinstituts-Rechnungslegungsverordnung anzuknüpfen. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute zu hören.
+
 (2) Die Bundesanstalt kann bei der Beurteilung der Liquidität im Einzelfall gegenüber Instituten über die in der Rechtsverordnung nach Absatz 1 festgelegten Vorgaben hinausgehende Liquiditätsanforderungen anordnen, wenn ohne eine solche Maßnahme die nachhaltige Liquidität eines Instituts nicht gesichert ist.
 
 (3) Die Bundesanstalt kann bei der Beurteilung der Liquidität im Einzelfall gegenüber Instituten, Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen spezifische über die Anforderungen der Artikel 411 bis 428az der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung hinausgehende Liquiditätsanforderungen anordnen, um spezifische Risiken abzudecken, denen ein Institut ausgesetzt ist oder ausgesetzt sein könnte. Die Bundesanstalt beachtet dabei die in Artikel 105 der Richtlinie 2013/36/EU in der jeweils geltenden Fassung aufgeführten Erwägungsgründe. Die Bundesanstalt kann darüber hinaus auch die Fristentransformation einschränken. § 10a Absatz 1 und 2 gilt entsprechend.
 
 (4) Die Bundesanstalt kann anordnen, dass ein Institut, eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe häufigere oder auch umfangreichere Meldungen zu seiner Liquidität einzureichen hat.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 13c: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ § 11: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++) (+++ § 11: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
 
 ### § 12 — Potentiell systemrelevante Institute
 
@@ -1656,6 +2683,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 
 3. aus sonstigen Gründen, insbesondere auf Grund der Größe, der Verflechtung, des Umfangs und der Komplexität oder der Art der Geschäftstätigkeit, als solches zu bestimmen sind.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 13c: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ § 12: Zur Anwendung vgl. § 3 Nr. 5 KfWV +++)
+
 ### § 12a — Begründung von Unternehmensbeziehungen
 
 (1) Ein Institut, eine Finanzholding-Gesellschaft oder eine gemischte Finanzholding-Gesellschaft hat bei dem Erwerb einer Beteiligung an einem Unternehmen mit Sitz im Ausland oder der Begründung einer Unternehmensbeziehung mit einem solchen Unternehmen, wodurch das Unternehmen zu einem nachgeordneten Unternehmen im Sinne des § 10a wird, sicherzustellen, daß es, im Falle einer Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft das für die Zusammenfassung verantwortliche übergeordnete Unternehmen, die für die Erfüllung der jeweiligen Pflichten nach den §§ 10a und 25 Absatz 1 erforderlichen Angaben erhält. Satz 1 ist hinsichtlich der für die Erfüllung der Pflichten nach § 10a erforderlichen Angaben nicht anzuwenden, wenn ein Institut für einzelne gruppenangehörige Unternehmen die erforderlichen Angaben für die Zusammenfassung nach § 10a nicht beschaffen kann und durch den gemäß Artikel 36 in Verbindung mit Artikel 19 Absatz 2 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung vorzunehmenden Abzug der Buchwerte in einer der Zusammenfassung nach § 10a Absatz 4 oder 5 vergleichbaren Weise dem Risiko aus der Begründung der Beteiligung oder der Unternehmensbeziehung Rechnung getragen und es der Bundesanstalt ermöglicht wird, die Einhaltung dieser Voraussetzung zu überprüfen. Das Institut, die Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft hat die Begründung, die Veränderung oder die Aufgabe einer in Satz 1 genannten Beteiligung oder Unternehmensbeziehung unverzüglich der Bundesanstalt und der Deutschen Bundesbank anzuzeigen.
@@ -1663,6 +2692,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 (2) Die Bundesanstalt kann die Fortführung der Beteiligung oder der Unternehmensbeziehung untersagen, wenn das übergeordnete Unternehmen oder das Institut im Sinne des Artikels 22 der Verordnung (EU) Nr. 575/2013 die für die Erfüllung der Pflichten nach den §§ 10a, 13 Absatz 3, § 25 Absatz 1 oder nach den Rechtsverordnungen nach § 10 Absatz 1 Satz 1 oder § 13 Absatz 1 Satz 1 sowie nach den Artikeln 11 bis 17 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung erforderlichen Angaben nicht erhält. Die Ausnahme nach Absatz 1 Satz 2 gilt entsprechend für die Untersagungsermächtigung nach Satz 1.
 
 (3) (weggefallen)
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 13c: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ §§ 10 u. 12a: Zur Anwendung vgl. § 3 Nr. 1 KfWV +++)
 
 ## 2.: Kreditgeschäft
 
@@ -1676,11 +2707,15 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 
 3. die Umsetzung der von Artikel 493 Absatz 3 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung zugelassenen Freistellung bestimmter Kredite von der Anwendung des Artikels 395 Absatz 1 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung.
 
-(2) Ein Institut in der Rechtsform einer juristischen Person oder einer Personenhandelsgesellschaft darf unbeschadet der Wirksamkeit der Rechtsgeschäfte einen Großkredit nur auf Grund eines einstimmigen Beschlusses sämtlicher Geschäftsleiter gewähren. Der Beschluss soll vor der Kreditgewährung gefasst werden. Ist dies im Einzelfall wegen der Eilbedürftigkeit des Geschäftes nicht möglich, ist der Beschluss unverzüglich nachzuholen. Der Beschluss ist zu dokumentieren. Ist der Großkredit ohne vorherigen einstimmigen Beschluss sämtlicher Geschäftsleiter gewährt worden und wird die Beschlussfassung nicht innerhalb eines Monats nach Gewährung des Kredits nachgeholt, hat das Institut dies der Aufsichtsbehörde, der Deutschen Bundesbank und, soweit Aufsichtsbehörde die Europäische Zentralbank ist, auch der Bundesanstalt unverzüglich anzuzeigen. Wird ein bereits gewährter Kredit durch Verringerung des Kernkapitals nach Artikel 25 der Verordnung (EU) Nr. 575/2013 zu einem Großkredit, darf das Institut diesen Großkredit unbeschadet der Wirksamkeit des Rechtsgeschäftes nur auf Grund eines unverzüglich nachzuholenden einstimmigen Beschlusses sämtlicher Geschäftsleiter weitergewähren. Der Beschluss ist zu dokumentieren. Wird der Beschluss nicht innerhalb eines Monats ab dem Zeitpunkt, zu dem der Kredit zu einem Großkredit geworden ist, nachgeholt, hat das Institut dies der Aufsichtsbehörde, der Deutschen Bundesbank und, soweit Aufsichtsbehörde die Europäische Zentralbank ist, auch der Bundesanstalt unverzüglich anzuzeigen.
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute zu hören.
+
+(2) Ein Institut in der Rechtsform einer juristischen Person oder einer Personenhandelsgesellschaft darf unbeschadet der Wirksamkeit der Rechtsgeschäfte einen Großkredit nur auf Grund eines einstimmigen Beschlusses sämtlicher Geschäftsleiter gewähren. Der Beschluss soll vor der Kreditgewährung gefasst werden. Ist dies im Einzelfall wegen der Eilbedürftigkeit des Geschäftes nicht möglich, ist der Beschluss unverzüglich nachzuholen. Der Beschluss ist zu dokumentieren. Ist der Großkredit ohne vorherigen einstimmigen Beschluss sämtlicher Geschäftsleiter gewährt worden und wird die Beschlussfassung nicht innerhalb eines Monats nach Gewährung des Kredits nachgeholt, hat das Institut dies der Aufsichtsbehörde, der Deutschen Bundesbank und, soweit Aufsichtsbehörde die Europäische Zentralbank ist, auch der Bundesanstalt unverzüglich anzuzeigen. Wird ein bereits gewährter Kredit durch eine nicht allein auf eine Veränderung des für die Eigenmittel geltenden Rechtsrahmens zurückgehende Verringerung des Kernkapitals nach Artikel 25 der Verordnung (EU) Nr. 575/2013 zu einem Großkredit, darf das Institut diesen Großkredit unbeschadet der Wirksamkeit des Rechtsgeschäftes nur aufgrund eines unverzüglich nachzuholenden einstimmigen Beschlusses sämtlicher Geschäftsleiter weitergewähren. Der Beschluss ist zu dokumentieren. Wird der Beschluss nicht innerhalb eines Monats ab dem Zeitpunkt, zu dem der Kredit zu einem Großkredit geworden ist, nachgeholt, hat das Institut dies der Aufsichtsbehörde, der Deutschen Bundesbank und, soweit Aufsichtsbehörde die Europäische Zentralbank ist, auch der Bundesanstalt unverzüglich anzuzeigen.
 
 (3) Die Beschlussfassungspflichten nach Absatz 2 gelten entsprechend für das übergeordnete Unternehmen, wenn ein Unternehmen der Institutsgruppe, der Finanzholding-Gruppe oder der gemischten Finanzholding-Gruppe von Artikel 7 der Verordnung (EU) Nr. 575/2013 Gebrauch macht.
 
 (4) Bei Krediten aus öffentlichen Fördermitteln, die die Förderinstitute des Bundes und der Länder auf Grund selbständiger Kreditverträge, gegebenenfalls auch über weitere Durchleitungsinstitute, über Hausbanken zu vorbestimmten Konditionen an Endkreditnehmer leiten (Hausbankprinzip), können für die beteiligten Institute in Bezug auf die Anwendung des Artikels 395 Absatz 1 der Verordnung (EU) Nr. 575/2013 die einzelnen Endkreditnehmer als Kreditnehmer des von ihnen gewährten Interbankkredits behandelt werden, wenn ihnen die Kreditforderungen zur Sicherheit abgetreten werden. Dies gilt entsprechend für aus eigenen oder öffentlichen Mitteln zinsverbilligte Kredite der Förderinstitute nach dem Hausbankprinzip (Eigenmittelprogramme) sowie für Kredite aus nichtöffentlichen Mitteln, die ein Kreditinstitut nach gesetzlichen Vorgaben, gegebenenfalls auch über weitere Durchleitungsinstitute, über Hausbanken an Endkreditnehmer leitet.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 13c: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ §§ 13 bis 13b: Zur Anwendung ab 1.1.1999 vgl. § 64e Abs. 3 Satz 4 +++) (+++ § 13 Abs. 2 Satz 2 bis 5: Zur Geltung vgl. § 13c Abs. 2 Halbsatz 2 +++) (+++ §§ 13 bis 13c: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
 ### (XXXX) §§ 13a u. 13b — (weggefallen)
 
@@ -1694,6 +2729,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 
 3. Art, Umfang, Zeitpunkt und Form der Angaben sowie die zulässigen Datenträger und Übertragungswege.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank zu erlassen ist. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute anzuhören.
+
 (2) Das CRR-Kreditinstitut im Sinne von Absatz 1 Satz 1 darf unbeschadet der Wirksamkeit der Rechtsgeschäfte bedeutende gruppeninterne Transaktionen mit gemischten Holdinggesellschaften oder deren anderen Tochterunternehmen nur auf Grund eines einstimmigen Beschlusses sämtlicher Geschäftsleiter durchführen; § 13 Abs. 2 Satz 2 bis 5 gilt entsprechend.
 
 (3) Unbeschadet der Wirksamkeit der Rechtsgeschäfte darf das CRR-Kreditinstitut im Sinne des Absatzes 1 Satz 1 ohne Zustimmung der Aufsichtsbehörde keine bedeutenden gruppeninternen Transaktionen mit gemischten Holdinggesellschaften oder deren anderen Tochterunternehmen durchführen, die die in der Rechtsverordnung nach Absatz 1 Satz 2 festgelegten Obergrenzen überschreiten oder gegen die in der Rechtsverordnung festgelegten Beschränkungen hinsichtlich der Art bedeutender gruppeninterner Transaktionen verstoßen. Die Zustimmung nach Satz 1 steht im Ermessen der Aufsichtsbehörde. Unabhängig davon, ob die Aufsichtsbehörde die Zustimmung erteilt, hat das Institut das Überschreiten der Obergrenzen oder die Verstöße gegen die Beschränkungen hinsichtlich der Art gruppeninterner Transaktionen ihr, der Deutschen Bundesbank und, soweit Aufsichtsbehörde die Europäische Zentralbank ist, auch der Bundesanstalt unverzüglich anzuzeigen. Die Aufsichtsbehörde kann
@@ -1703,6 +2740,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 2. Verstöße gegen die in der Rechtsverordnung nach Absatz 1 Satz 2 bestimmten Beschränkungen hinsichtlich der Art gruppeninterner Transaktionen durch geeignete und erforderliche Maßnahmen unterbinden.
 
 (4) Zur Ermittlung, Quantifizierung, Überwachung und Steuerung bedeutender gruppeninterner Transaktionen innerhalb einer gemischten Unternehmensgruppe müssen die gruppenangehörigen CRR-Kreditinstitute über ein angemessenes Risikomanagement und angemessene interne Kontrollverfahren, einschließlich eines ordnungsgemäßen Berichtswesens und ordnungsgemäßer Rechnungslegungsverfahren, verfügen; § 13 bleibt unberührt. § 10a Absatz 8, § 25a Abs. 1 Satz 2 sowie Artikel 11 Absatz 1 Satz 2 und 3 der Verordnung (EU) Nr. 575/2013 gelten entsprechend.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 13c: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ §§ 13 bis 13c: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
 ### § 13d — (weggefallen)
 
@@ -1715,6 +2754,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 (3) Gelten nach § 19 Abs. 2 mehrere Schuldner als ein Kreditnehmer, so sind in den Anzeigen nach Absatz 1 auch die Verschuldung und Informationen über die prognostizierten Ausfallwahrscheinlichkeiten der einzelnen Schuldner anzugeben. Die Verschuldung einzelner Schuldner sowie die Informationen über die prognostizierten Ausfallwahrscheinlichkeiten sind jeweils nur den Unternehmen mitzuteilen, die selbst oder deren gruppenangehörige Unternehmen im Sinne des Absatzes 1 diesen Schuldnern Kredite gewährt oder Informationen über die prognostizierten Ausfallwahrscheinlichkeiten dieses Schuldners gemeldet haben.
 
 (4) Die Deutsche Bundesbank darf im Einvernehmen mit der Bundesanstalt nach Maßgabe der allgemeinen datenschutzrechtlichen Vorschriften ausländischen Evidenzzentralen die bei ihr gespeicherten Daten über Kreditnehmer, auch zur Weitergabe an dort ansässige Kreditgeber, zur Verfügung stellen.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ § 14: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++) (+++ § 14: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ § 14 Abs. 2 bis 4: Zur Anwendung vgl. § 32 Abs. 6 Satz 2 +++) (+++ § 14 Abs. 2 bis 4: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
 ### § 15 — Organtransaktionen
 
@@ -1744,6 +2785,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 
 12. persönlich haftende Gesellschafter, Geschäftsführer, Mitglieder des Vorstands oder des Aufsichtsorgans, Prokuristen und an zum gesamten Geschäftsbetrieb ermächtigte Handlungsbevollmächtigte eines von dem Institut abhängigen Unternehmens oder das Institut beherrschenden Unternehmens sowie ihre Ehegatten, Lebenspartner, Kinder und Eltern,
 
+(Organkredite) dürfen nur auf Grund eines einstimmigen Beschlusses sämtlicher Geschäftsleiter des Instituts und außer im Rahmen von Mitarbeiterprogrammen nur zu marktmäßigen Bedingungen und nur mit ausdrücklicher Zustimmung des Aufsichtsorgans, im Falle der Nummer 12 des Aufsichtsorgans des das Institut beherrschenden Unternehmens, gewährt werden; die vorstehenden Bestimmungen für Personenhandelsgesellschaften sind auf Partnerschaften entsprechend anzuwenden. Geschäftsleiter und Mitglieder des Aufsichtsorgans, bei denen ein Interessenkonflikt besteht, dürfen an der Fassung der Beschlüsse nach Satz 1 und deren Vorbereitung nicht mitwirken. Auf einen einstimmigen Beschluss sämtlicher Geschäftsleiter sowie die ausdrückliche Zustimmung des Aufsichtsorgans kann verzichtet werden, wenn für einen Kredit an ein Unternehmen nach Satz 1 Nr. 9 und 10 gemäß Artikel 113 der Verordnung (EU) Nr. 575/2013 ein KSA-Risikogewicht von null vom Hundert verwendet werden kann. Als Beteiligung im Sinne des Satzes 1 Nummer 10 und 11 gilt jeder Besitz von Aktien oder Geschäftsanteilen des Unternehmens, wenn er mindestens ein Viertel des Kapitals (Nennkapital, Summe der Kapitalanteile) erreicht, ohne daß es auf die Dauer des Besitzes ankommt. Der Gewährung eines Kredits steht die Gestattung von Entnahmen gleich, die über die einem Geschäftsleiter oder einem Mitglied des Aufsichtsorgans zustehenden Vergütungen hinausgehen, insbesondere auch die Gestattung der Entnahme von Vorschüssen auf Vergütungen. Organkredite, die nicht zu marktmäßigen Bedingungen gewährt werden, sind auf Anordnung der Bundesanstalt mit hartem Kernkapital nach Artikel 26 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung zu unterlegen.
+
 (2) Die Bundesanstalt kann für die Gewährung von Organkrediten im Einzelfall Obergrenzen anordnen; dieses Recht besteht auch, nachdem der Organkredit gewährt worden ist. Organkredite, die die von der Bundesanstalt angeordneten Obergrenzen überschreiten, sind auf weitere Anordnung der Bundesanstalt auf die angeordneten Obergrenzen zurückzuführen; in der Zwischenzeit sind sie mit hartem Kernkapital nach Artikel 26 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung zu unterlegen.
 
 (3) Absatz 1 gilt nicht
@@ -1762,6 +2805,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 
 (6) Für Geschäfte des Instituts, die keine Kredite im Sinne von § 21 Absatz 1 sind, mit Personen oder Unternehmen nach Absatz 1 Satz 1 Nummer 1 bis 12 (Organgeschäfte) und für Ausbuchungen von Forderungen an diese Personen oder Unternehmen gelten Absatz 1 Satz 1 bis 4, die Absätze 3 und 4, § 19 Absatz 3 sowie § 21 Absatz 2 Nummer 1 und Absatz 3 Nummer 3 entsprechend. Auf ein Organgeschäft mit Personen nach Absatz 1 Satz 1 Nummer 1 bis 5 und Nummer 12 ist Absatz 1 nicht anzuwenden, wenn das Gesamtvolumen der Organgeschäfte innerhalb des Kalenderjahres bis zum Zeitpunkt des jeweiligen Geschäfts 100 000 Euro nicht übersteigt. Abweichend von Absatz 4 Satz 6 sind Vorratsbeschlüsse für Organgeschäfte nicht auf den Personenkreis gemäß Absatz 1 Satz 1 Nummer 1 bis 5 und 12 beschränkt.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ §§ 15 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ § 15 Abs. 1 Satz 1 Nr. 6 bis 11: Zur Nichtgeltung vgl. § 21 Abs. 3 +++) (+++ § 15: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
+
 ### § 16
 
 (aufgehoben)
@@ -1774,6 +2819,8 @@ Die Aufsichtsbehörde bestimmt jährlich im Einvernehmen mit der Deutschen Bunde
 
 (3) Die Ansprüche nach Absatz 1 verjähren in fünf Jahren.
 
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ §§ 15 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
+
 ### § 18 — Kreditunterlagen
 
 Ein Kreditinstitut darf einen Kredit, der insgesamt 1 500 000 Euro oder 10 Prozent seines Kernkapitals nach Artikel 25 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 überschreitet, nur gewähren, wenn es sich von dem Kreditnehmer die wirtschaftlichen Verhältnisse, insbesondere durch Vorlage der Jahresabschlüsse, offenlegen lässt. Das Kreditinstitut kann hiervon absehen, wenn das Verlangen nach Offenlegung im Hinblick auf die gestellten Sicherheiten oder auf die Mitverpflichteten offensichtlich unbegründet wäre. Das Kreditinstitut kann von der laufenden Offenlegung absehen, wenn
@@ -1784,11 +2831,25 @@ Ein Kreditinstitut darf einen Kredit, der insgesamt 1 500 000 Euro oder 10 Proze
 
 3. der Kreditnehmer die von ihm geschuldeten Zins- und Tilgungsleistungen störungsfrei erbringt.
 
-### § 18a — Verbraucherdarlehen und entgeltliche Finanzierungshilfen; Verordnungsermächtigung
+Eine Offenlegung ist nicht erforderlich bei Krediten an
 
-(1) Die Kreditinstitute prüfen vor Abschluss eines Verbraucherdarlehensvertrags die Kreditwürdigkeit des Darlehensnehmers. Das Kreditinstitut darf den Verbraucherdarlehensvertrag nur abschließen, wenn aus der Kreditwürdigkeitsprüfung hervorgeht, dass bei einem Allgemein-Verbraucherdarlehensvertrag keine erheblichen Zweifel an der Kreditwürdigkeit bestehen und dass es bei einem Immobiliar-Verbraucherdarlehensvertrag wahrscheinlich ist, dass der Darlehensnehmer seinen Verpflichtungen, die im Zusammenhang mit dem Darlehensvertrag stehen, vertragsgemäß nachkommen wird.
+1. Zentralregierungen oder Zentralnotenbanken im Ausland, den Bund, die Deutsche Bundesbank oder ein rechtlich unselbständiges Sondervermögen des Bundes, wenn sie ungesichert ein Kreditrisiko-Standardansatz-Risikogewicht (KSA-Risikogewicht) von 0 Prozent erhalten würden,
 
-(2) Wird der Nettodarlehensbetrag nach Abschluss des Darlehensvertrags deutlich erhöht, so ist die Kreditwürdigkeit auf aktualisierter Grundlage neu zu prüfen, es sei denn, der Erhöhungsbetrag des Nettodarlehens wurde bereits in die ursprüngliche Kreditwürdigkeitsprüfung einbezogen.
+2. multilaterale Entwicklungsbanken oder internationale Organisationen, wenn sie ungesichert ein KSA-Risikogewicht von 0 Prozent erhalten würden, oder
+
+3. Regionalregierungen oder örtliche Gebietskörperschaften in einem anderen Staat des Europäischen Wirtschaftsraums, ein Land, eine Gemeinde, einen Gemeindeverband, ein rechtlich unselbständiges Sondervermögen eines Landes, einer Gemeinde oder eines Gemeindeverbandes oder Einrichtungen des öffentlichen Bereichs, wenn sie ungesichert ein KSA-Risikogewicht von 0 Prozent erhalten würden.
+
+> (+++ §§ 10 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 u. § 51c Abs. 4 +++) (+++ §§ 10c bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7b, Abs. 9e +++) (+++ §§ 11 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ §§ 12a bis 18: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ §§ 15 bis 18: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ § 18: Zur Nichtgeltung vgl. § 21 Abs. 3 +++) (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
+
+### § 18a — Verbraucherdarlehen und Finanzierungshilfen; Verordnungsermächtigung
+
+(1) Die Kreditinstitute prüfen vor Abschluss eines Verbraucherdarlehensvertrags eingehend die Kreditwürdigkeit des Darlehensnehmers. Das Kreditinstitut darf den Verbraucherdarlehensvertrag nur abschließen, wenn aus der Kreditwürdigkeitsprüfung hervorgeht, dass es wahrscheinlich ist, dass der Darlehensnehmer seinen Verpflichtungen, die im Zusammenhang mit dem Darlehensvertrag stehen, vertragsgemäß nachkommen wird.
+
+(1a) Soll der Darlehensvertrag von mehr als einem Darlehensnehmer geschlossen werden, führen Kreditinstitute die Kreditwürdigkeitsprüfung auf Grundlage der gemeinsamen Rückzahlungsfähigkeit der Darlehensnehmer durch.
+
+(1b) Kreditinstitute sind verpflichtet, Darlehensnehmer zu warnen, wenn ein Verbraucherdarlehensvertrag unter Berücksichtigung der finanziellen Situation des Darlehensnehmers möglicherweise ein spezifisches Risiko für den Darlehensnehmer birgt.
+
+(2) Wird der Nettodarlehensbetrag nach Abschluss des Verbraucherdarlehensvertrags deutlich erhöht, so ist die Kreditwürdigkeit auf aktualisierter Grundlage neu zu prüfen, es sei denn, der Erhöhungsbetrag des Nettodarlehens wurde bei einem Immobiliar-Verbraucherdarlehensvertrag bereits in die ursprüngliche Kreditwürdigkeitsprüfung einbezogen.
 
 (2a) Bei Immobiliar-Verbraucherdarlehensverträgen, die
 
@@ -1796,13 +2857,17 @@ Ein Kreditinstitut darf einen Kredit, der insgesamt 1 500 000 Euro oder 10 Proze
 
 2. einen anderen Darlehensvertrag zwischen den Vertragsparteien zur Vermeidung von Kündigungen wegen Zahlungsverzuges des Darlehensnehmers oder zur Vermeidung von Zwangsvollstreckungsmaßnahmen gegen den Darlehensnehmer ersetzen oder ergänzen,
 
-(3) Grundlage für die Kreditwürdigkeitsprüfung können Auskünfte des Darlehensnehmers und erforderlichenfalls Auskünfte von Stellen sein, die geschäftsmäßig personenbezogene Daten, die zur Bewertung der Kreditwürdigkeit von Verbrauchern genutzt werden dürfen, zum Zwecke der Übermittlung erheben, speichern, verändern oder nutzen. Das Kreditinstitut ist verpflichtet, die Informationen in angemessener Weise zu überprüfen, soweit erforderlich auch durch Einsichtnahme in unabhängig nachprüfbare Unterlagen.
+bedarf es einer erneuten Kreditwürdigkeitsprüfung nur unter den Voraussetzungen des Absatzes 2. Ist danach keine Kreditwürdigkeitsprüfung erforderlich, darf der Darlehensgeber den neuen Immobiliar-Verbraucherdarlehensvertrag nicht abschließen, wenn ihm bereits bekannt ist, dass der Darlehensnehmer seinen Verpflichtungen, die im Zusammenhang mit diesem Darlehensvertrag stehen, dauerhaft nicht nachkommen kann.
 
-(4) Bei Immobiliar-Verbraucherdarlehensverträgen hat das Kreditinstitut die Kreditwürdigkeit des Darlehensnehmers auf der Grundlage notwendiger, ausreichender und angemessener Informationen zu Einkommen, Ausgaben sowie zu anderen finanziellen und wirtschaftlichen Umständen des Darlehensnehmers eingehend zu prüfen. Dabei hat das Kreditinstitut die Faktoren angemessen zu berücksichtigen, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann. Die Kreditwürdigkeitsprüfung darf sich nicht hauptsächlich darauf stützen, dass der Wert der Wohnimmobilie den Darlehensbetrag übersteigt, oder auf die Annahme, dass der Wert der Wohnimmobilie zunimmt, es sei denn, der Darlehensvertrag dient zum Bau oder zur Renovierung der Wohnimmobilie.
+(2b) Eine Kreditwürdigkeitsprüfung ist nicht erneut durchzuführen, wenn die Bedingungen des Allgemein-Verbraucherdarlehensvertrags nach Absatz 8b Satz 2 Nummer 2 geändert werden, ohne dass der vom Darlehensnehmer zu zahlende Gesamtbetrag durch diese Änderung deutlich erhöht wird.
 
-(5) Das Kreditinstitut ist verpflichtet, die Verfahren und Angaben, auf die sich die Kreditwürdigkeitsprüfung stützt, nach Maßgabe von § 25a Absatz 1 Satz 6 Nummer 2 zu dokumentieren und die Dokumentation aufzubewahren.
+(3) Das Kreditinstitut ermittelt die gemäß Absatz 4 erforderlichen Informationen aus einschlägigen internen oder externen Quellen, wozu auch Auskünfte des Darlehensnehmers gehören, erforderlichenfalls auch durch Abfrage einer Datenbank, aber nicht aus sozialen Netzwerken. Das Kreditinstitut ist verpflichtet, die Informationen in angemessener Weise zu überprüfen, soweit erforderlich auch durch Einsichtnahme in unabhängig nachprüfbare Unterlagen.
 
-(6) Die mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten internen und externen Mitarbeiter müssen über angemessene Kenntnisse und Fähigkeiten in Bezug auf das Gestalten, Anbieten, Vermitteln, Abschließen von Immobiliar-Verbraucherdarlehensverträgen oder das Erbringen von Beratungsleistungen in Bezug auf diese Verträge verfügen und ihre Kenntnisse und Fähigkeiten auf aktuellem Stand halten.
+(4) Die Kreditwürdigkeitsprüfung erfolgt auf der Grundlage einschlägiger und genauer Informationen zu Einkommen, Ausgaben sowie anderen finanziellen und wirtschaftlichen Umständen des Darlehensnehmers, die bei Verbraucherdarlehensverträgen erforderlich sind und deren Einholung in einem angemessenen Verhältnis zu der Art, der Laufzeit, der Höhe und den Risiken des Darlehens für den Darlehensnehmer steht. Die Informationen dürfen bei Allgemein-Verbraucherdarlehen keine besonderen Kategorien personenbezogener Daten gemäß Artikel 9 Absatz 1 der Verordnung (EU) 2016/679 umfassen. Das Kreditinstitut hat im Übrigen die Faktoren angemessen zu berücksichtigen, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann. Bei Immobiliar-Verbraucherdarlehensverträgen darf sich die Kreditwürdigkeitsprüfung nicht hauptsächlich darauf stützen, dass der Wert der Wohnimmobilie den Darlehensbetrag übersteigt, oder auf die Annahme, dass der Wert der Wohnimmobilie zunimmt, es sei denn, der Darlehensvertrag dient zum Bau oder zur Renovierung der Wohnimmobilie.
+
+(5) Das Kreditinstitut ist verpflichtet, die Verfahren und Angaben, auf die sich die Kreditwürdigkeitsprüfung stützt, festzulegen, nach Maßgabe von § 25a Absatz 1 Satz 6 Nummer 2 zu dokumentieren und die Dokumentation aufzubewahren.
+
+(6) Die mit der Vergabe von Allgemein-Verbraucherdarlehen befassten internen und externen Mitarbeiter müssen über angemessene Kenntnisse und Fähigkeiten in Bezug auf das Gestalten, das Anbieten, das Vermitteln, das Abschließen von Allgemein-Verbraucherdarlehensverträgen und das Erbringen von Beratungsleistungen in Bezug auf diese Verträge verfügen. Die mit der Vergabe von Immobiliar-Verbraucherdarlehen befassten internen und externen Mitarbeiter müssen über angemessene Kenntnisse und Fähigkeiten in Bezug auf das Gestalten, das Anbieten, das Vermitteln, das Abschließen von Immobiliar-Verbraucherdarlehensverträgen und das Erbringen von Beratungsleistungen in Bezug auf diese Verträge verfügen. Sie müssen jeweils ihre Kenntnisse und Fähigkeiten auf aktuellem Stand halten. Beinhaltet der Abschluss eines Darlehensvertrags damit verbundene Nebenleistungen, so sind angemessene Kenntnisse und Fähigkeiten für die Erbringung dieser Nebenleistungen erforderlich.
 
 (7) Kreditinstitute, die grundpfandrechtlich oder durch eine Reallast besicherte Immobiliar-Verbraucherdarlehen vergeben, haben
 
@@ -1810,27 +2875,51 @@ Ein Kreditinstitut darf einen Kredit, der insgesamt 1 500 000 Euro oder 10 Proze
 
 2. sicherzustellen, dass interne und externe Gutachter, die Immobilienbewertungen für sie vornehmen, fachlich kompetent und so unabhängig vom Darlehensvergabeprozess sind, dass sie eine objektive Bewertung vornehmen können.
 
-(8) Soweit Kreditinstitute Beratungsleistungen gemäß § 511 des Bürgerlichen Gesetzbuchs zu Immobiliar-Verbraucherdarlehen oder Nebenleistungen gewähren, vermitteln oder erbringen, sind Informationen über die Umstände des Verbrauchers, von ihm angegebene konkrete Bedürfnisse und realistische Annahmen bezüglich der Risiken für die Situation des Verbrauchers während der Laufzeit des Darlehensvertrags zugrunde zu legen.
+Das Kreditinstitut ist verpflichtet, Bewertungen für Immobilien, die als Sicherheit für Immobiliar-Verbraucherdarlehen dienen, nach Maßgabe von § 25a Absatz 1 Satz 6 Nummer 2 auf einem dauerhaften Datenträger zu dokumentieren und die Dokumentation aufzubewahren.
 
-(8a) Eine Genehmigung für Koppelungsgeschäfte bei Immobiliar-Verbraucherdarlehensverträgen nach § 492b Absatz 3 des Bürgerlichen Gesetzbuchs darf nur erteilt werden, wenn der Darlehensgeber gegenüber der für ihn zuständigen Aufsichtsbehörde nachweisen kann, dass die zu ähnlichen Vertragsbedingungen angebotenen gekoppelten Produkte oder Produktkategorien, die nicht separat erhältlich sind, unter gebührender Berücksichtigung der Verfügbarkeit und der Preise der einschlägigen auf dem Markt angebotenen Produkte einen klaren Nutzen für den Verbraucher bieten und es sich um Produkte handelt, die nach dem 20. März 2014 vertrieben werden.
+(8) Soweit Kreditinstitute Beratungsleistungen gemäß § 511 des Bürgerlichen Gesetzbuchs zu Verbraucherdarlehen oder Nebenleistungen gewähren, vermitteln oder erbringen, sind Informationen über die Umstände des Darlehensnehmers, von ihm angegebene konkrete Bedürfnisse und realistische Annahmen bezüglich der Risiken für die Situation des Darlehensnehmers während der Laufzeit des Darlehensvertrags zugrunde zu legen.
 
-(8b) Kreditinstitute müssen über geeignete Strategien und Verfahren verfügen, damit sie sich bemühen, sofern angebracht, angemessene Nachsicht walten zu lassen, bevor Zwangsvollstreckungsverfahren auf Grund eines Verbraucherdarlehensvertrags eingeleitet werden. Die gegebenenfalls zu ergreifenden Maßnahmen müssen unter anderem den individuellen Umständen des jeweiligen Verbrauchers Rechnung tragen und können unter anderem Folgendes umfassen:
+(8a) Eine Genehmigung für Koppelungsgeschäfte bei Immobiliar-Verbraucherdarlehensverträgen nach § 492b Absatz 3 des Bürgerlichen Gesetzbuchs darf nur erteilt werden, wenn der Darlehensgeber gegenüber der für ihn zuständigen Aufsichtsbehörde nachweisen kann, dass die zu ähnlichen Vertragsbedingungen angebotenen gekoppelten Produkte oder Produktkategorien, die nicht separat erhältlich sind, unter gebührender Berücksichtigung der Verfügbarkeit und der Preise der einschlägigen auf dem Markt angebotenen Produkte einen klaren Nutzen für den Darlehensnehmer bieten und es sich um Produkte handelt, die nach dem 20. März 2014 vertrieben werden.
+
+(8b) Kreditinstitute müssen über geeignete Strategien und Verfahren verfügen, damit sie sich bemühen, sofern angebracht, angemessene Nachsicht walten zu lassen, bevor Zwangsvollstreckungsverfahren auf Grund eines Verbraucherdarlehensvertrags eingeleitet werden. Die gegebenenfalls zu ergreifenden Maßnahmen müssen unter anderem den individuellen Umständen des jeweiligen Darlehensnehmers Rechnung tragen und können unter anderem Folgendes umfassen:
 
 1. eine vollständige oder anteilige Umschuldung des Darlehensvertrags oder
 
-2. eine Änderung der Bedingungen des Darlehensvertrags, die unter anderem Folgendes umfassen kann: a)eine Verlängerung der Laufzeit des Darlehensvertrags,b)eine Änderung der Art des Darlehensvertrags,c)einen Zahlungsaufschub für alle oder einen Teil der Rückzahlungsraten in einem bestimmten Zeitraum,d)eine Änderung des Zinssatzes,e)ein Angebot einer Zahlungsunterbrechung,f)Teilrückzahlungen,g)Währungsumrechnungen,h)einen Teilerlass und eine Schuldenkonsolidierung. eine Verlängerung der Laufzeit des Darlehensvertrags, eine Änderung der Art des Darlehensvertrags, einen Zahlungsaufschub für alle oder einen Teil der Rückzahlungsraten in einem bestimmten Zeitraum, eine Änderung des Zinssatzes, ein Angebot einer Zahlungsunterbrechung, Teilrückzahlungen, Währungsumrechnungen, einen Teilerlass und eine Schuldenkonsolidierung.
+2. eine Änderung der Bedingungen des Darlehensvertrags, die unter anderem Folgendes umfassen kann:
+
+a) eine Verlängerung der Laufzeit des Darlehensvertrags,
+
+b) eine Änderung der Art des Darlehensvertrags,
+
+c) einen Zahlungsaufschub für alle oder einen Teil der Rückzahlungsraten in einem bestimmten Zeitraum,
+
+d) eine Herabsetzung des Sollzinssatzes,
+
+e) ein Angebot einer Zahlungsunterbrechung,
+
+f) Teilrückzahlungen,
+
+g) Währungsumrechnungen,
+
+h) einen Teilerlass und eine Schuldenkonsolidierung.
+
+Bei einem Immobiliar-Verbraucherdarlehensvertrag umfassen die Umstände, die bei den Bemühungen, Nachsicht walten zu lassen, zu berücksichtigen sind, insbesondere die Frage, ob der Immobiliar-Verbraucherdarlehensvertrag durch eine Wohnimmobilie besichert ist, bei der es sich um den Hauptwohnsitz des Darlehensnehmers handelt.
+
+(8c) Kreditinstitute müssen über geeignete Verfahren und Strategien verfügen, um Darlehensnehmer von Allgemein-Verbraucherdarlehen, die in finanzielle Schwierigkeiten geraten sind, frühzeitig zu erkennen. Kreditinstitute sind verpflichtet, Darlehensnehmer von Allgemein-Verbraucherdarlehen, die Schwierigkeiten bei der Erfüllung ihrer finanziellen Verpflichtungen haben, an Schuldnerberatungsdienste nach dem Gesetz über den Zugang zu Schuldnerberatungsdiensten für Verbraucher zu verweisen, die für den Verbraucher leicht zugänglich sind.
 
 (9) Die Bestimmungen zum Schutz personenbezogener Daten bleiben unberührt.
 
-(10) Die Absätze 1 bis 9 gelten auch für die jeweils entsprechenden entgeltlichen Finanzierungshilfen.
+(10) Die Absätze 1 bis 9 gelten auch für die jeweils entsprechenden Finanzierungshilfen.
 
-(10a) Das Bundesministerium der Finanzen und das Bundesministerium der Justiz und für Verbraucherschutz werden ermächtigt, durch gemeinsame Rechtsverordnung ohne Zustimmung des Bundesrates Leitlinien zu den Kriterien und Methoden der Kreditwürdigkeitsprüfung bei Immobiliar-Verbraucherdarlehensverträgen nach den Absätzen 1 bis 5 festzulegen. Durch die Rechtsverordnung können insbesondere Leitlinien festgelegt werden:
+(10a) Das Bundesministerium der Finanzen und das Bundesministerium der Justiz und für Verbraucherschutz werden ermächtigt, durch gemeinsame Rechtsverordnung ohne Zustimmung des Bundesrates Leitlinien zu den Kriterien und Methoden der Kreditwürdigkeitsprüfung bei Immobiliar-Verbraucherdarlehensverträgen nach den Absätzen 1 bis 5 festzulegen. Durch die Rechtsverordnung können insbesondere Leitlinien festgelegt werden zu:
 
-1. zu den Faktoren, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann,
+1. den Faktoren, die für die Einschätzung relevant sind, ob der Darlehensnehmer seinen Verpflichtungen aus dem Darlehensvertrag voraussichtlich nachkommen kann,
 
-2. zu den anzuwendenden Verfahren und der Erhebung und Prüfung von Informationen.
+2. den anzuwendenden Verfahren und der Erhebung und Prüfung von Informationen.
 
 (11) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über die nach Absatz 6 erforderlichen Kenntnisse und Fähigkeiten der mit der Darlehensvergabe befassten internen und externen Mitarbeiter zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung nach Satz 1 durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ § 18a: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 3 u. Abs. 3 Satz 2 +++) (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
 ### § 19 — Begriff des Kredits für § 14 und des Kreditnehmers für die §§ 14, 15 und 18
 
@@ -1856,15 +2945,57 @@ Ein Kreditinstitut darf einen Kredit, der insgesamt 1 500 000 Euro oder 10 Proze
 
 10. sonstige Vermögensgegenstände, sofern sie einem Adressenausfallrisiko unterliegen.
 
+Als andere außerbilanzielle Geschäfte im Sinne des Satzes 1 sind anzusehen
+
+1. den Kreditnehmern abgerechnete eigene Ziehungen im Umlauf,
+
+2. Indossamentsverbindlichkeiten aus weitergegebenen Wechseln,
+
+3. Bürgschaften und Garantien für Bilanzaktiva,
+
+4. Erfüllungsgarantien und andere als die in Nummer 3 genannten Garantien und Gewährleistungen, soweit sie sich nicht auf die in Satz 1 genannten Derivate beziehen,
+
+5. Eröffnung und Bestätigung von Akkreditiven,
+
+6. unbedingte Verpflichtungen der Bausparkassen zur Ablösung fremder Vorfinanzierungs- und Zwischenkredite an Bausparer,
+
+7. Haftung aus der Bestellung von Sicherheiten für fremde Verbindlichkeiten,
+
+8. beim Pensionsgeber vom Bestand abgesetzte Bilanzaktiva, die dieser mit der Vereinbarung auf einen anderen übertragen hat, daß er sie auf Verlangen zurücknehmen muß,
+
+9. Verkäufe von Bilanzaktiva mit Rückgriff, bei denen das Kreditrisiko bei dem verkaufenden Institut verbleibt,
+
+10. Terminkäufe auf Bilanzaktiva, bei denen eine unbedingte Verpflichtung zur Abnahme des Liefergegenstandes besteht,
+
+11. Plazierung von Termineinlagen auf Termin,
+
+12. Ankaufs- und Refinanzierungszusagen,
+
+13. noch nicht in Anspruch genommene Kreditzusagen,
+
+14. Kreditderivate,
+
+15. noch nicht in der Bilanz aktivierte Ansprüche aus Leasingverträgen auf Zahlungen, zu denen der Leasingnehmer verpflichtet ist oder verpflichtet werden kann, und Optionsrechte des Leasingnehmers zum Kauf der Leasinggegenstände, die einen Anreiz zur Ausübung des Optionsrechts bieten, sowie
+
+16. außerbilanzielle Geschäfte, sofern sie einem Adressenausfallrisiko unterliegen und von den Nummern 1 bis 14 nicht erfasst sind.
+
 (1a) Derivate im Sinne dieser Vorschrift sind als Kauf, Tausch oder durch anderweitigen Bezug auf einen Basiswert ausgestaltete Festgeschäfte oder Optionsgeschäfte, deren Wert durch den Basiswert bestimmt wird und deren Wert sich infolge eines für wenigstens einen Vertragspartner zeitlich hinausgeschobenen Erfüllungszeitpunkts künftig ändern kann, einschließlich finanzieller Differenzgeschäfte. Basiswert im Sinne von Satz 1 kann auch ein Derivat sein.
 
 (2) Als ein Kreditnehmer im Sinne des § 14 gelten
 
-1. zwei oder mehr natürliche oder juristische Personen oder Personenhandelsgesellschaften, wenn eine von ihnen unmittelbar oder mittelbar beherrschenden Einfluss auf die andere oder die anderen ausüben kann. Unmittelbar oder mittelbar beherrschender Einfluss liegt insbesondere vor, a)bei allen Unternehmen, die im Sinne des § 290 Absatz 2 des Handelsgesetzbuchs konsolidiert werden, oderb)bei allen Unternehmen, die durch Verträge verbunden sind, die vorsehen, dass das eine Unternehmen verpflichtet ist, seinen ganzen Gewinn an ein anderes abzuführen, oderc)beim Halten von Stimmrechts- oder Kapitalanteilen an einem Unternehmen in Höhe von 50 Prozent oder mehr durch ein anderes Unternehmen oder eine Person, unabhängig davon, ob diese Anteile im Rahmen eines Treuhandverhältnisses verwaltet werden, bei allen Unternehmen, die im Sinne des § 290 Absatz 2 des Handelsgesetzbuchs konsolidiert werden, oder bei allen Unternehmen, die durch Verträge verbunden sind, die vorsehen, dass das eine Unternehmen verpflichtet ist, seinen ganzen Gewinn an ein anderes abzuführen, oder beim Halten von Stimmrechts- oder Kapitalanteilen an einem Unternehmen in Höhe von 50 Prozent oder mehr durch ein anderes Unternehmen oder eine Person, unabhängig davon, ob diese Anteile im Rahmen eines Treuhandverhältnisses verwaltet werden,
+1. zwei oder mehr natürliche oder juristische Personen oder Personenhandelsgesellschaften, wenn eine von ihnen unmittelbar oder mittelbar beherrschenden Einfluss auf die andere oder die anderen ausüben kann. Unmittelbar oder mittelbar beherrschender Einfluss liegt insbesondere vor,
+
+a) bei allen Unternehmen, die im Sinne des § 290 Absatz 2 des Handelsgesetzbuchs konsolidiert werden, oder
+
+b) bei allen Unternehmen, die durch Verträge verbunden sind, die vorsehen, dass das eine Unternehmen verpflichtet ist, seinen ganzen Gewinn an ein anderes abzuführen, oder
+
+c) beim Halten von Stimmrechts- oder Kapitalanteilen an einem Unternehmen in Höhe von 50 Prozent oder mehr durch ein anderes Unternehmen oder eine Person, unabhängig davon, ob diese Anteile im Rahmen eines Treuhandverhältnisses verwaltet werden,
 
 2. Personenhandelsgesellschaften oder Kapitalgesellschaften und jeder persönlich haftende Gesellschafter sowie Partnerschaften und jeder Partner,
 
 3. alle Unternehmen, die demselben Konzern im Sinne des § 18 des Aktiengesetzes angehören.
+
+Die Zusammenfassungstatbestände nach den Nummern 1 bis 3 sind kumulativ anzuwenden.
 
 (3) Als ein Kreditnehmer im Sinne der §§ 15 und 18 gelten zwei oder mehr natürliche oder juristische Personen, die gemäß Artikel 4 Absatz 1 Nummer 39 der Verordnung (EU) Nr. 575/2013 eine Gruppe verbundener Kunden bilden.
 
@@ -1873,6 +3004,8 @@ Ein Kreditinstitut darf einen Kredit, der insgesamt 1 500 000 Euro oder 10 Proze
 (5) Bei dem entgeltlichen Erwerb von Geldforderungen gilt der Veräußerer der Forderungen als Kreditnehmer im Sinne der §§ 14 bis 18, wenn er für die Erfüllung der übertragenen Forderung einzustehen oder sie auf Verlangen des Erwerbers zurückzuerwerben hat; andernfalls gilt der Schuldner der Verbindlichkeit als Kreditnehmer.
 
 (6) (weggefallen)
+
+> (+++ § 19 Abs. 3: Zur Geltung vgl. § 15 Abs. 6 +++) (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++) (+++ § 19: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
 ### § 20 — Ausnahmen von den Verpflichtungen nach § 14
 
@@ -1891,6 +3024,8 @@ Als Kredite im Sinne des § 14 gelten nicht:
 6. abgeschriebene Kredite und
 
 7. Verfügungen über gutgeschriebene Beträge aus dem Lastschrifteinzugsverfahren, die mit dem Vermerk „Eingang vorbehalten“ versehen werden.
+
+> (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++) (+++ § 20: Zur Geltung vgl. § 66 Abs. 1 Satz 2 WpIG +++)
 
 ### (XXXX) §§ 20a bis 20c — (weggefallen)
 
@@ -1912,6 +3047,8 @@ Als Kredite im Sinne des § 14 gelten nicht:
 
 7. Gegenstände, über die ein Institut als Leasinggeber Leasingverträge abgeschlossen hat, abzüglich bis zum Buchwert des ihm zugehörigen Leasinggegenstandes solcher Posten, die wegen der Erfüllung oder der Veräußerung von Forderungen aus diesen Leasingverträgen gebildet werden.
 
+Zugunsten des Instituts bestehende Sicherheiten sowie Guthaben des Kreditnehmers bei dem Institut bleiben außer Betracht.
+
 (2) Als Kredite im Sinne der §§ 15 bis 18 gelten nicht
 
 1. Kredite an den Bund, ein rechtlich unselbständiges Sondervermögen des Bundes oder eines Landes, ein Land, eine Gemeinde oder einen Gemeindeverband;
@@ -1922,11 +3059,33 @@ Als Kredite im Sinne des § 14 gelten nicht:
 
 4. abgeschriebene Kredite.
 
+(3) § 15 Abs. 1 Satz 1 Nr. 6 bis 11 und § 18 gelten nicht für
+
+1. Kredite, soweit sie den Erfordernissen des § 14 und des § 16 Abs. 1 und 2 des Pfandbriefgesetzes entsprechen (Realkredite);
+
+2. Kredite mit Laufzeiten von höchstens 15 Jahren gegen Bestellung von Schiffshypotheken, soweit sie den Erfordernissen des § 22 Abs. 1, 2 Satz 1 und Abs. 5 Satz 3, des § 23 Abs. 1 und 4 sowie des § 24 Abs. 2 in Verbindung mit Abs. 3 des Pfandbriefgesetzes entsprechen;
+
+3. Kredite an eine inländische juristische Person des öffentlichen Rechts, die nicht in Absatz 2 Nr. 1 genannt ist, die Europäische Union, die Europäische Atomgemeinschaft oder die Europäische Investitionsbank;
+
+4. Kredite, soweit sie vom Bund, einem Sondervermögen des Bundes, einem Land, einer Gemeinde oder einem Gemeindeverband verbürgt oder in anderer Weise gesichert sind (öffentlich verbürgte Kredite).
+
 (4) Als Kredite im Sinne des § 18 gelten nicht
 
-1. Kredite auf Grund des entgeltlichen Erwerbs einer Forderung aus nicht bankmäßigen Handelsgeschäften, wenna)Forderungen aus nicht bankmäßigen Handelsgeschäften gegen den jeweiligen Schuldner laufend erworben werden,b)der Veräußerer der Forderung nicht für deren Erfüllung einzustehen hat undc)die Forderung innerhalb von drei Monaten, vom Tage des Ankaufs an gerechnet, fällig ist; Forderungen aus nicht bankmäßigen Handelsgeschäften gegen den jeweiligen Schuldner laufend erworben werden, der Veräußerer der Forderung nicht für deren Erfüllung einzustehen hat und die Forderung innerhalb von drei Monaten, vom Tage des Ankaufs an gerechnet, fällig ist;
+1. Kredite auf Grund des entgeltlichen Erwerbs einer Forderung aus nicht bankmäßigen Handelsgeschäften, wenn
 
-2. Kredite, soweit sie gedeckt sind durch Sicherheiten in Form von a)Bareinlagen bei dem kreditgewährenden Institut oder bei einem Drittinstitut, das Mutter- oder Tochterunternehmen des kreditgewährenden Instituts ist, oder Barmitteln, die das Institut im Rahmen der Emission einer Credit Linked Note erhält, oderb)Einlagenzertifikaten oder ähnlichen Papieren, die von dem kreditgewährenden Institut oder einem Drittinstitut, das Mutter- oder Tochterunternehmen des kreditgewährenden Instituts ist, ausgegeben wurden und bei diesen hinterlegt sind und die näheren Bestimmungen der Artikel 192 bis 241 der Verordnung (EU) Nr. 575/2013 zur Kreditrisikominderung erfüllt werden. Bareinlagen bei dem kreditgewährenden Institut oder bei einem Drittinstitut, das Mutter- oder Tochterunternehmen des kreditgewährenden Instituts ist, oder Barmitteln, die das Institut im Rahmen der Emission einer Credit Linked Note erhält, oder Einlagenzertifikaten oder ähnlichen Papieren, die von dem kreditgewährenden Institut oder einem Drittinstitut, das Mutter- oder Tochterunternehmen des kreditgewährenden Instituts ist, ausgegeben wurden und bei diesen hinterlegt sind und die näheren Bestimmungen der Artikel 192 bis 241 der Verordnung (EU) Nr. 575/2013 zur Kreditrisikominderung erfüllt werden.
+a) Forderungen aus nicht bankmäßigen Handelsgeschäften gegen den jeweiligen Schuldner laufend erworben werden,
+
+b) der Veräußerer der Forderung nicht für deren Erfüllung einzustehen hat und
+
+c) die Forderung innerhalb von drei Monaten, vom Tage des Ankaufs an gerechnet, fällig ist;
+
+2. Kredite, soweit sie gedeckt sind durch Sicherheiten in Form von
+
+a) Bareinlagen bei dem kreditgewährenden Institut oder bei einem Drittinstitut, das Mutter- oder Tochterunternehmen des kreditgewährenden Instituts ist, oder Barmitteln, die das Institut im Rahmen der Emission einer Credit Linked Note erhält, oder
+
+b) Einlagenzertifikaten oder ähnlichen Papieren, die von dem kreditgewährenden Institut oder einem Drittinstitut, das Mutter- oder Tochterunternehmen des kreditgewährenden Instituts ist, ausgegeben wurden und bei diesen hinterlegt sind und die näheren Bestimmungen der Artikel 192 bis 241 der Verordnung (EU) Nr. 575/2013 zur Kreditrisikominderung erfüllt werden.
+
+> (+++ § 21 Abs. 2 Nr. 1: Zur Geltung vgl. § 15 Abs. 6 +++) (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
 
 ### § 22 — Verordnungsermächtigung für Millionenkredite
 
@@ -1946,6 +3105,10 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die
 
 7. Einzelheiten des Verfahrens der elektronischen Datenübertragung nach § 14 Absatz 2 Satz 6.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute anzuhören.
+
+> (+++ §§ 22 u. 23: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++) (+++ §§ 17 bis 22: Zur Anwendung vgl. § 3 Nr. 6 KfWV +++)
+
 ## 2a.: Refinanzierungsregister
 
 ### § 22a — Registerführendes Unternehmen
@@ -1960,6 +3123,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die
 
 (4) Die Absätze 1 bis 3 gelten sinngemäß für Refinanzierungsmittler, die Kreditinstitut oder eine in § 2 Absatz 1 Nummer 1, 2 oder 3a genannte Einrichtung sind.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ § 22a Abs. 2 u. 3, 4: Zur Anwendung vgl. § 22b Abs. 4 +++)
+
 ### § 22b — Führung des Refinanzierungsregisters für Dritte
 
 (1) Ist das Refinanzierungsunternehmen weder ein Kreditinstitut noch eine in § 2 Absatz 1 Nummer 1, 2 oder Nummer 3a genannte Einrichtung, können die in § 22a Absatz 1 Satz 1 genannten Gegenstände des Refinanzierungsunternehmens, auf deren Übertragung ein Unternehmen im Sinne des § 1 Absatz 24 Satz 1 Nummer 1 bis 6 einen Anspruch hat, in ein von einem inländischen Kreditinstitut oder von der Kreditanstalt für Wiederaufbau geführtes Refinanzierungsregister eingetragen werden. Enthält das Refinanzierungsregister daneben Gegenstände, deren Übertragung das registerführende oder ein anderes Unternehmen schuldet, so ist für jeden zur Übertragung Verpflichteten innerhalb desselben Refinanzierungsregisters eine gesonderte Abteilung und innerhalb dieser für jede Refinanzierungstransaktion eine Unterabteilung zu bilden.
@@ -1969,6 +3134,8 @@ Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die
 (3) Eintragungen, die für andere Kreditinstitute vorgenommen werden, ohne dass eine Zustimmung der Bundesanstalt nach Absatz 2 vorliegt, sind unwirksam.
 
 (4) § 22a Abs. 2 und 3, auch in Verbindung mit Abs. 4, findet entsprechende Anwendung.
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ § 22b: Zur Anwendung vgl. § 22k Abs. 2 Satz 3 +++) § 22b Abs. 1 Satz 1 Kursivdruck: IdF d. Art. 1 Nr. 40 G v. 28.8.2013 I 3395 mWv 1.1.2014 (abweichend von der Änderungsanweisung wurde auch das Wort "oder" ersetzt)
 
 ### § 22c — Refinanzierungsmittler
 
@@ -1990,6 +3157,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 4. falls ein Gegenstand als Sicherheit dient, den rechtlichen Grund, den Umfang, den Rang der Sicherheit und das Datum des Tages, an dem der den rechtlichen Grund für die Absicherung enthaltende Vertrag geschlossen wurde.
 
+Im Fall des Satzes 1 Nummer 1 und 4 genügt es, wenn Dritten, insbesondere dem Verwalter, dem Sachwalter, der Bundesanstalt oder einem Insolvenzverwalter die eindeutige Bestimmung der einzutragenden Angaben möglich ist. Ist der Übertragungsberechtigte eine Pfandbriefbank oder ein Versicherungsunternehmen, so ist dieser sowie der gemäß § 7 Absatz 1 des Pfandbriefgesetzes oder § 128 des Versicherungsaufsichtsgesetzes bestellte Treuhänder durch Übermittlung eines bestätigten Auszugs nach Absatz 6 von der Eintragung zu unterrichten.
+
 (3) Soweit nach Absatz 2 erforderliche Angaben fehlen oder Eintragungen unrichtig sind oder keine eindeutige Bestimmung einzutragender Angaben zulassen, sind die betroffenen Gegenstände nicht ordnungsgemäß eingetragen.
 
 (4) Forderungen sind auch dann eintragungsfähig und nach Eintragung an den Übertragungsberechtigten veräußerbar, wenn die Abtretung durch mündliche oder konkludente Vereinbarung mit dem Schuldner ausgeschlossen worden ist. § 354a des Handelsgesetzbuchs sowie gesetzliche Verfügungsverbote bleiben unberührt.
@@ -2008,6 +3177,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 4. ob das registerführende Unternehmen generell bereit ist, die Registerführung in den Fällen des § 22k Absatz 2 auch für Dritte zu übernehmen.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
+
 ### § 22e — Bestellung des Verwalters
 
 (1) Bei jedem registerführenden Unternehmen ist eine natürliche Person als Verwalter des Refinanzierungsregisters (Verwalter) zu bestellen. Das Amt erlischt mit der Beendigung der Registerführung oder der Bestellung eines personenverschiedenen Sachwalters des Refinanzierungsregisters nach § 22l Absatz 4 Satz 1, auch in Verbindung mit § 22o Absatz 2 Satz 1.
@@ -2022,11 +3193,15 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (6) Der Verwalter und sein Stellvertreter haften dem registerführenden Unternehmen sowie den Übertragungsberechtigten aus ihrer Tätigkeit nur im Falle von Vorsatz oder grober Fahrlässigkeit. Die Ersatzpflicht des Verwalters oder des Stellvertreters beschränkt sich im Falle grob fahrlässigen Handelns auf 1 Million Euro. Sie kann nicht durch Vertrag ausgeschlossen oder beschränkt werden. Wird die Haftung des Verwalters oder des Stellvertreters durch eine Versicherung abgedeckt, ist ein Selbstbehalt in Höhe des Eineinhalbfachen der nach § 22i Absatz 1 festgesetzten jährlichen Vergütung vorzusehen. Das registerführende Unternehmen darf den Versicherungsvertrag zugunsten des Verwalters und des Stellvertreters schließen und die Prämien zahlen.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
+
 ### § 22f — Verhältnis des Verwalters zur Bundesanstalt
 
 (1) Der Verwalter hat der Bundesanstalt Auskunft über die von ihm im Rahmen seiner Tätigkeit getroffenen Feststellungen und Beobachtungen zu erteilen und auch unaufgefordert Mitteilungen zu machen, wenn Umstände auf eine nicht ordnungsgemäße Registerführung hindeuten.
 
 (2) Der Verwalter ist an Weisungen der Bundesanstalt nicht gebunden.
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
 
 ### § 22g — Aufgaben des Verwalters
 
@@ -2042,7 +3217,11 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 3. die Eintragungen nicht nachträglich verändert werden.
 
+Im Übrigen hat der Verwalter des Refinanzierungsregisters die inhaltliche Richtigkeit des Refinanzierungsregisters nicht zu überprüfen.
+
 (3) (weggefallen)
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
 
 ### § 22h — Verhältnis des Verwalters zum registerführenden Unternehmen und zum Refinanzierungsunternehmen
 
@@ -2052,6 +3231,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (3) Streitigkeiten zwischen dem Verwalter und dem registerführenden Unternehmen oder dem davon abweichenden Refinanzierungsunternehmen entscheidet die Bundesanstalt.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
+
 ### § 22i — Vergütung des Verwalters
 
 (1) Der Verwalter sowie sein Stellvertreter erhalten von dem registerführenden Unternehmen eine angemessene Vergütung, deren Höhe von der Bundesanstalt festgesetzt wird, und Ersatz der notwendigen Auslagen.
@@ -2059,6 +3240,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 (2) (weggefallen)
 
 (3) Außer in Fällen des Absatzes 1 sind Leistungen des registerführenden Unternehmens, des Refinanzierungsunternehmens, für welches das Register geführt wird, und der Übertragungsberechtigten an den Verwalter des Refinanzierungsregisters und dessen Stellvertreter unzulässig.
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++) (+++ § 22i Abs. 2 u. 3 Satz 1: Zur Geltung vgl. § 22n Abs. 5 Satz 4 +++) (+++ § 22i Abs. 3 Satz 2: Zur Anwendung vgl. § 22n Abs. 5 Satz 5 +++)
 
 ### § 22j — Wirkungen der Eintragung in das Refinanzierungsregister
 
@@ -2070,6 +3253,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (4) Den Wirkungen der Absätze 1 bis 3 steht nicht entgegen, dass das Refinanzierungsunternehmen im Rahmen der Veräußerung der eingetragenen Gegenstände an den Übertragungsberechtigten das Risiko deren Werthaltigkeit ganz oder teilweise trägt.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
+
 ### § 22k — Beendigung und Übertragung der Registerführung
 
 (1) Willigen alle im Refinanzierungsregister eingetragenen Übertragungsberechtigten und, sofern ein Übertragungsberechtigter eine Pfandbriefbank oder ein Versicherungsunternehmen ist, der Treuhänder der Pfandbriefbank oder des Versicherungsunternehmens ein, kann die Führung des Refinanzierungsregisters einen Monat nach Anzeige an die Bundesanstalt beendet werden. Willigen alle im Refinanzierungsregister eingetragenen Übertragungsberechtigten und, sofern ein Übertragungsberechtigter eine Pfandbriefbank oder ein Versicherungsunternehmen ist, der Treuhänder der Pfandbriefbank oder des Versicherungsunternehmens ein, kann die Registerführung unter Aufsicht der Bundesanstalt auf ein geeignetes Kreditinstitut übertragen werden, sofern es sich bei den eingetragenen Gegenständen um solche des die Registerführung übernehmenden Kreditinstituts handelt oder die Voraussetzungen des § 22b über die Führung des Refinanzierungsregisters für Dritte vorliegen.
@@ -2079,6 +3264,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 (2) Die Registerführung endet außerdem, wenn das registerführende Unternehmen nach Einschätzung der Bundesanstalt zur Registerführung ungeeignet ist. In diesem Fall kann die Bundesanstalt die Übertragung der Führung des Registers auf ein nach ihrer Einschätzung zur Registerführung geeignetes und hierzu bereites Kreditinstitut anordnen. Mangels eines zur Übernahme der Registerführung bereiten geeigneten Kreditinstituts ordnet die Bundesanstalt die Übertragung der Registerführung auf die Kreditanstalt für Wiederaufbau an. Die Vorschriften des § 22b über die Führung des Refinanzierungsregisters für Dritte und Absatz 1a Satz 3 finden sinngemäße Anwendung.
 
 (3) Absatz 2 findet keine Anwendung, wenn über das Vermögen eines Unternehmens, das ein Refinanzierungsregister nicht nur für Dritte führt, das Insolvenzverfahren eröffnet wird.
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++) (+++ § 22k Abs. 1a Satz 3: Zur Geltung vgl. § 22b Abs. 2 Satz 3 +++)
 
 ### § 22l — Bestellung des Sachwalters bei Eröffnung des Insolvenzverfahrens
 
@@ -2090,11 +3277,15 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (4) Mit der Bestellung einer anderen Person als der des Verwalters zum Sachwalter erlischt das Amt des Verwalters. Das Amt wird von dem bei dem registerführenden Unternehmen bestellten Sachwalter des Refinanzierungsregisters fortgeführt. Die Sätze 1 und 2 gelten entsprechend für die Stellvertreter des Verwalters.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++) (+++ §§ 22l bis 22n: Zur Geltung vgl. § 22o Abs. 2 Satz 1 +++)
+
 ### § 22m — Bekanntmachung der Bestellung des Sachwalters
 
 (1) Das Insolvenzgericht hat die Ernennung und Abberufung des Sachwalters unverzüglich dem zuständigen Registergericht mitzuteilen und öffentlich bekannt zu machen. Die Ernennung und Abberufung des Sachwalters sind auf die Mitteilung von Amts wegen in das Handelsregister einzutragen. Die Vorschriften des § 15 des Handelsgesetzbuchs finden keine Anwendung.
 
 (2) Sind in das Refinanzierungsregister Rechte des Refinanzierungsunternehmens eingetragen, für die eine Eintragung im Grundbuch besteht, so ist die Bestellung des Sachwalters beim Refinanzierungsunternehmen auf Ersuchen des Insolvenzgerichts oder des Sachwalters in das Grundbuch einzutragen, wenn nach der Art der Rechte und den Umständen zu besorgen ist, dass ohne die Eintragung die Interessen der Übertragungsberechtigten gefährdet werden. Satz 1 gilt entsprechend für Rechte des Refinanzierungsunternehmens, die im Schiffsregister, Schiffsbauregister oder im Register für Pfandrechte an Luftfahrzeugen eingetragen sind.
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++) (+++ §§ 22l bis 22n: Zur Geltung vgl. § 22o Abs. 2 Satz 1 +++)
 
 ### § 22n — Aufgaben und Rechtsstellung des Sachwalters
 
@@ -2110,6 +3301,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (5) Der bei einem Kreditinstitut bestellte Sachwalter des Refinanzierungsregisters erhält von der Bundesanstalt eine angemessene Vergütung und Ersatz seiner Aufwendungen. Die gezahlten Beträge sind der Bundesanstalt von den Übertragungsberechtigten noch nicht abgewickelter Refinanzierungstransaktionen anteilig nach dem Wert der für sie eingetragenen Gegenstände gesondert zu erstatten und auf Verlangen der Bundesanstalt vorzuschießen. Soweit das Refinanzierungsregister für Dritte geführt wird, sind diese neben den Übertragungsberechtigten als Gesamtschuldner zur Erstattung und zum Vorschuss verpflichtet. § 22i Absatz 3 gilt sinngemäß.
 
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++) (+++ §§ 22l bis 22n: Zur Geltung vgl. § 22o Abs. 2 Satz 1 +++)
+
 ### § 22o — Bestellung des Sachwalters bei Insolvenzgefahr
 
 (1) Unter den Voraussetzungen des § 46 bestellt das Gericht auf Antrag der Bundesanstalt eine oder zwei Personen als Sachwalter. Die Bundesanstalt stellt einen Antrag nach Satz 1, wenn dies zur ordnungsgemäßen Verwaltung der im Refinanzierungsregister eingetragenen Gegenstände erforderlich erscheint. Für alle die Ernennung und Rechtsstellung des Sachwalters betreffenden gerichtlichen Entscheidungen richtet sich die Zuständigkeit nach den §§ 2 und 3 der Insolvenzordnung. Die Entscheidungen ergehen durch Beschluss. Für das Verfahren gelten die §§ 4, 5 Absatz 1 und 3 und § 6 Absatz 1 Satz 2 und Absatz 2 und 3 der Insolvenzordnung entsprechend. Gegen Entscheidungen des Gerichts steht der Bundesanstalt, dem Sachwalter sowie dem Refinanzierungsunternehmen die sofortige Beschwerde zu.
@@ -2117,6 +3310,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 (2) Für die Bestellung und Abberufung sowie für die Rechtsstellung eines unter diesen Umständen bestellten Sachwalters gelten die Vorschriften der §§ 22l bis 22n. Ein wichtiger Grund im Sinne des § 22l Abs. 2 Satz 3 liegt insbesondere dann vor, wenn die Voraussetzungen des § 46 wieder entfallen sind. In diesem Fall soll die Bundesanstalt aus dem Kreis der Sachwalter oder, im Fall des § 22l Absatz 2 Satz 2 erster Fall, anderer geeigneter Personen den Verwalter bestellen.
 
 (3) Wird das Insolvenzverfahren über das Vermögen des Refinanzierungsunternehmens nach Bestellung des Sachwalters nach Maßgabe der Absätze 1 und 2 eröffnet, so gilt der Sachwalter für die Zeit nach Eröffnung des Insolvenzverfahrens als mit Eröffnung des Insolvenzverfahrens vom Insolvenzgericht bestellt.
+
+> (+++ §§ 22a bis 22o: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ §§ 22d bis 22o: Zur Geltung vgl. § 22c +++)
 
 ## 3.: Kundenrechte
 
@@ -2132,19 +3327,23 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (2) Vor allgemeinen Maßnahmen nach Absatz 1 sind die Spitzenverbände der Institute und des Verbraucherschutzes zu hören.
 
+> (+++ §§ 22 u. 23: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 3 +++) (+++ § 23: Zur Anwendung vgl. § 33 KAGB +++) (+++ § 23: Zur Anwendung vgl. § 3 Nr. 7 KfWV +++)
+
 ### § 23a — Sicherungseinrichtung
 
 (1) Ein Institut, das Bankgeschäfte im Sinne des § 1 Abs. 1 Satz 2 Nr. 1, 4 oder 10 betreibt oder Finanzdienstleistungen im Sinne des § 1 Abs. 1a Satz 2 Nr. 1 bis 4 erbringt, hat Kunden, die nicht Institute sind, im Preisaushang über die Zugehörigkeit zu einer Einrichtung zur Sicherung der Ansprüche von Einlegern und Anlegern (Sicherungseinrichtung) zu informieren. Das Institut hat ferner Kunden, die nicht Institute sind, vor Aufnahme der Geschäftsbeziehung in Textform in leicht verständlicher Form, soweit nicht die Sätze 3 bis 10 anzuwenden sind, über die für die Sicherung geltenden Bestimmungen einschließlich Umfang und Höhe der Sicherung zu informieren. Die Einleger bestätigen in Bezug auf ihre Ansprüche aus § 5 des Einlagensicherungsgesetzes den Empfang dieser Informationen auf dem im Anhang I dieses Gesetzes enthaltenen Informationsbogen. Die Bestätigung, dass es sich bei den Einlagen um entschädigungsfähige Einlagen handelt, erhalten die Einleger auf ihren Kontoauszügen, einschließlich eines Verweises auf den Informationsbogen in Anhang I. Die Internetseite des einschlägigen Einlagensicherungssystems wird auf dem Informationsbogen angegeben. Der in Anhang I festgelegte Informationsbogen wird dem Einleger mindestens einmal jährlich zur Verfügung gestellt. Nutzt ein Einleger das Internetbanking, so können ihm die Informationen elektronisch übermittelt werden. Auf Wunsch des Einlegers werden sie in Papierform zur Verfügung gestellt. Die dem Einleger gewährten Informationen dürfen für Werbezwecke nur auf das Einlagensicherungssystem und seine Funktionsweise hinweisen. § 3 Absatz 2 des Einlagensicherungsgesetzes gilt entsprechend. Sofern Einlagen und andere rückzahlbare Gelder nicht gesichert sind, hat das Institut auf diese Tatsache in den Allgemeinen Geschäftsbedingungen, im Preisaushang und an hervorgehobener Stelle in den Vertragsunterlagen vor Aufnahme der Geschäftsbeziehung hinzuweisen, es sei denn, die rückzahlbaren Gelder sind in Pfandbriefen, Kommunalschuldverschreibungen oder anderen Schuldverschreibungen, welche die Voraussetzungen des Artikels 52 Absatz 4 Satz 1 und 2 der Richtlinie 2009/65/EG in der Fassung vom 27. November 2019 erfüllen, verbrieft. Die Informationen in den Vertragsunterlagen gemäß Satz 11 dürfen keine anderen Erklärungen enthalten und sind gesondert von den Kunden zu bestätigen. Die Sätze 7 und 8 gelten entsprechend. Außerdem müssen auf Anfrage Informationen über die Bedingungen der Sicherung einschließlich der für die Geltendmachung der Entschädigungsansprüche erforderlichen Formalitäten erhältlich sein.
 
 (2) Scheidet ein Institut aus einer Sicherungseinrichtung aus, hat es die Kunden, die nicht Institute sind, sowie die Bundesanstalt und die Deutsche Bundesbank hierüber unverzüglich in Textform zu unterrichten.
 
-## 5.: Besondere Pflichten der Institute, ihrer Geschäftsleiter sowie der Finanzholding-Gesellschaften, der gemischten Finanzholding-Gesellschaften und der gemischten Holdinggesellschaften
+> (+++ § 23a: Zur Nichtanwendung vgl. § 53b Abs. 3 Satz 3 +++) (+++ § 23a: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 4 u. Abs. 3 Satz 2 +++) (+++ § 23a Abs. 1 Satz 2 u. 12, Abs. 2: Zur Anwendung vgl. § 32 KAGB +++)
+
+## 5.: Besondere Pflichten
 
 ### § 24 — Anzeigen; Verordnungsermächtigung
 
-(1) Ein Institut hat der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich anzuzeigen
+(1) Ein Institut hat unverzüglich anzuzeigen
 
-1. die Absicht der Bestellung eines Geschäftsleiters oder eines bestellten Vertreters des Geschäftsleiters, der im Fall der Verhinderung eines Geschäftsleiters dessen Funktion ausüben soll, sowie die Absicht der Ermächtigung einer Person zur Einzelvertretung des Instituts in dessen gesamtem Geschäftsbereich, jeweils unter Angabe der Tatsachen, die für die Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung der jeweiligen Aufgaben wesentlich sind, und des Ergebnisses der Beurteilung dieser Kriterien durch das anzeigende Institut, sowie den Vollzug, die Aufgabe oder die Änderung einer solchen Absicht; neue Tatsachen, die sich auf die ursprüngliche Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit erheblich auswirken, sind ebenfalls unverzüglich nach Kenntniserlangung anzuzeigen;
+1. die Absicht der Bestellung eines Geschäftsleiters oder eines bestellten Vertreters des Geschäftsleiters, der im Fall der Verhinderung eines Geschäftsleiters dessen Funktion ausüben soll, sowie die Absicht der Ermächtigung einer Person zur Einzelvertretung des Instituts in dessen gesamtem Geschäftsbereich, jeweils unter Angabe der Tatsachen, die für die Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung der jeweiligen Aufgaben wesentlich sind, und des Ergebnisses der Beurteilung dieser Kriterien durch das anzeigende Institut, sowie den Vollzug, die Aufgabe oder die Änderung einer solchen Absicht; handelt es sich um einen Geschäftsleiter eines großen Unternehmens im Sinne des § 1 Absatz 1c, hat die Anzeige der Absicht der Bestellung spätestens 30 Arbeitstage vor der Übernahme der Funktion zu erfolgen;
 
 2. das Ausscheiden eines Geschäftsleiters oder bestellten Vertreters des Geschäftsleiters, der im Fall der Verhinderung eines Geschäftsleiters dessen Funktion ausüben soll, sowie die Entziehung der Befugnis zur Einzelvertretung des Instituts in dessen gesamtem Geschäftsbereich;
 
@@ -2176,13 +3375,19 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 14b. unter Vorlage eines Auszugs aus der Versammlungsniederschrift den Beschluss über die Änderung eines Beschlusses über die Billigung einer höheren variablen Vergütung nach § 25a Absatz 5 Satz 5 einschließlich der Angabe aller gebilligten, über das Verhältnis gemäß § 25a Absatz 5 Satz 2 hinausgehenden Höchstwerte;
 
-15. die Bestellung eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans unter Angabe der Tatsachen, die zur Beurteilung ihrer Zuverlässigkeit, Sachkunde und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung ihrer Aufgaben notwendig sind; neue Tatsachen, die sich auf die ursprüngliche Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit erheblich auswirken, sind ebenfalls unverzüglich nach Kenntniserlangung anzuzeigen;
+15. die Bestellung eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans unter Angabe der Tatsachen, die zur Beurteilung ihrer Zuverlässigkeit, Sachkunde und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung ihrer Aufgaben notwendig sind; soll die im ersten Halbsatz bezeichnete Person oder ein bereits bestelltes Mitglied die Funktion des Vorsitzenden des Verwaltungs- oder Aufsichtsorgans in einem großen Unternehmen im Sinne des § 1 Absatz 1c wahrnehmen, ist dies unter Angabe der im ersten Halbsatz genannten Tatsachen spätestens 30 Arbeitstage vor der Übernahme der Funktion anzuzeigen; § 25d Absatz 2 Satz 2 und 3 gilt entsprechend;
 
 15a. das Ausscheiden eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans;
 
-16. (weggefallen)
+15b. bei großen Unternehmen im Sinne des § 1 Absatz 1c die Ernennung von Inhabern besonderer Schlüsselfunktionen unter Angabe der Tatsachen, die für die Beurteilung der Zuverlässigkeit und der fachlichen Eignung für die Wahrnehmung ihrer Aufgaben notwendig sind;
 
-17. Kredite a)an Kommanditisten, Gesellschafter einer Gesellschaft mit beschränkter Haftung, Aktionäre, Kommanditaktionäre oder Anteilseigner an einem Institut des öffentlichen Rechts, wenn diesen jeweils mehr als 25 Prozent des Kapitals (Nennkapital, Summe der Kapitalanteile) des Instituts gehören oder ihnen jeweils mehr als 25 Prozent der Stimmrechte an dem Institut zustehen und der Kredit zu nicht marktmäßigen Bedingungen gewährt oder nicht banküblich besichert worden ist, undb)an Personen, die Kapital, soweit es sich nicht um Kapital nach Buchstabe a handelt, nach Artikel 26 Absatz 1 Buchstabe a und Artikel 51 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 gewährt haben, das mehr als 25 Prozent des Kernkapitals nach Artikel 25 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ohne Berücksichtigung des Kapitals nach Artikel 26 Absatz 1 Buchstabe a und Artikel 51 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 beträgt, wenn der Kredit zu nicht marktmäßigen Bedingungen gewährt oder nicht banküblich besichert worden ist; an Kommanditisten, Gesellschafter einer Gesellschaft mit beschränkter Haftung, Aktionäre, Kommanditaktionäre oder Anteilseigner an einem Institut des öffentlichen Rechts, wenn diesen jeweils mehr als 25 Prozent des Kapitals (Nennkapital, Summe der Kapitalanteile) des Instituts gehören oder ihnen jeweils mehr als 25 Prozent der Stimmrechte an dem Institut zustehen und der Kredit zu nicht marktmäßigen Bedingungen gewährt oder nicht banküblich besichert worden ist, und an Personen, die Kapital, soweit es sich nicht um Kapital nach Buchstabe a handelt, nach Artikel 26 Absatz 1 Buchstabe a und Artikel 51 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 gewährt haben, das mehr als 25 Prozent des Kernkapitals nach Artikel 25 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ohne Berücksichtigung des Kapitals nach Artikel 26 Absatz 1 Buchstabe a und Artikel 51 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 beträgt, wenn der Kredit zu nicht marktmäßigen Bedingungen gewährt oder nicht banküblich besichert worden ist;
+16. bei großen Unternehmen im Sinne des § 1 Absatz 1c die Abberufung von Inhabern besonderer Schlüsselfunktionen, einschließlich einer gemäß § 25c Absatz 4a Nummer 3 Buchstabe i erforderlichen Zustimmung des Verwaltungs- oder Aufsichtsorgans;
+
+17. Kredite
+
+a) an Kommanditisten, Gesellschafter einer Gesellschaft mit beschränkter Haftung, Aktionäre, Kommanditaktionäre oder Anteilseigner an einem Institut des öffentlichen Rechts, wenn diesen jeweils mehr als 25 Prozent des Kapitals (Nennkapital, Summe der Kapitalanteile) des Instituts gehören oder ihnen jeweils mehr als 25 Prozent der Stimmrechte an dem Institut zustehen und der Kredit zu nicht marktmäßigen Bedingungen gewährt oder nicht banküblich besichert worden ist, und
+
+b) an Personen, die Kapital, soweit es sich nicht um Kapital nach Buchstabe a handelt, nach Artikel 26 Absatz 1 Buchstabe a und Artikel 51 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 gewährt haben, das mehr als 25 Prozent des Kernkapitals nach Artikel 25 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 ohne Berücksichtigung des Kapitals nach Artikel 26 Absatz 1 Buchstabe a und Artikel 51 Buchstabe a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 beträgt, wenn der Kredit zu nicht marktmäßigen Bedingungen gewährt oder nicht banküblich besichert worden ist;
 
 18. (weggefallen)
 
@@ -2190,7 +3395,7 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 20. das Absinken der Verschuldungsquote unter die Mindesteigenmittelanforderung nach Artikel 92 Absatz 1 Buchstabe d der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025, die Unterschreitung der zusätzlichen Eigenmittelanforderungen zur Absicherung gegen Risiken einer übermäßigen Verschuldung nach § 6c sowie nach § 10 Absatz 3 und 4 und die Unterschreitung des Puffers der Verschuldungsquote nach Artikel 92 Absatz 1a der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025.
 
-(1a) Ein Institut hat der Aufsichtsbehörde und der Deutschen Bundesbank jährlich anzuzeigen:
+(1a) Ein Institut hat jährlich anzuzeigen:
 
 1. seine engen Verbindungen zu anderen natürlichen Personen oder Unternehmen,
 
@@ -2200,7 +3405,17 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 4. die Anzahl seiner inländischen Zweigstellen,
 
-5. die Informationen, die für einen Vergleich der Vergütungstrends und ‑praktiken im Sinne des Artikels 75 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlich sind, soweit es sich um Folgendes handelt: a)ein CRR-Kreditinstitut, das ein bedeutendes Institut im Sinne des § 1 Absatz 3c ist,b)ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut, das bedeutend im Sinne des § 1 Absatz 3c ist, angehört,c)ein Institut oder ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, bei dem die Europäische Zentralbank Aufsichtsbehörde ist, oderd)ein CRR-Kreditinstitut, das von der Aufsichtsbehörde oder der Deutschen Bundesbank dazu aufgefordert wurde;der Vergleich umfasst auch die Vergütungstrends und -praktiken in Bezug auf die Mitglieder des Verwaltungs- und Aufsichtsorgans; ein CRR-Kreditinstitut, das ein bedeutendes Institut im Sinne des § 1 Absatz 3c ist, ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut, das bedeutend im Sinne des § 1 Absatz 3c ist, angehört, ein Institut oder ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, bei dem die Europäische Zentralbank Aufsichtsbehörde ist, oder ein CRR-Kreditinstitut, das von der Aufsichtsbehörde oder der Deutschen Bundesbank dazu aufgefordert wurde;
+5. die Informationen, die für einen Vergleich der Vergütungstrends und ‑praktiken im Sinne des Artikels 75 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlich sind, soweit es sich um Folgendes handelt:
+
+a) ein CRR-Kreditinstitut, das ein bedeutendes Institut im Sinne des § 1 Absatz 3c ist,
+
+b) ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut, das bedeutend im Sinne des § 1 Absatz 3c ist, angehört,
+
+c) ein Institut oder ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, bei dem die Europäische Zentralbank Aufsichtsbehörde ist, oder
+
+d) ein CRR-Kreditinstitut, das von der Aufsichtsbehörde oder der Deutschen Bundesbank dazu aufgefordert wurde;
+
+der Vergleich umfasst auch die Vergütungstrends und -praktiken in Bezug auf die Mitglieder des Verwaltungs- und Aufsichtsorgans;
 
 6. soweit es sich um ein CRR-Kreditinstitut oder um ein übergeordnetes Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut angehört, handelt, die Informationen über Geschäftsleiter, Mitglieder des Verwaltungs- oder Aufsichtsorgans und Mitarbeiter mit jeweils einer Gesamtvergütung von jährlich mindestens 1 Million Euro im Sinne des Artikels 75 Absatz 3 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, die für eine aggregierte Veröffentlichung durch die Europäische Bankenaufsichtsbehörde erforderlich sind; für Kreditinstitute nach § 53 Absatz 1, die das Einlagengeschäft im Sinne des § 1 Absatz 1 Satz 2 Nummer 1 betreiben, gilt dies entsprechend, und
 
@@ -2208,39 +3423,49 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (1b) Bei der Anzeige eines Kredits nach Absatz 1 Nummer 17 hat das Institut die gestellten Sicherheiten und die Kreditbedingungen anzugeben. Es hat einen Kredit, den es nach Absatz 1 Nummer 17 angezeigt hat, unverzüglich erneut der Aufsichtsbehörde und der Deutschen Bundesbank anzuzeigen, wenn die gestellten Sicherheiten oder die Kreditbedingungen rechtsgeschäftlich geändert werden, und die entsprechenden Änderungen anzugeben. Die Aufsichtsbehörde kann von den Instituten fordern, ihr und der Deutschen Bundesbank alle fünf Jahre eine Sammelanzeige der nach Absatz 1 Nummer 17 anzuzeigenden Kredite einzureichen.
 
+(1c) Ein CRR-Kreditinstitut, das über einen Beschluss über die Billigung eines höheren Höchstwerts für die variable Vergütung nach § 25a Absatz 5 Satz 5 verfügt, hat zweijährlich die Informationen anzuzeigen, die für die Zwecke des Artikels 94 Absatz 1 Buchstabe g Unterabsatz 2 Spiegelstrich 5 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlich sind.
+
 (1d) Ein CRR-Kreditinstitut, das bedeutend im Sinne des § 1 Absatz 3c ist, bei dem die Europäische Zentralbank Aufsichtsbehörde ist, oder das von der Aufsichtsbehörde oder der Deutschen Bundesbank dazu aufgefordert wurde, hat dreijährlich die Informationen zum geschlechtsspezifischen Lohngefälle anzuzeigen, die für die Zwecke des Artikels 75 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlich sind.
 
 (1e) Ein CRR-Kreditinstitut, das bedeutend im Sinne des § 1 Absatz 3c ist oder das von der Aufsichtsbehörde oder der Deutschen Bundesbank dazu aufgefordert wurde, hat dreijährlich die für einen Vergleich der Diversität in den Instituten nach Artikel 91 Absatz 9 in Verbindung mit Artikel 75 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlichen Informationen anzuzeigen.
 
+(1f) Ein CRR-Kreditinstitut hat die geplante wesentliche Übertragung von Vermögenswerten oder Verbindlichkeiten unverzüglich im Voraus anzuzeigen, wobei jedes Unternehmen, das an der geplanten Übertragung beteiligt ist, anzeigepflichtig ist. Die Anzeigepflicht gilt auch, soweit an der Übertragung nur Unternehmen derselben Gruppe beteiligt sind. Die Aufsichtsbehörde bestätigt umgehend, in jedem Fall jedoch innerhalb von zehn Arbeitstagen nach Erhalt der Anzeige nach Satz 1 in Textform deren Eingang. Ein CRR-Kreditinstitut hat der Aufsichtsbehörde und der Deutschen Bundesbank die beabsichtigte direkte oder indirekte Veräußerung einer wesentlichen Beteiligung im Sinne des § 1 Absatz 9b unter Angabe ihres Umfangs im Voraus anzuzeigen.
+
 (2) Hat ein Institut die Absicht, sich mit einem anderen Institut im Sinne dieses Gesetzes, einem Wertpapierinstitut im Sinne des § 2 Absatz 1 des Wertpapierinstitutsgesetzes, einem E-Geld-Institut im Sinne des Zahlungsdiensteaufsichtsgesetzes, einem Zahlungsinstitut im Sinne des Zahlungsdiensteaufsichtsgesetzes oder einem Institut im Sinne des § 2 Absatz 4 des Kryptomärkteaufsichtsgesetzes zu vereinigen, hat es dies der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich anzuzeigen.
 
-(2a) Ein Mitglied eines Verwaltungs- oder Aufsichtsorgans eines CRR-Kreditinstituts, das bedeutend im Sinne des § 1 Absatz 3c ist, einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft hat der Aufsichtsbehörde und der Deutschen Bundesbank die Aufnahme und die Beendigung einer Tätigkeit als Geschäftsleiter oder als Aufsichtsrats- oder Verwaltungsratsmitglied eines anderen Unternehmens unverzüglich anzuzeigen.
+(2a) Unternehmen haben neue Tatsachen nach Kenntniserlangung unverzüglich anzuzeigen, die sich auf die ursprüngliche Beurteilung der Zuverlässigkeit, der fachlichen Eignung, der Sachkunde oder der ausreichenden zeitlichen Verfügbarkeit der nach dieser Vorschrift anzuzeigenden Geschäftsleiter, Mitglieder von Verwaltungs- und Aufsichtsorganen sowie Inhaber besonderer Schlüsselfunktionen großer Unternehmen erheblich auswirken. Die Geschäftsleiter und Mitglieder von Verwaltungs- und Aufsichtsorganen haben hierbei mitzuwirken, insbesondere ist die Aufnahme und die Beendigung einer Tätigkeit als Geschäftsleiter oder als Aufsichtsrats- oder Verwaltungsratsmitglied eines anderen Unternehmens anzuzeigen.
 
-(3) Ein Geschäftsleiter eines Instituts und die Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft tatsächlich führen, haben der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich anzuzeigen
+(3) Ein Geschäftsleiter eines Instituts, einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft hat unverzüglich die Übernahme und die Aufgabe einer unmittelbaren Beteiligung an einem Unternehmen sowie Veränderungen in der Höhe der Beteiligung anzuzeigen. Als unmittelbare Beteiligung gilt das Halten von mindestens 25 Prozent der Anteile am Kapital des Unternehmens.
 
-1. die Aufnahme und die Beendigung einer Tätigkeit als Geschäftsleiter oder als Aufsichtsrats- oder Verwaltungsratsmitglied eines anderen Unternehmens und
+(3a) Eine Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft hat unverzüglich anzuzeigen:
 
-2. die Übernahme und die Aufgabe einer unmittelbaren Beteiligung an einem Unternehmen sowie Veränderungen in der Höhe der Beteiligung.
+1. die Absicht der Bestellung eines Geschäftsleiters unter Angabe der Tatsachen, die für die Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung seiner Aufgaben wesentlich sind, und des Ergebnisses der Beurteilung dieser Kriterien durch die anzeigende Finanzholding-Gesellschaft, sowie den Vollzug einer solchen Absicht; handelt es sich um einen Geschäftsleiter eines großen Unternehmens im Sinne des § 1 Absatz 1c, hat die Anzeige der Absicht der Bestellung spätestens 30 Arbeitstage vor der Übernahme der Funktion zu erfolgen;
 
-(3a) Eine Finanzholding-Gesellschaft hat der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich anzuzeigen:
-
-1. die Absicht der Bestellung einer Person, die die Geschäfte der Finanzholding-Gesellschaft tatsächlich führen soll, unter Angabe der Tatsachen, die für die Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit für das Wahrnehmen seiner Aufgaben wesentlich sind, und des Ergebnisses der Beurteilung dieser Kriterien durch die anzeigende Finanzholding-Gesellschaft, sowie den Vollzug einer solchen Absicht; neue Tatsachen, die sich auf die ursprüngliche Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit erheblich auswirken, sind ebenfalls unverzüglich nach Kenntniserlangung anzuzeigen;
-
-2. das Ausscheiden einer Person, die die Geschäfte der Finanzholding-Gesellschaft tatsächlich geführt hat;
+2. das Ausscheiden eines Geschäftsleiters;
 
 3. Änderungen der Struktur der Finanzholding-Gruppe in der Weise, dass die Gruppe künftig branchenübergreifend tätig wird;
 
-4. die Bestellung eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans unter Angabe der Tatsachen, die zur Beurteilung ihrer Zuverlässigkeit, Sachkunde und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung ihrer Aufgaben notwendig sind; neue Tatsachen, die sich auf die ursprüngliche Beurteilung der Zuverlässigkeit, der fachlichen Eignung und der ausreichenden zeitlichen Verfügbarkeit erheblich auswirken, sind ebenfalls unverzüglich nach Kenntniserlangung anzuzeigen;
+4. die Bestellung eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans unter Angabe der Tatsachen, die zur Beurteilung ihrer Zuverlässigkeit, Sachkunde und der ausreichenden zeitlichen Verfügbarkeit für die Wahrnehmung ihrer Aufgaben notwendig sind; soll die im ersten Halbsatz bezeichnete Person die Funktion des Vorsitzenden des Verwaltungs- oder Aufsichtsorgans in einem großen Unternehmen im Sinne des § 1 Absatz 1c wahrnehmen, ist dies unter Angabe der im ersten Halbsatz genannten Tatsachen spätestens 30 Arbeitstage vor der Übernahme der Funktion anzuzeigen; § 25d Absatz 2 Satz 2 und 3 gilt entsprechend;
 
-5. das Ausscheiden eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans.
+5. das Ausscheiden eines Mitglieds und stellvertretender Mitglieder des Verwaltungs- oder Aufsichtsorgans;
 
-(3b) Die Bundesanstalt und die Deutsche Bundesbank können Instituten oder Arten oder Gruppen von Instituten zusätzliche Anzeige- und Meldepflichten auferlegen, insbesondere um vertieften Einblick in die Entwicklung der wirtschaftlichen Verhältnisse der Institute, deren Grundsätze einer ordnungsgemäßen Geschäftsführung und in die Fähigkeiten der Mitglieder der Organe des Instituts zu erhalten, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt und der Deutschen Bundesbank erforderlich ist. Zusätzliche Anzeige- und Meldepflichten nach Satz 1 dürfen nur auferlegt werden, wenn die Anordnung für den Zweck, für den die Angaben erforderlich sind, verhältnismäßig ist und die verlangten Angaben nicht schon vorhanden sind.
+6. bei großen Unternehmen im Sinne des § 1 Absatz 1c die Ernennung von Inhabern besonderer Schlüsselfunktionen unter Angabe der Tatsachen, die für die Beurteilung der Zuverlässigkeit und der fachlichen Eignung für die Wahrnehmung ihrer Aufgaben notwendig sind;
 
-(3c) Soweit die Europäische Zentralbank Aufsichtsbehörde ist, sind die Anzeigen nach den Absätzen 1 bis 3a auch gegenüber der Bundesanstalt abzugeben. Die Anzeigen gemäß Absatz 1 Nummer 1, 2, 15 und 15a sowie Absatz 3a Satz 1 Nummer 1, 2, 4 und 5 sind nur gegenüber der Bundesanstalt und der Deutschen Bundesbank abzugeben.
+7. bei großen Unternehmen im Sinne des § 1 Absatz 1c die Abberufung von Inhabern besonderer Schlüsselfunktionen;
+
+8. die geplante wesentliche Übertragung von Vermögenswerten oder Verbindlichkeiten im Voraus der Übertragung, wobei jedes Unternehmen, das an der geplanten Übertragung beteiligt ist, auf Einzelbasis anzeigepflichtig ist; die Anzeigepflicht gilt auch, wenn an der Übertragung nur Unternehmen derselben Gruppe beteiligt sind; die Aufsichtsbehörde bestätigt umgehend, spätestens jedoch innerhalb von zehn Arbeitstagen nach Erhalt der Anzeige in Textform deren Eingang, und
+
+9. die beabsichtigte direkte oder indirekte Veräußerung einer wesentlichen Beteiligung im Sinne des § 1 Absatz 9b unter Angabe ihres Umfangs.
+
+Das einer Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe im Sinne des § 10a Absatz 2 übergeordnete Unternehmen hat ferner einmal jährlich in einer Sammelanzeige die gruppenangehörigen Unternehmen anzuzeigen. Die Aufsichtsbehörde übermittelt den zuständigen Stellen der anderen Staaten des Europäischen Wirtschaftsraums, der Europäischen Bankenaufsichtsbehörde und der Europäischen Kommission eine Aufstellung über die eingegangenen Sammelanzeigen nach Satz 2. Die Begründung, die Veränderung oder die Aufgabe solcher Beteiligungen oder Unternehmensbeziehungen sind der Aufsichtsbehörde und der Deutschen Bundesbank unverzüglich anzuzeigen.
+
+(3b) Die Bundesanstalt und die Deutsche Bundesbank können Instituten oder Arten oder Gruppen von Instituten zusätzliche Anzeige- und Meldepflichten auferlegen, insbesondere um vertieften Einblick in die Entwicklung der wirtschaftlichen Verhältnisse der Institute, deren Grundsätze einer ordnungsgemäßen Geschäftsführung und in die Fähigkeiten der Mitglieder der Organe des Instituts zu erhalten, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt und der Deutschen Bundesbank erforderlich ist. Zusätzliche Anzeige- und Meldepflichten nach Satz 1 dürfen nur auferlegt werden, wenn die Anordnung für den Zweck, für den die Angaben erforderlich sind, verhältnismäßig ist und die verlangten Angaben nicht schon vorhanden sind. Instituten, bei denen die Voraussetzungen des § 45 Absatz 1, des § 45a Absatz 1, des § 45b Absatz 1 oder des § 46 Absatz 1 Satz 1 vorliegen, kann die Bundesanstalt auferlegen, Anzeigen nach Absatz 1 Nummer 1 und Absatz 3a Nummer 1 bis zu 30 Arbeitstage vor Übernahme der Position einzureichen.
+
+(3c) Zum Empfang und zur Nutzung der in dieser Vorschrift geregelten Anzeigen sind die Bundesanstalt, die Deutsche Bundesbank, die Europäische Zentralbank, soweit sie Aufsichtsbehörde ist, und die Europäische Bankenaufsichtsbehörde, soweit sie in diesem Gesetz oder der Rechtsverordnung nach Absatz 4 dazu bestimmt ist, berechtigt. Soweit in der Rechtsverordnung nach Absatz 4 keine Empfängerin bestimmt wird, sind die Anzeigen an die Aufsichtsbehörde und die Deutsche Bundesbank zu richten.
 
 (3d) (weggefallen)
 
-(3e) Bei Anzeigen nach Absatz 1 Nummer 1 und 15 sowie Absatz 3a Satz 1 Nummer 1 und 4 kann die Aufsichtsbehörde zur Beurteilung der Zuverlässigkeit, der fachlichen Eignung oder der Sachkunde und der ausreichenden zeitlichen Verfügbarkeit auch Interviews mit den angezeigten Personen führen.
+(3e) Bei Anzeigen nach Absatz 1 Nummer 1, 15 und 15b sowie Absatz 3a Satz 1 Nummer 1, 4 und 6 kann die Aufsichtsbehörde zur Beurteilung der Zuverlässigkeit, der fachlichen Eignung oder der Sachkunde und der ausreichenden zeitlichen Verfügbarkeit auch Interviews mit den angezeigten Personen führen.
 
 (3f) Ein CRR-Kreditinstitut oder das übergeordnete Unternehmen einer Institutsgruppe, einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe, der ein CRR-Kreditinstitut angehört, hat der Bundesanstalt unverzüglich das Erreichen und das erneute Unterschreiten eines Schwellenwertes nach § 3 Absatz 2 Satz 1 anzuzeigen.
 
@@ -2258,6 +3483,10 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 6. einzuholende Registerauskünfte einschließlich der erforderlichen Mitwirkungspflichten
 
+erlassen und die bestehenden Anzeigepflichten durch die Verpflichtung zur Erstattung von Sammelanzeigen und die Einreichung von Sammelaufstellungen ergänzen, insbesondere um einheitliche Unterlagen zur Beurteilung der von den Instituten durchgeführten Bankgeschäfte und Finanzdienstleistungen zu erhalten. In der Rechtsverordnung können ebenfalls nähere Bestimmungen für die Führung eines öffentlichen Registers durch die Bundesanstalt sowie über die Zugriffsmöglichkeiten auf Seiten dieses Registers und die Zuweisung von Verantwortung für die Richtigkeit und Aktualität der Seiten erlassen werden. Es kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass Rechtsverordnungen der Bundesanstalt im Einvernehmen mit der Deutschen Bundesbank ergehen. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute anzuhören.
+
+> (+++ § 24: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 24 Abs. 1 Nr. 1 u. 2: Zur Nichtanwendung vgl. § 2 Abs. 9f +++) (+++ § 24 Abs. 1 Nr. 1, 2 u. Abs. 1a Nr. 2: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++) (+++ § 24 Abs. 1 Nr. 1 Halbsatz 2, Abs. 3a Nr. 1 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++) (+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14, 14a, 16 u. 17, Abs. 1a Nr. 4 bis 8, Abs. 1b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++) (+++ § 24 Abs. 1 Nr. 4, 6, 9, 11, 14 bis 14b, 16 u. 17, Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ § 24 Abs. 1 Nr. 4, 9, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ § 24 Abs. 1 Nr. 4, 14 bis 14b: Zur Nichtanwendung vgl. § 2 Abs. 7b +++) (+++ § 24 Abs. 1 Nr. 5 u. 7: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 5 +++) (+++ § 24 Abs. 1 Nr. 6, 10, 14 bis 14b, 16, Abs. 1a Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ § 24 Abs. 1 Nr. 9: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++) (+++ § 24 Abs. 1 Nr. 9: Zur Geltung vgl. § 2 Abs. 9a Satz 2 +++) (+++ § 24 Abs. 1 Nr. 14 bis 14b: Zur Nichtgeltung vgl. § 2 Abs. 8a +++) (+++ § 24 Abs. 1 Nr. 15 Halbsatz 2, Abs. 3a Nr. 4 Halbsatz 2: Zur erstmaligen Anwendung vgl. § 64c Abs. 2 +++) (+++ § 24 Abs. 1 Nr. 16, 17 u. Abs. 1a Nr. 5: Zur Nichtanwendung vgl. § 51c Abs. 4 +++) (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
+
 ### § 24a — Errichtung einer Zweigniederlassung und Erbringung grenzüberschreitender Dienstleistungen in anderen Staaten des Europäischen Wirtschaftsraums
 
 (1) Ein CRR-Kreditinstitut hat der Bundesanstalt und der Deutschen Bundesbank unverzüglich nach Maßgabe des Satzes 2 die Absicht anzuzeigen, in einem anderen Staat des Europäischen Wirtschaftsraums
@@ -2265,6 +3494,20 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 1. eine Zweigniederlassung zu errichten oder
 
 2. ohne dort eine Zweigniederlassung zu errichten, vertraglich gebundene Vermittler mit Sitz oder gewöhnlichem Aufenthalt in diesem Staat des Europäischen Wirtschaftsraums heranzuziehen.
+
+Die Anzeige muss enthalten
+
+1. die Angabe des Mitgliedstaats, in dem die Zweigniederlassung errichtet werden soll oder in dem ohne Errichtung einer Zweigniederlassung dort ansässige vertraglich gebundene Vermittler herangezogen werden sollen,
+
+2. einen Geschäftsplan, aus dem die Art der geplanten Geschäfte, der organisatorische Aufbau der Zweigniederlassung und eine Absicht zur Heranziehung vertraglich gebundener Vermittler, hervorgehen sowie die Namen der vertraglich gebundenen Vermittler,
+
+2a. soweit vertraglich gebundene Vermittler in einem anderen Staat des Europäischen Wirtschaftsraums ohne Errichtung einer Zweigniederlassung herangezogen werden sollen, eine Beschreibung des beabsichtigten Einsatzes der vertraglich gebundenen Vermittler und der Organisationsstruktur, einschließlich der Berichtswege, aus der hervorgeht, wie die vertraglich gebundenen Vermittler in die Unternehmensstruktur des Instituts eingebunden sind, sowie die Namen der vertraglich gebundenen Vermittler,
+
+3. die Anschrift, unter der Unterlagen des Instituts im Aufnahmemitgliedstaat angefordert und Schriftstücke zugestellt werden können, und
+
+4. die Angabe der Leiter der Zweigniederlassung.
+
+Sofern die Europäische Zentralbank die Aufsichtsbehörde ist, leitet die Bundesanstalt die Anzeige an sie weiter.
 
 (2) Besteht kein Grund, die Angemessenheit der Organisationsstruktur und der Finanzlage des Instituts anzuzweifeln, übermittelt die Aufsichtsbehörde die Angaben nach Absatz 1 Satz 2 innerhalb von drei Monaten nach Eingang der vollständigen Unterlagen den zuständigen Stellen des Aufnahmemitgliedstaates und teilt dies dem anzeigenden Institut mit. Sie unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates außerdem über die Höhe der Eigenmittel und die Angemessenheit der Eigenmittelausstattung sowie gegebenenfalls über die Einlagensicherungseinrichtung oder Anlegerentschädigungseinrichtung, der das Institut angehört, oder den gleichwertigen Schutz im Sinne des § 23a Absatz 1 Satz 1. Leitet die Aufsichtsbehörde die Angaben nach Absatz 1 Satz 2 nicht an die zuständigen Stellen des Aufnahmemitgliedstaates weiter, teilt die Aufsichtsbehörde dem Institut innerhalb von drei Monaten nach Eingang sämtlicher Angaben nach Absatz 1 Satz 2 die Gründe dafür mit. Nach Weiterleitung der Anzeige an die zuständigen Stellen des Aufnahmemitgliedstaates kann das Institut nach einer entsprechenden Mitteilung dieser Stellen oder spätestens nach Ablauf einer Zweimonatsfrist seine Tätigkeit in dem anderen Staat aufnehmen.
 
@@ -2275,6 +3518,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 2. einen Geschäftsplan mit Angabe der beabsichtigten Tätigkeiten und
 
 3. die Angabe, ob in diesem Staat vertraglich gebundene Vermittler, die ihren Sitz oder gewöhnlichen Aufenthalt im Inland haben, herangezogen werden sollen, sowie deren Namen.
+
+Besteht kein Grund, die Angemessenheit der Organisationsstruktur und der Finanzlage des Instituts anzuzweifeln, unterrichtet die Aufsichtsbehörde die zuständigen Stellen des Aufnahmemitgliedstaates innerhalb eines Monats nach Eingang der Anzeige. Das Institut hat die Unterrichtung der zuständigen Stellen des Aufnahmemitgliedstaates innerhalb dieser Frist abzuwarten, bevor es seine Tätigkeit in dem anderen Staat aufnimmt. Andernfalls teilt die Aufsichtsbehörde dem Institut die Nichtunterrichtung und deren Gründe unverzüglich mit.
 
 (3a) Beabsichtigt der Betreiber eines multilateralen oder organisierten Handelssystems, Handelsteilnehmern in anderen Staaten einen unmittelbaren Zugang zu seinem Handelssystem zu gewähren und ihnen das Handeln an seinen Märkten zu ermöglichen, hat er dies der Bundesanstalt anzuzeigen, sofern es sich um die erstmalige Zugangsgewährung an einen Handelsteilnehmer in dem betreffenden Staat handelt. Die Bundesanstalt unterrichtet die zuständigen Stellen des Aufnahmemitgliedstaates innerhalb eines Monats nach Eingang der Anzeige von dieser Absicht. Der Betreiber hat der Bundesanstalt auf Anfrage die Namen der zugelassenen Handelsteilnehmer aus diesem Staat zu nennen. Auf Ersuchen der zuständigen Stellen im Aufnahmemitgliedstaat teilt die Bundesanstalt innerhalb einer angemessenen Frist diese Angaben mit.
 
@@ -2290,6 +3535,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (6) (weggefallen)
 
+> (+++ § 24a: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, Abs. 7b, Abs. 9a Satz 1, Abs. 9e +++) (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
+
 ### § 24b — Teilnahme an Zahlungs- sowie Wertpapierliefer- und -abrechnungssystemen sowie interoperablen Systemen
 
 (1) Ein Institut hat die Absicht, ein System nach § 1 Abs. 16 zu betreiben, unverzüglich der Bundesanstalt und der Deutschen Bundesbank anzuzeigen und die Teilnehmer zu benennen. Dies gilt auch für eine spätere Änderung des Teilnehmerkreises sowie für Vereinbarungen über den Betrieb interoperabler Systeme. Die Deutsche Bundesbank teilt die ihr gemeldeten Systeme der Europäischen Wertpapier- und Marktaufsichtsbehörde mit, nachdem sie sich von der Zweckdienlichkeit der Regeln des Systems überzeugt hat. Im Fall einer Vereinbarung über den Betrieb interoperabler Systeme prüft die Deutsche Bundesbank, ob die Regeln der beteiligten Systeme über den Zeitpunkt des Einbringens und der Unwiderruflichkeit von Aufträgen miteinander vereinbar sind.
@@ -2302,6 +3549,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (5) Auf Systembetreiber, die nicht Institut sind, sind die Absätze 1 bis 4 entsprechend anzuwenden.
 
+> (+++ § 24b: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++) (+++ § 24b Abs. 5: Zur Anwendung vgl. § 46b Abs. 2 Satz 2 +++) (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
+
 ### § 24c — Automatisierter Abruf von Kontoinformationen
 
 (1) Ein Kreditinstitut hat ein Dateisystem zu führen, in dem unverzüglich folgende Daten zu speichern sind:
@@ -2309,6 +3558,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 1. die Nummer eines Kontos, das der Verpflichtung zur Legitimationsprüfung nach § 154 Absatz 2 Satz 1 der Abgabenordnung unterliegt, eines Depots oder eines Schließfachs sowie der Tag der Eröffnung und der Tag der Beendigung oder Auflösung,
 
 2. der Vor- und Nachname, die Anschrift, sowie bei natürlichen Personen der Tag der Geburt, des Inhabers und eines Verfügungsberechtigten sowie in den Fällen des § 10 Absatz 1 Nummer 2 des Geldwäschegesetzes der Vor- und Nachname und, soweit erhoben, die Anschrift eines abweichend wirtschaftlich Berechtigten im Sinne des § 3 des Geldwäschegesetzes.
+
+Bei jeder Änderung einer Angabe nach Satz 1 ist unverzüglich ein neuer Datensatz anzulegen. Die Daten sind nach Ablauf von zehn Jahren nach der Auflösung des Kontos oder Depots zu löschen. Im Falle des Satzes 2 ist der alte Datensatz nach Ablauf von drei Jahren nach Anlegung des neuen Datensatzes zu löschen. Das Kreditinstitut hat zu gewährleisten, dass die Bundesanstalt jederzeit Daten aus dem Dateisystem nach Satz 1 in einem von ihr bestimmten Verfahren automatisiert abrufen kann. Es hat durch technische und organisatorische Maßnahmen sicherzustellen, dass ihm Abrufe nicht zur Kenntnis gelangen.
 
 (2) Die Bundesanstalt darf einzelne Daten aus dem Dateisystem nach Absatz 1 Satz 1 abrufen, soweit dies zur Erfüllung ihrer aufsichtlichen Aufgaben nach diesem Gesetz oder dem Geldwäschegesetz, insbesondere im Hinblick auf unerlaubte Bankgeschäfte oder Finanzdienstleistungen oder den Missbrauch der Institute durch Geldwäsche, Terrorismusfinanzierung oder sonstige strafbare Handlungen, die zu einer Gefährdung des Vermögens der Institute führen können, erforderlich ist und besondere Eilbedürftigkeit im Einzelfall vorliegt. Die Zentralstelle für Finanztransaktionsuntersuchungen darf zur Erfüllung ihrer Aufgaben nach dem Geldwäschegesetz gleichermaßen einzelne Daten aus dem Dateisystem nach Absatz 1 Satz 1 abrufen.
 
@@ -2326,11 +3577,15 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 6. der Zentralstelle für Sanktionsdurchsetzung, soweit dies für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist.
 
+Kontenabrufersuchen an die Bundesanstalt sind nach amtlich vorgeschriebenem Datensatz über die amtlich bestimmten Schnittstellen elektronisch zu übermitteln. Die Bundesanstalt kann Ausnahmen von der elektronischen Übermittlung zulassen. Die Bundesanstalt hat die in den Dateisystemen gespeicherten Daten im automatisierten Verfahren abzurufen und sie an die ersuchende Stelle weiter zu übermitteln. Die Bundesanstalt prüft die Zulässigkeit der Übermittlung nur, soweit hierzu besonderer Anlass besteht. Die Verantwortung für die Zulässigkeit der Übermittlung trägt die ersuchende Stelle. Die Bundesanstalt darf zu den in Satz 1 genannten Zwecken ausländischen Stellen Auskunft aus dem Dateisystem nach Absatz 1 Satz 1 nach Maßgabe der allgemeinen datenschutzrechtlichen Vorschriften erteilen. § 9 Absatz 1 Satz 6 und 7 und Absatz 2 gilt entsprechend. Die Regelungen über die internationale Rechtshilfe in Strafsachen bleiben unberührt.
+
 (3a) Die Bundesanstalt erteilt auf Ersuchen Auskunft aus den Dateisystemen nach Absatz 1 Satz 1
 
 1. an die inländischen benannten Behörden im Sinne des Artikel 3 Absatz 1 der Richtlinie (EU) 2019/1153 des Europäischen Parlamentes und des Rates vom 20. Juni 2019 zur Festlegung von Vorschriften zur Erleichterung der Nutzung von Finanz- und sonstigen Informationen für die Verhütung, Aufdeckung, Untersuchung oder Verfolgung bestimmter Straftaten und zur Aufhebung des Beschlusses 2000/642/JI des Rates, soweit dies zur Erfüllung ihrer gesetzlichen Aufgaben bei der Verhütung oder Verfolgung schwerer Straftaten im Sinne des Anhangs I der Verordnung (EU) 2016/794 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und zur Ersetzung und Aufhebung der Beschlüsse 2009/371/JI, 2009/934/JI, 2009/935/JI, 2009/936/JI und 2009/968/JI des Rates (ABl. L 135 vom 24.5.2016, S. 53) erforderlich ist oder zur Unterstützung einer strafrechtlichen Ermittlung im Zusammenhang mit einer schweren Straftat;
 
 2. an das Bundeskriminalamt in seiner Funktion als nationale Stelle nach § 1 Nummer 1 des Europol-Gesetzes zum Zwecke der Weitergabe an Europol, soweit dies zur Erfüllung der Aufgaben von Europol gemäß Artikel 4 der Verordnung (EU) 2016/794 im Rahmen der Zuständigkeit von Europol im Einzelfall erforderlich ist.
+
+Die Bundesanstalt hat die Daten im automatisierten Verfahren abzurufen und sie unmittelbar an die ersuchende Stelle weiter zu übermitteln. Absatz 3 Sätze 4 und 6 gelten entsprechend.
 
 (4) Die Bundesanstalt protokolliert bei jedem Abruf
 
@@ -2344,6 +3599,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 5. die Person, die den Abruf durchgeführt hat.
 
+Bei jedem Abruf zum Zweck der Auskunftserteilung auf Ersuchen nach Absatz 3 protokolliert sie zudem die ersuchende Stelle und das Aktenzeichen der ersuchenden Stelle. Bei einem Abruf nach Absatz 3a durch eine inländische benannte Behörde im Sinne des Artikel 3 Absatz 1 Richtlinie (EU) 2019/1153 ist zudem die eindeutige Benutzerkennung derjenigen Person zu protokollieren, die das Ersuchen an die Bundesanstalt gerichtet hat und – sofern abweichend – die Benutzerkennung derjenigen Person, die Ergebnisse weiterübermittelt erhält. Die Protokolle dienen ausschließlich dem Zweck der Datenschutzkontrolle sowie der Sicherstellung der Datensicherheit. Sie werden von der oder dem Datenschutzbeauftragten der Bundesanstalt regelmäßig überprüft und auf Anforderung der oder dem Bundesbeauftragten für den Datenschutz und die Informationssicherheit zur Verfügung gestellt. Protokolle nach Satz 1 und 2 sind 18 Monate, Protokolle nach Satz 3 sind fünf Jahre zugriffsgeschützt aufzubewahren. Nach Ablauf der Aufbewahrungsfrist sind die Protokolle zu löschen, sofern sie nicht für laufende Kontrollverfahren erforderlich sind. Die Bundesanstalt stellt durch besondere Schulungsprogramme sicher, dass das eingesetzte Personal mit den geltenden Bestimmungen unter Einschluss insbesondere der europäischen und nationalen Datenschutzbestimmungen vertraut ist. Die Bundesanstalt führt eine Statistik über Zahl und Bearbeitung von Ersuchen nach Absatz 3a.
+
 (5) Das Kreditinstitut hat in seinem Verantwortungsbereich auf seine Kosten alle Vorkehrungen zu treffen, die für den automatisierten Abruf unter Sicherstellung des Datenschutzes und der Datensicherheit der Daten nach Absatz 1 Satz 1 nach dem jeweiligen Stand der Technik erforderlich sind. Dazu gehören auch, jeweils nach den Vorgaben der Bundesanstalt, die Anschaffung der zur Sicherstellung der Vertraulichkeit und des Schutzes vor unberechtigten Zugriffen erforderlichen Geräte, die Einrichtung eines geeigneten Telekommunikationsanschlusses und die Teilnahme an dem geschlossenen Benutzersystem sowie die laufende Bereitstellung dieser Vorkehrungen. Den Stand der Technik stellt die Bundesanstalt im Benehmen mit dem Bundesamt für Sicherheit in der Informationstechnik in einem von ihr bestimmten Verfahren fest.
 
 (6) Die Bundesanstalt hat dem jeweiligen Stand der Technik entsprechende Maßnahmen zur Sicherstellung von Datenschutz und Datensicherheit zu treffen, die insbesondere die Vertraulichkeit und Unversehrtheit der Daten nach Absatz 1 Satz 1 beim Abruf durch die Bundesanstalt gewährleisten. Die Bundesanstalt hat entsprechende Maßnahmen bei der Weiterübermittlung der Daten nach den Absätzen 3 und 3a zu treffen; diese Maßnahmen müssen im Falle von Ersuchen nach Absatz 3a bei den ersuchenden Behörden eine Zugangsbeschränkung auf einzelne Personen und deren eindeutige Benutzerkennung ermöglichender abgerufenen und weiter übermittelten Daten gewährleisten. Den Stand der Technik stellt die Bundesanstalt im Benehmen mit dem Bundesamt für Sicherheit in der Informationstechnik in einem von ihr bestimmten Verfahren fest.
@@ -2351,6 +3608,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 (7) Das Bundesministerium der Finanzen kann durch Rechtsverordnung Näheres regeln zu den technischen Verfahren des automatisierten Abrufs sowie der Weiterübermittlung, zu Ausnahmen von der Verpflichtung zur Übermittlung im automatisierten Verfahren sowie zur Protokollierung der Abrufe und zur Statistik über Ersuchen. Es kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
 
 (8) Soweit die Deutsche Bundesbank Konten und Depots für Dritte führt, gilt sie als Kreditinstitut nach den Absätzen 1, 5 und 6.
+
+> (+++ § 24c: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++) (+++ § 24c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 2, Abs. 9a Satz 1, Abs. 9e u. § 51c Abs. 4 +++) (+++ § 24c: Zur Geltung vgl. § 27 Abs. 2 ZAG 2018 +++) (+++ § 24c Abs. 4: Zur Anwendung vgl. § 16 Abs. 6 Satz 2 KAGB +++) (+++ § 24c Abs. 4: Zur Anwendung vgl. § 305 Abs. 6 Satz 2 VAG 2016 +++) § 24c Abs. 3 Satz 1 Nr. 2: Mit GG vereinbar gem. BVerfGE v. 13.6.2007 - 1 BvR 1550/03, 1 BvR 2357/04, 1 BvR 603/05 -
 
 ### § 25 — Finanzinformationen, Informationen zur Risikotragfähigkeit und zur Liquiditätssteuerung, Refinanzierungspläne; Verordnungsermächtigung
 
@@ -2362,6 +3621,8 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 3. Refinanzierungspläne.
 
+Die Bundesanstalt bestimmt den Kreis der nach Satz 2 Nummer 3 einreichungspflichtigen Institute jährlich im Einklang mit Artikel 16 der Verordnung (EU) Nr. 1093/2010 auf der Grundlage der diesbezüglichen Leitlinien der Europäischen Bankenaufsichtsbehörde. Die Bundesanstalt kann den Berichtszeitraum nach den Sätzen 1 und 2 für ein Institut verkürzen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist. Die Deutsche Bundesbank leitet die Angaben nach den Sätzen 1 und 2 an die Bundesanstalt mit ihrer Stellungnahme weiter; diese kann auf die Weiterleitung bestimmter Angaben nach den Sätzen 1 und 2 verzichten.
+
 (2) Ein übergeordnetes Unternehmen im Sinne des § 10a hat außerdem unverzüglich nach Ablauf eines jeden Quartals der Deutschen Bundesbank Finanzinformationen auf zusammengefasster Basis einzureichen. Ein übergeordnetes Unternehmen im Sinne des § 10a hat, sofern der Gruppe im Sinne des § 10a Absatz 1 ein Kreditinstitut mit Sitz im Inland angehört, außerdem unverzüglich einmal jährlich zu einem von der Bundesanstalt festgelegten Stichtag der Deutschen Bundesbank gemäß Absatz 1 Satz 2 Nummer 1 die Informationen zur Risikotragfähigkeit der Gruppe auf zusammengefasster Ebene einzureichen. Die Bundesanstalt kann den Berichtszeitraum nach den Sätzen 1 und 2 für ein übergeordnetes Unternehmen verkürzen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist. Absatz 1 Satz 4 und § 10a Absatz 4 und 5 über das Verfahren der Zusammenfassung, § 10a Absatz 9 über die Unterkonsolidierung von Tochtergesellschaften in Drittstaaten und Artikel 11 Absatz 1 der Verordnung (EU) Nr. 575/2013 über die Informationspflicht gelten für die Angaben nach den Sätzen 1 und 2 entsprechend. Für die Angaben nach Satz 2 gilt zudem § 25a Absatz 3 entsprechend.
 
 (3) Das Bundesministerium der Finanzen kann im Benehmen mit der Deutschen Bundesbank durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen treffen über
@@ -2372,29 +3633,51 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 3. eine Verkürzung des Berichtszeitraums nach Absatz 1 Satz 4 oder Absatz 2 Satz 3 für bestimmte Arten oder Gruppen von Instituten, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist.
 
+Die Angaben können sich auch auf nachgeordnete Unternehmen im Sinne des § 10a sowie auf Tochterunternehmen mit Sitz im Inland oder Ausland, die nicht in die Beaufsichtigung auf zusammengefasster Basis einbezogen sind, sowie auf gemischte Holdinggesellschaften mit nachgeordneten Instituten beziehen; die gemischten Holdinggesellschaften haben den Instituten die erforderlichen Angaben zu übermitteln. Das Bundesministerium der Finanzen kann die Ermächtigung zum Erlass einer Rechtsverordnung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht.
+
+> (+++ § 25: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++) (+++ § 25: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7a u. § 51c Abs. 4 +++) (+++ § 25 Abs. 1 Satz 2: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++) (+++ §§ 24 bis 24b u. 25: Zur Anwendung vgl. § 3 Nr. 8 KfWV +++)
+
 ### § 25a — Besondere organisatorische Pflichten, Bestimmungen für Risikoträger; Verordnungsermächtigung
 
-(1) Ein Institut muss über eine ordnungsgemäße Geschäftsorganisation verfügen, die die Einhaltung der vom Institut zu beachtenden gesetzlichen Bestimmungen und der betriebswirtschaftlichen Notwendigkeiten gewährleistet. Die Geschäftsleiter sind für die ordnungsgemäße Geschäftsorganisation des Instituts verantwortlich; sie haben die erforderlichen Maßnahmen für die Ausarbeitung der entsprechenden institutsinternen Vorgaben zu ergreifen, sofern nicht das Verwaltungs- oder Aufsichtsorgan entscheidet. Eine ordnungsgemäße Geschäftsorganisation muss insbesondere eine solide Unternehmensführung sowie ein angemessenes und wirksames Risikomanagement umfassen, auf dessen Basis ein Institut die Risikotragfähigkeit laufend sicherzustellen hat; das Risikomanagement umfasst insbesondere
+(1) Ein Institut muss über eine ordnungsgemäße Geschäftsorganisation verfügen, die die Einhaltung der vom Institut zu beachtenden gesetzlichen Bestimmungen und der betriebswirtschaftlichen Notwendigkeiten gewährleistet. Die Geschäftsleiter sind für die ordnungsgemäße Geschäftsorganisation des Instituts verantwortlich; sie haben die erforderlichen Maßnahmen für die Ausarbeitung der entsprechenden institutsinternen Vorgaben zu ergreifen, sofern nicht das Verwaltungs- oder Aufsichtsorgan entscheidet. Dies umfasst insbesondere wirksame Verfahren zur Ermittlung, Steuerung, Überwachung und Meldung der Risiken, denen das Institut ausgesetzt ist oder sein könnte, einschließlich kurz-, mittel- und langfristiger Umwelt-, Sozial- und Unternehmensführungsrisiken sowie des Konzentrationsrisikos, das aus Risikopositionen gegenüber zentralen Gegenparteien erwächst, unter Berücksichtigung der in Artikel 7a der Verordnung (EU) Nr. 648/2012 festgelegten Bedingungen. Eine ordnungsgemäße Geschäftsorganisation muss insbesondere eine solide Unternehmensführung sowie ein angemessenes und wirksames Risikomanagement umfassen, auf dessen Basis ein Institut die Risikotragfähigkeit laufend sicherzustellen hat; das Risikomanagement umfasst insbesondere
 
-1. die Festlegung von Strategien, insbesondere die Festlegung einer auf die nachhaltige Entwicklung des Instituts gerichteten Geschäftsstrategie und einer damit konsistenten Risikostrategie, sowie die Einrichtung von Prozessen zur Planung, Umsetzung, Beurteilung und Anpassung der Strategien;
+1. die Festlegung von Strategien, insbesondere die Festlegung einer auf die nachhaltige Entwicklung des Instituts gerichteten Geschäftsstrategie und einer damit konsistenten Risikostrategie, sowie die Einrichtung von Prozessen zur Planung, Umsetzung, Beurteilung und Anpassung der Strategien, wobei die Strategien und die hierfür eingerichteten Prozesse von kleinen und nicht komplexen Instituten im Sinne des Artikels 4 Absatz 1 Unterabsatz 1 Nummer 145 der Verordnung (EU) Nr. 575/2013 alle zwei Jahre und von den übrigen Instituten in Abhängigkeit von Art, Umfang, Komplexität und Risikogehalt der Geschäftstätigkeit regelmäßig, mindestens aber alle zwei Jahre zu überprüfen und soweit erforderlich anzupassen sind;
 
 2. Verfahren zur Ermittlung und Sicherstellung der Risikotragfähigkeit, wobei eine vorsichtige Ermittlung der Risiken, der potentiellen Verluste, die sich auf Grund von Stressszenarien ergeben, einschließlich derjenigen, die nach dem aufsichtlichen Stresstest nach § 6b Absatz 3 ermittelt werden, und des zu ihrer Abdeckung verfügbaren Risikodeckungspotenzials zugrunde zu legen ist;
 
-3. die Einrichtung interner Kontrollverfahren mit einem internen Kontrollsystem und einer Internen Revision, wobei das interne Kontrollsystem insbesondere a)aufbau- und ablauforganisatorische Regelungen mit klarer Abgrenzung der Verantwortungsbereiche,b)Prozesse zur Identifizierung, Beurteilung, Steuerung sowie Überwachung und Kommunikation der Risiken entsprechend den in Titel VII Kapitel 2 Abschnitt 2 Unterabschnitt II der Richtlinie 2013/36/EU niedergelegten Kriterien undc)eine Risikocontrolling-Funktion und eine Compliance-Funktion umfasst; aufbau- und ablauforganisatorische Regelungen mit klarer Abgrenzung der Verantwortungsbereiche, Prozesse zur Identifizierung, Beurteilung, Steuerung sowie Überwachung und Kommunikation der Risiken entsprechend den in Titel VII Kapitel 2 Abschnitt 2 Unterabschnitt II der Richtlinie 2013/36/EU niedergelegten Kriterien und eine Risikocontrolling-Funktion und eine Compliance-Funktion umfasst;
+3. die Einrichtung interner Kontrollverfahren mit einem internen Kontrollsystem und einer unabhängigen Internen Revision, wobei das interne Kontrollsystem insbesondere Folgendes umfasst:
+
+a) aufbau- und ablauforganisatorische Regelungen mit klarer Abgrenzung der Verantwortungsbereiche,
+
+b) Prozesse zur Identifizierung, Beurteilung, Steuerung sowie Überwachung und Kommunikation der Risiken entsprechend den in Titel VII Kapitel 2 Abschnitt 2 Unterabschnitt II der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 niedergelegten Kriterien und
+
+c) eine unabhängige Risikocontrolling-Funktion und eine unabhängige Compliance-Funktion;
+
+die Interne Revision darf nicht mit anderen Geschäftsbereichen oder Kontrollfunktionen des Instituts kombiniert werden;
 
 4. eine angemessene personelle und technischorganisatorische Ausstattung des Instituts;
+
+4a. angemessene Kapazitäten für das Datenmanagement sowie effektive Prozesse zur Sicherstellung der Datenqualität;
 
 5. die Festlegung eines angemessenen Notfallmanagements, insbesondere für IT-Systeme, und
 
 6. angemessene, transparente und auf eine nachhaltige Entwicklung des Instituts ausgerichtete Vergütungssysteme für Geschäftsleiter und Mitarbeiter unter Berücksichtigung von Absatz 5; dies gilt mit Ausnahme der Pflicht zur Offenlegung vergütungsbezogener Informationen nicht, soweit die Vergütung durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung vereinbart ist.
 
-(2) Die Bundesanstalt kann Vorgaben zur Ausgestaltung einer plötzlichen und unerwarteten Zinsänderung und zur Ermittlungsmethodik der Auswirkungen auf den Barwert und die Erträge bezüglich der Zinsänderungsrisiken aus den nicht unter das Handelsbuch fallenden Geschäften festlegen. Die Bundesanstalt kann gegenüber einem Institut im Einzelfall Anordnungen treffen, die geeignet und erforderlich sind, die ordnungsgemäße Geschäftsorganisation im Sinne des Absatzes 1 Satz 3 und 6 sowie die Beachtung der Vorgaben nach Satz 1 sicherzustellen.
+Die Ausgestaltung des Risikomanagements hängt von Art, Umfang, Komplexität und Risikogehalt der Geschäftstätigkeit ab. Seine Angemessenheit und Wirksamkeit ist vom Institut regelmäßig zu überprüfen. Eine ordnungsgemäße Geschäftsorganisation umfasst darüber hinaus
+
+1. angemessene Regelungen, anhand derer sich die finanzielle Lage des Instituts jederzeit mit hinreichender Genauigkeit bestimmen lässt;
+
+2. eine vollständige Dokumentation der Geschäftstätigkeit, die eine lückenlose Überwachung durch die Bundesanstalt für ihren Zuständigkeitsbereich gewährleistet; erforderliche Aufzeichnungen sind mindestens fünf Jahre aufzubewahren; § 257 Absatz 4 des Handelsgesetzbuchs bleibt unberührt, § 257 Absatz 3 und 5 des Handelsgesetzbuchs gilt entsprechend, und
+
+3. einen Prozess, der es den Mitarbeitern unter Wahrung der Vertraulichkeit ihrer Identität ermöglicht, Verstöße gegen die Verordnung (EU) Nr. 575/2013, die Verordnung (EU) Nr. 596/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG des Europäischen Parlaments und des Rates und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG der Kommission (ABl. L 173 vom 12.6.2014, S. 1; L 287 vom 21.10.2016, S. 320; L 306 vom 15.11.2016, S. 43; L 348 vom 21.12.2016, S. 83), die zuletzt durch die Verordnung (EU) 2016/1033 (ABl. L 175 vom 30.6.2016, S. 1) geändert worden ist, die Verordnung (EU) Nr. 600/2014, die Verordnung (EU) Nr. 1286/2014 oder die Verordnung (EU) 2017/1129 des Europäischen Parlaments und des Rates vom 14. Juni 2017 über den Prospekt, der beim öffentlichen Angebot von Wertpapieren oder bei deren Zulassung zum Handel an einem geregelten Markt zu veröffentlichen ist und zur Aufhebung der Richtlinie 2003/71/EG (ABl. L 168 vom 30.6.2017, S. 12) oder gegen dieses Gesetz oder gegen die auf Grund dieses Gesetzes erlassenen Rechtsverordnungen oder gegen das Wertpapierhandelsgesetz oder gegen die auf Grund des Wertpapierhandelsgesetzes erlassenen Rechtsverordnungen sowie etwaige strafbare Handlungen innerhalb des Unternehmens an geeignete Stellen zu berichten.
+
+(2) Die Bundesanstalt kann gegenüber einem Institut die Anwendung des standardisierten Ansatzes oder des vereinfachten standardisierten Ansatzes, jeweils gemäß der Delegierten Verordnung (EU) 2024/857 in der Fassung vom 1. Dezember 2023, für das Risikomanagement von Zinsänderungsrisiken aus den nicht unter das Handelsbuch fallenden Geschäften anordnen, falls die internen Verfahren und Methoden kein angemessenes und wirksames Risikomanagement in diesem Bereich gewährleisten. Die Bundesanstalt kann gegenüber einem Institut im Einzelfall Anordnungen treffen, die geeignet und erforderlich sind, die ordnungsgemäße Geschäftsorganisation im Sinne des Absatzes 1 Satz 3 und 6 sicherzustellen.
 
 (3) Die Absätze 1 und 2 gelten für Institutsgruppen, Finanzholding-Gruppen und gemischte Finanzholding-Gruppen sowie Unterkonsolidierungsgruppen nach Artikel 22 der Verordnung (EU) Nr. 575/2013 mit der Maßgabe entsprechend, dass die Geschäftsleiter des übergeordneten oder zur Unterkonsolidierung verpflichteten Unternehmens für die ordnungsgemäße Geschäftsorganisation einschließlich einer soliden Unternehmensführung sowie eines angemessenen und wirksamen Risikomanagements der Institutsgruppe, Finanzholding-Gruppe, gemischten Finanzholding-Gruppe oder der Unterkonsolidierungsgruppe verantwortlich sind. Zu einer Gruppe im Sinne von Satz 1 gehören auch Tochterunternehmen eines übergeordneten Unternehmens oder nachgeordneten Tochterunternehmens einer Institutsgruppe, Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe, auf die weder die Verordnung (EU) Nr. 575/2013 noch § 1a zur Anwendung kommt. Die Regelungen, Verfahren und Mechanismen der gruppenangehörigen Unternehmen müssen dabei kohärent sein und ineinandergreifen. Die sich aus den Sätzen 1 und 3 ergebenden Pflichten müssen von Tochterunternehmen der Gruppe mit Sitz in einem Drittstaat nur insoweit beachtet werden, als diese Pflichten nicht dem geltenden Recht im Herkunftsstaat des Tochterunternehmens entgegenstehen.
 
 (4) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Einvernehmen mit der Deutschen Bundesbank und nach Anhörung der Europäischen Zentralbank nähere Bestimmungen über die Ausgestaltung eines angemessenen und wirksamen Risikomanagements auf Einzelinstituts- und Gruppenebene gemäß Absatz 1 Satz 3 Nummer 1 bis 5 und Absatz 3 und der jeweils zugehörigen Tätigkeiten und Prozesse zu erlassen. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute zu hören.
 
-(5) Die Institute haben angemessene Verhältnisse zwischen der variablen und fixen jährlichen Vergütung für Mitarbeiter und Geschäftsleiter festzulegen. Dabei darf die variable Vergütung vorbehaltlich eines Beschlusses nach Satz 5 jeweils 100 Prozent der fixen Vergütung für jeden einzelnen Mitarbeiter oder Geschäftsleiter nicht überschreiten. Hierbei kann für bis zu 25 Prozent der variablen Vergütung der zukünftige Wert auf den Zeitpunkt der Mitteilung an die jeweiligen Mitarbeiter oder Geschäftsleiter über die Höhe der variablen Vergütung für einen Bemessungszeitraum abgezinst werden, wenn dieser Teil der variablen Vergütung in Instrumenten gezahlt wird, die für die Dauer von mindestens fünf Jahren nach dieser Mitteilung zurückbehalten werden. Bei der Zurückbehaltung dürfen ein Anspruch und eine Anwartschaft auf diesen Teil der variablen Vergütung erst nach Ablauf des Zurückbehaltungszeitraums erwachsen und während des Zurückbehaltungszeitraums lediglich ein Anspruch auf fehlerfreie Ermittlung des noch nicht zu einer Anwartschaft oder einem Anspruch erwachsenen Teils dieses Teils der variablen Vergütung bestehen, nicht aber auf diesen Teil der variablen Vergütung selbst. Die Anteilseigner, die Eigentümer, die Mitglieder oder die Träger des Instituts können über die Billigung einer höheren variablen Vergütung als nach Satz 2, die 200 Prozent der fixen Vergütung für jeden einzelnen Mitarbeiter oder Geschäftsleiter nicht überschreiten darf, beschließen. Zur Billigung einer höheren variablen Vergütung als nach Satz 2 für Mitarbeiter haben die Geschäftsleitung und das Verwaltungs- oder Aufsichtsorgan, zur Billigung einer höheren variablen Vergütung als nach Satz 2 für Geschäftsleiter nur das Verwaltungs- oder Aufsichtsorgan, einen Vorschlag zur Beschlussfassung zu machen; der Vorschlag hat die Gründe für die erbetene Billigung einer höheren variablen Vergütung als nach Satz 2 und deren Umfang, einschließlich der Anzahl der betroffenen Mitarbeiter und Geschäftsleiter sowie ihrer Funktionen, und den erwarteten Einfluss einer höheren variablen Vergütung als nach Satz 2 auf die Anforderung, eine angemessene Eigenmittelausstattung vorzuhalten, darzulegen. Der Beschlussvorschlag ist so rechtzeitig vor der Beschlussfassung bekannt zu machen, dass sich die Anteilseigner, die Eigentümer, die Mitglieder oder die Träger des Instituts angemessen informieren können; üben die Anteilseigner, die Eigentümer, die Mitglieder oder die Träger ihre Rechte in einer Versammlung aus, ist der Beschlussvorschlag mit der Einberufung der Versammlung bekannt zu machen. Der Beschluss bedarf einer Mehrheit von mindestens 66 Prozent der abgegebenen Stimmen, sofern mindestens 50 Prozent der Stimmrechte bei der Beschlussfassung vertreten sind, oder von mindestens 75 Prozent der abgegebenen Stimmen. Anteilseigner, Eigentümer, Mitglieder oder Träger die als Mitarbeiter oder Geschäftsleiter von einer höheren variablen Vergütung als nach Satz 2 betroffen wären, dürfen ihr Stimmrecht weder unmittelbar noch mittelbar ausüben.
+(5) Die Institute haben angemessene Verhältnisse zwischen der variablen und fixen jährlichen Vergütung für Mitarbeiter und Geschäftsleiter festzulegen. Sie haben die variable Vergütung vorbehaltlich eines Beschlusses nach Satz 5 jeweils bei maximal 100 Prozent der fixen Vergütung für jeden einzelnen Mitarbeiter oder Geschäftsleiter zu halten. Hierbei kann für bis zu 25 Prozent der variablen Vergütung der zukünftige Wert auf den Zeitpunkt der Mitteilung an die jeweiligen Mitarbeiter oder Geschäftsleiter über die Höhe der variablen Vergütung für einen Bemessungszeitraum abgezinst werden, wenn dieser Teil der variablen Vergütung in Instrumenten gezahlt wird, die für die Dauer von mindestens fünf Jahren nach dieser Mitteilung zurückbehalten werden. Bei der Zurückbehaltung dürfen ein Anspruch und eine Anwartschaft auf diesen Teil der variablen Vergütung erst nach Ablauf des Zurückbehaltungszeitraums erwachsen und während des Zurückbehaltungszeitraums lediglich ein Anspruch auf fehlerfreie Ermittlung des noch nicht zu einer Anwartschaft oder einem Anspruch erwachsenen Teils dieses Teils der variablen Vergütung bestehen, nicht aber auf diesen Teil der variablen Vergütung selbst. Die Anteilseigner, die Eigentümer, die Mitglieder oder die Träger des Instituts können über die Billigung einer höheren variablen Vergütung als nach Satz 2, die 200 Prozent der fixen Vergütung für jeden einzelnen Mitarbeiter oder Geschäftsleiter nicht überschreiten darf, beschließen. Zur Billigung einer höheren variablen Vergütung als nach Satz 2 für Mitarbeiter haben die Geschäftsleitung und das Verwaltungs- oder Aufsichtsorgan, zur Billigung einer höheren variablen Vergütung als nach Satz 2 für Geschäftsleiter nur das Verwaltungs- oder Aufsichtsorgan, einen Vorschlag zur Beschlussfassung zu machen; der Vorschlag hat die Gründe für die erbetene Billigung einer höheren variablen Vergütung als nach Satz 2 und deren Umfang, einschließlich der Anzahl der betroffenen Mitarbeiter und Geschäftsleiter sowie ihrer Funktionen, und den erwarteten Einfluss einer höheren variablen Vergütung als nach Satz 2 auf die Anforderung, eine angemessene Eigenmittelausstattung vorzuhalten, darzulegen. Der Beschlussvorschlag ist so rechtzeitig vor der Beschlussfassung bekannt zu machen, dass sich die Anteilseigner, die Eigentümer, die Mitglieder oder die Träger des Instituts angemessen informieren können; üben die Anteilseigner, die Eigentümer, die Mitglieder oder die Träger ihre Rechte in einer Versammlung aus, ist der Beschlussvorschlag mit der Einberufung der Versammlung bekannt zu machen. Der Beschluss bedarf einer Mehrheit von mindestens 66 Prozent der abgegebenen Stimmen, sofern mindestens 50 Prozent der Stimmrechte bei der Beschlussfassung vertreten sind, oder von mindestens 75 Prozent der abgegebenen Stimmen. Anteilseigner, Eigentümer, Mitglieder oder Träger die als Mitarbeiter oder Geschäftsleiter von einer höheren variablen Vergütung als nach Satz 2 betroffen wären, dürfen ihr Stimmrecht weder unmittelbar noch mittelbar ausüben.
 
 (5a) Auf Risikoträger und Risikoträgerinnen bedeutender Institute, deren jährliche fixe Vergütung das Dreifache der Beitragsbemessungsgrenze in der allgemeinen Rentenversicherung im Sinne des § 159 des Sechsten Buches Sozialgesetzbuch überschreitet und die keine Geschäftsführer, Betriebsleiter und ähnliche leitende Angestellte sind, die zur selbständigen Einstellung oder Entlassung von Arbeitnehmern berechtigt sind, findet § 9 Absatz 1 Satz 2 des Kündigungsschutzgesetzes mit der Maßgabe Anwendung, dass der Antrag des Arbeitgebers auf Auflösung des Arbeitsverhältnisses keiner Begründung bedarf. § 14 Absatz 1 des Kündigungsschutzgesetzes bleibt unberührt.
 
@@ -2404,13 +3687,27 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 2. Mitarbeiter mit Managementverantwortung für die Kontrollfunktionen oder die wesentlichen Geschäftsbereiche des Instituts;
 
-3. Mitarbeiter, die im oder für das vorhergehende Geschäftsjahr Anspruch auf eine Vergütung in Höhe von mindestens 500 000 Euro hatten, sofern a)diese Vergütung mindestens der durchschnittlichen Vergütung der Geschäftsleiter, der Mitglieder des Verwaltungs- oder Aufsichtsorgans sowie der Mitarbeiter der unmittelbar der Geschäftsleitung nachgelagerten Führungsebene des Instituts im Sinne von Nummer 1 entspricht, undb)die Mitarbeiter die berufliche Tätigkeit in einem wesentlichen Geschäftsbereich ausüben und sich diese Tätigkeit erheblich auf das Risikoprofil des betreffenden Geschäftsbereichs auswirkt. diese Vergütung mindestens der durchschnittlichen Vergütung der Geschäftsleiter, der Mitglieder des Verwaltungs- oder Aufsichtsorgans sowie der Mitarbeiter der unmittelbar der Geschäftsleitung nachgelagerten Führungsebene des Instituts im Sinne von Nummer 1 entspricht, und die Mitarbeiter die berufliche Tätigkeit in einem wesentlichen Geschäftsbereich ausüben und sich diese Tätigkeit erheblich auf das Risikoprofil des betreffenden Geschäftsbereichs auswirkt.
+3. Mitarbeiter, die im oder für das vorhergehende Geschäftsjahr Anspruch auf eine Vergütung in Höhe von mindestens 500 000 Euro hatten, sofern
 
-(5c) Die nach Artikel 6 Absatz 3 Satz 1 der Delegierten Verordnung (EU) 2021/923 in der jeweils geltenden Fassung an die Aufsichtsbehörde zu stellenden Anträge sind unverzüglich, spätestens jedoch sechs Monate nach Ablauf des Geschäftsjahres, zu stellen.
+a) diese Vergütung mindestens der durchschnittlichen Vergütung der Geschäftsleiter, der Mitglieder des Verwaltungs- oder Aufsichtsorgans sowie der Mitarbeiter der unmittelbar der Geschäftsleitung nachgelagerten Führungsebene des Instituts im Sinne von Nummer 1 entspricht, und
+
+b) die Mitarbeiter die berufliche Tätigkeit in einem wesentlichen Geschäftsbereich ausüben und sich diese Tätigkeit erheblich auf das Risikoprofil des betreffenden Geschäftsbereichs auswirkt.
+
+Ein bedeutendes Institut hat darüber hinaus auf Grundlage einer Risikoanalyse eigenverantwortlich alle weiteren Risikoträger zu ermitteln. Dabei sind immer mindestens die Kriterien gemäß den Artikeln 5 und 6 der Delegierten Verordnung (EU) 2021/923 in der Fassung vom 25. März 2021 zugrunde zu legen. Das Institut teilt den betroffenen Mitarbeitern und Mitarbeiterinnen die Einstufung als Risikoträger unverzüglich mit. Die Risikoanalyse ist schriftlich oder elektronisch zu dokumentieren und regelmäßig zu aktualisieren. Ausnahmen nach Artikel 6 Absatz 2 der Delegierten Verordnung (EU) 2021/923 in der Fassung vom 25. März 2021 bedürfen der Zustimmung der Geschäftsleitung und der vorherigen Kenntnisnahme durch das Verwaltungs- oder Aufsichtsorgan. Für die Zwecke dieser Vorschrift gelten die Begriffsbestimmungen sowie die Berechnungsmethoden zur Höhe der maßgeblichen Vergütung nach der Delegierten Verordnung (EU) 2021/923 in der Fassung vom 25. März 2021.
+
+(5c) Die nach Artikel 6 Absatz 3 Satz 1 der Delegierten Verordnung (EU) 2021/923 in der Fassung vom 25. März 2021 an die Aufsichtsbehörde zu stellenden Anträge sind unverzüglich, spätestens jedoch sechs Monate nach Ablauf des Geschäftsjahres, zu stellen.
 
 (6) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, im Benehmen mit der Deutschen Bundesbank nähere Bestimmungen zu erlassen über
 
-1. die Ausgestaltung der Vergütungssysteme nach Absatz 1 Satz 3 Nummer 6 einschließlich der Ausgestaltung a)der Entscheidungsprozesse und Verantwortlichkeiten,b)des Verhältnisses der variablen zur fixen Vergütung und der Vergütungsinstrumente für die variable Vergütung,c)positiver und negativer Vergütungsparameter, der Leistungszeiträume, Zurückbehaltungszeiträume und Rückforderungszeiträume einschließlich der Voraussetzungen und Parameter für einen vollständigen Verlust oder eine teilweise Reduzierung oder eine vollständige oder teilweise Rückforderung der variablen Vergütung sowieder Berücksichtigung der institutsspezifischen und gruppenweiten Geschäfts- und Vergütungsstrategie einschließlich deren Anwendung und Umsetzung in Unternehmen, die nach Artikel 18 der Verordnung (EU) Nr. 575/2013 zu konsolidieren sind oder freiwillig konsolidiert werden, der Ziele, der Werte und der langfristigen Interessen des Instituts, der Entscheidungsprozesse und Verantwortlichkeiten, des Verhältnisses der variablen zur fixen Vergütung und der Vergütungsinstrumente für die variable Vergütung, positiver und negativer Vergütungsparameter, der Leistungszeiträume, Zurückbehaltungszeiträume und Rückforderungszeiträume einschließlich der Voraussetzungen und Parameter für einen vollständigen Verlust oder eine teilweise Reduzierung oder eine vollständige oder teilweise Rückforderung der variablen Vergütung sowie
+1. die Ausgestaltung der Vergütungssysteme nach Absatz 1 Satz 3 Nummer 6 einschließlich der Ausgestaltung
+
+a) der Entscheidungsprozesse und Verantwortlichkeiten,
+
+b) des Verhältnisses der variablen zur fixen Vergütung und der Vergütungsinstrumente für die variable Vergütung,
+
+c) positiver und negativer Vergütungsparameter, der Leistungszeiträume, Zurückbehaltungszeiträume und Rückforderungszeiträume einschließlich der Voraussetzungen und Parameter für einen vollständigen Verlust oder eine teilweise Reduzierung oder eine vollständige oder teilweise Rückforderung der variablen Vergütung sowie
+
+der Berücksichtigung der institutsspezifischen und gruppenweiten Geschäfts- und Vergütungsstrategie einschließlich deren Anwendung und Umsetzung in Unternehmen, die nach Artikel 18 der Verordnung (EU) Nr. 575/2013 zu konsolidieren sind oder freiwillig konsolidiert werden, der Ziele, der Werte und der langfristigen Interessen des Instituts,
 
 2. die Voraussetzungen und das Verfahren bei Billigung eines höheren Verhältnisses zwischen der variablen und fixen jährlichen Vergütung nach Absatz 5 Satz 2 bis 9,
 
@@ -2423,6 +3720,10 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 5. die Ausgestaltung der Offenlegung gemäß Artikel 450 der Verordnung (EU) Nr. 575/2013 sowie
 
 6. die vollständige oder teilweise Herausnahme von Instituten, die keine CRR-Institute sind, aus dem Anwendungsbereich der Rechtsverordnung.
+
+Die Regelungen haben sich insbesondere an Größe und Vergütungsstruktur des Instituts sowie Art, Umfang, Komplexität, Risikogehalt und Internationalität der Geschäftsaktivitäten zu orientieren. Im Rahmen der Bestimmungen nach Satz 1 Nummer 4 müssen die auf Offenlegung der Vergütung bezogenen handelsrechtlichen Bestimmungen nach § 340a Absatz 1 und 2 in Verbindung mit § 340l Absatz 1 Satz 1 des Handelsgesetzbuchs unberührt bleiben. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute zu hören.
+
+> (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++) (+++ § 25a: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++) (+++ § 25a Abs. 1 Satz 2: Zur Geltung vgl. § 13c Abs. 4 Satz 2 +++) (+++ § 25a Abs. 1 Satz 6 Nr. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 6 +++) (+++ § 25a Abs. 2 Satz 1: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 25a Abs. 3: Zur Geltung vgl. § 25 Abs. 2 Satz 5 +++) (+++ § 25a Abs. 5: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7b +++) (+++ § 25a Abs. 5: Zur Nichtgeltung vgl. § 2 Abs. 8a +++) (+++ § 25a Abs. 5 u. 5b: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ § 25a Abs. 5a in der am 29.3.2019 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64m Abs. 1 +++) (+++ §§ 25a u. 25b: Zur Anwendung vgl. § 3 Nr. 9 KfWV +++) (+++ §§ 25a u. 25b: Zur Nichtanwendung vgl. § 8 Satz 1 KfWV +++)
 
 ### § 25b — Auslagerung von Aktivitäten und Prozessen; Verordnungsermächtigung
 
@@ -2452,17 +3753,41 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 5. die Ausgestaltung der Auslagerungsverträge.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung sind die Spitzenverbände der Institute zu hören.
+
+> (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++) (+++ § 25b: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++) (+++ § 25b Abs. 3 Satz 1 u. 2, Abs. 4: Zur Geltung vgl. § 53k +++) (+++ §§ 25a u. 25b: Zur Anwendung vgl. § 3 Nr. 9 KfWV +++) (+++ §§ 25a u. 25b: Zur Nichtanwendung vgl. § 8 Satz 1 KfWV +++)
+
 ### § 25c — Geschäftsleiter
 
 (1) Die Geschäftsleiter eines Instituts müssen für die Leitung eines Instituts fachlich geeignet und zuverlässig sein und der Wahrnehmung ihrer Aufgaben ausreichend Zeit widmen. Die fachliche Eignung setzt voraus, dass die Geschäftsleiter in ausreichendem Maß theoretische und praktische Kenntnisse in den betreffenden Geschäften sowie Leitungserfahrung haben. Das Vorliegen der fachlichen Eignung ist regelmäßig anzunehmen, wenn eine dreijährige leitende Tätigkeit bei einem Institut von vergleichbarer Größe und Geschäftsart nachgewiesen wird.
 
 (1a) Die Geschäftsleiter müssen in ihrer Gesamtheit über ein angemessen breites Spektrum von Kenntnissen, Fähigkeiten und Erfahrungen verfügen, die zum Verständnis der Tätigkeiten des Instituts einschließlich seiner Hauptrisiken notwendig sind.
 
-(2) Bei der Zahl der Leitungs- oder Aufsichtsmandate, die ein Geschäftsleiter gleichzeitig innehaben kann, sind der Einzelfall und die Art, der Umfang und die Komplexität der Geschäfte des Instituts zu berücksichtigen. Geschäftsleiter eines bedeutenden Instituts im Sinne des § 1 Absatz 3c kann nicht sein,
+(1b) Erfüllt eine Person die Voraussetzungen des Absatzes 1 Satz 1 oder des Absatzes 2 nicht, so hat das Institut unverzüglich sicherzustellen, dass
+
+1. sie nicht zum Geschäftsleiter bestellt wird,
+
+2. sie von ihrer Position als Geschäftsleiter abberufen wird oder
+
+3. Maßnahmen ergriffen werden, damit die Person die Voraussetzungen erfüllt.
+
+(1c) Beabsichtigt ein Unternehmen eine Person zu bestellen und liegen Tatsachen vor, aus denen sich ergibt, dass sie nicht die Voraussetzungen des Absatzes 1 Satz 1 oder des Absatzes 2 erfüllt, oder fehlen bei der Anzeige nach § 24 über die Absicht der Bestellung wesentliche Informationen zur Beurteilung der Eignung, Zuverlässigkeit und zeitlichen Verfügbarkeit, kann die Bundesanstalt anordnen, dass die Person nicht bestellt wird.
+
+(2) Bei der Zahl der Leitungs- oder Aufsichtsmandate, die ein Geschäftsleiter gleichzeitig innehaben kann, sind der Einzelfall und die Art, der Umfang und die Komplexität der Geschäfte des Instituts zu berücksichtigen. Geschäftsleiter eines bedeutenden Instituts im Sinne des § 1 Absatz 3c oder einer zugelassenen Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft, denen ein solches Institut nachgeordnet ist, kann nicht sein,
 
 1. wer in demselben Unternehmen Mitglied des Verwaltungs- oder Aufsichtsorgans oder im Fall einer Europäischen Gesellschaft (SE) mit monistischem System Vorsitzender oder nicht geschäftsführendes Mitglied des Verwaltungsrates ist oder
 
 2. wer in einem anderen Unternehmen Geschäftsleiter ist oder bereits in mehr als zwei Unternehmen Mitglied des Verwaltungs- oder Aufsichtsorgans ist.
+
+Dabei gelten im Sinne von Satz 2 Nummer 2 mehrere Mandate als ein Mandat, wenn die Mandate bei Unternehmen wahrgenommen werden,
+
+1. die derselben Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe angehören oder die verbundene Unternehmen im Sinne des Handelsgesetzbuchs oder in vergleichbarer Weise in einer Gruppe verbunden sind,
+
+2. die demselben institutsbezogenen Sicherungssystem angehören oder
+
+3. an denen das Unternehmen eine bedeutende Beteiligung hält.
+
+Mehrere Mandate gelten auch dann im Sinne von Satz 3 als ein Mandat, wenn sich darunter sowohl Mandate als Geschäftsleiter als auch Mandate als Mitglied des Verwaltungs- oder Aufsichtsorgans befinden. Sie zählen in diesem Fall zusammen als ein Geschäftsleitermandat. Mandate bei Organisationen und Unternehmen, die nicht überwiegend gewerbliche Ziele verfolgen, insbesondere Unternehmen, die der kommunalen Daseinsvorsorge dienen, werden bei den nach Satz 2 Nummer 2 höchstens zulässigen Mandaten nicht berücksichtigt. Die Aufsichtsbehörde kann einem Geschäftsleiter unter Berücksichtigung der Umstände im Einzelfall und der Art, des Umfangs und der Komplexität der Tätigkeiten des Instituts, der Institutsgruppe, der Finanzholding-Gruppe, der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft gestatten, ein zusätzliches Mandat in einem Verwaltungs- oder Aufsichtsorgan innezuhaben, wenn dies das Mitglied nicht daran hindert, der Wahrnehmung seiner Aufgaben in dem betreffenden Unternehmen ausreichend Zeit zu widmen. Das zusätzliche Mandat darf erst nach Erteilung der Gestattung durch die Aufsichtsbehörde angenommen werden.
 
 (3) Im Rahmen ihrer Gesamtverantwortung für die ordnungsgemäße Geschäftsorganisation müssen die Geschäftsleiter
 
@@ -2478,35 +3803,93 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 6. die Prozesse hinsichtlich Offenlegung sowie Kommunikation überwachen.
 
-(4) Die Institute müssen angemessene personelle und finanzielle Ressourcen einsetzen, um den Mitgliedern der Geschäftsleitung die Einführung in ihr Amt zu erleichtern und die Fortbildung zu ermöglichen, die zur Aufrechterhaltung ihrer fachlichen Eignung erforderlich ist.
+(4) Die Institute müssen angemessene personelle und finanzielle Ressourcen einsetzen, um den Mitgliedern der Geschäftsleitung die Einführung in ihr Amt zu erleichtern und die Fortbildung zu ermöglichen, die zur Aufrechterhaltung ihrer fachlichen Eignung erforderlich ist, auch in Bezug auf IKT-Risiken im Sinne des Artikels 4 Absatz 1 Unterabsatz 1 Nummer 52c der Verordnung (EU) Nr. 575/2013.
 
 (4a) Im Rahmen ihrer Gesamtverantwortung für die ordnungsgemäße Geschäftsorganisation des Instituts nach § 25a Absatz 1 Satz 2 haben die Geschäftsleiter eines Instituts dafür Sorge zu tragen, dass das Institut über folgende Strategien, Prozesse, Verfahren, Funktionen und Konzepte verfügt:
 
-1. eine auf die nachhaltige Entwicklung des Instituts gerichtete Geschäftsstrategie und eine damit konsistente Risikostrategie sowie Prozesse zur Planung, Umsetzung, Beurteilung und Anpassung der Strategien nach § 25a Absatz 1 Satz 3 Nummer 1, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass a)jederzeit das Gesamtziel, die Ziele des Instituts für jede wesentliche Geschäftsaktivität sowie die Maßnahmen zur Erreichung dieser Ziele dokumentiert werden;b)die Risikostrategie jederzeit die Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten sowie die Maßnahmen zur Erreichung dieser Ziele umfasst; jederzeit das Gesamtziel, die Ziele des Instituts für jede wesentliche Geschäftsaktivität sowie die Maßnahmen zur Erreichung dieser Ziele dokumentiert werden; die Risikostrategie jederzeit die Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten sowie die Maßnahmen zur Erreichung dieser Ziele umfasst;
+1. eine auf die nachhaltige Entwicklung des Instituts gerichtete Geschäftsstrategie und eine damit konsistente Risikostrategie sowie Prozesse zur Planung, Umsetzung, Beurteilung und Anpassung der Strategien nach § 25a Absatz 1 Satz 3 Nummer 1, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass
 
-2. Verfahren zur Ermittlung und Sicherstellung der Risikotragfähigkeit nach § 25a Absatz 1 Satz 3 Nummer 2, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass a)die wesentlichen Risiken des Instituts, insbesondere Adressenausfall-, Marktpreis-, Liquiditäts- und operationelle Risiken, regelmäßig und anlassbezogen im Rahmen einer Risikoinventur identifiziert und definiert werden (Gesamtrisikoprofil);b)im Rahmen der Risikoinventur Risikokonzentrationen berücksichtigt sowie mögliche wesentliche Beeinträchtigungen der Vermögenslage, der Ertragslage oder der Liquiditätslage geprüft werden; die wesentlichen Risiken des Instituts, insbesondere Adressenausfall-, Marktpreis-, Liquiditäts- und operationelle Risiken, regelmäßig und anlassbezogen im Rahmen einer Risikoinventur identifiziert und definiert werden (Gesamtrisikoprofil); im Rahmen der Risikoinventur Risikokonzentrationen berücksichtigt sowie mögliche wesentliche Beeinträchtigungen der Vermögenslage, der Ertragslage oder der Liquiditätslage geprüft werden;
+a) jederzeit das Gesamtziel, die Ziele des Instituts für jede wesentliche Geschäftsaktivität sowie die Maßnahmen zur Erreichung dieser Ziele dokumentiert werden;
 
-3. interne Kontrollverfahren mit einem internen Kontrollsystem und einer internen Revision nach § 25a Absatz 1 Satz 3 Nummer 3 Buchstabe a bis c, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass a)im Rahmen der Aufbau- und Ablauforganisation Verantwortungsbereiche klar abgegrenzt werden, wobei wesentliche Prozesse und damit verbundene Aufgaben, Kompetenzen, Verantwortlichkeiten, Kontrollen sowie Kommunikationswege klar zu definieren sind und sicherzustellen ist, dass Mitarbeiter keine miteinander unvereinbaren Tätigkeiten ausüben;b)eine grundsätzliche Trennung zwischen dem Bereich, der Kreditgeschäfte initiiert und bei den Kreditentscheidungen über ein Votum verfügt (Markt), sowie dem Bereich Handel einerseits und dem Bereich, der bei den Kreditentscheidungen über ein weiteres Votum verfügt (Marktfolge), und den Funktionen, die dem Risikocontrolling und die der Abwicklung und Kontrolle der Handelsgeschäfte dienen, andererseits besteht;c)das interne Kontrollsystem Risikosteuerungs- und -controllingprozesse zur Identifizierung, Beurteilung, Steuerung, Überwachung und Kommunikation der wesentlichen Risiken und damit verbundener Risikokonzentrationen sowie eine Risikocontrolling-Funktion und eine Compliance-Funktion umfasst;d)in angemessenen Abständen, mindestens aber vierteljährlich, gegenüber der Geschäftsleitung über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird;e)in angemessenen Abständen, mindestens aber vierteljährlich, seitens der Geschäftsleitung gegenüber dem Verwaltungs- oder Aufsichtsorgan über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird;f)regelmäßig angemessene Stresstests für die wesentlichen Risiken sowie das Gesamtrisikoprofil des Instituts durchgeführt werden und auf Grundlage der Ergebnisse möglicher Handlungsbedarf geprüft wird;g)die interne Revision in angemessenen Abständen, mindestens aber vierteljährlich, an die Geschäftsleitung und an das Aufsichts- oder Verwaltungsorgan berichtet; im Rahmen der Aufbau- und Ablauforganisation Verantwortungsbereiche klar abgegrenzt werden, wobei wesentliche Prozesse und damit verbundene Aufgaben, Kompetenzen, Verantwortlichkeiten, Kontrollen sowie Kommunikationswege klar zu definieren sind und sicherzustellen ist, dass Mitarbeiter keine miteinander unvereinbaren Tätigkeiten ausüben; eine grundsätzliche Trennung zwischen dem Bereich, der Kreditgeschäfte initiiert und bei den Kreditentscheidungen über ein Votum verfügt (Markt), sowie dem Bereich Handel einerseits und dem Bereich, der bei den Kreditentscheidungen über ein weiteres Votum verfügt (Marktfolge), und den Funktionen, die dem Risikocontrolling und die der Abwicklung und Kontrolle der Handelsgeschäfte dienen, andererseits besteht; das interne Kontrollsystem Risikosteuerungs- und -controllingprozesse zur Identifizierung, Beurteilung, Steuerung, Überwachung und Kommunikation der wesentlichen Risiken und damit verbundener Risikokonzentrationen sowie eine Risikocontrolling-Funktion und eine Compliance-Funktion umfasst; in angemessenen Abständen, mindestens aber vierteljährlich, gegenüber der Geschäftsleitung über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird; in angemessenen Abständen, mindestens aber vierteljährlich, seitens der Geschäftsleitung gegenüber dem Verwaltungs- oder Aufsichtsorgan über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird; regelmäßig angemessene Stresstests für die wesentlichen Risiken sowie das Gesamtrisikoprofil des Instituts durchgeführt werden und auf Grundlage der Ergebnisse möglicher Handlungsbedarf geprüft wird; die interne Revision in angemessenen Abständen, mindestens aber vierteljährlich, an die Geschäftsleitung und an das Aufsichts- oder Verwaltungsorgan berichtet;
+b) die Risikostrategie jederzeit die Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten sowie die Maßnahmen zur Erreichung dieser Ziele umfasst;
+
+2. Verfahren zur Ermittlung und Sicherstellung der Risikotragfähigkeit nach § 25a Absatz 1 Satz 3 Nummer 2, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass
+
+a) die wesentlichen Risiken des Instituts, insbesondere Adressenausfall-, Marktpreis-, Liquiditäts- und operationelle Risiken, regelmäßig und anlassbezogen im Rahmen einer Risikoinventur identifiziert und definiert werden (Gesamtrisikoprofil);
+
+b) im Rahmen der Risikoinventur Risikokonzentrationen berücksichtigt sowie mögliche wesentliche Beeinträchtigungen der Vermögenslage, der Ertragslage oder der Liquiditätslage geprüft werden;
+
+3. interne Kontrollverfahren mit einem internen Kontrollsystem und einer internen Revision nach § 25a Absatz 1 Satz 3 Nummer 3 Buchstabe a bis c, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass
+
+a) im Rahmen der Aufbau- und Ablauforganisation Verantwortungsbereiche klar abgegrenzt werden, wobei wesentliche Prozesse und damit verbundene Aufgaben, Kompetenzen, Verantwortlichkeiten, Kontrollen sowie Kommunikationswege klar zu definieren sind und sicherzustellen ist, dass Mitarbeiter keine miteinander unvereinbaren Tätigkeiten ausüben;
+
+b) eine grundsätzliche Trennung zwischen dem Bereich, der Kreditgeschäfte initiiert und bei den Kreditentscheidungen über ein Votum verfügt (Markt), sowie dem Bereich Handel einerseits und dem Bereich, der bei den Kreditentscheidungen über ein weiteres Votum verfügt (Marktfolge), und den Funktionen, die dem Risikocontrolling und die der Abwicklung und Kontrolle der Handelsgeschäfte dienen, andererseits besteht;
+
+c) das interne Kontrollsystem Risikosteuerungs- und -controllingprozesse zur Identifizierung, Beurteilung, Steuerung, Überwachung und Kommunikation der wesentlichen Risiken und damit verbundener Risikokonzentrationen sowie eine Risikocontrolling-Funktion und eine Compliance-Funktion umfasst;
+
+d) in angemessenen Abständen, mindestens aber vierteljährlich, gegenüber der Geschäftsleitung über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird;
+
+e) in angemessenen Abständen, mindestens aber vierteljährlich, seitens der Geschäftsleitung gegenüber dem Verwaltungs- oder Aufsichtsorgan über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird;
+
+f) regelmäßig angemessene Stresstests für die wesentlichen Risiken sowie das Gesamtrisikoprofil des Instituts durchgeführt werden und auf Grundlage der Ergebnisse möglicher Handlungsbedarf geprüft wird;
+
+g) die interne Revision in angemessenen Abständen, mindestens aber vierteljährlich, an die Geschäftsleitung und an das Aufsichts- oder Verwaltungsorgan berichtet;
+
+h) die Leiter der internen Kontrollfunktionen über eine hinreichende Autorität verfügen, direkten Zugang zum Verwaltungs- und Aufsichtsorgan haben und berechtigt sind, unabhängig von der Geschäftsleitung direkt an das Verwaltungs- oder Aufsichtsorgan zu berichten und insbesondere Warnungen über riskante Entwicklungen auszusprechen, und
+
+i) die Leiter der internen Kontrollfunktionen nicht ohne vorherige Zustimmung durch das Verwaltungs- oder Aufsichtsorgan von ihrer Funktion entbunden werden dürfen; in eilbedürftigen Fällen kann der Vorsitzende des Verwaltungs- oder Aufsichtsorgans die Zustimmung vorläufig erteilen;
 
 4. eine angemessene personelle und technisch-organisatorische Ausstattung des Instituts nach § 25a Absatz 1 Satz 3 Nummer 4, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass die quantitative und qualitative Personalausstattung und der Umfang und die Qualität der technisch-organisatorischen Ausstattung die betriebsinternen Erfordernisse, die Geschäftsaktivitäten und die Risikosituation berücksichtigen;
 
 5. für Notfälle in zeitkritischen Aktivitäten und Prozessen angemessene Notfallkonzepte nach § 25a Absatz 1 Satz 3 Nummer 5, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass regelmäßig Notfalltests zur Überprüfung der Angemessenheit und Wirksamkeit des Notfallkonzeptes durchgeführt werden und über die Ergebnisse den jeweils Verantwortlichen berichtet wird;
 
-6. im Fall einer Auslagerung von Aktivitäten und Prozessen auf ein anderes Unternehmen nach § 25b Absatz 1 Satz 1 mindestens angemessene Verfahren und Konzepte, um übermäßige zusätzliche Risiken sowie eine Beeinträchtigung der Ordnungsmäßigkeit der Geschäfte, Dienstleistungen und der Geschäftsorganisation im Sinne des § 25a Absatz 1 zu vermeiden.
+6. im Fall einer Auslagerung von Aktivitäten und Prozessen auf ein anderes Unternehmen nach § 25b Absatz 1 Satz 1 mindestens angemessene Verfahren und Konzepte, um übermäßige zusätzliche Risiken sowie eine Beeinträchtigung der Ordnungsmäßigkeit der Geschäfte, Dienstleistungen und der Geschäftsorganisation im Sinne des § 25a Absatz 1 zu vermeiden;
+
+7. angemessene Verfahren und Konzepte, die sicherstellen, dass Inhaber von Schlüsselfunktionen jederzeit die Anforderungen des § 25e Absatz 1 erfüllen; mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass die Eignung der Inhaber von Schlüsselfunktionen vor Übernahme der Funktion sowie regelmäßig und bei Bedarf bewertet wird, und
+
+8. eine Übersicht in Textform über die Aufgaben und individuellen Verantwortlichkeiten der in Artikel 88 Absatz 3 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 bestimmten Personen zu erstellen, fortzuführen und zu aktualisieren;
+
+9. konkrete Pläne und quantifizierbare Ziele gemäß den in Artikel 7a der Verordnung (EU) Nr. 648/2012 festgelegten Anforderungen, um das Konzentrationsrisiko zu überwachen und zu bewältigen, das aus Risikopositionen gegenüber zentralen Gegenparteien aus Drittstaaten erwächst, die Dienstleistungen anbieten, die für die Europäische Union oder mindestens einen ihrer Mitgliedstaaten von wesentlicher Systemrelevanz sind.
 
 (4b) Für Institutsgruppen, Finanzholding-Gruppen, gemischte Finanzholding-Gruppen und Institute im Sinne des Artikels 4 der Verordnung (EU) Nr. 575/2013 gilt, dass die Geschäftsleiter des übergeordneten Unternehmens für die Wahrung der Sorgfaltspflichten innerhalb der Institutsgruppe, der Finanzholding-Gruppe, der gemischten Finanzholding-Gruppe oder der Institute im Sinne des Artikels 4 der Verordnung (EU) Nr. 575/2013 verantwortlich sind, wenn das übergeordnete Unternehmen Mutterunternehmen ist, das beherrschenden Einfluss im Sinne des § 290 Absatz 2 des Handelsgesetzbuchs über andere Unternehmen der Gruppe ausübt, ohne dass es auf die Rechtsform der Muttergesellschaft ankommt. Im Rahmen ihrer Gesamtverantwortung für die ordnungsgemäße Geschäftsorganisation der Gruppe nach Satz 1 haben die Geschäftsleiter des übergeordneten Unternehmens dafür Sorge zu tragen, dass die Gruppe über folgende Strategien, Prozesse, Verfahren, Funktionen und Konzepte verfügt:
 
-1. eine auf die nachhaltige Entwicklung der Gruppe gerichtete gruppenweite Geschäftsstrategie und eine damit konsistente gruppenweite Risikostrategie sowie Prozesse zur Planung, Umsetzung, Beurteilung und Anpassung der Strategien nach § 25a Absatz 1 Satz 3 Nummer 1, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass a)jederzeit das Gesamtziel der Gruppe, die Ziele der Gruppe für jede wesentliche Geschäftsaktivität sowie die Maßnahmen zur Erreichung dieser Ziele dokumentiert werden;b)die Risikostrategie der Gruppe jederzeit die Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten sowie die Maßnahmen zur Erreichung dieser Ziele umfasst;c)die strategische Ausrichtung der gruppenangehörigen Unternehmen mit den gruppenweiten Geschäfts- und Risikostrategien abgestimmt wird; jederzeit das Gesamtziel der Gruppe, die Ziele der Gruppe für jede wesentliche Geschäftsaktivität sowie die Maßnahmen zur Erreichung dieser Ziele dokumentiert werden; die Risikostrategie der Gruppe jederzeit die Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten sowie die Maßnahmen zur Erreichung dieser Ziele umfasst; die strategische Ausrichtung der gruppenangehörigen Unternehmen mit den gruppenweiten Geschäfts- und Risikostrategien abgestimmt wird;
+1. eine auf die nachhaltige Entwicklung der Gruppe gerichtete gruppenweite Geschäftsstrategie und eine damit konsistente gruppenweite Risikostrategie sowie Prozesse zur Planung, Umsetzung, Beurteilung und Anpassung der Strategien nach § 25a Absatz 1 Satz 3 Nummer 1, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass
 
-2. Verfahren zur Ermittlung und Sicherstellung der Risikotragfähigkeit der Gruppe nach § 25a Absatz 1 Satz 3 Nummer 2, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass a)die wesentlichen Risiken der Gruppe, insbesondere Adressenausfall-, Marktpreis-, Liquiditäts- und operationelle Risiken, regelmäßig und anlassbezogen im Rahmen einer Risikoinventur identifiziert und definiert werden (Gesamtrisikoprofil der Gruppe);b)im Rahmen der Risikoinventur Risikokonzentrationen innerhalb der Gruppe berücksichtigt sowie mögliche wesentliche Beeinträchtigungen der Vermögenslage, der Ertragslage oder der Liquiditätslage der Gruppe geprüft werden; die wesentlichen Risiken der Gruppe, insbesondere Adressenausfall-, Marktpreis-, Liquiditäts- und operationelle Risiken, regelmäßig und anlassbezogen im Rahmen einer Risikoinventur identifiziert und definiert werden (Gesamtrisikoprofil der Gruppe); im Rahmen der Risikoinventur Risikokonzentrationen innerhalb der Gruppe berücksichtigt sowie mögliche wesentliche Beeinträchtigungen der Vermögenslage, der Ertragslage oder der Liquiditätslage der Gruppe geprüft werden;
+a) jederzeit das Gesamtziel der Gruppe, die Ziele der Gruppe für jede wesentliche Geschäftsaktivität sowie die Maßnahmen zur Erreichung dieser Ziele dokumentiert werden;
 
-3. interne Kontrollverfahren mit einem internen Kontrollsystem und einer internen Revision nach § 25a Absatz 1 Satz 3 Nummer 3 Buchstabe a bis c, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass a)im Rahmen der Aufbau- und Ablauforganisation der Gruppe Verantwortungsbereiche klar abgegrenzt werden, wobei wesentliche Prozesse und damit verbundene Aufgaben, Kompetenzen, Verantwortlichkeiten, Kontrollen sowie Kommunikationswege innerhalb der Gruppe klar zu definieren sind und sicherzustellen ist, dass Mitarbeiter keine miteinander unvereinbaren Tätigkeiten ausüben;b)bei den gruppenangehörigen Unternehmen eine grundsätzliche Trennung zwischen dem Bereich, der Kreditgeschäfte initiiert und bei den Kreditentscheidungen über ein Votum verfügt (Markt), sowie dem Bereich Handel einerseits und dem Bereich, der bei den Kreditentscheidungen über ein weiteres Votum verfügt (Marktfolge), und den Funktionen, die dem Risikocontrolling und die der Abwicklung und Kontrolle der Handelsgeschäfte dienen, andererseits besteht;c)in angemessenen Abständen, mindestens aber vierteljährlich, gegenüber der Geschäftsleitung über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird;d)in angemessenen Abständen, mindestens aber vierteljährlich, auf Gruppenebene seitens der Geschäftsleitung gegenüber dem Verwaltungs- oder Aufsichtsorgan über die Risikosituation der Gruppe einschließlich einer Beurteilung der Risiken berichtet wird;e)das interne Kontrollsystem der Gruppe eine Risikocontrolling-Funktion und eine Compliance-Funktion sowie Risikosteuerungs- und -controllingprozesse zur Identifizierung, Beurteilung, Steuerung, Überwachung und Kommunikation der wesentlichen Risiken und damit verbundener Risikokonzentrationen umfasst;f)regelmäßig angemessene Stresstests für die wesentlichen Risiken und das Gesamtrisikoprofil auf Gruppenebene durchgeführt werden und auf Grundlage der Ergebnisse möglicher Handlungsbedarf geprüft wird;g)die Konzernrevision in angemessenen Abständen, mindestens aber vierteljährlich, an die Geschäftsleitung und an das Verwaltungs- oder Aufsichtsorgan berichtet; im Rahmen der Aufbau- und Ablauforganisation der Gruppe Verantwortungsbereiche klar abgegrenzt werden, wobei wesentliche Prozesse und damit verbundene Aufgaben, Kompetenzen, Verantwortlichkeiten, Kontrollen sowie Kommunikationswege innerhalb der Gruppe klar zu definieren sind und sicherzustellen ist, dass Mitarbeiter keine miteinander unvereinbaren Tätigkeiten ausüben; bei den gruppenangehörigen Unternehmen eine grundsätzliche Trennung zwischen dem Bereich, der Kreditgeschäfte initiiert und bei den Kreditentscheidungen über ein Votum verfügt (Markt), sowie dem Bereich Handel einerseits und dem Bereich, der bei den Kreditentscheidungen über ein weiteres Votum verfügt (Marktfolge), und den Funktionen, die dem Risikocontrolling und die der Abwicklung und Kontrolle der Handelsgeschäfte dienen, andererseits besteht; in angemessenen Abständen, mindestens aber vierteljährlich, gegenüber der Geschäftsleitung über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird; in angemessenen Abständen, mindestens aber vierteljährlich, auf Gruppenebene seitens der Geschäftsleitung gegenüber dem Verwaltungs- oder Aufsichtsorgan über die Risikosituation der Gruppe einschließlich einer Beurteilung der Risiken berichtet wird; das interne Kontrollsystem der Gruppe eine Risikocontrolling-Funktion und eine Compliance-Funktion sowie Risikosteuerungs- und -controllingprozesse zur Identifizierung, Beurteilung, Steuerung, Überwachung und Kommunikation der wesentlichen Risiken und damit verbundener Risikokonzentrationen umfasst; regelmäßig angemessene Stresstests für die wesentlichen Risiken und das Gesamtrisikoprofil auf Gruppenebene durchgeführt werden und auf Grundlage der Ergebnisse möglicher Handlungsbedarf geprüft wird; die Konzernrevision in angemessenen Abständen, mindestens aber vierteljährlich, an die Geschäftsleitung und an das Verwaltungs- oder Aufsichtsorgan berichtet;
+b) die Risikostrategie der Gruppe jederzeit die Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten sowie die Maßnahmen zur Erreichung dieser Ziele umfasst;
+
+c) die strategische Ausrichtung der gruppenangehörigen Unternehmen mit den gruppenweiten Geschäfts- und Risikostrategien abgestimmt wird;
+
+2. Verfahren zur Ermittlung und Sicherstellung der Risikotragfähigkeit der Gruppe nach § 25a Absatz 1 Satz 3 Nummer 2, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass
+
+a) die wesentlichen Risiken der Gruppe, insbesondere Adressenausfall-, Marktpreis-, Liquiditäts- und operationelle Risiken, regelmäßig und anlassbezogen im Rahmen einer Risikoinventur identifiziert und definiert werden (Gesamtrisikoprofil der Gruppe);
+
+b) im Rahmen der Risikoinventur Risikokonzentrationen innerhalb der Gruppe berücksichtigt sowie mögliche wesentliche Beeinträchtigungen der Vermögenslage, der Ertragslage oder der Liquiditätslage der Gruppe geprüft werden;
+
+3. interne Kontrollverfahren mit einem internen Kontrollsystem und einer internen Revision nach § 25a Absatz 1 Satz 3 Nummer 3 Buchstabe a bis c, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass
+
+a) im Rahmen der Aufbau- und Ablauforganisation der Gruppe Verantwortungsbereiche klar abgegrenzt werden, wobei wesentliche Prozesse und damit verbundene Aufgaben, Kompetenzen, Verantwortlichkeiten, Kontrollen sowie Kommunikationswege innerhalb der Gruppe klar zu definieren sind und sicherzustellen ist, dass Mitarbeiter keine miteinander unvereinbaren Tätigkeiten ausüben;
+
+b) bei den gruppenangehörigen Unternehmen eine grundsätzliche Trennung zwischen dem Bereich, der Kreditgeschäfte initiiert und bei den Kreditentscheidungen über ein Votum verfügt (Markt), sowie dem Bereich Handel einerseits und dem Bereich, der bei den Kreditentscheidungen über ein weiteres Votum verfügt (Marktfolge), und den Funktionen, die dem Risikocontrolling und die der Abwicklung und Kontrolle der Handelsgeschäfte dienen, andererseits besteht;
+
+c) in angemessenen Abständen, mindestens aber vierteljährlich, gegenüber der Geschäftsleitung über die Risikosituation einschließlich einer Beurteilung der Risiken berichtet wird;
+
+d) in angemessenen Abständen, mindestens aber vierteljährlich, auf Gruppenebene seitens der Geschäftsleitung gegenüber dem Verwaltungs- oder Aufsichtsorgan über die Risikosituation der Gruppe einschließlich einer Beurteilung der Risiken berichtet wird;
+
+e) das interne Kontrollsystem der Gruppe eine Risikocontrolling-Funktion und eine Compliance-Funktion sowie Risikosteuerungs- und -controllingprozesse zur Identifizierung, Beurteilung, Steuerung, Überwachung und Kommunikation der wesentlichen Risiken und damit verbundener Risikokonzentrationen umfasst;
+
+f) regelmäßig angemessene Stresstests für die wesentlichen Risiken und das Gesamtrisikoprofil auf Gruppenebene durchgeführt werden und auf Grundlage der Ergebnisse möglicher Handlungsbedarf geprüft wird;
+
+g) die Konzernrevision in angemessenen Abständen, mindestens aber vierteljährlich, an die Geschäftsleitung und an das Verwaltungs- oder Aufsichtsorgan berichtet;
 
 4. eine angemessene personelle und technisch-organisatorische Ausstattung der Gruppe nach § 25a Absatz 1 Satz 3 Nummer 4, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass die quantitative und qualitative Personalausstattung und der Umfang und die Qualität der technisch-organisatorischen Ausstattung der gruppenangehörigen Unternehmen die jeweiligen betriebsinternen Erfordernisse, die Geschäftsaktivitäten und die Risikosituation der gruppenangehörigen Unternehmen berücksichtigen;
 
 5. für Notfälle in zeitkritischen Aktivitäten und Prozessen angemessene Notfallkonzepte nach § 25a Absatz 1 Satz 3 Nummer 5 auf Gruppenebene, mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass regelmäßig Notfalltests zur Überprüfung der Angemessenheit und Wirksamkeit des Notfallkonzeptes auf Gruppenebene durchgeführt werden und über die Ergebnisse den jeweils Verantwortlichen berichtet wird;
 
-6. im Fall einer Auslagerung von Aktivitäten und Prozessen auf ein anderes Unternehmen nach § 25b Absatz 1 Satz 1 mindestens angemessene Verfahren und Konzepte, um übermäßige zusätzliche Risiken sowie eine Beeinträchtigung der Ordnungsmäßigkeit der Geschäfte, Dienstleistungen und der Geschäftsorganisation im Sinne des § 25a Absatz 1 zu vermeiden.
+6. im Fall einer Auslagerung von Aktivitäten und Prozessen auf ein anderes Unternehmen nach § 25b Absatz 1 Satz 1 mindestens angemessene Verfahren und Konzepte, um übermäßige zusätzliche Risiken sowie eine Beeinträchtigung der Ordnungsmäßigkeit der Geschäfte, Dienstleistungen und der Geschäftsorganisation im Sinne des § 25a Absatz 1 zu vermeiden, und
+
+7. angemessene Verfahren und Konzepte, die sicherstellen, dass Inhaber von Schlüsselfunktionen jederzeit die Anforderungen des § 25e Absatz 1 erfüllen; mindestens haben die Geschäftsleiter dafür Sorge zu tragen, dass die Eignung der Inhaber von Schlüsselfunktionen vor Übernahme der Funktion sowie regelmäßig und bei Bedarf bewertet wird.
 
 (4c) Wenn die Bundesanstalt zu dem Ergebnis kommt, dass das Institut oder die Gruppe nicht über die Strategien, Prozesse, Verfahren, Funktionen und Konzepte nach Absatz 4a und 4b verfügt, kann sie, unabhängig von anderen Maßnahmen nach diesem Gesetz, anordnen, dass geeignete Maßnahmen ergriffen werden, um die festgestellten Mängel innerhalb einer angemessenen Frist zu beseitigen.
 
@@ -2514,11 +3897,23 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (6) (weggefallen)
 
+> (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++) (+++ § 25c Abs. 1: Zur Nichtanwendung vgl. § 2 Abs. 9f +++) (+++ § 25c Abs. 1: Zur Geltung vgl. § 51c Abs. 2 +++) (+++ § 25c Abs. 2: Zur Geltung ab 1.7.2014 vgl. § 64r Abs. 13 Satz 2 +++) (+++ § 25c Abs. 4a Nr. 3 Buchst. d, e u. g: Zur Geltung vgl. § 51c Abs. 3 +++) (+++ §§ 25c bis 25f: Zur Anwendung vgl. § 3 Nr. 10 KfWV +++)
+
 ### § 25d — Verwaltungs- oder Aufsichtsorgan
 
 (1) Die Mitglieder des Verwaltungs- oder Aufsichtsorgans eines Instituts, einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft müssen zuverlässig sein, die erforderliche Sachkunde zur Wahrnehmung der Kontrollfunktion sowie zur Beurteilung und Überwachung der Geschäfte, die das jeweilige Unternehmen betreibt, besitzen und der Wahrnehmung ihrer Aufgaben ausreichend Zeit widmen. Bei der Prüfung, ob eine der in Satz 1 genannten Personen die erforderliche Sachkunde besitzt, berücksichtigt die Bundesanstalt den Umfang und die Komplexität der von dem Institut, der Institutsgruppe oder Finanzholding-Gruppe, der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft betriebenen Geschäfte.
 
-(2) Das Verwaltungs- oder Aufsichtsorgan muss in seiner Gesamtheit die Kenntnisse, Fähigkeiten und Erfahrungen haben, die zur Wahrnehmung der Kontrollfunktion sowie zur Beurteilung und Überwachung der Geschäftsleitung des Instituts oder der Institutsgruppe oder Finanzholding-Gruppe, der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft notwendig sind. Die Vorschriften der Mitbestimmungsgesetze über die Wahl und Abberufung der Arbeitnehmervertreter im Verwaltungs- oder Aufsichtsorgan bleiben unberührt.
+(1a) Erfüllt eine Person die Voraussetzungen des Absatzes 1 Satz 1, des Absatzes 3 oder des Absatzes 3a nicht, so hat das Institut unverzüglich sicherzustellen, dass
+
+1. sie nicht zum Mitglied des Verwaltungs- oder Aufsichtsorgans bestellt wird,
+
+2. sie von ihrer Position als Mitglied des Verwaltungs- oder Aufsichtsorgans abberufen wird oder
+
+3. Maßnahmen ergriffen werden, damit die Person die Voraussetzungen erfüllt.
+
+(1b) Beabsichtigt ein Unternehmen eine Person zu bestellen und liegen Tatsachen vor, aus denen sich ergibt, dass sie nicht die Voraussetzungen des Absatzes 1 Satz 1, des Absatzes 3 oder des Absatzes 3a erfüllt, oder fehlen bei der Anzeige nach § 24 über die Absicht der Bestellung wesentliche Informationen zur Beurteilung der Eignung, Zuverlässigkeit und zeitlichen Verfügbarkeit, kann die Bundesanstalt anordnen, dass die Person nicht bestellt wird.
+
+(2) Das Verwaltungs- oder Aufsichtsorgan muss in seiner Gesamtheit die Kenntnisse, Fähigkeiten und Erfahrungen haben, die zur Wahrnehmung der Kontrollfunktion sowie zur Beurteilung und Überwachung der Geschäftsleitung des Instituts oder der Institutsgruppe oder Finanzholding-Gruppe, der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft notwendig sind. Die Vorschriften der Mitbestimmungsgesetze über die Wahl und Abberufung der Arbeitnehmervertreter im Verwaltungs- oder Aufsichtsorgan bleiben unberührt. Ebenso bleiben die Rechtsvorschriften über die Ernennung der Mitglieder des Verwaltungs- oder Aufsichtsorgans durch regionale oder lokale gewählte Gremien oder über Ernennungen in Fällen, in denen kein Organ des Instituts für die Auswahl und Bestellung des jeweiligen Mitglieds zuständig ist, unberührt. In den betreffenden Fällen des Satzes 3 trifft das Institut geeignete Schutzvorkehrungen, um die Eignung dieser Mitglieder zu gewährleisten. Die Eignung in der Gesamtheit nach Satz 1 muss gewährleistet sein. Das Recht zur Abberufung nach § 36 bleibt von Satz 2 und 3 unberührt.
 
 (3) Mitglied des Verwaltungs- oder Aufsichtsorgans eines CRR-Kreditinstituts, das bedeutend im Sinne des § 1 Absatz 3c ist, kann nicht sein,
 
@@ -2530,6 +3925,16 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 4. wer in mehr als vier Unternehmen Mitglied des Verwaltungs- oder Aufsichtsorgans ist.
 
+Satz 1 gilt jeweils auch für Mitglieder der Verwaltungs- oder Aufsichtsorgane einer nach § 2f zugelassenen Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft, die ein bedeutendes Institut im Sinne des § 1 Absatz 3c in ihrer Gruppe haben. Dabei gelten im Sinne von Satz 1 Nummer 3 und 4 mehrere Mandate als ein Mandat, wenn die Mandate bei Unternehmen wahrgenommen werden,
+
+1. die derselben Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe angehören oder verbundene Unternehmen im Sinne des Handelsgesetzbuchs oder in vergleichbarer Weise in einer Gruppe verbunden sind,
+
+2. die demselben institutsbezogenen Sicherungssystem angehören oder
+
+3. an denen das Institut eine bedeutende Beteiligung hält.
+
+Mehrere Mandate gelten auch dann im Sinne von Satz 3 als ein Mandat, wenn sich darunter sowohl Mandate als Geschäftsleiter als auch Mandate als Mitglied des Verwaltungs- oder Aufsichtsorgans befinden. Sie zählen in diesem Fall zusammen als ein Geschäftsleitermandat. Mandate bei Organisationen und Unternehmen, die nicht überwiegend gewerbliche Ziele verfolgen, insbesondere Unternehmen, die der kommunalen Daseinsvorsorge dienen, werden bei den nach Satz 1 Nummer 3 und 4 höchstens zulässigen Mandaten nicht berücksichtigt. Die Aufsichtsbehörde kann einem Mitglied des Verwaltungs- oder Aufsichtsorgans unter Berücksichtigung der Umstände im Einzelfall und der Art, des Umfangs und der Komplexität der Tätigkeiten des Instituts, der Institutsgruppe oder Finanzholding-Gruppe, der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft über die Anzahl der nach Satz 1 Nummern 3 und 4 höchstens zulässigen Mandate hinaus gestatten, ein zusätzliches Mandat in einem Verwaltungs- oder Aufsichtsorgan innezuhaben, wenn dies das Mitglied nicht daran hindert, der Wahrnehmung seiner Aufgaben in dem betreffenden Unternehmen ausreichend Zeit zu widmen. Das zusätzliche Mandat darf erst nach Erteilung der Gestattung durch die Aufsichtsbehörde angenommen werden. Mandate als Vertreter des Bundes oder der Länder werden bei den nach Satz 1 Nummer 3 und 4 höchstens zulässigen Mandaten nicht berücksichtigt. Satz 1 Nummer 4 gilt nicht für kommunale Hauptverwaltungsbeamte, die kraft kommunaler Satzung zur Wahrnehmung eines Mandats in einem kommunalen Unternehmen oder einem kommunalen Zweckverband verpflichtet sind.
+
 (3a) Mitglied des Verwaltungs- oder Aufsichtsorgans eines Instituts, das kein CRR-Kreditinstitut ist, das bedeutend im Sinne des § 1 Absatz 3c ist, oder einer Finanzholding-Gesellschaft kann nicht sein,
 
 1. wer in demselben Unternehmen Geschäftsleiter ist; im Fall einer Europäischen Gesellschaft (SE) mit monistischem System gilt dies mit der Maßgabe, dass ein geschäftsführender Direktor nicht zugleich Vorsitzender oder geschäftsführendes Mitglied des Verwaltungsrates sein kann,
@@ -2538,7 +3943,7 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 3. wer in mehr als fünf Unternehmen, die unter der Aufsicht der Bundesanstalt stehen, Mitglied des Verwaltungs- oder Aufsichtsorgans ist, es sei denn, diese Unternehmen gehören demselben institutsbezogenen Sicherungssystem an.
 
-(4) Institute, Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften müssen angemessene personelle und finanzielle Ressourcen einsetzen, um den Mitgliedern des Verwaltungs- oder Aufsichtsorgans die Einführung in ihr Amt zu erleichtern und die Fortbildung zu ermöglichen, die zur Aufrechterhaltung der erforderlichen Sachkunde notwendig ist.
+(4) Institute, Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften müssen angemessene personelle und finanzielle Ressourcen einsetzen, um den Mitgliedern des Verwaltungs- oder Aufsichtsorgans die Einführung in ihr Amt zu erleichtern und die Fortbildung zu ermöglichen, die zur Aufrechterhaltung der erforderlichen Sachkunde notwendig ist, auch in Bezug auf IKT-Risiken im Sinne des Artikels 4 Absatz 4 Nummer 52c der Verordnung (EU) Nr. 575/2013.
 
 (5) Die Ausgestaltung der Vergütungssysteme für Mitglieder des Verwaltungs- oder Aufsichtsorgans darf im Hinblick auf die wirksame Wahrnehmung der Überwachungsfunktion des Verwaltungs- oder Aufsichtsorgans keine Interessenkonflikte erzeugen. Die Vergütung ist geschlechtsneutral. Eine Entgeltbenachteiligung wegen des Geschlechts ist unzulässig. Für die Tätigkeit im Verwaltungs- oder Aufsichtsorgan dürfen dessen Mitglieder keine variablen Vergütungsbestandteile erhalten. Artikel 450 der Verordnung (EU) Nr. 575/2013 ist auch in Bezug auf die Vergütung der Mitglieder des Verwaltungs- oder Aufsichtsorgans anzuwenden.
 
@@ -2546,7 +3951,7 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 (7) Das Verwaltungs- oder Aufsichtsorgan eines Instituts, einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft soll abhängig von der Größe, der internen Organisation und der Art, des Umfangs, der Komplexität und dem Risikogehalt der Geschäfte des Unternehmens aus seiner Mitte, im Fall einer Europäischen Gesellschaft (SE) mit monistischem System aus dem Kreis der nicht geschäftsführenden Mitglieder des Verwaltungsrates, Ausschüsse gemäß den Absätzen 8 bis 12 bestellen, die es bei seinen Aufgaben beraten und unterstützen. Das Verwaltungs- oder Aufsichtsorgan eines bedeutenden Instituts im Sinne des § 1 Absatz 3c sowie eines in Absatz 3 Satz 2 genannten Unternehmens hat aus seiner Mitte, im Fall einer Europäischen Gesellschaft (SE) mit monistischem System aus dem Kreis der nicht geschäftsführenden Mitglieder des Verwaltungsrates, zwingend einen Risiko-, einen Prüfungs-, einen Nominierungs- und einen Vergütungskontrollausschuss zu bestellen. Jeder Ausschuss soll eines seiner Mitglieder zum Vorsitzenden ernennen. Die Mitglieder der Ausschüsse müssen die zur Erfüllung der jeweiligen Ausschussaufgaben erforderlichen Kenntnisse, Fähigkeiten und Erfahrungen haben. Um die Zusammenarbeit und den fachlichen Austausch zwischen den einzelnen Ausschüssen sicherzustellen, soll mindestens ein Mitglied eines jeden Ausschusses einem weiteren Ausschuss angehören. Die Bundesanstalt kann die Bildung eines oder mehrerer Ausschüsse verlangen, wenn dies insbesondere unter Berücksichtigung der Kriterien nach Satz 1 oder zur ordnungsgemäßen Wahrnehmung der Kontrollfunktion des Verwaltungs- oder Aufsichtsorgans erforderlich erscheint. Sofern von der Bestellung von Ausschüssen abgesehen wird, obliegen die Aufgaben, die in den Absätzen 8 bis 12 den Ausschüssen zugewiesen sind, dem Verwaltungs- oder Aufsichtsorgan. Sofern kein Verwaltungs- oder Aufsichtsorgan besteht, obliegen die Ausschussaufgaben den Anteilseignern, Eigentümern, Mitgliedern oder Trägern des Instituts.
 
-(8) Der Risikoausschuss berät das Verwaltungs- oder Aufsichtsorgan zur aktuellen und zur künftigen Gesamtrisikobereitschaft und -strategie des Unternehmens und unterstützt es bei der Überwachung der Umsetzung dieser Strategie durch die obere Leitungsebene. Der Risikoausschuss wacht darüber, dass die Konditionen im Kundengeschäft mit dem Geschäftsmodell und der Risikostruktur des Unternehmens im Einklang stehen. Soweit dies nicht der Fall ist, verlangt der Risikoausschuss von der Geschäftsleitung Vorschläge, wie die Konditionen im Kundengeschäft in Übereinstimmung mit dem Geschäftsmodell und der Risikostruktur ausgestaltet werden können, und überwacht deren Umsetzung. Der Risikoausschuss prüft, ob die durch das Vergütungssystem gesetzten Anreize die Risiko-, Kapital- und Liquiditätsstruktur des Unternehmens sowie die Wahrscheinlichkeit und Fälligkeit von Einnahmen berücksichtigen. Die Aufgaben des Vergütungskontrollausschusses nach Absatz 12 bleiben unberührt. Der Vorsitzende des Risikoausschusses soll weder Vorsitzender des Verwaltungs- oder Aufsichtsorgans noch Vorsitzender eines anderen Ausschusses sein. Der Vorsitzende des Risikoausschusses oder, falls ein Risikoausschuss nicht eingerichtet wurde, der Vorsitzende des Verwaltungs- oder Aufsichtsorgans, kann unmittelbar beim Leiter der Internen Revision und beim Leiter des Risikocontrollings Auskünfte einholen. Die Geschäftsleitung muss hierüber unterrichtet werden. Der Risikoausschuss kann, soweit erforderlich, den Rat externer Sachverständiger einholen. Der Risikoausschuss oder, falls ein solcher nicht eingerichtet wurde, das Verwaltungs- oder Aufsichtsorgan bestimmt Art, Umfang, Format und Häufigkeit der Informationen, die die Geschäftsleitung zum Thema Strategie und Risiko vorlegen muss.
+(8) Der Risikoausschuss berät das Verwaltungs- oder Aufsichtsorgan zur aktuellen und zur künftigen Gesamtrisikobereitschaft und -strategie des Unternehmens und unterstützt es bei der Überwachung der Umsetzung dieser Strategie durch die Mitarbeiter der unmittelbar der Geschäftsleitung nachgelagerten Führungsebene. Der Risikoausschuss wacht darüber, dass die Konditionen im Kundengeschäft mit dem Geschäftsmodell und der Risikostruktur des Unternehmens im Einklang stehen. Soweit dies nicht der Fall ist, verlangt der Risikoausschuss von der Geschäftsleitung Vorschläge, wie die Konditionen im Kundengeschäft in Übereinstimmung mit dem Geschäftsmodell und der Risikostruktur ausgestaltet werden können, und überwacht deren Umsetzung. Der Risikoausschuss prüft, ob die durch das Vergütungssystem gesetzten Anreize die Risiko-, Kapital- und Liquiditätsstruktur des Unternehmens sowie die Wahrscheinlichkeit und Fälligkeit von Einnahmen berücksichtigen. Die Aufgaben des Vergütungskontrollausschusses nach Absatz 12 bleiben unberührt. Der Vorsitzende des Risikoausschusses soll weder Vorsitzender des Verwaltungs- oder Aufsichtsorgans noch Vorsitzender eines anderen Ausschusses sein. Der Vorsitzende des Risikoausschusses oder, falls ein Risikoausschuss nicht eingerichtet wurde, der Vorsitzende des Verwaltungs- oder Aufsichtsorgans, kann unmittelbar beim Leiter der Internen Revision und beim Leiter des Risikocontrollings Auskünfte einholen. Die Geschäftsleitung muss hierüber grundsätzlich unterrichtet werden. Der Risikoausschuss kann, soweit erforderlich, den Rat externer Sachverständiger einholen. Der Risikoausschuss oder, falls ein solcher nicht eingerichtet wurde, das Verwaltungs- oder Aufsichtsorgan bestimmt Art, Umfang, Format und Häufigkeit der Informationen, die die Geschäftsleitung zum Thema Strategie und Risiko vorlegen muss.
 
 (9) Der Prüfungsausschuss unterstützt das Verwaltungs- oder Aufsichtsorgan insbesondere bei der Überwachung
 
@@ -2558,33 +3963,55 @@ Die §§ 22d bis 22o gelten sinngemäß für Refinanzierungsregister, die gemä�
 
 4. der zügigen Behebung der vom Prüfer festgestellten Mängel durch die Geschäftsleitung mittels geeigneter Maßnahmen.
 
+Der Vorsitzende des Prüfungsausschusses muss über Sachverstand auf den Gebieten Rechnungslegung und Abschlussprüfung verfügen. Der Vorsitzende des Prüfungsausschusses oder, falls ein Prüfungsausschuss nicht eingerichtet wurde, der Vorsitzende des Verwaltungs- oder Aufsichtsorgans, kann unmittelbar beim Leiter der Internen Revision und beim Leiter des Risikocontrollings Auskünfte einholen. Die Geschäftsleitung muss hierüber grundsätzlich unterrichtet werden.
+
 (10) Das Verwaltungs- oder Aufsichtsorgan eines in Absatz 3a Satz 1 genannten Unternehmens kann einen gemeinsamen Risiko- und Prüfungsausschuss bestellen, wenn dies unter Berücksichtigung der Kriterien nach Absatz 7 Satz 1 sinnvoll ist. Dies ist der Bundesanstalt mitzuteilen. Die Gründe für eine Zusammenlegung sind von dem Unternehmen zu dokumentieren. Auf den gemeinsamen Prüfungs- und Risikoausschuss finden die Absätze 8 und 9 entsprechende Anwendung.
 
 (11) Der Nominierungsausschuss unterstützt das Verwaltungs- oder Aufsichtsorgan bei der
 
-1. Ermittlung von Bewerbern für die Besetzung einer Stelle in der Geschäftsleitung und bei der Vorbereitung von Wahlvorschlägen für die Wahl der Mitglieder des Verwaltungs- oder Aufsichtsorgans; hierbei berücksichtigt der Nominierungsausschuss die Ausgewogenheit und Unterschiedlichkeit der Kenntnisse, Fähigkeiten und Erfahrungen aller Mitglieder des betreffenden Organs, entwirft eine Stellenbeschreibung mit Bewerberprofil und gibt den mit der Aufgabe verbundenen Zeitaufwand an;
+1. Ermittlung von Bewerbern für die Besetzung einer Stelle in der Geschäftsleitung und bei der Vorbereitung von Wahlvorschlägen für die Wahl der Mitglieder des Verwaltungs- oder Aufsichtsorgans; hierbei berücksichtigt der Nominierungsausschuss die Ausgewogenheit und Unterschiedlichkeit der Kenntnisse, Fähigkeiten und Erfahrungen aller Mitglieder des betreffenden Organs sowie die Zielsetzung und die Strategie nach Nummer 2, entwirft eine Stellenbeschreibung mit Bewerberprofil und gibt den mit der Aufgabe verbundenen Zeitaufwand an;
 
-2. Erarbeitung einer Zielsetzung zur Förderung der Vertretung des unterrepräsentierten Geschlechts im Verwaltungs- oder Aufsichtsorgan und in der Geschäftsleitung sowie einer Strategie zu deren Erreichung;
+2. Erarbeitung einer verhältnismäßigen Zielsetzung zur Förderung der Diversität einschließlich der Förderung eines ausgewogenen Geschlechterverhältnisses im Verwaltungs- oder Aufsichtsorgan und in der Geschäftsleitung sowie einer Strategie zu deren Erreichung;
 
 3. regelmäßig, mindestens einmal jährlich, durchzuführenden Bewertung der Struktur, Größe, Zusammensetzung und Leistung der Geschäftsleitung und des Verwaltungs- oder Aufsichtsorgans und spricht dem Verwaltungs- oder Aufsichtsorgan gegenüber diesbezügliche Empfehlungen aus;
 
 4. regelmäßig, mindestens einmal jährlich, durchzuführenden Bewertung der Kenntnisse, Fähigkeiten und Erfahrung sowohl der einzelnen Geschäftsleiter und Mitglieder des Verwaltungs- oder Aufsichtsorgans als auch des jeweiligen Organs in seiner Gesamtheit und
 
-5. Überprüfung der Grundsätze der Geschäftsleitung für die Auswahl und Bestellung der Personen der oberen Leitungsebene und bei diesbezüglichen Empfehlungen an die Geschäftsleitung.
+5. Überprüfung der Grundsätze der Geschäftsleitung für die Auswahl und Bestellung der Mitarbeiter der unmittelbar der Geschäftsleitung nachgelagerten Führungsebene einschließlich der Inhaber von Schlüsselfunktionen und bei diesbezüglichen Empfehlungen an die Geschäftsleitung.
+
+Bei der Erfüllung seiner Aufgaben nach Satz 1 Nummer 3 achtet der Nominierungsausschuss darauf, dass die Entscheidungsfindung innerhalb der Geschäftsleitung durch einzelne Personen oder Gruppen nicht in einer Weise beeinflusst wird, die dem Unternehmen schadet. Der Umstand, ein Organmitglied eines verbundenen Unternehmens oder einer verbundenen Organisation zu sein, stellt an sich kein Hindernis für das erforderliche unvoreingenommene Handeln der Mitglieder der Geschäftsleitung und des Verwaltungs- oder Aufsichtsorgans dar. Bei der Wahrnehmung seiner Aufgaben kann der Nominierungsausschuss auf alle Ressourcen zurückgreifen, die er für angemessen hält, und auch externe Berater einschalten. Zu diesem Zwecke soll er vom Unternehmen angemessene Finanzmittel erhalten.
 
 (12) Der Vergütungskontrollausschuss
 
-1. überwacht die angemessene Ausgestaltung der Vergütungssysteme der Geschäftsleiter und Mitarbeiter, und insbesondere die angemessene Ausgestaltung der Vergütungen für die Leiter der Risikocontrolling-Funktion und der Compliance-Funktion sowie solcher Mitarbeiter, die einen wesentlichen Einfluss auf das Gesamtrisikoprofil des Instituts haben, und unterstützt das Verwaltungs- oder Aufsichtsorgan bei der Überwachung der angemessenen Ausgestaltung der Vergütungssysteme für die Mitarbeiter des Unternehmens; die Auswirkungen der Vergütungssysteme auf das Risiko-, Kapital- und Liquiditätsmanagement sind zu bewerten;
+1. überwacht die angemessene Ausgestaltung der Vergütungssysteme der Mitarbeiter und insbesondere solcher Mitarbeiter, die einen wesentlichen Einfluss auf das Gesamtrisikoprofil des Instituts haben;
 
-2. bereitet die Beschlüsse des Verwaltungs- oder Aufsichtsorgans über die Vergütung der Geschäftsleiter vor und berücksichtigt dabei besonders die Auswirkungen der Beschlüsse auf die Risiken und das Risikomanagement des Unternehmens; den langfristigen Interessen von Anteilseignern, Anlegern, sonstiger Beteiligter und dem öffentlichen Interesse ist Rechnung zu tragen;
+2. überwacht unmittelbar die angemessene Ausgestaltung der Vergütungssysteme der Geschäftsleiter und der Leiter der internen Kontrollfunktionen und unterstützt das Verwaltungs- oder Aufsichtsorgan bei der Überwachung der angemessenen Ausgestaltung der Vergütungssysteme für die Mitarbeiter des Unternehmens; die Auswirkungen der Vergütungssysteme auf das Risiko-, Kapital- und Liquiditätsmanagement sind zu bewerten;
 
-3. unterstützt das Verwaltungs- oder Aufsichtsorgan bei der Überwachung der ordnungsgemäßen Einbeziehung der internen Kontroll- und aller sonstigen maßgeblichen Bereiche bei der Ausgestaltung der Vergütungssysteme.
+3. bereitet die Beschlüsse des Verwaltungs- oder Aufsichtsorgans über die Vergütung der Geschäftsleiter vor und berücksichtigt dabei besonders die Auswirkungen der Beschlüsse auf die Risiken und das Risikomanagement des Unternehmens; den langfristigen Interessen von Anteilseignern, Anlegern, sonstiger Beteiligter und dem öffentlichen Interesse ist Rechnung zu tragen;
+
+4. unterstützt das Verwaltungs- oder Aufsichtsorgan bei der Überwachung der ordnungsgemäßen Einbeziehung der internen Kontroll- und aller sonstigen maßgeblichen Bereiche bei der Ausgestaltung der Vergütungssysteme.
+
+Das Verwaltungs- oder Aufsichtsorgan hat mindestens ein Mitglied in den Vergütungskontrollausschusses zu bestellen, das über ausreichend Sachverstand und Berufserfahrung im Bereich Risikomanagement und Risikocontrolling verfügt, insbesondere im Hinblick auf Mechanismen zur Ausrichtung der Vergütungssysteme an der Gesamtrisikobereitschaft und -strategie und an der Eigenmittelausstattung des Unternehmens. Wenn dem Verwaltungs- oder Aufsichtsorgan entsprechend den Mitbestimmungsgesetzen Arbeitnehmervertreter angehören, hat das Verwaltungs- oder Aufsichtsorgan in den Vergütungskontrollausschuss mindestens einen Arbeitnehmervertreter zu bestellen. Der Vergütungskontrollausschuss soll mit dem Risikoausschuss zusammenarbeiten und soll sich intern insbesondere durch die Risikocontrolling-Funktion und den Vergütungsbeauftragten sowie extern von Personen, die unabhängig von der Geschäftsleitung sind, beraten lassen. Geschäftsleiter dürfen nicht zu den Tagesordnungspunkten an Sitzungen des Vergütungskontrollausschusses teilnehmen, unter denen über ihre Vergütung beraten wird. Der Vorsitzende des Vergütungskontrollausschusses oder, falls ein Vergütungskontrollausschuss nicht eingerichtet wurde, der Vorsitzende des Verwaltungs- oder Aufsichtsorgans, kann unmittelbar beim Leiter der Internen Revision und bei den Leitern der für die Ausgestaltung der Vergütungssysteme zuständigen Organisationseinheiten Auskünfte einholen. Die Geschäftsleitung muss hierüber grundsätzlich unterrichtet werden.
 
 (13) (weggefallen)
 
-### § 25e — Anforderungen bei vertraglich gebundenen Vermittlern
+> (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++) (+++ § 25d Abs. 2 Satz 2 u. 3: Zur Geltung vgl. § 24 Abs. 1 Nr. 15 u. Abs. 3a Nr. 4 +++) (+++ § 25d Abs. 3: Zur Nichtanwendung in der am 1.1.2014 geltenden Fassung vgl. § 64r Abs. 14 Satz 1 +++) (+++ § 25d Abs. 3: Zur Geltung ab 1.7.2014 vgl. § 64r Abs. 14 Satz 2 +++) (+++ § 25d Abs. 7 bis 12: Zur Nichtanwendung vgl. § 51c Abs. 4 +++) (+++ § 25d Abs. 7 Satz 2: Zur Nichtanwendung vgl. § 2 Abs. 7a +++) (+++ §§ 25c bis 25f: Zur Anwendung vgl. § 3 Nr. 10 KfWV +++)
 
-Bedient sich ein CRR-Kreditinstitut eines vertraglich gebundenen Vermittlers im Sinne des § 2 Absatz 10 Satz 1, hat es sicherzustellen, dass dieser zuverlässig und fachlich geeignet ist, bei der Erbringung der Finanzdienstleistungen die gesetzlichen Vorgaben erfüllt, Kunden vor Aufnahme der Geschäftsbeziehung über seinen Status nach § 2 Absatz 10 Satz 1 und 2 informiert und unverzüglich von der Beendigung dieses Status in Kenntnis setzt. Die erforderlichen Nachweise für die Erfüllung seiner Pflichten nach Satz 1 muss das CRR-Kreditinstitut mindestens bis zum Ablauf von fünf Jahren nach dem Ende des Status des vertraglich gebundenen Vermittlers aufbewahren. Nähere Bestimmungen zu den erforderlichen Nachweisen können durch Rechtsverordnung nach § 24 Absatz 4 getroffen werden.
+### § 25e — Anforderungen bei Inhabern von Schlüsselfunktionen und vertraglich gebundenen Vermittlern
+
+(1) Inhaber von Schlüsselfunktionen müssen fachlich geeignet und zuverlässig sein.
+
+(2) Die Institute sowie Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften ergreifen die erforderlichen Maßnahmen, um die ordnungsgemäße Ausübung der Schlüsselfunktionen sicherzustellen. Hierzu gehört auch, dass die Unternehmen den Inhaber einer Schlüsselfunktion ersetzen, wenn dieser die Voraussetzungen nach Absatz 1 nicht erfüllt.
+
+(3) Erfüllt ein Inhaber besonderer Schlüsselfunktionen nicht die Anforderungen des Absatzes 1, kann die Bundesanstalt verlangen,
+
+1. dass diesem die besondere Schlüsselfunktion nicht übertragen oder wieder entzogen wird oder
+
+2. dass das Unternehmen alle erforderlichen Maßnahmen ergreift, um sicherzustellen, dass die Person die Anforderungen erfüllt.
+
+(4) Bedient sich ein CRR-Kreditinstitut eines vertraglich gebundenen Vermittlers im Sinne des § 2 Absatz 10 Satz 1, hat es sicherzustellen, dass dieser zuverlässig und fachlich geeignet ist, bei der Erbringung der Finanzdienstleistungen die gesetzlichen Vorgaben erfüllt, Kunden vor Aufnahme der Geschäftsbeziehung über seinen Status nach § 2 Absatz 10 Satz 1 und 2 informiert und unverzüglich von der Beendigung dieses Status in Kenntnis setzt. Die erforderlichen Nachweise für die Erfüllung seiner Pflichten nach Satz 1 muss das CRR-Kreditinstitut mindestens bis zum Ablauf von fünf Jahren nach dem Ende des Status des vertraglich gebundenen Vermittlers aufbewahren. Nähere Bestimmungen zu den erforderlichen Nachweisen können durch Rechtsverordnung nach § 24 Absatz 4 getroffen werden.
+
+> (+++ §§ 25a bis 25e: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 9a Satz 1, Abs. 9e +++) (+++ §§ 25c bis 25f: Zur Anwendung vgl. § 3 Nr. 10 KfWV +++)
 
 ### § 25f — Besondere Anforderungen an die ordnungsgemäße Geschäftsorganisation von CRR-Kreditinstituten sowie von Institutsgruppen, Finanzholding-Gruppen und gemischten Finanzholding-Gruppen, denen ein CRR-Kreditinstitut angehört; Verordnungsermächtigung
 
@@ -2640,6 +4067,8 @@ Bedient sich ein CRR-Kreditinstitut eines vertraglich gebundenen Vermittlers im 
 
 (7) Die Funktion des Geldwäschebeauftragten im Sinne des § 7 des Geldwäschegesetzes und die Pflichten zur Verhinderung strafbarer Handlungen im Sinne des Absatzes 1 Satz 1 werden im Institut von einer Stelle wahrgenommen. Die Bundesanstalt kann auf Antrag des Instituts zulassen, dass eine andere Stelle im Institut für die Verhinderung der strafbaren Handlungen zuständig ist, soweit hierfür ein wichtiger Grund vorliegt.
 
+> (+++ § 25h Abs. 1 bis 3: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 7 +++) (+++ § 25h Abs. 4 u. 5: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 7 +++) (+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
+
 ### § 25i — Allgemeine Sorgfaltspflichten in Bezug auf E-Geld
 
 (1) Kreditinstitute haben bei der Ausgabe von E-Geld die Pflichten nach § 10 Absatz 1 des Geldwäschegesetzes zu erfüllen, auch wenn die Schwellenwerte nach § 10 Absatz 3 Nummer 2 des Geldwäschegesetzes nicht erreicht werden.
@@ -2658,6 +4087,8 @@ Bedient sich ein CRR-Kreditinstitut eines vertraglich gebundenen Vermittlers im 
 
 6. ein Rücktausch des E-Geldes durch Barauszahlung, sofern es sich um mehr als 50 Euro handelt, ausgeschlossen ist oder bei Fernzahlungsvorgängen im Sinne des § 1 Absatz 19 des Zahlungsdiensteaufsichtsgesetzes der gezahlte Betrag 50 Euro pro Transaktion nicht übersteigt.
 
+Beim Schwellenwert nach Satz 1 Nummer 1 ist es unerheblich, ob der E-Geld-Inhaber das E-Geld über einen Vorgang oder über verschiedene Vorgänge erwirbt, sofern Anhaltspunkte dafür vorliegen, dass zwischen den verschiedenen Vorgängen eine Verbindung besteht.
+
 (3) Soweit E-Geld über einen wiederaufladbaren E-Geld-Träger ausgegeben wird, hat das ausgebende Kreditinstitut Dateisysteme zu führen, in denen alle an identifizierte E-Geld-Inhaber ausgegebenen und zurückgetauschten E-Geld-Beträge mit Zeitpunkt und ausgebender oder rücktauschender Stelle aufgezeichnet werden. § 8 des Geldwäschegesetzes ist entsprechend anzuwenden.
 
 (3a) Kreditinstitute dürfen Zahlungen mit in Drittstaaten ausgestellten anonymen Guthabenkarten nur akzeptieren, wenn diese Karten die Anforderungen erfüllen, die den in Absatz 2 genannten gleichwertig sind.
@@ -2668,15 +4099,29 @@ Bedient sich ein CRR-Kreditinstitut eines vertraglich gebundenen Vermittlers im 
 
 2. im Zusammenhang mit technischen Verwendungsmöglichkeiten des E-Geld-Trägers, dessen Vertrieb, Verkauf und der Einschaltung von bestimmten Akzeptanzstellen ein erhöhtes Risiko der Geldwäsche oder der Terrorismusfinanzierung nach § 1 Absatz 1 Nummer 1 und 2 des Geldwäschegesetzes oder ein erhöhtes Risiko sonstiger strafbarer Handlungen nach § 25h Absatz 1 besteht,
 
+so kann die Bundesanstalt dem Kreditinstitut, das das E-Geld ausgibt, Anordnungen erteilen. Insbesondere kann sie
+
+1. die Ausgabe, den Verkauf und die Verwendung eines solchen E-Geld-Trägers untersagen,
+
+2. sonstige geeignete und erforderliche technische Änderungen dieses E-Geld-Trägers verlangen oder
+
+3. das E-Geld ausgebende Institut dazu verpflichten, dass es dem Risiko angemessene interne Sicherungsmaßnahmen ergreift.
+
+> (+++ §§ 25i bis 25k: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 25i: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++) (+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
+
 ### § 25j — Zeitpunkt der Identitätsüberprüfung
 
 Abweichend von § 11 Absatz 1 des Geldwäschegesetzes kann die Überprüfung der Identität des Vertragspartners, einer für diesen auftretenden Person und des wirtschaftlich Berechtigten auch unverzüglich nach der Eröffnung eines Kontos oder Depots abgeschlossen werden. In diesem Fall muss sichergestellt sein, dass vor Abschluss der Überprüfung der Identität keine Gelder von dem Konto oder dem Depot abverfügt werden können. Für den Fall einer Rückzahlung eingegangener Gelder dürfen diese nur an den Einzahler ausgezahlt werden.
+
+> (+++ §§ 25i bis 25k: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
 
 ### § 25k — Verstärkte Sorgfaltspflichten
 
 (1) Abweichend von § 10 Absatz 3 Satz 1 Nummer 2 Buchstabe b des Geldwäschegesetzes bestehen die Sorgfaltspflichten nach § 10 Absatz 1 Nummer 1, 2 und 4 des Geldwäschegesetzes für Institute bei der Annahme von Bargeld ungeachtet etwaiger im Geldwäschegesetz oder in diesem Gesetz genannter Schwellenbeträge, soweit ein Sortengeschäft nach § 1 Absatz 1a Satz 2 Nummer 7 nicht über ein bei dem Institut eröffnetes Konto des Kunden abgewickelt wird und die Transaktion einen Wert von 2 500 Euro oder mehr aufweist.
 
 (2) Institute, die Factoring nach § 1 Absatz 1a Satz 2 Nummer 9 betreiben, haben angemessene Maßnahmen zu ergreifen, um einem erkennbar erhöhten Geldwäscherisiko bei der Annahme von Zahlungen von Debitoren zu begegnen, die bei Abschluss des Rahmenvertrags unbekannt waren.
+
+> (+++ §§ 25i bis 25k: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
 
 ### § 25l — Geldwäscherechtliche Pflichten für Finanzholding-Gesellschaften
 
@@ -2692,6 +4137,8 @@ Verboten sind:
 
 2. die Errichtung und Führung von solchen Konten auf den Namen des Instituts oder für dritte Institute, über die die Kunden des Instituts oder dritten Instituts zur Durchführung von eigenen Transaktionen eigenständig verfügen können; § 154 Absatz 1 der Abgabenordnung bleibt unberührt.
 
+> (+++ § 25m: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 25m: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++) (+++ §§ 25g bis 25m: Zur Anwendung vgl. § 3 Nr. 11 KfWV +++)
+
 ## 5b.: Vorlage von Rechnungslegungsunterlagen
 
 ### § 26 — Vorlage von Jahresabschluß, Lagebericht und Prüfungsberichten
@@ -2703,6 +4150,8 @@ Verboten sind:
 (3) Ein Institut, das einen Konzernabschluß oder einen Konzernlagebericht aufstellt, hat diese Unterlagen der Bundesanstalt und der Deutschen Bundesbank unverzüglich einzureichen. Das übergeordnete Unternehmen einer Finanzholding-Gruppe im Sinne des § 10a, einer gemischten Finanzholding-Gruppe im Sinne des § 10a oder eines Finanzkonglomerats hat einen Konzernabschluss oder einen Konzernlagebericht unverzüglich einzureichen, wenn die Finanzholding-Gesellschaft an der Spitze der Finanzholding-Gruppe oder die gemischte Finanzholding-Gesellschaft an der Spitze der gemischten Finanzholding-Gruppe oder des Finanzkonglomerats einen Konzernabschluss oder Konzernlagebericht aufstellt. Der Konzernabschlussprüfer hat die Prüfungsberichte über die in den Sätzen 1 und 2 genannten Konzernabschlüsse und Konzernlageberichte unverzüglich nach Beendigung seiner Prüfung bei der Bundesanstalt und der Deutschen Bundesbank einzureichen. Bei Kreditinstituten, die einem genossenschaftlichen Prüfungsverband angehören oder durch die Prüfungsstelle eines Sparkassen- und Giroverbandes geprüft werden, hat der Prüfer den Prüfungsbericht nur auf Anforderung der Bundesanstalt einzureichen.
 
 (4) Die Bestimmungen des Absatzes 3 gelten entsprechend für einen Einzelabschluss nach § 325 Abs. 2a des Handelsgesetzbuchs.
+
+> (+++ §§ 26, 28 u. 29: Zur Geltung vgl. § 53cg Abs. 8 Satz 3 +++) (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 26 Abs. 1 Satz 3: Zur Geltung vgl. § 29 Abs. 2 Satz 6 +++) (+++ § 26: Zur Anwendung vgl. § 3 Nr. 12 KfWV +++)
 
 ## 5c.: Offenlegung
 
@@ -2722,7 +4171,11 @@ Verboten sind:
 
 6. erhaltene öffentliche Beihilfen.
 
-(2) Kommt ein Institut seinen Offenlegungspflichten in anderen als den in Artikel 432 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung genannten Fällen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig nach, kann die Bundesanstalt im Einzelfall Anordnungen treffen, die geeignet und erforderlich sind, die ordnungsgemäße Offenlegung der Informationen zu veranlassen. Die Bundesanstalt kann von den Artikeln 433 bis 434 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung abweichende Zeitpunkte und Orte für die Veröffentlichung festlegen oder die Offenlegung zusätzlicher Informationen verlangen.
+Ist das CRR-Kreditinstitut in den Konzernabschluss eines anderen Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum einbezogen, das den Anforderungen der Richtlinie 2013/36/EU unterworfen ist, braucht es die Angaben nach Satz 2 nicht zu machen. In ihrem Jahresbericht legen die CRR-Kreditinstitute ihre Kapitalrendite, berechnet als Quotient aus Nettogewinn und Bilanzsumme offen. Global systemrelevante Institute, die im Inland zugelassen sind, sind verpflichtet, der Europäischen Kommission die in Satz 2 Nummer 4 bis 6 genannten Angaben bis zum 1. Juli 2014 auf vertraulicher Basis zu übermitteln. Das Nähere zu den Anforderungen in Satz 2 bis 5 regelt die Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 10.
+
+(2) Kommt ein Institut seinen Offenlegungspflichten in anderen als den in Artikel 432 der Verordnung (EU) Nr. 575/2013 genannten Fällen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig nach, kann die Aufsichtsbehörde im Einzelfall Anordnungen treffen, die geeignet und erforderlich sind, die ordnungsgemäße Offenlegung der Informationen zu veranlassen. Die Aufsichtsbehörde kann von den Artikeln 433 bis 434 der Verordnung (EU) Nr. 575/2013 abweichende Zeitpunkte und Orte für die Veröffentlichung festlegen oder die Offenlegung zusätzlicher Informationen verlangen. Die Aufsichtsbehörde kann Instituten, die keine kleinen und nicht komplexen Institute im Sinne des Artikels 4 Absatz 1 Unterabsatz 1 Nummer 145 der Verordnung (EU) 575/2013 sind, Fristen setzen für die Übermittlung von zu veröffentlichenden Informationen an die Europäische Bankenaufsichtsbehörde für deren zentralisierte Offenlegungen.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 26a: Zur Nichtanwendung vgl. § 2 Abs. 7, Abs. 7a, Abs. 7b, Abs. 9a Satz 1, Abs. 9i Satz 1 +++) (+++ § 26a: Zur Nichtgeltung vgl. § 2 Abs. 8a +++)
 
 ## 5d.: Besondere Pflichten bei qualifizierter Kryptoverwahrung
 
@@ -2732,7 +4185,67 @@ Verboten sind:
 
 (2) Das Institut hat sicherzustellen, dass über die verwahrten kryptografischen Instrumente und privaten kryptographischen Schlüssel des Kunden ohne dessen ausdrückliche Einwilligung nicht für eigene Rechnung des Instituts oder für Rechnung einer anderen Person verfügt werden kann.
 
-> (+++ § 26b: Auf Grund offensichtlicher Unrichtigkeit wurde die Paragraphenbezeichnung von § 26 in § 26b geändert +++)
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++) (+++ § 26b: Auf Grund offensichtlicher Unrichtigkeit wurde die Paragraphenbezeichnung von § 26 in § 26b geändert +++)
+
+## 5e.: Besondere Pflichten in Bezug auf Umwelt-, Sozial- und Unternehmensführungsrisiken
+
+### § 26c — ESG-Risiken im Risikomanagement
+
+(1) Im Rahmen des Risikomanagements nach § 25a sind ESG-Risiken wie folgt zu berücksichtigen:
+
+1. im Rahmen der Risikostrategie ist ein ESG-Risikoplan nach § 26d zu erstellen;
+
+2. die in § 25a Absatz 1 Nummer 1 vorgesehenen Strategien und die hierfür eingerichteten Prozesse zur Berücksichtigung von Risiken, die auf die kurz-, mittel- und langfristigen Auswirkungen von ESG-Faktoren zurückzuführen sind, sind von kleinen und nicht komplexen Instituten im Sinne des Artikels 4 Absatz 1 Unterabsatz 1 Nummer 145 der Verordnung (EU) Nr. 575/2013 alle zwei Jahre und von den übrigen Instituten in Abhängigkeit von Art, Umfang, Komplexität und Risikogehalt der Geschäftstätigkeit regelmäßig, mindestens aber alle zwei Jahre, zu überprüfen und soweit erforderlich anzupassen;
+
+3. im Rahmen der Verfahren nach § 25a Absatz 1 Nummer 2 sind auch die ESG-Risiken zu erfassen, für welche das Institut ausdrücklich die kurz-, mittel- und langfristige Sicht berücksichtigt;
+
+4. die Prozesse in § 25a Absatz 1 Nummer 3 Buchstabe b berücksichtigen auch den Umfang, die Art und die Komplexität der ESG-Risiken des Geschäftsmodells sowie dem Umfang der Tätigkeiten des Instituts angemessene Prozesse im Hinblick auf über kurze, mittlere und lange Sicht von mindestens 10 Jahren zu betrachtende ESG-Risiken;
+
+5. die personelle und technisch-organisatorische Ausstattung des Instituts in § 25a Absatz 1 Nummer 4 ist geeignet, auch die Ermittlung, Beurteilung, Steuerung und Überwachung von ESG-Risiken auf kurze, mittlere und lange Sicht von mindestens 10 Jahren zu ermöglichen, und
+
+6. die Vergütungssysteme für Geschäftsleiter und Mitarbeiter nach § 25a Absatz 1 Nummer 6 berücksichtigen auch die Risikoneigung des Instituts in Bezug auf ESG-Risiken.
+
+(2) Die Kenntnisse, Fähigkeiten und Erfahrungen der Geschäftsleiter zum Verständnis der Tätigkeiten und Hauptrisiken nach § 25c Absatz 1a müssen ESG-Risiken auf kurze, mittlere und lange Sicht und die vom Institut auf ESG-Faktoren verursachten Auswirkungen umfassen.
+
+(3) Institute müssen die angemessenen personellen und finanziellen Ressourcen nach § 25c Absatz 4 auch einsetzen, um die fachliche Eignung der Mitglieder der Geschäftsleitung auch in Bezug auf ESG-Risiken und deren Auswirkungen sicherzustellen.
+
+(4) Die Strategien, Prozesse, Verfahren, Funktionen und Konzepte nach § 25c Absatz 4a, die Teil der Gesamtverantwortung der Geschäftsleiter für die ordnungsgemäße Geschäftsorganisation nach § 25a Absatz 1 Satz 2 sind, müssen ESG-Risiken wie folgt berücksichtigen:
+
+1. in der Gesamtstrategie nach § 25c Absatz 4a Nummer 1 Buchstabe a sind auch die angemessen zu den ESG-Risiken des Geschäftsmodells und dem Umfang der Tätigkeiten des Instituts ausgestalteten Ziele im Hinblick auf die aktuellen, kurz-, mittel- und langfristig über mindestens 10 Jahre betrachteten ESG-Risiken zu dokumentieren;
+
+2. die in der Risikostrategie nach § 25c Absatz 4a Nummer 1 Buchstabe b genannten Ziele der Risikosteuerung der wesentlichen Geschäftsaktivitäten umfassen auch angemessen zu den ESG-Risiken des Geschäftsmodells und dem Umfang der Tätigkeiten des Instituts ausgestaltete Grundsätze, Kennzahlen und Obergrenzen zur Steuerung und Überwachung der auf aktuelle, kurze, mittlere und lange Sicht von mindestens 10 Jahren betrachteten jeweils relevanten ESG-Risiken;
+
+3. im Rahmen der Risikoinventur nach § 25c Absatz 4a Nummer 2 Buchstabe a werden die Auswirkungen von ESG-Risiken auf kurze, mittlere und lange Sicht bei der Identifizierung und Definition von Risiken berücksichtigt und
+
+4. im Rahmen der regelmäßig durchzuführenden Stresstests innerhalb der internen Kontrollverfahren nach § 25c Absatz 4a Nummer 3 Buchstabe f haben die Geschäftsleiter dafür Sorge zu tragen, dass diese Stresstests auch die Auswirkungen von ESG-Risiken angemessen berücksichtigen; Institute testen überdies die langfristige Resilienz ihres Geschäftsmodells gegenüber ESG-Risiken, allen voran Klimarisiken, unter Verwendung einer Reihe von auf ESG-Faktoren bezogenen Szenarien, welche auf von anerkannten internationalen Organisationen entwickelten Szenarien beruhen.
+
+(5) Die Strategien, Prozesse, Verfahren, Funktionen und Konzepte nach § 25c Absatz 4b müssen ESG-Risiken entsprechend den Anforderungen des Absatzes 4 mit der Maßgabe umfassen, dass an die Stelle der Ziele, Tätigkeiten und des Geschäftsmodells des Instituts die Ziele, Tätigkeiten und das Geschäftsmodell der Gruppe treten.
+
+(6) Institute, Finanzholding-Gesellschaften und gemischte Finanzholding-Gesellschaften müssen im Rahmen von § 25d Absatz 4 die erforderliche Sachkunde der Mitglieder des Verwaltungs- oder Aufsichtsorgans auch in Bezug auf ESG-Risiken und deren Auswirkungen sicherstellen.
+
+(7) Die Überprüfung der durch das Vergütungssystem gesetzten Anreize nach § 25d Absatz 8 Satz 4 durch den Risikoausschuss schließt bei der Berücksichtigung der Risikostruktur auch die ESG-Risiken ein.
+
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++) (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++) (+++ § 26c: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)
+
+### § 26d — ESG-Risikoplan
+
+(1) Die Geschäftsleiter haben dafür Sorge zu tragen, dass ein spezifischer Plan zur Überwachung und Steuerung der ESG-Risiken (ESG-Risikoplan) sowie Prozesse zur Planung, Umsetzung, Beurteilung und Anpassung dieses Plans erstellt werden. Die Geschäftsleiter haben mindestens dafür Sorge zu tragen, dass
+
+1. der ESG-Risikoplan die finanziellen Risiken adressiert, die sich aus Umwelt-, Sozial- und Unternehmensführungsfaktoren (ESG-Faktoren) ergeben, einschließlich der Risiken aus dem Anpassungsprozess im Zusammenhang mit den einschlägigen regulatorischen Zielen und Rechtsakten der Europäischen Union und der Mitgliedstaaten in Bezug auf ESG-Faktoren sowie – falls für international tätige Institute relevant – mit den einschlägigen rechtlichen und regulatorischen Zielen von Drittstaaten;
+
+2. die in Nummer 1 genannten Risiken auf kurze, mittlere und lange Sicht von mindestens 10 Jahren überwacht und gesteuert werden;
+
+3. der ESG-Risikoplan den ESG-Risiken des Geschäftsmodells und dem Umfang der Tätigkeiten des Instituts angemessene und quantifizierbare Ziele und Kennzahlen zur Steuerung der in Nummer 1 genannten Risiken festlegt sowie Verfahren zu deren Überwachung definiert;
+
+4. die in Nummer 3 genannten Ziele und Verfahren die jeweils aktuellsten Berichte des Europäischen Wissenschaftlichen Beirats für Klimawandel und die von ihm bestimmten Maßnahmen berücksichtigen, insbesondere in Bezug auf die Erreichung der Klimaziele der Europäischen Union, und
+
+5. der ESG-Risikoplan mit anderen offenzulegenden Angaben kohärent ist.
+
+Dabei können kleine und nicht komplexe Institute im Sinne von Artikel 4 Absatz 1 Nummer 145 der Verordnung (EU) Nr. 575/2013 und solche, die nach Art, Umfang, Komplexität und Risikogehalt der Geschäftstätigkeit mit diesen vergleichbar sind, Ziele, Kennzahlen und Verfahren unter Berücksichtigung von Art, Umfang und Komplexität ihres Geschäftsmodells festlegen, anhand derer sie ESG-Risiken überwachen und steuern; dabei sollen sie etwaige Beschränkungen der Verfügbarkeit von ESG-Informationen von verschiedenen Gegenparteien der Institute, die sich aus auf diese anwendbaren gesetzlichen Vorgaben für die Rechnungslegung und für die sonstige hinsichtlich ESG-Risiken relevante Berichterstattung oder für entsprechende Sorgfaltspflichten sowie etablierten Industriestandards ergibt, berücksichtigen. Insbesondere können die in Satz 3 genannten Institute ihre Ziele und Verfahren unter Berücksichtigung ihres jeweiligen institutsspezifischen Risikoprofils rein qualitativ beschreiben. Abweichend von Satz 1 Nummer 1 des vorliegenden Absatzes dürfen die in Satz 3 genannten Institute ihren ESG-Risikoplan bis zum 31. Dezember 2029 auf finanzielle Risiken im Zusammenhang mit umweltbezogenen Risiken, insbesondere Klimarisiken, beschränken. Abweichend von Satz 1 Nummer 4 des vorliegenden Absatzes entscheiden die in Satz 3 genannten Institute, inwiefern sie die jüngsten Berichte des Europäischen Wissenschaftlichen Beirats für Klimawandel und die von ihnen bestimmten Maßnahmen in ihrem ESG-Risikoplan berücksichtigen.
+
+(2) Die Verpflichtung nach Absatz 1 gilt auch für Gruppen gemäß § 25c Absatz 4b Satz 1.
+
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++) (+++ §§ 26c u. 26d: Zur Geltung vgl. § 51c Abs. 6 +++) (+++ § 26d: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++)
 
 ## 6.: Prüfung und Prüferbestellung
 
@@ -2740,7 +4253,7 @@ Verboten sind:
 
 (aufgehoben)
 
-> (+++ § 27: Zur Nichtanwendung vgl. § 2 Abs. 5 +++)
+> (+++ § 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1 u. Abs. 5 Satz 1 +++)
 
 ### § 28 — Bestellung des Prüfers in besonderen Fällen
 
@@ -2754,7 +4267,11 @@ Verboten sind:
 
 3. der gewählte Prüfer die Annahme des Prüfungsauftrages abgelehnt hat, weggefallen ist oder am rechtzeitigen Abschluß der Prüfung verhindert ist und das Institut nicht unverzüglich einen anderen Prüfer bestellt hat.
 
+Die Bestellung durch das Gericht ist endgültig. § 318 Abs. 5 des Handelsgesetzbuchs ist entsprechend anzuwenden. Das Gericht kann auf Antrag der Bundesanstalt einen nach Satz 1 bestellten Prüfer abberufen.
+
 (3) Absatz 1 Satz 1 bis 3 und Absatz 2 gelten nicht für Kreditinstitute, die einem genossenschaftlichen Prüfungsverband angehören oder durch die Prüfungsstelle eines Sparkassen- und Giroverbandes geprüft werden. Absatz 1 Satz 4 und 5 gilt gegenüber diesen Kreditinstituten mit der Maßgabe entsprechend, dass die Bundesanstalt den Wechsel des verantwortlichen Prüfungspartners verlangen kann.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 28: Zur Anwendung vgl. § 38 Abs. 2 KAGB +++) (+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
 
 ### § 29 — Besondere Pflichten des Prüfers
 
@@ -2762,9 +4279,37 @@ Verboten sind:
 
 1. die Anzeigepflichten nach den §§ 11, 12a, 14 Absatz 1 sowie nach der Verordnung (EU) Nr. 575/2013 in ihrer jeweils geltenden Fassung, nach den §§ 15, 24 und 24a jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, nach § 24a auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5, sowie
 
-2. die Anforderungen a)nach § 3 Absatz 2 und 3, nach den §§ 10a, 10c bis 10j jeweils auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5, nach den §§ 11, 13 bis 13c, 18, 18a, 25 Absatz 1 und 2, § 25a Absatz 1 Satz 3 jeweils auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 3 und § 25a Absatz 5 auch in Verbindung mit einer Rechtsverordnung nach § 25a Absatz 6, nach § 25a Absatz 1 Satz 6 Nummer 1, Absatz 3, nach den §§ 25b, 25c Absatz 2 bis 4b, § 25d Absatz 3 bis 12, nach den §§ 26a und § 26b, nach den §§ 13 und 14 Absatz 1, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 22, nach § 51a Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51a Absatz 1, nach § 51b Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51b Absatz 2 und nach § 51c Absatz 1,b)nach den §§ 17, 20, 23, 25 und 27 des Finanzkonglomerate-Aufsichtsgesetzes,c)nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, nach den Artikeln 4a und 9 Absatz 1 bis 4 sowie Artikel 11 Absatz 1 bis 10, 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012,d)nach den Artikeln 92 bis 386 der Verordnung (EU) Nr. 575/2013 auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1, nach den Artikeln 387 bis 403 und 411 bis 430b der Verordnung (EU) Nr. 575/2013 auch in Verbindung mit einer Rechtsverordnung nach § 13 Absatz 1 Satz 1,e)nach Artikel 4 Absatz 1 Unterabsatz 1, Artikel 5a Absatz 1 sowie nach den Artikeln 8b bis 8d der Verordnung (EG) Nr. 1060/2009 in der jeweils geltenden Fassung, soweit es nicht nach § 29 Absatz 2 in Verbindung mit § 89 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes geprüft wird,f)nach Artikel 9 der Verordnung (EU) Nr. 909/2014 sowie von der Europäischen Kommission erlassener darauf basierender technischer Regulierungs- und Durchführungsstandards,g)nach Artikel 4 Absatz 1 bis 5 und Artikel 15 der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates vom 25. November 2015 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 337 vom 23.12.2015, S. 1),h)nach den Artikeln 16, 23 Absatz 3 Satz 1, Absatz 5, 6 und 10, nach Artikel 28 Absatz 2 sowie nach Artikel 29 der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Weiterentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014 (ABl. L 171 vom 29.6.2016, S. 1),i)nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014,j)nach den Artikeln 5 bis 9, 18 bis 26, 26b bis 26e, 27 Absatz 1 und 4 sowie nach Artikel 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402,k)nach § 5 Absatz 1 und 2 sowie den §§ 7 bis 14 und 16 bis 22 des Gesetzes über elektronische Wertpapiere, auch in Verbindung mit einer Rechtsverordnung nach § 15 oder § 23 des Gesetzes über elektronische Wertpapiere undl)nach den Artikeln 3 bis 11 der Verordnung (EU) 2022/858 des Europäischen Parlaments und des Rates vom 30. Mai 2022 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU (ABl. L 151 vom 2.6.2022, S. 1), sofern die davon betroffenen Geschäfte von dem Institut erbracht werden undm)nach den Artikeln 5 bis 14, 16 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 16, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554. nach § 3 Absatz 2 und 3, nach den §§ 10a, 10c bis 10j jeweils auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5, nach den §§ 11, 13 bis 13c, 18, 18a, 25 Absatz 1 und 2, § 25a Absatz 1 Satz 3 jeweils auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 3 und § 25a Absatz 5 auch in Verbindung mit einer Rechtsverordnung nach § 25a Absatz 6, nach § 25a Absatz 1 Satz 6 Nummer 1, Absatz 3, nach den §§ 25b, 25c Absatz 2 bis 4b, § 25d Absatz 3 bis 12, nach den §§ 26a und § 26b, nach den §§ 13 und 14 Absatz 1, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 22, nach § 51a Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51a Absatz 1, nach § 51b Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51b Absatz 2 und nach § 51c Absatz 1, nach den §§ 17, 20, 23, 25 und 27 des Finanzkonglomerate-Aufsichtsgesetzes, nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, nach den Artikeln 4a und 9 Absatz 1 bis 4 sowie Artikel 11 Absatz 1 bis 10, 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012, nach den Artikeln 92 bis 386 der Verordnung (EU) Nr. 575/2013 auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1, nach den Artikeln 387 bis 403 und 411 bis 430b der Verordnung (EU) Nr. 575/2013 auch in Verbindung mit einer Rechtsverordnung nach § 13 Absatz 1 Satz 1, nach Artikel 4 Absatz 1 Unterabsatz 1, Artikel 5a Absatz 1 sowie nach den Artikeln 8b bis 8d der Verordnung (EG) Nr. 1060/2009 in der jeweils geltenden Fassung, soweit es nicht nach § 29 Absatz 2 in Verbindung mit § 89 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes geprüft wird, nach Artikel 9 der Verordnung (EU) Nr. 909/2014 sowie von der Europäischen Kommission erlassener darauf basierender technischer Regulierungs- und Durchführungsstandards, nach Artikel 4 Absatz 1 bis 5 und Artikel 15 der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates vom 25. November 2015 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 337 vom 23.12.2015, S. 1), nach den Artikeln 16, 23 Absatz 3 Satz 1, Absatz 5, 6 und 10, nach Artikel 28 Absatz 2 sowie nach Artikel 29 der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Weiterentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014 (ABl. L 171 vom 29.6.2016, S. 1), nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014, nach den Artikeln 5 bis 9, 18 bis 26, 26b bis 26e, 27 Absatz 1 und 4 sowie nach Artikel 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402, nach § 5 Absatz 1 und 2 sowie den §§ 7 bis 14 und 16 bis 22 des Gesetzes über elektronische Wertpapiere, auch in Verbindung mit einer Rechtsverordnung nach § 15 oder § 23 des Gesetzes über elektronische Wertpapiere und nach den Artikeln 3 bis 11 der Verordnung (EU) 2022/858 des Europäischen Parlaments und des Rates vom 30. Mai 2022 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU (ABl. L 151 vom 2.6.2022, S. 1), sofern die davon betroffenen Geschäfte von dem Institut erbracht werden und nach den Artikeln 5 bis 14, 16 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 16, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554.
+2. die Anforderungen
 
-(1a) Absatz 1 gilt hinsichtlich der Anforderungen nach Artikel 4 Absatz 1, 2 und 3 Unterabsatz 2, nach den Artikeln 4a und 9 Absatz 1 bis 4 sowie Artikel 11 Absatz 1 bis 10, 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012 für die Prüfung des Jahresabschlusses von zentralen Gegenparteien mit der Maßgabe, dass der Prüfer zusätzlich zu prüfen hat, ob die Anforderungen nach Artikel 7 Absatz 1 bis 4, Artikel 8 Absatz 1 bis 4, den Artikeln 26, 29 und 33 bis 54 der Verordnung (EU) Nr. 648/2012 und nach Artikel 29 Absatz 2, den Artikeln 30 und 35 der Verordnung (EU) Nr. 600/2014 sowie der gemäß diesen Artikeln erlassenen technischen Regulierungsstandards eingehalten sind. Satz 1 gilt entsprechend für den verkürzten Abschluss einer zentralen Gegenpartei, wenn ein solcher nach den gesetzlichen Vorgaben zu erstellen ist.
+a) nach § 3 Absatz 2 und 3, nach den §§ 10a, 10c bis 10j jeweils auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1 Nummer 5, nach den §§ 11, 13 bis 13c, 18, 18a, 25 Absatz 1 und 2, § 25a Absatz 1 Satz 3 jeweils auch in Verbindung mit einer Rechtsverordnung nach § 25 Absatz 3 und § 25a Absatz 5 auch in Verbindung mit einer Rechtsverordnung nach § 25a Absatz 6, nach § 25a Absatz 1 Satz 6 Nummer 1, Absatz 3, nach den §§ 25b, 25c Absatz 2 bis 4b, § 25d Absatz 3 bis 12, nach den §§ 26a und 26b, nach § 13, nach den §§ 26c und 26d, nach § 51a Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51a Absatz 1, nach § 51b Absatz 1 auch in Verbindung mit einer Rechtsverordnung nach § 51b Absatz 2 und nach § 51c Absatz 1,
+
+b) nach den §§ 17, 20, 23, 25 und 27 des Finanzkonglomerate-Aufsichtsgesetzes,
+
+c) nach Artikel 4 Absatz 1, 2, 3 Unterabsatz 2 und Absatz 3a, nach den Artikeln 4a und 7a Absatz 1 bis 5, nach Artikel 7b Absatz 1 und 2, nach Artikel 7c Absatz 1 bis 3, nach Artikel 7d Absatz 1, nach Artikel 9 Absatz 1 bis 3 sowie Artikel 11 Absatz 1 bis 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012,
+
+d) nach den Artikeln 92 bis 386 der Verordnung (EU) Nr. 575/2013 auch in Verbindung mit einer Rechtsverordnung nach § 10 Absatz 1 Satz 1, nach den Artikeln 387 bis 403 und 411 bis 430b der Verordnung (EU) Nr. 575/2013 auch in Verbindung mit einer Rechtsverordnung nach § 13 Absatz 1 Satz 1,
+
+e) nach Artikel 4 Absatz 1 Unterabsatz 1, Artikel 5a Absatz 1 sowie nach den Artikeln 8b bis 8d der Verordnung (EG) Nr. 1060/2009 in der jeweils geltenden Fassung, soweit es nicht nach § 29 Absatz 2 in Verbindung mit § 89 Absatz 1 Satz 1 des Wertpapierhandelsgesetzes geprüft wird,
+
+f) nach Artikel 9 der Verordnung (EU) Nr. 909/2014 sowie von der Europäischen Kommission erlassener darauf basierender technischer Regulierungs- und Durchführungsstandards,
+
+g) nach Artikel 4 Absatz 1 bis 5 und Artikel 15 der Verordnung (EU) 2015/2365 des Europäischen Parlaments und des Rates vom 25. November 2015 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012 (ABl. L 337 vom 23.12.2015, S. 1),
+
+h) nach den Artikeln 16, 23 Absatz 3 Satz 1, Absatz 5, 6 und 10, nach Artikel 28 Absatz 2 sowie nach Artikel 29 der Verordnung (EU) 2016/1011 des Europäischen Parlaments und des Rates vom 8. Juni 2016 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Weiterentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014 (ABl. L 171 vom 29.6.2016, S. 1),
+
+i) nach Artikel 28 Absatz 1 bis 3 der Verordnung (EU) Nr. 600/2014,
+
+j) nach den Artikeln 5 bis 9, 18 bis 26, 26b bis 26e, 27 Absatz 1 und 4 sowie nach Artikel 43 Absatz 5 und 6 der Verordnung (EU) 2017/2402,
+
+k) nach § 5 Absatz 1 und 2 sowie den §§ 7 bis 14 und 16 bis 22 des Gesetzes über elektronische Wertpapiere, auch in Verbindung mit einer Rechtsverordnung nach § 15 oder § 23 des Gesetzes über elektronische Wertpapiere und
+
+l) nach den Artikeln 3 bis 11 der Verordnung (EU) 2022/858 des Europäischen Parlaments und des Rates vom 30. Mai 2022 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU (ABl. L 151 vom 2.6.2022, S. 1), sofern die davon betroffenen Geschäfte von dem Institut erbracht werden und
+
+m) nach den Artikeln 5 bis 14, 16 bis 19, 23 bis 25, 28 bis 30 und 45 Absatz 3 der Verordnung (EU) 2022/2554, auch in Verbindung mit einer Delegierten Verordnung nach den Artikeln 15, 16, 20, 28 oder Artikel 30 der Verordnung (EU) 2022/2554.
+
+Ist ein Institut nach § 2a Absatz 1 freigestellt, hat der Prüfer den Fortbestand der in Artikel 7 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung genannten Voraussetzungen zu prüfen. Ist ein Institut nach § 2a Absatz 3 freigestellt, hat der Prüfer den Fortbestand der in Artikel 8 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung genannten Voraussetzungen zu prüfen. Hat die Bundesanstalt nach § 30 gegenüber dem Institut Bestimmungen über den Inhalt der Prüfung getroffen, sind diese vom Prüfer zu berücksichtigen. Sofern dem haftenden Eigenkapital des Instituts nicht realisierte Reserven zugerechnet werden, hat der Prüfer bei der Prüfung des Jahresabschlusses auch zu prüfen, ob bei der Ermittlung dieser Reserven § 10 Absatz 4a bis 4c in der bis zum 31. Dezember 2013 geltenden Fassung beachtet worden ist. Bei einem Kreditinstitut, das aufgefordert wurde, einen Sanierungsplan nach § 12 des Sanierungs- und Abwicklungsgesetzes aufzustellen, hat der Prüfer auch zu prüfen, ob der Sanierungsplan die Voraussetzungen nach § 12 Absatz 1 sowie nach § 13 Absatz 1 bis 4 des Sanierungs- und Abwicklungsgesetzes erfüllt. Das Ergebnis ist in den Prüfungsbericht aufzunehmen.
+
+(1a) Absatz 1 gilt hinsichtlich der Anforderungen nach Artikel 4 Absatz 1, 2, 3 Unterabsatz 2 und Absatz 3a, nach den Artikeln 4a und 7a Absatz 1 bis 5, nach Artikel 7b Absatz 1 und 2, nach Artikel 7c Absatz 1 bis 3, nach Artikel 7d Absatz 1, nach Artikel 9 Absatz 1 bis 3 sowie Artikel 11 Absatz 1 bis 11 Unterabsatz 1 und Absatz 12 der Verordnung (EU) Nr. 648/2012 für die Prüfung des Jahresabschlusses von zentralen Gegenparteien mit der Maßgabe, dass der Prüfer zusätzlich zu prüfen hat, ob die Anforderungen nach Artikel 7 Absatz 1 bis 4, den Artikeln 7e, 8 Absatz 1 bis 4, den Artikeln 26, 29 und 33 bis 54 der Verordnung (EU) Nr. 648/2012 und nach Artikel 29 Absatz 2, den Artikeln 30 und 35 der Verordnung (EU) Nr. 600/2014 sowie der gemäß diesen Artikeln erlassenen technischen Regulierungsstandards eingehalten sind. Satz 1 gilt entsprechend für den verkürzten Abschluss einer zentralen Gegenpartei, wenn ein solcher Abschluss nach den gesetzlichen Vorgaben zu erstellen ist.
 
 (1b) Bei der Prüfung des Jahresabschlusses eines Zentralverwahrers ist auch zu prüfen, ob die Anforderungen nach den Artikeln 6, 7, 26 bis 53, 54 Absatz 3 und nach Artikel 59 der Verordnung (EU) Nr. 909/2014 sowie nach den gemäß diesen Artikeln von der Europäischen Kommission erlassenen technischen Regulierungs- und Durchführungsstandards eingehalten sind. Bei der Prüfung des Jahresabschlusses eines Kreditinstituts, das von einem Zentralverwahrer nach Artikel 54 Absatz 4 der Verordnung (EU) Nr. 909/2014 dazu benannt wurde, bankartige Nebendienstleistungen zu erbringen, ist zudem zu prüfen, ob die Anforderungen nach Artikel 54 Absatz 4 und Artikel 59 der Verordnung (EU) Nr. 909/2014 sowie nach den gemäß diesen Artikeln von der Europäischen Kommission erlassenen technischen Regulierungs- und Durchführungsstandards eingehalten sind. Die Sätze 1 und 2 gelten entsprechend für den verkürzten Abschluss eines Zentralverwahrers, wenn ein solcher nach den gesetzlichen Vorgaben zu erstellen ist.
 
@@ -2780,9 +4325,15 @@ Verboten sind:
 
 3. den Inhalt und die Form der Prüfungsberichte
 
+zu erlassen, soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um Missstände, welche die Sicherheit der einem Institut anvertrauten Vermögenswerte gefährden oder die ordnungsgemäße Durchführung der Bankgeschäfte oder Finanzdienstleistungen beeinträchtigen können, zu erkennen sowie einheitliche Unterlagen zur Beurteilung der von den Instituten durchgeführten Geschäfte zu erhalten. In der Rechtsverordnung kann bestimmt werden, dass die in den Absätzen 1 bis 3 geregelten Pflichten auch bei der Prüfung des Konzernabschlusses einer Institutsgruppe, Finanzholding-Gruppe oder gemischten Finanzholding-Gruppe oder eines Finanzkonglomerats einzuhalten sind; nähere Bestimmungen über den Gegenstand der Prüfung, den Zeitpunkt ihrer Durchführung und den Inhalt des Prüfungsberichts können dabei nach Maßgabe des Satzes 1 erlassen werden. Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt übertragen.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 29 Abs. 1 Satz 2 in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 2 +++) (+++ § 29 Abs. 1 Satz 2 Nr. 2 Buchst. m: Zur erstmaligen Anwendung vgl. § 65a Abs. 2 +++) (+++ § 29 Abs. 1a in der ab 16.2.2013 geltenden Fassung: Zur erstmaligen Anwendung vgl. § 64o Abs. 3 +++) (+++ § 29 Abs. 1b: Zur Nichtanwendung vgl. § 64v Abs. 1 Satz 2 u. Abs. 2 Satz 2 +++) (+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
+
 ### § 30 — Bestimmung von Prüfungsinhalten
 
 Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanstalt auch gegenüber dem Institut Bestimmungen über den Inhalt der Prüfung treffen, die vom Prüfer im Rahmen der Jahresabschlussprüfung zu berücksichtigen sind. Sie kann insbesondere Schwerpunkte für die Prüfungen festlegen.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 28 bis 30: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
 
 ## 7.: Befreiungen
 
@@ -2796,6 +4347,8 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 3. alle Institute, die keine CRR-Institute sind, oder Arten oder Gruppen von Instituten, die keine CRR-Institute sind, von Pflichten zur Anzeige bestimmter Kredite und Tatbestände nach der Verordnung (EU) Nr. 575/2013 freistellen.
 
+Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, daß die Rechtsverordnung im Benehmen mit der Deutschen Bundesbank ergeht.
+
 (2) Die Bundesanstalt kann einzelne Institute von Verpflichtungen nach § 13 Abs. 1 und 2, § 15 Abs. 1 Satz 1 Nr. 6 bis 11 und Abs. 2, § 24 Abs. 1 Nr. 1 bis 4, den §§ 25, 26 und 29 Absatz 2 Satz 3 sowie von der Verpflichtung nach § 15 Abs. 1 Satz 1, Kredite nur zu marktmäßigen Bedingungen zu gewähren, freistellen, wenn dies aus besonderen Gründen, insbesondere wegen der Art oder des Umfanges der betriebenen Geschäfte, angezeigt ist. Sie kann ferner Unternehmen, die ausschließlich Finanzdienstleistungen nach § 1 Absatz 1a Satz 2 Nummer 9 oder Nummer 10 erbringen, von den Verpflichtungen nach § 25a Absatz 1 Satz 3 Nummer 3 Buchstabe c freistellen, wenn dies aus besonderen Gründen, insbesondere auf Grund der Institutsgröße, angezeigt ist. Die Freistellung kann auf Antrag des Instituts oder von Amts wegen erfolgen.
 
 (3) Ein übergeordnetes Unternehmen nach § 10a hat der Bundesanstalt und der Deutschen Bundesbank die Absicht mitzuteilen, Artikel 19 Absatz 1 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung für ein Unternehmen in Anspruch zu nehmen; es hat außerdem einmal jährlich in einer Sammelanzeige mitzuteilen, welche Unternehmen es nach Artikel 19 Absatz 1 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung von der Zusammenfassung nach § 12a Absatz 1 Satz 1, § 25 Absatz 2 und nach den Artikeln 11 bis 18 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung ausgenommen hat.
@@ -2806,6 +4359,8 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 (6) (weggefallen)
 
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 31 Abs. 3: Zur Anwendung vgl. § 3 Nr. 13 KfWV +++)
+
 ## 1.: Zulassung zum Geschäftsbetrieb
 
 ### § 32 — Erlaubnis
@@ -2814,17 +4369,73 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 1. der über einen Zeitraum von zwölf aufeinander folgenden Monaten berechnete Monatsdurchschnitt der gesamten Vermögenswerte des Unternehmens 30 Milliarden Euro überschreitet und es das Emissionsgeschäft, den Eigenhandel oder das Eigengeschäft betreibt oder
 
-2. der über einen Zeitraum von zwölf aufeinander folgenden Monaten berechnete Monatsdurchschnitt der gesamten konsolidierten Vermögenswerte aller Unternehmen der Gruppe, die das Emissionsgeschäft, den Eigenhandel oder das Eigengeschäft betreiben, 30 Milliarden Euro überschreitet.
+2. der über zwölf aufeinander folgende Monate berechnete Durchschnitt der gesamten Vermögenswerte zwar unter 30 Milliarden Euro liegt, das Unternehmen aber zu einer Gruppe gehört, in der die konsolidierte Bilanzsumme aller in der Europäischen Union niedergelassenen Unternehmen der Gruppe, einschließlich ihrer in Drittländern niedergelassenen Zweigstellen und Tochterunternehmen, die einzeln auch über Gesamtvermögen von weniger als 30 Milliarden Euro verfügen und das Emissionsgeschäft, den Eigenhandel oder das Eigengeschäft betreiben, 30 Milliarden Euro entspricht oder überschreitet; beides wird berechnet als Durchschnitt von zwölf aufeinander folgenden Monaten.
+
+Gegebenenfalls ist der Antrag auf Erteilung einer Erlaubnis nach Satz 1 unverzüglich nachzuholen. War das Unternehmen zu dem Zeitpunkt, da es oder die Gruppe die in Satz 2 bestimmte Grenze überschreitet, nach § 15 des Wertpapierinstitutsgesetzes erlaubt tätig, darf es im Rahmen dieser Erlaubnis sein Wertpapiergeschäft fortsetzen, bis die Aufsichtsbehörde über den Erlaubnisantrag oder den Antrag nach Absatz 1g bestandskräftig entschieden hat. Der Antragsteller muss seinem Erlaubnisantrag Folgendes beifügen:
+
+1. einen geeigneten Nachweis der zum Geschäftsbetrieb erforderlichen Mittel;
+
+2. die Angabe der Geschäftsleiter;
+
+3. die Angaben, die für die Beurteilung der Zuverlässigkeit der Antragsteller und der in § 1 Abs. 2 Satz 1 bezeichneten Personen erforderlich sind;
+
+4. die Angaben, die für die Beurteilung der zur Leitung des Instituts erforderlichen fachlichen Eignung der Inhaber und der in § 1 Abs. 2 Satz 1 bezeichneten Personen erforderlich sind;
+
+4a. die Angaben, die für die Beurteilung, ob die Geschäftsleiter über die zur Wahrnehmung ihrer Aufgabe ausreichende Zeit verfügen, erforderlich sind;
+
+5. einen tragfähigen Geschäftsplan; aus dem Geschäftsplan muss hervorgehen:
+
+a) die Art der geplanten Geschäfte,
+
+b) der organisatorische Aufbau des Instituts unter Angabe von Mutterunternehmen, Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften innerhalb der Gruppe und
+
+c) die Angaben, die für die Beurteilung der ordnungsgemäßen Geschäftsorganisation des Instituts gemäß § 25a Absatz 1 einschließlich der geplanten internen Kontrollverfahren erforderlich sind;
+
+6. sofern an dem Institut bedeutende Beteiligungen gehalten werden:
+
+a) die Angabe der Inhaber bedeutender Beteiligungen,
+
+b) die Höhe dieser Beteiligungen,
+
+c) die für die Beurteilung der Zuverlässigkeit dieser Inhaber oder gesetzlichen Vertreter oder persönlich haftenden Gesellschafter erforderlichen Angaben,
+
+d) sofern diese Inhaber Jahresabschlüsse aufzustellen haben: die Jahresabschlüsse der letzten drei Geschäftsjahre nebst Prüfungsberichten von unabhängigen Abschlußprüfern, sofern solche zu erstellen sind, und
+
+e) sofern diese Inhaber einem Konzern angehören: die Angabe der Konzernstruktur und, sofern solche Abschlüsse aufzustellen sind, die konsolidierten Konzernabschlüsse der letzten drei Geschäftsjahre nebst Prüfungsberichten von unabhängigen Abschlußprüfern, sofern solche zu erstellen sind;
+
+6a. sofern an dem Institut keine bedeutenden Beteiligungen gehalten werden, die maximal 20 größten Anteilseigner;
+
+7. die Angabe der Tatsachen, die auf eine enge Verbindung zwischen dem Institut und anderen natürlichen Personen oder anderen Unternehmen hinweisen;
+
+8. die Angabe der Mitglieder des Verwaltungs- oder Aufsichtsorgans nebst der zur Beurteilung ihrer Zuverlässigkeit und Sachkunde erforderlichen Tatsachen sowie Angaben, die für die Beurteilung erforderlich sind, ob sie der Wahrnehmung ihrer Aufgabe ausreichende Zeit widmen können.
+
+Die nach Satz 5 beizufügenden Informationen sind durch Rechtsverordnung nach § 24 Absatz 4 näher zu bestimmen. Die Pflichten nach Satz 5 Nr. 6 Buchstabe d und e bestehen nicht für Finanzdienstleistungsinstitute. Die Aufsichtsbehörde berücksichtigt im Rahmen des Erlaubniserteilungsverfahrens in angemessener Weise die aufgrund der bestehenden Erlaubnis nach dem Wertpapierinstitutsgesetz bereits vorliegenden Angaben.
 
 (1a) Wer neben einer Erlaubnis nach Absatz 1 und neben dem Betreiben von Bankgeschäften oder der Erbringung von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 5 und 11 auch Eigengeschäft betreiben will, bedarf auch hierfür der schriftlichen oder elektronischen Erlaubnis der Bundesanstalt. Dies gilt unabhängig von dem Bestehen einer Erlaubnis nach Absatz 1 und von einem Betreiben von Bankgeschäften oder dem Erbringen von Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 5 und 11 auch dann, wenn das Unternehmen das Eigengeschäft als Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems oder mit einem direkten elektronischen Zugang zu einem Handelsplatz oder mit Warenderivaten, Emissionszertifikaten oder Derivaten auf Emissionszertifikate betreibt. Einer schriftlichen oder elektronischen Erlaubnis der Bundesanstalt bedarf es in den Fällen des Satzes 2 nicht, wenn
 
-1. das Eigengeschäft von einem Unternehmen, das keine Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, betrieben wird a)als Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems oderb)mit einem direkten elektronischen Zugang zu einem Handelsplatz,um objektiv messbar die Risiken aus der Geschäftstätigkeit oder dem Liquiditäts- und Finanzmanagement des Unternehmens oder der Gruppe, dem das Unternehmen angehört, zu reduzieren, als Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems oder mit einem direkten elektronischen Zugang zu einem Handelsplatz,
+1. das Eigengeschäft von einem Unternehmen, das keine Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, betrieben wird
+
+a) als Mitglied oder Teilnehmer eines organisierten Marktes oder eines multilateralen Handelssystems oder
+
+b) mit einem direkten elektronischen Zugang zu einem Handelsplatz,
+
+um objektiv messbar die Risiken aus der Geschäftstätigkeit oder dem Liquiditäts- und Finanzmanagement des Unternehmens oder der Gruppe, dem das Unternehmen angehört, zu reduzieren,
 
 2. das Eigengeschäft mit Emissionszertifikaten von einem Betreiber im Sinne des § 3 Nummer 4 des Treibhausgas-Emissionshandelsgesetzes betrieben wird, der keine Bankgeschäfte betreibt und Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt,
 
-3. das Eigengeschäft ausschließlich mit Warentermingeschäften, Emissionszertifikaten und Derivaten auf Emissionszertifikate betrieben wird und a)das Unternehmen nicht Teil einer Unternehmensgruppe ist, die in der Haupttätigkeit Bankgeschäfte betreibt oder Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt,b)das Eigengeschäft in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellt; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt,c)das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt,d)(weggefallen) das Unternehmen nicht Teil einer Unternehmensgruppe ist, die in der Haupttätigkeit Bankgeschäfte betreibt oder Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt, das Eigengeschäft in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellt; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt, das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt, (weggefallen)
+3. das Eigengeschäft ausschließlich mit Warentermingeschäften, Emissionszertifikaten und Derivaten auf Emissionszertifikate betrieben wird und
+
+a) das Unternehmen nicht Teil einer Unternehmensgruppe ist, die in der Haupttätigkeit Bankgeschäfte betreibt oder Finanzdienstleistungen im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 erbringt,
+
+b) das Eigengeschäft in jedem dieser Fälle sowohl auf individueller als auch auf auf Ebene der Unternehmensgruppe aggregierter Basis eine Nebentätigkeit zur Haupttätigkeit darstellt; die Kriterien, wann eine Nebentätigkeit vorliegt, werden in einem auf der Grundlage von Artikel 2 Absatz 4 und Artikel 89 der Richtlinie 2014/65/EU erlassenen delegierten Rechtsakt der Kommission bestimmt,
+
+c) das Unternehmen der Bundesanstalt auf Anforderung die Umstände mitteilt, auf Grund derer es zu der Auffassung gelangt, dass seine Tätigkeit eine Nebentätigkeit zu seiner Haupttätigkeit darstellt,
+
+d) (weggefallen)
 
 4. das Eigengeschäft als Mitglied einer Börse oder Teilnehmer eines Handelsplatzes von einem in einem Drittstaat ansässigen Unternehmen betrieben wird; dies gilt bis zu einer Entscheidung der Europäischen Wertpapier- und Marktaufsichtsbehörde über eine Eintragung des Unternehmens in das Register nach Artikel 48 der Verordnung (EU) Nr. 600/2014.
+
+Einer schriftlichen oder elektronischen Erlaubnis der Bundesanstalt bedarf es auch, wenn ein Institut, dem eine Erlaubnis nach § 32 Absatz 1 Satz 1 erteilt wurde, eigene Finanzinstrumente vertreibt, soweit dies nicht ohnehin bereits als Betreiben eines Bankgeschäfts oder als Erbringen einer Finanzdienstleistung nach Absatz 1 Satz 1 oder als Betreiben des Eigengeschäfts nach Satz 1 unter Erlaubnisvorbehalt steht. Ein Unternehmen, das nach Satz 2 der schriftlichen oder elektronischen Erlaubnis der Bundesanstalt bedarf, gilt als Finanzdienstleistungsinstitut. Absatz 1 Satz 1 Halbsatz 2 und die Absätze 2, 4 und 5 sowie die §§ 33 bis 38 sind entsprechend anzuwenden.
 
 (1b) Die Erlaubnis für das eingeschränkte Verwahrgeschäft im Sinne des § 1 Absatz 1a Satz 2 Nummer 12 kann nur erteilt werden, wenn die Erlaubnis zur Erbringung mindestens einer Finanzdienstleistung im Sinne des § 1 Absatz 1a Satz 2 Nummer 1 bis 4 oder zum Betreiben eines Bankgeschäfts im Sinne des § 1 Absatz 1 Satz 2 vorliegt oder gleichzeitig erteilt wird; mit Erlöschen oder Aufhebung dieser Erlaubnis erlischt die Erlaubnis für das eingeschränkte Verwahrgeschäft.
 
@@ -2837,6 +4448,16 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 (1f) CRR-Kreditinstitute mit satzungsmäßigem Sitz im Inland dürfen im Rahmen eines Auftrags als Verwahrstelle nach § 68 Absatz 1 in Verbindung mit Absatz 2 des Kapitalanlagegesetzbuches oder § 80 Absatz 1 in Verbindung mit Absatz 2 Nummer 1 des Kapitalanlagegesetzbuches für Anteile oder Aktien an Investmentvermögen das Kryptowertpapierregister nach § 1 Absatz 1a Satz 2 Nummer 8 ohne eine zusätzliche Erlaubnis führen.
 
 (1g) Ein Unternehmen mit Sitz in einem Drittstaat bedarf für das Betreiben des Eigenhandels im Sinne des § 1 Absatz 1a Satz 2 Nummer 4 Buchstabe a keiner schriftlichen Erlaubnis nach Absatz 1, wenn es den Eigenhandel als Mitglied einer Börse oder als Teilnehmer eines Handelsplatzes betreibt; dies gilt bis zu einer Entscheidung der Europäischen Wertpapier- und Marktaufsichtsbehörde über eine Eintragung des Unternehmens in das Register nach Artikel 48 der Verordnung (EU) Nr. 600/2014.
+
+(1h) Die Aufsichtsbehörde kann ein Unternehmen nach Absatz 1 Satz 2, das einen Erlaubnisantrag nach Absatz 1 Satz 5 eingereicht hat, auf Grundlage der im Einklang mit Artikel 95a der Richtlinie 2014/65/EU in der Fassung vom 28. Februar 2024 eingegangenen Informationen nach Eingang seines Ersuchens von der Anforderung ausnehmen, eine Erlaubnis als Kreditinstitut zu beantragen. Nach Eingang eines Ersuchens um Ausnahme unterrichtet die Aufsichtsbehörde die Europäische Bankenaufsichtsbehörde davon. Die Europäische Bankenaufsichtsbehörde gibt nach Artikel 8a Absatz 3a Unterabsatz 2 Satz 2 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 innerhalb eines Monats nach Unterrichtung durch die Aufsichtsbehörde eine Stellungnahme zu dem Ersuchen um Ausnahme ab. Die Aufsichtsbehörde entscheidet über das Ersuchen um Ausnahme und berücksichtigt dabei die Stellungnahme der Europäischen Bankenaufsichtsbehörde und mindestens die folgenden Elemente:
+
+1. wenn das Unternehmen Teil einer Gruppe ist, die Organisationsstruktur der Gruppe, die in der Gruppe vorherrschende Buchungspraxis und die Verteilung der Vermögenswerte auf die Unternehmen der Gruppe,
+
+2. Art, Umfang und Komplexität der von dem Unternehmen in dem Mitgliedstaat, in dem es niedergelassen ist, und in der Europäischen Union insgesamt ausgeübten Tätigkeiten sowie
+
+3. die Bedeutung der von dem Unternehmen in dem Mitgliedstaat, in dem es niedergelassen ist, und in der Europäischen Union insgesamt ausgeübten Tätigkeiten und das damit verbundene Systemrisiko.
+
+Weicht die Entscheidung der Aufsichtsbehörde von der Stellungnahme der Europäischen Bankenaufsichtsbehörde ab, so gibt die Aufsichtsbehörde die Gründe für die abweichende Entscheidung an. Die Aufsichtsbehörde teilt ihre Entscheidung dem betreffenden Unternehmen und der Europäischen Bankenaufsichtsbehörde mit. Die Aufsichtsbehörde überprüft ihre Entscheidung alle drei Jahre.
 
 (2) Die Bundesanstalt kann die Erlaubnis unter Auflagen erteilen, die sich im Rahmen des mit diesem Gesetz verfolgten Zweckes halten müssen. Sie kann die Erlaubnis auf einzelne Bankgeschäfte oder Finanzdienstleistungen beschränken.
 
@@ -2858,11 +4479,21 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 (8) Die Absätze 1 bis 7 finden auch dann Anwendung, wenn im Zuge einer Umwandlung nach § 305, § 320 oder § 333 des Umwandlungsgesetzes eine juristische Person, die nach den Absätzen 1 bis 1f erlaubnispflichtige Geschäfte betreibt, ihren juristischen Sitz vom Ausland ins Inland verlegt.
 
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 32: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ § 32 Abs. 1 Satz 5 u. 6: Zur Anwendung vgl. § 53cc Abs. 3 Satz 1 +++) (+++ § 32 Abs. 1a: Zur Nichtanwendung vgl. § 51c Abs. 4 +++) (+++ § 32 Abs. 2 u. 3 bis 5: Zur Anwendung vgl. § 53cc Abs. 7 +++)
+
 ### § 33 — Versagung der Erlaubnis
 
 (1) Die Erlaubnis ist zu versagen, wenn
 
-1. die zum Geschäftsbetrieb erforderlichen Mittel, insbesondere ein ausreichendes Anfangskapital bestehend aus hartem Kernkapital nach Artikel 50 der Verordnung (EU) Nr. 575/2013 abzüglich des Postens nach Artikel 26 Absatz 1 Buchstabe f der Verordnung (EU) Nr. 575/2013, im Inland nicht zur Verfügung stehen; als Anfangskapital muss zur Verfügung stehen: a)bei Anlageverwaltern, die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, und die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, ein Betrag von mindestens 75 000 Euro,b)bei anderen Finanzdienstleistungsinstituten, die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, ein Betrag im Gegenwert von mindestens 150 000 Euro,c)bei Finanzdienstleistungsinstituten, die auf eigene Rechnung mit Finanzinstrumenten handeln, und bei Finanzdienstleistungsinstituten, die das eingeschränkte Verwahrgeschäft im Sinne des § 1 Absatz 1a Satz 2 Nummer 12 erbringen, ein Betrag von mindestens 750 000 Euro undd)bei CRR-Kreditinstituten ein Betrag im Gegenwert von mindestens 5 Millionen Euro. bei Anlageverwaltern, die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, und die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, ein Betrag von mindestens 75 000 Euro, bei anderen Finanzdienstleistungsinstituten, die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, ein Betrag im Gegenwert von mindestens 150 000 Euro, bei Finanzdienstleistungsinstituten, die auf eigene Rechnung mit Finanzinstrumenten handeln, und bei Finanzdienstleistungsinstituten, die das eingeschränkte Verwahrgeschäft im Sinne des § 1 Absatz 1a Satz 2 Nummer 12 erbringen, ein Betrag von mindestens 750 000 Euro und bei CRR-Kreditinstituten ein Betrag im Gegenwert von mindestens 5 Millionen Euro.
+1. die zum Geschäftsbetrieb erforderlichen Mittel, insbesondere ein ausreichendes Anfangskapital bestehend aus hartem Kernkapital nach Artikel 50 der Verordnung (EU) Nr. 575/2013 abzüglich des Postens nach Artikel 26 Absatz 1 Buchstabe f der Verordnung (EU) Nr. 575/2013, im Inland nicht zur Verfügung stehen; als Anfangskapital muss zur Verfügung stehen:
+
+a) bei Anlageverwaltern, die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, und die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, ein Betrag von mindestens 75 000 Euro,
+
+b) bei anderen Finanzdienstleistungsinstituten, die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, ein Betrag im Gegenwert von mindestens 150 000 Euro,
+
+c) bei Finanzdienstleistungsinstituten, die auf eigene Rechnung mit Finanzinstrumenten handeln, und bei Finanzdienstleistungsinstituten, die das eingeschränkte Verwahrgeschäft im Sinne des § 1 Absatz 1a Satz 2 Nummer 12 erbringen, ein Betrag von mindestens 750 000 Euro und
+
+d) bei CRR-Kreditinstituten ein Betrag im Gegenwert von mindestens 5 Millionen Euro.
 
 2. Tatsachen vorliegen, aus denen sich ergibt, daß ein Antragsteller oder eine der in § 1 Abs. 2 Satz 1 bezeichneten Personen nicht zuverlässig ist;
 
@@ -2884,6 +4515,8 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 8. der Antragsteller Tochterunternehmen eines ausländischen Kreditinstituts ist und die für dieses Kreditinstitut zuständige ausländische Aufsichtsbehörde der Gründung des Tochterunternehmens nicht zugestimmt hat.
 
+Bei Anlageberatern, Anlagevermittlern, Abschlussvermittlern, Anlageverwaltern oder Finanzportfolioverwaltern, die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, gilt die Anlage von Eigenmitteln durch das Halten von Positionen in Finanzinstrumenten im Anlagebuch für die Zwecke der Solvenzaufsicht nicht als Handel für eigene Rechnung.
+
 (1a) (weggefallen)
 
 (1b) Mit Zustimmung der Bundesanstalt im Einzelfall dürfen Anlagevermittlern, Abschlussvermittlern oder Finanzportfolioverwaltern, die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen und die nicht auf eigene Rechnung mit Finanzinstrumenten handeln, im Zusammenhang mit der Ausführung von Aufträgen über Finanzinstrumente von Kunden, diese Finanzinstrumente für eigene Rechnung zu halten, sofern
@@ -2904,13 +4537,19 @@ Unbeschadet der besonderen Pflichten des Prüfers nach § 29 kann die Bundesanst
 
 3. das Institut Tochterunternehmen eines Instituts mit Sitz in einem Drittstaat ist, das im Staat seines Sitzes oder seiner Hauptverwaltung nicht wirksam beaufsichtigt wird oder dessen zuständige Aufsichtsstelle zu einer befriedigenden Zusammenarbeit mit der Bundesanstalt nicht bereit ist.
 
+Die Bundesanstalt kann die Erlaubnis auch versagen, wenn entgegen § 32 Absatz 1 Satz 5 der Antrag keine ausreichenden Angaben oder Unterlagen enthält.
+
 (3) Aus anderen als den in den Absätzen 1, 1a und 2 genannten Gründen darf die Erlaubnis nicht versagt werden.
 
 (4) Die Bundesanstalt muss dem Antragsteller einer Erlaubnis binnen sechs Monaten nach Einreichung der vollständigen Unterlagen für einen Erlaubnisantrag nach § 32 Absatz 1 Satz 5 oder Absatz 1f mitteilen, ob eine Erlaubnis erteilt oder versagt wird. Liegen innerhalb von zwölf Monaten ab Eingang des Antrags bei der Bundesanstalt trotz Aufforderung der Bundesanstalt, den Antrag innerhalb eines Monats zu vervollständigen, keine ausreichenden Angaben oder Unterlagen vor, die es der Bundesanstalt ermöglichen, über den Antrag zu befinden, ist der Antrag abzulehnen.
 
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++) (+++ § 33: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++) (+++ § 33: Zur Anwendung vgl. § 53cd Abs. 4 +++) (+++ § 33 Abs. 1 Satz 1 Nr. 1: Zur Nichtanwendung vgl. § 2 Abs. 7 u. 7a +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++) (+++ § 33 Abs. 1 Satz 1: Zur Geltung vgl. § 51c Abs. 5 +++) (+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. a bis c: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++) (+++ § 33 Abs. 1 Satz 1 Nr. 1 Buchst. d: Zur Geltung vgl. § 53 Abs. 2 Nr. 4 Satz 1 +++) (+++ § 33 Abs. 1 Nr. 1 bis 4: Zur Geltung vgl. § 2 Abs. 12 Satz 1 +++) (+++ § 33 Abs. 1 Nr. 2 u. 4a: Zur Nichtanwendung vgl. § 2 Abs. 9f +++) (+++ § 33 Abs. 1 Nr. 2 u. 4 bis 4b: Zur Anwendung vgl. § 4 Nr. 1 KfWV +++)
+
 ### § 33a — Aussetzung oder Beschränkung der Erlaubnis bei Unternehmen mit Sitz außerhalb der Europäischen Union
 
 Die Aufsichtsbehörde hat die Entscheidung über einen Antrag auf Erlaubnis von Unternehmen mit Sitz außerhalb der Europäischen Union oder von Tochterunternehmen dieser Unternehmen auszusetzen oder die Erlaubnis zu beschränken, wenn ein entsprechender Beschluß des Rates oder der Europäischen Kommission vorliegt, der nach Artikel 147 der Richtlinie 2013/36/EU zustande gekommen ist. Die Aussetzung oder Beschränkung darf drei Monate vom Zeitpunkt des Beschlusses an nicht überschreiten. Die Sätze 1 und 2 gelten auch für nach dem Zeitpunkt des Beschlusses eingereichte Anträge auf Erlaubnis. Beschließt der Rat die Verlängerung der Frist nach Satz 2, so hat die Aufsichtsbehörde diese Fristverlängerung zu beachten und die Aussetzung oder Beschränkung entsprechend zu verlängern.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)
 
 ### § 33b — Anhörung der zuständigen Stellen eines anderen Staates des Europäischen Wirtschaftsraums
 
@@ -2920,11 +4559,17 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 2. durch dieselben natürlichen Personen oder Unternehmen kontrolliert wird, die ein CRR-Kreditinstitut, ein Börsenbetreiber oder ein Erstversicherungsunternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums kontrollieren,
 
+hat die Aufsichtsbehörde vor Erteilung der Erlaubnis die zuständigen Stellen des Herkunftsmitgliedstaates anzuhören. Die Anhörung erstreckt sich insbesondere auf die Angaben, die für die Beurteilung der Zuverlässigkeit und fachlichen Eignung der in § 1 Abs. 2 Satz 1 genannten Personen sowie für die Beurteilung der Zuverlässigkeit der Inhaber einer bedeutenden Beteiligung an Unternehmen derselben Gruppe mit Sitz in dem betreffenden Staat des Europäischen Wirtschaftsraums erforderlich sind.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 33b: Zur Nichtanwendung vgl. § 2 Abs. 9e +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)
+
 ### § 34 — Stellvertretung und Fortführung bei Todesfall
 
 (1) § 45 der Gewerbeordnung findet auf Institute keine Anwendung.
 
 (2) Nach dem Tode des Inhabers der Erlaubnis darf ein Institut durch zwei Stellvertreter ohne Erlaubnis für die Erben bis zur Dauer eines Jahres fortgeführt werden. Die Stellvertreter sind unverzüglich nach dem Todesfall zu bestimmen; sie gelten als Geschäftsleiter. Ist ein Stellvertreter nicht zuverlässig oder hat er nicht die erforderliche fachliche Eignung, kann die Aufsichtsbehörde die Fortführung der Geschäfte untersagen. Sie kann die Frist nach Satz 1 aus besonderen Gründen verlängern. Für Finanzdienstleistungsinstitute, die nicht befugt sind, sich bei der Erbringung von Finanzdienstleistungen Eigentum oder Besitz an Geldern oder Wertpapieren von Kunden zu verschaffen, genügt ein Stellvertreter.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++) (+++ § 34: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 +++)
 
 ### § 35 — Erlöschen und Aufhebung der Erlaubnis
 
@@ -2938,7 +4583,11 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 3. ihr Tatsachen bekannt werden, welche die Versagung der Erlaubnis nach § 33 Absatz 1 Satz 1 Nummer 1 bis 8, Absatz 1a oder Absatz 2 Nummer 1 bis 3 rechtfertigen würden;
 
-4. Gefahr für die Erfüllung der Verpflichtungen des Instituts gegenüber seinen Gläubigern, insbesondere für die Sicherheit der dem Institut anvertrauten Vermögenswerte, besteht und die Gefahr nicht durch andere Maßnahmen nach diesem Gesetz abgewendet werden kann; eine Gefahr für die Sicherheit der dem Institut anvertrauten Vermögenswerte besteht aucha)bei einem Verlust in Höhe der Hälfte der nach Artikel 72 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgebenden Eigenmittel oderb)bei einem Verlust in Höhe von jeweils mehr als 10 vom Hundert der nach Artikel 72 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgebenden Eigenmittel in mindestens drei aufeinanderfolgenden Geschäftsjahren; bei einem Verlust in Höhe der Hälfte der nach Artikel 72 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgebenden Eigenmittel oder bei einem Verlust in Höhe von jeweils mehr als 10 vom Hundert der nach Artikel 72 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgebenden Eigenmittel in mindestens drei aufeinanderfolgenden Geschäftsjahren;
+4. Gefahr für die Erfüllung der Verpflichtungen des Instituts gegenüber seinen Gläubigern, insbesondere für die Sicherheit der dem Institut anvertrauten Vermögenswerte, besteht und die Gefahr nicht durch andere Maßnahmen nach diesem Gesetz abgewendet werden kann; eine Gefahr für die Sicherheit der dem Institut anvertrauten Vermögenswerte besteht auch
+
+a) bei einem Verlust in Höhe der Hälfte der nach Artikel 72 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgebenden Eigenmittel oder
+
+b) bei einem Verlust in Höhe von jeweils mehr als 10 vom Hundert der nach Artikel 72 der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung maßgebenden Eigenmittel in mindestens drei aufeinanderfolgenden Geschäftsjahren;
 
 5. (weggefallen)
 
@@ -2950,9 +4599,17 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 9. das Institut als Gegenpartei von Wertpapierfinanzierungsgeschäften nachhaltig gegen die Pflichten und Anforderungen von Artikel 4 oder 15 der Verordnung (EU) 2015/2365 oder sich auf diese Bestimmungen beziehende Anordnungen der Bundesanstalt verstoßen hat;
 
-10. das Institut nachhaltig gegen Artikel 7 Absatz 1 Satz 3 oder Artikel 11 Absatz 1 Satz 3 der Verordnung (EU) Nr. 600/2014 oder sich auf diese Bestimmungen beziehende Anordnungen der Bundesanstalt verstoßen hat oder
+10. das Institut nachhaltig gegen Artikel 7 Absatz 1 Satz 3 oder Artikel 11 Absatz 1 Satz 3 der Verordnung (EU) Nr. 600/2014 oder sich auf diese Bestimmungen beziehende Anordnungen der Bundesanstalt verstoßen hat;
 
-11. das Institut seine Zulassung ausschließlich zur Ausübung des Emissionsgeschäfts oder des Eigenhandels nutzt und seine durchschnittlichen gesamten Vermögenswerte während eines Zeitraums von fünf aufeinanderfolgenden Jahren unterhalb der in § 32 genannten Schwellenwerte lagen.
+11. das Institut seine Zulassung ausschließlich zur Ausübung des Emissionsgeschäfts oder des Eigenhandels nutzt und seine durchschnittlichen gesamten Vermögenswerte während eines Zeitraums von fünf aufeinander folgenden Jahren unterhalb der in § 32 genannten Schwellenwerte lagen oder
+
+12. das Institut ein Institut im Sinne von § 2 Absatz 1 des Sanierungs- und Abwicklungsgesetzes oder ein Unternehmen im Sinne von Artikel 2 der Verordnung (EU) Nr. 806/2014 ist und folgende Bedingungen erfüllt sind:
+
+a) eine Bestandsgefährdung nach § 62 Absatz 1 Nummer 1 des Sanierungs- und Abwicklungsgesetzes oder nach Artikel 18 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 806/2014 wurde festgestellt,
+
+b) die Abwicklungsbehörde nach § 3 des Sanierungs- und Abwicklungsgesetzes erklärt, dass die in § 62 Absatz 1 Nummer 3 des Sanierungs- und Abwicklungsgesetzes oder in Artikel 18 Absatz 1 Buchstabe b der Verordnung (EU) Nr. 806/2014 festgelegte Bedingung erfüllt ist, und
+
+c) die Abwicklungsbehörde nach § 3 des Sanierungs- und Abwicklungsgesetzes erklärt, dass die in § 62 Absatz 1 Nummer 2 des Sanierungs- und Abwicklungsgesetzes oder in Artikel 18 Absatz 1 Buchstabe c der Verordnung (EU) Nr. 806/2014 festgelegte Bedingung nicht erfüllt ist.
 
 (2a) Die Erlaubnis soll durch die Aufsichtsbehörde aufgehoben werden, wenn über das Institut ein Insolvenzverfahren eröffnet oder die Auflösung des Instituts beschlossen worden ist. Der Wegfall der Erlaubnis hindert die für die Liquidation zuständigen Personen nicht daran, bestimmte Tätigkeiten des Instituts weiter zu betreiben, soweit dies für Zwecke des Insolvenz- oder Liquidationsverfahrens erforderlich oder angezeigt ist.
 
@@ -2961,6 +4618,8 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 (3) § 48 Abs. 4 Satz 1 und § 49 Abs. 2 Satz 2 des Verwaltungsverfahrensgesetzes über die Jahresfrist sind nicht anzuwenden.
 
 (4) Wird die Erlaubnis eines Instituts zum Betreiben von Bankgeschäften oder Erbringen von Finanzdienstleistungen aufgehoben, unterrichtet die Aufsichtsbehörde unverzüglich die zuständigen Stellen der anderen Staaten des Europäischen Wirtschaftsraums, in denen das Institut Zweigniederlassungen errichtet hat oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig gewesen ist.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++) (+++ § 35: Zur Nichtanwendung vgl. § 2 Abs. 9f +++) (+++ § 35: Zur Anwendung vgl. § 53cd Abs. 4 +++) (+++ § 35 Abs. 1 Satz 2: Zur Anwendung vgl. § 53cd Abs. 2 Satz 2 +++) (+++ § 35 Abs. 2 Nr. 3: Zur Anwendung ab 1.1.2003 vgl. § 64e Abs. 3 Satz 1 +++) (+++ § 35 Abs. 2 Nr. 4: Zur Anwendung vgl. § 36 Abs. 1 Satz 2 +++)
 
 ### § 36 — Maßnahmen gegen Geschäftsleiter und Mitglieder des Verwaltungs- oder Aufsichtsorgans
 
@@ -2994,7 +4653,11 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 10. die nach § 25d Absatz 3a Satz 1 bezeichnete Person mehr als fünf Kontrollmandate bei unter der Aufsicht der Bundesanstalt stehenden Unternehmen ausübt.
 
+Bei Instituten, die auf Grund ihrer Rechtsform einer besonderen Rechtsaufsicht unterliegen, erfolgt eine Maßnahme nach Satz 1 erst nach Anhörung der zuständigen Behörde für die Rechtsaufsicht über diese Institute. Soweit das Gericht auf Antrag des Aufsichtsrats ein Aufsichtsratsmitglied abzuberufen hat, kann dieser Antrag bei Vorliegen der Voraussetzungen nach Satz 1 Nummer 1 bis 10 auch von der Bundesanstalt gestellt werden, wenn der Aufsichtsrat dem Abberufungsverlangen der Aufsichtsbehörde nicht nachgekommen ist. Die Abberufung von Arbeitnehmervertretern im Aufsichtsrat erfolgt allein nach den Vorschriften der Mitbestimmungsgesetze.
+
 (4) (weggefallen)
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++) (+++ § 36 Abs. 3: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++) (+++ § 36: Zur Anwendung vgl. § 4 Nr. 2 KfWV +++)
 
 ### § 36a — Tätigkeitsverbot für natürliche Personen
 
@@ -3005,6 +4668,10 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 (3) In den Fällen des § 48 Absatz 1 kann die Aufsichtsbehörde einer für den Verstoß verantwortlichen natürlichen Person, die zum Zeitpunkt des Verstoßes nicht Geschäftsleiter eines Instituts war, vorübergehend bis zu einem Zeitraum von zwei Jahren eine künftige Tätigkeit als Geschäftsleiter bei einem Originator, Sponsor, einer Verbriefungszweckgesellschaft oder einem Institut untersagen.
 
 (4) Bei Verstößen gegen Vorschriften, auf die in § 120a Absatz 1 und 2 des Wertpapierhandelsgesetzes Bezug genommen wird, kann die Aufsichtsbehörde einer für den Verstoß verantwortlichen natürlichen Person, die zum Zeitpunkt des Verstoßes nicht Geschäftsleiter eines Instituts war, bis zu einem Zeitraum von zwei Jahren eine künftige Tätigkeit als Geschäftsleiter bei einem Institut untersagen.
+
+(5) Bei Verstößen gegen die in § 2c Absatz 1 Satz 1 oder 6 oder Absatz 3 Satz 1, § 2f Absatz 1 Satz 1 oder 2, § 2h Absatz 1, § 2i Absatz 1 Satz 1, § 24 Absatz 1f Satz 1 oder 4 oder § 32 Absatz 1 Satz 1 festgelegten Pflichten kann die Aufsichtsbehörde einer für den Verstoß verantwortlichen natürlichen Person untersagen, für einen Zeitraum von bis zu zwei Jahren Aufgaben in einem Institut wahrzunehmen. Bei Verstößen gegen die in § 32 Absatz 1 festgelegten Pflichten ist ein in einem rechtskräftigen strafgerichtlichen Urteil angeordnetes Berufsverbot nach § 70 des Strafgesetzbuchs, das wegen dieses Verstoßes ergangen ist, bei der Entscheidung nach Satz 1 zu berücksichtigen.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++)
 
 ### § 37 — Einschreiten gegen unerlaubte oder verbotene Geschäfte
 
@@ -3024,6 +4691,8 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 7. nach § 3 verbotene Geschäfte betrieben werden.
 
+Sie kann für die Abwicklung Weisungen erlassen und eine geeignete Person als Abwickler bestellen. Sie kann ihre Maßnahmen nach den Sätzen 1 und 2 bekanntmachen. Die Befugnisse der Bundesanstalt nach den Sätzen 1 bis 3 bestehen auch gegenüber dem Unternehmen, das in die Anbahnung, den Abschluss oder die Abwicklung dieser Geschäfte einbezogen ist.
+
 (1a) Ordnet die Bundesanstalt die Einstellung des Geschäftsbetriebs oder die Abwicklung der unerlaubten Geschäfte an, so stehen ihr bei juristischen Personen und Personenhandelsgesellschaften auch die in § 38 Absatz 1 und 2 genannten Rechte zu; Absatz 1 Satz 3 gilt entsprechend.
 
 (2) Der Abwickler ist zum Antrag auf Eröffnung eines Insolvenzverfahrens über das Vermögen des Unternehmens berechtigt. Die vorangehende Tätigkeit als Abwickler und die Stellung des Insolvenzantrags durch den Abwickler stellen keine die Unabhängigkeit des Insolvenzverwalters ausschließende Vorbefassung dar. Soll der Abwickler nicht als Insolvenzverwalter bestellt werden, hat das zuständige Insolvenzgericht der Bundesanstalt Gelegenheit zur Stellungnahme zu geben.
@@ -3031,6 +4700,8 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 (3) Der Abwickler erhält von der Bundesanstalt eine angemessene Vergütung und den Ersatz seiner Aufwendungen. Die gezahlten Beträge sind der Bundesanstalt von dem Unternehmen gesondert zu erstatten und auf Verlangen der Bundesanstalt vorzuschießen. Die Bundesanstalt kann das betroffene Unternehmen anweisen, den von der Bundesanstalt festgesetzten Betrag im Namen der Bundesanstalt unmittelbar an den Abwickler zu leisten, wenn dadurch keine Beeinflussung der Unabhängigkeit des Abwicklers zu besorgen ist.
 
 (4) Soweit und solange Tatsachen die Annahme rechtfertigen oder feststeht, dass ein Unternehmen unerlaubt Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, kann die Bundesanstalt die Öffentlichkeit unter Nennung des Namens oder der Firma des Unternehmens über diesen Verdacht oder diese Feststellung informieren. Satz 1 ist entsprechend anzuwenden, wenn ein Unternehmen zwar die unerlaubten Bankgeschäfte nicht betreibt oder die unerlaubten Finanzdienstleistungen nicht erbringt, aber in der Öffentlichkeit den Anschein erweckt, dass es diese Bankgeschäfte betreibt oder diese Finanzdienstleistungen erbringt. Vor der Entscheidung über die Veröffentlichung der Information ist das Unternehmen anzuhören. Stellen sich die von der Bundesanstalt veröffentlichten Informationen als falsch oder die zugrundeliegenden Umstände als unrichtig wiedergegeben heraus, so informiert die Bundesanstalt die Öffentlichkeit hierüber in der gleichen Art und Weise, wie sie die betreffende Information zuvor bekannt gegeben hat.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++) (+++ § 37: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++) (+++ § 37: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 37 Abs. 1 Satz 1: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 2 +++)
 
 ### § 38 — Folgen der Aufhebung und des Erlöschens der Erlaubnis, Maßnahmen bei der Abwicklung
 
@@ -3043,6 +4714,8 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 (3) Die Bundesanstalt hat die Aufhebung oder das Erlöschen der Erlaubnis im Bundesanzeiger bekannt zu machen. Sie hat die zuständigen Stellen der anderen Staaten des Europäischen Wirtschaftsraums zu unterrichten, in denen das Institut Zweigniederlassungen errichtet hat oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs tätig gewesen ist.
 
 (4) Die Absätze 1 und 2 gelten nicht für juristische Personen des öffentlichen Rechts.
+
+> (+++ §§ 26 bis 38: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 33 bis 38: Zur Anwendung vgl. § 32 Abs. 1a Satz 6 +++) (+++ § 38: Zur Geltung vgl. § 13 Abs. 3 Satz 1 u. § 37 Abs. 3 Satz 1 ZAG 2018 +++) (+++ § 38: Zur Anwendung vgl. § 39 Abs. 4 KAGB +++) (+++ § 38: Zur Geltung vgl. § 13 Abs. 4 Satz 1 KrZwMG +++)
 
 ## 2.: Bezeichnungsschutz
 
@@ -3058,6 +4731,8 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 (3) Die Bundesanstalt kann bei Erteilung der Erlaubnis bestimmen, daß die in Absatz 1 genannten Bezeichnungen nicht geführt werden dürfen, wenn Art oder Umfang der Geschäfte des Kreditinstituts nach der Verkehrsanschauung die Führung einer solchen Bezeichnung nicht rechtfertigen.
 
+> (+++ §§ 39 u. 40: Zur Nichtgeltung vgl. § 41 Satz 1 +++) (+++ §§ 39 bis 42: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
+
 ### § 40 — Bezeichnung "Sparkasse"
 
 (1) Die Bezeichnung "Sparkasse" oder eine Bezeichnung, in der das Wort "Sparkasse" enthalten ist, dürfen in der Firma, als Zusatz zur Firma, zur Bezeichnung des Geschäftszwecks oder zu Werbezwecken nur führen
@@ -3070,6 +4745,8 @@ Soll eine Erlaubnis für das Betreiben von Bankgeschäften nach § 1 Abs. 1 Satz
 
 (2) Kreditinstitute im Sinne des § 1 des Gesetzes über Bausparkassen dürfen die Bezeichnung "Bausparkasse", eingetragene Genossenschaften, die einem Prüfungsverband angehören, die Bezeichnung "Spar- und Darlehenskasse" führen.
 
+> (+++ §§ 39 u. 40: Zur Nichtgeltung vgl. § 41 Satz 1 +++) (+++ §§ 39 bis 42: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++)
+
 ### § 41 — Ausnahmen
 
 Die §§ 39 und 40 gelten nicht für Unternehmen, die die Worte "Bank", "Bankier" oder "Sparkasse" in einem Zusammenhang führen, der den Anschein ausschließt, daß sie Bankgeschäfte betreiben. Kreditinstitute mit Sitz im Ausland dürfen bei ihrer Tätigkeit im Inland die in § 39 Abs. 2 und in § 40 genannten Bezeichnungen in der Firma, als Zusatz zur Firma, zur Bezeichnung des Geschäftszwecks oder zu Werbezwecken führen, wenn sie zur Führung dieser Bezeichnung in ihrem Sitzstaat berechtigt sind und sie die Bezeichnung um einen auf ihren Sitzstaat hinweisenden Zusatz ergänzen.
@@ -3080,6 +4757,8 @@ Die §§ 39 und 40 gelten nicht für Unternehmen, die die Worte "Bank", "Bankier
 
 Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führung der in den §§ 39 und 40 genannten Bezeichnungen befugt ist. Sie hat ihre Entscheidungen dem Registergericht mitzuteilen.
 
+> (+++ §§ 39 bis 42: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 42 u. 43: Zur Anwendung vgl. § 3 Abs. 5 KAGB +++)
+
 ### § 43 — Registervorschriften
 
 (1) Soweit nach § 32 das Betreiben von Bankgeschäften oder das Erbringen von Finanzdienstleistungen einer Erlaubnis bedarf, dürfen Eintragungen in öffentliche Register nur vorgenommen werden, wenn dem Registergericht die Erlaubnis nachgewiesen ist.
@@ -3087,6 +4766,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (2) Führt ein Unternehmen eine Firma oder einen Zusatz zur Firma, deren Gebrauch nach den §§ 39 bis 41 unzulässig ist, hat das Registergericht das Unternehmen zur Unterlassung des Gebrauchs der Firma oder des Zusatzes zur Firma durch Festsetzung von Ordnungsgeld anzuhalten; § 392 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit gilt entsprechend. § 395 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit bleibt unberührt.
 
 (3) Die Bundesanstalt ist berechtigt, in Verfahren des Registergerichts, die sich auf die Eintragung oder Änderung der Rechtsverhältnisse oder der Firma von Kreditinstituten oder Unternehmen beziehen, die nach den §§ 39 bis 41 unzulässige Bezeichnungen verwenden, Anträge zu stellen und die nach dem Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit zulässigen Rechtsmittel einzulegen.
+
+> (+++ § 43 Abs. 2 u. 3: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 42 u. 43: Zur Anwendung vgl. § 3 Abs. 5 KAGB +++)
 
 ## 3.: Auskünfte und Prüfungen
 
@@ -3120,6 +4801,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 2. Unterlagen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt.
 
+Die Durchsuchungen sind, außer bei Gefahr im Verzug, durch den Richter anzuordnen. Bei Gefahr im Verzug kann die Einsatzleitung der Bundesanstalt die Anordnung treffen, soweit nicht lediglich mit einer nur unerheblichen Verzögerung zu rechnen ist. Durchsuchungen von Räumen, die als Wohnung dienen, sind immer durch den Richter anzuordnen. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt. Zuständig ist das Amtsgericht, in dessen Bezirk sich die Räume befinden. Gegen die richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozessordnung gelten entsprechend. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muss die verantwortliche Dienststelle, Grund, Zeit und Ort der Durchsuchung und ihr Ergebnis und, falls keine richterliche Anordnung ergangen ist, auch die Tatsachen, welche die Annahme einer Gefahr im Verzug begründet haben, enthalten. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
+
 (6) Die Bediensteten der Bundesanstalt und der Deutschen Bundesbank dürfen Gegenstände sicherstellen, die als Beweismittel für die Ermittlung des Sachverhalts von Bedeutung sein können. Werden die Gegenstände für das Verwaltungsverfahren nicht mehr benötigt, so werden diese an den letzten Gewahrsamsinhaber herausgegeben. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
 
 (7) Die Institute, Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften in der Rechtsform einer juristischen Person haben auf Verlangen der Bundesanstalt die Einberufung der in Absatz 4 Satz 1 bezeichneten Versammlungen, die Anberaumung von Sitzungen der Verwaltungs- und Aufsichtsorgane sowie die Ankündigung von Gegenständen zur Beschlußfassung vorzunehmen. Die Bundesanstalt kann zu einer nach Satz 1 anberaumten Sitzung Vertreter entsenden. Diese können in der Sitzung das Wort ergreifen. Absatz 4 Satz 3 bis 5 gilt entsprechend. Die Betroffenen haben Maßnahmen nach den Sätzen 2 bis 4 zu dulden. Absatz 4 bleibt unberührt.
@@ -3127,6 +4810,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (8) Die Bundesanstalt und die Deutsche Bundesbank können bei Auskunfts- und Vorlageersuchen nach dieser Vorschrift eine elektronische Einreichung verlangen. Sie können nähere Bestimmungen über Art und Weise der Übermittlung festlegen.
 
 (9) Der zur Erteilung einer Auskunft Verpflichtete kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 44 Abs. 1, 5, 6, 8 u. 9: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 u. Abs. 3 Satz 2 +++) (+++ § 44 Abs. 5: Zur Geltung vgl. § 44b Abs. 4 Satz 2 +++) (+++ § 44 Abs. 9: Zur Anwendung vgl. § 44c Abs. 5 Satz 2 u. § 47a Abs. 2 Satz 3 +++) (+++ § 44 Abs. 9: Zur Geltung vgl. § 47a Abs. 2 Satz 3 +++) (+++ §§ 44 u. 44a: Zur Anwendung vgl. § 4 Nr. 3 KfWV +++)
 
 ### § 44a — Grenzüberschreitende Auskünfte und Prüfungen
 
@@ -3137,6 +4822,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (3) Die Aufsichtsbehörde kann von CRR-Kreditinstituten, Kapitalverwaltungsgesellschaften, Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums Auskünfte verlangen, welche die Aufsicht über Institute erleichtern, die Tochterunternehmen dieser Unternehmen sind und von den zuständigen Stellen des anderen Staates aus Artikel 19 Absatz 1 oder Absatz 2 Buchstabe b der Verordnung (EU) Nr. 575/2013 entsprechenden Gründen nicht in die Beaufsichtigung auf zusammengefaßter Basis einbezogen werden.
 
 (4) bis (6) (weggefallen)
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 44a Abs. 1 u. 2: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 44 u. 44a: Zur Anwendung vgl. § 4 Nr. 3 KfWV +++)
 
 ### § 44b — Auskünfte und Prüfungen bei Inhabern bedeutender Beteiligungen
 
@@ -3150,6 +4837,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 4. Personen und Unternehmen, die mit einer Person oder einem Unternehmen im Sinne der Nummern 1 bis 3 nach § 15 des Aktiengesetzes verbunden sind.
 
+Auf Verlangen der Bundesanstalt hat der Vorlagepflichtige die einzureichenden Unterlagen gemäß § 2c Absatz 1 Satz 2 auf seine Kosten durch einen von der Bundesanstalt zu bestimmenden Wirtschaftsprüfer prüfen zu lassen. Die Auskunfts- und Vorlegungspflichten nach § 44 Absatz 1 Satz 1 gegenüber der Bundesanstalt und der Deutschen Bundesbank zur Auskunft und Vorlegung von Unterlagen bestehen auch für die bei nach Satz 1 auskunfts- und vorlegungspflichtigen Personen oder Unternehmen Beschäftigten sowie für die Mitglieder eines Organs, jeweils auch nach ihrem Ausscheiden aus dem Organ oder Unternehmen.
+
 (2) Die Bundesanstalt und die Deutsche Bundesbank können Maßnahmen nach § 44 Absatz 1 Satz 3 bis 5 gegenüber den in Absatz 1 genannten Personen und Unternehmen ergreifen, wenn Anhaltspunkte für einen Untersagungsgrund nach § 2c Absatz 1b Satz 1 Nummer 1 bis 6 vorliegen. Die Betroffenen haben diese Maßnahmen zu dulden.
 
 (3) Wer nach Absatz 1 oder 2 zur Erteilung einer Auskunft verpflichtet ist, kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
@@ -3157,6 +4846,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (4) Die Bediensteten der Bundesanstalt und der Deutschen Bundesbank dürfen die Räume der nach Absatz 1 auskunfts- und vorlegungspflichtigen Unternehmen sowie von deren Organmitgliedern auch nach ihrem Ausscheiden durchsuchen. § 44 Absatz 5 gilt entsprechend. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
 
 (5) Die Bediensteten der Bundesanstalt und der Deutschen Bundesbank dürfen Gegenstände sicherstellen, die als Beweismittel für die Ermittlung des Sachverhalts von Bedeutung sein können. Werden die Gegenstände für das Verwaltungsverfahren nicht mehr benötigt, so werden diese an den letzten Gewahrsamsinhaber herausgegeben. Die Betroffenen haben Maßnahmen nach Satz 1 zu dulden.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 44b: Zur Geltung vgl. § 53e Halbsatz 2 u. § 53q Abs. 2 Satz 2 +++) (+++ § 44b: Zur Geltung vgl. § 14 Abs. 2 ZAG 2018 +++)
 
 ### § 44c — Verfolgung unerlaubter Bankgeschäfte und Finanzdienstleistungen
 
@@ -3174,6 +4865,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 6. nach § 3 verbotene Geschäfte betreibt.
 
+Ein Mitglied eines Organs sowie ein Beschäftigter haben auf Verlangen auch nach ihrem Ausscheiden aus dem Organ oder dem Unternehmen Auskunft zu erteilen und Unterlagen vorzulegen. Die Bundesanstalt kann den in Satz 1 genannten Unternehmen und Personen Weisungen zur Sicherung von Kundengeldern, Daten und Vermögenswerten erteilen.
+
 (2) Soweit dies zur Feststellung der Art oder des Umfangs der Geschäfte oder Tätigkeiten erforderlich ist, kann die Bundesanstalt Prüfungen in Räumen des Unternehmens sowie in den Räumen der nach Absatz 1 Satz 1 auskunfts- und vorlegungspflichtigen Personen und Unternehmen vornehmen und die Durchführung der Prüfungen der Deutschen Bundesbank übertragen. Die Bediensteten der Bundesanstalt und der Deutschen Bundesbank dürfen hierzu diese Räume innerhalb der üblichen Betriebs- und Geschäftszeiten betreten und besichtigen. Zur Verhütung dringender Gefahren für die öffentliche Ordnung und Sicherheit sind sie befugt, diese Räume auch außerhalb der üblichen Betriebs- und Geschäftszeiten sowie Räume, die auch als Wohnung dienen, zu betreten und zu besichtigen; das Grundrecht des Artikels 13 des Grundgesetzes wird insoweit eingeschränkt.
 
 (3) Die Bediensteten der Bundesanstalt und der Deutschen Bundesbank dürfen diese Räume des Unternehmens sowie der nach Absatz 1 Satz 1 auskunfts- und vorlegungspflichtigen Personen und Unternehmen durchsuchen. Im Rahmen der Durchsuchung dürfen die Bediensteten auch die auskunfts- und vorlegungspflichtigen Personen zum Zwecke der Sicherstellung von Gegenständen im Sinne des Absatzes 4 durchsuchen. Das Grundrecht des Artikels 13 des Grundgesetzes wird insoweit eingeschränkt. Durchsuchungen von Geschäftsräumen und Personen sind, außer bei Gefahr im Verzug, durch den Richter anzuordnen. Durchsuchungen von Räumen, die als Wohnung dienen, sind durch den Richter anzuordnen. Zuständig ist das Amtsgericht, in dessen Bezirk sich die Räume befinden. Gegen die richterliche Entscheidung ist die Beschwerde zulässig; die §§ 306 bis 310 und 311a der Strafprozeßordnung gelten entsprechend. Über die Durchsuchung ist eine Niederschrift zu fertigen. Sie muß die verantwortliche Dienststelle, Grund, Zeit und Ort der Durchsuchung und ihr Ergebnis und, falls keine richterliche Anordnung ergangen ist, auch die Tatsachen, welche die Annahme einer Gefahr im Verzuge begründet haben, enthalten.
@@ -3184,25 +4877,19 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 (6) Die Rechte der Bundesanstalt und der Deutschen Bundesbank sowie die Mitwirkungs- und Duldungspflichten der Betroffenen bestehen auch hinsichtlich der Unternehmen und Personen, bei denen Tatsachen die Annahme rechtfertigen, dass sie in die Anbahnung, den Abschluss oder die Abwicklung unerlaubter Bankgeschäfte oder Finanzdienstleistungen einbezogen sind. Auf der Grundlage eines entsprechenden Ersuchens der zuständigen Behörde eines anderen Staats an die Bundesanstalt bestehen sie auch hinsichtlich der Unternehmen und Personen, bei denen Tatsachen die Annahme rechtfertigen, dass die Unternehmen oder Personen in die Anbahnung, den Abschluss oder die Abwicklung von Bankgeschäften oder Finanzdienstleistungen einbezogen sind, die in dem anderen Staat entgegen einem dort bestehenden Verbot betrieben oder erbracht werden.
 
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 44c: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 u. Abs. 3 Satz 2+++)
+
 ## 4.: Maßnahmen in besonderen Fällen
 
-### § 45 — Maßnahmen zur Verbesserung der Eigenmittelausstattung und der Liquidität
+### § 45 — Maßnahmen zur Sicherstellung einer dauerhaften Erfüllung der regulatorischen Anforderungen
 
-(1) Wenn die Vermögens-, Finanz- oder Ertragsentwicklung eines Instituts oder andere Umstände die Annahme rechtfertigen, dass das Institut
+(1) Die Aufsichtsbehörde kann gegenüber einem Institut Maßnahmen zur dauerhaften Erfüllung der jeweiligen Anforderung anordnen, wenn seine Vermögens-, Finanz- oder Ertragsentwicklung oder andere Umstände die Annahme rechtfertigen, dass es mindestens eine der folgenden Anforderungen nicht erfüllt oder zukünftig voraussichtlich nicht erfüllen wird:
 
-1. die Anforderungen der Artikel 92 bis 386 der Verordnung (EU) Nr. 575/2013 oder des § 10 Absatz 3 und 4,
+1. die Anforderungen der Verordnung (EU) Nr. 575/2013,
 
-2. die Anforderungen der Artikel 412 und 413 der Verordnung (EU) Nr. 575/2013 oder des § 11,
+2. die Anforderungen dieses Gesetzes oder der aufgrund dieses Gesetzes ergangenen Rechtsverordnungen oder
 
-3. die Anforderungen des § 6c,
-
-4. die kombinierte Kapitalpufferanforderung nach § 10i,
-
-4a. die Anforderung an den Puffer der Verschuldungsquote nach § 10j,
-
-5. die Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten und die Anforderung an das Verlustabsorptionskapital nach den §§ 49 bis 51 des Sanierungs- und Abwicklungsgesetzes oder
-
-6. die Anforderungen des § 51a Absatz 1 oder Absatz 2 oder des § 51b
+3. die Mindestanforderung an Eigenmittel und berücksichtigungsfähige Verbindlichkeiten und die Anforderung an das Verlustabsorptionskapital nach den §§ 49 bis 51 des Sanierungs- und Abwicklungsgesetzes.
 
 (2) Die Aufsichtsbehörde kann insbesondere
 
@@ -3214,7 +4901,7 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 4. anordnen, dass das Institut ein Konzept zur Abwendung einer möglichen Gefahrenlage nach § 35 Absatz 2 Nummer 4 entwickelt und der Aufsichtsbehörde und der Deutschen Bundesbank vorlegt,
 
-5. Entnahmen durch die Inhaber oder Gesellschafter sowie die Ausschüttung von Gewinnen untersagen oder beschränken,
+5. anordnen, dass das Institut seine Nettogewinne zur Stärkung seiner Eigenmittel einsetzt, und insbesondere Entnahmen durch die Inhaber oder Gesellschafter sowie Ausschüttungen oder Zinszahlungen an Anteilseigner, Gesellschafter oder Inhaber von Instrumenten des zusätzlichen Kernkapitals untersagen oder beschränken, sofern die Nichtzahlung nicht ein Ausfallereignis für das Institut darstellt,
 
 6. bilanzielle Maßnahmen untersagen oder beschränken, die dazu dienen, einen entstandenen Jahresfehlbetrag auszugleichen oder einen Bilanzgewinn auszuweisen,
 
@@ -3228,9 +4915,15 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 11. die Auszahlung variabler Vergütungsbestandteile untersagen oder auf einen bestimmten Anteil des Jahresergebnisses beschränken, soweit diese variablen Vergütungsbestandteile nicht durch Tarifvertrag oder in seinem Geltungsbereich durch Vereinbarung der Arbeitsvertragsparteien über die Anwendung der tarifvertraglichen Regelungen oder auf Grund eines Tarifvertrags in einer Betriebs- oder Dienstvereinbarung vereinbart sind,
 
-12. anordnen, dass das Institut darlegt, wie und in welchem Zeitraum die in Absatz 1 genannten Anforderungen nachhaltig wieder erfüllt werden können (Restrukturierungsplan), und es der Aufsichtsbehörde und der Deutschen Bundesbank regelmäßig über den Fortschritt der hierzu ergriffenen Maßnahmen berichtet, und
+12. anordnen, dass das Institut darlegt, wie und in welchem Zeitraum die in Absatz 1 genannten Anforderungen nachhaltig wieder erfüllt werden können (Restrukturierungsplan), es Nachbesserungen vornimmt und es der Aufsichtsbehörde und der Deutschen Bundesbank regelmäßig über den Fortschritt der hierzu ergriffenen Maßnahmen berichtet,
 
-13. anordnen, dass das Kreditinstitut eine oder mehrere Handlungsoptionen aus einem Sanierungsplan nach § 13 des Sanierungs- und Abwicklungsgesetzes umsetzt.
+13. anordnen, dass das Kreditinstitut eine oder mehrere Handlungsoptionen aus einem Sanierungsplan nach § 13 des Sanierungs- und Abwicklungsgesetzes umsetzt,
+
+14. anordnen, dass das Institut eine oder mehrere Maßnahmen aus einem Restrukturierungsplan nach Nummer 12 umsetzt,
+
+15. anordnen, dass das Institut kurz-, mittel- oder langfristig bestehende ESG-Risiken, vor allem in Bezug auf die Ziele der Verordnung (EU) 2021/1119, verringert, indem es Anpassungen an seiner Geschäftsorganisation vornimmt, insbesondere an seiner Geschäftsstrategie, Risikostrategie, seinem Risikomanagement oder indem es seinen nach § 26d Absatz 1 zu erstellenden ESG-Risikoplan nachschärft, und
+
+16. anordnen, dass das Institut Stresstests oder Szenarioanalysen durchführt, um die Risiken bewerten zu können, die sich aus Risikopositionen in Kryptowerten und aus der Erbringung von Kryptowerte-Dienstleistungen im Sinne des Artikels 3 Absatz 1 Nummer 16 der Verordnung (EU) 2023/1114 in der Fassung vom 13. Dezember 2023 ergeben.
 
 (3) Der Restrukturierungsplan nach Absatz 2 Nummer 12 muss transparent, plausibel und begründet sein. Im Restrukturierungsplan sind
 
@@ -3244,19 +4937,29 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 5. die bestehende Vermögens- und Ertragslage und deren geplante Entwicklung darzustellen.
 
-(4) Die Absätze 1 und 2 Nummer 1 bis 7 und 9 bis 12 sind auf übergeordnete Unternehmen nach § 10a sowie auf Institute, die nach Artikel 22 der Verordnung (EU) Nr. 575/2013 zur Teilkonsolidierung verpflichtet sind, entsprechend anzuwenden, wenn eine oder mehrere der in Absatz 1 aufgezählten Anforderungen auf zusammengefasster Basis nicht erfüllt werden oder zukünftig voraussichtlich nicht mehr erfüllt werden können. Bei einem gruppenangehörigen Institut, das nach § 2a Absatz 1 freigestellt ist, kann die Aufsichtsbehörde anordnen, dass die Vorschriften der Artikel 24 bis 403 der Verordnung (EU) Nr. 575/2013 entgegen der Freistellung ganz oder teilweise wieder anzuwenden sind.
+Die Aufsichtsbehörde kann jederzeit Einsicht in den Restrukturierungsplan und die zugehörigen Unterlagen nehmen. Die Aufsichtsbehörde kann die Änderung des Restrukturierungsplans verlangen und hierfür Vorgaben machen, soweit sie die angegebenen Ziele, Zwischenziele und Umsetzungsfristen für nicht ausreichend hält oder wenn sich für den Restrukturierungsplan wesentliche Umstände geändert haben oder das Institut die Ziele, Zwischenziele oder Umsetzungsfristen nicht einhalten kann.
 
-(5) Die Aufsichtsbehörde darf die in Absatz 2 Nummer 5 bis 13 und Absatz 4 bezeichneten Anordnungen erst treffen, wenn das Institut oder die gemischte Finanzholding-Gesellschaft den Mangel nicht innerhalb einer von der Aufsichtsbehörde zu bestimmenden Frist behoben hat. Soweit dies zur Verhinderung einer kurzfristig zu erwartenden Verschlechterung der Vermögens-, Finanz- oder Ertragsentwicklung des Instituts nach Absatz 1 erforderlich ist oder soweit bereits Maßnahmen nach Absatz 2 Nummer 1 bis 4 ergriffen wurden, sind solche Anordnungen auch ohne vorherige Androhung zulässig.
+(4) Die Aufsichtsbehörde darf die in Absatz 2 Nummer 5 bis 11 und 13 bis 15 sowie Absatz 5 Satz 2 bezeichneten Anordnungen erst treffen, wenn das Institut oder die gemischte Finanzholding-Gesellschaft die Gefahrenlage gemäß Absatz 1 nicht innerhalb einer von der Aufsichtsbehörde zu bestimmenden Frist behoben hat. Soweit dies zur Verhinderung einer kurzfristig zu erwartenden Verschlechterung der Vermögens-, Finanz- oder Ertragsentwicklung des Instituts nach Absatz 1 erforderlich ist oder soweit bereits Maßnahmen nach Absatz 2 Nummer 1 bis 4 und 12 ergriffen wurden, sind solche Anordnungen auch ohne vorherige Fristsetzung zulässig.
 
-(6) Beschlüsse über eine Gewinnausschüttung sind nichtig, soweit sie einer Anordnung nach Absatz 2 oder 4 widersprechen. Aus Regelungen in Verträgen über Eigenmittelinstrumente können keine Rechte abgeleitet werden, soweit diese einer Anordnung nach Absatz 2 Nummer 5 bis 13 oder Absatz 4 widersprechen.
+(5) Absatz 1, 2 Nummer 1 bis 7, 9 bis 12 und 14 bis 16 sowie Absatz 4 sind auf übergeordnete Unternehmen nach § 10a sowie auf Institute und Finanzholding-Gesellschaften, die nach Artikel 22 der Verordnung (EU) Nr. 575/2013 zur Teilkonsolidierung verpflichtet sind, entsprechend anzuwenden, wenn eine oder mehrere der in Absatz 1 aufgezählten Anforderungen auf zusammengefasster Basis nicht erfüllt werden oder zukünftig voraussichtlich nicht mehr erfüllt werden können. Bei einem gruppenangehörigen Institut, das nach § 2a Absatz 1 freigestellt ist, kann die Aufsichtsbehörde anordnen, dass die Vorschriften der Artikel 24 bis 403 der Verordnung (EU) Nr. 575/2013 entgegen der Freistellung ganz oder teilweise wieder anzuwenden sind.
+
+(6) Beschlüsse über eine Gewinnausschüttung sind nichtig, soweit sie einer Anordnung nach Absatz 2 oder 5 widersprechen. Aus Regelungen in Verträgen über Eigenmittelinstrumente können keine Rechte abgeleitet werden, soweit diese einer Anordnung nach Absatz 2 Nummer 5 bis 11 oder Nummer 13, 14 oder Absatz 5 widersprechen.
 
 (7) Bei einer Streichung des Gesamtbetrags der variablen Vergütung oder einer Untersagung der Auszahlung von variablen Vergütungsbestandteilen nach Absatz 2 Nummer 10 oder 11 kann die Aufsichtsbehörde anordnen, dass die Ansprüche auf Gewährung variabler Vergütungsbestandteile ganz oder teilweise erlöschen, wenn bei Untersagung der Auszahlung oder innerhalb eines Zeitraums von zwei Jahren nach Untersagung der Auszahlung
 
-1. das Institut außerordentliche staatliche Unterstützung in Anspruch nimmt und die Voraussetzungen für die Untersagung der Auszahlung bis zu diesem Zeitpunkt nicht weggefallen sind oder allein auf Grund dieser Maßnahmen weggefallen sind,
+1. das Institut außerordentliche staatliche Unterstützung in Anspruch nimmt und die Voraussetzungen für die Untersagung der Auszahlung bis zu diesem Zeitpunkt nicht weggefallen sind oder allein aufgrund dieser Maßnahmen weggefallen sind,
 
-2. eine Anordnung der Aufsichtsbehörde nach Absatz 2 Nummer 1 bis 7 besteht oder getroffen wird oder
+2. eine Anordnung der Aufsichtsbehörde nach Absatz 2 Nummer 5 bis 11 und 13 bis 15 besteht oder getroffen wird oder
 
 3. Maßnahmen nach § 46 getroffen werden oder eine Abwicklungsanordnung im Sinne des § 77 des Sanierungs- und Abwicklungsgesetzes ergangen ist.
+
+Eine solche Anordnung soll insbesondere ergehen, wenn
+
+1. die Ansprüche auf Gewährung variabler Vergütungsbestandteile aufgrund solcher Regelungen eines Vergütungssystems eines Instituts entstanden sind, die den Anforderungen nach § 25a Absatz 1 Satz 3 Nummer 6 widersprechen, oder
+
+2. anzunehmen ist, dass ohne die außerordentliche staatliche Unterstützung das Institut nicht in der Lage gewesen wäre, die variablen Vergütungsbestandteile zu gewähren.
+
+Ist anzunehmen, dass das Institut einen Teil der variablen Vergütungsbestandteile hätte gewähren können, sind die variablen Vergütungsbestandteile angemessen zu kürzen.
 
 (8) Liegen die Voraussetzungen nach Absatz 7 Satz 1 und 2 vor, kann die Aufsichtsbehörde gegenüber dem Institut auch anordnen, dass das Institut sämtliche nach § 25a Absatz 5 Satz 4 dieses Gesetzes und nach § 20 Absatz 1 und 2 der Institutsvergütungsverordnung zurückbehaltenen variablen Vergütungen von Geschäftsleitern und Mitarbeitern kürzt oder streicht. Die Aufsichtsbehörde kann Anordnungen nach Absatz 2 Nummer 10 und 11 und nach Absatz 7 Satz 1 auch treffen, wenn ein Institut außerordentliche staatliche Unterstützung in Anspruch nimmt und die Anordnung zur Erhaltung einer soliden Eigenkapital- oder Liquiditätsausstattung oder zu einer frühzeitigen Beendigung der staatlichen Unterstützung geboten ist. Nimmt ein Institut staatliche Unterstützung in Anspruch, kann die Aufsichtsbehörde außerdem die Auszahlung von variablen Vergütungsbestandteilen an Geschäftsleiter des Instituts ganz oder teilweise untersagen und das Erlöschen der entsprechenden Ansprüche anordnen. Ansprüche auf variable Vergütung, die vor dem 1. Januar 2011 entstanden sind, können weder nach Absatz 7 noch nach den Sätzen 1 und 2 gekürzt oder gestrichen werden. Satz 3 ist nicht auf Ansprüche auf variable Vergütung anwendbar, die vor dem 1. Januar 2012 entstanden sind.
 
@@ -3266,19 +4969,23 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 (11) Zur Umsetzung der Anordnungen nach Absatz 8 oder § 10 Absatz 4 gelten für Beschlussfassungen der Anteilsinhaberversammlung des Instituts, die Kapitalmaßnahmen betreffen, die §§ 7 bis 7f, 9, 10, 12, 13 und 15 des Wirtschaftsstabilisierungsbeschleunigungsgesetzes entsprechend. Dies gilt auch dann, wenn andere private oder öffentliche Stellen als der Finanzmarktstabilisierungsfonds zur Erreichung der Kapitalanforderungen teilweise oder vollständig beitragen.
 
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ § 45: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1, Abs. 7, 7a u. 7b +++) (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1 u. Abs. 9e +++) (+++ § 45 Abs. 5 Satz 1: Zur Anwendung vgl. § 41 Satz 4 KAGB +++) (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
+
 ### § 45a — Maßnahmen gegenüber Finanzholding-Gesellschaften und gemischten Finanzholding-Gesellschaften
 
 (1) Die Bundesanstalt kann einer Finanzholding-Gesellschaft an der Spitze einer Finanzholding-Gruppe im Sinne des § 10a oder einer gemischten Finanzholding-Gesellschaft an der Spitze einer gemischten Finanzholding-Gruppe im Sinne des § 10a die Ausübung ihrer Stimmrechte an dem übergeordneten Unternehmen und den anderen nachgeordneten Unternehmen untersagen, wenn
 
-1. die Finanzholding-Gesellschaft oder die gemischte Finanzholding-Gesellschaft dem übergeordneten Unternehmen nicht die für die Zusammenfassung nach Artikel 11 bis 23 der Verordnung (EU) Nr. 575/2013 erforderlichen Angaben gemäß Artikel 11 Absatz 1 Satz 2 der Verordnung (EU) Nr. 575/2013 übermittelt, sofern nicht den Erfordernissen der bankaufsichtlichen Zusammenfassung in anderer Weise Rechnung getragen werden kann;
+1. die Finanzholding-Gesellschaft oder die gemischte Finanzholding-Gesellschaft dem übergeordneten Unternehmen nicht die für die Zusammenfassung nach Artikel 11 bis 23 der Verordnung (EU) Nr. 575/2013 erforderlichen Angaben gemäß Artikel 11 Absatz 1 Satz 2 der Verordnung (EU) Nr. 575/2013 übermittelt, sofern nicht den Erfordernissen der bankaufsichtlichen Zusammenfassung in anderer Weise Rechnung getragen werden kann, oder
 
-2. Tatsachen vorliegen, aus denen sich ergibt, dass eine Person, die die Geschäfte der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft tatsächlich führt, nicht zuverlässig ist oder nicht die zur Führung der Geschäfte erforderliche fachliche Eignung hat.
+2. Tatsachen vorliegen, aus denen sich ergibt, dass ein Geschäftsleiter der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft nicht zuverlässig ist oder nicht die zur Führung der Geschäfte erforderliche fachliche Eignung hat.
 
-(1a) Die Bundesanstalt kann in den Fällen des Absatzes 1 Nummer 2 auch gegenüber dem übergeordneten Unternehmen einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe anordnen, Weisungen der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft nicht zu befolgen, sofern es keine gesellschaftsrechtlichen Möglichkeiten gibt, die Personen abzuberufen, die die Geschäfte der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft tatsächlich führen. Das Gleiche gilt, wenn solche Möglichkeiten zwar vorhanden sind, aber ihre Ausschöpfung erfolglos geblieben ist.
+(1a) Die Bundesanstalt kann in den Fällen des Absatzes 1 Nummer 2 auch gegenüber dem übergeordneten Unternehmen einer Finanzholding-Gruppe oder einer gemischten Finanzholding-Gruppe anordnen, Weisungen der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft nicht zu befolgen, sofern es keine gesellschaftsrechtlichen Möglichkeiten gibt, den Geschäftsleiter abzuberufen. Das Gleiche gilt, wenn solche Möglichkeiten zwar vorhanden sind, aber ihre Ausschöpfung erfolglos geblieben ist.
 
 (2) Im Falle der Untersagung nach Absatz 1 hat auf Antrag der Bundesanstalt das Gericht des Sitzes des übergeordneten Unternehmens nach § 10a einen Treuhänder zu bestellen, auf den es die Ausübung der Stimmrechte überträgt. Der Treuhänder hat bei der Ausübung der Stimmrechte den Interessen einer soliden und bankaufsichtskonformen Führung der betroffenen Unternehmen Rechnung zu tragen. Die Bundesanstalt kann aus wichtigem Grund die Bestellung eines anderen Treuhänders beantragen. Sind die Voraussetzungen des Absatzes 1 entfallen, hat die Bundesanstalt den Widerruf der Bestellung des Treuhänders zu beantragen. Der Treuhänder hat Anspruch auf Ersatz angemessener Auslagen und auf Vergütung für seine Tätigkeit. Das Gericht setzt auf Antrag des Treuhänders die Auslagen und die Vergütung fest; die Rechtsbeschwerde gegen die Vergütungsfestsetzung ist ausgeschlossen. Der Bund schießt die Auslagen und die Vergütung vor; für seine Aufwendungen haften die Finanzholding-Gesellschaft oder die gemischte Finanzholding-Gesellschaft und die betroffenen Unternehmen gesamtschuldnerisch.
 
 (3) Solange die Untersagungsverfügung nach Absatz 1 vollziehbar ist, gelten die betroffenen Unternehmen nicht als nachgeordnete Unternehmen der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft im Sinne der §§ 10a und 13b.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++) (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
 
 ### § 45b — Maßnahmen bei organisatorischen Mängeln
 
@@ -3290,9 +4997,13 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 3. einzelne Geschäftsarten, namentlich die Annahme von Einlagen, Geldern oder Wertpapieren von Kunden und die Gewährung von Krediten nach § 19 Abs. 1 nicht oder nur in beschränktem Umfang betreiben darf.
 
+Die Aufsichtsbehörde ist berechtigt, Maßnahmen nach Satz 1 zusätzlich zu einer Festsetzung erhöhter Eigenmittelanforderungen nach § 10 Absatz 3 Satz 2 Nummer 2 sowie zusammen oder zusätzlich zu einer Festsetzung erhöhter Eigenmittelanforderungen nach § 51a Absatz 2 Nummer 4 anzuordnen.
+
 (2) Absatz 1 ist entsprechend auf das jeweilige übergeordnete Unternehmen im Sinne des § 10a sowie auf ein Institut, das nach Artikel 22 der Verordnung (EU) Nr. 575/2013 zur Unterkonsolidierung verpflichtet ist, anzuwenden, wenn eine Institutsgruppe, eine Finanzholding-Gruppe oder eine gemischte Finanzholding-Gruppe entgegen § 25a Absatz 1 und § 25b nicht über eine ordnungsgemäße Geschäftsorganisation verfügt; Absatz 1 Satz 1 Nummer 3 ist mit der Maßgabe entsprechend anzuwenden, dass die Aufsichtsbehörde statt einer Untersagung oder Beschränkung der Gewährung von Krediten, die für die Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe nach Maßgabe der Artikel 387 bis 403 der Verordnung (EU) Nr. 575/2013 in ihrer jeweils geltenden Fassung geltenden Großkreditobergrenzen herabsetzen kann. Verfügt eine Zweigniederlassung des Instituts in einem Drittstaat nicht über eine angemessene Geschäftsorganisation oder ist sie nicht in der Lage, die zur Beurteilung ihrer Geschäftsorganisation oder die zur Einbeziehung in die Institutsorganisation erforderlichen Angaben zur Verfügung zu stellen, oder wird sie in dem Drittstaat nicht effektiv beaufsichtigt oder ist die für die Zweigniederlassung zuständige Aufsichtsstelle nicht zu einer befriedigenden Zusammenarbeit mit der Aufsichtsbehörde bereit, kann die Aufsichtsbehörde auch die Geschäftstätigkeit der Zweigniederlassung beschränken oder ihre Schließung und Abwicklung anordnen.
 
 (3) Absatz 1 Satz 1 Nummer 1 ist entsprechend auf Auslagerungsunternehmen anzuwenden, soweit ein Institut oder ein übergeordnetes Unternehmen wesentliche Aktivitäten und Prozesse im Sinne des § 25b Absatz 1 Satz 1 ausgelagert hat.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 45 bis 45b: Zur Nichtanwendung vgl. § 2 Abs. 9a Satz 1, Abs. 9e +++) (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
 
 ### § 45c — Sonderbeauftragter
 
@@ -3332,7 +5043,9 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 (7) Sonderbeauftragte haften bei Handlungen im Rahmen des Absatzes 2 Nummer 1 bis 5, 7, 7a, 9, 10 und Nummer 8, sofern sie selbst Maßnahmen zur Abwendung einer Gefahr ergreifen, für Vorsatz und Fahrlässigkeit. Wurde der Sonderbeauftragte nach Absatz 2 Nummer 6 oder Nummer 8 ausschließlich für die Überwachung von Anordnungen der Bundesanstalt gegenüber dem Institut, für die Überwachung von Maßnahmen des Instituts zur Abwendung einer Gefahr im Sinne des § 35 Absatz 2 Nummer 4 oder des § 46 Absatz 1 Satz 1 oder für die Überwachung der Einhaltung von Maßnahmen der Bundesanstalt nach § 46 bestellt, so haftet er nur für Vorsatz. Dies gilt auch, soweit der Sonderbeauftragte nach § 46 Absatz 2 Satz 5 im Rahmen einer von der Bundesanstalt festgelegten Betragsgrenze Ausnahmen vom Veräußerungs- und Zahlungsverbot genehmigt. Bei fahrlässigem Handeln beschränkt sich die Ersatzpflicht des Sonderbeauftragten auf 1 Million Euro. Handelt es sich um eine Aktiengesellschaft, deren Aktien zum Handel im regulierten Markt zugelassen sind, beschränkt sich die Ersatzpflicht auf 50 Millionen Euro.
 
-(8) Die Absätze 1 bis 7 gelten entsprechend für Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften, die nach § 10a als übergeordnetes Unternehmen gelten und bezüglich der Personen, die die Geschäfte derartiger Finanzholding-Gesellschaften oder gemischter Finanzholding-Gesellschaften tatsächlich führen.
+(8) Die Absätze 1 bis 7 gelten entsprechend für Finanzholding-Gesellschaften oder gemischte Finanzholding-Gesellschaften, die nach § 10a als übergeordnetes Unternehmen gelten und bezüglich ihrer Geschäftsleiter.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++) (+++ § 45c: Zur Geltung vgl. § 20 Abs. 2 Satz 2 ZAG 2018 +++) (+++ § 45c: Zur Anwendung vgl. § 88 Abs. 5 Satz 2 SAG +++) (+++ § 45c: Zur Anwendung vgl. § 37 Abs. 4 Satz 2 KrZwMG +++) (+++ § 45c: Zur Geltung vgl. § 23 Abs. 6 Satz 2 KMAG +++)
 
 ### § 46 — Maßnahmen bei Gefahr
 
@@ -3350,6 +5063,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 6. die Entgegennahme von Zahlungen, die nicht zur Erfüllung von Verbindlichkeiten gegenüber dem Institut bestimmt sind, verbieten, es sei denn, die zuständige Entschädigungseinrichtung oder sonstige Sicherungseinrichtung stellt die Befriedigung der Berechtigten in vollem Umfang sicher.
 
+Die Aufsichtsbehörde kann unter den Voraussetzungen des Satzes 1 Zahlungen an konzernangehörige Unternehmen untersagen oder beschränken, wenn diese Geschäfte für das Institut nachteilig sind. Sie kann ferner bestimmen, dass Zahlungen nur unter bestimmten Voraussetzungen zulässig sind. Die Bundesanstalt unterrichtet über die von ihr nach den Sätzen 3 und 4 beabsichtigten Maßnahmen unverzüglich die betroffenen Aufsichtsbehörden in den Mitgliedstaaten der Europäischen Union sowie die Europäische Zentralbank und die Deutsche Bundesbank. Beschlüsse über die Gewinnausschüttung sind insoweit nichtig, als sie einer Anordnung nach den Sätzen 1 und 2 widersprechen. Bei Instituten, die in anderer Rechtsform als der eines Einzelkaufmanns betrieben werden, sind Geschäftsleiter, denen die Ausübung ihrer Tätigkeit untersagt worden ist, für die Dauer der Untersagung von der Geschäftsführung und Vertretung des Instituts ausgeschlossen. Für die Ansprüche aus dem Anstellungsvertrag oder anderen Bestimmungen über die Tätigkeit des Geschäftsleiters gelten die allgemeinen Vorschriften. Rechte, die einem Geschäftsleiter als Gesellschafter oder in anderer Weise eine Mitwirkung an Entscheidungen über Geschäftsführungsmaßnahmen bei dem Institut ermöglichen, können für die Dauer der Untersagung nicht ausgeübt werden.
+
 (1a) Unbeschadet des § 30 Absatz 6 Satz 1 des Pfandbriefgesetzes erstreckt sich eine Maßnahme nach Absatz 1 Satz 2 Nummer 4 nicht auf:
 
 1. Zahlungen zur Erfüllung fälliger Zahlungsverpflichtungen aus umlaufenden Pfandbriefen im Sinne des § 1 Absatz 3 des Pfandbriefgesetzes, soweit hierfür Zahlungseingänge auf die zur Deckung verwendeten Werte oder Gegenleistungen für die Verwertung solcher Werte nach Nummer 3 verwendet werden,
@@ -3358,9 +5073,13 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 3. die Veräußerung der oder sonstige Verfügung über die zur Deckung verwendeten Werte, sofern die Gegenleistung für die Veräußerung oder sonstige Verfügung zur Erfüllung von unter Nummer 1 oder 2 genannten Zahlungs- oder Rückgewährverpflichtungen verwendet wird.
 
+Die Löschung von zur Deckung verwendeten Werten im Deckungsregister steht deren Veräußerung gleich.
+
 (2) Die zuständige Entschädigungseinrichtung oder sonstige Sicherungseinrichtung kann ihre Verpflichtungserklärung im Sinne des Absatzes 1 Satz 2 Nummer 6 davon abhängig machen, dass eingehende Zahlungen, soweit sie nicht zur Erfüllung von Verbindlichkeiten nach Absatz 1 Satz 2 Nummer 6 gegenüber dem Institut bestimmt sind, von dem im Zeitpunkt des Erlasses des Veräußerungs- und Zahlungsverbots nach Absatz 1 Satz 2 Nummer 4 vorhandenen Vermögen des Instituts zugunsten der Einrichtung getrennt gehalten und verwaltet werden. Das Institut darf nach Erlass des Veräußerungs- und Zahlungsverbots nach Absatz 1 Satz 2 Nummer 4 die im Zeitpunkt des Erlasses laufenden Geschäfte abwickeln und neue Geschäfte eingehen, soweit diese zur Abwicklung erforderlich sind, wenn und soweit die zuständige Entschädigungseinrichtung oder sonstige Sicherungseinrichtung die zur Durchführung erforderlichen Mittel zur Verfügung stellt oder sich verpflichtet, aus diesen Geschäften insgesamt entstehende Vermögensminderungen des Instituts, soweit dies zur vollen Befriedigung sämtlicher Gläubiger erforderlich ist, diesem zu erstatten. Die Bundesanstalt kann darüber hinaus Ausnahmen vom Veräußerungs- und Zahlungsverbot nach Absatz 1 Satz 2 Nummer 4 zulassen, soweit dies für die Durchführung der Geschäfte oder die Verwaltung des Instituts sachgerecht ist. Dabei kann sie insbesondere die Erstattung von Zahlungen anordnen, die entgegen einer Anordnung nach Absatz 1 Satz 2 Nummer 6 entgegengenommen worden sind oder beim Institut eingegangen sind. Sie kann eine Betragsgrenze festsetzen, bis zu der ein Sonderbeauftragter Ausnahmen vom Veräußerungs- und Zahlungsverbot zulassen kann. Solange Maßnahmen nach Absatz 1 Satz 2 Nummer 4 bis 6 andauern, sind Zwangsvollstreckungen, Arreste und einstweilige Verfügungen in das Vermögen des Instituts nicht zulässig. Die Vorschriften der Insolvenzordnung zum Schutz von Zahlungs- sowie Wertpapierliefer- und Abrechnungssystemen einschließlich interoperabler Systeme sowie von dinglichen Sicherheiten der Zentralbanken und von Finanzsicherheiten sind bei Anordnung einer Maßnahme nach Absatz 1 Satz 2 Nummer 4 bis 6 entsprechend anzuwenden. Die Anordnung von Sicherungsmaßnahmen nach § 21 der Insolvenzordnung berührt nicht die Wirksamkeit der Erstattung einer Zahlung, die entgegen einer Anordnung nach Absatz 1 Satz 2 Nummer 6 über ein System oder über eine zwischengeschaltete Stelle entgegengenommen worden ist oder eingegangen ist oder beim Institut eingegangen ist und deren Erstattung die Bundesanstalt nach Satz 4 angeordnet hat.
 
 (3) (weggefallen)
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 46 Abs. 1 Satz 2 Nr. 4 bis 6: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 43 Abs. 3 KMAG +++) (+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++) (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++) (+++ § 46 Abs. 1 Satz 3 bis 6: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)
 
 ### § 46a — Untersagungs- und Anordnungsbefugnis bei Verwenden externer Ratings
 
@@ -3368,9 +5087,11 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 (2) Die Aufsichtsbehörde kann gegenüber einem Institut im Einzelfall Anordnungen treffen, die geeignet und erforderlich sind, die Einhaltung der Anforderungen der Verordnung (EG) Nr. 1060/2009 in der jeweils geltenden Fassung sicherzustellen. Insbesondere kann die Aufsichtsbehörde Anordnungen treffen, um einem übermäßigen Rückgriff des Instituts auf Ratings entgegenzuwirken.
 
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ §§ 45 bis 46a: Zur Anwendung vgl. § 4 Nr. 4 KfWV +++)
+
 ### § 46b — Insolvenzantrag
 
-(1) Wird ein Institut, das eine Erlaubnis zum Geschäftsbetrieb im Inland besitzt oder das nach Erlöschen seiner Erlaubnis noch erlaubnispflichtiges Geschäft im Rahmen der Abwicklung betreibt, oder eine nach § 10a als übergeordnetes Unternehmen geltende Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft zahlungsunfähig oder tritt Überschuldung ein, so haben die Geschäftsleiter, bei einem in der Rechtsform des Einzelkaufmanns betriebenen Institut der Inhaber und die Personen, die die Geschäfte der Finanzholding-Gesellschaft oder der gemischten Finanzholding-Gesellschaft tatsächlich führen, dies der Bundesanstalt unter Beifügung aussagefähiger Unterlagen unverzüglich anzuzeigen. Die in Satz 1 bezeichneten Personen haben eine solche Anzeige unter Beifügung entsprechender Unterlagen auch dann vorzunehmen, wenn das Institut oder die nach § 10a als übergeordnetes Unternehmen geltende Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft voraussichtlich nicht in der Lage sein wird, die bestehenden Zahlungspflichten im Zeitpunkt der Fälligkeit zu erfüllen (drohende Zahlungsunfähigkeit). Soweit diese Personen nach anderen Rechtsvorschriften verpflichtet sind, bei Zahlungsunfähigkeit oder Überschuldung die Eröffnung des Insolvenzverfahrens zu beantragen, tritt an die Stelle der Antragspflicht die Anzeigepflicht nach Satz 1. Das Insolvenzverfahren über das Vermögen eines Instituts oder einer nach § 10a als übergeordnetes Unternehmen geltenden Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft findet im Fall der Zahlungsunfähigkeit, der Überschuldung oder unter den Voraussetzungen des Satzes 5 auch im Fall der drohenden Zahlungsunfähigkeit statt. Der Antrag auf Eröffnung des Insolvenzverfahrens über das Vermögen des Instituts oder der nach § 10a als übergeordnetes Unternehmen geltenden Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft kann nur von der Bundesanstalt gestellt werden. Im Fall der drohenden Zahlungsunfähigkeit darf die Bundesanstalt den Antrag jedoch nur mit Zustimmung des Instituts und im Fall einer nach § 10a als übergeordnetes Unternehmen geltenden Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft mit deren Zustimmung stellen. Vor der Bestellung des Insolvenzverwalters hat das Insolvenzgericht die Bundesanstalt zu dessen Eignung zu hören. Der Bundesanstalt ist der Eröffnungsbeschluss besonders zuzustellen. Das Insolvenzgericht übersendet der Bundesanstalt alle weiteren, das Verfahren betreffenden Beschlüsse und erteilt auf Anfrage Auskunft zum Stand und Fortgang des Verfahrens. Die Bundesanstalt kann Einsicht in die Insolvenzakten nehmen.
+(1) Wird ein Institut, das eine Erlaubnis zum Geschäftsbetrieb im Inland besitzt oder das nach Erlöschen seiner Erlaubnis noch erlaubnispflichtiges Geschäft im Rahmen der Abwicklung betreibt, oder eine nach § 10a als übergeordnetes Unternehmen geltende Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft zahlungsunfähig oder tritt Überschuldung ein, so haben die Geschäftsleiter und bei einem in der Rechtsform des Einzelkaufmanns betriebenen Institut der Inhaber dies der Bundesanstalt unter Beifügung aussagefähiger Unterlagen unverzüglich anzuzeigen. Die in Satz 1 bezeichneten Personen haben eine solche Anzeige unter Beifügung entsprechender Unterlagen auch dann vorzunehmen, wenn das Institut oder die nach § 10a als übergeordnetes Unternehmen geltende Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft voraussichtlich nicht in der Lage sein wird, die bestehenden Zahlungspflichten im Zeitpunkt der Fälligkeit zu erfüllen (drohende Zahlungsunfähigkeit). Die in Satz 1 bezeichneten Personen haben eine solche Anzeige unter Beifügung entsprechender Unterlagen auch dann vorzunehmen, wenn das Institut oder die nach § 10a als übergeordnetes Unternehmen geltende Finanzholding-Gesellschaft oder gemischte Finanzholding-Gesellschaft voraussichtlich nicht in der Lage sein wird, die bestehenden Zahlungspflichten im Zeitpunkt der Fälligkeit zu erfüllen (drohende Zahlungsunfähigkeit). Soweit diese Personen nach anderen Rechtsvorschriften verpflichtet sind, bei Zahlungsunfähigkeit oder Überschuldung die Eröffnung des Insolvenzverfahrens zu beantragen, tritt an die Stelle der Antragspflicht die Anzeigepflicht nach Satz 1. Das Insolvenzverfahren über das Vermögen eines Instituts oder einer nach § 10a als übergeordnetes Unternehmen geltenden Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft findet im Fall der Zahlungsunfähigkeit, der Überschuldung oder unter den Voraussetzungen des Satzes 5 auch im Fall der drohenden Zahlungsunfähigkeit statt. Der Antrag auf Eröffnung des Insolvenzverfahrens über das Vermögen des Instituts oder der nach § 10a als übergeordnetes Unternehmen geltenden Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft kann nur von der Bundesanstalt gestellt werden. Im Fall der drohenden Zahlungsunfähigkeit darf die Bundesanstalt den Antrag jedoch nur mit Zustimmung des Instituts und im Fall einer nach § 10a als übergeordnetes Unternehmen geltenden Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft mit deren Zustimmung stellen. Vor der Bestellung des Insolvenzverwalters hat das Insolvenzgericht die Bundesanstalt zu dessen Eignung zu hören. Der Bundesanstalt ist der Eröffnungsbeschluss besonders zuzustellen. Das Insolvenzgericht übersendet der Bundesanstalt alle weiteren, das Verfahren betreffenden Beschlüsse und erteilt auf Anfrage Auskunft zum Stand und Fortgang des Verfahrens. Die Bundesanstalt kann Einsicht in die Insolvenzakten nehmen.
 
 (1a) Die Antragsrechte nach § 3a Absatz 1, § 3d Absatz 2 und § 269d Absatz 2 der Insolvenzordnung stehen bei Instituten und bei nach § 10a als übergeordnete Unternehmen bestimmten Finanzholding-Gesellschaften ausschließlich der Bundesanstalt zu. Die Einleitung eines Koordinationsverfahrens (§§ 269d bis 269i der Insolvenzordnung) entfaltet für die gruppenangehörigen Institute und für die als übergeordnete Unternehmen bestimmten Finanzholding-Gesellschaften nur dann Wirkung, wenn die Bundesanstalt sie beantragt oder ihr zugestimmt hat. Für die Bestellung des Verfahrenskoordinators gilt Absatz 1 Satz 6 entsprechend.
 
@@ -3378,11 +5099,15 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 (3) Der Insolvenzverwalter informiert die Bundesanstalt laufend über Stand und Fortgang des Insolvenzverfahrens, insbesondere durch Überlassung der Berichte für das Insolvenzgericht, die Gläubigerversammlung oder einen Gläubigerausschuss. Die Bundesanstalt kann darüber hinaus weitere Auskünfte und Unterlagen zum Insolvenzverfahren verlangen.
 
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 46b: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ § 46b Abs. 1, 1a u. 3: Zur Anwendung vgl. § 43 Abs. 1 KAGB +++)
+
 ### § 46c — Insolvenzrechtliche Fristen und Haftungsfragen
 
 (1) Die nach den §§ 88 und 130 bis 136 der Insolvenzordnung vom Tag des Antrags auf Eröffnung des Insolvenzverfahrens an zu berechnenden Fristen sind vom Tag des Erlasses einer Maßnahme nach § 46 Absatz 1 an zu berechnen.
 
 (2) Es wird vermutet, dass Leistungen des Instituts, die zwischen einer Anordnung der Bundesanstalt nach § 46 Absatz 1 Satz 2 Nummer 4 bis 6 und dem Insolvenzantrag erfolgten und nach § 46 zulässig sind, die Gläubiger des Instituts nicht benachteiligen und mit der Sorgfalt ordentlicher Kaufleute vereinbar sind. Die Bundesanstalt handelt bei ihrer Tätigkeit pflichtgemäß, soweit sie bei Ausübung ihrer Befugnisse vernünftigerweise annehmen durfte, auf der Grundlage angemessener Informationen die Ziele des Gesetzes erreichen zu können. § 4 Absatz 4 des Finanzdienstleistungsaufsichtsgesetzes bleibt unberührt.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ §§ 46 bis 46c: Zur Nichtanwendung vgl. § 2 Abs. 4 Satz 1, Abs. 5 Satz 1 +++) (+++ § 46c: Zur Nichtanwendung vgl. § 2 Abs. 7 +++) (+++ § 46c: Zur Geltung vgl. § 43 Abs. 3 u. § 44 Abs. 4 KMAG +++) (+++ § 46c: Zur Geltung vgl. § 21 Abs. 3 Satz 2 ZAG 2018 +++) (+++ § 46c: Zur Geltung vgl. § 36 Abs. 2 Satz 2 KrZwMG +++)
 
 ### § 46d — Unterrichtung der anderen Staaten des Europäischen Wirtschaftsraums über Sanierungsmaßnahmen
 
@@ -3395,6 +5120,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (4) Die Absätze 1 und 2 sind nicht anzuwenden, wenn und soweit ausschließlich die Rechte von an der internen Betriebsstruktur beteiligten Personen sowie von Geschäftsführern und Aktionären eines CRR-Kreditinstituts in einer dieser Eigenschaften beeinträchtigt sein können. Bei CRR-Kreditinstituten, die nicht grenzüberschreitend tätig sind, ist die Unterrichtung und Bekanntmachung nach den Absätzen 1 und 2 entbehrlich.
 
 (5) Die Bundesanstalt unterstützt Sanierungsmaßnahmen der Behörden des Herkunftsmitgliedstaates bei einem CRR-Kreditinstitut mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums. Hält sie die Durchführung von Sanierungsmaßnahmen bei einem CRR-Kreditinstitut mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums für notwendig, so setzt sie die zuständigen Behörden dieses Staates hiervon in Kenntnis.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 46d Abs. 1 Satz 2 u. 3: Zur Geltung vgl. § 53co Abs. 4 +++)
 
 ### § 46e — Insolvenzverfahren in den Staaten des Europäischen Wirtschaftsraums
 
@@ -3409,6 +5136,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (5) Stellt die Bundesanstalt den Antrag auf Eröffnung eines Insolvenzverfahrens über das Vermögen der Zweigstelle eines Unternehmens mit Sitz außerhalb des Europäischen Wirtschaftsraums, so unterrichtet sie unverzüglich die zuständigen Behörden der Staaten des Europäischen Wirtschaftsraums, in denen das Unternehmen eine weitere Zweigstelle hat oder Dienstleistungen erbringt. Die Unterrichtung hat sich auch auf Inhalt und Bestand der Erlaubnis nach § 32 zu erstrecken. Die beteiligten Personen und Stellen bemühen sich um ein abgestimmtes Vorgehen.
 
 (6) Die Absätze 1 bis 5 gelten auch für Unternehmen im Anwendungsbereich des § 1 des Sanierungs- und Abwicklungsgesetzes, gegenüber denen ein Abwicklungsinstrument im Sinne des § 77 des Sanierungs- und Abwicklungsgesetzes angeordnet oder eine Abwicklungsbefugnis im Sinne der §§ 78 bis 87 des Sanierungs- und Abwicklungsgesetzes ausgeübt wird.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 46e: Zur Geltung vgl. § 44 Abs. 4 KMAG +++)
 
 ### § 46f — Unterrichtung der Gläubiger im Insolvenzverfahren und Insolvenzrangfolge
 
@@ -3442,6 +5171,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 2. dass die Höhe des Zinszahlungsbetrages vom Eintritt oder Nichteintritt eines zum Zeitpunkt der Begebung des Schuldtitels noch unsicheren Ereignisses abhängt, es sei denn, die Höhe des Zinszahlungsbetrages ist ausschließlich von einem festen oder marktüblichen variablen Referenzzins abhängig und die Erfüllung erfolgt durch Geldzahlung.
 
+Die Höhe des Rückzahlungsbetrages oder des Zinszahlungsbetrages gilt nicht bereits deshalb als vom Eintritt oder Nichteintritt eines zum Zeitpunkt der Begebung des Schuldtitels noch unsicheren Ereignisses abhängig, weil der Schuldtitel auf eine andere als die Landeswährung des Emittenten lautet, sofern Hauptforderung, Rückzahlung und Zinsforderung auf dieselbe Währung lauten.
+
 (7a) Forderungen aus Eigenmittelinstrumenten nach Artikel 4 Absatz 1 Nummer 119 der Verordnung (EU) Nr. 575/2013 werden erst nach allen anderen Forderungen berichtigt. Dies gilt auch, sofern diese Instrumente nur teilweise als Eigenmittel anerkannt sind. Andere Forderungen im Sinne des Satzes 1 sind auch Forderungen, für die ein vertraglicher Nachrang vereinbart wurde, der sie mit Forderungen aus Eigenmittelinstrumenten gleichstellt. Darüber hinaus gelten als andere Forderungen auch die Beteiligungen an einem Tochterunternehmen von 10 Prozent oder weniger des Kapitals oder der Stimmrechte, die sich nicht im Eigentum des Mutterunternehmens befinden, sofern diese Beteiligungen aufgrund eines Ergebnisabführungsvertrages nicht als Eigenmittelinstrumente anerkannt sind. Forderungen aus Eigenmittelinstrumenten werden in folgender Rangfolge berichtigt:
 
 1. Forderungen aus Eigenmittelinstrumenten mit vertraglicher Nachrangklausel, die als Instrumente des Ergänzungskapitals anrechenbar sind,
@@ -3453,6 +5184,8 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 (8) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, nähere Bestimmungen über die Merkmale der vom Anwendungsbereich des Absatzes 7 erfassten Schuldtitel zu erlassen. Das Bundesministerium der Finanzen kann die Ermächtigung zum Erlass der Rechtsverordnung nach Satz 1 durch Rechtsverordnung auf die Bundesanstalt für Finanzdienstleistungsaufsicht übertragen.
 
 (9) Für Schuldtitel, die vor dem 21. Juli 2018 begeben worden sind, gilt § 46f Absatz 5 bis 7 des Kreditwesengesetzes in der bis zum 20. Juli 2018 geltenden Fassung fort. Im Insolvenzverfahren haben vor dem 21. Juli 2018 begebene Schuldtitel im Sinne des § 46f Absatz 6 Satz 1 des Kreditwesengesetzes in der bis zum 20. Juli 2018 geltenden Fassung den gleichen Rang wie Schuldtitel im Sinne des Absatzes 6 Satz 1.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 46f: Zur Anwendung vgl. § 43 Abs. 2 KAGB +++)
 
 ### § 46g — Moratorium, Einstellung des Bank- und Börsenverkehrs
 
@@ -3468,11 +5201,15 @@ Die Bundesanstalt entscheidet in Zweifelsfällen, ob ein Unternehmen zur Führun
 
 (3) Trifft die Bundesregierung Maßnahmen nach Absatz 1, so hat sie durch Rechtsverordnung die Rechtsfolgen zu bestimmen, die sich hierdurch für Fristen und Termine auf dem Gebiet des bürgerlichen Rechts, des Handels-, Gesellschafts-, Wechsel-, Scheck- und Verfahrensrechts ergeben.
 
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 46g Abs. 1 Nr. 2: Zur Geltung vgl. § 2 Abs. 2 +++) (+++ § 46g: Zur Geltung vgl. § 44 Abs. 4 KMAG +++)
+
 ### § 46h — Wiederaufnahme des Bank- und Börsenverkehrs
 
 (1) Die Bundesregierung kann nach Anhörung der Deutschen Bundesbank für die Zeit nach einer vorübergehenden Schließung der Kreditinstitute und Börsen gemäß § 46g Absatz 1 Nummer 2 und 3 durch Rechtsverordnung Vorschriften für die Wiederaufnahme des Zahlungs- und Überweisungsverkehrs sowie des Börsenverkehrs erlassen. Sie kann hierbei insbesondere bestimmen, daß die Auszahlung von Guthaben zeitweiligen Beschränkungen unterliegt. Für Geldbeträge, die nach einer vorübergehenden Schließung der Kreditinstitute angenommen werden, dürfen solche Beschränkungen nicht angeordnet werden.
 
 (2) Die nach Absatz 1 sowie die nach § 46g Absatz 1 erlassenen Rechtsverordnungen treten, wenn sie nicht vorher aufgehoben worden sind, drei Monate nach ihrer Verkündung außer Kraft.
+
+> (+++ §§ 44 bis 46h: Zur Geltung vgl. § 2 Abs. 12 Satz 4 +++) (+++ §§ 46 bis 46h: Zur Anwendung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 46h: Zur Geltung vgl. § 2 Abs. 2 +++)
 
 ### § 46i — Zuordnung verwahrter kryptografischer Instrumente; Kosten der Aussonderung
 
@@ -3520,6 +5257,14 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 ### (XXXX) §§ 48a bis 48s — (weggefallen)
 
+### § 48a — Maßnahmen bei Risiko einer übermäßigen Konzentration von Risikopositionen gegenüber einer zentralen Gegenpartei
+
+Die Bundesanstalt kann, wenn sie der Auffassung ist, dass ein Risiko einer übermäßigen Konzentration besteht, das aus Risikopositionen gegenüber einer zentralen Gegenpartei erwächst, die Geschäftsleiter eines Instituts anweisen,
+
+1. die Risikopositionen des Instituts gegenüber dieser zentralen Gegenpartei zu verringern oder
+
+2. Risikopositionen über die Clearingkonten des Instituts gemäß Artikel 7a der Verordnung (EU) Nr. 648/2012 neu zuzuweisen.
+
 ### § 48t — Maßnahmen zur Begrenzung makroprudenzieller oder systemischer Risiken
 
 (1) Stellt der Ausschuss für Finanzstabilität Veränderungen in der Intensität des makroprudenziellen oder des systemischen Risikos im Sinne des Artikels 458 Absatz 2 der Verordnung (EU) Nr. 575/2013 fest, die zu einer Störung mit bedeutenden Auswirkungen auf das nationale Finanzsystem und die Realwirtschaft im Inland führen können, auf die mit anderen Instrumenten der Makroaufsicht gemäß der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU nicht so wirksam reagiert werden kann wie durch die Umsetzung strengerer nationaler Maßnahmen, kann die Bundesanstalt auf Aufforderung des Ausschusses für Finanzstabilität im Wege der Allgemeinverfügung gegenüber allen oder einer Gruppe der der Aufsicht der Bundesanstalt nach diesem Gesetz oder der Verordnung (EU) Nr. 575/2013 unterliegenden Institute und Unternehmen von folgenden Vorgaben der Verordnung (EU) Nr. 575/2013 in der jeweils geltenden Fassung für die Dauer von bis zu zwei Jahren abweichen, um die festgestellten Veränderungen in der Intensität des makroprudenziellen oder des systemischen Risikos zu vermindern, durch Erhöhung
@@ -3538,7 +5283,11 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 (2) Die Bundesanstalt kann die Allgemeinverfügung nach Absatz 1 erst dann erlassen, wenn
 
-1. sie der Europäischen Kommission und dem Europäischen Ausschuss für Systemrisiken a)die für die Gefährdung der Finanzstabilität auf nationaler Ebene erforderlichen Nachweise nach Artikel 458 Absatz 2 Buchstabe a bis f der Verordnung (EU) Nr. 575/2013 einschließlich der in Absatz 1 vorgesehenen nationalen Maßnahmen, die Artikel 458 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 575/2013 umsetzen, angezeigt hat undb)dargelegt hat, dass andere nach der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU zur Verfügung stehende Instrumente der Makroaufsicht weniger geeignet und weniger wirksam wären, um der Gefährdung der Finanzstabilität auf nationaler Ebene zu begegnen, und die für die Gefährdung der Finanzstabilität auf nationaler Ebene erforderlichen Nachweise nach Artikel 458 Absatz 2 Buchstabe a bis f der Verordnung (EU) Nr. 575/2013 einschließlich der in Absatz 1 vorgesehenen nationalen Maßnahmen, die Artikel 458 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 575/2013 umsetzen, angezeigt hat und dargelegt hat, dass andere nach der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU zur Verfügung stehende Instrumente der Makroaufsicht weniger geeignet und weniger wirksam wären, um der Gefährdung der Finanzstabilität auf nationaler Ebene zu begegnen, und
+1. sie der Europäischen Kommission und dem Europäischen Ausschuss für Systemrisiken
+
+a) die für die Gefährdung der Finanzstabilität auf nationaler Ebene erforderlichen Nachweise nach Artikel 458 Absatz 2 Buchstabe a bis f der Verordnung (EU) Nr. 575/2013 einschließlich der in Absatz 1 vorgesehenen nationalen Maßnahmen, die Artikel 458 Absatz 2 Buchstabe d der Verordnung (EU) Nr. 575/2013 umsetzen, angezeigt hat und
+
+b) dargelegt hat, dass andere nach der Verordnung (EU) Nr. 575/2013 und der Richtlinie 2013/36/EU zur Verfügung stehende Instrumente der Makroaufsicht weniger geeignet und weniger wirksam wären, um der Gefährdung der Finanzstabilität auf nationaler Ebene zu begegnen, und
 
 2. die Voraussetzungen nach Artikel 458 Absatz 4 der Verordnung (EU) Nr. 575/2013 für den Erlass der Maßnahme vorliegen.
 
@@ -3566,11 +5315,15 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 4. für die Umschuldung und Restrukturierung von notleidenden Darlehen.
 
+Zu den nach Satz 3 von Beschränkungen ausgenommenen Darlehen können in der Allgemeinverfügung nach Satz 1 nähere Bestimmungen getroffen werden. Die Bundesanstalt kann weitere Ausnahmen zulassen.
+
 (2) Die Darlehensvergabe kann beschränkt werden durch
 
 1. die Vorgabe einer Obergrenze für den Quotienten aus dem gesamten Fremdkapitalvolumen einer Immobilienfinanzierung und dem Marktwert der Wohnimmobilien zum Zeitpunkt der Darlehensvergabe (Darlehensvolumen-Immobilienwert-Relation) und
 
 2. die Vorgabe eines Zeitraums, innerhalb dessen ein bestimmter Bruchteil eines Darlehens spätestens zurückgezahlt werden muss oder, bei endfälligen Darlehen, die Vorgabe einer maximalen Laufzeit (Amortisationsanforderung).
+
+Die Beschränkungen können jeweils einzeln oder in Kombination festgelegt werden.
 
 (3) Die Bundesanstalt ordnet bei der Festlegung von Beschränkungen nach Absatz 1 Satz 1 zugleich an,
 
@@ -3583,6 +5336,8 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 4. bis zu welchem Beleihungswert einer Wohnimmobilie eine oder mehrere Beschränkungen bei der Vergabe des Darlehens zum Bau oder Erwerb dieser Immobilie nicht gelten, wenn die Forderungen des Darlehensgebers aus dem Darlehen durch die Bestellung von Hypotheken oder Grundschulden an der Immobilie gesichert sind und die ersten 60 Prozent des Beleihungswerts nicht übersteigen (oberer Schwellenwert), und
 
 5. ab welchem Zeitpunkt die Beschränkungen einzuhalten sind; es ist hierbei eine angemessene Frist nach Bekanntgabe der Allgemeinverfügung vorzusehen.
+
+Die Bagatellgrenze nach Satz 1 Nummer 2 beträgt mindestens 50 000 Euro, der untere Schwellenwert nach Satz 1 Nummer 3 mindestens 200 000 Euro, der obere Schwellenwert nach Satz 1 Nummer 4 mindestens 400 000 Euro.
 
 (4) Die nach Absatz 1 Satz 1 festgelegten Beschränkungen sind mindestens alle sechs Monate zu überprüfen.
 
@@ -3601,6 +5356,8 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 (6) Vor Erlass einer Allgemeinverfügung nach Absatz 1 sind die Spitzenverbände der Institute, einschließlich der Bausparkassen, und der Immobilienwirtschaft sowie das Bundesministerium für Wirtschaft und Energie, das Bundesministerium der Justiz und für Verbraucherschutz und das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit anzuhören. Das Bundesministerium der Finanzen unterrichtet den Finanzausschuss des Deutschen Bundestages unverzüglich über die Einleitung der Anhörung nach Satz 1; der Erlass der Allgemeinverfügung erfolgt frühestens sechs Wochen nach der Unterrichtung. Die Bundesanstalt zeigt die Absicht, eine Allgemeinverfügung gemäß Absatz 1 zu erlassen, der Europäischen Kommission, dem Rat, dem Europäischen Ausschuss für Systemrisiken, der Europäischen Zentralbank und der Europäischen Bankenaufsichtsbehörde an. Die Sätze 1 bis 3 gelten entsprechend bei einer Abänderung der Allgemeinverfügung, mit der zusätzliche oder weitergehende Beschränkungen festgelegt werden sollen.
 
 (7) Die Bundesanstalt kann die in einem anderen Staat des Europäischen Wirtschaftsraums oder in einem Drittstaat festgelegten Beschränkungen bei der Vergabe von Darlehen zum Bau oder zum Erwerb von Wohnimmobilien, die in einem anderen Staat belegen sind, anerkennen. Die Anerkennung setzt voraus, dass die ausländischen Beschränkungen mit den nach Absatz 2 möglichen Beschränkungen vergleichbar sind. Die Absätze 1 bis 4 gelten entsprechend.
+
+> (+++ § 48u: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 +++) (+++ § 48u Abs. 1: Zur Geltung vgl. § 53b Abs. 3 Satz 2 +++)
 
 ## 5.: Vollziehbarkeit, Zwangsmittel, Umlage und Kosten
 
@@ -3646,15 +5403,57 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 19. des § 53b Absatz 12,
 
-20. der §§ 53l und 53n Absatz 1 Satz 1 sowie
+20. des § 53co Absatz 2 Nummer 1, 2, 4 und 5,
 
-21. der §§ 53p und 53q Absatz 2.
+21. der §§ 53l und 53n Absatz 1 Satz 1 sowie
+
+22. der §§ 53p und 53q Absatz 2.
 
 (2) Keine aufschiebende Wirkung haben Widerspruch und Anfechtungsklage gegen Maßnahmen und Entscheidungen der Bundesanstalt einschließlich der Androhung und Festsetzung von Zwangsmitteln auf der Grundlage des Artikels 6 Absatz 4, des Artikels 8 Absatz 1 und des Artikels 63 der Verordnung (EU) 2019/1238.
 
-### § 50
+> (+++ § 49: Zur Geltung vgl. § 53b Abs. 3 Satz 1 Nr. 8 u. Abs. 3 Satz 2 +++) (+++ § 49: Zur Anwendung vgl. § 4 Nr. 5 KfWV +++)
 
-(weggefallen)
+### § 50 — Periodische Zwangsgelder
+
+(1) Die Bundesanstalt kann bei einem anhaltenden Verstoß gegen dieses Gesetz oder die dazu erlassenen Rechtsverordnungen, gegen die Verordnung (EU) Nr. 575/2013 oder gegen vollziehbare Anordnungen der Bundesanstalt die Zahlung eines periodischen Zwangsgelds durch Unternehmen, Geschäftsleiter, Mitglieder des Verwaltungs- oder Aufsichtsorgans, Inhaber von Schlüsselfunktionen, Risikoträger sowie jede andere natürliche Person, die für den Verstoß verantwortlich ist, verhängen, um diese dazu anzuhalten, den Vorschriften oder Anordnungen, gegen die verstoßen wird, nachzukommen. Andere wegen dieses Verstoßes bestehende Befugnisse bleiben hiervon unberührt. Die Verhängung eines periodischen Zwangsgelds darf mit einer nach anderen Vorschriften erlassenen Anordnung zur Einstellung des Verstoßes oder zur Beseitigung von Mängeln verbunden werden.
+
+(2) Das periodische Zwangsgeld ist ab dem von der Bundesanstalt bei Verhängung festzulegenden Tag zu zahlen, bis der Verstoß beendet ist, längstens jedoch für sechs Monate. Eine rückwirkende Verhängung ist ausgeschlossen. Bei Verhängung bestimmt die Bundesanstalt die Höhe des für jeden Tag des Verstoßes entstehenden periodischen Zwangsgelds (Tageshöhe).
+
+(3) Die Bundesanstalt setzt die endgültige Gesamthöhe des zu zahlenden periodischen Zwangsgelds nach Beendigung des Verstoßes oder nach Ablauf des in Absatz 2 Satz 1 genannten Zeitraums nach der Anzahl der Tage, die der Verstoß seit dem nach Absatz 2 Satz 1 festgelegten Tag angedauert hat, und der Tageshöhe fest.
+
+(4) Die Tageshöhe des periodischen Zwangsgelds beträgt für jeden Tag des Verstoßes:
+
+1. bei natürlichen Personen bis zu 50 000 Euro und
+
+2. bei juristischen Personen und rechtsfähigen Personengesellschaften bis zu 5 Prozent des durchschnittlichen Nettotagesumsatzes nach Absatz 5.
+
+(5) Der durchschnittliche Nettotagesumsatz ist ein Dreihundertfünfundsechzigstel des Jahresnettoumsatzes nach Satz 2 bis 5. Der Jahresnettoumsatz ist die Summe der folgenden Posten, die nach den Anhängen III und IV der Durchführungsverordnung (EU) 2021/451 in der Fassung vom 15. März 2024 ermittelt wurden:
+
+1. Zinserträge,
+
+2. Zinsaufwendungen,
+
+3. auf Anforderung rückzahlbare Aufwendungen für Aktienkapital,
+
+4. Dividendenerträge,
+
+5. Erträge aus Gebühren und Provisionen,
+
+6. Aufwendungen für Gebühren und Provisionen,
+
+7. Gewinne oder Verluste aus zu Handelszwecken gehaltenen finanziellen Vermögenswerten und Verbindlichkeiten, netto,
+
+8. Gewinne oder Verluste aus als erfolgswirksam zum beizulegenden Zeitwert bewerteten finanziellen Vermögenswerten und Verbindlichkeiten, netto,
+
+9. Gewinne oder Verluste aus der Bilanzierung von Sicherungsgeschäften, netto,
+
+10. Währungsdifferenzen (Gewinn oder Verlust), netto,
+
+11. sonstige betriebliche Erträge und
+
+12. sonstige betriebliche Aufwendungen.
+
+Die Ermittlung erfolgt auf Grundlage der neuesten jährlichen aufsichtlichen Finanzinformationen, die einen Indikator von über null ergeben. Unterliegt die juristische Person oder rechtsfähige Personengesellschaft nicht der Durchführungsverordnung (EU) 2021/451, so entspricht der Jahresnettoumsatz dem jährlichen Gesamtnettoumsatz oder der entsprechenden Einkunftsart nach den für sie geltenden Rechnungslegungsvorschriften. Ist das betreffende Unternehmen Teil einer Gruppe, so entspricht der relevante Jahresnettoumsatz dem jährlichen Gesamtnettoumsatz, der sich aus dem konsolidierten Abschluss des Mutterunternehmens an der Spitze der Gruppe ergibt.
 
 ### § 51 — Umlage und Kosten
 
@@ -3684,6 +5483,8 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 5. die Anforderungen an eine Ratingagentur, um deren Ratings für Risikogewichtungszwecke anerkennen zu können, und über die Anforderungen an das Rating.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung ist der Spitzenverband der Wohnungsunternehmen mit Spareinrichtung zu hören.
+
 (2) Die Bundesanstalt kann bei der Beurteilung der Angemessenheit des Eigenkapitals anordnen, dass ein Wohnungsunternehmen mit Spareinrichtung Eigenkapitalanforderungen einhalten muss, die über die Anforderungen der Rechtsverordnung nach Absatz 1 Satz 2 hinausgehen, insbesondere
 
 1. um solche Risiken zu berücksichtigen, die nicht oder nicht in vollem Umfang Gegenstand der Rechtsverordnung nach Absatz 1 Satz 2 sind,
@@ -3706,6 +5507,16 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 2. der Bilanzgewinn, soweit seine Zuweisung zu den Rücklagen oder den Geschäftsguthaben beschlossen ist.
 
+Abzugspositionen im Sinne des Satzes 1 sind:
+
+1. der Bilanzverlust;
+
+2. die immateriellen Vermögensgegenstände;
+
+3. der Korrekturposten gemäß Absatz 9;
+
+4. Verbriefungspositionen, soweit die Rechtsverordnung nach Absatz 1 Satz 2 eine die Wahl zwischen einer Unterlegung der Verbriefungsposition mit Eigenmitteln zu ihrem vollen Betrag oder dem Abzug vorsieht und das Wohnungsunternehmen mit Spareinrichtungen den Abzug wählt.
+
 (7) Als Rücklagen im Sinne des Absatzes 6 Satz 1 gelten nur die in der letzten für den Schluss eines Geschäftsjahres festgestellten Bilanz als Rücklagen ausgewiesenen Beträge mit Ausnahme solcher Passivposten, die erst bei ihrer Auflösung zu versteuern sind. Als Rücklagen ausgewiesene Beträge, die aus Erträgen gebildet worden sind, auf die erst bei Eintritt eines zukünftigen Ereignisses Steuern zu entrichten sind, können nur in Höhe von 45 Prozent berücksichtigt werden. Rücklagen, die auf Grund eines bei der Emission von Anteilen erzielten Aufgeldes oder anderweitig durch den Zufluss externer Mittel gebildet werden, können vom Zeitpunkt des Zuflusses an berücksichtigt werden.
 
 (8) Von einem Wohnungsunternehmen mit Spareinrichtung aufgestellte Zwischenabschlüsse sind einer prüferischen Durchsicht durch den Abschlussprüfer zu unterziehen; in diesen Fällen gilt der Zwischenabschluss für die Zwecke dieser Vorschrift als ein mit dem Jahresabschluss vergleichbarer Abschluss, wobei Gewinne des Zwischenabschlusses dem Eigenkapital zugerechnet werden, soweit sie nicht für voraussichtliche Gewinnausschüttungen oder Steueraufwendungen gebunden sind. Verluste, die sich aus Zwischenabschlüssen ergeben, sind vom Eigenkapital abzuziehen. Das Wohnungsunternehmen mit Spareinrichtung hat der Bundesanstalt und der Deutschen Bundesbank den Zwischenabschluss jeweils unverzüglich einzureichen. Der Abschlussprüfer hat der Bundesanstalt und der Deutschen Bundesbank unverzüglich nach Beendigung der prüferischen Durchsicht des Zwischenabschlusses eine Bescheinigung über die Durchsicht einzureichen. Ein im Zuge der Verschmelzung erstellter unterjähriger Jahresabschluss gilt nicht als Zwischenabschluss im Sinne dieses Absatzes.
@@ -3724,6 +5535,8 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 
 3. Pflicht der Wohnungsunternehmen mit Spareinrichtung zur Übermittlung der zum Nachweis der ausreichenden Liquidität erforderlichen Angaben an die Bundesanstalt und die Deutsche Bundesbank, einschließlich Bestimmungen zu Inhalt, Art, Umfang und Form der Angaben, zu der Häufigkeit ihrer Übermittlung und über die zulässigen Datenträger, Übertragungswege und Datenformate.
 
+Das Bundesministerium der Finanzen kann die Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank ergeht. Vor Erlass der Rechtsverordnung ist der Spitzenverband der Wohnungsunternehmen mit Spareinrichtung zu hören.
+
 (3) Die Bundesanstalt kann bei der Beurteilung der Liquidität im Einzelfall gegenüber Wohnungsunternehmen mit Spareinrichtung über die in der Rechtsverordnung nach Absatz 2 Satz 1 festgelegten Vorgaben hinausgehende Liquiditätsanforderungen anordnen, wenn ohne eine solche Maßnahme die nachhaltige Liquidität nicht gesichert ist.
 
 ### § 51c — Sonstige Sondervorschriften für Wohnungsunternehmen mit Spareinrichtung
@@ -3737,6 +5550,8 @@ Verstößt ein Institut, das über ein PRIIP im Sinne des Artikels 4 Nummer 3 de
 (4) Die §§ 6b, 6c und 6d, 7a, 10 bis 18, 24 Absatz 1 Nummer 16, 17 und Absatz 1a Nummer 5, die §§ 24c, 25, 25d Absatz 7 bis 12, § 32 Absatz 1a sowie § 26a sind nicht anzuwenden.
 
 (5) § 33 Absatz 1 Satz 1 gilt mit der Maßgabe, dass einem Wohnungsunternehmen mit Spareinrichtung als Anfangskapital ein Gegenwert von mindestens 5 Millionen Euro zur Verfügung steht.
+
+(6) Die §§ 26c und 26d gelten mit der Maßgabe, dass Wohnungsunternehmen mit Spareinrichtung nur finanzielle Risiken im Zusammenhang mit umweltbezogenen Risiken berücksichtigen müssen und als kleine und nicht komplexe Institute gelten.
 
 ## Fünfter Abschnitt: Sondervorschriften
 
@@ -3754,7 +5569,7 @@ Soweit Institute einer anderen staatlichen Aufsicht unterliegen, bleibt diese ne
 
 > (+++ §§ 52, 52a: Zur Anwendung vgl. § 6 KfWV +++)
 
-### § 53 — Zweigstellen von Unternehmen mit Sitz im Ausland
+### § 53 — Zweigstellen von Unternehmen mit Sitz im Ausland; Verordnungsermächtigung
 
 (1) Unterhält ein Unternehmen mit Sitz im Ausland eine Zweigstelle im Inland, die Bankgeschäfte betreibt oder Finanzdienstleistungen erbringt, gilt die Zweigstelle als Kreditinstitut oder Finanzdienstleistungsinstitut. Unterhält das Unternehmen mehrere Zweigstellen im Inland, gelten sie als ein Institut.
 
@@ -3783,6 +5598,12 @@ Soweit Institute einer anderen staatlichen Aufsicht unterliegen, bleibt diese ne
 (5) Ist ein Beschluss über die Auflösung der Zweigstelle gefasst worden, so ist dieser zur Eintragung in das Handelsregister des Gerichts der Zweigstelle anzumelden und der Vermerk 'in Abwicklung' im Rechtsverkehr zu führen. Die erteilte Erlaubnis ist an die Bundesanstalt zurückzugeben.
 
 (6) Die ebenfalls eintragungspflichtige Aufhebung der Zweigstelle darf nur mit Zustimmung der Bundesanstalt erfolgen. Die Zustimmung ist in der Regel zu verweigern, wenn nicht nachgewiesen ist, dass sämtliche Geschäfte der Zweigstelle abgewickelt worden sind.
+
+(7) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung, die nicht der Zustimmung des Bundesrates bedarf, zu bestimmen, dass die Vorschriften dieses Gesetzes über ausländische Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums auch auf Unternehmen mit Sitz in einem Drittstaat anzuwenden sind, soweit dies im Bereich des Niederlassungsrechts oder des Dienstleistungsverkehrs oder für die Aufsicht auf zusammengefasster Basis aufgrund von Abkommen der Europäischen Union mit Drittstaaten erforderlich ist.
+
+(8) Ungeachtet der Regelungen des Absatzes 7 können Unternehmen mit Sitz in einem Drittstaat, die in das Register nach Artikel 48 der Verordnung (EU) Nr. 600/2014 eingetragen wurden, gegenüber geeigneten Gegenparteien und professionellen Kunden im Inland Wertpapierdienstleistungen im Sinne des § 2 Absatz 8 und 9 des Wertpapierhandelsgesetzes erbringen. In diesem Fall ist § 53b Absatz 1 und 3 entsprechend anzuwenden.
+
+> (+++ § 53: Zur Nichtanwendung vgl. § 2 Abs. 9e u. § 53b Abs. 1 Satz 3 +++) (+++ § 53 Abs. 1: Zur Anwendung vgl. § 53c Abs. 1 Satz 1 +++) (+++ § 53 Abs. 2a bis 6: Zur Anwendung vgl. § 53c Abs. 3 +++) (+++ § 53: Zur Nichtanwendung vgl. § 51 Abs. 1 Satz 3 KAGB +++) (+++ § 53: Zur Nichtanwendung vgl. § 73 Abs. 1 Satz 2 WpIG +++)
 
 ### § 53a — Repräsentanzen von Instituten mit Sitz im Ausland
 
@@ -3822,6 +5643,8 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 
 9. § 17 des Finanzdienstleistungsaufsichtsgesetzes.
 
+Für die Tätigkeiten im Wege des grenzüberschreitenden Dienstleistungsverkehrs nach Absatz 1 Satz 1 und 2 gelten § 3 Absatz 1, sofern es sich um ein CRR-Kreditinstitut handelt, die §§ 18a, 23a, 37, 44 Absatz 1, 5, 6, 8 und 9 sowie die §§ 44c, 48u Absatz 1 und § 49 dieses Gesetzes und § 17 des Finanzdienstleistungsaufsichtsgesetzes entsprechend. Auf Betreiber eines multilateralen oder organisierten Handelssystems, die im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland einen Zugang anbieten, ist § 23a nicht anzuwenden.
+
 (4) Stellt die Aufsichtsbehörde fest, dass ein Unternehmen im Sinne des Absatzes 1 Satz 1 und 2 seinen Pflichten nach Absatz 3 oder der Verordnung (EU) Nr. 575/2013 nicht nachkommt oder dass es sehr wahrscheinlich ist, dass es diesen Verpflichtungen nicht nachkommen wird, unterrichtet die Aufsichtsbehörde unverzüglich die zuständigen Stellen des Herkunftsmitgliedstaates. Ergreifen die zuständigen Stellen des Herkunftsmitgliedstaates keine Maßnahmen oder erachtet die Aufsichtsbehörde die Maßnahme auf Grundlage der ihr von den zuständigen Stellen des Herkunftsmitgliedstaates übermittelten Informationen und Erkenntnissen als unzureichend, kann sie nach Unterrichtung der zuständigen Stellen des Herkunftsmitgliedstaates und der Europäischen Bankenaufsichtsbehörde die erforderlichen Maßnahmen ergreifen. Erforderlichenfalls kann sie die Durchführung neuer Geschäfte im Inland untersagen. Sind die zuständigen Stellen des Herkunftsmitgliedstaates mit den zu ergreifenden Maßnahmen nicht einverstanden, können sie die Angelegenheit nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 an die Europäische Bankenaufsichtsbehörde verweisen und diese um Unterstützung bitten.
 
 (5) In dringenden Fällen kann die Aufsichtsbehörde vor Einleitung des in Absatz 4 vorgesehenen Verfahrens die erforderlichen Maßnahmen anordnen, sofern der Herkunftsmitgliedstaat keine Sanierungsmaßnahmen im Sinne des Artikels 2 der Richtlinie 2001/24/EG des Europäischen Parlaments und des Rates vom 4. April 2001 über die Sanierung und Liquidation der Kreditinstitute (ABl. L 125 vom 5.5.2001, S. 15) erlassen hat. Sie hat die Europäische Kommission, die Europäische Bankenaufsichtsbehörde und die zuständigen Stellen des Herkunftsmitgliedstaates unverzüglich hiervon zu unterrichten. Diese Maßnahmen sind aufzuheben, wenn
@@ -3852,6 +5675,8 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 
 7. das Unternehmen in die Beaufsichtigung des Mutterunternehmens auf konsolidierter Basis einbezogen ist.
 
+Satz 1 gilt entsprechend für Tochterunternehmen von in Satz 1 genannten Unternehmen, Finanzholding-Gesellschaften, gemischten Finanzholding-Gesellschaften und gemischten Holdinggesellschaften, welche die vorgenannten Bedingungen erfüllen. Die Absätze 2 bis 6 gelten entsprechend.
+
 (7a) Ergreift die Aufsichtsbehörde Maßnahmen nach Absatz 4 oder Absatz 5, jeweils auch in Verbindung mit Absatz 7, sind diese schriftlich zu begründen und dem Institut bekanntzumachen.
 
 (7b) Ein CRR-Kreditinstitut mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums kann über eine Zweigniederlassung im Inland im Rahmen eines Auftrags als Verwahrstelle nach § 68 Absatz 2 und 3 Satz 3 des Kapitalanlagegesetzbuches oder § 80 Absatz 2 Nummer 1 und Absatz 6 Satz 1 des Kapitalanlagegesetzbuches die Tätigkeit der Kryptowertpapierregisterführung nach § 1 Absatz 1a Satz 2 Nummer 8 abweichend von § 32 ohne Erlaubnis der Aufsichtsbehörde ausüben, wenn die Zweigniederlassung das Kryptowertpapierregister ausschließlich für Anteile oder Aktien an Investmentvermögen führt, für die sie als Verwahrstelle beauftragt wurde.
@@ -3864,6 +5689,8 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 
 3. ihr eine gewisse Größe und Bedeutung gemessen an der Kundenzahl innerhalb des Banken- und Finanzsystems zukommt.
 
+Die Bundesanstalt kann von den Instituten nach Satz 1 alle Angaben verlangen, die für die Beurteilung nach Satz 4 erforderlich sind.
+
 (9) Haben die Bundesanstalt, die zuständige Stelle des Herkunftsmitgliedstaates sowie gegebenenfalls die für die Beaufsichtigung auf zusammengefasster Basis zuständige Stelle innerhalb von zwei Monaten nach Erhalt des Antrags keine einvernehmliche Entscheidung über die Einstufung der Zweigniederlassung als bedeutend getroffen, entscheidet die Bundesanstalt unter Berücksichtigung der Auffassungen und Vorbehalte der anderen zuständigen Stelle innerhalb von weiteren zwei Monaten selbst über die Einstufung einer Zweigniederlassung als bedeutend. Diese Entscheidung ist den anderen zuständigen Stellen schriftlich unter Angabe von Gründen mitzuteilen. Hat die Bundesanstalt oder eine zuständige Stelle in einem anderen Staat des Europäischen Wirtschaftsraums bis zum Ablauf der Zweimonatsfrist nach Satz 1 nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde um Hilfe ersucht, stellt die Bundesanstalt ihre Entscheidung nach Satz 1 bis zu einem Beschluss der Europäischen Bankenaufsichtsbehörde gemäß Artikel 19 Absatz 3 der Verordnung (EU) Nr. 1093/2010 zurück und entscheidet dann in Übereinstimmung mit einem solchen Beschluss. Nach Ablauf der Zweimonatsfrist oder nachdem eine gemeinsame Entscheidung getroffen wurde, kann die Europäische Bankenaufsichtsbehörde nicht mehr um Hilfe ersucht werden.
 
 (10) Bei gemeinsamen Entscheidungen nach Artikel 113 Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 und bei Entscheidungen, die die zuständigen Behörden bei Fehlen einer gemeinsamen Entscheidung nach Artikel 113 Absatz 3 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 treffen, wird die Entscheidung der Stelle, die für die Beaufsichtigung auf zusammengefasster Basis zuständig ist, von der Bundesanstalt als verbindlich anerkannt und umgesetzt. Ist die Bundesanstalt auf Einzelinstitutsebene oder auf teilkonsolidierter Basis für die Beaufsichtigung von Tochterunternehmen eines EU-Mutterinstituts, einer EU-Mutterfinanzholding-Gesellschaft oder einer gemischten EU-Mutterfinanzholding-Gesellschaft zuständig, für deren Beaufsichtigung auf zusammengefasster Basis sie nicht zuständig ist, und kommt es in den Fällen des § 8a Absatz 3 Satz 1 Nummer 1 bis 4 innerhalb der viermonatigen Frist nach § 8a Absatz 4 Satz 1 nicht zu einer gemeinsamen Entscheidung aller zuständigen Stellen, so entscheidet die Bundesanstalt allein. Bei der Entscheidung berücksichtigt sie angemessen die Auffassungen und Vorbehalte der zuständigen Stelle, die die Aufsicht auf zusammengefasster Basis über die Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe ausübt; die Entscheidung muss der Risikobewertung und den Auffassungen und Vorbehalten Rechnung tragen, die innerhalb der viermonatigen Frist von den anderen zuständigen Stellen geäußert wurden. Hat die Bundesanstalt oder eine zuständige Stelle in einem anderen Staat des Europäischen Wirtschaftsraums bis zum Ablauf der Viermonatsfrist nach § 8a Absatz 4 Satz 1 nach Maßgabe des Artikels 19 der Verordnung (EU) Nr. 1093/2010 die Europäische Bankenaufsichtsbehörde um Hilfe ersucht, stellt die Bundesanstalt ihre Entscheidung nach Satz 2 bis zu dem Beschluss der Europäischen Bankenaufsichtsbehörde gemäß Artikel 19 Absatz 3 der Verordnung (EU) Nr. 1093/2010 zurück und entscheidet dann in Übereinstimmung mit einem solchen Beschluss. Nach Ablauf der Viermonatsfrist oder nachdem eine gemeinsame Entscheidung getroffen wurde, kann die Europäische Bankenaufsichtsbehörde nicht mehr um Hilfe ersucht werden. Die Bundesanstalt übersendet der zuständigen Stelle, die die Aufsicht auf zusammengefasster Basis über die Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe ausübt, die schriftliche Entscheidung unter Angabe der vollständigen Begründung. Wurde die Europäische Bankenaufsichtsbehörde angehört, berücksichtigt die Bundesanstalt deren Stellungnahme und begründet jede erhebliche Abweichung davon.
@@ -3872,15 +5699,403 @@ Ein Institut mit Sitz im Ausland darf eine Repräsentanz im Inland errichten ode
 
 (12) Wird der Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union wirksam, ohne dass bis zu diesem Zeitpunkt ein Austrittsabkommen im Sinne von Artikel 50 Absatz 2 Satz 2 des Vertrages über die Europäische Union in Kraft getreten ist, so kann die Bundesanstalt zur Vermeidung von Nachteilen für die Funktionsfähigkeit oder die Stabilität der Finanzmärkte anordnen, dass die Vorschriften der Absätze 1 bis 9 für einen Übergangszeitraum nach dem Austritt auf Unternehmen mit Sitz im Vereinigten Königreich Großbritannien und Nordirland, die zum Zeitpunkt des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union nach Absatz 1 im Inland über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs Bankgeschäfte betrieben oder Finanzdienstleistungen erbracht haben, ganz oder teilweise entsprechend anzuwenden sind. Dies gilt nur, soweit die Unternehmen nach dem Austritt Bankgeschäfte betreiben oder Finanzdienstleistungen erbringen, die in engem Zusammenhang mit zum Zeitpunkt des Austritts bestehenden Verträgen stehen. Der im Zeitpunkt des Austritts beginnende Übergangszeitraum darf eine Dauer von 21 Monaten nicht überschreiten. Die Anordnung kann auch durch Allgemeinverfügung ohne vorherige Anhörung getroffen und öffentlich bekannt gegeben werden.
 
-### § 53c — Unternehmen mit Sitz in einem Drittstaat; Verordnungsermächtigung
+> (+++ § 53b Abs. 1 u. 3: Zur Anwendung vgl. § 53 Abs. 8 Satz 2 +++) (+++ § 53b Abs. 4, 5 u. 8 in der ab 1.1.2014 geltenden Fassung: Zur Anwendung ab 1.1.2015 vgl. § 64r Abs. 16 Satz 1 +++) (+++ § 53b Abs. 4, 5 u. 8 in der bis zum 31.12.2013 geltenden Fassung: Zur Weiteranwendung vgl. § 64r Abs. 16 Satz 2 +++) (+++ § 53b Abs. 7: Zur Geltung vgl. § 2 Abs. 2 +++) § 53b Abs. 3 Satz 3 Kursivdruck: IdF d. Art. 2 Nr. 31 Buchst. d DBuchst. bb G v. 10.12.2014 I 2091 mWv 19.12.2014 u. d. Art. 2 Nr. 25 Buchst. b G v. 2.11.2015 I 1864 mWv 6.11.2015 (abweichend vom Bundesgesetzblatt wurden wegen offensichtlicher Unrichtigkeit der Änderungsanweisung die Wörter "dieses Gesetzes und § und 17" durch die Wörter "dieses Gesetzes und § 17" ersetzt)
 
-(1) Das Bundesministerium der Finanzen wird ermächtigt, durch Rechtsverordnung
+### § 53c — Besondere Anforderungen an CRD-Drittstaatenzweigstellen
 
-1. zu bestimmen, daß die Vorschriften dieses Gesetzes über ausländische Unternehmen mit Sitz in einem anderen Staat des Europäischen Wirtschaftsraums auch auf Unternehmen mit Sitz in einem Drittstaat anzuwenden sind, soweit dies im Bereich des Niederlassungsrechts oder des Dienstleistungsverkehrs oder für die Aufsicht auf zusammengefaßter Basis auf Grund von Abkommen der Europäischen Union mit Drittstaaten erforderlich ist;
+(1) § 53 Absatz 1 ist auf eine Zweigstelle eines Unternehmens mit Sitz in einem Drittstaat ausschließlich nach Maßgabe der §§ 53ca bis 53cq anzuwenden, sofern, vorbehaltlich des Satzes 2, eine der folgenden Voraussetzungen vorliegt (CRD-Drittstaatenzweigstelle):
 
-2. die vollständige oder teilweise Anwendung der Vorschriften des § 53b unter vollständiger oder teilweiser Freistellung von den Vorschriften des § 53 auf Unternehmen mit Sitz in einem Drittstaat anzuordnen, wenn die Gegenseitigkeit gewährleistet ist unda)die Unternehmen in ihrem Sitzstaat in den von der Freistellung betroffenen Bereichen nach international anerkannten Grundsätzen beaufsichtigt werden,b)den Zweigniederlassungen der entsprechenden Unternehmen mit Sitz im Inland in diesem Staat gleichwertige Erleichterungen eingeräumt werden undc)die zuständigen Behörden des Sitzstaates zu einer befriedigenden Zusammenarbeit mit der Bundesanstalt bereit sind und dies auf der Grundlage einer Vereinbarung sichergestellt ist. die Unternehmen in ihrem Sitzstaat in den von der Freistellung betroffenen Bereichen nach international anerkannten Grundsätzen beaufsichtigt werden, den Zweigniederlassungen der entsprechenden Unternehmen mit Sitz im Inland in diesem Staat gleichwertige Erleichterungen eingeräumt werden und die zuständigen Behörden des Sitzstaates zu einer befriedigenden Zusammenarbeit mit der Bundesanstalt bereit sind und dies auf der Grundlage einer Vereinbarung sichergestellt ist.
+1. das Unternehmen wäre ein CRR-Kreditinstitut nach § 1 Absatz 3d, wenn es seinen Sitz in der Europäischen Union hätte, und die Zweigstelle erbringt mindestens eine der Tätigkeiten nach Anhang I Nummer 2 oder Nummer 6 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 oder
 
-(2) Ungeachtet der Regelungen des Absatzes 1 können Unternehmen mit Sitz in einem Drittstaat, die in das Register nach Artikel 48 der Verordnung (EU) Nr. 600/2014 eingetragen wurden, gegenüber geeigneten Gegenparteien und professionellen Kunden im Inland Wertpapierdienstleistungen im Sinne des § 2 Absatz 3 und 3a des Wertpapierhandelsgesetzes erbringen. In diesem Fall ist § 53b Absatz 1 und 3 entsprechend anzuwenden.
+2. die Zweigstelle erbringt eine der Tätigkeiten nach Anhang I Nummer 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024.
+
+Satz 1 gilt nicht, sofern die Zweigstelle lediglich Dienstleistungen nach Anhang I Abschnitt A der Richtlinie 2014/65/EU in der Fassung vom 23. Oktober 2024 oder Nebendienstleistungen wie die damit verbundene Entgegennahme von Einlagen oder die Gewährung von Krediten oder Darlehen für die Zwecke der Erbringung von Dienstleistungen im Rahmen der genannten Richtlinie erbringt.
+
+(2) Als Kopfunternehmen gilt das Unternehmen mit Sitz in einem Drittstaat, welches die CRD-Drittstaatenzweigstelle im Inland errichtet hat, sowie zwischengeschaltete oder oberste Mutterunternehmen dieses Unternehmens, sofern anwendbar.
+
+(3) § 53 Absatz 2a bis 6 findet entsprechende Anwendung.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53ca — Einstufung von CRD-Drittstaatenzweigstellen in Risikoklassen
+
+(1) Eine CRD-Drittstaatenzweigstelle gilt als CRD-Drittstaatenzweigstelle der Risikoklasse 1, sofern eine der folgenden Voraussetzungen erfüllt ist:
+
+1. der Gesamtwert der von der CRD-Drittstaatenzweigstelle verbuchten oder initiierten Vermögenswerte im Inland beträgt laut Meldung für den unmittelbar vorangegangenen jährlichen Berichtszeitraum nach den §§ 53ck und 53cl mindestens 5 Milliarden Euro;
+
+2. die zugelassenen Tätigkeiten der CRD-Drittstaatenzweigstelle umfassen die Entgegennahme von Einlagen oder anderen rückzahlbaren Geldern von Privatkunden im Sinne des § 67 Absatz 3 des Wertpapierhandelsgesetzes und der Betrag dieser Einlagen und anderen rückzahlbaren Gelder beträgt mindestens 5 Prozent der Gesamtverbindlichkeiten der Zweigstelle oder übersteigt 50 Millionen Euro oder
+
+3. die CRD-Drittstaatenzweigstelle ist keine qualifizierte CRD-Drittstaatenzweigstelle nach § 53cb.
+
+(2) Erfüllt eine CRD-Drittstaatenzweigstelle keine der Voraussetzungen nach Absatz 1, gilt sie als CRD-Drittstaatenzweigstelle der Risikoklasse 2.
+
+(3) Erfüllt eine CRD-Drittstaatenzweigstelle der Risikoklasse 1 keine Voraussetzung nach Absatz 1 mehr, gilt sie unverzüglich als CRD-Drittstaatenzweigstelle der Risikoklasse 2. Erfüllt eine CRD-Drittstaatenzweigstelle der Risikoklasse 2 eine der Voraussetzungen nach Absatz 1, so gilt sie nach Ablauf von vier Monaten ab dem Datum, zu dem sie diese Voraussetzung erfüllt hat, als CRD-Drittstaatenzweigstelle der Risikoklasse 1.
+
+(4) Die CRD-Drittstaatenzweigstelle hat der Bundesanstalt und der Deutschen Bundesbank einen Umstand nach Absatz 3 Satz 1 oder Satz 2 unverzüglich anzuzeigen.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cb — Qualifizierte CRD-Drittstaatenzweigstellen
+
+(1) Eine CRD-Drittstaatenzweigstelle gilt als qualifizierte CRD-Drittstaatenzweigstelle, wenn sämtliche der folgenden Voraussetzungen vorliegen:
+
+1. die im Sitzstaat des Kopfunternehmens gemäß dem dortigen Regulierungsrahmen für das Bankenwesen angewandten aufsichtsrechtlichen Standards und die Überwachung entsprechen mindestens den Anforderungen der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 und der Verordnung (EU) Nr. 575/2013;
+
+2. die für das Kopfunternehmen zuständigen Aufsichtsbehörden unterliegen Verschwiegenheitspflichten, die den Anforderungen des Titels VII Kapitel 1, Abschnitt II der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 mindestens gleichwertig sind, und
+
+3. der Sitzstaat des Kopfunternehmens ist nicht auf Grundlage des Artikels 9 der Richtlinie (EU) 2015/849 in der Delegierten Verordnung (EU) 2016/1675 als ein Drittstaat mit hohem Risiko aufgeführt, der in seinem nationalen System zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung strategische Mängel aufweist.
+
+(2) Die Bundesanstalt prüft nach Eingang eines Erlaubnisantrages das Vorliegen der Voraussetzungen nach Absatz 1 und § 53ca. Wird der betreffende Drittstaat nicht in dem öffentlichen Register der Europäischen Bankenaufsichtsbehörde über Drittstaaten und Drittstaatenaufsichtsbehörden nach Artikel 48b Absatz 4 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 geführt, fordert die Bundesanstalt die Europäische Kommission auf, den Regulierungsrahmen für das Bankenwesen und die Verschwiegenheitspflichten des Drittstaats für die Zwecke des Artikels 48b Absatz 2 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 zu bewerten, es sei denn, beim Sitzstaat des Kopfunternehmens handelt es sich um einen Drittstaat mit hohem Risiko nach Absatz 1 Nummer 3. Vor einer Bewertung durch die Europäische Kommission nach Satz 2 gilt die betreffende CRD-Drittstaatenzweigstelle als CRD-Drittstaatenzweigstelle der Risikoklasse 1.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cc — Voraussetzungen der Erlaubniserteilung
+
+(1) Eine CRD-Drittstaatenzweigstelle bedarf der schriftlichen oder elektronischen Erlaubnis der Bundesanstalt, wenn sie die in § 53c Absatz 1 Satz 1 genannten Dienstleistungen gewerbsmäßig oder in einem Umfang, der einen in kaufmännischer Weise eingerichteten Geschäftsbetrieb erfordert, im Inland erbringen will.
+
+(2) Die Bundesanstalt bemüht sich, vor Aufnahme der Tätigkeit der CRD-Drittstaatenzweigstelle Verwaltungsvereinbarungen oder andere Vereinbarungen mit den zuständigen Aufsichtsbehörden des Drittstaats zu schließen. Solche Vereinbarungen sollten sich auf die von der Europäischen Bankenaufsichtsbehörde gemäß Artikel 33 Absatz 5 der Verordnung (EU) Nr. 1093/2010 ausgearbeiteten Muster stützen. Die Bundesanstalt übermittelt der Europäischen Bankenaufsichtsbehörde unverzüglich Informationen über etwaige Verwaltungs- und sonstige Vereinbarungen, die mit den zuständigen Aufsichtsbehörden eines Drittstaats geschlossen wurden.
+
+(3) § 32 Absatz 1 Satz 5 und 6 findet entsprechende Anwendung. Im Geschäftsplan nach § 32 Absatz 1 Satz 5 Nummer 5 sind die geplante Geschäftstätigkeit, die geplanten Dienstleistungen nach § 53c Absatz 1, die Organisationsstruktur und das Risikomanagement nach § 53cg darzulegen.
+
+(4) Die Erlaubnis kann nur erteilt werden, wenn sämtliche der folgenden Voraussetzungen vorliegen:
+
+1. die CRD-Drittstaatenzweigstelle erfüllt die regulatorischen Mindestanforderungen nach den §§ 53ce bis 53ch;
+
+2. die Tätigkeiten, für die eine Erlaubnis beantragt wird, werden von der Erlaubnis des Kopfunternehmens im Drittstaat abgedeckt und dort beaufsichtigt;
+
+3. die Aufsichtsbehörde im Drittstaat wurde über den Erlaubnisantrag unterrichtet und der Erlaubnisantrag einschließlich des Geschäftsplans wurde ihr vorgelegt;
+
+4. die Bundesanstalt ist für die Zwecke der Ausübung ihrer Aufsichtsaufgaben in der Lage, bei den für das Kopfunternehmen zuständigen Aufsichtsbehörden im Drittstaat auf alle erforderlichen Informationen über dieses Unternehmen zuzugreifen und Aufsichtstätigkeiten wirksam abzustimmen, insbesondere in Krisenzeiten oder Zeiten finanzieller Notlagen, die das Kopfunternehmen, seine Gruppe oder das Finanzsystem des Drittstaats betreffen, und
+
+5. es besteht kein begründeter Verdacht, dass die CRD-Drittstaatenzweigstelle für Zwecke der Geldwäsche oder Terrorismusfinanzierung genutzt wird oder dazu dienen soll, die Begehung solcher Straftaten zu erleichtern.
+
+Zur Bewertung des Vorliegens eines begründeten Verdachts nach Satz 1 Nummer 5 konsultiert die Bundesanstalt die gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Überwachung der Bekämpfung der Geldwäsche oder Terrorismusfinanzierung im Inland zuständige Behörde und holt vor der Erlaubniserteilung eine schriftliche oder elektronische Bestätigung über das Nichtvorliegen ein.
+
+(5) Die Tätigkeiten, für die der CRD-Drittstaatenzweigstelle eine Erlaubnis erteilt wird, dürfen nur im Inland ausgeübt werden. Dies gilt nicht für
+
+1. gruppeninterne Finanzierungstransaktionen mit anderen CRD-Drittstaatenzweigstellen des Kopfunternehmens und
+
+2. Dienstleistungen, die auf ausschließliche Veranlassung des Kunden oder der Gegenpartei erwirkt werden.
+
+Im Erlaubnisbescheid hat die Bundesanstalt auf das Verbot nach Satz 1 hinzuweisen und die grenzüberschreitende Anbietung und Ausübung dieser Tätigkeiten in anderen Mitgliedstaaten vorbehaltlich der Ausnahmen nach Satz 2 ausdrücklich zu untersagen.
+
+(6) Die Bundesanstalt kann beschließen, dass bis zum 10. Januar 2027 erteilte Erlaubnisse fortgelten, sofern die betroffenen CRD-Drittstaatenzweigstellen die Anforderungen nach den §§ 53ca bis 53cq erfüllen.
+
+(7) § 32 Absatz 2 und 3 bis 5 findet entsprechende Anwendung.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cd — Versagungs-, Erlöschens- und Aufhebungsgründe
+
+(1) Die Erlaubnis ist zu versagen, wenn
+
+1. die Voraussetzungen für die Erlaubniserteilung nach § 53cc Absatz 4 nicht vorliegen oder
+
+2. das Kopfunternehmen oder seine Gruppe nicht die Aufsichtsanforderungen erfüllt, die im betreffenden Drittstaat für das Kopfunternehmen oder die Gruppe gelten, oder der begründete Verdacht besteht, dass dieser Umstand innerhalb der nächsten zwölf Monate eintreten wird.
+
+Das Eintreten eines Umstands nach Satz 1 Nummer 2 ist der Bundesanstalt unverzüglich anzuzeigen.
+
+(2) Die Erlaubnis erlischt, wenn von ihr nicht innerhalb eines Jahres seit ihrer Erteilung Gebrauch gemacht wird. § 35 Absatz 1 Satz 2 findet entsprechende Anwendung.
+
+(3) Die Bundesanstalt kann die Erlaubnis außer nach den Vorschriften des Verwaltungsverfahrensgesetzes aufheben, wenn
+
+1. ein Versagungsgrund nach Absatz 1 vorliegt; die Anzeigepflicht gemäß Absatz 1 Satz 2 gilt entsprechend;
+
+2. der Geschäftsbetrieb, auf den sich die Erlaubnis bezieht, seit mehr als sechs Monaten nicht mehr ausgeübt worden ist;
+
+3. die Erlaubnis aufgrund falscher Angaben oder auf andere Weise unrechtmäßig erlangt wurde;
+
+4. eine oder mehrere Voraussetzungen oder Anforderungen, aufgrund derer die Erlaubnis erteilt wurde, nicht mehr erfüllt werden;
+
+5. die CRD-Drittstaatenzweigstelle keine Gewähr für die Erfüllung ihrer Verpflichtungen gegenüber ihren Gläubigern bietet, insbesondere für die Sicherheit der ihr von den Einlegern anvertrauten Vermögenswerte, oder
+
+6. der begründete Verdacht besteht, dass im Zusammenhang mit der CRD-Drittstaatenzweigstelle, dem Kopfunternehmen oder seiner Gruppe Geldwäsche oder Terrorismusfinanzierung stattfindet oder stattgefunden hat oder diese Straftaten versucht wurden oder ein diesbezüglich erhöhtes Risiko besteht.
+
+Zum Zwecke der Bewertung des Vorliegens eines Verdachts nach Satz 1 Nummer 6 konsultiert die Bundesanstalt die gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 für die Überwachung der Bekämpfung von Geldwäsche oder Terrorismusfinanzierung zuständige Behörde.
+
+(4) Die §§ 33 und 35 finden entsprechende Anwendung.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53ce — Kapitalausstattung
+
+(1) CRD-Drittstaatenzweigstellen haben jederzeit eine Mindestkapitalausstattung in folgender Höhe vorzuhalten:
+
+1. CRD-Drittstaatenzweigstelle der Risikoklasse 1: 2,5 Prozent der durchschnittlichen Verbindlichkeiten der drei unmittelbar vorangegangenen jährlichen Berichtszeiträume, im Fall einer neu zugelassenen CRD-Drittstaatenzweigstelle nach den Verbindlichkeiten zum Zeitpunkt der Erlaubniserteilung, gemäß Meldung nach den §§ 53ck und 53cl, mindestens jedoch 10 Millionen Euro;
+
+2. CRD-Drittstaatenzweigstelle der Risikoklasse 2: 0,5 Prozent der durchschnittlichen Verbindlichkeiten der drei unmittelbar vorangegangenen jährlichen Berichtszeiträume, im Fall einer neu zugelassenen CRD-Drittstaatenzweigstelle nach den Verbindlichkeiten zum Zeitpunkt der Erlaubniserteilung, gemäß Meldung nach den §§ 53ck und 53cl, mindestens jedoch 5 Millionen Euro.
+
+(2) Die Mindestkapitalausstattung nach Absatz 1 ist durch Vermögenswerte in Form der folgenden Instrumente vorzuhalten:
+
+1. Bargeld oder bargeldnahe Instrumente im Sinne des Artikels 4 Absatz 1 Nummer 60 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025,
+
+2. Schuldverschreibungen von Mitgliedstaaten der Europäischen Union oder deren Zentralbanken oder
+
+3. jedes andere Instrument, das der Zweigstelle uneingeschränkt und unmittelbar zur sofortigen Deckung von Risiken oder Verlusten zur Verfügung steht.
+
+(3) Die Instrumente nach Absatz 2 sind auf einem Abwicklungskonto bei einem CRR-Kreditinstitut im Inland, das nicht Teil der Gruppe des Kopfunternehmens ist, oder auf einem Abwicklungskonto bei der Deutschen Bundesbank nach deren Ermessen zu hinterlegen. Die Instrumente müssen für die Zwecke der Liquidation der CRD-Drittstaatenzweigstelle und im Fall der Abwicklung der CRD-Drittstaatenzweigstelle für die Zwecke des § 171 des Sanierungs- und Abwicklungsgesetzes zur Verfügung stehen.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cf — Liquiditätsanforderungen
+
+(1) Für CRD-Drittstaatenzweigstellen der Risikoklasse 1 gelten die Liquiditätsanforderungen nach Teil 6 Titel I der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 und der Delegierten Verordnung (EU) 2015/61 in der Fassung vom 10. Februar 2022.
+
+(2) CRD-Drittstaatenzweigstellen der Risikoklasse 2 halten jederzeit unbelastete liquide Aktiva in einem Volumen vor, das ausreicht, Liquiditätsabflüsse über einen Zeitraum von mindestens 30 Tagen zu decken. Die liquiden Aktiva sind dazu auf einem Konto bei der Bundesbank oder bei einem CRR-Kreditinstitut im Inland, das nicht Teil der Gruppe des Kopfunternehmens ist, zu hinterlegen.
+
+(3) Verbleiben nach der Verwendung zur Deckung von Liquiditätsabflüssen noch liquide Aktiva, so müssen diese für die Zwecke der Liquidation der CRD-Drittstaatenzweigstelle und im Fall der Abwicklung der CRD-Drittstaatenzweigstelle für die Zwecke des § 171 des Sanierungs- und Abwicklungsgesetzes zur Verfügung stehen.
+
+(4) Die Bundesanstalt kann qualifizierte CRD-Drittstaatenzweigstellen im Sinne des § 53cb von der Liquiditätsanforderung nach dieser Vorschrift ausnehmen.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cg — Interne Unternehmensführung und Risikomanagement
+
+(1) CRD-Drittstaatenzweigstellen haben zwei natürliche Personen mit Wohnsitz im Inland zu bestellen, die für den Geschäftsbereich der CRD-Drittstaatenzweigstelle zur Geschäftsführung und zur Vertretung des Unternehmens befugt sind. Solche Personen gelten als Geschäftsleiter. Sie sind zur Eintragung in das Handelsregister anzumelden.
+
+(2) CRD-Drittstaatenzweigstellen der Risikoklasse 1 haben folgende Anforderungen einzuhalten:
+
+1. § 24 Absatz 1 Nummer 1, 2, 14 bis 14b sowie Absatz 1a Nummer 3, 5 und 6, Absatz 1c und 1d in Verbindung mit der Rechtsverordnung gemäß § 24 Absatz 4;
+
+2. die §§ 18a, 24c, 25a Absatz 1, mit Ausnahme des Satzes 3 Nummer 2, Absatz 5 bis 5c in Verbindung mit der Rechtsverordnung gemäß Absatz 6, die §§ 25b, 25c Absatz 1, 3 und 4a, die §§ 25g bis 25k und 25m sowie § 26c Absatz 1 Satz 1 Nummer 2 bis 6 und Absatz 4 sowie
+
+3. § 25d Absatz 5 sowie Absatz 7 und 12 Satz 1 im Hinblick auf die Bestellung eines Vergütungskontrollausschusses nach Maßgabe des dortigen Absatzes 7 Satz 1, mit der Maßgabe, dass das Verwaltungs- oder Aufsichtsorgan des Kopfunternehmens als Verwaltungs- oder Aufsichtsorgan der CRD-Drittstaatenzweigstelle gilt.
+
+Die Bundesanstalt kann von der CRD-Drittstaatenzweigstelle der Risikoklasse 1 verlangen, einen Leitungsausschuss im Inland einzurichten, der eine angemessene Unternehmensführung der CRD-Drittstaatenzweigstelle sicherstellt.
+
+(3) CRD-Drittstaatenzweigstellen der Risikoklasse 2 haben die Anforderungen gemäß Absatz 2 Nummer 1 bis 3 mit Ausnahme des § 25c Absatz 4a Satz 1 Nummer 3 Buchstabe i einzuhalten. Sie können zudem die Risikocontrolling-Funktion und Compliance-Funktion mit anderen Funktionen oder Geschäftsbereichen zusammenlegen, sofern sich hieraus keine wesentlichen Interessenkonflikte ergeben. Abweichend von Satz 1 und 2 haben CRD-Drittstaatenzweigstellen der Risikoklasse 2 die Anforderungen nach Absatz 2 Nummer 1 bis 3 vollständig einzuhalten, wenn die Bundesanstalt dies von der CRD-Drittstaatenzweigstelle in Abhängigkeit von deren Größe und internen Organisation sowie Art, Umfang und Komplexität ihrer Tätigkeiten verlangt.
+
+(4) CRD-Drittstaatenzweigstellen haben Berichterstattungspflichten gegenüber dem Leitungsorgan des Kopfunternehmens festzulegen, die alle wesentlichen Risiken und Risikomanagementrichtlinien sowie deren Änderungen abdecken, ferner angemessene Informations- und Kommunikationstechnologiesysteme vorzuhalten und Kontrollen durchzuführen, um eine ordnungsgemäße Einhaltung dieser Richtlinien sicherzustellen. CRD-Drittstaatenzweigstellen haben die Vorgaben des Artikel 16 der Verordnung (EU) 2022/2554 in der Fassung vom 14. Dezember 2022 (Vereinfachter IKT-Risikomanagementrahmen) anzuwenden.
+
+(5) CRD-Drittstaatenzweigstellen haben ihre Auslagerungsvereinbarungen zu überwachen, zu verwalten und sicherzustellen, dass die Bundesanstalt und die Deutsche Bundesbank uneingeschränkten Zugang zu allen Informationen haben, die sie zur Ausübung ihrer Aufsichtsfunktion benötigen.
+
+(6) CRD-Drittstaatenzweigstellen, die Back-to-back-Geschäfte oder gruppeninterne Geschäfte tätigen, haben angemessene Ressourcen vorzuhalten, um ihr Gegenparteiausfallrisiko zu ermitteln und angemessen zu steuern, wenn wesentliche Risiken im Zusammenhang mit von den CRD-Drittstaatenzweigstellen gebuchten Vermögenswerten auf eine Gegenpartei übertragen werden.
+
+(7) Nimmt das Kopfunternehmen kritische oder wichtige Funktionen der CRD-Drittstaatenzweigstellen wahr, so hat es diese Funktionen im Einklang mit Regelungen der CRD-Drittstaatenzweigstelle oder gruppeninternen Regelungen wahrzunehmen. Der Bundesanstalt und der Deutschen Bundesbank ist Zugang zu allen Informationen zu gewähren, die sie zur Ausübung ihrer Aufsichtsfunktion benötigen.
+
+(8) Die Umsetzung und die laufende Einhaltung der Anforderungen der Absätze 1 und 4 bis 7 und der in den Absätzen 2 und 3 genannten Vorschriften sind jährlich durch einen Jahresabschlussprüfer im Rahmen der Jahresabschlussprüfung nach § 53ch Absatz 2 zu bewerten. Dieser hat der Bundesanstalt und der Deutschen Bundesbank einen Bericht mit seinen Feststellungen und Schlussfolgerungen vorzulegen. Für die Jahresabschlussprüfung gelten die §§ 26, 28 und 29 in Verbindung mit der Rechtsverordnung nach § 29 Absatz 4 entsprechend.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53ch — Buchungs- und Rechnungslegungsvorschriften
+
+(1) Eine CRD-Drittstaatenzweigstelle ist verpflichtet, im Einklang mit den nach Artikel 48h Absatz 4 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erlassenen technischen Regulierungsstandards über die von ihr betriebenen Geschäfte und über das ihrem Geschäftsbetrieb dienende Vermögen des Unternehmens gesondert Buch zu führen und gegenüber der Bundesanstalt und der Deutschen Bundesbank Rechnung zu legen. Die Vorschriften des Dritten Buches des Handelsgesetzbuchs über Handelsbücher gelten insoweit entsprechend. Auf der Passivseite der jährlichen Vermögensübersicht ist der Betrag des der CRD-Drittstaatenzweigstelle von dem Kopfunternehmen zur Verfügung gestellten Betriebskapitals und der Betrag der der CRD-Drittstaatenzweigstelle zur Verstärkung der eigenen Mittel belassenen Betriebsüberschüsse gesondert auszuweisen. Der Überschuss der Passivposten über die Aktivposten oder der Überschuss der Aktivposten über die Passivposten ist am Schluss der Vermögensübersicht ungeteilt und gesondert auszuweisen.
+
+(2) Die nach Absatz 1 für den Schluss eines jeden Geschäftsjahres aufzustellende Vermögensübersicht mit einer Aufwands- und Ertragsrechnung und einem Anhang gilt als Jahresabschluss nach § 26. Für die Prüfung des Jahresabschlusses gilt § 340k des Handelsgesetzbuchs entsprechend mit der Maßgabe, dass der Prüfer von den Geschäftsleitern gewählt und bestellt wird. Mit dem Jahresabschluss der CRD-Drittstaatenzweigstelle ist der Jahresabschluss des Kopfunternehmens für das gleiche Geschäftsjahr einzureichen.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53ci — Verpflichtung zur Gründung eines Tochterunternehmens
+
+(1) Die Bundesanstalt kann von einer CRD-Drittstaatenzweigstelle verlangen, eine Erlaubnis nach § 32 zu beantragen, insbesondere wenn
+
+1. die CRD-Drittstaatenzweigstelle eine der in § 53c Absatz 1 genannten Tätigkeiten mit Kunden oder Gegenparteien in anderen Mitgliedstaaten durchführt oder durchgeführt hat, unbeschadet der Ausnahmen nach § 53cc Absatz 5 Satz 2,
+
+2. die CRD-Drittstaatenzweigstelle die in § 10g Absatz 2 genannten Indikatoren für Systemrelevanz erfüllt oder nach Absatz 2 als systemrelevant bewertet wird und erhebliche Risiken für die Finanzstabilität der Europäischen Union oder der Bundesrepublik Deutschland darstellt,
+
+3. der Gesamtbetrag aller Vermögenswerte, die durch CRD-Drittstaatenzweigstellen derselben Drittstaatengruppe in der Europäischen Union gehalten werden, 40 Milliarden Euro erreicht oder überschreitet oder
+
+4. der Betrag der Vermögenswerte der CRD-Drittstaatenzweigstellen im Inland 10 Milliarden Euro erreicht oder überschreitet.
+
+Die Befugnis nach Satz 1 kann nach Anwendung von Maßnahmen nach § 53cj oder § 53co, falls anwendbar, ausgeübt werden oder wenn aus anderen als den in Satz 1 genannten Gründen nachgewiesen werden kann, dass die vorgenannten Maßnahmen nicht ausreichen würden, um den wesentlichen aufsichtlichen Bedenken Rechnung zu tragen.
+
+(2) Vor Ausübung der Befugnis nach Absatz 1 konsultiert die Bundesanstalt die Europäische Bankenaufsichtsbehörde, die Deutsche Bundesbank und die zuständigen Aufsichtsbehörden der Mitgliedstaaten, in denen die betreffende Drittstaatengruppe andere CRD-Drittstaatenzweigstellen oder Tochterinstitute errichtet hat. Für die Zwecke des Absatzes 1 Satz 1 Nummer 2 bis 4 und bei der Bewertung nach § 53cj berücksichtigt die Bundesanstalt folgende Indikatoren für die Beurteilung der Systemrelevanz der CRD-Drittstaatenzweigstellen:
+
+1. die Größe der CRD-Drittstaatenzweigstelle;
+
+2. die Komplexität der Struktur, der Organisation und des Geschäftsmodells der CRD-Drittstaatenzweigstelle;
+
+3. den Grad der Verflechtung der CRD-Drittstaatenzweigstelle mit dem Finanzsystem der Europäischen Union und des Mitgliedstaates, in dem sie errichtet ist;
+
+4. die Substituierbarkeit der Tätigkeiten, Dienstleistungen, Geschäfte oder der Finanzinfrastruktur, die von der CRD-Drittstaatenzweigstelle bereitgestellt wird;
+
+5. den Marktanteil der CRD-Drittstaatenzweigstelle in der Europäischen Union und im Inland in Bezug auf die gesamten Bankaktiva sowie auf die von ihr erbrachten Tätigkeiten und Dienstleistungen;
+
+6. die wahrscheinlichen Auswirkungen einer Aussetzung oder Einstellung der Geschäfte oder der gesamten Tätigkeiten der CRD-Drittstaatenzweigstelle auf die Liquidität des inländischen Finanzsystems oder die Zahlungs-, Clearing- und Abwicklungssysteme in der Europäischen Union und im Inland;
+
+7. die Rolle und Bedeutung der CRD-Drittstaatenzweigstelle für die Tätigkeiten, Dienstleistungen und Geschäfte der Drittstaatengruppe in der Europäischen Union und im Inland;
+
+8. die Rolle und Bedeutung der CRD-Drittstaatenzweigstelle im Kontext der Abwicklung und Liquidation auf der Grundlage von Informationen der Abwicklungsbehörde nach § 3 Absatz 1 des Sanierungs- und Abwicklungsgesetzes sowie
+
+9. den Umfang der Geschäfte der Drittstaatengruppe, die über CRD-Drittstaatenzweigstellen getätigt werden, im Verhältnis zu den Geschäften dieser Drittstaatengruppe, die über in der Europäischen Union und im Inland zugelassene Tochterinstitute getätigt werden.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cj — Bewertung der Systemrelevanz
+
+(1) CRD-Drittstaatenzweigstellen sind einer Beurteilung nach Absatz 2 zu unterziehen, wenn der Gesamtbetrag aller Vermögenswerte, die durch CRD-Drittstaatenzweigstellen derselben Drittstaatengruppe in der Europäischen Union gehalten werden, 40 Milliarden Euro erreicht oder überschreitet, und zwar bei Zugrundelegung entweder
+
+1. des Durchschnitts der drei unmittelbar vorangegangenen jährlichen Berichtszeiträume oder
+
+2. der absoluten Zahlen in mindestens drei der fünf unmittelbar vorangegangenen jährlichen Berichtszeiträume.
+
+Vermögenswerte, die von der CRD-Drittstaatenzweigstelle im Zusammenhang mit Zentralbankmarktgeschäften mit Zentralbanken des Europäischen Systems der Zentralbanken gehalten werden, bleiben bei der Berechnung außer Betracht.
+
+(2) Im Fall des Absatzes 1 bewertet die Bundesanstalt, ob die betreffende im Inland beaufsichtigte CRD-Drittstaatenzweigstelle systemrelevant und mit signifikanten Risiken für die Finanzstabilität der Europäischen Union oder der Bundesrepublik Deutschland verbunden ist. Hierzu berücksichtigt die Bundesanstalt, ob bei der betreffenden CRD-Drittstaatenzweigstelle die in den §§ 53ci und 10g Absatz 2 genannten Indikatoren für die Systemrelevanz erfüllt sind.
+
+(3) Die Bundesanstalt konsultiert im Rahmen der Bewertung nach Absatz 2 die Europäische Bankenaufsichtsbehörde und die Deutsche Bundesbank. Die Bundesanstalt konsultiert ferner die zuständigen Aufsichtsbehörden der Mitgliedstaaten, in denen die betreffende Drittstaatengruppe andere CRD-Drittstaatenzweigstellen oder Tochterinstitute eingerichtet hat, um die Risiken für die Finanzstabilität zu bewerten, die die im Inland beaufsichtigte CRD-Drittstaatenzweigstelle für die anderen betreffenden Mitgliedstaaten birgt. Die Bundesanstalt übermittelt der Europäischen Bankenaufsichtsbehörde, der Deutschen Bundesbank sowie den Aufsichtsbehörden nach Satz 2 ihre begründete Bewertung der Systemrelevanz nach Absatz 2. Stimmen die Aufsichtsbehörden nach Satz 2 der Bewertung nicht zu, bemüht sich die Bundesanstalt mit Unterstützung der Europäischen Bankenaufsichtsbehörde, spätestens drei Monate nach dem Tag, an dem die Aufsichtsbehörden nach Satz 2 Einwände erhoben haben, einen Konsens über die Bewertung nach Absatz 2 und etwaige gezielte Anforderungen nach Absatz 4 zu erzielen. Nach Ablauf dieser Frist entscheidet die Bundesanstalt abschließend über die Bewertung der Systemrelevanz der betreffenden CRD-Drittstaatenzweigstelle im Inland und über etwaige gezielte Anforderungen nach Absatz 4.
+
+(4) Sofern dies zur Bewältigung der festgestellten Risiken angemessen ist, kann die Bundesanstalt die betreffende CRD-Drittstaatenzweigstelle im Inland gezielten Anforderungen unterwerfen, insbesondere kann sie
+
+1. die CRD-Drittstaatenzweigstelle auffordern, ihre Vermögenswerte oder Tätigkeiten so umzustrukturieren, dass sie nicht mehr systemrelevant im Sinne von Absatz 2 ist oder dass sie für die Finanzstabilität der Europäischen Union oder die Bundesrepublik Deutschland kein unangemessenes Risiko mehr darstellt, und
+
+2. der CRD-Drittstaatenzweigstelle zusätzliche Aufsichtsanforderungen auferlegen.
+
+Ist die Bundesanstalt der Auffassung, dass eine CRD-Drittstaatenzweigstelle systemrelevante Bedeutung hat, beschließt sie aber dennoch, keine der Befugnisse nach Satz 1 Nummer 1 oder nach § 53ci auszuüben, so übermittelt sie der Europäischen Bankenaufsichtsbehörde, der Deutschen Bundesbank sowie den Aufsichtsbehörden nach Absatz 3 Satz 2 eine begründete Mitteilung ihrer Entscheidung.
+
+(5) Wird die Bundesanstalt von einer ausländischen zuständigen Aufsichtsbehörde in Entsprechung zu Absatz 3 zur Bewertung einer ausländischen CRD-Drittstaatenzweigstelle konsultiert und stimmt die Bundesanstalt der Bewertung nicht zu, so unterrichtet sie die ausländische zuständige Aufsichtsbehörde innerhalb von zehn Arbeitstagen ab dem Tag des Eingangs der Bewertung hierüber. Die Bundesanstalt bemüht sich mit Unterstützung der Europäischen Bankenaufsichtsbehörde, einen Konsens über die Bewertung und etwaige gezielte Anforderungen nach Artikel 48j Absatz 4 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 zu erzielen. Nach Ablauf dieser Frist entscheidet die ausländische zuständige Aufsichtsbehörde abschließend über die Bewertung der Systemrelevanz der ausländischen CRD-Drittstaatenzweigstelle und über etwaige gezielte Anforderungen nach Artikel 48j Absatz 4 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53ck — Meldepflichten
+
+(1) CRD-Drittstaatenzweigstellen haben der Deutschen Bundesbank Folgendes zu übermitteln:
+
+1. Angaben zu den von der CRD-Drittstaatenzweigstelle im Einklang mit § 53ch verbuchten und von der CRD-Drittstaatenzweigstelle initiierten Vermögenswerten und Verbindlichkeiten, aufgeschlüsselt nach
+
+a) den größten erfassten Vermögenswerten und Verbindlichkeiten, aufgeschlüsselt nach Sektor und Art der Gegenpartei, insbesondere Risikopositionen der Finanzbranche;
+
+b) signifikanten Konzentrationen von Risikopositionen und Finanzierungsquellen in Bezug auf bestimmte Arten von Gegenparteien und
+
+c) bedeutenden internen Transaktionen mit dem Kopfunternehmen und Mitgliedern der Gruppe des Kopfunternehmens;
+
+2. Angaben zur Einhaltung der Anforderungen, die gemäß diesem Gesetz für CRD-Drittstaatenzweigstellen gelten oder ihnen auf Grundlage dieses Gesetzes auferlegt wurden,
+
+3. Angaben auf Ad-hoc-Basis zu den Einlagensicherungssystemen, die Einlegern der CRD-Drittstaatenzweigstelle im Einklang mit Artikel 15 Absatz 2 und 3 der Richtlinie 2014/49/EU in der Fassung vom 16. April 2014 zur Verfügung stehen, und
+
+4. Angaben zu zusätzlichen regulatorischen Anforderungen, die den CRD-Drittstaatenzweigstellen nach diesem Gesetz auferlegt werden.
+
+Für die Zwecke der Meldung der Informationen über die nach Satz 1 Nummer 1 verbuchten Vermögenswerte und Verbindlichkeiten wenden CRD-Drittstaatenzweigstellen die Vorschriften des Dritten Buches des Handelsgesetzbuchs an.
+
+(2) Zu ihrem Kopfunternehmen haben CRD-Drittstaatenzweigstellen die folgenden Angaben zu übermitteln:
+
+1. in regelmäßigen Abständen aggregierte Informationen über die Vermögenswerte und Verbindlichkeiten, die von den Tochterunternehmen und anderen CRD-Drittstaatenzweigstellen der Drittstaatengruppe im Europäischen Wirtschaftsraum gehalten oder verbucht werden,
+
+2. in regelmäßigen Abständen Informationen zur Einhaltung der geltenden Aufsichtsanforderungen auf Einzelbasis und konsolidierter Basis durch das Kopfunternehmen,
+
+3. auf Ad-hoc-Basis Informationen zu wesentlichen aufsichtlichen Überprüfungen und Bewertungen des Kopfunternehmens und zu einschlägigen Aufsichtsentscheidungen,
+
+4. die Sanierungspläne des Kopfunternehmens und die spezifischen Maßnahmen, die im Einklang mit diesen Plänen in Bezug auf die CRD-Drittstaatenzweigstellen ergriffen werden könnten, sowie alle nachfolgenden Aktualisierungen und Änderungen dieser Pläne,
+
+5. die Geschäftsstrategie des Kopfunternehmens in Bezug auf die CRD-Drittstaatenzweigstellen und alle nachfolgenden Änderungen dieser Strategie sowie
+
+6. die Dienstleistungen, die das Kopfunternehmen auf ausschließliche Veranlassung von Kunden oder Gegenparteien erbringt, die im Europäischen Wirtschaftsraum ansässig oder niedergelassen sind.
+
+(3) Die Bundesanstalt und die Deutsche Bundesbank können CRD-Drittstaatenzweigstellen zusätzliche Meldepflichten auferlegen, wenn sie die zusätzlichen Informationen für erforderlich halten, um einen umfassenden Überblick über die Geschäfte, Tätigkeiten oder die finanzielle Solidität der CRD-Drittstaatenzweigstellen oder ihres Kopfunternehmens zu erhalten oder um die Einhaltung der geltenden Rechtsvorschriften durch die CRD-Drittstaatenzweigstellen und das Kopfunternehmen zu überprüfen und sicherzustellen, dass die CRD-Drittstaatenzweigstellen diese Rechtsvorschriften einhalten.
+
+> (+++ §§ 53ck u. 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cl — Häufigkeit der Meldung
+
+(1) Die Meldepflichten nach § 53ck Absatz 3 müssen in einem angemessenen Verhältnis zur Einstufung der CRD-Drittstaatenzweigstelle in die Risikoklasse 1 oder 2 stehen.
+
+(2) Die in § 53ck genannten regulatorischen und finanziellen Informationen sind von CRD-Drittstaatenzweigstellen der Risikoklasse 1 mindestens halbjährlich und von den CRD-Drittstaatenzweigstellen der Risikoklasse 2 mindestens jährlich nach Maßgabe der technischen Durchführungsstandards auf der Grundlage des Artikels 48l Absatz 1 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 zu melden.
+
+(3) Die Bundesanstalt kann qualifizierte CRD-Drittstaatenzweigstellen nach § 53cb ganz oder teilweise von der Pflicht zur Meldung von Informationen über das Kopfunternehmen nach § 53ck Absatz 2 befreien, sofern sie die einschlägigen Informationen direkt von den Aufsichtsbehörden des betreffenden Drittstaates erhalten kann.
+
+> (+++ §§ 53ck u. 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cm — Aufsichtliches Prüfungsprogramm
+
+(1) Die Bundesanstalt kommt dem Titel VII der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 für die Zwecke der Beaufsichtigung von CRD-Drittstaatenzweigstellen nach.
+
+(2) Sie nimmt CRD-Drittstaatenzweigstellen in ihre Aufsichtsplanung auf.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cn — Aufsichtliche Überprüfung und Beurteilung
+
+(1) Die Bundesanstalt überprüft die Regelungen, Strategien, Verfahren und Mechanismen, die von CRD-Drittstaatenzweigstellen eingeführt wurden, um den für sie geltenden Bestimmungen dieses Gesetzes nachzukommen. Sie arbeitet hierbei mit der Deutschen Bundesbank nach Maßgabe des § 7 zusammen.
+
+(2) Sie bewertet auf der Grundlage der Überprüfung nach Absatz 1, ob die von den CRD-Drittstaatenzweigstellen eingeführten Regelungen, Strategien, Verfahren und Mechanismen sowie ihre Kapitalausstattung und Liquidität ein solides Management und eine solide Abdeckung ihrer wesentlichen Risiken sowie die Existenzfähigkeit der CRD-Drittstaatenzweigstelle gewährleisten.
+
+(3) Die Bundesanstalt führt die in den Absätzen 1 und 2 genannte Überprüfung und Bewertung im Einklang mit den Kriterien für die Anwendung des Grundsatzes der Verhältnismäßigkeit nach § 6b Absatz 4 durch. Insbesondere legt die Bundesanstalt Häufigkeit und Intensität der in Absatz 1 genannten Überprüfung fest, die in einem angemessenen Verhältnis zur Einstufung der CRD-Drittstaatenzweigstelle in die Risikoklasse 1 oder 2 steht und die Art, den Umfang und die Komplexität der Tätigkeiten der CRD-Drittstaatenzweigstelle berücksichtigt.
+
+(4) § 7b Absatz 2 Nummer 12 findet auf CRD-Drittstaatenzweigstellen entsprechende Anwendung. Die Meldung nach Satz 1 hat auch gegenüber der Behörde zu erfolgen, die für die Überwachung der CRD-Drittstaatenzweigstelle gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 zuständig ist. Besteht ein erhöhtes Risiko für Geldwäsche oder Terrorismusfinanzierung, so nehmen die Bundesanstalt und die Behörde nach Satz 2 Kontakt mit der Europäischen Bankenaufsichtsbehörde auf, um ihre gemeinsame Bewertung unverzüglich zu übermitteln. Die Bundesanstalt ergreift erforderlichenfalls Maßnahmen nach diesem Gesetz. Diese können auch die Aufhebung der Erlaubnis der CRD-Drittstaatenzweigstelle nach § 53cd Absatz 3 Satz 1 Nummer 6 umfassen.
+
+(5) Die Bundesanstalt, die zentralen Meldestellen und die Behörde, die gemäß der Richtlinie (EU) 2015/849 in der Fassung vom 31. Mai 2024 die CRD-Drittstaatenzweigstelle beaufsichtigt, arbeiten im Rahmen ihrer jeweiligen Zuständigkeiten eng zusammen und tauschen Informationen aus, die für dieses Gesetz von Relevanz sind, sofern diese Zusammenarbeit und dieser Informationsaustausch keine laufenden Untersuchungen, Ermittlungen oder Verfahren entsprechend dem Straf- oder Verwaltungsrecht beeinträchtigt. Beinhalten diese Informationen personenbezogene Daten im Sinne der Verordnung (EU) 2016/679, sind diese Informationen zu übermitteln, soweit sie für die Wahrnehmung von Aufgaben nach der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 erforderlich sind.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53co — Aufsichtsmaßnahmen
+
+(1) Die Bundesanstalt verlangt von CRD-Drittstaatenzweigstellen, frühzeitig die erforderlichen Maßnahmen zu ergreifen, um sicherzustellen, dass
+
+1. die CRD-Drittstaatenzweigstellen die Anforderungen einhalten, die für sie nach diesem Gesetz gelten, oder dass die Einhaltung dieser Anforderungen wiederhergestellt wird und
+
+2. die wesentlichen Risiken, denen die CRD-Drittstaatenzweigstelle ausgesetzt ist, solide und hinreichend abgedeckt und beherrscht werden und die CRD-Drittstaatenzweigstelle existenzfähig bleibt.
+
+(2) Für die Zwecke des Absatzes 1 kann die Bundesanstalt insbesondere verlangen, dass die CRD-Drittstaatenzweigstellen
+
+1. eine über die in § 53ce Absatz 1 festgelegten Mindestanforderungen hinausgehende, im Einklang mit den dortigen Absätzen 2 und 3 stehende Kapitalausstattung vorhalten oder andere zusätzliche Kapitalanforderungen erfüllen;
+
+2. zusätzlich zu den in § 53cf festgelegten Anforderungen weitere spezifische Liquiditätsanforderungen erfüllen; jegliche zusätzlichen liquiden Aktiva nach dieser Nummer müssen die in § 53cf festgelegten Anforderungen erfüllen;
+
+3. ihre Regelungen für Unternehmensführung, Risikomanagement und Buchungsregeln stärken;
+
+4. den Umfang ihrer Geschäfte oder der von ihr ausgeübten Tätigkeiten sowie die Gegenparteien dieser Tätigkeiten einschränken oder begrenzen;
+
+5. das mit ihren Tätigkeiten, Produkten und Systemen verbundene Risiko verringern, einschließlich ihrer Auslagerungstätigkeiten, und die Ausübung oder das Anbieten solcher Tätigkeiten oder Produkte einstellen;
+
+6. zusätzliche Meldepflichten im Einklang mit § 53ck Absatz 3 erfüllen oder die Häufigkeit der regelmäßigen Meldung erhöhen und
+
+7. Offenlegungen vornehmen.
+
+(3) Die Aufsichtsbefugnisse gemäß folgenden Vorschriften gelten entsprechend auch gegenüber CRD-Drittstaatenzweigstellen:
+
+1. § 3 Absatz 4 sowie die §§ 4, 6 bis 6b;
+
+2. die §§ 23 und 24c;
+
+3. § 25a Absatz 2, § 25b Absatz 4 und 4a, § 25c Absatz 4c und 5;
+
+4. § 25g Absatz 3, § 25h Absatz 2 Satz 3, Absatz 4 Satz 2, Absatz 5 und 7 Satz 2, § 25i Absatz 4;
+
+5. die §§ 30 und 31, 33a, 34 sowie die §§ 36 bis 39;
+
+6. die §§ 44 bis 45 und 45b bis 46b sowie
+
+7. die §§ 46b, 46g, 47 bis 48u und 50.
+
+Für die Anwendung des § 36 Absatz 1 gilt die CRD-Drittstaatenzweigstelle als juristische Person.
+
+(4) § 46d Absatz 1 Satz 2 und 3 gilt entsprechend.
+
+(5) Die Verpflichtungen nach § 44 Absatz 1 Satz 1 gegenüber der Bundesanstalt und der Deutschen Bundesbank zur Auskunft und Vorlage von Unterlagen gelten auch für das Kopfunternehmen, für die Mitglieder deren Organe und deren Beschäftigte. Wer nach Satz 1 zur Erteilung einer Auskunft verpflichtet ist, kann die Auskunft auf solche Fragen verweigern, deren Beantwortung ihn selbst oder einen der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten Angehörigen der Gefahr strafrechtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cp — Zusammenarbeit und Aufsichtskollegien
+
+(1) Die Bundesanstalt arbeitet eng mit den zuständigen Aufsichtsbehörden der Mitgliedstaaten zusammen, in denen die betreffende Drittstaatengruppe andere CRD-Drittstaatenzweigstellen oder Tochterinstitute eingerichtet hat, und tauscht mit ihnen Informationen aus. Sie schließt mit ihnen schriftliche Koordinierungs- und Kooperationsvereinbarungen im Sinne des § 8a Absatz 2.
+
+(2) Für die Zwecke des Absatzes 1 unterliegen CRD-Drittstaatenzweigstellen der Risikoklasse 1 entsprechend § 8e der Beaufsichtigung durch ein Aufsichtskollegium nach folgender Maßgabe:
+
+1. wurde in Bezug auf die Tochterinstitute einer Drittstaatengruppe bereits ein Aufsichtskollegium eingerichtet, so sind CRD-Drittstaatenzweigstellen der Risikoklasse 1 in den Zuständigkeitsbereich dieses Aufsichtskollegiums einzubeziehen;
+
+2. unterhält eine Drittstaatengruppe mehr als eine CRD-Drittstaatenzweigstelle der Risikoklasse 1 in mehr als einem Mitgliedstaat, aber keine Artikel 116 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 unterliegenden Tochterinstitute in der Europäischen Union, ist ein Aufsichtskollegium in Bezug auf diese CRD-Drittstaatenzweigstelle der Risikoklasse 1 einzurichten, und
+
+3. unterhält eine Drittstaatengruppe mehr als eine CRD-Drittstaatenzweigstelle der Risikoklasse 1 in mehr als einem Mitgliedstaat oder wenigstens eine CRD-Drittstaatenzweigstelle der Risikoklasse 1 und eine oder mehrere nicht Artikel 116 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024 unterliegende Tochterinstitute in der Europäischen Union, ist ein Aufsichtskollegium in Bezug auf diese CRD-Drittstaatenzweigstelle und Tochterinstitute einzurichten.
+
+(3) Die Bundesanstalt ist die federführende zuständige Behörde im Sinne des Artikels 48o Absatz 3 der Richtlinie 2013/36/EU in der Fassung vom 27. November 2024, wenn sie die Aufsichtsbehörde des Mitgliedstaats mit der im Hinblick auf den Gesamtwert der verbuchten Vermögenswerte größten CRD-Drittstaatenzweigstelle der Drittstaatengruppe ist. Die Bundesanstalt nimmt in diesem Fall für die Zwecke des Absatzes 2 Nummer 2 und 3 die Rolle entsprechend der Aufsichtsbehörde nach § 8e wahr, welche für die Aufsicht auf zusammengefasster Basis über eine Institutsgruppe, Finanzholding-Gruppe oder gemischte Finanzholding-Gruppe zuständig ist.
+
+(4) Das Aufsichtskollegium hat über die Aufgaben gemäß § 8e hinaus
+
+1. einen Bericht über die Struktur und die Tätigkeiten der Drittstaatengruppe in der Europäischen Union zu erstellen und diesen jährlich zu aktualisieren;
+
+2. Informationen über die Ergebnisse des in § 53cn genannten Prozesses der aufsichtlichen Überprüfung und Bewertung auszutauschen und
+
+3. sich um eine Angleichung der Anwendung der in § 53co genannten Aufsichtsbefugnisse und -maßnahmen zu bemühen.
+
+(5) Das Aufsichtskollegium hat erforderlichenfalls eine angemessene Koordinierung und Zusammenarbeit mit den einschlägigen Drittstaatenaufsichtsbehörden sicherzustellen.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
+
+### § 53cq — Meldung an die Europäische Bankenaufsichtsbehörde
+
+§ 2g Absatz 5 und § 7b Absatz 2 Nummer 1a sind auf CRD-Drittstaatenzweigstellen entsprechend anzuwenden.
+
+> (+++ §§ 53c bis 53cq mit Ausnahme von § 53cc Abs. 6 und §§ 53ck und 53cl: Zur Anwendung vgl. § 64c Abs. 5 +++)
 
 ### § 53d — Mutterunternehmen mit Sitz in einem Drittstaat
 
@@ -3962,9 +6177,15 @@ Eine zentrale Gegenpartei, der eine Zulassung nach Artikel 14 der Verordnung (EU
 
 3. eine Ergänzung der nach Absatz 1 bestehenden Anzeigepflichten durch die Erstattung von Sammelanzeigen und die Einreichung von Sammelaufstellungen,
 
+soweit dies zur Erfüllung der Aufgaben der Bundesanstalt erforderlich ist, insbesondere um einheitliche Unterlagen zur Beurteilung des von zentralen Gegenparteien durchgeführten Clearings zu erhalten. Das Bundesministerium der Finanzen kann diese Ermächtigung durch Rechtsverordnung auf die Bundesanstalt mit der Maßgabe übertragen, dass die Rechtsverordnung im Einvernehmen mit der Deutschen Bundesbank zu erlassen ist.
+
 > (+++ §§ 53e bis 53n: Zur Anwendung vgl. § 6 KfWV +++)
 
 ### § 53k — Auslagerung von Aktivitäten und Prozessen
+
+Soweit eine zentrale Gegenpartei eine Auslagerung gemäß Artikel 35 der Verordnung (EU) Nr. 648/2012 vornimmt, gilt § 25b Absatz 3 Satz 1 und 2 Absatz 4 entsprechend.
+
+> (+++ §§ 53e bis 53n: Zur Anwendung vgl. § 6 KfWV +++) § 53k Kursivdruck: IdF d. Art. 1 Nr. 88 G v. 28.8.2013 I 3395 mWv 1.1.2014 (Änderung wegen offensichtlicher Unrichtigkeit der Änderungsanweisung abweichend vom Bundesgesetzblatt nach dem Wort „gilt“ eingearbeitet)
 
 ### § 53l — Anordnungsbefugnis; Maßnahmen bei organisatorischen Mängeln
 
@@ -3978,7 +6199,7 @@ Eine zentrale Gegenpartei, der eine Zulassung nach Artikel 14 der Verordnung (EU
 
 > (+++ §§ 53e bis 53n: Zur Anwendung vgl. § 6 KfWV +++)
 
-### § 53m — Inhalt des Zulassungsantrags
+### § 53m — Inhalt des Zulassungsantrags; Anforderung von Unterlagen; Verzicht auf die Anhörung
 
 (1) Ein Antrag auf Zulassung als zentrale Gegenpartei im Inland nach den Artikeln 14 und 17 der Verordnung (EU) Nr. 648/2012 muss enthalten:
 
@@ -4004,6 +6225,16 @@ Eine zentrale Gegenpartei, der eine Zulassung nach Artikel 14 der Verordnung (EU
 
 (2) Die Bundesanstalt kann weitere Unterlagen verlangen, soweit diese für die Beurteilung des Zulassungsantrags erforderlich sind.
 
+(3) Die Bundesanstalt kann auf die Anhörung gemäß § 28 Absatz 1 des Verwaltungsverfahrensgesetzes verzichten, wenn sie
+
+1. Zulassungen gemäß Artikel 14 der Verordnung (EU) Nr. 648/2012,
+
+2. Genehmigungen von Zulassungserweiterungen gemäß Artikel 15, auch in Verbindung mit Artikel 17a, der Verordnung (EU) Nr. 648/2012 oder
+
+3. Genehmigungen und Validierungen gemäß Artikel 49, auch in Verbindung mit Artikel 49a, der Verordnung (EU) Nr. 648/2012
+
+mit Bedingungen oder Empfehlungen im Sinne der Verordnung (EU) Nr. 648/2012 versehen will.
+
 > (+++ §§ 53e bis 53n: Zur Anwendung vgl. § 6 KfWV +++)
 
 ### § 53n — Maßnahmen zur Verbesserung der Finanzmittel und der Liquidität einer nach der Verordnung (EU) Nr. 648/2012 zugelassenen zentralen Gegenpartei
@@ -4017,6 +6248,24 @@ Eine zentrale Gegenpartei, der eine Zulassung nach Artikel 14 der Verordnung (EU
 3. die Übermittlung eines Berichts über geeignete Maßnahmen zur Einhaltung der Einschussanforderungen, des Umfangs des Ausfallfonds, der anderen Finanzmittel, der Liquidität, der Anforderungen an die Sicherheiten und der Anlagepolitik, oder
 
 4. die Übermittlung eines Konzepts zur Abwendung einer möglichen Gefahrenlage entsprechend § 35 Absatz 2 Nummer 4 an die Bundesanstalt und die Deutsche Bundesbank.
+
+Die Annahme, dass die zentrale Gegenpartei die Anforderungen dauerhaft nicht erfüllen können wird, ist regelmäßig gerechtfertigt, wenn
+
+1. die Einschüsse
+
+a) mindestens an einem Tag in zwei Meldezeiträumen nach § 53j Absatz 1 innerhalb eines Kalenderjahres nicht ausreichend sind, um die Verluste mit mindestens 99 Prozent der Forderungsveränderungen in dem Zeithorizont zu decken, der nach Artikel 41 Absatz 1 der Verordnung (EU) Nr. 648/2012, auch in Verbindung mit technischen Regulierungsstandards nach dessen Absatz 5, bestimmt ist, oder
+
+b) nicht in vollem Umfang mindestens auf Tagesbasis alle Risiken gegenüber allen Clearingmitgliedern und den anderen zentralen Gegenparteien, mit denen Interoperabilitätsvereinbarungen bestehen, absichern,
+
+2. der Ausfallfonds in zwei Meldezeiträumen nach § 53j Absatz 1 innerhalb eines Kalenderjahres nicht die Mindesthöhe nach Artikel 42 Absatz 1 Satz 2 der Verordnung (EU) Nr. 648/2012 erreicht,
+
+3. der Ausfallfonds und die sonstigen Finanzmittel an zwei Meldestichtagen nach § 53j Absatz 1 innerhalb eines Kalenderjahres nicht zur Abdeckung eines Ausfalls der beiden nach Artikel 43 Absatz 2 der Verordnung (EU) Nr. 648/2012 bestimmten Clearingmitglieder ausreichen,
+
+4. die Kreditlinien oder ähnlichen Möglichkeiten, die zur Abdeckung des Liquiditätsbedarfs nach Artikel 44 Absatz 1 der Verordnung (EU) Nr. 648/2012, auch in Verbindung mit technischen Regulierungsstandards nach dessen Absatz 2, bestehen, an zwei Meldestichtagen nach § 53j Absatz 1 nicht ausreichen, um das Liquiditätsrisiko bezüglich des Ausfalls mindestens der beiden Clearingmitglieder abzudecken, gegenüber denen die zentrale Gegenpartei die höchsten offenen Positionen hat,
+
+5. die zentrale Gegenpartei in zwei Meldezeiträumen nach § 53j Absatz 1 jeweils mehr als 3 Prozent der Gesamtsicherheiten ohne Beachtung der Anforderungen nach Artikel 46 Absatz 1 der Verordnung (EU) Nr. 648/2012, auch in Verbindung mit technischen Regulierungsstandards nach dessen Absatz 3, entgegengenommen hat oder
+
+6. die zentrale Gegenpartei in zwei Meldezeiträumen nach § 53j Absatz 1 jeweils mehr als 3 Prozent der Gesamtsicherheiten ohne Beachtung der Anforderungen nach Artikel 47 Absatz 1 der Verordnung (EU) Nr. 648/2012, auch in Verbindung mit technischen Regulierungsstandards nach dessen Absatz 8, angelegt hat.
 
 (2) Die Bundesanstalt kann anstelle der Maßnahmen nach Absatz 1 Satz 1 oder zusammen mit diesen Maßnahmen nach Absatz 3 Satz 1 Nummer 1 bis 7 anordnen, wenn die Maßnahmen nach Absatz 1 Satz 1 keine ausreichende Gewähr dafür bieten, die Einhaltung der Anforderungen nach Artikel 41, 42, 43, 44, 46 oder 47 der Verordnung (EU) Nr. 648/2012, jeweils auch in Verbindung mit den zur näheren Ausgestaltung erlassenen technischen Regulierungsstandards nachhaltig zu sichern; insoweit ist Absatz 4 entsprechend anzuwenden.
 
@@ -4036,6 +6285,8 @@ Eine zentrale Gegenpartei, der eine Zulassung nach Artikel 14 der Verordnung (EU
 
 7. anordnen, dass die zentrale Gegenpartei darlegt, wie und in welchem Zeitraum sie ihre finanziellen Mittel oder ihre Liquidität nachhaltig wiederherstellen wird (Plan zur Restrukturierung der zentralen Gegenpartei) und der Bundesanstalt und der Deutschen Bundesbank regelmäßig über den Fortschritt dieser Maßnahmen zu berichten ist.
 
+Der Plan zur Restrukturierung nach Satz 1 Nummer 7 muss transparent, plausibel und begründet sein. In ihm sind konkrete Ziele, Zwischenziele und Fristen für die Umsetzung der dargelegten Maßnahmen zu benennen, die von der Bundesanstalt überprüft werden können. Die Bundesanstalt kann jederzeit Einsicht in den Plan zur Restrukturierung der zentralen Gegenpartei und die zugehörigen Unterlagen nehmen. Die Bundesanstalt kann die Änderung des Plans zur Restrukturierung der zentralen Gegenpartei verlangen und hierfür Vorgaben machen, wenn sie die angegebenen Ziele, Zwischenziele und Umsetzungsfristen für nicht ausreichend hält oder die zentrale Gegenpartei sie nicht einhält.
+
 (4) Die Bundesanstalt darf die in Absatz 3 bezeichneten Anordnungen erst treffen, wenn die zentrale Gegenpartei den Mangel nicht innerhalb einer von der Bundesanstalt zu bestimmenden Frist behoben hat. Soweit dies zur Verhinderung einer kurzfristig zu erwartenden Verschlechterung der finanziellen Mittel oder der Liquidität der zentralen Gegenpartei erforderlich ist oder bereits Maßnahmen nach Absatz 1 Satz 1 ergriffen wurden, sind solche Anordnungen auch ohne vorherige Androhung mit Fristsetzung zulässig. Beschlüsse über die Gewinnausschüttung sind insoweit nichtig, als sie einer Anordnung nach Absatz 3 widersprechen. Soweit Regelungen in Verträgen über Eigenmittelinstrumente einer Anordnung nach Absatz 3 widersprechen, können aus ihnen keine Rechte hergeleitet werden. Nach oder zusammen mit einer Untersagung der Auszahlung von variablen Vergütungsbestandteilen gemäß Absatz 3 Satz 1 Nummer 5 kann die Bundesanstalt anordnen, dass die Ansprüche auf Gewährung variabler Vergütungsbestandteile ganz oder teilweise erlöschen, wenn
 
 1. die zentrale Gegenpartei bei oder nach einer Untersagung der Auszahlung finanzielle Leistungen des Restrukturierungsfonds oder des Finanzmarktstabilisierungsfonds in Anspruch nimmt und, im Fall einer nachträglichen Anordnung, die Voraussetzungen für die Untersagung der Auszahlung bis zu diesem Zeitpunkt nicht weggefallen oder allein aufgrund dieser Leistungen weggefallen sind,
@@ -4043,6 +6294,14 @@ Eine zentrale Gegenpartei, der eine Zulassung nach Artikel 14 der Verordnung (EU
 2. bei oder nach einer Untersagung der Auszahlung eine Anordnung der Bundesanstalt nach Absatz 3 Satz 1 Nummer 1 bis 4, 6 oder 7 getroffen wird oder schon besteht oder
 
 3. bei oder nach einer Untersagung der Auszahlung Maßnahmen nach § 46 oder einer Abwicklungsanordnung im Sinne des § 77 des Sanierungs- und Abwicklungsgesetzes getroffen werden.
+
+Eine Anordnung nach Satz 5 darf insbesondere auch ergehen, wenn
+
+1. die Ansprüche auf Gewährung variabler Vergütungsbestandteile aufgrund solcher Regelungen eines Vergütungssystems einer zentralen Gegenpartei entstanden sind, die den aufsichtsrechtlichen Anforderungen der Verordnung (EU) Nr. 648/2012 an angemessene, transparente und auf eine nachhaltige Entwicklung der zentralen Gegenpartei ausgerichtete Vergütungssysteme widersprechen, oder
+
+2. anzunehmen ist, dass ohne die Gewährung finanzieller Leistungen des Restrukturierungsfonds oder des Finanzmarktstabilisierungsfonds die zentrale Gegenpartei nicht in der Lage gewesen wäre, die variablen Vergütungsbestandteile zu gewähren; ist anzunehmen, dass die zentrale Gegenpartei einen Teil der variablen Vergütungsbestandteile hätte gewähren können, sind die variablen Vergütungsbestandteile angemessen zu kürzen.
+
+Die Sätze 5 und 6 gelten nicht, soweit die Ansprüche auf Gewährung variabler Vergütung vor dem 16. Februar 2013 entstanden sind. Zentrale Gegenparteien müssen der Anordnungsbefugnis nach Absatz 3 Satz 1 Nummer 5 oder 6 und der Regelung in Satz 1 in entsprechenden vertraglichen Vereinbarungen mit ihren Geschäftsleitern und Mitarbeitern Rechnung tragen. Soweit vertragliche Vereinbarungen über die Gewährung einer variablen Vergütung einer Anordnung nach Absatz 3 Satz 1 Nummer 5 oder 6 entgegenstehen, können aus ihnen keine Rechte hergeleitet werden.
 
 (5) Beschlüsse über die Gewinnausschüttung sind auch insoweit nichtig, als sie einer Anordnung nach Artikel 45a Absatz 1 Buchstabe a der Verordnung (EU) Nr. 648/2012 widersprechen. Zentrale Gegenparteien müssen der Anordnungsbefugnis nach Artikel 45a Absatz 1 Buchstabe c der Verordnung (EU) Nr. 648/2012 in entsprechenden vertraglichen Vereinbarungen mit ihren Geschäftsleitern und Mitarbeitern Rechnung tragen.
 
@@ -4073,6 +6332,8 @@ Die Bundesanstalt kann unbeschadet der anderen Bestimmungen dieses Gesetzes gege
 2. der Erwerber, Veräußerer oder Zentralverwahrer seiner Pflicht nach Artikel 27 Absatz 7 und 8 der Verordnung (EU) Nr. 909/2014 zur vorherigen Unterrichtung der Bundesanstalt und der Deutschen Bundesbank nicht nachgekommen ist und diese Unterrichtung innerhalb einer von der Bundesanstalt gesetzten Frist nicht nachgeholt hat oder
 
 3. entgegen einer vollziehbaren Untersagung nach Artikel 27 Absatz 8 der Verordnung (EU) Nr. 909/2014 das Eigentumsrecht erworben oder veräußert oder der Anteil des Eigentumsrechts erhöht oder verringert worden ist.
+
+Im Falle einer Untersagung nach Satz 1 gelten § 2c Absatz 2 Satz 2 bis 9 und § 44b entsprechend.
 
 ## Abschnitt 6a: DLT-Pilotregelung nach der Verordnung (EU) 2022/858
 
@@ -4114,13 +6375,13 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 3. ohne Erlaubnis nach § 32 Absatz 1 Satz 1 erster Halbsatz ein Bankgeschäft betreibt oder eine Finanzdienstleistung erbringt.
 
-(1a) Ebenso wird bestraft, wer ohne Zulassung nach Artikel 14 Absatz 1 der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates vom 4. Juli 2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister (ABl. L 201 vom 27.7.2012, S. 1) eine Clearingdienstleistung erbringt.
+(2) Ebenso wird bestraft, wer ohne Zulassung nach Artikel 14 Absatz 1 der Verordnung (EU) Nr. 648/2012 in der Fassung vom 27. November 2024 eine Clearingdienstleistung erbringt.
 
-(1b) Ebenso wird bestraft, wer ohne die erforderliche Zulassung nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 eine Zentralverwahrertätigkeit ausübt.
+(3) Ebenso wird bestraft, wer ohne Zulassung nach Artikel 16 Absatz 1 der Verordnung (EU) Nr. 909/2014 in der Fassung vom 13. Dezember 2023 eine Zentralverwahrertätigkeit ausübt.
 
-(1c) Ebenso wird bestraft, wer ohne Zulassung nach Artikel 12 Absatz 1 der Verordnung (EU) 2020/1503 des Europäischen Parlaments und des Rates vom 7. Oktober 2020 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937 (ABl. L 347 vom 20.10.2020, S. 1) eine Schwarmfinanzierungsdienstleistung erbringt.
+(4) Ebenso wird bestraft, wer ohne Zulassung nach Artikel 12 Absatz 1 der Verordnung (EU) 2020/1503 in der Fassung vom 7. Oktober 2020 eine Schwarmfinanzierungsdienstleistung erbringt.
 
-(2) Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
+(5) Handelt der Täter in den Fällen der Absätze 1 bis 3 oder 4 fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
 > (+++ § 54 Abs. 1a: Zur Nichtanwendung vgl. § 64o Abs. 1 Satz 2 +++)
 
@@ -4154,29 +6415,111 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 ### § 56 — Bußgeldvorschriften
 
-(1) Ordnungswidrig handelt, wer einer vollziehbaren Anordnung nach § 36 Absatz 1 Satz 1, Absatz 2 oder Absatz 3 Satz 1 zuwiderhandelt.
+(1) Ordnungswidrig handelt, wer einer vollziehbaren Anordnung nach § 36 Absatz 1 Satz 1, Absatz 2 oder Absatz 3 Satz 1, § 53e erster Halbsatz, den §§ 53g, 53h, 53l Absatz 1 Satz 2 oder Absatz 2 oder nach § 53n Absatz 1 Satz 1, Absatz 2 erster Halbsatz, Absatz 3 Satz 1 oder 5 oder Absatz 4 Satz 5 oder 6 zuwiderhandelt.
 
 (1a) (weggefallen)
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1. entgegen a)§ 2c Absatz 1 Satz 1, 5, 6 oder Satz 7,b)§ 2c Absatz 3 Satz 1 oder Satz 4,c)§ 12a Absatz 1 Satz 3,d)§ 14 Absatz 1 Satz 1 erster Halbsatz, auch in Verbindung mit einer Rechtsverordnung nach § 22 Satz 1 Nummer 4, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 3,e)§ 15 Absatz 4 Satz 5,f)§ 24 Absatz 1 Nummer 1, 2, 4, 6, 8, 9, 12, 14, 14a, 14b, 15 bis 17 oder Nummer 19 oder Absatz 3d,g)§ 24 Absatz 1 Nummer 5 oder Nummer 7, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 5,h)§ 24 Absatz 1 Nummer 10, Absatz 1a oder Absatz 1b Satz 2,i)§ 24 Absatz 1c, 1d oder 1e,j)§ 24 Absatz 2a, 3 Satz 1 oder Absatz 3a Satz 1 Nummer 1 oder Nummer 2 oder Satz 2, jeweils auch in Verbindung mit Satz 5,k)§ 24 Absatz 3a Satz 1 Nummer 3,l)§ 24a Absatz 1 Satz 1, auch in Verbindung mit Absatz 3 Satz 1, Absatz 3a Satz 1, Absatz 3b Satz 1, Absatz 3c Satz 1, oder § 24a Absatz 4 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5,m)§ 28 Absatz 1 Satz 1 odern)§ 53a Satz 2 oder Satz 5,jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet, § 2c Absatz 1 Satz 1, 5, 6 oder Satz 7, § 2c Absatz 3 Satz 1 oder Satz 4, § 12a Absatz 1 Satz 3, § 14 Absatz 1 Satz 1 erster Halbsatz, auch in Verbindung mit einer Rechtsverordnung nach § 22 Satz 1 Nummer 4, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 3, § 15 Absatz 4 Satz 5, § 24 Absatz 1 Nummer 1, 2, 4, 6, 8, 9, 12, 14, 14a, 14b, 15 bis 17 oder Nummer 19 oder Absatz 3d, § 24 Absatz 1 Nummer 5 oder Nummer 7, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 5, § 24 Absatz 1 Nummer 10, Absatz 1a oder Absatz 1b Satz 2, § 24 Absatz 1c, 1d oder 1e, § 24 Absatz 2a, 3 Satz 1 oder Absatz 3a Satz 1 Nummer 1 oder Nummer 2 oder Satz 2, jeweils auch in Verbindung mit Satz 5, § 24 Absatz 3a Satz 1 Nummer 3, § 24a Absatz 1 Satz 1, auch in Verbindung mit Absatz 3 Satz 1, Absatz 3a Satz 1, Absatz 3b Satz 1, Absatz 3c Satz 1, oder § 24a Absatz 4 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5, § 28 Absatz 1 Satz 1 oder § 53a Satz 2 oder Satz 5,
+1. entgegen
 
-2. einer Rechtsverordnung nach a)§ 2c Absatz 1 Satz 3 oderb)einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnungzuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, § 2c Absatz 1 Satz 3 oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung
+a) § 2c Absatz 1 Satz 1, 5, 6 oder Satz 7,
+
+b) § 2c Absatz 3 Satz 1 oder Satz 4,
+
+c) § 2h Absatz 1 Satz 1, auch in Verbindung mit § 2h Absatz 2,
+
+d) § 2i Absatz 1 Satz 1,
+
+e) § 12a Absatz 1 Satz 3,
+
+f) § 14 Absatz 1 Satz 1 erster Halbsatz, auch in Verbindung mit einer Rechtsverordnung nach § 22 Satz 1 Nummer 4, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 3,
+
+g) § 15 Absatz 4 Satz 5,
+
+h) § 24 Absatz 1 Nummer 1, 2, 4, 6, 8, 9, 12, 14 bis 14b, 15 erster oder zweiter Halbsatz, Nummer 15a bis 17, 19 oder 20,
+
+i) § 24 Absatz 1 Nummer 5 oder Nummer 7, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 5,
+
+j) § 24 Absatz 1 Nummer 10, Absatz 1a oder Absatz 1b Satz 2,
+
+k) § 24 Absatz 1c, 1d oder 1e,
+
+l) § 24 Absatz 1f Satz 1, 2 oder 4,
+
+m) § 24 Absatz 2a Satz 1 oder Absatz 3 Satz 1,
+
+n) § 24 Absatz 3a Satz 1 Nummer 1 bis 4 erster oder zweiter Halbsatz, Nummer 5, 6 oder 7,
+
+o) § 24 Absatz 3a Satz 1 Nummer 8 erster oder zweiter Halbsatz oder Nummer 9,
+
+p) § 24 Absatz 3a Satz 2,
+
+q) § 24a Absatz 1 Satz 1, auch in Verbindung mit Absatz 3 Satz 1, Absatz 3a Satz 1, Absatz 3b Satz 1, Absatz 3c Satz 1, oder § 24a Absatz 4 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24a Absatz 5,
+
+r) § 28 Absatz 1 Satz 1 oder
+
+s) § 53a Satz 2 oder Satz 5,
+
+jeweils auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
+
+2. einer Rechtsverordnung nach
+
+a) § 2c Absatz 1 Satz 3 oder
+
+b) einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung
+
+zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
 2a. (weggefallen)
 
-3. einer vollziehbaren Anordnung nach a)§ 2c Absatz 1b Satz 1 oder Satz 3 oder Absatz 2 Satz 1,b)§ 6a Absatz 1,c)§ 10i Absatz 8 Satz 1 Nummer 1 oder § 10j Absatz 9 Satz 1 Nummer 1,d)§ 12a Absatz 2 Satz 1,e)§ 23 Absatz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 3,f)§ 25a Absatz 2 Satz 2,g)§ 25b Absatz 4 Satz 1,h)§ 25g Absatz 3,i)§ 25h Absatz 5,j)§ 26a Absatz 2 Satz 1,k)§ 45 Absatz 1, 2, 7 Satz 1 oder 2 oder Absatz 8 Satz 1, 2 oder 3,l)§ 45a Absatz 1 Satz 1,m)§ 45b Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Satz 2 oder Absatz 3, oder § 45b Absatz 1 Satz 1 Nummer 2 oder 3, jeweils auch in Verbindung mit Satz 2, odern)§ 46 Absatz 1 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,zuwiderhandelt, § 2c Absatz 1b Satz 1 oder Satz 3 oder Absatz 2 Satz 1, § 6a Absatz 1, § 10i Absatz 8 Satz 1 Nummer 1 oder § 10j Absatz 9 Satz 1 Nummer 1, § 12a Absatz 2 Satz 1, § 23 Absatz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 3, § 25a Absatz 2 Satz 2, § 25b Absatz 4 Satz 1, § 25g Absatz 3, § 25h Absatz 5, § 26a Absatz 2 Satz 1, § 45 Absatz 1, 2, 7 Satz 1 oder 2 oder Absatz 8 Satz 1, 2 oder 3, § 45a Absatz 1 Satz 1, § 45b Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Satz 2 oder Absatz 3, oder § 45b Absatz 1 Satz 1 Nummer 2 oder 3, jeweils auch in Verbindung mit Satz 2, oder § 46 Absatz 1 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+3. einer vollziehbaren Anordnung nach
+
+a) § 2c Absatz 1b Satz 1 oder Satz 3 oder Absatz 2 Satz 1,
+
+b) § 6a Absatz 1,
+
+c) § 10i Absatz 8 Satz 1 Nummer 1 oder § 10j Absatz 9 Satz 1 Nummer 1,
+
+d) § 12a Absatz 2 Satz 1,
+
+e) § 23 Absatz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 3,
+
+f) § 25a Absatz 2 Satz 2,
+
+g) § 25b Absatz 4 Satz 1,
+
+h) § 25g Absatz 3,
+
+i) § 25h Absatz 5,
+
+j) § 26a Absatz 2 Satz 1,
+
+k) § 45 Absatz 1, 2, 7 Satz 1 oder 2 oder Absatz 8 Satz 1, 2 oder 3,
+
+l) § 45a Absatz 1 Satz 1,
+
+m) § 45b Absatz 1 Satz 1 Nummer 1, auch in Verbindung mit Satz 2 oder Absatz 3, oder § 45b Absatz 1 Satz 1 Nummer 2 oder 3, jeweils auch in Verbindung mit Satz 2, oder
+
+n) § 46 Absatz 1 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+
+zuwiderhandelt,
 
 3a. entgegen § 2c Absatz 1b Satz 8 erster Halbsatz eine Beteiligung erwirbt oder erhöht,
 
-3b. ohne Zulassung nach § 2f Absatz 1 Satz 1 eine dort genannte Gesellschaft betreibt,
+3b. ohne Zulassung nach § 2f Absatz 1 Satz 1, auch in Verbindung mit Satz 2 Nummer 1, eine dort genannte Gesellschaft betreibt,
 
 3c. entgegen § 2f Absatz 2 Satz 1 Nummer 1 bis 3 oder Nummer 4 eine dort genannte Darstellung nicht richtig oder nicht vollständig beifügt,
 
-3d. einer vollziehbaren Anordnung nach § 2f Absatz 2 Satz 2 zuwiderhandelt oder
+3d. einer vollziehbaren Anordnung nach § 2f Absatz 2 Satz 2 zuwiderhandelt,
 
-3e. entgegen § 2f Absatz 5 Satz 2 eine Information nicht, nicht richtig oder nicht rechtzeitig übermittelt,
+3e. entgegen § 2f Absatz 4 Satz 2 eine dort genannte Information nicht richtig beifügt,
+
+3f. entgegen § 2f Absatz 5 Satz 2 eine Information nicht, nicht richtig oder nicht rechtzeitig übermittelt,
+
+3g. entgegen § 2i Absatz 7 eine geplante Spaltung oder Verschmelzung abschließt,
+
+3h. entgegen § 10a Absatz 8 Satz 1 Nummer 2 oder 3 das Vorhalten dort genannter Eigenmittel oder die Erfüllung einer dort genannten Liquiditätsanforderung nicht sicherstellt,
 
 4. entgegen § 10i Absatz 2 oder 3 Satz 3 Nummer 1 oder § 10j Absatz 2 oder 3 Satz 4 Nummer 1 eine Ausschüttung vornimmt,
 
@@ -4192,17 +6535,29 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 10. entgegen § 24c Absatz 1 Satz 5, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 6, nicht gewährleistet, dass die Bundesanstalt Daten jederzeit automatisiert abrufen kann,
 
-11. entgegen a)§ 25 Absatz 1 Satz 1 oder Satz 2 oder Absatz 2 Satz 1 oder Satz 2, jeweils in Verbindung mit einer Rechtsverordnung nach Absatz 3 Satz 1, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 6, oderb)§ 26 Absatz 1 Satz 1, 3 oder 4 oder Absatz 3eine Finanzinformation, eine Risikotragfähigkeitsinformation, einen Jahresabschluss, einen Lagebericht, einen Prüfungsbericht, einen Konzernabschluss oder einen Konzernlagebericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht, § 25 Absatz 1 Satz 1 oder Satz 2 oder Absatz 2 Satz 1 oder Satz 2, jeweils in Verbindung mit einer Rechtsverordnung nach Absatz 3 Satz 1, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 6, oder § 26 Absatz 1 Satz 1, 3 oder 4 oder Absatz 3
+11. entgegen
 
-11a. entgegen § 25g Absatz 2 nicht über interne Verfahren und Kontrollsysteme verfügt, die die Einhaltung der Pflichten nach der Verordnung nach § 25g Absatz 1 Nummer 1 gewährleisten,
+a) § 25 Absatz 1 Satz 1 oder Satz 2 oder Absatz 2 Satz 1 oder Satz 2, jeweils in Verbindung mit einer Rechtsverordnung nach Absatz 3 Satz 1, jeweils auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 6, oder
 
-11b. entgegen § 25h Absatz 2 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 7, ein dort genanntes Datenverarbeitungssystem nicht betreibt,
+b) § 26 Absatz 1 Satz 1, 3 oder 4 oder Absatz 3
 
-11c. entgegen § 25h Absatz 3 Untersuchungen nicht vornimmt,
+eine Finanzinformation, eine Risikotragfähigkeitsinformation, einen Jahresabschluss, einen Lagebericht, einen Prüfungsbericht, einen Konzernabschluss oder einen Konzernlagebericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig einreicht,
 
-11d. entgegen § 25i Absatz 1 die Sorgfaltspflichten nach § 10 Absatz 1 des Geldwäschegesetzes nicht erfüllt,
+11a. entgegen § 25a Absatz 5 Satz 2 die variable Vergütung nicht bei maximal 100 Prozent hält,
 
-11e. (weggefallen)
+11b. entgegen § 25a Absatz 5b Satz 4 eine Mitteilung nicht oder nicht rechtzeitig macht,
+
+11c. entgegen § 25a Absatz 5c einen dort genannten Antrag nicht oder nicht rechtzeitig stellt,
+
+11d. entgegen § 25d Absatz 12 Satz 2 oder 3 ein dort genanntes Mitglied nicht bestellt,
+
+11e. entgegen § 25g Absatz 2 nicht über interne Verfahren und Kontrollsysteme verfügt, die die Einhaltung der Pflichten nach der Verordnung nach § 25g Absatz 1 Nummer 1 gewährleisten,
+
+11f. entgegen § 25h Absatz 2 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 7, ein dort genanntes Datenverarbeitungssystem nicht betreibt,
+
+11g. entgegen § 25h Absatz 3 Untersuchungen nicht vornimmt,
+
+11h. entgegen § 25i Absatz 1 die Sorgfaltspflichten nach § 10 Absatz 1 des Geldwäschegesetzes nicht erfüllt,
 
 12. entgegen § 25m Nummer 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8, eine Korrespondenzbeziehung oder eine sonstige Geschäftsbeziehung mit einer Bank-Mantelgesellschaft aufnimmt oder fortführt,
 
@@ -4210,9 +6565,27 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 14. einer vollziehbaren Auflage nach § 32 Absatz 2 Satz 1 zuwiderhandelt,
 
-15. entgegen a)§ 44 Absatz 1 Satz 1, auch in Verbindung mit § 44 Absatz 1 Satz 7, § 44b Absatz 1 Satz 1 oder 3 oder § 53b Absatz 3 Satz 1 Nummer 8,b)§ 44 Absatz 2 Satz 1 oderc)§ 44c Absatz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt, § 44 Absatz 1 Satz 1, auch in Verbindung mit § 44 Absatz 1 Satz 7, § 44b Absatz 1 Satz 1 oder 3 oder § 53b Absatz 3 Satz 1 Nummer 8, § 44 Absatz 2 Satz 1 oder § 44c Absatz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+15. entgegen
 
-16. entgegen a)§ 44 Absatz 1 Satz 6, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,b)§ 44 Absatz 2 Satz 5, Absatz 4 Satz 6, Absatz 5 Satz 10, Absatz 6 Satz 3 oder Absatz 7 Satz 5,c)§ 44b Absatz 2 Satz 2, Absatz 4 Satz 3 oder Absatz 5 Satz 3 oderd)§ 44c Absatz 5 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,eine Maßnahme nicht duldet, § 44 Absatz 1 Satz 6, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8, § 44 Absatz 2 Satz 5, Absatz 4 Satz 6, Absatz 5 Satz 10, Absatz 6 Satz 3 oder Absatz 7 Satz 5, § 44b Absatz 2 Satz 2, Absatz 4 Satz 3 oder Absatz 5 Satz 3 oder § 44c Absatz 5 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+a) § 44 Absatz 1 Satz 1, auch in Verbindung mit § 44 Absatz 1 Satz 7, § 44b Absatz 1 Satz 1 oder 3 oder § 53b Absatz 3 Satz 1 Nummer 8,
+
+b) § 44 Absatz 2 Satz 1 oder
+
+c) § 44c Absatz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+
+eine Auskunft nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erteilt oder eine Unterlage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
+
+16. entgegen
+
+a) § 44 Absatz 1 Satz 6, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+
+b) § 44 Absatz 2 Satz 5, Absatz 4 Satz 6, Absatz 5 Satz 10, Absatz 6 Satz 3 oder Absatz 7 Satz 5,
+
+c) § 44b Absatz 2 Satz 2, Absatz 4 Satz 3 oder Absatz 5 Satz 3 oder
+
+d) § 44c Absatz 5 Satz 1, auch in Verbindung mit § 53b Absatz 3 Satz 1 Nummer 8,
+
+eine Maßnahme nicht duldet,
 
 17. entgegen § 44 Absatz 7 Satz 1 eine dort genannte Maßnahme nicht oder nicht rechtzeitig vornimmt,
 
@@ -4480,7 +6853,17 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 (4g) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 1286/2014 in der Fassung vom 13. Dezember 2023 verstößt, indem er vorsätzlich oder leichtfertig
 
-1. entgegen a)Artikel 5 Absatz 1,b)Artikel 5 Absatz 1 in Verbindung mit Artikel 6,c)Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2 oderd)Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3ein Basisinformationsblatt nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abfasst oder veröffentlicht, Artikel 5 Absatz 1, Artikel 5 Absatz 1 in Verbindung mit Artikel 6, Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2 oder Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3
+1. entgegen
+
+a) Artikel 5 Absatz 1,
+
+b) Artikel 5 Absatz 1 in Verbindung mit Artikel 6,
+
+c) Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 2 oder
+
+d) Artikel 5 Absatz 1 in Verbindung mit Artikel 8 Absatz 1 bis 3
+
+ein Basisinformationsblatt nicht, nicht richtig, nicht vollständig, nicht rechtzeitig oder nicht in der vorgeschriebenen Weise abfasst oder veröffentlicht,
 
 2. entgegen Artikel 5 Absatz 1 in Verbindung mit Artikel 7 Absatz 1 ein Basisinformationsblatt nicht in der vorgeschriebenen Weise abfasst oder übersetzt,
 
@@ -4494,7 +6877,13 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 7. entgegen Artikel 9 Satz 2 die erforderlichen Hinweise in Werbematerialien nicht, nicht richtig oder nicht vollständig aufnimmt,
 
-8. entgegen a)Artikel 13 Absatz 1, 3 und 4 oderb)Artikel 14ein Basisinformationsblatt nicht oder nicht rechtzeitig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt, Artikel 13 Absatz 1, 3 und 4 oder Artikel 14
+8. entgegen
+
+a) Artikel 13 Absatz 1, 3 und 4 oder
+
+b) Artikel 14
+
+ein Basisinformationsblatt nicht oder nicht rechtzeitig oder nicht in der vorgeschriebenen Weise zur Verfügung stellt,
 
 9. entgegen Artikel 19 Buchstabe a ein dort genanntes Verfahren oder eine dort genannte Vorkehrung nicht vorsieht oder
 
@@ -4502,9 +6891,9 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 (4h) Ordnungswidrig handelt, wer vorsätzlich oder leichtfertig
 
-1. entgegen § 25e Satz 1 nicht durch entsprechende Maßnahmen sicherstellt, dass ein vertraglich gebundener Vermittler die dort geforderten Anforderungen fortlaufend erfüllt,
+1. entgegen § 25e Absatz 4 Satz 1 nicht durch entsprechende Maßnahmen sicherstellt, dass ein vertraglich gebundener Vermittler die dort geforderten Anforderungen fortlaufend erfüllt,
 
-2. entgegen § 25e Satz 2 danach erforderliche Nachweise nicht oder nicht für die gesetzlich vorgesehene Dauer aufbewahrt,
+2. entgegen § 25e Absatz 4 Satz 2 danach erforderliche Nachweise nicht oder nicht für die gesetzlich vorgesehene Dauer aufbewahrt,
 
 3. (weggefallen)
 
@@ -4517,6 +6906,12 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 7. entgegen § 32 Absatz 1 Satz 5, auch in Verbindung mit einer Rechtsverordnung nach § 24 Absatz 4 Satz 1 oder 3, eine dort genannte Angabe, einen dort genannten Nachweis, einen dort genannten Geschäftsplan oder einen dort genannten Jahres- oder Konzernabschluss nicht richtig oder nicht vollständig beifügt.
 
 (4i) Zuwiderhandlungen gegen die Verordnung (EU) 2019/1238 in der Fassung vom 13. Dezember 2023 durch Personen im Anwendungsbereich dieses Gesetzes können nach § 120a des Wertpapierhandelsgesetzes geahndet werden.
+
+(4j) Ordnungswidrig handelt, wer
+
+1. ein Bankgeschäft betreibt, ohne die in Artikel 92 Absatz 1 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 genannten Eigenmittelanforderungen zu erfüllen, oder
+
+2. ein Bankgeschäft betreibt und hierbei wiederholt liquide Aktiva nicht in der in Artikel 412 Absatz 1 Satz 1 der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 genannten Höhe hält.
 
 (5) Ordnungswidrig handelt, wer gegen die Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 oder gegen § 1a in Verbindung mit der Verordnung (EU) Nr. 575/2013 in der Fassung vom 17. Juni 2025 verstößt, indem er vorsätzlich oder fahrlässig
 
@@ -4558,13 +6953,21 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 17. entgegen Artikel 396 Absatz 1 Satz 1 den Forderungswert nicht, nicht richtig, nicht vollständig oder nicht unverzüglich meldet,
 
-18. entgegen Artikel 412 Absatz 1 Satz 1 wiederholt oder fortgesetzt liquide Aktiva in der dort bezeichneten Höhe nicht hält,
+18. (weggefallen)
 
 19. entgegen Artikel 413 Absatz 1 wiederholt oder fortgesetzt stabile Instrumente der Refinanzierung in der dort bezeichneten Höhe nicht hält,
 
 20. entgegen Artikel 414 Satz 1 erster Halbsatz die Nichteinhaltung oder das erwartete Nichteinhalten der Anforderungen nicht, nicht richtig, nicht vollständig oder nicht unverzüglich mitteilt,
 
 21. entgegen Artikel 414 Satz 1 zweiter Halbsatz einen Plan nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
+
+21a. entgegen Artikel 428b Absatz 1 Satz 2 die strukturelle Liquiditätsquote nicht richtig berechnet,
+
+21b. entgegen Artikel 428b Absatz 2 die strukturelle Liquiditätsquote nicht bei mindestens der dort genannten Höhe hält,
+
+21c. entgegen Artikel 428b Absatz 4 die strukturelle Liquiditätsquote nicht richtig berechnet oder nicht richtig überwacht,
+
+21d. entgegen Artikel 429 Absatz 1 die Verschuldungsquote nicht richtig berechnet,
 
 22. entgegen Artikel 430 Absatz 1 Unterabsatz 1 Buchstabe a und Absatz 2 über die Verpflichtungen nach Artikel 92 nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig Meldung erstattet,
 
@@ -4576,6 +6979,8 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 26. entgegen Artikel 430 Absatz 1 Unterabsatz 1 Buchstabe e die genannten Daten nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
+26a. entgegen Artikel 430a Absatz 1 in Verbindung mit Artikel 430a Absatz 2 eine Meldung nicht, nicht richtig oder nicht vollständig macht,
+
 27. entgegen Artikel 431 Absatz 1 die dort bezeichneten Informationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig veröffentlicht,
 
 28. entgegen Artikel 431 Absatz 2 die in den dort bezeichneten Genehmigungen enthaltenen Informationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig offenlegt,
@@ -4583,6 +6988,8 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 29. entgegen Artikel 431 Absatz 3 Unterabsatz 3 Satz 2 und 3 die dort genannten Informationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig veröffentlicht oder
 
 30. entgegen Artikel 451 Absatz 1 die dort genannten Informationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig offenlegt.
+
+Die Bestimmungen des Satzes 1 gelten auch für ein Kreditinstitut oder Finanzdienstleistungsinstitut im Sinne des § 1a.
 
 (5a) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig ein höheres als in Artikel 3 Absatz 1 oder in Artikel 4 Satz 1 der Verordnung (EU) 2015/751 in der Fassung vom 29. April 2015 genanntes Interbankenentgelt erhebt.
 
@@ -4612,7 +7019,13 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 (5e) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2022/2554 in der Fassung vom 14. Dezember 2022 verstößt, indem er vorsätzlich oder fahrlässig
 
-1. einer vollziehbaren Anordnung nach a)Artikel 6 Absatz 5 Satz 3, Artikel 28 Absatz 3 Unterabsatz 4 oder Artikel 42 Absatz 6 Satz 1 oderb)Artikel 16 Absatz 2 Satz 3 oder Artikel 26 Absatz 1 Satz 2zuwiderhandelt, Artikel 6 Absatz 5 Satz 3, Artikel 28 Absatz 3 Unterabsatz 4 oder Artikel 42 Absatz 6 Satz 1 oder Artikel 16 Absatz 2 Satz 3 oder Artikel 26 Absatz 1 Satz 2
+1. einer vollziehbaren Anordnung nach
+
+a) Artikel 6 Absatz 5 Satz 3, Artikel 28 Absatz 3 Unterabsatz 4 oder Artikel 42 Absatz 6 Satz 1 oder
+
+b) Artikel 16 Absatz 2 Satz 3 oder Artikel 26 Absatz 1 Satz 2
+
+zuwiderhandelt,
 
 2. entgegen Artikel 19 Absatz 4 dort genannte Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig vorlegt,
 
@@ -4620,21 +7033,29 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 
 4. entgegen Artikel 28 Absatz 3 Unterabsatz 3 einen Bericht nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-5. entgegen Artikel 28 Absatz 3 Unterabsatz 5 die Behörde a)über eine geplante vertragliche Vereinbarung bis zum Abschluss einer solchen Vereinbarung,b)unverzüglich über den Fall, dass eine Funktion kritisch oder wichtig geworden ist,nicht, nicht richtig oder nicht vollständig unterrichtet oder über eine geplante vertragliche Vereinbarung bis zum Abschluss einer solchen Vereinbarung, unverzüglich über den Fall, dass eine Funktion kritisch oder wichtig geworden ist,
+5. entgegen Artikel 28 Absatz 3 Unterabsatz 5 die Behörde
+
+a) über eine geplante vertragliche Vereinbarung bis zum Abschluss einer solchen Vereinbarung,
+
+b) unverzüglich über den Fall, dass eine Funktion kritisch oder wichtig geworden ist,
+
+nicht, nicht richtig oder nicht vollständig unterrichtet oder
 
 6. entgegen Artikel 45 Absatz 3 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht.
 
 (6) Die Ordnungswidrigkeit kann
 
-1. in den Fällen des Absatzes 2 Nummer 1 Buchstabe a, b und h, Nummer 3 Buchstabe a und f, Nummer 4 und 12, des Absatzes 4d Nummer 18, der Absätze 4f, 4h, 5 Satz 1 Nummer 1 bis 7, 15, 18, 19 und 22 bis 29 und der Absätze 5b bis 5e Nummer 2 und 3 mit einer Geldbuße bis zu fünf Millionen Euro,
+1. in den Fällen des Absatzes 2 Nummer 1 Buchstabe a bis c, j, l und o, Nummer 3 Buchstabe a und f, Nummer 3b, 3d, 3e, 3g, 3h, 4, 11a bis 12, des Absatzes 4d Nummer 18, der Absätze 4f, 4h, 4j, 5 Satz 1 Nummer 1 bis 7, 15, 18, 19 und 21a bis 30, der Absätze 5b bis 5d und des Absatzes 5e Nummer 2 und 3 mit einer Geldbuße bis zu fünf Millionen Euro,
 
 1a. in den Fällen des Absatzes 4g mit einer Geldbuße bis zu siebenhunderttausend Euro,
 
 2. in den Fällen der Absätze 1 und 2 Nummer 3 Buchstabe l und der Absätze 5a und 5e Nummer 1, 4, 5 und 6 mit einer Geldbuße bis zu fünfhunderttausend Euro,
 
-3. in den Fällen des Absatzes 2 Nummer 2 Buchstabe a, Nummer 3 Buchstabe b bis e, g bis k und m, Nummer 5 bis 10, 13, 14, 17a und 17b, der Absätze 4, 4b Nummer 1 bis 5 und des Absatzes 4c in Verbindung mit Absatz 1a mit einer Geldbuße bis zu zweihunderttausend Euro und
+3. in den Fällen des Absatzes 2 Nummer 15 Buchstabe c mit einer Geldbuße bis zu dreihunderttausend Euro,
 
-4. in den übrigen Fällen mit einer Geldbuße bis zu hunderttausend Euro geahndet werden.
+4. in den Fällen des Absatzes 2 Nummer 2 Buchstabe a, Nummer 3 Buchstabe b bis e, g bis k und m, Nummer 5 bis 10, 13, 14, 17a und 17b, der Absätze 4, 4b Nummer 1 bis 5 und des Absatzes 4c in Verbindung mit Absatz 1a mit einer Geldbuße bis zu zweihunderttausend Euro und
+
+5. in den übrigen Fällen mit einer Geldbuße bis zu hunderttausend Euro geahndet werden.
 
 (6a) Gegenüber einer juristischen Person oder einer Personenvereinigung kann in den Fällen der Absätze 4f, 4g, 4h, 5b bis 5d über Absatz 6 hinaus eine höhere Geldbuße verhängt werden; diese Geldbuße darf den höheren der folgenden Beträge nicht übersteigen:
 
@@ -4661,6 +7082,8 @@ Die Vorschriften dieses Gesetzes über Zentralverwahrer sind auch auf DLT-Abwick
 2. im Falle von Versicherungsunternehmen im Sinne des § 341 Absatz 1 oder 2 des Handelsgesetzbuchs der Betrag der gebuchten Bruttobeträge nach Maßgabe der handelsrechtlichen Vorschriften oder des auf das Versicherungsunternehmen anwendbaren nationalen Rechts im Einklang mit Artikel 35 der Richtlinie 91/674/EWG in der Fassung vom 14. Juni 2006 und
 
 3. im Übrigen der Betrag der Umsatzerlöse nach § 277 Absatz 1 des Handelsgesetzbuchs oder der Betrag der Nettoumsatzerlöse nach Maßgabe des auf das Unternehmen anwendbaren nationalen Rechts im Einklang mit Artikel 2 Nummer 5 der Richtlinie 2013/34/EU in der Fassung vom 29. April 2024.
+
+Handelt es sich bei der juristischen Person oder der Personenvereinigung um das Mutterunternehmen oder um eine Tochtergesellschaft, so ist anstelle des Gesamtumsatzes der juristischen Person oder der Personenvereinigung der jeweilige Gesamtbetrag in dem Konzernabschluss des Mutterunternehmens maßgeblich, der für den größten Kreis von Unternehmen aufgestellt wird. Wird der Konzernabschluss für den größten Kreis von Unternehmen nicht nach den in Satz 1 genannten Vorschriften aufgestellt, ist der Gesamtumsatz nach Maßgabe der den in Satz 1 Nummer 1 bis 3 vergleichbaren Posten des Konzernabschlusses zu ermitteln. Ist ein Jahresabschluss oder Konzernabschluss für das maßgebliche Geschäftsjahr nicht verfügbar, ist der Jahres- oder Konzernabschluss für das unmittelbar vorangegangene Geschäftsjahr maßgeblich; ist auch dieser nicht verfügbar, kann der Gesamtumsatz geschätzt werden.
 
 (6f) § 17 Absatz 2 des Gesetzes über Ordnungswidrigkeiten ist nicht anzuwenden bei Verstößen gegen Gebote und Verbote, die in den Absätzen 6a und 6b in Bezug genommen werden. § 30 des Gesetzes über Ordnungswidrigkeiten gilt auch für juristische Personen oder für Personenvereinigungen, die über eine Zweigniederlassung oder im Wege des grenzüberschreitenden Dienstleistungsverkehrs im Inland tätig sind. Die Verfolgung der Ordnungswidrigkeiten nach den Absätzen 4f bis 4h verjährt in drei Jahren.
 
@@ -4700,11 +7123,15 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. die das Verfahren abschließende Entscheidung mit Begründung
 
+zu übermitteln; ist gegen die Entscheidung ein Rechtsmittel eingelegt worden, ist die Entscheidung unter Hinweis auf das eingelegte Rechtsmittel zu übermitteln. In Verfahren wegen fahrlässig begangener Straftaten werden die in den Nummern 1 und 2 bestimmten Übermittlungen nur vorgenommen, wenn aus der Sicht der übermittelnden Stelle unverzüglich Entscheidungen oder andere Maßnahmen der Bundesanstalt geboten sind.
+
 (1a) In Strafverfahren, die Straftaten nach § 54 zum Gegenstand haben, hat die Staatsanwaltschaft die Bundesanstalt bereits über die Einleitung des Ermittlungsverfahrens zu unterrichten, soweit dadurch eine Gefährdung des Ermittlungszweckes nicht zu erwarten ist. Erwägt die Staatsanwaltschaft, das Verfahren einzustellen, so hat sie die Bundesanstalt zu hören.
 
 (2) Werden sonst in einem Strafverfahren Tatsachen bekannt, die auf Mißstände in dem Geschäftsbetrieb eines Instituts hindeuten, soll das Gericht, die Strafverfolgungs- oder die Strafvollstreckungsbehörde diese Tatsachen ebenfalls mitteilen, soweit nicht für die übermittelnde Stelle erkennbar ist, daß schutzwürdige Interessen des Betroffenen überwiegen. Dabei ist zu berücksichtigen, wie gesichert die zu übermittelnden Erkenntnisse sind.
 
 (3) Der Bundesanstalt ist auf Antrag Akteneinsicht zu gewähren, soweit nicht für die Akteneinsicht gewährende Stelle erkennbar ist, dass schutzwürdige Interessen des Betroffenen überwiegen. Absatz 2 Satz 2 gilt entsprechend.
+
+> (+++ § 60a Abs. 1a bis 3: Zur Geltung vgl. § 65 Satz 3 ZAG 2018 +++) (+++ §§ 60a u. 60b: Zur Anwendung vgl. § 7 KfWV +++)
 
 ### § 60b — Bekanntmachung von Maßnahmen
 
@@ -4724,7 +7151,11 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 3. den beteiligten Instituten, Unternehmen, Wirtschaftsprüfungsgesellschaften oder natürlichen Personen einen unverhältnismäßig großen Schaden zufügen würde.
 
+Abweichend von Satz 1 kann die Bundesanstalt in den Fällen von Satz 1 Nummer 2 und 3 so lange von der Bekanntmachung nach Absatz 1 absehen, bis die Gründe für eine Bekanntmachung auf anonymer Basis weggefallen sind.
+
 (5) Die Maßnahmen und Bußgeldentscheidungen im Sinne des Absatzes 1 mit Ausnahme der Bußgeldentscheidungen nach § 56 Absatz 4e sollen mindestens für fünf Jahre ab Bestandskraft der Maßnahme oder ab Unanfechtbarkeit der Bußgeldentscheidung auf den Internetseiten der Bundesanstalt veröffentlicht bleiben. Abweichend von Satz 1 sind personenbezogene Daten zu löschen, sobald ihre Bekanntmachung nicht mehr erforderlich ist.
+
+> (+++ § 60b: Zur Geltung vgl. § 27 Abs. 2 Satz 1 ZAG 2018 +++) (+++ §§ 60a u. 60b: Zur Anwendung vgl. § 7 KfWV +++)
 
 ### § 60c — Bekanntmachung von Maßnahmen und Sanktionen wegen Verstößen gegen die Verordnung (EU) Nr. 909/2014, die Verordnung (EU) 2015/2365, die Verordnung (EU) 2016/1011, die Verordnung (EU) 2017/2402 oder die Verordnung (EU) 2022/2554
 
@@ -4738,7 +7169,11 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 2. macht die Bundesanstalt die Entscheidung ohne Nennung der Identität oder der personenbezogenen Daten bekannt, wenn hierdurch ein wirksamer Schutz der Identität oder der betreffenden personenbezogenen Daten gewährleistet ist oder
 
-3. macht die Bundesanstalt die Entscheidung nicht bekannt, wenn eine Bekanntmachung gemäß den Nummern 1 und 2 nicht ausreichend wäre, um sicherzustellen, dass a)die Stabilität der Finanzmärkte nicht gefährdet wird oderb)die Verhältnismäßigkeit der Bekanntmachung gewahrt bleibt. die Stabilität der Finanzmärkte nicht gefährdet wird oder die Verhältnismäßigkeit der Bekanntmachung gewahrt bleibt.
+3. macht die Bundesanstalt die Entscheidung nicht bekannt, wenn eine Bekanntmachung gemäß den Nummern 1 und 2 nicht ausreichend wäre, um sicherzustellen, dass
+
+a) die Stabilität der Finanzmärkte nicht gefährdet wird oder
+
+b) die Verhältnismäßigkeit der Bekanntmachung gewahrt bleibt.
 
 (4) Bei nicht bestands- oder nicht rechtskräftigen Entscheidungen fügt die Bundesanstalt einen entsprechenden Hinweis hinzu. Wird gegen die bekanntzumachende Entscheidung ein Rechtsbehelf eingelegt, so ergänzt die Bundesanstalt die Bekanntmachung unverzüglich um einen Hinweis auf den Rechtsbehelf sowie um alle weiteren Informationen über das Ergebnis des Rechtsbehelfsverfahrens.
 
@@ -4760,7 +7195,13 @@ Verwaltungsbehörde im Sinne des § 36 Abs. 1 Nr. 1 des Gesetzes über Ordnungsw
 
 2. die Entscheidung ohne Nennung personenbezogener Daten bekanntmachen, wenn diese anonymisierte Bekanntmachung einen wirksamen Schutz der betreffenden personenbezogenen Daten gewährleistet, oder
 
-3. gänzlich von der Bekanntmachung der Entscheidung absehen, wenn die in den Nummern 1 und 2 genannten Möglichkeiten ihrer Ansicht nach nicht ausreichend gewährleisten, dass a)die Stabilität der Finanzmärkte nicht gefährdet wird,b)die Bekanntmachung von Entscheidungen über Maßnahmen, die als geringfügiger einzustufen sind, verhältnismäßig ist. die Stabilität der Finanzmärkte nicht gefährdet wird, die Bekanntmachung von Entscheidungen über Maßnahmen, die als geringfügiger einzustufen sind, verhältnismäßig ist.
+3. gänzlich von der Bekanntmachung der Entscheidung absehen, wenn die in den Nummern 1 und 2 genannten Möglichkeiten ihrer Ansicht nach nicht ausreichend gewährleisten, dass
+
+a) die Stabilität der Finanzmärkte nicht gefährdet wird,
+
+b) die Bekanntmachung von Entscheidungen über Maßnahmen, die als geringfügiger einzustufen sind, verhältnismäßig ist.
+
+Entscheidet sich die Bundesanstalt für eine Bekanntmachung in anonymisierter Form, kann die Bekanntmachung um einen angemessenen Zeitraum aufgeschoben werden, wenn vorhersehbar ist, dass die Gründe für die anonymisierte Bekanntmachung innerhalb dieses Zeitraums wegfallen werden.
 
 (4) Wird gegen die Entscheidung, mit der die Sanktion oder Maßnahme erlassen wird, ein Rechtsbehelf eingelegt, so macht die Bundesanstalt auch diesen Sachverhalt und alle weiteren Informationen über das Ergebnis des Rechtsbehelfsverfahrens umgehend auf ihrer Internetseite bekannt. Ferner wird jede Entscheidung, mit der eine frühere Entscheidung aufgehoben oder geändert wird, ebenfalls bekannt gemacht.
 
@@ -4808,9 +7249,17 @@ Ab 1. Januar 1995 gilt die Erlaubnis nach § 32 für das Nachfolgeunternehmen de
 
 Die Anzeigepflicht nach § 24 Absatz 1d ist erstmals zum Meldestichtag 31. Dezember 2023 zu erfüllen.
 
-### § 64c — (weggefallen)
+### § 64c — Übergangsvorschriften zum Bankenrichtlinienumsetzungs- und Bürokratieentlastungsgesetz
 
--
+(1) Für Geschäftsleiter von nach § 2f zugelassenen Finanzholding-Gesellschaften und von nach § 2f zugelassenen gemischten Finanzholding-Gesellschaften gilt die Mandatsbeschränkung des § 25c Absatz 2 nicht für Mandate als Geschäftsleiter und für Mandate in Verwaltungs- und Aufsichtsorganen, die der Geschäftsleiter am 31. Dezember 2025 bereits innehatte.
+
+(2) Die Frist nach § 24 Absatz 1 Nummer 1 zweiter Halbsatz und Absatz 3a Nummer 1 zweiter Halbsatz sowie nach § 24 Absatz 1 Nummer 15 zweiter Halbsatz und Absatz 3a Nummer 4 zweiter Halbsatz ist erstmalig auf Personen anzuwenden, für die eine Anzeigepflicht ab dem 1. April 2026 entsteht.
+
+(3) Die Pflicht gemäß § 26d Absatz 1 tritt für die in § 26d Absatz 1 Satz 3 genannten Institute am 11. Januar 2027 in Kraft.
+
+(4) Rechtsverordnungen des Bundesministeriums der Finanzen, welche die vollständige oder teilweise Anwendung der Vorschriften des § 53b unter vollständiger oder teilweiser Freistellung von den Vorschriften des § 53 auf Unternehmen mit Sitz in einem Drittstaat angeordnet haben, gelten fort. Satz 1 gilt nicht in Bezug auf CRD-Drittstaatenzweigstellen nach § 53c.
+
+(5) Mit Ausnahme des § 53cc Absatz 6, der §§ 53ck und 53cl sind die §§ 53c bis 53cq erst ab dem 11. Januar 2027 anzuwenden. Für die Zwecke der Anwendung der §§ 53ck und 53cl gilt § 53c Absatz 1 bereits ab dem 11. Januar 2026.
 
 ### § 64d — (weggefallen)
 
@@ -4854,9 +7303,15 @@ Die Anzeigepflicht nach § 24 Absatz 1d ist erstmals zum Meldestichtag 31. Dezem
 
 6. Kostenteilungsvereinbarungen.
 
+Eine gruppeninterne Transaktion ist bedeutend, wenn die einzelne Transaktion mindestens 5 Prozent der Eigenkapitalanforderung auf Gruppenebene erreicht oder übersteigt. Mehrere Transaktionen desselben oder verschiedener gruppenangehöriger Unternehmen mit einem anderen gruppenangehörigen Unternehmen während eines Geschäftsjahres sind jeweils adressatenbezogen zusammenzufassen, auch wenn die einzelne Transaktion 5 Prozent der Eigenkapitalanforderung auf Gruppenebene nicht erreicht.
+
 (3) Bis zu einer Ergänzung der Rechtsverordnung nach § 24 Abs. 4
 
-1. sind im Rahmen der Anzeigen nach § 24 Abs. 3a Satz 1 Nr. 1a)zur Beurteilung der Zuverlässigkeit der Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft tatsächlich führen sollen, die nach § 8 Satz 2 Nr. 2 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, vorgesehenen Erklärungen abzugeben;b)zur Beurteilung der fachlichen Eignung der Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft tatsächlich führen sollen, die nach § 8 Satz 2 Nr. 1 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, genannten Unterlagen beizufügen; zur Beurteilung der Zuverlässigkeit der Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft tatsächlich führen sollen, die nach § 8 Satz 2 Nr. 2 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, vorgesehenen Erklärungen abzugeben; zur Beurteilung der fachlichen Eignung der Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft tatsächlich führen sollen, die nach § 8 Satz 2 Nr. 1 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, genannten Unterlagen beizufügen;
+1. sind im Rahmen der Anzeigen nach § 24 Abs. 3a Satz 1 Nr. 1
+
+a) zur Beurteilung der Zuverlässigkeit der Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder einer gemischten Finanzholding-Gesellschaft tatsächlich führen sollen, die nach § 8 Satz 2 Nr. 2 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, vorgesehenen Erklärungen abzugeben;
+
+b) zur Beurteilung der fachlichen Eignung der Personen, die die Geschäfte einer Finanzholding-Gesellschaft oder gemischten Finanzholding-Gesellschaft tatsächlich führen sollen, die nach § 8 Satz 2 Nr. 1 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, genannten Unterlagen beizufügen;
 
 2. gilt § 27 der Anzeigenverordnung vom 29. Dezember 1997 (BGBl. I S. 3372), die zuletzt durch Artikel 8 des Gesetzes vom 15. August 2003 (BGBl. I S. 1657) geändert worden ist, in Bezug auf Anzeigen einer gemischten Finanzholding-Gesellschaft nach § 12a Abs. 1 Satz 3 entsprechend.
 
@@ -4998,7 +7453,7 @@ Für ein Unternehmen, das auf Grund der Ausdehnung des Begriffs des Eigenhandels
 
 (7) Für ein Unternehmen mit Sitz in einem Drittstaat, das auf Grund der Erweiterung der Erlaubnispflicht für das Betreiben des Eigengeschäfts gemäß § 32 Absatz 1a Satz 2 und 3 am 3. Januar 2018 eine Erlaubnis nach § 32 Absatz 1 Satz 1 benötigt, gilt die Befreiung nach § 2 Absatz 5 ab dem 3. Januar 2018 bis zur Entscheidung der Europäischen Wertpapier- und Marktaufsichtsbehörde über eine Eintragung des Unternehmens in das Register nach Artikel 48 der Verordnung (EU) Nr. 600/2014 als vorläufig erteilt, wenn es bis zum 2. Juli 2018 einen vollständigen Freistellungsantrag nach § 2 Absatz 5 Satz 1 stellt. Für ein Unternehmen mit Sitz in einem Drittstaat, das, wenn es ein Unternehmen mit Sitz im Inland wäre, die Regelungen der Absätze 1 bis 6 in Anspruch nehmen könnte, gilt die Freistellung nach § 2 Absatz 5 ab dem 3. Januar 2018 für das Betreiben der dann nach diesem Gesetz erlaubnispflichtigen Geschäfte als zu diesem Zeitpunkt vorläufig erteilt, wenn es bis zum 2. Juli 2018 einen vollständigen Freistellungsantrag nach § 2 Absatz 5 Satz 1 stellt.
 
-> (+++ § 64x Abs. 8 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++)
+> (+++ § 64x Abs. 7 Satz 1: Zur Anwendung vgl. § 64m Abs. 2 +++)
 
 ### § 64y — (weggefallen)
 
@@ -5018,10 +7473,16 @@ Für ein Unternehmen, das auf Grund der Ausdehnung des Begriffs des Eigenhandels
 
 ### Anhang I — Informationsbogen für den Einleger
 
-(1) [Nur wenn zutreffend:] Ihr Kreditinstitut ist Teil eines institutsbezogenen Sicherungssystems, das als Einlagensicherungssystem amtlich anerkannt ist. Das heißt, alle Institute, die Mitglied dieses Einlagensicherungssystems sind, unterstützen sich gegenseitig, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] erstattet.
+(Fundstelle: BGBl. I 2015, 810 - 811; bzgl. der einzelnen Änderungen vgl. Fußnote)
 
-(2) Sollte eine Einlage nicht verfügbar sein, weil ein Kreditinstitut seinen finanziellen Verpflichtungen nicht nachkommen kann, so werden die Einleger von dem Einlagensicherungssystem entschädigt. Die betreffende Deckungssumme beträgt maximal 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] pro Kreditinstitut. Das heißt, dass bei der Ermittlung dieser Summe alle bei demselben Kreditinstitut gehaltenen Einlagen addiert werden. Hält ein Einleger beispielsweise 90 000 Euro auf einem Sparkonto und 20 000 Euro auf einem Girokonto, so werden ihm lediglich 100 000 Euro erstattet.
-
-(3) Bei Gemeinschaftskonten gilt die Obergrenze von 100 000 Euro für jeden Einleger.
-
-(4) Erstattung [ist anzupassen]
+| Einlagen bei (Name des Kreditinstituts einfügen) sind geschützt durch: | [Name des einschlägigen Einlagensicherungssystems einfügen] (1) |
+| --- | --- |
+| Sicherungsobergrenze: | 100 000 Euro pro Einleger pro Kreditinstitut (2) [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] [Wenn zutreffend:] Die folgenden Marken sind Teil Ihres Kreditinstituts [alle Marken einfügen, die unter derselben Lizenz tätig sind] |
+| Falls Sie mehrere Einlagen bei demselben Kreditinstitut haben: | Alle Ihre Einlagen bei demselben Kreditinstitut werden „aufaddiert“ und die Gesamtsumme unterliegt der Obergrenze von 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] (2) |
+| Falls Sie ein Gemeinschaftskonto mit einer oder mehreren anderen Personen haben: | Die Obergrenze von 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] gilt für jeden einzelnen Einleger (3) |
+| Erstattungsfrist bei Ausfall eines Kreditinstituts: | 20 Arbeitstage bis zum 31. Mai 2016 bzw. 7 Arbeitstage ab dem 1. Juni 2016 |
+| Währung der Erstattung: | Euro [gegebenenfalls durch andere Währung ersetzen] |
+| Kontaktdaten: | [Kontaktdaten des einschlägigen Einlagensicherungssystems einfügen (Adresse, Telefon, E-Mail usw.)] |
+| Weitere Informationen: | [Website des einschlägigen Einlagensicherungssystems einfügen] |
+| Empfangsbestätigung durch den Einleger: |  |
+| Zusätzliche Informationen (für alle oder einige der nachstehenden Punkte) (1) [Nur wenn zutreffend:] Ihr Kreditinstitut ist Teil eines institutsbezogenen Sicherungssystems, das als Einlagensicherungssystem amtlich anerkannt ist. Das heißt, alle Institute, die Mitglied dieses Einlagensicherungssystems sind, unterstützen sich gegenseitig, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem gedeckt. Im Falle einer Insolvenz Ihres Kreditinstituts werden Ihre Einlagen in jedem Fall bis zu 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem und einem vertraglichen Einlagensicherungssystem gedeckt. Im Falle einer Insolvenz Ihres Kreditinstituts werden Ihre Einlagen in jedem Fall bis zu 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] erstattet. [Nur wenn zutreffend:] Ihre Einlage wird von einem gesetzlichen Einlagensicherungssystem gedeckt. Außerdem ist Ihr Kreditinstitut Teil eines institutsbezogenen Sicherungssystems, in dem sich alle Mitglieder gegenseitig unterstützen, um eine Insolvenz zu vermeiden. Im Falle einer Insolvenz werden Ihre Einlagen bis zu 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] vom Einlagensicherungssystem erstattet. (2) Sollte eine Einlage nicht verfügbar sein, weil ein Kreditinstitut seinen finanziellen Verpflichtungen nicht nachkommen kann, so werden die Einleger von dem Einlagensicherungssystem entschädigt. Die betreffende Deckungssumme beträgt maximal 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] pro Kreditinstitut. Das heißt, dass bei der Ermittlung dieser Summe alle bei demselben Kreditinstitut gehaltenen Einlagen addiert werden. Hält ein Einleger beispielsweise 90 000 Euro auf einem Sparkonto und 20 000 Euro auf einem Girokonto, so werden ihm lediglich 100 000 Euro erstattet. [Nur wenn zutreffend:] Diese Methode wird auch angewandt, wenn ein Kreditinstitut unter unterschiedlichen Marken auftritt. Die [Name des kontoführenden Kreditinstituts einfügen] ist auch unter dem Namen [alle anderen Marken desselben Kreditinstituts einfügen] tätig. Das heißt, dass die Gesamtsumme aller Einlagen bei einem oder mehreren dieser Marken in Höhe von bis zu 100 000 Euro gedeckt ist. (3) Bei Gemeinschaftskonten gilt die Obergrenze von 100 000 Euro für jeden Einleger. [Nur wenn zutreffend:] Einlagen auf einem Konto, über das zwei oder mehrere Personen als Mitglieder einer rechtsfähigen Personengesellschaft oder Sozietät, einer Vereinigung oder eines ähnlichen Zusammenschlusses ohne Rechtspersönlichkeit verfügen können, werden bei der Berechnung der Obergrenze von 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] allerdings zusammengefasst und als Einlage eines einzigen Einlegers behandelt. In den Fällen des § 8 Absatz 2 bis 4 des Einlagensicherungsgesetzes sind Einlagen über 100 000 Euro hinaus [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet] gesichert. Weitere Informationen sind erhältlich über [Website des einschlägigen Einlagensicherungssystems einfügen]. (4) Erstattung [ist anzupassen] Das zuständige Einlagensicherungssystem ist [Name, Adresse, Telefon, E-Mail und Website einfügen]. Es wird Ihnen Ihre Einlagen (bis zu 100 000 Euro [durch entsprechenden Betrag ersetzen, falls die Währung nicht auf Euro lautet]) spätestens innerhalb 20 Arbeitstagen bis zum 31. Mai 2016 bzw. 7 Arbeitstagen ab dem 1. Juni 2016 erstatten. Haben Sie die Erstattung innerhalb dieser Fristen nicht erhalten, sollten Sie mit dem Einlagensicherungssystem Kontakt aufnehmen, da der Gültigkeitszeitraum für Erstattungsforderungen nach einer bestimmten Frist abgelaufen sein kann. Weitere Informationen sind erhältlich über [Website des zuständigen Einlagensicherungssystems einfügen]. Weitere wichtige Informationen Einlagen von Privatkunden und Unternehmen sind im Allgemeinen durch Einlagensicherungssysteme gedeckt. Für bestimmte Einlagen geltende Ausnahmen werden auf der Website des zuständigen Einlagensicherungssystems mitgeteilt. Ihr Kreditinstitut wird Sie auf Anfrage auch darüber informieren, ob bestimmte Produkte gedeckt sind oder nicht. Wenn Einlagen entschädigungsfähig sind, wird das Kreditinstitut dies auch auf dem Kontoauszug bestätigen. |  |

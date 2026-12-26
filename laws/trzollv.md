@@ -22,49 +22,51 @@ Auf Grund des § 25 Absatz 1 und 2 des Truppenzollgesetzes vom 19. Mai 2009 (BGB
 
 (3) In nachfolgenden Fällen kann der Antrag auf Bewilligung auch mittels einer schriftlichen oder mit Mitteln der Datenverarbeitung im normalen Verfahren erstellten Zollanmeldung im Sinne der §§ 4 und 5 des Gesetzes gestellt werden:
 
-1.
+1. für Waren, die im Auftrag der ausländischen Streitkräfte oder der Hauptquartiere aus einem Drittland oder einem anderen Mitgliedstaat (§ 1 Nummer 15 des Gesetzes) eingeführt oder aus Freizonen (Artikel 166 des Zollkodex) oder aus einem Zollverfahren geliefert werden, zur unmittelbaren und vollständigen Belieferung der ausländischen Streitkräfte oder der Hauptquartiere;
 
-2.
+2. für Waren, die lediglich im Einzelfall vollständig an die ausländischen Streitkräfte oder die Hauptquartiere geliefert werden sollen; in diesem Fall verlangt die Zollstelle, dass vom Anmelder erstellte Unterlagen mit mindestens folgenden Angaben beigefügt werden, es sei denn, diese Angaben werden als unnötig erachtet oder in der Zollanmeldung gemacht:
 
-a)
+a) die voraussichtliche Frist für die Lieferung der Waren an die ausländischen Streitkräfte oder die Hauptquartiere,
 
-b)
+b) der Lagerort der Waren bis zur Lieferung an die ausländischen Streitkräfte oder die Hauptquartiere und
 
-c)
+c) die Warennummer der Kombinierten Nomenklatur (KN) oder der Taric-Code sowie Art, Zollwert und Bezeichnung der Waren.
 
-(4) Die Bewilligung ist zu erteilen, wenn Erachtet die zuständige Zollstelle die Angaben im Antrag als unzureichend, so kann sie weitere Auskünfte vom Antragsteller verlangen; insbesondere kann sie eine Ausfertigung des Vertrags mit den ausländischen Streitkräften oder den Hauptquartieren verlangen, der der Lieferung zugrunde liegt.
+(4) Die Bewilligung ist zu erteilen, wenn
 
-1.
+1. der Antragsteller in der Gemeinschaft ansässig ist,
 
-2.
+2. der Antragsteller die erforderliche Gewähr für den ordnungsgemäßen Ablauf des Verfahrens bietet,
 
-3.
+3. die zollamtliche Überwachung gewährleistet ist und insbesondere festgestellt werden kann, dass die Einfuhrwaren an die ausländischen Streitkräfte oder die Hauptquartiere geliefert werden,
 
-4.
+4. entsprechend den §§ 146 und 147 der Abgabenordnung angemessene Aufzeichnungen über das Verfahren geführt und aufbewahrt werden,
 
-5.
+5. gewährleistet ist, dass die Überwachung und die zollamtliche Prüfung im Rahmen der Truppenverwendung nicht mit einem zum wirtschaftlichen Bedürfnis außer Verhältnis stehenden Verwaltungsaufwand verbunden sind, und
 
-6.
+6. die von der zuständigen Zollstelle im Einzelfall nach Artikel 190 des Zollkodex (§ 1 Nummer 8 des Gesetzes) festgelegte Sicherheitsleistung erbracht wird.
+
+Erachtet die zuständige Zollstelle die Angaben im Antrag als unzureichend, so kann sie weitere Auskünfte vom Antragsteller verlangen; insbesondere kann sie eine Ausfertigung des Vertrags mit den ausländischen Streitkräften oder den Hauptquartieren verlangen, der der Lieferung zugrunde liegt.
 
 (5) In der Bewilligung werden die Voraussetzungen festgelegt, unter denen die Truppenverwendung zur Belieferung der ausländischen Streitkräfte oder der Hauptquartiere nach § 3 Absatz 2 des Gesetzes in Anspruch genommen werden darf. Insbesondere werden festgelegt:
 
-1.
+1. die Waren, für die die Bewilligung gilt;
 
-2.
+2. die Frist, innerhalb derer die Einfuhrwaren den ausländischen Streitkräften oder den Hauptquartieren übergeben werden müssen;
 
-3.
+3. die Form, in der nachgewiesen werden muss, dass die Einfuhrwaren an die ausländischen Streitkräfte oder die Hauptquartiere übergeben wurden;
 
-4.
+4. die für die Überführung und die Beendigung des Verfahrens zuständigen Zollstellen sowie die Überwachungszollstelle. Die Überwachungszollstelle kann zulassen, dass die Zollanmeldung bei einer anderen als der in der Bewilligung angegebenen Zollstelle abgegeben wird. In diesem Fall legt die Überwachungszollstelle fest, in welcher Weise sie zu benachrichtigen ist;
 
-5.
+5. Mittel und Methoden der Nämlichkeitssicherung und der zollamtlichen Überwachung sowie, soweit im Einzelfall erforderlich, Regelungen über den Ort der Lagerung der Einfuhrwaren bis zur Übergabe an die ausländischen Streitkräfte oder die Hauptquartiere und der gemeinsamen Lagerung mit Gemeinschaftswaren. Eine gemeinsame Lagerung kann zugelassen werden, sofern die gemeinsam zu lagernden Waren zum selben achtstelligen KN-Code gehören, dieselbe Handelsqualität und dieselben technischen Merkmale besitzen und es nicht möglich ist, jederzeit den zollrechtlichen Status jeder Warenart festzustellen;
 
-6.
+6. Art und Form der Aufzeichnungen, die der Inhaber der Bewilligung über das Verfahren führen muss, deren Inhalt und der Ort, an dem die Verfahrensaufzeichnungen zu führen sind;
 
-7.
+7. Bestimmungen über die Beförderung von Waren in der Truppenverwendung, für die die Regelungen des Zollkodex und der Zollkodex-Durchführungsverordnung (§ 1 Nummer 8 und 9 des Gesetzes) über die Beförderung von Waren in Zollverfahren mit wirtschaftlicher Bedeutung sinngemäß gelten;
 
-8.
+8. die gemäß § 6 des Gesetzes gegebenenfalls bewilligten vereinfachten Verfahren;
 
-9.
+9. die im Einzelfall nach Absatz 4 Nummer 6 festgelegte Sicherheit.
 
 (6) Die Bewilligung wird in den Fällen des Absatzes 2 auf dem amtlichen Vordruck erteilt, in den Fällen des Absatzes 3 durch Annahme der Zollanmeldung. Bei Anträgen auf Erneuerung oder Änderung der Bewilligung kann die Entscheidung auch in sonstiger schriftlicher Form mitgeteilt werden. Die Bewilligung soll innerhalb von 30 Tagen nach Abgabe des Antrags oder nach Eingang nachträglich angeforderter Angaben bei den Zollstellen erteilt werden. Wird der Antrag abgelehnt, soll der Antragsteller innerhalb dieser Frist über die Gründe unterrichtet werden.
 
@@ -88,15 +90,17 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 (2) Wird die Erneuerung einer Bewilligung beantragt, die für denselben Vorgang und dieselben Waren bereits erteilt worden ist, so kann die neue Bewilligung mit Rückwirkung bis zu dem Zeitpunkt erteilt werden, an dem die vorausgegangene Bewilligung unwirksam wurde.
 
-(3) Die Rückwirkung einer Bewilligung kann sich in Ausnahmefällen auch noch auf einen weiteren Zeitraum, längstens aber ein Jahr vor dem Zeitpunkt der Antragstellung erstrecken, sofern eine wirtschaftliche Notwendigkeit nachgewiesen wird und In den Fällen, in denen eine rückwirkende Bewilligung erteilt wurde, kann eine Zollanmeldung für ungültig erklärt werden, nachdem die Waren überlassen worden sind.
+(3) Die Rückwirkung einer Bewilligung kann sich in Ausnahmefällen auch noch auf einen weiteren Zeitraum, längstens aber ein Jahr vor dem Zeitpunkt der Antragstellung erstrecken, sofern eine wirtschaftliche Notwendigkeit nachgewiesen wird und
 
-1.
+1. der Antrag nicht mit betrügerischer Absicht oder offensichtlicher Fahrlässigkeit zusammenhängt,
 
-2.
+2. die Geltungsdauer, die nach § 1 Absatz 7 Satz 2 festgesetzt worden wäre, nicht überschritten wird,
 
-3.
+3. auf der Grundlage der Buchhaltung des Antragstellers alle für die Truppenverwendung geltenden Voraussetzungen als erfüllt gelten können, die Nämlichkeit der Waren für den betreffenden Zeitraum festgestellt werden kann und die zollamtliche Prüfung des Zollverfahrens möglich ist sowie
 
-4.
+4. den neuen rechtlichen Verhältnissen, denen die Waren unterliegen, Rechnung getragen werden kann, indem die erforderlichen Förmlichkeiten erfüllt werden; dazu kann auch eine Zollanmeldung für ungültig erklärt werden, sofern dies erforderlich ist.
+
+In den Fällen, in denen eine rückwirkende Bewilligung erteilt wurde, kann eine Zollanmeldung für ungültig erklärt werden, nachdem die Waren überlassen worden sind.
 
 ## Kapitel 2: Anmeldung zur Truppenverwendung
 
@@ -110,13 +114,15 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 ### § 5 — Der Zollanmeldung beizufügende Unterlagen
 
-(1) Der Zollanmeldung zur Truppenverwendung einer nichtberechtigten Person gemäß § 4 Absatz 1 Nummer 8 des Gesetzes sind folgende Unterlagen beizufügen: Die Pflicht zur Vorlage von Unterlagen, die nach anderen Rechtsvorschriften erforderlich sind, bleibt unberührt. Dazu zählen insbesondere Unterlagen nach dem Außenwirtschafts- oder Marktordnungsrecht sowie dem Recht der Verbote und Beschränkungen für den Warenverkehr über die Grenze.
+(1) Der Zollanmeldung zur Truppenverwendung einer nichtberechtigten Person gemäß § 4 Absatz 1 Nummer 8 des Gesetzes sind folgende Unterlagen beizufügen:
 
-1.
+1. die Rechnung, auf deren Grundlage der Zollwert der Waren angemeldet wird,
 
-2.
+2. die Anmeldung der Angaben über den Zollwert der angemeldeten Waren nach Maßgabe der Zollkodex-Durchführungsverordnung (Teil I Titel V Kapitel 8),
 
-3.
+3. außer in den Fällen des § 1 Absatz 3 die schriftliche Bewilligung für die Truppenverwendung, bei Anwendung des § 3 Absatz 1 eine Kopie des Bewilligungsantrags. Die Zollstelle kann zulassen, dass die Bewilligung oder die Kopie des Bewilligungsantrags nicht vorgelegt werden muss, sondern der Zollstelle zur Verfügung gehalten wird.
+
+Die Pflicht zur Vorlage von Unterlagen, die nach anderen Rechtsvorschriften erforderlich sind, bleibt unberührt. Dazu zählen insbesondere Unterlagen nach dem Außenwirtschafts- oder Marktordnungsrecht sowie dem Recht der Verbote und Beschränkungen für den Warenverkehr über die Grenze.
 
 (2) Die Zollstelle kann bei Abgabe der Zollanmeldung verlangen, dass die Beförderungspapiere oder Unterlagen über das vorangegangene Zollverfahren vorgelegt werden. Wird eine Ware in mehreren Packstücken gestellt, kann die Zollstelle ferner die Vorlage einer Liste der Packstücke oder eines gleichwertigen Papiers mit Angabe des Inhalts jedes Packstücks verlangen.
 
@@ -132,15 +138,25 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 (1) Die ausländischen Streitkräfte und die Hauptquartiere dürfen in ihren Verpflegungseinrichtungen abweichend von dem in § 16 des Gesetzes geregelten Verfahren tafelfertige Lebensmittel zum unmittelbaren Verzehr an nichtberechtigte Personen abgeben, wenn diese Personen
 
-1.
+1. auf den Liegenschaften, die den ausländischen Streitkräften oder den Hauptquartieren zur Verfügung gestellt wurden, tätig sind oder
 
-2.
+2. aus dienstlichen Gründen oder wegen ihrer Unterbringung auf diese Verpflegung angewiesen sind.
 
 (2) Einfuhrwaren, die nach Absatz 1 abgegeben werden, gelten mit der Übergabe an die nichtberechtigte Person als gestellt und als zum zollrechtlich freien Verkehr angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als zum zollrechtlich freien Verkehr überlassen. Einfuhrabgaben für diese Waren werden nicht erhoben und damit auch nicht buchmäßig erfasst.
 
 ### § 8 — Abgabe von Waren an deutsche Mitglieder der Hauptquartiere
 
-(1) An Mitglieder der Truppe eines Hauptquartiers, die die deutsche Staatsangehörigkeit besitzen, können folgende Einfuhrwaren abweichend von dem in § 16 des Gesetzes geregelten Verfahren zu ihrem ausschließlich persönlichen Ge- oder Verbrauch nach Artikel 16 des Ergänzungsabkommens (§ 1 Nummer 4 des Gesetzes) abgegeben werden: An Zivilpersonal, das bei einem Hauptquartier beschäftigt oder einem Hauptquartier zugeteilt ist und die deutsche Staatsangehörigkeit besitzt, können abweichend von dem in § 16 des Gesetzes geregelten Verfahren Waren nur nach Satz 1 Nummer 6 zu seinem ausschließlich persönlichen Ge- oder Verbrauch nach Artikel 16 des Ergänzungsabkommens abgegeben werden. Eine Abgabe ist ebenfalls an den Ehegatten oder den eingetragenen Lebenspartner oder die eingetragene Lebenspartnerin des Mitglieds der Truppe nach Satz 1 oder des Zivilpersonals nach Satz 2 möglich, wenn dieser oder diese im Auftrag handelt und die Mengen, die in Satz 1 Nummer 1 bis 5 genannt werden, dadurch nicht überschritten werden.
+(1) An Mitglieder der Truppe eines Hauptquartiers, die die deutsche Staatsangehörigkeit besitzen, können folgende Einfuhrwaren abweichend von dem in § 16 des Gesetzes geregelten Verfahren zu ihrem ausschließlich persönlichen Ge- oder Verbrauch nach Artikel 16 des Ergänzungsabkommens (§ 1 Nummer 4 des Gesetzes) abgegeben werden:
+
+| 1. | Zigaretten | 200 Stück je Person und Woche, |
+| --- | --- | --- |
+| 2. | Kaffee | 2,5 Kilogramm je Person und Monat, |
+| 3. | Kaffee-Extrakte | 250 Gramm je Person und Monat, |
+| 4. | Alkohol und alkoholhaltige Getränke mit einem Alkoholgehalt von 38 Volumenprozent oder mehr | 6 Liter je Person und Monat, |
+| 5. | Kraftstoff | 50 Liter je Fahrzeug und Monat, |
+| 6. | sonstige Waren bis zu einem Wert von 75 Euro je einzelner Ware | unbegrenzt. |
+
+An Zivilpersonal, das bei einem Hauptquartier beschäftigt oder einem Hauptquartier zugeteilt ist und die deutsche Staatsangehörigkeit besitzt, können abweichend von dem in § 16 des Gesetzes geregelten Verfahren Waren nur nach Satz 1 Nummer 6 zu seinem ausschließlich persönlichen Ge- oder Verbrauch nach Artikel 16 des Ergänzungsabkommens abgegeben werden. Eine Abgabe ist ebenfalls an den Ehegatten oder den eingetragenen Lebenspartner oder die eingetragene Lebenspartnerin des Mitglieds der Truppe nach Satz 1 oder des Zivilpersonals nach Satz 2 möglich, wenn dieser oder diese im Auftrag handelt und die Mengen, die in Satz 1 Nummer 1 bis 5 genannt werden, dadurch nicht überschritten werden.
 
 (2) Einfuhrwaren, die nach Absatz 1 abgegeben werden, gelten mit der Übergabe an die nichtberechtigte Person als gestellt und als zum zollrechtlich freien Verkehr angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als zum zollrechtlich freien Verkehr überlassen. Einfuhrabgaben für diese Waren werden nicht erhoben und damit auch nicht buchmäßig erfasst.
 
@@ -162,9 +178,9 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 (1) Öffentliche Veranstaltungen der ausländischen Streitkräfte oder der Hauptquartiere, bei denen Einfuhrwaren an nichtberechtigte Personen abgegeben werden, sind
 
-1.
+1. Volksfeste und
 
-2.
+2. andere öffentliche Veranstaltungen.
 
 (2) Volksfeste finden im Rahmen der gegenseitigen Freundschaft auf den Liegenschaften statt, die den in Deutschland stationierten ausländischen Streitkräften oder Hauptquartieren zur Nutzung überlassen sind. Sie werden von den ausländischen Streitkräften oder den Hauptquartieren selbst veranstaltet und die deutsche Bevölkerung ist eingeladen, ohne dass Eintrittsgelder erhoben werden.
 
@@ -174,15 +190,15 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 (2) Dem Antrag sind beizufügen:
 
-1.
+1. eine Auflistung aller Waren, deren Verkauf beabsichtigt ist, einschließlich deren zollrechtlicher Status, deren jeweiliger Verkaufspreis und der Name und die Anschrift des Verkäufers sowie
 
-2.
+2. bei einer Beteiligung nichtberechtigter Personen eine Auflistung dieser Personen sowie deren Identifikationsnummern nach § 139 Buchstabe b oder Buchstabe c der Abgabenordnung und bei Gewerbetreibenden eine Kopie der Durchschrift der Gewerbeanzeige oder der Reisegewerbekarte.
 
 (3) Abweichend von dem in § 16 des Gesetzes geregelten Verfahren dürfen die in der Genehmigung bezeichneten Einfuhrwaren an nichtberechtigte Personen abgegeben werden. Die Abgabe folgender Einfuhrwaren kann genehmigt werden:
 
-1.
+1. Lebensmittel, die ausschließlich zum unmittelbaren Verzehr bestimmt sind,
 
-2.
+2. andere Einfuhrwaren, die auf dem deutschen Markt nicht erhältlich sind und deren Verkaufspreis oder, bei Abgabe außerhalb eines Kaufgeschäfts, deren Wert je einzelner Ware 25 Euro nicht übersteigt.
 
 (4) Eine Abgabe von Einfuhrwaren ohne Genehmigung stellt eine Beteiligung der ausländischen Streitkräfte oder der Hauptquartiere am deutschen Wirtschaftsverkehr dar.
 
@@ -214,11 +230,11 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 (1) Die ausländischen Streitkräfte oder die Hauptquartiere können nichtberechtigten Personen erlauben, Einfuhrwaren für den Bedarf minderjähriger Kinder, die Mitglieder der ausländischen Streitkräfte oder der Hauptquartiere sind, zu erwerben. Voraussetzung ist, dass
 
-1.
+1. die Eltern Mitglieder der Truppe oder des zivilen Gefolges der ausländischen Streitkräfte oder eines Hauptquartiers sind und mindestens ein Elternteil vorübergehend einen Einsatz in einem Kriegs- oder Krisengebiet leistet,
 
-2.
+2. kein Elternteil sich in dieser Zeit im Geltungsbereich des Gesetzes aufhält und
 
-3.
+3. die nichtberechtigte Person von den Eltern mit der Betreuung deren minderjähriger Kinder beauftragt wurde.
 
 (2) Diese Erlaubnis beschränkt sich nur auf Einfuhrwaren für den Bedarf der in Absatz 1 genannten Kinder. Für den eigenen Bedarf der in Absatz 1 genannten nichtberechtigten Person kann den ausländischen Streitkräften oder den Hauptquartieren die Abgabe von rationierten Waren im Sinne des § 18 des Gesetzes und von Einfuhrwaren bis zu einem Wert je einzelner Ware von 25 Euro abweichend von dem in § 16 des Gesetzes geregelten Verfahren genehmigt werden.
 
@@ -234,17 +250,17 @@ Die in der Bewilligung festgesetzte Frist, innerhalb derer die Waren an die ausl
 
 (1) Personen, die Anspruch auf Versorgung durch die ausländischen Streitkräfte haben (versorgungsberechtigte Personen), im Sinne dieser Verordnung sind,
 
-1.
+1. soweit ein Anspruch auf Versorgung durch die Truppe besteht und sich der ständige Wohnsitz im Geltungsbereich des Gesetzes befindet:
 
-a)
+a) im Ruhestand befindliche ehemalige Mitglieder der Truppe sowie ihre Familienangehörigen,
 
-b)
+b) hinterbliebene Familienangehörige ehemaliger Mitglieder der Truppe;
 
-2.
+2. soweit ein Anspruch auf Versorgung durch die Truppe besteht:
 
-a)
+a) Familienangehörige von Mitgliedern der Truppe, die in einem für Familienangehörige nicht zugelassenen Gebiet ohne feststehende Rückversetzung in den Geltungsbereich des Gesetzes Dienst leisten,
 
-b)
+b) im Ruhestand befindliche ehemalige Mitglieder der Truppe, die sich länger als 30 Tage ununterbrochen im Geltungsbereich des Gesetzes aufhalten.
 
 (2) Die Generalzolldirektion kann auf Ersuchen der ausländischen Streitkräfte in besonderen Fällen weitere Personen oder Personengruppen den versorgungsberechtigten Personen nach Absatz 1 gleichstellen.
 
@@ -283,6 +299,13 @@ b)
 (2) Übliche Geschenke sind gelegentliche Zuwendungen, die dem Anlass der Schenkung sowie den Lebensverhältnissen der schenkenden und der beschenkten Person entsprechen, nicht zur Weitergabe an Dritte bestimmt sind und keine Gegenleistung für eine Leistung darstellen. Wiederholte oder laufende Zuwendungen sind keine üblichen Geschenke im Sinne dieser Bestimmungen.
 
 (3) Die nachstehend aufgeführten Waren gelten nur dann als übliche Geschenke, wenn sie die folgenden Mengen nicht überschreiten:
+
+| 1. | Zigaretten | 25 Stück oder |
+| --- | --- | --- |
+| 2. | Zigarren und Zigarillos | 10 Stück oder |
+| 3. | Feinschnitt | 60 Gramm, |
+| 4. | Kaffee | 500 Gramm, |
+| 5. | Alkohol und alkoholhaltige Getränke mit einem Alkoholgehalt von 30 Volumenprozent oder mehr | eine Flasche mit höchstens 1,2 Liter Inhalt. |
 
 (4) Einfuhrwaren, die nach Absatz 1 abgegeben werden, gelten mit der Übergabe an die nichtberechtigte Person als gestellt und als zum zollrechtlich freien Verkehr angemeldet. Die Zollanmeldung gilt als angenommen und die Waren gelten als zum zollrechtlich freien Verkehr überlassen. Einfuhrabgaben für diese Waren werden nicht erhoben und damit auch nicht buchmäßig erfasst.
 
@@ -326,21 +349,21 @@ Abweichend von § 17 des Gesetzes dürfen Kraftfahrzeuge in der Truppenverwendun
 
 (1) Folgende Pflichtverletzungen gelten im Sinne des § 19 Absatz 2 des Gesetzes als Pflichtverletzungen, die sich nicht auf die ordnungsgemäße Inanspruchnahme der Truppenverwendung auswirken:
 
-1.
+1. bezogen auf Waren in der Truppenverwendung der ausländischen Streitkräfte, der Hauptquartiere oder ihrer Mitglieder:
 
-a)
+a) die Abgabe von Einfuhrwaren unter Nichtbeachtung des in § 16 des Gesetzes geregelten Verfahrens, wenn die Person, die die Ware übernommen hat, diese unverzüglich gestellt und einer zollrechtlichen Bestimmung zuführt,
 
-b)
+b) die Abgabe von Einfuhrwaren unter Nichtbeachtung des in § 16 des Gesetzes geregelten Verfahrens, wenn die Person, die die Ware übernommen hat, diese nachweislich unmittelbar nach der Übernahme zerstört hat;
 
-2.
+2. bezogen auf Waren, die sich in der Truppenverwendung des Inhabers einer Bewilligung nach § 3 Absatz 2 des Gesetzes befinden:
 
-a)
+a) die Überschreitung der in der Bewilligung festgelegten Frist für die Übergabe der Einfuhrwaren an die ausländischen Streitkräfte oder die Hauptquartiere, wenn eine Fristverlängerung bei rechtzeitiger Antragstellung gewährt worden wäre,
 
-b)
+b) der nicht bewilligte Ortswechsel, sofern die Einfuhrware der Zollstelle auf Verlangen vorgeführt werden kann,
 
-c)
+c) die Abgabe von Einfuhrwaren an eine nichtberechtigte Person, wenn die Person, die die Ware übernommen hat, diese Ware unverzüglich gestellt und einer zollrechtlichen Bestimmung zuführt und die Zustimmung zur Zuführung zu einer neuen zollrechtlichen Bestimmung bei rechtzeitiger Antragstellung erteilt worden wäre,
 
-d)
+d) die Abgabe von Einfuhrwaren an eine nichtberechtigte Person, wenn die Person, die die Ware übernommen hat, diese Ware nachweislich unmittelbar nach der Übernahme zerstört hat und die Zustimmung zur Zuführung zu einer neuen zollrechtlichen Bestimmung bei rechtzeitiger Antragstellung erteilt worden wäre.
 
 (2) Absatz 1 gilt nicht, wenn grobe Fahrlässigkeit des Beteiligten vorliegt oder nicht alle notwendigen Förmlichkeiten nachträglich erfüllt werden, um die Situation der Ware zu bereinigen.
 
@@ -374,13 +397,13 @@ Einfuhrwaren, die nach § 21 des Gesetzes als Übersiedlungsgut einfuhrabgabenfr
 
 Ordnungswidrig im Sinne des § 382 Absatz 1 Nummer 2 der Abgabenordnung handelt, wer vorsätzlich oder fahrlässig:
 
-1.
+1. entgegen § 16 Absatz 1 eine Ware einkauft,
 
-2.
+2. entgegen § 16 Absatz 3 Satz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-3.
+3. entgegen § 17 Absatz 1 Satz 2 einer vollziehbaren Auflage oder Bedingung zuwiderhandelt,
 
-4.
+4. entgegen § 20 Absatz 3 eine Einfuhrware abgibt.
 
 ### § 29 — Inkrafttreten, Außerkrafttreten
 

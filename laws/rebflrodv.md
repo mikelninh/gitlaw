@@ -3,6 +3,7 @@
 **Abkürzung:** RebflRodV
 **Ausfertigungsdatum:** 2000-11-09
 **Stand:** Geändert durch Art. 1 V v. 2.5.2001 I 837
+**Hinweis:** Die V tritt gem. § 6 Satz 2 am 17.5.2001 außer Kraft, sofern nicht mit Zustimmung des Bundesrates etwas anderes verordnet wird. § 6 Satz 2 aufgeh. mit Zustimmung des Bundesrates durch Art. 1 V v. 2.5.2001 I 837; dadurch ist die Geltung der V über den 17.5.2001 hinaus verlängert worden.
 
 ---
 

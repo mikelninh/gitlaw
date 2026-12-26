@@ -24,11 +24,17 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 Im Sinne dieses Gesetzes sind:
 
-1. Legehennen: legereife Hennen der Art Gallus gallus, die für die Erzeugung von Eiern, die nicht für Vermehrungszwecke bestimmt sind, gehalten werden;
+1. Legehennen:
 
-2. Stall: Raum zur dauerhaften Unterbringung von Legehennen einschließlich zugehöriger Auslaufflächen; befinden sich in einem Raum unterschiedliche Haltungssysteme im Sinne der Nummer 2.1 des Anhangs der Richtlinie 2002/4/EG der Kommission vom 30. Januar 2002 über die Registrierung von Legehennenbetrieben gemäß der Richtlinie 1999/74/EG des Rates (ABl. EG Nr. L 30 S. 44), gelten Haltungseinrichtungen desselben Haltungssystems jeweils als ein Stall; erfüllt eine Haltungseinrichtung die Anforderungen an mehrere Haltungssysteme, gilt sie als ein Stall;
+legereife Hennen der Art Gallus gallus, die für die Erzeugung von Eiern, die nicht für Vermehrungszwecke bestimmt sind, gehalten werden;
 
-3. Betrieb: eine aus einem Stall oder mehreren Ställen bestehende örtliche, wirtschaftliche und seuchenhygienische Einheit zur Erzeugung von Eiern.
+2. Stall:
+
+Raum zur dauerhaften Unterbringung von Legehennen einschließlich zugehöriger Auslaufflächen; befinden sich in einem Raum unterschiedliche Haltungssysteme im Sinne der Nummer 2.1 des Anhangs der Richtlinie 2002/4/EG der Kommission vom 30. Januar 2002 über die Registrierung von Legehennenbetrieben gemäß der Richtlinie 1999/74/EG des Rates (ABl. EG Nr. L 30 S. 44), gelten Haltungseinrichtungen desselben Haltungssystems jeweils als ein Stall; erfüllt eine Haltungseinrichtung die Anforderungen an mehrere Haltungssysteme, gilt sie als ein Stall;
+
+3. Betrieb:
+
+eine aus einem Stall oder mehreren Ställen bestehende örtliche, wirtschaftliche und seuchenhygienische Einheit zur Erzeugung von Eiern.
 
 ### § 3 — Betriebsaufnahme, Registrierung
 
@@ -50,7 +56,11 @@ Im Sinne dieses Gesetzes sind:
 
 7. die maximale Anzahl der Legehennen, die zur gleichen Zeit im Betrieb, in den einzelnen Ställen und je Haltungssystem gehalten werden können,
 
-8. die Kennnummern aller nicht zum angezeigten Betrieb gehörenden registrierungspflichtigen Ställe, diea)dem Inhaber des Betriebes gehören oder für die er verantwortlich ist undb)einem im Betrieb beschäftigten Halter gehören oder für die ein im Betrieb beschäftigter Halter verantwortlich ist, sofern der Halter nicht identisch mit dem Inhaber ist, dem Inhaber des Betriebes gehören oder für die er verantwortlich ist und einem im Betrieb beschäftigten Halter gehören oder für die ein im Betrieb beschäftigter Halter verantwortlich ist, sofern der Halter nicht identisch mit dem Inhaber ist,
+8. die Kennnummern aller nicht zum angezeigten Betrieb gehörenden registrierungspflichtigen Ställe, die
+
+a) dem Inhaber des Betriebes gehören oder für die er verantwortlich ist und
+
+b) einem im Betrieb beschäftigten Halter gehören oder für die ein im Betrieb beschäftigter Halter verantwortlich ist, sofern der Halter nicht identisch mit dem Inhaber ist,
 
 9. im Falle des Absatzes 1 Satz 2 die nach § 26 Abs. 2 der Viehverkehrsverordnung erteilte Registriernummer des Betriebes und
 
@@ -88,9 +98,15 @@ Im Sinne dieses Gesetzes sind:
 
 4. der Tierseuchenbekämpfung an das Friedrich-Loeffler-Institut, Bundesforschungsinstitut für Tiergesundheit, und an die für die Tierseuchenbekämpfung zuständigen Behörden der Länder,
 
-5. des Tierschutzesa)an das Bundesministerium undb)an die für den Tierschutz zuständigen Behörden des Landes, an das Bundesministerium und an die für den Tierschutz zuständigen Behörden des Landes,
+5. des Tierschutzes
+
+a) an das Bundesministerium und
+
+b) an die für den Tierschutz zuständigen Behörden des Landes,
 
 6. der Agrarstatistik an das statistische Amt des Landes,
+
+soweit die Übermittlung zu dem jeweils genannten Zweck erforderlich ist. Die Übermittlung von Daten nach Satz 1 Nr. 2 und 5 Buchstabe a darf nur in anonymisierter Form erfolgen.
 
 (4) Im Falle einer Betriebsaufgabe sind die diesen Betrieb betreffenden Daten für die Dauer von drei Jahren aufzubewahren. Die Frist beginnt mit Ablauf des 31. Dezember desjenigen Jahres, in das die Aufgabe des Betriebes fällt. Nach Ablauf der Aufbewahrungsfrist sind die Daten zu löschen. Vorschriften, nach denen eine längere Aufbewahrungsfrist besteht, bleiben unberührt.
 

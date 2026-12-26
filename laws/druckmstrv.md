@@ -5,6 +5,7 @@ Drucker-(Buchdrucker-)Handwerk
 **Abkürzung:** DruckMstrV
 **Ausfertigungsdatum:** 1984-08-16
 **Stand:** Geändert durch Art. 2 Abs. 4 V v. 18.1.2022 I 39
+**Status:** Seit 2026-11-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

@@ -2,7 +2,7 @@
 
 **Abkürzung:** PNUPZV
 **Ausfertigungsdatum:** 2013-09-30
-**Stand:** Berichtigung v. 15.10.2020 I 2180 ist berücksichtigt
+**Hinweis:** Berichtigung v. 15.10.2020 I 2180 ist berücksichtigt
 
 ---
 
@@ -26,6 +26,8 @@
 
 2. für einen nachhaltig wirkenden herausragenden besonderen Erfolg,
 
+wenn eine entsprechende Leistung oder ein entsprechender Erfolg auch zukünftig zu erwarten ist. Bei Leistungs- oder Erfolgsabfall ist die Zulage mit Wirkung für die Zukunft zu widerrufen.
+
 (2) Die Zulage darf höchstens für drei Jahre bewilligt werden. Wiedergewährung ist zulässig.
 
 (3) Die Zulage wird mit den Dienstbezügen ausgezahlt. Sie darf 25 Prozent des monatlichen Endgrundgehaltes der Besoldungsgruppe, der die Beamtin oder der Beamte angehört, nicht überschreiten.
@@ -37,3 +39,5 @@ Der Vorstand des Postnachfolgeunternehmens entscheidet,
 1. in welchem Umfang Mittel für Prämien und Zulagen zur Verfügung gestellt werden,
 
 2. ob für eine Leistung oder einen Erfolg eine Prämie oder Zulage gewährt wird.
+
+Der Vorstand kann die Befugnis nach Satz 1 Nummer 2 auf Dienstvorgesetzte nach § 3 Absatz 1 Satz 1 des Postpersonalrechtsgesetzes übertragen. Die Dienstvorgesetzten können die Befugnis für ihre Zuständigkeitsbereiche weiter übertragen.

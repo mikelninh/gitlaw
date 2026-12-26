@@ -2,7 +2,8 @@
 
 **Abkürzung:** KrWG
 **Ausfertigungsdatum:** 2012-02-24
-**Stand:** Zuletzt geändert durch Art. 5 G v. 2.3.2023 I Nr. 56
+**Stand:** Zuletzt geändert durch Art. 17 G v. 22.7.2026 I Nr. 224
+**Hinweis:** Änderung durch Art. 3 G v. 13.10.2026 I Nr. 304 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet
 
 ---
 
@@ -30,11 +31,27 @@
 
 (2) Die Vorschriften dieses Gesetzes gelten nicht für
 
-1. Stoffe, die zu entsorgen sind a)nach dem Lebensmittel- und Futtermittelgesetzbuch in der Fassung der Bekanntmachung vom 22. August 2011 (BGBl. I S. 1770) in der jeweils geltenden Fassung, soweit es für Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetische Mittel, Bedarfsgegenstände und mit Lebensmitteln verwechselbare Produkte gilt,b)nach dem Tabakerzeugnisgesetz vom 4. April 2016 (BGBl. I S. 569) in der jeweils geltenden Fassung,c)nach dem Milch- und Margarinegesetz vom 25. Juli 1990 (BGBl. I S. 1471), das zuletzt durch Artikel 2 des Gesetzes vom 18. Januar 2019 (BGBl. I S. 33) geändert worden ist, in der jeweils geltenden Fassung,d)nach dem Tiergesundheitsgesetz vom 22. Mai 2013 (BGBl. I S. 1324),e)nach dem Pflanzenschutzgesetz in der Fassung der Bekanntmachung vom 14. Mai 1998 (BGBl. I S. 971, 1527, 3512), das zuletzt durch Artikel 278 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung sowief)nach den auf Grund der in den Buchstaben a bis e genannten Gesetze erlassenen Rechtsverordnungen, nach dem Lebensmittel- und Futtermittelgesetzbuch in der Fassung der Bekanntmachung vom 22. August 2011 (BGBl. I S. 1770) in der jeweils geltenden Fassung, soweit es für Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetische Mittel, Bedarfsgegenstände und mit Lebensmitteln verwechselbare Produkte gilt, nach dem Tabakerzeugnisgesetz vom 4. April 2016 (BGBl. I S. 569) in der jeweils geltenden Fassung, nach dem Milch- und Margarinegesetz vom 25. Juli 1990 (BGBl. I S. 1471), das zuletzt durch Artikel 2 des Gesetzes vom 18. Januar 2019 (BGBl. I S. 33) geändert worden ist, in der jeweils geltenden Fassung, nach dem Tiergesundheitsgesetz vom 22. Mai 2013 (BGBl. I S. 1324), nach dem Pflanzenschutzgesetz in der Fassung der Bekanntmachung vom 14. Mai 1998 (BGBl. I S. 971, 1527, 3512), das zuletzt durch Artikel 278 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung sowie nach den auf Grund der in den Buchstaben a bis e genannten Gesetze erlassenen Rechtsverordnungen,
+1. Stoffe, die zu entsorgen sind
+
+a) nach dem Lebensmittel- und Futtermittelgesetzbuch in der Fassung der Bekanntmachung vom 22. August 2011 (BGBl. I S. 1770) in der jeweils geltenden Fassung, soweit es für Lebensmittel, Lebensmittel-Zusatzstoffe, kosmetische Mittel, Bedarfsgegenstände und mit Lebensmitteln verwechselbare Produkte gilt,
+
+b) nach dem Tabakerzeugnisgesetz vom 4. April 2016 (BGBl. I S. 569) in der jeweils geltenden Fassung,
+
+c) nach dem Milch- und Margarinegesetz vom 25. Juli 1990 (BGBl. I S. 1471), das zuletzt durch Artikel 2 des Gesetzes vom 18. Januar 2019 (BGBl. I S. 33) geändert worden ist, in der jeweils geltenden Fassung,
+
+d) nach dem Tiergesundheitsgesetz vom 22. Mai 2013 (BGBl. I S. 1324),
+
+e) nach dem Pflanzenschutzgesetz in der Fassung der Bekanntmachung vom 14. Mai 1998 (BGBl. I S. 971, 1527, 3512), das zuletzt durch Artikel 278 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung sowie
+
+f) nach den auf Grund der in den Buchstaben a bis e genannten Gesetze erlassenen Rechtsverordnungen,
 
 2. tierische Nebenprodukte, soweit diese nach der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte und zur Aufhebung der Verordnung (EG) Nr. 1774/2002 (Verordnung über tierische Nebenprodukte) (ABl. L 300 vom 14.11.2009, S. 1) in der jeweils geltenden Fassung, nach den zu ihrer Durchführung ergangenen Rechtsakten der Europäischen Union, nach dem Tierische Nebenprodukte-Beseitigungsgesetz vom 25. Januar 2004 (BGBl. I S. 82), das zuletzt durch Artikel 279 der Verordnung vom 19. Juni 2020 (BGBl. I S. 1328) geändert worden ist, in der jeweils geltenden Fassung, oder nach den auf Grund des Tierische Nebenprodukte-Beseitigungsgesetzes erlassenen Rechtsverordnungen abzuholen, zu sammeln, zu befördern, zu lagern, zu behandeln, zu verarbeiten, zu verwenden, zu beseitigen oder in Verkehr zu bringen sind, mit Ausnahme derjenigen tierischen Nebenprodukte, die zur Verbrennung, Lagerung auf einer Deponie oder Verwendung in einer Biogas- oder Kompostieranlage bestimmt sind,
 
-3. Stoffe, die a)bestimmt sind für die Verwendung als Einzelfuttermittel gemäß Artikel 3 Absatz 2 Buchstabe g der Verordnung (EG) Nr. 767/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über das Inverkehrbringen und die Verwendung von Futtermitteln, zur Änderung der Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 79/373/EWG des Rates, 80/511/EWG der Kommission, 82/471/EWG des Rates, 83/228/EWG des Rates, 93/74/EWG des Rates, 93/113/EG des Rates und 96/25/EG des Rates und der Entscheidung 2004/217/EG der Kommission (ABl. L 229 vom 1.9.2009, S. 1; L 192 vom 22.7.2011, S. 71), die zuletzt durch die Verordnung (EU) 2018/1903 (ABl. L 310 vom 6.12.2018, S. 22) geändert worden ist, undb)weder aus tierischen Nebenprodukten bestehen noch tierische Nebenprodukte enthalten, bestimmt sind für die Verwendung als Einzelfuttermittel gemäß Artikel 3 Absatz 2 Buchstabe g der Verordnung (EG) Nr. 767/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über das Inverkehrbringen und die Verwendung von Futtermitteln, zur Änderung der Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 79/373/EWG des Rates, 80/511/EWG der Kommission, 82/471/EWG des Rates, 83/228/EWG des Rates, 93/74/EWG des Rates, 93/113/EG des Rates und 96/25/EG des Rates und der Entscheidung 2004/217/EG der Kommission (ABl. L 229 vom 1.9.2009, S. 1; L 192 vom 22.7.2011, S. 71), die zuletzt durch die Verordnung (EU) 2018/1903 (ABl. L 310 vom 6.12.2018, S. 22) geändert worden ist, und weder aus tierischen Nebenprodukten bestehen noch tierische Nebenprodukte enthalten,
+3. Stoffe, die
+
+a) bestimmt sind für die Verwendung als Einzelfuttermittel gemäß Artikel 3 Absatz 2 Buchstabe g der Verordnung (EG) Nr. 767/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über das Inverkehrbringen und die Verwendung von Futtermitteln, zur Änderung der Verordnung (EG) Nr. 1831/2003 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 79/373/EWG des Rates, 80/511/EWG der Kommission, 82/471/EWG des Rates, 83/228/EWG des Rates, 93/74/EWG des Rates, 93/113/EG des Rates und 96/25/EG des Rates und der Entscheidung 2004/217/EG der Kommission (ABl. L 229 vom 1.9.2009, S. 1; L 192 vom 22.7.2011, S. 71), die zuletzt durch die Verordnung (EU) 2018/1903 (ABl. L 310 vom 6.12.2018, S. 22) geändert worden ist, und
+
+b) weder aus tierischen Nebenprodukten bestehen noch tierische Nebenprodukte enthalten,
 
 4. Körper von Tieren, die nicht durch Schlachtung zu Tode gekommen sind, einschließlich von solchen Tieren, die zur Tilgung von Tierseuchen getötet wurden, soweit diese Tierkörper nach den in Nummer 2 genannten Rechtsvorschriften zu beseitigen oder zu verarbeiten sind,
 
@@ -74,6 +91,8 @@
 
 2. deren ursprüngliche Zweckbestimmung entfällt oder aufgegeben wird, ohne dass ein neuer Verwendungszweck unmittelbar an deren Stelle tritt.
 
+Für die Beurteilung der Zweckbestimmung ist die Auffassung des Erzeugers oder Besitzers unter Berücksichtigung der Verkehrsanschauung zugrunde zu legen.
+
 (4) Der Besitzer muss sich Stoffen oder Gegenständen im Sinne des Absatzes 1 entledigen, wenn diese nicht mehr entsprechend ihrer ursprünglichen Zweckbestimmung verwendet werden, auf Grund ihres konkreten Zustandes geeignet sind, gegenwärtig oder künftig das Wohl der Allgemeinheit, insbesondere die Umwelt, zu gefährden und deren Gefährdungspotenzial nur durch eine ordnungsgemäße und schadlose Verwertung oder gemeinwohlverträgliche Beseitigung nach den Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen ausgeschlossen werden kann.
 
 (5) Gefährlich im Sinne dieses Gesetzes sind die Abfälle, die durch Rechtsverordnung nach § 48 Satz 2 oder auf Grund einer solchen Rechtsverordnung bestimmt worden sind. Nicht gefährlich im Sinne dieses Gesetzes sind alle übrigen Abfälle.
@@ -84,6 +103,22 @@
 
 2. aus anderen Herkunftsbereichen, wenn diese Abfälle auf Grund ihrer Beschaffenheit und Zusammensetzung mit Abfällen aus privaten Haushaltungen vergleichbar sind.
 
+Keine Siedlungsabfälle im Sinne des Satzes 1 sind
+
+a) Abfälle aus Produktion,
+
+b) Abfälle aus Landwirtschaft,
+
+c) Abfälle aus Forstwirtschaft,
+
+d) Abfälle aus Fischerei,
+
+e) Abfälle aus Abwasseranlagen,
+
+f) Bau- und Abbruchabfälle und
+
+g) Altfahrzeuge.
+
 (6) Inertabfälle im Sinne dieses Gesetzes sind mineralische Abfälle,
 
 1. die keinen wesentlichen physikalischen, chemischen oder biologischen Veränderungen unterliegen,
@@ -93,6 +128,8 @@
 3. die sich nicht biologisch abbauen und
 
 4. die andere Materialien, mit denen sie in Kontakt kommen, nicht in einer Weise beeinträchtigen, die zu nachteiligen Auswirkungen auf Mensch und Umwelt führen könnte.
+
+Die gesamte Auslaugbarkeit und der Schadstoffgehalt der Abfälle sowie die Ökotoxizität des Sickerwassers müssen unerheblich sein und dürfen insbesondere nicht die Qualität von Oberflächen- oder Grundwasser gefährden.
 
 (6a) Bau- und Abbruchabfälle im Sinne dieses Gesetzes sind Abfälle, die durch Bau- und Abbruchtätigkeiten entstehen.
 
@@ -158,7 +195,13 @@
 
 (27) Deponien im Sinne dieses Gesetzes sind Beseitigungsanlagen zur Ablagerung von Abfällen oberhalb der Erdoberfläche (oberirdische Deponien) oder unterhalb der Erdoberfläche (Untertagedeponien). Zu den Deponien zählen auch betriebsinterne Abfallbeseitigungsanlagen für die Ablagerung von Abfällen, in denen ein Erzeuger von Abfällen die Abfallbeseitigung am Erzeugungsort vornimmt.
 
-(28) Stand der Technik im Sinne dieses Gesetzes ist der Entwicklungsstand fortschrittlicher Verfahren, Einrichtungen oder Betriebsweisen, der die praktische Eignung einer Maßnahme zur Begrenzung von Emissionen in Luft, Wasser und Boden, zur Gewährleistung der Anlagensicherheit, zur Gewährleistung einer umweltverträglichen Abfallentsorgung oder sonst zur Vermeidung oder Verminderung von Auswirkungen auf die Umwelt zur Erreichung eines allgemein hohen Schutzniveaus für die Umwelt insgesamt gesichert erscheinen lässt. Bei der Bestimmung des Standes der Technik sind insbesondere die in Anlage 3 aufgeführten Kriterien zu berücksichtigen.
+(27a) Deponien nach der Richtlinie 2010/75/EU im Sinne dieses Gesetzes sind Deponien gemäß Artikel 10 in Verbindung mit Anhang I Nummer 5.4 der Richtlinie 2010/75/EU mit einer Aufnahmekapazität von über 10 Tonnen Abfall pro Tag oder einer Gesamtkapazität von über 25 000 Tonnen, mit Ausnahme der Deponien für Inertabfälle.
+
+(27b) Für folgende Begriffe gelten die Begriffsbestimmungen des § 3 Absatz 3 sowie 6a bis 6c, 6e, 6f, 6h bis 6l des Bundes-Immissionsschutzgesetzes: Emissionen, BVT-Merkblatt, BVT-Schlussfolgerungen, Emissionsbandbreiten, Zukunftstechniken, Emissionsbandbreiten für Zukunftstechniken, Umweltleistung, Orientierungswerte für die Umweltleistung, Umweltleistungsvergleichswert, mit den besten verfügbaren Techniken assoziierte Umweltleistungswerte und mit Zukunftstechniken assoziierte Umweltleistungswerte.
+
+(27c) Eine tiefgreifende industrielle Transformation im Sinne dieses Gesetzes ist die Einführung von Zukunftstechniken oder des Standes der Technik, die eine erhebliche Änderung der Konstruktion oder Technologie einer Deponie oder in einem Teil einer Deponie beinhaltet, verbunden mit dem Ziel der Klimaneutralität und der gleichzeitigen Reduzierung anderer Umweltauswirkungen, zu einer sehr weitgehenden Verringerung der Treibhausgasemissionen führt, zumindest auf das Maß, das durch die dem Stand der Technik entsprechende Maßnahmen erreicht werden kann, wobei medienübergreifende Auswirkungen zu berücksichtigen sind.
+
+(28) Stand der Technik im Sinne dieses Gesetzes ist der Entwicklungsstand fortschrittlicher Verfahren, Einrichtungen oder Betriebsweisen, der die praktische Eignung einer Maßnahme zur Begrenzung von Emissionen in Luft, Wasser und Boden, zur Gewährleistung der Anlagensicherheit, zur Gewährleistung einer umweltverträglichen Abfallentsorgung oder sonst zur Vermeidung oder Verminderung von Auswirkungen auf die Umwelt zur Erreichung eines allgemein hohen Schutzniveaus für die Umwelt insgesamt einschließlich der menschlichen Gesundheit und des Klimaschutzes gesichert erscheinen lässt. Bei der Bestimmung des Standes der Technik sind insbesondere die in Anlage 3 aufgeführten Kriterien zu berücksichtigen.
 
 ### § 4 — Nebenprodukte
 
@@ -194,7 +237,11 @@
 
 3. die Qualitätskriterien, soweit erforderlich auch Schadstoffgrenzwerte, für Stoffe und Gegenstände im Sinne des Absatzes 1; die Qualitätskriterien müssen im Einklang mit den geltenden technischen Anforderungen, Rechtsvorschriften oder Normen für Erzeugnisse stehen,
 
-4. die Anforderungen an Managementsysteme, mit denen die Einhaltung der Kriterien für das Ende der Abfalleigenschaft nachgewiesen wird, einschließlich der Anforderungen a)an die Qualitätskontrolle und die Eigenüberwachung undb)an eine Akkreditierung oder sonstige Form der Fremdüberwachung der Managementsysteme, soweit dies erforderlich ist, sowie an die Qualitätskontrolle und die Eigenüberwachung und an eine Akkreditierung oder sonstige Form der Fremdüberwachung der Managementsysteme, soweit dies erforderlich ist, sowie
+4. die Anforderungen an Managementsysteme, mit denen die Einhaltung der Kriterien für das Ende der Abfalleigenschaft nachgewiesen wird, einschließlich der Anforderungen
+
+a) an die Qualitätskontrolle und die Eigenüberwachung und
+
+b) an eine Akkreditierung oder sonstige Form der Fremdüberwachung der Managementsysteme, soweit dies erforderlich ist, sowie
 
 5. das Erfordernis und die Inhalte einer Konformitätserklärung.
 
@@ -223,6 +270,8 @@
 3. die einzusetzende oder zu gewinnende Energie sowie
 
 4. die Anreicherung von Schadstoffen in Erzeugnissen, in Abfällen zur Verwertung oder in daraus gewonnenen Erzeugnissen.
+
+Die technische Möglichkeit, die wirtschaftliche Zumutbarkeit und die sozialen Folgen der Maßnahme sind zu beachten.
 
 (3) Die Anlage 5 enthält eine nicht abschließende Liste von Beispielen für Maßnahmen und wirtschaftliche Instrumente zur Schaffung von Anreizen für die Anwendung der Abfallhierarchie von Verwertungsverfahren.
 
@@ -254,6 +303,8 @@
 
 2. Anforderungen an die Hochwertigkeit der Verwertung.
 
+Durch Rechtsverordnung nach Satz 1 kann insbesondere bestimmt werden, dass die Verwertung des Abfalls entsprechend seiner Art, Beschaffenheit, Menge und Inhaltsstoffe durch mehrfache, hintereinander geschaltete stoffliche und anschließende energetische Verwertungsmaßnahmen (Kaskadennutzung) zu erfolgen hat.
+
 (3) (weggefallen)
 
 ### § 9 — Getrennte Sammlung und Behandlung von Abfällen zur Verwertung
@@ -270,7 +321,13 @@
 
 3. die getrennte Sammlung unter Berücksichtigung guter Praxis der Abfallsammlung technisch nicht möglich ist oder
 
-4. die getrennte Sammlung im Vergleich zur gemeinsamen Sammlung für den Verpflichteten unverhältnismäßig hohe Kosten verursachen würde; dabei sind zu berücksichtigen: a)die Kosten nachteiliger Auswirkungen auf Mensch und Umwelt, die mit einer gemeinsamen Sammlung und der nachfolgenden Behandlung der Abfälle verbunden sind,b)die Möglichkeit von Effizienzsteigerungen bei der Abfallsammlung und -behandlung undc)die Möglichkeit, aus der Vermarktung der getrennt gesammelten Abfälle Erlöse zu erzielen. die Kosten nachteiliger Auswirkungen auf Mensch und Umwelt, die mit einer gemeinsamen Sammlung und der nachfolgenden Behandlung der Abfälle verbunden sind, die Möglichkeit von Effizienzsteigerungen bei der Abfallsammlung und -behandlung und die Möglichkeit, aus der Vermarktung der getrennt gesammelten Abfälle Erlöse zu erzielen.
+4. die getrennte Sammlung im Vergleich zur gemeinsamen Sammlung für den Verpflichteten unverhältnismäßig hohe Kosten verursachen würde; dabei sind zu berücksichtigen:
+
+a) die Kosten nachteiliger Auswirkungen auf Mensch und Umwelt, die mit einer gemeinsamen Sammlung und der nachfolgenden Behandlung der Abfälle verbunden sind,
+
+b) die Möglichkeit von Effizienzsteigerungen bei der Abfallsammlung und -behandlung und
+
+c) die Möglichkeit, aus der Vermarktung der getrennt gesammelten Abfälle Erlöse zu erzielen.
 
 (4) Soweit Abfälle zur Vorbereitung zur Wiederverwendung oder zum Recycling getrennt gesammelt worden sind, ist eine energetische Verwertung nur zulässig für die Abfallfraktionen, die bei der nachgelagerten Behandlung der getrennt gesammelten Abfälle angefallen sind, und nur soweit die energetische Verwertung dieser Abfallfraktionen den Schutz von Mensch und Umwelt unter Berücksichtigung der in § 6 Absatz 2 Satz 2 und 3 festgelegten Kriterien am besten oder in gleichwertiger Weise wie die Vorbereitung zur Wiederverwendung oder das Recycling gewährleistet. § 7 Absatz 4 gilt entsprechend.
 
@@ -298,13 +355,21 @@
 
 3. Anforderungen an das Bereitstellen, Überlassen, Sammeln und Einsammeln von Abfällen durch Hol- und Bringsysteme, jeweils auch in einer einheitlichen Wertstofftonne oder durch eine einheitliche Wertstofferfassung in vergleichbarer Qualität gemeinsam mit gleichartigen Erzeugnissen oder mit auf dem gleichen Wege zu verwertenden Erzeugnissen, die jeweils einer verordneten Rücknahme nach § 25 unterliegen, festzulegen,
 
-4. für bestimmte Abfälle, deren Verwertung auf Grund ihrer Art, Beschaffenheit oder Menge in besonderer Weise geeignet ist, Beeinträchtigungen des Wohls der Allgemeinheit, vor allem der in § 15 Absatz 2 Satz 2 genannten Schutzgüter, herbeizuführen, nach Herkunftsbereich, Anfallstelle oder Ausgangsprodukt festzulegen, a)dass diese nur in bestimmter Menge oder Beschaffenheit oder nur für bestimmte Zwecke in Verkehr gebracht oder verwertet werden dürfen,b)dass diese mit bestimmter Beschaffenheit nicht in Verkehr gebracht werden dürfen, dass diese nur in bestimmter Menge oder Beschaffenheit oder nur für bestimmte Zwecke in Verkehr gebracht oder verwertet werden dürfen, dass diese mit bestimmter Beschaffenheit nicht in Verkehr gebracht werden dürfen,
+4. für bestimmte Abfälle, deren Verwertung auf Grund ihrer Art, Beschaffenheit oder Menge in besonderer Weise geeignet ist, Beeinträchtigungen des Wohls der Allgemeinheit, vor allem der in § 15 Absatz 2 Satz 2 genannten Schutzgüter, herbeizuführen, nach Herkunftsbereich, Anfallstelle oder Ausgangsprodukt festzulegen,
+
+a) dass diese nur in bestimmter Menge oder Beschaffenheit oder nur für bestimmte Zwecke in Verkehr gebracht oder verwertet werden dürfen,
+
+b) dass diese mit bestimmter Beschaffenheit nicht in Verkehr gebracht werden dürfen,
 
 5. Anforderungen an die Verwertung von mineralischen Abfällen in technischen Bauwerken festzulegen.
 
 (2) Durch Rechtsverordnung nach Absatz 1 können auch Verfahren zur Überprüfung der dort festgelegten Anforderungen bestimmt werden, insbesondere
 
-1. dass Nachweise oder Register zu führen und vorzulegen sind, a)auch ohne eine Anordnung nach § 51, oderb)abweichend von bestimmten Anforderungen nach den §§ 49 und 50 oder einer Rechtsverordnung nach § 52, auch ohne eine Anordnung nach § 51, oder abweichend von bestimmten Anforderungen nach den §§ 49 und 50 oder einer Rechtsverordnung nach § 52,
+1. dass Nachweise oder Register zu führen und vorzulegen sind,
+
+a) auch ohne eine Anordnung nach § 51, oder
+
+b) abweichend von bestimmten Anforderungen nach den §§ 49 und 50 oder einer Rechtsverordnung nach § 52,
 
 2. dass die Entsorger von Abfällen diese bei Annahme oder Weitergabe in bestimmter Art und Weise zu überprüfen und das Ergebnis dieser Prüfung in den Nachweisen oder Registern zu verzeichnen haben,
 
@@ -354,6 +419,8 @@
 
 5. dass bestimmte Arten von Bioabfällen und Klärschlämmen nach Ausgangsstoff, Art, Beschaffenheit, Herkunft, Menge, Art oder Zeit der Aufbringung auf den Boden, Beschaffenheit des Bodens, Standortverhältnissen und Nutzungsart nicht, nur in bestimmten Mengen, nur in einer bestimmten Beschaffenheit oder nur für bestimmte Zwecke in Verkehr gebracht oder verwertet werden dürfen.
 
+Durch Rechtsverordnung nach Satz 1 können entsprechend Satz 1 Nummer 3 bis 5 auch Anforderungen für die gemeinsame Verwertung von Bioabfällen und Klärschlämmen mit anderen Abfällen, Stoffen oder Materialien festgelegt werden. Anforderungen nach Satz 1 Nummer 4 und 5, auch in Verbindung mit Satz 2, können nicht festgelegt werden, soweit die ordnungsgemäße und schadlose Verwertung von Bioabfällen und Klärschlämmen durch Regelungen des Düngerechts gewährleistet ist.
+
 (3) Durch Rechtsverordnung nach Absatz 2 Satz 1 können auch Verfahren zur Überprüfung der dort festgelegten Anforderungen an die Verwertung von Bioabfällen und Klärschlämmen bestimmt werden, insbesondere
 
 1. Untersuchungspflichten hinsichtlich der Wirksamkeit der Behandlung, der Beschaffenheit der unbehandelten und behandelten Bioabfälle und Klärschlämme, der anzuwendenden Verfahren oder der anderen Maßnahmen,
@@ -363,6 +430,16 @@
 3. Untersuchungen des Bodens sowie
 
 4. Verfahren zur Überprüfung der Anforderungen entsprechend § 10 Absatz 2 Nummer 1 bis 9 und Absatz 3.
+
+Durch Rechtsverordnung nach Absatz 2 Satz 1 Nummer 1 kann vorgeschrieben werden, dass derjenige, der bestimmte Bioabfälle oder Klärschlämme, an deren schadlose Verwertung nach Maßgabe des § 7 Absatz 2 und 3, des § 8 Absatz 1, der §§ 9 und 9a auf Grund ihrer Art, Beschaffenheit oder Menge besondere Anforderungen zu stellen sind, in Verkehr bringt oder verwertet,
+
+1. dies anzuzeigen hat,
+
+2. dazu einer Erlaubnis bedarf,
+
+3. bestimmten Anforderungen an seine Zuverlässigkeit genügen muss oder
+
+4. seine notwendige Sach- oder Fachkunde in einem näher festzulegenden Verfahren nachzuweisen hat.
 
 (4) Die Landesregierungen können Rechtsverordnungen im Sinne der Absätze 2 und 3 für die Verwertung von Bioabfällen und Klärschlämmen und für die Aufbringung von Bioabfällen und Klärschlämmen auf Böden erlassen, soweit die Bundesregierung von der Ermächtigung keinen Gebrauch macht. Die Landesregierungen können die Ermächtigung nach Satz 1 durch Rechtsverordnung ganz oder teilweise auf andere Behörden übertragen.
 
@@ -460,6 +537,16 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 
 3. Verfahren zur Überprüfung der Anforderungen entsprechend § 10 Absatz 2 Nummer 1 bis 9 und Absatz 3.
 
+Durch Rechtsverordnung nach Satz 1 Nummer 1 und 2 kann vorgeschrieben werden, dass derjenige, der bestimmte Abfälle, an deren Behandlung, Sammlung, Einsammlung, Beförderung, Lagerung und Ablagerung nach Maßgabe des § 15 auf Grund ihrer Art, Beschaffenheit oder Menge besondere Anforderungen zu stellen sind, in Verkehr bringt oder beseitigt,
+
+1. dies anzuzeigen hat,
+
+2. dazu einer Erlaubnis bedarf,
+
+3. bestimmten Anforderungen an seine Zuverlässigkeit genügen muss oder
+
+4. seine notwendige Sach- oder Fachkunde in einem näher festzulegenden Verfahren nachzuweisen hat.
+
 ## Abschnitt 4: Öffentlich-rechtliche Entsorgung und Beauftragung Dritter
 
 ### § 17 — Überlassungspflichten
@@ -476,6 +563,8 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 
 4. die durch gewerbliche Sammlung einer ordnungsgemäßen und schadlosen Verwertung zugeführt werden, soweit überwiegende öffentliche Interessen dieser Sammlung nicht entgegenstehen.
 
+Satz 1 Nummer 3 und 4 gilt nicht für gemischte Abfälle aus privaten Haushaltungen und gefährliche Abfälle. Sonderregelungen der Überlassungspflicht durch Rechtsverordnungen nach den §§ 10, 16 und 25 bleiben unberührt.
+
 (3) Überwiegende öffentliche Interessen nach Absatz 2 Satz 1 Nummer 4 stehen einer gewerblichen Sammlung entgegen, wenn die Sammlung in ihrer konkreten Ausgestaltung, auch im Zusammenwirken mit anderen Sammlungen, die Funktionsfähigkeit des öffentlich-rechtlichen Entsorgungsträgers, des von diesem beauftragten Dritten oder des auf Grund einer Rechtsverordnung nach § 25 eingerichteten Rücknahmesystems gefährdet. Eine Gefährdung der Funktionsfähigkeit des öffentlich-rechtlichen Entsorgungsträgers oder des von diesem beauftragten Dritten ist anzunehmen, wenn die Erfüllung der nach § 20 bestehenden Entsorgungspflichten zu wirtschaftlich ausgewogenen Bedingungen verhindert oder die Planungssicherheit und Organisationsverantwortung wesentlich beeinträchtigt wird. Eine wesentliche Beeinträchtigung der Planungssicherheit und Organisationsverantwortung des öffentlich-rechtlichen Entsorgungsträgers ist insbesondere anzunehmen, wenn durch die gewerbliche Sammlung
 
 1. Abfälle erfasst werden, für die der öffentlich-rechtliche Entsorgungsträger oder der von diesem beauftragte Dritte eine haushaltsnahe oder sonstige hochwertige getrennte Erfassung und Verwertung der Abfälle durchführt,
@@ -483,6 +572,8 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 2. die Stabilität der Gebühren gefährdet wird oder
 
 3. die diskriminierungsfreie und transparente Vergabe von Entsorgungsleistungen im Wettbewerb erheblich erschwert oder unterlaufen wird.
+
+Satz 3 Nummer 1 und 2 gilt nicht, wenn die vom gewerblichen Sammler angebotene Sammlung und Verwertung der Abfälle wesentlich leistungsfähiger ist als die von dem öffentlich-rechtlichen Entsorgungsträger oder dem von ihm beauftragten Dritten bereits angebotene oder konkret geplante Leistung. Bei der Beurteilung der Leistungsfähigkeit sind sowohl die in Bezug auf die Ziele der Kreislaufwirtschaft zu beurteilenden Kriterien der Qualität und der Effizienz, des Umfangs und der Dauer der Erfassung und Verwertung der Abfälle als auch die aus Sicht aller privaten Haushalte im Gebiet des öffentlich-rechtlichen Entsorgungsträgers zu beurteilende gemeinwohlorientierte Servicegerechtigkeit der Leistung zugrunde zu legen. Leistungen, die über die unmittelbare Sammel- und Verwertungsleistung hinausgehen, insbesondere Entgeltzahlungen, sind bei der Beurteilung der Leistungsfähigkeit nicht zu berücksichtigen.
 
 (4) Die Länder können zur Sicherstellung der umweltverträglichen Beseitigung Andienungs- und Überlassungspflichten für gefährliche Abfälle zur Beseitigung bestimmen. Andienungspflichten für gefährliche Abfälle zur Verwertung, die die Länder bis zum 7. Oktober 1996 bestimmt haben, bleiben unberührt.
 
@@ -507,6 +598,8 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 1. Angaben über die Größe und Organisation des Trägers der gemeinnützigen Sammlung sowie gegebenenfalls des Dritten, der mit der Sammlung beauftragt wird, sowie
 
 2. Angaben über Art, Ausmaß und Dauer der Sammlung.
+
+Die Behörde kann verlangen, dass der Anzeige der gemeinnützigen Sammlung Unterlagen entsprechend Absatz 2 Nummer 3 bis 5 beizufügen sind.
 
 (4) Die zuständige Behörde fordert den von der gewerblichen oder gemeinnützigen Sammlung betroffenen öffentlich-rechtlichen Entsorgungsträger auf, für seinen Zuständigkeitsbereich eine Stellungnahme innerhalb einer Frist von zwei Monaten abzugeben. Hat der öffentlich-rechtliche Entsorgungsträger bis zum Ablauf dieser Frist keine Stellungnahme abgegeben, ist davon auszugehen, dass sich dieser nicht äußern will.
 
@@ -545,6 +638,8 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 7. Sperrmüll; die öffentlich-rechtlichen Entsorgungsträger sammeln Sperrmüll in einer Weise, welche die Vorbereitung zur Wiederverwendung und das Recycling der einzelnen Bestandteile ermöglicht und
 
 8. gefährliche Abfälle; die öffentlich-rechtlichen Entsorgungsträger stellen sicher, dass sich die gefährlichen Abfälle bei der Sammlung nicht mit anderen Abfällen vermischen.
+
+Die Verpflichtung zur getrennten Sammlung von Textilabfällen nach Satz 1 Nummer 6 gilt ab dem 1. Januar 2025.
 
 (3) Die öffentlich-rechtlichen Entsorgungsträger können mit Zustimmung der zuständigen Behörde Abfälle von der Entsorgung ausschließen, soweit diese der Rücknahmepflicht auf Grund einer nach § 25 erlassenen Rechtsverordnung oder auf Grund eines Gesetzes unterliegen und entsprechende Rücknahmeeinrichtungen tatsächlich zur Verfügung stehen. Satz 1 gilt auch für Abfälle zur Beseitigung aus anderen Herkunftsbereichen als privaten Haushaltungen, soweit diese nach Art, Menge oder Beschaffenheit nicht mit den in Haushaltungen anfallenden Abfällen entsorgt werden können oder die Sicherheit der umweltverträglichen Beseitigung im Einklang mit den Abfallwirtschaftsplänen der Länder durch einen anderen öffentlich-rechtlichen Entsorgungsträger oder Dritten gewährleistet ist. Die öffentlich-rechtlichen Entsorgungsträger können den Ausschluss von der Entsorgung nach den Sätzen 1 und 2 mit Zustimmung der zuständigen Behörde widerrufen, soweit die dort genannten Voraussetzungen für einen Ausschluss nicht mehr vorliegen.
 
@@ -608,13 +703,27 @@ Zur Festlegung von Anforderungen nach § 23 wird die Bundesregierung ermächtigt
 
 3. bestimmte Erzeugnisse nur in bestimmter, die Abfallentsorgung spürbar entlastender Weise in Verkehr gebracht werden dürfen, insbesondere in einer Form, die die mehrfache Verwendung oder die Verwertung erleichtert,
 
-4. bestimmte Erzeugnisse nicht in Verkehr gebracht werden dürfen, wenn a)bei der Verwertung oder Beseitigung der nach Gebrauch der Erzeugnisse entstehenden Abfälle die Freisetzung von Schadstoffen nicht oder nur mit unverhältnismäßig hohem Aufwand verhindert werden könnte und die umweltverträgliche Verwertung oder Beseitigung nicht auf andere Weise sichergestellt werden kann,b)ihre Verwendung in erheblichem Umfang zur Vermüllung der Umwelt beiträgt und dies nicht oder nur mit unverhältnismäßig hohem Aufwand verhindert werden kann, bei der Verwertung oder Beseitigung der nach Gebrauch der Erzeugnisse entstehenden Abfälle die Freisetzung von Schadstoffen nicht oder nur mit unverhältnismäßig hohem Aufwand verhindert werden könnte und die umweltverträgliche Verwertung oder Beseitigung nicht auf andere Weise sichergestellt werden kann, ihre Verwendung in erheblichem Umfang zur Vermüllung der Umwelt beiträgt und dies nicht oder nur mit unverhältnismäßig hohem Aufwand verhindert werden kann,
+4. bestimmte Erzeugnisse nicht in Verkehr gebracht werden dürfen, wenn
+
+a) bei der Verwertung oder Beseitigung der nach Gebrauch der Erzeugnisse entstehenden Abfälle die Freisetzung von Schadstoffen nicht oder nur mit unverhältnismäßig hohem Aufwand verhindert werden könnte und die umweltverträgliche Verwertung oder Beseitigung nicht auf andere Weise sichergestellt werden kann,
+
+b) ihre Verwendung in erheblichem Umfang zur Vermüllung der Umwelt beiträgt und dies nicht oder nur mit unverhältnismäßig hohem Aufwand verhindert werden kann,
 
 5. bestimmte Erzeugnisse in bestimmter Weise zu kennzeichnen sind, um insbesondere die Erfüllung der Pflichten nach § 7 Absatz 2 und 3, § 8 Absatz 1 oder § 9 Absatz 1 und 3 im Anschluss an die Rücknahme zu sichern oder zu fördern,
 
 6. bestimmte Erzeugnisse wegen der im Erzeugnis enthaltenen kritischen Rohstoffe, sonstiger Materialien oder des Schadstoffgehalts der nach Gebrauch der Erzeugnisse entstehenden Abfälle nur mit einer Kennzeichnung in Verkehr gebracht werden dürfen, die insbesondere auf die Notwendigkeit einer Rückgabe an die Hersteller, Vertreiber oder bestimmte Dritte hinweist,
 
-7. für bestimmte Erzeugnisse an der Abgabestelle oder der Stelle des Inverkehrbringens Hinweise zu geben oder die Erzeugnisse zu kennzeichnen sind im Hinblick auf a)die Vermeidung der nach Gebrauch der Erzeugnisse entstandenen Abfälle und die Wiederverwendbarkeit der Erzeugnisse,b)die Vermeidung der Vermüllung der Umwelt durch die nach Gebrauch der Erzeugnisse entstandenen Abfälle,c)den Einsatz von sekundären Rohstoffen, insbesondere Rezyklaten, sowie die Recyclingfähigkeit der nach Gebrauch der Erzeugnisse entstandenen Abfälle,d)die umweltverträgliche Verwertung und Beseitigung der nach Gebrauch der Erzeugnisse entstandenen Abfälle unde)die Rückgabemöglichkeit im Falle einer verordneten Rücknahme- oder Rückgabepflicht nach § 25, die Vermeidung der nach Gebrauch der Erzeugnisse entstandenen Abfälle und die Wiederverwendbarkeit der Erzeugnisse, die Vermeidung der Vermüllung der Umwelt durch die nach Gebrauch der Erzeugnisse entstandenen Abfälle, den Einsatz von sekundären Rohstoffen, insbesondere Rezyklaten, sowie die Recyclingfähigkeit der nach Gebrauch der Erzeugnisse entstandenen Abfälle, die umweltverträgliche Verwertung und Beseitigung der nach Gebrauch der Erzeugnisse entstandenen Abfälle und die Rückgabemöglichkeit im Falle einer verordneten Rücknahme- oder Rückgabepflicht nach § 25,
+7. für bestimmte Erzeugnisse an der Abgabestelle oder der Stelle des Inverkehrbringens Hinweise zu geben oder die Erzeugnisse zu kennzeichnen sind im Hinblick auf
+
+a) die Vermeidung der nach Gebrauch der Erzeugnisse entstandenen Abfälle und die Wiederverwendbarkeit der Erzeugnisse,
+
+b) die Vermeidung der Vermüllung der Umwelt durch die nach Gebrauch der Erzeugnisse entstandenen Abfälle,
+
+c) den Einsatz von sekundären Rohstoffen, insbesondere Rezyklaten, sowie die Recyclingfähigkeit der nach Gebrauch der Erzeugnisse entstandenen Abfälle,
+
+d) die umweltverträgliche Verwertung und Beseitigung der nach Gebrauch der Erzeugnisse entstandenen Abfälle und
+
+e) die Rückgabemöglichkeit im Falle einer verordneten Rücknahme- oder Rückgabepflicht nach § 25,
 
 8. bestimmte Erzeugnisse, für die die Erhebung eines Pfandes nach § 25 verordnet wurde, entsprechend zu kennzeichnen sind, gegebenenfalls mit Angabe der Höhe des Pfandes,
 
@@ -638,7 +747,13 @@ Zur Festlegung von Anforderungen nach § 23 wird die Bundesregierung ermächtigt
 
 6. bestimmter Erzeugnisse Systeme zur Förderung der Wiederverwendung und Reparatur zu unterstützen haben,
 
-7. einen Nachweis zu führen haben a)über die in Verkehr gebrachten Erzeugnisse, deren Eigenschaften und Mengen,b)über die Rücknahme von Abfällen und die Beteiligung an Rücknahmesystemen sowiec)über Art, Menge und Bewirtschaftung der zurückgenommenen Erzeugnisse oder der nach Gebrauch der Erzeugnisse entstehenden Abfälle, über die in Verkehr gebrachten Erzeugnisse, deren Eigenschaften und Mengen, über die Rücknahme von Abfällen und die Beteiligung an Rücknahmesystemen sowie über Art, Menge und Bewirtschaftung der zurückgenommenen Erzeugnisse oder der nach Gebrauch der Erzeugnisse entstehenden Abfälle,
+7. einen Nachweis zu führen haben
+
+a) über die in Verkehr gebrachten Erzeugnisse, deren Eigenschaften und Mengen,
+
+b) über die Rücknahme von Abfällen und die Beteiligung an Rücknahmesystemen sowie
+
+c) über Art, Menge und Bewirtschaftung der zurückgenommenen Erzeugnisse oder der nach Gebrauch der Erzeugnisse entstehenden Abfälle,
 
 8. Belege nach Nummer 7 beizubringen, einzubehalten, aufzubewahren oder auf Verlangen vorzuzeigen haben sowie
 
@@ -652,7 +767,11 @@ Zur Festlegung von Anforderungen nach § 23 wird die Bundesregierung ermächtigt
 
 3. dass derjenige, der die Kosten zu tragen hat, einen Nachweis darüber zu erbringen hat, dass er über die erforderlichen finanziellen oder finanziellen und organisatorischen Mittel verfügt, um den Verpflichtungen im Rahmen der Produktverantwortung nachzukommen, insbesondere durch Leisten einer Sicherheit oder Bilden betrieblicher Rücklagen,
 
-4. dass derjenige, der die Kosten zu tragen hat, eine geeignete Eigenkontrolle einzurichten und durchzuführen hat zur Prüfung und Bewertung a)seiner Finanzen, einschließlich der Kostenverteilung, undb)der Qualität der Daten, für die eine Nachweisführung nach Absatz 1 Nummer 7 verordnet wurde, seiner Finanzen, einschließlich der Kostenverteilung, und der Qualität der Daten, für die eine Nachweisführung nach Absatz 1 Nummer 7 verordnet wurde,
+4. dass derjenige, der die Kosten zu tragen hat, eine geeignete Eigenkontrolle einzurichten und durchzuführen hat zur Prüfung und Bewertung
+
+a) seiner Finanzen, einschließlich der Kostenverteilung, und
+
+b) der Qualität der Daten, für die eine Nachweisführung nach Absatz 1 Nummer 7 verordnet wurde,
 
 5. dass derjenige, der die Kosten zu tragen hat, eine Prüfung der Eigenkontrolle nach Nummer 4 durch einen von der zuständigen Behörde bekannt gegebenen Sachverständigen, eine von dieser Behörde bekannt gegebene Stelle oder eine sonstige Person, die über die erforderliche Fach- und Sachkunde verfügt, durchführen zu lassen hat,
 
@@ -683,6 +802,8 @@ Zur Festlegung von Anforderungen nach § 23 wird die Bundesregierung ermächtigt
 3. die umweltverträgliche Verwertung oder Beseitigung der Abfälle gewährleistet bleibt und
 
 4. durch die Rücknahme die Kreislaufwirtschaft gefördert wird.
+
+Eine Förderung der Kreislaufwirtschaft ist anzunehmen, wenn die geplante Rücknahme und Verwertung der Abfälle insgesamt mindestens so hochwertig erfolgen wie die Rücknahme und Verwertung, die von dem zuständigen öffentlich-rechtlichen Entsorgungsträger, den von ihm beauftragten Dritten oder einer gemeinnützigen oder gewerblichen Sammlung im Entsorgungsgebiet angeboten wird. § 26a Absatz 3 gilt entsprechend.
 
 (4) Auf Antrag des Herstellers oder Vertreibers wird die Feststellung der Wahrnehmung der Produktverantwortung auch auf nicht gefährliche Abfälle von Erzeugnissen erstreckt, die nicht von dem Hersteller oder Vertreiber selbst hergestellt oder vertrieben wurden, wenn
 
@@ -744,6 +865,14 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 4. die Abfallentsorgungsanlagen, die zur Sicherung der Beseitigung von Abfällen sowie der Verwertung von gemischten Abfällen aus privaten Haushaltungen einschließlich solcher, die dabei auch in anderen Herkunftsbereichen gesammelt werden, im Inland erforderlich sind.
 
+Die Abfallwirtschaftspläne weisen Folgendes aus:
+
+1. die zugelassenen Abfallentsorgungsanlagen im Sinne des Satzes 2 Nummer 4 sowie
+
+2. die Flächen, die für Deponien, für sonstige Abfallbeseitigungsanlagen sowie für Abfallentsorgungsanlagen im Sinne des Satzes 2 Nummer 4 geeignet sind.
+
+Die Abfallwirtschaftspläne können ferner bestimmen, welcher Entsorgungsträger vorgesehen ist und welcher Abfallentsorgungsanlage im Sinne des Satzes 2 Nummer 4 sich die Entsorgungspflichtigen zu bedienen haben.
+
 (2) Bei der Darstellung des Bedarfs sind zukünftige, innerhalb eines Zeitraums von mindestens zehn Jahren zu erwartende Entwicklungen zu berücksichtigen. Soweit dies zur Darstellung des Bedarfs erforderlich ist, sind Abfallwirtschaftskonzepte und Abfallbilanzen auszuwerten.
 
 (3) Eine Fläche kann als geeignet im Sinne des Absatzes 1 Satz 3 Nummer 2 angesehen werden, wenn ihre Lage, Größe und Beschaffenheit im Hinblick auf die vorgesehene Nutzung mit den abfallwirtschaftlichen Zielsetzungen im Plangebiet übereinstimmen und Belange des Wohls der Allgemeinheit der Eignung der Fläche nicht offensichtlich entgegenstehen. Die Flächenausweisung nach Absatz 1 Satz 3 Nummer 2 ist keine Voraussetzung für die Planfeststellung oder Genehmigung der in § 35 aufgeführten Abfallbeseitigungsanlagen.
@@ -756,13 +885,25 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 1. Angaben über Art, Menge und Herkunft der im Gebiet erzeugten Abfälle und der Abfälle, die voraussichtlich aus dem oder in das deutsche Hoheitsgebiet verbracht werden, sowie eine Abschätzung der zukünftigen Entwicklung der Abfallströme,
 
-2. Angaben über a)bestehende Abfallsammelsysteme und bedeutende Beseitigungs- und Verwertungsanlagen, einschließlich spezieller Vorkehrungen für Altöl, für gefährliche Abfälle und für Abfälle, die erhebliche Mengen kritischer Rohstoffe enthalten, oderb)Abfallströme, für die besondere Bestimmungen nach diesem Gesetz oder auf Grund dieses Gesetzes erlassener Rechtsverordnungen gelten,c)Abfallströme, für die besondere Gesetze über das Inverkehrbringen und die Rücknahme bestimmter Abfallströme oder auf Grund dieser Gesetze erlassener Rechtsverordnungen gelten, bestehende Abfallsammelsysteme und bedeutende Beseitigungs- und Verwertungsanlagen, einschließlich spezieller Vorkehrungen für Altöl, für gefährliche Abfälle und für Abfälle, die erhebliche Mengen kritischer Rohstoffe enthalten, oder Abfallströme, für die besondere Bestimmungen nach diesem Gesetz oder auf Grund dieses Gesetzes erlassener Rechtsverordnungen gelten, Abfallströme, für die besondere Gesetze über das Inverkehrbringen und die Rücknahme bestimmter Abfallströme oder auf Grund dieser Gesetze erlassener Rechtsverordnungen gelten,
+2. Angaben über
+
+a) bestehende Abfallsammelsysteme und bedeutende Beseitigungs- und Verwertungsanlagen, einschließlich spezieller Vorkehrungen für Altöl, für gefährliche Abfälle und für Abfälle, die erhebliche Mengen kritischer Rohstoffe enthalten, oder
+
+b) Abfallströme, für die besondere Bestimmungen nach diesem Gesetz oder auf Grund dieses Gesetzes erlassener Rechtsverordnungen gelten,
+
+c) Abfallströme, für die besondere Gesetze über das Inverkehrbringen und die Rücknahme bestimmter Abfallströme oder auf Grund dieser Gesetze erlassener Rechtsverordnungen gelten,
 
 3. eine Beurteilung der Notwendigkeit der Stilllegung bestehender oder der Errichtung zusätzlicher Abfallentsorgungsanlagen nach Absatz 1 Satz 3 Nummer 1; die Länder stellen sicher, dass die Investitionen und andere Finanzmittel, auch für die zuständigen Behörden, bewertet werden, die für die im Einklang mit dem ersten Halbsatz ermittelten notwendigen Maßnahmen benötigt werden; die Bewertung wird in die entsprechenden Abfallwirtschaftspläne oder andere für das jeweilige Land geltende strategische Dokumente aufgenommen,
 
 4. Informationen über die Maßnahmen zur Erreichung der Zielvorgaben entsprechend Artikel 5 Absatz 3a der Richtlinie 1999/31/EG des Rates vom 26. April 1999 über Abfalldeponien (ABl. L 182 vom 16.7.1999, S. 1), die zuletzt durch die Richtlinie (EU) 2018/850 (ABl. L 150 vom 14.6.2018, S. 100) geändert worden ist, oder die in anderen für das jeweilige Land geltenden strategischen Dokumenten festgelegt sind,
 
-5. eine Beurteilung a)der bestehenden Abfallsammelsysteme, einschließlich der Abfälle, die getrennt gesammelt werden, der geografischen Gebiete, in denen die getrennte Sammlung erfolgt, und der Maßnahmen zur Verbesserung der getrennten Sammlung,b)der Darlegung der Voraussetzungen nach § 9 Absatz 3, sofern keine getrennte Sammlung erfolgt, undc)der Notwendigkeit neuer Sammelsysteme, der bestehenden Abfallsammelsysteme, einschließlich der Abfälle, die getrennt gesammelt werden, der geografischen Gebiete, in denen die getrennte Sammlung erfolgt, und der Maßnahmen zur Verbesserung der getrennten Sammlung, der Darlegung der Voraussetzungen nach § 9 Absatz 3, sofern keine getrennte Sammlung erfolgt, und der Notwendigkeit neuer Sammelsysteme,
+5. eine Beurteilung
+
+a) der bestehenden Abfallsammelsysteme, einschließlich der Abfälle, die getrennt gesammelt werden, der geografischen Gebiete, in denen die getrennte Sammlung erfolgt, und der Maßnahmen zur Verbesserung der getrennten Sammlung,
+
+b) der Darlegung der Voraussetzungen nach § 9 Absatz 3, sofern keine getrennte Sammlung erfolgt, und
+
+c) der Notwendigkeit neuer Sammelsysteme,
 
 6. ausreichende Informationen über die Ansiedlungskriterien zur Standortbestimmung und über die Kapazität künftiger Beseitigungsanlagen oder bedeutender Verwertungsanlagen,
 
@@ -770,9 +911,15 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 8. Maßnahmen zur Bekämpfung und Verhinderung jeglicher Form von Vermüllung sowie zur Reinigung der Umwelt von Abfällen jeder Art,
 
-9. geeignete qualitative und quantitative Indikatoren und Zielvorgaben, auch in Bezug auf a)die Menge des anfallenden Abfalls und seine Behandlung undb)die Siedlungsabfälle, die energetisch verwertet oder beseitigt werden, die Menge des anfallenden Abfalls und seine Behandlung und die Siedlungsabfälle, die energetisch verwertet oder beseitigt werden,
+9. geeignete qualitative und quantitative Indikatoren und Zielvorgaben, auch in Bezug auf
 
-10. Maßnahmen, die zur Umsetzung der Artikel 4 bis 10 der Richtlinie (EU) 2019/904 getroffen wurden.
+a) die Menge des anfallenden Abfalls und seine Behandlung und
+
+b) die Siedlungsabfälle, die energetisch verwertet oder beseitigt werden,
+
+10. Maßnahmen, die zur Umsetzung der Artikel 4 bis 10 der Richtlinie (EU) 2019/904 getroffen wurden,
+
+11. Maßnahmen, die zur Umsetzung der Artikel 48, 50 und 52 der Verordnung (EU) 2025/40 getroffen wurden in einem besonderen Kapitel über Verpackungen und die Bewirtschaftung der daraus entstehenden Abfälle.
 
 (7) Abfallwirtschaftspläne können weiterhin enthalten
 
@@ -818,7 +965,41 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 1. legt die Abfallvermeidungsziele fest; die Ziele sind darauf gerichtet, das Wirtschaftswachstum und die mit der Abfallerzeugung verbundenen Auswirkungen auf Mensch und Umwelt zu entkoppeln,
 
-2. sieht mindestens die folgenden Abfallvermeidungsmaßnahmen vor: a)die Förderung und Unterstützung nachhaltiger Produktions- und Konsummodelle,b)die Förderung der Entwicklung, der Herstellung und der Verwendung von Produkten, die ressourceneffizient und auch in Bezug auf ihre Lebensdauer und den Ausschluss geplanter Obsoleszenz langlebig, reparierbar sowie wiederverwendbar oder aktualisierbar sind,c)die gezielte Identifizierung von Produkten, die kritische Rohstoffe enthalten, um zu verhindern, dass diese Materialien zu Abfall werden,d)die Unterstützung der Wiederverwendung von Produkten und der Schaffung von Systemen zur Förderung von Tätigkeiten zur Reparatur und Wiederverwendung, insbesondere von Elektro- und Elektronikgeräten, Textilien, Möbeln, Verpackungen sowie Baumaterialien und -produkten,e)unbeschadet der Rechte des geistigen Eigentums die Förderung der Verfügbarkeit von Ersatzteilen, Bedienungsanleitungen, technischen Informationen oder anderen Mitteln und Geräten sowie Software, die es ermöglichen, Produkte ohne Beeinträchtigung ihrer Qualität und Sicherheit zu reparieren und wiederzuverwenden,f)die Verringerung der Abfallerzeugung bei Prozessen im Zusammenhang mit der industriellen Produktion, bei der Gewinnung von Mineralien, bei der Herstellung, bei Bau- und Abbruchtätigkeiten, jeweils unter Berücksichtigung der besten verfügbaren Techniken,g)die Verringerung der Verschwendung von Lebensmitteln in der Primärerzeugung, Verarbeitung und Herstellung, im Einzelhandel und bei anderen Formen des Vertriebs von Lebensmitteln, in Gaststätten und bei Verpflegungsdienstleistungen sowie in privaten Haushaltungen, um zu dem Ziel der Vereinten Nationen für nachhaltige Entwicklung beizutragen, bis 2030 die weltweit im Einzelhandel und bei den Verbrauchern pro Kopf anfallenden Lebensmittelabfälle zu halbieren und die Verluste von Lebensmitteln entlang der Produktions- und Lieferkette einschließlich Nachernteverlusten zu reduzieren,h)die Förderung aa)von Lebensmittelspenden und anderen Formen der Umverteilung von Lebensmitteln für den menschlichen Verzehr, damit der Verzehr durch den Menschen Vorrang gegenüber dem Einsatz als Tierfutter und der Verarbeitung zu sonstigen Erzeugnissen hat,bb)von Sachspenden,i)die Förderung der Senkung des Gehalts an gefährlichen Stoffen in Materialien und Produkten,j)die Reduzierung der Entstehung von Abfällen, insbesondere von Abfällen, die sich nicht für die Vorbereitung zur Wiederverwendung oder für das Recycling eignen,k)die Ermittlung von Produkten, die Hauptquellen der Vermüllung insbesondere der Natur und der Meeresumwelt sind, und die Durchführung geeigneter Maßnahmen zur Vermeidung und Reduzierung des durch diese Produkte verursachten Müllaufkommens,l)die Vermeidung und deutliche Reduzierung von Meeresmüll als Beitrag zu dem Ziel der Vereinten Nationen für nachhaltige Entwicklung, jegliche Formen der Meeresverschmutzung zu vermeiden und deutlich zu reduzieren,m)die Entwicklung und Unterstützung von Informationskampagnen, in deren Rahmen für Abfallvermeidung und Vermüllung sensibilisiert wird, sowien)Maßnahmen, die zur Umsetzung der Artikel 4 bis 10 der Richtlinie (EU) 2019/904 getroffen wurden, die Förderung und Unterstützung nachhaltiger Produktions- und Konsummodelle, die Förderung der Entwicklung, der Herstellung und der Verwendung von Produkten, die ressourceneffizient und auch in Bezug auf ihre Lebensdauer und den Ausschluss geplanter Obsoleszenz langlebig, reparierbar sowie wiederverwendbar oder aktualisierbar sind, die gezielte Identifizierung von Produkten, die kritische Rohstoffe enthalten, um zu verhindern, dass diese Materialien zu Abfall werden, die Unterstützung der Wiederverwendung von Produkten und der Schaffung von Systemen zur Förderung von Tätigkeiten zur Reparatur und Wiederverwendung, insbesondere von Elektro- und Elektronikgeräten, Textilien, Möbeln, Verpackungen sowie Baumaterialien und -produkten, unbeschadet der Rechte des geistigen Eigentums die Förderung der Verfügbarkeit von Ersatzteilen, Bedienungsanleitungen, technischen Informationen oder anderen Mitteln und Geräten sowie Software, die es ermöglichen, Produkte ohne Beeinträchtigung ihrer Qualität und Sicherheit zu reparieren und wiederzuverwenden, die Verringerung der Abfallerzeugung bei Prozessen im Zusammenhang mit der industriellen Produktion, bei der Gewinnung von Mineralien, bei der Herstellung, bei Bau- und Abbruchtätigkeiten, jeweils unter Berücksichtigung der besten verfügbaren Techniken, die Verringerung der Verschwendung von Lebensmitteln in der Primärerzeugung, Verarbeitung und Herstellung, im Einzelhandel und bei anderen Formen des Vertriebs von Lebensmitteln, in Gaststätten und bei Verpflegungsdienstleistungen sowie in privaten Haushaltungen, um zu dem Ziel der Vereinten Nationen für nachhaltige Entwicklung beizutragen, bis 2030 die weltweit im Einzelhandel und bei den Verbrauchern pro Kopf anfallenden Lebensmittelabfälle zu halbieren und die Verluste von Lebensmitteln entlang der Produktions- und Lieferkette einschließlich Nachernteverlusten zu reduzieren, die Förderung aa)von Lebensmittelspenden und anderen Formen der Umverteilung von Lebensmitteln für den menschlichen Verzehr, damit der Verzehr durch den Menschen Vorrang gegenüber dem Einsatz als Tierfutter und der Verarbeitung zu sonstigen Erzeugnissen hat,bb)von Sachspenden, von Lebensmittelspenden und anderen Formen der Umverteilung von Lebensmitteln für den menschlichen Verzehr, damit der Verzehr durch den Menschen Vorrang gegenüber dem Einsatz als Tierfutter und der Verarbeitung zu sonstigen Erzeugnissen hat, von Sachspenden, die Förderung der Senkung des Gehalts an gefährlichen Stoffen in Materialien und Produkten, die Reduzierung der Entstehung von Abfällen, insbesondere von Abfällen, die sich nicht für die Vorbereitung zur Wiederverwendung oder für das Recycling eignen, die Ermittlung von Produkten, die Hauptquellen der Vermüllung insbesondere der Natur und der Meeresumwelt sind, und die Durchführung geeigneter Maßnahmen zur Vermeidung und Reduzierung des durch diese Produkte verursachten Müllaufkommens, die Vermeidung und deutliche Reduzierung von Meeresmüll als Beitrag zu dem Ziel der Vereinten Nationen für nachhaltige Entwicklung, jegliche Formen der Meeresverschmutzung zu vermeiden und deutlich zu reduzieren, die Entwicklung und Unterstützung von Informationskampagnen, in deren Rahmen für Abfallvermeidung und Vermüllung sensibilisiert wird, sowie Maßnahmen, die zur Umsetzung der Artikel 4 bis 10 der Richtlinie (EU) 2019/904 getroffen wurden,
+2. sieht mindestens die folgenden Abfallvermeidungsmaßnahmen vor:
+
+a) die Förderung und Unterstützung nachhaltiger Produktions- und Konsummodelle,
+
+b) die Förderung der Entwicklung, der Herstellung und der Verwendung von Produkten, die ressourceneffizient und auch in Bezug auf ihre Lebensdauer und den Ausschluss geplanter Obsoleszenz langlebig, reparierbar sowie wiederverwendbar oder aktualisierbar sind,
+
+c) die gezielte Identifizierung von Produkten, die kritische Rohstoffe enthalten, um zu verhindern, dass diese Materialien zu Abfall werden,
+
+d) die Unterstützung der Wiederverwendung von Produkten und der Schaffung von Systemen zur Förderung von Tätigkeiten zur Reparatur und Wiederverwendung, insbesondere von Elektro- und Elektronikgeräten, Textilien, Möbeln, Verpackungen sowie Baumaterialien und -produkten,
+
+e) unbeschadet der Rechte des geistigen Eigentums die Förderung der Verfügbarkeit von Ersatzteilen, Bedienungsanleitungen, technischen Informationen oder anderen Mitteln und Geräten sowie Software, die es ermöglichen, Produkte ohne Beeinträchtigung ihrer Qualität und Sicherheit zu reparieren und wiederzuverwenden,
+
+f) die Verringerung der Abfallerzeugung bei Prozessen im Zusammenhang mit der industriellen Produktion, bei der Gewinnung von Mineralien, bei der Herstellung, bei Bau- und Abbruchtätigkeiten, jeweils unter Berücksichtigung der besten verfügbaren Techniken,
+
+g) die Verringerung der Verschwendung von Lebensmitteln in der Primärerzeugung, Verarbeitung und Herstellung, im Einzelhandel und bei anderen Formen des Vertriebs von Lebensmitteln, in Gaststätten und bei Verpflegungsdienstleistungen sowie in privaten Haushaltungen, um zu dem Ziel der Vereinten Nationen für nachhaltige Entwicklung beizutragen, bis 2030 die weltweit im Einzelhandel und bei den Verbrauchern pro Kopf anfallenden Lebensmittelabfälle zu halbieren und die Verluste von Lebensmitteln entlang der Produktions- und Lieferkette einschließlich Nachernteverlusten zu reduzieren,
+
+h) die Förderung
+
+aa) von Lebensmittelspenden und anderen Formen der Umverteilung von Lebensmitteln für den menschlichen Verzehr, damit der Verzehr durch den Menschen Vorrang gegenüber dem Einsatz als Tierfutter und der Verarbeitung zu sonstigen Erzeugnissen hat,
+
+bb) von Sachspenden,
+
+i) die Förderung der Senkung des Gehalts an gefährlichen Stoffen in Materialien und Produkten,
+
+j) die Reduzierung der Entstehung von Abfällen, insbesondere von Abfällen, die sich nicht für die Vorbereitung zur Wiederverwendung oder für das Recycling eignen,
+
+k) die Ermittlung von Produkten, die Hauptquellen der Vermüllung insbesondere der Natur und der Meeresumwelt sind, und die Durchführung geeigneter Maßnahmen zur Vermeidung und Reduzierung des durch diese Produkte verursachten Müllaufkommens,
+
+l) die Vermeidung und deutliche Reduzierung von Meeresmüll als Beitrag zu dem Ziel der Vereinten Nationen für nachhaltige Entwicklung, jegliche Formen der Meeresverschmutzung zu vermeiden und deutlich zu reduzieren,
+
+m) die Entwicklung und Unterstützung von Informationskampagnen, in deren Rahmen für Abfallvermeidung und Vermüllung sensibilisiert wird, sowie
+
+n) Maßnahmen, die zur Umsetzung der Artikel 4 bis 10 der Richtlinie (EU) 2019/904 getroffen wurden,
+
+o) Maßnahmen, die zur Umsetzung der Artikel 43 und 51 der Verordnung (EU) 2025/40 getroffen wurden in einem besonderen Kapitel über die Vermeidung von Verpackungen, Verpackungsabfällen und achtlos in der Umwelt entsorgten Verpackungen,
 
 3. legt, soweit erforderlich, weitere Abfallvermeidungsmaßnahmen fest und
 
@@ -864,7 +1045,7 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 (2) Die Errichtung und der Betrieb von Deponien sowie die wesentliche Änderung einer solchen Anlage oder ihres Betriebes bedürfen der Planfeststellung durch die zuständige Behörde. In dem Planfeststellungsverfahren ist eine Umweltverträglichkeitsprüfung nach den Vorschriften des Gesetzes über die Umweltverträglichkeitsprüfung durchzuführen.
 
-(3) § 74 Absatz 6 des Verwaltungsverfahrensgesetzes gilt mit der Maßgabe, dass die zuständige Behörde nur dann an Stelle eines Planfeststellungsbeschlusses auf Antrag oder von Amts wegen eine Plangenehmigung erteilen kann, wenn
+(3) § 74a Absatz 1 bis 3 des Verwaltungsverfahrensgesetzes gilt mit der Maßgabe, dass die zuständige Behörde nur dann an Stelle eines Planfeststellungsbeschlusses auf Antrag oder von Amts wegen eine Plangenehmigung erteilen kann, wenn
 
 1. die Errichtung und der Betrieb einer unbedeutenden Deponie beantragt werden, soweit die Errichtung und der Betrieb keine erheblichen nachteiligen Auswirkungen auf ein in § 2 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung genanntes Schutzgut haben können, oder
 
@@ -872,15 +1053,55 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 3. die Errichtung und der Betrieb einer Deponie beantragt werden, die ausschließlich oder überwiegend der Entwicklung und Erprobung neuer Verfahren dient, und die Genehmigung für einen Zeitraum von höchstens zwei Jahren nach Inbetriebnahme der Anlage erteilt werden soll; soweit diese Deponie der Ablagerung gefährlicher Abfälle dient, darf die Genehmigung für einen Zeitraum von höchstens einem Jahr nach Inbetriebnahme der Anlage erteilt werden.
 
+Die zuständige Behörde soll ein Genehmigungsverfahren durchführen, wenn die wesentliche Änderung keine erheblichen nachteiligen Auswirkungen auf ein in § 2 Absatz 1 des Gesetzes über die Umweltverträglichkeitsprüfung genanntes Schutzgut hat und den Zweck verfolgt, eine wesentliche Verbesserung für diese Schutzgüter herbeizuführen. Eine Plangenehmigung nach Satz 1 Nummer 1 kann nicht erteilt werden
+
+1. für Deponien zur Ablagerung von gefährlichen Abfällen,
+
+2. für Deponien nach der Richtlinie 2010/75/EU zur Ablagerung von nicht gefährlichen Abfällen.
+
 (4) § 15 Absatz 1 Satz 1 bis 4 und Absatz 2 des Bundes-Immissionsschutzgesetzes gilt entsprechend. Satz 1 findet auch auf die in § 39 genannten Deponien Anwendung.
 
 (5) Für nach Absatz 4 anzeigebedürftige Änderungen kann der Träger des Vorhabens eine Planfeststellung oder eine Plangenehmigung beantragen.
+
+### § 35a — Projektmanager
+
+(1) Die für die Feststellung des Plans oder Erteilung der Plangenehmigung zuständige Behörde kann in jeder Stufe des Verfahrens einen Dritten als Projektmanager, der als Verwaltungshelfer beschäftigt werden kann, mit Zustimmung des Vorhabenträgers und auf dessen Kosten mit der Vorbereitung und Durchführung von Verfahrensschritten beauftragen. Sie soll einen Projektmanager nach Satz 1 auf Antrag des Vorhabenträgers beauftragen. Dies kann insbesondere folgende Verfahrensschritte umfassen:
+
+1. die Erstellung von Verfahrensleitplänen unter Bestimmung von Verfahrensabschnitten und Zwischenterminen,
+
+2. die Fristenkontrolle,
+
+3. die Koordinierung von erforderlichen Sachverständigengutachten,
+
+4. das Qualitätsmanagement der Anträge und Unterlagen der Vorhabenträger,
+
+5. die erste Auswertung der eingereichten Stellungnahmen,
+
+6. die organisatorische Vorbereitung eines Erörterungstermins,
+
+7. die Leitung des Erörterungstermins,
+
+8. den Entwurf der Niederschrift,
+
+9. den Entwurf der Entscheidung nach § 36 sowie
+
+10. die Prüfung der Vollständigkeit der Unterlagen.
+
+(2) Die Entscheidung nach § 36 trifft allein die für die Feststellung des Plans oder Erteilung der Plangenehmigung zuständige Behörde.
+
+(3) Stimmt der Träger des Vorhabens zu, kann die für die Feststellung des Plans oder Erteilung der Plangenehmigung zuständige Behörde bei der Beauftragung des Projektmanagers mit diesem vereinbaren, dass die Zahlungspflicht unmittelbar zwischen Vorhabenträger und Projektmanager entsteht und eine Abrechnung zwischen diesen erfolgt. Der Projektmanager ist verpflichtet, die Abrechnungsunterlagen ebenfalls der Genehmigungsbehörde zu übermitteln. Die Genehmigungsbehörde prüft, ob die vom Projektmanager abgerechneten Leistungen dem jeweiligen Auftrag entsprechen, und teilt dem Vorhabenträger das Ergebnis dieser Prüfung unverzüglich mit.
 
 ### § 36 — Erteilung, Sicherheitsleistung, Nebenbestimmungen
 
 (1) Der Planfeststellungsbeschluss nach § 35 Absatz 2 darf nur erlassen oder die Plangenehmigung nach § 35 Absatz 3 darf nur erteilt werden, wenn
 
-1. sichergestellt ist, dass das Wohl der Allgemeinheit nicht beeinträchtigt wird, insbesondere a)keine Gefahren für die in § 15 Absatz 2 Satz 2 genannten Schutzgüter hervorgerufen werden können,b)Vorsorge gegen die Beeinträchtigungen der in § 15 Absatz 2 Satz 2 genannten Schutzgüter in erster Linie durch bauliche, betriebliche oder organisatorische Maßnahmen entsprechend dem Stand der Technik getroffen wird undc)Energie sparsam und effizient verwendet wird, keine Gefahren für die in § 15 Absatz 2 Satz 2 genannten Schutzgüter hervorgerufen werden können, Vorsorge gegen die Beeinträchtigungen der in § 15 Absatz 2 Satz 2 genannten Schutzgüter in erster Linie durch bauliche, betriebliche oder organisatorische Maßnahmen entsprechend dem Stand der Technik getroffen wird und Energie sparsam und effizient verwendet wird,
+1. sichergestellt ist, dass das Wohl der Allgemeinheit nicht beeinträchtigt wird, insbesondere
+
+a) keine Gefahren für die in § 15 Absatz 2 Satz 2 genannten Schutzgüter hervorgerufen werden können,
+
+b) Vorsorge gegen die Beeinträchtigungen der in § 15 Absatz 2 Satz 2 genannten Schutzgüter in erster Linie durch bauliche, betriebliche oder organisatorische Maßnahmen entsprechend dem Stand der Technik getroffen wird und
+
+c) Energie sparsam und effizient verwendet wird,
 
 2. keine Tatsachen bekannt sind, aus denen sich Bedenken gegen die Zuverlässigkeit des Betreibers oder der für die Errichtung, Leitung oder Beaufsichtigung des Betriebes oder für die Nachsorge der Deponie verantwortlichen Personen ergeben,
 
@@ -890,6 +1111,12 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 5. die für verbindlich erklärten Feststellungen eines Abfallwirtschaftsplans dem Vorhaben nicht entgegenstehen.
 
+(1a) Für Deponien nach der Richtlinie 2010/75/EU darf der Planfeststellungsbeschluss nach § 35 Absatz 2 nur erlassen oder geändert oder die Plangenehmigung nach § 35 Absatz 3 nur erteilt werden, wenn zusätzlich zu den Anforderungen nach Absatz 1 sichergestellt ist, dass, soweit noch nicht erfolgt,
+
+1. materielle Ressourcen und Wasser effizient genutzt werden, auch durch Wiederverwendung, und
+
+2. ein Umweltmanagementsystem eingerichtet und bis zum Beginn der Stilllegungsphase dauerhaft umgesetzt wird.
+
 (2) Dem Erlass eines Planfeststellungsbeschlusses oder der Erteilung einer Plangenehmigung stehen die in Absatz 1 Nummer 4 genannten nachteiligen Wirkungen auf das Recht eines anderen nicht entgegen, wenn sie durch Auflagen oder Bedingungen verhütet oder ausgeglichen werden können oder der Betroffene den nachteiligen Wirkungen auf sein Recht nicht widerspricht. Absatz 1 Nummer 4 gilt nicht, wenn das Vorhaben dem Wohl der Allgemeinheit dient. Wird in diesem Fall der Planfeststellungsbeschluss erlassen, ist der Betroffene für den dadurch eingetretenen Vermögensnachteil in Geld zu entschädigen.
 
 (3) Die zuständige Behörde soll verlangen, dass der Betreiber einer Deponie für die Rekultivierung sowie zur Verhinderung oder Beseitigung von Beeinträchtigungen des Wohls der Allgemeinheit nach Stilllegung der Anlage Sicherheit im Sinne von § 232 des Bürgerlichen Gesetzbuchs leistet oder ein gleichwertiges Sicherungsmittel erbringt.
@@ -898,15 +1125,35 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 ### § 37 — Zulassung des vorzeitigen Beginns
 
-(1) In einem Planfeststellungs- oder Plangenehmigungsverfahren kann die für die Feststellung des Plans oder Erteilung der Plangenehmigung zuständige Behörde unter dem Vorbehalt des Widerrufs für einen Zeitraum von sechs Monaten zulassen, dass bereits vor Feststellung des Plans oder der Erteilung der Plangenehmigung mit der Errichtung einschließlich der Maßnahmen, die zur Prüfung der Betriebstüchtigkeit der Deponie erforderlich sind, begonnen wird, wenn
+(1) In einem Planfeststellungs- oder Plangenehmigungsverfahren für ein Vorhaben nach § 35 Absatz 2 Satz 1 kann die für die Feststellung des Plans oder für die Erteilung der Plangenehmigung zuständige Behörde vorläufig zulassen, dass bereits vor Feststellung des Plans oder der Erteilung der Plangenehmigung in Teilen mit der Errichtung oder Änderung der Anlage einschließlich der Vorarbeiten begonnen wird, wenn
 
-1. mit einer Entscheidung zugunsten des Trägers des Vorhabens gerechnet werden kann,
+1. unter Berücksichtigung der Stellungnahmen der Träger öffentlicher Belange einschließlich der Gebietskörperschaften mit einer Entscheidung im Planfeststellungs- oder Plangenehmigungsverfahren zugunsten des Vorhabenträgers gerechnet werden kann,
 
-2. an dem vorzeitigen Beginn ein öffentliches Interesse besteht und
+2. der Vorhabenträger ein berechtigtes oder ein öffentliches Interesse an der Zulassung des vorzeitigen Baubeginns darlegt,
 
-3. der Träger des Vorhabens sich verpflichtet, alle bis zur Entscheidung durch die Ausführung verursachten Schäden zu ersetzen und, sofern kein Planfeststellungsbeschluss oder keine Plangenehmigung erfolgt, den früheren Zustand wiederherzustellen.
+3. der Vorhabenträger nur Maßnahmen durchführt, die reversibel sind,
 
-(2) Die zuständige Behörde hat die Leistung einer Sicherheit zu verlangen, soweit dies erforderlich ist, um die Erfüllung der Verpflichtungen des Trägers des Vorhabens nach Absatz 1 Satz 1 Nummer 3 zu sichern.
+4. der Vorhabenträger über die für die Maßnahmen notwendigen privaten Rechte verfügt und
+
+5. der Vorhabenträger sich verpflichtet,
+
+a) alle Schäden zu ersetzen, die bis zur Entscheidung im Planfeststellungs- oder Plangenehmigungsverfahren durch die Maßnahmen verursacht worden sind, und
+
+b) sofern kein Planfeststellungsbeschluss oder keine Plangenehmigung erfolgt, einen mit dem früheren Zustand im Wesentlichen gleichartigen Zustand herzustellen.
+
+Satz 1 Nummer 1 findet auf Antrag des Antragstellers keine Anwendung in Verfahren zur Erteilung
+
+1. einer Planfeststellung oder Plangenehmigung für eine Deponie auf einem bereits bestehenden Standort und
+
+2. einer Änderungsgenehmigung.
+
+In den Fällen des Satzes 2 dürfen die für die beantragten vorläufigen Maßnahmen relevanten Vorschriften dieses Gesetzes und der aufgrund dieses Gesetzes erlassenen Vorschriften sowie sonstige für die beantragten vorläufigen Maßnahmen relevante öffentlich-rechtliche Vorschriften und Belange des Arbeitsschutzes der vorzeitigen Zulassung nicht entgegenstehen. Ausnahmsweise können irreversible Maßnahmen zugelassen werden, wenn sie nur wirtschaftliche Schäden verursachen und für diese Schäden eine Entschädigung in Geld geleistet wird. Die Zulassung erfolgt auf Antrag des Vorhabenträgers und unter dem Vorbehalt des Widerrufs.
+
+(2) Die für die Feststellung des Plans oder für die Erteilung der Plangenehmigung zuständige Behörde kann die Leistung einer Sicherheit verlangen, soweit dies erforderlich ist, um die Erfüllung der Verpflichtungen des Vorhabenträgers nach Absatz 1 Satz 1 Nummer 5 zu sichern. Soweit die zugelassenen Maßnahmen durch die Planfeststellung oder Plangenehmigung für unzulässig erklärt sind, ordnet die Behörde gegenüber dem Träger des Vorhabens an, einen mit dem früheren Zustand im Wesentlichen gleichartigen Zustand wiederherzustellen. Dies gilt auch, wenn der Antrag auf Planfeststellung oder Plangenehmigung zurückgenommen wurde. Satz 1 gilt entsprechend.
+
+(3) Die Entscheidung über die Zulassung des vorzeitigen Baubeginns ist den Beteiligten zuzustellen.
+
+(4) Widerspruch und Anfechtungsklage gegen die Zulassung des vorzeitigen Baubeginns haben keine aufschiebende Wirkung.
 
 ### § 38 — Planfeststellungsverfahren und weitere Verwaltungsverfahren
 
@@ -940,6 +1187,8 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 3. der zuständigen Behörde alle Überwachungsergebnisse zu melden, aus denen sich Anhaltspunkte für erhebliche nachteilige Auswirkungen auf Mensch und Umwelt ergeben.
 
+Besteht der Verdacht, dass von einer endgültig stillgelegten Deponie nach Absatz 3 schädliche Bodenveränderungen oder sonstige Gefahren für den Einzelnen oder die Allgemeinheit ausgehen, so sind für die Erfassung, Untersuchung, Bewertung und Sanierung die Vorschriften des Bundes-Bodenschutzgesetzes anzuwenden.
+
 (3) Die zuständige Behörde hat den Abschluss der Stilllegung (endgültige Stilllegung) festzustellen.
 
 (4) Die Verpflichtung nach Absatz 1 besteht auch für Betreiber von Anlagen, in denen gefährliche Abfälle anfallen.
@@ -956,9 +1205,7 @@ Hersteller und Vertreiber, die Abfälle auf Grund einer Rechtsverordnung nach §
 
 (4) Die Verpflichtung nach Absatz 1, eine Emissionserklärung abzugeben, entsteht mit Inkrafttreten der Rechtsverordnung nach Absatz 2.
 
-### § 42 — Zugang zu Informationen
-
-Planfeststellungsbeschlüsse nach § 35 Absatz 2, Plangenehmigungen nach § 35 Absatz 3, Anordnungen nach § 39 und alle Ablehnungen und Änderungen dieser Entscheidungen sowie die bei der zuständigen Behörde vorliegenden Ergebnisse der Überwachung der von einer Deponie ausgehenden Emissionen sind nach den Bestimmungen des Umweltinformationsgesetzes mit Ausnahme des § 12 des Umweltinformationsgesetzes der Öffentlichkeit zugänglich; für Landesbehörden gelten die landesrechtlichen Vorschriften.
+### § 42 — (weggefallen)
 
 ### § 43 — Anforderungen an Deponien
 
@@ -974,13 +1221,29 @@ Planfeststellungsbeschlüsse nach § 35 Absatz 2, Plangenehmigungen nach § 35 A
 
 5. die Betreiber während des Betriebes und in der Nachsorgephase bestimmte Mess- und Überwachungsmaßnahmen vorzunehmen haben oder vornehmen lassen müssen,
 
-6. die Betreiber durch einen Sachverständigen bestimmte Prüfungen vornehmen lassen müssen a)während der Errichtung oder sonst vor der Inbetriebnahme der Deponie,b)nach Inbetriebnahme der Deponie oder einer Änderung im Sinne des § 35 Absatz 2 oder Absatz 5,c)in regelmäßigen Abständen oderd)bei oder nach der Stilllegung, während der Errichtung oder sonst vor der Inbetriebnahme der Deponie, nach Inbetriebnahme der Deponie oder einer Änderung im Sinne des § 35 Absatz 2 oder Absatz 5, in regelmäßigen Abständen oder bei oder nach der Stilllegung,
+6. die Betreiber durch einen Sachverständigen bestimmte Prüfungen vornehmen lassen müssen
 
-7. es den Betreibern erst nach einer Abnahme durch die zuständige Behörde gestattet ist, a)die Deponie in Betrieb zu nehmen,b)eine wesentliche Änderung in Betrieb zu nehmen oderc)die Stilllegung abzuschließen, die Deponie in Betrieb zu nehmen, eine wesentliche Änderung in Betrieb zu nehmen oder die Stilllegung abzuschließen,
+a) während der Errichtung oder sonst vor der Inbetriebnahme der Deponie,
+
+b) nach Inbetriebnahme der Deponie oder einer Änderung im Sinne des § 35 Absatz 2 oder Absatz 5,
+
+c) in regelmäßigen Abständen oder
+
+d) bei oder nach der Stilllegung,
+
+7. es den Betreibern erst nach einer Abnahme durch die zuständige Behörde gestattet ist,
+
+a) die Deponie in Betrieb zu nehmen,
+
+b) eine wesentliche Änderung in Betrieb zu nehmen oder
+
+c) die Stilllegung abzuschließen,
 
 8. bei bestimmten Ereignissen der Betreiber innerhalb bestimmter Fristen die zuständige Behörde unterrichten muss, die erforderlichen Maßnahmen zur Begrenzung und Vermeidung von Beeinträchtigungen des Wohls der Allgemeinheit ergreifen muss oder die zuständige Behörde den Betreiber zu solchen Maßnahmen verpflichten muss,
 
 9. die Betreiber der zuständigen Behörde während des Betriebes und in der Nachsorgephase unverzüglich alle Überwachungsergebnisse, aus denen sich Anhaltspunkte für erhebliche nachteilige Umweltauswirkungen ergeben, sowie bestimmte Ereignisse, die solche Auswirkungen haben können, zu melden und der zuständigen Behörde regelmäßig einen Bericht über die Ergebnisse der in der Rechtsverordnung vorgeschriebenen Mess- und Überwachungsmaßnahmen vorzulegen haben.
+
+Bei der Festlegung der Anforderungen sind insbesondere mögliche Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes zu berücksichtigen; ein hohes Schutzniveau für die Umwelt insgesamt ist zu gewährleisten.
 
 (2) In der Rechtsverordnung nach Absatz 1 kann bestimmt werden, inwieweit die nach Absatz 1 zur Vorsorge gegen Beeinträchtigungen der in § 15 Absatz 2 Satz 2 genannten Schutzgüter festgelegten Anforderungen nach Ablauf bestimmter Übergangsfristen erfüllt werden müssen, soweit zum Zeitpunkt des Inkrafttretens der Rechtsverordnung in einem Planfeststellungsbeschluss, einer Plangenehmigung oder einer landesrechtlichen Vorschrift geringere Anforderungen gestellt worden sind. Bei der Bestimmung der Dauer der Übergangsfristen und der einzuhaltenden Anforderungen sind insbesondere Art, Beschaffenheit und Menge der abgelagerten Abfälle, die Standortbedingungen, Art, Menge und Gefährlichkeit der von den Deponien ausgehenden Emissionen sowie die Nutzungsdauer und technische Besonderheiten der Deponien zu berücksichtigen. Die Sätze 1 und 2 gelten für die in § 39 Absatz 1 und 2 genannten Deponien entsprechend.
 
@@ -995,6 +1258,96 @@ Planfeststellungsbeschlüsse nach § 35 Absatz 2, Plangenehmigungen nach § 35 A
 3. zu bestimmen, wie lange die Sicherheit nach Nummer 1 geleistet oder ein anderes gleichwertiges Sicherungsmittel erbracht werden muss.
 
 (5) Durch Rechtsverordnung nach Absatz 1 können auch Verfahren zur Überprüfung der dort festgelegten Anforderungen bestimmt werden, insbesondere Verfahren entsprechend § 10 Absatz 2 Nummer 1 bis 9 und Absatz 3.
+
+### § 43a — Anforderungen an Deponien nach der Richtlinie 2010/75/EU
+
+(1) Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 68) durch Rechtsverordnung mit Zustimmung des Bundesrates vorzuschreiben, dass die Errichtung, die Beschaffenheit, der Betrieb, der Zustand nach Stilllegung und die betreibereigene Überwachung von Deponien nach der Richtlinie 2010/75/EU zur Erfüllung der sich aus § 36 Absatz 1 und 1a sowie der §§ 39 und 40 sowie zur Umsetzung von Rechtsakten der Europäischen Union zu dem in § 1 genannten Zweck bestimmten Anforderungen genügen müssen, insbesondere, dass
+
+1. der Einsatz von materiellen Ressourcen und Wasser bestimmten Anforderungen entsprechen muss,
+
+2. die Deponien bestimmte Umweltleistungsgrenzwerte einhalten müssen,
+
+3. die Betreiber von Deponien Messungen oder Berechnungen der Umweltleistung nach in der Rechtsverordnung näher zu bestimmenden Verfahren vorzunehmen haben oder vornehmen lassen müssen.
+
+(2) Nach jeder Veröffentlichung einer BVT-Schlussfolgerung ist durch Erlass einer Rechtsverordnung unverzüglich zu gewährleisten, dass
+
+1. bei der Festlegung von Emissionsgrenzwerten nach § 43 Absatz 1 Satz 1 Nummer 4 die Emissionen von Deponien nach der Richtlinie 2010/75/EU unter normalen Betriebsbedingungen die in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten nicht überschreiten und für Deponien mit ähnlichen Merkmalen unter Berücksichtigung der gesamten Emissionsbandbreiten die strengstmöglichen Emissionsgrenzwerte festgelegt werden, die bei Anwendung der besten verfügbaren Techniken und unter Berücksichtigung möglicher Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes zur bestmöglichen Gesamtleistung der Deponie insgesamt beitragen, und
+
+2. bei der Festlegung von Umweltleistungsgrenzwerten nach Absatz 1 Nummer 2 die Umweltleistung von Deponien nach der Richtlinie 2010/75/EU unter normalen Betriebsbedingungen das jeweils weniger strenge Ende der mit den besten verfügbaren Techniken assoziierten Umweltleistungswerte einhält.
+
+Wird ein Emissionsgrenzwert festgelegt, der in Bezug auf Werte, Zeiträume und Referenzbedingungen von den in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten abweicht, so ist zu gewährleisten, dass der Betreiber der Deponie der zuständigen Behörde jährlich eine Zusammenfassung der Ergebnisse der Emissionsüberwachung vorlegt, die einen Vergleich mit den in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten ermöglicht. Im Hinblick auf bestehende Deponien ist innerhalb von zwei Jahren nach Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit eine Überprüfung und gegebenenfalls Anpassung der Rechtsverordnung nach Absatz 1 vorzunehmen.
+
+(3) Abweichend von Absatz 2 können in der Rechtsverordnung Emissionsgrenzwerte oberhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten, weniger strenge Umweltleistungsgrenzwerte als in den BVT-Schlussfolgerungen beschrieben und weniger strenge Fristen festgelegt werden, wenn
+
+1. wegen technischer Merkmale der betroffenen Deponie die Anwendung der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten gemessen am Umweltnutzen zu unverhältnismäßig höheren Kosten führen würde,
+
+2. für die Emission von Gerüchen und Lärm wegen des geografischen Standorts und lokaler Umweltbedingungen der betreffenden Deponie die Anwendung der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten gemessen am Umweltnutzen zu unverhältnismäßig höheren Kosten führen würde,
+
+3. wegen technischer Merkmale der betroffenen Deponie die Anwendung der mit den besten verfügbaren Techniken assoziierten Umweltleistungswerte zu erheblichen negativen Umweltauswirkungen, einschließlich medienübergreifender Auswirkungen, führen würde oder für den Deponiebetreiber unverhältnismäßig wäre oder
+
+4. in Deponien Zukunftstechniken für einen Gesamtzeitraum von höchstens 30 Monaten erprobt werden sollen.
+
+Bei der Festlegung von Emissionsgrenzwerten nach Satz 1 sind insbesondere mögliche Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes zu berücksichtigen; es dürfen keine schädlichen Umwelteinwirkungen hervorgerufen werden; ein hohes Schutzniveau für die Umwelt insgesamt ist zu gewährleisten. Emissionsgrenzwerte nach Satz 1 dürfen die in den Anhängen der Richtlinie 2010/75/EU in der Fassung vom 24. April 2024 festgelegten Emissionsgrenzwerte nicht überschreiten. Weniger strenge Umweltleistungsgrenzwerte nach Satz 1 dürfen keine erheblichen Auswirkungen auf die Umwelt verursachen. Bei der Prüfung der Verhältnismäßigkeit gemäß Satz 1 Nummer 1 und 2 sind die in Anlage 6 aufgeführten Kriterien zu berücksichtigen.
+
+(4) Abweichend von Absatz 2 können in der Rechtsverordnung Umweltleistungsgrenzwerte oberhalb der mit den besten verfügbaren Techniken assoziierten Umweltleistungswerte und weniger strenge Fristen festgelegt werden, wenn wegen des geografischen Standortes oder lokaler Umweltbedingungen die Anwendung der Umweltleistungsgrenzwerte zu erheblichen negativen Umweltauswirkungen, einschließlich medienübergreifender Auswirkungen, führen würde oder für den Deponiebetreiber unverhältnismäßig wäre.
+
+(5) In der Rechtsverordnung nach Absatz 1 kann auch bestimmt werden, welche Anforderungen das nach § 36 Absatz 1a Nummer 2 einzurichtende und dauerhaft umzusetzende Umweltmanagementsystem zu erfüllen hat und welche Veröffentlichungspflichten, Berichts- und Vorlagepflichten, Datenerhebungs- und Messverpflichtungen, Konformitätsbewertungen und Nachweispflichten der Betreiber im Zusammenhang mit dem Umweltmanagementsystem zu erfüllen hat, insbesondere, dass
+
+1. das Umweltmanagementsystem Ziele zur Förderung der Nutzung und Erzeugung erneuerbarer Energien, soweit technisch möglich und wirtschaftlich zumutbar, enthält,
+
+2. Orientierungswerte für die Umweltleistung bei der Festlegung von Zielen und Leistungsindikatoren für wesentliche Umweltaspekte im Rahmen des Umweltmanagementsystems berücksichtigt werden müssen.
+
+(6) Nach jeder Veröffentlichung einer BVT-Schlussfolgerung ist durch Erlass einer Rechtsverordnung unverzüglich zu gewährleisten, dass die Orientierungswerte für die Umweltleistung nach Absatz 5 Nummer 2 innerhalb der mit den besten verfügbaren Techniken assoziierten Umweltleistungswerte festgelegt werden. Enthalten die BVT-Schlussfolgerungen Umweltleistungsvergleichswerte, sind die Orientierungswerte für die Umweltleistung als Spannen festzulegen.
+
+### § 43b — Emissionsbegrenzungen und Umweltleistungsbegrenzungen für Deponien nach der Richtlinie 2010/75/EU
+
+(1) Wenn die Anwendung der in einer Rechtsverordnung nach § 43a Absatz 1 festgelegten Emissionsgrenzwerte im Einzelfall für den Deponiebetreiber unverhältnismäßig wäre, so kann die zuständige Behörde abweichende, weniger strenge Emissionsbegrenzungen innerhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten festlegen. Es sind für die betroffene Deponie die strengstmöglichen Emissionsbegrenzungen festzulegen, die bei Anwendung der besten verfügbaren Techniken und unter Berücksichtigung der gesamten Emissionsbandbreiten und möglicher Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes erreichbar sind und zur bestmöglichen Gesamtleistung der Deponie insgesamt beitragen.
+
+(2) Abweichend von den in einer Rechtsverordnung nach § 43a Absatz 1 festgelegten Emissionsgrenzwerten und Umweltleistungsgrenzwerten kann die zuständige Behörde auf Antrag Emissionsbegrenzungen oberhalb der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten, weniger strenge Umweltleistungsbegrenzungen als in den BVT-Schlussfolgerungen genannt und weniger strenge Fristen festlegen, wenn
+
+1. wegen technischer Merkmale der Deponie die Anwendung der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten gemessen am Umweltnutzen für den Deponiebetreiber zu unverhältnismäßig höheren Kosten führen würde,
+
+2. wegen technischer Merkmale der Deponie die Anwendung der Umweltleistungsgrenzwerte zu erheblichen negativen Umweltauswirkungen, einschließlich medienübergreifender Auswirkungen, führen würde oder für den Deponiebetreiber unverhältnismäßig wäre oder
+
+3. in Deponien Zukunftstechniken für einen Gesamtzeitraum von höchstens 30 Monaten erprobt werden sollen.
+
+Bei der Festlegung von Emissionsbegrenzungen nach Satz 1 sind insbesondere mögliche Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes zu berücksichtigen; es dürfen keine schädlichen Umwelteinwirkungen hervorgerufen werden; ein hohes Schutzniveau für die Umwelt insgesamt ist zu gewährleisten. Emissionsbegrenzungen nach Satz 1 dürfen die in den Anhängen der Richtlinie 2010/75/EU in der Fassung vom 24. April 2024 festgelegten Emissionsgrenzwerte nicht überschreiten. Weniger strenge Umweltleistungsbegrenzungen nach Satz 1 dürfen keine erheblichen Auswirkungen auf die Umwelt verursachen. Bei der Prüfung der Verhältnismäßigkeit gemäß Satz 1 Nummer 1 sind die in Anlage 6 aufgeführten Kriterien zu berücksichtigen.
+
+(3) Abweichend von den in einer Rechtsverordnung nach § 43a Absatz 3 festgelegten Umweltleistungsgrenzwerten kann die zuständige Behörde auf Antrag Umweltleistungsbegrenzungen oberhalb der Umweltleistungsgrenzwerte und weniger strenge Fristen festlegen, wenn wegen des geografischen Standortes oder lokaler Umweltbedingungen die Anwendung der Umweltleistungsgrenzwerte zu erheblichen negativen Umweltauswirkungen, einschließlich medienübergreifender Auswirkungen, führen würde oder für den Deponiebetreiber unverhältnismäßig wäre.
+
+(4) Die zuständige Behörde kann auf Antrag Emissionsbegrenzungen festlegen, die in Bezug auf Werte, Zeiträume und Referenzbedingungen von den in einer Verordnung nach § 43a Absatz 1 festgelegten Emissionsgrenzwerten abweichen, sofern ein gleichwertiges Umweltschutzniveau gewährleistet ist.
+
+(5) Nach der Veröffentlichung von BVT-Schlussfolgerungen ist durch die zuständige Behörde bei Erlass einer Planfeststellung oder Plangenehmigung für Deponien nach der Richtlinie 2010/75/EU bis zur Anpassung der Rechtsverordnung nach § 43a Absatz 1 sicherzustellen, dass
+
+1. die Emissionen unter normalen Betriebsbedingungen die in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten nicht überschreiten und unter Berücksichtigung der gesamten Emissionsbandbreiten die strengstmöglichen Emissionsgrenzwerte festgelegt werden, die bei Anwendung der besten verfügbaren Techniken und unter Berücksichtigung möglicher Verlagerungen von nachteiligen Auswirkungen von einem Schutzgut auf ein anderes erreichbar sind und zur bestmöglichen Gesamtleistung der Deponie insgesamt beitragen, und
+
+2. die Umweltleistung unter normalen Betriebsbedingungen die mit den besten verfügbaren Techniken assoziierten Umweltleistungswerte einhält.
+
+Im Fall des Satzes 1 sind die in Rechtsverordnungen vor der Veröffentlichung der neuen BVT-Schlussfolgerungen festgelegten Emissionsgrenzwerte oder Umweltleistungsgrenzwerte nicht mehr anzuwenden, soweit die neu veröffentlichten BVT-Schlussfolgerungen weitergehende Anforderungen stellen. Die Absätze 2 bis 4 gelten entsprechend. Ergeben sich aus der Anpassung der Rechtsverordnung nach § 43a Absatz 3 an die neu veröffentlichten BVT-Schlussfolgerungen nachträglich abweichende Anforderungen, sind diese abweichenden Anforderungen nicht anzuwenden.
+
+(6) Für den Fall, dass eine Rechtsverordnung nach § 43a Absatz 3 für die jeweilige Deponie keine emissionsbezogenen oder umweltleistungsbezogenen Anforderungen vorsieht oder die Anforderungen nicht alle potenziellen Umweltauswirkungen abdecken, gilt bei der Festlegung von Emissionsbegrenzungen und Umweltleistungsbegrenzungen für Deponien nach der Richtlinie 2010/75/EU Absatz 5 entsprechend.
+
+(7) Im Fall des Absatzes 6 hat die zuständige Behörde den Stand der Technik im Einzelfall unter Berücksichtigung der Kriterien in Anlage 3 festzustellen und auf dieser Grundlage Emissionsbegrenzungen festzulegen, wenn
+
+1. für die jeweilige Deponie keine BVT-Schlussfolgerungen vorliegen,
+
+2. die einschlägigen BVT-Schlussfolgerungen keine emissionsbezogenen Anforderungen enthalten oder
+
+3. die Anforderungen in den einschlägigen BVT-Schlussfolgerungen nicht alle potenziellen Umweltauswirkungen abdecken.
+
+Die Emissionsbegrenzungen dürfen die in den Anhängen der Richtlinie 2010/75/EU in der Fassung vom 24. April 2024 festgelegten Emissionsgrenzwerte nicht überschreiten. Bei der Festlegung von Emissionsbegrenzungen nach Satz 1 Nummer 2 ist sicherzustellen, dass ein Umweltschutzniveau gewährleistet wird, das mit den in den BVT-Schlussfolgerungen beschriebenen besten verfügbaren Techniken gleichwertig ist.
+
+### § 43c — Schadensersatz
+
+(1) Verstößt der Betreiber einer Deponie nach der Richtlinie 2010/75/EU gegen die Anforderungen des § 36 Absatz 1 Nummer 1 Buchstabe a oder b in Verbindung mit § 15 Absatz 2 Nummer 1 bis 4 oder die Anforderungen des § 40 Absatz 2 Satz 1 und wird dadurch die Gesundheit eines anderen verletzt, so ist der Betreiber verpflichtet, dem Verletzten den daraus entstehenden Schaden zu ersetzen.
+
+(2) Schadensersatzansprüche nach Absatz 1 verjähren in drei Jahren. Die Verjährungsfrist beginnt mit dem Schluss des Jahres, in dem
+
+1. der Anspruch entstanden ist,
+
+2. der Anspruchsberechtigte Kenntnis erlangt hat oder ohne grobe Fahrlässigkeit hätte erlangen müssen, dass durch einen Verstoß nach Absatz 1 ein Schaden entstanden ist, und
+
+3. der den Anspruch begründende Verstoß beendet ist.
 
 ### § 44 — Kosten der Ablagerung von Abfällen
 
@@ -1021,6 +1374,8 @@ Planfeststellungsbeschlüsse nach § 35 Absatz 2, Plangenehmigungen nach § 35 A
 3. sich durch Langlebigkeit, Reparaturfreundlichkeit, Wiederverwendbarkeit und Recyclingfähigkeit auszeichnen oder
 
 4. im Vergleich zu anderen Erzeugnissen zu weniger oder schadstoffärmeren Abfällen führen oder sich besser zur umweltverträglichen Abfallbewirtschaftung eignen.
+
+Die Pflicht des Satzes 1 gilt, soweit die Erzeugnisse für den vorgesehenen Verwendungszweck geeignet sind, durch ihre Beschaffung oder Verwendung keine unzumutbaren Mehrkosten entstehen, ein ausreichender Wettbewerb gewährleistet wird und keine anderen Rechtsvorschriften entgegenstehen. Soweit vergaberechtliche Bestimmungen anzuwenden sind, sind diese zu beachten. § 7 der Bundeshaushaltsordnung bleibt unberührt. Abweichend von der Pflicht des Satzes 1 ist bei der Beschaffung oder Verwendung von Material und Gebrauchsgütern und bei Bauvorhaben sowie sonstigen Aufträgen, die verteidigungs- oder sicherheitsspezifische Aufträge sind oder die Verteidigungs- und Sicherheitsaspekte umfassen sowie bei sonstigen Aufträgen, soweit diese für die Einsatzfähigkeit der Bundeswehr erforderlich sind, zu prüfen, ob und in welchem Umfang die in Satz 1 genannten Erzeugnisse eingesetzt werden können.
 
 (3) Die Verpflichteten nach Absatz 1 wirken im Rahmen ihrer Möglichkeiten darauf hin, dass die rechtsfähigen Gesellschaften des privaten Rechts, an denen sie beteiligt sind, die Verpflichtungen nach den Absätzen 1 und 2 beachten.
 
@@ -1064,17 +1419,61 @@ Planfeststellungsbeschlüsse nach § 35 Absatz 2, Plangenehmigungen nach § 35 A
 
 4. Sammler, Beförderer, Händler und Makler von Abfällen.
 
+Die nach Satz 1 zur Auskunft verpflichteten Personen haben den Bediensteten und Beauftragten der zuständigen Behörde zur Prüfung der Einhaltung ihrer Verpflichtungen nach den §§ 7 und 15 das Betreten der Grundstücke sowie der Geschäfts- und Betriebsräume zu den üblichen Geschäftszeiten, die Einsicht in Unterlagen und die Vornahme von technischen Ermittlungen und Prüfungen zu gestatten. Die nach Satz 1 zur Auskunft verpflichteten Personen sind ferner verpflichtet, zu diesen Zwecken das Betreten von Geschäfts- und Betriebsgrundstücken und -räumen außerhalb der üblichen Geschäftszeiten sowie das Betreten von Wohnräumen zu gestatten, wenn dies zur Verhütung dringender Gefahren für die öffentliche Sicherheit oder Ordnung erforderlich ist. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt.
+
 (4) Betreiber von Verwertungs- und Abfallbeseitigungsanlagen oder von Anlagen, in denen Abfälle mitverwertet oder mitbeseitigt werden, haben diese Anlagen den Bediensteten oder Beauftragten der zuständigen Behörde zugänglich zu machen, die zur Überwachung erforderlichen Arbeitskräfte, Werkzeuge und Unterlagen zur Verfügung zu stellen und nach Anordnung der zuständigen Behörde Zustand und Betrieb der Anlage auf eigene Kosten prüfen zu lassen.
 
 (5) Für die nach dieser Vorschrift zur Auskunft verpflichteten Personen gilt § 55 der Strafprozessordnung entsprechend.
 
 (6) Die behördlichen Überwachungsbefugnisse nach den Absätzen 1 bis 5 erstrecken sich auch auf die Prüfung, ob bestimmte Stoffe oder Gegenstände gemäß den Voraussetzungen der §§ 4 und 5 nicht oder nicht mehr als Abfall anzusehen sind.
 
-(7) Für alle zulassungspflichtigen Deponien stellen die zuständigen Behörden in ihrem Zuständigkeitsbereich Überwachungspläne und Überwachungsprogramme zur Durchführung der Absätze 1 bis 4 auf. Satz 1 gilt nicht für Deponien für Inertabfälle und Deponien, die eine Aufnahmekapazität von 10 Tonnen oder weniger je Tag und eine Gesamtkapazität von 25 000 Tonnen oder weniger haben. Zur Überwachung nach Satz 1 gehören insbesondere auch die Überwachung der Errichtung, Vor-Ort-Besichtigungen, die Überwachung der Emissionen und die Überprüfung interner Berichte, Folgedokumente sowie Messungen und Kontrollen, die Überprüfung der Eigenkontrolle, die Prüfung der angewandten Techniken und der Eignung des Umweltmanagements der Deponie. Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 68) durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten zum Inhalt der Überwachungspläne und Überwachungsprogramme nach Satz 1 zu bestimmen.
+### § 47a — Überwachung von Deponien nach der Richtlinie 2010/75/EU
 
-(8) Die Länder übermitteln dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit nach Anforderung Informationen über die Umsetzung der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (Neufassung) (ABl. L 334 vom 17.12.2010, S. 17), insbesondere über repräsentative Daten über Emissionen und sonstige Arten von Umweltverschmutzung, über Emissionsgrenzwerte sowie über die Anwendung des Standes der Technik. Die Länder stellen diese Informationen auf elektronischem Wege zur Verfügung. Art und Form der von den Ländern zu übermittelnden Informationen sowie der Zeitpunkt ihrer Übermittlung richten sich nach den Anforderungen, die auf der Grundlage von Artikel 72 Absatz 2 der Richtlinie 2010/75/EU festgelegt werden. § 5 Absatz 1 Satz 3 und Absatz 2 bis 6 des Gesetzes zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung (EG) Nr. 166/2006 vom 6. Juni 2007 (BGBl. I S. 1002), das durch Artikel 1 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2873) geändert worden ist, gilt entsprechend.
+(1) Bei Deponien nach der Richtlinie 2010/75/EU hat die zuständige Behörde innerhalb von vier Jahren nach der Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit
 
-(9) Die zuständige Behörde kann anordnen, dass der Betreiber einer Deponie ihr Daten zu übermitteln hat, die in einem Durchführungsrechtsakt nach Artikel 72 Absatz 2 der Richtlinie 2010/75/EU aufgeführt sind und die zur Erfüllung der Berichtspflicht nach Absatz 8 erforderlich sind, soweit der zuständigen Behörde solche Daten nicht bereits auf Grund anderer Vorschriften vorliegen. § 3 Absatz 1 Satz 2 und § 5 Absatz 2 bis 6 des Gesetzes zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung (EG) Nr. 166/2006 vom 6. Juni 2007 (BGBl. I S. 1002), das durch Artikel 1 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2873) geändert worden ist, gelten entsprechend.
+1. eine Überprüfung des Planfeststellungsbeschlusses oder der Plangenehmigung nach § 36 Absatz 4 Satz 2 vorzunehmen und gegebenenfalls eine Aktualisierung des Planfeststellungsbeschlusses oder der Plangenehmigung durch Auflagen nach § 36 Absatz 4 Satz 3 anzuordnen und
+
+2. sicherzustellen, dass die betreffende Deponie die Anforderungen an den Planfeststellungsbeschluss oder die Plangenehmigung nach § 36 Absatz 1 und Absatz 1a einhält, insbesondere die in einer Rechtsverordnung nach § 43a Absatz 3 festgelegten Emissionsgrenzwerte und Umweltleistungsgrenzwerte sowie die Nebenbestimmungen nach § 36 Absatz 4 Satz 1 und § 43b.
+
+(2) Abweichend von Absatz 1 kann die zuständige Behörde auf Antrag des Betreibers die Frist zur Einhaltung der Emissionsgrenzwerte, Emissionsbegrenzungen und Umweltleistungsgrenzwerte für bestehende Deponien nach der Richtlinie 2010/75/EU auf höchstens acht Jahre nach Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit verlängern, wenn
+
+1. sich der Betreiber zur tiefgreifenden industriellen Transformation der Deponie verpflichtet und sichergestellt wird, dass nach Ablauf der verlängerten Frist die Anforderungen gemäß § 43a Absatz 3 oder, wenn Zukunftstechniken zur Anwendung kommen, die Emissionsbandbreiten für Zukunftstechniken eingehalten werden,
+
+2. die Genehmigung eine Beschreibung der tiefgreifenden industriellen Transformation, der Emissionsbandbreiten oder, wenn Zukunftstechniken zur Anwendung kommen, der Emissionsbandbreiten für Zukunftstechniken und der Ressourceneffizienz, die erreicht werden sollen, sowie den Zeitplan für die Umsetzung und die Etappenziele enthält und
+
+3. der Betreiber der zuständigen Behörde jährlich einen Bericht über die Fortschritte bei der Umsetzung der tiefgreifenden industriellen Transformation vorlegt.
+
+Es ist durch die zuständige Behörde sicherzustellen, dass bis zum Ablauf der verlängerten Frist nach Satz 1 keine schädlichen Umwelteinwirkungen hervorgerufen werden und ein hohes Schutzniveau für die Umwelt insgesamt gewährleistet wird.
+
+(3) Abweichend von den in einer Verordnung nach § 43a Absatz 3 festgelegten Emissionsgrenzwerten und Umweltleistungsgrenzwerten soll die zuständige Behörde auf Antrag des Betreibers für Zukunftstechniken
+
+1. abweichende Emissionsbegrenzungen festlegen, wenn sichergestellt ist, dass die Deponie innerhalb von sechs Jahren nach Veröffentlichung von BVT-Schlussfolgerungen zur Haupttätigkeit unter normalen Betriebsbedingungen die Emissionsbandbreiten für Zukunftstechniken einhält, und
+
+2. anstelle von Umweltleistungsgrenzwerten Orientierungswerte für die Umweltleistung festlegen.
+
+Absatz 2 Satz 2 gilt entsprechend.
+
+(4) Die zuständige Behörde hat die Festlegung weniger strenger Emissionsbegrenzungen nach § 43b Absatz 2 Satz 1 Nummer 1 alle vier Jahre oder im Rahmen der Überwachung nach § 47a Absatz 1 Satz 1, falls eine Überprüfung danach früher als vier Jahre nach Festlegung weniger strenger Emissionsbegrenzungen erfolgt, erneut zu bewerten.
+
+(5) Die zuständigen Behörden stellen zur regelmäßigen Überwachung von Deponien nach der Richtlinie 2010/75/EU in ihrem Zuständigkeitsbereich Überwachungspläne und Überwachungsprogramme zur Durchführung des § 47 Absatz 1 bis 4 auf. Zur Überwachung nach Satz 1 gehören insbesondere auch die Überwachung der Errichtung, Vor-Ort-Besichtigungen, die Überwachung der Emissionen und der Einhaltung der Umweltleistungsgrenzwerte, die Überprüfung interner Berichte und Folgedokumente sowie Messungen und Kontrollen, die Überprüfung der Eigenkontrolle, die Prüfung der angewandten Techniken und der Eignung des Umweltmanagements der Deponie. § 47 Absatz 3 Satz 2 und 3 ist entsprechend anzuwenden. Das Grundrecht auf Unverletzlichkeit der Wohnung (Artikel 13 Absatz 1 des Grundgesetzes) wird insoweit eingeschränkt. Wurden die den zuständigen Behörden vorgelegten Daten im Rahmen eines gemäß den Anforderungen einer Verordnung nach § 43a Absatz 5 konformitätsgeprüften Umweltmanagementsystems erhoben, wird vermutet, dass diese Daten eine hinreichende Beurteilungsgrundlage für die Überwachung der Einhaltung der Umweltleistungsgrenzwerte bieten. Bei einem gemäß den Anforderungen einer Verordnung nach § 43a Absatz 5 konformitätsgeprüften Umweltmanagementsystem wird vermutet, dass das Umweltmanagementsystem die sich aus § 36 Absatz 1a Nummer 2 und einer auf Grund des § 43a Absatz 5 erlassenen Rechtsverordnung ergebenden Anforderungen erfüllt.
+
+(6) Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 68) durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten zu den Überwachungsplänen und Überwachungsprogrammen nach Absatz 5 Satz 1 zu bestimmen, insbesondere Anforderungen an den Inhalt der Überwachungspläne und Überwachungsprogramme, an die Erstellung, Überprüfung und Aktualisierung der Überwachungspläne und Überwachungsprogramme, Anforderungen an Vor-Ort-Besichtigungen wie Vorgaben zum zeitlichen Abstand zwischen Vor-Ort-Besichtigungen und für anlassbezogene Vor-Ort-Besichtigungen sowie Berichtspflichten nach Vor-Ort-Besichtigungen.
+
+(7) Die Länder übermitteln dem Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit nach dessen Anforderung Informationen über die Umsetzung der Richtlinie 2010/75/EU, insbesondere über repräsentative Daten über Emissionen und sonstige Arten von Umweltverschmutzung, über Emissionsgrenzwerte sowie über die Anwendung des Standes der Technik. Die Länder stellen diese Informationen auf elektronischem Wege zur Verfügung. Art und Form der von den Ländern zu übermittelnden Informationen sowie der Zeitpunkt ihrer Übermittlung richten sich nach den Anforderungen, die auf der Grundlage von Artikel 72 Absatz 2 der Richtlinie 2010/75/EU festgelegt werden. Für die Übermittlung gilt § 5 Absatz 1 Satz 3 und Absatz 2 bis 6 des Gesetzes zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister vom 21. Mai 2003 sowie zur Durchführung der Verordnung (EG) Nr. 166/2006 vom 6. Juni 2007 (BGBl. I S. 1002), das durch Artikel 1 des Gesetzes vom 9. Dezember 2020 (BGBl. I S. 2873) geändert worden ist, entsprechend.
+
+(8) Der Betreiber einer Deponie nach der Richtlinie 2010/75/EU hat nach Maßgabe der Nebenbestimmungen des Planfeststellungsbeschlusses oder der Plangenehmigung oder auf Grund einer Rechtsverordnung nach Absatz 6 oder nach § 43 Absatz 1 der zuständigen Behörde jährlich Folgendes vorzulegen:
+
+1. eine Zusammenfassung der Ergebnisse der Emissionsüberwachung
+
+2. sonstige Daten, die erforderlich sind, um die Einhaltung der Genehmigungsanforderungen gemäß § 36 Absatz 1 Nummer 1 und Absatz 1a Nummer 1 zu überprüfen.
+
+Die Pflicht nach Satz 1 besteht nicht, soweit die erforderlichen Angaben der zuständigen Behörde bereits auf Grund anderer Vorschriften vorzulegen sind. Wird in einem Planfeststellungsbeschluss oder einer Plangenehmigung oder einer nachträglichen Anordnung eine Emissionsbegrenzung nach § 43b Absatz 4 festgelegt, die in Bezug auf Werte, Zeiträume und Referenzbedingungen von den in einer Rechtsverordnung nach § 43a Absatz 1 festgelegten Emissionsgrenzwerten abweicht, so hat die Zusammenfassung nach Satz 1 Nummer 1 einen Vergleich mit den in der Rechtsverordnung genannten Emissionsgrenzwerten zu ermöglichen.
+
+(9) Die zuständige Behörde kann anordnen, dass der Betreiber einer Deponie ihr Daten zu übermitteln hat, die in einem Durchführungsrechtsakt nach Artikel 72 Absatz 2 der Richtlinie 2010/75/EU aufgeführt sind und die zur Erfüllung der Berichtspflicht nach Absatz 7 erforderlich sind, soweit der zuständigen Behörde solche Daten nicht bereits auf Grund anderer Vorschriften vorliegen. Für die Übermittlung gelten § 3 Absatz 1 Satz 2 und § 5 Absatz 2 bis 6 des Gesetzes zur Ausführung des Protokolls über Schadstofffreisetzungs- und -verbringungsregister entsprechend.
+
+(10) Im Fall des Absatzes 8 Satz 3 hat die zuständige Behörde mindestens jährlich die Ergebnisse der Emissionsüberwachung zu bewerten, um sicherzustellen, dass die Emissionen unter normalen Betriebsbedingungen die in den BVT-Schlussfolgerungen festgelegten Emissionsbandbreiten nicht überschreiten.
+
+(11) Bei Ereignissen mit erheblichen Auswirkungen auf die menschliche Gesundheit oder die Umwelt in einem anderen Mitgliedstaat der Europäischen Union benachrichtigen die zuständigen Behörden unverzüglich die zuständigen Behörden des betroffenen Mitgliedstaates der Europäischen Union. Die zuständigen Behörden arbeiten bei der Bekämpfung der Folgen für die Umwelt und die menschliche Gesundheit und der Vermeidung weiterer Ereignisse mit erheblichen Auswirkungen auf die menschliche Gesundheit oder Umwelt mit den zuständigen Behörden des anderen Mitgliedstaates der Europäischen Union zusammen. Satz 2 gilt entsprechend, wenn ein Verstoß gegen Nebenbestimmungen nach § 36 Absatz 4 Satz 1 eine unmittelbare Gefährdung der menschlichen Gesundheit oder eine unmittelbare erhebliche Gefährdung der Umwelt in einem anderen Mitgliedstaat der Europäischen Union verursacht.
 
 ### § 48 — Abfallbezeichnung, gefährliche Abfälle
 
@@ -1119,6 +1518,8 @@ An die Entsorgung sowie die Überwachung gefährlicher Abfälle sind nach Maßga
 1. Register oder Nachweise zu führen und vorzulegen oder Angaben aus den Registern mitzuteilen haben, soweit Pflichten nach den §§ 49 und 50 nicht bestehen, oder
 
 2. bestimmten Anforderungen entsprechend § 10 Absatz 2 Nummer 2 und 3 sowie 5 bis 8 nachzukommen haben.
+
+Durch Anordnung nach Satz 1 kann auch bestimmt werden, dass Nachweise und Register elektronisch geführt und Dokumente in elektronischer Form nach § 3a Absatz 2 Satz 2 und 3 des Verwaltungsverfahrensgesetzes vorzulegen sind.
 
 (2) Ist der Erzeuger, Besitzer, Sammler, Beförderer, Händler, Makler oder Entsorger von Abfällen Entsorgungsfachbetrieb im Sinne des § 56 oder auditierter Unternehmensstandort im Sinne des § 61, so hat die zuständige Behörde dies bei Anordnungen nach Absatz 1, insbesondere auch im Hinblick auf mögliche Beschränkungen des Umfangs oder des Inhalts der Nachweispflicht, zu berücksichtigen. Dies umfasst vor allem die Berücksichtigung der vom Umweltgutachter geprüften und im Rahmen der Teilnahme an dem Gemeinschaftssystem für das Umweltmanagement und die Umweltbetriebsprüfung (EMAS) erstellten Unterlagen.
 
@@ -1181,6 +1582,8 @@ An die Entsorgung sowie die Überwachung gefährlicher Abfälle sind nach Maßga
 1. keine Tatsachen bekannt sind, aus denen sich Bedenken gegen die Zuverlässigkeit des Inhabers oder der für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen ergeben, sowie
 
 2. der Inhaber, soweit er für die Leitung des Betriebes verantwortlich ist, die für die Leitung und Beaufsichtigung des Betriebes verantwortlichen Personen und das sonstige Personal über die für ihre Tätigkeit notwendige Fach- und Sachkunde verfügen.
+
+Zuständig ist die Behörde des Landes, in dem der Antragsteller seinen Hauptsitz hat. Die Erlaubnis nach Satz 1 gilt für die Bundesrepublik Deutschland.
 
 (2) Die zuständige Behörde kann die Erlaubnis mit Nebenbestimmungen versehen, soweit dies zur Wahrung des Wohls der Allgemeinheit erforderlich ist.
 
@@ -1258,7 +1661,11 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 
 6. Anforderungen an das Überwachungszeichen und das zugrunde liegende Zertifikat, insbesondere an die Form und den Inhalt, sowie Anforderungen an ihre Erteilung, ihre Aufhebung, ihr Erlöschen und ihren Entzug bestimmt werden,
 
-7. die besonderen Voraussetzungen, das Verfahren, die Erteilung und Aufhebung a)der Zustimmung zum Überwachungsvertrag durch die zuständige Behörde geregelt werden sowieb)der Anerkennung der Entsorgergemeinschaften durch die zuständige Behörde geregelt werden; dabei kann die Anerkennung der Entsorgergemeinschaften bei drohenden Beschränkungen des Wettbewerbes widerrufen werden, der Zustimmung zum Überwachungsvertrag durch die zuständige Behörde geregelt werden sowie der Anerkennung der Entsorgergemeinschaften durch die zuständige Behörde geregelt werden; dabei kann die Anerkennung der Entsorgergemeinschaften bei drohenden Beschränkungen des Wettbewerbes widerrufen werden,
+7. die besonderen Voraussetzungen, das Verfahren, die Erteilung und Aufhebung
+
+a) der Zustimmung zum Überwachungsvertrag durch die zuständige Behörde geregelt werden sowie
+
+b) der Anerkennung der Entsorgergemeinschaften durch die zuständige Behörde geregelt werden; dabei kann die Anerkennung der Entsorgergemeinschaften bei drohenden Beschränkungen des Wettbewerbes widerrufen werden,
 
 8. die näheren Anforderungen an den Entzug des Zertifikats und der Berechtigung zum Führen des Überwachungszeichens sowie an die Untersagung der sonstigen weiteren Verwendung der Bezeichnung „Entsorgungsfachbetrieb“ durch die zuständige Behörde nach § 56 Absatz 8 Satz 2 bestimmt werden sowie
 
@@ -1282,6 +1689,8 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 
 3. Eignung der Produkte oder Erzeugnisse, die bei oder nach bestimmungsgemäßer Verwendung Probleme hinsichtlich der ordnungsgemäßen und schadlosen Verwertung oder umweltverträglichen Beseitigung hervorrufen.
 
+Das Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit bestimmt nach Anhörung der beteiligten Kreise (§ 68) durch Rechtsverordnung mit Zustimmung des Bundesrates die Betreiber von Anlagen nach Satz 1, die Besitzer nach Satz 1 sowie die Betreiber von Rücknahmesystemen und -stellen nach Satz 1, die Abfallbeauftragte zu bestellen haben. Durch Rechtsverordnung nach Satz 2 kann auch bestimmt werden, welche Besitzer von Abfällen und welche Betreiber von Rücknahmesystemen und -stellen, für die Satz 1 entsprechend gilt, Abfallbeauftragte zu bestellen haben.
+
 (2) Die zuständige Behörde kann anordnen, dass Betreiber von Anlagen nach Absatz 1 Satz 1, Besitzer nach Absatz 1 Satz 1 und Betreiber von Rücknahmesystemen und -stellen nach Absatz 1 Satz 1, für die die Bestellung eines Abfallbeauftragten nicht durch Rechtsverordnung nach Absatz 1 Satz 2 und 3 vorgeschrieben ist, einen oder mehrere Abfallbeauftragte zu bestellen haben, soweit sich im Einzelfall die Notwendigkeit der Bestellung aus den in Absatz 1 Satz 1 genannten Gesichtspunkten ergibt.
 
 (3) Ist nach § 53 des Bundes-Immissionsschutzgesetzes ein Immissionsschutzbeauftragter oder nach § 64 des Wasserhaushaltsgesetzes ein Gewässerschutzbeauftragter zu bestellen, so können diese auch die Aufgaben und Pflichten eines Abfallbeauftragten nach diesem Gesetz wahrnehmen.
@@ -1294,9 +1703,17 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 
 2. die Einhaltung der Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen sowie die Erfüllung erteilter Bedingungen und Auflagen zu überwachen, insbesondere durch Kontrolle der Betriebsstätte und der Art und Beschaffenheit der bewirtschafteten Abfälle in regelmäßigen Abständen, Mitteilung festgestellter Mängel und Vorschläge zur Mängelbeseitigung,
 
-3. die Betriebsangehörigen aufzuklären a)über Beeinträchtigungen des Wohls der Allgemeinheit, welche von den Abfällen oder der abfallwirtschaftlichen Tätigkeit ausgehen können,b)über Einrichtungen und Maßnahmen zur Verhinderung von Beeinträchtigungen des Wohls der Allgemeinheit unter Berücksichtigung der für die Vermeidung, Verwertung und Beseitigung von Abfällen geltenden Gesetze und Rechtsverordnungen, über Beeinträchtigungen des Wohls der Allgemeinheit, welche von den Abfällen oder der abfallwirtschaftlichen Tätigkeit ausgehen können, über Einrichtungen und Maßnahmen zur Verhinderung von Beeinträchtigungen des Wohls der Allgemeinheit unter Berücksichtigung der für die Vermeidung, Verwertung und Beseitigung von Abfällen geltenden Gesetze und Rechtsverordnungen,
+3. die Betriebsangehörigen aufzuklären
 
-4. hinzuwirken auf die Entwicklung und Einführung a)umweltfreundlicher und abfallarmer Verfahren, einschließlich Verfahren zur Vermeidung, ordnungsgemäßen und schadlosen Verwertung oder umweltverträglichen Beseitigung von Abfällen,b)umweltfreundlicher und abfallarmer Erzeugnisse, einschließlich Verfahren zur Wiederverwendung, Verwertung oder umweltverträglichen Beseitigung nach Wegfall der Nutzung, sowie umweltfreundlicher und abfallarmer Verfahren, einschließlich Verfahren zur Vermeidung, ordnungsgemäßen und schadlosen Verwertung oder umweltverträglichen Beseitigung von Abfällen, umweltfreundlicher und abfallarmer Erzeugnisse, einschließlich Verfahren zur Wiederverwendung, Verwertung oder umweltverträglichen Beseitigung nach Wegfall der Nutzung, sowie
+a) über Beeinträchtigungen des Wohls der Allgemeinheit, welche von den Abfällen oder der abfallwirtschaftlichen Tätigkeit ausgehen können,
+
+b) über Einrichtungen und Maßnahmen zur Verhinderung von Beeinträchtigungen des Wohls der Allgemeinheit unter Berücksichtigung der für die Vermeidung, Verwertung und Beseitigung von Abfällen geltenden Gesetze und Rechtsverordnungen,
+
+4. hinzuwirken auf die Entwicklung und Einführung
+
+a) umweltfreundlicher und abfallarmer Verfahren, einschließlich Verfahren zur Vermeidung, ordnungsgemäßen und schadlosen Verwertung oder umweltverträglichen Beseitigung von Abfällen,
+
+b) umweltfreundlicher und abfallarmer Erzeugnisse, einschließlich Verfahren zur Wiederverwendung, Verwertung oder umweltverträglichen Beseitigung nach Wegfall der Nutzung, sowie
 
 5. bei der Entwicklung und Einführung der in Nummer 4 Buchstabe a und b genannten Verfahren mitzuwirken, insbesondere durch Begutachtung der Verfahren und Erzeugnisse unter den Gesichtspunkten der Abfallbewirtschaftung,
 
@@ -1323,6 +1740,8 @@ Die Bundesregierung wird ermächtigt, nach Anhörung der beteiligten Kreise (§ 
 4. Mitteilungspflichten zur Betriebsorganisation und
 
 5. der Häufigkeit der behördlichen Überwachung
+
+nur gewährt werden, wenn der Umweltgutachter oder die Umweltgutachterorganisation im Sinne des Umweltauditgesetzes die Einhaltung der Umweltvorschriften geprüft hat, keine Abweichungen festgestellt hat und dies in der Validierung bescheinigt.
 
 (4) Durch Rechtsverordnung nach Absatz 1 können unter den dort genannten Voraussetzungen Erleichterungen im Genehmigungsverfahren sowie überwachungsrechtliche Erleichterungen für Entsorgungsfachbetriebe gewährt werden.
 
@@ -1428,6 +1847,8 @@ Ist eine Ordnungswidrigkeit nach § 69 Absatz 1 Nummer 2 bis 7 oder Nummer 8 beg
 
 2. die zu ihrer Begehung oder Vorbereitung gebraucht worden oder bestimmt gewesen sind.
 
+§ 23 des Gesetzes über Ordnungswidrigkeiten ist anzuwenden.
+
 ### § 71 — Ausschluss abweichenden Landesrechts
 
 Von den in diesem Gesetz oder auf Grund dieses Gesetzes getroffenen Regelungen des Verwaltungsverfahrens kann durch Landesrecht nicht abgewichen werden.
@@ -1443,6 +1864,8 @@ Von den in diesem Gesetz oder auf Grund dieses Gesetzes getroffenen Regelungen d
 (4) Eine Genehmigung für Vermittlungsgeschäfte nach § 50 Absatz 1 des Kreislaufwirtschafts- und Abfallgesetzes vom 27. September 1994 (BGBl. I S. 2705), das zuletzt durch Artikel 5 des Gesetzes vom 6. Oktober 2011 (BGBl. I S. 1986) geändert worden ist, gilt bis zum Ende ihrer Befristung als Erlaubnis nach § 54 Absatz 1 fort.
 
 ### Anlage 1 — Beseitigungsverfahren
+
+(Fundstelle: BGBl. I 2012, 242)
 
 D 1 Ablagerungen in oder auf dem Boden (zum Beispiel Deponien)
 
@@ -1474,7 +1897,15 @@ D 14 Neuverpacken vor Anwendung eines der in D 1 bis D 13 aufgeführten Verfahre
 
 D 15 Lagerung bis zur Anwendung eines der in D 1 bis D 14 aufgeführten Verfahren (ausgenommen zeitweilige Lagerung bis zur Sammlung auf dem Gelände der Entstehung der Abfälle)
 
+Nach EU-Recht und internationalen Übereinkünften verbotenes Verfahren.
+
+Falls sich kein anderer D-Code für die Einstufung eignet, kann das Verfahren D 13 auch vorbereitende Verfahren einschließen, die der Beseitigung einschließlich der Vorbehandlung vorangehen, zum Beispiel Sortieren, Zerkleinern, Verdichten, Pelletieren, Trocknen, Schreddern, Konditionierung oder Trennung vor Anwendung eines der unter D 1 bis D 12 aufgeführten Verfahren.
+
+Unter einer zeitweiligen Lagerung ist eine vorläufige Lagerung im Sinne des § 3 Absatz 15 zu verstehen.
+
 ### Anlage 2 — Verwertungsverfahren
+
+(Fundstelle: BGBl. I 2012, 243)
 
 R 1 Hauptverwendung als Brennstoff oder als anderes Mittel der Energieerzeugung
 
@@ -1502,7 +1933,63 @@ R 12 Austausch von Abfällen, um sie einem der in R 1 bis R 11 aufgeführten Ver
 
 R 13 Lagerung von Abfällen bis zur Anwendung eines der in R 1 bis R 12 aufgeführten Verfahren (ausgenommen zeitweilige Lagerung bis zur Sammlung auf dem Gelände der Entstehung der Abfälle)
 
+a) Hierunter fallen Verbrennungsanlagen, deren Zweck in der Behandlung fester Siedlungsabfälle besteht, nur dann, wenn deren Energieeffizienz mindestens folgende Werte hat:
+
+aa) 0,60 für in Betrieb befindliche Anlagen, die bis zum 31. Dezember 2008 genehmigt worden sind,
+
+bb) 0,65 für Anlagen, die nach dem 31. Dezember 2008 genehmigt worden sind oder genehmigt werden.
+
+b) Bei der Berechnung nach Buchstabe a wird folgende Formel verwendet: Energieeffizienz = (Ep – (Ef + Ei)) / (0,97 x (Ew + Ef)).
+
+c) Im Rahmen der in Buchstabe b enthaltenen Formel bedeutet:
+
+aa) Ep die jährlich als Wärme oder Strom erzeugte Energie. Der Wert wird berechnet, indem Elektroenergie mit dem Faktor 2,6 und für gewerbliche Zwecke erzeugte Wärme mit dem Faktor 1,1 (Gigajoule pro Jahr) multipliziert wird;
+
+bb) Ef der jährliche Input von Energie in das System aus Brennstoffen, die zur Erzeugung von Dampf eingesetzt werden (Gigajoule pro Jahr);
+
+cc) Ew die jährliche Energiemenge, die im behandelten Abfall enthalten ist, berechnet anhand des unteren Heizwerts des Abfalls (Gigajoule pro Jahr);
+
+dd) Ei die jährliche importierte Energiemenge ohne Ew und Ef (Gigajoule pro Jahr);
+
+ee) 0,97 ein Faktor zur Berechnung der Energieverluste durch Rost- und Kesselasche sowie durch Strahlung.
+
+d) Der Wert der Energieeffizienzformel wird mit einem Klimakorrekturfaktor (Climate Correction Factor, CCF) wie folgt multipliziert:
+
+aa) CCF für vor dem 1. September 2015 in Betrieb befindliche und nach geltendem EU-Recht genehmigte Anlagen:
+
+CCF = 1, wenn HDD > = 3 350
+
+CCF = 1,25, wenn HDD < = 2 150
+
+CCF = – (0,25/1 200) × HDD + 1,698, wenn 2 150 < HDD < 3 350;
+
+bb) CCF für nach dem 31. August 2015 genehmigte Anlagen und für Anlagen gemäß Nummer 1 ab 31. Dezember 2029:
+
+CCF = 1, wenn HDD > = 3 350
+
+CCF = 1,12, wenn HDD < = 2 150
+
+CCF = – (0,12/1 200) × HDD + 1,335, wenn 2 150 < HDD < 3 350.
+
+(Der sich daraus ergebende CCF-Wert wird auf drei Dezimalstellen gerundet).
+
+Der HDD-Wert (Heizgradtage) sollte dem Durchschnitt der jährlichen HDD-Werte für den Standort der Verbrennungsanlage entsprechen, berechnet für einen Zeitraum von 20 aufeinanderfolgenden Jahren vor dem Jahr, für das der CCF bestimmt wird. Der HDD-Wert sollte nach der folgenden Eurostat-Methode berechnet werden: HDD = (18° C – Tm) × d, wenn Tm weniger als oder gleich 15° C (Heizschwelle) beträgt, und HDD = null, wenn Tm über 15° C beträgt; dabei ist Tm der mittleren (Tmin + Tmax)/2 Außentemperatur über einen Zeitraum von d Tagen. Die Berechnungen sind täglich durchzuführen (d = 1) und auf ein Jahr hochzurechnen.
+
+e) Diese Formel ist entsprechend dem Referenzdokument zu den besten verfügbaren Techniken für die Abfallverbrennung zu verwenden.
+
+Dies schließt Vergasung und Pyrolyse unter Verwendung der Bestandteile als Chemikalien ein.
+
+Dies schließt die Bodenreinigung, die zu einer Verwertung des Bodens und zu einem Recycling anorganischer Baustoffe führt, ein.
+
+Falls sich kein anderer R-Code für die Einstufung eignet, kann das Verfahren R 12 vorbereitende Verfahren einschließen, die der Verwertung einschließlich der Vorbehandlung vorangehen, zum Beispiel Demontage, Sortieren, Zerkleinern, Verdichten, Pelletieren, Trocknen, Schreddern, Konditionierung, Neuverpacken, Trennung, Vermengen oder Vermischen vor Anwendung eines der in R 1 bis R 11 aufgeführten Verfahren.
+
+Unter einer zeitweiligen Lagerung ist eine vorläufige Lagerung im Sinne des § 3 Absatz 15 zu verstehen.
+
 ### Anlage 3 — Kriterien zur Bestimmung des Standes der Technik
+
+(Fundstelle: BGBl. I 2012, 244; bzgl. der einzelnen Änderungen vgl. Fußnote)
+
+Bei der Bestimmung des Standes der Technik sind unter Berücksichtigung der Verhältnismäßigkeit zwischen Aufwand und Nutzen möglicher Maßnahmen sowie des Grundsatzes der Vorsorge und der Vorbeugung, jeweils bezogen auf Anlagen einer bestimmten Art, insbesondere folgende Kriterien zu berücksichtigen:
 
 1. Einsatz abfallarmer Technologie,
 
@@ -1532,13 +2019,49 @@ R 13 Lagerung von Abfällen bis zur Anwendung eines der in R 1 bis R 12 aufgefü
 
 ### Anlage 4 — Beispiele für Abfallvermeidungsmaßnahmen nach § 33
 
-1. Maßnahmen, die sich auf die Rahmenbedingungen im Zusammenhang mit der Abfallerzeugung auswirken können: a)Einsatz von Planungsmaßnahmen oder sonstigen wirtschaftlichen Instrumenten, die die Effizienz der Ressourcennutzung fördern,b)Förderung einschlägiger Forschung und Entwicklung mit dem Ziel, umweltfreundlichere und weniger abfallintensive Produkte und Technologien hervorzubringen, sowie Verbreitung und Einsatz dieser Ergebnisse aus Forschung und Entwicklung,c)Entwicklung wirksamer und aussagekräftiger Indikatoren für die Umweltbelastungen im Zusammenhang mit der Abfallerzeugung als Beitrag zur Vermeidung der Abfallerzeugung auf sämtlichen Ebenen, vom Produktvergleich auf Gemeinschaftsebene über Aktivitäten kommunaler Behörden bis hin zu nationalen Maßnahmen. Einsatz von Planungsmaßnahmen oder sonstigen wirtschaftlichen Instrumenten, die die Effizienz der Ressourcennutzung fördern, Förderung einschlägiger Forschung und Entwicklung mit dem Ziel, umweltfreundlichere und weniger abfallintensive Produkte und Technologien hervorzubringen, sowie Verbreitung und Einsatz dieser Ergebnisse aus Forschung und Entwicklung, Entwicklung wirksamer und aussagekräftiger Indikatoren für die Umweltbelastungen im Zusammenhang mit der Abfallerzeugung als Beitrag zur Vermeidung der Abfallerzeugung auf sämtlichen Ebenen, vom Produktvergleich auf Gemeinschaftsebene über Aktivitäten kommunaler Behörden bis hin zu nationalen Maßnahmen.
+(Fundstelle: BGBl. I 2012, 245)
 
-2. Maßnahmen, die sich auf die Konzeptions-, Produktions- und Vertriebsphase auswirken können: a)Förderung von Ökodesign (systematische Einbeziehung von Umweltaspekten in das Produktdesign mit dem Ziel, die Umweltbilanz des Produkts über den gesamten Lebenszyklus hinweg zu verbessern),b)Bereitstellung von Informationen über Techniken zur Abfallvermeidung im Hinblick auf einen erleichterten Einsatz der besten verfügbaren Techniken in der Industrie,c)Schulungsmaßnahmen für die zuständigen Behörden hinsichtlich der Einbeziehung der Abfallvermeidungsanforderungen bei der Erteilung von Genehmigungen auf Grund dieses Gesetzes sowie des Bundes-Immissionsschutzgesetzes und der auf Grundlage des Bundes-Immissionsschutzgesetzes erlassenen Rechtsverordnungen,d)Einbeziehung von Maßnahmen zur Vermeidung der Abfallerzeugung in Anlagen, die keiner Genehmigung nach § 4 des Bundes-Immissionsschutzgesetzes bedürfen. Hierzu könnten gegebenenfalls Maßnahmen zur Bewertung der Abfallvermeidung und zur Aufstellung von Plänen gehören,e)Sensibilisierungsmaßnahmen oder Unterstützung von Unternehmen bei der Finanzierung oder der Entscheidungsfindung. Besonders wirksam dürften derartige Maßnahmen sein, wenn sie sich gezielt an kleine und mittlere Unternehmen richten, auf diese zugeschnitten sind und auf bewährte Netzwerke des Wirtschaftslebens zurückgreifen,f)Rückgriff auf freiwillige Vereinbarungen, Verbraucher- und Herstellergremien oder branchenbezogene Verhandlungen, damit die jeweiligen Unternehmen oder Branchen eigene Abfallvermeidungspläne oder -ziele festlegen oder abfallintensive Produkte oder Verpackungen verbessern,g)Förderung anerkannter Umweltmanagementsysteme. Förderung von Ökodesign (systematische Einbeziehung von Umweltaspekten in das Produktdesign mit dem Ziel, die Umweltbilanz des Produkts über den gesamten Lebenszyklus hinweg zu verbessern), Bereitstellung von Informationen über Techniken zur Abfallvermeidung im Hinblick auf einen erleichterten Einsatz der besten verfügbaren Techniken in der Industrie, Schulungsmaßnahmen für die zuständigen Behörden hinsichtlich der Einbeziehung der Abfallvermeidungsanforderungen bei der Erteilung von Genehmigungen auf Grund dieses Gesetzes sowie des Bundes-Immissionsschutzgesetzes und der auf Grundlage des Bundes-Immissionsschutzgesetzes erlassenen Rechtsverordnungen, Einbeziehung von Maßnahmen zur Vermeidung der Abfallerzeugung in Anlagen, die keiner Genehmigung nach § 4 des Bundes-Immissionsschutzgesetzes bedürfen. Hierzu könnten gegebenenfalls Maßnahmen zur Bewertung der Abfallvermeidung und zur Aufstellung von Plänen gehören, Sensibilisierungsmaßnahmen oder Unterstützung von Unternehmen bei der Finanzierung oder der Entscheidungsfindung. Besonders wirksam dürften derartige Maßnahmen sein, wenn sie sich gezielt an kleine und mittlere Unternehmen richten, auf diese zugeschnitten sind und auf bewährte Netzwerke des Wirtschaftslebens zurückgreifen, Rückgriff auf freiwillige Vereinbarungen, Verbraucher- und Herstellergremien oder branchenbezogene Verhandlungen, damit die jeweiligen Unternehmen oder Branchen eigene Abfallvermeidungspläne oder -ziele festlegen oder abfallintensive Produkte oder Verpackungen verbessern, Förderung anerkannter Umweltmanagementsysteme.
+1. Maßnahmen, die sich auf die Rahmenbedingungen im Zusammenhang mit der Abfallerzeugung auswirken können:
 
-3. Maßnahmen, die sich auf die Verbrauchs- und Nutzungsphase auswirken können: a)Wirtschaftliche Instrumente wie zum Beispiel Anreize für umweltfreundlichen Einkauf oder die Einführung eines vom Verbraucher zu zahlenden Aufpreises für einen Verpackungsartikel oder Verpackungsteil, der sonst unentgeltlich bereitgestellt werden würde,b)Sensibilisierungsmaßnahmen und Informationen für die Öffentlichkeit oder eine bestimmte Verbrauchergruppe,c)Förderung von Ökozeichen,d)Vereinbarungen mit der Industrie, wie der Rückgriff auf Produktgremien etwa nach dem Vorbild der integrierten Produktpolitik, oder mit dem Einzelhandel über die Bereitstellung von Informationen über Abfallvermeidung und umweltfreundliche Produkte,e)Einbeziehung von Kriterien des Umweltschutzes und der Abfallvermeidung in Ausschreibungen des öffentlichen und privaten Beschaffungswesens im Sinne des Handbuchs für eine umweltgerechte öffentliche Beschaffung, das von der Kommission am 29. Oktober 2004 veröffentlicht wurde (Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften, 2005),f)Förderung der Wiederverwendung und Reparatur geeigneter entsorgter Produkte oder ihrer Bestandteile, vor allem durch den Einsatz pädagogischer, wirtschaftlicher, logistischer oder anderer Maßnahmen wie Unterstützung oder Einrichtung von akkreditierten Zentren und Netzen für Reparatur und Wiederverwendung, insbesondere in dicht besiedelten Regionen. Wirtschaftliche Instrumente wie zum Beispiel Anreize für umweltfreundlichen Einkauf oder die Einführung eines vom Verbraucher zu zahlenden Aufpreises für einen Verpackungsartikel oder Verpackungsteil, der sonst unentgeltlich bereitgestellt werden würde, Sensibilisierungsmaßnahmen und Informationen für die Öffentlichkeit oder eine bestimmte Verbrauchergruppe, Förderung von Ökozeichen, Vereinbarungen mit der Industrie, wie der Rückgriff auf Produktgremien etwa nach dem Vorbild der integrierten Produktpolitik, oder mit dem Einzelhandel über die Bereitstellung von Informationen über Abfallvermeidung und umweltfreundliche Produkte, Einbeziehung von Kriterien des Umweltschutzes und der Abfallvermeidung in Ausschreibungen des öffentlichen und privaten Beschaffungswesens im Sinne des Handbuchs für eine umweltgerechte öffentliche Beschaffung, das von der Kommission am 29. Oktober 2004 veröffentlicht wurde (Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften, 2005), Förderung der Wiederverwendung und Reparatur geeigneter entsorgter Produkte oder ihrer Bestandteile, vor allem durch den Einsatz pädagogischer, wirtschaftlicher, logistischer oder anderer Maßnahmen wie Unterstützung oder Einrichtung von akkreditierten Zentren und Netzen für Reparatur und Wiederverwendung, insbesondere in dicht besiedelten Regionen.
+a) Einsatz von Planungsmaßnahmen oder sonstigen wirtschaftlichen Instrumenten, die die Effizienz der Ressourcennutzung fördern,
 
-### Anlage 5 — (zu § 6 Absatz 3)
+b) Förderung einschlägiger Forschung und Entwicklung mit dem Ziel, umweltfreundlichere und weniger abfallintensive Produkte und Technologien hervorzubringen, sowie Verbreitung und Einsatz dieser Ergebnisse aus Forschung und Entwicklung,
+
+c) Entwicklung wirksamer und aussagekräftiger Indikatoren für die Umweltbelastungen im Zusammenhang mit der Abfallerzeugung als Beitrag zur Vermeidung der Abfallerzeugung auf sämtlichen Ebenen, vom Produktvergleich auf Gemeinschaftsebene über Aktivitäten kommunaler Behörden bis hin zu nationalen Maßnahmen.
+
+2. Maßnahmen, die sich auf die Konzeptions-, Produktions- und Vertriebsphase auswirken können:
+
+a) Förderung von Ökodesign (systematische Einbeziehung von Umweltaspekten in das Produktdesign mit dem Ziel, die Umweltbilanz des Produkts über den gesamten Lebenszyklus hinweg zu verbessern),
+
+b) Bereitstellung von Informationen über Techniken zur Abfallvermeidung im Hinblick auf einen erleichterten Einsatz der besten verfügbaren Techniken in der Industrie,
+
+c) Schulungsmaßnahmen für die zuständigen Behörden hinsichtlich der Einbeziehung der Abfallvermeidungsanforderungen bei der Erteilung von Genehmigungen auf Grund dieses Gesetzes sowie des Bundes-Immissionsschutzgesetzes und der auf Grundlage des Bundes-Immissionsschutzgesetzes erlassenen Rechtsverordnungen,
+
+d) Einbeziehung von Maßnahmen zur Vermeidung der Abfallerzeugung in Anlagen, die keiner Genehmigung nach § 4 des Bundes-Immissionsschutzgesetzes bedürfen. Hierzu könnten gegebenenfalls Maßnahmen zur Bewertung der Abfallvermeidung und zur Aufstellung von Plänen gehören,
+
+e) Sensibilisierungsmaßnahmen oder Unterstützung von Unternehmen bei der Finanzierung oder der Entscheidungsfindung. Besonders wirksam dürften derartige Maßnahmen sein, wenn sie sich gezielt an kleine und mittlere Unternehmen richten, auf diese zugeschnitten sind und auf bewährte Netzwerke des Wirtschaftslebens zurückgreifen,
+
+f) Rückgriff auf freiwillige Vereinbarungen, Verbraucher- und Herstellergremien oder branchenbezogene Verhandlungen, damit die jeweiligen Unternehmen oder Branchen eigene Abfallvermeidungspläne oder -ziele festlegen oder abfallintensive Produkte oder Verpackungen verbessern,
+
+g) Förderung anerkannter Umweltmanagementsysteme.
+
+3. Maßnahmen, die sich auf die Verbrauchs- und Nutzungsphase auswirken können:
+
+a) Wirtschaftliche Instrumente wie zum Beispiel Anreize für umweltfreundlichen Einkauf oder die Einführung eines vom Verbraucher zu zahlenden Aufpreises für einen Verpackungsartikel oder Verpackungsteil, der sonst unentgeltlich bereitgestellt werden würde,
+
+b) Sensibilisierungsmaßnahmen und Informationen für die Öffentlichkeit oder eine bestimmte Verbrauchergruppe,
+
+c) Förderung von Ökozeichen,
+
+d) Vereinbarungen mit der Industrie, wie der Rückgriff auf Produktgremien etwa nach dem Vorbild der integrierten Produktpolitik, oder mit dem Einzelhandel über die Bereitstellung von Informationen über Abfallvermeidung und umweltfreundliche Produkte,
+
+e) Einbeziehung von Kriterien des Umweltschutzes und der Abfallvermeidung in Ausschreibungen des öffentlichen und privaten Beschaffungswesens im Sinne des Handbuchs für eine umweltgerechte öffentliche Beschaffung, das von der Kommission am 29. Oktober 2004 veröffentlicht wurde (Amt für amtliche Veröffentlichungen der Europäischen Gemeinschaften, 2005),
+
+f) Förderung der Wiederverwendung und Reparatur geeigneter entsorgter Produkte oder ihrer Bestandteile, vor allem durch den Einsatz pädagogischer, wirtschaftlicher, logistischer oder anderer Maßnahmen wie Unterstützung oder Einrichtung von akkreditierten Zentren und Netzen für Reparatur und Wiederverwendung, insbesondere in dicht besiedelten Regionen.
+
+### Anlage 5 — (zu § 6 Absatz 3) Beispiele für wirtschaftliche Instrumente und andere Maßnahmen zur Schaffung von Anreizen für die Anwendung der Abfallhierarchie
+
+(Fundstelle: BGBl. I 2020, 2243)
 
 1. Gebühren und Beschränkungen für die Ablagerung von Abfällen auf Deponien und die Verbrennung von Abfällen als Anreiz für Abfallvermeidung und Recycling, wobei die Ablagerung von Abfällen auf Deponien die am wenigsten bevorzugte Abfallbewirtschaftungsoption bleibt,
 
@@ -1569,3 +2092,49 @@ R 13 Lagerung von Abfällen bis zur Anwendung eines der in R 1 bis R 12 aufgefü
 14. Systeme für die Koordinierung, auch mit digitalen Mitteln, aller für die Abfallbewirtschaftung zuständigen Behörden,
 
 15. Förderung des fortgesetzten Dialogs und der Zusammenarbeit zwischen allen Interessenträgern der Abfallbewirtschaftung sowie Unterstützung von freiwilligen Vereinbarungen und der Berichterstattung über Abfälle durch Unternehmen.
+
+### Anlage 6 — (zu § 43a Absatz 3 Satz 5, § 43b Absatz 2 Satz 5) Kriterien für die Prüfung der Verhältnismäßigkeit der Anwendung der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten
+
+(Fundstelle: BGBl. 2026 I Nr. 304, S. 33)
+
+Um zu ermitteln, ob die Anwendung der in den BVT-Schlussfolgerungen genannten Emissionsbandbreiten unverhältnismäßig ist, sind die Kosten der Einhaltung der BVT-assoziierten Emissionsgrenzwerte mit dem Umweltnutzen wie folgt zu vergleichen:
+
+1. Kosten der Einhaltung der BVT-assoziierten Emissionsgrenzwerte
+
+1.1 Die Kosten für die Einhaltung der BVT-assoziierten Emissionsgrenzwerte umfassen Investitions- und Betriebsaufwendungen. Zusätzliche gesellschaftliche oder wirtschaftliche Kosten werden nicht berücksichtigt.
+
+1.2 Die Bewertung der Kosten ist quantitativ und wird von einer qualitativen Beurteilung begleitet.
+
+1.3 Die in dieser Bewertung berücksichtigten Kosten müssen
+
+a) den Nettokosten nach Abzug aller finanziellen Vorteile entsprechen, die durch die Anwendung der BVT entstehen;
+
+b) die Kosten der Beschaffung des für die Finanzierung der BVT erforderlichen Finanzkapitals umfassen;
+
+c) unter Verwendung eines Diskontsatzes berechnet werden, um im Zeitverlauf auftretende Unterschiede beim monetären Wert zu berücksichtigen.
+
+1.4 Im Antrag auf eine Ausnahme sind die Kostenquellen und die für die Berechnung der Kosten verwendeten Methoden klar darzulegen; hierzu zählen auch der Diskontsatz sowie die Abschätzung der Unsicherheiten im Zusammenhang mit der Kostenbewertung.
+
+1.5 Die vom Betreiber berechneten Kosten werden von der zuständigen Behörde auf der Grundlage von Informationen aus anderen Quellen wie Technologieanbietern, von Fachkollegen begutachteten Forschungsarbeiten, Expertenmeinungen oder Daten aus anderen Deponien, in denen die BVT kürzlich eingerichtet wurden, überprüft.
+
+2. Umweltnutzen
+
+2.1 Der Umweltnutzen ist der mit der Einhaltung der BVT-assoziierten Emissionsgrenzwerte verbundene Umweltnutzen.
+
+2.2 Die Bewertung des Umweltnutzens ist quantitativ (in monetärer Hinsicht) und wird von einer qualitativen Beurteilung unterstützt. Soweit verfügbar, werden dabei die ermittelten Kosten der durch Schadstoffe verursachten Schäden herangezogen.
+
+2.3 Bei der Bewertung des Umweltnutzens soll die Anwendung eines Diskontsatzes auf jeden geldwerten Nutzen erwogen werden, der die Unterschiede im gesellschaftlichen Wert im Verlauf der Zeit berücksichtigt.
+
+2.4 Im Antrag auf eine Ausnahme sind die Quellen der Informationen zum Umweltnutzen sowie die für die Berechnung des Umweltnutzens verwendeten Methoden klar darzulegen; hierzu zählen der Diskontsatz sowie die Abschätzung der Unsicherheiten im Zusammenhang mit der Bewertung des Umweltnutzens.
+
+2.5 Der vom Betreiber berechnete Umweltnutzen wird von der zuständigen Behörde auf der Grundlage von Expertenmeinungen oder Daten aus anderen Deponien überprüft, in denen die BVT kürzlich eingerichtet wurden.
+
+3. Unverhältnismäßigkeit der Kosten im Vergleich zum Umweltnutzen
+
+3.1 Um zu ermitteln, ob eine Unverhältnismäßigkeit besteht, werden die Kosten der Einhaltung der BVT-assoziierten Emissionsgrenzwerte mit dem Nutzen dieser Einhaltung verglichen.
+
+3.2 Der Vergleichsmechanismus muss die folgenden Elemente umfassen:
+
+a) eine Methode für die Berücksichtigung von Unsicherheiten bei der Bewertung der Kosten und des Umweltnutzens;
+
+b) genaue Angaben zu der Marge, um die die Kosten den Umweltnutzen überschreiten sollten.

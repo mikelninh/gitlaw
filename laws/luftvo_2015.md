@@ -3,6 +3,7 @@
 **Abkürzung:** LuftVO 2015
 **Ausfertigungsdatum:** 2015-10-29
 **Stand:** Zuletzt geändert durch Art. 28 G v. 18.12.2025 I Nr. 347
+**Hinweis:** Ersetzt V 96-1-2 v. 10.8.1963 I 652 (LuftVO)
 
 ---
 
@@ -26,7 +27,11 @@ Zuständig für die Gewährung von Ausnahmen für besonderen Flugbetrieb ist nac
 
 1. Artikel 4 Absatz 1 Buchstabe a und b der Durchführungsverordnung (EU) Nr. 923/2012 die Polizei des Bundes und die für die Polizei zuständigen obersten Landesbehörden oder eine von ihnen bestimmte Stelle,
 
-2. Artikel 4 Absatz 1 Buchstabe c bis g der Durchführungsverordnung (EU) Nr. 923/2012 a)bei Flügen nach Sichtflugregeln die Luftfahrtbehörde des Landes,b)bei Flügen nach Instrumentenflugregeln das Bundesaufsichtsamt für Flugsicherung, bei Flügen nach Sichtflugregeln die Luftfahrtbehörde des Landes, bei Flügen nach Instrumentenflugregeln das Bundesaufsichtsamt für Flugsicherung,
+2. Artikel 4 Absatz 1 Buchstabe c bis g der Durchführungsverordnung (EU) Nr. 923/2012
+
+a) bei Flügen nach Sichtflugregeln die Luftfahrtbehörde des Landes,
+
+b) bei Flügen nach Instrumentenflugregeln das Bundesaufsichtsamt für Flugsicherung,
 
 3. Artikel 4 Absatz 1 Buchstabe h der Durchführungsverordnung (EU) Nr. 923/2012 das Bundesaufsichtsamt für Flugsicherung.
 
@@ -76,6 +81,8 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 10. eine Darstellung des Ablaufs des Unfalls oder der schweren Störung.
 
+Der Halter des Luftfahrzeugs ist verpflichtet, auf Verlangen der Bundesstelle für Flugunfalluntersuchung zur Vervollständigung der Meldung innerhalb von 14 Tagen einen ausführlichen Bericht auf zugesandtem Formblatt vorzulegen.
+
 (5) Die Bundesstelle für Flugunfalluntersuchung ist befugt, die Daten nach Absatz 4 zu erheben, zu speichern und zu nutzen, soweit dies für ihre Aufgabenerfüllung im Zusammenhang mit der Untersuchung und Verhütung von Unfällen und Störungen in der Zivilluftfahrt im Einzelfall erforderlich ist. Sie hat die Daten nach Absatz 4 unverzüglich zu löschen, wenn sie zur Erfüllung der Aufgaben nach Satz 1 nicht mehr erforderlich sind.
 
 (6) Pflichten zur Abgabe von Meldungen an das Luftfahrt-Bundesamt und an andere Luftfahrtbehörden auf Grund anderer Vorschriften oder Auflagen bleiben unberührt.
@@ -100,7 +107,11 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 (1) Ein Ereignis, das ein Luftfahrzeug, seine Insassen oder Dritte gefährdet hat oder, wenn keine Gegenmaßnahmen ergriffen werden, gefährden würde (sicherheitsrelevantes Ereignis), ist dem Luftfahrt-Bundesamt zu melden von
 
-1. dem Betreiber oder Führer a)eines in Deutschland eingetragenen turbinengetriebenen Luftfahrzeugs oderb)eines gewerbsmäßig betriebenen Luftfahrzeugs mit einer höchstzulässigen Startmasse von 5 700 Kilogramm oder mehr, eines in Deutschland eingetragenen turbinengetriebenen Luftfahrzeugs oder eines gewerbsmäßig betriebenen Luftfahrzeugs mit einer höchstzulässigen Startmasse von 5 700 Kilogramm oder mehr,
+1. dem Betreiber oder Führer
+
+a) eines in Deutschland eingetragenen turbinengetriebenen Luftfahrzeugs oder
+
+b) eines gewerbsmäßig betriebenen Luftfahrzeugs mit einer höchstzulässigen Startmasse von 5 700 Kilogramm oder mehr,
 
 2. Personen, die in einem Entwicklungsbetrieb, Herstellungsbetrieb oder Instandhaltungsbetrieb turbinengetriebene Luftfahrzeuge oder Luftfahrzeuge mit einer höchstzulässigen Startmasse von 5 700 Kilogramm oder mehr oder Ausrüstungen oder Teile dieser Luftfahrzeuge oder dieser Ausrüstungen berufsmäßig entwickeln, herstellen, instand halten oder verändern,
 
@@ -132,6 +143,14 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 3. Staatszugehörigkeit des Luftfahrzeugs.
 
+Nicht gespeichert werden
+
+1. persönliche Angaben des Meldenden,
+
+2. Namen oder Anschriften von Einzelpersonen oder Unternehmen sowie
+
+3. das Eintragungszeichen des Luftfahrzeugs.
+
 (3) Das Luftfahrt-Bundesamt ist berechtigt, die zuständige Stelle des Mitgliedstaates, in dem
 
 1. sich das sicherheitsrelevante Ereignis zugetragen hat,
@@ -141,6 +160,8 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 3. das Luftfahrzeug hergestellt wurde oder
 
 4. der Betreiber zugelassen ist,
+
+über das sicherheitsrelevante Ereignis zu unterrichten.
 
 (4) Das Luftfahrt-Bundesamt ermöglicht allen zuständigen Stellen, die für die Aufsicht in der Zivilluftfahrt oder für die Untersuchung von Unfällen und Störungen in der Zivilluftfahrt innerhalb der Europäischen Union eingerichtet und von den Mitgliedstaaten benannt sind, sowie der Europäischen Kommission den Zugriff auf die in der Ereignisdatei gespeicherten Informationen.
 
@@ -153,6 +174,8 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 (2) Das Bundesaufsichtsamt für Flugsicherung kann für Luftfahrzeugmuster, die aus technischen oder Sicherheitsgründen die in Anhang SERA.6001 Buchstabe c bis g der Durchführungsverordnung (EU) Nr. 923/2012 beschriebenen Geschwindigkeitsbeschränkungen nicht einhalten können, Ausnahmen zulassen.
 
 ### § 12 — Zuständige Behörde nach Anhang SERA.3210 der Durchführungsverordnung (EU) Nr. 923/2012
+
+Zuständig für die Genehmigung der von der Flugsicherungsorganisation vorgegebenen Mindestabstände zwischen Fahrzeugen und rollenden Luftfahrzeugen nach Anhang SERA.3210 Buchstabe d Nummer 4 Ziffer ii Buchstabe B der Durchführungsverordnung (EU) Nr. 923/2012 ist das Bundesaufsichtsamt für Flugsicherung.
 
 ### § 13 — Abwerfen von Gegenständen oder sonstigen Stoffen
 
@@ -234,13 +257,23 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 4. das Luftfahrtunternehmen die Anzahl der Flugbewegungen für jede genutzte Landestelle an Einrichtungen von öffentlichem Interesse für jedes Kalenderjahr erhebt und bis zum 1. Februar des Folgejahres an das Luftfahrt-Bundesamt meldet.
 
+Für Landestellen auf Gebäuden darf eine Genehmigung nur erteilt werden, wenn neben den Voraussetzungen nach Satz 1 mit Ausnahme von Nummer 3 eine einzelfallbezogene Prüfung durch das Luftfahrt-Bundesamt ergeben hat, dass ein für den Betrieb der Dachlandestelle hinreichender Sicherheitsstandard unter Berücksichtigung des vorhandenen Brandschutzes, der Fluchtwege sowie der Tragfähigkeit des Gebäudes gewährleistet ist. Im Übrigen teilt das Luftfahrtunternehmen dem Luftfahrt-Bundesamt innerhalb von 24 Monaten nach Erteilung der Genehmigung nach Satz 1 mit, dass die Landestelle die Anforderungen der Anlage 8 erfüllt. Unterbleibt diese Mitteilung, kann die Genehmigung nach Satz 1 widerrufen werden.
+
 ### § 19 — Verbotene Nutzung des Luftraums
 
 (1) In einer Entfernung von weniger als 1,5 Kilometern von der Begrenzung von Flugplätzen sind folgende Arten der Nutzung des Luftraums verboten:
 
 1. das Steigenlassen von Drachen und Kinderballonen oder das Betreiben von Schirmdrachen,
 
-2. der Aufstieg a)von Feuerwerkskörpern aa)der Kategorie F2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung in der Zeit vom 2. Januar bis 30. Dezember,bb)der Kategorien F3, F4, P2 und T2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung,b)von ballonartigen Leuchtkörpern, insbesondere von Flug- oder Himmelslaternen, während der Betriebszeit des Flugplatzes, von Feuerwerkskörpern aa)der Kategorie F2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung in der Zeit vom 2. Januar bis 30. Dezember,bb)der Kategorien F3, F4, P2 und T2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung, der Kategorie F2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung in der Zeit vom 2. Januar bis 30. Dezember, der Kategorien F3, F4, P2 und T2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung, von ballonartigen Leuchtkörpern, insbesondere von Flug- oder Himmelslaternen, während der Betriebszeit des Flugplatzes,
+2. der Aufstieg
+
+a) von Feuerwerkskörpern
+
+aa) der Kategorie F2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung in der Zeit vom 2. Januar bis 30. Dezember,
+
+bb) der Kategorien F3, F4, P2 und T2 im Sinne des Sprengstoffgesetzes in der jeweils geltenden Fassung,
+
+b) von ballonartigen Leuchtkörpern, insbesondere von Flug- oder Himmelslaternen, während der Betriebszeit des Flugplatzes,
 
 3. der Betrieb von Scheinwerfern oder optischen Lichtsignalgeräten, insbesondere Lasergeräten, die geeignet sind, den Flugbetrieb an einem Flugplatz zu stören.
 
@@ -264,6 +297,8 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 6. der Betrieb von unbemannten Freiballonen nach Anlage 2 der Durchführungsverordnung (EU) Nr. 923/2012 im Hoheitsgebiet der Bundesrepublik Deutschland.
 
+Der Starter eines Drachens, Schirmdrachens oder unbemannten Fesselballons muss das Halteseil in Abständen von 100 Metern bei Tag durch rotweiße Fähnchen, bei Nacht durch rote und weiße Blitz- oder Blinklichter so kenntlich machen, dass es von anderen Luftfahrzeugen aus erkennbar ist.
+
 (2) Zuständige Behörde für die Erteilung der Erlaubnis nach Absatz 1 ist die örtlich zuständige Luftfahrtbehörde des Landes.
 
 (3) Die zuständige Behörde bestimmt, welche Unterlagen der Antrag auf Erteilung der Erlaubnis enthalten muss. Sie kann insbesondere das Gutachten eines Sachverständigen über die Eignung des Geländes und des Luftraums verlangen. Die zuständige Behörde kann vom Antragsteller den Nachweis verlangen, dass der Eigentümer oder sonstige Nutzungsberechtigte des Grundstücks, auf dem der Aufstieg stattfinden soll, der Nutzung zustimmt.
@@ -282,7 +317,11 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 3. Aufstiege von ballonartigen Leuchtkörpern sowie Massenaufstiege von Kinderballonen und Aufstiege von gebündelten Kinderballonen,
 
-4. Aufstiege von unbemannten Freiballonen, insbesondere Wetterballonen, folgender Klassen im Sinne von Anlage 2 Ziffer 1.1 der Durchführungsverordnung (EU) Nr. 923/2012: a)schwer und mittelschwer,b)leicht, sofern der Aufstiegsort innerhalb von Flugplatzkontrollzonen liegt und die Gesamtmasse (Ballonhülle und Ballast) mehr als 500 Gramm beträgt, schwer und mittelschwer, leicht, sofern der Aufstiegsort innerhalb von Flugplatzkontrollzonen liegt und die Gesamtmasse (Ballonhülle und Ballast) mehr als 500 Gramm beträgt,
+4. Aufstiege von unbemannten Freiballonen, insbesondere Wetterballonen, folgender Klassen im Sinne von Anlage 2 Ziffer 1.1 der Durchführungsverordnung (EU) Nr. 923/2012:
+
+a) schwer und mittelschwer,
+
+b) leicht, sofern der Aufstiegsort innerhalb von Flugplatzkontrollzonen liegt und die Gesamtmasse (Ballonhülle und Ballast) mehr als 500 Gramm beträgt,
 
 5. Aufstiege von unbemannten Luftfahrtsystemen und Flugmodellen,
 
@@ -324,6 +363,8 @@ Die Verpflichtung, die für den Betrieb eines Luftfahrzeugs erforderlichen Urkun
 
 2. Gebührenbescheide für die in Nummer 1 genannte Ausstellung und Verlängerung oder Änderung einer Bescheinigung.
 
+Fernpiloten haben das Recht auf Darlegung des eigenen Standpunktes und das Recht auf Entscheidung durch einen Amtsträger. Satz 1 gilt nicht, wenn ein Fernpilot Rechte nach Satz 2 geltend macht oder wenn aus anderen Gründen Anlass besteht, den Einzelfall durch Amtsträger zu bearbeiten. Setzt das Luftfahrt-Bundesamt automatische Einrichtungen zum Erlass von Verwaltungsakten ein, so muss es Angaben des Fernpiloten berücksichtigen, die für den Einzelfall bedeutsam sind und im automatischen Verfahren nicht ermittelt würden.
+
 ### § 21b — Zuständige Behörden für den Betrieb von unbemannten Fluggeräten in der Betriebskategorie „speziell“ nach der Durchführungsverordnung (EU) 2019/947
 
 (1) Zuständige Behörde für den Betrieb von unbemannten Fluggeräten und für die Durchführung von Prüfungen und die Ausstellung von Bescheinigungen und Zeugnissen zum Nachweis ausreichender Kompetenzen von Fernpiloten in der Betriebskategorie „speziell“ nach Artikel 5 in Verbindung mit den Artikeln 12 und 13 der Durchführungsverordnung (EU) 2019/947 ist das Luftfahrt-Bundesamt, soweit sich nicht aus den Absätzen 2 und 3 etwas anderes ergibt. § 21a Absatz 2 Satz 1 gilt entsprechend. Die in § 21a Absatz 2 Satz 2 genannten Voraussetzungen gelten für die Prüfung und die Ausstellung der in Artikel 5 Absatz 5 in Verbindung mit Anlage 1 des Anhangs der Durchführungsverordnung (EU) 2019/947 genannten Bescheinigungen entsprechend.
@@ -364,6 +405,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 3. der örtlichen Luftraumordnung
 
+verfügen. Sie dürfen ein Flugmodell nach Satz 1 nur dann betreiben, wenn sie vor der erstmaligen Aufnahme des Betriebs an einer Schulungsmaßnahme des Luftsportverbandes, dem eine Genehmigung nach Artikel 16 der Durchführungsverordnung (EU) 2019/947 erteilt worden ist, teilgenommen haben. Eine Bescheinigung über diese Teilnahme, die fünf Jahre Gültigkeit besitzt, ist während des Betriebs mitzuführen.
+
 (3) Der Betrieb von Flugmodellen im Rahmen von Luftsportverbänden bedarf der Erlaubnis, sofern es sich um Flugmodelle handelt
 
 1. mit mehr als 12 Kilogramm Startmasse,
@@ -371,6 +414,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 2. mit Raketenantrieb, sofern die Masse des Treibsatzes mehr als 20 Gramm beträgt,
 
 3. mit Verbrennungsmotor, die in einer Entfernung von weniger als 1,5 Kilometern von Wohngebieten betrieben werden.
+
+Über Satz 1 hinaus bedarf der Betrieb aller Flugmodelle bei Nacht im Sinne des Artikels 2 Satz 2 Nummer 34 der Durchführungsverordnung (EU) 2019/947 der Erlaubnis.
 
 (4) Zuständige Behörde für die Erteilung einer Erlaubnis nach Absatz 3 ist die Luftfahrtbehörde des Landes. Die örtliche Zuständigkeit richtet sich nach der Lage des Geländes, über dem der Betrieb von Flugmodellen stattfinden soll.
 
@@ -388,6 +433,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 3. weitere fachspezifische Bewertungen oder Gutachten, insbesondere zum Natur- und Lärmschutz,
 
+sofern diese Unterlagen für die Prüfung des Antrags im Einzelfall jeweils erforderlich sind.
+
 (7) Schutzvorschriften insbesondere des Bundesnaturschutzgesetzes, des Bundes-Immissionsschutzgesetzes und Rechtsvorschriften, die auf Grund dieser Gesetze erlassen worden sind oder fortgelten, sowie das Naturschutzrecht der Länder bleiben unberührt.
 
 ### § 21g — Regelungen für die Erteilung einer Genehmigung nach der Durchführungsverordnung (EU) 2019/947 an Luftsportverbände
@@ -397,6 +444,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 1. geeignete Verfahren zu etablieren und risikobasiert fortzuentwickeln, die im Rahmen des zulässigen Betriebs von Flugmodellen nach § 21f Absatz 1 Satz 1 zur Anwendung kommen, und
 
 2. Schulungsmaßnahmen für Mitglieder des Luftsportverbandes oder Mitglieder von im Luftsportverband organisierten Modellflugvereinen durchzuführen und entsprechende Bescheinigungen auszustellen.
+
+Die Genehmigung kann mit Nebenbestimmungen versehen, insbesondere mit Auflagen zur Sicherstellung des Schutzes der Umwelt verbunden werden.
 
 (2) Dem Antrag auf Erteilung einer Genehmigung nach Absatz 1 sind beizufügen:
 
@@ -426,11 +475,41 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 4. über und innerhalb eines seitlichen Abstands von 100 Metern von Grundstücken, auf denen die Verfassungsorgane des Bundes oder der Länder oder oberste und obere Bundes- oder Landesbehörden oder diplomatische und konsularische Vertretungen sowie internationale Organisationen im Sinne des Völkerrechts ihren Sitz haben, sowie von Liegenschaften von Polizei und anderen Sicherheitsbehörden, wenn die zuständige Stelle oder der Betreiber der Einrichtungen dem Betrieb des unbemannten Fluggerätes ausdrücklich zugestimmt hat,
 
-5. über und innerhalb eines seitlichen Abstands von 100 Metern von Bundesfernstraßen, Bundeswasserstraßen und Bahnanlagen, a)wenn im Fall eines Überflugs von Bundesfernstraßen oder Bahnanlagen der Betrieb in der „speziellen“ Kategorie stattfindet und die besonderen Gefahren des Überflugs von Bundesfernstraßen oder Bahnanlagen innerhalb der Risikobewertung nach Artikel 11 der Durchführungsverordnung (EU) 2019/947 ausreichend berücksichtigt wurden,b)wenn die zuständige Stelle oder der Betreiber der Einrichtungen dem Betrieb des unbemannten Fluggerätes ausdrücklich zugestimmt hat,c)wenn die Höhe des Fluggerätes über Grund stets kleiner ist als der seitliche Abstand zur Infrastruktur und der seitliche Abstand zur Infrastruktur stets größer als 10 Meter ist oderd)wenn im Fall eines Überflugs von Bundeswasserstraßen das Fluggerät mindestens 100 Meter über Grund oder Wasser betrieben wird, lediglich eine Querung auf dem kürzesten Weg erfolgt und keine Schiffe und keine Schifffahrtsanlagen, insbesondere Schleusen, Wehre, Schiffshebewerke und Liegestellen, überflogen werden, wenn im Fall eines Überflugs von Bundesfernstraßen oder Bahnanlagen der Betrieb in der „speziellen“ Kategorie stattfindet und die besonderen Gefahren des Überflugs von Bundesfernstraßen oder Bahnanlagen innerhalb der Risikobewertung nach Artikel 11 der Durchführungsverordnung (EU) 2019/947 ausreichend berücksichtigt wurden, wenn die zuständige Stelle oder der Betreiber der Einrichtungen dem Betrieb des unbemannten Fluggerätes ausdrücklich zugestimmt hat, wenn die Höhe des Fluggerätes über Grund stets kleiner ist als der seitliche Abstand zur Infrastruktur und der seitliche Abstand zur Infrastruktur stets größer als 10 Meter ist oder wenn im Fall eines Überflugs von Bundeswasserstraßen das Fluggerät mindestens 100 Meter über Grund oder Wasser betrieben wird, lediglich eine Querung auf dem kürzesten Weg erfolgt und keine Schiffe und keine Schifffahrtsanlagen, insbesondere Schleusen, Wehre, Schiffshebewerke und Liegestellen, überflogen werden,
+5. über und innerhalb eines seitlichen Abstands von 100 Metern von Bundesfernstraßen, Bundeswasserstraßen und Bahnanlagen,
 
-6. über Naturschutzgebieten im Sinne des § 23 Absatz 1 des Bundesnaturschutzgesetzes, über Nationalparks im Sinne des § 24 des Bundesnaturschutzgesetzes und über Gebieten im Sinne des § 7 Absatz 1 Nummer 6 und 7 des Bundesnaturschutzgesetzes, wenn die zuständige Naturschutzbehörde dem Betrieb ausdrücklich zugestimmt hat, der Betrieb von unbemannten Fluggeräten in diesen Gebieten nach landesrechtlichen Vorschriften abweichend geregelt ist oder, mit Ausnahme von Nationalparks, a)wenn der Betrieb nicht zu Zwecken des Sports oder der Freizeitgestaltung erfolgt,b)wenn der Betrieb in einer Höhe von mehr als 100 Metern stattfindet,c)wenn der Fernpilot den Schutzzweck des betroffenen Schutzgebietes kennt und diesen in angemessener Weise berücksichtigt undd)wenn die Luftraumnutzung durch den Überflug über dem betroffenen Schutzgebiet zur Erfüllung des Zwecks für den Betrieb unumgänglich erforderlich ist, wenn der Betrieb nicht zu Zwecken des Sports oder der Freizeitgestaltung erfolgt, wenn der Betrieb in einer Höhe von mehr als 100 Metern stattfindet, wenn der Fernpilot den Schutzzweck des betroffenen Schutzgebietes kennt und diesen in angemessener Weise berücksichtigt und wenn die Luftraumnutzung durch den Überflug über dem betroffenen Schutzgebiet zur Erfüllung des Zwecks für den Betrieb unumgänglich erforderlich ist,
+a) wenn im Fall eines Überflugs von Bundesfernstraßen oder Bahnanlagen der Betrieb in der „speziellen“ Kategorie stattfindet und die besonderen Gefahren des Überflugs von Bundesfernstraßen oder Bahnanlagen innerhalb der Risikobewertung nach Artikel 11 der Durchführungsverordnung (EU) 2019/947 ausreichend berücksichtigt wurden,
 
-7. über Wohngrundstücken, wenn a)der durch den Betrieb über dem jeweiligen Wohngrundstück in seinen Rechten betroffene Eigentümer oder sonstige Nutzungsberechtigte dem Überflug ausdrücklich zugestimmt hat oderb)die Startmasse des unbemannten Fluggerätes bis zu 0,25 Kilogramm beträgt und das unbemannte Fluggerät und seine Ausrüstung zu optischen und akustischen Aufzeichnungen und Übertragungen sowie zur Aufzeichnung und zur Übertragung von Funksignalen Dritter nicht in der Lage sind oderc)der Betrieb in einer Flughöhe von mindestens 100 Metern stattfindet und aa)die Luftraumnutzung über dem betroffenen Wohngrundstück zur Erfüllung eines berechtigten Betriebszwecks erforderlich ist, öffentliche Flächen oder Grundstücke, die keine Wohngrundstücke sind, für den Überflug nicht genutzt werden können und die Zustimmung des Grundstückseigentümers oder sonstigen Nutzungsberechtigten nicht in zumutbarer Weise eingeholt werden kann,bb)alle Vorkehrungen getroffen werden, um einen Eingriff in den geschützten Privatbereich und in das Recht auf informationelle Selbstbestimmung der betroffenen Bürger zu vermeiden; dazu zählt insbesondere, dass in ihren Rechten Betroffene regelmäßig vorab zu informieren sind,cc)der Betrieb nicht zwischen 22:00 Uhr und 6:00 Uhr Ortszeit stattfindet unddd)nicht zu erwarten ist, dass durch den Betrieb Immissionsrichtwerte nach Nummer 6.1 der Technischen Anleitung zum Schutz gegen Lärm überschritten werden, der durch den Betrieb über dem jeweiligen Wohngrundstück in seinen Rechten betroffene Eigentümer oder sonstige Nutzungsberechtigte dem Überflug ausdrücklich zugestimmt hat oder die Startmasse des unbemannten Fluggerätes bis zu 0,25 Kilogramm beträgt und das unbemannte Fluggerät und seine Ausrüstung zu optischen und akustischen Aufzeichnungen und Übertragungen sowie zur Aufzeichnung und zur Übertragung von Funksignalen Dritter nicht in der Lage sind oder der Betrieb in einer Flughöhe von mindestens 100 Metern stattfindet und aa)die Luftraumnutzung über dem betroffenen Wohngrundstück zur Erfüllung eines berechtigten Betriebszwecks erforderlich ist, öffentliche Flächen oder Grundstücke, die keine Wohngrundstücke sind, für den Überflug nicht genutzt werden können und die Zustimmung des Grundstückseigentümers oder sonstigen Nutzungsberechtigten nicht in zumutbarer Weise eingeholt werden kann,bb)alle Vorkehrungen getroffen werden, um einen Eingriff in den geschützten Privatbereich und in das Recht auf informationelle Selbstbestimmung der betroffenen Bürger zu vermeiden; dazu zählt insbesondere, dass in ihren Rechten Betroffene regelmäßig vorab zu informieren sind,cc)der Betrieb nicht zwischen 22:00 Uhr und 6:00 Uhr Ortszeit stattfindet unddd)nicht zu erwarten ist, dass durch den Betrieb Immissionsrichtwerte nach Nummer 6.1 der Technischen Anleitung zum Schutz gegen Lärm überschritten werden, die Luftraumnutzung über dem betroffenen Wohngrundstück zur Erfüllung eines berechtigten Betriebszwecks erforderlich ist, öffentliche Flächen oder Grundstücke, die keine Wohngrundstücke sind, für den Überflug nicht genutzt werden können und die Zustimmung des Grundstückseigentümers oder sonstigen Nutzungsberechtigten nicht in zumutbarer Weise eingeholt werden kann, alle Vorkehrungen getroffen werden, um einen Eingriff in den geschützten Privatbereich und in das Recht auf informationelle Selbstbestimmung der betroffenen Bürger zu vermeiden; dazu zählt insbesondere, dass in ihren Rechten Betroffene regelmäßig vorab zu informieren sind, der Betrieb nicht zwischen 22:00 Uhr und 6:00 Uhr Ortszeit stattfindet und nicht zu erwarten ist, dass durch den Betrieb Immissionsrichtwerte nach Nummer 6.1 der Technischen Anleitung zum Schutz gegen Lärm überschritten werden,
+b) wenn die zuständige Stelle oder der Betreiber der Einrichtungen dem Betrieb des unbemannten Fluggerätes ausdrücklich zugestimmt hat,
+
+c) wenn die Höhe des Fluggerätes über Grund stets kleiner ist als der seitliche Abstand zur Infrastruktur und der seitliche Abstand zur Infrastruktur stets größer als 10 Meter ist oder
+
+d) wenn im Fall eines Überflugs von Bundeswasserstraßen das Fluggerät mindestens 100 Meter über Grund oder Wasser betrieben wird, lediglich eine Querung auf dem kürzesten Weg erfolgt und keine Schiffe und keine Schifffahrtsanlagen, insbesondere Schleusen, Wehre, Schiffshebewerke und Liegestellen, überflogen werden,
+
+6. über Naturschutzgebieten im Sinne des § 23 Absatz 1 des Bundesnaturschutzgesetzes, über Nationalparks im Sinne des § 24 des Bundesnaturschutzgesetzes und über Gebieten im Sinne des § 7 Absatz 1 Nummer 6 und 7 des Bundesnaturschutzgesetzes, wenn die zuständige Naturschutzbehörde dem Betrieb ausdrücklich zugestimmt hat, der Betrieb von unbemannten Fluggeräten in diesen Gebieten nach landesrechtlichen Vorschriften abweichend geregelt ist oder, mit Ausnahme von Nationalparks,
+
+a) wenn der Betrieb nicht zu Zwecken des Sports oder der Freizeitgestaltung erfolgt,
+
+b) wenn der Betrieb in einer Höhe von mehr als 100 Metern stattfindet,
+
+c) wenn der Fernpilot den Schutzzweck des betroffenen Schutzgebietes kennt und diesen in angemessener Weise berücksichtigt und
+
+d) wenn die Luftraumnutzung durch den Überflug über dem betroffenen Schutzgebiet zur Erfüllung des Zwecks für den Betrieb unumgänglich erforderlich ist,
+
+7. über Wohngrundstücken, wenn
+
+a) der durch den Betrieb über dem jeweiligen Wohngrundstück in seinen Rechten betroffene Eigentümer oder sonstige Nutzungsberechtigte dem Überflug ausdrücklich zugestimmt hat oder
+
+b) die Startmasse des unbemannten Fluggerätes bis zu 0,25 Kilogramm beträgt und das unbemannte Fluggerät und seine Ausrüstung zu optischen und akustischen Aufzeichnungen und Übertragungen sowie zur Aufzeichnung und zur Übertragung von Funksignalen Dritter nicht in der Lage sind oder
+
+c) der Betrieb in einer Flughöhe von mindestens 100 Metern stattfindet und
+
+aa) die Luftraumnutzung über dem betroffenen Wohngrundstück zur Erfüllung eines berechtigten Betriebszwecks erforderlich ist, öffentliche Flächen oder Grundstücke, die keine Wohngrundstücke sind, für den Überflug nicht genutzt werden können und die Zustimmung des Grundstückseigentümers oder sonstigen Nutzungsberechtigten nicht in zumutbarer Weise eingeholt werden kann,
+
+bb) alle Vorkehrungen getroffen werden, um einen Eingriff in den geschützten Privatbereich und in das Recht auf informationelle Selbstbestimmung der betroffenen Bürger zu vermeiden; dazu zählt insbesondere, dass in ihren Rechten Betroffene regelmäßig vorab zu informieren sind,
+
+cc) der Betrieb nicht zwischen 22:00 Uhr und 6:00 Uhr Ortszeit stattfindet und
+
+dd) nicht zu erwarten ist, dass durch den Betrieb Immissionsrichtwerte nach Nummer 6.1 der Technischen Anleitung zum Schutz gegen Lärm überschritten werden,
 
 8. über Freibädern, Badestränden und ähnlichen Einrichtungen außerhalb der Betriebs- oder Badezeiten,
 
@@ -456,6 +535,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 2. der Schutz vor Fluglärm angemessen berücksichtigt ist.
 
+§ 20 Absatz 5 gilt entsprechend.
+
 (2) Die zuständige Luftfahrtbehörde des Landes bestimmt nach pflichtgemäßem Ermessen, welche Unterlagen dem Antrag nach Absatz 1 beigefügt werden müssen. Sie kann insbesondere Folgendes verlangen:
 
 1. den Nachweis, dass der Grundstückseigentümer oder sonstige Nutzungsberechtigte dem Betrieb zugestimmt hat,
@@ -463,6 +544,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 2. das Gutachten eines Sachverständigen über die Eignung des Geländes und des betroffenen Luftraums für den Betrieb von unbemannten Fluggeräten,
 
 3. weitere fachspezifische Bewertungen oder Gutachten, insbesondere zum Natur- und Lärmschutz,
+
+sofern diese Unterlagen für die Prüfung des Antrags im Einzelfall jeweils erforderlich sind.
 
 (3) Schutzvorschriften insbesondere des Bundes-Immissionsschutzgesetzes und des Bundesnaturschutzgesetzes, Rechtsvorschriften, die auf Grund dieser Gesetze erlassen worden sind oder fortgelten, das Naturschutzrecht der Länder sowie die Pflicht zur ordnungsgemäßen Flugvorbereitung im Sinne des Anhangs SERA.2010 Buchstabe b der Durchführungsverordnung (EU) Nr. 923/2012 bleiben unberührt.
 
@@ -500,7 +583,31 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 2. die Verfügungen der Luftaufsicht und die Anweisungen des Flugplatzunternehmers zu beachten,
 
-3. sich bei der Luftaufsichtsstelle, auf Flugplätzen ohne Luftaufsichtsstelle bei der Flugleitung, zu melden und folgende Angaben zu machen: a)vor dem Start: aa)das Luftfahrzeugmuster,bb)das Kennzeichen (§ 19 der Luftverkehrs-Zulassungs-Ordnung),cc)die Anzahl der Besatzungsmitglieder,dd)die Anzahl der Fluggäste,ee)die Art des Flugs,ff)bei einem Flug, der über die Umgebung des Startflugplatzes hinaus führt (Überlandflug), den Zielflugplatz;b)nach der Landung: aa)das Kennzeichen,bb)das Luftfahrzeugmuster,cc)bei einem Überlandflug den Startflugplatz;für Luftfahrzeuge, die auf Flugplätzen mit Flugverkehrskontrollstelle betrieben werden, gilt die Meldung als abgegeben, wenn die in Nummer 3 genannten Angaben der Flugverkehrskontrollstelle bereits übermittelt worden sind; für Schulungsflüge, Flugzeugschleppstarts und den Segelflugbetrieb mit ständig wechselnden Segelflugzeugführern können mit der örtlichen Luftaufsicht oder der Flugleitung auf dem Flugplatz besondere Vereinbarungen getroffen werden, vor dem Start: aa)das Luftfahrzeugmuster,bb)das Kennzeichen (§ 19 der Luftverkehrs-Zulassungs-Ordnung),cc)die Anzahl der Besatzungsmitglieder,dd)die Anzahl der Fluggäste,ee)die Art des Flugs,ff)bei einem Flug, der über die Umgebung des Startflugplatzes hinaus führt (Überlandflug), den Zielflugplatz; das Luftfahrzeugmuster, das Kennzeichen (§ 19 der Luftverkehrs-Zulassungs-Ordnung), die Anzahl der Besatzungsmitglieder, die Anzahl der Fluggäste, die Art des Flugs, bei einem Flug, der über die Umgebung des Startflugplatzes hinaus führt (Überlandflug), den Zielflugplatz; nach der Landung: aa)das Kennzeichen,bb)das Luftfahrzeugmuster,cc)bei einem Überlandflug den Startflugplatz; das Kennzeichen, das Luftfahrzeugmuster, bei einem Überlandflug den Startflugplatz;
+3. sich bei der Luftaufsichtsstelle, auf Flugplätzen ohne Luftaufsichtsstelle bei der Flugleitung, zu melden und folgende Angaben zu machen:
+
+a) vor dem Start:
+
+aa) das Luftfahrzeugmuster,
+
+bb) das Kennzeichen (§ 19 der Luftverkehrs-Zulassungs-Ordnung),
+
+cc) die Anzahl der Besatzungsmitglieder,
+
+dd) die Anzahl der Fluggäste,
+
+ee) die Art des Flugs,
+
+ff) bei einem Flug, der über die Umgebung des Startflugplatzes hinaus führt (Überlandflug), den Zielflugplatz;
+
+b) nach der Landung:
+
+aa) das Kennzeichen,
+
+bb) das Luftfahrzeugmuster,
+
+cc) bei einem Überlandflug den Startflugplatz;
+
+für Luftfahrzeuge, die auf Flugplätzen mit Flugverkehrskontrollstelle betrieben werden, gilt die Meldung als abgegeben, wenn die in Nummer 3 genannten Angaben der Flugverkehrskontrollstelle bereits übermittelt worden sind; für Schulungsflüge, Flugzeugschleppstarts und den Segelflugbetrieb mit ständig wechselnden Segelflugzeugführern können mit der örtlichen Luftaufsicht oder der Flugleitung auf dem Flugplatz besondere Vereinbarungen getroffen werden,
 
 4. beim Rollen Start- und Landebahnen möglichst rechtwinklig und nur dann zu kreuzen, wenn sich dort kein anderes Luftfahrzeug im Landeanflug oder im Start befindet,
 
@@ -524,6 +631,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 2. Personen nicht gefährdet werden können.
 
+Der Motor darf auf Stand nur laufen, wenn außerdem das Fahrwerk genügend gesichert ist. Das Abbremsen der Motoren und das Abrollen von den Hallen sind so vorzunehmen, dass Gebäude, andere Luftfahrzeuge und andere Fahrzeuge kein stärkerer Luftstrom trifft und Personen nicht verletzt werden können. Bei laufendem Motor darf sich niemand vor dem Luftfahrzeug oder in einem für die Sicherheit nicht ausreichenden Abstand vom Luftfahrzeug aufhalten.
+
 ### § 24 — (weggefallen)
 
 ### § 25 — Besondere Regelungen für den Flugbetrieb auf einem Flugplatz mit Flugverkehrskontrollstelle
@@ -541,6 +650,8 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 1. deren maximale Startmasse größer oder gleich 34 000 Kilogramm ist oder
 
 2. deren Baureihe mit einer maximalen Sitzkonfiguration von mehr als 19 Passagiersitzen zugelassen ist, wobei Sitze für die Besatzung nicht eingerechnet werden,
+
+dürfen auf Flugplätzen nur dann starten und landen, wenn sie die in Artikel 6 Absatz 1 der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Februar 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG (ABl. L 79 vom 19.3.2008, S. 1) in der jeweils geltenden Fassung festgelegten Anforderungen erfüllen.
 
 (2) Für Flugzeuge, an denen ein historisches Interesse besteht, kann das Luftfahrt-Bundesamt Ausnahmen von den Beschränkungen nach Absatz 1 zulassen. Ausnahmen, die von anderen Mitgliedstaaten der Europäischen Union für in diesen Staaten registrierte Flugzeuge erteilt werden, werden anerkannt.
 
@@ -568,7 +679,17 @@ Zuständige Behörde für den Betrieb unbemannter Fluggeräte nach den §§ 21a 
 
 (1) Das Bundesaufsichtsamt für Flugsicherung ist zuständig für
 
-1. die Festlegung a)der Art und Form des Flugplans,b)der in Anhang SERA.4005 der Durchführungsverordnung (EU) Nr. 923/2012 genannten Informationen, die der Flugplan enthalten muss,c)der Flugverkehrsdienst-Meldestelle und des Verfahrens zur Meldung der Flugpläne nach Anhang SERA.4001 Buchstabe c der Durchführungsverordnung (EU) Nr. 923/2012,d)abweichender Regelungen im Sinne von Anhang SERA.8020 Buchstabe a Nummer 1 der Durchführungsverordnung (EU) Nr. 923/2012,e)abweichender Zeiträume im Sinne von Anhang SERA.8020 Buchstabe b Nummer 3 der Durchführungsverordnung (EU) Nr. 923/2012 sowie der Art und Form des Flugplans, der in Anhang SERA.4005 der Durchführungsverordnung (EU) Nr. 923/2012 genannten Informationen, die der Flugplan enthalten muss, der Flugverkehrsdienst-Meldestelle und des Verfahrens zur Meldung der Flugpläne nach Anhang SERA.4001 Buchstabe c der Durchführungsverordnung (EU) Nr. 923/2012, abweichender Regelungen im Sinne von Anhang SERA.8020 Buchstabe a Nummer 1 der Durchführungsverordnung (EU) Nr. 923/2012, abweichender Zeiträume im Sinne von Anhang SERA.8020 Buchstabe b Nummer 3 der Durchführungsverordnung (EU) Nr. 923/2012 sowie
+1. die Festlegung
+
+a) der Art und Form des Flugplans,
+
+b) der in Anhang SERA.4005 der Durchführungsverordnung (EU) Nr. 923/2012 genannten Informationen, die der Flugplan enthalten muss,
+
+c) der Flugverkehrsdienst-Meldestelle und des Verfahrens zur Meldung der Flugpläne nach Anhang SERA.4001 Buchstabe c der Durchführungsverordnung (EU) Nr. 923/2012,
+
+d) abweichender Regelungen im Sinne von Anhang SERA.8020 Buchstabe a Nummer 1 der Durchführungsverordnung (EU) Nr. 923/2012,
+
+e) abweichender Zeiträume im Sinne von Anhang SERA.8020 Buchstabe b Nummer 3 der Durchführungsverordnung (EU) Nr. 923/2012 sowie
 
 2. die Genehmigung von Abweichungen im Sinne von Anhang SERA.8020 Buchstabe a Nummer 2 der Durchführungsverordnung (EU) Nr. 923/2012.
 
@@ -604,6 +725,8 @@ Zuständige Behörde nach Anhang SERA.8025 der Durchführungsverordnung (EU) Nr.
 
 ### § 31 — Flugverkehrskontrollfreigabe
 
+(1) Über die in den Anhängen SERA.5010, SERA.6001 und SERA.8001 der Durchführungsverordnung (EU) Nr. 923/2012 und in § 21 Absatz 1 vorgeschriebenen Fälle hinaus hat der Luftfahrzeugführer eine Flugverkehrskontrollfreigabe für Flüge in einem Gebiet mit Flugbeschränkungen einzuholen, wenn dies auf Grund von § 17 Absatz 1 als Bedingung festgelegt wurde.
+
 (2) Das Bundesaufsichtsamt für Flugsicherung kann die Erteilung der Flugverkehrskontrollfreigaben in bestimmten Fällen an besondere Voraussetzungen knüpfen.
 
 (3) Mit der Flugverkehrskontrollfreigabe nach Anhang SERA.8015 der Durchführungsverordnung (EU) Nr. 923/2012 erhält der Luftfahrzeugführer die Erlaubnis, seinen Flug unter bestimmten Bedingungen oder Auflagen durchzuführen. Die zuständige Flugverkehrskontrollstelle kann bei der Bewegungslenkung der ihrer Kontrolle unterliegenden Flüge den Flugverlauf, insbesondere den Flugweg und die Flughöhe, durch entsprechende Freigaben im Einzelnen festlegen.
@@ -634,11 +757,15 @@ Zuständige Behörde nach Anhang SERA.8025 der Durchführungsverordnung (EU) Nr.
 
 ### § 34 — Genehmigung von Flügen oberhalb der Flugfläche 195
 
+Das Bundesaufsichtsamt für Flugsicherung ist zuständig für die Genehmigung von Flügen oberhalb der Flugfläche 195 nach Artikel 4 der Verordnung (EG) Nr. 730/2006 der Kommission vom 11. Mai 2006 über die Luftraumklassifizierung und den Zugang von Flügen nach Sichtflugregeln zum Luftraum oberhalb der Flugfläche 195 (ABl. L 128 vom 16.5.2006, S. 3), die zuletzt durch die Durchführungsverordnung (EU) Nr. 923/2012 (ABl. L 281 vom 13.10.2012, S. 1) geändert worden ist, in Verbindung mit Anhang SERA.5005 Buchstabe d Nummer 1 der Durchführungsverordnung (EU) Nr. 923/2012.
+
 ### § 35 — Höhenmessereinstellung und Reiseflughöhen bei Flügen nach Sichtflugregeln
 
 (1) Die Höhen zur Einstellung des Höhenmessers für Flüge nach Sichtflugregeln werden von dem Bundesaufsichtsamt für Flugsicherung festgelegt.
 
 (2) Bei Überlandflügen nach Sichtflugregeln in und unterhalb der nach Absatz 1 festgelegten Höhe hat der Luftfahrzeugführer den Höhenmesser unverzüglich nach Erreichen oder Unterschreiten dieser Höhe auf den QNH-Wert des zur Flugstrecke nächstgelegenen Flugplatzes mit Flugverkehrskontrollstelle einzustellen. QNH-Wert ist der auf mittlere Meereshöhe reduzierte Luftdruckwert eines Ortes, unter der Annahme, dass an dem Ort und unterhalb des Ortes die Temperaturverhältnisse der Normalatmosphäre herrschen.
+
+(3) Bei Überlandflügen nach Sichtflugregeln oberhalb der nach Absatz 1 festgelegten Höhe hat der Luftfahrzeugführer den Höhenmesser unverzüglich nach Erreichen oder Überschreiten dieser Höhe auf 1 013,2 Hectopascal einzustellen (Standard-Höhenmessereinstellung).
 
 (4) Das Bundesaufsichtsamt für Flugsicherung kann Abweichungen von den in Anhang SERA.5005 Buchstabe g der Durchführungsverordnung (EU) Nr. 923/2012 vorgeschriebenen Höhen festlegen.
 
@@ -654,7 +781,13 @@ Zuständige Behörde nach Anhang SERA.8025 der Durchführungsverordnung (EU) Nr.
 
 (1) Für Flüge zu besonderen Zwecken kann die örtlich zuständige Luftfahrtbehörde des Landes für einzelne Flüge oder eine Reihe von Flügen Ausnahmen von den in Anhang SERA.5005 Buchstabe f der Durchführungsverordnung (EU) Nr. 923/2012 vorgeschriebenen Mindestflughöhen zulassen, soweit dies für den jeweiligen Zweck erforderlich ist und dadurch keine Gefährdung der öffentlichen Sicherheit und Ordnung eintritt. Wird ausnahmsweise eine Unterschreitung der Sicherheitsmindesthöhe über Industrieanlagen, Menschenansammlungen, Unglücksorten oder Katastrophengebieten zugelassen, ist der Luftfahrzeugführer verpflichtet,
 
-1. sich vor Antritt des Flugs bei einer von der Luftfahrtbehörde des Landes bestimmten Stelle zu melden und folgende Angaben zu machen: a)Ort und Zeit des Einsatzes des Luftfahrzeugs,b)voraussichtliche Dauer der Unterschreitung der Sicherheitsmindesthöhe undc)Kennzeichen und Muster des Luftfahrzeugs, Ort und Zeit des Einsatzes des Luftfahrzeugs, voraussichtliche Dauer der Unterschreitung der Sicherheitsmindesthöhe und Kennzeichen und Muster des Luftfahrzeugs,
+1. sich vor Antritt des Flugs bei einer von der Luftfahrtbehörde des Landes bestimmten Stelle zu melden und folgende Angaben zu machen:
+
+a) Ort und Zeit des Einsatzes des Luftfahrzeugs,
+
+b) voraussichtliche Dauer der Unterschreitung der Sicherheitsmindesthöhe und
+
+c) Kennzeichen und Muster des Luftfahrzeugs,
 
 2. vor Antritt des Flugs die Flugdurchführung mit der jeweils zuständigen Stelle abzustimmen,
 
@@ -682,9 +815,15 @@ Flüge im Such- und Rettungseinsatz oder zur Hilfeleistung bei einer Gefahr für
 
 In den Lufträumen der Klassen F und G gelten ergänzend zu Anhang SERA.5001 der Durchführungsverordnung (EU) Nr. 923/2012 folgende Mindestwerte für Flugsicht:
 
-1. 1 500 Meter in und unter 900 Metern (3 000 Fuß) über Normalnull oder 300 Meter (1 000 Fuß) über Grund für Flüge a)mit einer Geschwindigkeit von 140 Knoten oder weniger, sodass anderer Verkehr und Hindernisse rechtzeitig genug erkannt werden können, um Zusammenstöße zu vermeiden,b)unter Bedingungen, in denen die Wahrscheinlichkeit eines Zusammentreffens mit anderem Verkehr in der Regel gering ist, zum Beispiel in Gebieten mit geringem Verkehrsaufkommen und bei Arbeitsflügen in geringer Höhe, mit einer Geschwindigkeit von 140 Knoten oder weniger, sodass anderer Verkehr und Hindernisse rechtzeitig genug erkannt werden können, um Zusammenstöße zu vermeiden, unter Bedingungen, in denen die Wahrscheinlichkeit eines Zusammentreffens mit anderem Verkehr in der Regel gering ist, zum Beispiel in Gebieten mit geringem Verkehrsaufkommen und bei Arbeitsflügen in geringer Höhe,
+1. 1 500 Meter in und unter 900 Metern (3 000 Fuß) über Normalnull oder 300 Meter (1 000 Fuß) über Grund für Flüge
+
+a) mit einer Geschwindigkeit von 140 Knoten oder weniger, sodass anderer Verkehr und Hindernisse rechtzeitig genug erkannt werden können, um Zusammenstöße zu vermeiden,
+
+b) unter Bedingungen, in denen die Wahrscheinlichkeit eines Zusammentreffens mit anderem Verkehr in der Regel gering ist, zum Beispiel in Gebieten mit geringem Verkehrsaufkommen und bei Arbeitsflügen in geringer Höhe,
 
 2. 800 Meter in und unter 900 Metern (3 000 Fuß) über Normalnull oder 300 Meter (1 000 Fuß) über Grund für Hubschrauber, wenn mit einer Geschwindigkeit geflogen wird, die zulässt, dass anderer Verkehr und Hindernisse rechtzeitig genug erkannt werden, um Zusammenstöße zu vermeiden.
+
+Es ist jeweils die größere Höhe maßgeblich.
 
 ## Abschnitt 10: Instrumentenflugregeln
 
@@ -701,6 +840,8 @@ In den Lufträumen der Klassen F und G gelten ergänzend zu Anhang SERA.5001 der
 1. abweichende Flughöhen oder Flugflächen im kontrollierten Luftraum nach Anhang SERA.5020 Buchstabe b der Durchführungsverordnung (EU) Nr. 923/2012 festlegen,
 
 2. abweichende Reiseflughöhen in und unter 900 Metern (3 000 Fuß) über Normalnull im unkontrollierten Luftraum nach Anhang SERA.5025 Buchstabe a festlegen,
+
+soweit die öffentliche Sicherheit oder Ordnung, insbesondere die Sicherheit des Luftverkehrs, dadurch nicht beeinträchtigt wird.
 
 ### § 42 — Abbruch von Landeanflügen
 
@@ -848,7 +989,9 @@ Regelungen, Genehmigungen und Festlegungen nach § 2 Absatz 1, § 16 Absatz 1 un
 
 26. entgegen Anhang SERA.12001 in Verbindung mit Anhang SERA.12005, SERA.12010 oder SERA.12015 eine Luftfahrzeugbeobachtung nicht, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig meldet.
 
-### Anlage 1 — (zu § 9 Absatz 2)
+### Anlage 1 — (zu § 9 Absatz 2) Verzeichnis von meldepflichtigen Ereignissen bei Betrieb, Instandhaltung und Herstellung von Luftfahrzeugen
+
+(Fundstelle: BGBl. I 2015, 1908 - 1914)
 
 Hinweis 1: Auch wenn in diesem Anhang die meisten meldepflichtigen Ereignisse aufgeführt sind, so wird mit ihm jedoch kein Anspruch auf Vollständigkeit erhoben. Andere Ereignisse, die nach Auffassung der Betroffenen die Kriterien erfüllen, sollten ebenfalls gemeldet werden.
 
@@ -866,29 +1009,327 @@ ETOPS: Extended Operation
 
 RNAV: Area Navigation
 
-1. Betrieb des Luftfahrzeugsa)Ausweichmanöver: aa)Gefahr des Zusammenstoßes mit einem anderen Luftfahrzeug, dem Boden oder einem anderem Gegenstand oder eine unsichere Situation, in der ein Ausweichmanöver angemessen gewesen wäre,bb)ein Ausweichmanöver, mit dem ein Zusammenstoß mit einem anderen Luftfahrzeug, dem Boden oder einem anderen Gegenstand vermieden werden sollte,cc)ein Ausweichmanöver, mit dem andere unsichere Situationen vermieden werden sollten;b)Störungen bei Start oder Landung, einschließlich vorsorglicher Landungen und Notlandungen, Ereignisse wie Zu-kurz-Aufsetzen, Überschreiten der Start- und Landebahnen, Starts, Startabbrüche, Landungen oder Landeversuche auf einer geschlossenen, belegten oder falschen Start- oder Landebahn, Störungen auf der Start- oder Landebahn;c)Unterschreiten der zu erwartenden Leistung beim Start oder Anfangssteigflug;d)kritische Treibstofffehlmenge oder Unmöglichkeit, Treibstoff umzupumpen oder die gesamte nutzbare Treibstoffmenge zu verbrauchen;e)Verlust der Kontrolle über das Luftfahrzeug (auch teilweise oder vorübergehend) ungeachtet der Gründe;f)Ereignisse bei Geschwindigkeiten nahe oder oberhalb von V1 als Folge oder Ursache gefährlicher Situationen oder potenziell gefährlicher Situationen (z. B. Startabbruch, Heckaufsetzer, Verlust der Triebwerksleistung);g)Durchstarten, das zu einer gefährlichen oder potenziell gefährlichen Situation führt;h)Abweichung –von der Fluggeschwindigkeit größer als VNE (Never Exceed Speed) – entspricht der nicht zu überschreitenden Geschwindigkeit in der jeweiligen Konfiguration,–von der Fluggeschwindigkeit geringer als VMC (Minimum Control Speed) – entspricht der nicht zu unterschreitenden Geschwindigkeit in der jeweiligen Konfiguration,–vom vorgesehenen Kurs oder von der vorgesehenen Flughöhe um mehr als 300 Fuß ungeachtet der Gründe;i)Unterschreiten der Entscheidungshöhe oder Sinkflugmindesthöhe ohne Vorliegen der erforderlichen Sichtmerkmale;j)Verlust der Wahrnehmung der tatsächlichen eigenen Position oder der Position anderer Luftfahrzeuge;k)Unterbrechung der Kommunikation zwischen der Flugbesatzung (Crew Resource Management – CRM) oder zwischen der Flugbesatzung und anderen Personen (Kabinenbesatzung, Flugverkehrskontrolle, Flugingenieure);l)harte Landung, nach der ein „Heavy Landing Check“ für erforderlich angesehen wird;m)Überschreiten der Grenzwerte für ungleichmäßige Treibstoffverteilung;n)falsche Einstellung eines SSR-Codes oder einer Höhenmesser-Teilskala;o)falsche Programmierung von Geräten für die Navigation oder für Leistungsberechnungen oder fehlerhafte Eingaben in diese Geräte oder Verwendung fehlerhafter Daten;p)falsche Entgegennahme oder falsche Auslegung von Funksprüchen, wenn keine Korrekturen erfolgen bzw. bei Wiederholungen keine Bestätigungen erfolgen;q)Fehlfunktionen oder Schäden an der Treibstoffanlage, die sich auf die Treibstoffversorgung und/oder -verteilung ausgewirkt haben;r)unbeabsichtigtes Verlassen einer befestigten Rollfläche durch ein Luftfahrzeug;s)Zusammenstoß eines Luftfahrzeugs mit einem anderen Luftfahrzeug, einem Fahrzeug oder einem Gegenstand auf dem Boden;t)unbeabsichtigte und/oder fehlerhafte Bedienung von Steuerelementen;u)Unmöglichkeit, die vorgesehene Luftfahrzeugkonfiguration während einer Flugphase zu erreichen (z. B. fehlerhaftes Fahrwerk oder fehlerhafte Fahrwerksklappen, Landeklappen, Stabilisatoren, Vorflügel);v)gefährliche oder potenziell gefährliche Situation als Folge einer gezielten Simulation von Notfallbedingungen bei Schulungen, Systemüberprüfungen oder zu Schulungszwecken;w)anormale Vibrationen;x)Auslösen eines primären Warnsystems, das mit dem Manövrieren des Luftfahrzeugs im Zusammenhang steht, z. B. Konfigurationswarnung, Überzieh-Warnung („Stick Shake“) oder Geschwindigkeitswarnung, es sei denn, aa)die Flugbesatzung hat eindeutig festgestellt, dass es sich um eine Fehlwarnung handelt und die Fehlwarnung hat nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Flugbesatzung auf die Warnung geführt oderbb)das Auslösen ist zu Schulungs- oder Prüfungszwecken erfolgt;y)Warnung des Bodenannäherungswarnsystems (Ground Proximity Warning System – GPWS/Terrain Awareness and Warning System – TAWS), falls aa)das Luftfahrzeug dem Boden näher kommt als geplant oder erwartet oderbb)die Warnung bei Instrumenten-Wetterbedingungen (IMC) oder nachts auftritt und feststeht, dass sie durch eine hohe Sinkfluggeschwindigkeit ausgelöst wurde (Modus 1), odercc)die Warnung darauf beruht, dass das Fahrwerk oder die Landeklappen an dem entsprechenden Punkt beim Landeanflug nicht ausgefahren wurden (Modus 4), oderdd)sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf die Warnung ergibt oder hätte ergeben können, z. B. verringerter Abstand von anderen Luftfahrzeugen; dazu können Warnungen aller Modi oder Typen gehören, d. h. echte, störende oder Fehlwarnungen;z)Alarm des Bodenannäherungswarnsystems (GPWS/TAWS), falls sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf den Alarm ergibt oder hätte ergeben können: aa)ACAS-Anweisungen (RA), (ACAS: Aircraft Collision Avoidance System, RA: Resolution Advice),bb)durch Triebwerk- oder Propellerstrahl verursachte erhebliche Schäden oder schwere Verletzungen. Ausweichmanöver: aa)Gefahr des Zusammenstoßes mit einem anderen Luftfahrzeug, dem Boden oder einem anderem Gegenstand oder eine unsichere Situation, in der ein Ausweichmanöver angemessen gewesen wäre,bb)ein Ausweichmanöver, mit dem ein Zusammenstoß mit einem anderen Luftfahrzeug, dem Boden oder einem anderen Gegenstand vermieden werden sollte,cc)ein Ausweichmanöver, mit dem andere unsichere Situationen vermieden werden sollten; Gefahr des Zusammenstoßes mit einem anderen Luftfahrzeug, dem Boden oder einem anderem Gegenstand oder eine unsichere Situation, in der ein Ausweichmanöver angemessen gewesen wäre, ein Ausweichmanöver, mit dem ein Zusammenstoß mit einem anderen Luftfahrzeug, dem Boden oder einem anderen Gegenstand vermieden werden sollte, ein Ausweichmanöver, mit dem andere unsichere Situationen vermieden werden sollten; Störungen bei Start oder Landung, einschließlich vorsorglicher Landungen und Notlandungen, Ereignisse wie Zu-kurz-Aufsetzen, Überschreiten der Start- und Landebahnen, Starts, Startabbrüche, Landungen oder Landeversuche auf einer geschlossenen, belegten oder falschen Start- oder Landebahn, Störungen auf der Start- oder Landebahn; Unterschreiten der zu erwartenden Leistung beim Start oder Anfangssteigflug; kritische Treibstofffehlmenge oder Unmöglichkeit, Treibstoff umzupumpen oder die gesamte nutzbare Treibstoffmenge zu verbrauchen; Verlust der Kontrolle über das Luftfahrzeug (auch teilweise oder vorübergehend) ungeachtet der Gründe; Ereignisse bei Geschwindigkeiten nahe oder oberhalb von V1 als Folge oder Ursache gefährlicher Situationen oder potenziell gefährlicher Situationen (z. B. Startabbruch, Heckaufsetzer, Verlust der Triebwerksleistung); Durchstarten, das zu einer gefährlichen oder potenziell gefährlichen Situation führt; Abweichung –von der Fluggeschwindigkeit größer als VNE (Never Exceed Speed) – entspricht der nicht zu überschreitenden Geschwindigkeit in der jeweiligen Konfiguration,–von der Fluggeschwindigkeit geringer als VMC (Minimum Control Speed) – entspricht der nicht zu unterschreitenden Geschwindigkeit in der jeweiligen Konfiguration,–vom vorgesehenen Kurs oder von der vorgesehenen Flughöhe um mehr als 300 Fuß ungeachtet der Gründe; von der Fluggeschwindigkeit größer als VNE (Never Exceed Speed) – entspricht der nicht zu überschreitenden Geschwindigkeit in der jeweiligen Konfiguration, von der Fluggeschwindigkeit geringer als VMC (Minimum Control Speed) – entspricht der nicht zu unterschreitenden Geschwindigkeit in der jeweiligen Konfiguration, vom vorgesehenen Kurs oder von der vorgesehenen Flughöhe um mehr als 300 Fuß ungeachtet der Gründe; Unterschreiten der Entscheidungshöhe oder Sinkflugmindesthöhe ohne Vorliegen der erforderlichen Sichtmerkmale; Verlust der Wahrnehmung der tatsächlichen eigenen Position oder der Position anderer Luftfahrzeuge; Unterbrechung der Kommunikation zwischen der Flugbesatzung (Crew Resource Management – CRM) oder zwischen der Flugbesatzung und anderen Personen (Kabinenbesatzung, Flugverkehrskontrolle, Flugingenieure); harte Landung, nach der ein „Heavy Landing Check“ für erforderlich angesehen wird; Überschreiten der Grenzwerte für ungleichmäßige Treibstoffverteilung; falsche Einstellung eines SSR-Codes oder einer Höhenmesser-Teilskala; falsche Programmierung von Geräten für die Navigation oder für Leistungsberechnungen oder fehlerhafte Eingaben in diese Geräte oder Verwendung fehlerhafter Daten; falsche Entgegennahme oder falsche Auslegung von Funksprüchen, wenn keine Korrekturen erfolgen bzw. bei Wiederholungen keine Bestätigungen erfolgen; Fehlfunktionen oder Schäden an der Treibstoffanlage, die sich auf die Treibstoffversorgung und/oder -verteilung ausgewirkt haben; unbeabsichtigtes Verlassen einer befestigten Rollfläche durch ein Luftfahrzeug; Zusammenstoß eines Luftfahrzeugs mit einem anderen Luftfahrzeug, einem Fahrzeug oder einem Gegenstand auf dem Boden; unbeabsichtigte und/oder fehlerhafte Bedienung von Steuerelementen; Unmöglichkeit, die vorgesehene Luftfahrzeugkonfiguration während einer Flugphase zu erreichen (z. B. fehlerhaftes Fahrwerk oder fehlerhafte Fahrwerksklappen, Landeklappen, Stabilisatoren, Vorflügel); gefährliche oder potenziell gefährliche Situation als Folge einer gezielten Simulation von Notfallbedingungen bei Schulungen, Systemüberprüfungen oder zu Schulungszwecken; anormale Vibrationen; Auslösen eines primären Warnsystems, das mit dem Manövrieren des Luftfahrzeugs im Zusammenhang steht, z. B. Konfigurationswarnung, Überzieh-Warnung („Stick Shake“) oder Geschwindigkeitswarnung, es sei denn, aa)die Flugbesatzung hat eindeutig festgestellt, dass es sich um eine Fehlwarnung handelt und die Fehlwarnung hat nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Flugbesatzung auf die Warnung geführt oderbb)das Auslösen ist zu Schulungs- oder Prüfungszwecken erfolgt; die Flugbesatzung hat eindeutig festgestellt, dass es sich um eine Fehlwarnung handelt und die Fehlwarnung hat nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Flugbesatzung auf die Warnung geführt oder das Auslösen ist zu Schulungs- oder Prüfungszwecken erfolgt; Warnung des Bodenannäherungswarnsystems (Ground Proximity Warning System – GPWS/Terrain Awareness and Warning System – TAWS), falls aa)das Luftfahrzeug dem Boden näher kommt als geplant oder erwartet oderbb)die Warnung bei Instrumenten-Wetterbedingungen (IMC) oder nachts auftritt und feststeht, dass sie durch eine hohe Sinkfluggeschwindigkeit ausgelöst wurde (Modus 1), odercc)die Warnung darauf beruht, dass das Fahrwerk oder die Landeklappen an dem entsprechenden Punkt beim Landeanflug nicht ausgefahren wurden (Modus 4), oderdd)sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf die Warnung ergibt oder hätte ergeben können, z. B. verringerter Abstand von anderen Luftfahrzeugen; dazu können Warnungen aller Modi oder Typen gehören, d. h. echte, störende oder Fehlwarnungen; das Luftfahrzeug dem Boden näher kommt als geplant oder erwartet oder die Warnung bei Instrumenten-Wetterbedingungen (IMC) oder nachts auftritt und feststeht, dass sie durch eine hohe Sinkfluggeschwindigkeit ausgelöst wurde (Modus 1), oder die Warnung darauf beruht, dass das Fahrwerk oder die Landeklappen an dem entsprechenden Punkt beim Landeanflug nicht ausgefahren wurden (Modus 4), oder sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf die Warnung ergibt oder hätte ergeben können, z. B. verringerter Abstand von anderen Luftfahrzeugen; dazu können Warnungen aller Modi oder Typen gehören, d. h. echte, störende oder Fehlwarnungen; Alarm des Bodenannäherungswarnsystems (GPWS/TAWS), falls sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf den Alarm ergibt oder hätte ergeben können: aa)ACAS-Anweisungen (RA), (ACAS: Aircraft Collision Avoidance System, RA: Resolution Advice),bb)durch Triebwerk- oder Propellerstrahl verursachte erhebliche Schäden oder schwere Verletzungen. ACAS-Anweisungen (RA), (ACAS: Aircraft Collision Avoidance System, RA: Resolution Advice), durch Triebwerk- oder Propellerstrahl verursachte erhebliche Schäden oder schwere Verletzungen.
+A. Flugbetrieb
 
-2. Notfällea)Brand, Explosion, Rauch oder giftige oder schädliche Gase, auch nach Löschung des Brandes;b)Anwendung eines nicht vorgesehenen Verfahrens durch die Flugbesatzung, um einen Notfall zu beherrschen, wenn aa)zwar ein Verfahren vorgesehen ist, dieses aber nicht angewendet wird,bb)kein Verfahren vorgesehen ist,cc)zwar ein Verfahren vorgesehen ist, dieses aber unzulänglich oder ungeeignet ist,dd)das vorgesehene Verfahren nicht korrekt angewendet werden kann;c)Nichteignung von Verfahren für den Einsatz in Notfällen, auch beim Einsatz zu Instandhaltungs-, Schulungs- oder Prüfzwecken;d)Ereignis, das zu einer Noträumung des Luftfahrzeugs führt;e)Druckabfall;f)Benutzung von Notfallausrüstung oder Anwendung vorgeschriebener Notfallverfahren, um eine Situation zu beherrschen;g)Ereignis, das zur Erklärung eines Notfalls („Mayday“ oder „Pan“) führt;h)Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich Ausstiegstüren und Beleuchtung, auch beim Einsatz zu Instandhaltungs-, Schulungs- oder Prüfzwecken;i)Ereignisse, die die Notfallverwendung von Sauerstoff durch ein Mitglied der Flugbesatzung erforderlich machen. Brand, Explosion, Rauch oder giftige oder schädliche Gase, auch nach Löschung des Brandes; Anwendung eines nicht vorgesehenen Verfahrens durch die Flugbesatzung, um einen Notfall zu beherrschen, wenn aa)zwar ein Verfahren vorgesehen ist, dieses aber nicht angewendet wird,bb)kein Verfahren vorgesehen ist,cc)zwar ein Verfahren vorgesehen ist, dieses aber unzulänglich oder ungeeignet ist,dd)das vorgesehene Verfahren nicht korrekt angewendet werden kann; zwar ein Verfahren vorgesehen ist, dieses aber nicht angewendet wird, kein Verfahren vorgesehen ist, zwar ein Verfahren vorgesehen ist, dieses aber unzulänglich oder ungeeignet ist, das vorgesehene Verfahren nicht korrekt angewendet werden kann; Nichteignung von Verfahren für den Einsatz in Notfällen, auch beim Einsatz zu Instandhaltungs-, Schulungs- oder Prüfzwecken; Ereignis, das zu einer Noträumung des Luftfahrzeugs führt; Druckabfall; Benutzung von Notfallausrüstung oder Anwendung vorgeschriebener Notfallverfahren, um eine Situation zu beherrschen; Ereignis, das zur Erklärung eines Notfalls („Mayday“ oder „Pan“) führt; Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich Ausstiegstüren und Beleuchtung, auch beim Einsatz zu Instandhaltungs-, Schulungs- oder Prüfzwecken; Ereignisse, die die Notfallverwendung von Sauerstoff durch ein Mitglied der Flugbesatzung erforderlich machen.
+1. Betrieb des Luftfahrzeugs
 
-3. Einsatzunfähigkeit der Flugbesatzunga)Einsatzunfähigkeit eines Mitglieds der Flugbesatzung – auch vor dem Abflug, falls anzunehmen ist, dass es zu einer Einsatzunfähigkeit nach dem Start hätte kommen können;b)Einsatzunfähigkeit eines Mitglieds der Kabinenbesatzung, die es ihm unmöglich macht, wesentliche Notfallaufgaben wahrzunehmen. Einsatzunfähigkeit eines Mitglieds der Flugbesatzung – auch vor dem Abflug, falls anzunehmen ist, dass es zu einer Einsatzunfähigkeit nach dem Start hätte kommen können; Einsatzunfähigkeit eines Mitglieds der Kabinenbesatzung, die es ihm unmöglich macht, wesentliche Notfallaufgaben wahrzunehmen.
+a) Ausweichmanöver:
 
-4. Verletzungen Ereignisse, die zu erheblichen Verletzungen von Fluggästen oder Besatzungsmitgliedern geführt haben oder hätten führen können.
+aa) Gefahr des Zusammenstoßes mit einem anderen Luftfahrzeug, dem Boden oder einem anderem Gegenstand oder eine unsichere Situation, in der ein Ausweichmanöver angemessen gewesen wäre,
 
-5. Wettera)Blitzschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat;b)Hagelschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat;c)Durchfliegen schwerer Turbulenzen, das zur Verletzung von Insassen geführt hat oder nach dem die Durchführung eines Turbulenz-Checks des Luftfahrzeugs für erforderlich angesehen wird;d)Durchfliegen von Scherwinden;e)Vereisungsprobleme, die zu Bedienungsproblemen, zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt haben. Blitzschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat; Hagelschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat; Durchfliegen schwerer Turbulenzen, das zur Verletzung von Insassen geführt hat oder nach dem die Durchführung eines Turbulenz-Checks des Luftfahrzeugs für erforderlich angesehen wird; Durchfliegen von Scherwinden; Vereisungsprobleme, die zu Bedienungsproblemen, zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt haben.
+bb) ein Ausweichmanöver, mit dem ein Zusammenstoß mit einem anderen Luftfahrzeug, dem Boden oder einem anderen Gegenstand vermieden werden sollte,
 
-6. Äußere Sicherheita)Rechtswidriger Eingriff in den Luftverkehr, einschließlich Bombendrohung oder Entführung eines Luftfahrzeugs;b)Schwierigkeiten bei der Kontrolle betrunkener, gewalttätiger oder sich Anordnungen widersetzender Fluggäste;c)Entdeckung eines „blinden Passagiers“. Rechtswidriger Eingriff in den Luftverkehr, einschließlich Bombendrohung oder Entführung eines Luftfahrzeugs; Schwierigkeiten bei der Kontrolle betrunkener, gewalttätiger oder sich Anordnungen widersetzender Fluggäste; Entdeckung eines „blinden Passagiers“.
+cc) ein Ausweichmanöver, mit dem andere unsichere Situationen vermieden werden sollten;
 
-7. Sonstige Ereignissea)Wiederholt auftretende Ereignisse einer bestimmten Art, die für sich allein genommen nicht als meldefähig angesehen würden, die auf Grund ihrer Häufigkeit aber eine potenzielle Gefahr darstellen;b)Vogelschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat;c)Durchfliegen einer Wirbelschleppe;d)jedes sonstige Ereignis gleich welcher Art, das als Gefährdung oder mögliche Gefährdung des Luftfahrzeugs oder seiner Insassen an Bord angesehen wurde. Wiederholt auftretende Ereignisse einer bestimmten Art, die für sich allein genommen nicht als meldefähig angesehen würden, die auf Grund ihrer Häufigkeit aber eine potenzielle Gefahr darstellen; Vogelschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat; Durchfliegen einer Wirbelschleppe; jedes sonstige Ereignis gleich welcher Art, das als Gefährdung oder mögliche Gefährdung des Luftfahrzeugs oder seiner Insassen an Bord angesehen wurde.
+b) Störungen bei Start oder Landung, einschließlich vorsorglicher Landungen und Notlandungen, Ereignisse wie Zu-kurz-Aufsetzen, Überschreiten der Start- und Landebahnen, Starts, Startabbrüche, Landungen oder Landeversuche auf einer geschlossenen, belegten oder falschen Start- oder Landebahn, Störungen auf der Start- oder Landebahn;
 
-1. Struktur Nicht alle Schäden an der Struktur sind zu melden. Es ist nach der technischen Beurteilung zu entscheiden, ob ein Schaden schwerwiegend genug ist, um meldefähig zu sein. Die folgenden Beispiele können hierbei als Anhaltspunkte dienen: a)Schäden an einem tragenden Strukturteil, das nicht als beschädigungstolerant eingestuft wird (lebenszeitbegrenztes Teil); als tragende Strukturteile gelten alle Teile, die wesentlich zur Aufnahme von Flug-, Boden- und Drucklasten beitragen und deren Ausfall zu einem Totalausfall des Luftfahrzeugs führen könnte;b)Schäden oder Mängel, die die zulässigen Toleranzen an den tragenden Strukturteilen überschreiten;c)Schäden oder Mängel, die die zulässigen Toleranzen eines Strukturteils überschreiten, dessen Ausfall die Steifigkeit der Struktur so weit beeinträchtigen könnte, dass die vorgeschriebenen Sicherheitsmargen für Flattererscheinungen, aperiodische Bewegungen oder Steuerungsumkehr nicht mehr eingehalten werden können;d)Schäden oder Mängel an einem Strukturteil, die zum Lösen schwerer Bauteile führen könnten, wodurch Insassen des Luftfahrzeugs verletzt werden könnten;e)Schäden oder Mängel an einem Strukturteil, die die ordnungsgemäße Funktion von Systemen gefährden könnte (siehe unten unter Nummer 2 Buchstabe i);f)Ablösen von Strukturteilen des Luftfahrzeugs während des Flugs. Schäden an einem tragenden Strukturteil, das nicht als beschädigungstolerant eingestuft wird (lebenszeitbegrenztes Teil); als tragende Strukturteile gelten alle Teile, die wesentlich zur Aufnahme von Flug-, Boden- und Drucklasten beitragen und deren Ausfall zu einem Totalausfall des Luftfahrzeugs führen könnte; Schäden oder Mängel, die die zulässigen Toleranzen an den tragenden Strukturteilen überschreiten; Schäden oder Mängel, die die zulässigen Toleranzen eines Strukturteils überschreiten, dessen Ausfall die Steifigkeit der Struktur so weit beeinträchtigen könnte, dass die vorgeschriebenen Sicherheitsmargen für Flattererscheinungen, aperiodische Bewegungen oder Steuerungsumkehr nicht mehr eingehalten werden können; Schäden oder Mängel an einem Strukturteil, die zum Lösen schwerer Bauteile führen könnten, wodurch Insassen des Luftfahrzeugs verletzt werden könnten; Schäden oder Mängel an einem Strukturteil, die die ordnungsgemäße Funktion von Systemen gefährden könnte (siehe unten unter Nummer 2 Buchstabe i); Ablösen von Strukturteilen des Luftfahrzeugs während des Flugs.
+c) Unterschreiten der zu erwartenden Leistung beim Start oder Anfangssteigflug;
 
-2. Systeme Es werden die nachstehenden, für alle Systeme geltenden allgemeinen Kriterien vorgeschlagen: a)Ausfall, erhebliche Funktionsstörung oder Schädigung eines Systems, Teilsystems oder Ausrüstungssatzes, wodurch die Standard-Betriebsverfahren, Drills usw. nicht mehr zufriedenstellend durchgeführt werden können;b)Unmöglichkeit der Systembeherrschung durch die Flugbesatzung, wie z. B. aa)ungewollte selbständige Aktionen,bb)fehlerhafte und/oder unvollständige Reaktion, einschließlich eines ungenügenden Bewegungswegs oder von Schwergängigkeit,cc)selbständiges Bewegen der Steuerorgane,dd)mechanische Trennung von Verbindungen oder mechanisches Versagen;c)Ausfall oder Störung exklusiver Systemfunktion(en) (in einem einzigen System können mehrere Funktionen integriert sein);d)wechselseitige Beeinträchtigungen innerhalb eines Systems oder zwischen mehreren Systemen;e)Ausfall oder Funktionsstörung der Schutzeinrichtung oder der zugehörigen Notfalleinrichtungen des Systems;f)Ausfall der Redundanzfunktion des Systems;g)Ereignisse als Folge unvorhergesehenen Systemverhaltens;h)bei Luftfahrzeugen mit mehreren voneinander unabhängigen Hauptsystemen, Teilsystemen oder Ausrüstungssätzen: Ausfall, erhebliche Funktionsstörung oder Schäden an einem Hauptsystem, Teilsystem oder Ausrüstungssatz;i)bei Luftfahrzeugen mit einfach vorhandenen Hauptsystemen, Teilsystemen oder Ausrüstungssätzen: Ausfall, erhebliche Funktionsstörung oder Schäden an mehr als einem Hauptsystem, Teilsystem oder Ausrüstungssatz;j)Auslösen eines primären Warnsystems der Systeme oder Ausrüstungsteile des Luftfahrzeugs, sofern die Besatzung nicht eindeutig festgestellt hat, dass es sich um eine Fehlwarnung handelt, und die Fehlwarnung nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Besatzung auf die Warnung geführt hat;k)Leckagen von Hydraulikflüssigkeiten, Treibstoff, Öl oder anderen Flüssigkeiten, die feuergefährlich sind oder möglicherweise zu einer gefährlichen Verunreinigung von Struktur, Systemen oder Ausrüstungsteilen des Luftfahrzeugs geführt oder eine Gefahr für die Insassen dargestellt haben;l)Funktionsstörungen oder Mängel an einem Anzeigesystem, wenn dies möglicherweise irreführende Anzeigen für die Besatzung verursacht;m)Ausfälle, Funktionsstörungen oder Mängel, wenn diese in einer kritischen Flugphase auftreten und sich auf den Betrieb des betreffenden Systems auswirken;n)erhebliche Abweichungen der tatsächlichen Leistung von der freigegebenen Leistung, die zu einer Gefahrensituation geführt haben (unter Berücksichtigung der Genauigkeit der Leistungsberechnungsverfahren), einschließlich Bremswirkung, Treibstoffverbrauch usw.;o)Asymmetrie bei Flugsteuerungseinrichtungen, z. B. Landeklappen, Vorflügeln, Störklappen. Ausfall, erhebliche Funktionsstörung oder Schädigung eines Systems, Teilsystems oder Ausrüstungssatzes, wodurch die Standard-Betriebsverfahren, Drills usw. nicht mehr zufriedenstellend durchgeführt werden können; Unmöglichkeit der Systembeherrschung durch die Flugbesatzung, wie z. B. aa)ungewollte selbständige Aktionen,bb)fehlerhafte und/oder unvollständige Reaktion, einschließlich eines ungenügenden Bewegungswegs oder von Schwergängigkeit,cc)selbständiges Bewegen der Steuerorgane,dd)mechanische Trennung von Verbindungen oder mechanisches Versagen; ungewollte selbständige Aktionen, fehlerhafte und/oder unvollständige Reaktion, einschließlich eines ungenügenden Bewegungswegs oder von Schwergängigkeit, selbständiges Bewegen der Steuerorgane, mechanische Trennung von Verbindungen oder mechanisches Versagen; Ausfall oder Störung exklusiver Systemfunktion(en) (in einem einzigen System können mehrere Funktionen integriert sein); wechselseitige Beeinträchtigungen innerhalb eines Systems oder zwischen mehreren Systemen; Ausfall oder Funktionsstörung der Schutzeinrichtung oder der zugehörigen Notfalleinrichtungen des Systems; Ausfall der Redundanzfunktion des Systems; Ereignisse als Folge unvorhergesehenen Systemverhaltens; bei Luftfahrzeugen mit mehreren voneinander unabhängigen Hauptsystemen, Teilsystemen oder Ausrüstungssätzen: Ausfall, erhebliche Funktionsstörung oder Schäden an einem Hauptsystem, Teilsystem oder Ausrüstungssatz; bei Luftfahrzeugen mit einfach vorhandenen Hauptsystemen, Teilsystemen oder Ausrüstungssätzen: Ausfall, erhebliche Funktionsstörung oder Schäden an mehr als einem Hauptsystem, Teilsystem oder Ausrüstungssatz; Auslösen eines primären Warnsystems der Systeme oder Ausrüstungsteile des Luftfahrzeugs, sofern die Besatzung nicht eindeutig festgestellt hat, dass es sich um eine Fehlwarnung handelt, und die Fehlwarnung nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Besatzung auf die Warnung geführt hat; Leckagen von Hydraulikflüssigkeiten, Treibstoff, Öl oder anderen Flüssigkeiten, die feuergefährlich sind oder möglicherweise zu einer gefährlichen Verunreinigung von Struktur, Systemen oder Ausrüstungsteilen des Luftfahrzeugs geführt oder eine Gefahr für die Insassen dargestellt haben; Funktionsstörungen oder Mängel an einem Anzeigesystem, wenn dies möglicherweise irreführende Anzeigen für die Besatzung verursacht; Ausfälle, Funktionsstörungen oder Mängel, wenn diese in einer kritischen Flugphase auftreten und sich auf den Betrieb des betreffenden Systems auswirken; erhebliche Abweichungen der tatsächlichen Leistung von der freigegebenen Leistung, die zu einer Gefahrensituation geführt haben (unter Berücksichtigung der Genauigkeit der Leistungsberechnungsverfahren), einschließlich Bremswirkung, Treibstoffverbrauch usw.; Asymmetrie bei Flugsteuerungseinrichtungen, z. B. Landeklappen, Vorflügeln, Störklappen. Abschnitt E enthält eine Liste mit Beispielen der Ereignisse, die sich aus der Anwendung dieser allgemeinen Kriterien auf bestimmte Systeme ergeben.
+d) kritische Treibstofffehlmenge oder Unmöglichkeit, Treibstoff umzupumpen oder die gesamte nutzbare Treibstoffmenge zu verbrauchen;
 
-3. Antriebssysteme (einschließlich Triebwerke, Propeller und Rotorsysteme) und Hilfskraftturbinensystemea)Flammendurchschlag, Abschaltung oder Fehlfunktion eines Triebwerks;b)Überschreiten der Drehzahl oder Unmöglichkeit der Drehzahlregelung schnell drehender Komponenten (z. B. Hilfskraftturbine, Druckluftstarter, Klimatisierung, luftgetriebene Hilfsturbine, Propeller oder Rotor);c)Ausfall oder Fehlfunktion eines Teils eines Triebwerks mit einer oder mehreren der nachstehenden Folgen: aa)Austritt von Teilen/Bruchstücken,bb)unkontrollierter interner oder externer Brand oder Austreten heißer Gase,cc)Schub in eine andere als die vom Piloten gewählte Richtung,dd)Funktionsausfall oder unbeabsichtigte Funktion des Schubumkehrsystems,ee)Unmöglichkeit, die Leistung, den Schub oder die Drehzahl zu regeln,ff)Ausfall der Triebwerksaufhängung,gg)teilweiser oder vollständiger Verlust wesentlicher Teile des Triebwerks,hh)sichtbare Entwicklung von dichtem Rauch oder von Konzentrationen toxischer Stoffe, die ausreichen, um Flugbesatzung oder Fluggäste handlungsunfähig zu machen,ii)Unmöglichkeit, ein Triebwerk mit den üblichen Verfahren abzuschalten,jj)Unmöglichkeit, ein funktionsfähiges Triebwerk erneut zu starten;d)ungewollte(r) Schub-/Leistungsverlust, Schub-/Leistungswechsel oder Schub-/Leistungsschwankungen, wobei diese Ereignisse als Verlust der Schub- bzw. Leistungskontrolle (LOTC) eingestuft werden, und zwar aa)bei einem einmotorigen Luftfahrzeug oderbb)wenn das Ereignis als für den jeweiligen Vorgang als übermäßig angesehen wird odercc)wenn bei einem mehrmotorigen Luftfahrzeug mehr als ein Triebwerk hiervon betroffen sein könnte, insbesondere bei zweimotorigen Luftfahrzeugen, oderdd)wenn bei einem mehrmotorigen Luftfahrzeug der gleiche oder ein ähnlicher Triebwerkstyp bei einem Vorgang verwendet wird, bei dem das Ereignis als gefährlich oder kritisch angesehen würde;e)Schäden an einem lebenszeitbegrenzten Teil, die eine Außerbetriebnahme des Teils vor Erreichen seiner vollen Lebensdauer zur Folge haben;f)Mängel gleichen Ursprungs, die im Flug eine derart hohe Abschaltrate verursachen könnten, dass die Möglichkeit besteht, dass während eines Flugs mehr als ein Triebwerk abgeschaltet wird;g)Funktionsausfall eines Triebwerksbegrenzers oder eines Steuergeräts im Bedarfsfall oder unbeabsichtigte Funktion dieser Einrichtungen;h)Überschreitung der Triebwerksparameter;i)Fremdkörperberührung mit Schadenfolge;j)Propeller und Getriebe:Ausfall oder Funktionsstörung eines Teils eines Propellers oder Triebwerks mit einer oder mehreren der nachstehenden Folgen: aa)Drehzahlüberschreitung eines Propellers,bb)Entwicklung übermäßigen Luftwiderstands,cc)Schub in die Gegenrichtung der vom Piloten gewählten Richtung,dd)vollständiges Ablösen des Propellers oder größerer Propellerteile,ee)Fehlfunktion, die zu einem übermäßigen Ungleichgewicht führt,ff)ungewollte Bewegung der Propellerblätter unter die für den Flug festgelegte Minimalposition bei niedrigem Anstellwinkel,gg)Ausfall der Einstellmöglichkeit für die Segelstellung,hh)Ausfall der Einstellmöglichkeit für den Anstellwinkel des Propellers,ii)selbsttätige Verstellung des Anstellwinkels,jj)unkontrollierbare Schub- oder Drehzahlschwankungen,kk)Austritt von Teilen mit niedriger Energie;k)Rotoren und Getriebe: aa)Schäden oder Mängel am Hauptrotorgetriebe/an der Hauptrotorbefestigung, die zum Ablösen des Rotors während des Flugs und/oder zu Fehlfunktionen der Rotorsteuerung führen könnten,bb)Schäden am Heckrotor oder an seinem Getriebe und an gleichwertigen Systemen;l)Hilfskraftturbinen-Systeme: aa)Abschaltung oder Ausfall der Hilfskraftturbine, wenn diese entsprechend den Betriebsanforderungen – z. B. ETOPS und MEL – verfügbar sein muss,bb)Unmöglichkeit der Abschaltung der Hilfskraftturbine,cc)Drehzahlüberschreitung, Temperaturüberschreitung,dd)Unmöglichkeit, die Hilfskraftturbine anzulassen, wenn sie für den Luftfahrzeugbetrieb benötigt wird. Flammendurchschlag, Abschaltung oder Fehlfunktion eines Triebwerks; Überschreiten der Drehzahl oder Unmöglichkeit der Drehzahlregelung schnell drehender Komponenten (z. B. Hilfskraftturbine, Druckluftstarter, Klimatisierung, luftgetriebene Hilfsturbine, Propeller oder Rotor); Ausfall oder Fehlfunktion eines Teils eines Triebwerks mit einer oder mehreren der nachstehenden Folgen: aa)Austritt von Teilen/Bruchstücken,bb)unkontrollierter interner oder externer Brand oder Austreten heißer Gase,cc)Schub in eine andere als die vom Piloten gewählte Richtung,dd)Funktionsausfall oder unbeabsichtigte Funktion des Schubumkehrsystems,ee)Unmöglichkeit, die Leistung, den Schub oder die Drehzahl zu regeln,ff)Ausfall der Triebwerksaufhängung,gg)teilweiser oder vollständiger Verlust wesentlicher Teile des Triebwerks,hh)sichtbare Entwicklung von dichtem Rauch oder von Konzentrationen toxischer Stoffe, die ausreichen, um Flugbesatzung oder Fluggäste handlungsunfähig zu machen,ii)Unmöglichkeit, ein Triebwerk mit den üblichen Verfahren abzuschalten,jj)Unmöglichkeit, ein funktionsfähiges Triebwerk erneut zu starten; Austritt von Teilen/Bruchstücken, unkontrollierter interner oder externer Brand oder Austreten heißer Gase, Schub in eine andere als die vom Piloten gewählte Richtung, Funktionsausfall oder unbeabsichtigte Funktion des Schubumkehrsystems, Unmöglichkeit, die Leistung, den Schub oder die Drehzahl zu regeln, Ausfall der Triebwerksaufhängung, teilweiser oder vollständiger Verlust wesentlicher Teile des Triebwerks, sichtbare Entwicklung von dichtem Rauch oder von Konzentrationen toxischer Stoffe, die ausreichen, um Flugbesatzung oder Fluggäste handlungsunfähig zu machen, Unmöglichkeit, ein Triebwerk mit den üblichen Verfahren abzuschalten, Unmöglichkeit, ein funktionsfähiges Triebwerk erneut zu starten; ungewollte(r) Schub-/Leistungsverlust, Schub-/Leistungswechsel oder Schub-/Leistungsschwankungen, wobei diese Ereignisse als Verlust der Schub- bzw. Leistungskontrolle (LOTC) eingestuft werden, und zwar aa)bei einem einmotorigen Luftfahrzeug oderbb)wenn das Ereignis als für den jeweiligen Vorgang als übermäßig angesehen wird odercc)wenn bei einem mehrmotorigen Luftfahrzeug mehr als ein Triebwerk hiervon betroffen sein könnte, insbesondere bei zweimotorigen Luftfahrzeugen, oderdd)wenn bei einem mehrmotorigen Luftfahrzeug der gleiche oder ein ähnlicher Triebwerkstyp bei einem Vorgang verwendet wird, bei dem das Ereignis als gefährlich oder kritisch angesehen würde; bei einem einmotorigen Luftfahrzeug oder wenn das Ereignis als für den jeweiligen Vorgang als übermäßig angesehen wird oder wenn bei einem mehrmotorigen Luftfahrzeug mehr als ein Triebwerk hiervon betroffen sein könnte, insbesondere bei zweimotorigen Luftfahrzeugen, oder wenn bei einem mehrmotorigen Luftfahrzeug der gleiche oder ein ähnlicher Triebwerkstyp bei einem Vorgang verwendet wird, bei dem das Ereignis als gefährlich oder kritisch angesehen würde; Schäden an einem lebenszeitbegrenzten Teil, die eine Außerbetriebnahme des Teils vor Erreichen seiner vollen Lebensdauer zur Folge haben; Mängel gleichen Ursprungs, die im Flug eine derart hohe Abschaltrate verursachen könnten, dass die Möglichkeit besteht, dass während eines Flugs mehr als ein Triebwerk abgeschaltet wird; Funktionsausfall eines Triebwerksbegrenzers oder eines Steuergeräts im Bedarfsfall oder unbeabsichtigte Funktion dieser Einrichtungen; Überschreitung der Triebwerksparameter; Fremdkörperberührung mit Schadenfolge; Propeller und Getriebe: Ausfall oder Funktionsstörung eines Teils eines Propellers oder Triebwerks mit einer oder mehreren der nachstehenden Folgen: aa)Drehzahlüberschreitung eines Propellers,bb)Entwicklung übermäßigen Luftwiderstands,cc)Schub in die Gegenrichtung der vom Piloten gewählten Richtung,dd)vollständiges Ablösen des Propellers oder größerer Propellerteile,ee)Fehlfunktion, die zu einem übermäßigen Ungleichgewicht führt,ff)ungewollte Bewegung der Propellerblätter unter die für den Flug festgelegte Minimalposition bei niedrigem Anstellwinkel,gg)Ausfall der Einstellmöglichkeit für die Segelstellung,hh)Ausfall der Einstellmöglichkeit für den Anstellwinkel des Propellers,ii)selbsttätige Verstellung des Anstellwinkels,jj)unkontrollierbare Schub- oder Drehzahlschwankungen,kk)Austritt von Teilen mit niedriger Energie; Drehzahlüberschreitung eines Propellers, Entwicklung übermäßigen Luftwiderstands, Schub in die Gegenrichtung der vom Piloten gewählten Richtung, vollständiges Ablösen des Propellers oder größerer Propellerteile, Fehlfunktion, die zu einem übermäßigen Ungleichgewicht führt, ungewollte Bewegung der Propellerblätter unter die für den Flug festgelegte Minimalposition bei niedrigem Anstellwinkel, Ausfall der Einstellmöglichkeit für die Segelstellung, Ausfall der Einstellmöglichkeit für den Anstellwinkel des Propellers, selbsttätige Verstellung des Anstellwinkels, unkontrollierbare Schub- oder Drehzahlschwankungen, Austritt von Teilen mit niedriger Energie; Rotoren und Getriebe: aa)Schäden oder Mängel am Hauptrotorgetriebe/an der Hauptrotorbefestigung, die zum Ablösen des Rotors während des Flugs und/oder zu Fehlfunktionen der Rotorsteuerung führen könnten,bb)Schäden am Heckrotor oder an seinem Getriebe und an gleichwertigen Systemen; Schäden oder Mängel am Hauptrotorgetriebe/an der Hauptrotorbefestigung, die zum Ablösen des Rotors während des Flugs und/oder zu Fehlfunktionen der Rotorsteuerung führen könnten, Schäden am Heckrotor oder an seinem Getriebe und an gleichwertigen Systemen; Hilfskraftturbinen-Systeme: aa)Abschaltung oder Ausfall der Hilfskraftturbine, wenn diese entsprechend den Betriebsanforderungen – z. B. ETOPS und MEL – verfügbar sein muss,bb)Unmöglichkeit der Abschaltung der Hilfskraftturbine,cc)Drehzahlüberschreitung, Temperaturüberschreitung,dd)Unmöglichkeit, die Hilfskraftturbine anzulassen, wenn sie für den Luftfahrzeugbetrieb benötigt wird. Abschaltung oder Ausfall der Hilfskraftturbine, wenn diese entsprechend den Betriebsanforderungen – z. B. ETOPS und MEL – verfügbar sein muss, Unmöglichkeit der Abschaltung der Hilfskraftturbine, Drehzahlüberschreitung, Temperaturüberschreitung, Unmöglichkeit, die Hilfskraftturbine anzulassen, wenn sie für den Luftfahrzeugbetrieb benötigt wird.
+e) Verlust der Kontrolle über das Luftfahrzeug (auch teilweise oder vorübergehend) ungeachtet der Gründe;
 
-4. Humanfaktoren Zwischenfälle, bei denen ein Ausstattungsmerkmal oder eine Fehlkonzeption des Luftfahrzeugs möglicherweise zu einem Bedienungsfehler geführt hat, der eine gefährliche Wirkung oder einen Unfall zur Folge gehabt haben könnte.
+f) Ereignisse bei Geschwindigkeiten nahe oder oberhalb von V₁ als Folge oder Ursache gefährlicher Situationen oder potenziell gefährlicher Situationen (z. B. Startabbruch, Heckaufsetzer, Verlust der Triebwerksleistung);
 
-5. Sonstige Ereignissea)Ereignisse, die normalerweise nicht als meldepflichtig gelten (z. B. Ereignisse im Bereich der Innenausstattung und Kabinenausrüstung oder der Wassersysteme), falls die Umstände des Ereignisses zu einer Gefährdung des Luftfahrzeugs oder seiner Insassen geführt haben;b)Brand, Explosion, Rauch oder toxische oder schädliche Dämpfe;c)sonstige Ereignisse, die zu einer Gefährdung des Luftfahrzeugs führen können oder die Sicherheit der Insassen des Luftfahrzeugs oder von Menschen oder Gegenständen in der Nähe des Luftfahrzeugs oder am Boden gefährden können;d)Ausfall oder Mängel der Kabinen-Lautsprecheranlage, sodass Fluggastdurchsagen nicht möglich oder nicht hörbar sind;e)Ausfall der Pilotensitzverstellung während des Flugs. Ereignisse, die normalerweise nicht als meldepflichtig gelten (z. B. Ereignisse im Bereich der Innenausstattung und Kabinenausrüstung oder der Wassersysteme), falls die Umstände des Ereignisses zu einer Gefährdung des Luftfahrzeugs oder seiner Insassen geführt haben; Brand, Explosion, Rauch oder toxische oder schädliche Dämpfe; sonstige Ereignisse, die zu einer Gefährdung des Luftfahrzeugs führen können oder die Sicherheit der Insassen des Luftfahrzeugs oder von Menschen oder Gegenständen in der Nähe des Luftfahrzeugs oder am Boden gefährden können; Ausfall oder Mängel der Kabinen-Lautsprecheranlage, sodass Fluggastdurchsagen nicht möglich oder nicht hörbar sind; Ausfall der Pilotensitzverstellung während des Flugs.
+g) Durchstarten, das zu einer gefährlichen oder potenziell gefährlichen Situation führt;
+
+h) Abweichung
+
+– von der Fluggeschwindigkeit größer als VNE (Never Exceed Speed) – entspricht der nicht zu überschreitenden Geschwindigkeit in der jeweiligen Konfiguration,
+
+– von der Fluggeschwindigkeit geringer als VMC (Minimum Control Speed) – entspricht der nicht zu unterschreitenden Geschwindigkeit in der jeweiligen Konfiguration,
+
+– vom vorgesehenen Kurs oder von der vorgesehenen Flughöhe um mehr als 300 Fuß ungeachtet der Gründe;
+
+i) Unterschreiten der Entscheidungshöhe oder Sinkflugmindesthöhe ohne Vorliegen der erforderlichen Sichtmerkmale;
+
+j) Verlust der Wahrnehmung der tatsächlichen eigenen Position oder der Position anderer Luftfahrzeuge;
+
+k) Unterbrechung der Kommunikation zwischen der Flugbesatzung (Crew Resource Management – CRM) oder zwischen der Flugbesatzung und anderen Personen (Kabinenbesatzung, Flugverkehrskontrolle, Flugingenieure);
+
+l) harte Landung, nach der ein „Heavy Landing Check“ für erforderlich angesehen wird;
+
+m) Überschreiten der Grenzwerte für ungleichmäßige Treibstoffverteilung;
+
+n) falsche Einstellung eines SSR-Codes oder einer Höhenmesser-Teilskala;
+
+o) falsche Programmierung von Geräten für die Navigation oder für Leistungsberechnungen oder fehlerhafte Eingaben in diese Geräte oder Verwendung fehlerhafter Daten;
+
+p) falsche Entgegennahme oder falsche Auslegung von Funksprüchen, wenn keine Korrekturen erfolgen bzw. bei Wiederholungen keine Bestätigungen erfolgen;
+
+q) Fehlfunktionen oder Schäden an der Treibstoffanlage, die sich auf die Treibstoffversorgung und/oder -verteilung ausgewirkt haben;
+
+r) unbeabsichtigtes Verlassen einer befestigten Rollfläche durch ein Luftfahrzeug;
+
+s) Zusammenstoß eines Luftfahrzeugs mit einem anderen Luftfahrzeug, einem Fahrzeug oder einem Gegenstand auf dem Boden;
+
+t) unbeabsichtigte und/oder fehlerhafte Bedienung von Steuerelementen;
+
+u) Unmöglichkeit, die vorgesehene Luftfahrzeugkonfiguration während einer Flugphase zu erreichen (z. B. fehlerhaftes Fahrwerk oder fehlerhafte Fahrwerksklappen, Landeklappen, Stabilisatoren, Vorflügel);
+
+v) gefährliche oder potenziell gefährliche Situation als Folge einer gezielten Simulation von Notfallbedingungen bei Schulungen, Systemüberprüfungen oder zu Schulungszwecken;
+
+w) anormale Vibrationen;
+
+x) Auslösen eines primären Warnsystems, das mit dem Manövrieren des Luftfahrzeugs im Zusammenhang steht, z. B. Konfigurationswarnung, Überzieh-Warnung („Stick Shake“) oder Geschwindigkeitswarnung, es sei denn,
+
+aa) die Flugbesatzung hat eindeutig festgestellt, dass es sich um eine Fehlwarnung handelt und die Fehlwarnung hat nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Flugbesatzung auf die Warnung geführt oder
+
+bb) das Auslösen ist zu Schulungs- oder Prüfungszwecken erfolgt;
+
+y) Warnung des Bodenannäherungswarnsystems (Ground Proximity Warning System – GPWS/Terrain Awareness and Warning System – TAWS), falls
+
+aa) das Luftfahrzeug dem Boden näher kommt als geplant oder erwartet oder
+
+bb) die Warnung bei Instrumenten-Wetterbedingungen (IMC) oder nachts auftritt und feststeht, dass sie durch eine hohe Sinkfluggeschwindigkeit ausgelöst wurde (Modus 1), oder
+
+cc) die Warnung darauf beruht, dass das Fahrwerk oder die Landeklappen an dem entsprechenden Punkt beim Landeanflug nicht ausgefahren wurden (Modus 4), oder
+
+dd) sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf die Warnung ergibt oder hätte ergeben können, z. B. verringerter Abstand von anderen Luftfahrzeugen; dazu können Warnungen aller Modi oder Typen gehören, d. h. echte, störende oder Fehlwarnungen;
+
+z) Alarm des Bodenannäherungswarnsystems (GPWS/TAWS), falls sich eine Schwierigkeit oder Gefahr auf Grund der Reaktion der Besatzung auf den Alarm ergibt oder hätte ergeben können:
+
+aa) ACAS-Anweisungen (RA), (ACAS: Aircraft Collision Avoidance System, RA: Resolution Advice),
+
+bb) durch Triebwerk- oder Propellerstrahl verursachte erhebliche Schäden oder schwere Verletzungen.
+
+2. Notfälle
+
+a) Brand, Explosion, Rauch oder giftige oder schädliche Gase, auch nach Löschung des Brandes;
+
+b) Anwendung eines nicht vorgesehenen Verfahrens durch die Flugbesatzung, um einen Notfall zu beherrschen, wenn
+
+aa) zwar ein Verfahren vorgesehen ist, dieses aber nicht angewendet wird,
+
+bb) kein Verfahren vorgesehen ist,
+
+cc) zwar ein Verfahren vorgesehen ist, dieses aber unzulänglich oder ungeeignet ist,
+
+dd) das vorgesehene Verfahren nicht korrekt angewendet werden kann;
+
+c) Nichteignung von Verfahren für den Einsatz in Notfällen, auch beim Einsatz zu Instandhaltungs-, Schulungs- oder Prüfzwecken;
+
+d) Ereignis, das zu einer Noträumung des Luftfahrzeugs führt;
+
+e) Druckabfall;
+
+f) Benutzung von Notfallausrüstung oder Anwendung vorgeschriebener Notfallverfahren, um eine Situation zu beherrschen;
+
+g) Ereignis, das zur Erklärung eines Notfalls („Mayday“ oder „Pan“) führt;
+
+h) Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich Ausstiegstüren und Beleuchtung, auch beim Einsatz zu Instandhaltungs-, Schulungs- oder Prüfzwecken;
+
+i) Ereignisse, die die Notfallverwendung von Sauerstoff durch ein Mitglied der Flugbesatzung erforderlich machen.
+
+3. Einsatzunfähigkeit der Flugbesatzung
+
+a) Einsatzunfähigkeit eines Mitglieds der Flugbesatzung – auch vor dem Abflug, falls anzunehmen ist, dass es zu einer Einsatzunfähigkeit nach dem Start hätte kommen können;
+
+b) Einsatzunfähigkeit eines Mitglieds der Kabinenbesatzung, die es ihm unmöglich macht, wesentliche Notfallaufgaben wahrzunehmen.
+
+4. Verletzungen
+
+Ereignisse, die zu erheblichen Verletzungen von Fluggästen oder Besatzungsmitgliedern geführt haben oder hätten führen können.
+
+5. Wetter
+
+a) Blitzschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat;
+
+b) Hagelschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat;
+
+c) Durchfliegen schwerer Turbulenzen, das zur Verletzung von Insassen geführt hat oder nach dem die Durchführung eines Turbulenz-Checks des Luftfahrzeugs für erforderlich angesehen wird;
+
+d) Durchfliegen von Scherwinden;
+
+e) Vereisungsprobleme, die zu Bedienungsproblemen, zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt haben.
+
+6. Äußere Sicherheit
+
+a) Rechtswidriger Eingriff in den Luftverkehr, einschließlich Bombendrohung oder Entführung eines Luftfahrzeugs;
+
+b) Schwierigkeiten bei der Kontrolle betrunkener, gewalttätiger oder sich Anordnungen widersetzender Fluggäste;
+
+c) Entdeckung eines „blinden Passagiers“.
+
+7. Sonstige Ereignisse
+
+a) Wiederholt auftretende Ereignisse einer bestimmten Art, die für sich allein genommen nicht als meldefähig angesehen würden, die auf Grund ihrer Häufigkeit aber eine potenzielle Gefahr darstellen;
+
+b) Vogelschlag, der zu Schäden am Luftfahrzeug oder zum Ausfall oder zu Störungen wesentlicher Funktionen geführt hat;
+
+c) Durchfliegen einer Wirbelschleppe;
+
+d) jedes sonstige Ereignis gleich welcher Art, das als Gefährdung oder mögliche Gefährdung des Luftfahrzeugs oder seiner Insassen an Bord angesehen wurde.
+
+B. Technische Vorkommnisse am Luftfahrzeug
+
+1. Struktur
+
+Nicht alle Schäden an der Struktur sind zu melden. Es ist nach der technischen Beurteilung zu entscheiden, ob ein Schaden schwerwiegend genug ist, um meldefähig zu sein. Die folgenden Beispiele können hierbei als Anhaltspunkte dienen:
+
+a) Schäden an einem tragenden Strukturteil, das nicht als beschädigungstolerant eingestuft wird (lebenszeitbegrenztes Teil); als tragende Strukturteile gelten alle Teile, die wesentlich zur Aufnahme von Flug-, Boden- und Drucklasten beitragen und deren Ausfall zu einem Totalausfall des Luftfahrzeugs führen könnte;
+
+b) Schäden oder Mängel, die die zulässigen Toleranzen an den tragenden Strukturteilen überschreiten;
+
+c) Schäden oder Mängel, die die zulässigen Toleranzen eines Strukturteils überschreiten, dessen Ausfall die Steifigkeit der Struktur so weit beeinträchtigen könnte, dass die vorgeschriebenen Sicherheitsmargen für Flattererscheinungen, aperiodische Bewegungen oder Steuerungsumkehr nicht mehr eingehalten werden können;
+
+d) Schäden oder Mängel an einem Strukturteil, die zum Lösen schwerer Bauteile führen könnten, wodurch Insassen des Luftfahrzeugs verletzt werden könnten;
+
+e) Schäden oder Mängel an einem Strukturteil, die die ordnungsgemäße Funktion von Systemen gefährden könnte (siehe unten unter Nummer 2 Buchstabe i);
+
+f) Ablösen von Strukturteilen des Luftfahrzeugs während des Flugs.
+
+2. Systeme
+
+Es werden die nachstehenden, für alle Systeme geltenden allgemeinen Kriterien vorgeschlagen:
+
+a) Ausfall, erhebliche Funktionsstörung oder Schädigung eines Systems, Teilsystems oder Ausrüstungssatzes, wodurch die Standard-Betriebsverfahren, Drills usw. nicht mehr zufriedenstellend durchgeführt werden können;
+
+b) Unmöglichkeit der Systembeherrschung durch die Flugbesatzung, wie z. B.
+
+aa) ungewollte selbständige Aktionen,
+
+bb) fehlerhafte und/oder unvollständige Reaktion, einschließlich eines ungenügenden Bewegungswegs oder von Schwergängigkeit,
+
+cc) selbständiges Bewegen der Steuerorgane,
+
+dd) mechanische Trennung von Verbindungen oder mechanisches Versagen;
+
+c) Ausfall oder Störung exklusiver Systemfunktion(en) (in einem einzigen System können mehrere Funktionen integriert sein);
+
+d) wechselseitige Beeinträchtigungen innerhalb eines Systems oder zwischen mehreren Systemen;
+
+e) Ausfall oder Funktionsstörung der Schutzeinrichtung oder der zugehörigen Notfalleinrichtungen des Systems;
+
+f) Ausfall der Redundanzfunktion des Systems;
+
+g) Ereignisse als Folge unvorhergesehenen Systemverhaltens;
+
+h) bei Luftfahrzeugen mit mehreren voneinander unabhängigen Hauptsystemen, Teilsystemen oder Ausrüstungssätzen: Ausfall, erhebliche Funktionsstörung oder Schäden an einem Hauptsystem, Teilsystem oder Ausrüstungssatz;
+
+i) bei Luftfahrzeugen mit einfach vorhandenen Hauptsystemen, Teilsystemen oder Ausrüstungssätzen: Ausfall, erhebliche Funktionsstörung oder Schäden an mehr als einem Hauptsystem, Teilsystem oder Ausrüstungssatz;
+
+j) Auslösen eines primären Warnsystems der Systeme oder Ausrüstungsteile des Luftfahrzeugs, sofern die Besatzung nicht eindeutig festgestellt hat, dass es sich um eine Fehlwarnung handelt, und die Fehlwarnung nicht zu Schwierigkeiten oder Gefahren infolge der Reaktionen der Besatzung auf die Warnung geführt hat;
+
+k) Leckagen von Hydraulikflüssigkeiten, Treibstoff, Öl oder anderen Flüssigkeiten, die feuergefährlich sind oder möglicherweise zu einer gefährlichen Verunreinigung von Struktur, Systemen oder Ausrüstungsteilen des Luftfahrzeugs geführt oder eine Gefahr für die Insassen dargestellt haben;
+
+l) Funktionsstörungen oder Mängel an einem Anzeigesystem, wenn dies möglicherweise irreführende Anzeigen für die Besatzung verursacht;
+
+m) Ausfälle, Funktionsstörungen oder Mängel, wenn diese in einer kritischen Flugphase auftreten und sich auf den Betrieb des betreffenden Systems auswirken;
+
+n) erhebliche Abweichungen der tatsächlichen Leistung von der freigegebenen Leistung, die zu einer Gefahrensituation geführt haben (unter Berücksichtigung der Genauigkeit der Leistungsberechnungsverfahren), einschließlich Bremswirkung, Treibstoffverbrauch usw.;
+
+o) Asymmetrie bei Flugsteuerungseinrichtungen, z. B. Landeklappen, Vorflügeln, Störklappen.
+
+Abschnitt E enthält eine Liste mit Beispielen der Ereignisse, die sich aus der Anwendung dieser allgemeinen Kriterien auf bestimmte Systeme ergeben.
+
+3. Antriebssysteme (einschließlich Triebwerke, Propeller und Rotorsysteme) und Hilfskraftturbinensysteme
+
+a) Flammendurchschlag, Abschaltung oder Fehlfunktion eines Triebwerks;
+
+b) Überschreiten der Drehzahl oder Unmöglichkeit der Drehzahlregelung schnell drehender Komponenten (z. B. Hilfskraftturbine, Druckluftstarter, Klimatisierung, luftgetriebene Hilfsturbine, Propeller oder Rotor);
+
+c) Ausfall oder Fehlfunktion eines Teils eines Triebwerks mit einer oder mehreren der nachstehenden Folgen:
+
+aa) Austritt von Teilen/Bruchstücken,
+
+bb) unkontrollierter interner oder externer Brand oder Austreten heißer Gase,
+
+cc) Schub in eine andere als die vom Piloten gewählte Richtung,
+
+dd) Funktionsausfall oder unbeabsichtigte Funktion des Schubumkehrsystems,
+
+ee) Unmöglichkeit, die Leistung, den Schub oder die Drehzahl zu regeln,
+
+ff) Ausfall der Triebwerksaufhängung,
+
+gg) teilweiser oder vollständiger Verlust wesentlicher Teile des Triebwerks,
+
+hh) sichtbare Entwicklung von dichtem Rauch oder von Konzentrationen toxischer Stoffe, die ausreichen, um Flugbesatzung oder Fluggäste handlungsunfähig zu machen,
+
+ii) Unmöglichkeit, ein Triebwerk mit den üblichen Verfahren abzuschalten,
+
+jj) Unmöglichkeit, ein funktionsfähiges Triebwerk erneut zu starten;
+
+d) ungewollte(r) Schub-/Leistungsverlust, Schub-/Leistungswechsel oder Schub-/Leistungsschwankungen, wobei diese Ereignisse als Verlust der Schub- bzw. Leistungskontrolle (LOTC) eingestuft werden, und zwar
+
+aa) bei einem einmotorigen Luftfahrzeug oder
+
+bb) wenn das Ereignis als für den jeweiligen Vorgang als übermäßig angesehen wird oder
+
+cc) wenn bei einem mehrmotorigen Luftfahrzeug mehr als ein Triebwerk hiervon betroffen sein könnte, insbesondere bei zweimotorigen Luftfahrzeugen, oder
+
+dd) wenn bei einem mehrmotorigen Luftfahrzeug der gleiche oder ein ähnlicher Triebwerkstyp bei einem Vorgang verwendet wird, bei dem das Ereignis als gefährlich oder kritisch angesehen würde;
+
+e) Schäden an einem lebenszeitbegrenzten Teil, die eine Außerbetriebnahme des Teils vor Erreichen seiner vollen Lebensdauer zur Folge haben;
+
+f) Mängel gleichen Ursprungs, die im Flug eine derart hohe Abschaltrate verursachen könnten, dass die Möglichkeit besteht, dass während eines Flugs mehr als ein Triebwerk abgeschaltet wird;
+
+g) Funktionsausfall eines Triebwerksbegrenzers oder eines Steuergeräts im Bedarfsfall oder unbeabsichtigte Funktion dieser Einrichtungen;
+
+h) Überschreitung der Triebwerksparameter;
+
+i) Fremdkörperberührung mit Schadenfolge;
+
+j) Propeller und Getriebe:
+
+Ausfall oder Funktionsstörung eines Teils eines Propellers oder Triebwerks mit einer oder mehreren der nachstehenden Folgen:
+
+aa) Drehzahlüberschreitung eines Propellers,
+
+bb) Entwicklung übermäßigen Luftwiderstands,
+
+cc) Schub in die Gegenrichtung der vom Piloten gewählten Richtung,
+
+dd) vollständiges Ablösen des Propellers oder größerer Propellerteile,
+
+ee) Fehlfunktion, die zu einem übermäßigen Ungleichgewicht führt,
+
+ff) ungewollte Bewegung der Propellerblätter unter die für den Flug festgelegte Minimalposition bei niedrigem Anstellwinkel,
+
+gg) Ausfall der Einstellmöglichkeit für die Segelstellung,
+
+hh) Ausfall der Einstellmöglichkeit für den Anstellwinkel des Propellers,
+
+ii) selbsttätige Verstellung des Anstellwinkels,
+
+jj) unkontrollierbare Schub- oder Drehzahlschwankungen,
+
+kk) Austritt von Teilen mit niedriger Energie;
+
+k) Rotoren und Getriebe:
+
+aa) Schäden oder Mängel am Hauptrotorgetriebe/an der Hauptrotorbefestigung, die zum Ablösen des Rotors während des Flugs und/oder zu Fehlfunktionen der Rotorsteuerung führen könnten,
+
+bb) Schäden am Heckrotor oder an seinem Getriebe und an gleichwertigen Systemen;
+
+l) Hilfskraftturbinen-Systeme:
+
+aa) Abschaltung oder Ausfall der Hilfskraftturbine, wenn diese entsprechend den Betriebsanforderungen – z. B. ETOPS und MEL – verfügbar sein muss,
+
+bb) Unmöglichkeit der Abschaltung der Hilfskraftturbine,
+
+cc) Drehzahlüberschreitung, Temperaturüberschreitung,
+
+dd) Unmöglichkeit, die Hilfskraftturbine anzulassen, wenn sie für den Luftfahrzeugbetrieb benötigt wird.
+
+4. Humanfaktoren
+
+Zwischenfälle, bei denen ein Ausstattungsmerkmal oder eine Fehlkonzeption des Luftfahrzeugs möglicherweise zu einem Bedienungsfehler geführt hat, der eine gefährliche Wirkung oder einen Unfall zur Folge gehabt haben könnte.
+
+5. Sonstige Ereignisse
+
+a) Ereignisse, die normalerweise nicht als meldepflichtig gelten (z. B. Ereignisse im Bereich der Innenausstattung und Kabinenausrüstung oder der Wassersysteme), falls die Umstände des Ereignisses zu einer Gefährdung des Luftfahrzeugs oder seiner Insassen geführt haben;
+
+b) Brand, Explosion, Rauch oder toxische oder schädliche Dämpfe;
+
+c) sonstige Ereignisse, die zu einer Gefährdung des Luftfahrzeugs führen können oder die Sicherheit der Insassen des Luftfahrzeugs oder von Menschen oder Gegenständen in der Nähe des Luftfahrzeugs oder am Boden gefährden können;
+
+d) Ausfall oder Mängel der Kabinen-Lautsprecheranlage, sodass Fluggastdurchsagen nicht möglich oder nicht hörbar sind;
+
+e) Ausfall der Pilotensitzverstellung während des Flugs.
+
+C. Instandhaltung und Instandsetzung von Luftfahrzeugen
 
 1. Falsche Montage von Teilen oder Komponenten des Luftfahrzeugs, die bei einem nicht speziell für diesen Zweck vorgesehenen Inspektions- oder Prüfverfahren festgestellt wird;
 
@@ -896,9 +1337,19 @@ RNAV: Area Navigation
 
 3. Schäden an einem lebenszeitbegrenzten Teil, die eine Außerbetriebnahme des Teils vor Erreichen seiner vollen Lebensdauer zur Folge haben;
 
-4. Schäden oder Beeinträchtigungen (z. B. Brüche, Risse, Korrosion, Delamination, Ablösung), gleich welcher Ursache (z. B. Flattern, Steifigkeitsverluste oder strukturelle Schäden), an a)der primären Struktur oder einem grundlegenden Strukturelement (gemäß Festlegung im Instandsetzungshandbuch des Herstellers), wenn diese Schäden oder Beeinträchtigungen die gemäß Instandsetzungshandbuch zulässigen Grenzen überschreiten und eine Instandsetzung oder einen teilweisen oder vollständigen Austausch erforderlich machen,b)der sekundären Struktur, die in der Folge das Luftfahrzeug gefährdet haben oder hätten gefährden können,c)Triebwerk, Propeller oder Drehflügler-Rotorsystem; der primären Struktur oder einem grundlegenden Strukturelement (gemäß Festlegung im Instandsetzungshandbuch des Herstellers), wenn diese Schäden oder Beeinträchtigungen die gemäß Instandsetzungshandbuch zulässigen Grenzen überschreiten und eine Instandsetzung oder einen teilweisen oder vollständigen Austausch erforderlich machen, der sekundären Struktur, die in der Folge das Luftfahrzeug gefährdet haben oder hätten gefährden können, Triebwerk, Propeller oder Drehflügler-Rotorsystem;
+4. Schäden oder Beeinträchtigungen (z. B. Brüche, Risse, Korrosion, Delamination, Ablösung), gleich welcher Ursache (z. B. Flattern, Steifigkeitsverluste oder strukturelle Schäden), an
 
-5. diejenigen Ausfälle, Fehlfunktionen oder Mängel oder diejenigen Schäden oder Beeinträchtigungen, die auf Grund der Ausführung einer Lufttüchtigkeitsanweisung oder einer anderen verbindlichen Anweisung einer Aufsichtsbehörde festgestellt werden, sofern a)sie zum ersten Mal von der meldenden ausführenden Stelle festgestellt werden,b)bei einer nachfolgenden Ausführung der Anweisungen die darin angegebenen zulässigen Grenzen überschritten werden und/oder veröffentlichte Instandsetzungs-/Abhilfeverfahren nicht verfügbar sind; sie zum ersten Mal von der meldenden ausführenden Stelle festgestellt werden, bei einer nachfolgenden Ausführung der Anweisungen die darin angegebenen zulässigen Grenzen überschritten werden und/oder veröffentlichte Instandsetzungs-/Abhilfeverfahren nicht verfügbar sind;
+a) der primären Struktur oder einem grundlegenden Strukturelement (gemäß Festlegung im Instandsetzungshandbuch des Herstellers), wenn diese Schäden oder Beeinträchtigungen die gemäß Instandsetzungshandbuch zulässigen Grenzen überschreiten und eine Instandsetzung oder einen teilweisen oder vollständigen Austausch erforderlich machen,
+
+b) der sekundären Struktur, die in der Folge das Luftfahrzeug gefährdet haben oder hätten gefährden können,
+
+c) Triebwerk, Propeller oder Drehflügler-Rotorsystem;
+
+5. diejenigen Ausfälle, Fehlfunktionen oder Mängel oder diejenigen Schäden oder Beeinträchtigungen, die auf Grund der Ausführung einer Lufttüchtigkeitsanweisung oder einer anderen verbindlichen Anweisung einer Aufsichtsbehörde festgestellt werden, sofern
+
+a) sie zum ersten Mal von der meldenden ausführenden Stelle festgestellt werden,
+
+b) bei einer nachfolgenden Ausführung der Anweisungen die darin angegebenen zulässigen Grenzen überschritten werden und/oder veröffentlichte Instandsetzungs-/Abhilfeverfahren nicht verfügbar sind;
 
 6. Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich Ausstiegstüren und Beleuchtung, auch beim Einsatz zu Instandhaltungs- oder Prüfzwecken;
 
@@ -910,45 +1361,189 @@ RNAV: Area Navigation
 
 10. alle Ausfälle, Fehlfunktionen oder Mängel von Ausrüstungen am Boden, die zur Prüfung von Luftfahrzeugsystemen und -ausrüstungen verwendet werden, falls bei den erforderlichen Routineinspektions- und -prüfverfahren das Problem nicht eindeutig zu erkennen war und dies zu einer Gefahrensituation führt.
 
-1. Flugnavigationsdienste (ANS) (ANS: Air Navigation Service)
+D. Flugnavigationsdienste, Flugplatzeinrichtungen und Bodendienste
 
-2. Flugplätze und Flugplatzeinrichtungena)Austritt erheblicher Mengen Treibstoff während des Betankens;b)Betankung mit falschen Treibstoffmengen, die erhebliche Auswirkungen auf die Flugdauer, Leistung, Schwerpunktlage oder strukturelle Festigkeit des Luftfahrzeugs haben kann. Austritt erheblicher Mengen Treibstoff während des Betankens; Betankung mit falschen Treibstoffmengen, die erhebliche Auswirkungen auf die Flugdauer, Leistung, Schwerpunktlage oder strukturelle Festigkeit des Luftfahrzeugs haben kann.
+1. Flugnavigationsdienste (ANS)
 
-3. Fluggäste, Gepäck, Frachta)Erhebliche Verunreinigung der Struktur, der Systeme oder der Ausrüstung von Luftfahrzeugen durch die Beförderung von Gepäck oder Fracht;b)falsche Beladung mit Fluggästen, Gepäck oder Fracht, die zu einer erheblichen Beeinträchtigung bezüglich der Massenverteilung und/oder Schwerpunktlage des Luftfahrzeugs führen kann;c)falsches Verstauen von Gepäck (einschließlich Handgepäck) oder Fracht, wodurch das Luftfahrzeug, seine Ausrüstung oder Insassen gefährdet werden können oder die Notevakuierung behindert werden kann;d)unsachgemäßes Verstauen von Frachtcontainern oder sonstigen größeren Frachtstücken;e)Beförderung oder versuchte Beförderung von gefährlichen Gütern unter Verstoß gegen die geltenden Vorschriften, einschließlich falscher Kennzeichnung und Verpackung von gefährlichen Gütern. Erhebliche Verunreinigung der Struktur, der Systeme oder der Ausrüstung von Luftfahrzeugen durch die Beförderung von Gepäck oder Fracht; falsche Beladung mit Fluggästen, Gepäck oder Fracht, die zu einer erheblichen Beeinträchtigung bezüglich der Massenverteilung und/oder Schwerpunktlage des Luftfahrzeugs führen kann; falsches Verstauen von Gepäck (einschließlich Handgepäck) oder Fracht, wodurch das Luftfahrzeug, seine Ausrüstung oder Insassen gefährdet werden können oder die Notevakuierung behindert werden kann; unsachgemäßes Verstauen von Frachtcontainern oder sonstigen größeren Frachtstücken; Beförderung oder versuchte Beförderung von gefährlichen Gütern unter Verstoß gegen die geltenden Vorschriften, einschließlich falscher Kennzeichnung und Verpackung von gefährlichen Gütern.
+(ANS: Air Navigation Service)
 
-4. Bodenabfertigung des Luftfahrzeugsa)Ausfall, Fehlfunktion oder Mängel von Ausrüstungen am Boden, die zur Prüfung von Luftfahrzeugsystemen und -ausrüstungen verwendet werden, falls bei den erforderlichen Routineinspektions- und -prüfverfahren das Problem nicht eindeutig zu erkennen war und dies zu einer Gefahrensituation führt;b)Nichteinhaltung vorgeschriebener Abfertigungsverfahren oder erhebliche Fehler bei diesen Verfahren;c)Betankung mit verunreinigtem oder falschem Treibstoff oder mit verunreinigten oder falschen sonstigen Betriebsflüssigkeiten/Gasen (einschließlich Sauerstoff und Trinkwasser). Ausfall, Fehlfunktion oder Mängel von Ausrüstungen am Boden, die zur Prüfung von Luftfahrzeugsystemen und -ausrüstungen verwendet werden, falls bei den erforderlichen Routineinspektions- und -prüfverfahren das Problem nicht eindeutig zu erkennen war und dies zu einer Gefahrensituation führt; Nichteinhaltung vorgeschriebener Abfertigungsverfahren oder erhebliche Fehler bei diesen Verfahren; Betankung mit verunreinigtem oder falschem Treibstoff oder mit verunreinigten oder falschen sonstigen Betriebsflüssigkeiten/Gasen (einschließlich Sauerstoff und Trinkwasser).
+2. Flugplätze und Flugplatzeinrichtungen
 
-1. Klima-/Lüftungsanlagea)Vollständiger Ausfall der Avionik-Kühlanlage;b)Druckabfall. Vollständiger Ausfall der Avionik-Kühlanlage; Druckabfall.
+a) Austritt erheblicher Mengen Treibstoff während des Betankens;
 
-2. Automatisches Flugsteuerungssystema)Automatisches Flugsteuerungssystem geht nach dem Einschalten nicht in den vorgesehenen Betriebsmodus über;b)von der Flugbesatzung gemeldete erhebliche Schwierigkeiten bei der Beherrschung des Luftfahrzeugs in Verbindung mit der Funktion des automatischen Flugsteuerungssystems;c)Ausfall einer Abschaltvorrichtung für das automatische Flugsteuerungssystem;d)selbständiger Betriebsmoduswechsel des automatischen Flugsteuerungssystems. Automatisches Flugsteuerungssystem geht nach dem Einschalten nicht in den vorgesehenen Betriebsmodus über; von der Flugbesatzung gemeldete erhebliche Schwierigkeiten bei der Beherrschung des Luftfahrzeugs in Verbindung mit der Funktion des automatischen Flugsteuerungssystems; Ausfall einer Abschaltvorrichtung für das automatische Flugsteuerungssystem; selbständiger Betriebsmoduswechsel des automatischen Flugsteuerungssystems.
+b) Betankung mit falschen Treibstoffmengen, die erhebliche Auswirkungen auf die Flugdauer, Leistung, Schwerpunktlage oder strukturelle Festigkeit des Luftfahrzeugs haben kann.
 
-3. Kommunikationa)Ausfall oder Mängel der Kabinen-Lautsprecheranlage, sodass Fluggastdurchsagen nicht möglich oder nicht hörbar sind;b)Gesamtausfall des Kommunikationssystems während des Flugs. Ausfall oder Mängel der Kabinen-Lautsprecheranlage, sodass Fluggastdurchsagen nicht möglich oder nicht hörbar sind; Gesamtausfall des Kommunikationssystems während des Flugs.
+3. Fluggäste, Gepäck, Fracht
 
-4. Elektrische Anlagea)Ausfall eines Verteilersystems der elektrischen Anlage (AC oder DC);b)Totalausfall oder Ausfall von mehr als einem Elektrogeneratorsystem;c)Ausfall des Reserve-(Notfall-)Elektrogeneratorsystems. Ausfall eines Verteilersystems der elektrischen Anlage (AC oder DC); Totalausfall oder Ausfall von mehr als einem Elektrogeneratorsystem; Ausfall des Reserve-(Notfall-)Elektrogeneratorsystems.
+a) Erhebliche Verunreinigung der Struktur, der Systeme oder der Ausrüstung von Luftfahrzeugen durch die Beförderung von Gepäck oder Fracht;
 
-5. Cockpit/Kabine/Frachträumea)Ausfälle der Pilotensitzverstellung während des Flugs;b)Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich der Notausstiegs-Signalanlage, aller Ausstiegstüren, der Notbeleuchtung usw.;c)Ausfall der Haltevorrichtungen des Frachtladesystems. Ausfälle der Pilotensitzverstellung während des Flugs; Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich der Notausstiegs-Signalanlage, aller Ausstiegstüren, der Notbeleuchtung usw.; Ausfall der Haltevorrichtungen des Frachtladesystems.
+b) falsche Beladung mit Fluggästen, Gepäck oder Fracht, die zu einer erheblichen Beeinträchtigung bezüglich der Massenverteilung und/oder Schwerpunktlage des Luftfahrzeugs führen kann;
 
-6. Brandschutzanlagea)Brandalarme, mit Ausnahme der sofort als falsch bestätigten Alarme;b)nicht erkannter Ausfall oder Mangel der Brand-/Rauchmeldeanlage- bzw. der Brand-/Rauchschutzanlage, der zum Ausfall bzw. zur Funktionseinschränkung der Brandmelde- bzw. Brandschutzanlage führen könnte;c)Ausbleiben einer Brandmeldung bei einem tatsächlich ausgebrochenen Brand oder bei Rauchentwicklung. Brandalarme, mit Ausnahme der sofort als falsch bestätigten Alarme; nicht erkannter Ausfall oder Mangel der Brand-/Rauchmeldeanlage- bzw. der Brand-/Rauchschutzanlage, der zum Ausfall bzw. zur Funktionseinschränkung der Brandmelde- bzw. Brandschutzanlage führen könnte; Ausbleiben einer Brandmeldung bei einem tatsächlich ausgebrochenen Brand oder bei Rauchentwicklung.
+c) falsches Verstauen von Gepäck (einschließlich Handgepäck) oder Fracht, wodurch das Luftfahrzeug, seine Ausrüstung oder Insassen gefährdet werden können oder die Notevakuierung behindert werden kann;
 
-7. Flugsteuerunga)Asymmetrie der Landeklappen, Vorflügel, Störklappen usw.;b)eingeschränkte Beweglichkeit, Schwergängigkeit oder schlechtes oder verspätetes Ansprechen bei der Betätigung primärer Flugsteuerungssysteme oder der zugehörigen Feststellsysteme;c)selbständiges Bewegen der Steuerorgane;d)von der Flugbesatzung wahrgenommene Vibrationen an den Steuerorganen;e)Lösen oder Ausfall der mechanischen Flugsteuerung;f)erhebliche Beeinträchtigung der normalen Steuerung des Luftfahrzeugs oder Verschlechterung der Flugeigenschaften. Asymmetrie der Landeklappen, Vorflügel, Störklappen usw.; eingeschränkte Beweglichkeit, Schwergängigkeit oder schlechtes oder verspätetes Ansprechen bei der Betätigung primärer Flugsteuerungssysteme oder der zugehörigen Feststellsysteme; selbständiges Bewegen der Steuerorgane; von der Flugbesatzung wahrgenommene Vibrationen an den Steuerorganen; Lösen oder Ausfall der mechanischen Flugsteuerung; erhebliche Beeinträchtigung der normalen Steuerung des Luftfahrzeugs oder Verschlechterung der Flugeigenschaften.
+d) unsachgemäßes Verstauen von Frachtcontainern oder sonstigen größeren Frachtstücken;
 
-8. Treibstoffanlagea)Fehlfunktion am Treibstoffmengen-Anzeigesystem, die zum Totalausfall der Anzeige oder zur Fehlanzeige der mitgeführten Treibstoffmenge führt;b)Treibstoffaustritt, der zu größerem Treibstoffverlust, Brandgefahr oder erheblicher Verunreinigung geführt hat;c)Fehlfunktion oder Mängel des Treibstoffablasssystems, die zum unbeabsichtigten Verlust einer erheblichen Treibstoffmenge, zu Brandgefahr oder gefährlicher Verunreinigung der Luftfahrzeugausrüstung geführt oder das Ablassen von Treibstoff unmöglich gemacht haben;d)Fehlfunktionen oder Mängel des Treibstoffsystems, die erhebliche Auswirkungen auf die Treibstoffversorgung und/oder -verteilung hatten;e)Unmöglichkeit, die gesamte nutzbare Treibstoffmenge umzupumpen oder zu verbrauchen. Fehlfunktion am Treibstoffmengen-Anzeigesystem, die zum Totalausfall der Anzeige oder zur Fehlanzeige der mitgeführten Treibstoffmenge führt; Treibstoffaustritt, der zu größerem Treibstoffverlust, Brandgefahr oder erheblicher Verunreinigung geführt hat; Fehlfunktion oder Mängel des Treibstoffablasssystems, die zum unbeabsichtigten Verlust einer erheblichen Treibstoffmenge, zu Brandgefahr oder gefährlicher Verunreinigung der Luftfahrzeugausrüstung geführt oder das Ablassen von Treibstoff unmöglich gemacht haben; Fehlfunktionen oder Mängel des Treibstoffsystems, die erhebliche Auswirkungen auf die Treibstoffversorgung und/oder -verteilung hatten; Unmöglichkeit, die gesamte nutzbare Treibstoffmenge umzupumpen oder zu verbrauchen.
+e) Beförderung oder versuchte Beförderung von gefährlichen Gütern unter Verstoß gegen die geltenden Vorschriften, einschließlich falscher Kennzeichnung und Verpackung von gefährlichen Gütern.
 
-9. Hydraulika)Ausfall eines Hydrauliksystems (nur ETOPS-Betrieb);b)Funktionsausfall des Isolationssystems;c)Ausfall von mehr als einem Hydraulikkreis;d)Ausfall des Hydraulik-Reservesystems;e)unbeabsichtigtes Ausfahren der durch den Fahrtwind angetriebenen Turbine. Ausfall eines Hydrauliksystems (nur ETOPS-Betrieb); Funktionsausfall des Isolationssystems; Ausfall von mehr als einem Hydraulikkreis; Ausfall des Hydraulik-Reservesystems; unbeabsichtigtes Ausfahren der durch den Fahrtwind angetriebenen Turbine.
+4. Bodenabfertigung des Luftfahrzeugs
 
-10. Vereisungsmeldesystem/Vereisungsschutzsystema)Nicht erkannter Ausfall oder Leistungsminderung des Vereisungsschutz-/Enteisungssystems;b)Ausfall von mehr als einem Sondenbeheizungssystem;c)Unmöglichkeit einer symmetrischen Tragflügelenteisung;d)anormale Eisablagerungen und dadurch erhebliche Beeinträchtigung von Leistung oder Flugeigenschaften;e)erhebliche Beeinträchtigung der Sicht der Besatzung. Nicht erkannter Ausfall oder Leistungsminderung des Vereisungsschutz-/Enteisungssystems; Ausfall von mehr als einem Sondenbeheizungssystem; Unmöglichkeit einer symmetrischen Tragflügelenteisung; anormale Eisablagerungen und dadurch erhebliche Beeinträchtigung von Leistung oder Flugeigenschaften; erhebliche Beeinträchtigung der Sicht der Besatzung.
+a) Ausfall, Fehlfunktion oder Mängel von Ausrüstungen am Boden, die zur Prüfung von Luftfahrzeugsystemen und -ausrüstungen verwendet werden, falls bei den erforderlichen Routineinspektions- und -prüfverfahren das Problem nicht eindeutig zu erkennen war und dies zu einer Gefahrensituation führt;
 
-11. Anzeige-, Warn-, Aufzeichnungssystemea)Fehlfunktion oder Mangel an einem Anzeigesystem, wenn die Möglichkeit besteht, dass die Besatzung auf Grund erheblicher Anzeigefehler an wesentlichen Systemen falsche Maßnahmen ergreift;b)Ausfall der roten Warnfunktion eines Systems;c)bei Glascockpits: Ausfall oder Fehlfunktion von mehr als einem Anzeigeschirm oder Computer für eine Anzeige-/Warnfunktion. Fehlfunktion oder Mangel an einem Anzeigesystem, wenn die Möglichkeit besteht, dass die Besatzung auf Grund erheblicher Anzeigefehler an wesentlichen Systemen falsche Maßnahmen ergreift; Ausfall der roten Warnfunktion eines Systems; bei Glascockpits: Ausfall oder Fehlfunktion von mehr als einem Anzeigeschirm oder Computer für eine Anzeige-/Warnfunktion.
+b) Nichteinhaltung vorgeschriebener Abfertigungsverfahren oder erhebliche Fehler bei diesen Verfahren;
 
-12. Fahrwerk, Bremsen, Reifena)Brand an der Bremsanlage;b)erheblicher Bremswirkungsverlust;c)asymmetrische Bremswirkung, die zu erheblichen Abweichungen von der vorgesehenen Bahn führt;d)Ausfall des schwerkraftgetriebenen Fahrwerksystems (auch bei planmäßigen Tests);e)unbeabsichtigtes Ausfahren/Einfahren von Fahrwerk oder Fahrwerksklappen;f)Platzen eines Reifens. Brand an der Bremsanlage; erheblicher Bremswirkungsverlust; asymmetrische Bremswirkung, die zu erheblichen Abweichungen von der vorgesehenen Bahn führt; Ausfall des schwerkraftgetriebenen Fahrwerksystems (auch bei planmäßigen Tests); unbeabsichtigtes Ausfahren/Einfahren von Fahrwerk oder Fahrwerksklappen; Platzen eines Reifens.
+c) Betankung mit verunreinigtem oder falschem Treibstoff oder mit verunreinigten oder falschen sonstigen Betriebsflüssigkeiten/Gasen (einschließlich Sauerstoff und Trinkwasser).
 
-13. Navigationssysteme (einschließlich Präzisionsanflugsysteme) und Luftdatensystemea)Totalausfall oder Versagen mehrerer Navigationsgeräte;b)Totalausfall oder Versagen mehrerer Luftdatensystemgeräte;c)stark irreführende Anzeigen;d)erhebliche Navigationsfehler auf Grund fehlerhafter Daten oder eines Datenbank-Kodierungsfehlers;e)unerwartete Abweichungen vom lateralen oder vertikalen Pfad, die nicht durch ein Eingreifen des Luftfahrzeugführers verursacht wurden;f)Probleme mit Bodennavigationseinrichtungen, die zu erheblichen Navigationsfehlern führen, die nicht auf den Übergang vom Inertial-Navigationsmodus in den Funk-Navigationsmodus zurückzuführen sind. Totalausfall oder Versagen mehrerer Navigationsgeräte; Totalausfall oder Versagen mehrerer Luftdatensystemgeräte; stark irreführende Anzeigen; erhebliche Navigationsfehler auf Grund fehlerhafter Daten oder eines Datenbank-Kodierungsfehlers; unerwartete Abweichungen vom lateralen oder vertikalen Pfad, die nicht durch ein Eingreifen des Luftfahrzeugführers verursacht wurden; Probleme mit Bodennavigationseinrichtungen, die zu erheblichen Navigationsfehlern führen, die nicht auf den Übergang vom Inertial-Navigationsmodus in den Funk-Navigationsmodus zurückzuführen sind.
+E. Beispiele für Ereignisse, die auf Grund der Kriterien für spezifische Systeme nach Abschnitt B Nummer 2 meldepflichtig sind
 
-14. Sauerstoff bei Luftfahrzeugen mit Druckkabinea)Ausfall der Sauerstoffversorgung im Cockpit;b)Ausfall der Sauerstoffversorgung einer erheblichen Anzahl Fluggäste (mehr als 10 %), einschließlich der Fälle, in denen dies bei Instandhaltungs-, Schulungs- oder Prüfmaßnahmen festgestellt wird. Ausfall der Sauerstoffversorgung im Cockpit; Ausfall der Sauerstoffversorgung einer erheblichen Anzahl Fluggäste (mehr als 10 %), einschließlich der Fälle, in denen dies bei Instandhaltungs-, Schulungs- oder Prüfmaßnahmen festgestellt wird.
+1. Klima-/Lüftungsanlage
 
-15. Nebenluftsystema)Heißluftleck, das zu einer Brandmeldung oder zu Strukturschäden führt;b)Ausfall sämtlicher Nebenluftsysteme;c)Ausfall des Nebenluftleck-Meldesystems. Heißluftleck, das zu einer Brandmeldung oder zu Strukturschäden führt; Ausfall sämtlicher Nebenluftsysteme; Ausfall des Nebenluftleck-Meldesystems.
+a) Vollständiger Ausfall der Avionik-Kühlanlage;
 
-### Anlage 2 — (zu § 9 Absatz 2)
+b) Druckabfall.
+
+2. Automatisches Flugsteuerungssystem
+
+a) Automatisches Flugsteuerungssystem geht nach dem Einschalten nicht in den vorgesehenen Betriebsmodus über;
+
+b) von der Flugbesatzung gemeldete erhebliche Schwierigkeiten bei der Beherrschung des Luftfahrzeugs in Verbindung mit der Funktion des automatischen Flugsteuerungssystems;
+
+c) Ausfall einer Abschaltvorrichtung für das automatische Flugsteuerungssystem;
+
+d) selbständiger Betriebsmoduswechsel des automatischen Flugsteuerungssystems.
+
+3. Kommunikation
+
+a) Ausfall oder Mängel der Kabinen-Lautsprecheranlage, sodass Fluggastdurchsagen nicht möglich oder nicht hörbar sind;
+
+b) Gesamtausfall des Kommunikationssystems während des Flugs.
+
+4. Elektrische Anlage
+
+a) Ausfall eines Verteilersystems der elektrischen Anlage (AC oder DC);
+
+b) Totalausfall oder Ausfall von mehr als einem Elektrogeneratorsystem;
+
+c) Ausfall des Reserve-(Notfall-)Elektrogeneratorsystems.
+
+5. Cockpit/Kabine/Frachträume
+
+a) Ausfälle der Pilotensitzverstellung während des Flugs;
+
+b) Ausfall eines Notfallsystems oder -ausrüstungsteils, einschließlich der Notausstiegs-Signalanlage, aller Ausstiegstüren, der Notbeleuchtung usw.;
+
+c) Ausfall der Haltevorrichtungen des Frachtladesystems.
+
+6. Brandschutzanlage
+
+a) Brandalarme, mit Ausnahme der sofort als falsch bestätigten Alarme;
+
+b) nicht erkannter Ausfall oder Mangel der Brand-/Rauchmeldeanlage- bzw. der Brand-/Rauchschutzanlage, der zum Ausfall bzw. zur Funktionseinschränkung der Brandmelde- bzw. Brandschutzanlage führen könnte;
+
+c) Ausbleiben einer Brandmeldung bei einem tatsächlich ausgebrochenen Brand oder bei Rauchentwicklung.
+
+7. Flugsteuerung
+
+a) Asymmetrie der Landeklappen, Vorflügel, Störklappen usw.;
+
+b) eingeschränkte Beweglichkeit, Schwergängigkeit oder schlechtes oder verspätetes Ansprechen bei der Betätigung primärer Flugsteuerungssysteme oder der zugehörigen Feststellsysteme;
+
+c) selbständiges Bewegen der Steuerorgane;
+
+d) von der Flugbesatzung wahrgenommene Vibrationen an den Steuerorganen;
+
+e) Lösen oder Ausfall der mechanischen Flugsteuerung;
+
+f) erhebliche Beeinträchtigung der normalen Steuerung des Luftfahrzeugs oder Verschlechterung der Flugeigenschaften.
+
+8. Treibstoffanlage
+
+a) Fehlfunktion am Treibstoffmengen-Anzeigesystem, die zum Totalausfall der Anzeige oder zur Fehlanzeige der mitgeführten Treibstoffmenge führt;
+
+b) Treibstoffaustritt, der zu größerem Treibstoffverlust, Brandgefahr oder erheblicher Verunreinigung geführt hat;
+
+c) Fehlfunktion oder Mängel des Treibstoffablasssystems, die zum unbeabsichtigten Verlust einer erheblichen Treibstoffmenge, zu Brandgefahr oder gefährlicher Verunreinigung der Luftfahrzeugausrüstung geführt oder das Ablassen von Treibstoff unmöglich gemacht haben;
+
+d) Fehlfunktionen oder Mängel des Treibstoffsystems, die erhebliche Auswirkungen auf die Treibstoffversorgung und/oder -verteilung hatten;
+
+e) Unmöglichkeit, die gesamte nutzbare Treibstoffmenge umzupumpen oder zu verbrauchen.
+
+9. Hydraulik
+
+a) Ausfall eines Hydrauliksystems (nur ETOPS-Betrieb);
+
+b) Funktionsausfall des Isolationssystems;
+
+c) Ausfall von mehr als einem Hydraulikkreis;
+
+d) Ausfall des Hydraulik-Reservesystems;
+
+e) unbeabsichtigtes Ausfahren der durch den Fahrtwind angetriebenen Turbine.
+
+10. Vereisungsmeldesystem/Vereisungsschutzsystem
+
+a) Nicht erkannter Ausfall oder Leistungsminderung des Vereisungsschutz-/Enteisungssystems;
+
+b) Ausfall von mehr als einem Sondenbeheizungssystem;
+
+c) Unmöglichkeit einer symmetrischen Tragflügelenteisung;
+
+d) anormale Eisablagerungen und dadurch erhebliche Beeinträchtigung von Leistung oder Flugeigenschaften;
+
+e) erhebliche Beeinträchtigung der Sicht der Besatzung.
+
+11. Anzeige-, Warn-, Aufzeichnungssysteme
+
+a) Fehlfunktion oder Mangel an einem Anzeigesystem, wenn die Möglichkeit besteht, dass die Besatzung auf Grund erheblicher Anzeigefehler an wesentlichen Systemen falsche Maßnahmen ergreift;
+
+b) Ausfall der roten Warnfunktion eines Systems;
+
+c) bei Glascockpits: Ausfall oder Fehlfunktion von mehr als einem Anzeigeschirm oder Computer für eine Anzeige-/Warnfunktion.
+
+12. Fahrwerk, Bremsen, Reifen
+
+a) Brand an der Bremsanlage;
+
+b) erheblicher Bremswirkungsverlust;
+
+c) asymmetrische Bremswirkung, die zu erheblichen Abweichungen von der vorgesehenen Bahn führt;
+
+d) Ausfall des schwerkraftgetriebenen Fahrwerksystems (auch bei planmäßigen Tests);
+
+e) unbeabsichtigtes Ausfahren/Einfahren von Fahrwerk oder Fahrwerksklappen;
+
+f) Platzen eines Reifens.
+
+13. Navigationssysteme (einschließlich Präzisionsanflugsysteme) und Luftdatensysteme
+
+a) Totalausfall oder Versagen mehrerer Navigationsgeräte;
+
+b) Totalausfall oder Versagen mehrerer Luftdatensystemgeräte;
+
+c) stark irreführende Anzeigen;
+
+d) erhebliche Navigationsfehler auf Grund fehlerhafter Daten oder eines Datenbank-Kodierungsfehlers;
+
+e) unerwartete Abweichungen vom lateralen oder vertikalen Pfad, die nicht durch ein Eingreifen des Luftfahrzeugführers verursacht wurden;
+
+f) Probleme mit Bodennavigationseinrichtungen, die zu erheblichen Navigationsfehlern führen, die nicht auf den Übergang vom Inertial-Navigationsmodus in den Funk-Navigationsmodus zurückzuführen sind.
+
+14. Sauerstoff bei Luftfahrzeugen mit Druckkabine
+
+a) Ausfall der Sauerstoffversorgung im Cockpit;
+
+b) Ausfall der Sauerstoffversorgung einer erheblichen Anzahl Fluggäste (mehr als 10 %), einschließlich der Fälle, in denen dies bei Instandhaltungs-, Schulungs- oder Prüfmaßnahmen festgestellt wird.
+
+15. Nebenluftsystem
+
+a) Heißluftleck, das zu einer Brandmeldung oder zu Strukturschäden führt;
+
+b) Ausfall sämtlicher Nebenluftsysteme;
+
+c) Ausfall des Nebenluftleck-Meldesystems.
+
+### Anlage 2 — (zu § 9 Absatz 2) Verzeichnis von meldepflichtigen Ereignissen im Zusammenhang mit Flugnavigationsdiensten
+
+(Fundstelle: BGBl. I 2015, 1915 - 1916)
 
 Hinweis 1: Auch wenn in diesem Anhang die meisten meldepflichtigen Ereignisse aufgeführt sind, so wird mit ihm jedoch kein Anspruch auf Vollständigkeit erhoben. Andere Ereignisse, die nach Auffassung der Betroffenen die Kriterien erfüllen, sollten ebenfalls gemeldet werden.
 
@@ -956,21 +1551,99 @@ Hinweis 2: Dieser Anhang enthält Ereignisse im Zusammenhang mit Flugnavigations
 
 Hinweis 3: Der Inhalt dieses Anhangs steht nicht der Meldung von Ereignissen, Situationen oder Gegebenheiten entgegen, die eine Gefahr für die Flugsicherheit darstellen könnten, wenn sie sich unter anderen, aber wahrscheinlichen Umständen wiederholen oder wenn zugelassen wird, dass sie ohne Abhilfe weiter bestehen.
 
-1. Beinahezusammenstöße (einschließlich besonderer Situationen, bei denen der Abstand zwischen einem Luftfahrzeug und einem anderen Luftfahrzeug, dem Boden, einem Fahrzeug, einer Person oder einem Gegenstand als zu gering empfunden wird):a)Nichteinhaltung des Mindestabstands;b)unangemessener Abstand;c)Beinahe-CFIT-Unfälle (CFIT: Controlled Flight into Terrain);d)Störungen auf der Start- oder Landebahn, die Ausweichmanöver erforderten. Nichteinhaltung des Mindestabstands; unangemessener Abstand; Beinahe-CFIT-Unfälle (CFIT: Controlled Flight into Terrain); Störungen auf der Start- oder Landebahn, die Ausweichmanöver erforderten.
+1. Beinahezusammenstöße (einschließlich besonderer Situationen, bei denen der Abstand zwischen einem Luftfahrzeug und einem anderen Luftfahrzeug, dem Boden, einem Fahrzeug, einer Person oder einem Gegenstand als zu gering empfunden wird):
 
-2. Möglichkeit eines Zusammenstoßes oder eines Beinahezusammenstoßes (einschließlich besonderer Situationen, aus denen sich ein Unfall oder ein Beinahezusammenstoß entwickeln kann, wenn ein anderes Luftfahrzeug in der Nähe ist):a)Störungen auf der Start- oder Landebahn, die kein Ausweichmanöver erfordern;b)Abkommen von der Start- oder Landebahn;c)Abweichen eines Luftfahrzeugs von der ATC-Freigabe (ATC: Air Traffic Control);d)Abweichen eines Luftfahrzeugs von geltenden ATM-Regeln (ATM: Air Traffic Management): aa)Abweichen eines Luftfahrzeugs von geltenden veröffentlichtem ATM-Verfahren,bb)unerlaubtes Eindringen in den Luftraum,cc)Abweichungen von den geltenden Regeln für das Mitführen und den Betrieb von ATM-Ausrüstungen in Luftfahrzeugen. Störungen auf der Start- oder Landebahn, die kein Ausweichmanöver erfordern; Abkommen von der Start- oder Landebahn; Abweichen eines Luftfahrzeugs von der ATC-Freigabe (ATC: Air Traffic Control); Abweichen eines Luftfahrzeugs von geltenden ATM-Regeln (ATM: Air Traffic Management): aa)Abweichen eines Luftfahrzeugs von geltenden veröffentlichtem ATM-Verfahren,bb)unerlaubtes Eindringen in den Luftraum,cc)Abweichungen von den geltenden Regeln für das Mitführen und den Betrieb von ATM-Ausrüstungen in Luftfahrzeugen. Abweichen eines Luftfahrzeugs von geltenden veröffentlichtem ATM-Verfahren, unerlaubtes Eindringen in den Luftraum, Abweichungen von den geltenden Regeln für das Mitführen und den Betrieb von ATM-Ausrüstungen in Luftfahrzeugen.
+a) Nichteinhaltung des Mindestabstands;
 
-3. ATM-spezifische Ereignisse (einschließlich Situationen, in denen die Fähigkeit, sichere ATM-Dienste bereitzustellen, beeinträchtigt ist, wozu auch Situationen gehören, in denen der sichere Betrieb eines Luftfahrzeugs nur zufällig nicht gefährdet wurde). Dies schließt die folgenden Ereignisse ein:a)Unmöglichkeit, folgende ATM-Dienste bereitzustellen: aa)Luftverkehrsdienste,bb)Luftraum-Managementdienste,cc)Verkehrsfluss-Steuerungssysteme;b)Ausfall der Kommunikationsfunktion;c)Ausfall der Überwachungsfunktion;d)Ausfall der Datenverarbeitungs- und -verteilungsfunktion;e)Ausfall der Navigationsfunktion;f)ATM-Systemsicherheit. Unmöglichkeit, folgende ATM-Dienste bereitzustellen: aa)Luftverkehrsdienste,bb)Luftraum-Managementdienste,cc)Verkehrsfluss-Steuerungssysteme; Luftverkehrsdienste, Luftraum-Managementdienste, Verkehrsfluss-Steuerungssysteme; Ausfall der Kommunikationsfunktion; Ausfall der Überwachungsfunktion; Ausfall der Datenverarbeitungs- und -verteilungsfunktion; Ausfall der Navigationsfunktion; ATM-Systemsicherheit.
+b) unangemessener Abstand;
 
-4. Beispiele für ATM-Ereignisse, die auf Grund der Kriterien für den Betrieb von Luftfahrzeugen nach Abschnitt 3 meldepflichtig sind:a)In erheblichem Maße unzutreffende, unzureichende oder irreführende Informationen aus einer Informationsquelle am Boden, z. B. ATC, automatischer Terminalinformationsdienst (ATIS), Wetterdienst, Navigationsdatenbanken, Karten, Diagramme, Handbücher;b)Flugführung unter Nichteinhaltung der vorgeschriebenen Bodenfreiheit;c)Angabe fehlerhafter Druck-Referenzen (d. h. Höhenmessereinstellung);d)unzutreffende Übermittlung, Entgegennahme oder Auslegung wichtiger Mitteilungen, wenn hieraus eine Gefahrensituation entsteht;e)Nichteinhaltung des Mindestabstands;f)unerlaubtes Eindringen in den Luftraum;g)rechtswidriger Funkverkehr;h)Ausfall boden- oder satellitengestützter ANS-Einrichtungen;i)größerer Ausfall des ATC oder des ATM oder erhebliche Beeinträchtigung der Flughafeninfrastruktur;j)Blockierung der Bewegungsflächen des Flugplatzes durch Luftfahrzeuge, Fahrzeuge, Tiere oder Fremdkörper mit dem Ergebnis einer gefährlichen oder potenziell gefährlichen Situation;k)gefährliche Situation durch fehlerhafte oder unzureichende Markierung von Hindernissen oder Gefahrenstellen auf Bewegungsflächen des Flugplatzes;l)Ausfall, erhebliche Fehlfunktion oder Nichtverfügbarkeit der Flugplatzbefeuerung. In erheblichem Maße unzutreffende, unzureichende oder irreführende Informationen aus einer Informationsquelle am Boden, z. B. ATC, automatischer Terminalinformationsdienst (ATIS), Wetterdienst, Navigationsdatenbanken, Karten, Diagramme, Handbücher; Flugführung unter Nichteinhaltung der vorgeschriebenen Bodenfreiheit; Angabe fehlerhafter Druck-Referenzen (d. h. Höhenmessereinstellung); unzutreffende Übermittlung, Entgegennahme oder Auslegung wichtiger Mitteilungen, wenn hieraus eine Gefahrensituation entsteht; Nichteinhaltung des Mindestabstands; unerlaubtes Eindringen in den Luftraum; rechtswidriger Funkverkehr; Ausfall boden- oder satellitengestützter ANS-Einrichtungen; größerer Ausfall des ATC oder des ATM oder erhebliche Beeinträchtigung der Flughafeninfrastruktur; Blockierung der Bewegungsflächen des Flugplatzes durch Luftfahrzeuge, Fahrzeuge, Tiere oder Fremdkörper mit dem Ergebnis einer gefährlichen oder potenziell gefährlichen Situation; gefährliche Situation durch fehlerhafte oder unzureichende Markierung von Hindernissen oder Gefahrenstellen auf Bewegungsflächen des Flugplatzes; Ausfall, erhebliche Fehlfunktion oder Nichtverfügbarkeit der Flugplatzbefeuerung.
+c) Beinahe-CFIT-Unfälle (CFIT: Controlled Flight into Terrain);
 
-### Anlage 3 — (zu § 18 Absatz 4)
+d) Störungen auf der Start- oder Landebahn, die Ausweichmanöver erforderten.
+
+2. Möglichkeit eines Zusammenstoßes oder eines Beinahezusammenstoßes (einschließlich besonderer Situationen, aus denen sich ein Unfall oder ein Beinahezusammenstoß entwickeln kann, wenn ein anderes Luftfahrzeug in der Nähe ist):
+
+a) Störungen auf der Start- oder Landebahn, die kein Ausweichmanöver erfordern;
+
+b) Abkommen von der Start- oder Landebahn;
+
+c) Abweichen eines Luftfahrzeugs von der ATC-Freigabe (ATC: Air Traffic Control);
+
+d) Abweichen eines Luftfahrzeugs von geltenden ATM-Regeln (ATM: Air Traffic Management):
+
+aa) Abweichen eines Luftfahrzeugs von geltenden veröffentlichtem ATM-Verfahren,
+
+bb) unerlaubtes Eindringen in den Luftraum,
+
+cc) Abweichungen von den geltenden Regeln für das Mitführen und den Betrieb von ATM-Ausrüstungen in Luftfahrzeugen.
+
+3. ATM-spezifische Ereignisse (einschließlich Situationen, in denen die Fähigkeit, sichere ATM-Dienste bereitzustellen, beeinträchtigt ist, wozu auch Situationen gehören, in denen der sichere Betrieb eines Luftfahrzeugs nur zufällig nicht gefährdet wurde). Dies schließt die folgenden Ereignisse ein:
+
+a) Unmöglichkeit, folgende ATM-Dienste bereitzustellen:
+
+aa) Luftverkehrsdienste,
+
+bb) Luftraum-Managementdienste,
+
+cc) Verkehrsfluss-Steuerungssysteme;
+
+b) Ausfall der Kommunikationsfunktion;
+
+c) Ausfall der Überwachungsfunktion;
+
+d) Ausfall der Datenverarbeitungs- und -verteilungsfunktion;
+
+e) Ausfall der Navigationsfunktion;
+
+f) ATM-Systemsicherheit.
+
+4. Beispiele für ATM-Ereignisse, die auf Grund der Kriterien für den Betrieb von Luftfahrzeugen nach Abschnitt 3 meldepflichtig sind:
+
+a) In erheblichem Maße unzutreffende, unzureichende oder irreführende Informationen aus einer Informationsquelle am Boden, z. B. ATC, automatischer Terminalinformationsdienst (ATIS), Wetterdienst, Navigationsdatenbanken, Karten, Diagramme, Handbücher;
+
+b) Flugführung unter Nichteinhaltung der vorgeschriebenen Bodenfreiheit;
+
+c) Angabe fehlerhafter Druck-Referenzen (d. h. Höhenmessereinstellung);
+
+d) unzutreffende Übermittlung, Entgegennahme oder Auslegung wichtiger Mitteilungen, wenn hieraus eine Gefahrensituation entsteht;
+
+e) Nichteinhaltung des Mindestabstands;
+
+f) unerlaubtes Eindringen in den Luftraum;
+
+g) rechtswidriger Funkverkehr;
+
+h) Ausfall boden- oder satellitengestützter ANS-Einrichtungen;
+
+i) größerer Ausfall des ATC oder des ATM oder erhebliche Beeinträchtigung der Flughafeninfrastruktur;
+
+j) Blockierung der Bewegungsflächen des Flugplatzes durch Luftfahrzeuge, Fahrzeuge, Tiere oder Fremdkörper mit dem Ergebnis einer gefährlichen oder potenziell gefährlichen Situation;
+
+k) gefährliche Situation durch fehlerhafte oder unzureichende Markierung von Hindernissen oder Gefahrenstellen auf Bewegungsflächen des Flugplatzes;
+
+l) Ausfall, erhebliche Fehlfunktion oder Nichtverfügbarkeit der Flugplatzbefeuerung.
+
+### Anlage 3 — (zu § 18 Absatz 4) Bauliche Anforderungen an Landestellen an Einrichtungen von öffentlichem Interesse nach § 18 Absatz 4
+
+(Fundstelle: BGBl. I 2016, 1556 - 1557)
 
 Der Betreiber der Einrichtung von öffentlichem Interesse stellt sicher, dass die folgenden baulichen Anforderungen erfüllt sind. Er setzt das Luftrettungsunternehmen hierüber in Kenntnis.
 
+I.
+
+Start- und Landefläche
+
 Die Mindestgröße der Start- und Landefläche beträgt 15 Meter mal 15 Meter; der Durchmesser einer kreisrunden Start- und Landefläche beträgt 15 Meter. Die Start- und Landefläche ist eben und frei von Objekten; ihre Neigung darf 5 Prozent nicht überschreiten. Die Tragfähigkeit der Start- und Landefläche muss der maximalen Startmasse des vom Luftfahrtunternehmen an der Landestelle konkret eingesetzten Hubschraubers entsprechen.
 
+II.
+
+Sicherheitsfläche
+
 Die Start- und Landefläche muss unmittelbar von einer 3,5 Meter breiten Sicherheitsfläche umgeben sein. Nummer 3.2.2.4 der Allgemeinen Verwaltungsvorschrift zur Genehmigung der Anlage und des Betriebs von Hubschrauberflugplätzen vom 19. Dezember 2005 (BAnz. Nr. 246a vom 29. Dezember 2005) in der jeweils gültigen Fassung gilt entsprechend. Objekte auf der Sicherheitsfläche müssen brechbar sein.
+
+III.
+
+Markierungen
 
 Die erforderliche Erkennungsmarkierung für eine Landestelle besteht aus einem weißen „H“ auf einem roten Kreuz, das sich aus Quadraten zusammensetzt, die an jeder Seite des Quadrates um das H anschließen (vergleiche Abbildungen 1 und 2). Die Markierungen sind so auszurichten, dass der Querbalken des „H“ senkrecht zur Hauptan- und -abflugrichtung liegt.
 
@@ -978,14 +1651,34 @@ Die äußere Begrenzung der Start- und Landefläche ist mit einer 0,75 Meter bre
 
 Abbildung 1:
 
+[Abbildung: siehe amtliche Fassung]
+
 Abbildung 2:
 
+[Abbildung: siehe amtliche Fassung]
+
+IV.
+
+Windrichtungsanzeiger
+
 Der Betreiber der Einrichtung von öffentlichem Interesse stellt sicher, dass an exponierter Stelle ein geeigneter Windrichtungsanzeiger angebracht ist, der während des Starts und der Landung vom Luftfahrzeugführer eingesehen werden kann.
+
+V.
+
+Löschmittel und Alarmplan
 
 (1) Der Betreiber der Einrichtung von öffentlichem Interesse hält Löschmittel in der Mindestleistungsstufe B nach der Klassifikation der Internationalen Zivilluftfahrt-Organisation im Umfang von mindestens 50 Litern in der Nähe der Start- und Landefläche vor. Er stellt sicher, dass bei Starts und Landungen eine sachkundige Person anwesend ist, die im Umgang mit den Löschmitteln unterwiesen worden ist.
 
 (2) Der Betreiber der Einrichtung von öffentlichem Interesse erstellt einen Alarmplan, der die Zuständigkeiten und die Alarmierungskette für den Notfall definiert. Der Alarmplan ist an geeigneter Stelle auszuhängen und auf dem neuesten Stand zu halten.
 
+VI.
+
+Zutritt
+
 Der Betreiber der Einrichtung von öffentlichem Interesse stellt durch geeignete Maßnahmen sicher, dass Unbefugte während der Nutzung keinen Zutritt zu der Landestelle haben.
+
+VII.
+
+Erhaltungspflicht
 
 Der Betreiber der Einrichtung von öffentlichem Interesse überwacht das Fortbestehen der in den Nummern I bis VI genannten Voraussetzungen.

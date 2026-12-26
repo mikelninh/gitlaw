@@ -18,3 +18,6 @@ Artikel 2 Absatz 1 des Vertrages zwischen der Bundesrepublik Deutschland und dem
 (2) Er tritt am Tag des Inkrafttretens des Gesetzes, mit dem diesem Vertrag zugestimmt wird, in Kraft.
 
 ### Schlussformel
+
+| Für die Bundesrepublik Deutschland Nancy Faeser Bundesministerin des Innern und für Heimat | Für den Zentralrat der Juden in Deutschland K.d.ö.R. Dr. Josef Schuster Präsident Mark Dainow Vizepräsident |
+| --- | --- |

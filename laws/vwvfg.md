@@ -2,11 +2,220 @@
 
 **Abkürzung:** VwVfG
 **Ausfertigungsdatum:** 1976-05-25
-**Stand:** Neugefasst durch Bek. v. 23.1.2003 I 102;
+**Stand:** zuletzt geändert durch Art. 2 G v. 15.7.2024 I Nr. 236
+**Hinweis:** Neugefasst durch Bek. v. 23.1.2003 I 102;; Änderung durch Art. 1 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 15 Abs. 2 G v. 3.7.2026 I Nr. 199 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Änderung durch Art. 11 G v. 22.7.2026 I Nr. 224 textlich nachgewiesen, dokumentarisch noch nicht abschließend bearbeitet; Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
 ### Inhaltsübersicht
+
+Teil I Anwendungsbereich, örtliche Zuständigkeit, elektronische Kommunikation, Amtshilfe, europäische Verwaltungszusammenarbeit
+
+Abschnitt 1 Anwendungsbereich, örtliche Zuständigkeit, elektronische Kommunikation
+
+| § 1 | Anwendungsbereich |
+| --- | --- |
+| § 2 | Ausnahmen vom Anwendungsbereich |
+| § 3 | Örtliche Zuständigkeit |
+| § 3a | Elektronische Kommunikation |
+
+Abschnitt 2 Amtshilfe
+
+| § 4 | Amtshilfepflicht |
+| --- | --- |
+| § 5 | Voraussetzungen und Grenzen der Amtshilfe |
+| § 6 | Auswahl der Behörde |
+| § 7 | Durchführung der Amtshilfe |
+| § 8 | Kosten der Amtshilfe |
+
+Abschnitt 3 Europäische Verwaltungszusammenarbeit
+
+| § 8a | Grundsätze der Hilfeleistung |
+| --- | --- |
+| § 8b | Form und Behandlung der Ersuchen |
+| § 8c | Kosten der Hilfeleistung |
+| § 8d | Mitteilungen von Amts wegen |
+| § 8e | Anwendbarkeit |
+
+Teil II Allgemeine Vorschriften über das Verwaltungsverfahren
+
+Abschnitt 1 Verfahrensgrundsätze
+
+| § 9 | Begriff des Verwaltungsverfahrens |
+| --- | --- |
+| § 10 | Nichtförmlichkeit des Verwaltungsverfahrens |
+| § 11 | Beteiligungsfähigkeit |
+| § 12 | Handlungsfähigkeit |
+| § 13 | Beteiligte |
+| § 14 | Bevollmächtigte und Beistände |
+| § 15 | Bestellung eines Empfangsbevollmächtigten |
+| § 16 | Bestellung eines Vertreters von Amts wegen |
+| § 17 | Vertreter bei gleichförmigen Eingaben |
+| § 18 | Vertreter für Beteiligte bei gleichem Interesse |
+| § 19 | Gemeinsame Vorschriften für Vertreter bei gleichförmigen Eingaben und bei gleichem Interesse |
+| § 20 | Ausgeschlossene Personen |
+| § 21 | Besorgnis der Befangenheit |
+| § 22 | Beginn des Verfahrens |
+| § 23 | Amtssprache |
+| § 24 | Untersuchungsgrundsatz |
+| § 25 | Beratung, Auskunft, frühe Öffentlichkeitsbeteiligung |
+| § 26 | Beweismittel |
+| § 27 | Versicherung an Eides statt |
+| § 27a | Bekanntmachung im Internet |
+| § 27b | Auslegung von Dokumenten |
+| § 27c | Erörterung mit Verfahrensbeteiligten oder der Öffentlichkeit |
+| § 28 | Anhörung Beteiligter |
+| § 29 | Akteneinsicht durch Beteiligte |
+| § 30 | Geheimhaltung |
+
+Abschnitt 2 Fristen, Termine, Wiedereinsetzung
+
+| § 31 | Fristen und Termine |
+| --- | --- |
+| § 32 | Wiedereinsetzung in den vorigen Stand |
+
+Abschnitt 3 Amtliche Beglaubigung
+
+| § 33 | Beglaubigung von Dokumenten |
+| --- | --- |
+| § 34 | Beglaubigung von Unterschriften |
+
+Teil III Verwaltungsakt
+
+Abschnitt 1 Zustandekommen des Verwaltungsaktes
+
+| § 35 | Begriff des Verwaltungsaktes |
+| --- | --- |
+| § 35a | Vollständig automatisierter Erlass eines Verwaltungsaktes |
+| § 36 | Nebenbestimmungen zum Verwaltungsakt |
+| § 37 | Bestimmtheit und Form des Verwaltungsaktes; Rechtsbehelfsbelehrung |
+| § 38 | Zusicherung |
+| § 39 | Begründung des Verwaltungsaktes |
+| § 40 | Ermessen |
+| § 41 | Bekanntgabe des Verwaltungsaktes |
+| § 42 | Offenbare Unrichtigkeiten im Verwaltungsakt |
+| § 42a | Genehmigungsfiktion |
+
+Abschnitt 2 Bestandskraft des Verwaltungsaktes
+
+| § 43 | Wirksamkeit des Verwaltungsaktes |
+| --- | --- |
+| § 44 | Nichtigkeit des Verwaltungsaktes |
+| § 45 | Heilung von Verfahrens- und Formfehlern |
+| § 46 | Folgen von Verfahrens- und Formfehlern |
+| § 47 | Umdeutung eines fehlerhaften Verwaltungsaktes |
+| § 48 | Rücknahme eines rechtswidrigen Verwaltungsaktes |
+| § 49 | Widerruf eines rechtmäßigen Verwaltungsaktes |
+| § 49a | Erstattung, Verzinsung |
+| § 50 | Rücknahme und Widerruf im Rechtsbehelfsverfahren |
+| § 51 | Wiederaufgreifen des Verfahrens |
+| § 52 | Rückgabe von Urkunden und Sachen |
+
+Abschnitt 3 Verjährungsrechtliche Wirkungen des Verwaltungsaktes
+
+| § 53 | Hemmung der Verjährung durch Verwaltungsakt |
+| --- | --- |
+
+Teil IV Öffentlich-rechtlicher Vertrag
+
+| § 54 | Zulässigkeit des öffentlich-rechtlichen Vertrags |
+| --- | --- |
+| § 55 | Vergleichsvertrag |
+| § 56 | Austauschvertrag |
+| § 57 | Schriftform |
+| § 58 | Zustimmung von Dritten und Behörden |
+| § 59 | Nichtigkeit des öffentlich-rechtlichen Vertrags |
+| § 60 | Anpassung und Kündigung in besonderen Fällen |
+| § 61 | Unterwerfung unter die sofortige Vollstreckung |
+| § 62 | Ergänzende Anwendung von Vorschriften |
+
+Teil V Besondere Verfahrensarten
+
+Abschnitt 1 Förmliches Verwaltungsverfahren
+
+| § 63 | Anwendung der Vorschriften über das förmliche Verwaltungsverfahren |
+| --- | --- |
+| § 64 | Form des Antrags |
+| § 65 | Mitwirkung von Zeugen und Sachverständigen |
+| § 66 | Verpflichtung zur Anhörung von Beteiligten |
+| § 67 | Erfordernis der mündlichen Verhandlung |
+| § 68 | Verlauf der mündlichen Verhandlung |
+| § 69 | Entscheidung |
+| § 70 | Anfechtung der Entscheidung |
+| § 71 | Besondere Vorschriften für das förmliche Verfahren vor Ausschüssen |
+
+Abschnitt 1a Verfahren über eine einheitliche Stelle
+
+| § 71a | Anwendbarkeit |
+| --- | --- |
+| § 71b | Verfahren |
+| § 71c | Informationspflichten |
+| § 71d | Gegenseitige Unterstützung |
+| § 71e | Elektronisches Verfahren |
+
+Abschnitt 2 Planfeststellungsverfahren
+
+| § 72 | Anwendung der Vorschriften über das Planfeststellungsverfahren |
+| --- | --- |
+| § 72a | Einreichung des Plans und Ausgestaltung des Verfahrens |
+| § 73 | Anhörungsverfahren |
+| § 73a | Behördenbeteiligung |
+| § 73b | Erörterungstermin |
+| § 73c | Planänderung im Verfahren |
+| § 73d | Projektmanager |
+| § 74 | Planfeststellungsbeschluss |
+| § 74a | Plangenehmigung |
+| § 74b | Entfallen von Planfeststellung und Plangenehmigung |
+| § 75 | Rechtswirkungen der Planfeststellung |
+| § 75a | Außerkrafttreten des Plans |
+| § 76 | Planänderungen vor Fertigstellung des Vorhabens |
+| § 77 | Aufhebung des Planfeststellungsbeschlusses |
+| § 78 | Zusammentreffen mehrerer Vorhaben |
+
+Teil VI Rechtsbehelfsverfahren
+
+| § 79 | Rechtsbehelfe gegen Verwaltungsakte |
+| --- | --- |
+| § 80 | Erstattung von Kosten im Vorverfahren |
+
+Teil VII Ehrenamtliche Tätigkeit, Ausschüsse
+
+Abschnitt 1 Ehrenamtliche Tätigkeit
+
+| § 81 | Anwendung der Vorschriften über die ehrenamtliche Tätigkeit |
+| --- | --- |
+| § 82 | Pflicht zu ehrenamtlicher Tätigkeit |
+| § 83 | Ausübung ehrenamtlicher Tätigkeit |
+| § 84 | Verschwiegenheitspflicht |
+| § 85 | Entschädigung |
+| § 86 | Abberufung |
+| § 87 | Ordnungswidrigkeiten |
+
+Abschnitt 2 Ausschüsse
+
+| § 88 | Anwendung der Vorschriften über Ausschüsse |
+| --- | --- |
+| § 89 | Ordnung in den Sitzungen |
+| § 90 | Beschlussfähigkeit |
+| § 91 | Beschlussfassung |
+| § 92 | Wahlen durch Ausschüsse |
+| § 93 | Niederschrift |
+
+Teil VIII Schlussvorschriften
+
+| § 94 | Übertragung gemeindlicher Aufgaben |
+| --- | --- |
+| § 95 | Sonderregelung für Verteidigungsangelegenheiten |
+| § 96 | Überleitung von Verfahren |
+| § 97 | (weggefallen) |
+| § 98 | (weggefallen) |
+| § 99 | (weggefallen) |
+| § 100 | Landesgesetzliche Regelungen |
+| § 101 | Stadtstaatenklausel |
+| § 102 | Übergangsvorschrift zu § 53 |
+| § 102a | Übergangsregelung für die Durchführung von Verwaltungsverfahren |
+| § 102b | Übergangsvorschrift zu den §§ 72 bis 78 |
+| § 103 | (Inkrafttreten) |
 
 ## Abschnitt 1: Anwendungsbereich, örtliche Zuständigkeit, elektronische Kommunikation
 
@@ -17,6 +226,8 @@
 1. des Bundes, der bundesunmittelbaren Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts,
 
 2. der Länder, der Gemeinden und Gemeindeverbände, der sonstigen der Aufsicht des Landes unterstehenden juristischen Personen des öffentlichen Rechts, wenn sie Bundesrecht im Auftrag des Bundes ausführen,
+
+soweit nicht Rechtsvorschriften des Bundes inhaltsgleiche oder entgegenstehende Bestimmungen enthalten.
 
 (2) Dieses Gesetz gilt auch für die öffentlich-rechtliche Verwaltungstätigkeit der in Absatz 1 Nr. 2 bezeichneten Behörden, wenn die Länder Bundesrecht, das Gegenstände der ausschließlichen oder konkurrierenden Gesetzgebung des Bundes betrifft, als eigene Angelegenheit ausführen, soweit nicht Rechtsvorschriften des Bundes inhaltsgleiche oder entgegenstehende Bestimmungen enthalten. Für die Ausführung von Bundesgesetzen, die nach Inkrafttreten dieses Gesetzes erlassen werden, gilt dies nur, soweit die Bundesgesetze mit Zustimmung des Bundesrates dieses Gesetz für anwendbar erklären.
 
@@ -58,7 +269,11 @@
 
 2. in Angelegenheiten, die sich auf den Betrieb eines Unternehmens oder einer seiner Betriebsstätten, auf die Ausübung eines Berufs oder auf eine andere dauernde Tätigkeit beziehen, die Behörde, in deren Bezirk das Unternehmen oder die Betriebsstätte betrieben oder der Beruf oder die Tätigkeit ausgeübt wird oder werden soll;
 
-3. in anderen Angelegenheiten, diea)eine natürliche Person betreffen, die Behörde, in deren Bezirk die natürliche Person ihren gewöhnlichen Aufenthalt hat oder zuletzt hatte, b)eine juristische Person oder eine Vereinigung betreffen, die Behörde, in deren Bezirk die juristische Person oder die Vereinigung ihren Sitz hat oder zuletzt hatte; eine natürliche Person betreffen, die Behörde, in deren Bezirk die natürliche Person ihren gewöhnlichen Aufenthalt hat oder zuletzt hatte, eine juristische Person oder eine Vereinigung betreffen, die Behörde, in deren Bezirk die juristische Person oder die Vereinigung ihren Sitz hat oder zuletzt hatte;
+3. in anderen Angelegenheiten, die
+
+a) eine natürliche Person betreffen, die Behörde, in deren Bezirk die natürliche Person ihren gewöhnlichen Aufenthalt hat oder zuletzt hatte,
+
+b) eine juristische Person oder eine Vereinigung betreffen, die Behörde, in deren Bezirk die juristische Person oder die Vereinigung ihren Sitz hat oder zuletzt hatte;
 
 4. in Angelegenheiten, bei denen sich die Zuständigkeit nicht aus den Nummern 1 bis 3 ergibt, die Behörde, in deren Bezirk der Anlass für die Amtshandlung hervortritt.
 
@@ -78,9 +293,17 @@
 
 1. durch unmittelbare Abgabe der Erklärung in einem elektronischen Formular, das von der Behörde in einem Eingabegerät oder über öffentlich zugängliche Netze zur Verfügung gestellt wird; bei einer Eingabe über öffentlich zugängliche Netze muss ein elektronischer Identitätsnachweis nach § 18 des Personalausweisgesetzes, nach § 12 des eID-Karte-Gesetzes oder nach § 78 Absatz 5 des Aufenthaltsgesetzes erfolgen;
 
-2. durch Übermittlung einer von dem Erklärenden elektronisch signierten Erklärung an die Behörde a)aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;b)aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;c)aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;d)mit der Versandart nach § 5 Absatz 5 des De-Mail-Gesetzes; aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach; aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde; aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde; mit der Versandart nach § 5 Absatz 5 des De-Mail-Gesetzes;
+2. durch Übermittlung einer von dem Erklärenden elektronisch signierten Erklärung an die Behörde
 
-3. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, a)indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden;b)durch Versendung einer De-Mail-Nachricht nach § 5 Absatz 5 des De-Mail-Gesetzes, bei der die Bestätigung des akkreditierten Diensteanbieters die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lässt. indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden; durch Versendung einer De-Mail-Nachricht nach § 5 Absatz 5 des De-Mail-Gesetzes, bei der die Bestätigung des akkreditierten Diensteanbieters die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lässt.
+a) aus einem besonderen elektronischen Anwaltspostfach nach den §§ 31a und 31b der Bundesrechtsanwaltsordnung oder aus einem entsprechenden, auf gesetzlicher Grundlage errichteten elektronischen Postfach;
+
+b) aus einem elektronischen Postfach einer Behörde oder einer juristischen Person des öffentlichen Rechts, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
+
+c) aus einem elektronischen Postfach einer natürlichen oder juristischen Person oder einer sonstigen Vereinigung, das nach Durchführung eines Identifizierungsverfahrens nach den Regelungen der auf Grund des § 130a Absatz 2 Satz 2 der Zivilprozessordnung erlassenen Rechtsverordnung eingerichtet wurde;
+
+d) (weggefallen)
+
+3. bei elektronischen Verwaltungsakten oder sonstigen elektronischen Dokumenten der Behörde, indem diese mit dem qualifizierten elektronischen Siegel der Behörde versehen werden.
 
 (4) Ist ein der Behörde übermitteltes elektronisches Dokument für sie zur Bearbeitung nicht geeignet, teilt sie dies dem Absender unter Angabe der für sie geltenden technischen Rahmenbedingungen unverzüglich mit. Macht ein Empfänger geltend, er könne das von der Behörde übermittelte elektronische Dokument nicht bearbeiten, hat sie es ihm erneut in einem geeigneten elektronischen Format oder als Schriftstück zu übermitteln.
 
@@ -119,6 +342,8 @@
 1. sie hierzu aus rechtlichen Gründen nicht in der Lage ist;
 
 2. durch die Hilfeleistung dem Wohl des Bundes oder eines Landes erhebliche Nachteile bereitet würden.
+
+Die ersuchte Behörde ist insbesondere zur Vorlage von Urkunden oder Akten sowie zur Erteilung von Auskünften nicht verpflichtet, wenn die Vorgänge nach einem Gesetz oder ihrem Wesen nach geheim gehalten werden müssen.
 
 (3) Die ersuchte Behörde braucht Hilfe nicht zu leisten, wenn
 
@@ -300,8 +525,7 @@ Ein Beteiligter ohne Wohnsitz oder gewöhnlichen Aufenthalt, Sitz oder Geschäft
 
 (2) Die Vertretungsmacht erlischt, sobald der Vertreter oder der Vertretene dies der Behörde schriftlich erklärt; der Vertreter kann eine solche Erklärung nur hinsichtlich aller Vertretenen abgeben. Gibt der Vertretene eine solche Erklärung ab, so soll er der Behörde zugleich mitteilen, ob er seine Eingabe aufrechterhält und ob er einen Bevollmächtigten bestellt hat.
 
-### § 19 — Gemeinsame Vorschriften für Vertreter bei gleichförmigen
-Eingaben und bei gleichem Interesse
+### § 19 — Gemeinsame Vorschriften für Vertreter bei gleichförmigen Eingaben und bei gleichem Interesse
 
 (1) Der Vertreter hat die Interessen der Vertretenen sorgfältig wahrzunehmen. Er kann alle das Verwaltungsverfahren betreffenden Verfahrenshandlungen vornehmen. An Weisungen ist er nicht gebunden.
 
@@ -324,6 +548,8 @@ Eingaben und bei gleichem Interesse
 5. wer bei einem Beteiligten gegen Entgelt beschäftigt ist oder bei ihm als Mitglied des Vorstands, des Aufsichtsrates oder eines gleichartigen Organs tätig ist; dies gilt nicht für den, dessen Anstellungskörperschaft Beteiligte ist;
 
 6. wer außerhalb seiner amtlichen Eigenschaft in der Angelegenheit ein Gutachten abgegeben hat oder sonst tätig geworden ist.
+
+Dem Beteiligten steht gleich, wer durch die Tätigkeit oder durch die Entscheidung einen unmittelbaren Vorteil oder Nachteil erlangen kann. Dies gilt nicht, wenn der Vor- oder Nachteil nur darauf beruht, dass jemand einer Berufs- oder Bevölkerungsgruppe angehört, deren gemeinsame Interessen durch die Angelegenheit berührt werden.
 
 (2) Absatz 1 gilt nicht für Wahlen zu einer ehrenamtlichen Tätigkeit und für die Abberufung von ehrenamtlich Tätigen.
 
@@ -352,6 +578,16 @@ Eingaben und bei gleichem Interesse
 7. Geschwister der Eltern,
 
 8. Personen, die durch ein auf längere Dauer angelegtes Pflegeverhältnis mit häuslicher Gemeinschaft wie Eltern und Kind miteinander verbunden sind (Pflegeeltern und Pflegekinder).
+
+Angehörige sind die in Satz 1 aufgeführten Personen auch dann, wenn
+
+1. in den Fällen der Nummern 2, 3 und 6 die die Beziehung begründende Ehe nicht mehr besteht;
+
+1a. in den Fällen der Nummern 2a, 3 und 6a die die Beziehung begründende Lebenspartnerschaft nicht mehr besteht;
+
+2. in den Fällen der Nummern 3 bis 7 die Verwandtschaft oder Schwägerschaft durch Annahme als Kind erloschen ist;
+
+3. im Falle der Nummer 8 die häusliche Gemeinschaft nicht mehr besteht, sofern die Personen weiterhin wie Eltern und Kind miteinander verbunden sind.
 
 ### § 21 — Besorgnis der Befangenheit
 
@@ -423,29 +659,25 @@ Die Behörde entscheidet nach pflichtgemäßem Ermessen, ob und wann sie ein Ver
 
 ### § 27a — Bekanntmachung im Internet
 
-(1) Ist durch Rechtsvorschrift eine öffentliche oder ortsübliche Bekanntmachung angeordnet, so ist diese dadurch zu bewirken, dass der Inhalt der Bekanntmachung auch auf einer Internetseite der Behörde oder ihres Verwaltungsträgers zugänglich gemacht wird. Soweit durch Rechtsvorschrift nichts anderes bestimmt ist, ist für die Einhaltung einer vorgeschriebenen Frist die Zugänglichmachung im Internet nach Satz 1 maßgeblich.
+(1) Ist durch Rechtsvorschrift eine öffentliche oder ortsübliche Bekanntmachung angeordnet, erfolgt sie dadurch, dass der Inhalt der Bekanntmachung auf einer Internetseite der Behörde oder ihres Verwaltungsträgers veröffentlicht wird. Soweit durch Rechtsvorschrift nichts anderes bestimmt ist, ist für die Einhaltung einer vorgeschriebenen Frist die Veröffentlichung im Internet nach Satz 1 maßgeblich.
 
-(2) Absatz 1 gilt nicht, wenn eine Zugänglichmachung im Internet, insbesondere aus technischen Gründen, nicht möglich ist.
+(2) Ist eine Veröffentlichung im Internet insbesondere aus technischen Gründen, nicht möglich, bestimmt die Behörde eine andere Art der Bekanntmachung. Abweichend von Absatz 1 Satz 2 ist für die Einhaltung einer vorgeschriebenen Frist die Bekanntmachung auf diese Weise maßgeblich.
 
-### § 27b — Zugänglichmachung auszulegender Dokumente
+### § 27b — Auslegung von Dokumenten
 
-(1) Ist durch Rechtsvorschrift die Auslegung von Dokumenten zur Einsicht angeordnet, so ist sie dadurch zu bewirken, dass die Dokumente zugänglich gemacht werden
-
-1. auf einer Internetseite der für die Auslegung zuständigen Behörde oder ihres Verwaltungsträgers und
-
-2. auf mindestens eine andere Weise.
+(1) Ist durch Rechtsvorschrift die Auslegung von Dokumenten zur Einsicht angeordnet, erfolgt sie dadurch, dass die Dokumente über eine Internetseite der für die Auslegung zuständigen Behörde oder ihres Verwaltungsträgers veröffentlicht werden. Ist eine Veröffentlichung im Internet, insbesondere aus technischen Gründen, nicht möglich, bestimmt die Behörde eine andere Art der Auslegung.
 
 (2) In der Bekanntmachung der Auslegung sind anzugeben
 
 1. der Zeitraum der Auslegung,
 
-2. die Internetseite, auf der die Zugänglichmachung erfolgt, sowie
+2. die Internetseite, über die die Veröffentlichung erfolgt, sowie
 
-3. Art und Ort der anderen Zugangsmöglichkeit.
+3. im Fall des Absatzes 1 Satz 2 statt der Angaben nach Nummer 2 die Art und der Ort der anderen Auslegung.
 
 (3) Die Behörde kann verlangen, dass die Dokumente, die für die Auslegung einzureichen sind, in einem verkehrsüblichen elektronischen Format eingereicht werden.
 
-(4) Sind in den auszulegenden Dokumenten Geheimnisse nach § 30 enthalten, so ist derjenige, der diese Dokumente einreichen muss, verpflichtet,
+(4) Sind in den Dokumenten Geheimnisse nach § 30 enthalten, so ist derjenige, der diese Dokumente einreichen muss, verpflichtet,
 
 1. diese Geheimnisse zu kennzeichnen und
 
@@ -491,7 +723,13 @@ Die Behörde entscheidet nach pflichtgemäßem Ermessen, ob und wann sie ein Ver
 
 ### § 30 — Geheimhaltung
 
-Die Beteiligten haben Anspruch darauf, dass ihre Geheimnisse, insbesondere die zum persönlichen Lebensbereich gehörenden Geheimnisse sowie die Betriebs- und Geschäftsgeheimnisse, von der Behörde nicht unbefugt offenbart werden.
+Die Beteiligten haben Anspruch darauf, dass ihre Geheimnisse, insbesondere die zum persönlichen Lebensbereich gehörenden Geheimnisse sowie die Betriebs- und Geschäftsgeheimnisse und sonstige geheimhaltungsbedürftige Daten, die Teile einer Infrastruktur betreffen, die
+
+1. entweder durch Rechtsvorschrift als kritische Infrastruktur bestimmt worden sind oder
+
+2. besonders schutzbedürftig zur Wahrung der öffentlichen Sicherheit und für die Funktionsfähigkeit der Infrastruktur maßgeblich sind,
+
+von der Behörde nicht unbefugt offenbart werden.
 
 ## Abschnitt 2: Fristen, Termine, Wiedereinsetzung
 
@@ -549,13 +787,25 @@ Die Beteiligten haben Anspruch darauf, dass ihre Geheimnisse, insbesondere die z
 
 3. Ausdrucken elektronischer Dokumente,
 
-4. elektronischen Dokumenten,a)die zur Abbildung eines Schriftstücks hergestellt wurden,b)die ein anderes technisches Format als das Ausgangsdokument, das verbunden ist mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde, erhalten haben. die zur Abbildung eines Schriftstücks hergestellt wurden, die ein anderes technisches Format als das Ausgangsdokument, das verbunden ist mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde, erhalten haben.
+4. elektronischen Dokumenten,
+
+a) die zur Abbildung eines Schriftstücks hergestellt wurden,
+
+b) die ein anderes technisches Format als das Ausgangsdokument, das verbunden ist mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde, erhalten haben.
 
 (5) Der Beglaubigungsvermerk muss zusätzlich zu den Angaben nach Absatz 3 Satz 2 bei der Beglaubigung
 
-1. des Ausdrucks eines elektronischen Dokuments, das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde verbunden ist, die Feststellungen enthalten, a)wen die Signaturprüfung als Inhaber der Signatur ausweist oder welche Behörde die Signaturprüfung als Inhaber des Siegels ausweist,b)welchen Zeitpunkt die Signaturprüfung für die Anbringung der Signatur oder des Siegels ausweist undc)welche Zertifikate mit welchen Daten dieser Signatur oder diesem Siegel zu Grunde lagen; wen die Signaturprüfung als Inhaber der Signatur ausweist oder welche Behörde die Signaturprüfung als Inhaber des Siegels ausweist, welchen Zeitpunkt die Signaturprüfung für die Anbringung der Signatur oder des Siegels ausweist und welche Zertifikate mit welchen Daten dieser Signatur oder diesem Siegel zu Grunde lagen;
+1. des Ausdrucks eines elektronischen Dokuments, das mit einer qualifizierten elektronischen Signatur oder einem qualifizierten elektronischen Siegel einer Behörde verbunden ist, die Feststellungen enthalten,
+
+a) wen die Signaturprüfung als Inhaber der Signatur ausweist oder welche Behörde die Signaturprüfung als Inhaber des Siegels ausweist,
+
+b) welchen Zeitpunkt die Signaturprüfung für die Anbringung der Signatur oder des Siegels ausweist und
+
+c) welche Zertifikate mit welchen Daten dieser Signatur oder diesem Siegel zu Grunde lagen;
 
 2. eines elektronischen Dokuments den Namen des für die Beglaubigung zuständigen Bediensteten und die Bezeichnung der Behörde, die die Beglaubigung vornimmt, enthalten; die Unterschrift des für die Beglaubigung zuständigen Bediensteten und das Dienstsiegel nach Absatz 3 Satz 2 Nummer 4 werden durch eine dauerhaft überprüfbare qualifizierte elektronische Signatur oder durch ein dauerhaft überprüfbares qualifiziertes elektronisches Siegel der Behörde ersetzt.
+
+Wird ein elektronisches Dokument, das ein anderes technisches Format erhalten hat als das Ausgangsdokument, das mit einer qualifizierten elektronischen Signatur oder mit einem qualifizierten elektronischen Siegel einer Behörde verbunden ist, nach Satz 1 Nummer 2 beglaubigt, so muss der Beglaubigungsvermerk zusätzlich die Feststellungen nach Satz 1 Nummer 1 für das Ausgangsdokument enthalten.
 
 (6) Die nach Absatz 4 hergestellten Dokumente stehen, sofern sie beglaubigt sind, beglaubigten Abschriften gleich.
 
@@ -607,6 +857,12 @@ Ein Verwaltungsakt kann vollständig durch automatische Einrichtungen erlassen w
 
 3. einem Vorbehalt des Widerrufs
 
+oder verbunden werden mit
+
+4. einer Bestimmung, durch die dem Begünstigten ein Tun, Dulden oder Unterlassen vorgeschrieben wird (Auflage);
+
+5. einem Vorbehalt der nachträglichen Aufnahme, Änderung oder Ergänzung einer Auflage.
+
 (3) Eine Nebenbestimmung darf dem Zweck des Verwaltungsaktes nicht zuwiderlaufen.
 
 ### § 37 — Bestimmtheit und Form des Verwaltungsaktes; Rechtsbehelfsbelehrung
@@ -615,7 +871,7 @@ Ein Verwaltungsakt kann vollständig durch automatische Einrichtungen erlassen w
 
 (2) Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. Ein mündlicher Verwaltungsakt ist schriftlich oder elektronisch zu bestätigen, wenn hieran ein berechtigtes Interesse besteht und der Betroffene dies unverzüglich verlangt. Ein elektronischer Verwaltungsakt ist unter denselben Voraussetzungen schriftlich zu bestätigen; § 3a Absatz 2 und 3 findet insoweit keine Anwendung.
 
-(3) Ein schriftlicher oder elektronischer Verwaltungsakt muss die erlassende Behörde erkennen lassen und die Unterschrift oder die Namenswiedergabe des Behördenleiters, seines Vertreters oder seines Beauftragten enthalten. Wird für einen Verwaltungsakt, für den durch Rechtsvorschrift die Schriftform angeordnet ist, die elektronische Form verwendet, muss auch das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die erlassende Behörde erkennen lassen. Im Fall des § 3a Absatz 3 Nummer 3 Buchstabe b muss die Bestätigung nach § 5 Absatz 5 des De-Mail-Gesetzes die erlassende Behörde als Nutzer des De-Mail-Kontos erkennen lassen.
+(3) Ein schriftlicher oder elektronischer Verwaltungsakt muss die erlassende Behörde erkennen lassen und die Unterschrift oder die Namenswiedergabe des Behördenleiters, seines Vertreters oder seines Beauftragten enthalten. Wird für einen Verwaltungsakt, für den durch Rechtsvorschrift die Schriftform angeordnet ist, die elektronische Form verwendet, muss auch das der Signatur zugrunde liegende qualifizierte Zertifikat oder ein zugehöriges qualifiziertes Attributzertifikat die erlassende Behörde erkennen lassen.
 
 (4) Für einen Verwaltungsakt kann für die nach § 3a Absatz 2 erforderliche Signatur oder für das nach § 3a Absatz 3 Nummer 3 Buchstabe a erforderliche Siegel durch Rechtsvorschrift die dauerhafte Überprüfbarkeit vorgeschrieben werden.
 
@@ -678,6 +934,8 @@ Die Behörde kann Schreibfehler, Rechenfehler und ähnliche offenbare Unrichtigk
 (2) Die Frist nach Absatz 1 Satz 1 beträgt drei Monate, soweit durch Rechtsvorschrift nichts Abweichendes bestimmt ist. Die Frist beginnt mit Eingang der vollständigen Unterlagen. Sie kann einmal angemessen verlängert werden, wenn dies wegen der Schwierigkeit der Angelegenheit gerechtfertigt ist. Die Fristverlängerung ist zu begründen und rechtzeitig mitzuteilen.
 
 (3) Auf Verlangen ist demjenigen, dem der Verwaltungsakt nach § 41 Abs. 1 hätte bekannt gegeben werden müssen, der Eintritt der Genehmigungsfiktion schriftlich zu bescheinigen.
+
+> (+++ § 42a Abs. 2 Satz 2 bis 4: Zur Anwendung vgl. § 13 Abs. 3 Satz 3 MessEG +++) (+++ § 42a Abs. 2 Satz 2 bis 4: Zur Anwendung vgl. § 22 Abs. 2 Satz 2 EuPAG +++) (+++ § 42a Abs. 3: Zur Anwendung vgl. § 16b Abs. 8 u. 9 BImSchG +++)
 
 ## Abschnitt 2: Bestandskraft des Verwaltungsaktes
 
@@ -765,6 +1023,8 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 44 nichtig ist, kann nic
 
 3. die Rechtswidrigkeit des Verwaltungsaktes kannte oder infolge grober Fahrlässigkeit nicht kannte.
 
+In den Fällen des Satzes 3 wird der Verwaltungsakt in der Regel mit Wirkung für die Vergangenheit zurückgenommen.
+
 (3) Wird ein rechtswidriger Verwaltungsakt, der nicht unter Absatz 2 fällt, zurückgenommen, so hat die Behörde dem Betroffenen auf Antrag den Vermögensnachteil auszugleichen, den dieser dadurch erleidet, dass er auf den Bestand des Verwaltungsaktes vertraut hat, soweit sein Vertrauen unter Abwägung mit dem öffentlichen Interesse schutzwürdig ist. Absatz 2 Satz 3 ist anzuwenden. Der Vermögensnachteil ist jedoch nicht über den Betrag des Interesses hinaus zu ersetzen, das der Betroffene an dem Bestand des Verwaltungsaktes hat. Der auszugleichende Vermögensnachteil wird durch die Behörde festgesetzt. Der Anspruch kann nur innerhalb eines Jahres geltend gemacht werden; die Frist beginnt, sobald die Behörde den Betroffenen auf sie hingewiesen hat.
 
 (4) Erhält die Behörde von Tatsachen Kenntnis, welche die Rücknahme eines rechtswidrigen Verwaltungsaktes rechtfertigen, so ist die Rücknahme nur innerhalb eines Jahres seit dem Zeitpunkt der Kenntnisnahme zulässig. Dies gilt nicht im Falle des Absatzes 2 Satz 3 Nr. 1.
@@ -787,11 +1047,15 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 44 nichtig ist, kann nic
 
 5. um schwere Nachteile für das Gemeinwohl zu verhüten oder zu beseitigen.
 
+§ 48 Abs. 4 gilt entsprechend.
+
 (3) Ein rechtmäßiger Verwaltungsakt, der eine einmalige oder laufende Geldleistung oder teilbare Sachleistung zur Erfüllung eines bestimmten Zwecks gewährt oder hierfür Voraussetzung ist, kann, auch nachdem er unanfechtbar geworden ist, ganz oder teilweise auch mit Wirkung für die Vergangenheit widerrufen werden,
 
 1. wenn die Leistung nicht, nicht alsbald nach der Erbringung oder nicht mehr für den in dem Verwaltungsakt bestimmten Zweck verwendet wird;
 
 2. wenn mit dem Verwaltungsakt eine Auflage verbunden ist und der Begünstigte diese nicht oder nicht innerhalb einer ihm gesetzten Frist erfüllt hat.
+
+§ 48 Abs. 4 gilt entsprechend.
 
 (4) Der widerrufene Verwaltungsakt wird mit dem Wirksamwerden des Widerrufs unwirksam, wenn die Behörde keinen anderen Zeitpunkt bestimmt.
 
@@ -835,8 +1099,7 @@ Die Aufhebung eines Verwaltungsaktes, der nicht nach § 44 nichtig ist, kann nic
 
 Ist ein Verwaltungsakt unanfechtbar widerrufen oder zurückgenommen oder ist seine Wirksamkeit aus einem anderen Grund nicht oder nicht mehr gegeben, so kann die Behörde die auf Grund dieses Verwaltungsaktes erteilten Urkunden oder Sachen, die zum Nachweis der Rechte aus dem Verwaltungsakt oder zu deren Ausübung bestimmt sind, zurückfordern. Der Inhaber und, sofern er nicht der Besitzer ist, auch der Besitzer dieser Urkunden oder Sachen sind zu ihrer Herausgabe verpflichtet. Der Inhaber oder der Besitzer kann jedoch verlangen, dass ihm die Urkunden oder Sachen wieder ausgehändigt werden, nachdem sie von der Behörde als ungültig gekennzeichnet sind; dies gilt nicht bei Sachen, bei denen eine solche Kennzeichnung nicht oder nicht mit der erforderlichen Offensichtlichkeit oder Dauerhaftigkeit möglich ist.
 
-## Abschnitt 3: Verjährungsrechtliche Wirkungen
-des Verwaltungsaktes
+## Abschnitt 3: Verjährungsrechtliche Wirkungen des Verwaltungsaktes
 
 ### § 53 — Hemmung der Verjährung durch Verwaltungsakt
 
@@ -904,8 +1167,7 @@ Soweit sich aus den §§ 54 bis 61 nichts Abweichendes ergibt, gelten die übrig
 
 ## Abschnitt 1: Förmliches Verwaltungsverfahren
 
-### § 63 — Anwendung der Vorschriften über das förmliche
-Verwaltungsverfahren
+### § 63 — Anwendung der Vorschriften über das förmliche Verwaltungsverfahren
 
 (1) Das förmliche Verwaltungsverfahren nach diesem Gesetz findet statt, wenn es durch Rechtsvorschrift angeordnet ist.
 
@@ -973,11 +1235,13 @@ Setzt das förmliche Verwaltungsverfahren einen Antrag voraus, so ist er schrift
 
 5. das Ergebnis eines Augenscheines.
 
+Die Niederschrift ist von dem Verhandlungsleiter und, soweit ein Schriftführer hinzugezogen worden ist, auch von diesem zu unterzeichnen. Der Aufnahme in die Verhandlungsniederschrift steht die Aufnahme in eine Schrift gleich, die ihr als Anlage beigefügt und als solche bezeichnet ist; auf die Anlage ist in der Verhandlungsniederschrift hinzuweisen.
+
 ### § 69 — Entscheidung
 
 (1) Die Behörde entscheidet unter Würdigung des Gesamtergebnisses des Verfahrens.
 
-(2) Verwaltungsakte, die das förmliche Verfahren abschließen, sind schriftlich zu erlassen, schriftlich zu begründen und den Beteiligten zuzustellen; in den Fällen des § 39 Abs. 2 Nr. 1 und 3 bedarf es einer Begründung nicht. Ein elektronischer Verwaltungsakt nach Satz 1 ist mit einer dauerhaft überprüfbaren qualifizierten elektronischen Signatur zu versehen. Sind mehr als 50 Zustellungen vorzunehmen, so können sie durch öffentliche Bekanntmachung ersetzt werden. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass der verfügende Teil des Verwaltungsaktes und die Rechtsbehelfsbelehrung im amtlichen Veröffentlichungsblatt der Behörde und außerdem in örtlichen Tageszeitungen bekannt gemacht werden, die in dem Bereich verbreitet sind, in dem sich die Entscheidung voraussichtlich auswirken wird. Der Verwaltungsakt gilt mit dem Tage als zugestellt, an dem seit dem Tage der Bekanntmachung in dem amtlichen Veröffentlichungsblatt zwei Wochen verstrichen sind; hierauf ist in der Bekanntmachung hinzuweisen. Nach der öffentlichen Bekanntmachung kann der Verwaltungsakt bis zum Ablauf der Rechtsbehelfsfrist von den Beteiligten schriftlich oder elektronisch angefordert werden; hierauf ist in der Bekanntmachung gleichfalls hinzuweisen.
+(2) Verwaltungsakte, die das förmliche Verfahren abschließen, sind schriftlich zu erlassen, schriftlich zu begründen und den Beteiligten zuzustellen; in den Fällen des § 39 Abs. 2 Nr. 1 und 3 bedarf es einer Begründung nicht. Ein elektronischer Verwaltungsakt nach Satz 1 ist mit einer dauerhaft überprüfbaren qualifizierten elektronischen Signatur oder mit dem qualifizierten elektronischen Siegel der Behörde zu versehen. Sind mehr als 50 Zustellungen vorzunehmen, so können sie durch öffentliche Bekanntmachung ersetzt werden. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass der verfügende Teil des Verwaltungsaktes und die Rechtsbehelfsbelehrung im amtlichen Veröffentlichungsblatt der Behörde und außerdem in örtlichen Tageszeitungen bekannt gemacht werden, die in dem Bereich verbreitet sind, in dem sich die Entscheidung voraussichtlich auswirken wird. Der Verwaltungsakt gilt mit dem Tage als zugestellt, an dem seit dem Tage der Bekanntmachung in dem amtlichen Veröffentlichungsblatt zwei Wochen verstrichen sind; hierauf ist in der Bekanntmachung hinzuweisen. Nach der öffentlichen Bekanntmachung kann der Verwaltungsakt bis zum Ablauf der Rechtsbehelfsfrist von den Beteiligten schriftlich oder elektronisch angefordert werden; hierauf ist in der Bekanntmachung gleichfalls hinzuweisen.
 
 (3) Wird das förmliche Verwaltungsverfahren auf andere Weise abgeschlossen, so sind die Beteiligten hiervon zu benachrichtigen. Sind mehr als 50 Benachrichtigungen vorzunehmen, so können sie durch öffentliche Bekanntmachung ersetzt werden; Absatz 2 Satz 4 gilt entsprechend.
 
@@ -985,8 +1249,7 @@ Setzt das förmliche Verwaltungsverfahren einen Antrag voraus, so ist er schrift
 
 Vor Erhebung einer verwaltungsgerichtlichen Klage, die einen im förmlichen Verwaltungsverfahren erlassenen Verwaltungsakt zum Gegenstand hat, bedarf es keiner Nachprüfung in einem Vorverfahren.
 
-### § 71 — Besondere Vorschriften für das förmliche Verfahren vor
-Ausschüssen
+### § 71 — Besondere Vorschriften für das förmliche Verfahren vor Ausschüssen
 
 (1) Findet das förmliche Verwaltungsverfahren vor einem Ausschuss (§ 88) statt, so hat jedes Mitglied das Recht, sachdienliche Fragen zu stellen. Wird eine Frage von einem Beteiligten beanstandet, so entscheidet der Ausschuss über ihre Zulässigkeit.
 
@@ -1036,79 +1299,175 @@ Das Verfahren nach diesem Abschnitt wird auf Verlangen in elektronischer Form ab
 
 (1) Ist ein Planfeststellungsverfahren durch Rechtsvorschrift angeordnet, so gelten hierfür die §§ 73 bis 78 und, soweit sich aus ihnen nichts Abweichendes ergibt, die übrigen Vorschriften dieses Gesetzes; die §§ 51 und 71a bis 71e sind nicht anzuwenden, § 29 ist mit der Maßgabe anzuwenden, dass Akteneinsicht nach pflichtgemäßem Ermessen zu gewähren ist.
 
-(2) Die Mitteilung nach § 17 Abs. 2 Satz 2 und die Aufforderung nach § 17 Abs. 4 Satz 2 sind im Planfeststellungsverfahren öffentlich bekannt zu machen. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass die Behörde die Mitteilung oder die Aufforderung in ihrem amtlichen Veröffentlichungsblatt und außerdem in örtlichen Tageszeitungen, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird, bekannt macht.
+(2) Die Mitteilung nach § 17 Absatz 2 Satz 2 und die Aufforderung nach § 17 Absatz 4 Satz 2 sind im Planfeststellungsverfahren öffentlich bekannt zu machen.
+
+### § 72a — Einreichung des Plans und Ausgestaltung des Verfahrens
+
+(1) Der Träger des Vorhabens hat den vollständigen Plan bei der Planfeststellungsbehörde elektronisch einzureichen. Der Plan besteht aus den Zeichnungen und Erläuterungen, die das Vorhaben, seinen Anlass und die von dem Vorhaben betroffenen Grundstücke und Anlagen erkennen lassen. Die Anforderungen an den Geheim- und Sabotageschutz sind zu beachten. Die Planfeststellungsbehörde prüft innerhalb eines Monats nach Einreichung des Plans, ob die Planunterlagen vollständig sind. Sind die Planunterlagen unvollständig oder enthalten sie offensichtliche Unrichtigkeiten, wirkt die Planfeststellungsbehörde unverzüglich beim Träger des Vorhabens auf eine Ergänzung oder Berichtigung hin.
+
+(2) Die Planfeststellungsbehörde soll festlegen, dass der Plan über eine von ihr oder ihrem Verwaltungsträger zur Verfügung gestelltes Verwaltungsportal einzureichen ist und dieses Grundlage für die durchzuführende Behördenbeteiligung, das durchzuführende Anhörungsverfahren und die weiteren durchzuführenden Verfahrensschritte zwischen den Beteiligten ist.
+
+(3) Die Planfeststellungsbehörde bestimmt die technischen Anforderungen an den elektronischen Austausch und an das Verwaltungsportal, sowie die Art und den Umfang der einzureichenden Dokumente.
+
+(4) Ist die in den Vorschriften dieses Abschnitts vorgesehene elektronische Durchführung des Planfeststellungsverfahrens aus technischen Gründen nicht möglich, bestimmt die Planfeststellungsbehörde das weitere Vorgehen.
 
 ### § 73 — Anhörungsverfahren
 
-(1) Der Träger des Vorhabens hat den Plan der Anhörungsbehörde zur Durchführung des Anhörungsverfahrens einzureichen. Der Plan besteht aus den Zeichnungen und Erläuterungen, die das Vorhaben, seinen Anlass und die von dem Vorhaben betroffenen Grundstücke und Anlagen erkennen lassen.
+(1) Die Planfeststellungsbehörde legt den vollständigen Plan innerhalb von drei Wochen nach Zugang und für die Dauer von einem Monat zur Einsicht aus. Auf Verlangen eines Betroffenen, das während der Dauer der Auslegung an die Planfeststellungsbehörde zu richten ist, wird diesem eine andere, leicht zu erreichende Zugangsmöglichkeit zur Verfügung gestellt. Auf eine Auslegung kann verzichtet werden, wenn der Kreis der Betroffenen und die Vereinigungen nach Absatz 2 Satz 1 Nummer 2 bekannt sind und ihnen innerhalb einer angemessenen Frist Gelegenheit gegeben wird, den Plan einzusehen; Satz 2 gilt entsprechend.
 
-(2) Innerhalb eines Monats nach Zugang des vollständigen Plans fordert die Anhörungsbehörde die Behörden, deren Aufgabenbereich durch das Vorhaben berührt wird, zur Stellungnahme auf und veranlasst, dass der Plan in den Gemeinden, in denen sich das Vorhaben voraussichtlich auswirken wird, nach § 27b ausgelegt wird.
+(2) Bei der Planfeststellungsbehörde können bis zu sechs Wochen ab der Auslegung des Plans Einwendungen gegen den Plan elektronisch erhoben oder Stellungnahmen elektronisch abgegeben werden durch
 
-(3) Die Gemeinden nach Absatz 2 haben den Plan innerhalb von drei Wochen nach Zugang für die Dauer eines Monats zur Einsicht auszulegen. Die Anhörungsbehörde bestimmt, in welcher der Gemeinden nach Absatz 2 eine andere Zugangsmöglichkeit nach § 27b Absatz 1 Satz 1 Nummer 2 zur Verfügung zu stellen ist und legt im Benehmen mit der jeweiligen Gemeinde die Zugangsmöglichkeit fest. Auf eine Auslegung kann verzichtet werden, wenn der Kreis der Betroffenen und die Vereinigungen nach Absatz 4 Satz 5 bekannt sind und ihnen innerhalb angemessener Frist Gelegenheit gegeben wird, den Plan einzusehen.
+1. Betroffene einschließlich Träger öffentlicher Belange und
 
-(3a) Die Behörden nach Absatz 2 haben ihre Stellungnahme innerhalb einer von der Anhörungsbehörde zu setzenden Frist abzugeben, die drei Monate nicht überschreiten darf. Stellungnahmen, die nach Ablauf der Frist nach Satz 1 eingehen, sind zu berücksichtigen, wenn der Planfeststellungsbehörde die vorgebrachten Belange bekannt sind oder hätten bekannt sein müssen oder für die Rechtmäßigkeit der Entscheidung von Bedeutung sind; im Übrigen können sie berücksichtigt werden.
+2. Vereinigungen, die auf Grund einer Anerkennung nach anderen Rechtsvorschriften befugt sind, Rechtsbehelfe nach der Verwaltungsgerichtsordnung gegen die Entscheidung nach § 74 einzulegen.
 
-(4) Jeder, dessen Belange durch das Vorhaben berührt werden, kann bis zwei Wochen nach Ablauf der Auslegungsfrist schriftlich oder zur Niederschrift bei der Anhörungsbehörde oder bei einer Gemeinde nach Absatz 2 Einwendungen gegen den Plan erheben. Im Falle des Absatzes 3 Satz 3 bestimmt die Anhörungsbehörde die Einwendungsfrist. Mit Ablauf der Einwendungsfrist sind alle Einwendungen ausgeschlossen, die nicht auf besonderen privatrechtlichen Titeln beruhen. Hierauf ist in der Bekanntmachung der Auslegung oder bei der Bekanntgabe der Einwendungsfrist hinzuweisen. Vereinigungen, die auf Grund einer Anerkennung nach anderen Rechtsvorschriften befugt sind, Rechtsbehelfe nach der Verwaltungsgerichtsordnung gegen die Entscheidung nach § 74 einzulegen, können innerhalb der Frist nach Satz 1 Stellungnahmen zu dem Plan abgeben. Die Sätze 2 bis 4 gelten entsprechend.
+Ist die elektronische Erhebung oder Abgabe im Einzelfall nicht zumutbar, stellt die Planfeststellungsbehörde auf Verlangen eine andere Möglichkeit zur Erhebung oder Abgabe zur Verfügung. Im Falle des Absatzes 1 Satz 3 bestimmt die Planfeststellungsbehörde eine angemessene Einwendungsfrist. Mit Ablauf der Einwendungsfrist sind alle Einwendungen oder Stellungnahmen ausgeschlossen, die nicht auf besonderen privatrechtlichen Titeln beruhen. Hierauf ist bei der Information über die Dauer der Einwendungsfrist nach Satz 3 hinzuweisen.
 
-(5) Die Gemeinden nach Absatz 2, in denen der Plan auszulegen ist, haben die Auslegung vorher ortsüblich bekannt zu machen. In der Bekanntmachung ist darauf hinzuweisen,
+(3) Die Planfeststellungsbehörde macht die Auslegung des Plans vorher öffentlich bekannt. In der Bekanntmachung weist sie darauf hin, dass
 
-1. wo und in welchem Zeitraum der Plan zur Einsicht ausgelegt ist;
+1. etwaige Einwendungen von Betroffenen bei der Planfeststellungsbehörde innerhalb der Einwendungsfrist elektronisch zu erheben sind,
 
-2. dass etwaige Einwendungen oder Stellungnahmen von Vereinigungen nach Absatz 4 Satz 5 bei den in der Bekanntmachung zu bezeichnenden Stellen innerhalb der Einwendungsfrist vorzubringen sind;
+2. Stellungnahmen von Vereinigungen nach Absatz 2 Satz 1 Nummer 2 bei der Planfeststellungsbehörde innerhalb der Einwendungsfrist elektronisch abzugeben sind,
 
-3. dass bei Ausbleiben eines Beteiligten in dem Erörterungstermin auch ohne ihn verhandelt werden kann;
+3. im Falle der Unzumutbarkeit einer elektronischen Erhebung oder Abgabe im Einzelfall auf Verlangen eine andere Weise zur Verfügung gestellt wird,
 
-4. dassa)die Personen, die Einwendungen erhoben haben, oder die Vereinigungen, die Stellungnahmen abgegeben haben, von dem Erörterungstermin durch öffentliche Bekanntmachung benachrichtigt werden können,b)die Zustellung der Entscheidung über die Einwendungen durch öffentliche Bekanntmachung ersetzt werden kann, die Personen, die Einwendungen erhoben haben, oder die Vereinigungen, die Stellungnahmen abgegeben haben, von dem Erörterungstermin durch öffentliche Bekanntmachung benachrichtigt werden können, die Zustellung der Entscheidung über die Einwendungen durch öffentliche Bekanntmachung ersetzt werden kann, wenn mehr als 50 Benachrichtigungen oder Zustellungen vorzunehmen sind.
+4. mit Ablauf der Einwendungsfrist alle Einwendungen ausgeschlossen sind, die nicht auf besonderen privatrechtlichen Titeln beruhen,
 
-(6) Nach Ablauf der Einwendungsfrist hat die Anhörungsbehörde die rechtzeitig gegen den Plan erhobenen Einwendungen, die rechtzeitig abgegebenen Stellungnahmen von Vereinigungen nach Absatz 4 Satz 5 sowie die Stellungnahmen der Behörden zu dem Plan mit dem Träger des Vorhabens, den Behörden, den Betroffenen sowie denjenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, zu erörtern. Der Erörterungstermin ist mindestens eine Woche vorher ortsüblich bekannt zu machen. Die Behörden, der Träger des Vorhabens und diejenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, sind von dem Erörterungstermin zu benachrichtigen. Sind außer der Benachrichtigung der Behörden und des Trägers des Vorhabens mehr als 50 Benachrichtigungen vorzunehmen, so können diese Benachrichtigungen durch öffentliche Bekanntmachung ersetzt werden. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass abweichend von Satz 2 der Erörterungstermin im amtlichen Veröffentlichungsblatt der Anhörungsbehörde und außerdem in örtlichen Tageszeitungen bekannt gemacht wird, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird; maßgebend für die Frist nach Satz 2 ist die Bekanntgabe im amtlichen Veröffentlichungsblatt. Im Übrigen gelten für die Erörterung die Vorschriften über die mündliche Verhandlung im förmlichen Verwaltungsverfahren (§ 67 Abs. 1 Satz 3, Abs. 2 Nr. 1 und 4 und Abs. 3, § 68) entsprechend. Die Anhörungsbehörde schließt die Erörterung innerhalb von drei Monaten nach Ablauf der Einwendungsfrist ab.
+5. bei Ausbleiben eines Beteiligten in einem Erörterungstermin auch ohne ihn verhandelt werden kann,
 
-(7) Abweichend von den Vorschriften des Absatzes 6 Satz 2 bis 5 kann der Erörterungstermin bereits in der Bekanntmachung nach Absatz 5 Satz 2 bestimmt werden.
+6. die Personen, die Einwendungen erhoben haben, oder die Vereinigungen, die Stellungnahmen abgegeben haben, von dem Erörterungstermin durch Information auf der Internetseite der Planfeststellungsbehörde benachrichtigt werden können,
 
-(8) Soll ein ausgelegter Plan geändert werden und werden dadurch der Aufgabenbereich einer Behörde oder einer Vereinigung nach Absatz 4 Satz 5 oder Belange Dritter erstmals oder stärker als bisher berührt, so ist diesen die Änderung mitzuteilen und ihnen Gelegenheit zu Stellungnahmen und Einwendungen innerhalb von zwei Wochen zu geben; Absatz 4 Satz 3 bis 6 gilt entsprechend. Wird sich die Änderung voraussichtlich auf das Gebiet einer anderen Gemeinde auswirken, so ist der geänderte Plan in dieser Gemeinde auszulegen; die Absätze 2 bis 6 gelten entsprechend.
+7. die Zustellung der Entscheidung über die Einwendungen und Stellungnahmen auch durch die Veröffentlichung auf der Internetseite der Planfeststellungsbehörde oder ihres Verwaltungsträgers erfolgen kann, und
 
-(9) Die Anhörungsbehörde gibt zum Ergebnis des Anhörungsverfahrens eine Stellungnahme ab und leitet diese der Planfeststellungsbehörde innerhalb eines Monats nach Abschluss der Erörterung mit dem Plan, den Stellungnahmen der Behörden und der Vereinigungen nach Absatz 4 Satz 5 sowie den nicht erledigten Einwendungen zu.
+8. während der Dauer der Anhörung einem Betroffenen auf dessen Verlangen eine leicht zu erreichende Zugangsmöglichkeit von der Planfeststellungsbehörde zur Verfügung gestellt wird.
+
+(4) Die Durchführung informeller Beteiligungsformate ist möglich. Diese Beteiligungsformate sind von dem Planfeststellungsverfahren unabhängig und dürfen sein Ergebnis nicht vorwegnehmen.
 
 > (+++ § 73 Abs. 6 Satz 2 bis 4: zur Geltung vgl. § 5 Abs. 3 Satz 2 PlanSiG +++)
 
-### § 74 — Planfeststellungsbeschluss, Plangenehmigung
+### § 73a — Behördenbeteiligung
 
-(1) Die Planfeststellungsbehörde stellt den Plan fest (Planfeststellungsbeschluss). Die Vorschriften über die Entscheidung und die Anfechtung der Entscheidung im förmlichen Verwaltungsverfahren (§§ 69 und 70) sind anzuwenden.
+(1) Mit Auslegung des Plans fordert die Planfeststellungsbehörde die Behörden, deren Aufgabenbereich durch das Vorhaben berührt wird, elektronisch zur Stellungnahme auf.
 
-(2) Im Planfeststellungsbeschluss entscheidet die Planfeststellungsbehörde über die Einwendungen, über die bei der Erörterung vor der Anhörungsbehörde keine Einigung erzielt worden ist. Sie hat dem Träger des Vorhabens Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen aufzuerlegen, die zum Wohl der Allgemeinheit oder zur Vermeidung nachteiliger Wirkungen auf Rechte anderer erforderlich sind. Sind solche Vorkehrungen oder Anlagen untunlich oder mit dem Vorhaben unvereinbar, so hat der Betroffene Anspruch auf angemessene Entschädigung in Geld.
+(2) Die Behörden haben ihre Stellungnahme innerhalb einer von der Planfeststellungsbehörde festzusetzenden Frist elektronisch abzugeben. Die Frist darf drei Monate nicht überschreiten. Stellungnahmen, die nach Ablauf der Frist nach Satz 1 eingehen, sind zu berücksichtigen, wenn der Planfeststellungsbehörde die vorgebrachten Belange bekannt sind oder hätten bekannt sein müssen oder sie für die Rechtmäßigkeit der Entscheidung von Bedeutung sind. Im Übrigen können sie berücksichtigt werden.
+
+(3) Eine in mehreren Aufgabenbereichen betroffene Behörde hat eine inhaltlich einheitliche Stellungnahme abzugeben.
+
+### § 73b — Erörterungstermin
+
+(1) Nach Ablauf der Einwendungsfrist kann die Planfeststellungsbehörde einen Erörterungstermin durchführen, sofern die erhobenen Einwendungen oder die abgegebenen Stellungnahmen hierzu Anlass geben. Die Planfeststellungsbehörde schließt die Erörterung innerhalb von drei Monaten nach Ablauf der Einwendungsfrist und Behördenbeteiligung ab.
+
+(2) Die Planfeststellungsbehörde macht einen Erörterungstermin mindestens eine Woche vorher öffentlich bekannt. Die Bekanntmachung über die Durchführung eines Erörterungstermins kann mit der Bekanntmachung nach § 73 Absatz 3 Satz 1 verbunden werden.
+
+(3) Gegenstand eines Erörterungstermins sind die rechtzeitig gegen den Plan erhobenen Einwendungen von Betroffenen nach § 73 Absatz 2 Satz 1 Nummer 1, die rechtzeitig abgegebenen Stellungnahmen von Vereinigungen nach § 73 Absatz 2 Satz 1 Nummer 2 sowie die Stellungnahmen der Behörden nach § 73a zu dem Plan. Vorbehaltlich einer abweichenden Bestimmung der Planfeststellungsbehörde sind zur Teilnahme am Erörterungstermin berechtigt:
+
+1. der Träger des Vorhabens,
+
+2. die Behörden nach § 73a,
+
+3. die Betroffenen sowie
+
+4. diejenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben.
+
+(4) Die Planfeststellungsbehörde kann die Erörterung ganz oder teilweise durch digitale Formate nach § 27c ersetzen. § 27c Absatz 1 Nummer 2 ist mit der Maßgabe anzuwenden, dass der Erörterungstermin auch ohne Einwilligung der zur Teilnahme Berechtigten durch eine Video- oder Telefonkonferenz ersetzt werden kann. Die Planfeststellungsbehörde informiert im Falle des Satzes 2 auf ihrer Internetseite über Art, Umfang und Nutzung der digitalen Formate.
+
+(5) Im Übrigen gelten für eine Erörterung die Vorschriften über die mündliche Verhandlung im förmlichen Verwaltungsverfahren (§ 67 Absatz 2 Nummer 1 und 4 und Absatz 3 sowie § 68) entsprechend mit Ausnahme von § 68 Absatz 4 Satz 3.
+
+### § 73c — Planänderung im Verfahren
+
+(1) Soll ein ausgelegter Plan geändert werden und werden dadurch der Aufgabenbereich einer Behörde oder einer Vereinigung nach § 73 Absatz 2 Satz 1 Nummer 2 oder Belange Dritter erstmals oder stärker als bisher berührt, so ist diesen die Änderung mitzuteilen und ihnen Gelegenheit zu elektronischen Stellungnahmen und Einwendungen innerhalb von zwei Wochen zu geben. Diese Mitteilung hat elektronisch zu erfolgen, soweit entsprechende Adressen bekannt sind. § 73 Absatz 2 Satz 2, 4 und 5 gilt entsprechend.
+
+(2) Wird sich die Änderung voraussichtlich auf das Gebiet einer anderen Gemeinde auswirken, gelten die §§ 73 bis 73b mit der Maßgabe, dass von einer Erörterung oder deren Ersatz durch digitale Formate im Sinne des § 73b abgesehen werden soll.
+
+### § 73d — Projektmanager
+
+Die Planfeststellungsbehörde kann auf Vorschlag oder mit Zustimmung des Trägers des Vorhabens einen Dritten mit der Vorbereitung und Durchführung von Verfahrensschritten beauftragen, insbesondere
+
+1. der Erstellung von Verfahrensleitplänen unter Bestimmung von Verfahrensabschnitten und Zwischenterminen,
+
+2. dem Qualitätsmanagement der Anträge und Unterlagen der Vorhabenträger,
+
+3. der Fristenkontrolle,
+
+4. der Koordinierung von erforderlichen Sachverständigengutachten,
+
+5. dem Entwurf eines Anhörungsberichts,
+
+6. der ersten Auswertung der eingereichten Stellungnahmen,
+
+7. der organisatorischen Vorbereitung eines Erörterungstermins und
+
+8. der Leitung eines Erörterungstermins,
+
+9. dem Entwurf von Entscheidungen,
+
+10. der Koordinierung der Enteignungs- und Entschädigungsverfahren.
+
+Die Entscheidung über den Antrag auf Planfeststellung oder Plangenehmigung verbleibt bei der Planfeststellungsbehörde.
+
+### § 74 — Planfeststellungsbeschluss
+
+(1) Die Planfeststellungsbehörde stellt den Plan fest (Planfeststellungsbeschluss). Maßgeblich ist auf entsprechendes Verlangen des Trägers des Vorhabens die Sach- und Rechtslage zum Zeitpunkt des Schlusses der Erörterung nach § 73b Absatz 1 oder falls eine Erörterung nicht stattfindet, der Zeitpunkt sechs Monate nach Ablauf der Einwendungsfrist, soweit durch Rechtsvorschrift nicht etwas anderes bestimmt ist. Dies gilt nicht, wenn der Stichtag nach Satz 2 länger als zwölf Monate zurückliegt oder die Planung nach § 73c geändert wurde. Die Vorschriften über die Entscheidung und die Anfechtung der Entscheidung im förmlichen Verwaltungsverfahren (§ 69 Absatz 1 und § 70) sind anzuwenden. Der Planfeststellungsbeschluss soll in elektronischer Form ergehen; § 69 Absatz 2 Satz 2 gilt entsprechend.
+
+(2) Im Planfeststellungsbeschluss entscheidet die Planfeststellungsbehörde über die Einwendungen und Stellungnahmen, über die keine Einigung erzielt worden ist; nicht beachtliche Belange können zusammenfassend dargestellt werden. Sie hat dem Träger des Vorhabens Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen aufzuerlegen, die zum Wohl der Allgemeinheit oder zur Vermeidung nachteiliger Wirkungen auf Rechte anderer erforderlich sind. Sind solche Vorkehrungen oder Anlagen untunlich oder mit dem Vorhaben unvereinbar, so hat der Betroffene Anspruch auf angemessene Entschädigung in Geld.
 
 (3) Soweit eine abschließende Entscheidung noch nicht möglich ist, ist diese im Planfeststellungsbeschluss vorzubehalten; dem Träger des Vorhabens ist dabei aufzugeben, noch fehlende oder von der Planfeststellungsbehörde bestimmte Unterlagen rechtzeitig vorzulegen.
 
-(4) Der Planfeststellungsbeschluss ist dem Träger des Vorhabens, denjenigen, über deren Einwendungen entschieden worden ist, und den Vereinigungen, über deren Stellungnahmen entschieden worden ist, zuzustellen. Eine Ausfertigung des Beschlusses ist mit einer Rechtsbehelfsbelehrung und einer Ausfertigung des festgestellten Plans in den Gemeinden zwei Wochen zur Einsicht auszulegen; die Auslegung ist ortsüblich bekannt zu machen. Die Planfeststellungsbehörde bestimmt, in welcher Gemeinde eine andere Zugangsmöglichkeit nach § 27b Absatz 1 Satz 1 Nummer 2 zur Verfügung zu stellen ist und legt im Benehmen mit der jeweiligen Gemeinde die Zugangsmöglichkeit fest. Mit dem Ende der Auslegungsfrist gilt der Beschluss gegenüber den übrigen Betroffenen als zugestellt; darauf ist in der Bekanntmachung hinzuweisen.
+(4) Die Planfeststellungsbehörde legt den Beschluss mit einer Rechtsbehelfsbelehrung und dem festgestellten Plan für zwei Wochen zur Einsicht aus. Auf Verlangen eines Betroffenen, das bis zum Ablauf der Rechtsbehelfsfrist an die Planfeststellungsbehörde zu richten ist, wird diesem eine andere, leicht zu erreichende Zugangsmöglichkeit zur Verfügung gestellt. Mit dem Ende der Auslegungsfrist gilt der Beschluss dem Träger des Vorhabens, den Betroffenen, den Vereinigungen nach § 73 Absatz 2 Satz 1 Nummer 2 und denjenigen, die Einwendungen erhoben oder Stellungnahmen abgegeben haben, als zugestellt. Der Planfeststellungsbeschluss kann dem Träger des Vorhabens, denjenigen, über deren Einwendungen entschieden worden ist, und den Vereinigungen, über deren Stellungnahmen entschieden worden ist, auch zugestellt werden.
 
-(5) Sind außer an den Träger des Vorhabens mehr als 50 Zustellungen nach Absatz 4 vorzunehmen, so können diese Zustellungen durch öffentliche Bekanntmachung ersetzt werden. Die öffentliche Bekanntmachung wird dadurch bewirkt, dass der verfügende Teil des Planfeststellungsbeschlusses, die Rechtsbehelfsbelehrung und ein Hinweis auf die Auslegung nach Absatz 4 Satz 2 im amtlichen Veröffentlichungsblatt der zuständigen Behörde und außerdem in örtlichen Tageszeitungen bekannt gemacht werden, die in dem Bereich verbreitet sind, in dem sich das Vorhaben voraussichtlich auswirken wird; auf Auflagen ist hinzuweisen. Mit dem Ende der Auslegungsfrist gilt der Beschluss den Betroffenen und denjenigen gegenüber, die Einwendungen erhoben haben, als zugestellt; hierauf ist in der Bekanntmachung hinzuweisen. Nach der öffentlichen Bekanntmachung kann der Planfeststellungsbeschluss bis zum Ablauf der Rechtsbehelfsfrist von den Betroffenen und von denjenigen, die Einwendungen erhoben haben, schriftlich oder elektronisch angefordert werden; hierauf ist in der Bekanntmachung gleichfalls hinzuweisen.
+(5) Die Planfeststellungsbehörde macht die Auslegung des festgestellten Plans vorher öffentlich bekannt. In der Bekanntmachung weist sie darauf hin, dass
 
-(6) An Stelle eines Planfeststellungsbeschlusses kann eine Plangenehmigung erteilt werden, wenn
+1. auf Verlangen eines Betroffenen, das bis zum Ablauf der Rechtsbehelfsfrist an die Planfeststellungsbehörde zu richten ist, ihm eine andere, leicht zu erreichende Zugangsmöglichkeit zur Verfügung gestellt wird und
 
-1. Rechte anderer nicht oder nur unwesentlich beeinträchtigt werden oder die Betroffenen sich mit der Inanspruchnahme ihres Eigentums oder eines anderen Rechts schriftlich einverstanden erklärt haben,
+2. mit dem Ende der Auslegungsfrist der Beschluss dem Träger des Vorhabens, den Betroffenen, den Vereinigungen nach § 73 Absatz 2 Satz 1 Nummer 2 und denjenigen, die Einwendungen erhoben und Stellungnahmen abgegeben haben, als zugestellt gilt.
+
+(6) Die Planfeststellungsbehörde soll die Unterlagen nach Absatz 4 Satz 1 nach dem Ende der Auslegungsfrist mindestens bis zum Ende der Rechtsbehelfsfrist zur Information im Internet veröffentlichen.
+
+### § 74a — Plangenehmigung
+
+(1) Anstelle eines Planfeststellungsbeschlusses kann eine Plangenehmigung erteilt werden, wenn
+
+1. Rechte anderer nicht oder nur unwesentlich beeinträchtigt werden oder die Betroffenen sich mit der Inanspruchnahme ihres Eigentums oder eines anderen Rechts einverstanden erklärt haben,
 
 2. mit den Trägern öffentlicher Belange, deren Aufgabenbereich berührt wird, das Benehmen hergestellt worden ist und
 
-3. nicht andere Rechtsvorschriften eine Öffentlichkeitsbeteiligung vorschreiben, die den Anforderungen des § 73 Absatz 3 Satz 1 und Absatz 4 bis 7 entsprechen muss.
+3. nicht andere Rechtsvorschriften eine Öffentlichkeitsbeteiligung vorschreiben, die den Anforderungen des § 73 Absatz 1 Satz 1 und 2, Absatz 2 und 3 sowie des § 73b entsprechen muss.
 
-(7) Planfeststellung und Plangenehmigung entfallen in Fällen von unwesentlicher Bedeutung. Diese liegen vor, wenn
+(2) Auf die Erteilung einer Plangenehmigung sind die Vorschriften über das Planfeststellungsverfahren nicht anzuwenden. Die Plangenehmigung soll in elektronischer Form ergehen; § 69 Absatz 2 Satz 2 gilt entsprechend. Die Plangenehmigung ist dem Träger des Vorhabens, denjenigen, über deren Einwendungen entschieden worden ist, und den Vereinigungen, über deren Stellungnahmen entschieden worden ist, zuzustellen. Sind außer an den Träger des Vorhabens mehr als 50 Zustellungen vorzunehmen, so gilt § 74 Absatz 4 Satz 1 bis 3 und Absatz 5 entsprechend.
+
+(3) Die Plangenehmigung hat die Rechtswirkungen der Planfeststellung. Vor Erhebung einer verwaltungsgerichtlichen Klage bedarf es keiner Nachprüfung in einem Vorverfahren. § 75a Absatz 1 und 2 gilt entsprechend.
+
+(4) Abweichend von Absatz 1 Nummer 3 kann für ein Vorhaben, für das nach dem Gesetz über die Umweltverträglichkeitsprüfung eine Umweltverträglichkeitsprüfung durchzuführen ist, an Stelle eines Planfeststellungsbeschlusses eine Plangenehmigung erteilt werden. Die §§ 73 bis 73b gelten entsprechend mit Ausnahme von § 73 Absatz 2 Satz 4 und 5. Im Übrigen findet das Gesetz über die Umweltverträglichkeitsprüfung Anwendung.
+
+### § 74b — Entfallen von Planfeststellung und Plangenehmigung
+
+Planfeststellung und Plangenehmigung entfallen in Fällen von unwesentlicher Bedeutung. Diese liegen vor, wenn
 
 1. andere öffentliche Belange nicht berührt sind oder die erforderlichen behördlichen Entscheidungen vorliegen und sie dem Plan nicht entgegenstehen,
 
 2. Rechte anderer nicht beeinflusst werden oder mit den vom Plan Betroffenen entsprechende Vereinbarungen getroffen worden sind und
 
-3. nicht andere Rechtsvorschriften eine Öffentlichkeitsbeteiligung vorschreiben, die den Anforderungen des § 73 Absatz 3 Satz 1 und Absatz 4 bis 7 entsprechen muss.
+3. nicht andere Rechtsvorschriften eine Öffentlichkeitsbeteiligung vorschreiben, die den Anforderungen des § 73 Absatz 1 Satz 1 und 2, Absatz 2 und 3 und des § 73b entsprechen muss.
 
 ### § 75 — Rechtswirkungen der Planfeststellung
 
-(1) Durch die Planfeststellung wird die Zulässigkeit des Vorhabens einschließlich der notwendigen Folgemaßnahmen an anderen Anlagen im Hinblick auf alle von ihm berührten öffentlichen Belange festgestellt; neben der Planfeststellung sind andere behördliche Entscheidungen, insbesondere öffentlich-rechtliche Genehmigungen, Verleihungen, Erlaubnisse, Bewilligungen, Zustimmungen und Planfeststellungen nicht erforderlich. Durch die Planfeststellung werden alle öffentlich-rechtlichen Beziehungen zwischen dem Träger des Vorhabens und den durch den Plan Betroffenen rechtsgestaltend geregelt.
+(1) Durch die Planfeststellung wird die Zulässigkeit des Vorhabens einschließlich der notwendigen Folgemaßnahmen an anderen Anlagen im Hinblick auf alle von ihm berührten öffentlichen Belange festgestellt. Neben der Planfeststellung sind andere behördliche Entscheidungen, insbesondere öffentlich-rechtliche Genehmigungen, Verleihungen, Erlaubnisse, Bewilligungen, Zustimmungen und Planfeststellungen, nicht erforderlich. Durch die Planfeststellung werden alle öffentlich-rechtlichen Beziehungen zwischen dem Träger des Vorhabens und den durch den Plan Betroffenen rechtsgestaltend geregelt.
 
-(1a) Mängel bei der Abwägung der von dem Vorhaben berührten öffentlichen und privaten Belange sind nur erheblich, wenn sie offensichtlich und auf das Abwägungsergebnis von Einfluss gewesen sind. Erhebliche Mängel bei der Abwägung oder eine Verletzung von Verfahrens- oder Formvorschriften führen nur dann zur Aufhebung des Planfeststellungsbeschlusses oder der Plangenehmigung, wenn sie nicht durch Planergänzung oder durch ein ergänzendes Verfahren behoben werden können; die §§ 45 und 46 bleiben unberührt.
+(2) Mängel bei der Abwägung der von dem Vorhaben berührten öffentlichen und privaten Belange sind nur erheblich, wenn sie offensichtlich und auf das Abwägungsergebnis von Einfluss gewesen sind. Erhebliche Mängel bei der Abwägung oder eine Verletzung von Verfahrens- oder Formvorschriften führen nur dann zur Aufhebung des Planfeststellungsbeschlusses oder der Plangenehmigung, wenn sie nicht durch Planergänzung oder durch ein ergänzendes Verfahren behoben werden können. Die §§ 45 und 46 bleiben unberührt.
 
-(2) Ist der Planfeststellungsbeschluss unanfechtbar geworden, so sind Ansprüche auf Unterlassung des Vorhabens, auf Beseitigung oder Änderung der Anlagen oder auf Unterlassung ihrer Benutzung ausgeschlossen. Treten nicht voraussehbare Wirkungen des Vorhabens oder der dem festgestellten Plan entsprechenden Anlagen auf das Recht eines anderen erst nach Unanfechtbarkeit des Plans auf, so kann der Betroffene Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen verlangen, welche die nachteiligen Wirkungen ausschließen. Sie sind dem Träger des Vorhabens durch Beschluss der Planfeststellungsbehörde aufzuerlegen. Sind solche Vorkehrungen oder Anlagen untunlich oder mit dem Vorhaben unvereinbar, so richtet sich der Anspruch auf angemessene Entschädigung in Geld. Werden Vorkehrungen oder Anlagen im Sinne des Satzes 2 notwendig, weil nach Abschluss des Planfeststellungsverfahrens auf einem benachbarten Grundstück Veränderungen eingetreten sind, so hat die hierdurch entstehenden Kosten der Eigentümer des benachbarten Grundstücks zu tragen, es sei denn, dass die Veränderungen durch natürliche Ereignisse oder höhere Gewalt verursacht worden sind; Satz 4 ist nicht anzuwenden.
+(3) Wird eine Planergänzung oder ein ergänzendes Verfahren nach Absatz 2 erforderlich und unverzüglich betrieben, bleibt die Durchführung des Vorhabens zulässig, soweit es von der Planergänzung oder dem Ergebnis des ergänzenden Verfahrens offensichtlich nicht berührt ist.
 
-(3) Anträge, mit denen Ansprüche auf Herstellung von Einrichtungen oder auf angemessene Entschädigung nach Absatz 2 Satz 2 und 4 geltend gemacht werden, sind schriftlich an die Planfeststellungsbehörde zu richten. Sie sind nur innerhalb von drei Jahren nach dem Zeitpunkt zulässig, zu dem der Betroffene von den nachteiligen Wirkungen des dem unanfechtbar festgestellten Plan entsprechenden Vorhabens oder der Anlage Kenntnis erhalten hat; sie sind ausgeschlossen, wenn nach Herstellung des dem Plan entsprechenden Zustands 30 Jahre verstrichen sind.
+(4) Ist der Planfeststellungsbeschluss unanfechtbar geworden, so sind Ansprüche auf Unterlassung des Vorhabens, auf Beseitigung oder Änderung der Anlagen oder auf Unterlassung ihrer Benutzung ausgeschlossen. Treten nicht voraussehbare Wirkungen des Vorhabens oder der dem festgestellten Plan entsprechenden Anlagen auf das Recht eines anderen erst nach Unanfechtbarkeit des Plans auf, so kann der Betroffene Vorkehrungen oder die Errichtung und Unterhaltung von Anlagen verlangen, welche die nachteiligen Wirkungen ausschließen. Sie sind dem Träger des Vorhabens durch Beschluss der Planfeststellungsbehörde aufzuerlegen. Sind solche Vorkehrungen oder Anlagen untunlich oder mit dem Vorhaben unvereinbar, so richtet sich der Anspruch auf angemessene Entschädigung in Geld. Werden Vorkehrungen oder Anlagen im Sinne des Satzes 2 notwendig, weil nach Abschluss des Planfeststellungsverfahrens auf einem benachbarten Grundstück Veränderungen eingetreten sind, so hat die hierdurch entstehenden Kosten der Eigentümer des benachbarten Grundstücks zu tragen, es sei denn, dass die Veränderungen durch natürliche Ereignisse oder höhere Gewalt verursacht worden sind; Satz 4 ist nicht anzuwenden.
 
-(4) Wird mit der Durchführung des Plans nicht innerhalb von fünf Jahren nach Eintritt der Unanfechtbarkeit begonnen, so tritt er außer Kraft. Als Beginn der Durchführung des Plans gilt jede erstmals nach außen erkennbare Tätigkeit von mehr als nur geringfügiger Bedeutung zur plangemäßen Verwirklichung des Vorhabens; eine spätere Unterbrechung der Verwirklichung des Vorhabens berührt den Beginn der Durchführung nicht.
+(5) Anträge, mit denen Ansprüche auf Herstellung von Einrichtungen oder auf angemessene Entschädigung nach Absatz 4 Satz 2 und 4 geltend gemacht werden, sind an die Planfeststellungsbehörde zu richten; sie sind nur innerhalb von drei Jahren nach dem Zeitpunkt zulässig, zu dem der Betroffene von den nachteiligen Wirkungen des dem unanfechtbar festgestellten Plan entsprechenden Vorhabens oder der Anlage Kenntnis erhalten hat. Sie sind ausgeschlossen, wenn nach Herstellung des dem Plan entsprechenden Zustands 30 Jahre verstrichen sind.
+
+### § 75a — Außerkrafttreten des Plans
+
+(1) Wird mit der Durchführung des Plans nicht innerhalb von zehn Jahren nach Eintritt der Unanfechtbarkeit begonnen, so tritt er außer Kraft. Dies gilt nicht, wenn der Plan zuvor auf Antrag des Trägers des Vorhabens von der Planfeststellungsbehörde um insgesamt höchstens fünf Jahre verlängert wird.
+
+(2) Als Beginn der Durchführung des Plans gilt jede erstmals nach außen erkennbare Tätigkeit von mehr als nur geringfügiger Bedeutung zur plangemäßen Verwirklichung des Vorhabens. Eine spätere Unterbrechung der Verwirklichung des Vorhabens berührt den Beginn der Durchführung nicht.
+
+(3) Vor der Entscheidung nach Absatz 1 ist eine auf den Antrag begrenzte Anhörung nach dem für die Planfeststellung oder für die Plangenehmigung vorgeschriebenen Verfahren durchzuführen. Auf die Entscheidung über die Verlängerung sowie die Anfechtung der Entscheidung sind die Bestimmungen über den Planfeststellungsbeschluss entsprechend anzuwenden.
 
 ### § 76 — Planänderungen vor Fertigstellung des Vorhabens
 
@@ -1141,6 +1500,8 @@ Für förmliche Rechtsbehelfe gegen Verwaltungsakte gelten die Verwaltungsgerich
 1. eines bestehenden oder früheren öffentlich-rechtlichen Dienst- oder Amtsverhältnisses oder
 
 2. einer bestehenden oder früheren gesetzlichen Dienstpflicht oder einer Tätigkeit, die an Stelle der gesetzlichen Dienstpflicht geleistet werden kann,
+
+erlassen wurde. Aufwendungen, die durch das Verschulden eines Erstattungsberechtigten entstanden sind, hat dieser selbst zu tragen; das Verschulden eines Vertreters ist dem Vertretenen zuzurechnen.
 
 (2) Die Gebühren und Auslagen eines Rechtsanwalts oder eines sonstigen Bevollmächtigten im Vorverfahren sind erstattungsfähig, wenn die Zuziehung eines Bevollmächtigten notwendig war.
 
@@ -1240,6 +1601,8 @@ Beschlüsse werden mit Stimmenmehrheit gefasst. Bei Stimmengleichheit entscheide
 
 5. das Ergebnis von Wahlen.
 
+Die Niederschrift ist von dem Vorsitzenden und, soweit ein Schriftführer hinzugezogen worden ist, auch von diesem zu unterzeichnen.
+
 ## Teil VIII: Schlussvorschriften
 
 ### § 94 — Übertragung gemeindlicher Aufgaben
@@ -1291,6 +1654,10 @@ Artikel 229 § 6 Abs. 1 bis 4 des Einführungsgesetzes zum Bürgerlichen Gesetzb
 ### § 102a — Übergangsregelung für die Durchführung von Verwaltungsverfahren
 
 Auf alle vor dem 1. Januar 2024 begonnenen, aber nicht abgeschlossenen Verwaltungsverfahren sind dieses Gesetz in der bis zum 31. Dezember 2023 geltenden Fassung und das Planungssicherstellungsgesetz weiter anzuwenden. Dies gilt nicht für § 3a.
+
+### § 102b — Übergangsvorschrift zu den §§ 72 bis 78
+
+Für vor dem 29. Juli 2026 und bis einschließlich 31. Dezember 2027 eingeleitete Planfeststellungs- oder Plangenehmigungsverfahren kann die Planfeststellungsbehörde für alle oder einzelne Verfahrensschritte das Verwaltungsverfahrensgesetz in der bis einschließlich 28. Juli 2026 geltenden Fassung anwenden. Satz 1 gilt entsprechend, wenn das Gesetz über die Umweltverträglichkeitsprüfung anzuwenden ist und dieses auf das Verwaltungsverfahrensgesetz verweist.
 
 ### § 103
 

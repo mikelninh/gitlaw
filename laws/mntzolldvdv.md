@@ -3,6 +3,7 @@
 **Abkürzung:** MntZollDVDV
 **Ausfertigungsdatum:** 2017-05-15
 **Stand:** Zuletzt geändert durch Art. 2 Abs. 19 V v. 11.3.2026 I Nr. 67
+**Hinweis:** Ersetzt V 2030-7-7-1 v. 20.7.2001 I 1682 (LAP-MDZollV)
 
 ---
 
@@ -48,6 +49,28 @@ Der Vorbereitungsdienst dauert in der Regel zwei Jahre. Über eine Verkürzung o
 
 ### § 6 — Bewertung der Leistungen
 
+(1) Die Leistungen der Auszubildenden werden wie folgt bewertet:
+
+|  | Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- | --- |
+|  | 1 | 2 | 3 | 4 |
+| 1 | 100,00 bis 93,70 | 15 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 2 | 93,69 bis 87,50 | 14 |  |  |
+| 3 | 87,49 bis 83,40 | 13 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 4 | 83,39 bis 79,20 | 12 |  |  |
+| 5 | 79,19 bis 75,00 | 11 |  |  |
+| 6 | 74,99 bis 70,90 | 10 | befriedigend | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 7 | 70,89 bis 66,70 | 9 |  |  |
+| 8 | 66,69 bis 62,50 | 8 |  |  |
+| 9 | 62,49 bis 58,40 | 7 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 10 | 58,39 bis 54,20 | 6 |  |  |
+| 11 | 54,19 bis 50,00 | 5 |  |  |
+| 12 | 49,99 bis 41,70 | 4 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 13 | 41,69 bis 33,40 | 3 |  |  |
+| 14 | 33,39 bis 25,00 | 2 |  |  |
+| 15 | 24,99 bis 12,50 | 1 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 16 | 12,49 bis 0,00 | 0 |  |  |
+
 (2) Bei der Bewertung schriftlicher Leistungen werden den für die Leistung maßgebenden Anforderungen ihrer Zahl, Zusammensetzung und Schwierigkeit entsprechende Punkte zugeteilt. Die erreichbare Punktzahl bei schriftlichen Leistungstests soll grundsätzlich 100 Punkte betragen.
 
 (3) Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt.
@@ -73,6 +96,8 @@ Der Vorbereitungsdienst dauert in der Regel zwei Jahre. Über eine Verkürzung o
 2. der Leistungstest, die Klausur in der Prüfung oder die mündliche Abschlussprüfung mit null Rangpunkten bewertet werden oder
 
 3. die Zwischenprüfung, die schriftliche Abschlussprüfung oder die mündliche Abschlussprüfung für insgesamt nicht bestanden erklärt werden.
+
+Die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (3) Bei einer Täuschung, die nach Beendigung eines Leistungstestes, einer Klausur in der Prüfung oder der mündlichen Abschlussprüfung festgestellt wird, ist Absatz 2 entsprechend anzuwenden.
 
@@ -123,6 +148,8 @@ Erholungsurlaub wird in der Regel während der berufspraktischen Ausbildung gew�
 1. einer Beamtin oder einem Beamten des gehobenen Dienstes, die oder der mindestens der Besoldungsgruppe A 13 angehört, als Vorsitzender oder Vorsitzendem und
 
 2. einer oder drei weiteren Personen, die erfahrene Beamtinnen oder Beamte des gehobenen Dienstes sind, als Beisitzerin oder Beisitzer.
+
+Anstelle von höchstens einer Beamtin oder einem Beamten des gehobenen Dienstes kann der Auswahlkommission auch eine Beamtin oder ein Beamter des mittleren Dienstes der Besoldungsgruppe A 9 angehören.
 
 (3) In begründeten Fällen kann höchstens eine Tarifbeschäftigte oder ein Tarifbeschäftigter je Auswahlkommission als Beisitzerin oder Beisitzer bestellt werden, sofern sie oder er eine mit den Personen nach Absatz 2 Nummer 2 vergleichbare Qualifikation vorweist.
 
@@ -237,6 +264,8 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn in den Simulations
 1. das Gesamtergebnis des Auswahlverfahrens die Gesamtmindestpunktzahl erreicht und
 
 2. die Auswahlkommission festgestellt hat, dass sie von der Eignung der Bewerberin oder des Bewerbers überzeugt ist.
+
+Die Gesamtmindestpunktzahl ermittelt sich aus der Summe der Mindestpunktzahlen für das Bestehen des schriftlichen Teils des Auswahlverfahrens multipliziert mit 20 Prozent und der Summe der Mindestpunktzahlen für das Bestehen des mündlichen Teils des Auswahlverfahrens multipliziert mit 80 Prozent.
 
 (2) Wer nach Absatz 1 nicht in die Rangfolge aufgenommen wird, hat erfolglos am Auswahlverfahren teilgenommen.
 
@@ -398,6 +427,8 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn in den Simulations
 
 4. in den Ausbildungsgebieten nach § 25 Absatz 1 Nummer 8 und 9 gemeinsam.
 
+Die Ausbildungsgebiete nach § 25 Absatz 1 Nummer 4 bis 7 können bei der Aufgabenstellung berücksichtigt werden.
+
 (2) Die Bearbeitungszeit beträgt für jede Klausur 180 Minuten.
 
 ### § 28 — Leistungstests während des Abschlusslehrgangs
@@ -426,6 +457,8 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn in den Simulations
 
 4. die erzielten Rangpunkte und die Note.
 
+Die Ergebnisse der Leistungstests desselben Ausbildungsabschnitts können in einer schriftlichen Bestätigung zusammengefasst werden.
+
 (2) Die Ausbildungsbehörde erhält eine Ausfertigung der Bestätigung.
 
 ### § 30 — Zeugnis über die fachtheoretische Ausbildung
@@ -451,6 +484,8 @@ Der mündliche Teil des Auswahlverfahrens ist bestanden, wenn in den Simulations
 2. die Rangpunkte und Noten der schriftlichen Bewertungen und
 
 3. die Durchschnittsrangpunktzahl der berufspraktischen Ausbildung.
+
+Die Durchschnittsrangpunktzahl der berufspraktischen Ausbildung ist das arithmetische Mittel der Einzelbewertungen der Leistungstests und der schriftlichen Bewertungen.
 
 ## Abschnitt 4: Prüfungen
 
@@ -522,17 +557,27 @@ Die Laufbahnprüfung besteht aus:
 
 2. sieben Beamtinnen oder Beamten des gehobenen Dienstes als Beisitzenden.
 
+Abweichend von Satz 1 Nummer 2 können vergleichbare Tarifbeschäftigte zu Beisitzenden bestellt werden. Mindestens ein Mitglied soll Lehrende oder Lehrender oder eine sonstige mit Lehraufgaben betraute Angehörige oder ein sonstiger mit Lehraufgaben betrauter Angehöriger der Generalzolldirektion sein; mindestens sechs Mitglieder sollen dem nichttechnischen Zolldienst angehören. Die Prüfungskommissionen sollen paritätisch mit weiblichen und männlichen Mitgliedern besetzt werden. Ist dies aus triftigen Gründen nicht möglich, sind die Gründe aktenkundig zu machen.
+
 (5) Eine Prüfungskommission für die Bewertung der mündlichen Abschlussprüfung besteht aus
 
 1. einer Beamtin oder einem Beamten des höheren Dienstes oder des gehobenen Dienstes, die oder der mindestens der Besoldungsgruppe A 12 angehört, als Vorsitzender oder Vorsitzendem und
 
 2. drei Beamtinnen oder Beamten des gehobenen Dienstes als Beisitzenden.
 
+Absatz 4 Satz 2 bis 5 gilt mit den Maßgaben entsprechend, dass
+
+1. mindestens ein Mitglied Lehrende oder Lehrender oder eine sonstige mit Lehraufgaben betraute Angehörige oder ein sonstiger mit Lehraufgaben betrauter Angehöriger der Generalzolldirektion sein soll und mindestens drei Mitglieder dem nichttechnischen Zolldienst angehören sollen und
+
+2. mindestens ein Mitglied der Prüfungskommission weiblich sein muss, wenn weibliche Auszubildende geprüft werden.
+
 (5a) Das Prüfungsamt kann festlegen, dass eine Prüfungskommission für die Bewertung der mündlichen Abschlussprüfung bis zum 31. Dezember 2024 – abweichend von Absatz 5 Satz 1 – nur aus folgenden Mitgliedern besteht:
 
 1. einer Beamtin oder einem Beamten des höheren Dienstes oder des gehobenen Dienstes, die oder der mindestens der Besoldungsgruppe A 12 angehört, als Vorsitzender oder Vorsitzendem und
 
 2. einer Beamtin oder einem Beamten des gehobenen Dienstes als Beisitzender oder Beisitzendem oder zwei Beamtinnen oder Beamten des gehobenen Dienstes als Beisitzenden.
+
+Mindestens ein Mitglied soll dem nichttechnischen Zolldienst angehören.
 
 (6) Eine Prüfungskommission ist beschlussfähig, wenn mindestens drei Viertel ihrer Mitglieder anwesend sind. Im Falle des Absatzes 5 Satz 2 Nummer 2 ist die Prüfungskommission nur beschlussfähig, wenn mindestens ein weibliches Mitglied anwesend ist. Eine Prüfungskommission entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag. Stimmenthaltung ist nicht zulässig. Beratungen der Prüfungskommissionen sind nicht öffentlich.
 
@@ -575,6 +620,8 @@ Die Laufbahnprüfung besteht aus:
 1. mindestens zwei Klausuren mit mindestens fünf Rangpunkten bewertet worden sind und
 
 2. eine Durchschnittsrangpunktzahl von mindestens 5 erreicht worden ist.
+
+Die Durchschnittsrangpunktzahl ist das arithmetische Mittel aus den Rangpunkten, die in den vier Klausuren erzielt worden sind.
 
 (6) Die oder der Auszubildende darf nach Abschluss der Zwischenprüfung Einsicht in den sie oder ihn betreffenden Teil der Prüfungsakte nehmen. Für die Einsichtnahme gilt § 34 Absatz 3 entsprechend.
 
@@ -622,6 +669,8 @@ Die Laufbahnprüfung besteht aus:
 
 2. eine Durchschnittsrangpunktzahl von mindestens 5 erreicht worden ist.
 
+Die Durchschnittsrangpunktzahl ist das arithmetische Mittel aus den Rangpunkten, die in den vier Klausuren erzielt worden sind.
+
 ### § 41 — Zulassung zur mündlichen Abschlussprüfung
 
 (1) Zur mündlichen Abschlussprüfung wird zugelassen, wer die schriftliche Abschlussprüfung bestanden hat.
@@ -650,7 +699,13 @@ Die Laufbahnprüfung besteht aus:
 
 1. die technischen Einrichtungen für die Nutzung von Videokonferenztechnik nicht zur Verfügung stehen und
 
-2. die Generalzolldirektion nicht gewährleisten kann, dass die Durchführung ohne Verstöße gegen ordnungsrechtliche Vorgaben zur Bewältigung der COVID-19-Pandemie erfolgt, selbst wenn a)die mündliche Abschlussprüfung als Einzelprüfung durchgeführt würde,b)die Zahl der Mitglieder der Prüfungskommission reduziert würde undc)die Dauer der mündlichen Abschlussprüfung verkürzt würde. die mündliche Abschlussprüfung als Einzelprüfung durchgeführt würde, die Zahl der Mitglieder der Prüfungskommission reduziert würde und die Dauer der mündlichen Abschlussprüfung verkürzt würde.
+2. die Generalzolldirektion nicht gewährleisten kann, dass die Durchführung ohne Verstöße gegen ordnungsrechtliche Vorgaben zur Bewältigung der COVID-19-Pandemie erfolgt, selbst wenn
+
+a) die mündliche Abschlussprüfung als Einzelprüfung durchgeführt würde,
+
+b) die Zahl der Mitglieder der Prüfungskommission reduziert würde und
+
+c) die Dauer der mündlichen Abschlussprüfung verkürzt würde.
 
 (3) Die mündliche Abschlussprüfung ist nicht öffentlich. Mitglieder des Prüfungsamtes dürfen unabhängig vom Einverständnis der Auszubildenden anwesend sein. Das Prüfungsamt kann unabhängig vom Einverständnis der Auszubildenden folgenden Personen die Anwesenheit gestatten:
 
@@ -661,6 +716,8 @@ Die Laufbahnprüfung besteht aus:
 3. die Leiterinnen und Leiter der Direktionen der Generalzolldirektion und
 
 4. in Ausnahmefällen anderen mit der Ausbildung befassten Personen.
+
+Die Teilnahmerechte der Gleichstellungsbeauftragten sowie der Personalvertretungen und der Schwerbehindertenvertretungen bleiben unberührt. Zuhörerinnen und Zuhörer dürfen während der Prüfung keinerlei Aufzeichnungen machen.
 
 (4) Die Fachprüferin oder der Fachprüfer schlägt für das ihm zugewiesene Ausbildungsgebiet die Bewertung vor. Über diesen Vorschlag stimmt die Prüfungskommission ab. Das Ergebnis der mündlichen Abschlussprüfung ist die Durchschnittsrangpunktzahl, die sich aus den vier Einzelbewertungen für die Ausbildungsgebiete ergibt.
 
@@ -686,7 +743,15 @@ Die Laufbahnprüfung besteht aus:
 
 (1a) Ist festgelegt worden, dass auf die mündliche Abschlussprüfung verzichtet wird, so ist die Rangpunktzahl der Laufbahnprüfung der Quotient aus
 
-1. der Summe a)der 5-fachen Durchschnittsrangpunktzahl der Zwischenprüfung,b)der 10-fachen Durchschnittsrangpunktzahl der fachtheoretischen Ausbildung,c)der 10-fachen Durchschnittsrangpunktzahl der berufspraktischen Ausbildung undd)der 50-fachen Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung sowie der 5-fachen Durchschnittsrangpunktzahl der Zwischenprüfung, der 10-fachen Durchschnittsrangpunktzahl der fachtheoretischen Ausbildung, der 10-fachen Durchschnittsrangpunktzahl der berufspraktischen Ausbildung und der 50-fachen Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung sowie
+1. der Summe
+
+a) der 5-fachen Durchschnittsrangpunktzahl der Zwischenprüfung,
+
+b) der 10-fachen Durchschnittsrangpunktzahl der fachtheoretischen Ausbildung,
+
+c) der 10-fachen Durchschnittsrangpunktzahl der berufspraktischen Ausbildung und
+
+d) der 50-fachen Durchschnittsrangpunktzahl der schriftlichen Abschlussprüfung sowie
 
 2. der Zahl 75.
 
@@ -697,6 +762,8 @@ Die Laufbahnprüfung besteht aus:
 1. die schriftliche Abschlussprüfung bestanden haben und
 
 2. eine Rangpunktzahl der Laufbahnprüfung von weniger als 5,00 erreicht haben.
+
+In diesem Fall wird der Vorbereitungsdienst bis zu dem Tag verlängert, an dem die mündliche Abschlussprüfung durchgeführt wird. Ist die mündliche Abschlussprüfung durchgeführt worden, so wird die Rangpunktzahl der Laufbahnprüfung nach Absatz 1 Satz 2 ermittelt.
 
 (3) Ist die Laufbahnprüfung bestanden, wird die Rangpunktzahl der Laufbahnprüfung für die Festsetzung der Abschlussnote kaufmännisch auf eine ganze Zahl gerundet.
 

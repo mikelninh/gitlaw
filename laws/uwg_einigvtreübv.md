@@ -1,6 +1,4 @@
-# Verordnung über die Übertragung der Ermächtigung nach § 3 Abs. 6 der
-besonderen Bestimmungen zur Einführung der Rechtsvorschriften auf dem Gebiet
-des gewerblichen Rechtsschutzes im Einigungsvertrag
+# Verordnung über die Übertragung der Ermächtigung nach § 3 Abs. 6 der besonderen Bestimmungen zur Einführung der Rechtsvorschriften auf dem Gebiet des gewerblichen Rechtsschutzes im Einigungsvertrag
 
 **Abkürzung:** UWG/EinigVtrEÜbV
 **Ausfertigungsdatum:** 1990-10-04

@@ -12,6 +12,8 @@ Auf Grund des § 82 Abs. 2 des Berufsbildungsgesetzes vom 14. August 1969 (Bunde
 
 ### § 1 — Mindestanforderungen an die Einrichtung und den Bewirtschaftungszustand
 
+(1) Die Ausbildungsstätte muß ein Haushalt in einem landwirtschaftlichen Betrieb sein, der nach seiner Einrichtung und seinem Bewirtschaftungszustand die Voraussetzungen dafür bietet, daß dem Auszubildenden die in der Verordnung über die Berufsausbildung zur Hauswirtschafterin vom 11. Juli 1972 (Bundesgesetzbl. I S. 1177) geforderten Fertigkeiten und Kenntnisse vermittelt werden können. Eine kontinuierliche Anleitung muß gewährleistet sein.
+
 (2) In der Ausbildungsstätte, für die die Eintragung eines Ausbildungsverhältnisses beantragt wird, müssen die gültige Ausbildungsordnung und Prüfungsordnung vorliegen.
 
 (3) Die Ausbildungsstätte soll über eine ausreichende, zeitgemäße und sachgerechte Ausstattung und Einrichtung verfügen.
@@ -39,3 +41,5 @@ Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes vom 4. Januar
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

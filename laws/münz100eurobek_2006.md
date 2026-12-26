@@ -1,5 +1,4 @@
-# Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im 
-Nennwert von 100 Euro (Goldmünze "UNESCO Welterbe – Klassisches Weimar")
+# Bekanntmachung über die Ausprägung von deutschen Euro-Gedenkmünzen im Nennwert von 100 Euro (Goldmünze "UNESCO Welterbe – Klassisches Weimar")
 
 **Abkürzung:** Münz100EuroBek 2006
 **Ausfertigungsdatum:** 2006-08-28
@@ -25,3 +24,7 @@ Der Entwurf der Münze stammt von Herrn Dietrich Dorfstecher, Berlin.
 Der Bundesminister der Finanzen
 
 ### (XXXX)
+
+(Fundstelle: BGBl. I 2006, 2118)
+
+[Abbildung: siehe amtliche Fassung]

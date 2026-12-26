@@ -1,5 +1,4 @@
-# Verordnung über die fachlichen Anforderungen an die in der
-Futtermittelüberwachung tätigen Kontrolleure
+# Verordnung über die fachlichen Anforderungen an die in der Futtermittelüberwachung tätigen Kontrolleure
 
 **Abkürzung:** FuttMKontrV
 **Ausfertigungsdatum:** 2003-03-28
@@ -33,7 +32,21 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 
 (2) Die in Absatz 1 genannten Personen müssen insbesondere zu folgenden Tätigkeiten befähigt sein:
 
-1. Überwachung futtermittelrechtlicher Vorschriften durch Kontrolle der Einhaltung der Bestimmungen, insbesondere übera)den Schutz der Tiergesundheit, b)unerwünschte Stoffe, verbotene Stoffe und Rückstände von Schädlingsbekämpfungsmitteln, c)Zusatzstoffe, Vormischungen und Futtermittel, d)die Bezeichnung und Kennzeichnung, e)die Verbote zum Schutz vor Täuschung und f)die Werbung, g)die Sicherstellung der Unbedenklichkeit der vom Tier gewonnenen Lebensmittel für die menschliche Gesundheit, den Schutz der Tiergesundheit, unerwünschte Stoffe, verbotene Stoffe und Rückstände von Schädlingsbekämpfungsmitteln, Zusatzstoffe, Vormischungen und Futtermittel, die Bezeichnung und Kennzeichnung, die Verbote zum Schutz vor Täuschung und die Werbung, die Sicherstellung der Unbedenklichkeit der vom Tier gewonnenen Lebensmittel für die menschliche Gesundheit,
+1. Überwachung futtermittelrechtlicher Vorschriften durch Kontrolle der Einhaltung der Bestimmungen, insbesondere über
+
+a) den Schutz der Tiergesundheit,
+
+b) unerwünschte Stoffe, verbotene Stoffe und Rückstände von Schädlingsbekämpfungsmitteln,
+
+c) Zusatzstoffe, Vormischungen und Futtermittel,
+
+d) die Bezeichnung und Kennzeichnung,
+
+e) die Verbote zum Schutz vor Täuschung und
+
+f) die Werbung,
+
+g) die Sicherstellung der Unbedenklichkeit der vom Tier gewonnenen Lebensmittel für die menschliche Gesundheit,
 
 2. Anerkennung und Registrierung von Betrieben,
 
@@ -67,6 +80,8 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 
 4. einen erfolgreichen Abschluss eines Lehrgangs nach § 3
 
+nachweist. Dem Nachweis nach Satz 1 Nr. 4 steht der Nachweis eines erfolgreichen Abschlusses eines Lehrgangs nach § 3 innerhalb von zwölf Monaten nach Aufnahme der Tätigkeit gleich. Die zuständige oberste Landesbehörde kann im Einzelfall zulassen, dass der Nachweis nach Satz 2 auch nach Ablauf von zwölf Monaten nach Aufnahme der Tätigkeit erbracht wird, sofern dies wegen Verzögerungen bei der Einrichtung des Lehrgangs nach § 3 zur Durchführung einer ordnungsgemäßen Überwachung notwendig ist.
+
 (2) Die zuständige oberste Landesbehörde kann zulassen, dass für die Durchführung der Probenahme nach § 1 Abs. 2 Nr. 4 Personen eingesetzt werden, die nicht die Anforderungen nach Absatz 1 erfüllen, soweit diese Personen den für die Probenahme relevanten Teilabschnitt des Lehrgangs nach § 3 erfolgreich absolviert haben. Dies gilt als erfüllt, wenn die in § 3 Abs. 2 Nr. 1 bis 3, 5 bis 10 und 12 genannten Kenntnisse und Fertigkeiten nachweislich erfolgreich vermittelt wurden und die praktische Unterweisung einschließlich Praktika in diesen Themenfeldern nach einem von der zuständigen Behörde vorzulegenden Einarbeitungsplan abgeschlossen ist. Die erworbenen Kenntnisse und Fertigkeiten sind durch Bescheinigung nachzuweisen.
 
 ### § 3 — Lehrgang
@@ -76,6 +91,14 @@ Das Bundesministerium für Verbraucherschutz, Ernährung und Landwirtschaft vero
 1. tätigkeitsbezogenen theoretischen Unterricht von mindestens zehn Wochen und
 
 2. praktische Unterweisung einschließlich Praktika in mit der Untersuchung und Beurteilung von Erzeugnissen im Sinne des Futtermittelgesetzes betrauten Ämtern und Laboratorien.
+
+Bei durch Zeugnis oder Bescheinigung nachgewiesenen theoretischen Vorkenntnissen auf den Gebieten nach Absatz 2 oder praktischen Vorkenntnissen können im Einzelfall
+
+1. der tätigkeitsbezogene theoretische Unterricht um insgesamt bis zu drei Wochen und
+
+2. die Praktikumsdauer auf zwei Monate
+
+verkürzt werden.
 
 (2) Im Rahmen des Lehrgangs sind Kenntnisse und Fertigkeiten insbesondere auf folgenden Gebieten zu vermitteln:
 

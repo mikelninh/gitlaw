@@ -2,12 +2,12 @@
 
 **Abkürzung:** EuWG
 **Ausfertigungsdatum:** 1978-06-16
-**Stand:** Neugefasst durch Bek. v. 8.3.1994 I 423, 555, 852;
+**Stand:** zuletzt geändert durch Art. 1 G v. 11.1.2023 I Nr. 11
+**Hinweis:** Neugefasst durch Bek. v. 8.3.1994 I 423, 555, 852;
 
 ---
 
-## Erster Abschnitt: Wahl der Abgeordneten des
-Europäischen Parlaments aus der Bundesrepublik Deutschland
+## Erster Abschnitt: Wahl der Abgeordneten des Europäischen Parlaments aus der Bundesrepublik Deutschland
 
 ### § 1 — Allgemeine Wahlrechtsgrundsätze
 
@@ -27,6 +27,8 @@ Auf die Bundesrepublik Deutschland entfallen 96 Abgeordnete des Europäischen Pa
 
 (6) Die auf eine Listenverbindung entfallenden Sitze werden auf die beteiligten Listen für die einzelnen Länder entsprechend Absatz 3 Satz 2 bis 7 verteilt. Absatz 5 gilt entsprechend.
 
+(7) Bei der Verteilung der Sitze auf die Wahlvorschläge werden nur Wahlvorschläge berücksichtigt, die mindestens 3 Prozent der im Wahlgebiet abgegebenen gültigen Stimmen erhalten haben.
+
 > § 2 Abs. 7: IdF d. Art. 1 Nr. 2 Buchst. d G v. 7.10.2013 I 3749 mWv 10.10.2013; verstößt gegen Art. 3 Abs. 1 GG (100-1) und ist daher nichtig gem. BVerfGE v. 18.12.2013 I 271 - 2 BvE 2/13, 2 BvE 5/13, 2 BvE 6/13, 2 BvE 7/13, 2 BvE 8/13, 2 BvE 9/13, 2 BvE 10/13, 2 BvE 12/13, 2 BvR 2220/13, 2 BvR 2221/13, 2 BvR 2238/13 -
 
 ### § 3 — Gliederung des Wahlgebietes
@@ -38,6 +40,8 @@ Auf die Bundesrepublik Deutschland entfallen 96 Abgeordnete des Europäischen Pa
 ### § 4 — Geltung des Bundeswahlgesetzes
 
 Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Wahl der Abgeordneten die Vorschriften der Abschnitte zwei bis sieben des Bundeswahlgesetzes über
+
+die Wahlorgane, das Wahlrecht, die Vorbereitung der Wahl, die Wahlhandlung, die Feststellung des Wahlergebnisses und die Nach- und Wiederholungswahlen sowie die Vorschriften des § 49a des Bundeswahlgesetzes über Ordnungswidrigkeiten und die Vorschrift des § 54 des Bundeswahlgesetzes über Fristen und Termine in der jeweils geltenden Fassung entsprechend.
 
 ### § 5 — Wahlorgane
 
@@ -65,9 +69,17 @@ Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Wahl der Ab
 
 1. das sechzehnte Lebensjahr vollendet haben,
 
-2. seit mindestens drei Monatena)in der Bundesrepublik Deutschland oderb)in den übrigen Mitgliedstaaten der Europäischen Union in der Bundesrepublik Deutschland oder in den übrigen Mitgliedstaaten der Europäischen Union eine Wohnung innehaben oder sich sonst gewöhnlich aufhalten,
+2. seit mindestens drei Monaten
+
+a) in der Bundesrepublik Deutschland oder
+
+b) in den übrigen Mitgliedstaaten der Europäischen Union
+
+eine Wohnung innehaben oder sich sonst gewöhnlich aufhalten,
 
 3. nicht nach § 6a Abs. 1 vom Wahlrecht ausgeschlossen sind.
+
+Die Voraussetzungen nach Satz 1 Nr. 2 sind auch bei einem dreimonatigen aufeinanderfolgenden Aufenthalt in den in Satz 1 Nr. 2 Buchstabe a und b genannten Gebieten erfüllt.
 
 (2) Wahlberechtigt sind auch die nach § 12 Abs. 2 des Bundeswahlgesetzes zum Deutschen Bundestag wahlberechtigten Deutschen.
 
@@ -75,9 +87,17 @@ Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Wahl der Ab
 
 1. das sechzehnte Lebensjahr vollendet haben,
 
-2. seit mindestens drei Monatena)in der Bundesrepublik Deutschland oderb)in den übrigen Mitgliedstaaten der Europäischen Union in der Bundesrepublik Deutschland oder in den übrigen Mitgliedstaaten der Europäischen Union eine Wohnung innehaben oder sich sonst gewöhnlich aufhalten,
+2. seit mindestens drei Monaten
+
+a) in der Bundesrepublik Deutschland oder
+
+b) in den übrigen Mitgliedstaaten der Europäischen Union
+
+eine Wohnung innehaben oder sich sonst gewöhnlich aufhalten,
 
 3. nicht nach § 6a Abs. 2 vom Wahlrecht ausgeschlossen sind.
+
+Die Voraussetzungen nach Satz 1 Nr. 2 sind auch bei einem dreimonatigen aufeinanderfolgenden Aufenthalt in den in Satz 1 Nr. 2 Buchstabe a und b genannten Gebieten erfüllt.
 
 (4) Das Wahlrecht darf nur einmal und nur persönlich ausgeübt werden. Das gilt auch für Wahlberechtigte, die zugleich in einem anderen Mitgliedstaat der Europäischen Union zum Europäischen Parlament wahlberechtigt sind. Eine Ausübung des Wahlrechts durch einen Vertreter anstelle des Wahlberechtigten ist unzulässig.
 
@@ -88,6 +108,8 @@ Soweit in diesem Gesetz nichts anderes bestimmt ist, gelten für die Wahl der Ab
 a) durch Stimmabgabe in einem beliebigen Wahlbezirk oder
 
 b) durch Briefwahl
+
+teilnehmen.
 
 ### § 6a — Ausschluss vom Wahlrecht
 
@@ -115,7 +137,9 @@ b) durch Briefwahl
 
 (3) Nicht wählbar ist ein Deutscher, der
 
-1. nach § 6a Abs. 1 vom Wahlrecht ausgeschlossen ist oder
+1. nach § 6a Abs. 1 vom Wahlrecht ausgeschlossen ist
+
+oder
 
 2. infolge Richterspruchs die Wählbarkeit oder die Fähigkeit zur Bekleidung öffentlicher Ämter nicht besitzt.
 
@@ -195,6 +219,8 @@ Die Bundesregierung bestimmt nach Maßgabe der Festsetzung des Wahlzeitpunktes d
 
 4. die schriftliche Satzung, das Programm, die Namen und Anschriften der Vorstandsmitglieder (§ 9 Abs. 4) sowie der Nachweis, daß die Mitglieder des Vorstandes demokratisch gewählt sind, sofern die Partei oder die sonstige politische Vereinigung nicht im Europäischen Parlament, im Deutschen Bundestag oder in einem Landtag seit deren letzter Wahl auf Grund eigener Wahlvorschläge im Wahlgebiet ununterbrochen mit mindestens fünf Abgeordneten vertreten ist.
 
+Der Bundeswahlleiter ist zur Abnahme von Versicherungen an Eides Statt zuständig; er gilt als Behörde im Sinne des § 156 des Strafgesetzbuches. Auf die Aufnahme der Versicherungen an Eides Statt findet § 27 des Verwaltungsverfahrensgesetzes Anwendung.
+
 (3) Soll eine Liste oder sollen mehrere Listen für einzelne Länder von der Listenverbindung ausgeschlossen sein (§ 2 Abs. 2 Satz 2) haben die Vertrauensperson des Wahlvorschlages und die stellvertretende Vertrauensperson dies durch gemeinsame schriftliche Erklärung dem Bundeswahlleiter spätestens am dreiundachtzigsten Tage vor der Wahl bis 18 Uhr mitzuteilen.
 
 ### § 12 — Änderung und Zurücknahme von Wahlvorschlägen
@@ -233,6 +259,8 @@ Die Bundesregierung bestimmt nach Maßgabe der Festsetzung des Wahlzeitpunktes d
 
 2. den Anforderungen nicht entsprechen, die durch dieses Gesetz und die dazu erlassene Wahlordnung aufgestellt sind, es sei denn, daß in diesen Vorschriften etwas anderes bestimmt ist.
 
+Sind die Anforderungen nur hinsichtlich einzelner Bewerber oder Ersatzbewerber nicht erfüllt, so werden ihre Namen aus dem Wahlvorschlag gestrichen. Teilt ein anderer Mitgliedstaat der Europäischen Union die Wahlbewerbung eines Deutschen in diesem Mitgliedstaat oder bezüglich eines seiner Staatsangehörigen dessen fehlendes Wahlrecht (§ 6b Absatz 4 Nummer 2) oder dessen fehlende Wählbarkeit (§ 6b Absatz 4 Nummer 4) in diesem Mitgliedstaat mit, so ist dessen Name aus dem Wahlvorschlag zu streichen. An die Stelle eines gestrichenen Bewerbers tritt dessen Ersatzbewerber, sofern ein solcher benannt ist. Vor der Entscheidung sind die erschienenen Vertrauenspersonen der betroffenen Wahlvorschläge zu hören.
+
 (3) Die Entscheidung über die Zulassung der Wahlvorschläge ist in der Sitzung des Wahlausschusses bekanntzugeben.
 
 (4) Weist der Bundeswahlausschuss einen Wahlvorschlag ganz oder teilweise zurück, so kann binnen vier Tagen nach Bekanntgabe der Entscheidung Beschwerde beim Bundeswahlausschuss eingelegt werden. Beschwerdeberechtigt sind die Vertrauensperson des Wahlvorschlages und der Bundeswahlleiter. Der Bundeswahlleiter kann auch gegen eine Entscheidung, durch die ein Wahlvorschlag zugelassen wird, Beschwerde erheben. In der Beschwerdeverhandlung sind die erschienenen Beteiligten zu hören. Die Entscheidung über die Beschwerde muß spätestens am zweiundfünfzigsten Tage vor der Wahl getroffen werden.
@@ -256,6 +284,8 @@ Die Bundesregierung bestimmt nach Maßgabe der Festsetzung des Wahlzeitpunktes d
 3. die Bezeichnung der Wahlvorschläge als Listen für einzelne Länder oder gemeinsame Listen für alle Länder sowie bei Listen für einzelne Länder die Angabe des Landes, für das der Wahlvorschlag aufgestellt ist, und
 
 4. die ersten zehn Bewerber der zugelassenen Wahlvorschläge mit Vor- und Familiennamen, Beruf oder Stand, Ort der Wohnung (Hauptwohnung) sowie bei Bewerbern für gemeinsame Listen für alle Länder zusätzlich die Abkürzung des Landes, in dem der Ort der Wohnung liegt.
+
+§ 9 Abs. 1 Satz 3 gilt entsprechend.
 
 (3) Die Reihenfolge der Wahlvorschläge auf den Stimmzetteln richtet sich in den einzelnen Ländern nach der Zahl der Stimmen, die die Parteien und sonstigen politischen Vereinigungen bei der letzten Wahl zum Europäischen Parlament mit ihrem Wahlvorschlag in dem betreffenden Land erreicht haben. Die übrigen Wahlvorschläge schließen sich in alphabetischer Reihenfolge der Namen der Wahlvorschlagsberechtigten an.
 
@@ -287,8 +317,7 @@ Der Bundeswahlleiter benachrichtigt die gewählten Bewerber und weist sie darauf
 
 Nach Ablauf der gesetzlichen Frist (§ 19) teilt der Bundeswahlleiter dem Präsidenten des Deutschen Bundestages unverzüglich die Namen der in das Europäische Parlament gewählten und der auf den Wahlvorschlägen verbliebenen Bewerber und Ersatzbewerber mit. Der Präsident des Deutschen Bundestages übermittelt das Wahlergebnis insgesamt unverzüglich dem Präsidenten des Europäischen Parlaments.
 
-## Zweiter Abschnitt: Erwerb und Verlust der
-Mitgliedschaft im Europäischen Parlament
+## Zweiter Abschnitt: Erwerb und Verlust der Mitgliedschaft im Europäischen Parlament
 
 ### § 21 — Erwerb der Mitgliedschaft im Europäischen Parlament
 
@@ -429,6 +458,8 @@ Mitgliedschaft im Europäischen Parlament
 (4) Die Vorschriften des Parteiengesetzes über das Auszahlungsverfahren und die Abschlagszahlungen gelten entsprechend.
 
 ### § 29 — Übergangsregelung
+
+Ausschlüsse vom Wahlrecht und Ausschlüsse von der Wählbarkeit, die nicht auf einem Richterspruch im Sinne von § 6a Absatz 1 in der ab dem 1. Juli 2019 geltenden Fassung oder § 6a Absatz 2 Nummer 1 in der ab dem 1. Juli 2019 geltenden Fassung oder auf § 6a Absatz 2 Nummer 2 oder § 6b Absatz 3 Nummer 2 oder § 6b Absatz 4 Nummer 3 oder Nummer 4 beruhen, sind nicht nach § 3 Absatz 2Nummer 1a des Bundesmeldegesetzes im Melderegister zu speichern.
 
 > § 29 Kursivdruck: Die Zitierung muss richtig lauten: "Nummer 1 Buchstabe a"
 

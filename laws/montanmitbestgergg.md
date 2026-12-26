@@ -6,8 +6,7 @@
 
 ---
 
-## Art 1: Mitbestimmung in herrschenden
-Unternehmen
+## Art 1: Mitbestimmung in herrschenden Unternehmen
 
 ### § 1
 
@@ -27,7 +26,11 @@ Liegen bei dem herrschenden Unternehmen nach seinem eigenen überwiegenden Betri
 
 2. in der Regel mehr als ein Fünftel der Arbeitnehmer sämtlicher Konzernunternehmen und abhängigen Unternehmen beschäftigen.
 
+Soweit Konzernunternehmen und abhängige Unternehmen Umsätze erzielen, die nicht auf der Veräußerung selbsterzeugter, bearbeiteter oder verarbeiteter Waren beruhen, ist ein Fünftel der unverminderten Umsätze anzurechnen.
+
 ### § 4
+
+(1) Das nach § 3 maßgebliche Umsatzverhältnis hat der Abschlußprüfer des herrschenden Unternehmens zu ermitteln. Ist der Jahresabschluß des herrschenden Unternehmens nicht auf Grund gesetzlicher Vorschriften durch Abschlußprüfer zu prüfen, so wird das Umsatzverhältnis von einem in entsprechender Anwendung der §§ 318, 319 Absatz 1 bis 4 und § 319b des Handelsgesetzbuchs sowie des Artikels 5 Absatz 1 der Verordnung (EU) Nr. 537/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG der Kommission (ABl. L 158 vom 27.5.2014, S. 77; L 170 vom 11.6.2014, S. 66) zu bestellenden Prüfer ermittelt.
 
 (2) Der Prüfer hat für jedes Geschäftsjahr vor Ablauf von fünf Monaten nach dessen Ende über das Ergebnis seiner Ermittlungen schriftlich zu berichten. Der Bericht ist den Verwaltungsträgern des herrschenden Unternehmens vorzulegen.
 
@@ -48,6 +51,8 @@ a) sieben Vertretern der Anteilseigner,
 b) sieben Vertretern der Arbeitnehmer,
 
 c) einem weiteren Mitglied.
+
+Bei Unternehmen mit einem Gesellschaftskapital von mehr als fünfundzwanzig Millionen Euro kann durch Satzung oder Gesellschaftsvertrag bestimmt werden, daß der Aufsichtsrat aus einundzwanzig Mitgliedern besteht. In diesem Fall beträgt die Zahl der in Satz 2 Buchstabe a und b bezeichneten Mitglieder je zehn.
 
 (2) Für die Bestellung der in Absatz 1 Satz 2 Buchstabe a genannten Mitglieder gilt § 5 des Montan-Mitbestimmungsgesetzes; für ihre Abberufung gilt § 103 des Aktiengesetzes.
 
@@ -104,6 +109,8 @@ Unter den Aufsichtsratsmitgliedern der Arbeitnehmer eines in § 1 genannten, bö
 5. 125 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Sechstel; diese Delegierten erhalten je sechs Stimmen;
 
 6. 150 Delegierte, so vermindert sich die Zahl der zu wählenden Delegierten auf ein Siebtel; diese Delegierten erhalten je sieben Stimmen.
+
+Bei der Errechnung der Zahl der Delegierten werden Teilzahlen voll gezählt, wenn sie mindestens die Hälfte der vollen Zahl betragen.
 
 (2) Entfällt auf einen Betrieb kein Delegierter, gelten die Arbeitnehmer dieses Betriebs für die Wahl der Delegierten als Arbeitnehmer des Betriebs der Hauptniederlassung des betreffenden Konzernunternehmens. Soweit auf die Arbeitnehmer des Betriebs der Hauptniederlassung kein Delegierter entfällt, gelten diese für die Wahl der Delegierten als Arbeitnehmer des nach der Zahl der wahlberechtigten Arbeitnehmer größten Betriebs des betreffenden Konzernunternehmens.
 
@@ -173,6 +180,8 @@ Unter den Aufsichtsratsmitgliedern der Arbeitnehmer eines in § 1 genannten, bö
 
 2. bei einer Verhältniswahl in dem jeweiligen Wahlgang nach der Reihenfolge der auf die Bewerber entfallenden Höchstzahlen die niedrigsten Höchstzahlen erhalten haben.
 
+Die durch unwirksame Wahl nach Satz 1 nicht besetzten Aufsichtsratssitze werden im Wege der gerichtlichen Ersatzbestellung nach § 104 des Aktiengesetzes oder der Nachwahl besetzt.
+
 ### § 10g
 
 Das zur gesetzlichen Vertretung berufene Organ des herrschenden Unternehmens hat die Namen der Mitglieder und der Ersatzmitglieder des Aufsichtsrats unverzüglich nach ihrer Bestellung in den Betrieben des Unternehmens bekanntzumachen und im Bundesanzeiger zu veröffentlichen. Daneben ist in jedem abhängigen Konzernunternehmen das zur gesetzlichen Vertretung berufene Organ zur Bekanntmachung in dessen Betrieben verpflichtet.
@@ -215,6 +224,8 @@ Sind nach § 7 die Aufsichtsratsmitglieder der Arbeitnehmer in unmittelbarer Wah
 
 4. das zur gesetzlichen Vertretung berufene Organ des Unternehmens.
 
+Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tage der Bekanntgabe des Wahlergebnisses an gerechnet, zulässig.
+
 ### § 10m
 
 (1) Die Wahl eines Aufsichtsratsmitglieds oder eines Ersatzmitglieds der Arbeitnehmer kann beim Arbeitsgericht angefochten werden, wenn gegen wesentliche Vorschriften über das Wahlrecht, die Wählbarkeit oder das Wahlverfahren verstoßen worden und eine Berichtigung nicht erfolgt ist, es sei denn, daß durch den Verstoß das Wahlergebnis nicht geändert oder beeinfluß werden konnte.
@@ -234,6 +245,8 @@ Sind nach § 7 die Aufsichtsratsmitglieder der Arbeitnehmer in unmittelbarer Wah
 6. jede nach § 10d Abs. 2 vorschlagsberechtigte Gewerkschaft,
 
 7. das zur gesetzlichen Vertretung berufene Organ des herrschenden Unternehmens.
+
+Die Anfechtung ist nur binnen einer Frist von zwei Wochen, vom Tage der Veröffentlichung im Bundesanzeiger an gerechnet, zulässig.
 
 ### § 10n
 

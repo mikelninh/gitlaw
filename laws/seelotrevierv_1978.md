@@ -12,6 +12,8 @@ Auf Grund des § 50 Abs. 2, der §§ 53 und 58 Abs. 1 Nr. 1 und 3 des Gesetzes �
 
 ### § 1
 
+(1) Bewerber um eine Erlaubnis zur gewerbsmäßigen Ausübung der Tätigkeit eines Seelotsen über See (Überseelotse) oder auf einer Seeschiffahrtstraße, die nicht zu den Revieren gehört, müssen die Voraussetzungen des § 12 Abs. 2 des Gesetzes über das Seelotswesen erfüllen.
+
 (2) Für die nachstehend aufgeführten Fahrtgebiete reichen folgende Anforderungen an den Grad des Befähigungszeugnisses aus:
 
 1. für die Fahrt über die Watten zwischen Ems, Jade, Weser und Elbe, zwischen Varel und Wilhelmshaven, sowie auf den Zufahrten zu den Ostfriesischen Inseln mit Ausnahme von Borkum und zu den Häfen der ostfriesischen Küste das Befähigungszeugnis AKü oder BKü;
@@ -62,6 +64,8 @@ Auf Grund des § 50 Abs. 2, der §§ 53 und 58 Abs. 1 Nr. 1 und 3 des Gesetzes �
 
 3. IMCO-Seefahrt-Standardvokabular.
 
+Die Teilnahme an einem Schiffsführungs- und Radarsimulator-Lehrgang soll nicht länger als 12 Monate zurückliegen; sie ist nicht erforderlich, wenn der Bewerber gleichwertige Berufserfahrungen nachweist.
+
 > § 2 Abs. 4 Nr. 3 Kursivdruck: Jetzt "IMO" (International Maritime Organization), vgl. Bek. d. Neufassung d. Übereinkommens über d. Internationale Seeschiffahrts-Organisation v. 29.1.1986 II 423
 
 ### § 3
@@ -92,6 +96,8 @@ Vor dem Inkrafttreten dieser Verordnung erteilte Erlaubnisse zur gewerbsmäßige
 
 ### § 8
 
+Diese Verordnung gilt nach § 14 des Dritten Überleitungsgesetzes in Verbindung mit § 61 des Gesetzes über das Seelotswesen auch im Land Berlin.
+
 > § 8 Kursivdruck: Jetzt § 50 - SeelotG - 9515-1
 
 ### § 9
@@ -100,6 +106,16 @@ Diese Verordnung tritt am 1. September 1978 in Kraft.
 
 ### Schlußformel
 
-### Anlage 1 — (zu § 4 Abs. 1)
+Der Bundesminister für Verkehr
 
-### Anlage 2 — (zu § 4 Abs. 1)
+### Anlage 1 — (zu § 4 Abs. 1) Ausweis für Überseelotsen
+
+(Fundstelle: BGBl. I 1978, 1517)
+
+[Abbildung: siehe amtliche Fassung]
+
+### Anlage 2 — (zu § 4 Abs. 1) Ausweis für Seelotsen auf Seeschiffahrtstraßen außerhalb der Reviere
+
+(Fundstelle: BGBl. I 1978, 1518)
+
+[Abbildung: siehe amtliche Fassung]

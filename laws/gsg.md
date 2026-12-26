@@ -1,5 +1,4 @@
-# Gesetz zur Sicherung und Strukturverbesserung der gesetzlichen
-Krankenversicherung
+# Gesetz zur Sicherung und Strukturverbesserung der gesetzlichen Krankenversicherung
 
 **Abkürzung:** GSG
 **Ausfertigungsdatum:** 1992-12-21
@@ -8,6 +7,43 @@ Krankenversicherung
 ---
 
 ### Inhaltsübersicht
+
+| Artikel 1 | Änderung des Fünften Buches Sozialgesetzbuch |
+| --- | --- |
+| Artikel 2 | Zweite Änderung des Fünften Buches Sozialgesetzbuch |
+| Artikel 3 | Änderung des Vierten Buches Sozialgesetzbuch |
+| Artikel 4 | Änderung des Sechsten Buches Sozialgesetzbuch |
+| Artikel 5 | Änderung der Reichsversicherungsordnung |
+| Artikel 6 | Änderung des Gesetzes über die Krankenversicherung der Landwirte |
+| Artikel 7 | Änderung des Zweiten Gesetzes über die Krankenversicherung der Landwirte |
+| Artikel 8 | Änderung des Künstlersozialversicherungsgesetzes |
+| Artikel 9 | Änderung der Zulassungsverordnung für Vertragsärzte |
+| Artikel 10 | Änderung der Zulassungsverordnung für Vertragszahnärzte |
+| Artikel 11 | Änderung des Krankenhausfinanzierungsgesetzes |
+| Artikel 12 | Änderung der Bundespflegesatzverordnung |
+| Artikel 13 | Regelung über Maßstäbe und Grundsätze für den Personalbedarf in der stationären Krankenpflege (Pflege-Personalregelung) |
+| Artikel 14 | Krankenhausinvestitionsprogramm für das in Artikel 3 des Einigungsvertrages genannte Gebiet |
+| Artikel 15 | Änderung des Sozialgerichtsgesetzes |
+| Artikel 16 | Änderung des Bundesausbildungsförderungsgesetzes |
+| Artikel 17 | Änderung des Arbeitsförderungsgesetzes |
+| Artikel 18 | Änderung des Arzneimittelgesetzes |
+| Artikel 19 | Änderung des Gesetzes über das Apothekenwesen |
+| Artikel 20 | Änderung der Gebührenordnung für Ärzte |
+| Artikel 21 | Änderung der Gebührenordnung für Zahnärzte |
+| Artikel 22 | Änderung des Gesetzes über die Ausübung der Zahnheilkunde |
+| Artikel 23 | Budgetierung der Verwaltungsausgaben |
+| Artikel 24 | Rückkehr zum einheitlichen Verordnungsrang |
+| Artikel 25 | Änderung des Gesundheits-Reformgesetzes |
+| Artikel 26 | Unwirksamkeit gesetzeswidriger Vereinbarungen |
+| Artikel 27 | Rechtsverordnungen zur Erfüllung der gesetzlichen Verpflichtungen der Selbstverwaltung |
+| Artikel 28 | Erweiterung der Versicherungspflicht |
+| Artikel 29 | Arznei- und Heilmittelbudget für 1993 |
+| Artikel 30 | Preismoratorium für Arzneimittel |
+| Artikel 31 | (weggefallen) |
+| Artikel 32 | Sonderkündigungsrecht für versicherungsfreie Personen |
+| Artikel 33 | Überleitungsvorschriften |
+| Artikel 34 | Übergangsregelungen zum Risikostrukturausgleich |
+| Artikel 35 | Inkrafttreten, Außerkrafttreten |
 
 ### Eingangsformel
 
@@ -22,8 +58,7 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 (3)
 
-## Art 14: Krankenhausinvestitionsprogramm für das
-in Artikel 3 des Einigungsvertrages genannte Gebiet
+## Art 14: Krankenhausinvestitionsprogramm für das in Artikel 3 des Einigungsvertrages genannte Gebiet
 
 
 (1) Zur zügigen und nachhaltigen Verbesserung des Niveaus der stationären Versorgung der Bevölkerung in dem in Artikel 3 des Einigungsvertrages genannten Gebiet und zur Anpassung an das Niveau im übrigen Bundesgebiet beteiligen sich in dem in Artikel 3 des Einigungsvertrages genannten Gebiet die Benutzer des Krankenhauses oder ihre Kostenträger an den Investitionen nach § 9 Abs. 1 und 2 des Krankenhausfinanzierungsgesetzes in den Jahren 2002 bis 2014 durch einen Investitionszuschlag in Höhe von 5,62 Euro für jeden Berechnungstag eines tagesgleichen Pflegesatzes, bei Fallpauschalen für die entsprechenden Belegungstage. Der Zuschlag wird verwendet zur Finanzierung von Zinskosten von Darlehen oder von entsprechenden Kosten anderer privatwirtschaftlicher Finanzierungsformen oder für eine unmittelbare Investitionsfinanzierung. Die Länder vereinbaren die Einzelheiten des Verfahrens und die Verwendung der Mittel mit den in § 18 Abs. 1 Satz 2 des Krankenhausfinanzierungsgesetzes genannten Beteiligten.
@@ -45,20 +80,17 @@ in Artikel 3 des Einigungsvertrages genannte Gebiet
 
 (5) Die Aufsichtsbehörde kann bei Vorliegen außergewöhnlicher Umstände eine im einzelnen bestimmte Ausnahme von der Begrenzung der Verwaltungsausgaben nach den Absätzen 1 bis 3 gestatten.
 
-## Art 24: Rückkehr zum einheitlichen
-Verordnungsrang
+## Art 24: Rückkehr zum einheitlichen Verordnungsrang
 
 
 Die auf den Artikeln 9, 10, 12, 20 und 21 beruhenden Teile der dort geänderten Rechtsverordnungen können auf Grund der jeweils einschlägigen Ermächtigung in Verbindung mit diesem Artikel durch Rechtsverordnung geändert oder aufgehoben werden. Artikel 13 kann auf Grund des § 16 Satz 1 in Verbindung mit § 19 Abs. 2 des Krankenhausfinanzierungsgesetzes in der Fassung der Bekanntmachung vom 10. April 1991 (BGBl. I S. 886), geändert durch Artikel 10 des Gesetzes vom 20. Dezember 1991 (BGBl. I S. 2325), sowie in Verbindung mit diesem Artikel durch Rechtsverordnung geändert oder aufgehoben werden.
 
-## Art 26: Unwirksamkeit gesetzeswidriger
-Vereinbarungen
+## Art 26: Unwirksamkeit gesetzeswidriger Vereinbarungen
 
 
 Vertragliche Vereinbarungen sind in den Teilen unwirksam, in denen sie mit den Regelungen dieses Gesetzes nicht vereinbar sind. Dies gilt auch für Vereinbarungen, die vor dem 1. Januar 1993 abgeschlossen worden sind. Die Vertragsparteien haben die Vereinbarungen bis zum 31. März 1993 den gesetzlichen Vorgaben anzupassen. § 71 Abs. 2 des Fünften Buches Sozialgesetzbuch gilt entsprechend.
 
-## Art 27: Rechtsverordnungen zur Erfüllung der
-gesetzlichen Verpflichtungen der Selbstverwaltung
+## Art 27: Rechtsverordnungen zur Erfüllung der gesetzlichen Verpflichtungen der Selbstverwaltung
 
 
 Kommen Regelungen nach § 106 Abs. 3, § 115 Abs. 1 bis 4, § 135 Abs. 3 und 4, § 136 Abs. 1, § 296 Abs. 4, § 300 Abs. 3, § 301 Abs. 3, § 302 Abs. 2 des Fünften Buches Sozialgesetzbuch bis zum 31. Dezember 1994 nicht zustande, kann das Bundesministerium für Gesundheit und Soziale Sicherung mit Zustimmung des Bundesrates unter Beachtung der für die Selbstverwaltung geltenden Vorgaben jeweils entsprechende Regelungen durch Rechtsverordnung treffen.
@@ -80,6 +112,18 @@ Kommen Regelungen nach § 106 Abs. 3, § 115 Abs. 1 bis 4, § 135 Abs. 3 und 4, 
 2. 2,45 vom Hundert auf Grund der Senkung der Arzneimittelpreise nach Artikel 30,
 
 3. 1,51 vom Hundert auf Grund der Festsetzung weiterer Festbeträge nach § 35 des Fünften Buches Sozialgesetzbuch in den Jahren 1992 und 1993.
+
+Auf dieser Basis werden die Ausgaben für Arzneimittel erhöht um
+
+1. 1,74 vom Hundert auf Grund des Anstiegs der Arzneimittelpreise vom 1. Januar bis 30. April 1992,
+
+2. 0,9 vom Hundert auf Grund der Anhebung der Mehrwertsteuer für Arzneimittel zum 1. Januar 1993,
+
+3. 3,5 vom Hundert auf Grund einer einmaligen Berücksichtigung der gestiegenen Zahl der Vertragsärzte,
+
+4. 0,9 vom Hundert auf Grund der Leistungsverpflichtung der Krankenkassen für empfängnisverhütende Mittel nach § 24a Abs. 2 des Fünften Buches Sozialgesetzbuch.
+
+Die Vomhundertsätze nach Satz 2 sind jeweils auf die Ausgaben des Jahres 1991, die Vomhundertsätze nach Satz 3 jeweils auf das nach Satz 2 bereinigte Ausgabenniveau zu beziehen. Die Ausgaben für Heilmittel werden um den Vomhundertsatz erhöht, um den sich in den Jahren 1992 und 1993 die nach den §§ 270 und 270a des Fünften Buches Sozialgesetzbuch zu ermittelnden beitragspflichtigen Einnahmen der Mitglieder aller Krankenkassen mit Sitz im Bundesgebiet außerhalb des Beitrittsgebiets je Mitglied erhöhen. Satz 3 Nr. 3 gilt auch für Heilmittel. Für die Ausgaben für Verbandmittel gelten die Sätze 2 bis 4 entsprechend.
 
 (2) Die Ausgaben nach Absatz 1 Satz 1 werden für Krankenkassen, deren Geschäftsbereich den Geltungsbereich des Budgets nicht überschreitet, aus den Rechnungsergebnissen des Jahres 1991 auf der Grundlage der Kontenarten 430 und 450 bis 453 nach Anlage 1 zu § 25 der Allgemeinen Verwaltungsvorschrift über das Rechnungswesen in der Sozialversicherung vom 3. August 1981 ermittelt. Für Krankenkassen, deren Geschäftsbereich den Geltungsbereich des Budgets überschreitet, werden die Ausgaben zugrunde gelegt, die sich aus der Vervielfachung der Ausgaben für Arznei-, Verband- und Heilmittel je Behandlungsfall der jeweiligen Krankenkasse im Jahr 1991 mit der Zahl der von der jeweiligen Krankenkasse mit der Kassenärztlichen Vereinigung im Geltungsbereich des Budgets für das Jahr 1991 abgerechneten Behandlungsfälle ergeben. Die Ausgaben nach § 84 Abs. 1 Satz 4 des Fünften Buches Sozialgesetzbuch für das Jahr 1993 werden entsprechend ermittelt. Soweit ausreichende statistische Angaben über die Ausgaben im Geltungsbereich des Budgets nicht vorliegen, sind Schätzungen auf der Grundlage geeigneter Bezugsgrößen vorzunehmen.
 
@@ -104,12 +148,13 @@ Kommen Regelungen nach § 106 Abs. 3, § 115 Abs. 1 bis 4, § 135 Abs. 3 und 4, 
 
 2. höchstens 98 vom Hundert der am 1. Mai 1992 geltenden Preise bei Fertigarzneimitteln, die nicht der Verschreibungspflicht unterliegen.
 
+Die pharmazeutischen Hersteller haben die Preise entsprechend zu senken und rechtzeitig bekanntzugeben. Gibt ein Hersteller die Preise nicht oder nicht rechtzeitig bekannt, gelten die nach Satz 1 Nr. 1 und 2 höchstzulässigen Preise als Herstellerabgabepreise. Die Preise nach Satz 1 Nr. 1 und 2 sind den Großhandelszuschlägen nach § 2 und entsprechend den Apothekenzuschlägen nach § 3 der Arzneimittelpreisverordnung zugrunde zu legen. Die von den Krankenkassen an die Apotheken zu entrichtende Vergütung ist auf dieser Grundlage zu berechnen. Für Arzneimittel, die im Zeitraum vom 2. Mai bis zum 31. Dezember 1992 erstmals in den Markt eingeführt wurden, gelten die Sätze 1 bis 5 mit der Maßgabe, daß die Markteinführungspreise Bezugsgröße für die Preissenkung nach Satz 1 Nr. 1 und 2 sind. Die Preise für Arzneimittel, die nach dem 31. Dezember 1992 erstmals in den Markt eingeführt werden, dürfen in den Jahren 1993 und 1994 nicht erhöht werden. Für Arzneimittel, für die nach dem 31. Dezember 1992 Festbeträge nach § 35 des Fünften Buches Sozialgesetzbuch festgesetzt werden, gelten die Sätze 1 bis 7 ab dem Tag des Inkrafttretens dieser Festbeträge nicht.
+
 (2) Der Bundesminister für Gesundheit kann nach einer Überprüfung der Erforderlichkeit der Preisabschläge nach Absatz 1 entsprechend der Richtlinie des Rates der Europäischen Gemeinschaften vom 21. Dezember 1988 betreffend die Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch und ihre Einbeziehung in die staatlichen Krankenversicherungssysteme (89/105/EWG) die Preisabschläge durch Rechtsverordnung mit Zustimmung des Bundesrates aufheben oder verringern.
 
 (3) Absatz 1 gilt nicht für Arzneimittel, die nach § 34 Abs. 3 des Fünften Buches Sozialgesetzbuch von der Versorgung nach § 31 des Fünften Buches Sozialgesetzbuch ausgeschlossen sind.
 
-## Art 32: Sonderkündigungsrecht für
-versicherungsfreie Personen
+## Art 32: Sonderkündigungsrecht für versicherungsfreie Personen
 
 
 Versicherungsfreie Personen, die keinen Anspruch auf einen Beitragszuschuß nach § 257 des Fünften Buches Sozialgesetzbuch haben und bei einem privaten Versicherungsunternehmen versichert sind, können ab 1. Juli 1994 bei diesem Versicherungsunternehmen eine Bescheinigung darüber beantragen, daß der Versicherungsschutz die Bedingungen nach § 257 Abs. 2a Satz 1 Nr. 1 bis 4 des Fünften Buches Sozialgesetzbuch erfüllt. Erteilt das Versicherungsunternehmen diese Bescheinigung nicht innerhalb von zwei Monaten nach Antragseingang, kann der Versicherungsnehmer den Versicherungsvertrag innerhalb von zwei weiteren Monaten mit sofortiger Wirkung kündigen. Das Versicherungsunternehmen darf die Bescheinigung nur erteilen, wenn ihm die zuständige Aufsichtsbehörde bestätigt hat, daß es die Versicherung, die Grundlage des Versicherungsvertrages ist, nach den in Satz 1 genannten Voraussetzungen betreibt.
@@ -148,8 +193,7 @@ Bis zum 31. Dezember 1993 erfolgte Eintragungen in das Arztregister bleiben unbe
 
 Für Personen, die bis zum 31. Dezember 1992 aus der Versicherungspflicht ausscheiden, gelten § 9 Abs. 1 Nr. 1 des Fünften Buches Sozialgesetzbuch und § 6 Abs. 1 Nr. 1 des Zweiten Gesetzes über die Krankenversicherung der Landwirte jeweils in der bis dahin geltenden Fassung auch dann, wenn der Beitritt nach dem 31. Dezember 1992 der Krankenkasse angezeigt wird.
 
-### § 5 — Versorgung mit kieferorthopädischen Leistungen bei
-Erwachsenen
+### § 5 — Versorgung mit kieferorthopädischen Leistungen bei Erwachsenen
 
 Versicherte, die das achtzehnte Lebensjahr vollendet haben und deren kieferorthopädische Behandlung vor dem 1. Januar 1993 begonnen hat, haben Anspruch auf Übernahme der Kosten der kieferorthopädischen Behandlung einschließlich zahntechnischer Leistungen in der Höhe, wie sie das am 31. Dezember 1992 geltende Recht vorsah, wenn die Krankenkasse vor dem 5. November 1992 über den Anspruch bereits schriftlich entschieden hat.
 
@@ -167,8 +211,7 @@ Versicherte, deren zahnärztliche Behandlung zur Versorgung mit Zahnersatz oder 
 
 -
 
-### § 9 — Wirkung der Beanstandung von Entscheidungen der
-Schiedsämter
+### § 9 — Wirkung der Beanstandung von Entscheidungen der Schiedsämter
 
 -
 
@@ -184,13 +227,11 @@ Schiedsämter
 
 Der Verwaltungsrat nach § 10 wählt bis zum 31. Dezember 1995 den Vorstand sowie aus dessen Mitte den Vorstandsvorsitzenden und dessen Stellvertreter. Dabei ist § 35a des Vierten Buches Sozialgesetzbuch in der ab 1. Januar 1996 geltenden Fassung anzuwenden.
 
-### § 12 — Überleitungsvorschrift für die Verbände der
-Krankenkassen
+### § 12 — Überleitungsvorschrift für die Verbände der Krankenkassen
 
 Die §§ 10 und 11 gelten für die Landes- und Bundesverbände entsprechend.
 
-### § 13 — Überleitungsvorschrift für die Vereinigung von
-Ersatzkassen
+### § 13 — Überleitungsvorschrift für die Vereinigung von Ersatzkassen
 
 (1)
 
@@ -200,8 +241,7 @@ Ersatzkassen
 
 Wer am 31. Dezember 1992 auf Grund des Bezugs einer Rente aus der gesetzlichen Rentenversicherung versicherungspflichtig war oder wegen Beantragung einer Rente als Mitglied galt, bleibt für die Dauer des Bezugs dieser Rente oder bis zu dem Tag, an dem der Rentenantrag zurückgezogen oder die Ablehnung des Antrags unanfechtbar wird, auch dann versicherungspflichtig, wenn er die Voraussetzungen für die Versicherungspflicht nach § 5 Abs. 1 Nr. 11 des Fünften Buches Sozialgesetzbuch oder nach Artikel 56 Abs. 1 bis 3 des Gesundheits-Reformgesetzes nicht erfüllt.
 
-## Art 34: Übergangsregelungen zum
-Risikostrukturausgleich
+## Art 34: Übergangsregelungen zum Risikostrukturausgleich
 
 ### § 1
 

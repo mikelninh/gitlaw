@@ -20,9 +20,9 @@ Dieses Gesetz regelt die Wahrnehmung von Urheberrechten und verwandten Schutzrec
 
 (2) Um eine Verwertungsgesellschaft zu sein, muss die Organisation darüber hinaus mindestens eine der folgenden Bedingungen erfüllen:
 
-1.
+1. ihre Anteile werden von ihren Mitgliedern (§ 7) gehalten oder sie wird von ihren Mitgliedern beherrscht;
 
-2.
+2. sie ist nicht auf Gewinnerzielung ausgerichtet.
 
 ### § 3 — Abhängige Verwertungseinrichtung
 
@@ -34,9 +34,9 @@ Dieses Gesetz regelt die Wahrnehmung von Urheberrechten und verwandten Schutzrec
 
 (1) Eine unabhängige Verwertungseinrichtung ist eine Organisation, die über die Voraussetzungen einer Verwertungsgesellschaft gemäß § 2 Absatz 1 hinaus auch noch die folgenden Merkmale aufweist:
 
-1.
+1. ihre Anteile werden weder direkt noch indirekt, weder vollständig noch teilweise von ihren Berechtigten (§ 6) gehalten oder die Verwertungseinrichtung wird weder direkt noch indirekt, weder vollständig noch teilweise von ihren Berechtigten beherrscht und
 
-2.
+2. die Verwertungseinrichtung ist auf Gewinnerzielung ausgerichtet.
 
 (2) Für die unabhängige Verwertungseinrichtung gelten die §§ 36, 54, 55 und 56 Absatz 1 Nummer 1 bis 4 und 7 bis 9 entsprechend. Für die Aufsicht ist § 91 maßgeblich.
 
@@ -54,9 +54,9 @@ Berechtigter im Sinne dieses Gesetzes ist jeder Rechtsinhaber, der auf gesetzlic
 
 Mitglieder im Sinne dieses Gesetzes sind von der Verwertungsgesellschaft als Mitglied aufgenommene
 
-1.
+1. Berechtigte und
 
-2.
+2. Einrichtungen, die Rechtsinhaber vertreten.
 
 ### § 7a — Außenstehender
 
@@ -70,11 +70,13 @@ Nutzer im Sinne dieses Gesetzes ist jede natürliche oder juristische Person, di
 
 ### § 9 — Wahrnehmungszwang
 
-Die Verwertungsgesellschaft ist verpflichtet, auf Verlangen des Rechtsinhabers Rechte seiner Wahl an Arten von Werken und sonstigen Schutzgegenständen seiner Wahl in Gebieten seiner Wahl wahrzunehmen, wenn Die Bedingungen, zu denen die Verwertungsgesellschaft die Rechte des Berechtigten wahrnimmt (Wahrnehmungsbedingungen), müssen angemessen sein.
+Die Verwertungsgesellschaft ist verpflichtet, auf Verlangen des Rechtsinhabers Rechte seiner Wahl an Arten von Werken und sonstigen Schutzgegenständen seiner Wahl in Gebieten seiner Wahl wahrzunehmen, wenn
 
-1.
+1. die Rechte, die Werke und sonstigen Schutzgegenstände sowie die Gebiete zum Tätigkeitsbereich der Verwertungsgesellschaft gehören und
 
-2.
+2. der Wahrnehmung keine objektiven Gründe entgegenstehen.
+
+Die Bedingungen, zu denen die Verwertungsgesellschaft die Rechte des Berechtigten wahrnimmt (Wahrnehmungsbedingungen), müssen angemessen sein.
 
 > (+++ § 9 S. 2: Zur Nichtanwendung vgl. § 60 Abs. 1 +++)
 
@@ -94,9 +96,9 @@ Die Verwertungsgesellschaft legt Bedingungen fest, zu denen der Berechtigte jede
 
 (3) Die Verwertungsgesellschaft hat die Einnahmen aus den Rechten auch dann weiterhin nach den allgemeinen Vorschriften einzuziehen, zu verwalten und zu verteilen, wenn dem Berechtigten Einnahmen aus den Rechten zustehen
 
-1.
+1. für Nutzungen aus einem Zeitraum, bevor das Wahrnehmungsverhältnis wirksam beendet oder der Rechteentzug wirksam war, oder
 
-2.
+2. aus einem Nutzungsrecht, das die Verwertungsgesellschaft vergeben hat, bevor das Wahrnehmungsverhältnis wirksam beendet oder der Rechteentzug wirksam war.
 
 ### § 13 — Bedingungen für die Mitgliedschaft
 
@@ -120,37 +122,37 @@ Die Verwertungsgesellschaft sieht in dem Statut angemessene und wirksame Verfahr
 
 (1) Die Mitgliederhauptversammlung ist das Organ, in dem die Mitglieder mitwirken und ihr Stimmrecht ausüben. Die Verwertungsgesellschaft regelt in dem Statut, dass die Mitgliederhauptversammlung mindestens beschließt über:
 
-1.
+1. das Statut der Verwertungsgesellschaft (§ 13);
 
-2.
+2. den jährlichen Transparenzbericht (§ 58);
 
-3.
+3. die Bestellung und Abberufung des Abschlussprüfers oder die Mitgliedschaft in einem genossenschaftlichen Prüfungsverband;
 
-4.
+4. Zusammenschlüsse und Bündnisse unter Beteiligung der Verwertungsgesellschaft, die Gründung von Tochtergesellschaften, die Übernahme anderer Organisationen und den Erwerb von Anteilen oder Rechten an anderen Organisationen durch die Verwertungsgesellschaft;
 
-5.
+5. die Grundsätze des Risikomanagements;
 
-6.
+6. den Verteilungsplan (§ 27);
 
-7.
+7. die Verwendung der nicht verteilbaren Einnahmen aus den Rechten (§ 30);
 
-8.
+8. die allgemeine Anlagepolitik in Bezug auf die Einnahmen aus den Rechten (§ 25);
 
-9.
+9. die allgemeinen Grundsätze für die Abzüge von den Einnahmen aus den Rechten (§ 31 Absatz 1), einschließlich der allgemeinen Grundsätze für Abzüge zur Deckung der Verwaltungskosten (§ 31 Absatz 2) und gegebenenfalls der Abzüge für die Förderung kulturell bedeutender Werke und Leistungen und für die Einrichtung und den Betrieb von Vorsorge- und Unterstützungseinrichtungen (§ 32);
 
-10.
+10. den Erwerb, den Verkauf und die Beleihung unbeweglicher Sachen;
 
-11.
+11. die Aufnahme und die Vergabe von Darlehen sowie die Stellung von Darlehenssicherheiten;
 
-12.
+12. den Abschluss, den Inhalt und die Beendigung von Repräsentationsvereinbarungen (§ 44);
 
-13.
+13. die Wahrnehmungsbedingungen (§ 9 Satz 2);
 
-14.
+14. die Tarife (§§ 38 bis 40);
 
-15.
+15. die zum Tätigkeitsbereich gehörenden Rechte;
 
-16.
+16. die Bedingungen, zu denen der Berechtigte jedermann das Recht einräumen kann, seine Werke oder sonstige Schutzgegenstände für nicht kommerzielle Zwecke zu nutzen (§ 11).
 
 (2) Die Mitgliederhauptversammlung kann beschließen, dass die Befugnisse nach Absatz 1 Satz 2 Nummer 3 bis 5 und 10 bis 14 dem Aufsichtsgremium nach § 22 übertragen werden.
 
@@ -158,13 +160,13 @@ Die Verwertungsgesellschaft sieht in dem Statut angemessene und wirksame Verfahr
 
 (1) Die Verwertungsgesellschaft regelt in dem Statut, dass die Mitgliederhauptversammlung beschließt über die Ernennung und Entlassung sowie über die Vergütung und sonstigen Leistungen
 
-1.
+1. der Personen, die kraft Gesetzes oder nach dem Statut zur Vertretung der Verwertungsgesellschaft berechtigt sind,
 
-2.
+2. der Mitglieder des Aufsichtsrats,
 
-3.
+3. der Mitglieder des Verwaltungsrats,
 
-4.
+4. der Mitglieder des Aufsichtsgremiums (§ 22), sofern dessen Befugnisse nicht von dem Aufsichts- oder Verwaltungsrat wahrgenommen werden.
 
 (2) Die Mitgliederhauptversammlung kann beschließen, dass die Befugnisse nach Absatz 1 hinsichtlich der Personen, die kraft Gesetzes oder nach dem Statut zur Vertretung berechtigt sind, dem Aufsichtsrat oder dem Aufsichtsgremium nach § 22 übertragen werden.
 
@@ -186,15 +188,15 @@ Die Verwertungsgesellschaft sieht in dem Statut angemessene und wirksame Verfahr
 
 (2) In dem Statut der Verwertungsgesellschaft ist mindestens zu regeln:
 
-1.
+1. die Anzahl und Zusammensetzung der Delegierten;
 
-2.
+2. das Verfahren zur Wahl der Delegierten;
 
-3.
+3. dass die Delegierten zur Teilnahme an der Mitgliederhauptversammlung berechtigt sind;
 
-4.
+4. dass die Delegierten stimmberechtigt mindestens an Entscheidungen über die in § 17 Absatz 1 Satz 2 Nummer 6 bis 9 und 12 bis 16, Absatz 2 sowie die in § 18 genannten Angelegenheiten, mit Ausnahme der Entscheidungen über die Ernennung und Entlassung der in § 18 Absatz 1 genannten Personen, mitwirken können und
 
-5.
+5. dass die Delegierten an Entscheidungen der Mitgliederhauptversammlung, an denen sie nicht stimmberechtigt mitwirken, jedenfalls beratend mitwirken können.
 
 (3) Für die Mitwirkung der Delegierten an der Mitgliederhauptversammlung gilt § 19 Absatz 3 entsprechend.
 
@@ -208,13 +210,13 @@ Die Verwertungsgesellschaft sieht in dem Statut angemessene und wirksame Verfahr
 
 (3) Die Personen, die kraft Gesetzes oder nach dem Statut zur Vertretung der Verwertungsgesellschaft berechtigt sind, geben gegenüber der Mitgliederhauptversammlung mindestens einmal jährlich eine persönliche Erklärung mit folgendem Inhalt ab:
 
-1.
+1. ihre Beteiligungen an der Verwertungsgesellschaft,
 
-2.
+2. die Höhe ihrer Vergütung und sonstigen Leistungen, die von der Verwertungsgesellschaft im abgelaufenen Geschäftsjahr bezogen wurden,
 
-3.
+3. die Höhe der Beträge, die sie in der Eigenschaft als Berechtigter (§ 6) von der Verwertungsgesellschaft im abgelaufenen Geschäftsjahr erhalten haben, und
 
-4.
+4. Art und Umfang eines tatsächlichen oder möglichen Konflikts zwischen ihren persönlichen Interessen und den Interessen der Verwertungsgesellschaft oder zwischen ihren Pflichten gegenüber der Verwertungsgesellschaft und ihren Pflichten gegenüber einer anderen natürlichen oder juristischen Person.
 
 (4) Für die Zwecke der persönlichen Erklärung über die Höhe der in Absatz 3 Nummer 3 genannten Beträge kann die Verwertungsgesellschaft angemessene Stufen festlegen.
 
@@ -228,11 +230,11 @@ Die Verwertungsgesellschaft sieht in dem Statut angemessene und wirksame Verfahr
 
 (3) Das Aufsichtsgremium hat mindestens folgende Befugnisse und Aufgaben:
 
-1.
+1. die Befugnisse, die ihm von der Mitgliederhauptversammlung übertragen werden;
 
-2.
+2. die Tätigkeit und die Aufgabenerfüllung derjenigen Personen zu überwachen, die kraft Gesetzes oder nach dem Statut zur Vertretung der Verwertungsgesellschaft berechtigt sind;
 
-3.
+3. die Tätigkeit und die Aufgabenerfüllung derjenigen Personen zu überwachen, die kraft Gesetzes oder nach dem Statut zur Vertretung einer von der Verwertungsgesellschaft abhängigen Verwertungseinrichtung berechtigt sind, soweit die abhängige Verwertungseinrichtung Tätigkeiten einer Verwertungsgesellschaft ausübt.
 
 (4) Das Aufsichtsgremium tritt regelmäßig zusammen und berichtet der Mitgliederhauptversammlung mindestens einmal im Jahr über seine Tätigkeit.
 
@@ -248,9 +250,9 @@ Die Verwertungsgesellschaft hat die Einnahmen aus den Rechten, einschließlich d
 
 Die Verwertungsgesellschaft weist in der Buchführung getrennt aus:
 
-1.
+1. die Einnahmen aus den Rechten,
 
-2.
+2. ihr eigenes Vermögen, die Erträge aus dem eigenen Vermögen sowie die Einnahmen zur Deckung der Verwaltungskosten und aus sonstiger Tätigkeit.
 
 ### § 25 — Anlage der Einnahmen aus den Rechten
 
@@ -258,11 +260,11 @@ Die Verwertungsgesellschaft weist in der Buchführung getrennt aus:
 
 (2) Die Anlagerichtlinie muss
 
-1.
+1. der allgemeinen Anlagepolitik (§ 17 Absatz 1 Satz 2 Nummer 8) und den Grundsätzen des Risikomanagements (§ 17 Absatz 1 Satz 2 Nummer 5) entsprechen;
 
-2.
+2. gewährleisten, dass die Anlage der Rechtsverordnung nach § 240a Absatz 1 Nummer 2 des Bürgerlichen Gesetzbuchs entsprechend oder in anderen Anlageformen unter Beachtung der Grundsätze einer wirtschaftlichen Vermögensverwaltung gemäß § 1798 Absatz 1 Satz 1 des Bürgerlichen Gesetzbuchs erfolgt;
 
-3.
+3. gewährleisten, dass die Anlagen in angemessener Weise so gestreut werden, dass eine zu große Abhängigkeit von einem bestimmten Vermögenswert und eine Risikokonzentration im Portfolio insgesamt vermieden werden.
 
 (3) Die Verwertungsgesellschaft lässt die Vereinbarkeit der Anlagerichtlinie und jeder Änderung der Anlagerichtlinie mit den Vorgaben nach Absatz 2 durch einen Wirtschaftsprüfer oder eine Wirtschaftsprüfungsgesellschaft unverzüglich prüfen und bestätigen.
 
@@ -270,13 +272,13 @@ Die Verwertungsgesellschaft weist in der Buchführung getrennt aus:
 
 Die Verwertungsgesellschaft darf die Einnahmen aus den Rechten nur zu folgenden Zwecken verwenden:
 
-1.
+1. zur Verteilung an die Berechtigten (§ 27) und an andere Verwertungsgesellschaften im Rahmen von Repräsentationsvereinbarungen (§ 46);
 
-2.
+2. gemäß einem nach § 17 Absatz 1 Satz 2 Nummer 7 gefassten Beschluss, soweit die Einnahmen aus den Rechten nicht verteilbar sind;
 
-3.
+3. gemäß einem nach § 17 Absatz 1 Satz 2 Nummer 9 gefassten Beschluss über Abzüge zur Deckung der Verwaltungskosten;
 
-4.
+4. gemäß einem nach § 17 Absatz 1 Satz 2 Nummer 9 gefassten Beschluss über Abzüge zur Förderung kulturell bedeutender Werke und Leistungen und für die Einrichtung und den Betrieb von Vorsorge- und Unterstützungseinrichtungen (§ 32).
 
 ### § 27 — Verteilungsplan
 
@@ -312,13 +314,13 @@ Ist der Verleger nach § 63a Absatz 2 und 3 des Urheberrechtsgesetzes oder nach 
 
 (2) Insbesondere stellt die Verwertungsgesellschaft ihren Mitgliedern, ihren Berechtigten und allen Verwertungsgesellschaften, für die sie im Rahmen einer Repräsentationsvereinbarung Rechte wahrnimmt, spätestens drei Monate nach Ablauf der Verteilungsfrist (§ 28), soweit verfügbar, folgende Angaben über die Werke und sonstigen Schutzgegenstände, deren Berechtigte nicht festgestellt oder ausfindig gemacht werden konnten, zur Verfügung:
 
-1.
+1. den Titel des Werks oder sonstigen Schutzgegenstands,
 
-2.
+2. den Namen des Berechtigten, der nicht festgestellt oder ausfindig gemacht werden kann,
 
-3.
+3. den Namen des betreffenden Verlegers oder Herstellers und
 
-4.
+4. alle sonstigen erforderlichen Informationen, die zur Feststellung des Berechtigten beitragen könnten.
 
 (3) Die Verwertungsgesellschaft veröffentlicht die Angaben nach Absatz 2 spätestens ein Jahr nach Ablauf der Dreimonatsfrist, wenn der Berechtigte nicht inzwischen festgestellt oder ausfindig gemacht werden konnte.
 
@@ -352,13 +354,13 @@ Ist der Verleger nach § 63a Absatz 2 und 3 des Urheberrechtsgesetzes oder nach 
 
 (2) Als Gegenstand einer Beschwerde sind dabei insbesondere zu benennen:
 
-1.
+1. die Aufnahme und die Beendigung der Rechtewahrnehmung oder der Entzug von Rechten,
 
-2.
+2. die Bedingungen für die Mitgliedschaft und die Wahrnehmungsbedingungen,
 
-3.
+3. die Einziehung, Verwaltung und Verteilung der Einnahmen aus den Rechten,
 
-4.
+4. die Abzüge von den Einnahmen aus den Rechten.
 
 (3) Die Verwertungsgesellschaft entscheidet über Beschwerden in Textform. Soweit die Verwertungsgesellschaft der Beschwerde nicht abhilft, hat sie dies zu begründen.
 
@@ -388,9 +390,9 @@ Die Verwertungsgesellschaft ist verpflichtet, über die von ihr wahrgenommenen R
 
 Kommt eine Einigung über die Höhe der Vergütung für die Einräumung von Nutzungsrechten nicht zustande, so gelten die Nutzungsrechte als eingeräumt, wenn die Vergütung
 
-1.
+1. in Höhe des vom Nutzer anerkannten Betrages an die Verwertungsgesellschaft gezahlt worden ist und
 
-2.
+2. in Höhe der darüber hinausgehenden Forderung der Verwertungsgesellschaft unter Vorbehalt an die Verwertungsgesellschaft gezahlt oder zu ihren Gunsten hinterlegt worden ist.
 
 > (+++ § 37: Zur Nichtanwendung vgl. § 60 Abs. 2 +++)
 
@@ -434,11 +436,11 @@ Die Verwertungsgesellschaft stellt Tarife auf über die Vergütung, die sie aufg
 
 (2) Nach der Veranstaltung hat der Veranstalter der Verwertungsgesellschaft eine Aufstellung über die bei der Veranstaltung genutzten Werke zu übersenden. Dies gilt nicht für
 
-1.
+1. die Wiedergabe eines Werkes mittels Tonträger,
 
-2.
+2. die Wiedergabe von Funksendungen eines Werkes sowie
 
-3.
+3. Veranstaltungen, auf denen in der Regel nicht geschützte oder nur unwesentlich bearbeitete nicht geschützte Werke der Musik aufgeführt werden.
 
 (3) Soweit für die Verteilung von Einnahmen aus der Wahrnehmung von Rechten zur Wiedergabe von Funksendungen Auskünfte der Sendeunternehmen erforderlich sind, die die Funksendungen veranstaltet haben, erteilen diese Sendeunternehmen der Verwertungsgesellschaft die Auskünfte gegen Erstattung der Unkosten.
 
@@ -468,19 +470,19 @@ Die beauftragte Verwertungsgesellschaft darf von den Einnahmen aus den Rechten, 
 
 Die beauftragte Verwertungsgesellschaft informiert spätestens zwölf Monate nach Ablauf eines jeden Geschäftsjahres die Verwertungsgesellschaften, für die sie in diesem Geschäftsjahr auf Grundlage einer Repräsentationsvereinbarung Rechte wahrgenommen hat, elektronisch mindestens über:
 
-1.
+1. die in diesem Geschäftsjahr der beauftragenden Verwertungsgesellschaft zugewiesenen Einnahmen aus denjenigen Rechten, die von der Repräsentationsvereinbarung umfasst sind, aufgeschlüsselt nach Kategorie der Rechte und Art der Nutzung;
 
-2.
+2. die in diesem Geschäftsjahr an die beauftragende Verwertungsgesellschaft ausgeschütteten Einnahmen aus denjenigen Rechten, die von der Repräsentationsvereinbarung umfasst sind, aufgeschlüsselt nach Kategorie der Rechte und Art der Nutzung;
 
-3.
+3. sämtliche der beauftragenden Verwertungsgesellschaft zugewiesenen, aber noch nicht ausgeschütteten Einnahmen aus den Rechten;
 
-4.
+4. die in diesem Geschäftsjahr zur Deckung der Verwaltungskosten vorgenommenen Abzüge von den Einnahmen aus den Rechten;
 
-5.
+5. die in diesem Geschäftsjahr für andere Zwecke als zur Deckung der Verwaltungskosten vorgenommenen Abzüge aus den Einnahmen von den Rechten;
 
-6.
+6. Informationen zu den mit Nutzern abgeschlossenen Verträgen sowie zu Vertragsanfragen von Nutzern, die abgelehnt wurden, soweit sich die Verträge und Vertragsanfragen auf Werke und andere Schutzgegenstände beziehen, die von der Repräsentationsvereinbarung umfasst sind, und
 
-7.
+7. die Beschlüsse der Mitgliederhauptversammlung, sofern die Beschlüsse für die Wahrnehmung der unter die Repräsentationsvereinbarung fallenden Rechte maßgeblich sind.
 
 > (+++ § 47: Zur Anwendung vgl. § 135 Abs. 2 +++)
 
@@ -518,23 +520,23 @@ Macht die Verwertungsgesellschaft einen Auskunftsanspruch geltend, der nur durch
 
 (1) Die Einräumung von Rechten am Werk eines Außenstehenden ist unter folgenden Voraussetzungen wirksam:
 
-1.
+1. die Verwertungsgesellschaft ist repräsentativ (§ 51b),
 
-2.
+2. die Einholung der Nutzungserlaubnis von allen betroffenen Außenstehenden durch den Nutzer oder die Verwertungsgesellschaft ist unzumutbar,
 
-3.
+3. die Rechtseinräumung beschränkt sich auf Nutzungen im Inland,
 
-4.
+4. die Verwertungsgesellschaft informiert während einer angemessen Frist von mindestens drei Monaten vor der Rechtseinräumung auf ihrer Internetseite
 
-a)
+a) darüber, dass sie in der Lage ist, kollektive Lizenzen mit erweiterter Wirkung zu erteilen,
 
-b)
+b) über die Wirkungen kollektiver Lizenzen mit erweiterter Wirkung für Außenstehende,
 
-c)
+c) über die Nutzungsarten, Werkarten und Gruppen von Rechtsinhabern, die in die kollektiven Lizenzen mit erweiterter Wirkung einbezogen werden sollen,
 
-d)
+d) über das Recht der Außenstehenden zum Widerspruch,
 
-5.
+5. der Außenstehende hat innerhalb der in Nummer 4 bestimmten Frist der Rechtseinräumung nicht widersprochen.
 
 (2) Die Verwertungsgesellschaft stellt die Informationen gemäß Absatz 1 Nummer 4 dauerhaft auf ihrer Internetseite zur Verfügung.
 
@@ -554,23 +556,25 @@ d)
 
 ### § 52a — Wirksamkeit der Rechtseinräumung und dauerhafte Information bei nicht verfügbaren Werken
 
-(1) Die Einräumung von Rechten am Werk eines Außenstehenden nach § 52 ist unter folgenden Voraussetzungen wirksam: Die Einräumung des Rechts der Vervielfältigung ist abweichend von Satz 1 Nummer 5 bereits mit Beginn der Bekanntgabe der Informationen im Online-Portal des Amtes der Europäischen Union für geistiges Eigentum zulässig.
+(1) Die Einräumung von Rechten am Werk eines Außenstehenden nach § 52 ist unter folgenden Voraussetzungen wirksam:
 
-1.
+1. die Verwertungsgesellschaft ist repräsentativ (§ 51b),
 
-2.
+2. die Rechtseinräumung beschränkt sich auf die Vervielfältigung, Verbreitung, öffentliche Zugänglichmachung und sonstige öffentliche Wiedergabe zu nicht kommerziellen Zwecken,
 
-3.
+3. das betreffende Werk befindet sich im Bestand der Kulturerbe-Einrichtung,
 
-4.
+4. die Verwertungsgesellschaft informiert sechs Monate vor Beginn der Rechtseinräumung im Online-Portal des Amtes der Europäischen Union für geistiges Eigentum über
 
-a)
+a) das betreffende Werk,
 
-b)
+b) die Vertragsparteien, die betroffenen Nutzungsrechte, deren Geltungsbereich,
 
-c)
+c) das Recht des Außenstehenden zum Widerspruch,
 
-5.
+5. der Außenstehende hat innerhalb der in Nummer 4 bestimmten Frist der Rechtseinräumung nicht widersprochen.
+
+Die Einräumung des Rechts der Vervielfältigung ist abweichend von Satz 1 Nummer 5 bereits mit Beginn der Bekanntgabe der Informationen im Online-Portal des Amtes der Europäischen Union für geistiges Eigentum zulässig.
 
 (2) Die Verwertungsgesellschaft belässt die Informationen gemäß Absatz 1 Satz 1 Nummer 4 dauerhaft im Online-Portal des Amtes der Europäischen Union für geistiges Eigentum.
 
@@ -590,19 +594,19 @@ Soll die beabsichtigte Nutzung Werkreihen umfassen, die überwiegend Werke aus S
 
 Das Bundesministerium der Justiz und für Verbraucherschutz wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates Folgendes näher zu regeln:
 
-1.
+1. Ausübung und Rechtsfolgen des Widerspruchs des Außenstehenden (§ 51 Absatz 2 und § 52 Absatz 2),
 
-2.
+2. Unzumutbarkeit des Rechteerwerbs (§ 51a Absatz 1 Nummer 2),
 
-3.
+3. Informationspflichten (§ 51a Absatz 1 Nummer 4 und § 52a Absatz 1 Satz 1 Nummer 4),
 
-4.
+4. Angemessenheit der Frist (§ 51a Absatz 1 Nummer 4),
 
-5.
+5. Repräsentativität von Verwertungsgesellschaften, einschließlich Vermutungswirkung und gemeinsamem Handeln mehrerer Verwertungsgesellschaften (§ 51b),
 
-6.
+6. weitere Anforderungen zur Verfügbarkeit von Werken, einschließlich des zur Ermittlung der Verfügbarkeit erforderlichen vertretbaren Aufwands und der Wahrung der Urheberpersönlichkeitsrechte insbesondere bei nicht veröffentlichten Werken (§ 52b),
 
-7.
+7. Nutzung von Werkreihen aus Drittstaaten (§ 52c).
 
 ### § 52e — Anwendung auf verwandte Schutzrechte
 
@@ -614,9 +618,9 @@ Die Bestimmungen dieses Abschnitts sind auch auf verwandte Schutzrechte im Sinne
 
 (1) Bevor die Verwertungsgesellschaft die Zustimmung des Rechtsinhabers zur Wahrnehmung seiner Rechte einholt, informiert sie den Rechtsinhaber über:
 
-1.
+1. die ihm nach den §§ 9 bis 12 zustehenden Rechte einschließlich der in § 11 genannten Bedingungen sowie
 
-2.
+2. die Abzüge von den Einnahmen aus den Rechten, einschließlich der Abzüge zur Deckung der Verwaltungskosten.
 
 (2) Die Verwertungsgesellschaft führt die Rechte nach den §§ 9 bis 12 in dem Statut oder in den Wahrnehmungsbedingungen auf.
 
@@ -624,19 +628,19 @@ Die Bestimmungen dieses Abschnitts sind auch auf verwandte Schutzrechte im Sinne
 
 Die Verwertungsgesellschaft informiert spätestens zwölf Monate nach Ablauf eines jeden Geschäftsjahres alle Berechtigten, an die sie in diesem Geschäftsjahr Einnahmen aus den Rechten verteilt hat, mindestens über:
 
-1.
+1. alle Kontaktdaten, die von der Verwertungsgesellschaft mit Zustimmung des Berechtigten dazu verwendet werden können, den Berechtigten festzustellen und ausfindig zu machen,
 
-2.
+2. die in diesem Geschäftsjahr dem Berechtigten zugewiesenen Einnahmen aus den Rechten,
 
-3.
+3. die in diesem Geschäftsjahr an den Berechtigten ausgeschütteten Einnahmen aus den Rechten nach Kategorien der wahrgenommenen Rechte und Art der Nutzungen,
 
-4.
+4. den Zeitraum, in dem die Nutzungen, für die Einnahmen aus den Rechten an den Berechtigten verteilt wurden, stattgefunden haben, sofern nicht sachliche Gründe im Zusammenhang mit Meldungen von Nutzern die Verwertungsgesellschaft daran hindern, diese Angaben zur Verfügung zu stellen,
 
-5.
+5. die in diesem Geschäftsjahr zur Deckung der Verwaltungskosten vorgenommenen Abzüge von den Einnahmen aus den Rechten,
 
-6.
+6. die in diesem Geschäftsjahr für andere Zwecke als zur Deckung der Verwaltungskosten vorgenommenen Abzüge von den Einnahmen aus den Rechten, einschließlich gegebenenfalls vorgenommener Abzüge zur Förderung kulturell bedeutender Werke und Leistungen, und für die Einrichtung und den Betrieb von Vorsorge- und Unterstützungseinrichtungen und
 
-7.
+7. sämtliche dem Berechtigten zugewiesenen, aber noch nicht ausgeschütteten Einnahmen aus den Rechten.
 
 > (+++ § 54: Zur Anwendung vgl. § 135 Abs. 2 +++)
 
@@ -644,9 +648,9 @@ Die Verwertungsgesellschaft informiert spätestens zwölf Monate nach Ablauf ein
 
 (1) Die Verwertungsgesellschaft informiert die Rechtsinhaber, die Verwertungsgesellschaften, für die sie auf der Grundlage einer Repräsentationsvereinbarung Rechte wahrnimmt, und die Nutzer jeweils auf hinreichend begründete Anfrage unverzüglich und elektronisch mindestens über:
 
-1.
+1. die Werke oder sonstigen Schutzgegenstände sowie die Rechte, die sie unmittelbar oder auf Grundlage von Repräsentationsvereinbarungen wahrnimmt, und die jeweils umfassten Gebiete oder
 
-2.
+2. die Arten von Werken oder sonstigen Schutzgegenständen sowie die Rechte, die sie unmittelbar oder auf Grundlage einer Repräsentationsvereinbarung wahrnimmt, und die jeweils umfassten Gebiete, wenn aufgrund des Tätigkeitsbereichs der Verwertungsgesellschaft Werke und sonstige Schutzgegenstände nicht bestimmt werden können.
 
 (2) Die Verwertungsgesellschaft darf, soweit dies erforderlich ist, angemessene Maßnahmen ergreifen, um die Richtigkeit und Integrität der Informationen zu schützen, um ihre Weiterverwendung zu kontrollieren und um wirtschaftlich sensible Informationen zu schützen.
 
@@ -656,31 +660,31 @@ Die Verwertungsgesellschaft informiert spätestens zwölf Monate nach Ablauf ein
 
 (1) Die Verwertungsgesellschaft veröffentlicht mindestens die folgenden Informationen auf ihrer Internetseite:
 
-1.
+1. das Statut,
 
-2.
+2. die Wahrnehmungsbedingungen, einschließlich der Bedingungen für die Beendigung des Wahrnehmungsverhältnisses und den Entzug von Rechten,
 
-3.
+3. die Standardnutzungsverträge,
 
-4.
+4. die Tarife und die Standardvergütungssätze, jeweils einschließlich Ermäßigungen,
 
-5.
+5. die von ihr geschlossenen Gesamtverträge,
 
-6.
+6. eine Liste der Personen, die kraft Gesetzes oder nach dem Statut zur Vertretung der Verwertungsgesellschaft berechtigt sind,
 
-7.
+7. den Verteilungsplan,
 
-8.
+8. die allgemeinen Grundsätze für die zur Deckung der Verwaltungskosten vorgenommenen Abzüge von den Einnahmen aus den Rechten,
 
-9.
+9. die allgemeinen Grundsätze für die für andere Zwecke als zur Deckung der Verwaltungskosten vorgenommenen Abzüge von den Einnahmen aus den Rechten, einschließlich gegebenenfalls vorgenommener Abzüge zur Förderung kulturell bedeutender Werke und Leistungen, und für die Einrichtung und den Betrieb von Vorsorge- und Unterstützungseinrichtungen,
 
-10.
+10. die allgemeinen Grundsätze für die Verwendung der nicht verteilbaren Einnahmen aus den Rechten,
 
-11.
+11. eine Aufstellung der von ihr geschlossenen Repräsentationsvereinbarungen und die Namen der Verwertungsgesellschaften, mit denen die Verträge geschlossen wurden,
 
-12.
+12. die Regelungen zum Beschwerdeverfahren nach § 33 sowie die Angabe, in welchen Streitfällen die Schiedsstelle nach den §§ 92 bis 94 angerufen werden kann,
 
-13.
+13. die Regelungen gemäß § 63 zur Berichtigung der Daten, auf die in § 61 Absatz 2 Bezug genommen wird, und zur Berichtigung der Informationen nach § 62 Absatz 1.
 
 (2) Die Verwertungsgesellschaft hält die Informationen auf dem aktuellen Stand.
 
@@ -734,13 +738,13 @@ Die Verwertungsgesellschaft informiert spätestens zwölf Monate nach Ablauf ein
 
 (2) Die Verwertungsgesellschaft muss insbesondere
 
-1.
+1. jedes Musikwerk, an dem sie Online-Rechte wahrnimmt, korrekt bestimmen können;
 
-2.
+2. für jedes Musikwerk und jeden Teil eines Musikwerks, an dem sie Online-Rechte wahrnimmt, die Online-Rechte, und zwar vollständig oder teilweise und in Bezug auf jedes umfasste Gebiet, sowie den zugehörigen Rechtsinhaber bestimmen können;
 
-3.
+3. eindeutige Kennungen verwenden, um Rechtsinhaber und Musikwerke zu bestimmen, unter möglichst weitgehender Berücksichtigung der freiwilligen branchenüblichen Standards und Praktiken, die auf internationaler Ebene entwickelt wurden;
 
-4.
+4. geeignete Mittel verwenden, um Unstimmigkeiten in den Daten anderer Verwertungsgesellschaften, die gebietsübergreifend Online-Rechte an Musikwerken vergeben, unverzüglich und wirksam erkennen und klären zu können.
 
 > (+++ § 61: Zur Nichtanwendung vgl. § 74 +++)
 
@@ -748,11 +752,11 @@ Die Verwertungsgesellschaft informiert spätestens zwölf Monate nach Ablauf ein
 
 (1) Die Verwertungsgesellschaft informiert auf hinreichend begründete Anfrage Anbieter von Online-Diensten, Berechtigte, Rechtsinhaber, deren Rechte sie auf Grundlage einer Repräsentationsvereinbarung wahrnimmt, und andere Verwertungsgesellschaften elektronisch über:
 
-1.
+1. die Musikwerke, an denen sie aktuell Online-Rechte wahrnimmt,
 
-2.
+2. die aktuell vollständig oder teilweise von ihr wahrgenommenen Online-Rechte und
 
-3.
+3. die aktuell von der Wahrnehmung umfassten Gebiete.
 
 (2) Die Verwertungsgesellschaft darf, soweit dies erforderlich ist, angemessene Maßnahmen ergreifen, um die Richtigkeit und Integrität der Daten zu schützen, um ihre Weiterverwendung zu kontrollieren und um wirtschaftlich sensible Informationen zu schützen.
 
@@ -808,11 +812,11 @@ Die Verwertungsgesellschaft überwacht die Nutzung von Musikwerken durch den Anb
 
 (2) Bei jeder Ausschüttung informiert die Verwertungsgesellschaft den Berechtigten mindestens über:
 
-1.
+1. den Zeitraum der Nutzungen, für die dem Berechtigten eine Vergütung zusteht, sowie die Gebiete, in denen seine Musikwerke genutzt wurden;
 
-2.
+2. die eingezogenen Beträge, die Abzüge sowie die von der Verwertungsgesellschaft verteilten Beträge für jedes Online-Recht an einem Musikwerk, mit dessen Wahrnehmung der Berechtigte die Verwertungsgesellschaft beauftragt hat;
 
-3.
+3. die für den Berechtigten eingezogenen Beträge, die Abzüge sowie die von der Verwertungsgesellschaft verteilten Beträge, aufgeschlüsselt nach den einzelnen Anbietern eines Online-Dienstes.
 
 (3) Im Rahmen von Repräsentationsvereinbarungen gelten die Absätze 1 und 2 für die Verteilung an die beauftragende Verwertungsgesellschaft entsprechend. Die beauftragende Verwertungsgesellschaft ist für die Verteilung der Beträge und die Weiterleitung der Informationen an ihre Berechtigten verantwortlich, soweit die Verwertungsgesellschaften keine abweichende Vereinbarung treffen.
 
@@ -834,9 +838,9 @@ Die Verwertungsgesellschaft überwacht die Nutzung von Musikwerken durch den Anb
 
 (2) Sind die Informationen nach Absatz 1 unzureichend oder stellt die beauftragende Verwertungsgesellschaft die Informationen in einer Weise zur Verfügung, dass die beauftragte Verwertungsgesellschaft die Anforderungen dieses Teils nicht erfüllen kann, so ist die beauftragte Verwertungsgesellschaft berechtigt,
 
-1.
+1. der beauftragenden Verwertungsgesellschaft die Kosten in Rechnung zu stellen, die für die Erfüllung der Anforderungen vernünftigerweise entstanden sind, oder
 
-2.
+2. diejenigen Werke von der Wahrnehmung auszuschließen, zu denen nur unzureichende oder nicht verwendbare Informationen vorliegen.
 
 > (+++ § 70: Zur Nichtanwendung vgl. § 74 +++)
 
@@ -892,11 +896,11 @@ Dieser Teil findet keine Anwendung, soweit die Verwertungsgesellschaft auf der G
 
 (2) Eine Verwertungsgesellschaft mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum bedarf abweichend von Absatz 1 einer Erlaubnis nur für die Wahrnehmung
 
-1.
+1. der in § 49 Absatz 1 genannten Vergütungsansprüche,
 
-2.
+2. des in § 50 genannten Rechts oder
 
-3.
+3. der in den §§ 51 und 52 genannten Rechte von Außenstehenden.
 
 > (+++ § 77: Zur Anwendung vgl. § 90 Abs. 3 +++)
 
@@ -904,13 +908,13 @@ Dieser Teil findet keine Anwendung, soweit die Verwertungsgesellschaft auf der G
 
 Die Erlaubnis wird auf schriftlichen Antrag der Verwertungsgesellschaft von der Aufsichtsbehörde erteilt. Dem Antrag sind beizufügen:
 
-1.
+1. das Statut der Verwertungsgesellschaft,
 
-2.
+2. Namen und Anschrift der nach Gesetz oder Statut zur Vertretung der Verwertungsgesellschaft berechtigten Personen,
 
-3.
+3. eine Erklärung über die Zahl der Berechtigten sowie über Zahl und wirtschaftliche Bedeutung der der Verwertungsgesellschaft zur Wahrnehmung anvertrauten Rechte und
 
-4.
+4. ein tragfähiger Geschäftsplan für die ersten drei vollen Geschäftsjahre nach Aufnahme des Geschäftsbetriebs, aus dem insbesondere die erwarteten Einnahmen und Ausgaben sowie der organisatorische Aufbau der Verwertungsgesellschaft hervorgehen.
 
 > (+++ § 78: Zur Anwendung vgl. § 90 Abs. 3 +++)
 
@@ -918,11 +922,11 @@ Die Erlaubnis wird auf schriftlichen Antrag der Verwertungsgesellschaft von der 
 
 (1) Die Erlaubnis nach § 77 Absatz 1 darf nur versagt werden, wenn
 
-1.
+1. das Statut der Verwertungsgesellschaft nicht den Vorschriften dieses Gesetzes entspricht,
 
-2.
+2. Tatsachen die Annahme rechtfertigen, dass eine nach Gesetz oder Statut zur Vertretung der Verwertungsgesellschaft berechtigte Person die für die Ausübung ihrer Tätigkeit erforderliche Zuverlässigkeit nicht besitzt, oder
 
-3.
+3. die wirtschaftliche Grundlage der Verwertungsgesellschaft eine wirksame Wahrnehmung der Rechte nicht erwarten lässt.
 
 (2) Für die Erlaubnis nach § 77 Absatz 2 gilt Absatz 1 entsprechend; die Versagungsgründe nach Absatz 1 Nummer 1 und 2 sind nicht anzuwenden.
 
@@ -932,9 +936,9 @@ Die Erlaubnis wird auf schriftlichen Antrag der Verwertungsgesellschaft von der 
 
 (1) Die Aufsichtsbehörde kann die Erlaubnis nach § 77 Absatz 1 widerrufen, wenn
 
-1.
+1. einer der Versagungsgründe des § 79 Absatz 1 bei Erteilung der Erlaubnis der Aufsichtsbehörde nicht bekannt war oder nachträglich eingetreten ist und dem Mangel nicht innerhalb einer von der Aufsichtsbehörde zu setzenden Frist abgeholfen wird oder
 
-2.
+2. die Verwertungsgesellschaft einer der ihr nach diesem Gesetz obliegenden Verpflichtungen trotz Abmahnung durch die Aufsichtsbehörde wiederholt zuwiderhandelt.
 
 (2) Die Erlaubnis nach § 77 Absatz 2 kann die Aufsichtsbehörde nicht nach Absatz 1 Nummer 2 widerrufen.
 
@@ -950,9 +954,9 @@ Die Erlaubnis wird auf schriftlichen Antrag der Verwertungsgesellschaft von der 
 
 Bedarf die Verwertungsgesellschaft keiner Erlaubnis nach § 77, so zeigt sie der Aufsichtsbehörde die Aufnahme einer Wahrnehmungstätigkeit unverzüglich schriftlich an, wenn sie
 
-1.
+1. ihren Sitz in einem anderen Mitgliedstaat der Europäischen Union oder anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat und Urheberrechte oder verwandte Schutzrechte wahrnimmt, die sich aus dem Urheberrechtsgesetz ergeben, oder
 
-2.
+2. ihren Sitz im Inland hat und in einem anderen Mitgliedstaat der Europäischen Union oder anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum tätig ist.
 
 > (+++ § 82: Zur Anwendung vgl. § 90 Abs. 3 +++)
 
@@ -974,9 +978,9 @@ Wird eine Verwertungsgesellschaft ohne die erforderliche Erlaubnis oder Anzeige 
 
 (2) Die Aufsichtsbehörde kann einer Verwertungsgesellschaft die Fortsetzung des Geschäftsbetriebs untersagen, wenn die Verwertungsgesellschaft
 
-1.
+1. ohne Erlaubnis tätig wird oder
 
-2.
+2. einer der ihr nach diesem Gesetz obliegenden Verpflichtungen trotz Abmahnung durch die Aufsichtsbehörde wiederholt zuwiderhandelt.
 
 (3) Die Aufsichtsbehörde kann von der Verwertungsgesellschaft jederzeit Auskunft über alle die Geschäftsführung betreffenden Angelegenheiten sowie die Vorlage der Geschäftsbücher und anderer geschäftlicher Unterlagen verlangen.
 
@@ -1010,21 +1014,21 @@ Wird eine Verwertungsgesellschaft ohne die erforderliche Erlaubnis oder Anzeige 
 
 (2) Die Verwertungsgesellschaft, die Urheberrechte oder verwandte Schutzrechte wahrnimmt, die sich aus dem Urheberrechtsgesetz ergeben, übermittelt der Aufsichtsbehörde unverzüglich abschriftlich
 
-1.
+1. das Statut und dessen Änderung,
 
-2.
+2. die Tarife, die Standardvergütungssätze und die Standardnutzungsverträge sowie deren Änderung,
 
-3.
+3. die Gesamtverträge und deren Änderung,
 
-4.
+4. die Repräsentationsvereinbarungen und deren Änderung,
 
-5.
+5. die Beschlüsse der Mitgliederhauptversammlung, des Aufsichtsrats, des Verwaltungsrats, des Aufsichtsgremiums sowie des Gremiums, in dem die Berechtigten, die nicht Mitglied sind, gemäß § 20 Absatz 2 Nummer 4 stimmberechtigt mitwirken, und aller Ausschüsse dieser Gremien,
 
-6.
+6. die Anlagerichtlinie und deren Änderung sowie die Bestätigung des Wirtschaftsprüfers oder der Wirtschaftsprüfervereinigung gemäß § 25 Absatz 3,
 
-7.
+7. den Jahresabschluss, den Lagebericht, den Prüfungsbericht und den jährlichen Transparenzbericht sowie
 
-8.
+8. die Entscheidungen in gerichtlichen oder behördlichen Verfahren, in denen die Verwertungsgesellschaft Partei ist, soweit die Aufsichtsbehörde dies verlangt.
 
 (3) Die Absätze 1 und 2 gelten nicht für eine Verwertungsgesellschaft mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum.
 
@@ -1050,9 +1054,9 @@ Wird eine Verwertungsgesellschaft ohne die erforderliche Erlaubnis oder Anzeige 
 
 (2) Die abhängige Verwertungseinrichtung hat der Aufsichtsbehörde die Aufnahme einer Wahrnehmungstätigkeit unverzüglich schriftlich anzuzeigen, wenn sie keiner Erlaubnis bedarf und
 
-1.
+1. Urheberrechte oder verwandte Schutzrechte wahrnimmt, die sich aus dem Urheberrechtsgesetz ergeben, oder
 
-2.
+2. ihren Sitz im Inland hat und in einem anderen Mitgliedstaat der Europäischen Union oder anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum tätig ist.
 
 (3) Im Übrigen gelten für die abhängige Verwertungseinrichtung die Vorschriften dieses Teils entsprechend.
 
@@ -1072,11 +1076,11 @@ Wird eine Verwertungsgesellschaft ohne die erforderliche Erlaubnis oder Anzeige 
 
 (1) Die Schiedsstelle (§ 124) kann von jedem Beteiligten bei einem Streitfall angerufen werden, an dem eine Verwertungsgesellschaft beteiligt ist und der eine der folgenden Angelegenheiten betrifft:
 
-1.
+1. die Nutzung von Werken oder Leistungen, die nach dem Urheberrechtsgesetz geschützt sind,
 
-2.
+2. die Vergütungspflicht für Geräte und Speichermedien nach § 54 des Urheberrechtsgesetzes oder die Betreibervergütung nach § 54c des Urheberrechtsgesetzes,
 
-3.
+3. den Abschluss oder die Änderung eines Gesamtvertrags.
 
 (2) Die Schiedsstelle kann von jedem Beteiligten auch bei einem Streitfall angerufen werden, an dem ein Sendeunternehmen und ein Weitersendedienst beteiligt sind, wenn der Streit die Verpflichtung zum Abschluss eines Vertrages über die Weitersendung betrifft (§ 87 Absatz 5 des Urheberrechtsgesetzes).
 
@@ -1428,9 +1432,9 @@ Das Oberlandesgericht setzt den Inhalt der Gesamtverträge, insbesondere Art und
 
 (2) Organisationen, die bei Inkrafttreten dieses Gesetzes bereits Urheberrechte und verwandte Schutzrechte wahrnehmen und die nach § 77 erstmalig einer Erlaubnis bedürfen, sind berechtigt, ihre Wahrnehmungstätigkeit ohne die erforderliche Erlaubnis bis zur Rechtskraft der Entscheidung über den Antrag auf Erteilung der Erlaubnis fortzusetzen, wenn sie
 
-1.
+1. der Aufsichtsbehörde die Wahrnehmungstätigkeit unverzüglich schriftlich anzeigen und
 
-2.
+2. bis spätestens 31. Dezember 2016 einen Antrag auf Erteilung der Erlaubnis (§ 78) stellen.
 
 ### § 133 — Anzeigefrist
 
@@ -1486,76 +1490,78 @@ Verfahren der Aufsichtsbehörde, die bei Inkrafttreten dieses Gesetzes nicht abg
 
 (6) Das Register ist mit Ablauf des 31. Dezember 2025 zu schließen und die Bekanntmachung auf der Internetseite zu beenden.
 
-### Anlage — (zu § 58 Absatz 2)
+### Anlage — (zu § 58 Absatz 2) Inhalt des jährlichen Transparenzberichts
 
-1.
+(Fundstelle: BGBl. I 2016,1214 - 1215)
 
-a)
+1. Der jährliche Transparenzbericht gemäß § 58 Absatz 1 muss enthalten:
 
-b)
+a) den Jahresabschluss einschließlich der Kapitalflussrechnung;
 
-c)
+b) einen Bericht über die Tätigkeiten im abgelaufenen Geschäftsjahr;
 
-d)
+c) Angaben zu abgelehnten Anfragen von Nutzern betreffend die Einräumung von Nutzungsrechten;
 
-e)
+d) eine Beschreibung von Rechtsform und Organisationsstruktur;
 
-f)
+e) Angaben zu den von der Verwertungsgesellschaft abhängigen Verwertungseinrichtungen, einschließlich der diese Einrichtungen betreffenden Informationen nach Nummer 1 Buchstabe b bis d;
 
-g)
+f) Angaben zum Gesamtbetrag der im Vorjahr an die in § 18 Absatz 1 genannten Personen gezahlten Vergütungen und sonstigen Leistungen;
 
-h)
+g) die Finanzinformationen nach Nummer 2, jeweils aufgeschlüsselt nach Verwertungsgesellschaft und von der Verwertungsgesellschaft abhängigen Verwertungseinrichtungen (§ 3);
 
-2.
+h) einen gesonderten Bericht nach Nummer 3, jeweils aufgeschlüsselt nach Verwertungsgesellschaft und von der Verwertungsgesellschaft abhängige Verwertungseinrichtungen (§ 3).
 
-a)
+2. Finanzinformationen im Sinne der Nummer 1 Buchstabe g sind:
 
-b)
+a) Informationen über die Einnahmen aus den Rechten nach Kategorien der wahrgenommenen Rechte und Art der Nutzung (beispielsweise Hörfunk und Fernsehen, Online-Nutzung, Aufführung) und die Verwendung dieser Einnahmen, d. h. ob diese an die Berechtigten oder andere Verwertungsgesellschaften verteilt oder anderweitig verwendet wurden;
 
-aa)
+b) umfassende Informationen zu den Kosten der Rechtewahrnehmung und zu den Kosten für sonstige Leistungen, die die Verwertungsgesellschaft für die Berechtigten und Mitglieder erbringt, insbesondere:
 
-bb)
+aa) sämtliche Betriebs- und Finanzkosten, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und, wenn sich die Kosten nicht direkt einer oder mehreren Kategorien von Rechten zuordnen lassen, eine Erläuterung, wie diese Kosten auf die Rechtekategorien umgelegt wurden;
 
-cc)
+bb) Betriebs- und Finanzkosten im Zusammenhang mit der Rechtewahrnehmung, einschließlich der von den Einnahmen aus den Rechten abgezogenen Verwaltungskosten, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und, wenn sich die Kosten nicht direkt einer oder mehreren Kategorien von Rechten zuordnen lassen, eine Erläuterung, wie diese Kosten auf die Rechtekategorien umgelegt wurden;
 
-dd)
+cc) Betriebs- und Finanzkosten, die nicht im Zusammenhang mit der Rechtewahrnehmung stehen, einschließlich solcher für soziale und kulturelle Leistungen;
 
-ee)
+dd) Mittel zur Deckung der Kosten, insbesondere Angaben dazu, inwieweit Kosten aus den Einnahmen aus den Rechten, aus dem eigenen Vermögen oder aus sonstigen Mitteln gedeckt wurden;
 
-ff)
+ee) Abzüge von den Einnahmen aus den Rechten, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung, sowie den Zweck der Abzüge, beispielsweise Kosten für die Rechtewahrnehmung oder für soziale und kulturelle Leistungen;
 
-c)
+ff) prozentualer Anteil sämtlicher Kosten für die Rechtewahrnehmung und für sonstige an Berechtigte und Mitglieder erbrachte Leistungen im Verhältnis zu den Einnahmen aus den Rechten im jeweiligen Geschäftsjahr, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und, wenn sich die Kosten nicht direkt einer oder mehreren Kategorien von Rechten zuordnen lassen, eine Erläuterung, wie diese Kosten auf die Rechtekategorien umgelegt wurden;
 
-aa)
+c) umfassende Informationen zu den Beträgen, die den Berechtigten zustehen, insbesondere:
 
-bb)
+aa) Gesamtsumme der den Berechtigten zugewiesenen Beträge, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung;
 
-cc)
+bb) Gesamtsumme der an die Berechtigten ausgeschütteten Beträge, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung;
 
-dd)
+cc) Ausschüttungstermine, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung;
 
-ee)
+dd) Gesamtsumme der Beträge, die noch nicht den Berechtigten zugewiesen wurden, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung, unter Angabe des Geschäftsjahres, in dem die Beträge eingenommen wurden;
 
-ff)
+ee) Gesamtsumme der den Berechtigten zugewiesenen, aber noch nicht an sie ausgeschütteten Beträge, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung, unter Angabe des Geschäftsjahres, in dem die Beträge eingenommen wurden;
 
-gg)
+ff) Gründe für Zahlungsverzögerungen, wenn die Verwertungsgesellschaft die Verteilung nicht innerhalb der Verteilungsfrist (§ 28) durchgeführt hat;
 
-d)
+gg) Gesamtsumme der nicht verteilbaren Beträge mit einer Erläuterung zu ihrer Verwendung;
 
-aa)
+d) Informationen zu Beziehungen zu anderen Verwertungsgesellschaften, insbesondere:
 
-bb)
+aa) jeweils von anderen Verwertungsgesellschaften erhaltene oder an diese gezahlte Beträge, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung;
 
-cc)
+bb) Verwaltungskosten und sonstige Abzüge von den jeweils anderen Verwertungsgesellschaften zustehenden Einnahmen aus den Rechten, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung;
 
-dd)
+cc) Verwaltungskosten und sonstige Abzüge von den jeweils von anderen Verwertungsgesellschaften empfangenen Beträgen, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte;
 
-3.
+dd) Beträge, die die Verwertungsgesellschaft unmittelbar an die von der jeweils anderen Verwertungsgesellschaft vertretenen Rechtsinhaber verteilt hat, aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte.
 
-a)
+3. Der gesonderte Bericht gemäß Nummer 1 Buchstabe h muss folgende Informationen enthalten:
 
-b)
+a) die im Geschäftsjahr von den Einnahmen aus den Rechten für soziale und kulturelle Leistungen abgezogenen Beträge, aufgeschlüsselt nach Verwendungszweck, und für jeden einzelnen Verwendungszweck aufgeschlüsselt nach Kategorien der wahrgenommenen Rechte und Art der Nutzung;
 
-aa)
+b) eine Erläuterung, wie diese Beträge verwendet wurden, aufgeschlüsselt nach dem Verwendungszweck, einschließlich
 
-bb)
+aa) der Beträge, die zur Deckung der Kosten verwendet werden, die im Zusammenhang mit der Verwaltung sozialer und kultureller Leistungen entstehen, und
+
+bb) der tatsächlich für soziale oder kulturelle Leistungen verwendeten Beträge.

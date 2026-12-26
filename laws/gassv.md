@@ -14,7 +14,11 @@ Auf Grund des § 1 Abs. 1 und 3, des § 2 Abs. 3, des § 3 Abs. 1 und 3 sowie de
 
 (1) Zur Deckung des lebenswichtigen Bedarfs an Gas können die zuständigen Stellen als Lastverteiler Verfügungen erlassen
 
-1. an Unternehmen und Betriebe, die Gas erzeugen, beziehen, transportieren oder abgeben oder die Gasspeicheranlagen betreiben, übera)die Gewinnung, Herstellung, den Bezug, die Bearbeitung, Verarbeitung, Umwandlung, Lagerung, Weiterleitung, Zuteilung, Abgabe, Verwendung, Einfuhr und Ausfuhr von Gas,b)die Lagerung, Abgabe und Verwendung von Ausgangsstoffen zur Gasherstellung; die Gewinnung, Herstellung, den Bezug, die Bearbeitung, Verarbeitung, Umwandlung, Lagerung, Weiterleitung, Zuteilung, Abgabe, Verwendung, Einfuhr und Ausfuhr von Gas, die Lagerung, Abgabe und Verwendung von Ausgangsstoffen zur Gasherstellung;
+1. an Unternehmen und Betriebe, die Gas erzeugen, beziehen, transportieren oder abgeben oder die Gasspeicheranlagen betreiben, über
+
+a) die Gewinnung, Herstellung, den Bezug, die Bearbeitung, Verarbeitung, Umwandlung, Lagerung, Weiterleitung, Zuteilung, Abgabe, Verwendung, Einfuhr und Ausfuhr von Gas,
+
+b) die Lagerung, Abgabe und Verwendung von Ausgangsstoffen zur Gasherstellung;
 
 2. an Verbraucher über die Zuteilung, den Bezug und die Verwendung von Gas sowie den Ausschluß vom Bezug von Gas.
 
@@ -93,3 +97,9 @@ Verwaltungsbehörde im Sinne des § 16 Nr. 2 Buchstabe a des Energiesicherungsge
 In Fällen des § 2a des Energiesicherungsgesetzes tritt an die Stelle der in Satz 1 genannten Feststellung die Mitteilung des Bundesministeriums für Wirtschaft und Energie nach § 3 Absatz 6 Satz 1 Nummer 2 des Energiesicherungsgesetzes.
 
 ### Anlage — (zu § 2)
+
+Fundstelle des Originaltextes: BGBl. I 1982, 519
+
+------------------------------------- ------------------------------ I Unternehmen I I Datum I I I I I I I I I ------------------------------------- ------------------------------
+
+Meldung gemäß § 2 der Gassicherungsverordnung vom 26. April 1982 (BGBl. I S. 517) für Monat 19 (Ist-Angaben) und für Monat 19 (Vorausschau) - alle Mengen in 1.000 cbm 1) - ------------------------------------------------------------------------------- I I Ist Vorausschau I Bemerkungen I I I für ----- 19--- I für ---- 19--- I (u.a. Gasart, I I I Monats- I max. I Monats- I max. I Gasqualität) I I I menge I Tages- menge I Tages- I I I I menge I I menge I I I------------------------I----------I-------I---------I-------I---------------I I 1. Einfuhr I I I I I I I 2. Gewinnung, I I I I I I I Herstellung I I I I I I I 3. sonst. Bezug I I I I I I I------------------------I----------I-------I---------I-------I---------------I I 4. Summe 1. bis 3. I I I I I I I 5. Speichersaldo I I I I I I I------------------------I----------I-------I---------I-------I---------------I I 6. Summe 4. und 5. I I I I I I I 7. Eigenverbrauch, I I I I I I I Verluste I I I I I I I------------------------I----------I-------I---------I-------I---------------I I 8. Darbietung I I I I I I I (Differenz I I I I I I I zwischen I I I I I I I 6. und 7.) I I I I I I I------------------------I----------I-------I---------I-------I---------------I I Abgabe an I I I I I I I 9. Endverbraucher I I I I I I I davon: I I I I I I I a) öffentl. Heiz- I I I I I I I und Kraftwerke I I I I I I I b) Industrie I I I I I I I 10. andere GVU I I I I I I I (Verteiler) I I I I I I I 11. Export I I I I I I I------------------------I----------I-------I---------I-------I---------------I I 12. Summe 9. bis 11. I I I I I I I------------------------I----------I-------I---------I-------I---------------I I 13. Differenz zwischen I I I I I I I 8. und 12. I I I I I I I------------------------I----------I-------I---------I-------I---------------I I 14. Speicherinhalt I I I I I I I insgesamt 2)3) I I I I I I I 15. Arbeitsgas 2)3) I I I I I I I 16. max. I I I I I I I Entnahmemenge/h 3) I I I I I I ------------------------------------------------------------------------------- 1) cbm = 9,769 kWh = 35,169 MJ (= 8.400 Kcal) 2) Jeweils am letzten Tag der Meldemonate 3) Bei mehreren Speichern bitte die Angaben für die einzelnen Speicher aufgliedern ------------------------ Unterschrift

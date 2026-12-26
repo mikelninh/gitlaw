@@ -2,7 +2,7 @@
 
 **Abkürzung:** EinkFachwBAProPPrV
 **Ausfertigungsdatum:** 2020-12-18
-**Stand:** Ersetzt V 806-22-6-52 v. 21.8.2014 I 1466 (EinkFachwPrV)
+**Hinweis:** Ersetzt V 806-22-6-52 v. 21.8.2014 I 1466 (EinkFachwPrV)
 
 ---
 
@@ -94,57 +94,189 @@ Das Bundesministerium für Bildung und Forschung verordnet jeweils nach Anhörun
 
 (1) Im Handlungsbereich „Interne und externe Einkaufsbedarfe ermitteln“ soll die Fähigkeit nachgewiesen werden, Methoden der Beschaffungsmarktforschung auch international anzuwenden, zur Bedarfsermittlung unterschiedliche Analyseinstrumente einzusetzen sowie die Daten aufzubereiten und diese den Prozessbeteiligten zu kommunizieren. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1. Beschaffungs- und Absatzmärkte beobachten, analysieren und Entwicklungen prognostizieren a)im Rahmen der Marktanalyse das Wettbewerbsumfeld, das Produktportfolio und die Entwicklung nationaler und internationaler Beschaffungsmärkte beobachten und vergleichen,b)Daten im Rahmen der Beschaffungsmarktforschung erheben, aufbereiten und analysieren und daraus Chancen und Risiken ableiten,c)Einkaufs- und Einsparungspotenziale ermitteln und prognostizieren; im Rahmen der Marktanalyse das Wettbewerbsumfeld, das Produktportfolio und die Entwicklung nationaler und internationaler Beschaffungsmärkte beobachten und vergleichen, Daten im Rahmen der Beschaffungsmarktforschung erheben, aufbereiten und analysieren und daraus Chancen und Risiken ableiten, Einkaufs- und Einsparungspotenziale ermitteln und prognostizieren;
+1. Beschaffungs- und Absatzmärkte beobachten, analysieren und Entwicklungen prognostizieren
 
-2. Bedarfe an Gütern und Dienstleistungen ermitteln a)Spezifikationen von Gütern und Dienstleistungen erfassen, bewerten und definieren,b)Bedarf unter Berücksichtigung von Quantität und zeitlichen Aspekten ermitteln. Spezifikationen von Gütern und Dienstleistungen erfassen, bewerten und definieren, Bedarf unter Berücksichtigung von Quantität und zeitlichen Aspekten ermitteln.
+a) im Rahmen der Marktanalyse das Wettbewerbsumfeld, das Produktportfolio und die Entwicklung nationaler und internationaler Beschaffungsmärkte beobachten und vergleichen,
+
+b) Daten im Rahmen der Beschaffungsmarktforschung erheben, aufbereiten und analysieren und daraus Chancen und Risiken ableiten,
+
+c) Einkaufs- und Einsparungspotenziale ermitteln und prognostizieren;
+
+2. Bedarfe an Gütern und Dienstleistungen ermitteln
+
+a) Spezifikationen von Gütern und Dienstleistungen erfassen, bewerten und definieren,
+
+b) Bedarf unter Berücksichtigung von Quantität und zeitlichen Aspekten ermitteln.
 
 (2) Im Handlungsbereich „Einkaufsstrategien entwickeln und umsetzen“ soll die Fähigkeit nachgewiesen werden, Mehrwert durch die Gestaltung geeigneter Einkaufspolitik, des Einkaufmarketings und der Einkaufsorganisation zu schaffen. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1. Einkaufsstrategien aus den Vorgaben der Unternehmenspolitik sowie externen Einflussgrößen ableiten a)Einkaufsstrategien methodisch gestützt entwickeln,b)Beschaffungslösungen auswählen und Einkaufsstrategien festlegen,c)Einkaufspolitik ableiten; Einkaufsstrategien methodisch gestützt entwickeln, Beschaffungslösungen auswählen und Einkaufsstrategien festlegen, Einkaufspolitik ableiten;
+1. Einkaufsstrategien aus den Vorgaben der Unternehmenspolitik sowie externen Einflussgrößen ableiten
 
-2. Einkaufsmarketing durch Einsatz von güter-, markt-, unternehmens- und kommunikationsbezogenen Instrumenten gestalten a)Instrumente auswählen und Kennzahlen festlegen,b)Ergebnisse auswerten, dokumentieren und kommunizieren; Instrumente auswählen und Kennzahlen festlegen, Ergebnisse auswerten, dokumentieren und kommunizieren;
+a) Einkaufsstrategien methodisch gestützt entwickeln,
 
-3. Einkaufsprozesse und -organisation optimieren und dokumentieren a)Einkaufsprozesse analysieren und Maßnahmen zur Optimierung ableiten,b)hierarchie- sowie prozessbezogene Organisation des Einkaufs mitgestalten,c)Organisationsmittel entwickeln und Prozessdokumentationen erstellen. Einkaufsprozesse analysieren und Maßnahmen zur Optimierung ableiten, hierarchie- sowie prozessbezogene Organisation des Einkaufs mitgestalten, Organisationsmittel entwickeln und Prozessdokumentationen erstellen.
+b) Beschaffungslösungen auswählen und Einkaufsstrategien festlegen,
+
+c) Einkaufspolitik ableiten;
+
+2. Einkaufsmarketing durch Einsatz von güter-, markt-, unternehmens- und kommunikationsbezogenen Instrumenten gestalten
+
+a) Instrumente auswählen und Kennzahlen festlegen,
+
+b) Ergebnisse auswerten, dokumentieren und kommunizieren;
+
+3. Einkaufsprozesse und -organisation optimieren und dokumentieren
+
+a) Einkaufsprozesse analysieren und Maßnahmen zur Optimierung ableiten,
+
+b) hierarchie- sowie prozessbezogene Organisation des Einkaufs mitgestalten,
+
+c) Organisationsmittel entwickeln und Prozessdokumentationen erstellen.
 
 (3) Im Handlungsbereich „Lieferanten-, Risiko- und Qualitätsmanagement gestalten“ soll die Fähigkeit nachgewiesen werden, nachhaltig Lieferantenbeziehungen zu gestalten, Risiken zu minimieren und die Qualität zu verbessern. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1. Lieferantenbeziehungen entwickeln und pflegen a)Anforderungsprofil für Lieferanten erstellen und kommunizieren,b)Lieferantenbewertungen im Hinblick auf Lieferqualität, wirtschaftliche Situation, Fachkompetenz, Prozessfähigkeit, Zertifizierungen und Qualität der Zusammenarbeit durchführen,c)technische, wirtschaftliche und personelle Maßnahmen im Rahmen der Lieferantenentwicklung festlegen und umsetzen; Anforderungsprofil für Lieferanten erstellen und kommunizieren, Lieferantenbewertungen im Hinblick auf Lieferqualität, wirtschaftliche Situation, Fachkompetenz, Prozessfähigkeit, Zertifizierungen und Qualität der Zusammenarbeit durchführen, technische, wirtschaftliche und personelle Maßnahmen im Rahmen der Lieferantenentwicklung festlegen und umsetzen;
+1. Lieferantenbeziehungen entwickeln und pflegen
 
-2. Strategien für das Risikomanagement entwickeln und umsetzen a)Risiken erkennen, beschreiben und bewerten,b)Frühwarnsysteme zur Identifikation und Bewertung von Risiken einführen,c)Maßnahmen zur Risikominimierung und für den Fall eines Schadenseintritts planen und durchführen; Risiken erkennen, beschreiben und bewerten, Frühwarnsysteme zur Identifikation und Bewertung von Risiken einführen, Maßnahmen zur Risikominimierung und für den Fall eines Schadenseintritts planen und durchführen;
+a) Anforderungsprofil für Lieferanten erstellen und kommunizieren,
 
-3. bei der Gestaltung und Umsetzung des Qualitätsmanagements mitwirken a)Qualitätsstandards der Beschaffung aus den Unternehmenszielen ableiten,b)die Einhaltung von Qualitätsstandards und rechtlichen Vorgaben sicherstellen,c)zur kontinuierlichen Optimierung von Qualitätsstandards beitragen. Qualitätsstandards der Beschaffung aus den Unternehmenszielen ableiten, die Einhaltung von Qualitätsstandards und rechtlichen Vorgaben sicherstellen, zur kontinuierlichen Optimierung von Qualitätsstandards beitragen.
+b) Lieferantenbewertungen im Hinblick auf Lieferqualität, wirtschaftliche Situation, Fachkompetenz, Prozessfähigkeit, Zertifizierungen und Qualität der Zusammenarbeit durchführen,
+
+c) technische, wirtschaftliche und personelle Maßnahmen im Rahmen der Lieferantenentwicklung festlegen und umsetzen;
+
+2. Strategien für das Risikomanagement entwickeln und umsetzen
+
+a) Risiken erkennen, beschreiben und bewerten,
+
+b) Frühwarnsysteme zur Identifikation und Bewertung von Risiken einführen,
+
+c) Maßnahmen zur Risikominimierung und für den Fall eines Schadenseintritts planen und durchführen;
+
+3. bei der Gestaltung und Umsetzung des Qualitätsmanagements mitwirken
+
+a) Qualitätsstandards der Beschaffung aus den Unternehmenszielen ableiten,
+
+b) die Einhaltung von Qualitätsstandards und rechtlichen Vorgaben sicherstellen,
+
+c) zur kontinuierlichen Optimierung von Qualitätsstandards beitragen.
 
 (4) Im Handlungsbereich „Einkaufsprozesse vorbereiten und realisieren“ soll die Fähigkeit nachgewiesen werden, die Einkaufsprozesse einschließlich der Einkaufs- und Preisverhandlungen verantwortlich durchzuführen. Verträge sind unter Berücksichtigung der nationalen und internationalen rechtlichen Rahmenbedingungen mitzugestalten. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1. nationale und internationale Ausschreibungen und Anfragen gestalten und unter Berücksichtigung der Verfahrens- und Vergabearten durchführen a)Verfahrens- und Vergabearten bewerten und auswählen,b)Gestalten und Formulieren von Ausschreibungen und Anfragen,c)Anbieterkreis abstimmen und festlegen,d)Anfragen stellen und Ausschreibungen veröffentlichen; Verfahrens- und Vergabearten bewerten und auswählen, Gestalten und Formulieren von Ausschreibungen und Anfragen, Anbieterkreis abstimmen und festlegen, Anfragen stellen und Ausschreibungen veröffentlichen;
+1. nationale und internationale Ausschreibungen und Anfragen gestalten und unter Berücksichtigung der Verfahrens- und Vergabearten durchführen
 
-2. Angebote prüfen und vergleichen a)Angebote unter Berücksichtigung der geforderten Spezifikationen sowie formeller Gesichtspunkte prüfen,b)Angebotsvergleich durchführen und Angebote bewerten; Angebote unter Berücksichtigung der geforderten Spezifikationen sowie formeller Gesichtspunkte prüfen, Angebotsvergleich durchführen und Angebote bewerten;
+a) Verfahrens- und Vergabearten bewerten und auswählen,
 
-3. Einkaufs- und Vertragsverhandlungen durchführen und abschließen a)Einkaufsverhandlungen vorbereiten,b)Verhandlungen unter Einbeziehung strategischer und taktischer Gesichtspunkte durchführen,c)Verträge unter Berücksichtigung der nationalen und internationalen rechtlichen Rahmenbedingungen mitgestalten und abschließen; Einkaufsverhandlungen vorbereiten, Verhandlungen unter Einbeziehung strategischer und taktischer Gesichtspunkte durchführen, Verträge unter Berücksichtigung der nationalen und internationalen rechtlichen Rahmenbedingungen mitgestalten und abschließen;
+b) Gestalten und Formulieren von Ausschreibungen und Anfragen,
 
-4. Einkaufsabwicklung koordinieren a)Bestellungen auslösen,b)die Einhaltung der Qualitätsanforderungen, der rechtlichen Rahmenbedingungen sowie der Termine sicherstellen,c)Maßnahmen bei Vertragsstörungen ergreifen. Bestellungen auslösen, die Einhaltung der Qualitätsanforderungen, der rechtlichen Rahmenbedingungen sowie der Termine sicherstellen, Maßnahmen bei Vertragsstörungen ergreifen.
+c) Anbieterkreis abstimmen und festlegen,
+
+d) Anfragen stellen und Ausschreibungen veröffentlichen;
+
+2. Angebote prüfen und vergleichen
+
+a) Angebote unter Berücksichtigung der geforderten Spezifikationen sowie formeller Gesichtspunkte prüfen,
+
+b) Angebotsvergleich durchführen und Angebote bewerten;
+
+3. Einkaufs- und Vertragsverhandlungen durchführen und abschließen
+
+a) Einkaufsverhandlungen vorbereiten,
+
+b) Verhandlungen unter Einbeziehung strategischer und taktischer Gesichtspunkte durchführen,
+
+c) Verträge unter Berücksichtigung der nationalen und internationalen rechtlichen Rahmenbedingungen mitgestalten und abschließen;
+
+4. Einkaufsabwicklung koordinieren
+
+a) Bestellungen auslösen,
+
+b) die Einhaltung der Qualitätsanforderungen, der rechtlichen Rahmenbedingungen sowie der Termine sicherstellen,
+
+c) Maßnahmen bei Vertragsstörungen ergreifen.
 
 (5) Im Handlungsbereich „Einkaufscontrolling durchführen“ soll die Fähigkeit nachgewiesen werden, einkaufsrelevante Planungen durchzuführen, Ziele zu vereinbaren, Zielerreichung und Mehrwert zu überwachen, zu dokumentieren und darzustellen sowie Optimierungspotenziale in Bezug auf das Unternehmensergebnis und die Wertschöpfung aufzuzeigen. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1. beschaffungsrelevante Planungen durchführen a)beschaffungsrelevante Berechnungen und Kalkulationen im Kontext der jeweiligen Produkte und Prozesse durchführen,b)Einsparungspotenziale in den relevanten Beschaffungsfeldern ermitteln und aufzeigen,c)Preisveränderungen und den Mehrwert aufzeigen; beschaffungsrelevante Berechnungen und Kalkulationen im Kontext der jeweiligen Produkte und Prozesse durchführen, Einsparungspotenziale in den relevanten Beschaffungsfeldern ermitteln und aufzeigen, Preisveränderungen und den Mehrwert aufzeigen;
+1. beschaffungsrelevante Planungen durchführen
 
-2. Ziele vereinbaren und die Zielerreichung überwachen, dokumentieren und berichten a)Ziele anhand von Kennzahlen festlegen,b)Prognosen zur Zielerreichung erstellen und gegebenenfalls Maßnahmen ableiten,c)einkaufsrelevante Berichte erstellen und Optimierungspotenziale aufzeigen. Ziele anhand von Kennzahlen festlegen, Prognosen zur Zielerreichung erstellen und gegebenenfalls Maßnahmen ableiten, einkaufsrelevante Berichte erstellen und Optimierungspotenziale aufzeigen.
+a) beschaffungsrelevante Berechnungen und Kalkulationen im Kontext der jeweiligen Produkte und Prozesse durchführen,
+
+b) Einsparungspotenziale in den relevanten Beschaffungsfeldern ermitteln und aufzeigen,
+
+c) Preisveränderungen und den Mehrwert aufzeigen;
+
+2. Ziele vereinbaren und die Zielerreichung überwachen, dokumentieren und berichten
+
+a) Ziele anhand von Kennzahlen festlegen,
+
+b) Prognosen zur Zielerreichung erstellen und gegebenenfalls Maßnahmen ableiten,
+
+c) einkaufsrelevante Berichte erstellen und Optimierungspotenziale aufzeigen.
 
 (6) Im Handlungsbereich „Kommunikation, Führung und Zusammenarbeit“ soll die Fähigkeit nachgewiesen werden, zielorientiert mit Mitarbeitern, Auszubildenden, Geschäftspartnern und Kunden zu kommunizieren und zu kooperieren, Methoden der Kommunikation und des Konfliktmanagements situationsgerecht einzusetzen und ethische Grundsätze zu berücksichtigen. Darüber hinaus soll gezeigt werden, dass Mitarbeiter, Auszubildende und Projektgruppen unter Beachtung der rechtlichen und betrieblichen Rahmenbedingungen sowie der Unternehmensziele geführt und motiviert werden können. In diesem Rahmen können folgende Qualifikationsinhalte geprüft werden:
 
-1. situationsgerechtes Kommunizieren mit internen und externen Partnern sowie zielgerichtetes Einsetzen von Präsentationstechniken a)Kommunikation aa)im Team und zwischen den Abteilungen gestalten,bb)mit externen Partnern gestalten,cc)interkulturelle Anforderungen beachten,dd)Stress- und Konfliktsituationen gestalten,b)Präsentationen zielgruppengerecht durchführen; Kommunikation aa)im Team und zwischen den Abteilungen gestalten,bb)mit externen Partnern gestalten,cc)interkulturelle Anforderungen beachten,dd)Stress- und Konfliktsituationen gestalten, im Team und zwischen den Abteilungen gestalten, mit externen Partnern gestalten, interkulturelle Anforderungen beachten, Stress- und Konfliktsituationen gestalten, Präsentationen zielgruppengerecht durchführen;
+1. situationsgerechtes Kommunizieren mit internen und externen Partnern sowie zielgerichtetes Einsetzen von Präsentationstechniken
 
-2. Festlegen und Begründen von Kriterien für die Personalauswahl sowie Mitwirken bei der Personalrekrutierung a)aus den Unternehmenszielen die Anforderungen an das Personalmanagement ableiten,b)den Personalbedarf im eigenen Aufgabenbereich ermitteln,c)Anforderungsprofile für erforderliches Personal im eigenen Aufgabenbereich erstellen,d)Prozesse der Personalbeschaffung unterstützen,e)bei der Personalauswahl mitwirken; aus den Unternehmenszielen die Anforderungen an das Personalmanagement ableiten, den Personalbedarf im eigenen Aufgabenbereich ermitteln, Anforderungsprofile für erforderliches Personal im eigenen Aufgabenbereich erstellen, Prozesse der Personalbeschaffung unterstützen, bei der Personalauswahl mitwirken;
+a) Kommunikation
 
-3. Planen und Steuern des Personaleinsatzes a)operative Personaleinsatzplanung durchführen,b)Prozesse der Personalbetreuung und Personalverwaltung unterstützen; operative Personaleinsatzplanung durchführen, Prozesse der Personalbetreuung und Personalverwaltung unterstützen;
+aa) im Team und zwischen den Abteilungen gestalten,
 
-4. Anwenden von situationsgerechten Führungsmethoden a)Situationen der verantworteten Organisationseinheit und Führungsverhalten analysieren,b)Führungsaufgaben, Führungstechniken und Führungsinstrumente situationsbezogen einsetzen; Situationen der verantworteten Organisationseinheit und Führungsverhalten analysieren, Führungsaufgaben, Führungstechniken und Führungsinstrumente situationsbezogen einsetzen;
+bb) mit externen Partnern gestalten,
 
-5. Planen und Durchführen der Berufsausbildung a)Anforderungen an die Ausbilder und den Ausbildungsbetrieb beachten,b)Beteiligte und Mitwirkende an der Ausbildung festlegen,c)betriebliche Ausbildungsabläufe planen,d)Ausbildung durchführen,e)Prüfungsvorbereitung und -teilnahme sicherstellen; Anforderungen an die Ausbilder und den Ausbildungsbetrieb beachten, Beteiligte und Mitwirkende an der Ausbildung festlegen, betriebliche Ausbildungsabläufe planen, Ausbildung durchführen, Prüfungsvorbereitung und -teilnahme sicherstellen;
+cc) interkulturelle Anforderungen beachten,
 
-6. Fördern der beruflichen Entwicklung und Weiterbildung von Mitarbeiterinnen und Mitarbeitern a)Personalentwicklungsplanung erstellen,b)personelle und betriebliche Maßnahmen veranlassen,c)Erfolgskontrolle und Anpassung der Förderung durchführen; Personalentwicklungsplanung erstellen, personelle und betriebliche Maßnahmen veranlassen, Erfolgskontrolle und Anpassung der Förderung durchführen;
+dd) Stress- und Konfliktsituationen gestalten,
 
-7. Gestalten des Arbeits- und Gesundheitsschutzes a)Arbeitsschutz im Betrieb gewährleisten,b)Gesundheitsschutz im Betrieb fördern,c)Unterweisungen und Dokumentation im Arbeits- und Gesundheitsschutz sicherstellen. Arbeitsschutz im Betrieb gewährleisten, Gesundheitsschutz im Betrieb fördern, Unterweisungen und Dokumentation im Arbeits- und Gesundheitsschutz sicherstellen.
+b) Präsentationen zielgruppengerecht durchführen;
+
+2. Festlegen und Begründen von Kriterien für die Personalauswahl sowie Mitwirken bei der Personalrekrutierung
+
+a) aus den Unternehmenszielen die Anforderungen an das Personalmanagement ableiten,
+
+b) den Personalbedarf im eigenen Aufgabenbereich ermitteln,
+
+c) Anforderungsprofile für erforderliches Personal im eigenen Aufgabenbereich erstellen,
+
+d) Prozesse der Personalbeschaffung unterstützen,
+
+e) bei der Personalauswahl mitwirken;
+
+3. Planen und Steuern des Personaleinsatzes
+
+a) operative Personaleinsatzplanung durchführen,
+
+b) Prozesse der Personalbetreuung und Personalverwaltung unterstützen;
+
+4. Anwenden von situationsgerechten Führungsmethoden
+
+a) Situationen der verantworteten Organisationseinheit und Führungsverhalten analysieren,
+
+b) Führungsaufgaben, Führungstechniken und Führungsinstrumente situationsbezogen einsetzen;
+
+5. Planen und Durchführen der Berufsausbildung
+
+a) Anforderungen an die Ausbilder und den Ausbildungsbetrieb beachten,
+
+b) Beteiligte und Mitwirkende an der Ausbildung festlegen,
+
+c) betriebliche Ausbildungsabläufe planen,
+
+d) Ausbildung durchführen,
+
+e) Prüfungsvorbereitung und -teilnahme sicherstellen;
+
+6. Fördern der beruflichen Entwicklung und Weiterbildung von Mitarbeiterinnen und Mitarbeitern
+
+a) Personalentwicklungsplanung erstellen,
+
+b) personelle und betriebliche Maßnahmen veranlassen,
+
+c) Erfolgskontrolle und Anpassung der Förderung durchführen;
+
+7. Gestalten des Arbeits- und Gesundheitsschutzes
+
+a) Arbeitsschutz im Betrieb gewährleisten,
+
+b) Gesundheitsschutz im Betrieb fördern,
+
+c) Unterweisungen und Dokumentation im Arbeits- und Gesundheitsschutz sicherstellen.
 
 ### § 5 — Befreiung von einzelnen Prüfungsbestandteilen
 
@@ -161,6 +293,12 @@ Wird die zu prüfende Person nach § 56 Absatz 2 des Berufsbildungsgesetzes von 
 1. die Präsentation nach § 3 Absatz 4 bis 6,
 
 2. das Fachgespräch nach § 3 Absatz 4 und 7.
+
+Aus den einzelnen Bewertungen des Fachgesprächs und der Präsentation wird als zusammengefasste Bewertung der mündlichen Prüfung das gewichtete arithmetische Mittel berechnet. Dabei sind die Bewertungen wie folgt zu gewichten:
+
+1. die Bewertung des Fachgesprächs mit zwei Dritteln und
+
+2. die Bewertung der Präsentation mit einem Drittel.
 
 ### § 7 — Bestehen der Prüfung, Gesamtnote
 
@@ -206,9 +344,69 @@ Wer die Prüfung nach dieser Verordnung bestanden hat, ist vom schriftlichen Tei
 
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt die Verordnung über die Prüfung zum anerkannten Fortbildungsabschluss Geprüfter Fachwirt für Einkauf und Geprüfte Fachwirtin für Einkauf vom 21. August 2014 (BGBl. I S. 1466), die durch Artikel 75 der Verordnung vom 9. Dezember 2019 (BGBl. I S. 2153) geändert worden ist, außer Kraft.
 
-### Anlage 1 — (zu den §§ 6 und 7)
+### Anlage 1 — (zu den §§ 6 und 7) Bewertungsmaßstab und -schlüssel
 
-### Anlage 2 — (zu § 8)
+(Fundstelle: BGBl. I 2020, 3067 - 3068)
+
+| Punkte | Note als Dezimalzahl | Note in Worten | Definition |
+| --- | --- | --- | --- |
+| 100 | 1,0 | sehr gut | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 98 und 99 | 1,1 |  |  |
+| 96 und 97 | 1,2 |  |  |
+| 94 und 95 | 1,3 |  |  |
+| 92 und 93 | 1,4 |  |  |
+| 91 | 1,5 | gut | eine Leistung, die den Anforderungen voll entspricht |
+| 90 | 1,6 |  |  |
+| 89 | 1,7 |  |  |
+| 88 | 1,8 |  |  |
+| 87 | 1,9 |  |  |
+| 85 und 86 | 2,0 |  |  |
+| 84 | 2,1 |  |  |
+| 83 | 2,2 |  |  |
+| 82 | 2,3 |  |  |
+| 81 | 2,4 |  |  |
+| 79 und 80 | 2,5 | befriedigend | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 78 | 2,6 |  |  |
+| 77 | 2,7 |  |  |
+| 75 und 76 | 2,8 |  |  |
+| 74 | 2,9 |  |  |
+| 72 und 73 | 3,0 |  |  |
+| 71 | 3,1 |  |  |
+| 70 | 3,2 |  |  |
+| 68 und 69 | 3,3 |  |  |
+| 67 | 3,4 |  |  |
+| 65 und 66 | 3,5 | ausreichend | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 63 und 64 | 3,6 |  |  |
+| 62 | 3,7 |  |  |
+| 60 und 61 | 3,8 |  |  |
+| 58 und 59 | 3,9 |  |  |
+| 56 und 57 | 4,0 |  |  |
+| 55 | 4,1 |  |  |
+| 53 und 54 | 4,2 |  |  |
+| 51 und 52 | 4,3 |  |  |
+| 50 | 4,4 |  |  |
+| 48 und 49 | 4,5 | mangelhaft | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse noch vorhanden sind |
+| 46 und 47 | 4,6 |  |  |
+| 44 und 45 | 4,7 |  |  |
+| 42 und 43 | 4,8 |  |  |
+| 40 und 41 | 4,9 |  |  |
+| 38 und 39 | 5,0 |  |  |
+| 36 und 37 | 5,1 |  |  |
+| 34 und 35 | 5,2 |  |  |
+| 32 und 33 | 5,3 |  |  |
+| 30 und 31 | 5,4 |  |  |
+| 25 bis 29 | 5,5 | ungenügend | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
+| 20 bis 24 | 5,6 |  |  |
+| 15 bis 19 | 5,7 |  |  |
+| 10 bis 14 | 5,8 |  |  |
+| 5 bis 9 | 5,9 |  |  |
+| 0 bis 4 | 6,0 |  |  |
+
+### Anlage 2 — (zu § 8) Zeugnisinhalte
+
+(Fundstelle: BGBl. I 2020, 3069)
+
+Teil A – Zeugnis ohne Prüfungsergebnisse:
 
 1. Bezeichnung der ausstellenden Behörde,
 
@@ -221,6 +419,8 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft. Gleichzeitig tritt 
 5. Bezeichnung und Fundstelle dieser Fortbildungsordnung nach den Angaben im Bundesgesetzblatt unter Berücksichtigung erfolgter Änderungen dieser Verordnung,
 
 6. Datum der Ausstellung des Zeugnisses samt Faksimile oder Unterschrift einer zeichnungsberechtigten Person der zuständigen Stelle.
+
+Teil B – Zeugnis mit Prüfungsergebnissen:
 
 Alle Angaben des Teils A sowie zusätzlich:
 

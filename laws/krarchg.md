@@ -1,5 +1,4 @@
-# Gesetz über die zentrale Archivierung von Unterlagen aus dem Bereich des
-Kriegsfolgenrechts
+# Gesetz über die zentrale Archivierung von Unterlagen aus dem Bereich des Kriegsfolgenrechts
 
 **Abkürzung:** KrArchG
 **Ausfertigungsdatum:** 1988-01-06

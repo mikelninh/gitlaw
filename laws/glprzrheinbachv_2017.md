@@ -3,6 +3,7 @@
 **Abkürzung:** GlPrZRheinbachV 2017
 **Ausfertigungsdatum:** 2017-10-26
 **Stand:** Die V tritt gem. § 2 dieser V am 1.10.2026 außer Kraft
+**Status:** Seit 2026-10-01 nicht mehr im amtlichen Bestand, möglicherweise außer Kraft
 
 ---
 

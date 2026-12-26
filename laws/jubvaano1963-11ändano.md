@@ -1,5 +1,4 @@
-# Anordnung zur Änderung der Ausführungsordnung zur Verordnung über die
-Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes
+# Anordnung zur Änderung der Ausführungsordnung zur Verordnung über die Gewährung von Jubiläumszuwendungen an Beamte und Richter des Bundes
 
 **Abkürzung:** JubVAAnO1963-11ÄndAnO
 **Ausfertigungsdatum:** 1992-03-13

@@ -15,6 +15,8 @@ Das Bundesministerium des Innern verordnet aufgrund des § 132a Absatz 2 des Bun
 
 (2) Die allgemeine Lehrverpflichtung gilt nicht für hauptberuflich tätige Dekaninnen und Dekane sowie für hauptberuflich tätige Fachbereichsleiterinnen und Fachbereichsleiter der Hochschule.
 
+(3) Eine Abweichung von der allgemeinen Lehrverpflichtungsverordnung oder ihre nähere Ausgestaltung in besonderen Lehrverpflichtungsverordnungen (§ 132a Absatz 3 Satz 1 des Bundesbeamtengesetzes) ist nach § 132a Absatz 3 Satz 2 des Bundesbeamtengesetzes nur zulässig, soweit diese Verordnung dies ausdrücklich vorsieht.
+
 ### § 2 — Anwendungsbestimmung; Fortgeltung von Lehrverpflichtungsrichtlinien
 
 (1) Diese Verordnung ist erstmalig mit Beginn des auf den 6. Mai 2026 folgenden Abrechnungszeitraums des jeweiligen Fachbereichs beziehungsweise des Zentralen Lehrbereichs anzuwenden.
@@ -32,6 +34,8 @@ Das Bundesministerium des Innern verordnet aufgrund des § 132a Absatz 2 des Bun
 1. Lehrkontaktstunden sowie
 
 2. Stunden für die Abnahme laufbahnrechtlicher Prüfungsleistungen.
+
+Im Regelfall beträgt die Jahreslehrverpflichtung für Lehrkontaktstunden 684 Lehrveranstaltungsstunden und für die Abnahme laufbahnrechtlicher Prüfungsleistungen 108 Lehrveranstaltungsstunden. Eine jeweils höhere oder niedrigere Anzahl an Lehrveranstaltungsstunden in dem einen Bereich wirkt sich entsprechend mindernd oder erhöhend auf den jeweils anderen Bereich aus.
 
 (4) Nur die in den §§ 4 und 5 ausdrücklich benannten Leistungen werden auf die Jahreslehrverpflichtung angerechnet. Alle sonstigen Tätigkeiten, die im Zusammenhang mit der Lehrverpflichtung an der Hochschule des Bundes für öffentliche Verwaltung stehen, werden als lehrimmanente Nebenpflichten nach § 6 nicht auf die Jahreslehrverpflichtung angerechnet.
 
@@ -61,9 +65,15 @@ Das Bundesministerium des Innern verordnet aufgrund des § 132a Absatz 2 des Bun
 
 6. die Betreuung und Bewertung von Hausarbeiten mit bis zu drei Lehrveranstaltungsstunden pro Hausarbeit,
 
-7. Diplom-, Bachelor- und Masterarbeiten: a)Korrektur und Betreuung mit 1,5 Lehrveranstaltungsstunden je Bearbeiterwoche oderb)ausschließlich Korrektur mit einer Lehrveranstaltungsstunde je Bearbeiterwoche sowie Korrektur und Betreuung mit 1,5 Lehrveranstaltungsstunden je Bearbeiterwoche oder ausschließlich Korrektur mit einer Lehrveranstaltungsstunde je Bearbeiterwoche sowie
+7. Diplom-, Bachelor- und Masterarbeiten:
+
+a) Korrektur und Betreuung mit 1,5 Lehrveranstaltungsstunden je Bearbeiterwoche oder
+
+b) ausschließlich Korrektur mit einer Lehrveranstaltungsstunde je Bearbeiterwoche sowie
 
 8. die Durchführung mündlicher oder praktischer Prüfungen im Rahmen von Modul-, Zwischen- oder Abschlussprüfungen sowie die Durchführung der Verteidigung der Bachelorarbeit mit einer Lehrveranstaltungsstunde je Prüfungszeitstunde.
+
+Die besonderen Lehrverpflichtungsverordnungen können für begründete Ausnahmefälle, in denen der Aufwand für die in Satz 1 genannten Leistungen signifikant höher ist, Abweichungen nach oben von bis zu 20 Prozent von den in Satz 1 genannten Werten vorsehen. Für Fälle, in denen der Aufwand für die in Satz 1 genannten Leistungen signifikant niedriger ist, kann in den besonderen Lehrverpflichtungsverordnungen von den in Satz 1 genannten Werten ohne prozentuale Beschränkung nach unten abgewichen werden.
 
 (2) Laufbahnrechtliche Prüfungsleistungen sind alle Leistungen, die nach der jeweiligen Vorbereitungsdienstverordnung zur Laufbahnprüfung zählen. In den besonderen Lehrverpflichtungsverordnungen sind die jeweils einschlägigen Vorbereitungsdienstverordnungen zu benennen.
 

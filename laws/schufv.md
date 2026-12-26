@@ -3,6 +3,7 @@
 **Abkürzung:** SchuFV
 **Ausfertigungsdatum:** 2012-07-26
 **Stand:** Zuletzt geändert durch Art. 11 G v. 20.11.2019 I 1724
+**Hinweis:** Mittelbare Änderung durch Art. 154a Nr. 3 Buchst. a G v. 20.11.2019 I 1626 ist nicht ausführbar, da das geänderte G v. 21.6.2019 I 846 zum Zeitpunkt des Inkrafttretens des mittelbaren Änderungsgesetzes bereits zum 1.11.2019 in Kraft getreten war
 
 ---
 
@@ -37,6 +38,8 @@ Auf Grund des § 882h Absatz 3 der Zivilprozessordnung, der durch Artikel 1 Numm
 5. festgestellt werden kann, wer wann welche personenbezogenen Daten in welcher Weise verarbeitet hat (Revisionsfähigkeit), und
 
 6. die Verfahrensweisen bei der Verarbeitung personenbezogener Daten vollständig, aktuell und in einer Weise dokumentiert sind, dass sie in zumutbarer Zeit nachvollzogen werden können (Transparenz).
+
+Werden zur Übermittlung öffentliche Telekommunikationsnetze genutzt, ist ein geeignetes Verschlüsselungsverfahren zu verwenden.
 
 (3) Vor der elektronischen Übermittlung von Eintragungsanordnungen ist durch geeignete technische Maßnahmen zu gewährleisten, dass überprüfbar ist, wer die Daten übermittelt und empfängt.
 
@@ -100,6 +103,8 @@ Einsichtsberechtigt ist jeder, der darlegt, Angaben nach § 882b der Zivilprozes
 
 4. welche Datensätze nach § 3 Absatz 2 betroffen sind.
 
+Die protokollierten Daten nach Satz 2 dürfen nur zu Datenschutzzwecken, für gerichtliche Verfahren oder Strafverfahren verwendet werden.
+
 (4) Die gespeicherten Abrufprotokolle werden nach sechs Monaten gelöscht. Ausgenommen von der Löschung nach sechs Monaten sind gespeicherte Daten, die in einem eingeleiteten Verfahren zur Datenschutzaufsicht, einem gerichtlichen Verfahren oder Strafverfahren benötigt werden. Diese Daten sind nach dem endgültigen Abschluss dieser Verfahren zu löschen.
 
 ### § 7 — Registrierung
@@ -125,6 +130,8 @@ Einsichtsberechtigt ist jeder, der darlegt, Angaben nach § 882b der Zivilprozes
 1. den Namen und Vornamen des Schuldners oder die Firma des Schuldners und
 
 2. den Wohnsitz des Schuldners oder den Ort, an dem der Schuldner seinen Sitz hat.
+
+Vorbehaltlich der Absätze 3 und 4 wird nicht mehr als ein Datensatz übermittelt. Der Datensatz enthält die in § 882b Absatz 2 und 3 der Zivilprozessordnung angegebenen personenbezogenen Daten des Schuldners.
 
 (3) Sind zu einer Abfrage gemäß Absatz 2 mehrere Datensätze vorhanden, hat der Nutzer zusätzlich das Geburtsdatum des Schuldners einzugeben. Sind dann weiterhin mehrere Treffer vorhanden, sind diese gemeinsam zu übermitteln (übermittelter Datensatz).
 

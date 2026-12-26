@@ -1,5 +1,4 @@
-# Gesetz zur Aufhebung der Beschränkung des Niederlassungsbereichs von
-Kreditinstituten
+# Gesetz zur Aufhebung der Beschränkung des Niederlassungsbereichs von Kreditinstituten
 
 **Abkürzung:** KredInstNdlAufhG
 **Ausfertigungsdatum:** 1956-12-24
@@ -20,6 +19,8 @@ Kreditinstituten
 
 2. des ausgründenden Kreditinstituts mit Nachfolgeinstituten dieses Kreditinstituts oder einem durch Vereinigung solcher Nachfolgeinstitute gebildeten Kreditinstitut
 
+gilt § 3 dieses Gesetzes.
+
 (2) Nachfolgeinstituten im Sinne des Absatzes 1 stehen gleich
 
 1. mit Mitteln des ausgründenden Kreditinstituts mit dem Sitz in Berlin errichtete oder in Berlin mit Mitteln der Nachfolgeinstitute betriebene Kreditinstitute,
@@ -32,9 +33,17 @@ Kreditinstituten
 
 (2) Werden Beschlüsse oder Rechtsgeschäfte, für deren Beurkundung die Gebühren nach Absatz 1 zu ermäßigen sind, zugleich mit anderen nicht unter Absatz 1 fallenden Beschlüssen oder Rechtsgeschäften beurkundet, angemeldet oder eingetragen und ist dafür eine einheitliche Gebühr zu erheben, so wird nur der Teilbetrag der Gesamtgebühr nach Maßgabe des Absatzes 1 auf die Hälfte ermäßigt, der die Gebühr, die für das nicht unter Absatz 1 fallende Geschäft bei gesonderter Vornahme zu erheben wäre, übersteigt.
 
+(3) Die Ermäßigung erstreckt sich nicht auf die Zusatzgebühr für Beurkundungen außerhalb der Gerichtsstelle und für fremdsprachliche Erklärungen (§§ 52, 53 der Kostenordnung). Die Gebühr für die Beurkundung außerhalb der Gerichtsstelle darf jedoch den Betrag der für das Geschäft selbst zu erhebenden ermäßigten Gebühr nicht übersteigen.
+
+(4) Die Bestimmungen über die Mindestgebühr (§ 26 Abs. 3, § 72 der Kostenordnung) bleiben unberührt.
+
 (5) Die Gebührenermäßigung tritt ein, wenn die Vereinigung sämtlicher Nachfolgeinstitute desselben ausgründenden Kreditinstituts, die ihren Sitz im Bundesgebiet haben, innerhalb von zwei Jahren seit dem Inkrafttreten dieses Gesetzes durchgeführt wird.
 
+> § 3 Abs. 3 Kursivdruck: Jetzt (§§ 58, 59 der Kostenordnung) gem. Art. 11 § 6 G v. 26.7.1957 I 861, 935 § 3 Abs. 4 Kursivdruck: Jetzt §§ 33, 79 der Kostenordnung
+
 ### § 4
+
+Vereinigung im Sinne dieses Gesetzes ist die Verschmelzung durch Aufnahme oder Neubildung gemäß §§ 233ff. des Aktiengesetzes oder die Übertragung des Vermögens nach § 255 des Aktiengesetzes oder nach dem Gesetz über die Umwandlung von Kapitalgesellschaften und bergrechtlichen Gewerkschaften. Eine Vereinigung von Nachfolgeinstituten liegt auch vor, wenn ein Nachfolgeinstitut die Mehrheit der Gesellschaftsanteile anderer Nachfolgeinstitute erwirbt.
 
 > § 4 Kursivdruck: Vgl. jetzt §§ 339ff. bzw. § 361 Aktiengesetz 4121-1
 

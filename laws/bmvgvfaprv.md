@@ -65,15 +65,39 @@ Unbeschadet bestehender Informationspflichten haben die Mitglieder des Prüfungs
 
 (3) Dem Antrag auf Zulassung sind beizufügen:
 
-1. in den Fällen des § 43 Absatz 1 des Berufsbildungsgesetzes a)die Zustimmungserklärung der oder des Auszubildenden,b)die Bescheinigung über die Teilnahme an der vorgeschriebenen Zwischenprüfung, es sei denn, der Prüfling hat unverschuldet an der Zwischenprüfung nicht teilnehmen können undc)den vorgeschriebenen schriftlichen oder elektronischen Ausbildungsnachweis, die Zustimmungserklärung der oder des Auszubildenden, die Bescheinigung über die Teilnahme an der vorgeschriebenen Zwischenprüfung, es sei denn, der Prüfling hat unverschuldet an der Zwischenprüfung nicht teilnehmen können und den vorgeschriebenen schriftlichen oder elektronischen Ausbildungsnachweis,
+1. in den Fällen des § 43 Absatz 1 des Berufsbildungsgesetzes
 
-2. in den Fällen des § 43 Absatz 2 des Berufsbildungsgesetzes a)die Bescheinigung über die Teilnahme an dem schulischen oder sonstigen Bildungsgang undb)eine Bescheinigung über die Teilnahme an der fachpraktischen Ausbildung im Rahmen des schulischen oder sonstigen Bildungsgangs, die Bescheinigung über die Teilnahme an dem schulischen oder sonstigen Bildungsgang und eine Bescheinigung über die Teilnahme an der fachpraktischen Ausbildung im Rahmen des schulischen oder sonstigen Bildungsgangs,
+a) die Zustimmungserklärung der oder des Auszubildenden,
 
-3. im Fall des § 45 Absatz 1 des Berufsbildungsgesetzes zusätzlich zu den Unterlagen nach Nummer 1 a)das letzte Zeugnis oderb)eine aktuelle Leistungsbeurteilung der zuletzt besuchten berufsbildenden Schule, das letzte Zeugnis oder eine aktuelle Leistungsbeurteilung der zuletzt besuchten berufsbildenden Schule,
+b) die Bescheinigung über die Teilnahme an der vorgeschriebenen Zwischenprüfung, es sei denn, der Prüfling hat unverschuldet an der Zwischenprüfung nicht teilnehmen können und
 
-4. in den Fällen des § 45 Absatz 2 Satz 1 und 2 des Berufsbildungsgesetzes a)der Tätigkeitsnachweis,b)gegebenenfalls der Nachweis der Dauer der Berufsausbildung in dem oder in einem anderen einschlägigen Ausbildungsberuf undc)gegebenenfalls die glaubhafte Darlegung über den Erwerb der beruflichen Handlungsfähigkeit, der Tätigkeitsnachweis, gegebenenfalls der Nachweis der Dauer der Berufsausbildung in dem oder in einem anderen einschlägigen Ausbildungsberuf und gegebenenfalls die glaubhafte Darlegung über den Erwerb der beruflichen Handlungsfähigkeit,
+c) den vorgeschriebenen schriftlichen oder elektronischen Ausbildungsnachweis,
 
-5. in den Fällen des § 45 Absatz 2 Satz 3 und Absatz 3 des Berufsbildungsgesetzes a)die glaubhafte Darlegung des Erwerbs der beruflichen Handlungsfähigkeit oderb)die Bescheinigung über den Erwerb der beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten, die glaubhafte Darlegung des Erwerbs der beruflichen Handlungsfähigkeit oder die Bescheinigung über den Erwerb der beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten,
+2. in den Fällen des § 43 Absatz 2 des Berufsbildungsgesetzes
+
+a) die Bescheinigung über die Teilnahme an dem schulischen oder sonstigen Bildungsgang und
+
+b) eine Bescheinigung über die Teilnahme an der fachpraktischen Ausbildung im Rahmen des schulischen oder sonstigen Bildungsgangs,
+
+3. im Fall des § 45 Absatz 1 des Berufsbildungsgesetzes zusätzlich zu den Unterlagen nach Nummer 1
+
+a) das letzte Zeugnis oder
+
+b) eine aktuelle Leistungsbeurteilung der zuletzt besuchten berufsbildenden Schule,
+
+4. in den Fällen des § 45 Absatz 2 Satz 1 und 2 des Berufsbildungsgesetzes
+
+a) der Tätigkeitsnachweis,
+
+b) gegebenenfalls der Nachweis der Dauer der Berufsausbildung in dem oder in einem anderen einschlägigen Ausbildungsberuf und
+
+c) gegebenenfalls die glaubhafte Darlegung über den Erwerb der beruflichen Handlungsfähigkeit,
+
+5. in den Fällen des § 45 Absatz 2 Satz 3 und Absatz 3 des Berufsbildungsgesetzes
+
+a) die glaubhafte Darlegung des Erwerbs der beruflichen Handlungsfähigkeit oder
+
+b) die Bescheinigung über den Erwerb der beruflichen Fertigkeiten, Kenntnisse und Fähigkeiten,
 
 6. im Fall des § 65 Absatz 2 Satz 2 des Berufsbildungsgesetzes eine Bescheinigung über Art und Umfang der Behinderung.
 
@@ -234,6 +258,17 @@ Unbeschadet bestehender Informationspflichten haben die Mitglieder des Prüfungs
 ## Abschnitt 4: Bewertung, Feststellung und Beurkundung des Prüfungsergebnisses
 
 ### § 18 — Bewertung
+
+(1) Die Prüfungsleistungen sind wie folgt zu bewerten:
+
+| Prozentualer Anteil der erreichten Leistungspunkte an den erreichbaren Leistungspunkten | Note in Worten | Note als Zahl | Notendefinition |
+| --- | --- | --- | --- |
+| 92,00 bis 100,00 | sehr gut | 1 | eine Leistung, die den Anforderungen in besonderem Maße entspricht |
+| 81,00 bis 91,99 | gut | 2 | eine Leistung, die den Anforderungen voll entspricht |
+| 67,00 bis 80,99 | befriedigend | 3 | eine Leistung, die den Anforderungen im Allgemeinen entspricht |
+| 50,00 bis 66,99 | ausreichend | 4 | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 30,00 bis 49,99 | mangelhaft | 5 | eine Leistung, die den Anforderungen nicht entspricht, jedoch erkennen lässt, dass gewisse Grundkenntnisse vorhanden sind |
+| 0,00 bis 29,99 | ungenügend | 6 | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst Grundkenntnisse fehlen |
 
 (2) Die Prüfungsleistungen in den Prüfungsbereichen werden mit Leistungspunkten bewertet. Bei der Bewertung schriftlicher Prüfungsleistungen werden neben der fachlichen Leistung die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen berücksichtigt; hierfür dürfen nicht mehr als 8 Prozent der erreichbaren Leistungspunktzahl je Prüfungsbereich angesetzt werden.
 

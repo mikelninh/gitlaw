@@ -2,7 +2,7 @@
 
 **Abkürzung:** BMFBDGAnO 2020
 **Ausfertigungsdatum:** 2020-09-14
-**Stand:** Ersetzt AnO 2031-4-37 v. 9.3.2016 I 493 (BMFBDGAnO)
+**Hinweis:** Ersetzt AnO 2031-4-37 v. 9.3.2016 I 493 (BMFBDGAnO)
 
 ---
 

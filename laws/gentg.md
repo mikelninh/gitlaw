@@ -2,11 +2,82 @@
 
 **Abkürzung:** GenTG
 **Ausfertigungsdatum:** 1990-06-20
-**Stand:** Neugefasst durch Bek. v. 16.12.1993 I 2066;
+**Stand:** zuletzt geändert durch Art. 4 G v. 22.10.2026 I Nr. 321
+**Hinweis:** Neugefasst durch Bek. v. 16.12.1993 I 2066;
 
 ---
 
 ### Inhaltsübersicht
+
+| Erster Teil |  |
+| --- | --- |
+|  | Allgemeine Vorschriften |
+| § 1 | Zweck des Gesetzes |
+| § 2 | Anwendungsbereich |
+| § 3 | Begriffsbestimmungen |
+| § 4 | Kommission für die Biologische Sicherheit |
+| § 5 | Aufgaben der Kommission |
+| § 5a | (weggefallen) |
+| § 6 | Allgemeine Sorgfalts- und Aufzeichnungspflichten, Gefahrenvorsorge |
+| Zweiter Teil |  |
+|  | Gentechnische Arbeiten in gentechnischen Anlagen |
+| § 7 | Sicherheitsstufen, Sicherheitsmaßnahmen |
+| § 8 | Genehmigung, Anzeige und Anmeldung von gentechnischen Anlagen und erstmaligen gentechnischen Arbeiten |
+| § 9 | Weitere gentechnische Arbeiten |
+| § 10 | Genehmigungsverfahren |
+| § 11 | Genehmigungsvoraussetzungen |
+| § 12 | Anzeige- und Anmeldeverfahren |
+| § 13 | (weggefallen) |
+| Dritter Teil |  |
+|  | Freisetzung und Inverkehrbringen |
+| § 14 | Freisetzung und Inverkehrbringen |
+| § 15 | Zulassungsantrag bei Freisetzung und Inverkehrbringen |
+| § 16 | Genehmigung bei Freisetzung und Inverkehrbringen |
+| § 16a | Standortregister |
+| § 16b | Umgang mit in Verkehr gebrachten Produkten |
+| § 16c | Beobachtung |
+| § 16d | Entscheidung der Behörde bei Inverkehrbringen |
+| § 16e | Ausnahmen für nicht kennzeichnungspflichtiges Saatgut |
+| Vierter Teil |  |
+|  | Gemeinsame Vorschriften |
+| § 17 | Verwendung von Unterlagen |
+| § 17a | Vertraulichkeit von Angaben |
+| § 17b | Kennzeichnung |
+| § 18 | Anhörungsverfahren |
+| § 19 | Nebenbestimmungen, nachträgliche Auflagen |
+| § 20 | Einstweilige Einstellung |
+| § 21 | Mitteilungspflichten |
+| § 22 | Andere behördliche Entscheidungen |
+| § 23 | Ausschluss von privatrechtlichen Abwehransprüchen |
+| § 24 | (weggefallen) |
+| § 25 | Überwachung, Auskunfts-, Duldungspflichten |
+| § 26 | Behördliche Anordnungen |
+| § 27 | Erlöschen der Genehmigung, Unwirksamwerden der Anmeldung |
+| § 28 | Informationsweitergabe |
+| § 28a | Unterrichtung der Öffentlichkeit |
+| § 28b | Methodensammlung |
+| § 29 | Auswertung und Bereitstellung von Daten |
+| § 30 | Erlass von Rechtsverordnungen und Verwaltungsvorschriften |
+| § 31 | Zuständige Behörde und zuständige Bundesoberbehörde |
+| Fünfter Teil |  |
+|  | Haftungsvorschriften |
+| § 32 | Haftung |
+| § 33 | Haftungshöchstbetrag |
+| § 34 | Ursachenvermutung |
+| § 35 | Auskunftsansprüche des Geschädigten |
+| § 36 | Deckungsvorsorge |
+| § 36a | Ansprüche bei Nutzungsbeeinträchtigungen |
+| § 37 | Haftung nach anderen Rechtsvorschriften |
+| Sechster Teil |  |
+|  | Straf- und Bußgeldvorschriften |
+| § 38 | Bußgeldvorschriften |
+| § 39 | Strafvorschriften |
+| Siebter Teil |  |
+|  | Übergangs- und Schlussvorschriften |
+| § 40 | (weggefallen) |
+| § 41 | Übergangsregelung |
+| § 41a | (weggefallen) |
+| § 42 | Anwendbarkeit der Vorschriften für die anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum |
 
 ## Erster Teil: Allgemeine Vorschriften
 
@@ -44,45 +115,123 @@ Zweck dieses Gesetzes ist,
 
 Im Sinne dieses Gesetzes sind
 
-1. Organismus jede biologische Einheit, die fähig ist, sich zu vermehren oder genetisches Material zu übertragen, einschließlich Mikroorganismen,
+1. Organismus
 
-1a. Mikroorganismen Viren, Viroide, Bakterien, Pilze, mikroskopisch-kleine ein- oder mehrzellige Algen, Flechten, andere eukaryotische Einzeller oder mikroskopisch-kleine tierische Mehrzeller sowie tierische und pflanzliche Zellkulturen,
+jede biologische Einheit, die fähig ist, sich zu vermehren oder genetisches Material zu übertragen, einschließlich Mikroorganismen,
 
-2. gentechnische Arbeitena)die Erzeugung gentechnisch veränderter Organismen,b)die Vermehrung, Lagerung, Zerstörung oder Entsorgung sowie der innerbetriebliche Transport gentechnisch veränderter Organismen sowie deren Verwendung in anderer Weise, soweit noch keine Genehmigung für die Freisetzung oder das Inverkehrbringen zum Zweck des späteren Ausbringens in die Umwelt erteilt wurde, die Erzeugung gentechnisch veränderter Organismen, die Vermehrung, Lagerung, Zerstörung oder Entsorgung sowie der innerbetriebliche Transport gentechnisch veränderter Organismen sowie deren Verwendung in anderer Weise, soweit noch keine Genehmigung für die Freisetzung oder das Inverkehrbringen zum Zweck des späteren Ausbringens in die Umwelt erteilt wurde,
+1a. Mikroorganismen
 
-3. gentechnisch veränderter Organismus ein Organismus, mit Ausnahme des Menschen, dessen genetisches Material in einer Weise verändert worden ist, wie sie unter natürlichen Bedingungen durch Kreuzen oder natürliche Rekombination nicht vorkommt; ein gentechnisch veränderter Organismus ist auch ein Organismus, der durch Kreuzung oder natürliche Rekombination zwischen gentechnisch veränderten Organismen oder mit einem oder mehreren gentechnisch veränderten Organismen oder durch andere Arten der Vermehrung eines gentechnisch veränderten Organismus entstanden ist, sofern das genetische Material des Organismus Eigenschaften aufweist, die auf gentechnische Arbeiten zurückzuführen sind,
+Viren, Viroide, Bakterien, Pilze, mikroskopisch-kleine ein- oder mehrzellige Algen, Flechten, andere eukaryotische Einzeller oder mikroskopisch-kleine tierische Mehrzeller sowie tierische und pflanzliche Zellkulturen,
 
-3a. Verfahren der Veränderung genetischen Materials in diesem Sinne sind insbesonderea)Nukleinsäure-Rekombinationstechniken, bei denen durch die Einbringung von Nukleinsäuremolekülen, die außerhalb eines Organismus erzeugt wurden, in Viren, Viroide, bakterielle Plasmide oder andere Vektorsysteme neue Kombinationen von genetischem Material gebildet werden und diese in einen Wirtsorganismus eingebracht werden, in dem sie unter natürlichen Bedingungen nicht vorkommen,b)Verfahren, bei denen in einen Organismus direkt Erbgut eingebracht wird, welches außerhalb des Organismus hergestellt wurde und natürlicherweise nicht darin vorkommt, einschließlich Mikroinjektion, Makroinjektion und Mikroverkapselung,c)Zellfusionen oder Hybridisierungsverfahren, bei denen lebende Zellen mit neuen Kombinationen von genetischem Material, das unter natürlichen Bedingungen nicht darin vorkommt, durch die Verschmelzung zweier oder mehrerer Zellen mit Hilfe von Methoden gebildet werden, die unter natürlichen Bedingungen nicht vorkommen, Nukleinsäure-Rekombinationstechniken, bei denen durch die Einbringung von Nukleinsäuremolekülen, die außerhalb eines Organismus erzeugt wurden, in Viren, Viroide, bakterielle Plasmide oder andere Vektorsysteme neue Kombinationen von genetischem Material gebildet werden und diese in einen Wirtsorganismus eingebracht werden, in dem sie unter natürlichen Bedingungen nicht vorkommen, Verfahren, bei denen in einen Organismus direkt Erbgut eingebracht wird, welches außerhalb des Organismus hergestellt wurde und natürlicherweise nicht darin vorkommt, einschließlich Mikroinjektion, Makroinjektion und Mikroverkapselung, Zellfusionen oder Hybridisierungsverfahren, bei denen lebende Zellen mit neuen Kombinationen von genetischem Material, das unter natürlichen Bedingungen nicht darin vorkommt, durch die Verschmelzung zweier oder mehrerer Zellen mit Hilfe von Methoden gebildet werden, die unter natürlichen Bedingungen nicht vorkommen,
+2. gentechnische Arbeiten
 
-3b. nicht als Verfahren der Veränderung genetischen Materials geltena)In-vitro-Befruchtung,b)natürliche Prozesse wie Konjugation, Transduktion, Transformation,c)Polyploidie-Induktion, In-vitro-Befruchtung, natürliche Prozesse wie Konjugation, Transduktion, Transformation, Polyploidie-Induktion, es sei denn, es werden gentechnisch veränderte Organismen verwendet oder rekombinante Nukleinsäuremoleküle, die im Sinne von den Nummern 3 und 3a hergestellt wurden, eingesetzt. Weiterhin gelten nicht als Verfahren der Veränderung genetischen Materialsa)Mutagenese undb)Zellfusion (einschließlich Protoplastenfusion) von Pflanzenzellen von Organismen, die mittels herkömmlicher Züchtungstechniken genetisches Material austauschen können, Mutagenese und Zellfusion (einschließlich Protoplastenfusion) von Pflanzenzellen von Organismen, die mittels herkömmlicher Züchtungstechniken genetisches Material austauschen können, es sei denn, es werden gentechnisch veränderte Organismen als Spender oder Empfänger verwendet,
+a) die Erzeugung gentechnisch veränderter Organismen,
 
-3c. sofern es sich nicht um ein Vorhaben der Freisetzung oder des Inverkehrbringens handelt und sofern keine gentechnisch veränderten Organismen als Spender oder Empfänger verwendet werden, gelten darüber hinaus nicht als Verfahren der Veränderung genetischen Materialsa)Zellfusion (einschließlich Protoplastenfusion) prokaryotischer Arten, die genetisches Material über bekannte physiologische Prozesse austauschen,b)Zellfusion (einschließlich Protoplastenfusion) von Zellen eukaryotischer Arten, einschließlich der Erzeugung von Hybridomen und der Fusion von Pflanzenzellen,c)Selbstklonierung nicht pathogener, natürlich vorkommender Organismen, bestehend ausaa)der Entnahme von Nukleinsäuresequenzen aus Zellen eines Organismus,bb)der Wiedereinführung der gesamten oder eines Teils der Nukleinsäuresequenz (oder eines synthetischen Äquivalents) in Zellen derselben Art oder in Zellen phylogenetisch eng verwandter Arten, die genetisches Material durch natürliche physiologische Prozesse austauschen können, undcc)einer eventuell vorausgehenden enzymatischen oder mechanischen Behandlung.Zur Selbstklonierung kann auch die Anwendung von rekombinanten Vektoren zählen, wenn sie über lange Zeit sicher in diesem Organismus angewandt wurden, Zellfusion (einschließlich Protoplastenfusion) prokaryotischer Arten, die genetisches Material über bekannte physiologische Prozesse austauschen, Zellfusion (einschließlich Protoplastenfusion) von Zellen eukaryotischer Arten, einschließlich der Erzeugung von Hybridomen und der Fusion von Pflanzenzellen, Selbstklonierung nicht pathogener, natürlich vorkommender Organismen, bestehend ausaa)der Entnahme von Nukleinsäuresequenzen aus Zellen eines Organismus,bb)der Wiedereinführung der gesamten oder eines Teils der Nukleinsäuresequenz (oder eines synthetischen Äquivalents) in Zellen derselben Art oder in Zellen phylogenetisch eng verwandter Arten, die genetisches Material durch natürliche physiologische Prozesse austauschen können, undcc)einer eventuell vorausgehenden enzymatischen oder mechanischen Behandlung. der Entnahme von Nukleinsäuresequenzen aus Zellen eines Organismus, der Wiedereinführung der gesamten oder eines Teils der Nukleinsäuresequenz (oder eines synthetischen Äquivalents) in Zellen derselben Art oder in Zellen phylogenetisch eng verwandter Arten, die genetisches Material durch natürliche physiologische Prozesse austauschen können, und einer eventuell vorausgehenden enzymatischen oder mechanischen Behandlung. Zur Selbstklonierung kann auch die Anwendung von rekombinanten Vektoren zählen, wenn sie über lange Zeit sicher in diesem Organismus angewandt wurden,
+b) die Vermehrung, Lagerung, Zerstörung oder Entsorgung sowie der innerbetriebliche Transport gentechnisch veränderter Organismen sowie deren Verwendung in anderer Weise, soweit noch keine Genehmigung für die Freisetzung oder das Inverkehrbringen zum Zweck des späteren Ausbringens in die Umwelt erteilt wurde,
 
-4. gentechnische Anlage Einrichtung, in der gentechnische Arbeiten im Sinne der Nummer 2 im geschlossenen System durchgeführt werden und bei der spezifische Einschließungsmaßnahmen angewendet werden, um den Kontakt der verwendeten Organismen mit Menschen und der Umwelt zu begrenzen und ein dem Gefährdungspotenzial angemessenes Sicherheitsniveau zu gewährleisten,
+3. gentechnisch veränderter Organismus
 
-5. Freisetzung das gezielte Ausbringen von gentechnisch veränderten Organismen in die Umwelt, soweit noch keine Genehmigung für das Inverkehrbringen zum Zweck des späteren Ausbringens in die Umwelt erteilt wurde,
+ein Organismus, mit Ausnahme des Menschen, dessen genetisches Material in einer Weise verändert worden ist, wie sie unter natürlichen Bedingungen durch Kreuzen oder natürliche Rekombination nicht vorkommt; ein gentechnisch veränderter Organismus ist auch ein Organismus, der durch Kreuzung oder natürliche Rekombination zwischen gentechnisch veränderten Organismen oder mit einem oder mehreren gentechnisch veränderten Organismen oder durch andere Arten der Vermehrung eines gentechnisch veränderten Organismus entstanden ist, sofern das genetische Material des Organismus Eigenschaften aufweist, die auf gentechnische Arbeiten zurückzuführen sind,
 
-6. Inverkehrbringen die Abgabe von Produkten an Dritte, einschließlich der Bereitstellung für Dritte, und das Verbringen in den Geltungsbereich des Gesetzes, soweit die Produkte nicht zu gentechnischen Arbeiten in gentechnischen Anlagen oder für genehmigte Freisetzungen bestimmt sind; jedoch gelten a)unter zollamtlicher Überwachung durchgeführter Transitverkehr,b)die Bereitstellung für Dritte, die Abgabe sowie das Verbringen in den Geltungsbereich des Gesetzes zum Zweck einer genehmigten klinischen Prüfungnicht als Inverkehrbringen, unter zollamtlicher Überwachung durchgeführter Transitverkehr, die Bereitstellung für Dritte, die Abgabe sowie das Verbringen in den Geltungsbereich des Gesetzes zum Zweck einer genehmigten klinischen Prüfung
+3a. Verfahren der Veränderung genetischen Materials in diesem Sinne sind insbesondere
 
-6a. Umgang mit gentechnisch veränderten Organismen Anwendung, Vermehrung, Anbau, Lagerung, Beförderung und Beseitigung sowie Verbrauch und sonstige Verwendung und Handhabung von zum Inverkehrbringen zugelassenen Produkten, die gentechnisch veränderte Organismen enthalten oder daraus bestehen,
+a) Nukleinsäure-Rekombinationstechniken, bei denen durch die Einbringung von Nukleinsäuremolekülen, die außerhalb eines Organismus erzeugt wurden, in Viren, Viroide, bakterielle Plasmide oder andere Vektorsysteme neue Kombinationen von genetischem Material gebildet werden und diese in einen Wirtsorganismus eingebracht werden, in dem sie unter natürlichen Bedingungen nicht vorkommen,
 
-6b. Risikomanagement der von der Risikobewertung unterschiedene Prozess der Abwägung von Alternativen bei der Vermeidung oder Beherrschung von Risiken,
+b) Verfahren, bei denen in einen Organismus direkt Erbgut eingebracht wird, welches außerhalb des Organismus hergestellt wurde und natürlicherweise nicht darin vorkommt, einschließlich Mikroinjektion, Makroinjektion und Mikroverkapselung,
 
-7. Betreiber eine juristische oder natürliche Person oder eine sonstige Personenvereinigung, die unter ihrem Namen eine gentechnische Anlage errichtet oder betreibt, gentechnische Arbeiten oder Freisetzungen durchführt oder Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, erstmalig in Verkehr bringt; wenn eine Genehmigung nach § 16 Abs. 2 erteilt worden ist, die nach § 14 Abs. 1 Satz 2 das Inverkehrbringen auch der Nachkommen oder des Vermehrungsmaterials gestattet, ist insoweit nur der Genehmigungsinhaber Betreiber,
+c) Zellfusionen oder Hybridisierungsverfahren, bei denen lebende Zellen mit neuen Kombinationen von genetischem Material, das unter natürlichen Bedingungen nicht darin vorkommt, durch die Verschmelzung zweier oder mehrerer Zellen mit Hilfe von Methoden gebildet werden, die unter natürlichen Bedingungen nicht vorkommen,
 
-8. Projektleiter eine Person, die im Rahmen ihrer beruflichen Obliegenheiten die unmittelbare Planung, Leitung oder Beaufsichtigung einer gentechnischen Arbeit oder einer Freisetzung durchführt,
+3b. nicht als Verfahren der Veränderung genetischen Materials gelten
 
-9. Beauftragter für die Biologische Sicherheit eine Person oder eine Mehrheit von Personen (Ausschuß für Biologische Sicherheit), die die Erfüllung der Aufgaben des Projektleiters überprüft und den Betreiber berät,
+a) In-vitro-Befruchtung,
 
-10. Sicherheitsstufen Gruppen gentechnischer Arbeiten nach ihrem Gefährdungspotential,
+b) natürliche Prozesse wie Konjugation, Transduktion, Transformation,
 
-11. Laborsicherheitsmaßnahmen oder Produktionssicherheitsmaßnahmen festgelegte Arbeitstechniken und eine festgelegte Ausstattung von gentechnischen Anlagen,
+c) Polyploidie-Induktion,
 
-12. biologische Sicherheitsmaßnahme die Verwendung von Empfängerorganismen und Vektoren mit bestimmten gefahrenmindernden Eigenschaften,
+es sei denn, es werden gentechnisch veränderte Organismen verwendet oder rekombinante Nukleinsäuremoleküle, die im Sinne von den Nummern 3 und 3a hergestellt wurden, eingesetzt.
 
-13. Vektor ein biologischer Träger, der Nukleinsäure-Segmente in eine neue Zelle einführt.
+Weiterhin gelten nicht als Verfahren der Veränderung genetischen Materials
 
-13a. Bewirtschafter eine juristische oder natürliche Person oder eine sonstige Personenvereinigung, die die Verfügungsgewalt und tatsächliche Sachherrschaft über eine Fläche zum Anbau von gentechnisch veränderten Organismen besitzt.
+a) Mutagenese und
+
+b) Zellfusion (einschließlich Protoplastenfusion) von Pflanzenzellen von Organismen, die mittels herkömmlicher Züchtungstechniken genetisches Material austauschen können,
+
+es sei denn, es werden gentechnisch veränderte Organismen als Spender oder Empfänger verwendet,
+
+3c. sofern es sich nicht um ein Vorhaben der Freisetzung oder des Inverkehrbringens handelt und sofern keine gentechnisch veränderten Organismen als Spender oder Empfänger verwendet werden, gelten darüber hinaus nicht als Verfahren der Veränderung genetischen Materials
+
+a) Zellfusion (einschließlich Protoplastenfusion) prokaryotischer Arten, die genetisches Material über bekannte physiologische Prozesse austauschen,
+
+b) Zellfusion (einschließlich Protoplastenfusion) von Zellen eukaryotischer Arten, einschließlich der Erzeugung von Hybridomen und der Fusion von Pflanzenzellen,
+
+c) Selbstklonierung nicht pathogener, natürlich vorkommender Organismen, bestehend aus
+
+aa) der Entnahme von Nukleinsäuresequenzen aus Zellen eines Organismus,
+
+bb) der Wiedereinführung der gesamten oder eines Teils der Nukleinsäuresequenz (oder eines synthetischen Äquivalents) in Zellen derselben Art oder in Zellen phylogenetisch eng verwandter Arten, die genetisches Material durch natürliche physiologische Prozesse austauschen können, und
+
+cc) einer eventuell vorausgehenden enzymatischen oder mechanischen Behandlung.
+
+Zur Selbstklonierung kann auch die Anwendung von rekombinanten Vektoren zählen, wenn sie über lange Zeit sicher in diesem Organismus angewandt wurden,
+
+4. gentechnische Anlage
+
+Einrichtung, in der gentechnische Arbeiten im Sinne der Nummer 2 im geschlossenen System durchgeführt werden und bei der spezifische Einschließungsmaßnahmen angewendet werden, um den Kontakt der verwendeten Organismen mit Menschen und der Umwelt zu begrenzen und ein dem Gefährdungspotenzial angemessenes Sicherheitsniveau zu gewährleisten,
+
+5. Freisetzung
+
+das gezielte Ausbringen von gentechnisch veränderten Organismen in die Umwelt, soweit noch keine Genehmigung für das Inverkehrbringen zum Zweck des späteren Ausbringens in die Umwelt erteilt wurde,
+
+6. Inverkehrbringen
+
+die Abgabe von Produkten an Dritte, einschließlich der Bereitstellung für Dritte, und das Verbringen in den Geltungsbereich des Gesetzes, soweit die Produkte nicht zu gentechnischen Arbeiten in gentechnischen Anlagen oder für genehmigte Freisetzungen bestimmt sind; jedoch gelten
+
+a) unter zollamtlicher Überwachung durchgeführter Transitverkehr,
+
+b) die Bereitstellung für Dritte, die Abgabe sowie das Verbringen in den Geltungsbereich des Gesetzes zum Zweck einer genehmigten klinischen Prüfung
+
+nicht als Inverkehrbringen,
+
+6a. Umgang mit gentechnisch veränderten Organismen
+
+Anwendung, Vermehrung, Anbau, Lagerung, Beförderung und Beseitigung sowie Verbrauch und sonstige Verwendung und Handhabung von zum Inverkehrbringen zugelassenen Produkten, die gentechnisch veränderte Organismen enthalten oder daraus bestehen,
+
+6b. Risikomanagement
+
+der von der Risikobewertung unterschiedene Prozess der Abwägung von Alternativen bei der Vermeidung oder Beherrschung von Risiken,
+
+7. Betreiber
+
+eine juristische oder natürliche Person oder eine sonstige Personenvereinigung, die unter ihrem Namen eine gentechnische Anlage errichtet oder betreibt, gentechnische Arbeiten oder Freisetzungen durchführt oder Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, erstmalig in Verkehr bringt; wenn eine Genehmigung nach § 16 Abs. 2 erteilt worden ist, die nach § 14 Abs. 1 Satz 2 das Inverkehrbringen auch der Nachkommen oder des Vermehrungsmaterials gestattet, ist insoweit nur der Genehmigungsinhaber Betreiber,
+
+8. Projektleiter
+
+eine Person, die im Rahmen ihrer beruflichen Obliegenheiten die unmittelbare Planung, Leitung oder Beaufsichtigung einer gentechnischen Arbeit oder einer Freisetzung durchführt,
+
+9. Beauftragter für die Biologische Sicherheit
+
+eine Person oder eine Mehrheit von Personen (Ausschuß für Biologische Sicherheit), die die Erfüllung der Aufgaben des Projektleiters überprüft und den Betreiber berät,
+
+10. Sicherheitsstufen
+
+Gruppen gentechnischer Arbeiten nach ihrem Gefährdungspotential,
+
+11. Laborsicherheitsmaßnahmen oder Produktionssicherheitsmaßnahmen
+
+festgelegte Arbeitstechniken und eine festgelegte Ausstattung von gentechnischen Anlagen,
+
+12. biologische Sicherheitsmaßnahme
+
+die Verwendung von Empfängerorganismen und Vektoren mit bestimmten gefahrenmindernden Eigenschaften,
+
+13. Vektor
+
+ein biologischer Träger, der Nukleinsäure-Segmente in eine neue Zelle einführt.
+
+13a. Bewirtschafter
+
+eine juristische oder natürliche Person oder eine sonstige Personenvereinigung, die die Verfügungsgewalt und tatsächliche Sachherrschaft über eine Fläche zum Anbau von gentechnisch veränderten Organismen besitzt.
 
 14. Den Beschäftigten gemäß § 2 Abs. 2 des Arbeitsschutzgesetzes stehen Schüler, Studenten und sonstige Personen, die gentechnische Arbeiten durchführen, gleich.
 
@@ -93,6 +242,8 @@ Im Sinne dieses Gesetzes sind
 1. zwölf Sachverständigen, die über besondere und möglichst auch internationale Erfahrungen in den Bereichen der Mikrobiologie, Zellbiologie, Virologie, Genetik, Pflanzenzucht, Hygiene, Ökologie, Toxikologie und Sicherheitstechnik verfügen; von diesen müssen mindestens sieben auf dem Gebiet der Neukombination von Nukleinsäuren arbeiten; jeder der genannten Bereiche muss durch mindestens einen Sachverständigen, der Bereich der Ökologie durch mindestens zwei Sachverständige vertreten sein;
 
 2. je einer sachkundigen Person aus den Bereichen der Gewerkschaften, des Arbeitsschutzes, der Wirtschaft, der Landwirtschaft, des Umweltschutzes, des Naturschutzes, des Verbraucherschutzes und der forschungsfördernden Organisationen.
+
+Für jedes Mitglied der Kommission ist aus demselben Bereich ein stellvertretendes Mitglied zu bestellen. Soweit es zur sachgerechten Erledigung der Aufgaben erforderlich ist, können nach Anhörung der Kommission in einzelnen Bereichen bis zu zwei Sachverständige als zusätzliche stellvertretende Mitglieder berufen werden.
 
 (2) Die Mitglieder der Kommission werden vom Bundesministerium für Ernährung und Landwirtschaft im Einvernehmen mit den Bundesministerien für Bildung und Forschung, für Wirtschaft und Energie, für Arbeit und Soziales, für Gesundheit sowie für Umwelt, Naturschutz und nukleare Sicherheit für die Dauer von drei Jahren berufen. Wiederberufung ist zulässig.
 
@@ -120,14 +271,15 @@ Die Kommission prüft und bewertet sicherheitsrelevante Fragen nach den Vorschri
 
 2. die begründete Annahme besteht, dass die Risikobewertung nicht mehr dem neuesten wissenschaftlichen und technischen Kenntnisstand entspricht.
 
+Bei der Risikobewertung durch die zuständige Bundesoberbehörde ist eine Verwendung von Antibiotikaresistenzmarkern in gentechnisch veränderten Organismen, die Resistenz gegen in der ärztlichen oder tierärztlichen Behandlung verwendete Antibiotika vermitteln, im Hinblick auf die Identifizierung und die schrittweise Einstellung der Verwendung von Antibiotikaresistenzmarkern in gentechnisch veränderten Organismen, die schädliche Auswirkungen auf die menschliche Gesundheit oder die Umwelt haben können, für das Inverkehrbringen bis zum 31. Dezember 2004 und für die Freisetzung bis zum 31. Dezember 2008 besonders zu berücksichtigen.
+
 (2) Der Betreiber hat entsprechend dem Ergebnis der Risikobewertung die nach dem Stand von Wissenschaft und Technik notwendigen Vorkehrungen zu treffen und unverzüglich anzupassen, um die in § 1 Nr. 1 genannten Rechtsgüter vor möglichen Gefahren zu schützen und dem Entstehen solcher Gefahren vorzubeugen. Der Betreiber hat sicherzustellen, daß auch nach einer Betriebseinstellung von der Anlage keine Gefahren für die in § 1 Nr. 1 genannten Rechtsgüter ausgehen können.
 
 (3) Über die Durchführung gentechnischer Arbeiten und von Freisetzungen hat der Betreiber Aufzeichnungen zu führen und der zuständigen Behörde auf ihr Ersuchen vorzulegen. Die Bundesregierung regelt durch Rechtsverordnung mit Zustimmung des Bundesrates nach Anhörung der Kommission die Einzelheiten über Form und Inhalt der Aufzeichnungen und die Aufbewahrungs- und Vorlagepflichten.
 
 (4) Wer gentechnische Arbeiten oder Freisetzungen durchführt, ist verpflichtet, Projektleiter sowie Beauftragte oder Ausschüsse für Biologische Sicherheit zu bestellen.
 
-## Zweiter Teil: Gentechnische Arbeiten
-in gentechnischen Anlagen
+## Zweiter Teil: Gentechnische Arbeiten in gentechnischen Anlagen
 
 ### § 7 — Sicherheitsstufen, Sicherheitsmaßnahmen
 
@@ -140,6 +292,8 @@ in gentechnischen Anlagen
 3. Der Sicherheitsstufe 3 sind gentechnische Arbeiten zuzuordnen, bei denen nach dem Stand der Wissenschaft von einem mäßigen Risiko für die menschliche Gesundheit oder die Umwelt auszugehen ist.
 
 4. Der Sicherheitsstufe 4 sind gentechnische Arbeiten zuzuordnen, bei denen nach dem Stand der Wissenschaft von einem hohen Risiko oder dem begründeten Verdacht eines solchen Risikos für die menschliche Gesundheit oder die Umwelt auszugehen ist.
+
+Die Bundesregierung wird ermächtigt, nach Anhörung der Kommission durch Rechtsverordnung mit Zustimmung des Bundesrates zur Erreichung der in § 1 Nr. 1 genannten Zwecke die Zuordnung bestimmter Arten gentechnischer Arbeiten zu den Sicherheitsstufen zu regeln. Die Zuordnung erfolgt anhand des Risikopotentials der gentechnischen Arbeit, welches bestimmt wird durch die Eigenschaften der Empfänger- und Spenderorganismen, der Vektoren sowie des gentechnisch veränderten Organismus. Dabei sind mögliche Auswirkungen auf die Beschäftigten, die Bevölkerung, Nutztiere, Kulturpflanzen und die sonstige Umwelt einschließlich der Verfügbarkeit geeigneter Gegenmaßnahmen zu berücksichtigen.
 
 (1a) Bestehen Zweifel darüber, welche Sicherheitsstufe für die vorgeschlagene gentechnische Arbeit angemessen ist, so ist die gentechnische Arbeit der höheren Sicherheitsstufe zuzuordnen. Im Einzelfall kann die zuständige Behörde auf Antrag Sicherheitsmaßnahmen einer niedrigeren Sicherheitsstufe zulassen, wenn ein ausreichender Schutz für die menschliche Gesundheit und die Umwelt nachgewiesen wird.
 
@@ -255,6 +409,8 @@ in gentechnischen Anlagen
 
 4. eine Beschreibung der Art der vorgesehenen gentechnischen Arbeiten.
 
+Bei Anmeldung einer Anlage, in der gentechnische Arbeiten der Sicherheitsstufe 2 durchgeführt werden sollen, sind die Unterlagen nach § 10 Abs. 2 Satz 2 Nr. 1 bis 8 vorzulegen.
+
 (2a) Bei Anzeige von weiteren gentechnischen Arbeiten der Sicherheitsstufe 2 nach § 9 Abs. 2 sind vorzulegen:
 
 1. eine Zusammenfassung der Risikobewertung nach § 6 Abs. 1 sowie eine Beschreibung der vorgesehenen gentechnischen Arbeiten nach Maßgabe des § 10 Abs. 2 Satz 2 Nr. 5,
@@ -283,8 +439,7 @@ in gentechnischen Anlagen
 
 (weggefallen)
 
-## Dritter Teil: Freisetzung und
-Inverkehrbringen
+## Dritter Teil: Freisetzung und Inverkehrbringen
 
 ### § 14 — Freisetzung und Inverkehrbringen
 
@@ -298,6 +453,8 @@ Inverkehrbringen
 
 4. Produkte in den Verkehr bringt, die aus freigesetzten gentechnisch veränderten Organismen gewonnen oder hergestellt wurden, für die keine Genehmigung nach Nummer 2 vorliegt.
 
+Die Genehmigung für eine Freisetzung oder ein Inverkehrbringen kann auch die Nachkommen und das Vermehrungsmaterial des gentechnisch veränderten Organismus umfassen. Die Genehmigung für ein Inverkehrbringen kann auf bestimmte Verwendungen beschränkt werden. Die Änderung einer Freisetzung bedarf keiner Genehmigung, wenn die zuständige Bundesoberbehörde feststellt, dass die Änderung keine wesentlichen Auswirkungen auf die Beurteilung der Voraussetzungen nach § 16 Abs. 1 hat. § 19 Satz 2 und 3 bleibt unberührt.
+
 (1a) Einer Genehmigung für ein Inverkehrbringen bedarf nicht, wer Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, in den Verkehr bringt, die
 
 1. mit in § 3 Nr. 3c genannten Verfahren hergestellt worden sind und
@@ -305,6 +462,8 @@ Inverkehrbringen
 2. in eine Anlage abgegeben werden, in der Einschließungsmaßnahmen nach Maßgabe des Satzes 2 angewandt werden.
 
 3. (weggefallen)
+
+Die Einschließungsmaßnahmen müssen geeignet sein, den Kontakt der Produkte mit Menschen und Umwelt zu begrenzen und ein dem Gefährdungspotenzial angemessenes Sicherheitsniveau zu gewährleisten. Die Einschließungsmaßnahmen sollen ferner den Sicherheitsmaßnahmen nach § 7 Abs. 2 in Verbindung mit der dort genannten Rechtsverordnung entsprechen. Soweit Produkte nach Satz 1 keiner Genehmigung für ein Inverkehrbringen bedürfen, sind auch die übrigen Vorschriften dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über das Inverkehrbringen nicht anzuwenden.
 
 (2) Soweit das Inverkehrbringen durch Rechtsvorschriften geregelt ist, die den Regelungen dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen über die Risikobewertung, das Risikomanagement, die Kennzeichnung, Überwachung und Unterrichtung der Öffentlichkeit mindestens gleichwertig sind, gelten die Vorschriften des Dritten Teils, mit Ausnahme der §§ 16a und 16b sowie § 17b Abs. 1 und § 20 Abs. 2 nicht.
 
@@ -320,10 +479,11 @@ Inverkehrbringen
 
 2. für Genehmigungen nach Nummer 1 der Absatz 3 entsprechend anzuwenden ist,
 
+soweit mit der Freisetzung von Organismen im Hinblick auf die Voraussetzungen nach § 16 Abs. 1 ausreichende Erfahrungen gesammelt worden sind. In der Rechtsverordnung können insbesondere von § 18 Abs. 2 Satz 1 und Abs. 3, auch in Verbindung mit der dort genannten Rechtsverordnung, abweichende Regelungen über die Anhörung getroffen werden.
+
 (5) Der Genehmigung des Inverkehrbringens durch die zuständige Bundesoberbehörde stehen Genehmigungen gleich, die von Behörden anderer Mitgliedstaaten der Europäischen Union oder anderer Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum nach deren Vorschriften zur Umsetzung der Richtlinie 2001/18/EG erteilt worden sind. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über die Bekanntgabe von nach Satz 1 gleichgestellten Genehmigungen zu erlassen.
 
-### § 15 — Zulassungsantrag bei Freisetzung und
-Inverkehrbringen
+### § 15 — Zulassungsantrag bei Freisetzung und Inverkehrbringen
 
 (1) Dem Antrag auf Genehmigung einer Freisetzung sind die zur Prüfung erforderlichen Unterlagen beizufügen. Die Unterlagen müssen außer den in § 10 Abs. 2 Satz 2 Nr. 2 und 3 beschriebenen insbesondere folgende Angaben enthalten:
 
@@ -371,6 +531,8 @@ Inverkehrbringen
 
 3. über den Bericht nach Nummer 2 hinausgehende neue Informationen, die im Hinblick auf die vom Produkt ausgehenden Gefahren für die in § 1 Nr. 1 genannten Rechtsgüter dem Antragsteller bekannt geworden sind.
 
+Hält der Antragsteller auf Grund der ihm vorliegenden Erkenntnisse eine Änderung des bisherigen Genehmigungsinhalts, insbesondere hinsichtlich des Beobachtungsplans oder der Geltungsdauer der Genehmigung, für erforderlich, hat er in dem Antrag darauf hinzuweisen.
+
 ### § 16 — Genehmigung bei Freisetzung und Inverkehrbringen
 
 (1) Die Genehmigung für eine Freisetzung ist zu erteilen, wenn
@@ -409,6 +571,8 @@ Inverkehrbringen
 
 4. den Freisetzungszeitraum.
 
+Änderungen in den Angaben sowie die Beendigung des Freisetzungsvorhabens sind unverzüglich mitzuteilen.
+
 (3) Der Anbau von gentechnisch veränderten Organismen ist von demjenigen, der die Fläche bewirtschaftet, spätestens drei Monate vor dem Anbau der zuständigen Bundesoberbehörde mitzuteilen. Die Mitteilung umfasst folgende Angaben:
 
 1. die Bezeichnung und den spezifischen Erkennungsmarker des gentechnisch veränderten Organismus,
@@ -419,6 +583,8 @@ Inverkehrbringen
 
 4. das Grundstück des Anbaus sowie die Größe der Anbaufläche.
 
+Änderungen in den Angaben sind unverzüglich mitzuteilen.
+
 (4) Der allgemein zugängliche Teil des Registers umfasst:
 
 1. die Bezeichnung und den spezifischen Erkennungsmarker des gentechnisch veränderten Organismus,
@@ -426,6 +592,8 @@ Inverkehrbringen
 2. seine gentechnisch veränderten Eigenschaften,
 
 3. das Grundstück der Freisetzung oder des Anbaus sowie die Flächengröße.
+
+Auskünfte aus dem allgemein zugänglichen Teil des Registers werden im Wege des automatisierten Abrufs über das Internet erteilt.
 
 (5) Die zuständige Bundesoberbehörde erteilt aus dem nicht allgemein zugänglichen Teil des Registers Auskunft auch über die personenbezogenen Daten, soweit die antragstellende Person ein berechtigtes Interesse glaubhaft macht und kein Grund zu der Annahme besteht, dass die betroffene Person ein überwiegendes schutzwürdiges Interesse an dem Ausschluss der Auskunft hat.
 
@@ -446,6 +614,8 @@ Inverkehrbringen
 1. die Tatsache des Abschlusses einer Vereinbarung im Sinne des Absatzes 1 Satz 2 oder
 
 2. die Tatsache, vom Nachbarn keine Auskunft auf eine Anfrage im Sinne des Absatzes 1 Satz 2 erhalten zu haben, soweit er die Absicht hat, von den Vorgaben der guten fachlichen Praxis auf Grund einer fehlenden Erteilung von Auskünften abzuweichen,
+
+der zuständigen Bundesoberbehörde spätestens einen Monat vor dem Anbau unter Bezeichnung des betroffenen Grundstückes mitzuteilen. Der allgemein zugängliche Teil des Registers nach § 16a Abs. 1 Satz 1 umfasst zusätzlich zu der Angabe nach § 16a Abs. 4 Satz 1 Nr. 3 die auf das betroffene Grundstück bezogene Angabe nach Satz 1. Im Übrigen gilt § 16a entsprechend.
 
 (2) Beim Anbau von Pflanzen, beim sonstigen Umgang mit Pflanzen und bei der Haltung von Tieren wird die Vorsorgepflicht nach Absatz 1 durch die Einhaltung der guten fachlichen Praxis erfüllt.
 
@@ -595,8 +765,7 @@ Die zuständige Behörde kann ihre Entscheidung mit Nebenbestimmungen versehen, 
 
 (3) § 35 des Bundesnaturschutzgesetzes bleibt unberührt.
 
-### § 23 — Ausschluß von privatrechtlichen
-Abwehransprüchen
+### § 23 — Ausschluß von privatrechtlichen Abwehransprüchen
 
 Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche zur Abwehr benachteiligender Einwirkungen von einem Grundstück auf ein benachbartes Grundstück kann nicht die Einstellung des Betriebs der gentechnischen Anlage, der gentechnischen Arbeiten oder die Beendigung einer Freisetzung verlangt werden, deren Genehmigung unanfechtbar ist und für die ein Anhörungsverfahren nach § 18 durchgeführt wurde; es können nur Vorkehrungen verlangt werden, die die benachteiligenden Wirkungen ausschließen. Soweit solche Vorkehrungen nach dem Stand der Technik nicht durchführbar oder wirtschaftlich nicht vertretbar sind, kann lediglich Schadensersatz verlangt werden.
 
@@ -615,6 +784,8 @@ Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche z
 2. alle zur Erfüllung ihrer Aufgaben erforderlichen Prüfungen einschließlich der Entnahme von Proben durchzuführen,
 
 3. die zur Erfüllung ihrer Aufgaben erforderlichen Unterlagen einzusehen und hieraus Ablichtungen oder Abschriften anzufertigen.
+
+Zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung können Maßnahmen nach Satz 1 auch in Wohnräumen und zu jeder Tages- und Nachtzeit getroffen werden. Der Betreiber und jede Person, die mit Produkten, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, erwerbswirtschaftlich, gewerbsmäßig oder in vergleichbarer Weise umgeht, sind verpflichtet, Maßnahmen nach Satz 1 Nr. 1 und 2 und Satz 2 zu dulden, die mit der Überwachung beauftragten Personen zu unterstützen, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist, sowie die erforderlichen geschäftlichen Unterlagen vorzulegen. Das Grundrecht der Unverletzlichkeit der Wohnung (Artikel 13 des Grundgesetzes) wird insoweit eingeschränkt.
 
 (4) Auskunftspflichtige Personen können die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder einen ihrer in § 383 Abs. 1 Nr. 1 bis 3 der Zivilprozeßordnung bezeichneten Angehörigen der Gefahr der Verfolgung wegen einer Straftat oder Ordnungswidrigkeit aussetzen würde.
 
@@ -688,6 +859,8 @@ Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche z
 
 2. die Ergebnisse der Überwachung des Inverkehrbringens in allgemeiner Weise.
 
+Personenbezogene Daten dürfen in den Fällen des Satzes 1 nur veröffentlicht werden, soweit die betroffene Person eingewilligt hat oder das schutzwürdige Informationsinteresse der Öffentlichkeit das schutzwürdige Interesse der betroffenen Person an dem Ausschluss der Veröffentlichung überwiegt. Vor der Entscheidung über die Veröffentlichung ist die betroffene Person anzuhören.
+
 (3) Informationen nach Absatz 2 dürfen nicht veröffentlicht werden,
 
 1. soweit das Bekanntwerden der Informationen die Vertraulichkeit der Beratung von Behörden berührt oder eine erhebliche Gefahr für die öffentliche Sicherheit verursachen kann,
@@ -697,6 +870,8 @@ Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche z
 3. soweit der Schutz geistigen Eigentums, insbesondere Urheberrechte, dem Informationsanspruch entgegenstehen oder
 
 4. soweit durch die Informationen Betriebs- oder Geschäftsgeheimnisse oder wettbewerbsrelevante Informationen, die dem Wesen nach Betriebsgeheimnissen gleichkommen, offenbart würden, es sei denn, bestimmte Informationen müssen unter Berücksichtigung der Gesamtumstände veröffentlicht werden, um den Schutz der Sicherheit und Gesundheit der Bevölkerung zu gewährleisten; dabei ist eine Abwägung entsprechend Absatz 2 Satz 2 vorzunehmen.
+
+Vor der Entscheidung über die Veröffentlichung sind in den Fällen des Satzes 1 Nr. 3 oder 4 die betroffenen Personen anzuhören. Soweit veröffentlichte Informationen als Betriebs- oder Geschäftsgeheimnis gekennzeichnet sind, hat die zuständige Behörde im Zweifel von der Betroffenheit des Kennzeichnenden auszugehen.
 
 (4) Stellen sich die von der Behörde an die Öffentlichkeit gegebenen Informationen im Nachhinein als falsch oder die zu Grunde liegenden Umstände als unrichtig wiedergegeben heraus, so informiert die Behörde die Öffentlichkeit hierüber in der gleichen Art und Weise, in der sie die betreffenden Informationen zuvor bekannt gegeben hat.
 
@@ -726,7 +901,23 @@ Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche z
 
 1. wie die Arbeitsstätte, die Betriebsanlagen und die technischen Arbeitsmittel bei den einzelnen Sicherheitsstufen beschaffen, eingerichtet und betrieben werden müssen, damit sie den gesicherten sicherheitstechnischen, arbeitsmedizinischen, hygienischen und sonstigen arbeitswissenschaftlichen Erkenntnissen entsprechen, die zum Schutz der Beschäftigten zu beachten und zur menschengerechten Gestaltung der Arbeit erforderlich sind;
 
-2. die erforderlichen betrieblichen Maßnahmen, insbesonderea)wie das Arbeitsverfahren gestaltet sein muß, damit die Beschäftigten durch gentechnische Arbeiten oder eine Freisetzung nicht gefährdet werden,b)wie die Arbeitsbereiche überwacht werden müssen, um eine Kontamination durch gentechnisch veränderte Organismen festzustellen,c)wie gentechnisch veränderte Organismen innerbetrieblich aufbewahrt werden müssen und auf welche Gefahren hingewiesen werden muß, damit die Beschäftigten durch eine ungeeignete Aufbewahrung nicht gefährdet und durch Gefahrenhinweise über die von diesen Organismen ausgehenden Gefahren unterrichtet werden,d)welche Vorkehrungen getroffen werden müssen, damit gentechnisch veränderte Organismen nicht in die Hände Unbefugter gelangen oder sonst abhanden kommen,e)welche persönlichen Schutzausrüstungen zur Verfügung gestellt und von den Beschäftigten bestimmungsgemäß benutzt werden müssen,f)dass die Zahl der Beschäftigten, die mit gentechnisch veränderten Organismen umgehen, beschränkt und daß die Dauer einer solchen Beschäftigung begrenzt werden kann,g)wie sich die Beschäftigten verhalten müssen, damit sie sich selbst und andere nicht gefährden, und welche Maßnahmen zu treffen sind,h)unter welchen Umständen Zugangsbeschränkungen zum Schutz der Beschäftigten vorgesehen werden müssen; wie das Arbeitsverfahren gestaltet sein muß, damit die Beschäftigten durch gentechnische Arbeiten oder eine Freisetzung nicht gefährdet werden, wie die Arbeitsbereiche überwacht werden müssen, um eine Kontamination durch gentechnisch veränderte Organismen festzustellen, wie gentechnisch veränderte Organismen innerbetrieblich aufbewahrt werden müssen und auf welche Gefahren hingewiesen werden muß, damit die Beschäftigten durch eine ungeeignete Aufbewahrung nicht gefährdet und durch Gefahrenhinweise über die von diesen Organismen ausgehenden Gefahren unterrichtet werden, welche Vorkehrungen getroffen werden müssen, damit gentechnisch veränderte Organismen nicht in die Hände Unbefugter gelangen oder sonst abhanden kommen, welche persönlichen Schutzausrüstungen zur Verfügung gestellt und von den Beschäftigten bestimmungsgemäß benutzt werden müssen, dass die Zahl der Beschäftigten, die mit gentechnisch veränderten Organismen umgehen, beschränkt und daß die Dauer einer solchen Beschäftigung begrenzt werden kann, wie sich die Beschäftigten verhalten müssen, damit sie sich selbst und andere nicht gefährden, und welche Maßnahmen zu treffen sind, unter welchen Umständen Zugangsbeschränkungen zum Schutz der Beschäftigten vorgesehen werden müssen;
+2. die erforderlichen betrieblichen Maßnahmen, insbesondere
+
+a) wie das Arbeitsverfahren gestaltet sein muß, damit die Beschäftigten durch gentechnische Arbeiten oder eine Freisetzung nicht gefährdet werden,
+
+b) wie die Arbeitsbereiche überwacht werden müssen, um eine Kontamination durch gentechnisch veränderte Organismen festzustellen,
+
+c) wie gentechnisch veränderte Organismen innerbetrieblich aufbewahrt werden müssen und auf welche Gefahren hingewiesen werden muß, damit die Beschäftigten durch eine ungeeignete Aufbewahrung nicht gefährdet und durch Gefahrenhinweise über die von diesen Organismen ausgehenden Gefahren unterrichtet werden,
+
+d) welche Vorkehrungen getroffen werden müssen, damit gentechnisch veränderte Organismen nicht in die Hände Unbefugter gelangen oder sonst abhanden kommen,
+
+e) welche persönlichen Schutzausrüstungen zur Verfügung gestellt und von den Beschäftigten bestimmungsgemäß benutzt werden müssen,
+
+f) dass die Zahl der Beschäftigten, die mit gentechnisch veränderten Organismen umgehen, beschränkt und daß die Dauer einer solchen Beschäftigung begrenzt werden kann,
+
+g) wie sich die Beschäftigten verhalten müssen, damit sie sich selbst und andere nicht gefährden, und welche Maßnahmen zu treffen sind,
+
+h) unter welchen Umständen Zugangsbeschränkungen zum Schutz der Beschäftigten vorgesehen werden müssen;
 
 3. dass und wie viele Beauftragte für die Biologische Sicherheit der Betreiber zu bestellen hat, die die Erfüllung der Aufgaben des Projektleiters überprüfen und die den Betreiber und die verantwortlichen Personen in allen Fragen der biologischen Sicherheit zu beraten haben, wie diese Aufgaben im einzelnen wahrzunehmen sind, welche Sachkunde für die Biologische Sicherheit nachzuweisen ist und auf welche Weise der Beauftragte oder die Beauftragten für die Biologische Sicherheit unter Beteiligung des Betriebs- oder Personalrates zu bestellen sind;
 
@@ -740,7 +931,15 @@ Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche z
 
 8. dass im Hinblick auf den Schutz der Beschäftigten vom Betreiber eine Gefahrenbeurteilung vorzunehmen und ein Plan zur Gefahrenabwehr aufzustellen sind, welche Unterlagen hierfür zu erstellen sind, und daß diese Unterlagen zur Überprüfung der Gefahrenbeurteilung sowie des Gefahrenabwehrplanes zur Einsichtnahme durch die zuständige Behörde bereitgehalten werden müssen;
 
-9. dass die Beschäftigten arbeitsmedizinisch zu betreuen und hierüber Aufzeichnungen zu führen sind sowie zu diesem Zwecka)der Betreiber verpflichtet werden kann, die mit gentechnischen Arbeiten oder einer Freisetzung Beschäftigten ärztlich untersuchen zu lassen,b)der Arzt, der mit einer Vorsorgeuntersuchung beauftragt ist, im Zusammenhang mit dem Untersuchungsbefund bestimmte Pflichten zu erfüllen hat, insbesondere hinsichtlich des Inhalts einer von ihm auszustellenden Bescheinigung und der Unterrichtung und Beratung über das Ergebnis der Untersuchung,c)die zuständige Behörde entscheidet, wenn Feststellungen des Arztes für unzutreffend gehalten werden,d)die in die Aufzeichnung aufzunehmenden Daten den Trägern der gesetzlichen Unfallversicherung oder einer von ihnen beauftragten Stelle zum Zweck der Ermittlung arbeitsbedingter Gesundheitsgefahren oder Berufskrankheiten übermittelt werden; der Betreiber verpflichtet werden kann, die mit gentechnischen Arbeiten oder einer Freisetzung Beschäftigten ärztlich untersuchen zu lassen, der Arzt, der mit einer Vorsorgeuntersuchung beauftragt ist, im Zusammenhang mit dem Untersuchungsbefund bestimmte Pflichten zu erfüllen hat, insbesondere hinsichtlich des Inhalts einer von ihm auszustellenden Bescheinigung und der Unterrichtung und Beratung über das Ergebnis der Untersuchung, die zuständige Behörde entscheidet, wenn Feststellungen des Arztes für unzutreffend gehalten werden, die in die Aufzeichnung aufzunehmenden Daten den Trägern der gesetzlichen Unfallversicherung oder einer von ihnen beauftragten Stelle zum Zweck der Ermittlung arbeitsbedingter Gesundheitsgefahren oder Berufskrankheiten übermittelt werden;
+9. dass die Beschäftigten arbeitsmedizinisch zu betreuen und hierüber Aufzeichnungen zu führen sind sowie zu diesem Zweck
+
+a) der Betreiber verpflichtet werden kann, die mit gentechnischen Arbeiten oder einer Freisetzung Beschäftigten ärztlich untersuchen zu lassen,
+
+b) der Arzt, der mit einer Vorsorgeuntersuchung beauftragt ist, im Zusammenhang mit dem Untersuchungsbefund bestimmte Pflichten zu erfüllen hat, insbesondere hinsichtlich des Inhalts einer von ihm auszustellenden Bescheinigung und der Unterrichtung und Beratung über das Ergebnis der Untersuchung,
+
+c) die zuständige Behörde entscheidet, wenn Feststellungen des Arztes für unzutreffend gehalten werden,
+
+d) die in die Aufzeichnung aufzunehmenden Daten den Trägern der gesetzlichen Unfallversicherung oder einer von ihnen beauftragten Stelle zum Zweck der Ermittlung arbeitsbedingter Gesundheitsgefahren oder Berufskrankheiten übermittelt werden;
 
 9a. bei welchen Tätigkeiten Beschäftigten nachgehende Untersuchungen ermöglicht werden müssen;
 
@@ -756,7 +955,13 @@ Auf Grund privatrechtlicher, nicht auf besonderen Titeln beruhender Ansprüche z
 
 15. welchen Inhalt und welche Form die Anzeige-, Anmelde- und Antragsunterlagen nach § 10 Abs. 2 und 3, § 12 Abs. 2 und 2a und § 15 haben müssen, insbesondere an welchen Kriterien die Risikobewertung auszurichten ist und welche Kriterien bei der Erstellung des Beobachtungsplans zu beachten sind, sowie die Einzelheiten des Anzeige-, Anmelde- und Genehmigungsverfahrens;
 
-16. dass für den Fall eines Unfalls in einer gentechnischen Anlagea)die zuständige Behörde auf der Grundlage von vom Betreiber zu liefernden Unterlagen außerbetriebliche Notfallpläne zu erstellen, ihre Erstellung und Durchführung mit den zuständigen Behörden der Mitgliedstaaten der Europäischen Union oder den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die von einem Unfall betroffen werden können, abzustimmen sowie die Öffentlichkeit über Sicherheitsmaßnahmen zu unterrichten,b)der Betreiber die Umstände des Unfalls sowie die von ihm getroffenen Maßnahmen der zuständigen Behörde zu melden,c)die zuständige Behörde diese Angaben der zuständigen Bundesoberbehörde zur Weiterleitung an die Europäische Kommission zu melden, die von den Mitgliedstaaten der Europäischen Union und den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum benannten Behörden zu unterrichten, soweit diese Staaten von dem Unfall möglicherweise betroffen sind, und alle Notfallmaßnahmen und sonstigen erforderlichen Maßnahmen zu treffen hat. die zuständige Behörde auf der Grundlage von vom Betreiber zu liefernden Unterlagen außerbetriebliche Notfallpläne zu erstellen, ihre Erstellung und Durchführung mit den zuständigen Behörden der Mitgliedstaaten der Europäischen Union oder den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die von einem Unfall betroffen werden können, abzustimmen sowie die Öffentlichkeit über Sicherheitsmaßnahmen zu unterrichten, der Betreiber die Umstände des Unfalls sowie die von ihm getroffenen Maßnahmen der zuständigen Behörde zu melden, die zuständige Behörde diese Angaben der zuständigen Bundesoberbehörde zur Weiterleitung an die Europäische Kommission zu melden, die von den Mitgliedstaaten der Europäischen Union und den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum benannten Behörden zu unterrichten, soweit diese Staaten von dem Unfall möglicherweise betroffen sind, und alle Notfallmaßnahmen und sonstigen erforderlichen Maßnahmen zu treffen hat.
+16. dass für den Fall eines Unfalls in einer gentechnischen Anlage
+
+a) die zuständige Behörde auf der Grundlage von vom Betreiber zu liefernden Unterlagen außerbetriebliche Notfallpläne zu erstellen, ihre Erstellung und Durchführung mit den zuständigen Behörden der Mitgliedstaaten der Europäischen Union oder den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum, die von einem Unfall betroffen werden können, abzustimmen sowie die Öffentlichkeit über Sicherheitsmaßnahmen zu unterrichten,
+
+b) der Betreiber die Umstände des Unfalls sowie die von ihm getroffenen Maßnahmen der zuständigen Behörde zu melden,
+
+c) die zuständige Behörde diese Angaben der zuständigen Bundesoberbehörde zur Weiterleitung an die Europäische Kommission zu melden, die von den Mitgliedstaaten der Europäischen Union und den anderen Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum benannten Behörden zu unterrichten, soweit diese Staaten von dem Unfall möglicherweise betroffen sind, und alle Notfallmaßnahmen und sonstigen erforderlichen Maßnahmen zu treffen hat.
 
 (3) (weggefallen)
 
@@ -820,6 +1025,8 @@ Sind infolge von Eigenschaften eines Organismus, die auf gentechnischen Arbeiten
 
 2. durch eine Freistellungs- oder Gewährleistungsverpflichtung des Bundes oder eines Landes.
 
+In der Rechtsverordnung nach Absatz 1 können auch andere Arten der Deckungsvorsorge zugelassen werden, insbesondere Freistellungs- oder Gewährleistungsverpflichtungen von Kreditinstituten, sofern sie vergleichbare Sicherheiten wie eine Deckungsvorsorge nach Satz 1 bieten.
+
 (3) Von der Pflicht zur Deckungsvorsorge sind befreit
 
 1. die Bundesrepublik Deutschland,
@@ -848,7 +1055,7 @@ Sind infolge von Eigenschaften eines Organismus, die auf gentechnischen Arbeiten
 
 (1) Wird infolge der Anwendung eines Arzneimittels, das im Geltungsbereich des Arzneimittelgesetzes an den Verbraucher abgegeben wurde und der Pflicht zur Zulassung unterliegt oder durch Rechtsverordnung von der Zulassung befreit worden ist, jemand getötet oder an Körper oder Gesundheit verletzt, so sind die §§ 32 bis 36 nicht anzuwenden.
 
-(2) Das gleich gilt, wenn Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, auf Grund einer Genehmigung nach § 16 Abs. 2 oder einer Zulassung oder Genehmigung nach sonstigen Rechtsvorschriften im Sinne des § 14 Abs. 2 in den Verkehr gebracht werden. In diesem Fall findet für die Haftung desjenigen Herstellers, dem die Zulassung oder Genehmigung für das Inverkehrbringen erteilt worden ist, § 1 Abs. 2 Nr. 5 des Produkthaftungsgesetzes keine Anwendung, wenn der Produktfehler auf gentechnischen Arbeiten beruht.
+(2) Das Gleiche gilt, wenn Produkte, die gentechnisch veränderte Organismen enthalten oder aus solchen bestehen, auf Grund einer Genehmigung nach § 16 Absatz 2 oder einer Zulassung oder Genehmigung nach sonstigen Rechtsvorschriften im Sinne des § 14 Absatz 2 in den Verkehr gebracht werden. In diesem Fall findet für die Haftung desjenigen Herstellers, dem die Zulassung oder Genehmigung für das Inverkehrbringen erteilt worden ist, § 9 Absatz 1 Nummer 3 des Produkthaftungsgesetzes keine Anwendung, wenn der Produktfehler auf gentechnischen Arbeiten beruht.
 
 (3) Eine Haftung auf Grund anderer Vorschriften bleibt unberührt.
 
@@ -916,8 +1123,7 @@ Sind infolge von Eigenschaften eines Organismus, die auf gentechnischen Arbeiten
 
 (7) Wer in den Fällen des Absatzes 3 fahrlässig handelt und die Gefahr fahrlässig verursacht, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft.
 
-## Siebter Teil: Übergangs- und
-Schlußvorschriften
+## Siebter Teil: Übergangs- und Schlußvorschriften
 
 ### § 40
 
@@ -950,6 +1156,8 @@ Schlußvorschriften
 1. die Gentechnik-Verfahrensverordnung in der Fassung der Bekanntmachung vom 4. November 1996 (BGBl. I S. 1657), zuletzt geändert durch Artikel 2 des Gesetzes vom 16. August 2002 (BGBl. I S. 3220),
 
 2. die Gentechnik-Beteiligungsverordnung vom 17. Mai 1995 (BGBl. I S. 734), geändert durch Artikel 1 § 2 des Gesetzes vom 22. März 2004 (BGBl. I S. 454),
+
+bis zum 1. Oktober 2006 ohne Anhörung der Kommission nach § 4 oder eines Ausschusses nach den §§ 5 und 5a einmal geändert werden.
 
 ### § 41a
 

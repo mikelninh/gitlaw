@@ -1,5 +1,4 @@
-# Verordnung über Verkehrsleistungen der Eisenbahnen für die
-Streitkräfte
+# Verordnung über Verkehrsleistungen der Eisenbahnen für die Streitkräfte
 
 **Abkürzung:** StrKrVerkLeistV
 **Ausfertigungsdatum:** 1976-08-10
@@ -20,6 +19,8 @@ Auf Grund des § 10 Abs. 7 des Verkehrssicherstellungsgesetzes in der Fassung de
 1. zur Erhöhung ihrer Einsatzbereitschaft mit Zustimmung des Bundesministeriums für Verkehr und digitale Infrastruktur oder
 
 2. im Spannungs- oder im Verteidigungsfall (Artikel 80a und Artikel 115a des Grundgesetzes)
+
+fordern.
 
 (3) Fordern die Streitkräfte Verkehrsleistungen nach Absatz 2, die nur unter Einschränkung oder Beschränkung des öffentlichen Verkehrs erbracht werden können, hat das Bundesministerium für Verkehr und digitale Infrastruktur oder die von ihm bestimmte Behörde unter Beteiligung der Streitkräfte einen Ausgleich der zivilen und militärischen Interessen im Sinne des § 16 des Verkehrssicherstellungsgesetzes zu veranlassen. Soweit danach Einschränkungen oder Beschränkungen des öffentlichen Verkehrs unumgänglich sind, ruhen für die Dauer der geforderten Verkehrsleistungen die ihnen entgegenstehenden Beförderungspflichten der Eisenbahnen für den öffentlichen Verkehr.
 
@@ -85,6 +86,8 @@ Gegenstände, die als Gut der Streitkräfte erkennbar sind, dürfen weder verkau
 
 2. Angehörige der Streitkräfte Bahnanlagen nach § 7 betreten oder benutzen,
 
+werden im Verhältnis zwischen den Streitkräften und den Eisenbahnen von den Streitkräften getragen.
+
 (2) Hat ein Verschulden einer Eisenbahn oder ihrer Mitarbeiterinnen und Mitarbeiter bei der Entstehung des Schadens mitgewirkt, so gilt § 254 des Bürgerlichen Gesetzbuchs entsprechend.
 
 (3) Die Eisenbahnen unterrichten die Streitkräfte über Schadensersatzansprüche Dritter in Schadensfällen, in denen ein Schadensausgleich nach Absatz 1 in Betracht kommt.
@@ -98,3 +101,5 @@ Das Bundesministerium der Verteidigung bestimmt, welche Stellen der Streitkräft
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Verkehr Der Bundesminister der Verteidigung

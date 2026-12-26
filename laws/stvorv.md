@@ -10,46 +10,49 @@
 
 Auf Grund des § 10 Abs. 4 Satz 7 des Soldatenversorgungsgesetzes in der Fassung der Bekanntmachung vom 6. Mai 1999 (BGBl. I S. 882, 1491) verordnet das Bundesministerium des Innern im Einvernehmen mit dem Bundesministerium der Verteidigung:
 
-## Abschnitt 1: Berechnung und Bestimmung der
-vorbehaltenen Stellen
+## Abschnitt 1: Berechnung und Bestimmung der vorbehaltenen Stellen
 
 ### § 1 — Zuständigkeit
 
 Für die Berechnung und Bestimmung der nach 14 Abs. 1 und 2 des Gesetzes den Inhabern eines Eingliederungsscheins, eines Zulassungsscheins oder einer Bestätigung über den bei Ablauf der Verpflichtungszeit bestehenden Anspruch (Eingliederungsberechtigte) vorzubehaltenden Stellen sind zuständig
 
-1.
+1. beim Bund
 
-a)
+a) die obersten Bundesbehörden für ihren Geschäftsbereich oder eine von der obersten Bundesbehörde bestimmte Behörde,
 
-b)
+b) die bundesunmittelbaren Körperschaften sowie die rechtsfähigen Anstalten und Stiftungen des öffentlichen Rechts für ihren Bereich,
 
-c)
+c) das Bundesamt für Soziale Sicherung für die seiner Aufsicht unterstehenden Körperschaften und Anstalten des öffentlichen Rechts,
 
-d)
+d) der Präsident des Bundeseisenbahnvermögens für seinen Bereich,
 
-2.
+2. bei den Ländern und für die Gemeinden (Gemeindeverbände) sowie für die der Aufsicht des Landes unterstehenden anderen Körperschaften, Anstalten und Stiftungen des öffentlichen Rechts die von den Ländern bestimmten Behörden.
 
 ### § 2 — Berechnung
 
 (1) Für die Berechnung der vorbehaltenen Stellen sind innerhalb des Geschäftsbereichs der in § 1 genannten Behörden, bei denen Stellen in den Vorbehalt einbezogen sind, zusammenzufassen
 
-1.
+1. die bei den Einstellungsbehörden zu besetzenden Stellen für Beamte im Vorbereitungsdienst, getrennt nach den Laufbahngruppen
 
-a)
+a) des einfachen Dienstes,
 
-b)
+b) des mittleren Dienstes,
 
-c)
+c) des gehobenen Dienstes,
 
-2.
+außer den Stellen, die mit Absolventen der Ausbildungsverhältnisse nach Nummer 3 besetzt werden;
 
-a)
+2. die mit Angestellten zu besetzenden freien, freiwerdenden und neugeschaffenen Stellen, die nicht einem vorübergehenden Bedarf dienen, getrennt nach den Vergütungsgruppen
 
-b)
+a) IX bis X, Kr. I des Bundesangestelltentarifvertrages,
 
-c)
+b) V c bis VIII, Kr. II bis Kr. VI des Bundesangestelltentarifvertrages,
 
-3.
+c) III bis V a/b, Kr. VII bis Kr. X des Bundesangestelltentarifvertrages,
+
+außer den Stellen, die mit Absolventen der Ausbildungsverhältnisse nach Nummer 3 besetzt werden; bei Behörden, die nicht den Bundesangestelltentarifvertrag anwenden, sind anstelle der Vergütungsgruppen des Bundesangestelltentarifvertrages die entsprechenden Vergütungsgruppen des jeweils geltenden Tarifvertrages zu setzen;
+
+3. vorgeschaltete Ausbildungsverhältnisse zu Nummer 1 und 2 einschließlich der Stellen für Ausbildungsverhältnisse im Beamtenverhältnis auf Probe entsprechend dem Ausbildungsziel.
 
 (2) Absatz 1 Satz 1 Nr. 1 gilt bei der Einstellung von Angestellten, die bei den Trägern der Sozialversicherung für eine dienstordnungsmäßige Anstellung ausgebildet werden, entsprechend.
 
@@ -63,19 +66,19 @@ c)
 
 (1) Die für die Berechnung und Bestimmung nach § 1 zuständigen Behörden bestimmen die mit Eingliederungsberechtigten zu besetzenden Stellen und teilen diese der zuständigen Vormerkstelle so frühzeitig mit, dass das Stellenbesetzungsverfahren zeitgerecht durchgeführt werden kann. Die Vormerkstelle bestimmt die jeweiligen Termine für ihren Bereich. Ihr sind folgende Angaben zuzuleiten:
 
-1.
+1. Bezeichnung und Zahl der Stellen,
 
-2.
+2. Laufbahngruppe oder Vergütungsgruppe und Tarifvertrag,
 
-3.
+3. Verwaltungszweig,
 
-4.
+4. Dienstherr oder Arbeitgeber sowie vorgesehener Dienst- oder Ausbildungsort,
 
-5.
+5. Behörde, der Bewerber zugewiesen werden sollen,
 
-6.
+6. Zeitpunkt der Besetzung der Stellen,
 
-7.
+7. Einstellungsvoraussetzungen.
 
 (2) Bei der Bestimmung der vorbehaltenen Stellen sind Stellen des nichttechnischen Dienstes und des technischen Dienstes sowie jeweils vergleichbare Angestelltenstellen entsprechend ihrem Anteil an der Berechnungsgrundlage zu berücksichtigen. Es sollen möglichst nur solche Stellen bestimmt werden, die keine besonderen Voraussetzungen wie fachspezifische Ausbildung oder mehrjährige Berufserfahrung erfordern.
 
@@ -91,21 +94,21 @@ c)
 
 Den Vormerkstellen obliegen
 
-1.
+1. Ermittlung der Verwendungswünsche der Eingliederungsberechtigten hinsichtlich der Laufbahn, der Einstellungsbehörde und des Einstellungstermins anhand der Bewerbungen (§ 6),
 
-2.
+2. Prüfung der Eignung hinsichtlich der für die Einstellung geforderten schulischen und beruflichen Vorbildung,
 
-3.
+3. Zuweisungsvorschläge an die Einstellungsbehörden zur Eignungsfeststellung und Auswahlentscheidung (§ 7),
 
-4.
+4. Zuweisung der Bewerber nach Eignung und Neigung zur Einstellung (§ 8 Abs. 1),
 
-5.
+5. Erstellen einer jährlichen Übersicht über die Anzahl der vorbehaltenen Stellen und der Einstellungen auf vorbehaltene Stellen, getrennt nach Laufbahngruppen und vergleichbaren Vergütungsgruppen des nichttechnischen und technischen Dienstes; die Vormerkstellen der Länder übersenden diese Übersicht jeweils bis zum 31. Mai des Folgejahres der Vormerkstelle des Bundes,
 
-6.
+6. Erstellen eines Verzeichnisses der Einstellungsbehörden, die in dem Zuständigkeitsbereich der jeweiligen Vormerkstelle dem Stellenvorbehalt unterliegen,
 
-7.
+7. Freigabe vorbehaltener Stellen für eine anderweitige Besetzung (§ 11),
 
-8.
+8. Überwachen der Stellenmitteilungen (§ 3).
 
 ## Abschnitt 3: Bewerbung
 
@@ -113,15 +116,17 @@ Den Vormerkstellen obliegen
 
 (1) Die Eingliederungsberechtigten bewerben sich über den für sie zuständigen Berufsförderungsdienst der Bundeswehr bei den Vormerkstellen, in deren Bereich sie eine Einstellung anstreben. Der Berufsförderungsdienst der Bundeswehr nimmt zu der Bewerbung des Eingliederungsberechtigten Stellung.
 
-(2) Als Unterlagen sind einzureichen Die Vormerkstellen und Einstellungsbehörden können weitere für das Eingliederungsverfahren erforderliche Unterlagen anfordern.
+(2) Als Unterlagen sind einzureichen
 
-1.
+1. der bei den Vormerkstellen erhältliche Bewerbungsbogen,
 
-2.
+2. der Eingliederungsschein, der Zulassungsschein oder die Bestätigung nach § 14 Abs. 4 Satz 4 des Gesetzes in Ablichtung,
 
-3.
+3. Ablichtungen der Zeugnisse über die schulische und berufliche Vorbildung,
 
-4.
+4. ein tabellarischer Lebenslauf.
+
+Die Vormerkstellen und Einstellungsbehörden können weitere für das Eingliederungsverfahren erforderliche Unterlagen anfordern.
 
 (3) Der Berufsförderungsdienst der Bundeswehr wirkt darauf hin, dass sich die Eingliederungsberechtigten zeitgerecht bewerben. Bewerber, die ihre Eingliederung mit Hilfe eines Eingliederungsscheins anstreben, werden vom Berufsförderungsdienst aufgefordert, ihre Bewerbung bis zur Erteilung des Eingliederungsscheins einzureichen.
 
@@ -157,8 +162,7 @@ Kommt ein Bewerber für die angestrebte Verwendung in Betracht, so schlägt ihn 
 
 Vorbehaltene Stellen, die von der Vormerkstelle bis zum Bewerbungsendtermin der jeweiligen Laufbahn nicht mit ausreichend qualifizierten Eingliederungsberechtigten besetzt werden können, gelten als freigegeben. Die jeweiligen Bewerbungsendtermine werden gesondert bekanntgegeben. Vor dem Bewerbungsendtermin ist eine anderweitige Besetzung nicht zulässig.
 
-## Abschnitt 5: Erlöschen des Rechts aus dem
-Eingliederungsschein
+## Abschnitt 5: Erlöschen des Rechts aus dem Eingliederungsschein
 
 ### § 12 — Feststellung
 

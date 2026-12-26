@@ -2,13 +2,11 @@
 
 **Abkürzung:** TAMG
 **Ausfertigungsdatum:** 2021-09-27
-**Stand:** Zuletzt geändert durch Art. 2 G v. 4.3.2026 I Nr. 60
+**Hinweis:** Neugefasst durch Bek. v. 21.5.2026 I Nr. 160
 
 ---
 
 ### Inhaltsübersicht
-
-> Inhaltsübersicht (zu § 94) Kursivdruck: Die Wörter "zu antibiotisch wirksamen Arzneimitteln" müssten richtig "über antibiotisch wirksame Arzneimittel" lauten
 
 ## Abschnitt 1: Allgemeine Bestimmungen
 
@@ -26,125 +24,129 @@
 
 (2) Im Sinne dieses Gesetzes ist
 
-1.
+1. eine Bereitstellung auf dem Markt: jede entgeltliche oder unentgeltliche Abgabe von Tierarzneimitteln oder von Produkten zum Vertrieb, Verbrauch oder zur Verwendung auf dem Unionsmarkt im Rahmen einer Geschäftstätigkeit,
 
-2.
+2. eine Nebenwirkung: eine Reaktion auf ein Tierarzneimittel, die bei einem bestimmungsgemäßen Gebrauch schädlich und unbeabsichtigt ist,
 
-3.
+3. eine Herstellung: jede Tätigkeit des Produktions- und Verarbeitungsprozesses bis zum abgabefertig verpackten Tierarzneimittel,
 
-4.
+4. eine Zubereitung: eine Behandlung, bei der ein Stoff gemischt, verdünnt, getrocknet, extrahiert, destilliert, gepresst, fraktioniert, gereinigt, konzentriert oder fermentiert wird oder bei der von dem Stoff eine Lösung oder ein Auszug erstellt wird, wobei der Stoff in der Zubereitung noch ganz oder teilweise enthalten ist.
 
 ### § 3 — Anwendungsbereich
 
 (1) Dieses Gesetz und die auf Grund dieses Gesetzes erlassenen Rechtsverordnungen gelten für
 
-1.
+1. Tierarzneimittel im Anwendungsbereich der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022, ergänzend zu den Bestimmungen dieser Verordnung,
 
-2.
+2. Tierarzneimittel, die nicht in den Anwendungsbereich der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 fallen; hierunter fallen insbesondere
 
-a)
+a) inaktivierte immunologische Tierarzneimittel im Sinne von Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-b)
+b) Tierarzneimittel im Sinne von Artikel 2 Absatz 6 Buchstabe b oder c der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-c)
+c) Tierarzneimittel im Sinne von Artikel 2 Absatz 7 Buchstabe a, b oder d der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-d)
+d) Tierarzneimittel, die aus Stoffen oder Stoffzusammenstellungen in unverarbeitetem Zustand bestehen, und
 
-e)
+e) Tierarzneimittel, die im Rahmen ihrer Herstellung keinen industriellen Prozess durchlaufen haben, und
 
-3.
+3. Wirkstoffe, die dazu bestimmt sind, als Ausgangsstoffe für Tierarzneimittel verwendet zu werden.
 
 (2) Keine Tierarzneimittel sind
 
-1.
+1. Stoffe oder Zubereitungen aus Stoffen, die ausschließlich dazu bestimmt sind, äußerlich am Tier zur Reinigung, zur Pflege, zur Beeinflussung des Aussehens oder des Körpergeruchs angewendet zu werden, soweit ihnen keine Stoffe oder Zubereitungen aus Stoffen zugesetzt sind, die als Wirkstoffe in apothekenpflichtigen Tierarzneimitteln verwendet werden,
 
-2.
+2. Biozidprodukte nach Artikel 3 Absatz 1 Buchstabe a der Verordnung (EU) Nr. 528/2012 in der Fassung vom 10. März 2021 sowie
 
-3.
+3. Futtermittel nach Artikel 3 Nummer 4 der Verordnung (EG) Nr. 178/2002 in der Fassung vom 20. Juni 2019.
 
 (3) Soweit dieses Gesetz dies bestimmt, gelten die Vorschriften dieses Gesetzes auch für folgende veterinärmedizintechnischen Produkte:
 
-1.
+1. Gegenstände, die ein Tierarzneimittel nach Absatz 1 enthalten oder auf die ein Tierarzneimittel nach Absatz 1 aufgebracht ist und die dazu bestimmt sind, dauernd oder vorübergehend mit dem tierischen Körper in Berührung gebracht zu werden,
 
-2.
+2. tierärztliche Instrumente, sofern sie zur einmaligen Anwendung bestimmt sind und aus der Kennzeichnung hervorgeht, dass sie einem Verfahren zur Verminderung der Keimzahl unterzogen worden sind,
 
-3.
+3. Gegenstände, ausgenommen tierärztliche Instrumente,
 
-a)
+a) die nicht Gegenstände im Sinne von Nummer 1 oder 2 sind und
 
-b)
+b) die in den tierischen Körper dauernd oder vorübergehend eingebracht werden zur
 
-aa)
+aa) Heilung, Linderung oder Verhütung von Tierkrankheiten oder krankhaften Beschwerden,
 
-bb)
+bb) Wiederherstellung, Korrektur oder Beeinflussung der physiologischen Funktionen durch eine pharmakologische, immunologische oder metabolische Wirkung oder
 
-cc)
+cc) Erstellung einer medizinischen Diagnose,
 
-4.
+4. Verbandstoffe und chirurgische Nahtmaterialien, sofern sie zur Anwendung am oder im tierischen Körper bestimmt und nicht Gegenstände im Sinne von Nummer 1, 2 oder 3 sind,
 
-5.
+5. Stoffe und Zubereitungen aus Stoffen, die, auch im Zusammenwirken mit anderen Stoffen oder anderen Zubereitungen aus Stoffen, nicht am oder im tierischen Körper angewendet werden und dazu bestimmt sind, die Beschaffenheit, den Zustand oder die Funktion des tierischen Körpers erkennen zu lassen oder der Erkennung von Krankheitserregern bei Tieren zu dienen; hierunter fallen Tierarzneimittel, die
 
-a)
+a) aus Blut, Organen, Organteilen oder Organsekreten gesunder, kranker, krank gewesener oder immunisatorisch vorbehandelter Lebewesen gewonnen werden, die spezifische Antikörper enthalten und die dazu bestimmt sind, wegen dieser Antikörper verwendet zu werden, einschließlich der dazu gehörenden Kontrollsera (Testsera), sowie
 
-b)
+b) Antigene oder Haptene enthalten und die dazu bestimmt sind, als Testantigene verwendet zu werden.
 
 (4) Dieses Gesetz ist nicht anzuwenden auf
 
-1.
+1. Testsysteme zur In-vitro-Diagnostik, die, ohne am oder im Tier angewendet zu werden,
 
-a)
+a) unter Verwendung von Tierseuchenerregern oder auf biotechnischem, biochemischem oder chemisch-synthetischem Wege hergestellt werden und
 
-b)
+b) der Feststellung eines physiologischen oder pathologischen Zustandes mittels eines direkten oder indirekten Nachweises von Tierseuchenerregern dienen,
 
-2.
+2. die Gewinnung und das Bereitstellen von Keimzellen zur künstlichen Befruchtung bei Tieren sowie
 
-3.
+3. Arzneifuttermittel und Zwischenerzeugnisse nach Artikel 3 Absatz 2 Buchstabe a und b der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018.
 
 ## Unterabschnitt 1: Freistellung von der Zulassungspflicht von Tierarzneimitteln für bestimmte Heimtiere, Kennzeichnung und Packungsbeilage sowie Widerruf der Freistellung
 
 ### § 4 — Freistellung von Tierarzneimitteln für bestimmte Heimtiere von der Pflicht zur Zulassung
 
-(1) Die zuständige Bundesoberbehörde stellt ein Tierarzneimittel im Geltungsbereich dieses Gesetzes auf Antrag von dem Erfordernis einer Zulassung nach Artikel 5 Absatz 1 der Verordnung (EU) 2019/6 frei, wenn Die Packungsgröße eines Tierarzneimittels ist angemessen im Sinne des Satzes 1 Nummer 1 Buchstabe e, wenn sie für eine einmalige Heilbehandlung bis zur Symptomlinderung oder für eine bis zu sechsmonatige präventive Behandlung ausreicht
+(1) Die zuständige Bundesoberbehörde stellt ein Tierarzneimittel im Geltungsbereich dieses Gesetzes auf Antrag von dem Erfordernis einer Zulassung nach Artikel 5 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 frei, wenn
 
-1.
+1. das Tierarzneimittel
 
-a)
+a) für ausschließlich als Heimtiere gehaltene, nicht der Gewinnung von Lebensmitteln dienende Tiere bestimmt ist, bei denen es sich um in Aquarien oder Teichen gehaltene Tiere, Zierfische, Ziervögel, Brieftauben, Terrarium-Tiere, Kleinnager, Frettchen oder Hauskaninchen handelt,
 
-b)
+b) zur äußerlichen oder oralen Anwendung oder zur Anwendung im Wasser bei im Wasser lebenden Tierarten bestimmt ist,
 
-c)
+c) nicht nach Artikel 34 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 als verschreibungspflichtig einzustufen ist,
 
-d)
+d) nicht Artikel 42 Absatz 2 und 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 unterfällt,
 
-e)
+e) in einer für die Anwendung bei Heimtieren angemessenen Packungsgröße bereitgestellt werden soll und
 
-2.
+2. die Antragstellerin oder der Antragsteller ihren oder seinen Sitz in der Europäischen Union oder in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum hat.
 
-1.
+Die Packungsgröße eines Tierarzneimittels ist angemessen im Sinne des Satzes 1 Nummer 1 Buchstabe e, wenn sie für eine einmalige Heilbehandlung bis zur Symptomlinderung oder für eine bis zu sechsmonatige präventive Behandlung ausreicht
 
-2.
+1. bei in Aquarien oder Teichen mit einem Fassungsvermögen bis zu 25 000 Litern gehaltenen Tieren oder Zierfischen im Rahmen eines bestimmten Behandlungsplans mit bis zu sieben Anwendungen,
 
-3.
+2. bei einer Anzahl von bis zu 50 Ziervögeln oder Brieftauben oder
+
+3. bei einer Anzahl von bis zu fünf Terrarium-Tieren, Kleinnagern, Frettchen oder Hauskaninchen.
 
 (2) Ein Antrag auf Freistellung ist elektronisch unter Nutzung der von der zuständigen Bundesoberbehörde zur Verfügung gestellten Formatvorlage zu stellen. Dem Antrag ist Folgendes beizufügen:
 
-1.
+1. die für die Produktdatenbank erforderlichen Informationen nach der Durchführungsverordnung (EU) 2021/16 in der Fassung vom 8. Januar 2021 sowie
 
-2.
+2. Entwürfe der Angaben auf der äußeren Umhüllung und auf der Primärverpackung (Kennzeichnung) sowie auf der Packungsbeilage nach § 5 Absatz 1.
 
-(3) Sind die Voraussetzungen nach den Absätzen 1 und 2 erfüllt, erteilt die zuständige Bundesoberbehörde die Freistellung schriftlich oder elektronisch unter Zuteilung einer Freistellungsnummer. Die Freistellung bestimmt Die Bundesoberbehörde entscheidet innerhalb einer Frist von fünf Monaten nach der Vorlage eines vollständigen Antrages.
+(3) Sind die Voraussetzungen nach den Absätzen 1 und 2 erfüllt, erteilt die zuständige Bundesoberbehörde die Freistellung schriftlich oder elektronisch unter Zuteilung einer Freistellungsnummer. Die Freistellung bestimmt
 
-1.
+1. die Zieltierart, bei der das Tierarzneimittel angewendet werden soll,
 
-2.
+2. das Anwendungsgebiet des Tierarzneimittels,
 
-3.
+3. die Art der Anwendung des Tierarzneimittels,
 
-4.
+4. den Wirkstoff,
 
-5.
+5. die Dosierung und
 
-6.
+6. die Packungsgröße.
+
+Die Bundesoberbehörde entscheidet innerhalb einer Frist von fünf Monaten nach der Vorlage eines vollständigen Antrages.
 
 (4) Vorbehaltlich des Satzes 2 hat die Inhaberin oder der Inhaber einer Freistellung Änderungen der Informationen und Entwürfe nach Absatz 2 der zuständigen Bundesoberbehörde unverzüglich anzuzeigen. Im Fall einer Änderung der in Absatz 3 Satz 2 bezeichneten Bestimmungen hat die Inhaberin oder der Inhaber einer Freistellung eine neue Freistellung zu beantragen.
 
@@ -152,13 +154,13 @@ e)
 
 (1) Die nach § 4 Absatz 1 freigestellten Tierarzneimittel dürfen im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn ihre Kennzeichnung sowie ihre Packungsbeilage den folgenden Vorgaben entsprechend gestaltet sind:
 
-1.
+1. den Bestimmungen der Freistellung nach § 4 Absatz 3 Satz 2,
 
-2.
+2. der Papierform der Packungsbeilage nach § 8,
 
-3.
+3. Artikel 10 Absatz 1, Artikel 11 Absatz 1, Artikel 12 Absatz 1 und Artikel 14 Absatz 1 Satz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie
 
-4.
+4. den sonstigen Vorschriften des Kapitels II Abschnitt 4 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
 (2) Die zuständige Bundesoberbehörde kann die Inhaberin oder den Inhaber der Freistellung auffordern, innerhalb einer bestimmten Frist Änderungen an den Inhalten der Kennzeichnung oder der Packungsbeilage vorzunehmen, wenn die Änderungen auf Grund von Erkenntnissen der Pharmakovigilanz notwendig sind und bei Vornahme der Änderungen weiterhin von einer positiven Nutzen-Risiko-Bilanz des Tierarzneimittels ausgegangen werden kann. Die Inhaberin oder der Inhaber der Freistellung hat der zuständigen Bundesoberbehörde die geänderten Entwürfe für die Kennzeichnung oder für die Packungsbeilage vorzulegen.
 
@@ -166,19 +168,19 @@ e)
 
 (1) Die zuständige Bundesoberbehörde widerruft die Freistellung nach § 4 Absatz 1, wenn
 
-1.
+1. sich nach ihrer Erteilung auf Grund der Auswertung von Daten oder Informationen aus der Pharmakovigilanz herausstellt, dass die Nutzen-Risiko-Bilanz des Tierarzneimittels negativ ist,
 
-2.
+2. die Inhaberin oder der Inhaber der Freistellung das Erfordernis nach § 4 Absatz 1 Satz 1 Nummer 2 nicht mehr erfüllt oder
 
-3.
+3. die Inhaberin oder der Inhaber der Freistellung die Änderungen nach § 5 Absatz 2 nicht fristgemäß vornimmt.
 
 (2) Die zuständige Bundesoberbehörde kann die Freistellung widerrufen, wenn sich nach Erteilung der Freistellung herausstellt, dass
 
-1.
+1. das Pharmakovigilanz-System im Sinne von Artikel 77 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 unangemessen ist,
 
-2.
+2. die Inhaberin oder der Inhaber der Freistellung ihren oder seinen Pflichten nach Artikel 77 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 nicht nachkommt oder
 
-3.
+3. die für die Pharmakovigilanz zuständige verantwortliche qualifizierte Person ihre Aufgaben nach Artikel 78 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 nicht wahrnimmt.
 
 ## Unterabschnitt 2: Besondere Anforderungen an die Primärverpackung, die äußere Umhüllung und die Packungsbeilage
 
@@ -186,39 +188,39 @@ e)
 
 (1) Die nach Artikel 5 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zulassungspflichtigen Tierarzneimittel dürfen im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn ihre Kennzeichnung und ihre Packungsbeilage den folgenden Vorgaben entsprechend gestaltet sind:
 
-1.
+1. der Papierform der Packungsbeilage nach § 8,
 
-2.
+2. Artikel 10 Absatz 1, Artikel 11 Absatz 1, Artikel 12 Absatz 1 und Artikel 14 Absatz 1 Satz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie
 
-3.
+3. den sonstigen Vorschriften des Kapitels II Abschnitt 4 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
-(2) Auf Antrag gestattet die zuständige Bundesoberbehörde der Person, die die Zulassung des Tierarzneimittels beantragt, die Kennzeichnung um über die erforderlichen Angaben nach Artikel 10 Absatz 1, Artikel 11 Absatz 1 und Artikel 12 Absatz 1 der Verordnung (EU) 2019/6 hinausgehende Angaben zu erweitern, wenn diese zweckdienlich und mit der Fachinformation vereinbar sind und keine Werbung für ein Tierarzneimittel darstellen.
+(2) Auf Antrag gestattet die zuständige Bundesoberbehörde der Person, die die Zulassung des Tierarzneimittels beantragt, die Kennzeichnung um über die erforderlichen Angaben nach Artikel 10 Absatz 1, Artikel 11 Absatz 1 und Artikel 12 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 hinausgehende Angaben zu erweitern, wenn diese zweckdienlich und mit der Fachinformation vereinbar sind und keine Werbung für ein Tierarzneimittel darstellen.
 
 > (+++ § 7 Abs. 2: Zur Anwendung vgl. § 26 Satz 2 +++)
 
 ### § 8 — Packungsbeilage in Papierform
 
-Die Inhaberin oder der Inhaber der Zulassung für ein Tierarzneimittel hat die Packungsbeilage nach Artikel 14 Absatz 1 bis 3 der Verordnung (EU) 2019/6 im Geltungsbereich dieses Gesetzes in Papierform zur Verfügung zu stellen.
+Die Inhaberin oder der Inhaber der Zulassung für ein Tierarzneimittel hat die Packungsbeilage nach Artikel 14 Absatz 1 bis 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 im Geltungsbereich dieses Gesetzes in Papierform zur Verfügung zu stellen.
 
 ## Unterabschnitt 3: Durchführungsvorschriften für die Zulassung
 
 ### § 9 — Durchführungsvorschriften für die Zulassung von Tierarzneimitteln; Verordnungsermächtigungen
 
-(1) Die zuständige Bundesoberbehörde bestimmt die Frist nach Artikel 31 Satz 2 der Verordnung (EU) 2019/6 für die Vorlage zusätzlicher Informationen in Zulassungsverfahren nach den Artikeln 47, 49, 52 und 53 der Verordnung (EU) 2019/6 im Einzelfall.
+(1) Die zuständige Bundesoberbehörde bestimmt die Frist nach Artikel 31 Satz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 für die Vorlage zusätzlicher Informationen in Zulassungsverfahren nach den Artikeln 47, 49, 52 und 53 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 im Einzelfall.
 
-(2) Kann die zuständige Bundesoberbehörde in einem Zulassungsverfahren nach Artikel 47 der Verordnung (EU) 2019/6 die Zulassung auf Grund der vorgelegten Unterlagen nicht erteilen, teilt sie dies dem Antragsteller unter Angabe von Gründen mit. Sie gibt dem Antragsteller dabei Gelegenheit, Mängel innerhalb einer angemessenen Frist auszuräumen. Die Frist nach Artikel 47 Absatz 1 der Verordnung (EU) 2019/6 ist von dem Tag, an dem der Antragstellerin oder dem Antragsteller die Mitteilung nach den Sätzen 1 und 2 zugestellt wird, bis zur Behebung der Mängel oder bis zum Ablauf der gesetzten Frist gehemmt. Hilft die Antragstellerin oder der Antragsteller den Mängeln nicht innerhalb der gesetzten Frist ab, so ist die Zulassung zu versagen.
+(2) Kann die zuständige Bundesoberbehörde in einem Zulassungsverfahren nach Artikel 47 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die Zulassung auf Grund der vorgelegten Unterlagen nicht erteilen, teilt sie dies dem Antragsteller unter Angabe von Gründen mit. Sie gibt dem Antragsteller dabei Gelegenheit, Mängel innerhalb einer angemessenen Frist auszuräumen. Die Frist nach Artikel 47 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 ist von dem Tag, an dem der Antragstellerin oder dem Antragsteller die Mitteilung nach den Sätzen 1 und 2 zugestellt wird, bis zur Behebung der Mängel oder bis zum Ablauf der gesetzten Frist gehemmt. Hilft die Antragstellerin oder der Antragsteller den Mängeln nicht innerhalb der gesetzten Frist ab, so ist die Zulassung zu versagen.
 
-(3) Die Antragstellerin oder der Antragsteller kann den Antrag und die Unterlagen bei der zuständigen Bundesoberbehörde in Zulassungsverfahren nach den Artikeln 47, 49, 52 und 53 der Verordnung (EU) 2019/6 in englischer Sprache einreichen.
+(3) Die Antragstellerin oder der Antragsteller kann den Antrag und die Unterlagen bei der zuständigen Bundesoberbehörde in Zulassungsverfahren nach den Artikeln 47, 49, 52 und 53 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 in englischer Sprache einreichen.
 
 (4) Die zuständige Bundesoberbehörde erteilt eine Zulassung schriftlich oder elektronisch unter Zuteilung einer Zulassungsnummer. Die Zulassung gilt nur für das im jeweiligen Zulassungsbescheid aufgeführte Tierarzneimittel.
 
-(5) Zulassungen, die im Verfahren nach den Artikeln 47, 49, 52 oder 53 der Verordnung (EU) 2019/6 erteilt wurden, erlöschen durch in schriftlicher oder elektronischer Form erklärten Verzicht des Zulassungsinhabers.
+(5) Zulassungen, die im Verfahren nach den Artikeln 47, 49, 52 oder 53 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erteilt wurden, erlöschen durch in schriftlicher oder elektronischer Form erklärten Verzicht des Zulassungsinhabers.
 
 (6) Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Landwirtschaft, Ernährung und Heimat durch Rechtsverordnung ohne Zustimmung des Bundesrates weitere Vorschriften für Zulassungsverfahren zu erlassen, soweit
 
-1.
+1. diese zur Ergänzung der Regelungen der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erforderlich sind und
 
-2.
+2. es sich nicht um immunologische Tierarzneimittel nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 handelt.
 
 (7) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates weitere Vorschriften für das Zulassungsverfahren bei immunologischen Tierarzneimitteln nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zu erlassen, soweit diese Vorschriften zur Ergänzung der Regelungen der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erforderlich sind.
 
@@ -226,7 +228,7 @@ Die Inhaberin oder der Inhaber der Zulassung für ein Tierarzneimittel hat die P
 
 (9) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften über das Verfahren bei Ruhen oder Widerruf der Zulassung oder Änderung der Zulassungsbedingungen nach Artikel 130 Absatz 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 bei immunologischen Tierarzneimitteln nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zu regeln.
 
-(10) Auf Antrag der zuständigen Behörde eines Landes entscheidet die zuständige Bundesoberbehörde über das Bestehen einer Zulassungspflicht eines Tierarzneimittels nach der Verordnung (EU) 2019/6. Dem Antrag hat die zuständige Behörde des Landes eine begründete Stellungnahme beizufügen.
+(10) Auf Antrag der zuständigen Behörde eines Landes entscheidet die zuständige Bundesoberbehörde über das Bestehen einer Zulassungspflicht eines Tierarzneimittels nach der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022. Dem Antrag hat die zuständige Behörde des Landes eine begründete Stellungnahme beizufügen.
 
 > (+++ § 9: Zur Anwendung vgl. § 22 Abs. 2 Satz 3 +++)
 
@@ -238,61 +240,63 @@ Die Inhaberin oder der Inhaber der Zulassung für ein Tierarzneimittel hat die P
 
 (2) Die Antragstellerin oder der Antragsteller hat für den Antrag nach Absatz 1 alle Angaben und Unterlagen vorzulegen, die die Behörde zur Bewertung benötigt, insbesondere die Ergebnisse der analytischen und der pharmakologisch-toxikologischen Prüfung sowie den Prüfplan und die klinischen Angaben zum Tierarzneimittel einschließlich der Prüferinformation.
 
-(3) Die zuständige Bundesoberbehörde legt die Wartezeit nach Artikel 9 Absatz 2 der Verordnung (EU) 2019/6 fest, sofern sich der Antrag auf eine klinische Prüfung bei der Gewinnung von Lebensmitteln dienenden Tieren bezieht, die selbst oder deren Erzeugnisse in die Lebensmittelkette gelangen sollen. Die Wartezeit muss
+(3) Die zuständige Bundesoberbehörde legt die Wartezeit nach Artikel 9 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 fest, sofern sich der Antrag auf eine klinische Prüfung bei der Gewinnung von Lebensmitteln dienenden Tieren bezieht, die selbst oder deren Erzeugnisse in die Lebensmittelkette gelangen sollen. Die Wartezeit muss
 
-1.
+1. mindestens der Wartezeit nach Artikel 115 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechen und gegebenenfalls einen Sicherheitsfaktor einschließen, der die Art des Tierarzneimittels berücksichtigt, oder,
 
-2.
+2. wenn Höchstmengen für Rückstände im Anhang der Verordnung (EU) Nr. 37/2010 in der Fassung vom 20. Oktober 2023 festgelegt wurden, sicherstellen, dass diese Höchstmengen in den Lebensmitteln, die von den Tieren gewonnen werden, nicht überschritten werden.
 
 (4) Von den Tieren, bei denen diese Prüfungen durchgeführt werden, dürfen Lebensmittel nicht gewonnen werden. Satz 1 gilt nicht, wenn die zuständige Bundesoberbehörde eine angemessene Wartezeit nach Absatz 3 festgelegt hat.
 
 (5) Die Genehmigung ist zu versagen, wenn
 
-1.
+1. die vorgelegten Unterlagen auch nach Ablauf einer dem Antragsteller gesetzten angemessenen Frist zur Ergänzung unvollständig sind,
 
-2.
+2. die vorgelegten Unterlagen, insbesondere die Angaben zum Tierarzneimittel und der Prüfplan einschließlich der Prüferinformation, nicht dem Stand der wissenschaftlichen Erkenntnisse entsprechen oder die klinische Prüfung ungeeignet ist, den Nachweis der Unbedenklichkeit oder Wirksamkeit eines Tierarzneimittels zu erbringen, oder
 
-3.
+3. der zuständigen Bundesoberbehörde Erkenntnisse vorliegen, dass die Prüfeinrichtung für die Durchführung der klinischen Prüfung nicht geeignet ist.
 
 (6) In den Fällen des Absatzes 3 muss der Antrag nach Absatz 1 zusätzlich folgende Angaben enthalten:
 
-1.
+1. den Namen und die Anschrift des Herstellers und der Personen, die in seinem Auftrag Prüfungen durchführen,
 
-2.
+2. die Art und den Zweck der Prüfung,
 
-3.
+3. die Art und die Zahl der für die Prüfung vorgesehenen Tiere,
 
-4.
+4. den Ort, den Beginn und die voraussichtliche Dauer der Prüfung,
 
-5.
+5. die Angaben zur vorgesehenen Verwendung der tierischen Erzeugnisse, die während oder nach Abschluss der Prüfung gewonnen werden,
 
-6.
+6. die Gründe für eine Wartezeit in den Fällen des Absatzes 3,
 
-7.
+7. die genauen Angaben zu Dosierungen und Verabreichungswegen des Tierarzneimittels sowie dem Körpergewicht der betroffenen Tiere,
 
-8.
+8. die qualitativen und quantitativen Angaben zu den Wirk- und Hilfsstoffen,
 
-9.
+9. Angaben zu Wartezeiten vergleichbarer Tierarzneimittel, die auf dem Unionsmarkt bereitgestellt werden, und
 
-10.
+10. Angaben zu festgelegten Rückstandshöchstmengen nach der Verordnung (EG) Nr. 470/2009 in der Fassung vom 6. Mai 2009.
 
 (7) Die Genehmigung nach Absatz 1 gilt als erteilt, wenn die zuständige Bundesoberbehörde der Antragstellerin oder dem Antragsteller innerhalb von 60 Tagen nach Eingang der vollständigen Antragsunterlagen keine mit Gründen versehene Stellungnahme übermittelt. Bezieht sich der Antrag auf eine klinische Prüfung und eine Rückstandsprüfung bei der Gewinnung von Lebensmitteln dienenden Tieren, die selbst oder deren Erzeugnisse in die Lebensmittelkette gelangen sollen, so umfasst die Genehmigungsfiktion nach Satz 1 nicht die Erlaubnis, diese Tiere oder deren Erzeugnisse als Lebensmittel zu verwenden. Wenn die Antragstellerin oder der Antragsteller den Antrag infolge der mit Gründen versehenen Stellungnahme nicht innerhalb einer Frist von 90 Tagen entsprechend abändert, gilt der Antrag als abgelehnt.
 
-(8) Abweichend von Absatz 7 kann die klinische Prüfung von Tierarzneimitteln, nur begonnen werden, wenn die zuständige Bundesoberbehörde der Antragstellerin oder dem Antragsteller eine schriftliche oder elektronische Genehmigung erteilt hat. Die zuständige Bundesoberbehörde erteilt die Genehmigung nach Satz 1 innerhalb einer Frist von 60 Tagen nach Eingang der Unterlagen nach Absatz 1.
+(8) Abweichend von Absatz 7 kann die klinische Prüfung von Tierarzneimitteln,
 
-1.
+1. die mit Hilfe eines der folgenden biotechnologischen Verfahren hergestellt werden:
 
-a)
+a) einem Verfahren auf der Basis einer Technologie der rekombinierten DNS,
 
-b)
+b) einer kontrollierten Expression in Prokaryonten und Eukaryonten, einschließlich transformierter Säugetierzellen, von Genen, die für biologisch aktive Proteine kodieren, oder
 
-c)
+c) einem Verfahren auf der Basis von Hybridomen und monoklonalen Antikörpern, die unter die Nummer 1 des Anhangs der Verordnung (EG) Nr. 726/2004 in der Fassung vom 11. Dezember 2018 fallen,
 
-2.
+2. die als Tierarzneimittel für neuartige Therapien dienen,
 
-3.
+3. die genetisch veränderte Organismen enthalten oder
 
-4.
+4. deren Wirkstoff ein biologisches Produkt menschlichen oder tierischen Ursprungs ist, biologische Bestandteile menschlichen oder tierischen Ursprungs enthält oder zu dessen Herstellung derartige Bestandteile erfordert,
+
+nur begonnen werden, wenn die zuständige Bundesoberbehörde der Antragstellerin oder dem Antragsteller eine schriftliche oder elektronische Genehmigung erteilt hat. Die zuständige Bundesoberbehörde erteilt die Genehmigung nach Satz 1 innerhalb einer Frist von 60 Tagen nach Eingang der Unterlagen nach Absatz 1.
 
 (9) Über die durchgeführten Prüfungen sind Aufzeichnungen zu führen, die der zuständigen Bundesoberbehörde auf Verlangen vorzulegen sind. Die Prüfungsergebnisse über Rückstände der angewendeten Tierarzneimittel und ihrer Umwandlungsprodukte in Lebensmitteln unter Angabe der angewandten Nachweisverfahren sind der zuständigen Bundesoberbehörde ohne Aufforderung vorzulegen. Die Daten sind unverzüglich zu löschen, sobald sie zur Aufgabenerfüllung der jeweiligen Behörde nicht mehr erforderlich sind, spätestens nach Ablauf von drei Jahren. Die Frist beginnt mit Ablauf desjenigen Jahres, in dem die Daten übermittelt worden sind. Die Frist des Satzes 3 gilt nicht, wenn wegen eines anhängigen Bußgeldverfahrens, eines staatsanwaltlichen Ermittlungsverfahrens oder eines gerichtlichen Verfahrens eine längere Aufbewahrung erforderlich ist. Im Fall von Satz 5 sind die Aufzeichnungen mit rechtskräftigem Abschluss des Verfahrens zu vernichten.
 
@@ -302,13 +306,13 @@ c)
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Regelungen zur Gewährleistung der ordnungsgemäßen Durchführung der klinischen Prüfung zu treffen. In der Rechtsverordnung können insbesondere Regelungen getroffen werden über
 
-1.
+1. die Aufgaben und die Verantwortungsbereiche der Antragstellerin oder des Antragstellers, der Prüfer oder anderer Personen, die die klinische Prüfung durchführen oder kontrollieren, einschließlich von Anzeige-, Dokumentations- und Berichtspflichten, insbesondere über Nebenwirkungen und sonstige unerwünschte Ereignisse, die während der Prüfung auftreten und die die Durchführung der Prüfung beeinträchtigen könnten,
 
-2.
+2. die Aufgaben der zuständigen Behörden und das behördliche Genehmigungsverfahren, das Verfahren zur Überprüfung von Unterlagen in Betrieben und Einrichtungen sowie die Voraussetzungen und das Verfahren für die Rücknahme, den Widerruf und das Ruhen der Genehmigung oder die Untersagung einer klinischen Prüfung,
 
-3.
+3. die Anforderungen an die Prüfeinrichtung und an das Führen und Aufbewahren von Nachweisen sowie
 
-4.
+4. den Informationsaustausch mit der Europäischen Kommission.
 
 ## Unterabschnitt 5: Übermittlung von Informationen an die Produktdatenbank
 
@@ -322,33 +326,37 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 ### § 13 — Registrierung, Kennzeichnung und Packungsbeilage homöopathischer Tierarzneimittel; Verordnungsermächtigung
 
-(1) Die zuständige Bundesoberbehörde registriert homöopathische Tierarzneimittel auf Antrag schriftlich oder elektronisch nach Artikel 87 der Verordnung (EU) 2019/6 unter Zuteilung einer Registrierungsnummer, wenn die Voraussetzungen nach Artikel 86 Absatz 1 der Verordnung (EU) 2019/6 erfüllt sind.
+(1) Die zuständige Bundesoberbehörde registriert homöopathische Tierarzneimittel auf Antrag schriftlich oder elektronisch nach Artikel 87 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 unter Zuteilung einer Registrierungsnummer, wenn die Voraussetzungen nach Artikel 86 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erfüllt sind.
 
 (2) Eine Registrierung für ein homöopathisches Tierarzneimittel gilt unbefristet.
 
-(3) Ein nach Absatz 1 registriertes homöopathisches Tierarzneimittel darf im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn die Kennzeichnung auf der Primärverpackung und, sofern vorhanden, auf der äußeren Umhüllung unter Beachtung von Artikel 86 Absatz 1 Buchstabe c der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 folgende Angaben enthält: Ist die Primärverpackung zu klein, um die Angaben nach Satz 1 auf lesbare Weise abzubilden, sind nur die Angaben nach Satz 1 Nummer 1, 2, 4 und 5 zu machen. Die in Satz 2 genannten Primärverpackungen müssen sich in einer äußeren Umhüllung befinden, die die in Satz 1 aufgeführten Angaben aufweist.
+(3) Ein nach Absatz 1 registriertes homöopathisches Tierarzneimittel darf im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn die Kennzeichnung auf der Primärverpackung und, sofern vorhanden, auf der äußeren Umhüllung unter Beachtung von Artikel 86 Absatz 1 Buchstabe c der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 folgende Angaben enthält:
 
-1.
+1. den Namen des homöopathischen Tierarzneimittels,
 
-2.
+2. die Art und Menge der Ursubstanz oder der Ursubstanzen und ihren Verdünnungsgrad, wobei die Symbole des Europäischen Arzneibuchs oder, falls dort nicht enthalten, eines der amtlichen Arzneibücher der Mitgliedstaaten zu verwenden sind,
 
-3.
+3. die Angaben nach Artikel 16 Buchstabe b bis j der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-4.
+4. die Chargenbezeichnung und
 
-5.
+5. das Verfalldatum.
+
+Ist die Primärverpackung zu klein, um die Angaben nach Satz 1 auf lesbare Weise abzubilden, sind nur die Angaben nach Satz 1 Nummer 1, 2, 4 und 5 zu machen. Die in Satz 2 genannten Primärverpackungen müssen sich in einer äußeren Umhüllung befinden, die die in Satz 1 aufgeführten Angaben aufweist.
 
 (4) Auf Antrag erteilt die zuständige Bundesoberbehörde der Antragstellerin oder dem Antragsteller die Genehmigung, die Kennzeichnung um über die erforderlichen Angaben nach Absatz 3 hinausgehende Angaben zu erweitern, wenn diese zweckdienlich sind und keine Werbung für ein Tierarzneimittel darstellen.
 
-(5) Ein nach Absatz 1 registriertes homöopathisches Tierarzneimittel darf im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn auf der Packungsbeilage folgende Angaben gemacht werden: Abweichend von Satz 1 können die Angaben auch auf der äußeren Umhüllung oder der Primärverpackung des homöopathischen Tierarzneimittels gemacht werden.
+(5) Ein nach Absatz 1 registriertes homöopathisches Tierarzneimittel darf im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn auf der Packungsbeilage folgende Angaben gemacht werden:
 
-1.
+1. der Name des homöopathischen Tierarzneimittels,
 
-2.
+2. die Art und Menge der Ursubstanz oder der Ursubstanzen und ihr Verdünnungsgrad, wobei die Symbole des Europäischen Arzneibuchs oder, falls dort nicht enthalten, eines der amtlichen Arzneibücher der Mitgliedstaaten zu verwenden sind,
 
-3.
+3. die Angaben nach Artikel 16 Buchstabe b bis j der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und
 
-4.
+4. die Angabe der Einstufung des homöopathischen Tierarzneimittels als verschreibungspflichtig oder nicht verschreibungspflichtig entsprechend Artikel 34 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
+
+Abweichend von Satz 1 können die Angaben auch auf der äußeren Umhüllung oder der Primärverpackung des homöopathischen Tierarzneimittels gemacht werden.
 
 (6) Das Bundesministerium für Gesundheit wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Ernährung und Landwirtschaft durch Rechtsverordnung ohne Zustimmung des Bundesrates Regelungen über das Registrierungsverfahren, die Anzeige von Änderungen und die Voraussetzungen sowie das Verfahren für die Änderung, die Rücknahme, den Widerruf und das Ruhen einer Registrierung nach Absatz 1 zu treffen.
 
@@ -356,67 +364,73 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch
 
 ### § 14 — Ausnahmen von der Herstellungserlaubnis
 
-(1) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag für die im Geltungsbereich dieses Gesetzes liegenden Produktionsstätten eine Herstellungserlaubnis nach Artikel 88 Absatz 1 der Verordnung (EU) 2019/6.
+(1) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag für die im Geltungsbereich dieses Gesetzes liegenden Produktionsstätten eine Herstellungserlaubnis nach Artikel 88 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
-(2) Sofern es sich nicht um ein immunologisches Tierarzneimittel nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 handelt und die Voraussetzungen der Artikel 103 und 104 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erfüllt sind, bedürfen folgende Personen keiner Herstellungserlaubnis nach Absatz 1:Satz 1 gilt für die Aufteilung oder die Änderung der Verpackung oder Darbietung von Tierarzneimitteln oder von Arzneimitteln nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes nur, sofern
+(2) Sofern es sich nicht um ein immunologisches Tierarzneimittel nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 handelt und die Voraussetzungen der Artikel 103 und 104 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erfüllt sind, bedürfen folgende Personen keiner Herstellungserlaubnis nach Absatz 1:
 
-1.
+1. eine Inhaberin oder ein Inhaber einer Apotheke für die Zubereitung, die Aufteilung oder die Änderung der Verpackung oder der Darbietung von Tierarzneimitteln im Rahmen des üblichen Apothekenbetriebs, sofern die Tierarzneimittel ausschließlich direkt an die Verbraucherin oder den Verbraucher abgegeben werden,
 
-2.
+2. eine Tierärztin oder ein Tierarzt im Rahmen des Betriebes einer tierärztlichen Hausapotheke für die Zubereitung, die Aufteilung oder die Änderung der Verpackung oder der Darbietung eines Tierarzneimittels oder eines Arzneimittels nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes, sofern
 
-a)
+a) der Vorgang für die von ihr oder ihm behandelten Tiere erfolgt und
 
-b)
+b) das Tierarzneimittel oder das Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes ausschließlich direkt an die Tierhalterin oder den Tierhalter abgegeben oder durch die Tierärztin oder den Tierarzt selbst oder unter deren oder dessen Aufsicht angewendet wird, sowie
 
-3.
+3. eine Einzelhändlerin oder ein Einzelhändler, die oder der die erforderliche Sachkenntnis nach § 45 Absatz 8 Satz 2 besitzt, für die Aufteilung oder die Änderung der Verpackung oder der Darbietung von Tierarzneimitteln, sofern die Tierarzneimittel ausschließlich direkt an die Verbraucherin oder den Verbraucher abgegeben werden.
 
-1.
+Satz 1 gilt für die Aufteilung oder die Änderung der Verpackung oder Darbietung von Tierarzneimitteln oder von Arzneimitteln nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes nur, sofern
 
-2.
+1. im Einzelfall keine geeigneten Packungsgrößen auf dem Markt verfügbar sind oder
 
-(3) Eine Tierärztin oder ein Tierarzt bedarf im Rahmen des Betriebes einer tierärztlichen Hausapotheke keiner Herstellungserlaubnis für immunologische Tierarzneimittel nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 für die Aufteilung oder die Änderung der Verpackung oder die Änderung der Darbietung des immunologischen Tierarzneimittels, sofern § 95a bleibt unberührt.
+2. in anderen als den in Nummer 1 genannten Fällen das Behältnis oder jede andere Form der Verpackung, das oder die unmittelbar mit dem Tierarzneimittel oder dem Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes in Berührung kommt, nicht beschädigt wird.
 
-1.
+(3) Eine Tierärztin oder ein Tierarzt bedarf im Rahmen des Betriebes einer tierärztlichen Hausapotheke keiner Herstellungserlaubnis für immunologische Tierarzneimittel nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 für die Aufteilung oder die Änderung der Verpackung oder die Änderung der Darbietung des immunologischen Tierarzneimittels, sofern
 
-2.
+1. die Voraussetzungen der Artikel 103 und 104 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erfüllt sind,
 
-3.
+2. der Vorgang allein für die von ihr oder ihm behandelten Tiere erfolgt und
+
+3. das Tierarzneimittel ausschließlich durch die Tierärztin oder den Tierarzt selbst oder unter deren oder dessen Aufsicht angewendet wird.
+
+§ 95a bleibt unberührt.
 
 > (+++ § 14: Zur Anwendung vgl. § 28 Abs. 1 Satz 3 +++)
 
 ### § 15 — Ergänzende Vorschriften zur Erteilung der Herstellungserlaubnis
 
-(1) Zusätzlich zu den Angaben nach Artikel 89 Absatz 2 der Verordnung (EU) 2019/6 muss der Antrag auf Erteilung einer Herstellungserlaubnis folgende Angaben enthalten: Aus der Beschreibung nach Satz 1 Nummer 3 muss insbesondere die Abgrenzung der Aufgaben und Verantwortungsbereiche der für die Herstellung und für die Chargenfreigabe verantwortlichen Person oder der Personen nach Artikel 97 der Verordnung (EU) 2019/6 hervorgehen.
+(1) Zusätzlich zu den Angaben nach Artikel 89 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 muss der Antrag auf Erteilung einer Herstellungserlaubnis folgende Angaben enthalten:
 
-1.
+1. Angaben, die die Zuverlässigkeit und Sachkunde der für die Herstellung und die Chargenfreigabe verantwortlichen sachkundigen Person oder der Personen nach Artikel 97 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie die Zuverlässigkeit der Antragstellerin oder des Antragstellers belegen,
 
-2.
+2. Angaben, die das Vorhandensein geeigneter und ausreichender Betriebsräume sowie geeigneter technischer Ausrüstungen und Untersuchungseinrichtungen für die in der Herstellungserlaubnis genannten Tätigkeiten belegen,
 
-3.
+3. eine Beschreibung der Betriebsorganisation einschließlich der Aufgaben und Verantwortungsbereiche sowie
 
-4.
+4. eine sachgerechte Beschreibung des Tierarzneimittels, für das die Herstellungserlaubnis beantragt wird.
 
-(2) Die zuständige Behörde trifft die Entscheidung innerhalb der Frist des Artikels 90 Absatz 4 Satz 2 der Verordnung (EU) 2019/6. Dem Antragsteller ist dabei Gelegenheit zu geben, innerhalb einer angemessenen Frist, jedoch höchstens innerhalb eines Monats, die Unterlagen zu vervollständigen.
+Aus der Beschreibung nach Satz 1 Nummer 3 muss insbesondere die Abgrenzung der Aufgaben und Verantwortungsbereiche der für die Herstellung und für die Chargenfreigabe verantwortlichen Person oder der Personen nach Artikel 97 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 hervorgehen.
 
-(3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Regelungen zur Erteilung der Herstellungserlaubnis zu erlassen, soweit diese zur Ergänzung der spezifischen Regelungen der Verordnung (EU) 2019/6 erforderlich sind.
+(2) Die zuständige Behörde trifft die Entscheidung innerhalb der Frist des Artikels 90 Absatz 4 Satz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022. Dem Antragsteller ist dabei Gelegenheit zu geben, innerhalb einer angemessenen Frist, jedoch höchstens innerhalb eines Monats, die Unterlagen zu vervollständigen.
+
+(3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Regelungen zur Erteilung der Herstellungserlaubnis zu erlassen, soweit diese zur Ergänzung der spezifischen Regelungen der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erforderlich sind.
 
 > (+++ § 15: Zur Anwendung vgl. § 28 Abs. 1 Satz 3 +++)
 
 ### § 16 — Import, Herstellung von und Handel mit Wirkstoffen; Verordnungsermächtigung
 
-(1) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, registriert nach Artikel 95 Absatz 1 der Verordnung (EU) 2019/6 die im Geltungsbereich dieses Gesetzes niedergelassenen Importeurinnen, Importeure, Herstellerinnen, Hersteller, Händlerinnen und Händler von Wirkstoffen, die als Ausgangsstoffe für Tierarzneimittel verwendet werden.
+(1) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, registriert nach Artikel 95 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die im Geltungsbereich dieses Gesetzes niedergelassenen Importeurinnen, Importeure, Herstellerinnen, Hersteller, Händlerinnen und Händler von Wirkstoffen, die als Ausgangsstoffe für Tierarzneimittel verwendet werden.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Angaben für die Registrierung der Tätigkeit festzulegen, die neben den Angaben nach Artikel 95 Absatz 2 der Verordnung (EU) 2019/6 erforderlich sind.
+(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Angaben für die Registrierung der Tätigkeit festzulegen, die neben den Angaben nach Artikel 95 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erforderlich sind.
 
 ### § 17 — Nachweis über die erforderliche Sachkunde der für die Herstellung und die Chargenfreigabe verantwortlichen sachkundigen Person; Verordnungsermächtigung
 
-(1) Der Nachweis über die Einhaltung der Voraussetzungen nach Artikel 97 Absatz 2 und 3 der Verordnung (EU) 2019/6 muss gegenüber der zuständigen Behörde erbracht werden. Er erfolgt durch
+(1) Der Nachweis über die Einhaltung der Voraussetzungen nach Artikel 97 Absatz 2 und 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 muss gegenüber der zuständigen Behörde erbracht werden. Er erfolgt durch
 
-1.
+1. die Vorlage eines Zeugnisses über einen Hochschulabschluss in einem Studiengang im Sinne von Artikel 97 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und
 
-2.
+2. den Nachweis einer Tätigkeit nach Maßgabe von Artikel 97 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates zur Überprüfung der erforderlichen Sachkunde geeignete Verfahrensabläufe nach Artikel 97 Absatz 5 der Verordnung (EU) 2019/6 festzulegen.
+(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates zur Überprüfung der erforderlichen Sachkunde geeignete Verfahrensabläufe nach Artikel 97 Absatz 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 festzulegen.
 
 > (+++ § 17: Zur Anwendung vgl. § 28 Abs. 1 Satz 3 +++)
 
@@ -424,29 +438,29 @@ b)
 
 ### § 18 — Ergänzende Vorschriften zur Erteilung der Großhandelsvertriebserlaubnis
 
-(1) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag eine Großhandelsvertriebserlaubnis nach Artikel 99 Absatz 1 der Verordnung (EU) 2019/6.
+(1) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag eine Großhandelsvertriebserlaubnis nach Artikel 99 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
 (2) In dem Antrag nach Absatz 1 hat der Antragsteller gegenüber der zuständigen Behörde schriftlich oder elektronisch
 
-1.
+1. die bestimmte Betriebsstätte sowie die Tätigkeiten und die Tierarzneimittel zu benennen, für die die Erlaubnis beantragt wird,
 
-2.
+2. den Nachweis nach Artikel 100 Absatz 2 Buchstabe a bis d der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zu erbringen und
 
-3.
+3. die Erklärung nach Artikel 100 Absatz 2 Buchstabe e abzugeben.
 
-(3) Die zuständige Behörde trifft die Entscheidung innerhalb der Frist des Artikels 100 Absatz 4 der Verordnung (EU) 2019/6. Dem Antragsteller ist dabei Gelegenheit zu geben, innerhalb einer angemessenen Frist, jedoch höchstens innerhalb eines Monats, die Unterlagen zu vervollständigen.
+(3) Die zuständige Behörde trifft die Entscheidung innerhalb der Frist des Artikels 100 Absatz 4 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022. Dem Antragsteller ist dabei Gelegenheit zu geben, innerhalb einer angemessenen Frist, jedoch höchstens innerhalb eines Monats, die Unterlagen zu vervollständigen.
 
 (4) Die Erlaubnis darf nur versagt werden, wenn
 
-1.
+1. die Voraussetzungen nach Absatz 2 nicht vorliegen,
 
-2.
+2. Tatsachen die Annahme rechtfertigen, dass der Antragsteller oder die verantwortliche Person nach Artikel 100 Absatz 2 Buchstabe a der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die zur Ausübung seiner oder ihrer Tätigkeit erforderliche Zuverlässigkeit nicht besitzt, oder
 
-3.
+3. die Großhändlerin oder der Großhändler die Einhaltung der für den Großhandelsvertrieb geltenden Vorschriften nicht gewährleistet.
 
 (5) Die Erlaubnis ist zurückzunehmen, wenn nachträglich bekannt wird, dass einer der Versagungsgründe nach Absatz 4 bei der Erteilung vorgelegen hat. Die Erlaubnis ist zu widerrufen, wenn die Voraussetzungen für die Erteilung der Erlaubnis nicht mehr vorliegen; anstelle des Widerrufs kann auch das Ruhen der Erlaubnis angeordnet werden.
 
-(6) Die Inhaberin oder der Inhaber der Erlaubnis hat der zuständigen Behörde jede Änderung der in Artikel 100 Absatz 2 der Verordnung (EU) 2019/6 genannten Anforderungen sowie jede Änderung der Großhandelstätigkeit unter Vorlage der Nachweise unverzüglich schriftlich oder elektronisch anzuzeigen. Bei einem Wechsel der verantwortlichen Person nach Artikel 100 Absatz 2 Buchstabe a der Verordnung (EU) 2019/6 hat die Anzeige unverzüglich zu erfolgen.
+(6) Die Inhaberin oder der Inhaber der Erlaubnis hat der zuständigen Behörde jede Änderung der in Artikel 100 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Anforderungen sowie jede Änderung der Großhandelstätigkeit unter Vorlage der Nachweise unverzüglich schriftlich oder elektronisch anzuzeigen. Bei einem Wechsel der verantwortlichen Person nach Artikel 100 Absatz 2 Buchstabe a der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 hat die Anzeige unverzüglich zu erfolgen.
 
 (7) Die Absätze 1 bis 6 gelten nicht für die Tätigkeit der Apotheken im Rahmen des üblichen Apothekenbetriebes.
 
@@ -454,27 +468,27 @@ b)
 
 ### § 19 — Verordnungsermächtigung zur Regelung der Benennung einer verantwortlichen Person
 
-Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der Benennung einer verantwortlichen Person nach Artikel 100 Absatz 2 Buchstabe a der Verordnung (EU) 2019/6 festzulegen.
-
-> (+++ § 19: Zur Anwendung vgl. § 29 Abs. 2 Satz 3 +++)
+Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates die Einzelheiten der Benennung einer verantwortlichen Person nach Artikel 100 Absatz 2 Buchstabe a der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 festzulegen.
 
 ### § 20 — Verordnungsermächtigung zur Regelung von Ausnahmen von der Großhandelsvertriebserlaubnis
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es mit § 1 vereinbar ist, zu bestimmen,
 
-1.
+1. dass die Abgabe kleiner Mengen von Tierarzneimitteln zwischen zwei Einzelhändlerinnen oder Einzelhändlern im Geltungsbereich dieses Gesetzes nicht an die Voraussetzung gebunden ist, eine Großhandelsvertriebserlaubnis zu besitzen, und
 
-2.
+2. unter welchen Voraussetzungen eine Abgabe nach Nummer 1 zulässig ist.
 
 ## Unterabschnitt 9: Parallelhandel mit Tierarzneimitteln
 
 ### § 21 — Verordnungsermächtigung zur Regelung des Parallelhandels mit Tierarzneimitteln
 
-(1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates die weiteren Einzelheiten über das Verfahren zu regeln für Das Bundesministerium für Ernährung und Landwirtschaft kann dabei insbesondere die Art und Weise der Weiterleitung von Unterlagen an die zuständigen Behörden bestimmen sowie vorschreiben, dass die Unterlagen elektronisch eingereicht werden.
+(1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates die weiteren Einzelheiten über das Verfahren zu regeln für
 
-1.
+1. die Festlegung administrativer Abläufe für den Parallelhandel mit Tierarzneimitteln nach Artikel 102 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und
 
-2.
+2. die Genehmigung eines Antrags auf Parallelhandel nach Artikel 102 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022, einschließlich der Rücknahme, des Widerrufs und des Ruhens der Genehmigung.
+
+Das Bundesministerium für Ernährung und Landwirtschaft kann dabei insbesondere die Art und Weise der Weiterleitung von Unterlagen an die zuständigen Behörden bestimmen sowie vorschreiben, dass die Unterlagen elektronisch eingereicht werden.
 
 (2) Das Bundesministerium für Ernährung und Landwirtschaft kann die Ermächtigung nach Absatz 1 im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die zuständige Bundesoberbehörde übertragen.
 
@@ -482,69 +496,69 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 ### § 22 — Verfahren der Zulassung
 
-(1) Tierarzneimittel im Sinne von Artikel 2 Absatz 7 Buchstabe a und b der Verordnung (EU) 2019/6 und veterinärmedizintechnische Produkte im Sinne von § 3 Absatz 3 Nummer 1 dürfen im Geltungsbereich dieses Gesetzes nur auf dem Markt bereitgestellt werden, wenn sie von der zuständigen Bundesoberbehörde zugelassen worden sind.
+(1) Tierarzneimittel im Sinne von Artikel 2 Absatz 7 Buchstabe a und b der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und veterinärmedizintechnische Produkte im Sinne von § 3 Absatz 3 Nummer 1 dürfen im Geltungsbereich dieses Gesetzes nur auf dem Markt bereitgestellt werden, wenn sie von der zuständigen Bundesoberbehörde zugelassen worden sind.
 
-(2) Die zuständige Bundesoberbehörde erteilt auf Antrag die Zulassung in einem dem Kapitel III Abschnitt 2 der Verordnung (EU) 2019/6 entsprechenden Verfahren. Die in den Kapiteln II und III der Verordnung (EU) 2019/6 für die Erteilung nationaler Zulassungen vorgesehenen Vorschriften sind entsprechend anzuwenden. § 9 ist entsprechend anzuwenden.
+(2) Die zuständige Bundesoberbehörde erteilt auf Antrag die Zulassung in einem dem Kapitel III Abschnitt 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechenden Verfahren. Die in den Kapiteln II und III der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 für die Erteilung nationaler Zulassungen vorgesehenen Vorschriften sind entsprechend anzuwenden. § 9 ist entsprechend anzuwenden.
 
 (3) Bei radioaktiven Tierarzneimitteln, die Generatoren sind, sind zudem
 
-1.
+1. das System im Allgemeinen und detailliert die Bestandteile des Systems zu beschreiben, die die Zusammensetzung oder die Qualität der Tochterradionuklidzubereitung beeinflussen können, und
 
-2.
+2. qualitative und quantitative Besonderheiten des Eluats oder Sublimats anzugeben.
 
-(4) Auf die Änderung der Zulassungsbedingungen sind die Vorschriften des Kapitels IV Abschnitt 3 der Verordnung (EU) 2019/6 entsprechend anzuwenden.
+(4) Auf die Änderung der Zulassungsbedingungen sind die Vorschriften des Kapitels IV Abschnitt 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
-(5) Auf das Ruhen und den Widerruf der Zulassung und die Aufforderung zur Beantragung einer Änderung der Zulassungsbedingungen ist Artikel 130 der Verordnung (EU) 2019/6 entsprechend anzuwenden.
+(5) Auf das Ruhen und den Widerruf der Zulassung und die Aufforderung zur Beantragung einer Änderung der Zulassungsbedingungen ist Artikel 130 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
 (6) Auf Antrag der zuständigen Behörde eines Landes entscheidet die zuständige Bundesoberbehörde über das Bestehen einer Zulassungspflicht nach Absatz 1. Dem Antrag hat die zuständige Behörde des Landes eine begründete Stellungnahme beizufügen.
 
 ### § 23 — Klinische Prüfungen
 
-Für klinische Prüfungen der nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte sind Artikel 9 der Verordnung (EU) 2019/6 und § 10 entsprechend anzuwenden.
+Für klinische Prüfungen der nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte sind Artikel 9 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und § 10 entsprechend anzuwenden.
 
 ### § 24 — Einstufung
 
-(1) Die zuständige Bundesoberbehörde stuft ein nach § 22 Absatz 1 zulassungspflichtiges Tierarzneimittel aus den in Artikel 34 Absatz 1 der Verordnung (EU) 2019/6 genannten Gründen als verschreibungspflichtig ein. Sie kann aus den in Artikel 34 Absatz 2 der Verordnung (EU) 2019/6 genannten Gründen ein Tierarzneimittel als verschreibungspflichtig einstufen.
+(1) Die zuständige Bundesoberbehörde stuft ein nach § 22 Absatz 1 zulassungspflichtiges Tierarzneimittel aus den in Artikel 34 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Gründen als verschreibungspflichtig ein. Sie kann aus den in Artikel 34 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Gründen ein Tierarzneimittel als verschreibungspflichtig einstufen.
 
-(2) Die zuständige Bundesoberbehörde stuft ein nach § 22 Absatz 1 zulassungspflichtiges veterinärmedizintechnisches Produkt im Sinne von § 3 Absatz 3 Nummer 1 aus den in Artikel 34 Absatz 1 der Verordnung (EU) 2019/6 genannten Gründen als verschreibungspflichtig ein. Die zuständige Bundesoberbehörde kann entsprechend den in Artikel 34 Absatz 2 der Verordnung (EU) 2019/6 genannten Gründen ein veterinärmedizintechnisches Produkt als verschreibungspflichtig einstufen.
+(2) Die zuständige Bundesoberbehörde stuft ein nach § 22 Absatz 1 zulassungspflichtiges veterinärmedizintechnisches Produkt im Sinne von § 3 Absatz 3 Nummer 1 aus den in Artikel 34 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Gründen als verschreibungspflichtig ein. Die zuständige Bundesoberbehörde kann entsprechend den in Artikel 34 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Gründen ein veterinärmedizintechnisches Produkt als verschreibungspflichtig einstufen.
 
-(3) Abweichend von Absatz 1 und 2 kann die zuständige Bundesoberbehörde aus den in Artikel 34 Absatz 3 der Verordnung (EU) 2019/6 genannten Gründen von einer Einstufung als verschreibungspflichtig absehen, wenn die Bedingungen des Artikels 34 Absatz 3 der Verordnung (EU) 2019/6 erfüllt sind.
+(3) Abweichend von Absatz 1 und 2 kann die zuständige Bundesoberbehörde aus den in Artikel 34 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Gründen von einer Einstufung als verschreibungspflichtig absehen, wenn die Bedingungen des Artikels 34 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erfüllt sind.
 
 ### § 25 — Verbringen
 
 (1) Ein Tierarzneimittel oder veterinärmedizintechnisches Produkt, das der Pflicht zur Zulassung nach § 22 oder der Freistellung nach § 4 unterliegt, darf in den Geltungsbereich dieses Gesetzes nur verbracht werden, wenn es zum Bereitstellen auf dem Markt im Geltungsbereich dieses Gesetzes zugelassen oder wenn es freigestellt ist und
 
-1.
+1. die Empfängerin oder der Empfänger im Fall des Verbringens aus einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum Großhändlerin, Großhändler, Tierärztin oder Tierarzt ist oder eine Apotheke betreibt oder
 
-2.
+2. die Empfängerin oder der Empfänger im Fall des Versandes von einer Apotheke eines Mitgliedstaates der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum, die für den Versandhandel nach ihrem nationalen Recht oder nach dem Apothekengesetz befugt ist, Endverbraucherin oder Endverbraucher ist.
 
 (2) Absatz 1 gilt nicht für Tierarzneimittel und veterinärmedizintechnische Produkte, die
 
-1.
+1. im Einzelfall in geringen Mengen für die Tierarzneimittelversorgung bestimmter Tiere bei Tierschauen, Turnieren oder ähnlichen Veranstaltungen bestimmt sind,
 
-2.
+2. für den Eigenbedarf der Einrichtungen von Forschung und Wissenschaft bestimmt sind und zu wissenschaftlichen Zwecken benötigt werden,
 
-3.
+3. in geringen Mengen von einem Betrieb mit einer Herstellungserlaubnis oder von einem Prüflabor als Anschauungsmuster oder zu analytischen Zwecken benötigt werden,
 
-4.
+4. von einem Betrieb mit Herstellungserlaubnis entweder zum Zweck der Be- oder Verarbeitung und des anschließenden Weiter- oder Zurückverbringens oder zum Zweck der Herstellung eines zum Inverkehrbringen im Geltungsbereich dieses Gesetzes zugelassenen oder genehmigten Tierarzneimittels aus einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum verbracht werden,
 
-5.
+5. unter zollamtlicher Überwachung durch den Geltungsbereich des Gesetzes befördert, in ein Zolllagerverfahren, eine Freizone oder ein Freilager verbracht werden,
 
-6.
+6. in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind und auch nach Zwischenlagerung bei einer Herstellerin, einem Hersteller oder einer Inhaberin oder einem Inhaber einer Großhandelsvertriebserlaubnis wiederausgeführt, weiterverbracht oder zurückverbracht werden,
 
-7.
+7. für das Oberhaupt eines auswärtigen Staates oder seine Begleitung eingebracht werden und für den Bedarf von bei der Einreise mitgeführten, nicht der Gewinnung von Lebensmitteln dienenden Tieren während seines Aufenthalts im Geltungsbereich dieses Gesetzes bestimmt sind,
 
-8.
+8. für den Bedarf von mitgeführten, nicht der Gewinnung von Lebensmitteln dienenden Tieren der Mitglieder einer diplomatischen Mission oder konsularischen Vertretung im Geltungsbereich dieses Gesetzes oder der Beamtinnen und Beamten internationaler Organisationen sowie deren Familienangehörigen, sofern diese Personen weder Deutsche noch im Geltungsbereich dieses Gesetzes ständig ansässig sind,
 
-9.
+9. im Herkunftsland in Verkehr gebracht werden dürfen und ohne gewerbs- oder berufsmäßige Vermittlung in einer dem üblichen Bedarf entsprechenden Menge aus einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum bezogen werden,
 
-10.
+10. zum Gebrauch oder Verbrauch von auf Seeschiffen befindlichen Tieren bestimmt sind und an Bord der Schiffe verbraucht werden,
 
-11.
+11. als Proben der zuständigen Bundesoberbehörde zum Zwecke der Zulassung oder der staatlichen Chargenprüfung übersandt werden,
 
-12.
+12. als Proben zu analytischen Zwecken von der zuständigen Behörde im Rahmen der Arzneimittelüberwachung benötigt werden oder
 
-13.
+13. durch Bundes- oder Landesbehörden im zwischenstaatlichen Verkehr bezogen werden.
 
 (3) Die Bestellung und die Abgabe von Tierarzneimitteln und veterinärmedizintechnischen Produkten in Apotheken dürfen nur bei Vorliegen einer tierärztlichen Verschreibung erfolgen. Das Nähere regelt die Apothekenbetriebsordnung.
 
@@ -552,67 +566,69 @@ Für klinische Prüfungen der nach § 22 Absatz 1 zulassungspflichtigen Tierarzn
 
 ### § 26 — Kennzeichnung und Packungsbeilage von nach § 22 zulassungspflichtigen Tierarzneimitteln und veterinärmedizintechnischen Produkten
 
-Die nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte dürfen im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn ihre Kennzeichnung und ihre Packungsbeilage den folgenden Vorgaben entsprechend gestaltet sind: Im Übrigen ist § 7 Absatz 2 entsprechend anzuwenden.
+Die nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte dürfen im Geltungsbereich dieses Gesetzes nur bereitgestellt werden, wenn ihre Kennzeichnung und ihre Packungsbeilage den folgenden Vorgaben entsprechend gestaltet sind:
 
-1.
+1. der Papierform der Packungsbeilage nach § 8,
 
-2.
+2. Artikel 10 Absatz 1, Artikel 11 Absatz 1, Artikel 12 Absatz 1 und Artikel 14 Absatz 1 Satz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie
 
-3.
+3. den sonstigen Vorschriften des Kapitels II Abschnitt 4 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
+
+Im Übrigen ist § 7 Absatz 2 entsprechend anzuwenden.
 
 ### § 27 — Fachinformation
 
-Für die Fachinformation der nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte gilt Artikel 35 der Verordnung (EU) 2019/6 entsprechend.
+Für die Fachinformation der nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte gilt Artikel 35 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend.
 
 ## Unterabschnitt 3: Herstellung, Abgabe und Anwendung
 
 ### § 28 — Herstellungserlaubnis
 
-(1) Für die nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte im Geltungsbereich dieses Gesetzes gilt Artikel 88 Absatz 1 der Verordnung (EU) 2019/6 entsprechend. Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag eine Herstellungserlaubnis in einem Kapitel VI der Verordnung (EU) 2019/6 entsprechenden Verfahren. Die §§ 14, 15 und 17 sind entsprechend anzuwenden.
+(1) Für die nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte im Geltungsbereich dieses Gesetzes gilt Artikel 88 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend. Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag eine Herstellungserlaubnis in einem Kapitel VI der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechenden Verfahren. Die §§ 14, 15 und 17 sind entsprechend anzuwenden.
 
-(2) Auf das Ruhen oder den Widerruf der Herstellungserlaubnis nach Absatz 1 ist Artikel 133 Buchstabe c und d der Verordnung (EU) 2019/6 entsprechend anzuwenden.
+(2) Auf das Ruhen oder den Widerruf der Herstellungserlaubnis nach Absatz 1 ist Artikel 133 Buchstabe c und d der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
 (3) Einer Herstellungserlaubnis nach Absatz 1 bedarf, wer Folgendes gewerbs- oder berufsmäßig herstellt:
 
-1.
+1. Testsera oder Testantigene,
 
-2.
+2. Wirkstoffe, die menschlicher, tierischer oder mikrobieller Herkunft sind oder die auf gentechnischem Wege hergestellt werden, oder
 
-3.
+3. andere zur Tierarzneimittelherstellung bestimmte Stoffe menschlicher Herkunft.
 
 ### § 29 — Großhandelsvertriebserlaubnis
 
 (1) Die nach § 22 Absatz 1 zulassungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte sowie Testsera und Testantigene dürfen im Geltungsbereich dieses Gesetzes nur mit einer Großhandelsvertriebserlaubnis gehandelt werden.
 
-(2) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag eine Großhandelsvertriebserlaubnis entsprechend Artikel 99 der Verordnung (EU) 2019/6. Die Vorschriften des Kapitels VII Abschnitt 1 der Verordnung (EU) 2019/6 sind entsprechend anzuwenden. Die §§ 18 und 19 sind entsprechend anzuwenden.
+(2) Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag eine Großhandelsvertriebserlaubnis entsprechend Artikel 99 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022. Die Vorschriften des Kapitels VII Abschnitt 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sind entsprechend anzuwenden. Die §§ 18 und 19 sind entsprechend anzuwenden.
 
-(3) Auf das Ruhen oder den Widerruf der Großhandelsvertriebserlaubnis nach Absatz 1 ist Artikel 131 der Verordnung (EU) 2019/6 entsprechend anzuwenden.
+(3) Auf das Ruhen oder den Widerruf der Großhandelsvertriebserlaubnis nach Absatz 1 ist Artikel 131 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
 ### § 30 — Einzelhandel im Fernabsatz
 
-Auf den Einzelhandel mit nicht verschreibungspflichtigen Tierarzneimitteln und veterinärmedizintechnischen Produkten im Fernabsatz ist Artikel 104 Absatz 1, 5 und 6 Satz 2 der Verordnung (EU) 2019/6 entsprechend anzuwenden. Die nach § 24 Absatz 1 und 2 verschreibungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte dürfen im Einzelhandel nicht im Wege des Fernabsatzes gehandelt werden, es sei denn, dass dies durch Rechtsverordnung nach § 52 Absatz 1 Nummer 11 zugelassen ist.
+Auf den Einzelhandel mit nicht verschreibungspflichtigen Tierarzneimitteln und veterinärmedizintechnischen Produkten im Fernabsatz ist Artikel 104 Absatz 1, 5 und 6 Satz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden. Die nach § 24 Absatz 1 und 2 verschreibungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte dürfen im Einzelhandel nicht im Wege des Fernabsatzes gehandelt werden, es sei denn, dass dies durch Rechtsverordnung nach § 52 Absatz 1 Nummer 11 zugelassen ist.
 
 ### § 31 — Tierärztliche Verschreibungen
 
 (1) Die nach § 24 Absatz 1 und 2 verschreibungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte bedürfen der tierärztlichen Verschreibung.
 
-(2) Für den Inhalt der tierärztlichen Verschreibung ist Artikel 105 Absatz 5 Verordnung (EU) 2019/6 entsprechend anzuwenden.
+(2) Für den Inhalt der tierärztlichen Verschreibung ist Artikel 105 Absatz 5 Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
 ### § 32 — Buchführung
 
-Für Eigentümer und Halter von der Gewinnung von Lebensmitteln dienenden Tieren gelten die Buchführungspflichten nach Artikel 108 der Verordnung (EU) 2019/6 entsprechend.
+Für Eigentümer und Halter von der Gewinnung von Lebensmitteln dienenden Tieren gelten die Buchführungspflichten nach Artikel 108 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend.
 
 ### § 33 — Werbung
 
-Auf die Werbung für Tierarzneimittel nach § 3 Absatz 1 Nummer 2, und für veterinärmedizintechnische Produkte sind die Artikel 119 bis 121 der Verordnung (EU) 2019/6 anzuwenden.
+Auf die Werbung für Tierarzneimittel nach § 3 Absatz 1 Nummer 2, und für veterinärmedizintechnische Produkte sind die Artikel 119 bis 121 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 anzuwenden.
 
 ### § 34 — Pharmakovigilanz
 
-Für Tätigkeiten im Zusammenhang mit der Pharmakovigilanz zur Erkennung, zur Bewertung, zum Verständnis und zur Verhütung mutmaßlich unerwünschter Ereignisse oder anderer Probleme im Zusammenhang mit einem zugelassenen Tierarzneimittel oder veterinärmedizintechnischen Produkt ist Kapitel IV Abschnitt 5 der Verordnung (EU) 2019/6 entsprechend anzuwenden.
+Für Tätigkeiten im Zusammenhang mit der Pharmakovigilanz zur Erkennung, zur Bewertung, zum Verständnis und zur Verhütung mutmaßlich unerwünschter Ereignisse oder anderer Probleme im Zusammenhang mit einem zugelassenen Tierarzneimittel oder veterinärmedizintechnischen Produkt ist Kapitel IV Abschnitt 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
 ### § 35 — Überwachung
 
-Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tierarzneimittel und veterinärmedizintechnische Produkte ist Kapitel VIII der Verordnung (EU) 2019/6 entsprechend anzuwenden.
+Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tierarzneimittel und veterinärmedizintechnische Produkte ist Kapitel VIII der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend anzuwenden.
 
 ## Unterabschnitt 4: Vorschriften für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6
 
@@ -622,9 +638,9 @@ Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tier
 
 (2) Die in Absatz 1 genannten Tierarzneimittel dürfen von der Tierärztin oder dem Tierarzt für die in Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Tiere nur verschrieben werden, wenn
 
-1.
+1. außergewöhnliche Umstände vorliegen und
 
-2.
+2. kein immunologisches Tierarzneimittel für diese Zieltierart und dieses Anwendungsgebiet zugelassen ist.
 
 ### § 35b — Herstellungserlaubnis; Ruhen und Widerruf der Erlaubnis
 
@@ -634,19 +650,21 @@ Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tier
 
 (3) Für jede einzelne der folgenden Tätigkeiten ist eine Herstellungserlaubnis erforderlich:
 
-1.
+1. die Herstellung von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder
 
-2.
+2. die Beteiligung an der Herstellung oder der Endbearbeitung eines solchen Tierarzneimittels, insbesondere auch für die Beteiligung an der Verarbeitung, Zusammenfügung, Verpackung oder Neuverpackung, Kennzeichnung oder Neukennzeichnung, Lagerung, Sterilisierung, Untersuchung oder Freigabe des Tierarzneimittels für die Anwendung.
 
-(4) Die Erlaubnis nach Absatz 1 ist zu erteilen, wenn Hinsichtlich der in Satz 1 Nummer 1 geforderten Sachkunde gilt Artikel 97 Absatz 2 und 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend.
+(4) Die Erlaubnis nach Absatz 1 ist zu erteilen, wenn
 
-1.
+1. eine verantwortliche Person benannt wurde, unter deren Leitung inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 hergestellt werden sollen, die die erforderliche Zuverlässigkeit und Sachkunde besitzt,
 
-2.
+2. eine Produktionsstätte benannt wird, in der geeignete Räume und Einrichtungen für die beabsichtigte Herstellung, Untersuchung und Lagerung vorhanden sind,
 
-3.
+3. mindestens eine Inspektion der Produktionsstätte erfolgt ist und
 
-4.
+4. im Ergebnis der Inspektion nach Nummer 3 das Zertifikat nach Artikel 94 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 ausgestellt wurde.
+
+Hinsichtlich der in Satz 1 Nummer 1 geforderten Sachkunde gilt Artikel 97 Absatz 2 und 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend.
 
 (5) Die Erlaubnis nach Absatz 1 wird von der zuständigen Behörde des Landes, in dem die Betriebsstätte liegt, im Benehmen mit der zuständigen Bundesoberbehörde erteilt. Die §§ 15 und 17 sind entsprechend anzuwenden.
 
@@ -656,11 +674,11 @@ Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tier
 
 (1) Wer als Herstellerin oder Hersteller ein inaktiviertes immunologisches Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 aufgrund einer tierärztlichen Anforderung abgibt, hat dies der zuständigen Behörde nach Maßgabe des Satzes 2 einmal jährlich anzuzeigen. Die Anzeige umfasst die Mitteilung
 
-1.
+1. des betreffenden Seuchenerregers nach Artikel 4 Nummer 17 der Verordnung (EU) 2016/429 in der Fassung vom 25. Juli 2018,
 
-2.
+2. der insgesamt hergestellten Menge,
 
-3.
+3. der Anzahl der hergestellten Chargen sowie deren Größe.
 
 (2) Die zuständige Behörde teilt der zuständigen Bundesoberbehörde die Herstellerin oder den Hersteller sowie die von dieser oder diesem jeweils übermittelten Angaben nach Absatz 1 Satz 2 Nummer 1 bis 3 einmal jährlich mit.
 
@@ -668,7 +686,7 @@ Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tier
 
 (1) Die Einfuhr von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 ist verboten.
 
-(2) Für die Ausfuhr von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 gilt Artikel 88 Absatz 1 Buchstabe a und b der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend. Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag die Erlaubnis in einem Kapitel VI der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechenden Verfahren. Die §§ 15 und 17 sind entsprechend anzuwenden.
+(2) Für die Ausfuhr von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 gilt Artikel 88 Absatz 1 Buchstabe a und b der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechend. Die zuständige Behörde des Landes, in dem die Betriebsstätte liegt oder liegen soll, erteilt auf Antrag die Erlaubnis in einem Kapitel VI der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 entsprechenden Verfahren. Die §§ 15 und 17 sind entsprechend anzuwenden.
 
 (3) Das innergemeinschaftliche Verbringen sowie der Empfang von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 ist nur durch Tierärztinnen und Tierärzte zulässig, die diese Tierarzneimittel zur Behandlung von Tieren im Sinne des Artikels 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 angefordert haben. § 35c Absatz 1 und 2 gilt für die behandelnde Tierärztin oder den behandelnden Tierarzt, die oder der inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 empfängt, entsprechend.
 
@@ -676,27 +694,27 @@ Für die Überwachung der Einhaltung der Vorschriften dieses Gesetzes über Tier
 
 (1) Die Herstellerin oder der Hersteller hat die Primärverpackung und, soweit vorhanden, die äußere Umhüllung eines inaktivierten immunologischen Tierarzneimittels nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 bei der Bereitstellung auf dem Markt wie folgt zu kennzeichnen:
 
-1.
+1. mit dem Hinweis „autogener Impfstoff für Tiere“,
 
-2.
+2. mit den Angaben zur qualitativen und quantitativen Zusammensetzung des Wirkstoffs oder der Wirkstoffe, der Hilfsstoffe und sonstigen Bestandteile unter Angabe ihres gebräuchlichen Namens oder ihrer chemischen Beschreibung, je Einheit oder Darreichungsform, bezogen auf ein bestimmtes Volumen oder Gewicht,
 
-3.
+3. mit der Zieltierart,
 
-4.
+4. mit dem Namen oder der Firma und der Anschrift der Herstellerin oder des Herstellers,
 
-5.
+5. mit der Art der Aufbewahrung, gegebenenfalls besondere Lagerungshinweise,
 
-6.
+6. gegebenenfalls mit der empfohlenen Wartezeit, auch wenn dieser Zeitraum gleich null ist, und
 
-7.
+7. mit dem Verfalldatum, berechnet als der Tag nach Ablauf von maximal sechs Monaten seit der Abfüllung.
 
 (2) Die Herstellerin oder der Hersteller hat für jedes inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 bei der Bereitstellung auf dem Markt eine Packungsbeilage nach Satz 2 zur Verfügung zu stellen. Diese Packungsbeilage hat zusätzlich zu den Angaben nach Absatz 1 mindestens die folgenden Angaben zu enthalten:
 
-1.
+1. Dosierung, Verabreichungsart und den Verabreichungsweg sowie erforderlichenfalls Hinweise für die richtige Verabreichung,
 
-2.
+2. Gegenanzeigen, Wechselwirkungen und Nebenwirkungen sowie
 
-3.
+3. gegebenenfalls weitere Angaben und sonstige Warnhinweise.
 
 ### § 35f — Abgabe
 
@@ -704,29 +722,31 @@ Ein inaktiviertes immunologisches Tierarzneimittel nach Artikel 2 Absatz 3 der V
 
 ### § 35g — Wartezeit
 
-Die behandelnde Tierärztin oder der behandelnde Tierarzt hat bei der Festlegung der Wartezeit nach Artikel 105 Absatz 5 Buchstabe j der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 für ein inaktiviertes immunologisches Tierarzneimittel nach Artikel 2 Absatz 3 in Verbindung mit Artikel 106 Absatz 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zur Anwendung bei Tieren, die der Gewinnung von Lebensmitteln dienen, Folgendes zu berücksichtigen: Die behandelnde Tierärztin oder der behandelnde Tierarzt hat über die Ermittlung der Wartezeit Aufzeichnungen zu machen.
+Die behandelnde Tierärztin oder der behandelnde Tierarzt hat bei der Festlegung der Wartezeit nach Artikel 105 Absatz 5 Buchstabe j der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 für ein inaktiviertes immunologisches Tierarzneimittel nach Artikel 2 Absatz 3 in Verbindung mit Artikel 106 Absatz 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zur Anwendung bei Tieren, die der Gewinnung von Lebensmitteln dienen, Folgendes zu berücksichtigen:
 
-1.
+1. die nach § 35e Absatz 1 Nummer 6 empfohlene Wartezeit und
 
-2.
+2. die Rückstandshöchstwerte nach der Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 in der Fassung vom 24. September 2025.
+
+Die behandelnde Tierärztin oder der behandelnde Tierarzt hat über die Ermittlung der Wartezeit Aufzeichnungen zu machen.
 
 ### § 35h — Verordnungsermächtigungen für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6
 
 (1) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Vorschriften zu erlassen über
 
-1.
+1. das Verfahren zur Erteilung der Herstellungserlaubnis sowie über das Verfahren bei deren Ruhen, Widerruf oder Änderung (§ 35b),
 
-2.
+2. das innergemeinschaftliche Verbringen (§ 35d), es erforderlichenfalls zu verbieten oder von der Erteilung einer Genehmigung abhängig zu machen,
 
-3.
+3. das Verfahren der Anzeige (§ 35c) und
 
-4.
+4. weitere Einzelheiten der Kennzeichnung der Verpackung (§ 35e) und Einzelheiten der Verpackung.
 
 (2) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ermächtigt, zur Sicherung der erforderlichen Qualität von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften zu erlassen über
 
-1.
+1. die Herstellung, die Verpackung und die Abgabe sowie
 
-2.
+2. die Kennzeichnung der Verpackung und die Packungsbeilage sowie über die Verwendung, Beschaffenheit und Kennzeichnung bestimmter Behältnisse.
 
 ## Unterabschnitt 1: Information der Öffentlichkeit, Verbote
 
@@ -734,25 +754,25 @@ Die behandelnde Tierärztin oder der behandelnde Tierarzt hat bei der Festlegung
 
 (1) Die zuständige Bundesoberbehörde hat im Bundesanzeiger Folgendes bekannt zu machen:
 
-1.
+1. die Erteilung von Zulassungen,
 
-2.
+2. die Einstufung von Tierarzneimitteln,
 
-3.
+3. die Kategorisierung von Tierarzneimitteln,
 
-4.
+4. das Ruhen oder den Widerruf einer Zulassung,
 
-5.
+5. die Änderung der Bezeichnung eines Tierarzneimittels,
 
-6.
+6. den Zeitraum der Verlängerung einer Schutzfrist,
 
-7.
+7. Informationen über das Zurückziehen eines Zulassungsantrags,
 
-8.
+8. die Erteilung von Registrierungen homöopathischer Tierarzneimittel,
 
-9.
+9. die Erteilung oder die Änderung von Freistellungen von Tierarzneimitteln und
 
-10.
+10. den von der Inhaberin oder dem Inhaber der Zulassung erklärten Verzicht auf den Inhalt der Zulassung.
 
 (2) Änderungen von Erteilungen nach Absatz 1 Nummer 1 und 8 sind über die allgemein zugänglichen Datenbanken nach § 68 Absatz 4 unverzüglich zu veröffentlichen.
 
@@ -768,17 +788,17 @@ Die behandelnde Tierärztin oder der behandelnde Tierarzt hat bei der Festlegung
 
 (1) Es ist verboten, ein Tierarzneimittel, einen Wirkstoff oder ein veterinärmedizintechnisches Produkt herzustellen oder auf dem Markt bereitzustellen, das oder der
 
-1.
+1. durch Abweichung von den anerkannten pharmazeutischen Regeln in seiner Qualität nicht unerheblich gemindert ist oder
 
-2.
+2. mit einer irreführenden Kennzeichnung oder Aufmachung versehen ist.
 
 (2) Eine Irreführung liegt insbesondere dann vor, wenn
 
-1.
+1. einem Tierarzneimittel eine therapeutische Wirksamkeit oder eine Wirkung oder einem Wirkstoff eine Aktivität zugeschrieben wird, die es oder er nicht hat,
 
-2.
+2. fälschlicherweise der Eindruck erweckt wird, dass ein Erfolg mit Sicherheit erwartet werden kann oder nach bestimmungsgemäßem oder längerem Gebrauch keine schädlichen Wirkungen eintreten, oder
 
-3.
+3. zur Täuschung über die Qualität geeignete Bezeichnungen, Angaben oder Aufmachungen verwendet werden, die für die Gesamtbewertung des Tierarzneimittels, des veterinärmedizintechnischen Produkts oder des Wirkstoffs mitbestimmend sind.
 
 (3) Es ist verboten, gefälschte Tierarzneimittel, gefälschte Wirkstoffe, die als Ausgangsstoffe für Tierarzneimittel verwendet werden, oder gefälschte veterinärmedizintechnische Produkte herzustellen oder auf dem Markt bereitzustellen.
 
@@ -786,29 +806,31 @@ Die behandelnde Tierärztin oder der behandelnde Tierarzt hat bei der Festlegung
 
 ### § 39 — Verbot der Anwendung
 
-(1) Es ist verboten, ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt entgegen den Zulassungsbedingungen anzuwenden. Dies gilt nicht, wenn das Tierarzneimittel nach den Artikeln 112 bis 114 der Verordnung (EU) 2019/6 vom Tierarzt selbst oder auf Grund einer tierärztlichen Behandlungsanweisung angewendet wird.
+(1) Es ist verboten, ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt entgegen den Zulassungsbedingungen anzuwenden. Dies gilt nicht, wenn das Tierarzneimittel nach den Artikeln 112 bis 114 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 vom Tierarzt selbst oder auf Grund einer tierärztlichen Behandlungsanweisung angewendet wird.
 
 (2) Es ist verboten, ein nach § 4 Absatz 1 freigestelltes Tierarzneimittel bei nicht in § 4 Absatz 1 Nummer 1 Buchstabe a genannten Tierarten anzuwenden.
 
 (3) Es ist verboten, ein im Sinne von § 37 Absatz 3 bedenkliches Tierarzneimittel oder veterinärmedizintechnisches Produkt, das keiner Zulassung oder Registrierung bedarf, bei Tieren anzuwenden.
 
-(4) Vorbehaltlich des Satzes 2 ist es verboten, Stoffe oder Stoffzusammenstellungen bei Tieren anzuwenden oder Tieren zu verabreichen, um Satz 1 gilt nicht, wenn der Stoff oder die Stoffzusammenstellung
+(4) Vorbehaltlich des Satzes 2 ist es verboten, Stoffe oder Stoffzusammenstellungen bei Tieren anzuwenden oder Tieren zu verabreichen, um
 
-1.
+1. Tierkrankheiten zu heilen oder zu verhüten,
 
-2.
+2. die physiologischen Funktionen durch eine pharmakologische, immunologische oder metabolische Wirkung wiederherzustellen, zu korrigieren oder zu beeinflussen,
 
-3.
+3. eine medizinische Diagnose zu erstellen oder
 
-4.
+4. die Tötung durch das Einschläfern eines Tieres durchzuführen.
 
-1.
+Satz 1 gilt nicht, wenn der Stoff oder die Stoffzusammenstellung
 
-2.
+1. als Tierarzneimittel oder Arzneimittel zugelassen oder registriert ist,
 
-3.
+2. als Tierarzneimittel nach § 4 Absatz 1 von der Zulassung freigestellt ist,
 
-4.
+3. als inaktiviertes immunologisches Tierarzneimittel nach § 35b hergestellt wurde oder
+
+4. in einem Tierarzneimittel enthalten ist, das in einem Betrieb hergestellt wurde, der der allgemeinen Anzeigepflicht nach § 79 Absatz 1 unterliegt.
 
 (5) Es ist verboten, einem der Gewinnung von Lebensmitteln dienenden Tier pharmakologisch wirksame Stoffe zu verabreichen, wenn diese Stoffe in Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010 in der Fassung vom 24. September 2025 aufgeführt sind.
 
@@ -832,35 +854,39 @@ Die behandelnde Tierärztin oder der behandelnde Tierarzt hat bei der Festlegung
 
 ### § 42 — Grundsatz
 
-Ein nach Artikel 34 Absatz 1 oder 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach § 24 Absatz 1 oder 2 oder § 35a verschreibungspflichtiges Tierarzneimittel oder veterinärmedizintechnisches Produkt darf im Geltungsbereich dieses Gesetzes nur gemäß den Festlegungen der tierärztlichen Verschreibung abgegeben werden.
+Ein nach Artikel 34 Absatz 1 oder 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach § 24 Absatz 1 oder 2 oder § 35a verschreibungspflichtiges Tierarzneimittel oder veterinärmedizintechnisches Produkt darf im Geltungsbereich dieses Gesetzes nur gemäß den Festlegungen der tierärztlichen Verschreibung abgegeben werden.
 
 ### § 43 — Apothekenpflicht
 
-Ein nach § 41 Absatz 1 als apothekenpflichtig kategorisiertes Tierarzneimittel oder veterinärmedizintechnisches Produkt darf im Geltungsbereich dieses Gesetzes im Einzelhandel nur durch Apotheken auf dem Markt bereitgestellt werden; das Nähere regelt das Apothekengesetz. Satz 1 gilt nicht für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
+Ein nach § 41 Absatz 1 als apothekenpflichtig kategorisiertes Tierarzneimittel oder veterinärmedizintechnisches Produkt darf im Geltungsbereich dieses Gesetzes im Einzelhandel nur durch Apotheken auf dem Markt bereitgestellt werden; das Nähere regelt das Apothekengesetz. Satz 1 gilt nicht für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
 ### § 44 — Tierärztliches Dispensierrecht
 
-(1) Abweichend von § 43 darf eine Tierärztin oder ein Tierarzt im Rahmen des Betriebes einer tierärztlichen Hausapotheke ein als apothekenpflichtig kategorisiertes Tierarzneimittel oder veterinärmedizintechnisches Produkt im Geltungsbereich dieses Gesetzes im Einzelhandel auf dem Markt bereitstellen. Satz 1 gilt auch für nach § 49 Absatz 1 Nummer 2 durch die Tierärztin oder den Tierarzt bezogene Arzneimittel im Sinne von § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes und für nach § 35f bezogene inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022. Die Einzelhandelstätigkeit nach Satz 1 umfasst Abweichend von Satz 3 umfasst die Einzelhandelstätigkeit nach Satz 1 nicht die Abgabe von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 durch eine Tierärztin oder einen Tierarzt an Hofmischerinnen und Hofmischer.
+(1) Abweichend von § 43 darf eine Tierärztin oder ein Tierarzt im Rahmen des Betriebes einer tierärztlichen Hausapotheke ein als apothekenpflichtig kategorisiertes Tierarzneimittel oder veterinärmedizintechnisches Produkt im Geltungsbereich dieses Gesetzes im Einzelhandel auf dem Markt bereitstellen. Satz 1 gilt auch für nach § 49 Absatz 1 Nummer 2 durch die Tierärztin oder den Tierarzt bezogene Arzneimittel im Sinne von § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes und für nach § 35f bezogene inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022. Die Einzelhandelstätigkeit nach Satz 1 umfasst
 
-1.
+1. die Abgabe durch eine Tierärztin oder einen Tierarzt an Halterinnen und Halter der von ihr oder ihm behandelten Tiere,
 
-2.
+2. das Vorrätighalten zu dem Zweck nach Nummer 1,
 
-3.
+3. die Abgabe durch eine Tierärztin oder einen Tierarzt an Halterinnen und Halter der von ihr oder ihm behandelten Tiere zur Durchführung tierärztlich gebotener und tierärztlich kontrollierter krankheitsvorbeugender Maßnahmen bei Tieren sowie
 
-4.
+4. die Abgabe durch eine Tierärztin oder einen Tierarzt an Hofmischerinnen und Hofmischer nach Artikel 3 Absatz 2 Buchstabe g der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018 zum Zweck der Herstellung von Arzneifuttermitteln oder Zwischenerzeugnissen im Sinne der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018 für die von ihnen behandelten Tiere; dies gilt nur dann, wenn ein Tierarzneimittel für diesen Zweck zugelassen ist.
+
+Abweichend von Satz 3 umfasst die Einzelhandelstätigkeit nach Satz 1 nicht die Abgabe von inaktivierten immunologischen Tierarzneimitteln nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 durch eine Tierärztin oder einen Tierarzt an Hofmischerinnen und Hofmischer.
 
 (2) Der Umfang der Abgabe darf den auf Grund der tierärztlichen Indikation festgestellten Bedarf nicht überschreiten. Mit der Abgabe ist der Tierhalterin oder dem Tierhalter unverzüglich eine schriftliche oder elektronische Anweisung über Art, Zeitpunkt und Dauer der Anwendung (tierärztliche Behandlungsanweisung) auszuhändigen.
 
-(3) Die Abgabe eines verschreibungspflichtigen Tierarzneimittels oder veterinärmedizintechnischen Produkts zur Anwendung bei Tieren, die der Gewinnung von Lebensmitteln dienen, darf nur erfolgen, wenn Satz 1 gilt nicht für immunologische Tierarzneimittel, einschließlich inaktivierter immunologischer Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
+(3) Die Abgabe eines verschreibungspflichtigen Tierarzneimittels oder veterinärmedizintechnischen Produkts zur Anwendung bei Tieren, die der Gewinnung von Lebensmitteln dienen, darf nur erfolgen, wenn
 
-1.
+1. die abgegebene Menge bestimmt ist zur Anwendung innerhalb der auf die Abgabe folgenden
 
-a)
+a) sieben Tage für den Fall, dass das Tierarzneimittel oder veterinärmedizintechnische Produkt antimikrobiell wirksame Stoffe enthält und nach den Zulassungsbedingungen nicht ausschließlich zur lokalen Anwendung vorgesehen ist, oder
 
-b)
+b) 31 Tage in allen anderen Fällen als denen nach Buchstabe a und
 
-2.
+2. die Zulassungsbedingungen nicht eine längere Anwendungsdauer als die nach Nummer 1 vorsehen.
+
+Satz 1 gilt nicht für immunologische Tierarzneimittel, einschließlich inaktivierter immunologischer Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
 (4) Ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt darf im Rahmen der Übergabe einer tierärztlichen Praxis an die Person abgegeben werden, die in die Rechtsstellung eingetreten ist und die die tierärztliche Hausapotheke weiter betreibt.
 
@@ -870,9 +896,9 @@ b)
 
 (2) Apotheken dürfen im Geltungsbereich dieses Gesetzes und unter Beachtung der Vorgaben des Apothekengesetzes im Wege des Versandes auf dem Markt bereitstellen:
 
-1.
+1. verschreibungspflichtige veterinärmedizintechnische Produkte und
 
-2.
+2. verschreibungspflichtige Tierarzneimittel, welche ausschließlich zur Anwendung bei Tieren zugelassen sind, die nicht der Gewinnung von Lebensmitteln dienen, wenn der Apotheke eine behördliche Erlaubnis zum Versand erteilt worden ist.
 
 (3) Im Rahmen des Betriebs einer tierärztlichen Hausapotheke darf die Tierärztin oder der Tierarzt im Einzelfall verschreibungspflichtige Tierarzneimittel und verschreibungspflichtige veterinärmedizintechnische Produkte im Geltungsbereich dieses Gesetzes an die Halterin oder den Halter der von der Tierärztin oder dem Tierarzt behandelten Tiere, die nicht der Gewinnung von Lebensmitteln dienen, durch Transportdienstleister versenden. Der Versand ist auf die Menge beschränkt, die erforderlich ist für eine kurzfristige Weiterbehandlung.
 
@@ -880,71 +906,73 @@ b)
 
 (5) Die Tierärztin oder der Tierarzt hat sicherzustellen, dass
 
-1.
+1. ein geeigneter Transportdienstleister ausgewählt wird,
 
-2.
+2. der Transport und die Lieferung des Tierarzneimittels wie vom Hersteller oder auf der äußeren Umhüllung angegeben und unter den hierfür in der Zulassung des Tierarzneimittels festgelegten Bedingungen erfolgt,
 
-3.
+3. das Tierarzneimittel so verpackt, transportiert und ausgeliefert wird, dass seine Qualität und Wirksamkeit erhalten bleibt, insbesondere ist dafür zu sorgen, dass die für das Tierarzneimittel geltenden Temperaturanforderungen während des Transports bis zur Abgabe an den Empfänger eingehalten werden; die Einhaltung muss bei besonders temperaturempfindlichen Tierarzneimitteln durch mitgeführte Temperaturkontrollen durch den Transportdienstleister valide nachgewiesen werden können, und
 
-4.
+4. durch den Transportdienstleister ein System zur Sendungsverfolgung unterhalten wird.
 
 ### § 45 — Weitere Vorschriften zur Abgabe; Verordnungsermächtigung
 
-(1) Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis dürfen Tierarzneimittel, deren Abgabe durch Apotheken oder tierärztliche Hausapotheken vorgesehen ist, im Geltungsbereich dieses Gesetzes außer an Apotheken oder tierärztliche Hausapotheken nur abgeben an Satz 1 Nummer 1 bis 6 gilt für veterinärmedizintechnische Produkte, deren Abgabe durch Apotheken oder tierärztliche Hausapotheken vorgesehen ist, entsprechend. Satz 1 gilt nicht für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
+(1) Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis dürfen Tierarzneimittel, deren Abgabe durch Apotheken oder tierärztliche Hausapotheken vorgesehen ist, im Geltungsbereich dieses Gesetzes außer an Apotheken oder tierärztliche Hausapotheken nur abgeben an
 
-1.
+1. Herstellerinnen und Hersteller sowie andere Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis,
 
-2.
+2. nach der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018 zugelassene Futtermittelunternehmer zum Zwecke der Herstellung von Arzneifuttermitteln oder Zwischenerzeugnissen im Sinne dieser Verordnung, wenn die Tierarzneimittel für diesen Zweck zugelassen sind; ausgenommen hiervon sind mobile Mischerinnen und Mischer sowie Hofmischerinnen und Hofmischer nach der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018,
 
-3.
+3. Veterinärbehörden, soweit es sich um Tierarzneimittel handelt, die zur Durchführung öffentlich-rechtlicher Maßnahmen bestimmt sind,
 
-4.
+4. die auf einer gesetzlichen Grundlage eingerichteten oder im Benehmen mit dem Bundesministerium für Landwirtschaft, Ernährung und Heimat von der zuständigen Behörde anerkannten zentralen Beschaffungsstellen für Tierarzneimittel,
 
-5.
+5. Hochschulen, soweit es sich um Zwecke der Ausbildung von Studierenden der Pharmazie oder der Veterinärmedizin handelt,
 
-6.
+6. staatlich anerkannte Lehranstalten für veterinärmedizinisch-technische Assistentinnen und Assistenten oder pharmazeutisch-technische Assistentinnen und Assistenten, soweit es sich um Zwecke der Ausbildung handelt,
 
-7.
+7. Einrichtungen von Forschung und Wissenschaft, sofern diesen Einrichtungen eine Erlaubnis nach § 3 des Betäubungsmittelgesetzes erteilt worden ist, die zum Erwerb des betreffenden Tierarzneimittels berechtigt.
+
+Satz 1 Nummer 1 bis 6 gilt für veterinärmedizintechnische Produkte, deren Abgabe durch Apotheken oder tierärztliche Hausapotheken vorgesehen ist, entsprechend. Satz 1 gilt nicht für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022.
 
 (2) Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis dürfen Tierarzneimittel und veterinärmedizintechnische Produkte erst abgeben an
 
-1.
+1. die in Absatz 1 Nummer 2 bezeichneten Empfänger, wenn diese ihnen einen Nachweis der Zulassung nach Artikel 13 Absatz 1 der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018 vorgelegt haben, und
 
-2.
+2. die in Absatz 1 Nummer 4 bis 6 bezeichneten Empfänger, wenn diese ihnen einen Nachweis der zuständigen Behörde über die Anzeige nach § 79 vorgelegt haben.
 
 (3) Die zentralen Beschaffungsstellen nach Absatz 1 Satz 1 Nummer 4 werden durch die zuständige Behörde des Landes, in dem die Beschaffungsstelle liegt oder liegen soll, nur anerkannt, wenn nachgewiesen wird, dass sie unter fachlicher Leitung einer Tierärztin oder eines Tierarztes stehen und geeignete Räume und Einrichtungen zur Prüfung, Kontrolle und Lagerung der Tierarzneimittel und der veterinärmedizintechnischen Produkte vorhanden sind.
 
-(4) Tierarzneimittel, die zur Durchführung tierseuchenrechtlicher Maßnahmen bestimmt und nicht nach Artikel 34 Absatz 1 oder 2 der Verordnung (EU) 2019/6 oder nach § 24 Absatz 1 oder 2 verschreibungspflichtig sind, dürfen in der jeweils erforderlichen Menge durch die Veterinärbehörden nach Absatz 1 Satz 1 Nummer 3 an Tierhalterinnen und Tierhalter abgegeben werden. Mit der Abgabe ist der Tierhalterin oder dem Tierhalter eine schriftliche oder elektronische Anweisung über Art, Zeitpunkt und Dauer der Anwendung auszuhändigen.
+(4) Tierarzneimittel, die zur Durchführung tierseuchenrechtlicher Maßnahmen bestimmt und nicht nach Artikel 34 Absatz 1 oder 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach § 24 Absatz 1 oder 2 verschreibungspflichtig sind, dürfen in der jeweils erforderlichen Menge durch die Veterinärbehörden nach Absatz 1 Satz 1 Nummer 3 an Tierhalterinnen und Tierhalter abgegeben werden. Mit der Abgabe ist der Tierhalterin oder dem Tierhalter eine schriftliche oder elektronische Anweisung über Art, Zeitpunkt und Dauer der Anwendung auszuhändigen.
 
 (5) Die in Absatz 1 Satz 1 Nummer 4 bis 7 bezeichneten Empfänger dürfen die Tierarzneimittel nur für den Bedarf im Rahmen der Erfüllung ihrer Aufgaben beziehen.
 
 (6) Herstellerinnen, Hersteller sowie Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis haben bis zum 31. März jedes Kalenderjahres nach Maßgabe einer Rechtsverordnung nach Absatz 7 der zuständigen Bundesoberbehörde elektronisch mitzuteilen:
 
-1.
+1. im Fall der in Nummer 1 und Nummer 2 Absatz 5 und Absatz 7 bis 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 aufgeführten antibiotisch wirksamen Tierarzneimittel die Art und Menge der von ihnen im vorangegangenen Kalenderjahr jeweils an folgende Empfänger abgegebenen Tierarzneimittel:
 
-a)
+a) tierärztliche Hausapotheken,
 
-b)
+b) Apotheken und
 
-c)
+c) die in Absatz 1 Nummer 2 bis 6 bezeichneten Empfänger,
 
-2.
+2. im Fall von Tierarzneimitteln, die die in den nachfolgenden Vorschriften genannten Stoffe enthalten, die Art und Menge der von ihnen im vorangegangenen Kalenderjahr an Tierärztinnen und Tierärzte abgegebenen Tierarzneimittel:
 
-a)
+a) Tabelle 2 des Anhangs der Verordnung (EU) Nr. 37/2010 in der Fassung vom 24. September 2025 oder
 
-b)
+b) Anlagen der Verordnung über Stoffe mit pharmakologischer Wirkung in der Fassung der Bekanntmachung vom 8. Juli 2009 (BGBl. I S. 1768).
 
 (7) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1.
+1. Näheres über Inhalt und Form der Mitteilungen nach Absatz 6 zu regeln und
 
-2.
+2. vorzuschreiben, dass
 
-a)
+a) in den Mitteilungen die Zulassungsnummer des jeweils abgegebenen Arzneimittels anzugeben ist und
 
-b)
+b) die Mitteilung der Menge des abgegebenen Arzneimittels nach den ersten beiden Ziffern der Postleitzahl der Anschrift der Tierärztinnen und Tierärzte aufzuschlüsseln ist.
 
-(8) Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis dürfen nach § 40 Absatz 1 frei verkäufliche Tierarzneimittel und veterinärmedizintechnische Produkte im Geltungsbereich dieses Gesetzes an Einzelhändlerinnen und Einzelhändler abgeben, sofern diese die erforderliche Sachkenntnis besitzen. Die erforderliche Sachkenntnis besitzt, wer Kenntnisse und Fertigkeiten über das ordnungsgemäße Abfüllen, Abpacken, Kennzeichnen, Lagern und Bereitstellen von freiverkäuflichen Tierarzneimitteln und veterinärmedizintechnischen Produkten sowie Kenntnisse über die für diese Tierarzneimittel und veterinärmedizintechnischen Produkte geltenden Vorschriften nachweist. Satz 1 gilt entsprechend für Herstellerinnen und Hersteller für die von ihnen hergestellten Tierarzneimittel und veterinärmedizintechnischen Produkte. Der Nachweis der Sachkenntnis ist nicht erforderlich bei nach § 4 freigestellten Tierarzneimitteln.
+(8) Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis dürfen nach § 40 Absatz 1 frei verkäufliche Tierarzneimittel und veterinärmedizintechnische Produkte im Geltungsbereich dieses Gesetzes an Einzelhändlerinnen und Einzelhändler abgeben, sofern diese die erforderliche Sachkenntnis besitzen. Die erforderliche Sachkenntnis besitzt, wer Kenntnisse und Fertigkeiten über das ordnungsgemäße Abfüllen, Abpacken, Kennzeichnen, Lagern und Bereitstellen von freiverkäuflichen Tierarzneimitteln und veterinärmedizintechnischen Produkten sowie Kenntnisse über die für diese Tierarzneimittel und veterinärmedizintechnischen Produkte geltenden Vorschriften nachweist. Satz 1 gilt entsprechend für Herstellerinnen und Hersteller für die von ihnen hergestellten Tierarzneimittel und veterinärmedizintechnischen Produkte. Der Nachweis der Sachkenntnis ist nicht erforderlich bei nach § 4 freigestellten Tierarzneimitteln.
 
 (9) Die Absätze 1, 2 und 5 gelten für Herstellerinnen und Hersteller von Tierarzneimitteln und veterinärmedizintechnischen Produkten entsprechend, soweit sie für das betreffende Tierarzneimittel oder das betreffende veterinärmedizintechnische Produkt eine Herstellungserlaubnis innehaben.
 
@@ -956,11 +984,11 @@ b)
 
 (1) Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis dürfen ein Muster eines Tierarzneimittels oder eines veterinärmedizintechnischen Produkts nur abgeben an
 
-1.
+1. eine Tierärztin oder einen Tierarzt in der kleinsten Packungsgröße und pro Jahr jeweils nicht mehr als zwei Muster oder
 
-2.
+2. Hochschulen, soweit es sich um Zwecke der Ausbildung der Studierenden der Pharmazie und der Veterinärmedizin handelt, in einem dem Zweck der Ausbildung angemessenen Umfang.
 
-(2) Ein Muster eines Tierarzneimittels oder eines veterinärmedizintechnischen Produkts darf an Personen und Hochschulen nach Absatz 1 nur auf eine schriftliche oder elektronische Anforderung abgegeben werden. Mit den Mustern ist die Fachinformation nach Artikel 35 der Verordnung (EU) 2019/6 oder nach § 27 zu übersenden, soweit eine Fachinformation vorgeschrieben ist. Über die empfangende Person eines Musters sowie über Art, Umfang und Zeitpunkt der Abgabe des Musters sind für jede Person gesondert Nachweise zu führen. Die Nachweise nach Satz 2 sind auf Verlangen der zuständigen Behörde vorzulegen.
+(2) Ein Muster eines Tierarzneimittels oder eines veterinärmedizintechnischen Produkts darf an Personen und Hochschulen nach Absatz 1 nur auf eine schriftliche oder elektronische Anforderung abgegeben werden. Mit den Mustern ist die Fachinformation nach Artikel 35 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach § 27 zu übersenden, soweit eine Fachinformation vorgeschrieben ist. Über die empfangende Person eines Musters sowie über Art, Umfang und Zeitpunkt der Abgabe des Musters sind für jede Person gesondert Nachweise zu führen. Die Nachweise nach Satz 2 sind auf Verlangen der zuständigen Behörde vorzulegen.
 
 (3) Ein Muster darf keine Stoffe oder Zubereitungen im Sinne von § 2 Absatz 1 Nummer 1 und 2 des Betäubungsmittelgesetzes enthalten, die in Anlage II oder III des Betäubungsmittelgesetzes aufgeführt sind.
 
@@ -978,25 +1006,29 @@ b)
 
 (2) Tierhalterinnen und Tierhalter dürfen Stoffe oder Zubereitungen nach Absatz 1 nur erwerben oder lagern, wenn sie von einer Tierärztin oder einem Tierarzt als Tierarzneimittel oder Arzneimittel verschrieben oder durch eine Tierärztin oder einen Tierarzt als solches abgegeben worden sind.
 
-(3) Personen, Betriebe und Einrichtungen, die nicht § 45 Absatz 1 unterfallen, dürfen Stoffe oder Zubereitungen aus Stoffen nicht erwerben, lagern, verpacken oder auf dem Markt bereitstellen, die Satz 1 gilt nicht, wenn die Stoffe oder Zubereitungen für einen anderen Zweck als zur Anwendung bei Tieren bestimmt sind.
+(3) Personen, Betriebe und Einrichtungen, die nicht § 45 Absatz 1 unterfallen, dürfen Stoffe oder Zubereitungen aus Stoffen nicht erwerben, lagern, verpacken oder auf dem Markt bereitstellen, die
 
-1.
+1. in Tierarzneimitteln, die nach den Vorschriften der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder den Vorschriften dieses Gesetzes verschreibungspflichtig sind, enthalten sind oder
 
-2.
+2. durch Rechtsverordnung nach § 48 Absatz 2 des Arzneimittelgesetzes bestimmt sind.
 
-(4) Personen, Betriebe und Einrichtungen haben Nachweise über den Bezug oder die Abgabe von Stoffen oder Zubereitungen aus Stoffen zu führen, aus denen sich der Vorlieferant oder der Empfänger sowie die jeweils erhaltene oder abgegebene Menge ergeben, wenn Die Nachweise nach Satz 1 sind mindestens drei Jahre aufzubewahren und auf Verlangen der zuständigen Behörde vorzulegen. Die Nachweise nach Satz 1 sind chronologisch unter Angabe der Vorlieferantin oder des Vorlieferanten und der Empfängerin oder des Empfängers zu führen, soweit es sich um Stoffe oder Zubereitungen aus Stoffen mit thyreostatischer, östrogener, androgener oder gestagener Wirkung und um ß-Agonisten mit anaboler Wirkung handelt. Die Führung der Nachweise nach Satz 3 umfasst
+Satz 1 gilt nicht, wenn die Stoffe oder Zubereitungen für einen anderen Zweck als zur Anwendung bei Tieren bestimmt sind.
 
-1.
+(4) Personen, Betriebe und Einrichtungen haben Nachweise über den Bezug oder die Abgabe von Stoffen oder Zubereitungen aus Stoffen zu führen, aus denen sich der Vorlieferant oder der Empfänger sowie die jeweils erhaltene oder abgegebene Menge ergeben, wenn
 
-a)
+1. es sich um Stoffe oder Zubereitungen aus Stoffen handelt, die
 
-b)
+a) als Tierarzneimittel oder zur Herstellung von Tierarzneimitteln verwendet werden können und
 
-2.
+b) anabole, infektionshemmende, parasitenabwehrende, entzündungshemmende, hormonale oder psychotrope Eigenschaften aufweisen, und
 
-1.
+2. die Personen, Betriebe und Einrichtungen diese Stoffe oder Zubereitungen aus Stoffen herstellen, lagern, einführen oder auf dem Markt bereitstellen.
 
-2.
+Die Nachweise nach Satz 1 sind mindestens drei Jahre aufzubewahren und auf Verlangen der zuständigen Behörde vorzulegen. Die Nachweise nach Satz 1 sind chronologisch unter Angabe der Vorlieferantin oder des Vorlieferanten und der Empfängerin oder des Empfängers zu führen, soweit es sich um Stoffe oder Zubereitungen aus Stoffen mit thyreostatischer, östrogener, androgener oder gestagener Wirkung und um ß‑Agonisten mit anaboler Wirkung handelt. Die Führung der Nachweise nach Satz 3 umfasst
+
+1. die hergestellten oder erworbenen Mengen sowie
+
+2. die zur Herstellung von Arzneimitteln veräußerten oder verwendeten Mengen.
 
 (5) Die futtermittelrechtlichen Vorschriften bleiben unberührt.
 
@@ -1004,11 +1036,11 @@ b)
 
 (1) Tierärztinnen und Tierärzte dürfen zum Zweck der Abgabe und Anwendung im Rahmen des Betriebes einer tierärztlichen Hausapotheke beziehen:
 
-1.
+1. apothekenpflichtige Tierarzneimittel und veterinärmedizintechnische Produkte von Herstellerinnen und Herstellern sowie Inhaberinnen und Inhabern einer Großhandelsvertriebserlaubnis von Tierarzneimitteln,
 
-2.
+2. Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes von pharmazeutischen Unternehmern im Sinne des § 4 Absatz 18 des Arzneimittelgesetzes sowie von Personen, die Großhandel mit Arzneimitteln im Sinne des § 4 Absatz 22 des Arzneimittelgesetzes betreiben, und
 
-3.
+3. inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 von Herstellerinnen und Herstellern von Tierarzneimitteln.
 
 (2) Eine Person, die in die Rechtsstellung eingetreten ist, darf im Rahmen des Betriebs der tierärztlichen Hausapotheke die Tierarzneimittel und veterinärmedizintechnischen Produkte nach Absatz 1 Nummer 1 von der Person, in deren Rechtsstellung sie eingetreten ist, beziehen, sofern der Bezug bei der Übergabe der tierärztlichen Praxis erfolgt.
 
@@ -1018,7 +1050,7 @@ b)
 
 (5) Hofmischerinnen und Hofmischer nach Artikel 3 Absatz 2 Buchstabe g der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018 dürfen apothekenpflichtige Tierarzneimittel zum Zweck der Herstellung von Arzneifuttermitteln oder Zwischenerzeugnissen nur in Apotheken oder von einer Tierärztin oder einem Tierarzt beziehen, wenn die Tierarzneimittel für diesen Zweck zugelassen sind.
 
-(6) Zugelassene Futtermittelunternehmerinnen und Futtermittelunternehmer nach Artikel 13 der Verordnung (EU) 2019/4, die Arzneifuttermittel oder Zwischenerzeugnisse herstellen, dürfen apothekenpflichtige Tierarzneimittel von Inhaberinnen und Inhabern einer Großhandelsvertriebserlaubnis zum Zweck der Herstellung von Arzneifuttermitteln oder Zwischenerzeugnissen beziehen, wenn die Tierarzneimittel für diesen Zweck zugelassen sind; dies gilt nicht für mobile Mischerinnen und Mischer sowie Hofmischerinnen und Hofmischer nach Artikel 3 Absatz 2 Buchstabe f und g der Verordnung (EU) 2019/4.
+(6) Zugelassene Futtermittelunternehmerinnen und Futtermittelunternehmer nach Artikel 13 der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018, die Arzneifuttermittel oder Zwischenerzeugnisse herstellen, dürfen apothekenpflichtige Tierarzneimittel von Inhaberinnen und Inhabern einer Großhandelsvertriebserlaubnis zum Zweck der Herstellung von Arzneifuttermitteln oder Zwischenerzeugnissen beziehen, wenn die Tierarzneimittel für diesen Zweck zugelassen sind; dies gilt nicht für mobile Mischerinnen und Mischer sowie Hofmischerinnen und Hofmischer nach Artikel 3 Absatz 2 Buchstabe f und g der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018.
 
 (7) Eine Tierhalterin oder ein Tierhalter darf apothekenpflichtige Tierarzneimittel und veterinärmedizintechnische Produkte nur von Apotheken oder bei einer das Tier behandelnden Tierärztin oder einem das Tier behandelnden Tierarzt im Rahmen des Betriebes einer tierärztlichen Hausapotheke beziehen.
 
@@ -1032,29 +1064,31 @@ b)
 
 (1) Verschreibungspflichtige immunologische Tierarzneimittel nach Artikel 4 Nummer 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022, die unter Verwendung von Krankheitserregern oder auf biotechnischem, biochemischem oder synthetischem Weg hergestellt werden, dürfen an Tieren nur von einer Tierärztin oder einem Tierarzt angewandt werden, wenn sie zu folgenden Zwecken bestimmt sind:
 
-1.
+1. Vorbeugung vor Seuchen oder Heilung von Seuchen,
 
-2.
+2. Erkennung von Seuchen oder
 
-3.
+3. Erzeugung einer unspezifischen Reaktion des Immunsystems.
 
-(2) Tierhalterinnen und Tierhalter sowie andere Personen, die nicht Tierärztinnen oder Tierärzte sind, dürfen andere als die in Absatz 1 genannten verschreibungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte sowie Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes an Tieren nur anwenden, sofern Die Anwendung der nach der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach den Vorschriften dieses Gesetzes verschreibungspflichtigen Tierarzneimittel oder veterinärmedizintechnischen Produkte darf nur gemäß den Festlegungen der tierärztlichen Verschreibung erfolgen. Satz 1 gilt nicht für nicht verschreibungspflichtige nach § 38 Absatz 1 des Arzneimittelgesetzes registrierte homöopathische Arzneimittel im Sinne des § 4 Absatz 26 des Arzneimittelgesetzes, soweit diese an Tieren, die nicht der Gewinnung von Lebensmitteln dienen, angewendet werden.
+(2) Tierhalterinnen und Tierhalter sowie andere Personen, die nicht Tierärztinnen oder Tierärzte sind, dürfen andere als die in Absatz 1 genannten verschreibungspflichtigen Tierarzneimittel und veterinärmedizintechnischen Produkte sowie Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes an Tieren nur anwenden, sofern
 
-1.
+1. diese von der Tierärztin oder dem Tierarzt, bei der oder dem sich die Tiere in Behandlung befinden, verschrieben oder abgegeben worden sind, und
 
-2.
+2. die Anwendung gemäß einer tierärztlichen Behandlungsanweisung, die die Tierärztin oder der Tierarzt für den betreffenden Fall ausgehändigt hat, erfolgt.
+
+Die Anwendung der nach der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach den Vorschriften dieses Gesetzes verschreibungspflichtigen Tierarzneimittel oder veterinärmedizintechnischen Produkte darf nur gemäß den Festlegungen der tierärztlichen Verschreibung erfolgen. Satz 1 gilt nicht für nicht verschreibungspflichtige nach § 38 Absatz 1 des Arzneimittelgesetzes registrierte homöopathische Arzneimittel im Sinne des § 4 Absatz 26 des Arzneimittelgesetzes, soweit diese an Tieren, die nicht der Gewinnung von Lebensmitteln dienen, angewendet werden.
 
 (3) Tierhalterinnen und Tierhalter sowie andere Personen, die nicht Tierärztinnen oder Tierärzte sind, dürfen andere als in Absatz 2 genannte von einer Tierärztin oder einem Tierarzt verschriebene oder erworbene Tierarzneimittel oder veterinärmedizintechnische Produkte nur gemäß einer tierärztlichen Behandlungsanweisung, die die Tierärztin oder der Tierarzt für den betreffenden Fall ausgehändigt hat, anwenden.
 
 (4) Apothekenpflichtige Tierarzneimittel und veterinärmedizintechnische Produkte, deren Anwendung nicht auf Grund einer tierärztlichen Behandlungsanweisung erfolgt, dürfen bei Tieren nur angewendet werden,
 
-1.
+1. wenn die Tierarzneimittel und veterinärmedizintechnische Produkte zugelassen oder registriert sind,
 
-2.
+2. für die in der Kennzeichnung oder Packungsbeilage bezeichneten Tierarten,
 
-3.
+3. soweit es sich um zugelassene Tierarzneimittel handelt, für die in der Kennzeichnung oder der Packungsbeilage bezeichneten Anwendungsgebiete und
 
-4.
+4. in einer Menge, die nach der Dosierung und der Anwendungsdauer der Kennzeichnung oder der Packungsbeilage des jeweiligen Tierarzneimittels entspricht.
 
 (5) Tierarzneimittel, die nach § 45 Absatz 4 zur Durchführung tierseuchenrechtlicher Maßnahmen bestimmt und nicht verschreibungspflichtig sind, dürfen bei Tieren, die der Gewinnung von Lebensmitteln dienen, nur gemäß der entsprechenden veterinärbehördlichen Anweisung angewendet werden.
 
@@ -1062,43 +1096,45 @@ b)
 
 ### § 51 — Befugnisse tierärztlicher Bildungsstätten
 
-Einrichtungen der tierärztlichen Bildungsstätten im Hochschulbereich, die der Arzneimittelversorgung der dort behandelten Tiere dienen und von einer Tierärztin, einem Tierarzt, einer Apothekerin oder einem Apotheker geleitet werden, haben die Rechte und Pflichten, die eine Tierärztin oder ein Tierarzt nach den Vorschriften der Verordnung (EU) 2019/6 und dieses Gesetzes hat.
+Einrichtungen der tierärztlichen Bildungsstätten im Hochschulbereich, die der Arzneimittelversorgung der dort behandelten Tiere dienen und von einer Tierärztin, einem Tierarzt, einer Apothekerin oder einem Apotheker geleitet werden, haben die Rechte und Pflichten, die eine Tierärztin oder ein Tierarzt nach den Vorschriften der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und dieses Gesetzes hat.
 
 ### § 52 — Verordnungsermächtigungen zur Regelung von Verfahrensvorschriften auf Grundlage der Verordnung (EU) 2019/6
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1.
+1. weitere Regelungen zum Verfahren zu erlassen, soweit diese erforderlich sind, um das Pharmakovigilanz-System nach Kapitel IV Abschnitt 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 umzusetzen,
 
-2.
+2. den Einzelhändlerinnen und Einzelhändlern nach Artikel 103 Absatz 4 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 vorzuschreiben, über alle geschäftlichen Transaktionen mit Tierarzneimitteln, die keiner tierärztlichen Verschreibungspflicht unterliegen, ausführlich Buch zu führen,
 
-3.
+3. für den Einzelhandel mit Tierarzneimitteln unter den Voraussetzungen des Artikels 103 Absatz 6 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 Bedingungen festzulegen, die durch Belange des Schutzes der öffentlichen und der Tiergesundheit oder des Umweltschutzes gerechtfertigt sind,
 
-4.
+4. zusätzlich zu den Anforderungen nach Artikel 105 Absatz 1 bis 11 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 Bestimmungen zur Buchführung durch Tierärztinnen und Tierärzte über die von ihnen ausgestellten tierärztlichen Verschreibungen nach Artikel 105 Absatz 11 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 festzulegen,
 
-5.
+5. festzulegen, dass entgegen Artikel 105 Absatz 12 eine Tierärztin oder ein Tierarzt ein nach Artikel 34 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 verschreibungspflichtiges Tierarzneimittel nicht ohne tierärztliche Verschreibung persönlich verabreichen darf,
 
-6.
+6. in begründeten Fällen zu beschließen, dass nach Artikel 106 Absatz 4 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 ein Tierarzneimittel nur durch eine Tierärztin oder einen Tierarzt verabreicht oder angewendet werden darf,
 
-7.
+7. weitere Anforderungen an die Abgabe von Arzneimitteln, auch im Hinblick auf die ordnungsgemäße Behandlung, festzulegen,
 
-8.
+8. die Werbung für bestimmte Tierarzneimittel oder Tierarzneimittelgruppen und veterinärmedizintechnische Produkte im Anwendungsbereich dieses Gesetzes zu beschränken oder zu verbieten,
 
-9.
+9. vorzuschreiben, dass Eigentümer und Halter von der Gewinnung von Lebensmitteln dienenden Tieren, die diese Tiere oder von diesen Tieren stammende Erzeugnisse auf dem Markt bereitstellen, zusätzlich zu den Aufzeichnungen nach Artikel 108 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 weitere Aufzeichnungen über den Erwerb, die Aufbewahrung und den Verbleib der Arzneimittel sowie Nachweise über die Anwendung der Arzneimittel zu führen haben, soweit dies geboten ist, um eine ordnungsgemäße Anwendung der Arzneimittel zu gewährleisten,
 
-10.
+10. vorzuschreiben, dass Betriebe oder Personen, die
 
-a)
+a) Tiere in einem Tierheim oder in einer ähnlichen Einrichtung halten oder
 
-b)
+b) gewerbsmäßig Wirbeltiere, ausgenommen Tiere, die der Gewinnung von Lebensmitteln dienen, züchten oder halten oder vorübergehend für andere Betriebe oder Personen betreuen,
 
-11.
+Nachweise über den Erwerb verschreibungspflichtiger Arzneimittel zu führen haben, die für die Behandlung der in den Buchstaben a und b bezeichneten Tiere erworben worden sind, sowie
+
+11. die Voraussetzungen für den Fernabsatz von verschreibungspflichtigen Tierarzneimitteln und veterinärmedizintechnischen Produkten nach Artikel 104 Absatz 2 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 durch Apotheken oder Tierärztinnen und Tierärzte im Rahmen des Betriebs einer tierärztlichen Hausapotheke festzulegen, soweit es um die Versorgung der in § 4 Absatz 1 Satz 1 Nummer 1 Buchstabe a bezeichneten Heimtiere geht.
 
 (2) In einer Rechtsverordnung nach Absatz 1 Nummer 9 und 10 können Art, Form und Inhalt der Nachweise sowie die Dauer ihrer Aufbewahrung geregelt werden. Des Weiteren kann vorgeschrieben werden, dass Eigentümer und Tierhalter Aufzeichnungen auf Anordnung der zuständigen Behörde nach deren Vorgaben zusammenzufassen und ihr zur Verfügung zu stellen haben, soweit dies zur Sicherung einer ausreichenden Überwachung im Zusammenhang mit der Anwendung von Tierarzneimitteln erforderlich ist.
 
-(3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die weiteren Einzelheiten über das Verfahren des Nachweises der spezifischen Produktqualität bei immunologischen Tierarzneimitteln im Geltungsbereich dieses Gesetzes nach Artikel 128 der Verordnung (EU) 2019/6 zu regeln. Das Bundesministerium kann diese Ermächtigung durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die zuständige Bundesoberbehörde übertragen.
+(3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, durch Rechtsverordnung ohne Zustimmung des Bundesrates die weiteren Einzelheiten über das Verfahren des Nachweises der spezifischen Produktqualität bei immunologischen Tierarzneimitteln im Geltungsbereich dieses Gesetzes nach Artikel 128 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zu regeln. Das Bundesministerium kann diese Ermächtigung durch Rechtsverordnung ohne Zustimmung des Bundesrates auf die zuständige Bundesoberbehörde übertragen.
 
-(4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit, dem Bundesministerium für Wirtschaft und Klimaschutz sowie dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften darüber zu erlassen, wie der Nachweis der erforderlichen Sachkunde nach Artikel 97 Absatz 2 und 3 der Verordnung (EU) 2019/6 zu erbringen ist, um einen ordnungsgemäßen Verkehr mit Tierarzneimitteln und veterinärmedizintechnischen Produkten zu gewährleisten. Es kann dabei Prüfungszeugnisse über eine berufliche Aus- oder Fortbildung als Nachweis anerkennen. Es kann ferner bestimmen, dass die Sachkenntnis durch eine Prüfung vor der zuständigen Behörde oder einer von ihr bestimmten Stelle nachgewiesen wird, und das Nähere über die Prüfungsanforderungen und das Prüfungsverfahren regeln.
+(4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit, dem Bundesministerium für Wirtschaft und Klimaschutz sowie dem Bundesministerium für Bildung und Forschung durch Rechtsverordnung mit Zustimmung des Bundesrates Vorschriften darüber zu erlassen, wie der Nachweis der erforderlichen Sachkunde nach Artikel 97 Absatz 2 und 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zu erbringen ist, um einen ordnungsgemäßen Verkehr mit Tierarzneimitteln und veterinärmedizintechnischen Produkten zu gewährleisten. Es kann dabei Prüfungszeugnisse über eine berufliche Aus- oder Fortbildung als Nachweis anerkennen. Es kann ferner bestimmen, dass die Sachkenntnis durch eine Prüfung vor der zuständigen Behörde oder einer von ihr bestimmten Stelle nachgewiesen wird, und das Nähere über die Prüfungsanforderungen und das Prüfungsverfahren regeln.
 
 (5) Bei Gefahr im Verzug kann das Bundesministerium für Landwirtschaft, Ernährung und Heimat durch Rechtsverordnung ohne Zustimmung des Bundesrates nach Maßgabe des Artikels 116 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die Anwendung eines nicht immunologischen Tierarzneimittels genehmigen, das in einem anderen Mitgliedstaat der Europäischen Union zugelassen ist. Rechtsverordnungen nach Satz 1 treten spätestens sechs Monate nach ihrem Inkrafttreten außer Kraft. Ihre Geltungsdauer kann nur mit Zustimmung des Bundesrates verlängert werden. Die Auswahl der in Satz 1 genannten Tierarzneimittel erfolgt im Benehmen mit dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit.
 
@@ -1114,11 +1150,11 @@ b)
 
 (4) Das Bundesministerium für Landwirtschaft, Ernährung und Heimat wird ferner ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates Folgendes festzusetzen:
 
-1.
+1. die Preisspannen für Tierarzneimittel, die im Großhandel, in Apotheken oder von Tierärztinnen oder Tierärzten im Wiederverkauf abgegeben werden,
 
-2.
+2. die Preise für Tierarzneimittel, die in Apotheken oder von Tierärztinnen oder Tierärzten zubereitet und abgegeben werden, sowie für Abgabegefäße und
 
-3.
+3. die Preise für besondere Leistungen der Apotheken bei der Abgabe von Tierarzneimitteln.
 
 (5) Die Preisspannen nach Absatz 4 Satz 1 Nummer 1 gelten auch für Herstellerinnen und Hersteller von Tierarzneimitteln, soweit sie für das betreffende Tierarzneimittel eine Herstellungserlaubnis innehaben, bei der Abgabe an Apotheken, die die Tierarzneimittel zur Abgabe an Verbraucherinnen und Verbraucher beziehen.
 
@@ -1130,27 +1166,29 @@ b)
 
 Für die Zwecke dieses Unterabschnittes sind die in der Anlage 1 Spalte 2 bezeichneten Nutzungsarten zu Grunde zu legen:
 
-1.
+1. hinsichtlich der Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln die in der Anlage 1 Spalte 3 bezeichneten Nutzungsarten und
 
-2.
+2. hinsichtlich der tierärztlichen Mitteilungen über die Arzneimittelverwendung die in der Anlage 1 Spalte 4 bezeichneten Nutzungsarten.
 
 ### § 55 — Mitteilungen über Tierhaltungen
 
 (1) Wer Tiere einer der Nutzungsarten nach der Anlage 1 Spalte 3 berufs- oder gewerbsmäßig hält, hat der zuständigen Behörde nach Maßgabe des Satzes 2 und Absatzes 4 Satz 2 das Halten dieser Tiere bezogen auf die jeweilige Nutzungsart und den Betrieb, in dem die Tiere gehalten werden (Tierhaltungsbetrieb), spätestens 14 Tage nach Beginn der Haltung mitzuteilen. Die Mitteilung hat folgende Angaben zu enthalten:
 
-1.
+1. den Namen der Tierhalterin oder des Tierhalters,
 
-2.
+2. die Anschrift des Tierhaltungsbetriebs und
 
-3.
+3. die nach Maßgabe tierseuchenrechtlicher Vorschriften über den Verkehr mit Vieh für den Tierhaltungsbetrieb erteilte Registriernummer.
 
-(2) Ferner hat die Tierhalterin oder der Tierhalter von Tieren der in Absatz 1 Satz 1 bezeichneten Nutzungsarten für jeden Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, unter Berücksichtigung der Nutzungsart für jedes Halbjahr die Anzahl der Tiere der jeweiligen Tierart nach Maßgabe des Absatzes 2b mitzuteilen, die Die Mitteilungspflicht nach Satz 1 Nummer 3 umfasst auch verendete und getötete Tiere.
+(2) Ferner hat die Tierhalterin oder der Tierhalter von Tieren der in Absatz 1 Satz 1 bezeichneten Nutzungsarten für jeden Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, unter Berücksichtigung der Nutzungsart für jedes Halbjahr die Anzahl der Tiere der jeweiligen Tierart nach Maßgabe des Absatzes 2b mitzuteilen, die
 
-1.
+1. in jedem Halbjahr zu Beginn im Betrieb gehalten worden sind,
 
-2.
+2. im Verlauf eines jeden Halbjahres in den Betrieb aufgenommen worden sind gemäß Absatz 2a Satz 1,
 
-3.
+3. im Verlauf eines jeden Halbjahres aus dem Betrieb abgegeben worden sind gemäß Absatz 2a Satz 2 und 3.
+
+Die Mitteilungspflicht nach Satz 1 Nummer 3 umfasst auch verendete und getötete Tiere.
 
 (2a) Die Mitteilungen nach Absatz 2 Satz 1 Nummer 2 sind unter Angabe des Datums der jeweiligen Aufnahme zu machen. Die Mitteilungen nach Absatz 2 Satz 1 Nummer 3 sind für Tiere, die im Verlauf eines jeden Halbjahres aus dem Betrieb abgegeben worden sind, unter Angabe des Datums der jeweiligen Abgabe zu machen. Abweichend von Satz 2 können für Tiere, die im Laufe eines Halbjahres verendet oder getötet aus dem Betrieb abgegeben worden sind, die Mitteilungen als Summe der Abgänge pro Kalenderwoche gemacht werden; in der Meldung ist das Tagesdatum des jeweiligen Donnerstags der betreffenden Kalenderwoche, für die die Mitteilung erfolgt, anzugeben.
 
@@ -1162,129 +1200,183 @@ Für die Zwecke dieses Unterabschnittes sind die in der Anlage 1 Spalte 2 bezeic
 
 (5) Absatz 1 und Absatz 4 Satz 1 gelten nicht, sofern die verlangten Angaben nach tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh mitgeteilt worden sind. Im Fall von Satz 1 hat die für die Durchführung der tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh zuständige Behörde der für die Durchführung von Absatz 1 und Absatz 4 Satz 1 zuständigen Behörde die verlangten Angaben zu übermitteln.
 
+§ 55 Absatz 2 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 1 Buchstabe a des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (2) Ferner hat die Tierhalterin oder der Tierhalter von Tieren der in Absatz 1 Satz 1 bezeichneten Nutzungsarten für jeden Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, unter Berücksichtigung der Nutzungsart für jedes Kalenderjahr die Anzahl der Tiere der jeweiligen Tierart nach Maßgabe des Absatzes 2b mitzuteilen, die 1. in jedem Kalenderjahr zu Beginn im Betrieb gehalten worden sind, 2. im Verlauf eines jeden Kalenderjahres in den Betrieb aufgenommen worden sind gemäß Absatz 2a Satz 1, 3. im Verlauf eines jeden Kalenderjahres aus dem Betrieb abgegeben worden sind gemäß Absatz 2a Satz 2 und 3. Die Mitteilungspflicht nach Satz 1 Nummer 3 umfasst auch verendete und getötete Tiere.
+
+§ 55 Absatz 2a gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 1 Buchstabe b des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (2a) Die Mitteilungen nach Absatz 2 Satz 1 Nummer 2 sind unter Angabe des Datums der jeweiligen Aufnahme zu machen. Die Mitteilungen nach Absatz 2 Satz 1 Nummer 3 sind für Tiere, die im Verlauf eines jeden Kalenderjahres aus dem Betrieb abgegeben worden sind, unter Angabe des Datums der jeweiligen Abgabe zu machen. Abweichend von Satz 2 können für Tiere, die im Laufe eines Kalenderjahres verendet oder getötet aus dem Betrieb abgegeben worden sind, die Mitteilungen als Summe der Abgänge pro Kalenderwoche gemacht werden; in der Meldung ist das Tagesdatum des jeweiligen Donnerstags der betreffenden Kalenderwoche, für die die Mitteilung erfolgt, anzugeben.
+
+§ 55 Absatz 2b gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 1 Buchstabe c des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (2b) Die Mitteilungen nach Absatz 2 Satz 1 sind für das Kalenderjahr spätestens am 14. Januar des Folgejahres zu machen.“
+
 ### § 56 — Tierärztliche Mitteilungen über Arzneimittelverwendung
 
-(1) Tierärztinnen und Tierärzte, die Tiere einer der Nutzungsarten nach der Anlage 1 Spalte 4 mit den in den Nummern 3 und 4 Absatz 1 bis 5 und Absatz 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Behörde nach Maßgabe des Absatzes 2 Satz 1 mitzuteilen Die Angabe des Namens nach Satz 1 Nummer 2 kann durch die Angabe des Namens der Praxis ersetzt werden.
+(1) Tierärztinnen und Tierärzte, die Tiere einer der Nutzungsarten nach der Anlage 1 Spalte 4 mit den in den Nummern 3 und 4 Absatz 1 bis 5 und Absatz 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Behörde nach Maßgabe des Absatzes 2 Satz 1 mitzuteilen
 
-1.
+1. die Angaben nach den Nummern 4 bis 6 und 9 des Anhangs II der Durchführungsverordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
 
-2.
+2. den Namen der behandelnden Tierärztin oder des behandelnden Tierarztes und die Praxisanschrift,
 
-3.
+3. das Datum der Verschreibung, der ersten Anwendung oder das Abgabedatum des Arzneimittels,
 
-4.
+4. die insgesamt verschriebene, angewendete oder abgegebene Menge dieser Arzneimittel,
 
-5.
+5. die jeweilige Nutzungsart des oder der behandelten Tiere,
 
-6.
+6. die Anzahl der behandelten Tiere,
 
-7.
+7. die Anzahl der Behandlungstage und
 
-8.
+8. die nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh erteilte Registriernummer des Betriebes, in dem die behandelten Tiere gehalten werden.
+
+Die Angabe des Namens nach Satz 1 Nummer 2 kann durch die Angabe des Namens der Praxis ersetzt werden.
 
 (2) Die Mitteilung nach Absatz 1 Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 14. Juli des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 14. Januar des Folgejahres zu machen. § 55 Absatz 4 Satz 2 gilt entsprechend. Die vorgeschriebene Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies unter Nennung des Dritten der zuständigen Behörde angezeigt hat.
 
+§ 56 Absatz 1 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 2 Buchstabe a des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (1) Tierärztinnen und Tierärzte, die Tiere einer der Nutzungsarten nach der Anlage 1 Spalte 4 mit den in den Nummern 3 und 4 Absatz 1 bis 5 und 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Behörde für jedes Kalenderjahr nach Maßgabe des Absatzes 2 Satz 1 mitzuteilen: 1. die Angaben nach den Nummern 4 bis 6 und 9 des Anhangs II der Durchführungsverordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zur Festlegung des Formats der zu erhebenden und zu meldenden Daten für die Bestimmung des Verkaufsvolumens und der Anwendung von antimikrobiellen Arzneimitteln bei Tieren gemäß der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel, 2. den Namen der behandelnden Tierärztin oder des behandelnden Tierarztes und die Praxisanschrift, 3. das Datum der Verschreibung, der ersten Anwendung oder das Abgabedatum des Arzneimittels, 4. die insgesamt verschriebene, angewendete oder abgegebene Menge dieser Arzneimittel, 5. die jeweilige Nutzungsart des oder der behandelten Tiere, 6. die Anzahl der behandelten Tiere, 7. die Anzahl der Behandlungstage und 8. die nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh erteilte Registriernummer des Betriebes, in dem die behandelten Tiere gehalten werden. Die Angabe des Namens nach Satz 1 Nummer 2 kann durch die Angabe des Namens der Praxis ersetzt werden.
+
+§ 56 Absatz 2 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 2 Buchstabe b des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (2) Die Mitteilung nach Absatz 1 Satz 1 ist für das Kalenderjahr spätestens am 14. Januar des Folgejahres zu machen. § 55 Absatz 4 Satz 2 gilt entsprechend. Die vorgeschriebene Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies unter Nennung des Dritten der zuständigen Behörde angezeigt hat.
+
 ### § 57 — Ermittlung der Therapiehäufigkeit
 
-(1) Die zuständige Behörde hat für jedes Halbjahr die durchschnittliche Anzahl der Behandlungen mit den in § 56 Absatz 1 bezeichneten antibiotisch wirksamen Arzneimitteln zu ermitteln. Die Ermittlung hat zu erfolgen bezogen Dabei sind entsprechend des Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit vom 21. Februar 2013 (BAnz AT 22.2.2013 B2) (betriebliche halbjährliche Therapiehäufigkeit).
+(1) Die zuständige Behörde hat für jedes Halbjahr die durchschnittliche Anzahl der Behandlungen mit den in § 56 Absatz 1 bezeichneten antibiotisch wirksamen Arzneimitteln zu ermitteln. Die Ermittlung hat zu erfolgen bezogen
 
-1.
+1. auf den jeweiligen Betrieb, für den nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, und
 
-2.
+2. auf die jeweilige Art der gehaltenen Tiere unter Zugrundelegen der jeweiligen Nutzungsart.
 
-1.
+Dabei sind entsprechend des Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit vom 21. Februar 2013 (BAnz AT 22.2.2013 B2)
 
-2.
+1. für jeden angewendeten antibiotisch wirksamen Wirkstoff die Anzahl der behandelten Tiere einer Nutzungsart mit der Anzahl der Behandlungstage zu multiplizieren und die so errechnete Zahl jeweils für alle verabreichten Wirkstoffe des Halbjahres zu addieren und
 
-(2) Für die Berechnung nach Absatz 1 Satz 3 Nummer 1 gelten bei der Verabreichung eines zugelassenen Arzneimittels folgende Kombinationen als ein einziger Wirkstoff: Enthält ein verabreichtes Arzneimittel Cephalosporine der 3. und 4. Generation, Fluorchinolone oder Colistin, so ist für die Berechnung nach Absatz 1 Satz 3 Nummer 1 jeder Behandlungstag mit dem Faktor drei zu multiplizieren. Bei den in § 56 Absatz 1 genannten antibiotisch wirksamen Arzneimitteln, die je Behandlung einmalig angewendet werden und einen therapeutischen Wirkstoffspiegel von mehr als 24 Stunden aufweisen, ist für die Berechnung nach Absatz 1 Satz 3 Nummer 1 jeder Behandlungstag mit dem Faktor 5 zu multiplizieren. Bei den in § 56 Absatz 1 genannten antibiotisch wirksamen Arzneimitteln, die je Behandlung mehrmalig angewendet werden und die einen therapeutischen Wirkstoffspiegel von mehr als 24 Stunden aufweisen, ist für die Berechnung nach Absatz 1 Satz 3 Nummer 1 jeder Behandlungstag mit einem Faktor zu multiplizieren, der sich wie folgt errechnet: Die Summe aus dem Tag der ersten Anwendung und der Anzahl der Tage zwischen dem Tag der ersten Anwendung und dem Tag der zweiten Anwendung.
+2. die nach Nummer 1 ermittelte Zahl anschließend durch die Anzahl der Tiere der betroffenen Nutzungsart, die durchschnittlich in dem Halbjahr gehalten worden sind, zu dividieren
 
-1.
+(betriebliche halbjährliche Therapiehäufigkeit).
 
-2.
+(2) Für die Berechnung nach Absatz 1 Satz 3 Nummer 1 gelten bei der Verabreichung eines zugelassenen Arzneimittels folgende Kombinationen als ein einziger Wirkstoff:
 
-(3) Die zuständige Behörde hat dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit folgende Angaben mitzuteilen: Die Mitteilung nach Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 1. August des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 1. Februar des Folgejahres zu machen. Die zuständige Behörde hat dem Bundesinstitut für Risikobewertung jeweils bis zu den in Satz 2 genannten Zeitpunkten in pseudonymisierter Form die in der Anlage 2 aufgeführten, halbjährlich ermittelten Daten zum Zweck der Risikobewertung auf dem Gebiet der Antibiotikaresistenz mitzuteilen.
+1. eine Kombination antibiotischer Wirkstoffe oder
 
-1.
+2. eine Kombination verschiedener chemischer Verbindungen eines einzigen antibiotisch wirksamen Wirkstoffs.
 
-2.
+Enthält ein verabreichtes Arzneimittel Cephalosporine der 3. und 4. Generation, Fluorchinolone oder Colistin, so ist für die Berechnung nach Absatz 1 Satz 3 Nummer 1 jeder Behandlungstag mit dem Faktor drei zu multiplizieren. Bei den in § 56 Absatz 1 genannten antibiotisch wirksamen Arzneimitteln, die je Behandlung einmalig angewendet werden und einen therapeutischen Wirkstoffspiegel von mehr als 24 Stunden aufweisen, ist für die Berechnung nach Absatz 1 Satz 3 Nummer 1 jeder Behandlungstag mit dem Faktor 5 zu multiplizieren. Bei den in § 56 Absatz 1 genannten antibiotisch wirksamen Arzneimitteln, die je Behandlung mehrmalig angewendet werden und die einen therapeutischen Wirkstoffspiegel von mehr als 24 Stunden aufweisen, ist für die Berechnung nach Absatz 1 Satz 3 Nummer 1 jeder Behandlungstag mit einem Faktor zu multiplizieren, der sich wie folgt errechnet: Die Summe aus dem Tag der ersten Anwendung und der Anzahl der Tage zwischen dem Tag der ersten Anwendung und dem Tag der zweiten Anwendung.
+
+(3) Die zuständige Behörde hat dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit folgende Angaben mitzuteilen:
+
+1. für die Zwecke des Absatzes 6 und des § 60 die nach Absatz 1 jeweils ermittelte betriebliche halbjährliche Therapiehäufigkeit in anonymisierter Form sowie
+
+2. für die Zwecke des Artikels 57 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die Angaben nach § 56 Absatz 1 Satz 1 Nummer 1 und 3 bis 7.
+
+Die Mitteilung nach Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 1. August des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 1. Februar des Folgejahres zu machen. Die zuständige Behörde hat dem Bundesinstitut für Risikobewertung jeweils bis zu den in Satz 2 genannten Zeitpunkten in pseudonymisierter Form die in der Anlage 2 aufgeführten, halbjährlich ermittelten Daten zum Zweck der Risikobewertung auf dem Gebiet der Antibiotikaresistenz mitzuteilen.
 
 (4) Das Bundesinstitut für Risikobewertung hat das Verfahren zur Bildung des Pseudonyms nach Absatz 3 Satz 3 zu bestimmen. Das Verfahren ist so zu gestalten, dass das Bundesinstitut für Risikobewertung bei den ihm gemeldeten Daten den Personenbezug nicht wiederherstellen kann. Auf Grundlage der ihm übermittelten Daten hat das Bundesinstitut für Risikobewertung die Risikobewertung durchzuführen. Das Bundesinstitut für Risikobewertung hat jährlich zu den in der Anlage 2 aufgeführten, von den zuständigen Behörden übermittelten Daten des Vorjahres einen Bericht über die Ergebnisse der Risikobewertung zu erstellen. Der Berichtszeitraum ist ein Kalenderjahr. Das Bundesinstitut für Risikobewertung hat den erstellten Bericht bis zum 31. August des auf den Berichtszeitraum folgenden Jahres zu veröffentlichen.
 
 (5) Sofern die Länder für die Zwecke des Absatzes 1 eine gemeinsame Stelle einrichten, sind die in den §§ 55 und 56 genannten Angaben dieser Stelle zu übermitteln. Diese Stelle hat die betriebliche halbjährliche Therapiehäufigkeit nach Maßgabe des in Absatz 1 genannten Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit zu ermitteln und den in Absatz 3 Satz 1 und 3 genannten Behörden mitzuteilen.
 
-(6) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat aus den ihm mitgeteilten Angaben zur betrieblichen halbjährlichen Therapiehäufigkeit jährlich für jede der in der Anlage 1 Spalte 3 bezeichneten Nutzungsarten zu ermitteln: Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat die Kennzahlen nach Satz 1 im Internet auf seiner Homepage bis zum 15. Februar des Folgejahres für das jeweilige vorangegangene Kalenderjahr bekanntzumachen und unter Berücksichtigung der Nutzungsart aufzuschlüsseln.
+(6) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat aus den ihm mitgeteilten Angaben zur betrieblichen halbjährlichen Therapiehäufigkeit jährlich für jede der in der Anlage 1 Spalte 3 bezeichneten Nutzungsarten zu ermitteln:
 
-1.
+1. als bundesweite Kennzahl 1 den Wert, unter dem 50 Prozent aller erfassten betrieblichen halbjährlichen Therapiehäufigkeiten liegen (Median) und
 
-2.
+2. als bundesweite Kennzahl 2 den Wert, unter dem 75 Prozent aller erfassten betrieblichen halbjährlichen Therapiehäufigkeiten liegen (drittes Quartil).
+
+Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat die Kennzahlen nach Satz 1 im Internet auf seiner Homepage bis zum 15. Februar des Folgejahres für das jeweilige vorangegangene Kalenderjahr bekanntzumachen und unter Berücksichtigung der Nutzungsart aufzuschlüsseln.
 
 (7) Die zuständige Behörde oder die gemeinsame Stelle nach Absatz 5 hat der Tierhalterin oder dem Tierhalter die nach Absatz 1 ermittelte betriebliche halbjährliche Therapiehäufigkeit für die jeweiligen von ihr oder von ihm gehaltenen Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 mitzuteilen. Die Mitteilung nach Satz 1 ist für das erste Kalenderhalbjahr jeweils spätestens am 1. August des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens am 1. Februar des Folgejahres zu machen.
 
 (8) Die nach den §§ 55 und 56 erhobenen oder nach Absatz 7 mitgeteilten und jeweils bei der zuständigen Behörde oder der gemeinsamen Stelle nach Absatz 5 gespeicherten Daten sind für die Dauer von sechs Jahren aufzubewahren. Die Frist beginnt mit Ablauf des 15. Februar des Jahres, in dem die bundesweiten jährlichen Kennzahlen nach Absatz 6 bekannt gegeben worden sind. Nach Ablauf dieser Frist sind die Daten zu löschen.
 
+§ 57 Absatz 1 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 3 Buchstabe a des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (1) Die zuständige Behörde hat für jedes Kalenderjahr die durchschnittliche Anzahl der Behandlungen mit den in § 56 Absatz 1 bezeichneten antibiotisch wirksamen Arzneimitteln zu Die Ermittlung hat zu erfolgen bezogen 1. auf den jeweiligen Betrieb, für den nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, und 2. auf die jeweilige Art der gehaltenen Tiere unter Zugrundelegen der jeweiligen Nutzungsart. Dabei ist entsprechend dem Berechnungsverfahren zur Ermittlung der Therapiehäufigkeit vom 6. Oktober 2025 (BAnz AT 17.10.2025 B8) 1. für jeden angewendeten antibiotisch wirksamen Wirkstoff die Anzahl der behandelten Tiere einer Nutzungsart mit der Anzahl der Behandlungstage zu multiplizieren und die so errechnete Zahl jeweils für alle verabreichten Wirkstoffe des Kalenderjahres zu addieren und 2. die nach Nummer 1 ermittelte Zahl anschließend durch die Anzahl der Tiere der betroffenen Nutzungsart, die durchschnittlich in dem Kalenderjahr gehalten worden sind, zu dividieren (betriebliche jährliche Therapiehäufigkeit).
+
+§ 57 Absatz 3 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 3 Buchstabe b des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (3) Die zuständige Behörde hat dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit folgende Angaben mitzuteilen: 1. für die Zwecke des Absatzes 6 und des § 60 die nach Absatz 1 jeweils ermittelte betriebliche jährliche Therapiehäufigkeit in anonymisierter Form sowie 2. für die Zwecke des Artikels 57 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die Angaben nach § 56 Absatz 1 Satz 1 Nummer 1 und 3 bis 7. Die Mitteilung nach Satz 1 ist für das Kalenderjahr spätestens am 1. Februar des Folgejahres zu machen. Die zuständige Behörde hat dem Bundesinstitut für Risikobewertung jeweils bis zu dem in Satz 2 genannten Zeitpunkt in pseudonymisierter Form die in der Anlage 2 aufgeführten, jährlich ermittelten Daten zum Zweck der Risikobewertung auf dem Gebiet der Antibiotikaresistenz mitzuteilen.
+
+§ 57 Absatz 5 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 3 Buchstabe c des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (5) Sofern die Länder für die Zwecke des Absatzes 1 eine gemeinsame Stelle einrichten, sind die in den §§ 55 und 56 genannten Angaben dieser Stelle zu übermitteln. Diese Stelle hat die betriebliche jährliche Therapiehäufigkeit nach Maßgabe des in Absatz 1 genannten Berechnungsverfahrens zur Ermittlung der Therapiehäufigkeit zu ermitteln und den in Absatz 3 Satz 1 und 3 genannten Behörden mitzuteilen.
+
+§ 57 Absatz 6 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 3 Buchstabe d des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (6) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat aus den ihm mitgeteilten Angaben zur betrieblichen jährlichen Therapiehäufigkeit jährlich für jede der in der Anlage 1 Spalte 3 bezeichneten Nutzungsarten zu ermitteln: 1. als bundesweite Kennzahl 1 den Wert, unter dem 50 Prozent aller erfassten betrieblichen jährlichen Therapiehäufigkeiten liegen (Median) und 2. als bundesweite Kennzahl 2 den Wert, unter dem 75 Prozent aller erfassten betrieblichen jährlichen Therapiehäufigkeiten liegen (drittes Quartil). Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hat die Kennzahlen nach Satz 1 im Internet auf seiner Homepage bis zum 15. Februar des Folgejahres für das jeweilige vorangegangene Kalenderjahr bekanntzumachen und unter Berücksichtigung der Nutzungsart aufzuschlüsseln.“
+
+§ 57 Absatz 7 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 3 Buchstabe e des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (7) Die zuständige Behörde oder die gemeinsame Stelle nach Absatz 5 hat der Tierhalterin oder dem Tierhalter die nach Absatz 1 ermittelte betriebliche jährliche Therapiehäufigkeit für die jeweiligen von ihr oder von ihm gehaltenen Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 mitzuteilen. Die Mitteilung nach Satz 1 ist für das Kalenderjahr spätestens am 1. Februar des Folgejahres zu machen.
+
 ### § 58 — Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln
 
 (1) Zur wirksamen Verringerung der Anwendung von antibiotisch wirksamen Arzneimitteln hat die Person, die Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 berufs- oder gewerbsmäßig hält,
 
-1.
+1. jeweils spätestens am 1. März und am 1. September eines jeden Jahres festzustellen, ob die betriebliche Therapiehäufigkeit im vorangegangenen Kalenderhalbjahr für die jeweilige von ihr oder von ihm gehaltene Nutzungsart nach Anlage 1 Spalte 3, bezogen auf den Tierhaltungsbetrieb, für den ihr nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, oberhalb der bundesweiten jährlichen Kennzahl 1 oder 2 liegt,
 
-2.
+2. die Feststellung nach Nummer 1 unverzüglich in ihren betrieblichen Unterlagen aufzuzeichnen.
 
-(2) Liegt die betriebliche halbjährliche Therapiehäufigkeit einer Tierhalterin oder eines Tierhalters bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, Ergibt die Prüfung der Tierhalterin oder des Tierhalters nach Satz 1 Nummer 1, dass die Behandlung mit den betroffenen Arzneimitteln verringert werden kann, hat die Tierhalterin oder der Tierhalter Schritte zu ergreifen, die zu einer Verringerung führen können. Die Tierhalterin oder der Tierhalter hat dafür Sorge zu tragen, dass die Maßnahme nach Satz 1 Nummer 1 und die in dem Plan nach Satz 1 Nummer 2 aufgeführten Schritte unter Gewährleistung der notwendigen arzneilichen Versorgung der Tiere durchgeführt werden. Sofern die nach dem Plan zu ergreifenden Maßnahmen nicht innerhalb von sechs Monaten erfüllt werden können, ist der Plan nach Satz 1 Nummer 2 um einen Zeitplan zu ergänzen.
+(2) Liegt die betriebliche halbjährliche Therapiehäufigkeit einer Tierhalterin oder eines Tierhalters bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist,
 
-1.
+1. oberhalb der bundesweiten jährlichen Kennzahl 1, hat die Tierhalterin oder der Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes zu prüfen, welche Gründe zu dieser Überschreitung geführt haben können und wie die Behandlung der jeweiligen Nutzungsart nach Anlage 1 Spalte 3 mit antibiotisch wirksamen Arzneimitteln verringert werden kann, oder
 
-2.
+2. oberhalb der bundesweiten jährlichen Kennzahl 2, hat die Tierhalterin oder der Tierhalter auf der Grundlage einer tierärztlichen Beratung für das erste Kalenderhalbjahr jeweils spätestens bis zum 1. Oktober des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens bis zum 1. April des Folgejahres einen Plan zu erstellen, der Maßnahmen enthält, die eine Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln zum Ziel haben.
 
-(3) Der Plan nach Absatz 2 Satz 1 Nummer 2 ist der zuständigen Behörde unaufgefordert für das erste Kalenderhalbjahr jeweils spätestens bis zum 1. Oktober des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens bis zum 1. April des Folgejahres schriftlich oder elektronisch zu übermitteln. Soweit es zur wirksamen Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich ist, trifft die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter unter Berücksichtigung des Standes der veterinärmedizinischen Wissenschaft die notwendigen Anordnungen und Maßnahmen, die zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich sind. Die zuständigen Behörden können insbesondere anordnen, In einer Anordnung nach Satz 3 Nummer 1 ist das Ziel der Änderung oder Ergänzung des Planes anzugeben. In Anordnungen nach Satz 2 und 3 ist Vorsorge dafür zu treffen, dass die Tiere jederzeit die notwendige arzneiliche Versorgung erhalten. Die zuständige Behörde kann der Tierhalterin oder dem Tierhalter gegenüber Maßnahmen nach Satz 3 Nummer 4 auch dann anordnen, wenn diese Rechte der Tierhalterin oder des Tierhalters aus Verwaltungsakten widerrufen oder aus anderen Rechtsvorschriften einschränken, sofern die erforderliche Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln nicht durch andere wirksame Maßnahmen erreicht werden kann. Satz 6 gilt nicht, soweit unmittelbar geltende Rechtsvorschriften der Europäischen Gemeinschaft oder der Europäischen Union entgegenstehen. Anordnungen nach Satz 2 können von der zuständigen Behörde nur getroffen werden, wenn die Richtigkeit der der Behörde nach § 56 mitgeteilten Informationen von der Tierhalterin oder vom Tierhalter bestätigt wurde. Die Tierhalterin oder der Tierhalter hat die Richtigkeit nach Aufforderung durch die zuständige Behörde unverzüglich festzustellen und zu bestätigen.
+Ergibt die Prüfung der Tierhalterin oder des Tierhalters nach Satz 1 Nummer 1, dass die Behandlung mit den betroffenen Arzneimitteln verringert werden kann, hat die Tierhalterin oder der Tierhalter Schritte zu ergreifen, die zu einer Verringerung führen können. Die Tierhalterin oder der Tierhalter hat dafür Sorge zu tragen, dass die Maßnahme nach Satz 1 Nummer 1 und die in dem Plan nach Satz 1 Nummer 2 aufgeführten Schritte unter Gewährleistung der notwendigen arzneilichen Versorgung der Tiere durchgeführt werden. Sofern die nach dem Plan zu ergreifenden Maßnahmen nicht innerhalb von sechs Monaten erfüllt werden können, ist der Plan nach Satz 1 Nummer 2 um einen Zeitplan zu ergänzen.
 
-1.
+(3) Der Plan nach Absatz 2 Satz 1 Nummer 2 ist der zuständigen Behörde unaufgefordert für das erste Kalenderhalbjahr jeweils spätestens bis zum 1. Oktober des betreffenden Jahres und für das zweite Kalenderhalbjahr jeweils spätestens bis zum 1. April des Folgejahres schriftlich oder elektronisch zu übermitteln. Soweit es zur wirksamen Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich ist, trifft die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter unter Berücksichtigung des Standes der veterinärmedizinischen Wissenschaft die notwendigen Anordnungen und Maßnahmen, die zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich sind. Die zuständigen Behörden können insbesondere anordnen,
 
-2.
+1. dass der Plan unter Hinzuziehung einer anderen als der behandelnden Tierärztin oder eines anderen als des behandelnden Tierarztes zu ändern oder zu ergänzen ist,
 
-3.
+2. dass allgemein anerkannte Leitlinien über die Anwendung von antibiotisch wirksamen Arzneimitteln zu beachten sind,
 
-4.
+3. dass die Tiere zu impfen sind,
 
-5.
+4. im Hinblick auf die Vorbeugung vor Erkrankungen unter Berücksichtigung des Standes der guten fachlichen Praxis in der Landwirtschaft oder der guten hygienischen Praxis in der Tierhaltung Anforderungen an die Haltung der Tiere, insbesondere hinsichtlich der Fütterung, der Hygiene, der Art und Weise der Mast einschließlich der Mastdauer, der Ausstattung der Ställe sowie deren Einrichtung und der Besatzdichte, oder
 
-(4) Hat die Tierhalterin oder der Tierhalter Anordnungen nach Absatz 3 Satz 2, auch in Verbindung mit Satz 3, im Fall des Absatzes 3 Satz 3 Nummer 3 auch in Verbindung mit Absatz 3 Satz 6, nicht befolgt und liegt die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Tierart unter Berücksichtigung der Nutzungsart festgestellte betriebliche halbjährliche Therapiehäufigkeit deshalb wiederholt oberhalb der bundesweiten jährlichen Kennzahl 2, kann die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter anordnen, Für die vertiefte mikrobiologische tierärztliche Diagnostik nach Satz 1 Nummer 1 müssen zu geeigneten Zeitpunkten Proben von Tieren und ihrer Haltungsumgebung gezogen werden, um diese auf das Vorkommen von vermutlich krankheitsverursachenden Bakterien einschließlich deren Resistenzeigenschaften zu untersuchen. Die Ergebnisse der nach Satz 1 Nummer 1 durchgeführten vertieften mikrobiologischen tierärztlichen Diagnostik sind nach ihrer Auswertung von der Tierhalterin oder dem Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes im darauffolgenden Maßnahmenplan und bei einer weiteren Behandlung mit antibiotisch wirksamen Arzneimitteln zu berücksichtigen. Die Anordnung des Ruhens der Tierhaltung nach Satz 1 Nummer 2 ist aufzuheben, sobald sichergestellt ist, dass die in Satz 1 bezeichneten Anordnungen befolgt werden.
+5. dass antibiotisch wirksame Arzneimittel für einen bestimmten Zeitraum in einem Tierhaltungsbetrieb nur durch eine Tierärztin oder einen Tierarzt angewendet werden dürfen, wenn die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Nutzungsart nach Anlage 1 Spalte 3 festgestellte halbjährliche Therapiehäufigkeit zweimal in Folge erheblich oberhalb der bundesweiten jährlichen Kennzahl 2 liegt.
 
-1.
+In einer Anordnung nach Satz 3 Nummer 1 ist das Ziel der Änderung oder Ergänzung des Planes anzugeben. In Anordnungen nach Satz 2 und 3 ist Vorsorge dafür zu treffen, dass die Tiere jederzeit die notwendige arzneiliche Versorgung erhalten. Die zuständige Behörde kann der Tierhalterin oder dem Tierhalter gegenüber Maßnahmen nach Satz 3 Nummer 4 auch dann anordnen, wenn diese Rechte der Tierhalterin oder des Tierhalters aus Verwaltungsakten widerrufen oder aus anderen Rechtsvorschriften einschränken, sofern die erforderliche Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln nicht durch andere wirksame Maßnahmen erreicht werden kann. Satz 6 gilt nicht, soweit unmittelbar geltende Rechtsvorschriften der Europäischen Gemeinschaft oder der Europäischen Union entgegenstehen. Anordnungen nach Satz 2 können von der zuständigen Behörde nur getroffen werden, wenn die Richtigkeit der der Behörde nach § 56 mitgeteilten Informationen von der Tierhalterin oder vom Tierhalter bestätigt wurde. Die Tierhalterin oder der Tierhalter hat die Richtigkeit nach Aufforderung durch die zuständige Behörde unverzüglich festzustellen und zu bestätigen.
 
-2.
+(4) Hat die Tierhalterin oder der Tierhalter Anordnungen nach Absatz 3 Satz 2, auch in Verbindung mit Satz 3, im Fall des Absatzes 3 Satz 3 Nummer 3 auch in Verbindung mit Absatz 3 Satz 6, nicht befolgt und liegt die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Tierart unter Berücksichtigung der Nutzungsart festgestellte betriebliche halbjährliche Therapiehäufigkeit deshalb wiederholt oberhalb der bundesweiten jährlichen Kennzahl 2, kann die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter anordnen,
+
+1. dass der Tierhalter oder die Tierhalterin eine vertiefte mikrobiologische tierärztliche Diagnostik des im Betrieb auftretenden bakteriellen Infektionsgeschehens nach Maßgabe einer Rechtsverordnung nach § 61 Absatz 4 Nummer 4 zu veranlassen hat,
+
+2. dass die Tierhaltung im Betrieb der Tierhalterin oder des Tierhalters für einen bestimmten Zeitraum, längstens für drei Jahre, ruht.
+
+Für die vertiefte mikrobiologische tierärztliche Diagnostik nach Satz 1 Nummer 1 müssen zu geeigneten Zeitpunkten Proben von Tieren und ihrer Haltungsumgebung gezogen werden, um diese auf das Vorkommen von vermutlich krankheitsverursachenden Bakterien einschließlich deren Resistenzeigenschaften zu untersuchen. Die Ergebnisse der nach Satz 1 Nummer 1 durchgeführten vertieften mikrobiologischen tierärztlichen Diagnostik sind nach ihrer Auswertung von der Tierhalterin oder dem Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes im darauffolgenden Maßnahmenplan und bei einer weiteren Behandlung mit antibiotisch wirksamen Arzneimitteln zu berücksichtigen. Die Anordnung des Ruhens der Tierhaltung nach Satz 1 Nummer 2 ist aufzuheben, sobald sichergestellt ist, dass die in Satz 1 bezeichneten Anordnungen befolgt werden.
 
 (5) Bei einer wiederholten Überschreitung der bundesweiten jährlichen Kennzahl 2 im auf das Halbjahr der ersten Überschreitung folgenden Halbjahr ist keine Erstellung und Übermittlung eines Maßnahmenplans erforderlich.
 
+§ 58 Absatz 1 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 4 Buchstabe a des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (1) Zur wirksamen Verringerung der Anwendung von antibiotisch wirksamen Arzneimitteln hat die Person, die Tiere der Nutzungsarten nach der Anlage 1 Spalte 3 berufs- oder gewerbsmäßig hält,
+
+1. jeweils spätestens am 1. März eines jeden Jahres festzustellen, ob die betriebliche jährliche Therapiehäufigkeit im vorangegangenen Kalenderjahr für die jeweilige von ihr oder ihm gehaltene Nutzungsart nach Anlage 1 Spalte 3, bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, oberhalb der bundesweiten jährlichen Kennzahl 1 oder 2 liegt,
+
+2. die Feststellung nach Nummer 1 unverzüglich in ihren betrieblichen Unterlagen aufzuzeichnen.
+
+§ 58 Absatz 2 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 4 Buchstabe b des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (2) Liegt die betriebliche jährliche Therapiehäufigkeit einer Tierhalterin oder eines Tierhalters bezogen auf den Tierhaltungsbetrieb, für den ihr oder ihm nach den tierseuchenrechtlichen Vorschriften über den Verkehr mit Vieh eine Registriernummer zugeteilt worden ist, 1. oberhalb der bundesweiten jährlichen Kennzahl 1, hat die Tierhalterin oder der Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes zu prüfen, welche Gründe zu dieser Überschreitung geführt haben können und wie die Behandlung der jeweiligen Nutzungsart nach Anlage 1 Spalte 3 mit antibiotisch wirksamen Arzneimitteln verringert werden kann, oder 2. oberhalb der bundesweiten jährlichen Kennzahl 2, hat die Tierhalterin oder der Tierhalter auf der Grundlage einer tierärztlichen Beratung spätestens bis zum Ablauf des 1. April des betreffenden Jahres einen Plan zu erstellen, der Maßnahmen enthält, die eine Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln zum Ziel haben. Ergibt die Prüfung der Tierhalterin oder des Tierhalters nach Satz 1 Nummer 1, dass die Behandlung mit den betroffenen Arzneimitteln verringert werden kann, hat die Tierhalterin oder der Tierhalter Schritte zu ergreifen, die zu einer Verringerung führen können. Die Tierhalterin oder der Tierhalter hat dafür Sorge zu tragen, dass die Maßnahme nach Satz 1 Nummer 1 und die in dem Plan nach Satz 1 Nummer 2 aufgeführten Schritte unter Gewährleistung der notwendigen arzneilichen Versorgung der Tiere durchgeführt werden. Sofern die nach dem Plan zu ergreifenden Maßnahmen nicht innerhalb von sechs Monaten erfüllt werden können, ist der Plan nach Satz 1 Nummer 2 um einen Zeitplan zu ergänzen.
+
+§ 58 Absatz 3 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 4 Buchstabe c des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (3) Der Plan nach Absatz 2 Satz 1 Nummer 2 ist der zuständigen Behörde unaufgefordert spätestens bis zum Ablauf des 1. April des betreffenden Jahres schriftlich oder elektronisch zu übermitteln. Soweit es zur wirksamen Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich ist, trifft die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter unter Berücksichtigung des Standes der veterinärmedizinischen Wissenschaft die notwendigen Anordnungen und Maßnahmen, die zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich sind. Die zuständigen Behörden können insbesondere anordnen, 1. dass der Plan unter Hinzuziehung einer anderen als der behandelnden Tierärztin oder eines anderen als des behandelnden Tierarztes zu ändern oder zu ergänzen ist, 2. dass allgemein anerkannte Leitlinien über die Anwendung von antibiotisch wirksamen Arzneimitteln zu beachten sind, 3. dass die Tiere zu impfen sind, 4. im Hinblick auf die Vorbeugung vor Erkrankungen unter Berücksichtigung des Standes der guten fachlichen Praxis in der Landwirtschaft oder der guten hygienischen Praxis in der Tierhaltung Anforderungen an die Haltung der Tiere, insbesondere hinsichtlich der Fütterung, der Hygiene, der Art und Weise der Mast einschließlich der Mastdauer, der Ausstattung der Ställe sowie deren Einrichtung und der Besatzdichte, oder 5. dass antibiotisch wirksame Arzneimittel für einen bestimmten Zeitraum in einem Tierhaltungsbetrieb nur durch eine Tierärztin oder einen Tierarzt angewendet werden dürfen, wenn die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Nutzungsart nach Anlage 1 Spalte 3 festgestellte betriebliche jährliche Therapiehäufigkeit zweimal in Folge erheblich oberhalb der bundesweiten jährlichen Kennzahl 2 liegt. In einer Anordnung nach Satz 3 Nummer 1 ist das Ziel der Änderung oder Ergänzung des Planes anzugeben. In Anordnungen nach Satz 2 und 3 ist Vorsorge dafür zu treffen, dass die Tiere jederzeit die notwendige arzneiliche Versorgung erhalten. Die zuständige Behörde kann der Tierhalterin oder dem Tierhalter gegenüber Maßnahmen nach Satz 3 Nummer 4 auch dann anordnen, wenn diese Rechte der Tierhalterin oder des Tierhalters aus Verwaltungsakten widerrufen oder aus anderen Rechtsvorschriften einschränken, sofern die erforderliche Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln nicht durch andere wirksame Maßnahmen erreicht werden kann. Satz 6 gilt nicht, soweit unmittelbar geltende Rechtsvorschriften der Europäischen Gemeinschaft oder der Europäischen Union entgegenstehen. Anordnungen nach Satz 2 können von der zuständigen Behörde nur getroffen werden, wenn die Richtigkeit der der Behörde nach § 56 mitgeteilten Informationen von der Tierhalterin oder vom Tierhalter bestätigt wurde. Die Tierhalterin oder der Tierhalter hat die Richtigkeit nach Aufforderung durch die zuständige Behörde unverzüglich festzustellen und zu bestätigen.
+
+§ 58 Absatz 4 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 4 Buchstabe e des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (4) Hat die Tierhalterin oder der Tierhalter Anordnungen nach Absatz 3 Satz 2, auch in Verbindung mit Satz 3, im Fall des Absatzes 3 Satz 3 Nummer 3 auch in Verbindung mit Absatz 3 Satz 6, nicht befolgt und liegt die für die jeweilige von einer Tierhalterin oder einem Tierhalter gehaltene Tierart unter Berücksichtigung der Nutzungsart festgestellte betriebliche jährliche Therapiehäufigkeit deshalb wiederholt oberhalb der bundesweiten jährlichen Kennzahl 2, kann die zuständige Behörde gegenüber der Tierhalterin oder dem Tierhalter anordnen, 1. dass der Tierhalter oder die Tierhalterin eine vertiefte mikrobiologische tierärztliche Diagnostik des im Betrieb auftretenden bakteriellen Infektionsgeschehens nach Maßgabe einer Rechtsverordnung nach § 61 Absatz 4 Nummer 4 zu veranlassen hat, 2. dass die Tierhaltung im Betrieb der Tierhalterin oder des Tierhalters für einen bestimmten Zeitraum, längstens für drei Jahre, ruht. Für die vertiefte mikrobiologische tierärztliche Diagnostik nach Satz 1 Nummer 1 müssen zu geeigneten Zeitpunkten Proben von Tieren und ihrer Haltungsumgebung gezogen werden, um diese auf das Vorkommen von vermutlich krankheitsverursachenden Bakterien einschließlich deren Resistenzeigenschaften zu untersuchen. Die Ergebnisse der nach Satz 1 Nummer 1 durchgeführten vertieften mikrobiologischen tierärztlichen Diagnostik sind nach ihrer Auswertung von der Tierhalterin oder dem Tierhalter unter Hinzuziehung einer Tierärztin oder eines Tierarztes im darauffolgenden Maßnahmenplan und bei einer weiteren Behandlung mit antibiotisch wirksamen Arzneimitteln zu berücksichtigen. Die Anordnung des Ruhens der Tierhaltung nach Satz 1 Nummer 2 ist aufzuheben, sobald sichergestellt ist, dass die in Satz 1 bezeichneten Anordnungen befolgt werden.
+
+Gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 4 Buchstabe f des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) wird am 1. Januar 2027 in § 58 Absatz 5 gestrichen.
+
 ### § 59 — Verarbeitung und Übermittlung von Daten
 
-(1) Unbeschadet des Artikels 57 der Verordnung (EU) 2019/6 dürfen die nach den §§ 55 bis 58 erhobenen Daten ausschließlich zu folgenden Zwecken verarbeitet werden: Die betrieblichen Kenngrößen nach Satz 1 Nummer 6 werden ausschließlich den Datenmeldenden jeweils zu den von ihnen gemeldeten Daten zur Kenntnis gegeben.
+(1) Unbeschadet des Artikels 57 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 dürfen die nach den §§ 55 bis 58 erhobenen Daten ausschließlich zu folgenden Zwecken verarbeitet werden:
 
-1.
+1. zur Ermittlung und Berechnung der Therapiehäufigkeit,
 
-2.
+2. zur Überwachung der Einhaltung der §§ 55 bis 58,
 
-3.
+3. zur Verfolgung und zur Ahndung von Verstößen gegen tierarzneimittelrechtliche Vorschriften,
 
-4.
+4. zur Durchführung einer Risikobewertung nach § 57 Absatz 4 Satz 3,
 
-5.
+5. für die Erstellung des Berichts nach § 57 Absatz 4 Satz 4,
 
-6.
+6. zur Berechnung weiterer betrieblicher und bundesweiter Kenngrößen und
 
-7.
+7. in pseudonymisierter Form zu wissenschaftlichen Zwecken.
+
+Die betrieblichen Kenngrößen nach Satz 1 Nummer 6 werden ausschließlich den Datenmeldenden jeweils zu den von ihnen gemeldeten Daten zur Kenntnis gegeben.
 
 (2) Die zuständige Behörde darf Daten nach den §§ 55 bis 58 an die für die Verfolgung von Verstößen zuständigen Behörden übermitteln, sofern sie Grund zu der Annahme hat, dass
 
-1.
+1. ein Verstoß vorliegt
 
-a)
+a) gegen das Lebensmittel- und Futtermittelrecht,
 
-b)
+b) das Tierschutzrecht oder
 
-c)
+c) das Tiergesundheitsrecht und
 
-2.
+2. diese Daten für die Verfolgung des Verstoßes erforderlich sind.
 
 ### § 60 — Resistenzmonitoring
 
@@ -1292,41 +1384,43 @@ Um die Wirksamkeit von Antibiotika zu überwachen, führt die zuständige Bundes
 
 ### § 61 — Verordnungsermächtigungen
 
-(1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates im Rahmen des Artikels 107 Absatz 7 der Verordnung (EU) 2019/6 die Anwendung bestimmter antimikrobieller Wirkstoffe bei Tieren weiter einzuschränken oder zu verbieten, wenn die Verabreichung derartiger antimikrobieller Wirkstoffe der sich aus den §§ 54 bis 58 ergebenden Strategie zur Verringerung der Verwendung von Tierarzneimitteln mit antibiotisch wirksamen Arzneimitteln zuwiderläuft. Insbesondere kann in einer Rechtsverordnung nach Satz 1 für die Anwendung von Tierarzneimitteln mit bestimmten antimikrobiellen Wirkstoffen, insbesondere dem Wirkstoff Colistin (Polymyxin E), geregelt werden, dass
+(1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates im Rahmen des Artikels 107 Absatz 7 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 die Anwendung bestimmter antimikrobieller Wirkstoffe bei Tieren weiter einzuschränken oder zu verbieten, wenn die Verabreichung derartiger antimikrobieller Wirkstoffe der sich aus den §§ 54 bis 58 ergebenden Strategie zur Verringerung der Verwendung von Tierarzneimitteln mit antibiotisch wirksamen Arzneimitteln zuwiderläuft. Insbesondere kann in einer Rechtsverordnung nach Satz 1 für die Anwendung von Tierarzneimitteln mit bestimmten antimikrobiellen Wirkstoffen, insbesondere dem Wirkstoff Colistin (Polymyxin E), geregelt werden, dass
 
-1.
+1. die Anwendung dieser Tierarzneimittel an die Erstellung eines Antibiogramms gebunden ist und
 
-2.
+2. diese Tierarzneimittel bei Tieren, die der Gewinnung von Lebensmitteln dienen, nicht nach den Bestimmungen des Artikels 113 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 angewendet werden dürfen.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über Art, Form und Inhalt der Mitteilungen der Tierhalterin oder des Tierhalters nach § 55 Absatz 1 und der Tierärztinnen und Tierärzte nach § 56 Absatz 1 zu regeln. In der Rechtsverordnung nach Satz 1 kann vorgesehen werden, dass Eine Rechtsverordnung nach Satz 2 Nummer 2 darf nur erlassen werden, soweit
+(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über Art, Form und Inhalt der Mitteilungen der Tierhalterin oder des Tierhalters nach § 55 Absatz 1 und der Tierärztinnen und Tierärzte nach § 56 Absatz 1 zu regeln. In der Rechtsverordnung nach Satz 1 kann vorgesehen werden, dass
 
-1.
+1. die Mitteilungen nach § 55 Absatz 1 durch die Übermittlung von Angaben oder Aufzeichnungen ersetzt werden können, die auf Grund anderer arzneimittelrechtlicher Vorschriften, insbesondere auf Grund einer Verordnung nach § 52 Absatz 1 Nummer 9, vorzunehmen sind,
 
-2.
+2. Betriebe bis zu einer bestimmten Bestandsgröße von den Anforderungen nach § 55 ausgenommen werden.
 
-1.
+Eine Rechtsverordnung nach Satz 2 Nummer 2 darf nur erlassen werden, soweit
 
-2.
+1. durch die Ausnahme für Betriebe das Erreichen des Zieles der Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln nicht gefährdet wird und
+
+2. die Repräsentativität der Ermittlung der bundesweiten jährlichen Kennzahlen erhalten bleibt.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates
 
-1.
+1. zum Zweck der Ermittlung des Medians und des dritten Quartils der bundesweiten jährlichen Kennzahlen Anforderungen und Einzelheiten der Berechnung festzulegen,
 
-2.
+2. die näheren Einzelheiten einschließlich des Verfahrens zu regeln zu
 
-a)
+a) der Auskunftserteilung nach § 57 Absatz 7 und
 
-b)
+b) der Löschung der Daten nach § 57 Absatz 8.
 
 (4) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates die näheren Einzelheiten zu regeln über
 
-1.
+1. die Aufzeichnung nach § 58 Absatz 1 Nummer 2,
 
-2.
+2. Inhalt und Umfang des in § 58 Absatz 2 Satz 1 Nummer 2 genannten Planes zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln,
 
-3.
+3. die Anforderung an die Übermittlung einschließlich des Verfahrens nach § 58 Absatz 3 Satz 1 und
 
-4.
+4. die vertiefte mikrobiologische tierärztliche Diagnostik nach § 58 Absatz 4 Satz 1 Nummer 1 und dabei insbesondere Anforderungen an die Probenahme, die Untersuchungseinrichtung und die Durchführung und Dokumentation der Untersuchung festzulegen.
 
 (5) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Fische, die der Gewinnung von Lebensmitteln dienen, in den Anwendungsbereich der §§ 54 bis 59 und der zur Durchführung dieser Vorschriften erlassenen Rechtsverordnungen einzubeziehen, soweit dies für die Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln erforderlich ist.
 
@@ -1336,25 +1430,31 @@ b)
 
 ### § 61a — Tierärztliche Mitteilungen über die Anwendung antimikrobiell wirksamer Arzneimittel nach der Delegierten Verordnung (EU) 2021/578
 
-(1) Tierärztinnen und Tierärzte, die mit den in den Nummern 3 und 4 Absatz 1 bis 5 und 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Bundesoberbehörde zu den in Artikel 57 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und in § 61b Absatz 2 Satz 1 genannten Zwecken Mitteilungen nach Maßgabe der Absätze 2 und 3 zu machen.
+(1) Tierärztinnen und Tierärzte, die
 
-1.
+1. Enten, Gänse, Schafe, Ziegen, Fische der Arten Atlantischer Lachs, Regenbogenforelle, Goldbrasse, Wolfsbarsch und Karpfen, Pferde oder der Gewinnung von Lebensmitteln dienende Kaninchen oder
 
-2.
+2. Hunde, Katzen oder Füchse oder Nerze, wenn diese Füchse oder Nerze als Pelztiere gehalten werden,
 
-(2) Mitzuteilen sind: Die Angabe des Namens nach Satz 1 Nummer 1 kann durch die Angabe des Namens der Praxis ersetzt werden.
+mit den in den Nummern 3 und 4 Absatz 1 bis 5 und 10 des Anhangs der Delegierten Verordnung (EU) 2021/578 in der Fassung vom 29. Januar 2021 bezeichneten antibiotisch wirksamen Arzneimitteln behandeln, haben der zuständigen Bundesoberbehörde zu den in Artikel 57 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und in § 61b Absatz 2 Satz 1 genannten Zwecken Mitteilungen nach Maßgabe der Absätze 2 und 3 zu machen.
 
-1.
+(2) Mitzuteilen sind:
 
-2.
+1. der Name der behandelnden Tierärztin oder des behandelnden Tierarztes und die Praxisanschrift,
 
-3.
+2. die Angaben nach den Nummern 4 bis 6 und 9 des Anhangs II der Verordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
 
-4.
+3. die insgesamt verschriebene, angewendete oder abgegebene Menge dieser Arzneimittel und
+
+4. die jeweilige Tierart der behandelten Tiere.
+
+Die Angabe des Namens nach Satz 1 Nummer 1 kann durch die Angabe des Namens der Praxis ersetzt werden.
 
 (3) Die Mitteilung hat elektronisch zu erfolgen. Die Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies elektronisch unter Nennung des Dritten der zuständigen Bundesoberbehörde angezeigt hat. Die Mitteilung ist für jedes Kalenderhalbjahr bis zum Ablauf des 14. Januar des Folgejahres zu machen.
 
 (4) Die zuständige Bundesoberbehörde ist befugt, die in Absatz 2 genannten Daten zu den in Absatz 1 genannten Zwecken zu erheben, zu speichern und zu verwenden.
+
+§ 61a Absatz 3 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 5 des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: (3) Die Mitteilung hat elektronisch zu erfolgen. Die Mitteilung kann durch Dritte vorgenommen werden, sofern die Tierärztin oder der Tierarzt dies elektronisch unter Nennung des Dritten der zuständigen Bundesoberbehörde angezeigt hat. Die Mitteilung ist für jedes Kalenderjahr bis zum Ablauf des 14. Januar des Folgejahres zu machen.“
 
 ### § 61b — Verarbeitung und Übermittlung von nach § 61a erhobenen Daten
 
@@ -1370,51 +1470,57 @@ b)
 
 ### § 62 — Verordnungsermächtigung zur Regelung von Betriebsverordnungen
 
-(1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates Betriebsverordnungen für Betriebe und Einrichtungen zu erlassen, Eine Rechtsverordnung nach Satz 1 ergeht im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, soweit es sich um Tierarzneimittel handelt, die radioaktiv sind oder bei deren Herstellung ionisierende Strahlen verwendet werden.
+(1) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates Betriebsverordnungen für Betriebe und Einrichtungen zu erlassen,
 
-1.
+1. die Tierarzneimittel oder veterinärmedizintechnische Produkte in den Geltungsbereich dieses Gesetzes verbringen,
 
-2.
+2. in denen Tierarzneimittel oder veterinärmedizintechnische Produkte entwickelt, hergestellt, geprüft, gelagert, verpackt oder auf dem Markt bereitgestellt werden und
 
-3.
+3. in denen sonst mit Tierarzneimitteln oder veterinärmedizintechnischen Produkten Handel getrieben wird, soweit es geboten ist, um einen ordnungsgemäßen Betrieb und die erforderliche Qualität der Tierarzneimittel sowie die Pharmakovigilanz sicherzustellen; dies gilt entsprechend für Wirkstoffe, die als Ausgangsstoffe für Tierarzneimittel verwendet werden, und andere zur Herstellung von Tierarzneimitteln bestimmte Stoffe.
 
-(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zur Erfüllung des in § 1 Absatz 1, auch in Verbindung mit Absatz 3, genannten Zwecks erforderlich ist, für Tierarzneimittel und veterinärmedizintechnische Produkte zu beschränken und die hierfür erforderlichen Maßnahmen vorzuschreiben. Hierbei kann insbesondere vorgeschrieben werden, dass
+Eine Rechtsverordnung nach Satz 1 ergeht im Einvernehmen mit dem Bundesministerium für Umwelt, Naturschutz und nukleare Sicherheit, soweit es sich um Tierarzneimittel handelt, die radioaktiv sind oder bei deren Herstellung ionisierende Strahlen verwendet werden.
 
-1.
+(2) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Wirtschaft und Klimaschutz durch Rechtsverordnung mit Zustimmung des Bundesrates, soweit es zur Erfüllung des in § 1 Absatz 1, auch in Verbindung mit Absatz 3, genannten Zwecks erforderlich ist, für Tierarzneimittel und veterinärmedizintechnische Produkte
 
-2.
+1. die Entwicklung und Herstellung,
 
-3.
+2. die Prüfung,
 
-4.
+3. die Lagerung und Verpackung,
 
-5.
+4. den Erwerb und die Bevorratung und
 
-1.
+5. die Bereitstellung auf dem Markt
 
-2.
+zu beschränken und die hierfür erforderlichen Maßnahmen vorzuschreiben. Hierbei kann insbesondere vorgeschrieben werden, dass
 
-3.
+1. über die in Satz 1 genannten Tätigkeiten Nachweise zu führen und aufzubewahren sind,
 
-4.
+2. das die Tätigkeiten nach Satz 1 durchführende Personal bestimmte Anforderungen zu erfüllen hat,
 
-5.
+3. bestimmte Anforderungen an die Beschaffenheit, Größe und Einrichtung der Räume einzuhalten sind, in denen die Tätigkeiten nach Satz 1 stattfinden,
 
-6.
+4. bestimmte Anforderungen an die erforderliche Hygiene bei der Durchführung der in Satz 1 genannten Tätigkeiten einzuhalten sind,
 
-7.
+5. bestimmte Anforderungen an die Beschaffenheit und Kennzeichnung der Behältnisse und Vorratsbehältnisse, auch für Ausgangsstoffe, einzuhalten sind, die bei den in Satz 1 genannten Tätigkeiten verwendet werden,
 
-8.
+6. Personen, Betriebe und Einrichtungen, die Tätigkeiten nach Satz 1 ausführen, ein System zu betreiben haben, das die Qualitätssicherung, die Gute Herstellungspraxis oder die gute fachliche Praxis einschließlich der Qualitätskontrolle und der periodischen Produktqualitätsüberprüfungen zum Gegenstand hat,
 
-9.
+7. Chargenproben in bestimmtem Umfang und mit bestimmter Lagerungsdauer zurückzustellen sind,
 
-10.
+8. nicht verkehrsfähige Tierarzneimittel und nicht verkehrsfähige veterinärmedizintechnische Produkte zu kennzeichnen, gesondert aufzubewahren oder zu vernichten sind,
 
-(3) In einer Rechtsverordnung nach Absatz 2 Satz 1, auch in Verbindung mit Absatz 2 Satz 2, können Vorschriften nach Satz 1 können auch für Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes erlassen werden.
+9. über die Haltung der bei der Herstellung und Prüfung von Tierarzneimitteln oder veterinärmedizintechnischen Produkten verwendeten Tiere Nachweise zu führen und aufzubewahren sind,
 
-1.
+10. Großhändlerinnen und Großhändler von Tierarzneimitteln oder veterinärmedizintechnischen Produkten im Rahmen ihrer Dienstbereitschaft bestimmte Anforderungen einzuhalten haben.
 
-2.
+(3) In einer Rechtsverordnung nach Absatz 2 Satz 1, auch in Verbindung mit Absatz 2 Satz 2, können
+
+1. Anforderungen an den Betrieb einer tierärztlichen Hausapotheke durch eine Tierärztin oder einen Tierarzt geregelt werden,
+
+2. die Anwendung von Tierarzneimitteln durch eine Tierärztin oder einen Tierarzt an den von ihr oder ihm behandelten Tieren beschränkt und die hierfür erforderlichen Maßnahmen geregelt werden.
+
+Vorschriften nach Satz 1 können auch für Arzneimittel nach § 2 Absatz 1, 2 und 3a des Arzneimittelgesetzes erlassen werden.
 
 (4) Eine Rechtsverordnung nach Absatz 1, auch in Verbindung mit Absatz 2 oder 3, gilt auch für Personen, die die in Absatz 1 genannten Tätigkeiten berufsmäßig ausüben.
 
@@ -1432,11 +1538,11 @@ Hinsichtlich der Regelungen zum Arzneibuch und der amtlichen Sammlung von Unters
 
 (3) Die zuständige Bundesoberbehörde ist die zuständige Behörde im Sinne
 
-1.
+1. der Vorschriften der Kapitel II bis V sowie der Artikel 102, 126 bis 130, 140, 143 und 155 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-2.
+2. des Artikels 98 Absatz 1 Buchstabe c der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022, soweit es sich um zulassungsbezogene Angaben handelt und die Antragstellerin oder der Antragsteller den Sitz außerhalb des Geltungsbereiches des Tierarzneimittelgesetzes hat, und
 
-3.
+3. der Delegierten Verordnungen und Durchführungsverordnungen, die auf Grundlage von in Nummer 1 bezeichneten Vorschriften der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erlassen wurden.
 
 (4) Die zuständige Bundesoberbehörde hat zur Verhütung einer unmittelbaren oder mittelbaren Gefährdung der Gesundheit von Mensch oder Tier die bei der Anwendung von Arzneimitteln und veterinärmedizintechnischen Produkten auftretenden Risiken, insbesondere Nebenwirkungen, Wechselwirkungen mit anderen Mitteln, Risiken durch gefälschte Tierarzneimittel, gefälschte Wirkstoffe oder gefälschte veterinärmedizintechnische Produkte sowie Risiken für die Umwelt auf Grund der Anwendung eines Tierarzneimittels, zentral zu erfassen, auszuwerten und die nach diesem Gesetz zu ergreifenden Maßnahmen zu koordinieren. Insbesondere koordiniert die zuständige Bundesoberbehörde die Maßnahmen bei Rückrufen von Tierarzneimitteln und veterinärmedizintechnischen Produkten sowie die Maßnahmen im Zusammenhang mit Qualitätsmängeln bei Wirkstoffen. Sie hat dabei mit den Dienststellen der Europäischen Arzneimittel-Agentur, den Tierarzneimittelbehörden anderer Staaten, den zuständigen Behörden der Länder, den Arzneimittelkommissionen der Kammern der Heilberufe, nationalen Pharmakovigilanzzentren sowie mit anderen Stellen zusammenzuwirken, die bei der Durchführung ihrer Aufgaben Tierarzneimittelrisiken erfassen. Die zuständige Bundesoberbehörde kann die Öffentlichkeit über Risiken von Tierarzneimitteln und veterinärmedizintechnischen Produkten und beabsichtigte Maßnahmen informieren.
 
@@ -1444,39 +1550,41 @@ Hinsichtlich der Regelungen zum Arzneibuch und der amtlichen Sammlung von Unters
 
 (1) Zuständige Bundesoberbehörde im Sinne dieses Gesetzes ist
 
-1.
+1. das Paul-Ehrlich-Institut
 
-a)
+a) für immunologische Tierarzneimittel und für inaktivierte immunologische Tierarzneimittel nach Artikel 2 Absatz 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-b)
+b) im Bereich Immuntherapie für
 
-aa)
+aa) monoklonale Antikörper und
 
-bb)
+bb) Tierarzneimittel für neuartige Therapien und
 
-c)
+c) für Tierallergene,
 
-2.
+2. im Übrigen das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit.
 
-(2) Soweit Auswirkungen auf die Umwelt zu bewerten sind, entscheidet die zuständige Bundesoberbehörde In den Verfahren nach Satz 1 übermittelt die zuständige Bundesoberbehörde dem Umweltbundesamt die zur Beurteilung der Auswirkungen auf die Umwelt erforderlichen Angaben und Unterlagen und räumt dem Umweltbundesamt eine angemessene Frist zur Stellungnahme ein.
+(2) Soweit Auswirkungen auf die Umwelt zu bewerten sind, entscheidet die zuständige Bundesoberbehörde
 
-1.
+1. im Einvernehmen mit dem Umweltbundesamt
 
-a)
+a) bei Zulassungen nach Kapitel III der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und nach § 22 Absatz 1 und 2,
 
-b)
+b) bei Änderungen von Zulassungsbedingungen nach Kapitel IV Abschnitt 3 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und nach § 22 Absatz 4,
 
-c)
+c) bei der Harmonisierung von Fachinformationen von national zugelassenen Tierarzneimitteln nach Artikel 72 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und
 
-d)
+d) bei der Erarbeitung von Stellungnahmen in Verfahren zur Befassung im Interesse der Union nach den Artikeln 82 bis 84 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie
 
-2.
+2. im Benehmen mit dem Umweltbundesamt
 
-a)
+a) bei der Einstufung von Tierarzneimitteln nach Artikel 34 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und nach § 23,
 
-b)
+b) bei Maßnahmen nach den Artikel 79 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und
 
-c)
+c) bei befristeten Sicherheitsbeschränkungen und bei der Anordnung des Ruhens und dem Widerruf einer Zulassung und bei der Aufforderung zur Beantragung einer Änderung der Zulassungsbedingungen nach den Artikeln 129 und 130 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 oder nach § 22 Absatz 5.
+
+In den Verfahren nach Satz 1 übermittelt die zuständige Bundesoberbehörde dem Umweltbundesamt die zur Beurteilung der Auswirkungen auf die Umwelt erforderlichen Angaben und Unterlagen und räumt dem Umweltbundesamt eine angemessene Frist zur Stellungnahme ein.
 
 (3) Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit und dem Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz durch Rechtsverordnung mit Zustimmung des Bundesrates die Zuständigkeit der Behörden des Bundes abweichend von den Absätzen 1 und 2 sowie von § 64 Absatz 3 zu regeln.
 
@@ -1486,23 +1594,23 @@ c)
 
 (1) Die für die Durchführung dieses Gesetzes zuständigen Behörden und Stellen des Bundes und der Länder haben sich gegenseitig
 
-1.
+1. die für den Vollzug des Gesetzes zuständigen Behörden und Stellen mitzuteilen,
 
-2.
+2. bei Zuwiderhandlungen und bei Verdacht auf Zuwiderhandlungen gegen Vorschriften dieses Gesetzes, der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union im Geltungsbereich dieses Gesetzes für den jeweiligen Zuständigkeitsbereich unverzüglich zu unterrichten und bei der Ermittlungstätigkeit zu unterstützen sowie
 
-3.
+3. über Rückrufe von Tierarzneimitteln und veterinärmedizintechnischen Produkten sowie über Maßnahmen im Zusammenhang mit Qualitätsmängeln bei Wirkstoffen zu informieren, die zu einem Versorgungsmangel mit Tierarzneimitteln führen können.
 
 (2) Die zuständigen Behörden
 
-1.
+1. erteilen der zuständigen Behörde eines anderen Mitgliedstaates auf begründetes Ersuchen Auskünfte und übermitteln die erforderlichen Urkunden und Schriftstücke, um ihr die Überwachung der Einhaltung der für Tierarzneimittel geltenden Vorschriften zu ermöglichen,
 
-2.
+2. überprüfen alle von der ersuchenden Behörde eines anderen Mitgliedstaates mitgeteilten Sachverhalte und Auskünfte, teilen ihr das Ergebnis der Prüfung mit und unterrichten das Bundesministerium für Ernährung und Landwirtschaft darüber.
 
 (3) Die zuständigen Behörden teilen den zuständigen Behörden eines anderen Mitgliedstaates alle Tatsachen und Sachverhalte mit, die für die Überwachung der Einhaltung der für Tierarzneimittel geltenden Vorschriften in diesem Mitgliedstaat erforderlich sind, insbesondere bei Zuwiderhandlungen und bei Verdacht auf Zuwiderhandlungen gegen für Tierarzneimittel geltende Vorschriften.
 
 (4) Die zuständigen Behörden können, soweit dies zur Einhaltung der Anforderungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Rechtsverordnungen erforderlich oder durch Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union vorgeschrieben ist, Daten, die sie im Rahmen der Überwachung gewonnen haben, anderen zuständigen Behörden des Landes, den zuständigen Behörden anderer Länder, des Bundes oder anderer Mitgliedstaaten, der Europäischen Kommission, der Europäischen Arzneimittel-Agentur oder den zuständigen Stellen des Europarates mitteilen.
 
-(5) Auskünfte, Mitteilungen und die Übermittlung von Urkunden und Schriftstücken über Kontrollen nach Artikel 123 der Verordnung (EU) 2019/6 erfolgen an die Europäische Kommission, sofern sie Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum betreffen, die keine Mitgliedstaaten sind.
+(5) Auskünfte, Mitteilungen und die Übermittlung von Urkunden und Schriftstücken über Kontrollen nach Artikel 123 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 erfolgen an die Europäische Kommission, sofern sie Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum betreffen, die keine Mitgliedstaaten sind.
 
 (6) Der Verkehr mit den zuständigen Behörden anderer Staaten, Stellen des Europarates, der Europäischen Arzneimittel-Agentur und der Europäischen Kommission obliegt dem Bundesministerium. Das Bundesministerium für Ernährung und Landwirtschaft kann diese Befugnis auf die zuständigen Bundesoberbehörden oder durch Rechtsverordnung mit Zustimmung des Bundesrates auf die zuständigen obersten Landesbehörden übertragen. Ferner kann das Bundesministerium im Einzelfall der zuständigen obersten Landesbehörde die Befugnis übertragen, sofern diese ihr Einverständnis damit erklärt. Die obersten Landesbehörden können die Befugnisse nach den Sätzen 2 und 3 auf andere Behörden übertragen.
 
@@ -1510,7 +1618,7 @@ c)
 
 (1) Die nach dem Lebensmittel- und Futtermittelgesetzbuch, dem Tierschutzgesetz sowie dem Tiergesundheitsgesetz für die Erhebung der Daten für die Anzeige und die Registrierung von Vieh haltenden Betrieben zuständigen Behörden sind befugt, der nach § 64 zuständigen Behörde auf Ersuchen die angeforderten Daten zu übermitteln, soweit dies zur Wahrnehmung der Aufgaben nach dem Lebensmittel-, Futtermittel-, Tierschutz- und Tierseuchenrecht erforderlich ist.
 
-(2) Die zuständigen Behörden nach § 64 sind befugt, die im Rahmen der Überwachung der Abgabe nach § 44 Absatz 1 Satz 3 Nummer 4 und § 45 Absatz 1 Satz 1 Nummer 2 sowie des Bezuges von Tierarzneimitteln nach § 49 Absatz 5 und 6 erforderlichen Daten zu erheben, zu speichern, zu verwenden und an die für die Überwachung von Arzneifuttermitteln und Zwischenerzeugnissen nach der Verordnung (EU) 2019/4 zuständigen Behörden zu übermitteln, soweit dies für die Überwachung des Verkehrs mit Arzneifuttermitteln jeweils erforderlich ist.
+(2) Die zuständigen Behörden nach § 64 sind befugt, die im Rahmen der Überwachung der Abgabe nach § 44 Absatz 1 Satz 3 Nummer 4 und § 45 Absatz 1 Satz 1 Nummer 2 sowie des Bezuges von Tierarzneimitteln nach § 49 Absatz 5 und 6 erforderlichen Daten zu erheben, zu speichern, zu verwenden und an die für die Überwachung von Arzneifuttermitteln und Zwischenerzeugnissen nach der Verordnung (EU) 2019/4 in der Fassung vom 11. Dezember 2018 zuständigen Behörden zu übermitteln, soweit dies für die Überwachung des Verkehrs mit Arzneifuttermitteln jeweils erforderlich ist.
 
 (3) Die Daten sind unverzüglich zu löschen, sobald sie zur Aufgabenerfüllung der jeweiligen Behörde nicht mehr erforderlich sind, spätestens nach Ablauf von drei Jahren. Die Frist beginnt mit Ablauf desjenigen Jahres, in dem die Daten übermittelt worden sind.
 
@@ -1528,37 +1636,39 @@ c)
 
 (5) In dem Informationssystem nach Absatz 1 werden Daten, auch personenbezogener Art, gespeichert über
 
-1.
+1. Zulassungen nach Artikel 5 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und § 22, Entscheidungen nach § 7 Absatz 8 sowie Angaben, die im Rahmen der Zulassung erhoben worden sind, einschließlich Angaben zu Änderungsanzeigen und den medizinischen, pharmazeutischen und pharmakologischen Eigenschaften von Tierarzneimitteln, Wirkstoffen oder sonstigen Bestandteilen,
 
-2.
+2. die Einstufung von Tierarzneimitteln nach Artikel 34 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und § 24 Absatz 1,
 
-3.
+3. die Pharmakovigilanz im Sinne von Artikel 74 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-4.
+4. Herstellungserlaubnisse nach Artikel 88 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und § 28,
 
-5.
+5. Registrierungen nach Artikel 95 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie Angaben, die im Rahmen der Registrierung erhoben worden sind, einschließlich Angaben zu Änderungsanzeigen und den medizinischen, pharmazeutischen und pharmakologischen Eigenschaften von Tierarzneimitteln, Wirkstoffen oder sonstigen Bestandteilen,
 
-6.
+6. Großhandelsvertriebserlaubnisse nach Artikel 99 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und § 29,
 
-7.
+7. die Abgabe und den Bezug von parallel gehandelten Tierarzneimitteln im Sinne von Artikel 102 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022,
 
-8.
+8. Anzeigen nach § 79 Absatz 1,
 
-9.
+9. Wirkstoffe und sonstige Bestandteile, die bei der Tierarzneimittelherstellung verwendet werden oder früher verwendet worden sind,
 
-10.
+10. die Kategorisierung eines Tierarzneimittels als apothekenpflichtig nach § 40 Absatz 1,
 
-11.
+11. Ergebnisse von Kontrollen nach § 72 Absatz 5 und
 
-12.
+12. behördliche Maßnahmen nach § 76 Absatz 1, die für die Überwachung des Tierarzneimittelverkehrs von Bedeutung sind.
 
 (6) In dem Informationssystem können weitere tierarzneimittelbezogene Daten, wie Daten zu Risiken, Absatzmengen, Verschreibungsvolumen und in Verkehr gebrachte Packungsgrößen gespeichert werden, soweit dies zur Wahrnehmung der Aufgaben des Bundesinstituts für Arzneimittel und Medizinprodukte oder der anderen in den §§ 64 und 65 genannten Behörden erforderlich ist.
 
-(7) Die für die Öffentlichkeit allgemein zugängliche Datenbank für Tierarzneimittel nach Absatz 4 enthält Zu den Informationen nach Satz 1 Nummer 2 zählen insbesondere Angaben über den Zulassungsstatus, den Registrierungsstatus homöopathischer Tierarzneimittel, die Packungsbeilage und die Fachinformation, den öffentlichen Beurteilungsbericht sowie den Namen und die Anschrift der jeweils verantwortlichen Personen, Betriebe und Einrichtungen, die das Tierarzneimittel auf dem Markt bereitstellen. Die Informationen sowie deren Änderungen sind unverzüglich zur Verfügung zu stellen. Die Vorschriften zum Schutz personenbezogener Daten, zum Schutz des geistigen Eigentums und zum Schutz von Betriebs- und Geschäftsgeheimnissen bleiben unberührt.
+(7) Die für die Öffentlichkeit allgemein zugängliche Datenbank für Tierarzneimittel nach Absatz 4 enthält
 
-1.
+1. Daten über Produktmerkmale sowie
 
-2.
+2. Informationen, die mit Tierarzneimitteln oder deren Bereitstellung in Zusammenhang stehen, sowie alle Änderungen dieser Informationen.
+
+Zu den Informationen nach Satz 1 Nummer 2 zählen insbesondere Angaben über den Zulassungsstatus, den Registrierungsstatus homöopathischer Tierarzneimittel, die Packungsbeilage und die Fachinformation, den öffentlichen Beurteilungsbericht sowie den Namen und die Anschrift der jeweils verantwortlichen Personen, Betriebe und Einrichtungen, die das Tierarzneimittel auf dem Markt bereitstellen. Die Informationen sowie deren Änderungen sind unverzüglich zur Verfügung zu stellen. Die Vorschriften zum Schutz personenbezogener Daten, zum Schutz des geistigen Eigentums und zum Schutz von Betriebs- und Geschäftsgeheimnissen bleiben unberührt.
 
 ### § 69 — Datenübermittlungen an das Informationssystem; Verordnungsermächtigung
 
@@ -1566,13 +1676,13 @@ c)
 
 (2) Herstellerinnen, Hersteller sowie Inhaberinnen und Inhaber einer Großhandelsvertriebserlaubnis übermitteln die in § 45 Absatz 6 genannten Daten der zuständigen Bundesoberbehörde durch Datenfernübertragung oder auf automatisiert verarbeitbaren Datenträgern. Dabei sind anzugeben:
 
-1.
+1. die jährlich abgegebene Gesamtmenge, aufgeschlüsselt nach den ersten beiden Ziffern der Postleitzahl der Anschrift der jeweiligen Empfängerin oder des jeweiligen Empfängers, sowie
 
-2.
+2. für das jeweils abgegebene Tierarzneimittel
 
-a)
+a) im Fall des § 45 Absatz 6 Nummer 1 die Angaben nach den Nummern 4 bis 6 und 8 des Anhangs I der Durchführungsverordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022,
 
-b)
+b) im Fall des § 45 Absatz 6 Nummer 2 die Zulassungsnummer.
 
 (3) Eine Übermittlung der in Absatz 2 genannten Daten durch die zuständige Bundesoberbehörde an andere Stellen ist zulässig, soweit dies zur Wahrnehmung der diesen Stellen obliegenden Aufgaben erforderlich ist und öffentliche Belange dem nicht entgegenstehen. Die Vorschriften zum Schutz personenbezogener Daten, zum Schutz des geistigen Eigentums und zum Schutz von Betriebs- und Geschäftsgeheimnissen bleiben unberührt.
 
@@ -1588,7 +1698,7 @@ b)
 
 (1) Das Bundesministerium für Ernährung und Landwirtschaft, das Bundesministerium für Gesundheit und das Bundesministerium für Umwelt, Naturschutz, nukleare Sicherheit und Verbraucherschutz, die in § 65 genannten Bundesoberbehörden sowie die zuständigen Stellen der Länder sind befugt, die in dem Informationssystem nach § 68 Absatz 5 gespeicherten Daten abzurufen, soweit dies zur Wahrnehmung ihrer Aufgaben jeweils erforderlich ist. Die Verantwortung für die Zulässigkeit des einzelnen automatisierten Abrufs trägt die abrufende Stelle. Das Bundesinstitut für Arzneimittel und Medizinprodukte überprüft die Zulässigkeit des Abrufs nur, wenn dazu Anlass besteht.
 
-(2) Das Bundesinstitut für Arzneimittel und Medizinprodukte legt im Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik insbesondere unter Beachtung der Vorgaben der Artikel 24, 25 und 32 der Verordnung (EU) 2016/679 nähere Anforderungen an das Datenformat sowie die Anforderungen an die Sicherheit gegen unbefugte Zugriffe auf die gespeicherten Daten und bei der Datenübertragung fest. Diese haben dem Stand der Technik zu entsprechen und sind vom Bundesinstitut für Arzneimittel und Medizinprodukte im Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik fortlaufend anzupassen.
+(2) Das Bundesinstitut für Arzneimittel und Medizinprodukte legt im Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik insbesondere unter Beachtung der Vorgaben der Artikel 24, 25 und 32 der Verordnung (EU) 2016/679 in der Fassung vom 27. April 2016 nähere Anforderungen an das Datenformat sowie die Anforderungen an die Sicherheit gegen unbefugte Zugriffe auf die gespeicherten Daten und bei der Datenübertragung fest. Diese haben dem Stand der Technik zu entsprechen und sind vom Bundesinstitut für Arzneimittel und Medizinprodukte im Einvernehmen mit dem Bundesamt für Sicherheit in der Informationstechnik fortlaufend anzupassen.
 
 (3) Das Bundesinstitut für Arzneimittel und Medizinprodukte hat über die Abrufe Aufzeichnungen zu fertigen, die die bei der Durchführung der Abrufe verwendeten Daten, den Tag und die Uhrzeit der Abrufe, die Kennung der abrufenden Dienststelle und die abgerufenen Daten enthalten müssen. Die protokollierten Daten dürfen nur für Zwecke der Datenschutzkontrolle, der Datensicherung oder zur Sicherstellung eines ordnungsgemäßen Betriebs der Datenverarbeitungsanlage verwendet werden. Die Protokolldaten sind durch geeignete Vorkehrungen gegen zweckfremde Verwendung und gegen sonstigen Missbrauch zu schützen und nach sechs Monaten zu löschen.
 
@@ -1598,43 +1708,51 @@ Daten nach § 68 Absatz 5 mit Ausnahme personenbezogener Daten sollen mindestens
 
 ### § 72 — Durchführung der Überwachung
 
-(1) Die mit der Überwachung beauftragten Personen müssen diese Tätigkeit hauptberuflich ausüben. Die zuständige Behörde kann Sachverständige beiziehen. Sie soll Angehörige der zuständigen Bundesoberbehörde als Sachverständige beteiligen, soweit es sich um Tierarzneimittel im Sinne von Artikel 2 Absatz 3 oder Absatz 7 Buchstabe a oder b oder Artikel 4 Nummer 43 der Verordnung (EU) 2019/6, gentechnisch hergestellte Tierarzneimittel, Allergene, oder um Wirkstoffe oder andere Stoffe handelt, die menschlicher, tierischer oder mikrobieller Herkunft sind oder die auf gentechnischem Wege hergestellt werden.
+(1) Die mit der Überwachung beauftragten Personen müssen diese Tätigkeit hauptberuflich ausüben. Die zuständige Behörde kann Sachverständige beiziehen. Sie soll Angehörige der zuständigen Bundesoberbehörde als Sachverständige beteiligen, soweit es sich um Tierarzneimittel im Sinne von Artikel 2 Absatz 3 oder Absatz 7 Buchstabe a oder b oder Artikel 4 Nummer 43 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022, gentechnisch hergestellte Tierarzneimittel, Allergene, oder um Wirkstoffe oder andere Stoffe handelt, die menschlicher, tierischer oder mikrobieller Herkunft sind oder die auf gentechnischem Wege hergestellt werden.
 
 (2) Der Überwachung unterliegen
 
-1.
+1. Personen, Betriebe und Einrichtungen, denen nach diesem Gesetz oder der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 Pflichten im Umgang mit Arzneimitteln obliegen,
 
-2.
+2. Eigentümer und Halter von der Gewinnung von Lebensmitteln dienenden Tieren sowie
 
-3.
+3. die mit den genannten Tätigkeiten im Zusammenhang stehende Aufbewahrung von Aufzeichnungen.
 
 (3) Die mit der Überwachung beauftragten Personen führen Kontrollen und Probennahmen durch, um die Einhaltung der Vorschriften zu überwachen. Dazu sind die der Überwachung unterliegenden Personen, Betriebe und Einrichtungen risikoorientiert zu kontrollieren.
 
-(4) Unbeschadet des Artikels 123 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und soweit es zur Überwachung der Einhaltung der Vorschriften dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, sind die mit der Überwachung beauftragten Personen, bei Gefahr im Verzug auch die Polizei, befugt, Im Fall von Satz 1 Nummer 3 und 4 dürfen folgende personenbezogene Daten erhoben, gespeichert und verwendet werden, soweit dies zur Sicherung von Beweisen erforderlich ist: Die Aufnahmen oder Aufzeichnungen sind zu vernichten oder zu löschen, soweit sie nicht mehr erforderlich sind, spätestens jedoch nach Ablauf von fünf Jahren nach ihrer Aufnahme oder Aufzeichnung. Die Frist des Satzes 2 gilt nicht, wenn wegen eines anhängigen Bußgeldverfahrens, eines staatsanwaltlichen Ermittlungsverfahrens oder eines gerichtlichen Verfahrens eine längere Aufbewahrung erforderlich ist; in diesen Fällen sind die Aufnahmen oder Aufzeichnungen mit rechtskräftigem Abschluss des Verfahrens zu vernichten.
+(4) Unbeschadet des Artikels 123 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 und soweit es zur Überwachung der Einhaltung der Vorschriften dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und der unmittelbar geltenden Rechtsakte der Europäischen Gemeinschaft oder der Europäischen Union erforderlich ist, sind die mit der Überwachung beauftragten Personen, bei Gefahr im Verzug auch die Polizei, befugt,
 
-1.
+1. Grundstücke, Betriebsräume und Transportmittel, die im Zusammenhang stehen mit
 
-a)
+a) der Herstellung, Zubereitung, Lagerung oder Bereitstellung von Tierarzneimitteln, Wirkstoffen und veterinärmedizintechnischen Produkten oder
 
-b)
+b) Personen, Betrieben und Einrichtungen nach Absatz 2 Nummer 1,
 
-2.
+während der üblichen Betriebs- oder Geschäftszeit zu betreten;
 
-a)
+2. zur Verhütung dringender Gefahren für die öffentliche Sicherheit und Ordnung die in Nummer 1 genannten Grundstücke, Betriebsräume und Transportmittel
 
-b)
+a) tagsüber auch außerhalb der dort genannten Zeiten zu betreten und
 
-3.
+b) auch dann zu betreten, wenn sie zugleich Wohnzwecken der betroffenen Person dienen;
 
-4.
+das Grundrecht der Unverletzlichkeit der Wohnung nach Artikel 13 Absatz 1 des Grundgesetzes wird insoweit eingeschränkt;
 
-5.
+3. alle geschäftlichen Schrift- und Datenträger, insbesondere Aufzeichnungen, Frachtbriefe, Herstellungsbeschreibungen und Unterlagen über die bei der Herstellung verwendeten Stoffe, einzusehen und hieraus Abschriften, Auszüge, Ausdrucke oder sonstige Vervielfältigungen, auch von Datenträgern, anzufertigen oder Ausdrucke von elektronisch gespeicherten Daten zu verlangen;
 
-6.
+4. von den in Nummer 1 genannten Grundstücken, Betriebsräumen und Transportmitteln Bildaufnahmen oder -aufzeichnungen anzufertigen;
 
-1.
+5. von natürlichen und juristischen Personen sowie von nicht rechtsfähigen Personenvereinigungen alle erforderlichen Auskünfte zu verlangen, insbesondere solche über die Herstellung und das Behandeln der zur Verarbeitung gelangenden Stoffe und über deren Herkunft sowie über das Bereitstellen dieser Stoffe auf dem Markt;
 
-2.
+6. Proben zu fordern oder zu entnehmen und diese amtlich untersuchen zu lassen; § 73 bleibt unberührt.
+
+Im Fall von Satz 1 Nummer 3 und 4 dürfen folgende personenbezogene Daten erhoben, gespeichert und verwendet werden, soweit dies zur Sicherung von Beweisen erforderlich ist:
+
+1. Name, Anschrift und Markenzeichen der Unternehmerin oder des Unternehmers sowie
+
+2. Namen von Beschäftigten.
+
+Die Aufnahmen oder Aufzeichnungen sind zu vernichten oder zu löschen, soweit sie nicht mehr erforderlich sind, spätestens jedoch nach Ablauf von fünf Jahren nach ihrer Aufnahme oder Aufzeichnung. Die Frist des Satzes 2 gilt nicht, wenn wegen eines anhängigen Bußgeldverfahrens, eines staatsanwaltlichen Ermittlungsverfahrens oder eines gerichtlichen Verfahrens eine längere Aufbewahrung erforderlich ist; in diesen Fällen sind die Aufnahmen oder Aufzeichnungen mit rechtskräftigem Abschluss des Verfahrens zu vernichten.
 
 (5) Die mit der Überwachung beauftragten Personen führen Aufzeichnungen über die Kontrollen nach den Absätzen 3 und 4 und erstellen erforderlichenfalls einen Bericht. Dabei informiert die zuständige Behörde die überprüften Personen, Betriebe und Einrichtungen unverzüglich schriftlich oder elektronisch über jeden im Rahmen der Kontrollen festgestellten Verstoß und gibt den überprüften Personen, Betrieben und Einrichtungen die Möglichkeit, innerhalb einer Frist von einem Monat hierzu Stellung zu nehmen.
 
@@ -1652,11 +1770,11 @@ b)
 
 (4) Als private Sachverständige oder privater Sachverständiger zur Untersuchung von Proben, die nach Absatz 3 zurückgelassen worden sind, kann nur bestellt werden, wer
 
-1.
+1. die Sachkenntnis nach § 17 besitzt,
 
-2.
+2. die zur Ausübung der Tätigkeit als Sachverständige oder Sachverständiger zur Untersuchung von amtlichen Proben erforderliche Zuverlässigkeit besitzt und
 
-3.
+3. über geeignete Räume und Einrichtungen für die beabsichtigte Untersuchung und Begutachtung von Arzneimitteln, veterinärmedizintechnischen Produkten und Wirkstoffen verfügt.
 
 (5) Für Proben, die im Rahmen der amtlichen Überwachung nach diesem Gesetz entnommen werden, wird grundsätzlich keine Entschädigung geleistet. Im Einzelfall ist eine Entschädigung bis zur Höhe des Verkaufspreises zu leisten, wenn andernfalls eine unbillige Härte eintreten würde.
 
@@ -1664,19 +1782,19 @@ b)
 
 (1) Die Inhaberinnen oder Inhaber der in § 72 Absatz 4 Satz 1 Nummer 1 bezeichneten Grundstücke, Betriebsräume und Transportmittel und die von ihnen bestellten Vertreter sind verpflichtet, die Maßnahmen nach § 72 Absatz 4 und § 73 Absatz 1 zu dulden und die in der Überwachung tätigen Personen bei der Erfüllung ihrer Aufgabe zu unterstützen, insbesondere ihnen auf Verlangen
 
-1.
+1. die Grundstücke, Betriebsräume und Transportmittel zu bezeichnen,
 
-2.
+2. die Grundstücke, Betriebsräume und Transportmittel zu öffnen sowie
 
-3.
+3. die Entnahme von Proben zu ermöglichen.
 
 (2) Die in § 72 Absatz 4 Satz 1 Nummer 5 genannten Personen und Personenvereinigungen sind verpflichtet, den in der Überwachung tätigen Personen auf Verlangen unverzüglich die dort genannten Auskünfte zu erteilen. Die zur Auskunft verpflichtete Person kann die Auskunft auf solche Fragen verweigern, deren Beantwortung sie selbst oder eine der in § 383 Absatz 1 Nummer 1 bis 3 der Zivilprozessordnung bezeichneten angehörigen Personen der Gefahr strafgerichtlicher Verfolgung oder eines Verfahrens nach dem Gesetz über Ordnungswidrigkeiten aussetzen würde.
 
 (3) Die Verpflichtung nach Absatz 1 besteht ebenfalls für die sachkundige Person und die für die Durchführung der klinischen Prüfung verantwortliche Person sowie für deren Vertreter, auch im Hinblick auf Anfragen der zuständigen Bundesoberbehörde.
 
-(4) Die Inhaberin oder der Inhaber der Zulassung hat für Tierarzneimittel, die für der Gewinnung von Lebensmitteln dienende Tiere bestimmt sind, der zuständigen Behörde die zur Durchführung von Rückstandskontrollen erforderlichen Stoffe auf Verlangen in ausreichender Menge gegen eine angemessene Entschädigung zu überlassen. Für Tierarzneimittel, die von der Inhaberin oder dem Inhaber der Zulassung nicht mehr auf dem Markt bereitgestellt werden, gilt die Verpflichtung nach Satz 1 bis zum Ablauf von drei Jahren nach dem Zeitpunkt des letztmaligen Bereitstellens auf dem Markt, jedoch höchstens bis zu dem nach Artikel 10 Absatz 1 Buchstabe f der Verordnung (EU) 2019/6 auf der Primärverpackung des Tierarzneimittels anzugebenden Verfalldatum der zuletzt auf dem Markt bereitgestellten Charge.
+(4) Die Inhaberin oder der Inhaber der Zulassung hat für Tierarzneimittel, die für der Gewinnung von Lebensmitteln dienende Tiere bestimmt sind, der zuständigen Behörde die zur Durchführung von Rückstandskontrollen erforderlichen Stoffe auf Verlangen in ausreichender Menge gegen eine angemessene Entschädigung zu überlassen. Für Tierarzneimittel, die von der Inhaberin oder dem Inhaber der Zulassung nicht mehr auf dem Markt bereitgestellt werden, gilt die Verpflichtung nach Satz 1 bis zum Ablauf von drei Jahren nach dem Zeitpunkt des letztmaligen Bereitstellens auf dem Markt, jedoch höchstens bis zu dem nach Artikel 10 Absatz 1 Buchstabe f der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 auf der Primärverpackung des Tierarzneimittels anzugebenden Verfalldatum der zuletzt auf dem Markt bereitgestellten Charge.
 
-### § 75 — Probenahme bei Tierarzneimitteln und veterinärmedizintechnischen Produkten, die unter Verwendung von Fernkommunikationsmitteln angeboten werden
+### § 75 — Probenahme bei Tierarzneimitteln und veterinärmedizintechnischen Produkten,die unter Verwendung von Fernkommunikationsmitteln angeboten werden
 
 (1) Im Fall von Tierarzneimitteln und veterinärmedizintechnischen Produkten, die unter Verwendung von Fernkommunikationsmitteln im Sinne von § 312c Absatz 2 des Bürgerlichen Gesetzbuches angeboten werden, sind die mit der Überwachung beauftragten Personen befugt, diese Tierarzneimittel und veterinärmedizintechnischen Produkte für eine Probenahme unter Verwendung eines solchen Fernkommunikationsmittels zu bestellen, ohne ihre behördliche Identität offenzulegen.
 
@@ -1686,27 +1804,27 @@ b)
 
 ### § 76 — Maßnahmen der zuständigen Behörden
 
-(1) Die zuständigen Behörden treffen die notwendigen Anordnungen und Maßnahmen, die zur Beseitigung festgestellter Verstöße, zur Verhütung künftiger Verstöße sowie zum Schutz vor Gefahren für die Sicherheit im Verkehr mit Tierarzneimitteln und mit veterinärmedizintechnischen Produkten oder zum Schutz vor Täuschung erforderlich sind. Die zuständigen Behörden können die notwendigen Anordnungen und Maßnahmen treffen, die zur Feststellung oder zur Ausräumung eines hinreichenden Verdachts eines Verstoßes erforderlich sind. Die zuständigen Behörden können unbeschadet der in den Artikeln 129 bis 134 der Verordnung (EU) 2019/6 genannten Maßnahmen insbesondere
+(1) Die zuständigen Behörden treffen die notwendigen Anordnungen und Maßnahmen, die zur Beseitigung festgestellter Verstöße, zur Verhütung künftiger Verstöße sowie zum Schutz vor Gefahren für die Sicherheit im Verkehr mit Tierarzneimitteln und mit veterinärmedizintechnischen Produkten oder zum Schutz vor Täuschung erforderlich sind. Die zuständigen Behörden können die notwendigen Anordnungen und Maßnahmen treffen, die zur Feststellung oder zur Ausräumung eines hinreichenden Verdachts eines Verstoßes erforderlich sind. Die zuständigen Behörden können unbeschadet der in den Artikeln 129 bis 134 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 genannten Maßnahmen insbesondere
 
-1.
+1. das Herstellen, Behandeln oder Inverkehrbringen von Tierarzneimitteln, Wirkstoffen oder veterinärmedizintechnischen Produkten verbieten oder beschränken,
 
-2.
+2. anordnen, dass die Person, die ein Tierarzneimittel, einen Wirkstoff oder ein veterinärmedizintechnisches Produkt auf dem Markt bereitgestellt hat oder dies beabsichtigt,
 
-a)
+a) eine Prüfung durchführt oder durchführen lässt und das Ergebnis der Prüfung mitteilt sowie
 
-b)
+b) den zuständigen Behörden den Eingang eines Tierarzneimittels anzeigt,
 
-3.
+3. vorübergehend verbieten, dass ein Tierarzneimittel, ein Wirkstoff oder ein veterinärmedizintechnisches Produkt auf dem Markt bereitgestellt wird, bis das Ergebnis einer nach § 73 Absatz 1 entnommenen Probe oder einer Prüfung nach Nummer 1 vorliegt,
 
-4.
+4. das Bereitstellen eines Tierarzneimittels, eines Wirkstoffs oder eines veterinärmedizintechnischen Produktes verbieten oder beschränken,
 
-5.
+5. Tierarzneimittel, Wirkstoffe oder veterinärmedizintechnische Produkte, auch vorläufig, sicherstellen und, soweit dies zum Erreichen des in § 1 genannten Zwecks erforderlich ist, die unschädliche Beseitigung der Tierarzneimittel, Wirkstoffe oder veterinärmedizintechnischen Produkte veranlassen,
 
-6.
+6. eine Maßnahme überwachen oder, falls erforderlich, anordnen, mit der verhindert wird, dass ein Tierarzneimittel, ein Wirkstoff oder ein veterinärmedizintechnisches Produkt auch durch andere Wirtschaftsbeteiligte weiter auf dem Markt bereitgestellt wird (Rücknahme), oder die auf die Rückgabe eines auf dem Markt bereitgestellten Tierarzneimittels, eines Wirkstoffs oder eines veterinärmedizintechnischen Produktes abzielt, das den Verbraucher oder den Anwender bereits erreicht hat oder erreicht haben könnte (Rückruf),
 
-7.
+7. das Verbringen eines Tierarzneimittels, eines Wirkstoffs oder eines veterinärmedizintechnischen Produktes in das Inland im Einzelfall vorübergehend verbieten oder beschränken, wenn Tatsachen vorliegen, die darauf schließen lassen, dass das Tierarzneimittel, der Wirkstoff oder das veterinärmedizintechnische Produkt ein Risiko für die Gesundheit von Mensch und Tier mit sich bringt.
 
-(2) Widerspruch und Anfechtungsklage gegen Anordnungen, die der Durchführung der Artikel 129 bis 134 der Verordnung (EU) 2019/6 dienen, haben keine aufschiebende Wirkung.
+(2) Widerspruch und Anfechtungsklage gegen Anordnungen, die der Durchführung der Artikel 129 bis 134 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 dienen, haben keine aufschiebende Wirkung.
 
 (3) Soweit im Einzelfall eine notwendige Anordnung oder eine sonstige notwendige Maßnahme nicht auf Grund des Absatzes 1 getroffen werden kann, bleiben weitergehende Regelungen der Länder anwendbar, einschließlich der Regelungen des Polizeirechts, auf Grund derer eine solche Anordnung oder Maßnahme getroffen werden kann.
 
@@ -1716,17 +1834,17 @@ b)
 
 (2) Die Zollbehörden können
 
-1.
+1. Sendungen von Tierarzneimitteln, veterinärmedizintechnischen Produkten und Wirkstoffen einschließlich deren Beförderungsmittel, Behälter, Lade- und Verpackungsmittel zur Überwachung anhalten,
 
-2.
+2. soweit es zur Durchführung dieses Gesetzes, der aufgrund dieses Gesetzes erlassenen Rechtsverordnungen und von Rechtsakten der Europäischen Union, die den Geltungsbereich dieses Gesetzes betreffen, erforderlich ist, Informationen, die sie im Rahmen ihrer zollamtlichen Tätigkeit gewonnen haben, den zuständigen Behörden mitteilen,
 
-3.
+3. in den Fällen der Nummer 2 anordnen, dass die Sendungen der in Nummer 1 genannten Art auf Kosten und Gefahr des Verfügungsberechtigten der zuständigen Behörde vorgeführt werden.
 
 (3) Das Brief- und Postgeheimnis nach Artikel 10 des Grundgesetzes wird nach Maßgabe der Absätze 1 und 2 eingeschränkt.
 
 ### § 77 — Überwachung von Stoffen, die als Tierarzneimittel verwendet werden können
 
-Die §§ 72 bis 74 gelten entsprechend für die in § 72 Absatz 2 genannten Unternehmen, Betriebe, Einrichtungen und Personen sowie für solche Betriebe, Einrichtungen und Personen, die Stoffe herstellen, lagern, einführen oder in den Verkehr bringen, die in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 aufgeführt sind.
+Die §§ 72 bis 74 gelten entsprechend für die in § 72 Absatz 2 genannten Unternehmen, Betriebe, Einrichtungen und Personen sowie für solche Betriebe, Einrichtungen und Personen, die Stoffe herstellen, lagern, einführen oder in den Verkehr bringen, die in Tabelle 1 des Anhangs der Verordnung (EU) Nr. 37/2010 in der Fassung vom 24. September 2025 aufgeführt sind.
 
 ## Unterabschnitt 10: Sondervorschriften für Bundeswehr, Bundespolizei, Bereitschaftspolizei
 
@@ -1794,15 +1912,15 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 (1) Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer
 
-1.
+1. entgegen § 37 Absatz 2 ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt in den Verkehr bringt oder auf dem Markt bereitstellt,
 
-2.
+2. entgegen § 38 Absatz 1 Nummer 1 ein Tierarzneimittel, einen Wirkstoff oder ein veterinärmedizintechnisches Produkt herstellt oder auf dem Markt bereitstellt,
 
-3.
+3. entgegen § 39 Absatz 5 einen dort genannten Stoff verabreicht,
 
-4.
+4. entgegen § 42 oder § 45 Absatz 1 Satz 1 Nummer 1, 3 bis 5 oder 6 ein Tierarzneimittel abgibt oder
 
-5.
+5. entgegen § 49 Absatz 5 oder 7 ein verschreibungspflichtiges Tierarzneimittel bezieht.
 
 (2) Ebenso wird bestraft, wer einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Union zuwiderhandelt, die inhaltlich einem in Absatz 1 bezeichneten Verbot entspricht, soweit eine Rechtsverordnung nach § 91 Nummer 1 für einen bestimmten Tatbestand auf diese Strafvorschrift verweist.
 
@@ -1816,15 +1934,15 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, im Ei
 
 Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
-1.
+1. entgegen § 10 Absatz 4 Satz 1 ein Lebensmittel gewinnt,
 
-2.
+2. entgegen § 10 Absatz 8 Satz 1 eine klinische Prüfung beginnt,
 
-3.
+3. entgegen § 37 Absatz 1 ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt in den Verkehr bringt oder auf dem Markt bereitstellt,
 
-4.
+4. entgegen § 38 Absatz 1 Nummer 2 oder Absatz 3 ein Tierarzneimittel, einen Wirkstoff oder ein veterinärmedizintechnisches Produkt herstellt oder auf dem Markt bereitstellt oder
 
-5.
+5. entgegen § 49 Absatz 9 ein Tierarzneimittel in Besitz hat.
 
 ### § 89 — Bußgeldvorschriften
 
@@ -1832,111 +1950,111 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
 (2) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig
 
-1.
+1. entgegen § 5 Absatz 1 Nummer 2 oder 3, § 7 Absatz 1 Nummer 1 oder 2 oder § 13 Absatz 3 Satz 1 Nummer 3, 4 oder 5 oder Absatz 5 Satz 1 Nummer 3 oder 4 ein Tierarzneimittel bereitstellt,
 
-2.
+2. entgegen § 10 Absatz 9 Satz 1 eine Aufzeichnung nicht oder nicht rechtzeitig vorlegt,
 
-3.
+3. entgegen § 26 Satz 1 Nummer 1 oder 2 ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt bereitstellt,
 
-4.
+4. entgegen § 29 Absatz 1 ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt handelt,
 
-4a.
+4a. ohne Erlaubnis nach § 35b Absatz 1 ein dort genanntes Tierarzneimittel herstellt,
 
-4b.
+4b. entgegen § 35b Absatz 2 ein dort genanntes Tierarzneimittel herstellt,
 
-4c.
+4c. entgegen § 35c Absatz 1 Satz 1 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet,
 
-4d.
+4d. entgegen § 35e Absatz 1 eine Primärverpackung oder eine Umhüllung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig kennzeichnet,
 
-4e.
+4e. entgegen § 35e Absatz 2 Satz 1 eine Packungsbeilage nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig zur Verfügung stellt,
 
-4f.
+4f. entgegen § 35f ein dort genanntes Tierarzneimittel abgibt,
 
-4g.
+4g. entgegen § 35g Satz 1 eine Wartezeit nicht richtig festlegt,
 
-5.
+5. entgegen § 39 Absatz 2 oder § 50 Absatz 2 oder 3 ein Tierarzneimittel anwendet,
 
-6.
+6. entgegen § 39 Absatz 3 ein bedenkliches Tierarzneimittel oder ein bedenkliches veterinärmedizintechnisches Produkt anwendet,
 
-7.
+7. entgegen § 39 Absatz 4 Satz 1 einen Stoff oder eine Stoffzusammenstellung anwendet oder verabreicht,
 
-8.
+8. entgegen § 44a Absatz 1 ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt versendet,
 
-9.
+9. entgegen § 48 Absatz 1 einen Stoff oder eine Zubereitung bezieht, lagert oder abgibt,
 
-10.
+10. entgegen § 48 Absatz 2 einen Stoff oder eine Zubereitung erwirbt oder lagert,
 
-11.
+11. entgegen § 48 Absatz 4 Satz 1, 2 oder 3 einen dort genannten Nachweis nicht, nicht richtig oder nicht vollständig führt, oder nicht oder nicht rechtzeitig vorlegt,
 
-12.
+12. entgegen § 55 Absatz 1 Satz 1 oder Absatz 2 Satz 1, auch in Verbindung mit Absatz 3, oder § 56 Absatz 1 Satz 1 oder § 61a Absatz 1 eine Mitteilung nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig macht,
 
-13.
+13. entgegen § 58 Absatz 1 Nummer 2 eine Aufzeichnung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-14.
+14. entgegen § 58 Absatz 2 Satz 1 Nummer 2 einen dort genannten Plan nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstellt,
 
-15.
+15. entgegen § 58 Absatz 3 Satz 1 einen dort genannten Plan nicht, nicht richtig oder nicht rechtzeitig übermittelt,
 
-16.
+16. einer Rechtsverordnung nach § 62 Absatz 2, auch in Verbindung mit Absatz 3, oder einer vollziehbaren Anordnung auf Grund einer solchen Rechtsverordnung zuwiderhandelt, soweit die Rechtsverordnung für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist,
 
-17.
+17. einer vollziehbaren Anordnung nach § 72 Absatz 4 Satz 1 Nummer 5 zuwiderhandelt oder
 
-18.
+18. entgegen § 79 Absatz 1 Satz 1, auch in Verbindung mit Satz 2, jeweils auch in Verbindung mit § 79 Absatz 2, jeweils auch in Verbindung mit § 79 Absatz 4, entgegen § 79 Absatz 6 Satz 1, auch in Verbindung mit Satz 2, oder entgegen § 79 Absatz 7 Satz 1, auch in Verbindung mit Satz 3, eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet.
 
 (3) Ordnungswidrig handelt, wer gegen die Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 verstößt, indem er vorsätzlich oder fahrlässig
 
-1.
+1. entgegen Artikel 14 Absatz 1 Satz 1, auch in Verbindung mit Artikel 16, eine Packungsbeilage nicht oder nicht zum Zeitpunkt des Bereitstellens auf dem Markt zur Verfügung stellt,
 
-2.
+2. entgegen Artikel 58 Absatz 4 nicht sicherstellt, dass eine Fachinformation, eine Packungsbeilage oder eine Kennzeichnung auf dem dort genannten Stand gehalten wird,
 
-3.
+3. entgegen Artikel 58 Absatz 5 ein Tierarzneimittel in Verkehr bringt,
 
-4.
+4. einer vollziehbaren Anordnung nach Artikel 58 Absatz 7, 8 oder 9 zuwiderhandelt,
 
-5.
+5. entgegen Artikel 58 Absatz 10 oder 13 oder Artikel 93 Absatz 1 Buchstabe d eine Mitteilung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht,
 
-6.
+6. entgegen Artikel 58 Absatz 11 Daten nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt,
 
-7.
+7. entgegen Artikel 77 Absatz 2 Satz 2 mehr als eine Pharmakovigilanz-Stammdokumentation führt,
 
-8.
+8. entgegen Artikel 77 Absatz 10 eine Änderung nicht oder nicht rechtzeitig beantragt,
 
-9.
+9. entgegen Artikel 77 Absatz 11 eine Mitteilung veröffentlicht,
 
-10.
+10. ohne Erlaubnis nach Artikel 88 Absatz 1, auch in Verbindung mit § 28 Absatz 1 Satz 1 dieses Gesetzes, Tierarzneimittel herstellt oder einführt oder sich an einem dort genannten Prozess beteiligt,
 
-11.
+11. entgegen Artikel 93 Absatz 1 Buchstabe c einen Zugang nicht gewährt,
 
-12.
+12. entgegen Artikel 93 Absatz 1 Buchstabe f einen Betriebsraum nicht zugänglich macht,
 
-13.
+13. entgegen Artikel 93 Absatz 1 Buchstabe g oder Artikel 108 Absatz 1 nicht, nicht richtig oder nicht vollständig Buch führt,
 
-14.
+14. entgegen Artikel 93 Absatz 1 Buchstabe h ein Tierarzneimittel liefert,
 
-15.
+15. entgegen Artikel 93 Absatz 1 Buchstabe i oder Artikel 101 Absatz 6 die Behörde oder den Zulassungsinhaber nicht oder nicht rechtzeitig unterrichtet,
 
-16.
+16. entgegen Artikel 99 Absatz 1 Großhandel mit Tierarzneimitteln betreibt,
 
-17.
+17. entgegen Artikel 101 Absatz 1 oder 2 ein Tierarzneimittel bezieht oder liefert,
 
-18.
+18. entgegen Artikel 101 Absatz 7 für eine dort genannte Buchführung nicht sorgt,
 
-19.
+19. entgegen Artikel 101 Absatz 8 Satz 1 eine dort genannte Abgleichung nicht oder nicht rechtzeitig vornimmt,
 
-20.
+20. entgegen Artikel 101 Absatz 8 Satz 3 eine Aufzeichnung nicht oder nicht mindestens fünf Jahre zur Verfügung hält,
 
-20a.
+20a. entgegen Artikel 105 Absatz 3 eine tierärztliche Verschreibung ausstellt,
 
-21.
+21. entgegen Artikel 107 Absatz 1 oder 2 ein antimikrobiell wirksames Arzneimittel anwendet oder verabreicht,
 
-22.
+22. entgegen Artikel 119 Absatz 1 oder Artikel 120 Absatz 1, jeweils auch in Verbindung mit § 33 dieses Gesetzes, ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt bewirbt,
 
-23.
+23. entgegen Artikel 119 Absatz 7, auch in Verbindung mit § 33 dieses Gesetzes, eine Werbetätigkeit nicht oder nicht rechtzeitig einstellt,
 
-24.
+24. entgegen Artikel 119 Absatz 8 oder 9, jeweils auch in Verbindung mit § 33 dieses Gesetzes, ein Tierarzneimittel oder ein veterinärmedizintechnisches Produkt vertreibt,
 
-25.
+25. entgegen Artikel 119 Absatz 10, auch in Verbindung mit § 33 dieses Gesetzes, ein Muster nicht richtig abgibt oder
 
-26.
+26. entgegen Artikel 121 Absatz 2, auch in Verbindung mit § 33 dieses Gesetzes, einen verbotenen Anreiz in Anspruch oder in Empfang nimmt.
 
 (4) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig einer unmittelbar geltenden Vorschrift in Rechtsakten der Europäischen Gemeinschaft oder der Europäischen Union zuwiderhandelt, die inhaltlich einem in Absatz 2 Nummer 1 bezeichneten Verbot entspricht, soweit eine Rechtsverordnung nach § 91 Nummer 2 für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist.
 
@@ -1946,17 +2064,15 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer
 
 ### § 90 — Einziehung
 
-Gegenstände, auf die sich eine Straftat nach § 87 oder § 88 oder eine Ordnungswidrigkeit nach § 89 Absatz 1 bis 4 oder 5 bezieht, können eingezogen werden. § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
-
-> § 90 Satz 1 Kursivdruck: Aufgrund offensichtlicher Unrichtigkeit wurde das Wort "Straftrat" durch das Wort "Straftat" ersetzt
+Gegenstände, auf die sich eine Straftrat nach § 87 oder § 88 oder eine Ordnungswidrigkeit nach § 89 Absatz 1 bis 4 oder 5 bezieht, können eingezogen werden. § 74a des Strafgesetzbuches und § 23 des Gesetzes über Ordnungswidrigkeiten sind anzuwenden.
 
 ### § 91 — Verordnungsermächtigung
 
 Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, soweit dies zur Durchsetzung der Rechtsakte der Europäischen Union erforderlich ist, durch Rechtsverordnung ohne Zustimmung des Bundesrates die Tatbestände zu bezeichnen, die
 
-1.
+1. als Straftat nach § 87 Absatz 2 zu ahnden sind oder
 
-2.
+2. als Ordnungswidrigkeit nach § 89 Absatz 4 geahndet werden können.
 
 ## Abschnitt 6: Übergangsvorschriften
 
@@ -1978,51 +2094,51 @@ Das Bundesministerium für Ernährung und Landwirtschaft wird ermächtigt, sowei
 
 Die Pflicht zur Verringerung der Behandlung mit antibiotisch wirksamen Arzneimitteln nach § 58 besteht für Tierhalterinnen und Tierhalter der Nutzungsarten nach der Anlage 1 Nummern 1.1, 1.2, 2.1, 2.2, 2.4, 3.2 und 3.3 ab dem 1. Januar 2024.
 
-> (+++ § 94 Überschrift: Die Wörter "zu antibiotisch wirksamen Arzneimitteln" müssten richtig "über antibiotisch wirksame Arzneimittel" lauten  +++)
-
 ### § 95 — Übergangsvorschrift aus Anlass des Gesetzes zur Änderung des Tierarzneimittelgesetzes und des Apothekengesetzes
 
 Abweichend von § 61a Absatz 3 Satz 3 ist die tierärztliche Mitteilung erstmalig bis zu dem folgenden Zeitpunkt zu machen:
 
-1.
+1. für Enten, Gänse, Schafe, Ziegen, Fische der Arten Atlantischer Lachs, Regenbogenforelle, Goldbrasse, Wolfsbarsch und Karpfen, Pferde und der Gewinnung von Lebensmitteln dienende Kaninchen bis zum Ablauf des 14. Januar 2027 und
 
-2.
+2. für Hunde, Katzen, Füchse und Nerze, wenn diese Füchse oder Nerze als Pelztiere gehalten werden, bis zum Ablauf des 14. Januar 2030.
 
-### § 95a — Übergangsvorschriften aus Anlass des Gesetzes zur Änderung des Tiergesundheitsgesetzes, des Tierarzneimittelgesetzes und des Tiergesundheitsrechtlichen Bußgeldgesetzes
+### § 95a — Übergangsvorschriften aus Anlass des Gesetzes zur Änderung des Tiergesundheitsgesetzes,des Tierarzneimittelgesetzes und des Tiergesundheitsrechtlichen Bußgeldgesetzes
 
-(1) Abweichend von § 50 Absatz 1 dürfen die dort genannten immunologischen Tierarzneimittel bis zum Inkrafttreten einer Rechtsverordnung nach § 50 Absatz 6 für die dort genannten Zwecke von einer oder einem gewerbsmäßigen oder berufsmäßigen Tierhalterin oder Tierhalter oder einer von dieser oder diesem beauftragten Person angewendet werden, sofern die folgenden Anforderungen erfüllt werden: Satz 1 gilt nicht für
+(1) Abweichend von § 50 Absatz 1 dürfen die dort genannten immunologischen Tierarzneimittel bis zum Inkrafttreten einer Rechtsverordnung nach § 50 Absatz 6 für die dort genannten Zwecke von einer oder einem gewerbsmäßigen oder berufsmäßigen Tierhalterin oder Tierhalter oder einer von dieser oder diesem beauftragten Person angewendet werden, sofern die folgenden Anforderungen erfüllt werden:
 
-1.
+1. das immunologische Tierarzneimittel wurde von der Tierärztin oder dem Tierarzt, bei der oder dem sich die Tiere in Behandlung befinden, verschrieben oder abgegeben,
 
-2.
+2. die Anwendung des immunologischen Tierarzneimittels darf nur gemäß den Festlegungen der tierärztlichen Verschreibung erfolgen,
 
-3.
+3. die Tierhalterin oder der Tierhalter oder die von dieser oder diesem beauftragte Person wurde durch die Tierärztin oder den Tierarzt in der Anwendung des immunologischen Tierarzneimittels einschließlich der Überprüfung der Impfreaktionen unterwiesen und über die Risiken und möglichen Nebenwirkungen der Anwendung des immunologischen Tierarzneimittels unterrichtet und
 
-4.
+4. die tierärztliche Verschreibung nach Artikel 105 Absatz 5 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 enthält folgende zusätzliche Angaben:
 
-a)
+a) Angaben über die Indikation,
 
-b)
+b) Lagerungs- und Anwendungshinweise für die oder den das immunologische Tierarzneimittel anwendende Tierhalterin oder anwendenden Tierhalter oder die von ihr oder ihm beauftragte Person,
 
-c)
+c) den Anwendungszeitpunkt oder den Anwendungszeitraum sowie
 
-d)
+d) Hinweise zur unschädlichen Beseitigung von Resten.
 
-1.
+Satz 1 gilt nicht für
 
-a)
+1. immunologische Tierarzneimittel
 
-b)
+a) gegen Seuchen nach Anhang I der Durchführungsverordnung (EU) 2020/2002 in der Fassung vom 5. März 2026, ausgenommen solche bei Geflügel oder bei Wassertieren, sowie
 
-2.
+b) gegen die Bovine Genitale Campylobakteriose und Trichomonadose sowie
+
+2. amtlich angeordnete oder aufgrund seuchenrechtlicher Vorschriften vorgeschriebene Anwendungen von immunologischen Tierarzneimitteln, die mittels Injektion vorzunehmen sind.
 
 (2) In den Fällen des Absatzes 1 haben Tierhalterinnen und Tierhalter von der Lebensmittelgewinnung dienenden Tieren die Aufzeichnungen nach Artikel 108 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 um den Namen der Person, die das verschriebene immunologische Tierarzneimittel verabreicht hat, zu ergänzen.
 
 (3) In den Fällen des Absatzes 1 haben Tierhalterinnen und Tierhalter von der Lebensmittelgewinnung dienenden Tieren die Aufzeichnungen nach Absatz 2 in Verbindung mit Artikel 108 Absatz 1 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022 sowie die tierärztliche Verschreibung nach Absatz 1 Satz 1 in Verbindung mit Artikel 105 der Verordnung (EU) 2019/6 in der Fassung vom 23. November 2022
 
-1.
+1. mindestens fünf Jahre vom 1. Januar des Jahres an, das auf das Jahr der Aushändigung der Verschreibung folgt, aufzubewahren und
 
-2.
+2. der zuständigen Behörde auf Verlangen unverzüglich vorzulegen.
 
 (4) Bis zum Inkrafttreten einer Rechtsverordnung nach § 50 Absatz 6 dürfen abweichend von § 50 Absatz 1 über das Trinkwasser zu verabreichende immunologische Tierarzneimittel zur Impfung gegen die Newcastle-Krankheit auch von einer oder einem nicht gewerbsmäßigen oder nicht berufsmäßigen Halterin oder Halter von Geflügel angewendet werden, wenn die Anforderungen nach Absatz 1 Satz 1 erfüllt sind. Die Absätze 2 und 3 gelten entsprechend.
 
@@ -2034,54 +2150,102 @@ b)
 
 Das Bundesministerium für Ernährung und Landwirtschaft berichtet dem Deutschen Bundestag drei Jahre nach dem Inkrafttreten dieses Gesetzes über die Wirksamkeit der nach den §§ 54 bis 58 getroffenen Maßnahmen.
 
-### Anlage 1 — (zu §§ 54, 55 Absatz 1 und § 56 Absatz 1)
+### Anlage 1 — (zu §§ 54, 55 Absatz 1 und § 56 Absatz 1) Einteilung der Nutzungsarten
 
-### Anlage 2 — (zu § 57 Absatz 3 Satz 3)
+(Fundstelle: BGBl. 2026 I Nr. 160, S. 61)
 
-1.
+| 1 | 2 | 3 | 4 |
+| --- | --- | --- | --- |
+| Laufende Nummer | Nutzungsart | Verringerung des Einsatzes antibiotisch wirksamer Arzneimittel bei Tieren | Tierärztliche Mitteilung über die Arzneimittel- verwendung |
+| 1. | Rinder (Bos taurus) |  |  |
+| 1.1 | Rinder, die der Milcherzeugung dienen, ab der ersten Abkalbung | X | X |
+| 1.2 | nicht auf dem Tierhaltungsbetrieb geborene Kälber ab der Einstallung im aufnehmenden Betrieb bis zu einem Alter von 12 Monaten | X | X |
+| 1.3 | zur Mast gehaltene Rinder ab einem Alter von 12 Monaten |  | X |
+| 1.4 | Rinder ab einem Alter von 12 Monaten, die weder Milchkühe noch Mastrinder sind |  | X |
+| 1.5 | auf dem Tierhaltungsbetrieb geborene Kälber bis zu einem Alter von 12 Monaten |  | X |
+| 1.6 | Rinder, die durch Besitzer- oder Standortwechsel nur wenige Stunden bis zu einer Woche gehalten werden |  | X |
+| 2. | Schweine (Sus scrofa domestica) |  |  |
+| 2.1 | nicht abgesetzte Saugferkel ab der Geburt bis zu dem Zeitpunkt, an dem das jeweilige Tier vom Muttertier abgesetzt wird | X | X |
+| 2.2 | Ferkel ab dem Zeitpunkt, ab dem das jeweilige Tier vom Muttertier abgesetzt wird bis zum Erreichen eines Gewichts von 30 kg | X | X |
+| 2.3 | zur Mast bestimmte Schweine ab einem Gewicht von mehr als 30 kg | X | X |
+| 2.4 | zur Zucht gehaltene Sauen und Eber ab der Einstallung zur Ferkelerzeugung | X | X |
+| 2.5 | nicht zur Mast bestimmte Schweine ab einem Gewicht von 30 kg |  | X |
+| 2.6 | Schweine, die durch Besitzer- oder Standortwechsel nur wenige Stunden bis zu einer Woche gehalten werden |  | X |
+| 3. | Hühner (Gallus gallus) |  |  |
+| 3.1 | zur Gewinnung von Fleisch bestimmte Hühner ab dem Zeitpunkt des Schlüpfens des jeweiligen Tieres | X | X |
+| 3.2 | zur Gewinnung von Konsumeiern bestimmte Hühner ab der Aufstallung im Legebetrieb | X | X |
+| 3.3 | zur Gewinnung von Konsumeiern bestimmte Hühner ab dem Zeitpunkt des Schlüpfens des jeweiligen Tieres bis seiner Aufstallung im Legebetrieb | X | X |
+| 3.4 | Hühner-Eintagsküken in Brütereien und beim Transport |  | X |
+| 3.5 | sonstige Hühner, die nicht unter die Nummern 3.1 bis 3.4 fallen |  | X |
+| 4. | Puten (Meleagris gallopavo) |  |  |
+| 4.1 | zur Gewinnung von Fleisch bestimmte Puten ab dem Zeitpunkt des Schlüpfens des jeweiligen Tieres | X | X |
+| 4.2 | Puten-Eintagsküken in Brütereien und beim Transport |  | X |
+| 4.3 | sonstige Puten, die nicht unter die Nummern 4.1 bis 4.2 fallen |  | X |
 
-2.
+### Anlage 2 — (zu § 57 Absatz 3 Satz 3) Dem Bundesinstitut für Risikobewertung zum Zweck der Durchführung einer Risikobewertung mitzuteilende Daten
 
-3.
+(Fundstelle: BGBl. 2026 I Nr. 160, S. 62)
 
-4.
+1. Pseudonymisierte Angabe der Registriernummer des Tierhaltungsbetriebs (§ 55 Absatz 1 Satz 2 Nummer 3),
 
-a)
+2. Angabe der Nutzungsart (§ 55 Absatz 1 Satz 1 in Verbindung mit Anlage 1 Spalte 3),
 
-b)
+3. Angabe der Anzahl der gehaltenen Tiere (§ 57 Absatz 1 Satz 3 Nummer 1),
 
-c)
+4. Angaben nach § 55 Absatz 2 Satz 1 Nummer 1 bis 3:
 
-5.
+für jedes Halbjahr die Anzahl der Tiere der jeweiligen Tierart, die
 
-6.
+a) in jedem Halbjahr zu Beginn im Betrieb gehalten worden sind,
 
-7.
+b) im Verlauf eines jeden Halbjahres in den Betrieb aufgenommen worden sind, mit Angabe des Datums der Aufnahme der Tiere,
 
-a)
+c) im Verlauf eines jeden Halbjahres aus dem Betrieb abgegeben worden sind, mit Angabe des Datums der Abgabe der Tiere,
 
-b)
+5. Angaben nach § 55 Absatz 3:
 
-c)
+Mitteilung, keine antibiotisch wirksamen Arzneimittel angewendet zu haben,
 
-d)
+6. Angabe des Halbjahres, in dem die Tierbewegung erfolgt ist (§ 55 Absatz 2 Satz 1),
 
-e)
+7. Angaben nach § 56 Absatz 1 Satz 1 Nummer 1 bis 8 und Satz 2:
 
-f)
+a) die Angaben nach Nummer 4 bis 6 und 9 des Anhangs II der Verordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
 
-g)
+b) pseudonymisierte Angabe des Namens der behandelnden Tierärztin oder des behandelnden Tierarztes oder des Namens der Praxis und der Praxisanschrift,
 
-h)
+c) das Datum der Verschreibung, der ersten Anwendung oder das Abgabedatum des Arzneimittels,
 
-8.
+d) die insgesamt verschriebene, angewendete oder abgegebene Menge dieser Arzneimittel,
 
-9.
+e) die Nutzungsart der behandelten Tiere,
 
-a)
+f) die Anzahl der behandelten Tiere,
 
-b)
+g) die Anzahl der Behandlungstage und
 
-c)
+h) die pseudonymisierten Angaben der Registriernummer des Betriebes, in dem die behandelten Tiere gehalten werden,
 
-d)
+8. Angabe der von der zuständigen Behörde für jedes Halbjahr ermittelten betrieblichen halbjährlichen Therapiehäufigkeit, bezogen auf den einzelnen Tierhaltungsbetrieb unter pseudonymisierter Angabe des Betriebs (§ 57 Absatz 1),
+
+9. Angaben nach § 61a Absatz 2 Satz 1 und 2:
+
+a) pseudonymisierte Angabe des Namens der behandelnden Tierärztin oder des behandelnden Tierarztes oder des Namens der Praxis und der Praxisanschrift,
+
+b) die Angaben nach den Nummern 4 bis 6 und 9 des Anhangs II zu der Verordnung (EU) 2022/209 in der Fassung vom 16. Februar 2022 zum verschriebenen, angewendeten oder abgegebenen Arzneimittel,
+
+c) die insgesamt verschriebene, angewendete oder abgegebene Menge dieser Arzneimittel und
+
+d) die jeweilige Tierart der behandelten Tiere.
+
+Anlage 2 Nummer 4 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 6 Buchstabe a des Gesetzes vom 22. Dezember 2025 (BGBl. I Nr. 356) ab 1. Januar 2027 in folgender Fassung: 4. Angaben nach § 55 Absatz 2 Satz 1 Nummer 1 bis 3: für jedes Kalenderjahr die Anzahl der Tiere der jeweiligen Tierart, die
+
+a) in jedem Kalenderjahr zu Beginn im Betrieb gehalten worden sind,
+
+b) im Verlauf eines jeden Kalenderjahres in den Betrieb aufgenommen worden sind, mit Angabe des Datums der Aufnahme der Tiere,
+
+c) im Verlauf eines jeden Kalenderjahres aus dem Betrieb abgegeben worden sind, mit Angabe des Datums der Abgabe der Tiere,
+
+Anlage 2 Nummer 6 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 6 Buchstabe b des Gesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 356) ab 1. Januar 2027 in folgender Fassung: 6. Angabe des Kalenderjahres, in dem die Tierbewegung erfolgt ist (§ 55 Absatz 2 Satz 1),
+
+Anlage 2 Nummer 8 gilt gemäß Artikel 5 in Verbindung mit Artikel 2 Nummer 6 Buchstabe c des Gesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 356) ab 1. Januar 2027 in folgender Fassung: 8. Angabe der von der zuständigen Behörde für jedes Kalenderjahr ermittelten betrieblichen jährlichen Therapiehäufigkeit, bezogen auf den einzelnen Tierhaltungsbetrieb unter pseudonymisierter Angabe des Betriebs (§ 57 Absatz 1),

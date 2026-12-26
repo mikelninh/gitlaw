@@ -27,6 +27,8 @@ Das Bundesministerium für Ernährung, Landwirtschaft und Verbraucherschutz vero
 
 4. Änderung der Zulassung nach Artikel 45 der Verordnung (EG) Nr. 1107/2009
 
+ist elektronisch über den vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit hierfür eröffneten Zugang nach einem von dem Bundesamt für Verbraucherschutz und Lebensmittelsicherheit im Bundesanzeiger bekannt gegebenen Muster einzureichen.
+
 (2) Die dem Antragsformular nach Absatz 1 beizufügenden Unterlagen sind elektronisch und in dem vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vorgegebenen elektronischen Format einzureichen. Die mit den Unterlagen einzureichende Zusammenfassung ist in der vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vorgegebenen Form als bearbeitbare Datei vorzulegen.
 
 (3) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit lässt auf Antrag die Übermittlung der dem Antragsformular nach Absatz 1 beizufügenden Unterlagen auch in schriftlicher Form zu, wenn der Antragsteller keine Möglichkeit hat, die Unterlagen in der vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vorgegebenen elektronischen Form einzureichen.
@@ -40,6 +42,8 @@ Das Bundesministerium für Ernährung, Landwirtschaft und Verbraucherschutz vero
 1. eine Erklärung der Versuchseinrichtung auf dem Versuchsbericht, dass der Versuch nach den Grundsätzen der Guten Experimentellen Praxis durchgeführt worden ist, und
 
 2. im Falle einer amtlich anerkannten Versuchseinrichtung eine Ablichtung der Anerkennungsbescheinigung
+
+vorzulegen.
 
 (3) Die Absätze 1 und 2 sind nicht auf Versuche anzuwenden, mit deren Durchführung vor dem 1. Juli 1999 begonnen worden ist, wenn das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit die Verwertbarkeit der Untersuchungen für die Prüfung der Wirksamkeit im Einzelfall festgestellt hat.
 
@@ -55,11 +59,13 @@ Das Bundesministerium für Ernährung, Landwirtschaft und Verbraucherschutz vero
 
 (3) Das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit lässt auf Antrag die Übermittlung der dem Antragsformular nach Absatz 1 beizufügenden Unterlagen auch in schriftlicher Form zu, wenn der Antragsteller keine Möglichkeit hat, die Unterlagen in der vom Bundesamt für Verbraucherschutz und Lebensmittelsicherheit vorgegebenen elektronischen Form einzureichen.
 
-(4) Mit dem Antrag nach Artikel 51 Absatz 1 der Verordnung (EG) Nr. 1107/2009 sind die nach Artikel 51 Absatz 2 Buchstabe d der Verordnung (EG)
+(4) Mit dem Antrag nach Artikel 51 Absatz 1 der Verordnung (EG) Nr. 1107/2009 sind die nach Artikel 51 Absatz 2 Buchstabe d der Verordnung (EG) Nr. 1107/2009 erforderlichen Angaben vorzulegen, dazu gehören insbesondere
 
 1. Angaben über die Rückstände auf oder in Pflanzen oder Pflanzenerzeugnissen und Analysemethoden zur Untersuchung von Rückständen auf oder in Pflanzen oder Pflanzenerzeugnissen, soweit die Anwendung des zugelassenen Pflanzenschutzmittels in dem beantragten Anwendungsgebiet zu Rückständen auf oder in Pflanzen oder Pflanzenerzeugnissen führen kann, ausgenommen Pflanzen oder Pflanzenerzeugnisse, die nicht der menschlichen oder tierischen Ernährung dienen,
 
 2. Ergebnisse toxikologischer Untersuchungen zur Abschätzung der Exposition des Anwenders, soweit die vorgesehene Anwendung zu einer anderen Anwenderexposition führt, als sie bei der Zulassung des Pflanzenschutzmittels zugrunde gelegt worden ist.
+
+Soweit es für die Prüfung des Antrags erforderlich ist, kann das Bundesamt für Verbraucherschutz und Lebensmittelsicherheit auf Angaben und Unterlagen zurückgreifen, die bei der Zulassung des Pflanzenschutzmittels verwendet worden sind.
 
 (5) Sofern der Antragsteller Unterlagen nach Absatz 4 nicht vorlegt, hat er schriftlich hinreichend zu begründen, weshalb die Unterlagen für die Prüfung der Zulassungsvoraussetzungen des Pflanzenschutzmittels nicht erforderlich sind.
 
@@ -121,13 +127,25 @@ Das Bundesministerium für Ernährung, Landwirtschaft und Verbraucherschutz vero
 
 3. eine ausreichende Anzahl qualifizierter Mitarbeiter beschäftigt ist,
 
-4. für eine ordnungsgemäße Versuchsdurchführung geeignete a)Räumlichkeiten in ausreichender Anzahl,b)Labor- und Freilandausrüstungen,c)Versuchsflächen in ausreichendem Umfang undd)soweit erforderlich, Gewächshäuser und Klimakammernzur Verfügung stehen, Räumlichkeiten in ausreichender Anzahl, Labor- und Freilandausrüstungen, Versuchsflächen in ausreichendem Umfang und soweit erforderlich, Gewächshäuser und Klimakammern
+4. für eine ordnungsgemäße Versuchsdurchführung geeignete
+
+a) Räumlichkeiten in ausreichender Anzahl,
+
+b) Labor- und Freilandausrüstungen,
+
+c) Versuchsflächen in ausreichendem Umfang und
+
+d) soweit erforderlich, Gewächshäuser und Klimakammern
+
+zur Verfügung stehen,
 
 5. die zu verwendenden Prüfrichtlinien dem Personal bekannt sind und zur Verfügung stehen,
 
 6. eine Liste der laufenden und abgeschlossenen Versuche für Zulassungszwecke geführt wird und
 
 7. alle im Rahmen der Versuchsdurchführung erfolgten Aufzeichnungen aufbewahrt werden.
+
+Der Antragsteller hat das Vorliegen der Voraussetzungen nach Satz 2 durch geeignete Nachweise bei der Antragstellung zu belegen. Die Personen nach Satz 2 Nummer 1 und 2 sind namentlich zu benennen. Die Aufzeichnungen nach Satz 2 Nummer 7 sind mindestens zwölf Jahre nach Abschluss der Wirksamkeitsuntersuchungen aufzubewahren.
 
 (4) Sind die Unterlagen vollständig, führt die zuständige Behörde vor der amtlichen Anerkennung eine Prüfung der Versuchseinrichtung durch. Die Anerkennung wird für fünf Jahre erteilt.
 
@@ -160,3 +178,43 @@ Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 Der Bundesrat hat zugestimmt.
 
 ### Anlage — (zu § 8 Absatz 6)
+
+(Fundstelle: BGBl. I 2013, 78)
+
+| Anerkennungsbescheinigung |  |
+| --- | --- |
+| Die Versuchseinrichtung .................................................................................................................................................... |  |
+| (Name) |  |
+| mit Hauptsitz in .................................................................................................................................................... und |  |
+| (Adresse) |  |
+| organisatorisch zugehörigen Arbeitseinheiten in ......................................................................................................... |  |
+| (Orte) |  |
+| des Trägers der Versuchseinrichtung ................................................................................................................ |  |
+| (Name) |  |
+| ist auf Antrag vom .................................................................................................................................................. |  |
+| (Datum) |  |
+| und durchgeführter Besichtigung vom ............................................................................................................................ |  |
+| (Datum) |  |
+| durch........................................................................................................................................................... |  |
+| (zuständige Behörde) |  |
+| von der ............................................................................... | am ............................................................................... |
+| (Anerkennungsbehörde) | (Datum) |
+| amtlich anerkannt worden im Sinne des § 8 Absatz 6 der Pflanzenschutzmittelverordnung. |  |
+| Recognition Certificate |  |
+| The testing facility ............................................................................................................................................. |  |
+| (name) |  |
+| with headquarters in ....................................................................................................................................... |  |
+| (address) |  |
+| and subsidiary testing units in .................................................................................................................................................... |  |
+| (location) |  |
+| supported by .................................................................................................................................................... |  |
+| (name) |  |
+| has been officially recognized under paragraph (6) of Article 8 of the Plant Protection Products Ordinance following its application |  |
+| dated .................................................................................................................................................... |  |
+| (date) |  |
+| and pre-inspection of .................................................................................................................................................... |  |
+| (date) |  |
+| by .................................................................................................................................................... |  |
+| (competent authority) |  |
+| from the ........................................................................................ | on .................................................................... |
+| (recognizing body) | (date) |

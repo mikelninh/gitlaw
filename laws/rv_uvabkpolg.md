@@ -1,6 +1,4 @@
-# Gesetz zu dem Abkommen vom 9. Oktober 1975 zwischen der Bundesrepublik
-Deutschland und der Volksrepublik Polen über Renten- und Unfallversicherung
-nebst der Vereinbarung hierzu vom 9. Oktober 1975
+# Gesetz zu dem Abkommen vom 9. Oktober 1975 zwischen der Bundesrepublik Deutschland und der Volksrepublik Polen über Renten- und Unfallversicherung nebst der Vereinbarung hierzu vom 9. Oktober 1975
 
 **Abkürzung:** RV/UVAbkPOLG
 **Ausfertigungsdatum:** 1976-03-12
@@ -39,6 +37,12 @@ Einen gewöhnlichen Aufenthalt im Sinne des Artikels 1 Nr. 2 des Abkommens hat i
 (2) Stellt ein Versicherungsträger im Geltungsbereich dieses Gesetzes für Personen, die im Gebiet der Volksrepublik Polen wohnen, nach Inkrafttreten des Abkommens Leistungen für Zeiten vor Inkrafttreten des Abkommens fest, so beginnt die Rente frühestens vier Jahre vor Inkrafttreten des Abkommens. Bei Feststellung einer Rente gemäß § 1321 der Reichsversicherungsordnung, § 100 des Angestelltenversicherungsgesetzes oder § 108c des Reichsknappschaftsgesetzes bleiben Zeiten außer Betracht, die nach dem polnischen Recht der Rentenversicherung oder auf Grund der von der Volksrepublik Polen mit Drittstaaten geschlossenen Abkommen bei Feststellung einer polnischen Rente berücksichtigt wurden oder bei Eintritt des Versicherungsfalles berücksichtigt würden. Dies gilt entsprechend bei Feststellung einer Rente nach § 13 des Fremdrentengesetzes bezüglich von Arbeitsunfällen oder Berufskrankheiten, deren Entschädigung ein polnischer Versicherungsträger übernommen hat oder bei Erreichung eines entschädigungspflichtigen Grades der Erwerbsminderung zu übernehmen hätte.
 
 ### Art 5
+
+(1) Von dem in Artikel 1 Abs. 1 der Vereinbarung genannten Betrag werden
+
+643,5 Millionen DM von der knappschaftlichen Rentenversicherung, 396 Millionen DM von der Rentenversicherung der Arbeiter, 247,5 Millionen DM von der Rentenversicherung der Angestellten, 6,5 Millionen DM vom Bund als Träger der Unfallversicherung und 6,5 Millionen DM von den gewerblichen Berufsgenossenschaften
+
+getragen.
 
 (2) Der von der Rentenversicherung der Arbeiter zu tragende Betrag, der sich auf die einzelnen Träger der Rentenversicherung der Arbeiter gemäß § 1390 Abs. 1 der Reichsversicherungsordnung verteilt, wird vorschußweise von der Bundesversicherungsanstalt für Angestellte zusammen mit dem von ihr zu tragenden Betrag gezahlt und beim Finanzausgleich zwischen der Rentenversicherung der Arbeiter und der Bundesversicherungsanstalt für Angestellte verrechnet. Der von den gewerblichen Berufsgenossenschaften zu tragende Betrag wird vom Hauptverband der gewerblichen Berufsgenossenschaften gezahlt und ist von den gewerblichen Berufsgenossenschaften im Verhältnis ihrer Rentenausgaben im Jahre 1974 aufzubringen.
 

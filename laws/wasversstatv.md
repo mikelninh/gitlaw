@@ -1,5 +1,4 @@
-# Verordnung über die Statistik in der öffentlichen Wasserversorgung und im
-öffentlichen Abwasserwesen
+# Verordnung über die Statistik in der öffentlichen Wasserversorgung und im öffentlichen Abwasserwesen
 
 **Abkürzung:** WasVersStatV
 **Ausfertigungsdatum:** 1969-08-22
@@ -18,9 +17,21 @@ In der öffentlichen Wasserversorgung und im öffentlichen Abwasserwesen werden 
 
 Die Statistik erfaßt für das dem Erhebungsjahr vorangegangene Kalenderjahr folgende Tatbestände:
 
-1. In der öffentlichen Wasserversorgunga)die Gewinnung und den Bezug von Grundwasser, Quellwasser und Oberflächenwasser, b)die Abgabe von Wasser, c)die Zahl der versorgten Einwohner; die Gewinnung und den Bezug von Grundwasser, Quellwasser und Oberflächenwasser, die Abgabe von Wasser, die Zahl der versorgten Einwohner;
+1. In der öffentlichen Wasserversorgung
 
-2. im öffentlichen Abwasserwesena)den Abwasseranfall, b)die Fortleitung und Reinigung des Abwassers, c)die Zahl der an die öffentliche Kanalisation angeschlossenen Einwohner. den Abwasseranfall, die Fortleitung und Reinigung des Abwassers, die Zahl der an die öffentliche Kanalisation angeschlossenen Einwohner.
+a) die Gewinnung und den Bezug von Grundwasser, Quellwasser und Oberflächenwasser,
+
+b) die Abgabe von Wasser,
+
+c) die Zahl der versorgten Einwohner;
+
+2. im öffentlichen Abwasserwesen
+
+a) den Abwasseranfall,
+
+b) die Fortleitung und Reinigung des Abwassers,
+
+c) die Zahl der an die öffentliche Kanalisation angeschlossenen Einwohner.
 
 ### § 3
 

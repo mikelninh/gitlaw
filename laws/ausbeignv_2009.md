@@ -57,7 +57,7 @@ Die berufs- und arbeitspädagogische Eignung umfasst die Kompetenz zum selbstst�
 
 6. die Möglichkeiten zu prüfen, ob Teile der Berufsausbildung im Ausland durchgeführt werden können.
 
-(3) Das Handlungsfeld nach § 2 Nummer 3 umfasst die berufs- und arbeitspädagogische Eignung, selbstständiges Lernen in berufstypischen
+(3) Das Handlungsfeld nach § 2 Nummer 3 umfasst die berufs- und arbeitspädagogische Eignung, selbstständiges Lernen in berufstypischen Arbeits- und Geschäftsprozessen handlungsorientiert zu fördern. Die Ausbilder und Ausbilderinnen sind dabei in der Lage,
 
 1. lernförderliche Bedingungen und eine motivierende Lernkultur zu schaffen, Rückmeldungen zu geben und zu empfangen,
 
@@ -127,14 +127,52 @@ Begonnene Prüfungsverfahren können bis zum Ablauf des 31. Juli 2010 nach den b
 
 Diese Verordnung tritt am 1. August 2009 in Kraft.
 
-### Anlage 1 — (zu § 5)
+### Anlage 1 — (zu § 5) Muster
+
+( Fundstelle: BGBl. I 2009, 91 )
+
+(Bezeichnung der zuständigen Stelle)
+
+Zeugnis
+
+| Herr/Frau .......... |  |
+| --- | --- |
+| geboren am ........... | in .......... |
+| hat am .......... | die Prüfung |
+| nach der Ausbilder-Eignungsverordnung vom 21. Januar 2009 (BGBl. I S. 88) |  |
+| bestanden. |  |
+| Damit wurden die berufs- und arbeitspädagogischen Fertigkeiten, Kenntnisse und Fähigkeiten im Sinne des § 30 des Berufsbildungsgesetzes nachgewiesen. |  |
+| Ort/Datum .......... |  |
+| Unterschrift(en) .......... |  |
 
 (Siegel der zuständigen Stelle)
 
-### Anlage 2 — (zu § 5)
+### Anlage 2 — (zu § 5) Muster
+
+( Fundstelle: BGBl. I 2009, 92 )
+
+(Bezeichnung der zuständigen Stelle)
+
+Zeugnis
+
+| Herr/Frau ....................................................... |  |
+| --- | --- |
+| geboren am ................................ | in ................................. |
+| hat am ................................ | die Prüfung |
 
 nach der Ausbilder-Eignungsverordnung vom 21. Januar 2009 (BGBl. I S. 88)
 
+mit folgenden Ergebnissen bestanden:
+
+|  |  |  | Punkte | Note |
+| --- | --- | --- | --- | --- |
+| 1. | Schriftlicher Prüfungsteil |  | .......... | .......... |
+| 2. | Praktischer Prüfungsteil |  | .......... | .......... |
+
 Damit wurden die berufs- und arbeitspädagogischen Fertigkeiten, Kenntnisse und Fähigkeiten im Sinne des § 30 des Berufsbildungsgesetzes nachgewiesen.
+
+Ort/Datum
+
+Unterschrift(en)
 
 (Siegel der zuständigen Stelle)

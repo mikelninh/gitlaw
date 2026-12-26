@@ -3,6 +3,7 @@
 **Abkürzung:** FamNamÄndGDV 1
 **Ausfertigungsdatum:** 1938-01-07
 **Stand:** Zuletzt geändert durch Art. 4 Abs. 47 G v. 18.7.2016 I 1666
+**Hinweis:** Mittelbare Änderung durch Art. 2 G v. 18.7.2016 I 1666 ist berücksichtigt
 
 ---
 
@@ -25,3 +26,5 @@ Auf Grund des § 13 des Gesetzes über die Änderung von Familiennamen und Vorna
 ### § 3 — (weggefallen)
 
 ### Schlußformel
+
+Der Reichsminister des Innern

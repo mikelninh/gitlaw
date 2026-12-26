@@ -1,5 +1,4 @@
-# Dritte Verordnung zur Änderung der
-Makler- und Bauträgerverordnung
+# Dritte Verordnung zur Änderung der Makler- und Bauträgerverordnung
 
 **Abkürzung:** GewO§34cDVÄndV 3
 **Ausfertigungsdatum:** 1997-02-14

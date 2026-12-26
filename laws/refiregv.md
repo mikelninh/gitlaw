@@ -1,5 +1,4 @@
-# Verordnung über die Form des Refinanzierungsregisters nach dem
-Kreditwesengesetz sowie die Art und Weise der Aufzeichnung
+# Verordnung über die Form des Refinanzierungsregisters nach dem Kreditwesengesetz sowie die Art und Weise der Aufzeichnung
 
 **Abkürzung:** RefiRegV
 **Ausfertigungsdatum:** 2006-12-18
@@ -31,8 +30,7 @@ Auf Grund des § 22d Abs. 1 Satz 2 des Kreditwesengesetzes, der durch Artikel 4a
 
 Eintragungen sind in der Weise dauerhaft aufzuzeichnen, dass etwaig vorgenommene spätere Änderungen und Löschungen jederzeit erkennbar sind. Durch technische und organisatorische Maßnahmen ist sicherzustellen, dass der ursprüngliche Inhalt weiterhin feststellbar bleibt. Die Sätze 1 und 2 gelten mit Ausnahme der in Spalte 1 enthaltenen Angaben und mit Ausnahme von Löschungsvermerken nicht für Eintragungen, bei denen seit der ordnungsgemäßen vollständigen Löschung mindestens zehn Jahre verstrichen sind.
 
-### § 4 — Bezeichnung des Refinanzierungsregisters sowie der Abteilungen und
-Unterabteilungen
+### § 4 — Bezeichnung des Refinanzierungsregisters sowie der Abteilungen und Unterabteilungen
 
 (1) Das Refinanzierungsregister muss die Überschrift "Refinanzierungsregister", die Bezeichnung des registerführenden Unternehmens und vorbehaltlich des Absatzes 3 die Bezeichnung des zur Übertragung Verpflichteten tragen.
 
@@ -52,7 +50,23 @@ Unterabteilungen
 
 2. Sofern sich das Refinanzierungsgeschäft auf eine Forderung bezieht, ist diese in Spalte 2 zu bezeichnen (§ 22d Abs. 2 Nr. 1 Alternative 1 des Kreditwesengesetzes). Grundsätzlich sind in Unterspalte a der Forderungsschuldner, in Unterspalte b die Währung, in Unterspalte c der anfängliche Nominalbetrag und, sofern abweichend vom Aktenzeichen in Spalte 1 Buchstabe b, in Unterspalte d die Darlehens-/Vorgangsnummer anzugeben.
 
-3. Handelt es sich bei dem einzutragenden Gegenstand um ein Grundpfandrecht, ein Pfandrecht an einem Luftfahrzeug oder eine Schiffshypothek, sind diese in Spalte 3 zu bezeichnen (§ 22d Abs. 2 Nr. 1 Alternative 2, Nr. 4 des Kreditwesengesetzes).a)In Unterspalte a ist das beliehene Objekt einzutragen. Sofern es sich um ein Grundstück handelt, kann entweder die Bezeichnung im Bestandsverzeichnis des Grundbuchs (Gemarkung, Flur, Flurstück) übernommen oder auf das Grundbuchblatt verwiesen werden. In letzterem Fall sind hierzu das Amtsgericht, der Grundbuchbezirk und die Nummer des Grundbuchblatts sowie zusätzlich die Postadresse oder eine sonstige ortsübliche Lagebezeichnung des Grundstücks anzugeben. Sofern es sich um ein Luftfahrzeug handelt, ist das einschlägige Luftfahrzeugregisterblatt einzutragen. Handelt es sich um ein Schiff, sind die Bezeichnung des Registers, die Registerstelle sowie das einschlägige Schiffsregisterblatt anzugeben.b)In Unterspalte b ist die Abteilung des Registers anzugeben, in der das Pfandrecht eingetragen ist.c)In Unterspalte c ist die laufende Nummer des eingetragenen Rechts in der in Unterspalte b eingetragenen Abteilung anzugeben.d)In Unterspalte d ist die Währung des Pfandrechts anzugeben.e)In Unterspalte e ist der Betrag des Pfandrechts zu benennen.f)In Unterspalte f ist der Umfang einzutragen, in dem die Sicherheit als Refinanzierungsgegenstand dient.g)In Unterspalte g ist der rechtliche Grund der Sicherheit zu benennen.h)In Unterspalte h ist das Datum des Tages anzugeben, an dem der den rechtlichen Grund für die Absicherung enthaltende Vertrag geschlossen wurde. In Unterspalte a ist das beliehene Objekt einzutragen. Sofern es sich um ein Grundstück handelt, kann entweder die Bezeichnung im Bestandsverzeichnis des Grundbuchs (Gemarkung, Flur, Flurstück) übernommen oder auf das Grundbuchblatt verwiesen werden. In letzterem Fall sind hierzu das Amtsgericht, der Grundbuchbezirk und die Nummer des Grundbuchblatts sowie zusätzlich die Postadresse oder eine sonstige ortsübliche Lagebezeichnung des Grundstücks anzugeben. Sofern es sich um ein Luftfahrzeug handelt, ist das einschlägige Luftfahrzeugregisterblatt einzutragen. Handelt es sich um ein Schiff, sind die Bezeichnung des Registers, die Registerstelle sowie das einschlägige Schiffsregisterblatt anzugeben. In Unterspalte b ist die Abteilung des Registers anzugeben, in der das Pfandrecht eingetragen ist. In Unterspalte c ist die laufende Nummer des eingetragenen Rechts in der in Unterspalte b eingetragenen Abteilung anzugeben. In Unterspalte d ist die Währung des Pfandrechts anzugeben. In Unterspalte e ist der Betrag des Pfandrechts zu benennen. In Unterspalte f ist der Umfang einzutragen, in dem die Sicherheit als Refinanzierungsgegenstand dient. In Unterspalte g ist der rechtliche Grund der Sicherheit zu benennen. In Unterspalte h ist das Datum des Tages anzugeben, an dem der den rechtlichen Grund für die Absicherung enthaltende Vertrag geschlossen wurde.
+3. Handelt es sich bei dem einzutragenden Gegenstand um ein Grundpfandrecht, ein Pfandrecht an einem Luftfahrzeug oder eine Schiffshypothek, sind diese in Spalte 3 zu bezeichnen (§ 22d Abs. 2 Nr. 1 Alternative 2, Nr. 4 des Kreditwesengesetzes).
+
+a) In Unterspalte a ist das beliehene Objekt einzutragen. Sofern es sich um ein Grundstück handelt, kann entweder die Bezeichnung im Bestandsverzeichnis des Grundbuchs (Gemarkung, Flur, Flurstück) übernommen oder auf das Grundbuchblatt verwiesen werden. In letzterem Fall sind hierzu das Amtsgericht, der Grundbuchbezirk und die Nummer des Grundbuchblatts sowie zusätzlich die Postadresse oder eine sonstige ortsübliche Lagebezeichnung des Grundstücks anzugeben. Sofern es sich um ein Luftfahrzeug handelt, ist das einschlägige Luftfahrzeugregisterblatt einzutragen. Handelt es sich um ein Schiff, sind die Bezeichnung des Registers, die Registerstelle sowie das einschlägige Schiffsregisterblatt anzugeben.
+
+b) In Unterspalte b ist die Abteilung des Registers anzugeben, in der das Pfandrecht eingetragen ist.
+
+c) In Unterspalte c ist die laufende Nummer des eingetragenen Rechts in der in Unterspalte b eingetragenen Abteilung anzugeben.
+
+d) In Unterspalte d ist die Währung des Pfandrechts anzugeben.
+
+e) In Unterspalte e ist der Betrag des Pfandrechts zu benennen.
+
+f) In Unterspalte f ist der Umfang einzutragen, in dem die Sicherheit als Refinanzierungsgegenstand dient.
+
+g) In Unterspalte g ist der rechtliche Grund der Sicherheit zu benennen.
+
+h) In Unterspalte h ist das Datum des Tages anzugeben, an dem der den rechtlichen Grund für die Absicherung enthaltende Vertrag geschlossen wurde.
 
 4. In Spalte 4 ist der Übertragungsberechtigte mit Namen und Adresse einzutragen (§ 22d Abs. 2 Satz 1 Nr. 2 des Kreditwesengesetzes).
 
@@ -70,8 +84,7 @@ Eintragungen ausländischer Sicherungsrechte sind entsprechend § 5 vorzunehmen.
 
 Das Refinanzierungsregister ist vor unberechtigtem Zugriff sowie vor Beschädigung oder Zerstörung durch äußere Einwirkungen wie Feuer oder Wasser besonders zu schützen.
 
-## Teil 2: Zusätzliche Anforderungen bei elektronischer
-Registerführung
+## Teil 2: Zusätzliche Anforderungen bei elektronischer Registerführung
 
 ### § 8 — Begriff und allgemeine Anforderungen
 
@@ -116,3 +129,12 @@ Registerführung
 Diese Verordnung tritt am Tag nach der Verkündung in Kraft.
 
 ### Anlage — (zu § 5)
+
+(Fundstelle: BGBl. I 2006, 3244)
+
+| Bezeichnung des Vermögensgegenstands | Löschungen | Sonstiges |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | Persönliche Forderung(en) | Grundpfandrecht/Pfandrecht an einem Luftfahrzeug/Schiffshypothek | Übertragungsberechtigter | Zeitpunkt der Eintragung | Löschungsvermerk | Bemerkungen zum Refinanzierungsgegenstand; ggf. Kürzel des Eintragenden |  |  |  |  |  |  |  |  |  |  |  |  |
+|  | a | b | c | d | a | b | c | d | e | f | g | h |  |  | a | b | c |  |
+| a) lfd. Nr. b) AZ | Schuldner | Währung | Betrag | ggf. Darl.-/Vorgangs-Nr. | Objektbezeichnung | Abs. des GB/LuftReg/SchReg | lfd. Nr. | Währung | Betrag | Umfang | Rechtlicher Grund | Datum | Name Adresse | Datum Uhrzeit | Nr. der Spalte | Betrag | Datum; Uhrzeit ggf. Unterschrift des Verwalters bei Korrektur |  |

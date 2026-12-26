@@ -40,6 +40,8 @@ Auf Grund des § 4 Absatz 5 des Kapitalanleger-Musterverfahrensgesetzes vom 19. 
 
 13. Entscheidungen über Anträge auf Bewilligung einer besonderen Gebühr des Vertreters des Musterklägers nach § 41a Absatz 3 Satz 4 des Rechtsanwaltsvergütungsgesetzes.
 
+Jede Bekanntmachung muss das Datum ihrer Eintragung in das Musterverfahrensregister enthalten. Die Bekanntmachung eines Musterverfahrensantrags muss dazu das Datum seines Eingangs bei Gericht enthalten.
+
 (2) Zur vollständigen Bezeichnung der Beklagten und ihrer gesetzlichen Vertreter nach § 4 Absatz 2 Nummer 1 des Kapitalanleger-Musterverfahrensgesetzes hat das Musterverfahrensregister Angaben zum Namen oder zur Firma und zur Anschrift sowie zum Namen der gesetzlichen Vertreter und zum Vertretungsverhältnis zu enthalten. Der von dem Musterverfahrensantrag betroffene Emittent von Wertpapieren, Anbieter von sonstigen Vermögensanlagen oder Anbieter von Kryptowerte-Dienstleistungen (§ 4 Absatz 2 Nummer 2 des Kapitalanleger-Musterverfahrensgesetzes) ist im Musterverfahrensregister mit Namen oder Firma anzugeben.
 
 (3) Die Feststellungsziele eines Musterverfahrensantrags nach § 4 Absatz 2 Nummer 5 des Kapitalanleger-Musterverfahrensgesetzes sind bei seiner Eintragung mindestens einer der folgenden Kategorien zuzuordnen:

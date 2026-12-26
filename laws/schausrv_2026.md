@@ -2,7 +2,7 @@
 
 **Abkürzung:** SchAusrV 2026
 **Ausfertigungsdatum:** 2026-06-18
-**Stand:** Ersetzt V 9510-1-29 v. 1.10.2008 I 1913 (SchAusrV)
+**Hinweis:** Ersetzt V 9510-1-29 v. 1.10.2008 I 1913 (SchAusrV)
 
 ---
 
@@ -60,7 +60,25 @@ Im Sinne dieser Verordnung bedeutet:
 
 18. „Produkt“ ein Gegenstand der Schiffsausrüstung;
 
-19. „Prüfnorm“ eine Prüfnorm für Schiffsausrüstung, die von folgenden Organisationen oder Einrichtungen festgelegt wurde: a)dem Europäischen Institut für Telekommunikationsnormen,b)dem Europäischen Komitee für elektrotechnische Normung,c)dem Europäischen Komitee für Normung,d)den in den Abkommen über die gegenseitige Anerkennung, denen die Europäische Union beigetreten ist, anerkannten Regelungsbehörden,e)der Internationalen Elektrotechnischen Kommission,f)der Internationalen Fernmelde-Union,g)der Internationalen Organisation für Normung,h)der Internationalen Seeschifffahrts-Organisation,i)der Kommission nach Artikel 8 und 27 Absatz 6 der Richtlinie 2014/90/EU in der Fassung vom 30. April 2021; dem Europäischen Institut für Telekommunikationsnormen, dem Europäischen Komitee für elektrotechnische Normung, dem Europäischen Komitee für Normung, den in den Abkommen über die gegenseitige Anerkennung, denen die Europäische Union beigetreten ist, anerkannten Regelungsbehörden, der Internationalen Elektrotechnischen Kommission, der Internationalen Fernmelde-Union, der Internationalen Organisation für Normung, der Internationalen Seeschifffahrts-Organisation, der Kommission nach Artikel 8 und 27 Absatz 6 der Richtlinie 2014/90/EU in der Fassung vom 30. April 2021;
+19. „Prüfnorm“ eine Prüfnorm für Schiffsausrüstung, die von folgenden Organisationen oder Einrichtungen festgelegt wurde:
+
+a) dem Europäischen Institut für Telekommunikationsnormen,
+
+b) dem Europäischen Komitee für elektrotechnische Normung,
+
+c) dem Europäischen Komitee für Normung,
+
+d) den in den Abkommen über die gegenseitige Anerkennung, denen die Europäische Union beigetreten ist, anerkannten Regelungsbehörden,
+
+e) der Internationalen Elektrotechnischen Kommission,
+
+f) der Internationalen Fernmelde-Union,
+
+g) der Internationalen Organisation für Normung,
+
+h) der Internationalen Seeschifffahrts-Organisation,
+
+i) der Kommission nach Artikel 8 und 27 Absatz 6 der Richtlinie 2014/90/EU in der Fassung vom 30. April 2021;
 
 20. „Produkt, mit dem ein Risiko verbunden ist“ ein Produkt im Sinne des Artikels 3 Nummer 19 der Verordnung (EU) 2019/1020 in der Fassung vom 20. Juni 2019;
 
@@ -176,9 +194,13 @@ Ein Wirtschaftsakteur darf Schiffsausrüstung im Sinne des § 1 Absatz 1 Nummer 
 
 2. von einer notifizierten Konformitätsbewertungsstelle eines anderen Mitgliedstaates der Europäischen Union.
 
+(3) Notifizierte Konformitätsbewertungsstellen müssen sicherstellen, dass die für die Konformitätsbewertung eingesetzten Prüflabore den Anforderungen der Norm DIN EN ISO/IEC 17025:2017 hinsichtlich der allgemeinen Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien entsprechen.
+
 (4) Eine vom Bundesamt für Seeschifffahrt und Hydrographie notifizierte Konformitätsbewertungsstelle kann wählen, in welcher der Amtssprachen der Europäischen Union das Konformitätsbewertungsverfahren durchgeführt wird. Wenn der Hersteller dies verlangt, ist das Konformitätsbewertungsverfahren einschließlich der Audits für sein Produkt nach dessen Wahl zumindest auch auf Deutsch oder Englisch durchzuführen. Die dafür anzufertigenden Aufzeichnungen, Zertifikate, Bescheinigungen und Erklärungen sowie der Schriftverkehr sind in Deutsch oder Englisch abzufassen.
 
 (5) Eine vom Bundesamt für Seeschifffahrt und Hydrographie notifizierte Stelle hat diesem auf Verlangen alle Aufzeichnungen und Zertifikate in deutscher Übersetzung vorzulegen.
+
+Die DIN-Norm DIN EN ISO/IEC 17025:2017 ist bei der DIN Media GmbH, Berlin, zu beziehen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
 
 ### § 11 — EU-Konformitätserklärung
 
@@ -213,6 +235,10 @@ Ein Wirtschaftsakteur darf Schiffsausrüstung im Sinne des § 1 Absatz 1 Nummer 
 2. eine deutsche Behörde sein.
 
 (2) Eine Konformitätsbewertungsstelle nach Absatz 1 Nummer 1 muss eine Haftpflichtversicherung abschließen, die die mit ihrer Tätigkeit verbundenen Risiken angemessen abdeckt.
+
+(3) Eine Konformitätsbewertungsstelle muss die Anforderungen der Norm DIN EN ISO/IEC 17065:2012 hinsichtlich der Grundsätze für die Zertifizierung von Produkten, Prozessen und Dienstleistungen erfüllen.
+
+Die DIN-Norm DIN EN ISO/IEC 17065:2012 ist bei der DIN Media GmbH, Berlin, zu beziehen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
 
 ### § 15 — Anforderungen an die organisatorische und personelle Unabhängigkeit der Konformitätsbewertungsstelle
 
@@ -286,6 +312,8 @@ Ein Wirtschaftsakteur darf Schiffsausrüstung im Sinne des § 1 Absatz 1 Nummer 
 
 (3) Kann eine einschlägige Akkreditierungsurkunde, die von der nationalen Akkreditierungsstelle ausgestellt wurde, vorgelegt werden, entscheidet das Bundesamt für Seeschifffahrt und Hydrographie, welche Unterlagen nach Absatz 1 dem Antrag beizufügen sind.
 
+Die DIN-Norm DIN EN ISO/IEC 17065:2012 ist bei der DIN Media GmbH, Berlin, zu beziehen und beim Deutschen Patent- und Markenamt in München archivmäßig gesichert niedergelegt.
+
 ### § 19 — Erteilung der Befugnis
 
 (1) Hat das Bundesamt für Seeschifffahrt und Hydrographie festgestellt, dass eine Konformitätsbewertungsstelle für Schiffsausrüstung nach § 1 Absatz 1 Nummer 2 die Anforderungen nach den §§ 14 bis 17 erfüllt, so hat es dieser die Befugnis zu erteilen, Konformitätsbewertungsaufgaben nach dieser Verordnung wahrzunehmen.
@@ -322,6 +350,8 @@ Ein Wirtschaftsakteur darf Schiffsausrüstung im Sinne des § 1 Absatz 1 Nummer 
 
 3. Prüfung der Produkte, Modul F.
 
+Wird die Schiffsausrüstung in Einzelanfertigung oder in kleinen Mengen und nicht in Serie oder Massenfertigungen hergestellt, so kann das Konformitätsbewertungsverfahren in einer EG-Einzelprüfung bestehen, Modul G.
+
 (3) Die Konformitätsbewertungsstelle hat ihre ausgestellten Konformitätsbescheinigungen der Europäischen Kommission für deren Datenbank im Sinne des Artikels 35 Absatz 4 Buchstabe a der Richtlinie 2014/90/EU in der Fassung vom 30. April 2021 bereitzustellen.
 
 (4) Stellt die Konformitätsbewertungsstelle fest, dass ein Hersteller die in § 26 festgelegten Pflichten nicht erfüllt, hat sie den Hersteller aufzufordern, unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen. Die Konformitätsbewertungsstelle darf keine Konformitätsbescheinigung ausstellen, bis der Hersteller die erforderlichen Korrekturmaßnahmen ergriffen hat.
@@ -340,6 +370,8 @@ Ein Wirtschaftsakteur darf Schiffsausrüstung im Sinne des § 1 Absatz 1 Nummer 
 
 4. auf Verlangen, welchen Konformitätsbewertungstätigkeiten sie nachgegangen ist und welche anderen Tätigkeiten, einschließlich grenzüberschreitender Tätigkeiten und der Vergabe von Unteraufträgen, sie ausgeführt hat.
 
+Im Falle des Satzes 1 Nummer 2 hat die Konformitätsbewertungsstelle wesentliche Änderungen der Verfahren, nach denen die Konformitätsbewertung durchgeführt wird, vor Anwendung dem Bundesamt für Seeschifffahrt und Hydrographie vorzulegen. Soweit das Bundesamt für Seeschifffahrt und Hydrographie der Änderung nicht innerhalb von vier Wochen widerspricht, gilt diese als genehmigt.
+
 (8) Die Konformitätsbewertungsstelle hat zu übermitteln
 
 1. der Europäischen Kommission und den Mitgliedstaaten der Europäischen Union auf Verlangen einschlägige Informationen über negative und positive Ergebnisse von Konformitätsbewertungen und
@@ -353,6 +385,8 @@ Ein Wirtschaftsakteur darf Schiffsausrüstung im Sinne des § 1 Absatz 1 Nummer 
 1. sicherzustellen, dass der Unterauftragnehmer oder das Zweigunternehmen die Anforderungen nach den §§ 14 bis 17 erfüllt, und
 
 2. das Bundesamt für Seeschifffahrt und Hydrographie über die von ihr nach Nummer 1 ergriffenen Maßnahmen zu unterrichten.
+
+Die Konformitätsbewertungsstelle ist verantwortlich für die Arbeiten, die von Unterauftragnehmern oder Zweigunternehmen ausgeführt werden.
 
 (2) Arbeiten dürfen nur dann an einen Unterauftragnehmer vergeben oder einem Zweigunternehmen übertragen werden, wenn der Hersteller dem zustimmt.
 
@@ -383,6 +417,8 @@ Das Bundesamt für Seeschifffahrt und Hydrographie kann von den Konformitätsbew
 1. als Befugnis erteilende und notifizierende Behörde und
 
 2. der Überwachung nach dieser Verordnung.
+
+Es kann insbesondere die Vorlage der der Konformitätsbewertung zugrunde liegenden, auch elektronischen Unterlagen verlangen.
 
 ## Abschnitt 6: Pflichten der Wirtschaftsakteure für Schiffsausrüstung nach § 1 Absatz 1 Nummer 2
 
@@ -458,7 +494,11 @@ Das Bundesamt für Seeschifffahrt und Hydrographie kann von den Konformitätsbew
 
 (1) Das Bundesamt für Seeschifffahrt und Hydrographie hat die Öffentlichkeit über Maßnahmen zu unterrichten, die unanfechtbar geworden sind oder deren sofortiger Vollzug angeordnet worden ist. § 19 des Marktüberwachungsgesetzes gilt entsprechend.
 
+(2) Das Bundesamt für Seeschifffahrt und Hydrographie hat die Öffentlichkeit über Maßnahmen auf seiner Website und durch eine Weiterleitung der notwendigen Informationen an die Bundesanstalt für Arbeitsschutz und Arbeitsmedizin, an die Berufsgenossenschaft und an die betroffenen Verbände zu unterrichten.
+
 (3) Das Bundesamt für Seeschifffahrt und Hydrographie hat die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union mittels des von der Europäischen Kommission zum Zweck der Marktüberwachung bereitgestellten Informations- und Kommunikationssystems nach Artikel 34 der Verordnung (EU) 2019/1020 in der Fassung vom 11. April 2024 über die Nichtkonformität von Schiffsausrüstung, über die mit dieser verbundenen Risiken und über die dem Wirtschaftsakteur aufgegebenen Maßnahmen zu unterrichten. Für den Fall, dass die betroffene Schiffsausrüstung nur auf dem deutschen Markt bereitgestellt wird und mit ihr nur Schiffe unter deutscher Flagge ausgestattet sind, entfällt die Pflicht nach Satz 1.
+
+www.bsh.de
 
 ### § 32 — EU-Schutzklauselverfahren
 

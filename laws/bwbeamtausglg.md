@@ -35,6 +35,8 @@ Bis zum 31. Dezember 2017 können bis zu 1 050 Beamtinnen und Beamte auf Antrag 
 
 3. sonstige dienstliche Gründe nicht entgegenstehen;
 
+stellt das Bundesministerium der Verteidigung nach dem 30. September 2014 einen unabweisbaren Bedarf für weitere Zurruhesetzungen fest, kann es unbeschadet des § 8 zulassen, dass unter den Voraussetzungen der Nummern 1 bis 3 bis zum 31. Dezember 2017 insgesamt bis zu 1 500 Beamtinnen und Beamte auf Antrag in den Ruhestand versetzt werden.
+
 ## Abschnitt 2: Finanzieller Ausgleich
 
 ### § 5 — Einmalzahlung
@@ -67,7 +69,11 @@ Im Fall des § 4 ist das Beamtenversorgungsgesetz mit folgenden Maßgaben anzuwe
 
 2. § 14 Absatz 3 des Beamtenversorgungsgesetzes ist nicht anzuwenden.
 
-3. § 14a des Beamtenversorgungsgesetzes ist mit folgenden Maßgaben entsprechend anzuwenden: a)Die Versetzung in den Ruhestand nach § 4 gilt als Eintritt in den Ruhestand wegen Erreichens einer besonderen Altersgrenze.b)Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 53 Absatz 8 des Beamtenversorgungsgesetzes wird berücksichtigt. Die Versetzung in den Ruhestand nach § 4 gilt als Eintritt in den Ruhestand wegen Erreichens einer besonderen Altersgrenze. Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 53 Absatz 8 des Beamtenversorgungsgesetzes wird berücksichtigt.
+3. § 14a des Beamtenversorgungsgesetzes ist mit folgenden Maßgaben entsprechend anzuwenden:
+
+a) Die Versetzung in den Ruhestand nach § 4 gilt als Eintritt in den Ruhestand wegen Erreichens einer besonderen Altersgrenze.
+
+b) Nur Erwerbseinkommen aus einer Verwendung im öffentlichen Dienst im Sinne des § 53 Absatz 8 des Beamtenversorgungsgesetzes wird berücksichtigt.
 
 4. § 48 des Beamtenversorgungsgesetzes ist auf Beamtinnen und Beamte des Einsatzdienstes der Feuerwehr, die nach § 4 in den Ruhestand versetzt worden sind, entsprechend anzuwenden.
 

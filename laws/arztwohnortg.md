@@ -1,5 +1,4 @@
-# Gesetz zur Einführung des Wohnortprinzips bei
-Honorarvereinbarungen für Ärzte und Zahnärzte
+# Gesetz zur Einführung des Wohnortprinzips bei Honorarvereinbarungen für Ärzte und Zahnärzte
 
 **Abkürzung:** ArztWohnortG
 **Ausfertigungsdatum:** 2001-12-11
@@ -19,6 +18,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 
 2. der Zahl der Mitglieder der Krankenkasse mit Wohnort im Bezirk der vertragschließenden Kassenärztlichen Vereinigung.
 
+Die Zahl der Mitglieder der Krankenkasse ist nach dem Vordruck KM 6 der Statistik über die Versicherten in der gesetzlichen Krankenversicherung zum 1. Juli 2001 zu bestimmen.
+
 (2) Für Krankenkassen, die ihre Zuständigkeit auf das in Artikel 1 Abs. 1 des Einigungsvertrages genannte Gebiet erstrecken, ist der Betrag nach Absatz 1 für dieses Gebiet und das Gebiet der Bundesrepublik Deutschland nach dem Stand vom 2. Oktober 1990 einschließlich des in Artikel 3 des Einigungsvertrages genannten Teils des Landes Berlin getrennt zu ermitteln.
 
 ### § 2
@@ -35,8 +36,7 @@ Die in Artikel 1 Nr. 9 vorgesehene Änderung des Inhalts der Krankenversicherten
 
 Besteht in einem Land zum Zeitpunkt des Inkrafttretens dieses Gesetzes für eine Kassenart kein Landesverband, gilt Artikel 1 Nr. 7 entsprechend.
 
-## Art 3: Erhöhung der Gesamtvergütungen
-in den Jahren 2002 bis 2004
+## Art 3: Erhöhung der Gesamtvergütungen in den Jahren 2002 bis 2004
 
 
 Bei der Vereinbarung der Gesamtvergütung nach § 85 des Fünften Buches Sozialgesetzbuch für die Jahre 2002 bis 2004 soll die Veränderungsrate nach § 71 Abs. 3 des Fünften Buches Sozialgesetzbuch in dem in Artikel 1 Abs. 1 des Einigungsvertrages genannten Gebiet um jährlich bis zu drei Prozentpunkte, insgesamt jedoch höchstens sechs Prozentpunkte, überschritten werden, sofern in dem genannten Zeitraum die damit verbundenen Mehrausgaben durch Minderausgaben bei den Leistungen von Krankenkassen und Leistungserbringern in dem jeweiligen Land erwirtschaftet werden und insoweit die Beitragssatzstabilität durch die Erhöhung nicht gefährdet wird. Die Vertragsparteien der Gesamtverträge nach § 83 des Fünften Buches Sozialgesetzbuch vereinbaren die Kriterien sowie das Verfahren zur Feststellung der Ausgabenreduktionen nach Satz 1.

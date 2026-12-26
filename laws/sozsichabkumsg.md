@@ -17,8 +17,7 @@
 
 Aufwendungen oder außergewöhnliche Belastungen, die sich für einen Träger der Unfallversicherung des Wohn- oder Aufenthaltsorts aus Regelungen des über- und zwischenstaatlichen Rechts ergeben, können von ihm ganz oder teilweise auf alle Träger der Unfallversicherung umgelegt werden. Der Umlagenanteil ermittelt sich nach dem Verhältnis der Ausgaben des vorvergangenen Kalenderjahres für Sachleistungen der einzelnen Träger der Unfallversicherung zu denen aller Träger.
 
-### § 3 — Übertragung der Zuständigkeit für Entsendevereinbarungen auf die Deutsche
-Verbindungsstelle Krankenversicherung - Ausland
+### § 3 — Übertragung der Zuständigkeit für Entsendevereinbarungen auf die Deutsche Verbindungsstelle Krankenversicherung - Ausland
 
 Die Aufgaben der zuständigen Behörde bzw. der von ihr bestimmten Stelle nach
 
@@ -35,3 +34,13 @@ Die Aufgaben der zuständigen Behörde bzw. der von ihr bestimmten Stelle nach
 - Artikel 10 des Abkommens vom 27. Februar 1976 zwischen der Bundesrepublik Deutschland und dem Königreich Schweden über Soziale Sicherheit (BGBl. 1977 II S. 664),
 
 - Artikel 7 Abs. 1 Satz 2 und Artikel 10 des Abkommens vom 4. Dezember 1973 zwischen der Bundesrepublik Deutschland und dem Spanischen Staat über Soziale Sicherheit (BGBl. 1977 II S. 685),
+
+und die der Verwaltungsbehörde nach
+
+- Artikel 4 Abs. 2 Nr. 1 und Abs. 4 des Abkommens vom 14. August 1953 zwischen der Bundesrepublik Deutschland und dem Königreich Dänemark über Sozialversicherung (BGBl. 1954 II S. 753),
+
+- Artikel 3 § 2 Buchstabe a Satz 2 und § 4 des Allgemeinen Abkommens vom 10. Juli 1950 zwischen der Bundesrepublik Deutschland und Frankreich über Soziale Sicherheit (BGBl. 1951 II S. 177),
+
+- Artikel 5 Abs. 1 Nr. 1 Satz 3 und Abs. 2 des Abkommens vom 5. Mai 1953 zwischen der Bundesrepublik Deutschland und der italienischen Republik über Sozialversicherung (BGBl. 1956 II S. 1)
+
+werden auf die Deutsche Verbindungsstelle Krankenversicherung - Ausland, Bonn, übertragen.

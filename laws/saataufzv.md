@@ -22,17 +22,63 @@ Auf Grund des § 27 Satz 2 des Saatgutverkehrsgesetzes vom 20. August 1985 (BGBl
 
 4. der Empfänger oder der Verbleib;
 
-5. das Gewicht oder beia)nach Stückzahl abgepackten Packungen oder Behältnissen die Anzahl der Packungen oder Behältnisse sowie die in ihnen enthaltene Stückzahl,b)Kleinpackungen die Anzahl der Packungen sowie ihre Füllmenge,c)Bündeln von Reben die Anzahl der Bündel und ihre Stückzahl,d)Topfreben und Kartonagereben die Stückzahl; nach Stückzahl abgepackten Packungen oder Behältnissen die Anzahl der Packungen oder Behältnisse sowie die in ihnen enthaltene Stückzahl, Kleinpackungen die Anzahl der Packungen sowie ihre Füllmenge, Bündeln von Reben die Anzahl der Bündel und ihre Stückzahl, Topfreben und Kartonagereben die Stückzahl;
+5. das Gewicht oder bei
+
+a) nach Stückzahl abgepackten Packungen oder Behältnissen die Anzahl der Packungen oder Behältnisse sowie die in ihnen enthaltene Stückzahl,
+
+b) Kleinpackungen die Anzahl der Packungen sowie ihre Füllmenge,
+
+c) Bündeln von Reben die Anzahl der Bündel und ihre Stückzahl,
+
+d) Topfreben und Kartonagereben die Stückzahl;
 
 6. die Art, die Kategorie und, außer bei Handelssaatgut und Behelfssaatgut, die Sortenbezeichnung; bei Saatgutmischungen statt dessen der Verwendungszweck;
 
-7. beia)anerkanntem Saatgut - außer in Kleinpackungen - die Anerkennungsnummer,b)Wurzelreben und Pfropfreben die Betriebsnummer,c)Standardsaatgut - außer in Kleinpackungen - die Bezugsnummer,d)Handelssaatgut - außer in Kleinpackungen - die Zulassungsnummer,e)Behelfssaatgut - außer in Kleinpackungen - die Partienummer,f)Saatgut, das entsprechend den Regeln eines OECD-Systems gekennzeichnet ist, die Referenznummer,g)Saatgutmischungen - außer in Kleinpackungen - die Mischungsnummer,h)Saatgut von Erhaltungssorten die Bezugsnummer, anerkanntem Saatgut - außer in Kleinpackungen - die Anerkennungsnummer, Wurzelreben und Pfropfreben die Betriebsnummer, Standardsaatgut - außer in Kleinpackungen - die Bezugsnummer, Handelssaatgut - außer in Kleinpackungen - die Zulassungsnummer, Behelfssaatgut - außer in Kleinpackungen - die Partienummer, Saatgut, das entsprechend den Regeln eines OECD-Systems gekennzeichnet ist, die Referenznummer, Saatgutmischungen - außer in Kleinpackungen - die Mischungsnummer, Saatgut von Erhaltungssorten die Bezugsnummer,
+7. bei
 
-8. im Falle der Bearbeitung von Saatguta)das Gewicht vor und nach der Bearbeitung; Nummer 5 Buchstabe a und b gilt entsprechend,b)durch Pillierung, Granulierung oder Inkrustierung oder Hinzufügung fester Zusätze die Art der Behandlung und das ungefähre Verhältnis des Gewichtes der reinen Körner oder Knäuel zum Gesamtgewicht,c)die Wiederverschließungsnummer; das Gewicht vor und nach der Bearbeitung; Nummer 5 Buchstabe a und b gilt entsprechend, durch Pillierung, Granulierung oder Inkrustierung oder Hinzufügung fester Zusätze die Art der Behandlung und das ungefähre Verhältnis des Gewichtes der reinen Körner oder Knäuel zum Gesamtgewicht, die Wiederverschließungsnummer;
+a) anerkanntem Saatgut - außer in Kleinpackungen - die Anerkennungsnummer,
 
-9. im Falle der Herstellung von Saatgutmischungena)jeder Bestandteil unter Angabe der Art, der Kategorie und, außer bei Handelssaatgut und Behelfssaatgut, der Sortenbezeichnung sowie jeweils der Anerkennungs-, Bezugs-, Zulassungs-, Partie- oder Referenznummer oder bei Kleinpackungen der Kenn-, Partie- oder Mischungsnummer,b)das Gewicht und der Anteil jedes Bestandteils in vom Hundert des Gewichtes,c)die Mischungsnummer,d)der Verwendungszweck; jeder Bestandteil unter Angabe der Art, der Kategorie und, außer bei Handelssaatgut und Behelfssaatgut, der Sortenbezeichnung sowie jeweils der Anerkennungs-, Bezugs-, Zulassungs-, Partie- oder Referenznummer oder bei Kleinpackungen der Kenn-, Partie- oder Mischungsnummer, das Gewicht und der Anteil jedes Bestandteils in vom Hundert des Gewichtes, die Mischungsnummer, der Verwendungszweck;
+b) Wurzelreben und Pfropfreben die Betriebsnummer,
 
-10. im Falle der Herstellung von Kleinpackungena)jeweils die Anerkennungs-, Bezugs-, Zulassungs-, Partie-, Referenz-, Mischungs- oder Kennnummer der für die Herstellung der Kleinpackungen verwendeten Partien,b)das Gewicht oder die Stückzahl des verwendeten Saatgutes,c)die Anzahl und die Füllmenge der Kleinpackungen,d)jeweils die Kenn-, Partie- oder Mischungsnummer der Kleinpackungen; bei Packungen, die mit einer Klebemarke der Anerkennungsstelle versehen sind, auch die laufende Nummer der Klebemarke. jeweils die Anerkennungs-, Bezugs-, Zulassungs-, Partie-, Referenz-, Mischungs- oder Kennnummer der für die Herstellung der Kleinpackungen verwendeten Partien, das Gewicht oder die Stückzahl des verwendeten Saatgutes, die Anzahl und die Füllmenge der Kleinpackungen, jeweils die Kenn-, Partie- oder Mischungsnummer der Kleinpackungen; bei Packungen, die mit einer Klebemarke der Anerkennungsstelle versehen sind, auch die laufende Nummer der Klebemarke.
+c) Standardsaatgut - außer in Kleinpackungen - die Bezugsnummer,
+
+d) Handelssaatgut - außer in Kleinpackungen - die Zulassungsnummer,
+
+e) Behelfssaatgut - außer in Kleinpackungen - die Partienummer,
+
+f) Saatgut, das entsprechend den Regeln eines OECD-Systems gekennzeichnet ist, die Referenznummer,
+
+g) Saatgutmischungen - außer in Kleinpackungen - die Mischungsnummer,
+
+h) Saatgut von Erhaltungssorten die Bezugsnummer,
+
+8. im Falle der Bearbeitung von Saatgut
+
+a) das Gewicht vor und nach der Bearbeitung; Nummer 5 Buchstabe a und b gilt entsprechend,
+
+b) durch Pillierung, Granulierung oder Inkrustierung oder Hinzufügung fester Zusätze die Art der Behandlung und das ungefähre Verhältnis des Gewichtes der reinen Körner oder Knäuel zum Gesamtgewicht,
+
+c) die Wiederverschließungsnummer;
+
+9. im Falle der Herstellung von Saatgutmischungen
+
+a) jeder Bestandteil unter Angabe der Art, der Kategorie und, außer bei Handelssaatgut und Behelfssaatgut, der Sortenbezeichnung sowie jeweils der Anerkennungs-, Bezugs-, Zulassungs-, Partie- oder Referenznummer oder bei Kleinpackungen der Kenn-, Partie- oder Mischungsnummer,
+
+b) das Gewicht und der Anteil jedes Bestandteils in vom Hundert des Gewichtes,
+
+c) die Mischungsnummer,
+
+d) der Verwendungszweck;
+
+10. im Falle der Herstellung von Kleinpackungen
+
+a) jeweils die Anerkennungs-, Bezugs-, Zulassungs-, Partie-, Referenz-, Mischungs- oder Kennnummer der für die Herstellung der Kleinpackungen verwendeten Partien,
+
+b) das Gewicht oder die Stückzahl des verwendeten Saatgutes,
+
+c) die Anzahl und die Füllmenge der Kleinpackungen,
+
+d) jeweils die Kenn-, Partie- oder Mischungsnummer der Kleinpackungen; bei Packungen, die mit einer Klebemarke der Anerkennungsstelle versehen sind, auch die laufende Nummer der Klebemarke.
 
 (2) Wird Saatgut, für das ein Antrag auf Anerkennung gestellt worden war, für einen anderen Verwendungszweck vorgesehen, so muß den Aufzeichnungen sein Verbleib zu entnehmen sein.
 
@@ -61,3 +107,5 @@ Auf Grund des § 27 Satz 2 des Saatgutverkehrsgesetzes vom 20. August 1985 (BGBl
 Diese Verordnung tritt am Tage nach der Verkündung in Kraft.
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten

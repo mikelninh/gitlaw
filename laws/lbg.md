@@ -6,8 +6,7 @@
 
 ---
 
-## Erster Teil: Allgemeine Vorschriften und
-Grundsätze über den freihändigen Erwerb
+## Erster Teil: Allgemeine Vorschriften und Grundsätze über den freihändigen Erwerb
 
 ### § 1
 
@@ -103,6 +102,8 @@ a) kann Eigentum an Grundstücken oder Grundstücksteilen einschließlich des de
 
 b) können andere Rechte an Grundstücken sowie Rechte, die zum Erwerb, zum Besitz oder zur Nutzung von Grundstücken berechtigen oder die Benutzung von Grundstücken beschränken, entzogen werden.
 
+Grundstücksgleiche Rechte stehen dem Eigentum an Grundstücken gleich. Teile des Zubehörs sind auf Antrag des Eigentümers von der Enteignung auszunehmen, wenn ihre Enteignung zu einer unbilligen Härte für den Eigentümer führen würde und sie für die in § 1 angeführten Zwecke nicht dringend benötigt werden oder sie anderweitig beschafft werden können.
+
 (2) Die Entziehung des Eigentums an Grundstücken ist nur zulässig, wenn der erstrebte Zweck nicht schon durch Eingriffe nach Absatz 1 Buchstabe b oder durch eine Belastung des Grundstücks oder durch Begründung eines Nutzungsverhältnisses erreicht werden kann.
 
 ### § 13
@@ -123,7 +124,13 @@ Zur Entschädigung in Land (§ 1 Abs. 1 Nr. 3) oder zur Unterbringung von Person
 
 Zur Entschädigung in Land (§ 1 Abs. 1 Nr. 3) oder zur Unterbringung von Personen, Betrieben und öffentlichen Einrichtungen (§ 1 Abs. 1 Nr. 5) dürfen nicht enteignet werden
 
-1. a)Grundstücke, die unmittelbar öffentlichen Zwecken oder der Wohlfahrtspflege, dem Unterricht, der Forschung, der Kranken- und Gesundheitspflege, der Erziehung und der Körperertüchtigung dienen oder zu dienen bestimmt oder unter Denkmalschutz gestellt oder als Naturschutzgebiete, Nationalparke, Naturdenkmale oder geschützte Landschaftsbestandteile ausgewiesen sind;b)Grundstücke der Gemeinden, die zur Sicherung der Durchführung der Bauleitplanung erforderlich sind;c)Grundstücke, deren Ertrag ausschließlich der Erfüllung der Aufgaben der Kirchen und anderen Religionsgesellschaften des öffentlichen Rechts sowie deren Einrichtungen dient oder zu dienen bestimmt ist;d)Grundstücke von Betrieben des öffentlichen Verkehrs und der öffentlichen Versorgung mit Elektrizität, Gas und Wasser, Post- und Telekommunikationsdienstleistungen Grundstücke mit Wassergewinnungsanlagen für die öffentliche Versorgung mit Wasser, Grundstücke mit Anlagen der Abwasserwirtschaft und Grundstücke im Bereich von Wasserschutzgebieten; dies gilt auch bei Enteignungen zu Zwecken des § 1 Abs. 1 Nr. 4; Grundstücke, die unmittelbar öffentlichen Zwecken oder der Wohlfahrtspflege, dem Unterricht, der Forschung, der Kranken- und Gesundheitspflege, der Erziehung und der Körperertüchtigung dienen oder zu dienen bestimmt oder unter Denkmalschutz gestellt oder als Naturschutzgebiete, Nationalparke, Naturdenkmale oder geschützte Landschaftsbestandteile ausgewiesen sind; Grundstücke der Gemeinden, die zur Sicherung der Durchführung der Bauleitplanung erforderlich sind; Grundstücke, deren Ertrag ausschließlich der Erfüllung der Aufgaben der Kirchen und anderen Religionsgesellschaften des öffentlichen Rechts sowie deren Einrichtungen dient oder zu dienen bestimmt ist; Grundstücke von Betrieben des öffentlichen Verkehrs und der öffentlichen Versorgung mit Elektrizität, Gas und Wasser, Post- und Telekommunikationsdienstleistungen Grundstücke mit Wassergewinnungsanlagen für die öffentliche Versorgung mit Wasser, Grundstücke mit Anlagen der Abwasserwirtschaft und Grundstücke im Bereich von Wasserschutzgebieten; dies gilt auch bei Enteignungen zu Zwecken des § 1 Abs. 1 Nr. 4;
+1. a) Grundstücke, die unmittelbar öffentlichen Zwecken oder der Wohlfahrtspflege, dem Unterricht, der Forschung, der Kranken- und Gesundheitspflege, der Erziehung und der Körperertüchtigung dienen oder zu dienen bestimmt oder unter Denkmalschutz gestellt oder als Naturschutzgebiete, Nationalparke, Naturdenkmale oder geschützte Landschaftsbestandteile ausgewiesen sind;
+
+b) Grundstücke der Gemeinden, die zur Sicherung der Durchführung der Bauleitplanung erforderlich sind;
+
+c) Grundstücke, deren Ertrag ausschließlich der Erfüllung der Aufgaben der Kirchen und anderen Religionsgesellschaften des öffentlichen Rechts sowie deren Einrichtungen dient oder zu dienen bestimmt ist;
+
+d) Grundstücke von Betrieben des öffentlichen Verkehrs und der öffentlichen Versorgung mit Elektrizität, Gas und Wasser, Post- und Telekommunikationsdienstleistungen Grundstücke mit Wassergewinnungsanlagen für die öffentliche Versorgung mit Wasser, Grundstücke mit Anlagen der Abwasserwirtschaft und Grundstücke im Bereich von Wasserschutzgebieten; dies gilt auch bei Enteignungen zu Zwecken des § 1 Abs. 1 Nr. 4;
 
 2. Grundstücke eines landwirtschaftlichen Kleinbetriebs oder eines bäuerlichen Betriebs, soweit der Betrieb zu seiner wirtschaftlichen Fortführung auf die Grundstücke angewiesen ist;
 
@@ -205,8 +212,7 @@ Hat das Ersatzland einen geringeren Wert als das zu enteignende Grundstück, so 
 
 An Stelle des nach § 22 zu gewährenden Ersatzlands kann der Entschädigungsberechtigte, soweit dadurch Rechte Dritter nicht beeinträchtigt werden, eine ablösbare Naturalwertrente verlangen, wenn er wegen Alters oder Erwerbsunfähigkeit auf die Gewährung von Ersatzland verzichtet. Bei der Bemessung der Rentenbeträge ist unter sinngemäßer Anwendung des § 16 des Bewertungsgesetzes in der Fassung des Gesetzes zur Bewertung des Vermögens für die Kalenderjahre 1949 bis 1951 vom 16. Januar 1952 (Bundesgesetzbl. I S. 22) von dem Betrag auszugehen, der sich ergeben würde, wenn die Entschädigung in einer Kapitalsumme zu leisten wäre.
 
-## 2.: Entschädigung und Kosten für Folgen
-der Enteignung
+## 2.: Entschädigung und Kosten für Folgen der Enteignung
 
 ### § 26
 
@@ -250,6 +256,8 @@ a) für einen Beteiligten, dessen Person unbekannt, oder für eine Person, deren
 
 b) für einen abwesenden Beteiligten, dessen Aufenthalt unbekannt oder dessen Aufenthalt zwar bekannt ist, der aber an der Besorgung seiner Vermögensangelegenheiten verhindert ist.
 
+Die Bestellung soll binnen zwei Wochen vorgenommen werden.
+
 (2) Für die Bestellung des Vertreters ist das Gericht zuständig, in dessen Bezirk das von der Enteignung betroffene Grundstück liegt.
 
 (3) Für die Bestellung und für das Amt des Vertreters gelten die Vorschriften des Bürgerlichen Gesetzbuchs über die Pflegschaft entsprechend.
@@ -291,6 +299,8 @@ b) für einen abwesenden Beteiligten, dessen Aufenthalt unbekannt oder dessen Au
 2. von den sonstigen Beteiligten außer dem Eigentümer diejenigen, die Einwendungen erhoben haben,
 
 3. die Gemeinde und der Landkreis.
+
+Die Ladungsfrist beträgt zwei Wochen. Die übrigen Beteiligten sollen von dem Termin benachrichtigt werden.
 
 (3) Der Ladung des Eigentümers ist ein Auszug aus dem Plan, der die ihn berührenden Teile des Plans enthält, beizufügen.
 
@@ -344,7 +354,13 @@ b) für einen abwesenden Beteiligten, dessen Aufenthalt unbekannt oder dessen Au
 
 1. die Bezeichnung der durch die Besitzeinweisung Betroffenen, des Bundes als Antragsteller und des Eingewiesenen sowie des Zweckes, für den die Enteignung vorgesehen ist;
 
-2. die Bezeichnung des Gegenstands der Besitzeinweisung; hierbei solla)das von der Enteignung betroffene Grundstück nach Größe, grundbuchmäßiger, katastermäßiger oder sonst üblicher Bezeichnung angegeben werden; im Fall der Enteignung eines Grundstücksteils ist bei der Besitzeinweisung die Begrenzung dieses Teiles zu beschreiben; b)soweit ein Recht an einem Grundstück (§ 12 Abs. 1) Gegenstand einer selbständigen Enteignung sein soll, dieses nach Inhalt und grundbuchmäßiger Bezeichnung angegeben werden; c)soweit ein sonstiges Recht im Sinne des § 12 Abs. 1 Buchstabe b Gegenstand einer selbständigen Enteignung sein soll, dieses nach seinem Inhalt und dem Grund seines Bestehens angegeben werden; das von der Enteignung betroffene Grundstück nach Größe, grundbuchmäßiger, katastermäßiger oder sonst üblicher Bezeichnung angegeben werden; im Fall der Enteignung eines Grundstücksteils ist bei der Besitzeinweisung die Begrenzung dieses Teiles zu beschreiben; soweit ein Recht an einem Grundstück (§ 12 Abs. 1) Gegenstand einer selbständigen Enteignung sein soll, dieses nach Inhalt und grundbuchmäßiger Bezeichnung angegeben werden; soweit ein sonstiges Recht im Sinne des § 12 Abs. 1 Buchstabe b Gegenstand einer selbständigen Enteignung sein soll, dieses nach seinem Inhalt und dem Grund seines Bestehens angegeben werden;
+2. die Bezeichnung des Gegenstands der Besitzeinweisung; hierbei soll
+
+a) das von der Enteignung betroffene Grundstück nach Größe, grundbuchmäßiger, katastermäßiger oder sonst üblicher Bezeichnung angegeben werden; im Fall der Enteignung eines Grundstücksteils ist bei der Besitzeinweisung die Begrenzung dieses Teiles zu beschreiben;
+
+b) soweit ein Recht an einem Grundstück (§ 12 Abs. 1) Gegenstand einer selbständigen Enteignung sein soll, dieses nach Inhalt und grundbuchmäßiger Bezeichnung angegeben werden;
+
+c) soweit ein sonstiges Recht im Sinne des § 12 Abs. 1 Buchstabe b Gegenstand einer selbständigen Enteignung sein soll, dieses nach seinem Inhalt und dem Grund seines Bestehens angegeben werden;
 
 3. die Entscheidung über die gegen den Besitzeinweisungsbeschluß erhobenen Einwendungen der durch die Besitzeinweisung Betroffenen;
 
@@ -416,7 +432,13 @@ Wird der Plan vor Erlaß des Enteignungsbeschlusses geändert, so ist, wenn eine
 
 1. die Bezeichnung des von der Enteignung Betroffenen, des Bundes als Antragsteller und des durch die Enteignung Begünstigten sowie des Zwecks, für den die Enteignung vorgenommen wird;
 
-2. die Bezeichnung des Gegenstands der Enteignung; hierbei ista)der Gegenstand der Enteignung nach Größe, grundbuchmäßiger, katastermäßiger oder sonst üblicher Bezeichnung anzugeben; falls die Enteignung eines Grundstücksteils vorgesehen ist, ist zu seiner Bezeichnung auf Vermessungsschriften (Karten und Zahlenrisse) Bezug zu nehmen, die von einer zu Fortführungsvermessungen befugten Stelle oder von einem öffentlich bestellten Vermessungsingenieur gefertigt sind; b)soweit ein Recht an einem Grundstück (§ 12 Abs. 1) Gegenstand einer selbständigen Enteignung ist, dieses nach Inhalt und grundbuchmäßiger Bezeichnung anzugeben; c)soweit ein anderes Recht im Sinne des § 12 Abs. 1 Buchstabe b Gegenstand einer selbständigen Enteignung ist, dieses nach seinem Inhalt und dem Grund seines Bestehens anzugeben; der Gegenstand der Enteignung nach Größe, grundbuchmäßiger, katastermäßiger oder sonst üblicher Bezeichnung anzugeben; falls die Enteignung eines Grundstücksteils vorgesehen ist, ist zu seiner Bezeichnung auf Vermessungsschriften (Karten und Zahlenrisse) Bezug zu nehmen, die von einer zu Fortführungsvermessungen befugten Stelle oder von einem öffentlich bestellten Vermessungsingenieur gefertigt sind; soweit ein Recht an einem Grundstück (§ 12 Abs. 1) Gegenstand einer selbständigen Enteignung ist, dieses nach Inhalt und grundbuchmäßiger Bezeichnung anzugeben; soweit ein anderes Recht im Sinne des § 12 Abs. 1 Buchstabe b Gegenstand einer selbständigen Enteignung ist, dieses nach seinem Inhalt und dem Grund seines Bestehens anzugeben;
+2. die Bezeichnung des Gegenstands der Enteignung; hierbei ist
+
+a) der Gegenstand der Enteignung nach Größe, grundbuchmäßiger, katastermäßiger oder sonst üblicher Bezeichnung anzugeben; falls die Enteignung eines Grundstücksteils vorgesehen ist, ist zu seiner Bezeichnung auf Vermessungsschriften (Karten und Zahlenrisse) Bezug zu nehmen, die von einer zu Fortführungsvermessungen befugten Stelle oder von einem öffentlich bestellten Vermessungsingenieur gefertigt sind;
+
+b) soweit ein Recht an einem Grundstück (§ 12 Abs. 1) Gegenstand einer selbständigen Enteignung ist, dieses nach Inhalt und grundbuchmäßiger Bezeichnung anzugeben;
+
+c) soweit ein anderes Recht im Sinne des § 12 Abs. 1 Buchstabe b Gegenstand einer selbständigen Enteignung ist, dieses nach seinem Inhalt und dem Grund seines Bestehens anzugeben;
 
 3. die Ergebnisse der Planprüfung und die Entscheidung über die gegen den Plan erhobenen Einwendungen sowie über Anträge der Beteiligten nach § 26;
 
@@ -463,6 +485,8 @@ a) Teil A des Enteignungsbeschlusses unanfechtbar geworden ist,
 b) der Anerkenntnisbetrag (§ 45 Abs. 2) gezahlt oder unter Verzicht auf das Recht der Rücknahme zulässigerweise hinterlegt worden ist oder, wenn durch schriftliche Erklärung des Betroffenen oder durch Urkunden eines Anbieters von Postdienstleistungen oder eines Geldinstituts nachgewiesen ist, daß die Annahme der Zahlung verweigert wird,
 
 c) der Unterschiedsbetrag zwischen dem Anerkenntnisbetrag und dem festgesetzten Entschädigungsbetrag hinterlegt ist.
+
+Absatz 1 Satz 2 gilt sinngemäß.
 
 (3) Die Mitteilung über die Bestimmung ist den Beteiligten zuzustellen.
 
@@ -559,6 +583,8 @@ Für Klagen wegen nachträglicher Festsetzung einer Entschädigung (§ 55) gelte
 ### § 64
 
 (1) Werden Grundstücke, die vor dem 5. Mai 1955 12 Uhr von den Behörden einer beteiligten Macht in Anspruch genommen worden sind und auf denen nach der Inanspruchnahme Gebäude errichtet worden sind, gemäß Artikel 13 des Ersten Teils des Vertrags zur Regelung aus Krieg und Besatzung entstandener Fragen über diesen Zeitpunkt hinaus von den Regierungen des Vereinigten Königreichs von Großbritannien und Nordirland, der Vereinigten Staaten von Nordamerika und der Französischen Republik zur Unterbringung ihrer Botschaften und Konsulate benutzt, so können sie nur nach den Vorschriften dieses Gesetzes weiterhin in Anspruch genommen werden.
+
+(2) Das gleiche gilt für Grundstücke, die durch die Behörden einer beteiligten Macht zur Errichtung von nicht nur vorübergehenden Zwecken dienenden Bauwerken und Anlagen oder für Truppenübungsplätze, Flugplätze und ähnliche Vorhaben in Anspruch genommen worden sind, sofern die Inanspruchnahme der Grundstücke nach Artikel 48 des Vertrags über die Rechte und Pflichten ausländischer Streitkräfte und ihrer Mitglieder in der Bundesrepublik Deutschland (Truppenvertrag) vom 23. Oktober 1954 und dem Gesetz über die vorläufige Fortgeltung der Inanspruchnahme von Gegenständen für Zwecke der ausländischen Streitkräfte und ihrer Mitglieder vom 3. Juli 1956 (Bundesgesetzbl. I S. 639) am 31. Dezember 1956 noch fortbesteht und die Grundstücke für die in § 1 Abs. 1 genannten Zwecke weiterhin benötigt werden. Die Vorschriften des Bundesleistungsgesetzes vom 19. Oktober 1956 (Bundesgesetzbl. I S. 815) und des Schutzbereichgesetzes vom 7. Dezember 1956 (Bundesgesetzbl. I S. 899) bleiben unberührt.
 
 (3) Hinsichtlich der in den Absätzen 1 und 2 genannten Grundstücke gilt die Inanspruchnahme vom 5. Mai 1955, 12 Uhr an bis zum 31. Dezember 1968 als vorzeitige Besitzeinweisung im Sinne des § 38; kann in einem Einzelfall bis zu diesem Zeitpunkt die Enteignung nicht durchgeführt werden und besteht der Bedarf, insbesondere wegen der Verpflichtungen des Bundes aus Artikel 48 des Zusatzabkommens zum NATO-Truppenstatut fort, so hat die Enteignungsbehörde auf schriftlichen Antrag der zuständigen Behörde, der zwei Monate vorher eingegangen sein soll, die Besitzeinweisung durch Beschluß in dem notwendigen Umfang aufrechtzuerhalten. Ergeht ein solcher Beschluß, so kann der Eigentümer die unverzügliche Durchführung der Enteignung beantragen. Über diesen Antrag ist binnen sechs Monaten zu entscheiden. Die Besitzeinweisung steht dem Angebot der Besitzübertragung im Sinne des § 50 hinsichtlich der sofortigen Fälligkeit der Anerkenntnisbeträge gleich. Die Besitzeinweisung ist aufzuheben, wenn der Bedarf fortfällt. Kommt eine Einigung über die Besitzeinweisungsentschädigung nicht zustande, so wird diese von der Enteignungsbehörde festgesetzt. § 63 gilt entsprechend.
 

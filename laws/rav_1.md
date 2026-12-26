@@ -1,5 +1,4 @@
-# Erste Verordnung zur Anpassung der Renten in dem in Artikel 3 des
-Einigungsvertrages genannten Gebiet
+# Erste Verordnung zur Anpassung der Renten in dem in Artikel 3 des Einigungsvertrages genannten Gebiet
 
 **Abkürzung:** RAV 1
 **Ausfertigungsdatum:** 1990-12-14
@@ -14,6 +13,8 @@ Auf Grund der
 - Anlage II Kapitel VIII Sachgebiet F Abschnitt III Nr. 8 Buchstabe d des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1213) und § 19 des Rentenangleichungsgesetzes vom 28. Juni 1990 (GBl. I Nr. 38 S. 495) und
 
 - Anlage II Kapitel VIII Sachgebiet H Abschnitt III Nr. 9 Buchstabe f des Einigungsvertrages vom 31. August 1990 in Verbindung mit Artikel 1 des Gesetzes vom 23. September 1990 (BGBl. 1990 II S. 885, 1216)
+
+verordnet die Bundesregierung:
 
 ### § 1 — Grundsatz
 
@@ -43,9 +44,27 @@ Die sich nach den §§ 2 und 3 ergebenden Erhöhungsbeträge werden auf den Sozi
 
 (3) Ab 1. Januar 1991 werden gleichartige zusätzliche Versorgungen nur insoweit gezahlt, als sie die sich nach Absatz 1 und die sich nach § 2 oder § 3 ergebenden Erhöhungsbeträge übersteigen.
 
-### § 7 — Berechnung der in der Zeit vom 1. Januar 1991
-bis 30. Juni 1991 entstehenden Rentenansprüche
-aus der Rentenversicherung
+### § 7 — Berechnung der in der Zeit vom 1. Januar 1991 bis 30. Juni 1991 entstehenden Rentenansprüche aus der Rentenversicherung
+
+Für in der Zeit vom 1. Januar 1991 bis 30. Juni 1991 entstehende Rentenansprüche gelten anstelle der in der Anlage zum Rentenangleichungsgesetz enthaltenen Prozentsätze folgende Prozentsätze:
+
+| Arbeitsjahre | Faktor |
+| --- | --- |
+| 51 | 16,45 |
+| 50 | 15,23 |
+| 49 | 13,98 |
+| 48 | 12,88 |
+| 47 | 11,58 |
+| 46 | 10,26 |
+| 45 | 8,91 |
+| 44 | 7,72 |
+| 43 | 6,31 |
+| 42 | 4,88 |
+| 41 | 3,60 |
+| 40 | 2,11 |
+| 39 | 2,35 |
+| 38 | 0,79 |
+| unter 38 | 0,00 |
 
 ### § 8 — Inkrafttreten
 

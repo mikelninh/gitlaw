@@ -2,7 +2,7 @@
 
 **Abkürzung:** GfwtDBwVDV
 **Ausfertigungsdatum:** 2017-08-23
-**Stand:** Zuletzt geändert durch Art. 2 Abs. 21 V v. 11.3.2026 I Nr. 67
+**Stand:** Zuletzt geändert durch Art. 2 Abs. 21 V v. 11.3.2026 I Nr. 67, Nr. 115
 
 ---
 
@@ -33,6 +33,8 @@ Die Ausbildung und Prüfung nach dieser Verordnung sind der Vorbereitungsdienst 
 2. die Fähigkeit zur Anwendung der einschlägigen allgemeinen und bundeswehrspezifischen Rechtsvorschriften sowie
 
 3. die Fähigkeit zur Erbringung von Dienstleistungen und zur Zusammenarbeit.
+
+Darüber hinaus werden allgemeine berufliche Fähigkeiten vermittelt, insbesondere zur Kommunikation und Zusammenarbeit, zum kritischen Überprüfen des eigenen Handelns und zum selbständigen und wirtschaftlichen Handeln sowie soziale Kompetenz.
 
 (3) Die Anwärterinnen und Anwärter werden auf ihre Verantwortung in einem demokratischen und sozialen Rechtsstaat vorbereitet.
 
@@ -76,7 +78,17 @@ Erholungsurlaub soll nur während der praktischen Ausbildung (§ 27) gewährt we
 
 (1) Im Auswahlverfahren wird festgestellt, inwieweit die Bewerberinnen und Bewerber die folgenden Anforderungen erfüllen:
 
-1. die Anforderungen an ihre Eignung und Befähigung (Eignungsmerkmale) in den folgenden Kompetenzbereichen: a)Selbstkompetenz,b)Methodenkompetenz,c)Fachkompetenz,d)Sozialkompetenz sowiee)Führungs- und Managementkompetenz sowie Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Sozialkompetenz sowie Führungs- und Managementkompetenz sowie
+1. die Anforderungen an ihre Eignung und Befähigung (Eignungsmerkmale) in den folgenden Kompetenzbereichen:
+
+a) Selbstkompetenz,
+
+b) Methodenkompetenz,
+
+c) Fachkompetenz,
+
+d) Sozialkompetenz sowie
+
+e) Führungs- und Managementkompetenz sowie
 
 2. die Anforderungen an die körperliche Leistungsfähigkeit und Belastbarkeit sowie an die individuelle Trainierbarkeit.
 
@@ -204,11 +216,21 @@ Erholungsurlaub soll nur während der praktischen Ausbildung (§ 27) gewährt we
 
 (1) In den Vorbereitungsdienst für den gehobenen technischen Verwaltungsdienst in der Bundeswehr im Verwendungsbereich Brandschutz kann eingestellt werden, wer
 
-1. bei einem Vorbereitungsdienst a)nach § 3 Nummer 1 einen Bachelorabschluss oder einen gleichwertigen Abschluss in einer ingenieurwissenschaftlichen oder naturwissenschaftlichen Studienrichtung besitzt oderb)nach § 3 Nummer 2 aa)über eine Hochschulzugangsberechtigung verfügt, die am Sitz der kooperierenden Hochschuleinrichtung zum Studium berechtigt, undbb)ein Vorpraktikum nachweist, falls die Studien- und Prüfungsordnung der kooperierenden Hochschuleinrichtung ein Vorpraktikum verlangt, nach § 3 Nummer 1 einen Bachelorabschluss oder einen gleichwertigen Abschluss in einer ingenieurwissenschaftlichen oder naturwissenschaftlichen Studienrichtung besitzt oder nach § 3 Nummer 2 aa)über eine Hochschulzugangsberechtigung verfügt, die am Sitz der kooperierenden Hochschuleinrichtung zum Studium berechtigt, undbb)ein Vorpraktikum nachweist, falls die Studien- und Prüfungsordnung der kooperierenden Hochschuleinrichtung ein Vorpraktikum verlangt, über eine Hochschulzugangsberechtigung verfügt, die am Sitz der kooperierenden Hochschuleinrichtung zum Studium berechtigt, und ein Vorpraktikum nachweist, falls die Studien- und Prüfungsordnung der kooperierenden Hochschuleinrichtung ein Vorpraktikum verlangt,
+1. bei einem Vorbereitungsdienst
+
+a) nach § 3 Nummer 1 einen Bachelorabschluss oder einen gleichwertigen Abschluss in einer ingenieurwissenschaftlichen oder naturwissenschaftlichen Studienrichtung besitzt oder
+
+b) nach § 3 Nummer 2
+
+aa) über eine Hochschulzugangsberechtigung verfügt, die am Sitz der kooperierenden Hochschuleinrichtung zum Studium berechtigt, und
+
+bb) ein Vorpraktikum nachweist, falls die Studien- und Prüfungsordnung der kooperierenden Hochschuleinrichtung ein Vorpraktikum verlangt,
 
 2. erfolgreich am Auswahlverfahren teilgenommen hat und
 
 3. nach amtsärztlichem Gutachten oder nach dem Ergebnis einer Einstellungsuntersuchung die gesundheitlichen Anforderungen des gehobenen technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz erfüllt.
+
+In den Fällen, in denen der Vorbereitungsdienst nach § 3 Nummer 2 durchgeführt wird und für die Bewerberin oder den Bewerber von der kooperierenden Hochschuleinrichtung eine Zugangsprüfung vorgesehen ist, muss das Einvernehmen der Einstellungsbehörde mit der kooperierenden Hochschuleinrichtung über die Zulassung zum Studium vorliegen.
 
 (2) Die Kosten des amtsärztlichen Gutachtens trägt die Bundeswehrverwaltung. Sie kann die Einstellungsuntersuchung auch selbst vornehmen.
 
@@ -268,6 +290,8 @@ Erholungsurlaub soll nur während der praktischen Ausbildung (§ 27) gewährt we
 
 7. der praktischen Ausbildung.
 
+Die Lehrgänge und die praktische Ausbildung können durch Exkursionen ergänzt werden.
+
 (2) Die Lehrgänge und die praktische Ausbildung vermitteln berufspraktische Fähigkeiten und Kenntnisse, die für den gehobenen technischen Verwaltungsdienst in der Bundeswehr im Verwendungsbereich Brandschutz erforderlich sind und über die im Studium vermittelten Kenntnisse hinausgehen.
 
 (3) Die Anwärterinnen und Anwärter sind zum Selbststudium verpflichtet. Das Selbststudium ist zu fördern.
@@ -283,6 +307,8 @@ Erholungsurlaub soll nur während der praktischen Ausbildung (§ 27) gewährt we
 1. für die Lehrgänge nach Absatz 1 Satz 1 Nummer 1 und 4 bis 6 dem Bundesamt für Infrastruktur, Umweltschutz und Dienstleistungen der Bundeswehr und
 
 2. für die Lehrgänge nach Absatz 1 Satz 1 Nummer 2 und 3 dem Bildungszentrum der Bundeswehr.
+
+Die Lehrgänge können mit Zustimmung des Bundesministeriums der Verteidigung auch an einer anderen Dienststelle der Bundeswehr, an einer kooperierenden Hochschuleinrichtung oder an einer Lehreinrichtung der Länder durchgeführt werden. In diesem Fall gelten die Lehrpläne nach Absatz 4 entsprechend.
 
 ### § 21 — Lehrgang „Feuerwehrtechnische Grundausbildung für den gehobenen technischen Verwaltungsdienst im Verwendungsbereich Brandschutz“
 
@@ -303,6 +329,8 @@ Im Lehrgang „Menschenführung“ werden den Anwärterinnen und Anwärtern die 
 2. Führungs- und Organisationskultur sowie
 
 3. Konflikt- und Selbstmanagement.
+
+Der Lehrgang ist insbesondere auf die Vermittlung der notwendigen Kenntnisse für die Wahrnehmung der Aufgaben als Führungskraft im Feuerwehreinsatz in zeitkritischen und psychisch belastenden Situationen ausgerichtet.
 
 ### § 23 — Lehrgang „Organisation, Recht und Betriebswirtschaftslehre“
 
@@ -380,6 +408,8 @@ Im Lehrgang „Verbandsführung“ werden den Anwärterinnen und Anwärtern aufb
 
 2. die Modulprüfungen und die Bachelorarbeit nach den Bestimmungen der kooperierenden Hochschuleinrichtung bestehen.
 
+Die erforderliche Zahl an Leistungspunkten wird von der kooperierenden Hochschuleinrichtung festgelegt.
+
 (2) Die kooperierende Hochschuleinrichtung regelt durch eigene Studien- und Prüfungsordnung die Einzelheiten zu Zeitpunkt, Dauer, Inhalt, Ablauf und Bewertung der Modulprüfungen und der Bachelorarbeit.
 
 (3) In eigener Zuständigkeit führt die kooperierende Hochschuleinrichtung die Modulprüfungen durch, bewertet die Bachelorarbeit und bildet das Gesamtergebnis.
@@ -436,9 +466,17 @@ Die Laufbahnprüfung besteht aus
 
 (1) Mitglieder einer Prüfungskommission für die Bewertung der schriftlichen Prüfung sind:
 
-1. für die Klausur zum Prüfungsgebiet „Organisation, Recht und Betriebswirtschaftslehre“ (§ 39 Absatz 2 Nummer 1) a)eine Lehrkraft des Bildungszentrums der Bundeswehr oder eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender undb)eine Beamtin oder ein Beamter des höheren oder gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender sowie eine Lehrkraft des Bildungszentrums der Bundeswehr oder eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und eine Beamtin oder ein Beamter des höheren oder gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender sowie
+1. für die Klausur zum Prüfungsgebiet „Organisation, Recht und Betriebswirtschaftslehre“ (§ 39 Absatz 2 Nummer 1)
 
-2. für die Klausuren zu den Prüfungsgebieten „vorbeugender Brandschutz“ und „abwehrender Brandschutz“ (§ 39 Absatz 2 Nummer 2 und 3) a)jeweils eine Beamtin oder ein Beamter des höheren technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz als Vorsitzende oder Vorsitzender undb)jeweils eine Beamtin oder ein Beamter des höheren oder gehobenen technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz als Beisitzende oder Beisitzender. jeweils eine Beamtin oder ein Beamter des höheren technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz als Vorsitzende oder Vorsitzender und jeweils eine Beamtin oder ein Beamter des höheren oder gehobenen technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz als Beisitzende oder Beisitzender.
+a) eine Lehrkraft des Bildungszentrums der Bundeswehr oder eine Beamtin oder ein Beamter des höheren nichttechnischen Verwaltungsdienstes als Vorsitzende oder Vorsitzender und
+
+b) eine Beamtin oder ein Beamter des höheren oder gehobenen nichttechnischen Verwaltungsdienstes als Beisitzende oder Beisitzender sowie
+
+2. für die Klausuren zu den Prüfungsgebieten „vorbeugender Brandschutz“ und „abwehrender Brandschutz“ (§ 39 Absatz 2 Nummer 2 und 3)
+
+a) jeweils eine Beamtin oder ein Beamter des höheren technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz als Vorsitzende oder Vorsitzender und
+
+b) jeweils eine Beamtin oder ein Beamter des höheren oder gehobenen technischen Verwaltungsdienstes in der Bundeswehr im Verwendungsbereich Brandschutz als Beisitzende oder Beisitzender.
 
 (2) Mitglieder einer Prüfungskommission für die praktische Prüfung sind:
 
@@ -630,6 +668,8 @@ Die Laufbahnprüfung besteht aus
 
 3. die Laufbahnprüfung für nicht bestanden erklärt wird.
 
+Die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
+
 ### § 52 — Täuschung und Ordnungsverstoß
 
 (1) Anwärterinnen oder Anwärtern, die bei einem der Prüfungsteile täuschen, eine Täuschung versuchen oder daran mitwirken oder sonst gegen die Ordnung verstoßen, soll die Fortsetzung der Prüfung unter dem Vorbehalt der Entscheidung nach Absatz 2 gestattet werden.
@@ -642,11 +682,34 @@ Die Laufbahnprüfung besteht aus
 
 3. die Laufbahnprüfung für nicht bestanden erklären.
 
+Die Entscheidung ist mit einer Rechtsbehelfsbelehrung zu versehen.
+
 (3) Wird eine Täuschung erst nach Abschluss der mündlichen Prüfung bekannt oder kann sie erst nach Abschluss der mündlichen Prüfung nachgewiesen werden, so kann das Prüfungsamt nach Anhörung der Einstellungsbehörde die Prüfung innerhalb von fünf Jahren nach dem Tag der mündlichen Prüfung für nicht bestanden erklären. Der Bescheid ist mit einer Rechtsbehelfsbelehrung zu versehen.
 
 (4) Die Betroffenen sind vor der Entscheidung nach den Absätzen 2 und 3 anzuhören.
 
 ### § 53 — Bewertung von Leistungen
+
+(1) Die Leistungen werden wie folgt bewertet:
+
+| Prozentualer Anteil der erreichten Punktzahl an der erreichbaren Punktzahl | Rangpunkte/ Rangpunktzahl | Note | Notendefinition |
+| --- | --- | --- | --- |
+| 93,70 bis 100,00 | 15 | sehr gut (1) | eine Leistung, die den Anforderungen in besonderem Maß entspricht |
+| 87,50 bis 93,69 | 14 |  |  |
+| 83,40 bis 87,49 | 13 | gut (2) | eine Leistung, die den Anforderungen voll entspricht |
+| 79,20 bis 83,39 | 12 |  |  |
+| 75,00 bis 79,19 | 11 |  |  |
+| 70,90 bis 74,99 | 10 | befriedigend (3) | eine Leistung, die im Allgemeinen den Anforderungen entspricht |
+| 66,70 bis 70,89 | 9 |  |  |
+| 62,50 bis 66,69 | 8 |  |  |
+| 58,40 bis 62,49 | 7 | ausreichend (4) | eine Leistung, die zwar Mängel aufweist, aber im Ganzen den Anforderungen noch entspricht |
+| 54,20 bis 58,39 | 6 |  |  |
+| 50,00 bis 54,19 | 5 |  |  |
+| 41,70 bis 49,99 | 4 | mangelhaft (5) | eine Leistung, die den Anforderungen nicht entspricht, die jedoch erkennen lässt, dass die notwendigen Grundkenntnisse vorhanden sind und die Mängel in absehbarer Zeit behoben werden können |
+| 33,40 bis 41,69 | 3 |  |  |
+| 25,00 bis 33,39 | 2 |  |  |
+| 12,50 bis 24,99 | 1 | ungenügend (6) | eine Leistung, die den Anforderungen nicht entspricht und bei der selbst die Grundkenntnisse so lückenhaft sind, dass die Mängel in absehbarer Zeit nicht behoben werden können |
+| 0,00 bis 12,49 | 0 |  |  |
 
 (2) Bei der Bewertung werden neben der fachlichen Leistung die Gliederung und die Klarheit der Darstellung sowie das Ausdrucksvermögen angemessen berücksichtigt.
 

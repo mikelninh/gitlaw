@@ -1,5 +1,4 @@
-# Gesetz zu den Verträgen vom 14. September 1994
-des Weltpostvereins
+# Gesetz zu den Verträgen vom 14. September 1994 des Weltpostvereins
 
 **Abkürzung:** WPostVtr1994G
 **Ausfertigungsdatum:** 1998-08-26
@@ -28,6 +27,8 @@ Der Bundestag hat mit Zustimmung des Bundesrates das folgende Gesetz beschlossen
 6. Postgiroübereinkommen und
 
 7. Postnachnahmeübereinkommen
+
+nebst Schlußprotokollen wird zugestimmt. Die Verträge nebst Schlußprotokollen werden nachstehend mit einer amtlichen deutschen Übersetzung veröffentlicht.
 
 (2) Das Bundesministerium für Wirtschaft und Energie kann den Wortlaut der Satzung in der vom Inkrafttreten des Fünften Zusatzprotokolls an geltenden Fassung im Bundesgesetzblatt bekanntmachen.
 

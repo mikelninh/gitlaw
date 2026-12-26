@@ -22,15 +22,31 @@ Auf Grund des § 3 Abs. 3 Satz 1 des Gesetzes zur Durchführung der gemeinsamen 
 
 (2) Die Vorschriften dieser Verordnung gelten für die Durchführung der Rechtsakte der Europäischen Gemeinschaften oder der Europäischen Union
 
-1. hinsichtlich des Absatzes von Magermilchpulver aus öffentlicher Lagerhaltunga)zur Denaturierung und zur Verarbeitung zu Mischfutter,b)zur Ausfuhr, auch nach Verarbeitung, sowie zur Denaturierung und zur Verarbeitung zu Mischfutter, zur Ausfuhr, auch nach Verarbeitung, sowie
+1. hinsichtlich des Absatzes von Magermilchpulver aus öffentlicher Lagerhaltung
 
-2. hinsichtlich der Lieferung von Magermilchpulver, auch angereichert mit Vitaminen, im Rahmen der Nahrungsmittelhilfe, dasa)aus öffentlicher Lagerhaltung zur Verfügung gestellt oderb)auf dem Markt der Gemeinschaft gekauft aus öffentlicher Lagerhaltung zur Verfügung gestellt oder auf dem Markt der Gemeinschaft gekauft
+a) zur Denaturierung und zur Verarbeitung zu Mischfutter,
+
+b) zur Ausfuhr, auch nach Verarbeitung, sowie
+
+2. hinsichtlich der Lieferung von Magermilchpulver, auch angereichert mit Vitaminen, im Rahmen der Nahrungsmittelhilfe, das
+
+a) aus öffentlicher Lagerhaltung zur Verfügung gestellt oder
+
+b) auf dem Markt der Gemeinschaft gekauft
+
+worden ist.
 
 ### § 2 — Zuständige Stellen
 
 Zuständig für die Durchführung dieser Verordnung und der in § 1 Abs. 2 genannten Rechtsakte ist die Bundesanstalt für Landwirtschaft und Ernährung (Bundesanstalt); zuständig für die amtliche Überwachung ist jedoch
 
-1. die Bundesfinanzverwaltunga)für das Verbringen von Magermilchpulver aus einem anderen Mitgliedstaat bis zum Betrieb, der die Anreicherung mit Vitaminen oder die Verarbeitung vornimmt, im Geltungsbereich dieser Verordnung, b)für das Verbringen von Magermilchpulver vom Interventionslager im Geltungsbereich dieser Verordnung nach einem anderen Mitgliedstaat, c)für die Ausfuhr von Magermilchpulver, auch nach Anreicherung mit Vitaminen oder Verarbeitung, nach dritten Ländern, für das Verbringen von Magermilchpulver aus einem anderen Mitgliedstaat bis zum Betrieb, der die Anreicherung mit Vitaminen oder die Verarbeitung vornimmt, im Geltungsbereich dieser Verordnung, für das Verbringen von Magermilchpulver vom Interventionslager im Geltungsbereich dieser Verordnung nach einem anderen Mitgliedstaat, für die Ausfuhr von Magermilchpulver, auch nach Anreicherung mit Vitaminen oder Verarbeitung, nach dritten Ländern,
+1. die Bundesfinanzverwaltung
+
+a) für das Verbringen von Magermilchpulver aus einem anderen Mitgliedstaat bis zum Betrieb, der die Anreicherung mit Vitaminen oder die Verarbeitung vornimmt, im Geltungsbereich dieser Verordnung,
+
+b) für das Verbringen von Magermilchpulver vom Interventionslager im Geltungsbereich dieser Verordnung nach einem anderen Mitgliedstaat,
+
+c) für die Ausfuhr von Magermilchpulver, auch nach Anreicherung mit Vitaminen oder Verarbeitung, nach dritten Ländern,
 
 2. die Bundesanstalt für die Verarbeitung von Magermilchpulver und seine Lagerung zu diesem Zweck.
 
@@ -42,11 +58,19 @@ Zuständig für die Durchführung dieser Verordnung und der in § 1 Abs. 2 genan
 
 2. dessen Betrieb die in den Rechtsakten nach § 1 Abs. 2 hierfür vorgesehenen Voraussetzungen erfüllt.
 
+Auf Verlangen der zuständigen Stelle hat der Antragsteller nachzuweisen, daß die Voraussetzungen für die Zulassung erfüllt sind.
+
 (2) Zur Verarbeitung von Magermilchpulver nach § 1 Abs. 2 Nr. 1 darf ein Antragsteller nur zugelassen werden, der
 
 1. in seinem Betrieb mindestens 10 Tonnen, im Falle des § 1 Abs. 1 Nr. 3 mindestens 1 Tonne Magermilchpulver regelmäßig täglich verarbeiten kann,
 
-2. auf Verlangen in zwei Stücken vorlegta)Orts- und Lageplan der Betriebsräume, in denen das Magermilchpulver gelagert oder verarbeitet werden soll, b)Beschreibung der vorgesehenen Verarbeitungsvorgänge und der dabei zu verwendenden Magermilchpulvermengen sowie Art und Menge der Zutaten mit Angabe der voraussichtlichen Ausbeute. Orts- und Lageplan der Betriebsräume, in denen das Magermilchpulver gelagert oder verarbeitet werden soll, Beschreibung der vorgesehenen Verarbeitungsvorgänge und der dabei zu verwendenden Magermilchpulvermengen sowie Art und Menge der Zutaten mit Angabe der voraussichtlichen Ausbeute.
+2. auf Verlangen in zwei Stücken vorlegt
+
+a) Orts- und Lageplan der Betriebsräume, in denen das Magermilchpulver gelagert oder verarbeitet werden soll,
+
+b) Beschreibung der vorgesehenen Verarbeitungsvorgänge und der dabei zu verwendenden Magermilchpulvermengen sowie Art und Menge der Zutaten mit Angabe der voraussichtlichen Ausbeute.
+
+Die Zulassung erteilt die Bundesanstalt.
 
 (3) Zur Herstellung von Magermilchpulver im Falle des § 1 Abs. 2 Nr. 2 Buchstabe b darf ein Antragsteller nur zugelassen werden, der auf Verlangen in zwei Stücken einen Orts- und Lageplan der Betriebsräume vorlegt, in denen die Magermilch gelagert oder verarbeitet oder das Magermilchpulver mit Vitaminen angereichert werden soll. Die Zulassung erteilt die Bundesanstalt.
 
@@ -66,12 +90,13 @@ Zuständig für die Durchführung dieser Verordnung und der in § 1 Abs. 2 genan
 
 2. im Falle der Lieferungskaution dem Interventionspreis für die betroffene Magermilchpulvermenge am Tage der Abgabe entspricht.
 
+Die Bundesanstalt setzt den zu zahlenden Betrag durch Bescheid fest.
+
 ### § 5
 
 -
 
-### § 6 — Verarbeitung des von der Bundesanstalt verkauften
-Magermilchpulvers
+### § 6 — Verarbeitung des von der Bundesanstalt verkauften Magermilchpulvers
 
 (1) Soll von der Bundesanstalt verkauftes Magermilchpulver im Geltungsbereich dieser Verordnung verarbeitet werden, so hat der Käufer der Bundesanstalt den Erlaubnisschein vorzulegen und, sofern das Magermilchpulver in einen Lagerraum außerhalb des Verarbeitungsbetriebes verbracht werden soll, die Lage dieses Lagerraumes unter Angabe von Name und Anschrift des Lagerhalters und der mit der Leitung des Lagers betrauten Person schriftlich mitzuteilen.
 
@@ -83,13 +108,27 @@ Magermilchpulvers
 
 (1) Wer
 
-1. Magermilchpulver aus öffentlicher Lagerunga)als Käufer von der Bundesanstalt übernimmt, b)lagert oder verarbeitet oder als Käufer von der Bundesanstalt übernimmt, lagert oder verarbeitet oder
+1. Magermilchpulver aus öffentlicher Lagerung
+
+a) als Käufer von der Bundesanstalt übernimmt,
+
+b) lagert oder verarbeitet oder
 
 2. Magermilchpulver zum Zwecke der Lieferung im Rahmen der Nahrungsmittelhilfe herstellt
 
+(Beteiligter), ist, soweit nicht in den Rechtsakten nach § 1 Abs. 2 etwas anderes bestimmt ist, verpflichtet, ordnungsgemäß kaufmännische Bücher zu führen sowie gesonderte Aufzeichnungen zu machen über den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestand des Magermilchpulvers.
+
 (2) Wer Magermilchpulver nach Absatz 1 Nr. 1 verarbeitet, ist ferner verpflichtet,
 
-1. gesonderte Aufzeichnungen zu machen übera)die hergestellten Mengen an denaturiertem oder gefärbtem Magermilchpulver oder an Mischfutter, b)die in dem denaturierten oder gefärbten Magermilchpulver oder dem Mischfutter enthaltenen Mengen an Magermilchpulver, c)Art und Menge der dem Magermilchpulver beigegebenen Stoffe, d)den Verbleib der in Buchstabe a genannten Produkte; die hergestellten Mengen an denaturiertem oder gefärbtem Magermilchpulver oder an Mischfutter, die in dem denaturierten oder gefärbten Magermilchpulver oder dem Mischfutter enthaltenen Mengen an Magermilchpulver, Art und Menge der dem Magermilchpulver beigegebenen Stoffe, den Verbleib der in Buchstabe a genannten Produkte;
+1. gesonderte Aufzeichnungen zu machen über
+
+a) die hergestellten Mengen an denaturiertem oder gefärbtem Magermilchpulver oder an Mischfutter,
+
+b) die in dem denaturierten oder gefärbten Magermilchpulver oder dem Mischfutter enthaltenen Mengen an Magermilchpulver,
+
+c) Art und Menge der dem Magermilchpulver beigegebenen Stoffe,
+
+d) den Verbleib der in Buchstabe a genannten Produkte;
 
 2. auf Verlangen weitere Aufzeichnungen über die einzelnen Verarbeitungsvorgänge sowie die dabei verwendeten Erzeugnismengen und Zutaten zu machen.
 
@@ -111,8 +150,7 @@ Zum Zwecke der Überwachung hat der Beteiligte den zuständigen Stellen das Betr
 
 Der Beteiligte hat die Verpflichtungen, die ihm gegenüber der zuständigen Stelle obliegen, selbst zu erfüllen oder hierfür einen oder mehrere geeignete Beauftragte zu bestellen. Die Bestellung ist der zuständigen Stelle schriftlich in doppelter Ausfertigung anzuzeigen. Die bestellten Personen haben die Anzeige ebenfalls zu unterzeichnen.
 
-### § 11 — Verarbeitung von Magermilchpulver aus anderen
-Mitgliedstaaten
+### § 11 — Verarbeitung von Magermilchpulver aus anderen Mitgliedstaaten
 
 Magermilchpulver, das von Interventionsstellen anderer Mitgliedstaaten verkauft und in den Geltungsbereich dieser Verordnung verbracht worden ist, um hier verarbeitet oder mit Vitaminen angereichert zu werden, wird auf Antrag des Beteiligten und Vorlage des Erlaubnisscheins unter amtliche Überwachung gestellt. Der Antrag auf amtliche Überwachung ist zusammen mit dem Zollantrag auf Abfertigung des Magermilchpulvers zum freien Verkehr (§ 9 Abs. 1 Nr. 1 und § 10 Abs. 1 des Zollgesetzes) bei der abfertigenden Zollstelle zu stellen. Das Magermilchpulver, auf das sich der Antrag bezieht, ist bei der Zollstelle unter Vorlage des im Abgangsmitgliedstaat erteilten Kontrollexemplars anzumelden und an Amtsstelle oder an dem von der Zollstelle bestimmten Ort vorzuführen. Antrag und Anmeldung sind zusammen nach einem von der Bundesanstalt bekanntgegebenen Muster in drei Stücken abzugeben. Wird dem Antrag entsprochen, so überläßt die Zollstelle das Magermilchpulver dem Beteiligten zur zweck- und fristgerechten Verwendung. Im übrigen finden die §§ 6 bis 10 und 13 dieser Verordnung sinngemäß Anwendung.
 
@@ -143,3 +181,5 @@ Sollen denaturiertes oder gefärbtes Magermilchpulver oder Mischfutter, die nach
 (2)
 
 ### Schlußformel
+
+Der Bundesminister für Ernährung, Landwirtschaft und Forsten
